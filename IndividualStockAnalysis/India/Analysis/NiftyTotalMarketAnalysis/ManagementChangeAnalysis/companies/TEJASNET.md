@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## TEJASNET — Tejas Networks Ltd.
 
@@ -11,7 +11,7 @@
 | **Managing Director & Chief Executive Officer** | — (new seat) | Arnob Roy (internal; from 2026-04-15) | effective | 2026-04-15 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
-- In the documents: “Appointed Mr. Arnob Roy (DIN: 03176672) (currently the Executive Director & Chief Operating Officer ), as the Managing Director & Chief Executive Officer of the Company, for the period from April 15, 2026 to August 3, 2028, subject to approval of Shareholders of the Company .” — [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf)
+- In the documents: “Appointed Mr. Arnob Roy (DIN: 03176672) (currently the Executive Director & Chief Operating Officer), as the Managing Director & Chief Executive Officer of the Company, for the period from April 15, 2026 to August 3, 2028, subject to approval of Shareholders of the Company.” — [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf)
 
 *All 2 filing(s) read for the seats:* [2026-04-15 Change in Director(s)](https://nsearchives.nseindia.com/corporate/TEJASNET_15042026203628_Changes_in_managementsd.pdf) · [2025-09-15 Appointment](https://nsearchives.nseindia.in/corporate/TEJASNET_15092025170958_App_of_Director__004_.pdf)
 
@@ -36,8 +36,6 @@
 | Working-capital days | 206 | 56.0 | 211 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TEJASNET.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹442.55 on 2026-04-13 (the close before) → ₹399.55 on 2026-11-26: **-9.7%**; Nifty 500 +8.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

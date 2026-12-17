@@ -1,0 +1,1107 @@
+{
+ "symbol": "MAXESTATES",
+ "stamp": "aad99b84106d94a871de90e246486c02",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:30",
+ "usage": {
+  "input": 121054,
+  "output": 20403,
+  "seconds": 164
+ },
+ "cost_usd": 0.8922760000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 203.88,
+   "sales_prev_ttm_cr": 180.06,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 52.77,
+   "sales_growth_latest_quarter": 0.08201763379126503,
+   "opm_pct": 9.91,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 590
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855027",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752173",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651537",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537214",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845886",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106745793",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Max Estates launches Estate 361 Gurugram s new benchmark in forestlivingresidences\".",
+    "doc_id": "106459695",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — Grant of Stock Options",
+    "doc_id": "106467846",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Update to earlier intimation dated September 6, 2025 regarding acquisition of Base Buildwell Private Limited",
+    "doc_id": "106479122",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed under the Central Goods and Services Tax Act, 2017",
+    "doc_id": "106483257",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed for dropping the proposed demand in the Show Cause Notice filed with the Exchanges on April 5, 2025.",
+    "doc_id": "106483271",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed.",
+    "doc_id": "106485411",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — allotment of equity shares pursuant to the exercise of stock options.",
+    "doc_id": "106486430",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — further Subscription of Unsecured Compulsory Convertible Debentures of Max Estates Noida Private Limited.",
+    "doc_id": "106493642",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'ESG rating by SES ESG Research Private Limited'.",
+    "doc_id": "106495187",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Max Estates Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524322",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524335",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106524362",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — the allotment of shares under ESOP.",
+    "doc_id": "106524379",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Max Estates Limited achieves INR 1,900+ crores pre-sales within YTD in Gurugram\".",
+    "doc_id": "106525620",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106544743",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Press Release — a press release dated March 07, 2026, titled \"Max Estates Brings Relief to Delhi One Homebuyers After 9 Long Years, Key Approvals Secured, Construction to commence shortly at Max One\".",
+    "doc_id": "106552103",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Max Estates Unveils Estate 105: A New Benchmark in Movement Led Living in Delhi NCR\".",
+    "doc_id": "106562203",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — the allotment of 4,869 Equity Shares pursuant to the exercise of stock options.",
+    "doc_id": "106578357",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Max Estates Delivers INR 5,305 Crore Pre-Sales in FY2026; with INR 3,392 Crore Booked in Q4\".",
+    "doc_id": "106580157",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — the allotment of 37,274 equity shares pursuant to the exercise of stock options.",
+    "doc_id": "106618850",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Max Estates Launches The Terraces at Estate 361, Gurugram\".",
+    "doc_id": "106620572",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Max Estates Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637297",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106637320",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106637326",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Amendment to the Code of Conduct to Regulate, Monitor and Report Trading by DesignatedPersons and their Immediate Relatives and Code of Fair Disclosure. '.",
+    "doc_id": "106637331",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates regarding Intimation for Grant of Stock Options under the Max Estates Employee Stock OptionPlan 2023 ( ESOP Plan ).",
+    "doc_id": "106637339",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106637383",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Max Estates Delivers INR 5,305 crore Pre-Sales in FY2026, FY26 Collections Increased 61% YoY to INR 1,578 crore\".",
+    "doc_id": "106638082",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — the allotment of 9,644 equity shares pursuant to the exercise of stock options",
+    "doc_id": "106671799",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"Max Estates Delivers approx. INR 1,100 Crore Pre-Sales in Q1FY2027\".",
+    "doc_id": "106685678",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — the allotment of 16,140 equity shares pursuant to the exercise of stock options",
+    "doc_id": "106687980",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Show Cause Notice received in subsidiary Company.",
+    "doc_id": "106714354",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'BRSR.'.",
+    "doc_id": "106714395",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Max Estates Limited has informed about the \"Dispatch of letter to members whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants\"",
+    "doc_id": "106714399",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106717275",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Resignation — Resignation of Mr Vikram Vij, Head - Digital and IT, part of Senior Management of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717336",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the allotment of 51,525 equity shares pursuant to the exercise of stock options.",
+    "doc_id": "106738191",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the acquisition of equity shares by the Company in its subsidiary company, Max Square Limited, pursuant to the conversion of CCDs.",
+    "doc_id": "106738927",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Max Estates Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745628",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026 w.r.t appointment of Mr. Hardik Manek as Chief Strategy Officer (Senior Management Personnel), effective from August 14, 2026",
+    "doc_id": "106745660",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Please find enclosed a copy of the press release titled Max Estates Delivers INR 1,093 CrorePre Sales in Q1 FY2027 Registers 5x YoY Growth.\".",
+    "doc_id": "106745810",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the grant of stock options.",
+    "doc_id": "106747706",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026.",
+    "doc_id": "106761054",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026.",
+    "doc_id": "106761055",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026 entering Share Purchase and Share Subscription Agreement",
+    "doc_id": "106761056",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106761058",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026 about the Acquisition by Max Estates Limited of Land Owning Companies.",
+    "doc_id": "106761059",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Press Release\".",
+    "doc_id": "106761060",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106761061",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Allotment of 14,931 equity shares under the Max Estates Employee Stock Option Plan 2023'.",
+    "doc_id": "106779143",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Max Estates enters into a Binding Memorandum of Understanding for a proposed Joint Development Agreement for approx. 9.76-Acre Land Parcel in Ghaziabad, to unlock approx. INR 2,500-3,000 Crore GDV Opportunity\".",
+    "doc_id": "106789918",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Max Estates achieves Dual 5-Star Rating in GRESB 2026 for the second consecutive year; ranks No. 1 among GRESB-defined peer entities in Development Category\".",
+    "doc_id": "106805669",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Max Estates Delivers approx. INR 3,200 Crore Pre-Sales in H1FY2027.\".",
+    "doc_id": "106808117",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Show Cause Notice.",
+    "doc_id": "106811005",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Management — change in Management that \"Mr. Dharmender Kumar, Director & Chief Corporate Affairs Officer and as a member of Senior Management of the Company, has tendered his resignation vide letter dated September 23, 2026, effective from the close of business hours of October 21, 2026\".",
+    "doc_id": "106825312",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106825324",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106825331",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — the allotment of equity shares pursuant to the exercise of stock options",
+    "doc_id": "106838289",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — the grant of stock options.",
+    "doc_id": "106838296",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Max Estates Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845807",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106845820",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Max Estates Delivers approx. INR 3,200 Crore pre-sales in H1 FY27 with 2,100 Crore pre-sales in Q2 FY27.\".",
+    "doc_id": "106845879",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Max Estates secures approx. 5.5-acre of prime mixed-use land parcel in Sector 132, Noida\".",
+    "doc_id": "106850016",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Press Release — a press release dated November 15, 2026, titled \"Max Estates The Bungalows Reimagines Luxury Living Through Privacy-Led Architecture and Landscape\".",
+    "doc_id": "106861456",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — Subscription of 10% Non-Convertible, Non-Cumulative, Non-Participating Redeemable Preference Shares of Acreage Builders Private Limited.",
+    "doc_id": "106866672",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Appointment — Appointment of Mr Ashok Choudhury as Chief Corporate Affairs Officer of the company w.e.f. November 20, 2026.",
+    "doc_id": "106867828",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Max Estates Announces Complete Sell-Out of the First Phase of The Bungalows , Achieving approx. &#8377;2,319 Crore in Sales\".",
+    "doc_id": "106868516",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — receipt of in-principle approvals respectively from BSE Limited and the National Stock Exchange of India Limited for the preferential issue of equity shares for consideration other than cash by way of share swap.",
+    "doc_id": "106876028",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company about \"Droping the demand of &#8377;5,90,00,108/- by the GST authority\".",
+    "doc_id": "106876979",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — the allotment of 7,313 equity shares pursuant to the exercise of stock options.",
+    "doc_id": "106878953",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Appointment — Appointment of Mr Upendra Kumar Sinha as Independent Director of the company w.e.f. December 16, 2026.",
+    "doc_id": "106885716",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Acquisition — Acquisition - approved the Incorporation of 2 (Two) Wholly owned Subsidiary Companies.",
+    "doc_id": "106885718",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Acquisition — the updates on Acquisition",
+    "doc_id": "106885722",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Max Estates is a Delhi NCR real estate developer with three businesses. It builds and sells premium and luxury homes, including senior-living homes run with Antara, in Noida and Gurugram. It owns and leases Grade-A offices in Noida and Delhi (Max Towers, Max House and Max Square, 1.3 mn sq. ft., 100% occupied, held 51% with New York Life). It also runs a facility-management arm, Max Asset Services. Home sales are booked as revenue only on handover, and no project has been handed over yet. Reported sales (₹204 crore over the last four quarters; ₹52.8 crore in Q2 FY27) therefore come almost entirely from office rent (₹39.0 crore in Q2) and Max Asset Services (₹16.5 crore in Q2). The documents do not state a percentage split of sales.",
+  "new": [
+   {
+    "name": "Residential revenue recognition begins (Estate 128 first handovers in FY28)",
+    "kind": "business_line",
+    "what": "The company has sold about ₹15,650 crore of homes that are not yet in its P&L, because revenue is booked only on handover. The first project, Estate 128 in Noida (₹2,734 crore, fully sold), is scheduled for delivery in FY28. Estate 360 follows in FY29, Max One in FY29/30, and Estate 361 and Estate 105 in FY31. This is the biggest change ahead: reported revenue moves from a rent-only base of about ₹200 crore a year to project revenue in the thousands of crores.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Contracted sales built up from FY24; recognition is to start in FY28 with Estate 128.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 15652,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Embedded PBT of ₹4,800–5,700 Cr from launched projects, with recognition expected across FY28–FY31; Estate 128 est. margin 40–45%, est. PBT ₹1,100–1,200 Cr.",
+     "market": null
+    },
+    "numbers_note": "₹15,652 crore is the sold-but-unrecognised launched book as of September 2026. PBT and margin figures are company estimates. The ₹15,652 crore includes Max One and Estate 105, which are 51% owned.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Estate 128 (₹2,734 crore sold, possession FY28 Phase 1 and FY29 Phase 2) and Estate 360 (₹4,831 crore sold, possession FY29) are both due within about three years. Each is more than ten times the ₹204 crore of last-twelve-month sales.",
+    "earnings_effect": "Strongly positive once handovers start. Estimated project margins are 20–45% (40–45% at Estate 128), against current PBT of ₹7.2 crore a quarter. Until then, marketing costs are expensed upfront and depress reported profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Because revenue is recognized on handover, this contracted revenue with an estimated PBT of approximately INR4,800 crores to INR5,700 crores is yet to reach our P&L."
+     },
+     {
+      "doc": "T1",
+      "quote": "It begins to flow through FY28, starting with Estate 128."
+     },
+     {
+      "doc": "P1",
+      "quote": "Estimated project margins of 20–45% convert to reported profit across FY28–FY31"
+     }
+    ],
+    "watch": "Recognition depends on getting occupancy certificates on time, and the margin figures are management estimates that cost inflation could erode."
+   },
+   {
+    "name": "Max One – revived stalled mixed-use project in Noida (ultra-luxury homes plus offices)",
+    "kind": "acquisition",
+    "what": "Max One is the long-stalled Delhi One project in Sector 16B, Noida, which the company took over. It got RERA approval in March 2026. It combines ultra-luxury residences, serviced residences, offices and retail, at prices of about ₹37,000 per sq. ft. Pre-sales stand at ₹2,088 crore, of which ₹1,221 crore are bookings inherited from the earlier developer. The commercial tower is due in FY28 and the residential part in FY30.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "RERA approval March 2026; bookings recognised in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2088,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "GDV ~₹3,221 Cr; ~₹145 Cr annual rental from the commercial portion; est. margin 25–30%, est. PBT ₹800–1,000 Cr.",
+     "market": null
+    },
+    "numbers_note": "The project is 51% owned (49% New York Life). The ₹2,088 crore of pre-sales includes ₹1,221 crore sold by the earlier developer, on which only about ₹550–600 crore more cash is expected.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The commercial tower (₹145 crore peak rent) is due in FY28 and the residences (₹2,088 crore sold) in FY29/30. Either is large against ₹204 crore of trailing sales.",
+    "earnings_effect": "Estimated project margin is 25–30%. Rent from the office portion would add high-margin annuity income. Only 51% of profit is attributable to Max Estates.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Following RERA approval in March of 2026, the project contributed INR1,400 crores to FY26 presales."
+     },
+     {
+      "doc": "T2",
+      "quote": "Delighted to share that the project has achieved the highest sale value in Noida, with a sales price of Rs. 37,000 per square foot, excluding GST."
+     },
+     {
+      "doc": "T1",
+      "quote": "the first part is the commercial tower, which is expected to get delivered in FY28. And then we have the residential collection -- residential piece, which is expected to be delivered in FY30."
+     }
+    ],
+    "watch": "Collection efficiency at Max One is the weakest in the portfolio at 73%, and inherited buyers bring in less fresh cash."
+   },
+   {
+    "name": "New commercial capacity: Max Square Two (Noida) and Max District (Gurugram)",
+    "kind": "capacity",
+    "what": "Two office projects with about 2.5 mn sq. ft. of leasable area are under construction. Max Square Two (about 1 mn sq. ft.) is due for occupancy certificate in Q2 FY28. Max District (1.6 mn sq. ft.) is due in two phases, Q2/Q3 FY28 and Q3 FY29. Pre-leasing has risen to about 3.1 lakh sq. ft. at Max Square Two, at a 25% premium, and about 2 lakh sq. ft. at Max District, at a 35% premium. Together they would more than triple the current rent roll.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Construction started Q1–Q2 FY25; pre-leasing signed during FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1500,
+     "target": "Max Square Two ₹125+ Cr and Max District ~₹225 Cr annual rent; portfolio peak annuity potential ~₹700 Cr (Max Estates share ~₹350 Cr).",
+     "market": null
+    },
+    "numbers_note": "capex_cr is the low end of the ₹1,500–1,800 crore stated as remaining to be deployed on the commercial assets, which is funded by equity already put in and sanctioned construction debt. Rents are on a 100% basis; Max Estates owns 51%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹125 crore plus ₹225 crore of stated stabilised rent is ₹350 crore, against ₹204 crore of trailing sales. Both are scheduled to reach occupancy by FY28–FY29.",
+    "earnings_effect": "Rental business with a net operating margin shown at about 93%. Until the construction finance (₹1,173 crore) is refinanced as LRD, interest costs rise first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Max Square 2 on the Noida Expressway pre-leasing has increased to 3.1 lac square feet from about 90,000 square feet last quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "Together, these assets alone will add INR350 crores plus to the annuity portfolio upon full completion."
+     },
+     {
+      "doc": "P1",
+      "quote": "Peak annuity potential of ~₹700 Cr (Max Estates share ~₹350 Cr)"
+     }
+    ],
+    "watch": "Most of the space is still unleased, and lease-up to peak occupancy is stated over four to five years."
+   },
+   {
+    "name": "Delhi ~85-acre land bank acquired through share swap",
+    "kind": "acquisition",
+    "what": "The company acquired land-owning companies holding about 84.71 acres in West Delhi under the land-pooling policy. It paid in shares: 70,33,162 new shares at ₹597.50 each, about ₹420 crore, allotted on 12 December 2026. The company estimates GDV of ₹10,000–12,000 crore for a mainly residential, mixed-use development. This would be its first large residential project in Delhi itself. Approvals are expected to take 18–24 months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 28 August 2026; acquisition completed 12 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 420.23,
+     "capex_cr": null,
+     "target": "₹10,000–12,000 Cr estimated GDV; 4–6 mn sq. ft. developable area",
+     "market": null
+    },
+    "numbers_note": "₹420.23 crore is the share-swap consideration (70,33,162 shares × ₹597.50) and is non-cash. The GDV is a company estimate, subject to layout and approvals.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Approvals are expected to take 18–24 months, and a first launch around end-FY29 was put to management as a reasonable assumption. Because revenue is booked only on handover, nothing is likely to reach sales within three years, although the GDV is about 50 times trailing sales.",
+    "earnings_effect": "The presentation says land cost is under 5% of GDV against a typical 20–25%, which would support healthy margins. It is paid in shares, so there is equity dilution, and management says almost no cost is being incurred before launch.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "Max Estates to Acquire ~84.71-Acre Land Parcel in Delhi via Non-Cash Share Swap; Unlocks ~INR 10,000-12,000 Crore GDV Opportunity"
+     },
+     {
+      "doc": "T1",
+      "quote": "We've given a time line of 18 to 24 months for us to be able to take this forward, and we are looking at that time line as well."
+     },
+     {
+      "doc": "F073",
+      "quote": "the board of directors of Max Estates, on December 12, 2026, has approved the allotment of 70,33,162 (Seventy Lakh Thirty-Three Thousand One Hundred and Sixty-Two) fully paid-up equity shares of face value ₹10 each of the Company"
+     }
+    ],
+    "watch": "Land-pooling approvals depend on government processes with no fixed timeline. An earlier call referred to this land as the sponsor land bank, so the related-party terms deserve scrutiny."
+   },
+   {
+    "name": "Ghaziabad entry through a joint development agreement",
+    "kind": "geography",
+    "what": "In September 2026 the company signed a binding MoU for a proposed joint development agreement on about 9.76 acres in Ghaziabad. The site has about 1.5 mn sq. ft. of saleable area and an estimated GDV of ₹2,500–3,000 crore. It is the company's first project in this NCR micro-market and is capital-light with revenue sharing. Management says it will do one project there first before going further.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Binding MoU announced 23 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Estimated GDV ₹2,500–3,000 Cr",
+     "market": null
+    },
+    "numbers_note": "The GDV is a management estimate, subject to approvals and final layout.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No launch or possession date is given, and the deal still depends on diligence and definitive documents. Since revenue is booked on handover, its contribution within three years cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We signed an MoU for the proposed joint development agreement for 9.7 acres in Ghaziabad with a saleable potential of 1.5 million and an estimated GDV between INR2,500 crores to INR3,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Obviously, the transaction remains subject to diligence and requisite approvals and execution of definitive docs."
+     }
+    ],
+    "watch": "The deal is not yet final, and Ghaziabad is an untested market for the brand."
+   },
+   {
+    "name": "Sector 59, Golf Course Extension Road luxury project (and 'The Bungalows' sell-out)",
+    "kind": "geography",
+    "what": "Development rights on 7.25 acres in Sector 59, Gurugram, mark the company's entry into the Golf Course Extension Road luxury market. Estimated GDV has been raised over the year from more than ₹3,000 crore to about ₹4,000 crore, and launch is planned for Q3 FY27, with possession in FY32. In November 2026 the company announced a complete sell-out of the first phase of a launch called 'The Bungalows' for about ₹2,319 crore. The documents provided do not say where The Bungalows is located.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Land secured in Q3 FY26 (about ₹450 crore outlay); launch planned for Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2319,
+     "capex_cr": null,
+     "target": "GDV of approximately ₹4,000 Cr; completion FY32",
+     "market": null
+    },
+    "numbers_note": "₹2,319 crore is the stated first-phase sales of 'The Bungalows'. Its link to Sector 59 is not stated in these documents.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Completion of Sector 59 is shown as FY32, beyond three years. Revenue is booked on handover, so nothing reaches sales in that window.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of our new project, Sector 59 on Golf Course Extension Road, Gurgaon, it's a project with a GDV of approximately INR4,000 crores and is planned on a 7.25 acre land parcel with a development potential of 1.3 million square feet, which is expected to be launched in Q3 '27."
+     },
+     {
+      "doc": "F067",
+      "quote": "Max Estates Announces Complete Sell-Out of the First Phase of ‘The Bungalows’, Achieving ~₹2,319 Crore in Sales"
+     }
+    ],
+    "watch": "Revenue is years away, and pricing and phasing had not been disclosed at the time of the call."
+   },
+   {
+    "name": "Estate 105 Noida – mixed-use project repositioned to residential",
+    "kind": "product",
+    "what": "The company bought a 10.33-acre site on the Noida–Greater Noida Expressway and launched Estate 105 on 20 March 2026. About ₹1,800 crore was sold in 10 days, and pre-sales have since reached ₹2,548 crore. Strong demand led it to drop the commercial component and lift project GDV from ₹3,000 crore to ₹6,000 crore, with Phase 2 next. The stated timing of Phase 2 has varied: FY28 in May, FY27 in August, and part of the near-term pipeline in November.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched 20 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2548,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Project GDV ₹6,000 Cr; est. margin 30–35%, est. PBT ₹900–1,100 Cr; possession FY31",
+     "market": null
+    },
+    "numbers_note": "The project is 51% owned (49% New York Life).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Possession, and therefore revenue recognition, is shown for FY31, which is beyond the three-year window.",
+    "earnings_effect": "Estimated project margin of 30–35% when recognised; only 51% is attributable to Max Estates.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Talking about Estate 105, which was launched on 20th March 2026 and has achieved sales of approximately INR1,800 crores within just 10 days of the launch."
+     },
+     {
+      "doc": "T2",
+      "quote": "At Estate 105 Noida, driven by the strong response to the project, we have revised the development mix to a residential portfolio, enhancing our project GDV to Rs. 6,000 crores, with Phase-2 of this plan in FY '27 as a launch."
+     }
+    ],
+    "watch": "Phase 2 timing keeps shifting, and dropping the commercial part removes planned rental income."
+   },
+   {
+    "name": "The Terraces – smaller-ticket homes for young buyers at Estate 361",
+    "kind": "customer_class",
+    "what": "Launched in May 2026, The Terraces offers 1.5- and 2-bedroom smart homes and duplex lofts at about ₹2.5 crore per home, aimed at young couples and first-time buyers. This is a lower price point and buyer group than the company's usual ₹6–14 crore homes. Phase 1 (about ₹500 crore) sold out in the launch quarter, from a total of about ₹1,200 crore GDV.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 500,
+     "capex_cr": null,
+     "target": "GDV of about ₹1,200 Cr",
+     "market": null
+    },
+    "numbers_note": "₹500 crore is the Phase 1 sell-out value.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Estate 361 possession is shown for FY31, so no revenue is recognised within three years.",
+    "earnings_effect": "Part of Estate 361, a JDA project with an estimated 20–25% margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Estate 361 is built as a fully intergenerational community, encompassing the Terraces for young couples and first-time homeowners."
+     },
+     {
+      "doc": "T3",
+      "quote": "offering 1.5 and 2-bedroom smart homes and duplex loft residences"
+     }
+    ],
+    "watch": "Management says this product draws a mix of investors and end users, which may make demand less durable."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-23",
+    "what": "Complete sell-out of the first phase of 'The Bungalows'",
+    "customer": null,
+    "value_cr": 2319,
+    "new_segment": false,
+    "doc": "F067",
+    "quote": "Max Estates Announces Complete Sell-Out of the First Phase of ‘The Bungalows’, Achieving ~₹2,319 Crore in Sales"
+   },
+   {
+    "date": "2026-03-20",
+    "what": "Estate 105 launch bookings within 10 days",
+    "customer": null,
+    "value_cr": 1800,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Talking about Estate 105, which was launched on 20th March 2026 and has achieved sales of approximately INR1,800 crores within just 10 days of the launch."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Long-term pre-lease LOI for about 2 lakh sq. ft. at Max District, Gurugram, at a 35% premium",
+    "customer": "A listed company from the GCC sector (name not stated)",
+    "value_cr": 270,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "securing gross rentals in excess of INR270 crores over the lease period."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Full sell-out of Phase 1 of The Terraces at Estate 361",
+    "customer": null,
+    "value_cr": 500,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "This was anchored by the full sellout of Phase-1 of the Terraces at Estate 361 Gurgaon, which contributed approximately Rs. 500 crores"
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Pre-lease of about 80,000 sq. ft. at Max Square Two, Noida; since raised to about 3.1 lakh sq. ft. (T1)",
+    "customer": null,
+    "value_cr": 95,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we have pre-leased approximately 80,000 square feet, securing gross rentals in excess of INR95 crores"
+   }
+  ],
+  "order_book": {
+   "value_cr": 15652,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "₹15,652 Cr of the ₹18,760 Cr launched book is sold, with ₹29,058 Cr balance pipeline"
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-12",
+    "kind": "acquisition",
+    "with": "Land-owning companies holding ~84.71 acres in Delhi",
+    "what": "Acquisition paid in shares (70,33,162 shares at ₹597.50)",
+    "opens": "A large residential and mixed-use land bank in Delhi under land pooling",
+    "value_cr": 420.23,
+    "doc": "F073",
+    "quote": "the board of directors of Max Estates, on December 12, 2026, has approved the allotment of 70,33,162 (Seventy Lakh Thirty-Three Thousand One Hundred and Sixty-Two) fully paid-up equity shares of face value ₹10 each of the Company"
+   },
+   {
+    "date": "2026-09-23",
+    "kind": "mou",
+    "with": "Ghaziabad landowner (not named)",
+    "what": "Binding MoU for a proposed JDA on ~9.76 acres",
+    "opens": "Entry into Ghaziabad, a new NCR micro-market",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "Max Estates enters into a Binding Memorandum of Understanding for a proposed Joint Development Agreement for ~9.76-Acre Land Parcel in Ghaziabad; to unlock ~INR 2,500-3,000 Crore GDV Opportunity"
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "Noida development authority (auction)",
+    "what": "~5.5-acre mixed-use land parcel in Sector 132, Noida won at auction; final approvals awaited",
+    "opens": "Further commercial and mixed-use pipeline in Noida",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "Max Estates secures ~5.5-acre of prime mixed-use land parcel in Sector 132, Noida"
+   },
+   {
+    "date": "2026-01-10",
+    "kind": "partnership",
+    "with": "New York Life Insurance Company",
+    "what": "Further CCD funding in Max Estates Noida Private Limited, which holds Max One and Estate 105: ₹66 crore from NYL and ₹68.1 crore from the company",
+    "opens": "Shared equity funding of the Noida mixed-use projects",
+    "value_cr": 66,
+    "doc": "F008",
+    "quote": "NYL has further subscribed to 6,60,00,000 (Six Crore Sixty Lakhs) Series I 10% coupon"
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "acquisition",
+    "with": "Base Buildwell Private Limited",
+    "what": "100% acquisition, now a wholly owned subsidiary",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "Consequently, BBPL has become a Wholly-owned Subsidiary of the Company with effect from December 26, 2025"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "NCR home prices rising fastest among major cities",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Average prices in NCR rose about 12% at the highest growth amongst the major cities."
+   },
+   {
+    "condition": "NCR housing volumes flat, with demand consolidating towards listed, trusted developers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Delhi NCR market in the region maintained -- remained in a consolidation phase during the quarter."
+   },
+   {
+    "condition": "NCR office vacancy falling and rents rising",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "bringing vacancy down by about 200 basis points year-on-year to about 17% and rentals rose between 6% to 10%."
+   },
+   {
+    "condition": "Delhi land-pooling policy cleared under the new master plan",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And now with the DDA finally agreeing to this, the new guidelines that have come has cleared the path for land pooling to finally take off."
+   },
+   {
+    "condition": "West Asia conflict dampening buyer sentiment and raising construction costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "that has introduced some near-term caution into not only the residential sentiment on the demand side, but also pressure on the supply side in terms of cost."
+   }
+  ],
+  "summary": "The company's reported sales (₹204 crore over the last four quarters, mostly office rent) say little about its real scale. It has sold ₹15,652 crore of homes that reach the P&L only on handover, starting with Estate 128 in FY28, at estimated margins of 20–45% and embedded PBT of ₹4,800–5,700 crore. That shift from a rent-only P&L to project revenue is the main thing that will change the numbers in the next three years. Max One, Estate 128 and Estate 360 alone are many times current sales. New capacity adds to this: two office projects (₹350 crore of stated stabilised rent against ₹158 crore today) are due from FY28. The truly new moves are geographic: an ~85-acre Delhi land bank bought for ₹420 crore in shares (₹10,000–12,000 crore estimated GDV), a Ghaziabad JDA MoU (₹2,500–3,000 crore GDV), a new Golf Course Extension Road luxury project, and The Terraces aimed at first-time buyers. These are a pipeline and will not add reported sales within three years. Today, upfront marketing spend keeps reported margins thin (about 10% EBITDA margin in Q2). What remains unproven is on-time delivery and occupancy certificates, whether the estimated margins hold against cost inflation, lease-up of the new offices, and the government approvals the Delhi land depends on.",
+  "nothing_new_because": null
+ }
+}

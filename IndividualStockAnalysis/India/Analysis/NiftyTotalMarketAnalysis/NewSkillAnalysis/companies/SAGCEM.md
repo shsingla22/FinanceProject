@@ -114,7 +114,7 @@ From the documents:
 - *call of 6 Nov 2026* — “Diesel prices have gone up as you are aware.”
 - *call of 28 Jan 2026* — “Probably before the end of next financial year, we do expect Ramco's Kolimigundla Line-2.”
 
-**Across the industry** (Cement & Cement Products): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cement & Cement Products): of the 19 other companies read, 95% have a condition working for them that is at least moderate.
 
 ## Management
 

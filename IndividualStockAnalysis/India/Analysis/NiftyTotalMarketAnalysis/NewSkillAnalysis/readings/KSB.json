@@ -1,0 +1,900 @@
+{
+ "symbol": "KSB",
+ "stamp": "8020fc2b6befbe8032a6c72c86ac1b44",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:45:50",
+ "usage": {
+  "input": 140381,
+  "output": 19609,
+  "seconds": 149
+ },
+ "cost_usd": 0.9537040000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2849.0,
+   "sales_prev_ttm_cr": 2638.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 773.0,
+   "sales_growth_latest_quarter": 0.1892307692307693,
+   "opm_pct": 11.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 480
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867427",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106757621",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-03-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106564185",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451858",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863350",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-24",
+    "title": "Investor presentation",
+    "doc_id": "106754440",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Ksb Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437064",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release for the quarter ended 30th September, 2025.\".",
+    "doc_id": "106441469",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Annual Disclosure Of Not Being A Large Corporate.",
+    "doc_id": "106512934",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Ksb Limited has submitted to the Exchange, the outcome of board meeting held on February 25, 2026",
+    "doc_id": "106544631",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — the final dividend.",
+    "doc_id": "106544656",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Appointment — re-appointment of Mr. Rajeev Jayantiprasad Jain as Managing Director of the company w.e.f. July 01, 2026, for a period of 5 years.",
+    "doc_id": "106544673",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — the Annual General Meeting scheduled to be held on Wednesday, 20th May, 2026 at 1:30 PM IST through Video Conferencing ( VC ) / Other Audio-Visual Means ( OACM ).",
+    "doc_id": "106544683",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Press Release for the quarter and year ended 31st December 2025.\".",
+    "doc_id": "106546726",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — BRSR report.",
+    "doc_id": "106603446",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — KSB Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605630",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — the revised intimation for the outcome due to an inadvertent mistake in the covering letter filed previously. There are no changes in the results/numbers or any other factual data. In previous filed outcome covering letter the reference date of quarter ended 30 April 2025 to be read as 31 March 2026.",
+    "doc_id": "106606568",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026 \"For the quarter ended 31st March 2026\".",
+    "doc_id": "106609836",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Addendum — the Addendum to the Notice of the 66th Annual General Meeting of the Company.",
+    "doc_id": "106619434",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Ksb Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723891",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"for the quarter and half year ended 30 June 2026\".",
+    "doc_id": "106727123",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106729700",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation — Resignation of SMP, Mr. Philip Varghese Puthenpurackal as Head Corporate Quality, Integrated Management, Safety & Sustainability of the company w.e.f. August 14, 2026.",
+    "doc_id": "106744318",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Voluntary Strike off of Pofran Sales and Agency Limited",
+    "doc_id": "106798299",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106801220",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106820716",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Change in Management — change in Management - Change in Senior Managerial Personnel ( SMP ) of the Company",
+    "doc_id": "106838819",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Ksb Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842669",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release for the quarter ended 30th September, 2026.\".",
+    "doc_id": "106849640",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106862743",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Awarding of order(s)/contract(s) — KSB Limited receives letter of award from Triveni Turbines Limited.",
+    "doc_id": "106870603",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KSB Ltd is the Indian arm of Germany's KSB group. It makes centrifugal pumps, industrial valves and aftermarket spares and service (branded SupremeServ) for water, general industry, petrochemicals, energy (thermal and nuclear), building services and mining customers, selling both through 800+ dealers and directly on projects. In FY2025 pumps were 67% of sales, valves 18% and SupremeServ 15%, with exports 17% and domestic 83%. By market area, management's 2025 split was Water 29%, General Industry 23%, Petrochemical/Chemical 21%, Energy 18%, Building Services 8% and Mining 1%. Sales were ₹2,696 crore in CY2025 and ₹2,849 crore in the four quarters to September 2026.",
+  "new": [
+   {
+    "name": "Fully indigenous nuclear primary coolant pumps and nuclear packages",
+    "kind": "business_line",
+    "what": "KSB has supplied nuclear coolant pumps in India since 1977. It has now built fully localised 700 MW primary coolant pumps for GHAVP 1 & 2 and Kaiga 5 & 6, plus a safety pump package for Kudankulam and a first nuclear export order for a European plant. Revenue for the main pumps cannot be recognised until the first pump passes a 500-hour test on NPCIL's test bed. That testing has been repeatedly delayed by test-bed equipment problems outside KSB's scope. A new NPCIL tender for 32 reactor coolant pumps will be competitive for the first time, because qualification rules have been relaxed to admit Kirloskar Brothers and Flowserve.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order for the first completely indigenous 700 MWe primary coolant pumps received in 2018; first indigenous pump made in 2025; testing at the NPCIL test bed in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "CY2025",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1235,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In a good year, it could be ₹300 crores, ₹400 crores maybe per year; it could vary from 100, 150 to 300 per year. Next year 'having a target of four pumps is not a big deal'.",
+     "market": "New NPCIL tender for 32 reactor coolant pumps, which an analyst put at roughly ₹4,000 crore across three sites; India's target is 100 GW of nuclear by 2047."
+    },
+    "numbers_note": "CY2025 nuclear revenue was stated as ₹30-50 crore, which is why revenue_cr is null. The order book is ₹1,235 crore per the August 2026 meet (₹12,354 million at June 2026 per P2). In November 2026 management said it was unchanged apart from small spares.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated range of ₹100-300 crore a year (₹300-400 crore only 'in a good year') is about 4-11% of the current ₹2,849 crore sales. The ₹1,235 crore order book is meant to be delivered over about three years, but test-bed delays keep pushing revenue out.",
+    "earnings_effect": "Management called nuclear a 'reasonably good margin' business. In November 2026 it declined to say whether margins on the new competitive tender will be lower. Motors invoiced so far carry much lower margins as traded items.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The current order on hand is INR 1,235 crores which mainly includes pumps for GHAVP 1 and 2, Kaiga 5, 6, and the safety package which we got for Kudankulam project."
+     },
+     {
+      "doc": "T3",
+      "quote": "In a good year, it could be ₹300 crores, ₹400 crores maybe per year."
+     },
+     {
+      "doc": "T1",
+      "quote": "But yes, this will be a competitive bidding this time compared to the earlier tenders."
+     }
+    ],
+    "watch": "The first pump's 500-hour test may not finish in CY2026, and relaxed qualification for the new 32-pump tender could cost KSB share and pricing."
+   },
+   {
+    "name": "Supercritical thermal boiler feed pump packages",
+    "kind": "product",
+    "what": "KSB localised the 700 MW boiler feed pump in 2021 and has now won 800 MW supercritical boiler feed pump packages from private EPCs and owners. These include L&T for NTPC Nabinagar and Gadarwara (15 pumps, about ₹200 crore) and Triveni Turbines for JSW's Salboni plant (15 sets), plus an export package for Dangote's fertiliser project. BHEL makes its own pumps, so the target is roughly half of the private-sector market.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Nabinagar and Gadarwara orders were reported in Q1 2026 (the first supercritical order was referred to in the March 2026 presentation). The Salboni award came in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 200,
+     "capex_cr": null,
+     "target": "we look at 50-50% market share which we would be happy with (of private-sector supercritical boiler feed pumps)",
+     "market": "nearly 43 GW of thermal capacity to come up; pumps are 3% to 4% of the total size of a thermal power plant; about ₹40 crore of boiler feed pumps per 800 MW unit based on orders received."
+    },
+    "numbers_note": "₹200 crore is management's approximate figure for the Gadarwara/Nabinagar order. The Salboni order value is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About ₹40 crore per unit, against a target of half the private-sector units, would be meaningful against ₹2,849 crore sales. However, the documents give no count of units expected to be won or any revenue target.",
+    "earnings_effect": "Management described coal-fired thermal project business as highly competitive with price pressure. It said the business is still worth taking for the long-term spares and service it brings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So for the five units of Gadarwara and Nabinagar, five units, that was 15 pumps. Our order value was around ₹200 crores or something like that."
+     },
+     {
+      "doc": "T1",
+      "quote": "we look at 50-50% market share which we would be happy with."
+     },
+     {
+      "doc": "F025",
+      "quote": "15 sets of boiler feed pumps and accessories for JSW Energy Limited - Salboni Supercritical Power Plant Project."
+     }
+    ],
+    "watch": "These are fixed-price project orders in a fiercely competitive market at a time of commodity inflation, and deliveries run into FY2028-29."
+   },
+   {
+    "name": "Localised boiler circulation (LUV) pumps",
+    "kind": "product",
+    "what": "Boiler circulation pumps for supercritical plants were previously imported, with Torishima named as the competitor. KSB has localised the pump and won its first order, for Gadarwara via L&T. Further orders for BHEL's DVC project and Adani Korba are in finalisation. The pumps also feed repair and refurbishment work at the SupremeServ unit.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First localised LUV order reported in Q2 2026 (press release dated August 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "One pump per unit in new supercritical plants plus standbys; per management the value is much smaller than boiler feed pumps."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said the pump value is much smaller than boiler feed pumps and that new plants need about one pump per unit. No figure is given.",
+    "earnings_effect": "Management said these pumps offer a lot of aftermarket opportunity, likening it to the mechanical seal business.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "KSB Limited secured its first LUV pumps order for the Gadarwara Power Project."
+     },
+     {
+      "doc": "T1",
+      "quote": "And boiler circulation pumps which was being imported, we got the first order for the Gadarwara project from L&T."
+     }
+    ],
+    "watch": "There is only one order so far, and prices are set against established importers."
+   },
+   {
+    "name": "Solar pumping systems",
+    "kind": "business_line",
+    "what": "KSB entered solar pump systems sold mainly to state governments under the PM-KUSUM scheme. It has since added its own DC motors and solar controllers, raising its share of the package value from about 10% to 30-35%. Revenue grew from ₹189 crore in CY2024 to ₹245 crore in CY2025. CY2026 slowed sharply while KUSUM 2.0 specifications are being revised, with only ₹50-60 crore in H1 2026, and receivables in this business exceed ₹100 crore.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built up over the past several years; in-house controller manufacturing was highlighted in March 2026.",
+    "numbers": {
+     "revenue_cr": 245,
+     "revenue_period": "CY2025",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "budgeted at least minimum 300 per year; we don't want to go beyond a share of 10% of our total revenue in this business",
+     "market": null
+    },
+    "numbers_note": "Growth of about 30% is ₹189 crore to ₹245 crore (CY2024 to CY2025). ₹245 crore is about 9% of CY2025 sales of ₹2,696 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management caps solar at 10% of total revenue. ₹300 crore a year would be about 10% of current ₹2,849 crore sales.",
+    "earnings_effect": "Management put margins three to four points below the rest of the business, with lower fixed cost. It also needs higher working capital and carries slow government receivables.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yes, first CY '24 I think it was ₹189 crore. Last year it was ₹245 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "The first half solar revenue was INR 50 crores to INR 60 crores, I would say, much below than our expectations or planning"
+     },
+     {
+      "doc": "T1",
+      "quote": "we don't want to go beyond a share of 10% of our total revenue in this business"
+     }
+    ],
+    "watch": "The KUSUM 2.0 launch keeps slipping and government receivables remain high."
+   },
+   {
+    "name": "Water and wastewater project pumps",
+    "kind": "business_line",
+    "what": "KSB was historically in irrigation and borehole pumps but absent from water project business for decades. It has added vertical turbine pumps, large split-case pumps, large submersibles and propeller pumps, and has won municipal and EPC orders (Kolkata, Amritsar, Navi Mumbai, Chandigarh, Shimla, Nashik). It is targeting river-linking projects through EPCs such as L&T and Wabag.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Products developed over the last two to three years; the vertical turbine pump was launched in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "minimum 15%, if not 20% year on year growth; at least 5% to 7% market share in the water project market in three to five years",
+     "market": null
+    },
+    "numbers_note": "The 30% growth figure is the water/wastewater CAGR shown in the March 2026 presentation, and its base is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Water is 29% of sales overall, but the documents do not separate the new project business from established irrigation and standard pumps.",
+    "earnings_effect": "Management said entering new segments such as the water projects market means taking some lower-margin strategic orders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So water wastewater market as well as commercial building services, we are targeting a growth of minimum 15%, if not 20% year on year."
+     },
+     {
+      "doc": "T1",
+      "quote": "but in the coming three to five years, we feel we should develop a good healthy share, maybe at least 5% to 7% in the future."
+     }
+    ],
+    "watch": "KSB is a late entrant to project business, which needs references and accepts lower entry margins."
+   },
+   {
+    "name": "Firefighting pumps (UL/FM listed)",
+    "kind": "product",
+    "what": "KSB has obtained UL/FM listing for its Etanorm/ETN FXM end-suction pumps and added vertical multistage firefighting pumps. It is selling into airports, metros, hospitals and data centres. The segment has grown at a 68% CAGR from a small base but is still about 2-2.5% of sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growth tracked from 2021; UL/FM certification obtained around 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.25,
+     "growth_pct": 68,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "single-digit market share today, aiming for double-digit",
+     "market": "close to around ₹625 crore of a business and close to around 12,000 units are being sold annually"
+    },
+    "numbers_note": "Share of sales is the midpoint of the 2%-2.5% management stated in November 2025.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A double-digit share of a ₹625 crore market would be roughly ₹60-100 crore, about 2-4% of ₹2,849 crore sales.",
+    "earnings_effect": "Management said firefighting is a systems business with bought-out content, so margins 'cannot be high'.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "this is close to around ₹625 crore of a business and close to around 12,000 units are being sold annually."
+     },
+     {
+      "doc": "T4",
+      "quote": "but roughly it will be around 2%, 2.5% range."
+     }
+    ],
+    "watch": "This is a low-margin systems sale in a market where KSB's share is still single-digit."
+   },
+   {
+    "name": "Data-centre cooling and liquid-cooling pumps",
+    "kind": "customer_class",
+    "what": "KSB is supplying HVAC, firefighting, plumbing and liquid-cooling pumps to data centres. It works through OEM approved-vendor lists with support from its German parent, and has won liquid-cooling OEM orders (Etabloc, Etachrom) plus projects in Navi Mumbai and Chennai. It recently received qualification or trial orders from Schneider.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Liquid-cooling orders from an international OEM reported by August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "pumps are about 3% to 5% of the total equipment value"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said it 'can't really quantify it' and gave no revenue or order figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have recently also got some qualification or trial orders with Schneider"
+     },
+     {
+      "doc": "T1",
+      "quote": "You can take 3% to 5% of a total is the pump, normally the equipment."
+     }
+    ],
+    "watch": "Revenue depends on getting onto hyperscaler and OEM vendor lists, which is still in progress."
+   },
+   {
+    "name": "New export markets: US gas power, African fertiliser, nuclear export",
+    "kind": "geography",
+    "what": "Exports were already 17% of sales in 2025, but KSB has opened new markets. These include boiler feed pumps for US gas power plants via EPCs such as Kiewit, Dangote's fertiliser project in Nigeria, borehole pumps in Africa, and its first nuclear export of eight safety-class pumps for a European plant. Export order intake was ₹514 crore in 2025 and ₹477 crore in the nine months to September 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "US orders from 2025; nuclear export disclosed in August 2026; Dangote award in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 17,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 118,
+     "capex_cr": null,
+     "target": "15% to 20% of our revenue should come out of exports; 25%, possibly 30% in a good year, excluding nuclear",
+     "market": null
+    },
+    "numbers_note": "₹118 crore is the Dangote order. US orders were stated as $5-7 million, about ₹42-60 crore at an assumed ₹85 per US$, with an equal amount cancelled because of tariffs.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports are already 17% of sales and the target is 15-20%. The new markets are an unquantified part of that total.",
+    "earnings_effect": "Management said export prices are 'much better than Indian market' and margins are better than domestic.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we have been successful in getting orders from U.S. EPC contractors like Kiewit."
+     },
+     {
+      "doc": "T1",
+      "quote": "As I said, we say 15% to 20% of our revenue should come out of exports."
+     },
+     {
+      "doc": "P2",
+      "quote": "KSB Limited's entry into the substantial export market for nuclear pumps and involves the supply of eight Critical Safety Class 2 Pumps for two units (Unit 5 and Unit 6) of a newly established Nuclear Power Plant in Europe"
+     }
+    ],
+    "watch": "Tariffs and the Middle East war have already caused cancellations and stalled shipments."
+   },
+   {
+    "name": "Marine and shipbuilding pumps",
+    "kind": "customer_class",
+    "what": "KSB has developed and type-tested marine pumps, obtained approvals from naval bodies and shipbuilders, and taken orders from marine HVAC and refrigeration OEMs for naval, coast guard and commercial ships.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Introduced about two years before November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if we would reach a figure of INR 100 crore by next year, we would be happy; 3% to 5% of my sales turnover",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's ₹100 crore aspiration is about 3.5% of ₹2,849 crore sales, consistent with its stated 3-5%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "If you ask me in our company, if we would reach a figure of INR 100 crore by next year, we would be happy."
+     },
+     {
+      "doc": "T2",
+      "quote": "3% to 5% of my sales turnover in that business, we would be happy."
+     }
+    ],
+    "watch": "This is an aspiration, not reported revenue, and approvals and the supply chain are still being built."
+   },
+   {
+    "name": "Mining (slurry and vertical) pumps",
+    "kind": "business_line",
+    "what": "KSB entered mining about two years before November 2025. Its foundry is now certified by group company GIW to cast white iron. It is the KSB group's global source for vertical mining pumps and has enquiries from Australia and Indonesia.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Started about two years before November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": 17.5,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order book is the midpoint of the ₹15-20 crore stated in March 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Mining is 1% of sales with a ₹15-20 crore order book, and management calls it a 'new baby'.",
+    "earnings_effect": "Management said mining has good margins because it thrives on spare parts.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Coming to Mining, as I said, this is a new baby, only 1% of the sales is coming from this sector."
+     },
+     {
+      "doc": "T3",
+      "quote": "The order book position is maybe ₹15 crores, ₹20 crores is something which is there."
+     }
+    ],
+    "watch": "KSB is a late entrant into a market management describes as 'cut throat'."
+   },
+   {
+    "name": "BP&CL reciprocating pumps and PSU spares",
+    "kind": "acquisition",
+    "what": "KSB acquired Bharat Pumps & Compressors' technology in 2023. It has built its own reciprocating pump prototype, now approved by NPCIL, supplied units to GAIL and Numaligarh Refinery, and is pursuing EIL approval to bid in PSU tenders.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Technology acquired in 2023.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a business of INR 40 crores to INR 50 crores annually",
+     "market": null
+    },
+    "numbers_note": "An analyst cited a current run-rate of ₹15-20 crore; management said it was 'on track'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹40-50 crore a year is about 1.5% of ₹2,849 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "a business of INR 40 crores to INR 50 crores annually is a figure which we could do more maybe"
+     },
+     {
+      "doc": "T3",
+      "quote": "We made the first prototype on our own and it has been approved by NPCIL also."
+     }
+    ],
+    "watch": "Growth depends on securing EIL approval and proven track records in PSU tenders."
+   },
+   {
+    "name": "Mechanical seals",
+    "kind": "product",
+    "what": "KSB makes non-API mechanical seals at its Chinchwad plant, about 9,000-10,000 a year, mostly for its own installed base. It has invested about ₹7 crore in a dedicated machine. It is not yet in API seals.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; described as a new entrant in the SupremeServ family in November 2025.",
+    "numbers": {
+     "revenue_cr": 15,
+     "revenue_period": "around March 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹15 crore is about 0.5% of sales, and management called it 'still a small baby'.",
+    "earnings_effect": "Management described it as a very high-profit business.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Today, we have, if I have to give a figure, around ₹15 crores of it is business."
+     }
+    ],
+    "watch": "The business stays small unless KSB enters API seals, possibly by acquisition, which is only 'under discussion'."
+   },
+   {
+    "name": "Shirwal energy-plant capacity expansion",
+    "kind": "capacity",
+    "what": "KSB bought land next to its Shirwal energy pump plant and built a new shed of about 7,000 sq m. This adds about 20% capacity to a plant making around 1,200 pumps a year and running at 90% utilisation, to serve nuclear, conventional energy and oil & gas projects.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Shed inaugurated around August 2026; capacity expected up to 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "@ 20% capacity addition, expected upto 2027",
+     "market": null
+    },
+    "numbers_note": "Capex is INR 400 million tentatively, funded from internal accruals.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not give the revenue capacity of the Shirwal plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "The new shed is constructed as an expansion of the capacity of Shirwal plant, considering the future business visibility in Project business in Energy (Conventional and Nuclear) and Oil and Gas."
+     }
+    ],
+    "watch": "Utilisation depends on nuclear and thermal orders actually converting."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-05",
+    "what": "Boiler feed pumps for NTPC Nabinagar and Gadarwara 800 MW plants (15 pumps, via L&T)",
+    "customer": "L&T / NTPC",
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Order received from Nabinagar and Gadarwara 800 MW power plants for NTPC."
+   },
+   {
+    "date": "2026-09-29",
+    "what": "Export boiler feed pump package (18 pumps) for the Dangote fertiliser project",
+    "customer": "Dangote Projects Free Zone Enterprise",
+    "value_cr": 118,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "KSB Limited has received a significant export order from Dangote Projects Free Zone Enterprise for supply of Boiler feed pump package."
+   },
+   {
+    "date": "2026-10-16",
+    "what": "Replacement of 7 main injection pumps, delivery by FY2029",
+    "customer": "ONGC",
+    "value_cr": 85,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "KSB Limited has received a significant order from Oil and Natural Gas Corporation Limited (ONGC) for replacement of 7 (seven) main injection pumps."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "15 sets of boiler feed pumps for JSW Salboni supercritical plant, delivery FY2028-29",
+    "customer": "Triveni Turbines / JSW Energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "KSB Limited has received a significant order from Triveni Turbines Limited for supply of Boiler feed pump package to JSW Energy Limited - Salboni Supercritical Power Plant Project."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Major order for Kaiga nuclear Units 5 & 6",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "Major order received for the Kaiga Nuclear Power Plant Units 5 & 6."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Letter of intent for 2,000 solar pumps",
+    "customer": "MSEDCL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Letter of Intent (LOI) received from Maharashtra State Electricity Distribution Company Limited (MSEDCL) for the supply of 2000 solar pumps."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "First localised LUV boiler circulation pump order",
+    "customer": "Gadarwara Power Project",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F015",
+    "quote": "KSB Limited secured its first LUV pumps order for the Gadarwara Power Project."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "HP valves package for NTPC Nabinagar and Gadarwara",
+    "customer": "L&T-MHI Power",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "A breakthrough order secured for the HP Valves package for the Nabinagar and Gadarwara NTPC power projects through L&T-MHI Power."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Shutdown cooling pumps for Kaiga 5 & 6",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Order received for shutdown cooling pumps for the Kaiga Units 5 & 6 Nuclear Project."
+   },
+   {
+    "date": "2026-05-05",
+    "what": "Export petrochemical order for a gas separation unit",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Order secured for a Gas Separation Unit from Kazakhstan."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2859.9,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "We are now YTD September is ₹28,599 million orders on hand."
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-17",
+    "kind": "technology_tie_up",
+    "with": "GIW (KSB group company, USA)",
+    "what": "GIW certified KSB India's foundry to cast white iron and will source mining-pump castings from it.",
+    "opens": "Mining pump components and exports.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have been certified by our company GIW in USA."
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "partnership",
+    "with": "Schneider",
+    "what": "Qualification or trial orders for data-centre pumps.",
+    "opens": "A possible place on a major data-centre OEM's approved vendor list.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have recently also got some qualification or trial orders with Schneider"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity and casting cost inflation after the gas supply disruption. Foundries won 12-15% price increases, while KSB's own price hikes are lagging and project orders are fixed-price. Management expects the margin pressure to last up to Q1 next year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Let's say we give have been given foundries maybe in the range also of 12% to 15%."
+   },
+   {
+    "condition": "NPCIL has relaxed qualification criteria for the new reactor coolant pump tender, opening it to competitors.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But as of today, the conditions of the tender allow a much more relaxed condition of qualification compared to the earlier ones."
+   },
+   {
+    "condition": "A large new build-out of thermal power capacity is driving supercritical pump demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "So, you can see that nearly 43-gigawatt of thermal capacities are going to come up"
+   },
+   {
+    "condition": "Nuclear policy reform (the SHANTI Act) is opening the sector to private participation within a 100 GW by 2047 goal.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And recent policy initiatives if you see SHANTI Act was passed and then recently the rules have been published for comments from the public and the stakeholders."
+   },
+   {
+    "condition": "The Middle East war and tariffs have disrupted exports and shipments.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Yes, the first half has been affected by the geopolitical situation, the war, and especially on the exports."
+   }
+  ],
+  "summary": "KSB's newest growth lines sit next to its core pump business rather than outside it. The largest is localised nuclear primary coolant pumps: a ₹1,235 crore order book that has produced almost no revenue yet because NPCIL's test bed keeps delaying the first pump's 500-hour test. Management sizes nuclear at ₹100-300 crore a year, about 4-11% of current ₹2,849 crore sales, but the next 32-pump tender will be competitive for the first time. Supercritical thermal boiler feed pumps (about ₹200 crore from L&T, plus JSW Salboni and Dangote) and the first localised boiler circulation pump are real orders, though in a market management calls fiercely competitive. Solar pumps are already about 9% of sales (₹245 crore in CY2025) but have stalled in 2026 awaiting KUSUM 2.0, are capped at 10% of revenue and carry lower margins. Smaller new lines are each under 5% of sales today and in most cases at target: firefighting (2-2.5%), marine (₹100 crore aspiration), mining (1%), BP&CL reciprocating pumps (₹40-50 crore target), mechanical seals (₹15 crore) and data centres (unquantified). Earnings are under pressure now: the Q3 operating margin was 11% against a stated 13-14% EBITDA goal, because of fixed-price contracts and commodity inflation. Higher-margin nuclear, export and aftermarket revenue is meant to restore margins but remains unproven.",
+  "nothing_new_because": null
+ }
+}

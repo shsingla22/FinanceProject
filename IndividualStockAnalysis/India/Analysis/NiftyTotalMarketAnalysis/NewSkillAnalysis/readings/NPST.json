@@ -1,0 +1,947 @@
+{
+ "symbol": "NPST",
+ "stamp": "c7915a7405ff8494dd5605eda26657a5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:27",
+ "usage": {
+  "input": 112946,
+  "output": 18277,
+  "seconds": 145
+ },
+ "cost_usd": 0.817324,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 239.0,
+   "sales_prev_ttm_cr": 128.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 68.0,
+   "sales_growth_latest_quarter": 0.44680851063829796,
+   "opm_pct": 24.0,
+   "industry": "Financial Technology (Fintech)",
+   "broad_industry": "Financial Technology (Fintech)",
+   "market_value_rank": 940
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862763",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744226",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651471",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536781",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447676",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855703",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737757",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106440352",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Network People Services Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440368",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Intimation regarding Board review of non-compliance under Regulation 28(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106440569",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106440585",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Receipt of In-Principle Approval for Listing of 14,46,500 Equity Shares Allotted on Preferential Basis from National Stock Exchange of India Limited under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106447685",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'Partnership with Cosmos Co-operative Bank Ltd for Expansion of Digital Payment Acceptance Infrastructure'.",
+    "doc_id": "106450703",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Intimation for Receipt of Listing of 14,46,500 Equity Shares Allotted on Preferential Basis from BSE Limited under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106455884",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \" NPST Raises &#8377;300 Crore from Tata Mutual Fund \".",
+    "doc_id": "106460098",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106466945",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"NPST Unveils Bank-in-a-Box Platform to Digitally Empower Small and Mid-size Banks\".",
+    "doc_id": "106469292",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"NPST Partners with Infinity Infoway to Embed Digital Payments into Identity Cards\".",
+    "doc_id": "106492778",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530776",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Network People Services Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530786",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106532231",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'NPST to Co-host Banking Connect Workshop with NPCI Bharat BillPay Limited in Mumbai, pursuant to Regulation 30 read with Schedule III part A para C of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106546593",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Press Release on UPI Switch Mandate under Bank-in-a-Box Platform.\".",
+    "doc_id": "106559271",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570149",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Cessation — Cessation of Mr Abhishek Mishra as Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106579328",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Securing AI-Powered Risk Management Order from Public Sector Bank\".",
+    "doc_id": "106583984",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 Press Release NPST Wins Three Cooperative Bank Orders for Its Bank-in-a-Box Platform. \".",
+    "doc_id": "106623194",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Network People Services Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645418",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645630",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106645840",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Intimation under Regulation 30 read with Part A, Para C of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106669968",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Network People Services Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737684",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106756190",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation — Resignation of Ms Savita Vashist as Executive Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106756211",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106756251",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106761636",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Confirmation of Dispatch of Notice to the shareholders of the Company",
+    "doc_id": "106771088",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"NPST Wins Best Digital Banking Platform At Global Fintech Awards 2026\".",
+    "doc_id": "106777621",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — General Updates - ESG rating of the Company for the FY 2025-26",
+    "doc_id": "106792180",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Intimation of Contract to Build a Super App for a Leading Telecom Conglomerate's Operations in Sri Lanka pursuant to Regulation 30 read with Schedule III Part A Para C of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106804851",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Network People Services Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855465",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — General Updates - Submission of Annexure to the Intimation dated November 11, 2026 under Regulation 30(6) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\") Investment in NPST Global Solutions LLC, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106861575",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — ' Intimation of receipt of Purchase Order of approximately &#8377;109.26 Crore pursuant to Regulation 30 read with Schedule III, Part A, Para C of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106882707",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Reply to the Exchange's query dated 09.12.2026 regarding increase in trading volume of the Company's security'.",
+    "doc_id": "106883268",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NPST (Network People Services Technologies) sells payment and digital-banking software to banks, cooperative banks, payment aggregators, fintechs, NBFCs, enterprises and India's central payment bodies. Sales over the last four quarters were about ₹239 crore. It reports three verticals. The first is TSP (Technology Service Provider), which sells UPI, IMPS and BBPS switches, banking super-apps and Bank-in-a-Box under licence and SaaS models; management says TSP is now about 80-85% of quarterly revenue. The second is PPaaS (Payments Platform-as-a-Service), pay-per-use merchant acquiring, which management cut back to about 5% of projected revenue. The third is a small AI-based RegTech vertical. International revenue was stated at about 10-12% of consolidated revenue in Q1 FY27, mostly TSP.",
+  "new": [
+   {
+    "name": "International business (Dubai subsidiary, Africa, Sri Lanka)",
+    "kind": "geography",
+    "what": "NPST set up a separate international team and a wholly owned subsidiary, NPST Global Solutions LLC, which operates from Dubai. Through it the company sells its Indian payment stack abroad. The first deal was in Nigeria. In Q1 FY27 international revenue was about 10-12% of consolidated revenue, and the subsidiary's Q2 work was mostly low-margin turnkey orders taken to build credentials. Management calls international the strongest growth lever and says it is in talks in more than 10 countries.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "One Nigeria deal in FY25. The Dubai operation 'just opened' as of November 2025. The subsidiary became revenue-contributing from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 11,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 8.5,
+     "target": "Joint MD: 'around 30% in the next 2 years'; CMD: 'around 2 years from here, we are targeting around 50% from the international business, or maybe more'",
+     "market": "Talks with 10+ countries; 5 to 15 international opportunities in the pipeline (T1)"
+    },
+    "numbers_note": "The 11% share is the midpoint of management's stated 10-12% for Q1 FY27. The capex figure is the USD 1 million optionally convertible debenture investment in the subsidiary approved in November 2026, converted at 85 per US$; the filing excerpt gives no rate. A participant on the Q2 call said Rs 18 crore of the quarter's Rs 28 crore project costs sat in the subsidiary.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The Joint MD targets international at about 30% of revenue in about two years, and the CMD says 50% or more. Both figures are management aspirations against a base of about 10-12% today.",
+    "earnings_effect": "Management says international margins should be 30-40% against 15-20% in India. However, Q2 FY27 subsidiary revenue came at a lower margin because the orders were turnkey and included bought-in licences and OEM products.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For now, if you see the consolidated numbers, we have about 10% to 12% coming in from international."
+     },
+     {
+      "doc": "T2",
+      "quote": "Almost about, I mean, if it is about 15%-20% in India, international will be anywhere above 35%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, indeed we have picked up orders which are turnkey nature, which are where the credentials are set."
+     }
+    ],
+    "watch": "The high margins are not yet visible: current international revenue is low-margin turnkey work, and group EBITDA margin fell to about 24%."
+   },
+   {
+    "name": "Telecom Super App contract in Sri Lanka",
+    "kind": "customer_class",
+    "what": "NPST won a contract to build a Super App for the Sri Lankan operations of a large multi-country telecom group. A letter of intent in Q1 became a confirmed deal in Q2. This is the company's first telecom customer. Management says the opportunity comprises three deals priced on both licence and per-transaction terms, runs for five years, and opens a second, larger opportunity with the same operator.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LOI in Q1 FY27; contract disclosed on 1 October 2026; revenue expected from Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'It will give us great numbers in FY'28 and then substantially the increase will happen in 2029-30.'",
+     "market": null
+    },
+    "numbers_note": "Management calls it 'a multimillion-dollar deal' but gives no figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value is disclosed beyond 'multimillion-dollar'. Management says per-transaction pricing is about 15 times the Indian rate.",
+    "earnings_effect": "Management describes the opportunity as having good ticket size and high margin prospects, with a revenue-sharing structure. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "Network People Services Technologies Limited (NPST) has secured a contract to build a Super App for the Sri Lankan operations of a leading telecom conglomerate with a presence across multiple countries."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is a multimillion-dollar deal for sure."
+     },
+     {
+      "doc": "T1",
+      "quote": "Q4, it will start coming up."
+     }
+    ],
+    "watch": "The deal value is undisclosed and revenue depends on transaction adoption in Sri Lanka, which management itself cannot yet size."
+   },
+   {
+    "name": "Bank-in-a-Box and the centralised switching platform for 300+ cooperative banks",
+    "kind": "product",
+    "what": "Bank-in-a-Box is a hosted, multi-tenant SaaS bundle of NPST's UPI, IMPS, acquiring, RegTech and super-app products for small, mid-size and cooperative banks. It was launched in December 2025. The company has since won a UPI switch mandate and three further cooperative-bank orders, and the Q1 FY27 order book for the product rose about 40%. In Q2 FY27 it received an LOI for a central programme covering 300+ cooperative and rural banks, described as a 'single largest order valued in 10 digits'. In December 2026 it disclosed a ₹109.26 crore purchase order from Sahakar Sarathi for a Centralized Payment Switching Platform. The documents do not explicitly say this purchase order is the same deal as the LOI.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched December 2025. First mandates came in March and May 2026, the 300+ bank LOI in Q2 FY27, and the ₹109.26 crore purchase order on 9 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": 109.26,
+     "capex_cr": null,
+     "target": "Access to '300 plus banks within 18 to 24 months'; nine-month execution; revenue 'from maybe Q4 or Q1 onwards'; five-year deal",
+     "market": "Cooperative-bank universe of '1200 plus banks. In fact, 1800' (T1)"
+    },
+    "numbers_note": "The 40% growth is the rise in the Bank-in-a-Box order book in Q1 FY27, not revenue growth.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹109.26 crore purchase order equals about 46% of trailing sales of ₹239 crore. Spread over the stated five-year deal it is about ₹22 crore a year, roughly 9% of current sales, or about 2.5% of management's ₹850-900 crore FY29 target. Further cross-selling to a 1,200-1,800 bank universe is possible but not sized.",
+    "earnings_effect": "Management describes the revenue model as small ticket, high volume, and improved margin. The structure is implementation plus recurring platform fees.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "has received a Purchase Order of approximately ₹109.26 Crore from Sahakar Sarathi Private Limited (SSPL), for Procurement, Implementation, Operation and Maintenance of the Centralized Payment Switching Platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "This will be built at a central level and it will provide access to 300 plus banks within 18 to 24 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, we are reaping benefit with a single largest order valued in 10 digits."
+     }
+    ],
+    "watch": "Revenue has not started. How the purchase order is phased over nine months of execution and a five-year term is not stated."
+   },
+   {
+    "name": "AI RegTech: Risk Intelligence Decisioning Platform (RIDP)",
+    "kind": "product",
+    "what": "RIDP is an AI-based fraud-prediction and merchant-underwriting platform. It was built over about three years and turned from a product into a separate vertical. It won its first enterprise order from a public sector bank in April 2026 and an order for a fraud tool from a cooperative bank. In Q2 FY27 it had 5 deployments and was under evaluation at 5 banks through proofs of concept.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Investment began about 2.5-3 years ago. It became a separate vertical from Q4 FY25. First public sector bank order came in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'AI-led products in RegTech will begin contributing revenue from FY27.'",
+     "market": "Risk Intelligence Decisioning Platform market '$1.9 B*', CAGR ~32% (P2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives no RegTech revenue figure. On the Q4 FY26 call an analyst read the FY27-29 slide as showing RegTech at a share similar to PPaaS (5-8%), but management did not confirm a number.",
+    "earnings_effect": "Management says RegTech, as an AI-based product, carries higher margin than the domestic TSP business.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "The press release pertains to the Company securing an order from a public sector bank for deployment of its AI-powered Risk Intelligence and Decision Platform (RIDP), a cloud-native solution designed for merchant underwriting and lifecycle risk monitoring across online and POS channels."
+     },
+     {
+      "doc": "P1",
+      "quote": "5 POCs in progress, RIDP under evaluation at 5 banks"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, global play will add margin as well as RegTech, which is AI-based product."
+     }
+    ],
+    "watch": "Revenue is still unquantified, and conversion of the proofs of concept into paid deployments is unproven."
+   },
+   {
+    "name": "DPDP compliance and Compliance-in-a-Box",
+    "kind": "product",
+    "what": "NPST won its first order for compliance with India's DPDP data-protection law from a private sector bank. It is now combining RIDP, enterprise fraud risk management, DPDP, hardware security modules and early-warning signals into one subscription platform called Compliance-in-a-Box. The platform is in a roughly six-month development programme started in Q2 FY27, with commercial launch targeted for 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First DPDP order and Compliance-in-a-Box initiated in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "100+ banks as initial ambition by March 2028; commercial launch in 2027",
+     "market": "1,800+ banks in the addressable market for compliance and security (P1)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A bank-count ambition (100+ by March 2028) is given but no ticket size or revenue, so the band cannot be calculated.",
+    "earnings_effect": "Revenue is planned as implementation, licence and recurring platform fees. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In RegTech, we got our first DPDP order from a private sector bank."
+     },
+     {
+      "doc": "P1",
+      "quote": "Five NPST products unified into a single compliance-and-security platform, with a commercial launch planned for 2027."
+     }
+    ],
+    "watch": "The product is not yet commercially launched, and demand depends on banks' DPDP spending ahead of the May 2027 obligations."
+   },
+   {
+    "name": "Digital Rupee (CBDC) platform",
+    "kind": "product",
+    "what": "NPST added Digital Rupee (CBDC) processing to its TSP stack and won its first CBDC order from a private sector bank in Q2 FY27. This positions it for RBI's wider e-Rupee and cross-border CBDC pilots.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Added to the stack in Q1 FY27; first order in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one order is disclosed and no value is given.",
+    "earnings_effect": "Revenue is licence and implementation. Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we also got our first order in digital currency."
+     },
+     {
+      "doc": "P1",
+      "quote": "First CBDC order won from a private sector bank; positions NPST for RBI's wider e-Rupee and cross-border CBDC pilots."
+     }
+    ],
+    "watch": "Demand depends on how far RBI's e-Rupee pilots expand."
+   },
+   {
+    "name": "Hardware security modules (HSM) for the national payments institution",
+    "kind": "product",
+    "what": "NPST started selling hardware security modules, the hardware that secures payment keys. Its first large licence-plus-annual-maintenance contract was with NPCI, and it received a bulk order from the same body in Q2 FY27. Management says this is a way into a broader security layer for its payment products.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First contract disclosed on the February 2026 call; bulk order in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order values are given.",
+    "earnings_effect": "Not stated. The revenue is described as near-term hardware and implementation.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Bulk order for HSM units from the national payment institution, earned through sustained delivery."
+     },
+     {
+      "doc": "T1",
+      "quote": "Do not want to commit how this will come up, but for sure, this is a learning stage."
+     }
+    ],
+    "watch": "This is hardware resale that management calls a 'learning stage', and it may be lumpy and low margin."
+   },
+   {
+    "name": "Banking Connect (interoperable net banking)",
+    "kind": "product",
+    "what": "Banking Connect is NPST's implementation of NPCI Bharat BillPay's interoperable internet and mobile banking platform. NPST says it was one of the first technology service providers to launch it, had 2 clients live by February 2026, and added B2B payments to it in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched FY26; 2 clients executed by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'it can be as much as 10% to 15% of my TSP business in over a year's time'",
+     "market": "'the scale is 2,000-odd banks right now'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "10-15% of TSP, with TSP at about 80-85% of revenue, would be about 8-13% of sales. Management expects TSP's share to fall to 30-40% by FY29, which would put Banking Connect nearer the lower end.",
+    "earnings_effect": "Management calls it 'very strong subscription-based revenue'. Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "it can be as much as 10% to 15% of my TSP business in over a year's time."
+     },
+     {
+      "doc": "T4",
+      "quote": "and we have already 2 clients executed and a lengthy list lined up."
+     }
+    ],
+    "watch": "No update on Banking Connect revenue or client count has been given since February 2026."
+   },
+   {
+    "name": "Qynx offline QR and soundbox (device-as-a-service)",
+    "kind": "product",
+    "what": "Qynx is an offline payment-acceptance platform that supplies QR codes and soundboxes to banks on a device-as-a-service model. It won a large public sector bank order and a Cosmos Co-operative Bank partnership aimed at 1,500+ cooperative banks. Offline payments grew 60% quarter-on-quarter in Q3 FY26 and the payment-devices order book rose 16% in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Bet on 'about one and a half years' before November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Payment devices market $4 B, CAGR ~12.63% (P2)"
+    },
+    "numbers_note": "The 60% is quarter-on-quarter growth in offline payments in Q3 FY26, not a revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is disclosed.",
+    "earnings_effect": "Not stated. The revenue type is described as small ticket, high volume, SaaS.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "On the other hand, our offline payment have grown by 60% on a quarter"
+     },
+     {
+      "doc": "P2",
+      "quote": "Increased the order book by 16%"
+     }
+    ],
+    "watch": "Rollout through cooperative banks depends on the bank partners deploying the devices."
+   },
+   {
+    "name": "TimePay prepaid (PPI) issuance for ERPs and institutions",
+    "kind": "product",
+    "what": "NPST added prepaid payment instrument issuance through a partner bank to its EVOK platform. It partnered with Infinity Infoway to embed prepaid payments into identity cards for education institutions. The model is per-transaction and B2B, not consumer acquisition.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First ERP order around November 2025; Infinity Infoway partnership January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue targeted for Q1 FY27 (as said in February 2026)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. Management only says revenue per transaction should be 8-9 times UPI's.",
+    "earnings_effect": "Higher revenue per transaction than UPI, according to management. Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I don't think this will be anything less than 8x to 9x versus what we have been generating in UPI."
+     }
+    ],
+    "watch": "The Q1 FY27 revenue target was not mentioned again on the Q1 or Q2 FY27 calls."
+   },
+   {
+    "name": "Credit line on UPI",
+    "kind": "product",
+    "what": "NPST has a live credit-line-on-UPI solution with a bank and is building lending over QR. Management says banks have not adopted it as a revenue model.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched before FY27; part of the FY26 projections.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Digital Lending-UPI market $22 B, CAGR ~192% (P2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No traction or revenue is reported.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Unfortunately, it has remained more like a software than the revenue model getting created by the clients."
+     }
+    ],
+    "watch": "Banks have been slow to adopt it, and management says it is waiting."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-09",
+    "what": "Procurement, implementation, operation and maintenance of a Centralized Payment Switching Platform",
+    "customer": "Sahakar Sarathi Private Limited",
+    "value_cr": 109.26,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "has received a Purchase Order of approximately ₹109.26 Crore from Sahakar Sarathi Private Limited (SSPL), for Procurement, Implementation, Operation and Maintenance of the Centralized Payment Switching Platform."
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Contract to build a Super App for Sri Lankan telecom operations",
+    "customer": "Leading multi-country telecom conglomerate (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F033",
+    "quote": "Network People Services Technologies Limited (NPST) has secured a contract to build a Super App for the Sri Lankan operations of a leading telecom conglomerate with a presence across multiple countries."
+   },
+   {
+    "date": "2026-06-22",
+    "what": "UPI TPAP application on a SaaS model, with NPST as technology service provider",
+    "customer": "Maharatna Public Sector Undertaking (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "our Company has received an order from a Maharatna Public Sector Undertaking for the development and implementation of a UPI Third-Party Application Provider (TPAP) application"
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Bank-in-a-Box orders from three cooperative banks",
+    "customer": "Three cooperative banks",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "has secured orders from three cooperative banks for its Bank-in-a-Box platform, unlocking recurring, multi-year revenue per bank."
+   },
+   {
+    "date": "2026-04-08",
+    "what": "AI-powered merchant underwriting and risk management (RIDP) order",
+    "customer": "Public sector bank (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F019",
+    "quote": "NPST Wins AI-Powered Merchant Underwriting and Risk Management Order from Public Sector Bank."
+   },
+   {
+    "date": "2026-03-17",
+    "what": "UPI switch mandate under Bank-in-a-Box",
+    "customer": "Large cooperative bank (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "NPST Bags UPI Switch Mandate from Large Cooperative Bank Under Bank-in-a-Box Platform"
+   },
+   {
+    "date": null,
+    "what": "Bulk order for hardware security module units (Q2 FY27)",
+    "customer": "National payments institution",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Bulk order for HSM units from the national payment institution, earned through sustained delivery."
+   },
+   {
+    "date": null,
+    "what": "First Digital Rupee (CBDC) order (Q2 FY27)",
+    "customer": "Private sector bank (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "First CBDC order won from a private sector bank; positions NPST for RBI's wider e-Rupee and cross-border CBDC pilots."
+   },
+   {
+    "date": null,
+    "what": "First DPDP compliance order (Q2 FY27)",
+    "customer": "Private sector bank (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "In RegTech, we got our first DPDP order from a private sector bank."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-20",
+    "kind": "partnership",
+    "with": "Cosmos Co-operative Bank Ltd",
+    "what": "Qynx offline QR and soundbox acceptance infrastructure, with NPST managing the full merchant lifecycle",
+    "opens": "Access to more than 1,500 cooperative banks with over 11,000 branches",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "This collaboration will enable more than 1,500 co-operative banks, collectively operating over 11,000 branches, to offer QR code and soundbox-based digital payment acceptance to their customers without the need to develop or maintain their own digital backend infrastructure."
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "partnership",
+    "with": "Infinity Infoway Ltd",
+    "what": "TimePay prepaid card embedded in ERP-linked identity cards",
+    "opens": "Prepaid payments in education institutions through an ERP partner",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "today announced a strategic partnership with Infinity Infoway Ltd to enable identity-linked digital payments through an embedded, ERP-integrated platform."
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "partnership",
+    "with": "NPCI Bharat BillPay Limited (NBBL)",
+    "what": "Co-hosting a Banking Connect workshop for banks",
+    "opens": "Wider bank adoption of Banking Connect within Bank-in-a-Box",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "will be co-hosting a Banking Connect Workshop in Mumbai in partnership with NPCI Bharat BillPay Limited (NBBL)."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Partner bank (unnamed)",
+    "what": "Prepaid payment instrument issuance added to EVOK through a partner bank",
+    "opens": "Prepaid issuance business on a per-transaction model",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have added PPI through our partner bank and cracked our first use case with an ERP solution provider."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A possible merchant discount rate (MDR) on large-merchant UPI transactions has been delayed with no new date. Management says it would lift its projections but will not quantify the effect.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, I can assure you that once everything is done and the phase is complete, then for sure, it will have an impact, a positive and an upward impact then what we have given you in projection."
+   },
+   {
+    "condition": "DPDP data-protection obligations take full effect in May 2027, creating compliance demand from banks.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Full obligations from May 2027"
+   },
+   {
+    "condition": "Regulatory and bank concern over fraud and money-mule accounts is driving demand for fraud and risk tools.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Along with DPDP, there are so many concerns raised around fraud, around money mule, so many issues happening in market."
+   },
+   {
+    "condition": "AI-driven development is cutting delivery time across the industry, which management expects to push prices down.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There will always be competitors doing it in five days."
+   },
+   {
+    "condition": "Customers' reduced capacity to pay and a shift in merchants from aggregators to banks hurt the payment-platform (PPaaS) business, which was cut to about 5% of projections.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "This is majorly due to reduced paying capacity for our customer and a shift in merchant profile towards banks than the aggregator."
+   }
+  ],
+  "summary": "NPST spent FY26 moving from a high-margin payment-platform business, which collapsed in FY25, to lower-margin TSP software. Several genuinely new lines have come out of that shift. The largest new items are the international business and the Bank-in-a-Box programme. International is about 10-12% of revenue, with a Dubai subsidiary and a Sri Lankan telecom Super App deal that is the company's first telecom customer. Bank-in-a-Box includes a ₹109.26 crore centralised switching order disclosed in December 2026, equal to about 46% of trailing sales of ₹239 crore, and an LOI covering 300+ cooperative banks. Smaller first-order products are the AI RegTech platform (RIDP), a first DPDP order leading to a Compliance-in-a-Box launch in 2027, a first CBDC order, HSM hardware for the national payments body, Banking Connect, and prepaid issuance. None of these yet has a disclosed revenue figure. Management targets international at 30-50% of revenue within about two years at 30-40% margins, and keeps its FY27 revenue guidance of about ₹342 crore, which requires a much larger second half than the first half's ₹134 crore of total income. Margins have moved the other way: the FY27 EBITDA guidance fell from 30% on the Q1 call to about 25% on the Q2 call. The Q2 EBITDA margin was 23.6% against 29.2% a year earlier, because international work so far is low-margin turnkey resale. What remains unproven is when these orders become revenue, whether the promised international and RegTech margins appear, and when the long-promised acquisitions funded by the ₹300 crore raise will happen.",
+  "nothing_new_because": null
+ }
+}

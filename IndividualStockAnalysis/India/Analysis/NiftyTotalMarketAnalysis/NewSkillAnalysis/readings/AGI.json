@@ -1,0 +1,665 @@
+{
+ "symbol": "AGI",
+ "stamp": "861b4d9bb352f5b21f4ce23cea315015",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:53:46",
+ "usage": {
+  "input": 54167,
+  "output": 9637,
+  "seconds": 76
+ },
+ "cost_usd": 0.409408,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2816.0,
+   "sales_prev_ttm_cr": 2653.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 655.0,
+   "sales_growth_latest_quarter": 0.08803986710963452,
+   "opm_pct": 22.0,
+   "industry": "Packaging",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 817
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519007",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832974",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106714392",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — AGI Greenpac Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510257",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Appointment of Mr. Dushyant Kumar as Chief Operating Officer (COO) CAN Business Division of the Company, to be designated as Senior Management Personnel.",
+    "doc_id": "106510258",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Appointment of Mr. Chandan Kumar Jha as Chief Executive Officer - Plastek Division of the Company, to be designated as Senior Management Personnel.",
+    "doc_id": "106510259",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Diversification of Company s business operations by entering into retail business segment.",
+    "doc_id": "106510260",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Alteration in the main object clause of the Memorandum of Association of the Company.",
+    "doc_id": "106510261",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Issuance of the Postal Ballot Notice for seeking approval of the members with respect to the alteration in the main object clause of the Memorandum of Association of the Company.",
+    "doc_id": "106510262",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — supersession of the earlier resolution passed by the Board with respect to investments in Madoverbuilding AI Private Limited ( MOB AI ), the Board has now approved the acquisition of 19.75% instead of 25% of the paid-up share capital of MOB AI, as previously disclosed to the stock exchange vide the Company s letter dated 30th May 2025.",
+    "doc_id": "106510263",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr Dushyant Kumar as Other of the company w.e.f. February 01, 2026.",
+    "doc_id": "106510270",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr Chandan Jha as Other of the company w.e.f. January 29, 2026.",
+    "doc_id": "106510271",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — regarding update on investment in Madoverbuilding AI Private Limited.",
+    "doc_id": "106510280",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Resignation — Resignation of Mr. G L Sultania as Non- Executive Director of the company w.e.f. April 28, 2026.",
+    "doc_id": "106595511",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106595562",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — completion of second tranche investment in Madoverbuilding AI Private Limited.",
+    "doc_id": "106596864",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — AGI Greenpac Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601552",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — appointment of Mr. Ram Babu Kabra (DIN: 00021886) as an Additional Director in the category of Non-Executive Non-Independent Director of the Company w.e.f. 28th April, 2026, subject to approval of the Members of the Company.",
+    "doc_id": "106601554",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — recommendation for the appointment of Mr. Sushil Kumar Roongta (DIN: 00309302), aged 75 years, as a Non&#8209;Executive Independent Director of the Company for a term of five consecutive years commencing from 1 July 2026, for approval of the Members of the Company.",
+    "doc_id": "106601555",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Re-appointment of Mr. Sandip Somany (00053597) as the Chairman and Managing Director of the Company for a further period of five consecutive years with effect from 1st December, 2026, subject to approval of the Members of the Company.",
+    "doc_id": "106601556",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — appointment of Mr. Abhijeet Srivastava as Vice President - CMD Office of the Company, based on the recommendation of the Nomination and Remuneration Committee, to be Designated as Senior Management Personnel w.e.f. 1st May, 2026.",
+    "doc_id": "106601557",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — declaration on Auditors Report with unmodified opinion under Regulation 33(3)(d) of the Listing Regulations with respect to Standalone and Consolidated Audited Financial Results for the quarter and year ended 31st March, 2026",
+    "doc_id": "106601558",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — appointment of M/s. Protiviti India Member Private Limited as Internal Auditors of the Company for the financial year 2026-27.",
+    "doc_id": "106601667",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — appointment of Mr. Ram Babu Kabra (DIN: 00021886) as an Additional Director in the category of Non-Executive Non-Independent Director of the Company w.e.f. 28th April, 2026, subject to approval of the Members of the Company.",
+    "doc_id": "106601668",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — recommendation for the appointment of Mr. Sushil Kumar Roongta (DIN: 00309302), aged 75 years, as a Non&#8209;Executive Independent Director of the Company for a term of five consecutive years commencing from 1 July 2026, for approval of the Members of the Company.",
+    "doc_id": "106601669",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — Appointment of Mr Sandip Somany as Chairman & Managing Director of the company for a period of five years w.e.f. December 01, 2026, subject to approval of the Members.",
+    "doc_id": "106601670",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — Appointment of Mr Abhijeet Srivastava as Other of the company w.e.f. May 01, 2026.",
+    "doc_id": "106601671",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"AGI Greenpac Announces Groundbreaking Ceremony for &#8377;1,000 Crore Aluminium Can Manufacturing Plant in Hathras, Uttar Pradesh\".",
+    "doc_id": "106609409",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — appointment of Senior Management Personnel.",
+    "doc_id": "106609848",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Mr Prem Viswanathan as Senior Management Personnel of the company w.e.f. May 06, 2026.",
+    "doc_id": "106609861",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106613624",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — the Letter sent to Shareholders regarding Transfer of Equity Shares to the Investor Education and Protection Fund ( IEPF ) Authority",
+    "doc_id": "106677304",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — AGI Greenpac Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106714185",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026 that based on the recommendation of the Nomination & Remuneration Committee, the Board of Directors has recommended to the shareholders for their approval, to appoint Mr. Shashvat Somany (DIN: 10058462) as a Director, and further as the Joint Managing Director of the Company (designated as a Whole-time Key Managerial Personnel), liable to retire by ro",
+    "doc_id": "106714186",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026 that based on the recommendation of the Nomination & Remuneration Committee, the Board of Directors has recommended to the shareholders for their approval, to appoint Mr. Shashvat Somany (DIN: 10058462) as a Director, and further as the Joint Managing Director of the Company (designated as a Whole-time Key Managerial Personnel), liable to retire by ro",
+    "doc_id": "106714187",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026 that consequent to the approval of the shareholders for the appointment of Mr. Shashvat Somany as a Director of the Company, he will cease to be a Senior Management Personnel of the Company with effect from 1st October, 2026.",
+    "doc_id": "106714188",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026 pertaining to revision in the AGM Notice",
+    "doc_id": "106714189",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Outcome of Board Meeting held on July 28, 2026 that based on the recommendation of the Nomination & Remuneration Committee, the Board of Directors has recommended to the shareholders for their approval, to appoint Mr. Shashvat Somany (DIN: 10058462) as a Director, and further as the Joint Managing Director of the Company (designated as a Whole-time Key Managerial Personnel), liable to retire by ro",
+    "doc_id": "106714222",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Outcome of Board Meeting held on July 28, 2026 that based on the recommendation of the Nomination & Remuneration Committee, the Board of Directors has recommended to the shareholders for their approval, to appoint Mr. Shashvat Somany (DIN: 10058462) as a Director, and further as the Joint Managing Director of the Company (designated as a Whole-time Key Managerial Personnel), liable to retire by ro",
+    "doc_id": "106714223",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Cessation — Outcome of Board Meeting held on July 28, 2026 that consequent to the approval of the shareholders for the appointment of Mr. Shashvat Somany as a Director of the Company, he will cease to be a Senior Management Personnel of the Company with effect from 1st October, 2026",
+    "doc_id": "106714224",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"AGI Greenpac Delivers Strong Q1 FY27: Revenue Grows 14% to &#8377;785 Crore, Net Profit Up 12% to &#8377;99 Crore\".",
+    "doc_id": "106714247",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"AGI Greenpac Limited recommends appointment of Mr. Shashvat Somany as Joint Managing Director\".",
+    "doc_id": "106714398",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106752833",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Communication To Shareholders For Annual Report Web-Link",
+    "doc_id": "106762828",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting (BRSR)",
+    "doc_id": "106762851",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Deduction Of Tax At Source On Dividend - Shareholders Communication.",
+    "doc_id": "106762891",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106781706",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789940",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Ms Shaili Tyagi as Chief Human Resources Officer of the company w.e.f. October 12, 2026.",
+    "doc_id": "106814518",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106814519",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — AGI Greenpac Limited has submitted to the Exchange, the un-audited standalone and consolidated financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106832763",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106862062",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AGI Greenpac makes rigid packaging, mainly glass containers. It sells them to beverage, liquor, beer, wine, pharmaceutical, cosmetics, food and FMCG brands from three glass plants in Telangana with 2,100 tonnes per day of glass capacity. Glass containers were 91% of packaging product revenue in FY26, with the rest from security caps and closures (1,154 million pieces a year) and PET/plastic bottles (about 12,000 tonnes a year). By the company's FY26 revenue-mix chart, alcoholic beverages took the largest part of glass container sales, roughly 75%, followed by food and beverages and pharmaceuticals. Value-added products made up about 25% of revenue in FY26. In the latest quarter (Q2 FY27) consolidated revenue was ₹655 crore, up 9.0% year on year, but EBITDA excluding other income fell 4.9% to ₹142 crore. That is a 21.7% margin, below the company's stated 24–25% guidance.",
+  "new": [
+   {
+    "name": "Aluminium beverage cans (Hathras, Uttar Pradesh)",
+    "kind": "business_line",
+    "what": "The company is entering aluminium beverage cans, a packaging format it does not make today. The planned annual capacity is 1.6 billion cans. In January 2026 management said equipment negotiations were complete and the government was in the process of releasing the land. In May 2026 the company announced the groundbreaking of a ₹1,000 crore can plant in Hathras, Uttar Pradesh. The business is meant to sit alongside its glass sales to alcohol and food-and-beverage customers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Foray announced in 2025 (growth-journey slide); groundbreaking ceremony announced 5 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "annual capacity of 1.6 billion cans",
+     "market": null
+    },
+    "numbers_note": "The ₹1,000 crore is the plant size given in the press release title. In January 2026 the CFO said total spend on both greenfield projects would be about ₹1,100–1,200 crore in FY27, with the remainder in FY28 'more on the CAN side'. Equipment lead time is 11–12 months. No revenue target or commissioning date for cans is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a capacity of 1.6 billion cans and a ₹1,000 crore investment. They give no revenue, price per can or start date, so the business cannot be sized against trailing sales of ₹2,816 crore.",
+    "earnings_effect": "Not stated for cans specifically. This is an investment phase funded mainly by debt, with a QIP enabling resolution in place. Management said 'if we do not raise equity, there will be little bit of leverage.'",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In parallel, our strategic entry into the aluminum beverage can segment remains on schedule. Equipment procurement is in final stages for the annual capacity of 1.6 billion cans."
+     },
+     {
+      "doc": "T1",
+      "quote": "The CAN project, land has been identified. Government is in a process of releasing that land as per our information."
+     },
+     {
+      "doc": "F025",
+      "quote": "AGI Greenpac Announces Groundbreaking Ceremony for ₹1,000 Crore Aluminium Can Manufacturing Plant in Hathras, Uttar Pradesh"
+     }
+    ],
+    "watch": "There is no stated revenue, margin or start date, and this is a new technology for the company. Execution, ramp-up and the funding mix (debt or equity dilution) are all unproven."
+   },
+   {
+    "name": "500 TPD greenfield container glass plant in Madhya Pradesh (Gwalior)",
+    "kind": "capacity",
+    "what": "This is a fourth glass plant of 500 tonnes per day in Madhya Pradesh. It would raise glass capacity from 2,100 to 2,600 tonnes per day, about 25% more, and is aimed at North and Central India, where the company has no plant today. Land has been acquired, civil work is under way and letters of credit for equipment have been opened. Commissioning is targeted for March 2027, with management allowing 'one quarter here and there' to stabilise the plant.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in 2025 (growth-journey slide); land acquisition completed by January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 15% to 17% growth happening in FY27-28 which is purely coming from the incremental capacity from the new plant",
+     "market": null
+    },
+    "numbers_note": "No separate capex figure is given for this plant. The CFO gave a combined ₹1,100–1,200 crore spend in FY27 for both greenfield projects, and about ₹60–70 crore had been spent on land and studies by January 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects 15–17% revenue growth in FY28 from this plant alone. Applied to trailing sales of ₹2,816 crore, that is roughly ₹420–480 crore, or about 13–15% of the enlarged sales. Capacity rises about 25%, from 2,100 to 2,600 TPD.",
+    "earnings_effect": "Management says EBITDA margins will stay 'in the same band' (24–25%) after the plant starts. The plant is funded largely by new debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Scheduled for commissioning in March 2027, the 500 tons per day facility is expected to increase our glass container capacity by approximately 25% and significantly strengthen our footprints across key consumption markets, particularly in north of India."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we expect around 15% to 17% growth happening in FY27-28 which is purely coming from the incremental capacity from the new plant."
+     }
+    ],
+    "watch": "Greenfield ramp-up and quality stabilisation could slip by a quarter or more. Q2 FY27 margins were already below guidance, at 21.7%."
+   },
+   {
+    "name": "Specialty glass (cosmetics, perfumery, pharma) capacity expansion to 200 TPD",
+    "kind": "product",
+    "what": "Specialty glass for perfumery, cosmetics and pharmaceuticals began in 2023 and is growing faster than the core business. Q3 FY26 volumes rose more than 13% year on year, and realisations rose about ₹6,800 per tonne. Capacity was being expanded to 200 TPD by March 2026, and the latest presentation lists a 200 TPD specialty facility at Bhongir. Management describes this segment as carrying higher margins.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ventured into specialty glass in 2023 (growth-journey slide); expansion to 200 TPD targeted for March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 13,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 7% to 10% on the specialty glass (FY27 volume growth)",
+     "market": null
+    },
+    "numbers_note": "The 13% growth is volume growth for Q3 FY26 against Q3 FY25. Specialty glass revenue is not disclosed separately. The broader 'value-added products' group, which includes premium alcobev and caps, was about 25% of FY26 revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Specialty capacity of 200 TPD is about 9.5% of 2,100 TPD total glass capacity, or about 7.7% of 2,600 TPD after the greenfield plant. Higher realisations could lift its value share, but no revenue is stated.",
+    "earnings_effect": "Higher margin than the commercial glass business. Management puts the specialty EBITDA margin at about 25–26%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Turning to the Specialty Glass Business, sales volume was largely flat compared to Q2 FY26, but up more than 13% over Q3 FY25."
+     },
+     {
+      "doc": "T1",
+      "quote": "In specialty glass, the capacity expansion to 200 tons per day is progressing as planned and remain on track for completion by March 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "I can say it is close to around 25% to 26% number in this specialty glass."
+     }
+    ],
+    "watch": "Specialty utilisation was about 85%, and US tariffs and rupee moves were cited as pressures on export-linked demand."
+   },
+   {
+    "name": "Retail / end-to-end filled-product service for brand owners",
+    "kind": "business_line",
+    "what": "In January 2026 the board approved diversifying into a retail business segment and changing the main object clause of its Memorandum of Association, which went to shareholders by postal ballot. Management describes the plan as supplying brand owners with filled products, such as diffusers or perfumes, in its own glass bottles. Filling would be outsourced to panel manufacturers, and the company would act as an OEM supplier rather than build its own brands. The stated aim is to deal with brand owners directly and bypass contract manufacturers when selling glass.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 28 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, investment or target for this service. Management calls it a support activity for selling glass.",
+    "earnings_effect": "Uncertain. Management said 'we may be able to get some good margins or it can be just a service so that we are able to sell our glass properly'. No marketing spend is planned because no brands are being built.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "Diversification of Company s business operations by entering into retail business segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not saying that we are going to build a brand with that, but we are going to serve as an OEM to the brand owners so that they do not have to go anywhere."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are going to outsource that activity to get it filled from them and then serve our customers to them."
+     }
+    ],
+    "watch": "The business model, its margins and customer take-up are undefined, and it is not mentioned in the later presentations."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-22",
+    "kind": "acquisition",
+    "with": "Madoverbuilding AI Private Limited (MOB AI)",
+    "what": "Completed a second-tranche investment, taking the company's stake to 19.75% on a fully diluted basis. The target stake was revised down from 25% in January 2026.",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Consequent to the completion of the Tranche 2 Investment, the Company holds an aggregate of 19.75% of the paid-up share capital of MOB (on fully diluted basis)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Pricing contracts pass raw material cost changes through to customers with a one-quarter lag. Container glass realisations fell about ₹1,200 per tonne year on year in Q3 FY26, which holds back value growth even as volumes grow.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "These variations are primarily due to the regular adjustment built into our contracts with the liquor customers and other customers where pricing is reviewed in line with the key raw material cost movement typically flowing through the one-quarter lag."
+   },
+   {
+    "condition": "Conflict in West Asia raised energy and raw material costs in Q1 FY27 and weighed on margins. The Q2 FY27 EBITDA margin fell to 21.7% from 24.9% a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "regional escalations in West Asia put pressure on energy and raw material costs during the quarter—temporarily weighing on margins"
+   },
+   {
+    "condition": "Extended rains and a cold winter held back beer demand in Q3 FY26, and customers deferred deliveries. Management called this temporary.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Overall volume in commercial glass business were subdued this quarter, particularly in the beer segment due to seasonal factor and temporary deferment of deliveries by the customer on account of weather-related considerations."
+   },
+   {
+    "condition": "Tariffs imposed by the United States are having knock-on effects on the industry, including specialty glass.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But yes, the tariffs which has been imposed in USA, they have the rippling effect somewhere to the industry."
+   },
+   {
+    "condition": "No anti-dumping duty was imposed on soda ash, a key raw material, and management says soda ash prices have stabilised.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But they have lost the anti-dumping duty and there is no anti-dumping duty."
+   }
+  ],
+  "summary": "AGI Greenpac is a glass packaging maker, and most of what is new is more capacity rather than a new business. The exception is aluminium beverage cans, a new-to-company line: a ₹1,000 crore, 1.6 billion-can plant in Hathras broke ground in May 2026, but the documents give no revenue target or start date, so its eventual size against trailing sales of ₹2,816 crore cannot be judged. The biggest quantified driver is a 500 TPD greenfield glass plant in Madhya Pradesh due in March 2027. It adds about 25% capacity, and management guides to 15–17% revenue growth in FY28 from it, roughly ₹420–480 crore on today's base, at margins it says will stay in the 24–25% band. Specialty glass for cosmetics, perfumery and pharma is the fastest-growing existing line: Q3 FY26 volumes rose over 13% year on year, EBITDA margins are about 25–26%, and capacity is now 200 TPD. A board-approved move into a 'retail' filled-product OEM service is only an idea so far, with no figures. Against this, the latest quarter showed revenue up 9% but EBITDA down 4.9% and a 21.7% margin, below guidance, after energy cost pressure from West Asia. The two greenfield projects require about ₹1,100–1,200 crore of spend in FY27, funded by debt and possibly a QIP.",
+  "nothing_new_because": null
+ }
+}

@@ -173,7 +173,7 @@ From the documents:
 - *call of 29 Jan 2026* — “Another significant development in Q3 was the Honorable Supreme Court's landmark clarification on GST for co-living, PGs, and hostel residential leases.”
 - *call of 30 Apr 2026* — “AI, I think, is a game changer and it is an opportunity, it is a threat, it has to be embraced, that's our view.”
 
-**Across the industry** (IT Enabled Services): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (IT Enabled Services): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

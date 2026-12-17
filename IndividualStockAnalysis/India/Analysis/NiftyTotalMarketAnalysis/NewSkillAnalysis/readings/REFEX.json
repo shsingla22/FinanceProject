@@ -1,0 +1,1143 @@
+{
+ "symbol": "REFEX",
+ "stamp": "77f56864d22e44950c076de79e4b7bb4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:19",
+ "usage": {
+  "input": 165992,
+  "output": 14498,
+  "seconds": 116
+ },
+ "cost_usd": 0.953928,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3187.0,
+   "sales_prev_ttm_cr": 2047.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 761.0,
+   "sales_growth_latest_quarter": 0.8337349397590361,
+   "opm_pct": 13.0,
+   "industry": "Waste Management",
+   "broad_industry": "Other Utilities",
+   "market_value_rank": 922
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 3 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839718",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725127",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652810",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508190",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437773",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831981",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715568",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Bagging of Order for Transportation of Pond Ash",
+    "doc_id": "106441592",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Bagging of Order for Transportation of Pond / fly ash",
+    "doc_id": "106443728",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Appointment — Disclosure under Regulation 30 of SEBI(LODR) Regulations, 2015 - Appointment of Mr. Gautam Jain as Sr. Vice President - Investor Relations in the category of ''Senior Management Personnel'' (SMP).",
+    "doc_id": "106447656",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Acquisition — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Intimation of acquisition of Refex Engineering Products Private Limited by Venwind Refex Power Limited, as a step-down subsidiary of Refex Industries Limited.",
+    "doc_id": "106451586",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Incorporation — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 - Incorporation of Venwind Refex Projects Limited, as a wholly-owned subsidiary of Venwind Refex Power Limited, a subsidiary of Refex Industries Limited, thereby making it a step-down subsidiary Company of Refex Industries Limited.",
+    "doc_id": "106454219",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 - Bagging of Order for Excavation, Loading and Transportation of Pond Ash / Bottom Ash",
+    "doc_id": "106456004",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — Disclosure under Regulation 30 0f SEBI (LODR) Regulations 2015 - The Company has received the order from Joint Commissioner, CGST Raipur Commissionerate for the FY 2018-19 & FY 2019-20 for the Tax and Penalty",
+    "doc_id": "106456956",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 - Bagging of Order for Transportation of Pond Ash to NHAI Road Projects",
+    "doc_id": "106457453",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 - Bagging of Order Transportation of Pond ash to NHAI Road Projects",
+    "doc_id": "106458108",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Milestone unlocked at Venwind Refex Power Limited, a subsidiary, get its Wind Turbine Generator includes in RLMM (Approved List of Models and Manufacturer - Wind) by MNRE",
+    "doc_id": "106459157",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Rumour Verification - Regulation 30(11) — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Clarification to a reported event or information circulated in the electronic/ social media in connection with search operation conducted by the Income-Tax Department",
+    "doc_id": "106466885",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - We hereby inform that the Search Operations initiated by the Income-Tax Department have been concluded on December 13 , 2025. No adverse remarks have been issued by the IT Department. The Media posts were merely speculative and rumors.",
+    "doc_id": "106467887",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Imposition of penalty on Promoter, Chairman & Managing Director by SEBI in alleged insider trading matter.",
+    "doc_id": "106467889",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Intimation of ESG Rating by NSE Sustainability Ratings & Analytics Limited (an NSE group company)",
+    "doc_id": "106468477",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirement) Regulations 2015 - The Company has received the order from Assistant Commissioner CGST & Central Excise, Raipur for the FY 2021-22 for Tax and Penalty",
+    "doc_id": "106469440",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Bagging of Order for Transportation of Pond ash to NHAI Road Projects",
+    "doc_id": "106469977",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Bagging of Order for Supply of Wind Turbine Generator by Venwind Refex Power Limited, subsidiary of Refex Industries Limited",
+    "doc_id": "106471697",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - The Company received order from Deputy Commissioner State Tax, Jodhpur, Rajasthan for FY 2018-19 for Tax, Internet and Penalty.",
+    "doc_id": "106472772",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr Harshvardhan Dugar as Senior Vice President - Business Development in the category of Senior Management Personnel of the company",
+    "doc_id": "106481717",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Corrigendum to Disclosure dated December 29, 2025 Appointment of Senior Managerial Personnel",
+    "doc_id": "106482377",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Cessation — Cessation of Mr. Gagan Bihari Pattnaik as Vice-President (ESG & Sustainability), in the category of senior managerial person .w.e.f. December 29, 2025.",
+    "doc_id": "106482653",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Bagging of Order for Transportation of Pond Ash to NHAI Road Projects",
+    "doc_id": "106490145",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations 2015 - Bagging of Order for Transportation of Pond Ash to NHAI Road Projects",
+    "doc_id": "106491291",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 and 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ('SEBI Listing Regulations') - Outcome of the meeting of the Board of Directors held on January 21, 2026",
+    "doc_id": "106503159",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 and 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ('SEBI Listing Regulations') - Outcome of the meeting of the Board of Directors held on January 21, 2026",
+    "doc_id": "106503161",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Other Restructuring — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended SEBI Listing Regulations) - Discontinuation of Refrigerant Gas Business Segment",
+    "doc_id": "106503164",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — Media Release on Un-audited Financial Results for the 3rd Quarter and Nine Months ended December 31, 2025",
+    "doc_id": "106503606",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of Order for Material Handling and Transit Operations for Bulk Commodity Material",
+    "doc_id": "106537826",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11) - Clarification on Speculative News / Rumors in respect of Search Operations at Refex Group by the Income-Tax Department",
+    "doc_id": "106539757",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations 2015 - Stay on recovery of penalty under the order passed by Securities and Exchange Board of India on December 12, 2025 by Securities Appellate Tribunal",
+    "doc_id": "106539758",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — engagement of MUFG Intime India Pvt Ltd. as Investor Relations Agency",
+    "doc_id": "106555042",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Disclosure under Regulation 30 and other applicable regulations of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, - Receipt of Observation Letters from the Stock Exchanges for the proposed Composite Scheme",
+    "doc_id": "106559068",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Outcome of Board Meeting held on March 26, 2026.",
+    "doc_id": "106569375",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) Filing of Company Application for Composite Scheme of Amalgamation and Arrangement before Hon ble NCLT",
+    "doc_id": "106571130",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 - Acquisition of equity shares in Venwind Refex Power Limited, a subsidiary, pursuant to conversion of Optional Convertible Debentures",
+    "doc_id": "106574991",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 - Bagging of Order by Refex Industries Limited for supply of Bulk Industrial Commodity",
+    "doc_id": "106582011",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Acquisition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Redemption of Optional Convertible Debentures and acquisition of equity shares pursuant to conversion of loan",
+    "doc_id": "106584125",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Bagging of order by Refex Industries Limited for transportation of pond ash to NHAI PWD Road Construction Sites",
+    "doc_id": "106591439",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Bagging of order by Refex Industries Limited for transportation of Pond Ash to NHAI PWD Road construction sites",
+    "doc_id": "106593997",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Acquisition of equity shares in Venwind Refex Power Limited, a Subsidiary Company, pursuant to Rights Issue.",
+    "doc_id": "106600578",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Order of Hon ble Madras High Court Quashing Income Tax Demand of &#8377;3,567.22 lakh for AY 2016 17.",
+    "doc_id": "106603161",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates - Order of Hon ble Madras High Court Quashing Income Tax Demand of &#8377;3,567.22 lakh for AY 2016 17",
+    "doc_id": "106603266",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Forfeiture — Intimation of Lapse & Forfeiture of Convertible Warrants Issued Under SEBI (Issue Of Capital And Disclosure Requirements) Regulations, 2018",
+    "doc_id": "106612949",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015- Bagging of order for supply of Bulk Industrial Commodity",
+    "doc_id": "106620987",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of Order for Logistics and material handling services in the infrastructure and mining sector.",
+    "doc_id": "106631260",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of the Board of Directors held on May 26, 2026: Approval of Audited Financial Results for Q4 & FY 2026, both on standalone and consolidated basis; recommendation of dividend @ 50%, i.e.; ?1/- per equity share of face value of ?2/- each.",
+    "doc_id": "106640981",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Media Release on Audited Financial Results for the 4th Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106641251",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release (Revised) — a revised press release dated May 26, 2026, titled \"Revised Media Release on Audited Financial Results for the Fourth Quarter and FinancialYear Ended March 31, 2026\".",
+    "doc_id": "106641983",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Awarding of order(s)/contract(s) — Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015- Bagging of Order for excavation, loading and transportation of pond ash to open cast mines/stone quarries/NHAI project sites.",
+    "doc_id": "106646767",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Order of Joint Commissioner (Appeals), Central GST (Appeals), Raipur, Chhattisgarh ( AppellateAuthority ) Quashing of GST Demand of Rs. 35,29,002/- for FY 2021 22",
+    "doc_id": "106653490",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Bagging of order for Transportation of pond ash to NHAI Road Projects",
+    "doc_id": "106668776",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) regarding the order passed by Hon'ble NCLT in connection with the Composite Scheme of Amalgamation and Arrangement for convening of meeting",
+    "doc_id": "106673279",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Bagging of Order for Transportation of ash to construction site of road projects of NHAI and other Central or State Government Road construction department / Authority / PMGSY Road Projects",
+    "doc_id": "106676320",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of Board of Directors of Refex Industries Limited held on June 30,2026",
+    "doc_id": "106680946",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Notice of Court Convened meeting of Secured Creditors of Refex Industries Limited to be held on Wednesday, August 05, 2026 at 11:30 AM as per the order of Hon'ble National Company Law Tribunal, Chennai Bench",
+    "doc_id": "106685873",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Notice of Court Convened meeting of Unsecured Creditors of Refex Industries Limited to be held on Wednesday, August 05, 2026 at 12:00 PM as per the order of Hon'ble National Company Law Tribunal, Chennai Bench",
+    "doc_id": "106685874",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags order for Ash Transportation for the construction site of road projects of NHAI and other Central or State Government Road construction department / Authority / PMGSY Road Project",
+    "doc_id": "106689172",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — Business Responsibility and Sustainability Report (BRSR) of Refex Industries Limited Industries Limited for FY 2025-26",
+    "doc_id": "106691124",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting of Refex Industries Limited held on July 29, 2026, inter-alia considered and approved the un-audited financial results for the 1st Quarter ended June 30, 2026 of the Financial Year 26 -27",
+    "doc_id": "106715037",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Cessation — Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 - Re-classification of Senior Managerial Personnel of the Company w.e.f. August 01, 2026",
+    "doc_id": "106715091",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a media release dated July 29, 2026, titled \"Media Release on the un-audited Financial Results for the 1st Quarter ended June 30, 2026 for FY27.\".",
+    "doc_id": "106715460",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags order for Rate Contract for Ash Transportation to Road Construction Sites",
+    "doc_id": "106717318",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags order for Rate Contract for Ash Transportation to Road Construction Sites.",
+    "doc_id": "106743832",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags order for Rate Contract for Ash Transportation to Road Construction Sites.",
+    "doc_id": "106748030",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags order for Rate contract for Transportation of Ash",
+    "doc_id": "106748376",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Appointment — Disclosure under Regulation 30 of SEBI(LODR) Regulations, 2015 - Appointment/Designation of Mr. Anil S Kulkarni, Chief Business Officer(RMC Division) in the category of ''Senior Management Personnel'' (SMP).",
+    "doc_id": "106753510",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Appointment — Disclosure under Regulation 30 of SEBI(LODR) Regulations, 2015 - Appointment/Designation of Mr. Prasad Jakkaraju, Vice President (ESG) in the category of ''Senior Management Personnel'' (SMP).",
+    "doc_id": "106753511",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags contract for loading, transportation and excavation of Fly ash",
+    "doc_id": "106754768",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags contract for lifting of 10 MT of Pond Ash and Fly Ash",
+    "doc_id": "106785327",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Bagging/Receiving of orders/contracts — Clarification to the prior intimation dated September 19,2026 for bagging of contract for lifting of 10 lakh Metric Tons of Pond Ash and Fly Ash by Refex Industries Limited",
+    "doc_id": "106785546",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Operations of Ready-Mix Concrete (RMC) Business under the Coal & Ash Handling Business Unit of Refex Industries Limited",
+    "doc_id": "106793417",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Order received from the Commissioner of Income Tax (Appeals), Chennai-20",
+    "doc_id": "106818518",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Receipt of Order-in-Appeal from the Office of the Commissioner (Appeals), CGST & CentralExcise, Bhopal",
+    "doc_id": "106818567",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited (RIL) bags a rate contract for transportation of ash from one of the Maharatna Company under the Ministry of Power",
+    "doc_id": "106821001",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags a slab wise rate contract for ash transportation from one of the Maharatna Companies under the Ministry of Power",
+    "doc_id": "106823342",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited (RIL) received a Slab-wise Rate Contract for Ash Transportation from an entity based in Maharashtra",
+    "doc_id": "106824529",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of the Board of Directors held on October 28, 2026: Approval of unaudited Financial Results for Q2 and half year ended September 30,2026 of FY 2026- 27, both on standalone and consolidated basis",
+    "doc_id": "106831872",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — Press/ Media Release on the un-audited financial results for the 2nd quarter and half year ended September 30,2026 of FY 2026- 27, both on standalone and consolidated basis",
+    "doc_id": "106831980",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited ( RIL ) bags contract for utilization of Pond Ash from a Major Power Producer Company",
+    "doc_id": "106863598",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Submission of Machine-Readable Form/ Legible Copy of Unaudited Standalone and Consolidated Financial Results for the Quarter and Half Year Ended September 30, 2026 '.",
+    "doc_id": "106865123",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — Discontinuation of MUFG Intime India Private Limited as Investor Relations Agency",
+    "doc_id": "106868993",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Venwind Refex Power Limited, a subsidiary of the Company, bags order for supply and Project execution of Wind Turbine Generator including Tubular Tower for 153.7 MW",
+    "doc_id": "106870365",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags a slab-wise rate contract for transportation of pond ash",
+    "doc_id": "106878009",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance Rating from Carbon Disclosure Project",
+    "doc_id": "106878010",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags multiple contracts for the utilisation, management and disposal of Fly Ash and Pond Ash across various power plants operated by a State GENCO.",
+    "doc_id": "106878337",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited bags a Slab-wise Rate Contract for transportation of Pond Ash from one of the Maharatna Companies under the Ministry of Power",
+    "doc_id": "106880001",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Refex Industries Limited secured a three-year contract for the Comprehensive Operation and Maintenance of the Ash Handling Plant covering all units at a major power plant, along with the disposal of Fly Ash, Hydrobin Ash and Pond Ash.",
+    "doc_id": "106887350",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Refex Industries is mainly India's largest organised ash and coal handling company. It evacuates, transports and arranges the use of fly ash and pond ash for thermal power plants, at 40+ plants in 14+ states, and sells to cement makers, road projects (NHAI) and brick makers. Its 73-77%-owned subsidiary Venwind Refex Power makes 5.3 MW wind turbines, and on 25 September 2026 it started a ready-mix concrete business. In Q2 FY27 standalone revenue (essentially ash and coal handling) was ₹560 crore and wind revenue was ₹201 crore. Against the ₹761 crore consolidated quarter, that is roughly 74% ash and coal handling and 26% wind. The corporate mobility subsidiary is shown as a discontinued operation and is being demerged into a separately listed company.",
+  "new": [
+   {
+    "name": "Wind turbine manufacturing (Venwind Refex Power)",
+    "kind": "business_line",
+    "what": "The subsidiary makes 5.3 MW wind turbine generators under Vensys technology at a leased assembly plant in Silvassa. It began deliveries in February 2026 and has supplied all three customers (Torrent, KP Energy, Jindal). Wind revenue was about ₹233-238 crore in Q4 FY26, ₹295-297 crore in Q1 FY27 and ₹201 crore in Q2 FY27. That makes it the largest new thing at the company, already about a quarter of consolidated sales.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Venwind was incorporated in 2024. First turbine deliveries began in February 2026 (Q4 FY26).",
+    "numbers": {
+     "revenue_cr": 201,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 26.4,
+     "growth_pct": null,
+     "order_book_cr": 1124,
+     "order_value_cr": null,
+     "capex_cr": 3.5,
+     "target": "FY27 wind revenue of ₹1,300-1,400 crore with 4-5% EBITDA and 2.5-3% PAT margin (T1). Industry-level margins of 17-20% are an aspiration after localisation. P1 states a target of about 5 GW annual production capacity over five years.",
+     "market": "The Ministry of New and Renewable Energy indicates India could add up to 8 GW of wind capacity in FY27 against 6 GW in FY26. P1 cites an MNRE wind capacity target of 140-150 GW by 2030."
+    },
+    "numbers_note": "The 26.4% share is ₹201 crore of wind revenue divided by ₹761 crore of consolidated Q2 sales. Capex of ₹3.5-4 crore is repairs and maintenance on the leased Silvassa plant (T2). Guidance has been cut: in July 2026 (T2) management guided ₹1,700-1,800 crore of FY27 wind revenue at a 5-6% net margin, and T1 lowers this to ₹1,300-1,400 crore and 2.5-3% PAT. The confirmed wind order book fell from ₹1,860 crore (P2) to ₹1,124 crore (P1). T2 put Q1 EBITDA at a ₹34 lakh loss, while T1 says minus ₹3 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "FY27 guidance of ₹1,300-1,400 crore equals about 41-44% of the ₹3,187 crore trailing four-quarter sales. Wind already made up about 26% of Q2 sales. The Silvassa plant is said to support about ₹5,000-6,000 crore of revenue at 1 GW.",
+    "earnings_effect": "Lower margin than the core business. Guided wind EBITDA is 4-5% and PAT 2.5-3%, against 15-18% EBITDA in ash handling, so wind dilutes group margins. Q2 EBITDA was ₹11.32 crore. Margin improvement depends on a localisation plant due in 12-14 months, with the effect showing about six months after that.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For wind energy business, revenue for the quarter is INR201 crores compared to INR297 crores in the previous quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "We'll do a business of INR1,300 crores to INR1,400 crores in the current financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have EBITDA margin of 4% to 5%, PAT margin of 2.5% to 3% over there."
+     }
+    ],
+    "watch": "Revenue fell from Q1 to Q2, guidance was cut, the order book is running down, and promised large new orders (a 153.7 MW term sheet so far) have yet to turn into confirmed contracts."
+   },
+   {
+    "name": "Ready-mix concrete (RMC) business",
+    "kind": "business_line",
+    "what": "The company has entered ready-mix concrete as a forward integration of its fly ash business, using a lease-based, asset-light model. Plants are running at Charholi (Pune), Hoskote (Karnataka) and Kalyan near Mumbai, with a phased rollout planned across Mumbai, Bengaluru, Hyderabad, Kolkata, Chennai and other cities. The business also takes the company into Karnataka and Maharashtra, where management says its presence was very small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial operations began at the first plant on 25 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Asked whether RMC could be as big as the coal ash business in 2-3 years, the CFO said: 'Should be. It should be.' The Pune plant (60 cubic metres per hour) is expected to do about 4,000-4,500 cubic metres a month.",
+     "market": "Indian RMC market of about ₹1.25 lakh crore in 2025, growing to ₹1.74 lakh crore by 2030 (P1) or 2031 (T1), a CAGR of about 7%."
+    },
+    "numbers_note": "No revenue has been disclosed. Management describes it as a zero-capex model.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume target across plants or capex for the business. Management's hope that it could match the ash business in 2-3 years is a statement with no figures attached.",
+    "earnings_effect": "Management expects no profit contribution in FY27, which goes into setting up plants and teams. It says RMC will start contributing to profit from FY28 and claims margins better than incumbents, citing about 10% profit at peers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our first RMC plant at Charholi, Pune commenced the operation on 25 September 2026, followed by Hoskote in Karnataka and Kalyan near Mumbai."
+     },
+     {
+      "doc": "T1",
+      "quote": "RMC segment will start contributing to the overall profitability from the coming financial year and it will contribute a good amount to the total profitability."
+     },
+     {
+      "doc": "T1",
+      "quote": "Should be. It should be. And - we're working towards that."
+     }
+    ],
+    "watch": "RMC is a competitive, local business dominated by cement companies; the company has no track record in it and no figures yet."
+   },
+   {
+    "name": "Long-term integrated ash handling plant O&M contracts",
+    "kind": "product",
+    "what": "Beyond trucking ash, the company is bidding for 3-10 year contracts in which it runs the power plant's ash handling plant and silos and disposes of all its fly, bottom and pond ash. In December 2026 it won a three-year comprehensive O&M and ash disposal contract worth ₹243.6 crore and multiple contracts with a State GENCO worth ₹372.3 crore. These give longer revenue visibility than its usual 5-month to 3-year transport tenders.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Management described it as a target in the January 2026 call (T4). The large awards came in December 2026 (F085, F087).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 243.58,
+     "capex_cr": null,
+     "target": "Management says it is targeting end-to-end solutions for all new customers, so that it signs long-term contracts of 3 to 10 years.",
+     "market": "P1 estimates about ₹8,500 crore a year for fly ash and about ₹67,080 crore for legacy pond ash."
+    },
+    "numbers_note": "₹243.58 crore is the F087 value excluding GST, over three years. The F085 State GENCO contracts total ₹372.25 crore including GST, with the term not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹243.6 crore over three years is about ₹81 crore a year, roughly 2.5% of ₹3,187 crore trailing sales. Further integrated contracts, such as the ₹372 crore GENCO award if it is of this type, could take the total higher.",
+    "earnings_effect": "Not stated. Management says the company may make some capex for these contracts.",
+    "evidence": [
+     {
+      "doc": "F087",
+      "quote": "has received award of Comprehensive Operation and Maintenance of the Ash Handling Plant along with the disposal of Fly Ash, Hydrobin Ash and Pond Ash at a leading State Government-owned power generation utility, for a cumulative maximum award Value of Rs. 2,43,58,06,572 (Excluding GST)."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are now tying off for the long-term contract and bidding for the long-term contract, working with many private plant and the government plant to work on a comprehensive ash management where we take complete O&M of the ash handling plant."
+     }
+    ],
+    "watch": "Operating and maintaining plant equipment is a new skill and may need capex; how profitable these contracts are is not disclosed."
+   },
+   {
+    "name": "Rail-cum-road (RCR) ash transport",
+    "kind": "technology",
+    "what": "The company has added rail-cum-road logistics to its road transport, helped by railway freight discounts. This lets it move ash to new areas such as the Northeast. In September 2026 it won a ₹160 crore contract to lift 10 lakh metric tonnes of pond and fly ash by RCR mode.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned as started in the July 2026 call (T2). The first large order was disclosed on 19 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 160,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "A corrigendum (F070) clarifies the quantity as 10 lakh metric tonnes, not 10 MT. The execution period is not given in the excerpt.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹160 crore is about 5% of ₹3,187 crore trailing sales if executed within a year; it is probably less per year over a multi-year term.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F069",
+      "quote": "has bagged a Contract aggregating to ₹ 160 crores for lifting of 10 MT of Pond Ash and Fly Ash under RCR (Road-cum-Rail) Mode."
+     },
+     {
+      "doc": "T2",
+      "quote": "and we have started also into the that is called RCR, Rail-cum-Road."
+     }
+    ],
+    "watch": "Only one sizeable RCR contract exists, and its rail logistics economics are untested."
+   },
+   {
+    "name": "Mining logistics and bulk commodity supply to steel and mining PSUs",
+    "kind": "customer_class",
+    "what": "The company has won orders outside thermal power plants. These are supply of bulk industrial commodity to a Navratna steel PSU (April and May 2026), logistics and material handling for a Miniratna company in infrastructure and mining (May 2026), and a three-year bulk commodity handling contract (February 2026). The values are not shown in the filing excerpts.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "February to May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order values are not in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values or targets are stated for these orders.",
+    "earnings_effect": "Not stated. Management has said it is reducing low-margin trading, and commodity supply may carry lower margins than services.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "has procured an order from a leading Miniratna Company for logistics and material handling services in the infrastructure and mining sector."
+     },
+     {
+      "doc": "F036",
+      "quote": "A leading Navratna PSU in the steel sector"
+     }
+    ],
+    "watch": "Commodity supply could bring back low-margin trading revenue, which the company said it was moving away from."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-04",
+    "what": "Multiple contracts for utilisation, management and disposal of fly ash and pond ash across power plants",
+    "customer": "A State GENCO",
+    "value_cr": 372.25,
+    "new_segment": false,
+    "doc": "F085",
+    "quote": "has received award of multiple contracts for the utilisation, management and disposal of Fly Ash and Pond Ash across various power plants operated by a State GENCO for a contract value aggregating to Rs.3,72,25,00,000 /- (including GST)."
+   },
+   {
+    "date": "2026-12-15",
+    "what": "Three-year comprehensive O&M of ash handling plant plus ash disposal (value excludes GST)",
+    "customer": "A leading State Government-owned power generation utility",
+    "value_cr": 243.58,
+    "new_segment": false,
+    "doc": "F087",
+    "quote": "for a cumulative maximum award Value of Rs. 2,43,58,06,572 (Excluding GST)."
+   },
+   {
+    "date": "2026-09-19",
+    "what": "Lifting of 10 lakh MT of pond and fly ash by rail-cum-road",
+    "customer": null,
+    "value_cr": 160,
+    "new_segment": false,
+    "doc": "F069",
+    "quote": "has bagged a Contract aggregating to ₹ 160 crores for lifting of 10 MT of Pond Ash and Fly Ash under RCR (Road-cum-Rail) Mode."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "Term sheet for supply of wind turbines and towers plus project execution, 153.7 MW in Madhya Pradesh (value not stated)",
+    "customer": "Purvah Green Power Private Limited (subsidiary of CESC Limited)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F082",
+    "quote": "has signed a Term Sheet for supply of WTGs and Tubular Towers and Project Execution for 153.7 MW of wind power projects"
+   },
+   {
+    "date": "2025-12-18",
+    "what": "Supply of wind turbine generators, 148 MW (value not stated in excerpt)",
+    "customer": "A leading Independent Power Producer",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "has signed a contract for supply of WTGs for wind power projects, for 148 MW, with a leading Independent Power Producer"
+   },
+   {
+    "date": "2026-08-24",
+    "what": "Two contracts for loading, transportation and excavation of fly ash",
+    "customer": null,
+    "value_cr": 33.7,
+    "new_segment": false,
+    "doc": "F068",
+    "quote": "has bagged two Contracts for aggregating to ₹ 33.70 crores for Loading & Transportation Fly ash and Excavation of Fly ash."
+   },
+   {
+    "date": "2026-10-17",
+    "what": "Rate contract for ash transportation (value includes GST)",
+    "customer": "A Maharatna company under the Ministry of Power",
+    "value_cr": 32.45,
+    "new_segment": false,
+    "doc": "F074",
+    "quote": "for a Cumulative Maximum Award Value of Rs. 32,44,50,000/-, (incl. GST)."
+   },
+   {
+    "date": "2026-10-21",
+    "what": "Slab-wise rate contract for ash transport to road projects (value includes GST)",
+    "customer": "A Maharatna company under the Ministry of Power",
+    "value_cr": 31.45,
+    "new_segment": false,
+    "doc": "F075",
+    "quote": "Ministry of Power for a Cumulative Maximum Award Value of Rs. 31,44,50,000 (incl. GST)."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Slab-wise rate contract for ash transport to road projects (value includes GST)",
+    "customer": "An entity based in Maharashtra",
+    "value_cr": 31.13,
+    "new_segment": false,
+    "doc": "F076",
+    "quote": "for a Cumulative Maximum Award Value of Rs. 31,13,05,500/- (incl. GST)."
+   },
+   {
+    "date": "2026-12-07",
+    "what": "Slab-wise rate contract for pond ash transportation (value includes GST)",
+    "customer": "A Maharatna company under the Ministry of Power",
+    "value_cr": 28.16,
+    "new_segment": false,
+    "doc": "F086",
+    "quote": "for a cumulative maximum award Value of Rs. 28,16,00,000/- (incl. GST)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1721,
+   "as_of": "2026-09-30 (Ash & Coal Handling; the wind subsidiary separately reports a ₹1,124 crore confirmed order book in P1)",
+   "doc": "P1",
+   "quote": "Orderbook of ₹ 1,721 crore as on 30th Sept’26"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Vensys Energy (German technology owner)",
+    "what": "Technology licence for 5.3 MW wind turbines. Royalty of 0.25-0.5% becomes payable after three years.",
+    "opens": "Wind turbine manufacturing, which the company was not in before.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Yes, there is a royalty which is to be paid after three years on a year-on-year basis which could range from anywhere between 0.25% to 0.5% depending on the volume we do."
+   },
+   {
+    "date": "2025-11-21",
+    "kind": "acquisition",
+    "with": "Refex Holding Private Limited (promoter), selling Refex Engineering Products Private Limited",
+    "what": "Venwind is acquiring 100% of REPPL from the promoter, a related-party deal. Management says the unit targets retail customers in wind.",
+    "opens": "A step-down subsidiary for the wind business.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "is in the process to acquire 100% equity shareholding comprising 10,000 equity shares at a face value ₹10 each in Refex Engineering Products Private Limited"
+   },
+   {
+    "date": "2026-04-26",
+    "kind": "acquisition",
+    "with": "Venwind Refex Power Limited (subsidiary) and its other shareholders",
+    "what": "Debenture conversions, a loan conversion and a rights issue moved the company's stake from 73.28% to 77.77% and back to 73.28%. An industry partner holding about 23% runs operations.",
+    "opens": "Funding of the wind subsidiary.",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "Consequent to the aforesaid transactions the shareholding of the Company in Venwind Refex Power Limited stands revised at 73.28%."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India plans more coal-based power capacity, 150 GW by 2035 instead of 97 GW, which means more ash to handle.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "plan for further increase of the capacity to 150 gigawatts in the coal-based power plant by 2035 compared to earlier envisaged 97-gigawatts"
+   },
+   {
+    "condition": "Thermal power plants are required to use 100% of their ash, including legacy pond ash, or pay penalties of ₹1,000 per ton.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "100 % Ash Utilization is mandatory for power plants"
+   },
+   {
+    "condition": "Wind installations are rising, with up to 8 GW expected in FY27 against 6 GW in FY26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India could add up to 8 gigawatts wind capacity during FY'27 compared to 6 gigawatts during FY'26."
+   },
+   {
+    "condition": "Geopolitical developments caused diesel supply shortages at operating sites.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There were acute shortages of diesel supply at many of our locations, but we still managed to cover most of it."
+   },
+   {
+    "condition": "Higher diesel prices are only partly recoverable from customers through escalation clauses.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "There will be 40% to 60%, depending on the contract to contract, it is recoverable."
+   }
+  ],
+  "summary": "The biggest new thing is wind turbine manufacturing through the Venwind subsidiary. It already supplies about a quarter of consolidated sales (₹201 crore in Q2 FY27) and is guided to ₹1,300-1,400 crore in FY27, about 40% of trailing sales. Since July, wind guidance has been cut from ₹1,700-1,800 crore and a 5-6% net margin to 2.5-3% PAT, and the order book fell to ₹1,124 crore. Wind also earns far less than the 15-18% EBITDA of the core ash business, so it dilutes group margins until localisation, which management expects in 1-2 years. The second new business is ready-mix concrete, launched in late September 2026 with three leased plants. Management hopes it can rival the ash business in 2-3 years but gives no figures and expects profit only from FY28. Within ash handling, the company is moving into multi-year plant O&M contracts (₹243.6 crore and ₹372.3 crore awards in December 2026), rail-cum-road logistics (a ₹160 crore order) and mining and steel PSU customers. Each of these is small, at about 2-5% of sales or unsized. What remains unproven is wind's ability to win new orders and reach industry margins, and whether RMC can make money in a market led by cement companies.",
+  "nothing_new_because": null
+ }
+}

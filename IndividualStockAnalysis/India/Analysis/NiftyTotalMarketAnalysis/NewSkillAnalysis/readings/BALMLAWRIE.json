@@ -1,0 +1,755 @@
+{
+ "symbol": "BALMLAWRIE",
+ "stamp": "2514b8b34bc610cb8273c1b218a1c82f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:52",
+ "usage": {
+  "input": 113573,
+  "output": 8521,
+  "seconds": 66
+ },
+ "cost_usd": 0.6247119999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2951.0,
+   "sales_prev_ttm_cr": 2554.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 801.0,
+   "sales_growth_latest_quarter": 0.2614173228346457,
+   "opm_pct": 13.0,
+   "industry": "Diversified",
+   "broad_industry": "Diversified",
+   "market_value_rank": 1044
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106447834",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) initiated or orders passed — Fines imposed by BSE Limited and National Stock Exchange of India Limited on the Company for the quarter ended on 30th September, 2025",
+    "doc_id": "106457125",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Change in Senior Management of the Company",
+    "doc_id": "106458490",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 & 33 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) - Approval of Unaudited Financial Results (both Standalone and Consolidated) for the third quarter and nine months ended on 31st December, 2025",
+    "doc_id": "106524045",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 06, 2026.",
+    "doc_id": "106524096",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulation, 2015 (as amended) ( Listing Regulations ) Amendment of Related Party Transactions Policy of Balmer Lawrie & Co. Ltd. (the Company )",
+    "doc_id": "106524112",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulation, 2015 (as amended) ( Listing Regulations ) Amendment of Enterprise Risk Management (ERM) Policy of Balmer Lawrie & Co. Ltd. (the Company )",
+    "doc_id": "106524130",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) (as amended) Comments of Board of Directors of the Company with respect to fines imposed by BSE Limited and National Stock Exchange of India Limited on the Company on account of its non-compliance with Regulation 17(1) and Reg",
+    "doc_id": "106524154",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Press Release on the subject, Balmer Lawrie announces third quarter results",
+    "doc_id": "106524185",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by BSE Limited on the Company for the quarter ended on 31st December, 2025",
+    "doc_id": "106546956",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by NSE Limited on the Company for the quarter ended on 31st December, 2025",
+    "doc_id": "106547424",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) (as amended) Comments of Board of Directors of the Company with respect to fines imposed by BSE Limited and National Stock Exchange of India Limited on the Company on account of its non-compliance with Regulation 17(1) and Reg",
+    "doc_id": "106550593",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Update on earlier intimation dated 6th November, 2025 on the subject, Change in Senior Management of the Company",
+    "doc_id": "106550694",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Appointment of Shri Aditya Shekhar Singh (DIN: 11606166), Deputy Secretary, Ministry of Petroleum and Natural Gas as a Non-Executive, Additional Director in the designation of Government Nominee Director of the Co",
+    "doc_id": "106560367",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Cessation — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Cessation of directorship of Shri Harishkumar Madhusudan Joshi (DIN: 01201050) as a Non-Executive Director in the designation of Independent Director of the Company with effect from 28th March, 2026 owing to completion of his ",
+    "doc_id": "106572792",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Cessation — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) 2) Cessation of directorship of Dr. Vandana Minda Heda, (DIN: 09402294) as a Non-Executive Director in the designation of Independent Director of the Company with effect from 28th March, 2026 owing to completion of her tenure",
+    "doc_id": "106572793",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572798",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Intimation regarding adjournment of Board Meeting of the Company held on 15th May, 2026 and Closure of Trading Window",
+    "doc_id": "106624896",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulation, 2015 (as amended) ( Listing Regulations ) Amendment of the Code of Conduct for Board Members and Designated Personnel of Balmer Lawrie & Co. Ltd. (the Company )",
+    "doc_id": "106624903",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulation, 2015 (as amended) ( Listing Regulations ) Amendment of Enterprise Risk Management (ERM) Policy of Balmer Lawrie & Co. Ltd. (the Company )",
+    "doc_id": "106624910",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Outcome of Board Meeting — Outcome of adjourned Board Meeting dated 17th May, 2026",
+    "doc_id": "106626870",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 and Regulation 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (\"Listing Regulations\") - Audited Financial Results (both Standalone and Consolidated) for the Fourth Quarter/Financial Year ended on 31st March, 2026",
+    "doc_id": "106626873",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (\"Listing Regulations\") - Decision of the Board of Directors not to recommend the issue of Bonus Shares",
+    "doc_id": "106626875",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (\"Listing Regulations\") - Decision of the Board of Directors not to Buy back the shares of the Companv",
+    "doc_id": "106626876",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (\"Listing Regulations\") - Decision of the Board of Directors not to recommend the Splitting of Equity Share Capital of the Company",
+    "doc_id": "106626877",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Press Release — a press release dated May 17, 2026, titled \"Press Release on the subject,\"Balmer Lawrie announces FY 2025-26 results\"\".",
+    "doc_id": "106626879",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — In view of change in role of Shri Sushil Dugar from Chief Operating Officer (Logistics Services) to Officer on Special Duty with effect from 19th May, 2026, he has ceased to be part of the Senior Management of Balmer Lawrie & Co. Ltd. as defined under Regulation 16(1)(d) of the Listing Regulations.",
+    "doc_id": "106629939",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by BSE Limited on the Company for the quarter ended on 31st March, 2026",
+    "doc_id": "106644457",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by NSE Limited on the Company for the quarter ended on 31st March, 2026",
+    "doc_id": "106651601",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Appointment — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Change in Senior Management of the Company",
+    "doc_id": "106667158",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) (as amended) Comments of Board of Directors of the Company with respect to fines imposed by BSE Limited and National Stock Exchange of India Limited on the Company on account of its non-compliance with Regulation 17(1), Regula",
+    "doc_id": "106678509",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Change in Senior Management of the Company",
+    "doc_id": "106681081",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — This has reference to our disclosure dated 17th May, 2026, wherein, the Company had inter-alia, disclosed the Statutory Auditors Report of even date with respect to the Consolidated Financial Statements of the Company for the period ended on 31st March, 2026.Pursuant to the applicable provisions of Regulation 30 and Regulation 33 of the Listing Regulations, this is to hereby inform that in superse",
+    "doc_id": "106689483",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Appointment — Appointment of Shri Rakesh Ranjan Choudhary as Vice President (E&P) and as part of the Senior Management of the Company, as defined in Regulation 16(1)(d) of the Listing Regulations owing to delegation of powers equivalent to Senior Vice President (Technical), with effect from 17th July, 2026.",
+    "doc_id": "106705606",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Newspaper Advertisement- Notice for Transfer of Equity Shares of the Company to Demat Account of the Investor Education and Protection Fund (IEPF) Authority and Updation of PAN and KYC",
+    "doc_id": "106711206",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting of Balmer Lawrie & Co. Ltd. held on 1st August, 2026",
+    "doc_id": "106721031",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 and Regulation 33 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Unaudited Financial Results (both Standalone and Consolidated) for the first quarter of Financial Year 2026-27 ended on 30th June, 2026",
+    "doc_id": "106721042",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Press Release on the subject, Balmer Lawrie announces first quarter results",
+    "doc_id": "106721105",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of Securities and Exchange Board of India (\"SEBI\") {Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\") - Imposition of Penalty",
+    "doc_id": "106748316",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) (i) Appointment of Adv. Dominic Tadar (DIN: 11186826) as an Additional Non-Executive Director in the designation of Independent Director of the Company(ii) Appointment of CA Vivek Mittal (DIN: 07616604) as an Addi",
+    "doc_id": "106748843",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — Appointment of Mr Adv. Dominic Tadar as Non- Executive Independent Director of the company w.e.f. August 18, 2026.",
+    "doc_id": "106748849",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — In terms of Regulation 30 of the Listing Regulations, this is to hereby inform that in line with recommendation of Nomination and Remuneration Committee (applicable only with respect to serial (i) and (ii) stated below) and pursuant to Letter bearing reference no. CA-31033/1/2026-CA-PNG (55708) dated 12th August, 2026 received from the Ministry of Petroleum & Natural Gas, Government of India, bein",
+    "doc_id": "106748850",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — In terms of Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of the Listing Regulations read with applicable Circulars issued by SEBI in this regard, this is to hereby inform that fines as enumerated hereunder have been imposed on the Company:i. Name of the authority: BSE Limited ii. Nature and details of the action(s) taken or order(s) passed: Fines amounting to Rs.14,19,5",
+    "doc_id": "106757798",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by NSE Limited on the Company for the quarter ended on 30th June, 2026",
+    "doc_id": "106760756",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) (as amended) Comments of Board of Directors of the Company with respect to fines imposed by BSE Limited and National Stock Exchange of India Limited on the Company on account of its non-compliance with Regulations 17(1),17(2A)",
+    "doc_id": "106781797",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Press Release on the subject, The 109th Annual General Meeting of Balmer Lawrie & Co. Ltd., a Public Sector Enterprise under the Ministry of Petroleum and Natural Gas, Government of India was held on 21st September 2026.",
+    "doc_id": "106786642",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106788276",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pursuant to Regulation 30 (7) and Point 8 of Schedule III Part A Para B of Listing Regulations read with SEBI Master Circular bearing reference no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 issued on 11th July, 2023, last updated on 30th January, 2026 and in furtherance to earlier Intimation dated 18th August, 2026 filed by the Company on the subject, Imposition of Penalty , this is to hereby update",
+    "doc_id": "106808686",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — Pursuant to Regulation 30 (7) and Point 8 of Schedule III Part A Para B of Listing Regulations read with SEBI Master Circular bearing reference no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 issued on 11th July, 2023, last updated on 30th January, 2026 and in furtherance to earlier Intimation dated 18th August, 2026 filed by the Company on the subject, Imposition of Penalty , this is to hereby update",
+    "doc_id": "106808691",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — Pursuant to Regulation 30 read with Para A of Part A to Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed the copies of Newspaper Publication on the aforesaid subject published in the following newspapers on Saturday, 17th October, 2026:1. Financial Express (English) [Published in all India Edition]2",
+    "doc_id": "106821136",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Appointment — In terms of Regulation 30 of the Listing Regulations, this is to hereby inform that in line with recommendation of Nomination and Remuneration Committee and pursuant to Letter bearing reference no. CA-31033/1/2026-CA-PNG (55708) dated 5th October, 2026 received from the Ministry of Petroleum & Natural Gas, Government of India, being the Administrative Ministry, and subject to approval by the share",
+    "doc_id": "106825233",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Disclosure under Regulation 30 and Regulation 33 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Unaudited Financial Results (both Standalone and Consolidated) for the Second Quarter and Half-Year of the Financial Year 2026-27 ended on 30th September, 2026",
+    "doc_id": "106840438",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Press Release on the subject, Balmer Lawrie & Co. Ltd. announces second quarter results \"Pursuant to Regulation 30 of the Listing Regulations, we hereby enclose the Press Releas",
+    "doc_id": "106840678",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - Shifting of Corporate Office of M/s. KFin Technologies Limited, the Registrar and Share Transfer Agent of the Company with effect from 1st December, 2026",
+    "doc_id": "106843681",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Update on earlier Intimations dated 18th August, 2026 and 6th October, 2026 on the subject, Imposition of Penalty",
+    "doc_id": "106871727",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — Pursuant to Regulation 30(7) and Point 8 of Schedule III Part A Para B of Listing Regulations read with SEBI Master Circular bearing reference no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 issued on 11th July, 2023, last updated on 30th January, 2026 and in furtherance to earlier Intimations dated 18th August, 2026 and 6th October, 2026 filed by the Company on the subject, Imposition of Penalty , th",
+    "doc_id": "106871730",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by BSE Limited on the Company for the quarter ended on 30th September, 2026",
+    "doc_id": "106873195",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 read with Point 20 (b) of Para A of Part A of Schedule III of Securities and Exchange Board of India ( SEBI ) (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) ( Listing Regulations ) Fines imposed by NSE Limited on the Company for the quarter ended on 30th September, 2026",
+    "doc_id": "106874433",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Newspaper Publications regarding the Special Window from 5th February, 2026to 4th February, 2027 for transfer and dematerialization (demat) of phvsical securities",
+    "doc_id": "106887493",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Balmer Lawrie is a government-owned (Ministry of Petroleum and Natural Gas) diversified company. It makes steel barrels and drums (Industrial Packaging), greases and lubricants under the Balmerol brand, and leather chemicals (fat liquors under the Balmol brand). It also sells services: corporate and government air ticketing, holidays and MICE (Travel & Vacations), and container freight stations, warehousing and cold chain (Logistics). The documents do not give each segment's share of sales. Standalone net turnover for FY 2025-26 was ₹2,784.6 crore, up 8.03%, and profit before tax was ₹330.9 crore; the board attributes the rise mainly to Travel & Vacations and Logistics. The Refinery & Oil Field Services business is being discontinued.",
+  "new": [
+   {
+    "name": "Rail logistics (long-haul steel movement for SAIL; proposed Gati Shakti Cargo Terminals)",
+    "kind": "business_line",
+    "what": "The company has moved into rail freight. It began carrying finished steel products from SAIL's Rourkela Steel Plant by rail wagon over long-haul routes, and the first rake arrived in May 2025. Management calls the rail logistics foray a key growth driver and mentions proposed Gati Shakti Cargo Terminals. The terminals are only a stated intent so far.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First rake arrived at Bondamunda, Odisha on 22 May 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to be a key growth driver ahead",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, volume or investment figure for rail logistics.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume, capex or target figure is stated, so the business cannot be sized against trailing sales of ₹2,951 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Balmer Lawrie commenced the transportation of finished steel products from SAIL’s Rourkela Steel Plant using BFNS 22.9t wagons over long-haul routes. The first rake arrived at Bondamunda in Odisha on 22nd May 2025."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our new rail logistics foray strengthens this offering further and is expected to be a key growth driver ahead."
+     },
+     {
+      "doc": "R1",
+      "quote": "we are well positioned to be part of this transformative landscape through our foray into Rail Logistics, and proposed Gati Shakti Cargo Terminals."
+     }
+    ],
+    "watch": "The business rests on one named customer, has no disclosed revenue, and the cargo terminals are still only proposed."
+   },
+   {
+    "name": "Cold storage at container freight stations (end-to-end cold-chain logistics)",
+    "kind": "capacity",
+    "what": "The Logistics Infrastructure unit has opened a technology-driven cold storage facility in Mumbai. It extends the container freight station business into temperature-controlled storage and distribution of foods, pharmaceuticals and agro-products. The company plans a standardised rollout of similar facilities at its other container freight stations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A standardised rollout of similar facilities across other CFS locations is planned",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or capex figure for the facility or for the planned rollout.",
+    "earnings_effect": "Management expects 'improved margins through consolidation and reduced cargo loss'; no figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Launched a technology-driven cold storage facility in Mumbai, enabling zoned temperature control and real-time temperature and humidity monitoring for chilled foods, pharmaceuticals, agro-products and other temperature-sensitive cargo."
+     },
+     {
+      "doc": "R1",
+      "quote": "This capability expands SBU’s Container Freight Station (CFS) service offering into end-to-end cold-chain logistics, unlocking new revenue streams (pick-and-pack, cold distribution, regulated goods handling) and improving service reliability."
+     },
+     {
+      "doc": "R1",
+      "quote": "A standardised rollout of similar facilities across other CFS locations is planned, delivering operational consistency, wider regional coverage and improved margins through consolidation and reduced cargo loss."
+     }
+    ],
+    "watch": "The company already runs a cold chain unit, so this may be only a modest extension, and the rollout to other locations has no stated timetable or cost."
+   },
+   {
+    "name": "Non-lithium, synthetic and specialty greases and lubricants",
+    "kind": "product",
+    "what": "The Greases & Lubricants unit is investing in non-lithium grease technologies and synthetic alternatives to reduce dependence on imported lithium raw materials. It has also developed new specialty grades:\n- a conductor grease for overhead transmission lines;\n- a thread compound for gas drilling;\n- a semi-synthetic 5W-30 car engine oil for BS-VI vehicles.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The domestic finished lubricants market, estimated at around 2.90 billion litres, is expected to reach approximately 3.18 billion litres by 2027."
+    },
+    "numbers_note": "Company-wide R&D spending was ₹10.24 crore in FY 2025-26 (₹1,024.45 lakh), against ₹7.36 crore the year before. This is not split by unit.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for the new grades. The division's volume grew 10%, but its sales are not separately stated.",
+    "earnings_effect": "Division profitability came under pressure from competition and scarcity of base oil. Margins for the new grades are not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "our Greases & Lubricants business is actively investing in non-lithium grease technologies and synthetic alternatives to reduce import dependency."
+     },
+     {
+      "doc": "R1",
+      "quote": "Advanced the development of several high-performance lubricant solutions, including the ultra-low oil separation conductor grease for overhead transmission lines"
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year, the division achieved a 10% volume growth, although overall profitability faced pressure due to intense market competition and the scarcity of certain base oil grades."
+     }
+    ],
+    "watch": "These are product refreshes inside an existing business whose profitability is already under pressure, and there is no evidence yet of meaningful sales."
+   },
+   {
+    "name": "Goose-neck drums from new neck-in barrel machine",
+    "kind": "product",
+    "what": "A new neck-in barrel machine at the Navi Mumbai Industrial Packaging plant lets the division make goose-neck drums, which the company describes as a new product for the division. It extends the existing barrel range.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Indian packaging industry is estimated at USD 84 billion and projected to grow at a CAGR of 7-8% through 2030."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given for goose-neck drums. Total Industrial Packaging output was 49.12 lakh barrels and drums.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Neck-In crimper machines have helped the division to manufacture a Goose Neck drums which is a new production for the division."
+     }
+    ],
+    "watch": "This is a variant within a steel drum business that faces high steel prices and substitution by other packaging, so it is unlikely to move the totals."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-05-22",
+    "what": "Rail transport of finished steel products over long-haul routes from the Rourkela Steel Plant (first rake arrived)",
+    "customer": "SAIL",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Balmer Lawrie commenced the transportation of finished steel products from SAIL’s Rourkela Steel Plant using BFNS 22.9t wagons over long-haul routes."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-01",
+    "kind": "partnership",
+    "with": "Bothra Shipping Services Private Ltd.",
+    "what": "A 10-year Strategic Alliance Management Operator contract (5-year lock-in, extendable by 5 years) to run the loss-making Visakhapatnam Port Logistics Park subsidiary. The subsidiary receives a fixed monthly fee plus a volume-linked fee.",
+    "opens": "Steadier income for a subsidiary that lost ₹15.7 crore in FY 2025-26, helping it service its loan from Power Finance Corporation.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "To ensure long term operational stability and better asset utilisation, VPLPL has entered a Strategic Alliance Management Operator (SAMO) contract with Bothra Shipping Services Private Ltd., with effect from 1st April 2026."
+   },
+   {
+    "date": "2025-08-06",
+    "kind": "joint_venture",
+    "with": "Strategic investor (not named) for PT Balmer Lawrie Indonesia",
+    "what": "The board approved selling part or all of the company's stake in its loss-making Indonesian lubricants joint venture. Ministry approvals are awaited.",
+    "opens": "A possible exit from, or reduced exposure to, the Indonesian venture. This is a retreat, not a new opening.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Board of Directors of BL, at its Meeting held on 6th August 2025, approved the proposal for disinvestment of part or entire equity stake held by BL in PTBLI to a suitable Strategic Investor/Partner"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "PwC (implementation partner) and KPMG (programme management consultant)",
+    "what": "Migration of the company's ERP system to SAP S/4HANA.",
+    "opens": "Internal process modernisation only; it opens no new revenue line.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Following a structured evaluation process, PwC has been selected as the implementation partner and will be responsible for deploying the SAP S/4HANA solution, ensuring seamless integration, business process transformation and realization of the intended business benefits."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Volatile crude, base oil and additive prices, plus supply risk for lithium-based grease raw materials",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Our Greases & Lubricants (G&L) division faced persistent volatility in crude oil, base oil and additive prices, alongside severe supply risks for critical lithium-based raw materials."
+   },
+   {
+    "condition": "High steel prices and substitution by alternative packaging in the barrel business",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Industrial Packaging (IP) business had to navigate elevated steel prices and intense competition from alternative packaging products."
+   },
+   {
+    "condition": "National Logistics Policy and PM Gati Shakti reforms in logistics",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The National Logistics Policy and the PM Gati Shakti National Master Plan have catalysed unprecedented reforms in the logistics industry"
+   },
+   {
+    "condition": "Strong growth in domestic tourism",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Domestic tourism, meanwhile, remains the backbone of the travel sector, evidenced by a nearly 52.7% surge in visits between January and September 2025"
+   },
+   {
+    "condition": "New competitors and unviable rates in oily sludge processing, leading to exit from that business",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Faced with the entry of new competitors and unviable processing rates in mechanized oily sludge processing, the Board of Directors made the decision to discontinue this business"
+   }
+  ],
+  "summary": "Little at Balmer Lawrie is truly new; what exists are small extensions of its current businesses. The most notable is rail logistics: it began moving SAIL steel by rail in May 2025, management calls it a key growth driver, and it has proposed Gati Shakti Cargo Terminals. Next is a new cold storage facility at its Mumbai container freight station, with a rollout to other stations planned. Smaller items are new non-lithium, synthetic and specialty lubricant grades and goose-neck drums. None of these has a stated revenue, order value, capex or target, so none can be sized against trailing sales of ₹2,951 crore, and no single item looks likely to move company sales materially within three years. The documents do not attribute the recent growth to any new line: the latest quarter was up 26.1%, and FY 2025-26 profit before tax rose to ₹330.9 crore on the strength of the existing Travel and Logistics businesses. On the other side, the company is exiting Refinery & Oil Field Services, moving to sell its loss-making Indonesian venture, and handing its loss-making Visakhapatnam logistics park to an outside operator. The new initiatives remain unproven in scale and in margin.",
+  "nothing_new_because": null
+ }
+}

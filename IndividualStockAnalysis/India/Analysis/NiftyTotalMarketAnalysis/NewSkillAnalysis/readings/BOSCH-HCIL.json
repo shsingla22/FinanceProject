@@ -1,0 +1,537 @@
+{
+ "symbol": "BOSCH-HCIL",
+ "stamp": "70e6fad135e3afbe6f7f4e01247b6412",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:15",
+ "usage": {
+  "input": 93024,
+  "output": 9305,
+  "seconds": 73
+ },
+ "cost_usd": 0.558196,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3008.0,
+   "sales_prev_ttm_cr": 2623.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 471.0,
+   "sales_growth_latest_quarter": 0.16296296296296298,
+   "opm_pct": -8.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 841
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Recommendations of Committee of Independent Directors with respect to Open offer'.",
+    "doc_id": "106434524",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — Johnson Controls - Hitachi Air Conditioning India Limited has Submitted to the Exchange a copy of Recommendation of Committee of Independent Directors (IDC) with respect to Open offer made by Robert Bosch GmbH (Acquirer) along with Persons acting in concert is attached herewith.",
+    "doc_id": "106437134",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Public Announcement-Open Offer — HSBC Securities and Capital Markets (India) Pvt Ltd (Manager to the Open Offer) has submitted to the Exchange a copy of Pre-offer Advertisement in accordance with Regulation 18(7) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, and Corrigendum to the Detailed Public Statement for the attention of the public shareholders",
+    "doc_id": "106438949",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Johnson Controls - Hitachi Air Conditioning India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444138",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'SearchableFinancial Results'.",
+    "doc_id": "106460983",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Post Offer Public Announcement — HSBC Securities and Capital Markets (India) Pvt. Ltd. (Manager to the Open Offer) has submitted to the Exchange a copy of Post-Offer Advertisement in accordance with Regulation 18(12) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, for the attention of the public shareholders of Johnson Controls-Hitachi Air Conditioning",
+    "doc_id": "106465688",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Name and Symbol Change — JCHAC: Members of the Exchange are hereby informed that the name of Johnson Controls - Hitachi Air Conditioning India Limited shall be changed to BOSCH HOME COMFORT INDIA LIMITED and symbol be changed to BOSCH-HCIL w.e.f. December 24, 2025.",
+    "doc_id": "106471426",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — BOSCH HOME COMFORT INDIA LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509700",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Cessation — Cessation of Mr Nobuyuki Tao as Non- Executive Director of the company w.e.f. February 28, 2026.",
+    "doc_id": "106519169",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Cessation — Cessation of Mr Yoshikazu Ishihara as Non- Executive Director of the company w.e.f. February 28, 2026.",
+    "doc_id": "106523631",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Company intimations regarding resignation of Mr. Nobuyuki Tao (DIN 08080705) and Mr. Yoshikazu Ishihara (DIN 07998690)'.",
+    "doc_id": "106548214",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106553865",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Appointment — Appointment of Mr Rishi Mehta as Executive Director-Finance & CFO of the company w.e.f. April 01, 2026.",
+    "doc_id": "106565966",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Updation on intimation under Regulation 30 read with Para B(6) of Part A of Schedule III of SEBI LODR regarding restriction on supply of PNG'.",
+    "doc_id": "106576766",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — BOSCH HOME COMFORT INDIA LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629544",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629576",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 19,63,994 Equity shares of face value of INR 10/- each of Bosch Home Comfort India Limited. Date and time of the opening of the offer for Non-Retail Investors: June 18, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: June 18, 2026 at 3:30 p.m.; Date and time of the o",
+    "doc_id": "106665792",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 2,02,634 equity shares.",
+    "doc_id": "106666883",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Sale of shares by one of the Promoters through Offer for Sale (OFS)",
+    "doc_id": "106672456",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Disclosure under Reg 7(2)(b) of SEBI(PIT) Regulations, 2015'.",
+    "doc_id": "106672467",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — BOSCH HOME COMFORT INDIA LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729336",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Re-Appointment of Statutory Auditors",
+    "doc_id": "106729377",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.-Re-appintment of Secretarial Auditors",
+    "doc_id": "106729415",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Addendum — appointment of Statutory Auditors and Secretaraial Auditors at Annual General Meeting held on 22nd September, 2026.",
+    "doc_id": "106787264",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106802179",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — BOSCH HOME COMFORT INDIA LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839824",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Board approved Notice of Postal Ballot for e-voting by Shareholders",
+    "doc_id": "106839869",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106867346",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106881497",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Cessation — Cessation of Mr Rishi Mehta as Executive Director-Finance and CFO of the company w.e.f. February 05, 2027.",
+    "doc_id": "106881504",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106885079",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106885082",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bosch Home Comfort India Limited, formerly Johnson Controls-Hitachi Air Conditioning India, makes and sells air conditioners under the licensed 'Hitachi Cooling & Heating' brand from a single plant at Kadi, Gujarat. It sells split and window room air conditioners to households and commercial air conditioners (VRF systems, ductable/packaged units, cassettes and telecom units) to businesses and government. Manufacturing and trading of air conditioners, including after-sales service, is 97.65% of turnover, and exports to South Asian markets are 5.05%. FY2025-26 revenue was ₹2,698.7 crore with a net loss of ₹2.9 crore; sales over the last four quarters to Sep 2026 were ₹3,008 crore, up from ₹2,623 crore. No split of sales between room and commercial air conditioners is given.",
+  "new": [
+   {
+    "name": "Ownership by Bosch Home Comfort Group (Robert Bosch GmbH)",
+    "kind": "acquisition",
+    "what": "On 1 August 2025 Bosch Home Comfort Group bought the global Johnson Controls-Hitachi air conditioning joint venture, including its 74.25% controlling stake in the Indian company, and the company was renamed. Management says this gives it access to Bosch's global engineering, technology platforms and scale (over €8 billion revenue group-wide). Integration of HR, systems and culture is described as underway and phased.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "1 August 2025; name change effective 4 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Bosch Home Comfort Group 'encompassing over €8 billion in revenues and more than 26,000 employees worldwide'"
+    },
+    "numbers_note": "The open offer by Robert Bosch GmbH to public shareholders was for up to 25.75% of the shares at ₹1,762.54 per share, aggregating ₹1,233.84 crore. This was paid by the acquirer, not the company.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a change of parent, not a revenue line. The documents give no sales or synergy figures attributable to it.",
+    "earnings_effect": "Not stated. FY26 profit before exceptional items and tax fell to ₹18.4 crore from ₹82.3 crore, which management attributes to commodity costs, the weaker rupee and demand disruptions rather than to the acquisition.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "On 1 August 2025, Bosch Home Comfort Group — a division of Robert Bosch GmbH, Germany — completed the acquisition of 100% of the Johnson Controls-Hitachi air conditioning joint venture globally, including the 74.25% controlling stake in Johnson Controls-Hitachi air conditioning India Limited."
+     }
+    ],
+    "watch": "Benefits from Bosch's scale are stated as intent only, and FY26 profits fell sharply in the first year under the new owner."
+   },
+   {
+    "name": "Commercial air conditioning: QCO-compliant range restored, VRF and data-centre cooling push",
+    "kind": "business_line",
+    "what": "The commercial air conditioning business grew revenue in the mid-teens in FY26, led by cassette and VRF products. The company developed a full range of Quality Control Order-compliant products to restore its whole commercial portfolio. It set up a Gen-3 VRF manufacturing line in India and built high-capacity VRF test labs. Bosch's global R&D is to be used to target data-centre cooling and premium residential VRF.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Demand from government spending on healthcare, education, metro and railway networks and private investment in commercial real estate, hospitality and data centres"
+    },
+    "numbers_note": "Growth is described only as 'midteens'. No rupee revenue or share of sales is given for the commercial segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no commercial-segment revenue, capacity or target to set against total sales of ₹3,008 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Commercial Air Conditioning business recorded midteens revenue growth during the year heavily contributed by Cassette and Variable Refrigerant Flow - VRF products."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year, the Company developed full range of products to restore its entire commercial portfolio in line with Quality Control Orders (QCO) requirements."
+     },
+     {
+      "doc": "R1",
+      "quote": "the Company is now better positioned to leverage global R&D and product synergies for the commercial segment, particularly in high-growth areas such as data centre cooling and premium residential VRF."
+     }
+    ],
+    "watch": "Data-centre cooling is named only as a target area, with no product, customer or revenue disclosed."
+   },
+   {
+    "name": "Global Development Center designing products for Europe and North America",
+    "kind": "capacity",
+    "what": "The Kadi R&D centre, with 170 engineers and 21 test labs, develops cooling products for India, Europe and North America for the Bosch group. In FY26 it added high-capacity VRF test labs, which qualified under Gujarat's Global Capability Center policy. Test infrastructure is being built to serve global as well as domestic product needs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Centre established 2019; VRF test labs added in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Foreign exchange earned in FY26 was ₹111.22 crore (INR 1,112.2 million), and exports were 5.05% of turnover. Neither figure is split out for global design work.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, fees or export volumes tied to global product development are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Guided by the vision of “Design in India for the World,” the center develops cooling solutions for India, Europe, and North America and currently houses 170 engineers and 21 testing laboratories."
+     },
+     {
+      "doc": "R1",
+      "quote": "along with the test lab infrastructure for developing products not only to support the high-growth under execution for domestic market but also for global market requirements."
+     }
+    ],
+    "watch": "It is not stated whether this work earns the Indian company revenue or only serves the group."
+   },
+   {
+    "name": "Dedicated Government Business vertical (GeM and CSD channels)",
+    "kind": "customer_class",
+    "what": "The company set up a dedicated vertical to sell to government institutions, public-sector projects and defence canteens. It sells through the Government e-Marketplace and the Canteen Stores Department. Government customers were already served, but this is a new organised channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figures for the government channel are disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In addition, a dedicated Government Business vertical was established to drive engagement across government institutions,"
+     }
+    ],
+    "watch": "There is no disclosure of orders or revenue from this vertical."
+   },
+   {
+    "name": "In-house inverter controller for packaged air conditioners",
+    "kind": "technology",
+    "what": "The company launched a 7-13 HP inverter packaged air conditioner range using an inverter controller it developed itself. This reduces its reliance on solutions driven by outside designers (ODMs). It also added AHU connectivity so these units can serve clean rooms, operation theatres and pharmaceutical facilities.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue for the packaged air conditioner range is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Introduced a new PAC inverter range from 7 HP to 13 HP featuring an in-house developed inverter controller, reducing dependence on ODM driven solutions."
+     }
+    ],
+    "watch": "The cost or margin benefit of bringing the controller in-house is not quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-08-01",
+    "kind": "acquisition",
+    "with": "Bosch Home Comfort Group / Robert Bosch GmbH",
+    "what": "Global acquisition of the Johnson Controls-Hitachi air conditioning joint venture, including the 74.25% controlling stake in the Indian company, followed by an open offer of up to ₹1,233.84 crore",
+    "opens": "Access to Bosch's global engineering, technology platforms and scale",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "On 1 August 2025, Bosch Home Comfort Group — a division of Robert Bosch GmbH, Germany — completed the acquisition of 100% of the Johnson Controls-Hitachi air conditioning joint venture globally, including the 74.25% controlling stake in Johnson Controls-Hitachi air conditioning India Limited."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Hitachi Group",
+    "what": "Long-term licence for the Bosch group to keep using the Hitachi brand on air conditioning products",
+    "opens": "Continued use of the established Hitachi brand in India under the new owner",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Robert Bosch Group has secured a long-term licensing agreement with Hitachi Group to use the ‘HITACHI’ brand for air-conditioning products."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising commodity costs and rupee depreciation, made worse by the West Asia crisis, squeezed margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Subsequently, the industry started to experience the impact of rising commodity costs and rupee depreciation, which were further exacerbated by West Asia crisis."
+   },
+   {
+    "condition": "Lower GST on air conditioners and income tax cuts improved affordability, although the GST change first caused buyers to postpone purchases",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Government measures including personal income tax reforms and the rationalization of GST on air conditioners helped strengthen affordability and consumer demand."
+   },
+   {
+    "condition": "Infrastructure and private investment, including data centres, is driving demand for commercial cooling",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Growing government expenditure in healthcare, educational institutions, metro, and railway networks — combined with private investments in commercial real estate, hospitality, and data centres — continued to drive demand for ducted systems, VRF and precision cooling solutions."
+   },
+   {
+    "condition": "A refrigerant quantity freeze from 2028 will force a switch to costlier alternative refrigerants",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Refrigerants currently being used need to be replaced as quantity freeze applicable from 2028 onwards"
+   },
+   {
+    "condition": "Restricted gas (PNG) supply after supplier force majeure linked to the West Asia war; management says there is no immediate material impact",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F014",
+    "quote": "the Company has assessed the situation and is of the view that the restricted supply of gas does not have any immediate material impact on the Company."
+   }
+  ],
+  "summary": "The biggest change is ownership: since August 2025 the company belongs to Bosch Home Comfort Group, trades as Bosch Home Comfort India, and keeps the Hitachi brand under a long-term licence. The operating developments are mostly extensions of its existing air conditioning business. Commercial air conditioning grew revenue in the mid-teens in FY26 after the full QCO-compliant range was restored, with a Gen-3 VRF line and new VRF test labs, and data-centre cooling is named as a target. Smaller steps are a dedicated government sales vertical, an in-house inverter controller for packaged units, and the Kadi R&D centre designing products for Europe and North America. None of these is given a revenue figure, so none can be sized against last-four-quarter sales of ₹3,008 crore, which rose about 15% year on year. Earnings are under pressure: FY26 ended in a ₹2.9 crore net loss on commodity and currency costs, and the latest quarter's operating margin was -8%. What remains unproven is whether Bosch's backing and the commercial push will translate into disclosed revenue and better margins.",
+  "nothing_new_because": null
+ }
+}

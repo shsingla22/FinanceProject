@@ -170,15 +170,15 @@ From the documents:
 - *call of 27 Jan 2026* — “As we have mentioned in question 11, the new labor codes do not impact our long-term margin guidance.”
 - *call of 29 Jul 2026* — “There was some increase in the cost of doing business in the quarter because there were a lot of states which implemented increase in minimum wage.”
 
-**Across the industry** (E-Retail/ E-Commerce): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (E-Retail/ E-Commerce): of the 9 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 21 Jan 2026 | CEO: effective | Albinder Singh Dhindsa takes over from Deepinder Goyal (internal); Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer). resignation | 80 |
+| 21 Jan 2026 | MD & CEO: effective | Albinder Singh Dhindsa takes over from Deepinder Goyal (group company); Director, Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer and Key Managerial Personnel (incoming). resignation | 100 |
 
 From the filings: “Approved the appointment of Albinder Singh Dhindsa (currently, CEO-Blinkit) as Chief Executive Officer and Key Managerial Personnel of the Company w.e.f. February 01, 2026.”
 
@@ -203,12 +203,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 100 | 1 × 90 + 0.3 × 50 + 0.15 × 22 (each: the size it can reach × its stage × how new it is) |
-| 1b. A new management | 80 | a new chief executive from inside |
+| 1b. A new management | 100 | a new chief executive from outside |
 | 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **86** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **1. Something new** | **91** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **77** | 15% of the rating |
 | **3. New high off a proper base** | **40** | 30% of the rating |
-| **Rating** | **71 — B+** |  |
+| **Rating** | **74 — B+** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,0 +1,493 @@
+{
+ "symbol": "TECHNOE",
+ "stamp": "07a3a654c154fe71d6954c830af491b2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:15",
+ "usage": {
+  "input": 39821,
+  "output": 10628,
+  "seconds": 131
+ },
+ "cost_usd": 0.469364,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3620.0,
+   "sales_prev_ttm_cr": 2821.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1108.0,
+   "sales_growth_latest_quarter": 0.3143534994068802,
+   "opm_pct": 16.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 549
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740259",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642326",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442963",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858591",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740259",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440381",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Techno Electric & Engineering Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440404",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Resignation — Resignation of Mr Krishna Murari Poddar as Non- Executive Independent Director of the company w.e.f. November 19, 2025.",
+    "doc_id": "106451898",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528522",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Techno Electric & Engineering Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528543",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Techno Electric & Engineering Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640222",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106640224",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645548",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684736",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Techno Electric & Engineering Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737616",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Appointment — Appointment of Mr Mr. Aninda Chatterjee as Non- Executive Independent Director of the company w.e.f. September 23, 2026.",
+    "doc_id": "106791037",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805019",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation — Resignation of Mr James Raymond Trout as Non- Executive Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106805103",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106857417",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Techno Electric & Engineering is an engineering and construction company that builds power transmission infrastructure in India, mainly high-voltage substations up to 765 kV. Its customers are mostly state and central utilities: Power Grid Corporation of India is 37% of the order book and Adani Energy Solutions is 12%. Around this core it does flue-gas desulphurisation (FGD) work, distribution work, smart-meter installation and operation under long concessions, and ownership of transmission assets won through competitive bidding (TBCB). It is also building a data centre business called Techno Digital. The documents do not split sales by segment. By order book, as of 30 September 2026, transmission EPC is 65%, smart meters 14%, FGD 7%, distribution 7%, TBCB 4% and data centres 3%.",
+  "new": [
+   {
+    "name": "Techno Digital – data centre campuses (own and operate)",
+    "kind": "business_line",
+    "what": "The company is moving from building power infrastructure to owning and running data centres that it rents to hyperscale, AI and enterprise customers. Chennai (24 MW) has Phase 1 live and customers onboarded. Noida (10 MW) has a 500 kW Phase 0 running with a customer, and its 5 MW Phase 1 is targeted for the end of FY27. Kolkata (12 MW) is under construction, an Andhra Pradesh facility is being built for an end user, and two small edge data centres in Gurgaon and Mumbai are live. This matters because it turns the company's engineering skill into recurring contracted revenue, and the company is putting meaningful capital into it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Chennai Phase 1 is live as of Q2 FY27. QIP money had already been directed to the Chennai building by the November 2025 filing.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 658,
+     "target": "250 MW planned portfolio by FY32; Noida Phase 1 (5 MW) completion targeted by end of FY27; Kolkata targeted live by FY29; Andhra Pradesh targeted live by H1 FY28",
+     "market": "India data centre capacity of 6 GW+ by 2029–30 (JLL, Savills), against about 1.8 GW today; Wood Mackenzie says 12 GW by 2030 and other views are as low as ~4 GW"
+    },
+    "numbers_note": "Capex is ~₹658 crore cumulative across the portfolio, of which ~₹565 crore is at Chennai, as at 30 September 2026. Data centres are 3% of the ~₹10,100 crore order book (about ₹303 crore by arithmetic), but that share may be EPC work rather than rental revenue. No revenue for the business is disclosed. The November 2025 QIP utilisation filing (F001) is a garbled table; it appears to show Rs 2,000 million allocated and Rs 1,650 million used, linked to the Chennai Data Centre after a government cancellation of the original North Eastern project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (250 MW planned by FY32, ~150 MW of IT load under discussion) and ~₹658 crore of capex. They give no revenue, tariff or utilisation figure, so its share of the ₹3,620 crore sales cannot be sized.",
+    "earnings_effect": "Not stated. The business is in an investment phase, and the company says it commits capital as capacity is contracted. Consolidated depreciation rose to ₹6.3 crore in Q2 FY27 from ₹2.4 crore a year earlier, but the documents do not attribute this to data centres.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "~₹658 Cr cumulative across the portfolio"
+     },
+     {
+      "doc": "P1",
+      "quote": "Noida Phase 0 of 500 KW IT load operational and customer onboarded"
+     },
+     {
+      "doc": "P1",
+      "quote": "What this means for Techno — we commit capital on visibility of opportunity or as capacity is contracted."
+     }
+    ],
+    "watch": "No revenue, occupancy or return figures are disclosed yet, and most of the 250 MW plan and the ~150 MW pipeline is not contracted."
+   },
+   {
+    "name": "Edge data centre network and cloud services",
+    "kind": "business_line",
+    "what": "Alongside the large campuses, the company is rolling out edge data centre sites across 23 states in partnership with RailTel. It also runs cloud and managed services from Gurgaon under a DoT licence. The aim is low-latency computing close to users, complementing the large campuses.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Gurgaon and Mumbai edge data centres are live; the wider edge network is described as rolling out in the Q2 FY27 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "102 edge locations across 23 states",
+     "market": null
+    },
+    "numbers_note": "Gurgaon EDC is 0.4 MW and 100% occupied; Mumbai EDC is 0.8 MW, commissioned with customers onboarded.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give site counts and small MW figures but no revenue or capex for the edge and cloud business.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Operations live from Gurgaon across private, hybrid and sovereign models under a DoT licence"
+     },
+     {
+      "doc": "P1",
+      "quote": "23 states in partnership with RailTel"
+     }
+    ],
+    "watch": "Edge and cloud services are commercially unproven for the company, and the documents give no economics for them."
+   },
+   {
+    "name": "Smart metering (AMI) concessions – install-and-operate annuity",
+    "kind": "business_line",
+    "what": "The company has been awarded 2.24 million smart meters across Madhya Pradesh, Jammu & Kashmir, Jharkhand and Tripura. Each project is a 120-month concession: about 27 months of installation followed by 93 months of operation and maintenance. Madhya Pradesh and J&K Lot-B are complete, and Madhya Pradesh is already in its O&M annuity phase. Portfolio-wide installation reached 85% by 30 October 2026. Management credits the jump in consolidated margin to this business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Installation was 70% at FY26 close and 85% at 30 October 2026, with completion scheduled by end of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2612,
+     "capex_cr": null,
+     "target": "AMI portfolio-wide installation at 85%, with schedule 100% completion by end of FY27",
+     "market": null
+    },
+    "numbers_note": "Total project value is ~₹26,120 million (₹2,612 crore). Smart meters are 14% of the ~₹10,100 crore order book (about ₹1,414 crore by arithmetic). J&K Lot-B alone is ₹383.39 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹2,612 crore spread over 120 months averages about ₹261 crore a year, roughly 7% of today's ₹3,620 crore sales. Installation, the heavier part, ends in FY27, so three years out only the O&M annuity remains, likely a smaller share of a larger sales base. The documents give no O&M revenue split.",
+    "earnings_effect": "Higher margin. Consolidated EBITDA margin rose to 16.38% from 13.2% while the standalone margin held at 13.45%, and management attributes the gap to SPV-level margins, especially smart metering.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "the improvement came from consolidation of margins at SPV level especially smart metering business due to increased execution"
+     },
+     {
+      "doc": "P1",
+      "quote": "Portfolio-wide installation at 85% as at 30 October 2026, up from 70% at FY26 close."
+     },
+     {
+      "doc": "P1",
+      "quote": "100% installed and certified; now in the 93-month O&M annuity phase"
+     }
+    ],
+    "watch": "Collection from state discoms over the 93-month O&M period, and whether the margin uplift continues once installation ends, are unproven."
+   },
+   {
+    "name": "TBCB transmission asset ownership and monetisation with IndiGrid",
+    "kind": "business_line",
+    "what": "Beyond building for clients, the company wins transmission projects in competitive bidding, builds and owns them, and then sells them to IndiGrid and other platform partners to release capital. It has won 4 such assets and monetised 3. Ishanagar (IPTL) has been commissioned, with 90% of order value received in Q3. Dhule (DPTL) is under execution, with closure expected by March 2027.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; 4 assets won and 3 monetised as at Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 423.5,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Platform- and asset-level investor collaborations; partnership for capital recycling",
+     "market": "₹73,875 crore of TBCB projects under bidding (25 projects), with ₹45,620 crore more to come"
+    },
+    "numbers_note": "The TBCB order book is ₹4,235 million (₹423.5 crore). The company also cites '$600 Mn transmission assets under PPP'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The TBCB order book of ₹423.5 crore is about 12% of the ₹3,620 crore sales but is executed over several years and is 4% of the order book, so it suggests a low single-digit share of sales.",
+    "earnings_effect": "Other income fell (₹28.5 crore vs ₹37.5 crore in Q2) because cash is being deployed into TBCB assets. Management describes the model as producing long-tenure, inflation-linked annuity cash flows until monetisation.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "IndiGrid partnership — Commissioning Done · Received 90% order value in Q3"
+     },
+     {
+      "doc": "P1",
+      "quote": "Other Income- Lower as capital being deployed in TBCB assets."
+     }
+    ],
+    "watch": "It depends on continued asset sales to IndiGrid and partners at good values to recycle capital."
+   },
+   {
+    "name": "Digital substations (fibre-based protection and control)",
+    "kind": "technology",
+    "what": "Substations are shifting from copper-based to fibre-based protection, control and monitoring. The company says it took an early position and is among very few Indian firms with delivered credentials in this work. It presents this as its sharpest differentiator in winning higher-margin, more sophisticated work.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or market figure is given specifically for digital substations.",
+    "earnings_effect": "Management says sophisticated engineering is where its margins live; no figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Techno took an early position and is among the very few Indian companies with proven delivered credentials"
+     }
+    ],
+    "watch": "This is a qualitative claim with no disclosed orders or revenue to show its scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Fresh orders won in H1 FY27 (aggregate inflow)",
+    "customer": null,
+    "value_cr": 2195,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "₹21,950 Mn"
+   },
+   {
+    "date": null,
+    "what": "Orders won in Q2 FY27 (aggregate)",
+    "customer": null,
+    "value_cr": 1528.4,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "INR 15,284 Mn won in Q2FY27"
+   },
+   {
+    "date": null,
+    "what": "Lowest-bidder (L1) position on orders awaiting award (not yet won)",
+    "customer": null,
+    "value_cr": 1191,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "L1 on ~INR 11,910 Mn"
+   },
+   {
+    "date": null,
+    "what": "Jammu & Kashmir Lot-B smart metering project, 2.5 lakh meters, completed",
+    "customer": null,
+    "value_cr": 383.39,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "2.5 lakh meters delivered · ₹383.39 Cr · 100% live"
+   },
+   {
+    "date": null,
+    "what": "Additional orders won after Q2 FY27",
+    "customer": null,
+    "value_cr": 311,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "INR 3,110 Mn additional order won Post Q2"
+   }
+  ],
+  "order_book": {
+   "value_cr": 10100,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "~ INR 101,000 Mn"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IndiGrid",
+    "what": "Partnership on TBCB transmission projects (Ishanagar, Dhule), with completed assets monetised to IndiGrid",
+    "opens": "Capital recycling, so the company can keep bidding for transmission assets without tying up its balance sheet",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Monetisation to IndiGrid and platform partners releases equity for redeployment"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "RailTel",
+    "what": "Partnership to roll out the edge data centre network across 23 states, with access to RailTel's fibre network",
+    "opens": "A national edge data centre footprint and access to 63,000+ km of fibre",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "23 states in partnership with RailTel"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Unnamed end user (Andhra Pradesh)",
+    "what": "End-user MoU for a 2 MW (facility load) data centre in Andhra Pradesh, now under construction",
+    "opens": "A built-to-suit data centre for a contracted end user, targeted live by H1 FY28",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Andhra Pradesh — 2 MW (facility) End User MoU"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Central Electricity Authority (CEA) plans ₹7.93 lakh crore of transmission investment over FY27–36, the company's core market",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "CEA plans ₹7.93 lakh crore for 1.37 lakh ckm of lines and 8.28 lakh MVA of substations over FY27–36"
+   },
+   {
+    "condition": "A large pipeline of competitively bid transmission projects",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "₹73,875 cr under bidding, ₹45,620 cr more to come"
+   },
+   {
+    "condition": "Record power demand that is now high all year, not only in summer",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "All-time peak of 270.8 GW in May 2026; September hit 269.6 GW (+17.5% YoY)"
+   },
+   {
+    "condition": "Fast growth in Indian data centre demand, though forecasts vary widely",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Hyperscale-led demand and long-dated policy support give Techno Digital a favourable backdrop."
+   },
+   {
+    "condition": "Substations moving to fibre-based digital protection and control",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Techno took an early position and is among the very few Indian companies with proven delivered credentials"
+   }
+  ],
+  "summary": "The three call 'transcripts' (T1–T3) and the second presentation (P2) are only cover letters with links, so all substance comes from the Q2 FY27 investor presentation (P1) and the exchange filings. The clearly new business is Techno Digital: it owns and runs data centres in Chennai (Phase 1 live), Noida (500 kW live), Kolkata and Andhra Pradesh, alongside a RailTel-partnered edge network. It has absorbed about ₹658 crore of capex, but no revenue is disclosed, so its potential share of the ₹3,620 crore sales cannot be sized despite a 250 MW target for FY32. Smart metering is the newer business that is already in the numbers. It has ₹2,612 crore of concessions and is 85% installed, and it lifted consolidated EBITDA margin to 16.38% from 13.2% while the standalone margin stayed at 13.45%. Ownership of competitively bid transmission assets, recycled through IndiGrid, is a smaller adjacent model, and putting cash into it has lowered other income. The core transmission business, with a ~₹10,100 crore order book and strong government capex plans behind it, still drives sales. Data centre returns, the smart-metering margin after installation ends, and discom payments are all unproven.",
+  "nothing_new_because": null
+ }
+}

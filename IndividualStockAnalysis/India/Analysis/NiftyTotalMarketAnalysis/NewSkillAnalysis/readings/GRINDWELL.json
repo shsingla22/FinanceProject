@@ -1,0 +1,521 @@
+{
+ "symbol": "GRINDWELL",
+ "stamp": "6b243301773bde10b7187377eadaebff",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:03",
+ "usage": {
+  "input": 23497,
+  "output": 6268,
+  "seconds": 51
+ },
+ "cost_usd": 0.219348,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3282.0,
+   "sales_prev_ttm_cr": 2891.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 884.0,
+   "sales_growth_latest_quarter": 0.14064516129032256,
+   "opm_pct": 19.0,
+   "industry": "Abrasives & Bearings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 351
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-29",
+    "title": "Investor presentation",
+    "doc_id": "106646614",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466224",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466966",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting, wherein the Board of Directors of the Company at their meeting held today i.e. December 12, 2025, considered, approved and took on record the following:a) Investment in Jamnagar Renewables Two Private Limited for sourcing of green energy: andb) Resignation of Mr. Krishnaswamy Visweswaran as the Company Secretary, Compliance Officer and Nodal Officer of the Company.",
+    "doc_id": "106467309",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Resignation — Resignation of Mr Krishnaswamy Visweswaran as Company Secretary, Compliance Officer and Nodal Officer of the Company, with effect from the close of business hours of February 6, 2026, consequent to an internal reorganization.",
+    "doc_id": "106467325",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Agreements — Investment in Jamnagar Renewables Two Private Limited for sourcing of green energy:The Board approved an enhancement of the investment quantum in Jamnagar Renewables Two Private Limited ( JRTPL ) from &#8377;77 lakhs (as approved on May 9, 2025) to an amount not exceeding &#8377;86 lakhs towards sourcing of green energy. This enhancement in investment is due to increase in planned capacity of powe",
+    "doc_id": "106467333",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106478885",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485098",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492038",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106495044",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106495131",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510068",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Grindwell Norton Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523497",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523504",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106523508",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Girish T Shajani as Company Secretary & Compliance Officer of the company w.e.f. February 08, 2026.",
+    "doc_id": "106523520",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — investment in Special Purpose Vehicle ('SPV') Of Sunsure Energy Private Limited",
+    "doc_id": "106523530",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — details of Key Managerial Personnel ( KMP ) under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106523558",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106541195",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Please find attached disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 pertaining to ESG Rating",
+    "doc_id": "106543704",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547721",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Please find attached disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 pertaining to ESG Rating",
+    "doc_id": "106556840",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106579465",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Rescission/termination(s) — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Termination of Agreements with Radiance MH Sunrise Thirteen Private Limited",
+    "doc_id": "106585313",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106615034",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Grindwell Norton Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615054",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — If the Dividend, as recommended by the Board of Directors, is approved at the AGM, payment of such dividend will be made on or from Tuesday, July 28, 2026, as under: i. To all Beneficial Owners in respect of shares held in dematerialised form as per the data as may be made available by the National Securities Depository Limited ( NSDL ) and Central Depository Service (India) Limited ( CDSL ) as of",
+    "doc_id": "106615128",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — In continuation of our disclosure dated February 6, 2026, we wish to inform you that the Company has executed the Share Subscription and Shareholders Agreement with Sunsure Energy Private Limited and Murli Solar Enery Private Limited, and the Power Purchase Agreement with Murli Solar Enery Private Limited on May 27, 2026, towards sourcing of renewable energy.",
+    "doc_id": "106644549",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Please find attached the intimation regarding reminder letter sent to holders of physical shares to update the KYC details and to dematerialize their shares",
+    "doc_id": "106659133",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Attached please find Business Responsibility & Sustainability Report for FY 2025-26",
+    "doc_id": "106682348",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Communication to shareholders - Notice of 76th Annual General Meeting and Annual Report for FY 2025-26",
+    "doc_id": "106683827",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Please find attached the outcome of the board meeting held today i.e. July 24, 2026",
+    "doc_id": "106709594",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Please find attached the Unaudited Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106709604",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Please find attached the ESG Rating from Crisil ESG Rating and Analytics Limited",
+    "doc_id": "106724678",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Please find attached the ESG Rating from NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106767690",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Please find attached the outcome of the board meeting held today i.e. October 29, 2026",
+    "doc_id": "106834109",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Please find attached Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106834113",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Please find attached disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106885178",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Grindwell Norton makes abrasives under the Norton brand, including grinding wheels, cut-off and flap discs, belts, sheets and rolls. It also makes Ceramics & Plastics (C&P), which covers performance ceramics and refractories, silicon carbide, high-performance plastics such as tubing, bearings and fluoropolymers, and life-science single-use products. Its customers are in steel, foundry and forge, general engineering, automotive, life science and medical, consumer products, and emerging areas such as EV, electronics, solar, space and aerospace. Revenue from operations was ₹3,073 crore in FY2025-26, up 9.3%, with exports of about ₹507 crore. Abrasives revenue grew about 6.3% that year against about 10.3% for C&P, and C&P has grown faster since 2019-20 (17.3% a year against 8.4%). Sales for the four quarters to September 2026 were ₹3,282 crore, up about 13.5% on the prior four quarters.",
+  "new": [
+   {
+    "name": "Life-science single-use bioprocess products (bags, assemblies, silicone tubing)",
+    "kind": "product",
+    "what": "Within Ceramics & Plastics, the company sells single-use bag assemblies for bioprocessing, cold storage bags for biopharmaceuticals at ultra-low temperatures, and platinum-cured silicone tubing (Sani-Tech). A C-Flex extrusion line started production in 2023, the presentation lists a 'capacity expansion in LS' (life sciences), and it shows a single-use bags investment at Bangalore. This moves the company into regulated pharma and bioprocess supply, which sits next to its plastics business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "C-Flex extrusion line commenced production in 2023; single-use bags investment shown in the May 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or capex is disclosed for life sciences on its own. It sits inside C&P, which grew about 10.3% in FY2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for life-science products, so they cannot be sized against ₹3,282 crore of trailing sales.",
+    "earnings_effect": "Not stated. At segment level, C&P EBIT grew about 15.1% against revenue growth of about 10.3% in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Single use bags assemblies - Singleuse bags constructed of a multilayer film optimized for bioprocessing applications"
+     },
+     {
+      "doc": "P1",
+      "quote": "Cold storage bags – The Cold Storage Bag is an advanced solution specifically designed for the storage and transportation of biopharmaceuticals at ultra-low temperatures"
+     },
+     {
+      "doc": "P1",
+      "quote": "Commenced production in 2023"
+     }
+    ],
+    "watch": "No figures show whether life-science sales are material or growing faster than the rest of C&P."
+   },
+   {
+    "name": "Semiconductor, PV-cell and electronics fluid-handling products",
+    "kind": "business_line",
+    "what": "The company now lists 'Emerging' end-markets (EV, electronics, solar, space and aerospace) among its served industries. For these it offers Furon high-purity tubing and valves for semiconductor and PV-cell manufacturing. It also exhibited integrated solutions for semiconductor and electronics manufacturing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shown in the May 2026 analyst presentation; no start date stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only number tied to this is exhibition activity ('Leads 53 Visitors'). There is no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figures are given for semiconductor or solar customers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Furon® Tubings & Valves – High-purity fluid handling solutions designed for safe, reliable, and contamination-free performance in semi-con & PV cell manufacturing."
+     },
+     {
+      "doc": "P1",
+      "quote": "Demonstrated integrated solutions enabling precision, reliability, and performance for semiconductor"
+     }
+    ],
+    "watch": "The evidence is products and exhibition leads; no customer wins or revenue are disclosed."
+   },
+   {
+    "name": "Performance ceramics & refractories expansion at Halol, including tap hole clay",
+    "kind": "capacity",
+    "what": "The performance ceramics and refractories (PCR) plant at Halol is being expanded: Phase 1 was completed in 2024 and Phase 2 is under way. A tap hole clay facility at Halol is also shown. Alongside this, the company has launched new tap hole clay grades for iron and steel blast furnaces, coil coat and ramming mass for foundries, and new shapes for the petrochemical, carbon black and sanitary ware markets. This adds capacity in C&P, the faster-growing segment.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Started in 2022; Phase 1 completed in 2024; Phase 2 work in progress",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total capex over the last five years was about ₹794 crore (6% of revenue). This is not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for PCR Halol or tap hole clay.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Phase 1 completed in 2024"
+     },
+     {
+      "doc": "P1",
+      "quote": "Total Capex during last 5 years amounting to ~Rs.794 crores (6% of Revenue)"
+     },
+     {
+      "doc": "P1",
+      "quote": "New products for Tap Hole Clay for I&S market"
+     }
+    ],
+    "watch": "The size and timing of Phase 2, and the revenue it adds, are not disclosed."
+   },
+   {
+    "name": "Non-woven abrasives new line",
+    "kind": "capacity",
+    "what": "A new non-woven abrasives line was started in 2024, alongside a coated paper maker completed at Bangalore in 2022. These add capacity in the abrasives segment.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Started in 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given for the line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Started in 2024"
+     }
+    ],
+    "watch": "It is not disclosed whether the line is complete or what output it will add."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-12",
+    "kind": "partnership",
+    "with": "Jamnagar Renewables Two Private Limited",
+    "what": "Investment increased from ₹77 lakh to up to ₹86 lakh in a renewable power producer, to source green energy",
+    "opens": "A captive-style green power supply; this lowers energy cost and emissions rather than adding sales",
+    "value_cr": 0.86,
+    "doc": "F005",
+    "quote": "The Board approved an enhancement of the investment quantum in Jamnagar Renewables Two Private Limited (“JRTPL”) from ₹77 lakhs (as approved on May 9, 2025) to an amount not exceeding ₹86 lakhs towards sourcing of green energy."
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "partnership",
+    "with": "Sunsure Energy Private Limited (SPV: Murli Solar Enery Private Limited)",
+    "what": "Investment of up to ₹1.1 crore in a solar SPV, with the shareholders' agreement and power purchase agreement signed on 2026-05-27",
+    "opens": "Renewable power sourcing; not a new business",
+    "value_cr": 1.1,
+    "doc": "F016",
+    "quote": "The Board approved an investment not exceeding ₹11,000,000/- (Indian Rupees Eleven Million only) in the SPV of Sunsure Energy Private Limited towards sourcing of renewable energy."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Anti-dumping duty was levied on goods the company imports. The amount is small (about ₹0.18 crore plus a fine and penalty), and the company says there is no material impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F009",
+    "quote": "This is to inform you that the Company has received an Order from the Office of The Commissioner of Customs, Chennai II (Import) for payment of Anti-Dumping Duty and the requisite information under the said Regulation is annexed."
+   }
+  ],
+  "summary": "Grindwell Norton is an established abrasives and ceramics & plastics maker. Its newer activity is mostly adjacent extensions inside Ceramics & Plastics: single-use bioprocess bags, cold-storage bags and silicone tubing for life sciences, and high-purity Furon tubing and valves aimed at semiconductor and PV-cell manufacturing. It is also adding capacity through the PCR Halol expansion (Phase 2 under way), a tap hole clay facility, a new non-woven abrasives line, and life-science extrusion capacity, within about ₹794 crore of capex over five years. None of these is given a revenue, order or target figure, so their size against trailing sales of ₹3,282 crore cannot be judged from the documents. The numbers show only that C&P is the faster grower: revenue up about 10.3% and EBIT up about 15.1% in FY2025-26, against about 6.3% revenue growth for abrasives. Trailing sales are up about 13.5% year on year. No large orders, order book or new joint ventures were disclosed; the year's filings are mainly small tax orders and small investments to source renewable power. No call transcript was among the documents. Whether life sciences and semiconductor become a meaningful share of sales is unproven.",
+  "nothing_new_because": null
+ }
+}

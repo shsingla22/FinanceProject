@@ -1,0 +1,611 @@
+{
+ "symbol": "TIMKEN",
+ "stamp": "e20a502fea0aa54daf174ccab0d30052",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:11:04",
+ "usage": {
+  "input": 61222,
+  "output": 13564,
+  "seconds": 108
+ },
+ "cost_usd": 0.516168,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3735.0,
+   "sales_prev_ttm_cr": 3193.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 969.0,
+   "sales_growth_latest_quarter": 0.25355756791720574,
+   "opm_pct": 18.0,
+   "industry": "Abrasives & Bearings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 328
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841464",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735183",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636439",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534307",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Acquisition — Timken India Limited has informed that in furtherance to our earlier communication dated 3 November, 2025, we wish to inform that Share Purchase Agreement for purchase of equity shares of Timken GGB Technology Private Limited from Timken Europe B.V. and The Timken Company has been executed on 21 November, 2025 between the parties. You are kindly requested to take note of above.",
+    "doc_id": "106452518",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Acquisition — In furtherance to our earlier communications dated 3 November, 2025 & 22 November, 2025, we wish to inform that purchase of equity shares of Timken GGB Technology Private Limited from Timken Europe B.V. and The Timken Company has been completed on 1 December, 2025. You are kindly requested to take note of above.",
+    "doc_id": "106458472",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106463187",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform about change in Senior Management Personnel. Please see attachment for more details:",
+    "doc_id": "106463204",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — APPEAL AGAINST ORDER PASSED BY DISTRICT CONSUMER DISPUTES REDRESSAL COMMISSION, SHIMLA : UPDATE",
+    "doc_id": "106470408",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — ORDER PASSED BY INCOME TAX DEPARTMENT, ASSESSMENT UNIT",
+    "doc_id": "106472684",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — ORDER PASSED BY INCOME TAX DEPARTMENT, ASSESSMENT UNIT: UPDATE",
+    "doc_id": "106478704",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Agreement to acquire shares of other entity : Update",
+    "doc_id": "106483663",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 and 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we write to inform that: Please see the attachment for more details.",
+    "doc_id": "106520404",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106520422",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106564983",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106595590",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106599183",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — We are in receipt of communication stating that CB Management Services Private Limited (Registrar and Transfer Agent) has amalgamated with MUFG Intime India Private Limited with effect from 8 May, 2026 pursuant to Order passed by Regional Director (WR), Registrar of Companies, Mumbai. You may note that MUFG Intime India Private Limited will act as Registrar and Transfer Agent of the Company and th",
+    "doc_id": "106620199",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 and 33 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we write to inform that: Please see the attachment for more details.",
+    "doc_id": "106628414",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106628438",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106628443",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we write to inform you about civil suit filed by Artech International Private Limited against the Company before High Court of Calcutta. Artech International Private Limited was appointed as Distributor of the Company through execution of Distributor Agreement(s). The Company vide notice dated 8 ",
+    "doc_id": "106648934",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform about an Order passed by Hon ble High Court of Gujarat at Ahmedabad in the matter of Antifriction Bearings Corporation Limited (amalgamated with Timken India Limited) V/s Anil Ambalal Modi. For more details please see attachment.",
+    "doc_id": "106669777",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — Communication To Members In Respect Of Deduction Of Tax At Source On Dividend. Please see attachment for more details.",
+    "doc_id": "106689145",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — Please find attached press release regarding BIS Licenses obtained by Timken India Limited. This is for your information and record.",
+    "doc_id": "106695995",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — In furtherance to our earlier communication dated 18 May, 2026 regarding Amalgamation ofTimken GGB Technology Private Limited (a wholly owned subsidiary) with the Company, wewrite to inform you that National Company Law Tribunal (NCLT) has accepted first motionapplication for Scheme of Amalgamation amongst Timken India Limited and Timken GGBTechnology Private Limited and the Company is now in the ",
+    "doc_id": "106709889",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Timken India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725115",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106725157",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we write to inform you that: Mr. Pramesh Maheshwari has joined the Company as President - India and Southeast Asia Mr. Anubhav Khajuria has been promoted as General Manager HR and Both have been appointed as Senior Management PersonnelFor more details, please see",
+    "doc_id": "106814697",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Timken India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835221",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — In furtherance to our earlier communication dated 13 July, 2026, please find attached press release regarding BIS Licenses obtained by Timken India Limited.",
+    "doc_id": "106837219",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby give an update on Order passed by Office of the Commissioner (Appeals), Central Goods and Service Tax & Central Excise. Please see attachment for more details.",
+    "doc_id": "106842607",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Management — Pursuant to Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform about changes in Senior Management Personnel. Please see attachment for more details.",
+    "doc_id": "106876557",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Timken India makes and sells roller bearings, mainly tapered roller bearings, and also trades bearings imported from sister companies. It sells to Indian Railways and wagon builders, to makers of commercial vehicles, tractors and off-highway equipment, to process industries such as steel, cement and wind gearboxes, through distributors, and as exports mostly to its US parent. In the September 2026 quarter, standalone revenue was ₹969.3 crore. By segment, that was rail ₹156.7 crore (16%), mobile/others ₹204 crore (21%), distribution ₹148.8 crore (15%), process ₹190.9 crore (20%) and exports ₹262.7 crore (27%). In FY26 about 65% of sales were made in India and 35% imported. The CFO put the recent manufactured-to-traded mix at roughly 75/25.",
+  "new": [
+   {
+    "name": "Bharuch spherical and cylindrical roller bearing plant (SRB/CRB)",
+    "kind": "capacity",
+    "what": "This is a new plant in Bharuch, Gujarat, that makes spherical roller bearings (SRB) and cylindrical roller bearings (CRB), mainly for industrial customers. These bearings were previously largely imported. All lines were capitalised by Q3 FY26, and the plant is now in ramp-up while customers approve each part (PPAP). Quarterly revenue from the plant rose from about ₹12–15 crore in Q3 FY26 to about ₹60 crore in Q4 FY26, ₹50 crore in Q1 FY27 and about ₹75 crore in Q2 FY27. Sales so far lean heavily towards exports to group companies.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Lines capitalised by Q3 FY26 (December 2025 quarter); the plant generated about ₹80 crore in FY26.",
+    "numbers": {
+     "revenue_cr": 75,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 7.7,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 720,
+     "target": "Utilisation 'overall would be between 70% to 75%' by the end of FY27. The SRB lines are at 70% and the CRB lines at 50–60%. Peak revenue would follow an asset turn of '2-ish', but 'won't be INR1,000 crores'.",
+     "market": "An analyst on the Q3 FY26 call cited an opportunity of about INR17 billion (₹1,700 crore) for SRB and INR20 billion (₹2,000 crore) for CRB, based on imports. Management did not restate this figure."
+    },
+    "numbers_note": "Share of sales is ₹75 crore divided by ₹969 crore of quarterly sales. Growth of 50% is quarter-on-quarter (₹50 crore in Q1 FY27 to ₹75 crore in Q2 FY27). The ₹720 crore capex includes the building, which management put at about half of the total.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At about 60% utilisation the plant runs at ₹75 crore a quarter, or roughly ₹300 crore a year, which is about 8% of trailing sales of ₹3,735 crore. Management guides to an asset turn of about 2 on a total investment of ₹720 crore, of which about half is building. That points to a peak of several hundred crore but below the ₹1,000 crore management ruled out, so the plant could reach just over 10% of today's sales.",
+    "earnings_effect": "The plant has been a drag during ramp-up. Ramp-up cost hit PBT margin by about 170 basis points in Q3 FY26, and the plant was still 'very close to the breakeven' in Q4 FY26. Management says SRB and CRB go to industrial customers, which earn better margins than automotive, and that rising utilisation will improve margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So SRB lines, we have already reached 70% for the quarter, what we promised in the last quarter. CRB lines are still below 60%, I would say. So on an average, it is at 60%. And from a revenue perspective for this quarter was very close to INR75 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "So total investment is roughly around INR720-odd crores including the forex and all the stuff."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, it is heavily towards exports."
+     }
+    ],
+    "watch": "The ramp-up is behind plan. The May 2026 call targeted 70% utilisation by July, but the latest call shows 60% overall with the CRB lines lagging, and domestic customer approvals are still pending, so sales depend on exports to the parent."
+   },
+   {
+    "name": "Jamshedpur rail bearing expansion",
+    "kind": "capacity",
+    "what": "This is a new rail bearing line at Jamshedpur costing about ₹120 crore, built with imported robotic equipment. Management says it can also make bearings for future high-speed rail. Trial runs are scheduled for November–December 2026, after which customers must approve the parts before commercial supply. Management plans to sell to both Indian and overseas rail markets, including Africa and North America.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Investment under way through FY26; production targeted for December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "'December, we should start producing'. The asset turn is '2 to start with'. An analyst's figure of about 30% utilisation by the FY27 exit was called 'a fair assumption'.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Capex of ₹120 crore at the stated asset turn of 2 implies about ₹240 crore of sales a year at full use. That is about 6% of trailing sales of ₹3,735 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the new line would start getting into the trial runs in November and December only, then the PPAPs would start and then we'll qualify those lines."
+     },
+     {
+      "doc": "T3",
+      "quote": "So yes, we are roughly at INR120-plus crores for capex."
+     },
+     {
+      "doc": "T3",
+      "quote": "On terms of total asset turns, we are looking at 2 -- so 2 to start with"
+     }
+    ],
+    "watch": "Indian rail demand is described as 'slow and steady'. Railway tenders were delayed and rail fell to 16% of Q2 sales, so the new capacity may fill slowly."
+   },
+   {
+    "name": "Acquisition of Timken GGB Technology (plain bearings)",
+    "kind": "acquisition",
+    "what": "Timken India bought Timken GGB Technology from its parent group, completing the purchase on 1 December 2025. GGB makes plain (bush) bearings, a product Timken India did not make before. GGB sells mainly into distribution and process industries and earns high margins. The company is now merging GGB into itself, and the NCLT has accepted the first-motion application.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Purchase completed 1 December 2025; amalgamation approved by the Board in May 2026.",
+    "numbers": {
+     "revenue_cr": 16.6,
+     "revenue_period": "Q4 FY26 (quarter to March 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "GGB's last full financial year showed revenue of ₹50 crore and PBT of about ₹19.5 crore. Management put GGB's annual run-rate at ₹50–55 crore. Q2 FY27 consolidated revenue of ₹986 crore less standalone ₹969 crore is about ₹17 crore. This is a difference of stated figures, not a disclosed GGB number.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "GGB's own business runs at about ₹50–55 crore a year, about 1.4% of trailing sales of ₹3,735 crore. Local manufacturing of plain bearings is treated as a separate item below.",
+    "earnings_effect": "Higher margin than the core business. GGB earned PBT of ₹4.6 crore on ₹16.6 crore of revenue in Q4 FY26, which management called 'very strong PBT at close to 30%, 32%'.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "purchase of equity shares of Timken GGB Technology Private Limited from Timken Europe B.V. and The Timken Company has been completed on 1 December, 2025."
+     },
+     {
+      "doc": "T4",
+      "quote": "If we look at it the last financial year, they had a revenue of INR50 crores with a profit before tax of very close to INR19.5 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "the revenue was INR16.6 crores and the profit before tax was INR4.6 crores."
+     }
+    ],
+    "watch": "GGB is small against the company. Its value depends on the merger synergies management promises and on growth beyond today's run-rate."
+   },
+   {
+    "name": "Local manufacture of GGB plain bearings (FRC and metal-polymer lines) at Bharuch",
+    "kind": "technology",
+    "what": "The company is installing lines at Bharuch to make GGB plain bearings in India, using fibre-reinforced composite (FRC) and metal-polymer materials. These products are currently imported. The machines have arrived but have not yet been capitalised or run. Meanwhile, the company is winning orders and supplying imported GGB product. Management links this technology to wind gearboxes, where plain bearings are replacing roller bearings in the lower stages.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The FRC line was planned in FY26 for installation around Q1–Q2 FY27. The latest call says the machines are on site but not yet run.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "The asset turn is 'anywhere we do close to 1.5 to 2'.",
+     "market": null
+    },
+    "numbers_note": "The Q3 FY26 call gave about ₹35 crore for the FRC line alone. The latest call gives ₹35 crore each for FRC and metal-polymer, ₹70 crore in total.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Capex of ₹70 crore at the stated asset turn of 1.5–2 implies ₹105–140 crore of sales a year. That is about 3–4% of trailing sales of ₹3,735 crore.",
+    "earnings_effect": "Not stated for the new lines. The existing GGB business earns PBT margins of about 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this Bharuch investments for GGB, what's going on for both FRC and metal polymer put together, I think INR35 crores, INR35 crores, INR70 crores of investments."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the asset turn is anywhere we do close to 1.5 to 2."
+     },
+     {
+      "doc": "T1",
+      "quote": "No. We have not yet capitalized. The machines are here. We still have to run them, and we are in the process of doing that."
+     }
+    ],
+    "watch": "The lines have not yet run. Customers still have to qualify locally made product, and some wind gearbox makers make simple plain bearings in-house."
+   },
+   {
+    "name": "Bearings for wind turbine gearboxes",
+    "kind": "customer_class",
+    "what": "Wind turbine gearboxes have become the main growth driver of the process segment. Gearbox makers are shifting production to India, and domestic wind installations are rising. Timken India does not make wind bearings itself. It buys them from sister companies, which are localising larger sizes in India, and it focuses on gearbox bearings rather than the commoditised main-shaft bearings.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Called out as a growth driver on the Q1 FY27 and Q2 FY27 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No wind revenue is disclosed. The whole process segment was ₹190.9 crore (20%) in Q2 FY27 and grew about 30% year-on-year in Q1 FY27, 'largely' because of wind.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no wind revenue, target or capacity figure to size this by.",
+    "earnings_effect": "Not stated. These are traded products bought from sister companies, and management steers away from commoditised main-shaft business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within processing wind is doing well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Timken India Limited does not make the wind bearings. We buy from the sister concerns and sister concerns are investing in large sizes domestically."
+     },
+     {
+      "doc": "T2",
+      "quote": "Some of it is metal, but largely it is wind."
+     }
+    ],
+    "watch": "Larger turbines are moving to plain bearings in the lower gearbox stages, some of which makers produce in-house, and margins on traded wind product are not disclosed."
+   },
+   {
+    "name": "Export surge to the US parent, with North American rail ahead",
+    "kind": "geography",
+    "what": "Exports, mostly tapered bearings sold to the US parent, jumped about 60% year-on-year in Q2 FY27 to ₹262.7 crore, or 27% of sales. That makes exports the largest segment. Management expects further gains as the parent aligns to North American rail customers. The Bharuch plant's output is also tilted to these intercompany exports.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Export momentum built from Q4 FY26 (₹222 crore) through Q2 FY27 (₹262.7 crore).",
+    "numbers": {
+     "revenue_cr": 262.7,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 27,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'the momentum is going to be pretty healthy in quarters to come'. The North American rail benefit 'won't be immediate'.",
+     "market": null
+    },
+    "numbers_note": "The 60% year-on-year growth figure was stated by an analyst on the call and was not disputed by management.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports are already 27% of quarterly sales (₹262.7 crore of ₹969.3 crore), and management expects continued growth.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "and exports was at INR262.7 crores, which was 27%."
+     },
+     {
+      "doc": "T1",
+      "quote": "exports has seen a very strong growth of 60% Y-o-Y and 30% Q-o-Q."
+     },
+     {
+      "doc": "T1",
+      "quote": "And very soon, with North American rail market also Timken Company, they are getting aligned to the buying behavior of those customers, I think more better days in terms of export are going to be there."
+     }
+    ],
+    "watch": "These exports go to a single related party, so they depend on the parent's sourcing choices and on US tariffs. The CFO also flags softer export seasonality in the December quarter."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-01",
+    "kind": "acquisition",
+    "with": "Timken Europe B.V. and The Timken Company (sellers of Timken GGB Technology Private Limited)",
+    "what": "Purchase of the shares of Timken GGB Technology, a group plain-bearing company.",
+    "opens": "Plain (bush) bearings and the FRC and metal-polymer technologies, which Timken India did not have before.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "purchase of equity shares of Timken GGB Technology Private Limited from Timken Europe B.V. and The Timken Company has been completed on 1 December, 2025."
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "acquisition",
+    "with": "Timken GGB Technology Private Limited (wholly owned subsidiary)",
+    "what": "Scheme of amalgamation of GGB into Timken India. The NCLT has accepted the first-motion application.",
+    "opens": "Simplified structure and cost synergies, and brings plain bearings inside the listed company.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "National Company Law Tribunal (NCLT) has accepted first motion application for Scheme of Amalgamation amongst Timken India Limited and Timken GGB Technology Private Limited"
+   },
+   {
+    "date": "2026-03-23",
+    "kind": "acquisition",
+    "with": "Sunstreamgreen Energy C&I Three Private Limited",
+    "what": "Purchase of a 26.1% stake to buy power under a group captive scheme.",
+    "opens": "Captive renewable power for its plants, aimed at energy security and lower cost. It is not a new business.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "purchase of 26.1% equity shares of Sunstreamgreen Energy C&I Three Private Limited (Target Company) has been completed on 23 March, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Broad input-cost inflation in carbides, steel, gas, labour and base oil. The company is trying to pass this on, but pricing lags, especially with automotive customers and fixed-price railway and annual rate contracts.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Carbides have gone 200% up. Steel is going up and then your gases have already gone up."
+   },
+   {
+    "condition": "Delayed Indian railway tenders cut rail sales and hurt the product mix in Q2 FY27. Interim orders are being placed on wagon builders.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yeah, rail was low in the quarter. That is the unfavorable mix because the global -- the rail tender was delayed."
+   },
+   {
+    "condition": "Wind gearbox production is shifting to India, and domestic wind installations are picking up.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Chinese and others are moving a lot of production of the gearboxes into India, and we are in a nice spot there."
+   },
+   {
+    "condition": "India's trade deals with the US and the EU, with lower US tariffs, are expected to help Indian bearing exports and the loading of the Bharuch plant.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So these developments, which have come in over the last couple of weeks, are expected to strengthen the export opportunities for engineering and industrial product companies, which includes the bearing and the related components as well over the medium to long term."
+   },
+   {
+    "condition": "BIS quality certification for bearings sold in the domestic market. The company has obtained it for CRB, CRB rollers and TRB rollers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "during the quarter, we have secured the BIS certification for CRB and CRB rollers and TRB rollers"
+   }
+  ],
+  "summary": "The main new things at Timken India are new capacity and a new product family. First, the Bharuch spherical and cylindrical roller bearing plant (about ₹720 crore invested) is now selling about ₹75 crore a quarter, roughly 8% of sales, at about 60% utilisation. It could reach just over 10% of today's sales at full use, at an asset turn of about 2. Second, the ₹120 crore Jamshedpur rail line starts trial runs in November–December 2026 and could add about ₹240 crore a year, around 6% of sales, if rail demand allows. Third, the December 2025 purchase of Timken GGB brought in plain bearings, a business of about ₹50–55 crore a year at roughly 30% PBT margin. A further ₹70 crore of FRC and metal-polymer lines could add about ₹105–140 crore once running. Exports to the US parent have surged to 27% of sales, and wind gearboxes now drive the process segment, but both extend existing business rather than open new ones. Bharuch was a drag on margin during ramp-up and is now near breakeven, and management says its industrial products earn better margins than automotive. Still unproven: the Bharuch ramp-up has slipped against the 70%-by-July target, CRB lines lag and sales lean on intercompany exports. The new rail and plain-bearing lines have not yet run, and cost inflation and delayed railway tenders are pressing on margins now.",
+  "nothing_new_because": null
+ }
+}

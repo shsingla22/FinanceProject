@@ -1,0 +1,689 @@
+{
+ "symbol": "CASTROLIND",
+ "stamp": "48a515381d0ff845ba86f19f2fa9166c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:19:37",
+ "usage": {
+  "input": 101851,
+  "output": 11565,
+  "seconds": 92
+ },
+ "cost_usd": 0.6387039999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6591.0,
+   "sales_prev_ttm_cr": 5636.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1735.0,
+   "sales_growth_latest_quarter": 0.272927366104182,
+   "opm_pct": 15.0,
+   "industry": "Lubricants",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 373
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834713",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734417",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608427",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526563",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437664",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862539",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-29",
+    "title": "Investor presentation",
+    "doc_id": "106646386",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Mayank Pandey as Other of the company w.e.f. January 01, 2026.",
+    "doc_id": "106444105",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Press Release as enclosed.'. Castrol India Limited has informed the Exchange regarding 'Press Release as enclosed.'.",
+    "doc_id": "106468141",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Castrol India expands its Auto Care portfolio with new Aesthetic Care range.\".",
+    "doc_id": "106473763",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "News Verification — The Exchange has sought clarification from Castrol India Limited with respect to recent news item captioned BP to sell 65% stake in Castrol to Stonepeak for $6 bn, Castrol India shares rise 8%. The response from the Company is awaited.",
+    "doc_id": "106476398",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — a press release dated December 24, 2025, titled \"Press Release as enclosed.\".",
+    "doc_id": "106476418",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Agreements — Agreements",
+    "doc_id": "106476442",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Public Announcement-Open Offer — UBS Securities India Pvt Ltd has submitted to the Exchange a copy of PUBLIC ANNOUNCEMENT UNDER REGULATIONS 3(1), 4 AND 5(1) READ WITH REGULATIONS 13(2)(e), 14 AND 15(1) OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011, AS AMENDED, for the attention of the public shareholders of the company.",
+    "doc_id": "106476775",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476795",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106491527",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Appointment — Appointment of Mr. V Kaushik Vedula as Vice President & Head Marketing of the company w.e.f. February 02, 2026.",
+    "doc_id": "106491543",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "News Verification — The Exchange has sought clarification from Castrol India Limited with respect to recent news item captioned BP to sell 65% stake in Castrol to Stonepeak for $6 bn, Castrol India shares rise 8%. The response from the Company is attached.",
+    "doc_id": "106491848",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Press Release as enclosed.'.",
+    "doc_id": "106507834",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Castrol India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518426",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Press Release as enclosed.'.",
+    "doc_id": "106584535",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Retirement — Cessation of Senior Management Personnel.",
+    "doc_id": "106601143",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Castrol India Limited has submitted to the Exchange, the financial results for the quarter ended March 31, 2026.",
+    "doc_id": "106602425",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr. Anoop Jindal as Vice President, B2B Sales-OEM & South Asia of the company w.e.f. June 01, 2026.",
+    "doc_id": "106630853",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Cessation — Cessation of Mr. Anoop Jindal as Vice President & Head-Customer Excellence & Operations of the company w.e.f. May 31, 2026.",
+    "doc_id": "106630857",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Thursday, 28 May 2026 Appointment of Managing Director.",
+    "doc_id": "106645139",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Cessation — Cessation of Mr. Saugata Basuray as Interim CEO of the company w.e.f. May 31, 2026.",
+    "doc_id": "106645149",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr. Saugata Basuray as Managing Director of the company w.e.f. June 01, 2026.",
+    "doc_id": "106645152",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Press Release titled as \"Castrol India highlights rising demand for smoother riding experiences with new Bike Smooth, Toh Life Smooth campaign\".",
+    "doc_id": "106666578",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Disclosure Under Regulation 30(5) of the SEBI (LODR) Regulations, 2015 is Enclosed.'.",
+    "doc_id": "106675608",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Press Release titled Tata Motors and Castrol India collaborate to advance used oil circularity across the lubricant value chain'.",
+    "doc_id": "106679051",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Castrol India Limited has informed the Exchange of Newspaper Publication for Notice on Postal Ballot.",
+    "doc_id": "106709632",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Castrol India Limited has submitted to the Exchange the unaudited financial results of the Company for the quarter and half year ended 30 June 2026.",
+    "doc_id": "106723984",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Link to the Updated Presentation.'.",
+    "doc_id": "106755209",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Press release as enclosed'.",
+    "doc_id": "106804346",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Castrol India Limited has submitted to the Exchange, the financial results for the Quarter and Nine Months ended September 30, 2026.",
+    "doc_id": "106827552",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Disclosure of details of agreements under Regulations 30 and 30A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended.",
+    "doc_id": "106839415",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Agreements — Disclosure of details of agreements under Regulations 30 and 30A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended.",
+    "doc_id": "106839419",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation — Resignation of Mr. Jyoti Prakash as Vice President & Head Supply Chain of the Company (Senior Management Personnel position) w.e.f. close of business hours on 14 January 2027.",
+    "doc_id": "106844234",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106844291",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Public Announcement-Open Offer — UBS Securities India Private Limited has Submitted to the Exchange a copy of detailed public statement in terms of Regulations 3(1), 4 and 5(1) read with Regulations 13(4), 14(3) and 15(2) and other applicable Regulations to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in regulation 10 of SEBI (SAST) Regulations, 2011, as amended. to the public sharehol",
+    "doc_id": "106853249",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Share Transfer Agent for Correspondence.'",
+    "doc_id": "106872798",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Castrol India makes and sells lubricants under the Castrol brand, mainly engine oils for two-wheelers, cars and commercial vehicles. It sells them through about 167,000 retail outlets, about 46,000 of them rural, and through workshops and OEM partners such as Tata, Maruti and JCB, and it also sells industrial lubricants and fluids. In April 2026 management said commercial vehicles and two-wheelers together are about 60% of sales, cars 15-20%, and industrial the rest. In August 2026 it said industrial is about 15% of the overall business. Sales for the four quarters to September 2026 were ₹6,591 crore. The company normally targets a 21-24% EBITDA margin, but the September 2026 quarter came in at about 15% because raw material costs rose sharply.",
+  "new": [
+   {
+    "name": "Data-centre cooling fluids",
+    "kind": "business_line",
+    "what": "Castrol India offers fluids developed by global Castrol for liquid cooling of data-centre servers, both immersion cooling and direct-to-chip cooling. It has been running long trials with hyperscalers and data-centre developers in India. Some trials have produced some business, and two of its formulations were recently certified by NVIDIA. This is a market the company was not in before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Pilots were discussed on the November 2025 call; in August 2026 management said some trials had resulted in some business; the NVIDIA certification came about 1.5 months before the 26 October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Described (November 2025) as 'a global opportunity which runs into millions of liters of coolant'"
+    },
+    "numbers_note": "The only economics given is a Western benchmark margin of about US$1 per litre. That is a per-litre figure, not a crore amount, so it is not converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the business is not a substantial part of revenue or profit today and declines to size it. No revenue, volume or target is stated, so its size against ₹6,591 crore of sales cannot be judged.",
+    "earnings_effect": "The former MD said the accepted coolant margin in the West is about US$1 per litre and that the business would add to existing earnings rather than replace them. There is no Indian margin data.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "about 1.5 months back, 2 of our latest products are certified by NVIDIA, which means that data centers which are going to bring in NVIDIA chips and which will look into direct-to-chip cooling, we would have products which have been certified to use in those data centers."
+     },
+     {
+      "doc": "T1",
+      "quote": "They wouldn't form a substantial part of our revenue and profit today, and hence any specific comments on that perhaps is not appropriate."
+     },
+     {
+      "doc": "T5",
+      "quote": "And I said last time that in coolant space, the accepted margin in Western world is about $1 per liter."
+     }
+    ],
+    "watch": "Trial cycles are long, the cooling technology is still being chosen, and management could not say whether global hyperscalers would buy through Castrol India or another Castrol entity."
+   },
+   {
+    "name": "Industrial lubricants and chemical management services",
+    "kind": "business_line",
+    "what": "Industrial lubricants are an older business that management made a growth priority from around end-2024 / early 2025. The company is winning customers in steel and cement, launching metalworking fluids and circulating oils such as Magna CTX, localising products, and offering chemical management services at customer plants. The business has grown volumes at double digits for several quarters and added close to 400 customers net. It is the largest growth engine that is already visible in the numbers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Management said the strategy was announced around end-2024 / early 2025 and the business has been on a strong growth path for 1.5 to 2 years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects industrial 'to grow ahead of the market' and its share to rise; the former MD said he did not see industrial becoming larger than automotive over 10 years.",
+     "market": "India industrial market 'valued at $1.7 trillion* (7.26% CAGR till 2031)' per the presentation"
+    },
+    "numbers_note": "The share figures differ between documents. August 2026 says about 15% of the business. February 2026 gives 12-13% in one answer and 10-12% in another. November 2025 says 13-14% of volumes. Growth is stated only as 'double digit', and the presentation shows >10% average volume growth in B2B and industrial channels.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Industrial is already about 15% of the business and is growing at double digits against high-single-digit growth for the rest. That points to a share in the mid-to-high teens three years out, well below automotive.",
+    "earnings_effect": "Industrial carries a lower margin than automotive. On the former MD's index, its gross margin is under 25-30 against 100 for automotive, and he blamed part of the 2025 margin dilution on the mix shift. In October 2026, however, management said the industrial margin is healthy and on track to be higher than a year earlier, helped by localisation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Industrial business, as you would remember in the past, we've spoken about it, has contributed about 15% of our overall business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Customer growth in the industrial business has been strong. This business continues to grow double digits."
+     },
+     {
+      "doc": "T5",
+      "quote": "if automotive lubricant gross margin is 100 index, then lubricants in industrial will be less than 25, 30."
+     }
+    ],
+    "watch": "Faster industrial growth dilutes group margins, and part of industrial pricing depends on contract clauses whose pass-through lags cost inflation."
+   },
+   {
+    "name": "Auto Care range (vehicle care products beyond lubricants)",
+    "kind": "product",
+    "what": "Auto Care is a range of vehicle care products that are not lubricants, including rider care, helmet cleaner, aesthetic care, mechanical care and chain care. It is sold through physical stores, e-commerce and modern trade. The company added an Aesthetic Care range in December 2025 and further launches in 2026. It opens a new repeat-purchase consumer category.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "'introduced a few years back'; the helmet cleaner launched in Q3 2025; the Aesthetic Care range came in December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is given. The 1Q 2026 presentation shows '100K+' Auto Care units sold. Store reach is stated as 67,000 outlets in February 2026 but about 50,000 in October 2026, so the figures are inconsistent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only unit counts and store reach are given, with no value or target, so the range cannot be sized against ₹6,591 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Auto Care, which is an adjacent business that we introduced a few years back is now available across 50,000 physical stores, is doing very well on e-commerce and modern trade."
+     },
+     {
+      "doc": "T5",
+      "quote": "As I shared during the launch, the helmet cleaner is a natural extension of our auto care portfolio, solving an everyday need for riders while opening a new repeat use category for our business."
+     }
+    ],
+    "watch": "No sales figures are disclosed, so it is unproven whether the range is more than a brand extension."
+   },
+   {
+    "name": "Service and maintenance network (Castrol Auto Service, EV aftersales)",
+    "kind": "business_line",
+    "what": "Management aims to turn Castrol from a lubricant supplier into a service and maintenance company. The vehicle for this is about 870 Castrol Auto Service centres (up from about 580 in late 2024), over 1,000 Rural Service Express kiosks, workshop programmes, and an investment in ki Mobility Solutions. Under a 2025 MoU with VinFast, Castrol workshops provide aftersales service for VinFast EVs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The ambition was set out by the MD in November 2025; the ki Mobility investment dates from 2023; the VinFast MoU was signed in Q3 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'every quarter, you will start seeing some small numbers coming in and over a period of time, will add to a sizable number' (former MD, November 2025)",
+     "market": null
+    },
+    "numbers_note": "Revenue from ki Mobility and services is described as small and is not separately disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gave no figure or mix target and said in November 2025 it was 'too early' to guide on the mix.",
+    "earnings_effect": "Management described this as requiring a lot of effort and resources, which implies an investment phase. No margin is stated. The ki Mobility stake is revalued every six months and produced an OCI charge of about ₹66 crore in Q2 2026.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We are looking at transforming Castrol from a lubricant provider to a full service and maintenance company."
+     },
+     {
+      "doc": "T5",
+      "quote": "Under this agreement, VinFast will leverage Castrol's workshop network, select Castrol auto service outlets, if you will, to provide aftersales service for VinFast EV customers nationally."
+     },
+     {
+      "doc": "T1",
+      "quote": "our long-term ambition is to evolve from a lubricants company into a broader mobility solutions and maintenance partner."
+     }
+    ],
+    "watch": "No service revenue is disclosed, and the value of the ki Mobility investment moves with listed peers."
+   },
+   {
+    "name": "EV fluids (Castrol ON range)",
+    "kind": "product",
+    "what": "These are transmission fluids, greases and thermal/battery coolants for electric vehicles. The company says about 70% of car OEMs in India have approved Castrol products for EVs. It is working with Ather Energy and Tata electric vehicles and plans to localise formulations at its Patalganga technology centre.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The Castrol ON range was launched before late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "EVs are roughly 10% of new two-wheelers and 5-6% of new cars sold each year, per management"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says EV fluids are not a material part of the business because the EV population is small. Nothing indicates the share reaching 2% of sales within three years.",
+    "earnings_effect": "Management says EV margins overall are in the same range as the core automotive business. EVs use fewer litres per vehicle.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And in India, as things stand today, about 70% of the OEMs, especially in cars, they have approved Castrol products and are used in a lot of the vehicles over there."
+     },
+     {
+      "doc": "T4",
+      "quote": "So therefore, it is not a material part of our business today, but we are prepared and ready to cater to the demand as that business scales up."
+     },
+     {
+      "doc": "T4",
+      "quote": "On an aggregate basis, I would say the EV margins would be at the same range as if you have a core automotive business."
+     }
+    ],
+    "watch": "EVs need fewer litres per vehicle, so EV fluids may not offset lost engine-oil volume as EV adoption grows."
+   },
+   {
+    "name": "Re-refined base oil (RRBO) and used-oil circularity",
+    "kind": "technology",
+    "what": "Castrol India launched what it calls India's first engine oil based on re-refined base oil, co-engineered with OEMs. In January 2026 it signed an MoU with HPCL to evaluate collecting and re-refining used oil. In June 2026 it announced a collaboration with Tata Motors on used-oil circularity. Both are feasibility-stage efforts to build a domestic re-refined base oil supply.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The RRBO engine oil came in 2025, the HPCL MoU on 27 January 2026 and the Tata Motors collaboration in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the HPCL work is at 'a very early stage of scoping out', and no volumes or values are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We introduced India's first RRBO-based engine oil."
+     },
+     {
+      "doc": "F012",
+      "quote": "Under this MoU, the two companies will work together to evaluate a model for collecting used lubricating oil, have it re-refined for its use in lubricant production."
+     },
+     {
+      "doc": "T4",
+      "quote": "So that's at a very early stage of scoping out."
+     }
+    ],
+    "watch": "Management itself names last-mile collection of used oil as the main obstacle to a viable ecosystem."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-30",
+    "kind": "acquisition",
+    "with": "Stonepeak (Motion JVCo Limited)",
+    "what": "Stonepeak's Motion JVCo completed the purchase of 100% of Castrol Group Holdings from bp. Castrol Group Holdings owns Castrol Limited, which holds 51% of Castrol India. An open offer to public shareholders followed.",
+    "opens": "A new ultimate parent for the promoter. bp is expected to keep a 35% stake in the global joint venture. India management said there was no change to strategy.",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "the Acquirer has acquired 100% (one hundred per cent) of the equity share capital of Castrol Group Holdings Limited"
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "mou",
+    "with": "Hindustan Petroleum Corporation Limited",
+    "what": "An MoU to evaluate collecting used oil and re-refining it for use in lubricant production.",
+    "opens": "A possible domestic supply of re-refined base oil and a circular supply chain.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Under this MoU, the two companies will work together to evaluate a model for collecting used lubricating oil, have it re-refined for its use in lubricant production."
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "partnership",
+    "with": "Tata Motors",
+    "what": "A collaboration on used-oil circularity across the lubricant value chain.",
+    "opens": "Used-oil collection with a large OEM partner to support re-refined base oil products.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Tata Motors and Castrol India collaborate to advance used oil circularity across the lubricant value chain"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Ather Energy",
+    "what": "Castrol's technology team works with Ather on products for Ather's future electric two-wheelers.",
+    "opens": "A position as a fluid supplier to electric two-wheeler OEMs.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So for example, on 2-wheeler EV space, we are working with Ather Energy."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material costs rose sharply, with the raw material bill up more than 60% in Q3 2026. This cut the quarter's EBITDA margin to about 15%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "However, the operating environment has been unprecedented with a 60-plus percent increase in raw material bill in the quarter that went by."
+   },
+   {
+    "condition": "Adverse rupee movements raised the cost of imported inputs. About half of raw materials are imported.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Adverse currency movements added further pressure."
+   },
+   {
+    "condition": "Group III base oil, used in premium synthetic oils, is in tight supply and higher in price because of the Middle East crisis.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think the subtext to it, which is in terms of group 3 base oil, yes, its elevated, and it is being impacted by the Middle East crisis."
+   },
+   {
+    "condition": "Prices are rising across the industry, which lifts revenue (Q3 sales up 27%) while compressing percentage margins.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Across the industry, higher prices are lifting revenues and will make percentage margins appear softer for some time."
+   },
+   {
+    "condition": "Management expects overall lubricant volumes to stay soft after the price increases.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Overall volumes may remain soft in the short to medium term."
+   }
+  ],
+  "summary": "Castrol India remains overwhelmingly a branded automotive lubricants business. The one growth area already visible in the numbers is industrial lubricants, an older business now at about 15% of the business and growing volumes at double digits. Industrial carries lower gross margins than automotive, although management says its margin is improving. The new areas are data-centre cooling fluids, Auto Care products, a service and maintenance network, EV fluids, and re-refined base oil projects with HPCL and Tata Motors. All are small: management says data-centre cooling and EV fluids are not material, and none has a disclosed revenue figure or target. Data-centre cooling is the most genuinely new: two formulations were recently certified by NVIDIA and trials have produced some business, but its size against ₹6,591 crore of sales cannot be judged from the documents. The bigger change in the past year is in industry conditions and ownership. Raw material costs rose more than 60% and the rupee weakened, pushing Q3 2026 EBITDA margin to about 15% against the 21-24% target, even as industry-wide price increases lifted sales 27%. Separately, Stonepeak completed its purchase of the global Castrol business from bp on 30 October 2026, triggering an open offer. Management says it is not guiding to the 21-24% band in the short term, so margin recovery remains unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "symbol": "CMLL",
+ "stamp": "8322df5f873c06e686a354b1510bb356",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:56",
+ "usage": {
+  "input": 62525,
+  "output": 10745,
+  "seconds": 87
+ },
+ "cost_usd": 0.46499999999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1977.75,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 519.45,
+   "sales_growth_latest_quarter": 1.2697282181246177,
+   "opm_pct": 14.07,
+   "industry": "Coal",
+   "broad_industry": "Consumable Fuels",
+   "market_value_rank": 975
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106861958",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745032",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858898",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738944",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation Under Regulation 6(1) Of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106710458",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation Under Regulation 7(1) Of SEBI (LODR) Regulations 2015",
+    "doc_id": "106710459",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)-Code of Conduct under SEBI (PIT) Regulations, 2015",
+    "doc_id": "106710460",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation Under Regulation 30 (5) Of The SEBI (LODR) Regulations, 2015",
+    "doc_id": "106710461",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Caliber Mining and Logistics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737725",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release on the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026.\".",
+    "doc_id": "106737827",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — resubmission of financial results for the period ended 30-Jun-2026 in Machine Readable Form / Legible copy",
+    "doc_id": "106761557",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768281",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — closure of books for 12th Annual general meeting",
+    "doc_id": "106771572",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Annual report for the financial year 2025-26",
+    "doc_id": "106771650",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates- Initmation regarding dispatch of letter to those shareholders whose email address is not registered with Company/RTA/DPs",
+    "doc_id": "106777489",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates: Intimation Regarding Dispatch Of Letters To Shareholder Whose Email Address Are Not Registered With Company/RTA/Dps",
+    "doc_id": "106777507",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Alteration/revision(s) — Alteration/revision(s) in the mechanism for payment on account of diesel price variation under Mining Service Contracts with subsidiaries of Coal India Limited",
+    "doc_id": "106824609",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830030",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — receipt of resignation letter from the company secretary and compliance officer",
+    "doc_id": "106840459",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Caliber Mining and Logistics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and other matters",
+    "doc_id": "106858764",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release on the Unaudited Financial Results (Standalone and Consolidated)for the quarter ended September 30, 2026\".",
+    "doc_id": "106858837",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Caliber Mining and Logistics is a contractor that removes overburden (the soil and rock above coal seams) and extracts coal for mine owners. Its main customers are Western Coalfields and Northern Coalfields, both Coal India subsidiaries, which give it more than 80% of revenue. It also moves coal and iron ore by road, loads rail rakes, coordinates rail movement and trades some coal. In Q2 FY27, 88% of revenue came from coal mining services, 10% from logistics and the rest from ancillary services. In FY26 the split was 86.08% mining and 12.44% logistics. It runs nine mining sites in Maharashtra and Madhya Pradesh and listed through an IPO in 2026.",
+  "new": [
+   {
+    "name": "Three new Coal India mining contracts (Dhoptala-2, Dudhichua-2, Jayant-2)",
+    "kind": "order",
+    "what": "In Q1 FY27 the company won three new contracts. Dhoptala-2 is coal extraction plus overburden removal for WCL; Dudhichua-2 and Jayant-2 are overburden removal for NCL. Together with a 10% extension at Jayant, these lifted the order book by about ₹4,045 crore in H1 FY27. The company spent ₹584.88 crore of capex in H1 to mobilise these sites and to meet customer demand above contracted volumes. Management says the contracts drive its FY27 guidance of 45–50% revenue growth as they ramp up after the monsoon.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Won in Q1 FY27 (April–June 2026); contract periods start May–June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 4045,
+     "capex_cr": 584.88,
+     "target": "Revenue growth of 45–50% YoY ... Driven by full ramp-up of the three contracts won in Q1 FY27",
+     "market": "Contract mining market ₹39,277 Cr (FY27P) to ₹66,393 Cr (FY30P), per CRISIL as cited by the company"
+    },
+    "numbers_note": "₹4,045 Cr is total order-book additions in H1 FY27, including GST and the Jayant extension. Balances at 30 Sep 2026, including GST, are Dhoptala-2 ₹999.47 Cr (to May-31), Jayant-2 ₹1,432.05 Cr (to Sep-28) and Dudhichua-2 ₹1,368.77 Cr (to Jun-29). Capex of ₹584.88 Cr also covers volumes above contract. The company's own TTM revenue is ₹2,232 Cr, against ₹1,978 Cr in the data file.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The three contracts carry about ₹3,800 Cr of balance (including GST) over roughly 2 to 4.7 years. Jayant-2 alone has ₹1,432 Cr to run to Sep-2028. Annual billing across the three would be well over a quarter of TTM sales of ₹1,978 Cr.",
+    "earnings_effect": "Management expects margins to recover in H2 as post-monsoon volumes normalise and new-site fleet reaches full utilisation. It said new sites are less efficient at start-up. Higher depreciation and finance costs from the expanded fleet pulled Q2 FY27 to a net loss of ₹7.51 Cr.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Dhoptala-2, Jayant-2 and Dudhichua-2 were won in Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is despite the capex of INR584.88 crores in the first half to mobilize the three new contracts we have got, that is Dhoptala II, Dudhichua II, and Jayant II"
+     },
+     {
+      "doc": "P1",
+      "quote": "Margins expected to recover in H2 as post-monsoon volumes normalise and new-site fleet reaches full utilisation."
+     }
+    ],
+    "watch": "H2 must reach the guided 60 million cubic metres of overburden per quarter, or the higher depreciation and interest from the new fleet will keep profits weak."
+   },
+   {
+    "name": "Mine developer and operator (MDO) contracts in coal and iron ore",
+    "kind": "business_line",
+    "what": "Management wants to move beyond pure contracting into MDO contracts for coal and iron ore, and into iron ore mining. These would be larger, longer contracts. The company is in discussions with private players but has not won an MDO contract, and its ₹11,000 Cr of pending bids are all non-MDO. Management declined to size the capex, working capital or margins until a contract is won.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Stated at the Q1 FY27 call (August 2026); still exploring at the Q2 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No MDO contract, bid value or target is stated. Management gave only hypothetical examples of ₹500 Cr or ₹1,000 Cr of yearly revenue for one MDO and said it cannot size it yet.",
+    "earnings_effect": "Not stated. Management said the IPO-funded balance sheet and cash flow allow it to invest, and that capex would depend on contract size.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sir, in this 11,000, these are non-MDOs only, but surely, we are exploring MDO contracts also, sir."
+     },
+     {
+      "doc": "T2",
+      "quote": "Apart from that, we wish to enter into MDO coal, MDO iron ore, iron ore mining."
+     }
+    ],
+    "watch": "No bid has been submitted, and MDO work would need heavy capex of a kind the company has not yet described."
+   },
+   {
+    "name": "Critical mineral block in Maharashtra",
+    "kind": "business_line",
+    "what": "Management says the company has secured one critical mineral block in Maharashtra, as disclosed in its offer documents. No development work, investment, timeline or revenue is described. It would take the company from contract services into owning a mineral resource.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed in the DRHP/RHP, as referred to at the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no size, reserve, investment or revenue figure for the block.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we also have secured one critical mineral block in Maharashtra."
+     }
+    ],
+    "watch": "Nothing beyond the block's existence is disclosed, so any timeline to revenue is unknown."
+   },
+   {
+    "name": "Iron ore logistics",
+    "kind": "business_line",
+    "what": "The company is extending its road logistics business from coal into iron ore. It cites new iron ore mines coming up in Maharashtra and its own fleet, low-cost diesel and in-house maintenance. Its business description already includes iron ore logistics, but no separate revenue is given; logistics as a whole was 10% of Q2 FY27 revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; named as a growth strategy in the Q1 FY27 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Road coal transport market ₹52,688 Cr to ₹65,087 Cr (FY27P to FY30P); no iron ore figure given"
+    },
+    "numbers_note": "The logistics order book is ₹307.31 Cr at 30 Sep 2026, covering all logistics, not only iron ore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Logistics overall is about 10% of revenue with a ₹307 Cr order book. The iron ore portion is not stated, and management says mining will keep outgrowing logistics.",
+    "earnings_effect": "Management says logistics and mining margins are blended and almost identical, with no separate figure for iron ore.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Expanding the logistics business into iron ore by leveraging coal-logistics expertise, the owned fleet, access to low-cost diesel and in-house maintenance capabilities."
+     },
+     {
+      "doc": "P1",
+      "quote": "Iron ore logistics, with new iron ore mines coming up in Maharashtra"
+     }
+    ],
+    "watch": "There is no stated revenue, customer or contract for iron ore, so its scale is unproven."
+   },
+   {
+    "name": "New mining geographies: Odisha and Jharkhand",
+    "kind": "geography",
+    "what": "Operations are concentrated in Maharashtra and Madhya Pradesh (plus Chhattisgarh). The company says it is actively bidding for tenders in Odisha and Jharkhand. It has ₹11,000 Cr-plus of bids awaiting results, but does not say which states they are in. Before the IPO it won 6 of 38 tenders; management says the larger balance sheet now lets it bid seriously for more.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the Q1 FY27 presentation (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹11,000 Cr is total pending bids, not won orders, and is not attributed to these states.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract has been won in these states and no value is attributed to them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Actively pursuing tenders in Odisha and Jharkhand to widen the mining footprint."
+     }
+    ],
+    "watch": "The company's earlier win rate was low (6 of 38 tenders per the DRHP, as quoted by an analyst), and no win outside its current states is reported."
+   },
+   {
+    "name": "AI-based fleet and maintenance platform (Caliber Pulse)",
+    "kind": "technology",
+    "what": "The company has built Caliber Pulse 1, which puts maintenance and live breakdown data for its 2,226-unit fleet on one portal used by more than 200 people. Pulse 2, covering MIS and HR with AI alert layers and 'war rooms', has run in beta since 1 November 2026. Management sees it as the way to raise fleet productivity and availability and to stay competitive in bidding.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Focus over the last 6 months; Pulse 2 in beta from 1 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency tool, not a revenue line. Management declined to quantify its benefit.",
+    "earnings_effect": "Management says even small gains in productivity or vehicle availability make a real difference to margin at its fleet size, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now, Pulse 2, which we have implemented from 1st of November. So, it is now running in a beta version, B-E-T-A, beta version."
+     },
+     {
+      "doc": "T1",
+      "quote": "At that scale, even a small gain in productivity or vehicle availability makes a real difference to margin."
+     }
+    ],
+    "watch": "No benefit has been measured or disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Jayant OCP-2 overburden removal contract (Jun-2026 to Sep-2028), won in Q1 FY27; value is the balance at 30 Jun 2026 including GST",
+    "customer": "Northern Coalfields Limited (NCL)",
+    "value_cr": 1485.91,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Dhoptala-2, Jayant-2 and Dudhichua-2 were won in Q1 FY27."
+   },
+   {
+    "date": null,
+    "what": "Dudhichua OCP-2 overburden removal contract (Jun-2026 to Jun-2029), won in Q1 FY27; value is the balance at 30 Jun 2026 including GST",
+    "customer": "Northern Coalfields Limited (NCL)",
+    "value_cr": 1430.51,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Dhoptala-2, Jayant-2 and Dudhichua-2 were won in Q1 FY27."
+   },
+   {
+    "date": null,
+    "what": "Dhoptala-2 coal extraction and overburden removal contract (May-2026 to May-2031), won in Q1 FY27; value is the balance at 30 Jun 2026 including GST",
+    "customer": "Western Coalfields Limited (WCL)",
+    "value_cr": 1024.17,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Dhoptala-2, Jayant-2 and Dudhichua-2 were won in Q1 FY27."
+   },
+   {
+    "date": null,
+    "what": "Extension of the Jayant OCP contract past its September 2026 end, at existing rates with higher quantity (10% extension)",
+    "customer": "Northern Coalfields Limited (NCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we have received extension order to continue the work at the existing rates and, conditions"
+   }
+  ],
+  "order_book": {
+   "value_cr": 8634,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "₹ 8,634 Cr of contracted work across 9 sites - with an average tenure of 2.5 years"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Coal India subsidiaries changed the diesel price-variation mechanism, giving the company full pass-through of diesel cost increases, applied retrospectively from March. This removes the fuel-cost hit that cut Q1 margins.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F013",
+    "quote": "Alteration/revision(s) in the mechanism for payment on account of diesel price variation under Mining Service Contracts with subsidiaries of Coal India Limited"
+   },
+   {
+    "condition": "A diesel price spike linked to the Iran war (bulk diesel rose from about ₹90 to a peak of ₹154) squeezed Q1 FY27 margins. It is now largely neutralised by the 100% pass-through.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The cost has gone up significantly, particularly the diesel cost."
+   },
+   {
+    "condition": "Strong power and coal demand, with a coal shortage described, is pushing customers and new prospects towards contractors.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "It is a very red hot cake right now."
+   },
+   {
+    "condition": "Customers are asking the company to produce more than contracted volumes, so it brought capex forward from H2 to H1.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "customers are asking us 100% plus of volume output"
+   },
+   {
+    "condition": "Coal production is projected to grow about 8.6% a year to FY30, with more of it outsourced to contractors. The contract mining market is projected at a 19.1% CAGR, per CRISIL as cited by the company.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India's coal production is projected to grow ~8.6% a year from FY27P to FY30P, with a rising share executed by contractors"
+   }
+  ],
+  "summary": "Little at Caliber is genuinely new in kind. The big change is scale: three Coal India contracts won in Q1 FY27 (Dhoptala-2, Dudhichua-2, Jayant-2) added about ₹4,045 Cr to the order book. That is roughly twice TTM sales of ₹1,978 Cr, and the order book stood at ₹8,634 Cr on 30 September 2026. These contracts are ramping up now, backed by ₹584.88 Cr of H1 capex, and underpin guidance of 45–50% revenue growth and 35%+ EBITDA and PAT growth for FY27. Q2 FY27 still showed a net loss of ₹7.51 Cr because depreciation and interest rose ahead of the monsoon-hit volumes. A new 100% diesel pass-through from Coal India subsidiaries removes the fuel-cost squeeze that hurt Q1, and coal demand is strong enough that customers want more than contracted volumes. Truly new lines are still early: MDO contracts in coal and iron ore, a critical mineral block in Maharashtra, iron ore logistics and tenders in Odisha and Jharkhand. None of these has a stated revenue, contract or investment figure, so their size is unknown. What remains unproven is H2 delivery of about 60 million cubic metres of overburden per quarter, the outcome of ₹11,000 Cr-plus of pending bids, and any first MDO win.",
+  "nothing_new_because": null
+ }
+}

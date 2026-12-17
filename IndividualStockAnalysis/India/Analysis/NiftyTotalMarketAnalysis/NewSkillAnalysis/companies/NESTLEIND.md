@@ -180,13 +180,15 @@ From the documents:
 - *call of 7 Aug 2026* — “There are some costs which are going up of things like energy, packaging, oil, shipping disruptions, there is volatility in the currency, does it concern us?”
 - *filing of 18 Sep 2026* — “The Exchange has sought clarification from Nestle India Limited with respect to recent news item captioned FSSAI initiates legal action against Nestle India on baby formula, shares fall 2%. The response from the Company is awaited.”
 
+**Across the industry** (Packaged Foods): of the 10 other companies read, 70% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 10 Dec 2025 | CFO: effective | Edouard Dominique Jean Mac Nab takes over from Svetlana Boldina (group company); Executive Director – Finance & Control and Chief Financial Officer. moved to another role in the company or group | 25 |
+| 10 Dec 2025 | CFO: effective | Edouard Dominique Jean Mac Nab takes over from Svetlana Boldina (group company); Whole-time Director, designated as "Executive Director – Finance & Control and Chief Financial Officer". moved to another role in the company or group | 25 |
 
 From the filings: “Ms. Svetlana Boldina, Executive Director – Finance & Control and Chief Financial Officer (DIN: 10044338) of the Company will be taking up a new assignment with a Nestlé Affiliate and accordingly she will relinquish her office with effect from 31st January 2026.”
 

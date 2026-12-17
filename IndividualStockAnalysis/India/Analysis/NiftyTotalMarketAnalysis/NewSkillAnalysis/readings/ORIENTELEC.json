@@ -1,0 +1,629 @@
+{
+ "symbol": "ORIENTELEC",
+ "stamp": "d6062d71362c408ef11f90be25e4c627",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:44",
+ "usage": {
+  "input": 81330,
+  "output": 9804,
+  "seconds": 80
+ },
+ "cost_usd": 0.5214,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3683.0,
+   "sales_prev_ttm_cr": 3151.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 879.0,
+   "sales_growth_latest_quarter": 0.25035561877667134,
+   "opm_pct": 6.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 968
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825495",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713814",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624186",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513069",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818543",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706332",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Sub-Para 8 of Para B of Part A - Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106442141",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106453090",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106455956",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates under Regulation 30 - SEBI LODR",
+    "doc_id": "106482977",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Orient Electric Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504749",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Orient Electric Limited has informed the Exchange regarding a press release dated January 22, 2026, titled \"Press Release for the quarter and nine months ended December 31, 2025.\"\".",
+    "doc_id": "106504758",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Change in Management — Change in Management- Resignation of Senior Management Personnel.",
+    "doc_id": "106543270",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Communication sent to shareholders w.r.t Furnishing of PAN, KYC details and Nomination by holders of physical securities.",
+    "doc_id": "106543662",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026.",
+    "doc_id": "106569663",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Product launch — Product launch",
+    "doc_id": "106577185",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612657",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Orient Electric Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614423",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Press Release for Audited Results w.r.t FY ended 31.03.2026. \".",
+    "doc_id": "106614438",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Re-Appointment Of Internal Auditor And Cost Auditor For The FY 2026-27'.",
+    "doc_id": "106614491",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — 10th AGM of the Company to be held for the Financial Year 2025-26.",
+    "doc_id": "106660950",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year ended 31st March 2026",
+    "doc_id": "106680241",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "General Updates — about ESG Rating.",
+    "doc_id": "106702884",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Orient Electric Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706328",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Un-audited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106706335",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Completion of Tenure of Statutory Auditors at the 10th AGM held on July 22, 2026.",
+    "doc_id": "106707842",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106711800",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — Change in Management w.r.t Change in Designation of Senior Management Personnel.",
+    "doc_id": "106730930",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Communication to shareholders w.r.t non submission of KYC against physical holdings- Intimation regarding dividend payment withheld.",
+    "doc_id": "106738869",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Appointment — Appointment of Mr. Deepankar Bhattacharjee as Head - Internal Audit & Senior Management Personnel of the company w.e.f. September 10, 2026.",
+    "doc_id": "106777587",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Appointment — Appointment of Ms. Sandhya Biswas as Chief Marketing and Customer Experience Officer - Senior Management Personnel w.e.f. September 14, 2026.",
+    "doc_id": "106780022",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Communication sent to Shareholders holding shares in physical form for updating KYC, PAN, Nomination, Bank Account and other details.",
+    "doc_id": "106781682",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Orient Electric Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818516",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Grant Of Options Under Orient Electric Employee Stock Option Scheme- 2019.",
+    "doc_id": "106818528",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release on Q2 FY27 Financial Results.\".",
+    "doc_id": "106818537",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — Change in Management - Resignation of Senior Management Personnel.",
+    "doc_id": "106839611",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106839734",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — ''.",
+    "doc_id": "106856881",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106867826",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Orient Electric sells electrical consumer goods to households and trade buyers in India, with some exports. Its main products are ceiling, table, pedestal and wall fans, water heaters, room heaters and garment-care appliances, plus LED lighting, switchgear, switches and house wires. It reports two segments. In Q2 FY27, Electrical Consumer Durables (fans and appliances) had sales of ₹550 crore and Lighting & Switchgear (which includes switches and wires) had ₹329 crore, out of ₹879 crore in total; in H1 FY27 the split was ₹1,219 crore and ₹610 crore of ₹1,829 crore. That works out to about 63% and 37% for the quarter and about 67% and 33% for the half; these shares are calculated from the stated figures. Lighting is about 75% retail consumer (B2C) and 25% business buyers (B2B), and management says business buyers are a double-digit share of total company sales.",
+  "new": [
+   {
+    "name": "House wires, switches and switchgear (emerging electrical business)",
+    "kind": "business_line",
+    "what": "The company is building house wires, modular switches and miniature circuit breakers (MCBs) as a third growth engine next to fans and lighting. It sells them through its fan and lighting dealers and runs electrician engagement programmes. Wires more than doubled year on year in each recent quarter but are sold only in North and East India and parts of the South. In Q2 FY27 the company launched the Nixa Shield 6kA MCB to fill a gap in its consumer range, alongside its 10kA and Eurotech ranges.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Wires were already doubling on a very small base by Q3 FY26 (January 2026 call). The 6kA MCB was launched in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand wires beyond current states 'over the next six to eight quarters'; no revenue target stated.",
+     "market": null
+    },
+    "numbers_note": "No rupee revenue is disclosed. Growth is stated only as 'more than doubled' for wires and 'high double-digit' for switchgear and switches. In January 2026 management said switchgear and wires are reported together with lighting 'because it's less than 15% of the overall'. It is not clear whether 'overall' means the whole company or the segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing statement is that the combined switchgear-and-wires business is below 15% of 'the overall'. That is an upper bound, with no actual figure or target, so the size in three years cannot be judged from the documents.",
+    "earnings_effect": "Not quantified. Management says the emerging categories should deliver operating leverage as they grow fast. Lighting & Switchgear EBIT margin was 12.4% in Q2 FY27, against 15.0% in Q1 FY27 and 13.1% a year earlier. Management attributed Q1 FY27 lighting margin pressure to price increases lagging commodity costs. In wires the company is a follower on price increases rather than a leader.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Wires more than doubled year-on-year, while switchgear and switches delivered high-double-digit growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've just launched Nixa Shield, which is a 6kA."
+     },
+     {
+      "doc": "T4",
+      "quote": "Currently, it's clubbed. And obviously, it's clubbed because it's less than 15% of the overall."
+     }
+    ],
+    "watch": "Wires are still regional and from a small base, the company follows rather than leads wire pricing, and no revenue figure is disclosed, so the growth rate may overstate its weight."
+   },
+   {
+    "name": "BLDC (energy-efficient) ceiling fans",
+    "kind": "product",
+    "what": "BLDC fans use an electronically controlled, energy-efficient motor. They are now about 30% of the company's ceiling-fan sales; management puts the industry at about 17-18%. 70-80% of the PCBs (the control boards) in these fans are made in the company's own lighting factories. BLDC sales grew about 26% in Q2 FY27, slower than about 36% in Q1 FY27 and over 50% in Q4 FY26.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Management says BLDC has grown consistently for the last 8 quarters. It was about 25% of domestic ceiling-fan revenue in Q4 FY26 and about 30% by Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Premium mix (BLDC plus decorative) of fans to move to 45%; 'Take 2 seasons.'",
+     "market": "Industry BLDC penetration 'in the range of about 17%, 18% of the ceiling fan'"
+    },
+    "numbers_note": "The 30% share is of ceiling-fan revenue, not of company sales. The documents do not give fan or ceiling-fan sales in rupees.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "BLDC is about 30% of ceiling fans, but neither fans nor ceiling fans are given as a share of total sales, so its share of company sales cannot be calculated.",
+    "earnings_effect": "Higher margin than conventional (induction-motor) fans, according to management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, we had 26% growth on BLDC. Almost 30% of our ceiling fan now comes on the BLDC portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "From a profitability perspective, yes, we see BLDC more profitable."
+     },
+     {
+      "doc": "T1",
+      "quote": "80% 70% to 80% of the PCBs that get into our BLDC fans is manufactured by my own lighting factories."
+     }
+    ],
+    "watch": "BLDC growth has slowed from over 50% to 26% in three quarters, and competitors are also pushing the category."
+   },
+   {
+    "name": "Industry-first fans (Aero O2, Aerosilent, Ecotech Volt, Harrier BLDC wall fan)",
+    "kind": "product",
+    "what": "In 2026 the company launched a series of fans it calls India-firsts. Aero O2 is an oxygen-enriching ceiling fan priced at about ₹16,000. Aerosilent runs below 50 dB and costs about ₹8,000. Ecotech Volt is a ceiling fan with battery backup, and Harrier is a gesture-controlled BLDC wall fan. New products made up more than 30% of fan revenue in Q2 FY27, and premium products about 40-41% of the fan mix. The range won three Red Dot design awards.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Aero O2 was introduced in Q4 FY26 (product launch filing dated 2026-04-01); the others rolled out in the FY27 summer season.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Premium fan mix of 45% (stated in January 2026).",
+     "market": null
+    },
+    "numbers_note": "The 30% (new products) and roughly 40% (premium mix) are shares of fan revenue, not of company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "New products are over 30% of fan revenue, but fan revenue is not disclosed separately, and the share includes routine refreshes as well as the industry-first models.",
+    "earnings_effect": "Management says premium products carry better-than-average margins. Despite the richer mix, gross margin fell to 29.0% in Q2 FY27 from 31.5% a year earlier because of commodity inflation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "with new products contributing more than 30% of the fans revenue during the quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "So Aero O2, which is oxygen enriching is in the range of about INR16,000."
+     },
+     {
+      "doc": "T1",
+      "quote": "Premium products accounted for approximately 40% of the fan mix."
+     }
+    ],
+    "watch": "The high-priced niche models such as Aero O2 are sold only in metros and large cities, and their individual sales are not disclosed."
+   },
+   {
+    "name": "Hyderabad fan plant (table, pedestal and wall fans, exports)",
+    "kind": "capacity",
+    "what": "This is a newer plant built mainly for table, pedestal and wall fans (about 75% of its output) and certified for export markets. The company is moving South-India-focused models there to cut logistics and warehousing costs. It runs at about 40% utilisation on a single shift.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Capex was described as completed by the May 2026 call. FY27 is called the first full year to use the plant.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 20-30 basis points of margin from higher utilisation in a steady state.",
+     "market": null
+    },
+    "numbers_note": "Capex for the plant is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No output, capacity or revenue figure is given; only utilisation (about 40%) and the expected margin benefit are stated.",
+    "earnings_effect": "Management expects about 20-30 basis points of margin benefit at higher utilisation, if inflation does not offset it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Hyderabad, as I said, last time also, it's about 40% capacity utilization on a single shift."
+     },
+     {
+      "doc": "T1",
+      "quote": "we should see about a 20, 30 basis point coming from Hyderabad utilization."
+     }
+    ],
+    "watch": "Utilisation depends on summer-driven demand for table and pedestal fans and on export uptake, and both have been weak or unproven."
+   },
+   {
+    "name": "Quick-commerce channel",
+    "kind": "customer_class",
+    "what": "The company sells through quick-commerce (rapid home-delivery) platforms and says it now covers all major ones, having added BigBasket in Q4 FY26. Quick commerce rose from about 10% of digital revenue in Q4 FY26 to about 15% in Q2 FY27, growing almost 100% year on year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "It was cited as 10% of the digital channel in the Q4 FY26 call (May 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is of digital revenue only. Digital revenue as a share of total sales is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Quick commerce is about 15% of digital revenue, but digital's share of total sales is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Quick commerce now contributed approximately 15% of our digital revenue and grew by almost 100% year-on-year, reflecting the evolving consumer-buying landscape."
+     },
+     {
+      "doc": "T3",
+      "quote": "Quick commerce now contributes 10% of our digital channel."
+     }
+    ],
+    "watch": "The channel's absolute size is unknown and may be very small relative to total sales."
+   },
+   {
+    "name": "Fan exports to Europe",
+    "kind": "geography",
+    "what": "The company exports mainly to Africa and the SAARC region. Management said it is pitching table and pedestal fans to Europe, where the summer selling window is lengthening, but admitted Indian makers are not cost-competitive with China.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Mentioned on the Q1 FY27 call (July 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'some foothold in the European market' before the next season",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, revenue or volume is stated; this is an aspiration only.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Hopefully, before the next season, we should get some foothold in the European market also."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, our cost structures and when I say -- I would say, for India, and I would take the liberty of taking -- saying on behalf of the industry also, we are not very competitive versus China."
+     }
+    ],
+    "watch": "There is no stated win yet, and the company concedes a cost gap against Chinese suppliers."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "ETI Slovenia",
+    "what": "A technology tie-up behind the company's upper-end Eurotech switchgear range.",
+    "opens": "A technology-backed premium MCB range, which management uses to say its switchgear range is now complete across segments.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have a technology advantage where we had we had a technology tie-up with ETI Slovenia, and we have a Eurotech range, which is the upper-end range there."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Persistent commodity inflation in copper, aluminium, steel and plastics. Gross margin fell 251 bps year on year to 29.0%, and price increases recovered only about 80-100% of the cost rise depending on category.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During the quarter, we continue to face persistent commodity inflation, particularly in copper and aluminum."
+   },
+   {
+    "condition": "Tighter energy-star (BEE) rating norms for ceiling fans took effect on 1 January 2026. They raise the cost of conventional fans and push buyers toward BLDC, where the company is above industry penetration.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Looking ahead, we believe that the new BEE Star norms effective 1st January 2026 will act as a structural catalyst for accelerated BLDC adoption."
+   },
+   {
+    "condition": "Repeated price increases are pushing entry-level buyers toward cheaper unbranded (unorganised) products.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Most of the categories in FMEG industry or other industries, you would see a share of unorganized players getting more."
+   },
+   {
+    "condition": "Sharp minimum-wage increases in the northern supply base are raising labour costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Haryana increased the minimum wages by 35%, UP followed by 24%."
+   },
+   {
+    "condition": "Buying is shifting toward e-commerce and quick-commerce channels.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Quick commerce now contributed approximately 15% of our digital revenue and grew by almost 100% year-on-year, reflecting the evolving consumer-buying landscape."
+   }
+  ],
+  "summary": "Orient Electric is a fans-and-lighting company. The most genuinely new part of it is a young electrical business in house wires, switches and MCBs. Wires are more than doubling and switchgear is growing at high double digits, but the business is still regional and, by management's January 2026 remark, under 15% of 'the overall', with no rupee figure disclosed. Inside the core fan business, BLDC fans (about 30% of ceiling fans, growing 26%) and a run of industry-first premium fans (new products are over 30% of fan revenue) are lifting the mix. Management says these carry higher margins, but none of them is disclosed as a share of company sales. Smaller items are a Hyderabad fan plant running at about 40% utilisation (worth 20-30 bps of margin at higher use), a quick-commerce channel at about 15% of digital sales, and a stated hope of entering Europe, with no orders disclosed. Sales grew about 25% in each of the last two quarters, but this is partly driven by price increases. Commodity inflation cut gross margin to 29.0%, and the October call pulled back the gross-margin goal from 32-34% to a long-run 32%. Working capital rose from 25 days to 34 days between Q1 and Q2 FY27. EBITDA margin was 6.5% in Q2 FY27, still well short of the double-digit aspiration. There are no orders, order book or new acquisitions. A 'Disruption of Operations' filing dated 2026-11-20 carries no details in the documents provided.",
+  "nothing_new_because": null
+ }
+}

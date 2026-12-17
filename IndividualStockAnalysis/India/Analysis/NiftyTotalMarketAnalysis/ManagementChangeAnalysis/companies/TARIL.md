@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## TARIL — Transformers And Rectifiers (India) Ltd.
 
@@ -11,7 +11,7 @@
 | **Chief Executive Officer (CEO)** | Mukul Srivastava (resignation; last day 2026-01-07) | Satyen J. Mamtora (internal; from 2026-01-08) | effective | 2026-01-08 |
 
 - **Why Mukul Srivastava is leaving, in the filing's words:** “Due to personal circumstances, I hereby tender my resignation as the CEO of the Company.”
-- In the documents: “The Board took note of resignation of Mr. Mukul Srivastava as the Chief Executive Officer (CEO) of the Company with effect from close of business hours of 07th January, 2026, due to his personal reasons.” — [2026-03-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_05032026130646_OutcomeBM05032026Signed.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144544_OutcomeBM08012026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144934_OutcomeBM08012026.pdf) · +1 more
+- In the documents: “Based on the recommendation of the Nomination and Remuneration Committee and Board of Directors, Mr. Satyen J. Mamtora, Managing Director of the Company was appointed as the Chief Executive Officer (CEO) of the Company w.e.f. 08th January, 2026.” — [2026-03-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_05032026130646_OutcomeBM05032026Signed.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144544_OutcomeBM08012026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144934_OutcomeBM08012026.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-08-29 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TRIL_29082026110809_IntimationofPostalBallot.pdf) · [2026-04-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/TRIL_22042026123245_IntimationofPostalBallot.pdf) · [2026-03-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_05032026130646_OutcomeBM05032026Signed.pdf) · [2026-03-05 Updates](https://nsearchives.nseindia.com/corporate/TRIL_05032026131619_KMPUpdateSEBILODR05032026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144544_OutcomeBM08012026.pdf) · [2026-01-08 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIL_08012026144934_OutcomeBM08012026.pdf) · +3 more
 
@@ -19,8 +19,8 @@
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 1,291 | 2,017 | 2,509 |
-| Sales growth (%) | -7.5 | 56.2 | 24.4 |
+| Sales (₹ cr) | 1,291 | 2,017 | 2,507 |
+| Sales growth (%) | -7.5 | 56.2 | 24.3 |
 | Operating profit (₹ cr) | 134 | 327 | 383 |
 | Operating profit margin (%) | 10.4 | 16.2 | 15.3 |
 | PAT (₹ cr) | 47.0 | 216 | 272 |
@@ -36,8 +36,6 @@
 | Working-capital days | 119 | 34.0 | 102 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TARIL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹321.20 on 2026-01-07 (the close before) → ₹291.65 on 2026-11-26: **-9.2%**; Nifty 500 +0.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

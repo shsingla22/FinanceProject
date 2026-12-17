@@ -149,11 +149,11 @@ From the documents:
 - *presentation of 23 Oct 2026* — “Continued moderation in stress”
 - *filing of 24 Dec 2025* — “2025, from SFIO, regarding an investigation into the affairs of IndusInd Bank Limited u/s”
 
-**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 18 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

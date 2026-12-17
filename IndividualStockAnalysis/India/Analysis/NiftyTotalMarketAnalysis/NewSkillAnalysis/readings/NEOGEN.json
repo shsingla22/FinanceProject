@@ -1,0 +1,985 @@
+{
+ "symbol": "NEOGEN",
+ "stamp": "c29a95a08124388356c00525ee7d25e2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:41",
+ "usage": {
+  "input": 173997,
+  "output": 13914,
+  "seconds": 108
+ },
+ "cost_usd": 0.974268,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1012.8299999999999,
+   "sales_prev_ttm_cr": 799.64,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 295.96,
+   "sales_growth_latest_quarter": 0.4183839739288795,
+   "opm_pct": 15.31,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 740
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852956",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721021",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639299",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539016",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447373",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838906",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-26",
+    "title": "Investor presentation",
+    "doc_id": "106711274",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates- corrigendum/ clarification letter for typographical error in the note no 1 to the unaudited financial results in the outcome of board meeting filed on 08-11-2025",
+    "doc_id": "106436296",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457077",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106457078",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Agreements — Agreements",
+    "doc_id": "106457079",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Press Release — a press release dated November 28, 2025, titled \"Neogen Ionics concludes landmark Joint Venture Agreement with Japan's Morita Investment to produce Electrolyte Salt in India.\".",
+    "doc_id": "106457084",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485940",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485952",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Disclosure under regulation 7(2) of PIT regulations'.",
+    "doc_id": "106485955",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485982",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485987",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Disclosure under regulation 29(1) and 29(2) of SEBI SAST regulations'.",
+    "doc_id": "106485989",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Disclosure under regulation 7(2) of SEBI PIT regulations'.",
+    "doc_id": "106486022",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Disclosure under regulation 29(1) and 29(2) of SEBI SAST Regulations'.",
+    "doc_id": "106486023",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106529988",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on February 11, 2026.",
+    "doc_id": "106530725",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Neogen Chemicals Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106530735",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Others — in-principle approval granted by the Board for raising of funds through preferential issue of equity shares.",
+    "doc_id": "106530741",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Outcome of Board meeting held on 11-02-2026 for noting of granting and vesting of options approved by NRC committee of the Company.",
+    "doc_id": "106530746",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"PRESS RELEASE Q3FY2026\".",
+    "doc_id": "106531030",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Outcome of Earnings Conference Call for Analysts/ Investors Call Recording.",
+    "doc_id": "106532071",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Disruption of Operations — Disruption of Operations - update on fire incident.",
+    "doc_id": "106532453",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates - update on fire incident.",
+    "doc_id": "106532459",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 07, 2026.",
+    "doc_id": "106552131",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Preferential issue — Outcome of board meeting approving issue of 10,00,000 equity shares on preferential issue basis and approving Notice of EGM and related timelines.",
+    "doc_id": "106552133",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — Outcome of board meeting approving issue of 10,00,000 equity shares on preferential issue basis and approving Notice of EGM and related timelines.",
+    "doc_id": "106552135",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — Book closure dates.",
+    "doc_id": "106552186",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates- Disclosure under regulation 29(2) of SEBI SAST Regulations",
+    "doc_id": "106594527",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Disclosure under regulation 29(2) of SEBI SAST Regulations'.",
+    "doc_id": "106594531",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Disclosure under regulation 7(2) of SEBI PIT regulations'.",
+    "doc_id": "106594537",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates - Disclosure under regulation 7(2) of SEBI PIT Regulations",
+    "doc_id": "106594547",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — intimation to the Shareholders regarding Second 100 days Campaign Saksham Niveshak .",
+    "doc_id": "106602848",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — disclosure pursuant to regulation 30(9) read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106603054",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Neogen Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 - Outcome of Board Meeting.",
+    "doc_id": "106626703",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Approval of Audited Financial Results (Standalone and Consolidated) of the Company Company along with the Audit Reports for the Quarter and Financial Year ended March 31, 2026 and Asset cover certificate, recommendation of final dividend, Amendments to 'the Code for prevention of insider trading in the securities of Neogen Chemicals Limited', Details of Outstanding Qualified Borrowings and Increme",
+    "doc_id": "106626710",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Press Release — a press release dated May 17, 2026, titled \"Neogen Chemicals reports strong financial performanceRevenue at INR 247 crore, higher by 22% Y-o-YBoard recommended a final dividend of INR 1 per equity share for FY26\".",
+    "doc_id": "106626905",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106701557",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates - Update on fire incident.",
+    "doc_id": "106701563",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — General Updates - Intimation of Credit Rating.",
+    "doc_id": "106702682",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Neogen Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710325",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026 - Approval for fund raising.",
+    "doc_id": "106710337",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026 : Approval of financials for the quarter ended June 30, 2026, Statement of Deviation/ variation, Approval of Integrated Report for FY 2025-26, fixing of cut off date and book closure date and convening of AGM, in-principle approval for raising of funds and appointment of Internal auditor.",
+    "doc_id": "106710363",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Qualified Institutional Placement — Qualified Institutional Placement and other permissible modes for raising of funds.",
+    "doc_id": "106710379",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Press Release — a press release dated July 26, 2026, titled \"Neogen Chemicals reports strong financial performance Revenue at INR 250 crore, higher by 34% Y-o-Y PAT at INR 17 crore, an increase of 67% Y-o-Y\".",
+    "doc_id": "106711272",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Earnings Conference Call Recording.",
+    "doc_id": "106712454",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — Submission of Consolidated Voting Results and Scrutinizer''s Report of the 37th AGM.",
+    "doc_id": "106753524",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Disclosure pursuant to Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 ( PIT Regulations )",
+    "doc_id": "106761611",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — disclosure pursuant to regulation 30 (9) read with Schedule III of the SEBI LODR.",
+    "doc_id": "106763361",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "Action(s) taken or orders passed — receipt of show cause cum demand notice from the Office of the Commissioner CGST and Central Excise Commissionerate, Belapur.",
+    "doc_id": "106772046",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106772047",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Qualified Institutional Placement — outcome of Fund Raising Committee meeting held on September 10, 2026.",
+    "doc_id": "106778115",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — outcome of Fund Raising Committee meeting held on September 10, 2026.",
+    "doc_id": "106778118",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Qualified Institutional Placement — outcome of Fund Raising Committee Meeting held on September 16, 2026.",
+    "doc_id": "106782513",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — outcome of Fund Raising Committee Meeting held on September 16, 2026.",
+    "doc_id": "106782514",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106782662",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782665",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Neogen Chemicals raises approx INR 600 Crore via its first ever QIP Issue Oversubscribed by 6.5x\".",
+    "doc_id": "106786155",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Disclosure of material issue — Neogen Chemicals Limited has informed regarding Disclosure pertaining to approval by the Board of Neogen Morita New Materials Limited (NML) for issuance of equity shares of NML on Preferential Issue basis.",
+    "doc_id": "106796111",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106836217",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836221",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Neogen Chemicals Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026, and other matters approved by the Board.",
+    "doc_id": "106838550",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Capacity addition — expanding the existing Organo-Lithium chemicals manufacturing facility from 300 MT/PA of active to 600 MT/PA of active at Patancheru, Telangana.",
+    "doc_id": "106838565",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — outcome of Board Meeting held on October 31, 2026.",
+    "doc_id": "106838569",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Neogen Chemicals Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026, and other matters approved by the Board.",
+    "doc_id": "106838586",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Press Release on the unaudited financial results (standalone and consolidated) of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106838904",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates- Monitoring Agency Report issued by CRISIL Ratings Limited appointed to monitor the utilization of the proceeds raised through QIP for the quarter ended September 30, 2026",
+    "doc_id": "106841960",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates- Notice of Postal Ballot",
+    "doc_id": "106851368",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — General Updates - Disclosure pursuant to Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations,2015 ( PIT Regulations )",
+    "doc_id": "106852732",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed- Update on Fire Incident - Order for Revocation of earlier Directions issued by GPCB and granting of CC&A Amendment by GPCB.",
+    "doc_id": "106852856",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "Disruption of Operations — Update on Fire Incident - Order for Revocation of earlier Directions issued by GPCB and granting of CC&A Amendment by GPCB.",
+    "doc_id": "106852857",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "General Updates — Update on Fire Incident - Order for Revocation of earlier Directions issued by GPCB and granting of CC&A Amendment by GPCB.",
+    "doc_id": "106852858",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — General Updates - Disclosure pursuant to Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106865310",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 and 51(2) read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106866059",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Disclosure under Regulation 30 and 51(2) read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106866062",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Disclosure pursuant to regulation 7(2) of SEBI (PIT) Regulations, 2015.",
+    "doc_id": "106871970",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Disclosure Pursuant To Regulation 7(2) Of SEBI PIT Regulations, 2015 And Regulation 31A(6) Of SEBI LODR Regulations, 2015",
+    "doc_id": "106875862",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — voting results of the Postal Ballot and Scrutinizer Report pursuant to regulation 30 and 44 of SEBI LODR Regulations, 2015.",
+    "doc_id": "106880655",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Neogen Chemicals makes bromine-based and lithium-based specialty chemicals. Its customers are in pharmaceuticals, agrochemicals, flavours and fragrances, semiconductors, specialty polymers and vapour-absorption cooling. Through its subsidiary Neogen Ionics it now also makes lithium-ion battery electrolytes and electrolyte salts. In Q2 FY27, consolidated revenue of ₹296 crore split into Organic Chemicals ₹238 crore (about 80%) and Inorganic Chemicals ₹58 crore (about 20%); Battery Chemicals contributed ₹37 crore of the total. Exports were 34% of sales. Within organic chemicals, management put bromine derivatives at about 40-45% of revenue, advanced intermediates at about 30%, and organolithium plus lithium at the balance (Q4 FY26 call).",
+  "new": [
+   {
+    "name": "Lithium electrolyte salts (LiPF6 and additives) for US non-FEOC customers",
+    "kind": "business_line",
+    "what": "Neogen Ionics makes lithium electrolyte salts and additives and sells them mainly to international electrolyte makers. Those buyers are moving away from Chinese ('FEOC') suppliers so that US cell makers stay eligible for the 45X tax credit from 2027. The Dahej plant has provisional approvals from five international customers, final site audits from three US electrolyte makers, and commercial supply under way to two customers. A larger salt plant at Pakhajan is due to start trial production around December 2026.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Neogen Ionics began selling lithium salts and electrolytes from the Dahej SEZ plant around FY25; supply to US customers began in FY27.",
+    "numbers": {
+     "revenue_cr": 37,
+     "revenue_period": "Q2 FY27 (all battery chemicals, of which management says salt is most)",
+     "share_of_sales_pct": 12.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1795,
+     "target": "Battery chemicals of INR 250-300 crore in FY27 (about INR 200 crore from salt); 'close to around INR 1,000 crore revenue for next year' on the salt side; INR 2,400-2,900 crore for the whole battery business at full utilisation by FY29",
+     "market": "Five electrolyte makers in the US; about 40-60 KTA of salt demand if roughly 300 GWh of US cell production switches by 2027 (Q2 FY26 call)"
+    },
+    "numbers_note": "₹37 crore is the whole battery chemicals line, of which electrolyte is under 5-10%. The CFO put Neogen Ionics revenue at INR 27 crore on the same call, while the presentation and the MD say INR 37 crore. Battery revenue in Q2 FY26 was ₹5.4 crore. The ₹1,795 crore capex covers the whole battery project, salts and electrolytes together. FY27 battery guidance has fallen over time: INR 400-500 crore in November 2025, INR 300 crore by May 2026, and INR 250-300 crore now.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management sees close to ₹1,000 crore of salt revenue in FY28. That is about 80% of 5,500 tonnes at about $20/kg. It compares with total sales of ₹1,013 crore over the last four quarters and base-business guidance of ₹1,200-1,300 crore for FY28.",
+    "earnings_effect": "Management targets a 20% ROCE at full utilisation and about 90 days of working capital. Consolidated margin is currently diluted by Neogen Ionics' fixed costs: Q2 consolidated EBITDA margin was 15.3% against 18.6% standalone. Management hopes Neogen Ionics turns EBITDA-positive and then PBT-positive sometime next year. Lithium cost is passed through to customers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Simultaneously, for lithium electrolytes salts, we have secured provisional approvals at our Dahej facility from five major international customers, completed final site audits for three US based manufacturers and already commenced commercial supply with two international customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "But on the salt side, close to around INR 1,000 crore revenue for next year seems very strong."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of course, the long-term contract does not have a ‘take or pay’."
+     }
+    ],
+    "watch": "Demand depends on US 45X/FEOC rules staying in force, contracts carry no take-or-pay, and FY27 guidance has already been cut from ₹400-500 crore to ₹250-300 crore."
+   },
+   {
+    "name": "Lithium-ion battery electrolyte for Indian gigafactories",
+    "kind": "business_line",
+    "what": "Neogen Ionics is building a 30,000-tonne electrolyte plant at Pakhajan using Mitsubishi (MUIS) technology. This adds to the 2,000-tonne Dahej plant. Mechanical assembly is complete and trial runs have begun, with recipes received from 5-6 Indian gigafactories. One customer (Ola) has given all approvals and another (Exide) is running trials. Sales are still small because Indian cell plants are only now starting.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The 2,000 MT Dahej electrolyte plant was commissioned in FY25. Pakhajan trial runs began in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About INR 100 crore of electrolyte within FY27 battery guidance, with any shortfall to be covered by Pakhajan salt; full utilisation of the 30,000 MT plant targeted by FY29",
+     "market": "About 60 GWh of Indian cell capacity coming online by end FY27/early FY28, which management equates to about 60,000 tonnes of electrolyte demand; India demand expected at 160 GWh by FY30"
+    },
+    "numbers_note": "Electrolyte was 'less than 5%/10%' of Q2 FY27 battery revenue of ₹37 crore. The project capex is included in the ₹1,795 crore total under the salt entry.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's FY29 battery target of ₹2,400-2,900 crore covers about 30 GWh of electrolyte plus salt. Netting off about ₹800-1,000 crore of salt implies over ₹1,000 crore for electrolyte against a FY29 company total of ₹3,700-4,200 crore. However, the only stated near-term figure is about ₹100 crore in FY27, so a mid band is used.",
+    "earnings_effect": "Management targets 20% ROCE at full utilisation. Electrolyte roughly doubles the value of the salt it contains. The business is in an investment phase with fixed costs running ahead of volumes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For electrolytes, mechanical assembly is complete and trial runs have begun alongside facility validation and active joint trials of recipes with multiple Giga factories."
+     },
+     {
+      "doc": "T1",
+      "quote": "with Ola, we already have all the approvals; and with Exide, right now we are undergoing some trials."
+     },
+     {
+      "doc": "T1",
+      "quote": "Most of it is salt. I mean, electrolyte is less than 5%/10% of that."
+     }
+    ],
+    "watch": "Revenue depends on how fast Indian cell plants start and stabilise, which has already slipped about a year, and there are no long-term electrolyte contracts."
+   },
+   {
+    "name": "Pakhajan greenfield battery-materials plant",
+    "kind": "capacity",
+    "what": "Neogen Ionics is building a 65-acre greenfield site at Pakhajan (Dahej PCPIR) with 30,000 MT of electrolyte and 3,000 MT of salt capacity. With Dahej Phase 1, total battery capacity becomes 32,000 MT of electrolyte and 5,500 MT of salts and additives. Cumulative capex is ₹1,537 crore of a ₹1,795 crore budget. Completion is targeted for March 2027, and management says the site has room to scale to about 100 GWh.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land was acquired in December 2023. Mechanical completion of the electrolyte section came in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1795,
+     "target": "Dahej Phase 1 by February 2027, Pakhajan Phase 2 by March 2027; full utilisation and INR 2,400-2,900 crore battery revenue by FY29",
+     "market": null
+    },
+    "numbers_note": "₹1,795 crore is the combined cost of Dahej Phase 1 (₹428 crore) and Pakhajan Phase 2 (₹1,367 crore). The budget was raised from about ₹1,500 crore in FY26.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "This capacity underpins the ₹2,400-2,900 crore FY29 battery revenue target, against ₹1,013 crore of trailing company sales.",
+    "earnings_effect": "Interest and depreciation will rise once the plant is commissioned. Consolidated net debt was ₹1,095 crore in September 2026 and is guided at ₹1,300-1,500 crore for FY28. Management targets 20% ROCE at full utilisation.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Total estimated project cost for Neogen Ionics’ Dahej Phase 1 and Pakhajan Phase 2 Battery Materials projects stands at INR 1,795 crore (Cumulative CAPEX of INR 1,537 crore to date)"
+     },
+     {
+      "doc": "T1",
+      "quote": "So roughly around INR 2,500 crore to INR 3,000 crore will be the total revenue which should generate close to around INR 500 crore plus EBITDA on full utilisation by FY29."
+     }
+    ],
+    "watch": "Customer approval cycles and the pace of utilisation decide when the plant earns its return, and the project budget has already risen."
+   },
+   {
+    "name": "Organolithium expansion into semiconductor, specialty-polymer and agro uses",
+    "kind": "capacity",
+    "what": "Organolithium came from the BuLi Chem acquisition. Capacity was expanded from 120 to 300 MT active and now runs near full utilisation. The Board has approved doubling capacity to 600 MTPA at Patancheru for up to ₹45 crore. Behind this are new international approvals in semiconductor materials and specialty polymers alongside pharma.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "BuLi Chem was acquired around 2023. The capacity expansion came in 2025, and the doubling was approved on 31 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": "Additional INR 150-200 crore revenue potential; INR 50-75 crore additional in FY28 and the full amount the year after; completion by end of H1 FY28",
+     "market": null
+    },
+    "numbers_note": "Management does not disclose current organolithium revenue for competitive reasons.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "An extra ₹150-200 crore by FY29 is about 4-5% of management's projected FY29 consolidated revenue of ₹3,700-4,200 crore. It would be about 15-20% of today's ₹1,013 crore.",
+    "earnings_effect": "Not stated as a separate margin. Management says a larger organolithium share lowers working-capital needs, and it guides standalone EBITDA margin at 18-20%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Under this, we will be doubling our Organolithium capacity from 300 metric tonnes per annum to 600 metric tonnes per annum with an estimated capital outlay of upto INR 45 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already got approvals in both, semiconductor materials as well as for the specialty polymers where also there is a strong volume demand."
+     },
+     {
+      "doc": "T1",
+      "quote": "So next year, it will contribute somewhere between INR 50 crore to INR 75 crore additional."
+     }
+    ],
+    "watch": "Revenue is concentrated in one molecule and partly reflects lithium prices, so volumes in new applications still have to prove sustained."
+   },
+   {
+    "name": "Lithium intermediate salt for other LiPF6 producers",
+    "kind": "product",
+    "what": "Neogen added 500 MT of intermediate lithium salt capacity at Dahej. This is the starting material for LiPF6, and Neogen plans to sell it to its partner Morita (in China) and to other LiPF6 makers who need China-free inputs. Commissioning is planned for H2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Added to the project scope in FY26 (Q4 FY26 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "500 MT additional intermediate to be commissioned in H2 FY27",
+     "market": null
+    },
+    "numbers_note": "Its cost is part of the revised Dahej Phase 1 budget of ₹428 crore and is not stated separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or pricing figure is given for the intermediate.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "500 MT additional intermediate to be commissioned in H2 FY27"
+     },
+     {
+      "doc": "T3",
+      "quote": "we have added 500 metric tons of additional intermediate salt capacity, which is required or which is the starting material for our raw material for electrolyte salt"
+     }
+    ],
+    "watch": "Buyers are described only as 'positively considering', with no contracts stated."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-10",
+    "what": "Long-term salt supply agreements with agreed pricing that management said cover the full 5,500 MT salt capacity (no take-or-pay, per the later call)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "For the salt, we already have agreements in place, which will completely take care of the 5,500 metric tonne or 5.5 KTA capacity, which we are putting up."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "PPAP approval of the Dahej plant for long-term commercial electrolyte supply by an Indian gigascale cell maker",
+    "customer": "A leading Indian gigascale customer",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "A leading Indian gigascale customer has successfully completed the stringent Production Part Approval Process also called as PPAP and approved our Dahej plant for long-term commercial electrolyte supply."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "Commercial supply of lithium electrolyte salts started with two international customers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Simultaneously, for lithium electrolytes salts, we have secured provisional approvals at our Dahej facility from five major international customers, completed final site audits for three US based manufacturers and already commenced commercial supply with two international customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-28",
+    "kind": "joint_venture",
+    "with": "Morita Investment Limited (subsidiary of Morita Chemicals Industries, Japan)",
+    "what": "A joint venture in Neogen Morita New Materials Limited to make and sell LiPF6. Neogen Ionics holds 80% and Morita 20%, with Morita investing $20 million.",
+    "opens": "Proven Japanese LiPF6 technology, which management says speeds up international customer approvals and widens the pool of US non-FEOC buyers.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Both the parties will invest in Neogen Morita New Materials Limited (NML)."
+   },
+   {
+    "date": "2026-09-26",
+    "kind": "joint_venture",
+    "with": "Morita Investment Limited",
+    "what": "A preferential issue of NML shares to Morita worth about ₹76.8 crore as part of its JV equity contribution. The salt undertaking was then moved into NML under a ₹245 crore business transfer agreement (F047).",
+    "opens": "Funding for the salt business and consolidation of LiPF6 under the JV entity.",
+    "value_cr": 76.8,
+    "doc": "F057",
+    "quote": "rounded off to an aggregate amount of Rs. 76,80,00,000 (Rupees Seventy Six Crore Eighty Lakh only)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US 45X tax-credit rules require US cell makers to move electrolyte salt supply away from Chinese (FEOC) sources from 2027",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Based on that requirement, 2027, the customers have to shift from FEOC to non-FEOC supplies, which basically includes Neogen and a few four or five other salt manufacturers internationally."
+   },
+   {
+    "condition": "Indian battery demand is rising and a PLI scheme for battery components has been proposed to push local sourcing",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Proposed PLI for battery components will incentivize domestic cell manufacturers to localize their raw material sourcing, accelerating commercial off-take for Neogen’s electrolyte and lithium salt capacities"
+   },
+   {
+    "condition": "The price gap between Chinese and Indian LiPF6 has narrowed and Chinese shipments are less certain, so Indian customers are asking for local salt",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But with the gap reducing between China and India, uncertainty of shipments from China, they are telling us to allocate it for electrolyte."
+   },
+   {
+    "condition": "Indian cell demand is expected to far exceed the capacity being built",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In fact, by FY30, the expected India demand is going to be 160 giga against 60 giga, which will fully be able to use."
+   },
+   {
+    "condition": "Middle East conflict, supply-chain friction and feedstock inflation are raising costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Importantly, this performance came on the back of a complex macro environment marked by Middle East geopolitical conflicts, supply chain friction, feedstock cost inflation and temporary overheads from our Dahej facility rebuild."
+   }
+  ],
+  "summary": "The genuinely new thing at Neogen is battery chemicals through Neogen Ionics. It has two parts: lithium electrolyte salts sold mainly to US electrolyte makers switching away from Chinese suppliers, and electrolyte for new Indian gigafactories. A JV with Japan's Morita backs the salt business, and a ₹1,795 crore Pakhajan/Dahej capacity build backs both. The business is still small: ₹37 crore in Q2 FY27, about 12.5% of quarterly sales and mostly salt. Management guides ₹250-300 crore for FY27 (cut from ₹400-500 crore earlier), above ₹1,000 crore in FY28, and ₹2,400-2,900 crore by FY29. That could make it larger than the existing ₹1,013 crore-a-year business. A smaller adjacent driver is doubling organolithium capacity for ₹45 crore, adding ₹150-200 crore of potential revenue from new semiconductor and specialty-polymer approvals. For now the battery business dilutes margins: consolidated EBITDA margin was 15.3% against 18.6% standalone, and Neogen Ionics is only hoped to be EBITDA- and PBT-positive next year, with 20% ROCE targeted at full use. What is unproven: the pace of Indian cell-plant ramp-ups, continuation of the US FEOC rules, salt contracts that have no take-or-pay, and a guidance record that has already slipped.",
+  "nothing_new_because": null
+ }
+}

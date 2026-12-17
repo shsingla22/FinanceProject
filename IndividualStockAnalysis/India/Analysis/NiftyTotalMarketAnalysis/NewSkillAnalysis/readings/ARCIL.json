@@ -1,0 +1,360 @@
+{
+ "symbol": "ARCIL",
+ "stamp": "faecf139acccf32fa21106b2f2d12e97",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:39:45",
+ "usage": {
+  "input": 40759,
+  "output": 8076,
+  "seconds": 64
+ },
+ "cost_usd": 0.32455599999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 918.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 276.0,
+   "sales_growth_latest_quarter": 0.30805687203791465,
+   "opm_pct": 82.0,
+   "industry": "Other Financial Services",
+   "broad_industry": "Finance",
+   "market_value_rank": 866
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850370",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106816106",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106783481",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 authorization for determining materiality of events or information'.",
+    "doc_id": "106783485",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Appointment — the appointment of Senior Management Personnel of the Company.",
+    "doc_id": "106804883",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Asset Reconstruction Company (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106808923",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Appointment — Appointment of M/s. Rathi & Associates as Secretarial Auditors of the Company for the consecutive Five Financial Years from FY 2026-27 to FY 2030-31.",
+    "doc_id": "106808943",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Investor Presentation under Regulation 30 of the SEBI (Listing Obligations andDisclosure Requirements) Regulations, 2015 (the SEBI Listing Regulations ).'.",
+    "doc_id": "106809004",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Press Release with respect to Financial Results for the quarter (Q1) ended June 30, 2026\".",
+    "doc_id": "106809683",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — change of Corporate Identification Number (CIN) and status of Company changed from unlisted and listed.",
+    "doc_id": "106811397",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — Submission of Transcript of Earnings Conference Call held on October 07, 2026.",
+    "doc_id": "106816106",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Asset Reconstruction Company (India) Limited has submitted to the Exchange, inter alia approved the financial results for the quarter and half year ended September 30, 2026, re-appointment of Independent Director and Internal Auditor, and appointment of Senior Management Personnel.",
+    "doc_id": "106835060",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, with respect to Financial Results for the quarter (Q2) and half year ended September 30, 2026.",
+    "doc_id": "106835127",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Investor Presentation along with performance highlights of the Company for the quarter (Q2) and half year ended September 30, 2026.",
+    "doc_id": "106835167",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr Satyendra Kumar Singh as Non- Executive Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106837458",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — the transcripts of the earnings call with analysts and investors held on October 30, 2026, in relation to the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106850370",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Asset Reconstruction Company (India) Limited (ARCIL) buys stressed loans from banks and NBFCs at a discount to dues. Each purchase sits in a separate trust that issues security receipts, and ARCIL must hold part of them. It then recovers the loans through settlement, restructuring, enforcement or insolvency proceedings. It earns management fees and recovery incentives, upside income on its own security-receipt investments, write-backs on amounts it wrote off earlier, interest, and mark-to-market gains. At September 2026 its AUM was ₹20,274 crore, split about 66% corporate, 25% retail and 9% SME. In H1 FY27 standalone revenue from operations was ₹512 crore, of which fee and other income was ₹227 crore, investment upsides ₹122 crore, write-backs ₹129 crore and net unrealised mark-to-market gains ₹26 crore. No segment split of revenue is given. Management asks investors to read the standalone results; consolidated H1 income was lower at ₹496 crore.",
+  "new": [
+   {
+    "name": "Collection-as-a-service for banks and NBFCs",
+    "kind": "business_line",
+    "what": "ARCIL plans to offer the retail collection platform it built for its own book to banks and NBFCs as a paid service. That platform covers more than 3.29 million borrowers and uses scorecards, skip tracing and digital payments. It has been building infrastructure and running proofs of concept with its own assets and a few NBFCs. By the Q2 call it said pilots had started with a couple of lenders, and it expects to scale the service in H2 FY27. It would be a fee business that does not need ARCIL to buy the loans.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Proofs of concept described on the October 7, 2026 call; pilots with a couple of lenders reported on the October 30, 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we believe, over the years to come, it will play a role in our revenue, a significant role; no numbers guided",
+     "market": "Described as very, very large, with a significant part already outsourced to unregulated players"
+    },
+    "numbers_note": "No revenue, client count or target figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the business very large and expects a significant revenue role but gives no figures. Its size against ₹918 crore of annual sales cannot be judged from the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have started pilots with a couple of lenders, and we expect to scale it through the second half."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are currently at building infrastructure and doing POCs, which we are doing both with our own assets and with a few NBFCs at this moment."
+     },
+     {
+      "doc": "T2",
+      "quote": "In our own estimation, this business is very, very large in terms of -- and a large and a significant part of it is already being outsourced to unregulated end players."
+     }
+    ],
+    "watch": "It is still at pilot stage with unnamed lenders and no stated revenue, so pricing, client wins and profitability are all unproven."
+   },
+   {
+    "name": "Stressed microfinance portfolios",
+    "kind": "customer_class",
+    "what": "Management lists evaluating stressed microfinance portfolios as one of its priorities. This is an asset class it has not described buying before. It describes the effort as experimentation to understand a market with very specific drivers. No acquisition has been reported.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated as a priority on the October 30, 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "microfinance is a very large part of the entire credit book in the country"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No acquisitions, amounts or targets are given. Management says it is only looking selectively to understand the market.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So thereby, as I have said in my speech, we are looking at it very selectively as of now to understand the market."
+     }
+    ],
+    "watch": "This is a stated intent with no step taken, and management itself says the segment has very specific drivers."
+   },
+   {
+    "name": "Growing retail and SME stressed-asset book",
+    "kind": "business_line",
+    "what": "ARCIL has bought retail loans since 2008, so this is not a new business. What has changed is its weight: retail AUM crossed ₹5,000 crore for the first time in H1 FY27, and retail plus SME rose from about 21% of AUM in March 2024 to about 34% by September 2026. About ₹1,000 crore of the ₹1,707 crore acquired in H1 FY27 was retail and SME. This shifts the book towards steadier, granular collections and away from lumpy corporate recoveries.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Retail business since 2008; share rising since March 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "there is no target balance which we want to bring in",
+     "market": "Retail stress about ₹7 lakh crore in FY26 and MSME stress about ₹9.2 lakh crore (CRISIL, as cited)"
+    },
+    "numbers_note": "Retail is 25% and SME 9% of AUM, not of revenue. No revenue split is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Retail and SME are about a third of ₹20,274 crore of AUM and about 59% of H1 FY27 acquisitions (₹1,000 crore of ₹1,707 crore). The company gives no revenue split, so the share of sales cannot be stated.",
+    "earnings_effect": "Management says unsecured retail is bought at single-digit prices and secured at the mid-40s, giving 'a very good margin'. It also notes retail can carry higher collection costs, and that retail cash flows are steady and help match its borrowings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the half year, we have first time crossed our retail AUM to INR5,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have diversified the book, with retail and SME rising from about 21% to 31% of AUM since March 2024."
+     },
+     {
+      "doc": "T1",
+      "quote": "So if you look at our unsecured book, what we have picked up, it's in the single-digit acquisition price."
+     }
+    ],
+    "watch": "Retail stress is rising across the industry, and recovery on newer pools bought at these prices is not yet proven through a full cycle."
+   },
+   {
+    "name": "More own capital and all-cash deals, building investment-upside income",
+    "kind": "business_line",
+    "what": "ARCIL is putting more of its own money into deals, including all-cash acquisitions, rather than the regulatory minimum 15% stake. Its investment ratio was 42% in H1 FY27 against 33% in FY26, and its own investment is about 22% of AUM. All-cash deals pay little management fee but earn back-ended upside income, starting in the second or third year. Management expects fee plus upside to make up 70–80% of revenue.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Rising over recent years; FY26 investment ratio 33%, H1 FY27 42%",
+    "numbers": {
+     "revenue_cr": 122,
+     "revenue_period": "H1 FY27 (other operating income, essentially investment upsides, standalone)",
+     "share_of_sales_pct": null,
+     "growth_pct": 40.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 718,
+     "target": "fee and upside investment income should be about 70% to 80% of our overall revenue",
+     "market": null
+    },
+    "numbers_note": "₹122 crore is H1 FY27 against ₹87 crore in H1 FY26, which is +40.2% as calculated from the stated figures. ₹718 crore is ARCIL's own capital invested in H1 FY27 acquisitions, not capex. Upside has been 'INR200 crores plus' a year for 2–3 years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Upside of more than ₹200 crore a year is roughly 22% of ₹918 crore of annual sales. H1 FY27 upside of ₹122 crore was about 24% of ₹512 crore of standalone revenue. Management expects it to increase as the cash book matures.",
+    "earnings_effect": "Upside income is back-ended and lumpy, and buying with more cash lowers the purchase price. Borrowing to fund deals raised finance costs to ₹43 crore in H1 FY27 from ₹7.5 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Just to add upside has been in the range of INR200 crores plus consistently for last 2-3 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So put together, fee and upside investment income should be about 70% to 80% of our overall revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "Of late, we have seen that there are a lot of deals which are happening on all cash."
+     }
+    ],
+    "watch": "More own capital and leverage per deal raises ARCIL's direct credit risk, and upside income depends on the timing of resolutions."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The stressed-asset pool at banks and NBFCs, estimated by CRISIL at about ₹23.7 lakh crore, grows by about ₹1 lakh crore a year, while ARCs buy under 10% of it a year (company estimate).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This pool has been growing by around INR1 lakh crores a year while ARCs buy below 10% of it, which is our own estimate, internal estimate, each year as per our estimates."
+   },
+   {
+    "condition": "ARCs may now buy special mention accounts before loans become NPAs, and these have become a large share of industry acquisitions.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "ARCs can now acquire special mention accounts before loans become NPAs, and according to the CRISIL report, these accounted for about 30% of new ARC acquisitions in FY25, up from about 14% in FY24."
+   },
+   {
+    "condition": "Retail stress in the system has roughly doubled since FY20, raising the supply of retail pools for sale.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Retail stress has roughly doubled from about INR3.5 lakh crores in FY20 to about INR7 lakh crores in FY26."
+   },
+   {
+    "condition": "A better economy has lifted recoveries, notably on real estate assets, across the industry.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "A lot of real estate assets which were stressed about four to five years ago have all recovered and are repaying and redeeming the various SRs across the industry."
+   },
+   {
+    "condition": "With fewer large write-offs in recent years, write-back income on previously written-off assets is expected to shrink over time.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So eventually, write-backs would dry down, but for a few years, there would be some write-backs and this would be event-based."
+   }
+  ],
+  "summary": "ARCIL is India's first listed asset reconstruction company. Little of its business is genuinely new: its growth comes from buying and resolving more stressed loans. The only new line is collection-as-a-service, which offers its retail collection platform to banks and NBFCs. It is at pilot stage with a couple of lenders, has no stated revenue and no target, so its potential share of ₹918 crore of annual sales cannot be sized. Stressed microfinance portfolios are only being evaluated. Two existing trends are scaling visibly. Retail and SME have risen to about a third of AUM, with retail AUM past ₹5,000 crore. A shift to more own-capital and all-cash deals has built investment-upside income of more than ₹200 crore a year, roughly a fifth of sales, which management expects to grow. Industry conditions are favourable: a large and growing stressed pool, permission to buy loans earlier at the special-mention stage, and better recoveries. Write-back income is expected to fade over time. Unproven areas are collection-as-a-service economics, retail recovery through a downturn, and the extra credit risk and leverage that come with larger cash deals.",
+  "nothing_new_because": null
+ }
+}

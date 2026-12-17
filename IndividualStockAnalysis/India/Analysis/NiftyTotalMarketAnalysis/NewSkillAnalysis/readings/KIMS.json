@@ -1,0 +1,935 @@
+{
+ "symbol": "KIMS",
+ "stamp": "84e9425a36d0aae4ce9221ffbfc43e32",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:10",
+ "usage": {
+  "input": 152075,
+  "output": 17965,
+  "seconds": 140
+ },
+ "cost_usd": 0.9675999999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4597.0,
+   "sales_prev_ttm_cr": 3402.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1344.0,
+   "sales_growth_latest_quarter": 0.3985431841831426,
+   "opm_pct": 19.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 264
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854565",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733350",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635891",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534196",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443777",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845678",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722524",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Commencement of Operations at PES University campus in Electronic City, Bengaluru",
+    "doc_id": "106468461",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Acquisition — the further Acquisition of shares in Sarvejana Healthcare Private Limited",
+    "doc_id": "106472555",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "Agreements — entering into a Leave and License Agreement with Andhra Mahila Sabha for taking land admeasuring approximately 1.168 acres (equivalent to 21.19 Grounds) located at Dr. Durgabai Deshmukh Road, Raja Annamalai Puram, Chennai, Tamil Nadu-600028 on a long term lease for setting up a Super Speciality Hospital",
+    "doc_id": "106473258",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106485392",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524113",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Krishna Institute of Medical Sciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524155",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106524190",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release\".",
+    "doc_id": "106524224",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106525023",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 11, 2026.",
+    "doc_id": "106554773",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576213",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106578641",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Intimation of entering into Memorandum of Understanding for Strategic Clinical Collaboration'.",
+    "doc_id": "106598120",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106615246",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Krishna Institute of Medical Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625468",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Krishna Institute of Medical Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625548",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106625714",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Press Release\".",
+    "doc_id": "106626157",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 13, 2026.",
+    "doc_id": "106662694",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Audited Standalone and Consolidated Financial Statements for the Financial Year ended 31st March 2026.",
+    "doc_id": "106664187",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Qualified institutions placement of equity shares of face value &#8377; 2 each (the Equity Shares ) by Krishna Institute of Medical Sciences Limited (the Company ) under the provisions of Chapter VI of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018, as amended (the SEBI ICDR Regulations ), and Sections 42 and 62(1)(c) of the Companies Ac",
+    "doc_id": "106664873",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668355",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668363",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates on Allotment for QIP",
+    "doc_id": "106668504",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Intimation of approval received for listing of 1,98,67,549 equity shares of Rs. 2/- each to qualified institutional buyers through qualified institutional placement.",
+    "doc_id": "106670793",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Krishna Institute of Medical Sciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722454",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release Q1FY27\".",
+    "doc_id": "106722539",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Submission of Annual Report for the FY 2025-26.'.",
+    "doc_id": "106727533",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'BRSR'.",
+    "doc_id": "106727535",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — the dispatched letter to those Members whose email addresses are not registered with Company/ Registrarand Transfer Agent/ Depositories, providing the web-link where the Annual Report for the FinancialYear 2025-26 is uploaded on website.",
+    "doc_id": "106727549",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Intimation of receipt of the In-principle Approval from BSE Limited and the National Stock Exchange of India Limited for the issue and allotment of 77,02,182 (Seventy-Seven Lakh Two Thousand One Hundred and Eighty-Two) warrants fully convertible into equity shares of face value of Rs. 2/- each, to promoters/promoter group on a preferential basis.",
+    "doc_id": "106732456",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Agreements — entering into an Operations and Management Agreement and Call Option Agreement with Aurevia Hospitals Private Limited (Formerly known as Golden Lan Solution Private Limited), Hyderabad, Telangana.",
+    "doc_id": "106751166",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Clarification regarding article appearing in Dealstreetasia.com dated 25th August 2026 titled ChrysCapital- backed KIMS in talks to acquire stake in Renova Hospitals for $52 Million",
+    "doc_id": "106757478",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Agreements — entering into an Operations and Management Agreement with Sarvottam Health Care Private Limited, Kakinada, Andhra Pradesh",
+    "doc_id": "106777960",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106808871",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106808872",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106808873",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106808875",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106809673",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833167",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Agreements — Agreements",
+    "doc_id": "106835514",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Agreements — Agreements",
+    "doc_id": "106835516",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106838795",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Krishna Institute of Medical Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845299",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release Q2FY27\".",
+    "doc_id": "106845652",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106845722",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106845734",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Others — O & M Agreement",
+    "doc_id": "106860489",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106876011",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106876012",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106877266",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Krishna Institute of Medical Sciences (KIMS) runs a chain of multi-specialty tertiary-care hospitals. It earns from patients who pay cash (53% of H1 FY27 revenue), through insurers (32%), from corporate and government-employee schemes (11%) and from the Aarogyasri state scheme (4%). By region, Telangana gave 51.8% of H1 FY27 revenue, Andhra Pradesh 21.5%, Maharashtra 12.9%, Karnataka 7.5% and Kerala (Keralam) 6.3%. Telangana also produces most of the profit, about 72% of cluster EBITDA. The company had 7,459 beds of capacity and 5,605 operational beds at Q2 FY27, when operating revenue was ₹1,344 crore, up 39.9% on the year.",
+  "new": [
+   {
+    "name": "Bengaluru (Karnataka) cluster",
+    "kind": "geography",
+    "what": "Two large hospitals with 800 beds of capacity are new to the company's network: Mahadevapura, opened around October 2025, and Electronic City in the PES University campus, opened December 2025. They are KIMS's first move into Bengaluru. The cluster's revenue rose from ₹2.9 crore in Q2 FY26 to ₹110.6 crore in Q2 FY27, and its EBITDA loss narrowed to ₹5.4 crore. Mahadevapura has broken even. Electronic City broke even in September and is expected to break even for a full quarter in Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Mahadevapura from about October 2025; Electronic City from 15 December 2025",
+    "numbers": {
+     "revenue_cr": 110.6,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 7.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Mahadevapura: 'very clear visibility of how it will go to INR 25-30 crores over the next 12 months' (said May 2026); Electronic City quarterly break-even 'safe to assume Q4'; about 70% occupancy four to six years after commissioning",
+     "market": null
+    },
+    "numbers_note": "Revenue converted from ₹1,106 million (P1). The 7.5% is the H1 FY27 share of cluster revenue. The cluster's H1 FY27 EBITDA was a loss of ₹24.6 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Q2 FY27 revenue of ₹110.6 crore is about ₹442 crore a year, roughly 9.6% of trailing sales of ₹4,597 crore. Mahadevapura's stated ₹25-30 crore a month target alone is ₹300-360 crore a year, but the rest of the group is also growing.",
+    "earnings_effect": "The cluster is still loss-making: H1 FY27 EBITDA was –12.8% of its revenue and Q2 was –4.9%, after an FY26 loss of ₹91 crore. Management says the path is break-even, then high single-digit margins, then mid-teens, then 20%+. Bengaluru ARPOB of about ₹94,000 is far above the group's ₹48,277.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As far as Electronic City is concerned, in the month of September, we have broken even."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are yet to get GIPSA, Star, and some other insurance companies, in spite of which both these hospitals have ramped up and broken even."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are doing an average of INR 17 crores a month based on Q4 numbers. And we have very clear visibility of how it will go to INR 25-30 crores over the next 12 months."
+     }
+    ],
+    "watch": "Several large insurers are still not empanelled, and management expects current ARPOBs to fall towards ₹80,000-85,000 as the case mix broadens."
+   },
+   {
+    "name": "Kerala cluster (Kannur, Kollam, Palakkad, Thrissur O&M)",
+    "kind": "geography",
+    "what": "Kerala is a state KIMS entered recently. It now owns or runs Kannur, Kollam (opened 2025) and Palakkad (commissioned April 2026), and has signed an O&M agreement for the 300-bed Westfort Hospital in Thrissur. Cluster revenue doubled to ₹83.3 crore in Q2 FY27, and the EBITDA margin rose to 12.6%.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Kannur and Kollam in 2025; Palakkad April 2026; Thrissur O&M in FY27",
+    "numbers": {
+     "revenue_cr": 83.3,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 6.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'next financial year, we should move to mid-teens kind of a number. And it should stabilize at around 20%, 22% EBITDA margin over the next two to three years'",
+     "market": null
+    },
+    "numbers_note": "Revenue converted from ₹833 million (P1); Q2 FY26 was ₹42.5 crore. The 6.3% is the H1 FY27 share of cluster revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Q2 FY27 revenue is about ₹333 crore a year, roughly 7% of trailing sales of ₹4,597 crore. Thrissur contributes only a 9% revenue fee under the O&M model.",
+    "earnings_effect": "Margins are below the group's for now: 12.6% in Q2 FY27 against the group's 20.5%. Management guides to mid-teens next year and 20-22% in two to three years, citing a 4-5% entry cost in Kerala.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And it should stabilize at around 20%, 22% EBITDA margin over the next two to three years, as far as Kerala is concerned."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also entered into O&M agreement with Westfort Hospital in Thrissur, Kerala."
+     }
+    ],
+    "watch": "A proposed Kerala bill to regulate private hospital charges could cap prices in this market."
+   },
+   {
+    "name": "Thane hospital (Mumbai metro)",
+    "kind": "geography",
+    "what": "Thane is a 300-bed hospital opened in 2025 and KIMS's first in the Mumbai area; it earlier had Nagpur and Nashik in Maharashtra. After insurance empanelment delays it reached about ₹21 crore of monthly revenue with a 10% EBITDA margin in July 2026. Management now describes it as having broken even.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2025",
+    "numbers": {
+     "revenue_cr": 21,
+     "revenue_period": "July 2026 (one month)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The whole Maharashtra cluster (Nagpur, Nashik, Thane) had Q2 FY27 revenue of ₹179 crore at a 16.2% EBITDA margin.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹21 crore a month is about ₹250 crore a year, around 5% of trailing sales of ₹4,597 crore. Its share should fall slightly as the group grows.",
+    "earnings_effect": "Thane moved from losses (about ₹5 crore in Q4 FY26) to break-even and a roughly 10% margin. That is still well below the group's mature-unit margin of about 29%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So if you actually look at July, Thane did INR 21 crore in revenue and 10% EBITDA margin."
+     }
+    ],
+    "watch": "Thane still lacks two or three major insurers, and management says Maharashtra ramps up slowly because doctors there are reluctant to move to full-time practice."
+   },
+   {
+    "name": "New 787-bed Kondapur hospital",
+    "kind": "capacity",
+    "what": "In June 2026 KIMS moved its 220-bed Kondapur (Hyderabad) hospital, which had been running at 90-100% occupancy, into a new 787-bed facility. About 500 beds are commissioned and running at roughly 70-75% occupancy. Revenue rose about 70% within three months. The new building adds oncology and transplant programmes the old site lacked.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "First patient 20 June 2026",
+    "numbers": {
+     "revenue_cr": 45,
+     "revenue_period": "July 2026 (one month), against about ₹32-33 crore a month before the move",
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "'The full potential of the hospital will be around INR 100 crore revenue per month, which is around INR 1,200 crore revenue' over the next four to five years, modelled at about 30% EBITDA margin",
+     "market": null
+    },
+    "numbers_note": "₹300 crore is the H1 FY27 capex spent on Kondapur. The 70% growth is management's figure for revenue before the move versus the latest month.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Going from about ₹33 crore a month (about ₹400 crore a year) towards the stated ₹1,200 crore in four to five years adds up to roughly ₹800 crore. That is about 17% of trailing sales of ₹4,597 crore, though only part of it is likely within three years.",
+    "earnings_effect": "Telangana's margin dipped to 27.0% in Q2 FY27 from 31.0% a year earlier because of higher fixed costs, though absolute EBITDA rose. Management expects about 30% in three to four quarters. Rent is ₹5.5 crore a month including GST, and the empty old hospital costs ₹1.5 crore a month. Merging the landlord associate (KHL, approved 1 December 2026) would add about ₹400 crore of debt but lift PBT by about ₹60 crore a year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The full potential of the hospital will be around INR 100 crore revenue per month, which is around INR 1,200 crore revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "From what we moved to the old facility to the new facility, the revenue has grown by at least 70% in just three months."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is a model around 30%, Rahul."
+     }
+    ],
+    "watch": "Reaching ₹1,200 crore depends on filling about 800 beds with new oncology and transplant programmes in a market where KIMS already has other hospitals."
+   },
+   {
+    "name": "Oncology programmes across Andhra Pradesh and Hyderabad",
+    "kind": "business_line",
+    "what": "KIMS is building cancer care into hospitals that lacked it. At the end of Q1 FY27 it launched large oncology programmes at Vizag and Anantapur. On 1 November 2026 it opened an oncology block with LINAC and PET-CT as part of doubling Anantapur to 500 beds. A separate oncology hospital is being built at Secunderabad, and oncology is being added at the new Kondapur. Oncology was 8% of the H1 FY27 specialty mix, against 7% in Q1.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongole and Vizag oncology in 2025-26; Vizag and Anantapur large programmes from end of Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Anantapur expected to take 'at least a year before it comes back to healthy margins'; Secunderabad oncology hospital to be commissioned 'the end of next year'",
+     "market": null
+    },
+    "numbers_note": "The 8% is oncology's share of the H1 FY27 specialty revenue mix (P1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Oncology is already 8% of revenue, and new blocks at Anantapur, Secunderabad and Kondapur add to it. The documents give no revenue target.",
+    "earnings_effect": "Investment phase. Fixed costs of the two new programmes dragged Andhra Pradesh EBITDA by about ₹2 crore a month per centre, and the AP margin fell to 19.3% in Q2 FY27 from 27.7% a year earlier. Vizag was back to 28-29% margins by end-October.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "at the end of Q1, we have launched two large onco programs in two of our hospitals, one in Vizag and one in Anantapur."
+     },
+     {
+      "doc": "F043",
+      "quote": "The newly added facilities, which are being inaugurated today, i.e., November 1, 2026, include a comprehensive Oncology Block equipped with advanced medical infrastructure such as a High Definition Linear Accelerator (HD-LINAC), Digital PET-CT, Brachytherapy and other state-of-theart diagnostic and treatment facilities."
+     }
+    ],
+    "watch": "The government's trade-margin rationalisation on anti-cancer drugs could cut pharmacy margins in oncology; its impact was not yet quantified."
+   },
+   {
+    "name": "Asset-light O&M hospitals with call options",
+    "kind": "business_line",
+    "what": "Since 2025 KIMS has run hospitals it does not own under operations-and-management contracts: Sangli, two in Guntur, Kompally, Arete in Gachibowli, Westfort in Thrissur and Kakinada, six to seven in all. It books 9% of each hospital's revenue as a fee and holds call options to buy the hospitals at pre-agreed multiples. It has now begun taking equity stakes: 51% of Kakinada for ₹80 crore, 5.82% of Sangli for ₹15 crore, up to ₹40 crore in Kompally, up to 51% of Guntur Sikhara, and 30% of Aurevia (Arete) with ₹15 crore of convertible debentures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Sangli and Guntur O&M in 2025; Arete and Kakinada agreements August–September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Call option to buy 'anywhere in the range of 10 to 12 trailing EBITDA'; Arete said to have 'a revenue potential of INR 90 crores-INR 95 crores a month'",
+     "market": null
+    },
+    "numbers_note": "The fair value of the call options rose by ₹13.2 crore in Q2 FY27, booked below EBITDA. The stake investments are ₹80 crore (Kakinada), ₹15 crore (Sangli), up to ₹40 crore (Kompally) and ₹15 crore of convertible debentures plus ₹43,000 of equity (Aurevia).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a 9% revenue fee is consolidated while a hospital stays under O&M, and the size of the fees is not stated. The real effect depends on which options are exercised, and the documents give no total.",
+    "earnings_effect": "The 9% fee flows almost entirely to EBITDA, and losses at O&M hospitals such as Kompally do not hit KIMS's P&L. Gains in the call options' fair value raise reported profit below EBITDA. Buying stakes later brings the hospitals' own margins and debt into the accounts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The call option which we are having enables us to get 9% of the top line at our revenue, which gets added to the revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have a call option to buy these O&M assets anywhere in the range of 10 to 12 trailing EBITDA."
+     },
+     {
+      "doc": "F032",
+      "quote": "KIMS has also entered into Call Option Agreement with AHPL which will give KIMS an option but not an obligation to acquire the business, if found suitable subject to such terms and conditions"
+     }
+    ],
+    "watch": "Call-option gains are fair-value estimates, and buying out these hospitals will need capital and could add debt."
+   },
+   {
+    "name": "Kakinada Trust Hospital acquisition (51%)",
+    "kind": "acquisition",
+    "what": "Kakinada is a micro-market between Vizag and Rajahmundry where KIMS had no hospital. KIMS first signed an O&M agreement with Sarvottam Health Care in September 2026, then agreed to buy 51% for ₹80 crore and paid the consideration in October 2026. The hospital becomes KIMS Trust Hospital, and the doctor-promoters keep 49%.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "O&M from 10 September 2026; 51% acquisition agreement 29 October 2026",
+    "numbers": {
+     "revenue_cr": 9,
+     "revenue_period": "per month currently (₹8-10 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 80,
+     "capex_cr": null,
+     "target": "monthly revenue 'can go up to INR12 crores-INR15 crores' over the next one or two years",
+     "market": null
+    },
+    "numbers_note": "₹9 crore is the midpoint of the stated ₹8-10 crore monthly range. Monthly EBITDA is ₹1.2-1.5 crore, and last year's EBITDA was about ₹15 crore. Bed count is given as 183 in the opening remarks and 150 by the chairman.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹12-15 crore a month is ₹144-180 crore a year, about 3-4% of trailing sales of ₹4,597 crore. The current ₹8-10 crore a month is about 2-2.6%.",
+    "earnings_effect": "Its margin is about 15%, below the group's 20.5%, and occupancy is 38-40%. Management plans to add therapies to ramp it up. It carries no debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kakinada, this Trust Hospital, currently, we are doing approximately INR8 crores-INR10 crores of revenue with a positive EBITDA of INR1.2 crores-INR1.5 crores."
+     },
+     {
+      "doc": "F041",
+      "quote": "today the Company has entered into definitive agreements in connection with the proposed acquisition and has remitted the consideration towards the acquisition."
+     }
+    ],
+    "watch": "The ramp-up depends on recruiting consultants, which the previous owners could not do."
+   },
+   {
+    "name": "Chennai hospital (Tamil Nadu entry)",
+    "kind": "geography",
+    "what": "KIMS has leased about 1.17 acres in central Chennai to build a 300-bed super-specialty hospital, its first in Tamil Nadu. Management calls this the 'missing link' in South India. A public-interest suit challenging the lessor trust's administration, including the lease, is going ahead.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Lease signed December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "300 beds, expected 'FY 2029 onwards' / '2029, 2030 onwards'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Opening is guided for FY2029-30, so it adds little or nothing to sales within three years.",
+    "earnings_effect": "Not stated. A future new hospital would follow the usual start-up loss phase.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "has entered into a Leave and License Agreement with Andhra Mahila Sabha for taking land admeasuring approximately 1.168 acres (equivalent to 21.19 Grounds) located at Dr. Durgabai Deshmukh Road, Raja Annamalai Puram, Chennai, Tamil Nadu-600028 on a long term lease for setting up a Super Speciality Hospital."
+     },
+     {
+      "doc": "F040",
+      "quote": "The Trust’s appeal against the said order was dismissed by the Division Bench on September 15, 2026, and the interim stay was vacated, thereby permitting the suit proceedings to continue."
+     }
+    ],
+    "watch": "The court case over the lease could delay or derail the project."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "Sarvottam Health Care Private Limited (Kakinada)",
+    "what": "Acquisition of up to 51% equity in an existing O&M hospital",
+    "opens": "An owned hospital in the Kakinada micro-market",
+    "value_cr": 80,
+    "doc": "F041",
+    "quote": "today the Company has entered into definitive agreements in connection with the proposed acquisition and has remitted the consideration towards the acquisition."
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "partnership",
+    "with": "Aurevia Hospitals Private Limited (Arete Hospitals, Gachibowli, Hyderabad)",
+    "what": "Five-year O&M agreement plus a call option to buy the business",
+    "opens": "A 300-bed hospital near the new Kondapur run for a 9% revenue fee, with the right to acquire it",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "KIMS has also entered into Call Option Agreement with AHPL which will give KIMS an option but not an obligation to acquire the business, if found suitable subject to such terms and conditions"
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "acquisition",
+    "with": "Aurevia Hospitals Private Limited",
+    "what": "Subscription by subsidiary Sarvejana to 30% of equity and 30% of compulsorily convertible debentures",
+    "opens": "An equity foothold in the Arete hospital",
+    "value_cr": 15,
+    "doc": "F051",
+    "quote": "The proposed investment comprises subscription to 30% of the equity share capital of Aurevia for Rs.43,000/- (Rupees Forty-Three Thousand Only) and 30% of the Compulsorily Convertible Debentures (“CCDs”) of Aurevia to the tune of Rs. 15,00,00,000/- (Rupees Fifteen Crore Only)."
+   },
+   {
+    "date": "2026-10-06",
+    "kind": "acquisition",
+    "with": "Splendid Hospitals Private Limited (Kompally)",
+    "what": "Equity stake through primary infusion in an O&M hospital",
+    "opens": "Moves the Kompally O&M hospital towards ownership",
+    "value_cr": 40,
+    "doc": "F038",
+    "quote": "approved the proposal for acquisition of equity stake of Splendid Hospitals Private Limited (Kompally), an O & M entity by investing upto Rs. 40.00 Cr, by way of primary infusion."
+   },
+   {
+    "date": "2026-10-06",
+    "kind": "acquisition",
+    "with": "Insignia Healthcare Private Limited (KIMS-Sikhara, Guntur)",
+    "what": "Board approval to acquire up to 51% of an O&M hospital",
+    "opens": "Moves the Guntur Sikhara hospital towards ownership",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "has approved the proposal for acquisition of upto 51% equity stake of the total paid-up equity share capital of Insignia Healthcare Private Limited (KIMS-SIKHARA), an O & M entity."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "Ushahkal Abhinav Specialty Hospital LLP (Sangli)",
+    "what": "5.82% stake in an O&M hospital, approved for up to ₹15 crore",
+    "opens": "An equity stake in the 316-bed Sangli hospital",
+    "value_cr": 15,
+    "doc": "F042",
+    "quote": "Acquisition of 5.82% stake in Ushahkal Abhinav Specialty Hospital LLP (Sangli)"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Kondapur Healthcare Limited (associate that owns the new Kondapur building)",
+    "what": "Scheme to amalgamate the associate into the Kondapur subsidiary",
+    "opens": "Ends rent of about ₹60-65 crore a year (PBT gain of about ₹60 crore) but brings about ₹400 crore of debt onto the books",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "has considered and approved the Scheme of Amalgamation of Kondapur Healthcare Limited (“KHL”), an Associate Company, with KIMS Hospital Enterprises Private Limited (“KHEPL”), a Material Subsidiary of the Company."
+   },
+   {
+    "date": "2026-04-02",
+    "kind": "partnership",
+    "with": "Avitis Super Speciality Hospitals Private Limited",
+    "what": "20-year O&M and sub-lease of a hospital through the Kerala subsidiary KIMS Swastha",
+    "opens": "An additional Kerala hospital",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has entered into definitive agreements with Avitis Super Speciality Hospitals Private Limited, towards the Operations and Management of the hospital and sub-lease of land and hospital building for a period of 20 Years effective from 02.04.2026."
+   },
+   {
+    "date": "2026-04-23",
+    "kind": "mou",
+    "with": "Dakshayani Healthcare Services Private Limited (Renova)",
+    "what": "Non-commercial brand association for oncology protocols and expertise",
+    "opens": "Oncology clinical protocols for the expanding cancer programmes. The company denied a press report that it was buying a stake in Renova.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "has entered into a non-commercial brand association agreement with Dakshayani Healthcare Services Private Limited (“Renova”), a specialized oncology organization"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "NHS University Hospitals of Liverpool",
+    "what": "Cooperation agreement on research, clinical collaboration, education and training",
+    "opens": "International clinical and academic ties; no revenue stated",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "KIMS and NHS University Hospitals of Liverpool have advanced an agreement for cooperation in research, clinical collaboration, education, and training."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Insurance empanelment of new hospitals is slow, after the insurers' common-empanelment council caused confusion. This has delayed the ramp-up at Thane, Nashik and Bengaluru.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As insurance is concerned, that struggle is still on, Rahul. Even today, Thane does not have empanelment with two, three major companies."
+   },
+   {
+    "condition": "Government trade-margin rationalisation on anti-cancer drugs; details were due 9 November 2026.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Right now, because oncology is not a big part of our revenue stream, the impact may not be significant."
+   },
+   {
+    "condition": "Kerala is considering a bill to regulate private hospital charges.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the Kerala government is thinking about introducing a bill in terms of regulating the private hospital charges."
+   },
+   {
+    "condition": "CGHS rates were raised. Management estimated a roughly 20% price gain on its CGHS business, about ₹10-12 crore of EBITDA a year.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "Should be around 20% on the CGHS business."
+   },
+   {
+    "condition": "Late payments under the Andhra Pradesh government scheme forced a doubtful-debt provision of about ₹7.8 crore in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Only the government business, because sometimes there's a delay, we have to take provisions for it."
+   }
+  ],
+  "summary": "KIMS is a South-Indian hospital chain whose core is still Telangana and Andhra Pradesh, which together give about 73% of revenue and over 90% of cluster EBITDA. What is new is mainly geographic expansion out of that base: the Bengaluru cluster (7.5% of H1 FY27 revenue and close to break-even), the Kerala cluster (6.3%, margin 12.6%) and Thane in the Mumbai area, plus a Chennai hospital planned for FY2029-30. The largest single growth lever is the new 787-bed Kondapur hospital in Hyderabad. Management sees it reaching about ₹1,200 crore of revenue in four to five years, against roughly ₹400 crore before the move, which could add an amount equal to about 17% of today's sales. KIMS is also adding oncology programmes (8% of the revenue mix) and using an asset-light O&M-with-call-option model, now being converted into stakes such as 51% of Kakinada for ₹80 crore. For earnings, the new units have held the group EBITDA margin near 20%, against about 29% at mature units. Management expects the margin to rise from Q2 FY27, which it calls the bottom, as these units mature. Still unproven: insurer empanelment, the Kondapur ramp to ₹1,200 crore, whether the oncology investments pay back, and the debt and rent effects of buying out O&M partners and the Kondapur landlord.",
+  "nothing_new_because": null
+ }
+}

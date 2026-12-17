@@ -1,0 +1,1414 @@
+{
+ "symbol": "PACEDIGITK",
+ "stamp": "394e0fbdab89855ed7c4fa9cda375892",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:55",
+ "usage": {
+  "input": 152941,
+  "output": 18694,
+  "seconds": 147
+ },
+ "cost_usd": 0.985644,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3104.0,
+   "sales_prev_ttm_cr": 2150.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 808.0,
+   "sales_growth_latest_quarter": 0.5159474671669793,
+   "opm_pct": 20.0,
+   "industry": "Telecom - Infrastructure",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 952
+  },
+  "left_out": [
+   "the letters of 11 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851347",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740176",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654109",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537167",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106455185",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838622",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-01-09",
+    "title": "Investor presentation",
+    "doc_id": "106493265",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Pace Digitek Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445818",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445821",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106447480",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Investor Presentation '.",
+    "doc_id": "106447844",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450979",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-23",
+    "title": "General Updates — General Updates on Incorporation of wholly owned subsidiary of the company.",
+    "doc_id": "106452704",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s): Award of Contract to Material Subsidiary- Lineage Power Private Limited by Larsen & Toubro Limited, Construction.",
+    "doc_id": "106454849",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — Transcript of Earning call.",
+    "doc_id": "106455185",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460214",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Board meeting held on December 16, 2025.",
+    "doc_id": "106469369",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates, we wish to inform you that the wholly owned subsidiary ( WOS ) of the Company (Pace Digitek Limited) in the name and style of Lineage Defence And Aerospace Private Limited has been incorporated on 23.12.2025 with CIN: U25121KA2025PTC213001.",
+    "doc_id": "106475540",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts, Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Award of Contract to Material Subsidiary- Lineage Power Private Limited.",
+    "doc_id": "106484454",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Intimation of Purchase Order\".",
+    "doc_id": "106486092",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, and in continuation of our intimation dated December 16, 2025, wherein we informed that, the Board of Directors of the Company in its meeting held on Tuesday, December 16, 2025, had approved the incorporation of a Subsidiary as a Special Purpose Vehicle (SPV) for the execution of the order re",
+    "doc_id": "106489164",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106497131",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Intimation of Press Release for bagging/receipt of orders.\".",
+    "doc_id": "106497682",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'. We would like to bring to your kind attention the appointment of Mr. Ketan Chitnis, Chief Operation Officer, a Senior Management Personnel ( SMP ) in Lineage Power Private Limited (our Material Subsidiary ).",
+    "doc_id": "106500026",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106500581",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Intimation of press release for bagging/receipt of orders\".",
+    "doc_id": "106502683",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Intimation of Press release\".",
+    "doc_id": "106524102",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Pace Digitek Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525490",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — General Updates- INVESTOR PRESENTATION",
+    "doc_id": "106525494",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"please find enclosed herewith the Press Release dated February 09, 2026, for the Unaudited Financial Results (Both Standalone and Consolidated) for the quarter and nine months ended on December 31, 2025.\".",
+    "doc_id": "106526598",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106528839",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Intimation of Press Release for bagging/receipt of orders.\".",
+    "doc_id": "106530651",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106539174",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106540262",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"Intimation of Press Release for bagging/receipt of orders\".",
+    "doc_id": "106540861",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542691",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Intimation of Press Release for bagging/receipt of orders.\".",
+    "doc_id": "106543316",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Intimation about Resignation of Senior Management Personnel (SMP)'.",
+    "doc_id": "106549534",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106569210",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106574709",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Press release\".",
+    "doc_id": "106577339",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Change in Management — change in Management i.e., Resignation of SMP.",
+    "doc_id": "106582578",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Press Release — a press release dated April 10, 2026, titled \"Press release of Pace Digitek Reports BESS Manufacturing Milestone; Advances Energy Platform Execution.\".",
+    "doc_id": "106586437",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"PRESS RELEASE\".",
+    "doc_id": "106591407",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026.",
+    "doc_id": "106597355",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106598642",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press release\".",
+    "doc_id": "106599843",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106613508",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Intimation of Press Release for bagging/receipt of orders.\".",
+    "doc_id": "106613522",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106626563",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Press release for receipt of order\".",
+    "doc_id": "106627198",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from BSNL",
+    "doc_id": "106631250",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Intimation of Press Release for bagging/receipt of orders\".",
+    "doc_id": "106632049",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Pace Digitek Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640525",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106640589",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Please find enclosed herewith the Press Release dated May 26, 2026, for the Audited Financial Results (Both Standalone and Consolidated) for the quarter and Financial Year ended on March 31, 2026.\".",
+    "doc_id": "106640590",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates for investor presentation - June 2026",
+    "doc_id": "106654895",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 20, 2026.",
+    "doc_id": "106668894",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106668899",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — General Updates on Outcome of Board meeting under regulation 30",
+    "doc_id": "106668900",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — General Updates - Investor presentation",
+    "doc_id": "106669861",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Intimation of Press Release for Master Supply Agreement (MSA) with Guangzhou Rongjie Energy Technology Co., Ltd\".",
+    "doc_id": "106679127",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Press release\".",
+    "doc_id": "106680002",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — ''. participating in 12th India Energy Storage Week (IESW) 2026, scheduled to be held from 8 July 2026 to 10 July 2026 at India International Convention & Expo Centre (IICC), Yashobhoomi, New Delhi.",
+    "doc_id": "106685956",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"Press release\".",
+    "doc_id": "106690461",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements by M/s. Lineage Power Private Limited ( Subsidiary ), a material subsidiary of the Company, has entered into a Memorandum of Understanding(MOU) with M/s. Onward Solar Power Private Limited (OSPPL) and M/s. Kalpa Power Private Limited (KPPL) for supply of Battery Energy Storage Systems (BESS) including DC Blocks, C&I BESS cabinets, Residential BESS, PCS, EMS a",
+    "doc_id": "106692529",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Press Release dated July 09, 2026, for entering into an entered into a Memorandum of Understanding (MOU) with M/s. Onward Solar Power Private Limited and M/s. Kalpa Power Private Limited\".",
+    "doc_id": "106692537",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106693752",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Memorandum of Understanding (MOU) with M/s. Bondada Renewable Energy Private Limited\".",
+    "doc_id": "106695252",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press release\".",
+    "doc_id": "106703110",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press release\".",
+    "doc_id": "106704653",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Intimation of press release\".",
+    "doc_id": "106713539",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"for commissioning an additional 2.5 GWh Battery Energy Storage System (BESS) manufacturing line by M/s. Lineage Power Private Limited ( Material Subsidiary ),\".",
+    "doc_id": "106723362",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Pace Digitek Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726986",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106727373",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates for investor presentation of financial results for the quarter ended June 30, 2026",
+    "doc_id": "106727399",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates - Investor presentation",
+    "doc_id": "106750084",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106752317",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates regarding the Incorporation of Wholly owned Subsidiary and completion of acquisition.",
+    "doc_id": "106752519",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Intimation of press release\".",
+    "doc_id": "106754387",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Pursuant to Regulation 30 read with Regulation 36(1)(b) of the SEBI Listing Regulations, a letter providing a weblink of the Annual Report for Financial Year 2025-26, is being sent to those shareholders who have not registered their e-mail addresses with the Company/ Registrar & Share Transfer Agent /Depositories. A copy of the letter is enclosed for your record.'.",
+    "doc_id": "106759897",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106786167",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Intimation of Press Release\".",
+    "doc_id": "106786730",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation — Resignation of Mr. Surajit Khan, Business Head Projects, a SMP, as Other of the company w.e.f. September 24, 2026.",
+    "doc_id": "106793681",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106793997",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates - Investor Presentation - one year of the Company s listing on the Stock Exchanges.",
+    "doc_id": "106808842",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106811371",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Intimation of Press Release - receipt of Letter of Intent (LOI) aggregating to Rs. 1,794 Million from BSES Rajdhani Power Limited\".",
+    "doc_id": "106811613",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 12, 2026 for Issue of listed, rated, secured, redeemable non-convertible debentures",
+    "doc_id": "106814207",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Pace Digitek Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838597",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press release on the un audited financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106838619",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Pace Digitek Limited has informed the Exchange Intimation of receipt of In-principle Approvals for listing of up to 20,00,000 Equity Shares of face value of &#8377;2/- each under Pace Digitek Limited Employee Stock Option Scheme 2026 ( ESOP or Scheme ) from NSE.",
+    "doc_id": "106851735",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — Intimation of receipt of In-principle Approval from BSE and NSE for PACE Digitek Limited ESOP Scheme, 2026",
+    "doc_id": "106854093",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106862173",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Company, has received a Letter of Award (LOA) aggregating to Rs. 26,913 million (Including GST) from NTPC Green Energy Limited ( NGEL )\".",
+    "doc_id": "106862719",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106863733",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates - Intimation of Grant Employee Stock options under Pace Digitek Limited Employee Stock Option Scheme 2026 ( ESOP or Scheme )",
+    "doc_id": "106864085",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — In principle approval for the proposed listing of the NCD on the debt segment of BSE Limited",
+    "doc_id": "106866675",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Intimation regarding compliance with Regulation 46 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.Pursuant to Regulation 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has redesigned its website to enhance its user interface, accessibility and presentation of information.",
+    "doc_id": "106872025",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Intimation of receipt of listing approval for Non-Convertible Debentures issued on private placement basis, pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106876713",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Resignation of SMP'.",
+    "doc_id": "106884793",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106884811",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106884812",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106884876",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106886061",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Pace Digitek Secures Rs.1,074 Crore Order from Coal India Limited for 187.5 MW / 750 MWh Standalone BESS Project in Telangana\".",
+    "doc_id": "106887367",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pace Digitek has two businesses. Telecom & ICT builds and maintains telecom towers, power systems and optical-fibre networks, mainly for BSNL. Energy, run largely through its subsidiary Lineage Power, makes grid-scale battery energy storage systems (BESS), executes BESS and solar EPC projects, and owns storage assets under build-own-operate contracts. In H1 FY27 energy was about 80% of revenue and telecom about 20%; in FY26 telecom was 55% and energy 45%. Sales for the last four quarters were ₹3,104 crore, and FY27 guidance is ₹3,300–3,500 crore.",
+  "new": [
+   {
+    "name": "Grid-scale BESS manufacturing, supply and EPC",
+    "kind": "business_line",
+    "what": "Through Lineage Power the company assembles lithium cells into containerised BESS. It sells these to third parties and uses them in its own EPC projects for utilities such as SECI, NTPC, DVC and NLC. The plant started in mid-2025. Energy has grown from about ₹160 crore of a ₹2,438 crore turnover in FY25 to about 80% of revenue in H1 FY27. This is what has turned a telecom contractor into a storage company.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "BESS plant inaugurated on June 27, 2025; the company says it went on ground in Q2 FY26",
+    "numbers": {
+     "revenue_cr": 1087.6,
+     "revenue_period": "H1 FY27 (Apr–Sep 2026), energy segment",
+     "share_of_sales_pct": 80,
+     "growth_pct": null,
+     "order_book_cr": 8527.7,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 company revenue guidance of Rs. 3,300 to Rs. 3,500 crores and FY28 of Rs. 4,000 to Rs. 4,200 crores, with energy as the growth driver",
+     "market": "a growth opportunity of about 236 GWh by FY32"
+    },
+    "numbers_note": "Energy revenue is ₹10,876 million and the energy order book is ₹85,277 million as of 30 Sep 2026 (P1). Both are converted at 10 million per crore. The order book covers solar EPC and BOO projects as well as BESS.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Energy is already about 80% of H1 FY27 revenue (₹1,087.6 crore of ₹1,363.5 crore). The energy order book of about ₹8,528 crore as of September is 2.7 times trailing sales of ₹3,104 crore.",
+    "earnings_effect": "The CFO says energy EBITDA margins are about 12–13% against about 20% in telecom. As energy's share rises, blended EBITDA margin is expected to settle at 16–17% and PAT margin at about 10% in FY28, below the 11–12% of H1 FY27. Profit should still grow in absolute terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The energy segment contributed to about 80% of the revenue, while telecom segment contributed 20% to the overall top line."
+     },
+     {
+      "doc": "T5",
+      "quote": "So, last year, it contributed about INR160 crores, say, for the overall turnover of about INR2,438 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the FY28, we expect that the PAT margins to remain at about 10%."
+     }
+    ],
+    "watch": "Margins depend on imported Chinese cells, whose price rose about 20% in one quarter, and on bidding discipline as larger competitors enter."
+   },
+   {
+    "name": "BESS capacity expansion to 10 GWh",
+    "kind": "capacity",
+    "what": "The company added a second 2.5 GWh line in August 2026, taking capacity to 5 GWh, which it says is running full. It is now installing a single 5 GWh line to reach 10 GWh. This doubles how much BESS it can make for third-party supply and its own projects.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction started in Q2 FY26; the 5 GWh line went live in August 2026; the 10 GWh setup is targeted for Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Production at the expanded 10 GWh capacity will start in Q4, and full utilisation is expected about a quarter later",
+     "market": null
+    },
+    "numbers_note": "The Feb 2026 call put capex for the 5→10 GWh step at Rs. 80–100 crore. The Aug 2026 call put total capex for both phases plus container fabrication at about Rs. 300 crore including land. The target date has moved from September/October 2026 to December 2026 and then to Q4 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "In Nov 2025 management said peak revenue from 10 GWh would be ₹6,000–7,000 crore, about twice trailing sales of ₹3,104 crore. The FY28 guidance of ₹4,000–4,200 crore assumes that much of the output goes into multi-year EPC and BOO projects.",
+    "earnings_effect": "Manufacturing EBITDA margin is 8–10% now and is expected to rise to 13–15% once operations stabilise. PAT margin is guided at 10–11%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we would complete the setup of additional 5-GWh expansion during this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "we expect to reach full capacity by the end of Q4."
+     },
+     {
+      "doc": "T5",
+      "quote": "It should be somewhere between INR6,000 to INR7,000 crores."
+     }
+    ],
+    "watch": "The commissioning date has already slipped several times, and filling 10 GWh needs a heavy working-capital mix of product sales, EPC and job work."
+   },
+   {
+    "name": "Build-own-operate storage assets (annuity business)",
+    "kind": "business_line",
+    "what": "The company builds and owns standalone and solar-plus-BESS projects for MSEDCL, KPTCL, KREDL, SECI and BSES. These earn monthly capacity payments for 12–25 years. About 60% of the first project is commissioned, and BOO assets on the books stood at ₹1,311 crore at September 2026. Management has paused new BOO bids unless it brings in an outside investor.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "The first MSEDCL site was commissioned on 26 September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 3770.6,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY28, we expect somewhere around Rs. 325 crores to Rs. 375 crores as a revenue from these build-to-operate projects.",
+     "market": null
+    },
+    "numbers_note": "The BOO/BOOT order book is ₹37,706 million (P1). BOO assets were Rs. 1,311 crore at 30 Sep 2026. Annuity revenue from the MSEDCL project is stated at about Rs. 197 crore a year. About Rs. 900 crore of MSEDCL build revenue was booked earlier under dealer-lessor lease accounting.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY28 BOO revenue of ₹325–375 crore against FY28 company guidance of ₹4,000–4,200 crore is about 8–9% of sales.",
+    "earnings_effect": "Project IRR is about 10% and equity IRR about 15%. Annuity EBITDA margins are high, but depreciation and interest absorb most of it. Borrowings rose by ₹410 crore in H1 and another ₹1,100 crore is expected by March 2027, which is lifting finance costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "FY28, we expect somewhere around Rs. 325 crores to Rs. 375 crores as a revenue from these build-to-operate projects."
+     },
+     {
+      "doc": "T1",
+      "quote": "The project IRR is about 10% and the equity IRR is about 15%."
+     },
+     {
+      "doc": "T1",
+      "quote": "considering the capital-intensive nature, we have given a pause for the build-to-operate project unless otherwise we get some external investment."
+     }
+    ],
+    "watch": "The business is capital-intensive and debt-funded at roughly 70%. Thin project IRRs and accounting-driven negative operating cash flow make it sensitive to delays and interest rates."
+   },
+   {
+    "name": "C&I (commercial and industrial) BESS cabinets",
+    "kind": "product",
+    "what": "The company has developed a 261 kWh cabinet for commercial and industrial users, a smaller-format market than grid-scale BESS. It has supplied samples and trial units in India and abroad. It expects production orders around the end of Q3 or in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Products launched around FY26; first trial orders were mentioned in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are targeting about 30% of our revenues to come from C&I in the next financial year (clarified as 30% of energy revenues)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets C&I at 30% of energy revenue in FY28. With energy at about 80% of sales, that is roughly 24% of company sales. Today there are only samples and trial units, so this is a target, not a run-rate.",
+    "earnings_effect": "C&I product EBITDA margin is said to be 4–5 points higher than grid-scale. Management expects blended margin to improve by 1–2% as C&I grows.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are targeting about 30% of our revenues to come from C&I in the next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In C&I product margins are much better than the grid-scale BESS products."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the production orders and the bigger orders would come sometime end of Q3 or in Q4."
+     }
+    ],
+    "watch": "No production order has been disclosed yet, and the 30% target rests on samples."
+   },
+   {
+    "name": "In-house BESS container fabrication",
+    "kind": "capacity",
+    "what": "The company has built a facility to make the steel containers that house BESS, which it previously imported. Trial production starts in November 2026 and full production in January 2027. The facility will cover about 50% of container needs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in Q2 FY26; the plant is commissioned; trials from November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "meet about 50% of our container requirements through in-house manufacturing",
+     "market": null
+    },
+    "numbers_note": "The Feb 2026 call put capex at Rs. 30–40 crore excluding land. The start date has moved from mid-April to July, then September, then November 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The facility is captive and no external container sales are stated. Its effect is on cost, not on revenue.",
+    "earnings_effect": "Container cost is expected to fall about 25% and total BESS cost by 4–5%, worth about 1.5–2% at the EBITDA level.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The cost of the containers is expected to come down by about 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you consider the EBITDA level, we are expecting about 1.5 to 2%."
+     }
+    ],
+    "watch": "The start date has slipped repeatedly, and the savings are still projections."
+   },
+   {
+    "name": "Battery cell manufacturing R&D and PLI bid",
+    "kind": "technology",
+    "what": "The company still imports all its lithium cells from China. It has opened an R&D centre in Pune with IISER and PhD scientists to study cell technology and technology transfer. It is applying for 4 GWh under the government's cell-manufacturing PLI scheme.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The R&D centre was announced in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Once things settle down, we expect to kickstart in the next financial year.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, capacity or revenue figure is given beyond the 4 GWh PLI application.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are applying for 4 GWh PLI scheme"
+     },
+     {
+      "doc": "T1",
+      "quote": "Once things settle down, we expect to kickstart in the next financial year."
+     }
+    ],
+    "watch": "The technology source is unresolved: the CFO says the company is 'in the same state' as last quarter."
+   },
+   {
+    "name": "AI data-centre power products with MEGMEET",
+    "kind": "product",
+    "what": "Lineage Power has a cooperation agreement with MEGMEET, a long-time telecom power partner. The plan is to make MEGMEET's data-centre power systems in India and pair them with the company's BESS for AI data centres. Product development is still under way.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement announced in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figure is given. The product is about a year from being commercially ready.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think we would take another year to have this product commercially ready."
+     }
+    ],
+    "watch": "The product is not yet commercial and there are no customers."
+   },
+   {
+    "name": "BESS exports: Saudi Arabia and southern Africa",
+    "kind": "geography",
+    "what": "The company shipped sample BESS containers to Yaqin Chem in Saudi Arabia. It also signed an exclusive OEM deal under which NEC XON sells its BESS in South Africa, Botswana, Mozambique, Namibia and Mauritius. No follow-on export order is in hand yet.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Saudi order in February 2026; NEC XON agreement on April 22, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 7.9,
+     "capex_cr": null,
+     "target": "For FY27 and FY28, we expect approximately 300 to 500 MWh of orders, starting from FY27.",
+     "market": "In Africa, addressable market is primarily in grid-scale BESS."
+    },
+    "numbers_note": "The Yaqin Chem order was USD 1,346,210 (F026). P1 shows its executable value as ₹79 million.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only stated target is 300–500 MWh of African orders, with no rupee value. Saudi orders are expected but not in hand.",
+    "earnings_effect": "Management said in February 2026 that export prices are better than Indian prices. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The order we received from Saudi Arabia was completed and it was sample containers order."
+     },
+     {
+      "doc": "F040",
+      "quote": "Pace Digitek Partners with NEC XON to Scale BESS Solutions"
+     }
+    ],
+    "watch": "African orders depend on NEC XON's customers reaching financial closure, and no export order beyond samples has been booked."
+   },
+   {
+    "name": "Railways customer class (Kavach towers, coach video surveillance)",
+    "kind": "customer_class",
+    "what": "The company won its first railway orders: video surveillance in LHB coaches through RailTel, and lattice towers for Kavach and LTE on the Jodhpur division. Kavach work was about 30% complete by August 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "February–March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 47.1,
+     "order_value_cr": 89.07,
+     "capex_cr": null,
+     "target": null,
+     "market": "Railway Kavach tenders in project sizes ranging between Rs.100 and Rs. 250 crores"
+    },
+    "numbers_note": "The order value is the RailTel award of ₹890.69 million. The order book is RailTel ₹245 million plus Indian Railways ₹226 million at 30 Sep 2026 (P1).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹47 crore railway order book is about 1.5% of trailing sales of ₹3,104 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "Pace Digitek Secures Its First Railway Sector Order from RailTel Worth ₹891 Million"
+     }
+    ],
+    "watch": "The orders are small, and growth depends on winning many corridor-level tenders."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "600 MW / 1,800 MWh BESS supply, integration, EPC and 15-year O&M at Khavda",
+    "customer": "NTPC Green Energy Limited",
+    "value_cr": 2691.3,
+    "new_segment": false,
+    "doc": "F088",
+    "quote": "Pace Digitek Secures Its Largest-Ever BESS Order Worth Rs. 2,691 Crore from NTPC Green Energy"
+   },
+   {
+    "date": "2026-02-10",
+    "what": "250 MWAC solar plus 250 MW / 1,100 MWh BESS build-own-operate project at Pavagada",
+    "customer": "Karnataka Renewable Energy Development Limited",
+    "value_cr": 1775,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "Pace Digitek Ltd Secures Rs. 17,750 million 250 MW Solar + 1.1 GWh BESS Project"
+   },
+   {
+    "date": "2026-12-14",
+    "what": "187.5 MW / 750 MWh standalone BESS EPC with 15-year O&M in Telangana",
+    "customer": "Coal India Limited",
+    "value_cr": 1073.74,
+    "new_segment": false,
+    "doc": "F099",
+    "quote": "Pace Digitek Secures Rs.1,074 Crore Order from Coal India Limited for 187.5 MW / 750 MWh Standalone BESS Project in Telangana"
+   },
+   {
+    "date": "2026-05-16",
+    "what": "250 MW / 500 MWh BESS EPC with 12-year O&M in Tamil Nadu",
+    "customer": "NLC India Renewables Limited",
+    "value_cr": 709.92,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "Pace Digitek Secures ₹7,099 Million BESS EPC and Long-Term O&M Contract from NLC"
+   },
+   {
+    "date": "2026-05-07",
+    "what": "250 MW / 500 MWh BESS supply, EPC and 12-year O&M at Maithon",
+    "customer": "Damodar Valley Corporation",
+    "value_cr": 701.95,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "Pace Digitek Secures ₹7,020 Million BESS Supply, Erection and O&M Contracts from DVC"
+   },
+   {
+    "date": "2026-03-30",
+    "what": "200 MW / 400 MWh BESS EPC at Nabinagar (value excluding GST)",
+    "customer": "NTPC Limited",
+    "value_cr": 494.54,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "Pace Digitek Secures ₹4,945 Million BESS EPC Order from NTPC;"
+   },
+   {
+    "date": "2026-09-21",
+    "what": "Supply of 5.015 MWh BESS containers with 12-year maintenance",
+    "customer": "NTPC GE Power Services Private Limited",
+    "value_cr": 488.46,
+    "new_segment": false,
+    "doc": "F076",
+    "quote": "Pace Digitek’s Subsidiary LPPL Secures Rs. 4,884.6 million BESS Supply Order from NGSL"
+   },
+   {
+    "date": "2026-01-14",
+    "what": "Balance-of-system EPC for a 300 MW AC solar project with 3-year O&M",
+    "customer": "Bondada Engineering Limited",
+    "value_cr": 375.73,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "Pace Digitek Limited Secures Landmark ₹3,757.25 Million Solar EPC Order"
+   },
+   {
+    "date": "2026-05-20",
+    "what": "BharatNet middle-mile network construction and O&M in Sikkim",
+    "customer": "Bharat Sanchar Nigam Limited",
+    "value_cr": 264.65,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "Pace Digitek Receives ₹2,646.5 Million Advance Work Order from BSNL for BharatNet"
+   },
+   {
+    "date": "2026-10-08",
+    "what": "57.5 MW / 115 MWh BESS build-own-operate-transfer at four grid stations",
+    "customer": "BSES Rajdhani Power Limited",
+    "value_cr": 179.4,
+    "new_segment": false,
+    "doc": "F081",
+    "quote": "Pace Digitek Secures 115 MWh Utility-Scale BESS Project from BSES Rajdhani Power"
+   }
+  ],
+  "order_book": {
+   "value_cr": 14520,
+   "as_of": "2026-12-15",
+   "doc": "F099",
+   "quote": "Increases FY27 cumulative order inflows to Rs. 6,222 crore and expands total executable order book to Rs.14,520 crore"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-22",
+    "kind": "partnership",
+    "with": "NEC XON Systems Proprietary Limited",
+    "what": "Exclusive OEM agreement to market and sell the company's BESS and energy products in South Africa, Botswana, Mozambique, Namibia and Mauritius",
+    "opens": "A first export channel for BESS in southern Africa",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "Pace Digitek Partners with NEC XON to Scale BESS Solutions"
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "partnership",
+    "with": "Guangzhou Rongjie Energy Technology Co., Ltd.",
+    "what": "Master supply agreement for 3 GWh of LFP battery cells to Lineage Power",
+    "opens": "Secured cell supply for the capacity expansion",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "Under the agreement, Rongjie Energy Tech will supply 3 GWh of Lithium Iron Phosphate (LFP) battery"
+   },
+   {
+    "date": "2026-07-09",
+    "kind": "mou",
+    "with": "Onward Solar Power Private Limited and Kalpa Power Private Limited",
+    "what": "MoUs for supply of BESS DC blocks, C&I cabinets, residential BESS, PCS, EMS and containers",
+    "opens": "Direct product sales to private developers; Kalpa later placed a ₹92.9 crore order",
+    "value_cr": null,
+    "doc": "F060",
+    "quote": "Pace Digitek Limited’s Subsidiary Signs Two Strategic MoUs on Day One of India"
+   },
+   {
+    "date": "2026-07-10",
+    "kind": "mou",
+    "with": "Bondada Renewable Energy Private Limited",
+    "what": "MoU for supply of BESS products including C&I and residential systems",
+    "opens": "Further private-sector product supply customers",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "Pace Digitek's Subsidiary Signs Third Strategic MoU at India Energy Storage Week 2026 to"
+   },
+   {
+    "date": "2026-07-20",
+    "kind": "technology_tie_up",
+    "with": "MEGMEET Electrical India Private Limited",
+    "what": "Cooperation to make and integrate AI data-centre power systems with the company's BESS in India",
+    "opens": "Entry into data-centre power infrastructure",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "Pace Digitek’s Subsidiary LPPL and MEGMEET Expands Strategic Cooperation"
+   },
+   {
+    "date": "2026-07-21",
+    "kind": "technology_tie_up",
+    "with": "Indian Institute of Science Education and Research (IISER), Pune",
+    "what": "Research collaboration on advanced battery technologies and materials, alongside a new R&D centre in Pune",
+    "opens": "A path toward indigenous cell technology",
+    "value_cr": null,
+    "doc": "F064",
+    "quote": "Pace Digitek Establishes Dedicated R&D Center and Collaborates with IISER Pune to"
+   },
+   {
+    "date": "2026-08-21",
+    "kind": "acquisition",
+    "with": "Inso Pace Private Limited",
+    "what": "Acquisition of the entire equity shareholding, making it a wholly owned subsidiary",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F072",
+    "quote": "the Company has completed the acquisition of the entire"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's need for battery storage is rising sharply; management cites about 236 GWh by FY32 and 30–35 GWh of demand this year",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "years, we are seeing a growth opportunity of about 236 gigawatt-hour (GWh) by FY32"
+   },
+   {
+    "condition": "New grid rules such as the CTUIL 4-hour minimum storage duration, alongside the CEA co-location draft and the VGF Phase II scheme",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Prescribes a 4-hour minimum storage duration for Non-RoFR applications and"
+   },
+   {
+    "condition": "Fewer bidders in BESS tenders after a period of aggressive bidding",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "today we see usual 6 to 8 participants for every bidding, compared to 25 to 30 participants earlier."
+   },
+   {
+    "condition": "Lithium cell prices rose about 20% in Q1 FY27, hurting energy margins; they have since started to ease",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "and moreover, the lithium-ion cell prices have increased in the last quarter."
+   },
+   {
+    "condition": "China is cutting its export rebate on cells from January 2027, raising imported cell costs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "About 6% of the export rebate is getting cut from January 2027."
+   }
+  ],
+  "summary": "Pace Digitek has largely remade itself in about 18 months, from a BSNL-focused telecom contractor into a battery storage maker and contractor. Energy, built around its BESS plant, was about 80% of H1 FY27 revenue, against about ₹160 crore of a ₹2,438 crore turnover in FY25. The order book has since grown to ₹14,520 crore, over four times trailing sales of ₹3,104 crore, helped by a ₹2,691 crore NTPC Green order. Capacity is moving from 5 GWh to 10 GWh by Q4 FY27, and build-own-operate assets are guided to add ₹325–375 crore of FY28 revenue, about 8–9% of guided sales. Further new lines are earlier-stage: C&I cabinets, targeted at 30% of energy revenue next year but still at sample stage; in-house containers, which should add 1.5–2 points of EBITDA; exports via NEC XON and Saudi Arabia; AI data-centre power with MEGMEET; and cell manufacturing R&D. The shift lowers margins: energy earns roughly 12–13% EBITDA against about 20% in telecom, and PAT margin is guided to about 10% in FY28, while BOO projects push up debt and finance costs. Still unproven are on-time commissioning of the 10 GWh line, exposure to Chinese cell prices and policy, and C&I and export demand beyond samples.",
+  "nothing_new_because": null
+ }
+}

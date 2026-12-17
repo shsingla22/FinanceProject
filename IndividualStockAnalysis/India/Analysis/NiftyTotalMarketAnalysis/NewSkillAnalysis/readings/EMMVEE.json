@@ -1,0 +1,732 @@
+{
+ "symbol": "EMMVEE",
+ "stamp": "9b767c3e990571aefdd98c76c8af1eb3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:27",
+ "usage": {
+  "input": 130555,
+  "output": 13652,
+  "seconds": 107
+ },
+ "cost_usd": 0.7952600000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6023.0,
+   "sales_prev_ttm_cr": 3759.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1576.0,
+   "sales_growth_latest_quarter": 0.39345711759504853,
+   "opm_pct": 35.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 346
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823709",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706980",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609787",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502597",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106463494",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817739",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-15",
+    "title": "Investor presentation",
+    "doc_id": "106699247",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — Regulation 30 (LODR)-Code of Conduct under SEBI (PIT) Regulations, 2015.",
+    "doc_id": "106448918",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Appointment of Company Secretary and Compliance Officer'.",
+    "doc_id": "106448924",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Announcement Under Regulation 7(1) Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106448934",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Intimation Under Regulation 30(5) Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106448940",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Agreements — grant of unsecured loan amounting to 1,900 crores to Emmvee Energy Private Limited in accordance with the objects of Initial Public Offer of the Company pursuant to Reg 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106448964",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Outcome of Board Meeting — Emmvee Photovoltaic Power Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106458432",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Outcome of Board Meeting — unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2025",
+    "doc_id": "106458448",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Press Release on Financial Results for the Quarter and Half Year Ended September 30, 2025\".",
+    "doc_id": "106458726",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2025.- Resubmission of the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106462160",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Payment of Rs. 211.58 Crore made by the Company s material and wholly owned subsidiary, Emmvee Energy Private Limited to KIADB towards land allotment for the proposed 6 GW integrated solar module and cell facility at Devanahalli, Bengaluru'.",
+    "doc_id": "106462524",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Bagging/Receiving of orders/contracts — Announcement under Reg 30 of SEBI(LODR)- Award of Receipt of Order/Entering in to a Supply Agreement.",
+    "doc_id": "106463157",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Disclosure of material issue — Emmvee Photovoltaic Power Limited has informed regarding Disclosure of material issue- Emmvee Energy Private Limited, a wholly owned and material subsidiary of the Company, under the Group Captive and Open Access Power Purchase Framework, has agreed to invest up to Rs. 8.544 crore in the equity shares of Clean Renewable Energy KK 1C Private Limited.",
+    "doc_id": "106470382",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — General Updates- We wish to inform you that the Company's material and wholly owned subsidiary, Emmvee Energy Private Limited, is in receipt of possession certificate from Karnataka Industrial Areas Development Board (KIADB) for 100 acres of land.",
+    "doc_id": "106470657",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Commencement of commercial production/operations — Commencement of operations of 2.5 GW Solar Module Line at Unit VI, Bengaluru",
+    "doc_id": "106473036",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'change of Corporate Identification Number ( CIN ) of the Company.",
+    "doc_id": "106498123",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Board meeting held on January 15, 2026.",
+    "doc_id": "106498177",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Emmvee Photovoltaic Power Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498184",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Press Release on the unaudited standalone and consolidated financial results for the quarter ended December 31, 2025\".",
+    "doc_id": "106498349",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — The Company wish to inform about the order received from the Deputy Commissioner of State Tax, Nagpur, vide order dated February 06, 2026, in favour of the Company and the matter stands concluded without any demand, and therefore, there is no financial liability on the Company in this regard.",
+    "doc_id": "106525216",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Press Note",
+    "doc_id": "106544630",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Action(s) taken or orders passed — order received from Commissioner of Customs, Bengaluru",
+    "doc_id": "106559121",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "News Verification — The Exchange has sought clarification from Emmvee Photovoltaic Power Limited with respect to recent news item captioned Solar module maker Emmvee Photovoltaic bets on data centres to fuel renewable energy demand. The response from the Company is awaited.",
+    "doc_id": "106559170",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "News Verification — The Exchange has sought clarification from Emmvee Photovoltaic Power Limited with respect to recent news item captioned Solar module maker Emmvee Photovoltaic bets on data centres to fuel renewable energy demand. The response from the Company is attached.",
+    "doc_id": "106559217",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Emmvee Photovoltaic Power Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603257",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Press release on the financial results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106603281",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106663641",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106665817",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682181",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Emmvee Photovoltaic Power Limited has submitted to the Exchange, the unaudited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106699183",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Press Release on the unaudited financial results for the quarter ended June 30, 2026. \".",
+    "doc_id": "106699225",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Management — Intimation under regulation 30 of SEBI (LODR) Regualations, 2015.",
+    "doc_id": "106757279",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106757283",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Emmvee Photovoltaic Power Limited has informed the Stock Exchanges regarding the submission of a declaration under Regulation 34(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106794396",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — show cause notice received from GST department.",
+    "doc_id": "106805441",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106805450",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Emmvee Photovoltaic Power Limited has submitted to the Exchange, outcome of Board Meeting held on October 14, 2026 to approve the Unaudited Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106817701",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Press Release on the unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106817729",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — EMMVEE: Find the attached business update that a material subsidiary of the Company has entered into a Power Purchase Agreement for procurement of renewable power under a captive arrangement.",
+    "doc_id": "106880456",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Emmvee makes solar PV modules and TOPCon solar cells in Bengaluru, with 10.3 GW of module capacity and 2.94 GW of cell capacity. It sells modules to independent power producers (IPPs), commercial and industrial (C&I) buyers and retail and government-scheme buyers (PM-KUSUM, PM Surya Ghar), and sells cells to other module makers. Management says about 25% of module sales go to retail and KUSUM and about 75% to institutional C&I and utility customers. More than 50% of Q2 FY27 sales were DCR (domestic-cell) products. Sales for the four quarters to September 2026 were ₹6,023 crore, at a 35% operating margin, and the largest customer took 44% of revenue in Q2 FY27.",
+  "new": [
+   {
+    "name": "6 GW integrated TOPCon cell + module plant at Devanahalli",
+    "kind": "capacity",
+    "what": "This is a greenfield plant that adds 6 GW of cells and 6 GW of modules. It takes total capacity to about 16.3 GW of modules and 8.9 GW of cells, roughly three times today's cell capacity. The land is in possession, all major equipment has been ordered, factory acceptance tests are under way and equipment ships from late October 2026. The module line is due by December 2026 and the cell line by March 2027. The project is the main source of growth from FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land allotted and paid for in December 2025 (F010, F013); construction started by April 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5500,
+     "target": "Module line commissioned by December 2026, cell line by March 2027; total capacity of about 16.3 GW modules and 8.9 GW cells",
+     "market": null
+    },
+    "numbers_note": "Of the ₹5,500 crore, about ₹4,600 crore is hard cost. Debt of about ₹3,300 crore (IREDA, 7.95%) funds it. P1 says the capacity comes 'by FY27' on one slide and 'by early FY28' on another; P2 said FY28.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Today's ₹6,023 crore of sales comes from 10.3 GW of modules and 2.94 GW of cells. The plant raises module capacity by about 58% and cell capacity about threefold. Its output would therefore be well over a quarter of today's sales once it ramps up.",
+    "earnings_effect": "Interest on the project debt is capitalised until commissioning. Some interest reaches the P&L in the March 2027 quarter and the full amount from Q1 FY28, along with new depreciation. Management expects similar per-watt margins, with the integration supporting cost competitiveness.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect the commissioning of the module manufacturing facility by December, followed by cell manufacturing facility by March 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "Upon completion, our total installed manufacturing capacity will increase to approximately 16.3 gigawatt of modules and 8.9 gigawatt of cells."
+     },
+     {
+      "doc": "T2",
+      "quote": "The total project cost is estimated at approximately INR 5,500 crores, including hard costs of around INR 4,600 crores."
+     }
+    ],
+    "watch": "It is unproven that a threefold larger cell capacity can be ramped to about 90% utilisation, and sold at today's margins, while many competitors add cell capacity at the same time."
+   },
+   {
+    "name": "TOPCon solar cell manufacturing and DCR products",
+    "kind": "business_line",
+    "what": "Emmvee began making TOPCon cells in September 2024 and uses them in its own DCR modules and sells them to other manufacturers. Cell utilisation rose to 89% in Q2 FY27, and cell output was 513 MW, up 61% year on year. Cell-based DCR products were more than half of Q2 sales. Management links the move into cells to the rise in operating margin to about 35%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "September 2024 (T5); FY26 was the first full year of cell operations (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Utilisation close to 90% for the remaining two quarters of FY27",
+     "market": null
+    },
+    "numbers_note": "Cell revenue is not disclosed. DCR products (DCR modules plus cells) were 'more than about 50%' of Q2 FY27 sales. Cell production grew 61% year on year; that is a volume figure, not revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "DCR products, which use Emmvee's own cells, are already more than 50% of sales. Cell capacity rises from 2.94 GW to 8.9 GW with the new plant.",
+    "earnings_effect": "Higher margin than the plain module business. Management gives EBITDA of INR 6.0–6.5 per watt for cells and INR 8.5–9 per watt for DCR modules, against INR 2–2.5 per watt for non-DCR modules.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our cell manufacturing operations continued to perform strongly, achieving 89% effective capacity utilization during the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "non-DCR module is about INR 2 to INR 2.5 per watt and then the cell is about INR 6.0-6.5 per watt."
+     },
+     {
+      "doc": "T1",
+      "quote": "there is more than about 50% of our sales was DCR, and so majority was DCR this time"
+     }
+    ],
+    "watch": "Cell margins depend on domestic cell supply staying tight. A peer quoting DCR modules at INR 17 per watt, and new cell capacity coming online, could compress the per-watt spread."
+   },
+   {
+    "name": "4.5 GW multi-year TOPCon cell supply contract",
+    "kind": "order",
+    "what": "The subsidiary Emmvee Energy signed an agreement to supply 4.5 GWp of TOPCon cells to a domestic buyer from December 2025 to 2030. Emmvee has received an advance for the full contract and has started supply. The contract gives a base load for merchant cell sales to other manufacturers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "December 2025 (F011).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value is stated; the value field in the filing is cut off.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given. Management calls the order 'a very marginal number' against the 8.9 GW of cell capacity planned, since the 4.5 GW is spread over five years.",
+    "earnings_effect": "Not stated specifically. Management gives cell EBITDA of INR 6.0–6.5 per watt in general.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "has entered into a supply agreement with a domestic buyer to supply TOPCon crystalline silicon photovoltaic cells with a contracted offtake of 4.5 GWp."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we've received an advance for the contract full order, and we've already started supply for that."
+     },
+     {
+      "doc": "T4",
+      "quote": "Even if you see this 4.5 GW of cell is spread over 5 years."
+     }
+    ],
+    "watch": "The buyer is not named, and it depends on one counterparty taking delivery over five years at undisclosed prices."
+   },
+   {
+    "name": "Domestic-cell (DCR) demand from C&I and open-access customers under ALMM List-II",
+    "kind": "customer_class",
+    "what": "From June 2026, ALMM List-II requires domestically made cells in covered projects. This extends DCR demand beyond government schemes to C&I and open-access buyers. Open-access projects commissioned by 31 December 2026 are exempt. About 40–45% of Q2 FY27 order inflow came from open access, and 70% of the order book is DCR.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "June 2026, with net-metering and open-access projects exempt until 31 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "P1 says CPSU, PM-KUSUM and PM Surya Ghar together offer at least 40 GW of orders to Indian makers; C&I/open access was about 7.5 GW of FY26 installations"
+    },
+    "numbers_note": "C&I is 24% of the 10.4 GW module order book (P1). Values are stated in GW, not ₹.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "C&I makes up 24% of the module order book, and about 40–45% of Q2 inflow came from open access (C&I and IPP).",
+    "earnings_effect": "Higher margin, since DCR modules earn INR 8.5–9 per watt of EBITDA against INR 2–2.5 per watt for non-DCR modules (T2).",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The requirement for the use of domestically manufactured cells in covered projects is expected to expand the addressable DCR market beyond the government schemes."
+     },
+     {
+      "doc": "P1",
+      "quote": "Transition relief: Net-metering / Open Access projects commissioned by 31 Dec’26 remain List-II exempt; List-I is still mandatory."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, I think around 40% to 45% should be from open access."
+     }
+    ],
+    "watch": "A further deferral of ALMM-II, which management calls 'extremely unlikely', or a flood of new cell capacity would weaken the DCR premium."
+   },
+   {
+    "name": "Ingot and wafer backward integration (9 GW)",
+    "kind": "capacity",
+    "what": "Emmvee plans a 9 GW ingot and wafer plant in two phases, 5 GW in FY29 and 4 GW in FY30. It would be sized to its own future cell needs. The stated aim is to protect DCR margins and reduce dependence on upstream supply from China ahead of ALMM List-III. Timing depends on regulation, market conditions and economic viability.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Outlined in the Q4 FY26 call, April 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5500,
+     "target": "5 GW in FY29 and 4 GW in FY30, subject to final clarity on ALMM III timelines and market conditions",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹5,000–5,500 crore (₹600–650 crore per GW); the upper end is shown. In July 2026 (T2) management spoke of commissioning by mid-2028. In October 2026 (T1) it made timing explicitly conditional on ALMM List-III and economic viability.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The output is meant for internal cell production, and no external wafer sales are mentioned, so it adds to cost control rather than to stated revenue.",
+    "earnings_effect": "Described as a margin-protection investment, funded largely through internal accruals.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Estimated capex is ₹5,000-5,500 crore, broadly implying ₹600-650 crore per GW. To be funded largely through internal accruals"
+     },
+     {
+      "doc": "T1",
+      "quote": "The timing of this investment will be guided by the regulatory development, particularly ALMM List-III, prevailing market condition, and long-term economic viability."
+     },
+     {
+      "doc": "P1",
+      "quote": "A strategic margin-protection investment aiming to reduce upstream supply risk and protect DCR economics by integrating further"
+     }
+    ],
+    "watch": "No physical step has been taken, and the company has no record in ingot and wafer technology."
+   },
+   {
+    "name": "G12R cell and module format",
+    "kind": "technology",
+    "what": "Emmvee started producing G12R modules in FY26 and G12R cells in Q1 FY27. It has converted more than 50% of its cell capacity, and its G12R cells are now on ALMM List-II. Because the lines were built to run up to G12 size, the larger format raises effective cell output per line.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "G12R modules from FY26 (T3); G12R cells from Q1 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Convert the remaining capacity after completing M10R orders",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a format change within the existing business. No separate revenue is stated.",
+    "earnings_effect": "Higher effective capacity and efficiency gains. Management says these are largely passed on to customers while the per-watt margin is maintained.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our inclusion in G12R TOPCon cells under ALMM List-II further strengthened our ability to serve evolving customer requirements."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, right now we have converted more than 50% of our capacity to G12R."
+     }
+    ],
+    "watch": "Efficiency gains tend to be passed through to customers in lower prices, so they may not lift margins."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-08",
+    "what": "Supply of 4.5 GWp of TOPCon cells, December 2025 to 2030",
+    "customer": "A domestic buyer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "has entered into a supply agreement with a domestic buyer to supply TOPCon crystalline silicon photovoltaic cells with a contracted offtake of 4.5 GWp."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Q2 FY27 order inflow of about 1.5 GW, mainly from IPPs; management calls it the highest ever in one quarter",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "our order book stood at approximately 10.4 gigawatts, supported by new order inflows of approximately 1.5 gigawatts during the quarter."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Q1 FY27 order inflow of 1,484 MW",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Our inflow during Q1FY27 stood at 1,484 megawatt."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Q4 FY26 order inflow of 1.27 GW",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "For Q4 FY26, order inflow stood at 1.27 gigawatt."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "our order book stood at approximately 10.4 gigawatts, supported by new order inflows of approximately 1.5 gigawatts during the quarter."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-07",
+    "kind": "partnership",
+    "with": "Raibag Solar Power Private Limited (SPV promoted by Radiance Renewables)",
+    "what": "Power purchase agreement for captive renewable power, with an equity investment in the SPV",
+    "opens": "Long-term renewable power at competitive tariffs, lowering energy cost and exposure to rising grid tariffs",
+    "value_cr": 26.1,
+    "doc": "F038",
+    "quote": "As part of the arrangement, Emmvee Energy Private Limited proposes to invest up to ₹26.10 crore in the equity shares of Raibag Solar Power Private Limited."
+   },
+   {
+    "date": "2025-12-17",
+    "kind": "partnership",
+    "with": "Clean Renewable Energy KK 1C Private Limited",
+    "what": "Equity investment under the group captive and open-access power purchase framework",
+    "opens": "Captive renewable power supply for the plants",
+    "value_cr": 8.544,
+    "doc": "F012",
+    "quote": "has agreed to invest up to Rs. 8.544 crore in the equity shares of Clean Renewable Energy KK 1C Private Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "ALMM List-II, which requires domestically made solar cells in covered projects, applies from 1 June 2026 with no blanket extension",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Mandate intact: List-II has applied since 1 Jun’26; there is no blanket extension"
+   },
+   {
+    "condition": "Domestic supply of high-efficiency TOPCon cells remains tight",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Domestic supply of high-efficiency TOPCon cells continues to remain relatively tight, which should support the operating environment for established and compliant cell manufacturers."
+   },
+   {
+    "condition": "Record solar installations in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Installations stay strong, with H1CY26 reporting 27 GW (AC) across segments"
+   },
+   {
+    "condition": "Hybrid, round-the-clock and firm-power tenders with battery storage need more module capacity per project",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Complex tenders (FDRE, RTC and firm power) with mandated BESS - requiring up to 2× DC module capacity - to drive further module demand"
+   },
+   {
+    "condition": "Module oversupply and lower quoted prices from peers",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because in the module space, we have seen a lot of oversupply coming in."
+   }
+  ],
+  "summary": "Emmvee's main new business is TOPCon cell manufacturing, started in September 2024. Its cell plant now runs at 89% utilisation, and cell-based DCR products are already more than half of sales, at a much higher per-watt margin (INR 6–9 per watt) than plain modules (INR 2–2.5 per watt). The next step is a ₹5,500 crore, 6 GW integrated cell and module plant. Its module line is due in December 2026 and its cell line in March 2027, taking capacity to 16.3 GW of modules and 8.9 GW of cells. That is roughly three times today's cell capacity, so the plant could add well over a quarter to the current ₹6,023 crore of sales once it ramps up. ALMM List-II, in force since June 2026, widens DCR demand to C&I and open-access buyers, and these already supplied 40–45% of Q2 inflow. A 4.5 GW multi-year cell supply contract anchors merchant cell sales, though its value is not disclosed. Management targets about ₹2,400 crore of EBITDA in FY27. Interest and depreciation on the new plant will reach the P&L from Q4 FY27. A 9 GW ingot and wafer plan (₹5,000–5,500 crore) remains only an announcement, and its timing is conditional. Still unproven: ramping the new cell capacity at current margins while industry cell capacity and module oversupply grow, and holding the DCR premium. Revenue is also concentrated, with the largest customer at 44% in Q2.",
+  "nothing_new_because": null
+ }
+}

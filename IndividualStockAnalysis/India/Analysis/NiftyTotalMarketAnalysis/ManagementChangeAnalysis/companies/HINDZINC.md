@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## HINDZINC — Hindustan Zinc Ltd.
 
@@ -11,7 +11,7 @@
 | **CEO & Whole-time Director** | Arun Misra (end of term; last day 2026-07-31) | Amarendu Prakash (external; from 2026-08-01) | effective | 2026-07-24 |
 
 - **Why Arun Misra is leaving, in the filing's words:** “Completion of tenure of Mr. Arun Misra, (DIN: 01835605) as CEO & Whole time Director of the Company.”
-- In the documents: “The Board of Directors has appointed Mr. Amarendu Prakash as the Chief Executive Officer and Whole-time Director of Hindustan Zinc Limited, effective August 01, 2026.” — [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · +1 more
+- In the documents: “Board of Directors of Hindustan Zinc Limited ("Company"), at its meeting held today, i.e. Friday, July 24, 2026, based on the recommendation of the Nomination and Remuneration Committee, has approved the appointment of Mr. Amarendu Prakash as the CEO & Whole-time Director and Key Managerial Personnel ("KMP") of the Company, with effect from August 1, 2026, subject to the approval of shareholders of the Company.” — [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · +1 more
 
 *All 13 filing(s) read for the seats:* [2026-10-17 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_17102026175015_SEintimationpostalballotresults.pdf) · [2026-09-16 Shareholders meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_16092026130407_SEIntimationfinal16092026.pdf) · [2026-07-31 Cessation](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_31072026181740_SE_Intimation-Cessation.pdf) · [2026-07-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142303_SE_Intimation-CEO.pdf) · [2026-07-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026142615_SE_Intimation-CEO.pdf) · [2026-07-24 Press Release](https://nsearchives.nseindia.com/corporate/HINDZINCNSE_24072026144559_SEintimation24072026.pdf) · +7 more
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HINDZINC.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹502.15 on 2026-03-30 (the close before) → ₹526.60 on 2026-11-26: **+4.9%**; Nifty 500 +17.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Arun Misra** — CEO & Whole-time Director, in the seat since FY2021 per the filing.
@@ -57,7 +55,7 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Amarendu Prakash** — CEO & Whole-time Director. from: external; experience: over three decades; qualifications: A Metallurgical Engineer from BIT Sindri.
+**Amarendu Prakash** — CEO & Whole-time Director. from: external; experience: over three decades of experience in the steel industry; qualifications: A Metallurgical Engineer from BIT Sindri.
 
 The filing's own profile: “Mr. Amarendu Prakash is a distinguished leader with over three decades of experience in the steel industry, spanning operations, project execution, technology, and strategic management. As former Chairman & Managing Director of SAIL, he was spearheading the Company's transformation agenda, driving capacity expansion, operational excellence, digitalization, and sustainability initiatives. Prior to assuming the top role, he held several key leadership positions within SAIL, including Director (In-Charge) of Burnpur and Bokaro Steel Plants. A Metallurgical Engineer from BIT Sindri, he joined SAIL in 1991 and has since been instrumental in shaping the organization's growth and competitiveness.”
 
@@ -65,70 +63,11 @@ The filing's own profile: “Mr. Amarendu Prakash is a distinguished leader with
 |---|---|---|---|
 | Chairman & Managing Director | SAIL | 2023 | 2026 |
 | Director (In-Charge) of Burnpur and Bokaro Steel Plants | SAIL | — | — |
+| joined SAIL | SAIL | 1991 | — |
 
 ### 5. On the calls
 
-19 passage(s) from 4 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **Sensitivity:** Public (C4) “Hindustan Zinc Limited Q2 FY26 Earnings Conference Call” October 17 , 202 5 MANAGEMENT : MR. ARUN MISRA – CHIEF EXECUTIVE OFFICER – HINDUSTAN ZINC LIMITED MR. SANDEEP MODI –CHIEF FINANCIAL OFFICER – HINDUSTAN ZINC LIMITED MS. RAKSHA JAIN – DIRECTOR OF INVESTOR RELATIONS – HINDUSTAN ZINC LIMITED Hindustan Zinc Limited October 17 , 202 5
-
-**From the prepared remarks**
-
-> **Raksha Jain:** Thank you, operator and good evening, ladies and gentlemen. Thank you for joining us today to discuss the second quart er and half year results of FY 26. In this call, we will refer to our investor presentation ava ilable on our company's website. Please note that today's entire discussion will be covered by the safe harbor clause mentioned on Slide 2 of the presentation. Today, we have our CEO, Mr. Arun Misra and CFO Mr. Sandeep Modi. The management will be discussing the operational and financial updates for the quar ter, followed by a Q&A session. Now I would like to invite Mr. Arun Misra to present the results. Over to you, sir.
-
-**Question and answer**
-
-> **Amit Lahoti:** Then can we reach 800 tons in, say, FY '27? Is that a target?
->
-> **Arun Misra:** That's the target because by that time, we will have this current fumer fully stabilized. We will have that with the acid leaching from jarosite to recover some amount of silver. We will also have the new 250 KTPA plant coming in. From there also, it will be built along with fumer. So it may not be 800 ton, but surely from 700 ton on an average to 750 ton looks possible. Hindustan Zinc Limited October 17 , 202 5
->
-> **Sensitivity:** Public (C4) Moderator: The next question is from the line of Manav Gogia from YES Securities Limited.
->
-> **Manav Gogia:** First of all, c ongratulations on the good set of numbers. Sir, my first question comes around the 250 KTPA smelter project, which is costing about INR12,000 crores. And now we have a tailings project of INR3,800 crores coming up. So how do we see the capex shaping up for the next couple of fiscal s, particularly '27 and '28?
->
-> **Arun Misra:** So I'll just correct you a little that 250 KTPA smelter per se is not INR12,000 crores. It is a smelter , expansion of mine , new concentrator plant , altogether . That part of the project is INR12,000 crore. As far as -- what was your second question, that 250 KTPA smelter, we have already started work on the ground and we are finalizing t he technology that this smelter. The cell houses will be 240 kiloamps cell house compared to the earlier cell houses, which were 200 kiloamps. And we are also looking to begin the inherent ability to debottleneck and increase the capacity further with a marginal capex investment. Once we stab ilize that 250 KTPA production, we will be able to debottleneck further.
->
-> **Sandeep Modi:** And Manav, this is Sandeep here. I think you also wanted to know how the capital allocation or capex will be there in the next 3 to 4 years. So this INR16,000 crores will be around 20% will be in this year or around 50% in the next year and then remaining will be next to next year. So normally, the capex es goes in those manner. Initially, you pay them advances in mobilization advances to 20% to 25% this year and 55% to 60% next year and then remaining in FY '28.
->
-> **Manav Gogia:** And sir, for FY '26, we have USD 350 million to USD 400 million growth capex. What would be the total inclusive of the maintenance capex for this particular year?
->
-> **Sandeep Modi:** This is the growth capex. Maintenance capex will be around USD 400 million.
->
-> **Manav Gogia:** Okay. Okay. Got it. Sure sir. Sir my second question again comes back to the tailings project. I just wanted to know what sort of refined metal output are we looking at from this 10 million tons of the tailings project that we are setting up.
->
-> **Arun Misra:** From the 10 million tons -- from the tailings project that we're looking at about 100 KT odd zinc metal should be produced.
->
-> **Manav Gogia:** It's going to be purely zinc coming out of this?
->
-> **Arun Misra:** Zinc and some proportionate, but very low quantity of lead also.
->
-> **Sandeep Modi:** And then around 20 tons…
->
-> **Arun Misra:** 25 tons. Yes.
->
-> **Sandeep Modi:** Silver containing in the concentrate.
->
-> **Manav Gogia:** Sure. Sure. Sir, just one final question I had. Could you please provide me what was the average mining rate for this particular quarter? Hindustan Zinc Limited October 17 , 202 5
->
-> **Sensitivity:** Public (C4) Sandeep Modi: 7.4%.
->
-> **Manav Gogia:** 7.4%. Earlier was 7.53% in Q1, right?
->
-> **Arun Misra:** But 7.53% this time al so, our expectation was 7%, but we could finish at 7.4%.
->
-> **Sandeep Modi:** We should also look at Y -o-Y. Last year quarter was 7.3%.
-
-**Question and answer**
-
-> **Pavan Kaware:** Annual basis including zinc and lead ? Hindustan Zinc Limited October 17 , 202 5
->
-> **Sensitivity:** Public (C4) Arun Misra : It's only zinc only. Debottlenecking is in zinc.
->
-> **Pavan Kaware:** Thank you. And that's it from my side .
+15 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Jan 2026 — about the seat
 

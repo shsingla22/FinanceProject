@@ -1,0 +1,886 @@
+{
+ "symbol": "SASKEN",
+ "stamp": "7d38773fcc2ade30266096472e070222",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:14",
+ "usage": {
+  "input": 53221,
+  "output": 13352,
+  "seconds": 104
+ },
+ "cost_usd": 0.479924,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1244.0,
+   "sales_prev_ttm_cr": 822.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 321.0,
+   "sales_growth_latest_quarter": 0.2588235294117647,
+   "opm_pct": 13.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 1082
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842887",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729793",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-27",
+    "title": "Investor presentation",
+    "doc_id": "106456137",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Change in Management — We wish to inform you that Mr. Rajeev Ved has been appointed as Chief Growth & AI Officer of the Company (Senior Management Personnel) effective November 20, 2025.",
+    "doc_id": "106450708",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Management — We wish to inform you that Ms. Nirmala Datla is appointed as Chief of Data Science and Engineering & Site Head Hyderabad (Senior Management Personnel) effective November 24, 2025.",
+    "doc_id": "106453435",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Please find enclosed a Press Release bearing the title Sasken Academy Strengthens Industry-Academia Collaboration with Global Partnerships and Skill Development Initiatives beingreleased today.\".",
+    "doc_id": "106456030",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) initiated or orders passed — Company has received an e-mail from BSE Limited and National Stock Exchange of India Limited today regarding penal action for non-compliance of Regulation 17(1) & 20(2) / (2A) of Listing Regulations. The requisite details with respect to Schedule III of the Listing Regulations is annexed.We wish to inform that the composition of the Board and the Stakeholders Relationship Committee has consistentl",
+    "doc_id": "106457081",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Please find enclosed herewith a copy of the Postal Ballot Notice of the Company dated November 7, 2025, along with the Explanatory Statement thereto ( Notice ) for seeking approval of the Members of the Company for the appointment of Ms. Meeta Malhotra as a Non-Executive, Independent Director of the Company, as detailed in the resolution forming part of the Notice.This Notice is being sent only th",
+    "doc_id": "106459254",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106462557",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106477286",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — This has reference to our letter dated December 2, 2025 enclosing the copy of Notice of Postal Ballot along with explanatory statement seeking approval of the shareholders by way of Special Resolution under applicable provisions of Companies Act, 2013 and Regulation 17(1C) of Listing Regulations for appointment of Ms. Meeta Malhotra (DIN: 01122839) as a Non-Executive Independent Director of the Co",
+    "doc_id": "106489477",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106491770",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513805",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523682",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524252",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sasken Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524275",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 06, 2026.",
+    "doc_id": "106524286",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524292",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106524519",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106548565",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — We wish to inform you that the next meeting of the Board of Directors of the Company will be held on Tuesday, March 24, 2026 to consider business related matters.",
+    "doc_id": "106559475",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106559630",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106566179",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106566187",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106566265",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106572797",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \" Sasken Announces Hyderabad Center of Excellence to Scale Product Engineering and Digital Innovation\".",
+    "doc_id": "106591324",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr Alwyn J. Boopaladoss as Chief Operating Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106606993",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — We wish to inform you that Mr. Alwyn J. Boopaladoss has resigned from the position of Chief Operating Officer of the Company (Senior Management personnel) due to personal reasons and his last working day is May 1, 2026. A copy of his resignation letter dated April 30, 2026 is enclosed.",
+    "doc_id": "106606997",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106607013",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106607074",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106607109",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106615436",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Sasken Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615439",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106615453",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Appointment — Appointment of Mr. V. Suryanarayanan (DIN: 05187922) as Non- Executive Independent Director of the Company w.e.f. June 12, 2026.",
+    "doc_id": "106662414",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106662462",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Code of Conduct under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106663662",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106684844",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — The 38th Annual General Meeting (AGM) of the Company will be held on Friday, July 31, 2026 at 10.00 am IST through Video Conferencing / Other Audio-Visual Means (VC), to transact the businesses as set out in the Notice. The venue of the meeting shall be deemed to be the Registered Office of the Company at 139/25, Ring Road, Domlur, Bengaluru - 560 071.",
+    "doc_id": "106688003",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report (BRSR) for the year ended March 31, 2026.'.",
+    "doc_id": "106688024",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'The 38th Annual General Meeting (AGM) of the Company will be held on Friday, July 31, 2026 at 10.00 am IST through Video Conferencing / Other Audio-Visual Means (VC), to transact the businesses as set out in the Notice. The venue of the meeting shall be deemed to be the RegisteredOffice of the Company at 139/25, Ring Road, Domlur, Bengaluru - 560 071.'",
+    "doc_id": "106688025",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Cessation — Cessation of Mr Sunirmal Talukdar as Non- Executive Independent Director of the company w.e.f. July 21, 2026.",
+    "doc_id": "106705483",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Cessation — Cessation of Mr Sunirmal Talukdar as Non- Executive Independent Director of the company w.e.f. July 21, 2026.",
+    "doc_id": "106705484",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106705490",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Mr. Sunirmal Talukdar (DIN: 00920608), Independent Director of the Company has ceased to be a Director of the Company and member of the Committee(s), as applicable, effective from July 21, 2026 consequent to completion of his second term as an Independent Director of the Company on July 20, 2026.",
+    "doc_id": "106705506",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106710588",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Sasken Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719840",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106719867",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106719880",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106720150",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729801",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106788423",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106788427",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Board Meeting of the Company scheduled on October 28, 2026'.",
+    "doc_id": "106823774",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823775",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Intimation of Earnings Call under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Listing Regulations '.",
+    "doc_id": "106828492",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Sasken Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833193",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — We are enclosing herewith Standalone and Consolidated audited financial results of the Company for the quarter and half year ended September 30, 2026, as taken on record at the Board Meeting held today.The Board declared an interim dividend of Rs.12 (120%) per equity share of Rs.10 each for theFinancial Year 2026-27.As intimated vide our letter dated October 21, 2026, Board has fixed Tuesday, Nove",
+    "doc_id": "106833195",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'We are enclosing herewith Standalone and Consolidated audited financial results of the Company forthe quarter and half year ended September 30, 2026, as taken on record at the Board Meeting held today. The Board declared an interim dividend of Rs.12 (120%) per equity share of Rs.10 each for theFinancial Year 2026-27.As intimated vide our letter dated October 21, 2026, Board has fixed Tuesday, Nov",
+    "doc_id": "106833213",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Outcome of the Board Meeting held today from 11.00 am to 6.30 pm.We are enclosing herewith Standalone and Consolidated audited financial results of the Company for the quarter and half year ended September 30, 2026, as taken on record at the Board Meeting held today.The Board declared an interim dividend of Rs.12 (120%) per equity share of Rs.10 each for theFinancial Year 2026-27.As intimated vide",
+    "doc_id": "106833220",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834944",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Sasken Selected to Support Strategic Connectivity Platform Programme with Leading European Automotive Software Company\".",
+    "doc_id": "106848374",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Intimation for Change in corporate office address of Registrar and Share Transfer Agent (RTA)'.",
+    "doc_id": "106881377",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106887964",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sasken Technologies is a product engineering and technology R&D company. It designs, develops, tests and supports technology products for global customers, including hyperscalers, across semiconductors, embedded software, automotive systems, communications and connected devices. It reports two segments. In the September 2026 quarter, Software Services brought in ₹252 crore (about 78.5% of the ₹321 crore total) and Product Solutions (devices and ODM, largely through the acquired Borqs business) brought in ₹69 crore (about 21.5%). In the June 2026 quarter, revenue came about 30% from North America, about 25% from EMEA, 26% from India and the rest from APAC, across 101 active customers at end-Q2, with the top five contributing 49%.",
+  "new": [
+   {
+    "name": "Product Solutions: devices and ODM business (Borqs)",
+    "kind": "acquisition",
+    "what": "Through the Borqs acquisition the company added smart-device and ODM capability. It now takes turnkey responsibility for customer products, from concept and design through manufacturing (done at third-party EMS firms), deployment and warranty support. The segment launched the Juniper Alta device in Q2 FY27, developed end to end and shipped within 18 months. It is now a large part of sales, but it is lumpy and earns thin margins, and memory shortages cut its Q2 revenue by 42% from the previous quarter.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Borqs acquisition made at the end of FY2025, per an analyst question in the Q1 FY27 call; integrated over the following 12 months",
+    "numbers": {
+     "revenue_cr": 69,
+     "revenue_period": "Quarter ended September 2026 (Q2 FY27); ₹120 crore in Q1 FY27",
+     "share_of_sales_pct": 21.5,
+     "growth_pct": 2.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "When we scale that business up to approximately $12 million to $14 million per quarter is when we will start seeing about 10% to 12% of EBITDA margins; break-even at about $12 million quarterly revenue",
+     "market": null
+    },
+    "numbers_note": "The share is ₹69 crore out of ₹321 crore for Q2. For H1 FY27 the share was (120+69)/660, about 28.6%. Of the $47 million total contract value signed in Q2, services were $33 million, which by subtraction leaves about $14 million for Product Solutions; the company does not state this figure directly.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's scale target of $12-14 million a quarter equals about ₹408-476 crore a year at ₹85 per US$, which is about 33-38% of the ₹1,244 crore trailing sales. The segment was already about 29% of H1 FY27 revenue.",
+    "earnings_effect": "This segment dilutes margins today. Its gross margin was 7% in Q2 against 32.2% for software services. Management says it breaks even at about $12 million a quarter and reaches 10-12% EBITDA margins at $12-14 million a quarter. The working capital it needs, including a memory inventory build, has helped keep operating cash flow negative.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Product solutions revenue moderated to Rs.69 Crores, up 2.4% year-on-year, and reducing by 42% sequentially, as volumes were impacted by ongoing pressures relating to memory availability and component pricing."
+     },
+     {
+      "doc": "T1",
+      "quote": "Product solutions which we typically are running currently at about $7 million to $8 million per quarter. When we scale that business up to approximately $12 million to $14 million per quarter is when we will start seeing about 10% to 12% of EBITDA margins."
+     },
+     {
+      "doc": "T2",
+      "quote": "The Borqs acquisition broadened our smart devices and ODM capabilities, strengthened our relevance with global hyperscalers, automotive customers, and added greater product ownership to our portfolio."
+     }
+    ],
+    "watch": "Revenue swings sharply with shipments and memory supply, and the margin target depends on almost doubling the quarterly run rate."
+   },
+   {
+    "name": "Sasken Silicon: chip design, analog/RF/mmWave and silicon products",
+    "kind": "business_line",
+    "what": "This semiconductor design business covers architecture and IP development, physical design, verification and analog, RF and millimetre-wave design. It is aimed at hyperscalers and mid-sized companies that are building their own custom chips. It is now moving into productization, meaning silicon products that are shipped. The company says it is growing at a good pace but does not disclose its size.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built over the last two years, partly through what management calls 'the silicon acquisition'; a Hubballi incubation centre opened in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would see that continue to grow in the coming quarters",
+     "market": null
+    },
+    "numbers_note": "An analyst suggested the business was 'about 6 million' last year. The company did not confirm this and said it does not disclose entity- or offering-level figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives no revenue, order book or target for the silicon business, so its potential share of sales cannot be sized.",
+    "earnings_effect": "In Q1 FY27 the move to productization weighed on Product Solutions margins. In Q2 a ramp-up in silicon product margins helped lift Product Solutions gross margin to 7%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our silicon business is moving towards productization and that has an impact on the margins"
+     },
+     {
+      "doc": "T1",
+      "quote": "Product solution gross margin also improved to 7% in Q2 from 5.9% in Q1, supported by a ramp-up in silicon product margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the trend is obvious in the last five to 10 years that a lot of hyperscalers who would not count manufactured silicon as their core business are getting very seriously with a lot of capital investment into manufacturing their own silicon."
+     }
+    ],
+    "watch": "The business is undisclosed in size and still early, so investors cannot track whether its growth is material."
+   },
+   {
+    "name": "Silicon IP licensing and royalty model",
+    "kind": "technology",
+    "what": "The company licenses its own silicon IP, customizes it for customers and sells services around it. It has signed an IP-led programme under which it expects royalties once customers' chips reach manufacturing and sale. No royalties have been earned yet.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "IP-led programme signed in the silicon business, disclosed in the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Royalty earning is a multiyear endeavor ... we expect to see that in the coming years",
+     "market": null
+    },
+    "numbers_note": "Silicon revenue is described as split roughly equally between consulting/services deals and IP-licensing deals, with no amounts given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Royalty revenue is zero today, and no deal sizes or targets are disclosed.",
+    "earnings_effect": "Not stated. Royalties are non-headcount revenue, but the company gives no margin figure for them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have initiated, signed up a program in our silicon business and maybe Anup can brief on that, which is IP led."
+     },
+     {
+      "doc": "T1",
+      "quote": "We do not derive any royalties yet."
+     },
+     {
+      "doc": "T1",
+      "quote": "To answer that question more specifically, our revenue right now is on a very rough basis, split equally between two types of deals."
+     }
+    ],
+    "watch": "Royalties depend on customers finishing design, manufacturing and selling their chips over several years."
+   },
+   {
+    "name": "Hyperscaler customers",
+    "kind": "customer_class",
+    "what": "The company has won engagements with global hyperscalers, including a multi-year capability engagement and work on next-generation devices and OS sustenance at two different hyperscalers. Management says one large hyperscaler has added to the numbers in a meaningful way over the last two quarters, and this helped drive software services up 14.6% quarter-on-quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Engagements disclosed in Q1 FY27; contributing for the last two quarters per the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives no revenue figure for hyperscaler customers. It discloses only the top-five share (49%) and the top-ten share (63%).",
+    "earnings_effect": "Not stated specifically. Software services overall improved gross margin to 32.2% in Q2.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Unless, of course, there are earlier relationships that allow us to move very rapidly, which we have seen in one of the large hyperscalers and adding in a meaningful way in our numbers for the last two quarters and moving forward too."
+     },
+     {
+      "doc": "T2",
+      "quote": "These are different hyperscaler."
+     }
+    ],
+    "watch": "Growth tied to a few very large customers can reverse when their programmes change."
+   },
+   {
+    "name": "AI and automation engineering services",
+    "kind": "product",
+    "what": "The company has signed a strategic engagement with a global technology company for AI and automation services, covering agentic AI, LLM validation and intelligent testing. It also lists customer-facing AI capabilities among its four priorities.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Engagement disclosed in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value is disclosed for AI work.",
+    "earnings_effect": "Not stated. Management also says customers will expect measurable productivity gains from AI.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This includes multi-year capability engagement with the global hyperscaler and a strategic engagement with a global technology Company to deliver services on AI and automation, spanning agentic AI, LLM validation, and intelligent testing."
+     }
+    ],
+    "watch": "AI-driven productivity could also reduce billable headcount-based revenue."
+   },
+   {
+    "name": "North American device sales push to US carriers and retail",
+    "kind": "geography",
+    "what": "A new North American sales team for Borqs hardware and ODM is receiving RFPs from major US telecom carriers and is close to signing agreements for IoT devices. It has also regained Best Buy as a customer.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Sales team built over the past few quarters, per the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We look forward to a healthy next few quarters where we are going to sign at least a couple of them.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No carrier contracts have been signed and no values are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are getting a lot of RFPs from major US telecom carriers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Actually, we got Best Buy back in our saddle."
+     }
+    ],
+    "watch": "The carrier agreements are still unsigned."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "Total contract value signed in Q2 FY27: $47 million, of which $25 million was new bookings and $33 million was services; up 66% year-on-year",
+    "customer": null,
+    "value_cr": 399.5,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Our total contract value signed during the quarter was $47 million of which $25 million"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Total contract value signed in Q1 FY27: $47 million, including $34 million from new deal wins",
+    "customer": null,
+    "value_cr": 399.5,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also closed the quarter with a healthy order booking of US$47 million in total contract value, including US$34 million coming from new deal wins, while adding five new logos."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Multi-year (at least three to four years) telematics and connectivity platform engineering programme with a leading European automotive software company; deal size not disclosed",
+    "customer": "Leading European automotive group / automotive software company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Notable wins included a multiyear telematics engineering program with the leading European automotive group."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Cockpit and ADAS work for a European automaker, engineering for an Indian EV company, and an integrated device-plus-software asset tracking solution",
+    "customer": "European automotive OEM; Indian EV company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Cockpit and ADAS work for European Automotive OEM, engineering across applications, HMI, middleware, and testing for an Indian EV company, and an integrated asset tracking solution spanning devices and software."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Multi-year capability engagement with a global hyperscaler, and an AI and automation engagement with a global technology company",
+    "customer": "Global hyperscaler; global technology company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "This includes multi-year capability engagement with the global hyperscaler and a strategic engagement with a global technology Company to deliver services on AI and automation, spanning agentic AI, LLM validation, and intelligent testing."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Juniper Alta device developed end to end and brought to shipment",
+    "customer": "Juniper",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we also launched Juniper Alta, a new device developed end-to-end and brought to shipment within 18 months."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-03",
+    "kind": "technology_tie_up",
+    "with": "Semiconductor foundries (GlobalFoundries IP certification per an analyst; Intel certification and a TSMC relationship in progress)",
+    "what": "Foundry IP certification and partnership work for Sasken Silicon",
+    "opens": "Design and IP work for the silicon business on these foundries' processes",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "All those three are in progress, and we have made substantial, significant progress towards strengthening those partnerships, and those have resulted in additional activity for us in terms of the design work we do."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A shortage of memory chips and higher component prices are hitting device volumes and margins. The company has secured 90-95% of its FY27 memory needs and moved designs to cheaper configurations, including DDR4.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Product solutions revenue moderated to Rs.69 Crores, up 2.4% year-on-year, and reducing by 42% sequentially, as volumes were impacted by ongoing pressures relating to memory availability and component pricing."
+   },
+   {
+    "condition": "Hyperscalers and mid-sized firms are designing their own custom silicon, which raises demand for outside chip-design partners.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think the trend is obvious in the last five to 10 years that a lot of hyperscalers who would not count manufactured silicon as their core business are getting very seriously with a lot of capital investment into manufacturing their own silicon."
+   },
+   {
+    "condition": "Customers are consolidating vendors in favour of partners that can take on integrated silicon-to-device scope.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Customers are consolidating vendors and looking for partners who can take on larger, more integrated scope."
+   },
+   {
+    "condition": "Under 'China Plus One', European and US customers want products designed outside China.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "customers outside, particularly European and US customers are asking for product to be fully designed, which is a China Plus One, or in many cases that the product cannot be done out of China."
+   },
+   {
+    "condition": "Automotive is shifting to software-defined vehicles, digital cockpits and EV architectures. This is occurring even as automakers face profit pressure.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In automotive, the longer term shift towards software defined vehicles, connected mobility, digital cockpits, and evolving electric vehicle architectures continues to create opportunities for engineering partners like us."
+   }
+  ],
+  "summary": "The biggest new element is the Product Solutions (devices/ODM) business that came with the Borqs acquisition. It is already significant at ₹69 crore in Q2 FY27 (about 21.5% of sales) and about 29% of H1, but it is lumpy, earned only a 7% gross margin, and fell 42% in Q2 because of the memory shortage. Management's target of $12-14 million a quarter, about ₹408-476 crore a year at ₹85 per US$ (one-third or more of the ₹1,244 crore trailing sales), is where it expects 10-12% EBITDA margins; until then the segment dilutes margins and absorbs working capital. Sasken Silicon (chip design, analog/RF, early silicon products) and a new IP-licensing and royalty model are growing, but their size is undisclosed and royalties are still zero. Hyperscaler customers and AI and automation engagements are helping drive a 34% year-on-year rise in software services, which carries a 32.2% gross margin. Quarterly contract signings of about $47 million (about ₹400 crore) in each of Q1 and Q2 support near-term revenue, and management says 90-95% of second-half revenue is already tied up. Still unproven: the device business reaching its scale target, the North American carrier deals being signed, the overall $240 million revenue goal (which management says may slip by about 12 months), and when operating cash flow turns positive.",
+  "nothing_new_because": null
+ }
+}

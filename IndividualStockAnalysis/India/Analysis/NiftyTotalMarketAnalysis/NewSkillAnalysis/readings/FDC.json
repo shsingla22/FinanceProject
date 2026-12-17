@@ -1,0 +1,561 @@
+{
+ "symbol": "FDC",
+ "stamp": "6cbea617a580aa14802930db9dfcd710",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:34",
+ "usage": {
+  "input": 98043,
+  "output": 8341,
+  "seconds": 64
+ },
+ "cost_usd": 0.558992,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2290.0,
+   "sales_prev_ttm_cr": 2077.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 572.0,
+   "sales_growth_latest_quarter": 0.20930232558139528,
+   "opm_pct": 11.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 792
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463239",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'FDC Limited has informed the Exchange regarding ''. The Companys new Correspondence Address as under: FDC House, C-11 & 12, Dalia Industrial Estate,Oshiwara Village, Off New Link Road,Andheri - West, Mumbai 400053'.",
+    "doc_id": "106463248",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — the Change of Registered Office Address",
+    "doc_id": "106472511",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481469",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — ANDA approval",
+    "doc_id": "106492521",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — FDC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521503",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Q3 FY - 2025-26 - Financial Results\".",
+    "doc_id": "106522099",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106528862",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537709",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106560286",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106562539",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — FDC Limited has informed the Exchange that the Board of Directors have approved seeking Shareholders Approval through Postal Ballot Process in relation to appointment of Mr. Kishore Saletore as an Independent Director.",
+    "doc_id": "106595373",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'FDC Limited has informed the Exchange regarding 'Confirmation regarding the Company not falling under Large Corporate criteria as on March 31, 2026.'.",
+    "doc_id": "106599576",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106627079",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — FDC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643325",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.",
+    "doc_id": "106643351",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Financial Results\".",
+    "doc_id": "106643378",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release (Revised) — FDC Limited has resubmitted press release dated May 27, 2026, titled \"Press Release on Q4 - FY 2025-26 and 12M - FY 2025-26 Results\".",
+    "doc_id": "106644796",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655111",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — FDC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726223",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release Q1 FY 2026-2027 Results\".",
+    "doc_id": "106727029",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Marketing Authorisation received by its subsidiary, FDC International Ltd, from MHRA, UK, for Atropine 1.0% w/v Eye Drops, Solution.",
+    "doc_id": "106741476",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Interim Stay received from The Honourable High Court of Delhi, New Delhi",
+    "doc_id": "106759200",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830783",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release Q2 - FY 2026-2027\".",
+    "doc_id": "106830929",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — Financial Results for the period ended 30th September 2026.",
+    "doc_id": "106831022",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Board Resolution For Buyback Of Fully Paid-Up Equity Shares Of The Company.",
+    "doc_id": "106832598",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106834010",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligation & Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106838533",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106844412",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Disclosure of material issue — FDC Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106846372",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Buyback — Buyback of equity Shares - Copy of Letter of Offer along with the Tender Forms for DEMAT & Physical Shareholders",
+    "doc_id": "106862432",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Please find attached disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106868205",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106878608",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Closure of Buy Back — completion of Buy Back with effect from December 03, 2026",
+    "doc_id": "106885099",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "FDC Limited is an Indian pharmaceutical company that makes and sells branded formulations, functional foods and select APIs. Its formulations span anti-infectives, ophthalmology, gastro, anti-diabetics, gynaecology, dermatology and vitamins. Its best-known brands are Electral (ORS), Zifi and Enerzal, and it also produces APIs at its Roha plant. In FY2025-26 consolidated revenue from operations was ₹2,170.9 crore. Domestic business was ₹1,798.5 crore (about 85% of revenue) and international business was ₹364.4 crore (about 15%). Within international, formulations sales were ₹260.1 crore, up 23.5%. Sales for the four quarters to September 2026 were ₹2,290 crore against ₹2,077 crore a year earlier. The latest quarter's operating margin of 11% is below the FY26 consolidated EBITDA margin of 15.9%.",
+  "new": [
+   {
+    "name": "US formulations revival and new USFDA ANDA approvals",
+    "kind": "geography",
+    "what": "FDC's US business recovered sharply in FY26. Sales were ₹70.6 crore against ₹26.6 crore a year earlier, helped by better product availability and contract manufacturing of Cefpodoxime Proxetil for a customer named Felix. During the year the company received USFDA ANDA approvals for Olopatadine, Moxifloxacin and Pilocarpine ophthalmic solutions, Fluconazole tablets and Cefixime oral suspension. It has also completed exhibit batches for further filings, including Brimonidine+Timolol, Azelastine and Timolol gel ophthalmics, Empagliflozin tablets and Cefixime capsules. This is the fastest-growing piece of the business, but profit from the US fell.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Revival during FY2025-26; ANDA approvals announced January 2026 (Fluconazole) and May 2026 (Cefixime oral suspension)",
+    "numbers": {
+     "revenue_cr": 70.6,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 3.3,
+     "growth_pct": 165.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "focused on ensuring sustained quality compliance to prevent recurrence and restore profitability in the US market in the coming years",
+     "market": null
+    },
+    "numbers_note": "₹7,060 lakh = ₹70.6 crore; prior year ₹2,660 lakh = ₹26.6 crore. The share is against FY26 revenue from operations of ₹2,170.9 crore. US profit share fell from ₹37.3 crore to ₹23.3 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "US sales of ₹70.6 crore are about 3% of trailing sales of ₹2,290 crore. Even doubling again would put them near 6%. With no guidance given, 2–5% is the reasonable band.",
+    "earnings_effect": "Negative so far. US profit share declined from ₹3,730 lakh to ₹2,330 lakh, which the company attributes to the lingering financial impact of batch recalls from the previous year.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The United States business witnessed a significant revival during the year under review, recording sales of H 7,060.00 lakhs against H 2,660.00 lakhs in the previous year, representing a growth of approximately 165.1%."
+     },
+     {
+      "doc": "R1",
+      "quote": "A key contributor to the US sales performance was contract manufacturing of Cefpodoxime Proxetil for Felix, which contributed to the overall US revenues"
+     },
+     {
+      "doc": "F014",
+      "quote": "the Company has been granted ANDA approval by United States Food and Drug Administration (U.S.FDA), for Cefixime for Oral Suspension USP, 100 mg / 5 mL and 200 mg/ 5 mL."
+     }
+    ],
+    "watch": "Several risks remain: profit from the US is falling despite higher sales, recall effects lingered, and in November 2026 the US-FDA-approved Waluj plant faced an MPCB closure direction that is now only under an interim court stay."
+   },
+   {
+    "name": "Biosimilar and bio-better co-development programme",
+    "kind": "technology",
+    "what": "FDC has started a technology-development programme with an unnamed external partner to co-develop biosimilar and bio-better molecules. The target areas are ophthalmology, immunology, autoimmune disorders and metabolic bone diseases. After development and technology transfer, FDC proposes to sell the products exclusively in India. This would take the company into biologics, a business it is not in today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Initiated during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment, timeline or revenue figure is disclosed, and the partner is not named.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, investment, molecule count or launch timing, so there is nothing to size it by.",
+    "earnings_effect": "The company expects it to create long-term value through 'differentiated, high-margin products'. It is currently in an investment phase with no revenue.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Upon successful technology development and transfer, the products are proposed to be commercialized exclusively by the Company in the Indian market."
+     },
+     {
+      "doc": "R1",
+      "quote": "create long-term value through differentiated, highmargin products."
+     }
+    ],
+    "watch": "Biosimilar development is long, costly and uncertain, and the documents give no timeline, partner name or spend."
+   },
+   {
+    "name": "Peptide and GLP-1 molecule development",
+    "kind": "technology",
+    "what": "The Kandivali R&D centre is developing synthesis processes for peptide molecules, including Semaglutide, Tirzepatide, Linaclotide and Teriparatide. Alongside this it is working on GLP-1-related therapies and niche APIs. This would move FDC into the peptide and GLP-1 value chain. Nothing has been filed or sold yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as ongoing R&D in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No filings, capacity, revenue or target are stated for the peptide work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The development portfolio includes Semaglutide, Tirzepatide, Linaclotide, Teriparatide and other peptidebased molecules."
+     }
+    ],
+    "watch": "This is R&D-stage process development only, with no stated filing, plant or customer."
+   },
+   {
+    "name": "South Africa subsidiary growth",
+    "kind": "geography",
+    "what": "FDC's South African subsidiary grew turnover 62% to ₹39.7 crore in FY26. The company calls Africa a high-priority growth market. The subsidiary is small but is growing fast.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": 39.7,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 1.8,
+     "growth_pct": 62,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "your Board is confident of sustaining the growth momentum in the years ahead",
+     "market": null
+    },
+    "numbers_note": "₹3,969.73 lakh = ₹39.7 crore. The share is against FY26 revenue from operations.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹39.7 crore it is about 1.7% of trailing sales of ₹2,290 crore. Continued high growth would keep it near 2–3% at most, and no target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "FDC SA, your Company's subsidiary operating in South Africa, delivered an outstanding performance during the year under review, recording an annual turnover of H 3,969.73 lakhs and achieving a growth of 62% over the previous year."
+     }
+    ],
+    "watch": "The base is small, and one year of high growth may not repeat."
+   },
+   {
+    "name": "Entry into Mexico",
+    "kind": "geography",
+    "what": "FDC completed two product filings in Mexico and will start selling there once approvals are received. The company presents this as its route into Latin America.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Two product filings, with sales still awaiting regulatory approval, are very unlikely to reach 2% of a ₹2,290 crore company within three years. No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year under review, your Company successfully completed 2 product filings in Mexico, a market that represents a significant opportunity for your Company's pharmaceutical portfolio."
+     }
+    ],
+    "watch": "Approvals are pending, and two products are a very small start."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Contract manufacturing of Cefpodoxime Proxetil for the US market",
+    "customer": "Felix",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "A key contributor to the US sales performance was contract manufacturing of Cefpodoxime Proxetil for Felix, which contributed to the overall US revenues"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed external partner",
+    "what": "Co-development of biosimilar and bio-better molecules in ophthalmology, immunology, autoimmune disorders and metabolic bone diseases",
+    "opens": "Entry into biologics, with exclusive commercialisation by FDC in India",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Upon successful technology development and transfer, the products are proposed to be commercialized exclusively by the Company in the Indian market."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "FSSAI objection to 'electrolyte' descriptors on labels. This affects Enerzal, whose stock was seized in Maharashtra. FDC has eight months under a court stay to relabel.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F023",
+    "quote": "The High Court has granted Interim Stay to the impugned notice of FSSAI, New Delhi and has allowed Eight months’ time to exhaust its existing stock bearing the descriptors ‘electrolyte’/’electrolyte drink’ and to make required changes to the labels."
+   },
+   {
+    "condition": "Maharashtra Pollution Control Board direction to close the Waluj plant, which holds US-FDA and UK-MHRA approvals. The direction is stayed by an interim court order.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F033",
+    "quote": "we wish to inform that the Company has received an Interim Stay Order from the Hon'ble High Court of Bombay Bench at Aurangabad dated 20th November, 2026 staying the Directions of Maharashtra Pollution Control Board (MPCB) directing closure of manufacturing operations"
+   },
+   {
+    "condition": "FDC's domestic formulations grew far slower than the Indian pharma market in FY26.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "FDC Rank 22nd in IPM, grew by 1.81% with market share of 1.00% against industry growth of 10.32%."
+   },
+   {
+    "condition": "Blockbuster drugs going off-patent through 2029 create opportunities for generic makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Indian pharmaceutical firms have a H 85,690 crore (US$ 10 billion) opportunity by 2029 as 15 blockbuster drugs with combined revenue of about H 9,59,728 crore (US$ 112 billion) go off-patent between 2023 and 2029."
+   },
+   {
+    "condition": "The war in the Middle East is pushing up energy prices and disrupting supply chains.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The global outlook has abruptly darkened following the outbreak of war in the Middle East on February 28, 2026."
+   }
+  ],
+  "summary": "FDC is still overwhelmingly a domestic branded-formulations company, with about 85% of revenue from India, where it grew only 1.8% in FY26 against a 10.3% market. The newest moving part is the US business: sales rose 165% to ₹70.6 crore on new USFDA ophthalmic and oral approvals and contract manufacturing for Felix. US profit, however, fell from ₹37.3 crore to ₹23.3 crore because of recall after-effects. South Africa grew 62% to ₹39.7 crore, and two products have been filed in Mexico. Each of these overseas pieces is small: together they are under 5% of the ₹2,290 crore trailing sales and are unlikely to exceed about 5% within three years on the figures given. The genuinely new-to-company bets are a biosimilar/bio-better co-development programme with an unnamed partner, aimed at the Indian market, and peptide/GLP-1 process development (Semaglutide, Tirzepatide and others). Both are at the R&D stage with no stated spend, timeline or revenue, so their size cannot be judged from the documents. Two regulatory actions are near-term risks: the FSSAI labelling issue on Enerzal and the MPCB closure direction at the Waluj plant, which is only stayed. Separately from new business, the company received about ₹72 crore of income-tax refunds and completed a ₹120 crore share buyback in late 2026.",
+  "nothing_new_because": null
+ }
+}

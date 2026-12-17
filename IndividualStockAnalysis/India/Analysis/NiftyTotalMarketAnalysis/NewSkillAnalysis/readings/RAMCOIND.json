@@ -1,0 +1,443 @@
+{
+ "symbol": "RAMCOIND",
+ "stamp": "206e0c02c7a51a95266a62904c4c3221",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:53:23",
+ "usage": {
+  "input": 93454,
+  "output": 8874,
+  "seconds": 71
+ },
+ "cost_usd": 0.551296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1945.0,
+   "sales_prev_ttm_cr": 1666.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 437.0,
+   "sales_growth_latest_quarter": 0.1907356948228882,
+   "opm_pct": 18.0,
+   "industry": "Other Construction Materials",
+   "broad_industry": "Other Construction Materials",
+   "market_value_rank": 1050
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Relodgement of transfer request of physical shares - Report for the month of October, 2025 is enclosed'.",
+    "doc_id": "106441758",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Relodgement of transfer requests of physical shares - Report for the month of November, 2025 - enclosed'.",
+    "doc_id": "106471203",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Relodgement of Transfer Requests of physical shares - Report for the month ended 31.12.2025 and for the period from 1.1.2026 to 6.1.2026 is enclosed'.",
+    "doc_id": "106511287",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106512843",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Ramco Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529797",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 11, 2026.",
+    "doc_id": "106529805",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106570003",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106608088",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Ramco Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643229",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643248",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643259",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106687759",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — '61st AGM - updates'. Copy of Communication sent to shareholders, who have not registered their e-mail addresses, providing the weblink and exact path to access the Company's Annual Report 2025-26,",
+    "doc_id": "106713725",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — '61st AGM - updates'. Copy of Communication sent to shareholders, who have registered their e-mail addresses, providing the weblink to access the Company's Annual Report 2025-26,",
+    "doc_id": "106713733",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Ramco Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734081",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Ramco Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843810",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106852047",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106855108",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106863699",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106887312",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ramco Industries makes fibre cement roofing sheets and fibre cement and calcium silicate boards (brands such as HILUX, HIDEN and HICEM) at ten Indian plants, and also runs a cotton yarn spinning mill and 16.73 MW of wind mills. It sells mainly through dealers and distributors, who took 86.64% of sales in FY2025-26, as well as to builders, project clients, architects, industrial buyers and export customers. On a standalone basis, building products were 83.75% of FY2025-26 turnover, cotton yarn 13.40% and wind power 0.13%. Fibre cement sheet and board turnover was ₹1,208.93 crore. Two Sri Lankan roofing subsidiaries added net sales of ₹387.94 crore. The company also holds associate stakes, including 23.08% of The Ramco Cements and 18.98% of Ramco Systems.",
+  "new": [
+   {
+    "name": "New Fibre Cement Boards plant at Maksi, Madhya Pradesh",
+    "kind": "capacity",
+    "what": "In November 2025 the Board approved a new plant at Maksi to make Fibre Cement Boards, with installed capacity of 58,000 MT a year. In May 2026 it raised the gross project cost from ₹180 crore to ₹250 crore. Until now the boards have been made at Arakkonam and Kotputli; Maksi currently has only a sheet plant. The company sold 1.26 lakh MT of non-asbestos boards in FY2025-26, so the new plant would add capacity equal to roughly 46% of that year's board volume.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 5 November 2025; project cost revised on 27 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "Installed capacity of 58,000 M.T. p.a.",
+     "market": null
+    },
+    "numbers_note": "The capex is a gross project cost of ₹250 crore, revised up from ₹180 crore. The documents give no commissioning date and no revenue expected from the plant.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY2025-26 sheet and board turnover was ₹1,208.93 crore on 8,80,619 MT sold, about ₹13,700 per MT on a blended basis. At that rate, 58,000 MT at full use would be roughly ₹80 crore, about 4% of the ₹1,945 crore trailing sales. Boards probably sell above the blended average, but the documents give no board-only price.",
+    "earnings_effect": "Not stated. The plant is in its investment phase, and the ₹70 crore rise in project cost raises the capital needed per tonne.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "the Board at its meeting held on 5.11.2025 had approved setting up of a new plant at Maksi in the State of Madhya Pradesh for manufacture of Fibre Cement Boards with an Installed capacity of 58,000 M.T. p.a."
+     },
+     {
+      "doc": "F010",
+      "quote": "approved the increase in the Project Cost from Rs.180 Crores (Gross value) to"
+     },
+     {
+      "doc": "R1",
+      "quote": "Registered 23% volume growth during FY 2025–26 compared to the previous year."
+     }
+    ],
+    "watch": "The documents give no timeline for the project, and the 39% cost overrun before production starts could recur; demand must also keep growing near 23% a year to fill the plant."
+   },
+   {
+    "name": "HICEM PLUS board product category",
+    "kind": "product",
+    "what": "HICEM PLUS is a new board product category launched in the fourth quarter of FY2025-26. The company reports an encouraging market response in Kerala and Nepal. It adds to the existing board range of HILUX, HIDEN and HICEM.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q4 FY2025-26 (January to March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, revenue or target for HICEM PLUS.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Successfully launched the new product category, HICEM PLUS, during Q4, receiving an encouraging market response in Kerala and Nepal."
+     }
+    ],
+    "watch": "It is only one quarter old, and the documents say nothing about volumes or pricing."
+   },
+   {
+    "name": "HILUX LITE lightweight calcium silicate tiles",
+    "kind": "product",
+    "what": "HILUX LITE is a lightweight calcium silicate tile launched in FY2024-25. The company sold around 1 lakh tiles in FY2025-26 and says this can be scaled up to over 2 lakh tiles in 2026-27. It is GRIHA-certified.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This can be scaled up to 2 lakhs plus tiles during 2026-27.",
+     "market": null
+    },
+    "numbers_note": "Volumes are given in tiles; the documents give no rupee value.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The target is 2 lakh tiles in 2026-27, against company sales of 8.8 lakh MT of sheets and boards. A tile line of this size is very likely well under 2% of ₹1,945 crore, though no price per tile is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HILUX LITE (light weight Calcium Silicate Tiles) launched during last FY is received well and we did a volume of around 1 lakh tiles. This can be scaled up to 2 lakhs plus tiles during 2026-27."
+     }
+    ],
+    "watch": "Doubling from a very small base would still leave it immaterial to group sales."
+   },
+   {
+    "name": "Ramco Power of Rain guard roofing sheet",
+    "kind": "product",
+    "what": "This is a new roofing sheet that the company says does not let water stagnate and prevents leakage. It is being tried out in select geographies.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures; the product is still at the experimental stage.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We started experimenting with “Ramco Power of Rain guard sheet “ in select geographies."
+     },
+     {
+      "doc": "R1",
+      "quote": "The USP of this product is that it doesn’t allow water to stagnate and prevents leakage."
+     }
+    ],
+    "watch": "It is a variant within a crowded sheet market where realisations are under pressure, and it has not yet been rolled out widely."
+   },
+   {
+    "name": "Board exports to Nepal, South Africa, the UK and the EU",
+    "kind": "geography",
+    "what": "Board export volumes grew 60% in FY2025-26, led by Nepal, South Africa and the UK. HILUX is now Digital Product Passport certified for the European Union market, which opens a new region. The company also holds CE (Europe), SABS (South Africa), CCMC (Canada) and CCRR (USA) approvals. Exports were 5.09% of standalone turnover, a figure that includes yarn.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY2025-26 growth; the EU certification is reported in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5.09,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 5.09% share covers all standalone exports, including the spinning division. The 60% growth is board export volume, not value.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Total exports are 5.09% of standalone turnover, and the yarn division alone had ₹45.24 crore of foreign exchange inflows. Board exports are therefore probably a small part of that 5.09%. Sustained 60% volume growth could take them into the 2-5% band of ₹1,945 crore in about three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Export business registered 60% volume growth, driven by strong performance in Nepal, South Africa, and the U.K."
+     },
+     {
+      "doc": "R1",
+      "quote": "Hilux Product is Digital Product Passport (DPP) certified for Europe Union (EU) Market"
+     }
+    ],
+    "watch": "The base is small and the documents do not state export revenue for boards, so the growth percentage may mean little in rupees."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-28",
+    "what": "Largest-ever single HIDEN board order, 425 MT, fully supplied in February 2026",
+    "customer": "LG Electronics, Tada, Andhra Pradesh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Secured and successfully executed the single largest HIDEN order of 425 MT from LG Electronics, Tada, Andhra Pradesh, with complete supply accomplished during February 2026."
+   },
+   {
+    "date": null,
+    "what": "HILUX board supply to large infrastructure, data centre and institutional projects",
+    "customer": "Mumbai Underground Metro (Aqualine), Sify Data Centres (Chennai, Mumbai, Noida), IIM Guwahati, India International Horticulture Project, Foxconn Bangalore, AIIMS Madurai",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Secured several prestigious HILUX projects, including the Mumbai Underground Metro (Aqualine) Project, Sify Data Centre projects in Chennai, Mumbai, and Noida, IIM Guwahati, India International Horticulture Project in Haryana, Foxconn Bangalore, and AIIMS Hospital Madurai."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Regional single-plant competitors are expanding into new geographies and pressuring fibre cement sheet prices",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "“Single plant Regional Operators” renewed their aggression and expanded into newer geographies. This impacted the realisation."
+   },
+   {
+    "condition": "A weaker rupee raised the cost of imported raw materials",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Depreciation of Rupee also affected the raw material’s cost."
+   },
+   {
+    "condition": "Prices of substitute roofing materials rose in Q4 FY2025-26 because of a fuel shortage",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Price of substitutes inched up in Q4 due to ongoing shortage of fuel."
+   },
+   {
+    "condition": "Middle East war tension led dealers to build up stock in Q4 FY2025-26, and demand appeared from tiles, ceramics and poultry roofing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Early signs of Middle East war tension were felt in the last quarter of the year and this created a situation where up stocking by dealer was noticed."
+   },
+   {
+    "condition": "Raw material is sourced from Russia, which faces partial Western sanctions",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The company’s geo-political risk arises from its sourcing the raw material from Russia on whom US, UK, EU and other countries have imposed partial sanctions."
+   }
+  ],
+  "summary": "Little at Ramco Industries is truly new; most of the change is growth in its existing board business. The largest item is a new 58,000 MT a year Fibre Cement Boards plant at Maksi, approved in November 2025, whose gross cost rose from ₹180 crore to ₹250 crore in May 2026. At FY2025-26 blended realisations it could add roughly ₹80 crore of sales a year, about 4% of the ₹1,945 crore trailing sales, but the documents give no commissioning date or revenue guidance. Board volumes grew 23% in FY2025-26 and board export volumes grew 60%, with a new EU certification for HILUX. New products are small or unquantified: HICEM PLUS was launched in Q4 FY2025-26, HILUX LITE tiles are targeted to rise from about 1 lakh to over 2 lakh tiles, and the Rain guard sheet is still being tried out. The documents state no order book. Large project wins such as LG Electronics, the Mumbai Metro and Sify data centres carry no stated values. The latest quarter's 18% operating margin and 19.1% sales growth are above FY2025-26's 13.68% operating profit ratio, but the documents do not explain the improvement. Sheet realisations remain under pressure from regional competitors and rupee-driven raw material costs. Separately, the company approved up to US$1 million for the US seed-stage fund ARC180 Fund I. Several litigation disclosures were filed in November and December 2026 without details in the documents.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,745 @@
+{
+ "symbol": "RALLIS",
+ "stamp": "62c4406f4845e328ed49dfbc2f674577",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:24:16",
+ "usage": {
+  "input": 102460,
+  "output": 11019,
+  "seconds": 85
+ },
+ "cost_usd": 0.63022,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2959.0,
+   "sales_prev_ttm_cr": 2770.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 858.0,
+   "sales_growth_latest_quarter": -0.0034843205574912606,
+   "opm_pct": 15.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 925
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832014",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712176",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609526",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509475",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825380",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106704055",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Rallis India Unveils NuCode Science-Driven Solutions for Soil & Plant Health\".",
+    "doc_id": "106439870",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Rallis India partners with Paryan Alliance for FullPage® Herbicide Tolerance Rice Technology in India\".",
+    "doc_id": "106442208",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106463181",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106483078",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106490759",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Rallis India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502488",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Unaudited Financial Results of the Company for the third quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106502606",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526978",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576550",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — \"Reminder Letter for transfer of shares to Investor Education and Protection Fund (IEPF)\"",
+    "doc_id": "106577295",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Rallis India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601467",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601516",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Audited Financial Results of the Company for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106601575",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation of 78th Annual General Meeting'.",
+    "doc_id": "106619861",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Date of payment of Dividend",
+    "doc_id": "106619885",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — furnishing of KYC details to The Holders Of Physical Securities",
+    "doc_id": "106621267",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'",
+    "doc_id": "106623402",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106645610",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106647027",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Letter sent to Members providing web link and QR Code of Integrated Annual Report 2025-26'.",
+    "doc_id": "106647254",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668910",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Resignation — Resignation of Mr. Mahesh Girdhar as Non- Executive Independent Director of the company w.e.f. June 24, 2026.",
+    "doc_id": "106673302",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106673324",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106676095",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106692148",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Rallis India Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106703997",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Unaudited Financial Result of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106704039",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106706038",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 20, 2026.",
+    "doc_id": "106751410",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106751427",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751521",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Rallis India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106825241",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Unaudited Financial Result of the Company for the Second Quarter and Half year ended September 30, 2026\".",
+    "doc_id": "106825302",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106837368",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838466",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106838470",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106843502",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rallis India makes and sells agrochemicals and seeds. It sells crop-protection products (herbicides, insecticides, fungicides) under its own brands to Indian farmers through dealers and retailers (B2C). It sells technical active ingredients and custom-synthesised chemicals to companies in India and abroad, mainly in the Americas (B2B). It also sells soil and plant health products (organic manure, bio-fertilisers, biologicals) and hybrid seeds under the Dhaanya brand. In FY26 revenue was ₹2,897 crore: Crop Care ₹2,416 crore (about 83%, made up of B2C ₹1,657 crore and B2B ₹759 crore) and Seeds ₹481 crore (about 17%). Sales for the four quarters to September 2026 were ₹2,959 crore.",
+  "new": [
+   {
+    "name": "New crop-protection product launches filling portfolio gaps",
+    "kind": "product",
+    "what": "Management found that Rallis was absent from about half the crop-protection market. It has since launched many new formulations to cover those gaps: 9 crop-care products in FY27 so far, including Silentra, Marcellus, Blitox Super, Trynage, Balwan, Prodim Ultra and Kengen. The products launched for the FY27 kharif season brought in about ₹100 crore. Over four years the company dropped about ₹100 crore of revenue from old products and added about ₹300 crore from around 58 new ones.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Programme started about two years ago; FY27 launches made in Q1 and Q2 FY27",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "FY27 kharif season launches",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Company said it did not participate in 50% of the market"
+    },
+    "numbers_note": "About ₹300 crore of revenue was added from new products over four years, against about ₹100 crore of old-product revenue dropped.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "One season's launches added about ₹100 crore, which is roughly 3.4% of ₹2,959 crore trailing sales. New products added about ₹300 crore gross over four years, about 10% of current sales.",
+    "earnings_effect": "Not quantified. Management said old products dropped 'were not making much sense from a profit perspective', which implies the new mix carries better margins. It also said new products help it reach its aim of 500 bps EBITDA margin expansion over five years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, this year, of the what you call launches, which I made in '27 in the kharif season, they have already significantly contributed to the extent of about INR100 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "And then we have added about INR300 crores of revenue, so INR200 crores plus."
+     }
+    ],
+    "watch": "Domestic B2C crop protection still fell 3% in Q2 FY27, so new products have so far offset weakness rather than driven net growth."
+   },
+   {
+    "name": "Soil & Plant Health expansion and NuCode biologicals brand",
+    "kind": "business_line",
+    "what": "Soil & Plant Health is a business Rallis incubated years ago. It is now being built up with a new biologicals brand, NuCode, launched in November 2025, covering bio-fertilisers, bio-stimulants and bio-pesticides. Bio-stimulant production has moved in-house, and the seeds sales team now also sells NuCode products. Revenue grew 22% to ₹74 crore in Q2 FY27, helped by fertiliser shortages. Management aspires to grow the business about fourfold.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "NuCode launched November 12, 2025; the soil and plant health business itself was incubated 7-10 years ago",
+    "numbers": {
+     "revenue_cr": 74,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I want to grow by 4x from where it was, INR225 crores to INR700 crores, INR800 crores (aspirational, five years)",
+     "market": null
+    },
+    "numbers_note": "Quarterly SPH revenue was ₹62 crore in Q1 FY27 and ₹74 crore in Q2 FY27. FY26 quarters were ₹56, ₹61, ₹73 and ₹47 crore, adding up to about ₹237 crore, roughly 8% of sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated aspiration of ₹700-800 crore would be about 24-27% of today's ₹2,959 crore sales, or less if the rest of the company grows. Today's run-rate is about 8%.",
+    "earnings_effect": "Higher margin than the core business. Management calls soil and plant health and seeds 'relatively high-margin businesses'.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "Rallis India Limited, a Tata enterprise and a leader in the agri-inputs sector, proudly announces the launch of NuCode™, a pioneering brand dedicated to advanced biological solutions for soil and plant health."
+     },
+     {
+      "doc": "T1",
+      "quote": "Soil & Plant Health (SPH) sub-category grew by 22% to ₹ 74 cr in Q2FY27 from ₹ 61 cr in Q2FY26, driven by price growth of 15% and volume growth of 7%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Soil and plant health business, I want to grow by 4x from where it was, INR225 crores to INR700 crores, INR800 crores."
+     }
+    ],
+    "watch": "Part of the Q2 surge came from a temporary shortage of chemical fertilisers, and the segment was hit by regulatory problems in the prior year."
+   },
+   {
+    "name": "FullPage herbicide-tolerant direct-seeded rice technology (licensed from Paryan)",
+    "kind": "technology",
+    "what": "Rallis licensed the FullPage herbicide-tolerance rice technology from Paryan Alliance. It will be sold as a bundle of herbicide-tolerant seed plus herbicide for direct-seeded rice. Herbicide-tolerant direct-seeded rice was introduced under the Dhaanya brand in FY27, and pilot quantities have been sold, mainly in Chhattisgarh. This gives Rallis a seed-and-chemical system in rice that it did not have before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Partnership announced November 13, 2025; first pilot sales in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for this technology.",
+    "earnings_effect": "Not stated. Management prefers licensing to spending years on in-house research, which keeps investment low.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "Rallis India Limited, a Tata enterprise and a leading player in the Indian agri-inputs industry, announced its partnership with Paryan (Paryan Alliance Pvt ltd.) as the licensed technology partner for FullPage® Herbicide Tolerance Rice Technology in India."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have started participating by in-licensing a direct seeded rice technology, and we have already sold on a pilot basis some quantity particularly in Chhattisgarh region."
+     }
+    ],
+    "watch": "Sales so far are pilot-scale only, and farmer adoption of direct-seeded rice is unproven."
+   },
+   {
+    "name": "Custom synthesis manufacturing (CSM) rebound and new US customer product",
+    "kind": "customer_class",
+    "what": "Rallis manufactures chemicals under contract for other companies. CSM revenue jumped to ₹27 crore in Q2 FY27 from ₹2 crore a year earlier, on a rebound in PEKK volumes. It was ₹24 crore in Q1 FY27. The company began making a product for a new US customer, with first shipments made this year, and is working on 3-4 further CSM products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First shipments to the new US customer in 2026",
+    "numbers": {
+     "revenue_cr": 27,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "There are no INR500 crores of opportunities, I would say, at this point of time, which are available in the market."
+    },
+    "numbers_note": "Growth was about 12x year on year in Q2. CSM quarterly revenue in FY26 was ₹8, ₹2, ₹46 and ₹66 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 CSM revenue was about ₹122 crore (the sum of the quarters), about 4% of sales. Management calls new CSM additions a 'slow burn'.",
+    "earnings_effect": "Higher margin. Management calls CSM a high-margin business, though small, and said it helped protect export margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "CSM (sub-category of B2B) Q2FY27 revenue displayed promising growth by lodging ~12x growth by registering revenue of ₹ 27 cr from ₹ 2 cr in Q2FY26, driven by rebound in PEKK sales volumes."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we did start making a product for a customer in U.S. First shipments have gone this year, and subsequent volume."
+     }
+    ],
+    "watch": "Revenue swings sharply with a few customers' volumes, and no large new contracts are available."
+   },
+   {
+    "name": "Export expansion into ASEAN and Africa",
+    "kind": "geography",
+    "what": "Exports go mostly to the US and Brazil. The company has added staff in ASEAN and Africa and has started signing new contracts there, aiming to add volume beyond the Americas.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Stated in the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract values are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have added resources in ASEAN as well as Africa, and we have started signing new contracts."
+     }
+    ],
+    "watch": "Export volumes are under pressure from Chinese pricing and freight disruption."
+   },
+   {
+    "name": "New technical molecules for catalogue exports",
+    "kind": "product",
+    "what": "Rallis began making pencycuron and has narrowed its pipeline to about three new molecules. These are in advanced process development and registration, and are planned for launch over the next 2-3 years.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Pipeline described in April and July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "3 to 4 products in the next 3 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figures are given for the molecules.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Now we have got about 3 molecules, which should get introduced in the next 2 to 3 years."
+     }
+    ],
+    "watch": "Registration and customer approvals still have to be completed."
+   },
+   {
+    "name": "New seed hybrids including first close-planting cotton hybrid",
+    "kind": "product",
+    "what": "The seeds business launched 15 products in FY27. These include new cotton hybrids and the company's first hybrid for the close-planting-system cotton segment. Seeds focus on five crops: cotton, maize, millet, mustard and rice. Management aspires to a seeds business of about ₹1,000 crore.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY27",
+    "numbers": {
+     "revenue_cr": 395,
+     "revenue_period": "H1 FY27 seeds segment",
+     "share_of_sales_pct": null,
+     "growth_pct": -3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "aspirationally in 5 years, I want to take my seed business closer to INR1,000 crores",
+     "market": null
+    },
+    "numbers_note": "The revenue figure is for the whole seeds segment, not for the new products alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new hybrids. The ₹1,000 crore target covers the whole seeds segment.",
+    "earnings_effect": "Seeds is a higher-margin business, but Q2 FY27 seeds EBITDA fell to zero on returns and lower volumes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Seeds business we launched 6 new products across vegetables, cotton, maize in Q2FY27, which takes the overall tally to 15 new products in FY27"
+     }
+    ],
+    "watch": "Seeds revenue fell 31% in Q2 FY27, and cotton faces shrinking acreage and illegal seed."
+   },
+   {
+    "name": "New R&D centre in Navi Mumbai",
+    "kind": "capacity",
+    "what": "The company is building a new R&D centre in Navi Mumbai. Consultants and government approvals are in place, and commissioning is expected in April 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under way in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "likely commissioning is in Apr27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an R&D facility with no stated revenue link.",
+    "earnings_effect": "Not stated. H1 FY27 capex was under ₹20 crore, and the full-year figure will be 'a little bit more' than ₹50 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also coming up with new R&D centre in Navi Mumbai, for which onboarding of various consultant on project as well as government liasoning has been completed."
+     }
+    ],
+    "watch": "Benefits depend on future product output, which is not quantified."
+   },
+   {
+    "name": "Aquafeed venture",
+    "kind": "business_line",
+    "what": "As part of the Tata agriculture strategy, Rallis is trying out aquafeed for inland fish farming. It sells outsourced products, and management says the venture is experimental and wants another year before deciding on investment.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Described as experimental in April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management compares it to where soil and plant health was 5-7 years ago.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I think aqua is probably where 5, 7 years ago, our soil and plant health business was. So probably 1 or 2 more cycles before we can say anything about it."
+     }
+    ],
+    "watch": "There is no commitment to invest yet, and the venture may not be pursued."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "First shipments of a new custom-synthesis product for a US customer",
+    "customer": "Unnamed US customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So we did start making a product for a customer in U.S. First shipments have gone this year, and subsequent volume."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-13",
+    "kind": "licence",
+    "with": "Paryan Alliance Pvt Ltd",
+    "what": "Licensed technology partner for FullPage herbicide-tolerance rice technology in India",
+    "opens": "A bundled herbicide-tolerant rice seed plus herbicide system for direct-seeded rice",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "Rallis India Limited, a Tata enterprise and a leading player in the Indian agri-inputs industry, announced its partnership with Paryan (Paryan Alliance Pvt ltd.) as the licensed technology partner for FullPage® Herbicide Tolerance Rice Technology in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Deficient and erratic 2026 monsoon cut kharif sowing, slowed liquidation and raised sales returns",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Approximately 43% of India received ~19% deficient rains in comparison to the long period average this monsoon season, which delayed the kharif sowing."
+   },
+   {
+    "condition": "Middle East conflict raised energy, freight and input costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The Middle East crisis has heightened energy and freight costs, increasing pressure on agrochemical manufacturers’ input costs and margins."
+   },
+   {
+    "condition": "Excess supply and price pressure, notably in North India herbicides",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "What looks like this industry continues to suffer from excess supply, right, of every key ingredient when it comes to the real market operations, particularly on key crops and key segments."
+   },
+   {
+    "condition": "Shortage of chemical fertilisers lifting demand for organic and biological alternatives",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Demand for the inorganic manure increased due to short availability of traditional fertilizers and import dependent raw materials."
+   },
+   {
+    "condition": "Spread of illegal cotton seed and shrinking cotton area",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The other thing happened is that cotton areas shrank. On the top of that, there's a lot of illegal seed which proliferated."
+   }
+  ],
+  "summary": "Most of what is new at Rallis extends its existing agri-inputs business rather than starting a new one. The biggest and most visible change is the run of new crop-protection products: FY27 kharif launches added about ₹100 crore, roughly 3% of sales, and new products added about ₹300 crore over four years. Soil & Plant Health, re-branded with the NuCode biologicals line, grew 22% to ₹74 crore in Q2 FY27 and is about 8% of sales. Management aspires to ₹700-800 crore from it, which would be roughly a quarter of today's sales, and calls it higher-margin. CSM rebounded to ₹27 crore in Q2 FY27 with a new US customer, but it remains around 4% of sales. Truly new-to-company items are the FullPage herbicide-tolerant rice technology licensed from Paryan, the experimental aquafeed venture and new export markets in ASEAN and Africa; none has stated revenue yet. All of this came against a drought-hit Q2 FY27 in which EBITDA fell 18% on input-cost pressure and seed returns. The SPH target, the rice technology and the new geographies are still unproven.",
+  "nothing_new_because": null
+ }
+}

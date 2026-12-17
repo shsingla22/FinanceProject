@@ -1,0 +1,687 @@
+{
+ "symbol": "DBREALTY",
+ "stamp": "2760499b2b9e840777e15e9cbf712601",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:25",
+ "usage": {
+  "input": 91596,
+  "output": 14540,
+  "seconds": 112
+ },
+ "cost_usd": 0.657184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 883.3,
+   "sales_prev_ttm_cr": 1843.77,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 156.42,
+   "sales_growth_latest_quarter": 0.1430032882718304,
+   "opm_pct": 16.08,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 801
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Listing of equity shares of Advent Hotels International Limited",
+    "doc_id": "106438822",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — Press Release issued by Advent Hotels International Limited on the proposed listing on the stock exchanges.",
+    "doc_id": "106439211",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445820",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Acquisition of shares by WOS of the Company.",
+    "doc_id": "106445967",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Outcome of Board Meeting — Valor Estate Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106446150",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Press Release — Press Release issued by the Company on Financial Results for the second quarter ended on 30th September, 2025",
+    "doc_id": "106446803",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on the Market rumours",
+    "doc_id": "106448398",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Clarification on the Notice of Extra-ordinary General Meeting held on 12th December, 2025",
+    "doc_id": "106468609",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Issue of Securities — Intimation of issuance/allotment of CCPS upon variation of terms of RPS",
+    "doc_id": "106478206",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Amalgamation/Merger — Intimation of receipt of the order from Hon'ble NCLT approving the Scheme of Merger/Amalgamation of Sahyadri Agro and Dairy Private Limited with Horizontal Ventures Private Limited and their respective shareholders",
+    "doc_id": "106513146",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Issue of Securities — Intimation of issuance/allotment of equity shares upon conversion of Compulsory Convertible Preference Shares",
+    "doc_id": "106516396",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on Wednesday, 11th February, 2026.",
+    "doc_id": "106530742",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Cessation — Retirement of Mr. Mahesh Gandhi as an Independent Director with effect from closing of business hours on 11th February, 2026, pursuant to Section 149(11) of the Companies Act, 2013",
+    "doc_id": "106530774",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Appointment — Appointment of Mr. Sundaram Rajagopal as Non- Executive Independent Director of the company w.e.f. February 12, 2026.",
+    "doc_id": "106530780",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 05, 2026.",
+    "doc_id": "106550738",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Intimation of Acquisition",
+    "doc_id": "106550741",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Amalgamation/Merger — Effective date of Scheme of Amalgamation",
+    "doc_id": "106556117",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Awarding of order(s)/contract(s) — Letter of Award issued by the Government of Goa (Department of Public Private Partnership) to the Company for development of an International Convention Centre, Convention Hotel and associated downstream facilities at Dona Paula, Goa",
+    "doc_id": "106561277",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Acquisition — Acquisition of entire equity share capital of Radius Estates and Developers Private Limited.",
+    "doc_id": "106575392",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Action(s) initiated or orders passed — Valor Estate Limited has informed the Exchange under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 about Action(s) initiated or orders passed by Bombay High Court in favour of the Company",
+    "doc_id": "106607155",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Valor Estate Limited has submitted to the Exchange, the Audited Standalone & Consolidated financial results for the fourth quarter and year ended March 31, 2026 & Others",
+    "doc_id": "106648455",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for For Audited Standalone And Consolidated Financial Results For Fourth Quarter And Year Ended 31.03.2026 And Others",
+    "doc_id": "106648649",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Press Release issued by the Company on financial results for the fourth quarter and year ended on 31st March, 2026.\".",
+    "doc_id": "106648703",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Update on Letter of Award for development of an International Convention Centre, Convention Hotel and associated downstream facilities at Dona Paula, Goa.",
+    "doc_id": "106714634",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Valor Estate Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744936",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106795385",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Cessation — Resignation of Rajeev RA as Non- Executive Independent Director of the company",
+    "doc_id": "106795400",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting- Submission of financial results for second quarter and half year ended 30th September, 2026",
+    "doc_id": "106848890",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 - acquisition made by the Company.",
+    "doc_id": "106871855",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 -Order passed under Income-Tax Act, 1961",
+    "doc_id": "106873123",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 - Order passed under Income-Tax Act, 1961",
+    "doc_id": "106878046",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106880636",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Disclosure Under Regulation 7(1) (B) Of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106881880",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Valor Estate (formerly D B Realty) is a real estate developer focused on the Mumbai Metropolitan Region. Its core skills are assembling land, securing clear title and developing projects with large partners such as Prestige, Godrej, Adani GoodHomes and L&T Realty, through revenue-share, area-share, joint-development and option arrangements. The hospitality business was demerged into Advent Hotels International (appointed date 1 April 2025; Advent listed in November 2025), so the company now reports a single segment, real estate development. FY2025-26 consolidated revenue was a record ₹1,593 crore, driven by more than ₹900 crore from completing Ten BKC and ₹453 crore from the BMC Project Affected Persons deal. Revenue is lumpy because it is recognised on completion: sales for the four quarters to September 2026 were ₹883 crore, against ₹1,844 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "BMC Project Affected Persons housing project, Malad East",
+    "kind": "customer_class",
+    "what": "The company signed an agreement with the Brihanmumbai Municipal Corporation to build about 13,374 affordable tenements on its Malad East land. It conveyed the land to BMC and received Transferable Development Rights and Credit Notes worth about ₹900 crore. ₹453 crore of that was booked as revenue in FY26. This makes a government body a customer for affordable and rehabilitation housing, which is a new kind of counterparty for a company known for luxury and urban-regeneration land deals.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Letter of Acceptance in FY2024-25; agreement executed and land conveyed in FY2025-26",
+    "numbers": {
+     "revenue_cr": 453,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 28.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 900,
+     "capex_cr": null,
+     "target": "The project is envisaged to be completed within 60 months from the commencement certificate being obtained.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹453 crore divided by FY26 consolidated revenue of ₹1,593.27 crore. Roughly ₹447 crore of the approximately ₹900 crore consideration had not been recognised by year-end (subtraction of stated figures). The documents do not say when it will be recognised.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹447 crore of the ₹900 crore consideration was still unrecognised after FY26. Spread over the 60-month build, that is material against trailing sales of ₹883 crore. The timing of recognition is not stated.",
+    "earnings_effect": "Not stated. The company must still build about 13,374 tenements against consideration it has already received in TDR and credit notes.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The land was conveyed to the Corporation and consideration was received in the form of Transferable Development Rights and Credit Notes aggregating approximately ₹900 crore, of which ₹453 crore was recognised as revenue during the year."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company to obtain permission for development. The project is envisaged to be competed within 60 months from the commencement certificate being obtained."
+     }
+    ],
+    "watch": "Development permissions and the commencement certificate are still pending, and neither the construction cost nor the profit on this large build is disclosed."
+   },
+   {
+    "name": "Commercial annuity portfolio: BKC 101 and The Prestige Liberty Tower, Mahalaxmi",
+    "kind": "business_line",
+    "what": "The company holds options to acquire 4.57 lakh sq. ft. of carpet area at BKC 101 (completion expected in 2028) and 6.70 lakh sq. ft. at The Prestige Liberty Tower, Mahalaxmi (completion expected in 2029). Both are being built by the Prestige Group. The aim is a recurring rental income base, which the company has not had in real estate. Construction is under way at both towers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Option agreements already executed; construction in progress during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "aggregate indicative annual revenue potential of approximately ₹1,110 crore on stabilisation (₹450 crore BKC 101 by 2028; ₹660 crore Mahalaxmi by 2029)",
+     "market": "Prime office rents in BKC grew 22% year on year per CBRE"
+    },
+    "numbers_note": "The documents do not state the cost of exercising the options.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated potential of ₹450 crore a year for BKC 101 alone is about 51% of trailing sales of ₹883 crore, and ₹1,110 crore combined exceeds them. However, income only starts after completion (2028/2029), leasing and stabilisation, so the three-year figure could be far lower.",
+    "earnings_effect": "The company aims for recurring income large enough to fund corporate overhead and debt service independently of development revenue. It does not expect a material contribution in the near term.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company holds options to acquire 4.57 lakh sq. ft. of carpet area at BKC 101 and 6.70 lakh sq. ft. of carpet area at The Prestige Liberty Tower, Mahalaxmi, both being executed by the Prestige Group, with an aggregate indicative annual revenue potential of approximately ₹1,110 crore on stabilisation."
+     },
+     {
+      "doc": "R1",
+      "quote": "These assets will contribute cash flow only after completion, leasing and stabilisation, and the Company does not anticipate a material annuity contribution in the near term."
+     }
+    ],
+    "watch": "These are options on space built by a partner, so the exercise cost, financing, completion dates and leasing pace are all unproven."
+   },
+   {
+    "name": "Dona Paula, Goa convention centre and hotel concession (DBFOT)",
+    "kind": "geography",
+    "what": "In March 2026 the Government of Goa awarded the company an International Convention Centre, convention hotel and downstream facilities on about 70 acres at Dona Paula. The project is on a design, build, finance, operate and transfer basis under a sixty-year concession. A wholly owned SPV, Blue Crest Properties, has deposited a ₹57.9 crore performance bank guarantee and signed the concession agreement on 28 July 2026. This is the company's first material commitment outside the MMR and its first operating concession.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Letter of Award dated 18 March 2026; concession agreement executed 28 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹57.9 crore is the performance bank guarantee deposited, not the project cost. No project cost or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no project cost, revenue or timeline. Capital will be phased against design and clearance milestones, so it is unlikely to produce revenue within three years.",
+    "earnings_effect": "Investment phase. Capital deployment is phased against approvals, and the company plans to appoint specialist operators for the convention and hotel parts.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "The SPV has deposited a Performance Bank Guarantee of ₹57,90,00,000/- (Rupees Fifty-Seven Crore Ninety Lakh Only) with the Authority, in accordance with the terms of the Letter of Award."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Dona Paula concession in Goa is the principal expression of this, providing a sixty-year concession over a large-format convention, hospitality and retail asset in a market with an established demand base and an absent supply."
+     }
+    ],
+    "watch": "This is a new format, geography and operating business with coastal-regulation clearances still ahead and no stated cost or financing plan."
+   },
+   {
+    "name": "Delhi Aerocity asset (Bamboo Hotel and Global Centre) acquisition",
+    "kind": "acquisition",
+    "what": "The company proposes to buy Bamboo Hotel and Global Centre (Delhi) from Advent Hotels, together with assignment of a loan. Bamboo is the project company for a mixed hotel, Grade A office and convention development at Aerocity on airport leasehold land, developed with the Prestige Group. Shareholders approved the deal on 19 April 2026, and lender consent is awaited. It would take the company into the National Capital Region and into an income-producing operating asset. It is also meant to recover the company's existing receivable from Advent.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 5 March 2026; shareholder approval 19 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Aerocity asset will be operational and thereafter integrate that interest into its annuity portfolio",
+     "market": "Aerocity operational office stock of approximately 3.5 million sq. ft., with a further 5 million sq. ft. under construction"
+    },
+    "numbers_note": "The documents read here state no consideration or revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or size figure is given for the asset, so it cannot be sized against sales of ₹883 crore.",
+    "earnings_effect": "Not stated. The company says the deal reduces risk by replacing a receivable with direct control of the asset.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The proposed acquisition, which represents a risk-ownership and funding decision, is intended to give the Company direct control over the asset, facilitate its completion and value realisation, and support the recovery of the Company’s outstanding receivables."
+     },
+     {
+      "doc": "R1",
+      "quote": "The acquisition transaction has been approved by the shareholders of the Company subsequent to the end of the financial year and consent from lenders is awaited."
+     }
+    ],
+    "watch": "It is a related-party deal with the just-demerged hospitality company, it depends on lender consent, and its value depends on the remaining airport lease tenure."
+   },
+   {
+    "name": "Mira Road land leased as casting yard for Coastal Road North",
+    "kind": "customer_class",
+    "what": "The company leased 186 acres of vacant freehold land at Mira Road to Larsen & Toubro and Apco Infratech for three years, extendable by two. The contractors use it as casting yards for BMC's Mumbai Coastal Road North Project. This is the company's first rental income from its undeveloped land bank. A Bombay High Court order on 30 April 2026 then confirmed title over the roughly 205-acre parcel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The rent amount is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No rental figure is stated. The documents only call it a recurring element of revenue.",
+    "earnings_effect": "Not stated. It is rental income from an otherwise idle asset.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company entered into leave and license arrangements to lease 186 acres of freehold vacant land at Mira Road to Larsen & Toubro Limited and Apco Infratech Private Limited for a period of three years, extendable by two years."
+     }
+    ],
+    "watch": "The lease is temporary (three plus two years) and its size is undisclosed."
+   },
+   {
+    "name": "Bandra Reclamation Grade A commercial development with L&T Realty",
+    "kind": "partnership",
+    "what": "A subsidiary, in a consortium led by Om Metals, has a 7.5-acre parcel at Bandra Reclamation. L&T Realty is to develop a Grade A commercial project there on a revenue-share basis over five years. During the year the MHADA arbitration was closed and transit camps for 1,050 tenements were completed. The company must now get consents and vacate the site.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Arbitration closed and transit camps completed in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "unlocking over two million sq. ft. of commercial area",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the area (over two million sq. ft.) is given. The company's revenue share is not stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Under the arrangement, L&T Realty is to develop a Grade A commercial project over the next five years on a revenue-share basis, unlocking over two million sq. ft. of commercial area."
+     }
+    ],
+    "watch": "The site has not yet been vacated, and tenant consents are still being sought."
+   },
+   {
+    "name": "Lonavala golf-course township with Prestige",
+    "kind": "partnership",
+    "what": "A golf-course-led township near Lonavala is planned in joint venture with the Prestige Group. Development is expected to begin in FY2026-27. This is destination-led development outside the company's core MMR urban market.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to commence development in the next financial year",
+     "market": null
+    },
+    "numbers_note": "The chairman's letter calls it a 400-acre township whose land has largely been acquired. The MD&A says the company owns about 240 acres and that development starts once Prestige completes land aggregation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or project value is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "At Lonavala, our 400-acre golf-course township with the Prestige Group is expected to commence development in the next financial year as the land for the project has largely been acquired."
+     }
+    ],
+    "watch": "The land aggregation status is described inconsistently and nothing has been launched."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Agreement with BMC to build about 13,374 Project Affected Persons tenements at Malad East, paid in TDR and Credit Notes",
+    "customer": "Brihanmumbai Municipal Corporation",
+    "value_cr": 900,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "The Company conveyed the land to BMC and received payment in the form of Transferrable Development Rights (TDR) and Credit Notes from BMC as per the agreement terms for approx. INR 900 crores."
+   },
+   {
+    "date": "2026-03-19",
+    "what": "Letter of Award for the International Convention Centre, convention hotel and downstream facilities at Dona Paula on a DBFOT basis",
+    "customer": "Government of Goa (Department of Public Private Partnership)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F018",
+    "quote": "we hereby inform that the Company has received a Letter of Award dated 18 th March 2026 from the Government of Goa (Department of Public Private Partnership) for development of an International Convention Centre, Convention Hotel and associated downstream facilities at Dona Paula, Goa"
+   },
+   {
+    "date": null,
+    "what": "Leave and license of 186 acres at Mira Road for Coastal Road North casting yards",
+    "customer": "Larsen & Toubro Limited and Apco Infratech Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company entered into leave and license arrangements to lease 186 acres of freehold vacant land at Mira Road to Larsen & Toubro Limited and Apco Infratech Private Limited for a period of three years, extendable by two years."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-28",
+    "kind": "partnership",
+    "with": "Government of Goa, Department of Public Private Partnership",
+    "what": "Concession agreement signed by the SPV Blue Crest Properties for the Dona Paula convention centre and hotel",
+    "opens": "A first geography outside the MMR and a first operating concession",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "The SPV has, on 28th July, 2026, executed the Concession Agreement with the Director, Department of Public Private Partnership, Government of Goa"
+   },
+   {
+    "date": "2026-04-19",
+    "kind": "acquisition",
+    "with": "Advent Hotels International Limited (seller)",
+    "what": "Acquisition of Bamboo Hotel and Global Centre (Delhi) with assignment of a loan; lender consent pending",
+    "opens": "The NCR market and an operating hotel and office asset at Aerocity",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The acquisition transaction has been approved by the shareholders of the Company subsequent to the end of the financial year and consent from lenders is awaited."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Adani Goodhomes Private Limited (seller)",
+    "what": "Subsidiary MIG (Bandra) to buy all of Radius Estates and Developers; subject to release of pledged shares",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "has entered into transaction document/s on 30th March 2026, after business hours, with Adani Goodhomes Private Limited for acquisition of entire equity share capital of Radius Estates and Developers Private Limited"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "acquisition",
+    "with": "Pandora Projects Private Limited (former associate)",
+    "what": "Subscribed to 49,90,000 shares at ₹10 par, raising the holding from 49% to 99.9% and making it a subsidiary",
+    "opens": "Not stated in the documents",
+    "value_cr": 4.99,
+    "doc": "F029",
+    "quote": "49.00% to 99.90% of its paid‐up equity share capital and"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "L&T Realty (with the Om Metals consortium)",
+    "what": "Revenue-share development of a Grade A commercial project at Bandra Reclamation",
+    "opens": "Over two million sq. ft. of commercial area",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Under the arrangement, L&T Realty is to develop a Grade A commercial project over the next five years on a revenue-share basis, unlocking over two million sq. ft. of commercial area."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Prestige Group",
+    "what": "Golf-course-led township at Lonavala",
+    "opens": "Destination-led township development",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company owns approximately 240 acres at Lonavala, designated for a golf-course-led township to be undertaken in joint venture with the Prestige Group."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "RC Group and an unnamed real estate developer",
+    "what": "Slum rehabilitation of 5,500 families at Sant Dnyaneshwar Nagar, BKC, with a mixed-use project including a proposed 1,000-key hotel; tenant consents and SRA Letter of Intent pending",
+    "opens": "A large mixed-use redevelopment at BKC",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The SPV has entered into in principal agreement with a reputed real estate player for joint development of a mix use project comprises of residential, commercial components alongwith a proposed 1000 key Five Star Hotel with conference facility."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Policy rate cut by 125 basis points, improving home-loan affordability and construction finance costs",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Borrowers nonetheless continue to benefit from the 125 basis points of cumulative easing already delivered, and the financial system enters FY27 supported by healthy liquidity and by repaired balance sheets across both the banking and corporate sectors."
+   },
+   {
+    "condition": "Strong BKC office rent growth on constrained supply, relevant to the planned annuity assets",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Prime office rents in the Bandra Kurla Complex recorded the strongest growth among the global markets tracked by CBRE, at 22% year on year, supported by sustained occupier demand for high-quality space against a constrained supply pipeline."
+   },
+   {
+    "condition": "Mumbai property registrations and stamp duty at fourteen-year highs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "property registrations within the Brihanmumbai Municipal Corporation limits reached 1,50,254 in CY25, the highest in fourteen years, while stamp duty collections rose to ₹13,487 crore, also a fourteen-year high, per Knight Frank India."
+   },
+   {
+    "condition": "Falling unit volumes nationally as the market premiumises",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Unit absorption across the top seven cities fell 14% year on year."
+   },
+   {
+    "condition": "Input cost inflation from the West Asia conflict and supply disruption",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Geopolitical volatility and supply chain disruption can trigger inflationary spikes in cement, steel, labour and other key inputs."
+   }
+  ],
+  "summary": "After demerging its hotels, Valor Estate is a pure MMR land-and-partnership developer. Its revenue is lumpy: ₹1,593 crore in FY26 on the Ten BKC completion and the BMC deal, but only ₹883 crore in the four quarters to September 2026. The biggest new item already in the numbers is the BMC Project Affected Persons deal: ₹453 crore of an approximately ₹900 crore consideration was booked in FY26, and about 13,374 tenements remain to be built under undisclosed costs. The largest potential change is a commercial rental portfolio. The company holds options at BKC 101 and Mahalaxmi with a stated combined potential of about ₹1,110 crore a year on stabilisation, more than its current trailing sales, but completion is in 2028-29 and the company itself expects no material contribution near term. Several other new steps are at an early stage with no revenue figures: the Goa convention concession (₹57.9 crore guarantee posted, concession agreement signed), a related-party purchase of a Delhi Aerocity hotel and office asset awaiting lender consent, a Bandra commercial project with L&T Realty, a Lonavala township with Prestige, and rental income from leasing Mira Road land. Margins on these new lines are not stated. The rental portfolio could shift earnings toward recurring income, but the option exercise cost, financing, leasing and timing are all unproven. No call transcript or presentation was provided.",
+  "nothing_new_because": null
+ }
+}

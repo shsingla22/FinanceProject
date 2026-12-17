@@ -1,0 +1,550 @@
+{
+ "symbol": "SYMBIOTEC",
+ "stamp": "aef34536ac26b5b83649497a700abe39",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:38",
+ "usage": {
+  "input": 78144,
+  "output": 15028,
+  "seconds": 117
+ },
+ "cost_usd": 0.613136,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 939.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 280.0,
+   "sales_growth_latest_quarter": 0.4285714285714286,
+   "opm_pct": 33.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 742
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857010",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106798583",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848772",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-21",
+    "title": "Investor presentation",
+    "doc_id": "106786668",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulation 2015.'.",
+    "doc_id": "106764357",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulation, 2015'.",
+    "doc_id": "106764377",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Update on Intimation under Regulation 8(2) of the Securities and Exchange Board of India(Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106767716",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Symbiotec Pharmalab Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106786555",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 21, 2026.",
+    "doc_id": "106786649",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Investor Release of Financial Results for the 1st Quarter ended June 30, 2026\".",
+    "doc_id": "106786675",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR)-Symbiotec Pharmalab Limited Receives Establishment Inspection Report (\"EIR\") From U.S. FDA for Its Manufacturing Facility In Pithampur ('SEZ') With VAI Classification",
+    "doc_id": "106799558",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803757",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Symbiotec's wholly owned subsidiary Knovea Pharmaceutical enters into strategiccommercialization agreement with a leading global pharmaceutical company forDual Chamber Vial ('DCV') products in the U.S.",
+    "doc_id": "106803771",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Symbiotec Pharmalab Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848711",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Investor Release being issued by the Company for the Quarter and half year ended September 30, 2026\".",
+    "doc_id": "106848777",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates ((Symbiotec Signs 10-Year Take-Or-Pay Agreement To Manufacture Fermentation-Based Alternative Protein For EU Innovator))",
+    "doc_id": "106849337",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates regarding 'Intimation regarding change in Corporate Identification Number and Listing Status of the Company'.",
+    "doc_id": "106863332",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates (Receipt of Order)",
+    "doc_id": "106879532",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Symbiotec Pharmalab makes steroid and hormone active pharmaceutical ingredients (APIs) such as progesterone, hydrocortisone, testosterone, dexamethasone and methylprednisolone. It sells them to more than 200 drug makers, innovators and generic companies, in over 40 countries. Exports were 67% of FY26 revenue, with 42% going to regulated markets. The API business made up more than 90% of FY26 revenue of ₹869.1 crore. In Q2 FY27 it was ₹227 crore of the ₹280 crore consolidated revenue (about 81%); the rest was ₹53 crore of milestone income from the new complex-injectables business. Two newer verticals have taken over ₹1,000 crore of capex but produce no product sales yet: dual-chamber-vial injectables run through the subsidiary Knovea, and fermentation-based contract manufacturing (CDMO) at Ujjain, which includes a biologics plant.",
+  "new": [
+   {
+    "name": "Dual-chamber vial (DCV) complex injectables, licensed to a global pharma company for the US",
+    "kind": "business_line",
+    "what": "This is a forward integration from APIs into finished injectable products. It uses a dual-chamber vial that holds the drug and its diluent in one sealed device. On 30 September 2026 the subsidiary Knovea signed a definitive agreement with a leading global pharma company. The partner gets exclusive US distribution of two DCV products; Symbiotec develops, files, manufactures and supplies them. The first ANDA was filed in September 2026 and accepted without refusal-to-receive, and the second is due in Q4 FY27. The deal pays development and regulatory milestones, then product supply revenue, then a share of the partner's profit.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "DCV facility at Mhow commissioned in 2025; US licensing agreement signed 30 September 2026; first ANDA filed September 2026",
+    "numbers": {
+     "revenue_cr": 53,
+     "revenue_period": "Q2 FY27 (milestone revenue)",
+     "share_of_sales_pct": 18.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 357,
+     "target": "Commercialisation expected in FY27-28; ANDA approval and FDA inspection likely in late calendar 2027; milestones 'not necessarily linear quarter-to-quarter, but definitely linear year-on-year'",
+     "market": "The two products together have a US addressable market of around USD 300 million every year"
+    },
+    "numbers_note": "₹53 crore is 18.9% of Q2 FY27 revenue of ₹280 crore and about 5.6% of trailing-four-quarter sales of ₹939 crore. Capex of ₹357 crore is gross capex as of 30 Sep 2026; ₹377 crore is estimated by end FY27. The USD 300 million market is about ₹2,550 crore at an assumed ₹85 per US$, which the documents do not state. The prior year had about ₹33 crore of milestone revenue in Q4 FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Milestone income of ₹53 crore in one quarter is already about 5.6% of ₹939 crore trailing sales. Management says more milestones follow in the remaining quarters and at similar yearly intensity next year. Product supply and profit share should start from FY28, but no value is given for them, so a higher band cannot be supported from the documents.",
+    "earnings_effect": "Higher margin than the API business, which runs at about 30% EBITDA. Management cites industry gross margins above 70% and EBITDA margins above 35% for this space. The Q2 milestone income lifted consolidated EBITDA margin to 32.7% from 25.7%. New-business opex (₹57 crore in H1, including ANDA fees) and depreciation (₹24 crore in H1) are still a drag.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During this quarter, we invoiced the completed milestones and received INR53 crores, and this has been recognized as revenue in Q2, and the balance is expected to be recognized in subsequent quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is worth emphasizing here that these payments relate to just two products and only for the US market where these two products together are having an addressable market of around USD300 million every year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Usually, this industry trend is higher than 70% as gross margins and higher than 35% as EBITDA margins."
+     }
+    ],
+    "watch": "Several things are unproven: no ANDA is approved yet, the FDA pre-approval inspection is pending, milestone income is lumpy, and the product enters a market where innovators hold most of the share."
+   },
+   {
+    "name": "Fermentation CDMO for biomanufacturing at Ujjain (US alternative-protein customer)",
+    "kind": "business_line",
+    "what": "Symbiotec has built a 400 KL large-scale fermentation site at Ujjain. It sells fermentation capacity and scale-up know-how to synthetic-biology companies. It holds a 10-year take-or-pay contract with a US alternative-protein company. Downstream capability is being finished, regulatory approvals are in place, and commercial manufacturing is expected in Q1 FY28. Management says it is in advanced talks with about four more biomanufacturing customers.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Ujjain 400 KL facility commissioned in 2025; US 10-year take-or-pay contract in place before listing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 492,
+     "target": "Commercial manufacturing for the US customer in Q1 FY28; each contract is 'multi-million dollars of an opportunity coming from phase 0 itself'",
+     "market": "Management cites McKinsey and BCG estimates of over a billion litres of fermentation capacity needed in the next decade"
+    },
+    "numbers_note": "₹492 crore is gross capex as of 30 Sep 2026 for 'CDMO Services (400 kl + 14kl)'; ₹584 crore is estimated by end FY27. Both figures include the 14 KL biologics plant. An analyst suggested USD 7-8 million a year for the US contract, but management did not confirm the figure, so it is not used.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management sizes each Phase 0 contract on the existing 400 KL only as 'multi-million dollars'. That is likely a low single-digit share of ₹939 crore sales. Management also says asset turns on the more than ₹500 crore fermentation capex should eventually exceed 1x, but gives no timing.",
+    "earnings_effect": "Management targets at least 30% ROCE, 30-40% EBITDA margins and 70-80% gross margins. For now the business is in an investment phase: new-business opex was about ₹23 crore and depreciation about ₹11-12 crore a quarter in Q1 FY27, with no revenue to offset them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already have the regulatory approvals in place, and this should start commercial manufacturing in Q1 of FY28."
+     },
+     {
+      "doc": "T2",
+      "quote": "All I can tell you at the high level, each of this contract is multi-million dollars of an opportunity coming from phase 0 itself, which is essentially our own existing 400 kL facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect nothing less than 30% to 40% EBITDA margins."
+     }
+    ],
+    "watch": "Revenue depends on the financial survival of alternative-protein start-ups, a sector an analyst noted has seen many failures and bankruptcies."
+   },
+   {
+    "name": "European alternative-protein 10-year take-or-pay contract and 750 KL Phase 1 expansion",
+    "kind": "order",
+    "what": "On 6 November 2026 Symbiotec signed a 10-year take-or-pay CDMO agreement with a European alternative-protein innovator. Management says the innovator is half-owned by two European multinationals. Phase 0 runs on the existing 100 KL fermenters from late FY27. Phase 1 needs a new 750 KL plant, raised from the 600 KL stated in September, which takes 12-15 months to build. A later Phase 2 goes above a million litres. All of this capacity is exclusive to this customer.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Term sheet signed by September 2026; definitive agreement signed 6 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Phase 1 toll fees of 'a few tens of millions of dollars'; '28-'29 will be the best year for these toll fees",
+     "market": null
+    },
+    "numbers_note": "₹1,000 crore is management's rough total project cost through Phase 2. A significant part of it is to be funded by the customer, and the split is not disclosed. The toll fees exclude pass-through raw material. 'Few tens of millions of dollars' is not a precise figure: at least USD 20 million would be about ₹170 crore at an assumed ₹85 per US$, a rate the documents do not state.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects Phase 1 toll fees of 'a few tens of millions of dollars' from FY28-29. Even USD 20 million (about ₹170 crore at ₹85/US$) is about 18% of ₹939 crore trailing sales. Phase 2 would come on top.",
+    "earnings_effect": "Management targets the same CDMO profile of 30-40% EBITDA margin and at least 30% ROCE. Raw materials are a pass-through, so margins are on toll fees. Heavy capex comes first, part of it customer-funded, within corporate capex of ₹200-300 crore a year. Phase 0 revenue is described as not significant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But I think '28-'29 will be the best year when we will see these few tens of millions of dollars of toll fees sitting in our P&L."
+     },
+     {
+      "doc": "T1",
+      "quote": "This should cost us roughly around INR1,000 crores. But a significant part of the investment would be coming from the customer."
+     },
+     {
+      "doc": "T1",
+      "quote": "All I can say that we have a legally binding take-or-pay 10-year agreement on multi-million liter fermentation capacity with this customer for this product."
+     }
+    ],
+    "watch": "The 750 KL plant still has to be built in 12-15 months, Indian regulatory approvals are in progress, and an analyst noted the customer had a term sheet with another manufacturer."
+   },
+   {
+    "name": "Biologics drug-substance plant (insulin, then GLP-1/insulin analogues)",
+    "kind": "capacity",
+    "what": "Symbiotec has built a 14 KL microbial-fermentation biologics plant at Ujjain. It will make insulin drug substance under a 5-year take-or-pay contract with an Indian partner. Validation batches are due in Q4 FY27, and sales are expected around mid-FY28 after DCGI approval. Only about 50% of capacity has been given to this customer; the rest is kept for GLP-1 (semaglutide) and insulin analogues. Management notes the launch has slipped a couple of months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "14 KL facility built 2026; commissioning expected Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "Sales revenues to commence mid FY28 post regulatory approvals",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as 'little over INR100 crores'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or capacity output figure is given for the insulin contract or the GLP-1 plans.",
+    "earnings_effect": "Not stated specifically. Management says it does not differentiate CDMO margins and expects at least 30-40% EBITDA across new businesses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is little over INR100 crores as capex, and the delays, primarily because of the project delay by a couple of months."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have technically only given around 50% of our capacities to this customer, though they can occupy 100% of the capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, of course, biologics is more around the insulin, and we are getting into the semaglutide part with the GLP-1."
+     }
+    ],
+    "watch": "This is the company's first biologics plant. The timeline has already slipped from Q1 to mid-FY28, and DCGI approval is still needed."
+   },
+   {
+    "name": "Vegan vitamin D3",
+    "kind": "product",
+    "what": "A plant to make vegan vitamin D3 by Symbiotec's own process is under construction. Completion and qualification are targeted by end FY27. Sales to nutraceutical and veterinary buyers are expected from early FY28, and pharma-grade sales would follow about a year later. Pricing strategy, premium or competing with animal-derived D3, is undecided.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plant under construction in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue stream starting next fiscal year for nutra and non-pharma",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or market figure for vegan D3.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This plant is under construction and we are likely to finish this plant and its qualification by the end of this fiscal year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And our technology breakthrough that we have allows us to even compete at the current animal D3 pricing."
+     }
+    ],
+    "watch": "Pricing and market positioning are undecided, and pharma-grade qualification is at least a year further out."
+   },
+   {
+    "name": "Classical fermentation APIs (antibiotics, antifungals)",
+    "kind": "product",
+    "what": "Symbiotec has started making classical fermentation-based APIs, such as products like vancomycin, fungins and daptomycin, in existing Pithampur SEZ capacity. Two products are already sold in India, and their DMFs and CEPs are being filed. Six more are developed but not yet validated. Over time the company hopes to make proprietary products through synthetic-biology tie-ups.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Two products commercialised for India by FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Portfolio of half a dozen to a dozen products; 2-3 years to regulated markets",
+     "market": null
+    },
+    "numbers_note": "Revenue from these products is included in API revenue and not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is disclosed, and the products use existing capacity.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "2 already that we have commercialized, at least for the Indian market, and more to come."
+     },
+     {
+      "doc": "T1",
+      "quote": "This will also take us 2 years to 3 years before we are in the regulated markets, before we also hit this synthetic biology-based our proprietary products."
+     }
+    ],
+    "watch": "These are generic products in crowded markets until a synthetic-biology breakthrough arrives, and management says that has not yet happened."
+   },
+   {
+    "name": "Dual-chamber bags and syringes; testosterone injectable CDMO",
+    "kind": "product",
+    "what": "Symbiotec plans to extend the dual-chamber platform into bags for critical care, where proof of concept is established, and into syringes. It is also exploring testosterone injectable CDMO. Management is holding back capex until DCV sales begin, and says a decision may come in a quarter or two.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Proof of concept for dual-chamber bag stated in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, partner or revenue figures are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So you can imagine that we are ready with the concept for dual-chamber bags and concept for dual-chamber syringes, but we are not launching it yet."
+     }
+    ],
+    "watch": "No capex has been committed and no partner has been signed, so these remain options rather than businesses."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "10-year take-or-pay CDMO agreement to manufacture a fermentation-based alternative protein at Ujjain. It covers Phase 0 on the existing 100 KL fermenters, then a 750 KL Phase 1 and a Phase 2 above a million litres.",
+    "customer": "European alternative-protein innovator (name not disclosed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "All I can say that we have a legally binding take-or-pay 10-year agreement on multi-million liter fermentation capacity with this customer for this product."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Long-term US agreement for two dual-chamber-vial injectable products. It pays development and regulatory milestones, product supply revenue and a profit share; ₹53 crore of milestones was recognised in Q2 FY27.",
+    "customer": "Leading global multinational pharmaceutical company (name not disclosed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Building on this very unique differentiated platform, on 30th September we signed a long-term agreement for the US market with a leading global company for 2 complex injectable products using our DCV, the dual-chamber platform."
+   },
+   {
+    "date": null,
+    "what": "10-year take-or-pay fermentation CDMO contract for an alternative protein. Commercial batches are expected in Q1 FY28.",
+    "customer": "US-based alternative-protein company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Just to remind you, we have a 10-year take-or-pay contract with a US-based alternate protein company."
+   },
+   {
+    "date": null,
+    "what": "5-year take-or-pay contract to supply insulin drug substance from the new 14 KL biologics plant.",
+    "customer": "Indian partner (name not disclosed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And further, let me also update you that we already have a 5-year take-or-pay contract for insulin drug substance, which is part of our biologics range, and we expect this to be commissioned in Q4 of this fiscal year FY27."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-30",
+    "kind": "licence",
+    "with": "Leading global multinational pharmaceutical company (undisclosed)",
+    "what": "Exclusive US commercialisation and distribution of two DCV injectables developed and manufactured by the subsidiary Knovea",
+    "opens": "US finished-dosage injectables market with milestone, supply and profit-share income",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Under this agreement, Symbiotec will be responsible for development, regulatory submissions, manufacturing, and supply, while our partners will handle commercialization and distribution in the US market to begin with."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "European alternative-protein innovator, said to be 50% owned by two European MNCs",
+    "what": "10-year take-or-pay CDMO agreement with customer co-funding of capex",
+    "opens": "Large-scale biomanufacturing contract manufacturing and a multi-phase capacity build-out at Ujjain",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And so 50% of the ownership of this innovation company is with these MNCs of Europe and 50% with the venture capital."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Synthetic-biology contract researchers in Europe and the USA (unnamed)",
+    "what": "Research tie-ups aimed at proprietary fermentation-based APIs",
+    "opens": "Possible differentiated, proprietary classical-fermentation products",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We may be around the corner because as I have explained earlier, we have a serious tie-up with couple of Synbio, which is synthetic biology contract researchers in Europe and USA."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Continuing price pressure across APIs, including steroid hormones",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Right now the price pressure on the APIs across the verticals, not just steroidal hormone, it continues to play, and it and then we also feel the same pressure."
+   },
+   {
+    "condition": "Higher solvent and logistics costs linked to the Iran war, which management says cost about 2-3% of gross margin",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Of course, in recent times, because of the solvents increase, this Iran war, and because of all these reasons, the logistic cost and some of the solvent cost has gone up."
+   },
+   {
+    "condition": "Shortage of large-scale fermentation capacity and capability for synthetic-biology companies",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Given the supply gap and scarcity of capability to operate large-scale fermenters, we are very well placed to be a preferred partner for many of them."
+   },
+   {
+    "condition": "Strong demand for insulin drug substance",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because though it is possible for me to go and sign up 100% of our available capacity with a single customer because insulin demand has gone over the roof."
+   },
+   {
+    "condition": "Many alternative-protein start-ups have failed, a risk to CDMO customers (raised by an analyst; management called it a valid concern)",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And also the second thought is that when I look at global alternative protein companies, majority of them have not done well and, they have failed on maybe even gone bankrupt."
+   }
+  ],
+  "summary": "Symbiotec is still essentially a steroid and hormone API maker, with more than 90% of FY26 revenue of ₹869 crore from APIs. Two genuinely new businesses now come on top, backed by over ₹1,000 crore of capex. The first is dual-chamber-vial injectables, licensed in September 2026 to a global pharma company for the US. It has already produced ₹53 crore of milestone revenue in Q2 FY27, about 19% of the quarter and about 6% of trailing sales of ₹939 crore. Product sales are expected from FY28 if ANDA approval comes in late calendar 2027. The second is fermentation contract manufacturing at Ujjain. It has 10-year take-or-pay contracts with a US and a European alternative-protein company, the European one signed in November 2026. Management expects 'a few tens of millions of dollars' of European toll fees from FY28-29, which could be roughly 10-25% of today's sales. That needs a new 750 KL plant costing part of about ₹1,000 crore, much of it customer-funded. A 14 KL insulin and GLP-1 biologics plant, vegan vitamin D3 and classical fermentation APIs are smaller, earlier-stage additions. Management targets 30-40% EBITDA margins in the new businesses, above the roughly 30% API margin. For now they carry about ₹57 crore of opex and ₹24 crore of depreciation a half-year, offset only by lumpy milestones. Still unproven: ANDA approvals, building and filling the new fermentation plants on time, and the durability of start-up alternative-protein customers.",
+  "nothing_new_because": null
+ }
+}

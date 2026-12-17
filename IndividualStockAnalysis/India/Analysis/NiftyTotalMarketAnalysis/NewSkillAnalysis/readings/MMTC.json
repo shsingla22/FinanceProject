@@ -1,0 +1,409 @@
+{
+ "symbol": "MMTC",
+ "stamp": "47bcd2c6c8608d138b333208936ae22d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:13",
+ "usage": {
+  "input": 105599,
+  "output": 1707,
+  "seconds": 16
+ },
+ "cost_usd": 0.456536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3.0,
+   "sales_prev_ttm_cr": 2.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1.0,
+   "sales_growth_latest_quarter": 0.0,
+   "opm_pct": -1541.0,
+   "industry": "Trading & Distributors",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 625
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — receipt of request for re-lodgement of transfer requests of physical shares as per SEBI circular no. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated 2nd July, 2025",
+    "doc_id": "106434760",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — MMTC Limited has submitted to the Exchange the Unaudited Standalone and Consolidated financial results for the period ended September 30, 2025.",
+    "doc_id": "106441994",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — MMTC Limited intimates the exchange about the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended 30.09.2025.",
+    "doc_id": "106442006",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'MMTC Limited Has Informed The Exchange About Receipt Of Request For Re-Lodgement Of Transfer Requests Of Physical Shares As Per SEBI Circular No. SEBI/HO/MIRSD/MIRSD-Pod/P/CIR/2025/97 Dated 2Nd July, 2025'.",
+    "doc_id": "106464939",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Clarification on Spurt in Volume",
+    "doc_id": "106466021",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — Appointment of Shri AKM Kashyap as Non- official Government Nominee Director of the company w.e.f. December 16, 2025.",
+    "doc_id": "106469361",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'MMTC Limited Informs The Exchange About Receipt Of Request For Re-Lodgement Of Transfer Requests Of Physical Shares As Per SEBI Circular No. SEBI/HO/MIRSD/MIRSD-Pod/P/CIR/2025/97 Dated 2nd July, 2025'.",
+    "doc_id": "106491295",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Appointment — Appointment of Mr Asit Gopal as Non- Executive Government Nominee Director of the company w.e.f. January 27, 2026.",
+    "doc_id": "106508133",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'MMTC Limited intimates the exchange about Board Meeting to be held on 12.02.2026'.",
+    "doc_id": "106517383",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on February 12, 2026.",
+    "doc_id": "106531825",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — MMTC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531843",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — Appointment of Shri Jatinderjit Singh Mann as Executive Director (Marketing) of the company w.e.f. February 12, 2026.",
+    "doc_id": "106531958",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'MMTC Limited informs the Exchange about receipt of NIL requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026.'.",
+    "doc_id": "106555873",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — MMTC Limited informs the Exchange about receipt of NIL requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026.",
+    "doc_id": "106581908",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Cessation — tenure completion of Shri Dinesh Dubey as Non- Executive Independent Director of the company w.e.f. April 24, 2026. Extension order of his directorship from Ministry is yet to be received.",
+    "doc_id": "106599232",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — expiry of tenure of Shri Nitin Kumar Yadav, CMD (Addl. Charge), on the Board of MMTC Limited w.e.f. 28.04.2026.",
+    "doc_id": "106602223",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Cessation — Cessation of Mr Asit Gopal (SS&FA), Non- Executive Govt. Nominee Director of the company w.e.f. April 28, 2026, as per the order duly received from the Ministry on 29.04.2026.",
+    "doc_id": "106604084",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'MMTC Limited informs the Exchange about receipt of NIL requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026.'.",
+    "doc_id": "106611314",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Appointment — Appointment of Ms Nigar Fatima Husain as Non- Executive Non Official Govt. Nominee Director on the Board of the company w.e.f. May 07, 2026",
+    "doc_id": "106616619",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106648072",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Outcome of Board Meeting — MMTC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106650332",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Cessation — Cessation of MS. S. MEENAKSHI as Non- Executive Independent Director on the Board of the company w.e.f. Jun 08, 2026.",
+    "doc_id": "106657473",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Cessation — Cessation of Mr Srinivas Rao Maddi as Non- Executive Independent Director of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106658467",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Cessation — Cessation of Ms Anoopa S. Nair as Director (Finance) of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106658468",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'MMTC Limited has informed the Exchange regarding 'MMTC Limited informs the Exchange about receipt of NIL requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026' for May 2026",
+    "doc_id": "106659568",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Submission of Statement on Impact of Audit Qualification for the financial year ended 31.03.2026.",
+    "doc_id": "106664488",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — the Notice To Equity Shareholders Of The Company Regarding Transfer Of Equity Shares Of The Company To Investor Education And Protection Fund (IEPF) Account, published on Friday & Saturday, 19th and 20th June respectively. Corrigendum to the Notice published is also attached herewith.",
+    "doc_id": "106669599",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — receipt of 458 requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026.",
+    "doc_id": "106687517",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Shri Nabarun Nayak as Non- Executive Independent Director of the company w.e.f. August 02, 2026.",
+    "doc_id": "106721527",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Shri Kundan Kumar Mishra as Executive Director Finance of the company w.e.f. August 03, 2026.",
+    "doc_id": "106730955",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Shri Kundan Kumar Mishra as Executive Director Finance of the company w.e.f. August 03, 2026.",
+    "doc_id": "106731029",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Re-Lodgement Requests'.",
+    "doc_id": "106736137",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — MMTC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737624",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Statement on Impact of Audit Qualification (Standalone & Consolidated) for the quarter ended 30 June 2026",
+    "doc_id": "106737676",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — clarification pertaining to Regulations 17(1), 18(1), 19(1)/19(2), 20(2)/(2A) & 21(2) of SEBI (LODR) Regulations,2015",
+    "doc_id": "106762219",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'MMTC Limited has informed the Exchange regarding the receipt of 458 requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026' for August 2026'.",
+    "doc_id": "106774409",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Summary of Proceedings of 63rd AGM held on Thursday, 17.09.2026 at 11:00 A.M.",
+    "doc_id": "106783312",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — the receipt of 458 requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026' for September 2026.",
+    "doc_id": "106809502",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — MMTC Limited intimates the Stock Exchange regarding 492nd Board meeting to be held on 10.11.2026 at 1230 hrs.",
+    "doc_id": "106840027",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — ''MMTC Limited has informed the Exchange regarding the receipt of NIL requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026' for October 2026''.",
+    "doc_id": "106849598",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — MMTC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854421",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'MMTC Limited has informed the Exchange regarding the receipt of NIL requests for Re-Lodgment of Transfer requests of Physical Shares as per SEBI Circular No. HO/38/13/11 (2) 2026-MIRSD-POD/I/3750/2026 dated January 30, 2026' for November 2026'.",
+    "doc_id": "106881133",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MMTC Ltd. is a government-controlled company (the President of India holds 89.93% of its shares) that was once India's largest trading house in minerals, metals and precious metals. It has carried on no trading business since April 2022, on the direction of the Ministry of Commerce & Industry. Its only operating revenue now comes from a 15 MW wind farm at Gajendragad in Karnataka. The BRSR puts wind energy at 99.50% of turnover, and revenue from operations was ₹3.41 crore in 2025-26 against ₹2.69 crore in 2024-25. Profits come mainly from interest on funds received from the divestment of NINL, profit on sale of investment, and dividends from its 26% joint venture MMTC-PAMP India. Profit after tax was ₹212.07 crore in 2025-26, helped by a large exceptional item.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The government's stated view is that MMTC is no longer needed as a central canalising agency. A formal decision on closing the company is awaited, so there is no route back to trading.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The Government is of the view that there is no requirement of MMTC as a central canalizing agency and that relevant Ministry/Departments can do trading through their own PSUs/other agencies."
+   },
+   {
+    "condition": "The power purchase agreement for the wind farm, which is the company's only source of operating revenue, expires in March 2027. Renewal is being sought but has not been secured.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Power Purchase Agreement with HESCOM is expiring in March’2027 and accordingly, Company is also exploring possibilities for running the project for another 5-10 Years and making eﬀorts for obtaining approval for renewal of Purchase Power Agreement with HESCOM."
+   }
+  ],
+  "summary": "Nothing at MMTC qualifies as new. The company has been non-operating since April 2022 by government direction, and its operating sales of about ₹3 crore a year come entirely from an 18-year-old wind farm whose power purchase agreement ends in March 2027. Earnings depend on other income: interest on NINL divestment proceeds (₹437.51 crore received on 04.07.2025), dividends from the 26% MMTC-PAMP joint venture, and exceptional items. These are not an operating business that can grow. The few forward-looking steps in the documents are small and not yet achieved. They are renewing the wind power agreement, renting out surplus office space, and seeking court permission to lease the properties held by the Delhi High Court in the Anglo Coal case. Meanwhile, the government says the company is not required, and a formal closure decision is awaited. There are no orders, order book, new partnerships or acquisitions in the last year. The filings consist of director changes, routine share-transfer intimations, results and governance non-compliance notices.",
+  "nothing_new_because": "MMTC has stopped all trading on government direction and is awaiting a decision on closure, so it has no new business, product, order or partnership; its only operating income is an existing wind farm."
+ }
+}

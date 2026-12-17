@@ -1,0 +1,723 @@
+{
+ "symbol": "KWIL",
+ "stamp": "40fec2a4dde76b1dffe1fa9d151815d4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:07:50",
+ "usage": {
+  "input": 94607,
+  "output": 9926,
+  "seconds": 80
+ },
+ "cost_usd": 0.576948,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2051.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 464.0,
+   "sales_growth_latest_quarter": 0.44099378881987583,
+   "opm_pct": 5.0,
+   "industry": "Dairy Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 592
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Open Offer — Kotak Investment Banking has submitted to the Exchange a copy of Public Announcement Under Regulations 3(1) and 4 Read with Regulations 13,14 And 15(1) of the Securities And Exchange Board of India ( Substantial Acquisition of Shares and Takeovers) Regulations,2011, As Amended for the Attentions of the Public Shareholders of Kwality walls (India) Limited Target Company .",
+    "doc_id": "106536239",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — Press Release - Listing of Company's shares on BSE and NSE",
+    "doc_id": "106536530",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Materiality Policy - List of Authorised Persons'.",
+    "doc_id": "106537025",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation Under Regulation 8(2) of The SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106537048",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation Under Regulation 7 and 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106537073",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation Under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Public Announcement by Magnum'.",
+    "doc_id": "106537119",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 20, 2026.",
+    "doc_id": "106541207",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Appointment — Appointment as the Secretarial Auditors of the company for a period of five years",
+    "doc_id": "106541228",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Intimation Under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Detailed Public Statement by Magnum",
+    "doc_id": "106541379",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has submitted to the Exchange a copy of Detailed public statement in terms of Regulation 3(1) and 4 Read with Regulations 13(4), 14(3), 15(2) and other applicable Regulations, of the securities and Exchange Board of India (SAST) Regulations, 2011 as amended, to the public shareholders of the company.",
+    "doc_id": "106541346",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Intimation Under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Draft Letter of Offer by Magnum",
+    "doc_id": "106546829",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on 6th March, 2026",
+    "doc_id": "106551754",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"Press Release - Unaudited Financial Results for the quarter ended 31st December, 2025 and for the period 10th January, 2025 to 31st December, 2025 \".",
+    "doc_id": "106552057",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on March 30, 2026.",
+    "doc_id": "106574959",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Cessation — Resignation of Mr Ritesh Tiwari as Non- Executive Director of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574978",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr Abhijit Bhattacharya as Non- Executive and Non- Independent Director of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574979",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr Abhijit Bhattacharya as Chairperson of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574980",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr Tahir Toloy Tanridagli as Non- Executive and Non-Independent Director of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574983",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — Disclosure under Regulation 31A(10)(ii) of SEBI LODR Regulations 2015'.",
+    "doc_id": "106574986",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Press Release by The Magnum Ice Cream Company'.",
+    "doc_id": "106575548",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Press Release on the appointment of Mr. Abhijit Bhattacharya and Mr. Tahir Toloy Tanridagli on the Board of the Company\".",
+    "doc_id": "106575635",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has submitted to the Exchange a copy of letter of offer",
+    "doc_id": "106586836",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — Intimation regarding receipt of Letter of Offer issued by Magnum under SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011",
+    "doc_id": "106587086",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — Intimation regarding receipt of Open Offer Opening Advertisement and Corrigendum issued by Magnum under SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011'.",
+    "doc_id": "106597115",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has submitted to the Exchange a copy of offer opening adertisement under Regulation 18(7) of the SEBI (SAST) Regulations, 2011, as amended (SEBI (SAST) Regulations) and corrigendum to the detailed public statement for the attention of the public shareholders of the company.",
+    "doc_id": "106596871",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Response to IiAS and SES Voting Recommendations - Kwality Wall's (India) Limited (Postal Ballot Dated 15th April, 2026",
+    "doc_id": "106616773",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Intimation regarding receipt of Post Open Offer Advertisement issued by Magnum under SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011",
+    "doc_id": "106624610",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — Kotak Mahindra Capital Company Ltd has submitted the Exchange a copy of POST OFFER ADVERTISEMENT UNDER REGULATION 18(12) OF THE SECURITIESAND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES ANDTAKEOVERS) REGULATIONS, 2011, AS AMENDED ( SEBI (SAST) REGULATIONS ) FOR THE ATTENTION OF THE PUBLIC SHAREHOLDERS OF the company",
+    "doc_id": "106624599",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 20th May, 2026",
+    "doc_id": "106631822",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — Appointment of M/s. Walker Chandiok & Co. LLP, as the Statutory Auditors of the Company, subject to approval of the members.",
+    "doc_id": "106631894",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Cessation of Ms. Sanghamitra Das as Senior Management Personnel of the Company",
+    "doc_id": "106651834",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 29, 2026.",
+    "doc_id": "106680224",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Cessation — Cessation of Mr. Rohit Jhunjhunwala as Senior Management Personnel of the Company, with effect from 1st July, 2026, consequent to his assuming a new leadership role",
+    "doc_id": "106680228",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Ms. Dimple Lalwani as Other of the company w.e.f. July 01, 2026.",
+    "doc_id": "106680229",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — Press Release",
+    "doc_id": "106687413",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 14th August, 2026 to approve Unaudited Financial Results for the Quarter ended Jun 30, 2026.",
+    "doc_id": "106745641",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — Press Release on Unaudited Financial Results for the quarter ended 30th June, 2026",
+    "doc_id": "106745683",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 30th October, 2026 - Change In Board",
+    "doc_id": "106837554",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — Appointment of Mr. Tahir Toloy Tanridagli as MD & CEO effective 1st November, 2026 and Ms. Ansu Archana as Head Supply Chain, India and Senior Management Personnel effective 1st November, 2026",
+    "doc_id": "106837558",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106837559",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 6th November, 2026",
+    "doc_id": "106851364",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — Press Release on Unaudited Financial Results for the quarter and half year ended 30th September, 2026",
+    "doc_id": "106851749",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Letter to the Shareholders - Annual Report for FY 2025-26",
+    "doc_id": "106862785",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change in the Corporate Office Address of Registrar to an Issue and Share Transfer Agent (RTA) of the Company i.e. KFIN Technologies Limited",
+    "doc_id": "106875645",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — MD & CEO Presentation at the 1St AGM of the Company",
+    "doc_id": "106883588",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Chairperson's Speech at the 1st Annual General Meeting of the Company",
+    "doc_id": "106883726",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "News Verification — The Exchange has sought clarification from Kwality Wall's (India) Limited with respect to recent news item captioned Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months What lies ahead?. The response from the Company is awaited.",
+    "doc_id": "106884946",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Outcome of remote e-voting and e-voting at the 1st Annual General Meeting of the Company held on 10th December, 2026",
+    "doc_id": "106885356",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "News Verification — The Exchange has sought clarification from Kwality Wall's (India) Limited with respect to recent news item captioned Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months What lies ahead?. The response from the Company is attached.",
+    "doc_id": "106885848",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kwality Wall’s (India) Limited makes, markets and distributes ice cream across India. Its brands include Kwality Wall’s, Magnum, Cornetto, Feast and Twister. It sells impulse formats (cones, sticks, cups) and in-home formats (tubs, party packs) to more than 200,000 outlets through over 500 distributors, about 220,000 freezer cabinets, and modern trade and quick commerce platforms. Ice cream is its only reported segment and all revenue comes from India. Revenue was ₹22,453 million (₹2,245 crore) for its first, restated reporting period, 10 January 2025 to 31 March 2026. Trailing four-quarter sales to September 2026 were ₹2,051 crore. The company was demerged from Hindustan Unilever on 1 December 2025, listed on 16 February 2026, and became a subsidiary of The Magnum Ice Cream Company (TMICC) on 30 March 2026.",
+  "new": [
+   {
+    "name": "Royalty holiday under new IP licence with Magnum IP Holdings",
+    "kind": "partnership",
+    "what": "The company licenses its brands and technology. Under the earlier trademark and technology agreement with Unilever IP Holdings it paid a royalty of 5% of turnover a year. After the year closed, it signed a three-year Intellectual Property Agreement with Magnum IP Holdings B.V. The royalty is 0% from 1 October 2025 through FY 2026-27, then 1% of turnover in FY 2027-28 and FY 2028-29. Management says the saving will go into brands, distribution, innovation and capabilities.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Agreement entered after 31 March 2026; the rate applies from 1 October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "0% royalty to 31 March 2027; 1% of turnover for each of FY 2027-28 and FY 2028-29",
+     "market": null
+    },
+    "numbers_note": "The previous agreement charged 5% p.a. of turnover. The documents give no rupee value for the saving.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This changes costs, not sales. The royalty falls from 5% of turnover to 0% through FY 2026-27 and to 1% for the two years after that.",
+    "earnings_effect": "The cost cut is equal to up to 5% of turnover against the old rate. Management says it will redirect this money to brand building, distribution, innovation and capability development rather than letting it fall entirely to profit.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The royalty rate has been set at 0% for the period from 1st October, 2025 to 31st March, 2026 and for FY 2026-27"
+     },
+     {
+      "doc": "R1",
+      "quote": "Subsequently a three-year Intellectual Property Agreement has been entered with Magnum IP Holdings B.V. for the use of trademarks, technology and other intellectual property rights in connection with the sale of licensed products in India."
+     },
+     {
+      "doc": "R1",
+      "quote": "5% p.a. of turnover"
+     }
+    ],
+    "watch": "The holiday is temporary, a 1% royalty returns from FY 2027-28, and the saving may be spent on reinvestment rather than lifting margins."
+   },
+   {
+    "name": "TMICC parentage: access to global brands, R&D and platforms",
+    "kind": "partnership",
+    "what": "The Magnum Ice Cream Company bought Unilever’s 61.90% stake on 30 March 2026. After the open offer it held 61.91%. As a subsidiary of what the documents call the world’s largest ice cream company, the company says it gains access to TMICC’s global brand portfolio, innovation platforms, technology and playbooks. It also says it is moving its IT systems from Unilever onto TMICC’s platforms.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "30 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The open offer price was ₹21.33 per share; only 1,42,126 shares were tendered. No sales figure is given for TMICC-derived products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe access to TMICC’s capabilities but give no revenue, target or pipeline figure for products sourced from TMICC.",
+    "earnings_effect": "Not stated, beyond the royalty moratorium and transition costs. Exceptional items of ₹1,139 million (₹113.9 crore) hit the first period's result.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "KWIL is now a subsidiary of the world’s largest ice cream company and benefits from access to global category expertise, innovation capabilities, product development platforms, advanced technologies and international best practices across the ice cream value chain."
+     },
+     {
+      "doc": "F019",
+      "quote": "On 30th March, 2026, the Incoming Promoter acquired the Sale Shares from the Outgoing Promoters in accordance with the SPA and other applicable laws."
+     }
+    ],
+    "watch": "The company still runs on Unilever’s IT under a transitional services agreement until 30 September 2027, and any delay in migration may affect business continuity and internal controls."
+   },
+   {
+    "name": "Portfolio switch to milk-based (dairy) ice cream, including a new in-home dairy range",
+    "kind": "product",
+    "what": "The company is moving its whole portfolio to ice cream made with milk. It has launched a new in-home dairy range covering dairy and lactose-free choices. It says this is more than a recipe change and needs changes in manufacturing and the supply chain, and it has invested in reformulation and readiness.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY 2025-26; 2026 described as the milestone year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the portfolio transitions to ice creams made with milk",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The transition covers the whole portfolio, so it mostly replaces existing sales rather than adding new ones. No incremental sales or cost figure is given.",
+    "earnings_effect": "Investment phase: spending on reformulation, manufacturing capabilities and supply-chain readiness. Effect on margins not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "2026 is a milestone year as the portfolio transitions to ice creams made with milk, clearly putting consumers’ changing preferences at the heart of innovation."
+     },
+     {
+      "doc": "R1",
+      "quote": "This is more than a formulation change and requires corresponding changes in manufacturing and the supply chain."
+     },
+     {
+      "doc": "R1",
+      "quote": "Strengthening the In home portfolio with a new dairy range, addressing evolving consumer preferences across dairy and lactose-free choices."
+     }
+    ],
+    "watch": "Dairy inputs bring exposure to milk price cycles, and whether consumers pay for the switch is unproven."
+   },
+   {
+    "name": "Local manufacturing of Magnum in India",
+    "kind": "capacity",
+    "what": "Magnum was first launched in India through imports. Manufacturing of Magnum has now begun in India, and the company is localising premium products. It pairs localisation with calibrated pricing to widen adoption of the premium segment and improve portfolio realisation.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025, per the brand timeline",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, volume or capacity figure is given for Magnum or for locally made premium products.",
+    "earnings_effect": "Management says premiumisation supports an improved product mix and margin potential. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Localising Magnum Production Capabilities"
+     },
+     {
+      "doc": "R1",
+      "quote": "The localisation of premium products and calibrated pricing strategies are improving accessibility and supporting broader consumer adoption."
+     }
+    ],
+    "watch": "Lower prices to widen adoption could dilute the margin benefit of premium mix."
+   },
+   {
+    "name": "New contract plant in South India and a threefold expansion of logistics capacity",
+    "kind": "capacity",
+    "what": "The company runs six plants: two of its own and four contract manufacturers. A new third-party facility in South India started operating during FY 2025-26. Warehouse and transportation capacity was expanded threefold, and the network is being regionalised to bring production closer to demand.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, output or capital spending figure is given for the new facility.",
+    "earnings_effect": "Management targets operating leverage from better plant utilisation and logistics. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "including a new facility in South India that became operational during the financial year."
+     },
+     {
+      "doc": "R1",
+      "quote": "A threefold expansion of warehouse and transportation capacity enabled higher throughput and improved customer service levels."
+     }
+    ],
+    "watch": "The added capacity only pays off if volumes grow enough to use it."
+   },
+   {
+    "name": "Quick commerce as a growth channel",
+    "kind": "customer_class",
+    "what": "Quick commerce platforms are named as a significant emerging channel, especially for premium and in-home packs in cities. The company worked with these platforms on assortment, availability and visibility, and on digital-first engagement.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; described as current in FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no channel sales split or target for quick commerce.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the Company worked with quick commerce platforms to improve availability and visibility."
+     },
+     {
+      "doc": "R1",
+      "quote": "Quick commerce has improved product availability and convenience, particularly for In home and premium consumption occasions."
+     }
+    ],
+    "watch": "The channel's size and profitability are not disclosed, and general trade remains the main channel."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "The Magnum Ice Cream Company HoldCo 1 Netherlands B.V.",
+    "what": "Acquired Unilever group's 61.90% stake and became promoter. The open offer added 0.01%.",
+    "opens": "Access to TMICC's global brands, R&D, technology platforms and category playbooks.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "On 30th March, 2026, the Incoming Promoter acquired the Sale Shares from the Outgoing Promoters in accordance with the SPA and other applicable laws."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Magnum IP Holdings B.V.",
+    "what": "Three-year licence for trademarks, technology and other IP, with 0% royalty to March 2027 and 1% for FY 2027-28 and FY 2028-29.",
+    "opens": "Continued use of Magnum, Cornetto, Kwality Wall's and other licensed brands at a far lower royalty than the earlier 5% of turnover.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Subsequently a three-year Intellectual Property Agreement has been entered with Magnum IP Holdings B.V. for the use of trademarks, technology and other intellectual property rights in connection with the sale of licensed products in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST on ice cream cut from 18% to 5% from 22 September 2025",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The reduction in GST on ice cream from 18% to 5%, effective 22nd September, 2025, is expected to improve affordability and support category consumption."
+   },
+   {
+    "condition": "Weather: an early monsoon and cooler summer hurt peak-season demand",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "An early monsoon impacted peak-season demand in several markets, while input cost volatility and supply chain constraints required agile and decisive responses."
+   },
+   {
+    "condition": "Volatile commodity and energy prices raising input and logistics costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "volatile commodity and energy prices weighed on input and logistics costs."
+   },
+   {
+    "condition": "Rise of quick commerce and in-home consumption",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "At the same time, quick commerce platforms are emerging as a significant growth channel, particularly in urban markets, expanding access to premium and in-home products through rapid delivery models."
+   },
+   {
+    "condition": "Low per-capita ice cream consumption leaves room for category growth",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Despite strong category growth, India’s per capita ice cream consumption remains low at approximately 0.5 litres per annum, well below levels in several Asian and developed markets."
+   }
+  ],
+  "summary": "What is new here is mostly structural, not a new business line. The company has become a standalone, listed ice cream company owned 61.91% by The Magnum Ice Cream Company. Its most concrete new advantage is a licence change: the royalty to its parent falls from 5% of turnover to 0% through FY 2026-27, then 1% for the two years after. Management intends to reinvest that saving in brands and distribution, so it may not reach profit in full. On the product side, it is switching the whole portfolio to milk-based ice cream, has begun making Magnum in India, opened a new contract plant in South India and is pushing quick commerce. None of these has a stated revenue figure, so their eventual share of sales cannot be sized. The business made a loss of ₹368.8 crore on ₹2,245 crore of revenue in its first restated period, with a -13% operating margin. The latest quarter showed sales of ₹464 crore, up 44.1%, at a 5% operating margin, but the documents do not attribute that growth to any specific new item. A market report of a possible 'Go Zero' acquisition drew an exchange query (F047, F049); the company's response is not in the documents, so it is unconfirmed.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,483 @@
+{
+ "symbol": "RAMRAT",
+ "stamp": "5c3933eed807a21a5dcb9333216e19dc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:17",
+ "usage": {
+  "input": 30397,
+  "output": 11565,
+  "seconds": 90
+ },
+ "cost_usd": 0.352888,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6846.0,
+   "sales_prev_ttm_cr": 3991.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1962.0,
+   "sales_growth_latest_quarter": 0.6870163370593294,
+   "opm_pct": 4.5,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 810
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837154",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719416",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Ram Ratna Wires Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439786",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Bonus — Ram Ratna Wires Limited has informed the Exchange that the Board of Directors at its meeting held on November 12, 2025, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106439813",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press release on the Unaudited (Standalone and Consolidated) Financial Results of the Company for the quarter and half year ended on September 30, 2025\".",
+    "doc_id": "106439965",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Ram Ratna Wires Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524057",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — the Change in KMP and Appointment of SMP.",
+    "doc_id": "106524132",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Iqbal Singh Saggu as Chief Financial Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106524135",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — 'Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (\"SEBI\") (Listing Obligations and Disclosure Requirements Regulations, 2015'.",
+    "doc_id": "106524138",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press release on the Unaudited (Standalone and Consolidated) Financial Results of the Company for the quarter and nine months ended on December 31, 2025\".",
+    "doc_id": "106524197",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed in regards for Global Copper Private Limited (Merged into the Company w.e.f. April 01, 2024)",
+    "doc_id": "106554113",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106554120",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106557497",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Capacity addition — Capacity addition at the existing manufacturing units located at Silvassa, Dadra & Nagar Haveli and Daman & Diu",
+    "doc_id": "106573155",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Ram Ratna Wires Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641709",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106641775",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press release on the Audited (Standalone and Consolidated) Financial Results of the Company for the quarter and year ended on March 31, 2026\".",
+    "doc_id": "106641809",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106694572",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Ram Ratna Wires Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719359",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press release on the unaudited (Standalone and Consolidated) Financial Results of the Company for the quarter ended on June 30, 2026.\".",
+    "doc_id": "106719383",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of Show Cause-cum-Demand Notice under Regulation 30 of the SEBI Listing Regulations.",
+    "doc_id": "106761457",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106834497",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release\".",
+    "doc_id": "106834526",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106834889",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Rescission/termination(s) — the completion of acquisition and termination of Joint Venture Agreement in respect of Epavo Electricals Private Limited.",
+    "doc_id": "106874659",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ram Ratna Wires is a copper conversion company that makes enamelled winding wires and strips and copper tubes and pipes. About 70–75% of its products go to large OEMs (original equipment makers) in transformers, motors, appliances, HVAC and automotive. In Q2 FY27, winding wires and strips (three Silvassa plants) were 74% of revenue and copper tubes and pipes (Jarod/Vadodara and Bhiwadi) were 24%. Exports were 6% of revenue. Sales for the four quarters to September 2026 were ₹6,846 crore, and Q2 FY27 revenue of ₹1,962 crore was up 68.7% year on year. It also owns 64% of Tefabo (wind-tower structures) and, from 30 November 2026, 100% of EPAVO (BLDC motors).",
+  "new": [
+   {
+    "name": "Copper tubes & pipes business (merged Global Copper, new Bhiwadi plant)",
+    "kind": "business_line",
+    "what": "The company has built a second engine in copper tubes for air conditioning, refrigeration, HVAC, plumbing and medical gas. It merged Global Copper (GCPL) into itself, effective April 1, 2024, and started production at a large new plant in Bhiwadi, Rajasthan in 2025, including inner grooved tube (IGT) technology. The segment's share of revenue rose from 14% in Q1 FY26 to 26% in Q1 FY27 and was 24% in Q2 FY27. Management pitches it as substituting the roughly 70% of India's copper tubes that are imported.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Investment in GCPL in 2017; merger effective April 1, 2024; Bhiwadi production began in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 24,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India imports roughly 70% of its copper tubes; 11–11.5 Mn room AC units sold in India in FY26, with 2 tube-intensive units per split AC"
+    },
+    "numbers_note": "Share is 26% in Q1 FY27 (up from 14% in Q1 FY26) and 24% in Q2 FY27, per the presentations. Installed copper tube capacity is 36,000 MTPA (Bhiwadi 24,000, Baroda 12,000), with utilisation stated at ~45%. No rupee revenue figure is given for the segment.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment is already 24–26% of revenue. Its 36,000 MTPA of capacity was stated to be only ~45% utilised, against ~76% for winding wires, so filling the capacity alone could push its share above a quarter of sales.",
+    "earnings_effect": "Not stated for the segment. The company says the shift positions the portfolio 'for long-term growth and profitability'. Consolidated gross margin was 8.9% in Q1 FY27 against 9.8% a year earlier, but the documents do not attribute this to the mix.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Copper Tubes & Pipes share improved significantly from 14% to 26% reflecting strategic diversification, positioning the portfolio for long-term growth and profitability."
+     },
+     {
+      "doc": "P1",
+      "quote": "India imports roughly 70% of its copper tubes — five advantages position Ram Ratna to substitute them"
+     },
+     {
+      "doc": "P2",
+      "quote": "State-of-the-art manufacturing with total installed capacity of 36,000 MTPA"
+     }
+    ],
+    "watch": "Profitability of the tube business is not disclosed, utilisation was only ~45%, UL certification is still in process, and a show-cause notice concerning merged GCPL entities is pending."
+   },
+   {
+    "name": "EPAVO Electricals — BLDC motors, now a wholly owned subsidiary",
+    "kind": "acquisition",
+    "what": "EPAVO makes BLDC (brushless DC) motors for room air conditioners and ceiling fans, plus PMSM motors for HVLS (high-volume, low-speed) fans. It was a 50:50 joint venture with EPACK Durable. On 29 October 2026 the board approved buying EPACK's 50% for ₹15 crore, and completion was filed on 30 November 2026. This moves the company from making wire into making the motors that use it, with 30 lakh motors a year of installed capacity.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "JV established in 2020; 100% ownership from completion filed 30 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 15,
+     "capex_cr": null,
+     "target": "Make EPAVO the preferred supplier of BLDC motors for every application where a motor can be made energy-efficient.",
+     "market": "Global BLDC & high-efficiency motors ~USD 22–25 Bn (2025) to ~USD 38–45 Bn by 2030; India's 11–11.5 Mn room ACs a year imply 22–23 Mn BLDC motors"
+    },
+    "numbers_note": "₹15 crore is the consideration for the 50% stake, implying ₹30 crore for 100%, at ₹6.78 per share against a ₹10 carrying value. The documents give no EPAVO revenue. Market figures are left in US$ as stated (at 85 per US$, USD 22–25 Bn is about ₹1.87–2.13 lakh crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (30 lakh motors per year) but no revenue, price per motor or target, so its size against ₹6,846 crore of sales cannot be judged.",
+    "earnings_effect": "There is a one-time, non-cash loss on investment of ₹7.12 crore (standalone). Consolidated share of joint-venture results was a loss of ₹3.9 crore in FY26, though that line may include other joint ventures. The purchase price below carrying value suggests the business is not yet profitable.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "the Board of Directors of the Company at their meeting held today i.e. on Thursday, October 29, 2026, have considered and approved the acquisition of 2,21,26,000 equity shares of face value of INR 10 each of Epavo, representing 50% of its paid-up equity share capital, from Epack"
+     },
+     {
+      "doc": "P1",
+      "quote": "30 lakh motors/annum installed; >90% localisation in HVLS PMSM motors."
+     },
+     {
+      "doc": "P1",
+      "quote": "One-time, non-cash loss on investment (standalone); no cash impact"
+     }
+    ],
+    "watch": "EPAVO's revenue and losses are undisclosed, and without its JV partner EPACK (an AC contract manufacturer) the company must win AC and fan OEM customers itself."
+   },
+   {
+    "name": "Tefabo — wind turbine tower structures",
+    "kind": "acquisition",
+    "what": "Tefabo makes wind turbine tower internals and structures, with plants in Bengaluru and Vadodara, and supplies almost all major wind OEMs in India. The company bought 60% and raised its stake to 64% effective 1 July 2025. Tefabo is expanding Vadodara from ~40 to ~80 towers a month, diversifying into nacelle parts, and has a demo small wind turbine with a European technology transfer in progress. This is a renewable-energy fabrication business outside copper conversion.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "60% acquisition approved around 2023 per the company timeline; stake raised to 64% effective 1 July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Vadodara phased capacity expansion from ~40 towers/month to ~80 towers/month",
+     "market": "India wind turbine & tower market USD 1.5–1.6 Bn (2025) to USD 2.4–2.5 Bn by 2030; global wind tower market USD 31–32 Bn (2025) to USD 48–50 Bn by 2030"
+    },
+    "numbers_note": "No Tefabo revenue is given. The 'Others' segment, which may include it, was about 1–2% of Q1 revenue. Market figures are left in US$ as stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only tower capacity (~40 per month, Vadodara going to ~80) is given, with no revenue per tower. The 'Others' line was 1–2% of revenue, but the documents do not say this is Tefabo.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Wind turbine tower internals and structures; renewable-energy contract manufacturing supplying almost all major wind OEMs in India, diversifying into nacelle parts."
+     },
+     {
+      "doc": "P2",
+      "quote": "Vadodara, Gujarat — undertaking a phased capacity expansion, increasing capacity from ~40 towers/month to ~80 towers/month"
+     },
+     {
+      "doc": "P2",
+      "quote": "Demo small wind turbine at Chikmagalur; European technology transfer in progress"
+     }
+    ],
+    "watch": "Tefabo's financials are not disclosed, and a contract-fabrication business tied to wind installations may be lumpy and lower margin."
+   },
+   {
+    "name": "Higher-barrier wires: EV magnet wire, CTC conductors, corona-resistant wire",
+    "kind": "product",
+    "what": "The company is pushing its winding-wire range into specification-heavy categories. These are PI Class 240 and rectangular magnet wire for EV traction motors, CTC (continuously transposed) conductors for large power transformers, and corona-resistant wire for inverter, traction and wind motors. Rectangular EV magnet wire is at the OEM development-project stage. These products would move it from commodity gauge toward specified conductor.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Presented as a growth strategy in the Q2 FY27 presentation (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "EV magnet wires: USD 0.62 Bn to USD 1.43 Bn by 2032 (India EV motor market, ~15% a year); CTC: USD 235 Mn to USD 366 Mn by 2031 (global); corona-resistant wire: USD 74 Mn to USD 147 Mn by 2032 (India inverter-duty motor market)"
+    },
+    "numbers_note": "Market figures are in US$ as stated and are for motor and transformer markets, not wire. At 85 per US$: USD 1.43 Bn ≈ ₹12,155 crore, USD 366 Mn ≈ ₹3,111 crore, USD 147 Mn ≈ ₹1,250 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders or capacity for these products, only end-market sizes, so their share of sales cannot be sized.",
+    "earnings_effect": "Not stated, though the company frames these as higher-barrier, specification-heavy categories.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PI Class 240 wires & strips; rectangular EV magnet wire on OEM development projects"
+     },
+     {
+      "doc": "P1",
+      "quote": "Three adjacent, specification-heavy product sectors — each backed by an industry growth curve rather than share gain alone."
+     }
+    ],
+    "watch": "OEM development projects may not convert into volume orders, and no revenue from these products is disclosed."
+   },
+   {
+    "name": "Silvassa winding-wire capacity addition (3,600 MTPA)",
+    "kind": "capacity",
+    "what": "In March 2026 the board approved about ₹86 crore of capex to add 3,600 MT a year of winding-wire capacity, plus process enhancement, at Silvassa. Existing capacity there is about 45,500 MT a year at around 80% utilisation. Commissioning is targeted for March 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 28 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 86,
+     "target": "Within 12 Months i.e. by March, 2027",
+     "market": null
+    },
+    "numbers_note": "F012 gives existing Silvassa capacity as about 45,500 MT/annum. The July presentation gives total installed winding-wire capacity as 54,000 MTPA, so the two figures differ.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "3,600 MT is about 8% on top of 45,500 MT. Winding wires are 74% of sales, so at full use at similar realisations the addition is roughly 6% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "considered and approved CAPEX for proposed capacity expansion and Process Enhancement at its existing manufacturing units at Silvassa location."
+     },
+     {
+      "doc": "P2",
+      "quote": "Adding 3,600 MTPA at Silvassa, targeted for commissioning in March 2027"
+     }
+    ],
+    "watch": "This is an extension of the existing product, so it adds volume, not a new business, and timing depends on commissioning by March 2027."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "EPACK Durable Limited (JV partner in Epavo Electricals)",
+    "what": "Purchase of EPACK's 50% stake in Epavo Electricals for ₹15 crore, turning the 50:50 JV into a 100% subsidiary; completion and termination of the JV agreement were filed on 30 November 2026",
+    "opens": "Full control of a BLDC/PMSM motor platform with 30 lakh motors per year of capacity for ACs, fans and HVLS applications",
+    "value_cr": 15,
+    "doc": "F022",
+    "quote": "Consequent to the completion of this Transaction on the closing date as mentioned in the Agreements, the Company’s shareholding in Epavo will increase from 50% (preacquisition) to 100% (post-acquisition)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India relies on imports for roughly 70% of its copper tubes, giving domestic makers room to substitute imports",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "India's continued reliance on imported copper tubes presents a significant localisation opportunity, positioning domestic manufacturers to benefit from rising demand across thermal management applications."
+   },
+   {
+    "condition": "Grid and power investment is lifting transformer demand, a core end-market for winding wires and strips",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "India’s transformer market is set for strong growth, driven by rising power demand, manufacturing, electrification, and the 500 GW non fossil fuel capacity target by 2030"
+   },
+   {
+    "condition": "Energy-efficiency (BEE star) norms and the PLI scheme favour BLDC motors over conventional ones",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Registered under the Government of India PLI scheme; BEE star norms favour BLDC (fan kit 27 – 28 W vs 75 – 85 W)."
+   },
+   {
+    "condition": "Approvals under the White Goods PLI scheme and the Rajasthan RIPS-2024 scheme for the copper tube business at Bhiwadi",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Received approval under PLI Scheme for White Goods (Air Conditioners)"
+   },
+   {
+    "condition": "Working capital moves with copper prices, raising inventories, receivables and borrowings",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Inventories and receivables rise with volumes and copper prices, independent of capex"
+   }
+  ],
+  "summary": "The main new thing is the copper tubes and pipes business. It was built through the GCPL merger and the Bhiwadi plant that started in 2025, and it went from 14% to 24–26% of revenue within a year. It drives much of the 68.7% revenue growth and is stated to be only ~45% utilised, so it could exceed a quarter of sales. In November 2026 the company also took full ownership of EPAVO, a BLDC motor maker with 30 lakh motors a year of capacity, for ₹15 crore, booking a ₹7.12 crore non-cash standalone loss. It also holds 64% of Tefabo, a wind-tower fabricator expanding Vadodara from ~40 to ~80 towers a month. Neither EPAVO nor Tefabo has disclosed revenue, so their potential cannot be sized. It is also developing EV-grade, CTC and corona-resistant wires, still at OEM-development stage, and adding 3,600 MTPA of winding-wire capacity (₹86 crore) by March 2027. Earnings have not kept pace with sales: Q2 FY27 profit rose 24% against 69% revenue growth and the operating margin is about 4%. The documents do not give the margins of the tube, motor or wind businesses. Still unproven are the tube unit's profitability, EPAVO's path out of losses, and the outcome of a show-cause-cum-demand notice received in August 2026.",
+  "nothing_new_because": null
+ }
+}

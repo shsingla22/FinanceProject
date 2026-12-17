@@ -155,9 +155,11 @@ From the documents:
 - *call of 3 Aug 2026* — “The competitive intensity seems to be at an all-time high.”
 - *call of 3 Jun 2026* — “Industrial coatings will continue to grow much higher than decorative, given the investment happening in the infrastructure and Government spending that is happening in this area.”
 
+**Across the industry** (Paints): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 
@@ -181,11 +183,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 50 | 1 × 40 + 0.3 × 22 + 0.15 × 21 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **39** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **49** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **19** | 30% of the rating |
-| **Rating** | **27 — D** |  |
+| **Rating** | **33 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

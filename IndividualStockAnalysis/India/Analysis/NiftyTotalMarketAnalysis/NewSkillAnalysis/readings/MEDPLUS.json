@@ -1,0 +1,1269 @@
+{
+ "symbol": "MEDPLUS",
+ "stamp": "36e6afbc5e96bfeda8eb065703b52c94",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:12",
+ "usage": {
+  "input": 125718,
+  "output": 10419,
+  "seconds": 88
+ },
+ "cost_usd": 0.711252,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7587.0,
+   "sales_prev_ttm_cr": 6293.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2037.0,
+   "sales_growth_latest_quarter": 0.21322215604526495,
+   "opm_pct": 8.0,
+   "industry": "Pharmacy Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 659
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 39 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106710334",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641635",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519507",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830844",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705659",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106439782",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106448883",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106450934",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106452218",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106452658",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106454226",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106456071",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106457566",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106457789",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106461103",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106462562",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106462718",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106465245",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106466272",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106466289",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106467890",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Agreements — Intimation under Regulation 30 and 30A read with clause 5A of para A part A of Schedule III of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106471698",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Disclosure under Regulation 31 of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011",
+    "doc_id": "106472806",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106473152",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106476931",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106477529",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106484012",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Disclosure under Regulation 31 of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011'.",
+    "doc_id": "106484797",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106485170",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106486971",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-11",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106494063",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106496558",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106497542",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106502678",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106506440",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 read with clause 8 of Para B Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106506765",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106507502",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106510001",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106513398",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held today i.e., January 30, 2026 for the quarter ended December 31, 2025.",
+    "doc_id": "106513610",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106514753",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106520023",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106534582",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106541168",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106541828",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106542589",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106545693",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547470",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106549403",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106553977",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106557570",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106557837",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106558481",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106559530",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106563115",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106564177",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Clarification for Delay in Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106565830",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106573129",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106573419",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106579316",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106585380",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106587397",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106590394",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106592861",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106594450",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106597144",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106602739",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106607015",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106611276",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106613140",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106615986",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106617171",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106619087",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106620608",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106625086",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106626251",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 20, 2026 as per SEBI (LODR) Regulations, 2015",
+    "doc_id": "106632464",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Ajit Rangnekar and Mohankrishna Arvabumi as Additional Director designated as Non- Executive Independent Director of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632519",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — re-appointment of Mr. Gangadi Madhukar Reddy as Managing Director & CEO of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632524",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106632562",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Resignation — Resignation of Manoj Kumar Srivastava as Company Secretary & Compliance Officer of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632576",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106634173",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106638096",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106645459",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106650371",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106654051",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106656189",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106659925",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Cessation — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 regarding Completion of tenure of Mr. Madhavan Ganesan (DIN:01674529)and Mr. Murali Sivaraman (DIN:01461231) as Non-Executive Independent Directors of theCompany",
+    "doc_id": "106660247",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106668198",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106668885",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106668920",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106672991",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106675156",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106677775",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106681443",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106683556",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684505",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106686965",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106698951",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106702879",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting under SEBI (Listing Obligation and Disclosure requirements)Regulations 2015 (Listing Regulations)",
+    "doc_id": "106705527",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Appointment — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\") Appointment of Company Secretary & Compliance Officer of the Company",
+    "doc_id": "106705574",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106706963",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — MedPlus: Request to Ignore Inadvertent Filing of Investor Presentation",
+    "doc_id": "106707081",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting",
+    "doc_id": "106707723",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106708648",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — MEDPLUS: Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106710232",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106711277",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106719584",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106727127",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106729198",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 10, 2026.",
+    "doc_id": "106777582",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106777746",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting under SEBI (Listing Obligation and Disclosure requirements)Regulations 2015 (Listing Regulations)",
+    "doc_id": "106830705",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026, approving the buyback of equity shares.",
+    "doc_id": "106849828",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Public Announcement - Buyback of Shares — Submission of Board Resolution and Public Announcement for Buyback of equity shares of MedPlus Health Services Limited (the Company ) through open market route.",
+    "doc_id": "106854071",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Submission of Undertaking -BuyBack'.",
+    "doc_id": "106856949",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Communication to Shareholders - BuyBack'.",
+    "doc_id": "106857192",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Change in Corporate Office Address of KFin Technologies Limited, Registrar and Share Transfer Agent ( RTA ) of the Company'.",
+    "doc_id": "106871850",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — Extinguishment of Equity Shares pursuant to BuyBack",
+    "doc_id": "106878042",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106882682",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106882685",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106884542",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Update under Regulation 30 read with Para A Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106886550",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from December 14, 2026",
+    "doc_id": "106886565",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MedPlus runs a chain of pharmacy stores in India that sell branded medicines, branded everyday goods and its own private-label products. The chain had 5,642 stores across 13 states and 1 union territory at 30 September 2026, and also sells online with delivery and store pickup. In Q2 FY27 consolidated revenue was ₹2,037 crore: pharmacy retail ₹1,994 crore (about 98%), diagnostics ₹41 crore (about 2%) and other activities ₹2.5 crore. Private-label products were 20% of revenue in Q1 FY27 (pharma 10.7%, non-pharma 9.3%); the company says online is 'five-plus percent' of sales.",
+  "new": [
+   {
+    "name": "Franchisee store model",
+    "kind": "business_line",
+    "what": "Besides its own company-run stores, MedPlus now opens stores run by franchisees. The franchisee buys all its stock from MedPlus on day one, and MedPlus pays the store set-up capex. About 310 of the roughly 600 stores added in FY26 were franchised, and 131 of the 146 net additions in Q1 FY27 were franchised; the company says it has 600-plus franchisees. Management sees franchising as the way to reach a much larger store count at a higher return on investment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older franchise stores existed earlier, but FY26 was the first year of meaningful additions (T2).",
+    "numbers": {
+     "revenue_cr": 83,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 4.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "800 net new stores in FY27 including franchisee stores; 'The internal estimates what we had very broadly was 50%, 50%.'",
+     "market": "'We believe that India is a market where you have 20,000, 30,000, 40,000 stores.'"
+    },
+    "numbers_note": "Franchisee sales of INR830 million = ₹83 crore, out of Q1 FY27 revenue of ₹1,880 crore, which is about 4.4%. In Q3 FY26 the company said franchisee and distribution sales were 3.7% of revenue, against 1% earlier. Company capex is about ₹10 lakh (₹0.1 crore) per franchise store, per T2.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Franchisee sales were already about 4.4% of quarterly revenue in Q1 FY27 (₹83 crore of ₹1,880 crore). Management plans for roughly half of 800 net store additions a year to be franchised, so this share should rise further.",
+    "earnings_effect": "Lower gross margin but similar or higher return. MedPlus keeps about 9.5–10% of the margin against roughly 24% pharmacy gross margin in its own stores. Supply cost of about 2.5–3% comes off that, but there are no store-level costs, so management says it is accretive at the EBITDA level. Franchise sales cut about 50 bps off gross margin in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See the significant amount in that other is the franchisee sales, we still show it as others and that's in the range of INR830 million included in that number."
+     },
+     {
+      "doc": "T1",
+      "quote": "Whatever margin we are getting is additional margin, yes, it will definitely be slightly lower than our regular store, but the thing is the return on investment on that is going to be higher."
+     },
+     {
+      "doc": "T2",
+      "quote": "Say, MedPlus continues to retain 10% or 9 5% and the franchisee given 14%, 14.5%."
+     }
+    ],
+    "watch": "Management calls the model 'experimental': 27 franchise stores closed in Q1 FY27 at an average age of only 0.7 years, because of 'expectation mismatch' among first-time franchisees."
+   },
+   {
+    "name": "MedPlus-branded private-label medicines",
+    "kind": "product",
+    "what": "MedPlus sells its own branded versions of medicines, which members can buy at a discount in place of branded drugs. There are over 900 private-label pharma products covering chronic, acute and OTC needs. On a GMV basis, private-label pharma rose from 7.9% of pharma sales before the MedPlus brand launch to 18.9% in Q3 FY26. As a share of revenue, it has since slipped from 11.4–11.6% to 10.7%, and sales are flat year on year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The MedPlus pharma brand launched in Q1 of the year before FY26 (per T3); some older private label existed before that.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 10.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'from there on, start building up again at the rate of around 0.5% or 0.3%, 0.4% kind of stuff' (share of sales, per quarter)",
+     "market": null
+    },
+    "numbers_note": "The CFO said 'INR197 crores versus INR200 crores on the pharma itself, it's flat' for the year-on-year comparison, so the Q1 FY27 figure is about ₹197–200 crore. It is not clear which figure is the current one, so revenue is left null.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 10.7% of revenue (Q1 FY27). Management targets a rise of about 0.25–0.5 percentage points in total private-label share per quarter.",
+    "earnings_effect": "Much higher margin: 65–70% gross margin, against 13–14% for branded pharma. Management says every 0.3% rise in private-label share adds about 0.1% to gross margin. The company bears all inventory risk and provisions up to about 5% on private label.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "For us, the private label pharma, the old as well as the new MedPlus brand put together would anywhere be between 65% to 70%."
+     },
+     {
+      "doc": "T3",
+      "quote": "On GMV basis, during the current quarter, the share of the private label pharma sales stood at 18.9% compared to 7.9% prior to the launch of MedPlus branded pharmaceutical products."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you look at Y-o-Y, there is a 200 bps decline on the pharma alone, private label."
+     }
+    ],
+    "watch": "Growth has stalled. Management admits staff over-pushed the products and put off some customers, and a recovery depends on new advertising and retrained staff."
+   },
+   {
+    "name": "Private-label non-pharma range, partly made in-house",
+    "kind": "product",
+    "what": "MedPlus is widening its own-brand everyday range: packaged and baked food, cold-pressed oils, wellness foods, cleaning products and toiletries. It now makes some items itself, such as bakery goods and cleaning liquids. The range grew from over 650 products in Q1 FY27 to over 850 by Q2 FY27, and management calls this category uncapped because it is not tied to prescriptions.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The range is being expanded through FY26–FY27; the documents give no start date.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 9.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management notes general goods are about 20% of its sales against 30%–50% at competitors."
+    },
+    "numbers_note": "The share was 10.6% of revenue in Q3 and Q4 FY26 and fell to 9.3% in Q1 FY27 after supply disruptions (for example, diapers). An analyst cited about 48% growth in Q3 FY26; the company did not state a growth figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 9.3–10.6% of revenue. Management is 'equally bullish' and keeps adding categories, so a share above 10% is plausible.",
+    "earnings_effect": "Higher margin: 23–28% gross margin, against about 9–10% for branded non-pharma. Management says it adds incremental sales rather than replacing branded sales.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The private label non-pharma margins are in the range of 23% to 25% at the gross margin level, which are significantly better than the non-pharma branded products, which are in the range of maybe 9% to 10%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in optical also, we have set up, I think if you are referring to the food items of the bakery products, we are doing the own manufacturing only."
+     },
+     {
+      "doc": "T3",
+      "quote": "And on private label, I actually am now equally bullish about the non-pharma side."
+     }
+    ],
+    "watch": "Supply disruptions cut the share in Q1 FY27, and further backward integration was shelved when the food-park capex was put on hold."
+   },
+   {
+    "name": "Entry into new states (Kerala, Chhattisgarh, Madhya Pradesh)",
+    "kind": "geography",
+    "what": "MedPlus is expanding into states next to its existing clusters: Chhattisgarh, Madhya Pradesh and Kerala. It may add warehouses there and plans to use franchising in these newer states. Management will move further north and west only once these states are profitable.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stores started in these states within the last 1–2 years (T2, T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or store counts are given for these states.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or store figures for the new states.",
+    "earnings_effect": "Not stated. New stores lose money in year one, and new states may need warehouses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are there in Maharashtra right now in a significant number. And we have extended into both Chhattisgarh and Madhya Pradesh. And on the southern side, we have actually gone into Kerala."
+     }
+    ],
+    "watch": "Profitability in these new states is not yet proven, and wider expansion waits on it."
+   },
+   {
+    "name": "Food park, oil extraction and wellness/concierge-medicine plans (shelved)",
+    "kind": "business_line",
+    "what": "The board approved capex for a food park and oil-extraction unit (backward integration) and for a wellness, prevention and concierge-medicine facility to 'close the loop' after diagnostics. After a strong negative market reaction, management put all of it on hold and said the wellness venture is unlikely to happen within MedPlus.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Approved by the board around July 2026 and put on hold at the 22 July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹40 crore capex figure was stated by an analyst on the call, not by the company, and it is unclear whether it covers only the food park.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plans are on hold and no revenue is planned or stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Additionally, we would like to inform that the capex proposals as approved by the Board has been put on hold by the company."
+     },
+     {
+      "doc": "T1",
+      "quote": "But anyway, that we have now put on hold. We're not going to do it. We will think about it."
+     }
+    ],
+    "watch": "This is effectively abandoned for now, but it shows management's appetite for moves outside the core business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "New labour code and sharp minimum-wage increases from 1 June 2026 raise store staff costs; Q1 FY27 bore only one month of the impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We have seen 60% increase in Karnataka and 25% plus in Telangana."
+   },
+   {
+    "condition": "Continued price discounting by offline and online pharmacies (raised by an analyst). MedPlus itself trimmed its 20% discount to 19% for many customers from 7 July 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Second, there is what one hears is that there is continuing kind of discounting going on, both by the offline as well as by the online pharmacies."
+   },
+   {
+    "condition": "Quick-commerce players compete for customers and also for store staff, through higher wages.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The underlying issue itself was lower wages, especially when compared to employees in the quick commerce business."
+   },
+   {
+    "condition": "Frequent short drug-licence suspensions of individual stores by state drug regulators. Each usually costs only small revenue losses, and some have been stayed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F045",
+    "quote": "We would like to inform you that Optival Health Solutions Private Limited, a subsidiary of the company, has received one suspension order for a Drug License of a store situated in the state of Odisha:"
+   }
+  ],
+  "summary": "MedPlus is a large pharmacy chain, and most of what is new is an extension of that business. The biggest new element is the franchisee store model: franchise sales were about ₹83 crore, roughly 4.4% of revenue, in Q1 FY27. Franchising made up most store additions that quarter, and with about half of 800 planned yearly additions it could reach 5–10% of sales. It lowers gross margin, but management says the return is higher and it adds to EBITDA. Own-brand medicines (about 10.7% of revenue, 65–70% gross margin) and a growing own-brand everyday range (about 9.3%, 23–28% gross margin, some of it now made in-house) are already significant. Both lift margins, but their share of sales fell in recent quarters and pharma private-label sales are flat year on year. Expansion into Kerala, Chhattisgarh and Madhya Pradesh is under way with no figures given. Board-approved food-park and wellness ventures were shelved after the market reacted badly. Still unproven: whether franchisees stay (many quick closures), whether private-label share recovers, and how much of the margin hit from higher wages, discounting and franchise mix can be offset. There are no large orders, partnerships or acquisitions in the documents; the company did run an open-market share buyback in November–December 2026.",
+  "nothing_new_because": null
+ }
+}

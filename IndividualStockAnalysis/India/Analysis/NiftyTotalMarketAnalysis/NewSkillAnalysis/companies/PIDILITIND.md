@@ -197,17 +197,17 @@ From the documents:
 - *call of 5 Nov 2026* — “Our exports to be honest with you, our exports out of India into West Asia or going shipped through West Asia, that area are still underperforming because there are challenges in that space.”
 - *call of 12 Aug 2026* — “See, this category is facing intense competition.”
 
-**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Specialty Chemicals): of the 36 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 9 Oct 2026 | CFO: announced, not yet effective | Amit Agarwal takes over (external); Chief Financial Officer – Designate (CFO Designate) and as Senior Management Personnel. | 25 |
+| 9 Oct 2026 | CFO: announced, not yet effective | Amit Agarwal takes over (external); Chief Financial Officer – Designate (CFO Designate). | 25 |
 
-From the filings: “Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that, based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company vide its Circular Resolution passed on 9th October, 2026, approved the appointment of Mr. Amit Agarwal as Chief Financial Officer – Designate (CFO Designate) and as Senior …”
+From the filings: “the Board of Directors of the Company vide its Circular Resolution passed on 9th October, 2026, approved the appointment of Mr. Amit Agarwal as Chief Financial Officer – Designate (CFO Designate) and as Senior Management Personnel of the Company with effect from 9th October, 2026.”
 
 ## A newer company
 

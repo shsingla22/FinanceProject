@@ -1,0 +1,621 @@
+{
+ "symbol": "AARTIPHARM",
+ "stamp": "07aa46f14ec7eed3dd21373aded1afde",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:56",
+ "usage": {
+  "input": 109782,
+  "output": 10525,
+  "seconds": 87
+ },
+ "cost_usd": 0.649628,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2161.0,
+   "sales_prev_ttm_cr": 1906.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 610.0,
+   "sales_growth_latest_quarter": 0.4593301435406698,
+   "opm_pct": 22.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 633
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844532",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651260",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536443",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447710",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834043",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734204",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485281",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523740",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Aarti Pharmalabs Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527046",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Corrigendum to Intimation of Record Datefor Dividend dated February 09, 2026'.",
+    "doc_id": "106527918",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Clarification Regarding Delay in Disclosure of Event to the Exchange",
+    "doc_id": "106533728",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106565196",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106572217",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — ' Intimation Regarding Second 100-Day Campaign - ''Saksham Niveshak''.",
+    "doc_id": "106579666",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Aarti Pharmalabs Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640249",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Re-appointment of Cost Auditor & Internal Auditor for FY 2026-2027",
+    "doc_id": "106640267",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106640287",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled Aarti Pharmalabs Limited inaugurates its new state-of-the-art additional manufacturing block at Tarapur Unit 5, Maharashtra to expand its production capacity.",
+    "doc_id": "106681800",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Aarti Pharmalabs Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732319",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106732340",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Capacity Addition'.",
+    "doc_id": "106732400",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106732439",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106761601",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106763107",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106763134",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766905",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Presentation made to the shareholders at 7th AGM'.",
+    "doc_id": "106788059",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Updates on Change in Directorate'.",
+    "doc_id": "106789889",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI Listing Regulations- Reconstitution of Committee of the Board of Directors'.",
+    "doc_id": "106801733",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106803007",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Intimation of Revamp of the Company's Website'.",
+    "doc_id": "106833147",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Aarti Pharmalabs Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833187",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation — Resignation of Shri Piyush Lakhani as Chief Financial Officer of the company He will be relievedfrom the services of the Company with effect from the close of business hours on October 30, 2026.",
+    "doc_id": "106833200",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Smt. Vibha Thakkar as Chief Financial Officer of the company w.e.f. October 31, 2026.",
+    "doc_id": "106833242",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106833248",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Unaudited Financial Results for the Quarter and Half Year Ended September 30, 2026'.",
+    "doc_id": "106833264",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — the sad demise of Promoter and Chairman Emeritus of the Company.",
+    "doc_id": "106861619",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106870427",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aarti Pharmalabs makes pharmaceutical chemicals in three segments. The first is xanthine derivatives such as caffeine and theophylline, sold mainly to cola, energy-drink and pharma customers. The second is generic APIs (active pharmaceutical ingredients) and intermediates, focused on oncology, steroids and lifestyle drugs. The third is contract development and manufacturing (CDMO/CMO) of intermediates and APIs for innovator drug companies. In Q2 FY27, standalone revenue was a record ₹613 crore: xanthine and allied products were 50% of turnover, API and intermediates 30%, CDMO/CMO 13% and other sales 6%. About 61% of H1 FY27 sales were exports. Sales for the last four quarters to September 2026 were ₹2,161 crore.",
+  "new": [
+   {
+    "name": "CDMO/CMO scale-up toward ₹1,000 crore",
+    "kind": "business_line",
+    "what": "The company makes intermediates and APIs for innovator drugs, mostly late-phase and commercial molecules. It now has 23 customers and 59 projects, of which 39 are commercial. The segment grew 32% in FY26 to ₹276 crore. Management guides 40-50% growth in FY27 and has a stated target of ₹1,000 crore (US$100 million). Projects moving from China to India as a second source have added to the pipeline.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Segment sales grew from ₹32 crore in FY22 (P1 chart) to ₹276 crore in FY26",
+    "numbers": {
+     "revenue_cr": 276,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 13,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "40% to 50% revenue growth in FY27; 'our target remains 100 million or INR1,000 crores, whichever comes first'",
+     "market": null
+    },
+    "numbers_note": "The 13% share is for Q2 FY27; the 32% growth is for FY26. The company itself equates US$100 million with ₹1,000 crore. Management says 10-12 projects should drive ₹700-800 crore of the ₹1,000 crore potential.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Applying the guided 40-50% growth to FY26's ₹276 crore gives roughly ₹390-415 crore in FY27, about 18-19% of the ₹2,161 crore trailing sales. Reaching ₹1,000 crore would be over 25% even of a larger company, but management will not commit to a date ('one year here or there').",
+    "earnings_effect": "The documents call CDMO structurally higher-margin, and management said a higher CDMO share in Q3-Q4 can lift the EBITDA percentage. In May 2026, however, management warned that margins on commercial products come down as volumes rise. Inventory and working capital also rise because customers pay no advances.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, as I mentioned, our target remains 100 million or INR1,000 crores, whichever comes first."
+     },
+     {
+      "doc": "T2",
+      "quote": "For immediate FY2027, we expect the CDMO/CMO business to lead the growth with a projected sales growth of 40% to 50% per annum."
+     },
+     {
+      "doc": "T4",
+      "quote": "Yes, CDMO business has structurally higher margins."
+     }
+    ],
+    "watch": "Revenue depends on customers' drug approvals and launch volumes, so deliveries can shift between quarters and years, and H2 FY27 must roughly double H1 to meet guidance."
+   },
+   {
+    "name": "Atali greenfield site, Phase 1 (multipurpose block)",
+    "kind": "capacity",
+    "what": "Atali is a new greenfield site in Gujarat with about 440 kL of multipurpose reactor capacity, costing about ₹450 crore. It is built for CDMO and intermediates. After start-up problems in FY26, both phases of Block 1 are now operational, with full capitalization planned in Q3 FY27. It frees capacity at the older Vapi site, which had been crowded by CDMO work.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Inaugurated September 2025; operational issues resolved through H1 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "'overall, we see that we will be able to completely utilize this Atali asset in the second half of this financial year'",
+     "market": null
+    },
+    "numbers_note": "₹450 crore is the total project outlay stated in the February 2026 call. Atali's revenue is reported inside the CDMO and API/intermediates segments, not separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for the site. Management said asset turns on the first block will 'not be very high' because it carried the site's common utilities and land development.",
+    "earnings_effect": "Depreciation and operating costs have been hitting the P&L ahead of revenue. Management said it will take about a year from Q1 FY27 for this capex to contribute meaningfully to EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Atali Phase 1 is complete and I think in the Q3, we will do the capitalization."
+     },
+     {
+      "doc": "T2",
+      "quote": "The phase 1 of Atali, which comprised of 440 kL of reactor capacity, it is a multi-purpose block."
+     }
+    ],
+    "watch": "Utilization and payback are unproven after the start-up delays, and its costs are already in the numbers."
+   },
+   {
+    "name": "Atali Block 2 dedicated CDMO block",
+    "kind": "capacity",
+    "what": "This is a ₹149 crore, roughly 405 kL block dedicated to specific CDMO/CMO projects for large pharma customers. Groundbreaking is done and commercialization is targeted for H2 FY28. Management said a single dedicated block could carry ₹250-300 crore of revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in the Q1 FY27 presentation; ground broken by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 149,
+     "target": "Commercialization by H2FY28; 'it can have potential of close to Rs.250 Crores to Rs.300 Crores topline also from a single block'",
+     "market": null
+    },
+    "numbers_note": "The guidance on asset turns for new blocks changed. In May 2026 it was 1.5x to 2x; in October 2026 it was 1.2 to 1.4. Revenue from this block would be counted inside the CDMO target, not added to it.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹250-300 crore is 12-14% of the ₹2,161 crore trailing sales, but the block only starts in H2 FY28. A 1.2-1.4x turn on ₹149 crore implies less, so roughly 5-10% of a larger company three years out.",
+    "earnings_effect": "Management describes dedicated blocks as more efficient and cheaper to build, aimed at better payback. Depreciation and opex will come before revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think depending on how we configure this, it can have potential of close to Rs.250 Crores to Rs.300 Crores topline also from a single block."
+     },
+     {
+      "doc": "T2",
+      "quote": "These dedicated assets offer superior operational efficiency and require lower capex."
+     }
+    ],
+    "watch": "The block depends on a few customers' drug volumes, and management admits customers cannot be held to their forecasts."
+   },
+   {
+    "name": "Xanthine capacity expansion to 9,600 TPA",
+    "kind": "capacity",
+    "what": "Xanthine capacity rose from 5,000 to 9,600+ tonnes per year, including a new block at Tarapur Unit 5 inaugurated in June 2026. The company aims to take its global share from 15-20% to 20-25%. Volumes are near 7,000 tonnes now and are guided to 7,500-8,000 tonnes next year. Price increases linked to China's rebate withdrawal and US tariffs are also lifting realizations.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Debottlenecking through FY26; new Unit 5 block inaugurated June 30, 2026",
+    "numbers": {
+     "revenue_cr": 792,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 50,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "'if the prices remain high, we expect this to go up to INR1,400 crores to INR1,500 crores'",
+     "market": "Global market share of 15-20%, expected to rise to 20-25% with the expanded capacity"
+    },
+    "numbers_note": "The 50% share is for Q2 FY27. The ₹150 crore capex is the approved Xanthine project cost across both sites (February 2026 call). Management said FY27 volume will be about 15% higher and average prices about 15% higher than last year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹1,400-1,500 crore, if prices hold, would be about 65-70% of the ₹2,161 crore trailing sales. The segment is already about half of sales.",
+    "earnings_effect": "Management expects absolute margins to hold at least through next year. It also warned that EBITDA will not grow as fast as revenue, because extra volume goes to the more competitive spot market and pass-through raw-material costs inflate the top line.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, if the prices remain high, we expect this to go up to INR1,400 crores to INR1,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Next year we should anticipate 7,500 to 8,000 in that range."
+     },
+     {
+      "doc": "T2",
+      "quote": "But overall, I think EBITDA growth will not catch up to that level."
+     }
+    ],
+    "watch": "Revenue will fall if raw-material prices ease, because costs are passed through, and spot-market prices are already under pressure."
+   },
+   {
+    "name": "Peptides, oligonucleotides and ADC linkers (new modalities)",
+    "kind": "technology",
+    "what": "The company is building R&D capability in peptides and oligonucleotides ('TIDES') and in antibody-drug-conjugate (ADC) linkers, beyond its small-molecule base. A peptide lab is to be operational by end FY27, experienced chemists are being recruited, and the company aims to pitch for customer business in FY28. Today it has only one or two liquid-phase peptide projects and no major solid-phase work.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "R&D investment announced for FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total R&D spend was ₹39 crore in H1 FY27, but no split for peptides is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give any number ('It's too early to give any number or any guidance').",
+    "earnings_effect": "This is an investment phase: management said R&D expenses will rise, and the investment will not yield immediate results.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "By the end of this financial year, we will have operational peptide labs with all the equipments."
+     },
+     {
+      "doc": "T1",
+      "quote": "Apart from that, we are also trying to develop the linkers also as a modality."
+     },
+     {
+      "doc": "T1",
+      "quote": "You rightly mentioned, we will invest more in the research and we will have more R&D expense."
+     }
+    ],
+    "watch": "These are complex chemistries in which the company has no experience yet, so customer wins are entirely unproven."
+   },
+   {
+    "name": "API recovery on steroid debottlenecking and patent-expiry launches",
+    "kind": "product",
+    "what": "The Tarapur Unit 4 steroid block was debottlenecked in Q1 FY27, adding about one-third capacity, and an anti-cancer block is next. API sales are recovering after FY26's price erosion and customer destocking. Management expects launches on patent expiries, including oncology products, and wants to surpass FY25's API sales this year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Steroid block expansion done in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'this 180-200 could be the base for second half every quarter'; 'we'll have 10% to 15% growth every year on this business'",
+     "market": null
+    },
+    "numbers_note": "The 30% share is for Q2 FY27. The ₹180-200 crore quarterly base covers API and intermediates together.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹180-200 crore a quarter is ₹720-800 crore a year, about a third of the ₹2,161 crore trailing sales. Growth of 10-15% a year keeps it around a quarter to a third of sales.",
+    "earnings_effect": "More regulated-market business carries somewhat higher margins. Generic API prices keep falling, and costs could not be passed on for orders already booked.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Overall, I think it is a fair idea that this 180-200 could be the base for second half every quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will be able to surpass the FY2025 numbers of API / Intermediates."
+     }
+    ],
+    "watch": "Launch volumes depend on partners winning market share, and FY25-FY26 showed how launch bumps reverse through destocking and competition."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed operator of an idle plant (conducting/lease agreement)",
+    "what": "The company leases about 250 kL of manufacturing capacity from another player on conducting fees.",
+    "opens": "Extra multipurpose capacity without building it.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So that particular disclosure we had given in the Q1 that we have entered into a conducting agreement with one of the players who had some extra capacity and empty plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "China's withdrawal of its export rebate on caffeine has raised xanthine prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think Chinese rebate was close to 11% or 13% and that is what I think overall the price has increased due to that."
+   },
+   {
+    "condition": "US tariffs on Chinese caffeine favour Indian exporters into the US market.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Apart from that, I think in US there is a 20% tariff, also 25% tariff on China."
+   },
+   {
+    "condition": "The West Asia conflict has raised raw-material, energy and logistics costs. These costs are mostly passed on in xanthine and CDMO, but not easily in intermediates.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "These inflationary pressures have strained profitability and supply chain operations, particularly in the intermediate segment where competitive pricing makes cost passing difficult."
+   },
+   {
+    "condition": "China-plus-one sourcing is moving CDMO projects to the company as an additional supplier.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There was a big increase in projects that moved from China to us as a China Plus One strategy, where we were added as additional source."
+   },
+   {
+    "condition": "Generic API prices keep falling under competition, and customers destocked after launch-year buying.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "But there is a lot of competition and I think people have stocked up."
+   }
+  ],
+  "summary": "Little here is a new business. The main change is the scale-up of businesses the company already runs, backed by heavy capex of about ₹400 crore a year. The CDMO segment is the growth engine: ₹276 crore in FY26 with 40-50% growth guided for FY27, about 13% of quarterly sales, and a ₹1,000 crore target. New Atali capacity supports it: Block 1 is now operational, and the dedicated ₹149 crore Block 2, due in H2 FY28, could carry ₹250-300 crore. Xanthine capacity nearly doubled to 9,600 tonnes, and with China's rebate withdrawal and US tariffs, management sees xanthine sales of ₹1,400-1,500 crore if prices stay high, against ₹792 crore in FY26. The only genuinely new-to-company step is R&D in peptides, oligonucleotides and ADC linkers, which has no revenue and no guidance yet. On earnings, CDMO mix could lift margins. Against that, xanthine growth is partly cost pass-through, new plants bring depreciation and opex ahead of revenue, working capital and debt are rising, and a ₹59.5 crore stamp-duty demand is being contested. Still unproven: CDMO customer launch volumes, the timing of the ₹1,000 crore target, and whether xanthine prices hold.",
+  "nothing_new_because": null
+ }
+}

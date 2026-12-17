@@ -1,0 +1,575 @@
+{
+ "symbol": "GODFRYPHLP",
+ "stamp": "30e2bdad593051cdb9ed7cc6d3536890",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:08",
+ "usage": {
+  "input": 96199,
+  "output": 9561,
+  "seconds": 75
+ },
+ "cost_usd": 0.5760160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6164.0,
+   "sales_prev_ttm_cr": 5937.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1342.0,
+   "sales_growth_latest_quarter": 0.041117145073700456,
+   "opm_pct": 16.0,
+   "industry": "Cigarettes & Tobacco Products",
+   "broad_industry": "Cigarettes & Tobacco Products",
+   "market_value_rank": 283
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — intimation under Regulation 30",
+    "doc_id": "106436543",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — update on fire incident.",
+    "doc_id": "106475483",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Intimation under Regulation 30.",
+    "doc_id": "106482342",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates - GST Order.",
+    "doc_id": "106490239",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Godfrey Phillips India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513392",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr. Marco Mariotti as an Additional Director (Non- Executive and Non-Independent) of the company w.e.f. February 01, 2026.",
+    "doc_id": "106513407",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Earnings Presentation for nine months ended 31st December 2025",
+    "doc_id": "106513546",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106585200",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation — Resignation of Jaishree Tolani as General Counsel and Senior Management Personnel of the company w.e.f. May 14, 2026.",
+    "doc_id": "106622806",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Godfrey Phillips India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624906",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up-Distribution Agreement",
+    "doc_id": "106625006",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr. Rajesh Menon as Chief Commercial and Operations Officer and Senior Management Personnel of the company w.e.f. September 01, 2026.",
+    "doc_id": "106625067",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Earnings Presentation",
+    "doc_id": "106625171",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — newspaper publication",
+    "doc_id": "106626249",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Update on fire incident",
+    "doc_id": "106629802",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up - Contract Manufacturing Agreement.",
+    "doc_id": "106643482",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Copy of Newspaper Publication regarding loss of share certificates.",
+    "doc_id": "106691996",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Copy of Newspaper Publication regarding special window for transfer and dematerialization of physical shares.",
+    "doc_id": "106691997",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation of Notice to Shareholders for Transfer of Equity Shares to the Investor Education and Protection Fund (IEPF) Authority.",
+    "doc_id": "106709858",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Godfrey Phillips India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712088",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Convening of the 89th Annual General Meeting of the Company on Monday, 24th August 2026 at 2.30 P.M.(IST) through video conferencing/other audio-visual means.",
+    "doc_id": "106712115",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Earnings presentation Q1 FY 2026-27",
+    "doc_id": "106712340",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Intimation of Communication to Shareholders with respect to Tax Deduction at Source (TDS) on Dividend pertaining to FY 2025-26.",
+    "doc_id": "106714821",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Godfrey Phillips India Limited has informed the Exchange submission of Business Responsibility and Sustainability Report.",
+    "doc_id": "106719297",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106719305",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Godfrey Phillips India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847961",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Earnings Presentation H1 FY 2026-27",
+    "doc_id": "106848372",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation to Shareholders about TDS on Interim Dividend for FY 2026-27.",
+    "doc_id": "106848929",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Update on fire incident.",
+    "doc_id": "106884020",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Godfrey Phillips India makes and sells cigarettes in India under brands such as Four Square, Stellar, Cavanders and North Pole, and it distributes Marlboro through a long-standing relationship with Philip Morris International. It also buys, processes and trades unmanufactured tobacco leaf, mainly for export. On the standalone figures in its sustainability report, cigarette manufacturing was 76.0% of turnover and trading of unmanufactured tobacco was 22.2%. Exports, which also include some cigarettes and cut tobacco, were ₹2,014 crore in FY26, down from ₹2,120 crore. Two smaller lines sit alongside: a confectionery division and distribution of Ferrero's packaged sweet foods. Sales for the last four quarters were ₹6,164 crore, up about 3.8% on the prior four quarters, and the latest quarter grew 4.1%.",
+  "new": [
+   {
+    "name": "Ferrero India distribution",
+    "kind": "partnership",
+    "what": "The company distributes Ferrero India's sweet packaged food products through its own distribution network. Gross revenue from this line more than doubled in FY26. It is a small diversification away from tobacco that uses the reach the company already has in retail.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Revenue reported from FY25; the engagement was 'deepened' in FY26",
+    "numbers": {
+     "revenue_cr": 51,
+     "revenue_period": "FY26 (gross revenue)",
+     "share_of_sales_pct": 0.8,
+     "growth_pct": 132,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹51 crore of gross revenue set against trailing net sales of ₹6,164 crore, so the bases differ. Growth is calculated from ₹22 crore to ₹51 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The line is about 0.8% of sales today (₹51 crore against ₹6,164 crore). The documents give no target, so it would need to grow several-fold to reach 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We also deepened our engagement with Ferrero India, where gross revenue from the distribution of sweet-packaged food products increased from Rs. 22 crores in FY25 to Rs. 51 crores in FY26."
+     }
+    ],
+    "watch": "Distribution margins and the terms of the agreement are not disclosed, so the effect on profit is unknown."
+   },
+   {
+    "name": "Lemon Chaskaa confectionery brand",
+    "kind": "product",
+    "what": "Lemon Chaskaa is a new hard-boiled candy brand launched within the company's existing confectionery division. It drove FY26 growth of 15% in the division's gross sales value, 26% in volume and 31% in operating profit. The brand is now sold in about 450,000 outlets across India.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Company is poised to strengthen its digital marketing presence and introduce new product variants in the coming year",
+     "market": null
+    },
+    "numbers_note": "The 15% growth is for the whole confectionery division's gross sales value, not for the brand alone. No revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The company itself describes the division as 'relatively small in size', and it states no revenue or target for it.",
+    "earnings_effect": "Operating profit grew 31% against 15% growth in gross sales value, which means the division's margin rose.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the financial year 2025-26, the Company’s Confectionery Products division, though relatively small in size, achieved robust growth, recording a 31% increase in operating profit, a 26% rise in volume, and a 15% uplift in gross sales value"
+     },
+     {
+      "doc": "R1",
+      "quote": "The brand has gained significant traction, now available in approximately 450,000 outlets across Pan India."
+     }
+    ],
+    "watch": "The division is too small to affect group earnings unless it scales much further."
+   },
+   {
+    "name": "Nicotine Replacement Therapy distribution with Aspeya",
+    "kind": "partnership",
+    "what": "In May 2026 the board approved signing a domestic agreement to buy and resell Nicotine Replacement Therapy products marketed by Aspeya India. This would take the company into a product category it has not sold before.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2026-05-15",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for this agreement.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "the Board of Directors has, in its meeting held today i.e. on 15th May 2026, approved signing of a Distribution Agreement with Aspeya India Private Limited."
+     },
+     {
+      "doc": "F011",
+      "quote": "Distribution Agreement (‘Agreement’) for distribution/re-sale of Nicotine Replacement Therapy Products (‘Products’) marketed by Aspeya, through the approved channels of trade in the agreed territory."
+     }
+    ],
+    "watch": "No sales from this agreement have been reported yet, and its size is undisclosed."
+   },
+   {
+    "name": "Contract manufacturing of cigarettes by Polisetty",
+    "kind": "capacity",
+    "what": "In May 2026 the company signed an agreement under which Polisetty Somasundaram Tobacco Products will make the company's cigarettes and other tobacco products at Polisetty's own facility. This adds production capacity outside the company's plants at Guldhar and Rabale.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "2026-05-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no volumes or value for the agreement.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Company has signed a Contract Manufacturing Agreement with Polisetty Somasundaram Tobacco Products (India) Pvt. Ltd. today at 12.15 P.M."
+     }
+    ],
+    "watch": "It is not disclosed how much volume will move to the contract maker or at what cost."
+   },
+   {
+    "name": "New-format cigarette product to offset the tax change",
+    "kind": "product",
+    "what": "The company's R&D unit worked with brand teams on a new-format product meant to soften the effect of the higher indirect tax on cigarettes that took effect on 1 February 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no launch date, volumes or revenue for the product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Partnered with brand teams to develop a new format product to mitigate the impact of tax regime changes and to strengthen existing products and brand imagery in line with planned initiatives."
+     }
+    ],
+    "watch": "It is unproven whether a new format can protect volumes after the steep tax increase."
+   },
+   {
+    "name": "Alternative and reduced-harm products",
+    "kind": "technology",
+    "what": "The R&D plan says the company will keep developing alternative and next-generation products, including reduced-harm options. No product, launch or spending specific to this work is disclosed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹0.5 crore figure is the company's total R&D capital expenditure for FY26 (₹50 lakh), not spending on this work alone. Total R&D spending was ₹13.53 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for this work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "To continue developing alternative and next-generation products, including reduced-harm options."
+     }
+    ],
+    "watch": "This is a stated intention in the R&D plan with no product named."
+   },
+   {
+    "name": "New leaf varieties and Burley focus in leaf exports",
+    "kind": "product",
+    "what": "The leaf export business put more emphasis on Burley tobacco and on an Integrated Production System, which won it new business. It has also identified four new crop varieties to diversify its leaf offering. Even so, exports of unmanufactured tobacco fell from ₹2,010 crore to ₹1,945 crore in FY26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for the new varieties. ₹1,945 crore is total exports of unmanufactured tobacco and composite leaf blend in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for the new varieties.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has also identified new crop varieties—Sun-Cured Virginia, Kurnool Rustica, Lanka, and Lalchoupadia—to further diversify its existing portfolio."
+     },
+     {
+      "doc": "R1",
+      "quote": "Moreover, the successful implementation of the Integrated Production System (IPS) in the HDBRG 2025 crop enabled the Company to secure new business while reinforcing its commitment to quality and regulatory compliance."
+     }
+    ],
+    "watch": "Total leaf exports declined in FY26 despite these steps."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-15",
+    "kind": "partnership",
+    "with": "Aspeya India Private Limited",
+    "what": "A domestic agreement to distribute and resell Aspeya's Nicotine Replacement Therapy products",
+    "opens": "A first entry into nicotine replacement products",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "the Board of Directors has, in its meeting held today i.e. on 15th May 2026, approved signing of a Distribution Agreement with Aspeya India Private Limited."
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "partnership",
+    "with": "Polisetty Somasundaram Tobacco Products (India) Pvt. Ltd.",
+    "what": "Contract manufacturing of the company's cigarettes and other tobacco products at Polisetty's facility",
+    "opens": "Extra production capacity outside the company's own plants",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Company has signed a Contract Manufacturing Agreement with Polisetty Somasundaram Tobacco Products (India) Pvt. Ltd. today at 12.15 P.M."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Ferrero India",
+    "what": "Distribution of Ferrero's sweet packaged food products",
+    "opens": "Packaged-food revenue through the existing distribution network",
+    "value_cr": 51,
+    "doc": "R1",
+    "quote": "We also deepened our engagement with Ferrero India, where gross revenue from the distribution of sweet-packaged food products increased from Rs. 22 crores in FY25 to Rs. 51 crores in FY26."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A revised indirect tax structure on cigarettes from 1 February 2026 sharply raised the tax burden on legal cigarettes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The revised indirect taxation structure for the tobacco products introduced and implement from February 2026 has resulted in unprecedented increase in the incidence of taxation on legal cigarette industry but has inadvertently led to growth of illicit tobacco trade."
+   },
+   {
+    "condition": "The tax increase hurts consumers' ability to afford cigarettes at every price point.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "However, the change in the indirect tax structure for cigarettes brought about by the Government with effect from 1st February 2026 which has resulted in steep increase in overall incidence of tax, has posed major challenges for the industry in the future, particularly impacting consumer affordability across the segments and price points."
+   },
+   {
+    "condition": "Illicit cigarettes take a large share of the market.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India is among the world’s largest illegal cigarette markets, with illicit cigarettes accounting for about 26.1% of the total cigarette market."
+   },
+   {
+    "condition": "Sanctions and US tariff measures create global trade uncertainty that affects an export-heavy leaf business.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "While external risks such as West Asian war induced uncertainty around energy prices and global trade uncertainty arising from sanctions and tariff measures imposed by the U.S. administration are cause of concern"
+   }
+  ],
+  "summary": "Very little at Godfrey Phillips is genuinely new; it remains a cigarette maker and leaf exporter whose sales grew about 4% over the last year. The available documents are the FY26 annual report and the year's exchange filings, with no call transcripts. The largest new element is distribution of Ferrero's packaged sweet foods, whose gross revenue rose from ₹22 crore to ₹51 crore, still under 1% of trailing sales of ₹6,164 crore. Three other steps are smaller or unsized: a new candy brand, Lemon Chaskaa; a May 2026 agreement to distribute nicotine replacement products from Aspeya; and a contract manufacturing deal with Polisetty. None of these has a stated target, and none looks likely to reach even 2% of sales on the figures given. The bigger change is in the industry: a steep cigarette tax increase from February 2026 that, by the company's own account, hurts affordability and feeds illicit trade. The company's R&D response is a new-format product and continued work on reduced-harm products, neither yet quantified. Separately, the company has received ₹220 crore from insurers against a ₹344.49 crore claim for a fire at a third-party leaf warehouse; this is a one-off item, not a new business.",
+  "nothing_new_because": null
+ }
+}

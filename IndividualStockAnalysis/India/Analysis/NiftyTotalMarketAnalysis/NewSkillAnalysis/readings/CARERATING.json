@@ -1,0 +1,487 @@
+{
+ "symbol": "CARERATING",
+ "stamp": "d3a3835f315ec8ec4c64c0049fa27ee9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:45:02",
+ "usage": {
+  "input": 12805,
+  "output": 5724,
+  "seconds": 44
+ },
+ "cost_usd": 0.16570000000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 519.0,
+   "sales_prev_ttm_cr": 436.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 164.0,
+   "sales_growth_latest_quarter": 0.2058823529411764,
+   "opm_pct": 52.0,
+   "industry": "Ratings",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 846
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633824",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — CARE Ratings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440197",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Mr Bimal Patel as Non- Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106440271",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release\".",
+    "doc_id": "106440307",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440336",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462082",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 20, 2026.",
+    "doc_id": "106502207",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Resignation — Resignation of Mr Sobhag Mal Jain as Non- Executive Director of the company w.e.f. January 27, 2026.",
+    "doc_id": "106508440",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530400",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — CARE Ratings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530444",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"press release and investor presentation\".",
+    "doc_id": "106530527",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106539254",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555775",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106559332",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106567021",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576769",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106605427",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"NSE-CareEdge Ratings commercially launches PaRRVA, a standard framework for investment performance verification\".",
+    "doc_id": "106608047",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — CARE Ratings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621355",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — re-appointment of B S R & Co. LLP, Chartered Accountants (ICAI Firm Registration No.: 101248W/W-100022), as Statutory Auditors of the Company for a period of five years commencing from the conclusion of the 33rd Annual General Meeting (to be held in the year 2026) until the conclusion of the 38th Annual General Meeting (to be held in the year 2031), subject to approval of the Members of the Compan",
+    "doc_id": "106621377",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Date of Annual General Meeting of the Company'.",
+    "doc_id": "106621385",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"PRESS RELEASE AND INVESTOR PRESENTATION FOR THE QUARTER AND FINANCIALYEAR ENDED MARCH 31, 2026\".",
+    "doc_id": "106621401",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — ''Madras High Court Order dated June 3, 2026\"",
+    "doc_id": "106655265",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — ''Pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has sent a letter to the shareholders providing weblink of the Annual Report 2025-26\"'.",
+    "doc_id": "106657843",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Appointment of Mr Sanjay Agarwal as Chief Risk Officer of the company w.e.f. August 01, 2026.",
+    "doc_id": "106682922",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — CARE Ratings Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106731740",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"PRESS RELEASE AND INVESTOR PRESENTATION FOR THE QUARTER ENDED JUNE 30, 2026\".",
+    "doc_id": "106732229",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106732236",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — update on sale of partial stake held by the Company in its wholly owned subsidiary i.e. CareEdge Global IFSC Limited to State Bank of India and NSE IFSC Limited.",
+    "doc_id": "106821858",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — CARE Ratings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835269",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Jatindar Pal Singh Bajaj as Non- Executive Non- Independent Director of the company w.e.f. October 29, 2026.",
+    "doc_id": "106835306",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Press Release for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106835352",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106835359",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — sale of partial stake held by the Company in its wholly owned subsidiary i.e. CareEdge Global IFSC Limited to State Bank of India and NSE IFSC Limited.",
+    "doc_id": "106859262",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — incorporation of Joint Venture Company.",
+    "doc_id": "106867795",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CARE Ratings Limited trades on the exchange under the industry label 'Ratings'. The documents provided do not describe its product lines or give a segment split of sales. It reported sales of ₹519 crore in the four quarters to September 2026, up from ₹436 crore in the four quarters before. Latest-quarter sales were ₹164 crore, up 20.6% on the same quarter a year earlier, at a 52% operating margin. Besides its main business it has a subsidiary, CareEdge Global IFSC Limited, and it has taken on new roles such as PaRRVA verification and ESG ratings in IFSC.",
+  "new": [
+   {
+    "name": "PaRRVA – Past Risk and Return Verification Agency (with NSE)",
+    "kind": "business_line",
+    "what": "SEBI gave the company final recognition in December 2025 to act as a Past Risk and Return Verification Agency, with NSE serving as the data centre. In this role it verifies the risk-return claims of Investment Advisers, Research Analysts and Algorithmic Trading Providers. After a pilot phase, SEBI authorised the company to provide the service from May 4, 2026, and NSE and the company launched it commercially that day. The service is created by regulation, and the press release calls it a first-of-its-kind initiative.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Final SEBI recognition on December 5, 2025; commercial launch on May 4, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Investment Advisers, Research Analysts and Algorithmic Trading Providers on-boarded by stockbrokers and empanelled with recognized Stock Exchanges and Trading Members"
+    },
+    "numbers_note": "The documents give no revenue, fee or volume figure for PaRRVA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, fee level, client count or target is stated, so the service cannot be sized against the ₹519 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "We wish to inform you that on December 5, 2025, the Company has received final recognition from the Securities and Exchange Board of India (SEBI) to act as a Past Risk and Return Verification Agency (PaRRVA) under SEBI Circular dated April 4, 2025."
+     },
+     {
+      "doc": "F016",
+      "quote": "post successful completion of the pilot-phase, SEBI vide its Circular dated April 29, 2026, has authorised the Company to begin providing the services as PaRRVA from May 4, 2026."
+     },
+     {
+      "doc": "F017",
+      "quote": "This unique framework validates risk-return metrics for Investment Advisors, Research Analysts, and Trading Members, thereby ensuring greater credibility, compliance, and investor trust."
+     }
+    ],
+    "watch": "It is unproven how much fee revenue a verification service for advisers and analysts can earn, how it is shared with NSE, and whether it will be large enough to matter against ₹519 crore of sales."
+   },
+   {
+    "name": "CareEdge Global IFSC – ESG rating and data licence, with SBI and NSE IFSC as minority shareholders",
+    "kind": "geography",
+    "what": "In March 2026 the subsidiary CareEdge Global IFSC Limited received a licence from the International Financial Services Centres Authority to operate as an ESG Rating and Data Product Provider in the International Financial Services Centre. In October 2026 the company signed agreements to sell a 9.90% stake each in the subsidiary to State Bank of India and NSE IFSC Limited. The transfer was approved on November 13, 2026, leaving the company with 80.20%. This opens an offshore-centre platform and ESG ratings, and brings in two large institutional partners.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "IFSCA licence received March 11, 2026; stake sale completed November 13, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents state no revenue for the subsidiary and no sale price for the 19.8% stake.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market size is given for the IFSC subsidiary or its ESG ratings business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "CareEdge Global IFSC Limited, wholly-owned subsidiary of the Company, has received the license from International Financial Services Centers Authority to function as a ESG Rating and Data Product Provider in International Financial Services Centre."
+     },
+     {
+      "doc": "F028",
+      "quote": "the Company has executed Share Purchase Agreements and a Shareholders' Agreement with SBI and NSEIX for the sale of 9.90% equity stake each in CGIL to the aforesaid purchasers."
+     },
+     {
+      "doc": "F033",
+      "quote": "Pursuant to the same, CGIL ceases to be wholly owned subsidiary of the Company. The Company continues to hold 80.20% equity stake in CGIL."
+     }
+    ],
+    "watch": "The licence and partners are in place, but the documents show no clients or revenue yet from the IFSC or ESG business."
+   },
+   {
+    "name": "Operus Consulting Limited – 50:50 joint venture with Vestian",
+    "kind": "partnership",
+    "what": "A board committee approved a joint venture company with Vestian Global Work Place Services Private Limited in March 2026. The company, Operus Consulting Limited, was incorporated on November 20, 2026, with each partner holding 50%. The filings provided do not say what business Operus will carry on.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved March 17, 2026; incorporated November 20, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filings state no investment amount, business scope or revenue. The 'adjacent' label is provisional because the activity of the joint venture is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing in the documents sizes the joint venture. Because it is 50:50, it may also not be consolidated into sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The said company will be a joint venture between the Company and Vestian Global Work Place Services Private Limited."
+     },
+     {
+      "doc": "F034",
+      "quote": "The Company and Vestian each hold a 50% equity stake in Operus."
+     }
+    ],
+    "watch": "Its business, capital commitment and revenue path are all undisclosed, and it has only just been incorporated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-05",
+    "kind": "licence",
+    "with": "Securities and Exchange Board of India (SEBI), with NSE as PaRRVA Data Centre",
+    "what": "Final recognition to act as a Past Risk and Return Verification Agency, run in collaboration with NSE",
+    "opens": "Fee-based verification of risk-return claims by Investment Advisers, Research Analysts and Algorithmic Trading Providers",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "In accordance with SEBI’s PaRRVA framework, the Company, in collaboration with NSE, will verify the risk–return metrics of Investment Advisers, Research Analysts, and Algorithmic Trading Providers on-boarded by stockbrokers and empanelled with recognized Stock Exchanges and Trading Members."
+   },
+   {
+    "date": "2026-03-11",
+    "kind": "licence",
+    "with": "International Financial Services Centres Authority",
+    "what": "Licence for subsidiary CareEdge Global IFSC Limited to act as an ESG Rating and Data Product Provider",
+    "opens": "ESG ratings and data products from the International Financial Services Centre",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "CareEdge Global IFSC Limited, wholly-owned subsidiary of the Company, has received the license from International Financial Services Centers Authority to function as a ESG Rating and Data Product Provider in International Financial Services Centre."
+   },
+   {
+    "date": "2026-10-19",
+    "kind": "partnership",
+    "with": "State Bank of India and NSE IFSC Limited",
+    "what": "Sale of a 9.90% stake each in CareEdge Global IFSC Limited, under a shareholders' agreement; completed November 13, 2026",
+    "opens": "Two large institutional shareholders in the IFSC subsidiary",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "the Company has executed Share Purchase Agreements and a Shareholders' Agreement with SBI and NSEIX for the sale of 9.90% equity stake each in CGIL to the aforesaid purchasers."
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "joint_venture",
+    "with": "Vestian Global Work Place Services Private Limited",
+    "what": "50:50 joint venture company Operus Consulting Limited incorporated",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "The Company and Vestian each hold a 50% equity stake in Operus."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "SEBI's new PaRRVA framework requires independent verification of the performance claims that financial intermediaries make to investors. This creates a new regulated service, and the company is one of its providers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F017",
+    "quote": "PaRRVA is designed to bring transparency and standardisation to performance claims made by financial intermediaries."
+   }
+  ],
+  "summary": "The listed earnings-call transcript (T1) contains only the cover letter giving a weblink, so management's commentary on the call is not available here. Everything below rests on the exchange filings. Three new things stand out. The first is PaRRVA, a SEBI-created service verifying the risk-return claims of advisers, analysts and algo providers, which the company runs with NSE and launched commercially on May 4, 2026. The second is an IFSC subsidiary licensed for ESG ratings and data, in which SBI and NSE IFSC each took 9.90% in November 2026. The third is a 50:50 joint venture with Vestian, Operus Consulting, incorporated November 20, 2026, whose business is not stated. None of these has any revenue, target or market size in the documents, so their potential against ₹519 crore of trailing sales cannot be sized, and their effect on margins is not stated. The existing business is growing on its own: sales rose 20.6% in the latest quarter at a 52% operating margin. Whether any of the new lines will matter to sales and earnings is still unproven.",
+  "nothing_new_because": null
+ }
+}

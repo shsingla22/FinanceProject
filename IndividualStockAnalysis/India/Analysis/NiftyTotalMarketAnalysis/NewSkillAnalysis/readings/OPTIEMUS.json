@@ -1,0 +1,746 @@
+{
+ "symbol": "OPTIEMUS",
+ "stamp": "57b8fdfc364c6f4d6d399d179c2b4f59",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:18:30",
+ "usage": {
+  "input": 32376,
+  "output": 13067,
+  "seconds": 102
+ },
+ "cost_usd": 0.390844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2781.0,
+   "sales_prev_ttm_cr": 1774.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 983.0,
+   "sales_growth_latest_quarter": 1.3516746411483251,
+   "opm_pct": 4.1,
+   "industry": "Telecom -  Equipment & Accessories",
+   "broad_industry": "Telecom -  Equipment & Accessories",
+   "market_value_rank": 723
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849392",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724488",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Optiemus Infracom Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444465",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 14, 2025.",
+    "doc_id": "106444586",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Updates — 'Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106446752",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472584",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106479778",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Change in Corporate Office of the Company'.",
+    "doc_id": "106479827",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Change in Corporate Office of the Company'.",
+    "doc_id": "106479831",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106483908",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106513216",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Report On Transfer Requests Of Physical Shares Re-Lodged Under The Special Window'.",
+    "doc_id": "106529931",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Optiemus Infracom Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533906",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Intimation in terms of SEBI Circular No.: SEBI/HO/MIRSD/DOS3/CIR/P/2018/139 dated November 06, 2018 pertaining to transfer of securities in physical mode'.",
+    "doc_id": "106547461",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106552868",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — change in CIN of the Company",
+    "doc_id": "106554624",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Ai+ Smartphone to expand additional 3M smartphone production capacity in India with Optiemus Electronics Limited\".",
+    "doc_id": "106555530",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106578439",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Optiemus Infracom Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649470",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 30, 2026.",
+    "doc_id": "106649688",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Optiemus Electronics to manufacture Quectel wireless modules in India\".",
+    "doc_id": "106679024",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106680716",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Agreements — Loan Agreement with GDN Enterprises Private Limited, Wholly Owned Subsidiary",
+    "doc_id": "106680731",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Change in Managing Director of Optiemus Electronics Limited, Wholly Owned Subsidiary",
+    "doc_id": "106683454",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Resignation of Mr. Vrajesh Shelat from the position of President-New Projects, Senior Management of the Company, w.e.f. July 31, 2026.",
+    "doc_id": "106719001",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719055",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Optiemus Infracom Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724391",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106758891",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — re-appointment of Mr. Gauri Shankar and Mr. Rakesh Kumar Srivastava as Independent Director of the company w.e.f. April 01, 2027, subject to the approval of shareholders.",
+    "doc_id": "106758898",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106758909",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106759286",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Dispatch of Letter providing web-link of Annual Report 2025-26",
+    "doc_id": "106771505",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Execution of Binding Term Sheet between Optiemus Infracom Limited and Nothing Electronics Private Limited",
+    "doc_id": "106787320",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"CMF by Nothing and Optiemus Group Expand Partnership to Build India's First End-to-End R&D Smartphone Capability\".",
+    "doc_id": "106787340",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Others — Execution of Binding Term Sheet between Optiemus Infracom Limited and Nothing Electronics Private Limited",
+    "doc_id": "106787353",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106830590",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Optiemus Infracom Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847372",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106847468",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Agreements — Optiemus Infracom Limited has informed the Exchange that Operations & Administration Committee of the Board of Directors of the Company at its meeting held today has accorded its approval to grant loan to Bharat Innovative Glass Technologies Private Limited, Joint Venture and Subsidiary Company.",
+    "doc_id": "106873523",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Optiemus Infracom is mainly an electronics contract manufacturer (EMS), working through its subsidiary Optiemus Electronics. It makes smartphones, hearables and wearables, telecom gear, IoT modules, fintech/POS devices and automotive modules for brands such as Ai+, Nothing, Vivo, Quectel and Pinelabs. It says it is No. 1 in India in hearables and wearables. Smartphone manufacturing brought in about ₹500+ crore in each of Q1 and Q2 FY27, against Q2 FY27 consolidated revenue of ₹983 crore, so it is now roughly half of sales. FY26 revenue was ₹1,769 crore and management guides to about ₹3,600 crore for FY27.",
+  "new": [
+   {
+    "name": "Smartphone contract manufacturing for Ai+ (Nxtquantum)",
+    "kind": "customer_class",
+    "what": "In March 2026 the subsidiary signed an agreement with Nxtquantum Shift Technologies to make Ai+ smartphones, tablets, IoT devices and wearables in India. Billing started in March/April 2026, and the company calls it the largest single-program ramp in the subsidiary's history. It has produced about ₹500+ crore of revenue in each of the last two quarters and is the main reason revenue more than doubled.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement announced 2026-03-12; billing began Mar/Apr 2026",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "Q2 FY27 (also ~₹500+ cr in Q1 FY27)",
+     "share_of_sales_pct": 51,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "guidance of doubling overall revenue in FY27, a milestone that will be primarily fuelled by our core EMS vertical",
+     "market": null
+    },
+    "numbers_note": "The documents say '~₹500+ cr' per quarter. The 51% share is our arithmetic: 500 ÷ 983. The EMS vertical as a whole grew 401% year on year in Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Smartphone manufacturing is already about ₹500 crore of the ₹983 crore Q2 FY27 revenue, around half of sales. Management says EMS will drive the FY27 target of ~₹3,600 crore and continued growth to FY29.",
+    "earnings_effect": "Lower margin than the old mix. Consolidated EBITDA margin fell from 8.04% in Q2 FY26 to 4.08% in Q2 FY27, which the company puts down to the shift toward high-volume mobile manufacturing. It says margins rose 64 bps quarter on quarter as Unit 3 ramped up.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This execution was largely driven by smartphone manufacturing (which achieved successive quarters of ₹500+ crore execution) alongside a strategic ramp-up in non-mobile partnerships."
+     },
+     {
+      "doc": "F015",
+      "quote": "Ai+ Smartphone to expand additional 3M smartphone production capacity in India with Optiemus Electronics Limited"
+     },
+     {
+      "doc": "P2",
+      "quote": "EBITDA margins stood at 4.68% (compared to 6.80% in Q1 FY26), primarily reflecting a revenue shift toward high-volume mobile manufacturing."
+     }
+    ],
+    "watch": "Half of sales now depends on one young Indian smartphone brand, at thin margins of about 4%."
+   },
+   {
+    "name": "Branded screen protectors (BIS-mandated import substitution)",
+    "kind": "business_line",
+    "what": "The company is building a branded B2C screen-protector business (SCREENlife, OptiGuard, RhinoTech, Kavach) using in-house dual-stage chemical tempering in Noida. The trigger is mandatory BIS certification for screen protectors from 1 April 2027, which the company expects to restrict imports. It is expanding a brownfield plant from 2 to 5 million pieces a month, due January 2027. It is also leasing a ready greenfield plant in Noida with 20 million pieces a month of capacity, due March 2027, for a total of 2.5 crore units a month. Promoters are to put in about ₹200 crore through a further issue of securities to help fund this.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Brownfield facility inaugurated 'last year'; capex accelerated after the BIS mandate (Q2 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "We now expect our FY28/FY29 revenue to reach ₹6,500 cr./₹8,500 cr. respectively largely driven by our commercial roll-out of our screen protector business from next fiscal and sustained growth in our EMS vertical",
+     "market": "₹20K cr market (imports only, at consumer price); ₹40K cr potential by 2030"
+    },
+    "numbers_note": "Capex is stated as '₹2.5-3bn', i.e. ₹250–300 crore; the lower end is shown. Of that, about ₹200 crore is to come from a promoter issue of securities.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "In August the FY29 target was ₹6,000 crore and excluded screen protectors, cover glass and the new B2C launch. In November it was raised to ₹8,500 crore, 'largely driven' by screen protectors plus EMS growth. FY28 guidance also rose from 30% to 80% growth. Screen protectors are not split out, so the ₹2,500 crore uplift (about 29% of FY29 target) is only an upper indication, and part of it is EMS.",
+    "earnings_effect": "The company calls it a 'scalable, branded and high-margin category', so it would carry higher margins than EMS. It needs ₹250–300 crore of capex funded by equity, debt and internal accruals.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Triggered by the recent BIS compliance mandate, we are accelerating our capex to capture a massive import substitution opportunity in the screen protector segment."
+     },
+     {
+      "doc": "P1",
+      "quote": "We are targeting a total capacity of 2.5 crore units/month (capex in the range of ₹2.5-3bn.) through a two-pronged strategy"
+     },
+     {
+      "doc": "P1",
+      "quote": "To fund this strategic expansion, fund approximately ₹2 billion will be raised through further issue of securities, while the balance would be funded through a prudent mix of debt and internal accruals."
+     }
+    ],
+    "watch": "There is no revenue yet, the plants must be running by March 2027, and the upgraded guidance depends on the BIS deadline holding and on consumers paying for branded protectors."
+   },
+   {
+    "name": "CMF brand JV with Nothing (brand ownership)",
+    "kind": "partnership",
+    "what": "Optiemus signed a binding term sheet with Nothing Electronics for a JV to sell CMF-branded phones and components. Optiemus will initially take 51.1%, and the JV is to carry out R&D, design, sales and marketing. A JV company, The Factory Private Limited, was incorporated in December 2025. All manufacturing is to go to Optiemus' EMS arm. The company calls this a move from contract manufacturer to brand owner, positioned to claim Indian-brand incentives of up to 9.5% under the PLI 2.0 scheme.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV company incorporated 2025-12-19; binding term sheet 2026-09-22",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to take a definitive shape towards the end of FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or investment figure is given for the JV. Only qualitative 'large revenue opportunity for our EMS vertical' language is offered.",
+    "earnings_effect": "Not stated in figures. The company expects it to capture PLI incentives (5% base, plus 3% for R&D and 1.5% for localisation) and to bring captive volume to its EMS plants.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Subject to the fulfilment of conditions precedent and receipt of necessary approvals and execution of definitive agreements, the Company will initially acquire 51.1% of the equity share capital of proposed JV Company."
+     },
+     {
+      "doc": "P1",
+      "quote": "Definitive agreement in progress"
+     }
+    ],
+    "watch": "The definitive agreement and government approvals are still pending, and running a consumer phone brand is a different and riskier business than contract manufacturing."
+   },
+   {
+    "name": "Cover glass JV with Corning (Bharat Innovative Glass Technologies)",
+    "kind": "business_line",
+    "what": "This is a 70:30 JV with Corning International that runs what the company calls India's first finished cover-glass plant, in Tamil Nadu. The plant is ready, and global brands are conducting audits and technical trials. Optiemus put in about ₹10.8 crore through a rights issue in June 2026 and approved a ₹10 crore loan in November 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Facility ready by FY27; customer onboarding expected Q1 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Customer onboarding likely in Q1 FY28",
+     "market": null
+    },
+    "numbers_note": "Optiemus funding: ₹10.80 crore rights subscription (F020) and an unsecured loan of up to ₹10 crore (F037). Total plant capex is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for cover glass.",
+    "earnings_effect": "Loss-making in the investment phase. Together with drones, incubation costs reduced Q2 FY27 EBITDA by ₹3.57 crore and PAT by ₹4.11 crore.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "70:30 JV with Corning International"
+     },
+     {
+      "doc": "P1",
+      "quote": "Customer onboarding likely in Q1 FY28"
+     },
+     {
+      "doc": "P1",
+      "quote": "During the quarter, incubation expenses for Drones and Cover Glass businesses impacted overall EBITDA/PAT by ₹357 Lakhs/₹411 Lakhs, respectively."
+     }
+    ],
+    "watch": "Onboarding slipped from 'Q4 FY27 / Q1 FY28' in August to 'Q1 FY28' in November, and no customer has yet been won."
+   },
+   {
+    "name": "Non-mobile EMS wins (Quectel IoT/automotive modules, power banks, POS, IoT products)",
+    "kind": "customer_class",
+    "what": "The company has added non-phone EMS programmes. These include wireless and automotive connectivity modules for Quectel (from June 2026), power banks for Realfit, IoT products for Vivo and POS devices for Pinelabs. Automotive appears as a new category in the November deck. Management says these lines are lifting margins.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Quectel partnership announced 2026-06-29; ramp-up in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the non-mobile programmes.",
+    "earnings_effect": "Higher margin than phone assembly. The company says these lines helped EBITDA margin improve from 3.44% to 4.08% quarter on quarter.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Optiemus Electronics Limited (OEL) has started a strategic manufacturing partnership with Quectel IoT Technologies PTE LTD. (Quectel), a global provider of IoT and wireless communication technologies, to locally manufacture advanced wireless communication modules in India."
+     },
+     {
+      "doc": "P1",
+      "quote": "These non-mobile segments have not only accelerated our topline growth but also facilitated sequential improvement in EBITDA margins."
+     }
+    ],
+    "watch": "Sizes are undisclosed, so it is unclear whether these lines can offset the margin dilution from smartphones."
+   },
+   {
+    "name": "Noida Unit 3 capacity",
+    "kind": "capacity",
+    "what": "A new EMS plant, Unit 3 in Noida, was commissioned in Q1 FY27. It added 6 million units a year of installed capacity and supports the smartphone ramp-up.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is 6 million units per annum; capex is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Unit 3's output is not separated from total EMS revenue.",
+    "earnings_effect": "The company credits Unit 3's ramp-up and operating leverage for part of the 64 bps quarter-on-quarter EBITDA margin gain. Depreciation rose 44% year on year.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Operational capacity received a significant boost with the commissioning of Noida Unit 3 during the quarter, adding 6 million"
+     }
+    ],
+    "watch": "Higher depreciation is already weighing on profit, which was flat quarter on quarter."
+   },
+   {
+    "name": "Drones (Optiemus Unmanned Systems)",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary is developing defence and precision-agriculture drone platforms. It is pitching state governments and defence bodies for long-term rental and service contracts, and the business is not included in guidance.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company calls it 'medium-term option value' and gives no figures.",
+    "earnings_effect": "Loss-making in incubation. It is part of the ₹3.57 crore EBITDA hit taken together with cover glass in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Service driven business model"
+     },
+     {
+      "doc": "P1",
+      "quote": "Offers medium-term option value"
+     }
+    ],
+    "watch": "No contract has been disclosed, and it adds losses."
+   },
+   {
+    "name": "Second B2C consumer category (unnamed)",
+    "kind": "product",
+    "what": "The company plans to launch a second, unnamed consumer category, described as 'high-growth'. It would be made in-house, branded and sold through Optiemus' distribution network.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Launch planned for Q4 FY27 (earlier Q3 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch expected in Q4 FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The product is not named and no figures are given.",
+    "earnings_effect": "In August the chairman said the B2C initiatives 'should scale B2C revenue and improve overall margins'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launch expected in Q4 FY27"
+     },
+     {
+      "doc": "P2",
+      "quote": "Launch expected in Q3 FY27"
+     }
+    ],
+    "watch": "The launch has already slipped one quarter and the product is undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-12",
+    "what": "Agreement for Optiemus Electronics to manufacture Ai+ smartphones, tablets, IoT devices and wearables, with an additional 3 million smartphone capacity",
+    "customer": "Nxtquantum Shift Technologies India Private Limited (Ai+)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Ai+ Smartphone to expand additional 3M smartphone production capacity in India with Optiemus Electronics Limited"
+   },
+   {
+    "date": "2026-06-29",
+    "what": "Manufacturing partnership to make Quectel wireless and automotive connectivity modules in India",
+    "customer": "Quectel IoT Technologies PTE LTD.",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F019",
+    "quote": "Optiemus Electronics to manufacture Quectel wireless modules in India"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-22",
+    "kind": "joint_venture",
+    "with": "Nothing Electronics Private Limited",
+    "what": "Binding term sheet for a JV to commercialise and sell CMF products including mobile phones, with Optiemus taking 51.1% initially",
+    "opens": "Brand ownership with R&D, design and sales, plus captive manufacturing volume and Indian-brand PLI incentives",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Subject to the fulfilment of conditions precedent and receipt of necessary approvals and execution of definitive agreements, the Company will initially acquire 51.1% of the equity share capital of proposed JV Company."
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "joint_venture",
+    "with": "Nothing (The Factory Private Limited)",
+    "what": "Incorporation of a JV and subsidiary company of Optiemus and Nothing",
+    "opens": "The legal vehicle for the Nothing partnership",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "the Ministry of Corporate Affairs (“MCA”) has approved the incorporation of The Factory Private Limited, Joint Venture and Subsidiary of the Company, on 19 th December, 2025."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "joint_venture",
+    "with": "Corning International (via Bharat Innovative Glass Technologies)",
+    "what": "Rights-issue subscription of 1,07,99,460 shares in the 70:30 cover-glass JV",
+    "opens": "Upstream cover-glass manufacturing for smartphone OEMs",
+    "value_cr": 10.8,
+    "doc": "F020",
+    "quote": "acquire 1,07,99,460 (One Crore Seven Lakh Ninety-Nine Thousand Four Hundred Sixty) equity shares of Bharat Innovative Glass Technologies Private Limited (\"Bigtech\"), a Joint Venture and Subsidiary of the Company"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "joint_venture",
+    "with": "Bharat Innovative Glass Technologies Private Limited",
+    "what": "Unsecured loan of up to ₹10 crore to the cover-glass JV",
+    "opens": "Funding of the cover-glass business before customer onboarding",
+    "value_cr": 10,
+    "doc": "F037",
+    "quote": "accorded its approval to enter into a loan agreement with Bharat Innovative Glass Technologies Private Limited (“Bigtech”), a Joint Venture and Subsidiary of the Company"
+   },
+   {
+    "date": "2026-03-12",
+    "kind": "partnership",
+    "with": "Nxtquantum Shift Technologies India Private Limited (Ai+)",
+    "what": "Manufacturing of Ai+ smartphones, tablets, IoT and wearables",
+    "opens": "Large-scale smartphone EMS volume",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "a press release is being issued by Optiemus Electronics Limited, a wholly owned subsidiary of the Company, in respect of its agreement with Nxtquantum Shift Technologies India Private Limited"
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "partnership",
+    "with": "Quectel IoT Technologies PTE LTD.",
+    "what": "Local manufacture of wireless communication modules",
+    "opens": "IoT and automotive connectivity module manufacturing",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Optiemus Electronics Limited (OEL) has started a strategic manufacturing partnership with Quectel IoT Technologies PTE LTD. (Quectel), a global provider of IoT and wireless communication technologies, to locally manufacture advanced wireless communication modules in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Mandatory BIS and fog-marking certification for screen protectors from 1 April 2027, which the company expects to curb grey-market imports",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "BIS and fog marking compliance effective from 01.04.2027"
+   },
+   {
+    "condition": "Government Mobile Phone Manufacturing Scheme (PLI 2.0) of ₹62,500 crore, with up to 9.5% stackable incentives for Indian brands",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Cabinet-approved ₹62,500 crore scheme · FY27-FY31"
+   },
+   {
+    "condition": "Revenue mix shifting to high-volume, low-margin mobile manufacturing, which compresses margins",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "EBITDA margins stood at 4.68% (compared to 6.80% in Q1 FY26), primarily reflecting a revenue shift toward high-volume mobile manufacturing."
+   }
+  ],
+  "summary": "The biggest change already visible in the numbers is smartphone contract manufacturing for Ai+. It brings in about ₹500+ crore a quarter, roughly half of Q2 FY27 sales of ₹983 crore. It drove 135% year-on-year revenue growth but halved the EBITDA margin to about 4% (8.04% a year earlier). Several further new businesses are being built: branded screen protectors, a CMF brand JV with Nothing, a cover-glass JV with Corning, drones and an unnamed second B2C category. None of these has revenue yet. The screen-protector business is the most concrete. It rests on a BIS mandate from April 2027, ₹250–300 crore of capex for 2.5 crore units a month, and a ₹20,000 crore import market. It underpins the November upgrade of guidance from ₹6,000 crore to ₹8,500 crore of FY29 revenue, with FY28 raised to ₹6,500 crore. That upgrade suggests screen protectors and EMS could add up to about ₹2,500 crore by FY29, though the split between them is not given. Screen protectors and the CMF brand are described as higher-margin, while cover glass and drones are currently losing about ₹4 crore a quarter at PAT. Several dates have slipped (the B2C launch from Q3 to Q4 FY27, cover-glass onboarding to Q1 FY28). The revised deck also restates Q1 FY27 EBITDA from ₹41.3 crore to ₹30.4 crore. The Nothing JV still lacks a definitive agreement.",
+  "nothing_new_because": null
+ }
+}

@@ -123,7 +123,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “However, the financial year 2025–26 proved challenging for the overall tiller market due to delays in the implementation of various subsidy schemes by the Central and State Governments, driven by complex disbursement processes, which led to lower end customer purchases.”
 - *annual report, year to 31 Mar 2026* — “Additionally, portable generators are being widely adopted for charging drones, which have diverse applications across agriculture and defense fields.”
 
-**Across the industry** (Industrial Products): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Industrial Products): of the 35 other companies read, 97% have a condition working for them that is at least moderate.
 
 ## Management
 

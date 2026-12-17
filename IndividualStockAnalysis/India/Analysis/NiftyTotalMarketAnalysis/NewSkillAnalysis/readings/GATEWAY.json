@@ -1,0 +1,643 @@
+{
+ "symbol": "GATEWAY",
+ "stamp": "7076c9ad411672a60038859350096bfc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:01",
+ "usage": {
+  "input": 93907,
+  "output": 13281,
+  "seconds": 106
+ },
+ "cost_usd": 0.641248,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2223.0,
+   "sales_prev_ttm_cr": 2055.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 580.0,
+   "sales_growth_latest_quarter": 0.022927689594356204,
+   "opm_pct": 22.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 1075
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844826",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738686",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620906",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531906",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106436539",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831959",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726231",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'regarding report received from Registrar and Share Transfer Agent on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106441756",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial acquisition of shares and takeovers) Regulations, 2011'.",
+    "doc_id": "106461565",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Intimation regarding Report received from Registrar and Share Transfer Agent on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106467176",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Disclosures under SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106476554",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Intimation Report Received From Registrar And Share Transfer Agent On Re-LodgemIntimation Regarding Report Received From Registrar And Share Transfer Agent On Re-Lodgement Of Transfer Requests Of Physical Shares.'.",
+    "doc_id": "106494758",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Gateway Distriparks Limited acquires land to build ICD in Indore\".",
+    "doc_id": "106515819",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Gateway Distriparks Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523477",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release on the un-audited Financial Results for the quarter ended on December 31, 2025\".",
+    "doc_id": "106523569",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Resignation — Resignation of Mr Manoj Singh as Chief Strategy Officer of the company w.e.f. February 13, 2026.",
+    "doc_id": "106529980",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Disclosures under SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106571360",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial acquisition of shares and takeovers) Regulations, 2011'.",
+    "doc_id": "106573537",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Gateway Distriparks Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612663",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Audited Financial Results for the quarter and year ended on March 31, 2026\".",
+    "doc_id": "106612678",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Gateway Distriparks Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726157",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release on the un-audited Financial Results of the Company for the quarter ended on June 30, 2026\".",
+    "doc_id": "106726171",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr Ishaan Gupta as Managing Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106726300",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Ms Vanita Yadav as Non- Executive Independent Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106726301",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for financial year 2025-26.'.",
+    "doc_id": "106768197",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Dispatch Of Letter To Members Whose E-Mail Addresses Are Not Registered With Company/Registrar & Transfer Agent/Depository Participants Under Regulation 36(1)(B) Of SEBI LODR, Regulations, 2015'.",
+    "doc_id": "106768271",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'ESG Rating assigned by CRISIL ESG Ratings & Analytics Limited'.",
+    "doc_id": "106816202",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Gateway Distriparks Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831932",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106831934",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106831949",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106831955",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Gateway Distriparks announces its Q2 results\".",
+    "doc_id": "106831965",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release (Revised) — a revised press release dated October 28, 2026, titled \"Revised Press Release on the Unaudited Financial Results for the quarter ended on September 30, 2026\".",
+    "doc_id": "106832018",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Revised Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information (UPSI)under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106832278",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Gateway Distriparks Wins Contract to Operate Common Rail Yard at JNPA\".",
+    "doc_id": "106864577",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Gateway Distriparks to start EXIM Rail Operations at MMLP New Ankleshwar \".",
+    "doc_id": "106874988",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gateway Distriparks runs rail-linked inland container depots (ICDs) in North and West India, a fleet of 35 container trains, and container freight stations (CFS) at four major ports. It carries export-import containers between the western ports and inland industrial areas. Through its 50.01% listed subsidiary Snowman Logistics, it also runs India's largest cold-chain warehousing and refrigerated distribution business. In Q2 FY27 consolidated revenue from operations was ₹580.1 crore. Of this, the container business (rail, ICD, CFS and road) earned ₹417.9 crore, about 72%, and Snowman earned ₹164.9 crore of total revenue, about 28%. The company handled 191,749 TEUs in the quarter.",
+  "new": [
+   {
+    "name": "Ankleshwar MMLP – EXIM rail operations",
+    "kind": "capacity",
+    "what": "Ankleshwar in Gujarat is a multi-modal logistics park run on an asset-light model, with Gateway as the exclusive container train operator. Domestic volumes started there earlier. EXIM (export-import) permissions are now in place, and the company announced on 1 December 2026 that EXIM rail operations are starting. Management says the existing competing ICD in the area is full and handles about 5,000 TEUs, and it aims to reach a similar number within 3 to 4 years. It also plans to use Ankleshwar as a hub for mixed trains bound for JNPT.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Domestic volumes began in FY26; EXIM permissions were received in Q2 FY27; EXIM operations were announced on 1 December 2026 (F029).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "within 3, 4 years, we should be doing a similar number (about 5,000 TEUs, the estimated volume of the existing ICD there)",
+     "market": "The existing ICD at Ankleshwar is estimated by management to handle about 5,000 TEUs, and it is full."
+    },
+    "numbers_note": "The transcript does not make clear whether the 5,000 TEU figure is per month. An analyst in T1 described it as a 5,000 TEU per month target. Management does not disclose location-wise throughput.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Assume 5,000 TEUs a month (60,000 a year) at the FY26 container average of about ₹21,000 revenue per TEU. That gives roughly ₹125 crore, about 5–6% of the ₹2,223 crore trailing sales. Management says realisation per TEU will be lower because the haul is shorter, and the target is 3–4 years out, so the 2–5% band is more likely.",
+    "earnings_effect": "Management calls it a direct addition to revenue and EBITDA. Revenue per TEU will be lower because of the shorter lead distance, so management says it will focus on absolute EBITDA rather than per-TEU figures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ankleshwar has got all its EXIM permissions now in place. So Q3, we'll see some volumes of that come in."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we also estimate that, say, within 3, 4 years, we should be doing a similar number."
+     },
+     {
+      "doc": "T2",
+      "quote": "So that will be a direct addition to our revenue and EBITDA by adding more volume."
+     }
+    ],
+    "watch": "EXIM had been expected by September 2026 and only started in December. The ramp-up depends on adding shipping lines and bill-of-lading points, which takes time."
+   },
+   {
+    "name": "Domestic container rail business",
+    "kind": "business_line",
+    "what": "Gateway has historically carried only export-import containers. It has now started domestic container rail movements, mainly from Ankleshwar to its northern ICDs. It uses about 800 to 900 owned domestic containers plus leased ones, and won a tender to handle ArcelorMittal steel-coil rakes. Management wants to reach 1,000 or more domestic TEUs a month within two years, and says domestic could eventually be 10–15% of the business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started in FY26 (discussed in the Q2 FY26 call of November 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we want to do 1,000 plus TEUs of domestic in the next 2 years per month; maybe 10% - 15% of our business can be domestic in, after a few years",
+     "market": null
+    },
+    "numbers_note": "In August 2026 (T2), management said domestic volume was roughly 500 containers a month.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At 1,000 TEUs a month (12,000 a year), domestic volume would be about 1.5% of FY26 throughput of 764,065 TEUs, at lower revenue per TEU. The longer-term goal of 10–15% of the container business (about 72% of sales) would be roughly 7–11% of total sales, but that is set 'after a few years'. Three years out, 2–5% is the reasonable band.",
+    "earnings_effect": "Revenue and EBITDA per TEU are lower than EXIM. Management says it uses the same team, trains and terminals, so it is an incremental top-up. Upfront costs, such as leasing and repositioning containers, hurt Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "It still won't be a major contributor like EXIM, but maybe 10% - 15% of our business can be domestic in, after a few years."
+     },
+     {
+      "doc": "T3",
+      "quote": "although it's less in terms of percentage right now, the revenue and EBITDA is lower on the domestic side, which we said would happen."
+     }
+    ],
+    "watch": "Scale is still small, and the business depends on finding return loads. It could dilute per-TEU margins without adding much to absolute EBITDA."
+   },
+   {
+    "name": "Indore ICD (Central India)",
+    "kind": "capacity",
+    "what": "This is a new rail-linked ICD near Indore in Madhya Pradesh, a region the company does not serve today. The land, now 26.4 acres, was bought by direct registry. Civil and rail works are in full swing. Planned capacity is about 120,000 TEUs a year, and management says the market there mainly uses JNPT.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquisition was announced on 2 February 2026 (F006); construction is under way.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "We're targeting by within December 2027, if we can be operational. It takes 2 years to ramp it up after operations",
+     "market": null
+    },
+    "numbers_note": "Of the ₹150 crore capex, about ₹50 crore had been spent on land by May 2026. Timing has moved: 'by 2028' in T2 and T3, then 'within December 2027' in T1, while the Q2 presentation says Q4 FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only capacity is stated: 120,000 TEUs a year, against FY26 throughput of 764,065 TEUs. No volume or revenue target is given. Operations start around end-2027 with a two-year ramp-up, so little of the capacity will be used within three years.",
+    "earnings_effect": "Not stated specifically. Management targets at least a 15% IRR and a 7-year payback on new projects.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We're targeting by within December 2027, if we can be operational."
+     },
+     {
+      "doc": "T4",
+      "quote": "So it should be operational within 2 years, and we're looking at about 120,000 TEUs per year capacity at the terminal."
+     },
+     {
+      "doc": "T3",
+      "quote": "with the Indore project is a INR150 crores project, out of which we've spent about INR50 crores for the land already."
+     }
+    ],
+    "watch": "The rail link depends on a new Indore–Dahod corridor and on customs approvals. Volume also depends on shipping lines calling more at JNPT."
+   },
+   {
+    "name": "JNPA common rail yard operation",
+    "kind": "order",
+    "what": "In November 2026 the company announced it had won a contract to operate the common rail yard at JNPA (JNPT port). JNPT is now connected to the Western Dedicated Freight Corridor, but it is only about 5% of Gateway's rail volume. The documents give no value, term or other details.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced 18 November 2026 (F028).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the press-release title is in the documents; the contract value is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value or volume for the contract.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "Gateway Distriparks Wins Contract to Operate Common Rail Yard at JNPA"
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, it's about 5%, but we are hopeful that this will increase going forward"
+     }
+    ],
+    "watch": "Its size and economics are unknown, and JNPT rail volumes have not yet risen after the DFC connection."
+   },
+   {
+    "name": "Snowman Logistics cold chain consolidated as subsidiary",
+    "kind": "acquisition",
+    "what": "Gateway raised its stake in Snowman Logistics to 50.01%, and Snowman has been consolidated as a subsidiary since 24 December 2024. This adds a cold-chain warehousing, transport and 5PL distribution business, about 28% of consolidated revenue. Management targets ₹1,000 crore of Snowman revenue, now more realistically by FY29, at about 15% blended EBITDA margin. It says Snowman is on track to cross ₹100 crore EBITDA this year. Around 23,000 to 24,000 pallets of new capacity are being built.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Consolidated as a subsidiary with effect from 24 December 2024.",
+    "numbers": {
+     "revenue_cr": 343.2,
+     "revenue_period": "H1 FY27 (total revenue)",
+     "share_of_sales_pct": 28,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "INR1,000 crores is still our plan. Maybe it gets deferred by a year or so. ... It's a 15% EBITDA margin on a blended basis, and we have a INR150 crores EBITDA.",
+     "market": "Snowman has about 160,000 pallets against the next competitor's 80,000, but only about 3%–4% of the entire cold storage market including the unorganised segment."
+    },
+    "numbers_note": "The 28% share is Q2 FY27 Snowman total revenue of ₹164.9 crore divided by consolidated revenue from operations of ₹580.1 crore. Capex of about ₹50 crore is the FY27 guideline for Snowman (T3).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Snowman is already about 28% of consolidated sales (₹164.9 crore of ₹580.1 crore in Q2 FY27). The ₹1,000 crore revenue target for around FY29 would remain well above 25% of group sales.",
+    "earnings_effect": "Its EBITDA margin (Q2 FY27: ₹25.3 crore on ₹164.9 crore, about 15%) is below the container business at about 25%. Profit after tax is near nil (₹1.0 crore in Q2 FY27) because of interest and depreciation from reinvestment. This dilutes consolidated margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "INR1,000 crores is still our plan. Maybe it gets deferred by a year or so."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, this year, we're probably on track to cross INR100 crores EBITDA again."
+     },
+     {
+      "doc": "T1",
+      "quote": "So PAT, like I said, because we're reinvesting, the interest and depreciation will continue to be there."
+     }
+    ],
+    "watch": "Warehousing margins have fallen over the years. 5PL growth was only 1–2% with no new customers this year, and profit is likely to stay thin."
+   },
+   {
+    "name": "Jaipur ICD",
+    "kind": "capacity",
+    "what": "This is a planned ICD at Jaipur in Rajasthan on 40 acres. It has been stalled for about two years by a Benami law dispute over land bought through an aggregator, worth about ₹8–9 crore. Final arguments are complete and the court's order is reserved. Management says the ICD could be running within up to 18 months of a favourable order, at about ₹70 crore of capex.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned for several years; stalled by litigation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "To be operational 12–18 months after legal matter is resolved.",
+     "market": null
+    },
+    "numbers_note": "Capex of about ₹70 crore is from T3. Land owned outright is about ₹21 crore; the disputed aggregator land is about ₹8–9 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or volume target is stated, and the start depends on a court order.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So all the final arguments have happened now and the order is reserved."
+     },
+     {
+      "doc": "T4",
+      "quote": "No, because you need 1 kilometer length to make an ICD viable. And without the aggregator land, we don't have that."
+     }
+    ],
+    "watch": "An adverse court order would block the project entirely."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-18",
+    "what": "Contract to operate the common rail yard at JNPA (JNPT port); value not disclosed. Operating a port's common rail yard is a different role from running its own terminals.",
+    "customer": "JNPA",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F028",
+    "quote": "Gateway Distriparks Wins Contract to Operate Common Rail Yard at JNPA"
+   },
+   {
+    "date": "2026-05-07",
+    "what": "Tender win to handle steel-coil rakes at the Ankleshwar MMLP, a domestic revenue stream the company was not in before.",
+    "customer": "ArcelorMittal",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "And this last quarter, we've won a tender with ArcelorMittal and started doing steel coil rake handling from there."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Snowman's 5PL scope with one major customer expanded from 2–3 geographies to pan-India.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Now we will be doing pan-India for them."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-08-08",
+    "kind": "partnership",
+    "with": "Sawariya Group (Ankleshwar MMLP owner, as named by an analyst in T3)",
+    "what": "Asset-light arrangement under which Gateway is the exclusive container train operator at the New Ankleshwar MMLP.",
+    "opens": "A new Gujarat hub for EXIM and domestic rail, and JNPT-bound mixed trains, without owning the terminal.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "New Ankleshwar MMLP operates under an asset-light model with GDL as the exclusive container train operator."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "acquisition",
+    "with": "Landowners at Indore (direct registry)",
+    "what": "Purchase of land, now 26.4 acres, to build the Indore ICD.",
+    "opens": "Entry into the Central India / Madhya Pradesh EXIM market, mainly served through JNPT.",
+    "value_cr": 50,
+    "doc": "F006",
+    "quote": "Gateway Distriparks Limited acquires land to build ICD in Indore"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia war since April 2026 disrupted shipping and shrank container volumes in Gateway's markets. Q1 FY27 was hit hard; Q2 recovered to about 100,000 rail TEUs, but full-year double-digit growth is now uncertain.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The market has de-grown in the markets that we operate in. Basically, it's due to the war situation only, that's been going on since April."
+   },
+   {
+    "condition": "The Western Dedicated Freight Corridor is now fully connected to JNPT, allowing double-stack trains. Gain depends on shipping lines calling more at JNPT and on road-to-rail shift, and has not yet shown up in volumes.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Right now, we've estimated maybe 10,000, 15,000 TEUs moving to North by road can be shifted by the DFC, but it takes time."
+   },
+   {
+    "condition": "Steep state minimum-wage hikes and the new labour codes raise costs, which are passed on to customers only at annual contract renewals.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Karnataka, for example, they raised minimum wages by close to 70%."
+   },
+   {
+    "condition": "Moving to the concessional tax regime from April 2026 raised the book tax rate, cutting reported profit after tax, though cash tax is broadly unchanged because accumulated MAT credit is being used.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "The tax rate for the current year is 25.17%, against an effective rate of 9.57% in the previous year due to availment of MAT credit."
+   },
+   {
+    "condition": "Railway timetable trains and double-stack services are making rail transit times competitive with road, especially for exporters.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes, definitely, it is now railways is easily able to compete with the road in terms of transit."
+   }
+  ],
+  "summary": "Gateway's core rail-ICD and CFS business is mature. Revenue was roughly flat year on year in Q2 FY27 (+1% for the container business), and EBITDA margins held at about 25%. The largest change in the group is the cold-chain business Snowman Logistics, consolidated as a subsidiary since December 2024. It is already about 28% of sales and targets ₹1,000 crore of revenue around FY29, but at about 15% EBITDA margin and near-zero profit. Within the container business, the genuinely new pieces are small so far. EXIM operations at the Ankleshwar MMLP began in December 2026, with a 3–4 year goal of matching the roughly 5,000 TEU volume of the existing ICD there. A domestic container rail business is running at about 500 containers a month against a 1,000+ per month goal. A contract to operate JNPA's common rail yard was won in November 2026, with no value disclosed. Each of these could reach about 2–5% of sales in three years, at lower revenue per TEU than the existing EXIM business. The Indore ICD (120,000 TEUs a year, ₹150 crore capex, targeted for around December 2027) and the litigation-bound Jaipur ICD are capacity additions mainly beyond the next two years. The Western DFC link to JNPT is a potential tailwind, but it depends on shipping lines and has not yet moved volumes, while the West Asia war and wage inflation weigh on the near term.",
+  "nothing_new_because": null
+ }
+}

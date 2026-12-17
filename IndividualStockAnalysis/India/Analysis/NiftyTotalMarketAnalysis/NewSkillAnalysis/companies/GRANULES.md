@@ -203,15 +203,15 @@ From the documents:
 - *call of 6 Nov 2026* — “The inspection concluded with a Form 483 containing eleven observations.”
 - *call of 28 Jan 2026* — “While we are seeing good growth, and that's what facilitated the growth in some of our regions this quarter, we do see some amount of price erosion also in paracetamol.”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 25 Sep 2026 | ownership: within promoter family | Promoter Krishna Prasad Chigurupati sold 6.94% of the capital, falling to 24.06%, while promoter Uma Devi Chigurupati acquired 9.12%, rising to 12.51%. The Chigurupati promoter group's total holding slipped from 38.82% to 37.39%. No outside promoter arrived and none left. | 60 |
+| 25 Sep 2026 | ownership: within promoter family | Promoter Krishna Prasad Chigurupati sold about 6.94% of the capital, and his fellow promoter Uma Devi Chigurupati acquired about 9.12% on the open market. The Chigurupati family stays in control. The family's total holding slipped from 38.82% to 37.39% over the year. | 60 |
 
 ## A newer company
 

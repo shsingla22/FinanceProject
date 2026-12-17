@@ -1,0 +1,813 @@
+{
+ "symbol": "JAINREC",
+ "stamp": "9d062114eb7918ab0329e41a4a266cc6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:48",
+ "usage": {
+  "input": 125912,
+  "output": 13919,
+  "seconds": 108
+ },
+ "cost_usd": 0.782028,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11941.0,
+   "sales_prev_ttm_cr": 7204.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3337.0,
+   "sales_growth_latest_quarter": 0.5785241248817408,
+   "opm_pct": 4.2,
+   "industry": "Diversified Metals",
+   "broad_industry": "Diversified Metals",
+   "market_value_rank": 584
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856763",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733108",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638957",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538958",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842506",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722828",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Financial results for the period ended 30-Jun-2025 in Machine Readable Form / Legible copy'.",
+    "doc_id": "106439837",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106469627",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates- Newspaper Advertisement regarding Postal Ballot",
+    "doc_id": "106473139",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Jain Resource Recycling Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526164",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526194",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526237",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Rescheduling of Adjourned Meeting of the Audit Committee and Board of Directors",
+    "doc_id": "106534808",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106545706",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Acquisition of Equity Shares in Captive Generating Plant Companies for Captive Use of Electricity",
+    "doc_id": "106575083",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Corrigendum to Intimation dated March 30, 2026 under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition of Equity Shares in Captive Generating Plant Companies for Captive Use of Electricity",
+    "doc_id": "106586292",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Jain Resource Recycling Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106627456",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation — Resignation of Mr. Bibhu Kalyan Rauta as Company Secretary & Compliance Officer of the company w.e.f. Jun 20, 2026.",
+    "doc_id": "106627463",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of M/s. SKK & Co. and M/s. RKVT and Co. as Joint Internal Auditors of the Company",
+    "doc_id": "106627501",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr. B Venkateshwar as the Cost Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106627504",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106628255",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for Board Of Directors Have Considered And Approved The Alteration Of Object Clause In Memorandum Of Association Of The Company And Approved The Notice Of Extra Ordinary General Meeting",
+    "doc_id": "106690392",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Appointment — Appointment of Mr ARAVINDKUMA as Company Secretary & Compliance Officer of the company w.e.f. July 08, 2026.",
+    "doc_id": "106690398",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106690718",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Disruption of Operations — occurence of Fire Accident at Manufacturing Facility",
+    "doc_id": "106697233",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Disruption of Operations — Intimation under Regulation 30 of SEBI (LODR) - receipt of Order from Directorate of Industrial Safety and Health",
+    "doc_id": "106698838",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Disclosure of material issue — Jain Resource Recycling Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106714237",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Jain Resource Recycling Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the quarter and three months ended June 30, 2026.",
+    "doc_id": "106722535",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Mr as Independent Director of the company w.e.f. August 03, 2026.",
+    "doc_id": "106722601",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation — Resignation of Mr Kandaswamy as Independent Director of the company w.e.f. August 03, 2026.",
+    "doc_id": "106722616",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106722671",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106722679",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Disclosure of material issue — Jain Resource Recycling Limited has informed the Stock Exchanges regarding the order permitting resumption of manufacturing operations at its Unit-II manufacturing facility, including the shed affected by the fire incident.",
+    "doc_id": "106727421",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — intimation of process of despatch of letter containing the Weblink of the Annual report",
+    "doc_id": "106727558",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 22, 2026 relating to appointment of Independent Directors",
+    "doc_id": "106753303",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation — Resignation of Ms Revathi Raghunathan as Independent Director of the company w.e.f. August 19, 2026.",
+    "doc_id": "106753307",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Appointment — Appointment of Ms Kajal Mayur Saiya as Independent Director of the company w.e.f. August 22, 2026.",
+    "doc_id": "106753309",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Appointment — Appointment of Mr Prakash Kumar Behera as Independent Director of the company w.e.f. August 22, 2026.",
+    "doc_id": "106753313",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — Change in Composition of Committee",
+    "doc_id": "106753314",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106753350",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106753355",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Acquisition of Equity shares of Jain Ikon Global Ventures FZC, Subsidiary of the Company pursuant to Loan Conversion Agreement",
+    "doc_id": "106757036",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Agreements — execution of Loan Conversion agreement with Jain Ikon Global Ventures FZC, Subsidiary of the Company",
+    "doc_id": "106757040",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — the outcome of Circular Resolution passed by the Board of Directors Approving 1. Reallocation of unutilised proceeds of the Initial Public Offer; 2. Postal Ballot Notice.",
+    "doc_id": "106810127",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106818553",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106818560",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Jain Resource Recycling Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841367",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106848098",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production of busbar by Jain Green Technologies Private Limited, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106874411",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — transfer of equity shares in wind power company to its wholly owned subdidiary",
+    "doc_id": "106884069",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jain Resource Recycling is a Chennai-based recycler of non-ferrous metal scrap. It buys copper, lead and aluminium scrap from more than 120 countries and in India, and sells copper ingots and billets, LME-registered lead ingots, aluminium alloys, tin and plastic granules to more than 350 customers in over 20 countries. In H1 FY27 copper and copper ingots were 62% of revenue, lead and lead alloys 26%, copper value-added products 8%, aluminium 3% and others 1%, and exports were 50% of revenue. Sales for the four quarters to September 2026 were ₹11,941 crore against ₹7,204 crore a year earlier, but the operating margin is thin: the EBITDA margin was 4.2% in Q2 FY27 against 7.6% a year earlier.",
+  "new": [
+   {
+    "name": "Copper anode / value-added copper products (Jain Green Technologies)",
+    "kind": "capacity",
+    "what": "A wholly owned subsidiary, Jain Green Technologies, has built a value-added copper plant at Gummidipoondi. It refines the company's recycled copper into anodes, and later cathodes, wire rod and busbar. Both 800 MT/month anode furnaces are commissioned, the first in March 2026 and the second on 6 July 2026, for a total of 1,600 MT/month. This segment sold 3,575 MT worth ₹469 crore in H1 FY27, about 7.8% of revenue, and it is already a separately reported segment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First anode furnace commissioned March 2026; second furnace commissioned 6 July 2026 (F018).",
+    "numbers": {
+     "revenue_cr": 469,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "Overall, on an average, management expects 2% to 3% addition to the bottom line from present levels on value-added copper volumes; authorised capacity 12,000 MTPA",
+     "market": null
+    },
+    "numbers_note": "The Q2 FY27 segment revenue for value-added products is shown as ₹347.3 crore in the P1 chart, about 10% of Q2 sales. Capex figures differ by document. The Phase I anode capex was ₹98 crore (P1). Management put the whole value-added plant at about ₹120 crore (T1). Earlier, Phase I was planned at ₹95 crore (P2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment was already 7.8% of H1 FY27 revenue at ₹469 crore on 3,575 MT, and Q2 alone was ₹347.3 crore of ₹3,337 crore. Full use of the 12,000 MTPA authorised capacity at the H1 realisation of about ₹13 lakh per tonne would be roughly ₹1,575 crore, about 13% of trailing sales.",
+    "earnings_effect": "Management says value-added products carry higher margins than ingots. For now, though, EBITDA per tonne is ₹14,434 against ₹37,237 for copper ingots, because fixed costs are under-absorbed during ramp-up. It is currently a drag on the blended margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Both phases of copper anode plant, each with a capacity of 800 metric tons per month have now been commissioned, taking our total installed capacity to 1,600 metric tons per month."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the first half of financial year '27, sales volumes were approximately 3,575 metric tons."
+     },
+     {
+      "doc": "P1",
+      "quote": "Copper value-added products command higher margins compared to recycled copper ingots."
+     }
+    ],
+    "watch": "Phase II is still in trial runs, and the segment's EBITDA per tonne is less than half that of plain ingots, so the margin uplift is not yet proven."
+   },
+   {
+    "name": "Copper cathode, busbar and wire rod lines",
+    "kind": "product",
+    "what": "These are the next stages of the same Jain Green Technologies plant. They take the company into electrolytically refined cathodes (it is aiming for LME-grade quality), copper wire rod, and busbar and profiles, which are new products and partly new customers for it. The first 750 MT/month cathode line started on 5 November 2026 and the 1,500 MT/month busbar line on 30 November 2026. The 600 MT/month wire rod line is targeted for Q3 FY27, and cathode Phase II for Q4 FY27. Management says about 70% of cathode output will be used in-house for wire rod and busbar.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Cathode production from 5 Nov 2026 (F042); busbar from 30 Nov 2026 (F043).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year we 750 tons of cathode we are planning to produce. Substantially around 600 tons of wire rods; cathode adds 1% to 1.5% and wire rod a further ~1% to bottom line; overall 2% to 3%",
+     "market": null
+    },
+    "numbers_note": "Timelines have repeatedly slipped. Cathode was expected in March 2026 (T4), then in Q2 FY27 (T2), and started in November 2026. Wire rod moved from Q1 FY27 to August 2026 to Q3 FY27. P1 put busbar at Q4 FY27, but production began on 30 November 2026. Cathode capex is about 60% of the ₹120 crore total (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This revenue will be reported inside the value-added segment above, and much of the cathode is consumed in-house, so the documents give no separate revenue figure for these lines.",
+    "earnings_effect": "Management says the lines are margin-accretive: cathode would add 1% to 1.5% and wire rod about another 1%. Busbar and profiles would add between 1% and 3%, and up to 5% in exceptional cases. The benefit is expected to build gradually as production stabilises.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "has successfully commenced operations of the Copper Cathode production line at its Unit III manufacturing facility situated at Gummidipoondi, Tamil Nadu, on November 05, 2026, with an initial production capacity of 750 MT per month."
+     },
+     {
+      "doc": "F043",
+      "quote": "has successfully commenced operations of the Busbar production line at its Unit III manufacturing facility situated at Gummidipoondi, Tamil Nadu, on November 30, 2026, with an initial production capacity of 1500 MT per month."
+     },
+     {
+      "doc": "T1",
+      "quote": "Overall, on an average, I believe it would be between 2% and 3% of addition to the bottom line from the present levels."
+     }
+    ],
+    "watch": "LME-grade cathode quality, customer qualification and the actual margin gain are all still unproven."
+   },
+   {
+    "name": "Jain CY Circular Solutions – Ahmedabad copper scrap plant",
+    "kind": "partnership",
+    "what": "This is a 52%-owned subsidiary formed with C&Y Group Investments Inc. (USA) to process motor, alternator, starter and cable scrap in Ahmedabad. It gives the company its first plant in western India and a new raw-material source. The plant began commercial operations and booked ₹25.4 crore of revenue in Q2 FY27. Its current capacity is about 12,000 MT, ramping towards about 25,000 MT a year of copper output.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "JV formed October 2025; company incorporated December 2025; revenue from Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 25.4,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 0.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "this project is going to add on the top line somewhere around maybe INR650 crores (T4); ramp-up towards ~25,000 MT of annual copper output",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹25.4 crore divided by ₹3,337 crore of Q2 sales. The ₹30 crore capex is from T3. The ₹650 crore figure was given in February 2026, 'according to our ratio in the partnership'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated ₹650 crore top-line addition is about 5.4% of trailing sales of ₹11,941 crore. It would be a smaller share if group sales keep growing.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The unit has commenced commercial operations and recorded approximately INR25.4 crores of revenue during quarter 2."
+     },
+     {
+      "doc": "T4",
+      "quote": "So this project is going to add on the top line somewhere around maybe INR650 crores added to our balance sheet according to our ratio in the partnership."
+     }
+    ],
+    "watch": "The ramp-up to 25,000 MT is 'subject to all necessary regulatory approvals', and no margin has been disclosed."
+   },
+   {
+    "name": "Kuwait battery recycling investment (Abraj Al-Khaleej)",
+    "kind": "geography",
+    "what": "The company is taking a 25% stake in a Kuwaiti battery-recycling company. It will process battery scrap locally and ship the material to the company's Indian lead plants, which gives it a raw-material base in the Middle East with a right of first refusal. Civil works are complete and the machinery is ready, but shipments have been held up by the West Asia conflict.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval during Q3 FY26 (T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "installed processing capacity of 2,000 tons of battery scrap per month",
+     "market": null
+    },
+    "numbers_note": "The capex was given as ₹30 crore in T3 and as ₹7–8 crore in T4. The stake is an associate, so no revenue will be consolidated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said 'Kuwait is kind of actually associate, so we will not have top line, it will only impact our bottom line' (T4). Its value is in securing lead feedstock.",
+    "earnings_effect": "The company books only its share of the associate's result; the share of loss of an associate was ₹1.3 crore in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "During the period, our board has considered and approved a strategic investment proposal to acquire a 25% equity stake in M/s. Abraj Al-Khaleej, Kuwait."
+     },
+     {
+      "doc": "T1",
+      "quote": "Given these external uncertainties, we do not want to put forward a firm execution time line that may not be in our control."
+     }
+    ],
+    "watch": "The timeline has gone from Q3 FY27 to no firm date, and it depends on shipping through West Asia."
+   },
+   {
+    "name": "Antimony extraction from lead bullion",
+    "kind": "technology",
+    "what": "This plant will separate antimony from the lead-antimony bullion recovered from scrap batteries, using a niche technology the company says it has secured access to. It will process 1,000 MT of bullion a month to produce about 100 MT of antimony a month. It is a new specialty-metal product for the company.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in February 2026; commissioning targeted in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "expected output of approximately 100 MT per month; commissioning Q3 FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give output volume but no price or revenue figure, and management declined to give a revenue potential.",
+    "earnings_effect": "Described as a profit-driver project. Management said it and the copper value-added project together could add up to 1% to company EBITDA margin (T4).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The planned output is approximately 100 metric tons per month, and we continue to target commissioning in quarter 3 financial year '27."
+     },
+     {
+      "doc": "T4",
+      "quote": "This is a new concept in India and has the potential to realize far higher value from antimony by separating it from lead."
+     }
+    ],
+    "watch": "The technology is new in India and the commissioning has not yet been confirmed."
+   },
+   {
+    "name": "Tin recovery scale-up",
+    "kind": "capacity",
+    "what": "The company recovers tin as a by-product of lead recycling. During FY26 it added a vacuum distillation furnace, which quadrupled tin capacity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Tin refining unit started in 2025; capacity raised during FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "500 MTPA capacity",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given; tin sits inside 'others' or lead.",
+    "earnings_effect": "Management says it supports profitability through better realisations.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In tin, during the year we installed an additional vacuum distillation furnace, taking our tin capacity from 125 metric tons per annum to 500 metric tons per annum."
+     }
+    ],
+    "watch": "Its size relative to group sales is undisclosed."
+   },
+   {
+    "name": "Optical fibre / telecom infrastructure object clause",
+    "kind": "business_line",
+    "what": "Shareholders approved adding telecom infrastructure to the company's objects. This would let it bid for contracts that replace redundant underground copper telecom cables with optical fibre, beyond merely removing the copper. Nothing has been built or won yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approved alteration of object clause 8 July 2026 (F016).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said putting a number to it is difficult.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And this definitely opens up a new line of business."
+     }
+    ],
+    "watch": "There is no contract, capex or timeline yet."
+   },
+   {
+    "name": "Dedicated plastic recycling plant and lead capacity addition",
+    "kind": "capacity",
+    "what": "The company is moving its in-house plastic recycling to a separate 6-acre plant costing about ₹15 crore, targeted for Q3 FY27, to decongest its copper and lead plants. Separately, it plans a 15–20% addition to lead capacity, for which approval is pending.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "plastic plant operational Q3 FY27; lead capacity +15% to 20%",
+     "market": null
+    },
+    "numbers_note": "The ₹15 crore capex is for the plastic plant only.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the plastic plant is 'more a facilitation than really adding to the top line'. It recycles only in-house plastic.",
+    "earnings_effect": "Operational efficiencies are expected; not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is more a facilitation than really adding to the top line because in the existing plants, we are recycling the plastic and it is leading to congestions"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, it is going to add between 15% and 20% to the existing capacity."
+     }
+    ],
+    "watch": "The lead expansion still awaits approval, and lead feedstock is constrained."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10",
+    "kind": "joint_venture",
+    "with": "C&Y Group Investments Inc. (USA)",
+    "what": "Jain CY Circular Solutions, a 52%-owned copper scrap processing plant in Ahmedabad",
+    "opens": "A western India base and a new copper scrap supply source",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Investment in Jain CY Circular Solutions Pvt Ltd along with C&Y Group Investments Inc. (USA)"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Abraj Al-Khaleej, Kuwait",
+    "what": "A 25% equity stake in a battery recycling venture",
+    "opens": "Lead raw-material security and a presence in the Middle East",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "During the period, our board has considered and approved a strategic investment proposal to acquire a 25% equity stake in M/s. Abraj Al-Khaleej, Kuwait."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed technology provider",
+    "what": "Access to antimony extraction technology",
+    "opens": "Antimony recovery from lead bullion",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have now secured access to the niche technology required for this segment."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Sea Sindu Green Energy, Sri Kamakshi Wind Power, OM Sakthi Wind Power",
+    "what": "26% stakes in captive wind power generators, later mostly transferred to Jain Green Technologies (F044)",
+    "opens": "Captive electricity supply",
+    "value_cr": 0.74,
+    "doc": "F009",
+    "quote": "for the purpose of captive use of electricity by the Company"
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "acquisition",
+    "with": "Jain Ikon Global Ventures FZC (existing subsidiary)",
+    "what": "Conversion of a loan of about ₹44.50 crore into equity, which raises the stake from 70% to 99.74% in the discontinued Sharjah gold refinery that is held for disposal",
+    "opens": "Nothing new; this is a clean-up of the exited gold refining business",
+    "value_cr": 44.5,
+    "doc": "F036",
+    "quote": "Pursuant to the proposed conversion, the Company's shareholding in Jain Ikon will increase from the existing 70.00% to 99.74%"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A recycled-content mandate requires non-ferrous products to contain at least 5% recycled metal from FY28, rising thereafter",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Government has mandated that all new products made from non-ferrous metals must contain a minimum of 5% recycled content"
+   },
+   {
+    "condition": "EPR points for non-ferrous scrap recycling are expected to formalise domestic scrap supply",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "domestic sourcing also improving steadily, supported by India's evolving recycling ecosystem, increased formalization, and EPR-led policy initiatives"
+   },
+   {
+    "condition": "The West Asia war has disrupted shipping, raised freight costs and left imported scrap stuck, especially for lead",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Looking at it, we expect a challenge in sourcing the raw material for lead because of the shipping disturbance right now going on and Middle East supplies are getting stuck there."
+   },
+   {
+    "condition": "A sharp copper price rally compressed sale formulas relative to LME prices, cutting copper EBITDA per tonne in Q4 FY26",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Firstly, there was a decline in sale realization formulas as a percentage of LME copper prices, which are largely an industry-wide phenomenon observed globally during the period of sharp increase in the price of the copper."
+   },
+   {
+    "condition": "Reverse charge GST mechanism notified on electrical and electronic scrap",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I'm not very bullish on RCM side."
+   }
+  ],
+  "summary": "The main new development is the move up the copper value chain through Jain Green Technologies. The anode plant is running at 1,600 MT/month of capacity and already sold ₹469 crore, about 7.8% of revenue, in H1 FY27. Cathode and busbar lines started in November 2026, with wire rod due in Q3 FY27. On stated capacity and the H1 realisation, this segment could reach roughly 10–25% of sales. Management says it can add 2–3% to the copper bottom line, but for now its EBITDA is ₹14,434 per tonne against ₹37,237 for plain ingots, so it is diluting margins, and the group EBITDA margin has fallen from 7.6% to 4.2% year on year. The Ahmedabad JV with C&Y has started (₹25.4 crore in Q2), and management talked of a ₹650 crore top-line addition, about 5% of sales. Antimony extraction, the Kuwait associate, tin, plastics and a possible optical-fibre line are small or unquantified, and Kuwait has no firm timeline. Nearly every project timeline has slipped since February 2026, and copper EBITDA-per-tonne guidance was cut from ₹48,000–55,000 (February 2026) to ₹30,000–32,000 (May 2026). The margin benefit of the downstream products is therefore the key unproven point.",
+  "nothing_new_because": null
+ }
+}

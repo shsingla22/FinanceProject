@@ -1,0 +1,736 @@
+{
+ "symbol": "ELGIEQUIP",
+ "stamp": "d94b8d6a19eef184d429c5952ad43d99",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:44",
+ "usage": {
+  "input": 111386,
+  "output": 13040,
+  "seconds": 105
+ },
+ "cost_usd": 0.706344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4312.0,
+   "sales_prev_ttm_cr": 3676.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1134.0,
+   "sales_growth_latest_quarter": 0.17148760330578505,
+   "opm_pct": 16.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 384
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856340",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750998",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653580",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106549545",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538284",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850445",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743615",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Elgi Equipments Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440094",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Please find the attached Press release. \".",
+    "doc_id": "106440132",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Elgi Equipments Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530160",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026",
+    "doc_id": "106530229",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530258",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Incorporation — Incorporation of subsidiary in Kingdom of Saudi Arabia.",
+    "doc_id": "106541122",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562443",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Capacity addition — Updates on Capacity addition",
+    "doc_id": "106576252",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Resignation — Resignation of Mrs Aruna Thangaraj as Independent Director of the company w.e.f. Close of business hours on April 14, 2026.",
+    "doc_id": "106589387",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Elgi Equipments Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643852",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106643894",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Board Outcome on Date of AGM",
+    "doc_id": "106643905",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press Release\".",
+    "doc_id": "106643975",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Amendment To Code Of Fair Disclosure Of UPSI'.",
+    "doc_id": "106644036",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661009",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Diversification/Disinvestment — divestment",
+    "doc_id": "106694576",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700109",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates - pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has sent a letter containing a web-link, including the exact path of the Annual Report for the financial year 2025-26. Copy of the same is attached.",
+    "doc_id": "106703832",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106709680",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Elgi Equipments Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742068",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release - Results- 30.06.2026\".",
+    "doc_id": "106742083",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"VAYU Launches in India, Bringing Made-in-India Compressed Air Solutions to Growing Manufacturers\".",
+    "doc_id": "106750976",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106751430",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106761109",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr Vikas Thiruvalluru as Senior Management Personnel of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763751",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106769528",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Elgi Equipments Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849670",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release\".",
+    "doc_id": "106849700",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 14, 2026.",
+    "doc_id": "106886033",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management regarding the appointment of Ms. Shweta Munjal as Chief Financial Officer and re-designation of Mr. Indranil Sen as Senior Management Personnel",
+    "doc_id": "106886034",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates regarding the intimation under Regulation 30(5) SEBI (LODR) Regulations, 2015",
+    "doc_id": "106886037",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Elgi Equipments makes air compressors (screw, piston, oil-free, portable diesel, railway) and sells them to industrial customers in India and abroad through dealers and distributors and through some direct sales and service businesses. It also sells spare parts, which management puts at about 28-30% of India revenue and about 15-16% elsewhere. In Q2 FY27, compressors were 92% of sales and automotive equipment 8%. Within compressors, India was 52% and the rest of the world 48%; the main overseas regions are North America, Europe and Australia. Quarterly sales in Q2 FY27 were ₹1,134 crore, and sales for the last four quarters were ₹4,312 crore.",
+  "new": [
+   {
+    "name": "VAYU low-cost compressor brand",
+    "kind": "product",
+    "what": "VAYU is a separate brand with its own new distributor network, built to compete with cheap Chinese compressors at the bottom of the Indian industrial market. It launched in August 2026 with a 5-45 kW range. It reached about 35% geographic coverage of India by September and plans full national coverage by January/February 2027. Management says orders and sales are well above plan, and it intends to sell the range globally later.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Formal launch in Hyderabad, August 2026 (press release dated 20 August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year is just the start year. It will be a contribution to the top line marginally, but really in the next few years, we expect that to be a very strong player",
+     "market": "about 25 to 30% of the numbers (volume) in oil lubricated screw compressors in India; Chinese imports priced roughly 30-40% below Elgi's normal range"
+    },
+    "numbers_note": "No revenue or order figures are disclosed for VAYU.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The addressable segment is large in volume (25-30% of oil-lubricated screw units in India), but prices are 30-40% below Elgi's normal range. Management gives no revenue target and calls this year's contribution marginal, so the documents give nothing to size it against ₹4,312 crore of sales.",
+    "earnings_effect": "Gross margin will be lower than the core Elgi range. Management expects EBITDA at planned volume to be 'not as profitable as Elgi, but definitely not too far', once aftermarket revenue builds.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, you're right, this is Vayu, is our brand to take on the low-cost compressors that have come in from China."
+     },
+     {
+      "doc": "T1",
+      "quote": "The initial launch has been outstanding, the order book and the sale has been far higher than what we had anticipated."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I think it will not be as profitable as Elgi, but definitely not too far."
+     }
+    ],
+    "watch": "Price-driven buyers may not stay loyal, and a lower-margin range could dilute group margins if it grows faster than aftermarket income."
+   },
+   {
+    "name": "Demand=Match fixed-speed flow-control technology",
+    "kind": "technology",
+    "what": "Demand=Match is a patented electromechanical system that lets a fixed-speed compressor vary its airflow to match demand without a variable-speed drive. Customers report energy savings of 6-17%. It became standard on Elgi's tier 1-3 machines in India from late 2025, and management credits it with higher conversion rates and better price realisation. Rollout to Europe, the US and Australia is under way, with all products expected to carry it within about a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in India in September/October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I expect in another year, all our products will have Demand=Match embedded in it all over the world",
+     "market": "fixed-speed machines, which management says are about 70% of compressor purchases worldwide"
+    },
+    "numbers_note": "Demand=Match is a feature embedded in the core compressors, not a separately reported revenue line. Management declines to quantify the price uplift.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Compressors are 92% of sales, and Demand=Match is already standard on tier 1-3 compressors in India, with global rollout planned within a year. Most compressor sales will therefore carry it. The incremental revenue it adds is not stated.",
+    "earnings_effect": "Management says it has improved price realisation and contributed to higher sales and profitability, but has not quantified this.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have made it standard, so all ELGI compressors catering to a certain tier of the market."
+     },
+     {
+      "doc": "T1",
+      "quote": "definitely Demand=Match increased our conversion ratios, when we are in front of the customer"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, I expect in another year, all our products will have Demand=Match embedded in it all over the world."
+     }
+    ],
+    "watch": "Overseas adoption is still at the validation stage, and the price premium it commands has never been disclosed."
+   },
+   {
+    "name": "Vacuum pumps (licensed from DVP, now made in India)",
+    "kind": "business_line",
+    "what": "Elgi entered vacuum pumps through a licence with DVP, first importing finished products and then setting up local production. It now has the full rotary-vane range and has started a programme for claw pumps. Management says the business is ahead of budget, with phenomenal percentage growth in Q1 FY27, but calls itself a very small, late entrant and describes this as a 10-12 year programme.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Local vacuum production line launched around January-February 2026; sales under way by Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Five-year plan includes only India, at a 'conservative number'",
+     "market": "about USD 3 billion globally; 12-15% of the roughly USD 25 billion opportunity Elgi targets"
+    },
+    "numbers_note": "No revenue disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the business very small and describes it as a long-term learning platform, with only a conservative India number in the five-year plan. No revenue or target figure is given to size it against ₹4,312 crore.",
+    "earnings_effect": "Vacuum earns a higher percentage profit on equipment than compressors, but on a smaller base. Its aftermarket share of revenue is similar to compressors.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Oh, vacuum is already in the market, Kamlesh. We have indigenized it, local production has already started."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we have had a phenomenal percentage growth in the first quarter, right?"
+     },
+     {
+      "doc": "T3",
+      "quote": "So what we have done through a license agreement with DVP is an entry strategy into that business and this entry strategy is for us to learn about the business at a very low cost learning platform"
+     }
+    ],
+    "watch": "The growth is off a tiny base, and management itself says meaningful scale depends on developing a new technology of its own."
+   },
+   {
+    "name": "In-house refrigerated dryers and Elgi-branded aluminium piping",
+    "kind": "product",
+    "what": "Elgi used to buy the air dryers it sold from Indian, European and Italian suppliers. It now makes a full 20-500 CFM range in India, launched in India, Europe and Australia, with a US launch planned. It has also launched Elgi-branded aluminium piping for its channel partners. Accessories are named as one of the faster-growing product lines in the five-year plan.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Range completed during FY26; US launch planned April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the 20-500 CFM range covers more than 90% of dryer volume in the compressor market"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. Much of this replaces dryers Elgi already sold after buying them in, so it shifts margin more than it adds new sales.",
+    "earnings_effect": "Management says making dryers in-house raises margin for the same level of sales.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Now, we have completed the whole range of dryers from 20 CFM to 500 CFM, which is where most of the volume for ELGI sits in today."
+     },
+     {
+      "doc": "T4",
+      "quote": "So it only improves our margin and the quality of the product and our ability to sell our dryers all over the world."
+     }
+    ],
+    "watch": "No figures show how much margin or market share the dryers actually add."
+   },
+   {
+    "name": "In-house motors and new non-permanent-magnet motor technology",
+    "kind": "technology",
+    "what": "Elgi started making its own compressor motors around 2019 and now imports only about 5% of them, down from 75-80%. Lead times have fallen from 3-6 months to about three days. Management names insourced motors as a main reason it could absorb US tariffs. It has designed a motor without permanent magnets, after a Chinese magnet export restriction cost about two weeks of production, and says a further new motor technology will bring a large cost benefit.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Motor insourcing began around 2019; the new motor designs are being validated in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a completely new range of motors that are going to add a significant value to the compressor, within the next year to year and a half (stated May 2026)",
+     "market": null
+    },
+    "numbers_note": "This is an internal cost lever, not a revenue line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The motors go into Elgi's own compressors rather than being sold, so they carry no sales of their own.",
+    "earnings_effect": "Management says the motors give a design-based cost advantage and helped offset tariffs. It expects the new motor technology to give a 'huge cost benefit', but has not quantified it.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "one of the largest contributors to our ability to withstand the tariff impact has been insourcing our own motors"
+     },
+     {
+      "doc": "T5",
+      "quote": "We have come up with a completely new motor technology which is going to give us a huge cost benefit."
+     }
+    ],
+    "watch": "The new motor technology was still at proof-of-concept and validation when last described."
+   },
+   {
+    "name": "Entry into Germany",
+    "kind": "geography",
+    "what": "Germany is a large European market where Elgi has never sold. The company is working through the regulatory compliance needed to enter it, alongside more emphasis on Eastern Europe. Management describes Europe as a medium-term play while it is being run for profit after restructuring.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plans stated in FY26; entry costs already in the P&L by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "European compressor market about 2.4 billion (management, with the currency unclear in the transcript); Elgi's European share about 2%"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for Germany. Europe as a whole was ₹110.7 crore in Q2 FY27, about 10% of quarterly sales.",
+    "earnings_effect": "Management says no meaningful added cost beyond some revenue-producing roles, and that the needed cost is already in the current P&L.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Germany is 1 country that we have never done business in that's something that we are exploring to see how we can enter and gain a reasonable position in the market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Whatever cost is required to do business in Germany is already baked in and getting reflected in our current P&L."
+     }
+    ],
+    "watch": "Management itself describes the German economy as weak, and Europe's revenue fell in Q2 FY27."
+   },
+   {
+    "name": "Saudi Arabia subsidiary",
+    "kind": "geography",
+    "what": "In February 2026, Elgi's US subsidiary incorporated ELGI Equipments Arabia Company in Saudi Arabia. This builds on a shift in the Gulf from selling only through channel partners to direct sales. The Middle East and Africa are described as strong but non-strategic regions, now held back by the West Asia conflict.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated 19 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for Saudi Arabia.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "ELGI Compressors USA Inc., a wholly owned subsidiary of the Company, has incorporated its wholly owned subsidiary named"
+     },
+     {
+      "doc": "T4",
+      "quote": "So, we are very well set up for the opportunities that will come up especially in the UAE and Saudi."
+     }
+    ],
+    "watch": "The West Asia war has already disrupted shipments and demand in the Gulf."
+   },
+   {
+    "name": "Centrifugal compressors",
+    "kind": "product",
+    "what": "Elgi has built two centrifugal compressor frames that are running in the field, in a product category it does not yet sell. Management includes centrifugals in its plan to reach USD 750 million in sales by FY31, but will not say how much they contribute.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Field units described in February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "about USD 2 billion of an approximately USD 20 billion compressor market"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no revenue figure or timeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Centrifugal market out of that 20 billion is about 2 billion."
+     }
+    ],
+    "watch": "Management says it is prioritising other products, so commercial launch timing is unknown."
+   },
+   {
+    "name": "MK2 campus shift and Global Support Centre",
+    "kind": "capacity",
+    "what": "Elgi is moving its city factory to its main campus outside Coimbatore at a cost of about ₹500-600 crore over four to five years. The first phase is an automated global parts warehouse, the Global Support Centre, which went on stream around Q3 FY27 after a delay. Diesel portable compressor production is due to move by Q1 calendar 2028. This is mainly a relocation and efficiency project rather than new products.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Project intimated May 2024; GSC going on stream at the time of the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Global Support Centre live in Q3 FY27; diesel portable compressor move completed by the first quarter of calendar 2028",
+     "market": null
+    },
+    "numbers_note": "₹600 crore is the upper end of the ₹500-600 crore earmarked over four to five years. Management said about ₹120-130 crore of it would be spent in FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is relocation capacity with no stated sales attached.",
+    "earnings_effect": "Management expects lower costs from consolidating four factories (logistics, security, housekeeping, canteen).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One was to move a city campus progressively to our main campus outside the city and we had earmarked about Rs. 600 crores over a period of four, five years."
+     }
+    ],
+    "watch": "Timelines have already slipped twice because of approvals and automation commissioning."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Railway compressor developed for a Siemens tender (VAC10), now being supplied and in use",
+    "customer": "Siemens",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So this product is already developed, tested, already being supplied to the client and already in usage."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "DVP",
+    "what": "Licence agreement for vacuum pump technology",
+    "opens": "Entry into the vacuum pump business, now produced locally in India",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So what we have done through a license agreement with DVP is an entry strategy into that business and this entry strategy is for us to learn about the business at a very low cost learning platform"
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "acquisition",
+    "with": "Constronics Energy Solution Private Limited",
+    "what": "18.01% stake in a special-purpose power company, together with a power purchase agreement",
+    "opens": "A power supply arrangement for Elgi's own use; it does not open a new business. The target had nil turnover.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "the Company has today, entered into a Share Subscription and Shareholders’ Agreement and Power Purchase Agreement"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Metal commodity prices keep rising, and Q2 FY27 price increases will only show in Q3. Management assumed a 9% rise in material cost for FY27 and is running a 6-9 month cost-reduction plan in response.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So even as we speak, our metal commodity prices are continuing to increase."
+   },
+   {
+    "condition": "US tariffs on Elgi's exports fell from 50% to about 25%. US Customs refunded about ₹40.4 crore of past tariffs (₹25.6 crore plus ₹14.82 crore), of which 50-60% was booked in Q2 FY27 as a credit to material cost.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Right now, our tariff is at 25% and we've been able to absorb that very effectively."
+   },
+   {
+    "condition": "Low-cost Chinese compressors, often sold under Indian brands, have taken a large share of the bottom of the Indian market.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "So overall, the Chinese imports are close to, in our estimate, 25 to 30% of the market right in volume terms, not in value."
+   },
+   {
+    "condition": "Strong Indian industrial demand, together with the go-to-market programme and Demand=Match, drove India standalone growth of 28% in Q1 FY27 and 25% in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And the third of course is the buoyancy in the Indian economy itself."
+   },
+   {
+    "condition": "Weak European economies are holding back industrial and portable compressor demand, and the West Asia war is dampening Middle East sales.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The economies are in pretty bad shape."
+   }
+  ],
+  "summary": "Elgi is mostly a mature air-compressor maker growing its core business; the new items are extensions of that business rather than a step-change. The most visible new element is the Demand=Match flow-control technology. It is standard on most of Elgi's Indian compressors, rolling out globally within a year, and is credited with higher win rates and better price realisation, though management will not quantify it. The VAYU low-cost brand launched in August 2026 to take on Chinese imports, which are 25-30% of Indian screw-compressor volume. Early orders beat plan, but management calls the first-year contribution marginal, and the range carries lower margins than the core business. Vacuum pumps (licensed from DVP and now made in India), in-house dryers, centrifugal compressors, and entry into Germany and Saudi Arabia are all small or still developing, and none has a disclosed revenue figure. None of these can be sized against ₹4,312 crore of trailing sales from the documents. Management's overall target is USD 750 million in sales by FY31 at an 18% EBITDA margin, compared with 16.3% in Q2 FY27. Earnings in the near term depend more on industry conditions: rising metal costs are a headwind, while the cut in US tariffs to 25% and about ₹40 crore of tariff refunds are a tailwind, partly a one-off.",
+  "nothing_new_because": null
+ }
+}

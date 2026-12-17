@@ -1,0 +1,747 @@
+{
+ "symbol": "RPGLIFE",
+ "stamp": "295432a487c010c331b9b45d6a065ba6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:49:39",
+ "usage": {
+  "input": 31403,
+  "output": 9559,
+  "seconds": 77
+ },
+ "cost_usd": 0.31679199999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 746.0,
+   "sales_prev_ttm_cr": 667.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 193.0,
+   "sales_growth_latest_quarter": 0.06043956043956045,
+   "opm_pct": 17.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 830
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847492",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614743",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835582",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-02",
+    "title": "Investor presentation",
+    "doc_id": "106767037",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR, 2015 for details of order received from GST Authority, Gujarat.",
+    "doc_id": "106456605",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on December 15, 2025",
+    "doc_id": "106468372",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Appointment — intimation on appointment of Mr. Amol Lone a Chief Financial Officer of the Company is enclosed",
+    "doc_id": "106468376",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — intimation with respect to proposed incorporation of a Wholly owned subsidiary is enclosed herewith",
+    "doc_id": "106468379",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Disclosure under Regulation 30(5) is enclosed",
+    "doc_id": "106468385",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — The Company has incorporated a wholly owned subsidiary in the name and style RPG Active Pharma Limited was incorporated on December 24, 2025, under Corporate Identification Number U21001MH2025PLC464091",
+    "doc_id": "106476997",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481185",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508604",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — RPG Life Sciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508626",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Press Release of Board Meeting held on January 27, 2026\".",
+    "doc_id": "106508635",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Investor Presentation in respect to the Board Meeting held on January 27, 2026.",
+    "doc_id": "106508673",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — intimation of Revised Investor Presentation",
+    "doc_id": "106509300",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — intimation of executed Share Subscription and Shareholders' Agreement ( SSSHA ) and Captive Power Agreement ( CPA ) for procuring electricity from First Energy 11 Private Limited ( Captive Power Producer )",
+    "doc_id": "106513543",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — - \"Second -100 Days Campaign - Saksham Niveshak\"",
+    "doc_id": "106581036",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106604602",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106604615",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — Press Release",
+    "doc_id": "106604621",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Mr Pratit Samdani as Additional Non- Executive Independent Director of the company w.e.f. April 29, 2026.",
+    "doc_id": "106604626",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Amendment to the Code",
+    "doc_id": "106604636",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Machine readable and searchable form of Financial Results for the quarter and year ended March 31, 2026 '.",
+    "doc_id": "106611176",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Intimation letter to shareholders regarding transfer of shares to IEPF and newspaper publication",
+    "doc_id": "106654068",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Intimation to shareholders holding shares in physical form for furnishing KYC details",
+    "doc_id": "106659037",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Communication to shareholders - Intimation on dividend Taxation provisions",
+    "doc_id": "106659043",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Cancellation of Book closure — RPG Life Sciences Limited had intimated the 19-Jun-2026 for the purpose of DI. The Company now cancelled the said RecordDate",
+    "doc_id": "106664343",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, the Company has sent a letter to those Members whose email addresses are not registered with Company/ MUFG Intime India Private Limited - Registrar and Transfer Agent / National Securities Depository Limited and/or Central Depository Services (India) Limited, stating the web-link where th",
+    "doc_id": "106684864",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — Press release with respect to Naprosyn ES Launch",
+    "doc_id": "106695410",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Cessation — Cessation of as Independent Director of the company w.e.f. July 26, 2026.",
+    "doc_id": "106711505",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106711643",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106711649",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting",
+    "doc_id": "106714269",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — Press Release",
+    "doc_id": "106714302",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Outcome of Board Meeting held today July 29, 2026",
+    "doc_id": "106716502",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Other Restructuring — Execution of Business Transfer Agreement",
+    "doc_id": "106716506",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Execution of Share Purchase Agreement",
+    "doc_id": "106716507",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press release\".",
+    "doc_id": "106716509",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Intimation on Superannuation of Senior Management Personnel",
+    "doc_id": "106720392",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Updates — further investment in RPG Active Pharma Limited'.",
+    "doc_id": "106746018",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Updates — Completion of transactions of API Business Transfer Agreement with RPG Active Pharma Limited",
+    "doc_id": "106746020",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Cessation — Resignation of Senior Management Personnel",
+    "doc_id": "106746025",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106746043",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Cancellation of Investor meet",
+    "doc_id": "106765253",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Outcome of Board Meeting",
+    "doc_id": "106767005",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Intimation of execution of Business Transfer Agreement by its wholly owned subsidiary, RPG Active Pharma Limited with Raghava Life Sciences Private Limited",
+    "doc_id": "106767018",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — Press Release",
+    "doc_id": "106767023",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Update on Investment and Shareholders Agreement entered on July 29, 2026, subsidiary of the Company allotted securities to the Investors.",
+    "doc_id": "106777058",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Update on completion of BTA execution by RPG Active Pharma Limited with Raghava Life Sciences Private Limited",
+    "doc_id": "106781204",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Update on share purchase agreement dated July 29, 2026, with Actis Generics Private Limited",
+    "doc_id": "106792348",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106795121",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting",
+    "doc_id": "106835400",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106835429",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — press release",
+    "doc_id": "106835436",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Amendment to Policy on Related Party Transactions",
+    "doc_id": "106835444",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Machine readable and searchable form of Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106882992",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RPG Life Sciences is an integrated Indian pharmaceutical company in the RPG Group. It sells branded formulations in India, generic formulations in international markets, and synthetic APIs and intermediates. In H1 FY27, domestic formulations were 69% of sales (₹278.3 crore, +13.0%), international formulations 17% (₹71.7 crore, +7.0%) and API 14% (₹54.6 crore, +58.5%). Domestic brands such as Azoran, Aldactone, Lomotil, Naprosyn, Serenace and Norpace reach over 1 lakh doctors, and the API business has been moved into a 60%-owned subsidiary, RPG Active Pharma (RPGAP). The company's presentation gives Q2 FY27 revenue of ₹211.6 crore (+16.5%), which differs from the ₹193 crore (+6.0%) in the data source; the two may be prepared on different bases.",
+  "new": [
+   {
+    "name": "RPG Active Pharma: API subsidiary with private equity partner InvAscent",
+    "kind": "partnership",
+    "what": "The company moved its API business into a new subsidiary, RPG Active Pharma (RPGAP), by slump sale, effective 15 August 2026. On 9 September 2026 RPGAP issued 40% of its equity to InvAscent funds for ₹243.33 crore, creating what the company calls a ₹700 crore committed capital pool. RPGAP then bought Actis Generics and the API business of Raghava Life Sciences, and the company says installed capacity has increased four times. The API business grew from a small in-house unit to the fastest-growing segment, up 89.2% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Subsidiary incorporated 24 December 2025; API business transferred 15 August 2026; PE allotment 9 September 2026.",
+    "numbers": {
+     "revenue_cr": 54.6,
+     "revenue_period": "H1 FY27 (API segment)",
+     "share_of_sales_pct": 14,
+     "growth_pct": 58.5,
+     "order_book_cr": null,
+     "order_value_cr": 243.33,
+     "capex_cr": null,
+     "target": "This shall enable RPGAP to lead the next stage of growth story and accelerate value creation",
+     "market": null
+    },
+    "numbers_note": "The ₹243.33 crore is the PE investment for 40% of RPGAP, not sales. External API sales were about ₹95.1 crore in FY26. The company also put ₹65.69 crore into RPGAP through a rights issue (F037).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "API was already 14% of H1 FY27 sales (₹54.6 crore of ₹407.3 crore). The Raghava plant alone is stated to have about ₹200 crore of revenue potential at full utilisation, against trailing sales of ₹746 crore. Reaching full utilisation is not assured, so the band is kept at 10 to 25% rather than above 25%.",
+    "earnings_effect": "The documents say the business is focused on high-value, low-volume niche products, with 'stringent product selection criteria for high margin focus'. Q2 FY27 carried ₹5.5 crore of one-off restructuring and acquisition costs. The company now owns only 60% of RPGAP, so 40% of its profit belongs to the investors.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "RPGAP has allotted securities to ILSF and VJF for a total consideration of INR 243.33 crores constituting 40% of the equity share capital of RPGAP."
+     },
+     {
+      "doc": "P1",
+      "quote": "Strategic PE, InvAscent onboarded; ₹700 crore of combined committed capital pool created"
+     },
+     {
+      "doc": "P2",
+      "quote": "Partnership expected to yield benefits in terms of product selection, M&A, customer connects, cross-sell synergies and sharper focus on API amongst other positives"
+     }
+    ],
+    "watch": "Integrating two acquisitions and filling four times the capacity is unproven, and the 40% minority stake reduces how much of any API profit reaches shareholders of the listed company."
+   },
+   {
+    "name": "Acquisition of Raghava Life Sciences API and intermediates business (Hyderabad)",
+    "kind": "acquisition",
+    "what": "RPGAP bought the API and intermediates business of Raghava Life Sciences by slump sale for about ₹135 crore including working capital, effective 16 September 2026. The deal brings a 300 KL plant near Hyderabad with WHO GMP, EU GMP, KDMF and CEP approvals. It also brings a portfolio of 29 API molecules, 22 of them commercialised, and some customer relationships. It is the largest single addition of capacity and revenue potential to the API business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement 2 September 2026; transfer effective 16 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 135,
+     "target": "Plant’s revenue potential of about 200 Cr INR at full utilization levels",
+     "market": null
+    },
+    "numbers_note": "₹135 crore is the acquisition consideration including working capital (shown here as capex), not capital expenditure. No current revenue for the plant is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹200 crore revenue potential at full utilisation equals about 27% of today's trailing sales of ₹746 crore. Against a larger future base it would be roughly a fifth of sales, and only if the plant reaches full use.",
+    "earnings_effect": "The documents state 'revenue and cost synergy potential with Actis and RPGAP' but give no margin. Acquisition costs fell into the ₹5.5 crore of one-offs in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "State-of-the-art manufacturing facility located close to Hyderabad spread over 9 Acres and a large installed capacity of 300 KL."
+     },
+     {
+      "doc": "P2",
+      "quote": "Plant’s revenue potential of about 200 Cr INR at full utilization levels"
+     },
+     {
+      "doc": "F046",
+      "quote": "the said transaction has been completed, and transfer of API Business will be effective from September 16, 2026."
+     }
+    ],
+    "watch": "The ₹200 crore is a full-utilisation potential, not a forecast, and the documents give no current utilisation or revenue for the plant."
+   },
+   {
+    "name": "Acquisition of Actis Generics (advanced intermediates, Vizag)",
+    "kind": "acquisition",
+    "what": "RPGAP bought all of Actis Generics, a backward-integrated maker of APIs and complex intermediates in Vizag, for about ₹80 crore including working capital. The deal completed on 24 September 2026. Actis adds advanced intermediates (for example for Sitagliptin, Rivaroxaban and Vildagliptin), an anti-diabetic and cardiology portfolio, and long-standing customers. Actis is to be merged into RPGAP, subject to NCLT approval.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Share purchase agreement 29 July 2026; completed 24 September 2026.",
+    "numbers": {
+     "revenue_cr": 0.5,
+     "revenue_period": "Q2 FY27 (about one week after acquisition)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": null,
+     "market": "Anti-Diabetic and Cardiology focused product portfolio with increasingly growing demand"
+    },
+    "numbers_note": "₹80 crore is the acquisition consideration including working capital, not capital expenditure. The ₹0.5 crore covers only the days after completion. Installed capacity is 142.9 MT a year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no full-year revenue for Actis. They state only that the plant runs close to full capacity and that ₹0.5 crore was booked in Q2 FY27.",
+    "earnings_effect": "The documents state 'an established price competitive position in key molecules' but give no margin. Acquisition costs are within the Q2 FY27 one-off of ₹5.5 crore.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Actis is a fully backward-integrated manufacturer of API and complex intermediates based out of Vizag (AP)"
+     },
+     {
+      "doc": "P2",
+      "quote": "The manufacturing facility is running at close to full capacity with possibility of expansion at site"
+     },
+     {
+      "doc": "P1",
+      "quote": "API Q2 FY27 sales include 0.5 cr. of sale from newly acquired business, Actis Generics"
+     }
+    ],
+    "watch": "Because the plant is already near full capacity, growth needs expansion at the site, and the merger into RPGAP still needs approval."
+   },
+   {
+    "name": "Urolife launch and nine brands acquired from Sun Pharma",
+    "kind": "product",
+    "what": "In 2025 the company launched Urolife, a urology offering, and acquired nine brands from Sun Pharma for its domestic formulations business. Urology now appears among its key therapies. The documents give no sales or cost figure for either.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025, per the presentation timeline.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or target is stated for Urolife or the acquired brands.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launched Urolife & acquired 9 brands from Sun Pharma"
+     }
+    ],
+    "watch": "The documents do not show how much these brands contribute to the 13% domestic growth."
+   },
+   {
+    "name": "Naprosyn ANDA approval in Canada",
+    "kind": "geography",
+    "what": "In 2026 the company received approval in Canada for Naprosyn, its flagship brand. Canada is already listed among its international markets, and the regulated-market plant holds Health Canada approval. This is therefore a new product in a regulated market rather than a new country.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2026, per the presentation timeline.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or target is given. International formulations as a whole were ₹36.7 crore in Q2 FY27, up 6.4%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Received Naprosyn ANDA approval in Canada"
+     }
+    ],
+    "watch": "An approval is not yet sales, and no launch timing or partner is stated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-09",
+    "kind": "partnership",
+    "with": "InvAscent (India Life Sciences Fund IV Domestic and Vistaject Fund)",
+    "what": "Primary issue of 40% of RPGAP equity to the private equity investors.",
+    "opens": "Growth capital, M&A capability and industry connections for the API subsidiary.",
+    "value_cr": 243.33,
+    "doc": "F045",
+    "quote": "RPGAP has allotted securities to ILSF and VJF for a total consideration of INR 243.33 crores constituting 40% of the equity share capital of RPGAP."
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "acquisition",
+    "with": "Raghava Life Sciences Private Limited",
+    "what": "Slump-sale purchase of its API and intermediates business by RPGAP.",
+    "opens": "A 300 KL Hyderabad plant, 29 API molecules and EU GMP and CEP approvals.",
+    "value_cr": 135,
+    "doc": "P2",
+    "quote": "(Slump Sale - Consideration of ~ INR 135 Cr incl. NWC)"
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "acquisition",
+    "with": "Actis Generics Private Limited",
+    "what": "Purchase of 100% of Actis by RPGAP.",
+    "opens": "Advanced intermediates and a Vizag plant with an anti-diabetic and cardiology portfolio.",
+    "value_cr": 80,
+    "doc": "F047",
+    "quote": "Effective from September 24, 2026, Actis has became subsidiary of the Company and the wholly owned subsidiary of RPGAP."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "First Energy Private Limited and First Energy 11 Private Limited",
+    "what": "Shareholding and captive power agreement for wind-solar hybrid power.",
+    "opens": "Renewable power supply for the Ankleshwar formulation plant.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Sourcing of power for the Formulation Plant of the Company located at Ankleshwar, Gujarat"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Sun Pharma",
+    "what": "Acquisition of nine brands (2025).",
+    "opens": "A wider domestic portfolio, alongside the Urolife launch.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Launched Urolife & acquired 9 brands from Sun Pharma"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Price commoditisation and Chinese competition in APIs; the company says its niche products are largely insulated from both.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Focused on high-value low-volume niche products which ware fairly insulated from price commoditization and Chinese competition."
+   },
+   {
+    "condition": "Growing demand for anti-diabetic and cardiology APIs and intermediates.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Anti-Diabetic and Cardiology focused product portfolio with increasingly growing demand"
+   }
+  ],
+  "summary": "What is new here is the API platform. The API business was moved into RPG Active Pharma, which took ₹243.33 crore from PE investor InvAscent for 40% and then bought Actis Generics (about ₹80 crore) and Raghava Life Sciences' API business (about ₹135 crore), lifting installed capacity about four times. API is still small but growing fast: 14% of H1 FY27 sales (₹54.6 crore, +58.5%), with Actis contributing only ₹0.5 crore so far. The Raghava plant alone is stated to have about ₹200 crore of revenue potential at full utilisation, roughly a quarter of today's ₹746 crore trailing sales. On that basis API could become 10 to 25% of the company's sales, though only 60% of its profit belongs to the listed company. Smaller items are Urolife, nine brands bought from Sun Pharma, and a Naprosyn approval in Canada, none of which is sized. Q2 FY27 carried ₹5.5 crore of one-off restructuring and acquisition costs, and the documents give no margin outlook for the acquired plants. The two call transcripts filed are only cover letters with no content, and there are no order wins or order book.",
+  "nothing_new_because": null
+ }
+}

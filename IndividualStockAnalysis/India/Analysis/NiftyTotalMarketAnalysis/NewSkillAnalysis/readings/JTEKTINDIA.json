@@ -1,0 +1,697 @@
+{
+ "symbol": "JTEKTINDIA",
+ "stamp": "2b68f7958b61cca0529573478eb60b0e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:36",
+ "usage": {
+  "input": 58967,
+  "output": 12811,
+  "seconds": 103
+ },
+ "cost_usd": 0.49208799999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3013.0,
+   "sales_prev_ttm_cr": 2446.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 835.0,
+   "sales_growth_latest_quarter": 0.30672926447574334,
+   "opm_pct": 7.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 983
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639013",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450704",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-19",
+    "title": "Investor presentation",
+    "doc_id": "106630183",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106447708",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Jtekt India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439034",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Mr Harmeet Singh Bedi as Senior Managerial personnel of the company w.e.f. November 12, 2025.",
+    "doc_id": "106439035",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Mr Amit Kumar Sharma as Senior Managerial personnel of the company w.e.f. November 12, 2025.",
+    "doc_id": "106439036",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Cessation — Cessation of Mr Dinesh Goel as Senior Managerial personnel of the company w.e.f. November 12, 2025.",
+    "doc_id": "106439037",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 12, 2025.",
+    "doc_id": "106439044",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Financial Impact of Voluntary Retirement / Separation Scheme.",
+    "doc_id": "106457568",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106461707",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498421",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511202",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106512681",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Jtekt India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529777",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results for the quarter ended 31st December, 2025.",
+    "doc_id": "106529780",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106538108",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106561179",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563345",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Management — change in Management - Appointment of Senior Management Personnel",
+    "doc_id": "106569839",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612857",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Jtekt India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622312",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — re-appointment of Mr. Minoru Sugisawa as Chairman & Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106622336",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — re-appointment of Mr. Rajiv Chanana as Executive Director designated as Wholetime Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106622337",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — re-appointment of Mr. Masahiko Morimoto as Non- Executive Independent Director of the company w.e.f. November 11, 2026, subject to the approval of the shareholders.",
+    "doc_id": "106622338",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — re-appointment of Mr. Yosuke Fujiwara as Executive Director designated as Wholetime Director of the company w.e.f. February 01, 2027.",
+    "doc_id": "106622339",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — re-designation of Mr. Arun Arora as one of the Senior Management Personnel of the company w.e.f. May 14, 2026.",
+    "doc_id": "106622340",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664034",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106718592",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106724416",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Jtekt India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741236",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Certificate pursuant to Industry Standards on \"Minimum Information to be provided to the Audit Committee and Shareholders for Approval of Related Party Transactions\"",
+    "doc_id": "106744162",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106795021",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106824408",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Change in address of Registrar & Share Transfer Agent'.",
+    "doc_id": "106841210",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Jtekt India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843918",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106843935",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106843936",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Presentation with respect to the Un-audited Financial Results for the quarter ended 30th September, 2026.'.",
+    "doc_id": "106854756",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JTEKT India makes steering systems for passenger cars, utility vehicles and light commercial vehicles. Its products include column electric power steering (CEPS), manual rack-and-pinion steering gears, hydraulic power steering and columns, and, more recently, constant velocity joints (CVJ) for drivelines. It also supplies case differentials to Tata. In FY2025-26 revenue was ₹2,666 crore. By product, CEPS was 45.5% of sales, manual steering gear (RPS M) 26.5%, HPS 6.5%, columns 6.2%, CVJ 4.9% and others 10.5%. Steering and columns made up 94.1% and driveline 5.9%. Exports were 2.8% of sales. By customer, about 60% of sales went to Maruti Suzuki, 10% to Toyota, 5% to Honda and about 10% to Mahindra & Mahindra and Tata together. Sales for the four quarters to September 2026 were ₹3,013 crore, against ₹2,446 crore a year earlier.",
+  "new": [
+   {
+    "name": "Constant velocity joints (CVJ) driveline business",
+    "kind": "product",
+    "what": "CVJ is a driveline product, while the company's core business is steering. Here it is a component supplier, not a full-system supplier. Line 1 started in August 2022 and line 2 in November 2025. CVJ supplies cover Grand Vitara, Toyota Hyryder, e Vitara and Victoris, and the company has stated that a fifth model will be added. Further CVJ capacity was approved in December 2025 (0.4 million units, by August 2027) and in October 2026 (0.8 million units at Jalisana, Gujarat, by August 2028). Management's first target is a 15% share of the CVJ market. It says this market can be equal to or bigger than its manual steering gear business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "CVJ Line 1 SOP August 2022; Line 2 November 2025",
+    "numbers": {
+     "revenue_cr": 130,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 4.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "Sales to reach about INR250 crores or more at about 90% use of the two existing lines once Maruti Suzuki's MPV EV launches (October '26); a first target of about 15% market share",
+     "market": "Management says the CVJ market 'can be bigger than a MS Gear market'; GKN holds more than 60% of the Maruti business"
+    },
+    "numbers_note": "INR1,300 million = ₹130 crore. The ₹90 crore capex is the approximate CVJ line cost stated in the November 2025 call. The CVJ share of sales (4.9% FY26 vs 3.0% FY25) comes from the May 2026 presentation. The documents disagree on capacity and utilisation: the December 2025 filing gives existing capacity of 0.8 million at about 90% utilisation, the May 2026 presentation gives Line 2 at 27% utilisation, and the October 2026 filing gives existing capacity of 1.2 million at about 90%. Investment for the 2027 and 2028 additions is 'to be finalized'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated target of about ₹250 crore on the two existing lines is about 8% of trailing sales of ₹3,013 crore. The approved additions of 0.4 million (August 2027) and 0.8 million (August 2028) units could push it higher, but the documents give no revenue figure for them.",
+    "earnings_effect": "Management says CVJ EBITDA margins are better than most manual steering gear products and that the product is 100% localised. It targets EBITDA of around 9-10% for the business. The trade-off is a lower fixed-asset turnover of about 1.5x, against 2-2.5x for manual gear.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And '25-'26, the total sale was about INR1,300 million only."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA margins are better than even most of the MS Gear product we have."
+     },
+     {
+      "doc": "T1",
+      "quote": "We told in the last meeting is that our first-ever target is to touch about 15% market of CVJ."
+     }
+    ],
+    "watch": "Almost all CVJ volume depends on a handful of Maruti Suzuki and Toyota models in a market dominated by GKN, and the asset-heavy lines earn a low return until they are well utilised."
+   },
+   {
+    "name": "Exports of manual steering gears to JTEKT Brazil (Stellantis platforms)",
+    "kind": "geography",
+    "what": "The company won a purchase order from JTEKT Brazil, a group company, for manual steering gears used on Stellantis platforms. It is the first order of its kind from the JTEKT group. A dedicated manual gear line (MS Gear Line 4) was built in Chennai with about 3.4-4 lakh units of capacity. Management said dispatches would start in May 2026. It expects about 70,000 units in FY2026-27, rising to as much as 5 lakh units a year as more models are launched on the platform.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Order announced before November 2025; dispatch from May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 70,000 units in the current year; 100,000 to 150,000 units next year (about INR50-60 crores); potential of 5 lakh units per annum; 'potential to go up to, say, INR 150 crores' within 2 to 3 years (November 2025 call)",
+     "market": null
+    },
+    "numbers_note": "Units are management estimates. The ₹150 crore figure is from the November 2025 call; the May 2026 call gives ₹50-60 crore for next year. Chennai line capacity is 3,40,523 units in the presentation and 'approximately 4 lakh' in the call.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's ₹150 crore potential in 2 to 3 years is about 5% of trailing sales of ₹3,013 crore. Next year's ₹50-60 crore would be under 2%.",
+    "earnings_effect": "Management says the Brazil business has much better profitability than domestic sales, and that higher exports improve margins. In FY26, a 20% rise in exports added 0.15% to margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we expect that about 70,000 units will be supplied during the current year."
+     },
+     {
+      "doc": "T1",
+      "quote": "next year, we will touch about may say 100,000 to 150,000, which can be about INR50 crores, INR60 crores kind of business"
+     },
+     {
+      "doc": "T2",
+      "quote": "And this business has a huge potential, as I said, and much better profitability when we compare that with the domestic market."
+     }
+    ],
+    "watch": "The start has already slipped once, from an expected June/July to May 2026 per the latest call. Volume depends entirely on Stellantis model launches in Brazil, and whether more group orders follow is unproven."
+   },
+   {
+    "name": "Complete-system supply for Maruti Suzuki's new EV and SUV models (e Vitara, Victoris, upcoming MPV EV)",
+    "kind": "customer_class",
+    "what": "For Maruti Suzuki's e Vitara and Victoris, the company supplies the whole set: manual gear, CEPS and CVJ. It will do the same for an MPV EV from Maruti's Gujarat plant expected in October 2026. Management says it currently supplies 100% of Maruti's EV business. These models added about ₹174 crore of sales in FY26 despite a delayed start.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Supplies began August 2025",
+    "numbers": {
+     "revenue_cr": 174,
+     "revenue_period": "FY2025-26 (part year, from August 2025)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full-year production of e Vitara and Victoris plus the MPV EV is expected to fill the new lines: MS Gear Line 6 utilisation going to 80-90%, and the CVJ lines to 90%",
+     "market": null
+    },
+    "numbers_note": "Management also described it as 'about INR200 crores kind of a sales turnover from these 2 models'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹174 crore from a part year is already about 6% of trailing sales of ₹3,013 crore. A full year plus the MPV EV would lift it, but no figure is given.",
+    "earnings_effect": "Management said these full-set products carry 'better cost ratios'. Delays in their start had hurt the product mix and gross margin in the first half of FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are currently supplying to 100% of Maruti EV business at this point of time."
+     },
+     {
+      "doc": "T2",
+      "quote": "And fortunately, we have better cost ratios for such product."
+     }
+    ],
+    "watch": "The volumes depend on how well a few Maruti EV models sell. Launches have already been delayed, from June to August and later for the domestic market."
+   },
+   {
+    "name": "New capacity for manual gears and CEPS (MS Gear Lines 5 and 6, CEPS Line 3)",
+    "kind": "capacity",
+    "what": "Over three years the company spent more than ₹700 crore on capex. It added MS Gear Line 5 (January 2025) and Line 6 (August 2025) at Dharuhera, taking manual gear capacity from 28 to 32 lakh units. It also added CEPS Line 3 at Bawal (July 2025), taking CEPS capacity from 10 to 15 lakh units. These lines are only partly used so far: Line 6 at 21% and CEPS Line 3 at 48% in FY26. Management says they can carry growth without new capex.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "January 2025 to August 2025",
+    "numbers": {
+     "revenue_cr": 300,
+     "revenue_period": "FY2025-26 increase from new capacity",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "INR300 crores added in FY26 and a theoretical INR500 crores more next year: 'I'm saying conservative INR800 crores'; capacity '100% utilized within 1.5 years'",
+     "market": null
+    },
+    "numbers_note": "The ₹700 crore capex covers all expansion over three years, including CVJ and Gujarat. The ₹500 crore figure assumes 10% market growth plus ₹75-100 crore of exports, and management did not call it guidance.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The additional ₹500 crore management says existing capacity can serve is about 17% of trailing sales of ₹3,013 crore. It is growth in existing products, not a new business.",
+    "earnings_effect": "Return on capital fell from about 16% to 10% and fixed-asset turnover from about 4x to 2.2x while the lines stood partly idle. Management expects returns to recover toward earlier levels once utilisation rises, with a fixed-asset turnover target of 3x.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already got INR300 crores increase this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "You are saying INR1,000 crores, I'm saying conservative INR800 crores."
+     }
+    ],
+    "watch": "Filling the lines depends on passenger vehicle market growth and on new model volumes. Depreciation rose 20% in FY26, which weighs on profit until utilisation improves."
+   },
+   {
+    "name": "New plant in Gujarat",
+    "kind": "capacity",
+    "what": "The company is building its first plant in western India, at Jalisana, Gujarat. It is meant to serve Suzuki's expansion there and a possible Toyota expansion in Maharashtra. About ₹114 crore of the rights issue proceeds is allocated to buildings and utilities. Management says about ₹130 crore has been spent out of ₹250 crore committed. In October 2026 the board approved a 0.8 million-unit CVJ addition at this location, due by August 2028.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced October 2024; construction from December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "Building completion expected early 2028; CVJ capacity addition of 0.8 million by August 2028",
+     "market": null
+    },
+    "numbers_note": "₹250 crore is the committed funding; about ₹130 crore had been spent by May 2026, per management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the plant.",
+    "earnings_effect": "This is an investment phase. Management warned that capital work-in-progress of about ₹411 crore will depress return ratios for the next 1 to 2 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So overall capex for that particular location is about INR250 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our CWIP, which is the assets which are not yet operationalized is about INR411 crores."
+     }
+    ],
+    "watch": "The plant earns nothing until about 2028, and demand from Toyota in the west is described as uncertain."
+   },
+   {
+    "name": "In-house forging for CVJ parts (backward integration)",
+    "kind": "capacity",
+    "what": "The company is setting up in-house forging of critical CVJ parts (JF outer and JPL), which are currently bought from outside. About ₹55 crore of the rights issue proceeds is allocated, mainly for imported machines. Planned capacity is 4-5 lakh units, which would cover the company's own requirement.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Funded from the 2025 rights issue; under implementation as of November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 55,
+     "target": "Installed capacity of 4 lakh to 5 lakh units",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The output is for captive use to lower CVJ costs. No external sales are stated.",
+    "earnings_effect": "Management says it will bring cost and quality advantages, but the payback will be 'slightly longer' and has not been estimated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, as you will recall, we have allocated around INR 55 crores out of the rights issue proceeds for this particular project"
+     }
+    ],
+    "watch": "The payback has not been quantified, and the May 2026 call gave no completion update."
+   },
+   {
+    "name": "Steering supply for Honda's new SUV EV",
+    "kind": "order",
+    "what": "Management expects Honda to launch a new SUV EV from its Tapukara plant around December 2026. The company is almost Honda's only steering supplier. Honda's sales fell about 30-33% in FY26, which hurt both sales and the product mix.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Launch expected around December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": null,
+     "target": "About 40,000 vehicles on the optimistic side, 'a INR100 crores business for us'",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore figure is management's optimistic estimate, not a contract value.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹100 crore is about 3% of trailing sales of ₹3,013 crore.",
+    "earnings_effect": "Management says Honda sales carry better margins than the Maruti models that replaced them, so a recovery would help the product mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this can be a INR100 crores business for us."
+     }
+    ],
+    "watch": "The volume rests on a new EV from a customer that has been losing market share."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Purchase order for manual steering gears for export to Brazil, the first order from a JTEKT group entity",
+    "customer": "JTEKT Brazil (Stellantis platforms)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "So, this exports, we already reported at the last conference call that we received the purchase order from JTEKT Brazil, we will be starting the supply of steering manual gears."
+   },
+   {
+    "date": null,
+    "what": "Complete steering and CVJ set (manual gear, CPS, CVJ) for Maruti Suzuki's upcoming MPV EV from Gujarat, expected October 2026",
+    "customer": "Maruti Suzuki",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Again, we will be supplying the complete set like manual gear, CPS, CVJ."
+   },
+   {
+    "date": null,
+    "what": "Three business awards from Maruti Suzuki, including e Vitara and Victoris, which contributed about ₹174 crore in FY26",
+    "customer": "Maruti Suzuki",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The Award of 3 business from Maruti Suzuki is a testament to that."
+   },
+   {
+    "date": null,
+    "what": "Steering supply for Honda's new SUV EV, estimated by management at about ₹100 crore",
+    "customer": "Honda",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And this can be a INR100 crores business for us."
+   },
+   {
+    "date": null,
+    "what": "Supply started for Tata's EV commercial vehicle",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have started supplying for Tata Coral, which is an EV vehicle, carry vehicle."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "A renewable energy developer (special purpose vehicle for a group captive solar project)",
+    "what": "Board approved buying up to 26% of a special purpose vehicle that will set up a group captive solar power project",
+    "opens": "Captive solar power for the company's plants, which helps with higher grid power tariffs",
+    "value_cr": 2.4,
+    "doc": "F034",
+    "quote": "To invest an amount not exceeding Rs. 2,40,00,000/- (Rupees Two Crore Forty Lakh only), in one or"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "JTEKT Corporation, Japan (promoter)",
+    "what": "Parent technology support for backward integration (PDC, forging) and for promoting India as a global supply site",
+    "opens": "In-house forging of CVJ parts and exports to group entities",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we expect that not only support in backward integration, PDC, forging, et cetera, by providing us the technology"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A GST cut on cars (28% to 18% for smaller vehicles and 50% to 40% for larger ones) lifted passenger vehicle growth to 16.7% in the second half of FY26, especially for small Maruti models the company supplies",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The Indian government announced a major indirect taxation reform, which lowered the GST rate from 28% to 18% for smaller vehicles and from 50% to 40% for larger ones."
+   },
+   {
+    "condition": "US reciprocal tariffs cost about ₹6.3 crore (0.24% of sales) in FY26. Management says they have since been withdrawn by a Supreme Court order and the rate cut from 50% to 10%, which should help US exports",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "You are aware that the order of Supreme Court, this tariff has been now withdrawn in U.S."
+   },
+   {
+    "condition": "Honda's passenger vehicle sales fell sharply. The company is almost Honda's only steering supplier, and Honda business carries better margins",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, when we look at Honda stand-alone, their business in the passenger vehicle segment declined by a massive 30%."
+   },
+   {
+    "condition": "Higher state electricity tariffs raised manufacturing costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Increase in power tariff from Rs. 8.45 to Rs. 9.42 per unit"
+   }
+  ],
+  "summary": "JTEKT India is mainly a steering supplier to Maruti Suzuki and other carmakers, and most of its growth comes from more of the same. The genuinely new elements are the CVJ driveline business and exports to the JTEKT group in Brazil. CVJ made about ₹130 crore in FY26, or 4.9% of sales. Management targets about ₹250 crore, roughly 8% of trailing sales of ₹3,013 crore, once the existing lines are full, and further CVJ capacity is approved for 2027 and 2028, including the new Gujarat plant. Brazil exports were due to begin in May 2026. They are expected at ₹50-60 crore next year, with a stated potential of about ₹150 crore, or about 5% of sales, within 2 to 3 years. Full-set supply for Maruti's EVs (about ₹174 crore in FY26) and a Honda SUV EV (about ₹100 crore, optimistic) add to growth from existing products. Management says CVJ and exports earn better margins than the existing business, but return on capital has fallen to about 10% while new lines and about ₹411 crore of capital work-in-progress sit underused. Sales rose 23% over the trailing year and 30.7% in the latest quarter, which supports the ramp-up. However, the Brazil volumes, CVJ market-share gains against GKN and the payback on the Gujarat and forging investments are all still unproven.",
+  "nothing_new_because": null
+ }
+}

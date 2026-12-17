@@ -1,0 +1,443 @@
+{
+ "symbol": "PRASOLCHEM",
+ "stamp": "13e063e10f958acac1d30d9e11937ca3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:35:09",
+ "usage": {
+  "input": 66331,
+  "output": 12721,
+  "seconds": 103
+ },
+ "cost_usd": 0.519744,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1480.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 413.0,
+   "sales_growth_latest_quarter": 0.38590604026845643,
+   "opm_pct": 14.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 882
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851173",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106807241",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840736",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-28",
+    "title": "Investor presentation",
+    "doc_id": "106799223",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781725",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781728",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781731",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781740",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Reporting of violations under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106792400",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Prasol Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106799079",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Updation of CIN of the Company'.",
+    "doc_id": "106807471",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Prasol Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840635",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Statement Of No Deviation(S) Or Variation(S) Of The IPO Proceeds Of The Company For The Quarter Ended September 30, 2026",
+    "doc_id": "106840730",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Prasol Chemicals makes more than 150 specialty chemicals from two base chemistries, acetone and phosphorus, at two plants in Maharashtra: Khopoli (78,784 MTPA) and Mahad (19,860 MTPA). It sells to more than 1,600 customers in paints, coatings, inks and construction, lubricant additives and mining, pharmaceuticals, agrochemicals, and home and personal care. In FY26 acetone-based products were about 43% of revenue, phosphorus-based products about 38%, and other specialty chemicals (largely traded and distributed products) about 19%. Exports are about 25-27% of sales, and FY26 revenue was ₹1,232.6 crore. Growth in the latest quarter (₹413 crore, +38.6%) came mainly from higher prices, with only single-digit volume growth in the domestic business.",
+  "new": [
+   {
+    "name": "Phase 1 capacity expansion in existing products (+60,000 MTPA)",
+    "kind": "capacity",
+    "what": "This is a ₹250-300 crore programme to debottleneck and add capacity across nearly every existing product except agrochemicals, at both plants. It would take installed capacity from about 98,800 to about 158,800 MTPA by FY29. About ₹75 crore was spent in H1 FY27, with another ₹75-100 crore planned before year-end. The first ~25% of products are due to go live by June-July 2027, after mechanical completion by March. It matters because management ties it to ₹500-550 crore of revenue at peak use, against trailing sales of ₹1,480 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced with the IPO in September 2026; ₹75 crore spent in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue at peak utilization is expected to be Rs. 500-550 crores; capacity of 1,58,844 MTPA by FY29",
+     "market": "Indian acetone derivative market ₹84 Bn (8% CAGR) and phosphorous derivatives ₹1,221 Bn (10% CAGR), per the CARE report cited in P1"
+    },
+    "numbers_note": "Capex is stated as a range of ₹250-300 crore (₹50-60 crore of it for land and infrastructure), so capex_cr is left null rather than picking a point.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹500-550 crore at peak, set against trailing sales of ₹1,480 crore, would be about 25-27% of a combined total. The capacity arrives in sub-phases over two years, and management says investments take about three years to mature, so within three years it is more likely in the 10-25% band.",
+    "earnings_effect": "Management says it will move into higher-EBITDA products and that land-adjacent brownfield expansion improves ROCE over 3-4 years. It is funded by internal accruals and possibly some debt, which adds depreciation and interest. No margin figure is given for the new capacity itself.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Revenue at peak utilization is expected to be Rs. 500-550 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "we have already invested about INR75 crores so far and we will be investing roughly INR75 to INR100 crores before the end of the year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, madam, as I said on my talk, that this year about 25% of the products that we have in mind will go live by June, July next year. We will be completing the mechanical completion by March."
+     }
+    ],
+    "watch": "Execution is spread across 10-14 separate projects with staggered timing, and the 'peak utilization' revenue depends on demand absorbing a 61% capacity increase."
+   },
+   {
+    "name": "Lubricant additive debottlenecking and supply to MNC customers' overseas sites",
+    "kind": "capacity",
+    "what": "Prasol is lifting its lubricant additive capacity (for example ZDDP) by 50-70% through redesigned agitators developed with an engineering institute. It is also building an identical plant and dedicated streams for multinational customers who now want supply in France and Mexico. Management says the product is fully sold and that orders exist today that it lacks capacity to fill. This extends an existing product into new customer sites abroad.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Debottlenecking described in September 2026 (T2) as yielding results within 2-3 months; the extra lubricant capacity is due before March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "bringing up the existing capacity by 50% to 70% by mere debottlenecking",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for lubricant additives. Performance chemicals (lubricants, mining) are 20-25% of revenue by management estimate for the top 200 customers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a capacity uplift of 50-70% but no current lubricant revenue, so the addition cannot be sized against total sales.",
+    "earnings_effect": "Described as achieved 'with a very minor expense, using the same reactors', which implies a low capital cost per unit of added output. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "To start on the lubricant front, we are looking at almost bringing up the existing capacity by 50% to 70% by mere debottlenecking."
+     },
+     {
+      "doc": "T1",
+      "quote": "So as far as the lubricant is concerned, as I said, we have the orders even today, but we don't have the facility to meet the requirement."
+     },
+     {
+      "doc": "T2",
+      "quote": "For example, a multinational say a lubricant product, we are making in India and serving for last 10 years to 15 years, now they want a similar product in France and Mexico."
+     }
+    ],
+    "watch": "Timing has slipped: T2 spoke of results within 2-3 months, while T1 still says the company lacks the facility to meet orders."
+   },
+   {
+    "name": "Antibacterial (pharma) product on a new 3-step process",
+    "kind": "technology",
+    "what": "Prasol already supplies an antibacterial ingredient to a leading multinational. It has developed a new process that cuts the route from 10 steps to 3-3.5, and it is building a new plant for it. Management says it would be the only producer worldwide using this route, giving it a cost edge. It has a contract understanding (under NDA) to start at more than 100 tons a month once the samples are approved.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Developed over the last four years. Mechanical completion was targeted for around January 2027 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "upward of more than say 100 tons a month to start with",
+     "market": null
+    },
+    "numbers_note": "Volume is stated in tons only. No price or revenue is given, so no rupee figure can be derived.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a starting volume of over 100 tons a month is stated, with no realisation per ton, so the revenue against ₹1,480 crore of sales cannot be sized.",
+    "earnings_effect": "Management expects to be 'the most cost-effective manufacturing company' with the new technology, which implies better margins than the old route. It is not quantified.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, basically, the product which was made with an old technology was a 10-step process we were doing. This has been reduced to 3 to 3.5 steps required."
+     },
+     {
+      "doc": "T2",
+      "quote": "And as you rightly said, once the samples get approved, we are looking at an upward of more than say 100 tons a month to start with to take us forward in this antibacterial thing."
+     },
+     {
+      "doc": "T1",
+      "quote": "So regarding the antibacterial drugs, obviously it takes some time for the re-approval because it's a brand new plant with a new process. So that takes a good 3 to 6 months since the product by the other method is already approved."
+     }
+    ],
+    "watch": "The plant and process need customer requalification, which T1 puts at 3-6 months. T2 had said the product would come 'in 6 months', so revenue now looks later than first indicated."
+   },
+   {
+    "name": "Mining chemicals",
+    "kind": "business_line",
+    "what": "Prasol is building a mining-chemicals business based on its phosphorus chemistry. A product has been approved by a US laboratory, and samples are now being trialled mine by mine, including in South Africa, ahead of bidding processes. Management describes this as step two of a long approval cycle, with a breakthrough expected within about 2.5 years. Reactors being installed for lubricants can also make mining chemicals.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Worked on for 3-4 years. The presentation timeline lists 'Launched Mining Portfolio' among recent milestones.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We believe in the coming 2.5 years, and if we are lucky, maybe earlier, we'll get a very good breakthrough in the mining",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or market size is stated for mining chemicals, and approvals are still mine by mine.",
+    "earnings_effect": "Not stated, beyond the point that the long approval cycle creates an entry barrier once won.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A lot of samples have been given to various mines as of today, and our people are in South Africa and other places with the samples working with the clients based on the quality of mine at that position."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are in our second 2 to 2.5 years of cycle of mining. We believe in the coming 2.5 years, and if we are lucky, maybe earlier, we'll get a very good breakthrough in the mining the way we see right now."
+     }
+    ],
+    "watch": "Approvals take 3-4 years and then go to bidding, so commercial wins are unproven and could fall outside a three-year horizon."
+   },
+   {
+    "name": "Phase 2: new R&D products including propylene-based chemistry",
+    "kind": "business_line",
+    "what": "This is a second ₹250-300 crore programme for new, higher-margin products developed in-house, aimed at mining chemicals, lubricants and pharma. One project uses propylene-based chemistry, which is new to a company built on acetone and phosphorus. Detailed engineering is partly done and environmental clearances are being sought. Capex is expected to start in H2 FY28, with build times of 1.5-2.5 years.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Outlined at the IPO in September 2026; capex expected to begin in H2 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targeting new product lines with higher margins",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as about ₹250-300 crore, of which ₹50-60 crore is for infrastructure. No revenue target is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attached to Phase 2. With spending starting H2 FY28 and 1.5-2.5 year builds, little is likely to be in sales within three years.",
+    "earnings_effect": "Management targets higher margins than the existing business; there is an investment phase first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "one is a propylene-based chemistry which will take the CCOE approval and the land development approvals, which takes more than a year under the environment, and then you start building the plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the areas we are targeting will be mining chemicals, lubricants, and pharma."
+     },
+     {
+      "doc": "P1",
+      "quote": "Expect capex spending to begin in H2FY28"
+     }
+    ],
+    "watch": "Regulatory approvals are pending and the products are not yet named, so this rests on management intent."
+   },
+   {
+    "name": "Mahad plant turnaround",
+    "kind": "capacity",
+    "what": "The Mahad site, opened in 2020 for agrochemical intermediates, was shut temporarily in FY24 and ran at about 13% utilisation that year. Utilisation rose to 44% in FY26 and to over 60% in Q1 FY27, and the site is now EBITDA- and PBT-positive. Mahad losses fell from ₹14.9 crore in FY24 to ₹3.9 crore in FY26. A further 10 acres was bought next to the site for expansion.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Restart after the FY24 shutdown; turned profitable in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Towards the year-end, it will go towards 70-plus",
+     "market": null
+    },
+    "numbers_note": "Mahad capacity is 19,860 MTPA, about 20% of installed capacity. Its revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Mahad revenue is given; only capacity and utilisation figures are stated.",
+    "earnings_effect": "This removes a drag. FY26 EBITDA was ₹143.3 crore excluding Mahad losses versus ₹139.3 crore reported, and the site is now said to be EBITDA- and PBT-positive.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Since restarting, we have invested significantly in process safety and controls, and utilization has improved from about 13% in FY24 to 44% in FY26."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, it's working beautifully, as I said earlier, that once we got the things in order, the company, from 12% utilization, has moved towards the 60%-plus utilization. Towards the year-end, it will go towards 70-plus."
+     }
+    ],
+    "watch": "Mahad was built for agro intermediates, where the company says it is not investing further, so its continued ramp depends on new products being added there."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-29",
+    "what": "Contract understanding to supply the antibacterial product made by the new process, starting at more than 100 tons a month once samples are approved",
+    "customer": "An unnamed multinational (under NDA)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have done a contract -- understanding at this stage with the end user."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "An unnamed engineering institute",
+    "what": "Redesign of agitators and mixing to shorten reaction times in existing reactors",
+    "opens": "A 50-70% lubricant capacity increase at minimal capex",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, what we have done is we have worked very closely with one of the best institutes in the engineering firm, and we have changed the agitator designs in such a way that, say, a reaction is taking 10 hours, can I do the same reaction in 6 hours as an example?"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed institutions",
+    "what": "Research to convert waste streams into saleable products",
+    "opens": "New products from waste streams and a zero-waste operation",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, we are working closely with institution today that we want to develop a company with zero waste output."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict and Strait of Hormuz disruption sharply raised crude, petrochemical and acetone prices. This gave a ₹25 crore inventory gain in Q1 FY27; raw material prices stayed elevated in Q2 and are being passed on with a 10-15 day lag.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the conflict in West Asia and disruptions in the Strait of Hormuz resulted in the sharp increase in the crude oil and petrochemical prices, higher freight costs and greater uncertainty around the trade policies also."
+   },
+   {
+    "condition": "Shipping shortages and sea freight rates of 2.5-8 times normal are delaying export shipments and holding exports at about 25% of sales.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there were a lot of shipping issues, ships were not available, and the prices of the sea freight had gone up, depends on the location, 2.5x, 3x to US, 7x to 8x."
+   },
+   {
+    "condition": "New domestic acetone capacity is due from January 2027, widening raw material sourcing; the company plans a ₹25 crore bulk storage facility at Khopoli.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With respect to acetone, additional domestic capacities are expected to come on stream starting January 2027."
+   },
+   {
+    "condition": "European chemical producers are closing units on high energy costs, and customers are moving supply to India under China+1.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The cost of utility has gone haywire, and there's no coming back. Many chemical industries there have started closing some of the divisions."
+   },
+   {
+    "condition": "Few agrochemical imports are reaching India amid the geopolitical disruption, helping the company's agro products, which have only two Indian producers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In the present geopolitical situation, there are very little imports that are coming."
+   }
+  ],
+  "summary": "Most of what is new at Prasol is expansion of what it already makes. The main item is a ₹250-300 crore Phase 1 programme adding 60,000 MTPA (+61%) by FY29, which management says can bring ₹500-550 crore of revenue at peak use, about a quarter of sales against today's ₹1,480 crore trailing base. Within it, lubricant additives are capacity-constrained with orders already in hand, and a re-engineered antibacterial ingredient (10 steps cut to about 3) has a contract understanding with a multinational for more than 100 tons a month, though it needs 3-6 months of requalification that T1 added to the earlier timeline. Genuinely new ventures, mining chemicals (now in mine-by-mine trials after a US lab approval) and a Phase 2 programme including propylene-based chemistry, have no revenue and no stated size, and are mostly beyond a three-year horizon. The Mahad plant's turnaround to profit, and a recovery in its utilisation from about 13% to over 60%, is already helping margins. Today's growth is mostly price-driven, with single-digit volume growth. FY27 guidance is ₹1,550-1,650 crore of revenue and ₹240-250 crore EBITDA, excluding the one-off ₹25 crore inventory gain. Working capital rose to 76 days and operating cash flow was negative in H1, so execution of the expansion and conversion of approvals into sales remain unproven.",
+  "nothing_new_because": null
+ }
+}

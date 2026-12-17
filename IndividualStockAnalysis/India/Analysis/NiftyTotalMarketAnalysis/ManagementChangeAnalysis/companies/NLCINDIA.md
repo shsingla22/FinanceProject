@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## NLCINDIA — NLC India Ltd.
 
@@ -22,10 +22,10 @@
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 13,001 | 15,322 | 17,490 |
-| Sales growth (%) | -19.6 | 17.9 | 14.1 |
-| Operating profit (₹ cr) | 3,438 | 4,747 | 5,588 |
-| Operating profit margin (%) | 26.4 | 31.0 | 31.9 |
+| Sales (₹ cr) | 13,001 | 15,322 | 17,519 |
+| Sales growth (%) | -19.6 | 17.9 | 14.3 |
+| Operating profit (₹ cr) | 3,438 | 4,747 | 5,558 |
+| Operating profit margin (%) | 26.4 | 31.0 | 31.7 |
 | PAT (₹ cr) | 1,868 | 2,714 | 3,769 |
 | PAT growth (%) | 31.0 | 45.3 | 38.9 |
 | PAT margin (%) | 14.4 | 17.7 | 21.5 |
@@ -40,8 +40,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NLCINDIA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹311.00 on 2026-06-17 (the close before) → ₹228.92 on 2026-11-26: **-26.4%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Prasanna Kumar Motupalli** — Chairman and Managing Director, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
@@ -50,10 +48,10 @@ The company's results over the part of the tenure the reports on file cover:
 
 | Mar 2024 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 13,001 | 17,490 | +16.0% a year over 2 years |
-| Operating profit (₹ cr) | 3,438 | 5,588 | +27.5% a year over 2 years |
+| Sales (₹ cr) | 13,001 | 17,519 | +16.1% a year over 2 years |
+| Operating profit (₹ cr) | 3,438 | 5,558 | +27.1% a year over 2 years |
 | PAT (₹ cr) | 1,868 | 3,769 | +42.0% a year over 2 years |
-| Operating profit margin (%) | 26.4 | 31.9 | +5.5 pts |
+| Operating profit margin (%) | 26.4 | 31.7 | +5.3 pts |
 | ROCE (%) | 7.0 | 10.0 | +3.0 pts |
 | ROE (%) | 11.3 | 17.5 | +6.2 pts |
 | Borrowings (₹ cr) | 22,415 | 27,892 | +5,477 |
@@ -68,8 +66,8 @@ The company's results over the part of the tenure the reports on file cover:
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Additional Secretary | Ministry of Coal, Government of India | — | — |
-| Part-time Official Director (Nominee Director) | NLC India Limited | — | 2026 |
+| Additional Secretary | Ministry of Coal | — | — |
+| Nominee Director | NLC India Limited | — | 2026 |
 
 **Prasanna Kumar Acharya** — Chairman cum Managing Director (CMD). from: internal; age 54; experience: nearly three decades; qualifications: Bachelor's degree in Commerce (Honours) from Utkal University, Odisha; Bachelor of Laws (LLB) from M.S. Law College, Cuttack, Odisha; Master of Commerce from Ravenshaw University, Odisha; Master of Business Administration (MBA); Fellow Member of the Institute of Cost and Management Accountants of India; Associate Member of the Institute of Company Secretaries of India; Doctorate in Philosophy (Ph.D.) from Utkal University, Odisha; Management Development Programme in Strategic Finance at IIM Lucknow.
 
@@ -78,7 +76,6 @@ The filing's own profile: “Dr. Acharya is a seasoned professional with nearly 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Director (Finance) & CFO | NLC India Limited | 2024 | 2026 |
-| — | Chennai Metro Rail Limited (CMRL) | — | — |
 | key positions | GRIDCO | — | — |
 | key positions | NTPC (NTPC) | — | — |
 | key positions | Tata Power | — | — |

@@ -1,0 +1,282 @@
+{
+ "symbol": "HEMIPROP",
+ "stamp": "c400d868fe3443a91df7cae6e9dfa382",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:11:01",
+ "usage": {
+  "input": 83839,
+  "output": 3807,
+  "seconds": 31
+ },
+ "cost_usd": 0.411496,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 0.8,
+   "sales_prev_ttm_cr": 0.96,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 0.13,
+   "sales_growth_latest_quarter": -0.45833333333333326,
+   "opm_pct": -1407.69,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 972
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Clarification on Spurt in Volume",
+    "doc_id": "106444010",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509877",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Hemisphere Properties India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509898",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513948",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516737",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr Pradeep Kumar Jha as Executive Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538407",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr Shyam Lal Poonia as Non- Executive Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538408",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Cessation — Cessation of Mrs Manasi Sahay Thakur and Tanvi Garg as Non- Executive Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538409",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539189",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Cessation — Cessation of Mr G R Kanakavidu as Independent Director of the company w.e.f. April 20, 2026.",
+    "doc_id": "106595839",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Mr Suchit Goyal as Non- Executive Director of the company w.e.f. April 21, 2026.",
+    "doc_id": "106596939",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Cessation — Cessation of Mr Rajeev Kumar Das as Non- Executive Director of the company w.e.f. April 21, 2026.",
+    "doc_id": "106596940",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106618888",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Hemisphere Properties India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631752",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Hemisphere Properties India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736405",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Appointment — Appointment of Mr Amit Kumar as Non- Executive Independent Director of the company w.e.f. August 27, 2026.",
+    "doc_id": "106760238",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833908",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106847777",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878947",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hemisphere Properties India Ltd is a Government of India company (51.12% held by the President of India through the Ministry of Housing and Urban Affairs). It holds about 739.69 acres of surplus land transferred from the former VSNL, now Tata Communications, in Delhi (Greater Kailash and Chhatarpur), Pune, Chennai and Kolkata. Its only operating income is small rent from leasing land and buildings at Pune: revenue from operations was ₹99.24 lakh (about ₹1 crore) in FY2025-26, against other income of ₹405.65 lakh. It made a net loss of ₹1,122.01 lakh that year and reports a single segment.",
+  "new": [
+   {
+    "name": "Sale of the Bopkhel, Pune land parcel to a data-centre buyer",
+    "kind": "order",
+    "what": "The company had never sold any of its land before. It sold about 88 acres at Bopkhel, Pune by e-auction for a total of ₹640.50 crore. The buyer is HyperVault AI Data Center Ltd. A first attempt to sell the land as separate plots failed in October 2025. The land was then re-offered as a single parcel under an RFP dated 18 February 2026, auctioned on 12 May 2026, and a Letter of Acceptance was issued. The first 25% of the price, ₹160.125 crore, was received on 28 October 2026. The rest comes in tranches, and the sale deed will be executed only after the full amount is paid. The company calls this the first major monetisation of its land bank.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "RFP issued 18 February 2026; e-auction held 12 May 2026; first 25% tranche received 28 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 640.5,
+     "capex_cr": null,
+     "target": "The balance sale consideration shall be received in accordance with the stipulated terms and timelines of the RFP document.",
+     "market": null
+    },
+    "numbers_note": "₹160.125 crore (25%) had been received by 28 October 2026. The documents do not give the book value of the land, how the sale will be accounted for, the schedule of the remaining tranches, or the gain on sale. This is a one-off sale, not recurring revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "If the sale is recognised as income, ₹640.50 crore is several hundred times the company's annual sales of about ₹1 crore (FY26 revenue from operations was ₹99.24 lakh). It is a single, non-recurring transaction.",
+    "earnings_effect": "The documents give no profit figure. Management says the transaction is expected to strengthen the company's financial position and improve key financial metrics. The size of any gain depends on the carrying cost of the land, which is not stated.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "for a total sale consideration of ₹640.50 crore,"
+     },
+     {
+      "doc": "F017",
+      "quote": "we wish to inform you that the Company has received an amount of ₹160.125 crore"
+     },
+     {
+      "doc": "R1",
+      "quote": "Following the completion of the bidding process, Hypervault AI Data Center Ltd emerged as the successful bidder."
+     }
+    ],
+    "watch": "Only 25% has been received, the sale deed is executed only after full payment, and the timing and accounting of the remaining ₹480 crore and of any gain are not stated."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-28",
+    "what": "Sale of about 88 acres of land at Bopkhel, Pune by e-auction; the first 25% tranche of ₹160.125 crore has been received",
+    "customer": "HyperVault AI Data Center Limited",
+    "value_cr": 640.5,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "for a total sale consideration of ₹640.50 crore,"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Rising demand for data centres is driving demand for well-located land with power and connectivity. The Bopkhel buyer is a data-centre company.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India's expanding digital economy and increasing demand for data storage, cloud computing and digital services are driving investment in data centres and associated infrastructure."
+   },
+   {
+    "condition": "The Union Budget 2026-27 proposes monetising real estate held by Central Public Sector Enterprises through dedicated REITs.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "proposed the monetisation of Central Public Sector Enterprise (CPSE) real estate assets through dedicated Real Estate Investment Trusts (REITs)"
+   },
+   {
+    "condition": "Development of the Chhatarpur, Delhi parcel depends on a change in land use that awaits the Master Plan for Delhi 2041.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the application is presently under consideration, pending finalisation of the Master Plan for Delhi 2041."
+   }
+  ],
+  "summary": "The only genuinely new development is the company's first land sale: about 88 acres at Bopkhel, Pune, sold to HyperVault AI Data Center Ltd for ₹640.50 crore. Of that, ₹160.125 crore (25%) was received on 28 October 2026. Against annual operating revenue of about ₹1 crore from leasing at Pune, this one sale is enormous, but it is a one-time realisation, not a new recurring business. The documents give no gain on sale, carrying value or accounting treatment, so its effect on earnings cannot be sized from them. Management only says it will strengthen the financial position. Other ideas are still plans without concrete steps: an integrated township on the remaining Pune land, gated residential plots at Halisahar, Kolkata, and a land-use change at Chhatarpur that awaits Delhi's 2041 master plan. Collection of the remaining ₹480 crore, execution of the sale deed, and whether further parcels can be sold the same way all remain unproven.",
+  "nothing_new_because": null
+ }
+}

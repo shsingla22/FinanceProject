@@ -226,11 +226,11 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 31 Mar 2026 | ownership: stake change no control change | The Adani promoter group stayed in control. Promoter entity Emerging Market Investment FZCO bought 1.46% on the open market and no promoter sold. The group's holding rose from 73.97% to 74.84%, then showed as 71.97% from 7 July 2026; the reason for that fall is not stated. | not counted |
+| 6 Oct 2026 | ownership: stake change no control change | The Adani family stayed in control throughout. Promoter-group holding went from 73.97% to 74.84%, then to 71.97% without any reported promoter sale. Promoter entity Emerging Market Investment FZCO reported buying 1.46% of the capital on the open market. | not counted |
 
 ## A newer company
 

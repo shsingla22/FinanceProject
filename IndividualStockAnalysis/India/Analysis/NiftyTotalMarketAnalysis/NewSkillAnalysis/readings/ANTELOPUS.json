@@ -1,0 +1,458 @@
+{
+ "symbol": "ANTELOPUS",
+ "stamp": "8c6ca8d0b118ed1e6092b85169dc2ac0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:33:25",
+ "usage": {
+  "input": 36750,
+  "output": 10324,
+  "seconds": 82
+ },
+ "cost_usd": 0.35348,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 423.0,
+   "sales_prev_ttm_cr": 232.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 119.0,
+   "sales_growth_latest_quarter": 1.1636363636363636,
+   "opm_pct": 69.0,
+   "industry": "Oil Exploration & Production",
+   "broad_industry": "Oil",
+   "market_value_rank": 887
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839120",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828614",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Antelopus Selan Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437736",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates: Change in registered office.",
+    "doc_id": "106437756",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Investor Presentation on Quarter 2 Financial Year 2025-26'.",
+    "doc_id": "106438160",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Investor Presentation on Quarter 2 - Financial Year 2025-26'.",
+    "doc_id": "106438215",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — General Updates - Clarification on Share price movement",
+    "doc_id": "106453078",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Change in email id '.",
+    "doc_id": "106487657",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Antelopus Selan Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505083",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Intimation regarding Presentation on Quarter 3 FY 2025-26 '.",
+    "doc_id": "106505326",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Clarification Regarding Synergia Energy Announcement Cambay PSC Transaction '.",
+    "doc_id": "106527113",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Antelopus Selan Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608511",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Presentation on Annual Results for Financial Year 2025-26'.",
+    "doc_id": "106608650",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Corporate Presentation'.",
+    "doc_id": "106636747",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Intimation regarding receipt of reclassification request '.",
+    "doc_id": "106711644",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Antelopus Selan Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712228",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 27, 2026.",
+    "doc_id": "106712427",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712666",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Intimation submission of application for Reclassification from Promoter Group Category to Public Category shareholder with BSE and National Stock Exchange Limited",
+    "doc_id": "106719268",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Cessation — Cessation of Mr. Manjit Singh as Non- Executive Independent Director of the company w.e.f. August 09, 2026.",
+    "doc_id": "106733633",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Announcement Under Reg. 30 of SEBI (LODR) Regulations 2015 - Award Of Contract Area to the Company'.",
+    "doc_id": "106764379",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Antelopus Selan Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828570",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873443",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Appointment of an Additional Director in the capacity of Non-Executive and Non-Independent Director",
+    "doc_id": "106885277",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Antelopus Selan Energy is a small, debt-free Indian oil and gas producer. It sells crude oil and some gas from onshore fields, mostly in Gujarat's Cambay Basin: Bakrol, Karjisan, Lohar and Cambay. It also has small KG Basin production from Dangeru, and holds exploration and development interests in Assam (Duarmara) and two offshore blocks. In Q2 FY27 it sold 1,656 barrels of oil equivalent per day (boepd). Bakrol contributed 750, Karjisan 758, Cambay 57, Dangeru 46 and Lohar 45, so the Cambay Basin fields are almost all of sales. Crude is sold mainly to Indian Oil through ONGC's system, with about 20% going to private buyers, at roughly a 10% discount to dated Brent. Q2 revenue from operations was ₹121.7 crore and the reported operating margin was about 69%.",
+  "new": [
+   {
+    "name": "KG Onland expansion: seven new discovered fields (DSF Round IV)",
+    "kind": "capacity",
+    "what": "The company won the KG Onland contract area in the government's Discovered Small Field Bid Round IV and signed the Revenue Sharing Contract on 22 October 2026. This adds seven discoveries to its existing Dangeru and Mukkamala fields, giving it nine KG onshore fields. Management says the KG onshore resource is potentially as large as or larger than its offshore portfolio. It plans to develop two clusters with shared facilities, starting with one rig and a third-party resource estimate. Field development plans and environmental work are under way, and the presentation says KG adds volumes from next year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Award approved by DGH letter dated 31 August 2026; Revenue Sharing Contract signed 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "KG Onland: adds volumes from next year; resource estimate to be published after third-party assessment",
+     "market": "Management says potentially KG onshore has more resource base than the company's offshore portfolio"
+    },
+    "numbers_note": "Management estimates a KG well at about US$10 million, against about US$1.5 million in Cambay. That is roughly ₹95 crore per KG well at the ₹95 per US$ rate stated in T1. No total capex or production figure is given for KG. Existing KG production (Dangeru) was 46 boepd of 1,656 boepd in Q2.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The 5,000 boepd FY29 onshore target has, in management's words, 'a very subdued KG' contribution. No volume, revenue or resource figure is given for the seven new fields, so their share of sales cannot be sized from the documents.",
+    "earnings_effect": "This is an investment phase. KG wells cost far more than Cambay wells. The CFO says opening KG will bring 'a temporary ramp up in the operating expenses' and establishment costs before production offsets them. The CEO expects KG revenues to be 'in order of magnitude higher' per unit of capital once developed. Funding may need debt or new capital, and management is not committing either way yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In KG, we have gotten seven new discoveries added to our kitty, so we have around nine new fields in KG. Only one of them is producing, which is Mukkamala, but some of these fields in KG are substantially large, fields like Bantumilli."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the wells in KG will be around $10 million above compared to one and a half million, roughly speaking."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the 5,000 barrel plant that you have has a very subdued KG or the Cambay optionality in it."
+     }
+    ],
+    "watch": "KG is a high-pressure, high-temperature basin with no resource estimate yet, much costlier wells and an undecided funding plan, so both the timing and the size of production are unproven."
+   },
+   {
+    "name": "Cambay Onland: four new discoveries next to existing fields (DSF Round IV)",
+    "kind": "capacity",
+    "what": "In the same bid round the company won the Cambay Onland contract area. It contains four discoveries: Pasunia-1 and Pasunia-2 next to Bakrol, Uber near the Cambay field, and Oganj, a field it had earlier relinquished. Management says these can be tied into existing infrastructure, so production could start quickly and with lower capex. Uber is described as a small gas field.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Award approved 31 August 2026; contract signed 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No reserve, volume or revenue figure is given for the four discoveries. Management only says production should not take long to start.",
+    "earnings_effect": "The presentation says using existing infrastructure means lower capex and quicker production. No margin figure is given. Bakrol and Cambay blocks carry statutory levies of about 30% of revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Cambay North : Pasunia-1 and Pasunia-2 close to Bakrol & ready to tie into existing infrastructure"
+     },
+     {
+      "doc": "T1",
+      "quote": "we are excited about the Cambay piece because we have existing operations, so it should not take us long to start production from these Cambay discoveries."
+     }
+    ],
+    "watch": "Management says it still needs to see how much oil and gas these small discoveries hold."
+   },
+   {
+    "name": "Duarmara (Assam): oil found where gas was targeted",
+    "kind": "technology",
+    "what": "The Duarmara-4Z well in Assam, in which the company holds 50%, was drilled for gas zones but found oil in the shallower TIPAM-1 zone. Oil has come out of the well both times it was re-entered. The company is studying this well together with two old Oil India wells to decide whether to flow or frack, and will agree next steps with its joint venture partner. Oil can be trucked to a refiner, avoiding Assam's gas evacuation bottleneck, so it could be monetised within months of sustained flow.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Duarmara-4Z drilling; full plan expected over the next five to six months (from October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "Next fiscal is when we will give you good estimates in and around Duarmara",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is the portion of capital work in progress (about ₹190 crore in total) attributed to Duarmara as of 30 September 2026. Future wells are estimated at ₹60–70 crore each.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the 5,000 boepd guidance has 'very minimal' contribution from Duarmara. No volume or revenue estimate will be given until next fiscal year.",
+    "earnings_effect": "The ₹100 crore in capital work in progress will be capitalised once the field produces. Assam operating costs will be somewhat higher than Gujarat, but not drastically. Assam gas would currently sell at a discount to APM prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "What I can add to this is that twice so far, we have gone into the well, we have recirculated back the well, the TS-1 zone, and every time we have gotten oil out of the well."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the capital per well will be of the order of around Rs. 60 crores to Rs.70 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, out of the Rs.190 crores which you are seeing in CWIP, Rs.100 crores is towards Duarmara, which you will see getting capitalized once the field is put on production."
+     }
+    ],
+    "watch": "The oil's flow rate, recoverable volume, the need for fracking (difficult to organise in Assam) and the partner's agreement are all unproven."
+   },
+   {
+    "name": "Cambay Basin drilling ramp (Bakrol and Karjisan) toward 2,500 boepd exit and 5,000 boepd by FY29",
+    "kind": "capacity",
+    "what": "This is the existing business growing through continuous drilling. A 10-well Bakrol campaign has been drilled and fracked, and Bakrol now produces 950+ boepd. A 7-well Karjisan campaign has begun, with 2 wells drilled. Karjisan has much lighter levies (under 5% of revenue against about 30% at Bakrol), so each Karjisan barrel is worth about twice a Bakrol barrel. Bakrol has approval for up to 55 more wells, supporting drilling through 2030.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Drilling campaigns over FY23–FY27; average production rose from 511 boepd in FY23 to 1,355 boepd in FY26",
+    "numbers": {
+     "revenue_cr": 254.8,
+     "revenue_period": "H1 FY27 (whole company)",
+     "share_of_sales_pct": null,
+     "growth_pct": 116.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "2,500 boepd exit FY27; around 3,500 boepd next year; 5,000+ boepd onshore by FY29",
+     "market": null
+    },
+    "numbers_note": "The revenue, growth and capex figures are for the whole company, which is almost entirely Cambay Basin. Growth is the latest quarter's sales growth on the same quarter a year earlier. The ₹250 crore is the hoped-for FY27 capex. The documents differ on timing and volumes. T1 says all seven Karjisan wells finish this fiscal year, while P1 says all seven will be drilling by April 2027. October production is about 2,000 boepd in T1 and 1,950 boepd in P1. Bakrol is 950+ boepd currently against 750 boepd in Q2 sales.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Cambay Basin fields made up 1,610 of the 1,656 boepd sold in Q2. Guidance takes onshore production from about 2,000 boepd in October to 5,000 boepd by FY29, mainly from this drilling, so this stays most of sales.",
+    "earnings_effect": "Margin-accretive. Fixed costs are 70–75% of the cost base, and each extra barrel adds only about US$1–1.5 in variable handling cost. The FY27 EBITDA margin is expected around 70%, and management aims to stay above 65%. Karjisan's concessional levies lift profit per barrel.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Next year, that should be around 3,500 barrels. Thereafter, that should be 5,000 barrels."
+     },
+     {
+      "doc": "T1",
+      "quote": "Actually, every barrel of Karjisan adds 2x the barrel of Bakrol."
+     },
+     {
+      "doc": "P1",
+      "quote": "Long runway: regulatory approval for up to 55 more wells, so drilling continues without a break until 2030"
+     }
+    ],
+    "watch": "Q2 volume was flat to down because Karjisan is declining and one key Karjisan well had productivity issues, so the 2,500 boepd exit depends on new Karjisan wells performing on time."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-01",
+    "what": "Award of the KG Onland and Cambay Onland contract areas under the Discovered Small Field Bid Round IV",
+    "customer": "Government of India (DGH, Ministry of Petroleum & Natural Gas)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "the Government of India has approved the award of Contract Area KG/ONDSF/KG ONLAND/2025 & CB/ONDSF/CAMBAY ONLAND/2025 under the Discovered Small Field (DSF) Bid Round-IV to the Company."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Signing of the Revenue Sharing Contracts for the two DSF-IV contract areas",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We signed them on 22nd of October, we got those contracts with us."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-09",
+    "kind": "acquisition",
+    "with": "Synergia Energy",
+    "what": "A proposed transaction relating to the Cambay PSC, where the two companies are 50:50 partners in the Cambay field. Heads of terms were signed in July 2025, but no definitive sale and purchase agreement was executed, and the company said it needs to reassess given new subsurface data and commodity price uncertainty.",
+    "opens": "A possible larger stake in the Cambay field. Management says one or two optionality wells planned for late February or early March could make the field as large as Bakrol.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "no definitive Sale and Purchase Agreement (“SPA”) has been effected between the Parties."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Crude prices are high and volatile. Realisations were US$76 in July, US$84 in August and US$100+ in September, and prices are now above US$110. Pricing is linked to dated Brent less about 10%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "now we understand that the prices are north of $110"
+   },
+   {
+    "condition": "Assam is not connected to the national gas grid, so Assam gas sells at a discount and output is shut in. This delays any gas development at Duarmara.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Assam is not connected yet to the National Grid."
+   },
+   {
+    "condition": "Tax rules let upstream companies expense 100% of well-drilling capex in the same year, which lowers cash tax while the company keeps drilling.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And you will see this continue because this is an incentive which is not only given to us but it is given to us as an industry as a whole."
+   },
+   {
+    "condition": "Global supply-chain constraints delayed fracking of the Bakrol wells. Management says this is now resolved.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There was a little bit of operational delays in fracking, primarily due to supply chain constraints with what is happening with the world, but that is all sorted."
+   },
+   {
+    "condition": "Private buyers, about 20% of sales, are less able to buy crude at high prices. Their volumes are sold at a slightly higher discount to Brent.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Of late, what we have seen is that their ability to purchase crude oil at higher prices is limited."
+   }
+  ],
+  "summary": "What is genuinely new at Antelopus is its land position. In the DSF Round IV bid it won seven new KG onshore discoveries and four new Cambay discoveries, and signed the contracts on 22 October 2026. Management says the KG onshore resource could equal or exceed its offshore portfolio. Separately, its Duarmara well in Assam unexpectedly found oil, with about ₹100 crore of capital already spent there. None of these produces anything yet and none has a stated volume or revenue figure. Management says its 5,000 boepd FY29 target includes only 'very subdued' or 'very minimal' contributions from them. Near-term growth, and the stock's recent sales doubling to ₹423 crore over four quarters, comes from more drilling in existing Cambay Basin fields, helped by oil prices now above US$110. Karjisan's low levies and a largely fixed cost base support EBITDA margins around 70%. KG, by contrast, will need much costlier wells (about US$10 million each against US$1.5 million in Cambay) and an undecided mix of internal cash, debt or equity. The new fields' size, cost and timing all remain unproven until resource estimates and first wells arrive.",
+  "nothing_new_because": null
+ }
+}

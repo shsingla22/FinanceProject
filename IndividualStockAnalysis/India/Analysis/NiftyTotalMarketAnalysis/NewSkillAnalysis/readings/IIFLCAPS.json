@@ -1,0 +1,1094 @@
+{
+ "symbol": "IIFLCAPS",
+ "stamp": "9c990b2e56a83faf12ce3c0ffbf9b0d4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:02:25",
+ "usage": {
+  "input": 88516,
+  "output": 13394,
+  "seconds": 110
+ },
+ "cost_usd": 0.621944,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2575.0,
+   "sales_prev_ttm_cr": 2309.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 714.0,
+   "sales_growth_latest_quarter": 0.24825174825174834,
+   "opm_pct": 41.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 562
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844567",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717090",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617375",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538345",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445404",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833061",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708633",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106461077",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106467347",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106475470",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106482877",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned TPG nears deal to buy 30-40% stake in Nirmal Jain's IIFL Capital, open offer likely. The response from the Company is awaited.",
+    "doc_id": "106490023",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned TPG nears deal to buy 30-40% stake in Nirmal Jain's IIFL Capital, open offer likely. The response from the Company is attached.",
+    "doc_id": "106490163",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we hereby inform you that SES ESG Research Private Limited ( SES ESG Ratings ) has voluntarily assigned an ESG score of 77.8 to the Company, based on disclosures made for the financial year 2025, along with other publicly available information.'.",
+    "doc_id": "106519246",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — IIFL Capital Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528626",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — We wish to inform you that pursuant to Regulation 42 of SEBI Listing Regulations, Monday, February 16, 2026, is fixed as the record date for ascertaining the eligibility of shareholders of the Company, to receive the interim dividend for the financial year 2025-26",
+    "doc_id": "106528702",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Payment date for Dividend'.",
+    "doc_id": "106528717",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106528741",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106528887",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106534247",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106540309",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106548339",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106561486",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106565001",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106594628",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned Fairfax In Talks To Increase Stake In IIFL Capital Via Preferential Allotment, Sources Say. The response from the Company is awaited.",
+    "doc_id": "106595707",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned Fairfax In Talks To Increase Stake In IIFL Capital Via Preferential Allotment, Sources Say. The response from the Company is attached.",
+    "doc_id": "106596461",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106598589",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — IIFL Capital Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608690",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 04, 2026.",
+    "doc_id": "106608695",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — re-appointment of M/s. A N S A & Associates LLP as the Internal Auditors of the Company for the financial year 2026 27 to conduct the internal audit.",
+    "doc_id": "106608705",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106608707",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Press Release on the Audited Financial Results for the Quarter and Year Ended March31, 2026\".",
+    "doc_id": "106608715",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106612176",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612177",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release pertaining to Board Meeting held on May 07, 2026\".",
+    "doc_id": "106612203",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106613428",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Public Announcement for Open Offer",
+    "doc_id": "106613725",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Public Announcement-Open Offer — ICICI Securities Limited (Manager to the Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of IIFL Capital Services Limited under Regulations 3(1), 3(2) and 4 read with Regulations 13(1), 13(2), 13(2A), 14 and 15(1) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 and subs",
+    "doc_id": "106614188",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — incorporation of Wholly Owned Subsidiary Company",
+    "doc_id": "106618881",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Open Offer — ICICI Securities Ltd has submitted to the Exchange a copy of Detailed public statement in terms of Regulations 3(1), 3(2) and 4 Read with Regulations 13(4) , 14, 15(2) Read with Regulation 13(2A) and Other applicable Regulations of the SEBI (SAST) Regulations, 2011, and Subsequent amendments thereto, to the public shareholders of the company.",
+    "doc_id": "106620528",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106635987",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106663776",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106681746",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — IIFL Capital Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708526",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106708531",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106708541",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release on the Unaudited Financial Results for the Quarter Ended June 30, 2026\".",
+    "doc_id": "106708636",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106710946",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — IIFL Capital Services Limited has informed that pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\"), and with reference to our earlier intimation dated April 28, 2025, regarding the proposed incorporation of a wholly owned subsidiary of the Company in Singapore, we hereby inform you that the Accounting and Corporate",
+    "doc_id": "106717868",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747364",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106762798",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 11, 2026.",
+    "doc_id": "106779287",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779290",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789225",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — IIFL Capital Services Limited has informed the Exchange that Crisil ESG Ratings &Analytics Ltd ( Crisil ESG Ratings ) has voluntarily assigned the Company an ESG rating of Crisil ESG 69 (ESG Rating for FY 2024-25 was Crisil ESG 63 ) and a Core ESG rating of Crisil Core ESG 74 based on disclosures made for the financial year 2026, along with other publicly available information.",
+    "doc_id": "106804910",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106807206",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106811212",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106812924",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106817471",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned SEBI imposes 2 lakh penalty on IIFL Capital Services over online bond platform violations. The response from the Company is awaited.",
+    "doc_id": "106817488",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106818816",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation — Resignation of Mr Mahesh Moopaner as Chief Risk Officer of the company w.e.f. October 15, 2026.",
+    "doc_id": "106818829",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Capital Services Limited with respect to recent news item captioned SEBI imposes 2 lakh penalty on IIFL Capital Services over online bond platform violations. The response from the Company is attached.",
+    "doc_id": "106820446",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — IIFL Capital Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832655",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106832665",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Appointment — Appointment of Mr Vasudev Jagannath as Additional Director and Whole-time Director of the company w.e.f. October 28, 2026.As part of a leadership succession to ensure a seamless and orderly transition, the Board has also approved the re-designation of Mr. Vasudev Jagannath as the Managing Director of the Company with effect from January 1, 2027, for a period of three years, subject to the approval",
+    "doc_id": "106832726",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter & half year ended September 30, 2026\".",
+    "doc_id": "106833068",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833075",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — ICICI Securities Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "doc_id": "106833899",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840444",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Open Offer — \"ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange.",
+    "doc_id": "106844281",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Open Offer — \"ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange",
+    "doc_id": "106843524",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Open Offer — IIFL Capital Services Limited has informed the Exchange that Pre - Offer Advertisement in accordance with Regulation 18(7) of the SEBI (Substantial Acquisition of Share and Takeover) Regulation, 2011 and Corrigendum to the Detailed Public Statement for the Public Shareholders of IIFL Capital Services Limited",
+    "doc_id": "106835995",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Open Offer — ICICI Securities Limited has submitted to the Exchange a copy of the Open Offer from IIFL Capital Services Limited.",
+    "doc_id": "106853355",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Open Offer — ICICI Securities Limited has submitted to the Exchange a copy of the Open Offer from IIFL Capital Services Limited.",
+    "doc_id": "106853358",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Open Offer — ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange.",
+    "doc_id": "106855508",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Open Offer — ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange.",
+    "doc_id": "106855500",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Open Offer — ICICI Securities Limited has submitted to the Exchange a copy of the Open Offer from IIFL Capital Services Limited.",
+    "doc_id": "106855485",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Open Offer — ICICI Securities Limited has submitted a copy of the Letter of Offer of IIFL Capital Services Limited to the Exchange.",
+    "doc_id": "106856628",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106865316",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106865321",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Amendment(s) — Amendment(s)",
+    "doc_id": "106865603",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106866365",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — IIFL Capital Services Limited has informed the Exchange that the Board of Directors of the Company vide its Circular resolution dated November 19, 2026 noted/approved the following: 1. Completion of the Underlying Transaction, acquisition of control and reclassification of FIH Mauritius Investments Limited and HWIC Asia Fund (Class A Shares) as Promoter and Promoter Group respectively 2. Appointme",
+    "doc_id": "106866665",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106866668",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106873957",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106873954",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106873959",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106873955",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of Update on Open Offer of IIFL Capital Services Limited.",
+    "doc_id": "106873952",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884890",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IIFL Capital Services is a capital-markets firm in three parts. It runs broking and margin-trading finance (MTF) for affluent, HNI and UHNI investors. It runs institutional equities and investment banking (IPOs, QIPs, OFSs, advisory) for corporates and over 1,150 institutional clients. It also distributes financial products (mutual funds, bonds, PMS, AIFs, insurance), and is now adding its own wealth-management and in-house PMS/AIF funds. In Q2 FY27, operating revenue was ₹722 crore. Retail equities brought ₹316 crore (about 44%), institutional equities and investment banking ₹245 crore (about 34%), and financial product distribution ₹159 crore (about 22%). For H1 FY27 the split was ₹613 crore, ₹451 crore and ₹285 crore out of ₹1,353 crore. The company reports Q2 revenue of ₹722 crore, against the ₹714 crore in the data source.",
+  "new": [
+   {
+    "name": "Fairfax control and ₹2,000 crore primary capital infusion",
+    "kind": "acquisition",
+    "what": "Fairfax India, through FIH Mauritius and HWIC, has taken a stake of at least 51% and control of the company. It did this through a ₹2,000 crore preferential allotment at ₹350 per share, an open offer and purchases from the existing promoters. The transaction and the change of control were completed on 19 November 2026. Management says most of the money will go to repaying borrowings and to the margin-funding book. It also says that, as Fairfax has stated, the company may eventually become part of a Fairfax bank.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Announced 7 May 2026; completed 19 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2000,
+     "capex_cr": null,
+     "target": "repayment of borrowing will be one use of funds and margin funding book will be the other use of funds",
+     "market": null
+    },
+    "numbers_note": "₹2,000 crore is equity capital raised, not revenue. Net worth was ₹3,460 crore (₹34.6 Bn) at September 2026, before the infusion. The new shares are 5,71,42,857 issued at ₹350, so existing holders are diluted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The capital adds roughly 58% to the September 2026 net worth of ₹3,460 crore. Its effect on sales depends on how it is deployed, mainly into MTF (see the next item). The documents give no direct revenue figure for it.",
+    "earnings_effect": "Not stated directly. The stated use of funds, repaying borrowings, would cut finance cost, which rose 40% year on year to ₹75 crore in Q2 FY27. The larger share count dilutes earnings per share.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "₹2,000 crore primary capital infusion into the Company"
+     },
+     {
+      "doc": "F078",
+      "quote": "Completion of the Underlying Transaction, acquisition of control and reclassification of FIHM and HWIC."
+     },
+     {
+      "doc": "T1",
+      "quote": "So repayment of borrowing will be one use of funds and margin funding book will be the other use of funds."
+     }
+    ],
+    "watch": "It is unproven how quickly ₹2,000 crore can be put to work at past returns; the long-term idea of folding the company into a Fairfax bank is only mentioned, not planned."
+   },
+   {
+    "name": "Scale-up of the margin-trading finance (MTF) book",
+    "kind": "capacity",
+    "what": "The net MTF book (loans to clients to buy shares) has more than doubled, from ₹9.3 Bn at FY25 to ₹20.1 Bn (₹2,010 crore) at September 2026, and grew 12% in the latest quarter alone. Management says MTF interest is about half of the company's interest income. It also says the Fairfax money will partly go into this book. This is an existing business that is now growing visibly in the numbers.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth through FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The net MTF book was ₹2,010 crore at Q2 FY27, against ₹1,790 crore in Q1 FY27 and ₹930 crore at FY25. Total interest income in FY26 was cited on the call as about ₹439 crore, about half of it from MTF. This is a figure from the call, not a reported segment number.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Half of about ₹439 crore of FY26 interest income is roughly ₹220 crore, already about 8–9% of the ₹2,575 crore trailing sales. The book has kept growing, and new capital is now earmarked for it, so the share can rise.",
+    "earnings_effect": "Management puts the net interest spread at roughly 4%. Funding the book has pushed up finance cost (up 44% in H1 FY27 to ₹135 crore), so profit depends on equity funding replacing borrowing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Finance cost increased 40% because of increased borrowing. Our MTM book has grown."
+     },
+     {
+      "doc": "T3",
+      "quote": "See, roughly it will be 50-50. 50% is MTF and 50% is something, whatever exchange, deposits."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think the net interest spread is roughly about 4%."
+     }
+    ],
+    "watch": "A volatile market can shrink the book quickly, as happened in Q4 FY26, and credit losses on margin loans are a risk."
+   },
+   {
+    "name": "HNI/UHNI wealth-management channel",
+    "kind": "business_line",
+    "what": "The company has built a separate wealth business with about 50 wealth relationship managers (RMs) serving HNI and UHNI clients. It is also upgrading its roughly 300–450 broking RMs to sell more products. Management said the new channel held about ₹12,000 crore of assets in May 2026. Total distribution assets rose to ₹60,800 crore (₹608 Bn) at September 2026, from ₹52,115 crore in March 2026. The business is still losing money, and almost no RMs were added in the last two quarters.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built over roughly the last two years; it made losses in FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we hope that we should break even in the next maybe 6 months to 18 months",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for the wealth channel alone. It sits inside financial product distribution (FPD) income, which was ₹590 crore in FY26 and ₹285 crore in H1 FY27, up 3%. The losses quoted on the call were ₹20–24 crore in FY25 and ₹20–25 crore in H1 FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹12,000 crore of wealth-channel assets is about 23% of the ₹52,000 crore distribution base. Applied to FY26 FPD income of ₹590 crore, at the same yield, that points to roughly ₹135 crore, about 5% of ₹2,575 crore sales. It would be more if the channel keeps growing.",
+    "earnings_effect": "It is in an investment phase and loss-making: about ₹20–25 crore of losses a year. Management expects break-even in 6–18 months, which is later than the 'next year' it suggested in February 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the new business wealth we have started. So we hope that we should break even in the next maybe 6 months to 18 months."
+     },
+     {
+      "doc": "T3",
+      "quote": "So roughly, that will be roughly about INR12,000 crores, if my memory is correct."
+     },
+     {
+      "doc": "T5",
+      "quote": "last year we incurred, we made a loss of about Rs. 20 crores - Rs. 24 crores. And this year for the first half, we would have lost about Rs. 20 crores - Rs. 25 crores."
+     }
+    ],
+    "watch": "RM hiring has stalled because of competition, PMS assets saw outflows last quarter, and the break-even date keeps moving out."
+   },
+   {
+    "name": "In-house fund manufacturing (PMS and AIF)",
+    "kind": "product",
+    "what": "The company has started running its own funds instead of only selling other firms' products. These include discretionary and non-discretionary PMS, a Category II credit fund (about ₹500 crore raised), a late-stage private-equity fund, a fintech fund and a Category III absolute-return fund. The PMS business was moved into a wholly owned asset-management subsidiary. Total in-house assets were ₹4,783 crore at September 2026, against ₹4,402 crore in June 2026. Within that, AIF assets rose to ₹2,683 crore while PMS assets fell to ₹2,103 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started within the last year or so; the credit fund was closed by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Assets under management, not revenue. Management said in-house equity products earn about 2–2.5% a year, against about half that on third-party products.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹4,783 crore of assets at about 2% a year would be about ₹96 crore, roughly 3.7% of ₹2,575 crore trailing sales. It needs strong asset growth to go beyond that band.",
+    "earnings_effect": "Fees are higher than on third-party distribution, but the business is in an investment phase, and management says it will take longer to break even than the wealth business.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Research-driven, fundamentals-focused asset manufacturing across PMS & AIF — Total AUM ₹ 4,783 Cr"
+     },
+     {
+      "doc": "T1",
+      "quote": "roughly about INR4,500 crores of in-house manufacturing and we're investing in that. So that, I think, will take a longer time to break even."
+     },
+     {
+      "doc": "T3",
+      "quote": "we closed our capital credit opportunities fund. We raised about INR500 crores and this is basically a risk-adjusted higher kind of fund."
+     }
+    ],
+    "watch": "PMS assets fell quarter on quarter because of non-discretionary PMS outflows, and fund performance is not yet proven."
+   },
+   {
+    "name": "NBFC subsidiary for HNI lending",
+    "kind": "business_line",
+    "what": "The company proposes to set up a wholly owned non-bank lending company (NBFC) to offer loans and credit to HNI clients. This would extend it from margin funding into broader lending. It needs RBI approval, and nothing has been built yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced on the Q2 FY27 call, 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capital allocation, loan-book target or timeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we also propose to incorporate a wholly owned NBFC subsidiary"
+     },
+     {
+      "doc": "T1",
+      "quote": "develop lending and credit solutions to HNI segment. This is, of course, subject to regulatory approvals from RBI."
+     }
+    ],
+    "watch": "RBI approval is pending, and lending would add credit risk to a broking balance sheet."
+   },
+   {
+    "name": "GIFT City (IFSC) and Singapore subsidiaries",
+    "kind": "geography",
+    "what": "The company has set up two new wholly owned subsidiaries: IIFL Capital (IFSC) Limited in GIFT City, incorporated 11 May 2026, and IIFL Capital Singapore Pte. Ltd., incorporated 30 July 2026. At the same time, the board approved closing an older IFSC subsidiary, IIFL Securities Services IFSC Limited. The company already had institutional sales staff in Singapore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "May–July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The IFSC subsidiary has authorised capital of ₹10 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no business plan or revenue target for either entity.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "the Ministry of Corporate Affairs has approved the incorporation of the wholly owned subsidiary of the Company in the name of “IIFL Capital (IFSC) Limited” on May 11, 2026."
+     },
+     {
+      "doc": "F043",
+      "quote": "has approved the incorporation of the Company's wholly owned subsidiary under the name \"IIFL Capital Singapore Pte. Ltd.\" on July 30, 2026."
+     }
+    ],
+    "watch": "The documents do not say what these entities will sell, and a prior IFSC entity is being wound up."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Investment-banking mandate (Q2 FY27) for a Life Insurance Corporation of India transaction. It is listed among selected transactions, which show issue sizes up to ₹3,14,130 Mn; the slide layout does not let each size be matched with certainty to a name. These are issue sizes, not fees to the company.",
+    "customer": "Life Insurance Corporation of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Life Insurance Corporation of India"
+   },
+   {
+    "date": "2026-09",
+    "what": "Book-running lead manager on the National Stock Exchange of India IPO.",
+    "customer": "National Stock Exchange of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "National Stock Exchange of India – Sep 2026 BRLM"
+   },
+   {
+    "date": "2026-07",
+    "what": "Book-running lead manager for Adani Enterprises.",
+    "customer": "Adani Enterprises Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Adani Enterprises Limited – July 2026 BRLM"
+   },
+   {
+    "date": null,
+    "what": "Record quarter for investment banking: 28 completed transactions in Q2 FY27, against 11 in Q1 FY27.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Successfully completed 28 transactions across Capital Markets and Advisory, including 19 IPOs, 6 QIPs,2 OFSs and 1 advisory transaction."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-07",
+    "kind": "acquisition",
+    "with": "Fairfax India Holdings (FIH Mauritius Investments Ltd and HWIC Asia Fund)",
+    "what": "Fairfax took at least 51% control through a ₹2,000 crore preferential issue at ₹350 a share, an open offer and purchases from the existing promoters. It was completed on 19 November 2026.",
+    "opens": "Fresh equity for margin funding and debt repayment, a global institutional network, and possibly a future place within a Fairfax-linked bank.",
+    "value_cr": 2000,
+    "doc": "T1",
+    "quote": "But it says that ultimately, the interest of both Go Digit and IIFL Capital will get subsumed into the bank."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The IPO and capital-raising market is strong, and the deal pipeline is expected to be executed over the next 4–6 quarters.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "With markets showing signs of recovery, the deal pipeline remains robust and is expected to be executed over the next 4–6 quarters, subject to market conditions."
+   },
+   {
+    "condition": "SEBI's tighter F&O trading rules cut retail broking revenue in FY26. Retail is now up 17% year on year as that effect has passed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Retail revenues for the equity were INR1,121 crores, which is down 9% majorly due to the impact of regulatory changes announced by SEBI, which came into effect in the first quarter of last calendar."
+   },
+   {
+    "condition": "New RBI margin rules from 1 July 2026 hit proprietary and leveraged traders; the impact on this company is marginal.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We have seen marginal impact. Nothing to write home about because we have no prop."
+   },
+   {
+    "condition": "SEBI reset the brokerage that mutual funds may pay to institutional brokers from 1 April 2026; management expects a marginal effect.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "the impact will be marginal because already effective yield was plus/minus the yield as suggested by the regulator."
+   },
+   {
+    "condition": "New insurance-distribution rules are coming. Insurance income has become marginal, and the company may exit or sell that line.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "for the next 2 quarters, we'll focus on this because before the new regulations kick in."
+   }
+  ],
+  "summary": "The biggest new development is ownership and capital. Fairfax completed its takeover of at least 51% in November 2026 and put in ₹2,000 crore, which will mostly repay borrowings and fund the margin-trading book. That book has already doubled to about ₹2,010 crore and supplies roughly half of interest income. Two businesses are being built next to the core: an HNI/UHNI wealth channel with about ₹12,000 crore of client assets, and in-house PMS/AIF funds with ₹4,783 crore of assets. Both are still small and loss-making, and could each reach roughly 3–5% of the ₹2,575 crore trailing sales if they keep growing. A proposed NBFC for HNI lending, and new GIFT City and Singapore subsidiaries, are only at an early stage and have no stated targets. In the near term, earnings are driven by a record investment-banking quarter (28 deals) and margin funding, not by the new lines. The wealth and fund businesses weigh on profit until break-even, which management now puts 6–18 months away for wealth and longer for the funds. What is unproven: how well the Fairfax capital is deployed, a stalled RM hiring drive, PMS outflows, and whether the strong IPO cycle lasts.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,876 @@
+{
+ "symbol": "SMARTWORKS",
+ "stamp": "589540fbe534a1f7102ba2385fe3e096",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:19",
+ "usage": {
+  "input": 140913,
+  "output": 13591,
+  "seconds": 108
+ },
+ "cost_usd": 0.835472,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2129.0,
+   "sales_prev_ttm_cr": 1514.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 591.0,
+   "sales_growth_latest_quarter": 0.3905882352941177,
+   "opm_pct": 64.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 761
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848490",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714436",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611351",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106505333",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440006",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835929",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706422",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106441455",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Press Release Updates'.",
+    "doc_id": "106461126",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106464131",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Press Release - Smartworks unveils Report on India s Next Commercial Real Estate Wave: The Rise of Flex Spaces Fueled by GCC Growth with UnearthIQ'.",
+    "doc_id": "106471525",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475607",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Smartworks Coworking Spaces Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498355",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Board meeting held on January 15, 2026 for approving Financial Results",
+    "doc_id": "106498382",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Media Release - Unaudited (Standalone and Consolidated) Financial Results for the quarter ended December 31, 2025\".",
+    "doc_id": "106498438",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498549",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106529776",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release Smartworks Crosses 2 Million Sq. Ft in Mumbai with 182,300 Sq. Ft. Lease at TheSquare \".",
+    "doc_id": "106529783",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106545124",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Voluntary Disclosure Acquisition of Equity Shares of Smartworks Coworking Spaces Limited ( the Company ) by Promoter'.",
+    "doc_id": "106557853",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563846",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576625",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106577646",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Press Release Smartworks Expands Multi-City Managed Office Deal With Forbes 2000 Global CX Leader ; Client Portfolio Now Spans Four Cities With Over 5,000 Seats ; Expected rental revenue from all locations exceeds INR 155 Cr. '.",
+    "doc_id": "106579812",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595001",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Smartworks Coworking Spaces Limited has submitted to the Exchange,Outcome of Board Meeting dated Thursday, 30th April, 2026 pursuant to Reg 30 and other applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106605089",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — press release dated April 30, 2026, titled \"Media Release - Audited (Standalone & Consolidated) Financial Statements/Results for the quarter and financial year ended March 31, 2026 -Titled: Smartworks Delivers Record FY26: Revenue up 31% to Rs. 1,796 Cr; Normalised EBITDA up 75% to Rs. 314 Cr; Normalised ROCE more than Doubles to 16% for the Year\".",
+    "doc_id": "106605129",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulations, 2015- Shareholders letter dated April 30, 2026",
+    "doc_id": "106605430",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106632570",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106643250",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Smartworks strengthens presence in Bengaluru with 4.92 Lakhs sq ft office lease'.",
+    "doc_id": "106643661",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657231",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662926",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Acquisition — Intimation under Regulation 30 SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 Acquisition of Step-Down Subsidiary",
+    "doc_id": "106675550",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Capacity addition — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Capacity Addition",
+    "doc_id": "106675571",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106675602",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106675994",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106678778",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106688337",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Capacity addition — Smartworks Coworking Spaces Limited has submitted an intimation of completion of capacity addition to the Exchange",
+    "doc_id": "106688339",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106688340",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106689736",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106695059",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106702092",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106702922",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Smartworks Coworking Spaces Limited has submitted to the ExchangeOutcome of Board Meeting dated Wednesday, 22nd July, 2026 pursuant to Reg 30 and other applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106706229",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Smartworks Revenue Jumps 44% in First Year as a Listed Company; Normalised PAT Nearly Triples; Continues to gain market share, Full-year guidance reiterated\".",
+    "doc_id": "106706275",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Shareholders letter dated July 22, 2026'.",
+    "doc_id": "106706444",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106725020",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106725543",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106745575",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Smartworks Announces INR 235 Crore in Incremental Contracted Rental Revenue Driven by Enterprise Expansions'.",
+    "doc_id": "106753706",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026.",
+    "doc_id": "106754466",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106754467",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106754468",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106761560",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Intimation under Reg 30 and 36(1)(b) of SEBI Listing Regulations with respect to letters providing weblink for accesing Annual Report and Notice of 11th AGM for Financial Year 2025-26",
+    "doc_id": "106763163",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106790626",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Press Release - \"Smartworks Announces Managed office Deals Worth -INR 305 Crore from New Clients\".'.",
+    "doc_id": "106801554",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates - Intimation regarding e-filing of application in Form RSC-1 with the Hon ble National Company Law Tribunal for Reduction of Share Capital (Securities Premium Account) of the Company",
+    "doc_id": "106817913",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Smartworks Coworking Spaces Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835853",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Smartworks Raises FY27 Revenue Growth Guidance after Strong Q2 FY27 Performance\".",
+    "doc_id": "106835891",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Shareholder s Letter dated October 30, 2026.'.",
+    "doc_id": "106836269",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Intimation pursuant to Regulation 30 read with Para A of Part A of Schedule IIT of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regarding service of notices in Form RSC-3 to the Secured and Unsecured Creditors in relation to the proposed Reduction of Share Capital (Through utilization of Securities Premium Account)",
+    "doc_id": "106873153",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106876021",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Smartworks leases entire office buildings, mostly from non-institutional landlords (~67%) and increasingly from institutional developers (~33%). It converts them into fully managed, amenity-rich campuses and rents seats to large enterprises on contracts of about four years. Its platform is 17.5 Msf across 71 centres in 15 cities and 2 countries, of which 10.9 Msf is operational, serving 785 clients; enterprises provide ~91% of rental revenue. In H1 FY27, lease rentals were ₹967.6 crore (~85% of ₹1,137.6 crore revenue) and other operating revenue was ₹170 crore (~15%). Other operating revenue covers ancillary/value-added services, fit-out-as-a-service, termination income and traded goods. The 64% 'operating margin' in the data is reported EBITDA before lease payments; the company's normalised EBITDA margin after lease repayments was 19.8% in Q2 FY27.",
+  "new": [
+   {
+    "name": "Value-added services, FaaS and other non-rental revenue",
+    "kind": "business_line",
+    "what": "Beyond seat rent, Smartworks now earns from services inside its campuses: food programmes, parking, electricity, meeting rooms, value-added services sold on a take-rate through third-party vendors, and fit-out-as-a-service (FaaS). Management says it began focusing on VAS only about three quarters before July 2026. This line has grown far faster than rent and is now visibly in the numbers: other operating revenue was ₹101.7 crore in Q2 FY27, up 125% YoY.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Focus on VAS began about three quarters before the July 2026 call; FaaS and ancillary revenue were already reported in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": 170,
+     "revenue_period": "H1 FY27 (other operating revenue)",
+     "share_of_sales_pct": 14.9,
+     "growth_pct": 150,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "If our footprint grows by 20%, other operating revenue minimum should grow by 20%",
+     "market": null
+    },
+    "numbers_note": "₹1,700 Mn H1 FY27 versus ₹679 Mn H1 FY26 (P1). The H1 share is 1,700/11,376. In Q2 alone it was ₹101.7 crore, 17.2% of revenue, up 125%. The line also includes termination income, construction/fit-out projects and traded goods, so it is not all VAS. Q2 FY26 split given in T5: FaaS ~₹20 crore, ancillary ~₹25 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The line is already ~15% of H1 FY27 revenue (₹170 crore of ₹1,137.6 crore). Management says it should grow at least in line with footprint, which itself is growing 20%+ a year. That keeps it in the 10–25% band.",
+    "earnings_effect": "Management says VAS is on a take-rate basis with no expense on the books, so it is margin-accretive and 'hits our bottom line directly'. The margin on FaaS and construction revenue is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you look at VAS number, we've gone from about INR 70 crores of pure revenue from ancillary services to INR 170 crores for H1 of this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The growth seems a little higher of about 125% because the base was very small."
+     },
+     {
+      "doc": "T2",
+      "quote": "most of the VAS services that we do are essentially on a take-rate basis where we go ahead, there is no expense on the books and we take a certain take-rate from the service providers."
+     }
+    ],
+    "watch": "The line mixes recurring services with one-off items such as termination income and fit-out projects, and growth from a small base may slow once the new verticals mature."
+   },
+   {
+    "name": "GCC clients and the SmartVantage platform",
+    "kind": "customer_class",
+    "what": "Global capability centres (GCCs) of foreign companies have become a fast-growing client group. SmartVantage, launched in September 2025, bundles workspace with partners for hiring, legal, tax and compliance. GCCs rose from ~15% of rental revenue in FY26 to ~22% in Q2 FY27, with clients including a Swiss bank (3,400+ seats). SmartVantage has won two large service contracts, but its service revenue had not yet reached the books by July 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "SmartVantage launched September 2025; GCC share reported from FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 22,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We continue to project 35% to 40% of our incremental growth coming in from GCCs itself.",
+     "market": "2,400 GCCs in India by 2030; GCC market size $110 Bn; 40–50% of Grade-A demand driven by GCCs (P2)"
+    },
+    "numbers_note": "22% is a share of rental revenue, not of total sales. T1 says the base was 'in single digits probably last year', but T5 and P2 put it at 15% in FY26. Separate SmartVantage service revenue is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "GCCs are ~22% of rental revenue, and rent is ~85% of sales, so roughly 18–19% of total sales today. Management expects GCCs to provide 35–40% of incremental rental growth, which would lift the share further but most likely keep it within 10–25% of total sales.",
+    "earnings_effect": "Management says any client, not just GCCs, lifts ROCE. SmartVantage services margin is expected to show only after two to three quarters, once clients move in.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Currently, GCCs contribute almost about 22% of our revenue base, but this is starting from a base, which was in single digits probably last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "The SmartVantage platform has won two large contracts in terms of providing additional services beyond the seat revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to project 35% to 40% of our incremental growth coming in from GCCs itself."
+     }
+    ],
+    "watch": "SmartVantage service revenue is not yet disclosed or proven, and the company's own statements of the starting GCC share are inconsistent."
+   },
+   {
+    "name": "Mega campuses Eastside (Pune) and Eastbridge (Mumbai)",
+    "kind": "capacity",
+    "what": "Two campuses of ~863k and ~815k sq ft, which the company calls the world's largest standalone managed campuses. They are due to open in H2 FY27 as part of about 45,000 new seats, the largest capacity block in the company's history. About 35% pre-fill is visible, largely from existing clients. Eastbridge alone carries about ₹9.4–9.5 crore of monthly rent. It is the same business at a step-change in scale.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Eastbridge signed around Q2 FY26 (November 2025 call); both are due to go live in H2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110,
+     "target": "Both campuses open with healthy pre-commitments and both will contribute meaningfully to the FY '28 revenue.",
+     "market": null
+    },
+    "numbers_note": "₹110 crore is the stated full-occupancy capex for Eastbridge only (T5). Company FY27 capex guidance is ₹550–600 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two campuses add ~1.7 Msf against 10.9 Msf operational, roughly 15% of operating area. If they fill like other centres, which reach breakeven in 11–12 months and 85–90% occupancy in under 18 months, they would bring a similar share of rental revenue by FY29.",
+    "earnings_effect": "This is an investment phase: deposits keep OCF/EBITDA below 1x and blended occupancy may fall below 80%. Management says new campuses are not margin-dilutive at its scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In H2, we will open the largest block of capacity in our history, about 45,000 seats, most of it in Eastside and East Bridge."
+     },
+     {
+      "doc": "T1",
+      "quote": "East Bridge yet to receive the OC for the building and will only start construction once the OC is there."
+     },
+     {
+      "doc": "T1",
+      "quote": "about 35% prefill is already visible."
+     }
+    ],
+    "watch": "Eastbridge still lacks an occupancy certificate, so revenue may slip to late Q4 FY27 or beyond, and filling two campuses of over 800k sq ft each is untested."
+   },
+   {
+    "name": "Singapore expansion via WorkStudio acquisition",
+    "kind": "acquisition",
+    "what": "Through its Singapore subsidiary, Smartworks bought WorkStudio Spaces in July 2026 for SGD 2.47 million, funded from internal cash. This took Singapore to 4 centres, ~1,600 seats and ~76k sq ft at ~86% committed occupancy. Management says Singapore funds itself and will not be scaled meaningfully.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition completed July 6, 2026; Singapore presence existed before.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We might add one or two more centres depending on how these centres perform",
+     "market": null
+    },
+    "numbers_note": "Consideration of SGD 2.47 million is not converted because the documents give no exchange rate. The ~2% revenue share was stated in July 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Singapore is about 2% of revenue today. Management says it will not grow meaningfully, while India grows 33–35%, so its share should stay at or slip below 2%.",
+    "earnings_effect": "Management says the Singapore market is meaningfully more profitable; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Singapore roughly is about 1,500 seats and it's about 2% of our revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "Not meaningfully. These were opportunistic."
+     },
+     {
+      "doc": "F032",
+      "quote": "The same has been completed at a total consideration of 2.47 Million SGD"
+     }
+    ],
+    "watch": "WorkStudio was about 60% occupied at acquisition, and filling its 400–450 spare seats is not yet shown."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "Managed office deals with new clients",
+    "customer": null,
+    "value_cr": 305,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "Smartworks Announces Managed Office Deals Worth ~INR 305 Crore from New Clients"
+   },
+   {
+    "date": "2026-08-24",
+    "what": "Incremental contracted rental revenue from enterprise expansions",
+    "customer": null,
+    "value_cr": 235,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "Smartworks Announces ~INR 235 Crore in Incremental Contracted Rental Revenue Driven by Enterprise Expansions"
+   },
+   {
+    "date": "2026-04-06",
+    "what": "Multi-city expansion to four cities and 5,000+ seats; expected rental revenue over ₹155 crore",
+    "customer": "Forbes 2000 global CX leader",
+    "value_cr": 155,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "Client Portfolio Now Spans Four Cities With Over 5,000 Seats"
+   },
+   {
+    "date": null,
+    "what": "Majority of a Pune tower, ~162k sq ft, ~3,400 seats, ~60-month tenure (moved in January 2026)",
+    "customer": "Switzerland's largest financial institution",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Switzerland’s largest financial institution took the majority of a Smartworks-managed tower in Pune — ~162k sq. ft., ~3,400 seats, ~60-month tenure."
+   },
+   {
+    "date": "2025-12-04",
+    "what": "~1.68 lakh sq ft leased in Kolkata",
+    "customer": "Leading IT services major",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "Smartworks Leases ~1.68 lakh sq. ft. to Leading IT Services Major in Kolkata"
+   },
+   {
+    "date": "2026-07-20",
+    "what": "Expansion to 1,100+ seats in Pune",
+    "customer": "L&T Technology Services",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "L&T Technology Services Engagement with 1,100+ Seats in Pune"
+   },
+   {
+    "date": "2026-07-13",
+    "what": "930+ seats in Pune",
+    "customer": "Indian subsidiary of a UK-headquartered professional services firm",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "Leases Over 930 Seats in Pune"
+   },
+   {
+    "date": "2026-06-08",
+    "what": "400+ seats in Mumbai",
+    "customer": "Subsidiary of a Japanese NBFC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "Smartworks leases 400+ seats to Japanese NBFC Subsidiary in Mumbai"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5800,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Contracted rental revenues now stand at INR 5,800 crores, up from INR 5,400 crores in the last quarter."
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-06",
+    "kind": "acquisition",
+    "with": "WorkStudio Spaces Pte. Ltd., Singapore",
+    "what": "Acquired by Smartworks' wholly owned Singapore subsidiary",
+    "opens": "More seats and over 45 clients in Singapore",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "The acquisition of Work Studio is completely through the cash flows that Smartworks generated with its centres over the last one year."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hiranandani group",
+    "what": "Lease of the ~815k sq ft Eastbridge campus in Vikhroli, Mumbai",
+    "opens": "The largest campus in the portfolio and a much larger Mumbai presence",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "now we have the world's largest standalone campus with the Hiranandani group in Mumbai."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Sattva",
+    "what": "New institutional developer partner added in H1 FY27",
+    "opens": "More supply from institutional developers, now ~33% of leased area",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Sattva added as a new partner in H1"
+   },
+   {
+    "date": "2025-09",
+    "kind": "partnership",
+    "with": "Service partners for SmartVantage (unnamed)",
+    "what": "Partners for staffing, legal, tax, compliance and onboarding for GCC clients",
+    "opens": "A one-stop GCC set-up offering beyond seats",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "we have also now tied up with several partners who provide complete end-to-end solutions which a GCC requires."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Flex operators are taking a large and rising share of office leasing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This is why flexible space operators took 24% of all office leasing in July to September quarter."
+   },
+   {
+    "condition": "Record GCC leasing in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Global capability centres took a record 28 million square foot in 9 months of this year, 42% of all leasing activities."
+   },
+   {
+    "condition": "Shortage of quality Grade-A buildings, forcing early deposits but supporting rentals",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are investing today in supply that is scarce to serve demand that is not."
+   },
+   {
+    "condition": "Flex leasing is consolidating toward the largest operators",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The top 10 operators' share of Flex leasing has climbed every year, from 67% in 2024 to 72% in 2025."
+   },
+   {
+    "condition": "AI changing office use; management argues it adds to demand, though this is uncertain",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In short, AI changes what happens inside an office. It does not change the need for one."
+   }
+  ],
+  "summary": "Smartworks is a managed-office operator growing about 40% a year. Most of what is new is an extension of its core seat-rental business rather than a new business. The clearest new engine is non-rental revenue (VAS, FaaS, ancillary): ₹170 crore in H1 FY27, ~15% of sales, up 150%, which management says is take-rate based and margin-accretive. GCC clients, supported by the SmartVantage service platform, have risen to ~22% of rental revenue, and management expects them to provide 35–40% of incremental rental growth; SmartVantage service revenue itself is not yet disclosed. The Eastside and Eastbridge mega-campuses add ~1.7 Msf (about 15% of operating area) from H2 FY27 with ~35% pre-fill, but Eastbridge awaits its occupancy certificate. The Singapore WorkStudio deal is small, about 2% of revenue, and will not be scaled. Contracted rental revenue is ₹5,800 crore and FY27 growth guidance was raised to 33–35%. Free cash flow is negative (–₹104 crore in H1) during the heaviest capex cycle, and management's promise of positive FCF once 13 Msf matures is still unproven.",
+  "nothing_new_because": null
+ }
+}

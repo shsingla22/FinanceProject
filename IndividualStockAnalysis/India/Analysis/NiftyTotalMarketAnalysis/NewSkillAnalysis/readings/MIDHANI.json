@@ -1,0 +1,805 @@
+{
+ "symbol": "MIDHANI",
+ "stamp": "d65ba1a4ee029e5a89d8ccd65be721f1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:25:13",
+ "usage": {
+  "input": 102448,
+  "output": 15866,
+  "seconds": 123
+ },
+ "cost_usd": 0.727112,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1364.0,
+   "sales_prev_ttm_cr": 1029.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 296.0,
+   "sales_growth_latest_quarter": 0.4095238095238096,
+   "opm_pct": 17.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 677
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106870391",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106753265",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656775",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541770",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450044",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on November 13, 2025.",
+    "doc_id": "106442532",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Mishra Dhatu Nigam Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442622",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457410",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457424",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106471716",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106519632",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532065",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Mishra Dhatu Nigam Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532082",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"NADCAP accreditation for Heat Treatment\".",
+    "doc_id": "106559117",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Press Release titled MIDHANI achieves highest ever sales amid supply chain disruptions \".",
+    "doc_id": "106576549",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106593340",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644917",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Mishra Dhatu Nigam Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647044",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656115",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106660994",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Retirement — Retirement of Shri Anand Kumar Kaluvala - General Manager (Production) w.e.f. August 1, 2026.",
+    "doc_id": "106721227",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Mishra Dhatu Nigam Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106738708",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release titled MIDHANI secures S400 approval from GE Aerospace .\".",
+    "doc_id": "106741226",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106752706",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Fine imposed by BSE and National Stock Exchange of India Limited (NSE) on MIDHANI",
+    "doc_id": "106757027",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Management — re-appointment of Statutory Auditors for FY 2026-27.",
+    "doc_id": "106776758",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106783309",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Addendum — Addendum to Notice of 52nd Annual General Meeting.",
+    "doc_id": "106786536",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106805652",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"MIDHANI signs MoU with HWB and BARC for recovery of Nickel and Cobalt from plant reverts\".",
+    "doc_id": "106830429",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Mishra Dhatu Nigam Limited has submitted to the Exchange, the financial results for the quarter and period ended September 30, 2026.",
+    "doc_id": "106855346",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Stock Exchanges i.e., BSE Limited (BSE) and National Stock Exchange of India Limited (NSE) imposed a fine for the quarter ended on September 30, 2026 .",
+    "doc_id": "106873409",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Machine Readable Form / Legible copy of Financial Results'.",
+    "doc_id": "106880300",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mishra Dhatu Nigam (MIDHANI) is a Government of India Mini Ratna defence company. It vacuum-melts and processes niche specialty metals: superalloys, titanium alloys, maraging steel and special steels. These go into space launch vehicles, defence, aero engines, naval ships and energy. In the latest call, management put sales at about 20% superalloys, 22% titanium alloys, 13% maraging steel and 36% special steels, with the rest in other grades. By customer, public sector units (largely space) are about 48% of sales, defence about 26% and exports about 10%. The open order book of ₹2,164 crore splits 35% aero, 22% space, 14% naval, 10% missile and 8% energy. It also runs smaller value-added units making body armour, fasteners, castings, welding electrodes and springs.",
+  "new": [
+   {
+    "name": "Titanium alloy scale-up on new melting capacity",
+    "kind": "capacity",
+    "what": "MIDHANI installed a new vacuum arc remelting furnace for titanium. It produced about 700 tons of titanium in FY26, almost double earlier years, and says it will surpass that in FY27. Titanium's share of sales rose from about 19% (FY26 calls) to 22% (latest call). Management is deliberately shifting its equipment time away from lower-value special steel towards titanium and superalloys.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "New titanium melting facility inaugurated in FY26; record titanium output in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 22,
+     "growth_pct": null,
+     "order_book_cr": 600,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Even this year also, we are going to surpass that (record titanium output)",
+     "market": "about INR8,000 crores worth of materials of Titanium alloys, superalloys and steels are getting imported into the country"
+    },
+    "numbers_note": "The titanium order book was stated as about ₹600 crore in August 2026 (T2) and as more than ₹660 crore in June 2026 (T3). The 22% share comes from the November 2026 call's alloy-wise revenue split.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Titanium is already 22% of sales. A titanium order book of about ₹600 crore sits against trailing sales of ₹1,364 crore. Management says it will keep shifting the mix towards titanium and superalloys.",
+    "earnings_effect": "Management says titanium and superalloy margins are a little higher than special steel, so a rising titanium share should lift margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we have produced 700 tons of Titanium, almost doubling from previous years."
+     },
+     {
+      "doc": "T1",
+      "quote": "And even last year, we declared that highest-ever Titanium alloy we have done. Even this year also, we are going to surpass that."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, titanium and super alloy will be little higher compared to special steel."
+     }
+    ],
+    "watch": "Titanium sponge is imported, mostly from East European countries, so supply disruption or sanctions could cap output."
+   },
+   {
+    "name": "New aero-engine and fighter-program alloy grades (AMCA, isothermal forging, single-crystal blade material)",
+    "kind": "product",
+    "what": "MIDHANI holds development and trial orders for new titanium grades, with tighter specifications than it has made before, for the AMCA fighter program. It has isothermally forged a nickel superalloy for a fighter engine on its 6,000 ton press and has orders for four superalloy and three titanium grades. For the first time it developed a cast single-crystal superalloy blade material that passed customer tests. These open a path to production orders for indigenous aero engines and aircraft.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26 (single-crystal material) and FY27 (isothermal forging orders, AMCA trial orders)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Once we make them to the specifications, we should get production orders.",
+     "market": null
+    },
+    "numbers_note": "No values are given for the development or trial orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no figure. It says the opportunity depends on program approval and timelines.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So formally, production order, nothing of that sort has come, but we are waiting."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have got orders for four grades of super alloys and three grades of titanium alloys, which we will be taking up in this financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "And again, for the first time we have developed a cast superalloy single-crystal blade material."
+     }
+    ],
+    "watch": "Production orders depend on government aircraft and engine program approvals whose timing is not stated."
+   },
+   {
+    "name": "Direct supply to global aerospace OEMs (NADCAP and GE S400 approvals)",
+    "kind": "customer_class",
+    "what": "MIDHANI won NADCAP accreditation for heat treatment in March 2026 and is pursuing NADCAP for non-destructive testing. Global engine and aircraft makers are auditing its plant so that they can buy directly. Today it reaches some of them only through traders. Management expects long-term contracts with price-variation clauses, unlike its mostly fixed-price domestic contracts.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "OEM audits over the last 1 to 1.5 years; NADCAP heat treatment accreditation March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect it to be in tens of crores at least initially",
+     "market": "about INR8,000 crores worth of materials of Titanium alloys, superalloys and steels are getting imported into the country"
+    },
+    "numbers_note": "Total exports were ₹85 crore in FY26 (F010). Management expected at least ₹100 crore of exports in FY27 (T3).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management expects initial OEM orders 'in tens of crores'. Against trailing sales of ₹1,364 crore, that is roughly 2 to 5% unless volumes ramp beyond the initial stage.",
+    "earnings_effect": "Contracts are expected to carry price-variation clauses, which would cut exposure to raw-material swings that hurt fixed-price contracts. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we cannot tell, but we expect it to be in tens of crores at least initially."
+     },
+     {
+      "doc": "T1",
+      "quote": "So those are long-term contracts with price variation clause only."
+     },
+     {
+      "doc": "F009",
+      "quote": "MIDHANI’s Heat Treatment facility has been awarded the prestigious NADCAP accreditation."
+     }
+    ],
+    "watch": "Qualification has slipped repeatedly: management targeted approvals within six months in November 2025, and no OEM order is yet in hand."
+   },
+   {
+    "name": "Third-party materials testing service under GE Aerospace S400 approval",
+    "kind": "product",
+    "what": "In August 2026 MIDHANI became the first Indian company to win GE Aerospace's S400 approval for chemical, mechanical and metallurgical testing. It can now sell certified testing to other Indian and foreign material makers, who previously sent specimens abroad. Management says it is processing four to five inquiries.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "August 13, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For giving numbers, I think it will be better for the next half of the year.",
+     "market": null
+    },
+    "numbers_note": "In August 2026 management said 'very conservatively I am putting 10%' about S400 business but did not say 10% of what. That figure is not used here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is stated. Management says numbers will come in the second half of FY27.",
+    "earnings_effect": "Management says no revenue is shared with GE; otherwise not stated.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "MIDHANI has become the first company in India to secure Independent and International Metallic Material Laboratory (S400) approval for wide range of chemical, mechanical and metallurgical testing from GE Aerospace."
+     },
+     {
+      "doc": "T1",
+      "quote": "We already some 4, 5 inquiries we are currently processing."
+     }
+    ],
+    "watch": "Testing fees are likely small against metal sales, and demand is untested."
+   },
+   {
+    "name": "Metal powder plant for additive manufacturing (3D printing)",
+    "kind": "business_line",
+    "what": "MIDHANI has placed a purchase order for a powder-making plant worth about ₹40 crore and has a preliminary German BAFA export licence for it. The plant would make titanium and superalloy powders for 3D printing; management says India currently imports 100% of its titanium powder. Installation was delayed because the technology is dual-use.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Purchase order placed before November 2025; preliminary licence obtained by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "probably in the coming 1 year, we will be able to establish this facility",
+     "market": "we don't have absolutely 100% of the Titanium powders are imported"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹40 crore plant cost is given. No revenue, capacity or market size is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is something like a INR40 crores facility"
+     },
+     {
+      "doc": "T2",
+      "quote": "preliminary license has been obtained and we hope that this particular equipment will be in our campus maybe by next year."
+     }
+    ],
+    "watch": "The plant has slipped from a six-month target in November 2025 to 'about one year' in November 2026, and it is still not installed."
+   },
+   {
+    "name": "Aerospace fastener plant",
+    "kind": "capacity",
+    "what": "MIDHANI has built a ₹40 crore plant to make aerospace-grade fasteners from its own superalloy, titanium and special-steel wire, mainly for the missile and space sectors. It says it has orders in the pipeline being executed. Its edge is making its own wire in grades that other fastener makers must import.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Inaugurated in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "we expect at least INR20 crores to INR30 crores per year order book from this sector alone",
+     "market": null
+    },
+    "numbers_note": "Management separately described about ₹25 crore a year as a 'stable revenue at least'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹20 to 30 crore a year against trailing sales of ₹1,364 crore is about 1.5 to 2.2%.",
+    "earnings_effect": "Management agreed it is a higher-margin, value-added product.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And we expect at least INR20 crores to INR30 crores per year order book from this sector alone."
+     },
+     {
+      "doc": "T3",
+      "quote": "You are not wrong, definitely. It's a value-added product for us, yes."
+     }
+    ],
+    "watch": "No actual fastener revenue has been disclosed."
+   },
+   {
+    "name": "Contract rolling of aluminium plates on the wide plate mill",
+    "kind": "business_line",
+    "what": "MIDHANI used its steel wide plate mill to roll customer-supplied 7000-series aluminium ingots into plates. This was its first commercial aluminium rolling order, for a PSU, with one order executed for an Ordnance Factory. It uses spare mill capacity, and India imports all its wide aluminium plates. Separately, the planned aluminium JV plant with NALCO is being closed.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (reported August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "So currently, India imports 100% of wide plates of Aluminium."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, capacity or target is stated.",
+    "earnings_effect": "not stated; it raises use of an under-utilised mill.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "MIDHANI has successfully rolled 7000 series aluminum alloy for one of the PSUs and this is the first commercial order that we have booked for rolling of aluminum."
+     },
+     {
+      "doc": "T1",
+      "quote": "So currently, India imports 100% of wide plates of Aluminium."
+     }
+    ],
+    "watch": "This is a conversion service on customer-owned metal, and whether repeat orders come is unproven."
+   },
+   {
+    "name": "ABHED lightweight bulletproof jacket (DRDO and IIT Delhi technology)",
+    "kind": "technology",
+    "what": "In November 2025 MIDHANI licensed ABHED, a lightweight body-armour technology from the DRDO–IIT Delhi centre. It adds to its existing Bhabha Kavach jackets made at its Rohtak armour plant. Jackets have been made and tested, and the company is bidding in tenders, but it holds no ABHED orders yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Technology transfer taken in November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The existing Rohtak armour business did about ₹12 crore in H1 FY26 and had about ₹40 crore of further orders (T5). Those figures are not ABHED.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no ABHED orders and no target. The business depends on winning competitive tenders.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Currently, we don't have orders for ABHED as such."
+     },
+     {
+      "doc": "T5",
+      "quote": "So we have taken this -- last Monday, we have taken the ToT from IIT Delhi."
+     }
+    ],
+    "watch": "Another private company also holds this technology, and orders come only through competitive tenders."
+   },
+   {
+    "name": "Railway and specialty spring plant",
+    "kind": "business_line",
+    "what": "MIDHANI's imported spring plant is now operational, run by an expert subcontractor. It has a sample order from BEML and a couple of small orders. It is seeking railway (RDSO) certification needed to supply Vande Bharat and similar coaches.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant operationalised around mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only small sample orders are cited. No value or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Directly, we don't have any order with Vande Bharat, okay? But we are having a couple of orders with smaller orders, and we are in the process of getting certification."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we have received sample order from BEML and we hope to book many more orders in this financial year."
+     }
+    ],
+    "watch": "Without railway certification it cannot bid in the main tenders."
+   },
+   {
+    "name": "₹1,000 crore capex to replace and expand downstream equipment",
+    "kind": "capacity",
+    "what": "The Board has given in-principle approval for about ₹1,000 crore of capex over at least three years. It will replace 1980s-era downstream forging and rolling equipment with automated, higher-capacity machines. Equipment specifications are being finalised and financial sanction is pending. Management says current equipment caps sales at about ₹1,500 crore, and this capex is what would allow ₹2,000 crore or more.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned since late 2025; in-principle Board approval by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Once those INR1,000 crores is infused and all those equipments are available, then only we can be able to think of whether it is INR2,000 crores or beyond that.",
+     "market": null
+    },
+    "numbers_note": "FY27 capex is expected to be only about ₹50 to 60 crore of normal, mostly maintenance spending (T2).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This capex lifts total capacity rather than adding a separate line. Management says current equipment caps sales near ₹1,500 crore versus trailing sales of ₹1,364 crore.",
+    "earnings_effect": "Management expects better efficiency and yield; benefits are expected from year four.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "whatever equipment available with us, beyond this INR1,500 crores, it is not possible actually."
+     },
+     {
+      "doc": "T1",
+      "quote": "We got an in-principle approval from the Board, and we are working on the other modalities."
+     },
+     {
+      "doc": "T3",
+      "quote": "So it will improve the efficiency and yield of the product."
+     }
+    ],
+    "watch": "Financial sanction and equipment specifications are still pending, and growth beyond about ₹1,500 crore of sales depends on this capex."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-04",
+    "what": "Order secured; open order book taken to about ₹2,590 crore",
+    "customer": null,
+    "value_cr": 158,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "has secured an order worth Rs. 158 Cr."
+   },
+   {
+    "date": "2025-12-18",
+    "what": "Order secured; open order book taken to about ₹2,520 crore",
+    "customer": null,
+    "value_cr": 121.75,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has secured an order worth Rs. 121.75 Cr."
+   },
+   {
+    "date": null,
+    "what": "Orders for four superalloy grades and three titanium grades for a fighter aircraft engine program (isothermal forging)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we have got orders for four grades of super alloys and three grades of titanium alloys, which we will be taking up in this financial year."
+   },
+   {
+    "date": null,
+    "what": "Trial orders for new titanium grades for the AMCA fighter program",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "But on trial orders, we got some titanium alloys to execute."
+   },
+   {
+    "date": null,
+    "what": "First commercial order to roll 7000-series aluminium plates",
+    "customer": "a PSU (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "MIDHANI has successfully rolled 7000 series aluminum alloy for one of the PSUs and this is the first commercial order that we have booked for rolling of aluminum."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2164,
+   "as_of": "2026-10-01",
+   "doc": "T1",
+   "quote": "And the order book position of the company as on 1st October 2026 stands at INR2,164 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-27",
+    "kind": "mou",
+    "with": "Heavy Water Board and Bhabha Atomic Research Centre",
+    "what": "Collaboration to recover nickel and cobalt from plant reverts and scrap",
+    "opens": "A domestic source of nickel and cobalt, which India fully imports, for MIDHANI's own melting. Management says it is strategic, not a profit play.",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "have signed a Memorandum of Understanding (MoU) to collaborate on the production and recovery of cobalt and nickel from plant reverts on 27th October 2026."
+   },
+   {
+    "date": "2025-11-10",
+    "kind": "mou",
+    "with": "Five customers, under a Ministry of Defence initiative",
+    "what": "A customer-owned metal bank of six critical raw materials, operated on MIDHANI's campus. One customer's stock is almost complete, and all five are expected by year end.",
+    "opens": "Assured raw-material supply during disruptions. It is off MIDHANI's books, and management says it has no revenue effect.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "It has nothing to do with the revenues or growth."
+   },
+   {
+    "date": "2025-11",
+    "kind": "technology_tie_up",
+    "with": "DRDO–IIT Delhi Centre of Excellence",
+    "what": "Technology transfer for ABHED lightweight bulletproof jackets",
+    "opens": "A lighter body-armour product for police and paramilitary tenders",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So we have taken this -- last Monday, we have taken the ToT from IIT Delhi."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "BAFA (German export licensing agency) and an equipment supplier",
+    "what": "Preliminary export licence for metal powder equipment",
+    "opens": "Additive-manufacturing powder production",
+    "value_cr": 40,
+    "doc": "T2",
+    "quote": "preliminary license has been obtained and we hope that this particular equipment will be in our campus maybe by next year."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "NALCO (Utkarsha Aluminium Dhatu Nigam)",
+    "what": "The planned aluminium plant JV is being closed, pending Ministry approval",
+    "opens": "Nothing; the venture is being wound up",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "But we are not going ahead with that plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rise in prices of nickel, molybdenum, tungsten and other raw materials under fixed-price contracts. Management saw some cooling by November 2026.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "It is impacted as in the first quarter around Rs. 13 crores in terms of price variance, adverse price variance."
+   },
+   {
+    "condition": "War-related doubling of LPG prices, which fire MIDHANI's furnaces",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "LPG because of crisis of war, war crisis, LPG prices were increased almost doubled."
+   },
+   {
+    "condition": "Government push for buyers of defence and aero systems to source materials domestically",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The government is giving pressure to them that you have to buy from the indigenous source only."
+   },
+   {
+    "condition": "Global aerospace buyers shifting sourcing to India because of supply problems elsewhere",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Many of the people, they want to procure more and more from Indian sources because of their own supply difficulties from Europe and other places."
+   },
+   {
+    "condition": "End of nomination orders: all orders now competitively bid, with new private entrants",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Now everything is competition only."
+   }
+  ],
+  "summary": "MIDHANI's most visible change is mix rather than a new business. Titanium output nearly doubled to about 700 tons on a new melting furnace, and titanium is now 22% of sales with roughly ₹600 crore of titanium orders. This is helping drive 41% quarterly sales growth and a margin recovery. Management, in the latest call, now says FY27 EBITDA margin will beat last year's 22.8% and targets about 20% sales growth (Ministry target ₹1,600 crore). Earlier it had pointed to margins near 20% after fuel and raw-material cost hits. Genuinely new lines are small or pre-revenue: aerospace fasteners (₹20 to 30 crore a year, under 2% of sales), GE S400 testing services, contract aluminium rolling, springs, ABHED jackets and a ₹40 crore metal-powder plant still awaiting installation. The bigger optionality is direct supply to global aero OEMs after NADCAP and GE approvals, with initial orders expected only 'in tens of crores', and production orders for AMCA and fighter-engine grades, which are still at trial stage. Growth beyond about ₹1,500 crore of sales depends on a ₹1,000 crore capex that has only in-principle Board approval and would pay off from about year four. The order book fell from ₹2,329 crore in July to ₹2,164 crore in October 2026, so the expected ₹450 to 500 crore of Q3 orders matters.",
+  "nothing_new_because": null
+ }
+}

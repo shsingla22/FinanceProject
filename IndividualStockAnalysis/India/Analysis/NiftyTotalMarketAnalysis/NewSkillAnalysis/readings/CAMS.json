@@ -1,0 +1,873 @@
+{
+ "symbol": "CAMS",
+ "stamp": "1dbc33a6acdf12339e1ef50f435a57d5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:57",
+ "usage": {
+  "input": 145351,
+  "output": 16567,
+  "seconds": 127
+ },
+ "cost_usd": 0.912744,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1594.0,
+   "sales_prev_ttm_cr": 1457.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 414.0,
+   "sales_growth_latest_quarter": 0.09814323607427067,
+   "opm_pct": 46.0,
+   "industry": "Depositories, Clearing Houses and Other Intermediaries",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 402
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842757",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731215",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614219",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508176",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835257",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722450",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled CAMS s Technology and AI Innovations Powering Exponential Growth in the Mutual Fund Ecosystem\".",
+    "doc_id": "106439029",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Agreements — Business Transfer Agreement executed between the Company and its wholly owned subsidiary on 17th December 2025.",
+    "doc_id": "106470552",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Board meeting held on December 22, 2025.",
+    "doc_id": "106473748",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106473765",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Acquisition — completion of Acquisition of the business of KYC Registration Agency from NSE Data & Analytics Limited",
+    "doc_id": "106488442",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"CAMSKRA Enhances Market Standing After Completion of NSEDAL KRA Migration\".",
+    "doc_id": "106488603",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Computer Age Management Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504629",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release Unaudited Standalone and Consolidated Financial Results for the quarter ended December 31, 2025\".",
+    "doc_id": "106504850",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Shareholders Re-Appoint Mr. Anuj Kumar as Managing Director of CAMS for a Further Five-Year Term w.e.f. August 1st, 2026\".",
+    "doc_id": "106515567",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"PFRDA and CAMS CRA partner for NPS Vatsalya outreach programme in Tiruchirappalli to promote early financial literacy\".",
+    "doc_id": "106543791",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled MF Central Strengthens Independent Governance; Appoints Supratim Bandyopadhyay as Non-Executive Chairman and Rajesh Krishnamoorthy as CEO\".",
+    "doc_id": "106544579",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Computer Age Management Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608525",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Media Release Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106608657",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release (Revised) — a revised press release dated May 04, 2026, titled \"Revised Press Release on Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106608698",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release titled CAMS Unveils Going beyond the Box 2026 Report: Women Investors Participation Surges with Rising Focus on Long-Term Wealth Creation\".",
+    "doc_id": "106628980",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Prasenjit Datta as Chief Technology Officer of the company w.e.f. May 21, 2026.",
+    "doc_id": "106634022",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — General Updates about Business Responsibility and Sustainability Report for the financial year 2025-2026",
+    "doc_id": "106663769",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — letter to shareholders regarding Annual Report",
+    "doc_id": "106663772",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — an Addendum to the Notice convening 38th Annual General meeting",
+    "doc_id": "106677629",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Addendum to Annual Report'.",
+    "doc_id": "106682935",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receipt of approval from Development Commissioner, GIFT SEZ and IFSCA, Gift City by CAMS Investor Services Private Limited, Wholly owned subsidiary of the Company",
+    "doc_id": "106685701",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Acquisition — Completion of Acquisition of shares in M/s Fintuple Technologies Private Limited (Fintuple) by the Company.",
+    "doc_id": "106703725",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Cessation — cessation of Mr.Kaushik Narayan Badri as a Senior Management Personnel (SMP) of the company w.e.f. July 20, 2026.",
+    "doc_id": "106708564",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Computer Age Management Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721804",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"CAMS Q1 FY 27 CONSOLIDATED PROFIT UP BY 17.3% Y-O-Y, RECOMMENDS INTERIM DIVIDEND OF &#8377; 2.50/- PER SHARE\".",
+    "doc_id": "106721977",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Cessation — Cessation of Mr Kaushik Narayan Badri as Chief Executive Officer of Fintuple Technologies Private Limited, a Wholly Owned Subsidiary of the company w.e.f. July 20, 2026.",
+    "doc_id": "106737112",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Acquisition — update on completion of acquisition of first tranche of balance sale shares from Think Analytics India Private Limited by the Company.",
+    "doc_id": "106737238",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a \"Press Release titled IIT Madras, CAMS to launch initiatives to boost next-generationFinTech innovation\" dated 12th August 2026.",
+    "doc_id": "106738489",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"CAMS Showcases ConsenPro Momentum with Self-Serve DPDP Platform Launch and Growing Adoption Across Capital Markets\".",
+    "doc_id": "106782868",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation — resignation of Mr. Ravi Kethana as Chief Platform Officer of the Company w.e.f. December 10, 2026 or any other date as may be mutually agreed.",
+    "doc_id": "106784765",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106787528",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"NISM and CAMS Collaborate to Advance Technology-Enabled Compliance Learning through CAMS Lens \".",
+    "doc_id": "106817104",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Computer Age Management Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834691",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"CAMS Q2 FY27 CONSOLIDATED PROFIT UP BY 14.4% Y-o-Y,RECOMMENDS INTERIM DIVIDEND OF Rs. 3.25/- PER SHARE\".",
+    "doc_id": "106835233",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — the voluntary liquidation of a step down subsidiary of the Company",
+    "doc_id": "106841311",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Intimation of ESG ratings from Carbon Disclosure Project (CDP)'.",
+    "doc_id": "106865989",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — \"CAMS Wins Awards at League of American Communications Professionals (LACP) Spotlight Awards for the year 2026\".",
+    "doc_id": "106868809",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation of ESG ratings from NSE Sustainability Ratings & Analytics",
+    "doc_id": "106875363",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation — intimation on Resignation of Mr. Syed Hassan as Chief Program Officer and one of the Senior Management Personnel of the company w.e.f. February 12, 2027 or any other date as may be mutually agreed.",
+    "doc_id": "106880231",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880264",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880271",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Computer Age Management Services (CAMS) is India's largest registrar and transfer agent (RTA) for mutual funds. It services about 67% of industry average assets under management (₹58.4 lakh crore in Q2 FY27) and 32 of 64 licensed asset management companies (AMCs), and it is paid mainly in basis points on the assets it services. In Q2 FY27, mutual-fund asset-based revenue was 73.2% of operating revenue and mutual-fund non-asset revenue was 10.9%. Non-mutual-fund businesses made up 15.9%: CAMSPay payments 6.1%, alternatives (AIF) fund services 3.2%, the KYC registration agency CAMS KRA 2.7%, the insurance repository CAMSRep 1.3%, Think360 AI 1.1% and others 1.5%. Consolidated operating revenue was ₹414 crore in the quarter and ₹1,594 crore over the last four quarters, at a 46% operating EBITDA margin.",
+  "new": [
+   {
+    "name": "CAMSPay card payment gateway and non-mutual-fund payments",
+    "kind": "product",
+    "what": "CAMSPay began as a payment aggregator collecting recurring mutual-fund payments (NACH, eNACH, UPI AutoPay). About a year before the January 2026 call it added a payment gateway, which is mostly credit-card payments for insurers and NBFC loan repayments. More than half of CAMSPay revenue now comes from outside mutual funds. Revenue grew 52% year on year in Q2 FY27, and CAMSPay is now the largest non-mutual-fund business at 6.1% of sales. The business has been moved into its own subsidiary under a fresh RBI authorisation, and it has received RBI authorisation as a cross-border payment facilitator.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Payment aggregator from 2020; the card payment gateway started about a year before January 2026; the RBI cross-border payment facilitator authorisation is reported for Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "annual revenue base as described by management in October 2026",
+     "share_of_sales_pct": 6.1,
+     "growth_pct": 52.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "grow about late 20s, 30% each year in the next 2 years",
+     "market": "If I take all payment enterprises and do a sigma of the revenue, that is certainly INR10,000 crores or more (T4)"
+    },
+    "numbers_note": "₹100 crore is management's phrase 'almost INR100 crores plus base', not a reported figure. The 6.1% share and 52.2% growth are for Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A base of about ₹100 crore growing about 30% a year for two years reaches roughly ₹170 crore. Against company sales of about ₹1,594 crore that are themselves growing, this points to about 7–9% of sales.",
+    "earnings_effect": "Management says payments run at margins of about 20%, below the group's 46% EBITDA margin. The card business is described as low-margin, and management says it will scale cards cautiously for that reason.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "CAMSPay grew in excess of 50% year-on-year, 13% quarter-on-quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "You should expect the payment business in the next 2 years to grow about late 20s, 30% each year in the next 2 years."
+     },
+     {
+      "doc": "T2",
+      "quote": "Some of the revenue expansion you are seeing is credit card transaction related. I said at the beginning that it's a low-margin business."
+     }
+    ],
+    "watch": "Growth is expected to slow from 50% to about 30%, and the card mix carries lower margins."
+   },
+   {
+    "name": "ConsenPro data-protection (DPDP) consent platform",
+    "kind": "product",
+    "what": "ConsenPro is a commercial consent-management and data-discovery product built inside Think360. It helps companies comply with India's Digital Personal Data Protection (DPDP) rules, for which management cites a compliance date of 1 May 2027. The company says it entered this market seriously around April–May 2026. It reported 7–8 clients in work in August 2026, 20 clients under implementation in October 2026, and its first external revenue in Q2 FY27. About half of the clients are mutual funds and the rest are brokers, NBFCs and others.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Launched as a commercial offering in early 2026; first external revenue in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "could INR20 crores, INR30 crores franchise 2, 3 years from now",
+     "market": "almost 40,000 to 50,000 Indian companies will end up buying this in the next year, 1.5 years (T3)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management's ceiling of ₹20–30 crore in two to three years is about 1–2% of today's ₹1,594 crore sales, and a smaller share of a larger future base.",
+    "earnings_effect": "Not stated. It sits within Think360, which management describes as 'almost there' on EBITDA breakeven.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "ConsenPro is a good product to have. We're not expecting it to be INR100 crores franchise, could INR20 crores, INR30 crores franchise 2, 3 years from now."
+     },
+     {
+      "doc": "P1",
+      "quote": "ConsenPro booked its first external revenue in Q2 FY27 as DPDP compliance demand accelerates"
+     },
+     {
+      "doc": "T1",
+      "quote": "Under implementation with 20 clients."
+     }
+    ],
+    "watch": "Management itself says the client count must grow 10 to 20 times before the product becomes meaningful."
+   },
+   {
+    "name": "Specialized Investment Funds (SIF) servicing",
+    "kind": "product",
+    "what": "SIFs are a new mutual-fund product category that went live in September–October 2025. CAMS services them as separately segregated schemes. Twelve SIFs have launched on its platform, with cumulative AUM above ₹20,000 crore and about 85,000 investors. They are billed at the same rates as equivalent equity schemes, and the set-up cost is already absorbed.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First launch in early October 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "SIF AUM was ₹20,000 crore in October 2026, up from ₹12,000 crore in August 2026. No revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "SIF AUM of ₹20,000 crore is about 0.3% of the ₹58.4 lakh crore CAMS services. At the same yields, it would need to grow many times over to reach 2% of sales.",
+    "earnings_effect": "Pricing is identical to equity schemes and set-up costs are already in the base, so growth should add to margins. Management does not quantify this.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Specialized Investment Funds (SIFs) continue to witness strong adoption, with 12 SIFs launched and cumulative AuM exceeding ₹20,000 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the SIF, yes, the pricing of the SIF broadly mirrors what we do for the usual funds."
+     }
+    ],
+    "watch": "SIFs are an extension of existing mutual-fund servicing and are too small to change revenue unless AUM multiplies."
+   },
+   {
+    "name": "GIFT City: retail funds, KRA licence and cross-border payments",
+    "kind": "geography",
+    "what": "CAMS services retail funds in the GIFT City international financial centre. Five funds are live with AUM above ₹1,500 crore, mostly domestic money flowing out to overseas funds and ETFs, and more than 40 funds outsource services to CAMS there. Its KRA subsidiary received IFSCA and SEZ approval in July 2026 to act as a KYC registration agency in GIFT City. CAMSPay received RBI cross-border payment facilitator authorisation and was applying for a payment service provider licence. Together these extend CAMS's mutual-fund, KYC and payments offering into a new jurisdiction.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Retail fund launches from about late 2025; KRA approval on 1 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the new lines like ConsenPro, you have GIFT City, etc., which will take a few crores (FY27 non-MF growth plan, T3)",
+     "market": null
+    },
+    "numbers_note": "P1 states that GIFT City outsourced AUM crossed USD 2.8 billion. No revenue is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management sizes GIFT City, together with ConsenPro, at only 'a few crores' of incremental revenue in FY27, against ₹1,594 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "GIFT City retail funds continues to scale with 5 funds live and AuM crossing ₹1500 crore."
+     },
+     {
+      "doc": "F021",
+      "quote": "received an approval from the Officer Development Commissioner, GIFT SEZ, Gandhinagar and the approval from IFSCA Gift City to undertake activities of KYC Registration Agency"
+     },
+     {
+      "doc": "T3",
+      "quote": "And then you have the new lines like ConsenPro, you have GIFT City, etc., which will take a few crores."
+     }
+    ],
+    "watch": "Management calls this 'early days', and the GIFT City KRA has not yet gone live."
+   },
+   {
+    "name": "CAMS KRA move into brokers and demat accounts, plus the acquired NSE KRA business",
+    "kind": "customer_class",
+    "what": "Three years ago CAMS KRA earned almost all its revenue from mutual funds. It is now selling into stock brokers and depository participants, which management says make up 70–75% of the KYC market. Five of the top ten brokers now do business with it, and 30% of KRA revenue was from non-mutual-fund clients as of May 2026. In January 2026 it completed buying NSE's KRA business, adding 13–14 lakh PANs and making it the clear number-two KRA. Q2 FY27 revenue rose 51% quarter on quarter despite an industry price cut of about 25%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The broker push has built over about three years; the NSE KRA acquisition closed on 6 January 2026.",
+    "numbers": {
+     "revenue_cr": 42,
+     "revenue_period": "FY26 KRA revenue base per management",
+     "share_of_sales_pct": 2.7,
+     "growth_pct": 2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In May 2026 management guided flat KRA revenue for FY27 (INR8 crores price cut, INR3 crores from NSE KRA, rest from growth); in October 2026 it said 'you should expect this growth to continue over a period of time'",
+     "market": "30% segment of the market would be originators being mutual funds, 70%, 75% was demat and broking (T1)"
+    },
+    "numbers_note": "Management gave the FY26 base as 'INR42 crores, INR43 crores'. The 2.7% share and 2% year-on-year growth are for Q2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "KRA is already 2.7% of sales. Management guided flat FY27 revenue after the price cut, with share gains among brokers as the source of growth thereafter.",
+    "earnings_effect": "Management calls KRA 'a very profitable business'. It says platform businesses like KRA make EBITDA in the 30–40% range, and KRA's recovery lifted non-mutual-fund margins to about 19%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, 5 of the top 10 broking houses in India are actively doing business with us."
+     },
+     {
+      "doc": "F005",
+      "quote": "We wish to inform you that CAMSKRA has today completed the acquisition of the above business in accordance with the terms of the BTA."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are expecting about INR3 crores of revenue up from the NSE KRA part"
+     }
+    ],
+    "watch": "An industry-wide KRA price cut of 20–29% and talk of a single CKYC for all financial sectors could cap revenue per record."
+   },
+   {
+    "name": "Insurance repository broker module (Bima Central) and possible digital insurance shift",
+    "kind": "customer_class",
+    "what": "CAMSRep holds insurance policies in electronic (demat) form and runs Bima Central, a portal where policyholders manage their policies. The demat policy base now exceeds 15 million and Bima Central has about 3 million users. A new module lets insurance brokers use Bima Central as a white-label service, and two brokers have started. Management thinks possible regulatory moves towards digital insurance could make this a large market, but says it is early.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The repository has existed since 2013; the broker module was rolled out in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.3,
+     "growth_pct": 9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rep taking some INR7 crores, INR8 crores (of FY27 non-MF revenue growth, T3)",
+     "market": null
+    },
+    "numbers_note": "The 1.3% share and 9% year-on-year growth are for Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The business is 1.3% of sales with a stated FY27 increment of ₹7–8 crore. Any larger upside depends on regulation that management puts at only a '50% chance'.",
+    "earnings_effect": "The repository is not yet EBITDA positive. Management expects it to turn positive at least on a quarterly basis.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "CAMSRep crossed 15 million demat policies and drove strong momentum in Bima Central, commencing business with two insurance brokers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Insurance, there is a 50% chance it could be that market given what's happened in the last 2, 3 months, but still very early days for me to predict."
+     },
+     {
+      "doc": "T2",
+      "quote": "So from an individual perspective, account aggregator, pension and CAMS Repository are not yet EBITDA positive."
+     }
+    ],
+    "watch": "The upside rests on uncertain insurance regulation, and the unit is still loss-making."
+   },
+   {
+    "name": "Cloud re-architecture and AI automation of the RTA platform",
+    "kind": "technology",
+    "what": "CAMS is rebuilding its 25-year-old mutual-fund platform as a cloud-native system in modules over about five years. Management says it is about 30% complete. FundsNet 2.0, the transaction intake system, is live, and the legacy system is to be retired around March–April 2027. AI now reads physical forms, CAMS Lens handles compliance training, and the new KYCHUB e-KYC platform has launched. Headcount fell from about 8,450 to 8,200 by not backfilling roles. This is a cost and productivity change, not a new source of revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Work started in June–July 2024; modules have been going live through 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 290,
+     "target": "complete migration of transaction origination from the legacy platform targeted by Q4 FY'27",
+     "market": null
+    },
+    "numbers_note": "Total project cost is about ₹500 crore, of which about ₹290 crore is capitalised. ₹123 crore had been spent by August 2026, and ₹27 crore had gone to opex by October 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost-side programme and adds no stated revenue. Management expects margins to expand 100–200 basis points in normal years, helped by productivity.",
+    "earnings_effect": "Platform opex rises from about ₹5 crore a quarter to ₹8–10 crore, and depreciation rises. Management says the net extra cost will be about ₹1.5–2 crore a quarter, offset by productivity gains. Total cost growth is targeted below 10% a year.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Strategic platform modernization remains firmly on track, with FundsNet 2.0 successfully going live and complete migration of transaction origination from the legacy platform targeted by Q4 FY'27"
+     },
+     {
+      "doc": "T1",
+      "quote": "Going forward, this INR5 crores will become probably INR8 crores and then INR10 crores as we go for Q3 and Q4."
+     },
+     {
+      "doc": "T2",
+      "quote": "From a re-arch perspective, we expect to spend -- the overall project cost, as we have said, is around INR500 crores."
+     }
+    ],
+    "watch": "The programme is only about 30% done and running slightly behind plan. The Chief Platform Officer and Chief Program Officer have both resigned (F030, F039). Clients could cite efficiency gains in price negotiations."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-29",
+    "what": "Appointed as mutual-fund RTA for a new AMC",
+    "customer": "InCred Money AMC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "InCred Money AMC appointed CAMS as its MFRTA, expanding CAMS’ client roster to 32 out of 64 licensed AMCs"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "New AMC clients launched their maiden funds on CAMS",
+    "customer": "ASK Investments and Carnelian AMC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "ASK Investments and Carnelian AMC successfully launched their maiden funds during the quarter"
+   },
+   {
+    "date": "2026-01-23",
+    "what": "Won a new AMC client",
+    "customer": "Carnelian Asset Management",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Carnelian Asset Management came in as a new AMC client."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "New AMC went live on CAMS",
+    "customer": "AlphaGrep Mutual Fund",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "AlphaGrep Mutual Fund went live with its maiden NFO on July 6, 2026."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Insurers chose Bima Central as their insurance repository partner",
+    "customer": "Niva Bupa, Ageas Federal",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Niva Bupa, Ageas Federal chose Bima Central as their preferred IR partner"
+   },
+   {
+    "date": "2026-10-30",
+    "what": "CAMS Lens adopted as AI-powered compliance training partner",
+    "customer": "NISM",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "NISM adopted this as the AI-powered training partner for compliance for themselves and for their students."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Think360 / ConsenPro client wins, including a US insurer",
+    "customer": "Farmers Insurance (US), PhonePe, ICICI Pension Fund, Mizuho Capsave, Vastu Housing Finance",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "20 new clients added in Q2, including Farmers Insurance (US), PhonePe, ICICI Pension Fund, Mizuho Capsave and Vastu Housing Finance"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-06",
+    "kind": "acquisition",
+    "with": "NSE Data & Analytics Limited",
+    "what": "Acquired NSE's KRA business through the CAMSKRA subsidiary",
+    "opens": "13–14 lakh additional PANs, about ₹3 crore of extra revenue, and a stronger number-two position among KRAs",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "We wish to inform you that CAMSKRA has today completed the acquisition of the above business in accordance with the terms of the BTA."
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "acquisition",
+    "with": "Founders of Think Analytics India (Think360)",
+    "what": "Bought the first tranche of the founders' shares",
+    "opens": "A higher stake in the AI, data and ConsenPro business; a second tranche is expected in about a year",
+    "value_cr": 17.73,
+    "doc": "F027",
+    "quote": "Consequent to this acquisition, the stake of CAMS in Think has increased to 77.70%."
+   },
+   {
+    "date": "2026-07-20",
+    "kind": "acquisition",
+    "with": "Founders of Fintuple Technologies",
+    "what": "Bought the remaining founder shares, making Fintuple wholly owned",
+    "opens": "Full ownership of the digital onboarding product used for alternatives",
+    "value_cr": 0.97,
+    "doc": "F022",
+    "quote": "the Company has acquired the shares held by the founders of the Fintuple in accordance with the terms of the Shareholders agreement for a consideration amounting to Rs. 96.67 Lacs."
+   },
+   {
+    "date": "2026-07-03",
+    "kind": "licence",
+    "with": "IFSCA / Development Commissioner, GIFT SEZ",
+    "what": "Approval to operate as a KYC registration agency in GIFT City",
+    "opens": "A KYC business in the GIFT City international financial centre",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "received an approval from the Officer Development Commissioner, GIFT SEZ, Gandhinagar and the approval from IFSCA Gift City to undertake activities of KYC Registration Agency"
+   },
+   {
+    "date": "2025-12-17",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Payment aggregator authorisation issued to the CAMSPay subsidiary, with the business transferred into it",
+    "opens": "A standalone licensed payments subsidiary",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "issued a Certificate of Authorisation bearing No. 268/2025 dated 16th December 2025 in the name of CAMSPay."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Cross-border payment facilitator authorisation for CAMSPay",
+    "opens": "Cross-border payment flows",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Received RBI authorisation as a Cross-Border Payment Facilitator"
+   },
+   {
+    "date": "2026-10-14",
+    "kind": "partnership",
+    "with": "NISM",
+    "what": "Collaboration on technology-enabled compliance learning through CAMS Lens",
+    "opens": "An external market for the CAMS Lens AI compliance product",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "NISM and CAMS Collaborate to Advance Technology-Enabled Compliance Learning through CAMS Lens"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "partnership",
+    "with": "IIT Madras",
+    "what": "Joint fintech innovation initiatives",
+    "opens": "Research and talent for product development",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "IIT Madras, CAMS to launch initiatives to boost next-generationFinTech innovation"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "An industry-wide KRA fee cut of 20–29% took effect on 1 April 2026",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "it was that large fee remission of 20% plus that we have taken in the first quarter."
+   },
+   {
+    "condition": "Changes to AMC expense ratios (TER) and the end of exit-load income could lead AMCs to seek RTA price cuts; renewals with a couple of large clients are due next year",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "the boundaries of the impact could be INR20 crores, INR25 crores overall for CAMS, but we will wait and see"
+   },
+   {
+    "condition": "Assets are shifting from debt funds to low-yield passive funds, which dilutes blended yields",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "whatever the yield was contributing by debt, which is, say, a little more than 2, 2.25 bps, has been replaced by passives, which is probably 0.5 bps"
+   },
+   {
+    "condition": "AI-driven demand is pushing up hardware, data-centre and cloud costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the story which is playing out in the cloud cost, data center, hardware arena is very different where things are becoming expensive faster than we thought."
+   },
+   {
+    "condition": "DPDP data-protection rules are notified, with a compliance deadline, creating demand for consent tools",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "the date for adherence and compliance has been declared as 1st of May next year"
+   }
+  ],
+  "summary": "CAMS remains overwhelmingly a mutual-fund RTA, with about 84% of sales from mutual funds, and most of what is new is adjacent to that core rather than a fresh business. The largest new engine is CAMSPay, whose non-mutual-fund and card payment-gateway business took it to 6.1% of sales with 52% growth. Management guides about 30% annual growth on a roughly ₹100 crore base, which could make it about 7–9% of sales in three years, but at margins of about 20%, well below the group's 46%. CAMS KRA's shift into brokers, helped by the NSE KRA purchase, is already 2.7% of sales and highly profitable, but an industry price cut capped its growth this year. Truly new lines are small: ConsenPro has first revenue and 20 clients, with a stated ceiling of ₹20–30 crore in two to three years, and GIFT City (retail funds, KRA licence, cross-border payments) and SIFs are each sized at only a few crores. The cloud and AI re-architecture is a cost story, about 30% complete, on which management bases its expected 100–200 basis points of yearly margin gains. What is unproven is whether payments can keep growing without diluting margins, whether the platform rebuild delivers savings after the departure of two senior programme leaders, and how large-client contract renewals next year affect pricing. Compared with earlier calls, the October 2026 call raised the non-mutual-fund margin to about 19% (against 17% guided in August) and moved ConsenPro from early wins to first revenue.",
+  "nothing_new_because": null
+ }
+}

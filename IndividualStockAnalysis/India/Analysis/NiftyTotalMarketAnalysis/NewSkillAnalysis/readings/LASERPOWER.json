@@ -1,0 +1,484 @@
+{
+ "symbol": "LASERPOWER",
+ "stamp": "f20f07daa346034b841c81e2176d88e6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:48",
+ "usage": {
+  "input": 89618,
+  "output": 10104,
+  "seconds": 81
+ },
+ "cost_usd": 0.560552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2439.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 628.0,
+   "sales_growth_latest_quarter": 0.021138211382113914,
+   "opm_pct": 12.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 932
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865973",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863352",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743879",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857830",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735383",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Bagging/Receiving of orders/contracts — receipt of first Letter of Intent for the supply and installation of High Temperature Low Sag (HTLS) conductors from Himachal Pradesh State Electricity Board Limited.",
+    "doc_id": "106701340",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Laser Power & Infra secures first commercial order under TS Conductor partnership for deployment of next-generation AECC conductors\".",
+    "doc_id": "106701367",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — change of Corporate Identification Number ( CIN ) and Listing Status on Ministry of Corporate Affairs ( MCA )",
+    "doc_id": "106720827",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Laser Power & Infra Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106734997",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — the disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106735157",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — Press Release on the Financial Results of the Company, for the quarter ended 30th June, 2026.",
+    "doc_id": "106735428",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — the receipt of request seeking re-classification from Promoter Group category to Public Shareholder category of Laser Power & Infra Limited ( the Company )",
+    "doc_id": "106787342",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106789189",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation — Resignation of Mr. Debendra Banthiya as Company Secretary & Compliance Officer of the company from the closure of business hour of October 05, 2026.",
+    "doc_id": "106789205",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106789382",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — General Updates related to Allotment of approx. 40 acres plot by West Bengal Industrial Development Corporation (WBIDC), Government of West Bengal",
+    "doc_id": "106792333",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Laser Power & Infra Limited has Intimated the submission of application for Re-classification from Promoter and Promoter Group Category to Public category pursuant to Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106797779",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Intent received from CESC Limited for execution of EPC works",
+    "doc_id": "106801277",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — a press release dated September 29, 2026, titled \"Laser Power & Infra secures &#8377;44 crore EPC order from CESC Limited\".",
+    "doc_id": "106801282",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106805781",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Laser Power & Infra secures &#8377;72.76 crore HTLS reconductoring order from POWERGRID\".",
+    "doc_id": "106807161",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Laser Power & Infra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857762",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Laser Power & Infra Limited has informed the Exchange regarding Press Release on the Financial Results of the Company, for the quarter ended 30th September, 2026\".",
+    "doc_id": "106857798",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — re-appointment of Chairman and Managing Director for period of five years with effect from 01st January 2027",
+    "doc_id": "106858220",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — receipt of Approval for Reclassification of Promoter Group under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106858238",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Machine readable Financial Result for Quarter ended 30th September 2026'.",
+    "doc_id": "106882420",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Laser Power & Infra is a Kolkata-based maker of power cables, conductors and specialty products such as aluminium alloy wire rods, made at three plants in West Bengal with 85,448 MT of installed capacity. It also runs an EPC business that builds power-distribution projects, mostly for state utilities, using its own cables and conductors. In H1 FY27 manufacturing brought in ₹906 crore of ₹1,150 crore standalone revenue (about 79%) and EPC ₹243 crore (about 21%); in FY26 the split was 72.7% manufacturing and 27.3% EPC. Within manufacturing about 90% is cable and 10% conductor. Government customers gave about 58% of FY26 revenue, and EPC customers are almost entirely government.",
+  "new": [
+   {
+    "name": "HTLS / AECC advanced conductors for transmission reconductoring",
+    "kind": "technology",
+    "what": "Under a licence from TS Conductors of the US, the company makes next-generation AECC high-temperature low-sag (HTLS) conductors in India. TS Conductors supplies the imported carbon core. Utilities use these conductors to raise the capacity of existing transmission lines without building new corridors. After about 18 months of testing and qualification, the company won a ₹4.15 crore HPSEBL letter of intent in July 2026 and a ₹72.77 crore Power Grid award in October 2026 for supply plus reconductoring of two 132 kV lines in the North East. These wins take the company from distribution-grade products into high-voltage transmission.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Technology tie-up in March 2025; first commercial order in July 2026 (HPSEBL); Power Grid award in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 72.77,
+     "capex_cr": null,
+     "target": "Conductors to stay at 10% to 15% of manufacturing, with specialized conductors gradually replacing conventional ones",
+     "market": "Utilities floated about ₹3,500 crore of HTLS and reconductoring tenders over the last year, of which the company bid on about ₹1,250 crore"
+    },
+    "numbers_note": "Order value is the Power Grid award: ₹72.77 crore in the exchange filing F015 and ₹72.76 crore in the press release and T1. The earlier HPSEBL letter of intent of ₹4.15 crore is separate. The Q1 presentation called HPSEBL the first commercial HTLS order, while T1 calls Power Grid the first commercial HTLS order. No HTLS revenue has been reported yet.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Orders in hand are about ₹77 crore (₹72.77 crore plus ₹4.15 crore), about 3% of trailing sales of ₹2,439 crore. Management guides conductors as a whole to only 10% to 15% of manufacturing. Winning a large part of the ₹1,250 crore of tenders bid would lift this, but no wins on those tenders are stated.",
+    "earnings_effect": "Management says HTLS products are premium and should lift margins above conventional conductors, which earn the lowest margin in the portfolio. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is Laser's first commercial HTLS order. It marks the transition of our advanced conductor platform from development qualification to commercial execution."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have participated in approximately INR1,250 crores of these tenders."
+     },
+     {
+      "doc": "T3",
+      "quote": "And as soon as those revenues come in, of course, since the products are a bit premium in nature, they should improve our margin levels."
+     }
+    ],
+    "watch": "Several risks are unproven: utilities have yet to recognise the technology's advantages, other licensees and older-generation technologies can bid on the same tenders, and the core is imported from TS Conductors."
+   },
+   {
+    "name": "220 kV underground transmission cabling EPC",
+    "kind": "business_line",
+    "what": "In September 2026 the company won a ₹44 crore letter of intent from CESC for a distribution station plus 33 kV and 220 kV underground cabling in Kolkata. This is its first extra-high-voltage underground transmission project; its earlier EPC work was distribution. Management sees it as a credential for similar projects in congested cities where overhead lines are hard to build.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of intent received 29 September 2026; completion scheduled by March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 44,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹44 crore value includes GST. The first transcript (T2) gave the value as 'around INR42 crores INR44 crores'; the revised transcript (T1) corrects it to INR44 crores.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The single ₹44 crore order is about 1.8% of trailing sales of ₹2,439 crore. The documents give no pipeline or target for this segment.",
+    "earnings_effect": "EPC projects typically earn 14% to 16% EBITDA, against 10% to 11% for manufacturing. Management says these will be 'a little bit better margin projects'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is Laser's first 220 kV underground transmission project and its strategic value goes beyond the order size."
+     },
+     {
+      "doc": "F014",
+      "quote": "The order is valued at ₹44 crore, and is scheduled for completion by March 2027."
+     }
+    ],
+    "watch": "There is no stated pipeline beyond this one order, and the company has not yet executed EHV underground work."
+   },
+   {
+    "name": "High-tension (HT) cables becoming a large share of sales",
+    "kind": "product",
+    "what": "The company has long made HT power cables. Over the last nine quarters, high-voltage cable sales rose from 9% to almost 29% of total revenue. Management calls HT cable its largest revenue contributor and its main focus in cables.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Growth over the nine quarters to Q1 FY27, as stated on the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 29,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our focus is on HT cables going forward",
+     "market": null
+    },
+    "numbers_note": "The 29% share is as stated on the Q1 FY27 call. No rupee revenue for HT cables is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management says HT cables are already almost 29% of total revenue, up from 9% nine quarters earlier.",
+    "earnings_effect": "HT cables earn roughly 2% to 3% higher EBITDA margin than normal cables.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And in last nine quarters, we have increased our high-voltage cable sales from 9% of our total revenue to almost 29% of our total revenue in last nine quarters."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, it's roughly like 2%, 3% of margin difference between the normal cable and HT cables at EBITDA level."
+     }
+    ],
+    "watch": "No figure is given for how far HT share can rise from here, and overall Q2 FY27 revenue grew only 2.1% year on year."
+   },
+   {
+    "name": "Kharagpur integrated cable and conductor facility (about 40 acres)",
+    "kind": "capacity",
+    "what": "WBIDC has given a provisional letter of intent and in-principle approval to allot about 40 acres at Vidyasagar Industrial Park, Kharagpur, on a 99-year lease, next to the company's existing Unit III. The site is meant for an integrated power cable and conductor plant that would add higher-value transmission products. Capacity, capex and funding have not been planned yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Provisional LOI disclosed 24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "once we do our entire planning about the capex and financial arrangements, we will discuss about it probably the next quarter",
+     "market": null
+    },
+    "numbers_note": "Existing installed capacity is 85,448 MT, and FY26 utilisation was 61.6%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given for the new site, and existing plants ran at only 61.6% utilisation in FY26.",
+    "earnings_effect": "Not stated. Management says timing and scale will depend on demand visibility and expected returns.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kharagpur is intended to expand our manufacturing capability and broaden our product range, including higher-value transmission products that our recent order calls for."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, this is not completely planned yet."
+     }
+    ],
+    "watch": "The allotment is still provisional, and the plan, capex and funding are undefined."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "EPC projects commenced in Q4 FY26, aggregate value",
+    "customer": null,
+    "value_cr": 800,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "During the final quarter of FY26, we commenced project with an aggregate value of approx INR8,000 million."
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Supply of HTLS conductors (about ₹58.92 crore) plus reconductoring services (about ₹13.85 crore) for two 132 kV lines under NERES-XXIV",
+    "customer": "Power Grid Corporation of India Limited",
+    "value_cr": 72.77,
+    "new_segment": true,
+    "doc": "F015",
+    "quote": "the Company has been awarded contracts by Power Grid Corporation of India Limited aggregating to ₹72.77 crores"
+   },
+   {
+    "date": "2026-09-29",
+    "what": "EPC for Kabitirtha Distribution Station with 33 kV and 220 kV underground cabling",
+    "customer": "CESC Limited",
+    "value_cr": 44,
+    "new_segment": true,
+    "doc": "F014",
+    "quote": "The order is valued at ₹44 crore, and is scheduled for completion by March 2027."
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Supply and installation of HTLS conductors in a turnkey reconductoring project",
+    "customer": "Himachal Pradesh State Electricity Board Limited",
+    "value_cr": 4.15,
+    "new_segment": true,
+    "doc": "F001",
+    "quote": "conductors under a turnkey reconductoring project from Himachal Pradesh State Electricity Board Limited (\"HPSEBL\") in the Nalagarh Electrical Division"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2543,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of September 30th, 2026, our order book stood at approximately INR2,543 crores, comprising approximately INR1,303 crores from manufacturing, INR1,240 crores from EPC."
+  },
+  "partnerships": [
+   {
+    "date": "2025-03",
+    "kind": "licence",
+    "with": "TS Conductor Corp (USA)",
+    "what": "Licensed stranding and manufacturing partner for TS Conductors' AECC HTLS conductor technology, with the carbon core imported from TS Conductors",
+    "opens": "Advanced HTLS conductors and reconductoring of existing transmission lines, a market the company was not in",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Through our licensing agreement with TS Conductors USA, we have access to advanced conductor technology design to address the practical challenges the utilities face."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Right-of-way and land limits on building new transmission corridors are pushing utilities toward reconductoring with high-capacity conductors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "At the same time, building new transmission corridors is increasingly constrained by land availability, right-of-way approvals and long implementation timelines."
+   },
+   {
+    "condition": "Utilities are moving from overhead distribution lines to underground cabling to improve reliability",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That is the reason why gradually every utility is now starting to adopt underground cabling over overhead distribution lines."
+   },
+   {
+    "condition": "CRISIL expects HTLS conductor demand to rise with higher-voltage lines and reconductoring",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "CRISIL expects demand for HTLS conductors to increase as the country adds higher voltage transmission lines and the utilities address right-of-way constraint through these re-conductoring and uprating existing corridors."
+   },
+   {
+    "condition": "Reconductoring tenders are open to all technologies and all licensees, so the company faces competition on price",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, all previous technology, all the partners, everybody are eligible to bid in the project."
+   },
+   {
+    "condition": "Heavy rains delayed EPC execution, deferring about ₹100 crore of EPC revenue and raising inventory",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The moderation in EPC revenue was primarily attributed to execution delays caused by heavy rains in the areas of project."
+   }
+  ],
+  "summary": "The main new thing is the company's entry into high-voltage transmission. Through a licence from TS Conductors it has won its first HTLS reconductoring orders, about ₹77 crore in total (Power Grid ₹72.77 crore and HPSEBL ₹4.15 crore), and it has its first 220 kV underground cabling EPC order of ₹44 crore from CESC. Together these orders are only about 5% of trailing sales of ₹2,439 crore and none has yet produced reported revenue. HTLS could reach a mid-single-digit share of sales if the company wins a meaningful part of the ₹1,250 crore of tenders it has bid, but management also guides conductors as a whole to stay at only 10% to 15% of manufacturing. Separately, HT cables have grown from 9% to about 29% of revenue over nine quarters at a 2% to 3% higher margin, and a 40-acre Kharagpur site is provisionally allotted with no capex plan yet. Near-term earnings will be driven more by lower interest costs: about ₹490 crore of IPO money repaid debt, which management puts at roughly ₹40 crore a year of interest savings. Management guides EBITDA margin of 12.5% to 13%. Still unproven are utility adoption of the new conductor technology against competing licensees, execution of the first EHV project, and the core business itself: Q2 revenue grew only 2.1% year on year and the order book fell from about ₹2,788 crore in June to ₹2,543 crore in September. The revised Q2 transcript (T1) corrected the first version's Q2 profit before tax from ₹31 crore to ₹41 crore and the CESC order value from 'around ₹42–44 crore' to ₹44 crore.",
+  "nothing_new_because": null
+ }
+}

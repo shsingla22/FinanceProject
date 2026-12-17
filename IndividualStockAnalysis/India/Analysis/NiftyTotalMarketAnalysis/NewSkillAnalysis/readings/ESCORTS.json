@@ -1,0 +1,1213 @@
+{
+ "symbol": "ESCORTS",
+ "stamp": "a136dc9356edfc4e3ab9293051f69b69",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:46",
+ "usage": {
+  "input": 110222,
+  "output": 14740,
+  "seconds": 115
+ },
+ "cost_usd": 0.735688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12699.0,
+   "sales_prev_ttm_cr": 10685.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3243.0,
+   "sales_growth_latest_quarter": 0.16153295128939837,
+   "opm_pct": 9.0,
+   "industry": "Tractors",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 270
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850449",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729008",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616837",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534086",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839503",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106721860",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"Escorts Kubota Limited Introduces Third-Generation Ride-On Rice Transplanters in India.\".",
+    "doc_id": "106448768",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106457810",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106458155",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461140",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Product launch — Product launch",
+    "doc_id": "106465186",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Escorts Kubota Unveils Advanced Construction Equipment Range at Excon 2025, Escorts Kubota Showcases Its Next-Gen Construction Line-up at Excon 2025\".",
+    "doc_id": "106465201",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Update on information disclosed pursuant to Regulation 30 of the SEBI (LODR)Regulations, 2015'.",
+    "doc_id": "106472441",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106482348",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482357",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106484825",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — ESG Rating(s).",
+    "doc_id": "106491716",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106512849",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Resignation — Resignation of Mr Shingo Hanada as Non- Executive Director of the company w.e.f. January 31, 2026.",
+    "doc_id": "106514770",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Resignation — Resignation of Mr Yasukazu Kamada as Non- Executive Director of the company w.e.f. January 31, 2026.",
+    "doc_id": "106514771",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106514775",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106514989",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106526182",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Escorts Kubota Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106528038",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr Hitoshi Sasaki as Non- Executive Director of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528039",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr Satoshi Suzuki as Non- Executive Director of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528040",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106528041",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Standalone Q3FY26 Profit at Rs. 362.4 Crore\".",
+    "doc_id": "106528077",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Intimation pursuant to Regulation 30 of SEBI LODR Regulations, 2015'.",
+    "doc_id": "106531374",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Mid-Term Business Plan 2030 issued by Kubota Corporation (holding company)'.",
+    "doc_id": "106533209",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — ''Interaction with Media\".",
+    "doc_id": "106543199",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106545719",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106547604",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Product launch — Product launch",
+    "doc_id": "106548842",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Escorts Kubota launches new South Special paddy tractor series, Introduces Shaurya, first dedicated paddy-focused range under the Powertrac brand\".",
+    "doc_id": "106548854",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Capacity addition — Updates on Capacity addition",
+    "doc_id": "106565466",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106571363",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — disclosure pursuant to Regulation 30 of SEBI(LODR) Regulations, 2015",
+    "doc_id": "106573307",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — ESG Rating(s)",
+    "doc_id": "106575922",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106576666",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Announcement under Regulation 30 (LODR)-Updates'.",
+    "doc_id": "106579020",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Announcement under Regulation 30 (LODR)-Updates'.",
+    "doc_id": "106582061",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106584773",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled Escorts Kubota expands Digitrac into a full series, launches three new tractor models\"",
+    "doc_id": "106596575",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Product launch — Product launch",
+    "doc_id": "106601424",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — sales volumes of tractors and construction equipment for the month of April 2026.",
+    "doc_id": "106606727",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106609749",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Escorts Kubota Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106612664",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — appointment of Cost Auditor for FY 2026-27",
+    "doc_id": "106612666",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Standalone Q4FY26 Profit from Continuing Operations Up 29.6% to Rs. 324.8 Crore\".",
+    "doc_id": "106612681",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Revision in the Policies'.",
+    "doc_id": "106613221",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — disclosure pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106631901",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Product launch — Product launch",
+    "doc_id": "106645386",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Escorts Kubota sharpens horticulture play with Kubota NeoStar compact and narrow tractor series\".",
+    "doc_id": "106645583",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Interaction with Social Media Platform",
+    "doc_id": "106646336",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106650476",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106654573",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106656387",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — the 80th Annual General Meeting of the Company scheduled on Wednesday, July 15, 2026 through Video Conferencing/ Other Audio-Visual Means (VC/ OAVM).",
+    "doc_id": "106661950",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — closure of Register of Members & share transfer books of the Company",
+    "doc_id": "106661962",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'BRSR alongwith the Assurance Report thereon for the Financial Year 2025-26'.",
+    "doc_id": "106668240",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Letter to Shareholders providing the Weblink of Annual Report for the Financial Year 2025-26'.",
+    "doc_id": "106668739",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106682681",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106687310",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Presentation at the 80th Annual General Meeting'.",
+    "doc_id": "106698289",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'ESG Rating(s)'.",
+    "doc_id": "106704729",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — ESG Rating(s)",
+    "doc_id": "106715637",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106719944",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106720473",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Escorts Kubota Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721822",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Board's approval for formation of SPV",
+    "doc_id": "106721837",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Standalone Q1 FY 27 Profit from Continuing Operations Before Exceptional Items Up 26% to Rs. 387.3 Crores\".",
+    "doc_id": "106721871",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106722606",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Groundbreaking Ceremony of Greenfield Manufacturing Facility of the Company at YEIDA Industrial Area, Uttar Pradesh",
+    "doc_id": "106724139",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106731146",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Announcement under Regulation 30 (LODR) - Updates'.",
+    "doc_id": "106735961",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Update on Groundbreaking Ceremony of Greenfield Manufacturing Facility",
+    "doc_id": "106737180",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Product launch — Product launch",
+    "doc_id": "106742990",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled Escorts Kubota introduces MU4502 and MU5002 with industry-first 8 Year Transferable Warranty\".",
+    "doc_id": "106743437",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — disclosure pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106745030",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Escorts Kubota holds Groundbreaking of New Greenfield Manufacturing Plant in Uttar Pradesh\".",
+    "doc_id": "106749606",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106753465",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763503",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Escorts Kubota marks three decades of Farmtrac with the 6055 Classic 'Dark Edition' and the PROMAXX 2.0 range\".",
+    "doc_id": "106766224",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating(s)",
+    "doc_id": "106767910",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Cancellation of scheduled Analyst/ Institutional Investor Meeting",
+    "doc_id": "106782120",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106783409",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating(s)",
+    "doc_id": "106784214",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106785667",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804177",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106832538",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Announcement under Regulation 30 (LODR) - Updates",
+    "doc_id": "106835784",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838762",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Escorts Kubota Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106839471",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Standalone Q2FY27 Profit at Rs. 255.0 Crore\".",
+    "doc_id": "106839483",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106865176",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106874941",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change in Corporate Office of Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106874995",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106884976",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Interaction with Media'.",
+    "doc_id": "106887281",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Escorts Kubota makes and sells farm tractors under the Farmtrac, Powertrac and Kubota brands, mainly to Indian farmers, and exports a smaller number, about half of them through Kubota's global network. It also sells non-tractor farm products: Kubota rice transplanters and harvesters (its Agri Solutions business), engines, and spare parts. Its second segment is construction equipment: pick-and-carry cranes, backhoe loaders, mini excavators and compactors. In Q2 FY27 Agri Machinery was 83% and Construction Equipment 17% of standalone revenue. The CFO puts the split at about 65% pure tractors, 17% construction equipment and 18% non-tractor agri. Sales for the four quarters to September 2026 were ₹12,699 crore.",
+  "new": [
+   {
+    "name": "Four-wheel-drive tractor ranges (Promaxx, Digitrac 4WD)",
+    "kind": "product",
+    "what": "Over the last 12-18 months the company has launched four-wheel-drive tractors: the Promaxx range under Farmtrac and 4WD variants of Digitrac under Powertrac. Four-wheel drive is a segment it was weak in. Management says its 4WD volumes have roughly tripled, and these ranges drove its market-share gains. A further Powertrac 4WD range is due in January 2027 to fill the remaining gaps.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Promaxx was introduced in FY26. Digitrac was expanded with three new models, including a 4WD model, on April 27, 2026. Promaxx 2.0 followed in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gaps in the Powertrac and Kubota 4WD range 'will get covered over the next 6 to 8 months with some new product launches'.",
+     "market": "Management's rough estimate is that 4WD is about 17-18% of the domestic tractor market (about 11-11.6 lakh units), excluding small orchard tractors, and growing faster than the industry."
+    },
+    "numbers_note": "Promaxx and Digitrac together are said to be 20-23% of each of the Farmtrac and Powertrac brands' sales. Digitrac includes 2WD models, so this is not a pure 4WD figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Promaxx and Digitrac are 20-23% of Farmtrac and Powertrac sales, and tractors are about 65% of company revenue. That puts these ranges at roughly 13-15% of total sales already, before the January 2027 Powertrac 4WD launches.",
+    "earnings_effect": "Not stated for 4WD specifically. Management linked the Q4 FY26 margin dip partly to a higher mix of new-product sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "4wheel drive volumes have grown approximately threefold over the last 6 or 7 months, or probably the last 12 months post the introduction of the new products."
+     },
+     {
+      "doc": "T1",
+      "quote": "but between these 2 players, they contribute about 20% to 23% of each brand's total sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are looking at about 17%, 18% of the market size in 4-wheel drive, which is actually growing."
+     }
+    ],
+    "watch": "These are new models inside an existing tractor business, and they arrive as the domestic industry turns to a double-digit decline in H2 FY27."
+   },
+   {
+    "name": "Shaurya 'South Special' paddy tractors and the push into South India",
+    "kind": "geography",
+    "what": "In March 2026 the company launched Shaurya, a five-variant (39-52 HP) paddy tractor series under Powertrac built for southern India. The South has been the company's weak region. Management says the series is helping it gain market share there, where its three-brand share is about 6%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "March 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the market-share gain trajectory in the South will continue.",
+     "market": null
+    },
+    "numbers_note": "In Q1 FY27 the company's share in the South rose by about 0.5-0.6 percentage points, to around 6%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for Shaurya. They give only a southern market share of about 6% and a 0.5-0.6 point gain in Q1 FY27.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "the Company has today, commercially launched, the new ‘South Special’ paddy tractor series ‘Shaurya’ (under ‘Powertrac’ Brand)"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, our market share from a 3-brand perspective is around 6%."
+     }
+    ],
+    "watch": "The South and West are where the industry is now falling hardest because of deficient rainfall, which could stall the share push."
+   },
+   {
+    "name": "Agri Solutions farm machinery (transplanters, harvesters) and the wider non-tractor business",
+    "kind": "business_line",
+    "what": "Under the Kubota brand the company sells farm machinery other than tractors, mainly rice transplanters and harvesters. It launched third-generation ride-on transplanters (KA6/KA8/KA9) in FY26. Agri Solutions has grown at over 35% a year for three years. Together with engines and spare parts, non-tractor revenue rose to 22% of Agri Machinery revenue in Q2 FY27, from 17% a year earlier.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Grown over the past three years; new transplanters launched November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 18,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects 'at least in 20% plus kind of the next 3 years outlook' for Agri Solutions.",
+     "market": "Harvesting is described as the second-largest mechanisation segment after tractors."
+    },
+    "numbers_note": "The 18% share of total revenue covers all non-tractor agri, including spare parts and engines, not only the new farm machinery. The 35% is the past three-year growth rate of Agri Solutions. No separate revenue figure for Agri Solutions is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Non-tractor agri is already about 18% of company revenue, and 22% of the ₹2,690 crore Agri Machinery revenue in Q2 FY27. At 20%+ growth for Agri Solutions it stays in the 10-25% band, though most of that band is spare parts and engines.",
+    "earnings_effect": "Margins on imported traded items such as harvesters are lower. Parts and locally made engines earn good margins. Management calls the category overall comparable to tractors and plans localization to lift farm-machinery margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "in past 3 years, we've been growing a pretty robust 35% plus kind of a CAGR."
+     },
+     {
+      "doc": "T1",
+      "quote": "and 18% is from the non-tractor Agri business, which will include spare parts, engines, and heavy solutions, all farm equipment."
+     },
+     {
+      "doc": "P1",
+      "quote": "Non-Tractor : Tractor Revenue Ratio in Q2FY27 at 22:78 as against 17:83 YoY and 19:81 QoQ"
+     }
+    ],
+    "watch": "Much of the machinery is imported at lower margins until localization succeeds, and the new farm-machinery part is not sized separately from parts and engines."
+   },
+   {
+    "name": "Captive tractor finance (Escorts Kubota Finance Ltd)",
+    "kind": "business_line",
+    "what": "The company has set up a wholly owned finance company to lend to its tractor buyers. Management says 70% of its tractor sales are financed. About 250 dealers are onboarded, and penetration at those dealers reached 10-12% in Q1 FY27 and over 15% in July. The board has approved up to ₹700 crore of capital, of which ₹200 crore had been invested.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in FY26; the board approved a further ₹500 crore on February 12, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "'by FY '27, we expect almost 40%, 50% dealership will get covered' and pan-India coverage by FY28.",
+     "market": "70% of the company's tractor sales are on finance."
+    },
+    "numbers_note": "The ₹700 crore is approved equity investment, not capex. The loan portfolio was 'more than INR100 crores' at March 2026. No revenue is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The loan book was just over ₹100 crore in March 2026, and up to ₹700 crore of equity is planned before any borrowing. The interest income on such a book is small next to ₹12,699 crore of sales.",
+    "earnings_effect": "Its main aim is to support tractor volume and market share, not profit. Management guides to a long-term return of about 1.5-2% and says it should not be loss-making.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So in captive finance company, Vikram, we have now hit a penetration level of close to 10% to 12% in the first quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "The portfolio is already more than INR100 crores today as of end of March."
+     },
+     {
+      "doc": "F023",
+      "quote": "the proposal to make further investment, of upto Rs. 500 Crores (in one or more tranches), in addition to the existing approval of Rs. 200 Crores, in Escorts Kubota Finance Limited"
+     }
+    ],
+    "watch": "Rural credit quality could suffer in the drought-hit West and South just as the lender expands into southern states."
+   },
+   {
+    "name": "Component exports to Kubota's global network",
+    "kind": "customer_class",
+    "what": "The company exports components to Kubota group companies. It has started a transmission line for harvesters in its existing facility. Component exports were about ₹160-170 crore last year and roughly flat in Q1 FY27. Management expects them to more than double in two years and reach ₹500-1,000 crore by FY30.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing. The harvester transmission line started production around Q4 FY26, after a delay over quality issues.",
+    "numbers": {
+     "revenue_cr": 165,
+     "revenue_period": "FY26 (stated as about ₹160-170 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹500-1,000 crore of component exports by FY30, and 'almost more than doubling' in about two years.",
+     "market": null
+    },
+    "numbers_note": "₹165 crore is the midpoint of the stated ₹160-170 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹160-170 crore is about 1.3% of ₹12,699 crore of sales. Doubling in two years gives about 2.6%, and the FY30 target of ₹500-1,000 crore is about 4-8% of today's sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So last year, I think we did about INR160 crores, INR170 crores in terms of overall numbers."
+     },
+     {
+      "doc": "T3",
+      "quote": "we expect anywhere between maybe INR500 crores to INR1,000 crores kind of number should happen by FY30 on component export from India."
+     },
+     {
+      "doc": "T4",
+      "quote": "because we are putting up a line for transmission for the harvesters in the existing facility and that has started production."
+     }
+    ],
+    "watch": "Growth depends on Kubota shifting sourcing to India, and the first year after the harvester line started was flat."
+   },
+   {
+    "name": "Greenfield plant at YEIDA, Uttar Pradesh (incl. Kubota export production)",
+    "kind": "capacity",
+    "what": "The company was allotted about 154 acres near Jewar airport in March 2026 and held the groundbreaking on August 19, 2026. Phase 1 is costed at about ₹2,000 crore, built in stages: tractors first, then construction equipment, then a spare-parts warehouse. The plant is also meant to take over some Kubota models now made in other countries, for export, possibly including North America. Construction equipment capacity would rise to 15,000 units from 10,000, partly replacing rented Faridabad space.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval February 10, 2026; land allotted March 24, 2026; groundbreaking August 19, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "First commercial production indicated to the state government for about 2029-30, which could be brought forward or delayed. Spending of more than ₹5,000 crore over 7-10 years across all phases.",
+     "market": null
+    },
+    "numbers_note": "About ₹400-450 crore has already been spent on land. Construction starts next fiscal year, and the cost is still being finalised.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume target is given for the plant. Part of it replaces existing Faridabad capacity, and first production is not expected before about 2029-30, beyond the three-year window.",
+    "earnings_effect": "Investment phase. Large capex is funded from about ₹7,000 crore of cash, and no profit contribution is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But overall, we have already indicated for the entire project, the costing will be about INR2,000 crores, but that will be over a number of years."
+     },
+     {
+      "doc": "T4",
+      "quote": "Right now, what we indicated to the government is to start this somewhere in 2029-30, the first commercial production."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, there is a plan to shift some of the products to India. So, I think that will happen for the Greenfield facility will be up and running."
+     }
+    ],
+    "watch": "The timing and size depend on demand and on Kubota actually moving export models to India, neither of which is committed."
+   },
+   {
+    "name": "Localized Indian platform under the Kubota brand",
+    "kind": "technology",
+    "what": "Kubota-brand tractors in India have been costly because many parts and engines are imported, and the range covers only about 40-50% of the addressable market. The company plans to sell Indian-platform tractors with Indian engines under the Kubota brand, and to localize farm machinery. Management says these projects are on track for launch in the coming few quarters.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed since at least February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Widen Kubota coverage from 40-50% of the addressable market to 70-80%. Management expects a complete range under the brand in about 'year, year and a half' from February 2026.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Kubota-brand revenue or volume target, only portfolio-coverage aims.",
+    "earnings_effect": "Management expects localization to raise Kubota-brand margins toward those of the Indian product line.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, I think there is a plan to introduce the Indian platform under Kubota brand name. So, that will be using Indian engines only."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I think localization, both on tractors and farm machinery other than tractors, and those are projects very much on track and to be launched as per the schedule in coming few quarters."
+     }
+    ],
+    "watch": "The launches have not yet happened, and earlier localized production was delayed by quality issues."
+   },
+   {
+    "name": "Kubota mini excavators",
+    "kind": "product",
+    "what": "The company sells Kubota-brand mini excavators, fully imported from Japan, and launched the U22-6 in December 2025. It holds the number-one position in this segment, with a 19.2% share in Q2 FY27. Mini excavator volume rose 59.4% in Q2 FY27, and management expects the industry to triple by 2030-31.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "U22-6 launched December 10, 2025; the segment existed before.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 59.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management describes the mini excavator industry as 'still very small' but expected to reach 3x by 2030-31."
+    },
+    "numbers_note": "59.4% is company mini excavator volume growth in Q2 FY27, from the investor presentation (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. Construction equipment as a whole is about 17% of revenue, and mini excavators are one of four product lines within it.",
+    "earnings_effect": "Not stated. Products are imported until local manufacturing starts at the new plant.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "the Company has commercially launched ‘U22-6’ Mini Excavator (Earthmoving Equipment under ‘Kubota’ Brand) under the Construction Equipment Segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "So not for mini excavators per se because today, whatever mini excavators we are selling, it is currently fully imported from Japan."
+     }
+    ],
+    "watch": "Import dependence and a small market limit both margins and scale until local production starts."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Kubota Corporation (parent) global distribution network",
+    "what": "Tractor exports sold through Kubota's overseas network on a principal-to-principal basis, at a margin similar to that given to independent distributors.",
+    "opens": "Access to Kubota's overseas markets for Indian-made compact tractors, and possibly North America later.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Export through Kubota channel of total Export volume ~50% in Q2FY27 and H1FY27."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Kubota Corporation, Japan",
+    "what": "Joint R&D on construction equipment, such as the BLX75K backhoe loader with a Kubota engine, and on Kubota-brand tractors.",
+    "opens": "Kubota engines and design input for new construction equipment and tractor platforms.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "showcasing the new product BLX75K Backhoe Loader powered by a Kubota engine and developed jointly through R&D between Kubota Corporation, Japan and Escorts Kubota Limited"
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "joint_venture",
+    "with": "Not named (solar power SPV)",
+    "what": "A special purpose vehicle to generate solar power for the company's own consumption, with a capital commitment of up to ₹3.80 crore.",
+    "opens": "Captive renewable power supply.",
+    "value_cr": 3.8,
+    "doc": "F065",
+    "quote": "Approved the formation of a Special Purpose Vehicle (SPV) in form of a Private Limited Company having the main object of solar power generation for the Company’s captive power consumption"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity (steel, rubber, base metals) and input cost inflation. It reached 8-9% by Q2 FY27, with another 2-3% in Q3, against price rises of about 6-7% in total. Tractor margins are squeezed until Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "On the cost side, commodity and input cost inflation remains a significant headwind to the margin."
+   },
+   {
+    "condition": "The tractor industry is turning down after a record FY26. A high GST-cut base, El Niño, 13% deficient rainfall and low reservoirs hit the West and South, leading to guidance of a double-digit fall in H2 FY27 and a marginal full-year decline. This was cut from the mid-single-digit growth guided in August.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So from a guidance perspective, we are looking at a very marginal degrowth in the financial year '27 industry, single-digit marginal degrowth."
+   },
+   {
+    "condition": "The company is raising tractor prices: 1.5% in April, about 2-2.5% in August, and about 3-3.5% from mid-November 2026. These partly offset the cost inflation.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, cumulative with this increase, we'll be almost passing on a 6% to 7% increase to the market."
+   },
+   {
+    "condition": "Government infrastructure spending is keeping construction equipment demand healthy: served industry up about 20% in Q2 FY27, with high-teen growth expected for FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Government infrastructure and other development initiatives continue to provide a supportive demand environment for the sector."
+   },
+   {
+    "condition": "Minimum wages for contract labour were raised about 35% in Haryana (and 22-23% in Uttar Pradesh for vendors). This is a permanent cost increase.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So as you know, in Haryana, the minimum wages have been increased by almost 35% for contract levels."
+   }
+  ],
+  "summary": "Escorts Kubota is still mainly a tractor maker, but several new things are under way. The biggest one already in the numbers is its four-wheel-drive ranges (Promaxx and Digitrac). These are 20-23% of Farmtrac and Powertrac sales, roughly 13-15% of company revenue, and they drive its market-share gains. Non-tractor agri (Kubota transplanters and harvesters plus parts and engines) is about 18% of revenue. Agri Solutions within it has grown at over 35% a year and is guided at 20%+, though at lower margins while machines are imported. Smaller new lines are component exports to Kubota and a captive tractor-finance arm. Component exports were about ₹160-170 crore last year, about 1.3% of sales, with a ₹500-1,000 crore target by FY30. The finance arm's loan book was just over ₹100 crore, with up to ₹700 crore of capital planned and its main aim to support tractor volumes. The ₹2,000 crore Uttar Pradesh greenfield plant and the localized Kubota-brand platform are still being built, with first plant production indicated around 2029-30. Near-term earnings are dominated not by these items but by a tractor downturn and cost inflation: Q2 FY27 EBITDA margin fell to 9.0% from 13.1%, and management expects pressure through Q3 with recovery only from Q4. What remains unproven is whether the export and localization plans that depend on Kubota shifting production to India actually happen at scale.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,913 @@
+{
+ "symbol": "PARAS",
+ "stamp": "77ff1dbc47bf38fa99a92b5660e45c65",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:03:30",
+ "usage": {
+  "input": 106886,
+  "output": 16023,
+  "seconds": 118
+ },
+ "cost_usd": 0.7480039999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 556.0,
+   "sales_prev_ttm_cr": 393.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 151.0,
+   "sales_growth_latest_quarter": 0.42452830188679247,
+   "opm_pct": 29.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 567
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Bagging/Receiving of orders/contracts — We are pleased to inform that Paras Anti-Drone Technologies Private Limited (\"Paras Anti-Drone\"), a subsidiary of Paras Defence and Space Technologies Limited (\"PARAS\"), has received an order from Ministry of Defence, Government of India valued at approximately Rs. 3.95 crores (incl GST) for Anti-Drone Systems such as Radio Frequency (RF) Jammers.",
+    "doc_id": "106434725",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Bagging/Receiving of orders/contracts — We are pleased to inform that Paras Defence and Space Technologies Limited (\"PARAS\"), has received an order from Ministry of Defence, Government of India valued at approximately Rs. 35.68 Crores (Incl GST) for Portable Counter-Drone Systems (PCDS) (Anti-Drone).",
+    "doc_id": "106436432",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — Intimation under Regulation 30 SEBI (LODR), 2015 - Press Release titled Paras Defence bag multi-order mandates from Ministry of Defence for Counter Drone Systems & RF Jammers .",
+    "doc_id": "106437726",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Paras Defence And Space Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441477",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Bagging/Receiving of orders/contracts — We are pleased to inform that Paras Defence and Space Technologies Limited (\"PARAS\"), has received an order from IRDE-DRDO, Ministry of Defence, Government of India valued at approximately Rs. 71.68 crores (incl GST) for supply of two Optronic Periscopes for submarine application.",
+    "doc_id": "106447190",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — We are pleased to inform that Paras Defence and Space Technologies Limited (\"PARAS\") has signed a Memorandum of Understanding (MoU) with Inter-University Accelerator Centre, UGC, Ministry of Education, Government of India to develop commercial- grade MRI magnet system.",
+    "doc_id": "106453216",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — We are pleased to inform that a Licensing Agreement for Transfer of Technology of Driver Night Sight (DNS) for T-90 Tank has been signed between Defence Research & Development Organisation (DRDO), Ministry of Defence, Government of India and Paras Defence and Space Technologies Limited (PARAS).",
+    "doc_id": "106454877",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472677",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Paras Defence And Space Technologies Limited has provided an update to the Exchange on proposed Divestment of Equity stake in Ayatti Innovative Private Limited (Subsidiary)",
+    "doc_id": "106478075",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 Formation of a Subsidiary Company",
+    "doc_id": "106500500",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Paras Defence And Space Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506095",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015- Formation of a New Subsidiary Company",
+    "doc_id": "106506098",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Resignation — Resignation of Jajvalya Raghavan as Company Secretary & Compliance Officer of the company w.e.f. February 03, 2026.",
+    "doc_id": "106517885",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015- Proposed Acquisition",
+    "doc_id": "106537870",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Acquisition — Acquisition of 49% in Equity Share Capital of Himanshi Thermal Solutions Private Limited",
+    "doc_id": "106540223",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Incorporation — We are pleased to inform that a subsidiary company of Paras Defence and Space Technologies Limited ( PARAS ) in the name of Paras Avionics Private Limited ( Subsidiary ) has been incorporated on February 20, 2026",
+    "doc_id": "106541253",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106542366",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Incorporation — We are pleased to inform that a subsidiary company of Paras Defence and Space Technologies Limited ( PARAS ) in the name of Paras Semiconductors Private Limited ( Subsidiary ) has been incorporated on February 27, 2026",
+    "doc_id": "106546647",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — We are pleased to inform that PARAS has signed a Memorandum of Understanding (MoU) with Green Optics Co. Ltd., South Korea",
+    "doc_id": "106549235",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Bagging/Receiving of orders/contracts — receipt of an order from DRDO, Ministry of Defence valued at approximately Rs. 80.28 Cr. (Incl. of Taxes) for Development of High Precision Optical System for Air Defence Applications.",
+    "doc_id": "106552616",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — the Grant of Stock Options (Phase-2) under Paras Defence And Space Technologies Limited- Employee Stock Option Plan 2024.",
+    "doc_id": "106556794",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Diversification/Disinvestment — Paras Defence And Space Technologies Limited has informed the Exchange that PARAS has divested its entire 58.02% equity stake held in its subsidiary, Ayatti Innovative Private Limited.",
+    "doc_id": "106574032",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Appointment — Appointment of Ms Minal Bhate as Company Secretary & Compliance Officer of the company w.e.f. April 06, 2026.",
+    "doc_id": "106580881",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — We are pleased to inform that PARAS has signed an Agreement with Bandak Aviation Inc. DBA Northstar, USA (NORTHSTAR).",
+    "doc_id": "106590129",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Signing of Memorandum of Understanding (MoU) with Complus Systems Pvt. Ltd. and JV Micronics.",
+    "doc_id": "106602308",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Paras Defence And Space Technologies Limited is pleased to inform you that we have received an order from DRDO, Ministry of Defence valued at approximately Rs. 7.72 Cr. (Incl. of Taxes) for Development of Ku/C-Band Satellite Communication Phased Array Antennas for Airborne Applications.",
+    "doc_id": "106605422",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Paras Defence And Space Technologies Limited has submitted to the Exchange, the Audited Standalone And Consolidated Financial Results For The Quarter And Year Ended March 31, 2026.",
+    "doc_id": "106620366",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Bagging/Receiving of orders/contracts — We are pleased to inform that PARAS has received an order from Bharat Electronics Limited valued at approximately Rs. 52.82 Cr. (Incl. of Taxes) for supply of Electro-Optics.",
+    "doc_id": "106652166",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106681411",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Signing of Memorandum of Understanding (MoU) with MP State Electronics Development Corporation (MPSeDC).",
+    "doc_id": "106705964",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Government of Madhya Pradesh and Paras Semiconductors Sign MoU for &#8377;6,200 Crore Semiconductor Facility\".",
+    "doc_id": "106706298",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Appointment of Senior Management Personnel",
+    "doc_id": "106709752",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Amendment to Code for Prohibition of Insider Trading and Fair Disclosure of Unpublished Price Sensitive Information (UPSI) of the Company' under SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+    "doc_id": "106709769",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Paras Defence And Space Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731012",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Diversification/Disinvestment — the proposal of Divestment of its equity stake in Krasny Paras Defence Technologies Private Limited [Associate]",
+    "doc_id": "106731031",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 17th Annual General Meeting ( AGM ) of the Company will be held on Friday, September 11, 2026.",
+    "doc_id": "106731105",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Communication To Shareholders - Intimation Of Tax Deduction On Dividend'.",
+    "doc_id": "106753365",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — We are pleased to inform that PARAS has received an order from the Defence Research and Development Organisation (DRDO), Ministry of Defence, valued at approximately Rs.26.59 crore (including taxes)",
+    "doc_id": "106797088",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Paras Defence And Space Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834023",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Corrigendum to the Postal Ballot Notice dated October 29, 2026 - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106841601",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106877572",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Signing of Teaming Agreement with Airbus.",
+    "doc_id": "106877807",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Airbus selects Paras Defence & Space Technologies as industrial partner for Unmanned Aerial Systems in India\".",
+    "doc_id": "106877867",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release (Revised) — a revised press release dated December 04, 2026, titled \"Airbus selects Paras Defence & Space Technologies as industrial partner for Uncrewed Aerial Systems in India\".",
+    "doc_id": "106878873",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Paras Defence and Space Technologies designs and manufactures defence and space equipment. Its products include precision optics and optronic systems such as submarine periscopes, EO/IR systems, space mirrors and hyperspectral cameras. It also makes defence electronics, electromagnetic-pulse (EMP) protection systems and heavy-engineering components. Its customers are mainly Indian government defence and space bodies (DRDO, ISRO, the Ministry of Defence, BEL, the shipyards), along with private primes such as L&T and Israeli defence firms. In FY2025-26, consolidated revenue was ₹476.57 crore. Optics & Optronic Systems contributed 42%, Defence Engineering 46%, and subsidiaries (mainly anti-drone) 12%. Sales for the four quarters to September 2026 were ₹556 crore, against ₹393 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Anti-drone systems (Paras Anti-Drone subsidiary and Guardian interceptor licence)",
+    "kind": "business_line",
+    "what": "The 55%-owned subsidiary Paras Anti-Drone makes RF jammers, radars, software-defined radios and drone detection and jamming systems. In the year it won Ministry of Defence orders: ₹35.68 crore for portable counter-drone systems (booked by the parent) and ₹3.95 crore for RF jammers (booked by the subsidiary). In June 2026 the company also took an exclusive India licence for the Guardian-1 interceptor counter-drone technology. Anti-drone is 10% of the order book and already appears visibly in consolidated sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The subsidiary existed before FY26. Orders were won in November 2025 and the Guardian licence was signed on 2026-06-30.",
+    "numbers": {
+     "revenue_cr": 41.81,
+     "revenue_period": "FY2025-26 (Paras Anti-Drone turnover)",
+     "share_of_sales_pct": 8.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 39.63,
+     "capex_cr": null,
+     "target": "We strive to become India’s No. 1 company developing and producing cutting-edge Anti-Drone Technologies",
+     "market": null
+    },
+    "numbers_note": "The share of sales is the subsidiary's ₹41.81 crore turnover divided by consolidated revenue of ₹476.57 crore. Some of that turnover may be intra-group. The order value is the sum of ₹35.68 crore and ₹3.95 crore, both including GST. The annual report says anti-drone is 10% of the ₹986 crore order book, which is about ₹99 crore by arithmetic. The subsidiary's FY26 profit after tax was ₹6.28 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The subsidiary's ₹41.81 crore turnover is about 9% of FY26 revenue and 7.5% of trailing sales of ₹556 crore. Its roughly ₹99 crore share of the order book (10% of ₹986 crore) supports holding that share as the company grows.",
+    "earnings_effect": "The subsidiary is profitable, with FY26 profit after tax of ₹6.28 crore on ₹41.81 crore turnover. Shareholders were asked to approve up to ₹150 crore of transactions with it, including loans, guarantees and investment.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Paras Anti-Drone develops advanced anti-drone and surveillance solutions for defence and homeland security applications."
+     },
+     {
+      "doc": "F002",
+      "quote": "has received an order from Ministry of Defence, Government of India valued at approximately Rs. 35.68 Crores (Incl GST) for Portable Counter-Drone Systems (PCDS) (Anti-Drone)."
+     },
+     {
+      "doc": "F029",
+      "quote": "Through the agreement, Powerus grants Paras an exclusive license to use the Licensed IP within India for the purpose of manufacturing and commercializing Products in India."
+     }
+    ],
+    "watch": "Anti-drone orders so far are small and lumpy, and the parent is extending loans and guarantees to the subsidiary to fund its working capital."
+   },
+   {
+    "name": "Electro-optic work for L&T's CIWS programme via Controp-Paras associate",
+    "kind": "order",
+    "what": "Controp-Paras is a 30%-owned associate with Israel's Controp. It received an order from L&T for electro-optic systems for the CIWS programme. Paras Defence is executing the Indian-content portion of that order, worth about ₹293 crore over FY2024-25 to FY2028-29. Shareholders were asked to approve up to ₹450 crore of transactions with the associate for 2026-27, including ₹403 crore of sales and purchases.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2024-25, per the stated project period",
+    "numbers": {
+     "revenue_cr": 11.65,
+     "revenue_period": "FY2025-26 sales of goods/services to Controp-Paras",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 293,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹11.65 crore is the FY2025-26 sale of goods and services to the associate. The ₹450 crore figure is an approval limit, not an order.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹293 crore spread over the five years FY25-FY29 averages about ₹59 crore a year, roughly 10% of trailing sales of ₹556 crore. Billing so far (₹11.65 crore in FY26) is well below that pace.",
+    "earnings_effect": "Not stated for Paras. The associate itself made a loss of ₹1.10 crore in FY26 and had negative net worth of ₹0.97 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Paras Defence is executing the Indian Content (“IC”) out of the aforementioned order valued at approx. ₹ 293 Crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "The underlying L&T project for ₹293 Crore extends across multiple years (FY 2024-25 to FY 2028-29)"
+     }
+    ],
+    "watch": "The associate is loss-making with negative net worth, yet Paras proposes up to ₹11.20 crore of loans and ₹27 crore of corporate guarantees to it."
+   },
+   {
+    "name": "High-power laser-based air defence",
+    "kind": "technology",
+    "what": "The company says it is the first Indian private-sector firm developing high-power laser systems for air defence and space. It states the programme is advancing towards a significant milestone. A related ₹80.28 crore DRDO order to develop a high-precision optical system for air defence applications was received in March 2026. No laser product revenue is stated.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY2025-26, per the annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India’s No. 1 Laser Based Air Defence Company",
+     "market": null
+    },
+    "numbers_note": "The documents do not tie the ₹80.28 crore DRDO air-defence optics order to the laser programme, so it is not counted here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for laser systems.",
+    "earnings_effect": "This is an investment phase funded by R&D. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Most notably, we are advancing high-power laser systems for air defence—an area where no other Indian private-sector company is currently engaged."
+     },
+     {
+      "doc": "R1",
+      "quote": "FY 2025–26 marked meaningful progress across each of these strategic priorities, with our laser-based air defence programme advancing towards a significant milestone."
+     }
+    ],
+    "watch": "The technology is unproven, there are no stated orders, and the timeline to any production contract is unknown."
+   },
+   {
+    "name": "Semiconductor OSAT (Paras Semiconductors)",
+    "kind": "business_line",
+    "what": "A 70%-owned subsidiary was incorporated on 27 February 2026 to do advanced semiconductor packaging and testing (OSAT) for AI, high-performance computing and data-centre uses. In July 2026 it signed an MoU with the Madhya Pradesh government for a greenfield facility in Indore-Ujjain, with a proposed investment of about ₹6,200 crore. This is far larger than the company's annual sales.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 2026-01-19; incorporated 2026-02-27; MoU signed 2026-07-22",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹6,200 crore is a proposed investment under an MoU. The documents do not state how it will be funded.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer or timeline is stated. The only figure is the proposed ₹6,200 crore investment, about 11 times trailing sales of ₹556 crore.",
+    "earnings_effect": "Not stated. A project of this size would be a long investment phase before any revenue.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Paras Semiconductors will set up a greenfield advanced IC packaging OSAT facility in Indore-Ujjain, Madhya Pradesh, with a proposed investment of approx. Rs. 6,200 Crores."
+     },
+     {
+      "doc": "F010",
+      "quote": "The Subsidiary Company will be setting up State-of-the-Art Advanced Heterogeneous Packaging and 3D Packaging OSAT (Outsourced Semiconductor Assembly and Testing), with a focus on AI, HighPerformance Computing (HPC), Networking, and Data Center Applications."
+     }
+    ],
+    "watch": "Nothing is built, no technology partner, customers or funding are disclosed, and the proposed investment dwarfs the company's balance sheet."
+   },
+   {
+    "name": "Airbus uncrewed aerial systems partnership",
+    "kind": "partnership",
+    "what": "In December 2026 the company signed a teaming agreement with Aerovel, Airbus Helicopters and Airbus India. Under it, Paras will be the exclusive partner for Airbus's drone and UAS portfolio for India's Ministry of Defence and Ministry of Home Affairs. The scope covers manufacturing and integrating the Flexrotor, Capa X, Aliaca, VSR700 and U145 in India. This opens complete military UAS platforms to a company that has so far supplied drone cameras and components.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-12-03",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, order or volume is stated for the teaming agreement.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "PARAS will act as the exclusive partner for the Airbus' Unmanned Aerial Systems (“UAS”) / Drones portfolio for the requirements of India's Ministry of Defence (\"MoD\") and Ministry of Home Affairs (\"MHA\")."
+     }
+    ],
+    "watch": "Revenue depends on Indian government procurement decisions that have not yet been made."
+   },
+   {
+    "name": "Air-to-air refuelling systems (Northstar agreement)",
+    "kind": "partnership",
+    "what": "In April 2026 the company signed an agreement with Bandak Aviation (Northstar), USA. Under it, Paras will supply and support Northstar air-to-air refuelling systems and associated services to the Indian Armed Forces. This is a product category the company did not previously offer.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2026-04-15",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value or order is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "has signed an Agreement with Bandak Aviation Inc. DBA Northstar, USA(“NORTHSTAR”) to supply and support Northstar products such as air-to-air refueling systems & accessories along with associated services for Indian Armed Forces."
+     }
+    ],
+    "watch": "No order has been disclosed, and the arrangement appears to be supply and support of a foreign product rather than manufacturing."
+   },
+   {
+    "name": "Hydrogen-powered drones (Paras Heven Advanced Drones)",
+    "kind": "product",
+    "what": "Paras Heven Advanced Drones is a 51%-owned subsidiary with Heven Drones of Israel. It offers what the company calls India's first ready-to-fly hydrogen-powered drones, with over 12 hours of flight time and payloads over 22 kg. No sales are stated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "India’s first ready-to-fly hydrogen-powered drones"
+     },
+     {
+      "doc": "R1",
+      "quote": "Developed in collaboration with Heven Drones, Israel, with high indigenous content"
+     }
+    ],
+    "watch": "There are no disclosed customers or orders."
+   },
+   {
+    "name": "Avionics (Paras Avionics, Saras MK II avionic suite)",
+    "kind": "business_line",
+    "what": "The company supplies a complete glass cockpit and avionic suite for the Saras MK II aircraft and has delivered two shipsets. In February 2026 it incorporated the 70%-owned Paras Avionics to design, make, test and overhaul avionics for military and aerospace platforms.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Paras Avionics was incorporated on 2026-02-20",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Delivered two shipsets and is working closely with the customer towards project completion"
+     }
+    ],
+    "watch": "The business depends on a single aircraft programme, and the new subsidiary has no stated orders."
+   },
+   {
+    "name": "Quantum communication and sensing (Quantico)",
+    "kind": "technology",
+    "what": "Quantico is a wholly owned subsidiary developing quantum communication and quantum sensing technologies. During the year it expanded collaborations with research institutions and academia.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures.",
+    "earnings_effect": "This is an investment phase. No figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Through Quantico, we have strengthened our capabilities in quantum sensing and quantum communication."
+     }
+    ],
+    "watch": "The work is still at the research stage, with no product or customer stated."
+   },
+   {
+    "name": "Commercial MRI magnet system",
+    "kind": "technology",
+    "what": "In November 2025 the company signed an MoU with the Inter-University Accelerator Centre to develop a commercial-grade superconducting MRI magnet system for manufacture in India. This would be a medical, non-defence market for the company.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2025-11-24",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an MoU exists; no figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "PARAS and IUAC will combine their respective capabilities in order to develop commercial- grade MRI magnet system for indigenous manufacturing in the country"
+     }
+    ],
+    "watch": "There is only an MoU, with no development milestones, investment or customers disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-09",
+    "what": "Development of a high-precision optical system for air defence applications",
+    "customer": "DRDO, Ministry of Defence",
+    "value_cr": 80.28,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "has received an order from DRDO, Ministry of Defence valued at approximately Rs. 80.28 Cr. (Incl. of Taxes) for Development of High Precision Optical System for Air Defence Applications."
+   },
+   {
+    "date": "2025-11-17",
+    "what": "Supply of two optronic periscopes for submarines",
+    "customer": "IRDE-DRDO, Ministry of Defence",
+    "value_cr": 71.68,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has received an order from IRDE-DRDO, Ministry of Defence, Government of India valued at approximately Rs. 71.68 crores (incl GST) for supply of two Optronic Periscopes for submarine application."
+   },
+   {
+    "date": "2026-06-02",
+    "what": "Supply of electro-optics",
+    "customer": "Bharat Electronics Limited",
+    "value_cr": 52.82,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "has received an order from Bharat Electronics Limited valued at approximately Rs. 52.82 Cr. (Incl. of Taxes) for supply of Electro-Optics."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "Portable counter-drone systems",
+    "customer": "Ministry of Defence",
+    "value_cr": 35.68,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "has received an order from Ministry of Defence, Government of India valued at approximately Rs. 35.68 Crores (Incl GST) for Portable Counter-Drone Systems (PCDS) (Anti-Drone)."
+   },
+   {
+    "date": "2026-09-28",
+    "what": "Lead system integrator and optics/opto-mechanical unit for a space-borne hyperspectral mission",
+    "customer": "DRDO, Ministry of Defence",
+    "value_cr": 26.59,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "has received an order from the Defence Research and Development Organisation (DRDO), Ministry of Defence, valued at approximately Rs.26.59 crore (including taxes)"
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Development of Ku/C-band satellite communication phased-array antennas for airborne use",
+    "customer": "DRDO, Ministry of Defence",
+    "value_cr": 7.72,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "we have received an order from DRDO, Ministry of Defence valued at approximately Rs. 7.72 Cr. (Incl. of Taxes) for Development of Ku/C-Band Satellite Communication Phased Array Antennas for Airborne Applications."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Anti-drone RF jammers (to subsidiary Paras Anti-Drone)",
+    "customer": "Ministry of Defence",
+    "value_cr": 3.95,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "has received an order from Ministry of Defence, Government of India valued at approximately Rs. 3.95 crores (incl GST) for Anti-Drone Systems such as Radio Frequency (RF) Jammers."
+   }
+  ],
+  "order_book": {
+   "value_cr": 986,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "We closed the year with an order book of ₹986 crore, providing visibility for future growth."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-03",
+    "kind": "partnership",
+    "with": "Aerovel Corporation, Airbus Helicopters and Airbus India",
+    "what": "A teaming agreement making Paras the exclusive Indian partner for Airbus's UAS portfolio for the Ministry of Defence and Ministry of Home Affairs",
+    "opens": "Manufacturing and integration of complete military drones and UAS",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "PARAS will act as the exclusive partner for the Airbus' Unmanned Aerial Systems (“UAS”) / Drones portfolio for the requirements of India's Ministry of Defence (\"MoD\") and Ministry of Home Affairs (\"MHA\")."
+   },
+   {
+    "date": "2026-07-22",
+    "kind": "mou",
+    "with": "MP State Electronics Development Corporation (through Paras Semiconductors)",
+    "what": "An MoU for a greenfield advanced IC packaging OSAT facility in Madhya Pradesh",
+    "opens": "Semiconductor assembly and test",
+    "value_cr": 6200,
+    "doc": "F030",
+    "quote": "Paras Semiconductors will set up a greenfield advanced IC packaging OSAT facility in Indore-Ujjain, Madhya Pradesh, with a proposed investment of approx. Rs. 6,200 Crores."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "licence",
+    "with": "Tandem Defense LLC (Powerus)",
+    "what": "An exclusive India IP licence for the Guardian-1 interceptor counter-drone technology",
+    "opens": "Manufacture of interceptor drones for counter-drone use",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Through the agreement, Powerus grants Paras an exclusive license to use the Licensed IP within India for the purpose of manufacturing and commercializing Products in India."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "partnership",
+    "with": "Bandak Aviation Inc. DBA Northstar, USA",
+    "what": "Supply and support of air-to-air refuelling systems to the Indian Armed Forces",
+    "opens": "Aerial refuelling products",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "has signed an Agreement with Bandak Aviation Inc. DBA Northstar, USA(“NORTHSTAR”) to supply and support Northstar products such as air-to-air refueling systems & accessories along with associated services for Indian Armed Forces."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "mou",
+    "with": "Complus Systems and JV Micronics",
+    "what": "A consortium, led by Paras, for anechoic and semi-anechoic chambers in India and abroad",
+    "opens": "A larger turnkey EM test-chamber offering, including export markets",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "PARAS will serve as the consortium leader, overseeing the design, development, manufacturing, and installation of the Chambers, along with the associated Filters and Engineered Points of Entry."
+   },
+   {
+    "date": "2026-03-04",
+    "kind": "mou",
+    "with": "Green Optics Co., Ltd., South Korea",
+    "what": "A framework for joint development, manufacturing and business development of space and defence optics",
+    "opens": "Optics partnerships and regional markets",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Paras Defence & Green Optics are intending to establish a framework for Joint Development, Manufacturing, Business Development in respective Regions, of Optics & Optical Systems for Space and Defence Applications."
+   },
+   {
+    "date": "2026-02-19",
+    "kind": "acquisition",
+    "with": "Himanshi Thermal Solutions Private Limited (from DefSpace Technologies)",
+    "what": "Acquisition of a 49% stake, making it an associate",
+    "opens": "Thermal solutions capability",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Consequent to the above, Himanshi Thermal has become an Associate Company of PARAS, as per the provisions of Companies Act, 2013."
+   },
+   {
+    "date": "2025-11-26",
+    "kind": "licence",
+    "with": "DRDO, Ministry of Defence",
+    "what": "Transfer of technology for the Driver Night Sight for the T-90 tank",
+    "opens": "Production of night sights for armoured vehicles",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "a Licensing Agreement for Transfer of Technology of Driver Night Sight (DNS) for T-90 Tank has been signed between Defence Research & Development Organisation (DRDO), Ministry of Defence, Government of India and Paras Defence and Space Technologies Limited (PARAS)."
+   },
+   {
+    "date": "2025-11-24",
+    "kind": "mou",
+    "with": "Inter-University Accelerator Centre (UGC, Ministry of Education)",
+    "what": "Joint development of a commercial-grade MRI magnet system",
+    "opens": "Medical superconducting magnets",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "PARAS and IUAC will combine their respective capabilities in order to develop commercial- grade MRI magnet system for indigenous manufacturing in the country"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Nearly three-fourths of India's defence modernisation budget is allocated to domestic procurement.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "the continued allocation of nearly three-fourths of the country’s modernisation budget towards domestic procurement provides greater visibility for indigenous defence manufacturers."
+   },
+   {
+    "condition": "A ₹1 lakh crore Research, Development and Innovation scheme offers low- or nil-interest financing for high-risk technologies.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During the year, the launch of the Research, Development and Innovation (RDI) Scheme, with a corpus of ₹1 lakh crore over six years, is expected to encourage long-term investment in high-risk, high-impact technologies through low or nil-interest financing."
+   },
+   {
+    "condition": "A ₹400 crore Defence Testing Infrastructure Scheme will expand domestic testing capacity.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the Defence Testing Infrastructure Scheme, with an outlay of ₹400 crore, aims to expand domestic testing capabilities and reduce dependence on overseas certification facilities."
+   }
+  ],
+  "summary": "The documents provided are the FY2025-26 annual report and the year's exchange filings; there were no call transcripts. The most substantial new business already in the numbers is anti-drone. The 55%-owned Paras Anti-Drone had FY26 turnover of ₹41.81 crore, about 9% of consolidated revenue of ₹476.57 crore, and makes up 10% of the ₹986 crore order book. Its prospects are strengthened by Ministry of Defence counter-drone orders and an exclusive Indian licence for the Guardian-1 interceptor. A second sizeable item is the company's ₹293 crore share of L&T's CIWS electro-optics order, routed through the 30%-owned associate Controp-Paras over FY25-FY29. That is worth roughly ₹59 crore a year, near 10% of trailing sales of ₹556 crore, but it runs through a loss-making associate to which Paras proposes to lend and give guarantees. Several newer bets are at the announced or developing stage with no revenue: high-power laser air defence, an Airbus UAS teaming agreement, Northstar aerial refuelling, hydrogen drones, avionics, quantum technology and an MRI magnet MoU. The largest of these is a ₹6,200 crore proposed semiconductor OSAT plant under an MoU, about 11 times trailing sales, with no funding plan disclosed. The core optics and defence-engineering business is growing (latest quarter sales +42.5%), helped by domestic-procurement policy. How much the new ventures can add to earnings is unproven, and the OSAT plan carries the most financing risk.",
+  "nothing_new_because": null
+ }
+}

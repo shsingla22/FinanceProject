@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## NAZARA — Nazara Technologies Ltd.
 
@@ -10,17 +10,16 @@
 |---|---|---|---|---|
 | **Chief Executive Officer (CEO) and Key Managerial Personnel (KMP)** | Nitish Mittersain (moved to another role in the company or group; last day 2026-09-15) | Raymond Albaladejo Stauffer (group company; from 2026-09-16) | effective | 2026-08-03 |
 | **Managing Director** | Nitish Mittersain (moved to another role in the company or group; last day 2026-10-12) | — not named | seat vacant — no successor named | 2026-10-12 |
-| **Chairman & Managing Director** | Vikash Mittersain (moved to another role in the company or group; last day 2026-05-31) | Nitish Mittersain (internal; from 2026-06-01) | effective | 2026-05-12 |
+| **Chairman & Managing Director** | Vikash Mittersain (moved to another role in the company or group; last day 2026-05-31) | Nitish Mittersain (promoter family; from 2026-06-01) | effective | 2026-05-12 |
 
-- **Why Nitish Mittersain is leaving, in the filing's words:** “I believe this is the right time to strengthen its leadership structure with a dedicated CEO who brings deep international operating experience to lead day -to-day execution across the Group.” Stays on as: Managing Director and KMP (until re-designated Founder and Non-Executive Director from close of business 2026-10-12).
+- **Why Nitish Mittersain is leaving, in the filing's words:** “I believe this is the right time to strengthen its leadership structure with a dedicated CEO who brings deep international operating experience to lead day-to-day execution across the Group.” Stays on as: Managing Director and KMP (later re-designated Founder and Non-Executive Director from close of business 2026-10-12).
 - In the documents: “Accordingly, the Board of Directors of the Company, by way of a resolution passed through circulation today, i.e., September 16, 2026, has determined and recorded September 16, 2026 as the effective date of appointment of Mr. Raymond Albaladejo Stauffer as the CEO and KMP of the Company.” — [2026-08-03 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_03082026215838_OutcomeofBoardMeeting.pdf) · [2026-08-03 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_03082026221421_PRIntimation.pdf) · [2026-08-03 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_03082026221836_Investorpresentation.pdf) · +1 more
-- **Why Nitish Mittersain is leaving, in the filing's words:** “enabling the professional leadership team to lead the Company’s next phase  while he continues to provide strategic guidance to the Board” Stays on as: Founder and Non-Executive Director.
-- In the documents: “The Board has approved re -designation of Mr. Nitish Mittersain from Managing Director to Founder and Non -Executive Director effective from close of the business hours on October 12, 2026, subject to the approval of the shareholders of the Company and such other approvals as may be required under applicable laws.” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +1 more
-  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
-- **Why Vikash Mittersain is leaving, in the filing's words:** “This transition reflect s the Company’s continued evolution  as an  institutionalized  global gaming platform .” Stays on as: Founding Chairman, Non-Executive Non-Independent Director.
-- In the documents: “Based on the recommendation of the Nomination, Remuneration and Compensation Committee, Audit Committee and subject to the approval of the Members of the Company, the re-designation of Mr. Vikash Mittersain (DIN: 00156740) , Chairman & Managing Director as ‘Founding Chairman ’ in the category of Non-Executive Non -Independent Director of the Company with effect from June 01, 2026 .” — [2026-05-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12052026193139_BMOutcomeFinal2.pdf) · [2026-05-12 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194507_Investor_presentation.pdf) · [2026-05-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194850_BMOutcomeFinal2.pdf) · +1 more
+- **Why Nitish Mittersain is leaving, in the filing's words:** “As part of the Company's leadership transition, Mr. Nitish Mittersain will transition from his executive responsibilities as Managing Director to Founder and Non-Executive Director, enabling the professional leadership team to lead the Company's next phase” Stays on as: Founder and Non-Executive Non-Independent Director (subject to shareholder approval).
+- In the documents: “The Board has approved re-designation of Mr. Nitish Mittersain from Managing Director to Founder and Non-Executive Director effective from close of the business hours on October 12, 2026, subject to the approval of the shareholders of the Company and such other approvals as may be required under applicable laws.” — [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +1 more
+- **Why Vikash Mittersain is leaving, in the filing's words:** “This transition reflects the Company's continued evolution as an institutionalized global gaming platform.” Stays on as: Founding Chairman, Non-Executive Non-Independent Director.
+- In the documents: “The change in title of Mr. Nitish Mittersain (DIN: 02347434) from 'Joint Managing Director and Chief Executive Officer' to 'Managing Director and Chief Executive Officer' with effect from June 01, 2026, consequent to the aforesaid re-designation of Mr. Vikash Mittersain.” — [2026-05-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12052026193139_BMOutcomeFinal2.pdf) · [2026-05-12 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194507_Investor_presentation.pdf) · [2026-05-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12052026194850_BMOutcomeFinal2.pdf) · +1 more
 
-*All 25 filing(s) read for the seats:* [2026-10-26 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_26102026193838_PRIntimationF.pdf) · [2026-10-26 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_26102026194240_InvestorpresentationF.pdf) · [2026-10-13 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/NAZARA_ROID_100344_KMP_Doc.zip) · [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +19 more
+*All 24 filing(s) read for the seats:* [2026-10-26 Press Release](https://nsearchives.nseindia.com/corporate/NAZARA_26102026193838_PRIntimationF.pdf) · [2026-10-26 Updates](https://nsearchives.nseindia.com/corporate/NAZARA_26102026194240_InvestorpresentationF.pdf) · [2026-10-13 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/NAZARA_ROID_100344_KMP_Doc.zip) · [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/NAZARA_12102026181527_BMOutcomeFinal.pdf) · [2026-10-12 Change in Director(s)](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182312_BMOutcomeFinal.pdf) · [2026-10-12 Resignation](https://nsearchives.nseindia.com/corporate/NAZARA_12102026182751_BMOutcomeFinal.pdf) · +18 more
 
 ### 2. Financials — the last three years
 
@@ -28,8 +27,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 1,138 | 1,624 | 1,829 |
 | Sales growth (%) | 4.3 | 42.7 | 12.6 |
-| Operating profit (₹ cr) | 99.0 | 115 | -29.0 |
-| Operating profit margin (%) | 8.7 | 7.1 | -1.6 |
+| Operating profit (₹ cr) | 99.0 | 115 | -28.0 |
+| Operating profit margin (%) | 8.7 | 7.1 | -1.5 |
 | PAT (₹ cr) | 75.0 | 51.0 | 82.0 |
 | PAT growth (%) | 23.0 | -32.0 | 60.8 |
 | PAT margin (%) | 6.6 | 3.1 | 4.5 |
@@ -44,8 +43,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NAZARA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹270.40 on 2026-05-11 (the close before) → ₹381.25 on 2026-11-26: **+41.0%**; Nifty 500 +5.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Nitish Mittersain** — Chief Executive Officer (CEO) and Key Managerial Personnel (KMP), in the seat since at least FY2021 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
@@ -55,9 +52,9 @@ The company's results over the part of the tenure the reports on file cover:
 | Mar 2020 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 247 | 1,829 | +39.6% a year over 6 years |
-| Operating profit (₹ cr) | -7.0 | -29.0 | — |
+| Operating profit (₹ cr) | -7.0 | -28.0 | — |
 | PAT (₹ cr) | -27.0 | 82.0 | loss to profit |
-| Operating profit margin (%) | -2.8 | -1.6 | +1.2 pts |
+| Operating profit margin (%) | -2.8 | -1.5 | +1.3 pts |
 | ROCE (%) | 2.0 | — | — |
 | ROE (%) | -5.3 | 2.4 | +7.7 pts |
 | Borrowings (₹ cr) | 8.0 | 215 | +207 |
@@ -73,9 +70,9 @@ The company's results over the part of the tenure the reports on file cover:
 | Mar 2020 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 247 | 1,829 | +39.6% a year over 6 years |
-| Operating profit (₹ cr) | -7.0 | -29.0 | — |
+| Operating profit (₹ cr) | -7.0 | -28.0 | — |
 | PAT (₹ cr) | -27.0 | 82.0 | loss to profit |
-| Operating profit margin (%) | -2.8 | -1.6 | +1.2 pts |
+| Operating profit margin (%) | -2.8 | -1.5 | +1.3 pts |
 | ROCE (%) | 2.0 | — | — |
 | ROE (%) | -5.3 | 2.4 | +7.7 pts |
 | Borrowings (₹ cr) | 8.0 | 215 | +207 |
@@ -84,16 +81,16 @@ The company's results over the part of the tenure the reports on file cover:
 
 **Raymond Albaladejo Stauffer** — Chief Executive Officer (CEO) and Key Managerial Personnel (KMP). from: group company.
 
-The filing's own profile: “He brings deep experience in AI-enabled game development, product operations, user acquisition, monetisation and capital-efficient global growth.”
+The filing's own profile: “He brings deep experience in AI-enabled game development, product operations, user acquisition, monetisation and capital-efficient global growth. As CEO, Raymond will lead Nazara Group's day-to-day operations, integration, portfolio performance and shared operating capabilities across product, data, artificial intelligence, user acquisition and monetisation.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Founder and CEO | Bluetile and BestPlay | — | — |
+| Founder & CEO | Bluetile Games and BestPlay Systems | — | 2026 |
 | Trust & Safety Team Lead | Google | — | — |
 
-**Nitish Mittersain** — Chairman & Managing Director. from: internal; experience: over 27 years.
+**Nitish Mittersain** — Chairman & Managing Director. from: promoter family; experience: over 27 years of experience in gaming and interactive entertainment.
 
-The filing's own profile: “Mr. Nitish Mittersain (DIN: 02347434) founded Nazara Technologies in 1999 and has over 27 years of experience in gaming and interactive entertainment.”
+The filing's own profile: “Mr. Nitish Mittersain (DIN: 02347434) founded Nazara Technologies in 1999 and has over 27 years of experience in gaming and interactive entertainment. Under his leadership, Nazara evolved into a diversified, multi-geography and multi-IP gaming business and, in 2021, became India's first publicly listed gaming company.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

@@ -1,0 +1,640 @@
+{
+ "symbol": "CIEINDIA",
+ "stamp": "0d5de1eb9f828cc98beffb7d24469fe0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:40:19",
+ "usage": {
+  "input": 112283,
+  "output": 15188,
+  "seconds": 123
+ },
+ "cost_usd": 0.752892,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10259.0,
+   "sales_prev_ttm_cr": 9124.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2633.0,
+   "sales_growth_latest_quarter": 0.1100337268128162,
+   "opm_pct": 14.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 460
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106828499",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711820",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642012",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601577",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542701",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824995",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707159",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459401",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459404",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106501328",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106501333",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Outcome of Board Meeting — CIE Automotive India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106540460",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction at Source(TDS)/ Withholding tax on Dividend'.",
+    "doc_id": "106582582",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — CIE Automotive India Limited has submitted to the Exchange, the financial results for the quarter ended March 31, 2026.",
+    "doc_id": "106598377",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Amalgamation/Merger — Amalgamation/Merger of CIE Aluminium Casting India Limited (the wholly owned subsidiary of the Company) with the Company.",
+    "doc_id": "106598397",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Acquisition — Update on Acquisition of Shares",
+    "doc_id": "106625495",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Transcript of 27th Annual General Meeting held on Wednesday, 29th April, 2026'.",
+    "doc_id": "106642012",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates - Subsidiary Updates - Sale of 27.89% stake in Ojaha Renewables Private Limited (ORPL) byCIE Hosur Limited (a Wholly Owned Subsidiary Company).",
+    "doc_id": "106675808",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — CIE Automotive India Limited has submitted to the Exchange, Unaudited Financial Results (Standalone and Consolidated) of the Company for the Quarter and Half Year Ended on 30th June, 2026 along-with Limited Review Reports.",
+    "doc_id": "106707046",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Cessation — Cessation of Mr Rajendra Vadlapudi as Chief Executive Officer Iron Casting Division of the company w.e.f. July 23, 2026.",
+    "doc_id": "106707095",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106707125",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Acquisition — Intimation of further investment in CIE Hosur Limited, a Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106769994",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Amalgamation/Merger — Update on the Merger of CIE Aluminium Casting India Limited (Wholly Owned Subsidiary of the Company) with the Company",
+    "doc_id": "106793333",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates- Intimation under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 - Dispatch of Notices to shareholders and creditors",
+    "doc_id": "106811726",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — CIE Automotive India Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) of the Company for the Quarter and Nine Month Ended on 30th September, 2026 along-with Limited Review Reports.",
+    "doc_id": "106824978",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CIE Automotive India makes forged, cast, stamped, machined and composite auto components (forgings, iron castings, aluminium castings, stampings, gears, composites and magnets) for vehicle makers in India, Europe and Mexico. Plants in India gave about 65% of sales in CY25 and Europe plus Mexico about 35%. In 9M CY26 India was ₹5,075 crore and Europe ₹2,568 crore of ₹7,643 crore consolidated sales. India sales in CY25 split into light vehicles 53%, two- and three-wheelers 23%, tractors 13% and heavy trucks 11%. The European business is about 80% forgings and more than half light vehicles.",
+  "new": [
+   {
+    "name": "Machined iron-casting export programme for a US customer",
+    "kind": "order",
+    "what": "The iron foundry vertical won a large machined-casting export programme for an American customer. Management says it is worth about ₹200 crore of new turnover a year. Supply started in mid-October 2026, about six months late because of a delay on the customer's side, and no revenue had been booked by Q3. Once ramp-up finishes by mid-2027 the Urse foundry will be fully booked, and a new foundry expansion is being planned.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SOP was originally guided for June 2026; supply began mid-October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 200,
+     "capex_cr": null,
+     "target": "around INR2,000 million per year of new turnover",
+     "market": null
+    },
+    "numbers_note": "INR2,000 million = ₹200 crore a year at full run-rate, as stated by management. This is not a contract value.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹200 crore a year against trailing sales of ₹10,259 crore is about 1.9%, and a smaller share of a larger future sales base. Management says it is 'in line for some more' export orders, but it gives no figure for them.",
+    "earnings_effect": "Not stated. Management only says the foundry will be full, which triggers new foundry capex.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So this will give us around INR2,000 million per year of new turnover that will fulfill our capacities in the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "The order and delivery started finally mid of October."
+     },
+     {
+      "doc": "T1",
+      "quote": "And with this new project, we will have our foundry fully booked for next year."
+     }
+    ],
+    "watch": "The programme already slipped six months, and its US export volumes depend on the customer's schedules and on tariffs."
+   },
+   {
+    "name": "Aluminium diversification into four-wheeler HPDC parts",
+    "kind": "business_line",
+    "what": "The aluminium vertical depends mainly on Bajaj two-wheelers. It is exiting loss-making products and moving into four-wheeler high-pressure die-cast and higher-tonnage parts. It already has a small four-wheeler aluminium business and says this will need new lines. Production of the bigger components was expected to start in Q3–Q4 CY26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment phase announced February 2026; four-wheeler HPDC diversification restated in October 2026",
+    "numbers": {
+     "revenue_cr": 62.5,
+     "revenue_period": "current run-rate as of July 2026 (stated as a range of ₹50–75 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we want to expand a lot",
+     "market": null
+    },
+    "numbers_note": "Management gave INR500–750 million (₹50–75 crore). The midpoint of ₹62.5 crore is shown only to fill the field; the stated figure is the range.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Today it is ₹50–75 crore, about 0.5–0.7% of ₹10,259 crore sales. Management gives no target, order value or capacity figure to size how far it can grow.",
+    "earnings_effect": "The vertical is in an investment phase. The portfolio restructuring is exiting loss-making products, which management presents as margin-protective. No margin is stated for the new business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Aluminum division is planning to diversify into 4-wheeler HPDC parts, and this will require new lines."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have a very small business in four-wheelers and aluminum that right now would be in the range of INR500 million to INR750 million, which we have already started doing, but we want to expand a lot."
+     },
+     {
+      "doc": "T5",
+      "quote": "I mean, we are now in the investment phase, and we expect to start production during calendar year '26."
+     }
+    ],
+    "watch": "The aluminium portfolio clean-up will continue to depress growth until at least mid-2027, and four-wheeler wins are not quantified."
+   },
+   {
+    "name": "EV components in gears, composites and aluminium forgings",
+    "kind": "product",
+    "what": "In India the gears and composites verticals have won EV-related orders. In Europe the forgings units are entering aluminium forgings and gears for EVs. About 10–12% of new orders are for EVs. Management says EV parts carry less value per vehicle than the crankshafts they replace.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "About 10% of CY25 India new orders were for EVs; still about 11–12% in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only percentages of new orders are given, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 10–12% of yearly new orders of roughly ₹870–970 crore in India points to about ₹90–110 crore a year of EV order intake. No revenue, capacity or target is stated to size it three years out.",
+    "earnings_effect": "Management says EV parts bring lower turnover per part than crankshafts. It states no margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Gears and Composites have exciting orders in the EV space."
+     },
+     {
+      "doc": "T4",
+      "quote": "We had almost INR3.5 billion turnover per year new orders and approximately 11% for EV sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we are playing importantly and approximately 10%, 12% of the new orders that we have got in this year are for EVs in Europe also."
+     }
+    ],
+    "watch": "EV programmes have disappointed before: Legazpi's EV bet and Metalcastello's US EV programmes delivered only a fraction of expected volumes."
+   },
+   {
+    "name": "Shift to organic growth: India capacity build-out at about 8% of sales",
+    "kind": "capacity",
+    "what": "Management says it has not found acquisitions at reasonable valuations and will now grow organically. India capex in CY26 is almost double CY25, and CY27 will be similar. The projects are:\n- two new forging presses at Chakan and one in Bengaluru;\n- a press transferred from Mexico to Hosur;\n- a new 4,000 sqm gear plant;\n- composites expansion;\n- a robotic stamping line at Kanhe;\n- a new foundry needed by 2028;\n- two greenfields under negotiation.\nThe company also put ₹120.76 crore of fresh equity into CIE Hosur.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Stepped up during CY26; the organic-only stance was stated in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Now we can think about 8% of sales, something like that.",
+     "market": null
+    },
+    "numbers_note": "In April 2026 management indicated India capex of INR4–5 billion (₹400–500 crore) for CY26. In October it said capex would be almost double CY25. CY25 consolidated capex was ₹380 crore, of which ₹230 crore was growth capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management ties the capacity to booked orders but gives no revenue figure for it.",
+    "earnings_effect": "Management says the return on investment is not negotiable. No impact on margins or depreciation is stated. The cash is no longer reserved for M&A, and no buyback is planned.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In CY26, the overall capex in India will be almost double of last year."
+     },
+     {
+      "doc": "T4",
+      "quote": "we can talk about this INR4 billion to INR5 billion, that would be the capex that we can be expecting in India in this calendar year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I mean the press is already being dismantled and we will receive it in the Q1 of 2027."
+     }
+    ],
+    "watch": "India growth has lagged market growth in several quarters, and projects have slipped in the past (Hosur fill-up, the US programme)."
+   },
+   {
+    "name": "Supplying European customers from India",
+    "kind": "geography",
+    "what": "European carmakers are auditing and asking for quotes from CIE India's plants in forgings, machining, gears and castings. They want to localise supply in India, helped by the EU–India free-trade agreement. CIE offers Indian cost backed by European proximity. Exports were about 13–14% of India sales in CY25, of which direct exports were about 11%, mostly to Europe.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from February 2026; management said no tangible impact in CY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or target is given. Management expects the shift to play out over two to five years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "There is a clear situation now and a clear interest from most of our customers here in Europe to localize the production in India."
+     },
+     {
+      "doc": "T4",
+      "quote": "So it's not going to happen in this calendar year, for example."
+     }
+    ],
+    "watch": "These are quotes and audits so far, with no stated orders."
+   },
+   {
+    "name": "Two-wheeler crankshafts and fuel rails at Bill Forge",
+    "kind": "product",
+    "what": "The Bengaluru forgings operation is developing two products:\n- low-pressure fabricated fuel rails for petrol and CNG vehicles;\n- large fully finished precision driveline forgings.\nIt is also ramping a two-wheeler crankshaft project that management is 'very excited' about.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in February and April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "we are developing low-pressure fabricated fuel rails for petrol and CNG vehicles as well as large fully finished precision forgings for vehicle drivelines."
+     },
+     {
+      "doc": "T4",
+      "quote": "where we are seeing a whole lot of growth, especially, we are very excited about the 2-wheeler crankshaft project."
+     }
+    ],
+    "watch": "No figures are given, and Bill Forge's four-wheeler business is held back by weak Stellantis volumes."
+   },
+   {
+    "name": "Chinese carmakers producing in Europe as future customers",
+    "kind": "customer_class",
+    "what": "Chinese OEMs are about 10% of European registrations but build their cars in China. CIE says it is quoting to them and will supply them if they localise production in Europe. There is no demand yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed in April and July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Chinese cars are around 10% of European registrations (T2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing is ordered. It depends on Chinese OEMs building plants in Europe.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have been quoting and we are working with them."
+     },
+     {
+      "doc": "T2",
+      "quote": "Till now there is no demand yet because all the products are coming from China."
+     }
+    ],
+    "watch": "It may never materialise if Chinese OEMs keep importing, or if they keep their own supply chains."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-22",
+    "what": "New orders won in India across all verticals, January–September 2026 (annual turnover)",
+    "customer": null,
+    "value_cr": 970,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "INR9.7 billion of new orders in all the verticals in India, and approximately INR3 billion in Europe."
+   },
+   {
+    "date": "2026-02-20",
+    "what": "New business won in India in CY25 (annual turnover); about 10% for EVs",
+    "customer": null,
+    "value_cr": 870,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "we got new businesses for a value of INR8.7 billion per year, in India and around INR2.1 billion per year in Europe."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "New orders won in Europe, January–September 2026 (annual turnover)",
+    "customer": null,
+    "value_cr": 300,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "INR9.7 billion of new orders in all the verticals in India, and approximately INR3 billion in Europe."
+   },
+   {
+    "date": "2026-02-20",
+    "what": "New business won in Europe in CY25 (annual turnover)",
+    "customer": null,
+    "value_cr": 210,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "we got new businesses for a value of INR8.7 billion per year, in India and around INR2.1 billion per year in Europe."
+   },
+   {
+    "date": null,
+    "what": "Machined iron-casting export programme, about ₹200 crore a year at full run-rate; supply began mid-October 2026",
+    "customer": "Unnamed American customer",
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So this will give us around INR2,000 million per year of new turnover that will fulfill our capacities in the country."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Bill Forge Mexico contract renegotiated: lower volumes over a longer duration. Mexico sales are about 20% lower year on year.",
+    "customer": "GKN (acquired by American Axle)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So the volumes has been reduced, but we extended the length of the duration of the contract."
+   }
+  ],
+  "order_book": {
+   "value_cr": 970,
+   "as_of": "January–September 2026 new order intake in India (annual turnover). The company states order intake, not a backlog; Europe added about ₹300 crore.",
+   "doc": "T1",
+   "quote": "INR9.7 billion of new orders in all the verticals in India, and approximately INR3 billion in Europe."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-14",
+    "kind": "acquisition",
+    "with": "AMP Energy C&I Thirty Two Private Limited",
+    "what": "The company subscribed to about 40% of the equity in two tranches of ₹1.31 crore each, so the company became an associate.",
+    "opens": "The filing excerpt does not state the purpose. A similar associate (Ojaha) was taken to procure green energy from captive solar plants. This opens no new business.",
+    "value_cr": 2.63,
+    "doc": "F002",
+    "quote": "Thus, Amp Energy has become an Associate of the Company w.e.f. 2 nd December, 2025."
+   },
+   {
+    "date": "2026-01-14",
+    "kind": "acquisition",
+    "with": "AMPIN Energy C&I Thirty One Private Limited (via subsidiary CIE Aluminium Casting India)",
+    "what": "About 40% stake taken in two tranches of ₹0.875 crore each.",
+    "opens": "The purpose is not stated in the excerpt. It appears to be a captive power associate and opens no new business.",
+    "value_cr": 1.75,
+    "doc": "F004",
+    "quote": "With this the proposed investment pursuant to the SSSHA is completed."
+   },
+   {
+    "date": "2026-05-15",
+    "kind": "acquisition",
+    "with": "Suryadeep GJ3 Project Private Limited",
+    "what": "26.09% stake for ₹0.48 crore; the company became an associate.",
+    "opens": "The purpose is not stated in the excerpt. It opens no new business.",
+    "value_cr": 0.48,
+    "doc": "F009",
+    "quote": "Thus, Suryadeep has become an Associate of the Company w.e.f. 15th May, 2026."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "acquisition",
+    "with": "CIE Aluminium Casting India Limited (wholly owned subsidiary)",
+    "what": "Merger of the aluminium subsidiary into the parent. NCLT Mumbai has allowed the scheme application and notices have been sent.",
+    "opens": "Internal simplification only; it opens nothing new.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "has allowed the Company application no. CA(CAA)-115/MB/2026 in connection with the aforesaid Scheme of Merger, with the directions set out in the said Order."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw-material, energy and consumables inflation linked to the West Asia conflict is squeezing India margins. India EBITDA margin was 16.3% in Q3 CY26 against 17.3% a year earlier. Pass-through of non-raw-material costs is still being negotiated.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The margin drop is due to price pressures generated by the conflict in West Asia, mainly in raw material, energy and consumables."
+   },
+   {
+    "condition": "The boost to Indian vehicle demand from the September 2025 GST cuts is fading. Tractors have already slowed.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect a relative slowing down in market growth over the next few quarters as the effect of GST cuts diminish."
+   },
+   {
+    "condition": "The European car market is stagnant, with rising Chinese imports and EV share of about 24–25% eroding demand for combustion-engine parts. Europe sales were down about 10% in euro terms.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The European auto market is stagnant, and this is coupled with expanding numbers for Chinese imports, along with increasing penetration of electric vehicles."
+   },
+   {
+    "condition": "A proposed EU quota of 350,000 a year on Chinese hybrid imports would favour European carmakers that CIE supplies. It is not yet implemented.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So the decision on the European Commission forced by the European carmakers is that they will set up a quota limit of the imports of hybrid cars from China and the figure they have set is 350,000 per year."
+   },
+   {
+    "condition": "The EU–India free-trade agreement and the US–India tariff settlement are expected to lift demand for Indian forgings and castings.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Also the free-trade agreement between Europe and India will boost the demand of Indian components, especially in certain technologies like forging and iron casting."
+   }
+  ],
+  "summary": "CIE India is a diversified auto-components maker, and most of what is new is an extension of what it already does rather than a new business. The clearest new item is a machined iron-casting export programme for a US customer worth about ₹200 crore a year. Supply began only in mid-October 2026 after a six-month delay, so it is under 2% of the ₹10,259 crore trailing sales. The other items are a push into four-wheeler aluminium HPDC parts (currently only ₹50–75 crore), EV parts in gears, composites and European forgings (about 10–12% of new orders, at lower value per part), and two-wheeler crankshaft and fuel-rail products. None of these has a revenue figure that would make it large. Since the July call, management has dropped its hope of acquisitions and committed to organic growth, with India capex almost doubling in CY26 and running at about 8% of sales, though it states no margin effect. Against this sit headwinds: West Asia cost inflation that cut India margins by about 1 point, fading GST-led demand in India, and a stagnant, electrifying European market where a key Mexican customer (GKN) cut volumes. Unproven are the ramp-up of the US programme, any orders from European customers sourcing from India or from Chinese carmakers in Europe, and whether the new capacity lifts growth above the market as management has repeatedly promised.",
+  "nothing_new_because": null
+ }
+}

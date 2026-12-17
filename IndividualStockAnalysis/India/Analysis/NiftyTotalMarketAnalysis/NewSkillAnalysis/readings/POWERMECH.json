@@ -1,0 +1,764 @@
+{
+ "symbol": "POWERMECH",
+ "stamp": "d1875efbecec8c4e5e432de3eeb2ff43",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:33",
+ "usage": {
+  "input": 138165,
+  "output": 14567,
+  "seconds": 114
+ },
+ "cost_usd": 0.8440000000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6764.0,
+   "sales_prev_ttm_cr": 5722.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1609.0,
+   "sales_growth_latest_quarter": 0.2996768982229403,
+   "opm_pct": 11.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 676
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863220",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747735",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646495",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539483",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451184",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881329",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859354",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Power Mech Projects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435685",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Appointment of Investor Relations Advisor to the Company'.",
+    "doc_id": "106458434",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106492182",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Awarded BESS order from West Bengal State Electricity Distribution Company Establishing of 1 GWh BESS with additional Greenshoe option for a further 1 GWh Revenues of Rs. 1,563 Cr (Rs. 3,126 Cr including Greenshoe option) \".",
+    "doc_id": "106492297",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Power Mech Projects Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528879",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026 (un-audited financial results)",
+    "doc_id": "106529002",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106538953",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106558345",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation regarding Annulment of Tender and Cancellation of Letter of Award issued to PM Green Private Limited (one of the Wholly Owned Subsidiaries of the Company).'.",
+    "doc_id": "106567667",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576771",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106586161",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Press Release — a press release dated April 10, 2026, titled \"Awarded Rs. 296 Crore Mumbai Monorail Operations & Maintenance Contract\".",
+    "doc_id": "106586187",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106601040",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Power Mech Projects Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632511",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Revised Audited Financial Results '.",
+    "doc_id": "106633472",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106653277",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Appointment — Appointment of Mrs Mrs. Vasundhara Sinha as Non- Executive Independent Director of the company w.e.f. Jun 20, 2026.",
+    "doc_id": "106668749",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106668859",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Retirement — Retirement of Independent Director upon completion of tenure",
+    "doc_id": "106678057",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting",
+    "doc_id": "106733472",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation — Resignation of Mrs as Non- Executive Director of the company w.e.f. August 08, 2026.",
+    "doc_id": "106733486",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Submission of Resignation Letter of Non-Executive and Non-Independent Director'.",
+    "doc_id": "106750965",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Date of 27th Annual General Meeting (AGM), Record date and e-voting, Book closure and other Information'.",
+    "doc_id": "106758088",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Retirement — Retirement of Mr. Vivek Paranjpe as Independent Director upon completion of tenure",
+    "doc_id": "106761830",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of orders/contracts",
+    "doc_id": "106776037",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106798551",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106800631",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106821778",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106849534",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Power Mech Projects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855053",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Power Mech Projects is an Indian engineering services company. Most of its work is for thermal power plants, both building them and running them. It erects and commissions boilers, turbines and balance-of-plant systems, and since late 2025 it also takes full EPC (engineering, procurement and construction) packages. It operates and maintains power plants for utilities and private generators, builds civil infrastructure, and runs two coal mines under long-term mine-developer-operator (MDO) contracts. In Q2 FY27 revenue was ₹1,609 crore, split as follows: Infrastructure Construction ₹582 crore (36.2%), Industrial Services, which is O&M, ₹570 crore (35.4%), Industrial Construction (erection plus EPC) ₹372 crore (23.1%) and MDO ₹85 crore (5.3%). Power was 54% of Q1 FY27 revenue and domestic work 96%.",
+  "new": [
+   {
+    "name": "Coal mine developer-operator (MDO) contracts: KBP mine (CCL) and Tasra mine (SAIL)",
+    "kind": "business_line",
+    "what": "The company develops and runs two coal mines on contracts of about 25 years: KBP for Central Coalfields and Tasra (KTMPL) for SAIL. At Tasra it is also building a coal washery, a coal handling plant and a railway siding. KBP began producing coal in November 2025. Tasra produces at a limited rate until the washery is commissioned, which management targets for January 2027, with trial runs in February. These contracts hold most of the company's ₹56,729 crore total backlog.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Tasra coal dispatch since January 2024; KBP coal production since November 2025",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "Q2 FY27 (H1 FY27: KBP ₹119 crore + Tasra ~₹50 crore)",
+     "share_of_sales_pct": 5.28,
+     "growth_pct": 174,
+     "order_book_cr": 39243,
+     "order_value_cr": null,
+     "capex_cr": 900,
+     "target": "FY27: ₹500 crore (KBP ₹350 crore + Tasra ₹150 crore); FY28: ₹1,100–1,200 crore (Q1 FY27 call) or ₹1,250 crore (Q4 FY26 call); peak ₹2,100–2,200 crore",
+     "market": "Coal demand of about 1.5 bn tonnes by 2030 against 1,043 MT produced in FY26, with the MDO model described as the main route to new reserves; the company aims to scale MDO capacity by about 15 MTPA over the next decade"
+    },
+    "numbers_note": "The ₹900 crore capex is the Tasra washery, coal handling plant and railway siding together (₹600 crore spent so far, ₹300 crore more by March 2027), as stated in T1. KBP project capex is ₹300–330 crore. The FY28 MDO target has been cut over time: ₹1,800–1,900 crore in Feb 2026 (T4), ₹1,250 crore in May 2026 (T3), ₹1,100–1,200 crore in Aug 2026 (T2). The washery completion date has also moved, from September 2026 to January 2027.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY28 MDO guidance of ₹1,100–1,250 crore equals about 16–18% of trailing sales of ₹6,764 crore. Against the larger company base management projects for FY28, it is roughly 12–14%. Peak revenue of ₹2,100–2,200 crore is targeted for FY29–FY30.",
+    "earnings_effect": "Higher margin than the rest of the business once ramped up. The current margin is 10–12% EBITDA during the development phase. Management targets 15–17% in FY28 and a 20–21% blended margin at peak rated capacity by 2029; the presentation projects 16% for KBP and 25% for Tasra at peak. Finance cost and depreciation are rising during the build-out.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our MDO business recorded a revenue of INR85 crores compared to INR31 crores in quarter two FY26, representing a growth of approximately 174% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "MDO is around right now, because it's on the development phase, around 10%-12% of the EBITDA we are generating."
+     },
+     {
+      "doc": "T2",
+      "quote": "FY28, INR 1,100 crores to INR 1,200 crores."
+     }
+    ],
+    "watch": "The step-up in Tasra revenue depends on a washery that has already slipped by several months, and the FY28 MDO target has been cut twice this year."
+   },
+   {
+    "name": "Balance-of-plant (BOP) EPC packages",
+    "kind": "business_line",
+    "what": "The company has moved from erection-only work to full engineering, procurement and construction of balance-of-plant systems. Its first such job is a ₹2,550 crore package from BHEL for the 800 MW Singareni thermal project, with a 38-month schedule from October 2025. Billing started in Q4 FY26. The EPC division booked ₹96 crore of revenue in Q1 FY27 and ₹87.4 crore in Q2 FY27. Management aims to win one more BOP EPC package this year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Singareni award in Q3 FY26 (zero date October 2025)",
+    "numbers": {
+     "revenue_cr": 87.4,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2550,
+     "capex_cr": null,
+     "target": "₹694 crore of EPC revenue projected for FY27; one more BOP EPC order targeted this year",
+     "market": "Three EPC opportunities being pursued: Durgapur about ₹2,500 crore, JSW CHP EPC about ₹1,000 crore and BHEL Amarkantak about ₹2,000 crore"
+    },
+    "numbers_note": "The FY27 EPC target needs a sharp pickup in H2, because H1 EPC revenue was about ₹183 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The projected ₹694 crore for FY27 is about 10% of trailing sales of ₹6,764 crore. Singareni runs out by about end-2028, so holding this share three years out depends on new BOP wins.",
+    "earnings_effect": "The documents give no specific margin for EPC. Construction segments overall earn less than 10% (8–9%) EBITDA, below the company average. Management says the in-house share of the work (about 40%) supports reasonable margins.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "A key award includes a large BOP EPC package for the 800 megawatt Singareni thermal project from BHEL, which expands our scope from execution packages to integrated EPC delivery and BOP systems."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, INR694 crores plus. Yes, INR694 crores is projected from the EPC. We will achieve that number."
+     }
+    ],
+    "watch": "This is the first EPC job, and H1 revenue is running well below the full-year projection."
+   },
+   {
+    "name": "Scale-up of comprehensive power-plant O&M for private generators",
+    "kind": "service",
+    "what": "O&M is an existing business, but order intake jumped this year as private generators (Vedanta, Adani) handed over whole plants on five-year comprehensive contracts. About ₹3,700 crore of the ₹4,801 crore FY27 year-to-date inflow is O&M. The O&M backlog rose about 56% year on year, and Industrial Services revenue grew about 30% in Q2.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Ongoing business; the step-up in order intake came in H1 FY27",
+    "numbers": {
+     "revenue_cr": 570,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 35.43,
+     "growth_pct": 30,
+     "order_book_cr": 5689,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹2,100 crore of O&M revenue projected for FY27, rising by another ₹500 crore by FY28",
+     "market": "Addressable fleet of about 231 GW (stated as ~₹15,000 crore per annum in one place and ~₹46,000 crore in another in P1)"
+    },
+    "numbers_note": "The O&M backlog is ₹4,642 crore per T1's commentary and ₹5,689 crore in the presentation; management says the difference is Q3 orders.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already about 35% of quarterly sales, and the stated ₹2,100 crore FY27 projection is about 31% of trailing sales of ₹6,764 crore.",
+    "earnings_effect": "Higher margin than the rest of the business at 16–18% EBITDA. New contracts carry mobilisation costs at first, with a margin benefit expected from FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, compared to last year backlog from INR2,972 crores, the O&M backlog has gone up almost by 56% from INR2,972 to INR4,642."
+     },
+     {
+      "doc": "T1",
+      "quote": "Segmental EBITDA, O&M business, industrial services business, we generate around 16%-18% EBITDA margins."
+     }
+    ],
+    "watch": "The FY28 margin uplift depends on the new contracts stabilising after start-up costs."
+   },
+   {
+    "name": "Urban mobility O&M (Mumbai Monorail)",
+    "kind": "customer_class",
+    "what": "The company won a five-year contract worth ₹296 crore to operate and maintain the 19.54 km Mumbai Monorail with 17 stations. This is its first O&M work outside power plants and industry, in the metro and rail space. Management describes a wider opportunity as metro operators outsource O&M.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 296.44,
+     "capex_cr": null,
+     "target": null,
+     "market": "FY27 pipeline exceeds ₹4,000 crore"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹296 crore over 5 years is about ₹60 crore a year, under 1% of ₹6,764 crore trailing sales. Only further wins from the stated ₹4,000 crore pipeline would change this.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Mumbai Monorail (INR 296 Cr, 19.5 km) takes O&M into urban mobility; FY27 pipeline exceeds INR 4,000 Cr."
+     }
+    ],
+    "watch": "This is one contract so far; the ₹4,000 crore pipeline has not yet produced further orders."
+   },
+   {
+    "name": "Return to Middle East plant installation (Saudi Rabigh 2)",
+    "kind": "geography",
+    "what": "Through its Saudi subsidiary, the company won a ₹492 crore, 20-month contract to install heat recovery steam generators, a steam turbine and piping at the Rabigh 2 combined-cycle expansion. Until now its overseas work had been reduced mostly to O&M and manpower supply. Management says more Middle East and West Africa installation work could follow if peace holds.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 492,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹492 crore over 20 months is roughly ₹295 crore a year, about 4% of trailing sales of ₹6,764 crore. International revenue was 4–6% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Latest information is that we have taken a INR492crores combined cycle plant, 2,000 MW Gas fired combined Cycle power plant installation work in Saudi Arabia."
+     }
+    ],
+    "watch": "Further orders depend on stability in the Middle East, which management itself flags as conditional."
+   },
+   {
+    "name": "Nuclear power civil works",
+    "kind": "customer_class",
+    "what": "The company is executing ₹563 crore of civil work at the 2×700 MW Kaiga nuclear project. Management is watching for turbine-island and balance-of-plant opportunities as nuclear capacity expands.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Under execution as of FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 563,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the single ₹563 crore order is stated, and no further pipeline value is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yes, we have already taken up to INR 563 crores civil work that is in progress."
+     }
+    ],
+    "watch": "Kaiga was among the projects that monsoons delayed in starting, and no second nuclear order is named."
+   },
+   {
+    "name": "Steel plant raw-material handling EPC",
+    "kind": "business_line",
+    "what": "SAIL has tendered a raw-material handling package of about ₹4,000–4,500 crore at Bhilai, and a similar one is expected at Rourkela. The company is pursuing these, along with an NMDC Vizag handling job, and is seeking a technology partner (Thyssenkrupp). It has bid before without success, at IISCO Burnpur.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Bidding during FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Steel opportunities of about ₹5,000 crore being opened; the company's portion of each package is around ₹2,000 crore"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order has been won, so there is nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Initial tenders are out in the case of Bhilai Steel Plant for the raw material handling package that will be around combined EPC package of INR4,000 crore-INR4,500 crores."
+     }
+    ],
+    "watch": "There is no win yet, it needs a technology tie-up that is still under discussion, and an earlier steel bid was lost on price."
+   },
+   {
+    "name": "Battery energy storage (BESS) under build-own-operate",
+    "kind": "business_line",
+    "what": "The wholly owned subsidiary PM Green won a 250 MW / 1,000 MWh BESS contract from the West Bengal distribution company in January 2026. It carried ₹1,563 crore of revenue over 15 years and needed about ₹800 crore of capex. The tender was annulled in March 2026 and the order was removed from the order book. Management says the tender may be recalled.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "January 2026 award; cancelled March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 0,
+     "order_value_cr": 1563,
+     "capex_cr": 800,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value of ₹1,563 crore (revenue of about ₹103 crore a year over 15 years) is the cancelled award.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even if re-won, about ₹103 crore a year is around 1.5% of trailing sales of ₹6,764 crore.",
+    "earnings_effect": "Management anticipated a 16–18% equity IRR; there is no current earnings effect because the order was cancelled.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "In view of the above, the order book value of the Company will be reduced by Rs. 1,563 crores."
+     }
+    ],
+    "watch": "The business currently has no order, and any re-tender outcome is uncertain."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-08",
+    "what": "250 MW / 1,000 MWh BESS on build-own-operate (later cancelled, March 2026)",
+    "customer": "West Bengal State Electricity Distribution Company",
+    "value_cr": 1563,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "Revenues of Rs. 1,563 Cr (Rs. 3,126 Cr including Greenshoe option)"
+   },
+   {
+    "date": "2026-06-20",
+    "what": "Civil and structural works of the BTG area, 2×800 MW Salboni thermal project",
+    "customer": "JSW Thermal Energy Limited",
+    "value_cr": 1008.9,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Broad consideration or size of the order(s) ₹1,008.90 Crores inclusive of GST"
+   },
+   {
+    "date": "2026-02-18",
+    "what": "Large-scale orders from subsidiaries of Adani Power",
+    "customer": "Adani Power subsidiaries",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "We are pleased to inform you that the Company has secured large-scale order(s) aggregating to over ₹1,000 Crores (excluding GST, other applicable taxes and cess, if any)."
+   },
+   {
+    "date": "2026-09-09",
+    "what": "Five-year end-to-end O&M of 2×600 MW Sakti (Athena) thermal plant",
+    "customer": "Vedanta Power Limited",
+    "value_cr": 970,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "₹970 Crores (₹890 Crore basic value+ ₹80 Crore provision for additional services)."
+   },
+   {
+    "date": "2026-09-29",
+    "what": "Five-year complete O&M of 2×600 MW Tuticorin thermal plant",
+    "customer": "Moxie Power Generation Limited (Adani Group)",
+    "value_cr": 549.37,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Scope of Work: Providing Complete Operation and Maintenance Services at 2x600 MW Moxie Power Generation Ltd Tuticorin TPP."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Installation of HRSGs, steam turbine and piping at Rabigh 2 IPP expansion, Saudi Arabia",
+    "customer": "JV of Elsewedy Electric Power Systems Projects and Sinohydro Corporation",
+    "value_cr": 492,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Latest information is that we have taken a INR492crores combined cycle plant, 2,000 MW Gas fired combined Cycle power plant installation work in Saudi Arabia."
+   },
+   {
+    "date": "2026-10-19",
+    "what": "Four-year O&M of 220 MW captive co-generation plant at Lanjigarh",
+    "customer": "Vedanta Aluminium Metal Limited",
+    "value_cr": 327.35,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "₹327.35 Crores (Excl. GST)"
+   },
+   {
+    "date": "2026-04-10",
+    "what": "Five-year O&M of the Mumbai Monorail",
+    "customer": "Maha Mumbai Metro Operation Corporation Limited",
+    "value_cr": 296.44,
+    "new_segment": true,
+    "doc": "F011",
+    "quote": "₹ 296.44 Crores (Excluding Goods & Services Tax)"
+   },
+   {
+    "date": "2026-09-28",
+    "what": "Three-year O&M of ash and coal handling plants at Yadadri (5×800 MW)",
+    "customer": "Telangana Power Generation Corporation Limited",
+    "value_cr": 279.2,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "₹279.20 Crores"
+   },
+   {
+    "date": "2026-06-03",
+    "what": "Five-year O&M of 2×300 MW Butibori thermal plant",
+    "customer": "Adani Infrastructure Management Services Limited",
+    "value_cr": 266.26,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "₹ 266.26 Crores (all taxes & duties except Goods & Services Tax (GST)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 56729,
+   "as_of": "2026-11-13 (Q2 FY27 call; includes MDO ₹39,243 crore, executable book excluding MDO ₹17,486 crore)",
+   "doc": "T1",
+   "quote": "As of today, our consolidated order backlog, including MDO projects, stood at INR56,729 crores, reflecting approximately 3% growth year-on-year."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-13",
+    "kind": "technology_tie_up",
+    "with": "Thyssenkrupp",
+    "what": "Proposed technology partner for steel-plant and NMDC raw-material handling EPC bids; still under discussion",
+    "opens": "Large steel and iron-ore material-handling EPC packages that the company cannot qualify for alone",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "That we have to make some tie-ups with the technology players like Thyssenkrupp. We are discussing on that."
+   },
+   {
+    "date": "2025-11-13",
+    "kind": "partnership",
+    "with": "Tata Consulting Engineers (TCE)",
+    "what": "Engineering partner for BOP EPC work",
+    "opens": "The engineering capability needed for integrated BOP EPC packages such as Singareni",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We have partnered with Tata Consultancy Engineers, TCE."
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "joint_venture",
+    "with": "Consortium partners (not named)",
+    "what": "Consortium led by PM Green with a 51% share for the West Bengal BESS project, later cancelled",
+    "opens": "Utility-scale battery storage on a build-own-operate basis",
+    "value_cr": 1563,
+    "doc": "T4",
+    "quote": "It involves a CAPEX of about INR 800 crore, and we have got a consortium of partners led by Power Mech, having 51% share."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large new build of coal power capacity is driving erection, civil and later O&M work",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "CEA's generation adequacy plan takes coal capacity from 231 GW to 291 GW by FY32 — ~60 GW of new build and the mechanical erection scope that comes with it."
+   },
+   {
+    "condition": "Utilities and private generators are outsourcing plant operations through long-term comprehensive O&M contracts",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Utilities and IPPs are outsourcing plant operations through long-term comprehensive O&M, taking the addressable fleet to ~231 GW (~INR 15,000 Cr per annum)."
+   },
+   {
+    "condition": "Material, gas and diesel costs rose because of the West Asia war; price-variation clauses compensate with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is a constraint in terms of increase of the material cost on account of the war in West Asia."
+   },
+   {
+    "condition": "New government royalty sharing and extra levies cut margins on the riverbed minerals (KRBM) project",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "From 14% it has come down to 10% because of this additional royalty clause."
+   },
+   {
+    "condition": "BHEL and L&T are splitting packages into smaller pieces, which suits the company less",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "They want to reduce the cost by splitting the packages into couple more packages."
+   }
+  ],
+  "summary": "The most important new business is coal mine development and operation (MDO). It is 5% of sales today (₹85 crore in Q2 FY27, up 174%) and backs ₹39,243 crore of the order book. Management guides it to about ₹1,100–1,250 crore in FY28, roughly 12–18% of sales, at margins rising from 10–12% now towards 20–21% at peak. That makes it the main lever for margins. The second is balance-of-plant EPC, which began with a ₹2,550 crore BHEL package and is projected at ₹694 crore of revenue in FY27, about 10% of sales, but at below-average construction margins. O&M, already about 35% of sales and earning 16–18% EBITDA, is gathering pace as private generators award five-year comprehensive contracts. Smaller openings are Mumbai Monorail O&M (urban mobility), a ₹492 crore Saudi installation job and nuclear civil work. Steel-plant EPC, a Thyssenkrupp tie-up and data centres are still at the intent stage, and the battery storage order was cancelled. What is unproven is the Tasra washery, now due January 2027 after slipping, plus the repeated cuts to FY28 MDO guidance and whether EPC can win a second package.",
+  "nothing_new_because": null
+ }
+}

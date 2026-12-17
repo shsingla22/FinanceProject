@@ -113,18 +113,18 @@ From the documents:
 - *call of 23 Oct 2026* — “But one thing, yes, indeed, the cut down in the commission rates is quite high.”
 - *call of 24 Jul 2026* — “So because of the floor there will be enhancement, but then the way we look today and look forward from here, it would be some impact but nothing material in terms of the impact.”
 
-**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 18 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 1 Oct 2026 | MD & CEO: effective | Anup Bagchi takes over from Sashidhar Jagdishan (external); Managing Director and Chief Executive Officer ("MD & CEO"). end of term | 100 |
-| 29 Jun 2026 | CFO: announced, not yet effective | Puneet Sharma takes over from Srinivasan Vaidyanathan (external); Chief Financial Officer - Designate (CFO-Designate) w.e.f. September 1, 2026 and Chief Financial Officer w.e.f. December 1, 2026. | 25 |
+| 1 Oct 2026 | MD & CEO: effective | Anup Bagchi takes over from Sashidhar Jagdishan (external); Managing Director & Chief Executive Officer ("MD & CEO"). end of term | 100 |
+| 29 Jun 2026 | CFO: effective | Puneet Sharma takes over from Srinivasan Vaidyanathan (external); Chief Financial Officer. retirement | 25 |
 
-From the filings: “Mr. Sashidhar Jagdishan has vacated the office as the MD & CEO of the Bank from the close of business hours on October 26, 2026 on account of completion of his tenure and Mr. Anup Bagchi has assumed charge as MD & CEO of the Bank effective today i.e. October 27, 2026.”
+From the filings: “this is to inform that Mr. Sashidhar Jagdishan has vacated the office as the MD & CEO of the Bank from the close of business hours on October 26, 2026 on account of completion of his tenure and Mr. Anup Bagchi has assumed charge as MD & CEO of the Bank effective today i.e. October 27, 2026.”
 
 ## A newer company
 

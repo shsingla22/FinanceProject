@@ -1,0 +1,699 @@
+{
+ "symbol": "MOREPENLAB",
+ "stamp": "8b6878a8234591d539859be18f2474e9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:15",
+ "usage": {
+  "input": 69851,
+  "output": 11290,
+  "seconds": 93
+ },
+ "cost_usd": 0.505204,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2285.0,
+   "sales_prev_ttm_cr": 1756.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 746.0,
+   "sales_growth_latest_quarter": 0.8106796116504855,
+   "opm_pct": 16.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 733
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106874636",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106874455",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830029",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723739",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Agreements — Execution of Agreement for availing of unsecured term loan facility from Kookmin Bank",
+    "doc_id": "106434600",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Morepen Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444169",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — 'Report on transfer requests of physical shares re-lodged under the special window', for the month of November, 2025",
+    "doc_id": "106458276",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Disclosure under Regulation 30 LODR",
+    "doc_id": "106460893",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015''.",
+    "doc_id": "106492014",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — 'Report on transfer requests of physical shares re-lodged under the special window', for the month of December, 2025",
+    "doc_id": "106492023",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — 'Report on transfer requests of physical shares re-lodged under the special window', for the period from 1 January 2026 to 6 January 2026.",
+    "doc_id": "106509973",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Morepen Laboratories Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106527953",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Unsecured Term Loan Facility From Woori Bank",
+    "doc_id": "106529915",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Agreements — Execution of Loan Agreement and other related documents with Woori Bank",
+    "doc_id": "106532089",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Morepen Bags &#8377;825 Crore Global Deal; Expands Into High-Growth CDMO Segment\".",
+    "doc_id": "106542041",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542598",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Agreements — execution of loan agreement and other related document with KEB Hana Bank",
+    "doc_id": "106554084",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Closure of Credit Facility Kotak Mahindra Bank'.",
+    "doc_id": "106554921",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Morepen Secures Fourth Consecutive USFDA Inspection with ZeroObservations (NIL 483)\".",
+    "doc_id": "106592617",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Agreements — execution of loan agreement with Shinhan Bank",
+    "doc_id": "106598122",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632240",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Morepen Laboratories Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641679",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Amendment(s) — Amendment to BTA",
+    "doc_id": "106641680",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Re-appointment of Cost Auditors of the company",
+    "doc_id": "106641682",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Morepen Labs Q4 Net Profit Rises 69%; CDMO Program Moves into Commercial Execution; Board Proposes a Dividend of 10% to the shareholders for FY26.\".",
+    "doc_id": "106642735",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — elevation and change in designation of Mr. Sanjay Suri",
+    "doc_id": "106681974",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled Morepen starts commercial supplies under its &#8377; 825 Crore CDMO mandate.",
+    "doc_id": "106682655",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Resignation — resignation of Mr. Bhola Prasad as General Manager Process Engineering & Technology Transfer, a functional head, being a Senior Management Personnel of the company w.e.f. July 06, 2026.",
+    "doc_id": "106688021",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106688028",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Name Change Of Wholly Owned Subsidiary Company from \"Morepen Labs - FZCO\" to \"Morepen Labs FZE\"",
+    "doc_id": "106708573",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Morepen Laboratories Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723716",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Morepen clocks highest-ever quarterly revenue and earnings in Q1 FY27; EBITDA grows by 207% and PAT by 394%; CDMO enters full scale commercialization\".",
+    "doc_id": "106723750",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — re- appointment of Mr. Sushil Suri as Chairman & Managing Director of the company w.e.f. October 20, 2026.",
+    "doc_id": "106723785",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Intimation of 41st Annual General Meeting scheduled to be held on September 26, 2026",
+    "doc_id": "106723828",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — allotment of equity shares by Morepen RX Limited, wholly owned subsidiary, to the company",
+    "doc_id": "106728930",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Morepen Laboratories Limited has informed the Exchange regarding 'Letter To Members, (No E-Mail Id Registered), Comprising Weblink Of The Annual Report : 2025-26'.'.",
+    "doc_id": "106765911",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Business Update First Phase of Manufacturing Capacity Expansion Completed Ahead of Schedule",
+    "doc_id": "106772198",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106787692",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Morepen strengthens integrated CDMO capabilities with first U.S. ANDA submission\".",
+    "doc_id": "106796344",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817615",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Morepen Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830007",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Morepen hits record Q2 revenue of Rs. 755 Cr; EBITDA surges 273% to Rs. 132 Cr; CDMO momentum drives Morepen into a new earnings scale; H1 EBITDA reaches Rs. 220 Cr\".",
+    "doc_id": "106830033",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106830987",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation — Resignation of Mr. Nishant Jayesh Doshi as Vice President - Corporate Finance & Investor Relations, a Senior Management Personnel of the company w.e.f. October 31, 2026.",
+    "doc_id": "106838419",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106838433",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Press Release — a press release dated November 09, 2026, titled \"Morepen enters U.S. prescription generics market, building on its established API strengths\".",
+    "doc_id": "106852991",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106884964",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Morepen Laboratories makes active pharmaceutical ingredients (APIs) such as loratadine, desloratadine, montelukast, fexofenadine, atorvastatin and rosuvastatin, and sells them to more than 1,000 customers in over 90 countries. Since Q1 FY27 it has also run a contract development and manufacturing (CDMO) business, and it sells glucometers, test strips and BP monitors in India under the Dr. Morepen brand. In H1 FY27 company revenue was about ₹1,330 crore. Of this, CDMO was ₹311 crore, medical devices ₹399 crore, and API plus a small finished-dosage and Rx business the rest. In Q2, CDMO was 52% of API + CDMO revenue, and exports are now about 50% of sales against 35% a year earlier. The later-signed version of the call (T1) says about 76% of traditional API revenue is exported, matching the presentation; the earlier version (T2) said 7%.",
+  "new": [
+   {
+    "name": "CDMO business built on a ₹825 crore global supply mandate",
+    "kind": "business_line",
+    "what": "In February 2026 Morepen won a ₹825 crore (about US$100 million) multi-year mandate to supply a commercial, chronic-therapy product to a licensing partner it already supplied in other geographies. Commercial supplies began in Q1 FY27 and scaled quickly, and CDMO is now the main driver of the jump in revenue and EBITDA. Management says the innovator has also approached the company, but nothing has been closed. This is Morepen's first move from selling APIs transactionally to being a long-term manufacturing partner.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Order received February 2026 (end of Q4 FY26); commercial supplies from Q1 FY27",
+    "numbers": {
+     "revenue_cr": 311,
+     "revenue_period": "H1 FY27 (Q1 ₹58 crore, Q2 ₹253 crore)",
+     "share_of_sales_pct": 23.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 825,
+     "capex_cr": null,
+     "target": "we are pretty comfortable with at least 15% to 20% growth in the CDMO business from where we are today",
+     "market": "The underlying market is very large. The therapy is chronic in nature (no figure given)"
+    },
+    "numbers_note": "Share of sales is ₹311 crore ÷ company-reported H1 revenue of ₹1,330 crore. On the Q2 alone it is ₹253 crore ÷ ₹755 crore, about 34%. Q2 was 4.3x Q1 quarter on quarter. The company calls the order a '$100 million' order.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The Q2 CDMO run-rate of ₹253 crore a quarter is about ₹1,012 crore a year, roughly 44% of trailing sales of ₹2,285 crore. Management guides 15–20% growth from here, but only if a repeat order follows the current one.",
+    "earnings_effect": "Management says CDMO margins are 'a little higher than the average'. Company EBITDA margin rose from high single digits to 15.25% in Q1 and 17.45% in Q2. An analyst derived roughly 20% incremental margin for CDMO, and management declined to guide profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Q1, CDMO revenue was INR58 crores; Q2, it moved to INR253 crores, and H1, in first 6 months, the CDMO revenue reached to INR311 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "the order was to be supplied within 15 months. So obviously, there was a pressure from the customers. We are trying to finish within 12 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have been approached by the innovator, but we haven't closed anything so far."
+     }
+    ],
+    "watch": "It is one product and one customer, other vendors are qualified, the ₹825 crore order is set to be exhausted around Q4 FY27, and no follow-on purchase order is in hand, so FY28 revenue could have a gap."
+   },
+   {
+    "name": "Higher-value 'new molecules' within the API portfolio",
+    "kind": "product",
+    "what": "Morepen is pruning its generic API portfolio toward newer molecules and choosing customers and geographies by the return they give. New molecules rose to 25% of API revenue in H1 FY27 from 14% in H1 FY26, and their revenue grew 50% year on year. Management says API profitability and margins have improved as a result.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "H1 FY27 versus H1 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents state 25% of API revenue, not of company sales. API revenue itself is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "H1 revenue outside CDMO and devices is about ₹620 crore (₹1,330 − ₹311 − ₹399), and this includes API plus some finished dosages. A 25% share of that is at most about ₹155 crore, or under 12% of sales.",
+    "earnings_effect": "Management says API profitability and margins have improved through better mix and operating discipline.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "New molecules now 25% of API revenue."
+     },
+     {
+      "doc": "P1",
+      "quote": "Better customers. Newer molecules. Higher-value API growth."
+     }
+    ],
+    "watch": "No absolute revenue or margin figure is given for these molecules, so the size of the improvement cannot be checked."
+   },
+   {
+    "name": "Reactor capacity expansion for API and CDMO",
+    "kind": "capacity",
+    "what": "The first phase of expansion raised installed reactor capacity from 535 KL to 614 KL, completed in September 2026 ahead of schedule. Management says it was needed just to serve the existing CDMO order and that the company is short of capacity. The next phase is 800 KL, then 1,000 KL. The Q1 presentation also showed 1,200 KL by FY30.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Phase 1 completed September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Next phase is to go to 800 KL of capacity over a period of time, then we go to 1,000 KL depending on the customer visibility and commercial opportunity.",
+     "market": null
+    },
+    "numbers_note": "The Q1 presentation (P2) dated the phases: 800 KL by Q2-FY28, 1,000 KL by FY29, 1,200 KL by FY30. The latest call (T1) gives no dates and ties expansion to customer visibility. No capex figure is stated. Debt/equity rose to 0.23x from 0.17x in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity enables CDMO and API growth but is not sold on its own. Going from 614 KL to 800 KL adds about 30% reactor volume, but no revenue is tied to it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "the Company’s installed reactor capacity for API and CDMO has increased from 535 KL to 614 KL."
+     },
+     {
+      "doc": "T1",
+      "quote": "But this particular, first expansion is only to accommodate even the existing orders because we got this order and we just started moving further."
+     }
+    ],
+    "watch": "Further capacity depends on new CDMO orders that have not been disclosed."
+   },
+   {
+    "name": "U.S. ANDA filing and entry into U.S. prescription generics",
+    "kind": "geography",
+    "what": "Morepen filed its first U.S. ANDA, for sitagliptin, in September 2026, and in November announced entry into U.S. prescription generics. It also works on desloratadine under a licence from a U.S. partner. Management calls the ANDA a capability test to show CDMO customers it can do end-to-end work, and says formulations are not a focus.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "September 2026 (first ANDA submission)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "There is one ANDA filed and not yet approved, plus one licensed product. Management says it does not want to file 100 or 500 ANDAs.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "Morepen strengthens integrated CDMO capabilities with first U.S. ANDA submission"
+     },
+     {
+      "doc": "F042",
+      "quote": "Morepen enters U.S. prescription generics market, building on its established API strengths"
+     },
+     {
+      "doc": "T1",
+      "quote": "So ANDA and formulation is not our focus as of today."
+     }
+    ],
+    "watch": "Sitagliptin is not yet approved, and management itself plays down the business."
+   },
+   {
+    "name": "Innovation hub and new chemistry modalities (high-potency APIs, oligos)",
+    "kind": "technology",
+    "what": "Morepen plans an innovation hub and a technology roadmap toward complex chemistry, advanced intermediates and high-potency APIs, and later oligonucleotides and new modalities. An analyst noted some hirings around high-potency APIs. No product, order or spending is disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Roadmap shown in the Q1 FY27 presentation (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So we are going to develop our new innovation hub, which will become our core area maybe in the next 2 to 3 years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or pipeline value is given. Management says it has not started stage-wise pipeline reporting.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are going to develop our new innovation hub, which will become our core area maybe in the next 2 to 3 years."
+     },
+     {
+      "doc": "P2",
+      "quote": "Oligos & New Modalities"
+     }
+    ],
+    "watch": "This is intent only, with no disclosed investment, customer or timeline beyond 'two to three years'."
+   },
+   {
+    "name": "Own continuous glucose monitor (CGM) and connected digital health platform",
+    "kind": "product",
+    "what": "Morepen leads the Indian market in glucometers, with an installed base of about 20 million meters and about 500 million strips a year. It plans its own CGM and Bluetooth-connected devices to build a digital chronic-care platform. Abbott already sells CGMs in India through several apps, and Morepen's CGM is promised only 'at appropriate time'.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Not dated in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The existing devices business, which is not new, did ₹399 crore in H1 FY27 (up 39%) at a 15–16% margin. Management guides 15–20% growth for it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No CGM revenue, launch date or investment is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we would be coming up with our own CGM at appropriate time."
+     },
+     {
+      "doc": "T1",
+      "quote": "Abbott doesn't have a very good network in India, but they have now actively participated through multiple apps."
+     }
+    ],
+    "watch": "There is no launch date while a competitor is already selling. The devices business is also being moved by slump sale into a 51%-owned subsidiary, which management expects to cut EPS by 10–11%."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-23",
+    "what": "Multi-year global CDMO supply mandate for a commercial chronic-therapy product, to be supplied within 15 months (management aims for 12)",
+    "customer": "A global licensing partner for the drug (not named)",
+    "value_cr": 825,
+    "new_segment": true,
+    "doc": "F011",
+    "quote": "Morepen Bags ₹825 Crore Global Deal; Expands Into High-Growth CDMO Segment"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "An unnamed U.S. partner",
+    "what": "Licence to work on desloratadine for the U.S. market",
+    "opens": "U.S. finished-dosage generics alongside its own sitagliptin ANDA",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "On another product desloratadine are working with the license from our partner in U.S."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global buyers are reshaping supply chains toward resilient, reliable partners, which helped Morepen win the CDMO mandate",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So globally, as the global geopolitical situations are changing, there is a dynamic movement of the supply chains."
+   },
+   {
+    "condition": "Other qualified vendors may share the volumes of the CDMO product",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So if there are some other qualified vendors also, obviously, there might be some sharing, which I cannot comment who gets what share, why did anybody get more or less."
+   },
+   {
+    "condition": "Dependence on China for key starting materials",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Many KSMs are local, but dependence on China cannot be ignored."
+   },
+   {
+    "condition": "Mandatory BIS certification and stricter import rules for devices favour a fully in-house Indian manufacturer",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "government is taking very strict steps for all imports, whether it is medical devices or even, I would say, air purifier or TVs"
+   },
+   {
+    "condition": "Continuous glucose monitoring is moving diabetes care away from periodic strip testing, and Abbott is already selling through apps while Morepen's CGM has not launched",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "CGM can take diabetic management from periodic testing towards continuous, connected and data monitoring basis."
+   }
+  ],
+  "summary": "The genuinely new thing at Morepen is its CDMO business, built on a single ₹825 crore (about US$100 million) multi-year mandate won in February 2026. It went from ₹58 crore in Q1 FY27 to ₹253 crore in Q2, about a third of Q2 sales, and it largely explains revenue rising 81% and EBITDA 273% year on year, with EBITDA margin reaching 17.45%. At the Q2 run-rate CDMO alone would be over 40% of trailing sales, and management talks of 15–20% growth from here. However, the order is expected to be fully supplied by around Q4 FY27, other vendors are qualified, and no follow-on order or other CDMO contract has been disclosed. Smaller new items are a shift toward newer API molecules (25% of API revenue), reactor capacity raised from 535 KL to 614 KL with 800–1,000 KL planned 'behind visibility', a first U.S. ANDA that management plays down, and announced but unfunded plans for an innovation hub, high-potency APIs, oligos and its own CGM. On earnings, CDMO carries above-average margins, but the planned transfer of the devices business into a 51%-owned subsidiary is expected to cut EPS by 10–11%. Whether this new earnings scale lasts depends on the repeat order.",
+  "nothing_new_because": null
+ }
+}

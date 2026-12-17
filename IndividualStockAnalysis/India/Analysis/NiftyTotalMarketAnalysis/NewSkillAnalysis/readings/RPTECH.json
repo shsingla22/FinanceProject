@@ -1,0 +1,741 @@
+{
+ "symbol": "RPTECH",
+ "stamp": "d576c4fa3b0de6c083d755d1fe7b2de9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:36",
+ "usage": {
+  "input": 118656,
+  "output": 10686,
+  "seconds": 84
+ },
+ "cost_usd": 0.688344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 19806.0,
+   "sales_prev_ttm_cr": 13106.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6185.0,
+   "sales_growth_latest_quarter": 0.48856799037304444,
+   "opm_pct": 3.6,
+   "industry": "Computers Hardware & Equipments",
+   "broad_industry": "IT - Hardware",
+   "market_value_rank": 771
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858634",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736335",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631895",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526151",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444260",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848888",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725112",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Action(s) taken or orders passed — order passed by Department of GST (Maharashtra) in appeal against demand related to year 2017-18.",
+    "doc_id": "106437619",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — order passed by Assistant Commissioner of GST & Central Excise, Chennai",
+    "doc_id": "106485195",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106518411",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — the Appointment of Additional Directors on the Board of the Company.",
+    "doc_id": "106518424",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — formation of Step-down Subsidiary Company.",
+    "doc_id": "106518449",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Rashi Peripherals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518466",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press release on the Company s Performance for the quarter ended December 31, 2025\".",
+    "doc_id": "106518488",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591467",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — Rashi Peripherals Ltd. has submitted a revised outcome of Board Meeting held on 16-04-2026, after editing minor typographical error in previous submission",
+    "doc_id": "106591694",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Rashi Peripherals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623387",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — recommendation of dividend @ Rs. 2 per share",
+    "doc_id": "106623403",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Rashi Peripherals Limited has submitted the investor presentation",
+    "doc_id": "106623563",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Rashi Peripherals delivers stellar FY26 revenue of INR 158,273 Mn, Q4 revenue and PAT surges 51% and 65% YoY respectively\".",
+    "doc_id": "106623721",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Action(s) taken or orders passed — order passed by customs deptt. in favour of the Company",
+    "doc_id": "106637813",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Customs authorities on 29-05-2026",
+    "doc_id": "106649225",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Company has approved the acquisition of VDA Infosolutions Private Limited and reappointment of statutory auditors for a second tenure.",
+    "doc_id": "106671424",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106671430",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"Rashi Peripherals, one of India s leading ICT distributors, to acquire a strategic stake in INR 8.5 Bn VDA Infosolutions for an equity valuation of INR 5.5 Bn, expanding into fast growing enterprise technology & digital infrastructure\".",
+    "doc_id": "106671508",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release (Revised) — a revised press release dated Jun 23, 2026, titled \"Rashi Peripherals, one of India s leading ICT distributors, to acquire a strategic stake in INR 8.5 Bn VDA Infosolutions for an equity valuation of INR 5.5 Bn, expanding into fast growing enterprise technology & digital infrastructure\".",
+    "doc_id": "106671524",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Rashi Peripherals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724907",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release on Unaudited Financial Results for Q1 FY 2026-27.\".",
+    "doc_id": "106725092",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release on Proposed Joint Venture with Restar Corporation, Japan, approved by the Board of Directors of the Company at their Meeting held on August 4, 2026.\".",
+    "doc_id": "106725095",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Communication to Shareholders - Intimation of Tax Deduction on Dividend",
+    "doc_id": "106734725",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Letter to Shareholders of the Company as per Regulation 36 (1)(B) of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106747525",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation — Resignation of Mr Anil Khandelwal (DIN: 00005619) as Independent Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106755423",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106755442",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'update by the company on resignation by Independent Director'.",
+    "doc_id": "106756577",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Intimation Regarding Completion/Closure Of The Business Transfer Agreement.",
+    "doc_id": "106764646",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Cessation — Cessation of Deloitte Haskins and Sells, LLP as one of the Joint Statutory Auditors of the company w.e.f. October 16, 2026.",
+    "doc_id": "106820942",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Action(s) taken or orders passed — communication received from NSE on 19th October, 2026, regarding levy of fine, as per details attached.",
+    "doc_id": "106822805",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106844857",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Rashi Peripherals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848716",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr as Non- Executive Independent Director of the company w.e.f. November 05, 2026.",
+    "doc_id": "106848732",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Price Waterhouse Chartered Accountants LLP as Joint Statutory Auditors of the company, to fill the casual vacancy w.e.f. November 05, 2026.",
+    "doc_id": "106848754",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Agreements — Agreements",
+    "doc_id": "106848782",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — The Board of Directors of the Company (\"the Board\") at their Meeting held today has approved the proposal for raising of funds for an aggregate amount not exceeding Rs. 900 Crores, as per the details attached herewith.",
+    "doc_id": "106848802",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — The Board of Directors of the Company (\"the Board\") at their Meeting held today has approved the Increase in Authorised Share Capital of the Company, as per the details attached herewith.",
+    "doc_id": "106848811",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Rashi Peripherals Delivers Highest-Ever PAT Q2-2027 with YOY Growth of 120% and YTD of 94%; Advances 'One Platform. Multiple Engines' Strategy with Foray into New Growth Businesses\".",
+    "doc_id": "106848881",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Action(s) taken or orders passed — Rashi Peripherals Limited has informed the Exchange that the Company has received communication of order on November 24, 2026, from the office of Commissioner of customs (NS-V), Jawaharlal Nehru Custom House, Nhava Sheva, District Raigad, Maharashtra (order passed date: November 12, 2026) as per the details attached herewith.",
+    "doc_id": "106869685",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Agreements — execution of Share Purchase Agreement and Shareholders Agreement on November 24, 2026, for strategic sale of 26% shareholding of subsidiary company : Rashi Semiconductor Solutions Private Limited to Restar Corporation, Japan, as per details attached",
+    "doc_id": "106869941",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880562",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106881481",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rashi Peripherals (RP Tech) is a national distributor of IT hardware and consumer technology for 89 global brands. It sells only through partners, to about 10,289 channel partners and B2B customers across 728 locations, from 57 branches. It reports two segments. Personal Computing & Enterprise Solutions (branded desktops, notebooks, workstations, servers and storage) was about 58% of FY26 revenue. Lifestyle & IT Essentials (peripherals, accessories, components, gaming, wearables) was about 42%. Management estimates that roughly 30-35% of sales end up with consumers and 60-65% with commercial buyers (SMB and enterprise). From Q2 FY27 it also consolidates two new businesses: system-integration and managed-services firm VDA Infosolutions, and a semiconductor and embedded subsidiary now in a joint venture with Japan's Restar.",
+  "new": [
+   {
+    "name": "VDA Infosolutions acquisition (system integration and managed IT services)",
+    "kind": "acquisition",
+    "what": "The company agreed to buy 67% of VDA Infosolutions for ₹368.50 crore in cash. VDA is a Mumbai-based enterprise IT, cloud, cybersecurity, system-integration and managed-services firm. It was consolidated from Q2 FY27, for about one month. This moves RP Tech from reselling products towards services and annuity-like revenue, sold to the same customers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Board approved June 23, 2026; consolidated from Q2 FY27 (about one month in the quarter)",
+    "numbers": {
+     "revenue_cr": 850,
+     "revenue_period": "VDA's previous financial year (FY26), before acquisition",
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 368.5,
+     "capex_cr": null,
+     "target": "approximately 5% of our revenue portfolio will come from these integrated services and value-added solutions (Q1 call); VDA and the Restar JV together 'should contribute to more than 10% of our top line' in H2 (Q2 call)",
+     "market": "India Managed IT Services Market INR 1.7 lakh crore, 6–8% CAGR (FY24–FY29)"
+    },
+    "numbers_note": "share_of_sales_pct of 2 is management's 'less than about 2%' of Q2 FY27 revenue, which included only about one month of VDA. The press release title gives VDA's equity valuation as INR 5.5 Bn (₹550 crore) and calls it an 'INR 8.5 Bn' company.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "VDA's last-year revenue of ₹850 crore is about 4.3% of the ₹19,806 crore trailing sales. Management guided to about 5% of revenue from integrated services, so the share could reach about 5% only if VDA grows as fast as the core business.",
+    "earnings_effect": "Management says the new businesses earn more than 2x the core margin at the bottom line, but they added only about 6 bps to EBITDA in Q2. Profits will also bear acquisition debt interest, amortisation of acquired intangibles and the 33% minority share.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "acquisition of 67% stake in the paid-up equity share capital of VDA Infosolutions Private Limited (“VDA”) for a cash consideration of INR 368.50 Crores"
+     },
+     {
+      "doc": "T2",
+      "quote": "But just to give you previous financial year, they did INR 850 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "we've just added Q2 revenue of VDA, which is at this moment, very small, less than about 2% only."
+     }
+    ],
+    "watch": "The acquisition was funded with debt, VDA has had only one month in the numbers, and management itself lists retaining VDA's people and clients as a priority."
+   },
+   {
+    "name": "Semiconductor and embedded solutions JV with Restar Corporation",
+    "kind": "partnership",
+    "what": "The company moved its existing embedded and semiconductor business, started in 2021, into a subsidiary, Rashi Semiconductor Solutions. It then sold 26% of that subsidiary to Restar Corporation of Japan; the sale was completed on December 7, 2026. The JV brings new Japanese product lines, design know-how and access to Japanese manufacturers in India, which the company did not serve before. It is still small, but it is growing fast and earns about twice the core margin.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Semiconductor business since 2021; JV announced August 4, 2026; business transfer completed September 2026; 26% stake transferred December 7, 2026",
+    "numbers": {
+     "revenue_cr": 170,
+     "revenue_period": "FY26 (about US$20 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": 131,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "we are targeting a revenue of more than US$100 million under the JV (in next three years); this financial year 3x to 4x of last year",
+     "market": "semiconductor distribution market opportunity in India is currently estimated at about INR25,000 crores"
+    },
+    "numbers_note": "US$ figures are converted at 85 per US$ (no rate stated): US$20 million ≈ ₹170 crore and US$100 million ≈ ₹850 crore. The 131% growth is for FY26. The ₹80 crore is the board's approved investment ceiling for the new subsidiary, not plant capex. The price Restar paid for its 26% is not stated in the documents.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The target of more than US$100 million (about ₹850 crore) in three years is about 4.3% of the ₹19,806 crore trailing sales. FY27 guidance of 3-4x FY26's US$20 million implies about ₹510-680 crore this year.",
+    "earnings_effect": "Higher margin: management says it is 'Broadly, it is 2x on margin front'. Working capital is longer (100-plus days), but management says return on capital is above the core business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "last financial year, Rashi alone in semiconductor, we did about $20 million of business."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we are targeting in next three years maximum, we are targeting a revenue of more than US$100 million under the JV."
+     },
+     {
+      "doc": "T1",
+      "quote": "Broadly, it is 2x on margin front."
+     }
+    ],
+    "watch": "The new Japanese product lines are not yet formalised and may not be exclusive, and Japanese-manufacturer customers are still at first-meeting stage."
+   },
+   {
+    "name": "Dell commercial distribution",
+    "kind": "partnership",
+    "what": "The company became one of four Indian distributors for Dell's commercial range: PCs, laptops, servers, storage and monitors. It started from zero in Q2 FY26. By Q1 FY27 Dell made up about 5% of business, and management expects close to a double-digit share of sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Q2 FY26 (July-September 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "next financial year, we think that it should be close to double-digit share",
+     "market": "Dell commercial business, they do to the best of my estimate about $3 billion in India"
+    },
+    "numbers_note": "The 5% is management's figure for Q1 FY27. Dell's US$3 billion India business is about ₹25,500 crore at 85 per US$ (no rate stated).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Dell was already about 5% of Q1 FY27 sales. Management guided to close to a double-digit share, which puts it in the 5-10% band.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, roughly about 5% business has come from the new Dell commercial business in the past quarter, previous quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "But on a Y-o-Y basis, next financial year, we think that it should be close to double-digit share."
+     },
+     {
+      "doc": "T5",
+      "quote": "Dell commercial business, they do to the best of my estimate about $3 billion in India."
+     }
+    ],
+    "watch": "This is one more brand in a four-distributor arrangement, and the company does not disclose Dell figures separately."
+   },
+   {
+    "name": "AI data-centre and enterprise infrastructure projects",
+    "kind": "customer_class",
+    "what": "The company executed a ₹2,000 crore, 4,000-GPU AI data centre for Yotta in FY25. It then deliberately took no large projects in FY26 or H1 FY27, supplying only smaller ₹20-70 crore pieces. Management says it is in almost every AI data-centre bid and wants enterprise business at about 20% of sales.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY25 (Yotta project)",
+    "numbers": {
+     "revenue_cr": 2000,
+     "revenue_period": "FY25 project business (Yotta)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "enterprise, I think next year should be about 20%",
+     "market": "more than INR20,000 crores of orders have been placed (last one quarter, India AI data centre)"
+    },
+    "numbers_note": "No project revenue was booked in FY26 or H1 FY27. The 20% enterprise target likely includes VDA and existing enterprise sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets about 20% of business from enterprise next year. The single Yotta project was ₹2,000 crore, about 10% of the ₹19,806 crore trailing sales.",
+    "earnings_effect": "Lower margin and capital-heavy: management says the margins are lower and that taking such projects would at least double the debt ratio.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Rashi Peripherals was the first company to execute a INR2,000 crores, 512-server, 4,000 GPU AI data center at Yotta very successfully, which included installation as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "To the best of my estimates, last one quarter itself, more than INR20,000 crores of orders have been placed. But there, we chose not to play a very active role because our growth was already at 50%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, enterprise, I think next year should be about 20%."
+     }
+    ],
+    "watch": "No large project has been won in two years, and payment on the Yotta project was delayed."
+   },
+   {
+    "name": "UAE step-down subsidiary",
+    "kind": "geography",
+    "what": "The board approved a Dubai subsidiary under the Singapore unit to serve SAARC customers, who prefer to pick up goods in Dubai or Hong Kong. For now it is meant for execution rather than new business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "February 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4.25,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Investment of up to US$5,00,000 is converted at 85 per US$ (≈ ₹4.25 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure or target for this subsidiary.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "approved the formation of Step-down Subsidiary in UAE, which will be a Wholly-owned (100%)"
+     },
+     {
+      "doc": "T4",
+      "quote": "So at this moment, it is more for execution purpose."
+     }
+    ],
+    "watch": "No business case has been stated, so its contribution is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "AI data-centre project (512 servers, 4,000 GPUs) including installation, executed in FY25; no large order was won in the last year",
+    "customer": "Yotta",
+    "value_cr": 2000,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Rashi Peripherals was the first company to execute a INR2,000 crores, 512-server, 4,000 GPU AI data center at Yotta very successfully, which included installation as well."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-23",
+    "kind": "acquisition",
+    "with": "VDA Infosolutions Private Limited",
+    "what": "Purchase of a 67% stake for cash",
+    "opens": "System integration, cloud, cybersecurity and managed IT services",
+    "value_cr": 368.5,
+    "doc": "F017",
+    "quote": "acquisition of 67% stake in the paid-up equity share capital of VDA Infosolutions Private Limited (“VDA”) for a cash consideration of INR 368.50 Crores"
+   },
+   {
+    "date": "2026-11-24",
+    "kind": "joint_venture",
+    "with": "Restar Corporation, Japan",
+    "what": "Sale of 26% of Rashi Semiconductor Solutions to Restar",
+    "opens": "Japanese semiconductor product lines, design capability and Japanese manufacturer customers in India",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "for secondary sale of 26% shareholding of RSSPL by the Company."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Dell Technologies",
+    "what": "Commercial distribution rights",
+    "opens": "Dell servers, storage and commercial PCs",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Our partnership with Dell Technologies enhanced our commercial portfolio, especially on the server and the storage space"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "WEKA.io",
+    "what": "Strategic partnership",
+    "opens": "AI infrastructure and high-performance workload management",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Entered a strategic partnership with WEKA.io to expand capabilities in AI infrastructure and high-performance workload management"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Teachmint Technologies",
+    "what": "Brand association",
+    "opens": "AI-powered classroom and digital learning solutions",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "our association with Teachmint Technologies enabled us to expand into AI-powered classroom and digital learning solutions."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "ST Finserv",
+    "what": "Non-recourse channel finance programme for partners",
+    "opens": "More purchasing capacity for channel partners without the company taking the credit risk",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So ST Finserv is a channel finance program which we have onboarded and it is a normal term finance program without any recourse to us."
+   },
+   {
+    "date": "2026-04-16",
+    "kind": "acquisition",
+    "with": "RP Tech Electronics Limited (from the Promoters)",
+    "what": "Purchase of 100% shareholding from the promoters",
+    "opens": "not stated",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Acquisition of 100% shareholding of ‘RP Tech"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI data-centre demand has diverted memory capacity, causing a DRAM and NAND shortage and rising prices. Price rises drove about 30 of the roughly 50 points of H1 FY27 growth, and are expected to add 10-15% in H2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "AI data center demand has relocated the world's memory capacity towards high-bandwidth memories, creating a sustained shortage of conventional DRAM and NAND flash along with firm rising prices."
+   },
+   {
+    "condition": "Higher prices are hurting consumer affordability, and management expects consumer unit volumes to fall in H2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "part of the strength reflects channel partner buying ahead of future price increase and higher prices are now affecting consumer affordability."
+   },
+   {
+    "condition": "Windows 10 end of support and the shift to AI PCs are driving a multi-year commercial PC refresh.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The Windows 10 end of support in October 2025 has triggered a multiyear refresh cycle."
+   },
+   {
+    "condition": "Micron has declared its Crucial consumer brand end of life, which will cut a product line the company distributes.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "That's the only little bit concern point that we have since they have declared crucial business as end of life, but they will continue to do Micron business."
+   }
+  ],
+  "summary": "The biggest change at Rashi Peripherals is an industry condition rather than a new business: a memory and component shortage has pushed prices up. That drove roughly 30 of the 50 points of H1 FY27 revenue growth and lifted margins to record levels; management expects the price boost to shrink to 10-15% in H2. The company has also added three things of its own. Dell commercial distribution is already about 5% of sales and is guided to near 10%. The 67% VDA Infosolutions acquisition (₹368.50 crore; VDA had about ₹850 crore of revenue) brings system integration and managed services, which management sizes at about 5% of revenue. The semiconductor business, now a JV with Japan's Restar, did about US$20 million in FY26 and targets more than US$100 million (about ₹850 crore at 85 per US$) within three years, roughly 4% of today's ₹19,806 crore sales, at about twice the core margin. Together VDA and the JV could reach about 10% of sales, consistent with management's 'more than 10%' aim, and they should lift margins. However, they added only about 6 bps to EBITDA in Q2, and they come with acquisition debt, amortisation of intangibles and a proposed ₹900 crore fund-raise. AI data-centre projects, last done in FY25 at ₹2,000 crore, remain an option the company has chosen not to pursue at scale. What is unproven: how lasting the price-driven growth is, whether VDA can be integrated well, and whether the JV can win new Japanese product lines and customers.",
+  "nothing_new_because": null
+ }
+}

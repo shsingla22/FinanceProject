@@ -1,0 +1,434 @@
+{
+ "symbol": "KARAMTARA",
+ "stamp": "2fd25987b9b883625729f01d394f4c57",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:08",
+ "usage": {
+  "input": 57507,
+  "output": 11752,
+  "seconds": 95
+ },
+ "cost_usd": 0.46506800000000004,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5502.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1647.0,
+   "sales_growth_latest_quarter": 0.6194690265486726,
+   "opm_pct": 12.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 552
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854305",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106812811",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848914",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-06",
+    "title": "Investor presentation",
+    "doc_id": "106808932",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015'.",
+    "doc_id": "106783676",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106806396",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106806400",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Intimation pursuant to Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106806401",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Karamtara Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106808890",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Karamtara Engineering Limited has informed the Exchange about copy of Newspaper Publication of unaudited financial results of the Company for the quarter ended on June 30, 2026\".",
+    "doc_id": "106809858",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Disclosure under regulation 30 read with regulation 24(1) of SEBI (Listing Obligations and Disclosure requirements) Regulations, 2015 - Appointment of Director on the Board of an Unlisted Material Subsidiary of the company.",
+    "doc_id": "106811572",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 17, 2026.",
+    "doc_id": "106821364",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Karamtara Engineering Limited has informed the exchange regarding a press release \"Company Secures new orders of Rs. 1199 Cr. across Transmission and Renewable Energy Segments\"\".",
+    "doc_id": "106830273",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Karamtara Engineering Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106848685",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr Ajoy Mehta as Independent Director of the company w.e.f. November 05, 2026.",
+    "doc_id": "106848739",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr Sanjeeb Chaudhuri as Independent Director of the company w.e.f. November 05, 2026.",
+    "doc_id": "106848740",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Cessation — Cessation of NikhilVohra as Senior Management Personnel (SMP) of the company w.e.f. December 07, 2026.",
+    "doc_id": "106881646",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Karamtara Engineering makes steel structures and components for renewable energy and power transmission. Its products are solar module mounting structures, tracker piles and torque tubes, angular and tubular wind towers, lattice transmission line towers up to 1,200 kV, fasteners, and conductor and insulator fittings. It sells to OEM, EPC and IPP customers in more than 50 countries. In Q2 FY27, revenue was ₹1,647 crore, up 62% year on year. Renewable products were 73% of revenue and international sales were 73%. The presentation's revenue chart shows solar at about 71%, transmission lattice towers at about 21%, and fasteners, wind towers and fittings making up the small remainder. Management guides FY27 revenue growth of 60-65% over FY26 revenue of about ₹4,312 crore.",
+  "new": [
+   {
+    "name": "Saudi Arabia multiproduct manufacturing plant",
+    "kind": "geography",
+    "what": "Through its subsidiary Karamtara Renewables Saudi Limited, the company is building its first Middle East plant. The plant will make transmission line towers and solar products, and the presentation adds PEB. Saudi rules require local content in energy projects, so this market cannot be served by exports from India. Management says the plant is almost fully built: sheds are up, machines are arriving, trial production is expected in December and galvanizing trials by March. Management also sees it as a base for neighbouring markets and North Africa.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Saudi subsidiary incorporated in 2024. Trial production expected December 2026 and commercial production in FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A ramp-up of around 12 to 18 months, a meaningful initial revenue contribution next year and a large contribution the following year, with full capacity utilisation by FY29-30.",
+     "market": "Saudi demand linked to Expo 2030 and the 2034 World Cup, plus neighbouring markets and North Africa."
+    },
+    "numbers_note": "No separate capex, capacity or revenue figure is given for Saudi. H2 FY27 capex of ₹200-250 crore covers Saudi together with Bhachau projects. Management says Saudi plus the new Kutch capacity takes total saleable capacity to about 1.4 million tonnes, from 879,800 MT p.a. today.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no revenue, tonnage or capex figure for Saudi alone. It is only part of the planned rise in total saleable capacity from 879,800 MT p.a. to about 1.4 million tonnes, which also includes the Bhachau additions.",
+    "earnings_effect": "Management expects margins from local manufacturing in Saudi to be far better than the company's current margins. Capex is already being spent before any revenue arrives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are setting up a multiproduct facility catering to transmission line towers and solar products."
+     },
+     {
+      "doc": "T1",
+      "quote": "We anticipate a ramp up period of around 12 to 18 months with a meaningful initial revenue contribution next year and a large contribution in the following year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So as we know, we start producing in Saudi Arabia, we feel that the margin percentage will be far better than, you know, what you have seen this far."
+     }
+    ],
+    "watch": "Several risks remain: the plant has not started trial production, port delays have already raised its capex, and no order book or revenue figure for Saudi has been disclosed."
+   },
+   {
+    "name": "Pre-engineered buildings (PEB) for data centres",
+    "kind": "business_line",
+    "what": "The company is entering pre-engineered steel buildings, aimed mainly at data centres. Management says existing customers moving into data centres asked it to supply structures on short delivery timelines. A dedicated PEB facility at Bhachau will start with 100,000 tonnes of capacity. A business head and a design team have joined, sheds are up, and machines are being ordered. Trials are expected around March-April 2027, and the plant should be ready around the start of FY28. Management also mentions possible data-centre work in the US.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced as a growth engine on the Q1 FY27 call (October 2026). Plant expected to be ready around the beginning of FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Start with 100,000 tonnes of capacity at Bhachau, with trials by March-April. Some revenue in FY28 and a larger ramp-up the year after.",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated in tonnes only. No revenue, order or capex figure is given for PEB.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "100,000 tonnes is about 11% of today's 879,800 MT p.a. saleable capacity, and about 7% of the roughly 1.4 million tonnes planned after all capex. Even at full use, that points to a mid-single-digit to high-single-digit share of sales three years out.",
+    "earnings_effect": "Management says the margin profile should be similar to its other businesses, and declined to quantify it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Third, pre -engineered buildings primary for data centers."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are looking to start with 100,000 tonnes of capacity in our Bhachau plant"
+     },
+     {
+      "doc": "T2",
+      "quote": "And we believe that the margin profile is similar to what we are able to do in our other businesses."
+     }
+    ],
+    "watch": "This is a new product category with no orders disclosed yet, and its machines are still being ordered."
+   },
+   {
+    "name": "Transmission tower scale-up (new Bhachau plant, North American orders)",
+    "kind": "capacity",
+    "what": "Transmission towers were the company's original business, but its capacity had moved to solar since 2021-22. A large new lattice-tower plant at Bhachau started in Q1 FY27, and a new rolling mill and a tower testing facility are being added. Transmission's share of revenue rose from about 13% in Q1 FY27 to about 20-21% in Q2. Management is winning large export orders, including about ₹550 crore in the US and a very large order from Canada, and calls transmission a key growth driver alongside Saudi.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Bhachau transmission tower facility commenced operations in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 550,
+     "capex_cr": null,
+     "target": "The share will stay at about 20% this year and will definitely improve from next year onwards, from India and Saudi Arabia. The Bhachau plant is expected to reach peak capacity in 6 to 9 months, per the October 2026 call.",
+     "market": "Management describes power transmission as being in a supercycle for the next decade, driven by renewable evacuation and grid upgrades to 765 kV."
+    },
+    "numbers_note": "The 20% share is from the Q2 FY27 call. The presentation chart shows 21% for Q2 FY27 and 13% for Q1 FY27. The ₹550 crore is a single US order mentioned on the call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Transmission is already about 20% of sales. Management says the share will rise from FY28 as Bhachau and Saudi ramp up, so it could move toward the top of this band or above it.",
+    "earnings_effect": "Management says margins are broadly similar across products. Better use of the new capacity is expected to lift overall margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think this quarter we have had a 20% share for transmission which will continue to keep growing."
+     },
+     {
+      "doc": "P2",
+      "quote": "Manufacturing facility for Lattice Structures for Transmission Line Towers in Bhachau , Gujarat, commenced operations in Q1 FY27"
+     },
+     {
+      "doc": "T2",
+      "quote": "we feel, by the next 6 to 9 months, we should be hitting peak capacity in that facility also."
+     }
+    ],
+    "watch": "Growth depends on export orders where freight is only partly passed through, and on receivables that have lengthened with the international mix."
+   },
+   {
+    "name": "Defence and aerospace subsidiary",
+    "kind": "business_line",
+    "what": "The company has formed a subsidiary, Karamtara Defence & Aerospace Limited, which the presentation calls a proposed wholly owned subsidiary. It will evaluate manufacturing for the defence and aerospace sectors, building on the company's fasteners, stamping and forging-type capabilities. Management says three or four options are under discussion and it is building a team. Product selection and the capex plan are not yet decided.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Subsidiary disclosed around the Q2 FY27 results (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to give any guidance.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, capex, capacity or revenue targets are stated, so there is nothing to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Product selection and the associated capital expenditure plan remain under evaluation"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have been looking at it for a while and now we have become more serious that's why the subsidiary was formed"
+     }
+    ],
+    "watch": "It is not yet known what the subsidiary will make or how much will be invested."
+   },
+   {
+    "name": "Solar stamping parts facility",
+    "kind": "product",
+    "what": "A new facility for solar stamping parts is being set up at Boisar/Tarapur, and the presentations list it as a new upcoming product. It extends the company's solar structures range, which it sells as a one-stop shop.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under process as of Q1-Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also have one solar stamped part facility coming up in Boisar."
+     },
+     {
+      "doc": "P1",
+      "quote": "Setting -up manufacturing facility for Solar Stamping Parts"
+     }
+    ],
+    "watch": "Its size is undisclosed and it may stay a small add-on to the solar range."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-27",
+    "what": "New orders across the transmission and renewable energy segments",
+    "customer": null,
+    "value_cr": 1199,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "has received a significant order aggregating to approximately ₹ 1199 Crore (One Thousand One Hundred Ninety -Nine Crore )."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Single large transmission tower order in the US, received the day before the 6 November 2026 call",
+    "customer": null,
+    "value_cr": 550,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We incidentally just one very large 550 crore order yesterday in the US, the order has just come in yesterday"
+   },
+   {
+    "date": null,
+    "what": "Very large transmission order from Canada",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have had one very large order from Canada."
+   }
+  ],
+  "order_book": {
+   "value_cr": 6500,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on 30th September, we have order book of Rs. 6,500 crores."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Management says power transmission is in a decade-long investment cycle, driven by renewable evacuation needs and grid upgrades to 765 kV.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "we are in a supercycle for the next decade or so"
+   },
+   {
+    "condition": "In the US, steel is in short supply and local prices are 30-40% above Indian supply. The 50% Section 232 tariff is passed through to buyers.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "They're about 30% to 40% higher than what they're able to buy from India if they buy locally."
+   },
+   {
+    "condition": "US power demand from chips and data centres is driving transmission and structural demand there.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the demand is very strong and is led by basically what's happening with chips and data centers being put up there"
+   },
+   {
+    "condition": "Ocean and land freight costs are elevated globally because of the Middle East crisis. This hit margins and stalled some Middle East and Africa dispatches, and freight is only partly passed through outside North America.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "That has increased the shipment cost and the delivery costs globally."
+   },
+   {
+    "condition": "Australian anti-dumping duties on Chinese products are opening that market to the company.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "there is anti -dumping duty put on a lot of the products, a lot of Chinese products."
+   }
+  ],
+  "summary": "Karamtara is mostly a solar-structure exporter, with solar at about 71% of Q2 FY27 sales and international sales at 73%. Most of what is new is capacity and markets rather than technology. Transmission towers, the company's original business, are growing back fast on a new Bhachau plant: they rose from about 13% to about 20-21% of quarterly sales, helped by large export orders such as a ₹550 crore US order and a ₹1,199 crore order announcement. Two genuinely new legs are still being built. The Saudi Arabia plant is expected to start trial production in December 2026, with meaningful revenue from FY28 and full use by FY29-30. A 100,000-tonne PEB plant for data centres is due around the start of FY28 and could reach roughly 5-10% of sales if filled. Management says Saudi margins should be far better than today's 11.9% EBITDA margin and that PEB margins should be similar. It also expects better plant utilisation, as freight costs ease, to lift margins from the current freight-hit level. Compared with the October call, the November call shows a higher margin (11.9% vs 11.0%), a higher transmission share, an unchanged 60-65% FY27 growth guidance, and a newly formed defence and aerospace subsidiary that has no products or capex decided yet. Still unproven: Saudi and PEB revenue, any defence business, and working capital, since receivables are about 94 days and H1 operating cash flow was only ₹114 crore.",
+  "nothing_new_because": null
+ }
+}

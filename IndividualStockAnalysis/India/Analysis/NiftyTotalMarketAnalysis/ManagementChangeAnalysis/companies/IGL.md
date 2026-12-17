@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## IGL — Indraprastha Gas Ltd.
 
@@ -10,8 +10,9 @@
 |---|---|---|---|---|
 | **Managing Director** | Kamal Kishore Chatiwal (moved to another role in the company or group; last day 2026-06-05) | Kumar Shanker (group company; from 2026-06-05) | effective | 2026-06-05 |
 
-- **Why Kamal Kishore Chatiwal is leaving, in the filing's words:** “Shri Kamal Kishore Chatiwal has ceased to be a Managing Director & Director of the Company w.e.f. June 05, 2026 and has been repatriated to GAIL.” Stays on as: repatriated to GAIL (role not stated).
-- In the documents: “He has taken over charge from Shri Kamal Kishore Chatiwal w.e.f. June 05, 2026.” — [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf)
+- **Why Kamal Kishore Chatiwal is leaving, in the filing's words:** “Shri Kamal Kishore Chatiwal has ceased to be a Managing Director & Director of the Company w.e.f. June 05, 2026 and has been repatriated to GAIL.” Stays on as: repatriated to GAIL (promoter company).
+- In the documents: “This is inform that Shri Kumar Shanker (DIN: 09533240) has been nominated by Promoter Company i.e. GAIL (India) Limited (GAIL) as Managing Director of Indraprastha Gas Limited.” — [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf)
+  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
 
 *All 4 filing(s) read for the seats:* [2026-07-08 Shareholders meeting](https://nsearchives.nseindia.com/corporate/IGL1_08072026160848_IGLPostalBallotNotice08072026.pdf) · [2026-06-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/IGL1_05062026180112_IGLChangeinMD05062026.pdf) · [2026-05-18 Change in Management](https://nsearchives.nseindia.com/corporate/IGL1_18052026194221_ChangeinCFO18052026.pdf) · [2025-09-26 Shareholders meeting](https://nsearchives.nseindia.in/corporate/IGL1_26092025162101_IGLAGMProceedings2025.pdf)
 
@@ -19,10 +20,10 @@
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 14,000 | 14,928 | 16,168 |
-| Sales growth (%) | -0.9 | 6.6 | 8.3 |
-| Operating profit (₹ cr) | 2,388 | 1,994 | 1,844 |
-| Operating profit margin (%) | 17.1 | 13.4 | 11.4 |
+| Sales (₹ cr) | 14,000 | 14,913 | 16,168 |
+| Sales growth (%) | -0.9 | 6.5 | 8.4 |
+| Operating profit (₹ cr) | 2,388 | 1,979 | 1,876 |
+| Operating profit margin (%) | 17.1 | 13.3 | 11.6 |
 | PAT (₹ cr) | 1,983 | 1,713 | 1,544 |
 | PAT growth (%) | 20.9 | -13.6 | -9.9 |
 | PAT margin (%) | 14.2 | 11.5 | 9.5 |
@@ -37,8 +38,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/IGL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹152.12 on 2026-05-15 (the close before) → ₹148.23 on 2026-11-26: **-2.6%**; Nifty 500 +6.9% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Kamal Kishore Chatiwal** — Managing Director, in the seat since FY2023 per the annual reports on file.
@@ -48,9 +47,9 @@ The company's results while they held the seat (the year before they took it, to
 | Mar 2022 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 7,710 | 16,168 | +20.3% a year over 4 years |
-| Operating profit (₹ cr) | 1,894 | 1,844 | -0.7% a year over 4 years |
+| Operating profit (₹ cr) | 1,894 | 1,876 | -0.2% a year over 4 years |
 | PAT (₹ cr) | 1,502 | 1,544 | +0.7% a year over 4 years |
-| Operating profit margin (%) | 24.6 | 11.4 | -13.2 pts |
+| Operating profit margin (%) | 24.6 | 11.6 | -13.0 pts |
 | ROCE (%) | 27.0 | — | — |
 | ROE (%) | 19.8 | 13.4 | -6.4 pts |
 | Borrowings (₹ cr) | 108 | 98.0 | -10 |
@@ -59,12 +58,12 @@ The company's results while they held the seat (the year before they took it, to
 
 **Kumar Shanker** — Managing Director. from: group company; experience: more than 31 years; qualifications: Chemical Engineer from B.I.T.S. Pilani.
 
-The filing's own profile: “Shri Kumar Shanker is a Chemical Engineer from B.I.T.S. Pilani with more than 31 years of rich and diverse experience in the natural gas industry encompassing commissioning and operations of gas processing plants, project management of petrochemical units, corporate strategy & planning, marketing, regulatory functions and CGD sector. He has extensive experience in regulatory matters across a wide spectrum of areas related to grant of authorizations, open access, pipeline tariffs, affiliate-code of conduct etc.”
+The filing's own profile: “Shri Kumar Shanker is a Chemical Engineer from B.I.T.S. Pilani with more than 31 years of rich and diverse experience in the natural gas industry encompassing commissioning and operations of gas processing plants, project management of petrochemical units, corporate strategy & planning, marketing, regulatory functions and CGD sector. He has extensive experience in regulatory matters across a wide spectrum of areas related to grant of authorizations, open access, pipeline tariffs, affiliate-code of conduct etc. ... Prior to Joining Indraprastha Gas Limited, Shri Kumar Shanker was Managing Director of Maharashtra Natural Gas Limited (MNGL).”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Managing Director | Maharashtra Natural Gas Limited (MNGL) | — | — |
-| worked in various business verticals | GAIL (GAIL) | — | — |
+| various business verticals | GAIL (India) Limited (GAIL) | — | — |
 
 ### 5. On the calls
 

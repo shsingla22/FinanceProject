@@ -1,0 +1,691 @@
+{
+ "symbol": "UBL",
+ "stamp": "3fee16834653d590d1c13bafb18553fc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:03",
+ "usage": {
+  "input": 21556,
+  "output": 8232,
+  "seconds": 62
+ },
+ "cost_usd": 0.250864,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9927.0,
+   "sales_prev_ttm_cr": 9240.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2537.0,
+   "sales_growth_latest_quarter": 0.235752557233317,
+   "opm_pct": 10.0,
+   "industry": "Breweries & Distilleries",
+   "broad_industry": "Beverages",
+   "market_value_rank": 260
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839642",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734415",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616379",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537149",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831138",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-02",
+    "title": "Investor presentation",
+    "doc_id": "106766223",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Update on Greenfield Brewery in Uttar Pradesh\".",
+    "doc_id": "106452002",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Product launch — Product launch",
+    "doc_id": "106454111",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Product launch — Product launch",
+    "doc_id": "106490051",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Agreements — Agreements",
+    "doc_id": "106500631",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI LODR Regulations 2015-Productivity and Cost Effectiveness Program'.",
+    "doc_id": "106507074",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Product launch — Product launch",
+    "doc_id": "106509556",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — United Breweries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528986",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106533891",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106540831",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106551389",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106556629",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Update on Greenfield Brewery in Uttar Pradesh'.",
+    "doc_id": "106560468",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Product launch — Product launch",
+    "doc_id": "106575388",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106578131",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106578200",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106594133",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Media Release'.",
+    "doc_id": "106598388",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106600349",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — United Breweries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610217",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Ms Parul Malhotra as Other of the company w.e.f. July 01, 2026.",
+    "doc_id": "106610230",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106612483",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Product launch — Product launch",
+    "doc_id": "106613032",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106618902",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Closure of Operations of Ludhiana Brewery/Unit'.",
+    "doc_id": "106627202",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Product launch — Product launch",
+    "doc_id": "106629948",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Communication to Members of the Company - Transfer of Shares to Investor Education and Protection Fund'.",
+    "doc_id": "106680121",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106684609",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106692142",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"United Breweries Limited Commissions New Canning Line at Nizam Brewery, Strengthening Premium Portfolio and Supply Chain Capabilities\".",
+    "doc_id": "106701414",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Communication to Members of the Company - Intimation on tax deduction on dividend for the financial year 2025-26'.",
+    "doc_id": "106705480",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — United Breweries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725167",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Product launch — Product launch",
+    "doc_id": "106755930",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"United Breweries Limited - Set to Commission New Canning Line at Ellora Brewery, strengthening Kingfisher Growth in Maharashtra\".",
+    "doc_id": "106763764",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106770598",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106800904",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106808524",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Product launch — Product launch",
+    "doc_id": "106812645",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Financial Results",
+    "doc_id": "106831112",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Updates — 'Intimation under Regulation 30(13) of SEBI Listing Regulations'.",
+    "doc_id": "106861111",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'New Product Launch'.",
+    "doc_id": "106862666",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106865648",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106886209",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "United Breweries Ltd. is an Indian brewer and part of the HEINEKEN Company. Its filings describe it as making mainstream and premium beer under the Kingfisher (including Kingfisher Ultra) and Heineken® brands, sold state by state in India's regulated liquor market, and it now also sells Amstel-branded packaged drinking water. Sales over the last four quarters to September 2026 were ₹9,927 crore, up about 7.4% from ₹9,240 crore in the four quarters before. The latest quarter was ₹2,537 crore, up 23.6% year on year, at a 10% operating margin. The documents give no split of sales by segment or brand. The four call-transcript filings (T1–T4) and the two presentation filings (P1–P2) contain only cover letters with web links, not the transcripts or slides, so no management commentary or guidance is available here.",
+  "new": [
+   {
+    "name": "Greenfield brewery at Unnao, Uttar Pradesh",
+    "kind": "capacity",
+    "what": "UBL is building a new brewery on industrial land allotted by UPEIDA in Unnao district, Uttar Pradesh. It is designed for 1.3 million hectolitres a year and will make both mainstream and premium beer, including Heineken®, in cans and bottles. The lease deed was registered in November 2025 and environmental clearance was received on March 17, 2026. It is the largest single capacity step disclosed in the year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Intimation first made February 13, 2025; lease registered November 21, 2025; environmental clearance dated March 17, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is stated as 1.3 million hectolitres per annum. No capex, start date or existing total capacity is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the plant's capacity (1.3 million hectolitres a year) but not the company's total capacity, its volumes or revenue per hectolitre. The plant's possible revenue therefore cannot be set against ₹9,927 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "for the proposed Greenfield Brewery with capacity of 1.3 million hectolitres per annum at Brewery Project located at Plot No. 3, Industrial Manufacturing & Logistics Cluster, Unnao, Uttar Pradesh, subject to conditions."
+     },
+     {
+      "doc": "F001",
+      "quote": "The proposed facility will manufacture both mainstream and premium products, including Heineken®, with provision for production in both cans and bottles."
+     }
+    ],
+    "watch": "No construction timeline, capex or commissioning date is stated, and the clearance is subject to conditions."
+   },
+   {
+    "name": "New canning lines (Nizam Brewery, Telangana; Ellora Brewery, Maharashtra)",
+    "kind": "capacity",
+    "what": "UBL commissioned a new canning line at its existing Nizam Brewery in Telangana in July 2026. The line is designed mainly for certain premium Kingfisher and Heineken® products. In September 2026 the company said it is set to commission another canning line at its Ellora Brewery to support Kingfisher's growth in Maharashtra. These lines add can packaging at existing breweries to support the premium portfolio and supply chain.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Nizam line commissioned July 17, 2026; Ellora line announced as set to commission September 1, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given for either canning line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "we would like to inform that the Company has completed the capacity addition by commissioning the new canning line at its existing Nizam Brewery in Telangana."
+     },
+     {
+      "doc": "F029",
+      "quote": "The facility has commenced operations with the successful completion of its first product trial and is designed primarily to produce certain premium products of Kingfisher and Heineken®."
+     },
+     {
+      "doc": "F033",
+      "quote": "UBL Set to Commission New Canning Line at Ellora Brewery, strengthening Kingfisher Growth in Maharashtra"
+     }
+    ],
+    "watch": "The filings do not say whether the Ellora line has actually been commissioned, or how much these lines add to volumes."
+   },
+   {
+    "name": "Heineken® Silver state-by-state rollout",
+    "kind": "product",
+    "what": "Heineken® Silver is a premium mild lager. It launched in New Delhi in November 2025 and has since been extended to Haryana, Kerala, Odisha, Madhya Pradesh, Assam and Puducherry. It sits in the premium segment, which the promoter Heineken N.V. said grew in the mid-teens in January–March 2026. This premium segment growth was led by Kingfisher Ultra, not by Heineken® Silver.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "November 25, 2025 (New Delhi)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The mid-teens premium growth comes from Heineken N.V.'s trading update for January–March 2026 and covers the whole premium segment, not this product alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, volume or share figure is given for Heineken® Silver or for the premium segment's share of the company's sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "we wish to inform that ‘Heineken Silver’ will be available in ‘New Delhi’ with effect from November 25, 2025."
+     },
+     {
+      "doc": "F032",
+      "quote": "we wish to inform that ‘Heineken®Silver’ will be available in the states of Kerala, Odisha and Madhya Pradesh with effect from August 25, 2026."
+     },
+     {
+      "doc": "F017",
+      "quote": "The premium segment delivered a strong quarter, with growth in the mid-teens, led by Kingfisher Ultra."
+     }
+    ],
+    "watch": "It is a new variant within an existing premium franchise, and its own contribution to sales is not disclosed."
+   },
+   {
+    "name": "Kingfisher Smooth and Smooth Strong range",
+    "kind": "product",
+    "what": "Kingfisher Smooth is a lower-bitterness mainstream beer meant to reinforce Kingfisher's leadership in the mainstream segment. It was launched alongside strong-beer variants: Kingfisher Smooth Strong Premium Beer (Rajasthan, January 2026; Maharashtra, March 2026) and Kingfisher Super Smooth Strong Premium Beer (Karnataka, January 2026). Kingfisher Smooth was extended to Arunachal Pradesh in November 2026. These are variants of the core Kingfisher brand.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "January 7, 2026 (Kingfisher Smooth Strong Premium Beer in Rajasthan)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or volume figure is given for the Smooth range.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "We launched Kingfisher Smooth, a lower bitterness beer to reinforce Kingfisher's leadership in the mainstream segment."
+     },
+     {
+      "doc": "F003",
+      "quote": "we wish to inform that ‘Kingfisher Smooth Strong Premium Beer’ will be available in ‘Rajasthan’ with effect from January 07, 2026."
+     }
+    ],
+    "watch": "This is a refresh of the existing mainstream brand and may largely replace existing Kingfisher volumes rather than add new ones."
+   },
+   {
+    "name": "Amstel Grande Packaged Drinking Water",
+    "kind": "product",
+    "what": "UBL launched Amstel Grande Packaged Drinking Water in Uttar Pradesh on May 7, 2026. The filing classifies it in the category 'Water'. It is a non-beer product sold under a beer brand name.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "May 7, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one state launch is disclosed, with no sales, volume or target figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "we wish to inform that ‘Amstel Grande Packaged Drinking Water’ will be available in the state of ‘Uttar Pradesh’ with effect from May 07, 2026."
+     }
+    ],
+    "watch": "No further rollout is disclosed, and its purpose (a standalone business or a brand extension) is not explained."
+   },
+   {
+    "name": "UB-301 proprietary malting barley variety",
+    "kind": "technology",
+    "what": "UBL's research team at Patiala developed UB-301, its first proprietary malting barley variety, entirely in-house. The variety received varietal protection rights from the Protection of Plant Varieties and Farmers' Rights Authority in December 2026. The company says it will let it progressively replace imported premium malting barley, which bears on raw-material sourcing costs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Varietal protection granted, announced December 14, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a sourcing input, not a product the documents say will be sold, so its direct sales contribution is negligible. Any effect would come through raw-material cost, and no figure is given for that.",
+    "earnings_effect": "The company frames it as import substitution and stronger long-term sourcing. No cost saving is quantified.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "the development paves the way for UBL to progressively replace imported premium malting barley with an indigenously developed alternative, while creating greater economic value for Indian farmers."
+     }
+    ],
+    "watch": "No timeline or volume of import replacement is given, and the scale of farmer adoption is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-20",
+    "kind": "partnership",
+    "with": "Soufflet Malt",
+    "what": "Soufflet Malt is building a new malthouse in India in partnership with UBL.",
+    "opens": "Local malt supply for UBL's brewing, according to the press release title. No further terms are given.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Soufflet Malt builds a new malthouse in India in partnership with United Breweries Limited to strengthen the brewing ecosystem"
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "partnership",
+    "with": "An unnamed Contract Brewing Unit in Punjab",
+    "what": "A long-term capacity lease agreement, entered alongside the closure of UBL's own Ludhiana brewery effective June 30, 2026.",
+    "opens": "Secured supply of the company's beer in Punjab and neighbouring states including Delhi without running its own brewery there.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "We have entered into a long-term capacity lease agreement with a Contract Brewing Unit, thereby secured the supplies of the Company’s beer in the State of Punjab and the neighbouring States, including Delhi."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A strict and state-varying regulatory and tax regime for beer in India.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F005",
+    "quote": "The Indian beer market is known for its unique set of challenges, including stringent regulatory frameworks, high taxation, and varying state-level policies."
+   },
+   {
+    "condition": "Rising raw-material costs and strong competition from domestic and international brewers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F005",
+    "quote": "Additionally, the rising cost of raw materials, and strong competition from both domestic and international players have made it a tough environment for breweries to sustain and expand operations."
+   },
+   {
+    "condition": "Demand is shifting toward premium beer, with the premium segment growing in the mid-teens in January–March 2026.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F017",
+    "quote": "The premium segment delivered a strong quarter, with growth in the mid-teens, led by Kingfisher Ultra."
+   },
+   {
+    "condition": "India remains an under-penetrated beer market with long-term growth room.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F005",
+    "quote": "Whilst India remains a structurally under-penetrated beer market"
+   }
+  ],
+  "summary": "Little at United Breweries is genuinely new: it remains a beer company, and the year's changes are mostly capacity, packaging and brand extensions. The largest step is a 1.3 million hectolitre greenfield brewery in Uttar Pradesh, which has land and environmental clearance but no stated capex or start date. The company has also commissioned a canning line at its Nizam Brewery and is adding one at Ellora. It rolled out Heineken® Silver across several states and launched the Kingfisher Smooth and Smooth Strong range, while the premium segment grew in the mid-teens (led by Kingfisher Ultra). The most novel items are Amstel Grande packaged drinking water in Uttar Pradesh and UB-301, an in-house malting barley variety meant to replace imported barley. Alongside these sit a malthouse partnership with Soufflet Malt and a move to contract brewing in Punjab after closing the Ludhiana brewery. None of these comes with a revenue, volume or cost figure, so none can be sized against ₹9,927 crore of annual sales or tied to earnings; sales growth of 23.6% in the latest quarter cannot be attributed to any of them from these documents. The call transcripts and presentations supplied are only cover letters with links, so no management guidance was available to test any of this.",
+  "nothing_new_because": null
+ }
+}

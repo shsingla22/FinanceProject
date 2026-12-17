@@ -146,7 +146,7 @@ From the documents:
 - *call of 19 Aug 2026* — “the labor cost, which went up with the government of Haryana, they jacked up by almost 40%”
 - *call of 12 Nov 2026* — “And we are -- and we are seeing that the trend of the hybrid vehicles is actually going up tremendously.”
 
-**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 61 other companies read, 98% have a condition working for them that is at least moderate.
 
 ## Management
 

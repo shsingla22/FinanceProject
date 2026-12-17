@@ -1,0 +1,947 @@
+{
+ "symbol": "BLS",
+ "stamp": "91ad2451489f80804032e97a3c0f3610",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:28",
+ "usage": {
+  "input": 115628,
+  "output": 17275,
+  "seconds": 132
+ },
+ "cost_usd": 0.808012,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3415.0,
+   "sales_prev_ttm_cr": 2654.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 973.0,
+   "sales_growth_latest_quarter": 0.3202170963364994,
+   "opm_pct": 26.0,
+   "industry": "Tour, Travel Related Services",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 607
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854441",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748433",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640217",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532287",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448865",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842493",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732242",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437039",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — BLS International Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437066",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"PRESS RELEASE\".",
+    "doc_id": "106437192",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106437239",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437731",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Sale or disposal — closure/ strike off of Reired BLS International Services Private Limited (Wholly owned Subsidiary of the Company)",
+    "doc_id": "106438303",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Acquisition — Acquisition of BLS International LLC, Armenia by BLS International FZE.",
+    "doc_id": "106462097",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Update - Hon ble High Court of Delhi sets aside the Debarment imposed by the Ministry of External Affairs (MEA), Government of India",
+    "doc_id": "106471662",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Response to Query on Submission of financial results for the period ended September 30, 2025 in Machine Readable and Searchable Form of BLS International Services Limited ( the Company )'.",
+    "doc_id": "106473955",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Acquisition — Acquisition of 95% share capital of MVA INTERNATIONAL W.L.L by BLS International FZE",
+    "doc_id": "106516603",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523467",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"BLS International Services Ltd continue to report strong financial performanceAchieved FY25 full-year financials in 9MFY26\".",
+    "doc_id": "106523507",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — BLS International Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524033",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Acquisition — Acquisition of BLSEC S.A.S by BLS International FZE, Wholly owned subsidiary of the Company",
+    "doc_id": "106555082",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — update on Strike Off of Reired BLS International Services Private Limited (WOS of the Company)",
+    "doc_id": "106576325",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Sale or disposal — BLS International Services Limited has informed the Exchange that Reired BLS International Services Private Limited (Wholly owned subsidiary of the Comapny) has been strike off/ closed.",
+    "doc_id": "106617492",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — BLS International Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630492",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — change in Management of the following:- Appointment of Mr. Gaurav Aggarwal under category of SMP- Re-appointment of Mr. RSP Sinha (DIN: 00300530), as an Non-Executive Independent Director - Re-appointment of M/s. Nangia & Company, LLP, Chartered Accountant (Firm Reg. No. 002391C/N500069) as the Internal Auditors of the Company",
+    "doc_id": "106630578",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"BLS International Continues its Remarkable Growth Trajectory, Delivers Exceptional Performance across all Key Metrics\".",
+    "doc_id": "106630620",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Outcome of the meeting of Nomination and Remuneration Committee held on Tuesday, May 19, 2026",
+    "doc_id": "106630678",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Resignation of Senior Management Personnel ( SMP )",
+    "doc_id": "106651256",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106651470",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Acquisition — Acquisition of equity share capital of Atyati Technologies Private Limited by BLS E-Services Limited, a listed subsidiary of the Company.",
+    "doc_id": "106684879",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Acquisition — BLS International Services Limited has informed the Exchange that BLS International FZE, Wholly owned subsidiary of the Company has subscribed 100% share capital of BLS International Services Japan Co. Ltd. ( BLS Japan ).",
+    "doc_id": "106691890",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"BLS International Services Limited Assigned ICRA AA-(Stable) / ICRA A1+ Ratings a Notch Above Its Existing Long-Term and Short-Term Grades\".",
+    "doc_id": "106726775",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — BLS International Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732140",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"BLS International Delivers Strong Q1FY27 Performance, Reinforcing Growth Outlook\".",
+    "doc_id": "106732232",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr Manoj Joshi as Non- Executive Independent Director of the company w.e.f. August 07, 2026.",
+    "doc_id": "106732302",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr Shikhar Aggarwal as Managing Director of the company w.e.f. Jun 17, 2027.",
+    "doc_id": "106732315",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Amalgamation/Merger — Merger of Step down Subsidiary of the Company",
+    "doc_id": "106748724",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — Acquisition of additional equity stake in BLS E-Services Limited",
+    "doc_id": "106751275",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Sale or disposal — Deregistration of Visametric LLC, Tajikistan, Step down subsidary of the Company",
+    "doc_id": "106752918",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — Media Release with reference to categorically rejects allegations of Involvement in Visa Irregularities appearing in various Media Reports",
+    "doc_id": "106754070",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Business Responsibility & Sustainability Report'.",
+    "doc_id": "106761700",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Web Link Letter",
+    "doc_id": "106761713",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106799319",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — change in Statutory Auditors of step-down subsidiary of the Company",
+    "doc_id": "106801202",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — BLS International Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841685",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"BLS International Reports Strong Q2 & H1 FY27 Performance; Revenue Grows to Rs. 973 Crores, the Highest Ever\".",
+    "doc_id": "106842120",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Cessation — Completion of tenure of Mr. Sarthak Behuria as Independent Director of the company w.e.f. November 10, 2026.",
+    "doc_id": "106854375",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Cessation — Resignation of Dharak Mehta as Company Secretary & Compliance Officer of the company w.e.f. November 13, 2026.",
+    "doc_id": "106860053",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106860819",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — Change in address of Registrar and Share Transfer Agent",
+    "doc_id": "106866065",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BLS International runs visa, passport, consular and citizen-service centres on outsourced contracts for 46 client governments across 100+ countries, earning fees and value-added-service income from applicants. Through its listed subsidiary BLS E-Services it also runs a Digital Services business: business-correspondent (last-mile) banking, loan distribution, and government-to-citizen services. In Q2 FY27 Visa & Consular was about 52% of revenue (₹510 crore, about 42% EBITDA margin) and Digital Services about 48% (₹463 crore, 7.4% margin), against 62%/38% a year earlier. Visa & Consular still earns about 86% of EBITDA.",
+  "new": [
+   {
+    "name": "UIDAI Aadhaar Seva Kendra contract",
+    "kind": "order",
+    "what": "A six-year contract from the Unique Identification Authority of India to set up and run district-level Aadhaar centres on a user-pay model, booked under BLS International itself. Centres are being rolled out in three phases. ₹75 crore of a planned ₹125 crore had been invested by August 2026. Revenue started small (₹17.5 crore in Q1 FY27), and management expects the full revenue run-rate from Q4 FY27 to Q1 FY28.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Won in FY26 (announced on the November 2025 call); rollout started early 2026",
+    "numbers": {
+     "revenue_cr": 17.5,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2500,
+     "capex_cr": 125,
+     "target": "about INR 2,500 crores of total revenue over the six years",
+     "market": null
+    },
+    "numbers_note": "The November 2025 and February 2026 calls gave the contract value as about ₹2,000 crore. The May, August and November 2026 calls say ₹2,500 crore, and the latest figure is used here. The capex figure is the stated total; ₹75 crore had been spent by August 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹2,500 crore over six years is roughly ₹415 crore a year once fully ramped. That is about 12% of trailing sales of ₹3,415 crore, but about 6–7% of the FY30 target of ₹6,300–6,500 crore.",
+    "earnings_effect": "Lower margin than the visa business. The latest guidance is a 10–15% EBITDA margin; the May 2026 call had said 15–20%. Depreciation and lease costs rose ahead of the revenue, during an investment phase.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have invested about INR 75 crores so far, and the entire project will be completed with an investment of about INR 125 crores. This is a six-year contract, as we have explained, and it is expected to generate about INR 2,500 crores of total revenue over the six years."
+     },
+     {
+      "doc": "T2",
+      "quote": "This is expected to be a relatively lower-margin business, with an EBITDA margin of about 10% to 15%."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will complete the entire investment in the next quarter, and by the fourth quarter, we expect the full revenue to start coming in."
+     }
+    ],
+    "watch": "Revenue is per transaction, so the stated value depends on volumes, and the margin guidance has already been cut from 15–20% to 10–15%."
+   },
+   {
+    "name": "Atyati Technologies acquisition (BC network and banking software)",
+    "kind": "acquisition",
+    "what": "BLS E-Services acquired 100% of Bangalore-based Atyati Technologies on 2 July 2026. Atyati brings a business-correspondent network that serves mainly non-SBI banks (BLS's own BC business is mostly SBI) and a software business selling to banks and NBFCs. It was consolidated for the full Q2 FY27 and helped Digital revenue grow 66%. Atyati's lending (JLG) business is being sold by slump sale.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired 2 July 2026",
+    "numbers": {
+     "revenue_cr": 275,
+     "revenue_period": "Last financial year (pre-acquisition)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst on the August 2026 call cited a ₹138 crore acquisition cost from the footnotes, and management confirmed the deal was completed. The revenue figure covers both the BC and technology segments before the JLG business was sold.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹275 crore of annual revenue is about 8% of trailing sales of ₹3,415 crore.",
+    "earnings_effect": "Low margin. ₹20–21 crore EBITDA on ₹275 crore revenue is about 7.5%, similar to the Digital segment's 7.4%. Management sees scope to improve margins as Atyati is integrated.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "has successfully acquired 100% equity share capital of the Atyati Technologies Private Limited (ATPL) on July 02, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "Aryan, last year, across these two segments, they had about INR 275 crores of revenue and about INR 20 crores to INR 21 crores of EBITDA."
+     },
+     {
+      "doc": "T2",
+      "quote": "And then they have another technology business, which are providing software solutions to banks and NBFCs in India."
+     }
+    ],
+    "watch": "Atyati's statutory auditor S.R. Batliboi resigned on 28 September 2026 and its lending business is being sold, so the acquired base is changing."
+   },
+   {
+    "name": "Loan distribution (Aadifidelis Solutions)",
+    "kind": "business_line",
+    "what": "Aadifidelis is a loan-distribution business acquired (57% stake) in November 2024. It earns a commission on loans arranged for lenders, and the loans are not on BLS's books. It is now about a quarter of group revenue and a key driver of Digital growth, with over ₹9,500 crore of disbursements in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired November 2024",
+    "numbers": {
+     "revenue_cr": 803,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 26.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 114,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹114 crore is the stated net consideration for the 57% stake, not capex. The share of sales is ₹803 crore against FY26 revenue of ₹2,998 crore. Q1 FY27 revenue was about ₹225 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It was 26.8% of FY26 sales and about 25% of Q1 FY27 sales (₹225 of ₹891 crore). Management wants Visa to be 60–65% of the business over time, which would leave all of Digital at 35–40%.",
+    "earnings_effect": "Very low margin: 3.7% EBITDA in FY26 (₹30 crore), which is the main reason the consolidated margin fell to 25.5% from 28.9%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I said, we have acquired Aadifidelis, which is a loan distribution company, where the EBITDA margins range around 4% to 5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "iDATA contributed about INR 72.5 crores of revenue this quarter, Aadifidelis contributed about INR 225 crores, Citizenship Invest contributed about INR 17.5 crores, and Aadhaar generated about INR 17.5 crores of revenue this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Loan disbursements were over INR 9,500 crores during the quarter."
+     }
+    ],
+    "watch": "Its thin margin dilutes group profitability and its volumes depend on lenders' credit appetite."
+   },
+   {
+    "name": "iDATA visa processing acquisition",
+    "kind": "acquisition",
+    "what": "iDATA is a Turkey-based visa outsourcing business acquired in full in 2024 for ₹717 crore net. It processed about 1.8 lakh applications in a quarter. It is now a material, high-margin part of the Visa & Consular segment.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Acquired 2024",
+    "numbers": {
+     "revenue_cr": 282,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 9.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 717,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹717 crore is the stated net acquisition consideration, not capex. Q1 FY27 revenue was about ₹72.5 crore. FY26 EBITDA was ₹127 crore (45% margin) and stated ROI was 16.8%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹282 crore was 9.4% of FY26 sales; ₹72.5 crore was about 8% of Q1 FY27 sales.",
+    "earnings_effect": "Higher margin than the group: a 45.0% EBITDA margin in FY26.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Our subsidiary, iDATA, continued its strong growth momentum, processing around 1.8 lakh applications during the quarter, demonstrating sustained demand and operational efficiency."
+     },
+     {
+      "doc": "T2",
+      "quote": "iDATA contributed about INR 72.5 crores of revenue this quarter, Aadifidelis contributed about INR 225 crores, Citizenship Invest contributed about INR 17.5 crores, and Aadhaar generated about INR 17.5 crores of revenue this quarter."
+     }
+    ],
+    "watch": "Revenue was flat between FY26 quarters (about ₹70–72.5 crore), so growth beyond the acquired base is not yet shown."
+   },
+   {
+    "name": "Citizenship Invest (residency and citizenship-by-investment services)",
+    "kind": "business_line",
+    "what": "Citizenship Invest is a Dubai-based business, acquired in 2024, that arranges residency and citizenship programmes for wealthy clients. Its revenue rose to about ₹17.5 crore in Q1 FY27, which management attributed to Middle East residents seeking residency elsewhere and to cross-selling through BLS's network.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired 2024",
+    "numbers": {
+     "revenue_cr": 17.5,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 242,
+     "target": "ROI is expected to improve to approximately 10%",
+     "market": "Outsourced consular services market to grow at 32% CAGR to $634 Mn by 2029P"
+    },
+    "numbers_note": "The ₹242 crore is the net acquisition consideration, not capex. FY26 revenue was ₹50 crore with ₹5 crore EBITDA. An analyst cited ₹11 crore in Q1 FY26; management did not state a growth rate.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹17.5 crore a quarter is about ₹70 crore a year, roughly 2% of trailing sales of ₹3,415 crore. FY26 revenue of ₹50 crore was 1.7% of sales.",
+    "earnings_effect": "Weak returns so far: a 9.1% EBITDA margin and 1.3% ROI in FY26, with ROI expected to improve to about 10%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "There are a lot of NRIs there, not only from India but also from other countries, who are now looking at opportunities to obtain permanent residency or citizenship in European or other countries."
+     },
+     {
+      "doc": "P1",
+      "quote": "*ROI for Citizenship Invest remained subdued due to local restrictions; however, with these constraints now easing, ROI is expected to improve to approximately 10%"
+     }
+    ],
+    "watch": "The demand lift rests on a geopolitical shock that may fade, and returns on the ₹242 crore paid remain low."
+   },
+   {
+    "name": "UK hotels (hospitality)",
+    "kind": "business_line",
+    "what": "BLS bought two hotels in the UK (Treffedian Hotel and Marston Farm Hotel) to learn hospitality, with a view to later running asset-light managed hotels for its travel-agent customers. Management has now put further investment on hold while it assesses the hotels over one to two years.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired in FY26 ('last year' per the November 2026 call)",
+    "numbers": {
+     "revenue_cr": 16,
+     "revenue_period": "Q1 FY27 (stated as 'this year')",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Q3 FY26 revenue was about ₹11 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹16 crore a quarter is under 2% of trailing quarterly sales of ₹973 crore, and no further investment is planned for now.",
+    "earnings_effect": "Management said earlier that the investment gives a 10–12% return. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The U.K. hotel generated about INR 16 crores of revenue this year, versus INR 2.5 crores last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "we do not plan to make any further investment in the hotel business until we have assessed the performance of the existing hotels over the next one to two years."
+     }
+    ],
+    "watch": "This is an asset-heavy business outside the core, and shareholders on the call questioned it."
+   },
+   {
+    "name": "Indian visa centres in China (MEA mandate)",
+    "kind": "geography",
+    "what": "The Ministry of External Affairs gave BLS a three-year mandate to run Indian visa application centres in China, including Beijing, Shanghai and Guangzhou. Operations have started, and management names China among its major regions.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Won in Q2 FY26 (2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The company was also awarded a 3-year contract by the Ministry of External Affairs, Government of India to establish Indian visa application centres in China."
+     },
+     {
+      "doc": "T3",
+      "quote": "these are the major, and now China, which has picked up well."
+     }
+    ],
+    "watch": "Volumes depend on India–China relations, and the mandate runs for only three years."
+   },
+   {
+    "name": "New government visa mandates (Slovakia global, Cyprus, Portugal, Poland, Italy, Germany)",
+    "kind": "order",
+    "what": "In the last year BLS won first-time contracts with several governments, including a five-year global Slovakia contract covering more than 80 countries and Cyprus contracts in more than 15 countries. Management says these have been deployed.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our target is to sustain growth of at least 15%.",
+     "market": "Outsourcing visa market (except USA) $1.1 Bn in 2024 to $2.2 Bn in 2029P"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract values are stated, and Q2 FY27 application volumes fell 3% year-on-year despite these wins.",
+    "earnings_effect": "Management says new contracts carry better pricing, which supports net revenue per application. Visa margin is guided at 38–40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We won contracts with Slovakia government, Italy government, Portugal, Poland, Germany in the last 1 year. We've deployed those contracts. Those were all firsttime contracts that we won with these governments."
+     },
+     {
+      "doc": "T4",
+      "quote": "The company secured a 5-year global contract from Slovak Republic to establish and operate visa application centres in over 80 countries."
+     }
+    ],
+    "watch": "These wins have not yet lifted total application volumes."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-12",
+    "what": "Six-year Aadhaar Seva Kendra contract",
+    "customer": "Unique Identification Authority of India (UIDAI)",
+    "value_cr": 2500,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We won a INR 2,500 crores Aadhaar contract that we are deploying."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Aadhaar Permanent Enrolment Centres project",
+    "customer": "Government of Bihar",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Another key highlight for the digital business was winning INR100 crores project from"
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Five-year global visa contract covering more than 80 countries",
+    "customer": "Slovak Republic",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "The company secured a 5-year global contract from Slovak Republic to establish and operate visa application centres in over 80 countries."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Three-year contract for Indian visa centres in China",
+    "customer": "Ministry of External Affairs, Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "The company was also awarded a 3-year contract by the Ministry of External Affairs, Government of India to establish Indian visa application centres in China."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Visa contracts in multiple countries",
+    "customer": "Government of Cyprus",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Further, the company also won a lot of new contracts from the Cyprus government in multiple countries like South Africa, China, Mongolia, etcetera."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Renewal of attestation and apostille services in 17 cities",
+    "customer": "Ministry of External Affairs, Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we renewed our mandate with the MEA, Government of India to provide attestation and apostille service across 17 major cities in India."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Visa contracts",
+    "customer": "Governments of Portugal and Poland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We recently announced, this year only we announced big wins with Portuguese government, Poland government."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Beneficiary verification and card approval under Ayushman Bharat schemes",
+    "customer": "Government of West Bengal",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During the quarter, the Digital Service business secured a contract from the government of West Bengal to undertake beneficiary verification and card approval services under Ayushman Bharat PM-JAY and Ayushman Vay Vandana schemes across the state."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Visa contract",
+    "customer": "Government of Belarus",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We recently won contract with the Belarus government."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-02",
+    "kind": "acquisition",
+    "with": "Atyati Technologies Private Limited",
+    "what": "BLS E-Services acquired 100% of Atyati; an analyst cited a ₹138 crore cost from the footnotes",
+    "opens": "A non-SBI business-correspondent bank base and banking/NBFC software",
+    "value_cr": 138,
+    "doc": "F023",
+    "quote": "has successfully acquired 100% equity share capital of the Atyati Technologies Private Limited (ATPL) on July 02, 2026."
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "acquisition",
+    "with": "BLS E-Services Limited (listed subsidiary)",
+    "what": "Additional stake bought in the secondary market; the presentations show the holding rising from 51% to 54.53%",
+    "opens": "A larger share of Digital Services profits",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "has made further investment by acquiring an additional equity stake through a secondary market in BLS E-Services Limited"
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "partnership",
+    "with": "Coverfox Insurance",
+    "what": "Insurance distribution through BLS touchpoints",
+    "opens": "Insurance cross-sell across the digital network",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "partnered with Coverfox Insurance to provide services through a network of 1.58 lakh BLS touchpoints."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "acquisition",
+    "with": "MVA International W.L.L (Bahrain)",
+    "what": "95% stake acquired by BLS International FZE",
+    "opens": "A presence in Bahrain",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "has acquired 95% share capital of the MVA INTERNATIONAL W.L.L, incorporated under law of Bahrain."
+   },
+   {
+    "date": "2026-03-11",
+    "kind": "acquisition",
+    "with": "BLSEC S.A.S (Ecuador)",
+    "what": "100% acquired by BLS International FZE",
+    "opens": "An entity in Ecuador",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "has acquired 100 % share capital of BLSEC S.A.S, a company incorporated under the law of Ecuador."
+   },
+   {
+    "date": "2025-12-05",
+    "kind": "acquisition",
+    "with": "BLS International LLC (Armenia)",
+    "what": "100% acquired by BLS International FZE",
+    "opens": "An entity in Armenia",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "has acquired 100% share capital of BLS INTERNATIONAL LLC, a company incorporated under the law of the Republic of Armenia."
+   },
+   {
+    "date": "2026-07-09",
+    "kind": "acquisition",
+    "with": "BLS International Services Japan Co. Ltd.",
+    "what": "Newly subscribed wholly owned subsidiary",
+    "opens": "An entity in Japan",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "has subscribed 100% share capital of BLS International Services Japan Co. Ltd."
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "technology_tie_up",
+    "with": "Sypha AI",
+    "what": "AI-powered solutions for visa operations",
+    "opens": "AI automation in visa processing",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We also partnered with Sypha AI to modernize Visa & Consular business through AI-powered solutions."
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "partnership",
+    "with": "IACCIA",
+    "what": "Trade document attestation services",
+    "opens": "Commercial document attestation across 17 centres",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "the company partnered with IACCIA to offer trade document attestation services across 17 centers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East conflict cut visa application volumes",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes. The year-on-year decline in application volumes was mainly due to the geopolitical situation in the Middle East."
+   },
+   {
+    "condition": "Governments are outsourcing a rising share of visa processing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Outsourced share of visa applications is set to rise from 38% in 2024 to 50% by 2029P, as governments turn to partners to cut operating costs, handle higher volumes"
+   },
+   {
+    "condition": "People in the Middle East are seeking residency or citizenship elsewhere",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There are a lot of NRIs there, not only from India but also from other countries, who are now looking at opportunities to obtain permanent residency or citizenship in European or other countries."
+   },
+   {
+    "condition": "The Delhi High Court quashed the MEA's two-year tender debarment",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F008",
+    "quote": "The Company has received an order from the Hon’ble High Court of Delhi setting aside the debarment order passed by the MEA."
+   },
+   {
+    "condition": "Media reports linked BLS to a Spanish court probe; the company denies involvement",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "In August 2026, media reports linked BLS to a Spanish court probe into alleged visa irregularities at the Algiers Consulate."
+   }
+  ],
+  "summary": "BLS's growth now comes mostly from adjacent businesses rather than its core visa franchise. Digital Services, driven by the low-margin Aadifidelis loan-distribution business (₹803 crore in FY26, about 25–27% of sales) and the July 2026 Atyati acquisition (about ₹275 crore revenue), rose to 48% of Q2 FY27 revenue. The largest genuinely new item is the six-year UIDAI Aadhaar contract worth about ₹2,500 crore. It brought only ₹17.5 crore of revenue in Q1 FY27, but could reach roughly 6–12% of sales once fully ramped from Q4 FY27, at a 10–15% EBITDA margin. Smaller adjacencies include Citizenship Invest (about ₹70 crore annualised), UK hotels (about ₹16 crore a quarter, investment paused) and the China visa mandate, and new government visa contracts continue to be won. Because the new revenue carries much lower margins than the 42% visa business, consolidated EBITDA margin has fallen from 28.9% to 25.5% and PAT grew only about 9–10%. Still unproven are the Aadhaar ramp-up and its margin, Atyati's integration (its auditor resigned and its lending business is being sold), the returns on Citizenship Invest and the hotels, and the FY30 target of ₹6,300–6,500 crore revenue at a 28–30% margin.",
+  "nothing_new_because": null
+ }
+}

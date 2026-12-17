@@ -1,0 +1,458 @@
+{
+ "symbol": "VOGL",
+ "stamp": "18a05ad8ca988a9920e9eb04b970d6fe",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:51",
+ "usage": {
+  "input": 81707,
+  "output": 7307,
+  "seconds": 59
+ },
+ "cost_usd": 0.472968,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9925.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2488.0,
+   "sales_growth_latest_quarter": 0.06233988044406491,
+   "opm_pct": 54.0,
+   "industry": "Oil Exploration & Production",
+   "broad_industry": "Oil",
+   "market_value_rank": 499
+  },
+  "left_out": [
+   "the end of P2 (it runs to 84,842 characters)",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845915",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727073",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834544",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727069",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Submission of Audited Financial Statement for the financial year ended March 31, 2026, of Vedanta Oil and Gas Limited (formerly known as Malco Energy Limited)'.",
+    "doc_id": "106664600",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Intimation pursuant to Regulation 8(2) of the Securities and Exchange of India (Prohibition ofInsider Trading) Regulations, 2015'.",
+    "doc_id": "106664770",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Intimation pursuant to Regulation 30(5) of the Securities and Exchange of India (Listing Obligationsand Disclosures Requirement) Regulations, 2015'.",
+    "doc_id": "106664812",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Production Release Q1 FY27'.",
+    "doc_id": "106686316",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106702748",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106705038",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106705048",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106707164",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106708527",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Updates — 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")'.",
+    "doc_id": "106711262",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Vedanta Oil and Gas Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715339",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Vedanta Oil and Gas Limited (VOGL) reports strong performance in itsfirst quarter financial results, as a listed entity\".",
+    "doc_id": "106715348",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Outcome of Board Meeting : Updates'.",
+    "doc_id": "106715609",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — ''.",
+    "doc_id": "106746640",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")'.",
+    "doc_id": "106777778",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — ' Production Release Q2 FY27'.",
+    "doc_id": "106806311",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Clarification on recommendations issued by proxy advisory firm on Agenda Items of Postal Ballot Notice of Vedanta Oil and Gas Limited (formerly known as Malco Energy Limited) (the Company or VOGL )'.",
+    "doc_id": "106815849",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Vedanta Oil and Gas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834492",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release in respect of the Financial Results;\".",
+    "doc_id": "106834545",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Rupesh Kumar as Company Secretary & Compliance Officer of the company w.e.f. November 01, 2026.",
+    "doc_id": "106834551",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Cessation — Cessation of Ms Shivangi Dhanuka as Company Secretary & Compliance Officer of the company w.e.f. October 31, 2026.",
+    "doc_id": "106834556",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106834696",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106872547",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company i.e. KFin Technologies Limited'.",
+    "doc_id": "106875896",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106885129",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vedanta Oil and Gas (VOGL, brand 'Cairn') explores for and produces crude oil and natural gas in India. It was demerged from Vedanta Limited, with the scheme effective 1 May 2026, and listed on 15 June 2026. Production comes mainly from the Rajasthan block (59.9 of 72.2 kboepd gross operated in Q2 FY27, about 83%), with the rest from Ravva offshore (8.1), OALP blocks (3.1) and Cambay (1.1), which has now been taken over by ONGC. Q2 FY27 revenue was ₹2,486 crore and EBITDA ₹1,393 crore. Revenue is driven by Brent-linked price realisation ($93.0/bbl oil in Q2) and by production that is in natural decline (down 19% year on year). The documents give no revenue split by block.",
+  "new": [
+   {
+    "name": "Three new Rajasthan discoveries (deep gas and shallow oil)",
+    "kind": "technology",
+    "what": "During H1 FY27 the company notified three discoveries in its Rajasthan block. They are deep-gas and shallow-oil finds in previously unexplored reservoir intervals of the Kaameshwari, Saraswati and Raageshwari fields. They could add resources near existing infrastructure. The company says their size and commercial viability are still being evaluated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "H1 FY27 (April–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No volumes, resources or capex are stated for these discoveries. Company-wide H1 FY27 capex was ₹1,220 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no resource estimate, development plan or timeline for the discoveries, so they cannot be sized against the ₹9,925 crore of trailing sales.",
+    "earnings_effect": "Not stated. The company states only that their hydrocarbon potential and commercial viability remain under evaluation.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "These comprise deep-gas and shallow-oil discoveries in previously unexplored reservoir intervals across the Kaameshwari, Saraswati and Raageshwari fields."
+     },
+     {
+      "doc": "P1",
+      "quote": "The hydrocarbon potential and commercial viability of these discoveries remain under evaluation."
+     }
+    ],
+    "watch": "The discoveries may prove too small or uneconomic to develop; exploration spend has already led to write-offs (₹426 crore in Q1 FY27 on four OALP blocks)."
+   },
+   {
+    "name": "Two Krishna Godavari offshore blocks won in DSF IV (shallow water and deepwater)",
+    "kind": "geography",
+    "what": "Vedanta was awarded two offshore blocks in the Krishna Godavari Basin under the DSF IV bid round: KG/OSDSF/G1/2025 (shallow water) and KG/DWDSF/GD10/2025 (deepwater). Together with planned deepwater exploration on the East Coast, this would extend the company into deepwater, where it has no production today. Its current offshore production is Ravva. The blocks were won before the demerger, and the participating interest still has to be transferred from Vedanta Limited to VOGL.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Award disclosed in the Q2 FY27 press release, October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation shows East Coast and deepwater resource 'opportunity' figures, but the slide text is garbled, so they are not used. No capex is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are exploration-stage blocks with no stated resources, capex or production timeline attached to them in the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Recently, Vedanta was awarded two offshore blocks in the Krishna Godavari Basin under the DSF IV bid round"
+     },
+     {
+      "doc": "P1",
+      "quote": "Upcoming Deepwater exploration on the East Coast, full-phase ASP injection in Rajasthan North, and exploration campaigns in the Northeast will unlock future growth potential."
+     }
+    ],
+    "watch": "The participating-interest transfer to VOGL still needs MoPNG and DGH approval, and deepwater exploration is costly with uncertain results."
+   },
+   {
+    "name": "Full-phase ASP enhanced oil recovery in Rajasthan North",
+    "kind": "capacity",
+    "what": "The company plans full-phase alkaline-surfactant-polymer (ASP) injection in Rajasthan North, including Mangala ASP. The aim is to recover remaining oil from mature reservoirs. ASP floods are already part of Rajasthan's injection operations, so this scales up a technique the company already uses. It matters because Rajasthan is the core of production and is declining about 15% a year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as 'upcoming' in the October 2026 press release",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No incremental volume or capex is stated. Company-wide FY27 guidance is 73–77 kboepd volume and $320–340 million capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The presentation says incremental volumes depend on execution, ramp-up and reservoir response, and gives no figure.",
+    "earnings_effect": "Not stated. Company-wide FY27 opex guidance is $19.5–20.0/boe, against $17.9/boe in H1.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Incremental volumes depend on project execution, ramp-up and reservoir response."
+     }
+    ],
+    "watch": "Reservoir response to ASP is uncertain, and any gain may only offset natural decline rather than add growth."
+   },
+   {
+    "name": "North-East exploration campaigns",
+    "kind": "geography",
+    "what": "The company names exploration campaigns in the Northeast as a source of future growth. It cites about 600 mmboe of basin potential, conventional and unconventional. It already produces from Hazarigaon in the North-East, an OALP block, so this extends an existing presence.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Described in the Q2 FY27 investor presentation, October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "~600 mmboe basin potential (conventional and unconventional), as stated on the exploration slide"
+    },
+    "numbers_note": "The resource figure is a prospective-potential statement, not reserves.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only basin potential is stated. There are no discoveries, capex or production targets for the North-East campaigns.",
+    "earnings_effect": "Not stated. Exploration spend can be written off if unsuccessful, as happened with ₹426 crore in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Upcoming Deepwater exploration on the East Coast, full-phase ASP injection in Rajasthan North, and exploration campaigns in the Northeast will unlock future growth potential."
+     },
+     {
+      "doc": "T2",
+      "quote": "Exploration cost written off in Q1 FY27 towards 4 OALP blocks."
+     }
+    ],
+    "watch": "This is prospective resource only, with no step towards development disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "Unnamed surface O&M and chemicals partners in Rajasthan",
+    "what": "The company is bringing on end-to-end surface operations-and-maintenance and chemicals partners in Rajasthan.",
+    "opens": "Further cost synergies in Rajasthan operations. This is an efficiency measure, not a new business.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "On-boarding end-to-end Surface O&M as well as Chemicals partners in Rajasthan, allowing for further cost synergies"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East conflict and Strait of Hormuz disruption have lifted crude prices. Brent averaged $104.5/bbl in Q1 FY27 and $97.0/bbl in Q2, against $69.1/bbl a year earlier. This drove the 34% year-on-year EBITDA rise in Q2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Continued disruptions in global oil production and supply chains with swinging status of opening of Strait of Hormuz, with Red Sea conflict further disrupting it"
+   },
+   {
+    "condition": "Damage to Qatar's gas processing facilities is expected to tighten global gas trade. The company is aiming for a higher gas mix in its portfolio.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Damages to Qatar’s gas processing facilities expected to impact global gas trade balances for the foreseeable future"
+   },
+   {
+    "condition": "Natural reservoir decline at mature fields. Gross production fell from 89.1 to 72.2 kboepd year on year (down 19%), and optimisation only partly offsets it.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Ravva and Rajasthan production optimization activities partly offsets natural decline"
+   },
+   {
+    "condition": "The government did not extend the Cambay PSC, and ONGC took over operations. Cambay fell from 4.6 kboepd in Q1 to 1.1 kboepd in Q2, and a Cambay impairment was booked. The company's appeal is sub judice, with judgment reserved.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "In the interim, pursuant to the directions of MoPNG vide its letter dated 19th September 2025, ONGC has taken over the complete operations of the Block from 24th July 2026."
+   }
+  ],
+  "summary": "VOGL is a newly listed, Rajasthan-dominated oil and gas producer whose recent profit growth comes from high Brent prices, not from anything new. Production is falling about 19% year on year, and the Cambay block has been lost to ONGC. What is genuinely new is all at an early stage: three deep-gas and shallow-oil discoveries in Rajasthan (still under evaluation), two newly awarded Krishna Godavari offshore blocks including a deepwater block (participating-interest transfer to VOGL still pending), a planned full-phase ASP flood in Rajasthan North, and North-East exploration campaigns citing about 600 mmboe of potential. None of these produces revenue today. The documents give no volumes, capex or timelines that would allow them to be sized against roughly ₹9,925 crore of annual sales. Earnings effects are not stated beyond the risk of exploration write-offs, such as ₹426 crore in Q1 FY27. The Q2 call transcript filed as T1 is only a cover letter, so the latest management commentary available is from the Q1 call (T2) and the Q2 presentation (P1). Whether any of these projects can do more than slow the decline is unproven.",
+  "nothing_new_because": null
+ }
+}

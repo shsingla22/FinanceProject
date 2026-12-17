@@ -1,0 +1,1534 @@
+{
+ "symbol": "HEXT",
+ "stamp": "b15366db7b76f7aefa7cee940957f0f5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:18",
+ "usage": {
+  "input": 73673,
+  "output": 18272,
+  "seconds": 140
+ },
+ "cost_usd": 0.6601319999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14869.0,
+   "sales_prev_ttm_cr": 13107.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3933.0,
+   "sales_growth_latest_quarter": 0.12887485648679675,
+   "opm_pct": 14.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 285
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848720",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833297",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-21",
+    "title": "Investor presentation",
+    "doc_id": "106751961",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Press Release on Hexaware Deepens Google Cloud Partnership with the Launch ofAdvanced Insurance Solutions'.",
+    "doc_id": "106437347",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437987",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Press Release on Hexaware Appoints Aditya Jayaraman (Adi) as Country Head,India'.",
+    "doc_id": "106443498",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'Press Release on Hexaware Recognized as a Client Champion in the 2025 ISG Starof Excellence Awards'.",
+    "doc_id": "106451194",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'In&#1048991;ma&#1048991;on of Grant of Op&#1048991;ons under Employee Stock Op&#1048991;on Plan 2024 of the Company'.",
+    "doc_id": "106451242",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Press Release on SMC Squared Named a 2025 SMU Cox Dallas 100 Winner Marking Third Time on the Prestigious List'.",
+    "doc_id": "106452196",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Allotment Under ESOP",
+    "doc_id": "106452215",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Modifica&#1048991;on to the Trust Deed consequent to the change in composi&#1048991;on of the Trustees ofHexaware Employees Stock op&#1048991;on Trust 2024'.",
+    "doc_id": "106452216",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Press Release on Hexaware Debuts Strongly in Whitelane Research 2025 German IT Sourcing Study.'.",
+    "doc_id": "106454008",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Press Release Hexaware Celebrates 22 Wins at 2025 MarCom Awards, Scoringin Every Entered Category'.",
+    "doc_id": "106459271",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Hexaware Expands Its Global Footprint with a New Delivery Centerin Cairo'.",
+    "doc_id": "106460776",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467748",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Press Release on Hexaware Appoints Raghu Mocherla to Lead Connected AI and Cyber-Physical Systems Business'.",
+    "doc_id": "106469379",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106471712",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Reconstitution of Nomination and Remuneration committee'.",
+    "doc_id": "106471714",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473125",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484447",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503224",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Press Release on Hexaware is the Second-Fastest-Growing Indian IT Services Brandby Brand Value '.",
+    "doc_id": "106507848",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Hexaware Appoints Amit Vij as Chief Private Markets Officer'.",
+    "doc_id": "106509931",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Update on Merger ofsubsidiaries",
+    "doc_id": "106514754",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation of Grant of Options under Employee Stock Option Plan 2024of the Company'.",
+    "doc_id": "106518503",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Hexaware Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520445",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — '' Hexaware Named a Top 15 Sourcing Standout by ISG.",
+    "doc_id": "106524400",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Earnings Call Q4-2025 Trabscript'.",
+    "doc_id": "106527958",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Hexaware Launches Zero License to Help Enterprises ReplaceSaaS with Agentic AI in Months, Not Years'.",
+    "doc_id": "106528337",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Hexaware and CareInsight Announce Strategic Partnership to Accelerate AI-driven HealthcareTransformation'.",
+    "doc_id": "106532776",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Hexaware and Replit Announce Joint Offerings to Drive SuccessfulRapid Prototyping to Productionizing for Enterprise Applications'.",
+    "doc_id": "106538119",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106542757",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Management — change in Management - Addition in role of SMP",
+    "doc_id": "106542758",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates - Re constitution of committees",
+    "doc_id": "106542759",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106543606",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Hexaware Honored in S&P Global Sustainability Yearbook 2026'.",
+    "doc_id": "106553601",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Hexaware Launches Agentverse , an Enterprise AI AgentPlatform with 600+ Ready-to-Deploy Agents'.",
+    "doc_id": "106559398",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575692",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106578877",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Intimation of date of AGM and reconstitution of committees'.",
+    "doc_id": "106578882",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Hexaware Ranked #1 in Value for Money in Whitelane Research2026 Netherlands IT Sourcing Study'.",
+    "doc_id": "106581691",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Hexaware Brings Back Chennai s Favourite Half Marathon'.",
+    "doc_id": "106589836",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Board to consider 1st Interim Dividend'.",
+    "doc_id": "106595901",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106598710",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106601580",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Merger of Wholly Owned Subsidiary'.",
+    "doc_id": "106609468",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Hexaware Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611884",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106615909",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release\".",
+    "doc_id": "106622823",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622901",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 20, 2026.",
+    "doc_id": "106632502",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Disclosure of material issue — Hexaware Technologies Limited has informed regarding Acquisition.",
+    "doc_id": "106632507",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Hexaware Acquires Consulting Professionals Services to Strengthen AI and Cloud Transformation Capabilities\".",
+    "doc_id": "106632509",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Hexaware Named Top Business Transformation Partner of theYear 2026 by Automation Anywhere'.",
+    "doc_id": "106645738",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106646280",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106650411",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Hexaware Empowers Enterprises to Scale AI with Confidence:New Enhancements to Agentverse '.",
+    "doc_id": "106652792",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'HBSUK and Hexaware partner to enhance clinician onboardingefficiency'.",
+    "doc_id": "106653506",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106661599",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Press Release\".",
+    "doc_id": "106661600",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Press Release — a press release dated Jun 13, 2026, titled \"Hexaware Expands Presence in Gujarat with New Delivery Center at GIFT City\".",
+    "doc_id": "106662647",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Hexaware to Invest £25 Million in UK Expansion, Creating 1,200 Jobs in AI, Digital Services, and Quantum Computing\".",
+    "doc_id": "106666047",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Hexaware Becomes Anthropic Authorized Reseller for AmazonBedrock'.",
+    "doc_id": "106675475",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Hexaware Launches Tensai® for Reasoning Ops to Bring AgenticAI to Enterprise IT Operations'.",
+    "doc_id": "106681726",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Hexaware Recognized Among Top Providers in WhitelaneResearch UK & Ireland 2026 IT Sourcing Study'.",
+    "doc_id": "106684386",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Hexaware and SmartRent Enter Strategic Partnership toTransform to AI-native Customer Operations and Revenue Processes'.",
+    "doc_id": "106687968",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Hexaware Names Srinivasan Panchapakesan Chief PlatformOfficer'.",
+    "doc_id": "106691607",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Hexaware and Factory Partner to Bring Agent-na&#1048991;ve Development to Global Enterprises'.",
+    "doc_id": "106700272",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106702431",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106705960",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Hexaware Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716213",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106721259",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Hexaware Named a Top 15 Sourcing Standout by ISG'.",
+    "doc_id": "106724454",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Hexaware Joins the Microsoft Intelligent Security Association(MISA)'.",
+    "doc_id": "106727965",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Intimation of AI Day 2026'.",
+    "doc_id": "106729932",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Hexaware and upGrad Enterprise Expand Collaborationfor Global Enterprise AI Programs'.",
+    "doc_id": "106740814",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Hexaware Helps Enterprises Achieve Infinite Momentum byRemoving Friction Across the Estate'.",
+    "doc_id": "106747127",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106749850",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Hexaware Introduces Zero Vulnerability as AI Raises the Pressureon Enterprise Remediation'.",
+    "doc_id": "106749874",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Hexaware and Ashoka Innovators Partner to Support SocialEntrepreneurs in India'.",
+    "doc_id": "106755416",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760878",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106763782",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Resignation — Resignation of Mr R Srikrishna as Chief Executive Officer of the company w.e.f. October 28, 2026.",
+    "doc_id": "106766561",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Vivek Jetley as Chief Executive Officer of the company w.e.f. October 28, 2026.",
+    "doc_id": "106766616",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Hexaware Appoints Vivek Jetley as CEO Designate to Lead its Next Phase of AI-Led Growth\".",
+    "doc_id": "106766668",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106768473",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106780152",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106782976",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106787845",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — grant of ESOP options",
+    "doc_id": "106803444",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Clarification regarding voting recommendations issued by Proxy Advisory Firms'.",
+    "doc_id": "106803947",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in SMP",
+    "doc_id": "106804280",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Hexaware as a Best Firm for FDE Talent to Work for Certified by Analytics India Magazine.'.",
+    "doc_id": "106808431",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Hexaware Positioned as a Visionary in the 2026 Gartner® Magic Quadrant for Custom Software Development Services'.",
+    "doc_id": "106810347",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Hexaware Becomes a Preferred Partner in the Claude Partner Network, Bringing Claude to the Core of Its AI-native Platforms'.",
+    "doc_id": "106811402",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Restated and amended Trust deed'.",
+    "doc_id": "106813139",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'the Board of Directors will consider declaration of the 2nd interim dividend by circular resolution'.",
+    "doc_id": "106818711",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — 2nd Interim Dividend",
+    "doc_id": "106822855",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Hexaware Hosts Greater Manchester and West Yorkshire Mayoral Delegation, Deepens Partnership with University of Leeds'.",
+    "doc_id": "106825994",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Hexaware Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833274",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106833276",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Amalgamation/Merger — Amalgamation/Merger of subsidiary and Slump Sale of Subsidiary",
+    "doc_id": "106833281",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — k) Re-constitution of committees of the Board",
+    "doc_id": "106833285",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106833321",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Other Restructuring — i) Voluntary liquidation / wind down of step-down subsidiary in Netherland",
+    "doc_id": "106833395",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Hexaware Selected as Strategic Technology Partner by the European Bank for Reconstruction and Development'.",
+    "doc_id": "106846895",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106854348",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Hexaware Celebrates Seven Consecutive Years of Recognition atthe ISG Star of Excellence Awards'.",
+    "doc_id": "106864383",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Hexaware Renews Microsoft Azure Expert Managed ServiceProvider-Specialization for Fourth Year'.",
+    "doc_id": "106866308",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — 'Hexaware Recognized as a Challenger in the 2026 Gartner® Magic Quadrant for Service Integration and Management Services'.",
+    "doc_id": "106869749",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Hexaware Receives Guidewire 2026 Consulting Partner Outstanding Market Growth Award EMEA'.",
+    "doc_id": "106871875",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Disclosure of material issue — voluntaryliquidation of a Step-down Subsidiary Company",
+    "doc_id": "106876984",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106886761",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in SMP",
+    "doc_id": "106886781",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Hexaware and du Tech Come Together to Provide UAE Customers Access toSovereign Cloud Infrastructure and Managed Operations'.",
+    "doc_id": "106887131",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hexaware Technologies is an IT services company. It sells application development and modernisation, data, cloud, AI and business process (BPS) services to large enterprises, mainly in the Americas (73.5% of Q3CY26 revenue), Europe (20.2%) and Asia Pacific (6.3%). By vertical, Q3CY26 revenue of ₹3,933 crore (US$411.9 million) split as follows: Financial Services 29.1%, Healthcare & Insurance 22.7%, Manufacturing & Consumer 16.0%, Professional Services 13.6%, Banking 9.5%, Travel & Transportation 6.9%, and Technology, Products & Platforms 2.2%. By service line, IT services were 85.9% of revenue, BPS 11.8%, and 'Others', which includes volatile asset and licence revenue, 2.3%.",
+  "new": [
+   {
+    "name": "AI-led platforms (Zerovity, Agentverse, RapidX, Tensai) under a 'Zero Friction Enterprise' offer",
+    "kind": "platform",
+    "what": "Over 2026 the company launched a set of AI platforms and folded them into a 'Zero Friction Enterprise' framework. Zerovity is presented as the core enterprise AI platform. Agentverse (an AI-agent platform launched in March 2026), RapidX (AI software engineering) and Tensai (agentic IT operations) sit alongside it. A newly created Chief Platform Officer role now runs the portfolio. The new CEO says these platforms already have client traction and that he intends to double down on them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Platforms were launched through 2026; Agentverse in March 2026, and Zero Friction Enterprise introduced in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for the platforms. From Q2CY26, employees working on platforms are excluded from the utilisation figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No platform revenue, target or order book is stated, so the documents give nothing to size these platforms against ₹14,869 crore of trailing sales.",
+    "earnings_effect": "The CEO says doubling down on the platforms should help win share and 'also improve our margins as we're bringing in more productivity'. The CFO also notes continued investment in capabilities.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So at the heart of Zero Friction Enterprise is Zerovity, our enterprise AI platform, and a first-of-its-kind approach to enterprise technology intelligence."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've actually created the zerovity platform. We've got the traction, the client traction."
+     },
+     {
+      "doc": "T1",
+      "quote": "And what that will help us do is grab more market share within that space and actually also improve our margins as we're bringing in more productivity."
+     }
+    ],
+    "watch": "The platforms have no disclosed revenue, so it is unproven whether they are a business in their own right or a delivery tool that shrinks billable effort."
+   },
+   {
+    "name": "Zero License (replacing SaaS licences with owned, AI-native applications)",
+    "kind": "service",
+    "what": "Zero License was launched in February 2026. It helps clients replace paid software subscriptions with owned, cloud-native or AI-native applications. The company says eight customers have moved workloads under it. Examples include a secondary-mortgage enterprise that saved more than US$10 million in licence costs, and a leading ANZ bank won in Q3.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The US$10 million figure is a client's licence-cost saving, not Hexaware revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a customer count (eight) and client savings are stated. No revenue or pipeline value is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Since its launch earlier this year, eight customers have already moved workloads to our AI native or cloud native environments, saving them millions in terms of workload costs."
+     },
+     {
+      "doc": "T1",
+      "quote": "It helped them save more than $10 million in license costs."
+     }
+    ],
+    "watch": "Eight customers is a small base, and revenue from these one-off migrations may not recur."
+   },
+   {
+    "name": "Anthropic Preferred Partnership and AI foundation services",
+    "kind": "partnership",
+    "what": "In October 2026 Hexaware became a Preferred Partner in Anthropic's Claude Partner Network. It had already become an Anthropic authorised reseller on Amazon Bedrock in June 2026. It will power its platforms with Anthropic's models and is setting up a dedicated Anthropic unit. About 1,200 employees are Anthropic-certified, and the company targets 250 FTEs and 1,000 AI architects by mid-2027. This is part of its 'AI foundation' pillar: data readiness, governance and AI infrastructure for clients.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "June 2026 (Bedrock reseller); October 2026 (Preferred Partner)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on track to meet our previously stated goal of 250 FTEs and 1,000 AI architects by the middle of next year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only people targets are stated (1,200 certified out of 35,887 employees). No revenue is attributed to the partnership.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As a preferred partner in the cloud partner network, one of only a handful of India-based tech services partners, we will power our platforms with Anthropic's models, gain early visibility into their roadmap and starter kits, and access their new capabilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "Already about 1,200 Hexawarians are Anthropic certified."
+     },
+     {
+      "doc": "T1",
+      "quote": "We're also establishing an Anthropic unit to deepen the strategic client engagement, which will help our clients define and execute their AI priorities."
+     }
+    ],
+    "watch": "Partner status and certifications have not yet been tied to any disclosed revenue."
+   },
+   {
+    "name": "Work for AI model makers (pre-training, validation, RLHF)",
+    "kind": "customer_class",
+    "what": "Hexaware is helping a frontier AI model provider with pre-training, validation and reinforcement learning from human feedback across multiple languages and dialects. This is a new kind of customer, an AI lab, served through its AI foundation services.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Stated on the Q3CY26 call (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One client is mentioned, with no value given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are helping a frontier model provider expand their AI model into global markets by helping them with pre-training, validation and reinforcement learning from human feedback, and in this particular case, we are doing that across multiple global languages and dialects."
+     }
+    ],
+    "watch": "This rests on a single client, and the size and repeatability of the work are not disclosed."
+   },
+   {
+    "name": "AI for Business with outcome-based pricing",
+    "kind": "service",
+    "what": "Hexaware is embedding AI agents into clients' core operations. Examples are agentic payment routing for a cross-border payments bank and AI root-cause agents in a semiconductor factory. It is also moving towards pricing on outcomes rather than effort. The new CEO calls this the area where 'the greatest value will ultimately emerge'.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "2026 (projects described on the Q3CY26 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only individual projects are described; no revenue or target is given.",
+    "earnings_effect": "The CFO says AI productivity gains are partly passed to clients: 'there could be a deep discount in the initial phase, but from a medium-to-long term perspective, you would expect the margins to pick up.'",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The commercial model is a reflection of what we are moving towards which is completely outcome-based pricing."
+     },
+     {
+      "doc": "T1",
+      "quote": "we're helping a semiconductor company deploy AI agents for root cause analysis and governed digital employees in a high-tech factory operations reducing mean time for resolution for them by about 90 plus percent."
+     }
+    ],
+    "watch": "Outcome-based pricing shifts delivery risk onto Hexaware, and early discounts may weigh on margins before any pick-up."
+   },
+   {
+    "name": "Technology, Products & Platforms (TPP) vertical",
+    "kind": "business_line",
+    "what": "TPP serves technology product and platform companies. Hexaware began reporting it separately in 2026. It is the smallest vertical but among the fastest growing, and it led Q3 sequential growth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Reported separately from CY2026",
+    "numbers": {
+     "revenue_cr": 88.0,
+     "revenue_period": "Q3CY26 (quarter to September 2026)",
+     "share_of_sales_pct": 2.2,
+     "growth_pct": 9.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹88.0 crore is the stated INR 880 million. Growth of 9.7% is year-on-year in US$ terms; sequential growth was 7.2%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "TPP is 2.2% of revenue and growing at 9.7% in US$, against 4.3% for the company. At that pace it would stay at roughly 2–3% of sales in three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "TPP – grew 7.2% sequentially and 9.7% YoY. This vertical, which we began reporting separately this year, is showing good traction though on a smaller base."
+     }
+    ],
+    "watch": "The base is small, so one or two clients can swing its growth."
+   },
+   {
+    "name": "GCC set-up services (SMC Squared) and security (CyberSolve) acquisitions",
+    "kind": "acquisition",
+    "what": "Hexaware bought SMC Squared to help clients set up Global Capability Centres in India, and CyberSolve for security; both are capability acquisitions. SMC met its first-year targets but is falling short in year two, because some clients are slowing GCC set-ups while they absorb AI. As a result, the earnout liability was reversed, giving a ₹166.3 crore credit in Q3. CyberSolve is beating its plan, which led to an extra earnout charge.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired before the review year; SMC earnouts were largely paid 'last year'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is given for either unit. The Q3CY26 change in fair value of contingent consideration was a credit of INR 1,663 million (₹166.3 crore). An impairment of a customer contract from an earlier acquisition was US$5.8 million.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The units' revenues are not disclosed. Management calls them 'small acquisitions' meant to speed up organic growth.",
+    "earnings_effect": "Q3 shows a net 420 bps earnout credit in other income, partly offset by 140 bps of intangible amortisation. These are one-off items excluded from adjusted profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the second year, SMC is falling short of those ambitious targets."
+     },
+     {
+      "doc": "T1",
+      "quote": "On CyberSolve, which was the acquisition that we did in the security space, is performing really well compared to what we had estimated at the beginning of the transactions"
+     }
+    ],
+    "watch": "GCC demand is slowing as clients use AI to cut costs first, and the SMC write-down suggests the business case was too ambitious."
+   },
+   {
+    "name": "Middle East / UAE expansion",
+    "kind": "geography",
+    "what": "Hexaware opened a delivery centre in Cairo in December 2025 and won a Middle East-based bank (a Sitecore migration). In December 2026, UAE operator du Tech named it partner of choice for managed services and cloud operations on its sovereign National Hypercloud. Separately, the company says its Travel & Transportation work in the region is hurt by the Middle East conflict.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "December 2025 (Cairo centre); December 2026 (du Tech)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Middle East revenue is not reported separately; Asia Pacific as a whole is 6.3% of revenue and grew 20% YoY.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for the du Tech partnership or other regional revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F112",
+      "quote": "today announced that du Tech, the technology arm and digital services provider of du, has named Hexaware as its partner of choice for managed services and cloud operations."
+     },
+     {
+      "doc": "F011",
+      "quote": "Hexaware Expands Its Global Footprint with a New Delivery Center"
+     }
+    ],
+    "watch": "Regional conflict is already hurting Travel & Transportation demand, and the du Tech deal has no stated value."
+   },
+   {
+    "name": "Private Markets go-to-market",
+    "kind": "customer_class",
+    "what": "In January 2026 Hexaware appointed a Chief Private Markets Officer. The role targets private equity, infrastructure, private debt and real-estate funds, sovereign wealth funds and their portfolio companies as a customer group.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, wins or target are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "In this role, Amit will lead Hexaware’s engagement across the Private Markets’ ecosystem, including"
+     }
+    ],
+    "watch": "Apart from the leadership hire, no client wins from this channel are disclosed."
+   },
+   {
+    "name": "Connected AI and Cyber-Physical Systems business",
+    "kind": "business_line",
+    "what": "In December 2025 Hexaware named a leader for a Connected AI and Cyber-Physical Systems business. The documents give no further detail on it.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the appointment is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Please find enclosed Press Release on Hexaware Appoints Raghu Mocherla to Lead Connected AI and"
+     }
+    ],
+    "watch": "There is no evidence yet of clients or revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-15",
+    "what": "Named partner of choice for managed services and cloud operations on du Tech's sovereign National Hypercloud in the UAE",
+    "customer": "du Tech (UAE)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F112",
+    "quote": "today announced that du Tech, the technology arm and digital services provider of du, has named Hexaware as its partner of choice for managed services and cloud operations."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Selected as strategic technology partner",
+    "customer": "European Bank for Reconstruction and Development",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F103",
+    "quote": "Please find enclosed Press Release on Hexaware Selected as Strategic Technology Partner"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Pre-training, validation and RLHF work across languages for an AI model maker",
+    "customer": "A frontier model provider",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "are helping a frontier model provider expand their AI model into global markets by helping"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "AI-native customer experience deal on outcome-based pricing",
+    "customer": "A smart home and property technology platform",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In TPP vertical, we have been selected by a smart home and property technology platform to deliver AI meeting customer experience that would help improve revenue and operations for the end client."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Zero-license deal replacing software licences",
+    "customer": "A leading ANZ bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We are delivering on a zero-license offering , saving the client millions of dollars in license costs every year."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "AI application and agentic development, with a separate large IT cost-optimisation opportunity being pursued",
+    "customer": "A global pharmaceutical player",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In a global pharmaceutical player, we are delivering on an AI Application and Agentic Development."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Build an agentic AI factory",
+    "customer": "A global data storage company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the manufacturing vertical we have been selected by a global data storage company to build on an agentic AI factory."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Agentic payment routing replacing static rule-based routing",
+    "customer": "A bank specialising in cross-border payments",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we're helping a bank that specializes in cross-border payments use digital twins and autonomous AI agents to replace the static and rule-based routing."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Legacy application modernisation using Power Apps",
+    "customer": "A UK utility company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In a UK utility company, our engagement focuses on modernizing legacy applications using Power Apps and digitizing the regulatory and operational processes."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Won most of the vendor-consolidation exercises at large clients (close to 13 such exercises); one is pending and one was lost",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We've actually gone back and won most of those vendor consolidation initiatives."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-08",
+    "kind": "partnership",
+    "with": "Anthropic",
+    "what": "Preferred Partner in the Claude Partner Network; a dedicated Anthropic unit is being set up",
+    "opens": "Anthropic models powering Hexaware's platforms, early roadmap access, and AI deployment services",
+    "value_cr": null,
+    "doc": "F092",
+    "quote": "Hexaware Becomes a Preferred Partner in the Claude Partner Network, Bringing Claude to the Core of Its AI-native Platforms"
+   },
+   {
+    "date": "2026-06-25",
+    "kind": "licence",
+    "with": "Anthropic / Amazon Bedrock",
+    "what": "Authorised reseller of Anthropic on Amazon Bedrock",
+    "opens": "Resale of AI model access alongside services",
+    "value_cr": null,
+    "doc": "F060",
+    "quote": "Hexaware Becomes Anthropic Authorized Reseller for Amazon"
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "acquisition",
+    "with": "Consulting Professionals Services Holdings Ltd (UK)",
+    "what": "Acquisition of a client contract with employees, completed May 28, 2026",
+    "opens": "A client contract and staff in the UK, presented as strengthening AI and cloud transformation capabilities",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "have approved entering into an agreement to acquire a client"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "partnership",
+    "with": "du Tech",
+    "what": "Managed services and cloud operations on UAE sovereign cloud",
+    "opens": "UAE enterprise and government sovereign-cloud customers",
+    "value_cr": null,
+    "doc": "F112",
+    "quote": "today announced that du Tech, the technology arm and digital services provider of du, has named Hexaware as its partner of choice for managed services and cloud operations."
+   },
+   {
+    "date": "2026-02-24",
+    "kind": "technology_tie_up",
+    "with": "Amazon Web Services",
+    "what": "AI-enabled software development lifecycle solutions using RapidX and Kiro",
+    "opens": "AI-led software engineering delivery with AWS",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "solutions, has expanded its collaboration with Amazon Web Services (AWS) to deliver AI-enabled"
+   },
+   {
+    "date": "2026-02-17",
+    "kind": "technology_tie_up",
+    "with": "Replit",
+    "what": "Open version of RapidX with native Replit integration",
+    "opens": "Moving client prototypes into production-ready applications",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "today announced the launch of an open version of RapidX®, featuring native integration with"
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "partnership",
+    "with": "CareInsight",
+    "what": "Strategic partnership with an AI-native healthcare technology company",
+    "opens": "Outcome-based AI work for healthcare payers and providers",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "today announced a strategic partnership with CareInsight, an AI-native healthcare technology company."
+   },
+   {
+    "date": "2026-07-06",
+    "kind": "partnership",
+    "with": "SmartRent",
+    "what": "Strategic partnership to move to AI-native customer operations and revenue processes",
+    "opens": "AI-native operations work in the property-technology space",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "Hexaware and SmartRent Enter Strategic Partnership to"
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "partnership",
+    "with": "Google Cloud",
+    "what": "Deeper partnership with launch of insurance solutions",
+    "opens": "Google Cloud-based insurance offerings",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Please find enclosed Press Release on Hexaware Deepens Google Cloud Partnership with the Launch of"
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Microsoft Intelligent Security Association",
+    "what": "Joined MISA",
+    "opens": "Security offerings within the Microsoft ecosystem",
+    "value_cr": null,
+    "doc": "F071",
+    "quote": "Please find enclosed Press Release on “Hexaware Joins the Microsoft Intelligent Security Association"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprise adoption of AI is creating demand for AI deployment, data and governance services.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are now at the most pivotal moment with enterprise adoption of AI and the massive opportunity that it represents."
+   },
+   {
+    "condition": "It is a buyer's market with pricing pressure, and AI productivity gains are passed on to clients through early discounts.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So yes, is there a pricing pressure there? Definitely yes, but it balances out in the overall life cycle of the project."
+   },
+   {
+    "condition": "Large clients are consolidating vendors. Decisions paused while about 13 exercises ran, but Hexaware won most of them.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now the good news is most of these outcomes have gone in our favor, and as a result of that, we expect that our role is going to expand in this clients."
+   },
+   {
+    "condition": "Clients are slowing GCC set-ups while they use AI to lower their cost base, and one large GSE client is cutting spend.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With the AI wave ,some clients are actually going slow in terms of setting up GCC because they are inducing AI in their current operations"
+   },
+   {
+    "condition": "The Middle East conflict and weak end demand are hurting Travel & Transportation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Travel and Transportation – Declined 3.5% sequentially and 8.5% YoY reflecting softness in the end client demand and the ongoing conflict in the Middle East."
+   }
+  ],
+  "summary": "What is new at Hexaware is an AI-led repositioning of an established mid-sized IT services business, not a new business line of meaningful size. The main pieces are a set of AI platforms (Zerovity, Agentverse, RapidX, Tensai) under a 'Zero Friction Enterprise' offer; a Zero License service already used by eight customers; a Preferred Partnership with Anthropic, with about 1,200 certified staff; first work for a frontier AI model provider; and a shift towards outcome-based pricing. None of these has disclosed revenue. The only new unit with numbers is the separately reported TPP vertical, at ₹88 crore a quarter (2.2% of sales) growing 9.7% in US$, which points to it staying in the 2–5% range. On acquisitions, the GCC-focused SMC Squared is missing its year-two targets, which produced a one-off ₹166.3 crore earnout reversal, while the security buy CyberSolve is beating its plan. Management expects platforms and AI to lift margins over time but concedes early-phase price discounts. Overall growth is weak: 4.3% in US$ year-on-year, the earlier 6–7% guidance looks hard to reach, and the new CEO gave no Q4 outlook while he reviews strategy and forecasting. Whether any of the AI initiatives can become a material, separately visible revenue stream remains unproven.",
+  "nothing_new_because": null
+ }
+}

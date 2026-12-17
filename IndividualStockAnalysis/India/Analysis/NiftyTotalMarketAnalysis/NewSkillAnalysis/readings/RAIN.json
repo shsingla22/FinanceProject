@@ -1,0 +1,645 @@
+{
+ "symbol": "RAIN",
+ "stamp": "c28bb97c508d2bc69be17c3442da0050",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:27:09",
+ "usage": {
+  "input": 92710,
+  "output": 10551,
+  "seconds": 82
+ },
+ "cost_usd": 0.58186,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 19475.0,
+   "sales_prev_ttm_cr": 16321.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5486.0,
+   "sales_growth_latest_quarter": 0.2256478999106344,
+   "opm_pct": 15.0,
+   "industry": "Petrochemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 689
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2025-03-31",
+    "title": "Annual report for the year to 2025-03-31 (its opening part)",
+    "doc_id": "AR2025",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Rain Industries Limited-Management Commentary on Un-Audited Financial Results (Standalone and Consolidated) for the Third Quarter ended September 30, 2025",
+    "doc_id": "106440524",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Rain Industries Limited - Press Release\".",
+    "doc_id": "106515661",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106527963",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Outcome of Board Meeting — Rain Industries Limited has submitted to the Exchange, the Annual Audited Financial Results for the Financial Year ended December 31, 2025.",
+    "doc_id": "106547017",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Earnings Presentation on the Annual Audited Financial Results (Standalone and Consolidated) for the Financial Year ended on December 31, 2025.",
+    "doc_id": "106547037",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Management Presentation on the Annual Audited Financial Results (Standalone and Consolidated) for the Financial Year ended on December 31, 2025.",
+    "doc_id": "106547040",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Management Commentary on the Annual Audited Financial Results (Standalone and Consolidated) for the Financial Year ended on December 31, 2025",
+    "doc_id": "106553125",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Rain Industries Limited - Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 Acquisition of shares",
+    "doc_id": "106567801",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Rain Industries Limited - Disclosure under Regulation 7 (2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Continual Disclosures",
+    "doc_id": "106567827",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 Acquisition of shares",
+    "doc_id": "106569480",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure under Regulation 7 (2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Continual Disclosures",
+    "doc_id": "106569487",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 Acquisition of shares",
+    "doc_id": "106569497",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure under Regulation 7 (2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Continual Disclosures",
+    "doc_id": "106569503",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Disclosure under Regulation 7 (2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Continual Disclosures",
+    "doc_id": "106573186",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 Acquisition of shares",
+    "doc_id": "106573188",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Press Release\".",
+    "doc_id": "106577159",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Rain Industries Limited has submitted to the Exchange the Unaudited Financial Results for the First Quarter ended March 31, 2026.",
+    "doc_id": "106615320",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Earnings Presentation on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the First Quarter ended March 31, 2026.",
+    "doc_id": "106615366",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Management Presentation on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the First Quarter ended March 31, 2026 .",
+    "doc_id": "106615380",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Management Commentary on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the First Quarter ended March 31, 2026",
+    "doc_id": "106623564",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — release of Annual Sustainability Report by Rain Carbon Inc., Wholly owned Subsidiary Company for the Financial Year ended December 31, 2025.",
+    "doc_id": "106660927",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Rain Industries Limited has submitted to the Exchange the Un-Audited financial results of the Company (Standalone, Consolidated and Segment) for the second quarter and half year ended June 30, 2026",
+    "doc_id": "106729828",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Date of payment of Interim Dividend for the financial year ending December 31, 2026.",
+    "doc_id": "106729902",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Earnings Presentation on the Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the second quarter and half year ended June 30, 2026.",
+    "doc_id": "106729912",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Management Presentation on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the second quarter and half year ended June 30, 2026 .",
+    "doc_id": "106729919",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Management Commentary on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the Second Quarter ended June 30, 2026",
+    "doc_id": "106740375",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Rain Industries Limited - Press Release\".",
+    "doc_id": "106790996",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Rain Industries Limited has submitted to the Exchange, Un-Audited Financial Results (Standalone, Consolidated and Segment) for the Third Quarter ended September 30, 2026.",
+    "doc_id": "106851643",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
+    "doc_id": "106851708",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Earnings Presentation on Un-Audited Financial Results (Standalone, Consolidated and Segment) for the Third Quarter ended September 31, 2026",
+    "doc_id": "106851714",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Management Presentation on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the third quarter ended September 30, 2026.",
+    "doc_id": "106851727",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — Management Commentary on Un-Audited Financial Results of the Company (Standalone, Consolidated and Segment) for the Third Quarter ended September 30, 2026",
+    "doc_id": "106855767",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Change of Correspondence / Operations Centre Address of KFin Technologies Limited, RTA.",
+    "doc_id": "106872508",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"Rain Industries Limited Press Release\".",
+    "doc_id": "106874930",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878805",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rain Industries makes carbon-based industrial materials. Its main products are calcined petroleum coke (CPC) and coal tar pitch (CTP), which go mainly to aluminium smelters, along with graphite-electrode, carbon-black and titanium-dioxide makers. It also makes advanced materials (engineered carbon products, chemical intermediates and resins) and grey cement in South India. In calendar 2025, revenue was ₹16,946 crore: Carbon contributed 74% (₹12,618 crore), Advanced Materials 19% (₹3,198 crore) and Cement 7% (₹1,131 crore). Sales have since risen to ₹19,475 crore for the four quarters to September 2026, with the latest quarter up 22.6% year on year at a 15% operating margin.",
+  "new": [
+   {
+    "name": "Battery anode / energy-storage carbon materials (LIONCOAT®, PETRORES®)",
+    "kind": "business_line",
+    "what": "Rain is developing carbon precursor and coating materials for lithium-ion battery anodes. The work runs from a new Technology Innovation Centre and demonstration plant in Hamilton, Canada. It is backed by several collaborations: Northern Graphite, Green Graphite Technologies (a completed project on coated spherical purified graphite), a German government-funded programme called USE-G, and the EU SOURCE project. This would move a coal-tar/carbon processor into the fast-growing battery-materials value chain.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described in the 2025 annual report as the company's 'initial foray into energy-storage-linked materials'; partnership milestones followed in Feb 2026 and Apr 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By 2030, the project could deliver two new graphite product lines (the Green Graphite Technologies collaboration)",
+     "market": "Global lithium-ion battery anode market projected to grow from US$19.06 billion in 2025 to US$81.24 billion by 2030 (CAGR 33.6%)"
+    },
+    "numbers_note": "The Northern Graphite initiative carries an estimated investment of CAD 3.1 million, including a CAD 0.9 million grant. The documents give no CAD-to-rupee rate, so capex is left null. No revenue from these products is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target in money terms. The only stated figures are a CAD 3.1 million development investment and a market-size forecast, so the business cannot be sized against ₹19,475 crore of sales.",
+    "earnings_effect": "Not stated. It is currently an R&D and investment phase with grant support.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "These comprised our initial foray into energy-storage-linked materials."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Canada R&D facility strengthened our position in battery anode materials and carbon coatings."
+     },
+     {
+      "doc": "F016",
+      "quote": "successfully completed the project to advance the production of coated spherical purified graphite, a critical material in the manufacturing of lithium-ion batteries for electric vehicles (EV), micromobility, energy storage systems and other devices."
+     }
+    ],
+    "watch": "Everything so far is pilot-scale and research collaboration, with no customer orders or revenue disclosed, so commercial adoption is unproven."
+   },
+   {
+    "name": "Acquisition of Arsol Aromatics assets (Germany)",
+    "kind": "acquisition",
+    "what": "Rain Carbon Inc. has agreed to buy substantially all the assets of Arsol Aromatics GmbH & Co. KG from the official liquidator in insolvency proceedings. The price is €22.0 million plus working capital at closing. Arsol reported turnover of €203.22 million in its last stated financial year. Closing is expected within 60 days, subject to customary conditions, so this would add a sizeable aromatics business in Europe at a low price relative to its turnover.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreement announced 30 November 2026; clarification filed 4 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The transaction is expected to close within 60 days, subject to customary closing conditions.",
+     "market": null
+    },
+    "numbers_note": "Purchase price is €22.0 million plus working capital; Arsol turnover was €203.22 million (the filing text is truncated at the financial-year date). The documents give no euro-to-rupee rate, so no rupee figure is entered.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Arsol's stated turnover of €203.22 million is roughly ₹2,000 crore at an assumed rate of about ₹100 per euro (my assumption, not a document figure). That is about 10% of ₹19,475 crore trailing sales. As an insolvent business it may retain less than its past turnover, so the band is put at the lower end.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "it has entered into an agreement to acquire substantially all of the assets of Arsol Aromatics GmbH & Co. KG (“Arsol”) for €22.0 million, plus working capital as of the closing date."
+     },
+     {
+      "doc": "F035",
+      "quote": "Arsol had a turnover of Euro 203.22 Mn"
+     },
+     {
+      "doc": "F035",
+      "quote": "from the official liquidator under insolvency proceedings."
+     }
+    ],
+    "watch": "The deal has not closed, and an asset bought out of insolvency may not regain its former turnover or profitability."
+   },
+   {
+    "name": "Indian SEZ calcining plant ramp-up after import approval",
+    "kind": "capacity",
+    "what": "The Atchutapuram SEZ plant in India had faced years of regulatory restrictions. Import approval for GPC and CPC into the SEZ, together with a higher national GPC import quota, let Rain resume CPC blending and run the plant at its intended level. The shaft calciner reached full design capacity of 370,000 TPA in 2025, and the two Indian carbon plants ran at about 90% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Policy changes in early 2024, operationalised in late 2024; full capacity reached in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity of 370,000 TPA is stated, but revenue from the plant is not shown separately from the Carbon segment's ₹12,618 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant's output is already inside Carbon segment sales, which are 74% of revenue, and no separate revenue figure is given.",
+    "earnings_effect": "The annual report credits it with higher CPC volumes, better cost competitiveness and higher utilisation at the US operations through blending.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "After several years of regulatory challenges for our SEZ Carbon plant in India, developments during 2025 allowed us to finally ramp up utilisation of that site to its originally intended, optimum levels."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Atchutapuram calcining plant achieved full operational capacity during the year, increasing production capability to 370,000 TPA and strengthening supply reliability."
+     }
+    ],
+    "watch": "The benefit depends on Indian import approvals and quotas, which could be changed again."
+   },
+   {
+    "name": "New coal tar pitch plant in India",
+    "kind": "capacity",
+    "what": "Rain plans its first CTP production in India, close to the growing smelter market there. Its CTP is currently made in Belgium, Canada, Germany, Poland and Russia. The required approvals, including environmental clearances, have been received. The initial capacity is 50,000 TPA, expandable to 200,000 TPA, with higher-value carbon products planned in a later phase.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approvals obtained in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "initial capacity of 50,000 TPA, eventually expandable to 200,000 TPA",
+     "market": "Global CTP market projected to grow at a CAGR of 4.5% between 2025 and 2030"
+    },
+    "numbers_note": "No capex or revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The initial 50,000 TPA is about 2% of the Carbon segment's 2.59 million tonnes of 2025 sales volume, and Carbon is 74% of total sales. That makes the plant well under 2% of total sales at first phase.",
+    "earnings_effect": "Management expects the phased approach to support 'gradual margin expansion'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The segment also advanced the development of a new coal tar pitch production facility in India, with an initial capacity of 50,000 TPA, eventually expandable to 200,000 TPA."
+     },
+     {
+      "doc": "R1",
+      "quote": "preparing to eventually commence CTP production in India after having received the regulatory approvals and environmental clearances."
+     }
+    ],
+    "watch": "No construction start date or capex is stated, and the language ('eventually') suggests timing is open."
+   },
+   {
+    "name": "Suryapet cement brownfield expansion",
+    "kind": "capacity",
+    "what": "Rain has approvals to expand the Suryapet cement site from 1.5 MnTPA to about 3.8 MnTPA. The plan adds clinker capacity (1.0 to 2.5 million tonnes) and raises waste-heat power from 5 MW to 12 MW. Groundbreaking has been deferred until demand meets the company's investment threshold, and no expenditure has been incurred.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approvals and planning in 2025; construction deferred.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expand the site’s production capacity from 1.5 MnTPA to approximately 3.8 MnTPA",
+     "market": "India cement installed capacity projected to reach 602.7 million tonnes by 2030 (CAGR ~6.4%)"
+    },
+    "numbers_note": "No capex is stated; the annual report says no expenditure has been incurred to date.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The expansion would add 2.3 MnTPA to 4.0 MnTPA of total cement capacity, about 57% more. Applied to 2025 cement revenue of ₹1,131 crore, that is roughly ₹650 crore at full use, about 3% of ₹19,475 crore trailing sales.",
+    "earnings_effect": "The waste heat recovery and green power components are expected to improve energy efficiency and cost stability. No profit figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Execution has been phased in line with market absorption, and no expenditure has been incurred to date."
+     },
+     {
+      "doc": "R1",
+      "quote": "deferring groundbreaking for the new cement production line and the waste heat recovery system until market conditions meet our investment target criteria."
+     }
+    ],
+    "watch": "The project is on hold pending South Indian demand, and the region faces overcapacity and pricing pressure."
+   },
+   {
+    "name": "Bio-based and renewable feedstocks and products (NOVARES® bio resins, biochar, BioBTX renewable aromatics)",
+    "kind": "technology",
+    "what": "Rain is building lower-carbon versions of its products. It has increased bio-based raw materials in NOVARES® resins (with ISCC-Plus certification) and launched resin families using styrene to replace declining C9 monomers. It has tested calcined products with up to 50% biochar for non-anode uses. In September 2026 it formed a strategic collaboration with BioBTX to bring renewable aromatic products to the chemical industry.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Bio-based resins and biochar trials in 2025; BioBTX collaboration from September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Petroleum resin market projected to grow from US$3.77 billion in 2025 to US$4.94 billion by 2030"
+    },
+    "numbers_note": "No revenue is disclosed. The company launched 12 products in 2025 versus 9 in 2024.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, volume or target for bio-based products.",
+    "earnings_effect": "Not stated. The documents frame these products as securing feedstock and serving low-carbon demand.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "we increased bio-based and alternative raw materials in NOVARES® resins, achieving ISCC-Plus certification and responding to rising low-carbon material demand."
+     },
+     {
+      "doc": "R1",
+      "quote": "Successfully tested calcined products containing up to 50% biochar"
+     },
+     {
+      "doc": "F027",
+      "quote": "a strategic collaboration to bring renewable aromatic products to the chemical industry, supporting the transition toward more circular and sustainable value chains."
+     }
+    ],
+    "watch": "The annual report says adoption depends on customer industries' readiness for greener inputs, which is not yet shown in sales."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-30",
+    "kind": "acquisition",
+    "with": "Arsol Aromatics GmbH & Co. KG (from insolvency liquidator)",
+    "what": "Purchase of substantially all assets for €22.0 million plus working capital",
+    "opens": "An additional aromatics business in Europe that had €203.22 million of turnover",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "it has entered into an agreement to acquire substantially all of the assets of Arsol Aromatics GmbH & Co. KG (“Arsol”) for €22.0 million, plus working capital as of the closing date."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "BioBTX BV",
+    "what": "Strategic collaboration on renewable aromatic products",
+    "opens": "Renewable or circular aromatic chemicals",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "a strategic collaboration to bring renewable aromatic products to the chemical industry, supporting the transition toward more circular and sustainable value chains."
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "technology_tie_up",
+    "with": "Green Graphite Technologies Inc.",
+    "what": "Completed project on coated spherical purified graphite",
+    "opens": "Graphite anode active materials for lithium-ion batteries",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "successfully completed the project to advance the production of coated spherical purified graphite, a critical material in the manufacturing of lithium-ion batteries for electric vehicles (EV), micromobility, energy storage systems and other devices."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "technology_tie_up",
+    "with": "Northern Graphite Corporation, H.C. Starck Tungsten GmbH, Friedrich Schiller University Jena",
+    "what": "USE-G, a three-year R&D programme largely funded by the German government",
+    "opens": "Graphite extraction for Europe's battery industry",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "announce the launch of USE-G: Environmentally Friendly and Safe Graphite Extraction for Europe’s Battery Industry, a three-year research and development program funded largely by the German Federal Ministry for Economic Affairs and Energy"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Northern Graphite",
+    "what": "Joint development converting natural graphite byproducts into battery-grade materials using LIONCOAT®",
+    "opens": "Natural graphite anode solutions",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "In battery materials, we partnered with Northern Graphite to advance natural graphite anode solutions and expand the LIONCOAT® portfolio, targeting improved cycle life and faster charging performance."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Aluminium smelters are committing to new capacity in the US, South Asia and Southeast Asia, which raises demand for CPC and CTP.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Also in 2025, indicators of strong aluminium demand prompted several major smelters to commit to capacity expansions and new smelter construction projects in the US, South Asia and Southeast Asia."
+   },
+   {
+    "condition": "India's higher GPC import quota and the SEZ import approval restored blending and lifted plant utilisation.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Increase in national GPC import quota (from 1.4 to 1.9 MnT)"
+   },
+   {
+    "condition": "Green petroleum coke is tight because battery anode makers compete for it, and coal tar supply is falling.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Tight supply of green petroleum coke (GPC) — driven by battery anode material demand — and declining coal-tar production prompted us to develop alternative feedstocks."
+   },
+   {
+    "condition": "Asian resin producers are competing harder against the European resin business.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Competitive pressure from Asian resin producers intensified during the year, requiring continued focus on pricing discipline and market share protection."
+   },
+   {
+    "condition": "New Indian emission norms required all calciners to comply by December 2025.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In India, new emission norms for calciners required all plants to comply by December 2025."
+   }
+  ],
+  "summary": "Rain is mainly a CPC and coal tar pitch supplier to aluminium smelters (74% of sales). Its recent growth, with trailing sales up from ₹16,321 crore to ₹19,475 crore, comes from that core business: Indian import rules eased, the SEZ calciner reached full capacity, and aluminium demand stayed strong. The largest new item is the pending purchase of Arsol Aromatics' assets for €22 million out of insolvency. Arsol had €203 million of turnover, which could be on the order of a tenth of Rain's sales if it is retained, but the deal has not closed and no profit figure is given. Rain is also entering battery anode materials (LIONCOAT®/PETRORES®) through a Canadian technology centre and partnerships with Northern Graphite, Green Graphite Technologies and German and EU research programmes. That business is still at the R&D and pilot stage, with no revenue disclosed. A first CTP plant in India (50,000 TPA initially) and a Suryapet cement expansion have approvals, but the cement project is deferred and no capex is stated for either. No call transcripts or presentations were in the text provided, so none of these items could be checked against management's latest commentary.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,774 @@
+{
+ "symbol": "PITTIENG",
+ "stamp": "008cc43185a767bc4a75473ce7879f69",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:33:45",
+ "usage": {
+  "input": 124882,
+  "output": 13870,
+  "seconds": 111
+ },
+ "cost_usd": 0.7769280000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1985.0,
+   "sales_prev_ttm_cr": 1770.0,
+   "sales_ttm_to": "Jun 2026",
+   "sales_latest_quarter_cr": 529.0,
+   "sales_growth_latest_quarter": 0.15754923413566746,
+   "opm_pct": 16.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 889
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830368",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747356",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636236",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529751",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446557",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825459",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735489",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Report on re-lodgement of transfer request of physical shares'.",
+    "doc_id": "106444898",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Report on re-lodgement of transfer request of physical shares'.",
+    "doc_id": "106460112",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Report on re-lodgement of transfer request of physical shares'.",
+    "doc_id": "106504696",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Financial Results For The Quarter and Nine Months Ended December 31, 2025",
+    "doc_id": "106522278",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on February 05, 2026.",
+    "doc_id": "106522294",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Appointment of Mr Vijaya Kumar Gummalla as Non- Executive Director of the company w.e.f. February 05, 2026.",
+    "doc_id": "106522331",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Amalgamation/Merger — Board approval for Scheme of Amalgamation",
+    "doc_id": "106522338",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Financial Results Q3 & 9M FY 26\".",
+    "doc_id": "106522393",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Postal Ballot and cut-off date for e-voting",
+    "doc_id": "106543466",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Updates on Scheme of Amalgamation'.",
+    "doc_id": "106588720",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Pitti Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623221",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Approval of capex for setting up of green field facility",
+    "doc_id": "106623279",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"press release regarding Consolidated Financial Results Q4 FY26 & FY 26 .\".",
+    "doc_id": "106623308",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Tripartite Agreement entered between the Company, erstwhile Registrar and Share Transfer Agent (RTA) and New RTA'.",
+    "doc_id": "106641028",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Addendum to Intimation dated 14th May 2026 under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106653680",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Pitti Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735242",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Update on Capex",
+    "doc_id": "106735288",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Financial Results Q1 FY 27\".",
+    "doc_id": "106735501",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for financial year 2025-26'.",
+    "doc_id": "106754129",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Annual report weblink letter to Members'.",
+    "doc_id": "106754589",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation — Resignation of Vinod Kumar as Non- Executive Independent Director of the company w.e.f. August 26, 2026.",
+    "doc_id": "106757715",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106757718",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106757736",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation approved by the Hon''ble NCLT",
+    "doc_id": "106775237",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Amalgamation/Merger — Date of effectiveness of the Scheme",
+    "doc_id": "106789605",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s)",
+    "doc_id": "106789839",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106811240",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106817133",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Pitti Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106825268",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — approval of Capex and capacity expansion",
+    "doc_id": "106825361",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Second grant of ESOP",
+    "doc_id": "106825393",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Management — change in designation and appointment of Senior Management Personnel",
+    "doc_id": "106825397",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Financial Results Q2 & H1FY 27\".",
+    "doc_id": "106825464",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 23, 2026.",
+    "doc_id": "106868978",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Postal ballot and cut-off date for e-voting",
+    "doc_id": "106868997",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pitti Engineering makes electrical steel laminations and stator/rotor assemblies, plus castings and machined components, for makers of motors, generators and locomotives such as Wabtec, Siemens, Caterpillar and Cummins. Revenue from operations was ₹1,913 crore in FY26, and exports were 27% of revenue. In Q2 FY27 the end-market mix was: traction motors and railway components 27%, power generation 16%, industrial and commercial 12%, mining, oil and gas 10%, special purpose motors 8% and data centres 7%, with the rest from renewables, by-products and others. In September 2026 its two wholly owned subsidiaries (Pitti Industries and Dakshin Foundry) were merged into the parent, so results are now reported on a standalone basis.",
+  "new": [
+   {
+    "name": "Data-centre generator components",
+    "kind": "business_line",
+    "what": "The company supplies stators, rotors and assemblies for generator sets used to power data centres. Its customers here include Cummins, Marathon and Nidec. The segment rose from about 2-3% of revenue a year ago to 7% in Q2 FY27, and management says it is developing more customers. It is the fastest-growing new end-market in the documents, but management caps its expected share at about 9% of revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Data centres were 2% of revenue in Q2 FY25, 4% in Q2 FY26 (T5) and 7% in Q2 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I would not look at it increasing more than probably 9-odd percent of the overall revenue as a segment",
+     "market": "With its main customer Cummins, an opportunity of about ₹100-120 crore a year on an upper-end basis (T4)"
+    },
+    "numbers_note": "Share is from the Q2 FY27 segment mix. The documents give no rupee revenue for the segment.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The segment is 7% of Q2 FY27 revenue, and management says it should not go above about 9% of overall revenue.",
+    "earnings_effect": "Not stated specifically. Management says high value-added assemblies, which data centres use, earn ₹30,000-60,000 EBITDA per ton, against ₹15,000-18,000 for loose laminations.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeing strong demand from customers such as Cummins, Marathon, and Nidec in this segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, I would not look at it increasing more than probably 9-odd percent of the overall revenue as a segment."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are looking at an opportunity of about INR100 crores, INR120 crores in a year on an upper end basis."
+     }
+    ],
+    "watch": "Management itself says AI data-centre spending may not be sustainable and prefers to 'wait and watch' over the longer term."
+   },
+   {
+    "name": "Caterpillar data-centre housings, engine castings and generator assemblies",
+    "kind": "customer_class",
+    "what": "Caterpillar is being developed as a customer in two ways. Directly, the company would supply machined castings for data-centre generator housings and engine parts. Indirectly, it would supply stator and motor assemblies to Caterpillar's generator vendor. Both products were under development as of May 2026, with commercial revenue expected from Q3 FY27. Caterpillar is now named among the customers backing the capacity expansion.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed as under development on the Q4 FY26 call (May 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect, again, Q3 for start of commercial revenues on these 2 products",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or order figure for these products.",
+    "earnings_effect": "Not stated for this customer. Management says machined castings earn ₹80,000-1 lakh EBITDA per ton, against ₹30,000-35,000 for raw castings.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So these 2 are under development, and we expect, again, Q3 for start of commercial revenues on these 2 products."
+     }
+    ],
+    "watch": "No commercial revenue from these products has yet been confirmed in the documents."
+   },
+   {
+    "name": "₹290 crore greenfield casting and machining plant in Hyderabad",
+    "kind": "capacity",
+    "what": "In May 2026 the board approved a ₹290 crore greenfield casting and machined-components facility next to the existing Hyderabad foundry. It is aimed at larger castings for mining, off-highway, locomotive and data-centre customers. Casting capacity is to rise from 24,600 MT to 36,000 MT, and machining hours are to rise in stages (now targeted at 13.14 lakh hours by FY31). About ₹60 crore had been spent by August 2026, and land and building will make up most of the early spending.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 14 May 2026 (F012).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 290,
+     "target": "around INR850 odd crores would come from machine components, plain vanilla machine components (by FY31 at full utilisation)",
+     "market": null
+    },
+    "numbers_note": "The commissioning date differs across documents. The Q1 FY27 presentation (P2) says Q1 FY29; the calls (T2, T3) say Q1 FY30.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management sees about ₹850 crore of machine-component revenue out of a ₹3,800 crore total at full utilisation by FY31, which is about 22%. That compares with trailing sales of ₹1,985 crore.",
+    "earnings_effect": "Management guides EBITDA margin above 25% for machine components and expects 25-28% on this project once fully running. It also expects about 1.2x asset turns and 90-120 days of net working capital. Management admits the capex weighs on ROCE before operating leverage arrives.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "has approved a capex of ₹ 290 crores for setting up a greenfield casting and machined components facility"
+     },
+     {
+      "doc": "T1",
+      "quote": "Assuming that it's at full utilization by FY31, we should be having a revenue potential of approximately INR3,800 crores as a company, of which around INR850 odd crores would come from machine components, plain vanilla machine components"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, if you talk of just the machine components, you should have an EBITDA margin in excess of 25%."
+     }
+    ],
+    "watch": "Casting and machined-component volumes grew only 1.6% in H1 FY27, and casting utilisation was 52%, so the demand that would fill the new capacity is not yet visible in the numbers."
+   },
+   {
+    "name": "₹450 crore lamination and machining expansion with a single Bangalore facility",
+    "kind": "capacity",
+    "what": "In October 2026 the board approved ₹450 crore to raise sheet-metal (lamination) capacity from 108,000 to 160,000 MT and to consolidate the Karnataka lamination units into one owned site. Of the total, about ₹125 crore is for land and building in Bangalore and ₹325 crore is for plant, to be spent in phases up to FY31 as demand appears. Management said in T1 that the ₹450 crore replaces the roughly ₹400 crore it had indicated on the previous call. It also now says it expects to fund the project mostly from internal accruals, while the formal disclosure says internal accruals plus debt.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval 22 October 2026 (F030).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "lamination would do closer to INR2,000 crores plus revenue on a -- sorry, INR3,000 crores revenue on a standalone basis",
+     "market": null
+    },
+    "numbers_note": "Spending plan: about ₹150 crore in FY28 and the rest over FY29-FY31, linked to demand. No state incentive is available in Bangalore beyond land at a concessional rate.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Lamination capacity rises 48% (52,000 MT on 108,000 MT), against an FY27 volume target of 82,000 MT. Management puts peak revenue from current capacity at about ₹2,500 crore and the total after all capex at about ₹3,800 crore.",
+    "earnings_effect": "Lamination mix pulls blended margin down. Management says a 17% EBITDA margin is 'very comfortable' and 18% is possible with this mix. Consolidating sites is meant to cut overheads compared with running up to six leased sites.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "has approved a capex of ₹450 crores to increase manufacturing capacities and value-addition capabilities and consolidate the Company's fragmented lamination manufacturing operations in Karnataka into a single integrated manufacturing facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "Potentially, 18% is available. 17% would be pretty much a very comfortable number to hit with this mix."
+     }
+    ],
+    "watch": "Apart from land and building, management is not committing spending until orders arrive, so the added capacity depends on demand forecasts being met."
+   },
+   {
+    "name": "Mining, oil & gas and off-highway components",
+    "kind": "business_line",
+    "what": "Castings and machined components for mining and off-highway equipment have grown quickly. The segment was 6% of FY26 revenue, about 5% a year earlier, and about 10% in Q1 and Q2 FY27. Management names mining and off-highway as the most robust segments for the next two years and a key driver of the new casting capacity.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The jump from about 5% to 10% of revenue was flagged in Q1 FY27 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share is from the Q2 FY27 segment mix. The documents give no rupee revenue for the segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already about 10% of revenue. Management says mining and off-highway look very robust for two years, but it also expects the overall segment mix to 'remain similar'.",
+    "earnings_effect": "Management says mining and special-purpose applications typically carry a superior margin, in some cases above railway products.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "You can see in Quarter 1 already, Mining as a segment has grown substantially for us from 5% of revenue to about 10% of revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "These typically have a superior margin when compared to even Railway products in certain cases."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say mining, off-highway for the next 2 years looks very, very robust."
+     }
+    ],
+    "watch": "Management warns that mining and oil & gas 'go up very fast and can correct very fast'."
+   },
+   {
+    "name": "New global OEM customers for railway and casting exports",
+    "kind": "customer_class",
+    "what": "Over the last year the company added Progress Rail (a Caterpillar company) and Xylem, and is targeting SKF casting business for the US. It acquired two customers in the Mexico/US region, with two more in engagement. One of these is a direct competitor of its largest US customer, and another relates to NEMA (US energy-efficiency standard) motors, a market it is not yet in.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Xylem added in Q2 FY26 (T5); two Mexico/US customers acquired by February 2026 (T4); Progress Rail added by May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it may add about 10 million to 15 million of revenue in the next 2 to 3 years from export side",
+     "market": "NEMA (US energy efficiency standard) motors, described as 'a huge market'"
+    },
+    "numbers_note": "The 10-15 million figure has no currency stated in the document, so it is not converted to rupees here.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management sizes the new export customers at 10-15 million of revenue over two to three years. That figure is small against ₹1,985 crore of trailing sales whether it is read as US dollars (₹85-128 crore at 85 per US$) or as rupees.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Obviously, Progress Rail has been added as a new customer."
+     },
+     {
+      "doc": "T5",
+      "quote": "I'm sorry, we have already added Xylem to the client base this quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "it may add about 10 million to 15 million of revenue in the next 2 to 3 years from export side."
+     }
+    ],
+    "watch": "Export share fell from 33% of revenue in FY23 to 27% in FY26, and management expects it to stay stable or drift lower as a share of sales."
+   },
+   {
+    "name": "Higher value-added and integrated stator/rotor assemblies",
+    "kind": "product",
+    "what": "Within laminations, the company is shifting towards high value-added assemblies and stator-frame/rotor-shaft integrated assemblies, which combine laminations with machined castings and shafts. High value-added assembly volumes rose 51% to 4,786 MT in Q2 FY27, against 23% growth for loose laminations. Part of the shift is driven by US customers moving more value-add to India to offset duty structures.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The mix shift has been reported quarter after quarter through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 51.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The growth figure is volume growth for high value-added assemblies in Q2 FY27 year on year (P1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the stated selling price of ₹2.2-2.3 lakh per ton, 4,786 MT in the quarter works out to roughly ₹105-110 crore, about 18-19% of Q2 revenue of ₹578 crore.",
+    "earnings_effect": "Higher margin: management states ₹30,000-60,000 EBITDA per ton, against ₹15,000-18,000 for loose laminations and low value-added assemblies.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "A high value-added assembly would trade somewhere between INR2,20,000 to INR2,30,000 a ton."
+     },
+     {
+      "doc": "T3",
+      "quote": "Your high value-added assemblies are somewhere between INR30,000 to even INR60,000."
+     }
+    ],
+    "watch": "Margin per ton varies widely by product, and management says it cannot give a fixed per-ton figure."
+   },
+   {
+    "name": "Electrolyser plates for green hydrogen",
+    "kind": "product",
+    "what": "The company machines stainless-steel anode and cathode plates for hydrogen electrolysers for one European customer. The business is about EUR 2 million a year, and management says it has not grown.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is stated as about EUR 2 million. No euro exchange rate is given in the documents, so it is not converted.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About EUR 2 million a year, which is a fraction of one percent of ₹1,985 crore in sales; management says the business seems 'stuck at 2 million'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In the green hydrogen space, we make anode and cathode plates for hydrogen electrolyzers for a customer in Europe."
+     }
+    ],
+    "watch": "It has repeatedly failed to grow beyond about EUR 2 million."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-22",
+    "what": "Progress Rail (a Caterpillar company) added as a new railway customer",
+    "customer": "Progress Rail",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Obviously, Progress Rail has been added as a new customer."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Caterpillar data-centre housing, engine castings and generator assemblies under development; commercial revenue expected from Q3 FY27",
+    "customer": "Caterpillar",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So these 2 are under development, and we expect, again, Q3 for start of commercial revenues on these 2 products."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Two new customers acquired in the Mexico and US region",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In terms of new customer acquisition, we had two customers acquired in the Mexico and US region in the last 2 quarters."
+   },
+   {
+    "date": "2025-11-15",
+    "what": "Xylem added as a customer for castings to the US; SKF casting business for the US also cited",
+    "customer": "Xylem; SKF",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "I'm sorry, we have already added Xylem to the client base this quarter."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-11",
+    "kind": "partnership",
+    "with": "BIS-approved steel mills in Korea and Japan",
+    "what": "Supply tie-up for BIS-certified electrical steel",
+    "opens": "Steady raw-material supply during the Indian electrical-steel shortage, which let the company start running down excess inventory",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Going forward, we have secured tie-up of BIS approved steel for mills in Korea and Japan."
+   },
+   {
+    "date": "2025-11-15",
+    "kind": "mou",
+    "with": "POSCO and JSW",
+    "what": "Annual volume MoUs for electrical steel supply",
+    "opens": "Assured domestic steel volumes that grow with the business",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "When it comes to POSCO and JSW, we have MOUs with them, annual MOUs that we sign on volumes, and those we keep growing every year as we grow."
+   },
+   {
+    "date": "2026-09-23",
+    "kind": "acquisition",
+    "with": "Pitti Industries Pvt Ltd and Dakshin Foundry Pvt Ltd (wholly owned subsidiaries)",
+    "what": "Amalgamation of the two subsidiaries into the parent company",
+    "opens": "Nothing new; it is an internal consolidation that simplifies reporting and lets capacity move between sites",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "accordingly, the Scheme has become effective from 23rd September 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw-material, fuel and power cost inflation from the Middle East conflict",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With geopolitical uncertainties likely to persist, we are also witnessing price increases across our raw materials."
+   },
+   {
+    "condition": "Global sourcing shift away from China and Europe towards India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "We are seeing customers increasingly look at India as an alternate manufacturing and sourcing base."
+   },
+   {
+    "condition": "Electrification and data-centre build-out raising demand for motors and generators",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Driven by AI data centers and infrastructure, the shift towards a more electrified and digital economy is increasing the need for efficient motors, generators, and reliable engineering components"
+   },
+   {
+    "condition": "Reduction in US tariffs on India (to 18%), although the Section 232 tariff on steel content still applies",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Tariff developments have recently turned more favourable with a reduction in US tariffs on India, improving visibility for export-oriented businesses such as ours and supporting customer confidence across key markets."
+   },
+   {
+    "condition": "Electrical-steel shortage in India under quality-control orders and BIS rules, which forced imports and high inventory; supply has since improved",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "As you know, the deficit between production of electrical steel in India and consumption is about 200,000 tons."
+   }
+  ],
+  "summary": "Pitti is an established lamination and casting maker, and most of what is new is an extension of that business rather than a new one. The clearest new growth line is data-centre generator components, which rose from about 2-3% to 7% of revenue in a year, but management caps it at about 9%. Mining, oil & gas has doubled to about 10% of revenue at superior margins, and the mix keeps moving towards higher-margin integrated assemblies and machined components. The company has committed about ₹740 crore of capex (₹290 crore casting/machining plus ₹450 crore laminations) to reach about ₹3,800 crore of revenue potential by FY31, of which about ₹850 crore would be machine components at margins above 25%. That compares with about ₹1,985 crore of trailing sales. Near-term earnings are weighed down by raw-material and fuel inflation, forex losses and staff hired ahead of new capacity: Q2 FY27 adjusted EBITDA margin was 15.8% and adjusted PAT fell 15% because of a ₹21 crore incentive in the base quarter. The Maharashtra incentive (up to about ₹40 crore a year) has been deferred to FY28. What remains unproven is whether demand fills the new casting capacity (52% utilised in Q2), whether Caterpillar and the new export customers turn into meaningful revenue, and how durable data-centre and mining demand proves to be.",
+  "nothing_new_because": null
+ }
+}

@@ -127,15 +127,17 @@ From the documents:
 - *call of 4 Aug 2026* — “total organized trade including quick commerce and e-commerce still is roughly in the early teens.”
 - *call of 4 Aug 2026* — “In the quarter where we had the 13% growth, some of that was on account of the deflation that we had in our grocery business, staples business.”
 
+**Across the industry** (Diversified Retail): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 10 Jan 2026 | MD & CEO: effective | Anshul Asawa takes over from Ignatius Navil Noronha (internal); Managing Director & CEO (successor appointed as Chief Executive Officer and Key Managerial Personnel, then Managing Director, designated as Chief Executive Officer). end of term | 80 |
+| 10 Jan 2026 | MD & CEO: effective | Anshul Asawa takes over from Ignatius Navil Noronha (internal); Managing Director & CEO. end of term | 80 |
 
-From the filings: “Consequently, he shall cease to hold office as a Managing Director & CEO of the Company with effect from the close of business hours on 31st January, 2026.”
+From the filings: “The appointment of Mr. Anshul Asawa (DIN: 11400809), presently the CEO Designate, as Chief Executive Officer and Key Managerial Personnel of the Company from 1st February, 2026 and as Managing Director of the Company for a term of 3 (three) years with effect from 1st April, 2026, subject to approval of shareholders of the Company.”
 
 ## A newer company
 

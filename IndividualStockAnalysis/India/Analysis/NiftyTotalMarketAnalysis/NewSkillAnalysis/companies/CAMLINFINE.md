@@ -141,7 +141,7 @@ From the documents:
 - *call of 6 Nov 2026* — “the Chinese production is on a rampage, which is far excess of what the global markets can absorb”
 - *call of 6 Nov 2026* — “we had freight cost, which has almost doubled in this quarter because of the war situation”
 
-**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Specialty Chemicals): of the 36 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 

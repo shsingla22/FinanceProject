@@ -225,15 +225,15 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The CEA’s roadmap targeting 100 GW of PSP capacity by 2035–36 presents substantial opportunities for BHEL over the next 4–5 years.”
 - *annual report, year to 31 Mar 2026* — “Direct Material cost percentage marginally increased compared to the previous year, primarily due to the completion of legacy projects coupled with the persistent global geopolitical disruptions affecting key commodity prices and supply chains.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 13 Feb 2026 | ownership: stake change no control change | The Government of India, the promoter of BHEL, sold 5% of the capital in February 2026. Its holding fell from 63.17% to 58.17%. It remains the only promoter and still holds a majority. | not counted |
+| 13 Feb 2026 | ownership: stake change no control change | The Government of India, through the Ministry of Heavy Industries, sold 5% of BHEL's capital. Its stake fell from 63.17% to 58.17%. It remains the sole promoter and still holds a majority, so control did not change. | not counted |
 
 ## A newer company
 

@@ -1,0 +1,1108 @@
+{
+ "symbol": "PURVA",
+ "stamp": "5439e2ad773be1ab22d649cb1268cdef",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:53:45",
+ "usage": {
+  "input": 335911,
+  "output": 18727,
+  "seconds": 256
+ },
+ "cost_usd": 1.968424,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4452.0,
+   "sales_prev_ttm_cr": 2028.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1032.0,
+   "sales_growth_latest_quarter": 0.6024844720496894,
+   "opm_pct": 12.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 827
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847125",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750029",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638790",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537000",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441627",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840639",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744572",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Puravankara signs Agreement to Lease with IKEA for retail space at Purva Zentech Park, Bengaluru\".",
+    "doc_id": "106447428",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Bagging/Receiving of orders/contracts — Starworth Infrastructure & Construction Limited(SICL) has received Letter of acceptance from One Bangalore Luxury Projects LLP. SICL is the wholly owned subsidiary of Puravankara Limited.",
+    "doc_id": "106465304",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Product launch — launch of project: PURVA SILVERSKY",
+    "doc_id": "106470345",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Puravankara announces acquisition of 53-acre land parcel in Bengaluru with GDV of over Rs 4,800 crores\".",
+    "doc_id": "106474528",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — intimation 'Regulation 9 read with Schedule B of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106489194",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'intimation under 'Regulation 9 read with Schedule B of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.'.",
+    "doc_id": "106489217",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of Letter of Intent by Starworth Infrastructure & Construction Limited",
+    "doc_id": "106495558",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — \"Operational Update for Q3FY26 & 9MFY26 - Puravankara Expands Portfolio with Rs 13,900 Cr GDV in Acquisitions in Q3FY26 & 9MFY26",
+    "doc_id": "106496828",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Puravankara Expands Portfolio with Rs 13,900 Cr GDV in Acquisitions in 9MFY26\".",
+    "doc_id": "106496829",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Product launch — the launch of Phase 5 in the existing project Provident Equinox by Provident housing Limited a wholly owned subsidiary of the Company",
+    "doc_id": "106507962",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)-Update on acquisition of balance shares of Sobha Puravankara Aviation Private Limited.",
+    "doc_id": "106521995",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Product launch — receipt of Registration Certificate from Maharashtra Real Estate Regulatory Authority for Launch of Project 'Purva Estrella'.",
+    "doc_id": "106529557",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Puravankara Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532331",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026 for reappointment of Mr. Ashish Ravi Puravankara as Managing Director, approval of Postal Ballot Notice and Merger of two Wholly owned subsidiary of the Company",
+    "doc_id": "106532354",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — Appointment of Mr Ashish Ravi Puravankara as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106532379",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — reappointment of Mr. Ashish Ravi Puravankara as Managing Director of the Company",
+    "doc_id": "106532432",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Amalgamation/Merger — Merger of two Wholly Owned Subsidiaries of the Company",
+    "doc_id": "106532463",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532487",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Puravankara Reports Q3FY26 PAT of &#8377;58 Crore; Revenue Surges 231% YoY to &#8377;1,104 Crore, Marking Strong Turnaround\".",
+    "doc_id": "106532585",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Puravankara launches Purva Silversky, a premium residential development in Electronic City, Bengaluru\".",
+    "doc_id": "106540107",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release (Revised) — a revised press release dated February 19, 2026, titled \"Puravankara launches Purva Silversky, a premium residential development in Electronic City, Bengaluru\".",
+    "doc_id": "106540151",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Puravankara Enters Joint Development Project on Hennur Road, Bengaluru GDV Over &#8377;1,300 Crore\".",
+    "doc_id": "106552449",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Product launch — Project launch for the Project Northern Lights by Puravankara KVN.",
+    "doc_id": "106556721",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Product launch — the launch of Project Northern Lights by Puravankara KVN .",
+    "doc_id": "106556731",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Bagging/Receiving of orders/contracts — receipt of letter of intent by M/s. Starworth Infrastructure & Construction Limited, wholly owned subsidiary of Puravankara Limited.",
+    "doc_id": "106559086",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Product launch — Product launch of Tower D in the existing Project Purva Panorama' of Purva Oak Private Limited, Wholly Owned Subsidiary of Puravankara Limited.",
+    "doc_id": "106560370",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Re-appointment of Mr Ashish Ravi Puravankara as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106562179",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \" Puravankara unveils portfolio of 30 projects across South India andMumbai with a GDV of over Rs 55,000 crores in the next 24 months\".",
+    "doc_id": "106567188",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — receipt of Notice of Demand from Deputy Commissioner of Income Tax, Central Circle -1(2), Bengaluru.",
+    "doc_id": "106577352",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — the Operational update of the performance for Q4FY26 and FY26",
+    "doc_id": "106588017",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of Letter of Intent by M/s. Starworth Infrastructure and Construction Limited the Wholly Owned Subsidiary of the Company",
+    "doc_id": "106604433",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of favourable appellate orders from the Commissioner of Income Tax (Appeals)",
+    "doc_id": "106608558",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Bagging/Receiving of orders/contracts — receipt of letter of intent by Starworth Infrastructure & Construction Limited, the wholly owned subsidiary of the Company",
+    "doc_id": "106619066",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Puravankara Limited has submitted to the Exchange, the audited standalone and consolidated financial results along with the audit report for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106628276",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr Amit Narain Ahuja as Other of the company w.e.f. May 18, 2026.",
+    "doc_id": "106628294",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — re-appointment of M/s. GNV & Associates (Firm Registration No. 000150), Cost Accountants as Cost Auditor of the Company for financial year 2026-27.",
+    "doc_id": "106628330",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr Amit Narain Ahuja as Chief Risk Officer of the company w.e.f. May 04, 2026.",
+    "doc_id": "106628342",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026 for appointment of Mr. Amit Narain Ahuja as the Chief Financial Officer designated as Senior Management Personnel",
+    "doc_id": "106628358",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026 for re-appointment of cost auditor",
+    "doc_id": "106628364",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Puravankara Limited has submitted to the Exchange, the audited standalone and consolidated financial results along with the audit report for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106628376",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled Puravankara Q4 FY26 PAT at &#8377;111 crore, up by 226% Y-o-Y\".",
+    "doc_id": "106628946",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mr Subrahmanya Gupta Boda as Chief Technology Officer, designated as Senior Managerial Personnel of the Company with effect from May 19, 2026.",
+    "doc_id": "106629682",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — Appointment of Mr Subrahmanya Gupta Boda as Chief Technology Officer, designated as Senior Managerial Personnel of the Company with effect from May 19, 2026.",
+    "doc_id": "106629701",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Intent by Starworth Infrastructure & Construction Limited, a wholly owned subsidiary of the Company from M/s. Sion Eden Developers Private Limited for Execution of civil and structural works",
+    "doc_id": "106631922",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Puravankara secures 14.57-acre land parcel in Mandur, Bengaluru, with GDV of Rs 2,300 crores\".",
+    "doc_id": "106638458",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Puravankara Signs JDA for 11.23-acre Land Parcel in North Bengaluru with Potential GDV of Rs 1,100 crore\".",
+    "doc_id": "106650607",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Puravankara Acquires 9.73-acre Land Parcel in North Bengaluru with Potential GDV of &#8377;800 Crore\".",
+    "doc_id": "106665180",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Product launch — receipt of the registration certificate of Project 'Miami By Purva'",
+    "doc_id": "106667723",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026 for sale and transfer of Company s entire (100%) Paid-up equity shareholding held in Purva Ruby Properties Private Limited, Wholly Owned Subsidiary ( WOS ) of the Company",
+    "doc_id": "106677451",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Sale or disposal — sale and transfer of Company s entire (100%) Paid-up equity shareholding held in Purva Ruby Properties Private Limited, Wholly Owned Subsidiary ( WOS ) of the Company",
+    "doc_id": "106677470",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Puravankara Announces JDA for 6.4-acre Land Parcel in Sarjapur, Bengaluru with Potential GDV of Rs 1,000 Crores\".",
+    "doc_id": "106678779",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Sale or disposal — Puravankara Limited has given an interim update that the Share Purchase Agreement",
+    "doc_id": "106687827",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — the Operational update for Q1 FY27",
+    "doc_id": "106695332",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Sale or disposal — the status of interim update given on July 06, 2026",
+    "doc_id": "106737282",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Puravankara Limited has submitted to the Exchange, the un-audited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744464",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Management — appointment of Mr. Subrahmanya Gupta Boda as Chief Technology Officer designated as Senior Managerial Personnel ( SMP ) of the Company with effect from May 19, 2026.",
+    "doc_id": "106744496",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Puravankara Q1FY27 revenue surges 63% to &#8377;877 crore; PAT at &#8377;25 crore\".",
+    "doc_id": "106744721",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Bagging/Receiving of orders/contracts — Letter of Intent received by M/s. Starworth Infrastructure & Construction Limited, Wholly Owned Subsidiary of the Company:",
+    "doc_id": "106752275",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled Puravankara Enters JDA for 7.83-acre Land Parcel in South-East Bengaluru with Rs 1,100 Crore GDV Potential .",
+    "doc_id": "106755160",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation of Letter sent to shareholders who have not registered their email address providing the web-link of the Annual Report.",
+    "doc_id": "106768839",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation — Resignation of Mr Vishnu Moorthi H as Other of the company w.e.f. September 15, 2026.",
+    "doc_id": "106780958",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106780969",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled \"Puravankara secures Rs 2,600 crore redevelopment project inGoregaon West, Mumbai\".",
+    "doc_id": "106783059",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Corrigendum to the Annual Report for the Financial Year 2025-26",
+    "doc_id": "106784643",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Product launch — launch of Phase 6 in the existing project Provident Equinox by Provident Housing Limited a wholly owned subsidiary of Puravankara Limited",
+    "doc_id": "106785274",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"\"Puravankara Enters Delhi-NCR, Secures 13.44-acre Land Parcel in Greater Noida with Rs 5,200 Crore GDV Potential\"\".",
+    "doc_id": "106786967",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — intimation under 'Regulation 9 read with Schedule B of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106803369",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Sale or disposal — intimation on completion of Transfer of the Entire Equity Shareholding of the Company in Purva Ruby Properties Private Limited and the Company ceased to be Wholly Owned Subsidiary of Puravankara Limited.",
+    "doc_id": "106803474",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Puravankara Signs JDA for 12.76-acre Land Parcel in Sathanur, Bengaluru, with Potential GDV of Rs 2,500 Crore .",
+    "doc_id": "106814114",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Puravankara Q2 Pre-sales up 62% YoY at &#8377;2,136 Crore\".",
+    "doc_id": "106815503",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Operational Update for Q2 FY27.",
+    "doc_id": "106815514",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106822126",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Puravankara Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840612",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Puravankara Q2FY27 revenue surges 59% to &#8377;1,051 crore; PAT at &#8377;82 crore\".",
+    "doc_id": "106840658",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Product launch — launch of Project Purva Cityspire Phase 1, 2 and 3 promoted by Purva Realities Private Limited and Melmont Constructions Private Limited, Wholly Owned Subsidiaries of the Company.",
+    "doc_id": "106848216",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a Press Release dated November 18, 2026, titled Puravankara launches Purva Cityspire in Kochi with &#8377;2,000 crore GDV .",
+    "doc_id": "106864576",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Product launch — Iaunch of Project Purva Horizon by Varishtha Property Developers Private Limited (Step down Subsidiary of the Company) and Centurions Housing & Constructions Private Limited (Wholly Owned Subsidiary of the Company)",
+    "doc_id": "106874202",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Puravankara Strengthens Commercial Real Estate Portfolio with 3.68-AcreAcquisition in Hebbal, Bengaluru\".",
+    "doc_id": "106876257",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"Puravankara to launch luxury residential project in Hennur, North Bengaluru, with &#8377;650 crore GDV\".",
+    "doc_id": "106878334",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Puravankara launches Purva Parkhill, a resort-themed ultra-luxury residential project in Pali Hill, Mumbai, with a GDV of Rs. 2,700 crore\".",
+    "doc_id": "106881411",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Puravankara is a residential property developer based in Bengaluru. It sells apartments and plots under the Purva, Provident and Purva Land names, mainly in Bengaluru, Chennai and Kochi in the South and Mumbai and Pune in the West. It also builds office assets for lease and owns Starworth, a construction arm that also takes outside contracts. Revenue is booked when homes are handed over. Bookings (pre-sales) are reported separately: in H1 FY27, of ₹3,575 crore of residential and commercial bookings, the South contributed ₹2,608 crore and West & Commercial ₹967 crore. H1 FY27 total income was ₹1,928 crore.",
+  "new": [
+   {
+    "name": "Entry into Delhi-NCR (Greater Noida)",
+    "kind": "geography",
+    "what": "In September 2026 the company entered Delhi-NCR, its first market outside South and West India. A wholly-owned subsidiary was allotted a 13.44-acre parcel in Greater Noida, bought directly from the Greater Noida authority. Design approvals are being filed, and launch is targeted for end of Q4 FY27 or early Q1 FY28, subject to approvals. This is the company's first step into a third regional market.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "September 2026 (land allotment announced 22 September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "by end of quarter 4 or maybe early quarter 1, we should be able to launch this",
+     "market": null
+    },
+    "numbers_note": "The documents give only an estimated gross development value of about ₹5,200 crore on ~4.57 msft saleable. They do not state the land cost or any sales timeline.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹5,200 crore GDV is larger than trailing-twelve-month sales of ₹4,452 crore, but it is realised over the life of the project. Revenue is booked only at handover, and launch is not expected before end-FY27/early FY28, so the documents give no basis to size reported sales three years out.",
+    "earnings_effect": "Not stated for this project. Management says it underwrites new deals at a gross profit of at least 25%. The parcel was an outright purchase, so it ties up capital before any sales.",
+    "evidence": [
+     {
+      "doc": "F066",
+      "quote": "has entered the Delhi-NCR real estate market with the allotment of a 13.44-acre land parcel in Greater Noida through its wholly-owned subsidiary, Prudential Housing and Infrastructure Development Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are very hopeful that hopefully, by end of quarter 4 or maybe early quarter 1, we should be able to launch this."
+     }
+    ],
+    "watch": "The company has no track record, brand or approval experience in Noida, and the launch depends on approvals that have not yet been received."
+   },
+   {
+    "name": "Mumbai redevelopment and ultra-luxury projects",
+    "kind": "business_line",
+    "what": "Since 2025 the company has built a portfolio of eight Mumbai society-redevelopment projects. Purva Estrella in Andheri launched in March 2026, Miami in Breach Candy launched in Q2 FY27, Purva Parkhill in Pali Hill launched in December 2026, and Deonar Baug, Cuffe Parade, Malabar Hill and Goregaon are in the pipeline. The projects include ultra-luxury homes priced around ₹1.55 lakh per sq ft. This is driving fast growth in West bookings and moving the company's mix towards higher-priced homes.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2025 ('Expansion in Redevelopment portfolio'); first large launch, Purva Estrella, in March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 52,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about INR7,000 crores will come from the Southern market and remaining sales we are expecting to come from the west and commercial business (of FY27 sales guidance of INR11,200 crores)",
+     "market": null
+    },
+    "numbers_note": "The 52% growth is West & Commercial bookings (pre-sales) for H1 FY27 (₹967 crore vs ₹636 crore), not reported revenue. The Mumbai redevelopment portfolio is ~6.04 msft developable and ~3.56 msft saleable (company share). Estrella booked 'slightly more than INR800-odd crores' in Q4 FY26. Parkhill's GDV is stated at ₹2,700 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "West & Commercial was ₹967 crore of ₹3,575 crore of H1 FY27 bookings (about 27%). Guidance implies about ₹4,200 crore of the ₹11,200 crore FY27 bookings from West & Commercial. Revenue follows bookings by several years at handover, so this is likely to be a 10-25% share of reported sales in three years.",
+    "earnings_effect": "Management puts redevelopment margins at about 30% in South Mumbai and 22-25% in the suburbs. It says the initial capital outlay is about 60% lower than buying land. This is in line with or slightly below the ~30% project-level EBITDA it cites for the group.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Currently, we have total redevelopment in Mumbai of approx. 6.04 msft of developable area and approx. 3.56 msft of saleable area (our Share)"
+     },
+     {
+      "doc": "T1",
+      "quote": "If you're doing in South Bombay, for example, other locations, your margins are typically in the range of around 30%, vis-a-vis if you do something in a suburban market where the range is between 22% to 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The current price on which we are doing transactions is all in the range of INR1.55 lakh per square feet."
+     }
+    ],
+    "watch": "Redevelopment depends on society consent, vacation and municipal approvals. Cuffe Parade may slip to FY28, Miami had sold only 17% at quarter-end, and Mumbai's sub-₹2 crore segment is slowing."
+   },
+   {
+    "name": "Commercial office annuity portfolio (Purva Aerocity, Hebbal)",
+    "kind": "business_line",
+    "what": "The company is building office assets to hold for rent rather than sell. Purva Aerocity Phase 1 (about 1.3 msft, North Bengaluru) received its occupancy certificate in 2026 and is being marketed to global capability centres, but no lease is signed. Phase 2 (about 0.9 msft) is to start after 70-80% of Phase 1 is leased. In December 2026 the company bought a Hebbal parcel that takes the ongoing commercial portfolio to 3.17 msft. Purva Zentech, the earlier office asset, was sold instead of held (₹626 crore enterprise value, September 2026).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Aerocity occupancy certificate in 2026; Hebbal acquisition announced 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1150,
+     "target": "once both these assets are 100% ready and leased out, we can expect an annual rental of approximately INR330-odd crores from these 2 assets",
+     "market": null
+    },
+    "numbers_note": "The ₹1,150 crore capex is the stated construction need over the next four years: Hebbal about ₹700 crore and Aerocity Phase 2 about ₹450 crore. The presentation puts commercial capital value at ₹2,540 crore and surplus at ₹1,692 crore, valuing Aerocity at ₹65 per sq ft rent and a 7.75% cap rate. In February 2026 management had guided about ₹200 crore of rent from Aerocity plus Zentech. Zentech has since been sold, and the new ₹330 crore figure covers Aerocity plus Hebbal.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹330 crore a year would be about 7% of trailing sales of ₹4,452 crore. That figure needs both assets fully built and leased, which takes about four years for Hebbal and Aerocity Phase 2, while group sales are guided to grow. Within three years only Aerocity Phase 1 rent is likely.",
+    "earnings_effect": "This is an investment phase: about ₹1,150 crore of construction spend, with commercial capex debt of ₹551 crore at September 2026. Margin on rent is not stated, but it would be recurring annuity income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If I have to give you a perspective, once both these assets are 100% ready and leased out, we can expect an annual rental of approximately INR330-odd crores from these 2 assets."
+     },
+     {
+      "doc": "T1",
+      "quote": "So if you look at broadly around INR1,150 crores over a period of next 4 years will be required for construction finance of these assets."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've not been able to lease per se, but I think we have a very, very good traction right now for the coming quarters to lease a substantial area in Aerocity."
+     }
+    ],
+    "watch": "No Aerocity lease had been signed by the latest documents, and leasing targets have been pushed back quarter after quarter since late 2025."
+   },
+   {
+    "name": "Starworth third-party construction contracting",
+    "kind": "business_line",
+    "what": "Starworth, the in-house construction arm set up in 2010 for backward integration, is now winning outside contracts. Customers in the last year include hotel projects (Ritz Carlton Chennai, Westin Bengaluru), other developers' housing (Sattva, Embassy, NPS) and a VIT academic block. Management says its order book exceeds ₹2,000 crore. It is not reported as a separate segment.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Outside orders disclosed from December 2025 onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Disclosed orders over the last year sum to about ₹1,102 crore (₹311.18 + ₹280.35 + ₹175 + ₹144.45 + ₹133.34 + ₹57.81 crore). The Embassy Eden value includes GST; the others exclude it. The order book is stated as 'more than INR2,000 crores' as of May 2026. Starworth's revenue is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "An order book of over ₹2,000 crore is about 45% of trailing sales of ₹4,452 crore. Executed over several years, it would be roughly 5-10% of a growing group sales base. The documents give no execution period or revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Right now, Starworth is not a segment of Puravankara Limited's business."
+     },
+     {
+      "doc": "T3",
+      "quote": "Starworth today has an order book of more than INR2,000 crores."
+     },
+     {
+      "doc": "F058",
+      "quote": "a Letter of Intent from M/s. Red Connect Private Limited for execution of civil and structural works for construction of Ritz Carlton Project at MRC Nagar, Chennai for the contract value of ₹ 1,75,00,00,000/(Indian Rupees One Hundred Seventy-Five Crores only) excluding GST."
+     }
+    ],
+    "watch": "Revenue and margins of this contracting work are not disclosed. Contracting is usually lower-margin than development, and the work is mostly letters of intent, not final contracts."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-13",
+    "what": "Starworth letter of intent to construct residential project Sattva AANGANE (about 30.4 lakh sq ft built-up), East Taluk, Bangalore",
+    "customer": null,
+    "value_cr": 311.18,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "The Approximate Contract Value is ₹ 311,18,40,336 (Rupees Three Hundred and Eleven Crores Eighteen Lakhs, Forty Thousand, Three Hundred and Thirty-Six only)."
+   },
+   {
+    "date": "2026-03-17",
+    "what": "Starworth letter of intent to build Ruby Block (Academic Block) Phase I at VIT Vellore campus",
+    "customer": null,
+    "value_cr": 280.35,
+    "new_segment": true,
+    "doc": "F025",
+    "quote": "a Letter of Intent for the Construction of Ruby Block (Academic Block) Phase – I at VIT, Vellore Campus, Vellore – 632014 for the accepted value of ₹ 280.35 Crores"
+   },
+   {
+    "date": "2026-08-21",
+    "what": "Starworth letter of intent for civil and structural works on the Ritz Carlton hotel project, Chennai",
+    "customer": "Red Connect Private Limited",
+    "value_cr": 175.0,
+    "new_segment": true,
+    "doc": "F058",
+    "quote": "a Letter of Intent from M/s. Red Connect Private Limited for execution of civil and structural works for construction of Ritz Carlton Project at MRC Nagar, Chennai for the contract value of ₹ 1,75,00,00,000/(Indian Rupees One Hundred Seventy-Five Crores only) excluding GST."
+   },
+   {
+    "date": "2026-04-29",
+    "what": "Starworth letter of intent for civil, structure, waterproofing and finishes on residential project Nature’s Nest, Bangalore",
+    "customer": "NPS Developers",
+    "value_cr": 144.45,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "residential project – Nature’s Nest located at Survey No. 54/4, Chinnagenahalli, Doddabanahalli, Bangalore District, Karnataka - 560049 by NPS Developers for the approximate contract value of ₹ 144.45 Crores"
+   },
+   {
+    "date": "2026-05-20",
+    "what": "Starworth letter of intent for civil and structural works for Embassy Eden, Bengaluru (value including GST)",
+    "customer": "Sion Eden Developers Private Limited",
+    "value_cr": 133.34,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "a Letter of Intent from M/s. Sion Eden Developers Private Limited for Execution of civil and structural works for Embassy Eden, Bengaluru for the contract value of ₹ 1,33,34,09,064 incl GST/-"
+   },
+   {
+    "date": "2026-05-12",
+    "what": "Starworth letter of intent for civil and structural works for the Westin Hotel, Whitefield, Bangalore",
+    "customer": "Innmar Tourism and Hotels Private Limited",
+    "value_cr": 57.81,
+    "new_segment": true,
+    "doc": "F033",
+    "quote": "by Innmar Tourism and Hotels Private Limited for the contract value of ₹ 57,80,52,217/(Rupees Fifty Seven Crores Eighty Lakhs Fifty Two Thousand Two Hundred Seventeen only)"
+   },
+   {
+    "date": "2025-12-10",
+    "what": "Starworth letter of acceptance for turnkey construction of Varnam Phase 1 at One Bangalore Luxury Project (value not stated in the excerpt)",
+    "customer": "One Bangalore Luxury Projects LLP",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "a Letter of Acceptance for Construction of Turnkey Civil, Finishes, MEP, External Development for Varnam Phase1 at One Bangalore Luxury Project (OBLP)"
+   },
+   {
+    "date": "2025-11-17",
+    "what": "Agreement to lease retail space at Purva Zentech Park to IKEA; the asset was later sold",
+    "customer": "IKEA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "Puravankara signs Agreement to Lease with IKEA for retail space at Purva Zentech Park, Bengaluru"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2000,
+   "as_of": "2026-05-19 (Q4 FY26 call); refers to Starworth, the construction subsidiary, and is stated as 'more than' this figure",
+   "doc": "T3",
+   "quote": "Starworth today has an order book of more than INR2,000 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-22",
+    "kind": "acquisition",
+    "with": "Greater Noida authority (land allotment via subsidiary Prudential Housing and Infrastructure Development Limited)",
+    "what": "13.44-acre parcel in Greater Noida, ~4.57 msft saleable, estimated GDV about ₹5,200 crore",
+    "opens": "The company's first project in Delhi-NCR, a new geography",
+    "value_cr": null,
+    "doc": "F066",
+    "quote": "has entered the Delhi-NCR real estate market with the allotment of a 13.44-acre land parcel in Greater Noida through its wholly-owned subsidiary, Prudential Housing and Infrastructure Development Limited."
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "acquisition",
+    "with": "Landowner in Hebbal, Bengaluru (not named)",
+    "what": "3.68-acre parcel for an office development of about 0.94 msft leasable",
+    "opens": "Expands the rent-earning commercial portfolio to 3.17 msft",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "has acquired a 3.68-acre land parcel in Bengaluru’s Hebbal."
+   },
+   {
+    "date": "2026-09-17",
+    "kind": "partnership",
+    "with": "Three residential societies, Bangur Nagar, Goregaon West, Mumbai",
+    "what": "Redevelopment rights on 4.68 acres, ~1.05 msft developable, GDV about ₹2,600 crore",
+    "opens": "The company's eighth Mumbai redevelopment project",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "has secured redevelopment rights for three residential societies in Bangur Nagar, Goregaon West, Mumbai."
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "joint_venture",
+    "with": "Landowner in Sathanur, North Bengaluru (not named)",
+    "what": "Joint development agreement for 12.76 acres, ~1.90 msft saleable, GDV about ₹2,500 crore",
+    "opens": "More Bengaluru launch pipeline",
+    "value_cr": null,
+    "doc": "F069",
+    "quote": "has signed a Joint Development Agreement (JDA) for a 12.76-acre land parcel in Sathanur, North Bengaluru, with an estimated Gross Development Value (GDV) of Rs 2,500 crore."
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "acquisition",
+    "with": "Landowner in Anekal Taluk (Attibele), Bengaluru (not named)",
+    "what": "53.5-acre parcel, GDV over ₹4,800 crore",
+    "opens": "Large Bengaluru land bank addition",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "has acquired a 53.5-acre land parcel in Anekal Taluk, Bengaluru, further strengthening its presence in one of the city’s emerging residential growth corridors."
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "acquisition",
+    "with": "Landowners in Mandur, Budigere, Bengaluru (not named)",
+    "what": "14.57 acres (part joint development, part purchase), ~1.8 msft saleable, GDV about ₹2,300 crore",
+    "opens": "More Bengaluru launch pipeline",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "Out of this, 7.92 acres is part of a joint development agreement (JDA), while 6.65 acres has been purchased by Puravankara."
+   },
+   {
+    "date": "2026-03-09",
+    "kind": "joint_venture",
+    "with": "Landowner on Hennur Road, Bengaluru (not named)",
+    "what": "Joint development of a 4-acre parcel, GDV over ₹1,300 crore; launched as Purva Horizon in December 2026",
+    "opens": "Luxury Bengaluru project",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "has entered into the joint development of a 4-acre land parcel on Hennur Road in Bengaluru, with an estimated gross development value (GDV) of over Rs 1,300 crore."
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "joint_venture",
+    "with": "Landowner in South-East Bengaluru (not named)",
+    "what": "Joint development agreement for 7.83 acres, ~0.89 msft saleable, GDV about ₹1,100 crore",
+    "opens": "More Bengaluru launch pipeline",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "has entered into a joint development agreement (JDA) for a 7.83-acre land parcel in South-East Bengaluru, with an estimated Gross Development Value (GDV) of Rs 1,100 crore."
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "joint_venture",
+    "with": "Landowner in Doddagubbi, North Bengaluru (not named)",
+    "what": "Joint development agreement for 11.23 acres, ~0.74 msft developable, GDV about ₹1,100 crore",
+    "opens": "More Bengaluru launch pipeline",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "has signed a Joint Development Agreement (JDA) for an 11.23-acre land parcel in Doddagubbi, North Bengaluru, with an estimated gross development value (GDV) of Rs 1,100 crore."
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "joint_venture",
+    "with": "Landowner in Sarjapur, Bengaluru (not named)",
+    "what": "Joint development agreement for 6.4 acres, ~0.8 msft saleable, GDV about ₹1,000 crore",
+    "opens": "More Bengaluru launch pipeline",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "has entered into a joint development agreement (JDA) for a 6.4-acre land parcel in Sarjapur, Bengaluru, with an estimated Gross Development Value (GDV) of Rs 1,000 crore."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Approval delays in Bengaluru from administrative and system changes keep pushing project launches into later quarters",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, in Bangalore, we've had some challenges with regards to approval because of upgradation of the approval system, the computer system."
+   },
+   {
+    "condition": "Consolidation toward a small number of branded developers in each city",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we always talked about the consolidation that we used to be 200, 300 developers and now we have maybe 10, 20 developers in each city doing the work."
+   },
+   {
+    "condition": "Buyers shifting to premium homes above ₹1 crore",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Buyer preference continues to shift towards premium and high-value housing with homes priced above INR10 million, accounting for nearly 53% of overall residential sales"
+   },
+   {
+    "condition": "Construction costs rising on higher diesel prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "we are looking at some 6% to 7% construction costs going up because of the diesel prices, which went up recently."
+   },
+   {
+    "condition": "Record office leasing in India, led by global capability centres, supporting the plan to lease Aerocity",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "recorded its highest ever quarterly leasing during Q4 FY26 with gross leasing activity reaching"
+   }
+  ],
+  "summary": "Puravankara remains mainly a South India housing developer, but four things are new. The most visible is the Mumbai redevelopment and ultra-luxury business. Launches such as Estrella, Miami and Parkhill helped lift West & Commercial bookings 52% to ₹967 crore in H1 FY27, and this could plausibly be 10-25% of reported sales within three years, at margins management puts at 22-30%. The company has also entered Delhi-NCR with a ₹5,200 crore GDV Greater Noida parcel, but launch is only targeted for around end-FY27 and revenue comes much later. It is building a rent-earning office portfolio (Aerocity plus a newly acquired Hebbal site) that management says could earn about ₹330 crore a year when fully built and leased. That needs about ₹1,150 crore of construction spend over four years, and no Aerocity lease was signed in the documents. Starworth, the construction arm, is winning outside contracts (about ₹1,100 crore of letters of intent in the year; order book above ₹2,000 crore), with revenue and margin undisclosed. The ₹626 crore Zentech office sale is a one-time capital recycling, not a new business: it lifted Q2 bookings and gave a ₹149 crore exceptional gain. Data centres, warehousing and senior living were only discussed, with no step taken.",
+  "nothing_new_because": null
+ }
+}

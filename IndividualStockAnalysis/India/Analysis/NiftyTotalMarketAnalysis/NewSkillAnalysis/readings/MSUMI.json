@@ -1,0 +1,473 @@
+{
+ "symbol": "MSUMI",
+ "stamp": "05ff13009ade72eb1d154905fcbc9c24",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:39",
+ "usage": {
+  "input": 73608,
+  "output": 6364,
+  "seconds": 51
+ },
+ "cost_usd": 0.42171200000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13683.0,
+   "sales_prev_ttm_cr": 10066.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4054.0,
+   "sales_growth_latest_quarter": 0.4677769732078205,
+   "opm_pct": 9.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 339
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843825",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731626",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719819",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608388",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520551",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836697",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723369",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472220",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472221",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513067",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated 0 , , titled \"press release \".",
+    "doc_id": "106513075",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Motherson Sumi Wiring India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513105",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — General Updates ESG rating",
+    "doc_id": "106540550",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541317",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Disclosure under Regulation 30 (LODR)",
+    "doc_id": "106588265",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Announcement under Regulation 30 (LODR)\".",
+    "doc_id": "106588285",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Motherson Sumi Wiring India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602605",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Press Release\".",
+    "doc_id": "106602616",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release (Revised) — a revised press release dated April 28, 2026, titled \"Press Release Revised\".",
+    "doc_id": "106602789",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106602982",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602989",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602993",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — ''.Submission of Trust Deed of MSWIL ESOP Trust",
+    "doc_id": "106619048",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106663531",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106690931",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Transcript of 6th Annual General Meeting",
+    "doc_id": "106719819",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Motherson Sumi Wiring India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723364",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release\".",
+    "doc_id": "106723367",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106752580",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106768282",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'ESG Rating update'.",
+    "doc_id": "106782112",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Motherson Sumi Wiring India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836678",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release\".",
+    "doc_id": "106836689",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Updates — change in Corporate Office Address of Registrar and Share Transfer Agent of the Company",
+    "doc_id": "106873594",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Motherson Sumi Wiring India Ltd. (MSWIL) makes automotive wiring harnesses, wires and related components for vehicle makers in India. It sells business-to-business, directly to automotive OEMs across vehicle segments, and is mainly exposed to passenger vehicles. It runs 30 wiring-harness facilities near customer locations and says it supplies 9 of the top 10 passenger-vehicle models. FY2025-26 revenue was ₹11,478 crore, up 23.2%. The company calls itself powertrain-agnostic across ICE, EV and hybrid platforms. EV programmes were 6.6% of FY26 revenue and 10% of Q2 FY27 revenue. The documents give no other segment split.",
+  "new": [
+   {
+    "name": "Three greenfield harness plants (Kharkhoda, Navagam/Gujarat, Pune)",
+    "kind": "capacity",
+    "what": "Three new plants came up at the same time to serve customers' new models, including EV and ICE programmes. They carried start-up losses through FY26. Pune lagged because a customer's volumes fell short of forecast. Quarterly revenue from the three plants reached about ₹443–450 crore by Q4 FY26 and Q1 FY27, and management had guided to about ₹2,000 crore a year. In the Q2 FY27 call, management said all three are at optimal utilization and are now treated as regular plants, so they are no longer reported separately.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Ramping through FY26. Kharkhoda was near 80% utilization by Q3 FY26. An SOP at Navagam came in Q4 FY26. All three were at optimal utilization by Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 450,
+     "revenue_period": "quarterly run rate, Q4 FY26 and Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will be in the tune of around INR2,000 crores on the annualized basis",
+     "market": null
+    },
+    "numbers_note": "₹450 crore is the CFO's stated quarterly run rate in Q1 FY27. Q4 FY26 greenfield revenue was cited as ₹443 crore. Management said the ₹2,000 crore target covers all three plants together, not any one plant. No greenfield revenue was disclosed for Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A ₹450 crore quarterly run rate is about ₹1,800 crore a year, roughly 13% of last-four-quarter sales of ₹13,683 crore. The stated ₹2,000 crore annual target is about 15% of that figure. Both sit in the 10–25% band.",
+    "earnings_effect": "These plants diluted margins during the investment phase. An analyst cited about ₹127 crore of net start-up cost in FY26. Management said the plants reached break-even in Q4 FY26 excluding the copper-lag effect, but in Q1 FY27 they had not yet started to contribute EBITDA. Management expects the plants to reach company-level margins once ramped up. Company EBITDA margin rose from 7.6% in Q1 FY27 to 9.2% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And as we have projected earlier also that it will be in the tune of around INR2,000 crores on the annualized basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "Have a run rate of around INR450 crores in the previous quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "And now, we are operating at a very optimal utilization level. So, now, I can just tell you that there are no Greenfield at this moment."
+     }
+    ],
+    "watch": "Greenfield figures are no longer disclosed separately, so investors cannot check whether these plants have actually reached company-average margins. The Pune plant has depended on one customer's volumes, which earlier fell short of forecast."
+   },
+   {
+    "name": "EV wiring harness business",
+    "kind": "product",
+    "what": "MSWIL supplies wiring harnesses, both low-voltage and high-voltage, for customers' electric-vehicle programmes. These include EV models served from the Navagam and Pune greenfield plants. EV share of revenue has risen each period: 6.6% in FY26, 8.5% in Q1 FY27 and 10% in Q2 FY27. This makes EVs a fast-growing part of sales rather than a side line.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "EV share was about 6–7% in Q2–Q3 FY26 and reached 10% in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company gives EV revenue only as a share of revenue, not in rupees. That share is 10% in Q2 FY27 and 9.3% in H1 FY27. Management said the EV figure covers all business done for EV vehicles, not only high-voltage harnesses.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "EV share rose from 6.6% in FY26 to 10% in Q2 FY27. The company gives no target, so the band rests only on the stated trend crossing 10%.",
+    "earnings_effect": "Not stated. Management said profitability 'has no specifics on a particular type of product' and that localization is increasing with new models.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EVs accounted for 10% of our revenue during the quarter and 9.3% for the first half of the year."
+     },
+     {
+      "doc": "T3",
+      "quote": "EV programs accounted for approximately 6.6% of the company's revenue in the financial year 25-26."
+     },
+     {
+      "doc": "T2",
+      "quote": "Contribution from EVs continues to be strong, with 8.5% of our revenues coming from EVs in Q1."
+     }
+    ],
+    "watch": "EV volumes depend on customers' launches, and some EV programmes earlier ramped up slower than expected or were deferred. A shift to zonal architecture could, in time, reduce wiring content per vehicle."
+   },
+   {
+    "name": "Next round of capacity expansion",
+    "kind": "capacity",
+    "what": "Plants are running near the 80% utilization level at which the company starts expanding. Management said it will expand in FY27, through greenfield and brownfield, only against firm customer orders. The FY27 capex budget is about ₹200 crore, funded from internal accruals. Specific new plants have not yet been named.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Signalled in the Q4 FY26 call (April 2026) and repeated in Q1 and Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "largely in line with what we had in the previous year of Rs. 200 crores approximately",
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore capex also covers automation, digitization and replacement capex, not only new plants. FY28 capex has not been quantified.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or plant-level figure is given for the new expansion.",
+    "earnings_effect": "Management warned that new greenfields again require front-loaded manpower and start-up costs. Brownfields should execute faster.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So the way everybody has announced their expansion, the various OEMs, we will also be expanding in this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "For this year, we have already laid out the guidance that largely in line with what we had in the previous year of Rs. 200 crores approximately."
+     }
+    ],
+    "watch": "New plants could repeat the long, loss-making ramp-up of the last greenfield round if customers' launches slip."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Passenger-vehicle demand rose sharply after last year's GST reduction: industry volumes were up 25% YoY and 14% QoQ in Q2 FY27. The second half will be compared against a higher base.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The passenger vehicle industry continued to witness healthy growth with volumes increasing 25% year-on-year and 14% sequentially."
+   },
+   {
+    "condition": "Copper prices keep rising. Copper is a contractual pass-through, but recovery lags about three months for most customers and up to six months for some. This compresses gross margin while prices rise, even though it inflates revenue.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Copper prices increased by approximately 6% sequentially and 54% year-on-year."
+   },
+   {
+    "condition": "Exceptional state-mandated minimum-wage increases, chiefly in the NCR region, raised employee costs in a manpower-intensive business. Recovery from customers is still under negotiation.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "but there was increase of 35% to 40% in NCR regions."
+   },
+   {
+    "condition": "Polymer and PVC prices are rising. Unlike copper, these are not automatically passed through and must be negotiated with customers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Yes, I think polymer prices due to the situation global situation are growing."
+   },
+   {
+    "condition": "New vehicle electrical architectures, such as zonal and 48V, could eventually simplify harnesses. So far, management reports rising content per vehicle rather than de-contenting.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "New architectures we have seen, but we have not seen de-contenting."
+   }
+  ],
+  "summary": "MSWIL is an established Indian automotive wiring-harness maker, and little about it is genuinely new. What is changing is scale. Its three greenfield plants (Kharkhoda, Navagam and Pune) reached about ₹450 crore of quarterly revenue, roughly 13% of current sales, against a stated ₹2,000 crore annual target. Management now says the plants are at optimal utilization and folds them into the base business. EV harnesses are the fastest-growing piece, rising from 6.6% of revenue in FY26 to 10% in Q2 FY27, but the company gives no rupee figure or target. A further capacity round is announced, with about ₹200 crore of FY27 capex, but no specific plants have been named. On earnings, the greenfields moved from start-up losses (about ₹127 crore net cost in FY26, as an analyst cited) toward break-even, and EBITDA margin recovered to 9.2% in Q2 FY27 from 7.6% in Q1. Copper-price lags and NCR minimum-wage hikes still weigh on margins, and recovery of the wage cost is still being negotiated. Still unproven: whether the greenfields reach company-average margins, how much of the wage cost customers will pay back, and whether EV volumes and new architectures keep adding content rather than reducing it.",
+  "nothing_new_because": null
+ }
+}

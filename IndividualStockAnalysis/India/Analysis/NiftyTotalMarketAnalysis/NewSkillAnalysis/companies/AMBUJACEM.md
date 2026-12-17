@@ -201,17 +201,13 @@ From the documents:
 - *call of 3 Nov 2026* — “many of the governments now are actually promoting blended cement”
 - *presentation of 29 Oct 2026* — “GST: Reduced from 28% to 18% on cement, supporting affordability and demand”
 
-**Across the industry** (Cement & Cement Products): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cement & Cement Products): of the 19 other companies read, 95% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
-| Announced | What | The change | Counts |
-|---|---|---|---:|
-| 30 Jan 2026 | MD: seat vacant — no successor named | no successor named from Ajay Kapur; Managing Director. retirement | not counted |
-
-From the filings: “Mr. Ajay Kapur (DIN:03096416), Managing Director of the Company will be superannuating w.e.f. January 31, 2026, and accordingly, he will be ceased to be the Managing Director, Director and KMP of the Company at the closure of business hours on January 31, 2026.”
+No change of owner, chief executive or chief financial officer in that window.
 
 ## A newer company
 

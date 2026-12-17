@@ -1,0 +1,882 @@
+{
+ "symbol": "HNDFDS",
+ "stamp": "f66ee5b16ac6d3021efa66bfa05039a1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:28:08",
+ "usage": {
+  "input": 141210,
+  "output": 18121,
+  "seconds": 140
+ },
+ "cost_usd": 0.92726,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4628.0,
+   "sales_prev_ttm_cr": 3930.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1266.0,
+   "sales_growth_latest_quarter": 0.18097014925373145,
+   "opm_pct": 9.0,
+   "industry": "Diversified FMCG",
+   "broad_industry": "Diversified FMCG",
+   "market_value_rank": 692
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857226",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736623",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643831",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537736",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449700",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-10",
+    "title": "Investor presentation",
+    "doc_id": "106883771",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848025",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Acquisition — Acquisition by HFL Consumer Products Private Limited, a wholly owned subsidiary Company of Hindustan Foods Limited",
+    "doc_id": "106437120",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Hindustan Foods Limited has submitted to the Exchange, the un-audited Consolidated and Standalone financial results for the Quarter and Half Year ended September 30, 2025.",
+    "doc_id": "106439776",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled Hindustan Foods Limited achieves historic milestone: First ever quarter with Rs. 1,000+ crores revenue; PAT surges 54% YoY to Rs. 35 crores.",
+    "doc_id": "106439867",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed under Section 73 of the CGST/SGST Act, 2017.",
+    "doc_id": "106476331",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — conversion of Statutory Auditor s Firm into an LLP - Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106499349",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Hindustan Foods Limited has submitted to the Exchange, Un-Audited Consolidated and Standalone Financial Results of the Company for the Quarter and Nine Months ended December 31, 2025.",
+    "doc_id": "106528430",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Highest ever financial performance supported by strong execution and consistent delivery across business verticals\".",
+    "doc_id": "106528533",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — receipt of final order issued by Hon ble National Company Law Tribunal, Mumbai bench in respect of Scheme of Arrangement.",
+    "doc_id": "106545404",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Acquisition — Acquisition by Hindustan Foods Limited.",
+    "doc_id": "106563898",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"HFL announces acquisition of Beauty Care and Cosmetic products manufacturing business .",
+    "doc_id": "106563903",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed under Section 74 of the CGST/SGST Act, 2017.",
+    "doc_id": "106569929",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Effective date of the Scheme of Arrangement.",
+    "doc_id": "106577024",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Scheme taken on record and the Board has fixed Friday, May 8, 2026 as the Record Date for determining the eligible shareholders of the Demerged Company and the Transferor Company entitled to receive the said equity shares of the Company.",
+    "doc_id": "106596849",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — announcement under Regulation 30 (LODR) ESG Ratings for FY 2024-25.",
+    "doc_id": "106605316",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106605476",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Hindustan Foods Commences Commercial Operations at Panipat Ice Cream Facility\".",
+    "doc_id": "106605484",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Hindustan Foods Limited has submitted to the Exchange, the Audited Financial Results (Consolidated and Standalone) for the period ended March 31, 2026.",
+    "doc_id": "106634322",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Hindustan Foods Limited has submitted to the Exchange, the Audited Financial Results (Consolidated and Standalone) for the period ended March 31, 2026.",
+    "doc_id": "106634408",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Hindustan Foods delivers strong FY26 performance across all business verticals; well positioned for accelerated growth in FY27 .",
+    "doc_id": "106634656",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106647135",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106709696",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Hindustan Foods Limited has submitted to the Exchange, the Un-Audited Consolidated & Standalone financial results for the Quarter ended June 30, 2026.",
+    "doc_id": "106724576",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled Hindustan Foods Delivers Strong Q1 FY27 Performance; Reaffirms FY27 PAT Guidance .",
+    "doc_id": "106725063",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Action(s) taken or orders passed — SAT order.",
+    "doc_id": "106744165",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Letter to Shareholders under Regulation 36(1)(b)",
+    "doc_id": "106757342",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Chairman's Speech of the 41st Annual General Meeting of the Company held today i.e. September 23, 2026.",
+    "doc_id": "106789036",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106789596",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation — Resignation of Mr Nikhil Vora as Non- Executive Director of the company w.e.f. September 23, 2026.",
+    "doc_id": "106789611",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Management — Change in designation of Mr. Shashi Kalathil from Independent Director to Non-Executive, Non-Independent Director",
+    "doc_id": "106789706",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106789812",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — ESG ratings.",
+    "doc_id": "106806891",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Action(s) taken or orders passed — Intimation of order received under section 73 of CGST/SGST Act, 2017",
+    "doc_id": "106826773",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Hindustan Foods Limited has submitted to the Exchange, the Un-Audited Consolidated and Standalone financial results for the Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106847847",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — extension of the timeline for utilisation of the proceeds raised through the preferential issue of convertible warrants.",
+    "doc_id": "106847903",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Hindustan Foods Delivers Resilient Q2 & H1 FY27; Reaffirms Full Year Guidance\".",
+    "doc_id": "106848004",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Hindustan Foods Announces &#8377;100 Crore Greenfield Investment in Tamil Nadu under its Home & Personal Care Division\".",
+    "doc_id": "106871535",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106884599",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hindustan Foods is a contract manufacturer. It makes products for consumer brands from 42 plants across India and sells under no brand of its own. It runs five focused businesses: Home & Personal Care, Food & Beverages, Ice Cream, Healthcare (OTC pharma and foot care), and Footwear. A sixth 'New Initiatives Platform' makes inputs such as cones and sticks. FY26 revenue including other income was ₹4,265 crore and PAT was ₹149 crore. In H1 FY27 about 73% of revenue came from dedicated (single-customer) plants and about 27% from shared plants; the documents do not give each segment's share of sales.",
+  "new": [
+   {
+    "name": "Sports footwear manufacturing for brands",
+    "kind": "business_line",
+    "what": "The company makes sports shoes and sneakers for multinational and Indian brands from units in the North and South. The business lost money while it was being integrated, and again in Q1 FY27 because of raw material and wage costs. It returned to profit in Q2 FY27, and October 2026 was its best month ever. Capacity at Chennai is being raised by about 20%, and the order book is full until March 2027.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The presentation places sports footwear among categories added from 2021 onwards. The Nov-2025 call says it had then been operated for about six quarters.",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "about INR700 crores to INR800 crores of turnover as far as shoes is concerned in this FY27; close to 5% PAT once optimum levels are reached",
+     "market": "India footwear market ~US$19 bn (2024) to ~US$38 bn by 2030; manufacturing opportunity ~US$3.8 bn today to ~US$7.6 bn"
+    },
+    "numbers_note": "The ₹50 crore capex is for capacity expansion in North and South India (P2). The market figures are in US$ as stated in P1, which uses ₹95/US$.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 turnover was ₹500 crore and the FY27 target is ₹700–800 crore. That is about 15–17% of the last-four-quarter sales of ₹4,628 crore, and capacity is being expanded by about 20%.",
+    "earnings_effect": "This is a fully shared-manufacturing business. Management expects it to earn a higher return than the company average and has stated a target of about 5% PAT margin. Q1 FY27 took a hit of about ₹6 crore from raw material and wage costs. The business returned to profit in Q2 FY27, and profitability is expected to ramp up in H2 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we should be about INR700 crores to INR800 crores of turnover as far as shoes is concerned in this FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "October '26 delivered the highest-ever monthly turnover in the history of the division. Our order book is full till March '27, which gives us good visibility for the rest of the year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And that's the reason why we are expanding capacity by nearly 20-odd percent as far as our overall shoe making is concerned in Chennai."
+     }
+    ],
+    "watch": "Shoe prices are fixed 6 to 12 months ahead, so another spike in polymer or freight costs or wages cannot be passed on mid-season, and the turnaround has lasted only one quarter."
+   },
+   {
+    "name": "Multi-location beverage bottling platform (juices, water, CSD, malt drinks)",
+    "kind": "capacity",
+    "what": "Beverages grew from one Mysuru plant into a network spread across the country. New lines and plants are coming at Aurangabad (bottled water and juices), Mysuru (bottled water), Coimbatore (malt beverages), Hyderabad (water, juices, glucose drinks) and Guwahati (a first carbonated soft drinks line). Management says the company will probably become India's largest independent bottler by the end of FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First beverage facility acquired in 2019–20; demand surged from 2022 onwards.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 235,
+     "target": "at the end of FY27, become the single largest independent bottler of beverages in the country",
+     "market": "Ready-to-drink beverages ~US$20 bn now to US$40 bn by 2030 (P1)"
+    },
+    "numbers_note": "The ₹235 crore adds up the beverage projects listed in P2: Aurangabad 70, Mysuru 50, Coimbatore 50, Hyderabad 50 and Guwahati 15. It excludes the ₹60 crore Goa yoghurt plant. Beverage revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capex (about ₹235 crore) and bottling volume (100 crore bottles a year) but no beverage revenue. Some contracts are booked only as conversion income, so the share of sales cannot be sized.",
+    "earnings_effect": "Management says new projects should earn about 18% EBIT on the investment. Some units are on an anchor-tenant basis with capacity underwritten by customers.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We will probably, at the end of FY27, become the single largest independent bottler of beverages in the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of new announcements, we are setting up a new carbonated soft drinks line at Guwahati, which is expected to commence production in Q4 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "So EBIT will increase by 18% on the investment which we make."
+     }
+    ],
+    "watch": "Most of these plants start only in Q4 FY27 or Q1 FY28, after earlier delays, and they must be ready in time for the summer season."
+   },
+   {
+    "name": "Ice cream capacity: Panipat plant and Phase II",
+    "kind": "capacity",
+    "what": "Ice cream is a category the company entered after 2021. It now has plants at Lucknow, Nashik and Panipat. The Panipat plant cost about ₹200 crore, began commercial production in April 2026, and adds about 20,000 tonnes against 35,000–40,000 tonnes made in FY26. A Phase II costing ₹80 crore will double Panipat's capacity by Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ice cream was entered after 2021; Panipat began commercial production on 30 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 280,
+     "target": "Panipat Phase II to double the existing manufacturing capacity, commercialised by Q4FY27",
+     "market": "India ice cream market US$2.6 bn (2025) to US$4.5 bn (2030E)"
+    },
+    "numbers_note": "₹280 crore = about ₹200 crore spent on Panipat (T3) plus ₹80 crore for Phase II (P2). Ice cream gross block was ₹668 crore at Sep-26. Revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Ice cream gross block of ₹668 crore is about a third of the total of ₹1,961 crore. Volumes should rise by more than 50%, but no revenue figure is given and some contracts are conversion-only.",
+    "earnings_effect": "Most of the ice cream business is dedicated, so management says annual profit is protected from the weather. Panipat earns fully only from the FY28 season.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "If I give you just one example, the Panipat facility has a capacity of about 20,000 tons of ice cream. Given that we made about 35,000, 40,000 tons of ice cream in FY26, that facility alone is a 50% jump purely in our ice cream facility."
+     },
+     {
+      "doc": "P2",
+      "quote": "Phase II expansion at the Panipat Ice Cream plant, which will double the existing manufacturing capacity, is progressing as per schedule"
+     }
+    ],
+    "watch": "Panipat ramp-up depends on the season, and growth beyond this rests on customers continuing to outsource."
+   },
+   {
+    "name": "Backward integration into ice cream cones and sticks",
+    "kind": "acquisition",
+    "what": "The company bought a cone and sleeve plant in Nashik in November 2025 and set up a stick plant near Lucknow/Sandila. It now makes 1 million cones a day, has added new cone customers, and is building a new ₹6 crore cone line for Q1 FY28. Here it sells as a vendor and carries margin risk, which is a different model from contract manufacturing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Cone plant acquisition agreement executed 11 November 2025.",
+    "numbers": {
+     "revenue_cr": 60,
+     "revenue_period": "expected potential (cones ~₹50 crore, sticks ~₹10 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 36,
+     "target": "40–45 ml cones from Q1 FY28",
+     "market": null
+    },
+    "numbers_note": "The ₹60 crore is management's estimate of what the businesses 'should be able to generate' (T5). The ₹36 crore is about ₹30 crore for the acquisition (T5) plus ₹6 crore for the new Nashik line (P2).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹60 crore of potential turnover against ₹4,628 crore of sales is about 1.3%.",
+    "earnings_effect": "Management says the company is responsible for gross and net margins here and gains operating leverage as capacity ramps. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So the cones manufacturing business, Akhil, should be able to generate about INR50-odd crores of turnover. And the sticks is a lower value item, should generate about INR10 crores odd of revenues"
+     },
+     {
+      "doc": "F001",
+      "quote": "that is engaged in the business of the Ice-Cream cone manufacturing and sleeve printing and packaging of cones plants"
+     }
+    ],
+    "watch": "The business is small, and margin risk now sits with the company rather than the customer."
+   },
+   {
+    "name": "New Initiatives Platform: flexible packaging, pouches and footwear soles in-house",
+    "kind": "business_line",
+    "what": "Customers supply, or the company buys in, about ₹80 of every ₹100 of product value it manufactures. The plan is to make spouted pouches, laminates and premium footwear soles and compounds itself, next to its filling and shoe lines. Bills of materials are being mapped in Q3/Q4 FY27, specialist hiring is under way, and the first projects are due in FY28 after customer approval.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Presented at the Capital Markets Day, December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "~10–20% of bought-in value in-house by FY30",
+     "market": "Premium soles: part of US$630 mn imported in FY26"
+    },
+    "numbers_note": "No capex or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company states an ambition of adding ₹8–16 per ₹100 of product value. It gives no rupee revenue target, and much of the product value does not pass through its own sales.",
+    "earnings_effect": "The company says it could earn 40–80% more value per unit from the same customer. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Making 10–20% of the ₹80 in-house adds ₹8–16 per ₹100: 40–80% more value per unit, from the same customer."
+     },
+     {
+      "doc": "P1",
+      "quote": "First projects go live in our existing plants, after customer approval"
+     }
+    ],
+    "watch": "Nothing has been built yet, and in-house pouching is subject to customer approval."
+   },
+   {
+    "name": "Greek yoghurt plant in Goa",
+    "kind": "product",
+    "what": "A ₹60 crore brownfield plant in Goa that marks entry into Greek yoghurt, a dairy category the company calls high-growth. Commissioning was pushed back by 1–2 months because imported equipment arrived late, and production is now due in Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in FY26; under construction through 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "To be commercialised by Q4FY27",
+     "market": "Protein-based foods ~US$4.6 bn now to ~US$9 bn by 2030 (P1)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹60 crore capex is stated; there is no revenue or capacity figure.",
+    "earnings_effect": "Not stated beyond the company-wide 18% ROCE hurdle for new projects.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are also expanding our manufacturing platform with addition of a Greek yogurt facility in Goa, marking our entry into another high-growth category."
+     },
+     {
+      "doc": "P2",
+      "quote": "Commissioning of the Brownfield Greek Yogurt plant in Goa, has been deferred by 1–2 months due to delays in the supply of critical imported equipment."
+     }
+    ],
+    "watch": "The plant is already delayed and has not produced anything yet."
+   },
+   {
+    "name": "Healthcare: OTC multinational customers, Ayurveda wellness plant, medical-device certification",
+    "kind": "customer_class",
+    "what": "The company acquired the Baddi OTC pharma plant and the Chennai foot-care plant. Production has started for two more multinational customers at Baddi. A ₹25 crore Ayurveda wellness line is due in Q4 FY27, and Class III medical device / EU MDR certification has started at Chennai to open exports. Management aims to move from contract manufacturer (CMO) to development partner (CDMO).",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Plants acquired in July 2022 and December 2023; new multinational customers and certification started in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "existing assets able to nearly double throughput; Baddi at 100% utilisation in 6–12 months",
+     "market": "~US$1.1 bn in focus formats (oral liquids, topicals, lozenges) within a US$5.2 bn India pharma CDMO market"
+    },
+    "numbers_note": "Market figures are in US$ as stated in P1 (₹95/US$). Healthcare gross block was ₹196 crore at Sep-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No healthcare revenue is disclosed, so a doubling of throughput cannot be turned into a share of sales.",
+    "earnings_effect": "Management says extra OTC business needs no additional capex and so adds to return on capital.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We've started commercial production for 2 more multinational companies in addition to our existing customer."
+     },
+     {
+      "doc": "T2",
+      "quote": "We also initiated the certification process for Class III medical devices at our Chennai facility, which will support our expansion into regulated international markets over time."
+     },
+     {
+      "doc": "T4",
+      "quote": "Especially in case of OTC, it will be an incremental ROCE accretive business anyway because any more business may not require any additional capex."
+     }
+    ],
+    "watch": "Management describes this as a long-gestation business, with regulatory approvals and customer validations that take 6–18 months."
+   },
+   {
+    "name": "Home care capacity: liquid detergents, detergent bars, Tamil Nadu greenfield",
+    "kind": "capacity",
+    "what": "Home care liquid capacity is growing. A ₹40 crore Silvassa liquid detergent plant started in Q2 FY27, with its ramp-up delayed by floods. A ₹50 crore Lucknow detergent bar plant is due in Q4 FY27. A new ₹100 crore greenfield home-care liquids plant in Tamil Nadu was announced in November 2026. Management cites strong growth in liquid laundry as the driver.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Projects announced across FY26 and FY27; Tamil Nadu announced 26 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": 190,
+     "target": null,
+     "market": "Home & personal care market US$40 bn, home care ~US$13 bn (P1)"
+    },
+    "numbers_note": "₹190 crore = 40 (Silvassa) + 50 (Lucknow) + 100 (Tamil Nadu).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only capex is stated; there is no revenue figure.",
+    "earnings_effect": "Mostly dedicated or anchor-tenant plants, with a 16–22% return range for dedicated plants per management.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "announced an investment of approximately ₹100 crore to set up a new greenfield manufacturing facility in Tamil Nadu for Home Care Liquid products."
+     }
+    ],
+    "watch": "Silvassa's ramp-up has been delayed by floods and Lucknow by late imported equipment."
+   },
+   {
+    "name": "Aurangabad personal care plant for D2C and premium brands",
+    "kind": "acquisition",
+    "what": "In March 2026 the company acquired a contract manufacturer of ayurvedic, herbal beauty and cosmetic products in Aurangabad and integrated it from April 2026. Management says the plant handles small production batches for D2C and premium brands, which suits the strategy of agility in personal care.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement executed 23 March 2026; integrated from 1 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated for this acquisition in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or value is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The Aurangabad Personal Care facility has now been successfully integrated into the network and strengthens HFL's ability to cater to emerging D2C and premium product categories requiring even small production batches."
+     }
+    ],
+    "watch": "The plant is small, and D2C demand in small batches can be volatile."
+   },
+   {
+    "name": "Exports to the US and other overseas markets",
+    "kind": "geography",
+    "what": "The company has received an order from a US personal care brand, with product and packaging development complete. Shipments are on hold because of US tariffs and freight. It is also pursuing footwear exports under India's UK and EU trade agreements, and Middle East talks are paused.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "US order mentioned about two quarters before August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or export target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But based on the tariff situation and also based on the freight situation, those orders are currently on hold."
+     },
+     {
+      "doc": "T2",
+      "quote": "The order that we've received is from a U.S. personal care brand, which we had mentioned, I think, 2 quarters ago, we've made all the product development."
+     }
+    ],
+    "watch": "Nothing has shipped yet, and the timing depends on US tariffs."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-05",
+    "what": "New customer-backed projects signed for FY27 (F&B ₹210 crore, ice cream ₹80 crore, home & personal care ₹50 crore)",
+    "customer": null,
+    "value_cr": 340,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we have already signed on various projects totaling to around INR340 crores in this financial year."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Projects signed in the first 45 days of FY27 (beverages, home & personal care, ice cream); part of the ₹340 crore above",
+    "customer": null,
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The company continues to maintain a strong project pipeline with new projects worth approximately INR150 crores that have already been signed up for FY27."
+   },
+   {
+    "date": "2026-11-26",
+    "what": "Greenfield home-care liquids plant in Tamil Nadu",
+    "customer": null,
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "announced an investment of approximately ₹100 crore to set up a new greenfield manufacturing facility in Tamil Nadu for Home Care Liquid products."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "New carbonated soft drinks line at Guwahati (₹15 crore per P2)",
+    "customer": null,
+    "value_cr": 15,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "In terms of new announcements, we are setting up a new carbonated soft drinks line at Guwahati, which is expected to commence production in Q4 FY27."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "New sports shoe and sneaker brands onboarded",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have also onboard new brands for sports shoes and sneakers which expands our customer portfolio."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Export order from a US personal care brand, on hold",
+    "customer": "a U.S. personal care brand",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The order that we've received is from a U.S. personal care brand, which we had mentioned, I think, 2 quarters ago, we've made all the product development."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-06",
+   "doc": "T1",
+   "quote": "Our order book is full till March '27, which gives us good visibility for the rest of the year."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-11",
+    "kind": "acquisition",
+    "with": "M/s. Ashish Industries and M/s. Vijay (Nashik)",
+    "what": "Slump-sale acquisition of an ice cream cone and sleeve plant by a wholly owned subsidiary, for about ₹30 crore per the Nov-2025 call",
+    "opens": "Backward integration into ice cream inputs sold as a vendor",
+    "value_cr": 30,
+    "doc": "F001",
+    "quote": "that is engaged in the business of the Ice-Cream cone manufacturing and sleeve printing and packaging of cones plants"
+   },
+   {
+    "date": "2026-03-23",
+    "kind": "acquisition",
+    "with": "Ultra Beauty Care Private Limited",
+    "what": "Slump-sale acquisition of an Aurangabad beauty and cosmetics manufacturing business",
+    "opens": "Small-batch personal care manufacturing for D2C and premium brands",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "engaged in the business of contract manufacturing of comprehensive range of ayurvedic, herbal beauty care and cosmetic products on a slump sale and going concern basis"
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Avalon Cosmetics Private Limited and Vanity Case India Private Limited",
+    "what": "Scheme of arrangement under which these group companies transfer into HFL, effective 31 March 2026",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Companies Act, 2013 is made effective from closing of business hours on March 31, 2026 by filing the same along with Form INC-28 with Registrar of Companies, Mumbai, Maharashtra."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Kabadiwala (start-up)",
+    "what": "Investment in a PET recycling start-up",
+    "opens": "PET recycling services that management hopes to cross-sell to FMCG customers",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We recently invested in a start-up, which is called the Kabadiwala."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST cuts in foods, ice cream and bottled water left input GST above output GST. This locked up working capital and pushed the company to move customers to net (conversion-only) revenue, which lowers reported sales but, per management, not profit.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Following the GST rate changes in several of our product categories, the GST paid on inputs was higher than the GST applicable on finished goods."
+   },
+   {
+    "condition": "Lower GST rates are expected to lift consumption of the products the company makes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "We are optimistic that the reduction of GST in categories like bottled water, ice cream and foods, etcetera, will lead to the meaningful increase in the consumption and create new demand for the capacities."
+   },
+   {
+    "condition": "The Middle East crisis raised polymer, fabric and freight costs. Footwear could not pass these on in the short term; T1 says new orders are now priced to the higher cost.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Right now, we have seen an increase of almost 50% to 60% in raw material prices -- polymer prices, fabric prices have increased."
+   },
+   {
+    "condition": "Tighter food safety inspections are expected to push brands towards organised contract manufacturers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Structurally, I think this will lead to a situation where brands will migrate to more organized contract manufacturers, brands will migrate and demand better manufacturing facilities."
+   },
+   {
+    "condition": "Global footwear brands are shifting sourcing to India (China+1), helped by trade agreements with the UK, EFTA and EU.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India is becoming the preferred +1 for the world’s footwear brands"
+   }
+  ],
+  "summary": "The biggest new thing is sports footwear. It had about ₹500 crore of sales in FY26, management targets ₹700–800 crore in FY27, which would be about 15–17% of current sales, and it returned to profit in Q2 FY27 after cost-driven losses. Beyond footwear, the company is scaling categories it entered after 2021. Beverages has about ₹235 crore of new lines, including a first carbonated soft drinks line, and ice cream has the Panipat plant plus a ₹80 crore Phase II. Neither discloses revenue, so their share of sales cannot be sized. Smaller new steps are Greek yoghurt, Ayurveda wellness, new OTC multinational customers, medical-device certification for exports, a US export order on hold, and backward integration into cones and sticks (about ₹60 crore potential, under 2% of sales). The New Initiatives Platform for packaging and soles is not expected to start until FY28. Management guides FY27 PAT of about ₹200 crore, weighted to Q4 as ₹300 crore-plus of assets are commercialised. Its Vision 2031 aims for ₹450–500 crore PAT on about ₹5,000 crore of gross block. Reported sales will look lower as customers move to net revenue recognition, which management says does not change profit. Still unproven: whether the footwear turnaround lasts, whether several delayed plants start on time for the season, and whether exports move beyond tariff-blocked orders.",
+  "nothing_new_because": null
+ }
+}

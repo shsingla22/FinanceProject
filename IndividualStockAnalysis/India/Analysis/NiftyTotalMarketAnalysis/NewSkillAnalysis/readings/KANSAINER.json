@@ -1,0 +1,705 @@
+{
+ "symbol": "KANSAINER",
+ "stamp": "cf92bddd5f241ec93386f75856e56e04",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:40:36",
+ "usage": {
+  "input": 106475,
+  "output": 11495,
+  "seconds": 94
+ },
+ "cost_usd": 0.6557999999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8627.0,
+   "sales_prev_ttm_cr": 7855.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2317.0,
+   "sales_growth_latest_quarter": 0.1857727737973387,
+   "opm_pct": 10.0,
+   "industry": "Paints",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 464
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856663",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734717",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619009",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106550251",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528340",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846896",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722126",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Action(s) taken or orders passed — Intimation Under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106453324",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Intimation regarding divestment of the Company's entire stake in Kansai Paints Lanka (Private) Limited, Sri Lankan subsidiary is enclosed herewith.",
+    "doc_id": "106466233",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Diversification/Disinvestment — This is further to our letter dated 11th December, 2025 informing that the Board of Directors of the Company had granted approval for sale of the Company s entire stake of 60% of the total equity share capital of Kansai Paints Lanka (Private) Limited, the Company s subsidiary in Sri Lanka, to Atire (Private) Limited, a Sri Lankan entity.An Agreement for sale of the stake, namely Share Sale and Pur",
+    "doc_id": "106469626",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — Intimation Under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106475008",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Action(s) taken or orders passed — Intimation Under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106481310",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Intimation regarding Notice to Unsecured Creditors of Kansai Nerolac Paints Limited for Scheme of Amalgamation of Nerofix Private Limited with Kansai Nerolac Paints Limited",
+    "doc_id": "106518242",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — The Board of Directors of Kansai Nerolac Paints Limited ( Company ) has, in its meeting held today i.e. on Tuesday, 3rd February, 2026, inter alia considered and approved the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and nine months ended 31st December, 2025.",
+    "doc_id": "106518285",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release of the Board Meeting of Kansai Nerolac Paints Limited held on 3rd February, 2026\".",
+    "doc_id": "106518336",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106518487",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Resignation — Resignation of Mr. Hirokazu Kotera as Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106518489",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106574480",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — List of Board of Directors of Kansai Nerolac Paints Limited with effect from 1st April, 2026.",
+    "doc_id": "106577209",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106599573",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Kansai Nerolac Paints Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611326",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — A press release on the Audited Standalone and Consolidated Financial Results of the Company for the quarter and financial year ended 31st March, 2026 is enclosed herewith.",
+    "doc_id": "106611363",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — the date of AGM and date of payment of Dividend.",
+    "doc_id": "106611487",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Appointment — Appointment of M/S D. C. Dave & Co., Cost Accountants as Cost Auditor of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106611670",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Appointment of Cost Auditor of the Company.",
+    "doc_id": "106611681",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — In terms of the provisions of Regulation 34(2)(f) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, the Business Responsibility and Sustainability Report of Kansai Nerolac Paints Limited for the financial year 2025-26 is enclosed herewith.",
+    "doc_id": "106661360",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — This is to inform you that the Board of Directors of Kansai Nerolac Paints Limited has, in its meeting held today i.e. on Monday, 3rd August, 2026, inter alia considered and approved the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th June, 2026 (Unaudited Financial Results).",
+    "doc_id": "106722003",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release for the unaudited financial results for the quarter ended 30th June, 2026.\".",
+    "doc_id": "106722020",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Capacity addition — This is to inform you that the Board of Directors of Kansai Nerolac Paints Limited has, in the Board meeting held today i.e. on Monday, 3rd August, 2026, inter alia considered and approved the proposal for capacity addition",
+    "doc_id": "106722078",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106757807",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — the NCLT Order sanctioning the Scheme of Amalgamation of Nerofix Private Limited with Kansai Nerolac Paints Limited.",
+    "doc_id": "106794562",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Kansai Nerolac Paints Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and six months ended 30th September, 2026.",
+    "doc_id": "106845509",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release for unaudited financial results for the quarter ended 30th September, 2026 is enclosed herewith\".",
+    "doc_id": "106845522",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Retirement — Retirement of Mr. G. T. Govindarajan as the Company Secretary and Compliance Officer of the Company with effect from the close of business on 30th November, 2026.",
+    "doc_id": "106845561",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Ms. Rukmini Subramanian as the Company Secretary & Compliance Officer of the Company w.e.f. 1st December, 2026.",
+    "doc_id": "106845575",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Key Managerial Person.",
+    "doc_id": "106845584",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — details of Key Managerial Personnel for determining materiality of an event or information with effect from 1st December, 2026.",
+    "doc_id": "106845610",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106846918",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — proposal for further investment in Kansai Nerolac Paints (Bangladesh) Limited, Bangladesh subsidiary.",
+    "doc_id": "106855121",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106864774",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106869611",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Sanction of Scheme of Amalgamation of wholly-owned subsidiary, Nerofix Private Limited with Kansai Nerolac Paints Limited by the Hon ble National Company Law Tribunal, Mumbai Bench - made effective with effect from 30th November, 2026",
+    "doc_id": "106874448",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and relevant SEBI Circulars is enclosed herewith.",
+    "doc_id": "106880423",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kansai Nerolac Paints sells paints and coatings in India and, through subsidiaries, in Nepal and Bangladesh; it closed its Sri Lankan unit in December 2025. It has two main businesses. Industrial coatings make up more than 50% of sales and include automotive paints, where management puts its share at '50% plus', plus powder coatings, general industrial and high-performance liquid coatings, and auto refinish. Decorative paints for homes and buildings make up about 45–50% and are sold through dealers, a projects/institutional channel, services and adjacent ranges such as waterproofing, construction chemicals, tile adhesives and wood finishes. Consolidated sales were ₹8,627 crore for the four quarters to September 2026, and Q2 FY27 sales rose 18.6% while the operating (PBDIT) margin fell to 9.7% from 11.0% because input costs rose.",
+  "new": [
+   {
+    "name": "₹600 crore industrial capacity expansion (auto paints, powder, resins)",
+    "kind": "capacity",
+    "what": "In August 2026 the board approved new capacity for auto paints, auto refinish, thinner, powder coatings and industrial resins at the Sayakha, Bawal and Hosur plants. Total capex is about ₹600 crore, spent over 2+ years, adding about 65,880 KL a year of paint and powder and 9,780 KL a year of resin. Management says the industrial plants run at about 70–75% utilisation and will need the capacity in about two years. The resin capacity is described as backward integration for automotive paint.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 3 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 601,
+     "target": "ROCE 'slightly on the higher end towards 18%'",
+     "market": null
+    },
+    "numbers_note": "The presentation says ~₹600 crore and the Q1 call says ₹601 crore. Normal annual capex of ₹150–200 crore is in addition to this.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "An analyst put asset turns at about 1x and management agreed industrial is 'similar'. That implies the ₹601 crore could support roughly ₹600 crore of sales, about 7% of trailing sales of ₹8,627 crore, from roughly FY29.",
+    "earnings_effect": "Management expects returns in line with today's 15–18% and up to about 18% ROCE, because some infrastructure is front-loaded. In-house resins support margins in auto paint.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Capacity Expansion at Sayakha, Bawal and Hosur ~ Rs. 600 Cr"
+     },
+     {
+      "doc": "T2",
+      "quote": "this capex outlay, INR600 crores will be over about 2 years, 2-plus years."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think our ROCE will be slightly on the higher end towards 18% is what our expectation is."
+     }
+    ],
+    "watch": "The added capacity only pays off if auto and industrial volumes keep growing and OEMs accept price increases."
+   },
+   {
+    "name": "Construction chemicals and waterproofing (Perma, Nerofix technologies)",
+    "kind": "business_line",
+    "what": "The company is building a construction chemicals and waterproofing business on the Perma and Nerofix acquisitions. Construction chemicals cover repair and infrastructure work, while waterproofing is applied like paint. Waterproofing is growing more than 30% and construction chemicals 60–70% on a small base. Nerofix (tile adhesives) was merged into the parent, effective 30 November 2026, and its revenue grew at double digits.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Perma acquired 'six, seven years back'; ramped up 'over the last three to four years'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "hopefully that becomes a sizable business in next two to three years",
+     "market": "only three out of ten homes, institutions, or buildings currently use construction chemicals"
+    },
+    "numbers_note": "The 30% growth figure is for waterproofing alone; construction chemicals grew 60–70% on a small base. In Q4 FY26, 'new businesses' (waterproofing, construction chemicals, wood finish) were put at '10% plus', apparently of decorative sales. In February 2026, projects, wood finish and construction chemicals together were about 15% of decorative sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "New businesses are about 10%+ of decorative, and decorative is about 45% of the company. That is roughly 4.5%+ of total sales today. Growth of 30–70% in the waterproofing and construction chemicals pieces could lift this toward 5–10% within three years.",
+    "earnings_effect": "Mixed. Nerofix cut profit by about ₹4–5 crore because VAM prices rose while the company held too much inventory. Management expects a better second half now that VAM has settled at about $1,200.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Construction chemical also, growth is upward of 60%-70%, of course, on a small base, but it is doing very well."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the growth is upward of 30% there in waterproofing."
+     },
+     {
+      "doc": "T1",
+      "quote": "You will see there is a drop of almost INR4 crores to INR5 crores."
+     }
+    ],
+    "watch": "The base is small, and adhesive profits depend on VAM prices and on competitors' pricing."
+   },
+   {
+    "name": "Decorative projects / institutional (B2B) business",
+    "kind": "customer_class",
+    "what": "This channel sells decorative paint directly to projects and institutions, using a separate 'Super Series' range, in 80+ cities. Past jobs include court and assembly buildings. It grew at double digits in Q1 and Q2 FY27 and at high double digits in Q4 FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; reported as a growth pillar through FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The '10% plus' share was given in May 2026 and most likely means 10% of decorative sales, which is roughly 4.5% of total sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 10%+ of decorative, which is about 45% of the company, gives roughly 4.5% of total sales today. Continued double-digit growth would take it to around 5% or more.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I think decorative project should be now about 10% plus."
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to the projects and institutional business, we recorded a double-digit growth."
+     }
+    ],
+    "watch": "Project margins and the size of the project pipeline are not disclosed."
+   },
+   {
+    "name": "Paint-as-a-Service and influencer-led services",
+    "kind": "product",
+    "what": "Painting services (PaaS) run in 250+ cities and support dealer sales. Management describes the contribution as mid- to high-single-digit of decorative, up from 'more than 5%' in February 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is stated against decorative sales, not total sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 5–9% of decorative, which is about 45% of the company, gives roughly 2–4% of total sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Services have continued to grow and are contributing more than 5% to our overall decorative business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our PaaS, which is our service to Paint as a Service, is now present in 250 plus cities."
+     }
+    ],
+    "watch": "The documents do not make clear whether services are separate revenue or mainly a way to pull paint sales."
+   },
+   {
+    "name": "Paint+ premium range and new launches (e.g. Excel Everlast 20)",
+    "kind": "product",
+    "what": "The Paint+ range of premium products, launched a few years ago, is now more than 10% of decorative sales. Newer launches include Excel Everlast 20, described as India's first exterior paint with a 20-year warranty, plus Total Floor Coat and Perma NoDamp NXT. These support the company's push toward premium products over low-end volume.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Paint+ 'launched a few years ago'; Excel Everlast 20 in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is of decorative sales, not total sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": ">10% of decorative, which is about 45% of the company, gives roughly 4.5%+ of total sales.",
+    "earnings_effect": "Management says the better mix helped sustain decorative margins.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Today, their contribution to overall decorative business is greater than 10%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our first product is Excel Everlast 20, which is India's first exterior paint with 20-year warranty"
+     }
+    ],
+    "watch": "Decorative volume growth is only low single digit while the company deliberately gives up low-end volume."
+   },
+   {
+    "name": "New automotive segments: pretreatment & booth chemicals, seam sealer/underbody, alloy wheels, EVs",
+    "kind": "business_line",
+    "what": "The company is moving into automotive products beyond paint: pretreatment and booth chemicals, which it calls a new area, plus seam sealers and underbody coatings, alloy wheel coatings and EV accounts. A wet-on-wet seam sealer and underbody system has been implemented at a leading passenger-vehicle OEM.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as new segments in Q1–Q2 FY27 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "automotive companies in India expected to double their production capacity by 2030"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for these segments.",
+    "earnings_effect": "Management calls the remaining areas niche but 'very premium in nature'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And in new segments, we continue to gain market share in steam sealer and underbody black, alloy wheels, pretreatment and boost chemicals, which is a new area we have entered."
+     },
+     {
+      "doc": "T1",
+      "quote": "The third pillar we use here is new segments, and we are doing well in seam sealers and underbody black, alloy wheels, PT, and booth chemicals."
+     }
+    ],
+    "watch": "The size of these segments is not disclosed."
+   },
+   {
+    "name": "Liquid performance coatings for infrastructure (railways, metro, bullet train, coil coating)",
+    "kind": "business_line",
+    "what": "The company is pushing liquid industrial coatings into infrastructure: bridges, railways, metro anti-carbonation, coil coating for composite panels, and a fluoropolymer coating approved for bullet train station projects. Management wants to become number one in non-auto industrial coatings within about two years and plans 'aggressive growth' on the liquid side.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Strategy set out at the February 2026 briefing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would like to be number one as far as industrial, even non-auto business is concerned",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue split is given for liquid performance coatings.",
+    "earnings_effect": "Management says the strategy is premiumisation away from low-end pricing. Industrial margins are currently squeezed because OEM price increases lag cost inflation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In versatile applications, we have developed a fluoropolymer-based coating approved for the bullet train station projects, demonstrating capability in advanced infrastructure applications."
+     },
+     {
+      "doc": "T4",
+      "quote": "There is clear consolidation in powder and clear aggressive growth planned on the liquid side."
+     },
+     {
+      "doc": "T2",
+      "quote": "So there, obviously, we would like to be number one as far as industrial, even non-auto business is concerned."
+     }
+    ],
+    "watch": "Decorative competitors are moving into industrial coatings, which could pressure share and pricing."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-30",
+    "kind": "acquisition",
+    "with": "Nerofix Private Limited (wholly-owned subsidiary)",
+    "what": "Amalgamation of Nerofix into the parent, sanctioned by the NCLT and effective 30 November 2026 with an appointed date of 1 April 2025.",
+    "opens": "Brings the tile adhesive and construction chemical business directly into the company.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "The Appointed Date of the Scheme is 1st April, 2025 and the Scheme will be effective upon filing the certified copy of the Order with the Registrar of Companies, Mumbai."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed international partners",
+    "what": "International collaborations for construction chemicals and waterproofing.",
+    "opens": "Technology-backed products in construction chemicals.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We explore and have executed international collaborations for launching technology-backed solutions, and our focus product and focus market approach continues."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material inflation of over 25% from high crude oil prices and a weaker rupee, only partly passed on to OEM customers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Aditya, if you look at the inflation, the inflation is upwards of 25%, and the price increase that you got is about 7% to 8%."
+   },
+   {
+    "condition": "Further price increases to dealers in the industrial channel took effect from end-September, with OEM negotiations continuing.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "You have further taken price increase end of September, so that will be flowing in quarter three itself."
+   },
+   {
+    "condition": "Competition in decorative paints remains intense across all regions after new entrants.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I think there is a tremendous competition intensity across regions."
+   },
+   {
+    "condition": "Decorative competitors are moving into industrial coatings.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think with this deco competition now, I think people are trying to spread their wings and try to also balance with industrial area."
+   },
+   {
+    "condition": "Strong automotive demand, with OEMs expanding capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "In fact, based on our projections, they are expected to double their production capacity by 2030."
+   }
+  ],
+  "summary": "Most of what is new at Kansai Nerolac extends its existing business rather than opening a new one. The largest concrete step is a ₹601 crore expansion of auto paint, powder coating and resin capacity over 2+ years. At the roughly 1x asset turns discussed on the Q1 call, that capacity could support around ₹600 crore of extra sales, about 7% of trailing sales of ₹8,627 crore, with a target ROCE near 18%. In decorative paints, waterproofing (growing over 30%) and construction chemicals (growing 60–70% on a small base) are scaling. Together with projects, services and the Paint+ premium range, each of these is roughly 2–5% of total sales today, judged from shares stated against decorative sales. In industrial coatings, the company is entering pretreatment and booth chemicals, seam sealers and infrastructure coatings such as bullet-train and metro work, but gives no figures for these. Earnings are under pressure: input costs rose more than 25% while OEM price increases were 7–8%, so the Q2 operating margin fell to 9.7%, and management hopes to return toward 13–14% by Q4. Still unproven are whether OEMs accept further price increases, whether Nerofix profits recover, and whether the new capacity and adjacent businesses can grow fast enough while competition in decorative paints stays intense.",
+  "nothing_new_because": null
+ }
+}

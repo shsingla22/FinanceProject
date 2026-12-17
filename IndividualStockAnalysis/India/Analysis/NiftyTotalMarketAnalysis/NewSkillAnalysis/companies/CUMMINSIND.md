@@ -131,15 +131,17 @@ From the documents:
 - *call of 10 Feb 2026* — “CPCB IV+ gensets are technologically far more advanced than what CPCB II were.”
 - *call of 10 Nov 2025* — “This is very broad-based, very, very high competition, specifically in the low horsepower and the medium-range segment but very broad-based.”
 
+**Across the industry** (Compressors, Pumps & Diesel Engines): of the 10 other companies read, 90% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 5 Aug 2026 | MD: effective | Adegbile Adedapo Adewunmi takes over from Shveta Arya (group company); Managing Director, Director and Key Managerial Personnel (outgoing); Additional Director and Managing Director, also designated as Key Managerial Personnel (incoming). resignation | 100 |
+| 5 Aug 2026 | MD: effective | Adegbile Adedapo Adewunmi takes over from Shveta Arya (group company); Managing Director. resignation | 100 |
 
-From the filings: “Mr. Adegbile Adedapo Adewunmi (DIN: 11962843) has been appointed as an Additional Director and Managing Director of the Company with effect from November 01, 2026.”
+From the filings: “Ms. Arya vide letter dated August 05, 2026, has resigned as Managing Director, Director and Key Managerial Personnel of the Company to pursue external opportunities.”
 
 ## A newer company
 
@@ -161,11 +163,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 81 | 1 × 72 + 0.3 × 21 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive from outside |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **89** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **92** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **10** | 30% of the rating |
-| **Rating** | **52 — C** |  |
+| **Rating** | **53 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

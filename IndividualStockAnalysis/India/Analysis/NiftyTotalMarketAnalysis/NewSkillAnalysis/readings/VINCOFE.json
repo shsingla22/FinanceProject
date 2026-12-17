@@ -1,0 +1,587 @@
+{
+ "symbol": "VINCOFE",
+ "stamp": "b62f1f3aebf0270335a7f7cb063923d7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:21",
+ "usage": {
+  "input": 108758,
+  "output": 10428,
+  "seconds": 83
+ },
+ "cost_usd": 0.6435919999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 613.0,
+   "sales_prev_ttm_cr": 367.0,
+   "sales_ttm_to": "Jun 2026",
+   "sales_latest_quarter_cr": 161.0,
+   "sales_growth_latest_quarter": 0.5784313725490196,
+   "opm_pct": 20.0,
+   "industry": "Tea & Coffee",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 1064
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854833",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735874",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647759",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528212",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844933",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-01-30",
+    "title": "Investor presentation",
+    "doc_id": "106512639",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Press Release\".",
+    "doc_id": "106460374",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Submission of Press Release\".",
+    "doc_id": "106464726",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Outcome of Board Meeting — Board meeting held on January 03, 2026.",
+    "doc_id": "106486770",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Appointment — Appointment of Ms Prachi Karwa as Company Secretary & Compliance Officer of the company w.e.f. January 03, 2026.",
+    "doc_id": "106486773",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Vintage Coffee And Beverages Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509539",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509544",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Financial results for the Quarter and Nine Months EndedDecember 31, 2025\".",
+    "doc_id": "106509821",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Commencement of commercial production of 4,500 MTPA\".",
+    "doc_id": "106563467",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Annual Disclosure of Large Corporate'.",
+    "doc_id": "106606368",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026.",
+    "doc_id": "106626155",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Vintage Coffee And Beverages Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633355",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106633921",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Financial results for the Quarter and Financial Year Ended March 31, 2026\".",
+    "doc_id": "106634575",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Closure of operations — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Stoppage of Production activities on account of Annual Maintenance at its 100% Subsidiary namely Vintage Coffee Private Limited factory",
+    "doc_id": "106667195",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Vintage Coffee And Beverages Limited has informed the Exchange allotment of equity shares pursuant to conversion of warrants",
+    "doc_id": "106688994",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — receipt of Order for Scheme of Amalgamation",
+    "doc_id": "106705687",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Vintage Coffee And Beverages Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715245",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Financial results for the Quarter Ended June 30, 2026\".",
+    "doc_id": "106715689",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106724469",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"LAUNCH OF NEW PRODUCT SEGMENT- ROAST AND GROUND COFFEE:\".",
+    "doc_id": "106762034",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106769769",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Outcome of Board Meeting — Outcome",
+    "doc_id": "106822797",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'General update'.",
+    "doc_id": "106834904",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Vintage Coffee And Beverages Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843651",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Submission of press release\".",
+    "doc_id": "106844519",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — allotment of 3900000 fully convertible warrants",
+    "doc_id": "106855314",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vintage Coffee and Beverages makes instant coffee (spray-dried and agglomerated) and instant chicory at two plants near Hyderabad. It sells mainly as a private-label, B2B supplier to coffee brand owners in more than 40 countries. Exports are about 85–88% of revenue, spread across Africa, Russia/CIS, South-East Asia, Europe/US and Central America. By product, FY26 revenue was about 57% agglomerated coffee, 34% spray-dried coffee and 10% chicory. The coffee plant has run at full capacity since its expansion to 11,000 MT a year, and quarterly revenue reached ₹223 crore in Q2 FY27.",
+  "new": [
+   {
+    "name": "Freeze-dried coffee plant, Phase 1 (5,500 MTPA)",
+    "kind": "capacity",
+    "what": "This is a greenfield plant on land acquired in the Telangana food processing park. It will make freeze-dried instant coffee, a premium product the company does not make today. Equipment orders are placed, construction is under way and ₹220 crore of the ₹550 crore capex has been spent. Trial production is planned for August 2027 and commercial production from September 2027. Management says it has letters of intent covering 100% of the capacity, and it would lift total capacity from 11,000 MT to 16,500 MT.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Purchase orders for machinery were issued around Q1–Q2 FY26. The Telangana MoU was signed in December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 550,
+     "target": "Turnover 'in the region of INR670 crores to INR710 crores' at full use. About 70% utilisation for 6–7 months in FY28 and full utilisation in FY29. Commercial production from September 2027.",
+     "market": "About 2,50,000 metric tons of global freeze-dried coffee demand, of which 5,500 MT is around 2.2% (T2)."
+    },
+    "numbers_note": "₹220 crore of the ₹550 crore capex was spent as of November 2026. Timing has slipped: in February 2026 commissioning was expected by March 2027 with FY27 production, and in May 2026 commercial operations were expected from July 2027. T1 now says August–September 2027, which management attributes to ESG formalities on the European loans. LOI coverage was stated as 70–80% in T2 and is now 100% in T1.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Stated full-utilisation turnover is ₹670–710 crore. That is larger than the trailing four-quarter sales of ₹613 crore and about 40% of a combined base built from the ₹850–900 crore guided for FY27 existing operations. Management expects full utilisation in FY29.",
+    "earnings_effect": "Management calls this a higher-margin product. It guides group EBITDA margin up about 2–3 percentage points once freeze-dried coffee runs, and EBITDA per kg 20–30% above spray-dried coffee. T3 guides FY28 margins of 20–21% and FY29 margins of 22–24%. The plant is being funded with roughly ₹300 crore of ECB debt at about 6% including hedging. A ₹325 crore equity raise has been board-approved but may not be used.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, INR 550 crores is the total capex, out of which we have already spent INR 220 crores. The remaining capex is currently under execution."
+     },
+     {
+      "doc": "T1",
+      "quote": "Similar ROCE is there for whatever the existing plant is there. And the turnover would be in the region of INR670 crores to INR710 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already received letters of intent from customers covering 100% of the planned capacity."
+     }
+    ],
+    "watch": "The LOIs are subject to blend approval and price, the start date has already slipped, and funding may require equity dilution because of a negative-pledge clause in the European loans."
+   },
+   {
+    "name": "Freeze-dried coffee plant, Phase 2 (second 5,500 MTPA line)",
+    "kind": "capacity",
+    "what": "This is a second freeze-dried line on the same site. It would take freeze-dried capacity to 11,000 MT and total capacity to 22,000 MT. Buildings and civil works are being built now to house it, and some of the equipment being procured serves both lines. Management expects to take the final decision in Q1 FY28 and to start commercial operations in FY30.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "It was first described in the February 2026 call. Civil works are under way as of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "'Commercial operations for Phase 2 will definitely commence in April 2029. The full capacity is expected to come on stream in FY30.'",
+     "market": null
+    },
+    "numbers_note": "T1 states capex of about ₹350 crore. T3 said ₹370–400 crore. The timeline has moved from 'FY28–29' (T4) to April 2029 / FY30 (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "No revenue figure is stated for Phase 2. It matches Phase 1's 5,500 MT, for which ₹670–710 crore turnover is stated, but it would only be ramping around three years out, starting April 2029.",
+    "earnings_effect": "The CFO guides a further 1–1.5 percentage points of EBITDA margin on top of Phase 1. The MD said funding it from internal accruals 'may be difficult' and that ECB may be needed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It should be in the region of around INR350 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Commercial operations for Phase 2 will definitely commence in April 2029. The full capacity is expected to come on stream in FY30."
+     },
+     {
+      "doc": "T1",
+      "quote": "Another 1%, 1.5% will additionally will increase it."
+     }
+    ],
+    "watch": "The project is not yet formally approved, and demand rests on 'certain commitments' and inquiries, not firm orders."
+   },
+   {
+    "name": "Spray-dried/agglomerated capacity expansion to 11,000 MTPA",
+    "kind": "capacity",
+    "what": "The company added 4,500 MT a year of spray-dried and agglomerated capacity, commissioned on 23 March 2026 at a capex of ₹45 crore from internal accruals. This raised installed capacity by 69%, from 6,500 MT to 11,000 MT. The new capacity ran at full utilisation in Q1 and Q2 FY27 and drove 64% year-on-year revenue growth in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "23 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 64.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": "About 10,500 MT of volume in FY27. Incremental revenue of ₹360–380 crore, taking FY27 revenue to about ₹890–905 crore.",
+     "market": null
+    },
+    "numbers_note": "The 64.4% growth figure is total company Q2 FY27 revenue growth year on year, not the new line alone. The prior-year comparison is not restated for the merger.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Stated incremental revenue of ₹360–380 crore against guided FY27 revenue of ₹890–905 crore is roughly 40% of sales.",
+    "earnings_effect": "It spreads fixed costs over larger volume. Management guided a margin gain of about 0.5–1 percentage point, and Q2 FY27 EBITDA margin was 18.9% against 16.5% a year earlier.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "With the commissioning of this additional capacity, the company’s total installed production capacity has increased significantly from 6,500 metric tons to 11,000 metric tons per annum, marking a major milestone in its growth trajectory."
+     },
+     {
+      "doc": "T2",
+      "quote": "With this addition, the incremental revenue we are going to get is around INR 360 crores to INR 380 crores, which will bring the total revenue to approximately INR 890 crores to INR 905 crores."
+     }
+    ],
+    "watch": "The plant is already full, so the existing product lines cannot grow in volume until freeze-dried coffee arrives; management guides only 5–10% year-on-year growth in Q1–Q2 FY28."
+   },
+   {
+    "name": "Roast & Ground coffee for the US and Europe",
+    "kind": "product",
+    "what": "In August 2026 the company added a Roasted & Ground coffee segment, aimed mainly at the US and Europe, and installed a new roaster for it. It has received orders for a couple of containers and has started exporting. Management will have a clearer picture of volumes after these first orders are executed.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced 31 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Subject to the successful execution of the initial orders, we expect this to develop into a sizable order.'",
+     "market": "Global R&G market estimated at USD 101.75bn in 2026 (F020)."
+    },
+    "numbers_note": "No revenue or capex is stated for this segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or capacity figure for this segment, only that a couple of containers have been ordered.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "the company has now added one more product segment, “Roasted & Ground” (R&G) Coffee, to its basket, focusing on the R&G segment of coffee, particularly in the United States of America and Europe."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have received an orders for a couple of containers and have already started exporting the products."
+     }
+    ],
+    "watch": "This is a new segment in new markets with no stated volumes, so whether repeat orders follow is unproven."
+   },
+   {
+    "name": "Own-brand consumer business in India (B2C)",
+    "kind": "business_line",
+    "what": "The company runs one franchise café in Navi Mumbai and sells R&G and '100% Pure Instant Coffee' under its own brand on platforms such as Amazon and Blinkit. Management says this is negligible today. It is appointing a distributor and plans to enter B2C on a much larger scale only from FY30, after both freeze-dried lines are running.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "The café opened in September 2024. The instant coffee brand launched in December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Larger-scale B2C entry from FY30 onwards, either directly or through a franchisee/distributor model.",
+     "market": "Indian instant soluble coffee market growing at around 12% to 14% annually (T1)."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management describes the segment as a negligible portion of sales, and its scale-up is deferred to FY30.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "Vintage Coffee and Beverages Ltd. (VCBL) has launched 100% Pure Instant Coffee in India, marking a key step in expanding its presence in the fast-growing coffee and beverage market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, this segment contributes a negligible portion of our overall business."
+     },
+     {
+      "doc": "T1",
+      "quote": "our strategy is to expand into the B2C segment on a much larger scale from FY30 onwards."
+     }
+    ],
+    "watch": "Management acknowledges B2C needs different distribution and marketing skills from its B2B base, and plans are deferred and not yet set."
+   },
+   {
+    "name": "Additional agglomeration line and shift to consumer packs",
+    "kind": "product",
+    "what": "The company is adding another agglomeration line, funded partly by promoter warrants. This will shift output within the existing 11,000 MT from spray-dried coffee toward higher-margin agglomerated coffee in consumer packs. Consumer packs have risen from 10–15% of sales two years ago to about 55% now.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Discussed at the 2026 AGM and in the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 55,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A target of 65–70% consumer packs. The CFO said the agglomerated focus brings '20% to 25% higher realisation', expected in Q1–Q2 FY28.",
+     "market": null
+    },
+    "numbers_note": "The 55% figure is the share of small/consumer packs in current volume, as stated in T1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This changes the mix within existing capacity rather than adding sales, and no revenue figure is given.",
+    "earnings_effect": "Management says consumer packs and agglomerated coffee give higher realisation and EBITDA per kg than bulk spray-dried coffee.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Therefore, we are setting up one more agglomeration line, which will enable us to increase agglomerated coffee production within the existing 11,000-metric-ton capacity, while slightly reducing spray-dried coffee production."
+     }
+    ],
+    "watch": "The 20–25% realisation uplift figure is inconsistent with the 1–2% consumer-pack premium the MD cited in the same call."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Letters of intent covering 100% of the 5,500 MT Phase 1 freeze-dried capacity",
+    "customer": "Existing and new customers in Russia, Europe, US and South-East Asia; T2 says five existing and two new customers",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have already received letters of intent from customers covering 100% of the planned capacity."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Full-year FY27 volume commitments for existing spray-dried and agglomerated capacity, with prices reset every quarter",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Otherwise, we have received the volume commitments for the whole year, FY27."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "First export orders for Roast & Ground coffee",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have received an orders for a couple of containers and have already started exporting the products."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-09",
+    "kind": "mou",
+    "with": "Government of Telangana",
+    "what": "MoU for setting up the premium freeze-dried coffee plant on 20 acres, with the state facilitating clearances under TG-IPASS",
+    "opens": "The land and clearances for the freeze-dried coffee plant, Phases 1 and 2",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "As per the MoU, Company’s 100% subsidiary company Vintage Coffee Private Limited will set up the Premium Freeze-Dried Coffee (FDC) plant in Telangana on 20 Acres land"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A chicory crop shortage has raised chicory prices and lifted the company's sales realisation by about 4–5%",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Additionally, chicory prices have moved upward, resulting in an incremental increase of around 4% to 5% in the sales price."
+   },
+   {
+    "condition": "Global demand for freeze-dried coffee is growing faster than demand for spray-dried coffee, supporting the new plant",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, demand for freeze-dried coffee is good. Certainly, that is why we are planning to proceed with the second line without any further delays."
+   },
+   {
+    "condition": "Geopolitical disruption has raised ocean freight costs and created container availability risk for an export-led business",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There has been a slight increase in selling expenses due to higher ocean freight costs."
+   },
+   {
+    "condition": "Green coffee bean prices are expected to stay stable or ease on good crops, which lowers working capital needs under the cost-plus pricing model",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If this trend continues, I do not expect any significant increase in coffee bean prices. Prices may remain stable or decline slightly."
+   }
+  ],
+  "summary": "Vintage Coffee is a fast-growing private-label exporter of instant coffee and chicory. Its recent growth comes from expanding its existing plant from 6,500 MT to 11,000 MT in March 2026, which is already full and has lifted quarterly revenue to ₹223 crore. The genuinely new step is a ₹550 crore, 5,500 MT freeze-dried coffee plant, a premium product the company does not make today. It is due for commercial production around September 2027, with ₹220 crore spent and letters of intent covering all of its capacity. Management puts its full-run turnover at ₹670–710 crore, which is more than the last four quarters' sales of ₹613 crore. A second ₹350 crore freeze-dried line is planned for FY30. Management says freeze-dried coffee carries higher margins, guiding group EBITDA margins up about 2–3 percentage points and EBITDA per kg 20–30% above spray-dried coffee. Smaller new moves are Roast & Ground coffee exports to the US and Europe, with a couple of containers shipped so far, and a negligible own-brand B2C presence in India that is deferred to FY30. What remains unproven is that the letters of intent are subject to quality and price, the freeze-dried timeline has already slipped by several months, and funding may require equity dilution.",
+  "nothing_new_because": null
+ }
+}

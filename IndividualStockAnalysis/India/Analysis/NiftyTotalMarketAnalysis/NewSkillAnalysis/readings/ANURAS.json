@@ -1,0 +1,844 @@
+{
+ "symbol": "ANURAS",
+ "stamp": "39c30fd338fe38f6602cbc797e730d70",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:50:09",
+ "usage": {
+  "input": 120376,
+  "output": 18568,
+  "seconds": 148
+ },
+ "cost_usd": 0.8528640000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2609.0,
+   "sales_prev_ttm_cr": 2107.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 806.0,
+   "sales_growth_latest_quarter": 0.10259917920656636,
+   "opm_pct": 23.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 497
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859612",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751211",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106649026",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540282",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106472402",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850565",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743791",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 21, 2025.",
+    "doc_id": "106452125",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 09, 2025.",
+    "doc_id": "106464445",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — the Outcome of the Board Meeting held on December 09, 2025.",
+    "doc_id": "106464447",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Agreements — Agreements",
+    "doc_id": "106464448",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Press Release reagarding 'Anupam Rasayan signs definitive agreement to acquire U.S. based Jayhawk Fine Chemicals Corporation'.",
+    "doc_id": "106464454",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106531609",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — acquisition.",
+    "doc_id": "106531618",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106533313",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Anupam Rasayan India Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106535255",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Anupam Rasayan India Limited Reports Q3FY26 Results\" today i.e., February 14, 2026, issued the press release regarding the Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106535335",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Agreements — Execution of Agreements.",
+    "doc_id": "106536094",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Agreements — execution of Agreement",
+    "doc_id": "106540851",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — completion of the acquisition of Monitchem Kansas Sarl and its subsidiaries",
+    "doc_id": "106546675",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Anupam Rasayan completes acquisition of 100% equity stake in Jayhawk Fine Chemicals Corporation\".",
+    "doc_id": "106546690",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 06, 2026.",
+    "doc_id": "106581061",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Anupam Rasayan India Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106638126",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — the acquisition, directly or indirectly of equity shares carrying voting rights of up to 74.20% (seventy four point two per cent.) of the total paid up share capital and control of the Bliss GVS Pharma Limited.",
+    "doc_id": "106638131",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Agreements — Share Purchase Agreement proposed to be executed amongst identified sellers, the Target and the Company",
+    "doc_id": "106638135",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation — Resignation of Mr. Vishal Thakkar from the post of Deputy Chief Financial Officer and Key Managerial Personnel of the Company with immediate effect i.e., May 23, 2026.",
+    "doc_id": "106638145",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release to be issued by the Company, today i.e., May 23, 2026, regarding the Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106638174",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release titled Anupam Rasayan India Limited enters into a definitive agreement to acquire equity stake and Open Offer to the public shareholders of Bliss GVS Pharma Limited\".",
+    "doc_id": "106638198",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Press Release- Bliss GVS Pharma Limited Acquisition \".",
+    "doc_id": "106638207",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106638285",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Draft Letter of Offer filed by the Manager to the Offer with SEBI yesterday, relating to the mandatory open offer by our Company to the public shareholders of Bliss GVS Pharma Limited",
+    "doc_id": "106659093",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled Anupam Rasayan India Limited becomes the first company in the world to commercialise ETFA (Ethyl trifluoroacetate) using flow chemistry\"\".",
+    "doc_id": "106661349",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Anupam Rasayan signs Letter of Intent with BASQUEVOLT, S.A. for the potential long-term supply of a specialty chemical product worth 300 Million Dollar\".",
+    "doc_id": "106698147",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — acquisition of shares",
+    "doc_id": "106702204",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Letter of Offer regarding the open offer for acquisition of fully paid-up equity shares of Bliss GVS Pharma Limited from the Public Shareholders, by the Company together with PAC.",
+    "doc_id": "106705707",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Anupam Rasayan India Limited has submitted to the Exchange, the Standalone and Consolidated Financial Results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106743545",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr. Ravi Desai as Chief Operating Officer of the company w.e.f. August 14, 2026.",
+    "doc_id": "106743546",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, regarding the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026",
+    "doc_id": "106743757",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Press Release — a press release dated September 05, 2026, titled \"Anupam Rasayan Secures Chemical Supply Contract with a Global Industrial Major, Paving the Way for a Long-Term Six-Year Partnership.\".",
+    "doc_id": "106771334",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 07, 2026.",
+    "doc_id": "106773639",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — Appointment of Ms Hetvi Vyas as Deputy Chief Financial Officer and Key Managerial Officer of the company w.e.f. September 08, 2026.",
+    "doc_id": "106773663",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — acquisition of equity shares in Tanfac Industries Limited pursuant to a preferential issue",
+    "doc_id": "106773679",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — acquisition of equity shares in Tanfac Industries Limited pursuant to preferential issue.",
+    "doc_id": "106776811",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783668",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 19, 2026.",
+    "doc_id": "106785566",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Issue of Securities — issuance of non-convertible debentures on a private placement basis.",
+    "doc_id": "106785568",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Agreements — execution of certain security documents",
+    "doc_id": "106790313",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release titled \"Anupam Rasayan Concludes Acquisition of Bliss GVS Pharma, Marks Third Strategic Step Towards Building an Integrated Global Pharma Platform\".",
+    "doc_id": "106798927",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — acquisition of equity shares of Bliss GVS Pharma Limited.",
+    "doc_id": "106799321",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — update on disclosure dated 28 September 2026 on the intimation of acquisition of equity shares of Bliss GVS Pharma Limited",
+    "doc_id": "106803427",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — intimation of ESG Rating.",
+    "doc_id": "106817020",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Anupam Rasayan India Limited has submitted to the Exchange, the unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106850447",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Intimation of Press Release regarding the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106850475",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — Revised Unaudited Financial Results (Standalone and Consolidated) of the Companyfor the quarter and half year ended September 30, 2026 with the correction of an inadvertent error.",
+    "doc_id": "106851855",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Anupam Rasayan is an Indian custom-synthesis and specialty chemicals maker that sells to more than 200 clients, including over 55 multinationals, in agrochemicals, pharmaceuticals, personal care, polymers, electronics and semiconductors. Through recent acquisitions it also owns Tanfac (hydrofluoric acid and fluorides), Jayhawk Fine Chemicals (a US plant) and, since 28 September 2026, 50.07% of Bliss GVS Pharma (finished-dose formulations). In Q2 FY27, consolidated revenue split into life science-related specialty chemicals at 42%, Performance Materials at 28% and other fluorinated products (Tanfac) at 29%. For the standalone business in FY26, agrochemicals were 55% of revenue, pharma 20%, Performance Materials 18% and personal care 7%.",
+  "new": [
+   {
+    "name": "Bliss GVS Pharma acquisition (finished-dose formulations)",
+    "kind": "acquisition",
+    "what": "Anupam bought a 50.07% controlling stake in Bliss GVS Pharma, a listed maker of branded formulations with more than 150 brands, 6 plants in Maharashtra, a strong presence in Africa and US FDA and EU GMP approvals. The deal closed on 28 September 2026. It takes Anupam from making key starting materials and intermediates into finished doses. Management also wants to use the Bliss plants for pharma CDMO work and to push into regulated markets. Bliss's balance sheet is fully consolidated, but only 3 days of its revenue are in the Q2 FY27 numbers.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Definitive agreement on 23 May 2026; completed on 28 September 2026",
+    "numbers": {
+     "revenue_cr": 617,
+     "revenue_period": "H1 FY27 (Bliss's own revenue; FY26 was ₹927 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1750,
+     "capex_cr": null,
+     "target": "Raise capacity utilisation from about 30% to 60%-70% in the near to medium term; EBITDA margin guided at 22%-24%; synergy benefits expected in three to four quarters",
+     "market": null
+    },
+    "numbers_note": "₹1,750 crore is the stated funding: a ₹300 crore term loan plus a ₹1,450 crore non-controlling, non-voting instrument led by Bain Capital. The May presentation had shown about ₹1,600 crore, with ₹1,300 crore through the instrument. Anupam owns 50.07%, so about half of Bliss's profit belongs to minority shareholders. The instrument holders also sit as non-controlling interest. In T1, management put Bliss utilisation 'in the 40s'.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bliss's H1 FY27 revenue of ₹617 crore annualises to about ₹1,234 crore. That is roughly 26% of management's targeted annualised group run-rate of ₹4,800 crore, and about 47% of the trailing four-quarter sales of ₹2,609 crore. Management said the current assets could technically reach about ₹3,000 crore of revenue at full use.",
+    "earnings_effect": "Management guides Bliss at a 22%-24% EBITDA margin, roughly in line with the consolidated 22%-24% guidance and below the standalone margin of about 34%. Management says the deal is EPS accretive. However, the new ₹300 crore term loan, the non-controlling instrument and the 49.93% public minority all reduce the share of Bliss profit that reaches Anupam's shareholders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Completion of Bliss GVS Pharma acquisition as on September 28, 2026, marks an important milestone in our journey towards building an integrated pharmaceutical platform."
+     },
+     {
+      "doc": "T3",
+      "quote": "Further, today, the capacity utilization, as we said, was in the range of 30% and the top line is around INR1,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think what we can say is that the active Bliss, yes, we believe that 22%-24% EBITDA margin, which we have said is an average consolidated EBITDA margin for Anupam as well, on a consolidated basis."
+     }
+    ],
+    "watch": "Several things are unproven: integrating a formulations business, the utilisation ramp to 60%-70%, the CDMO and regulated-market synergies, and the planned API acquisition. The minority and quasi-equity structure also limits how much of Bliss's profit accrues to Anupam."
+   },
+   {
+    "name": "Jayhawk Fine Chemicals (US manufacturing and CDMO platform)",
+    "kind": "acquisition",
+    "what": "Anupam bought 100% of Jayhawk, a Kansas specialty chemicals maker. About 65% of Jayhawk's business is performance materials (dianhydrides and polyimide intermediates for semiconductors, aerospace and EV); the rest is life and crop science molecules. The deal gives Anupam its first onshore US plant and semiconductor and defence customer approvals that management says took Jayhawk decades to earn. It has been consolidated since 27 February 2026, and FY27 is its first full year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement signed on 9 December 2025; completed on 27 February 2026",
+    "numbers": {
+     "revenue_cr": 298,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 21,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the combined Anupam and Jayhawk to match Anupam's historical growth and margins over three to four years, with Jayhawk's EBITDA growing 20%-25% a year",
+     "market": null
+    },
+    "numbers_note": "The presentation converts US$ at ₹95. FY26 revenue was about $76 million, or ₹722 crore. The share figure is the 20%-22% of Q1 FY27 revenue that management stated. The enterprise value was about $134 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "H1 FY27 revenue of ₹298 crore annualises to about ₹600 crore. That is about 12% of the ₹4,800 crore annualised run-rate management targets, and 20%-22% of Q1 FY27 consolidated revenue.",
+    "earnings_effect": "Jayhawk earns a lower margin than the existing business, with EBITDA at about 19%-20% against roughly 34% for Anupam standalone. High depreciation left Q1 FY27 PAT at only about ₹9 crore. Management is working to raise Jayhawk's margin through process optimisation, sourcing from India and lower effluent-treatment costs.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Jayhawk has been contributing around about 20% to 22% of our revenue for this quarter, and the margins have been very robust at around about 19 to 20 percentage points."
+     },
+     {
+      "doc": "T2",
+      "quote": "So Jayhawk revenue will be around about INR145-odd crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Anupam has acquired Jayhawk Fine Chemicals LLC, U.S.-based specialty chemicals company, at an enterprise value of ~$134Mn"
+     }
+    ],
+    "watch": "Jayhawk's lower margin and heavy depreciation dilute group profit until the promised cost savings and cross-selling show up."
+   },
+   {
+    "name": "Supply contract with a US specialty metal maker (geological resources sector)",
+    "kind": "order",
+    "what": "Anupam signed a six-year supply contract with a leading US specialty metal manufacturer. This is its first business in the geological resources sector, outside its usual agro, pharma and polymer markets. Management says it developed and commercialised the product in four months, using spare multipurpose capacity, and began supplying in November 2026.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contract announced on 5 September 2026; supplies began in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue of at least ₹100-150 crore for the rest of FY27, with the monthly run-rate expected to roughly double over the next year to year and a half",
+     "market": null
+    },
+    "numbers_note": "The contract value is marked CONFIDENTIAL in the order-book table.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹100-150 crore over roughly the five remaining months of FY27 is about ₹20-30 crore a month. If that rate doubles as management suggests, it would be about ₹480-720 crore a year, or 10%-15% of a ₹4,800 crore base. Because the guidance wording is loose, we chose the more cautious 5%-10% band.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q2 FY27, we also signed a six-year long-term supply agreement with a leading U.S.based global specialty metal manufacturer."
+     },
+     {
+      "doc": "T1",
+      "quote": "This year, at least we can say that the balance will be at least INR100 crores to INR150 crores or plus or minus few tens of crores should be what we should expect in this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We did it in four months. We could do a commercialization of this product, and we are starting to supply from November itself."
+     }
+    ],
+    "watch": "This is a single customer with an undisclosed contract value, in a segment new to the company, so the ramp-up guidance is so far supported only by management's word."
+   },
+   {
+    "name": "Battery chemicals (Elementium and BASQUEVOLT letters of intent)",
+    "kind": "business_line",
+    "what": "Anupam is moving into lithium battery chemicals. It has a ₹3,000 crore, five-year LOI with Elementium of the US (signed in Q4 FY25). It also has a July 2026 LOI with BASQUEVOLT, a European developer of solid-state lithium batteries, worth about US$300 million over 10 years. Both are listed as 'to be commercialized in FY27'. Some monthly volumes are already being supplied to Elementium while the formal contract is finalised.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Elementium LOI in Q4 FY25; BASQUEVOLT LOI on 15 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5850,
+     "capex_cr": null,
+     "target": "Commercialisation in FY27; for BASQUEVOLT, 'in 2 to 3 years, you should see a fairly robust stable revenue coming from this'",
+     "market": null
+    },
+    "numbers_note": "₹3,000 crore (Elementium) plus ₹2,850 crore (BASQUEVOLT, US$300 million at the ₹95 rate the presentation uses). Both are LOIs, not firm contracts.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Spread evenly over their tenors, the two LOIs come to about ₹600 crore a year (₹3,000 crore over 5 years) plus about ₹285 crore a year (₹2,850 crore over 10 years). That is roughly ₹885 crore, or about 18% of a ₹4,800 crore base, if fully converted.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The potential long-term opportunity of approximately USD300 million spread over a period of 10 years reflects the depth of our customer engagement"
+     },
+     {
+      "doc": "T1",
+      "quote": "The second point on the Elementium side, the contract discussions are right now ongoing, and we believe that we should be able to come out, conclude this soon."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the supply side, we started supplying some volumes to our customers on the schedule on a monthly basis."
+     }
+    ],
+    "watch": "These are letters of intent, not binding contracts: Elementium's contract is still being negotiated, and BASQUEVOLT depends on solid-state batteries scaling up."
+   },
+   {
+    "name": "ETFA made by continuous flow chemistry",
+    "kind": "technology",
+    "what": "In June 2026 Anupam commercialised ethyl trifluoroacetate (ETFA) using continuous flow chemistry and says it is the first company in the world to do so. ETFA is used in pharma, agro, electronics and semiconductors. Management says flow chemistry lowers cost and improves safety and quality.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialised in Q1 FY27 (press release on 11 June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A 5%-10% market share to start, going up to 15%-30%",
+     "market": "About US$0.5 billion of revenue for 'these 2 molecules'"
+    },
+    "numbers_note": "The documents state the market only in US dollars. At the ₹95/US$ rate the presentation uses, it is about ₹4,750 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A 5%-10% share of a US$0.5 billion market is US$25-50 million, about ₹238-475 crore at ₹95. That is roughly 5%-10% of a ₹4,800 crore base, and it would be more at the hoped-for 15%-30% share.",
+    "earnings_effect": "Management says costs will be lower and margins better than the existing business, though some of the value will be shared with customers.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are proud to be the first company globally to commercialize ETFA through this technology."
+     },
+     {
+      "doc": "T2",
+      "quote": "As you said, in terms of size of the market, we estimate that it should be in the USD0.5 billion kind of revenue that these 2 molecules will have."
+     },
+     {
+      "doc": "T2",
+      "quote": "So see, I would love to look at least, to start with at least it is 5% to 10% and going up to 15% to 30% is what I would say."
+     }
+    ],
+    "watch": "No revenue from ETFA has been disclosed, and the market-share goals are aspirations rather than guidance."
+   },
+   {
+    "name": "Performance Materials (polymers, electronic and semiconductor chemicals)",
+    "kind": "business_line",
+    "what": "This is an older business that is only now becoming large and fast-growing. It makes speciality monomers and polymers for defence, aerospace and semiconductors, plus electronic chemicals. Standalone revenue in this line rose from ₹97 crore in FY22 to ₹305 crore in FY26, grew 245% in 9M FY26, and with Jayhawk now makes up about 28% of consolidated revenue. Management credits it as the main driver of the jump in margins.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built up since FY22; scaled sharply in FY26 to FY27",
+    "numbers": {
+     "revenue_cr": 305,
+     "revenue_period": "FY26 (standalone)",
+     "share_of_sales_pct": 28,
+     "growth_pct": 245,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Polymers at 20%-25% of standalone revenue and 30%-35% of consolidated revenue",
+     "market": null
+    },
+    "numbers_note": "The 245% growth is for 9M FY26. The 28% share is for consolidated Q2 FY27 and includes Jayhawk.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment is already 28%-29% of consolidated revenue, and management guides polymers to 30%-35% of consolidated revenue.",
+    "earnings_effect": "Higher margin. Management attributes the rise in consolidated EBITDA margin from 19% to 25% mainly to more Performance Materials in the mix, while still guiding consolidated margin at 22%-24%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The Polymer and Performance Material segment also delivered a strong growth of 245% on year-on-year basis in 9MFY26, supported by increasing demand across advanced material, electronic chemicals, and next generation material applications."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue breakup for Q2FY27 was as follows: Life science-related specialty chemicals contributed 42%, Performance Materials contributed 28%, other fluorinated products contributed 29%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And on a consolidated basis, it should be in the range of 30% to 35%."
+     }
+    ],
+    "watch": "Management itself says margins swing with product mix and keeps its guidance below current levels."
+   },
+   {
+    "name": "Pharma key starting materials and intermediates",
+    "kind": "business_line",
+    "what": "Anupam makes key starting materials and intermediates for blockbuster drugs such as Atorvastatin, Sitagliptin, Dapagliflozin and Vonoprazan, mostly to replace imports. Standalone pharma revenue grew 15-fold, from ₹21 crore in FY22 to ₹339 crore in FY26, and rose 85% in 9M FY26. More than 30 pharma molecules are in R&D and pilot stages. Management says new pharma work will gradually be routed through the Bliss platform.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up since FY22",
+    "numbers": {
+     "revenue_cr": 339,
+     "revenue_period": "FY26 (standalone)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 85,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 20% is pharma's share of FY26 standalone revenue. The 85% growth is for 9M FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹339 crore is about 7% of a ₹4,800 crore annualised group base. Its future growth is not separately guided.",
+    "earnings_effect": "Not stated separately. Management has said there is an 'upward bias' to margins from pharma and polymers but declines to guide on it.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "while Pharma revenue has grown 15-fold from INR21 crores in FY '22 to INR339 crores in FY '26"
+     },
+     {
+      "doc": "T4",
+      "quote": "Pharma continues to show strong momentum with growth of 85% on year-on-year basis in 9MFY26, driven by ramp up of recently commercialized molecule and addition of new products."
+     }
+    ],
+    "watch": "Pharma figures are no longer reported separately in the H1 FY27 split, and the API link the company wants between its intermediates and Bliss's formulations is still missing."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-15",
+    "what": "Letter of intent for the long-term supply of a specialty chemical product to a solid-state lithium battery developer, over 10 years",
+    "customer": "BASQUEVOLT, S.A.",
+    "value_cr": 2850,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The potential long-term opportunity of approximately USD300 million spread over a period of 10 years reflects the depth of our customer engagement"
+   },
+   {
+    "date": "2026-09-05",
+    "what": "Six-year chemical supply contract; supplies began in November 2026; management expects ₹100-150 crore of revenue for the rest of FY27",
+    "customer": "A leading US-based global specialty metal manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F032",
+    "quote": "Anupam Rasayan Secures Chemical Supply Contract with a Global Industrial Major, Paving the Way for a Long-Term Six-Year Partnership"
+   }
+  ],
+  "order_book": {
+   "value_cr": 17496,
+   "as_of": "Q2 FY27 (call on 6 November 2026)",
+   "doc": "T1",
+   "quote": "Our cumulative portfolio of LOIs and long-term contracts now stands at approximately INR17,496 crores, providing visibility over multiple years."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-28",
+    "kind": "acquisition",
+    "with": "Bliss GVS Pharma Limited (50.07%), funded with investors led by Bain Capital",
+    "what": "Controlling stake in a listed formulations company, funded by a ₹300 crore term loan and a ₹1,450 crore non-controlling, non-voting instrument",
+    "opens": "Finished-dose formulations, more than 150 brands, regulated-market approvals, African markets and pharma CDMO",
+    "value_cr": 1750,
+    "doc": "T1",
+    "quote": "The transaction was funded through a INR300 crores term loan and a INR1,450 crores raise through a non-controlling and a non-voting instrument from a group of financial investors led by Bain Capital, including Trust Group and Investec."
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "acquisition",
+    "with": "Jayhawk Fine Chemicals (from the CABB Group)",
+    "what": "100% acquisition at an enterprise value of about US$134 million (total consideration about US$150 million, or roughly ₹1,425 crore at ₹95/US$), funded about US$40 million by Anupam and about US$110 million through Class B non-voting shares",
+    "opens": "A US manufacturing base, semiconductor and defence customer approvals, and a US CDMO platform",
+    "value_cr": 1425,
+    "doc": "P1",
+    "quote": "Anupam has acquired Jayhawk Fine Chemicals LLC, U.S.-based specialty chemicals company, at an enterprise value of ~$134Mn"
+   },
+   {
+    "date": "2026-07-15",
+    "kind": "partnership",
+    "with": "BASQUEVOLT, S.A.",
+    "what": "Letter of intent for the long-term supply of a specialty chemical product",
+    "opens": "Solid-state battery chemicals",
+    "value_cr": 2850,
+    "doc": "T2",
+    "quote": "We also signed a Letter of Intent with BASQUEVOLT for the potential long-term supply of a specialty chemical product, demonstrating our ability to participate in emerging high-growth applications."
+   },
+   {
+    "date": "2026-09-09",
+    "kind": "acquisition",
+    "with": "Tanfac Industries Limited",
+    "what": "Subscribed to 2,60,065 preferential shares at ₹2,341 each, worth ₹60.88 crore",
+    "opens": "A larger stake in its captive source of hydrofluoric acid and potassium fluoride; this is not a new business",
+    "value_cr": 61,
+    "doc": "P1",
+    "quote": "Strengthened strategic investment in Tanfac Industries through participation in a preferential issue of equity shares."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Agrochemical demand is recovering as channel inventories normalise",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "During the year, Agro demand has shown a clear recovery supported by improving channel inventory levels and gradual normalization of global demand."
+   },
+   {
+    "condition": "Fast growth in semiconductor-related demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Semicon is really, really growing very fast for us."
+   },
+   {
+    "condition": "The US Biosecure Act and geopolitics are pushing pharma supply chains away from restricted geographies",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Importantly, we are exceptionally well-positioned to capitalize on emerging geopolitical tailwinds, particularly those driven by regulatory changes like the recently approved US Biosecure Act."
+   },
+   {
+    "condition": "Multinational customers want geographically diversified, resilient supply chains",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "significantly enhancing our creativity and engagement with multinational customers who increasingly value geographic diversification and supply chain resilience."
+   },
+   {
+    "condition": "Sulfuric acid, a raw material Anupam uses at about 250 tonnes a day, jumped in price; management says it held its prices to customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Today, if you look at, sulfuric acid has gone from INR7- INR45 a kg, and yet we have been able to deliver products to our customers where they really feel very, very comfortable to do business with us."
+   }
+  ],
+  "summary": "Much of what is new at Anupam Rasayan in the last year was bought rather than built. Jayhawk (US manufacturing, about ₹600 crore annualised at a 19%-20% EBITDA margin) and a 50.07% stake in Bliss GVS Pharma (formulations, ₹617 crore of revenue in H1 FY27) together could take the group from ₹2,609 crore of trailing sales to the ₹4,800-5,000 crore annualised run-rate management targets for H2 FY27, with Bliss alone about a quarter of that. Organically, Performance Materials (now about 28% of consolidated revenue) and pharma intermediates have grown into meaningful, faster-growing businesses and explain most of the rise in margins. Newer bets are still small: a six-year contract with a US specialty metal maker (₹100-150 crore expected in the rest of FY27, supplies from November 2026), battery-chemical LOIs with Elementium and BASQUEVOLT (about ₹5,850 crore over their lives) and flow-chemistry ETFA (a US$0.5 billion market). These could each add 5%-18% of sales if converted. For earnings, the acquisitions add revenue but carry lower margins than the standalone business (about 34% at Anupam in Q1 FY27), plus heavier depreciation and interest. Large non-controlling and quasi-equity funding (₹2,148 crore of minority interest at September 2026) also cuts how much profit reaches Anupam's shareholders, which is why consolidated PAT grew only 10% in H1 FY27 against 38% EBITDA growth. Still unproven: synergies at Bliss (expected in three to four quarters), conversion of the battery LOIs into contracts, and whether the executed order book can ramp from about ₹350-400 crore a year toward the roughly ₹2,500 crore annual average that management implies.",
+  "nothing_new_because": null
+ }
+}

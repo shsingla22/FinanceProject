@@ -1,0 +1,669 @@
+{
+ "symbol": "RRKABEL",
+ "stamp": "9eb7001dd807a3071c7cf6a78cbd3d7e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:28",
+ "usage": {
+  "input": 84090,
+  "output": 10439,
+  "seconds": 81
+ },
+ "cost_usd": 0.54514,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11952.0,
+   "sales_prev_ttm_cr": 8223.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3284.0,
+   "sales_growth_latest_quarter": 0.5175600739371533,
+   "opm_pct": 9.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 295
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845382",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722058",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614515",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525481",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833066",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711849",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Resignation — resignation of a Senior Management Personnel.",
+    "doc_id": "106463421",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by GST department, Daman, Dadra and Nagar Haveli.",
+    "doc_id": "106466957",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Action(s) initiated or orders passed — Action(s) taken or orders passed by GST department, Vadodara.",
+    "doc_id": "106514644",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — R R Kabel Limited has submitted to the Exchange, the outcome of the Board Meeting for approval of Unaudited Standalone and Consolidated Financial results for the quarter and nine months ended 31 December 2025.",
+    "doc_id": "106514839",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Press release on the unaudited financial results for the quarter and nine months ended 31 December 2025.\".",
+    "doc_id": "106514845",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — the appointments of Senior Management Personnel.",
+    "doc_id": "106514885",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — the appointment of a Senior Management Personnel.",
+    "doc_id": "106548684",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Action(s) taken or orders passed — R R Kabel Limited has informed the Exchange relating to Orders received from the Income Tax Department.",
+    "doc_id": "106560678",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) taken or orders passed — Orders received from the Income Tax Department.",
+    "doc_id": "106566403",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) taken or orders passed — Orders received from the Income Tax Department.",
+    "doc_id": "106573291",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — an order received from the Income Tax Department.",
+    "doc_id": "106574665",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — appeals filed by the GST Department.",
+    "doc_id": "106577170",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated 13 April 2026 titled \"RR Kabel Expands FMEG Portfolio with New Kitchen Appliances and Enhanced Air Cooler Range\".",
+    "doc_id": "106587931",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — outcome of the Board Meeting held on 30 April 2026 for approval of Audited Standalone and Consolidated Financial Results for the quarter and financial year ended on 31 March 2026 and recommending the Final Dividend.",
+    "doc_id": "106605560",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated 30 April 2026, titled \"Press Release on the Audited Standalone and Consolidated Financial Results of the Company for the quarter and financial year ended 31 March 2026\".",
+    "doc_id": "106605569",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106648974",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) for the FY 2025-26 along with the Report on Reasonable Assurance undertaken on BRSR Core is enclosed.",
+    "doc_id": "106667598",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — R R Kabel Limited has submitted to the Exchange, the outcome of the Board Meeting for approval of Unaudited Standalone and Consolidated Financial Results for the quarter ended 30 June 2026.",
+    "doc_id": "106711831",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated 27 July 2026, titled \"Press Release on the Unaudited Standalone and Consolidated Financial Results for the quarter ended 30 June 2026\".",
+    "doc_id": "106711859",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106737248",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation — the resignation of a Senior Management Personnel.",
+    "doc_id": "106737316",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of a Show Cause-cum-Demand Notice from the GST Department under Regulation 30 of the SEBI Listing Regulations.",
+    "doc_id": "106761533",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production at the New Unit located at UT Dadra & Nagar Haveli and Daman & Diu.",
+    "doc_id": "106780981",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — the Board's approval for acquisition of the Business Undertaking of U M Cables Limited.",
+    "doc_id": "106792351",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release regarding the acquisition of U M Cables' Optical Fibre Cable Business.",
+    "doc_id": "106793972",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Acquisition — the execution of the Business Transfer Agreement for purchase and acquisition of the Business Undertaking of U M Cables Limited by the Company.",
+    "doc_id": "106794107",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — R R Kabel Limited has submitted the outcome of the Board Meeting for approval of Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended 30 September 2026 and other matters.",
+    "doc_id": "106833041",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release on the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended 30 September 2026\".",
+    "doc_id": "106833055",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Amendments to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106833165",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Acquisition — completion of the acquisition of the Business Undertaking from U M Cables Limited.",
+    "doc_id": "106838754",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "R R Kabel makes and sells electrical wires and cables, which were about 91% of Q2 FY27 revenue and 92% of H1 FY27 revenue. It also sells fast-moving electrical goods (FMEG: fans, lighting, switches, switchgear and appliances), which were about 8-9% of revenue. Wires were about 73% and cables about 27% of the wires and cables business in FY26. Exports were 32% of Q2 FY27 revenue, mainly to Europe and the Middle East; the domestic business runs through more than 6,000 dealers and distributors and over 1.5 lakh retail points. Q2 FY27 consolidated revenue was ₹3,284 crore, up 52% year on year, helped by higher copper prices; the operating EBITDA margin was 8.7%.",
+  "new": [
+   {
+    "name": "Optical fibre cable business acquired from U M Cables",
+    "kind": "acquisition",
+    "what": "The company bought U M Cables' business of making and selling optical fibre and related cables from Usha Martin's subsidiary, as a going concern, for about ₹77 crore. The acquisition closed on 31 October 2026. This takes the company into telecom/optical fibre cables, which it did not make before. Management says the plant was running at very low utilisation and will present a detailed business plan in about a quarter.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Business transfer agreement signed 25 September 2026; transfer completed at closing hours of 31 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 77,
+     "capex_cr": null,
+     "target": "So, I will not suggest to consider any bigger revenue or any bigger pie in my overall revenue, at least for this year. And for next year, of course, we will come with detailed guidelines, maybe next quarter.",
+     "market": null
+    },
+    "numbers_note": "₹77 crore is the purchase consideration, subject to post-closing adjustments, not revenue. An analyst cited a capacity of 80,000 fibre km a year; management did not confirm it.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The price paid (about ₹77 crore) is tiny against ₹11,952 crore of trailing sales. Management calls it 'very small capex' and tells investors not to count on any bigger share of revenue this year.",
+    "earnings_effect": "Not stated; management has given no margin or profit guidance for this business yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The agreed consideration is approximately INR 77 crores, subject to post-closing adjustments."
+     },
+     {
+      "doc": "F030",
+      "quote": "the Business Undertaking of UMCL has been transferred to the Company by way of slump sale, on a going concern basis, with effect from closing hours of 31 October 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "And since this plant was having very low capacity utilization, so we will improve our capacity utilization and improve revenue as immediate effect also."
+     }
+    ],
+    "watch": "There is no business plan, revenue figure or margin yet, and an analyst noted the deal came when optical fibre prices are at an all-time high."
+   },
+   {
+    "name": "Cable and B2B scale-up under the ₹1,200 crore capex",
+    "kind": "capacity",
+    "what": "The company is spending about ₹1,200 crore over FY26-FY28, about 80% of it on cable capacity. The aim is to shift its mix from consumer wires towards cables sold to projects, industry and power users, in India and abroad. Cable capacity was running above 90% utilisation, and new capacity is being added about every six months. Management expects cable volumes to grow about 25% a year against 11-12% for wires.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Project RRise three-year plan set in FY26; about ₹300 crore spent in FY26 and ₹550-650 crore planned for FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 27,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "my cable contribution can increase by 3% to 4% in overall business. Like if this is 27%, on normalized basis, by year-end it can become 31%.",
+     "market": "almost 65% business is contributed by cable segment (industry)"
+    },
+    "numbers_note": "The 27% is cables' share of wires and cables revenue in FY26, not of total company sales. The 25% is expected annual cable volume growth, not achieved growth.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Cables are already about 27% of the wires and cables business, which is about 91% of company sales, so roughly a quarter of total sales. Management guides this to about 31% of the business, which would be above 25% of total sales.",
+    "earnings_effect": "Margins differ by market. Management says domestic cable margins are 6-7% and should rise to 10-11% with scale, while export cable margins are already 11-12%. The cable push supports its wires and cables EBIT margin guidance of 9.5% for FY27 and about 10.5% for FY28.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "If you see overall, we had a capex plan of around in 1,200 crores, in which almost 80% is focused towards cable side of business."
+     },
+     {
+      "doc": "T3",
+      "quote": "If I can figure out like in wire our growth may remain around 11%-12%, while in cable we, since our base is small, we are expecting growth of 25% in terms of volumes."
+     },
+     {
+      "doc": "T1",
+      "quote": "If we further see, our wires were growing in double digits, while cables, we have seen a single digit growth."
+     }
+    ],
+    "watch": "Cable volume growth slowed to single digits in Q2 FY27, below wires, while every competitor is also adding cable capacity."
+   },
+   {
+    "name": "High-voltage cables up to 220 kV",
+    "kind": "technology",
+    "what": "Today the company can make cables up to 66 kV, and its presence in high-voltage cables is low. The new capex is meant to give it the ability to make cables up to 220 kV, the low end of extra-high voltage. Parts are due from mid- to end-FY27, with completion by FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Part of the FY26-FY28 capex plan; capability partly due in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will get completed by FY2028",
+     "market": null
+    },
+    "numbers_note": "The capex for high-voltage capability is inside the ₹1,200 crore plan and is not given separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target figure for high-voltage cables.",
+    "earnings_effect": "Not stated beyond management agreeing that the high-voltage share of revenue will rise.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Right now, we can make up to 66 KV of cable. With new capex plan, we'll be able to achieve capability to build up to 220 KV, which is like lower end of EHV or higher end of HV side of the cable with this capex plan of INR1,200 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "till now we are in LV cable more and HV cable side is still our presence is low, so we'll keep increasing our presence in HV cable side of the market."
+     }
+    ],
+    "watch": "High-voltage cables need approvals and project wins the company has not yet shown."
+   },
+   {
+    "name": "Silvassa Unit 3 wires and cables plant",
+    "kind": "capacity",
+    "what": "A new wires and cables plant at Silvassa started commercial production on 15 September 2026. It runs at 12,000 tonnes a year now and is planned to reach 18,000 tonnes a year by December 2026. Management describes this capacity as being for wires, where utilisation was only 65-70%.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 15 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the total capacity of 18,000 MT per annum is expected to be ready by December 2026",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is stated in tonnes but not in revenue, and the company's total capacity is not given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "The commercial production has commenced with the current operational capacity of 12,000 MT per annum, and the total capacity of 18,000 MT per annum is expected to be ready by December 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So in this quarter, we are expecting new capacities to be added in Silvassa, which will be on wire side of our business."
+     }
+    ],
+    "watch": "It adds to wire capacity that was already only 65-70% used."
+   },
+   {
+    "name": "Rajasthan land for a new capex phase",
+    "kind": "capacity",
+    "what": "The board approved ₹200 crore for land in Rajasthan as the first step of a new expansion plan for wires and cables. This sits on top of the current ₹1,200 crore plan. No detailed capex plan has been given yet; management expects to present one in one or two quarters.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval announced on the 29 October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹200 crore is for land only; part is expected to be paid in H2 FY27 and the rest in H1 FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, capacity or timeline are stated.",
+    "earnings_effect": "Not stated. Management says debt will rise somewhat to fund capex and working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Further, the board has approved an investment of INR 200 crores towards land acquisition in Rajasthan to support our future expansion plan."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, we have not come up with detailed capex plan."
+     }
+    ],
+    "watch": "It is land without a plan, and it adds to borrowings that are already rising."
+   },
+   {
+    "name": "United States export market",
+    "kind": "geography",
+    "what": "Management calls the US a very big opportunity for wires and cables, including power infrastructure and data centres. It already holds a few approvals and is onboarding a few customers, but says tariff uncertainty is holding things back.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed on the Q3 FY26 and Q1 FY27 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given for the US.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And already, we have a few approvals. We are in process to onboarding a few customers also."
+     }
+    ],
+    "watch": "US tariffs are unresolved, so the opportunity may not turn into sales."
+   },
+   {
+    "name": "Data-centre cable customers",
+    "kind": "customer_class",
+    "what": "The company has started getting a few orders from data centres, supplying its regular, conventional wires and cables. Management describes the segment as still mostly in an announcement phase, and its share of revenue as very small.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders mentioned on the Q1 FY27 call (July 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no figure, saying only that the share is very small.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Data center, still it is more on like announcement phase rather than execution."
+     },
+     {
+      "doc": "T2",
+      "quote": "And of course, we have started getting a few orders, and it is like continuous process."
+     }
+    ],
+    "watch": "The products are standard, so this is a new customer group rather than a product edge."
+   },
+   {
+    "name": "New kitchen appliances and air coolers in FMEG",
+    "kind": "product",
+    "what": "In April 2026 the company added new kitchen appliances and a wider air cooler range to its FMEG portfolio. Management says appliances, including new products, led FMEG growth in Q2 FY27. Appliances are about 10-11% of FMEG revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Press release dated 13 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are targeting growth of around 20% in FMEG business",
+     "market": null
+    },
+    "numbers_note": "The 10-11% share is appliances as a share of FMEG revenue, not of total sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FMEG revenue was ₹958.6 crore in FY26 and appliances are 10-11% of it, about ₹100 crore. That is under 1% of ₹11,952 crore of trailing sales.",
+    "earnings_effect": "FMEG as a whole is loss-making: the H1 FY27 loss margin was 2.2%, and management targets full-year breakeven in FY27.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "RR Kabel Expands FMEG Portfolio with New Kitchen Appliances and Enhanced Air Cooler Range"
+     },
+     {
+      "doc": "T1",
+      "quote": "Growth was seen across key categories, with appliances making a particularly strong contribution, including from new products."
+     },
+     {
+      "doc": "T2",
+      "quote": "So appliances are contributing almost 10% to 11% in our overall FMEG revenue, which comes generally from like geysers or coolers and small appliances."
+     }
+    ],
+    "watch": "These products sit in a segment that is still loss-making and too small to move company earnings."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-25",
+    "kind": "acquisition",
+    "with": "U M Cables Limited (a wholly owned subsidiary of Usha Martin Limited)",
+    "what": "Purchase of U M Cables' optical fibre cable business as a going concern, signed 25 September 2026 and completed at closing hours of 31 October 2026.",
+    "opens": "Optical fibre and related telecom cables, a product line the company did not have before.",
+    "value_cr": 77,
+    "doc": "F026",
+    "quote": "have executed a Business Transfer Agreement on 25 September 2026 for the purchase and acquisition of UMCL's Business Undertaking by R R Kabel Limited by way of a slump sale on a going concern basis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Copper and other metal prices are high. This lifts revenue, but it also raises working capital needs and interest costs; gross margin fell about 100 basis points in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With such a high raw material prices, interest cost seems to a normal way of business."
+   },
+   {
+    "condition": "A new competitor is entering from September 2026. Over the same period the company cut its FY27 volume growth guidance from 16-18% to about 14-15%, though management says the cut reflects volatility.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Earlier, we were expecting around 16%-18%, and we have just fine-tuned around 15% and looking to the various factors, what we have seen volatility also in terms of so many factors which impact."
+   },
+   {
+    "condition": "The India-EU trade deal is set to cut the EU tariff on wires and cables from about 3.7% to zero. About 40% of the company's exports go to the EU, and management expects the effect in about 12 months.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So if we talk about EU custom duty and everything, then the rate of tariff was around 3.7% in EU for wires and cable, which will become 0."
+   },
+   {
+    "condition": "Middle East disruption hit exports in March-April 2026; the Middle East is about 12% of company sales. Shipments normalised by May-June, though supply chain issues remain.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Further, we also saw shipment normalization and recovery for Middle East market in May and June."
+   },
+   {
+    "condition": "Demand is steadily shifting from unorganised to organised wire and cable makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "maybe 2% to 3% yearly the market is shifting from unorganized to organized."
+   }
+  ],
+  "summary": "R R Kabel is mainly a wires business (about 73% of wires and cables) with a small, loss-making FMEG arm. Its main change is a ₹1,200 crore capex plan, about 80% for cables, meant to tilt the mix towards cables sold to projects, industry and power users, and to add capability up to 220 kV high-voltage cables. Cables are already about a quarter of total sales and are guided to about 31% of the wires and cables business, but Q2 FY27 cable volume growth slowed to single digits and FY27 volume guidance was trimmed to about 14-15%. The only step into a truly new business is the ₹77 crore purchase of U M Cables' optical fibre cable business, completed on 31 October 2026. Management says not to expect meaningful revenue from it this year and has not yet given a plan. Smaller adjacent moves are first data-centre orders, early US approvals, new kitchen appliances in FMEG, the new Silvassa wire plant, and ₹200 crore of Rajasthan land for a future expansion with no plan yet. On earnings, management keeps its wires and cables EBIT margin guidance of 9.5% for FY27 and about 10.5% for FY28, helped by the cable mix. Against that, high metal prices are pushing up debt and interest costs, and the cable push has not yet shown in the latest quarter's volumes.",
+  "nothing_new_because": null
+ }
+}

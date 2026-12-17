@@ -1,0 +1,823 @@
+{
+ "symbol": "VIJAYA",
+ "stamp": "6f723f07962e8d392868f895295af61b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:35:27",
+ "usage": {
+  "input": 109188,
+  "output": 15451,
+  "seconds": 124
+ },
+ "cost_usd": 0.7457719999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 910.0,
+   "sales_prev_ttm_cr": 732.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 255.0,
+   "sales_growth_latest_quarter": 0.2623762376237624,
+   "opm_pct": 44.0,
+   "industry": "Healthcare Service Provider",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 438
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851333",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734558",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620009",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540075",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842919",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729913",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533712",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Vijaya Diagnostic Centre Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533718",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release on Q3 FY 2026 Results\".",
+    "doc_id": "106533733",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106533783",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106533790",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Resignation — Resignation of Mr Ramachandra Reddy S as Chief Financial Officer of the company w.e.f. February 13, 2026.",
+    "doc_id": "106533805",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mr Ankit Shah as Chief Financial Officer of the company w.e.f. February 13, 2026.",
+    "doc_id": "106533811",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Resignation — Resignation of Mr Hansraj Singh as Company Secretary & Compliance Officer of the company w.e.f. March 16, 2026.",
+    "doc_id": "106558477",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Vijaya Diagnostic Centre Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613393",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106613452",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613488",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release on Q-4 Financials\".",
+    "doc_id": "106613519",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Cessation — Cessation of Mr Satyanaryana Murthy Chavali and Mr Shekhar Prasad Singh as Non- Executive Independent Director of the company w.e.f. May 25, 2026.",
+    "doc_id": "106639295",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106639304",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106639316",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106639738",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Appointment — Appointment of Mr Mr. Satyanaryana Murthy Chavali and Mr. Dipinder Singh Sekhon as Non- Executive Independent Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106639748",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106639758",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Appointment — Appointment of Ms Naga Vasudha Tadepalli as Company Secretary & Compliance Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106652258",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106658607",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Resignation — Resignation of Mr Ankit Shah as Chief Financial Officer of the company w.e.f. July 24, 2026.",
+    "doc_id": "106658611",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106659069",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Resignation — Resignation of Mr Sai Siva Prasad as Other of the company w.e.f. August 08, 2026.",
+    "doc_id": "106659073",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 09, 2026.",
+    "doc_id": "106692563",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of Mr. Narasimha Raju K.A. as Chief Financial Officer of the company w.e.f. July 09, 2026.",
+    "doc_id": "106692571",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Vijaya Diagnostic Centre Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729820",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106729840",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release on Un-audited results for Quarter ended June 30, 2026\".",
+    "doc_id": "106729911",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Audit Committee and Independent Director Report certifying the distribution of proceeds regarding fractional entitlements pursuant to scheme of Amalagamation '.",
+    "doc_id": "106730579",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Information pertaining to AGM, cut-off date for remote e-voting and e-voting at AGM'.",
+    "doc_id": "106749424",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Cessation — Cessation of Dr. Manjula Anagani as Non- Executive Independent Director of the company w.e.f. August 21, 2026.",
+    "doc_id": "106752905",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106752910",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106752911",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Weblink Letter To Shareholders - As Per Regulation 36(1)(B) OfSEBI (Listing Obligations And Disclosure Requirements) Regulations,2015'.",
+    "doc_id": "106757631",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106757730",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation — Resignation of Mrs. Naga Vasudha Tadepalli as Company Secretary & Compliance Officer of the company w.e.f. August 26, 2026.",
+    "doc_id": "106757739",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106766515",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Mr Venkata Naresh Yallapragada as Other of the company w.e.f. September 02, 2026.",
+    "doc_id": "106766528",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 11, 2026. (Approval for execution of Business Transfer Agreement (\"BTA\") for 100% acquisition of integrated diagnostic business undertaking of Arya Wellness Centre, Guwahati, Assam on a slump sale basis subject to the fulfilment of Conditions Precedent (CPs) and other terms and conditions as set out in the BTA.",
+    "doc_id": "106779326",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"100% acquisition of integrated diagnostic business undertaking of Arya Wellness Centre, Guwahati, Assam.\".",
+    "doc_id": "106779370",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates - Investor Presentation - 100% Acquisition of integrated diagnostic business undertaking of Arya Wellness Centre, Guwahati, Asssam.",
+    "doc_id": "106779377",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Vijaya Diagnostic Centre Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842824",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Mr Rahul Jain as Company Secretary & Compliance Officer of the company w.e.f. November 03, 2026.",
+    "doc_id": "106842881",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release on Q2 FY2027 Results\".",
+    "doc_id": "106842905",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Completion of Acquisition of the Integrated Diagnostic Business of Arya Wellness Centre, Guwahati, Assam'.",
+    "doc_id": "106871903",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Allotment of Securities'.",
+    "doc_id": "106875093",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Share Transfer Agent ('RTA') of the Company'.",
+    "doc_id": "106881540",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vijaya Diagnostic Centre runs a chain of 168 diagnostic centres (51 large 'hubs' and 117 smaller 'spokes') that offer both pathology (lab tests) and radiology (scans), and it sells mainly to walk-in patients rather than through hospitals and other labs: B2C was 92% of revenue in Q2 FY27. Pathology was about 63% and radiology about 37% of Q2 FY27 revenue. By geography, Hyderabad was 67% of sales, the rest of Andhra Pradesh and Telangana 20%, Pune 5%, West Bengal 5% and other places (Bengaluru, Kalaburagi, Gurugram) 3%. Wellness and preventive health packages were 14.5% of revenue. Q2 FY27 revenue was about ₹255 crore, up 26.7%, at a 44.1% EBITDA margin.",
+  "new": [
+   {
+    "name": "Entry into the North-East through the Arya Wellness Centre acquisition (Guwahati, Assam)",
+    "kind": "acquisition",
+    "what": "Vijaya agreed to buy the integrated diagnostic business of Arya Wellness Centre in Guwahati on a slump-sale basis. The deal was approved in September 2026 and completed on 26 November 2026. The target is a B2C pathology and radiology centre with revenue of more than ₹25 crore. It is the company's seventh state and its first step into the North-East, which management describes as a platform for further hubs and spokes in that region.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "BTA approved 11 September 2026; acquisition completed 26 November 2026",
+    "numbers": {
+     "revenue_cr": 25,
+     "revenue_period": "current annual top line, stated as 'more than INR 25 crore'",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By next quarter, we will be able to give you more details about this transaction, what will be the potential, what will be the strategy for it.",
+     "market": null
+    },
+    "numbers_note": "The purchase price was ₹46.2 crore, stated as 8-9x FY26 adjusted (Ind AS) EBITDA (P1). Revenue is given only as 'more than ₹25 crore'. P1 expected operations to start under Vijaya from 1 January 2027, but closing actually happened earlier, on 26 November 2026 (F045).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "More than ₹25 crore of revenue is about 2.7% of the ₹910 crore trailing sales. Management has given no growth target for the region yet.",
+    "earnings_effect": "Management says the business earns somewhat above 20% EBITDA on a pre-Ind AS basis. That is below the company's roughly 43-44% reported margin, so in the near term it slightly dilutes margin. Management intends to add spokes around the hub to improve cluster margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is a good quality asset that we propose to acquire with top line of more than INR 25 crore and fully focused on B2C, just like Vijaya, and again doing high-end work across pathology and radiology."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is currently doing close to above 20% EBITDA, and that too, it is pre-Ind AS EBITDA that I am talking is, they are doing almost close to more than 20%."
+     },
+     {
+      "doc": "F045",
+      "quote": "we are pleased to inform that we have successfully acquired the Integrated Diagnostic Business of Arya Wellness Centre, Guwahati, Assam, upon fulfilment of the Conditions Precedent specified in the Business Transfer Agreement"
+     }
+    ],
+    "watch": "This is a single centre in a market far from Vijaya's base, and the plan to expand across the North-East has not yet been set out."
+   },
+   {
+    "name": "Bengaluru / Karnataka cluster, including the JP Nagar flagship hub",
+    "kind": "geography",
+    "what": "Vijaya entered Bengaluru in 2025 with hubs at HSR Layout and Yelahanka. Management says both broke even in their first year. In July 2026 it opened a flagship hub at JP Nagar with a digital PET-CT, a wide-bore 3T MRI and a central lab for the city, at a capex of about ₹30 crore. It plans 3 more hubs in FY27 to reach 6 in Karnataka, and management names Karnataka its next core geography.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025 (first two Bengaluru hubs); flagship JP Nagar hub in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Planning to add 3 hubs in FY27 to take our overall hub network to 6 hubs in Karnataka",
+     "market": "Management says there is no large integrated diagnostic player in Bengaluru, only locality-specific chains with 5 to 6 centres."
+    },
+    "numbers_note": "Bengaluru revenue is not given separately. It sits inside 'others', which was 3% of Q2 FY27 revenue. The ₹30 crore capex is for the JP Nagar hub only.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Six planned hubs, at the ₹12-15 crore mature-hub revenue management cited for new hubs (T3, said in the Pune context), would give about ₹72-90 crore, or 8-10% of today's ₹910 crore. Today the cluster is under 3% of sales.",
+    "earnings_effect": "Management says the Bengaluru hubs broke even within a year and that new hubs are not dragging margins much. The flagship hub is capital-heavy (₹30 crore).",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Both of them exceeded our expectations, broke even in the first year itself."
+     },
+     {
+      "doc": "T2",
+      "quote": "So for this centre, the estimated capex was approximately INR30 crores of what we incurred in the current quarter."
+     },
+     {
+      "doc": "P1",
+      "quote": "Planning to add 3 hubs in FY27 to take our overall hub network to 6 hubs in Karnataka"
+     }
+    ],
+    "watch": "The flagship hub has only just opened, and it is unproven whether a dense Hyderabad-style network can be built in Bengaluru's fragmented, traffic-bound market."
+   },
+   {
+    "name": "West Bengal (Kolkata and Tier-2 towns) cluster",
+    "kind": "geography",
+    "what": "Vijaya opened its first Kolkata centre in 2023. It added five hubs in FY26, including Tier-2 towns such as Krishnanagar and Diamond Harbour, and now has 12 centres (7 hubs and 5 spokes). The state's share of revenue rose from 3% in Q3 FY26 to 5% in Q2 FY27, and management says the newer hubs broke even faster than planned.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2023, with the main build-out in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Planning to add 1 Hub in the next 12 months to take our overall network to 8 in East India",
+     "market": null
+    },
+    "numbers_note": "The 5% share is for Q2 FY27, against 4% in Q1 FY27 and 3% in Q3 FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The cluster is already 5% of sales and its share rose by 2 percentage points in three quarters as 2025-26 hubs matured. Further hubs and spokes are planned.",
+    "earnings_effect": "Management says the newer hubs broke even within about 3 quarters, against a 1-year guide, and that the 10 hubs added last year caused little margin drag.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continue to see encouraging momentum in West Bengal as our newest centers gradually mature and brand awareness also strengthens."
+     },
+     {
+      "doc": "T1",
+      "quote": "Kolkata, put together, there are 12 centers, seven hubs and five spokes."
+     },
+     {
+      "doc": "T4",
+      "quote": "I'm very pleased to share that 2 hubs launched in Q1 FY '26 in West Bengal, Krishnanagar and Barasat have achieved breakeven within just 3 quarters, ahead of the expected 1-year timeline."
+     }
+    ],
+    "watch": "Management itself cautioned that fast break-evens may not repeat in every new hub."
+   },
+   {
+    "name": "Pune rebuild: new hubs, relocations and a central lab after the PH acquisition",
+    "kind": "capacity",
+    "what": "Pune came with the 2023 acquisition of PH Diagnostics, which grew slowly at first. Vijaya has since added hubs at Ambegaon and Kalyani Nagar and is now relocating two congested hubs to larger premises. It is building a new Market Yard hub with a central lab for the whole Pune network (₹18-20 crore) and buying a building near Mayur Colony (₹19 crore). Growth has recovered to about 15.5% year on year, and PH margins are now above 35%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Acquisition in 2023; new hubs in FY25-26; relocation and central lab planned for FY27-FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": 15.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 39,
+     "target": "we are very confident that in next three to five years, we'll be easily doubling up our revenue from where we are now.",
+     "market": null
+    },
+    "numbers_note": "The ₹39 crore capex adds ₹20 crore (top of the ₹18-20 crore Market Yard range) to ₹19 crore for the Mayur Colony building. The 5% share and 15.5% growth are for Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Pune is 5% of sales today. Doubling its revenue in 3-5 years, roughly in line with company growth of 15% or more, would keep it around 5-6% of sales.",
+    "earnings_effect": "Management says PH now earns above a 35% margin, still below the group's 44%. Owning two premises adds capex but avoids redevelopment risk on leases.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Third, in Pune, as explained, the estimated CAPEX for new hub center at Market Yard, which is in close proximity to the existing Satara Road center, will be approximately INR 18 crore-INR 20 crore, along with central laboratory to serve the entire Pune network."
+     },
+     {
+      "doc": "T3",
+      "quote": "we are very confident that in next three to five years, we'll be easily doubling up our revenue from where we are now."
+     },
+     {
+      "doc": "T1",
+      "quote": "Above 35% margin it is delivering now."
+     }
+    ],
+    "watch": "Pune's share of sales has stayed flat at about 5-6% since the acquisition, and management has missed its earlier Pune guidance once before."
+   },
+   {
+    "name": "Wellness and preventive health packages, including premium whole-body imaging",
+    "kind": "product",
+    "what": "Wellness packages for walk-in customers and corporates have grown from about 8% of revenue before COVID to 14.5% now. They grew 27.1% year on year in Q2 FY27. The company is adding premium packages with cardiac CT angiography, MRI brain screening and whole-body imaging, plus AI 'smart reports', and is seeing demand in Tier-2 towns.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Long-standing; share rose from about 8% pre-COVID to about 15% now",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 14.5,
+     "growth_pct": 27.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the percentage of revenue mix, the 14%-15% might not change materially in the next couple of years, but it will continue to grow comfortably more than 20%",
+     "market": null
+    },
+    "numbers_note": "Share and growth are for Q2 FY27 (P1). In February 2026 (T4) the MD said the share could grow north of 20%. In November 2026 (T1) the CFO said the share will likely stay at 14-15%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already 14.5% of sales and growing at about the company's own rate. The latest guidance (T1) is for the share to stay at 14-15%.",
+    "earnings_effect": "Packages are sold at a slight discount, at most about 20% off MRP. They raise revenue per patient but lower revenue per test. No separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Wellness, overall in the company level, the wellness share in the company is 14.5%, and it has been growing consistently at double-digit each quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "It could definitely grow north of 20%."
+     }
+    ],
+    "watch": "Corporate wellness is price-sensitive and sees churn through aggregators, and management has scaled back its share ambition from 'north of 20%' to stable at 14-15%."
+   },
+   {
+    "name": "High-end radiology: cardiac CT, PET-CT, 3T MRI and a third Hyderabad flagship",
+    "kind": "technology",
+    "what": "Vijaya is upgrading and adding high-end scanners: 160-slice cardiac CTs (two upgraded in the year), a digital PET-CT and a wide-bore 3T MRI in Bengaluru, and second MRIs in busy Tier-2 centres. It has signed a lease for a third flagship centre in western Hyderabad, expected to open in 6-8 months. Management attributes about 4-5 points of this year's growth to a richer test mix toward advanced scans.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; the JP Nagar flagship opened July 2026 and the Hyderabad flagship lease was signed by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will be coming up with the third flagship center in the next six to eight months in Hyderabad.",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for advanced radiology. Total radiology is about 37% of revenue, and management expects that mix not to change materially.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the 4-5% mix contribution to growth and the steady 37% radiology share. Advanced radiology's own share is not stated.",
+    "earnings_effect": "These are higher-realization tests that raise revenue per test (₹513 in Q2 FY27 against ₹474 a year earlier). They need sizeable equipment capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I can estimate that will be in the range of like 4%-5% will be on account of the favorable change in the test mix."
+     },
+     {
+      "doc": "T1",
+      "quote": "Because we have seen there is a movement even in radiology from basic radiology modalities to high-end radiology modalities like CT, including like CT angio cases, etc."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, this year in one of our existing hub centers, we upgraded it to a 160-slice CT."
+     }
+    ],
+    "watch": "The mix benefit could fade as new hubs add lower-priced pathology volume and as large equipment outlays rise."
+   },
+   {
+    "name": "Genomics testing",
+    "kind": "product",
+    "what": "Vijaya has started genomic testing as a specialised lab service. It will be run from a central lab in Hyderabad and grown through walk-in customers. Management calls it a long-term play.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY27 plan announced May 2026; described as started",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Genomics is a long-term play. I don't think we'll see any significant revenue coming in the next years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says it expects no significant revenue in the coming years.",
+    "earnings_effect": "Management says the aim is to make it profitable over the years. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we've started Genomics and we will slowly grow it through the same medium of walk-ins, B2C and then add panels as what is required as per the market needs."
+     },
+     {
+      "doc": "T3",
+      "quote": "Genomics is a long-term play. I don't think we'll see any significant revenue coming in the next years."
+     }
+    ],
+    "watch": "This is a small, competitive niche with no revenue disclosed."
+   },
+   {
+    "name": "Automated central lab at Panjagutta, Hyderabad",
+    "kind": "capacity",
+    "what": "Vijaya is building a fully automated reference laboratory with a track system at Panjagutta, Hyderabad, at a capex of about ₹20 crore. It is expected to start in the next few months and is meant to improve turnaround times and productivity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced FY26; operational 'in the next few months' as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is internal capacity for existing testing. No revenue is attached to it.",
+    "earnings_effect": "Management expects it to enhance turnaround times and operational productivity. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "First, our new Panjagutta central laboratory with automated track system is getting operationalized in the next few months. The CAPEX for the same is estimated to be approximately INR 20 crore."
+     }
+    ],
+    "watch": "There is execution risk in the switch-over; the company had a hiccup on an earlier software (LIMS) rollout."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-11",
+    "kind": "acquisition",
+    "with": "NEMRIL HRPL JV (seller of Arya Wellness Centre, Guwahati)",
+    "what": "100% acquisition of the integrated diagnostic business of Arya Wellness Centre on a slump-sale basis, completed 26 November 2026",
+    "opens": "Entry into Assam and the North-East, the company's seventh state",
+    "value_cr": 46.2,
+    "doc": "F040",
+    "quote": "the execution of the Business Transfer Agreement (BTA) for the 100% acquisition of the integrated diagnostic business undertaking of Arya Wellness Centre, Guwahati, Assam on a slump sale basis"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Medinova Diagnostic Services Limited",
+    "what": "Amalgamation of the Kolkata subsidiary Medinova into the company. The proceeds of fractional entitlements were distributed in August 2026.",
+    "opens": "Nothing new; it simplifies the structure and gives minor back-end cost synergies",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In terms of cost, but not significant because Medinova is having only one single center, right?"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A revision in CGHS (government health scheme) tariffs added about 3% to revenue growth and about 2% to the quarter's margin. The hike took effect around October-November of last year, so this benefit laps from now on.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "approximately 3% growth would be attributable to the benefit from the CGHS tariff hike happened sometime in the last year, October, November, during that period the hike happened."
+   },
+   {
+    "condition": "Rising awareness of preventive health, including in Tier-2 and Tier-3 towns, is driving demand for wellness packages.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Adoption of wellness testing is scaling across markets, with Tier 2 and Tier 3 cities emerging as key growth drivers"
+   },
+   {
+    "condition": "Doctors and patients are asking for more advanced scans and tests, which favours large integrated players.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we are seeing a shift in terms of even whether it is radiology or pathology, but doctors or hospital patients asking us for more advanced procedures."
+   },
+   {
+    "condition": "Business is gradually shifting from unorganised local labs to organised chains in Vijaya's markets.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Also, we continue to gain market share from the unorganized players."
+   },
+   {
+    "condition": "Large pathology chains are starting to pilot radiology, which could eventually compete with Vijaya's integrated model.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "these players, we also heard that they're starting up with advance and basic radiology. But I think that they're at a very initial stage where they're doing a pilot in their home geographies."
+   }
+  ],
+  "summary": "Vijaya's core business is unchanged: an integrated, walk-in-focused pathology and radiology chain that still earns about two-thirds of its revenue in Hyderabad. The clearest new item is the acquisition of Arya Wellness Centre in Guwahati, completed 26 November 2026 for ₹46.2 crore. It brings a business with more than ₹25 crore of revenue (about 3% of the ₹910 crore trailing sales) at a roughly 20% pre-Ind AS EBITDA margin, which is below the group's 44%. The bigger growth story is the newer metro clusters. West Bengal has already reached 5% of sales and is scaling. Bengaluru, with a ₹30 crore flagship hub and plans for 6 hubs in Karnataka, is still under 3% of sales but could reach roughly 5-10% if its hubs mature at the ₹12-15 crore per hub management cites. Pune (5%) is being rebuilt with a central lab and relocated hubs. Wellness (14.5% of sales, growing about 27%) and high-end radiology are lifting revenue per test, while genomics is too small to matter. Management guides at least 20% revenue growth and a margin of 42% or more for FY27, and about 15% growth over 3-5 years. Its FY27 hub plan has moved from 4-5 hubs (May) to 9 (August) to 8 by Q1 FY28 (November). Still unproven: whether new clusters reach Hyderabad-like density and margins, how much growth fades once the CGHS tariff benefit laps, and the North-East strategy beyond one centre.",
+  "nothing_new_because": null
+ }
+}

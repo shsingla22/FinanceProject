@@ -1,0 +1,1224 @@
+{
+ "symbol": "VARROC",
+ "stamp": "7db2f99e463fd6bdbbc042d212549062",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:33",
+ "usage": {
+  "input": 151220,
+  "output": 14808,
+  "seconds": 115
+ },
+ "cost_usd": 0.90104,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10238.0,
+   "sales_prev_ttm_cr": 8409.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2948.0,
+   "sales_growth_latest_quarter": 0.3357498867240598,
+   "opm_pct": 9.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 521
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852749",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752868",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739098",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652512",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527520",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844198",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729537",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106434499",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates-Information about Step down subsidiary",
+    "doc_id": "106434511",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439268",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106439285",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106439317",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106439328",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106439366",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Related Party Transactions HYE 30.09.2025",
+    "doc_id": "106439382",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Varroc Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439479",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release\".",
+    "doc_id": "106439636",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440472",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates-Redemption of Commercial Papers",
+    "doc_id": "106450884",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Varroc Engineering Wins Strategic High Voltage Electronics Contract for E-Powertrain Components with Electric Vehicle OEM\".",
+    "doc_id": "106452880",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates-Certificate /Confirmation regarding timely payment of interest on listed debt securities by Varroc Engineering Limited",
+    "doc_id": "106461830",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Varroc Engineering Limited Details of interest / principal payment obligations for Q4 of FY 2025-26'.",
+    "doc_id": "106461834",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Machine Readable / legible copy of Financial Results '.",
+    "doc_id": "106462025",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Varroc Engineering Limited - Confirmation of payment of interest/ principal obligations for Non-Convertible Securities '.",
+    "doc_id": "106485785",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Submission of details of appointment of Compliance Officer and ShareTransfer Agent'.",
+    "doc_id": "106485790",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — ' Disclosure under Regulation 54(2) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )'.",
+    "doc_id": "106485799",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486179",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Certificate for the Quarter ended December 31, 2025, pursuant toChapter XVII of the Master Circular Listing of Commercial Paper ( CP )'.",
+    "doc_id": "106487656",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106499143",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue - Upcoming Board Meeting on Febryary 5, 2026 for UFR Q3 FY 2025-26",
+    "doc_id": "106500489",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Redemption of Commercial Papers",
+    "doc_id": "106508084",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Issue of Securities — issuance, allotment of Commercial Paper amounting to Rs. 50 Crores",
+    "doc_id": "106509843",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Listing of Commercial Papers 50 cr and Record date for the redemption",
+    "doc_id": "106511471",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Varroc Engineering Wins Strategic Contract for AC-Bi-Directional Wall Charger with Leading Global Electric Vehicle OEM\".",
+    "doc_id": "106517772",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521444",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Varroc Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521487",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 05, 2026.",
+    "doc_id": "106521510",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106521566",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"result\".",
+    "doc_id": "106522467",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — ' Disclosure and Submission of information pursuant to Regulation 54 (Asset Cover) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) for the Quarter ended December 31, 2025 '.",
+    "doc_id": "106523116",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts, Press Release already submitted",
+    "doc_id": "106523133",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates-Asset Cover Certificate",
+    "doc_id": "106523144",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company- Reduction in claim amount",
+    "doc_id": "106529754",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue-Redemption of Commercial Papers 50 Cr",
+    "doc_id": "106546546",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue-Full Redemption of NCDs_Excercise of Call option 250 crs",
+    "doc_id": "106551355",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue Full Redemption of NCDs_Excercise of Call option 250 crs",
+    "doc_id": "106551357",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — General Updates - ESG Rating received",
+    "doc_id": "106552859",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Varroc Engineering Launches Eureka Challenge 3.0 to Foster Next-Gen Engineering Innovation\".",
+    "doc_id": "106562043",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106562355",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Resignation — Resignation of Mr Mr. Fritz Abraham, Chief Technology Officer & SMP as Other of the company w.e.f. March 27, 2026.",
+    "doc_id": "106570438",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'details of appointment of Compliance Officer and Share Transfer Agent'.",
+    "doc_id": "106577188",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Disclosure under Regulation 54(2) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) for March 2026 Quarter'.",
+    "doc_id": "106577204",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Half Yearly reporting as per Chapter VIII of the SEBI Master Circular dated August 10, 2021 (updated as on July 7, 2023)'.",
+    "doc_id": "106577207",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106583451",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Varroc Appoints Avijit Roy as Group Chief Human Resources Officer\".",
+    "doc_id": "106583540",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Varroc Reaffirms Commitment to Kham River Restoration and Sustainability on World Earth Day\".",
+    "doc_id": "106596406",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Intimation regarding Board Meeting scheduled to be held on Wednesday, May 27, 2026, inter alia, to i. Consider and approve Audited Financial Results (Standalone and Consolidated) of the Company for the Quarter and Financial year ended on March 31, 2026. ii. Recommend Final Dividend, if any, on the Equity Shares of the Company for the Financial Year 2025-26iii. Consider raising of Funds by way of I",
+    "doc_id": "106627778",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Varroc Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643377",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.",
+    "doc_id": "106643416",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Varroc Revenue grows in double-digit YoY andreports highest ever order win\".",
+    "doc_id": "106643561",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'tatement of Impact of Audit Qualification (Qualified opinion) on Audited Standalone Financial Results and Audited Consolidated Financial Results.'.",
+    "doc_id": "106643607",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106643816",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Intimation of Notice to Equity Shareholders regarding transfer of unpaid or unclaimed dividend along with corresponding shares to the Investor Education and Protection Fund ( IEPF )'.",
+    "doc_id": "106648373",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Agreements — Strategic Cooperation arrangement",
+    "doc_id": "106653331",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Varroc Strengthens Its Digital Cockpit Capabilities Through Strategic Partnership with TOLYY for Localization and Global Supply \".",
+    "doc_id": "106653337",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"Varroc Engineering Wins ET AutoTech Award 2026for Innovation in In-Cabin Infotainment & Connected Technology\".",
+    "doc_id": "106671898",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Disclosures received under Regulation 7(2) read with Regulation 6(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106681045",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Submission of details of appointment of Compliance Officer and Share Transfer Agent'.",
+    "doc_id": "106683056",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Agreements — Agreements",
+    "doc_id": "106690483",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106690497",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106706232",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Intimation of Listing and Record Date Commercial Papers'.",
+    "doc_id": "106708029",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Business Responsibility and Sustainability Report",
+    "doc_id": "106714572",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Letter containing the web-link and path to access the Annual Report of the Company pursuant to Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( Listing Regulations )",
+    "doc_id": "106714578",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — NOTICE OF ANNUAL GENERAL MEETING & ANNUAL REPORT FY 2025-26",
+    "doc_id": "106714609",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Mr. Eric Hamon as the Chief Technical Officer ( CTO ) of the Company, designated as Senior Management Personnel ( SMP ), with effect from August 3, 2026.",
+    "doc_id": "106721845",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Varroc Appoints Eric Hamon as Chief Technical Officer\".",
+    "doc_id": "106721850",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Varroc Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728791",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Results",
+    "doc_id": "106728839",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Varroc Engineering Revenue shows strong growth of 30% YoY and Highest ever PBT before exceptional items and JV post divestment\".",
+    "doc_id": "106730371",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \" VIT Pune Team Wins Varroc Engineering s Eureka Challenge 3.0 with AI-Powered CAD Innovation \".",
+    "doc_id": "106750777",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — AGM Recording",
+    "doc_id": "106752192",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue-Redemption of Commercial Papers",
+    "doc_id": "106752250",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — AGM Transcript",
+    "doc_id": "106752868",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106760494",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — change in name of Promoter Trusts",
+    "doc_id": "106791190",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Varroc Engineering Limited has informed the Exchange abou tIntimation of Listing and Record Date Commercial Papers",
+    "doc_id": "106796420",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding closure of manufacturing operations of Varroc Italy S.p.A. (in Italy)",
+    "doc_id": "106803802",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805945",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — Certificate for the Quarter ended September 30, 2026, pursuant to Chapter XVII of the Master Circular Listing of Commercial Paper ( CP )",
+    "doc_id": "106805948",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) taken or orders passed — Reg 30 update",
+    "doc_id": "106817601",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106820244",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Varroc and Forsee Power to Form Joint Venture to Scale EV Battery Solutions in India\".",
+    "doc_id": "106820259",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106828822",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Varroc Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844029",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Varroc Engineering Revenue shows strong growth \".",
+    "doc_id": "106844233",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Utilisation of Funds — Utilisation of Funds",
+    "doc_id": "106844251",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Letter to shareholders for IEPF'.",
+    "doc_id": "106875441",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Disclosure of material issue — Varroc Engineering Limited has informed regarding Disclosure of material issue-amendment to Agreement-Acquisition Forsee",
+    "doc_id": "106878123",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates- Deal Closure-Forsee Acquisition",
+    "doc_id": "106879069",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Varroc Wins Prestigious Awards for Innovation in Rare-Earth-Free EV Motor Technology\".",
+    "doc_id": "106880144",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Varroc Engineering is an auto-component maker. It sells body parts, ICE powertrain parts, lighting, aftermarket products, electric-vehicle (e-mobility) powertrain parts, HMI/connectivity products and, overseas, forgings and electronics, mostly to vehicle makers. In H1 FY27 the product mix was body parts 34.0%, ICE powertrain 22.9%, lighting 16.4%, aftermarket 9.2%, e-mobility 8.6%, HMI connectivity 3.7%, overseas forging 2.9% and Romania electronics 2.2%. Two- and three-wheelers made up 75% of sales, India 87% and Bajaj 46%. Sales for the four quarters to September 2026 were ₹10,238 crore, up from ₹8,409 crore. Products supplied to EV models made up about 19% of Q2 FY27 revenue.",
+  "new": [
+   {
+    "name": "E-mobility powertrain for electric 2W/3W (motors, motor controllers, chargers, DC-DC converters)",
+    "kind": "product",
+    "what": "Varroc designs and makes traction motors, controllers and related electronics for electric two- and three-wheelers in India. Bajaj is today the only customer for this segment. A first non-Bajaj customer was due to start supply but has been delayed by a late-stage issue at vehicle integration. The segment is growing quickly with EV adoption, and products supplied to EV models across all of Varroc's product lines reached about 19% of revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Localized production of 2W/3W EV components in India began in 2022 (AGM statement).",
+    "numbers": {
+     "revenue_cr": 277.3,
+     "revenue_period": "Q2 FY27 (₹194.1 crore in Q1 FY27)",
+     "share_of_sales_pct": 8.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Currently, e-mobility contributes about 7.8% of our revenues. We expect this segment to grow significantly, potentially exceeding 40% growth rates (AGM, August 2026)",
+     "market": null
+    },
+    "numbers_note": "The 8.6% share is the H1 FY27 product-mix figure. The 130% year-on-year growth stated in T1 is for EV-related revenue across all products, not for the e-mobility segment alone. The FY27 capex of ₹500-550 crore is largely directed at EV and electronics capacity but is not split out by segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Q2 FY27 revenue of ₹277.3 crore annualises to about ₹1,109 crore, roughly 11% of the trailing ₹10,238 crore sales. Management expects growth above 40% a year, well ahead of the company's stated 20-25% overall growth ambition.",
+    "earnings_effect": "Management says e-mobility is comparable to other products at the PBT level. The larger EV mix has a small dilutive effect on gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our emobility solutions business itself recorded revenue of approximately INR2,773 million in quarter two of FY 2027, compared with INR1,941 million in quarter one of FY 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue from products supplied to EV models reached approximately 19% of our quarter two FY 2027 consolidated revenue, compared with approximately 16% in quarter one of FY 2027, and EV-related revenue grew by a significant 130% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think what we have always maintained is that at a PBT level, our e-mobility components are comparable to, let's say, anything else that we do"
+     }
+    ],
+    "watch": "The segment depends on a single customer (Bajaj), and the first non-Bajaj supply start has already slipped."
+   },
+   {
+    "name": "Battery packs and BMS via Forsee Power India acquisition",
+    "kind": "acquisition",
+    "what": "Varroc has bought a 45% controlling stake, plus optionally convertible preference shares, in Forsee Power India, which makes battery packs and battery management systems. The deal closed on 4 December 2026. Varroc appoints the CEO and CFO, holds the casting vote on the board, and will consolidate Forsee as a subsidiary. Battery packs complete Varroc's 2W/3W EV powertrain offer, which already includes motor, controller, inverter, BMS and chargers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 16 October 2026; definitive agreements signed 26 October 2026; completed 4 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are definitely looking at significant growth in the next two years, which will be definitely over INR1,000 crores over the next few years.",
+     "market": "anywhere between 35,000 50,000 bucks a pack for a two-wheeler, and double that number maybe for a three-wheeler, multiplied by EV penetration (T1)"
+    },
+    "numbers_note": "Consideration is €4.5m upfront plus up to €2.0m contingent on milestones. No euro conversion rate is given in the documents, so it is not converted to rupees. The ₹18 crore current revenue was cited by an analyst on the call, not by the company.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's target of over ₹1,000 crore within a few years equals about 10% of today's ₹10,238 crore sales. Against the larger company expected by then (over ₹10,500 crore in FY27, growing about 20%), it would likely be 5-10%.",
+    "earnings_effect": "Management says battery-pack margins are lower than on other EV powertrain components, though absolute profit is meaningful. It declined to give break-even or margin guidance until the deal completes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It provides Varroc with access to an operating battery pack platform and know-how, adding battery packs and battery management system to our existing lighting, electronics, and the electrical portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are definitely looking at significant growth in the next two years, which will be definitely over INR1,000 crores over the next few years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, a heavy product like battery pack cannot match with, okay, other EV powertrain components on margin, but still as a quantum, the profits are not that small on a big value product like the battery pack."
+     }
+    ],
+    "watch": "Forsee's revenue today is very small, so the ₹1,000 crore ambition rests entirely on winning OEM battery-pack business that has not yet been announced."
+   },
+   {
+    "name": "Romania electronics: high-voltage EV electronics and wall chargers for global OEMs",
+    "kind": "business_line",
+    "what": "The Romanian plant, formerly a captive supplier to lighting, now does contract and joint-development manufacturing of passenger-vehicle electronics. Products include inverter PCBAs, power electronics units and AC bi-directional wall chargers, for global EV OEMs. New programmes began production in Q1 FY27, and the business has been reported as a separate line since then. Revenue rose from ₹46.9 crore in Q1 to ₹73.4 crore in Q2 FY27, though Q2 includes one-off design income.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Major orders won in FY26 (HV electronics November 2025, wall charger February 2026); programmes started production in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 73.4,
+     "revenue_period": "Q2 FY27 (₹46.9 crore in Q1 FY27)",
+     "share_of_sales_pct": 2.2,
+     "growth_pct": 56.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Romania electronics business has a potential to generate revenues of INR2,500 crores to INR3,000 crores (by FY31)",
+     "market": null
+    },
+    "numbers_note": "The 56.5% is quarter-on-quarter growth calculated from the stated ₹469 million and ₹734 million. The 2.2% share is for H1 FY27. FY27 overseas capex is stated at over ₹200 crore for all overseas operations, not for Romania alone. The FY26 overseas order intake was about ₹1,400 crore across Romania and Thailand.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY31 target of ₹2,500-3,000 crore is 12.5-15% of the ₹20,000 crore FY31 company aspiration. Three years out, partway along that ramp from about ₹294 crore annualised today, a share of 5-10% is more consistent with the stated plan.",
+    "earnings_effect": "The business is loss-making today. The target is EBITDA break-even by the end of FY27, with improvement from Q4, and a 10% PBT target for overseas in 3-4 years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Within this, the Romania electronics business has a potential to generate revenues of INR2,500 crores to INR3,000 crores while the two-wheeler and the four-wheeler overseas lighting businesses can contribute around INR1,000 crores to INR1,200 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Romania business, the internal target is to take it to EBITDA break-even by year-end, and that target remains."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, like how I explained earlier, this also includes a design income which we received this quarter, so we should not go by this number alone."
+     }
+    ],
+    "watch": "The business previously suffered when a customer withdrew business, and Q2 revenue was flattered by one-off design income."
+   },
+   {
+    "name": "Thailand four-wheeler lighting plant for global EV OEM",
+    "kind": "geography",
+    "what": "Varroc has won headlamp and small-lamp business from a global EV player, plus a further 4W lighting win in Q1 FY27, to be supplied from a new passenger-vehicle lighting plant in Thailand. This opens ASEAN passenger-car lighting manufacturing. Production is now expected from mid-2027. Earlier statements had indicated a small start from December 2026, then calendar 2027.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order won in Q3 FY26 (reported February 2026); production expected mid-2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "two-wheeler and the four-wheeler overseas lighting businesses can contribute around INR1,000 crores to INR1,200 crores (by FY31, combined)",
+     "market": null
+    },
+    "numbers_note": "No revenue or order value is given for Thailand alone. The FY31 lighting target combines Thailand with the existing overseas 2W lighting business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents size only the combined overseas 2W and 4W lighting business (₹1,000-1,200 crore by FY31) and give no Thailand-only figure.",
+    "earnings_effect": "Not stated for Thailand. The new plant has negligible revenue today, so it is in its investment phase.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "the 4-Wheeler Lighting, Headlamps and Small lamps business for our Thailand plant from a global EV player"
+     },
+     {
+      "doc": "T1",
+      "quote": "Let's say middle of 2027 is when we will start production."
+     }
+    ],
+    "watch": "The start of production has already moved later, and revenue will only ramp after mid-2027."
+   },
+   {
+    "name": "Non-automotive motors and motor controls",
+    "kind": "customer_class",
+    "what": "Varroc has won its first non-automotive business, in small motors, motor controls and plastics, using capacity built for ICE powertrain. The orders are aimed at import substitution, and production was to start in FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Business wins reported in Q3 and Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 50,
+     "capex_cr": null,
+     "target": "It will reach some decent size only next year",
+     "market": null
+    },
+    "numbers_note": "The ₹50 crore is annual peak revenue of the wins, as stated by the CFO in May 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹50 crore of annual peak revenue is roughly 0.5% of ₹10,238 crore sales.",
+    "earnings_effect": "Management said it is too early to comment on margins but expects them to be similar to auto in the long term.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The non-auto wins today are primarily around motors and motor controls. The smaller sized motors, where essentially you will drive the level of import substitution."
+     },
+     {
+      "doc": "T4",
+      "quote": "This has to be more of experimental or test cases only. It will reach some decent size only next year, sir."
+     }
+    ],
+    "watch": "The business is described as experimental and test cases, and is too small to matter for some time."
+   },
+   {
+    "name": "Digital cockpit and display modules via TOLYY partnership",
+    "kind": "partnership",
+    "what": "Varroc signed a strategic cooperation agreement with China's Suzhou Tolyy Optronics to localize and supply integrated display modules for digital cockpits. The modules are aimed at global passenger and commercial vehicle platforms. This extends Varroc's HMI products into vehicle display systems.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement signed 3 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for this partnership.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "has entered into a Strategic Cooperation arrangement with Suzhou Tolyy Optronics Co.,Ltd (“Tolyy”) for establishing a strategic partnership for select programs to localize and supply next-generation digital cockpit and display solutions for global passenger and commercial vehicle platforms."
+     }
+    ],
+    "watch": "No orders have been tied to this partnership in the documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-27",
+    "what": "FY26 net new business wins (annual peak revenue), the company's highest ever; about 65% relate to EV models",
+    "customer": null,
+    "value_cr": 3288.9,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "For the full year, net new business wins were approximately INR32.89 billion in annualized peak revenue with around 65% related to EV models."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "H1 FY27 net new business wins (annual peak revenue); 48% EV-related, 55% Bajaj",
+    "customer": null,
+    "value_cr": 1012.7,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During half one of FY 2027, the company secured net new business wins with an annualized peak revenue of INR10,127 million."
+   },
+   {
+    "date": "2026-06-02",
+    "what": "FY26 overseas order intake across the Romania electronics and Thailand lighting plants",
+    "customer": null,
+    "value_cr": 1400,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "The overseas order book for this year was around close to INR 1,400 crore."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Q1 FY27 wins, mostly volume expansion on existing e-mobility programmes plus Thailand 4W lighting",
+    "customer": null,
+    "value_cr": 599.1,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In quarter 1 of financial year '27, our net new business wins with an annualized peak revenues of INR5,991 million."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Q2 FY27 wins, mainly two-wheeler and four-wheeler lighting in India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So majorly it is coming from the lighting business this quarter."
+   },
+   {
+    "date": "2025-11-24",
+    "what": "High-voltage electronics for e-powertrain components, supplied from Romania",
+    "customer": "Electric vehicle OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F013",
+    "quote": "Under the agreement, Varroc will deliver comprehensive High Voltage Electronics for a range of high-performance e-powertrain components, including power electronics unit, inverters, onboard chargers, battery management system"
+   },
+   {
+    "date": "2026-02-03",
+    "what": "AC bi-directional wall chargers for EVs, supplied from Romania",
+    "customer": "Leading global electric vehicle OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F027",
+    "quote": "Under the agreement, Varroc will supply Energy Star-compliant AC bi-directional wall chargers, engineered to deliver high stability, advanced safety, and seamless EV charging performance."
+   },
+   {
+    "date": "2026-02-05",
+    "what": "4W headlamps and small lamps for the new Thailand plant",
+    "customer": "Global EV player (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "the 4-Wheeler Lighting, Headlamps and Small lamps business for our Thailand plant from a global EV player"
+   },
+   {
+    "date": "2026-06-02",
+    "what": "First non-automotive orders for small motors and motor controls (annual peak revenue)",
+    "customer": null,
+    "value_cr": 50,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "Is around INR 50 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3700,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "So that leaves about close to INR3,700 crores of order book by end of H1."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-04",
+    "kind": "acquisition",
+    "with": "Forsee Power (Forsee Power India Private Limited)",
+    "what": "Acquisition of a 45% controlling stake plus OCRPS I and II, with an option for a further 6%; Varroc has operating control and will consolidate the company",
+    "opens": "Battery packs and battery management systems for 2W/3W EVs, later buses, trucks, off-highway and industrial uses",
+    "value_cr": null,
+    "doc": "F093",
+    "quote": "Varroc Engineering Limited (“the Company”) has today acquired and subscribed to an aggregate of 2,95,398 Equity Shares, 40,190 Optionally Convertible Redeemable Preference Shares I (OCRPS I) and 40,190 Optionally Convertible Redeemable Preference Shares II (OCRPS II) of Forsee, upon payment of the requisite consideration."
+   },
+   {
+    "date": "2026-06-03",
+    "kind": "partnership",
+    "with": "Suzhou Tolyy Optronics Co., Ltd",
+    "what": "Strategic cooperation to localize and supply digital cockpit display modules",
+    "opens": "Digital cockpit and display solutions for global PV and CV platforms",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "has entered into a Strategic Cooperation arrangement with Suzhou Tolyy Optronics Co.,Ltd (“Tolyy”) for establishing a strategic partnership for select programs to localize and supply next-generation digital cockpit and display solutions for global passenger and commercial vehicle platforms."
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "acquisition",
+    "with": "AMPIN C&I Power Twelve Private Limited and AMPIN Energy C&I One Private Limited",
+    "what": "Power delivery and share purchase agreements for captive solar power in Karnataka and Tamil Nadu",
+    "opens": "Captive renewable power for the company's plants in those states",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "whereby AMPIN as a power producer shall be supplying solar power to the Company/company’s facilities in the aforesaid states as a captive user."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rapid EV adoption in two-wheelers, where Varroc's content per vehicle is much higher than on ICE vehicles",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The electric two-wheeler volumes grew by a strong 115% year-on-year."
+   },
+   {
+    "condition": "Strong Indian vehicle production across all segments",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Two-wheelers grew by 16.3%, three-wheelers grew by 23.7%, passenger vehicles by 24.9%, and commercial vehicles by 33.9%."
+   },
+   {
+    "condition": "War-related commodity inflation, recovered from customers only with a lag; about 80 bps margin hit in Q2 FY27 and about ₹114 crore of agreed recoveries still uncollected",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "From the start of this financial year, geopolitical uncertainties have led to renewed commodity inflation, creating near-term pressure on margins."
+   },
+   {
+    "condition": "Electronic component cost inflation from AI-related demand, hitting the European electronics business",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "it is a global phenomenon, the war impact and the AI demand-related impacts, particularly on electronics."
+   },
+   {
+    "condition": "India's trade deals with the EU and the US lowering tariffs on auto-component exports",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "But then with this new trade deal, which has been signed with a lower tariff, I think that we will have a lot of future potential with various customers."
+   }
+  ],
+  "summary": "The most visible new thing at Varroc is its EV business. E-mobility powertrain sales reached ₹277 crore in Q2 FY27, about 8.6% of H1 sales, and products supplied to EV models are about 19% of revenue, up 130% year-on-year. On the current trajectory e-mobility alone could exceed 10% of sales, but it depends on one customer (Bajaj), and the first non-Bajaj supply start has slipped. Newer still is the Forsee Power India acquisition, closed on 4 December 2026. It adds battery packs and BMS; revenue is tiny today against a stated goal of over ₹1,000 crore in a few years, at lower margins than other EV parts. Overseas, the Romania plant has become a high-voltage EV electronics and wall-charger maker for global OEMs. It earned ₹73 crore in Q2, flattered by design income, against a FY31 target of ₹2,500-3,000 crore. It is still loss-making, with EBITDA break-even targeted by year-end. A new Thailand 4W lighting plant starts production in mid-2027. Smaller steps include first non-auto motor orders (about ₹50 crore peak revenue) and a digital cockpit tie-up with TOLYY. Separately, the Italy 2W lighting manufacturing is being closed and moved to Romania and Vietnam. That is a cost restructuring, not a new business. Most of these are early, and their earnings payoff depends on overseas break-even and passing through war-related inflation, neither yet achieved.",
+  "nothing_new_because": null
+ }
+}

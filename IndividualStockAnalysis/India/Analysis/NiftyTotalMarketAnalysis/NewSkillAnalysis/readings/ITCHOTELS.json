@@ -1,0 +1,617 @@
+{
+ "symbol": "ITCHOTELS",
+ "stamp": "7a8db5c55bcde09a17da7d8ccf118488",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:12",
+ "usage": {
+  "input": 98405,
+  "output": 11852,
+  "seconds": 91
+ },
+ "cost_usd": 0.63066,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4475.0,
+   "sales_prev_ttm_cr": 3731.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1054.0,
+   "sales_growth_latest_quarter": 0.2562574493444576,
+   "opm_pct": 32.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 258
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106493006",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — ITC Hotels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502034",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Media Statement and Investor Presentation Q3 FY26'.",
+    "doc_id": "106502132",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106551375",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Resignation — Resignation of Mr Tablesh Pandey as Non- Executive Director of the company w.e.f. March 06, 2026.",
+    "doc_id": "106551379",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — ITC Hotels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624615",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Acquisition — Acquisition of Zuri Hotels and Resorts Private Limited.",
+    "doc_id": "106624624",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Recommendation for Appointment of Director'.",
+    "doc_id": "106624636",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Intimation of date of the Annual General Meeting of the Company'.",
+    "doc_id": "106624639",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Audited Financial Results - Media Statement and Presentation'.",
+    "doc_id": "106624727",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Acquisition - Media Statement and Presentation'.",
+    "doc_id": "106624741",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Acquisition of shares of Zuri Hotels and Resorts Private Limited.",
+    "doc_id": "106630168",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — ITC Hotels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700035",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106700038",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Media Statement ' -Acquisition of shares of GHK Hospitality & Infrastructures Limited.",
+    "doc_id": "106700088",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Unaudited Financial Results - Media Statement and Presentation'.",
+    "doc_id": "106700092",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Appointment — Appointment of Mr Ramakrishnan Chander as Non- Executive Director of the company w.e.f. August 06, 2026.",
+    "doc_id": "106729172",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Address by the Chairman at the 3rd Annual General Meeting of the Company'.",
+    "doc_id": "106729209",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Acquisition — Acquisition of Shares of GHK Hospitality & Infrastructures Limited",
+    "doc_id": "106764965",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — ITC Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828289",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — Acquisition of a wholly owned subsidiary to be incorporated.",
+    "doc_id": "106828296",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — ' Unaudited Financial Results - Media Statement and Presentation'.",
+    "doc_id": "106828355",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Change in Corporate Office of Registrar and Share Transfer Agent of the Company.",
+    "doc_id": "106875952",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ITC Hotels Ltd., demerged from ITC Limited and listed in 2025, runs luxury, upper-upscale, boutique, mid-market and heritage hotels across India, Sri Lanka and Nepal. The annual report counts over 150 hotels and more than 14,200 keys under seven brands: ITC Hotels, Mementos, Welcomhotel, Storii, Fortune, WelcomHeritage and Epiq Collection. Hotels are owned, managed, franchised or leased. In FY2025-26 standalone gross revenue was ₹3,555 crore: rooms ₹1,848 crore (about 52%), food and beverages ₹1,415 crore (about 40%), management and operating fees ₹128 crore (about 4%) and other income such as spa and memberships ₹164 crore. Consolidated revenue was ₹4,139 crore with a 34% EBITDA margin. It also includes ITC Ratnadipa hotel and Sapphire Residences apartments in Colombo, and a golf club near Gurugram.",
+  "new": [
+   {
+    "name": "Asset-right growth through managed and franchised hotels",
+    "kind": "business_line",
+    "what": "The company is growing mainly by running hotels that other owners have built, earning management and franchise fees instead of building owned hotels. Over 24 months it signed 63 hotels and opened 29, and it has a pipeline of 69 hotels with 7,130 keys. Fee income is now the fastest-growing revenue line.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The managed portfolio expanded significantly over the last five years; the asset-right model was emphasised after the 2025 listing.",
+    "numbers": {
+     "revenue_cr": 128.42,
+     "revenue_period": "FY2025-26 (standalone management & operating fees)",
+     "share_of_sales_pct": 3.6,
+     "growth_pct": 42,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "aims to scale its operating portfolio to 250 hotels with over 22,000 keys over the next 5 years, with nearly 2/3rd of the keys are planned to be under the managed and franchised formats",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹128.42 crore divided by standalone revenue from operations of ₹3,583.19 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Fees of ₹128 crore equal about 2.9% of trailing four-quarter sales of ₹4,475 crore. Even at the recent 42% growth rate the fee line stays in the low-to-mid single digits of a growing sales base, although it could edge above 5%.",
+    "earnings_effect": "The documents give no margin for fee income. They do say capital is put mostly into partners' hotels rather than the company's own, which supports 'margin resilience'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Management & operating fees etc. for the year increased to ₹ 128.42 crores, reflecting an increase of 42% from the previous year, driven by stabilisation of managed properties including ITC Ratnadipa, Colombo, Sri Lanka which were commissioned in the previous year"
+     },
+     {
+      "doc": "R1",
+      "quote": "Over the last 24 months, the Company has signed 63 hotels with over 5,800 keys and opened 29 hotels with over 2,300 keys, sustaining a pace of opening at least one hotel per month."
+     }
+    ],
+    "watch": "Fee income is small against rooms and F&B, and the pipeline depends on partner owners finishing their hotels on time."
+   },
+   {
+    "name": "Epiq Collection premium brand",
+    "kind": "product",
+    "what": "Epiq Collection is a new upper-upscale brand for larger hotels. Its first projects are in Puri, Tirupati and Jaipur, and the owned Puri hotel is targeted to open in 2027. It is meant to drive the company's push into higher-priced hotels.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Introduced in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scale up the ‘Epiq Collection’ brand to approximately 1,000 keys over the medium term",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 1,000 keys would be roughly 7% of the current 14,200+ keys. Only part of that will be open within three years, since Puri opens in 2027 and some hotels will be managed and earn only fees.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Your Company launched a new premium hospitality brand ‘Epiq Collection’ for upcoming projects in Puri, Tirupati, and Jaipur."
+     },
+     {
+      "doc": "R1",
+      "quote": "Designed to accelerate the Company’s premiumization journey, plans are on the anvil to scale up the ‘Epiq Collection’ brand to approximately 1,000 keys over the medium term"
+     }
+    ],
+    "watch": "No Epiq hotel is open yet, and the brand's success rests on projects due from 2027."
+   },
+   {
+    "name": "ITC Ratnadipa hotel and Sapphire Residences, Colombo",
+    "kind": "geography",
+    "what": "The wholly owned Sri Lankan subsidiary runs the 352-key ITC Ratnadipa, which opened in April 2024. It is also developing Sapphire Residences, a luxury apartment complex on the same 5.86-acre seafront site. The hotel turned EBITDA-positive in its first full year, apartment handovers began during FY26, and this brings property-sale revenue into the group.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Hotel opened in April 2024; apartment handovers began in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3815,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The subsidiary's total income was LKR 1,309.06 crore (previous year LKR 455.07 crore). No LKR rate is given, so it is not converted. Consolidated real estate development cost was ₹138.54 crore in FY26. The capex figure is the company's investment in the subsidiary as at 31 March 2026, not capex spent in the year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Consolidated revenue of ₹4,139 crore exceeds standalone revenue of ₹3,583 crore by about ₹556 crore. The documents do not say how much of that gap comes from Sri Lanka, and they give no apartment sales target.",
+    "earnings_effect": "The hotel achieved positive EBITDA. The subsidiary still made a total comprehensive loss of LKR 246.30 crore, including an LKR 88.16 crore cyclone loss (previous year: loss of LKR 419.62 crore).",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The hotel reinforced its position as the RevPAR leader in the Colombo market and achieved positive EBITDA in its first full year of operations, reflecting strength of the brand and operational excellence."
+     },
+     {
+      "doc": "R1",
+      "quote": "While elevated real estate taxes in Sri Lanka have tempered the sales momentum of Sapphire Residences, the recent commencement of apartment handovers is expected to support a pickup in sales velocity."
+     }
+    ],
+    "watch": "Apartment sales have been slowed by Sri Lankan real estate taxes, and the subsidiary is still loss-making."
+   },
+   {
+    "name": "Acquisition of Zuri Hotels and Resorts",
+    "kind": "acquisition",
+    "what": "In May 2026 the company bought 100% of Zuri Hotels and Resorts Private Limited, a hospitality company, which is now a wholly owned subsidiary. The filings provided are cut off before the purpose, size and price of the deal.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Agreement signed 15 May 2026; completed 19 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The deal value and the target's revenue are not given in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, key count or price is stated in the documents provided.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "the Company has executed Share Purchase Agreement for acquisition of 100% of the share capital of Zuri Hotels and Resorts Private Limited."
+     },
+     {
+      "doc": "F012",
+      "quote": "Consequently, ZHRPL has become a wholly owned subsidiary of ITC Hotels Limited with effect from 19th May, 2026."
+     }
+    ],
+    "watch": "Without stated size or price, the effect on sales and returns cannot be judged."
+   },
+   {
+    "name": "Acquisition of GHK Hospitality & Infrastructures",
+    "kind": "acquisition",
+    "what": "The company signed a share purchase and subscription agreement in July 2026 and on 1 September 2026 completed the purchase of 100% of GHK Hospitality & Infrastructures Limited, a hospitality company. The excerpts give no detail of its assets or the price.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Agreement 16 July 2026; completed 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The deal value is not given in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or price is stated in the documents provided.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company has executed the ‘Share Purchase and Share Subscription Agreement’ for acquisition of 100% of the share capital of GHK Hospitality & Infrastructures Limited."
+     },
+     {
+      "doc": "F019",
+      "quote": "Consequently, GHK has become a wholly owned subsidiary of ITC Hotels Limited with effect from 1st September, 2026."
+     }
+    ],
+    "watch": "The scale and cost of the acquired business are not disclosed in these documents."
+   },
+   {
+    "name": "Planned Dubai subsidiary",
+    "kind": "geography",
+    "what": "In October 2026 the board approved setting up a wholly owned subsidiary in Dubai, UAE, to operate hotels and restaurants. The subsidiary still needs regulatory approvals. It would be a new country beyond India, Sri Lanka and Nepal.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, hotel or revenue figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "has approved the incorporation of a wholly owned subsidiary of the Company in Dubai, United Arab Emirates, subject to receipt of the necessary regulatory approvals."
+     },
+     {
+      "doc": "F021",
+      "quote": "To be engaged in the business of operating hotels and restaurants, and other related activities."
+     }
+    ],
+    "watch": "Nothing has been incorporated or opened yet, and the regulatory approvals are pending."
+   },
+   {
+    "name": "Mementos and Storii boutique and lifestyle-luxury brands",
+    "kind": "product",
+    "what": "Storii, launched in 2022, and Mementos, launched in 2023, are boutique and experiential luxury brands. New Storii hotels opened during FY26 in Kufri, Sirmaur, Jaipur and Jawai. Together the two brands have 28 hotels and over 1,800 keys, including the pipeline.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Storii 2022; Mementos 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The key count includes the pipeline.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given. About 1,800 keys including the pipeline is around 13% of total keys, but most of these hotels are managed and earn only fees.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company’s lifestyle luxury and boutique brands, Mementos and Storii, continued to gain strong traction within their respective segments."
+     }
+    ],
+    "watch": "The brands' revenue contribution is not disclosed."
+   },
+   {
+    "name": "Yashobhoomi luxury hotel, New Delhi",
+    "kind": "capacity",
+    "what": "The company won a long-term land lease from India International Convention and Exhibition Centre Limited at the Yashobhoomi convention complex in New Delhi. It plans a premium 5-star hotel with banqueting there. Development has begun, with completion targeted by 2030.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land allotted in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Target opening 2030",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The hotel is targeted to open in 2030, beyond the three-year horizon, so it adds nothing to sales before then.",
+    "earnings_effect": "Not stated. This is an owned project, so it is in an investment phase.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "The said land which has been allotted on a long-term lease basis, is intended for the development and operation of a distinguished premium 5 Star hotel, complemented by contemporary banqueting facilities and signature cuisine offerings."
+     }
+    ],
+    "watch": "Capital cost and the timeline to 2030 are long, and the cost is undisclosed."
+   },
+   {
+    "name": "Food businesses outside hotels: delivery, gourmet retail, gifting and event catering",
+    "kind": "product",
+    "what": "Beyond hotel restaurants, the company is growing food verticals such as Gourmet Couch, Nutmeg, Flavours, and festive and corporate gifting. It also caters large external events such as the India AI Impact Summit at Bharat Mandapam.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "These sit inside F&B revenue of ₹1,415 crore; no separate figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate revenue is disclosed for these verticals.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Emerging business verticals such as Gourmet Couch, Nutmeg, Flavours, and curated festive and corporate gifting continued to scale, driven by focused innovation in products, packaging, and go-tomarket initiatives."
+     }
+    ],
+    "watch": "The size of these verticals is undisclosed and may stay immaterial."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-09",
+    "what": "Long-term lease of land at Yashobhoomi, Dwarka, New Delhi, for a premium 5-star hotel",
+    "customer": "India International Convention and Exhibition Centre Limited (lessor)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "ITC HOTELS LIMITED has announced the allotment of land by India International Convention and Exhibition Centre Limited, located at Yashobhoomi, Dwarka, New Delhi."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-19",
+    "kind": "acquisition",
+    "with": "Zuri Hotels and Resorts Private Limited",
+    "what": "Purchase of 100% of the share capital",
+    "opens": "Additional owned hospitality assets; detail not given in the excerpts",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Consequently, ZHRPL has become a wholly owned subsidiary of ITC Hotels Limited with effect from 19th May, 2026."
+   },
+   {
+    "date": "2026-09-01",
+    "kind": "acquisition",
+    "with": "GHK Hospitality & Infrastructures Limited",
+    "what": "Purchase of 100% of the share capital",
+    "opens": "Additional hospitality assets; detail not given in the excerpts",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Consequently, GHK has become a wholly owned subsidiary of ITC Hotels Limited with effect from 1st September, 2026."
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "licence",
+    "with": "India International Convention and Exhibition Centre Limited",
+    "what": "Long-term land lease at Yashobhoomi",
+    "opens": "A luxury hotel next to a major convention and exhibition centre in New Delhi, targeted for 2030",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, your Company successfully won the bid from India International Convention and Exhibition Centre Limited (IICC Ltd) for a land parcel at Yashobhoomi Complex in New Delhi, on a long term lease for the development and operation of a luxury hotel."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for branded hotel rooms in India is growing faster than supply, with room rates rising",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "According to Horwath HTL, the overall supply of branded hotel rooms across the country expanded by 7.8% Y-o-Y, while demand grew at a higher pace of 9.1% during the same period."
+   },
+   {
+    "condition": "Room rates are expected to rise further, especially in premium hotels",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Hotel ADRs are also expected to grow, particularly in the premium segment backed by rising consumer propensity to pay."
+   },
+   {
+    "condition": "New rail, airport and expressway infrastructure is expected to cut travel times and widen travel to more destinations",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The seven new high speed rail corridors, announced in the recent Union Budget 2026-27, along with the recently commissioned airports in Navi-Mumbai and Noida, and Delhi-Dehradun Expressway are expected to progressively reduce travel times between major urban and leisure centres in the years to come."
+   },
+   {
+    "condition": "The West Asia conflict is raising energy prices and causing travellers to defer trips",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Since March 2026, the West Asia conflict has emerged as significant source of uncertainty."
+   },
+   {
+    "condition": "India's new labour codes raised gratuity and leave liabilities, booked as a one-time exceptional charge (₹51.30 crore standalone, ₹80.17 crore consolidated)",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Exceptional Items for the current year represent estimated one time impact on recognition of past service cost with respect to gratuity and compensated absences pursuant to notifications issued by the Ministry of Labour & Employment dated 21st November, 2025"
+   }
+  ],
+  "summary": "ITC Hotels is an established luxury-led hotel chain, and most of what is new is an extension of that business rather than a new one. The most visible change is the shift to managing hotels for other owners: fee income rose 42% to ₹128 crore in FY26, about 3% of sales, and management targets 250 hotels and 22,000+ keys within five years with about two-thirds managed or franchised. Newer pieces include the Epiq Collection brand (target about 1,000 keys, first hotel in 2027), the Colombo hotel and apartment project (hotel EBITDA-positive, apartment handovers begun, subsidiary still loss-making), two fully owned acquisitions in 2026 (Zuri and GHK) whose sizes are not disclosed, and a planned Dubai subsidiary awaiting approval. Trailing four-quarter sales of ₹4,475 crore are up about 20% and the latest quarter rose 25.6%. The documents provided do not split that growth between these new pieces and the core hotels. No earnings call transcript was among the documents, so there is no newer management commentary to compare. The largest open questions are the economics of the acquisitions, the pace of Sri Lankan apartment sales, and whether fee income can grow into a meaningful share of a business still dominated by rooms and F&B.",
+  "nothing_new_because": null
+ }
+}

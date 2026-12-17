@@ -1,0 +1,696 @@
+{
+ "symbol": "KABRAEXTRU",
+ "stamp": "713cce5ff614994433d582e07b9b1438",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:17",
+ "usage": {
+  "input": 99754,
+  "output": 11474,
+  "seconds": 89
+ },
+ "cost_usd": 0.6284959999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 575.94,
+   "sales_prev_ttm_cr": 481.28,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 220.96,
+   "sales_growth_latest_quarter": 0.6416047548291235,
+   "opm_pct": 7.87,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 1020
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — GST Notice",
+    "doc_id": "106435531",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Kabra Extrusion Technik Limited has submitted to the Exchange, the Unaudited financial results for the period ended December 31, 2025.",
+    "doc_id": "106511463",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106511592",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release (Revised) — a revised press release dated January 29, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106511692",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106536909",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106546899",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation — Resignation of Mr Daulat Jain as Chief Financial Officer of the company w.e.f. April 27, 2026.",
+    "doc_id": "106601851",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602471",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — change in Management to appoint Interim Chief Financial Officer",
+    "doc_id": "106620216",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Kabra Extrusion Technik Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645693",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106645765",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release\".",
+    "doc_id": "106646007",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106667788",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106671197",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106672108",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106672572",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106672670",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106706593",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation — Resignation of Mrs Shilpa Rathi as Company Secretary & Compliance Officer of the company w.e.f. close of business hours of July 22, 2026.",
+    "doc_id": "106706604",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106706610",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106708246",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Kabra Extrusion Technik Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717126",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release\".",
+    "doc_id": "106717515",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 07, 2026.",
+    "doc_id": "106731018",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734462",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates Corrigendum to the Notice of the Extra-Ordinary General Meeting of the Members of the Company",
+    "doc_id": "106752087",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760423",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760430",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760436",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766448",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771595",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771608",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774554",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776070",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106792880",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799949",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 02, 2026.",
+    "doc_id": "106806041",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106808359",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106811010",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Kabra Extrusion Technik Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106819327",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release\".",
+    "doc_id": "106819335",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106849352",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868245",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873926",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Successful Execution and Commissioning of a Cumulative 15 MWh Battery Energy Storage System (BESS) Project at Jaisalmer, Rajasthan",
+    "doc_id": "106876507",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kabra Extrusiontechnik makes two things. It builds plastic extrusion machinery, mainly lines for making pipes and blown film or flexible packaging, sold in India and to more than 100 countries. Through its Geon division it designs and makes lithium-ion battery packs for electric two-, three- and four-wheelers, plus energy storage systems. In FY26 revenue was ₹451 crore, split 70:30 between extrusion and the battery division, against 74:26 in FY25. Since then the battery business has overtaken the machinery business: in Q2 FY27 (quarter to September 2026) Geon earned ₹165.9 crore, which the company says was 75% of consolidated revenue of ₹221 crore.",
+  "new": [
+   {
+    "name": "Geon lithium-ion battery pack business",
+    "kind": "business_line",
+    "what": "Geon designs, integrates and manufactures lithium-ion battery packs. It buys cells from suppliers worldwide and does not make cells itself. It has about 7 GWh of pack capacity at Chakan, Pune, and more than 400,000 packs in the field. Commercial manufacturing began in 2020, but the business has only now become the bulk of the company: revenue rose about 2.5x year on year in Q2 FY27. That is the main reason trailing sales rose to ₹576 crore from ₹481 crore.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Initiated around 2018 through technology collaborations; commercial manufacturing from 2020; scaling sharply in FY27",
+    "numbers": {
+     "revenue_cr": 165.9,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 75,
+     "growth_pct": 150,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "At optimal levels, the existing facility can generate INR 1,500+ crore revenue",
+     "market": "India's EV battery pack market rising from USD 39.39 million in 2025 to USD 53.76 million in 2026, projected to reach USD 254.59 million by 2031 (CAGR 36.5%), per Mordor Intelligence as cited"
+    },
+    "numbers_note": "₹1,659 Mn = ₹165.9 crore. 'Up 2.5 x YoY' is shown as about +150%. FY26 Geon revenue was ₹136.1 crore (₹1,361 Mn), and Q1 FY27 was ₹70.1 crore, up 133.1%. Capex is the stated 'nearly USD 30 million (INR 250 Crores)' for capacity creation and technology development.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Geon is already 75% of Q2 FY27 revenue (₹165.9 crore of about ₹221 crore). The company says the existing facility can generate ₹1,500+ crore at optimal levels, which is more than 2.5x the company's trailing sales of ₹576 crore.",
+    "earnings_effect": "The company says the battery business 'is expected to move towards profitability as volumes scale up', which implies it was not yet profitable in FY26. As Geon scaled, consolidated EBITDA rose from ₹10.4 crore for all of FY26 to ₹19.4 crore in Q2 FY27 alone. Operating margin was about 8% in the latest quarter, against 2.3% in FY26. Separate Geon margins are not stated.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "Geon revenues up 2.5 x YoY to ₹ 1,659 Mn – 75% of consolidated revenues in Q2"
+     },
+     {
+      "doc": "R1",
+      "quote": "At optimal levels, the existing facility can generate INR 1,500+ crore revenue, highlighting the scalability of the business model."
+     },
+     {
+      "doc": "R1",
+      "quote": "The battery business is expected to move towards profitability as volumes scale up, supported by execution of secured orders and a growing customer base."
+     }
+    ],
+    "watch": "Geon fell to ₹27.1 crore in Q4 FY26 before surging, which shows its revenue swings with a few large orders and customers, and the documents give no Geon-level profit figure."
+   },
+   {
+    "name": "Utility-scale Battery Energy Storage Systems (BESS) on an EPC basis",
+    "kind": "business_line",
+    "what": "Geon has moved beyond vehicle batteries into grid-scale energy storage. It delivers projects turnkey (engineering, procurement and construction), not just packs. Since September 2026 it has announced the commissioning of three projects in Rajasthan: 10 MW/20 MWh at Phalodi for RVPNL, 10 MW/20 MWh at Jaisalmer, and a cumulative 15 MWh at Jaisalmer. In February 2026 it also reported a significant energy-storage order from an unnamed domestic customer.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Significant energy storage order announced February 2026; first commissioning announced September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the contribution from energy storage applications is poised to contribute in the coming years",
+     "market": null
+    },
+    "numbers_note": "No revenue or order value is stated for BESS. The ~₹150 crore order in the annual report belongs to the energy business but is not explicitly tied to BESS.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The annual report says mobility is around 70–80% of Geon revenue, so non-mobility applications such as storage are about 20–30% of Geon. With Geon at 75% of total sales, that implies roughly 15–22% of company sales. This is an inference from stated shares, not a stated BESS figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "We are pleased to announce the successful commissioning of the 10 MW/20 MWh Battery Energy Storage System (BESS) Project at Phalodi, Rajasthan, under the requirements of Rajasthan Rajya Vidyut Prasaran Nigam Limited (RVPNL)."
+     },
+     {
+      "doc": "F045",
+      "quote": "has successfully executed and commissioned a cumulative 15 MWh Battery Energy Storage System (BESS) project at Jaisalmer, Rajasthan, on a turnkey Engineering, Procurement, and Construction (EPC) basis."
+     },
+     {
+      "doc": "R1",
+      "quote": "While mobility currently accounts for around 70–80% of revenues, the contribution from energy storage applications is poised to contribute in the coming years"
+     }
+    ],
+    "watch": "Project values, margins and any pipeline beyond the commissioned Rajasthan projects are not disclosed, so this revenue may be lumpy and project-by-project."
+   },
+   {
+    "name": "High-voltage battery packs for four-wheeler passenger cars",
+    "kind": "product",
+    "what": "Geon said it would begin producing high-voltage battery packs for four-wheeler passenger cars at its Pune plant in September 2026. It already supplied 3- and 4-wheeler and high-voltage applications, but this is a dedicated production start for passenger cars. The Vietnam nomination is also for passenger-vehicle battery packs. The annual report adds that Geon has developed high-voltage, liquid-cooled packs for e-buses and commercial transport.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Production start announced for September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "E-4 Wheeler retail sales of 1,99,923 units in FY26, up 83.6% YoY (FADA, as cited)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, volume or revenue target is given for passenger-car packs.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "is set to commence production of high voltage Battery Packs for Four-Wheeler Passenger cars at its Pune manufacturing facility in the month of September 2026."
+     }
+    ],
+    "watch": "The customer, volumes and pricing for passenger-car packs are undisclosed, and car programmes can take long to ramp."
+   },
+   {
+    "name": "Lithium-ion inverter batteries and residential storage – first direct-to-consumer business",
+    "kind": "customer_class",
+    "what": "In FY26 Geon entered the lithium-ion inverter battery market for residential power backup. It also launched a Residential Energy Storage System with its own solar-integrated hybrid inverter. The company calls this its first direct-to-consumer venture, a new customer class for a business that has always sold to manufacturers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for the inverter battery or residential storage products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Additionally, Geon’s entry into the lithium-ion inverter battery segment in FY26 marks a significant milestone, extending our innovation-led energy solutions into the rapidly growing residential power backup market."
+     },
+     {
+      "doc": "R1",
+      "quote": "This launch also signifies KET’s first direct-to-consumer (D2C) venture in its 60-year journey"
+     }
+    ],
+    "watch": "Selling to consumers needs brand building and distribution the company has not had before, and no sales figure is given."
+   },
+   {
+    "name": "Overseas battery business – Vietnam via a UAE holding company",
+    "kind": "geography",
+    "what": "In September 2026 Geon received a Letter of Nomination from a top passenger vehicle manufacturer in Vietnam to develop and supply battery packs. In October 2026 the company set up Geon International FZ-LLC in Ras Al Khaimah (UAE) as an intermediary holding company for its international business. In November 2026 that company incorporated two wholly owned subsidiaries in Hanoi. This takes the battery business abroad for the first time.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "September 2026 (nomination); subsidiaries incorporated October–November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Geon Company Limited has charter capital of VND 80,114,720,000 (stated as approx. USD 3,070,000), about ₹26 crore at an assumed 85 per US$. This is capitalisation, not stated capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, volume or timeline is given for the Vietnam nomination.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "has received a Letter of Nomination from a top passenger vehicle manufacturer in Vietnam."
+     },
+     {
+      "doc": "F043",
+      "quote": "Charter capital: VND 80,114,720,000 (approx. USD 3,070,000), wholly held by Geon International FZ-LLC."
+     }
+    ],
+    "watch": "A letter of nomination is not a firm order, and setting up overseas operations adds cost before any revenue is shown."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Order in the energy (Geon) business for execution in the upcoming year, cited in the FY26 annual report",
+    "customer": null,
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Company has secured a ~INR 150 Crore order for execution in the upcoming year"
+   },
+   {
+    "date": "2026-02-27",
+    "what": "Significant order for energy storage",
+    "customer": "Undisclosed domestic customer",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "the Company has been awarded a Significant Order from a Domestic Customer."
+   },
+   {
+    "date": "2026-09-02",
+    "what": "Letter of Intent to develop and supply two types of two-wheeler battery programmes",
+    "customer": "One of India's top three two-wheeler manufacturers (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "has received a Letter of Intent from one of India’s top three vehicle manufacturers in the 2 wheeler segment."
+   },
+   {
+    "date": "2026-09-05",
+    "what": "Letter of Nomination to develop and supply battery packs in Vietnam",
+    "customer": "A top passenger vehicle manufacturer in Vietnam (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F032",
+    "quote": "has received a Letter of Nomination from a top passenger vehicle manufacturer in Vietnam."
+   },
+   {
+    "date": "2026-09-09",
+    "what": "10 MW/20 MWh BESS project at Phalodi, Rajasthan, commissioned",
+    "customer": "Rajasthan Rajya Vidyut Prasaran Nigam Limited (RVPNL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F034",
+    "quote": "We are pleased to announce the successful commissioning of the 10 MW/20 MWh Battery Energy Storage System (BESS) Project at Phalodi, Rajasthan"
+   },
+   {
+    "date": "2026-10-08",
+    "what": "10 MW/20 MWh BESS project at Jaisalmer, Rajasthan, executed and commissioned on EPC basis",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F039",
+    "quote": "has successfully executed and commissioned a 10 MW / 20 MWh Battery Energy Storage System (BESS) Project at Jaisalmer, Rajasthan, on EPC basis."
+   },
+   {
+    "date": "2026-12-02",
+    "what": "Cumulative 15 MWh BESS project at Jaisalmer, Rajasthan, executed and commissioned on turnkey EPC basis",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F045",
+    "quote": "has successfully executed and commissioned a cumulative 15 MWh Battery Energy Storage System (BESS) project at Jaisalmer, Rajasthan"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Electric vehicle sales in India grew strongly in FY26 across all categories, raising demand for Geon's battery packs.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "FY26 marked a defining inflection point in India’s electric mobility trajectory, with total EV retail sales reaching 2.5 million units, representing a robust year-on-year growth of 24.6%."
+   },
+   {
+    "condition": "Demand for extrusion machinery weakened because of slower Jal Jeevan Mission execution and funding, state infrastructure delays and weak exports.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During FY26, the extrusion segment faced some moderation in demand due to factors such as slower execution and fund disbursement under government initiatives like the Jal Jeevan Mission (JJM), delays in infrastructure spending by state governments, and weakness in export markets arising from geopolitical challenges and currency volatility."
+   },
+   {
+    "condition": "A larger Jal Jeevan Mission 2.0 outlay could revive demand for polymer pipes and therefore for pipe extrusion lines.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Cabinet has approved increasing the Jal Jeevan Mission (JJM 2.0) outlay to INR 8.69 lakh crore, with central assistance rising to INR 3.59 lakh crore"
+   },
+   {
+    "condition": "Falling cell costs and incentives such as PLI ACC are supporting growth of India's battery pack market.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This growth is driven by declining cell costs, government incentives such as Faster Adoption and Manufacturing of Hybrid and Electric Vehicles (FAME II) and Production Linked Incentive for Advanced Chemistry Cell (PLI ACC)"
+   },
+   {
+    "condition": "Battery cells and key components are imported, exposing Geon to supply disruptions and price swings.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Company is also exposed to supply chain risks, particularly in the battery segment, where key components are sourced globally."
+   }
+  ],
+  "summary": "The genuinely new thing at Kabra Extrusiontechnik is that it has become mainly a battery company. Its Geon division made ₹165.9 crore in Q2 FY27, 75% of revenue and about 2.5x the year before, while the old extrusion machinery business stalled on slow Jal Jeevan Mission spending and weak exports. Within Geon, the newer lines are utility-scale BESS projects done on an EPC basis (three Rajasthan projects commissioned since September 2026), passenger-car battery packs (production from September 2026), a first consumer business in lithium-ion inverter batteries, and a first overseas push through a Vietnam nomination and UAE and Vietnam subsidiaries. The company says its existing ~7 GWh plant can generate ₹1,500+ crore of revenue at optimal levels, more than 2.5x trailing sales of ₹576 crore, and it raised ₹141 crore through a preferential share issue at ₹375 per share in 2026. Earnings are recovering as the business scales: EBITDA in Q2 FY27 alone (₹19.4 crore) was nearly double all of FY26 (₹10.4 crore), and the company expects the battery business to move toward profitability with volume. Still unproven are separate Geon margins, the value of the BESS work and of the new two-wheeler and Vietnam nominations, and whether revenue holds up given that Geon fell to ₹27.1 crore in Q4 FY26 before surging. The documents state no order book, and the Daman extrusion plant was briefly shut by flooding in July 2026.",
+  "nothing_new_because": null
+ }
+}

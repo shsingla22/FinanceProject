@@ -211,11 +211,11 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 22 Jun 2026 | ownership: promoter exit | Promoter Aruna Ganesh sold her entire 3.05% holding in the open market, as disclosed under Regulation 29 on 22 June 2026, and holds 0% afterwards. Promoter-group holding fell from 74.68% to 71.42%. The remaining promoters still hold about 71.4% and control the company. | 50 |
+| 22 Jun 2026 | ownership: promoter exit | Promoter Aruna Ganesh sold their entire 3.05% stake on the open market around 22 June 2026 and now holds nothing. The other promoters still hold about 71.4%. No new promoter arrived and control did not change. | 50 |
 
 ## A newer company
 

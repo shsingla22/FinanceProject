@@ -1,0 +1,472 @@
+{
+ "symbol": "AGIIL",
+ "stamp": "51e83de80debc32d38bfef1a8410b6e7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:08:36",
+ "usage": {
+  "input": 14296,
+  "output": 5310,
+  "seconds": 42
+ },
+ "cost_usd": 0.16338399999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 372.0,
+   "sales_prev_ttm_cr": 351.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 100.0,
+   "sales_growth_latest_quarter": 0.17647058823529416,
+   "opm_pct": 44.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 982
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-09",
+    "title": "Investor presentation",
+    "doc_id": "106853691",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-15",
+    "title": "Investor presentation",
+    "doc_id": "106746149",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Agi Infra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444489",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Obtaining RERA Registration",
+    "doc_id": "106477250",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Outcome of Board Meeting — Board meeting held on January 03, 2026.",
+    "doc_id": "106486806",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "Product launch — Product launch",
+    "doc_id": "106487041",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Agi Infra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526535",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 02, 2026.",
+    "doc_id": "106548470",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 09, 2026.",
+    "doc_id": "106552904",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553867",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106556090",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106574289",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mrs. Nandini Kwatra as Non- Executive Independent Director of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574317",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106574333",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — obtaining license for the Project \"Utopia by AGI\"",
+    "doc_id": "106577431",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Obtaining Licence for the Project \"AGI Green Crest\"",
+    "doc_id": "106592439",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 in relation to interaction with Electronic Media'.",
+    "doc_id": "106595582",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Agi Infra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631784",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 20, 2026.",
+    "doc_id": "106631874",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Re-appointment of Internal Auditor and Cost Auditor",
+    "doc_id": "106631944",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Revised Financial Results for the Quarter and Year ended 31.03.2026'.",
+    "doc_id": "106633251",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Agi Infra Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741958",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771220",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 25, 2026.",
+    "doc_id": "106793924",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 25, 2026.",
+    "doc_id": "106793979",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Communication to Shareholders - Tax Deduction at Source (TDS) / Withholding Tax on Final Dividend for FY 2025-26'.",
+    "doc_id": "106794067",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receiving of RERA No. for the Project Utopia by AGI",
+    "doc_id": "106837880",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Agi Infra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850925",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2026.",
+    "doc_id": "106857275",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 18, 2026.",
+    "doc_id": "106865056",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106865239",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 18, 2026.",
+    "doc_id": "106865377",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 18, 2026.",
+    "doc_id": "106865405",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — 'receiving an award '",
+    "doc_id": "106869473",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AGI Infra Limited is a real estate developer based in Jalandhar, Punjab. It builds and sells residential group-housing flats and commercial projects (shops and office spaces), mainly in Jalandhar. The documents give no split of sales by segment or project. Sales for the four quarters to September 2026 were ₹372 crore, against ₹351 crore in the four quarters before. The latest quarter brought ₹100 crore of sales (+17.6% year on year) at a 44% operating margin.",
+  "new": [
+   {
+    "name": "Utopia by AGI – first project in New Chandigarh",
+    "kind": "geography",
+    "what": "This is a group-housing project on a 10.26-acre land parcel in New Chandigarh. It has about 31.9 lakh sq ft of saleable area and 661 flats of 3, 4 and 5 BHK, in a ground-plus-31-floor building under Punjab's 'Iconic Building Policy'. The company received its development licence from GMADA on April 1, 2026 and its RERA registration on October 30, 2026. It is the company's first project outside Jalandhar, in a new city market.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Licence dated March 31, 2026, received April 1, 2026; RERA registration dated October 30, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give a saleable area of approximately 31,93,697 sq ft and 661 flats, but no selling price, project value or revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The project is large in area (about 31.9 lakh sq ft, 661 flats). Without a stated price or project value it cannot be measured against the company's ₹372 crore of annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "a saleable area of approximately 31,93,697 sqft,"
+     },
+     {
+      "doc": "F013",
+      "quote": "This is our maiden project in New Chandigarh."
+     },
+     {
+      "doc": "F025",
+      "quote": "Ground plus 31 floors consisting of 3BHK, 4BHK, and 5BHK flats."
+     }
+    ],
+    "watch": "No bookings, launch date, pricing or project value has been disclosed, and selling in a new city where the company has no track record is unproven."
+   },
+   {
+    "name": "Urbana Square commercial project (shops and offices)",
+    "kind": "product",
+    "what": "Urbana Square is a commercial project at Village Pholriwal, Jalandhar, with 142 commercial shops and 218 office spaces. It received RERA registration on December 24, 2025 and was launched, with bookings opened, on January 3, 2026. It adds a sizeable commercial inventory to a business that is mostly residential.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched and bookings commenced January 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only unit counts are given (142 shops, 218 office spaces); there are no booking, price or revenue figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state unit counts but no project value or booking figures, so its share of the ₹372 crore annual sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "The Commercial Project will comprise 142 units of Commercial Shops and 218 units of Office"
+     },
+     {
+      "doc": "F004",
+      "quote": "Spaces. Booking for the project has commenced from Saturday, January 03, 2026."
+     }
+    ],
+    "watch": "No figures on how many units have been booked or at what price have been given."
+   },
+   {
+    "name": "60% stake in Worldnext Realty LLP",
+    "kind": "acquisition",
+    "what": "The company agreed to invest about ₹30 crore for a 60% stake in Worldnext Realty LLP, a construction and real estate development firm. It paid ₹12 crore as the first tranche by March 2026. The board then extended the payment period for the stake from March 31, 2026 to December 31, 2026. The LLP reported revenue of about ₹3.21 crore as on March 31, 2025, and the documents do not say what projects or land it holds.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First intimated August 28, 2025; ₹12 crore first tranche disclosed March 12, 2026",
+    "numbers": {
+     "revenue_cr": 3.21,
+     "revenue_period": "as on March 31, 2025",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is Rs 3,21,42,054, or ₹3.21 crore. The ₹30 crore is the stated approximate total investment, of which ₹12 crore was paid in the first tranche.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The LLP's stated revenue of ₹3.21 crore is about 0.9% of the company's ₹372 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "in M/s Worldnext Realty LLP, LLPIN: AAX-0360, Limited Partnership Firm by the Company."
+     },
+     {
+      "doc": "F012",
+      "quote": "Realty LLP from March 31, 2026 to December 31, 2026."
+     }
+    ],
+    "watch": "The remaining payment was deferred to December 31, 2026, and the documents do not say what the LLP brings in projects or land."
+   },
+   {
+    "name": "New Jalandhar group-housing projects: AGI Green Crest and AGI Gateway",
+    "kind": "capacity",
+    "what": "The company received licences for two more group-housing projects in Jalandhar during 2026. AGI Green Crest has 452 flats of 2 and 3 BHK and was licensed by the Jalandhar Development Authority in April 2026. AGI Gateway (phase one) has 460 flats of 3 and 4 BHK and was licensed by the Municipal Corporation, Jalandhar on November 18, 2026. They add to the residential pipeline in the company's home market.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Green Crest licence received April 16, 2026; Gateway licence received November 18, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only flat counts are given; there is no project value or revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give 912 flats across the two projects but no prices or project values to set against the ₹372 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Jalandhar. The project comprises 452 flats including 3BHK and 2BHK flats. The project"
+     },
+     {
+      "doc": "F029",
+      "quote": "The project comprises 460 flats including 4BHK and 3BHK"
+     }
+    ],
+    "watch": "Launch dates, RERA registration for these projects, and sales are not yet disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Worldnext Realty LLP",
+    "what": "Acquisition of a 60% stake for a total investment of about ₹30 crore, with ₹12 crore paid in the first tranche; the payment period was extended to December 31, 2026.",
+    "opens": "A controlling stake in another construction and real estate development firm; the documents do not say which projects or land it brings.",
+    "value_cr": 30,
+    "doc": "F012",
+    "quote": "Realty LLP from March 31, 2026 to December 31, 2026."
+   }
+  ],
+  "industry": [],
+  "summary": "AGI Infra is a Jalandhar real estate developer whose new elements in the last year are an expanding project pipeline rather than a new business. The most notable is Utopia by AGI, its first project in New Chandigarh: 661 flats and about 31.9 lakh sq ft of saleable area, with the GMADA licence and RERA registration received in 2026. It also launched the Urbana Square commercial project (142 shops, 218 offices) in January 2026. It licensed two more Jalandhar housing projects with 452 and 460 flats, and is buying a 60% stake in Worldnext Realty LLP for about ₹30 crore, a firm with only ₹3.2 crore of revenue. None of these projects has a stated value, booking figure or revenue target, so their size against the company's ₹372 crore of annual sales cannot be measured from the documents. The documents say nothing about margins on the new projects. Execution in a new city, sales velocity, and completion of the deferred Worldnext payment are all unproven.",
+  "nothing_new_because": null
+ }
+}

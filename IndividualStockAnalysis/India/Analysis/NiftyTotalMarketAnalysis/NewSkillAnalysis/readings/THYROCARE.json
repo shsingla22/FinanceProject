@@ -1,0 +1,741 @@
+{
+ "symbol": "THYROCARE",
+ "stamp": "50be1b624f79d22d3cf05f6606e990a1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:57",
+ "usage": {
+  "input": 116799,
+  "output": 9985,
+  "seconds": 78
+ },
+ "cost_usd": 0.666896,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 931.0,
+   "sales_prev_ttm_cr": 763.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 271.0,
+   "sales_growth_latest_quarter": 0.24884792626728114,
+   "opm_pct": 33.0,
+   "industry": "Healthcare Service Provider",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 614
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839349",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711663",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622218",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516125",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834443",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708119",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company",
+    "doc_id": "106457421",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Management — the Appointment of Dr. Ramesh Kinha as Chief Operating Officer (COO) of the Company.",
+    "doc_id": "106471150",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Appointment — Appointment of Dr. Ramesh Kinha as Chief Operating Officer of the Company w.e.f. December 18, 2025.",
+    "doc_id": "106471152",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Appointment — Appointment of Mr. Rajdeep Panwar as Chief Commercial Officer of the company w.e.f. January 05, 2026.",
+    "doc_id": "106487323",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — the Appointment of Mr. Rajdeep Panwar as Chief Commercial Officer of the Company w.e.f. January 05, 2026.",
+    "doc_id": "106487324",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — Change of Name of M/s. M S K A & Associates, Statutory Auditor of the Company - upon Conversion of Firm into LLP.",
+    "doc_id": "106500189",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Intimation of receipt of Awards'.",
+    "doc_id": "106505363",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — Press Release - Thyrocare Onboards Madhuri Dixit as the Brand Ambassador to Inspire Health and Well-being Across India",
+    "doc_id": "106508569",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Thyrocare Technologies Limited has submitted to the Exchange, Outcome of the Board Meeting held on January 28, 2026, for the approval of financial results for the quarter and nine months ended December 31, 2025, and other matter as detailed in the enclosed letter.",
+    "doc_id": "106509688",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press release on the unaudited financial results (standalone and consolidated) for the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106509707",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Code of Conduct to Regulate, Monitor and Report Trading by Designated Persons and their Immediate Relatives.",
+    "doc_id": "106509751",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Acquisition — additional capital infusion in Thyrocare Laboratories (Tanzania) Limited.",
+    "doc_id": "106543857",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "General Updates — Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106573438",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — cancellation of earning conference call",
+    "doc_id": "106613079",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026",
+    "doc_id": "106613147",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — Press release on Audited Standalone and Consolidated Financial Results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106613298",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Audited standalone and consolidated financial results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106613410",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — change in Directors of the Company.",
+    "doc_id": "106613501",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Appointment of Mr. Uday Patel Kadam and Mr. Gaurav Verma as Non- Executive Director of the company w.e.f. May 08, 2026.",
+    "doc_id": "106613509",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Re-appointment of Mr. Rahul Franklin Guha as Managing Director & CEO of the company w.e.f. May 04, 2027.",
+    "doc_id": "106613516",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Resignation — Resignation of Dharmil Nirupam Sheth and Dhaval Rajesh Shah as Non- Executive Directors of the company w.e.f. closure of business hours of May 07, 2026",
+    "doc_id": "106613517",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106613523",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — amendments to the Memorandum of Association of the Company.",
+    "doc_id": "106613538",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — equity infusion in Think Health Diagnostics Private Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106613548",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106613573",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting (BRSR) of the Company for the FY 2025-26'.",
+    "doc_id": "106655291",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — letter sent to Members providing web link of AGM Notice and Annual report for the FY 2025-26.",
+    "doc_id": "106655293",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — We are enclosing herewith an intimation regarding communication to Shareholders - Intimation on Tax Deduction on Dividend.",
+    "doc_id": "106660280",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on July 23, 2026",
+    "doc_id": "106708060",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026 on the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106708117",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Appointment — re-appointment of M/s. Ernst & Young LLP as Internal Auditor of the Company.",
+    "doc_id": "106708136",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Please refer the enclosed intimation regarding the in-principle approval of the Board of Directors of the Company for evaluation of the proposed restructuring of the radiology business undertaking of Nueclear Healthcare Limited (Wholly Owned Subsidiary)",
+    "doc_id": "106708174",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — submission of machine-readable document of earlier submitted results of the Company for the quarter ended on June 30, 2026",
+    "doc_id": "106710123",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — a Communication Received From Promoter Regarding Release Of Pledge On 1,75,00,000 Equity Shares of the Company",
+    "doc_id": "106740813",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — communication received from Promoter regarding sale of 1,57,69,696 Equity Shares of the Company by Promoter - Docon Technologies Private Limited.",
+    "doc_id": "106740870",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Communication Received From Promoter Regarding Release Of Pledge On Equity Shares Of Thyrocare Technologies Limited'.",
+    "doc_id": "106746816",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — complete discharge and release of Transaction Documents pursuant to full redemption and repayment of Non-Convertible Debentures by API Holdings Limited",
+    "doc_id": "106750207",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — Communication Received from API Holdings Limited regarding Approval of Scheme of Amalgamation of Docon Technologies Private Limited with API Holdings Limited",
+    "doc_id": "106764536",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Outcome of the Board Meeting held on Monday, September 21, 2026'.",
+    "doc_id": "106786072",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Acquisition — Please find attached intimation regarding Acquisition of Compulsorily Convertible Preference Shares of Trovera Healthcare Private Limited as part-consideration for the sale of Nueclear Healthcare Limited (a material wholly owned subsidiary).",
+    "doc_id": "106786075",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Sale or disposal — Thyrocare Technologies Limited has informed about the sale of the entire shareholding held by the Company in Nueclear Healthcare Limited (a material wholly owned subsidiary), subject to the approval of the shareholders of the Company.",
+    "doc_id": "106786080",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Thyrocare Technologies Limited has submitted to the Exchange, outcome of board meeting held on October 29, 2026, inter-alia considered and approved the un-audited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106834355",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106834423",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Agreements — Execution of Share Purchase Agreement in relation to the sale of the Company s entire shareholding in Nueclear Healthcare Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106836871",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation — Resignation of Dr. Preet Kaur as Chief Scientific Officer of the company w.e.f. November 06, 2026.",
+    "doc_id": "106850696",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106850805",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Appointment — Appointment of Mr Sarovar Chandra as Chief Technology Officer under the category of Senior Management Personnel of the Company w.e.f. November 24, 2026.",
+    "doc_id": "106869619",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Cessation — De-Identification of Mr Piyush Singh, Vice President B2B Operations from the category of Senior Management Personnel of the Company w.e.f. November 24, 2026. He continues in the employment of the Company in his present role.",
+    "doc_id": "106869620",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Thyrocare runs a large, low-cost pathology testing business. It sells mainly to other businesses: a network of 12,911 franchisees (collection centres, local labs and nursing homes) and partners such as online health platforms, corporates and insurers. The labs are spread across 48 sites in India and 1 in Tanzania. Within pathology revenue, franchise is 62%, partnerships 33% and direct-to-consumer 5%. Consolidated Q2 FY27 revenue was ₹270.8 crore, of which radiology (Nueclear Healthcare and Pulse Hi-tech) was ₹13.6 crore. The Nueclear radiology subsidiary is being sold to Trovera.",
+  "new": [
+   {
+    "name": "Specialty diagnostics (allergy and genomics, starting with NIPT)",
+    "kind": "business_line",
+    "what": "Thyrocare is moving its low-price, high-volume model into specialty testing. It has brought allergy testing in-house on the Phadia platform and added genomics, starting with non-invasive prenatal testing (NIPT), plus other advanced tests such as histopathology and next-generation sequencing. A dedicated technical sales team calls on doctors. Management calls this the company's next long-term growth engine.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Allergy panels went in-house in Q3 FY26. Genomics testing began on May 1, 2026, and specialty was launched as a segment in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 8,
+     "target": "in a 3 to 5-year horizon, specialty should be at least around 10% to 15% of our revenue",
+     "market": "INR7,000 crores to INR10,000 crores market (15-20% of a ₹50,000-60,000 crore pathology market)"
+    },
+    "numbers_note": "The 4% is a share of pathology revenue, not of consolidated revenue. The capex figure is the upper end of the 'INR5 crores to INR8 crores' stated in May 2026. The target has changed: in May and July 2026 management spoke of reaching 15-20% in 3-5 years, while the latest call (T1) says 10-15%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Specialty is about 4% of pathology revenue today. Management's latest target is 'at least around 10% to 15%' of revenue over 3 to 5 years, so roughly three years out it would sit near the low end of the 10-25% band.",
+    "earnings_effect": "Specialty is priced aggressively, so its percentage gross margin is lower than routine testing, but its absolute margin per test is much higher. Management says EBITDA margin should be roughly in line with the current business if volumes come, and that new investments are funded from operating leverage. The long-term company EBITDA guidance is 31-31.5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "While the specialty segments currently contribute only around 4% of our pathology revenue, the early traction reflects the benefits of our strategic investments, enhanced in-house capabilities and continued expansion of our test menu."
+     },
+     {
+      "doc": "T1",
+      "quote": "As I said, in a 3 to 5-year horizon, specialty should be at least around 10% to 15% of our revenue, and we'll hold to that."
+     },
+     {
+      "doc": "T3",
+      "quote": "So to that extent, the percentage gross margin in Specialty will be lower."
+     }
+    ],
+    "watch": "Specialty testing depends on doctors prescribing it, and management has already cut its own target from 15-20% to 10-15%, so the pace of adoption is unproven."
+   },
+   {
+    "name": "Thyrocare pregnancy test kit and point-of-care consumer products",
+    "kind": "product",
+    "what": "This is Thyrocare's first branded consumer product: a ₹60 home pregnancy test. Each kit carries a half-price coupon for a confirmatory Beta hCG blood test at Thyrocare. Sister company Ascent distributes it and it is listed on PharmEasy and quick-commerce platforms, reaching more than 10,000 pharmacies. Management says more point-of-care devices backed by a lab test will follow, and sees the kit as a way to bring new patients into its testing business.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27, about 20 days before the October 29, 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I'll give you guidance next financial year on where we think the point-of-care category will go.",
+     "market": null
+    },
+    "numbers_note": "Launch costs were about ₹1.5 crore in Q2 FY27, and about ₹3 crore more is expected in Q3 FY27. The kits are made by two outsourced vendors. In May 2026 management had described the plan as 'allied' consumables; by the latest call it had become Thyrocare-branded products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure, target or market size is given. Management says it is too early to commit and will give guidance next financial year.",
+    "earnings_effect": "Gross margin and normalised EBITDA margin are said to be comparable to pathology. However, heavy marketing, including brand ambassador Yami Gautam and out-of-home advertising, means it is not expected to add to earnings per share for at least the next 3 quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is a rapid home test that gives a result in 5 minutes with 99% accuracy when used as directed at an MRP of just INR60."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I do not anticipate this being EPS accretive at least for the next 3 quarters, right, because we will do a lot of out-of-home media."
+     },
+     {
+      "doc": "T1",
+      "quote": "When it comes to the pregnancy kits and point-of-care devices, I mean, it's been 20 days since launch."
+     }
+    ],
+    "watch": "A standalone ₹60 over-the-counter kit must win sales against established brands, so sell-out and the conversion of buyers to lab tests are unproven."
+   },
+   {
+    "name": "Insurance and health-tech partnerships (pre-policy and annual health checkups)",
+    "kind": "customer_class",
+    "what": "Inside the partnerships channel, Thyrocare is growing business with insurers (pre-policy medical checkups and annual health checkups) and health-tech platforms. This was helped by capabilities from the Think Health acquisition, and the company has added further equity into that subsidiary. Partnerships grew 28% in Q2 FY27, led by insurance and health tech.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The insurance push began in FY25, per management's comments in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 45,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 45% is FY26 year-on-year growth of the insurance business. Its revenue is not separately disclosed. The total partnership segment was ₹84 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for insurance specifically. Management called the business nascent and said it does not guide on individual segments.",
+    "earnings_effect": "Not stated. Management said insurance pricing was normalised in FY26 after initial investment pricing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Growth was led by insurance and health tech, along with continued scaling of existing accounts."
+     },
+     {
+      "doc": "T3",
+      "quote": "That being said, we still managed to grow this segment by about 45% and this continues to remain a focus area for us."
+     },
+     {
+      "doc": "T4",
+      "quote": "driven largely due to the capabilities acquired from the Think Health acquisition, gaining traction."
+     }
+    ],
+    "watch": "Insurance volumes are seasonal, and management itself says the numbers are 'not really very big' and that competitors will try to enter the space."
+   },
+   {
+    "name": "Jaanch curative and chronic-care test range",
+    "kind": "product",
+    "what": "Jaanch is Thyrocare's curative and chronic-care test brand, which sits alongside its flagship preventive brand Aarogyam. It is still small but growing far faster than the company, and is part of a shift towards disease-specific and semi-specialised tests.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already in the portfolio in FY26. Its fast growth is recent.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.5,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 2.5% is a share of pathology revenue in Q2 FY27, and the 58% is year-on-year growth in Q2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At 2.5% of pathology revenue and growing at 58% against roughly 25% for the company, it could plausibly reach several percent of sales. No target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "While Jaanch is still only 2.5% of Pathology revenue, it grew by 58% and is fast becoming a strong pillar of our lifestyle portfolio."
+     }
+    ],
+    "watch": "Growth has swung widely, from 16% in Q3 FY26 to 66% in Q4 FY26, and it remains a small share of sales."
+   },
+   {
+    "name": "Tanzania (Africa) operations",
+    "kind": "geography",
+    "what": "Thyrocare runs a joint-venture lab in Tanzania with the Kastipharm Group. It is its first market outside India. Revenue roughly doubles each year but is tiny, and the business is still loss-making. The company added capital in February 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "About 18 months before May 2026, i.e. around late 2024. The venture was first disclosed in September 2023.",
+    "numbers": {
+     "revenue_cr": 3,
+     "revenue_period": "FY26 (management estimate on the Q3 FY26 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": 140,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4.33,
+     "target": "We expect the business to reach operating breakeven over the next 12 to 18 months.",
+     "market": null
+    },
+    "numbers_note": "The 140% is year-on-year revenue growth in Q3 FY26. The ₹4.33 crore is the February 2026 capital infusion of USD 475,000, converted at the rate given in the filing.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue of about ₹3 crore against trailing sales of ₹931 crore is about 0.3%. Even doubling every year, it stays under 2% in three years.",
+    "earnings_effect": "Loss-making, with losses of under ₹1 crore a quarter. Operating breakeven was expected 12-18 months from January 2026.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I think this year, we would have done -- about INR3 crores we'll do."
+     },
+     {
+      "doc": "T3",
+      "quote": "Though the Tanzania losses are minimal. I think it's less than INR1 crores is the overall Tanzania quarterly losses."
+     }
+    ],
+    "watch": "The business had still not broken even after about 18 months, and management says it will not expand into other African markets until it understands this one."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-21",
+    "kind": "acquisition",
+    "with": "Trovera Healthcare Private Limited",
+    "what": "Sale of 100% of Nueclear Healthcare (the PET-CT radiology subsidiary) for ₹141.4 crore: ₹81.9 crore in cash plus ₹59.5 crore of Trovera preference shares, about a 4.5% stake. Shareholders approved the sale on October 29, 2026, and the share purchase agreement was executed after that.",
+    "opens": "Exit from low-return radiology (ROCE 6.95% against 34.91% for pathology) to focus on pathology, plus a minority stake in a radiology consolidation platform. It removes about ₹45 crore of FY26 revenue and led to a ₹45 crore consolidated goodwill impairment in Q2 FY27.",
+    "value_cr": 141.4,
+    "doc": "T1",
+    "quote": "we have initiated the process for the shareholders' approval for the disinvestment of NHL (our radiology business) for a consideration of INR141 crores to Trovera, which is a mix of cash of INR81.9 crores and equity of INR59.5 crores."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "Ascent and PharmEasy (API Holdings group companies)",
+    "what": "Distribution of the Thyrocare pregnancy kit through Ascent's chemist distribution network and PharmEasy's platform.",
+    "opens": "Retail pharmacy and online consumer reach for Thyrocare-branded products: more than 10,000 pharmacies so far.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So of course, being a sister concern in the API group, Ascent is distributing these pregnancy kits across the country."
+   },
+   {
+    "date": "2026-05-07",
+    "kind": "acquisition",
+    "with": "Think Health Diagnostics Private Limited (wholly owned subsidiary)",
+    "what": "Board-approved equity infusion into the Think Health subsidiary.",
+    "opens": "Supports the insurance pre-policy checkup capability credited to the Think Health acquisition.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Investment in the equity shares of Think Health Diagnostics Private Limited, a Wholly Owned Subsidiary"
+   },
+   {
+    "date": "2026-02-24",
+    "kind": "joint_venture",
+    "with": "Kastipharm Group (Thyrocare Laboratories (Tanzania) Limited)",
+    "what": "Additional investment of USD 475,000 in compulsorily convertible preference shares of the Tanzania joint venture.",
+    "opens": "Continued build-out of the African diagnostics business.",
+    "value_cr": 4.33,
+    "doc": "F012",
+    "quote": "the Company has made an additional investment of USD 4,75,000 (equivalent to INR 4,32,91,500.00/-) in Thyrocare Tanzania"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Diagnostics is moving to the centre of clinical decisions and preventive care.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Diagnostics today has moved from a back-end support function to the centre of clinical decisions and preventive care."
+   },
+   {
+    "condition": "Health-tech platforms and insurers are expanding diagnostics, lifting demand from partners.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So I would say there's a lot of tailwinds in the partnership business as well."
+   },
+   {
+    "condition": "A weak rupee has led reagent vendors to ask for price increases. So far this has largely been offset through volume-based negotiation.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Of course, with the dollar being where it is, right, many of our vendors has come back requesting for price increases."
+   },
+   {
+    "condition": "Testing linked to GLP-1 weight-loss drugs has not yet materialised as expected.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "We haven't seen the uptick that we thought we would see on GLP, right?"
+   },
+   {
+    "condition": "The underlying pathology market grows at about 10-11% a year, below Thyrocare's growth of more than 20%.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "See, the market grows at 10%, right, 10%, 11%."
+   }
+  ],
+  "summary": "Thyrocare's core is still a B2B pathology business growing about 25% through franchise additions and partnerships. Several things are new around that core.\n\nThe biggest is specialty diagnostics (allergy and genomics, starting with NIPT). It was launched in May 2026 and is about 4% of pathology revenue. Management targets at least 10-15% of revenue over 3-5 years, down from 15-20% stated earlier in 2026, against a ₹7,000-10,000 crore market. It needs little capex (about ₹5-8 crore) and is said to earn roughly in line on EBITDA margin despite lower percentage gross margins.\n\nThe second is a move into branded consumer point-of-care products. It began with a ₹60 pregnancy kit distributed through group companies Ascent and PharmEasy, carries no revenue figure yet, and is not expected to add to earnings for at least three quarters because of marketing spend.\n\nSmaller items are:\n- Insurance and health-tech partnerships, with insurance up 45% in FY26.\n- The fast-growing Jaanch range, 2.5% of pathology revenue and up 58%.\n- Loss-making Tanzania, about ₹3 crore of revenue.\n\nSeparately, the company is exiting radiology by selling Nueclear Healthcare to Trovera for ₹141.4 crore. That sale took a ₹45 crore impairment in Q2 FY27 and will slightly lift growth and margins.\n\nManagement guides that new investments will hold company EBITDA margin around 31-31.5% long term. Doctor-led adoption of specialty and consumer sell-out of the kits remain unproven.",
+  "nothing_new_because": null
+ }
+}

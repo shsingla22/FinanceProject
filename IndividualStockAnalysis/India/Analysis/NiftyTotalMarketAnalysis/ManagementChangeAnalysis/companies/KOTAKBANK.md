@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## KOTAKBANK — Kotak Mahindra Bank Ltd.
 
@@ -10,9 +10,8 @@
 |---|---|---|---|---|
 | **Managing Director & CEO** | Ashok Vaswani (end of term; last day 2026-12-31) | Anup Kumar Saha (internal; from 2027-01-01) | announced, not yet effective | 2026-06-27 |
 
-- **Why Ashok Vaswani is leaving, in the filing's words:** “for personal reasons, he does not wish to seek re-appointment upon completion of his current term on December 31, 2026”
-- In the documents: “We wish to inform you that Mr. Ashok Vaswani, Managing Director & CEO of the Bank, has informed the Board of the Bank that, for personal reasons, he does not wish to seek re-appointment upon completion of his current term on December 31, 2026.” — [2026-10-01 General Updates](https://nsearchives.nseindia.com/corporate/KMBLTAB_01102026080559_SEIntimation.pdf) · [2026-09-10 General Updates](https://nsearchives.nseindia.com/corporate/KMBLTAB_10092026191514_SEIntimationResignationofMrManishKothari.pdf) · [2026-09-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/KOTAKBANK_ROID_98287_KMP_Doc.zip) · +1 more
-  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
+- **Why Ashok Vaswani is leaving, in the filing's words:** “for personal reasons, he does not wish to seek re-appointment upon completion of his current term on December 31, 2026.”
+- In the documents: “Kotak Mahindra Bank Limited (“Kotak” or “the Bank”) today announced that the Reserve Bank of India (“RBI”) has approved the appointment of Anup Kumar Saha as the Bank’s Managing Director & Chief Executive Officer (“MD & CEO”) for a period of three years, effective January 1, 2027.” — [2026-10-01 General Updates](https://nsearchives.nseindia.com/corporate/KMBLTAB_01102026080559_SEIntimation.pdf) · [2026-09-10 General Updates](https://nsearchives.nseindia.com/corporate/KMBLTAB_10092026191514_SEIntimationResignationofMrManishKothari.pdf) · [2026-09-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/KOTAKBANK_ROID_98287_KMP_Doc.zip) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-11-16 Shareholders meeting](https://nsearchives.nseindia.in/corporate/KMBLOMKAR_16112026152623_PostalBallotNoticeSEIntimation16112026.pdf) · [2026-10-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/KMBLTAB_24102026154235_OutcomeofBM24102026MDIDSIGNED.pdf) · [2026-10-01 General Updates](https://nsearchives.nseindia.com/corporate/KMBLTAB_01102026080559_SEIntimation.pdf) · [2026-09-10 General Updates](https://nsearchives.nseindia.com/corporate/KMBLTAB_10092026191514_SEIntimationResignationofMrManishKothari.pdf) · [2026-09-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/KOTAKBANK_ROID_98287_KMP_Doc.zip) · [2026-06-27 General Updates](https://nsearchives.nseindia.com/corporate/KOTAK_27062026150020_AV27062026.pdf) · +6 more
 
@@ -22,8 +21,8 @@
 |---|---:|---:|---:|
 | Revenue (₹ cr) | 56,237 | 65,669 | 69,781 |
 | Revenue growth (%) | 33.4 | 16.8 | 6.3 |
-| Financing profit (₹ cr) | -13,382 | -11,496 | -14,362 |
-| Financing profit margin (%) | -23.8 | -17.5 | -20.6 |
+| Financing profit (₹ cr) | -13,382 | -11,303 | -11,142 |
+| Financing profit margin (%) | -23.8 | -17.2 | -16.0 |
 | PAT (₹ cr) | 18,213 | 22,126 | 19,288 |
 | PAT growth (%) | 22.0 | 21.5 | -12.8 |
 | PAT margin (%) | 32.4 | 33.7 | 27.6 |
@@ -34,8 +33,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/KOTAKBANK.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹409.00 on 2026-06-25 (the close before) → ₹509.95 on 2026-11-26: **+24.7%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Ashok Vaswani** — Managing Director & CEO, date of taking the seat not on file.
@@ -45,14 +42,14 @@ When they took the seat is not in the documents or annual reports on file, so no
 | Mar 2021 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Revenue (₹ cr) | 32,820 | 69,781 | +16.3% a year over 5 years |
-| Financing profit (₹ cr) | -9,958 | -14,362 | — |
+| Financing profit (₹ cr) | -9,958 | -11,142 | — |
 | PAT (₹ cr) | 9,990 | 19,288 | +14.1% a year over 5 years |
-| Financing profit margin (%) | -30.3 | -20.6 | +9.7 pts |
+| Financing profit margin (%) | -30.3 | -16.0 | +14.3 pts |
 | ROE (%) | 11.8 | 10.6 | -1.2 pts |
 
 ### 4. Track record — the incoming management
 
-**Anup Kumar Saha** — Managing Director & CEO. from: internal; experience: over 32 years of professional experience, of which, 25 years has been in financial services; qualifications: B. Tech degree in Engineering from IIT Kharagpur and has also completed his MBA from IIM Lucknow.
+**Anup Kumar Saha** — Managing Director & CEO. from: internal; experience: over 32 years of professional experience, of which, 25 years has been in financial services across banking and non–banking financial institutions; qualifications: B. Tech degree in Engineering from IIT Kharagpur and has also completed his MBA from IIM Lucknow.
 
 The filing's own profile: “Mr. Anup Kumar Saha, currently Whole-time Director (Executive Director) of the Bank, has over 32 years of professional experience, of which, 25 years has been in financial services across banking and non–banking financial institutions. Mr. Saha joined the Bank in January 2026. In his role as Whole-time Director (Executive Director) of the Bank since March 2026, he oversees the entire Retail Bank, Government Business, Data Analytics and Marketing function.”
 
@@ -66,7 +63,7 @@ The filing's own profile: “Mr. Anup Kumar Saha, currently Whole-time Director 
 | Deputy CEO - Consumer, MSME, Marketing, Operations & Service and Digital platform | Bajaj Finance Limited (BAJFINANCE) | 2019 | 2022 |
 | President – Consumer Finance | Bajaj Finance Limited (BAJFINANCE) | 2017 | 2019 |
 | senior roles, leading Retail Secured Assets, Business Intelligence, Retail and Rural Collections, Credit Cards and Retail Structured Finance | ICICI Bank Limited (ICICIBANK) | 2003 | 2017 |
-| looking after credit cards, sales and analytics | GE Capital | 1999 | 2003 |
+| credit cards, sales and analytics | GE Capital | 1999 | 2003 |
 | production engineering | Bharat Heavy Electricals Limited (BHEL) | 1991 | 1995 |
 
 Results of **Bajaj Finance Limited** while they were Executive Director there (the filing's profile):

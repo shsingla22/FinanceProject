@@ -1,0 +1,679 @@
+{
+ "symbol": "AFFLE",
+ "stamp": "e26a71ebb29dbc5d0d8f082afdce248b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:14",
+ "usage": {
+  "input": 101282,
+  "output": 11114,
+  "seconds": 86
+ },
+ "cost_usd": 0.627408,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2972.0,
+   "sales_prev_ttm_cr": 2472.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 784.0,
+   "sales_growth_latest_quarter": 0.21174652241112835,
+   "opm_pct": 23.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 349
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746951",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628279",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527099",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837242",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733311",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Grant of Stock Options under Affle (India) Limited Employee Stock Option Scheme 2021'.",
+    "doc_id": "106439796",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — ' Grant Of Stock Options Under Affle (India) Limited Employee Stock Option Scheme - 2021'.",
+    "doc_id": "106444328",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106468498",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'equity shares under Affle (India) Limited Employee Stock Option Scheme, 2021'.",
+    "doc_id": "106470290",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Mr Sameer Sondhi as as Chief Executive Officer, North America and Chief Strategic Investments Officer, Developed Markets, designated as Senior Management Personnel. w.e.f. January 02, 2026.",
+    "doc_id": "106485801",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Affle Appoints Sameer Sondhi as Chief Strategic Investments Officer and CEO, North America\".",
+    "doc_id": "106485811",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Allotment of shares to Company's ESOP Trust'.",
+    "doc_id": "106494291",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Grant of Stock Options under Affle (India) Limited Employee Stock Option Scheme 2021'.",
+    "doc_id": "106509830",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Affle 3i Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514553",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Affle reports robust performance for Q3 & 9M FY2026\".",
+    "doc_id": "106514615",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Grant of two new Patents in India'.",
+    "doc_id": "106547370",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106548510",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Affle Strengthens Global Markets Anchoring aligning to its 10x Growth Plan; Announces PlannedLeadership Evolution\".",
+    "doc_id": "106548517",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Grant of Patent in India'.",
+    "doc_id": "106568590",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — ''Allotment of shares to Company's ESOP Trust'.",
+    "doc_id": "106586556",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Grant of Stock Options under Affle (India) Limited Employee Stock Option Scheme 2021'.",
+    "doc_id": "106612950",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Please find attached the Outcome of Board Meeting held on May 9, 2026",
+    "doc_id": "106615957",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Affle reports robust performance for Q4 & 12M FY2026\".",
+    "doc_id": "106615983",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106616030",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Grant of Patent in India'.",
+    "doc_id": "106661164",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106662638",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated 0 ,",
+    "doc_id": "106663999",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'allotment of warrants '.",
+    "doc_id": "106666889",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Grant of Patent in India'.",
+    "doc_id": "106672199",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Allotment of equity shares under Affle (India) Limited Employee Stock Option Scheme, 2021'.",
+    "doc_id": "106711413",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Affle 3i Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733190",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Please find attached unaudited Standalone and Consolidated Financial Results of the Company for the first quarter ended June 30, 2026.",
+    "doc_id": "106733297",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Affle reports robust performance for Q1 FY2027\".",
+    "doc_id": "106733384",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-2026.",
+    "doc_id": "106758746",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — the Letter to be sent to the Shareholders.",
+    "doc_id": "106758847",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'receipt of exercise request from Promoter of the Company, Affle Holdings Pte. Ltd.' for conversion of warrants into equity shares'.",
+    "doc_id": "106820139",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Stay Order granted by Hon ble Supreme Court of India on Corporate Insolvency Resolution Process (CIRP) proceedings of Bobble pending before the National Company Law Tribunal (NCLT)'.",
+    "doc_id": "106820393",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Affle 3i Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837080",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Affle reports robust performance for Q2 & H1 FY2027\".",
+    "doc_id": "106837441",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Affle 3i Limited has informed the Exchange that Affle 3iL Ltd. ( Affle ), wholly owned step down subsidiary of the Company has entered into a definitive merger agreement to acquire Perion Network Ltd., Israel.",
+    "doc_id": "106838815",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Affle to acquire Perion, to scale its CPCU business across Developed markets\".",
+    "doc_id": "106838816",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Shareholders' Letter in lieu of Earnings call",
+    "doc_id": "106838817",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — update on acquisition of Perion Network Ltd",
+    "doc_id": "106885702",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Affle 3i is a global advertising-technology company. Its AI-powered 'Consumer Platform Stack' places ads on mobile apps, connected TV (CTV) and other connected devices, and it is paid mainly per converted user (CPCU), for example per app install, purchase or booking. The CPCU model supplied 99.8% of revenue in H1 FY2027. Advertisers come from four verticals: e-commerce, entertainment and edtech (E); fintech, foodtech and FMCG (F); gaming and groceries (G); and healthtech and hospitality & travel (H). About 75% of revenue came from direct customers in H1 FY2027. By geography, India & Emerging Markets were 73.0% of H1 FY2027 revenue and Developed Markets 27.0%. Latest-quarter (Q2 FY2027) revenue was ₹783.6 crore, up 21.2% year on year, with a 23.2% EBITDA margin.",
+  "new": [
+   {
+    "name": "Acquisition of Perion Network (Israel)",
+    "kind": "acquisition",
+    "what": "On 1 November 2026 an Israeli step-down subsidiary signed a definitive all-cash merger agreement to buy 100% of Perion Network at US$11.70 per share, an implied equity value of about US$420 million. Perion operates mainly in the USA, Canada, Israel and Europe. This is the 'larger M&A' management had been preparing for, funded partly by promoter warrants. On 12 December 2026 Perion said it had received a competing proposal from a third party during its go-shop period. Perion's board has not changed its recommendation, but the deal is now uncertain.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Definitive agreement dated 1 November 2026; competing proposal disclosed 12 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3570,
+     "capex_cr": null,
+     "target": "Close the larger M&A by early 2027; the combined entity to deliver at least 20% growth and be accretive on the bottom line",
+     "market": null
+    },
+    "numbers_note": "The US$420 million implied equity value is converted at ₹85 per US$ (no rate is stated in the filing), giving about ₹3,570 crore. That is more than the company's trailing four-quarter sales of ₹2,972 crore. The termination fee payable to Affle if Perion accepts a superior offer is about US$14.7 million, roughly ₹125 crore at ₹85. The documents give no Perion revenue or profit.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the price (about US$420 million, roughly ₹3,570 crore) and not Perion's revenue, so its share of combined sales cannot be sized from these documents.",
+    "earnings_effect": "Management says any acquisition must be accretive on the bottom line and must not slow growth. In the past, acquired businesses ran at lower margins and took one to three years to be converted to the CPCU model.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "at US$ 11.70 per share in an all cash transaction for an implied equity value of ~US$ 420 million."
+     },
+     {
+      "doc": "F038",
+      "quote": "Perion is contractually obligated to pay the Company a termination fee of approximately USD14.7Mn in accordance with the Agreement."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think we are clear that any acquisition that we would do has to be accretive on the bottom line."
+     }
+    ],
+    "watch": "A third-party competing proposal may lead Perion to terminate the agreement, and if the deal closes, Perion's size, margins and conversion to the CPCU model are all undisclosed."
+   },
+   {
+    "name": "AdColony SDK, platform and brand assets",
+    "kind": "acquisition",
+    "what": "In June 2026 a subsidiary agreed to buy the AdColony assets from DT (formerly Digital Turbine). These include the AdColony SDK for iOS and Android, the tech platform, existing publisher and mediation integrations, and the brand. Management aims to activate over 100,000 mobile apps reaching over 500 million connected devices in Developed Markets this year, using existing teams. The assets give Affle its own supply-side reach among publishers in Developed Markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Asset purchase agreement announced 13–16 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "activating over 100,000 mobile apps to reach over 500 million connected devices in Developed Markets this year",
+     "market": null
+    },
+    "numbers_note": "The purchase price is not stated in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or revenue target is given for the AdColony assets; only an app and device reach target is stated.",
+    "earnings_effect": "Management expects it to help margin expansion. It says no large ongoing investment is needed and the work runs through existing business-development teams.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "to acquire select strategic AdColony assets including the AdColony SDK for Android and iOS devices, tech platform, existing integration with in-app publishers and mediation platforms, the brand name, domain and the goodwill exclusively related to the assets."
+     },
+     {
+      "doc": "T1",
+      "quote": "We aim to unlock significant competitive advantage by activating over 100,000 mobile apps to reach over 500 million connected devices in Developed Markets this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is not that we have to invest any humongous amount of ongoing capital."
+     }
+    ],
+    "watch": "Whether publishers actually integrate the AdColony SDK at the targeted scale, and whether that turns into revenue, has not yet been reported."
+   },
+   {
+    "name": "Connected TV and cross-screen conversions",
+    "kind": "product",
+    "what": "Affle extends its CPCU model from mobile to CTV. It links TV ads to phones in the same household through smart QR codes and its 'Household Sync' feature. Management calls CTV a pillar of India growth and is pitching it as a way to move advertisers' linear-TV budgets onto CPCU. Case studies include Domino's and JBL. Digital out-of-home screens are a smaller add-on.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Highlighted from the Q3 FY2026 call (February 2026) onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No CTV revenue is disclosed; CTV revenue sits inside CPCU revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no CTV revenue or target, only case-study results such as a more than 60% increase in new converted diners for Domino's.",
+    "earnings_effect": "Not stated. Management says premium placements such as CTV are part of the data and inventory investment that has lowered gross margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The third pillar would be CTV. We are doing exceptionally well on CTV and are consistently winning industry awards"
+     },
+     {
+      "doc": "P2",
+      "quote": ">60% increase in new converted diners on the app (Q1 FY27 vs Q4 FY26)"
+     },
+     {
+      "doc": "T1",
+      "quote": "At the moment, CTV is showing very positive engagement with our consumers."
+     }
+    ],
+    "watch": "CTV revenue is not broken out, so its actual contribution to growth cannot be checked."
+   },
+   {
+    "name": "Push into Developed Markets (US focus)",
+    "kind": "geography",
+    "what": "Developed Markets are an existing segment, but the company is now investing to raise their share. It has hired a North America CEO, is spending on verticalised data and inventory, and has made the AdColony and Perion moves. Developed Markets grew 22.3% year on year in Q2 FY2027 and were 26.3% of revenue. Management says unit economics there are better than in Emerging Markets.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Existing segment; renewed push through FY2026–FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY2027",
+     "share_of_sales_pct": 26.3,
+     "growth_pct": 22.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will be growing at least at 20%+ in Developed Markets consistently",
+     "market": "Developed Markets would easily take more than 50% of the share of the ad budgets"
+    },
+    "numbers_note": "The 26.3% share and 22.3% growth are for Q2 FY2027. The H1 FY2027 share was 27.0%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Developed Markets are already 26.3% of Q2 FY2027 revenue and growing slightly faster than the company. The Perion deal, if completed, would add operations mainly in the USA, Canada, Israel and Europe.",
+    "earnings_effect": "Management says unit economics are better in Developed Markets. However, investment in data and inventory has cut gross margin, and management expects that pressure to last about one more year before margins recover.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Developed Markets, which grew by 20.7% y-o-y and contributed 27.8% of our revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "So when we go to Developed Markets, we are seeing better unit economics in that sense."
+     },
+     {
+      "doc": "T1",
+      "quote": "we see that we will be growing at least at 20%+ in Developed Markets consistently."
+     }
+    ],
+    "watch": "An analyst estimated Developed Markets growth at only about 11–12% excluding currency effects, which management disputed."
+   },
+   {
+    "name": "Agentic AI tools and human-vs-non-human traffic filtering",
+    "kind": "technology",
+    "what": "The company has added the Niko agentic AI campaign-optimisation engine and OpticksAI to its stack. It has also received patents covering fraud detection and the vetting of AI agents across 'autonomous/agentic intelligent connected devices' (AICDs). Management presents the ability to tell human engagement from AI-agent or bot engagement as a key differentiator as AI-generated content and agents spread.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Niko and OpticksAI integrated during FY2026; agent-monitoring patent granted June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The patent portfolio stood at 40 unique patents (18 granted) as of Q2 FY2027.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are capabilities inside the existing CPCU platform. No separate revenue is stated.",
+    "earnings_effect": "Management credits AI automation for flat employee costs and operating leverage. No revenue effect is quantified.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Niko, our most advanced next generation agentic AI optimization engine, enables fully automated self-service mode with concurrent and real-time decisioning across bidding, targeting, and budget allocation."
+     },
+     {
+      "doc": "F020",
+      "quote": "it ensures that only verified and high-performing agents engage with consumers across agentic/autonomous intelligent connected devices (AICDs)."
+     },
+     {
+      "doc": "T2",
+      "quote": "With the advent of agentic AI and the explosion of AI-generated apps or content on the Internet, this particular intellectual property or proposition or capability of Affle's 3i Consumer Platform Stack is becoming an outstanding differentiator as we talk to the advertisers."
+     }
+    ],
+    "watch": "Management says agentic advertising will evolve over five years, so any monetisation of this differentiator is still undemonstrated."
+   },
+   {
+    "name": "GenAI apps / LLM platforms as a new advertiser vertical",
+    "kind": "customer_class",
+    "what": "Management says it is running its own integrations and experiments with ads on LLM platforms. It expects GenAI apps to become a new advertiser vertical within category G, both buying user acquisition and seeking ad monetisation. This is at the experimentation stage.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussed on the Q4 FY2026 call (May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer or target figures are given; only experimentation is described.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are doing our own integrations and experimentations around it."
+     },
+     {
+      "doc": "T2",
+      "quote": "In the category G, soon we'll talk about GenAI apps as a vertical or as a category of advertisers, the new age GenAI apps, which will also need to do 2 things."
+     }
+    ],
+    "watch": "No named customers or revenue yet, and this item was not mentioned again in the August 2026 call."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-01",
+    "kind": "acquisition",
+    "with": "Perion Network Ltd. (Israel)",
+    "what": "Definitive all-cash merger agreement for 100% of Perion at US$11.70 per share, an implied equity value of about US$420 million",
+    "opens": "Scale in Developed Markets: customers, sales teams and operations mainly in the USA, Canada, Israel and Europe",
+    "value_cr": 3570,
+    "doc": "F036",
+    "quote": "at US$ 11.70 per share in an all cash transaction for an implied equity value of ~US$ 420 million."
+   },
+   {
+    "date": "2026-06-16",
+    "kind": "acquisition",
+    "with": "DT (formerly Digital Turbine)",
+    "what": "Asset purchase of the AdColony SDK, tech platform, publisher integrations, brand and domain, alongside an ongoing commercial partnership with DT",
+    "opens": "Its own SDK reach into mobile publishers in Developed Markets",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "to acquire select strategic AdColony assets including the AdColony SDK for Android and iOS devices, tech platform, existing integration with in-app publishers and mediation platforms, the brand name, domain and the goodwill exclusively related to the assets."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's restrictions on real-money gaming (RMG) removed a previous advertiser segment",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "You can assume about INR 10 crores to INR 12 crores of revenue on the base effect for the Q3 of the last year, which has not occurred in this quarter."
+   },
+   {
+    "condition": "US dollar movements forced CPCU-rate adjustments to protect clients' local-currency returns, squeezing margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we are actually passing some of the benefit to advertisers because of the currency adjustments that are happening. That has actually impacted the margins in the short term a little bit."
+   },
+   {
+    "condition": "AI expanding digital advertising and ROI-based ad spending",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In ad tech, AI will be a clear tailwind, whether it is the walled gardens, whether it is Affle, whether it is the other competitors."
+   },
+   {
+    "condition": "Rising consumer time spent on connected devices",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The time spent on digital content consumption is actually going up across the board, across markets and I believe this trend would continue."
+   },
+   {
+    "condition": "Geopolitical events softened some markets and verticals in early 2026",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Last quarter was a tough quarter geopolitically - Jan, Feb, March 2026 was a tough quarter and it was a quarter without the benefit of festive seasonality."
+   }
+  ],
+  "summary": "Affle's core CPCU ad-tech business is growing steadily at about 20–21% a year. What is genuinely new is mostly inorganic and aimed at Developed Markets. The largest item is the November 2026 agreement to buy Perion Network for about US$420 million, roughly ₹3,570 crore at ₹85 per US$, which is more than Affle's trailing sales of ₹2,972 crore. However, the documents give no Perion revenue or margins, and a competing bidder emerged in December 2026. If Perion takes that offer, Affle would instead receive a termination fee of about US$14.7 million. Earlier, the June 2026 AdColony asset purchase gave Affle its own SDK, and management targets 100,000 apps and 500 million devices in Developed Markets, but no revenue is attached to it yet. Organically, CTV and cross-screen conversions, agentic AI tools, human-vs-non-human traffic filtering, and early experiments with GenAI apps as advertisers are extensions of the platform, with no separate revenue disclosed. Management says acquisitions must be accretive and keep combined growth at 20% or more. Meanwhile, investment in Developed Markets is depressing gross margin for about one more year. The size of every new item is unproven from these documents.",
+  "nothing_new_because": null
+ }
+}

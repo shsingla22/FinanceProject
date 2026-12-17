@@ -115,7 +115,7 @@ From the documents:
 - *call of 29 Oct 2026* — “So, a 50% increase in the gold prices has resulted to an expansion of margin by 62 basis points.”
 - *call of 29 Oct 2026* — “The moderation in growth during the 2nd Quarter was primarily attributable to the shift in festive demand.”
 
-**Across the industry** (Gems, Jewellery And Watches): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Gems, Jewellery And Watches): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

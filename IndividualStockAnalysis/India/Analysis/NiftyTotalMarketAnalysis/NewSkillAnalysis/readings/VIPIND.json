@@ -1,0 +1,675 @@
+{
+ "symbol": "VIPIND",
+ "stamp": "686624c0e3df681a325eef441154f22e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:58",
+ "usage": {
+  "input": 98051,
+  "output": 7636,
+  "seconds": 60
+ },
+ "cost_usd": 0.544924,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1936.0,
+   "sales_prev_ttm_cr": 1962.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 468.0,
+   "sales_growth_latest_quarter": 0.15270935960591125,
+   "opm_pct": -7.0,
+   "industry": "Plastic Products - Consumer",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 897
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — VIP Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444452",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451093",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — JM Financial Ltd has submitted to the Exchange a post offer advertisement under Regulation 18(12) of the SEBI(SAST) Regulations, 2011, as amended ( \"SEBI (SAST) Regulations\") for the attention of the public shareholders of the company.",
+    "doc_id": "106454952",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106474230",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474246",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Intimation of Revised Disclosure under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106481135",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484477",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484482",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513534",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — VIP Industries Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106535720",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106543888",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates on the recent development and clarification on status of the litigation proceedings relating to the usage of the trademark \"CARLTON\" by the company in India in connection with the travel luggage.",
+    "doc_id": "106548164",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Action(s) initiated or orders passed — VIP Industries Limited has informed the Exchange that Goods & Service Tax Department, Maharashtra have concluded their inspection/search proceedings.",
+    "doc_id": "106551829",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — VIP Industries Limited has informed the Exchange that the Nomination and Remuneration Committee of the Company at its meeting held today i.e. March 10, 2026, has approved the grant of 1,80,000 Employee Stock Appreciation Rights ( ESARs ) to the eligible employees under the VIP Employees Stock Appreciation Rights Plan 2018.",
+    "doc_id": "106553864",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026 where they, inter alia, considered and approved appointment of Mr. Rahul Poddar as Chief Financial Officer and Key Managerial Personnel (part of the Senior Management Team) w.e.f March 11, 2026, on the recommendation of the Nomination and Remuneration Committee and Audit Committee.Mr. Manish Desai, has relinquished his position as Chief Financial Off",
+    "doc_id": "106553921",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106577698",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Management — appointment of Mr. Alok Pathak as Chief Sales Officer of the Company and part of Senior Management Team with effect from April 28, 2026.",
+    "doc_id": "106602546",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Confirmation by the Company on non-applicability of Large Corporate Disclosure Requirements'.",
+    "doc_id": "106602601",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — VIP Industries Limited has informed the Exchange that the Nomination and Remuneration Committee of the Board of Directors of the Company via the Circular Resolution dated April 27, 2026, has approved the grant of 1,20,000 Employee Stock Appreciation Rights ( ESARs ) to the eligible employee under its VIP Employees Stock Appreciation Rights Plan 2018",
+    "doc_id": "106602898",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Cessation — Cessation of Mr Ashitosh Sheth as Company Secretary & Compliance Officer & Key Managerial Personnel of the company w.e.f. May 04, 2026.",
+    "doc_id": "106608662",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106608673",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — VIP Industries Limited has submitted to the Exchange, the Audited financial results (Standalone & Consolidated) for the quarter and year ended March 31, 2026 and recommended the appointment of M/s. Deloitte Haskins & Sells Chartered Accountants LLP, as the statutory auditors of the Company for a term of 5 years i.e. from the conclusion of 59th Annual General Meeting to be held in current year i.e ",
+    "doc_id": "106625255",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — investor presentation on the business and financial performance of the Company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106625610",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106627967",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106628048",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026 i.e. circular resolutions approved by the Board of Directors of the Company on May 26, 2026.",
+    "doc_id": "106641864",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106641902",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106641913",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106641950",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"VIP unveils a refreshing new Travel VIP Campaign: Unveils three new collections for the Modern Indian Traveller\".",
+    "doc_id": "106651298",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106651546",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26.",
+    "doc_id": "106717945",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 03, 2026 for Change in Management.",
+    "doc_id": "106721770",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106721773",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — VIP Industries Limited has informed the Exchange that on recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company at its meeting held today i.e. August 3, 2026, has approved the appointment of Ms. Shalaka Koparkar (ACS NO. 25314) as Company Secretary & Compliance Officer and Key Managerial Personnel of the Company w.e.f. August 3, 2026.",
+    "doc_id": "106721787",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation — Resignation of Mr Rahul Poddar as Chief Financial Officer and Key Managerial Personnel of the company w.e.f. close of business hours of August 31, 2026 due to personal and family reasons, to devote time to take health care of an immediate family member.",
+    "doc_id": "106721794",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — VIP Industries Limited has informed the Exchange that the Board of Directors of the Company, upon the recommendation of the Nomination and Remuneration Committee and Audit Committee has approved appointment of Mr. Narayan Saraf as Chief Financial Officer (CFO) and Key Managerial Personnel of the Company w.e.f. September 1, 2026.",
+    "doc_id": "106721800",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — VIP Industries Limited has informed the Exchange that the Nomination and Remuneration Committee of the Company at its meeting held today i.e. August 3, 2026, has approved the grant of 1,50,000 Employee Stock Appreciation Rights (ESARs ) to the eligible employees under the VIP Employees Stock Appreciation Rights Plan 2018.",
+    "doc_id": "106721821",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106722069",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — VIP Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739628",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — investor presentation on the business and financial performance of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106739678",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"VIP Industries registers a Revenue Uptrend within Two Quarters under the New Management Team\".",
+    "doc_id": "106739694",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — VIP Industries Limited has informed the Exchange that the Board its meeting held today, i.e., Friday, September 18, 2026, has, inter alia, approved the proposal for raising funds for an aggregate amount not exceeding &#8377; 500 crores (Rupees Five Hundred Crores) during FY 2026-27, in one or more tranches. The funds may be raised through the issuance of equity shares having a face value of &#8377",
+    "doc_id": "106784489",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — VIP Industries Limited has submitted to the Exchange, the financial results for the Quarter and half year ended September 30, 2026.",
+    "doc_id": "106857266",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"VIP Industries Delivers 15% Revenue Growth in Q2, Led by Successful New Product Launches.\".",
+    "doc_id": "106857371",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106874235",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874237",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 03, 2026 commenced at 03:00 p.m. and concluded at 4:10 p.m. has considered and approved the issuance of fully paid-up equity shares of the Company of face value of &#8377;2 each for an amount not exceeding &#8377;400 crores (Rupees Four Hundred Crores) by way of a rights issue to the eligible equity shareholders of the Company (the Rights Issue ), as on th",
+    "doc_id": "106877784",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Rights Issue — In continuation of our prior intimation dated November 30, 2026, we wish to inform you that:The Board of Directors of the Company (the Board ) at its meeting held on December 3, 2026 commenced at 03:00 p.m. and concluded at 4:10 p.m. has considered and approved the issuance of fully paid-up equity shares of the Company of face value of &#8377;2 each for an amount not exceeding &#8377;400 crores (R",
+    "doc_id": "106877793",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106878095",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "V.I.P. Industries makes and sells travel luggage and bags in India. Its range covers hard-side and soft-side trolleys, laptop cabin trolleys, duffles, backpacks, business satchels, travel accessories and ladies' handbags, sold under five brands: VIP, Skybags, Aristocrat, Alfa and Caprese. It sells through about 14,000 points of sale, about 350 exclusive brand outlets and online channels. It makes goods in-house at plants in Nashik (India) and in Bangladesh. In the second half of FY2025-26, offline plus Caprese brought in ₹724 crore (about 82%) and online ₹159 crore (about 18%) of overall revenue of ₹884 crore. Full-year FY26 consolidated revenue was ₹1,858 crore, with a pre-exceptional loss before tax of ₹416 crore. Control passed from the Piramal family to the Multiples private equity group in September–December 2025.",
+  "new": [
+   {
+    "name": "Travel VIP new collections (VIP Classic, VIP Flex, VIP Pod) and refreshed portfolio",
+    "kind": "product",
+    "what": "Under the new management the company cut its SKU count and launched three new VIP collections in early 2026, backed by the 'Travel VIP' campaign. These collections have feature-led designs: a flexing front flap for quick access, an integrated coffee and mobile holder, and a 90:10 opening structure in the related VIP Maxx Plus range. The company's Q2 FY27 press release credits the return to 15% revenue growth to these new product launches. The latest quarter's sales were ₹468 crore, up 15.3% year on year. These are refreshes within the company's core luggage category, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Early 2026 (campaign press release filed 1 June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY 2026-27 is the year of growth restart",
+     "market": null
+    },
+    "numbers_note": "The 15% Q2 growth figure applies to the whole company. The documents do not give revenue for the new collections themselves.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the new collections. They state only that company-wide Q2 FY27 revenue growth of about 15% was led by new launches.",
+    "earnings_effect": "Not stated. The latest quarter's operating margin was still -7% despite the revenue growth.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In early 2026, VIP launched Travel VIP, a campaign introducing three distinct new collections engineered for the evolving demands of the modern Indian traveller: VIP Classic, VIP Flex, and VIP Pod."
+     },
+     {
+      "doc": "F045",
+      "quote": "VIP Industries Delivers 15% Revenue Growth in Q2, Led by Successful New Product Launches"
+     }
+    ],
+    "watch": "The growth is against a year when sales were deliberately compressed, and margins remain negative, so it is unproven whether the new range can restore profitability."
+   },
+   {
+    "name": "OEM partnerships in international business",
+    "kind": "customer_class",
+    "what": "In its export and international business, the company says it has made progress in adding Original Equipment Manufacturer (OEM) partnerships. It describes these as a more stable, scalable revenue stream to offset volatile traditional markets, which were hit by the Middle East conflict. Its R&D work also lists increased potential for OEM orders as a benefit.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total foreign exchange earned in FY26 was ₹56.06 crore. This covers all export inflows, not OEM alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No OEM revenue, customers or orders are disclosed. Total foreign exchange inflow of ₹56 crore is about 3% of ₹1,936 crore of sales and is an upper reference for exports, not a measure of OEM business.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has also made steady progress in expanding its Original Equipment Manufacturer (OEM) partnerships, which are expected to provide a more stable and scalable revenue stream, partially offsetting volatility in traditional markets."
+     },
+     {
+      "doc": "R1",
+      "quote": "Increased potential for OEM orders."
+     }
+    ],
+    "watch": "No OEM customer, order or revenue is named, so its size is unknown."
+   },
+   {
+    "name": "Bangladesh manufacturing ramp-up",
+    "kind": "capacity",
+    "what": "The company has owned manufacturing subsidiaries in Bangladesh since 2017–2018. The new management says these were operating well below potential, and that they returned to profitability in FY26 through better utilisation and cost efficiency. A further 'Bangladesh manufacturing ramp-up' is named as a FY27 priority.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Subsidiaries incorporated 2017–2018; turnaround in FY2025-26",
+    "numbers": {
+     "revenue_cr": 379.92,
+     "revenue_period": "FY2025-26 (turnover of three Bangladesh subsidiaries)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Bangladesh manufacturing ramp-up",
+     "market": null
+    },
+    "numbers_note": "The revenue figure is the sum of the AOC-1 turnovers of VIP Industries BD Manufacturing (₹147.36 crore), VIP Luggage BD (₹217.69 crore) and VIP Accessories BD (₹14.87 crore). The documents do not say how much of this is sold within the group. VIP Luggage BD made a loss after tax of ₹16.40 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a supply base rather than a sales line. No capacity or output target is stated.",
+    "earnings_effect": "The company says the plants returned to profitability and that the ramp-up targets cost efficiency. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our Bangladesh manufacturing facility returned to profitability, reflecting improved utilisation and cost efficiency."
+     }
+    ],
+    "watch": "One of the Bangladesh units still lost ₹16.40 crore in FY26."
+   },
+   {
+    "name": "Alfa brand relaunch for value-seeking consumers",
+    "kind": "product",
+    "what": "A dedicated team was set up to relaunch Alfa, which the company positions as its branded offer for value-seeking consumers. Alfa launched an Instagram page in December 2025 and is included on the new multi-brand website.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY2025-26 (Instagram page December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for Alfa.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A dedicated team was created to relaunch Alfa, bringing focussed attention to the brand’s next phase of growth."
+     },
+     {
+      "doc": "R1",
+      "quote": "Alfa's Instagram page, launched in December 2025, has already crossed 12,000 followers."
+     }
+    ],
+    "watch": "Value-segment luggage faces price competition, and there is no evidence yet of Alfa sales."
+   },
+   {
+    "name": "Multi-brand D2C website and Gen-AI commerce",
+    "kind": "product",
+    "what": "In FY26 the company launched a rebuilt website. It is a single multi-brand storefront for all five brands, with an omnichannel loyalty programme and express checkout. Its products are discoverable on Gen-AI platforms, with infrastructure in place for direct commerce through them. The company is building this while its online channel as a whole is still declining.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total online revenue (all platforms) was ₹159 crore in H2 FY26, down 34%. D2C revenue is not separately stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No D2C revenue is disclosed. Online overall was about 18% of H2 FY26 revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "At its core is a single multi-brand storefront, enabling cross-brand discovery across the portfolio"
+     },
+     {
+      "doc": "R1",
+      "quote": "VIP products are now discoverable on Gen-AI platforms, with the infrastructure in place to enable direct commerce through Gen-AI platforms"
+     }
+    ],
+    "watch": "Management says online recovery 'will take longer', and D2C scale is undisclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "District, Zomato, PVR Cinemas, EaseMyTrip, MakeMyTrip",
+    "what": "Consumer-platform marketing tie-ups to support offline sales",
+    "opens": "Customer acquisition and offers through travel and lifestyle platforms. These are marketing tie-ups, not new businesses.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The offline experience was strengthened through loyalty programmes, extended warranties, bank offers, and tie-ups with everyday consumer platforms — from District and Zomato to PVR Cinemas and flight aggregators like EaseMyTrip and MakeMyTrip — alongside hyper-local outreach programmes."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising travel in India, driven by infrastructure investment",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India's travel boom shows no signs of slowing, powered by continued investment in airports, trains and roads, putting travel within reach of more people than ever before."
+   },
+   {
+    "condition": "Intensifying competition, and the company's online channel remains weak",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The online channel remains under pressure, and its recovery will take longer."
+   },
+   {
+    "condition": "Middle East conflict hurting export demand, freight and currency",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Financial Year 2025–26 was significantly impacted by geopolitical developments, particularly the conflict in the Middle East."
+   },
+   {
+    "condition": "More road-trip travel creating demand for car-trunk luggage (Skybags Trunk)",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Getaways by personal vehicle are on the rise, and luggage built for the overhead bin doesn't always work for the car trunk."
+   },
+   {
+    "condition": "Exposure to polymer raw-material price swings",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Company is exposed to a Commodity Price Risk in relation risk and hedging activities to various types of Polymers used as input Raw Materials"
+   }
+  ],
+  "summary": "VIP is a turnaround of an established luggage maker under a new private-equity owner (Multiples), not a company entering new businesses. In FY26 the new team took large inventory provisions and cut primary sales, and revenue fell 14.7% to ₹1,858 crore with a ₹416 crore pre-exceptional loss. Most of what is new is refreshment of the core business. This includes new VIP collections (Classic, Flex, Pod), an Alfa relaunch, pricing guardrails, a multi-brand D2C website, a Bangladesh manufacturing ramp-up, and early OEM partnerships in exports. None of these has stated revenue, so none can be sized against ₹1,936 crore of trailing sales. Revenue has turned back up, with the latest quarter at ₹468 crore, up 15.3%, which the company credits to new launches. However, the latest operating margin is still -7%. The Board has approved a rights issue of up to ₹400 crore (December 2026), which signals continued funding needs. Whether the refreshed range and lower cost base restore profits, and whether online recovers, are still unproven.",
+  "nothing_new_because": null
+ }
+}

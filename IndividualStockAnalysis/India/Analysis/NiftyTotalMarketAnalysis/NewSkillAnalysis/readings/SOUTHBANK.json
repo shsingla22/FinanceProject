@@ -1,0 +1,1111 @@
+{
+ "symbol": "SOUTHBANK",
+ "stamp": "716bddb04f11a5a7cae89dddb7eb49dd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:30",
+ "usage": {
+  "input": 137192,
+  "output": 12667,
+  "seconds": 102
+ },
+ "cost_usd": 0.802108,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10501.0,
+   "sales_prev_ttm_cr": 9513.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2796.0,
+   "sales_growth_latest_quarter": 0.16161196510178644,
+   "opm_pct": 4.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 508
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825470",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706832",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106621404",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502571",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818628",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700283",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank.'.",
+    "doc_id": "106448795",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Business Updates for the quarter ended December 31, 2025'.",
+    "doc_id": "106485302",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Compliance as per Regulation 57 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 for the quarter ended December 31, 2025.'.",
+    "doc_id": "106487964",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015'.",
+    "doc_id": "106487989",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — The South Indian Bank Limited has submitted to the Exchange, Outcome of Board Meeting/Submission of Unaudited Financial Results for the quarter and nine months ended 31st December, 2025.",
+    "doc_id": "106498099",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Disclosure under Regulation 54 of SEBI (LODR) Regulations, 2015.'.",
+    "doc_id": "106498116",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"South Indian Bank Scripts Another Record Quarter with Rs. 374 Crores Net Profit\".",
+    "doc_id": "106498183",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release (Revised) — a revised press release dated January 15, 2026, titled \"South Indian Bank Scripts Another Record Quarter with Rs. 374 Cr. Net Profit\".",
+    "doc_id": "106498292",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106498420",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank'.",
+    "doc_id": "106500050",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Proposed Strike in the Bank on January 27, 2026",
+    "doc_id": "106506438",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106512081",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 -Appointment of Sri. Jose Joseph Kattoor as the Non-Executive Part Time Chairman (Independent Director) of the Bank",
+    "doc_id": "106518383",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank.'.",
+    "doc_id": "106538951",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank'.",
+    "doc_id": "106560540",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 21, 2026.",
+    "doc_id": "106563237",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 21, 2026.",
+    "doc_id": "106563239",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Appointment — Appointment of Mr Thomson Thomas as Non- Executive Independent Director of the company w.e.f. March 23, 2026.",
+    "doc_id": "106563241",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563243",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106563246",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Cessation — Cessation of Mr V J Kurian as Chairman of the company on March 22, 2026.",
+    "doc_id": "106563248",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Appointment — Appointment of Mr Jose Joseph Kattoor as Non-Executive Part Time Chairman (Independent Director)of the company w.e.f. March 23, 2026.",
+    "doc_id": "106563249",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Business Updates for the financial year ended March 31, 2026",
+    "doc_id": "106577462",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 '.",
+    "doc_id": "106579616",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — The South Indian Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611015",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Press release on Audited Financial Results (Standalone and Consolidated) for the quarter/financial year ended 31st March, 2026.\".",
+    "doc_id": "106611267",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Approval granted by the Reserve Bank of India (RBI) to Kotak Mahindra Bank Limited for acquiring aggregate holding of up to 9.99% of the paid-up share capital or voting rights in the Bank",
+    "doc_id": "106613188",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank'",
+    "doc_id": "106627993",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Senior Management Personnel of the Bank",
+    "doc_id": "106628096",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Cessation — Cessation of BIJI S S as Chief General Manager and Head of Branch Banking, Liabilities, Micro & Small Enterprises and Third P of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106628119",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106637066",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Cessation — Cessation of Ms. BIJI S S as Chief General Manager of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106666004",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Commencement of commercial production/operations — Opening of New Branch",
+    "doc_id": "106679891",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Business Updates for the Quarter ended June 30, 2026'.",
+    "doc_id": "106683619",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106684574",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Disclosure of material issue — The South Indian Bank Limited has informed regarding the RBI approval for appointment of Mr. Mahesh Muralidhar Pai as Managing Director & CEO of the Bank",
+    "doc_id": "106689938",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — the RBI approval for appointment of Mr. Mahesh Muralidhar Pai as Managing Director & CEO of the Bank",
+    "doc_id": "106689971",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — The South Indian Bank Limited has submitted to the Exchange regarding Outcome of the Board Meeting - Submission of Unaudited Financial Results for the quarter ended 30th June, 2026",
+    "doc_id": "106700019",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — Press release on Unaudited Financial Results of the Bank for the quarter ended 30th June2026.",
+    "doc_id": "106700110",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106700525",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'The Board of Directors of the Bank at their meeting held on 16 July 2026 decided to hold the 98th Annual General Meeting (AGM) of the Bank on Thursday, August 20, 2026 through Video Conferencing ( VC ) / Other Audio Visual Means ( OAVM ) and fixation of Record date/Cut-off date/Book Closure",
+    "doc_id": "106700574",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank'.",
+    "doc_id": "106702651",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Disclosure under SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106708713",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Commencement of commercial production/operations — Opening of New Branch",
+    "doc_id": "106711808",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Letter to shareholders pursuant to Regulation 36(1)(b) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106712661",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Commencement of commercial production/operations — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Opening of New Branches",
+    "doc_id": "106746922",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank'.",
+    "doc_id": "106748693",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106751556",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106752289",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Cessation — Cessation of Mr SIVARAMAN K as Senior General Manager of the company w.e.f. September 05, 2026.",
+    "doc_id": "106752503",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Retirement — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106761356",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Retirement — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015- Change in Senior Management Personnel of the Bank",
+    "doc_id": "106762867",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106778057",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781307",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106782222",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106782846",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Appointment — Appointment of Mr Ananth Babu as Senior General Manager of the company w.e.f. September 18, 2026.",
+    "doc_id": "106784356",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106788997",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106791181",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106796162",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106803739",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Mr P R Seshadri as Managing Director & CEO of the company w.e.f. September 30, 2026.",
+    "doc_id": "106803748",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr MAHESH MURALIDHAR PAI as Managing Director & CEO of the company w.e.f. October 01, 2026.",
+    "doc_id": "106803766",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015: Change in Directorate of the Bank",
+    "doc_id": "106803784",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Business Updates for the Quarter ended September 30, 2026",
+    "doc_id": "106804947",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Intimation under Regulation 6(1) & 7(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106806363",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — The South Indian Bank Limited has submitted to the Exchange, Outcome of the Board Meeting - Submission of Unaudited Financial Results for the quarter/half year ended 30th September, 2026.",
+    "doc_id": "106818473",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — Press release on Unaudited Financial Results of the Bank for the quarter/half year ended 30th September, 2026.",
+    "doc_id": "106818556",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Submission of Unaudited Financial Results for the quarter/half year ended 30th September, 2026.",
+    "doc_id": "106819273",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Outcome of the Board Meeting - SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106819287",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106819294",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank",
+    "doc_id": "106821138",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106831782",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106834186",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106836250",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106863600",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Change in Marginal Cost of Funds Based Lending Rates (MCLR) of the Bank",
+    "doc_id": "106864987",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Approval granted by the Reserve Bank of India (RBI) to SBI Mutual Fund for acquiring aggregate holding of up to 9.99% of the paid-up share capital or voting rights in the Bank",
+    "doc_id": "106869324",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Cessation — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Change in Senior Management Personnel of the Bank",
+    "doc_id": "106870803",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Appointment — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Change in Senior Management Personnel of the Bank",
+    "doc_id": "106870810",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Change in Management — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Change in Senior Management Personnel of the Bank",
+    "doc_id": "106870817",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Commencement of commercial production/operations — Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obligationsand Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106883735",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Outcome of Board Meeting — The South Indian Bank Limited has informed the Exchange- Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Change in Senior Management Personnel of the Bank",
+    "doc_id": "106885353",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Cessation — Cessation of Mr Nehru Singh B, CRO & SGM of the company w.e.f. December 31, 2026.",
+    "doc_id": "106885354",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — Appointment of Mr Sibi P M as CRO & SGM of the company w.e.f. December 30, 2026.",
+    "doc_id": "106885355",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106885364",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "South Indian Bank is a Kerala-based private sector bank. It takes deposits of ₹1,37,279 crore (CASA ratio 31.55%, with ₹38,203 crore of non-resident deposits) and lends ₹1,09,517 crore in gross advances as of September 2026. The loan book is 39% corporate and 61% retail, agriculture and MSME. Gold loans of ₹26,603 crore make up about 25% of the portfolio and MSME loans of ₹15,490 crore make up about 14%. The bank runs 959 branches, and about 70% of its loan book is now outside Kerala. In Q2 FY27 it earned net interest income of ₹1,116 crore and non-interest income of ₹468 crore, and it reported net interest margin of 3.33% and return on assets of 1.08%.",
+  "new": [
+   {
+    "name": "Gold loan book scaled up as the main growth engine",
+    "kind": "product",
+    "what": "Gold loans are a long-standing product, but they have become the fastest-growing large part of the bank. The book grew 41% year on year to ₹26,603 crore and now makes up about 25% of the loan portfolio. In the October 2026 call the new MD said the bank is targeting 35% as a first phase, with 30-32% in the immediate term. About 60% of the gold book is retail and 40% agri.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The book grew 46% in FY26 and 41% in the year to September 2026. In January 2026 it was about 22% of the book.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 41,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So bank already is targeting to take it up to 35%... the focus will be to take it up to 30%, 32% levels immediately.",
+     "market": null
+    },
+    "numbers_note": "The gold loan book of ₹26,603 crore is a loan balance, not revenue. Management gave the split as about ₹15,000 crore retail and ₹10,000 crore agri, on a figure of about ₹26,000 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A ₹26,603 crore book at the stated blended yield of 'closer to 10%' gives about ₹2,660 crore a year in interest. That is roughly 25% of trailing sales of ₹10,501 crore. Moving gold from 25% to the targeted 35% of loans would push its share above 25%.",
+    "earnings_effect": "Management says the shift away from low-yield corporate loans is what is lifting margins. NIM rose from 2.80% to 3.33% year on year. Retail gold yields up to 25 basis points more than agri gold.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So I'm pretty confident we are currently at 25% of the portfolio is under gold. So bank already is targeting to take it up to 35%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in which segment we are growing, of course, you are seeing the growth on the gold loan book, which we have already 41% growth which we have seen."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's closer to 10%, I can say."
+     }
+    ],
+    "watch": "The book is concentrated in one collateral, so a sharp fall in gold prices would test the bank's margin calls and value-at-risk caps, and RBI rules on agri gold loans already limit growth."
+   },
+   {
+    "name": "MSME and Emerging Corporate Group lending push",
+    "kind": "business_line",
+    "what": "The bank is building MSME lending along two routes. One is branch-originated small-ticket loans, which management says earn a clear NIM of 400-500 basis points. The other is a separate Emerging Corporate Group vertical that targets firms with turnover up to ₹500 crore. The MSME book reached ₹15,490 crore in September 2026, up 15% (20% excluding write-offs). The 'others' (non-Udyam) part grew from ₹3,501 crore to ₹6,337 crore over the year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The digital MSME journeys (GST Power, LAP Power) went live from 2024. The Emerging Corporate Group initiatives were laid out in the 2026 presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management wants to move the mix from 39% corporate to about 35% corporate and 65% retail, agri and MSME.",
+     "market": "Target mid-sized enterprises with turnover up to ₹500 crores"
+    },
+    "numbers_note": "₹15,490 crore is a loan balance, not revenue. The 20% growth figure excludes a ₹554 crore write-off.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MSME is about 14% of loans (₹15,490 crore of ₹1,09,517 crore) and carries higher yields than corporate loans. Its share of interest income is therefore likely in the 10-25% band as the mix shifts toward 65% retail, agri and MSME.",
+    "earnings_effect": "Management describes this as higher margin than the corporate book. Branch-originated MSME loans earn a 400-500 basis point NIM and carry no origination commissions.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The MBG piece is the one that we are more keen on growing because the yields there give us a clear NIM of 400 to 500 basis points."
+     },
+     {
+      "doc": "P1",
+      "quote": "Target mid-sized enterprises with turnover up to ₹500 crores, enabling structured sourcing of proposals ranging from ₹3 crores to ₹35 crores per borrower."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this will be a challenge, but definitely, if we are able to deliver on the MSME segment, which we are confident that going forward, that opportunity will arise."
+     }
+    ],
+    "watch": "Management itself admits the shift in mix away from corporate has been slow, with corporate still at 39%, so MSME growth may keep lagging the plan."
+   },
+   {
+    "name": "Fintech, co-lending and digital lending partnerships",
+    "kind": "partnership",
+    "what": "The bank is building non-branch distribution through co-lending, portfolio buyouts and fintech tie-ups. These include CapFloat (axio) for checkout finance and personal loans to Amazon customers, and INDMoney as a lending service provider for loans against mutual funds and personal loans. Partnership balances were about ₹1,900 crore in January 2026, of which about ₹1,500 crore was gold. Management now prefers pass-through certificates to portfolio buyouts.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The bank describes these as live strategic tie-ups. The INDMoney tie-up appears in the October 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,900 crore partnership balance is a loan balance as of January 2026, excluding credit cards. In Q1 FY27, co-lending and purchased gold portfolios ran off by about ₹270 crore after the RBI gold loan circular.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹1,900 crore of partnership loans is under 2% of the ₹1,09,517 crore loan book, and part of it is running off.",
+    "earnings_effect": "Not stated. Management noted elevated losses on some portfolios bought through direct assignment (₹17 crore of slippages in Q3 FY26).",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our current balances on these partnerships is approximately Rs.1,900 crores or thereabouts, ex-credit cards."
+     },
+     {
+      "doc": "P2",
+      "quote": "SIB partners with CapFloat Financial Services Private Limited (axio) to offer seamless online checkout finance & Personal loans for Amazon customers, aiming to enhance its retail portfolio quality and expand its customer base."
+     },
+     {
+      "doc": "P1",
+      "quote": "Onboarded INDMoney as Lending Service Provider for end-to-end digital journey and customer life cycle management for Loan Against Mutual Fund and PL products."
+     }
+    ],
+    "watch": "These portfolios have shown higher losses than the bank's own book and have been hit by regulatory changes, so their contribution may stay small."
+   },
+   {
+    "name": "Credit card business re-entry",
+    "kind": "product",
+    "what": "The bank stopped issuing new cards from March 2024 after problems with its external card partner. It said it was working on alternate strategies to re-enter the business. In September 2026 it appointed a senior general manager as Head of Cards, who previously worked at American Express, HDFC Bank and Axis Bank. The old card pool is still producing write-offs (₹34 crore technically written off in Q2 FY27).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Issuance stopped in March 2024. A dedicated Head of Cards was appointed on September 18, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no plan, volume or revenue target for a relaunched card business.",
+    "earnings_effect": "Not stated. The legacy card book has been a main source of retail slippages.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, we are at this point in time working on alternate strategies as to how we can reenter the cards business."
+     },
+     {
+      "doc": "F057",
+      "quote": "Appointment of Mr Ananth Babu as Senior General Manager of the company w.e.f. September 18, 2026."
+     },
+     {
+      "doc": "P1",
+      "quote": "Over 25 years of experience in Cards, Payments & Retail Lending across leading organisations like American Express, HDFC Bank, Axis Bank & CSB Bank with proven track record in scaling up and managing large businesses."
+     }
+    ],
+    "watch": "No relaunch, partner or regulatory clearance has been disclosed, and the earlier card book had high delinquencies."
+   },
+   {
+    "name": "Online trade finance and FX platform (Sibernet TF portal)",
+    "kind": "technology",
+    "what": "The bank is building an electronic trade and FX platform. It is meant to let corporate and MSME customers book FX, open LCs and guarantees, and send or receive money overseas online. The October 2026 presentation shows new modules for buyer's credit and foreign LC requests. Management says FX revenues are small but have grown 40-50% a year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In July 2026 the full platform was expected to go live by the end of September 2026. New modules were reported in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no separate forex revenue figure. Combined treasury and forex income was ₹80 crore in Q2 FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Combined treasury and forex income was ₹80 crore in the quarter and management calls FX revenues 'limited', so FX is a small fraction of ₹10,501 crore in sales.",
+    "earnings_effect": "Fee income would be added with no balance-sheet use. The size is not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So our trade and FX platform, we are hoping will go live by end of September with all capabilities."
+     },
+     {
+      "doc": "T2",
+      "quote": "So currently, we -- on the FX side, we have limited revenues, but you can see from our presentation that our revenues, whilst they are limited, have been growing at 40%, 50% year-on-year."
+     },
+     {
+      "doc": "P1",
+      "quote": "New module introduced in Sibernet TF Portal enabling customer to request for Buyer’s Credit and Foreign LC through TF portal."
+     }
+    ],
+    "watch": "Core fee income actually fell 4% year on year in Q2 FY27, so the platform has yet to show up in the numbers."
+   },
+   {
+    "name": "SIB RED digital bank offering",
+    "kind": "product",
+    "what": "In late March 2026 the bank launched SIB RED, which management described as a full-fledged digital bank in its own right. It is part of a push to win digital-first customers alongside fintech deposit partnerships and in-house digital deposits and personal loans.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "End of March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no customer, deposit or revenue figures for SIB RED.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we launched a new digital offering called SIB RED, which is a full-fledged digital bank in and of itself towards the end of March."
+     }
+    ],
+    "watch": "SIB RED is not mentioned in the two later calls, so it is unclear whether it is gaining traction."
+   },
+   {
+    "name": "In-house AI platform (Zeni)",
+    "kind": "technology",
+    "what": "The bank has put AI tools into production on an in-house framework called Zeni. Uses include cheque and signature verification, automated day-book audit, document generation, outbound voice bots and coding agents. The new MD said AI will be an area of focus to gain efficiency in processes.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Shown as in production in the July and October 2026 presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency tool, not a revenue line, and no cost saving is quantified.",
+    "earnings_effect": "Aimed at efficiency. Management targets a cost-to-income ratio near 50%, from 53.7% in Q2 FY27, with opex growing slower than loans.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Artificial Intelligence (AI) capabilities are now in production across the Bank, powered by Zeni, our proprietary, open-source-based AI framework developed in-house and complemented by strategic vendor partnerships."
+     },
+     {
+      "doc": "T1",
+      "quote": "So there, we will be focusing slightly more so that we can have more efficiencies in terms of processes and projects."
+     }
+    ],
+    "watch": "No measured savings are disclosed, and costs are rising with branch and staff additions."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-16",
+    "kind": "partnership",
+    "with": "CapFloat Financial Services Private Limited (axio)",
+    "what": "Co-lending for online checkout finance and personal loans to Amazon customers.",
+    "opens": "Digital retail customers sourced outside the branch network.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "SIB partners with CapFloat Financial Services Private Limited (axio) to offer seamless online checkout finance & Personal loans for Amazon customers, aiming to enhance its retail portfolio quality and expand its customer base."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "INDMoney",
+    "what": "Lending service provider for an end-to-end digital journey for loans against mutual funds and personal loans.",
+    "opens": "Digital loans against mutual funds and personal loans to INDMoney's users.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Onboarded INDMoney as Lending Service Provider for end-to-end digital journey and customer life cycle management for Loan Against Mutual Fund and PL products."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "technology_tie_up",
+    "with": "RBIH Unified Lending Interface (ULI)",
+    "what": "Integration for land-record verification on agri gold loans and for ULI-based KCC loans.",
+    "opens": "Digital agri lending and checks on end use of funds.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Integrated with RBIH-ULI platform for land record verification to ensure the end use of the Agri Gold loans extended to customers"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The repo rate cycle has turned upward. About 43% of the bank's loans are EBLR-linked and reprice the day after a repo change, and new gold loans are booked at the new rates.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So all put together, you should see a positive impact for every rate hike, which is happening in the bank's balance sheet."
+   },
+   {
+    "condition": "The FCNR(B) scheme brought liquidity into the system and pushed bulk deposit rates below retail rates. The bank used this cheap funding, and its FCNR and related deposits rose from ₹3,482 crore to ₹5,207 crore in the quarter.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because after the FCNR(B) liquidity increase, the bulk deposit rates have been substantially lower even than to the retail deposit rates."
+   },
+   {
+    "condition": "RBI's gold loan rules, effective April 2026, restrict agri gold lending. They also caused about ₹270 crore of co-lending and purchased gold portfolios to run off.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there are a lot of restrictions which has come in terms of agri lending in terms of gold loan."
+   },
+   {
+    "condition": "Government bond yields are rising (from 6.80% to 7.19% last quarter, and about 7.40% now). This creates mark-to-market losses on the investment book; the AFS reserve took a hit of about ₹52-53 crore in the quarter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "every basis point will result in approximately INR1 crores to INR1.1 crores for us."
+   },
+   {
+    "condition": "IRDAI's draft bancassurance circular may cut banks' third-party distribution income. Third-party income is only about 5-7% of this bank's fee income.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So we don't have that kind of an impact from the circular which has come out from the IRDAI."
+   }
+  ],
+  "summary": "Little at South Indian Bank is new to the company. What has changed is the mix and pace of an existing banking franchise. The largest change is the scaling of gold loans: the book is up 41% to ₹26,603 crore and is about 25% of the loan book, possibly a quarter of total income at the stated ~10% yield. In the October 2026 call, the new MD set a first-phase target of 35% of the portfolio. Alongside this, the bank is pushing MSME and emerging-corporate lending (₹15,490 crore, with 400-500 basis point NIM in the branch-originated book) and shrinking low-yield corporate loans, though corporate is still 39% versus a 35% goal. Smaller new efforts include fintech and co-lending partnerships (about ₹1,900 crore), an online trade and FX platform, the SIB RED digital bank, an in-house AI platform, and a planned credit card re-entry under a newly hired head; none is yet sized or visible in revenue. The biggest current driver of earnings is an industry condition rather than a product: rising repo rates reprice the bank's loans quickly, and management guides NIM to 3.45-3.50% and ROA to 1.25-1.30%, up from 3.33% and 1.08%. Still unproven are whether the mix shift will really happen, the gold-concentration risk, the bond mark-to-market losses, and whether fee income recovers, since core fees fell 4% year on year.",
+  "nothing_new_because": null
+ }
+}

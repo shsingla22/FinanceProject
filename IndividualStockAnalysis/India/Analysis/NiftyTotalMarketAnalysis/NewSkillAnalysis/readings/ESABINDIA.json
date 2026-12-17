@@ -1,0 +1,297 @@
+{
+ "symbol": "ESABINDIA",
+ "stamp": "aed961e133528127f2f8e7ee4a1a48ea",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:17",
+ "usage": {
+  "input": 91778,
+  "output": 4170,
+  "seconds": 35
+ },
+ "cost_usd": 0.450512,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1620.0,
+   "sales_prev_ttm_cr": 1439.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 424.0,
+   "sales_growth_latest_quarter": 0.10994764397905765,
+   "opm_pct": 16.0,
+   "industry": "Other Industrial Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 634
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Esab India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435949",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'We hereby inform that the audit committee and the board of directors at their meetingheld on 10th November 2025.have reviewed and approved the disposal of asset heldfor sale (Khardah land) and change of status as asset disposed of during the quarterended September 2025.'.",
+    "doc_id": "106436048",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106482808",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510191",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Esab India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528999",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606047",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606054",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr Kevin Johnson as Chairman of the company w.e.f. May 01, 2026.",
+    "doc_id": "106606130",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606235",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation — Resignation of Mr Kevin Johnson as Chairman of the company w.e.f. April 30, 2026.",
+    "doc_id": "106606321",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606367",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Esab India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644576",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.AGM date: 29th July 2026 at 15:30 HRS Record Date :23rd July 2026",
+    "doc_id": "106644601",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719640",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Esab India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737885",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106752676",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Further to your e mail dated 27th August 2026, we hereby submit the machine readable format of financial results'.",
+    "doc_id": "106760269",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Esab India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845827",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ESAB India makes and sells welding and cutting products: consumables such as electrodes, flux-cored wire, SAW flux and wires, plus welding equipment. Its customers are industrial users in automotive, general fabrication and construction, pipelines, power, process industry, railways, shipbuilding and repair and maintenance. The annual report splits turnover only by product code, 71% under NIC 2592 and 29% under NIC 2710, both labelled 'Fabrication Technology'. About 17% of turnover is exports, 69% of sales go through dealers and distributors, and 14% of sales are to related parties. It also earns revenue from GCC and R&D support services to group companies. Sales were ₹1,620 crore for the four quarters to September 2026, up about 12.6% on ₹1,439 crore a year earlier, with a 16% operating margin in the latest quarter.",
+  "new": [
+   {
+    "name": "GCC and R&D support services to ESAB group companies",
+    "kind": "business_line",
+    "what": "Besides welding products, the company sells engineering, R&D and support services to its parent group from India through a Global Capability Centre (GCC). Management says these services grew at a double-digit rate in FY2025-26 and added new workstreams. It sees continuing opportunity because India offers lower costs and a deep talent pool. This is a service revenue line beside the core manufacturing business, though it depends entirely on the parent group's demand.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already running before FY2025-26 (described as 'continuing growth'); no start date is stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no separate revenue for services. Growth is stated only as 'double digit'. The 14% related-party share of sales in the BRSR includes exports of goods to group companies, so it does not measure services alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or capacity figure is given for the services line, so it cannot be sized against the ₹1,620 crore trailing sales.",
+    "earnings_effect": "Not stated as a margin. The report says overheads rose partly because of 'costs on service activities recharged out', which means service costs are billed on to group companies.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We saw continuing growth in support services through our GCC and R&D services to related parties with double digit growth and new workstreams."
+     },
+     {
+      "doc": "R1",
+      "quote": "Service revenue streams continue to witness opportunities given the cost competitiveness and talent pool availability in India."
+     }
+    ],
+    "watch": "The revenue comes only from the parent group under related-party pricing, and its size and margin are not disclosed, so its contribution to profit is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-28",
+    "kind": "acquisition",
+    "with": "Sunsure Solar Park Twenty-Four Private Limited (a solar power SPV, not a related party)",
+    "what": "Additional equity subscription that raises the company's stake from 9.78% to 17.38%, under a group-captive renewable energy arrangement",
+    "opens": "Captive supply of renewable electricity for its plants, which may lower energy cost and emissions. It does not open a new business or revenue line.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "the company will be subscribing additional equity in Sunsure Solar Park Twenty-Four Private Limited,(Power Generating Company) which will result in the increase of our shareholding from 9.78% to 17.38% in the aforesaid company."
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "partnership",
+    "with": "Special Purpose Vehicle for group-captive renewable energy (not named in the extract)",
+    "what": "Proposed equity investment in an SPV to procure an additional 1MW of renewable energy",
+    "opens": "More captive renewable power for operations. No revenue impact is stated.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "ESAB India Limited (the Company) proposes to procure additional 1MW renewable"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity prices, energy costs and a weaker rupee pressured profitability, especially in the last quarter of FY2025-26.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Continued surge in commodity prices along with increase in energy costs and a weaker Rupee in the last quarter posed significant challenges to profitability."
+   },
+   {
+    "condition": "Demand from the company's industrial end-markets was muted and capital expenditure was weak.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Overall growth and growth in industrial segments relevant to the Company remained muted with weakness overall in capital expenditure as well."
+   },
+   {
+    "condition": "Geopolitical volatility from West Asia is expected to continue.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "We remain invested for the long term and expect strong volatility to continue in the face of developments in West Asia."
+   },
+   {
+    "condition": "Management lists potentially disruptive AI among the challenges of the year.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Macro-economic and geo-political headwinds continued along with potentially disruptive AI to make it yet another challenging year."
+   },
+   {
+    "condition": "West Bengal tax authorities issued a GST demand with interest and penalty for FY2022-23. No amount is given in the extract.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F011",
+    "quote": "with a direction to pay tax demand together with interest and penalty for FY 2022-23."
+   }
+  ],
+  "summary": "ESAB India is an established welding consumables and equipment maker, and the documents show little that is truly new. FY2025-26 revenue growth of 9.8% came from volume, price, routine new product launches and exports across existing categories. The only distinct new-ish line is the GCC and R&D support services sold to the ESAB group from India. It grew at a double-digit rate with new workstreams, but its revenue, margin and target are not disclosed, so its potential share of the ₹1,620 crore trailing sales cannot be sized. The renewable-energy SPV stakes in Sunsure Solar Park and a further 1MW group-captive arrangement may help energy costs but add no revenue. FY2025-26 profit also included a one-off exceptional gain of ₹17.26 crore, which appears to come from the Khardah land disposal approved in F002; the document does not state the link. The industry backdrop is a headwind: higher commodity and energy costs, a weaker rupee, weak capex demand and West Asia volatility. No order wins or order book are disclosed. The provided documents contain no call transcripts or presentations, so there was no T1 view to compare against.",
+  "nothing_new_because": null
+ }
+}

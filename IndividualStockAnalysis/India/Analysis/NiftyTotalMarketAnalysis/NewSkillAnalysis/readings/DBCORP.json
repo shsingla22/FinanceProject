@@ -1,0 +1,370 @@
+{
+ "symbol": "DBCORP",
+ "stamp": "120114ff1bac2fd6c89908b8609df317",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:53",
+ "usage": {
+  "input": 57063,
+  "output": 6852,
+  "seconds": 58
+ },
+ "cost_usd": 0.365292,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2366.0,
+   "sales_prev_ttm_cr": 2364.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 581.0,
+   "sales_growth_latest_quarter": -0.05374592833876224,
+   "opm_pct": 16.0,
+   "industry": "Print Media",
+   "broad_industry": "Media",
+   "market_value_rank": 988
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823585",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106703792",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622311",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106504613",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Intimation of Environmental, Social and Governance ('ESG') Rating",
+    "doc_id": "106496512",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — D.B.Corp Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498091",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106498096",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Amendment in the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106498354",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — D.B.Corp Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616549",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106616553",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Intimation of receipt of request for reclassification from Promoter Group category to Public category '.",
+    "doc_id": "106684732",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — D.B.Corp Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106699843",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Convening of 30 th Annual General Meeting of the Company on Wednesday, September 2, 2026 at 11:30 AM (IST)'.",
+    "doc_id": "106699847",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Change in Registered office Address'.",
+    "doc_id": "106699851",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Outcome of Board Meeting - Reclassification from 'Promoter Group' category to 'Public' category'.",
+    "doc_id": "106699869",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Intimation for submission of application for reclassification with stock exchanges'.",
+    "doc_id": "106705755",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Intimation of Environmental, Social and Governance ( ESG ) Rating'.",
+    "doc_id": "106781699",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Intimation of receipt of No-objection letters from the Stock Exchanges'.",
+    "doc_id": "106789769",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — D.B.Corp Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818486",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — the Change in Corporate Office address of Registrar to an Issue and Share Transfer Agent.",
+    "doc_id": "106842329",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106884012",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106886226",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "D.B. Corp publishes Hindi and Gujarati newspapers, led by Dainik Bhaskar. It sells advertising space to companies and government, and sells copies to readers, about 38 lakh copies a day. It also runs the My FM radio network in 37 cities and news apps with about 18 million monthly active users. In Q2 FY27, consolidated total revenue was ₹614 crore. Advertising was ₹411 crore (about two-thirds), circulation ₹116 crore (about a fifth) and radio ₹39 crore (about 6%). Digital revenue was described as 'miniscule', below 5% of total revenue.",
+  "new": [
+   {
+    "name": "Digital news app monetisation (subscriptions, in-app ads, tie-ups)",
+    "kind": "business_line",
+    "what": "The company is trying to earn money from its Dainik Bhaskar news apps, which until now were mostly read for free. It is testing paid subscriptions, for example raising the app price from ₹149 to ₹199 for some cohorts. It started showing ads in the app about four quarters ago and also has contracts with technology companies. Management calls all three revenue streams 'nascent'. A senior digital revenue hire has since left because results did not match expectations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In-app advertising started about four quarters before October 2026; subscription pricing experiments are ongoing in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Asked whether digital could be in the early teens or mid-teens as a share of revenue 3 to 4 years out, management replied 'Should be. Should be.' (January 2026). In July 2026 it agreed it could be a couple of years before digital reaches a 10% to 20% contribution.",
+     "market": "About 18 million monthly active users as of Q2 FY27, down from 20 million in Q4 FY26."
+    },
+    "numbers_note": "No digital revenue figure is disclosed. Management said the share of total revenue is 'even lower' than 5% to 10%, and the Board earlier chose to withhold digital details for competitive reasons.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Today digital is below 5% of about ₹2,366 crore of annual sales. Management agreed to an aspiration of an early-teens to mid-teens share in 3 to 4 years (T4), and agreed it could reach 10% to 20% in a couple of years (T2). These are agreements with analysts' figures, not a stated plan.",
+    "earnings_effect": "Investment phase. Management says there is a cash burn in digital today and aims for it to become EBITDA positive once revenue comes in.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "All 3 are there, but they all are -- I would say, to be very honest, they are all in a nascent stage."
+     },
+     {
+      "doc": "T2",
+      "quote": "Miniscule, right now."
+     },
+     {
+      "doc": "T4",
+      "quote": "As of now, there is a burn rate in digital."
+     }
+    ],
+    "watch": "Monthly active users fell from 20 million to 18 million after marketing spend was cut, the digital revenue head has left, and no revenue figure has been disclosed, so the teens-percent aspiration is unproven."
+   },
+   {
+    "name": "Digital-only entry into Uttar Pradesh and Uttarakhand",
+    "kind": "geography",
+    "what": "The company is building digital readership in Uttar Pradesh, a state where it has no print presence, and has launched an app in Uttarakhand. Management says it has a large network of journalists and strong reader connect in UP. It sees the UP state election as an opportunity to grow its subscriber base there.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as a newly opened market in the May 2026 call. The Uttarakhand app launch was discussed in January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects 'this 20 million should go up substantially in terms of maus' as UP grows.",
+     "market": "Uttar Pradesh, described as a market of 23 crore population."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, subscriber or user figure is given for UP or Uttarakhand. Management also says election advertising is uncertain.",
+    "earnings_effect": "Not stated separately; it is part of the loss-making digital investment.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So we are looking at different markets like Uttar Pradesh is one market we are very focused on in terms of digital since we don't have a print presence over there."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are very hopeful that during the election time, our subscriber base in UP will certainly go up."
+     },
+     {
+      "doc": "T4",
+      "quote": "And as for the Uttarakhand is concerned, we are happy with the initial encouragement."
+     }
+    ],
+    "watch": "Group-wide monthly active users are falling, and management itself calls UP election advertising uncertain."
+   },
+   {
+    "name": "Bhaskar English news app",
+    "kind": "product",
+    "what": "The company launched an English-language app aimed at readers in its existing markets who prefer English to Hindi, Gujarati or Marathi. It had been live about a year by January 2026. Management says the numbers are very nascent and that it is updating the app based on user feedback.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About one year before January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Readers in the company's existing 14 states who are not comfortable reading in Hindi, Gujarati or Marathi."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No user or revenue figure is given, and management says it has nothing much to say about the numbers.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So Bhaskar English app, the numbers are still in a very, very nascent stage."
+     }
+    ],
+    "watch": "There is no evidence yet of meaningful usage or revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Newsprint, the company's largest cost, is up about 21% year on year, from about ₹47,000 to about ₹57,000 per tonne, because of geopolitical factors and freight. In July management expected prices to start falling from Q3. In October it said the decline in Q3 and Q4 would be only about 2% to 3%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "What we were paying INR47,000 per tonne average cost, we are paying right now almost INR57,000."
+   },
+   {
+    "condition": "The government's print advertising rate rise of about 26% (DAVP) has taken effect, and government advertising is growing at a double-digit rate.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "It has kicked in. That's the reason the government numbers are also growing in double-digit."
+   },
+   {
+    "condition": "Some readers are moving to digital and the newspaper market is shrinking by a few percent. The company's copies fell from about 40 lakh to about 37.7 lakh, and management will not raise cover prices.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "there is some impact of people -- some people, those who are not very serious readers moving on to digital, a little bit of them, a couple of 2%, 3%, 4% like that."
+   },
+   {
+    "condition": "The Uttar Pradesh and Rajasthan governments have made newspaper reading compulsory in schools, which could support circulation.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Yes, this is a very encouraging move by the State Government."
+   },
+   {
+    "condition": "Agents are struggling to find early-morning newspaper delivery boys, who can earn better from other delivery work.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So there has been a task / challenge what our agents are finding to get the delivery boys."
+   }
+  ],
+  "summary": "D.B. Corp remains mainly a print business. Newspaper advertising and circulation make up roughly 85% of revenue, and radio most of the rest. The genuinely new elements are all digital: paid subscription and in-app advertising experiments on its news apps, a digital-only push into Uttar Pradesh and Uttarakhand, and an English app. Management calls all of these nascent and says digital revenue is below 5% of sales. In earlier calls management agreed that digital could reach an early-teens to mid-teens share of revenue in 3 to 4 years, which would be a large change against about ₹2,366 crore of annual sales. That is an aspiration, not a plan: digital still burns cash, monthly active users fell from 20 million to 18 million, and the digital revenue head has left. Radio is adding 14 stations, now 37 cities, but this is more of the same business. Industry conditions mostly matter more for near-term earnings: a roughly 21% newsprint cost increase is a strong headwind, partly offset by higher government advertising rates.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,719 @@
+{
+ "symbol": "VOLTAS",
+ "stamp": "d5ffbffb3e654d5f6d8a5ad52e2ff115",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:55",
+ "usage": {
+  "input": 111394,
+  "output": 8826,
+  "seconds": 71
+ },
+ "cost_usd": 0.622096,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15340.0,
+   "sales_prev_ttm_cr": 14159.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2707.0,
+   "sales_growth_latest_quarter": 0.1533873029399233,
+   "opm_pct": 3.2,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 242
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857787",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751351",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632345",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518328",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450960",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851196",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106745002",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Voltas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441745",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Voltas Positioned for Future Growth with Strong Fundamentals and Strategic Clarity\".",
+    "doc_id": "106441755",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106462895",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467182",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467403",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471269",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106479197",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484269",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485095",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106491817",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Voltas Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511516",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 29, 2026.",
+    "doc_id": "106511517",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Voltas Strengthens Leadership in Q3, Backed by Room Air Conditioner Recovery and SustainedPerformance from Other Verticals\".",
+    "doc_id": "106511518",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106511519",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Senior Management Team",
+    "doc_id": "106534809",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Action(s) initiated or orders passed — Intimation under Regulation 30 of Listing Regulations",
+    "doc_id": "106557116",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — intimation under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106573465",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Appointment — Pursuant to Regulation 30 read with Schedule III of the SEBI Listing Regulations read with the relevant SEBI Circulars, we wish to inform that Ms. Pragya Bijalwan, Head Marketing & Communications of the Company since December 2024, has been inducted into the Senior Leadership Team with effect from 6th April, 2026, and has accordingly become a Senior Management Personnel of the Company from the sai",
+    "doc_id": "106580995",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation update on a Pending Material Litigation as required under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106617622",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106619445",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — VOLTAS: Voltas Limited has submitted to the Exchange regarding approval of Annual Accounts, Recommendation of dividend for 2025-26 and Appointment of Director.",
+    "doc_id": "106622864",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Voltas Delivers Progressive Recovery in Q4 Supported by Cooling Segment and Robust Performancefrom Diversified Business\".",
+    "doc_id": "106622951",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr Mr. Sunil Alaric D Souza as Non- Executive Director of the company w.e.f. May 14, 2026.",
+    "doc_id": "106622952",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636959",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — The 72nd Annual General Meeting of the Company is scheduled to be held on Tuesday, 30th June, 2026 at 3.00PM (IST) through Video Conferencing / Other Audio Visual Means. The Company has fixed Friday, 12th June, 2026 as the Record Date for the purpose of determining members eligible to receive dividend for the financial year 2025-26",
+    "doc_id": "106640244",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Communication sent to Shareholders for deduction of Tax on Dividend.",
+    "doc_id": "106642284",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — Letters sent to the shareholders - Notice and Annual Report for the financial year 2025-26",
+    "doc_id": "106657003",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106660123",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Appointment — Appointment of Senior Management Personnel",
+    "doc_id": "106663627",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Updates — Press Release -Voltas Crosses 1 Million AC Sales Milestone In FY 26-27.",
+    "doc_id": "106668980",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Change in Management — Intimation under Regulation 30 of SEBI Listing Regulations- Change in Senior Management Personnel",
+    "doc_id": "106713682",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Voltas Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744726",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Proposed Joint Venture with Atomberg Innovation Private Limited",
+    "doc_id": "106744788",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Voltas Delivers Strong Q1 FY27 Performance, Outperforming Competition and Widening Market Leadership with a 4% lead over the nearest competitor\".",
+    "doc_id": "106744819",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Voltas and Atomberg Join Hands to Build Room AC Compressors in India\".",
+    "doc_id": "106744820",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Agreements — Agreements",
+    "doc_id": "106745020",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on a Pending Material Litigation as required under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106764871",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106786354",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106814548",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Voltas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850826",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106850827",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106850828",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Retirement — Retirement of Mr. Noel N. Tata as Chairman and Director w.e.f 11th November, 2026 and his appointment as Chairman Emeritus w.e.f 12th November, 2026",
+    "doc_id": "106850975",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Retirement — Retirement of Mr. Mukundan Menon C. P. Managing Director of the Company w.e.f. 24th May, 2027",
+    "doc_id": "106850976",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr Sunil Alaric DSouza as Chairman of the company w.e.f. November 12, 2026.",
+    "doc_id": "106850977",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr Venkatesalu Palaniswamy as Non- Executive Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106850978",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr Jayant Balan as Managing Director of the company w.e.f. 25th May, 2027.",
+    "doc_id": "106850979",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Voltas Delivers Steady Q2 FY27 Performance, on the back of market leadership and Execution Excellence\".",
+    "doc_id": "106851076",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Agreements — - Update on the Proposed Joint Venture with Atomberg Innovation Private Limited",
+    "doc_id": "106866627",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106877726",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Voltas sells room air conditioners, commercial air conditioning, commercial refrigeration and home comfort products (air coolers, water heaters, fans) under Segment A, Unitary Cooling Products. It is India's No. 1 room AC brand, with a 17.4% market share year to date to September 2026. Segment B, Electro-Mechanical Projects and Services, carries out domestic and international MEP, infrastructure and data-centre projects and has an order book above ₹6,800 crore. Segment C, Engineering Products and Services, covers mining and construction equipment and textile machinery. Separately, a joint venture with Arcelik sells Voltas Beko (Voltbek) washing machines and refrigerators. Sales for the four quarters to September 2026 were ₹15,340 crore; the documents do not give each segment's share of sales.",
+  "new": [
+   {
+    "name": "Room AC compressor joint venture with Atomberg",
+    "kind": "partnership",
+    "what": "Voltas signed a binding term sheet in August 2026 and executed a Joint Venture Agreement on 19 November 2026 with Atomberg Innovation. The 50:50 venture will develop and make room AC compressors in India, using Atomberg's motor technology. It is Voltas's first move into component manufacturing. Its stated aims are supply security under import quota (QCO) rules and less dependence on imports. Voltas will control the board of the JV entity.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Binding term sheet approved 14 August 2026; JV Agreement executed 19 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full-fledged commercial production about 18 months from August 2026; capacity ramping from under 1 million to 2.5-plus million compressors, against a stated design capacity of about 2.8 million",
+     "market": "Almost 40% of the industry's compressor requirement is made in India; compressors are the most important item in the bill of materials"
+    },
+    "numbers_note": "No rupee figures are given. Capex is not yet quantified; management says it should be shared 50:50 and spent mainly over FY28–FY29.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents frame the venture mainly as captive supply for Voltas's own room ACs. No revenue, pricing or capex figure is given to size it against sales of ₹15,340 crore.",
+    "earnings_effect": "Management says the venture is about supply security. The economics are not finalised, but management says it 'will certainly not hurt our competitiveness'. It is in an investment phase until production starts.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So this JV that we've signed with Atomberg, it's for a manufacturing capacity of around 2.8 million Compressors for Room Air Conditioners."
+     },
+     {
+      "doc": "T2",
+      "quote": "So 18 months from now is when we are expecting full-fledged commercial production of the compressors."
+     },
+     {
+      "doc": "T2",
+      "quote": "This is a capability that a company like Voltas does not have and because we have never gone into a component manufacturing so far."
+     }
+    ],
+    "watch": "Production is about 18 months away, capex and cost competitiveness against Chinese and Indian compressor makers are unquantified, and the latest call (T1) refers to compressors only in general terms."
+   },
+   {
+    "name": "Voltbek (Voltas Beko) home appliances",
+    "kind": "business_line",
+    "what": "Voltbek is a joint venture with Arcelik selling washing machines and refrigerators. It has steadily gained market share and recorded its highest Q2 sales in value and volume in Q2 FY27. Voltas positions it as its move from seasonal cooling to an all-season consumer durables brand. The business is still loss-making, and Voltas books a share of the JV's loss.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "An existing joint venture with Arcelik; the documents give no start date",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA break-even sometime by next financial year",
+     "market": "Market share of about 8.8% in washing machines, 7% in refrigerators and 14.9% in semi-automatic washing machines, year to date to September 2026"
+    },
+    "numbers_note": "Voltas booked a ₹37 crore share of JV loss in Q1 FY27. The JV's own sales are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The business appears as a share of JV loss rather than in consolidated sales.",
+    "earnings_effect": "Loss-making: Voltas booked a ₹37 crore share of loss in Q1 FY27. The break-even target has slipped from 'very near future' (January 2026) to 'next financial year' (November 2026) because of commodity inflation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As at YTD September 2026, Voltbek achieved market share of approximately 8.8% in washing machines and 7% in refrigerators."
+     },
+     {
+      "doc": "T2",
+      "quote": "Rs 37 crores is what we have booked for our share."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our idea is to get an EBITDA break-even sometime by next financial year, and I think directionally we are going towards that."
+     }
+    ],
+    "watch": "Break-even has been pushed back repeatedly, and commodity costs (plastics, metals, insulation) can delay it again."
+   },
+   {
+    "name": "Data-centre cooling: centrifugal chillers and data-centre MEP",
+    "kind": "customer_class",
+    "what": "Voltas has started manufacturing centrifugal chillers, including through a new technology partner alliance. It bids for data-centre projects together with its MEP projects division so it can act as a single-source vendor. Data centres are a very small part of MEP today, but management sees them reaching up to 30%. Recent calls report data-centre order wins in domestic projects.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Chiller manufacturing and the technology alliance were described from November 2025 onwards",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "these data centers can constitute as high as 30% of MEP",
+     "market": null
+    },
+    "numbers_note": "Data centres are stated as under 5% of MEP. MEP's own revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management's goal is up to 30% of MEP, from under 5%. MEP's share of the company's sales is not given, so the band cannot be sized.",
+    "earnings_effect": "Management describes these as fast-track, quick-completion, low-risk projects with a quick turnaround in profitability. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The current mix is very small. Like, it is less than 5% of our MEP play. It is just one or two projects at a time. But the way going forward, these data centers can constitute as high as 30%, actually."
+     },
+     {
+      "doc": "T4",
+      "quote": "One is essentially, as you know, a data center needs the cooling equipment, which is Chillers and mostly it is Screw Chillers or Centrifugal Chillers, where we have made significant progress with a new technology partner alliance, which I mentioned in the last meeting."
+     },
+     {
+      "doc": "T5",
+      "quote": "Now, both of them will have great opportunities because in the first category, centrifugal chillers, we have started manufacturing them and some of the best sort of energy-efficient centrifugal chillers are coming out from our factories."
+     }
+    ],
+    "watch": "The business competes with established American chiller brands, and no order values or revenue are disclosed."
+   },
+   {
+    "name": "Chennai (Sri City) room AC plant with backward integration",
+    "kind": "capacity",
+    "what": "A second room AC factory in the south started in August 2024. It was expanded from 1 million to 1.5 million units a year and is built for 2 million. It brings in-house sheet metal, powder coating, plastic injection moulding and coil-and-fin work that the older Pantnagar plant buys in. Management says this keeps about 75–80% of production in-house.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "August 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand from 1.5 million to 2 million units with a small capex once demand is visible",
+     "market": null
+    },
+    "numbers_note": "Capacities are in units, not rupees.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant serves the existing room AC business. Neither room AC revenue nor the plant's output value is stated.",
+    "earnings_effect": "There was under-absorption in its first year, which hurt margins in FY26. Management says there was no material under-absorption in H1 FY27, and that backward integration and scale support cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the south facility came in August of 2024.. And currently, we have a capacity of around 1.5 million units in the south."
+     },
+     {
+      "doc": "T3",
+      "quote": "We've built this factory for 2 million, all that we must do, a small capex to increase the capacity from 1.5 million to 2 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, there was no material under-absorption in the first half."
+     }
+    ],
+    "watch": "A weak summer could bring back the under-absorption seen in FY26."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 6800,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "As of 30th September 2026, the total order pad for Segment B stood at over ₹6,800 crore, providing revenue visibility across Domestic and International Projects."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-19",
+    "kind": "joint_venture",
+    "with": "Atomberg Innovation Private Limited",
+    "what": "A 50:50 joint venture, through Atomberg Airtech Private Limited, to develop, manufacture and commercialise room AC compressors. A binding term sheet was signed on 14 August 2026 and the JV Agreement on 19 November 2026.",
+    "opens": "In-house compressor supply and Voltas's first component manufacturing, using Atomberg's motor technology",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "we hereby inform that Voltas has today, i.e. 19th November, 2026, executed a Joint Venture Agreement (‘JVA’) with AIPL for setting up the aforesaid Joint Venture."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "An unnamed technology partner",
+    "what": "A technology alliance for screw and centrifugal chillers, including oil-free chillers.",
+    "opens": "Energy-efficient chillers for data-centre and district-cooling bids",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "One is essentially, as you know, a data center needs the cooling equipment, which is Chillers and mostly it is Screw Chillers or Centrifugal Chillers, where we have made significant progress with a new technology partner alliance, which I mentioned in the last meeting."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity, currency and freight inflation linked to the West Asia crisis raised room AC costs by about 18%. Prices were locked with large channel partners for the season, which squeezed margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Totally, I think our 18% cost inflation has happened."
+   },
+   {
+    "condition": "Voltas raised prices by about 14% (including the energy-label change) and announced a further 5–7% from October 2026. Management says this now covers the cost inflation.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have also announced further 5-7% price increase to cater the same and for further anticipated cost increases."
+   },
+   {
+    "condition": "The GST rate on air conditioners was cut from 28% to 18%, improving affordability.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But I think the saving grace in all this was compared to last summer, this summer, the GST rate has come down from 28% to 18%."
+   },
+   {
+    "condition": "Quality control order rules cap compressor imports at a share of FY25 levels, which pushes makers towards Indian compressor sourcing.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "currently, the QCO norms is that up to 30%, you can import from sort of -- of your FY25 numbers."
+   },
+   {
+    "condition": "A hotter than normal summer is expected because of El Niño, which would support channel stocking in Q4.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We also have the positive news about a very hotter than normal summer because of the El Niño."
+   }
+  ],
+  "summary": "Voltas is mainly a room AC leader with a projects business and an engineering products business, and little about it is truly new. The genuinely new step is the Atomberg compressor joint venture. The JV Agreement was signed on 19 November 2026, with production about 18 months away and capacity of up to about 2.8 million compressors. It is framed as captive supply security under import quota rules, and no revenue, capex or margin figure is given. Voltbek appliances keeps gaining share (8.8% in washing machines, 7% in refrigerators). However, it remains loss-making, with a ₹37 crore share of loss in Q1 FY27, and its break-even has slipped to next financial year. Data-centre chillers and MEP are an early adjacency: under 5% of MEP today, with a goal of up to 30%. The industry backdrop is mixed. About 18% cost inflation hurt margins (Q2 operating margin was 3%), while price increases, the GST cut and an expected hot summer are cited as supports. None of these new items can be sized against sales of ₹15,340 crore from the documents. Their effect on earnings rests on management assurances rather than stated figures.",
+  "nothing_new_because": null
+ }
+}

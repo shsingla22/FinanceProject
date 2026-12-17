@@ -204,17 +204,17 @@ From the documents:
 - *call of 7 Nov 2026* — “So, we have set out a $10 billion target, I think we have exceeded the target, 10.9 was the final number, and we are fine with that.”
 - *call of 7 Nov 2026* — “First on the home loans, I think there is some slowdown in the overall market, and despite our lower growth, we have acquired the market share.”
 
-**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 11 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 15 Jul 2026 | CFO: effective | Sunil Ramgopal Agrawal takes over from Kameshwar Rao Kodavanti (external); Chief Financial Officer. retirement | 25 |
 
-From the filings: “Further, in terms of our intimation vide letter No.: CC/S&B/AND/2026 -27/298 dated 15.07.2026, Shri Sunil Ramgopal Agrawal will take charge as Chief Financial Officer and Key Managerial Personnel (KMP) from 1st August 2026.”
+From the filings: “Further, in terms of our intimation vide letter No.: CC/S&B/AND/2026-27/298 dated 15.07.2026, Shri Sunil Ramgopal Agrawal will take charge as Chief Financial Officer and Key Managerial Personnel (KMP) from 1st August 2026.”
 
 ## A newer company
 

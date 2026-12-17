@@ -1,0 +1,1419 @@
+{
+ "symbol": "NBCC",
+ "stamp": "c6c69896e1b617e20823afcebfb48b1e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:53",
+ "usage": {
+  "input": 151041,
+  "output": 20831,
+  "seconds": 163
+ },
+ "cost_usd": 1.020784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13238.0,
+   "sales_prev_ttm_cr": 12758.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3396.0,
+   "sales_growth_latest_quarter": 0.1654083733699383,
+   "opm_pct": 7.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 342
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 8 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854163",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746653",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541216",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451098",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848832",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737760",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Intimation of Memorandum of Understanding (MoU) between NBCC (India) Limited and Pantheon Elysee Real Estate Development LLC (UAE)'.",
+    "doc_id": "106434285",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — NBCC (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441546",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the Ordinary Course of Business amounting to Rs. 340.17 approx.'.",
+    "doc_id": "106442003",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 498.30 Cr. approx'.",
+    "doc_id": "106447315",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'General: Communication on Tax Deduction at Source (TDS) on Interim Dividend (FY 2025-26)'.",
+    "doc_id": "106447763",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of residential units at Aspire leisure valley Pkg-2, (2 towers: Tower No 1 & 2) and Aspire Centurian Park (Tower No.10 & Iconic-36th and Above) at Gr. NOIDA(W), UP- Sub-Package-1.'.",
+    "doc_id": "106449788",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 2,966.10 Cr. approx.'.",
+    "doc_id": "106450027",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Intimation of work order received by NBCC (India) Limited in the normal course of business, amounting to Rs. 45.09 Crore (Approx.)'.",
+    "doc_id": "106451985",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Intimation of work order received by NBCC (India) Limited in the normal course of business, amounting Rs. 71.86 Crore (Approx.)'.",
+    "doc_id": "106452115",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 665.38Cr. approx'.",
+    "doc_id": "106459968",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of residential units at Aspire leisure valley Pkg-1, at Gr. NOIDA(W), UP- Sub-Package-8.NBCC Successfully concludes E-auction of residential units at Aspire leisure valley Pkg-1, at Gr. NOIDA(W), UP- Sub-Package-8.This is hereby informed that NBCC (India) Limited has successfully sold 175 residential units, one tower (Iconic Tower No. 13) at Aspire leisure va",
+    "doc_id": "106462470",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 289.39 Cr. approx.'.",
+    "doc_id": "106466277",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 345.04 Cr. approx.'.",
+    "doc_id": "106469375",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Work order received by NBCC (India) Limited in the normal course of business, amounting to Rs. 179.37 crore (approx.) '.",
+    "doc_id": "106472193",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106475536",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Intimation of purchase of land parcel in Dubai (UAE) '.",
+    "doc_id": "106476481",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Intimation of Memorandum of Understanding (MoU) between NBCC (India) Limited and the Board of Mumbai Port Authority'.",
+    "doc_id": "106476557",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Settlement of land disputes between NBCC (India) Limited and the Government, NCT of Delhi (GNCTD)'.",
+    "doc_id": "106479143",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of residential units at Aspire leisure valley, (2 towers: Tower No 7 & 8) at Gr. Noida (W), UP and Aspire Silicon City, Ph-IV (Tower No.05) at Sec-76, Noida, UP; Sub-Package-4.'.",
+    "doc_id": "106482250",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 220.31 Cr. approx.'.",
+    "doc_id": "106484198",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106484500",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 134.05 Cr. approx.'.",
+    "doc_id": "106487925",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106493238",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Intimation of Memorandum of Understanding (MoU) between HSCC (India) Limited, [a wholly owned subsidiary of NBCC (India) Limited] and Bharat Electronics Limited (BEL)'.",
+    "doc_id": "106494652",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 55.02 Cr. approx.'.",
+    "doc_id": "106497302",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106501852",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106505184",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 62.62 Cr. approx.'.",
+    "doc_id": "106508104",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510044",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation of Agreement between Kendriya Vidyalaya Sanghatan and NBCC (India) Ltd.'.",
+    "doc_id": "106517582",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 271.32Cr. approx.'.",
+    "doc_id": "106517647",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106522067",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 39.5Cr. approx.'.",
+    "doc_id": "106523173",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 39.5Cr. approx.'.",
+    "doc_id": "106523880",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523955",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — NBCC (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533874",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 104.95Cr. approx.'.",
+    "doc_id": "106537733",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Communication on Tax Deduction at Source (TDS) on Interim Dividend (FY 2025-26)'.",
+    "doc_id": "106540972",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Press Release: Visit of High-level delegation from Republic of Seychelles to NBCC (India) Limited\".",
+    "doc_id": "106542339",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 76.27Cr. approx.'.",
+    "doc_id": "106542424",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Intimation of work order received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 775.27 Cr. approx.'.",
+    "doc_id": "106545898",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Press Release: Govt. of Rajasthan granted Cabinet approval for development of Rajasthan Mandapam Convention Centre and other Urban development and Innovation Projects amounting to Rs. 5,800 crore approx., through NBCC (India) Limited\".",
+    "doc_id": "106561383",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 319.78Cr. approx.'.",
+    "doc_id": "106561389",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs 58.61 Cr. approx.'.",
+    "doc_id": "106564041",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Intimation of engagement of NBCC (India) Limited as Project Management Consultant in Republic of Seychelles for execution of Housing and associated infrastructure works'.",
+    "doc_id": "106573955",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — ': Intimation of MoU between NBCC and HUDCO '.",
+    "doc_id": "106587849",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592446",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Purchase of Commercial Tower at Bharat Business Park, New Delhi by the NBCC (India) Limited'.",
+    "doc_id": "106592467",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of commercial built-up space at Bharat Business Park, Sarojini Nagar, New Delhi'.",
+    "doc_id": "106592493",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106597191",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 176.28 Cr. approx.'.",
+    "doc_id": "106609383",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC in the ordinary course of business amounting Rs. 103.47 Cr. (excl. GST) approx.'.",
+    "doc_id": "106612387",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 252.80 Cr. approx.'.",
+    "doc_id": "106614546",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106615027",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 131.02 Cr. approx.'.",
+    "doc_id": "106620671",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 52.14 Cr. approx.'.",
+    "doc_id": "106624629",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 42.55Cr. approx.'.",
+    "doc_id": "106637856",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — NBCC (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638903",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 83.24Cr. approx.'.",
+    "doc_id": "106653750",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 20.92 Cr. approx.'.",
+    "doc_id": "106664424",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of commercial built-up space at Bharat Business Park, Sarojini Nagar, New Delhi.'.",
+    "doc_id": "106665464",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'General Update: Work Awarded by NBCC during the quarter ended June 30, 2026, in the normal Course of business'.",
+    "doc_id": "106684412",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 132.28 Cr. approx.'.",
+    "doc_id": "106686164",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Intimation of Work Orders received by Hindustan Steelworks Construction Limited (HSCL), a Subsidiary of NBCC (India) Ltd. in the ordinary course of business amounting to Rs. 158.95Cr. approx.'.",
+    "doc_id": "106693481",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 501.45Cr. approx.'.",
+    "doc_id": "106696674",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.Pursuant to Regulation 30 and Part A of Schedule III of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, it is hereby informed that the Board of Directors at its meeting held on 14th July 2026, has considered and approved the Scheme of Arrangement for Merger of HSCC (India) Limited ( HSCC / Tr",
+    "doc_id": "106697091",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 85.64Cr. approx.'.",
+    "doc_id": "106701212",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Intimation under Regulation 37(6) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and Creditors'.",
+    "doc_id": "106702568",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 108.85 Cr. approx.'.",
+    "doc_id": "106710451",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Intimation of signing of Agreement between Govt. of Republic ofSeychelles and NBCC in Seychelles for execution of Housing and associated infrastructure works'.",
+    "doc_id": "106716024",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Retirement — Intimation of change in Senior Management",
+    "doc_id": "106719680",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 801.20 Cr. approx.'.",
+    "doc_id": "106726250",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of commercial built-up space at Bharat Business Park, Sarojini Nagar, New Delhi.'.",
+    "doc_id": "106733142",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Intimation of NBCC's participation in Investor/Analyst Conference'.",
+    "doc_id": "106733280",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — NBCC (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736609",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Intimation of date of NBCC's 66th Annual General Meeting (AGM), Cut-off date for e-voting at AGM and Record date for the payment of final dividend, if declared at the forthcoming AGM.'.",
+    "doc_id": "106737060",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'General: Communication on Tax Deduction at Source (TDS) on 1st Interim Dividend (FY 2026-27)'.",
+    "doc_id": "106737856",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Intimation of Work Order received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 234.78 Cr. approx.'.",
+    "doc_id": "106741040",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Recording of Analyst/Investor Meet at Mumbai.'.",
+    "doc_id": "106745298",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR) for the Financial Year 2025-26'.",
+    "doc_id": "106751611",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'NBCC successfully concludes E-auction of residential units at Aspire Silicon City, (1 tower: Tower No.6) at Sec.76, NOIDA, UP.'.",
+    "doc_id": "106755609",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 121.74Cr. approx.'.",
+    "doc_id": "106756098",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 134.27 Cr. approx.'.",
+    "doc_id": "106759523",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Signing of MoU between NBCC and NHPC'.",
+    "doc_id": "106760505",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Updates — 'Intimation of opening of Branch Office in Australia'.",
+    "doc_id": "106780127",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 144.98 Cr. approx.'.",
+    "doc_id": "106780642",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 28.78 Cr. approx.'.",
+    "doc_id": "106804473",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106812695",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Appointment — Appointment of Mr Ashutosh Gautam as Executive Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106822281",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823921",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'NBCC Successfully concludes E-auction of residential apartments at Avenue Towers for approx. Rs. 5191 crores, at Africa Avenue Marg Sarojini Nagar, New Delhi.'.",
+    "doc_id": "106833991",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 70.50 Cr. approx.'.",
+    "doc_id": "106839754",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'General Update: NBCC (India) Limited has signed Memorandum of Understanding with various departments of the Government of Bihar to undertake four redevelopment projects in Patna under Phase-I '.",
+    "doc_id": "106840599",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — NBCC (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847120",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'General Update: Signing of Memorandum of Understanding by NBCC (India) Limited with the Department of Urban Development & Municipal Affairs (UD & MA), Government of West Bengal, and its departments to undertake various Projects in West Bengal.'.",
+    "doc_id": "106856754",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 84.87 Cr. approx.'.",
+    "doc_id": "106865922",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106876703",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'General Update: Signing of Memorandum of Understanding by NBCC (India) Limited with the Department of Urban Development & Municipal Affairs (UD & MA), Government of West Bengal, and its departments to undertake various Projects in West Bengal.'.",
+    "doc_id": "106877981",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'General Update: NBCC (India) Limited has signed Memorandum of Understanding with Building Construction Department, Patna, Bihar'.",
+    "doc_id": "106878765",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Update in the matter of Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and Creditors: Fixation of date of hearing by MCA, i.e. December 21, 2026 (Monday)'.",
+    "doc_id": "106884756",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NBCC (India) Ltd. is a government-owned construction company. It mainly acts as project management consultant (PMC) and executing agency for central and state governments, PSUs and banks. It also runs 'self-sustainable' redevelopment of government colonies, where it builds new space and sells part of it to fund the work, earning a PMC fee plus a 1% marketing fee. It completes stalled private housing projects (Amrapali, now Supertech) and has a small own real-estate business. Management said redevelopment and Amrapali projects contribute 'more than 60%' of revenue. The consolidated order book of about ₹1,26,181 crore splits roughly 53% redevelopment and 47% PMC (60/40 on a standalone basis). Trailing four-quarter consolidated sales were ₹13,238 crore, up only about 4% on the prior four quarters. The latest quarter grew 16.5% at a 7% operating margin.",
+  "new": [
+   {
+    "name": "Marketing fees from Delhi redevelopment asset auctions",
+    "kind": "business_line",
+    "what": "NBCC earns a 1% marketing fee on the sale value of space it auctions in its redevelopment projects. In 2026 it sold the whole of Bharat Business Park (about ₹10,000 crore in sales value) and the Avenue Towers flats at Africa Avenue (₹5,191 crore). The fee needs almost no extra cost, and management says it lifted EBITDA margin to about 8–9% from the usual 5–6%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Fee arrangement existed on Amrapali and 7 GPRA, but became large with the Bharat Business Park auctions from April 2026",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "H1 FY27 (about ₹88 crore of it in Q1)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "H2, we'll going to get another INR 100 crores. And next year ... INR 250 crore we'll going to get through marketing.",
+     "market": "Scindia Marg and Vinayak Mandir Marg bulk sales of around ₹8,000–10,000 crore sale value expected next"
+    },
+    "numbers_note": "Fee amounts are approximate, as stated on the call.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Guided at about ₹250 crore next year, against FY28 sales guidance of ₹20,000–21,000 crore, which is roughly 1% of sales. Its weight in profit is far larger: about ₹100 crore of fee in H1 compares with standalone H1 EBITDA of ₹379 crore.",
+    "earnings_effect": "Much higher margin than the PMC business. Management attributes the EBITDA margin rise to 8–9% mainly to this fee.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, it was primarily because of the marketing fee we earn on sale of self-sustainable project on behalf of Ministry of Housing and Urban Affairs."
+     },
+     {
+      "doc": "T1",
+      "quote": "H2, we'll going to get another INR 100 crores. And next year, around 20-25% increase and INR 250 crore we'll going to get through marketing."
+     },
+     {
+      "doc": "F091",
+      "quote": "NBCC will get marketing fee of 1% of the sale value."
+     }
+    ],
+    "watch": "The fee is lumpy and tied to auction timing: about ₹88 crore of H1's ₹100 crore came in Q1, so margins may fall back toward 5–6% in quarters without large sales."
+   },
+   {
+    "name": "Self-financing redevelopment for state governments",
+    "kind": "customer_class",
+    "what": "NBCC is taking its Delhi self-sustainable redevelopment model to state governments. Projects include Goa (packages awarded, work started), J&K satellite city (first ₹62 crore package awarded), Rajasthan Mandapam (₹5,800 crore approved), MAHAPREIT Maharashtra, Naveen Nagpur, and new MoUs in Bihar and West Bengal. Most of this sits in the order book or in MoUs, and only small packages are executing. Conversion has repeatedly slipped because of approvals and the need for seed money.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "State projects ordered over FY25–FY26; the Bihar and West Bengal MoUs were signed in November–December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5800,
+     "capex_cr": null,
+     "target": "We'll be going to get two three state government big orders.",
+     "market": "J&K about ₹15,000 crore and MAHAPREIT about ₹25,000 crore (stated); West Bengal 'roughly around INR 10,000 crore'; Bihar four projects with ₹5,152 crore of expected sale/lease proceeds, plus a ₹3,400 crore land-parcel MoU"
+    },
+    "numbers_note": "The ₹5,800 crore order value is Rajasthan Mandapam including GST. The other figures are stated project sizes or sale proceeds, not NBCC revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Rajasthan Mandapam (₹5,800 crore), J&K Phase 1 tenders (about ₹3,500 crore), Bihar (₹3,400 crore plus four redevelopment projects) and West Bengal (about ₹10,000 crore) are stated. If even part is executed over three years, it is large against ₹13,238 crore of annual sales. MAHAPREIT (₹25,000 crore) is excluded from management's own projections.",
+    "earnings_effect": "Fee-based with no NBCC equity at risk: PMC fee 6% plus 1.25% marketing fee in Bihar, and 5% agency charge in West Bengal. Management says 'as long as they remain PMC projects, we are safe.'",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "first time we are extending this business to state government."
+     },
+     {
+      "doc": "F093",
+      "quote": "self-financing basis without budgetary assistance from the State Government."
+     },
+     {
+      "doc": "T2",
+      "quote": "Like J&K project. It is INR 15,000 crore project."
+     }
+    ],
+    "watch": "J&K, MAHAPREIT and Rajasthan Mandapam have been promised as 'next quarter' on every call since November 2025, and state approvals and seed money remain the bottleneck."
+   },
+   {
+    "name": "Supertech stalled housing projects",
+    "kind": "order",
+    "what": "In early 2026 the Supreme Court upheld NBCC's appointment to complete 16 stalled Supertech projects in Noida and Greater Noida. The work covers about 50,000 units, with an estimated construction cost of about ₹9,500 crore. Tenders worth ₹9,600 crore have been uploaded for award in Q3 FY27, with turnover expected from Q4. This repeats the Amrapali model on a larger new portfolio.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Supreme Court verdict reported in the February 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 10000,
+     "order_value_cr": 9600,
+     "capex_cr": null,
+     "target": "The top line will be around INR 10,000 crore. The bottom line will be around INR 800 to 900 crore.",
+     "market": "About 10,000 unsold units; total estimated receivable ₹16,000 crore"
+    },
+    "numbers_note": "Already included in the order book, as management stated in February 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹10,000 crore of stated top line executed over 12–36 months is roughly ₹3,300 crore or more a year, about 25% of the ₹13,238 crore annual sales base.",
+    "earnings_effect": "Management guides ₹800–900 crore of profit on ₹10,000 crore of top line (about 8–9%). That is above the company's current net margin, and Amrapali earned 'almost 9%'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Tenders of all the package of Supertech have been uploaded worth of INR 9,600 crores and will be awarded in this Q3 itself, and turnover will start from Q4."
+     },
+     {
+      "doc": "T3",
+      "quote": "The top line will be around INR 10,000 crore. The bottom line will be around INR 800 to 900 crore."
+     }
+    ],
+    "watch": "Award has slipped from 'this quarter' in August to Q3, and execution depends on bank seed money that the IRP is still arranging."
+   },
+   {
+    "name": "Own real-estate developments: Gurugram Sector 37-D and Ghitorni",
+    "kind": "business_line",
+    "what": "NBCC is developing its own land. The contractor has mobilised and piling has started at Gurugram 37-D, with sales launch planned after 15 January 2027. A settlement with the Delhi government in December 2025 gave NBCC 21.23 acres at Ghitorni, with revenue potential of about ₹8,500 crore; the shareholder agreement and consultant appointment are still pending. Real-estate revenue was tiny before this (about ₹56 crore in 9M FY26), and revenue is booked only on handover.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "37-D contract awarded by August 2026; Ghitorni settlement on 26 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "37D, the top line will be around INR 2,300 crores, and the bottom line will be INR 1,200 crores.",
+     "market": "Ghitorni revenue potential nearly ₹8,500 crore, with about 4.45 lakh sq m of built-up potential"
+    },
+    "numbers_note": "Guidance has moved. In November 2025, 37-D was put at ₹2,200 crore top line and ₹800 crore PAT; in February 2026 at ₹2,300 crore and ₹1,200 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "37-D's ₹2,300 crore would be recognised on possession about two years after launch (around FY29), against FY29 sales guidance of about ₹24,000–25,000 crore, so about 9%. Ghitorni's ₹8,500 crore lies further out.",
+    "earnings_effect": "Very high margin, on land already owned. 37-D alone is guided at ₹1,200 crore PAT, compared with total FY29 PAT guidance of about ₹2,000 crore.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "37D, the top line will be around INR 2,300 crores, and the bottom line will be INR 1,200 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "37-D already work awarded. Contractor already mobilized. Piling work already started."
+     },
+     {
+      "doc": "F018",
+      "quote": "between NBCC and GNCTD, resulting in a 21.23-acre share for NBCC."
+     }
+    ],
+    "watch": "The 37-D launch has slipped from January 2026 to January 2027, profit guidance has swung, and revenue will not show until possession."
+   },
+   {
+    "name": "Monetisation of historical land bank",
+    "kind": "business_line",
+    "what": "NBCC holds about 54 acres of land in inventory at a book value of ₹720 crore. A valuer put its market value at about ₹1,600 crore. NBCC has started selling it: two Jaipur parcels fetched ₹433 crore against a book value of about ₹195 crore, with revenue and profit to be booked in Q4. Meerut and Ghaziabad parcels are in auction.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Sales began in Q3 FY27 (October–November 2026)",
+    "numbers": {
+     "revenue_cr": 433,
+     "revenue_period": "Jaipur parcels, to be booked in Q4 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about ₹1,400 crore of land market value remaining in the pipeline (as confirmed on the call)",
+     "market": "Land bank market value about ₹1,600 crore; book value ₹720 crore"
+    },
+    "numbers_note": "Profit on the Jaipur sale is stated as about ₹200 crore in one answer and ₹239 crore in the closing remarks.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹1,600 crore of land at market value, sold over a few years, is a few hundred crore a year against ₹13,238 crore of sales.",
+    "earnings_effect": "Roughly 50% margin (about ₹200–239 crore of profit on the Jaipur sales). The land is held as inventory, so it is taxed at the normal rate. The gains are one-off.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have started with this two land parcel that in Jaipur, where we said that we are going to get INR 433 crore sale value as against the book value of approximately INR 195 CR."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yeah, as per IBBI valuer report, which we carried out at year end, it is approximately INR 1,600 plus crore."
+     }
+    ],
+    "watch": "These are non-recurring gains that flatter FY27 profit, and their timing depends on auctions."
+   },
+   {
+    "name": "Overseas expansion: Dubai real estate, Seychelles, Australia",
+    "kind": "geography",
+    "what": "A wholly owned subsidiary bought a ₹ AED 15 million plot in Dubai for a mixed-use project, and NBCC opened a Dubai branch for PMC work. It signed a USD 75 million, EXIM-funded contract for 1,008 houses in Seychelles and opened an Australian branch with a local partner. Dubai groundbreaking and first sales were expected around December 2026 to January 2027.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Dubai land December 2025; Seychelles agreement July 2026; Australia branch September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 620,
+     "capex_cr": null,
+     "target": "Dubai project top line of approximately ₹155 crore over about two years",
+     "market": null
+    },
+    "numbers_note": "Seychelles is USD 75 million; the presentation values it at ₹620 crore. The Dubai land cost of AED 15 million is not converted in the documents.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Seychelles (₹620 crore over several years) plus Dubai (₹155 crore) is small against ₹13,238 crore of annual sales.",
+    "earnings_effect": "Not stated beyond management expecting 'some good profit margin' in Dubai.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Overseas Real Estate LLC bought a prime land parcel of area 14,776.80 sq feet worth AED 15"
+     },
+     {
+      "doc": "F070",
+      "quote": "The said project of USD 75 Mn is to be funded by EXIM bank under Line of Credit (LoC)"
+     },
+     {
+      "doc": "T3",
+      "quote": "we are expecting a top line of approximately 155 crores from that project"
+     }
+    ],
+    "watch": "Dubai sales and the Australia business are unproven, and Dubai revenue is booked only on completion."
+   },
+   {
+    "name": "Sponsor of a proposed CPSE REIT",
+    "kind": "business_line",
+    "what": "After the 2026 Budget announcement, NBCC was asked to design a national REIT of rentable assets owned by central PSUs, which it would sponsor. The board approved an SPV in principle, to hold about 75,000 sq ft of NBCC's rentable assets. NBCC also expects to refurbish other PSUs' assets for the REIT.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval in the Q1 FY27 quarter (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Existing Indian REIT portfolios 'in the tune of INR 40,000 to 50,000 CR'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gave no timeline or revenue figure: 'right now, it is difficult to put any time line.'",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Pursuant to Honorable Finance Minister budget 2026 announcement on CPSE REIT, NBCC has been entrusted to developing the structure of the proposed REIT."
+     },
+     {
+      "doc": "T2",
+      "quote": "At present, we are planning to put 75,000 square feet worth of assets in our SPV, which will ultimately go to the REIT, once the REIT is formed at later stage."
+     }
+    ],
+    "watch": "This still needs ministry and DIPAM approval and enough PSU assets, and it was not mentioned on the latest call."
+   },
+   {
+    "name": "Investment and rental property (Bharat Business Park tower)",
+    "kind": "business_line",
+    "what": "NBCC won an auction for a 2.8 lakh sq ft commercial tower in its own Bharat Business Park for about ₹1,374 crore, payable in construction-linked stages, for self-use, leasing or investment. Management says later auctions priced space at ₹50,000–66,000 per sq ft against its ₹39,100 base price. It is also leasing Bhubaneswar space instead of selling it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "16 April 2026 auction",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1374.45,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex includes duties and taxes and is paid over about two years.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No rental figure is given for the tower. Existing rents are small: about ₹30 crore a year from WTC and ₹20–24 crore expected from Bhubaneswar.",
+    "earnings_effect": "Cash outflow over two years; earnings effect not stated.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "Sarojini Nagar, New Delhi, for the purposes of self-use, leasing and/or investment."
+     },
+     {
+      "doc": "T2",
+      "quote": "Recently, last auction, the price has gone up to INR 66,000."
+     }
+    ],
+    "watch": "This ties up a large share of the year's profit in an asset still under construction."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-19",
+    "what": "Rajasthan Mandapam convention centre and allied projects (value revised up from ₹3,700 crore)",
+    "customer": "RIICO, Government of Rajasthan",
+    "value_cr": 5800,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "Jaipur Set for Global Leap: NBCC to Execute ₹5,800 Crore"
+   },
+   {
+    "date": "2025-11-19",
+    "what": "PMC for development of Naveen Nagpur Phase-1",
+    "customer": "NMRDA",
+    "value_cr": 2966.1,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "PMC for Development of Naveen Nagpur for NMRDA –Phase-1"
+   },
+   {
+    "date": "2026-08-05",
+    "what": "PMC for RBI office and residential complexes at Amaravati",
+    "customer": "Reserve Bank of India",
+    "value_cr": 780.38,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "PMC for Const. of a) Office complex of Reserve Bank of India at Nelapadu, Amravati, AP"
+   },
+   {
+    "date": "2026-02-26",
+    "what": "Redevelopment of DDA staff quarters at Old Rajinder Nagar and Safdarjung",
+    "customer": "Delhi Development Authority",
+    "value_cr": 775.27,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "Intimation of work order received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 775.27 Cr. approx."
+   },
+   {
+    "date": "2025-12-03",
+    "what": "Redevelopment of Tulsi Niketan, Ghaziabad",
+    "customer": "Ghaziabad Development Authority",
+    "value_cr": 642.82,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "re-development of Tulsi Niketan at Ghaziabad, for Ghaziabad development authority, INR 643 crores."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Ile Aurore housing project, 1,008 affordable homes",
+    "customer": "Government of Seychelles",
+    "value_cr": 620,
+    "new_segment": true,
+    "doc": "F070",
+    "quote": "The said project of USD 75 Mn is to be funded by EXIM bank under Line of Credit (LoC)"
+   },
+   {
+    "date": "2026-07-14",
+    "what": "2,256 science laboratories in 922 government schools",
+    "customer": "Rajasthan Council of School Education",
+    "value_cr": 430.69,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Construction of 2256 Science Laboratories (Physics, Chemistry & Biology) in 922 Government Schools of Rajasthan on Turnkey Basis"
+   },
+   {
+    "date": "2025-12-16",
+    "what": "PMC for academic blocks and housing at IIT Mandi",
+    "customer": "IIT Mandi",
+    "value_cr": 332.99,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Indian Institute of Technology, Mandi, INR 333 crores."
+   },
+   {
+    "date": "2025-12-11",
+    "what": "Civil works at NALCO offices and township, plus SAIL Bokaro desilting",
+    "customer": "NALCO; SAIL Bokaro",
+    "value_cr": 289.39,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 289.39 Cr. approx."
+   },
+   {
+    "date": "2026-05-08",
+    "what": "GMAPV schools scheme Phase-II, 46 schools",
+    "customer": "Odisha School Education Programme Authority",
+    "value_cr": 252.8,
+    "new_segment": false,
+    "doc": "F053",
+    "quote": "Intimation of Work Orders received by NBCC (India) Limited in the ordinary course of business amounting to Rs. 252.80 Cr. approx."
+   }
+  ],
+  "order_book": {
+   "value_cr": 126181,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "₹1,26,181 Cr"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-11",
+    "kind": "mou",
+    "with": "HUDCO",
+    "what": "Funding for NBCC's self-sustainable projects, plus redevelopment of August Kranti Bhawan",
+    "opens": "Seed money for redevelopment projects, which management names as the main constraint",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "HUDCO shall provide funds for ongoing and upcoming projects"
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "mou",
+    "with": "Departments of the Government of Bihar",
+    "what": "Four self-financing redevelopment projects in Patna, Phase-I",
+    "opens": "State-government redevelopment in Bihar",
+    "value_cr": 5152,
+    "doc": "F093",
+    "quote": "the expected sale/lease proceeds would be Rs. 5,152 crore"
+   },
+   {
+    "date": "2026-12-04",
+    "kind": "mou",
+    "with": "Building Construction Department, Bihar",
+    "what": "Development of land parcels at Nehru Path and Mangles Road; 6% PMC fee plus 1.25% marketing fee",
+    "opens": "More Bihar redevelopment work",
+    "value_cr": 3400,
+    "doc": "F099",
+    "quote": "the tentative project cost would be Rs. 3400/- crore (approx.) inclusive of GST"
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "mou",
+    "with": "UD&MA department and authorities, Government of West Bengal",
+    "what": "Redevelopment, riverfronts, public toilets and, later (December), hawker zones and slum redevelopment, at a 5% agency charge",
+    "opens": "West Bengal state work, about ₹10,000 crore per management",
+    "value_cr": null,
+    "doc": "F095",
+    "quote": "NBCC shall execute the projects on “Deposit Work Basis” and shall be paid the"
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "mou",
+    "with": "Mumbai Port Authority",
+    "what": "CGO Complex and other works on 25 acres at a 7% agency charge",
+    "opens": "Mumbai port-land development (about ₹10,000 crore per management)",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "for the development of CGO Complex on 25 acres at Mumbai Port's land, as deposit"
+   },
+   {
+    "date": "2026-08-28",
+    "kind": "mou",
+    "with": "NHPC",
+    "what": "NHPC infrastructure projects across India at a 5.5% PMC fee",
+    "opens": "A pan-India PSU client pipeline",
+    "value_cr": null,
+    "doc": "F084",
+    "quote": "for execution of NHPC’s infrastructure projects across India"
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "acquisition",
+    "with": "Dubai land parcel (via NBCC Overseas Real Estate LLC)",
+    "what": "Purchase of a 14,777 sq ft plot for mixed-use development",
+    "opens": "Overseas own real estate",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Overseas Real Estate LLC bought a prime land parcel of area 14,776.80 sq feet worth AED 15"
+   },
+   {
+    "date": "2026-09-14",
+    "kind": "partnership",
+    "with": "Goldfields Pvt. Ltd. (Australia)",
+    "what": "Australian branch for PMC and EPC work",
+    "opens": "The Australian market",
+    "value_cr": null,
+    "doc": "F085",
+    "quote": "contracts in Australia, in association with the Australian firm “Goldfields Pvt. Ltd.”"
+   },
+   {
+    "date": "2026-01-12",
+    "kind": "mou",
+    "with": "Bharat Electronics Limited (via HSCC)",
+    "what": "Healthcare manufacturing and service ecosystem collaboration",
+    "opens": "Medical devices and healthcare services work for HSCC",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "healthcare manufacturing and service ecosystem, including manufacturing & supply of"
+   },
+   {
+    "date": "2025-11-10",
+    "kind": "mou",
+    "with": "Pantheon Elysee Real Estate Development LLC (UAE)",
+    "what": "Real-estate project in the UAE",
+    "opens": "UAE real estate",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Intimation of Memorandum of Understanding (MoU) between NBCC (India) Limited and Pantheon Elysee Real Estate Development LLC (UAE)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government bodies and departments are adopting NBCC's self-sustainable redevelopment model for their land",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "After seeing the successful story of Delhi, that 7 GPRA and all, even Port Trust everywhere, even government department, income tax, GST department, everybody wanted to do on this model."
+   },
+   {
+    "condition": "High prices for Delhi redevelopment space lift sale values and therefore the 1% marketing fee",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Recently, we have concluded the one auction at the Africa avenue, wherein the highest sale price was INR 89,000 per square feet."
+   },
+   {
+    "condition": "West Bengal removed a bar on PSUs executing large state works",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Earlier there was a bar to PSUs. Only state government can execute more than INR 50 crores work order. So now that barrier has been already removed, so we got successfully executed nine MoUs."
+   },
+   {
+    "condition": "Delhi pollution (GRAP) construction bans in winter",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But still, whenever AQI is increased, they'll be going to stop the construction. That will affect only our Delhi projects, not other projects."
+   },
+   {
+    "condition": "Seed funding and statutory approvals delay conversion of self-sustainable projects",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Of course, seed money is the main constraint apart from other approvals, statutory approvals."
+   }
+  ],
+  "summary": "NBCC's core business is unchanged: project management and redevelopment for government clients, with a ₹1.26 lakh crore order book that converts slowly. The new developments are mostly extensions of that business rather than new industries. The one already in the numbers is the 1% marketing fee from Delhi redevelopment auctions, about ₹100 crore in H1 FY27. It is under 2% of sales but explains most of the jump in EBITDA margin to about 8–9%, and it is lumpy. The largest revenue levers are the Supertech stalled projects (about ₹10,000 crore of top line over 1–3 years, roughly a quarter of current annual sales, with tenders uploaded and turnover promised from Q4) and the state-government redevelopment push (Rajasthan, J&K, Goa, Bihar, West Bengal, MAHAPREIT). The latter is large on paper but has repeatedly slipped on approvals and seed money. Own real estate (Gurugram 37-D, Ghitorni) and land-bank sales are the high-margin levers. 37-D is guided at ₹1,200 crore PAT on ₹2,300 crore of revenue but books only on possession around FY29, and Jaipur land sales add a one-off profit of about ₹200–239 crore in Q4. Overseas work and the CPSE REIT are small or still undefined. Management guides FY27 consolidated sales of ₹15,000–16,000 crore with PAT of ₹1,100–1,200 crore, and FY28 sales of ₹20,000–21,000 crore with PAT of about ₹1,500 crore (raised from ₹1,300–1,400 crore in August). Against that, trailing sales of ₹13,238 crore grew only about 4%, so the jump depends on orders actually being awarded to contractors.",
+  "nothing_new_because": null
+ }
+}

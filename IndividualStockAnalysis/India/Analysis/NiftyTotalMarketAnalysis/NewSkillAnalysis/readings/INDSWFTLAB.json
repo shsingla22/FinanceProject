@@ -1,0 +1,861 @@
+{
+ "symbol": "INDSWFTLAB",
+ "stamp": "3638277430be539a4a36110e81252bec",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:00",
+ "usage": {
+  "input": 72848,
+  "output": 17625,
+  "seconds": 136
+ },
+ "cost_usd": 0.6438919999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 752.0,
+   "sales_prev_ttm_cr": 579.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 240.0,
+   "sales_growth_latest_quarter": 0.509433962264151,
+   "opm_pct": 19.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 963
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854246",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751285",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843641",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746837",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Ind-Swift Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445305",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Intimation regarding receipt of ISO 14001:2015 and ISO 45001:2018 Certifications",
+    "doc_id": "106451905",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Intimation of trading approval obtained from Stock Exchanges for 81,24,698 Equity Shares of RS. 10/- each issued pursuant to the approved Scheme of Amalgamation",
+    "doc_id": "106461738",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Appointment — Intimation for appointment of Senior Management Personnel",
+    "doc_id": "106463386",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Receipt of Good Manufacturing Practice (GMP) certificate from National Center for Public Health and Pharmacy (NNGYK-Hungary).",
+    "doc_id": "106468589",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Disclosure under Regulation 10(6)- Report to Stock Exchanges in respect of acquisition made in reliance upon exemption provided for in Regulation 10 of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 for inter-se transfer of shares between the promoters of the Company",
+    "doc_id": "106471334",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106497610",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Ind-Swift Laboratories Limited has submitted to the Exchange, the Outcome of the Board Meeting held on January 31, 2026",
+    "doc_id": "106514762",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"IND-SWIFT LABORATORIES LIMITED TO UPGRADE SAMBA FACILITY WITH AN INVESTMENT OF &#8377;400 MILLION FOR EU-GMP & PIC/S COMPLIANCE; STRENGTHEN GLOBAL EXPORT STRATEGY\".",
+    "doc_id": "106536688",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Conversion — Conversion",
+    "doc_id": "106543677",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015",
+    "doc_id": "106546439",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Disclosure of material issue — Ind-Swift Laboratories Limited has informed regarding Lapse of 65,00,000 Fully Convertible Warrants and Forfeiture of Upfront Amount",
+    "doc_id": "106547739",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Intimation regarding EcoVadis Silver Medal and Global Certification",
+    "doc_id": "106548409",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106572291",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Receipt of Arbitration Award",
+    "doc_id": "106582373",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Clarification on Spurt in Volume",
+    "doc_id": "106585080",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Disclosures under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeover) Regulations, 2011",
+    "doc_id": "106596908",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Ind-Swift Laboratories Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646019",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Appointment — Re-appointment of Mr. Rajinder Kumar Gupta as Non- Executive Independent Director of the company w.e.f. Jun 23, 2026.",
+    "doc_id": "106669845",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Mr. Prabhat Khurana as Non- Executive Independent Director of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106669858",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669871",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669882",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Intimation under Regulation 8(2) of Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106669899",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 10, 2026.",
+    "doc_id": "106694102",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Agreements — Execution of MOU for development of the Warehouse Facility of the Company",
+    "doc_id": "106714211",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Outcome of the Preferential Issue Committee of the Board of Directors of Ind-Swift Laboratories Limited in terms of the provisions of Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106715671",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — Newspaper clippings Special Window for re-lodgement of transfer requests of physical shares and Dematerialisation",
+    "doc_id": "106722250",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Ind-Swift Laboratories Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735291",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — Please refer attached pdf",
+    "doc_id": "106738914",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled as Ind-Swift to make Jammu facility EUGMP and PICS Compliant targets additional revenue of 100 crores from 2029-30 onwards. \".",
+    "doc_id": "106748657",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Company's Clarification on Spurt in Volume",
+    "doc_id": "106758878",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766627",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Outcome of Preferential Issue Committee meeting held on Friday, 4th September, 2026, as per Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106769701",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Disclosures under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeover) Regulations, 2011",
+    "doc_id": "106786468",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Intimation to the shareholders of physical securities pursuant to SEBI Master Circular no. SEBI/HO/MIRSD/POD-1/P/CIR/2024/37 dated May 07, 2024",
+    "doc_id": "106798743",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Conversion — Conversion",
+    "doc_id": "106811599",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Disclosures under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeover) Regulations, 2011",
+    "doc_id": "106814688",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Ind-Swift Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834196",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release in respect of Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half year ended September 30, 2026 \".",
+    "doc_id": "106836962",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Amendment(s) — Amendment and Restatement of the terms of Shareholders Agreement entered betweenInd-Swift Laboratories Limited ( Company ), M/s. Synthimed Labs Private Limited ( Synthimed ) and other parties dated September 6, 2023, as amended from time to time",
+    "doc_id": "106885229",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ind-Swift Laboratories sold its API business to Synthimed Labs in FY24. It now makes only finished dosage formulations (tablets, capsules, sachets, dry suspensions). They come from a 100% export-oriented plant at Derabassi, Punjab and a domestic plant at Samba, Jammu. In Q2 FY27 exports were 82.7% of sales: own brands sold in GCC, Central Asia, Africa, South East Asia and elsewhere were 55.75%, and contract manufacturing for global generic companies was 26.99%. The domestic business was 17.3%: branded generics 6.84%, the ethical (doctor-prescribed) division 5.43%, and contract manufacturing for Indian pharma companies 5%. Europe is about 47% of exports, and the company also holds a 7.80% stake in Synthimed Labs.",
+  "new": [
+   {
+    "name": "Viatris CDMO supply of Ibuprofen sachets and Clarithromycin dry suspension",
+    "kind": "partnership",
+    "what": "Ind-Swift has an exclusive worldwide supply agreement with Viatris. It makes any volume Viatris needs of Ibuprofen sachets and Clarithromycin dry suspension for Europe, using technology Viatris shared. Ibuprofen supplies started in Q1 FY27 after the site variation was approved. Clarithromycin has completed commercial validation, but its European site variation is still awaited. This is the main CDMO growth driver management points to for FY27 and FY28.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialised in Q1 FY27 (quarter ended June 2026)",
+    "numbers": {
+     "revenue_cr": 16,
+     "revenue_period": "H1 FY27 (Ibuprofen only)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹100 to ₹130 crore in incremental revenue in FY27, and a total of ₹200 to ₹220 crore over two years (CDMO partnerships overall); Ibuprofen ₹20 crore in Q3 and ₹20-25 crore in Q4 FY27",
+     "market": "Ibuprofen sachet market USD 112.7 Mn (2024/5) rising to USD 164.1 Mn (2030); Clarithromycin dry suspension USD 2,152.2 Mn rising to USD 3,501.43 Mn (P1 table)"
+    },
+    "numbers_note": "H1 FY27 Ibuprofen revenue was stated as approximately ₹15-16 crore; 16 is the upper end. P1 projects USD 12 Mn for Ibuprofen and USD 6 Mn for Clarithromycin. At an assumed ₹85 per US$, these are about ₹102 crore and ₹51 crore; no rate is given in the documents. The Q1 documents (P2, F029) said ₹200-220 crore incremental in FY27. The latest call (T1) puts it at ₹100-130 crore in FY27 and ₹200-220 crore over two years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets ₹200-220 crore of incremental CDMO revenue over two years. Against the company's own FY29-FY30 goals of ₹1,200-1,500+ crore of sales, that is roughly 13-18%, and about 27-29% of today's ₹752 crore.",
+    "earnings_effect": "Pricing is on 'defined transfer pricing terms' with Viatris, and Viatris funded development of about USD 2 million. The documents state no separate margin for this business. Management says export gross margins run about 55%, and the company selects products with at least 50-55% gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Commercial partnerships with major CDMO partners are progressing rapidly on track to deliver ₹100 to ₹130 crore in incremental revenue in FY27, and a total of ₹200 to ₹220 crore over two years."
+     },
+     {
+      "doc": "P1",
+      "quote": "Exclusive worldwide supply agreement with partner, where any required volume of Ibuprofen & Clarithromycin is manufactured solely by Ind-Swift"
+     },
+     {
+      "doc": "T1",
+      "quote": "In Quarter 3, we are estimating a revenue of ₹20 crore from Ibuprofen, and around ₹20 to ₹25 crore of revenue from Ibuprofen in the last quarter."
+     }
+    ],
+    "watch": "Clarithromycin depends on a European site variation that has not been approved yet, and FY27 guidance for this partnership was already halved from ₹200-220 crore to ₹100-130 crore between the Q1 and Q2 calls."
+   },
+   {
+    "name": "Ezetimibe + Atorvastatin combination with Tiefenbacher (profit-share)",
+    "kind": "product",
+    "what": "This statin combination is supplied in Europe through a partnership with Tiefenbacher. Ind-Swift is paid a transfer price plus a share of the partner's resale profit. Sales more than tripled in FY26 to ₹80.78 crore. They then jumped from about ₹25 crore in Q1 FY27 to about ₹58 crore in Q2 FY27. The molecule was also recently registered in Saudi Arabia.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Grew from ₹23.28 crore in FY25; described as a newly launched molecule supplied in Europe",
+    "numbers": {
+     "revenue_cr": 58,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 24.7,
+     "growth_pct": 246.97,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to generate 100+ Cr from this molecule alone",
+     "market": "USD 3.5 billion (2024/25) rising to USD 5.6 billion (2030-35)"
+    },
+    "numbers_note": "The share of sales is ₹58 crore divided by Q2 standalone operating revenue of ₹234.89 crore. The growth figure is FY26 over FY25. T1 also puts total Q2 CDMO revenue at about ₹65 crore and discusses this molecule when explaining the own-products ratio, so its classification between CDMO and own brands is not fully consistent in the call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the Q2 run-rate of about ₹58 crore a quarter, the molecule would be roughly ₹230 crore a year. That is about 15-19% of the ₹1,200-1,500 crore sales goal. P1's stated '100+ Cr' figure alone would be under 10%.",
+    "earnings_effect": "It carries profit sharing on top of the transfer price, which is likely margin-accretive. Management said the company gets 50% of the partner's profit (also quoted as 43%).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have achieved a revenue number of approximately ₹58 crore in Quarter 2, as compared to approximately ₹25 crore in Quarter 1."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have agreed on a transfer pricing for this product and at the price which our customer is selling, we get 50% profits thereafter."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Atorvastatin + Ezetimibe molecule was recently registered in Saudi Arabia, prompting immediate local capex expansion to service new orders."
+     }
+    ],
+    "watch": "One molecule with one partner now drives about a quarter of quarterly sales, so any loss of demand or pricing on it would hurt both revenue and the margin gains."
+   },
+   {
+    "name": "Macrogol sachets for Manx (UK) and Arrotex (Australia)",
+    "kind": "product",
+    "what": "Macrogol sachets are a product Ind-Swift developed itself and launched in Q1 FY27 for the UK and Australia. They are sold through CDMO partners Manx and Arrotex. Management expected a major push from Arrotex in Q2. Reported sachet capacity at Derabassi rose from 90 million to 150 million a year between the two presentations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercialised in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Projecting ₹80 Cr in revenue from Macrogol Sachets exports in Australia",
+     "market": "USD 123.0 Mn (2024/5) rising to USD 200.0 Mn (2030)"
+    },
+    "numbers_note": "P1 also shows projected revenue of USD 5.5 Mn, about ₹47 crore at an assumed ₹85 per US$. That figure differs from the ₹80 crore Australia projection, and no period is given for either.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹80 crore projection is about 7% of a ₹1,200 crore sales base and about 11% of today's ₹752 crore.",
+    "earnings_effect": "Not stated separately. Ind-Swift developed the product itself, unlike the Viatris products.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Projecting ₹80 Cr in revenue from Macrogol Sachets exports in Australia"
+     },
+     {
+      "doc": "T1",
+      "quote": "With Aerotex for Macrogol, the product was developed by us."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in the second quarter we are expecting a major push from Arrotex on that Macrogol new molecule which we launched."
+     }
+    ],
+    "watch": "No actual Macrogol revenue has been disclosed, so the ₹80 crore projection is untested."
+   },
+   {
+    "name": "Esomeprazole for Viatris and Arrotex",
+    "kind": "product",
+    "what": "Esomeprazole capsules and tablets are the next CDMO launch for Viatris (Europe) and Arrotex (Australia), expected in FY28. P1 lists projected revenue of USD 10 Mn.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Expected launch FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected launch in FY28; projected revenue USD 10 Mn",
+     "market": "USD 1,904.4 Mn (2024/5) rising to USD 2,872.07 Mn (2030)"
+    },
+    "numbers_note": "USD 10 Mn is about ₹85 crore at an assumed ₹85 per US$; no rate is given in the documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹85 crore of projected revenue is roughly 6-7% of a ₹1,200-1,500 crore sales base.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "going forward, our upcoming launches, including Clarithromycin dry suspension with expected launch in this year and Esomeprazole with Viatris and Arrotex with expected launch in FY28, are expected to further strengthen this revenue base over the coming years."
+     }
+    ],
+    "watch": "In T1 the CFO said no new molecule is expected in FY28, which leaves the Esomeprazole launch timing unclear."
+   },
+   {
+    "name": "Two further CDMO customers for the same products",
+    "kind": "customer_class",
+    "what": "Management is negotiating with two more customers to supply the same molecules it makes for Viatris and Arrotex. It hopes to conclude in Q4 FY27. It sized the opportunity at ₹50-75 crore of capex for 150-plus crore of revenue.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Discussions disclosed on the Q1 FY27 call (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the capex should be between the tune of ₹50 to 75 crores. And the revenue should be 150 plus.",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹50-75 crore and revenue of 150-plus crore are conditional on signing; no agreement is signed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹150 crore or more of revenue is about 10-12.5% of a ₹1,200-1,500 crore base, but only if the deals are signed.",
+    "earnings_effect": "Would require ₹50-75 crore of new capex. Margin not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are in active discussions with two other customers and hope to conclude discussions in the last quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, the capex should be between the tune of ₹50 to 75 crores. And the revenue should be 150 plus."
+     }
+    ],
+    "watch": "No contract is signed and the customers are not named."
+   },
+   {
+    "name": "Samba (Jammu) plant upgrade to EU-GMP / PIC/S for regulated exports",
+    "kind": "capacity",
+    "what": "The Samba plant currently serves the domestic and soft-regulated markets. It is being upgraded to EU-GMP and PIC/S standards so that it can export to Europe and other regulated markets, including topical (ointment) and oral products. Capex is underway, and an ANVISA (Brazil) inspection is expected in Q4 FY27. EU approval is expected in 2027-early 2028.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval announced February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": "additional revenues of Rs. 100 crores from the European and other regulated markets from FY 2029-30",
+     "market": null
+    },
+    "numbers_note": "The February 2026 release (F009) gave ₹400 million (₹40 crore) of capex and ₹75-80 crore of contribution from FY2027-28. The August 2026 release (F030) raised capex to about ₹45 crore and moved the ₹100 crore revenue to FY2029-30.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹100 crore against the FY30 goal of ₹1,500+ crore is about 6.7%.",
+    "earnings_effect": "Investment phase. About ₹45 crore of capex, excluding R&D and registration costs, funded from internal accruals. Margin not stated.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "The plant is expected to be EU-GMP complaint and approved by early 2028. The total planned investment on the plant upgradation is around Rs. 45 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, the capex is underway, and we are expecting the visit not from PIC/S, but from ANVISA (Brazil) probably in the last quarter."
+     },
+     {
+      "doc": "F009",
+      "quote": "UNIT TO CONTRIBUTE ₹750-800 MILLION FROM FY 2027-28 ONWARDS"
+     }
+    ],
+    "watch": "The revenue start has already slipped from FY2027-28 to FY2029-30, and the regulatory approval has not been received."
+   },
+   {
+    "name": "Derabassi warehouse and capacity debottlenecking",
+    "kind": "capacity",
+    "what": "Ind-Swift is building a warehouse next to its export plant at Derabassi. This frees the existing warehouse area for more production. Land has been acquired and construction has started under a contract of about ₹40 crore. Sachet capacity was reported up from 90 million to 150 million a year. Management says Derabassi runs at 70-75% utilisation and can support ₹1,200 crore of sales by FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "MoU with Him Infratech signed 28 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "shift our warehouse from the existing facility outside in the next 10 to 12 months",
+     "market": null
+    },
+    "numbers_note": "Part of a ₹250 crore growth capex programme that covers Samba, the warehouse, new R&D infrastructure and debottlenecking.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue specific to this capacity. They state only that Derabassi capacity supports more than ₹10 billion (₹1,000 crore) of revenue.",
+    "earnings_effect": "Investment phase, funded from internal accruals. Management expects operating leverage from higher utilisation.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "The estimated contract cost towards construction of the warehouse facility is approximately ₹40 Crore (Rupees Forty Crore only)."
+     },
+     {
+      "doc": "T1",
+      "quote": "The land has already been acquired. The requisite approvals are in place now, construction has started, and we hope to shift our warehouse from the existing facility outside in the next 10 to 12 months."
+     },
+     {
+      "doc": "P1",
+      "quote": "Sachets: 150 Million / Annum."
+     }
+    ],
+    "watch": "Growth depends on finishing the warehouse on time while the plant already runs at 70-75% utilisation."
+   },
+   {
+    "name": "Own-brand entry into Latin America and new African and Asian markets",
+    "kind": "geography",
+    "what": "Ind-Swift has started registering its own products in Peru, Mexico and Brazil with identified partners. It is also registering in Rwanda, Congo, Cambodia, Nigeria, Ivory Coast and Benin. It expects 333 new product registrations in FY27, of which about 100-150 were done in H1.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Registrations started in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "333 product registrations expected in 2026-27 (19 in Latin America, 109 in Africa + FWA)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for the new territories. Latin America is 3% and Mexico 1% of exports today.",
+    "earnings_effect": "Export own brands carry a stated 50-55% gross margin and are mostly sold on advance or LC terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Peru, Mexico, Brazil are three territories where registrations have started, along with markets in Rwanda, Congo, Cambodia, Nigeria, Ivory Coast, Benin."
+     },
+     {
+      "doc": "T1",
+      "quote": "Generally, it takes 1 to 1.5 years for product registration, and commercial revenue generation typically scales from year two."
+     }
+    ],
+    "watch": "Registration takes 1-1.5 years and revenue scales only from year two, so meaningful sales are unlikely before FY29."
+   },
+   {
+    "name": "R&D pipeline of 13 new formulation molecules",
+    "kind": "product",
+    "what": "The company disclosed 13 molecules under development: 11 for 2028-29 and 2 for 2029-30. They include Rosuvastatin, Mirabegron PR, Dapagliflozin, Sitagliptin, Empagliflozin, Linagliptin, Edoxaban, Rifaximin, Mesalamine PR and Sacubitril + Valsartan. Registrations start in early FY28 and commercialisation is expected around late FY28 or FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in the Q2 FY27 presentation (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "11 molecules which should be ready by FY28–FY29, and in FY29-FY30 there are two molecules",
+     "market": null
+    },
+    "numbers_note": "R&D spend was about ₹8 crore in Q2 FY27, against about ₹12 crore for all of FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the pipeline.",
+    "earnings_effect": "R&D spend is rising. Management says development costs are mostly borne by customers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are 11 molecules which should be ready by FY28–FY29, and in FY29-FY30 there are two molecules."
+     },
+     {
+      "doc": "T1",
+      "quote": "New molecules under R&D will start registrations in early FY28 and commercialize around late FY28/FY29."
+     }
+    ],
+    "watch": "These are well-known generic molecules with many competitors, and none has been filed or approved yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Exclusive worldwide supply agreement for Ibuprofen sachets and Clarithromycin dry suspension; Ibuprofen supplies started in Q1 FY27",
+    "customer": "Viatris",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Exclusive worldwide supply agreement with partner, where any required volume of Ibuprofen & Clarithromycin is manufactured solely by Ind-Swift"
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Supply of Atorvastatin + Ezetimibe to a European partner on transfer price plus profit share; about ₹58 crore of revenue in Q2 FY27",
+    "customer": "Tiefenbacher",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Partnership with prominent client in Europe on Atorvastatin + Ezetimibe, expected to generate 100+ Cr from this molecule alone."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Macrogol sachet supply for the UK and Australia, with ₹80 crore of projected revenue from Australia",
+    "customer": "Arrotex / Manx",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Projecting ₹80 Cr in revenue from Macrogol Sachets exports in Australia"
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Anchor partnership for the TGA-approved facility in Australia",
+    "customer": "Inspiro Global",
+    "value_cr": 29,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "TGA-approved facility secures a ₹29 Cr anchor partnership with Inspiro Global"
+   },
+   {
+    "date": "2026-08-20",
+    "what": "Viatris funded development of the CDMO molecules, about USD 2 million (about ₹17 crore at an assumed ₹85 per US$), to be recovered through its orders",
+    "customer": "Viatris",
+    "value_cr": 17,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Viatris paid us approx USD 2 million to work on these molecules and come back to us for developing the site total cost."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-10",
+    "kind": "technology_tie_up",
+    "with": "Viatris",
+    "what": "Viatris shared the Ibuprofen technology; Ind-Swift developed the product, shared stability data and filed site variations",
+    "opens": "Regulated European CDMO volumes in sachets and dry suspensions",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "On Ibuprofen, the technology was shared by Viatris."
+   },
+   {
+    "date": "2026-08-20",
+    "kind": "partnership",
+    "with": "Tiefenbacher",
+    "what": "Profit-sharing supply of Ezetimibe + Atorvastatin",
+    "opens": "Profit share on the partner's resale price on top of the transfer price",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have agreed on a transfer pricing for this product and at the price which our customer is selling, we get 50% profits thereafter."
+   },
+   {
+    "date": "2026-11-10",
+    "kind": "partnership",
+    "with": "Arrotex (Australia) and Manx (UK)",
+    "what": "Supply of Ind-Swift-developed Macrogol sachets",
+    "opens": "Australian and UK sachet volumes",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "With Aerotex for Macrogol, the product was developed by us."
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "mou",
+    "with": "Him Infratech Private Limited",
+    "what": "Construction of a warehouse next to the Derabassi export plant",
+    "opens": "Frees production space at the export plant",
+    "value_cr": 40,
+    "doc": "F025",
+    "quote": "entered into a MOU with M/s. Him Infratech Private Limited for construction of a warehouse facility at the Company’s leasehold land"
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "partnership",
+    "with": "Synthimed Labs Private Limited and other parties",
+    "what": "Amendment and restatement of the shareholders agreement covering Ind-Swift's 7.80% stake. The kind is shown as partnership because a shareholders agreement fits no other category. Management has spoken of tag-along rights and partly selling down the stake.",
+    "opens": "A possible partial monetisation of the Synthimed stake, which management values within a business worth ₹7,000-8,000 crore",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "Amendment and Restatement of the terms of Shareholders Agreement entered betweenInd-Swift Laboratories Limited ( Company ), M/s. Synthimed Labs Private Limited ( Synthimed ) and other parties dated September 6, 2023, as amended from time to time"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Tighter global regulatory scrutiny is said to favour compliant manufacturers such as Ind-Swift's MHRA/TGA/EU-approved plant",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Rising regulatory scrutiny globally (MHRA/TGA/HC/SFDA), favoring compliant manufacturers."
+   },
+   {
+    "condition": "Middle East markets are shifting from unbranded to branded generics, which supports own-brand exports",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Rapid shift from unbranded to branded generics in a market growing at >10% CAGR."
+   },
+   {
+    "condition": "Rising chronic disease prevalence in India is lifting demand for cardiac, diabetic and CNS therapies",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Chronic disease prevalence expanding therapy demand (cardiac/diabetic/CNS)."
+   },
+   {
+    "condition": "NPPA price revisions in India; management says there is no impact on its portfolio",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There has been no impact because our product portfolio does not fall under the revised NPPA price control list."
+   },
+   {
+    "condition": "War has slowed the announcement of new overseas partnership agreements",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "since due to the war the pace is a little slow to announce as of now"
+   }
+  ],
+  "summary": "What is new at Ind-Swift is a set of European and Australian CDMO supply deals now ramping up at its export plant. The largest is the Ezetimibe + Atorvastatin combination with Tiefenbacher, at about ₹58 crore in Q2 FY27, roughly a quarter of quarterly sales, and with a profit share. Viatris Ibuprofen sachets (about ₹15-16 crore in H1, guided to ₹20-25 crore a quarter) and Macrogol sachets for Arrotex and Manx (₹80 crore projected in Australia) are smaller. Clarithromycin is awaiting a site variation and Esomeprazole is due in FY28. Management targets ₹100-130 crore of incremental CDMO revenue in FY27 and ₹200-220 crore over two years. That is roughly 13-18% of its ₹1,200-1,500 crore FY29-FY30 sales goal, against ₹752 crore today. Two more CDMO customers (150-plus crore of revenue) are only in negotiation. The ₹45 crore Samba EU-GMP upgrade is targeted to add ₹100 crore, but only from FY2029-30, which has slipped from FY2027-28. Operating margin has risen to about 18% on the better mix, and management targets 20-22%. However, the medium-term EBITDA expansion guidance was cut from 600-800 bps in August to 200-300 bps in November, and the FY27 CDMO target was halved from the Q1 guidance. Clarithromycin approval, the unsigned new customers, regulatory approval at Samba, and dependence on one combination molecule remain unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,655 @@
+{
+ "symbol": "LUXIND",
+ "stamp": "95b4981d27bd4692efb643fac710f38a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:10",
+ "usage": {
+  "input": 49746,
+  "output": 11409,
+  "seconds": 88
+ },
+ "cost_usd": 0.427164,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2873.0,
+   "sales_prev_ttm_cr": 2754.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 718.0,
+   "sales_growth_latest_quarter": -0.07830551989730428,
+   "opm_pct": 6.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 959
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842353",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744973",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Lux Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535665",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106535673",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Corrigendum to Outcome along with Unaudited Standalone and Consolidated Financial Results of the Company for the Quarter and Nine Months Ended December 31, 2025.",
+    "doc_id": "106535921",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.",
+    "doc_id": "106598653",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106598655",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106598659",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106628162",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Lux Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634177",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106635844",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Cessation — Cessation of Mr Subrata Kumar Roy as Chief Information Officer-Vertical A, Senior Management Personnel of the company w.e.f. Jun 27, 2026.",
+    "doc_id": "106678623",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106678652",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106678656",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106686813",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Cessation — Cessation of Mr Surendra Kumar Bajaj as Vice President - Marketing of the company w.e.f. close of business hours of July 06, 2026.",
+    "doc_id": "106689548",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106689572",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Agreements — Brand Licensing Agreement by Vertical B of the Company with RILUK IPCO Limited.",
+    "doc_id": "106692385",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Press Release — a press release dated July 11, 2026, titled \"Press Release in relation to capacity addition by the Company.\".",
+    "doc_id": "106694685",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Lux Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744489",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106744578",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106744609",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — '31st Annual General Meeting of the Company scheduled to be held on Friday, September 25, 2026.'.",
+    "doc_id": "106748180",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — summary of Press Conference held on August 21, 2026.",
+    "doc_id": "106752547",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Communication to Shareholders: Intimation on Tax Deduction at Source (TDS)/ withholding tax on Dividend'.",
+    "doc_id": "106754844",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Demerger — Demerger",
+    "doc_id": "106763113",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Dispatch of letter to shareholders whose e-mail addresses are not registered with the Company or with any Depository Participants'.",
+    "doc_id": "106768273",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Lux Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841662",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'the Change/Alteration in the Logo of the Company'.",
+    "doc_id": "106841763",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lux Industries makes and sells branded hosiery and garments in India and abroad: men's and women's innerwear, outerwear, thermal wear, kidswear, rainwear and athleisure. It sells mainly through 3,000+ dealers into 2 lakh+ multibrand stores, with 12 exclusive brand outlets, a growing e-commerce presence and exports to 46+ countries; the August 2026 presentation puts geography-wise sales at 92% domestic and 8% exports. The business is run as three verticals. For FY26, Vertical A (Lux Cozi group) had ₹1,365 crore of revenue (about 47% of ₹2,929 crore), Vertical B ₹1,236 crore (about 42%) and Vertical C ₹328 crore (about 11%). For the half year to September 2026 the split was ₹604 crore, ₹572 crore and ₹151 crore of ₹1,328 crore. In the September 2026 quarter revenue fell 8% to ₹718 crore, driven by a 16.6% fall in Vertical A, whose consolidated volume dropped 25%.",
+  "new": [
+   {
+    "name": "Lux Parker economy innerwear brand",
+    "kind": "product",
+    "what": "Lux Parker is an economy-segment men's innerwear range launched in 2025, first with Sourav Ganguly and now with Sunny Deol as brand ambassador. The company says it did more than ₹250 crore of revenue in its first year. That is already a meaningful part of the company's sales and extends Lux further into the low-price end of the market.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "2025",
+    "numbers": {
+     "revenue_cr": 250,
+     "revenue_period": "first year after launch",
+     "share_of_sales_pct": 8.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is stated as 'Rs. 250+ cr.' for the first year. The 8.7% share is ₹250 crore divided by ₹2,873 crore of trailing four-quarter sales. The documents do not say which vertical reports it or exactly which months the first year covers.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹250 crore in its first year is about 8.7% of ₹2,873 crore trailing sales. No target or growth rate is stated, so the band rests on the current level.",
+    "earnings_effect": "Not stated. It is an economy-price range, and the company gives no margin for it.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Lux parker did a revenue of Rs. 250+ cr. in the 1st year of its launch"
+     },
+     {
+      "doc": "P2",
+      "quote": "Launched economy segment innerwear range “Lux Parker” onboarded Sourav Ganguly as the brand ambassador"
+     }
+    ],
+    "watch": "First-year revenue may include channel filling, and an economy brand could take sales from Lux's existing mass brands rather than add to them, especially while Vertical A volumes are falling."
+   },
+   {
+    "name": "Lux Nitro mid-premium men's brand (re-launch, plus socks and outerwear)",
+    "kind": "product",
+    "what": "In 2025 the company re-launched Lux Nitro, with Lux Nitro Neo, as a mid-premium men's innerwear brand with Kartik Aaryan as ambassador. It has since extended the brand into socks and men's outerwear. The company says Lux Nitro reached ₹175 crore of revenue in its first year after re-launch. This supports the stated push from mass toward mid-premium and premium products.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2025 (re-launch)",
+    "numbers": {
+     "revenue_cr": 175,
+     "revenue_period": "first year of re-launch",
+     "share_of_sales_pct": 6.1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 6.1% share is ₹175 crore divided by ₹2,873 crore of trailing sales. Because this is a re-launch of an existing name, not all of the revenue is necessarily incremental.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹175 crore in the first year is about 6.1% of ₹2,873 crore trailing sales. No target is given.",
+    "earnings_effect": "Not stated for the brand. The company says it is making brand investments for long-term growth rather than immediate margin maximisation.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "“Lux Nitro” touched revenue of Rs. 175 crores in its 1st year of re-launch"
+     },
+     {
+      "doc": "P1",
+      "quote": "Launched “Lux Nitro” & “Lux Nitro Neo” as a men’s innerwear brand in mid-premium segment & onboarded Kartik Aaryan as brand ambassador"
+     },
+     {
+      "doc": "P1",
+      "quote": "Launch of new product category i.e. Socks under the brand ‘Lux Nitro’"
+     }
+    ],
+    "watch": "The documents give no growth after the first year, and mid-premium brands need heavy advertising, which runs at about 7% of revenue."
+   },
+   {
+    "name": "REEBOK brand licence for innerwear and thermal wear in India",
+    "kind": "partnership",
+    "what": "In July 2026, Vertical B signed a brand licensing agreement with RILUK IPCO Limited. It gives Vertical B exclusive use of the REEBOK trademark in India to make and sell men's and women's innerwear and thermal wear. The company says this supports Vertical B's premiumisation strategy and opens consumer segments through a global sports and lifestyle brand.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2026-07-09",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the growing premium and branded innerwear market (no size given)"
+    },
+    "numbers_note": "No royalty, minimum guarantee, launch date or revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or timing for REEBOK products, and the company describes the agreement as being in the normal course of business.",
+    "earnings_effect": "Not stated. Royalty terms are not disclosed.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "the Vertical B of Lux Industries Limited has entered into a Brand Licensing Agreement (BLA) with RILUK IPCO Limited for using the following trade mark exclusively within the territory of India."
+     },
+     {
+      "doc": "P1",
+      "quote": "Supports the Vertical B’s premiumisation strategy and enhances overall brand positioning."
+     }
+    ],
+    "watch": "There is no evidence yet of REEBOK products on sale or of their scale, and licence royalties could squeeze margins in a vertical whose pre-tax profit fell 22.7% in the half year."
+   },
+   {
+    "name": "Dankuni capacity expansion (₹600 crore project)",
+    "kind": "capacity",
+    "what": "On 4 July 2026 the board approved a ₹600 crore project to expand Vertical A's Dankuni plant in West Bengal. The cost includes land already acquired and about ₹450 crore of new capital expenditure. The project adds about 12 lakh sq ft, taking the facility's footprint to about 20 lakh sq ft, and management states a payback period of about 5 years. The foundation stone was laid on 11 July 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "2026-07-04 (board approval); foundation stone 2026-07-11",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "it will have a payback period of around 5 years",
+     "market": null
+    },
+    "numbers_note": "Total project cost is ₹600 crore including land already acquired; new capex is about ₹450 crore. No completion date or revenue capacity is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Footprint rises from about 8 to about 20 lakh sq ft, but the documents state no revenue or volume capacity or timeline. The 5-year payback on ₹450–600 crore implies significant earnings, but sales from it cannot be sized from the documents.",
+    "earnings_effect": "This is an investment phase. Management states a payback of about 5 years. Depreciation and finance costs have already risen: debt-equity was 0.28 in Q1 FY27 against 0.20 a year earlier.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The Board has approved a total project cost of Rs. 600 crores which includes the land value that has been acquired in last few years and new capital expenditure of around Rs. 450 crores towards the capacity expansion at Dankuni facility."
+     },
+     {
+      "doc": "F013",
+      "quote": "The proposed expansion will add approximately 12 lakh square feet of manufacturing and allied infrastructure, increasing the total built-up footprint of the facility to approximately 20 lakh square feet and it will have a payback period of around 5 years."
+     }
+    ],
+    "watch": "Vertical A volumes fell 25% year on year in the September 2026 quarter, so whether the extra capacity can be filled is unproven."
+   },
+   {
+    "name": "Online and quick-commerce channel",
+    "kind": "customer_class",
+    "what": "The company is moving from a primarily offline business to an omni-channel one. It sells on Amazon, Flipkart, Tata Cliq, Myntra, AJIO, Zepto and Blinkit and runs its own ONN website. The August 2026 presentation cites 4,000+ average daily online orders, and management targets ₹200 crore of online revenue within three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Target revenue of ₹200 Cr from online sales in next 3 years",
+     "market": null
+    },
+    "numbers_note": "Current online revenue is not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹200 crore target is about 7% of ₹2,873 crore trailing sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Target revenue of ₹200 Cr from online sales in next 3 years"
+     },
+     {
+      "doc": "P1",
+      "quote": "Enlarging e-commerce & quick e-commerce footprint with Amazon, Flipkart, Tata Cliq, Myntra, AJIO, Zepto and Blinkit among others"
+     }
+    ],
+    "watch": "No current online revenue is given, so progress toward the ₹200 crore target cannot be checked."
+   },
+   {
+    "name": "Thermal and winter wear push (Lux Cozi Heatek, Lux Inferno extensions)",
+    "kind": "product",
+    "what": "The company launched the Lux Cozi Heatek thermal range and new Lux Inferno Premium and Hotcots categories. Vertical A reported 50% revenue growth in its winter wear segment in the latest period. This extends the Lux Cozi brand into an all-season, thermal category.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2025 (Lux Cozi Heatek launch)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 50% growth is for Vertical A's winter wear segment in Q2 FY27 as stated in the presentation; its base revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a growth rate is given, with no revenue base, so its share of sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Vertical A of the Company delivered 50% Revenue growth in Winter Wear Segment"
+     },
+     {
+      "doc": "P2",
+      "quote": "Launched thermal wear range ”Lux Cozi Heatek” is latest Lux Cozi innovation"
+     }
+    ],
+    "watch": "Winter wear is seasonal, and the strong growth coexisted with a 16.6% fall in Vertical A's total quarterly revenue."
+   },
+   {
+    "name": "Lux Venus rainwear and lingerie",
+    "kind": "product",
+    "what": "In 2024 the company launched rainwear and lingerie ('Lux Venus Her') under the Lux Venus brand, taking a men's innerwear brand into new categories and into women's innerwear. Vertical B reported 50% volume growth in Lux Venus rainwear in Q1 FY27 and 18% overall Lux Venus volume growth in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 50% is volume growth in rainwear for Q1 FY27; no revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is stated for rainwear or lingerie.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Vertical B reported 50% volume growth in “Lux Venus Rainwear” and 10% value growth in exports in Q1 FY’27 YoY"
+     },
+     {
+      "doc": "P1",
+      "quote": "Introduced 'Lux Venus Her' lingerie line, expanding our esteemed 'Lux Venus' brand to cater to women’s innerwear needs too."
+     }
+    ],
+    "watch": "Volume growth from a small, undisclosed base may not show up in Vertical B's revenue, which fell 2.1% in the half year."
+   },
+   {
+    "name": "Lux Champion entry into performance wear",
+    "kind": "product",
+    "what": "The company has signed Sidharth Malhotra for its premium brand Lux Champion and describes a new range of premium innerwear and casual wear. It calls the move a strategic entry into the performance-wear segment. No sales figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the rapidly evolving performance-wear segment (no size given)"
+    },
+    "numbers_note": "The brand appears under Vertical C, which had ₹82 crore of revenue in Q2 FY27, roughly flat year on year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for Lux Champion or performance wear.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The move reflects the brand’s strategic entry into the rapidly evolving performance-wear segment, where comfort, quality, and innovation shape consumer preference."
+     }
+    ],
+    "watch": "This is a celebrity-led brand move with no reported sales, inside a vertical whose profit before tax fell about 17% in the quarter."
+   },
+   {
+    "name": "Lux Cozi Pynk women's outerwear",
+    "kind": "product",
+    "what": "In 2025 the company launched Lux Cozi Pynk, a women's outerwear range, with Shraddha Kapoor as ambassador. It extends the Lux Cozi brand from men's innerwear into women's outerwear. The company reports a 'promising response' but no numbers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Launched outerwear women range “Lux Cozi Pynk” & onboarded Shraddha Kapoor as the brand ambassador"
+     }
+    ],
+    "watch": "There is no evidence of meaningful revenue yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-09",
+    "kind": "licence",
+    "with": "RILUK IPCO Limited (REEBOK trademark owner)",
+    "what": "Exclusive brand licensing agreement for Vertical B to use the REEBOK trademark in India.",
+    "opens": "Licensed REEBOK innerwear and thermal wear for men and women in India, supporting Vertical B's premiumisation.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "the Vertical B of Lux Industries Limited has entered into a Brand Licensing Agreement (BLA) with RILUK IPCO Limited for using the following trade mark exclusively within the territory of India."
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "acquisition",
+    "with": "Lux and Cozi Limited (newly incorporated wholly owned subsidiary)",
+    "what": "Incorporation of a new wholly owned subsidiary. It was filed under 'Acquisition' and follows the promoters' April 2026 family settlement agreement.",
+    "opens": "Not stated; it appears linked to the restructuring of the business into separate verticals.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "the Company has incorporated a wholly owned subsidiary namely \"Lux and Cozi Limited\" (referred to as WOS 1 in intimation dated April 23 2026) in West Bengal, India and has received the Certificate of Incorporation on May 22, 2026."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "acquisition",
+    "with": "Lux Global Limited (newly incorporated wholly owned subsidiary)",
+    "what": "Incorporation of a second new wholly owned subsidiary, yet to commence business.",
+    "opens": "Not stated.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "the Company has incorporated a wholly owned subsidiary namely \"Lux Global Limited\" (referred to as WOS 2 in intimation dated April 23 2026) in West Bengal, India and has received the Certificate of Incorporation on May 18, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Yarn, the main raw material, is expensive. The November presentation describes yarn prices as 'high'; the August one called them 'volatile'.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Yarn prices remain high"
+   },
+   {
+    "condition": "Competition is putting pressure on prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Competitive pricing pressure"
+   },
+   {
+    "condition": "Consumers are shifting toward mid-premium and premium brands, which the company's Nitro, ONN, Champion and REEBOK moves target.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Growing appetite for mid- premium & premium brands"
+   },
+   {
+    "condition": "Global demand is uneven, which affects exports (about 8% of sales).",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Global demand remains uneven"
+   },
+   {
+    "condition": "Freight costs remain volatile.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Freight volatility persists"
+   }
+  ],
+  "summary": "The newest elements at Lux are mostly brand extensions, not new businesses. The two that are already sizeable are Lux Parker, an economy innerwear brand with ₹250+ crore of revenue in its first year (about 9% of trailing sales), and the re-launched mid-premium Lux Nitro at ₹175 crore (about 6%). The genuinely new step is Vertical B's exclusive REEBOK licence for innerwear and thermal wear in India, signed in July 2026, for which no revenue, terms or timing are disclosed. On capacity, the board approved a ₹600 crore Dankuni expansion (about ₹450 crore of new capex) with a stated payback of about 5 years. The online channel carries a ₹200 crore three-year target (about 7% of sales), while thermal wear, Lux Venus rainwear and lingerie, Lux Cozi Pynk and Lux Champion's performance wear are growing but unsized. In parallel, the promoter family's April 2026 settlement has led to two new subsidiaries, a demerger filing and a split logo; the documents do not explain the financial effect of this restructuring. Against this, quarterly revenue fell 8% and Vertical A's volume fell 25% in Q2 FY27, while yarn costs and pricing pressure weigh on margins, so it remains unproven that the new brands add to group sales rather than replacing older ones, or that the new Dankuni capacity will be filled.",
+  "nothing_new_because": null
+ }
+}

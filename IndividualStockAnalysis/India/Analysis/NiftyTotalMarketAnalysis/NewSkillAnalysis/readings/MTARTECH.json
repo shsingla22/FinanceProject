@@ -1,0 +1,835 @@
+{
+ "symbol": "MTARTECH",
+ "stamp": "2fa8a594956198929400f8e37e1295a4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:02",
+ "usage": {
+  "input": 139719,
+  "output": 19346,
+  "seconds": 152
+ },
+ "cost_usd": 0.9457960000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1081.0,
+   "sales_prev_ttm_cr": 704.0,
+   "sales_ttm_to": "Jun 2026",
+   "sales_latest_quarter_cr": 361.0,
+   "sales_growth_latest_quarter": 1.299363057324841,
+   "opm_pct": 24.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 359
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851100",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729859",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632380",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522044",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442667",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836883",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106716516",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 271.75 Crores.",
+    "doc_id": "106439078",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Resignation — Resignation of Ms Naina Singh as Company Secretary & Compliance Officer of the company w.e.f. January 20, 2026.",
+    "doc_id": "106456832",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 194 Crores in Civil Nuclear Power Sector.",
+    "doc_id": "106462398",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bagging/Receiving of orders/contracts — amended Bagging/Receiving of orders/contracts",
+    "doc_id": "106468289",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106470994",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — New ESG Rating",
+    "doc_id": "106490201",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'change in venue of meeting to be held on 29.01.2026'.",
+    "doc_id": "106508192",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511680",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Mtar Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511694",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Investors Press Release on the Un-audited financial results for the quarter ended 31.12.2025 of FY 2025-26\".",
+    "doc_id": "106512095",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Reporting under SEBI (Prohibition of Insider Trading) Regulations, 2015 for violation of Company's Insider Trading Policy'.",
+    "doc_id": "106524989",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Reporting under SEBI (Prohibition of Insider Trading) Regulations, 2015 for violation of Company's Insider Trading Policy'.",
+    "doc_id": "106524994",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Reporting under SEBI (Prohibition of Insider Trading) Regulations, 2015 for violation of Company's Insider Trading Policy'.",
+    "doc_id": "106524997",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — calendar of events for postal ballot",
+    "doc_id": "106539250",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576662",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — ''.",
+    "doc_id": "106606079",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Mtar Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618722",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Investors Press Release on the Audited financial results for the quarter andyear ended 31.03.2026\".",
+    "doc_id": "106619228",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106621745",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106635306",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "News Verification — The Exchange has sought clarification from Mtar Technologies Limited with respect to recent news item captioned MTAR Tech rebounds 10% on Bloom Energy project clarity; Here's what the management said. The response from the Company is awaited.",
+    "doc_id": "106661863",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "News Verification — The Exchange has sought clarification from Mtar Technologies Limited with respect to recent news item captioned MTAR Tech rebounds 10% on Bloom Energy project clarity; Here's what the management said. The response from the Company is attached.",
+    "doc_id": "106663169",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Mtar Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715487",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release for Un-audited Financial Results\".",
+    "doc_id": "106715943",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106716526",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106756727",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771778",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771781",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106808189",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Mtar Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834465",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834554",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Investors Press Release on the Unaudited financial results for the Quarter and Half- Year ended 30.09.2026",
+    "doc_id": "106834753",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "News Verification — The Exchange has sought clarification from Mtar Technologies Limited with respect to recent news item captioned MTAR Technologies shares jump 19% on reports of SpaceX-Bloom Energy deal for AI data center. The response from the Company is awaited.",
+    "doc_id": "106875187",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106875361",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "News Verification — The Exchange has sought clarification from Mtar Technologies Limited with respect to recent news item captioned MTAR Technologies shares jump 19% on reports of SpaceX-Bloom Energy deal for AI data center. The response from the Company is attached.",
+    "doc_id": "106875993",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884101",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"MOU with Government of Telangana\".",
+    "doc_id": "106884104",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MTAR Technologies is a precision engineering manufacturer. It makes fuel-cell assemblies (hot boxes and related parts for a solid-oxide fuel-cell customer, which analysts on the calls identify as Bloom Energy), hydro and wind parts, fuel-handling and core assemblies for Indian nuclear reactors, rocket-engine and aircraft components for ISRO, domestic defence and foreign aerospace firms, and products such as ball screws, roller screws and box-build assemblies. In H1 FY27 revenue was ₹767.5 crore. By segment, Clean Energy (fuel cells, hydel and others) was ₹452.1 crore (59%), Products & Others ₹226.3 crore (29%), Aerospace & Defence ₹80.2 crore (10%) and Civil Nuclear ₹8.7 crore (1%). Exports were about 78% of H1 FY27 sales. Management guided FY27 revenue growth of 80% at a 24% ±100 bps EBITDA margin. Q2 FY27 revenue was ₹406.8 crore at a 24.4% EBITDA margin.",
+  "new": [
+   {
+    "name": "Data centre infrastructure solutions (SLB)",
+    "kind": "business_line",
+    "what": "MTAR has entered a new vertical: sheet-metal components and assemblies for data-centre infrastructure, sold for export to SLB. It is now executing first-article orders of about ₹45 crore and has leased a dedicated facility. Management says the customer's requirement is about 8 times the first-article value each year, which would make this a sizeable new export line if qualification succeeds.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First-article order disclosed in April 2026 (F015, ₹35.56 crore). The order was described as ₹35 crore in the May 2026 call and as ₹45 crore by July–October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 45,
+     "capex_cr": null,
+     "target": "potential to scale up to INR350 crores to INR450 crores over the next 2 years (T1); earlier INR400 crores to INR500 crores over the next couple of years (T3)",
+     "market": "customer requirement of 8x the first-article value per year (T1/T2)"
+    },
+    "numbers_note": "F015 records USD 3,783,456 = ₹35.56 crore at the company's own conversion. P1 and T1 put the SLB first-article orders at ₹45 crore. The facility date has moved: T1 opening remarks say end March 2027 for full operation, while the Q&A says Phase 1 by December and Phase 2 by June 2027.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹350–450 crore of revenue would be about 22–29% of guided FY27 sales of roughly ₹1,577 crore (80% growth on ₹876 crore). The share would be lower against the larger company base expected about three years out.",
+    "earnings_effect": "Management says value addition is about 70% and the work is 'pretty profitable'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have significant t potential for scalability following the successful completion and qualification of these first articles with the business having the potential to scale up to INR350 crores to INR450 crores over the next 2 years."
+     },
+     {
+      "doc": "T3",
+      "quote": "And the value addition is close to about 70% in this area, and it's pretty profitable."
+     },
+     {
+      "doc": "P1",
+      "quote": "The company has received Rs. 45 Cr of orders from SLB to supply components and assemblies for data center infrastructure solutions"
+     }
+    ],
+    "watch": "Volume orders depend on passing first-article qualification. The business is also tied to continued AI data-centre spending, which an analyst on the call flagged as a slowdown risk."
+   },
+   {
+    "name": "Oil & gas components (Weatherford, SLB)",
+    "kind": "business_line",
+    "what": "MTAR is building a dedicated greenfield plant to supply oil and gas customers, starting with whipstock assemblies for Weatherford. First articles for Weatherford are complete and approved, and first articles for other customers, including SLB Class A components, are in progress. Volume production is expected from FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First articles delivered to Weatherford before FY27. The plant commissioning target has slipped from June 2026 (T5) to September (T3), October (T2) and end November 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "oil and gas plant can grow up to INR450 crores to INR500 crores of revenue in a 3 to 4 years' horizon (T3); Weatherford FY27 INR50–70 crores and FY28 INR150 crores called 'a fair assumption' (T4)",
+     "market": "Weatherford potential of around $35 million to $40 million over a period of time (T3)"
+    },
+    "numbers_note": "The ₹90 crore capex figure is from the November 2025 call (T5). In T1 the remaining capex is given only as ₹150 crore for all non-fuel-cell sectors together. T1 now points to a ramp-up from FY28, so the earlier FY27 figure looks stale.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹450–500 crore from the plant in 3–4 years would be about 29–32% of guided FY27 sales of roughly ₹1,577 crore. Against a larger company base by then, it would more likely be 10–25%.",
+    "earnings_effect": "Not stated. It is in an investment phase, with plant capex being spent before revenue arrives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our dedicated manufacturing facility is expected to become operational by end November, while the development and first articles qualification has already been completed with Weatherford and further first articles with other customers are currently in progress."
+     },
+     {
+      "doc": "T3",
+      "quote": "So if you look at 3 to 4 years' horizon, we are looking at about the oil and gas plant, which is getting commissioned in September can grow up to INR450 crores to INR500 crores of revenue in that one plant itself."
+     }
+    ],
+    "watch": "The plant has slipped several times and volume orders are not yet in hand, so the ₹450–500 crore figure is a management aspiration."
+   },
+   {
+    "name": "Multifold fuel-cell capacity expansion (Phase 2 and Phase 3)",
+    "kind": "capacity",
+    "what": "Demand from the solid-oxide fuel-cell customer, driven by power for AI data centres, has led MTAR to expand hot-box capacity in phases. Capacity went from 8,000 units to 12,000 (Phase 1). Phase 2 adds about 30% and is due by end November 2026. Phase 3 is a 'multifold' expansion in a new facility, with exact capacity under NDA. Clean Energy is already the largest segment and its order book is ₹4,075.5 crore.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Phase 1 was commissioned by March 2026. The expansion plan has run since the November 2025 call.",
+    "numbers": {
+     "revenue_cr": 452.1,
+     "revenue_period": "H1 FY27 (Clean Energy – Fuel Cells, Hydel & Others)",
+     "share_of_sales_pct": 59,
+     "growth_pct": null,
+     "order_book_cr": 4075.5,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "multifold capacity expansion; Phase 3 earlier due March 2027, now described as June next year / June 2028",
+     "market": "customer expected to add 2 gigawatts of capacity by end CY26 and scale to about 4 gigawatts (T4)"
+    },
+    "numbers_note": "The ₹350 crore is the fuel-cell share of total planned capex of ₹500 crore (T1). The Phase 3 completion date changed: March 2027 in T2 and P1, but T1 says 'June of next year' in the Q&A and 'June 2028' in the opening remarks.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment was already 59% of H1 FY27 sales and 70% of FY26 sales (₹615.4 crore of ₹876.2 crore). Its ₹4,075.5 crore order book is 67% of the company's ₹5,976.5 crore order book.",
+    "earnings_effect": "Gross margin on fuel cells is lower than on domestic work, but management says EBITDA is not hurt. Operating leverage lifted EBITDA margin to 24.4% in Q2 FY27 from 12.5% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Phase 2 capacity expansion is nearing completion with the facility expected to be operational by end of November."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's about 30% higher than our existing capacity. And the multi-fold expansion, as I said, should be ready by June of next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Actually, our total capex planed is, in the company around INR500 crores, of which INR350 crores for the fuel cells business and remaining INR150 crores for other sectors like oil and gas and aerospace and other verticals."
+     }
+    ],
+    "watch": "The company depends heavily on a single customer. The Phase 3 timeline appears to have slipped, and blanket orders carry execution periods 'to be decided later'."
+   },
+   {
+    "name": "MNC aerospace volume production",
+    "kind": "customer_class",
+    "what": "After years of first-article work, MTAR is moving export aerospace parts into volume production for Thales, GKN, IAI, Rafael, Elbit and others. It has a dedicated aerospace facility and a NADCAP-approved special-process facility. IAI first articles should complete this fiscal year, with volume deliveries under a long-term agreement from FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Dedicated aerospace facility commissioned January 2025. Volume production has ramped through FY26–FY27.",
+    "numbers": {
+     "revenue_cr": 80.2,
+     "revenue_period": "H1 FY27 (total Aerospace & Defence segment)",
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about INR150 crores plus revenue purely from MNC Aerospace in FY27 (T1); aerospace INR600–700 crores by FY30 (T2)",
+     "market": null
+    },
+    "numbers_note": "The ₹80.2 crore is the whole Aerospace & Defence segment, including ISRO and domestic defence; MNC aerospace alone is not broken out for H1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹150 crore in FY27 would be about 10% of guided FY27 sales of roughly ₹1,577 crore. The FY30 aspiration of ₹600–700 crore would sit in the 10–25% band against a larger base.",
+    "earnings_effect": "Management cited 'a notable margin improvement in this vertical' (T5) and says completed first articles bring 10–15 times the volumes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "aspiring to achieve about INR150 crores plus revenue purely from our MNC Aerospace business during the current fiscal year"
+     },
+     {
+      "doc": "T2",
+      "quote": "No, no, aerospace, probably, you're looking at INR600 crores, INR700 crores, and products should cross more than INR1,000 crores."
+     }
+    ],
+    "watch": "The FY30 targets are far above the roughly ₹104 crore of FY26 segment revenue, and capacity for new customers still has to be built."
+   },
+   {
+    "name": "Products division (box builds, ball-screw exports, roller screws)",
+    "kind": "product",
+    "what": "Products & Others has grown from a small line into the second-largest segment. It sells box-build assemblies for several customers, import-substitute ball screws and planetary roller screws, and other parts. Ball-screw exports to IAI started this year. Management guides about ₹500 crore for FY27 and more than ₹1,000 crore by FY30.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "These products were developed over the past 4–5 years. Revenue jumped from Q1 FY27, and ball-screw exports began in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 226.3,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 29,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to about INR500 crores in FY27 (T1); more than INR1,000 crores by FY30 (T2)",
+     "market": null
+    },
+    "numbers_note": "About ₹60 crore of Q2 FY27 products revenue was first misclassified under Clean Energy. The revised presentation (P1) corrects this. FY26 segment revenue was ₹134.1 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment was already 29% of H1 FY27 sales. ₹500 crore would be about 32% of guided FY27 sales of roughly ₹1,577 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It should be close to about INR500 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Company has commenced exports of ball screws to IAI."
+     }
+    ],
+    "watch": "The segment mixes several product lines, and part of its revenue appears linked to the fuel-cell customer, so the classification and the source of growth are not fully clear."
+   },
+   {
+    "name": "Civil nuclear order ramp (Kaiga 5 & 6, refurbishment, Mahi Banswara)",
+    "kind": "order",
+    "what": "MTAR won its largest-ever nuclear orders, ₹504 crore for Kaiga 5 & 6 through a new customer, Megha Engineering, plus refurbishment orders from NPCIL. This lifted the nuclear order book to ₹820 crore. It has also qualified for End Shield and Calandria assemblies, which raises its content per reactor, and is quoting for the four planned Mahi Banswara reactors.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Kaiga orders were received in December 2025. Refurbishment orders of ₹126.74 crore came in August 2026.",
+    "numbers": {
+     "revenue_cr": 8.7,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": 820,
+     "order_value_cr": 504,
+     "capex_cr": null,
+     "target": "majority of revenues from FY28 onwards, going up to FY29 and FY30 (T1); Mahi Banswara potential INR700–1,000 crores (T1)",
+     "market": "Government of India target of 100 GW nuclear capacity by 2047"
+    },
+    "numbers_note": "Timing has changed. In T3 and T2 management expected scaling from Q2 or H2 FY27; T1 says the majority of revenue comes from FY28.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "An ₹820 crore order book executed over 3–3.5 years gives about ₹235–275 crore a year. That is about 15–17% of guided FY27 sales of roughly ₹1,577 crore, and less against the larger base expected by FY29–30.",
+    "earnings_effect": "Not stated for margins. Long-cycle work builds work-in-progress and inventory before revenue, which weighs on working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have a closing order book of INR820 crores, supported by order inflows from Kaiga and Gorakhpur and also from the refurbishment programs."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, we can expect certain revenues coming in, in this year, but the majority of the revenues will kick in from FY28 onwards, going up to FY29 and FY30."
+     },
+     {
+      "doc": "T3",
+      "quote": "No. Technically, we are already qualified for Calandrias and End shield."
+     }
+    ],
+    "watch": "Revenue keeps being pushed out, and Mahi Banswara orders depend on tenders to private EPC players that have not yet been awarded."
+   },
+   {
+    "name": "Domestic fighter-aircraft structural assemblies and actuators (AMCA, LCA Tejas)",
+    "kind": "product",
+    "what": "MTAR is taking on structural assemblies for fighter programmes. It has received prototype orders for the AMCA main landing gear support structure test box and fuselage door assembly, and expects volume orders for LCA Tejas actuator assemblies, which management sizes at about ₹130–150 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Declared L1 on AMCA in January 2026. The Tejas order was expected in Q4 FY26 but has still not been received.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 4,
+     "capex_cr": null,
+     "target": "Tejas actuator opportunity INR130–150 crores (T3); electromechanical actuator opportunity approximately INR150 crores (T1)",
+     "market": null
+    },
+    "numbers_note": "₹4 crore is the first AMCA structural-assembly order (T3). Tejas work is on free-issue material, so only value-add is billed.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A ₹150 crore opportunity spread over several years is a few percent of guided FY27 sales of roughly ₹1,577 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also expected to receive volume production orders for actuator assemblies for the LCA Tejas program in the coming period."
+     },
+     {
+      "doc": "P1",
+      "quote": "Received orders for Main Landing Gear Support Structure Test Box assembly and Fuselage Door Assembly for AMCA program."
+     }
+    ],
+    "watch": "Management says AMCA volumes are 'much later', and the Tejas order has been repeatedly delayed with no timeline."
+   },
+   {
+    "name": "Telangana MoU for ₹1,000 crore capacity investment",
+    "kind": "capacity",
+    "what": "On 9 December 2026 MTAR signed an MoU with the Government of Telangana covering about 60 acres of land. It proposes to invest about ₹1,000 crore to expand capacity in clean energy, aerospace & defence and nuclear, and to build a new facility for oil & gas and data-centre products. This is double the ₹500 crore capex plan discussed on the October call.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "2026-12-09",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "This is a proposed investment under an MoU. No timeline or funding mix is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is tied to it. The CFO says capex generates at least 3x revenue, but that ratio was given for the earlier ₹500 crore plan, not for this MoU.",
+    "earnings_effect": "Not stated. Capex is planned at about 75% debt-funded (T1), which would raise interest and depreciation.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "The Company proposes to invest about Rs. 1,000 Crs to augment its manufacturing capacities in Clean Energy, Aerospace & Defence and civil nuclear power, and to set up a new facility to manufacture various products for the Oil & Gas & Data centre infrastructure solutions sector."
+     }
+    ],
+    "watch": "It is an MoU only, with no timeline, funding plan or customer commitments disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-14",
+    "what": "Blanket purchase orders, execution period to be decided later",
+    "customer": "Undisclosed existing international customer",
+    "value_cr": 2278.96,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "we hereby inform the Exchanges that the Company has received a Purchase orders valued at USD 238.76 million at an exchange rate of Rs. 95.50/- (Rs. 2278.96 Crores)."
+   },
+   {
+    "date": "2026-07-30",
+    "what": "Amendment raising the May 2026 blanket order to ₹3,100.09 crore (incremental ₹819.94 crore)",
+    "customer": "Undisclosed existing international customer",
+    "value_cr": 819.94,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "We wish to inform you that we have received an amended purchase order worth USD 324.62 million at an exchange rate of Rs. 95.50/- (approximately Rs. 3100.09 Crores) having an incremental order value worth USD 85.86 million (approximately Rs. 819.94 Crores)."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Purchase orders to be executed 50% by March 2027 and 50% by June 2027",
+    "customer": "Undisclosed existing international customer",
+    "value_cr": 467.3,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "we hereby inform the Exchanges that the Company has received a Purchase orders valued at USD 48.68 million at an exchange rate of Rs. 96.00/- (Rs. 467.30 Crores)."
+   },
+   {
+    "date": "2025-12-15",
+    "what": "Amended order (originally ₹271.75 crore) for execution by Q2 FY27",
+    "customer": "Undisclosed existing customer",
+    "value_cr": 370.56,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Amended order worth USD 41.17 Mn."
+   },
+   {
+    "date": "2025-12-18",
+    "what": "Equipment for Kaiga 5 and Kaiga 6 nuclear reactors",
+    "customer": "Megha Engineering & Infrastructures Ltd.",
+    "value_cr": 310,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Various Equipments for Kaiga 5 and Kaiga 6 Civil Nuclear Reactors."
+   },
+   {
+    "date": "2025-12-06",
+    "what": "End fittings and components for nuclear reactors, to be executed up to April 2028",
+    "customer": "Megha Engineering & Infrastructures Ltd.",
+    "value_cr": 194,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "Supply of end fittings and associated components."
+   },
+   {
+    "date": "2026-08-26",
+    "what": "Nuclear refurbishment purchase orders, to be executed by 26 May 2028",
+    "customer": "Nuclear Power Corporation of India Limited",
+    "value_cr": 126.74,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "we hereby inform the Exchanges that the Company has received a Purchase orders valued at Rs 126.74 Cr"
+   },
+   {
+    "date": null,
+    "what": "First-article orders for data-centre infrastructure components and assemblies",
+    "customer": "SLB",
+    "value_cr": 45,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "The company has received Rs. 45 Cr of orders from SLB to supply components and assemblies for data center infrastructure solutions"
+   },
+   {
+    "date": "2026-04-01",
+    "what": "Order from a new energy-sector customer for data-centre infrastructure products, staggered deliveries up to December 2026",
+    "customer": "Undisclosed new international customer",
+    "value_cr": 35.56,
+    "new_segment": true,
+    "doc": "F015",
+    "quote": "Supply of various products for data centre infrastructure"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5976.5,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Diversified Order Book of Rs. 5,976.5 Cr as on 30 th Sept 2026"
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-09",
+    "kind": "mou",
+    "with": "Government of Telangana",
+    "what": "MoU for allotment of about 60 acres of land and a proposed ₹1,000 crore investment",
+    "opens": "New capacity across clean energy, aerospace & defence and nuclear, plus a new oil & gas and data-centre facility",
+    "value_cr": 1000,
+    "doc": "F036",
+    "quote": "The MOU contains clause for the allotment of approximately 60 acres of land."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IAI and Weatherford",
+    "what": "Long-term supply contracts",
+    "opens": "Volume aerospace export business and the new oil & gas vertical",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "The company has also entered into long term contracts across diverse sectors with customers like IAI and Weatherford"
+   },
+   {
+    "date": "2025-11-06",
+    "kind": "joint_venture",
+    "with": "Adani Aerospace",
+    "what": "Expression of interest as a 50% non-lead partner for the AMCA fighter-aircraft programme; a joint venture would be formed only if the consortium wins",
+    "opens": "Fighter-aircraft prototype and production integration",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Presently we have signed an EOI with the Adani Aerospace. And we have submitted our expression of interest with ADA."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Power demand from AI data centres is driving adoption of solid-oxide fuel cells, the company's largest end-market, and is also creating its new data-centre infrastructure business",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "In addition to this energy transition, the rapidly growing demand for power for AI-driven data centres is accelerating the need for reliability, 24/7 power generation solutions, thereby driving strong adoption of solid oxide fuel cells."
+   },
+   {
+    "condition": "Indian government target of 100 GW nuclear capacity by 2047, with new reactors and private participation",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we now see significant opportunities emerging as Government of India targets to achieve 100 gigawatts of nuclear power capacity by 2047."
+   },
+   {
+    "condition": "US tariffs on Indian exports, which delayed dispatches in Q2 FY26; management says margins were protected",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "One is uh there has been a prolonged discussion on the tariffs with our customers during the quarter."
+   },
+   {
+    "condition": "Higher consumable and freight costs linked to the geopolitical situation",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes, there are certain cost increases in terms of certain consumables, which we have looked into because of the current geopolitical situation, which you are all aware of."
+   },
+   {
+    "condition": "Rupee depreciation lifting other income for an exporter with more than 70% export revenue",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Other income is INR25 crores, mainly because of the foreign exchange gain we have received in this year."
+   }
+  ],
+  "summary": "MTAR's growth still comes mainly from fuel-cell assemblies for one customer, now a ₹4,075.5 crore order book. That business is more of the same, scaled up by a multifold capacity expansion whose final phase has slipped from March 2027 to mid-2027 or later. The genuinely new lines are data-centre infrastructure assemblies for SLB (₹45 crore of first articles, with a stated potential of ₹350–450 crore within two years) and oil & gas parts for Weatherford and others, from a plant due end November 2026 that management says can reach ₹450–500 crore in 3–4 years. Each of these could reach 10–25% of sales, set against FY27 guided sales of roughly ₹1,577 crore. Products & Others (already 29% of H1 FY27 sales, guided at about ₹500 crore for FY27) and MNC aerospace (about ₹150 crore targeted for FY27) are older lines now scaling fast. Nuclear has a record ₹820 crore order book, but its revenue has been pushed mostly to FY28–FY30. EBITDA margin has risen to about 24% on operating leverage, and data-centre work is described as high value-add. However, ₹500–1,000 crore of mostly debt-funded capex lies ahead. The new verticals remain unproven: neither has volume revenue, the oil & gas plant has slipped repeatedly, and the company still depends heavily on one fuel-cell customer tied to AI data-centre spending.",
+  "nothing_new_because": null
+ }
+}

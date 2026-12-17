@@ -1,0 +1,603 @@
+{
+ "symbol": "ARSSBL",
+ "stamp": "ee74cbd1fc24dba704db318d0c77645f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:23",
+ "usage": {
+  "input": 80327,
+  "output": 8650,
+  "seconds": 69
+ },
+ "cost_usd": 0.49430799999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1023.0,
+   "sales_prev_ttm_cr": 832.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 273.0,
+   "sales_growth_latest_quarter": 0.20264317180616742,
+   "opm_pct": 37.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 1004
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823667",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106703826",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106594260",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106503692",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-13",
+    "title": "Investor presentation",
+    "doc_id": "106816109",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-14",
+    "title": "Investor presentation",
+    "doc_id": "106697702",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by NSE Clearing Limited ( NCL ).",
+    "doc_id": "106454187",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 ( SEBI Listing Regulations ) - Adoption of New Line of Business by the WhollySubsidiary Company, Anand Rathi International Ventures (IFSC) Private Limited.",
+    "doc_id": "106496347",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Anand Rathi Share and Stock Brokers Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106497570",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Press Release\".",
+    "doc_id": "106497611",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Fraud/Default/Arrest — Disclosure of material event/information as per Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106523802",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 26, 2026.",
+    "doc_id": "106545812",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 26, 2026 w.r.t re-appointment of Managing Director of the Company.",
+    "doc_id": "106545813",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 26, 2026. i.e. further investment in wholly owned subsidiary",
+    "doc_id": "106545814",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Initiation of Forensic Audit — Initiation of Forensic Audit",
+    "doc_id": "106551746",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Securities and Exchange Board of India ( SEBI )",
+    "doc_id": "106557204",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Fraud/Default/Arrest — update on Fraud intimated on February 06, 2026.",
+    "doc_id": "106559554",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Anand Rathi Share and Stock Brokers Limited has informed the Exchange under Regulation 30 of the Securities and Exchange Board of India (Listing Obligationsand Disclosure Requirements) Regulations, 2015 - for Allotment of Secured,Unlisted and Redeemable Non-Convertible Debentures",
+    "doc_id": "106574941",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Anand Rathi Share and Stock Brokers Limited has informed the Exchange under Regulation 30- Intimation for Allotment of Secured, Unlisted and Redeemable Non-Convertible Debentures.",
+    "doc_id": "106576082",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — Anand Rathi Share and Stock Brokers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106589341",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Press Release — a press release dated April 14, 2026, titled \"Press Release for Quarter and Financial Year Ended 31.03.2026\".",
+    "doc_id": "106589354",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 14, 2026.",
+    "doc_id": "106589386",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 14, 2026 for Re-appointment of Whole Time Director",
+    "doc_id": "106589399",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 14, 2026 - for Re-appointment of Statutory Auditor and Appointment of Secretarial Auditor",
+    "doc_id": "106589405",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Fraud/Default/Arrest — Update regarding Fraud",
+    "doc_id": "106601291",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Final forensic audit report — Final forensic audit report",
+    "doc_id": "106644059",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — Book Closure Date.",
+    "doc_id": "106656740",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Letter sent to shareholder under Regulation36(1)(b)",
+    "doc_id": "106657611",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Fraud/Default/Arrest — Update on Ongoing Investigation of Fraud.",
+    "doc_id": "106658892",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Acquisition — Update on Acquisition of equity shares by the Company in Wholly Owned Subsidiary through Rights Issue.",
+    "doc_id": "106664827",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Allotment of Secured, Unlisted and Redeemable Non-Convertible Debentures through Private Placement basis ( NCDs )",
+    "doc_id": "106673253",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Anand Rathi Share and Stock Brokers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106697457",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.",
+    "doc_id": "106697458",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.",
+    "doc_id": "106697466",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Press Release\".",
+    "doc_id": "106697499",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Acquisition — Acquisition of the \"to be incorporated\" Foreign Wholly Owned Subsidiary",
+    "doc_id": "106697546",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Issue of Securities — Issuance of Non Convertible Debentures",
+    "doc_id": "106697590",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release (Revised) — a revised press release dated July 14, 2026, titled \"Press Release\".",
+    "doc_id": "106697650",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106702192",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Anand Rathi Share and Stock Brokers Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106816019",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026.",
+    "doc_id": "106816044",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — Acquisition of Optionally Convertible Debentures",
+    "doc_id": "106866607",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Intimation of receipt of request for Reclassification from the Promoters to the Public category in accordance with Regulation 31A of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015'.",
+    "doc_id": "106875193",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Anand Rathi Share and Stock Brokers is a full-service stockbroker. It serves retail, NRI, HNI, UHNI and institutional clients through 99 own branches and 1,071 authorized persons across 314 cities, plus its own website and mobile apps. Revenue comes from three sources. Broking and related services were ₹155.1 crore, or 57% of Q2 FY27 revenue from operations of ₹273.2 crore. The non-broking segment, which is margin trading facility (MTF) interest plus distribution of mutual funds, PMS, AIF, bonds and insurance, was ₹82.4 crore or 30%. Other operating income, mainly interest on fixed deposits, was ₹35.7 crore or 13%. For H1 FY27 the split was 55% broking, 29% non-broking and 16% other income. Management's long-standing aim is a 50-50 split between broking and non-broking.",
+  "new": [
+   {
+    "name": "Margin Trading Facility (MTF) lending scaling up",
+    "kind": "business_line",
+    "what": "The company lends to its own cash-market clients against approved shares. It started this activity in 2017. Since the September 2025 IPO and a rise in borrowings, it has become the fastest-growing revenue line. The book was ₹1,499 crore at September 2026, up 38% year on year, and MTF interest was ₹49.6 crore in Q2 FY27, up 36%. Management targets a book of ₹1,750–1,800 crore by March 2027, and says MTF clients also generate delivery brokerage.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Started in 2017. It scaled up after the September 2025 IPO raised ₹745 crore.",
+    "numbers": {
+     "revenue_cr": 49.6,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹92.4 crore)",
+     "share_of_sales_pct": 18.2,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We continue to target margin trading book size for approximately INR1,750 crores to INR1,800 crores by the year financial year '27.",
+     "market": "Industry margin trading facility book of INR156,261 crores as on 12th October '26, growing about 41% year on year."
+    },
+    "numbers_note": "The 18.2% share is ₹49.6 crore divided by Q2 FY27 revenue from operations of ₹273.2 crore. The MTF book of ₹14,992.9 million is ₹1,499 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MTF interest is already about 18% of quarterly revenue (₹49.6 crore of ₹273.2 crore) and about 18% of H1 revenue (₹92.4 crore of ₹519.3 crore). Management guides non-broking growth of 30–40% against 15–20% for broking, so the share should stay in the 10–25% band. It would pass 25% only if broking stalls.",
+    "earnings_effect": "Management states a net interest margin of about 4.5% on the book. Borrowing cost is about 9.5% and lending yield about 14%. NPA has been zero since 2017. Growth is funded by debt, and debt-to-equity rose from 0.62 in March 2026 to 1.02 in September 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, our MTF book grew by 38% year-on-year basis to INR1,499 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to target margin trading book size for approximately INR1,750 crores to INR1,800 crores by the year financial year '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of NIM side, we are able to generate almost 4.5% kind of NIM in terms of our MTF book."
+     }
+    ],
+    "watch": "The book is leveraged lending against equities. Growth depends on bank funding that RBI's new capital-market exposure rules have already tightened. A sharp market fall, like the 15% mid-cap fall in March 2026, shrank the book once and could test the zero-NPA record."
+   },
+   {
+    "name": "Insurance distribution (corporate agency licence)",
+    "kind": "product",
+    "what": "In FY26 the company obtained a corporate agency licence. It began distributing life and health insurance to its clients and appointed senior leaders to run the business. Management says insurance makes distribution income seasonal, with January to March the strongest quarter. In the latest call it described the business as still being stabilised.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The licence was acquired in FY26. Selling started around Q3 FY26, and management described the commission then as minuscule.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Insurance revenue is not disclosed separately. Total distribution income, of which insurance is a part, was ₹60.3 crore in H1 FY27, up 15%, and ₹32.7 crore in Q2 FY27, up 4%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure, target or market size is given for insurance. All distribution income together was about 12% of Q2 FY27 revenue (₹32.7 crore of ₹273.2 crore), and insurance is an unstated part of that.",
+    "earnings_effect": "Not stated. Management calls it a new source of fee-based income.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We received a corporate agency license to distribute insurance products in the same financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "Since then, we have commenced distribution of both life and health insurance products to our clients, greenlighting a new source of fee-based income for the company during the year."
+     },
+     {
+      "doc": "T1",
+      "quote": "As we have disclosed in the past that we have started insurance, that's what we are stabilizing and strengthening that."
+     }
+    ],
+    "watch": "Insurance revenue is undisclosed and seasonal. Distribution income grew only 4% in Q2 FY27 even as AUM grew 29%, so it is unproven that insurance adds meaningfully."
+   },
+   {
+    "name": "Dubai subsidiary for NRI clients",
+    "kind": "geography",
+    "what": "In July 2026 the board approved a foreign wholly owned subsidiary, still to be incorporated. Management explained it as a Dubai unit with the necessary licences to market Indian investment products to NRIs in the UAE. It says many UAE-based NRIs already use its RMs and app. Management calls the NRI segment the one new business area it is strengthening.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "The board approved it on July 14, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst asked for a target AUM for Dubai. None was given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, AUM, capital or client figure for the Dubai unit or for the NRI segment.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We found that lots of NRI from UAE regions are constantly working with us and seeing and requesting us to give them a little bit more active support to address the need."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have passed a resolution to create an subsidiary unit in Dubai"
+     },
+     {
+      "doc": "T1",
+      "quote": "is an NRI kind of a businesses. That is the segment we are constantly strengthening at our end."
+     }
+    ],
+    "watch": "The entity was not yet incorporated or licensed as of the documents, and nothing sizes the opportunity."
+   },
+   {
+    "name": "GIFT City investment banking and advisory (ARIVPL)",
+    "kind": "business_line",
+    "what": "The wholly owned GIFT City subsidiary, Anand Rathi International Ventures (IFSC), already holds a bullion trading registration. In January 2026 its board approved adding investment banking, merchant banking and investment advisory under the IFSCA framework. The parent put about ₹2 crore of further equity into the subsidiary through a rights issue in June 2026. Management said international investing products for Indian residents are not offered yet because of LRS limits.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "The new line of business was approved on January 13, 2026. The rights-issue investment followed on June 16, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2 crore is the parent's stated approximate equity investment in ARIVPL, not capex on the new line specifically.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or deal pipeline is stated. The only capital figure is the ₹2 crore investment, which is tiny against ₹1,023 crore of trailing revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "To carry our Investment Banking / Merchant Banking business in GIFT City under the International Financial Services Centres Authority (‘IFSCA’) Listing framework."
+     },
+     {
+      "doc": "F024",
+      "quote": "the Company has been allotted 15,00,000 equity shares of Face Value of Rs. 10/- each by ARIVPL on June 16, 2026 by way of Right Issue."
+     }
+    ],
+    "watch": "No revenue, mandate or licence outcome for the new activities is reported, and management has not discussed the line in either FY27 call."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-16",
+    "kind": "acquisition",
+    "with": "Anand Rathi International Ventures (IFSC) Private Limited (wholly owned subsidiary)",
+    "what": "The company subscribed to 15 lakh shares in a rights issue, stated as about ₹2 crore.",
+    "opens": "Capital for the GIFT City subsidiary, which plans investment banking and advisory under IFSCA.",
+    "value_cr": 2,
+    "doc": "F024",
+    "quote": "the Company has been allotted 15,00,000 equity shares of Face Value of Rs. 10/- each by ARIVPL on June 16, 2026 by way of Right Issue."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "acquisition",
+    "with": "Anand Rathi Towers Limited (group company, related party)",
+    "what": "The company subscribed to ₹25 crore of 7.5% unsecured, unrated, unlisted optionally convertible debentures.",
+    "opens": "Nothing new for the business. This is a related-party investment of treasury funds.",
+    "value_cr": 25,
+    "doc": "F036",
+    "quote": "has subscribed to 2,500, 7.5%, Unsecured, Unrated, Unlisted Optionally Convertible Debentures (“OCDs”) having face value Rs. 1,00,000/- (Rupees One Lakh only) each, aggregating to Rs. 25,00,00,000/- (Rupees Twenty Five Crores Only) of Anand Rathi Towers Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI's revised capital-market exposure framework has cut bank funding avenues for brokers. The company had to slow MTF growth in Q4 FY26 and puts the impact at about ₹300 crore.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because of the RBI circular, almost INR300 crores related impact was there to the company"
+   },
+   {
+    "condition": "SEBI's derivative curbs are shifting retail activity from F&O to cash and investing, which is where this company focuses.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "moderation is seen in the trading activity in the derivative segment, indicating the incremental participation is increasingly being driven by long-term investing rather than purely trading-led activities."
+   },
+   {
+    "condition": "Industry demand for margin trading funding is growing fast.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "industry margin trading facility book growing by almost 41% year-on-year to INR156,261 crores as on 12th October '26."
+   },
+   {
+    "condition": "The mutual fund cooling period on ARN transfers was lengthened from 6 to 12 months, which has delayed trail commission.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Now the cooling period is 12 months."
+   },
+   {
+    "condition": "Weak equity markets and rising interest rates in the September 2026 quarter.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Nifty 50 declined by 5.22% on a quarterly basis and 1.3% on a half yearly basis, including a 6% correction in September."
+   }
+  ],
+  "summary": "Little here is truly new. The main change is that margin trading lending, run since 2017, has become a large growth engine. The book was ₹1,499 crore in September 2026, up 38%, and MTF interest was ₹49.6 crore or about 18% of Q2 FY27 revenue, with a target book of ₹1,750–1,800 crore by March 2027. It earns about a 4.5% net interest margin with zero NPA so far, but it is funded by debt (debt-to-equity is now 1.02) and is exposed to tighter RBI funding rules. Insurance distribution under a corporate agency licence obtained in FY26 has launched, but its revenue is not disclosed and overall distribution income grew only 4% in Q2. A Dubai subsidiary for NRI clients and new investment banking and advisory lines at the GIFT City subsidiary are only board-approved steps with no figures, so they cannot be sized against ₹1,023 crore of trailing revenue. Management's overall guidance is 15–20% revenue growth and 20–30% profit growth, led by non-broking at 30–40% growth, which depends on MTF funding and steady markets.",
+  "nothing_new_because": null
+ }
+}

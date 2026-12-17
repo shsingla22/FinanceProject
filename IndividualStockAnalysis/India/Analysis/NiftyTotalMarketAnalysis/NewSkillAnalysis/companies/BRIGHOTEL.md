@@ -158,7 +158,7 @@ From the documents:
 - *call of 11 Aug 2026* — “We had an impact of almost INR14 crores which was about 10% of our overall revenue.”
 - *call of 2 Nov 2026* — “However, Q2, we've seen, as Vinay mentioned, the bounce back of the F&B business and the MICE business.”
 
-**Across the industry** (Hotels & Resorts): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+**Across the industry** (Hotels & Resorts): of the 16 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

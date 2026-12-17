@@ -1,0 +1,902 @@
+{
+ "symbol": "JTLIND",
+ "stamp": "0ba29db679f8dc5744910776beef30ea",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:29",
+ "usage": {
+  "input": 103260,
+  "output": 16902,
+  "seconds": 138
+ },
+ "cost_usd": 0.75108,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2500.0,
+   "sales_prev_ttm_cr": 1894.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 614.0,
+   "sales_growth_latest_quarter": 0.4312354312354312,
+   "opm_pct": 8.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 954
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855024",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735244",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625175",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511840",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447395",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839344",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106725989",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — JTL INDUSTRIES LIMITED has submitted to the Exchange, the un-audited financial results for the period ended September 30, 2025.",
+    "doc_id": "106434539",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106434567",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Earnings Release for the quarter ended September 30, 2025'.",
+    "doc_id": "106435165",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011' for Mr. Pranav Singla",
+    "doc_id": "106449093",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — revised 'Disclosure under Reg. 29(2) Of SEBI (SAST) Regulations, 2011' for Mr. Pranav Singla",
+    "doc_id": "106449188",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Payment of entire amount of Rs. 46.50 Crores in compliance to the Resolution Plan of RCI Industries & Technologies Limited",
+    "doc_id": "106449868",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Disclosures Under Reg. 29(2) Of SEBI (SAST) Regulations, 2011' for Mr. Pranav Singla",
+    "doc_id": "106450061",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 for Mr. Dhruv Singla'.",
+    "doc_id": "106451190",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release on update on acquisition of RCI Industries & Technologies Limited\".",
+    "doc_id": "106451872",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Disclosure received from Mr. Vijay Singla pursuant to Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 '.",
+    "doc_id": "106459241",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Disclosure received from Mr. Vijay Singla pursuant to Regulation 10(6) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 '.",
+    "doc_id": "106459245",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Disclosure under Reg 10(5) of SEBI (SAST) Regulations, 2011 as received from Mr. Pranav Singla'.",
+    "doc_id": "106460333",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — JTL INDUSTRIES LIMITED- Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Allotment of 1,00,00,000 Equity Shares by RCI Industries & Technologies Limited to JTL Industries Limited in terms of approved Resolution Plan",
+    "doc_id": "106466371",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Disclosure under Reg 29(2) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106467295",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Disclosure under Reg. 29(2) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106467298",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Disclosure under Reg 10(6) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106467302",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476756",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Q3 FY26 Business Performance Update'.",
+    "doc_id": "106486164",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106494598",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — JTL INDUSTRIES LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507150",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — Board meeting held on January 24, 2026.",
+    "doc_id": "106507151",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Earnings Release for the quarter ended December 31, 2025'.",
+    "doc_id": "106507176",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 23, 2026.",
+    "doc_id": "106542706",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542711",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106548172",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Appointment of M/s Churchgate Advisory Private Limited as Investor Relations Agency",
+    "doc_id": "106574388",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577688",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577788",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — JTLIND: JTL INDUSTRIES LIMITED has informed the Exchange that JTL Defence Limited (Erstwhile RCI Industries & Technologies Limited) a subsidiary of the Company has received Trading Approval from the BSE Limited for 1,05,26,315 equity shares of Rs. 10/- each and same shall be available for trading from 27.04.2026",
+    "doc_id": "106599102",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, regarding \"Receipt of Product Conformity Certification from the Australasian Certification Authority for Reinforcing and Structural Steels (ACRS)\".",
+    "doc_id": "106607864",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — JTL INDUSTRIES LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616756",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Earnings Release for the quarter and financial year ended March 31, 2026'.",
+    "doc_id": "106616765",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617028",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106659701",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Press Release — a press release dated Jun 10, 2026, titled \"Receipt of order from Himachal Pradesh State Civil Supplies Corporation Limited\".",
+    "doc_id": "106659794",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Q1FY27 Business Performance Update'.",
+    "doc_id": "106683272",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684010",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — JTL INDUSTRIES LIMITED has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106725959",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 05, 2026.",
+    "doc_id": "106725963",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Earnings Press Release for the quarter ended June 30, 2026'.",
+    "doc_id": "106725997",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106734478",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Expansion of Narrow-width HR Coil manufacturing capacity by Subsidiary Company\".",
+    "doc_id": "106753705",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762166",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106762178",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Business Responsibility and Sustainability Report for Financial Year 2025-26",
+    "doc_id": "106766642",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Intimation under SEBI (LODR) Regulations, 2015- Letter to Members",
+    "doc_id": "106766665",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Q2FY27 Business Performance Update'.",
+    "doc_id": "106804692",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806597",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"RECEIPT OF APPROVAL FROM THE CHIEF ENGINEER, CENTRALPUBLIC WORKS DEPARTMENT (CPWD), NDZ-III, NEW DELHI\".",
+    "doc_id": "106815739",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — JTL INDUSTRIES LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839306",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 02, 2026.",
+    "doc_id": "106839309",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Re-constitution of Audit Committee of Board",
+    "doc_id": "106839312",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Earnings Press Release for the quarter ended September 30, 2026'.",
+    "doc_id": "106839350",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "Press Release — a press release dated November 08, 2026, titled \"JTL Industries advances Maharashtra facility expansion with hot trial of Pickling Line and Cold Trial of GP Line\".",
+    "doc_id": "106852870",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"Press Release regarding JTL Defence Limited (Subsidiary of JTL Industries Limited ) Rs. 24.58 crore right issue .\".",
+    "doc_id": "106878746",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Successful completion of Rights Issue of Subsidiary Company\".",
+    "doc_id": "106887342",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JTL Industries makes structural steel tubes and pipes: MS hollow sections, galvanised pipes, DFT (Direct Forming Technology) structural pipes, solar mounting structures, transmission poles and lattice towers, and metal crash barriers. It runs four steel plants in Punjab, Maharashtra and Chhattisgarh with 1.0 MTPA installed capacity, plus two subsidiaries: JTL Defence (copper, brass and phosphor-bronze alloys) and JTL Engineering (HR coils and steel pipes). Customers are mainly dealers, which management says make up 50–60% of sales, along with direct institutional and infrastructure buyers and exports of roughly 5–10% of volume. Government sales fell to about 3% last year from 20–25% earlier. Value-added products were about 28,000 tons in Q2 FY27, or roughly 30–35% of volume. Management puts its secondary-steel based capacity at about 45–50%. Consolidated sales were ₹2,500 crore for the four quarters to September 2026.",
+  "new": [
+   {
+    "name": "Mangaon (Maharashtra) cold-rolling complex: GP line, colour-coated pipes and roofing sheets",
+    "kind": "capacity",
+    "what": "The company is adding about 7 lakh MT of value-added capacity at Mangaon, taking total capacity from 1 to about 2 million tons. The new lines are a pickling line, a GP (galvanised) line and a colour-coating line for colour-coated pipes and roofing sheets. The hot trial of the pickling line is complete and the GP line is in cold trials; commercial production is waiting on an enhanced electricity connection. Management expects the run rate to rise from about 40,000 tons a month to about 65,000 tons a month by the end of FY27, with all the added volume being value-added.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex under way through FY26. The narrow GI line was first due by mid-January 2026 and then August 2026; the latest call (T1, November 2026) expects commercial production by end-December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 25,000 to 30,000 tons from these capacities in Q4 FY27; run rate from about 40,000 tons to about 65,000 tons a month by year-end; FY28 utilisation about 55% on 1.7 million tons; value-added share about 50% next financial year",
+     "market": null
+    },
+    "numbers_note": "Total group capex guided for Q3–Q4 FY27 is ₹125–150 crore, but it is not split by project. Commissioning dates have slipped repeatedly: mid-Q4 FY26, then August 2026, now December 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's stated run-rate step-up from about 40,000 to about 65,000 tons a month comes entirely from the new Maharashtra lines (about 10,000 tons GP plus about 15,000 tons CRM/colour-coated). That is about 25,000 of 65,000 tons, roughly 38% of volume. Colour-coated products are said to carry higher revenue per ton than existing products.",
+    "earnings_effect": "Management says the new products are value-added and will raise revenue per ton. However, EBITDA per ton is guided only at about ₹5,000–5,250 for FY28 because the new capacity will be under-utilised at first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So altogether from about 40,000 tons of run rate, we'll be touching about 65,000 tons of run rate hopefully by this year-end."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in the last quarter of the year, we would be, that is volume of about 25,000 tons to 30,000 tons from these capacities when we are up and running by end in December."
+     },
+     {
+      "doc": "P1",
+      "quote": "This capacity is focused on value added products, including GP pipes, colour coated pipes and roofing sheets, providing opportunities to expand the Company's product portfolio and strengthen its product mix."
+     }
+    ],
+    "watch": "Start-up has slipped several times and now depends on an electricity connection, and margins on new colour-coated products are unproven."
+   },
+   {
+    "name": "DFT structural steel pipes",
+    "kind": "product",
+    "what": "These are large-diameter structural pipes made with Direct Forming Technology at Mangaon. They were launched in Q1 FY26 at a loss and are now sold directly to bodies such as MMRDA and airport authorities, and exported to the US, Mexico and Canada. Volume has grown from about 6,500 tons in Q1 FY26 to about 20,000–25,000 tons a quarter. Management calls DFT the main driver of recent volume growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Q1 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should be targeting an EBITDA per ton of Rs.7,500 in DFT segment as well in the lower side, on a safer side (T4)",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for DFT. At 20,000–25,000 tons a quarter it is roughly a fifth of quarterly volume of about 100,000–118,000 tons; this share is a volume ratio, not a reported figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "DFT is already about 20,000–25,000 tons against quarterly volume of about 100,000–118,000 tons, roughly 17–25%. Management says Mangaon DFT has room to double. Realisations are similar to black pipes.",
+    "earnings_effect": "DFT was EBITDA-negative in Q1 FY26 and earned ₹3,500–4,000 per ton by Q2 FY26 and ₹4,500–5,000 per ton by Q3 FY26. Management targets ₹6,500–7,500 per ton, against peers at about ₹8,000.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "From that, we have almost doubled our sales, and we are close to 20,000 to 25,000 tons of DFT a quarter right now."
+     },
+     {
+      "doc": "T5",
+      "quote": "So in quarter 1, we had 6,500 tons of sales volume for DFT pipes, which were EBITDA negative."
+     },
+     {
+      "doc": "T4",
+      "quote": "Right now, what margin we are able to get in DFT is close to Rs.4,500 to Rs.5,000 EBITDA per ton."
+     }
+    ],
+    "watch": "Margin targets of ₹6,500–7,500 per ton have not yet been reached, and management has said it gave discounts to push the product."
+   },
+   {
+    "name": "JTL Defence (formerly RCI Industries): copper, brass and phosphor-bronze alloys",
+    "kind": "acquisition",
+    "what": "JTL bought the insolvent RCI Industries & Technologies through an NCLT resolution plan for ₹46.50 crore, completed in November 2025, and renamed it JTL Defence from April 2026. It is a non-ferrous business making copper coils, strips and foils for automobile OEMs such as Minda Corp and for dealers, and it is listed on BSE. Production has risen from about 40 tons a month at takeover to about 140 tons in October 2026. JTL Defence completed a ₹24.58 crore rights issue in December 2026, subscribed over 210%.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Consolidated from Q4 FY26, after the NCLT approval of 9 October 2025 and full payment on 19 November 2025.",
+    "numbers": {
+     "revenue_cr": 15,
+     "revenue_period": "Q4 FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "we'll be touching close to INR150 crores of top line (FY27, T2); Q4 FY27 about 750 tons; close to 1,000 tons a month by FY29 (T1)",
+     "market": null
+    },
+    "numbers_note": "The acquisition cost was ₹46.50 crore. Capex is about ₹15 crore this year and a similar amount next year. Management said 100 tons equates to about ₹10 crore of revenue, but the job-work mix means tonnage and revenue differ. The FY27 revenue target was cut from ₹150–200 crore (May) to about ₹150 crore (August), and the Q4 run-rate target from 500 tons a month to about 250 tons a month by December.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY27 target of about ₹150 crore is about 6% of ₹2,500 crore. A Q4 run rate of 750 tons a quarter at about ₹10 crore per 100 tons implies about ₹300 crore a year, or about 12% of current sales, while group sales are also growing about 30%. Ramp targets have already been cut once.",
+    "earnings_effect": "The 20% EBITDA margin in Q4 FY26 was mostly inventory gains. Q1 FY27 margin was about 12%, and management sees 10–15% long term. Defence adds about ₹200 per ton to consolidated EBITDA per ton. A revaluation adds ₹2.78 crore of non-cash depreciation each quarter.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "With this, the Company has completed the entire payment of ₹46.50 crores within the stipulated period of 60 days from the approval of the Resolution Plan."
+     },
+     {
+      "doc": "T1",
+      "quote": "So for entire Q2, we were about 356 tons, which can touch in Q4 about 750 tons as well."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Q1, we had about 12% EBITDA margin in defence."
+     }
+    ],
+    "watch": "The ramp-up has run behind earlier targets, copper prices are volatile and hedging only began in 2026, and the business is new to management."
+   },
+   {
+    "name": "Coin blanks and bullet cups at JTL Defence",
+    "kind": "product",
+    "what": "JTL Defence plans to turn its copper and brass strip into coin blanks for mints and cups for bullet shells and casings, using renovated and new machines. Management's planned mix of Defence output is about 35% defence (bullet shells), 25–30% mint (coins) and about 30% automobile and dealer. The machines are expected by the end of FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Capex partly done in FY27; machines expected by end of FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "close to 200 tons towards mint factory and close to 350 tons towards bullet shells and casings at full plant use (T2)",
+     "market": null
+    },
+    "numbers_note": "The ₹15 crore capex is JTL Defence's capex for the year, which management ties to these products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only tonnage splits at full plant use are given, with no revenue, orders or timing for these products. Full plant use is targeted only by FY29.",
+    "earnings_effect": "Management says the products are further value addition and will improve Defence margins; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are entering into segment of coin blanks and bullet cups as JTL Defence as well."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, it's safe to say that 30% will be automobile and dealer network, 35% will be defense and the remaining will be mint factories."
+     }
+    ],
+    "watch": "No customers or approvals from mints or ammunition makers are disclosed."
+   },
+   {
+    "name": "API-grade pipe line",
+    "kind": "capacity",
+    "what": "This is about 3 lakh tons of API-grade pipe capacity at Mangaon, the last leg of the expansion to 2 million tons, aimed at domestic and export oil and gas markets. Part of the capex is done. The latest call moved commissioning to H1 FY28 from Q1 FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced earlier as part of the Mangaon expansion; part capex done (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "that line is expected to commission by H1 of FY28, not in Q1 (T1)",
+     "market": null
+    },
+    "numbers_note": "₹75 crore is the remaining API capex beyond maintenance capex.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "3 lakh tons of capacity compares with about 4.8 lakh tons of FY27 expected volume. Management's 50–70% utilisation by FY29–FY30 implies it could be a material share of volume, but no realisation or orders are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And the remaining 3 lakh tons will be commissioned by next year around this time, and that will be of API pipes that we already announced before."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that can be close to around INR 75 crores of capex as well for API over and beyond the maintenance capex."
+     }
+    ],
+    "watch": "Timing has already slipped, and no oil and gas customers, approvals or margins are disclosed."
+   },
+   {
+    "name": "New export markets: USA, Canada, Mexico and Australia",
+    "kind": "geography",
+    "what": "JTL received ACRS certification for structural hollow sections from Mangaon, which management says makes it the only Indian company to hold it. It has opened the US, Canada and Mexico, mainly with DFT and hollow sections. Trial orders in Canada and the US have been accepted, and in October 2026 it won a Canadian order of about 5,000 MT. Management now expects FY27 exports of 50,000–55,000 tons.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "ACRS certification announced May 2026; US and Mexico supplies from about Q4 FY26/Q1 FY27; Canada order October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 75,
+     "order_value_cr": 28.9,
+     "capex_cr": null,
+     "target": "we should be crossing about 50,000 to 55,000 tons of exports this year (T1); export contribution of 15% (T3)",
+     "market": null
+    },
+    "numbers_note": "The Canada order of USD 3.4 million is converted at an assumed ₹85 per US$, as the document gives no rate. The ₹75 crore is the total export order book as of August 2026, not only the new markets. The export target was 60,000–65,000 tons in January 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Total exports are targeted at 10–15% of volume (about 37,301 MT in FY26, 12,000 tons in H1 FY27), but no split for the new markets is given.",
+    "earnings_effect": "Management says exports carry no higher margin than domestic sales but bring larger single-size volumes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've opened new markets of Canada, U.S. where our trial orders have hit the shelves of the customers and have been accepted widely."
+     },
+     {
+      "doc": "F030",
+      "quote": "With this achievement, JTL becomes the only company in India to have received this certification for structural hollow sections."
+     }
+    ],
+    "watch": "Exports are hurt by container shortages and Gulf disruption, H1 FY27 exports were only about 12,000 tons, and the ACRS certificate is shown valid till 31 December 2026."
+   },
+   {
+    "name": "JTL Engineering narrow-width HR coil capacity doubling",
+    "kind": "capacity",
+    "what": "JTL Engineering, a subsidiary whose takeover management credited for FY26 synergies, makes HR coils and steel pipes. It will spend about ₹15 crore to double narrow-width HR coil capacity from 5,000 to 10,000 MT a month and make wider coils. Commissioning is expected in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex announced 24 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "The expanded facility is expected to be commissioned in Q4 FY27.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for JTL Engineering, and it is not said how much of the coil is used internally versus sold.",
+    "earnings_effect": "Management says backward integration saves about ₹0.75–1 per kg on secondary operations.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "The planned expansion will double JTL Engineering Limited’s HR coil manufacturing capacity from the current 5,000 MT per month to 10,000 MT per month."
+     },
+     {
+      "doc": "T5",
+      "quote": "This performance reflects the synergies which JTL Industries Limited has started to achieve due to the takeover of JTL Engineering Limited."
+     }
+    ],
+    "watch": "The external sales contribution and margins of the added coil capacity are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-05",
+    "what": "Export order for about 5,000 MT of black welded hollow sections, to be executed within the quarter",
+    "customer": "Customer in Canada (not named)",
+    "value_cr": 28.9,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "The order is valued at approximately USD 3.4 million and is scheduled to be executed within the current quarter."
+   },
+   {
+    "date": "2026-06-10",
+    "what": "Supply of about 3,425 MT of GI pipes for Jal Shakti Vibhag water projects",
+    "customer": "Himachal Pradesh State Civil Supplies Corporation Limited",
+    "value_cr": 26.7,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "today received an order of Rs. 26.7 Crore for the supply of Galvanized Iron (G.I.) Pipes."
+   },
+   {
+    "date": "2026-01-12",
+    "what": "220kV transmission tower material and substation structures; management said about 400 tons, a recurring empanelment",
+    "customer": "Punjab State Transmission Corporation Limited (PSTCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "for the manufacture, fabrication, and galvanization of 220kV transmission tower material and substation structures."
+   },
+   {
+    "date": "2026-10-13",
+    "what": "Approval adding JTL's products to the CPWD NDZ-III list of preferred makers",
+    "customer": "Central Public Works Department (CPWD), NDZ-III, New Delhi",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F049",
+    "quote": "for inclusion of Company’s products in the approved list of preferred makers for works under its jurisdiction."
+   }
+  ],
+  "order_book": {
+   "value_cr": 75,
+   "as_of": "2026-08-05 (export order book only; the domestic book is described as about 1 lakh tons, rolling)",
+   "doc": "T2",
+   "quote": "So if you talk about the export order book, we have plus for the INR75 crores of order book of exports right now."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-19",
+    "kind": "acquisition",
+    "with": "RCI Industries & Technologies Limited (now JTL Defence Limited)",
+    "what": "Acquisition through an NCLT-approved resolution plan; ₹46.50 crore paid in two tranches",
+    "opens": "Entry into copper, brass and phosphor-bronze alloys for automobile, defence (bullet shells) and mint (coin) uses",
+    "value_cr": 46.5,
+    "doc": "F006",
+    "quote": "With this, the Company has completed the entire payment of ₹46.50 crores within the stipulated period of 60 days from the approval of the Resolution Plan."
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "acquisition",
+    "with": "Powersol Metalcraft Limited",
+    "what": "Board approved buying a 47.97% equity stake, making PML an associate company; PML reported FY24-25 turnover of ₹150.86 crore",
+    "opens": "Not stated in the documents; as an associate it would not be consolidated into sales",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "considered and approved the acquisition of 47.97% in Equity Share Capital of Powersol Metalcraft Limited (“PML”)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The price gap between primary (HRC) and secondary steel is wide at ₹12–20 per kg, against about ₹4–5 normally, driving strong demand in the secondary market where JTL has about 45–50% of its capacity",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "To answer your second question, the gap between the primary and secondary remains between INR 12 to INR 20 per kg depending upon the gauge differences available from, say 2.5 mm to 1.2 mm."
+   },
+   {
+    "condition": "Container shortages and Gulf/Hormuz disruption have delayed exports and raised freight costs",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But having all these things have happened over the past 6 to 8 months wherein the Hormuz has been shut and there has been significant delays in getting containers to the destinations."
+   },
+   {
+    "condition": "HRC prices are high and supply is tight because of maintenance shutdowns at large steel mills",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But there are maintenances happening in plants of Tata and SAIL and even AM/NS, so there is some contraction in supply in the market."
+   },
+   {
+    "condition": "A steel import duty (safeguard) introduced in November 2025 raised domestic prices and prompted restocking",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "There has been a lot of correction after the duty was introduced in the month of November."
+   },
+   {
+    "condition": "Government capex is recovering modestly, though JTL has deliberately cut its government exposure",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So there has been a little increase in the government capex, not the situation what we saw 2 years back, but now there has been improvement, and we've got some orders as well."
+   }
+  ],
+  "summary": "The largest new element is the Mangaon expansion of about 7 lakh tons of GP, colour-coated pipe and roofing-sheet capacity. Management says it will lift monthly volume from about 40,000 to about 65,000 tons by the end of FY27, potentially over a quarter of volume, but it is still in trials and its start has slipped repeatedly; the latest wait is for an electricity connection. DFT structural pipes, launched in FY26, are already scaling at about 20,000–25,000 tons a quarter, roughly a fifth of volume, with EBITDA per ton improving from negative to about ₹4,500–5,000. Truly new to the company is JTL Defence, the copper-alloy business bought through insolvency for ₹46.5 crore. It made ₹15 crore of revenue in Q4 FY26 and targets about ₹150 crore in FY27, roughly 6% of current sales, at 10–15% EBITDA margins, with coin blanks and bullet cups still in development. An API pipe line of about 3 lakh tons (₹75 crore capex, now H1 FY28) and new export markets in the US, Canada, Mexico and Australia add further optionality but are unproven. Management guides about 30% FY27 volume growth, value-added share rising toward 50% next year, and EBITDA per ton of about ₹5,000–5,250 in FY28. Guidance has been cut several times: FY27 volume from 6.5 lakh tons to about 30% growth, Defence ramp targets lowered, and timelines delayed. Execution and working capital, at 83 days, remain the key risks.",
+  "nothing_new_because": null
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## TITAN — Titan Company Ltd.
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TITAN.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹3,746.70 on 2025-10-31 (the close before) → ₹4,631.10 on 2026-11-26: **+23.6%**; Nifty 500 +1.6% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **C. K. Venkataraman** — Managing Director, date of taking the seat not on file.
@@ -63,9 +61,8 @@ The filing's own profile: “Mr. Ajoy Chawla became part of the Tata Administrat
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| became part of the Tata Administrative Services | Tata Administrative Services (TAS) | 1990 | — |
-| finance department | Titan Company Limited (TITAN) | 1991 | — |
-| Watches Division — Commercial, Sales, Retailing, Supply chain, SAP implementation, SBU Head for accessories and licensed brands, then heading the Titan SBU for Domestic and International | Titan Company Limited (TITAN) | — | — |
+| Finance department | Titan Company Limited (TITAN) | 1991 | — |
+| Watches Division – roles spanning Commercial, Sales, Retailing, Supply chain, SAP implementation; SBU Head of accessories and licensed brands; head of the Titan SBU for Domestic and International | Titan Company Limited (TITAN) | — | — |
 | Chief Strategy Officer, also heading Business Incubation | Titan Company Limited (TITAN) | 2013 | 2019 |
 | CEO of Titan's Jewellery Division | Titan Company Limited (TITAN) | 2019 | — |
 

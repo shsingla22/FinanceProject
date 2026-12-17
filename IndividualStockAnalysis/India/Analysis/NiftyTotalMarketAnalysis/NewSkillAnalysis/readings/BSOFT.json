@@ -1,0 +1,628 @@
+{
+ "symbol": "BSOFT",
+ "stamp": "e93daf487cbf2b14ae7c8797d8a64b69",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:22:38",
+ "usage": {
+  "input": 117495,
+  "output": 11163,
+  "seconds": 86
+ },
+ "cost_usd": 0.69324,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5492.0,
+   "sales_prev_ttm_cr": 5294.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1416.0,
+   "sales_growth_latest_quarter": 0.06546275395033851,
+   "opm_pct": 15.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 668
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844482",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725128",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620059",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519667",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441742",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832507",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713669",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106496140",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — BIRLASOFT LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509643",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Birlasoft Limited - Intimation of Sustainability Rating under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106520481",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Action(s) initiated or orders passed",
+    "doc_id": "106546700",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Ms. Priti Kataria as the Chief Human Resources Officer & a Senior Management Personnel of the Company w.e.f. March 31, 2026.",
+    "doc_id": "106574563",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr. Arun Rao as Chief Human Resources Officer & SMP of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106574564",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Mr. Selvakumaran Mannappan as Chief Operating Officer, a SMP of the Company, w.e.f. March 31, 2026.",
+    "doc_id": "106574565",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr. Vikram Puranik as Chief Operating Officer & SMP of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106574566",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Mr. Manjunath Kygonahally as Chief Executive Officer Rest of the World & Global Head - Strategic Growth Initiatives, a SMP of the Company w.e.f. March 31, 2026.",
+    "doc_id": "106574567",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Birlasoft Appoints Vikram Puranik as Chief Operating Officer\".",
+    "doc_id": "106578004",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Birlasoft Recognized as a Leader in ISG s Manufacturing Industry Services and Solutions Report\".",
+    "doc_id": "106591257",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — BIRLASOFT LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611401",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Appointment — BIRLASOFT LIMITED has informed the Exchange that Mr. Mohanraj Janakiraman has been designated as Senior Management Personnel of the Company with effect from May 6, 2026.",
+    "doc_id": "106611403",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Birlasoft s AI-Driven Capabilities Earn Enterprise Innovator Recognition in HFSHorizons 2026 Report\".",
+    "doc_id": "106665290",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Appointment — Designated Mr. Ankur Vaish, Chief Strategy Officer, as a Senior Management Personnel ( SMP ) of the Company, effective June 19, 2026",
+    "doc_id": "106668081",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Annual General Meeting ( AGM ), Record Date for final dividend and Cut-off Date for e-voting for businesses to be transacted at the 35th AGM'.",
+    "doc_id": "106669589",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26 of Birlasoft Limited'.",
+    "doc_id": "106685625",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — BIRLASOFT LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713661",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Birlasoft Recognised as Enterprise Innovator by HFS Research for Application Modernization\".",
+    "doc_id": "106740939",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106758556",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106779139",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Cessation — Cessation of Mr Ankur Vaish as Chief Strategy Officer and Senior Management Personnel of the company w.e.f. September 19, 2026.",
+    "doc_id": "106779156",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Sustainability Report of Birlasoft Limited'.",
+    "doc_id": "106780677",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Birlasoft Named an OpenAI Select Partner\".",
+    "doc_id": "106810762",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — BIRLASOFT LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832484",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026 - Change in Directorate",
+    "doc_id": "106851244",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106851269",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Birlasoft Appoints Madhavan Hariharan as Chief Executive Officer and Managing Director\".",
+    "doc_id": "106851355",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Birlasoft and PTC Enter a New Strategic Phase to Accelerate Intelligent Product Lifecycle Transformation\".",
+    "doc_id": "106875141",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106881578",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Birlasoft is a mid-sized Indian IT services company. It sells digital, data, ERP and infrastructure services, mostly to large and mid-market enterprises in the Americas, which were 83.5% of Q2 FY27 revenue; the rest of the world was 16.5%. By industry, Q2 FY27 revenue was Manufacturing 38.7%, BFSI 25.7%, Lifesciences & Services 19.6% and Energy & Utilities 16.0%. By service line it was Digital & Data 57.4%, ERP 32.0% and Infra 10.6%. Quarterly revenue was ₹1,416 crore ($148.3 million) at a 15.2% EBITDA margin, and the company holds about $300 million of cash.",
+  "new": [
+   {
+    "name": "AI-led services built on its own agentic AI platforms (Cogito, LynX, Sigma)",
+    "kind": "product",
+    "what": "Birlasoft has built its own AI platforms and now sells AI-infused services on them. Cogito is an enterprise agentic AI orchestration platform, LynX is an AI-powered test engineering platform, and Sigma is an agentic AIOps and application-support platform. Management says most recent deal wins carry an AI component, and that offshore-heavy advanced AI work is margin-accretive. This is the main new element of the company's offer, though it extends existing digital, data and ERP work rather than opening a separate business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The Cogito platform was built over the three years before November 2025 (T5). LynX was launched by Q1 FY27 and Sigma was in use by July 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company does not disclose revenue from AI services. The Q2 FY27 deal total of $116 million TCV ($285 million for H1) includes 'several AI-led engagements', but it is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, share or target for AI services is given, so its size against ₹5,492 crore of trailing sales cannot be set. Management only says that all service lines are now 'AI infused' and that most new deals carry an AI component.",
+    "earnings_effect": "Management calls advanced AI engagements margin-accretive and offshore-heavy, but says the extra margin is being reinvested in sales and capability to hold EBITDA near 15%. AI deals also require productivity savings to be committed upfront, which deflates revenue in the near and medium term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our core enterprise Agentic AI platform Cogito, our AI-powered test engineering platform Lynx, and our Agentic AI Ops and AMS platform Sigma together drive our differentiated AI-led offerings."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've demonstrated that Birlasoft Cogito MVP platform to 15-plus clients, and they see business value in accelerated delivery with the platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now these are high margin -- I mean, they are margin-accretive engagements, but we are using this, to Chandru's earlier point, to invest heavily in our capability, both in sales as well as service line."
+     }
+    ],
+    "watch": "AI deals are fiercely contested and price in upfront productivity savings, so they may replace existing revenue rather than add to it."
+   },
+   {
+    "name": "Agentic AI in its own delivery (machine-written code)",
+    "kind": "technology",
+    "what": "Birlasoft now generates about a third of its code with agentic AI tools, up from roughly a quarter a few months earlier. It has redesigned the engineering workflows of 20-plus top service offerings around an AI-first delivery lifecycle (AI-DLC), keeping human-in-the-loop controls. This changes the company's cost base and how it prices work.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Over a quarter of code was AI-generated by July 2026 (T2) and about a third by October 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figures given are the share of code generated by AI (about one third) and a '10% increase' in machine-written code in Q2 FY27. This is a delivery method, not a revenue line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal delivery technology, not a revenue stream. Its effect shows up in margins and pricing rather than as a share of sales.",
+    "earnings_effect": "Management says machine-written code is helping margins, but the gain is being reinvested in sales and capability. Clients also demand that the productivity be passed on to them, which deflates revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Around a third of our code today, up from almost 25% a few months ago, is now generated using Agentic AI tools."
+     },
+     {
+      "doc": "T1",
+      "quote": "we had a 10% increase in terms of machines writing code. And that is helping us in margins, which we are going to be reinvesting back in our sales and capability."
+     },
+     {
+      "doc": "T3",
+      "quote": "Now what happens in an AI deal is we have to commit to the savings and underwrite some of the savings right up front, which is why you see revenue deflation in the immediate and the medium term."
+     }
+    ],
+    "watch": "The productivity gain is industry-wide, so clients may claim it through lower prices faster than Birlasoft can turn it into profit."
+   },
+   {
+    "name": "Faster growth in Europe and the rest of the world",
+    "kind": "geography",
+    "what": "Revenue from outside the Americas rose from 11.7% of revenue in Q2 FY26 to 16.5% in Q2 FY27, after peaking at 17.1% in Q1 FY27. The growth followed deals won in Europe and the rest of the world, including an infrastructure deal and ERP milestones. Recent wins include a European banking group and a European logistics organisation. This is a step-up in an existing geography, not a new market.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Europe deal transitions completed around Q2–Q3 FY26 (T5, T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 16.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 16.5% share is for Q2 FY27 (P1). No rupee revenue or growth rate is stated for this region.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The region is already 16.5% of Q2 FY27 revenue (P1), up from 11.7% a year earlier. No target is given.",
+    "earnings_effect": "Management said in January 2026 that the region's margin profile had significantly improved with the revenue uptick, and that most of the forex benefit sits in the standalone (Indian/ROW) financials.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "ROW region has delivered amazing growth for us this quarter."
+     },
+     {
+      "doc": "T5",
+      "quote": "We are also seeing good growth in Europe thanks to some of the deals that we closed in Q4 where transition is over and it is going to come back."
+     }
+    ],
+    "watch": "The region's share slipped from 17.1% to 16.5% in Q2 FY27, and the E&U ramp-down at a European client shows how concentrated it is."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-28",
+    "what": "Multi-year AI-led platform modernisation, cloud adoption and business transformation programme, won on the strength of the AWS AI competency",
+    "customer": "Leading European logistics organisation",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured a strategic AI-led transformation opportunity involving large-scale platform modernisation, cloud adoption, and business transformation for a leading European logistics organisation."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "3-year AI-led managed services engagement supporting ERP systems",
+    "customer": "Global industrial manufacturer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Similarly, for a global industrial manufacturer, we have won a 3-year AI-led managed services engagement to support their ERP systems and drive business innovation."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Program governance, AI & data CoE and core digital transformation services",
+    "customer": "One of the largest medical devices manufacturers in North America",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Selected by one of the largest medical devices manufacturers in North America to provide a range of services from program governance, AI & data CoE, and core Digital transformation."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Multi-year Smart Factory programme rolling out a Manufacturing Execution System across international sites",
+    "customer": "Leading medical products and technologies organisation",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured a strategic, multi-year Smart Factory transformation engagement with a leading medical products and technologies organisation."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Merchant onboarding modernisation integrating Salesforce and digital front ends",
+    "customer": "Leading US private-label credit card issuer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won a strategic engagement with a leading US private-label credit card issuer to modernize and streamline merchant onboarding"
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Development partner for Duck Creek Claims integrations",
+    "customer": "Leading US medical professional liability insurer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured a new partnership with a leading US medical professional liability insurer to serve as its development partner for Duck Creek Claims integrations"
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Multi-year AI-led core application modernisation and cloud migration",
+    "customer": "Leading banking group in Europe",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Similarly, in Europe, we won a multiyear deal with AI-led transformation to modernize core applications, migrate to cloud and replace legacy platforms for a leading banking group."
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Strategic AI partner role, plus a renewed and expanded AI-first run-support engagement",
+    "customer": "Leading US financial services player",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We've been selected as a strategic AI partner for a leading financial services player in the U.S."
+   },
+   {
+    "date": "2026-07-28",
+    "what": "GenAI solutions across pharmacovigilance operations",
+    "customer": "One of the world's leading pharma and medtech companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we've secured a strategic engagement with one of the world's leading pharma and medtech companies to deploy Gen AI-powered solutions across their pharmacovigilance operations."
+   },
+   {
+    "date": "2026-01-28",
+    "what": "Conversational AI and agentic capabilities for an eGRC platform",
+    "customer": "Leading payments and card client",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "For instance, in BFSI, we won a strategic engagement with a leading payments and card client to build conversational AI and agentic capabilities for its eGRC platform."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-08",
+    "kind": "partnership",
+    "with": "OpenAI",
+    "what": "Named an OpenAI Select Partner",
+    "opens": "Working with OpenAI to help enterprises build, deploy and scale AI solutions",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Birlasoft has been named an OpenAI Select Partner."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "technology_tie_up",
+    "with": "AWS",
+    "what": "Earned the AWS AI Services Competency",
+    "opens": "Validated status for delivering GenAI and agentic AI on AWS at production scale; already credited with winning the logistics deal",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During Q2, the quarter that just went by, Birlasoft earned the AWS AI Services Competency status which recognizes our ability to deliver GenAI and Agentic AI solutions on the AWS platform at production scale."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "partnership",
+    "with": "PTC",
+    "what": "New strategic phase of an existing partnership in product lifecycle management",
+    "opens": "Intelligent product lifecycle transformation work, relevant to its manufacturing clients; details are not given in the filing",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Birlasoft and PTC Enter a New Strategic Phase to Accelerate Intelligent Product Lifecycle Transformation"
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "A large global professional services consulting firm (unnamed)",
+    "what": "Joint delivery of IT infrastructure and application separation in an M&A transaction",
+    "opens": "M&A separation and modernisation work in the US and APAC",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Partnering with a large global professional services consulting firm to deliver services in the US and APAC geos around large scale IT Infrastructure and application separation/modernization in a M&A transaction"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Clients demand that AI productivity gains be passed on, which pressures pricing on both new deals and renewals",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "But there is enormous amount of pricing pressure in terms of pricing only because a lot of the work that we are now delivering, we are delivering using AI tools."
+   },
+   {
+    "condition": "Client spending is shifting from traditional services to AI-oriented work",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Only the shift of the spending pool is moving from the more traditional side of the businesses to more AI-oriented work, and we are participating in that and winning our share of the business."
+   },
+   {
+    "condition": "Larger IT firms are now bidding for mid-sized deals",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So we are absolutely seeing larger players also bidding for midsized deals."
+   },
+   {
+    "condition": "Overall demand is flat, neither improving nor worsening",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "From a demand perspective, it is still steady. It's not getting worse, but it's not getting better either."
+   },
+   {
+    "condition": "US tariffs weighed on manufacturing and medical-device clients",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Our issue was more to do with the tariffs that the manufacturing companies and med device companies faced."
+   }
+  ],
+  "summary": "Birlasoft has no genuinely new business line, plant or market. What is new is how its existing IT services are built and sold: around its own agentic AI platforms (Cogito, LynX, Sigma), with about a third of its code now written by AI tools, and with new AI partnerships (OpenAI Select Partner, AWS AI Services Competency, a new phase with PTC). The company does not disclose revenue from AI services, so their size against ₹5,492 crore of trailing sales cannot be measured. All the recent wins are AI-led deals with existing kinds of clients, and none has a stated value. Deal signings were $285 million TCV in H1 FY27, up 15% year on year. Management says AI work is margin-accretive but is reinvesting the gain in sales, holding EBITDA near 15%. Because AI deals require clients' productivity savings to be committed upfront, management itself describes near-term revenue deflation. Growth outside the Americas, now 16.5% of revenue, is the most visible change in the numbers. Still unproven: whether AI-led deals will add net revenue rather than cannibalise existing work, at a time when demand is flat, larger rivals are bidding for mid-sized deals, and a new CEO was appointed in November 2026.",
+  "nothing_new_because": null
+ }
+}

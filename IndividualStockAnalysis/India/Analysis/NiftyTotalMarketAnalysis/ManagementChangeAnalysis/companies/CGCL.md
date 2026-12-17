@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## CGCL — Capri Global Capital Ltd.
 
@@ -8,24 +8,24 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer (‘CEO’) of the Company designated as a Key Managerial Personnel (KMP)** | Monu Ratra (resignation; last day 2026-01-31) | — not named | seat vacant — no successor named | 2026-01-19 |
+| **Chief Executive Officer (‘CEO’) of the Company designated as a Key Managerial Personnel (KMP) and forming part of the Senior Management** | Monu Ratra (resignation; last day 2026-01-31) | — not named | seat vacant — no successor named | 2026-01-19 |
 
 - **Why Monu Ratra is leaving, in the filing's words:** “He has resigned from the position of CEO of the Company pursuant to his desire to pursue an entrepreneurial path.”
 - In the documents: “His resignation as CEO (KMP) is effective from January 19, 2026 and his last working day will be at the close of business hours on January 31, 2026.” — [2026-01-19 Resignation](https://nsearchives.nseindia.com/corporate/CGCL_19012026160631_Intimation_ResignationofCEO.pdf) · [2025-10-09 Press Release](https://nsearchives.nseindia.in/corporate/CGCL_09102025180410_CL_Press_Release_CEOAppointment_Signed.pdf) · [2025-10-04 Appointment](https://nsearchives.nseindia.in/corporate/CGCL_04102025140416_Outcome_of_Board_Meeting_04Oct_25.pdf) · +1 more
 
-*All 10 filing(s) read for the seats:* [2026-01-19 Resignation](https://nsearchives.nseindia.com/corporate/CGCL_19012026160631_Intimation_ResignationofCEO.pdf) · [2025-12-17 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CGCL_17122025173038_Outcome_of_Board_Meeting_Dec17_2025.pdf) · [2025-12-17 Appointment](https://nsearchives.nseindia.com/corporate/CGCL_17122025175414_Outcome_of_Board_Meeting_Dec17_2025.pdf) · [2025-12-17 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CGCL_17122025180107_Outcome_of_Board_Meeting_Dec17_2025.pdf) · [2025-10-09 Press Release](https://nsearchives.nseindia.in/corporate/CGCL_09102025180410_CL_Press_Release_CEOAppointment_Signed.pdf) · [2025-10-04 Appointment](https://nsearchives.nseindia.in/corporate/CGCL_04102025140416_Outcome_of_Board_Meeting_04Oct_25.pdf) · +4 more
+*All 7 filing(s) read for the seats:* [2026-01-19 Resignation](https://nsearchives.nseindia.com/corporate/CGCL_19012026160631_Intimation_ResignationofCEO.pdf) · [2025-12-17 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/CGCL_17122025173038_Outcome_of_Board_Meeting_Dec17_2025.pdf) · [2025-12-17 Appointment](https://nsearchives.nseindia.com/corporate/CGCL_17122025175414_Outcome_of_Board_Meeting_Dec17_2025.pdf) · [2025-12-17 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CGCL_17122025180107_Outcome_of_Board_Meeting_Dec17_2025.pdf) · [2025-10-09 Press Release](https://nsearchives.nseindia.in/corporate/CGCL_09102025180410_CL_Press_Release_CEOAppointment_Signed.pdf) · [2025-10-04 Appointment](https://nsearchives.nseindia.in/corporate/CGCL_04102025140416_Outcome_of_Board_Meeting_04Oct_25.pdf) · +1 more
 
 ### 2. Financials — the last three years
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Revenue (₹ cr) | 2,313 | 3,248 | 4,731 |
-| Revenue growth (%) | 57.9 | 40.4 | 45.7 |
-| Financing profit (₹ cr) | 452 | 732 | 1,356 |
-| Financing profit margin (%) | 19.5 | 22.5 | 28.7 |
+| Revenue (₹ cr) | 2,313 | 3,249 | 4,734 |
+| Revenue growth (%) | 57.9 | 40.5 | 45.7 |
+| Financing profit (₹ cr) | 452 | 733 | 1,360 |
+| Financing profit margin (%) | 19.5 | 22.6 | 28.7 |
 | PAT (₹ cr) | 279 | 479 | 949 |
 | PAT growth (%) | 36.1 | 71.7 | 98.1 |
-| PAT margin (%) | 12.1 | 14.7 | 20.1 |
+| PAT margin (%) | 12.1 | 14.7 | 20.0 |
 | EPS (₹) | 3.4 | 5.8 | 9.9 |
 | Cash from operations (₹ cr) | -3,699 | -4,312 | -8,728 |
 | Free cash flow (₹ cr) | -3,757 | -4,361 | -8,786 |
@@ -33,11 +33,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CGCL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹179.65 on 2026-01-16 (the close before) → ₹232.64 on 2026-11-26: **+29.5%**; Nifty 500 +2.6% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Monu Ratra** — Chief Executive Officer (‘CEO’) of the Company designated as a Key Managerial Personnel (KMP), in the seat since FY2026 per the filing.
+**Monu Ratra** — Chief Executive Officer (‘CEO’) of the Company designated as a Key Managerial Personnel (KMP) and forming part of the Senior Management, in the seat since FY2026 per the filing.
 
 *No tenure record: the tenure is shorter than one full fiscal year on file.*
 

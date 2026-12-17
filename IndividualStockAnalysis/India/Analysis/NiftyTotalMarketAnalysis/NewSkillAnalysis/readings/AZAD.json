@@ -1,0 +1,584 @@
+{
+ "symbol": "AZAD",
+ "stamp": "371c26a98019cb3eac39268f0162b8a4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:50",
+ "usage": {
+  "input": 119607,
+  "output": 12102,
+  "seconds": 95
+ },
+ "cost_usd": 0.720468,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 685.0,
+   "sales_prev_ttm_cr": 530.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 191.0,
+   "sales_growth_latest_quarter": 0.3082191780821917,
+   "opm_pct": 38.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 399
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106860317",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743569",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635611",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540986",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106851345",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731995",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Bagging/Receiving of orders/contracts — Azad Engineering Limited has signed a Master Terms Agreement & Purchase Agreement with Pratt and Whitney Canada Corp., Canada, for development and manufacturing of aircraft engine components. This agreement establishes a framework for long-term collaboration aimed at strengthening Azad s manufacturing capabilities in the aerospace sector, in alignment with national strategic priorities.",
+    "doc_id": "106448925",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Cessation — Cessation of Mr Ful Kumar Gautam-CS & Compliance Officer as Company Secretary & Compliance Officer of the company w.e.f. November 28, 2025.",
+    "doc_id": "106457015",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Appointment — Appointment of Mr PRANEETH ABHISHEK GUNDA as Company Secretary & Compliance Officer of the company w.e.f. November 29, 2025.",
+    "doc_id": "106457455",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Outcome of Board Meeting — The Board of Directors at its meeting held on 29th November 2025 has approved the appointment of Mr. Praneeth Abhishek Gunda as Company Secretary and Compliance Officer of the Company",
+    "doc_id": "106457464",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Intimation regarding change in Constitution of the Statutory Auditor of the Company.",
+    "doc_id": "106505159",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — approval of Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2025 by the Board of Directors at its meeting held on February 13, 2026",
+    "doc_id": "106534670",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Azad Engineering Limited has submitted to the Exchange, the Unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106534709",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — receipt of communications dated 24th March 2026 wherein orders have been passed imposing penalty under CGST/SGST Act, 2017 and corresponding provisions of IGST Act, 2017",
+    "doc_id": "106568451",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Bagging/Receiving of orders/contracts — Azad Engineering Limited has informed the Exchange that AZAD Engineering Limited has been chosen as a Single Source Supplier Partner and signed a Long Term Contract & Price Agreement (LTCPA) for 8 years term with Mitsubishi Heavy Industries Limited, Japan (MHI) for supply of highly engineered & complex hot-section Nozzle Vanes Segments of gas turbine engines, marking a rare achievement for any Ind",
+    "doc_id": "106569746",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Press Release\"\".",
+    "doc_id": "106598063",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Bagging/Receiving of orders/contracts — signing of amendment agreement to the Strategic Supply Agreement executed with Nuovo Pignone S.r.l., an organisation part of Baker Hughes Company.",
+    "doc_id": "106598260",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106619167",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Azad Engineering Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106625129",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations 2015 - We wish to inform that Azad delivered its First Expendable Indigenous Turbo Jet Engine to DRDO (Defence Research and Development Organisation) and the Ministry of Defence, Government of India after Manufacturing and Assembly of Engine Components, this is in continuation of our earlier communication vide letter CS/CA-Q1(2024-25) t",
+    "doc_id": "106706534",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106731444",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Letter to Shareholders under Regulation 36(1)(b) of SEBI (LODR) Regulation 2015",
+    "doc_id": "106773742",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — General Update intimating inauguration of two Exclusive Lean Manufacturing Facilities for GE Vernova s Gas Power Business.",
+    "doc_id": "106797216",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (LODR) Regulation 2015",
+    "doc_id": "106802332",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106814407",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106851307",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106878067",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106878072",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Azad Engineering machines highly engineered, mission-critical precision parts. The main products are turbine airfoils (blades and vanes) for gas, steam and nuclear power turbines, along with aerospace, defence and oil & gas components. It sells mostly to global OEMs including Mitsubishi Heavy Industries, GE Vernova, Siemens Energy, Baker Hughes, Honeywell, Rolls-Royce and Arabelle. In H1 FY27 (standalone), Energy and Oil & Gas made up 81.1% of revenue and Aerospace & Defence 16.8%. Exports were 88% and domestic sales 12%. Trailing four-quarter sales were ₹685 crore, up from ₹530 crore a year earlier, with an operating margin around 38%.",
+  "new": [
+   {
+    "name": "Six customer-dedicated plants at Tunikibollaram",
+    "kind": "capacity",
+    "what": "Azad has built and commissioned six lean manufacturing facilities, each dedicated to one global OEM: Mitsubishi Heavy Industries, GE Vernova (three plants), Siemens Energy and Baker Hughes. Together they cover 44,800 sq m. The last two, for GE Vernova Gas Power, were inaugurated in September 2026. The lines are now in delta qualification, a customer re-validation of parts moved to a new site. Management says this capacity can more than double revenue.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First plant inaugurated March 2025; all six commissioned by September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 621.8,
+     "target": "annual revenue run rate of over INR1,300 crores by the end of FY28; revenue to ramp up from Q4 FY27 and all plants fully ramped up by Q2 FY28",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the portion of the ₹700 crore QIP used so far, as stated by the CFO. Total fixed assets including capital work in progress stand at ₹1,169 crore. In August 2026 management put each new plant at ₹150–180 crore of revenue at full utilisation, or about ₹1,200 crore for the new site.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management sizes the new site at about ₹1,200 crore at full use and targets a total run rate above ₹1,300 crore by end FY28. Against today's ₹685 crore of sales, the new plants would carry the majority of revenue.",
+    "earnings_effect": "This is currently an investment phase. In Q2 FY27 depreciation doubled to ₹21.8 crore, finance cost rose to ₹12.2 crore and employee costs rose to ₹50.3 crore, so standalone PAT fell 6.6%. Management says the cost base is now largely in place and rising revenue should lift profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our current installed capacity positions us to reach an annual revenue run rate of over INR1,300 crores by the end of FY28, more than double of our FY 2026 revenue."
+     },
+     {
+      "doc": "P1",
+      "quote": "All six lean facilities are now commissioned, including two inaugurated last month."
+     },
+     {
+      "doc": "T1",
+      "quote": "With the cost base largely in place, rising revenue should translate directly into better profitability."
+     }
+    ],
+    "watch": "The timing has slipped. In August management pointed to visible sales from Q3 FY27; it now says revenue ramps from Q4 FY27. Operating cash flow was still negative at ₹45.8 crore in H1."
+   },
+   {
+    "name": "Complete turbojet engine for DRDO/GTRE",
+    "kind": "business_line",
+    "what": "In July 2026 Azad manufactured, assembled and delivered India's first indigenous expendable turbojet engine (the ATGG) to DRDO's Gas Turbine Research Establishment. This moves the company from making components to making a complete propulsion system. Engine testing is ongoing and a second engine is about to be delivered. Management says it has been told to prepare for volume production.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First engine delivered 22 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value, order quantity or market size is disclosed; management calls it a national defence programme. Engine revenue is not included in the company's growth projections.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, price or order value. Management says the volume could be two, three or four digits.",
+    "earnings_effect": "Not stated. Management says it cannot cost the engine until it has produced several units in a row.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have successfully evolved from being a precision component manufacturers into a fully integrated propulsion system player."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are about to deliver the second engine as well."
+     },
+     {
+      "doc": "T4",
+      "quote": "So the engine development that we're doing and is not a part of our revenue projections if you're asking us."
+     }
+    ],
+    "watch": "In August management expected weapon trials within 4–6 weeks. By November testing was still ongoing and the CEO said he had very limited information, so the path to production orders remains unconfirmed."
+   },
+   {
+    "name": "Hot-section nozzle vane segments for Mitsubishi Heavy Industries",
+    "kind": "product",
+    "what": "Azad signed an 8-year long-term contract and price agreement (LTCPA) with MHI as the single-source supplier of hot-section (combustion) nozzle vane segments for gas turbines. This is a step up from the cold-section compressor airfoils it makes today. The parts will be made in MHI's dedicated facility. Work has started and the line is in qualification.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "LTCPA signed March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value is disclosed for the hot-section award.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value or volume. Management says the same facility model can serve other OEMs and aviation hot sections, but it does not quantify this.",
+    "earnings_effect": "Not stated. Management declined to give margins and pointed investors to the profitability of the global peers that make these parts.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "AZAD Engineering Limited has been chosen as a Single Source Supplier Partner and signed a Long Term Contract & Price Agreement (LTCPA) for 8 years term with Mitsubishi Heavy Industries Limited, Japan (MHI) for supply of highly engineered & complex hot-section Nozzle Vanes Segments of gas turbine engines"
+     },
+     {
+      "doc": "T1",
+      "quote": "To name a few, we have started working on hot section parts, nozzle vane segments for Mitsubishi Heavy Industries under our eight-year single-source contract."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the first point is to establish this, which is around 7 to 8 months away from now."
+     }
+    ],
+    "watch": "Management says the manufacturing process differs from Azad's current work and that only a few players worldwide have mastered it, so qualification and yields are unproven."
+   },
+   {
+    "name": "Aero-engine airfoils for Rolls-Royce, Pratt & Whitney Canada and Safran",
+    "kind": "product",
+    "what": "Azad is extending its power-turbine airfoil expertise into aircraft engines. It has deals with Rolls-Royce for civil aircraft engine parts, a Master Terms Agreement with Pratt & Whitney Canada, and contract progress with Safran. The first Rolls-Royce qualification batch is almost done. Production deliveries are expected from next fiscal year, with P&W and Safran following.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Rolls-Royce work began in 2024; P&W Canada agreement November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "by FY 2030-2031 energy contribution will be 55%-60%, and the rest will be taken by the A&D",
+     "market": "Aerospace & Defence TAM of INR 2,190 bn by CY29 (EY report, for five key players)"
+    },
+    "numbers_note": "The whole Aerospace & Defence segment had ₹60.4 crore of revenue in H1 FY27 (up 28.3%, 16.8% of revenue). No separate figure is given for aero-engine airfoils. In May 2026 the A&D order book was stated as over $200 million.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management targets A&D plus other segments at 40–45% of sales by FY2030–31, against about 17% now. It does not say how much of that comes from aero-engine airfoils.",
+    "earnings_effect": "Not stated. The capex is described as already done.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Aeroengine airfoils with Rolls-Royce and Pratt & Whitney and Safran, extending our airfoil expertise from power turbines into aircraft engines."
+     },
+     {
+      "doc": "T1",
+      "quote": "We don't have any revenue with Rolls-Royce."
+     }
+    ],
+    "watch": "The first Rolls-Royce qualification batch was promised 'within this quarter' in August and is still 'very soon' in November. Production revenue depends on clearing qualification."
+   },
+   {
+    "name": "Oil & gas components for Baker Hughes",
+    "kind": "business_line",
+    "what": "Oil & gas was a minor qualification-stage business, with under ₹10 crore of revenue in FY26. In April 2026 Azad opened a 7,600 sq m facility dedicated to Baker Hughes. It also amended the Nuovo Pignone supply agreement, which runs to CY2030, because annual demand had risen. Management expects this to become a growth lever from Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Baker Hughes facility inaugurated April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 850,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Oil & Gas should be able to breach that number [INR100 crores] over the next couple of years",
+     "market": "Oil & Gas TAM of INR 930 bn by CY29"
+    },
+    "numbers_note": "FY26 revenue was stated only as 'under about INR10 crores'. The order book is 'about $100 million plus', converted at ₹85 per US$ because no rate was given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's goal of more than ₹100 crore within a couple of years would be about 7–8% of the targeted run rate above ₹1,300 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It was under about INR10 crores between -- because we are largely doing qualification."
+     },
+     {
+      "doc": "T3",
+      "quote": "Oil & Gas should be able to breach that number over the next couple of years."
+     },
+     {
+      "doc": "F011",
+      "quote": "signing of amendment agreement to the Strategic Supply Agreement executed with Nuovo Pignone S.r.l., an organisation part of Baker Hughes Company."
+     }
+    ],
+    "watch": "Baker Hughes is the only customer in this segment, and the ramp depends on that one customer's delivery plans."
+   },
+   {
+    "name": "Domestic power-sector customers (BHEL indigenisation)",
+    "kind": "customer_class",
+    "what": "Azad has historically been about 93% export. Domestic sales are now growing quickly, helped by indigenisation work with BHEL. BHEL has approved Azad as a long-term source and awarded a two-year rate contract for gas turbine airfoils.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First BHEL rate contract May 2025; long-term source approval October 2026",
+    "numbers": {
+     "revenue_cr": 43,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 52.68,
+     "capex_cr": null,
+     "target": "we expect them [exports] to remain about 85% of our sales",
+     "market": null
+    },
+    "numbers_note": "Domestic revenue grew 'more than two and a half times'. The presentation shows standalone growth of 155.9%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Domestic is already 12% of H1 FY27 revenue. Management expects exports at about 85%, which implies domestic at about 15%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Domestic revenues grew more than two and a half times to INR43 crores, and is now 12% of our business, up from 6%, helped by our indigenization work with BHEL."
+     },
+     {
+      "doc": "T1",
+      "quote": "BHEL approved as a long-term source with a two-year rate contract worth about INR52.68 crores for their gas turbine airfoils."
+     }
+    ],
+    "watch": "The BHEL contract is a short two-year rate contract, so continued domestic growth depends on renewals."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-12",
+    "what": "Long-term source approval and two-year rate contract for gas turbine airfoils",
+    "customer": "BHEL",
+    "value_cr": 52.68,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "BHEL approved as a long-term source with a two-year rate contract worth about INR52.68 crores for their gas turbine airfoils."
+   },
+   {
+    "date": "2026-03-26",
+    "what": "8-year single-source LTCPA for hot-section nozzle vane segments",
+    "customer": "Mitsubishi Heavy Industries",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "AZAD Engineering Limited has been chosen as a Single Source Supplier Partner and signed a Long Term Contract & Price Agreement (LTCPA) for 8 years term with Mitsubishi Heavy Industries Limited, Japan (MHI) for supply of highly engineered & complex hot-section Nozzle Vanes Segments of gas turbine engines"
+   },
+   {
+    "date": "2026-04-23",
+    "what": "Amendment to the strategic supply agreement because of increased demand, running to CY2030",
+    "customer": "Nuovo Pignone (Baker Hughes)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "signing of amendment agreement to the Strategic Supply Agreement executed with Nuovo Pignone S.r.l., an organisation part of Baker Hughes Company."
+   },
+   {
+    "date": "2025-11-18",
+    "what": "Master Terms Agreement and Purchase Agreement for aircraft engine components",
+    "customer": "Pratt and Whitney Canada",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "Azad Engineering Limited has signed a Master Terms Agreement & Purchase Agreement with Pratt and Whitney Canada Corp., Canada, for development and manufacturing of aircraft engine components."
+   }
+  ],
+  "order_book": {
+   "value_cr": 6500,
+   "as_of": "2026-11-07",
+   "doc": "T1",
+   "quote": "Our current order book is close to over INR6,500 crores."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Baker Hughes",
+    "what": "MoU to set up a facility in Saudi Arabia to make precision components and assemblies",
+    "opens": "A first overseas manufacturing location, co-located with an OEM. Timelines have been shifted and it is not a current priority.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "MoU signed for expansion into Saudi Arabia"
+   },
+   {
+    "date": "2025-11-18",
+    "kind": "partnership",
+    "with": "Pratt and Whitney Canada",
+    "what": "Framework agreement for development and manufacturing of aircraft engine components",
+    "opens": "Entry into aero-engine parts supply for a new aerospace OEM",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "This agreement establishes a framework for long-term collaboration aimed at strengthening Azad s manufacturing capabilities in the aerospace sector, in alignment with national strategic priorities."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Power demand, including from data centres, is driving strong gas turbine orders at Azad's OEM customers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "there's a lot of pressure for them in delivery because data centers have presented this opportunity and this entire industry has changed structurally, right?"
+   },
+   {
+    "condition": "Precision rotating parts are a tight bottleneck in the supply chain while engine makers raise output",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In our segment, engine makers continues to raise output, and precision rotating parts remain one of the tightest links in the supply chains."
+   },
+   {
+    "condition": "India's defence self-reliance push in engines is moving from intent to programmes",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In defence, India's push for self-reliance in engines is moving from intent to programs, and our capability in complete defence assemblies is opening long-cycle domestic and international opportunities."
+   },
+   {
+    "condition": "Rupee depreciation lifts export revenue, partly offset by imported inputs",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "But you're right to mention that rupee depreciation could probably help us to an extent of 5%, 6%."
+   }
+  ],
+  "summary": "Azad is mid-way through its biggest change since listing. It has commissioned six customer-dedicated plants for MHI, GE Vernova, Siemens Energy and Baker Hughes, which management says can take the annual revenue run rate above ₹1,300 crore by end FY28, roughly double today's ₹685 crore. This is mostly more of its existing airfoil business, but it is large: revenue is expected to ramp from Q4 FY27, while the costs are already hitting profit, with Q2 standalone PAT down 6.6% on doubled depreciation and higher interest and staff costs. Genuinely new are four lines. The first is the complete turbojet engine delivered to DRDO in July 2026, which moves Azad from components to propulsion systems. The second is MHI hot-section nozzle vanes under an 8-year single-source contract. The third is aero-engine airfoils for Rolls-Royce, Pratt & Whitney and Safran. The fourth is a dedicated Baker Hughes oil & gas plant, aimed at more than ₹100 crore within a couple of years. Domestic sales via BHEL have also jumped to 12% of revenue. None of the new lines yet has disclosed revenue or margins, and the engine and hot-section opportunities cannot be sized from the documents. Several timelines have slipped since the August call: weapon trials of the engine, the first Rolls-Royce qualification batch, and the capacity revenue ramp, which moved from Q3 to Q4 FY27.",
+  "nothing_new_because": null
+ }
+}

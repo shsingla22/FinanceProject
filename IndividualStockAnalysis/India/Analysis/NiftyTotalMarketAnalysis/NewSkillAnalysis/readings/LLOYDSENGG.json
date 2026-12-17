@@ -1,0 +1,1216 @@
+{
+ "symbol": "LLOYDSENGG",
+ "stamp": "9411cdce0a317bc615407bb919a520d7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:44:35",
+ "usage": {
+  "input": 113708,
+  "output": 23897,
+  "seconds": 184
+ },
+ "cost_usd": 0.932772,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1352.0,
+   "sales_prev_ttm_cr": 826.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 362.0,
+   "sales_growth_latest_quarter": 0.48360655737704916,
+   "opm_pct": 13.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 472
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Agreements — Agreements",
+    "doc_id": "106450880",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Agreements — Agreements",
+    "doc_id": "106461019",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Clarification about Volume Movement",
+    "doc_id": "106463126",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Incorporation of subsidiary Company",
+    "doc_id": "106466444",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'General Updates' about Incorporation of Lloyds Advance Defence Systems Limited.",
+    "doc_id": "106466965",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Outcome of Board Meeting — Board meeting held on December 26, 2025.",
+    "doc_id": "106478128",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106478141",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — ' LLOYDS ENGINEERING WORKS LIMITED has informed the Exchange regarding ''. Employee Stock Option Plan'.",
+    "doc_id": "106478148",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Disclosure of material issue — LLOYDS ENGINEERING WORKS LIMITED has informed regarding Disclosure of material issue",
+    "doc_id": "106478156",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Board meeting held on December 29, 2025.",
+    "doc_id": "106481631",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 29, 2025.",
+    "doc_id": "106481635",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'General Announcement'.",
+    "doc_id": "106481676",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'General Announcement'.",
+    "doc_id": "106481704",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106493799",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — ''General Announcements\"",
+    "doc_id": "106496023",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Intimation For Rights Issue Committee - For First And Final Call ofRights Issue Of Shares'.",
+    "doc_id": "106498297",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Notice for payment of First and Final call on partly paid equity shares issued and allotted on Rights basis, pursuant to Letter of Offer dated April 19, 2025 ( First and Final Call Notice )'.",
+    "doc_id": "106514020",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106520290",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Termination of Agreement entered with Monitoring Agency'.",
+    "doc_id": "106520301",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — LLOYDS ENGINEERING WORKS LIMITED has submitted to the Exchange, the Financial Results for the period ended December 31, 2025.",
+    "doc_id": "106520308",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Investors Presentation for the quarter and nine months ended 31 December 2025'.",
+    "doc_id": "106520312",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Allotment of Employee Stock Options under Lloyds Steels Industries Limited Employee Stock Option Plan 2021'.",
+    "doc_id": "106520352",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106520359",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Announcement under Regulation 30 of SEBI (LODR) Regulations 2015'.",
+    "doc_id": "106527062",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106528657",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Rights Issue Committee Meeting'.",
+    "doc_id": "106537960",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106546158",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Cut-off date and Remote e-voting details",
+    "doc_id": "106548707",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548879",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549528",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572185",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576083",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — LLOYDS ENGINEERING WORKS LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609485",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609498",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Investors Presentation' for March 2026.",
+    "doc_id": "106609500",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — ''. 214,368 Allotment of Equity shares via ESOP",
+    "doc_id": "106609669",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Intimation of Approval received from Competition Commission of India ( CCI ) for Application seeking approval for Scheme of Merger",
+    "doc_id": "106620460",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Amalgamation/Merger — Intimation for Non-Objection Certificate received from BSE Limited and National Stock Exchange of India Limited for ''Scheme'' of Merger approved by Board of Directors in its meeting held on December 29, 2025",
+    "doc_id": "106629339",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 18, 2026.",
+    "doc_id": "106666696",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'General Announcement'.",
+    "doc_id": "106666701",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Preferential Issue of shares'.",
+    "doc_id": "106666707",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Preferential Issue of shares'.",
+    "doc_id": "106666708",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Disclosure of material issue — LLOYDS ENGINEERING WORKS LIMITED has informed regarding Disclosure of material issue- Acquisition of shares",
+    "doc_id": "106666714",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106666719",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Updates on Acquisition'.",
+    "doc_id": "106680342",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Grant of ESOP'.",
+    "doc_id": "106683822",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698948",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Agreements — LLOYDS ENGINEERING WORKS LIMITED has informed the Exchange that one of our subsidiaries i.e. Lloyds Advance Defence Systems Limited has entered into agreement with Flyfocus where listed entity is not a party to the said agreement",
+    "doc_id": "106713134",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Annual Report for Financial Year 2026",
+    "doc_id": "106717782",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Book closure dates for the 32nd Annual General Meeting of the Company",
+    "doc_id": "106717874",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — LLOYDS ENGINEERING WORKS LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728774",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106728787",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106728794",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106728823",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Investors Presentation for the quarter ended June 30, 2026",
+    "doc_id": "106728845",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — the variation in the object of the Rights Issue of shares as disclosed in the Letter of Offer dated April 19, 2025.",
+    "doc_id": "106728922",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Agreements — Agreement entered with Tata Capital Limited",
+    "doc_id": "106743363",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Agreements — LLOYDS ENGINEERING WORKS LIMITED has informed the Exchange that one of our material subsidiary i.e. Lloyds Advance Defence Systems Limited has entered into agreement with M/s Alpar Ingegneria S.R.L., Italy.",
+    "doc_id": "106747115",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Allotment of Equity shares through Preferential Issue",
+    "doc_id": "106747470",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the Acquisition of Shares through Preferential Issue",
+    "doc_id": "106747522",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the Investment in Steel Infra Solutions Company Limited.",
+    "doc_id": "106747527",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Cessation — Cessation of Mrs Bela Rajan as Non- Executive Independent Director of the company from the closure of business hours of August 31, 2026.",
+    "doc_id": "106762266",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on 02nd November 2026",
+    "doc_id": "106840729",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Financial Results for the Quarter and Half year ended September 30, 2026",
+    "doc_id": "106840738",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Disclosure of material issue — LLOYDS ENGINEERING WORKS LIMITED has informed regarding update on acquisition of shares",
+    "doc_id": "106840742",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Allotment of ESOP",
+    "doc_id": "106840746",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Investors Presentation for the quarter ended September 30, 2026",
+    "doc_id": "106840760",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lloyds Engineering Works designs, builds and installs heavy engineering equipment. Its products include process equipment such as pressure vessels, heat exchangers, columns and reactors for refineries and petrochemical plants; equipment for steel, pellet and beneficiation plants; boilers, waste heat recovery boilers and captive power plants; steering gear and fin stabilizer systems for Navy and Coast Guard vessels; and marine loading arms. Through the acquired Techno Industries it also sells elevators, escalators and LT/HT motors. In FY 2025-26 consolidated revenue was ₹1,301.14 crore: the parent LEWL contributed ₹971.97 crore (75%), Techno Industries ₹179.85 crore (14%) and Metalfab ₹149.32 crore (11%). Steel was the largest end-market. Revenue for the last four quarters to September 2026 was ₹1,352 crore, against ₹826 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "EPC and infrastructure business via merger with Lloyds Infrastructure & Construction (LICL)",
+    "kind": "acquisition",
+    "what": "The board approved a scheme in December 2025 to merge the associate LICL, together with subsidiaries Metalfab and Techno Industries, into the company. LICL brings EPC execution, engineering consultancy and infrastructure construction, which LEWL did not do itself. On the pro forma basis, FY 2025-26 revenue would have been ₹3,253 crore against ₹1,052 crore standalone, and the EPC/Infrastructure segment alone would have been ₹1,901.88 crore. The Competition Commission of India has approved the scheme and both exchanges have issued no-objection letters, but the merger is not yet legally effective.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved the draft scheme on 29 December 2025. Appointed date is 1 April 2025. CCI approval came in May 2026 and exchange no-objection letters on 18–19 May 2026.",
+    "numbers": {
+     "revenue_cr": 1901.88,
+     "revenue_period": "FY 2025-26, pro forma EPC/Infrastructure segment",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The merger, subject to statutory and regulatory approvals, is expected to be completed in FY 2026-27.",
+     "market": "India EPC management market estimated at USD 75.04 Billions in 2026, expected to reach USD 111.9 Billions by 2031"
+    },
+    "numbers_note": "All revenue figures are pro forma, prepared as if the merger had been effective from 1 April 2025, and are unaudited. The documents state that EPC/Infrastructure is 68.29% of the ₹8,335.15 crore pro forma order book, which works out to about ₹5,692 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Pro forma EPC/Infrastructure revenue of ₹1,901.88 crore is larger than the company's entire trailing sales of ₹1,352 crore. It also makes up 68.29% of the ₹8,335.15 crore pro forma order book. Once merged, it would be the largest part of sales.",
+    "earnings_effect": "It lowers margins. Pro forma EBITDA margin is 15.06% against 17.27% standalone, and the company attributes the moderation to EPC and execution-intensive projects. Pro forma PAT is ₹330.73 crore against ₹118.27 crore standalone.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "LEWL possessed strong manufacturing, fabrication and process equipment capabilities, while LICL specialised in engineering and designing consultancy, EPC execution and infrastructure development."
+     },
+     {
+      "doc": "R1",
+      "quote": "The moderation in EBITDA margin was influenced by the increasing contribution of EPC and execution-intensive projects within the broader group portfolio."
+     },
+     {
+      "doc": "F037",
+      "quote": "the Competition Commission of India has approved the proposed Scheme of Merger by Absorption of Lloyds Infrastructure & Construction Limited"
+     }
+    ],
+    "watch": "The merger still needs the remaining statutory approvals. The company has also given a ₹130 crore corporate guarantee for LICL's borrowings, and the merger will dilute existing shareholders."
+   },
+   {
+    "name": "Electrical engineering: elevators, escalators and motors (Techno Industries)",
+    "kind": "acquisition",
+    "what": "Through Techno Industries, now 100% owned, the company sells elevators, escalators, LT and HT motors and annual maintenance contracts. It has obtained RDSO approval for elevators, which allows it to bid for Indian Railways projects, and has won its first Pune Metro order. It plans a larger elevator and escalator plant and a dedicated HT motor facility.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Share purchase agreement signed 30 July 2024. The remaining 12% was bought in December 2025.",
+    "numbers": {
+     "revenue_cr": 179.85,
+     "revenue_period": "FY 2025-26 (consolidated contribution)",
+     "share_of_sales_pct": 14,
+     "growth_pct": null,
+     "order_book_cr": 115,
+     "order_value_cr": 160,
+     "capex_cr": null,
+     "target": "annual revenues exceeding Rs. 500 Crores over the next three to five years",
+     "market": null
+    },
+    "numbers_note": "The segment table shows electrical engineering revenue of ₹89.96 crore in FY25 and ₹179.85 crore in FY26. A separate page of the report gives Techno's revenue as ₹187 crore in FY26 against ₹157 crore in FY25, so the documents are inconsistent on growth. The opening order book is stated as 115+ and bookings as 160+.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Revenue of ₹179.85 crore is already 14% of FY26 consolidated sales. The stated aspiration of more than ₹500 crore would equal about 37% of trailing sales of ₹1,352 crore. Against the larger merged base (₹3,253 crore pro forma), it would be roughly 15%.",
+    "earnings_effect": "Not stated. The documents note pricing pressure and competition from unorganised players.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the electrical engineering business has established a medium-term aspiration of generating annual revenues exceeding Rs. 500 Crores over the next three to five years."
+     },
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, the Company secured an RDSO approval for elevators, enabling our participation in Indian Railways projects."
+     },
+     {
+      "doc": "R1",
+      "quote": "Despite pricing pressures and competition from unorganised players, the focus remained on improving customer retention"
+     }
+    ],
+    "watch": "The ₹500 crore target is an aspiration that needs revenue to roughly treble. The documents disagree on whether the business doubled or grew only about 19% last year."
+   },
+   {
+    "name": "Metalfab Hightech heavy fabrication capacity",
+    "kind": "capacity",
+    "what": "The company bought a 76% stake in Metalfab Hightech. This added a heavy fabrication facility, production space and 16 acres of industrial land, which it uses for larger steel, power and railway work. Metalfab contributed ₹149.32 crore of revenue in FY26 and is also part of the proposed merger.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": 149.32,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 11,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Metalfab already contributes 11% of FY26 consolidated revenue (₹149.32 crore of ₹1,301.14 crore).",
+    "earnings_effect": "Not stated for Metalfab. The power business aims to improve margins through deeper in-house manufacturing integration.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The acquisition of Metalfab Hightech added production space and 16 acres of industrial land."
+     },
+     {
+      "doc": "R1",
+      "quote": "Acquisition of a 76% stake in Metalfab Hightech Private Limited"
+     }
+    ],
+    "watch": "The documents give no separate margin or growth figures for Metalfab."
+   },
+   {
+    "name": "Aerospace, drones, radar and underwater defence systems (Lloyds Advance Defence Systems)",
+    "kind": "business_line",
+    "what": "The company set up Lloyds Advance Defence Systems in December 2025. It has signed tie-ups with FlyFocus (Poland) for drones, Virtualabs (Italy) for radar, Kliver Polska for torpedo test stands and tow reels, and Alpar (Italy). With Zoid, FlyFocus and Virtualabs it is developing the Reusable Offboard Missile Decoy (ROMD) for the Indian Navy, which completed its critical design phase in FY26. This moves the company beyond naval mechanical systems into aerospace and electronics.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated 11 December 2025. Tie-ups signed between November 2025 and August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "sales visibility of approximately Rs. 6,000 Crores over the next three financial years, with projected order inflows estimated at around Rs. 2,000 Crores",
+     "market": "Rs. 7.85 Lakh Crores FY 2026-27 defence outlay; nearly Rs. 1.39 Lakh Crores reserved for domestic procurement"
+    },
+    "numbers_note": "The ₹6,000 crore figure is management's 'sales visibility', not orders received. The company's stake in the subsidiary was diluted to 85% in June 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Projected order inflows of about ₹2,000 crore over three years average roughly ₹667 crore a year, which is half of trailing sales. However, no revenue or firm order book is stated for this division, so only partial conversion within three years is assumed.",
+    "earnings_effect": "Not stated. The business is in an investment phase, with research, development, design and testing work under way.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Division maintained a sales visibility of approximately Rs. 6,000 Crores over the next three financial years, with projected order inflows estimated at around Rs. 2,000 Crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "The project completed the critical design phase during FY 2025-26."
+     },
+     {
+      "doc": "F045",
+      "quote": "the holding company's stake has been diluted by 15%, changing the status of LADSL from a wholly-owned subsidiary to a subsidiary with an 85% stake."
+     }
+    ],
+    "watch": "Defence qualification cycles are long, and the ₹6,000 crore 'visibility' has not yet been backed by stated orders."
+   },
+   {
+    "name": "Naval systems localisation with Fincantieri",
+    "kind": "partnership",
+    "what": "The company has long supplied steering gear and fin stabilizer systems for Indian Navy ships. It is now executing programmes for 11 Navy NGOPVs, six Next Generation Missile Vessels and six Coast Guard NGOPVs. Through Fincantieri it is adding the localisation of thrusters, controllable pitch propellers and shafting systems. Defence/naval revenue grew from ₹13.93 crore in FY25 to ₹51.88 crore in FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Steering gear supply dates back years. The Fincantieri localisation scope is from FY 2025-26.",
+    "numbers": {
+     "revenue_cr": 51.88,
+     "revenue_period": "FY 2025-26 (pro forma, Defence/Naval/Marine)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 144,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "two-year sales pipeline visibility of approximately Rs. 1,900 Crores, with order inflows estimated at approximately Rs. 300 Crores",
+     "market": null
+    },
+    "numbers_note": "The ₹144 crore order book is as of the close of FY 2025-26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹144 crore order book plus about ₹300 crore of expected inflows over two years implies roughly ₹150–220 crore of yearly sales. That is about 10–16% of trailing ₹1,352 crore, but under 7% of the merged pro forma base.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The naval systems division maintained a two-year sales pipeline visibility of approximately Rs. 1,900 Crores, with order inflows estimated at approximately Rs. 300 Crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "The order book of this business was around Rs. 144 Crores at the close of FY 2025-26."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company collaborated with Fincantieri S.p.A. for localisation of advanced naval systems and equipment in India, including Steering Gear Systems, Fin Stabilizer Systems, Thrusters, Controllable Pitch Propellers (CPP) and Shafting Systems."
+     }
+    ],
+    "watch": "Revenue is still small, and vendor registration with the Navy for the new systems is still in progress."
+   },
+   {
+    "name": "Eco-pickling (acid-less EPS Gen 4) with The Material Works, USA",
+    "kind": "technology",
+    "what": "Under a purchase agreement with The Material Works (USA), the company supplies a patented acid-less steel pickling technology. It operationalised India's first EPS Generation 4.0 line in FY26. It reports more than ₹50 crore of secured orders and enquiries from Poland, France, Kenya and Brazil.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Small revenue in FY25 (₹1.40 crore). TMW purchase agreement signed 10 January 2026.",
+    "numbers": {
+     "revenue_cr": 24.72,
+     "revenue_period": "FY 2025-26 (pro forma, Eco pickling)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 50,
+     "capex_cr": null,
+     "target": null,
+     "market": "Aligned to India’s 300 MTPA steel capacity push"
+    },
+    "numbers_note": "Eco pickling is stated as 0.28% of the pro forma order book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Secured orders of ₹50 crore or more are about 3.7% of trailing sales of ₹1,352 crore. FY26 revenue was ₹24.72 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company successfully operationalised India’s first EPS Generation 4.0 acidless pickling line project during the year."
+     },
+     {
+      "doc": "R1",
+      "quote": "Rs. 50 Crores+ in secured orders"
+     },
+     {
+      "doc": "F014",
+      "quote": "Using their Patented technology, the TMW developed an acid-less pickling process"
+     }
+    ],
+    "watch": "Eco pickling is only 0.28% of the order book, so wider adoption by Indian cold-rolling mills is not yet proven."
+   },
+   {
+    "name": "Localised beneficiation equipment and Bhilai workshop",
+    "kind": "capacity",
+    "what": "The company now manufactures large equipment that was traditionally imported from Europe, including vertical tower mills, flotation tanks, and drive and tipping stations for pellet plants. It does this partly at the Bhilai workshop acquired from Bhilai Engineering Corporation, which ran at full utilisation in FY26. It plans to double monthly manufacturing capacity in FY 2026-27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "double monthly manufacturing capacity",
+     "market": null
+    },
+    "numbers_note": "Revenue is not given separately. Steel as a whole was ₹670.70 crore of pro forma FY26 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no separate revenue or order figure for beneficiation equipment.",
+    "earnings_effect": "Not stated for the company. Customers are said to save nearly 40% against imported equipment.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, the Company manufactured one of the world’s largest Vertical Tower Mills and specialised flotation tanks for iron ore beneficiation applications"
+     },
+     {
+      "doc": "R1",
+      "quote": "Given strong order momentum and full utilisation levels, the Company planned further investments during FY 2026-27 to double monthly manufacturing capacity"
+     }
+    ],
+    "watch": "Because the business is not sized in the documents, its contribution cannot be checked."
+   },
+   {
+    "name": "Large CFBC and high-pressure boilers",
+    "kind": "technology",
+    "what": "The company won an order for two 550 TPH CFBC boilers, its entry into large-scale CFBC systems. It also designed a 76 TPH boiler running at 110 kg/cm² and 540°C, its first at that pressure and temperature. The boiler and DRI-linked power segment has an order book of ₹599.40 crore.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 599.4,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Position for larger EPC contracts in the 50-100 MW captive power range",
+     "market": null
+    },
+    "numbers_note": "The ₹599.40 crore order book covers the whole power segment, not only CFBC. Pro forma power revenue fell from ₹170.41 crore in FY25 to ₹75.74 crore in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given for the CFBC order itself. The ₹599.40 crore power order book is about 44% of trailing sales, but it is not split out.",
+    "earnings_effect": "The company aims to improve margins through deeper in-house manufacturing integration. No other effect is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "TPH CFBC boilers, representing a major capacity milestone and strategic entry into large-scale CFBC systems"
+     },
+     {
+      "doc": "R1",
+      "quote": "This marked LEWL’s entry into higher-pressure and higher-temperature boiler systems"
+     }
+    ],
+    "watch": "The 550 TPH CFBC boilers still have to be commissioned to give the company operating references."
+   },
+   {
+    "name": "Steel Infra Solutions Company Limited (SISCOL) acquisition",
+    "kind": "acquisition",
+    "what": "In August 2026 the company bought 51.13% of SISCOL for ₹626.40 crore, paid partly in cash and partly by issuing ₹499 crore of its own shares. Lloyds Enterprises and Streamland Estate bought further stakes alongside it. The company borrowed ₹200 crore from Tata Capital for the deal and proposed a further ₹100 crore investment in November 2026. The documents provided do not describe what SISCOL makes or its revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement signed 18 June 2026; acquisition completed 17 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 626.4,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹626.40 crore figure is the acquisition consideration, not capital expenditure. A further ₹100 crore subscription is proposed (F065). The 'adjacent' classification rests only on the company's name, because the documents give no business description.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, profit or order figures for SISCOL.",
+    "earnings_effect": "Not stated. It is funded with ₹200 crore of new debt and the issue of 7.00 crore new shares.",
+    "evidence": [
+     {
+      "doc": "F060",
+      "quote": "2,08,79,871 equity shares (constituting 51.13% of the total outstanding equity share capital of the Target Company) acquired by the Company, partly through cash and partly through share swap"
+     },
+     {
+      "doc": "F057",
+      "quote": "for availing financial assistance amounting to Rs. 200 Crore (Rupees Two Hundred Crore) towards the proposed acquisition of equity shares of Steel Infra Solutions Company Limited"
+     }
+    ],
+    "watch": "This is a large related-party-style deal alongside the promoter's holding company, at an undisclosed valuation basis, and it adds debt to a company previously described as near debt-free."
+   },
+   {
+    "name": "Export markets for process equipment",
+    "kind": "geography",
+    "what": "The company received pressure vessel orders for Iraq (through Novargi) and Saudi Aramco (through Dynamic Oil Tools). It has started vendor registration with ADNOC, Saudi Aramco and Qatar Energy, and has active requests for quotation from Iraq, Algeria and Qatar.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for export orders or revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Formal qualification processes with ADNOC, Saudi Aramco and Qatar Energy, alongside active RFQs from Iraq, Algeria and Qatar, enhanced the Company’s positioning for future export opportunities."
+     }
+    ],
+    "watch": "Vendor qualification with Gulf oil majors is slow and may not convert into orders."
+   },
+   {
+    "name": "CEMI digital process optimisation",
+    "kind": "product",
+    "what": "Through a tie-up with CEMI, the company plans to offer advanced process control, dynamic simulation and industrial vision systems to process industries on a software-subscription model.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "FY 2025-26 report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures.",
+    "earnings_effect": "The company describes it as a source of new high-margin, recurring SaaS-based revenue.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "New high-margin, recurring SaaS-based revenue streams"
+     },
+     {
+      "doc": "R1",
+      "quote": "First-mover entry into India’s underpenetrated process optimisation space"
+     }
+    ],
+    "watch": "No orders or revenue are reported yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Order bookings across the electrical engineering and elevator businesses (Techno Industries) in FY26",
+    "customer": null,
+    "value_cr": 160,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Rs. Crores, order bookings secured across electrical engineering and the elevator businesses"
+   },
+   {
+    "date": null,
+    "what": "Orders under the naval systems tie-ups (Kliver Polska and Fincantieri)",
+    "customer": null,
+    "value_cr": 127,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Orders: Rs. 127 Crores+"
+   },
+   {
+    "date": null,
+    "what": "Secured orders for EPS Gen 4 eco-pickling lines under the TMW tie-up",
+    "customer": null,
+    "value_cr": 50,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Rs. 50 Crores+ in secured orders"
+   },
+   {
+    "date": null,
+    "what": "Two 550 TPH CFBC boilers, the company's entry into large-scale CFBC",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "TPH CFBC boilers, representing a major capacity milestone and strategic entry into large-scale CFBC systems"
+   },
+   {
+    "date": null,
+    "what": "Eight 1,000 TPD DRI kilns and associated coolers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "New orders were received for one of the world’s largest 8x1000 TPD DRI kilns and associated coolers during the year."
+   },
+   {
+    "date": null,
+    "what": "50 MW captive power plant with full balance of plant",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "MW captive power plant consisting of 4 WHRB and 1 AFBC"
+   },
+   {
+    "date": null,
+    "what": "Pressure vessels, columns and heat exchangers for refinery projects, including BPCL Bina",
+    "customer": "Reliance Industries, Nayara Energy, L&T Hydrocarbons, Technip Energies, EIL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "FY 2025-26 was characterised by major order receipts from marquee clients including Reliance Industries, Nayara Energy, L&T Hydrocarbons, Technip Energies and Engineers India Limited (EIL)"
+   },
+   {
+    "date": null,
+    "what": "First metro order (elevators/escalators)",
+    "customer": "Pune Metro",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "The Company also entered the metro infrastructure segment through its first Pune Metro order, creating opportunities to participate in future metro rail and rapid transit projects across India."
+   },
+   {
+    "date": null,
+    "what": "Export pressure vessels for the Buzurgan pipeline project, Iraq",
+    "customer": "Novargi Engineering Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Novargi Engineering Limited, Buzurgan Pipeline Project, Iraq, Pressure Vessels"
+   },
+   {
+    "date": null,
+    "what": "Marine loading arm orders under the TB Global Technologies tie-up",
+    "customer": null,
+    "value_cr": 7.9,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Rs. 7.9 Crores+ in secured orders"
+   }
+  ],
+  "order_book": {
+   "value_cr": 8335.15,
+   "as_of": "2026-03-31 (pro forma, including LICL; the standalone order book is shown as ₹2,351.90 crore)",
+   "doc": "R1",
+   "quote": "The Company entered FY 2026-27 with a proforma order book of Rs. 8,335.1 5 Crores, providing strong multi-year revenue visibility"
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-29",
+    "kind": "acquisition",
+    "with": "Lloyds Infrastructure & Construction, Metalfab Hightech, Techno Industries",
+    "what": "Scheme of merger by absorption into the company",
+    "opens": "EPC and infrastructure execution, and a combined pro forma revenue of ₹3,253 crore",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has accorded its approval to the draft of Scheme of Merger by Absorption of Lloyds Infrastructure & Construction Limited and Metalfab Hightech Private Limited and Techno Industries Private Limited with Lloyds Engineering Works Limited"
+   },
+   {
+    "date": "2026-08-17",
+    "kind": "acquisition",
+    "with": "Steel Infra Solutions Company Limited",
+    "what": "51.13% stake bought for cash and a share swap",
+    "opens": "Not described in the documents",
+    "value_cr": 626.4,
+    "doc": "F060",
+    "quote": "2,08,79,871 equity shares (constituting 51.13% of the total outstanding equity share capital of the Target Company) acquired by the Company, partly through cash and partly through share swap"
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "acquisition",
+    "with": "Techno Industries Private Limited",
+    "what": "Purchase of the remaining 12%, making it a wholly owned subsidiary",
+    "opens": "Full ownership of the elevator, escalator and motor business",
+    "value_cr": 22.7,
+    "doc": "F007",
+    "quote": "acquisition of remaining 12% stake in Techno Industries Private Limited (“TIPL”) i.e. 14,99,999 Equity Shares at a Face Value of Rs. 10 /- each for a consideration of Rs. 22.70 Crore"
+   },
+   {
+    "date": "2026-01-10",
+    "kind": "technology_tie_up",
+    "with": "The Material Works Limited, USA",
+    "what": "Purchase agreement for patented acid-less pickling technology",
+    "opens": "Eco-pickling lines for steel cold-rolling mills",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Using their Patented technology, the TMW developed an acid-less pickling process"
+   },
+   {
+    "date": "2025-11-20",
+    "kind": "technology_tie_up",
+    "with": "Kliver Polska Sp. z o.o., Poland",
+    "what": "Two contract agreements",
+    "opens": "Torpedo tilt test stands, tow reels and naval systems",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "the Company has entered into two Contract Agreements with Kliver Polska Sp.zo.o., Poland, as on today i.e. November 20, 2025."
+   },
+   {
+    "date": "2025-12-04",
+    "kind": "technology_tie_up",
+    "with": "Virtualabs S.r.l., Italy",
+    "what": "Agreement for radar technology development",
+    "opens": "Radar and surveillance systems for defence and civil use",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "the Company has entered into Agreement with Virtualabs S.r.l., Italy as on today i.e. December 04, 2025."
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "technology_tie_up",
+    "with": "FlyFocus Sp. z o.o., Poland",
+    "what": "Agreement signed by subsidiary Lloyds Advance Defence Systems",
+    "opens": "FPV and surveillance (SIGINT) drones, including Indian manufacturing",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "one of our subsidiaries, Lloyds Advance Defence Systems Limited (LADS), has entered into an agreement with Flyfocus SP. Z.O.O, Poland, today."
+   },
+   {
+    "date": "2026-08-17",
+    "kind": "technology_tie_up",
+    "with": "Alpar Ingegneria S.R.L., Italy",
+    "what": "Agreement signed by subsidiary Lloyds Advance Defence Systems",
+    "opens": "Further defence systems capability",
+    "value_cr": null,
+    "doc": "F058",
+    "quote": "our material subsidiary, Lloyds Advance Defence Systems Limited (LADS), has entered into an agreement with M/s Alpar Ingegneria S.R.L., Italy, today."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Fincantieri S.p.A., Italy",
+    "what": "Localisation of naval systems in India",
+    "opens": "Thrusters, controllable pitch propellers and shafting systems",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company collaborated with Fincantieri S.p.A. for localisation of advanced naval systems and equipment in India, including Steering Gear Systems, Fin Stabilizer Systems, Thrusters, Controllable Pitch Propellers (CPP) and Shafting Systems."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "mou",
+    "with": "Windsor Machines Limited",
+    "what": "MoU to buy industrial land and factory buildings at GIDC Vatva, Ahmedabad",
+    "opens": "Additional manufacturing premises",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "has entered into Memorandum of Understanding (“MOU”) with Windsor Machines Limited today."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Defence budget with a large share reserved for domestic procurement",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Of this, nearly Rs. 1.39 Lakh Crores was reserved for procurement from domestic defence industries, significantly strengthening opportunities for indigenous engineering and manufacturing companies."
+   },
+   {
+    "condition": "Steel capacity expansion toward 300 million tonnes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "India’s total steelmaking capacity reached approximately 220 Million Tons in FY 2025-26 and is projected to expand to 300 Million Tons by 2030."
+   },
+   {
+    "condition": "Customers shifting to integrated EPC partners",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Clients increasingly seek partners that can deliver end-to-end solutions, combining engineering insight, procurement efficiency and execution reliability - within a single framework."
+   },
+   {
+    "condition": "Rising refinery and process equipment enquiries",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Enquiry levels for process equipment increased by around 10-15% compared with FY 2024-25, driven by stronger demand for heat exchangers, pressure vessels and columns."
+   },
+   {
+    "condition": "Elevated input costs and tighter liquidity",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This growth was achieved despite operating in an environment marked by elevated input costs and tightening liquidity conditions."
+   }
+  ],
+  "summary": "The biggest new thing is the pending merger with the associate LICL, which would add an EPC and infrastructure business. On a pro forma basis it would have produced ₹1,901.88 crore of FY26 revenue, more than the company's whole trailing sales of ₹1,352 crore, and it makes up about two-thirds of the ₹8,335 crore pro forma order book. It would also lower margins: pro forma EBITDA margin is 15.06% against 17.27% standalone. Recent acquisitions are already visible in the numbers. Techno Industries (elevators, escalators, motors, now with railway approval and a first metro order) contributed 14% of FY26 consolidated revenue and targets more than ₹500 crore within three to five years, and Metalfab added 11%. Smaller new lines are eco-pickling with TMW (₹50 crore or more of orders) and an aerospace, drone and radar defence subsidiary built through European tie-ups. Management claims about ₹6,000 crore of three-year 'sales visibility' for the defence subsidiary, but it has no stated revenue yet, while the established naval business has a ₹144 crore order book. In August 2026 the company also bought 51% of SISCOL for ₹626 crore, funded with new shares and ₹200 crore of debt, but the documents do not describe that business. What remains unproven is the merger's final approval, whether the defence projections turn into orders, the profitability of the lower-margin EPC mix, and the value created by the SISCOL deal.",
+  "nothing_new_because": null
+ }
+}

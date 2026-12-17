@@ -1,0 +1,875 @@
+{
+ "symbol": "UPL",
+ "stamp": "bf176383778f384a43bf73e665b402ce",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:41",
+ "usage": {
+  "input": 57159,
+  "output": 16985,
+  "seconds": 134
+ },
+ "cost_usd": 0.568336,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 52645.0,
+   "sales_prev_ttm_cr": 47715.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11860.0,
+   "sales_growth_latest_quarter": -0.013229053997836804,
+   "opm_pct": 17.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 214
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850295",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728120",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624863",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523081",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442799",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881410",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839511",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106452701",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Final Reminder cum Forfeiture Notice to the holders of partly paid-up equity shares'.",
+    "doc_id": "106455807",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Investment in Hybrid Seeds Vietnam Company Limited",
+    "doc_id": "106473923",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — the incorporation of UPL GCC LATAM S.A.S in Colombia,",
+    "doc_id": "106491611",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Acquisition of balance 25% stake in UPL Agro Limited by UPL Limited, Hongkong",
+    "doc_id": "106492081",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Filing of Draft Red Herring Prospectus (DRHP) by Advanta Enterprises Limited, a Subsidiary of the Company.'.",
+    "doc_id": "106501354",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "News Verification — The Exchange has sought clarification from UPL Limited with respect to recent news item captioned Karnataka Minister MB Patil Meets UPL CEO At Davos To Expand Agricultural Presence With Irrigation Tech, Ethanol Plant & Sustainability Focus. The response from the Company is awaited.",
+    "doc_id": "106502167",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "News Verification — The Exchange has sought clarification from UPL Limited with respect to recent news item captioned Karnataka Minister MB Patil Meets UPL CEO At Davos To Expand Agricultural Presence With Irrigation Tech, Ethanol Plant & Sustainability Focus. The response from the Company is attached.",
+    "doc_id": "106502388",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Listing of Global Depository Receipts (GDRs) of UPL Limited on NSE IX'.",
+    "doc_id": "106511967",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — UPL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106515901",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Unaudited Financial Results for Q3 and 9M FY 2026\".",
+    "doc_id": "106515907",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Forfeiture and cancellation of partly paid-up equity shares",
+    "doc_id": "106540417",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106541068",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"UPL Announces the Creation of World s Second Largest Listed Pure-Play Crop Protection Platform\".",
+    "doc_id": "106541077",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Uploading of Composite Scheme of Arrangement and certain other documents on the website of the Company'.",
+    "doc_id": "106549611",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106577066",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Acquisition — further investment in Sinova lnovacoes Agricolas S.A., an associate entity",
+    "doc_id": "106600393",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — UPL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616662",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Audited Financial Results for the financial year ended March 31, 2026\".",
+    "doc_id": "106616671",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Appointment — Re-appointment of Mrs Naina Lal Kidwai as a Non- Executive Independent Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106616684",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Acquisition — Investment in Advanta Investment Limited.",
+    "doc_id": "106650999",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Intimation of Annual General Meeting' to be held on Thursday, August 6, 2026 at 01:30 P.M. (IST).",
+    "doc_id": "106674121",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Acquisition — Acquisition of Sustainable Tech Inc, USA.",
+    "doc_id": "106713318",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Sale or disposal — sale of of its entire stake in Bioplanta Nutricao Vegetal, lndustria e Comercio S.A., a Joint Venture Company.",
+    "doc_id": "106716167",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Scheme of Arrangement — receipt of Observation Letters from BSE Limited and National Stock Exchange of India Limited in relation to Composite Scheme of Arrangement amongst the Company ( UPL 1 ), UPL Sustainable Agri Solutions Limited ( UPL SAS ), UPL Global Sustainable Agri Solutions Limited ( UPL 2 ), UPL Crop Protection Holdings Limited ( UPL Cayman 1 ).",
+    "doc_id": "106716200",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Other Restructuring — Restructuring",
+    "doc_id": "106720508",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — UPL Limited has submitted to the Exchange about Board Meeting Outcome for Unaudited Consolidated and Standalone Financial Results for the Quarter Ended June 30, 2026.",
+    "doc_id": "106721919",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — \"Press release dated August 3, 2026, titled \"Unaudited Financial Results for Q1 FY 2027\".",
+    "doc_id": "106721925",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Conclusion of Board Meeting'.",
+    "doc_id": "106721968",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106722262",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106722298",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Leadership Transition and Expansion of Senior Leadership Roles'.",
+    "doc_id": "106723191",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Acquisition — Acquisition of Misr Hytech Seed International S.A.E., an Egyptian entity by Advanta Holdings B.V.",
+    "doc_id": "106746045",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation — change in Senior Management Personnel.",
+    "doc_id": "106757371",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106757376",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — UPL Limited has submitted to the Exchange, the Unaudited Consolidated and Standalone financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106839494",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — \"Press release dated November 2, 2026, titled \"Unaudited Financial Results for Q2 and H1 FY 2027\"",
+    "doc_id": "106839504",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — Appointment of Mr Shatmanyu Shrivastava as Non-Executive, Non-Independent Director of the company w.e.f. November 02, 2026.",
+    "doc_id": "106839609",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — Appointment of Mr Sameer Tandon as Senior Management Personnel of the company w.e.f. November 02, 2026.",
+    "doc_id": "106839616",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Update on Acquisition of Misr Hytech Seed International S.A.E., an Egyptian entity by Advanta Holdings B.V",
+    "doc_id": "106875090",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 08, 2026.",
+    "doc_id": "106881393",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Scheme of Arrangement — withdrawal of the Composite Scheme of Arrangement",
+    "doc_id": "106881396",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Acquisition — Acquisition of Equity Shares in subsidiary companies pursuant to execution of Share Swap Agreement",
+    "doc_id": "106881401",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Preferential issue — Issuance of Equity Shares of the Company on a Preferential Allotment Basis pursuant to the Share Swap Agreement",
+    "doc_id": "106881403",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Agreements — Share Swap Agreement",
+    "doc_id": "106881405",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "UPL is a global agrochemicals and seeds group that sells crop protection products, seeds, post-harvest solutions and specialty chemicals to farmers, distributors and industrial customers in more than 140 countries. It reports four platforms. UPL Corp (international crop protection) had H1 FY27 revenue of ₹14,345 crore, about 65% of group revenue of ₹22,041 crore. UPL SAS (India crop protection) had ₹2,061 crore, about 9%. Advanta (seeds and post-harvest) had ₹3,629 crore, about 16%. SUPERFORM (manufacturing) had ₹6,498 crore, made up of ₹4,602 crore of active ingredients and ₹1,896 crore of specialty chemicals. The platform figures are shown before group eliminations, so they add up to more than the group total.",
+  "new": [
+   {
+    "name": "SUPERFORM specialty chemicals (SSC) and contract manufacturing",
+    "kind": "business_line",
+    "what": "SUPERFORM sells specialty chemicals to outside industrial customers, alongside the active ingredients it makes for the group's crop protection business. Contract manufacturing of lubricant additives is driving the growth. SSC revenue rose 50% in Q2 FY27 and 39% in H1 FY27, and its share of SUPERFORM revenue rose from 25% to 29% in Q2. This is the fastest-growing part of the group and moves UPL further into non-agricultural industrial customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; visible in reported numbers for FY26 and FY27",
+    "numbers": {
+     "revenue_cr": 1896,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹1,047 crore)",
+     "share_of_sales_pct": 8.6,
+     "growth_pct": 39,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share of sales is H1 SSC revenue of ₹1,896 crore divided by group H1 revenue of ₹22,041 crore. H1 is the group's seasonally weaker half, so the full-year share is likely lower. Platform figures are before group eliminations.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "SSC is already about 8.6% of H1 FY27 group revenue (₹1,896 crore of ₹22,041 crore) and about 3.6% of the trailing four-quarter sales of ₹52,645 crore on an H1-only basis. The new capacities listed separately could add more.",
+    "earnings_effect": "Higher margin than active ingredients: H1 FY27 SSC EBIT margin was 12.2% (up 170 bps) against 6.8% for active ingredients. SUPERFORM's EBITDA margin of 12.6% in Q2 is still below the group's 19.5%, and its contribution margin fell because of cost-plus contracts.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "Platforms: +50% growth in Specialty Chemicals"
+     },
+     {
+      "doc": "P2",
+      "quote": "CMO (Lubricants) drive growth,"
+     },
+     {
+      "doc": "P2",
+      "quote": "SSC: H1: V: +18% | P: +21% | F: flat"
+     }
+    ],
+    "watch": "Part of the growth is price pass-through rather than volume (Q2 price +17%), and cost-plus contracts dilute contribution margin."
+   },
+   {
+    "name": "New SUPERFORM capacities (phosgene, phosphorus, cyanide value chains, lubricant additives phase 2)",
+    "kind": "capacity",
+    "what": "SUPERFORM is building several new chemical capacities. These are a phosgene value chain at Dahej (described as the only facility in India for biocide intermediates), an end-to-end integrated phosphorus value chain in Odisha, a threefold expansion of the cyanide derivative chain at Dahej, and phase 2 of lubricant additives at Jhagadia. Most are under construction or being commissioned, with target dates from Q3 FY27 to Q3 FY28. Together they would let the company make materially more specialty chemicals and secure key inputs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction or commissioning as of November 2026; lubricant additives phase 2 commissioned Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak revenue ₹300+ Cr (lubricant additives), ₹500+ Cr (phosgene), ₹700+ Cr (phosphorus), ₹600+ Cr (cyanide); target dates Q3FY27 to Q3FY28",
+     "market": null
+    },
+    "numbers_note": "The capex slide's columns are garbled in the extracted text. Matching each peak-revenue figure to a project is my reading of the layout. Capex amounts are not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated peak revenues add up to about ₹2,100 crore or more (300 + 500 + 700 + 600). That is about 4% of trailing sales of ₹52,645 crore.",
+    "earnings_effect": "Not stated per project. Management says integration protects margins and that a specialty mix will compound growth.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Investing in integration, capacity, clean power across our manufacturing sites"
+     },
+     {
+      "doc": "P2",
+      "quote": "Cyanation capacity expansion by 3x"
+     },
+     {
+      "doc": "P2",
+      "quote": "Backward integration secures key phosphorus inputs"
+     }
+    ],
+    "watch": "The phosphorus and cyanide projects are not due until Q3 FY28, and peak revenue depends on ramp-up and demand that is not yet shown."
+   },
+   {
+    "name": "Bio-ethanol plant at Jhagadia",
+    "kind": "business_line",
+    "what": "SUPERFORM is setting up what it calls India's largest single-location bioethanol plant. It states a future move into e-methanol, HVO and SAF. Engineering is described as 95% complete and structural erection is under way. Biofuels would be a business the group is not in today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction as of November 2026; target date Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak Revenue ₹1,200+ Cr; target date Q4FY27",
+     "market": null
+    },
+    "numbers_note": "Matching the ₹1,200+ crore peak revenue and the Q4 FY27 date to the bio-ethanol project is my reading of the garbled capex slide layout.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A stated peak revenue of ₹1,200+ crore is about 2.3% of trailing sales of ₹52,645 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Bio fuels: setting up India's largest single-location bioethanol plant; future foray into e-methanol, HVO, SAF"
+     },
+     {
+      "doc": "P2",
+      "quote": "Engineering 95% complete;"
+     }
+    ],
+    "watch": "The company has no biofuel operating history, and the documents give no margin or capex figures."
+   },
+   {
+    "name": "New specialty chemistry end-applications and contracts",
+    "kind": "product",
+    "what": "SUPERFORM says it is moving into downstream chemistries. It names phosphorus-based flame retardants, battery chemicals, nutraceuticals, pharma intermediates, biocides and chelants. It also cites new contracts in rubber additives, paint and coating intermediates, and flame retardants. These would open end-markets beyond agrochemicals.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated; described in the November 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or target is stated for these applications.",
+    "earnings_effect": "Not stated, beyond the general aim of a shift to higher-value specialty products.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Moving into downstream chemistries"
+     },
+     {
+      "doc": "P2",
+      "quote": "Phosphorus-based flame retardants, battery chemicals,"
+     },
+     {
+      "doc": "P2",
+      "quote": "New contracts in rubber additives, paint"
+     }
+    ],
+    "watch": "No contract values or customers are disclosed, so the scale is unproven."
+   },
+   {
+    "name": "Biosolutions (NPP) in UPL Corp",
+    "kind": "product",
+    "what": "UPL describes itself as a top-5 global biosolutions leader, with biosolutions at about 10% of the business. It shows an expected $1.5B of sales in FY30. This is a growing biological alternative to conventional chemistry within crop protection.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "$1.5B FY30 Sales Expected",
+     "market": "$14B → $22B biosolutions market, 2024 to 2029E, a +9% CAGR (NPP estimate)"
+    },
+    "numbers_note": "The ~10% is described as share of 'business', which may mean UPL Corp rather than the group. On the slide, the $1.5B FY30 figure sits beside the biosolutions line, but what it refers to is not unambiguous. At the document's ₹95.84/$ (Sep'26), $1.5B is about ₹14,376 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Biosolutions are stated at about 10% of business today. If the $1.5B FY30 figure is biosolutions sales, it would be about ₹14,376 crore, or 27% of trailing sales of ₹52,645 crore. Given the ambiguity, the band is held at 10–25%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "A top-5 global biosolutions leader, at ~10% of business"
+     },
+     {
+      "doc": "P2",
+      "quote": "$1.5B FY30 Sales Expected"
+     }
+    ],
+    "watch": "The $1.5B target's scope is unclear from the slide, and no current biosolutions revenue figure is given."
+   },
+   {
+    "name": "New crop protection molecules and launches (innovation pipeline)",
+    "kind": "product",
+    "what": "UPL Corp has 27 new molecules in its pipeline, with risk-adjusted peak sales of about $4.4B, and 80% of the pipeline is differentiated. Herbicides have been soft-launched in LATAM and an insecticide is launching globally. New brands such as Sonic Boom and Elevate drove 19% growth in North America in Q2. Sales from launches in the last five years were 16% of agchem sales in FY26, with >20% targeted for FY30. In India, UPL SAS's innovation rate rose to 26% in FY26 from 19% in FY24.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ongoing; innovation rate 15% FY25, 16% FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 16,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Innovation rate >20% by FY30E; ~$4.4B risk-adjusted peak sales from pipeline",
+     "market": null
+    },
+    "numbers_note": "The 16% is the innovation rate of the agchem platform, not of group sales. At ₹95.84/$, $4.4B is about ₹42,170 crore of peak sales, risk-adjusted for technical success only.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Sales from launches in the last five years are already 16% of agchem sales, with a stated target above 20% by FY30.",
+    "earnings_effect": "Not quantified. Differentiated launches are cited as supporting pricing and a richer mix in UPL SAS.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Robust future pipeline, with 80% from differentiated solutions"
+     },
+     {
+      "doc": "P2",
+      "quote": "Innovation rate: sales from launches in the last five years over total sales."
+     },
+     {
+      "doc": "P2",
+      "quote": "Hyperscaling high-performance launches"
+     }
+    ],
+    "watch": "The pipeline value ignores commercial risk, and UPL Corp volumes fell 16% in Q2 despite the launches."
+   },
+   {
+    "name": "Advanta acquisition of Misr Hytech Seed International, Egypt",
+    "kind": "acquisition",
+    "what": "Advanta agreed to buy 99.98% of Egypt's Misr Hytech Seed International for about $110 Mn. It completed the purchase of the US holding company and 96.66% of the Egyptian entity on 1 December 2026. This adds an operating seeds business in Egypt to Advanta's footprint.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreed August 2026; completed 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1054,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "$110 Mn converted at the ₹95.84/$ Sep'26 rate used in P2. The target's turnover figures are cut off in the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not give the target's revenue in readable form.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Misr Hytech Seed International, Egypt, for ~$110 Mn"
+     },
+     {
+      "doc": "F040",
+      "quote": "completed the acquisition of 100% of the equity interests of Hytech Egypt USA LLC"
+     }
+    ],
+    "watch": "Its size and profitability against Advanta are undisclosed, and transfer of the remaining 3.32% is a post-closing obligation."
+   },
+   {
+    "name": "Tru Nature home-care brand",
+    "kind": "product",
+    "what": "SUPERFORM has a safe, natural, plant-based home-care brand that it describes as asset-light and in an early growth phase. This is a consumer product, which is outside UPL's agricultural and industrial customer base.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Tru Nature: safe, natural, plant-based home-"
+     },
+     {
+      "doc": "P2",
+      "quote": "care brand; asset-light, in early growth phase"
+     }
+    ],
+    "watch": "It is likely immaterial against group sales of over ₹52,000 crore, and no figures are given."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "New contract manufacturing contracts in rubber additives, paint and coating intermediates, and flame retardants for SUPERFORM",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "New contracts in rubber additives, paint"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-08",
+    "kind": "acquisition",
+    "with": "Upswing Trust",
+    "what": "UPL will acquire Upswing's 22.21% of UPL Crop Protection Holdings and 5.0% of UPL SAS. It will pay with a 7.91% share issue and $150 Mn in cash. This replaces the withdrawn February 2026 scheme to list a separate crop protection company.",
+    "opens": "Raises shareholders' indirect holding in international crop protection from 77.79% to 92.09%. The company says the deal is operating-profit accretive per share. Net debt/EBITDA rises to 1.6x proforma.",
+    "value_cr": 1393,
+    "doc": "P1",
+    "quote": "5.0% stake in UPL SAS, in consideration of 7.91% share issuance in UPL Limited and $150 Mn in cash"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Misr Hytech Seed International S.A.E. (Egypt), via Advanta Holdings B.V.",
+    "what": "Completed acquisition of 96.66% of the Egyptian seed company.",
+    "opens": "A seeds business in Egypt for Advanta.",
+    "value_cr": 1054,
+    "doc": "F040",
+    "quote": "completed the acquisition of 100% of the equity interests of Hytech Egypt USA LLC"
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "acquisition",
+    "with": "Sustainable Tech Inc, USA (via UPL NA Inc.)",
+    "what": "Acquisition of shares by the US subsidiary; the details are cut off in the filing.",
+    "opens": "Not stated in the readable text.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "i.e. July 28, 2026 at 09.00 A.M, about acquisition of shares in a Company viz. Sustainable Tech Inc, USA"
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "acquisition",
+    "with": "Advanta Investment Limited (via Advanta Seed International, Mauritius)",
+    "what": "Acquisition of shares by a step-down subsidiary.",
+    "opens": "Not stated in the readable text.",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "Investment in Advanta Investment Limited"
+   },
+   {
+    "date": "2026-04-25",
+    "kind": "acquisition",
+    "with": "Sinova Inovacoes Agricolas S.A. (Brazil associate)",
+    "what": "Further investment by UPL Brazil in an existing associate.",
+    "opens": "Not stated in the readable text.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "(“Sinova”) (Formerly known as Sinagro Produtos Agropecuarios S.A.) an associate entity of the Company."
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "acquisition",
+    "with": "UPL Agro Limited (via UPL Limited, Hongkong)",
+    "what": "Acquisition of the remaining 25% stake. UPL Agro had FY25 consolidated revenue of $91.55 Mn.",
+    "opens": "Full ownership of an existing subsidiary.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Acquisition of balance 25% stake in UPL Agro Limited by UPL Limited, Hongkong"
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "acquisition",
+    "with": "Hybrid Seeds Vietnam Company Limited (via Advanta Holdings B.V.)",
+    "what": "Agreement to acquire shares in a Vietnamese seed company.",
+    "opens": "Seeds presence in Vietnam for Advanta.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "Hybrid Seeds Vietnam Company Limited by our step-down subsidiary Advanta Holdings B.V."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Adverse weather (El Niño, drought in Europe, unfavourable rains in Brazil) is cutting crop protection volumes.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Unfavorable rains impact fungicide volumes in Brazil"
+   },
+   {
+    "condition": "The West Asia conflict is raising input and freight costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "West Asia conflict raising input and freight costs; El Niño disrupting"
+   },
+   {
+    "condition": "Tight channel liquidity is lengthening receivables and slowing offtake.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "due to tight liquidity across markets"
+   },
+   {
+    "condition": "Higher soybean, wheat and corn prices could improve farm economics.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "while rising commodity prices set the stage for potentially better farm economics in future"
+   },
+   {
+    "condition": "China+1 sourcing and import substitution favour Indian specialty chemical makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Import substitution plus export scalability"
+   }
+  ],
+  "summary": "The newest and fastest-moving part of UPL is SUPERFORM's specialty chemicals and contract manufacturing. It had H1 FY27 revenue of ₹1,896 crore, up 39%, about 8.6% of group H1 revenue, at higher EBIT margins than its active-ingredient business. SUPERFORM is adding capacity in phosgene, phosphorus, cyanide and lubricant chemistries, with stated peak revenue of about ₹2,100 crore or more. It is also building a biofuel plant with ₹1,200+ crore of stated peak revenue. Together these could add roughly 6% to trailing sales of ₹52,645 crore, but most are not due until FY27–FY28. In crop protection, biosolutions are about 10% of the business and new launches make up 16% of agchem sales, with management targeting more than 20% by FY30. The newest corporate change, on 8 December 2026, replaces the planned listing of a separate crop protection company with buying Upswing's minority stakes for 7.91% new UPL shares and $150 Mn in cash, which the company calls operating-profit accretive per share. Against these, FY27 guidance was cut to revenue growth of 4–8% and EBITDA growth of 7–11%, from 10–14% for both. Net debt/EBITDA was 2.9x at Sep'26, and UPL Corp volumes fell 16% in Q2. The call transcripts provided contain only the filing cover letters and no call content, so management commentary from the calls could not be checked.",
+  "nothing_new_because": null
+ }
+}

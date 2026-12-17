@@ -122,7 +122,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The Company’s nature of business is capital intensive and hence any delay in cycle causes huge interest loss and marks the bottom line of the Company.”
 - *annual report, year to 31 Mar 2026* — “The threat is also from unorganized small scale entrepreneurs who sometimes run away with big orders due to their small set up cost.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

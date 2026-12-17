@@ -1,0 +1,571 @@
+{
+ "symbol": "GALAXYSURF",
+ "stamp": "d8098e007aa115ba6f61b7a6ec5b2c78",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:06",
+ "usage": {
+  "input": 89304,
+  "output": 10373,
+  "seconds": 82
+ },
+ "cost_usd": 0.564676,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6236.0,
+   "sales_prev_ttm_cr": 4791.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1810.0,
+   "sales_growth_latest_quarter": 0.36500754147812975,
+   "opm_pct": 10.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 651
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751091",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633679",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542473",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449909",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845999",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106743300",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Galaxy Surfactants Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440487",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on unaudited financial results for quarter and half year ended on September 30, 2025\".",
+    "doc_id": "106440823",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Intimation of Change in Corporate Logo",
+    "doc_id": "106504789",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Galaxy Surfactants Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534814",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press release on the unaudited financial results for the quarter and nine months ended December 31, 2025. \".",
+    "doc_id": "106535001",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) for appointment of Senior Management Personnel of the Company.",
+    "doc_id": "106548424",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Galaxy Surfactants Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623311",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Galaxy Surfactants Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623371",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release\".",
+    "doc_id": "106623538",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106625364",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation — Resignation of Rajib Bhattacharjee as Senior Management Personnel of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625403",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Galaxy Surfactants Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742371",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — Press release on the Unaudited Financial Results for quarter ended June 30, 2026",
+    "doc_id": "106743307",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — general update'.",
+    "doc_id": "106749526",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Appointment — Appointment of Uday K Kamat (DIN: 00226886) as Additional Non- Executive Non-Independent Director of the company w.e.f. October 05, 2026 subject to the approval of shareholders.",
+    "doc_id": "106806347",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Meeting of Board of Directors of the Company was held as scheduled today i.e. November 04, 2026 and the Board inter-alia has approved following:1) Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter & half year ended September 30, 20262) Interim Dividend of Rs.18/- per equity share for FY273) Re-appointment of Managing Director4) Change in Company Secretary5) A",
+    "doc_id": "106845762",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106845796",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press release on the unaudited financial results for quarter and half year ended September 30, 2026\".",
+    "doc_id": "106846021",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Press Release for MoU signed by Galaxy Surfactants Limited\".",
+    "doc_id": "106860306",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Stock split — Galaxy Surfactants Limited has informed the Exchange that the Board of Directors at its meeting held on December 10, 2026, has considered and approved subdivision/split of 1 equity shares of Rs. 10 each into 5 equity shares of Rs. 2 each.",
+    "doc_id": "106883541",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Galaxy Surfactants makes surfactants and specialty ingredients for home and personal care products such as detergents, shampoos, body washes and skin care. It sells to multinational FMCG companies, regional players and local, niche and direct-to-consumer brands in India, Africa-Middle East-Turkey (AMET) and the rest of the world, from 5 plants in India, 1 in Egypt and 1 in the US. It reports two segments. In Q2 FY27 Performance Surfactants had ₹1,175 crore of revenue (about 65%) and Specialty Care Products had ₹635 crore (about 35%), out of ₹1,810 crore in total.",
+  "new": [
+   {
+    "name": "Petrochemical-based alternate surfactants in India",
+    "kind": "technology",
+    "what": "Galaxy's India surfactant business had been built only on oleochemical (palm-derived) feedstock. When a key Tier 1 customer switched part of its formulations to petrochemical surfactants, Galaxy lost those volumes. It then built capacity and an alternate petrochemical-based surfactant, obtained approvals and started supplies. In Q1 FY27 it could barely use that facility, because the petrochemical derivative itself was unavailable after the West Asia disruption. Oleochemical economics turned favourable again in the same period, and the reformulated volumes came back to Galaxy's existing products.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Capability built during FY26; commercialisation expected from Q4 FY26; supplies started by the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "In Q2 FY26 management said India could have done about 3,000 to 4,000 tons more volume in the quarter had the reformulation not happened"
+    },
+    "numbers_note": "The documents give no rupee revenue for this product line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capacity figure. Management describes it as a flexibility hedge against reformulation rather than a growth line, so it cannot be sized against ₹6,236 crore of sales.",
+    "earnings_effect": "Management said EBITDA realisation on it should be largely similar to Performance Surfactants.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We are never into surfactants in India from the petrochemical source."
+     },
+     {
+      "doc": "T1",
+      "quote": "we already started supplies of the petrochemical derivative"
+     },
+     {
+      "doc": "T3",
+      "quote": "It should be largely similar."
+     }
+    ],
+    "watch": "The product matters only if oleochemical prices again move well above petrochemical ones and customers reformulate, and in Q1 FY27 the feedstock for it was not even available."
+   },
+   {
+    "name": "Leave-on / Beauty and Wellness ingredients (SunBliss sun care range)",
+    "kind": "business_line",
+    "what": "Under its Strategy 2030, Galaxy is moving beyond rinse-off cleansing ingredients into leave-on skin care and a new Beauty and Wellness segment. It launched five second-generation sun care (UV filter) molecules under GalSORB/SunBliss in November 2025, with commercialisation from Q4 FY26. Management also says Beauty and Wellness will include an acquisition, but no deal has been announced. Management said in May 2026 that progress in the wellness part was behind plan.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SunBliss launched November 2025; commercialisation from Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "All new products by 2030 'should contribute to almost greater than 5% of our total revenue and our contribution margins'",
+     "market": null
+    },
+    "numbers_note": "The more-than-5% target covers all new products combined, not this range alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management targets all new products at a little over 5% of revenue by 2030. About three years out, this range alone is likely to be a fraction of that, so at most low single digits of ₹6,236 crore-plus sales.",
+    "earnings_effect": "Management agreed these products should earn a significantly higher EBITDA per tonne than the blended ₹18,000–20,000 per tonne of the time.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have launched 5 new products in GalSORB, SunBliss range in Sun Care, Leave on segment in November month that in cosmetics Bangkok."
+     },
+     {
+      "doc": "T1",
+      "quote": "So first of all, we have said, we have introduced the Beauty and Wellness as one of the induced segments that we cater to."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's only on the wellness segment that what we had to progress, we haven't made the progress that we should have made."
+     }
+    ],
+    "watch": "No revenue has been disclosed, customer approvals for new molecules take time, and the promised acquisition has not materialised."
+   },
+   {
+    "name": "New surfactant platforms: Galsoft Lumithic, SimpliX, Hearth Biosurf",
+    "kind": "product",
+    "what": "Galaxy has launched a series of new rinse-off and laundry platforms:\n- Lumithic: a self-thickening amino-acid mild surfactant, launched at In-Cosmetics Paris.\n- SimpliX: a platform for body washes, facial cleansers and shampoos.\n- Hearth Biosurf: an enzyme-surfactant combination for laundry, which won an innovation award.\n\nManagement says more launches are planned for the next quarter. These products extend the existing Specialty Care business rather than opening a new one.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Lumithic in Q4 FY26; SimpliX in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "New products by 2030 'should contribute to almost greater than 5% of our total revenue and our contribution margins'",
+     "market": null
+    },
+    "numbers_note": "The target covers all new products combined.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "These platforms share the target of all new products reaching a little over 5% of revenue by 2030. Three years out, they would be a part of that.",
+    "earnings_effect": "Not stated specifically. They belong to Specialty Care, which management links to a richer mix and higher EBITDA per tonne.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we introduced SimpliX, an innovative platform designed for modern personal care formulations such as body washers, facial cleansers and shampoos."
+     },
+     {
+      "doc": "T2",
+      "quote": "In this quarter, we further advanced our innovation agenda with the launch of Galsoft Lumithic in in cosmetics Paris, a next-generation mild surfactant"
+     },
+     {
+      "doc": "T1",
+      "quote": "by 2030, they should contribute to almost greater than 5% of our total revenue and our contribution margins"
+     }
+    ],
+    "watch": "Customers take long to approve genuinely new chemistries, so revenue may build slowly."
+   },
+   {
+    "name": "Everbond at TRI-K (US premium specialty)",
+    "kind": "product",
+    "what": "TRI-K is Galaxy's US super-specialty business serving prestige beauty products. It launched a new ingredient, Everbond, last year. Management says Everbond is gaining strong customer acceptance and has started contributing meaningfully to TRI-K revenue, which in turn lifts group margins.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched in the year before the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither TRI-K's revenue nor Everbond's revenue is disclosed, so the product cannot be sized against total sales.",
+    "earnings_effect": "TRI-K's prestige specialties are described as enhancing the group's EBITDA profile, implying higher margin than the group average.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also launched a new product called Everbond last year. It is showing very significant momentum in terms of customer acceptance. It has started contributing meaningfully to our revenues in the TRI-K business."
+     },
+     {
+      "doc": "T3",
+      "quote": "TRI-K, our super specialty business segment, catering to high-end prestige products delivered a strong performance, enhancing the EBITDA profile of the group."
+     }
+    ],
+    "watch": "With no figures disclosed, its real scale against ₹6,236 crore of sales cannot be checked, and a large US customer has flagged demand concerns."
+   },
+   {
+    "name": "Mexico EPC project and North America performance surfactant access",
+    "kind": "business_line",
+    "what": "Galaxy is building a plant in Mexico for a single customer as an engineering, procurement and construction (EPC) contractor. It recognises service income as the work progresses and reports it as a separate segment. The strategic aim is to gain access to performance-surfactant volumes in North America, the largest home and personal care market. The plant is to be run by the customer, with commercialisation expected within about 12 months of August 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project under way through FY26; income being recognised from FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Recognition 'completed by end of this financial year' (FY27)",
+     "market": "The U.S., North America, described as the biggest market for Home and Personal Care"
+    },
+    "numbers_note": "The value is withheld under a confidentiality agreement with the customer.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management repeatedly says the income recognised is not significant and does not materially affect the overall numbers. Later North American offtake volumes are not quantified.",
+    "earnings_effect": "Not significant to earnings, per management. The later benefit would come through performance-surfactant volumes.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'm also pleased with the progress being made with our EPC project in Mexico. The project continues to progress as planned, contributing EPC service income during the quarter, and we remain on track for commercialization over the next 12 months."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's also in terms of we getting access to volumes for our Performance Surfactants in the biggest market for Home and Personal Care, that is the U.S., North America."
+     }
+    ],
+    "watch": "Whether the plant actually produces meaningful North American offtake for Galaxy is unproven, and no figures are disclosed."
+   },
+   {
+    "name": "Unilever Partnership Growth Charter",
+    "kind": "partnership",
+    "what": "In August 2026 Galaxy signed a charter with Unilever, a 45-year customer, to accelerate new chemistries and next-generation surfactant technologies, bio-based and lower-carbon alternatives, supply resilience and capacity planning. It deepens an existing relationship rather than opening a new customer.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "2026-08-19",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The charter is a framework with no stated volumes or value.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Galaxy Surfactants Ltd. has signed a Partnership Growth Charter with Unilever, marking a new phase in their longstanding 45-year relationship."
+     }
+    ],
+    "watch": "It is a framework agreement, and no products, volumes or capacity commitments have been stated."
+   },
+   {
+    "name": "LG Electronics MoU for sustainable cleaning solutions",
+    "kind": "partnership",
+    "what": "In November 2026 Galaxy signed an MoU with LG Electronics, an appliance maker rather than an FMCG formulator, to co-develop and commercialise next-generation sustainable cleaning solutions. This links Galaxy's surfactant science to an appliance company, which is a different kind of partner for it.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-11-14",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The MoU states no value, volume or timeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "I am delighted to share that we have signed a Memorandum of Understanding with LG Electronics"
+     }
+    ],
+    "watch": "An MoU is non-binding and the commercial model is undefined."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "EPC contract to build a plant in Mexico for a single customer, linked to North American performance-surfactant volumes",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "No. We did this because it's going to give us a link to our strategic market of North America."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-14",
+    "kind": "mou",
+    "with": "LG Electronics",
+    "what": "MoU to co-develop and commercialise next-generation sustainable cleaning solutions",
+    "opens": "Collaboration with an appliance maker on cleaning solutions",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Galaxy Surfactants and LG Electronics sign MoU to co-develop next-generation sustainable cleaning"
+   },
+   {
+    "date": "2026-08-19",
+    "kind": "partnership",
+    "with": "Unilever",
+    "what": "Partnership Growth Charter covering new chemistries, bio-based and lower-carbon surfactant technologies and supply resilience",
+    "opens": "Joint innovation and capacity planning with a long-standing key customer",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Galaxy Surfactants Ltd. has signed a Partnership Growth Charter with Unilever, marking a new phase in their longstanding 45-year relationship."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Petrochemical feedstocks became costlier and scarcer than oleochemical ones after the West Asia conflict. This reversed customers' earlier move away from Galaxy's oleochemical surfactants and returned reformulated volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Due to geopolitical developments, the relative economics between oleochemical-based and petrochemical-based feedstocks reversed."
+   },
+   {
+    "condition": "The US cut reciprocal tariffs on Indian exports from 50% to 18%, reviving Galaxy's US specialty pipeline.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Following the recent bilateral update between India and the United States, the reciprocal tariff on Indian exports has been reduced from 50% to 18%."
+   },
+   {
+    "condition": "BASF announced closure of its sulfation plant at Dahej, India, which could free up demand for Galaxy.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "if one major player in the country closes their operations, it can result in some demand upside."
+   },
+   {
+    "condition": "West Asia-linked logistics disruptions continue: longer transit times, port congestion and higher freight. These cut rest-of-world volumes in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "ROW volumes declined in the high single digits, primarily due to supply-chain disruptions impacting APAC and Europe"
+   },
+   {
+    "condition": "Fatty alcohol prices remain elevated, and petrochemical feedstocks are expensive and tight in supply.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Fatty alcohol prices remained elevated, while petrochemical feedstock costs continued to be high and availability remained tight throughout the quarter"
+   }
+  ],
+  "summary": "Most of what is new at Galaxy is in its operating conditions rather than in new businesses. The West Asia conflict made petrochemical surfactants costlier and scarcer, returning reformulated volumes to Galaxy's oleochemical products, and the US tariff cut from 50% to 18% revived its US specialty sales. Together these drove sales up 36.5% in Q2 FY27 and EBITDA per tonne to ₹35,458 in Q1 and ₹26,920 in Q2. In August management raised full-year EBITDA per tonne guidance from ₹19,000–21,000 to ₹24,000–25,000, assuming only ₹21,000–22,000 for the remaining quarters, and Q2 came in above that. The genuinely new lines are each still small or undisclosed:\n- leave-on sun care ingredients and a Beauty and Wellness segment, whose planned acquisition has not been announced;\n- new surfactant platforms (Lumithic, SimpliX, Biosurf) and TRI-K's Everbond;\n- a petrochemical-based alternate surfactant for India;\n- a Mexico EPC project giving access to North America;\n- partnership frameworks with Unilever and LG Electronics.\n\nManagement's only sizing is that all new products together should exceed about 5% of revenue by 2030, at higher margins. None of the new lines has disclosed revenue. Much of the recent profit jump rests on feedstock and supply conditions that management itself says may not last.",
+  "nothing_new_because": null
+ }
+}

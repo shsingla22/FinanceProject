@@ -1,0 +1,740 @@
+{
+ "symbol": "WELENT",
+ "stamp": "b92591d3c8dcc58e8245da5e775dd071",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:26",
+ "usage": {
+  "input": 74063,
+  "output": 12575,
+  "seconds": 98
+ },
+ "cost_usd": 0.547752,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3795.0,
+   "sales_prev_ttm_cr": 3579.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1035.0,
+   "sales_growth_latest_quarter": 0.32015306122448983,
+   "opm_pct": 37.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 571
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858795",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737759",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633422",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530297",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449177",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-23",
+    "title": "Investor presentation",
+    "doc_id": "106868603",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725013",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Welspun Enterprises Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106437046",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Q2FY26: WEL Delivers Strong EBITDA Growth Driven by Operational Excellence\".",
+    "doc_id": "106437260",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106438045",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates regarding receipt of In-principle approval under Regulation 28(1) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106450208",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Grant of Stock Options under Welspun Enterprises Employee Benefit Scheme - 2022'.",
+    "doc_id": "106515785",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Welspun Enterprises Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106519621",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Welspun Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520013",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Q3 & 9M FY26 WELSPUN ENTERPTISE BUSINESS UPDATE\".",
+    "doc_id": "106520080",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )'.",
+    "doc_id": "106520156",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106520218",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561477",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Outcome of Board Meeting: Acquisition of stake in Welspun Corporate Services Limited (formerly known as Welspun Home Textiles Limited)",
+    "doc_id": "106561480",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — Grant of Stock Options under Welspun Enterprises Employee Benefit Scheme -2022.",
+    "doc_id": "106564426",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568188",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579494",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of award for construction of Pune-Shirur Highway - Partially Elevated Highway Corridor along with improvement of existing road from Km. 10+600 to Km. 64+000 (Section Pune to Shirur of NH-753F Minimum Design Length 53.40 Km) in the State of Maharashtra on DBFOT (Toll) Mode (Project).",
+    "doc_id": "106604945",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106616093",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Welspun Enterprises Limited has submitted to the Exchange the Audited Consolidated & Standalone Financial Results for the quarter and year ended March 31, 2026",
+    "doc_id": "106623287",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026, for taking enabling approval in order to undertake fund raising",
+    "doc_id": "106623330",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release for the Audited Consolidated & Standalone Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106623369",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Re-Designation & Re-Appointment of Mr. Balkrishan Goenka as Non-Executive Chairman of the Company w.e.f. June 01, 2026.",
+    "doc_id": "106623525",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr Sandeep Garg as Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106623526",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Cost & Tax Auditors of the company for the FY 2026-27",
+    "doc_id": "106623527",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106636447",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Change in Management — changes in roles & responsibilities of the Senior Management Personnel(s) of the Company",
+    "doc_id": "106691083",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106691093",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — the signing of Sub-Concession Agreement by Welspun Pune Shirur Projects Limited, a Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106696013",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the execution of Securities Subscription and Purchase Agreement (\"SSPA\") with BIIF Infrastructure II Private Limited to exit from operational NHAI Aunta Simaria Ganga River Bridge Highway Project",
+    "doc_id": "106716360",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — Disclosure under Regulation 36 of the SEBI Listing Regulations - Letter to the shareholders containing web-link of the Annual Report of the Company for the FY 2025-26.",
+    "doc_id": "106716398",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — Business Responsibility and Sustainability Report of the Company for the FY 2025-26.",
+    "doc_id": "106716456",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Welspun Enterprises Limited has submitted to the Exchange, the financial results and press release for the quarter ended June 30, 2026.",
+    "doc_id": "106724815",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release on the Un-audited Financial Result for the Quarter ended on June 30, 2026",
+    "doc_id": "106724898",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Bagging/Receiving of orders/contracts — receiving of Letter of Award by Welspun Michigan Engineers Limited, Material Subsidiary of the Company",
+    "doc_id": "106785581",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106798603",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106802507",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Acceptance by Welspun Michigan Engineers Limited, Material Subsidiary of the Company",
+    "doc_id": "106809587",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Welspun Enterprises Limited has submitted to the Exchange, the Un-audited Consolidated and Standalone Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106848697",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release for the Un-audited Consolidated and Standalone Financial Results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106848721",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106848804",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — divestment of 51% stake in NXT Infra MCP",
+    "doc_id": "106848874",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106850154",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106867753",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106867774",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Welspun Enterprises builds and develops infrastructure, mostly for government and municipal clients. Its work covers water and wastewater treatment plants and pipelines (for example for Mumbai's municipal corporation and the Uttar Pradesh Jal Jeevan Mission), roads and highways under EPC, hybrid annuity and toll models, and urban tunnelling, pipeline rehabilitation and pumping stations through its 60%-owned subsidiary Welspun Michigan Engineers (WMEL). In Q1 FY27, water contributed 41% of revenue, transport 35% and tunnelling 24%. FY26 consolidated revenue was ₹3,615 crore. The company also earns gains when it sells completed road assets. In Q2 FY27 this included a ₹194 crore gain from selling its 51% stake in the Mukarba Chowk-Panipat project, which lifted the reported margin to 39.5%. It also holds a minority stake in an offshore gas exploration joint venture with the Adani Group.",
+  "new": [
+   {
+    "name": "Offshore oil and gas production through AWEL (Mumbai offshore blocks)",
+    "kind": "business_line",
+    "what": "WEL owns 35% of Adani Welspun Exploration Ltd (AWEL), a joint venture with the Adani Group that holds three offshore blocks in the Mumbai High region (MB, B-9 and C-37). The blocks have an estimated ~1.1 TCF of gas initially in place. In July 2026 the Directorate General of Hydrocarbons (DGH) approved AWEL's use of ONGC's existing platforms, pipeline and Hazira processing plant to evacuate and process gas from the MB block on a toll basis. This replaces a ~180 km new pipeline with ~30 km. AWEL has filed a revised early development plan, and first gas is targeted for FY29. This would move WEL from construction into hydrocarbon production.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Initial investment in the MB and B-9 blocks in 2020-22 per the Investor Day deck; the DGH infrastructure-sharing order came in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "First gas production by FY29; about 0.6 Tcf producible gas and about 2 million barrels of oil or condensate expected",
+     "market": "Estimated GIIP of ~1.1 TCF across 3 offshore blocks"
+    },
+    "numbers_note": "The ₹500 crore is WEL's own investment to date, as stated in May 2026. Management says using ONGC's infrastructure cuts the project capital cost by about US$300–400 million, roughly ₹2,550–3,400 crore at 85 per US$. That saving is for the joint-venture project, not WEL's share. Management declined to give investment or revenue figures until the development plan is approved.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or capex figure is disclosed. Production of 0.6 Tcf gas and 2 million barrels of condensate is stated but cannot be turned into rupees from the documents. The deck also calls monetisation of the asset a strategic call, so WEL may sell its stake rather than book production revenue.",
+    "earnings_effect": "Management says shared infrastructure turns a large capital investment into an operating expense, lowering risk and improving profitability. No margin or profit figure is given. It would show only as WEL's 35% share in a joint venture.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Adani Welspun Exploration Ltd (AWEL), a 65:35 JV between the Adani Group and WEL"
+     },
+     {
+      "doc": "T1",
+      "quote": "This development is expected to accelerate project development, optimize capital deployment and enhance early revenue visibility, which is targeted in FY29."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's about INR500 crores at this point in time."
+     }
+    ],
+    "watch": "The revised development plan still awaits DGH approval, and the ONGC infrastructure agreement is still under process. In May the company expected approval within 4 to 6 weeks and in November still described it as coming soon, so FY29 first gas could slip."
+   },
+   {
+    "name": "Pune-Shirur elevated toll road (first large DBFOT toll asset)",
+    "kind": "order",
+    "what": "WEL won a 53.4 km six-lane, partially elevated highway between Pune and Shirur from MSIDC on a design-build-finance-operate-transfer toll model. The total project cost is about ₹7,300 crore, including about ₹5,400 crore of EPC work, with 4 years of construction followed by 25 years of tolling. The sub-concession agreement was signed in July 2026, and Union Bank of India and Punjab National Bank have sanctioned ₹6,334 crore of debt. It is the company's largest single order and a toll asset rather than the annuity roads it built before.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Letter of Award dated April 29, 2026; sub-concession agreement July 13, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 7300,
+     "capex_cr": null,
+     "target": "Revenue of INR300 crores to INR400 crores in FY27 and INR1,000 crores to INR1,200 crores in FY28, with the appointed date expected by Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "₹7,300 crore is the total project cost; the EPC value is about ₹5,400 crore. Guidance has been cut on each call. In May the company expected FY27 revenue of ₹500–600 crore, in August about ₹500 crore with an appointed date in Q3, and now ₹300–400 crore with the appointed date in Q4 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Guided FY28 revenue of ₹1,000–1,200 crore is 26–32% of trailing sales of ₹3,795 crore. It would be nearer 20% of a base growing at the company's ~15% revenue CAGR target. The ₹5,400 crore EPC value is spread over 4 years of construction.",
+    "earnings_effect": "Management targets an equity IRR above 18%. It plans to book construction profit during the build and to sell the asset later under its asset-light model. BOT projects carry no cost-escalation clause, against which management says it holds contingencies.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "The Project has a sub-concession period of 29 (Twenty-Nine) years including construction period of 4 (four) years commencing from the Appointed Date and a total project cost of ~ Rs. 7,300 Crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Based on the current forecast, of the appointed date, we expect the revenue in the FY28 to be in the range of INR1,000 crores to INR1,200 crores from Pune-Shirur Project."
+     },
+     {
+      "doc": "T3",
+      "quote": "Thank you, Vaibhav, it is approximately INR5,400 crores for as an EPC cost of the project."
+     }
+    ],
+    "watch": "Financial closure and the appointed date have already slipped once, from Q3 to Q4 FY27. Toll traffic risk and the lack of cost escalation clauses are new kinds of risk for the company."
+   },
+   {
+    "name": "Long-term water O&M annuity (Dharavi 15-year O&M, UPJJM schemes)",
+    "kind": "business_line",
+    "what": "WEL is building a portfolio of long-term operation and maintenance contracts that follow its water projects. The Dharavi 418 MLD wastewater plant moves into a 15-year O&M phase after commissioning, targeted for July 2027. Over 450 of the 1,068 UPJJM village water schemes are completed and in trial or O&M. Management describes this as building the recurring, annuity part of the business.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "O&M on UPJJM schemes began during FY27; Dharavi O&M starts after commissioning targeted for July 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 5400,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The O&M order book appears as ₹5,400 crore in the Investor Day chart. In May the MD described it as about ₹5,000 crore within the water order book. Contract durations and annual run-rates are not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state a total O&M backlog of about ₹5,000–5,400 crore but not over how many years it will be billed, so the annual contribution cannot be sized.",
+    "earnings_effect": "Not stated, beyond being described as stable, recurring annuity revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "An important aspect of this project is the 15year O&M contract that follows commissioning, which will provide long-term recurring revenue visibility and strengthen the annuity component of our business."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our order book as of integrated water stands at about INR14,000 crores, which includes the INR5,000 crores of O&M."
+     },
+     {
+      "doc": "T1",
+      "quote": "Over 450 schemes out of 1,068 schemes are already completed and are in trial phase or in the O&M phase."
+     }
+    ],
+    "watch": "Most of the O&M value depends on commissioning Dharavi on time in July 2027, and no margin for O&M work is disclosed."
+   },
+   {
+    "name": "Smart Ops biological wastewater treatment technology",
+    "kind": "technology",
+    "what": "Smart Ops is WMEL's technology platform for biologically treating wastewater where there is little space for a conventional plant, such as polluted ponds, kunds, rivers and open drains. The company plans to extend it to retrofitting sewage plants and to industrial effluent. It launched about two years before May 2026 and has completed lake, river and kund cleaning jobs, including the ₹24 crore Chandrabhaga river project. It is now building two sewage treatment plants, in Mathura and Odisha.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About 24 months before May 2026, per T3",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 24,
+     "capex_cr": null,
+     "target": "I think it can range anywhere from INR50 crores to INR100 crores, but we are not able to give you a guidance",
+     "market": null
+    },
+    "numbers_note": "The ₹24 crore is a single completed project, the Chandrabhaga river cleaning. The ₹50–100 crore range was an informal comment, not guidance, and its period was not made clear.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even at the top of the ₹50–100 crore range, revenue would be about 1.3–2.6% of trailing sales of ₹3,795 crore, and less on a larger future base. Management says it is proceeding slowly and cautiously.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "On SmartOps, our wastewater initiative, within just 24 months of launching it, we have successfully delivered several notable projects focused on the cleaning of lakes, rivers and kunds and are currently executing 2 sewage treatment plants, one in Matura and the other in Odisha."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think it can range anywhere from INR50 crores to INR100 crores, but we are not able to give you a guidance, yes."
+     }
+    ],
+    "watch": "The technology is unproven at scale, and management itself describes a very cautious, slow ramp-up."
+   },
+   {
+    "name": "WMEL pipeline rehabilitation outside Mumbai (Ahmedabad, New Delhi)",
+    "kind": "geography",
+    "what": "WMEL has historically worked mainly in Mumbai. In September and October 2026 it won World Bank-funded sewer rehabilitation contracts from the Ahmedabad Municipal Corporation and a sewer rehabilitation job from New Delhi's municipal council. The Investor Day deck lists geographical diversification as a growth driver. Rehabilitation grew to about 28% of WMEL's FY26 revenue, up from 17% in FY25.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letters of Award in September and October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2279,
+     "order_value_cr": 417,
+     "capex_cr": null,
+     "target": "WMEL medium-term revenue growth of about 15% to 20% and EBITDA margins above 20%; FY27 order additions of INR700 crores to INR1,200 crores",
+     "market": "Tunnelling: 3,000 km planned next decade vs ~2,500 km"
+    },
+    "numbers_note": "₹417 crore is the sum of ₹351.24 crore from Ahmedabad (including GST) and ~₹66 crore from New Delhi (excluding GST). ₹2,279 crore is WMEL's whole order book at 30 September 2026, not only the new-geography work.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹417 crore of new-city orders, executed over a few years, would add roughly 3–4% of trailing sales of ₹3,795 crore per year, before any further wins. WMEL as a whole was ₹874 crore in FY26, about 24% of consolidated sales.",
+    "earnings_effect": "WMEL runs EBITDA margins of about 21%, compared with an 18%+ company guide. Its H1 FY27 earnings fell because of delayed order releases.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "with an aggregate contract value of ₹351.24 Crore (including GST & excluding provisional sum). Both these projects are funded by World Bank."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total order inflow to date is approximately INR450 crores, contributed by 3 rehabilitation projects and 1 micro tunneling project."
+     }
+    ],
+    "watch": "WMEL's H1 FY27 revenue of ₹318 crore was well below its pace toward the roughly ₹1,000 crore expected for the year. The MD conceded FY27 may miss medium-term guidance."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-29",
+    "what": "Pune-Shirur 6-lane partially elevated highway, 53.4 km, on DBFOT toll mode, with 29-year sub-concession",
+    "customer": "Maharashtra State Infrastructure Development Corporation Limited (MSIDC)",
+    "value_cr": 7300,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "The Project has a sub-concession period of 29 (Twenty-Nine) years including construction period of 4 (four) years commencing from the Appointed Date and a total project cost of ~ Rs. 7,300 Crore."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "910 MLD Panjrapur water treatment plant, a repeat water treatment order",
+    "customer": "Brihanmumbai Municipal Corporation (BMC), per the Investor Day deck",
+    "value_cr": 3145,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "Awarded LoA for construction of 910 MLD Water Treatment Plant at Panjrapur, Maharashtra, valued at INR 3,145 Cr., taking the consolidated order book to INR 15,600 Cr."
+   },
+   {
+    "date": "2026-09-18",
+    "what": "Two World Bank-funded sewer rehabilitation projects in western and eastern Ahmedabad, won by WMEL",
+    "customer": "Ahmedabad Municipal Corporation",
+    "value_cr": 351.24,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "with an aggregate contract value of ₹351.24 Crore (including GST & excluding provisional sum). Both these projects are funded by World Bank."
+   },
+   {
+    "date": "2026-10-06",
+    "what": "Rehabilitation of an old twin-barrel sewer in New Delhi, won by WMEL",
+    "customer": "New Delhi Municipal Council",
+    "value_cr": 66,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "at a contract value of ~Rs. 66 Crore (excluding GST)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 18708,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order Book as on 30-Sep-26 ₹18,708 Cr."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Adani Group",
+    "what": "65:35 joint venture, Adani Welspun Exploration Ltd, holding the MB, B-9 and C-37 offshore blocks near Mumbai High",
+    "opens": "Oil and gas exploration and production, a business new to WEL",
+    "value_cr": 500,
+    "doc": "P1",
+    "quote": "Adani Welspun Exploration Ltd (AWEL), a 65:35 JV between the Adani Group and WEL"
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "partnership",
+    "with": "ONGC, under a DGH order",
+    "what": "AWEL may use ONGC's offshore platforms, the TCPP processing platform and the Hazira plant on a toll basis to evacuate and process gas; the formal agreement is under process",
+    "opens": "Much lower capital cost and an earlier route to first gas, targeted for FY29",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Agreement with ONGC for sharing of Infrastructure under process"
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "acquisition",
+    "with": "Welspun Corporate Services Limited (Welspun Group)",
+    "what": "20% stake in a group-wide shared corporate-services company, which becomes an associate",
+    "opens": "Centralised HR, legal, tax and advisory services shared across the Welspun Group; no new market",
+    "value_cr": 0.0002,
+    "doc": "F012",
+    "quote": "representing 20% of the total paid-up equity share capital of WCSL at a consideration of Rs. 20,000/-."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A government policy from June 2025 lets private gas producers use ONGC's existing infrastructure, which made AWEL's lower-cost development route possible",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So they have finalized the facilities that we can use under the policy of the infrastructure sharing, which the MoPNG had come out in June 2025."
+   },
+   {
+    "condition": "Supply chain disruptions caused by geopolitical developments hurt execution and input availability",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Firstly, we experienced supply chain disruptions arising from the ongoing geopolitical developments, resulting in a volatile and uncertain operating environment."
+   },
+   {
+    "condition": "Mumbai debris-disposal restrictions and BMC work suspensions over air quality slowed the large Mumbai water projects",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Execution had experienced temporary disruptions due to restrictions on the disposal of the excavated debris and temporary suspension of activities by BMC in view of Mumbai's air quality conditions."
+   },
+   {
+    "condition": "The road ministry now reimburses bitumen at actual cost and pays hybrid-annuity projects monthly, easing cost pressure",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "the Ministry of Road Transport has come up with the clear official guidelines that the cost of bitumen will be on actuals rather than based on WPI CPI."
+   },
+   {
+    "condition": "China announced an export ban on tunnel boring machines; WMEL says it sources from Japan and Germany and sees no impact",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We so far have not been buying Chinese TBMs at all."
+   }
+  ],
+  "summary": "Most of Welspun Enterprises' business is its existing water, road and tunnelling work. The genuinely new items are the 35% stake in an offshore gas joint venture with Adani and its first large toll road. In July 2026 the gas venture won approval to use ONGC's infrastructure, cutting estimated project capex by US$300–400 million, with first gas targeted for FY29. WEL has invested about ₹500 crore, but revenue cannot be sized from the documents and management has not ruled out selling the stake instead. The Pune-Shirur toll road (₹7,300 crore project cost, ~₹5,400 crore EPC) is the largest single growth driver. Guided revenue is ₹300–400 crore in FY27, cut from ₹500–600 crore in May, and ₹1,000–1,200 crore in FY28, roughly a fifth to a quarter of company sales. Smaller additions include long-term water O&M contracts (about ₹5,000–5,400 crore of backlog), the Smart Ops wastewater technology (informally ₹50–100 crore) and WMEL's first rehabilitation orders outside Mumbai (about ₹417 crore). Reported profit is boosted by asset-sale gains: the latest quarter's 39.5% margin includes a ₹194 crore gain, and the Aunta-Simaria sale (EV ~₹1,000 crore) is now expected in Q3 FY27 rather than Q2. Unproven items include the development-plan approval for the gas field, the toll project's appointed date and traffic, and WMEL's H2 recovery.",
+  "nothing_new_because": null
+ }
+}

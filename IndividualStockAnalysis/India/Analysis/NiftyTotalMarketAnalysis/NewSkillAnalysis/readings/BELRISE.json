@@ -1,0 +1,1064 @@
+{
+ "symbol": "BELRISE",
+ "stamp": "af1cc6b1b21bd6a7f33b7adf1484cf4b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:01",
+ "usage": {
+  "input": 139822,
+  "output": 19595,
+  "seconds": 150
+ },
+ "cost_usd": 0.951188,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10186.0,
+   "sales_prev_ttm_cr": 9057.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2746.0,
+   "sales_growth_latest_quarter": 0.16652506372132536,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 330
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867131",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752800",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651609",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524910",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448854",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859608",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106745314",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Scheme of Arrangement — the approval of Scheme of Arrangement with its wholly owned subsidiart",
+    "doc_id": "106437316",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Belrise Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437894",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437905",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press release providing highlights of the unaudited financial results, both (standalone and consolidated) for the quarter and half year ended September 30, 2025.\".",
+    "doc_id": "106438042",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'KPI for the quarter ended September 30, 2025'.",
+    "doc_id": "106439937",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106468476",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106468478",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates on incorporation of step down wholly owned subsidiary company",
+    "doc_id": "106469278",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472916",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Entering into an Exclusive Teaming and Strategic Agreement",
+    "doc_id": "106474265",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Sale of Shares by Promoter Group",
+    "doc_id": "106475002",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Entering into an Exclusive Teaming and Strategic Agreement",
+    "doc_id": "106475498",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — acquisition of aerospace equipments in a liquidation process through its subsidiaries",
+    "doc_id": "106505552",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — The Board of Directors has approved the unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106514767",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Belrise Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514773",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Amalgamation/Merger — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 Scheme of Amalgamation amongst Badve Autocomps Private Limited (Transferor Company 1), Eximius Infra Tech Solutions Private Limited(Transferor Company 2) (collectively referred to as Transferor Companies) and Belrise Industries Limited (Transferee Company) and their respective shareholders",
+    "doc_id": "106514814",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Press release providing highlights of the unaudited financial results, both (standalone and consolidated) for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106514830",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Presentation Scheme of Amalgamation amongst Badve Autocomps Private Limited (Transferor Company 1), Eximius Infra Tech Solutions Private Limited(Transferor Company 2) (collectively referred to as Transferor Companies) and Belrise Industries Limited (Transferee Company) and their respective shareholders Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106514847",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Key Performance Indicators ( KPIs ) of the Company for the quarter ended December 31, 2025",
+    "doc_id": "106522230",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Incorporation of a step-down Wholly-owned Subsidiary (WOS)",
+    "doc_id": "106524825",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Signing of Share Purchase Agreement",
+    "doc_id": "106560445",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \" Press Release pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 \".",
+    "doc_id": "106560456",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Issue of Commercial Paper",
+    "doc_id": "106562697",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting under Regulations 30 and 33 read with Part A of Schedule IIIof the Securities and Exchange Board of India (Listing Obligations and Disclosure RequirementsRegulations), 2015, as amended (\"SEBI Listing Regulations\")",
+    "doc_id": "106638394",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Press Release — a press release dated May 24, 2026, titled \"Press Release pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015, as amended (\"SEBI Listing Regulations\")\".",
+    "doc_id": "106638398",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates on Key performance indicators of the Company for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106638834",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Resignation — Resignation of Mr Manish Kumar as Company Secretary & Compliance Officer of the company w.e.f. Jun 12, 2026.",
+    "doc_id": "106662637",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662777",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "Outcome of Board Meeting — The Board of Directors of Belrise Industries Ltd has appointed Mr. Siddhesh Mandke-as a Company Secretary & Compliance Officer of the Company and KMP with effect from 14th June 2026.",
+    "doc_id": "106662913",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — General Updates under Regulation 30(5) of the listing regulation",
+    "doc_id": "106663208",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — General Updates under Regulation 30(5) of the listing regulation",
+    "doc_id": "106663216",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Scheme of Arrangement — We wish to inform that the Company has received observation letters in terms of Regulation 37 of the Listing Regulations from National Stock Exchanges of India Limited and BSE Limited both dated July 3, 2026 with \"no adverse observations\" regarding scheme amalgamation (Merger by Absorption) amongst Badve Autocomps Private Limited, Eximius Infra Tech Solutions Private Limited and Belrise Industries",
+    "doc_id": "106686572",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106696706",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697598",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates on QIP",
+    "doc_id": "106702131",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Agreements — Belrise Industries Limited has informed the Exchange that the Board of Directors of the Company has approved the acqusition of india tipper body business of Hyva (india) Pvt. Ltd. vide entering into Business Transfer Agreement (\"BTA\") at a consideration of USD 5.65 million (approximately INR 543.88 Million)",
+    "doc_id": "106723715",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Belrise Industries Limited has acquired india tipper body business of Hyva (india) Pvt. Ltd.\".",
+    "doc_id": "106723725",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Belrise Industries Limited has submitted to the Exchange:1. The Unaudited Standalone and Consolidated Financial Results ( Financial Results ) for the quarter ended June 30, 2026; 2. Limited Review Report issued by statutory auditor on the Financial Results for the quarter ended June 30, 2026; 3. An unmodified opinion on the Financial Results for the quarter ended June 30, 2026; 4. Recommendation o",
+    "doc_id": "106745246",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — Belrise Industries Limited has informed the Exchange: Press Release pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015, as amended (\"SEBI Listing Regulations\").",
+    "doc_id": "106745342",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates Key Performance Indicators of the Company as a continuous disclosure requirement as per SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018 ( SEBI ICDR Regulations ) and Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulation ).",
+    "doc_id": "106745364",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates - Monitoring Agency Report for the quarter ended on June 2026.",
+    "doc_id": "106745384",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — the clarification on the outcome of Board Meeting",
+    "doc_id": "106750867",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Action(s) initiated or orders passed — receipt of orders passed",
+    "doc_id": "106836915",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Agreements — Belrise Industries Limited (\"Company\") has informed the Exchange that the Company has entered into License and Technical Assistance agreement ( Agreement ) with Yamato Co., Ltd. Japan",
+    "doc_id": "106840642",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Belrise Industries Limited has submitted to the Exchange, the Unaudited standalone and consolidated financial results for the quarter and half year ended onSeptember 30, 2026.",
+    "doc_id": "106859490",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release on unaudited financial results for the quarter and half year ended on Sep 30, 2026\".",
+    "doc_id": "106859622",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Scheme of Arrangement — Scheme of Arrangement between H-One India Private Limited and Belrise Industries Limited",
+    "doc_id": "106859665",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates on proposed incorporation of SPV under section 8 of the Companies Act, 2013",
+    "doc_id": "106859689",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates on Key Performance Indicators of the Company for the quarter ended on September 30, 2026",
+    "doc_id": "106859925",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) initiated or orders passed — Belrise Industries Limited has informed the Exchange that the Company is in receipt of Order-in-Appeal passed by the Commissioner of Customs (appeals), Mumbai Zone -III",
+    "doc_id": "106868200",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) taken or orders passed — Belrise Industries Limited has informed the Exchange that the Company is in receipt of Order-in-Appeal passed by the Commissioner of Customs (Appeals), Mumbai Zone-III",
+    "doc_id": "106868206",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Belrise Industries makes metal, plastic and proprietary automotive parts for Indian and global vehicle makers. Its products include chassis, exhaust systems, body-in-white parts, polymer parts, suspensions, steering columns and brakes. It also runs a commodity trading business, which is shrinking: trading revenue was ₹402 crore in Q2 FY27, down 18%, against manufacturing revenue of ₹2,344 crore, up 26%, within total revenue of ₹2,746 crore. Of manufacturing revenue in Q2 FY27, two- and three-wheelers made up 79.7%, passenger vehicles 5.4%, commercial vehicles 9.6% and others (including aerospace, defence and renewables) 5.3%. The company has 27 plants, including one in France (SDM) and one in the UK (Chester Hall).",
+  "new": [
+   {
+    "name": "Aerospace and defence manufacturing (SDM France, Chester Hall UK)",
+    "kind": "business_line",
+    "what": "Belrise bought aerospace equipment and business out of a French liquidation (SDM) for €350,000. It then bought Chester Hall, a UK maker of aero-engine, nacelle and satellite parts, for £13.2 million. These deals put it into the supply chains of the largest aircraft OEMs. Chester Hall won its first order since the acquisition, an extension with price increases on track beams, and one Indian plant has received AS9100 certification so work can later move to India.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "SDM in Q3 FY26 (January 2026); Chester Hall share purchase agreement signed 18 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the medium term, upwards of 10% of revenues from aerospace and defence; last quarter guided more than 10% of manufacturing revenues over the next 12-18 months, through a mix of organic growth and acquisitions",
+     "market": null
+    },
+    "numbers_note": "Management estimates aerospace at 2.5%-3.5% of manufacturing revenue in Q2 FY27. That is roughly ₹59-82 crore on ₹2,344 crore of quarterly manufacturing revenue, but the company did not state it in rupees. Chester Hall's CY25 revenue was over £18.5 million and EBITDA about £2.1 million; SDM's estimated FY27 revenue is €3-4 million. The documents give no exchange rate for GBP or EUR, so these are not converted.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Today aerospace is 2.5%-3.5% of manufacturing revenue, which is about 2%-3% of total sales. Management targets upwards of 10% of revenues in the medium term, partly through acquisitions not yet made, so 5%-10% of total sales is the reachable band on what has been shown.",
+    "earnings_effect": "Management says the segment will be accretive to EBITDA margin and ROCE, and Chester Hall's ROCE is over 20%. SDM booked a one-time operating loss of ₹9.47 crore in Q4 FY26 and is expected to be EBITDA positive in 2027.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Unable to quantify exactly, but I think a good order of estimate would be that it would be anywhere between, say, 2.5%-3.5% of our manufacturing revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "In general, we see the aerospace segments being accretive to our overall EBITDA margins."
+     },
+     {
+      "doc": "T3",
+      "quote": "On the financial side, Chester Hall delivers revenues of over GBP18.5 million in calendar year 2025, with an EBITDA of approximately GBP2.1 million and a ROCE or return on capital employed of over 20%."
+     }
+    ],
+    "watch": "Reaching 10% depends on further acquisitions and on moving work to India, and neither has happened yet."
+   },
+   {
+    "name": "Consumer electronics: CNC fixtures for a large American smartphone maker's ecosystem",
+    "kind": "business_line",
+    "what": "After 18 months of qualification, Belrise won a maiden order for CNC fixtures used in the manufacturing operations of the ecosystem of one of the largest American smartphone makers. Fixtures change with every model and variant, so management calls the business recurring. It is also in talks on main-logic-board and final-assembly fixtures and, later, on components.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Q2 FY27 (announced November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No target: 'I think it's too early for a long-term aspiration for this business.'",
+     "market": "A multi-hundred million dollar market only for this particular OEM and their ecosystem globally"
+    },
+    "numbers_note": "The order value is not stated; management describes it as modest and relatively small.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives no revenue, order value or target, and calls the first order relatively small. The only sizing is a market described as multi-hundred million dollars, so nothing supports a share band.",
+    "earnings_effect": "Management describes it as an opportunity to build a high-margin recurring business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our first order comes from the ecosystem of one of the largest American smartphone manufacturers for the supply of CNC fixtures used in their manufacturing operations."
+     },
+     {
+      "doc": "T1",
+      "quote": "This gives us an opportunity to build a high-margin recurring business."
+     }
+    ],
+    "watch": "The business is a few weeks old with a small first order, and it is unproven whether the company can widen it to other fixture types or components."
+   },
+   {
+    "name": "Complete chassis and body assemblies (Tier-0.5): CV chassis at Dharwad and 3W body at Sambhajinagar",
+    "kind": "capacity",
+    "what": "Belrise won two programs in which it supplies complete assemblies rather than parts. The first is complete heavy-truck chassis frames for a leading Indian CV OEM from a new Dharwad plant. The second is complete body and chassis for a top-selling three-wheeler, as second source, from a new Sambhajinagar plant. Both start production in Q1 FY28, and the three-wheeler body is a product category Belrise was not in before.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Orders won in Q2 FY27; start of production Q1 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 250,
+     "capex_cr": null,
+     "target": "Dharwad INR 1,500-2,000 million and Sambhajinagar INR 1,000-1,200 million annual revenue at peak",
+     "market": null
+    },
+    "numbers_note": "₹250 crore is the lower end of the combined peak annual revenue stated: Dharwad ₹150-200 crore plus Sambhajinagar ₹100-120 crore, so ₹250-320 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Combined peak revenue of ₹250-320 crore is 2.5%-3.1% of the ₹10,186 crore trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "at peak capacity, we expect this facility to generate annual revenues of INR 1,500-2,000 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "At peak capacity, we expect this facility to contribute approximately INR1,000-1,200 million in annual revenue."
+     }
+    ],
+    "watch": "Both plants still have to start up in Q1 FY28 and ramp to peak, and replicating the work at other OEM sites is only an ambition."
+   },
+   {
+    "name": "Renewable energy: sheet-metal assemblies for a US solar tracker maker",
+    "kind": "business_line",
+    "what": "Belrise began supplying solar structures to a large global solar tracker manufacturer in Q2 FY26. It is now expanding a facility to make sheet-metal assemblies supporting about 2.5 GW a year for that customer, with production from Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Initial supplies Q2 FY26; new set-up production Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 150,
+     "capex_cr": null,
+     "target": "Annual revenue in excess of INR1,500 million at peak volumes",
+     "market": null
+    },
+    "numbers_note": "₹150 crore is the stated peak annual revenue (more than INR1,500 million).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Peak revenue of more than ₹150 crore is about 1.5% of ₹10,186 crore trailing sales. Growth beyond that depends on orders not yet won.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "At peak volumes, the facility is expected to generate annual revenue in excess of INR1,500 million."
+     },
+     {
+      "doc": "T5",
+      "quote": "Seventh, in this quarter, we also initiated supplies for solar structures to a large global solar tracker manufacturer."
+     }
+    ],
+    "watch": "The business depends on a single customer, and ramp-up only starts in Q4 FY27."
+   },
+   {
+    "name": "Proprietary suspensions, steering columns and brakes",
+    "kind": "product",
+    "what": "Belrise has built its own suspension, steering column and braking products, developed in-house and with Italian and Japanese partners. The suspension business now has six OEM customers, steering columns four, and brakes are being extended to complete brake assemblies for a three-wheeler OEM. Management says about 80% of the two-wheeler content-per-vehicle gain came from proprietary products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Suspension orders began with an Italian two-wheeler OEM; the customer count grew from 2 at the start of FY26 to 6 by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Each of suspension, steering columns and high-tensile components can be a multi-hundred crore business over the next two to three years",
+     "market": null
+    },
+    "numbers_note": "The company declined to give FY26 suspension revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management sees each vertical becoming a 'multi-hundred crore' business. Against ₹10,186 crore of trailing sales growing at mid-teens, the suspension, steering and braking lines together would most plausibly be a low-single-digit share.",
+    "earnings_effect": "Management expects slightly higher EBITDA margins because the company owns the IP.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I think it would be pretty fair to say that each of them going forward can be multi-hundred crore businesses."
+     },
+     {
+      "doc": "T5",
+      "quote": "Apart from that, our foray into proprietary components like steering column, suspension, braking, filtration system, all of which we own the IP for, will have slightly higher EBITDA margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "With six OEMs now onboard in our suspension category, we see growing acceptance across the industry"
+     }
+    ],
+    "watch": "No revenue is disclosed, and the company faces established suspension makers."
+   },
+   {
+    "name": "High-tensile steel via H-One India and the H-One Japan technology tie-up",
+    "kind": "technology",
+    "what": "H-One India, acquired in March 2025, gave Belrise high-tensile steel forming and tool design. A technology collaboration with H-One Japan, concluded in Q1 FY27, extends this to 1,470 MPa. The capability helped win 59 EV assemblies, plus tooling and automation, from a leading Indian four-wheeler OEM, and it supports a push into passenger and commercial vehicles.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "H-One acquired 28 March 2025; Japan tie-up concluded Q1 FY27",
+    "numbers": {
+     "revenue_cr": 60,
+     "revenue_period": "Q2 FY26 (quarter)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "H-One subsidiary can easily go to INR400 to INR450 crores revenue in the next 24 months (stated November 2025)",
+     "market": null
+    },
+    "numbers_note": "Revenue of about INR600 million in Q2 FY26 is the latest figure given; capacity utilisation was 40%-45% at the time.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A target of ₹400-450 crore is about 4%-4.4% of ₹10,186 crore trailing sales.",
+    "earnings_effect": "Margins were 'inching towards' the consolidated level after a turnaround. Management expects it can double revenue with little or no capex.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So we feel that this H-One subsidiary can easily go to INR400 to INR450 crores or INR4,000 to INR4,500 million revenue in the next 24 months."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have been selected to manufacture 59 unique assemblies as part of their localization program for one of their highest-selling EV models."
+     }
+    ],
+    "watch": "No update on H-One revenue has been given since November 2025, and Indian OEM adoption of high-tensile parts is still under discussion."
+   },
+   {
+    "name": "Merger of promoter entities Badve Autocomps and Eximius Infra Tech",
+    "kind": "acquisition",
+    "what": "The board approved absorbing two promoter-owned companies with about ₹2,100 crore of FY25 revenue, at 8.3x P/E. This adds two-wheeler plastics share, complete fairing assemblies and copper bus bars for electric four-wheelers. The exchanges gave 'no adverse observations' in July 2026, and the NCLT application is pending.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 31 January 2026",
+    "numbers": {
+     "revenue_cr": 2117,
+     "revenue_period": "FY25 combined gross revenue (BAPL ₹1,421 crore + EITSPL ₹696 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Incremental INR10 billion (₹1,000 crore) of revenue net of related-party eliminations",
+     "market": null
+    },
+    "numbers_note": "Gross revenue of 14,211m + 6,956m INR, which includes subsidy income, is converted at 10 million per crore. Net addition after related-party eliminations is about ₹1,000 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A net ₹1,000 crore addition is about 9.8% of ₹10,186 crore trailing sales, and less against future grown sales.",
+    "earnings_effect": "Management calls it EPS, EBITDA and PAT accretive: the entities run at 12%-13% EBITDA margins with combined PAT of about ₹112 crore, and promoter holding rises from about 66.5% to 67.9%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "net of related party eliminations, we expect an incremental INR10 billion of revenue to be added to Belrise, along with a margin uplift driven by the internal RPT net-offs."
+     },
+     {
+      "doc": "T4",
+      "quote": "So in that sense, of course, it should be EBITDA accretive as well as PAT accretive."
+     },
+     {
+      "doc": "T1",
+      "quote": "we expect it to happen maybe at the fag end of Q4 FY27 or at Q1 FY28."
+     }
+    ],
+    "watch": "The merger still needs NCLT approval, and it is a related-party deal whose growth the company will not discuss."
+   },
+   {
+    "name": "Hyva India tipper body business",
+    "kind": "acquisition",
+    "what": "Belrise agreed to buy the Indian tipper body business of Hyva, a JOST Werke subsidiary, on a slump-sale basis. The deal brings three plants in Pune, Jamshedpur and Bangalore, supplies to all five leading CV OEMs, and entry into a European CV OEM. It pairs with the Dharwad chassis win to cover heavy fabrication on trucks, and possibly armoured vehicles.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Business transfer agreement approved 4 August 2026; completion expected Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 54.39,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹54.39 crore is the purchase consideration (USD 5.65 million, about INR 543.88 million at the rate in the filing), not a revenue figure. The business's revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue for the acquired business is given, so its share cannot be sized.",
+    "earnings_effect": "Management says the business has high ROCE and was bought at an attractive valuation; acquisitions must be EPS and ROCE accretive from day one.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "has approved the acquisition of India Tipper body business of Hyva (India) Pvt. Ltd which is a subsidiary of JOST Werke SE on slump sale basis vide entering into Business Transfer Agreement (“BTA”) at a consideration of USD 5.65 million (approximately INR 543.88 million)"
+     },
+     {
+      "doc": "T2",
+      "quote": "Based on CY2025 financials, the business generated high ROCE, and we have agreed to acquire it at a very attractive valuation."
+     }
+    ],
+    "watch": "Closing was still pending, and the revenue of the business has not been disclosed."
+   },
+   {
+    "name": "Defence: Plasan Sasa teaming agreement for armoured vehicles",
+    "kind": "partnership",
+    "what": "Belrise signed a three-year exclusive teaming agreement with Israel's Plasan Sasa. Under it, Belrise will bring Plasan's ATEMM all-terrain electric platform to Indian defence buyers and become a manufacturing partner for Plasan's global supply chain. It already exports parts to Plasan, though progress is gradual because of geopolitics.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement dated 22 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is given for defence on its own; it is counted inside the aerospace and defence goal.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "has entered into an exclusive Teaming and Strategic Agreement on December 22, 2025"
+     },
+     {
+      "doc": "T2",
+      "quote": "we are already supplying parts to Plasan. We are exporting them to the Israel markets."
+     }
+    ],
+    "watch": "Indian defence tenders have not yet been won, and supplies to Israel depend on the geopolitical situation."
+   },
+   {
+    "name": "Yamato licence: filters and resin intake manifolds",
+    "kind": "partnership",
+    "what": "Yamato of Japan has granted Belrise exclusive Indian rights to make and sell air filters, oil filters and resin air intake manifolds for automotive and industrial OEMs. Yamato will support design, development, testing and manufacturing. The licence also opens the filter aftermarket.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreement filed 2 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Under the agreement, Yamato has granted exclusive rights to manufacture and sell three product lines in India, including air filters, oil filters, and resin air intake manifolds for both automotive and industrial equipment OEMs."
+     }
+    ],
+    "watch": "No orders have been announced yet under the licence."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-25",
+    "what": "Complete exhaust systems and other metal components for the highest-selling model, production from Q4 FY27; peak annual revenue about ₹220 crore",
+    "customer": "One of the largest Japanese two-wheeler OEMs",
+    "value_cr": 220,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "This program is expected to generate peak annual revenues of approximately INR220 crores, with production commencing in Q4 of this fiscal year."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Complete chassis assemblies for heavy CV platforms from a new Dharwad plant, ramp-up Q1 FY28; peak annual revenue ₹150-200 crore",
+    "customer": "One of India's leading commercial vehicle OEMs",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "at peak capacity, we expect this facility to generate annual revenues of INR 1,500-2,000 million."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Sheet-metal assemblies supporting 2.5 GW a year of solar trackers, production from Q4 FY27; peak annual revenue above ₹150 crore",
+    "customer": "One of the largest solar tracker manufacturers in the United States",
+    "value_cr": 150,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "At peak volumes, the facility is expected to generate annual revenue in excess of INR1,500 million."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Complete three-wheeler body and chassis assemblies as second source, from a new Sambhajinagar plant, production from Q1 FY28; peak annual revenue ₹100-120 crore",
+    "customer": "One of India's largest three-wheeler OEMs",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "At peak capacity, we expect this facility to contribute approximately INR1,000-1,200 million in annual revenue."
+   },
+   {
+    "date": "2026-05-25",
+    "what": "Exhaust systems and fuel tanks from a Bangalore brownfield expansion; peak annual revenue ₹90 crore",
+    "customer": "One of the fastest-growing two- and three-wheeler OEMs",
+    "value_cr": 90,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Production for these programs will be supported through a brownfield expansion at our Bangalore facility, with production slated to begin in Q2 FY '26-'27 and a peak annual revenue of INR90 crores."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Chassis system for a high-selling model, production from Q4 FY27; annual revenue above ₹65 crore",
+    "customer": "One of the fastest-growing two- and three-wheeler OEMs",
+    "value_cr": 65,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The program is expected to generate annual revenue in excess of INR650 million and will be added to our existing brownfield facility in Bangalore, with start of production expected in Q4 of this fiscal year."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Two-wheeler chassis for an existing model at Sambhajinagar, ramp-up from Q4 FY27; annual potential about ₹50 crore",
+    "customer": "One of the country's largest two-wheeler OEMs",
+    "value_cr": 50,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Supplies are expected to ramp up from Quarter 4 of this fiscal year, with the program representing an annual revenue potential of approximately INR500 million."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "59 assemblies for a high-selling EV, plus design of tooling, fixtures and automation",
+    "customer": "A leading Indian commercial four-wheeler OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have been selected to manufacture 59 unique assemblies as part of their localization program for one of their highest-selling EV models."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Maiden order for CNC fixtures",
+    "customer": "Ecosystem of one of the largest American smartphone manufacturers",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Our first order comes from the ecosystem of one of the largest American smartphone manufacturers for the supply of CNC fixtures used in their manufacturing operations."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Extension order for engine nacelle track beams at Chester Hall, with volume and price increases",
+    "customer": "The world's largest aircraft OEM",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "During the quarter, Chester Hall secured an extension order booking for track beams on a legacy program for one of the largest aircraft platforms of the world's largest aircraft OEM."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-18",
+    "kind": "acquisition",
+    "with": "Chester Hall Precision Engineering Holdings (UK)",
+    "what": "100% acquisition for £13.2 million, at about 6x EV/EBITDA",
+    "opens": "Aero-engine, nacelle and satellite parts for the largest aircraft and engine OEMs",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "has signed a Share Purchase Agreement on March 18, 2026 with the shareholders of Chester Hall Precision Engineering Holdings Limited"
+   },
+   {
+    "date": "2026-01-22",
+    "kind": "acquisition",
+    "with": "Assets of SAS Société Dupuis Mécanique (France), now Belrise SDM",
+    "what": "Aerospace equipment bought in a court-ordered liquidation sale for €350,000",
+    "opens": "Machined aerostructure parts for Airbus-type, combat aircraft, helicopter and robotics OEMs",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "the Company through its subsidiaries has acquired certain aerospace-related equipment for a total consideration of Euro 350,000 (inclusive of all applicable taxes)."
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "partnership",
+    "with": "Plasan SASA (Israel)",
+    "what": "Three-year exclusive teaming and strategic agreement",
+    "opens": "Indian defence tenders for the ATEMM armoured platform and supply into Plasan's global supply chain",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has entered into an exclusive Teaming and Strategic Agreement on December 22, 2025"
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "acquisition",
+    "with": "Hyva (India) Pvt. Ltd. (JOST Werke group)",
+    "what": "Slump-sale purchase of the India tipper body business",
+    "opens": "Tipper bodies, three plants, and entry into a European CV OEM",
+    "value_cr": 54.39,
+    "doc": "F036",
+    "quote": "has approved the acquisition of India Tipper body business of Hyva (India) Pvt. Ltd which is a subsidiary of JOST Werke SE on slump sale basis vide entering into Business Transfer Agreement (“BTA”) at a consideration of USD 5.65 million (approximately INR 543.88 million)"
+   },
+   {
+    "date": "2026-01-31",
+    "kind": "acquisition",
+    "with": "Badve Autocomps Pvt. Ltd. and Eximius Infra Tech Solutions Pvt. Ltd. (promoter entities)",
+    "what": "Scheme of amalgamation into Belrise at 8.3x FY25 P/E",
+    "opens": "About ₹1,000 crore of net revenue, a larger share of two-wheeler plastics, and copper bus bars for EVs",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "net of related party eliminations, we expect an incremental INR10 billion of revenue to be added to Belrise, along with a margin uplift driven by the internal RPT net-offs."
+   },
+   {
+    "date": "2026-08-17",
+    "kind": "technology_tie_up",
+    "with": "H-One Japan",
+    "what": "Technology collaboration on high-tensile steel",
+    "opens": "High-tensile steel applications up to 1,470 MPa for passenger and commercial vehicles",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we have also now successfully concluded our technology collaboration with H-One Japan during this quarter, thus strengthening our capabilities for high tensile steel applications up to 1470 megapascal"
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "licence",
+    "with": "Yamato Co., Ltd. (Japan)",
+    "what": "Licence and technical assistance agreement",
+    "opens": "Air filters, oil filters and resin intake manifolds for Indian automotive and industrial OEMs, plus the aftermarket",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "to grant license and render technical assistance to the company on design, development, testing and manufacturing support for the Products, including air filters, oil filters and resin air intake manifold products, for Indian Automotive and Industrial OEMs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel, polymer, energy and labour costs rose with the oil crisis and minimum-wage hikes. Margins fell to 11.5% in Q1 FY27 and recovered to 12.0% in Q2 FY27 as costs were passed through.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Input costs, particularly steel and polymer, remained elevated through Q1 FY27."
+   },
+   {
+    "condition": "The GST rate cut lifted vehicle demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The sector benefited significantly from the GST rate cut introduced by the Indian government late last year, which provided demand stimulus."
+   },
+   {
+    "condition": "Vehicle maker volumes have been strong.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, OEM growth has been quite strong, which has been definitely a benefit to all, especially automotive Tier-1s, where there is exposure to multiple different OEMs"
+   },
+   {
+    "condition": "Global aircraft and engine OEMs are looking to localise manufacturing in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "What this signals fundamentally is they are looking at India very seriously in terms of their ecosystem"
+   },
+   {
+    "condition": "Lightweighting and crash-safety needs favour high-tensile steel.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "We strongly believe that high-tensile technology will see wider adoption in India over the next few years"
+   }
+  ],
+  "summary": "Belrise is mainly a two-wheeler metal parts maker; two- and three-wheelers are about 80% of manufacturing revenue. It is adding several new lines at once: aerospace and defence (French and UK acquisitions plus the Plasan teaming), a first consumer-electronics fixtures order, solar tracker assemblies, and complete truck-chassis and three-wheeler-body assemblies. Aerospace is the largest of these today at 2.5%-3.5% of manufacturing revenue, and management targets upwards of 10% of revenue in the medium term, partly through acquisitions funded by the ₹1,700 crore QIP, of which about ₹1,200 crore is still unspent. The new assembly plants (₹250-320 crore peak), the solar facility (more than ₹150 crore) and H-One high-tensile steel (target ₹400-450 crore) would each add roughly 1.5%-4% to the ₹10,186 crore trailing sales. The pending promoter-entity merger would add about ₹1,000 crore, roughly 10%, at an accretive price. Management says aerospace, electronics and proprietary parts carry higher margins, but none has disclosed revenue or profit. Most of the new plants start only in Q4 FY27 or Q1 FY28, the electronics order is small, and the aerospace target depends on deals not yet done.",
+  "nothing_new_because": null
+ }
+}

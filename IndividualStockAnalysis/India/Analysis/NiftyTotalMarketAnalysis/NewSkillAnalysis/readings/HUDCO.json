@@ -1,0 +1,833 @@
+{
+ "symbol": "HUDCO",
+ "stamp": "542f1fba2a02b170a1d6d2269c3ff1d5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:01",
+ "usage": {
+  "input": 75078,
+  "output": 14175,
+  "seconds": 110
+ },
+ "cost_usd": 0.583812,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14751.0,
+   "sales_prev_ttm_cr": 11761.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4040.0,
+   "sales_growth_latest_quarter": 0.2550481515998757,
+   "opm_pct": 28.0,
+   "industry": "Financial Institution",
+   "broad_industry": "Finance",
+   "market_value_rank": 254
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854019",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719238",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524221",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447649",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Housing & Urban Development Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435188",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates- Investor Presentation",
+    "doc_id": "106435461",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — ''MoU between HUDCO and IDFC Foundation.",
+    "doc_id": "106452464",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'MoU between HUDCO and NIUA'.",
+    "doc_id": "106453218",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Board meeting held on December 12, 2025.",
+    "doc_id": "106466905",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Report on Re-lodgement of transfer request for physical shares'.",
+    "doc_id": "106475194",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Business Performance of the Company for the quarter & nine-months period ended 31.12.2025'.",
+    "doc_id": "106484413",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Intimation of achievement of Excellent rating in MoU Performance for the Financial Year 2024-25 awarded by Department of Public Enterprises, Ministry of Finance'.",
+    "doc_id": "106486357",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'MoU between HUDCO and Government of Chhattisgarh'.",
+    "doc_id": "106490583",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Report on re-lodgement of transfer request for physical shares'.",
+    "doc_id": "106497310",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Housing & Urban Development Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511459",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates- DIVIDEND @ RS. 1.15/- PER EQUITY SHARE",
+    "doc_id": "106511509",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511739",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Intimation of extension of tenure of Chief Risk Officer'.",
+    "doc_id": "106538248",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539411",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates- ESG RATING",
+    "doc_id": "106555922",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Business Performance for the Financial Year ended 31st March, 2026'.",
+    "doc_id": "106576440",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106581566",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges'.",
+    "doc_id": "106586622",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Updates — 'MoUs between HUDCO and NBCC'.",
+    "doc_id": "106587599",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Initial Disclosure to be made by an entity identified as Large Corporate'.",
+    "doc_id": "106606197",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Housing & Urban Development Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622447",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Housing & Urban Development Corporation Limited has informed the Exchange that Board at its meeting held on 14.05.2026, recommended final dividend of Rs. 1.50/- per equity share for FY 2025-26.",
+    "doc_id": "106622596",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Updates on Financial Results",
+    "doc_id": "106622673",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Investor Presentation on financial results for quarter and year ended on 31.03.2026.",
+    "doc_id": "106622709",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106624067",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates- Investor Presentation updated",
+    "doc_id": "106625239",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — General Updates- MOU between HUDCO and the Government of Gujarat",
+    "doc_id": "106666046",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — ''Business Performance for the Quarter Ended 30th June, 2026\".",
+    "doc_id": "106682177",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'MoU between HUDCO and the Government of Bihar'.",
+    "doc_id": "106685777",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges for the quarter ended 31.03.2026'.",
+    "doc_id": "106693767",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'MoU between HUDCO and the Government of Odisha'.",
+    "doc_id": "106694986",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Housing & Urban Development Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711839",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates- Board approves 1st Interim Dividend @ Rs.1.25 per equity share",
+    "doc_id": "106711866",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates- Investor Presentation on Financial Results for the quarter ended 30.06.2026",
+    "doc_id": "106712215",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates- BRSR 2025-26",
+    "doc_id": "106717928",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Corporate Disclosure'.",
+    "doc_id": "106766155",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'MoU between HUDCO and the Government of Bihar'.",
+    "doc_id": "106766507",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'ESG Rating assigned to the Company'.",
+    "doc_id": "106767786",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates - ESG Rating assigned by SES ESG Research Pvt Ltd",
+    "doc_id": "106780839",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates - ESG Rating",
+    "doc_id": "106781746",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates - ESG Rating",
+    "doc_id": "106784861",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Corporate Disclosure'.",
+    "doc_id": "106788372",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation regarding extension of tenure of Chief Compliance Officer'.",
+    "doc_id": "106794639",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates- Business Performance for the half year ended 30th September, 2026",
+    "doc_id": "106804007",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESG Rating issued by NSE Sustainability Ratings and Analytics Ltd",
+    "doc_id": "106820504",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges for the quarter ended 30.06.2026.'.",
+    "doc_id": "106824516",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Housing & Urban Development Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844026",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates- Investor Presentation",
+    "doc_id": "106847112",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106867865",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106877084",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Intimation regarding Press Release'.",
+    "doc_id": "106881588",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HUDCO is a government-owned (75% held by the Ministry of Housing and Urban Affairs) lender. It mainly finances state governments and their agencies for housing and urban infrastructure such as roads, ring roads, water, sewerage, metros and airports. Management says about 90% of the book is backed by state government guarantees. Its loan book grew 29% to ₹1.86 lakh crore at September 2026. In the first half of FY27, revenue from operations rose 26% and net profit 31%, while gross NPA fell to about 0.7%. The documents give no segment split of sales, but management says the housing portfolio is shrinking as lending shifts to other urban infrastructure.",
+  "new": [
+   {
+    "name": "Private-sector / PPP project finance (non-sovereign lending), led by Dharavi",
+    "kind": "customer_class",
+    "what": "HUDCO has reopened lending to private developers and PPP concessionaires in five sectors: port, airport, road, energy and real estate. It had stayed out of private-sector lending for about 12 years. It has sanctioned about ₹9,000 crore, covering slum redevelopment, HAM road projects and one renewable energy project. On 8 December 2026 it announced a ₹5,000 crore loan for Phase-I of the Dharavi Redevelopment Project, but no money had been disbursed as of the November call. This moves the company beyond its state-guaranteed borrowers into a new class of customer.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Guidelines were approved and the opening to the private sector announced around November 2025 (T4). The first sanctions came in Q1 FY27 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 9000,
+     "order_value_cr": 5000,
+     "capex_cr": null,
+     "target": "There is no target for funding of the PPP project.",
+     "market": "Under the Urban Challenge Fund, about ₹2 lakh crore is to come from private/PPP participation (T1, T4)."
+    },
+    "numbers_note": "₹9,000 crore is total PPP sanctions; the ₹5,000 crore Dharavi loan (F052) is part of it. T2 had given Q1 private sanctions as about ₹6,000–7,000 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹9,000 crore of sanctions is about 4.8% of the ₹1.86 lakh crore loan book. Interest on it would therefore be roughly 2–5% of sales once fully disbursed, and management has set no target to go beyond that.",
+    "earnings_effect": "Management says PPP lending carries a higher risk premium than state lending, though the market is competitive. Fees will be kept minimal. Borrowers must be investment grade and pass third-party appraisal.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Other than this project, no disbursement has been started under the PPP mode, but we had sanctioned around INR9,000 crores of the PPP projects."
+     },
+     {
+      "doc": "F052",
+      "quote": "Housing and Urban Development Corporation Ltd. (HUDCO), India's premier techno-financing public sector enterprise in the housing and infrastructure sector, is providing Loan of ₹5,000 crore to support Phase-I of the landmark Dharavi Redevelopment Project in Mumbai."
+     },
+     {
+      "doc": "T1",
+      "quote": "Obviously. But it's a very competitive market. But yes, of course, the risk premium with respect to the state government will be more."
+     }
+    ],
+    "watch": "No disbursement has started yet, and private, non-guaranteed credit is the kind of lending behind the company's existing legacy NPAs, about 95% of which are to private entities."
+   },
+   {
+    "name": "Urban Invest Window (UiWIN) and Urban Challenge Fund lending",
+    "kind": "product",
+    "what": "UiWIN is a platform launched in late 2025. It helps urban local bodies map their assets, turn them into bankable projects and reach financial closure, with HUDCO lending against those projects. Management positions it as the channel for the government's Urban Challenge Fund, under which states must bring about ₹1 lakh crore. HUDCO says it is targeting that state share. It also signed an MoU with NIUA to support UiWIN.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched around November 2025 ('We had started the Urban Invest Window recently, last year', T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So we are targeting INR1 lakh crores of the state government requirement.",
+     "market": "Urban Challenge Fund: ₹1 lakh crore central grant, ₹1 lakh crore from states and ₹2 lakh crore from private participation (T1). T4 expects sanctions within about 18 months and disbursement over a further 2–3 years."
+    },
+    "numbers_note": "The ₹1 lakh crore is the total state requirement HUDCO says it is targeting, not a committed HUDCO book. T2 described the split differently (25% grant, 25% state, 50% institutional/private).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If all of the targeted ₹1 lakh crore were won, it would equal more than half of today's ₹1.86 lakh crore book. However, the documents give no figure for what HUDCO has actually sanctioned through UiWIN or the Urban Challenge Fund, so the share cannot be sized.",
+    "earnings_effect": "Management says it will keep its existing spread of about 2% and NIM of about 3% on this business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's a UiWIN, so you win, I win. It is primarily to identify the assets of the ULBs, to create the projects, then their restructuring, and then their financial closure."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we are targeting INR1 lakh crores of the state government requirement."
+     }
+    ],
+    "watch": "There are no sanction or disbursement figures for UiWIN yet, and the Urban Challenge Fund depends on states and cities producing bankable projects."
+   },
+   {
+    "name": "Shift from housing to broader infrastructure finance as an NBFC-IFC",
+    "kind": "business_line",
+    "what": "After RBI classified HUDCO as an infrastructure finance company, it has widened lending beyond housing. It now funds ring roads, expressways, metros, airports, power, water and industrial corridors, and is adding new borrowers. Housing counterpart loans under PMAY are now rarely sought, so the housing share is falling. This diversification is the main driver of the 29% loan-book growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Since the RBI mandate to become an infrastructure finance company (described as recent in T1 and T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 29,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By 2030, we had given an initial guidance two years back that we will be achieving around INR3 lakh crores loan book.",
+     "market": "As per the World Bank report, urban infrastructure needs around INR250 lakh crores by 2050 (T1)."
+    },
+    "numbers_note": "The 29% growth is for the whole loan book, not the infrastructure portion alone. The documents give no split between infrastructure and housing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Infrastructure lending is already most of the incremental book, but the documents never state its share. The company-wide guidance is a ₹3 lakh crore book by 2030, against ₹1.86 lakh crore today.",
+    "earnings_effect": "Management targets a spread of about 2%, NIM of about 3% and ROA of 2–2.2%. Loans reset yearly, and some are moving to quarterly resets, to pass on higher costs.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "By the time RBI has given us a mandate to become infrastructure finance company, we are extending and diversifying our asset base into the various segments."
+     },
+     {
+      "doc": "T2",
+      "quote": "At the same time, once the states are coming for a counterpart requirement under housing, which is not happening so often now, that's why our housing portfolio is reducing."
+     },
+     {
+      "doc": "T1",
+      "quote": "The loan book has grown by 29% and it has become INR1.86 lakh crores."
+     }
+    ],
+    "watch": "Yields fell year on year and quarter on quarter, and competition from banks, NaBFID and NABARD for state infrastructure loans could squeeze spreads."
+   },
+   {
+    "name": "Large ₹1 lakh crore MoUs with states new to big-ticket lending (Gujarat, Bihar, Odisha, Chhattisgarh)",
+    "kind": "geography",
+    "what": "In 2026 HUDCO signed non-binding MoUs of up to ₹1 lakh crore each with Chhattisgarh, Gujarat, Bihar and Odisha, plus a further ₹25,000 crore MoU with Bihar for industrial infrastructure. Management says these are states where it had not been doing large capital-intensive projects. Gujarat is the first, with metro, RRTS and sports infrastructure projects expected to be sanctioned soon.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "January to September 2026 (F009, F028, F030, F032, F038).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 425000,
+     "capex_cr": null,
+     "target": "The MOU is valid till 5 years.",
+     "market": null
+    },
+    "numbers_note": "₹4.25 lakh crore is the sum of the five MoU ceilings (4 × ₹1 lakh crore + ₹25,000 crore). All are non-binding intent, not sanctions.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The MoUs are non-binding ceilings over 2–5 years. Management says total MoUs of ₹7–8 lakh crore have produced a committed sanction pipeline of only about ₹2.5 lakh crore, so conversion cannot be sized from the documents.",
+    "earnings_effect": "Not stated beyond the company-wide spread target of about 2%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Presently, we are more intensively working in around 12, 13 states, and some of the states were not in that kind of bigger capital-intensive projects. So now our emphasis is to work with these kind of states."
+     },
+     {
+      "doc": "F028",
+      "quote": "As per the MoU, HUDCO aims to provide financial assistance of up to Rs. 1,00,000 Crore (Rupees One Lakh Crore) during next two years to identified infrastructure projects, towards overall economic development of the State of Gujarat."
+     }
+    ],
+    "watch": "The MoUs are non-binding, and land acquisition, social and political issues can delay or shrink actual sanctions."
+   },
+   {
+    "name": "Monetisation of own land bank and rental space",
+    "kind": "business_line",
+    "what": "HUDCO is building rental space on its own land so it can earn rental income. This includes about 1 lakh square metres over the next three years. It signed two MoUs with NBCC: one to redevelop an approx. 18,830 sq m plot at Bhikaji Cama Place, New Delhi, and one under which HUDCO will fund NBCC's self-sustainable model projects.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mentioned from November 2025 (T4); the NBCC MoUs were signed on 11 April 2026 (F020).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 1 lakh square meters of the space we will be creating in the next three years of the time",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no rental income, capex or yield figures with which to set this against ₹14,751 crore of sales.",
+    "earnings_effect": "Management expects it to contribute to the bottom line once income starts. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A lot of assets we are monetizing, and around 1 lakh square meters of the space we will be creating in the next three years of the time, and we are expecting that income will start coming from that."
+     },
+     {
+      "doc": "F020",
+      "quote": "With the permission of Government of India, HUDCO shall provide funds for ongoing and upcoming projects of NBCC’s self-sustainable model."
+     }
+    ],
+    "watch": "Construction timelines and rental yields are unstated, and the income is likely to be small against lending income."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "Loan sanctions for H1 FY27",
+    "customer": null,
+    "value_cr": 104592,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "this is to inform that the Company has achieved loan sanctions of Rs. 1,04,592 Crore (provisional, subject to audit) for the half-year ended 30th September, 2026."
+   },
+   {
+    "date": null,
+    "what": "Total PPP/private-sector sanctions (slum redevelopment, HAM roads, one renewable energy project), not yet disbursed",
+    "customer": "Private/PPP concessionaires",
+    "value_cr": 9000,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "HAM projects and one project in the energy sector. Total sanction is INR9,000 crores, but the disbursements have not yet started."
+   },
+   {
+    "date": "2026-12-08",
+    "what": "Loan for Phase-I of the Dharavi Redevelopment Project, Mumbai",
+    "customer": "Dharavi Redevelopment Project",
+    "value_cr": 5000,
+    "new_segment": true,
+    "doc": "F052",
+    "quote": "Housing and Urban Development Corporation Ltd. (HUDCO), India's premier techno-financing public sector enterprise in the housing and infrastructure sector, is providing Loan of ₹5,000 crore to support Phase-I of the landmark Dharavi Redevelopment Project in Mumbai."
+   }
+  ],
+  "order_book": {
+   "value_cr": 300000,
+   "as_of": "2026-09-30 (stated on the 6 November 2026 call as a range of ₹3–4 lakh crore of sanctioned projects; T2 had given about ₹2.5 lakh crore in July 2026)",
+   "doc": "T1",
+   "quote": "We have a pipeline of projects which are sanctioned around between INR3 lakh crores to INR3.5 lakh crores to INR4 lakh crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-17",
+    "kind": "mou",
+    "with": "Government of Gujarat",
+    "what": "Non-binding MoU for financial assistance to identified infrastructure projects over two years",
+    "opens": "A large new state for capital-intensive projects (metro, RRTS, sports infrastructure)",
+    "value_cr": 100000,
+    "doc": "F028",
+    "quote": "As per the MoU, HUDCO aims to provide financial assistance of up to Rs. 1,00,000 Crore (Rupees One Lakh Crore) during next two years to identified infrastructure projects, towards overall economic development of the State of Gujarat."
+   },
+   {
+    "date": "2026-07-03",
+    "kind": "mou",
+    "with": "Government of Bihar",
+    "what": "Term loans over 5 years for urban infrastructure, including land acquisition and 12 satellite towns",
+    "opens": "Satellite-town and land-acquisition financing in Bihar",
+    "value_cr": 100000,
+    "doc": "F030",
+    "quote": "As per the MoU, HUDCO aims to provide term loans to the extent of Rs.1,00,000 Crore (Rupees One Lakh Crore) over a period of 5 years, for various Urban infrastructure projects including land acquisition."
+   },
+   {
+    "date": "2026-07-11",
+    "kind": "mou",
+    "with": "Government of Odisha",
+    "what": "Term loans over 5 years, including for Urban Challenge Fund and economic-region projects",
+    "opens": "Urban Challenge Fund and City Economic Region lending in Odisha",
+    "value_cr": 100000,
+    "doc": "F032",
+    "quote": "As per the MoU, HUDCO aims to provide term loans to the extent of Rs.1,00,000 Crore (Rupees One Lakh Crore) over a period of 5 years, for various Urban infrastructure projects including land acquisition for various Housing and Infrastructure projects under Urban Challenge Fund (UCF)"
+   },
+   {
+    "date": "2026-01-07",
+    "kind": "mou",
+    "with": "Government of Chhattisgarh",
+    "what": "Non-binding MoU for housing and infrastructure financing over five years",
+    "opens": "Larger lending in Chhattisgarh",
+    "value_cr": 100000,
+    "doc": "F009",
+    "quote": "As per this non-binding MoU, HUDCO may provide financial assistance of up to Rs.1,00,000.00 Crore (Rupees One Lakh Crore) during next five years for execution of different housing and infrastructure projects in the State of Chhattisgarh."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "mou",
+    "with": "Government of Bihar",
+    "what": "Financing of industrial infrastructure, including land acquisition, over five years",
+    "opens": "Industrial infrastructure lending",
+    "value_cr": 25000,
+    "doc": "F038",
+    "quote": "As per the MoU, HUDCO aims to provide financial assistance to the extent of Rs. 25,000 Crore (Rupees Twenty-Five Thousand Crore), over a period of five years for development of industrial infrastructure including acquisition of land for the projects."
+   },
+   {
+    "date": "2026-04-11",
+    "kind": "mou",
+    "with": "NBCC (India) Limited",
+    "what": "Two MoUs: redevelopment of a HUDCO-leased plot in New Delhi, and HUDCO funding of NBCC's self-sustainable model projects",
+    "opens": "Asset monetisation and rental income",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "With the permission of Government of India, HUDCO shall provide funds for ongoing and upcoming projects of NBCC’s self-sustainable model."
+   },
+   {
+    "date": "2025-11-24",
+    "kind": "mou",
+    "with": "National Institute of Urban Affairs (NIUA)",
+    "what": "Collaboration on urban infrastructure investment, UiWIN and capacity building",
+    "opens": "Project preparation and capacity building for UiWIN",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "Through this non-binding MoU, parties intend to collaborate for developing programmes of mutual interest on themes related to urban infrastructure & development including infrastructure investment and HUDCO’s Urban Invest Window (UiWIN), organising capacity building programmes"
+   },
+   {
+    "date": "2025-11-22",
+    "kind": "mou",
+    "with": "IDFC Foundation",
+    "what": "MoU; the filing gives no details",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "MoU between HUDCO and IDFC Foundation."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "World Bank, ADB, KfW, AIIB, NDB",
+    "what": "Close working relationship with multilateral banks",
+    "opens": "Multilateral funding and ESG-compliant lending",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are very closely working with the multilateral banks like World Bank, ADB, KfW, AIIB, NDB."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The government's Urban Challenge Fund, together with SASCI interest-free loans to states and higher 16th Finance Commission grants, is pushing bankable urban infrastructure projects.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "With this challenge, government has also announced the Urban Challenge Fund, wherein INR1 lakh crores is the subsidy or the grant portion that the government has decided, and another INR1 lakh crores has to be infused by the state governments."
+   },
+   {
+    "condition": "Rising rates: RBI repo hikes and corporate bond yields near 8% have raised funding costs, and HUDCO has paused bond issuance.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Coming to the bonds as you see, the bond rates are quite elevated these days for the last two, two and a half months. It is hovering around 8%."
+   },
+   {
+    "condition": "The RBI swap window for 5-year dollar borrowings gives currency protection and cheaper funds (about 6.75% all-in), ending the forex losses of FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Further, recent addition in foreign currency exposure, which we have today, is covered under the RBI swap window, which allows for full protection against the currency fluctuations."
+   },
+   {
+    "condition": "RBI placed HUDCO in the NBFC Upper Layer in August 2026, bringing more compliance and exposure-limit monitoring. Management expects little business impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If RBI talks about the Upper Layer, it is regarding the more compliances."
+   },
+   {
+    "condition": "Strong states fund PMAY housing through their own cheaper State Development Loans, and banks, NaBFID and NABARD compete for state lending.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And we are discussing with a lot of states, but good states are arranging their own money through SDL because it is the cheapest form of the money for this non-remunerative sector of housing."
+   }
+  ],
+  "summary": "HUDCO remains a state-backed lender to state governments for housing and urban infrastructure. Its growth (loan book up 29% to ₹1.86 lakh crore) comes from widening into roads, metros, water and other infrastructure as housing loans shrink. The one truly new business is private-sector and PPP project finance, which had been closed for about 12 years. About ₹9,000 crore has been sanctioned, including a ₹5,000 crore Dharavi loan, but nothing had been disbursed by November 2026. That is roughly 5% of the loan book, so it could reach about 2–5% of sales, at a somewhat higher risk premium than state lending. The Urban Invest Window and the Urban Challenge Fund give a large stated opportunity (HUDCO targets the ₹1 lakh crore state share), and new ₹1 lakh crore MoUs with Gujarat, Bihar, Odisha and Chhattisgarh add pipeline. However, these MoUs are non-binding and none can yet be sized in revenue. Management guides to a spread of about 2%, NIM of about 3% and a ₹3 lakh crore book by 2030, while rising bond yields and competition are pressuring yields. What remains unproven is private-credit asset quality, how much of the MoU and Urban Challenge Fund pipeline converts to disbursements, and the rental income from land monetisation.",
+  "nothing_new_because": null
+ }
+}

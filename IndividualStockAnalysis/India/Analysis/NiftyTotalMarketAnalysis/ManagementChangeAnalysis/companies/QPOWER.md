@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## QPOWER — QUALITY POWER ELECTRICAL EQUIPMENTS Ltd.
 
@@ -13,19 +13,19 @@
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform that at the Board Meeting held today, the Board of Directors have, based on the recommendation of the Nomination and Remuneration Committee, approved the appointment of Mr. Sanjog Mhatre (PAN: ABNPM6700F) as Chief Executive Officer (CEO) of the Company with effect from February 4, 2026.” — [2026-02-04 Appointment](https://nsearchives.nseindia.com/corporate/QPOWER1234_04022026191925_Outcome_signed_final.pdf) · [2026-02-04 Appointment](https://nsearchives.nseindia.com/corporate/QPOWER1234_04022026192421_Outcome_signed_final.pdf)
 
-*All 5 filing(s) read for the seats:* [2026-11-06 General Updates](https://nsearchives.nseindia.com/corporate/QPOWER1234_06112026182318_IntimationResignationofAshishNomineeOnSukrut06112026Sign.pdf) · [2026-09-05 Shareholders meeting](https://nsearchives.nseindia.com/corporate/QPOWER1234_05092026190731_IntimationAGMNotice202526Sign.pdf) · [2026-09-02 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/QPOWER1234_02092026185142_OutcomeOfBM02092026Sign.pdf) · [2026-02-04 Appointment](https://nsearchives.nseindia.com/corporate/QPOWER1234_04022026191925_Outcome_signed_final.pdf) · [2026-02-04 Appointment](https://nsearchives.nseindia.com/corporate/QPOWER1234_04022026192421_Outcome_signed_final.pdf)
+*All 6 filing(s) read for the seats:* [2026-11-30 Press Release](https://nsearchives.nseindia.in/corporate/QPOWER1234_30112026233124_Intimation-Press_Release-QIP28112026Sign.pdf) · [2026-11-06 General Updates](https://nsearchives.nseindia.com/corporate/QPOWER1234_06112026182318_IntimationResignationofAshishNomineeOnSukrut06112026Sign.pdf) · [2026-09-05 Shareholders meeting](https://nsearchives.nseindia.com/corporate/QPOWER1234_05092026190731_IntimationAGMNotice202526Sign.pdf) · [2026-09-02 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/QPOWER1234_02092026185142_OutcomeOfBM02092026Sign.pdf) · [2026-02-04 Appointment](https://nsearchives.nseindia.com/corporate/QPOWER1234_04022026191925_Outcome_signed_final.pdf) · [2026-02-04 Appointment](https://nsearchives.nseindia.com/corporate/QPOWER1234_04022026192421_Outcome_signed_final.pdf)
 
 ### 2. Financials — the last three years
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 302 | 337 | 947 |
-| Sales growth (%) | 19.4 | 11.6 | 181 |
-| Operating profit (₹ cr) | 39.0 | 65.0 | 176 |
-| Operating profit margin (%) | 12.9 | 19.3 | 18.6 |
+| Sales (₹ cr) | 302 | 338 | 947 |
+| Sales growth (%) | 19.4 | 11.9 | 180 |
+| Operating profit (₹ cr) | 39.0 | 67.0 | 178 |
+| Operating profit margin (%) | 12.9 | 19.8 | 18.8 |
 | PAT (₹ cr) | 55.0 | 100 | 186 |
 | PAT growth (%) | 37.5 | 81.8 | 86.0 |
-| PAT margin (%) | 18.2 | 29.7 | 19.6 |
+| PAT margin (%) | 18.2 | 29.6 | 19.6 |
 | EPS (₹) | 5.2 | 8.5 | 15.7 |
 | Cash from operations (₹ cr) | 52.0 | 62.0 | 80.0 |
 | Free cash flow (₹ cr) | 9.0 | 39.0 | -31.0 |
@@ -36,8 +36,6 @@
 | Working-capital days | -33.0 | 122 | 73.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/QPOWER.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹743.70 on 2026-02-03 (the close before) → ₹1,472.30 on 2026-11-26: **+98.0%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

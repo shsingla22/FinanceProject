@@ -1,0 +1,575 @@
+{
+ "symbol": "INDIAMART",
+ "stamp": "0655824a64957ce9137d13bdff5cfb7b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:07:02",
+ "usage": {
+  "input": 114166,
+  "output": 12641,
+  "seconds": 101
+ },
+ "cost_usd": 0.709484,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1649.0,
+   "sales_prev_ttm_cr": 1472.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 429.0,
+   "sales_growth_latest_quarter": 0.09718670076726332,
+   "opm_pct": 34.0,
+   "industry": "Internet & Catalogue Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 587
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837936",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711198",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611481",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506678",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830233",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106704974",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of IndiaMART InterMESH Limited ( the Company ) at its meeting held today i.e. Tuesday, January 20, 2026 has, inter alia, considered and approved the Audited Standalone and Consolidated Financial Results (Collectively referred as Financial Results ",
+    "doc_id": "106502128",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of IndiaMART InterMESH Limited ( the Company ) at its meeting held today i.e. Tuesday, January 20, 2026 has, inter alia, considered and approved the Audited Standalone and Consolidated Financial Results (Collectively referred as Financial Results ",
+    "doc_id": "106502134",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the Press Release on the Audited Standalone and Consolidated Financial Results of the Company for the quarter ended December 31, 2025.Please take above information on record.\".",
+    "doc_id": "106502175",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106502201",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Indiamart Intermesh Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605724",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the Press Release on the Audited Consolidated and Standalone Financial Results of the Company for the quarter and financial year ended March 31, 2026..\".",
+    "doc_id": "106605821",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Please find enclosed herewith the copy of Audited Consolidated and Standalone Financial Statements of the Company along with the Auditor's Report thereon for the quarter and financial year ended March 31, 2026.The Financial Statements along with the Auditor's Report are also being disseminated on the Company s website at https://investor.indiamart.com/FinancialResultsStatements.aspx.",
+    "doc_id": "106605857",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Appeal to Shareholders to Register/Update their E-mail Ids, Permanent Account Number and Bank Details'.",
+    "doc_id": "106639793",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Business Responsibility and Sustainability Report forming part of the Integrated Annual Report of the Company for FY 2025-26.",
+    "doc_id": "106652511",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Cessation — the cessation of Mr. Dhruv Prakash as a Non-Executive Non-Independent Director upon completion of his tenure, with effect from the conclusion of the 27th Annual General Meeting of the Company held today, i.e., Monday, June 29, 2026.",
+    "doc_id": "106680203",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of IndiaMART InterMESH Limited ( the Company ) at its meeting held today i.e. Tuesday, July 21, 2026 has, inter alia, considered and approved the Audited Standalone and Consolidated Financial Results (Collectively referred as Financial Results) of",
+    "doc_id": "106704934",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of IndiaMART InterMESH Limited (Company) at its meeting held today i.e. Tuesday, July 21, 2026 has, inter alia, approved the proposal for incorporation of a Wholly Owned Subsidiary of the Company in India under the name and style of IndiaMART Fina",
+    "doc_id": "106704948",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of IndiaMART InterMESH Limited ( the Company ) at its meeting held today i.e. Tuesday, July 21, 2026 has, inter alia, approved the proposal for incorporation of a Wholly Owned Subsidiary of the Company in India under the name and style of IndiaMAR",
+    "doc_id": "106704969",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release on the Audited Consolidated and Standalone Financial Results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106704983",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Please find enclosed herewith the copy of Audited Consolidated and Standalone Financial Statements of the Company along with the Auditor's Report thereon for the quarter ended June 30, 2026.The Financial Statements along with the Auditor's Report are also being disseminated on the Company s website at https://investor.indiamart.com/FinancialResultsStatements.aspx.",
+    "doc_id": "106705108",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Acquisition — Pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it is hereby informed that IndiaMART InterMESH Limited (hereinafter referred as Company ) has entered into an agreement to subscribe to 4,630 Compulsory Convertible Preference Shares (CCPS) of Fleetx Technologies Private Limited (hereinafter referred as Fleetx )",
+    "doc_id": "106711830",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Acquisition — In furtherance to our earlier intimation dated July 21, 2026 and pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), we wish to inform you that a wholly-owned subsidiary of the Company under the name and style of IndiaMART Finance Limited has been incorporated vide Certificate of Incorporation issued by Registrar of Compani",
+    "doc_id": "106723944",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Indiamart Intermesh Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830161",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Please find enclosed herewith the copy of Audited Consolidated and Standalone Financial Statements of the Company along with the Auditor's Report thereon for the quarter ended September 30, 2026.The Financial Statements along with the Auditor's Report are also being disseminated on the Company's website at https://investor.indiamart.com/FinancialResultsStatements.aspx",
+    "doc_id": "106830186",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release on the Audited Consolidated and Standalone Financial Results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106830241",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IndiaMART InterMESH runs India's largest online business-to-business marketplace. Suppliers pay yearly or monthly subscriptions (Silver, Gold, Platinum) for storefronts, priority listing and buyer enquiries ('buy leads'), and buyers use it free. The standalone marketplace contributes about 90% of consolidated revenue: ₹389 crore of the ₹429 crore in Q2 FY27. Gold and Platinum suppliers are about half the 2,17,000 paying suppliers and about 75% of revenue. The rest comes mainly from accounting software: the wholly owned BUSY Infotech had revenue of ₹37 crore in Q2 FY27, and the Tally add-on Livekeeping is also a subsidiary. The company also holds minority stakes in 13 business-software, logistics and fintech start-ups.",
+  "new": [
+   {
+    "name": "BUSY accounting software (subsidiary)",
+    "kind": "business_line",
+    "what": "BUSY is desktop accounting, inventory and GST software for small and medium businesses. IndiaMART bought all of it for about ₹500 crore four to five years ago and kept it hands-off for three years. It is now the fastest-growing part of the group, with revenue up from ₹66 crore in FY25 to ₹119 crore in FY26. A redesigned version, BUSY Magic, has just launched, and management is moving it from one-time licences to subscriptions and starting to integrate it with the marketplace at the back end.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired 'four, five years ago' (T1); the accounting software appears on the company's timeline in 2022 (P1).",
+    "numbers": {
+     "revenue_cr": 119,
+     "revenue_period": "FY26 (Q2 FY27: ₹37 crore)",
+     "share_of_sales_pct": 7.6,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Over the next couple of years 'anything between, let's say 27-30% CAGR'; aspiration to become 'at least a 35-40% CAGR business'",
+     "market": null
+    },
+    "numbers_note": "Share is ₹119 crore of FY26 consolidated revenue of ₹1,569 crore; in Q2 FY27 it was ₹37 crore of ₹429 crore, about 8.6%. Growth of 27% is Q2 FY27 year on year. Billing grew 20% and deferred revenue 40% to ₹155 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Compounding ₹119 crore at the guided 27-30% for three years gives roughly ₹245-260 crore. Compounding group sales of ₹1,649 crore at the recent ~10% gives about ₹2,200 crore. That puts BUSY at roughly 11-12% of sales, at the low edge of this band.",
+    "earnings_effect": "BUSY earns a lower margin than the core marketplace. FY26 EBITDA was ₹21 crore on ₹119 crore of revenue (17%), and Q2 FY27 EBITDA was ₹4 crore on ₹37 crore. Standalone IndiaMART earns 36-40%. Faster BUSY growth therefore dilutes the group margin while adding profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenue from operations are at Rs. 37 crores, which is a 27% year-on-year growth."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Revenues from operation in Q4 were Rs. 34 crores, whereas for full year, this was at Rs. 119 crores and the normalised growth rates of 53% and 44%, respectively."
+     },
+     {
+      "doc": "T2",
+      "quote": "We would want this business to become at least a 35-40% CAGR business year-on-year."
+     }
+    ],
+    "watch": "Billing growth slowed to 10% in Q1 and 20% in Q2 FY27 after a billing-method change and one-time win-backs. The promised return to 20-30% from Q3 is not yet shown."
+   },
+   {
+    "name": "IndiaMART Finance – credit facilitation subsidiary",
+    "kind": "business_line",
+    "what": "This is a new wholly owned subsidiary, incorporated on 4 August 2026. Through partner lenders it will offer short-term transaction financing to small businesses buying and selling on the platform. Management says it will act as a lending service provider and will not lend large amounts from its own balance sheet. It is running a couple of early pilots.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 21 July 2026; incorporated on 4 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company says no significant capital has been committed and that it would disclose any spending 'even to the tune of few crores a quarter'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, loan-book or target figure. Management describes the aim as supporting the marketplace rather than building a lending business.",
+    "earnings_effect": "Not stated. Management says there is no question of taking a huge capital risk.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think we have created a company called IndiaMART Finance Limited, which will work with partnership lenders to create small products and solutions for short-term transaction financing."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, there is no significant amount of capital that has kind of been getting committed on these initiatives."
+     },
+     {
+      "doc": "F017",
+      "quote": "a wholly-owned subsidiary of the Company under the name and style of IndiaMART Finance Limited has been incorporated vide Certificate of Incorporation"
+     }
+    ],
+    "watch": "The company's earlier transaction and payment ventures, Tolexo and a payment platform, were closed. Any first-loss guarantees or an NBFC licence would add credit risk that is not yet defined."
+   },
+   {
+    "name": "Paid buyer programme and buyer audience monetisation",
+    "kind": "product",
+    "what": "Until now only suppliers have paid. The company is piloting a voluntary paid 'verified business buyer' programme with extra features such as procurement tools; it has mentioned pricing of Rs 1,000 to Rs 10,000 per buyer per year. It is also experimenting with monetising its buyer audience through retargeting on third-party advertising platforms. Free access for buyers is not being restricted.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Experiments mentioned on the Q1 FY27 call in July 2026 and again in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 40 million active buyers in the last 12 months, of whom about 10 million have GST or verified business status"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or uptake figure is given. Management calls it an experiment that is 'not easy to crack'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So in order to increase trust and repeat business, some point of time, we will have a verified business buyer program and a paid verified business buyer program."
+     },
+     {
+      "doc": "T1",
+      "quote": "I did not say I am planning to start. I am experimenting with this."
+     }
+    ],
+    "watch": "Buyers can still use the platform free, so take-up of a paid tier is unproven."
+   },
+   {
+    "name": "Export marketplace (export.indiamart.com)",
+    "kind": "geography",
+    "what": "This is a separate website connecting Indian suppliers with overseas buyers. Management says it has grown from roughly ₹20-25 crore to about ₹60-70 crore of business since the company focused on it around 2020.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Around 2020.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The same answer gives 'almost Rs. 50 - 60 crores of collections' and 'Rs. 60 - 70 crores of business'. These are collections or business volume, not reported revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹60-70 crore set against last-twelve-month sales of ₹1,649 crore is about 4%. No growth target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So export, again, as we started sometime around 2020, become a separate business altogether with almost Rs. 50 - 60 crores of collections."
+     },
+     {
+      "doc": "T3",
+      "quote": "It was always there even when we were purely domestic at maybe Rs. 20 - 25 crores, but now it has become Rs. 60 - 70 crores of business."
+     }
+    ],
+    "watch": "The business is not reported separately, and its size is given only as approximate ranges."
+   },
+   {
+    "name": "Livekeeping – Tally on mobile and web",
+    "kind": "acquisition",
+    "what": "Livekeeping is a wholly owned subsidiary that adds mobile and browser access, invoicing and reminders on top of Tally, the market-leading accounting software. IndiaMART has invested ₹103 crore in it. It is now being integrated at the back end with BUSY and the marketplace.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired as part of the 2021-22 investment wave in accounting software.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 2 million Tally subscribers (T4); the presentation cites about 6 million businesses on Tally from media reports"
+    },
+    "numbers_note": "₹103 crore is the cumulative investment at cost. Livekeeping's revenue is not disclosed separately. 'Others' (other subsidiaries and inter-company adjustments) had ₹3 crore of revenue and an EBITDA loss of ₹1 crore in Q2 FY27, and a ₹11 crore EBITDA loss in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for Livekeeping alone.",
+    "earnings_effect": "Not stated separately. The 'Others' line that includes it has been loss-making at the EBITDA level.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Livekeeping exclusively focuses on existing customers of Tally, who would want to have a browser-based and app-based access to the data and work upon that."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have started to slowly integrate BUSY and Livekeeping and IndiaMART altogether"
+     }
+    ],
+    "watch": "The business depends on Tally's ecosystem, and its revenue and losses are not visible."
+   },
+   {
+    "name": "Trust layer: buyer payment protection and bank-account verification",
+    "kind": "product",
+    "what": "The company now verifies the bank accounts of paid and TrustSEAL suppliers. It offers a 'Know your Seller' lookup and protects buyers up to Rs 5 lakh per purchase when they pay verified TrustSEAL suppliers into verified accounts. It is also moving to OTP and GST verification of buyers. The aim is to raise repeat business and reduce churn among Silver suppliers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced around Q1 FY27 (July 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Bank-account verification of free suppliers above 50% in about a year and 80% in two years",
+     "market": null
+    },
+    "numbers_note": "The protection limit is Rs 5 lakh (₹0.05 crore) per purchase.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This feature earns no revenue directly; any benefit would come through supplier retention.",
+    "earnings_effect": "Not stated. Buyer OTP verification cut unique business enquiries by an estimated 4-5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now every buyer is actually protected up to Rs. 5 lakh of purchase, if the purchase is truly taken from the verified bank accounts and from the TrustSEAL suppliers."
+     },
+     {
+      "doc": "T2",
+      "quote": "Further, to enhance buyer confidence, we have introduced a Buyer Payment Protection Program for eligible purchases with TrustSEAL verified suppliers."
+     }
+    ],
+    "watch": "Silver monthly churn is still around 7% a month with no improvement, so the trust measures have not yet shown up in supplier numbers."
+   },
+   {
+    "name": "AI voice agents and AI across operations",
+    "kind": "technology",
+    "what": "An AI voice agent has replaced most of the manual buyer call centre. It handles roughly 80,000-100,000 buyers, or about 1 lakh calls, a day and posts their requirements as live leads. AI is also used in cataloguing, category mapping, verification and service tickets.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Voice AI agents launched in 2025 and have run for 'the last more than a year'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "All AI spending is expensed and none is capitalised.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal capability with no separate revenue.",
+    "earnings_effect": "Management says AI adds to costs in the short run but 'may improve our margins substantially' in the long run, with the net effect volatile for two to four years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Almost past one year, every day, almost 80,000 to 100,000 buyers are being served by our voice AI agent."
+     },
+     {
+      "doc": "T1",
+      "quote": "in the short run, the cost of experimentation and not being behind, I think it will add to the overall cost."
+     }
+    ],
+    "watch": "The same AI tools are drawing buyer traffic away from the platform, and management itself says the net effect is uncertain."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-27",
+    "kind": "acquisition",
+    "with": "Fleetx Technologies Private Limited",
+    "what": "Follow-on subscription to 4,630 compulsory convertible preference shares (CCPS). The stake rose from 22.2% to 25.8%, and the investment at cost from ₹161 crore to ₹226 crore.",
+    "opens": "A larger stake in an AI-driven fleet and logistics platform, consistent with the company's logistics and business-enablement strategy.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "has entered into an agreement to subscribe to 4,630 Compulsory Convertible Preference Shares (CCPS) of Fleetx Technologies Private Limited"
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "acquisition",
+    "with": "IndiaMART Finance Limited (new wholly owned subsidiary)",
+    "what": "Incorporation of a lending service provider subsidiary that will work with partner lenders.",
+    "opens": "Short-term transaction financing for buyers and sellers on the marketplace.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "a wholly-owned subsidiary of the Company under the name and style of IndiaMART Finance Limited has been incorporated vide Certificate of Incorporation"
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "acquisition",
+    "with": "Agillos E-Commerce (autonomous procurement platform)",
+    "what": "The stake rose from 23.2% to 26.9%, including 3.7% bought by share transfer; the investment at cost rose from ₹26 crore to ₹43 crore.",
+    "opens": "A larger position in procurement software.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Includes 3.7% for which the share transfer concluded on 7 October 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Search is shifting to AI answers and LLMs. Google AI Overviews now appear on about half of searches, and the company has put proprietary data behind a login. It has lost an estimated 10-15% of buyer enquiries from its peak.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And you would remember that at the same time, Google AI Overviews had expanded from 10%, 20% now to 50% of the searches or even higher."
+   },
+   {
+    "condition": "Small businesses are under strain from geopolitical tension (the war that began around February-March 2026), and this has cut new supplier additions.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So I think it is taking much longer given the geopolitical as well as the pricing, because SMEs are really going through a lot of pain right now."
+   },
+   {
+    "condition": "Rising bond yields caused mark-to-market losses on the roughly ₹3,234 crore treasury portfolio.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Consolidated other income was negative Rs. 8 crores during the quarter, primarily due to increase in bond yields, which led to MTM losses."
+   },
+   {
+    "condition": "The new labour codes required a one-time employee-cost charge.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "So we have created a liability and an expense of Rs. 8.5 crores, which is a one-time impact."
+   },
+   {
+    "condition": "AI tools may lift efficiency and margins over time.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In the longer run, it may improve our margins substantially, and it may improve our revenues also substantially."
+   }
+  ],
+  "summary": "IndiaMART's core marketplace is growing slowly. Paying suppliers have been flat or falling for two years because of high churn among Silver suppliers, unique business enquiries are down 14% year on year, and growth now comes almost entirely from higher revenue per supplier. The most substantial new business is BUSY accounting software, which already makes about 8% of sales (₹119 crore in FY26, ₹37 crore in Q2 FY27, up 27%). Management targets 27-30% growth for it, which would make it roughly 11-12% of group sales in three years, but at a much lower margin (about 17% EBITDA versus 36-40% for the marketplace). Genuinely new but unsized are IndiaMART Finance, a credit-facilitation subsidiary incorporated in August 2026 and still at pilot stage with no material capital committed, and experiments with a paid buyer programme and buyer-audience monetisation. The export site (about ₹60-70 crore of business, roughly 4% of sales) and the Livekeeping Tally add-on are smaller adjacent pieces. Trust features and AI voice agents are operational improvements rather than revenue lines. The largest change in industry conditions is negative: AI search is diverting buyer traffic, and management cannot say when Silver churn will improve. None of the new initiatives has yet changed the trend in supplier numbers.",
+  "nothing_new_because": null
+ }
+}

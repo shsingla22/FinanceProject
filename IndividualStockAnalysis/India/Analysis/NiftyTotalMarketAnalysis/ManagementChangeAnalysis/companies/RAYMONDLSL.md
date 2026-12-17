@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## RAYMONDLSL — Raymond Lifestyle Ltd.
 
@@ -13,31 +13,29 @@
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “This is to inform that the Board of Directors at their meeting held today, i.e., January 19, 2026, have approved the appointment of Mr. Satyaki Ghosh as the Chief Executive Officer and Key Managerial Personnel of the Company effective from January 19, 2026.” — [2026-05-06 Appointment](https://nsearchives.nseindia.com/corporate/RLL_06052026195701_RLLSEIntimationWTDsigned.pdf) · [2026-05-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RLL_06052026200517_RLLSEIntimationWTDsigned.pdf) · [2026-01-19 Appointment](https://nsearchives.nseindia.com/corporate/RLL_19012026150951_RLLCEOappointmentsigned.pdf) · +1 more
 
-*All 12 filing(s) read for the seats:* [2026-07-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RLL_14072026164058_RLLAGMProceedingssigned.pdf) · [2026-07-14 Appointment](https://nsearchives.nseindia.com/corporate/RLL_14072026200007_RLLWTDappointmentsigned.pdf) · [2026-05-06 Appointment](https://nsearchives.nseindia.com/corporate/RLL_06052026195701_RLLSEIntimationWTDsigned.pdf) · [2026-05-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RLL_06052026200517_RLLSEIntimationWTDsigned.pdf) · [2026-03-05 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_05032026192715_RLLSEintimationSMPsigned.pdf) · [2026-01-27 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_27012026114804_Appointment_of_ECP_as_CFO.pdf) · +6 more
+*All 13 filing(s) read for the seats:* [2026-07-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RLL_14072026164058_RLLAGMProceedingssigned.pdf) · [2026-07-14 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RLL_14072026194916_RLLVotingResultssigned.pdf) · [2026-07-14 Appointment](https://nsearchives.nseindia.com/corporate/RLL_14072026200007_RLLWTDappointmentsigned.pdf) · [2026-05-06 Appointment](https://nsearchives.nseindia.com/corporate/RLL_06052026195701_RLLSEIntimationWTDsigned.pdf) · [2026-05-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RLL_06052026200517_RLLSEIntimationWTDsigned.pdf) · [2026-03-05 Change in Management](https://nsearchives.nseindia.com/corporate/RLL_05032026192715_RLLSEintimationSMPsigned.pdf) · +7 more
 
 ### 2. Financials — the last three years
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 6,535 | 6,177 | 6,888 |
-| Sales growth (%) | — | -5.5 | 11.5 |
-| Operating profit (₹ cr) | 937 | 484 | 678 |
-| Operating profit margin (%) | 14.3 | 7.8 | 9.8 |
-| PAT (₹ cr) | 2,645 | 38.0 | 46.0 |
-| PAT growth (%) | — | -98.6 | 21.1 |
-| PAT margin (%) | 40.5 | 0.6 | 0.7 |
-| EPS (₹) | 6.3 | 7.6 | 7.1 |
+| Sales (₹ cr) | 5,074 | 4,681 | 5,356 |
+| Sales growth (%) | 3,803 | -7.7 | 14.4 |
+| Operating profit (₹ cr) | 729 | 381 | 559 |
+| Operating profit margin (%) | 14.4 | 8.1 | 10.4 |
+| PAT (₹ cr) | 2,557 | -9.0 | 52.0 |
+| PAT growth (%) | 7,003 | -100 | 678 |
+| PAT margin (%) | 50.4 | -0.2 | 1.0 |
+| EPS (₹) | — | -1.5 | 8.5 |
 | Cash from operations (₹ cr) | 38.0 | 404 | 546 |
 | Free cash flow (₹ cr) | 2,159 | 188 | 366 |
 | ROCE (%) | 3.0 | 4.0 | — |
-| ROE (%) | 27.4 | 0.4 | 0.5 |
-| Borrowings (₹ cr) | 1,539 | 2,291 | 2,186 |
-| Debt / equity (x) | 0.2 | 0.2 | 0.2 |
+| ROE (%) | 26.6 | -0.1 | 0.5 |
+| Borrowings (₹ cr) | 1,345 | 1,949 | 1,807 |
+| Debt / equity (x) | 0.1 | 0.2 | 0.2 |
 | Working-capital days | 30.0 | 15.0 | 17.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RAYMONDLSL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹1,036.40 on 2026-01-02 (the close before) → ₹541.70 on 2026-11-26: **-47.7%**; Nifty 500 -0.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -47,18 +45,18 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 **Satyaki Ghosh** — Chief Executive Officer and Key Managerial Personnel. from: external; experience: over 25 years.
 
-The filing's own profile: “Mr. Satyaki Ghosh is an accomplished business leader with over 25 years of experience across FMCG, textiles, retail, and consumer businesses, with deep expertise spanning both B2B and B2C environments. He joins Raymond Lifestyle Limited from the Aditya Birla Group, where he most recently served as Chief Executive Officer – Cellulosic Fashion Yarn, Grasim Industries, leading a large, manufacturing-intensive business with a strong focus on operational excellence, sustainability, and profitable growth.”
+The filing's own profile: “Mr. Satyaki Ghosh is an accomplished business leader with over 25 years of experience across FMCG, textiles, retail, and consumer businesses, with deep expertise spanning both B2B and B2C environments. He joins Raymond Lifestyle Limited from the Aditya Birla Group, where he most recently served as Chief Executive Officer – Cellulosic Fashion Yarn, Grasim Industries, leading a large, manufacturing-intensive business with a strong focus on operational excellence, sustainability, and profitable growth. Prior to this role, he served as Chief Executive Officer – Domestic Textiles at the Aditya Birla Group and also led the Thai Acrylic Fibre business, overseeing multi-country operations and complex global manufacturing footprints.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Chief Executive Officer – Cellulosic Fashion Yarn | Grasim Industries (Aditya Birla Group) | — | — |
 | Chief Executive Officer – Domestic Textiles | Aditya Birla Group | — | — |
-| led the Thai Acrylic Fibre business | Thai Acrylic Fibre (Aditya Birla Group) | — | — |
-| Director – Consumer Products Division | L’Oréal India | — | — |
-| leadership role | PepsiCo India | — | — |
-| leadership role | Spencer’s Retail | — | — |
-| leadership role | GE Lighting | — | — |
-| leadership role | Burns Philp | — | — |
+| led the Thai Acrylic Fibre business | Aditya Birla Group | — | — |
+| Director – Consumer Products Division | L'Oréal India | — | — |
+| leadership roles | PepsiCo India | — | — |
+| leadership roles | Spencer's Retail | — | — |
+| leadership roles | GE Lighting | — | — |
+| leadership roles | Burns Philp | — | — |
 
 ### 5. On the calls
 

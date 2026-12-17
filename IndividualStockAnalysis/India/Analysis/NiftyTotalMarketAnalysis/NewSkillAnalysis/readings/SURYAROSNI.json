@@ -1,0 +1,558 @@
+{
+ "symbol": "SURYAROSNI",
+ "stamp": "5fb4b77d8e8f59ce15b0cac7e51166b0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:21",
+ "usage": {
+  "input": 107111,
+  "output": 11621,
+  "seconds": 91
+ },
+ "cost_usd": 0.660864,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8584.0,
+   "sales_prev_ttm_cr": 7464.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2448.0,
+   "sales_growth_latest_quarter": 0.326829268292683,
+   "opm_pct": 6.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 840
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859205",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748182",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652180",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537902",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448633",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-07",
+    "title": "Investor presentation",
+    "doc_id": "106852373",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736557",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Surya Roshni Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436981",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Surya Roshni Limited announces Q2 FY26 Results\".",
+    "doc_id": "106437016",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts amounted to Rs.105.18 crores (Wtih GST)",
+    "doc_id": "106453270",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed : Imposed fine of Rs. 80,000 each by BSE and NSE for delay compliance related to appointment of independent director",
+    "doc_id": "106457500",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Updates — 'updated / changed of email id'. of investor grievances and the new email ID is investorgrievances@surya.in",
+    "doc_id": "106457515",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Board's Comment'",
+    "doc_id": "106458932",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts: received order amounted to Rs.168.71 crores (with GST)",
+    "doc_id": "106465046",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026. unaudited financial results for the quarter / nine months ended 31st December, 2025",
+    "doc_id": "106529841",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Surya Roshni Limited announces Q3FY26 Results\".",
+    "doc_id": "106529860",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Surya Roshni Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529950",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — ''. board's comment",
+    "doc_id": "106551448",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106601265",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106601269",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Surya Roshni Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639002",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Surya Roshni Limited announces Q4FY26 Results\".",
+    "doc_id": "106639014",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106693167",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Surya Roshni Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736535",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"SURYA ROSHNI LIMITED ANNOUNCES Q1 FY27 RESULTS\".",
+    "doc_id": "106736544",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736562",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Physical Letter to Shareholders' providing the weblink and exact pathway of Annual Report 2025-26 and Notice of 53rd AGM",
+    "doc_id": "106750913",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Q2 & H1 FY27 Business Update\".",
+    "doc_id": "106804398",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Surya Roshni Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852352",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"SURYA ROSHNI LIMITED ANNOUNCES Q2 & H1 FY27 RESULTS\".",
+    "doc_id": "106852360",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Surya Roshni makes steel pipes and strips and also sells lighting and consumer durables. Its steel products are GI, black, hollow-section, API and spiral pipes, and cold-rolled strips. It sells them through dealers in India, to oil, gas and water projects, and as exports to 50+ countries. Lighting and consumer durables covers LED lighting, professional lighting, fans, appliances and, since August 2025, wires, sold through over 3 lakh retail outlets and in B2B projects. In Q2FY27 steel pipes and strips had revenue of ₹1,941 crore and lighting and consumer durables ₹507 crore, out of consolidated revenue of ₹2,448 crore. In FY26 the split was ₹5,731 crore and ₹1,809 crore of ₹7,540 crore.",
+  "new": [
+   {
+    "name": "US export market for ERW API line pipe and OCTG",
+    "kind": "geography",
+    "what": "From about April 2026 the company began shipping ERW API pipes, and some OCTG casing, to the United States in volume. In November 2025 management had called the US a 'one-off'. By Q1FY27 there were 78,000 tons of US export API orders. By Q2FY27 export volumes were up 64% year on year and US volumes had more than doubled from the previous quarter. This matters because these export orders carry much higher EBITDA per ton than the domestic trade business.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "US market opened in FY27 (April 2026 orders, per T3 and F012). In November 2025 the US was described as one-off with only 2,000–2,500 tons shipped.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 850,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "1,20,000 tons to 1,25,000 tons of business during this entire FY27; total exports 22% to 25% of steel volumes",
+     "market": null
+    },
+    "numbers_note": "The ₹850 crore is the export order book of about 1 lakh tons for H2FY27, of which about 80,000 tons are API pipes. T1 also says ₹850–900 crore of orders from America alone. No separate US revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The US/export order book is ₹850–900 crore to be executed in H2FY27 alone, which is about 10% of trailing sales of ₹8,584 crore. Management targets 1.2–1.25 lakh tons of US volume in FY27, against total FY27 steel volume of 11 lakh tons.",
+    "earnings_effect": "Higher margin than the existing business. Management guided about ₹9,000–10,000 EBITDA per ton on these exports, against a steel average of about ₹4,100 per ton in Q2FY27. Q1FY27 delivered only about ₹7,200 per ton because of ocean freight, and fixed-price export orders delay the benefit of rising steel prices.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The US market opened up for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have orders worth INR850 crores to INR900 crores from America alone in hand, and our order book is already booked until March."
+     },
+     {
+      "doc": "T3",
+      "quote": "And in this, the entire segment that we are exporting, we will have an EBITDA of about ₹9,000 to ₹10,000 per ton."
+     }
+    ],
+    "watch": "Two things are unproven: whether the ₹9,000–10,000 per ton margin is realised after freight and fixed pricing, and whether US demand lasts beyond the current order book given tariffs."
+   },
+   {
+    "name": "Wires & Cables",
+    "kind": "product",
+    "what": "The company launched residential wires in August 2025 and sells them through its existing lighting distribution. It makes them almost entirely in-house and backs them with an electrician loyalty program. Revenue was ₹38 crore in FY26. It rose to about ₹88 crore in H1FY27, and management says about ₹95–100 crore had been done by early November 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched August 2025",
+    "numbers": {
+     "revenue_cr": 88,
+     "revenue_period": "H1FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "full-year sales will be INR250 crores till March. Next year, we will take it to INR500 crores.",
+     "market": null
+    },
+    "numbers_note": "Q2FY27 revenue was about ₹50 crore, up from about ₹38 crore in Q1FY27. The FY26 full-year figure was ₹38 crore (T3).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets ₹500 crore in FY28, which is about 5.8% of trailing sales of ₹8,584 crore. The FY27 target of ₹250 crore is about 2.9%.",
+    "earnings_effect": "Lower margin than the lighting business so far. FY26 EBITDA margin was 6% against 9% for the lighting segment. Management cites copper-driven margin pressure and extra publicity spend of ₹4–5 crore in Q2FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Wires & Cables revenue rose to ~₹50 crore in Q2FY27 from ~₹38 crore in Q1FY27, taking H1FY27 revenue to ~₹88 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "so far we have done wire business for about 95 to 100 crores. and full-year sales will be INR250 crores till March. Next year, we will take it to INR500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "There is a little pressure on the margin."
+     }
+    ],
+    "watch": "This is a crowded, copper-sensitive category. Margins are below the segment average and the ₹500 crore target is double FY27's goal."
+   },
+   {
+    "name": "Professional lighting (B2B luminaires and project lighting)",
+    "kind": "business_line",
+    "what": "Professional lighting is B2B project and luminaire lighting for airports, railways, facades and infrastructure. The business is older, but it is now a fast-growing and meaningful part of lighting. FY26 revenue was ₹473 crore, 26% of lighting. Management expects about ₹600 crore in FY27, and the order book is over ₹200 crore, which management calls its strongest in many quarters.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Existing business. Management says it entered 'very late' after focusing on trade.",
+    "numbers": {
+     "revenue_cr": 473,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 200,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year, in professional luminaire, we will do INR600 crores sales",
+     "market": null
+    },
+    "numbers_note": "The 26% share is of lighting segment revenue, not of company sales. About 25% of the ₹200 crore order book is maintenance work.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY27 guidance of ₹600 crore is about 7% of trailing sales of ₹8,584 crore.",
+    "earnings_effect": "Higher margin than trade lighting, per management ('margins are better in it'). No figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The Professional Lighting business achieved double-digit revenue growth at ₹473 crores for the full year, being a 26% share in the total revenue of the Lighting segment"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, this year, in professional luminaire, we will do INR600 crores sales, and margins are better in it."
+     }
+    ],
+    "watch": "Revenue depends on project tenders and budget timing, and the margin advantage is not quantified."
+   },
+   {
+    "name": "ERW casing pipe replacing seamless for ONGC (API 5CT)",
+    "kind": "product",
+    "what": "Management says Surya Roshni is the first Indian company approved by ONGC to supply ERW casing pipe where ONGC previously used only seamless pipe. It has dispatched a first order of about 4,500–5,000 tons. R&D is under way on an upgraded 5CT grade, and the company has also won a US order for OCTG casing and tubing of API 5CT grade. Management expects the major impact in FY28.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First 4,500-ton order dispatched by Q3FY26 (T4, February 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "its major impact will come in FY28",
+     "market": null
+    },
+    "numbers_note": "No value is given for the ONGC supply. The separate US OCTG casing order was ₹68.11 crore (US$7.23 million, F012).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the first dispatch of about 4,500–5,000 tons and no target volume or value. Management explicitly excluded it from the 11 lakh ton FY27 volume guidance.",
+    "earnings_effect": "Management calls it a big opportunity 'in terms of volume and overall margins'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Till now, ONGC used to use a Seamless Pipe only. And Surya Roshni is the first company in India which has approved its ERW."
+     },
+     {
+      "doc": "T3",
+      "quote": "And to upgrade this, R&D is already going on for upgradeable 5CT. But its major impact will come in FY28."
+     }
+    ],
+    "watch": "It depends on ONGC actually shifting volume from seamless to ERW, and the upgraded grade is still in R&D."
+   },
+   {
+    "name": "Steel pipe capacity expansion (DFT mills, Hindupur expansion, greenfield port-side plant)",
+    "kind": "capacity",
+    "what": "The company is adding three new DFT section-pipe mills (Bhuj, Bahadurgarh and Gwalior/Malanpur) and expanding Hindupur, with FY27 capex of ₹150–155 crore. Hindupur Phase 2 follows at about ₹75 crore. A greenfield plant near a port, in Vizag or Maharashtra, would cost ₹250–300 crore for about 3–3.5 lakh tons. Together these would take capacity from about 14.5 lakh tons to about 2 million tons, behind a volume target of 14 lakh tons in FY28 and about 2 million tons by FY2030.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Brownfield additions during FY26–FY27. Greenfield site decision expected in 2–3 months (T1, November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "about 14 lakh tons in volume in FY28, at EBITDA per ton of about INR4,600 to INR4,800, and about 2 million tons by FY2030",
+     "market": null
+    },
+    "numbers_note": "The ₹300 crore is the upper end of the greenfield capex. Separately, FY27 capex is ₹150–155 crore and FY28 Hindupur Phase 2 is about ₹75 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The greenfield plant adds 3–3.5 lakh tons to about 14.5 lakh tons of current capacity, roughly 21–24% more, in a steel business that makes up about 79% of sales. The FY28 volume target of 14 lakh tons is 27% above the FY27 target of 11 lakh tons.",
+    "earnings_effect": "Much of the new DFT capacity goes into section pipes, where management says EBITDA is only ₹2,500–2,600 per ton, below the company average. The greenfield product mix is to stay about 48–50% value-added.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our capacity as of today is around 14.5 lakh tons, and after this entire investment, we will have a capacity of 2 million tons, or slightly more than 2 million tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "And on the lower side, I think with an investment of INR250 crores, our capacity will be enhanced by 3 lakh ton to 3.5 lakh ton in the greenfield project."
+     },
+     {
+      "doc": "T1",
+      "quote": "You can get EBITDA per ton of INR2,500 to INR2,600 only."
+     }
+    ],
+    "watch": "The greenfield site is not yet chosen, and the company has repeatedly missed volume guidance in past years."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-10",
+    "what": "Supply of submerged arc welded M.S. pipes, Gujarat, to be executed by June 2026",
+    "customer": null,
+    "value_cr": 168.71,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Supply of submerged Arc welded M.S Pipes"
+   },
+   {
+    "date": "2025-11-24",
+    "what": "Supply of spiral pipes with external 3LPE coating, Gujarat, delivery by 31 March 2026",
+    "customer": "An Engineering & Infrastructure Company",
+    "value_cr": 105.18,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "Supply of Spiral Pipes with external 3 LPE Coating"
+   },
+   {
+    "date": "2026-04-27",
+    "what": "Export order from the USA for ERW steel OCTG casing and tubing of API 5CT grade (US$7.23 million)",
+    "customer": null,
+    "value_cr": 68.11,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "RECEIVED EXPORT ORDER FROM USA AMOUNTED TO US$ 7.23 Million"
+   },
+   {
+    "date": "2026-07-10",
+    "what": "Export order from North America for hot rolled tube (US$2.96 million)",
+    "customer": null,
+    "value_cr": 28.21,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "RECEIVED EXPORT ORDER FROM NORTH AMERICA AMOUNTED TO US$ 2.96 Million"
+   },
+   {
+    "date": "2026-04-27",
+    "what": "Export order from the USA for ERW carbon steel pipe of API 5L grade (US$1.90 million)",
+    "customer": null,
+    "value_cr": 17.89,
+    "new_segment": true,
+    "doc": "F013",
+    "quote": "RECEIVED EXPORT ORDER FROM USA AMOUNTED TO US$ 1.90 Million"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1400,
+   "as_of": "Q2FY27 (call of 2026-11-07); steel about ₹1,200 crore and professional lighting over ₹200 crore",
+   "doc": "T1",
+   "quote": "With a combined order book of over INR1,400 crores across both businesses"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Ocean freight costs have risen sharply, cutting into export margins on orders booked earlier at fixed prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The main reasons are, firstly, sea freight has increased by about INR1,700 per ton."
+   },
+   {
+    "condition": "Revival of domestic oil and gas pipeline tendering after a prolonged lull.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Domestic oil and gas tendering has revived after a prolonged lull and our domestic API order book has grown to about 20,000 metric tons."
+   },
+   {
+    "condition": "Steel prices rising since August 2026, prompting distributors to restock.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "hollow sections grew 35% as rising steel prices from August led the distributors to restock."
+   },
+   {
+    "condition": "EU CBAM and quota rules limit exports to Europe. The prior-year quarter was flattered by pre-buying ahead of them.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "a quarter that benefited from one-time pre-buying by European and Canadian customers in Steel Pipes ahead of CBAM and quota implementation."
+   },
+   {
+    "condition": "New extended producer responsibility (EPR) obligations in lighting add a recurring cost.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In the future, in the routine, we will be spending INR5-6 crores a year."
+   }
+  ],
+  "summary": "The most significant new development is the opening of the US market for ERW API line pipe and OCTG casing. Management called the US a one-off in November 2025, but now has ₹850–900 crore of US orders for H2FY27, about 10% of trailing sales of ₹8,584 crore. Management says these orders carry EBITDA of ₹9,000–10,000 per ton, more than double the steel average of about ₹4,100 per ton in Q2FY27, though freight and fixed pricing held Q1FY27 to about ₹7,200 per ton. Wires and cables, launched in August 2025, reached about ₹88 crore in H1FY27 with targets of ₹250 crore in FY27 and ₹500 crore in FY28 (about 6% of current sales), but at below-average margins. Professional lighting is an older business now growing towards about ₹600 crore in FY27 (about 7% of sales) at better margins. An early ONGC approval to replace seamless casing with ERW pipe is at the first-order stage, with impact expected in FY28. Capacity is to grow from about 14.5 lakh tons to 2 million tons, partly in low-margin section pipes. What remains unproven is whether export margins hold up and whether volumes and EBITDA reach the guidance, given the company's record of missing it.",
+  "nothing_new_because": null
+ }
+}

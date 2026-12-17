@@ -1,0 +1,434 @@
+{
+ "symbol": "GAEL",
+ "stamp": "a093d3b78f4dc28c59b02d7157dbaead",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:24",
+ "usage": {
+  "input": 95655,
+  "output": 7959,
+  "seconds": 63
+ },
+ "cost_usd": 0.5418000000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5996.0,
+   "sales_prev_ttm_cr": 5176.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1451.0,
+   "sales_growth_latest_quarter": -0.02420981842636183,
+   "opm_pct": 14.0,
+   "industry": "Other Agricultural Products",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 679
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Resignation — Resignation of Mrs. Sulochana Vijaykumar Gupta (DIN: 00028225) as Non- Executive Director of the company w.e.f. November 19, 2025.",
+    "doc_id": "106450031",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106470411",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Commencement of Commercial Production of 30,000 TPA Sodium Gluconate Plant at Hubli, Karnataka",
+    "doc_id": "106472288",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106479588",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — Status of Special Window for Re-lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106490485",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Gujarat Ambuja Exports Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513841",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106513879",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513890",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Communication to the members of the Company regarding financial results for the quarter and nine months ended 31st December, 2025'.",
+    "doc_id": "106513910",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'submission of Machine Readable / legible copy of Financial Results'.",
+    "doc_id": "106518042",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Commencement of Commercial Production of New Maltodextrin Facility at Hubli, Karnataka",
+    "doc_id": "106572827",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr. Vishwavir Saran Das (DIN: 03627147) as Independent Director of the company w.e.f. close of business hour on March 31, 2026.",
+    "doc_id": "106575467",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Cessation — Cessation of Mr. Sandeep Mohanraj Singhi (DIN: 01211070) as Independent Director of the company w.e.f. close of business hour on April 29, 2026.",
+    "doc_id": "106604449",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Gujarat Ambuja Exports Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615870",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Communication to the Members of the Company regarding financial results for the fourth quarter and Financial Year ended 31st March, 2026'.",
+    "doc_id": "106615968",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Cessation — Cessation of Ms Maitri Kirankumar Mehta as Non- Executive Independent Director of the company w.e.f. May 24, 2026.",
+    "doc_id": "106637572",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Gujarat Ambuja Exports Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720725",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Intimation of 35th Annual General meeting and Record date for Final Dividend for FY 2025-26'.",
+    "doc_id": "106720745",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Communication to the Members of the Company regarding financial results for the First quarter ended 30th June, 2026",
+    "doc_id": "106720823",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Submission of Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106740193",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Dispatch of Letter to Shareholders of the Company pursuant to Regulation 36(1)(b) of the Listing Regulations.",
+    "doc_id": "106740205",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Capacity addition — proposed to setup 850 TPD Greenfield Corn Wet Milling Plant at Hubli, Karnataka",
+    "doc_id": "106776417",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Reminder regarding furnishing of PAN, KYC details and Choice of Nomination by holders of physical Securities",
+    "doc_id": "106797227",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Gujarat Ambuja Exports Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827527",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — communication to the Members of the Company regarding financial results for the Second Quarter and Half Year Ended 30th September, 2026",
+    "doc_id": "106827605",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Ambuja Exports is an integrated agro-processor. It wet-mills maize into starch, sweeteners, derivatives and feed ingredients, and it also runs solvent extraction (soyabean and other oilseed meals), edible oil refining, wheat flour, cattle feed and cotton yarn spinning. Its customers span food, pharmaceuticals, animal nutrition, paper, textiles and construction in more than 120 countries. In FY 2025-26 standalone revenue from operations was ₹5,728.60 crore. Of that, maize processing brought ₹3,565.95 crore (about 62%), other agro-processing ₹2,089.21 crore (about 36%) and spinning ₹65.11 crore (about 1%). Exports were ₹1,792.84 crore, up 50.42% on the year.",
+  "new": [
+   {
+    "name": "Sodium Gluconate fermentation plant at Hubli (entry into fermentation-based specialty chemicals)",
+    "kind": "business_line",
+    "what": "The company began commercial production on 19 December 2025 at a 30,000 TPA plant in Hubli, Karnataka. The plant ferments the company's own maize starch into Sodium Gluconate, which is used mainly as a concrete admixture and also in pharmaceutical, food and industrial uses. Management calls it India's first maize starch-based plant of this kind. It plans to add further fermentation products and quadruple aggregate fermentation capacity to 1,20,000 TPA by 2028. This is the company's first step from commodity starch into specialty chemistry and a new end-market, construction.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production began 19 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to quadruple this aggregate maize-based fermentation capacity to 1,20,000 TPA by 2028",
+     "market": null
+    },
+    "numbers_note": "No revenue, price or capex figure is given for this plant. FY 2025-26 capital investment was ₹259.52 crore, of which ₹238.28 crore went to new projects, but this is not split by project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity only in tonnes: 30,000 TPA now and 1,20,000 TPA targeted by 2028. They give no realisation per tonne or revenue, so the plant's size against ₹5,996 crore of trailing sales cannot be worked out from them.",
+    "earnings_effect": "Management describes it as higher-margin than the commodity starch business, with 'strong margin-accretive potential as it scales'. No margin or profit figure is given.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "we are pleased to inform you that the Company has successfully commenced commercial production at India’s first maize starch–based fermentation plant for the manufacturing of Sodium Gluconate, with an installed capacity of 30,000 TPA."
+     },
+     {
+      "doc": "R1",
+      "quote": "An aggressive scale-up plan in place to quadruple this aggregate maize-based fermentation capacity to 1,20,000 TPA by 2028."
+     },
+     {
+      "doc": "R1",
+      "quote": "Recent investments are directed towards maize processing capacity expansion, a proven high-return segment, and the Hubli fermentation platform, which offers strong margin-accretive potential as it scales."
+     }
+    ],
+    "watch": "Four things are unproven: whether the plant runs at full utilisation, what prices and margins Sodium Gluconate actually earns, whether the additional fermentation products are identified, and whether the fourfold expansion can be built by 2028."
+   },
+   {
+    "name": "Maltodextrin capacity expansion at Hubli",
+    "kind": "capacity",
+    "what": "On 28 March 2026 a new Maltodextrin facility at Hubli started commercial production. Installed Maltodextrin capacity rose from 7,000 MTPA to 23,000 MTPA, more than three times the earlier level. Management aims to use it to win share in infant food, dairy and pharmaceutical carrier uses. It deepens an existing derivative line rather than opening a new business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production began 28 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is stated in tonnes only. No revenue or capex is given for the facility.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity went from 7,000 to 23,000 MTPA, but no realisation or revenue is stated, so it cannot be set against ₹5,996 crore of trailing sales.",
+    "earnings_effect": "Management says application-specific derivatives such as Maltodextrin earn higher realisations than basic starch and target 'highly profitable' segments. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "the Company’s total installed capacity for production of Maltodextrin at Hubli, Karnataka has been increased from 7,000 MTPA to 23,000 MTPA."
+     }
+    ],
+    "watch": "It is unproven whether the much larger capacity can be sold at premium prices while competition in starch derivatives is softening realisations."
+   },
+   {
+    "name": "Sitarganj greenfield maize wet-milling plant (1,200 TPD)",
+    "kind": "capacity",
+    "what": "During FY 2025-26 the company commissioned a 1,200 TPD greenfield wet-milling plant at Sitarganj, Uttarakhand. This takes the unit to 2,000 TPD, and management calls it one of the largest such plants in India. The plant sits close to the northern corn belts. It adds materially to the core maize business, which grew strongly in the year, but it is more of the existing product range.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned during FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No plant-level revenue is given. The sizing below assumes the plant earns the same revenue per TPD as the rest of the maize business, which is an assumption and not a stated figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "1,200 TPD is about 21% of the company's 5,600 TPD maize capacity. Applied to ₹3,566 crore of FY26 maize revenue, that is roughly ₹760 crore, or about 13% of ₹5,996 crore of trailing sales.",
+    "earnings_effect": "Management says scale lowers unit costs and that maize processing is a 'proven high-return segment'. No plant-level margin is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We unveiled a 1,200 TPD greenfield wet-milling plant, scaling Sitarganj’s aggregate capacity to a massive 2,000 TPD."
+     }
+    ],
+    "watch": "Group maize utilisation was 83%, and firm maize prices plus softer starch realisations could hold back returns on the new capacity."
+   },
+   {
+    "name": "Further maize wet-milling roadmap: Himmatnagar 900 TPD, Hubli 850 TPD, 9,000 TPD by 2030",
+    "kind": "capacity",
+    "what": "The annual report plans a 900 TPD greenfield corn wet-milling plant at Himmatnagar, Gujarat, which would take total capacity to 6,500 TPD. In September 2026 the company also proposed an 850 TPD greenfield plant at Hubli, subject to approvals. That plant would make corn starch, sweeteners and feed ingredients and lift Hubli to 1,600 TPD. The company targets 9,000 TPD of total wet-milling capacity by 2030. This expands the existing business rather than adding a new one.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Himmatnagar plan stated in the FY 2025-26 annual report; Hubli 850 TPD announced 9 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The company further plans to increase the overall Corn Wet Milling Capacity to 9000 TPD by 2030.",
+     "market": null
+    },
+    "numbers_note": "The annual report gives the Himmatnagar timing both as 'by 2027' and 'by FY 2026-27'. No capex is stated for either plant. The sizing below assumes equal revenue per TPD.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two plants add 1,750 TPD to 5,600 TPD, about 31% more capacity. At FY26 maize revenue of ₹3,566 crore that is roughly ₹1,100 crore, or about 19% of ₹5,996 crore of trailing sales, if both are built and run like existing plants.",
+    "earnings_effect": "Not stated beyond management's view that scale and integration strengthen raw material control and efficiency.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "the Company proposes to setup a 850 TPD Greenfield Corn Wet Milling Plant at Hubli, Karnataka, subject to the necessary regulatory approvals and clearances."
+     },
+     {
+      "doc": "R1",
+      "quote": "Advance the maize processing capacity roadmap through the planned 900 TPD greenfield corn wet-milling plant at Himmatnagar, Gujarat, by FY 2026-27."
+     },
+     {
+      "doc": "F022",
+      "quote": "The company further plans to increase the overall Corn Wet Milling Capacity to 9000 TPD by 2030."
+     }
+    ],
+    "watch": "Neither plant is built yet; the Hubli plant needs regulatory approvals, and maize feedstock competition from ethanol could squeeze margins on added capacity."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Grain-based ethanol blending is diverting maize, tightening supply and keeping maize prices firm.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Steady domestic demand and policy support for grain-based bio-ethanol blending redirected substantial volumes of maize towards ethanol production."
+   },
+   {
+    "condition": "Competition in some starch derivatives has softened selling prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Increased competitive intensity and changing supply-side dynamics in certain starch derivative segments led to a temporary softening of realisations"
+   },
+   {
+    "condition": "Geopolitical trade disruptions have raised export freight costs and uncertainty.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Heightened export uncertainties arising out of fragile geopolitical conditions and trade disruptions impacted supply chains and freight costs across export markets"
+   },
+   {
+    "condition": "Global buyers are diversifying sourcing towards scale-capable Indian suppliers, which fits with the company's 50% export growth in FY26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "As buyers actively diversify procurement to build more resilient, multi-geography supply chains, Indian manufacturers with scale, compliance mechanisms and consistent quality are gaining greater relevance."
+   },
+   {
+    "condition": "Industry is shifting from petrochemical to bio-based inputs, which supports the fermentation chemicals push.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The secular transition from petrochemical-based inputs to bio-based, agro-derived industrial alternatives represents a major medium-term growth driver."
+   }
+  ],
+  "summary": "The one thing genuinely new at Gujarat Ambuja Exports is its entry into fermentation-based specialty chemicals. A 30,000 TPA Sodium Gluconate plant at Hubli began commercial production in December 2025, and management targets 1,20,000 TPA of fermentation capacity by 2028. The documents give no revenue, price or margin for it, so its size against ₹5,996 crore of trailing sales cannot be measured, although management repeatedly calls it margin-accretive. Alongside it, the company tripled Maltodextrin capacity at Hubli and commissioned a 1,200 TPD maize plant at Sitarganj. It also plans 900 TPD at Himmatnagar and 850 TPD at Hubli on the way to 9,000 TPD by 2030. These are mostly more of the existing maize business, but together they could add roughly 10-25% to sales if they run like existing plants. Against this, firm maize prices driven by ethanol demand, softer starch-derivative realisations and freight disruptions are pressing margins. The latest quarter's sales fell 2.4% year on year, even though trailing sales are up about 16%. Still unproven are fermentation economics, utilisation of the new capacity, and timely execution of plants that are only announced. No large orders, order book or partnerships are disclosed.",
+  "nothing_new_because": null
+ }
+}

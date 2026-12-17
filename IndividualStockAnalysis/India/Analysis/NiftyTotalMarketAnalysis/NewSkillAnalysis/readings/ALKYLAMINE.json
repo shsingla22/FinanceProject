@@ -1,0 +1,310 @@
+{
+ "symbol": "ALKYLAMINE",
+ "stamp": "0cac6091907f8a0fb4f25cb74f13f34d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:59",
+ "usage": {
+  "input": 34686,
+  "output": 7043,
+  "seconds": 58
+ },
+ "cost_usd": 0.27960399999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1760.0,
+   "sales_prev_ttm_cr": 1552.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 491.0,
+   "sales_growth_latest_quarter": 0.262210796915167,
+   "opm_pct": 20.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 600
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620224",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440613",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Alkyl Amines Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517446",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Opening of Trading Window'.",
+    "doc_id": "106519996",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106558495",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106599347",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Alkyl Amines Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609473",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Launch of Second 100 days Campaign titled Saksham Niveshak '.",
+    "doc_id": "106644003",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Shareholders Meeting - Annual General Meeting on July 3, 2026'.",
+    "doc_id": "106645480",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106659038",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'a letter containing the exact web-link and path for accessing the Annual Report for FY 2025-26 '.",
+    "doc_id": "106659080",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Alkyl Amines Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723809",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106723863",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Alkyl Amines Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841525",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Alkyl Amines makes aliphatic amines (methylamines and ethylamines), their derivatives and acetonitrile. It sells them mainly to pharmaceutical and agrochemical makers, with other customers in rubber chemicals, water treatment and electronic chemicals. Management says 50% to 60% of sales go to pharma and 15% to 20% to agro, and that no single product is more than about 14% to 20% of the topline. It has roughly 2 lakh tons of production capacity, uses about a quarter to a third of its own output to make derivatives, and runs most plants at 60% to 85% utilisation. FY26 sales and profit were roughly flat. Sales for the four quarters to September 2026 were ₹1,760 crore against ₹1,552 crore a year earlier, and the latest quarter was ₹491 crore (+26.2%) at a 20% operating margin. Management had said in May 2026 that selling prices were 30% to 40% above February levels.",
+  "new": [
+   {
+    "name": "New import-substitute product plant (Kurkumbh)",
+    "kind": "product",
+    "what": "The company is building a plant, about ₹120 crore of capex, for a product it developed in-house. Management says no one in India makes this product. It goes mainly into dyes and pigments and electronics. In May 2026 mechanical completion was expected around the end of June and commissioning at the start of the July to September quarter, slightly later than the April to June plan. Management does not name the product until it is on the market.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex under way by November 2025. Commissioning was guided to the beginning of Q2 FY27 (July 2026). The documents do not confirm that it started.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "About 1.5 turnover, it is, turnover-to-asset ratio.",
+     "market": "Import substitute; there is nobody in the country making this."
+    },
+    "numbers_note": "One mention in T1 by the CFO places the new product plant at Dahej, while T2 and the Executive Director in T1 place it at Kurkumbh. No revenue from the product is reported in these documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹120 crore of capex at the stated asset turnover of about 1.5 implies roughly ₹180 crore of sales at full use. That is about 10% of the ₹1,760 crore trailing sales, and somewhat less while the plant ramps up over three years.",
+    "earnings_effect": "Management says it hopes the product is profitable and that 'at the moment it looks quite good'. It also says the project's economics were not affected by the delay. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The capital expenditure, as we had earlier stated, is in the region of about Rs. 120 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "This product goes largely into dyes and pigments, electronics, and other uses. Import-substitute; there is nobody in the country making this."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that project was to be commissioned in this quarter, April to June. We are slightly delayed. It will probably be the beginning of the next quarter that the project will get commissioned."
+     }
+    ],
+    "watch": "Commissioning has already slipped once and no sales are yet reported. Management itself warns that Chinese competition and fast-changing markets could hurt the product's pricing."
+   },
+   {
+    "name": "Acetonitrile for peptide / GLP-1 drug makers",
+    "kind": "customer_class",
+    "what": "Acetonitrile is used in making the APIs of peptide drugs such as GLP-1 diabetes and weight-loss drugs. Alkyl Amines has received approvals from some of these drug makers and has supplied material to all the players. Those makers only launched around March 2026, so volumes are still unproven. Management calls it a great addition rather than a disruption of the acetonitrile market.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Approvals were mentioned in November 2025. Supplies to all players were reported in May 2026, after the customers' launches around March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are optimistic that in acetonitrile and peptides, there will be some volume growth.",
+     "market": "acetonitrile market is about 30,000 tons or so. And this will be maybe 10% of the whole."
+    },
+    "numbers_note": "No tonnage or revenue for peptide-related sales is given. The acetonitrile price was stated at about ₹200 per kg in May 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Peptide use is about 10% of a roughly 30,000-ton acetonitrile market, or about 3,000 tons. At the stated price of about ₹200 per kg, that is around ₹60 crore for the whole market, about 3.4% of ₹1,760 crore. The company would hold only part of it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have got some approvals from some of these manufacturers for our acetonitrile, but it will take a little time to establish how much the market is going to grow."
+     },
+     {
+      "doc": "T1",
+      "quote": "And yes, we have supplied materials to all the players, but we are waiting to see how that growth takes place."
+     },
+     {
+      "doc": "T1",
+      "quote": "acetonitrile market is about 30,000 tons or so. And this will be maybe 10% of the whole."
+     }
+    ],
+    "watch": "Management itself says the drug makers' growth forecasts are over-optimistic. A competitor (Balaji) is adding an acetonitrile plant."
+   },
+   {
+    "name": "DEK for an agrochemical molecule",
+    "kind": "product",
+    "what": "DEK is a product made for one agrochemical molecule. It was commercialised two to three years ago on a plant of about 5 tons per day. Volumes were weak while that molecule struggled. By November 2025 management said volumes were catching up and the plant had stabilised, but margins were lower than expected.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercialised about two to three years before November 2025, according to the analyst's question.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Touch wood, next half we will do well in that product.",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated as a little under 5 tons per day. No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or price, only a capacity of a little under 5 tons per day, so its size against ₹1,760 crore of sales cannot be worked out.",
+    "earnings_effect": "Margins are lower than the company expected.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, it is a little less than that, and we are now running reasonably at a good capacity of that."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, the margins are a little lower than what we expected, but the volumes are now catching up."
+     }
+    ],
+    "watch": "It depends on a single agrochemical molecule and on agro demand, which management flagged as at risk from a weak monsoon."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The war that began around March 2026 roughly doubled ammonia prices and lifted other raw materials. The company raised its own selling prices 30% to 40% and passed the increase on. Management expects these prices not to return to pre-February levels soon, and says the margin gain is partly temporary because of cheaper inventory.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As I said, the prices just now have gone 30%, 40% higher than what they were in February."
+   },
+   {
+    "condition": "Ammonia supply was disrupted in March 2026, and the company filed disruption-of-operations notices. Ammonia contracts are now short term, and management expected the supply chain to take three to six months to stabilise.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, there was in March, a week or 2 when we had grave concerns about availability."
+   },
+   {
+    "condition": "An anti-dumping duty on acetonitrile took effect at the end of June 2025. Its benefit arrived only towards the end of FY26, when Chinese imports fell and the company's market share rose.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While in case of acetonitrile, we got the antidumping duty, it took a little time for it to materialize, and we only got the benefit of that antidumping duty towards the end of the year."
+   },
+   {
+    "condition": "A fourth domestic methylamines producer, Aarti, has commissioned a plant of about 50,000 tons per annum. This adds to existing overcapacity, and all producers are underutilised.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Methylamines, there is an overhang of capacity because a new player has come in."
+   },
+   {
+    "condition": "Chinese competitors became less aggressive in the latest quarter, and China has an anti-involution capacity-cut policy. Management says the benefit is modest.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "No, no, it's not that significant. Yes, it does help because you can get 5% more selling price if the Chinese become less aggressive."
+   }
+  ],
+  "summary": "Little at Alkyl Amines is genuinely new. The main new item is an import-substitute specialty product made in a ₹120 crore plant. Management guided a stated asset turnover of about 1.5, which implies roughly ₹180 crore of sales at full use, close to 10% of current trailing sales of ₹1,760 crore. Commissioning slipped to around July 2026, and no sales from it are reported. The second item is acetonitrile supplied to peptide / GLP-1 drug makers. These supplies have started, but management sizes this use at only about 10% of a roughly 30,000-ton market, so it is under 2% to a few percent of sales at most. The bigger near-term driver is industry conditions rather than new business: war-driven raw material and selling price increases of 30% to 40%, and a working acetonitrile anti-dumping duty. These are offset by methylamines overcapacity after Aarti's entry and by ammonia supply risk. Management expects 5% to 10% volume growth and some margin improvement next year, but calls the early-cycle margin gain temporary. A dozen other R&D products sit at various stages, with investment decisions deferred until markets settle. A pending isopropylamine duty petition has no stated outcome.",
+  "nothing_new_because": null
+ }
+}

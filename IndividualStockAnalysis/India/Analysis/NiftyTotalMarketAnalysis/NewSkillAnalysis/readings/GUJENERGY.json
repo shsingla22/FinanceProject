@@ -1,0 +1,939 @@
+{
+ "symbol": "GUJENERGY",
+ "stamp": "a6e56959a678929fd04725a3a46617b3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:13:52",
+ "usage": {
+  "input": 116826,
+  "output": 13905,
+  "seconds": 111
+ },
+ "cost_usd": 0.745404,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 28616.0,
+   "sales_prev_ttm_cr": 20080.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 9621.0,
+   "sales_growth_latest_quarter": 0.6104787412119184,
+   "opm_pct": 9.0,
+   "industry": "LPG/CNG/PNG/LNG Supplier",
+   "broad_industry": "Gas",
+   "market_value_rank": 341
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855858",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747366",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656515",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510146",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449414",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Gujarat Gas Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435358",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Gujarat Gas announces Q2 FY 26 Financial Results\".",
+    "doc_id": "106435416",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates on Investor Presentation Q2 FY 2025 - 26",
+    "doc_id": "106435781",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476960",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Resignation — Resignation of Mr Milind Torawane IAS as Managing Director of the company w.e.f. December 24, 2025.",
+    "doc_id": "106477293",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mrs Avantika Singh Aulakh IAS as Managing Director of the company w.e.f. December 24, 2025.",
+    "doc_id": "106481991",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — communication sent to physical shareholders requesting them to dematerlise their physical holdings in Gujarat Gas Limited.",
+    "doc_id": "106485377",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Resignation — Resignation of Mr S J Haider IAS Retd as Non- Executive Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106485381",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Gujarat Gas Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502061",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press Release on Q3 FY 26 Financial Results\".",
+    "doc_id": "106502064",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Investor Presentation Q3 FY 26 Financial Results",
+    "doc_id": "106502623",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Appointment — Appointment of Mr B N Patel (GAS) as Executive Director (not a Board Member) of the company w.e.f. January 21, 2026.",
+    "doc_id": "106503994",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates - Submission of revised Scheme of Amalgamation and Arrangement pursuant to directions issued by Hon'ble MCA.",
+    "doc_id": "106506732",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Mr Ashwini Kumar IAS as Non- Executive Director of the company w.e.f. January 27, 2026.",
+    "doc_id": "106511566",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — ESG Rating assigned by CFC Finlease Private Limited.",
+    "doc_id": "106543607",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106549626",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549884",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Appointment — Appointment of M/s Ernst & Young LLP as Internal Auditors of the company w.e.f. April 01, 2026.",
+    "doc_id": "106556108",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Receipt of Final Order from Hon'ble MCA, New Delhi sanctioning the Scheme of Arrangement.",
+    "doc_id": "106593101",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Gujarat Gas Limited Supports Revival of Morbi Ceramic Industry with Assured Gas Supply and Pricing\".",
+    "doc_id": "106598581",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604337",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604344",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Announcement of Effective Date of Scheme of Arrangement",
+    "doc_id": "106606991",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"GSPC Group's Scheme of Arrangement takes effect\".",
+    "doc_id": "106607031",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Name Change — Gujarat Gas Limited has informed the Exchange that the name of the Company has been changed from Gujarat Gas Limited to Gujarat Energy Limited",
+    "doc_id": "106622818",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Gujarat Gas Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649356",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106649370",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106649376",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated May 30, 2026, titled \"Q4 and Financial Year 2025 - 26 - Financial Results\".",
+    "doc_id": "106649386",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Gujarat Gas Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649397",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106650880",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates - Revised Statement of Standalone & Consolidated Segment wise Financial Details for the Q4 and FY 2025 - 26 - The revision is only w.r.t. disclosure of PBT figures in segment wise details in the standalone & Consolidated Segment Reporting. No change in the Financial Figures/Financial Results.",
+    "doc_id": "106651177",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — General Updates - Receipt of Final Listing and Trading Approval for 622714719 Equity Shares issued and alloted by the Company pursuant to the Scheme of Arrangement.",
+    "doc_id": "106665965",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668220",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Name and Symbol Change — GUJGASLTD: Members of the Exchange are hereby informed that the name of Gujarat Gas Limited shall be changed to GUJARAT ENERGY LIMITED and symbol be changed from GUJGASLTD to GUJENERGY w.e.f. July 01, 2026.",
+    "doc_id": "106673004",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106673338",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates - Email Communication sent to shareholders of the Company intimating about the Record Date 3 under the Scheme of Arrangement.",
+    "doc_id": "106676183",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates - communication sent to shareholders and copy of newspaper clippings - unclaimed/unpaid dividend reminder letters to shareholders",
+    "doc_id": "106685904",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates - Intimation for allotment of Equity Shares by GSPL Transmission Limited, Resulting Company under the Scheme of Arrangement",
+    "doc_id": "106691276",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates - Request for reclassification received from Promoter under Reg. 31A of SEBI Listing Regulations.",
+    "doc_id": "106722630",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates - Outcome of Board Meeting - Promoter Reclassification - Reg 31A of Listing Regulations",
+    "doc_id": "106736930",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — GUJARAT ENERGY LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737078",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Ms Kailash Sankhlecha & Associates as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106737094",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737213",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Submission of Report of Audit Committee and Independent Directors of Gujarat Energy Limited - Fractional Entitlement pursuant to Scheme of Arrangement'.",
+    "doc_id": "106737369",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates - Investor Presentation - Q1 FY 27",
+    "doc_id": "106738711",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Intimation for submission of application by the Company for Promoter Reclassification approval'.",
+    "doc_id": "106743018",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates - Communication sent to the Shareholders of the Company on TDS on Dividend Income.",
+    "doc_id": "106749894",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates - Communication sent to Physical Shareholders for KYC Updation",
+    "doc_id": "106749895",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates - Intimation of date of 14th Annual General Meeting and its related Information",
+    "doc_id": "106759449",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Intimation for date of payment of dividend, if declared by the Shareholders in ensuing Annual General Meeting scheduled on 29.09.2026",
+    "doc_id": "106759461",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates - Intimation for E-mail Communication sent to eligible shareholders of GSPC and GSPL informing about the distribution of sale proceeds attributable to Fractional Entitlments pursuant to Scheme of Arrangement.",
+    "doc_id": "106759638",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Cessation — Cessation of Mr Yogiraj Navathe as Other Senior Management Personnel of the company w.e.f. August 29, 2026 after office hours on account of his Superannuation.",
+    "doc_id": "106761633",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates - General Guidance Note to the Shareholders on apportionment of cost of acquisition of Equity Shares of the Company and Resulting Company",
+    "doc_id": "106771676",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Appointment — Appointment of Ms Dhirubhai Shah & Co. LLP (WR0141) as Statutory Auditors of the Company w.e.f. April 01, 2026 by C&AG.",
+    "doc_id": "106778142",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates - Update on Scheme of Arrangement - GSPL Transmission Limited has received Final Listing and Trading Approval from BSE and NSE.",
+    "doc_id": "106799894",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — No Objection received from Stock Exchanges for Reclassification of Gujarat State Energy Generation Limited from Promoter Category to Public Category",
+    "doc_id": "106817122",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Gujarat Energy Sets New Financial Benchmark - Highest Ever Dividend Paid to Government of Gujarat in a Single Financial Year\".",
+    "doc_id": "106817646",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Cessation — Cessation of Mr B N Patel IAS as Executive Director (not a Board Member) of the company w.e.f. October 28, 2026.",
+    "doc_id": "106832423",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — General Updates - Appointment Investor Relations and Public Relations Agency for Gujarat Energy Limited",
+    "doc_id": "106838908",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — GUJARAT ENERGY LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848031",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106848097",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Earnings Q2 & H1 FY 27\".",
+    "doc_id": "106848142",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Gujarat Energy Signs Agreement with ADNOC for procuring up to 4.0 Million Tonnes of LNG\".",
+    "doc_id": "106849532",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up - Execution of Long Term Sales and Purchase Agreement with ADNOC Trading Limited",
+    "doc_id": "106849577",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates - Investors Presentation Q2 & H1 FY 27",
+    "doc_id": "106849837",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — General Updates - Change in Corporate Office Address of R&TA w.e.f. 1st December, 2026.",
+    "doc_id": "106870387",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Gujarat Energy Limited and QatarEnergy announce a new 10 year LNG Supply Agreement\".",
+    "doc_id": "106875547",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates - Execution of LNG Supply Agreement with QatarEnergy Trading LLC",
+    "doc_id": "106875777",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Appointment — Appointment of Mr R S Desai GAS Selection Scale as Other - Executive Director (not a Board Member) and Senior Management Personnel of the company w.e.f. December 10, 2026.",
+    "doc_id": "106883582",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Energy Limited (formerly Gujarat Gas) took in its parent GSPC, GSPL and GSPC Energy through a merger that became effective on 1 May 2026; GSPL's pipeline business was demerged into a separately listed company, GTL. The company now has two main businesses. The first is city gas distribution (CGD) across 27 geographical areas, selling CNG to vehicles and piped gas to homes, shops and industry, including the Morbi ceramic cluster. CGD volume was 10.7 MMSCMD in Q2 FY27. The second is LNG sourcing and gas trading, which sells to fertilizer, power, chemical, steel and other city gas customers as well as to the company's own CGD business. Smaller pieces are exploration and production, wind power, two loss-making gas power plants and a controlling stake in the GSPC LNG (Mundra) terminal. In Q2 FY27 gas trading segment revenue was ₹7,615 crore against total revenue from operations of ₹9,826 crore, but that segment figure includes gas supplied to the company's own CGD arm.",
+  "new": [
+   {
+    "name": "Gas sourcing and trading business taken in through the GSPC merger",
+    "kind": "business_line",
+    "what": "The merger brought GSPC's LNG import and gas trading business into the listed company. This business holds long-term LNG contracts and imported 24 cargoes in H1 FY27, against 14 in H1 FY26. It sells gas to outside customers such as fertilizer plants and other city gas companies, and it also supplies the company's own CGD business. It is now the largest part of revenue and a large share of profit.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "The merger became effective on 1 May 2026, with an appointed date of 1 April 2024. Results from Q1 FY27 are reported on a merged basis.",
+    "numbers": {
+     "revenue_cr": 7615,
+     "revenue_period": "Q2 FY27 (segment revenue, including supply to own CGD business)",
+     "share_of_sales_pct": null,
+     "growth_pct": 84,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around INR1,100 crores of profit from the gas trading business; margin guidance of 5% to 6%",
+     "market": null
+    },
+    "numbers_note": "Segment revenue is gross of intersegment sales. In Q2, 7.63 of the 12.31 MMSCMD sourced went to the company's own CGD business, so revenue from outside customers is smaller than ₹7,615 crore. H1 FY27 segment revenue was ₹14,749 crore. Q2 EBITDA was ₹329 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Gas trading segment revenue of ₹7,615 crore is about 77% of Q2 revenue of ₹9,826 crore. Even counting only outside sales, 4.67 MMSCMD of total company gas sales of 15.38 MMSCMD is about 30%.",
+    "earnings_effect": "This is a thin-margin business with no assets and no depreciation. Management guides a 5-6% margin and about ₹1,100 crore of yearly profit. Results swing from quarter to quarter: margin was about 4% in Q2, Q1 segment EBT was ₹726 crore, and Q2 EBITDA was ₹329 crore.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So on 1st May 2026, Gujarat State Petroleum Corporation Limited, Gujarat State Petronet Limited and GSPC Energy Limited have been merged into Gujarat Gas Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "Gas trading revenue increased by 84% year-on-year to INR7,615 crores in Q2 FY 27. While H1 FY 27 revenue stood at INR14,749 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA increased by 89% year-on-year in Q2 FY 27 to INR329 crores."
+     }
+    ],
+    "watch": "Margins depend on spot LNG prices and on Qatar volumes currently under force majeure, and Q2 margin of about 4% was already below the 5-6% guidance."
+   },
+   {
+    "name": "Long-term Henry Hub-linked LNG contracts with ADNOC and QatarEnergy (0.8 MTPA) aimed at regaining Morbi customers",
+    "kind": "partnership",
+    "what": "In November and December 2026 the company signed two 10-year agreements, each for 0.4 MTPA, with ADNOC Trading and QatarEnergy Trading. Both are priced on Henry Hub, with an estimated delivered cost of $7-9 per MMBTU. Supply starts around 2028. Management says the gas is meant to win back Morbi ceramic customers who have moved to propane, and that it wants a total long-term LNG book of about 4 MTPA.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval was announced on 5 November 2026. The ADNOC agreement was signed on 6 November 2026 and the QatarEnergy agreement on 1 December 2026. Supply is from 2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We want to have a book of close to 4 million tons.",
+     "market": "Morbi cluster total fuel use close to 7.55 MMSCMD (Q3 FY26); company Morbi gas volume peaked near 8.5 MMSCMD and is now around 1 MMSCMD"
+    },
+    "numbers_note": "The documents give no contract value in rupees. The $7-9 per MMBTU figure assumes Henry Hub at $3-3.5.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are supply contracts, not sales. Management gives no revenue target for the Morbi volumes they are meant to win back.",
+    "earnings_effect": "Management expects the gas to be cheaper and more stable than spot LNG, which would help CGD industrial margins and competitiveness against propane. The documents state no figure for the effect.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Board has recently approved execution of long-term LNG sourcing agreements with pricing linked to Henry Hub, aggregating to 0.8 MTPA for a tenure up to 10 years, with estimated pricing in the range of $7-$9 per MMBTU DES basis"
+     },
+     {
+      "doc": "T1",
+      "quote": "So basically, we are sourcing these volumes primarily to regain the customers that we have lost in the Morbi segment."
+     },
+     {
+      "doc": "F065",
+      "quote": "for procuring 0.4 Million Tonne Per Annum (MMTPA) Liquefied Natural Gas (LNG) from its international gas portfolio with pricing linked to Henry Hub"
+     }
+    ],
+    "watch": "No gas flows until 2028, and Henry Hub-linked gas may still not beat propane, whose price is set monthly by Saudi Aramco and cannot easily be hedged."
+   },
+   {
+    "name": "Compressed biogas (CBG) plants",
+    "kind": "business_line",
+    "what": "The company has issued an expression of interest seeking partners to set up CBG plants. It has set aside up to about ₹100 crore of capex. This builds on 35 existing agreements to buy CBG. The aim is to meet CBG blending requirements and, over time, reduce dependence on imported LNG.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "The EOI was mentioned on the Q2 FY27 call in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is stated as a maximum.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Capex of up to ₹100 crore is tiny against trailing sales of ₹28,616 crore. Purchase agreements total about 1.6 lakh SCMD, against company gas sales of 15.38 MMSCMD.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have initiated our entry into the compressed biogas ecosystem and have issued an EOI seeking partners to set up CBG plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "This initiative will support our CBG blending requirements, leverage existing natural gas infrastructure, and in the long run, reduce dependence on imported LNG."
+     },
+     {
+      "doc": "T3",
+      "quote": "biogas producers for purchase of compressed biogas, taking the total tally to 35 agreements with a total volume of approximately INR1.6 lakh SCMD of CBG."
+     }
+    ],
+    "watch": "No partner, plant or output has been named yet."
+   },
+   {
+    "name": "Propane import and storage for Morbi customers",
+    "kind": "business_line",
+    "what": "For more than a year the company has worked on importing and storing propane near Morbi to sell to ceramic customers it lost to propane. It has held talks with ports and with suppliers such as Qatar Energy and Saudi Aramco. In August 2026 it said it had shortlisted sites. By November 2026 the infrastructure was still being evaluated, and the main focus had shifted to cheaper long-term LNG.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Talks were discussed from the Q2 FY26 call in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Morbi cluster total fuel use close to 7.55 MMSCMD, most of it propane (Q3 FY26)"
+    },
+    "numbers_note": "Propane capex is not included in the ₹1,000 crore FY27 capex guidance, and no figure for it is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume, revenue or capex target is stated, and management is still evaluating whether to build.",
+    "earnings_effect": "Management called the idea of propane gross margins of ₹10-11 per SCM too optimistic and said margins would be much lower.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But we have plans to set up our own import and storage facilities of propane near the Morbi market."
+     },
+     {
+      "doc": "T1",
+      "quote": "As far as setting up infrastructure of propane is concerned, we are still evaluating as to how we can do that, and what is the best way to, and what is the best location to do that."
+     },
+     {
+      "doc": "T5",
+      "quote": "I think the number is too optimistic. We don't see this kind of numbers to be realized in that particular segment. It would be much lower."
+     }
+    ],
+    "watch": "Plans have stayed at the evaluation stage for over a year, and the latest call puts long-term LNG ahead of propane."
+   },
+   {
+    "name": "E&P, wind power, gas power plants and the Mundra LNG terminal stake taken in through the merger",
+    "kind": "acquisition",
+    "what": "The merger also brought in an oil and gas exploration and production business, wind power assets, and two gas-fired power plants of about 1,000 MW that run near 1% PLF and make losses. It also brought a controlling stake in GSPC LNG, the Mundra terminal, which runs at about 24-25% utilisation. Management is working on plans to turn the power plants around, including looking at data-centre style options.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Merger effective 1 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "We basically will come up with a concrete plan of basically to turn around these two companies going forward.",
+     "market": null
+    },
+    "numbers_note": "FY26 EBITDA was E&P ₹29 crore and renewables ₹46 crore. The ₹100 crore capex is E&P drilling guidance. Consolidated PAT was about ₹149 crore below standalone PAT, which the analyst asking the question linked mainly to the power and regasification businesses.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "E&P and wind together made about ₹75 crore of EBITDA in FY26. The power plants barely run, and no revenue figures are given.",
+    "earnings_effect": "E&P and wind are small and profitable at EBITDA level. The power plants are a drag on consolidated profit. GSPC LNG is said to be cash-profitable now.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The exploration business, E&P business, INR29 crores and renewables is INR46 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "With respect to GSPC LNG, I think they have been achieving close to 24% to 25% of capacity utilization, and they are into cash profits now."
+     },
+     {
+      "doc": "T2",
+      "quote": "Practically, they have been operating at close to 1 percentage for both the plants."
+     }
+    ],
+    "watch": "The power plants keep losing money until a turnaround plan is found and agreed with the state utility GUVNL."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-01",
+    "kind": "acquisition",
+    "with": "GSPC, GSPL and GSPC Energy (group merger)",
+    "what": "The three companies merged into Gujarat Gas, which was renamed Gujarat Energy. The pipeline business was demerged into GTL.",
+    "opens": "Gas trading and LNG sourcing, E&P, wind power, and stakes in power plants and the Mundra LNG terminal.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So on 1st May 2026, Gujarat State Petroleum Corporation Limited, Gujarat State Petronet Limited and GSPC Energy Limited have been merged into Gujarat Gas Limited."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "ADNOC Trading Limited",
+    "what": "A 10-year LNG purchase agreement for 0.4 MTPA, priced on Henry Hub.",
+    "opens": "Long-term LNG supply from 2028 that management says can compete with propane in Morbi.",
+    "value_cr": null,
+    "doc": "F065",
+    "quote": "for procuring 0.4 Million Tonne Per Annum (MMTPA) Liquefied Natural Gas (LNG) from its international gas portfolio with pricing linked to Henry Hub"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "partnership",
+    "with": "QatarEnergy Trading LLC",
+    "what": "A 10-year LNG supply agreement for 0.4 MTPA, priced on Henry Hub.",
+    "opens": "Additional Henry Hub-linked long-term supply, adding to the company's Brent-linked contracts.",
+    "value_cr": null,
+    "doc": "F069",
+    "quote": "signed a 10-year Liquefied Natural Gas (LNG) Supply Agreement with QatarEnergy Trading LLC (QatarEnergy Trading), a wholly owned subsidiary of QatarEnergy today, for procuring 0.4 Million Tonne Per Annum (MTPA) Liquefied Natural Gas (LNG) from its Global LNG Portfolio with pricing linked to Henry Hub Index"
+   },
+   {
+    "date": "2026-11-05",
+    "kind": "partnership",
+    "with": "Mundra LNG Terminal (GSPC LNG)",
+    "what": "The board approved booking firm regasification capacity at the Mundra terminal.",
+    "opens": "Secured import capacity for the new LNG contracts.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "as also approved booking of firm capacity at Mundra LNG Terminal to secure reliable and sustainable supply of LNG"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "GSPC LNG Limited",
+    "what": "Outstanding dues were converted into equity, raising the stake from 14% to about 36.8% and making GSPC LNG a subsidiary.",
+    "opens": "Control of the Mundra LNG regasification terminal.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "At the time of the merger announcement, it was 14%, now it is close to 36.8%."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Biogas producers (tripartite CBG purchase agreements)",
+    "what": "35 agreements to buy compressed biogas.",
+    "opens": "CBG supply for blending requirements.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "biogas producers for purchase of compressed biogas, taking the total tally to 35 agreements with a total volume of approximately INR1.6 lakh SCMD of CBG."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has disrupted Qatar long-term LNG deliveries. The shortfall has to be bought on the spot market, which squeezes trading margins.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you are aware, some of the long-term contracts that we have are from Qatar, and those volumes have been disrupted because of force majeure conditions."
+   },
+   {
+    "condition": "The propane shortage in Q1 lifted Morbi gas demand to about 8.5 MMSCMD. Propane supply has since returned and Morbi gas volume has fallen to about 1 MMSCMD.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Before the war, it was like 2.5, and then we went up to 8.5. Now we are at one."
+   },
+   {
+    "condition": "Constrained LPG supply led the government to push households and commercial users onto piped natural gas.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In the wake of constrained LPG supplies caused by the conflict in the Middle East, the government of India took policy measures to boost PNG connections for domestic usage."
+   },
+   {
+    "condition": "Management expects LNG to become competitive with propane from 2028 as new supply arrives.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We understand that pricing of LNG, maybe from the year 2028 onwards, will be very, very competitive vis-à-vis propane price."
+   },
+   {
+    "condition": "CNG remains much cheaper than petrol and diesel, which supports double-digit CNG volume growth.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "offering a compelling economic advantage being approximately 46% cheaper than petrol and 25% cheaper than diesel based on current pricing."
+   }
+  ],
+  "summary": "The biggest change at the company is the GSPC group merger, effective 1 May 2026, which turned a city gas distributor into an integrated gas company. The gas sourcing and trading business it brought in reported ₹7,615 crore of segment revenue in Q2 FY27, against total revenue of ₹9,826 crore, though part of that is supply to the company's own CGD arm. That business explains most of the jump in sales. On profit, management guides about ₹1,100 crore a year from trading at a 5-6% margin, but Q2 margin was only about 4% because Qatar supply was disrupted. Looking ahead, the company has signed 0.8 MTPA of 10-year Henry Hub-linked LNG with ADNOC and QatarEnergy, starting 2028, to win back Morbi ceramic customers who have moved to propane. It wants a total long-term LNG book of about 4 MTPA. Its other new initiatives are small or still early: a CBG plant programme with up to ₹100 crore of capex, a propane import terminal that is still being evaluated, and six LNG truck stations that are only being explored. The merger also brought minor E&P and wind businesses and loss-making gas power plants. Still unproven are whether the 2028 LNG can actually beat propane, whether trading margins hold through supply disruptions, and how the company will deploy its roughly ₹7,000 crore of cash; management has promised an investment plan by the Q3 call.",
+  "nothing_new_because": null
+ }
+}

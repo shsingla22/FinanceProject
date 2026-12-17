@@ -1,0 +1,431 @@
+{
+ "symbol": "SUBROS",
+ "stamp": "18d05a79362c9a7cb6afb463f931fd93",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:40:30",
+ "usage": {
+  "input": 24485,
+  "output": 6487,
+  "seconds": 50
+ },
+ "cost_usd": 0.22768,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4229.0,
+   "sales_prev_ttm_cr": 3487.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1199.0,
+   "sales_growth_latest_quarter": 0.36250000000000004,
+   "opm_pct": 7.0,
+   "industry": "Other Industrial Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 863
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852115",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744577",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641217",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523698",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444840",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842645",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732341",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Subros Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435088",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460839",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106511016",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Subros Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513694",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106513721",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106513742",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Subros Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628159",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'AGM'.",
+    "doc_id": "106628404",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106732214",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Subros Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732241",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106732255",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106733038",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106733221",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) FOR F.Y 2025-26",
+    "doc_id": "106755939",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Letter providing web-link of Annual Report and AGM Notice for the F.Y 2025-26 under Regulation 36(1)(b)",
+    "doc_id": "106755971",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release regarding the inauguration of Subros Advanced Technologies &Innovation Centre (SATIC) at Noida.\".",
+    "doc_id": "106819011",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106830559",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106832367",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting for the Quarter and half year ended 30th September, 2026",
+    "doc_id": "106842277",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Subros makes air-conditioning and thermal products for vehicles and some non-auto uses. Its products include compressors, condensers, heat exchangers, HVAC units and hoses, and they go into cars, buses, trucks, tractors, refrigerated transport, railways and home AC. It is a joint venture of the Indian promoters (36.79%), DENSO (20%) and Suzuki (11.96%). It reports a 41% share of passenger-car AC and a 43% share of truck aircon/blowers. Revenue from operations was ₹3,756 crore in 2025-26; the documents do not give each segment's share of sales.",
+  "new": [
+   {
+    "name": "Locally made electric compressors for Maruti Suzuki EV and hybrid programmes",
+    "kind": "technology",
+    "what": "Maruti Suzuki has awarded Subros a business to supply locally made electric compressors for its coming EV and hybrid vehicles, valued at about ₹1,280 crore over roughly seven years. Subros has signed a technical assistance agreement with DENSO and Toyota Industries to localise the product at its Karsanpura, Gujarat plant. That plant is being expanded for electric compressors and new FDC compressor capacity, with start of production targeted in 2027-28. This takes the company into electrified-powertrain compressors, a technology it did not make locally before.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Business award disclosed 29 January 2026; technical assistance agreement executed 7 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1280,
+     "capex_cr": null,
+     "target": "Karsanpura Plant Expansion for localisation of Electric Compressor and New capacity of FDC Compressor, target SOP in 2027-28",
+     "market": null
+    },
+    "numbers_note": "The ₹1,280 crore is a lifetime value spread over about seven years. It is not an annual figure, and no capex is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,280 crore over about seven years averages roughly ₹183 crore a year. That is about 4.3% of the last four quarters' sales of ₹4,229 crore, and supplies only start from a 2027-28 target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "The Company has received confirmation of a new business award for supply of local Electric Compressor(s) to Maruti Suzuki India Limited (MSIL) for its forthcoming EV and Hybrid vehicle programs."
+     },
+     {
+      "doc": "F011",
+      "quote": "the Company has executed a Technical Assistance Agreement with DENSO Corporation, Japan and Toyota Industries Corporation, Japan for the localization of Electric Compressors at its Karsanpura, Gujarat manufacturing facility."
+     },
+     {
+      "doc": "P1",
+      "quote": "Karsanpura Plant Expansion for localisation of Electric Compressor and New capacity of FDC Compressor, target SOP in 2027-28"
+     }
+    ],
+    "watch": "Revenue depends on Maruti's EV and hybrid volumes and on localisation reaching production on time, and the margin on the product is not disclosed."
+   },
+   {
+    "name": "Kharkhoda greenfield plant (HVAC and hoses & tubes)",
+    "kind": "capacity",
+    "what": "Subros has built a new greenfield plant at Kharkhoda, Sonipat, Haryana, adding capacity of 4.5 lakh units a year for HVAC and hoses & tubes. Commercial operations began on 28 October 2026, and the company's plant locations rose from 8 to 9 between its Q1 and Q2 presentations. The company says the plant serves customer demand close to customer locations and supports revenue growth in the coming years.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First disclosed 7 November 2024; production started 28 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is 4.5 lakh units per annum. No rupee capex or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give unit capacity but no revenue, capex or utilisation figure, so the plant cannot be sized against ₹4,229 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "The Company has set-up a greenfield manufacturing plant at Tehsil Kharkhoda, District Sonipat, Haryana with capacity addition of 4.5 lakhs units per annum for HVAC and Hose & Tubes."
+     },
+     {
+      "doc": "F018",
+      "quote": "The commercial operations at the new plant have commenced today i.e October 28, 2026 for HVAC and Hose & Tubes."
+     }
+    ],
+    "watch": "Ramp-up and utilisation are unproven, and new-plant fixed costs could weigh on margins that are already falling."
+   },
+   {
+    "name": "Railway HVAC maintenance service contracts",
+    "kind": "business_line",
+    "what": "Subros won a comprehensive annual maintenance contract from Indian Railways for cab HVAC units worth about ₹52.18 crore over three years. Until now it only supplied railway air-conditioning systems, so this is its first move into service contracts. Its cumulative railway order booking for the year reached about ₹86.35 crore.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "4 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 86.35,
+     "order_value_cr": 52.18,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹86.35 crore is the cumulative railway order booking for FY2025-26 (supplies and maintenance). ₹52.18 crore is the service contract alone, to be completed over three years.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹52.18 crore over three years is about ₹17 crore a year, roughly 0.4% of ₹4,229 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "With this business, the Company has now expanded itself into service contracts in addition to supply of air-conditioning system to Indian Railways."
+     }
+    ],
+    "watch": "It is small, and the documents do not show whether further service contracts will follow."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-29",
+    "what": "Supply of locally made electric compressors for EV and hybrid vehicle programmes, over about seven years",
+    "customer": "Maruti Suzuki India Limited",
+    "value_cr": 1280,
+    "new_segment": true,
+    "doc": "F003",
+    "quote": "The approximate value of the business award is Rs. 1280 Crores"
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Supply of HVAC assemblies over a model's life cycle of about seven years, which the company says will enhance its presence in the western region",
+    "customer": "Maruti Suzuki India Limited",
+    "value_cr": 1225,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "The Company has received confirmation of a new business award for supply of HVAC Assembly from Maruti Suzuki India Limited (MSIL). The approximate value of the business award is Rs. 1225 Crores"
+   },
+   {
+    "date": "2025-12-04",
+    "what": "Comprehensive annual maintenance contract for cab HVAC units, to be completed over three years",
+    "customer": "Indian Railways",
+    "value_cr": 52.18,
+    "new_segment": true,
+    "doc": "F002",
+    "quote": "it has secured a new Order from Indian Railways for Comprehensive Annual Maintenance Contract of Cab HVAC Units amounting to Rs. 52.18 Crores"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-07",
+    "kind": "technology_tie_up",
+    "with": "DENSO Corporation and Toyota Industries Corporation, Japan",
+    "what": "Technical assistance agreement to localise electric compressors at the Karsanpura, Gujarat plant",
+    "opens": "Local manufacture of electric compressors for EV and hybrid vehicles, starting with the ₹1,280 crore Maruti award",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "the Company has executed a Technical Assistance Agreement with DENSO Corporation, Japan and Toyota Industries Corporation, Japan for the localization of Electric Compressors at its Karsanpura, Gujarat manufacturing facility."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity prices and currency movements are raising material costs. Material cost rose to 76.57% of sales in Q2 FY27 from 73.08% a year earlier, and operating EBITDA margin fell to 7.66% from 10.04%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Material cost Higher due to upward commodity/ Currency – movement and Product Mix change."
+   },
+   {
+    "condition": "Vehicle demand and volumes are rising. Q2 FY27 revenue grew 36.3% year on year, helped by volumes, new model launches and price pass-through of cost increases.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Revenue growth achieve through higher volumes and increase prices on account of commodity/currency movement, minimum wages etc."
+   },
+   {
+    "condition": "Electrified and green mobility (BEV, strong hybrids, CNG) is opening opportunities for new thermal products such as electric compressors.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Product expansion in BEV and SHEV space."
+   },
+   {
+    "condition": "Incentive income has fallen sharply, which reduces other income. It was ₹0.64 crore in Q2 FY27 against ₹13.40 crore a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Other Income include Incentive Income at Rs. 0.64 Crs, against Rs.13.40 Crs in corresponding Period."
+   }
+  ],
+  "summary": "The five call transcripts supplied are only stock-exchange cover letters with no call content, so this picture rests on the two presentations and the year's filings. The most meaningful new thing is the ₹1,280 crore, roughly seven-year award from Maruti Suzuki to supply locally made electric compressors for EV and hybrid vehicles. It is backed by a technical assistance agreement with DENSO and Toyota Industries and a Karsanpura expansion targeting production in 2027-28, and it averages about ₹183 crore a year, or roughly 4% of current sales of ₹4,229 crore. A new Kharkhoda plant with 4.5 lakh units a year of HVAC and hose capacity started on 28 October 2026, and a further ₹1,225 crore HVAC award from Maruti adds to the core business. A ₹52 crore railway maintenance contract marks a small first step into service work. Sales are growing fast (+36% in Q2 FY27), but margins are shrinking because of commodity and currency costs. None of the new items has a stated margin, so its effect on earnings is unknown. The electric-compressor business has no revenue yet, and its timing depends on Maruti's EV and hybrid volumes.",
+  "nothing_new_because": null
+ }
+}

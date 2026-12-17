@@ -1,0 +1,1003 @@
+{
+ "symbol": "MAITHANALL",
+ "stamp": "82c6af07b917ee3f82a93230cd9a60f9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:21",
+ "usage": {
+  "input": 102507,
+  "output": 13334,
+  "seconds": 105
+ },
+ "cost_usd": 0.6767080000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2146.0,
+   "sales_prev_ttm_cr": 2089.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 557.0,
+   "sales_growth_latest_quarter": 0.1344195519348268,
+   "opm_pct": 16.0,
+   "industry": "Ferro & Silica Manganese",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 1049
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — switching-on of furnace by Impex Metal & Ferro Alloys Ltd. (a wholly owned subsidiary of the Company).",
+    "doc_id": "106438811",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Resignation of Mr Prasanna Kumar Mishra as Other of the company w.e.f. November 12, 2025.",
+    "doc_id": "106441842",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Resignation of Mr B. Venugopal Rao, General Manager (Operations) of the company w.e.f. November 15, 2025.",
+    "doc_id": "106441857",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Maithan Alloys Limited has submitted to the Exchange, the financial results for the quarter and half year ended on September 30, 2025.",
+    "doc_id": "106442115",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Sreejith Ariyanthari Thazhemadam as Senior Management Officer (being Plant Head of Visakhapatnam Unit) of the company w.e.f. November 13, 2025.",
+    "doc_id": "106442150",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — Outcome of Board Meeting held on 13th November, 2025.",
+    "doc_id": "106442193",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106467713",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Others — Incorporation of a Wholly-owned Subsidiary of the Company.",
+    "doc_id": "106471375",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Others — Others",
+    "doc_id": "106488911",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106488921",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106490078",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106490079",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — Intimation Under Regulation 31A Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106498313",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Others — Incorporation of a subsidiary of the Company.",
+    "doc_id": "106508442",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Maithan Alloys Limited has submitted to the Exchange the un-audited Financial Results for quarter and nine months ended on 31st December, 2025.",
+    "doc_id": "106513472",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — approval of the Material Related Party Transactions with Maithan Ferrous Private Limited (a subsidiary of the Company) by the Board of Directors upto an aggregate amount of Rs 600 Crore during the Financial Year 2026-27, subject to the approval of the shareholders.",
+    "doc_id": "106513702",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — approval of re-classification request received under Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106514291",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — Submission of an Application for Re-Classification request received pursuant to Regulation 31A of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106519021",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106533618",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106533621",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106533625",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106535366",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106535374",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106535377",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106538047",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106538050",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106538052",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Others — Maithan Alloys Limited has informed the Exchange acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106539043",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106539045",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106555653",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Income Tax Department.",
+    "doc_id": "106555899",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106556798",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106556802",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106557552",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106559111",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106559112",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Disclosure of material issue — Maithan Alloys Limited has informed regarding update on Ferro Alloys production at Kalyaneshwari Unit of the Company.",
+    "doc_id": "106605287",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106612408",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Resignation — Resignation of Mr. Sreejith Ariyanthari Thazhemadam as Other of the company w.e.f. May 06, 2026.",
+    "doc_id": "106612417",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Maithan Alloys Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626596",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106626701",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Communication regarding Tax Deducted at Source (TDS) on Interim Dividend for the Financial Year 2025-2026.",
+    "doc_id": "106627616",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106659643",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Amalgamation/Merger — an update on the Scheme of Amalgamation/Merger between Impex Metal & Ferro Alloys Limited and Maithan Alloys Limited.",
+    "doc_id": "106661018",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Cessation — Cessation of Mr. Vivek Kaul as Non- Executive Independent Director of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668679",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106668682",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — an update on the Scheme of Amalgamation/Merger between Impex Metal & Ferro Alloys Limited and Maithan Alloys Limited.",
+    "doc_id": "106683438",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Maithan Alloys Limited has submitted to the Exchange, the revised Standalone Financial Results and the revised Consolidated Financial Results for the quarter and financial year ended on 31st March, 2026.",
+    "doc_id": "106725076",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Others — Others",
+    "doc_id": "106725914",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Maithan Alloys Limited has submitted to the Exchange, the Standalone and Consolidated Unaudited Financial Results for the quarter ended on 30th June, 2026.",
+    "doc_id": "106741929",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management - Independent Directors",
+    "doc_id": "106742359",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management - Executive Directors",
+    "doc_id": "106742375",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106742558",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Others — acquisition of equity shares through Stock Exchange.",
+    "doc_id": "106776281",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106777579",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — Intimation of decision of the National Stock Exchange of India Limited (NSE) on application for re-classification under Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106777598",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106778782",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106787574",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Others — acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106787580",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — Tax Deducted at Source communication on Final Dividend for the Financial Year 2025-2026.",
+    "doc_id": "106787649",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106791150",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106806975",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106809859",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106812548",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106812550",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106813476",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106813477",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106815527",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated",
+    "doc_id": "106816248",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106817032",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106821000",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Others — Incorporation of a Subsidiary of the Company.",
+    "doc_id": "106821286",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106824578",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106825289",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106826624",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Maithan Alloys Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847445",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Cessation — Cessation of Mr Palghat Krishnan Venkatramani as Non- Executive Independent Director of the company w.e.f. November 09, 2026.",
+    "doc_id": "106853986",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106853988",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106856650",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Others — Acquisition of Equity Shares through Stock Exchange.",
+    "doc_id": "106858605",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Maithan Alloys makes and exports manganese-based ferro alloys, which steel manufacturers in India and abroad use as deoxidising and alloying agents. Exports were 64.33% of standalone turnover in FY2025-26. By activity, standalone turnover was 71.82% manufacturing of metal products and 26.43% wholesale trading. Consolidated revenue from operations was ₹2,172.59 crore in FY2025-26, up from ₹1,805.61 crore. The company reports two segments: ferro alloys, which is nearly all of the business, and a much smaller real estate segment. It also holds a large treasury and equity portfolio that produced ₹442.95 crore of standalone other income in FY2025-26, which is a large share of its profit.",
+  "new": [
+   {
+    "name": "Maithan Ferrous (Bankura plant) becoming a material subsidiary",
+    "kind": "capacity",
+    "what": "Maithan Ferrous Private Limited is 80% owned by the company and runs a ferro alloys plant at Bankura, West Bengal. It was incorporated in 2019. In FY2025-26 it recorded ₹395.07 crore of revenue and ₹36.29 crore of profit, and it became a material subsidiary because its turnover passed 10% of consolidated turnover. The board first set a ₹600 crore limit for related-party trade with it in FY2026-27, then raised it to ₹800 crore, which suggests further growth.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Incorporated 5 December 2019; material subsidiary as on 31 March 2026",
+    "numbers": {
+     "revenue_cr": 395.07,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 18.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Related-party transaction limit with the company of ₹800 crore for FY2026-27 and ₹500 crore for April-September 2027 (subject to shareholder approval)",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹395.07 crore against consolidated revenue of ₹2,172.59 crore, before any intra-group eliminations. Profit of ₹36.29 crore includes other comprehensive income.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The subsidiary's FY2025-26 revenue of ₹395.07 crore is about 18% of consolidated revenue, or about 18% of the ₹2,146 crore trailing sales. The ₹800 crore related-party limit points to more scale, but how much of it will be external sales is not stated.",
+    "earnings_effect": "Profitable: ₹36.29 crore profit on ₹395.07 crore revenue, a margin of about 9%. 20% of its profit belongs to minority holders.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "MFPL was incorporated on 5 December 2019 and has setup a Ferro Alloys manufacturing plant in the District of Bankura, West Bengal."
+     },
+     {
+      "doc": "R1",
+      "quote": "Accordingly, MFPL became a material subsidiary, as its turnover exceeded the prescribed threshold limit of 10% of the consolidated turnover of the Company and its subsidiaries as on 31 March 2026."
+     },
+     {
+      "doc": "F016",
+      "quote": "approval of the Material Related Party Transactions with Maithan Ferrous Private Limited (a subsidiary of the Company) by the Board of Directors upto an aggregate amount of Rs 600 Crore during the Financial Year 2026-27, subject to the approval of the shareholders."
+     }
+    ],
+    "watch": "Much of its business is related-party buying and selling with the parent, so its separate contribution to consolidated sales and profit is hard to judge."
+   },
+   {
+    "name": "Restart of Bobbili (ex-IMPEX) and Kalyaneshwari capacity",
+    "kind": "capacity",
+    "what": "The Bobbili unit in Andhra Pradesh had been fully shut since April 2023 because of high power costs. It came to the company through the merger of its wholly-owned subsidiary IMPEX, which the tribunal sanctioned in June 2026. Bobbili restarted in mid-November 2025 and reached full capacity by December 2025. The Kalyaneshwari unit had run at reduced capacity since August 2024 and returned to full capacity from 1 May 2026. Together these bring idle furnaces back into production.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Bobbili furnace switched on 11 November 2025; Kalyaneshwari at full capacity from 1 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no capacity, volume or revenue figure for either unit. The latest quarter's sales of ₹557 crore were up 13.4% year on year, and its 16% operating margin is well above the FY2025-26 operating profit margin of 7.41%. The documents do not attribute either figure to these units.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No unit-level capacity or revenue is stated, so the restored output cannot be sized against the ₹2,146 crore trailing sales.",
+    "earnings_effect": "Not stated for these units. Bobbili was shut because of steep power costs, and the FY2025-26 operating margin fell to 7.41% because of higher power cost.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the Bobbili Unit in the State of Andhra Pradesh (erstwhile unit of IMPEX) which had been completely shut down since April 2023 due to steep increase in power cost restarted its opera ons in mid-November 2025"
+     },
+     {
+      "doc": "F001",
+      "quote": "IMPEX has successfully switched-on one of its two furnaces for manufacturing of Ferro-alloys on 11th November, 2025"
+     },
+     {
+      "doc": "F037",
+      "quote": "The Kalyaneshwari unit was operating at reduced capacity since 1st Augus! 2024 and will be operating at its full capacity w.e.f. 1* May,2026."
+     }
+    ],
+    "watch": "Bobbili was closed for more than two years because of power costs, so another rise in power prices could idle it again."
+   },
+   {
+    "name": "Equity investment and NBFC platform (Maithan Capital, Maiuni Ventures LLP)",
+    "kind": "business_line",
+    "what": "Surplus funds used to be held in bank instruments. The company now invests them in listed equities, through its own buying and portfolio managers, and in unlisted companies. It also committed ₹249.99 crore to a venture LLP with Unicorn India Ventures Services LLP and set up Maithan Capital Limited to carry on NBFC activities. Shareholders approved loans, guarantees and investments of up to ₹5,000 crore. In August 2026 the board approved changing the main objects to include investment activity, and filings show frequent purchases of shares on the stock exchange. In FY2025-26, fair-value and realised gains on investments were ₹276.00 crore, against ₹647.82 crore the year before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Maithan Capital incorporated 18 December 2025; LLP agreement 8 April 2025; equity deployment during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 249.99,
+     "target": "Members authorised loans/guarantees/investments up to ₹5,000 crore",
+     "market": null
+    },
+    "numbers_note": "₹249.99 crore is the capital commitment to Maiuni Ventures LLP, not capex. Investment gains are booked as other income, not sales. Current investments were ₹1,653.12 crore at 31 March 2026. Maithan Capital's net worth was ₹10.97 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Returns appear in other income rather than sales. Fair-value and realised gains were ₹276.00 crore in FY2025-26, about 13% of the ₹2,146 crore trailing sales, but the NBFC has no stated revenue.",
+    "earnings_effect": "Profit swings with markets. FY2025-26 PAT fell 31.11% mainly because other income dropped from ₹725.35 crore to ₹442.95 crore. Management says investment income and fair-value movements can make reported profit fluctuate.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the available surplus funds have been deployed into the equity capital markets"
+     },
+     {
+      "doc": "R1",
+      "quote": "b) Maithan Capital Limited was incorporated on 18 December 2025, as a wholly-owned subsidiary, to undertake Non-Banking Financial Company ac vi es."
+     },
+     {
+      "doc": "R1",
+      "quote": "Investment income and fair-value movements can result in ﬂuctua ons in year-to-year reported proﬁt."
+     }
+    ],
+    "watch": "A large and growing equity book makes reported earnings depend on stock-market returns, as the 31% fall in FY2025-26 PAT already showed."
+   },
+   {
+    "name": "Real estate segment (Delhi land, Eloise Builders, Maithan Estates LLP)",
+    "kind": "business_line",
+    "what": "The group has entered real estate and now reports it as a segment. It has acquired land in Delhi and holds a land bank of ₹143.27 crore in inventory at 31 March 2026. It operates through subsidiaries including Eloise Builders & Constructions, which lost ₹4.85 crore, and it formed Maithan Estates LLP in the current year. Management says the segment's contribution is substantially smaller than ferro alloys.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY2025-26 (segment reported; land acquired)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 143.27,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹143.27 crore is the land bank carried in standalone inventory at 31 March 2026, not a capex figure. No segment revenue is given in the excerpt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no segment revenue, project pipeline or target, only a ₹143.27 crore land bank and the statement that the segment is substantially smaller than ferro alloys.",
+    "earnings_effect": "Not stated for the segment. The related subsidiary Eloise reported a loss of ₹4.85 crore and negative net worth.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The principal business remains ferro alloys, while the Group has also entered the real estate segment."
+     },
+     {
+      "doc": "R1",
+      "quote": "Accordingly, the Company has acquired pieces of land in Delhi."
+     }
+    ],
+    "watch": "No project, sales plan or timeline is disclosed, so capital may stay tied up in land with no income."
+   },
+   {
+    "name": "Wires and cables manufacturing (Maithan Electronics)",
+    "kind": "business_line",
+    "what": "Maithan Electronics Private Limited is an 80% subsidiary incorporated in January 2026. Its stated purpose is to set up a plant for electronic and electrical products, including wires and cables. Management lists high-tension cables among planned new businesses. No plant, capex or revenue has been disclosed yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated 27 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Net worth of the subsidiary was ₹0.97 crore and its loss was ₹0.03 crore for the period to 31 March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only incorporation is disclosed, with ₹0.97 crore of net worth. There is no capacity, capex or revenue target to size it.",
+    "earnings_effect": "Not stated; small start-up losses so far (₹0.03 crore).",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Maithan Electronics Private Limited was incorporated on 27 January 2026 as a subsidiary, with the objec ve of se ng up a manufacturing unit for electronic and electrical products, including wires and cables."
+     }
+    ],
+    "watch": "Nothing has been built, and cables are unrelated to the company's ferro alloys expertise."
+   },
+   {
+    "name": "Goldtree Impex acquisition (leather, mining, real estate)",
+    "kind": "acquisition",
+    "what": "In May 2025 the company bought 80% of Goldtree Impex for ₹0.02 crore. In March 2026 it moved Goldtree under Maithan Ferrous, which bought the remaining 20%. Goldtree makes leather and related products and is active in mining and real estate. It reported a loss of ₹35.48 crore in FY2025-26 and has negative net worth.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary from 12 May 2025; wholly owned step-down subsidiary from 25 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 0.02,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹0.02 crore was the purchase consideration for 80%. Net worth was ₹(8.30) crore at 31 March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for Goldtree. Only its ₹35.48 crore loss is given.",
+    "earnings_effect": "Loss-making: a ₹35.48 crore loss in FY2025-26, the largest of any subsidiary and about 8% of consolidated PAT of ₹440.94 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "GOLDTREE is engaged in the manufacturing of leather and related products, mining and real estate business ac vi es."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company had acquired the 80% Equity Shares Capital in \"Goldtree Impex Private Limited\" (GIPL) on 12 May 2025 vide a 'Share Purchase Agreement' dated 21 April 2025."
+     }
+    ],
+    "watch": "The documents do not explain why an unrelated, loss-making business was acquired or how it will turn profitable."
+   },
+   {
+    "name": "Agriculture and food processing subsidiaries (Maithan Fresh, Maithan Nutrition)",
+    "kind": "business_line",
+    "what": "Two wholly-owned subsidiaries were incorporated in mid-2025 to explore agriculture, including food processing, and real estate. No operations, capex or revenue are disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated 6 June 2025 and 25 July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Combined net worth was ₹0.91 crore (₹0.77 crore and ₹0.14 crore). Combined losses were ₹0.24 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Combined net worth of under ₹1 crore and no stated plans make these immaterial against ₹2,146 crore of sales.",
+    "earnings_effect": "Not stated; minor start-up losses.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Maithan Fresh Private Limited and Maithan Nutri on Private Limited were incorporated on 6 June 2025 and 25 July 2025, respec vely, as wholly-owned subsidiaries"
+     }
+    ],
+    "watch": "These are exploratory shells with no stated business plan."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-04-08",
+    "kind": "partnership",
+    "with": "Unicorn India Ventures Services LLP",
+    "what": "Limited liability partnership Maiuni Ventures LLP, with the company committing ₹249.99 crore of capital",
+    "opens": "Venture-style investing in unlisted companies",
+    "value_cr": 249.99,
+    "doc": "R1",
+    "quote": "Maiuni Ventures LLP has been incorporated pursuant to an Limited Liability Partnership Agreement (LLP Agreement) entered into by the Company with Unicorn India Ventures Services LLP having ` 249.99 crore as overall capital contribu on commitment by Maithan Alloys Limited."
+   },
+   {
+    "date": "2025-05-12",
+    "kind": "acquisition",
+    "with": "Goldtree Impex Private Limited",
+    "what": "80% stake bought for ₹0.02 crore; the rest bought by subsidiary Maithan Ferrous in March 2026",
+    "opens": "Leather products, mining and real estate activities",
+    "value_cr": 0.02,
+    "doc": "R1",
+    "quote": "The Company had acquired the 80% Equity Shares Capital in \"Goldtree Impex Private Limited\" (GIPL) on 12 May 2025 vide a 'Share Purchase Agreement' dated 21 April 2025."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Impex Metal & Ferro Alloys Limited (wholly-owned subsidiary)",
+    "what": "Merger of the subsidiary into the company, appointed date 31 March 2024, effective 30 June 2026",
+    "opens": "Brings the restarted Bobbili ferro alloys plant directly into the company; no new shares issued",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "all the assets and liabilities of Impex Metal & Ferro Alloys Limited stood transferred"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A global energy crisis has driven steep increases in power costs, together with logistics bottlenecks",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Ongoing vola lity in raw material markets was further aggravated by a severe global energy crisis, leading to steep increases in power costs, logis cs and supply chain bo lenecks and has inﬂated overall produc on costs."
+   },
+   {
+    "condition": "Indian crude steel production and finished steel consumption are growing strongly",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During April-December 2025-26, crude steel produc on increased by approximately 11.5% year-on-year, while ﬁnished steel consump on increased by approximately 7.0%."
+   },
+   {
+    "condition": "Rising US tariffs and geopolitical conflicts are disrupting trade, which matters because exports are about 64% of turnover",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Escala ng US tariﬀs, shi ing global supply chains, and compounding geopoli cal conﬂicts created widespread economic uncertainty."
+   },
+   {
+    "condition": "Volatile manganese ore prices and international ferro alloy realisations",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While steel demand remained suppor ve, producers con nued to face pressure from ﬂuctua ons in manganese ore prices, power costs and interna onal ferro alloy realisa ons."
+   }
+  ],
+  "summary": "The core manganese alloy business is not new, but its volumes are being rebuilt. The Bobbili plant restarted in November 2025 after two and a half years shut, Kalyaneshwari returned to full capacity in May 2026, and the 80%-owned Maithan Ferrous plant now earns ₹395 crore of revenue, about 18% of consolidated revenue. Consolidated revenue rose 20% in FY2025-26, and the latest quarter grew 13.4% at a 16% operating margin, although power costs remain the main threat. What is genuinely new is diversification outside ferro alloys: a real estate segment with a ₹143 crore land bank, an NBFC subsidiary and a growing equity portfolio, including a ₹249.99 crore venture LLP commitment, plus start-up subsidiaries for wires and cables and for food. The group also acquired Goldtree Impex, a leather and mining company. None of these new businesses has disclosed revenue, so none can be sized against the ₹2,146 crore of trailing sales. Their visible effect on earnings so far is negative or volatile: Goldtree lost ₹35.48 crore, other subsidiaries posted smaller losses, and investment gains are swinging reported profit, which fell 31% in FY2025-26. The documents include no call transcript, no order book, and no targets for any new business.",
+  "nothing_new_because": null
+ }
+}

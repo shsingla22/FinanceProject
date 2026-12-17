@@ -66,7 +66,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The rapid growth of laboratory-grown diamonds presents both an opportunity and a challenge for the industry.”
 - *annual report, year to 31 Mar 2026* — “The volatility in the gold prices exposes the Company to bullion risk as gold forms approximately 30% to 50% of the cost of the finished product.”
 
-**Across the industry** (Gems, Jewellery And Watches): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Gems, Jewellery And Watches): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

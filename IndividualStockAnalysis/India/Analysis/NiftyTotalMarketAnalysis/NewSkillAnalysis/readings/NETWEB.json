@@ -1,0 +1,764 @@
+{
+ "symbol": "NETWEB",
+ "stamp": "e1224d422151846dbbde600bb5637cc1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:19",
+ "usage": {
+  "input": 117084,
+  "output": 11872,
+  "seconds": 93
+ },
+ "cost_usd": 0.705776,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3722.0,
+   "sales_prev_ttm_cr": 1354.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1323.0,
+   "sales_growth_latest_quarter": 3.3519736842105265,
+   "opm_pct": 15.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 312
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834406",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720583",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106612897",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106504560",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-24",
+    "title": "Investor presentation",
+    "doc_id": "106827630",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713997",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106449786",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484060",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Netweb Technologies India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499989",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Press Release — a press release dated January 17, 2026, titled \"Press Release on the unaudited financial results for the quarter ended 31st December 2025\".",
+    "doc_id": "106499992",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Change in Management — Re-appointment of Managing Director and Whole Time Directors",
+    "doc_id": "106500019",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"Press release\".",
+    "doc_id": "106538672",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Product Launch'.",
+    "doc_id": "106538673",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541724",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Vertiv Press release'.",
+    "doc_id": "106545782",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106562733",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release\".",
+    "doc_id": "106603521",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Product launch — Product launch",
+    "doc_id": "106603550",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Netweb Technologies India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607489",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026, titled \"Press Release on Financial results for the year ended 31st March 2026 \".",
+    "doc_id": "106607495",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106607513",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Strategy Presentation'.",
+    "doc_id": "106607530",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 01, 2026.",
+    "doc_id": "106683795",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Netweb Technologies India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713583",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release on the unaudited standalone quarterly financial results for the period ended on June 30, 2026.\".",
+    "doc_id": "106713619",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Financial results in OCR format'.",
+    "doc_id": "106713623",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106713653",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — approval of unaudited condensed financial statement",
+    "doc_id": "106746669",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Qualified Institution Placement of Equity Shares",
+    "doc_id": "106747433",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751729",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106751731",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751823",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — Press release",
+    "doc_id": "106755129",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Intimation regarding dispatch of physical letter Containing weblink and QR code",
+    "doc_id": "106760327",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Book Closure '.",
+    "doc_id": "106760334",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106789109",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Netweb Technologies India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827601",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"Press release on the financial results for the quarter ended 30.09.2026\".",
+    "doc_id": "106827610",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates regarding proposed incorporation of wholly owned subsidiary",
+    "doc_id": "106827617",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106827643",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"Regarding Product launch\".",
+    "doc_id": "106872291",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Product launch — Product launch",
+    "doc_id": "106872433",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates - ESG Rating",
+    "doc_id": "106875211",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — ESG Rating by SES ESG",
+    "doc_id": "106878531",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Netweb Technologies is an Indian designer and manufacturer of high-end computing systems. It sells AI GPU servers (built under an OEM partnership with NVIDIA, and also on AMD), supercomputers (HPC), private cloud and hyper-converged infrastructure, storage and data-centre servers, together with its own software stack. Its customers are government and defence bodies, research and academic institutions, cloud and neocloud providers, and large enterprises, almost entirely in India; exports are about 5% of sales. In H1 FY27 AI Systems were 59.9% of revenue, Private Cloud & HCI 17.7% and HPC 17.4%. In Q2 FY27 AI Systems brought in ₹773 crore (58.4%), HPC ₹248 crore and Private Cloud ₹245 crore, out of ₹1,323 crore.",
+  "new": [
+   {
+    "name": "AI Systems scale-up (sovereign AI, IndiaAI Mission, CSP and neocloud GPU clusters)",
+    "kind": "business_line",
+    "what": "Netweb designs and manufactures GPU-based AI servers and clusters for cloud service providers, neocloud operators, government (IndiaAI Mission) and enterprises. The line has gone from about 15% of sales to 43.4% of FY26 revenue and about 58-60% of FY27 revenue so far. Large 'strategic' IndiaAI-linked orders drove the jump. Management now treats such large orders as normal business ('the strategic is the new normal') and no longer reports them separately.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The company says it has worked on AI for 15-plus years. The steep ramp began in FY26, when AI grew 459.6%.",
+    "numbers": {
+     "revenue_cr": 773,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 58.4,
+     "growth_pct": 1068.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company-level: 'we are targeting to achieve INR4,000 crores of revenue this particular financial year' and 30-40% CAGR for the next 2-3 years. In May 2026 the CMD said 'AI will remain around 35% of my business'.",
+     "market": "1Lattice data cited by the company: India AI market ₹1,142.9 Bn in FY30P; India AI infrastructure market ₹342.9 Bn in FY30P"
+    },
+    "numbers_note": "H1 FY27 AI revenue was ₹12,836 Mn (₹1,283.6 crore, 59.9%). FY26 AI revenue was ₹9,478 Mn (₹947.8 crore). Market figures in ₹ Bn are as given in P2.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "AI is already ₹773 crore of a ₹1,323 crore quarter (58.4%) and ₹1,283.6 crore of H1 sales of ₹2,143 crore. Even the CMD's older view of about 35% of the business is above 25%. T1 shows AI share running well above that older guidance.",
+    "earnings_effect": "Large AI deals carry lower gross margins. Management said strategic orders run about 200 bps lower at PBT, but overhead leverage keeps operating EBITDA near 14-15% (14.9% in Q2 FY27, guidance 13-14%). Working capital needs are higher: inventory days rose to 117 and a ₹1,200 crore QIP was raised for working capital.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AI systems remained our primary growth driver, contributing INR773 crores or 58.4% of revenue from operations, registering a growth of 1,068.1% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "AI systems contributed 43.4% of our total operating revenue in financial year '26"
+     },
+     {
+      "doc": "T4",
+      "quote": "we will be about 200 basis points lower at the PBT level on the strategic order"
+     }
+    ],
+    "watch": "Sales depend on a few large, lumpy government and CSP deals, on GPU and memory supply, and on rising inventory. The top 5 customers are a large share of revenue, though management says this pool rotates."
+   },
+   {
+    "name": "Physical AI",
+    "kind": "business_line",
+    "what": "Netweb is doing R&D across the physical AI stack (hardware, agentic and interface layers). It wants its AI systems, digital twins and in-house software to serve as the training and simulation backbone for Indian physical-AI developers, with defence, national security and strategic manufacturing as priorities. Management declines to give details, spend or timelines.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First presented in the Q1 FY27 call (July 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, spend or target. Management said it is in 'an initial development stage' and would not speculate.",
+    "earnings_effect": "Investment phase. R&D is expensed through the P&L and is not quantified.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Invest in R&D across the physical AI stack- hardware, agentic and interface layers"
+     },
+     {
+      "doc": "T1",
+      "quote": "No, I think this is just presently in an initial development stage."
+     }
+    ],
+    "watch": "There is no product, customer or timeline yet."
+   },
+   {
+    "name": "Quantum computing simulators and emulators",
+    "kind": "technology",
+    "what": "Netweb has begun R&D on quantum simulators and emulators. These are classical HPC platforms on which institutions can develop and test quantum algorithms. It is engaging with National Quantum Mission institutions, hubs and start-ups as a technology partner.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Quantum plans were first mentioned in FY26 calls. R&D 'commenced' was stated in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures. Management will not guide on revenue or spend.",
+    "earnings_effect": "Investment phase, with R&D expensed. Not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In quantum computing, we have commenced R&D on quantum simulators and emulators and are engaging with institutions hubs and start-ups across ecosystem."
+     }
+    ],
+    "watch": "This is early R&D with no disclosed customers or monetisation timeline."
+   },
+   {
+    "name": "Taiwan R&D subsidiary",
+    "kind": "technology",
+    "what": "The board approved a wholly owned subsidiary in Taiwan, purely to hire hardware design engineers and speed up R&D near chip partners' R&D centres. The company says there is no partner and no plan to become a Taiwanese-style ODM. Incorporation had not yet begun as of the filing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 24 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an R&D unit with no stated revenue role.",
+    "earnings_effect": "Adds R&D cost. Not quantified.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "The proposal to incorporate a wholly owned subsidiary in Taiwan, The incorporation process has not yet been initiated."
+     },
+     {
+      "doc": "T1",
+      "quote": "Primarily, the Taiwan subsidiary will be only used for R&D purposes."
+     }
+    ],
+    "watch": "The subsidiary is not yet incorporated, and its benefit to product timing is unproven."
+   },
+   {
+    "name": "New production facility for dense, liquid-cooled GPU systems",
+    "kind": "capacity",
+    "what": "Netweb commissioned a 15,000 sq ft production facility to make system types it did not make before, including liquid-cooled racks above 150 kW per rack for large GPU deployments. Management says the company is 'capability-driven, not capacity-driven' and expects no major capex.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Disclosed as commissioned in the Q4 FY26 call (May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Routine capex was put at about ₹20-25 crore a year; there is no separate figure for this facility.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The facility supports the AI line, but no separate revenue is stated.",
+    "earnings_effect": "Not stated. The company guided that no significant capex is expected in FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "you will be happy to know that with this facility, we'll also be designing the complete range of liquid cooled systems as well."
+     },
+     {
+      "doc": "T3",
+      "quote": "And now we'll be able to scale even beyond 150 kilowatt per rack kind of an architecture."
+     }
+    ],
+    "watch": "Its contribution cannot be separated from the existing AI business."
+   },
+   {
+    "name": "NVIDIA Vera Rubin-based systems",
+    "kind": "product",
+    "what": "Netweb has started design and schematics for systems on NVIDIA's next GPU platform, Vera Rubin. It plans to offer them commercially from about January 2027, in line with global launch timing.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Design work under way as of the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "start offering to customers by January",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a generational refresh within AI Systems, and no figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we will be planning to basically start offering this product to be sold to the customers by January."
+     }
+    ],
+    "watch": "Timing depends on NVIDIA supply; this is a product refresh rather than a new business."
+   },
+   {
+    "name": "BFSI / banks as customers (SBI, IDFC First Bank)",
+    "kind": "customer_class",
+    "what": "The Q2 FY27 presentation lists SBI and IDFC First Bank as customers for the first time. Management agreed that banking and financial services, driven by data sovereignty, could become a significant growth driver.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27 presentation (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is disclosed for banking customers.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sir, in the presentation, I have noticed that SBI and IDFC First Bank are listed for the first time our customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Very good observation, sir, your observation is absolutely correct."
+     }
+    ],
+    "watch": "The framing comes from an analyst question; the size of the banking business is unknown."
+   },
+   {
+    "name": "Skylus Workspaces enterprise digital workspace platform",
+    "kind": "product",
+    "what": "Skylus Workspaces is a software platform launched in November 2026. It combines virtual desktops, enterprise applications, containers and access to AI and HPC resources. It extends Netweb's own software beyond infrastructure.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "27 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. Software, services and spares were only about 1% of H1 FY27 revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "today announced the launch of Skylus Workspaces, the next-generation enterprise digital workspace platform designed to address the evolving computing requirements of organizations in the AI era."
+     }
+    ],
+    "watch": "There is no evidence yet of paying customers or of software revenue at scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-19",
+    "what": "Large 'strategic' AI orders linked to IndiaAI GPU-as-a-service procurement, executed through FY26-FY27",
+    "customer": null,
+    "value_cr": 2184,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "our target of one third for strategic order by Q4 of this financial year is for the total strategic order size of Rs. 2,184 Cr. right?"
+   },
+   {
+    "date": "2026-01-19",
+    "what": "Execution in Q3 FY26 of one large strategic AI order, part of the total above",
+    "customer": null,
+    "value_cr": 450.4,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "During the quarter, Netweb successfully executed a large strategic order valued at Rs. 4,504 million"
+   },
+   {
+    "date": null,
+    "what": "Order for a government-owned on-premise AI cloud facility on NVIDIA Blackwell under the IndiaAI Mission (listed as a 2026 milestone)",
+    "customer": "National Informatics Centre (NIC)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "National Informatics Centre (NIC), using NVIDIA's latest Blackwell architecture under the IndiaAI Mission"
+   },
+   {
+    "date": null,
+    "what": "Sovereign cyber-secure compute facility built with 650+ specialised compute units, processed through a distributor (2026 milestone)",
+    "customer": "CERT-IN",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "compute facility for CERT-IN using 650+ specialised compute units"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2629,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on September 30, 2026, our order book stood at INR2,629 crores with an additional L1 position of INR653 crores, providing strong revenue visibility for the coming quarters."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-26",
+    "kind": "partnership",
+    "with": "Vertiv Holdings Co",
+    "what": "Strategic collaboration announced by Vertiv; Netweb said it was not material",
+    "opens": "Data-centre power and cooling capability alongside its AI systems (the filing does not specify)",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "This is in reference to the press release issued by the Vertiv Holdings Co dated 26.02.2026, annex to this intimation (Annexure 1) mentioning a strategic collaboration with our Company."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "NVIDIA",
+    "what": "OEM partnership to design and manufacture the latest-generation AI GPU systems in India",
+    "opens": "Early access to GPU roadmaps (Blackwell now, Vera Rubin next) for the AI Systems line",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "One of the select OEMs in the world for designing, engineering & manufacturing latest Gen AI GPU systems & stack under OEM partnership with NVIDIA"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A surge in AI compute demand globally and in India, including from CSPs and data-centre operators expanding GPU capacity in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We continue to witness an unprecedented surge in global demand for AI compute with India emerging as a significant growth market."
+   },
+   {
+    "condition": "The IndiaAI Mission and sovereign AI push, including a fresh C-DAC RFP on behalf of IndiaAI for GPU capacity",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The India AI mission represents a major structural tailwind for the domestic AI ecosystem"
+   },
+   {
+    "condition": "NSM 2.0 shifts supercomputer procurement to design and build in India; management targets more than half of the outlay over a 5-year programme",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "as the National Supercomputing Mission (NSM) 2.0 places greater emphasis on designing and building in India"
+   },
+   {
+    "condition": "Memory and component price inflation, which lowered gross margins, though management says it passes prices through on new orders",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the memory prices have gone up by 200% or maybe even more than that."
+   },
+   {
+    "condition": "Component shortages and longer lead times, forcing inventory build-up (inventory days 117, cash conversion cycle 94 days)",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So the investment is going basis the supply chain demand and the kind of lead times which have gone up."
+   }
+  ],
+  "summary": "The genuinely transforming change at Netweb is the scale-up of its AI Systems business. AI went from 43.4% of FY26 revenue to 58.4% (₹773 crore) of Q2 FY27 revenue, up 1,068% year on year, which pushed quarterly sales to ₹1,323 crore and trailing sales to ₹3,722 crore. Management targets ₹4,000 crore of revenue in FY27 and 30-40% annual growth for 2-3 years. That rests on an order book of ₹2,629 crore, a further ₹653 crore of L1 positions and an ₹11,152 crore pipeline with a stated 60% conversion rate. This means AI should stay well above a quarter of sales, although in May the CMD expected it to settle near 35%. Operating EBITDA margins have held at about 14.9% despite lower gross margins on large deals. The company also guided that large strategic orders run about 200 bps lower at PBT, and working capital has swelled, funded partly by a ₹1,200 crore QIP. Smaller new initiatives (physical AI, quantum simulators, a Taiwan R&D subsidiary, the Skylus Workspaces software platform, first bank customers, and Vera Rubin systems from January) are at R&D, announcement or early-launch stage. None of them has a disclosed revenue figure. What remains unproven is whether AI demand from IndiaAI, neoclouds and enterprises keeps converting at this pace through component shortages and memory price inflation, and whether the new initiatives ever earn material revenue.",
+  "nothing_new_because": null
+ }
+}

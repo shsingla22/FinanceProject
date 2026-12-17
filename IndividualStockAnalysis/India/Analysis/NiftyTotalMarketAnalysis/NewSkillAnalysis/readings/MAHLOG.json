@@ -1,0 +1,760 @@
+{
+ "symbol": "MAHLOG",
+ "stamp": "78dccef641661c67c530ec2eef23fb2d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:28:53",
+ "usage": {
+  "input": 110724,
+  "output": 10888,
+  "seconds": 85
+ },
+ "cost_usd": 0.660656,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7787.0,
+   "sales_prev_ttm_cr": 6474.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2095.0,
+   "sales_growth_latest_quarter": 0.24332344213649848,
+   "opm_pct": 6.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 906
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830864",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711410",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605693",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516520",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826268",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703324",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Mahindra Logistics & L Oréal India partner to launch India s first all-women-operated Warehouse in Indore\". Detailed intimation is attached.",
+    "doc_id": "106452945",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Appointment — Appointment of Mr. Ankur Bansal as Head Strategy & Transformation and a Senior Management Personnel w.e.f. January 01, 2026. Detailed intimation is attached.",
+    "doc_id": "106457577",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating by NSE Sustainability Ratings & Analytics Ltd. Detailed intimation is attached.",
+    "doc_id": "106467138",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company. Detailed disclosure in this regard is attached.",
+    "doc_id": "106482350",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company. Detailed intimation w.r.t the GST Order is attached.",
+    "doc_id": "106483801",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company. Detailed intimation wrt the GST Order is attached.",
+    "doc_id": "106484452",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — the allotment of 41,712 Equity Shares on exercise of RSUs. Detailed intimation is attached.",
+    "doc_id": "106490709",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Unaudited Consolidated and Standalone Financial Results of the Company for the third quarter and nine months ended 31 December 2025 - Regulations 30 and 33 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015. Detailed disclosure is attached.",
+    "doc_id": "106508280",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Mahindra Logistics Ltd. Q3FY26 Revenue up by 19% YoY at Rs. 1,898 crores\".",
+    "doc_id": "106508365",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — the ESG rating received from ESG Risk Assessments & Insights Limited. Detailed intimation in this regard is attached.",
+    "doc_id": "106509435",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. Detailed disclosure of GST penalty is attached.",
+    "doc_id": "106552355",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Mr. Yash Jalta as Head Fleet Services Business and a Senior Management Personnel of the Company w.e.f. March 10, 2026. Detailed intimation in this regard is attached.",
+    "doc_id": "106553144",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 w.r.t GST. Detailed intimation in this regard is attached.",
+    "doc_id": "106555814",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST. Detailed intimation is attached.",
+    "doc_id": "106556250",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - GST. Detailed intimation in this regard is attached.",
+    "doc_id": "106558523",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Mahindra Logistics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598274",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.",
+    "doc_id": "106598284",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Fixation of 19th Annual General Meeting of the Company '.",
+    "doc_id": "106598285",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Mr Ameet Hariani as Independent Director of the company w.e.f. May 01, 2027, subject to approval of shareholder at the ensuing Annual General Meeting.",
+    "doc_id": "106598309",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Fixation of date of 19th Annual General Meeting ( AGM ) of the Company for the financial year ended 31 March 2026 to be held on Monday, 20 July 2026.",
+    "doc_id": "106598332",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Mahindra Logistics Ltd. FY26 Revenue up by 15% YoY at Rs. 6,999 crores\".",
+    "doc_id": "106598394",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial Year 2025-26'.",
+    "doc_id": "106625657",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Resignation — Resignation of Mr Ankur Bansal as Other of the company w.e.f. May 31, 2026.",
+    "doc_id": "106628859",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106628870",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Communication to Shareholders on dividend for FY 2025-26: Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend.'.",
+    "doc_id": "106652551",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — In compliance with Regulation 34(2)(f) of the SEBI Listing Regulations, please find enclosed herewith the Business Responsibility and Sustainability Report ( BRSR ) of the Company for the financial year 2025-26.",
+    "doc_id": "106671299",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Letter to Members - Detailed Communication providing exact weblink of the Integrated Annual Report for the financial year 2025-26 is enclosed.",
+    "doc_id": "106671511",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Cessation of Internal Auditor upon conclusion of his term as the Group Chief Internal Auditor of Mahindra and Mahindra Limited, Holding Company.. Detailed disclosure is attached.",
+    "doc_id": "106682109",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Mahindra Logistics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703290",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106703291",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106703295",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Mahindra Logistics Ltd. Q1 F27 Revenue up by 23% YoY at Rs. 2,003 cr, PAT at Rs 25.4 cr\".",
+    "doc_id": "106703304",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Presentation for the 19th Annual General Meeting",
+    "doc_id": "106703391",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Mr Ameet Hariani as Non- Executive Independent Director of the company w.e.f. May 01, 2027. Detailed disclosure is enclosed",
+    "doc_id": "106704205",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — ESG Rating under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating. Detailed disclosure is attached.",
+    "doc_id": "106708711",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — the ESG Rating received from ESG Risk Assessments & Insights Limited. Detailed disclosure is attached.",
+    "doc_id": "106712532",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Ratings received from Crisil ESG Ratings & Analytics Limited. Detailed Disclosure is attached.",
+    "doc_id": "106721065",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — allotment of 54,919 Equity Shares of the Company in terms of exercise of the Restricted Stock Units under the Mahindra Logistics Employee Restricted Stock Unit Plan 2018. Detailed intimation in this regard is attached.",
+    "doc_id": "106754182",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating received from NSE Sustainability Ratings & Analytics Ltd. Detailed intimation is attached.",
+    "doc_id": "106767026",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Mahindra Logistics Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026. Detailed disclosure is attached.",
+    "doc_id": "106826224",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Q2 FY27 Revenue up by 24% YoY at Rs. 2,095 cr, PAT at Rs 26.2 cr\".",
+    "doc_id": "106826259",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2026. Detailed disclosure is enclosed",
+    "doc_id": "106858968",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106858983",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Mahindra Logistics announces Mohammed Turra as MD & CEO\".",
+    "doc_id": "106859008",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106859247",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mahindra Logistics is an integrated third-party logistics provider in India. It runs warehousing, full-truckload and multimodal transport, in-factory logistics and milk-runs for corporate customers, alongside a B2B express/part-truckload network (MESPL, branded Rivigo), last-mile delivery, freight forwarding, and an employee-transport and taxi mobility business. In Q2 FY27, consolidated revenue was ₹2,095.4 crore. Contract Logistics contributed ₹1,687.8 crore (about 81%), Express ₹169.4 crore (about 8%), Mobility ₹119.3 crore (about 6%), Last Mile Delivery ₹68.3 crore (about 3%) and Freight Forwarding ₹50.6 crore (about 2%). Its parent, Mahindra & Mahindra, is the anchor customer at about 58-60% of consolidated revenue, and auto-related customers were 62% of revenue in Q3 FY26.",
+  "new": [
+   {
+    "name": "B2B Express (MESPL / Rivigo) turnaround and scale-up",
+    "kind": "business_line",
+    "what": "This is the company's part-truckload express network, acquired about three years ago. It lost money at every level until it turned gross-margin positive in Q2 FY26. In Q2 FY27 it posted its first EBITDA-positive quarter since acquisition, with revenue up 69% year on year, driven more by better pricing (yield) than by volume. Management now wants to reach PAT positivity, then grow volume by adding hubs and pin codes, and it is building a new technology platform for this business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired about three years before the Q2 FY27 call; gross-margin positive from Q2 FY26; first EBITDA-positive quarter in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 169.4,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8.1,
+     "growth_pct": 69.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Next milestone is PAT positivity (T1); in April 2026 management said it was 'driving towards a mid- to high-teen kind of growth for this business' in revenue (T3).",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹169.4 crore divided by ₹2,095.4 crore for Q2 FY27. FY26 revenue was ₹449 crore with an EBITDA loss of ₹31 crore. EBITDA was +₹2.3 crore in Q2 FY27 against -₹9.1 crore in Q2 FY26. Actual growth of 58-69% in FY27 so far is well above the mid-to-high-teens revenue growth stated in T3.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 revenue of ₹449 crore was 6.4% of ₹6,999 crore. The Q2 FY27 run-rate of ₹169.4 crore a quarter (about ₹678 crore a year) is about 8.7% of the last-four-quarter sales of ₹7,787 crore. Growing mid-to-high teens while the group grows in the 20s would keep it in the 5-10% band.",
+    "earnings_effect": "Losses are turning into profit: EBITDA moved from an FY26 loss of ₹31 crore to +₹2.3 crore in Q2 FY27. Management says it will keep reinvesting in the network and in technology once it is PAT positive, so the margin gain will be gradual.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MESPL, or Rivigo, has turned a corner. The business delivered its first-ever EBITDA-positive quarter and achieved EBITDA positivity for H1 FY '27, making a significant milestone in our transformation journey."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have spoken in detail about the express business, which have grown by 69% year-on-year to a revenue of INR169 crores in Q2 F '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "As we achieve PAT profit, we will continue to put money back into the business and make sure that our network grows."
+     }
+    ],
+    "watch": "The profit is only ₹2.3 crore of EBITDA after years of losses, and growth driven by price increases may not last once management shifts to volume-led network expansion with new hubs and real estate."
+   },
+   {
+    "name": "E-commerce and quick-commerce logistics",
+    "kind": "customer_class",
+    "what": "The company has built e-commerce and quick-commerce fulfilment and distribution into a business of more than ₹1,000 crore a year, inside Contract Logistics and Last Mile Delivery. Management repeatedly calls it a key growth engine and is adding flexible sites for festive peaks.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Stated as having reached more than ₹1,000 crore annual revenue by FY26 (T3, April 2026).",
+    "numbers": {
+     "revenue_cr": 1000,
+     "revenue_period": "FY26 (annual, 'more than')",
+     "share_of_sales_pct": 14.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give the revenue only as 'more than INR1,000 crores' and '~1,000 Crs p.a.'. The share is ₹1,000 crore divided by FY26 revenue of ₹6,999 crore. No growth rate is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At more than ₹1,000 crore it is already about 13-14% of sales (against ₹6,999 crore in FY26 and ₹7,787 crore in the last four quarters). Management describes it as growing faster than other segments.",
+    "earnings_effect": "Not stated for the segment. Festive peak flex sites 'always come at higher cost', which weighs on third-quarter margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In parallel, our e-commerce and quick commerce business has scaled meaningfully, reaching more than INR1,000 crores in annual revenue and reinforcing our position in a fast-growing future-ready segments of the logistics ecosystem."
+     },
+     {
+      "doc": "T1",
+      "quote": "E-commerce and quick commerce businesses continue to be important growth engines, benefiting from favourable market tailwinds and our strong execution capabilities."
+     }
+    ],
+    "watch": "The company does not disclose this segment's growth or margins, and last-mile e-commerce work has faced persistent pricing pressure."
+   },
+   {
+    "name": "Alyte B2C mobility and Noida International Airport taxi service",
+    "kind": "product",
+    "what": "Inside the Mobility segment, the company runs a B2C ride brand, Alyte. It has launched an airport taxi service at the new Noida International Airport, where it is the preferred taxi partner, and it holds a preferred lane at Delhi Airport. It is withdrawing from Mumbai Airport because that location did not meet its return threshold. The Q2 FY27 call says the brand operates only in the Delhi region and will add cities only as confidence grows.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The Noida airport taxi business was described as 'recently launched' in the July 2026 call (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed. The whole Mobility segment was ₹119.3 crore in Q2 FY27, and management says B2C is 'a very small part' of it.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Mobility segment is about 6% of sales and B2C is described as very small within it. Expansion is deliberately limited to one or two cities.",
+    "earnings_effect": "Not stated directly. Management describes the B2C part as asset-heavy and focused on utilisation, and it exited Mumbai Airport because it was 'not meeting our internal threshold'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the B2C side, we are focusing on stabilising and building on the recently launched airport taxi business at the Noida International Airport."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, we are withdrawing from Mumbai Airport."
+     },
+     {
+      "doc": "T1",
+      "quote": "You know that Alyte brand that we launched, we are doing only in Delhi. we have not even launched that brand in Mumbai or any other city."
+     }
+    ],
+    "watch": "The service depends on Noida airport traffic ramping up and on keeping preferred airport rights, and the Mumbai exit shows the economics can fail."
+   },
+   {
+    "name": "Unified technology / business transformation platform",
+    "kind": "technology",
+    "what": "The Board approved capex for a new technology platform on 23 October 2026. It will put full-truckload, part-truckload (MESPL) and, later, warehousing on a single system with end-to-end visibility for customers and AI agents replacing manual work. Rollout is phased: transportation first, then MESPL, then warehousing. Execution details are due around Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex approved at the Board meeting of 23 October 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to disclose the investment. Total company capex guidance for FY27 is about ₹100-110 crore, mostly for contract logistics and the 2x2 joint venture, and that figure is not specific to this project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency and customer-experience platform rather than a revenue line. The documents give nothing to size its revenue effect.",
+    "earnings_effect": "Management expects it to 'reduce our cost and improve our customer satisfaction'. It is in the investment phase and the amount is not disclosed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I can just say in fact, our capex spend has got approved today in the Board meeting."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are not treating this as a tech platform, we are treating this as a business transformation project."
+     }
+    ],
+    "watch": "The cost and timeline are undisclosed, large logistics IT overhauls often slip, and the CEO who championed the project is leaving in December 2026."
+   },
+   {
+    "name": "Joint venture with Seino (Japan) for Japanese clients in India",
+    "kind": "partnership",
+    "what": "The company has a joint venture with Seino, a Japanese logistics company, to serve Japanese companies operating in India. Seino nominates the Managing Director and MLL appoints the CFO. As of January 2026 there was no material revenue, and management expected some wins in the following year. It is not mentioned in the later calls.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described in January 2026 (T4) as announced 'quite some time' earlier; the team is in place.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we should be able to show some wins in the next year' (T4)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There was no material revenue as of January 2026 and no target size is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have a Managing Director in the Joint venture company, which is nominated by Seino."
+     },
+     {
+      "doc": "T4",
+      "quote": "Right now, we don't see any material revenue in this business because with Japanese clients, it takes a little longer life cycle to crack the deals."
+     }
+    ],
+    "watch": "No wins have been reported in the three later calls, so the joint venture may stay immaterial."
+   },
+   {
+    "name": "Entry into a new contract-logistics industry segment",
+    "kind": "business_line",
+    "what": "In April 2026, management said it was studying two new industry segments for contract logistics and would enter one of them within FY27 to improve mix and profitability. The segments have not been named. The 'Enter new segments' goal remains on the strategy slide, but the Q2 FY27 call gave no update.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated on the Q4 FY26 call, 24 April 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'in this year, we will certainly enter into one of those segments' (T3)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The segments are unnamed and the documents give no size.",
+    "earnings_effect": "Management says it is intended to 'improve our mix and improve our profitability'; nothing has been quantified.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So right now, we are doing a lot of market study in these areas. And in this year, we will certainly enter into one of those segments."
+     },
+     {
+      "doc": "T3",
+      "quote": "No, we have not made the decision. We are still evaluating both those segments, but one of those segments will go ahead in this year."
+     }
+    ],
+    "watch": "No step had been disclosed by the October 2026 call, and the leadership change could delay it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-21",
+    "what": "Opened a very large warehouse site of about 2 lakh sq ft for a marquee customer at Luhari near Gurgaon, expected to normalise in 3-4 months.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have recently opened a very large site for a very marquee customer in Luhari near Gurgaon."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Won a couple of very large marquee clients in manufacturing contract logistics in the prior quarter.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "But I can tell you that in the last quarter, we have won a couple of very large marquee clients in the manufacturing space also."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Seino (Japan)",
+    "what": "Logistics joint venture in India with a Seino-nominated Managing Director and an MLL CFO.",
+    "opens": "Access to Japanese companies operating in India.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have a Managing Director in the Joint venture company, which is nominated by Seino."
+   },
+   {
+    "date": "2025-11-24",
+    "kind": "partnership",
+    "with": "L'Oréal India",
+    "what": "Launch of a fully women-operated warehouse in Indore.",
+    "opens": "A showcase site with a consumer and beauty customer; it does not open a new business line.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Mahindra Logistics Limited, one of India’s largest integrated logistics solutions providers and L’Oréal India, a leading beauty player have partnered to announce the launch of a first-of-its-kind Warehouse in Indore, Madhya Pradesh that is fully women-operated."
+   },
+   {
+    "date": "2026-07-21",
+    "kind": "partnership",
+    "with": "Noida International Airport",
+    "what": "Preferred taxi partner at the new airport for the Alyte B2C service.",
+    "opens": "Airport taxi revenue that grows as the airport adds flights.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "But very happy to share with you that in Noida Airport, we are the preferred taxi partner of the Noida Airport."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong volume growth at Mahindra & Mahindra's auto and tractor businesses, the anchor customer at about 60% of revenue.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "On auto side, you know, they are beating the industry growth, and they're doing so well."
+   },
+   {
+    "condition": "Rising manpower costs, including a change to the provident fund wage ceiling and minimum wage revisions, that cannot be fully passed on to customers.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For example, I'm sure you are aware of the new rule that the government has brought in terms of provident fund - the slab has been changed from INR15,000 to INR25,000 rupees, and there are few more changes happening."
+   },
+   {
+    "condition": "Geopolitical disruption in West Asia, with prohibitive container spot rates and no long-term contracts, hitting freight forwarding revenue (down 44% year on year).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you track the container prices, you will see that the spot rates are like totally prohibitive, and no nobody is willing to sign long-term contracts in these times when nobody knows what is going to happen tomorrow."
+   },
+   {
+    "condition": "Consolidation and pricing discipline in Indian express logistics, supporting yield improvement.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And it is very good to note that the industry maturity is settling in and people are not only driving volumes at any price, but folks are kind of understanding that profitability is a very key part of running any business."
+   },
+   {
+    "condition": "A monsoon about 14% below the long-period average, which could affect rural and tractor demand unevenly across states.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we all know the monsoon has been, I think 14% below the LPA number as a country as a whole."
+   }
+  ],
+  "summary": "Little at Mahindra Logistics is new to the company. Most of its growth comes from the existing contract-logistics business riding Mahindra & Mahindra's volume growth and new customer wins. The main change is the B2B express arm (MESPL/Rivigo): revenue reached ₹169 crore in Q2 FY27, up 69% year on year and about 8% of sales, and it posted its first EBITDA profit (₹2.3 crore) after a ₹31 crore EBITDA loss in FY26. That swing matters more for earnings than for sales, which this arm can push to roughly 5-10%. E-commerce and quick-commerce logistics is already more than ₹1,000 crore a year (about 13-14% of sales) and is described as a key growth engine, though no segment margins or growth rates are disclosed. Smaller new items are still at an early stage or have no stated value: the Alyte airport taxi at Noida International Airport, a Board-approved but undisclosed technology platform, a Seino joint venture with no material revenue, and a promised but unnamed new contract-logistics segment. Still unproven are the durability of Express profitability once it shifts to volume-led expansion, contract-logistics margin gains under labour-cost pressure, and continuity after CEO Hemant Sikka's resignation effective December 2026.",
+  "nothing_new_because": null
+ }
+}

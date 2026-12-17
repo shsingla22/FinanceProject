@@ -1,0 +1,804 @@
+{
+ "symbol": "SAGILITY",
+ "stamp": "9038808fd1b22b79616401b13d6e1ade",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:19",
+ "usage": {
+  "input": 160761,
+  "output": 11612,
+  "seconds": 93
+ },
+ "cost_usd": 0.875284,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7990.0,
+   "sales_prev_ttm_cr": 6218.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2032.0,
+   "sales_growth_latest_quarter": 0.2255729794933654,
+   "opm_pct": 25.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 361
+  },
+  "left_out": [
+   "the end of T4 (it runs to 204,264 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106833658",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713089",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625069",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106578469",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517280",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825264",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705424",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Communication to Shareholders relating to payment of interim dividend'.",
+    "doc_id": "106456885",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Change in Management — Change in Management",
+    "doc_id": "106457483",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) taken or orders passed — the order received under section 143(3) read with section 144C(13) & 144B of Income Tax Act 1961 for AY 2022-23",
+    "doc_id": "106465325",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — machine readable form/legible copy of financial results",
+    "doc_id": "106475491",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — the Partial Redemption of Unsecured, Unlisted Redeemable Non-Convertible Debentures",
+    "doc_id": "106486308",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 28, 2026.",
+    "doc_id": "106510079",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — SAGILITY LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510133",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press release pertaining to the unaudited Financial Results (Standalone and Consolidated) for the quarter ended December 31, 2025\".",
+    "doc_id": "106510152",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Change in Senior Managerial Personnel",
+    "doc_id": "106535976",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Appointment — Appointment of Mr Srinivas Rathnam Mattapalli as Chief Financial Officer of the company w.e.f. February 14, 2026.",
+    "doc_id": "106535978",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Disclosure Under Regulation 30(5) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106537097",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Action(s) initiated or orders passed — Order received under section 143(3) read with section 144C(3) and section 144B of Income Tax Act 1961",
+    "doc_id": "106590661",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 12, 2026.",
+    "doc_id": "106619100",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — SAGILITY LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619175",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press release pertaining to audited financial results (standalone and consolidated) for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106619217",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — SAGILITY LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619231",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — the proposal of Employee Stock Options and Performance Stock Units Scheme 2026, subject to the approval of shareholders.",
+    "doc_id": "106619263",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Action(s) initiated or orders passed — rectification order received under section 143(3) read with 144C(3) and section 144B of Income Tax Act 1961",
+    "doc_id": "106629351",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Action(s) taken or orders passed — receipt of order from Department of Commercial Taxes, Karnataka, under section 73(9) of Karnataka Goods and Services Tax Act 2017 and Central Goods and Services Tax Act, 2017",
+    "doc_id": "106655166",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Sagility acquires CareSeed to accelerate AI-led quality operations and Medicare Advantage performance transformation",
+    "doc_id": "106661366",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"Sagility acquires CareSeed to accelerate AI-led quality operations and Medicare Advantage performance transformation\".",
+    "doc_id": "106661368",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Additional clarification on the Postal Ballot Notice - Employee Stock Options and Performance Stock Units Scheme 2026 of Sagility'.",
+    "doc_id": "106665531",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Additional clarification on the Postal Ballot Notice - Employee Stock Options and Performance Stock Units Scheme 2026'.",
+    "doc_id": "106668393",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Partial Redemption of Unsecured, Unlisted Redeemable Non-Convertible Debentures",
+    "doc_id": "106686257",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — Submission of Sagility ESOP Trust Deed under Regulation 3(3) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021",
+    "doc_id": "106691875",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — 5th Annual General Meeting of the Company to be held on August 20, 2026 at 4.00 PM IST",
+    "doc_id": "106692655",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — SAGILITY LIMITED has informed the Exchange that The Board has recommended the re-appointment of Mr. Hari Goplakrishnan (DIN: 03289463), Non-Executive Non-Independent Director, who retires by rotation at the ensuing Annual General Meeting",
+    "doc_id": "106692665",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Communication to Shareholders regarding TDS on Final Dividend for FY2025-26'.",
+    "doc_id": "106701278",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — the Registered Sagility ESOP Trust Deed Under Regulation 3(3) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021'.",
+    "doc_id": "106701958",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106705412",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — SAGILITY LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705443",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press release pertaining to the unaudited financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106705457",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Management — re-appointment of Internal Auditor",
+    "doc_id": "106705470",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting for FY 2025-26'.",
+    "doc_id": "106711840",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Dispatch of Letter to shareholders on Annual Report FY2025-26'.",
+    "doc_id": "106714195",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Re-appointment of Mr. Hari Gopalakrishnan (DIN: 03289463) retiring by rotation at the 5th Annual General Meeting'.",
+    "doc_id": "106752788",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Communication to Shareholders'.",
+    "doc_id": "106794027",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805784",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805795",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Sagility Accelerates Provider Growth Strategy Through Acquisition of Chirok Health",
+    "doc_id": "106823961",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Sagility Accelerates Provider Growth Strategy Through Acquisition of Chirok Health\".",
+    "doc_id": "106823963",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 22, 2026.",
+    "doc_id": "106825252",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — SAGILITY LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106825284",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press release pertaining to unaudited financial results (standalone & consolidated) for the quarter ended September 30, 2026\".",
+    "doc_id": "106825304",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Communication to Shareholders regarding TDS on Interim Dividend FY2026-27'.",
+    "doc_id": "106826830",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Communication to Shareholders relating to payment of Interim Dividend FY2026-27'.",
+    "doc_id": "106880319",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sagility runs outsourced back-office, clinical and customer operations for U.S. healthcare organisations. Its work spans claims, enrolment, member and provider services, utilisation and care management, payment integrity and provider revenue-cycle management, delivered mostly from India and also from the Philippines, Jamaica and the U.S. In Q2 FY27, health-insurance payers were 89.9% of revenue and providers 10.1%. The top 10 client groups gave 84.4% of trailing-12-month revenue, and about 6% of FY26 revenue was seasonal open-enrolment and AEP work concentrated in Q3 and Q4.",
+  "new": [
+   {
+    "name": "Chirok Health acquisition (provider mid-revenue-cycle: clinical documentation improvement and coding)",
+    "kind": "acquisition",
+    "what": "Sagility closed the acquisition of Nashville-based Chirok Health on 21 October 2026. Chirok does clinical documentation improvement, medical coding, risk adjustment and HEDIS/quality work for health systems, physician groups and value-based-care organisations. It fills the middle of the provider revenue cycle, which Sagility lacked, so Sagility can now offer an end-to-end RCM service. Management says the aim is to grow the provider segment, now about 10% of revenue, much faster, and it has also set up a separate provider go-to-market team.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Definitive agreement signed and deal closed 21 October 2026",
+    "numbers": {
+     "revenue_cr": 124,
+     "revenue_period": "Trailing 12 months to September 2026 (US$13 million)",
+     "share_of_sales_pct": 1.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 191,
+     "capex_cr": null,
+     "target": "Management gave no target: 'we want to accelerate the growth in our provider segment, and we want it to be a higher percentage of our total revenue', with guidance on Chirok promised 'towards the end of FY '27'.",
+     "market": null
+    },
+    "numbers_note": "US$ is converted at about ₹95.6 per US$, the rate implied by Q2 FY27 revenue of ₹20,321 million = US$212.6 million. The order_value_cr field holds the US$20 million upfront consideration. A further contingent consideration of up to US$12.35 million (about ₹118 crore) depends on revenue targets in CY27 and CY28. Share of sales is ₹124 crore against trailing sales of ₹7,990 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Chirok's US$13 million (about ₹124 crore) is about 1.6% of trailing sales of ₹7,990 crore. A net revenue retention of over 115% and planned cross-selling could take it toward 2%, but no target is given.",
+    "earnings_effect": "Chirok's adjusted EBITDA margin is 35.8%, above Sagility's 25-26%, so it adds slightly to margin. Management says improving Chirok's margins is not the goal. Higher intangible amortisation and earn-out costs will follow, though no figures are given for them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As you can see, the trailing 12-month revenue up to September 2026 was $13 million, with an adjusted EBITDA margin of 35.8%."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the consideration was $20 million that was paid up front, with an ability to earn an additional $12.35 million, payable subject to achievement of certain revenue targets over CY '27 and CY '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "Like I said, it's exactly to accelerate the growth in the provider segment."
+     }
+    ],
+    "watch": "Cross-selling is unproven because the two companies share no clients, and analysts raised AI disruption in coding and Chirok's low revenue per employee."
+   },
+   {
+    "name": "CareSeed acquisition (HEDIS quality-reporting platform)",
+    "kind": "acquisition",
+    "what": "In June 2026 Sagility bought CareSeed, a Kansas City company whose Forecast and Harvest platforms handle HEDIS quality reporting and medical-record abstraction for small and mid-sized health plans. It brings 26 new client groups and a technology platform in healthcare quality and Medicare Advantage Star ratings, an area where Sagility said it did little HEDIS work. Management plans to sell abstraction, care-gap closure and care-management services on top of the platform. T1 says it is now integrated into the clinical practice.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement signed 11 June 2026, effective 11 June 2026",
+    "numbers": {
+     "revenue_cr": 49,
+     "revenue_period": "Calendar year 2025 (US$5.1 million)",
+     "share_of_sales_pct": 0.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$ is converted at about ₹95.6 per US$, the rate implied in the Q2 FY27 figures. Cash paid for M&A in Q1 FY27 was ₹1,360 million (about ₹136 crore), but the documents do not say this was CareSeed's price alone.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "US$5.1 million (about ₹49 crore) of revenue is about 0.6% of ₹7,990 crore of sales. Cross-sell to the 26 new clients is the stated upside, but it is not sized.",
+    "earnings_effect": "CareSeed's CY25 EBITDA margin was 31.4% and its revenue is about 95% recurring, both above the group average. It adds small earn-out costs in FY27-FY29.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So you see the numbers, $5.1 million was CY 2025 revenue with a 95% recurring revenue and a 31.4% EBITDA margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "The CareSeed acquisition announced last quarter is now integrated into our clinical practice."
+     }
+    ],
+    "watch": "Management itself doubts the platform can be sold to large payers, so the upside rests on many small clients."
+   },
+   {
+    "name": "Outcome-based managed-services deals and Sagility Synchrony platform offerings",
+    "kind": "business_line",
+    "what": "Sagility is moving from pricing per employee or per transaction to multi-year managed-services contracts. In these it takes over a client's whole workflow, including work previously kept in-house or onshore, and commits to cost savings. It also sells 'Synchrony' bundles that combine partner platforms, AI and operations for Medicare enrolment, claims, utilisation management and payment integrity. In one example deal, annual revenue would rise from about US$6 million to about US$20 million. In Q2 FY27 it won a payment-integrity deal with a minimum of over US$10 million in annual contract value.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Sagility Synchrony for Medicare was launched in Q3 FY26 (around December 2025). Managed-services deals have been in the pipeline through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 96,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 70% of payer work is still done in-house by payers, and outsourcing penetration across payers is 'in the low 20s'."
+    },
+    "numbers_note": "order_value_cr is the minimum annual contract value of over US$10 million for the Q2 FY27 payment-integrity deal, converted at about ₹95.6 per US$. The illustrative deal of about US$20 million a year would be about ₹191 crore a year, but the documents do not say it has been signed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue share from managed-services or Synchrony deals is disclosed. A single deal of the illustrated size (about ₹191 crore a year) would be about 2.4% of sales, and the payment-integrity deal is over ₹96 crore a year (about 1.2%), building up gradually.",
+    "earnings_effect": "Management says these deals break the link between revenue and headcount, and that Synchrony 'improves our margin'. Payment-integrity revenue is contingency-based and builds over time. No margin figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, we won a large payment integrity engagement from a Big Ten health plan covering over 10 million members."
+     },
+     {
+      "doc": "T4",
+      "quote": "So think from our perspective 6 million possibly declining now becomes instead of 30 million over five year or less. Now is a 100 million for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our pipeline reflects the shift. It includes more managed service deals and a healthy set of opportunities with Blues and other midmarket plans."
+     }
+    ],
+    "watch": "Management says these deals take longer to close and carry the risk of committing to savings, and little has yet shown up as disclosed revenue."
+   },
+   {
+    "name": "Agentic AI workflow solutions (SmarTec agents, Synchrony Claims and RCM Lifecycle)",
+    "kind": "technology",
+    "what": "Sagility is moving from narrow AI use cases to agentic AI workflows, in which several AI agents work alongside human reviewers. It is implementing an agentic claims-adjudication workflow for one client and deploying an agentic RCM solution for handling denials. As of Q3 FY26 it had deployed 32 AI use cases across 10 clients. This technology underpins the managed-services pitch, but it also shrinks revenue on existing work.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Generative AI investment over roughly the last 24 months, with agentic workflows over 'the last six months or so' as of March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "AI is not sold as a separate revenue line. Management expects revenue compression from technology and AI of about 2% in FY27, rising over time.",
+    "earnings_effect": "Most productivity gains are passed to clients. Management says margins stay in a 24-26% range and 'could marginally increase if we manage to retain the benefits of AI'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the AI front, like I said, a lot of the productivity gains that we gain from AI will basically be passed on to our clients."
+     },
+     {
+      "doc": "T3",
+      "quote": "but we are predicting the compression to be more like 2% in FY '27."
+     }
+    ],
+    "watch": "If clients automate faster than Sagility wins new scope, AI could shrink revenue more than it adds."
+   },
+   {
+    "name": "Seasonal Medicare sales and enrolment work (from the BroadPath acquisition)",
+    "kind": "business_line",
+    "what": "The BroadPath acquisition in January 2025 brought Medicare member-acquisition and enrolment work, which Sagility did not do before. This doubled seasonal open-enrolment and AEP revenue to about 6% of FY26 revenue. The capability is now part of a productised Synchrony Medicare offering. For FY27, management expects seasonal revenue to be about 100 basis points lower as a share of revenue, roughly flat or slightly down in absolute terms.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "BroadPath acquired January 2025; fully integrated in FY27",
+    "numbers": {
+     "revenue_cr": 128,
+     "revenue_period": "Q1 FY27 revenue from BroadPath clients (about US$13.5 million)",
+     "share_of_sales_pct": 6.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "OE and AEP revenue 'may be lower by 100 basis points or so' than last year's 6% of revenue",
+     "market": null
+    },
+    "numbers_note": "US$13.5 million is converted at the Q1 FY27 implied rate of about ₹94.5 per US$ and set against Q1 revenue of ₹1,963.5 crore. Seasonal revenue in Q3 and Q4 of FY26 was US$25.2 million and US$24.8 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "BroadPath clients were about 6.5% of Q1 FY27 revenue, and seasonal revenue was about 6% of FY26 revenue, guided to about 5% in FY27.",
+    "earnings_effect": "This work is delivered largely from the U.S., Philippines and Jamaica, which have lower margins than India. The mix shift cut adjusted EBITDA margin by 220 basis points in Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "our seasonal revenues accounted for 6% of FY '26 revenues versus 3% in FY '25, with an equal split across Q3 and Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "We think it may be lower by 100 basis points or so."
+     }
+    ],
+    "watch": "Seasonal volumes depend each year on clients' enrolment and are now guided slightly down."
+   },
+   {
+    "name": "Expansion into mid-sized and small health plans",
+    "kind": "customer_class",
+    "what": "Sagility historically served the largest U.S. payers. It is now winning Blues and regional and mid-market plans, helped by the BroadPath and CareSeed client lists and by platform-based Synchrony offerings aimed at plans with under a million members. The number of active client groups rose from 82 at end-FY26 to 105, and clients outside the top five grew 28% in calendar 2025.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Strategy pursued for 'the last three plus years'; 17 new clients added in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 28% growth is for all clients outside the top five in calendar 2025, not for mid-market clients alone. Clients below the top 10 were about 15.6% of trailing-12-month revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue for mid-market clients is disclosed. 65 of the 105 client groups each contribute under US$1 million.",
+    "earnings_effect": "Not stated, beyond management's note that newer mid-market clients often want onshore delivery, which carries lower margins.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "On the third, the mid and small market expansion, seven of the 12 new logos that we won in the first nine months of FY 2026 have come from this segment."
+     },
+     {
+      "doc": "T4",
+      "quote": "the top five grew close to 10%. 9.9% is the growth of our top five and if you look at the rest of the clients it's even more healthier. It's 28% growth."
+     }
+    ],
+    "watch": "These clients start small and the documents give no figure for their combined revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-22",
+    "what": "Annual contract value won in Q2 FY27 across 31 existing clients and 1 new client",
+    "customer": null,
+    "value_cr": 384,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Moving to new deal wins, deal ACV increased 18.2% year-on-year to $40.2 million, with wins across 31 existing clients and one new client."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Steady-state annual contract value won in Q1 FY27 across 18 existing clients and 1 new logo",
+    "customer": null,
+    "value_cr": 334,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "our commercial momentum remained healthy with $35.3 million of steady state ACV signed during the quarter across 18 existing clients and 1 new logo."
+   },
+   {
+    "date": "2026-05-12",
+    "what": "Potential steady-state annual contract value signed in Q4 FY26",
+    "customer": null,
+    "value_cr": 280,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We signed $30.7 million of potential steady state ACV supported by expansions and new SOWs across 18 existing clients and two clients added in Q4."
+   },
+   {
+    "date": "2026-01-28",
+    "what": "Annual contract value won in Q3 FY26, including a new top-10 health insurer client",
+    "customer": "A top 10 health insurance company, a benefit administration company and a regional health plan (new clients)",
+    "value_cr": 271,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Our new client wins this quarter includes a top 10 health insurance company, a benefit administration company, and a regional health insurance plan."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Large contingency-based payment-integrity engagement, with a minimum annual contract value of over US$10 million",
+    "customer": "A Big Ten health plan covering over 10 million members",
+    "value_cr": 96,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "The deal has a minimum potential of over $10 million in ACV and could possibly be much more."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-21",
+    "kind": "acquisition",
+    "with": "Chirok Health LLC",
+    "what": "Acquisition of a provider clinical-documentation-improvement and coding company",
+    "opens": "Mid-revenue-cycle capability for providers, physician-group and value-based-care clients, and an end-to-end RCM offering",
+    "value_cr": 191,
+    "doc": "F040",
+    "quote": "Sagility (US) Holdings Inc., has signed a definitive agreement on 21st October 2026, with Chirok Health LLC"
+   },
+   {
+    "date": "2026-06-11",
+    "kind": "acquisition",
+    "with": "CareSeed",
+    "what": "Acquisition of a HEDIS quality-analytics and chart-abstraction platform company",
+    "opens": "Healthcare quality and Star-rating capability for Medicare Advantage plans, plus 26 new small and mid-sized payer clients",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "Sagility LLC has signed a definitive agreement on June 11, 2026, the details of which are given as annexure to this letter"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Platform vendors for Synchrony, including an enrolment platform partner ('Benefit one') and a billing and collections partner",
+    "what": "Partner platforms combined with Sagility services and AI into end-to-end Synchrony offerings",
+    "opens": "Platform-based managed services for mid-market Medicare Advantage plans without clients paying licence fees",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Here we have partnered with two, one on the member enrolment side where they bring their enrolment platform Benefit one and then on the billing and collections area"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "U.S. payers under margin pressure from high medical costs are pushing to cut administrative costs and outsource more",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "To help them achieve these objectives, they turn to large scale domain specialist players like Sagility"
+   },
+   {
+    "condition": "Statutory minimum-wage increases in Karnataka and Telangana, where about 65-70% of headcount sits",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Based on the current notification, we estimate an impact of approximately 120 basis points for FY 2027 on adjusted EBITDA."
+   },
+   {
+    "condition": "AI and automation lead clients to demand larger cost reductions, which shrinks revenue on existing work",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "clients are expecting service providers like us to take out more costs from the work that we do."
+   },
+   {
+    "condition": "Rupee depreciation against the US dollar supports margins",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "No, I echo. I mean, basically, we will get an upside from Forex even at the current levels."
+   },
+   {
+    "condition": "ACA subsidy expiry and Medicaid funding cuts reduce enrolment, though the company says its exposure is small",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "First one, the ACA subsidy expiration has resulted in a decline of roughly 3.4% in enrolments and these are provisional results."
+   }
+  ],
+  "summary": "Sagility is still mainly an outsourced operations company for large U.S. health insurers, and most of its 22% rupee growth (about 12% in constant currency) comes from existing work. The new elements are small but real: two acquisitions, a new type of contract, agentic AI workflows and a wider client base. Chirok, closed in October 2026, adds about ₹124 crore of provider coding and documentation revenue at a 35.8% EBITDA margin, about 1.6% of sales. CareSeed, bought in June 2026, adds about ₹49 crore of HEDIS quality-platform revenue and 26 small-plan clients, about 0.6% of sales. Outcome-based managed-services and Synchrony deals have their first win, a Big Ten payment-integrity contract worth over ₹96 crore a year, and management cites illustrative deals that could triple a client's revenue, but no revenue share is disclosed. Agentic AI underpins these offerings, but management expects AI-driven revenue compression of about 2% in FY27, with most gains passed to clients. The acquisitions carry higher margins than the 25-26% group margin, but together they are under 3% of sales. Margins also face a 120-basis-point minimum-wage headwind, offset so far by the weaker rupee. Whether managed-services deals and provider cross-selling become a meaningful share of sales is not yet proven.",
+  "nothing_new_because": null
+ }
+}

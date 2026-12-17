@@ -1,0 +1,543 @@
+{
+ "symbol": "GOKEX",
+ "stamp": "71f5316a5892bdd8aa2bf91c8cdd2158",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:50:11",
+ "usage": {
+  "input": 131659,
+  "output": 11283,
+  "seconds": 93
+ },
+ "cost_usd": 0.752296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4315.0,
+   "sales_prev_ttm_cr": 3943.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1113.0,
+   "sales_growth_latest_quarter": 0.13109756097560976,
+   "opm_pct": 9.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 829
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862745",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750090",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652762",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527164",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450116",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849318",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738220",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Gokaldas Exports Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438163",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106438169",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release\".",
+    "doc_id": "106438275",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Gokaldas Exports Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514898",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Board meeting held on January 31, 2026.",
+    "doc_id": "106514900",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Press release\".",
+    "doc_id": "106514917",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537915",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — allotment of Equity shares under ESOP Scheme.",
+    "doc_id": "106553794",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Appointment — Appointment of Mr. Balakrishna Shetty as Chief Operating Officer - India of the company w.e.f. April 02, 2026.",
+    "doc_id": "106579402",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612742",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management - Appointment of President - International Business and resignation of Chief Operating Officer.",
+    "doc_id": "106625601",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Gokaldas Exports Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637252",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Gokaldas Exports Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637286",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release on the audited financial results of the Company for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106637346",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Gokaldas Exports Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737873",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates - allotment of equity shares under ESOP Scheme of the Company.",
+    "doc_id": "106737918",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates - Grant of options under ESOP Scheme of the Company.",
+    "doc_id": "106737928",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release\".",
+    "doc_id": "106737934",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106771685",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Gokaldas Exports Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848882",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release\".",
+    "doc_id": "106848934",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106853736",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Recent Customer Filing and Highlights on New Customer Additions in African Operations.\".",
+    "doc_id": "106855708",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106877827",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885308",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gokaldas Exports makes garments for export, mainly to large US and European apparel brands and retailers. Its range runs from higher-priced autumn-winter outerwear to spring-summer shirts, dresses and tops. It has two segments. India operations are the larger one. Africa operations (Atraco, based in Kenya) were about 20-22% of revenue according to the Q2 FY26 call. About 70% of sales go to the US, and Europe including the UK is now about 15%. In the year to September 2026 sales were ₹4,315 crore. In Q2 FY27 total income was ₹1,135 crore, up 13%, with an EBITDA margin of 11.2%.",
+  "new": [
+   {
+    "name": "BTPL / BRFL fabric mill merger (backward integration into fabric)",
+    "kind": "acquisition",
+    "what": "The company is taking over BTPL (BRFL Textiles), a loss-making fabric processing mill, after earlier buying a 19% stake and funding it through optionally convertible debentures. The NCLT Mumbai bench sanctioned the amalgamation scheme on 2 December 2026, so the mill will be consolidated for roughly the last four months of FY27. Gokaldas currently uses about a third of BTPL's output itself and wants to raise that to 50%. Management says owning the fabric step should help it win larger customer programmes, cut lead times and lift margins.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Minority investment through FY26; merger initiated in FY26 and sanctioned by the NCLT on 2 December 2026",
+    "numbers": {
+     "revenue_cr": 170,
+     "revenue_period": "Q2 FY27 (BTPL standalone)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Q3 revenue of about ₹220-225 crore at EBITDA breakeven; Q4 about ₹250 crore while working towards PBT breakeven; FY27 BTPL revenue in excess of ₹1,000 crore; FY28 revenue capacity about ₹1,200 crore with some 35% netted off as intra-company; FY28 EBITDA margin of 10%",
+     "market": null
+    },
+    "numbers_note": "Management said about two-thirds of Q4 BTPL revenue (about ₹250 crore) will be added to FY27 consolidated sales. BTPL brings about ₹300 crore of debt and an expected cash payout of ₹80-100 crore to its shareholders. Raising mill capacity from 70 to 100 lakh metres a month would need about ₹50-60 crore of capex (T3). The FY28 margin guidance was 'closer to 12%' in May (T3) and is now 10% (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹1,200 crore FY28 revenue capacity, less about 35% netted off as intra-company sales, leaves roughly ₹780 crore of external sales. That is about 18% of the current ₹4,315 crore sales base.",
+    "earnings_effect": "BTPL has been losing money: operating EBITDA was negative 7.5-8% in Q1 FY27 and slightly negative in Q2. It also carries about ₹50-54 crore of depreciation and ₹25 crore of interest a year. Management targets EBITDA breakeven in Q3, PBT breakeven in Q4, and a 10% EBITDA margin in FY28. BTPL's accumulated losses of over ₹600 crore will give the merged company a tax shield, so management expects the group tax rate to stay very low.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "has sanctioned the Scheme and has uploaded the Order dated December 02, 2026, sanctioning the said Scheme, on its website."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Q3, we are expecting BTPL to be EBITDA breakeven. In Q2, the EBITDA was slightly negative."
+     },
+     {
+      "doc": "T3",
+      "quote": "The revenue for FY27 for that company should be in excess of INR1,000 crores based on the momentum that it is going."
+     }
+    ],
+    "watch": "BTPL has repeatedly missed its breakeven targets (H1 breakeven became a Q3 target), it adds about ₹300 crore of debt, and a press report has alleged problems with earlier asset transfers from Bombay Rayon, which management says it is checking legally."
+   },
+   {
+    "name": "Africa (Atraco) scale-up after AGOA renewal",
+    "kind": "capacity",
+    "what": "The Kenyan operation slumped in FY26 when AGOA duty-free access to the US lapsed. It is now growing fast again: revenue rose 45% in Q1 FY27 and 32% in Q2. AGOA has been extended to December 2028, capacity was expanded last year, and second shifts are possible. Two new customers, one American and one European, start in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Capacity expanded in FY26; growth resumed after AGOA was restored in early 2026",
+    "numbers": {
+     "revenue_cr": 410,
+     "revenue_period": "H1 FY27 (about US$45 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 revenue of US$110-120 million earlier; H2 now about US$50-55 million (US$60 million if a weak customer is kept); at least 28% growth in FY28; revenue capacity about ₹1,250 crore in FY28; 10% EBITDA margin within six months",
+     "market": null
+    },
+    "numbers_note": "US$45 million converted at ₹91 per US$, the hedged rate the company cites for Q2. The implied FY27 figure of about US$95-105 million is below the earlier US$110-120 million guidance.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated FY28 revenue capacity of about ₹1,250 crore is roughly 29% of current sales of ₹4,315 crore. With group sales also growing, Africa's share is more likely to settle in the 20-25% range.",
+    "earnings_effect": "Africa earns lower margins than India. It was at 1.5% EBITDA in Q3 FY26 and dipped again in seasonally weak Q2 FY27. Management expects a 10% EBITDA margin within about six months. Africa income is largely tax-free.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Six months down the line, I am confident that we should be at the 10% EBITDA margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "India will be INR4,000 crores. Africa will be about INR1,250 crores."
+     },
+     {
+      "doc": "F023",
+      "quote": "Currently, The Children's Place contributes approximately 5%-6% of the Company's consolidated total income."
+     }
+    ],
+    "watch": "The Children's Place, an Atraco customer, has filed for Chapter 11 with US$4.11 million owed, and management is cutting back a customer worth 20-25% of Africa revenue, so H2 growth may fall short of earlier guidance."
+   },
+   {
+    "name": "European and UK business under new trade agreements",
+    "kind": "geography",
+    "what": "The India-UK trade agreement came into force on 15 July 2026, giving India duty parity with Bangladesh and Vietnam in the UK. An India-EU trade agreement is expected to be signed soon. Europe including the UK is about 15% of revenue, and some European customers are growing 60-70% a year. Management expects the full benefit of the agreements to show up only from FY28 or late calendar 2027.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Push into Europe began during the 2025 US tariff shock; UK agreement in force since 15 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "grow to about 25% odd of total revenue over a period of four, five years",
+     "market": "Europe buys about 75-80 Euro billion of goods (T4)"
+    },
+    "numbers_note": "The UK alone was about 4-4.5% of revenue in August 2026 (T2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Europe is about 15% of sales today, and management targets about 25% within four to five years.",
+    "earnings_effect": "European margins are currently 'a notch lower' than US margins because buyers benchmark against duty-free Bangladesh prices. Management says it still earns equivalent margins on the business it accepts, and expects European margins to improve once duty-free access starts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our current European business, which includes U.K., would be about 15%, and we intend to take that up pretty significantly."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the U.K., the India-U.K. Comprehensive Economic and Trade Agreement has been in force since July 15, 2026."
+     }
+    ],
+    "watch": "The EU agreement is not yet signed and needs ratification, and European orders are smaller and more price-pressured than US orders."
+   },
+   {
+    "name": "New India garment capacity (Bhopal phase 2, Ranchi 1,000-machine factory, two more factories planned)",
+    "kind": "capacity",
+    "what": "Bhopal phase 2 is ramping up and should be fully running by March 2027, adding about ₹200 crore of revenue capacity. Work has started on a new Ranchi factory: 1,000 machines run in two shifts, worth about ₹400 crore of revenue, with ramp-up from around October-November 2027. Two more 1,000-machine factories are being considered. Management says India revenue capacity goes from about ₹3,000 crore to ₹4,000 crore by FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Bhopal phase 2 commissioned in early FY27; Ranchi work started by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "FY27 capex about ₹150-175 crore and at least ₹200 crore a year thereafter; Ranchi ₹400 crore top line with revenue largely from FY29; India revenue capacity about ₹4,000 crore in FY28; about 59 million pieces by FY27 end",
+     "market": null
+    },
+    "numbers_note": "In August (T2) the plan was two new units in Jharkhand and Karnataka for about ₹100 crore of capex and ₹350 crore of revenue. In November (T1) this became a larger two-shift Ranchi factory (₹400 crore) plus two possible further factories.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Bhopal phase 2 (₹200 crore) plus Ranchi (₹400 crore) is ₹600 crore, about 14% of current sales. Adding the two planned factories (₹400 crore) brings the total to ₹1,000 crore, about 23%.",
+    "earnings_effect": "Management says new capacity depresses earnings for its first two years. Its target for India EBITDA margin is 13%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "2,000-machine factory effectively will contribute INR400 crores in top line, and that we anticipate to be ready for ramp-up somewhere by Dussehra, Diwali next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "By this financial year-end, that phase two will be fully ramped up."
+     },
+     {
+      "doc": "T3",
+      "quote": "which may have some negative EBITDA contribution because every new capacity in the initial 2 years tend to depress the earnings from that capacity."
+     }
+    ],
+    "watch": "The added capacity relies on FTA-driven European demand and US sourcing recovery arriving on time. India volume growth was only about 3-5% in H1 FY27."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Two new customers won for the Africa operation, starting April 2027 (FY28)",
+    "customer": "One American and one European customer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have actually secured two new customers in Africa, which will start from April onwards, one American and one European."
+   },
+   {
+    "date": "2026-05-25",
+    "what": "Two new premium customers for India operations, yielding revenue from FY27, expected at about 5% of revenue in the first year",
+    "customer": "One American and one European premium customer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The company signed up two new premium customers in FY '26 for its India operations, one American and one European that will begin yielding revenue from FY '27."
+   },
+   {
+    "date": "2026-08-12",
+    "what": "One new customer onboarded in Q1 FY27, with operations from Q2",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We onboarded 1 new customer during the quarter with operations expected to commence in Q2."
+   }
+  ],
+  "order_book": {
+   "value_cr": 900,
+   "as_of": "2025-11-12 (India business only, 'INR900-plus crores'; Africa separately about ₹240-250 crore; no later figure is given, and T1 only says order book visibility is good)",
+   "doc": "T5",
+   "quote": "So when I look at the order book for India, almost INR900-plus crores for India."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-02",
+    "kind": "acquisition",
+    "with": "BRFL Textiles Private Limited (BTPL)",
+    "what": "Scheme of amalgamation of BTPL into Gokaldas Exports sanctioned by the NCLT Mumbai bench",
+    "opens": "In-house fabric processing (woven fabric mill with about 70 lakh metres a month of capacity), backward integration and shorter lead times",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "has sanctioned the Scheme and has uploaded the Order dated December 02, 2026, sanctioning the said Scheme, on its website."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "acquisition",
+    "with": "BRFL / BTPL",
+    "what": "Purchase of a 19% equity stake for about ₹72 crore, alongside about ₹175 crore invested in optionally convertible debentures",
+    "opens": "Stepping stone to full control of the fabric mill",
+    "value_cr": 72,
+    "doc": "T4",
+    "quote": "We've also bought 19% stake in the company, paying about INR72 crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Final US Section 301 tariffs (from 21 July 2026) put India on par with Bangladesh, Cambodia, Indonesia and Sri Lanka, and ahead of China and Vietnam. This replaces the 50% penal tariff of 2025.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "They place India on an equal footing with several competing sourcing countries, including Bangladesh, Cambodia, Indonesia, Sri Lanka, etcetera."
+   },
+   {
+    "condition": "AGOA duty-free access from Africa to the US extended to December 2028",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "For our Africa business, AGOA has been extended through December 2028, including the third country fabric provision."
+   },
+   {
+    "condition": "India-UK trade agreement in force; India-EU agreement expected soon",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In Europe, the India-EU FTA is expected to be signed soon, which will further strengthen India's competitive position in this region."
+   },
+   {
+    "condition": "Possible cut to the RoSCTL export rebate, which is worth about 3.5% of export revenue",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "RoSCTL 3.5%, there is a possibility it may go half."
+   },
+   {
+    "condition": "Wage increases and oil-driven input, fuel and logistics cost inflation",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Wage increases and higher factor costs arising from oil prices limited some of these gains."
+   }
+  ],
+  "summary": "Gokaldas has one new business: the BTPL fabric mill, whose merger the NCLT sanctioned on 2 December 2026. This takes the garment maker into fabric processing. BTPL is already sizeable, with about ₹170 crore of revenue in Q2 FY27 and over ₹1,000 crore expected for FY27. It is still loss-making, carries about ₹300 crore of debt, and has repeatedly missed its breakeven targets. Its FY28 revenue capacity of about ₹1,200 crore, less roughly 35% intra-group sales, could reach about a sixth of current sales, with management targeting a 10% EBITDA margin in FY28. The other growth drivers are extensions of the existing business: the Africa operation recovering after AGOA was extended to 2028, Europe and the UK growing from about 15% of sales towards 25% under new trade agreements, and new India factories (Bhopal phase 2 and Ranchi) adding about ₹600 crore of revenue capacity, mostly from FY28-29. Earnings should benefit from the tariff reset, better hedged exchange rates and a low tax rate from BTPL's losses. Unproven so far are BTPL's turnaround, the effect of the Children's Place bankruptcy on Africa, the timing of the EU agreement, and possible cuts to the RoSCTL export rebate.",
+  "nothing_new_because": null
+ }
+}

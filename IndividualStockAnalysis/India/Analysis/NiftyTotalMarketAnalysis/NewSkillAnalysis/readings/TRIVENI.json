@@ -1,0 +1,584 @@
+{
+ "symbol": "TRIVENI",
+ "stamp": "91db2298cbd314a0825db97c3f06c98a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:48",
+ "usage": {
+  "input": 174005,
+  "output": 8141,
+  "seconds": 67
+ },
+ "cost_usd": 0.85884,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6198.0,
+   "sales_prev_ttm_cr": 6042.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1731.0,
+   "sales_growth_latest_quarter": 0.08390732623669384,
+   "opm_pct": 8.0,
+   "industry": "Sugar",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 803
+  },
+  "left_out": [
+   "the end of P2 (it runs to 88,743 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854055",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724750",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106659071",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521588",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106438070",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840556",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716112",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106472341",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"With reference to the subject matter, please find enclosed a Press Release being issued by the Company titled Triveni Engineering &amp; Industries Ltd. Expands its IMFL Portfolio to Delhi; Launches Premium and Super-Premium Whisky Brands: Matsya Gold Reserve Blended Whisky and The Crafters Stamp Grand Reserve Blended Whisky .\".",
+    "doc_id": "106473622",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates for Certificate under Regulation 74 (5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 31st December, 2025",
+    "doc_id": "106486194",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Triveni Engineering & Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513548",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106519031",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524339",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates - Certificate under Regulation 74 (5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 31st March, 2026",
+    "doc_id": "106580295",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106613433",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Intimation of receipt of certified copy of Order sanctioning the Scheme of Arrangement by the Hon ble National Company Law Tribunal, Allahabad Bench",
+    "doc_id": "106622031",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622136",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Submission of certified copy of Rectification Order passed by the Hon ble National Company Law Tribunal, Allahabad Bench in connection with the sanction of Composite Scheme of Arrangement",
+    "doc_id": "106629170",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106630687",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Record Date for issue of equity shares pursuant to Composite Scheme of Arrangement amongst Triveni Engineering and Industries Limited (the Company), Sir Shadi Lal Enterprises Limited (SSEL) and Triveni Power Transmission Limited (TPTL), and their respective shareholders and creditors pursuant to the provisions of Sections 230 to 232 of the Companies Act, 2013 ( Scheme ).",
+    "doc_id": "106631779",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates - Record Date for issue of equity shares pursuant to Composite Scheme of Arrangement amongst Triveni Engineering and Industries Limited (the Company), Sir Shadi Lal Enterprises Limited (SSEL) and Triveni Power Transmission Limited (TPTL), and their respective shareholders and creditors pursuant to the provisions of Sections 230 to 232 of the Companies Act, 2013 ( Scheme ).",
+    "doc_id": "106631791",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Triveni Engineering & Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647193",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates about appointment of Cost Auditors of the company for FY 2026-2027",
+    "doc_id": "106647323",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates - Material update in connection with the Composite Scheme of Arrangement amongst Triveni Engineering &amp; Industries Ltd. (TEIL) and Sir Shadi Lal Enterprises Limited (SSEL) and Triveni Power Transmission Ltd (TPTL) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106655172",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106658713",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106675803",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Certificate under Regulation 74 (5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 30th June, 2026'.",
+    "doc_id": "106690994",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Intimation under Regulation 30 & 42 of the SEBI (LODR) Regulations, 2015 about fixation of Wednesday, July 22, 2026 as the Demerger Record Date pursuant to the Scheme",
+    "doc_id": "106694562",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — ' Intimation under Regulation 30 & 42 of the SEBI (LODR) Regulations, 2015 about fixation of Wednesday, July 22, 2026 as the Demerger Record Date pursuant to the Scheme'.",
+    "doc_id": "106694563",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Material update in connection with the Composite Scheme of Arrangement amongst Triveni Engineering & Industries Ltd. (TEIL) and Sir Shadi Lal Enterprises Limited (SSEL) and Triveni Power Transmission Ltd (TPTL) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+    "doc_id": "106715561",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Triveni Engineering & Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715684",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — appointment of Mr Vivek Viswanathan (DIN: 00141053) as an Additional Director designated as Whole-time Director and Key Managerial Personnel of the Company for a period of five years with effect from August 1, 2026 and payment of remuneration to him, based on the recommendation of the Nomination and Remuneration Committee, and shall be subject to approval of the shareholders at the ensuing AGM of ",
+    "doc_id": "106715741",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106715828",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Pursuant to the allotment of equity shares by Triveni Power Transmission Ltd. (TPTL) on July 28, 2026, to the eligible shareholders of the Company as on the record date of July 22, 2026, in accordance with the share entitlement ratio under the Scheme, the Company's holding in TPTL was diluted to 29.88%. Consequently, TPTL ceased to be a subsidiary and became an associate of the Company. Accordingl",
+    "doc_id": "106715887",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Mr. Tarun Sawhney has ceased to be a Key Managerial Personnel.",
+    "doc_id": "106715930",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Scheme of Arrangement — Allocation of cost of acquisition of Equity Shares of Triveni Engineering & Industries Ltd. and Triveni Power Transmission Ltd.",
+    "doc_id": "106721855",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Allocation of cost of acquisition of Equity Shares of Triveni Engineering & Industries Ltd. and Triveni Power Transmission Ltd.",
+    "doc_id": "106721865",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Triveni Engineering & Industries Limited has submitted Business Responsibility and Sustainability Report (FY 2025-26)",
+    "doc_id": "106741902",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Reports from Audit Committee and Independent Directors of the Company",
+    "doc_id": "106781704",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates - Reports from the Audit Committee and Independent Directors",
+    "doc_id": "106781708",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Certificate under Regulation 74 (5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 30th September, 2026'.",
+    "doc_id": "106810901",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Scheme of Arrangement — Scheme of Arrangement -Receipt of Listing and Trading Approvals of TPTL from BSE and NSE",
+    "doc_id": "106812418",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Receipt of Listing and Trading Approvals of TPTL from BSE and NSE'.",
+    "doc_id": "106812420",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106822271",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Triveni Engineering & Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840495",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840573",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Triveni Engineering & Industries Limited has informed regarding change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106875685",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Communication to Shareholders regarding change in Correspondence Address of Registrar and Share Transfer Agent (RTA)",
+    "doc_id": "106878620",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106884851",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106884855",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Triveni Engineering & Industries is now mainly a Uttar Pradesh sugar and alcohol company. It runs eight sugar mills with 70,500 tonnes per day of cane crushing capacity, and five distillery facilities (960 KLPD) that make ethanol for oil marketing companies, extra neutral alcohol, and country liquor (IMIL) plus small branded whisky (IMFL) brands. It also has a water and wastewater treatment business. In H1 FY27, segment revenue was ₹2,497 crore for sugar, ₹846 crore (net of excise) for alcohol and ₹90 crore for water, against consolidated net revenue of ₹3,311 crore. The Power Transmission business was demerged into Triveni Power Transmission Ltd (listed 12 October 2026), in which Triveni keeps about a 30% associate stake. On 11 December 2026 the board approved a slump sale of the water business's Divestment Undertaking to Aakshya Infra Projects.",
+  "new": [
+   {
+    "name": "Branded IMFL whiskies (Matsya, The Crafter Stamp), expanded to Delhi",
+    "kind": "product",
+    "what": "Next to its established country-liquor (IMIL) business, Triveni has launched premium and super-premium blended whisky brands in Uttar Pradesh. In December 2025 it extended them to Delhi. Management says branded spirits are growing, but they are still a few percent of its liquor cases and are not yet profitable. Management says it will invest only when it sees traction.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Uttar Pradesh in about the last two years (awards in 'its 1st year of launch' from 2024); Delhi launch announced 22 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "when we see traction, we will continue to invest judiciously",
+     "market": null
+    },
+    "numbers_note": "Management says 95–96% of its roughly 58.9 lakh cases (FY26) of liquor is country liquor, so branded spirits are about 4–5% of cases. No revenue is disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Branded spirits are about 4–5% of about 58.9 lakh liquor cases. Country liquor itself is a small part of the alcohol segment's ₹846 crore of H1 net revenue, which sits against ₹6,198 crore of annual company sales. No target is given.",
+    "earnings_effect": "Loss-making for now. Management says it is 'not generating profits'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The balance is for branded spirits, which is growing."
+     },
+     {
+      "doc": "T2",
+      "quote": "However, it is not generating profits at this particular point in time."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have launched in the state of Uttar Pradesh and in Delhi, and we will continue to grow these businesses, and when we see traction, we will continue to invest judiciously."
+     }
+    ],
+    "watch": "The brands are unprofitable, revenue is undisclosed, and management has committed no capital until traction is shown."
+   },
+   {
+    "name": "Bringing the idle Shamli distillery (100 KLPD) into operation",
+    "kind": "capacity",
+    "what": "The 100 KLPD molasses distillery at Shamli came with the Sir Shadi Lal Enterprises acquisition, now amalgamated into Triveni. It has not operated since the acquisition. Management says restarting it will add capacity and revenue to the distillery business without new greenfield capex. No start date has been given.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Stated on the June 2026 call; the plant was still idle in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "that will add to our capacity and top line for the distillery business",
+     "market": null
+    },
+    "numbers_note": "The 100 KLPD is part of the stated 960 KLPD total distillery capacity.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Shamli is about 10% of nameplate distillery capacity (100 of 960 KLPD), and the distillery had ₹1,550 crore of FY26 net revenue. Even at full use that is only a small share of about ₹6,198 crore of company sales. The ESY 2026-27 tender also allows only C-heavy molasses among sugar feedstocks, which limits how fully the plant can run.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Having said that, for Triveni, we are seeing some capacities being debottlenecked, and most importantly, we have the distillery at Shamli, which has not operated since we acquired the unit, that will add to our capacity and top line for the distillery business."
+     },
+     {
+      "doc": "P1",
+      "quote": "Note: Excluding the distillery plant of 100 KLPD located at Shamli since it has not operated during the year"
+     }
+    ],
+    "watch": "No restart date has been given, and the new tender's exclusion of B-heavy molasses and juice may leave a molasses-only plant underused."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-04",
+    "what": "Ethanol supply allocation of 17.18 crore litres under cycle 1 of the OMC and private tenders for ESY 2025-26",
+    "customer": "Oil marketing companies and private marketing companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have secured a solid allocation pipeline of 17.18 crore litres under cycle one of the OMCs and the private tender programmes."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1452,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "The outstanding order book as on September 30, 2026 stood at ₹1,452 crores that includes ₹ 1,048 crores towards O&M contracts for extended duration."
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-19",
+    "kind": "acquisition",
+    "with": "Sir Shadi Lal Enterprises Ltd (Shamli)",
+    "what": "Amalgamation of the 61.77%-owned subsidiary into Triveni, effective 19 May 2026, with an appointed date of 1 April 2025, under the composite scheme that also demerged Power Transmission.",
+    "opens": "Full ownership of the Shamli sugar mill and its 100 KLPD distillery, which is not yet operating. Management expects a turnaround at Shamli in the 2026-27 season.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "made effective today viz. May 19, 2026 upon filing of the certified copies of the NCTL Orders"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Domestic sugar shortage: opening stocks for SS 2026-27 are about 3.5 million tonnes, the lowest in more than a decade, against consumption of about 28.5 million tonnes. Maharashtra and Karnataka face drought risk.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Industry estimates place opening stocks at approximately 3.5 million metric tonnes, the lowest in more than a decade, against an annual consumption number of approximately 28.5 million metric tonnes."
+   },
+   {
+    "condition": "Sugar prices sharply higher. Q2 FY27 realisation was up 16.5% to ₹47,275/tonne, and prevailing prices are about ₹5,800/quintal (institutional) and ₹5,400 (trade). This drove the sugar segment from a loss to ₹113 crore of H1 PBIT. Government quotas, stock limits and imports may cap prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "our current prevailing prices of sugar for Triveni Engineering are about approximately ₹5,800 per quintal for institutional sugar and about ₹5,400 for the trade."
+   },
+   {
+    "condition": "The ESY 2026-27 ethanol tender excludes cane juice and B-heavy molasses, caps FCI rice, and cuts the maize-ethanol price by ₹3 per litre while maize costs are firm at about ₹26–27/kg. This reverses the H1 distillery tailwind from Q4 FY27 onward.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Further, the maize-based ethanol procurement price has been reduced by ₹3/- per litre to ₹68.86 per litre."
+   },
+   {
+    "condition": "Late-October unseasonal rain in Uttar Pradesh delayed crushing and points to lower recoveries. Sampling data suggest a 50–70 bps state-wide fall, and two of Triveni's eight mills were hit sharply.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the unseasonal rainfall that has happened in the month of October is certainly a risk to the overall UP crop."
+   },
+   {
+    "condition": "October 2026 Motor Vehicles rules recognise E85 and E100 for flex-fuel vehicles. This may add ethanol demand over the medium to long term, but needs vehicles and fuel infrastructure first.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "which formally recognise E100 alongside E85 within the emission-certification framework for flex-fuel vehicles."
+   }
+  ],
+  "summary": "Little at Triveni is a genuinely new business. The real change is in industry conditions and in the company's shape. The Power Transmission business has been demerged (about a 30% stake retained), the Shamli subsidiary has been amalgamated, and the board has now approved selling most of the water business, leaving a focused sugar-and-alcohol company. The biggest driver is a domestic sugar shortage: stocks are at a decade-plus low and realisations rose 16.5% in Q2. That lifted H1 FY27 PBT to ₹131 crore from a ₹25 crore loss and cut net debt to ₹157 crore. Against this, the new ethanol tender removes cane-juice and B-heavy feedstocks and cuts the maize-ethanol price. With firm maize costs, management says maize-ethanol margins could be erased from Q4 FY27. The only new products are the branded IMFL whiskies, now sold in Uttar Pradesh and Delhi. They are about 4–5% of liquor cases, loss-making, and unlikely to exceed 2% of sales on what is disclosed. Restarting the idle 100 KLPD Shamli distillery is an incremental capacity add with no date given. The October rain damage to cane recovery, possible government price curbs, and the unpriced Uttar Pradesh cane price (SAP) increase are the main unproven factors for the sugar upturn.",
+  "nothing_new_because": null
+ }
+}

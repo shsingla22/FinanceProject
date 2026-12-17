@@ -1,0 +1,848 @@
+{
+ "symbol": "ATLANTAELE",
+ "stamp": "b61ed384fc7da931bb951422c84d22aa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:33",
+ "usage": {
+  "input": 131397,
+  "output": 17328,
+  "seconds": 139
+ },
+ "cost_usd": 0.872148,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2076.0,
+   "sales_prev_ttm_cr": 1306.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 390.0,
+   "sales_growth_latest_quarter": 0.2302839116719242,
+   "opm_pct": 15.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 530
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851010",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711050",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624687",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508559",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448802",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838175",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-01-19",
+    "title": "Investor presentation",
+    "doc_id": "106500973",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Atlanta Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437635",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Approval of Capital Expenditure (Capex) by the Board of Directors",
+    "doc_id": "106437681",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Intimation about Press Release about earning release for the quarter and half year ended on September 30, 2025\".",
+    "doc_id": "106438194",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of order",
+    "doc_id": "106454934",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Atlanta Electricals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106500773",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"A press release giving highlights of the unaudited financial results, for the quarter and nine months ended 31st December, 2025.\".",
+    "doc_id": "106500945",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Clarification/update on Financial Results - Outcome of Board meeting held on January 19, 2026.",
+    "doc_id": "106505139",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106511894",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Media Release on Receipt of Orders from Karnataka Power Transmission Corporation Limited (KPTCL) and Datta Power Infra Private Limited aggregating to &#8377; 288.00 crores \".",
+    "doc_id": "106511906",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 03, 2026.",
+    "doc_id": "106548777",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — receipt of regulatory approval for conversion of Subsidiary Company from Private Limited to Public Limited Company",
+    "doc_id": "106558318",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Media Release on Receipt of Power Grid Corporation of India s approval for up to 400KV class transformer manufacturing at its Vadod facility \".",
+    "doc_id": "106577692",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106607344",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026, titled \"Press Release on Receipt of Orders from Rajasthan Rajya Vidyut Prasaran Nigam Limited aggregating to Rs. 190 crores\".",
+    "doc_id": "106607355",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Atlanta Electricals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616001",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — proposal for appointment of Independent Director in Material Unlisted Subsidiary.",
+    "doc_id": "106616011",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Press Release highlighting financial performance of the Company for the quarter and year ended 31st March, 2026\".",
+    "doc_id": "106616051",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106616056",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — appointment of Independent Director in Material Unlisted Subsidiary.",
+    "doc_id": "106618532",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — appointment of Independent Director in Material Unlisted Subsidiary.",
+    "doc_id": "106618572",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding receipt of Debarment Order from South Bihar Power Distribution Company Limited (SBPDCL)",
+    "doc_id": "106622236",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106654212",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Press Release on receipt of order\".",
+    "doc_id": "106654223",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Atlanta Electricals Limited has submitted to the Exchange, the standalone and consolidated financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704724",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, giving highlights of the unaudited Financial Results for the quarter ended 30th June, 2026.",
+    "doc_id": "106704788",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Investor Presentation giving highlights of unaudited financial results for quarter ended 30th June, 2026",
+    "doc_id": "106704792",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — withdrawal of Debarment Order by South Bihar Power Distribution Company Limited (SBPDCL)",
+    "doc_id": "106741271",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106748567",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Press Releasse on Receipt of Letter of Intent\".",
+    "doc_id": "106748589",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Letter sent To Shareholders For Weblink Of The Annual ReportFor The Financial Year 2025-26",
+    "doc_id": "106761161",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Atlanta Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838107",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press Release giving highlights of the unaudited financial results for the quarter and half year ended 30th September, 2026.\".",
+    "doc_id": "106838183",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — the approval of Capital Expenditure (CAPEX) by AE Components Private Limited, the wholly owned subsidiary of the Company.",
+    "doc_id": "106838310",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — submission of Form C by Ms. Avani Patel under Regulation 7(2) read with Regulation 6(2) of the SEBI (PIT)",
+    "doc_id": "106850983",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Atlanta Electricals Limited has informed the Exchange about submission of Form C by Mr. Raship Patel under Regulation 7(2) read with Regulation 6(2) of the SEBI (PIT)",
+    "doc_id": "106850992",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Atlanta Electricals Limited has informed the Exchange about submission of Form C by Mrs. Vandana Patel under Regulation 7(2) read with Regulation 6(2) of the SEBI (PIT)",
+    "doc_id": "106850998",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106870852",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Press release on receipt of Order aggregating to Rs. 523.21 Crore\".",
+    "doc_id": "106870866",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Atlanta Electricals makes power, auto, inverter-duty, generator, furnace and special-duty transformers, from 5 MVA/11 kV up to 500 MVA/765 kV. It sells mainly to state transmission utilities, which management says make up 60% to 75% of the order book, and also to renewable-energy developers, EPC contractors and private industry. In Q1 FY27, power transformers were about 79% of revenue. By end-market, transmission and distribution was about 66% and renewable energy about 19%. By voltage, the 220 kV class was 56% of Q1 FY27 revenue. Sales for the four quarters to September 2026 were ₹2,076 crore, against ₹1,306 crore a year earlier. The latest quarter's operating margin was about 15%, pulled down by monsoon-delayed deliveries and fixed-price contracts.",
+  "new": [
+   {
+    "name": "Vadod plant (Unit 4): large 220 kV capacity, approved up to 400 kV",
+    "kind": "capacity",
+    "what": "This is a 30,540 MVA greenfield plant that began production in July 2025. Its capacity is more than all the older plants combined. It has mostly made 220 kV transformers so far, and it received Power Grid (PGCIL) approval in April 2026 to make transformers up to 400 kV. It is already a large source of revenue and the main reason the company grew about 49% in FY26.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Production began July 2025; PGCIL approval for up to 400 kV received 2 April 2026",
+    "numbers": {
+     "revenue_cr": 495,
+     "revenue_period": "First seven months of operation (July 2025 to March 2026)",
+     "share_of_sales_pct": 33,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "We expect it to be 65% in this particular year and then eventually taking it to 100% in the next financial year.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is the documents' 'approximately one-third of quarterly revenue' for Q3 FY26. The ₹200 crore capex is the 'approximately INR200 crores investment' stated in T3. Utilization was about 30% at Q2 FY27 (T1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The plant produced ₹495 crore in seven months, about 27% of FY26 sales of ₹1,851.5 crore. It is running at only about 30% utilization, and management targets full use of 30,540 MVA in FY28.",
+    "earnings_effect": "Management attributes the FY26 margin expansion to Vadod's 220 kV output and operating leverage. Depreciation rose to ₹20.1 crore in H1 FY27 from ₹7.9 crore a year earlier. Management claims a payback of three to four years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Vadod alone contributed nearly INR495 crores of revenue in first seven months of operation."
+     },
+     {
+      "doc": "T4",
+      "quote": "Vadod's facility commenced production in July, contributing approximately one-third of quarterly revenue"
+     }
+    ],
+    "watch": "Utilization is only about 30%, and the plan to fill the plant depends on 400 kV orders that have not yet been opened up."
+   },
+   {
+    "name": "400 kV class transformers",
+    "kind": "product",
+    "what": "The company has historically made 220 kV and below. It is now moving into 400 kV transformers at Vadod. It holds PGCIL approval subject to a short-circuit test and has a small set of 400 kV orders taken to prove a prototype. Manufacturing of the first 315 MVA, 400 kV unit only began on 26 October 2026, after delays in receiving critical components. Management has deliberately held back further 400 kV order-taking until the prototype passes testing.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First 400 kV order secured in FY26; PGCIL approval April 2026; first unit's manufacturing began 26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 184,
+     "order_value_cr": 184,
+     "capex_cr": null,
+     "target": "Subject to successful testing and necessary approvals, commercial contribution is expected in quarter 4 of this particular year.",
+     "market": null
+    },
+    "numbers_note": "The CFO cites ₹184 crore of 400 kV orders in the book (T1). He also says 400 kV is 8.60% of the ₹3,197 crore order book, which implies about ₹275 crore, matching the 'nearly INR275 crores' given in July (T2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The 400 kV orders of ₹184 to ₹275 crore are already 9% to 13% of trailing sales of ₹2,076 crore. Management said in T5 that at peak utilization (₹3,500 to ₹3,600 crore of revenue) two-thirds of capacity would be 400 kV and 765 kV.",
+    "earnings_effect": "Management expects 400 kV and 765 kV margins to be about 200 basis points higher than 220 kV. It guides blended margins as stable at 16% to 18%, because tie-up, R&D and type-testing costs offset the gain at first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Manufacturing of our first 315 MVA transformer, 400 kV class, commenced on October 26th following delays in receiving certain critical components."
+     },
+     {
+      "doc": "F012",
+      "quote": "received PGCIL's (Powergrid Corporation of India Ltd.) approval for up to 400 kV class"
+     },
+     {
+      "doc": "T3",
+      "quote": "we expect that 400 and 765KV class would be around 200 basis points higher."
+     }
+    ],
+    "watch": "The short-circuit test was spoken of for June–July 2026 and has now slipped to Q3 FY27, so the product is still unproven and revenue may slip again."
+   },
+   {
+    "name": "765 kV transformers and reactors",
+    "kind": "technology",
+    "what": "The company aims to make 765 kV transformers and reactors at the acquired Atlanta Trafo plant (Ankhi/Jambusar). In July 2026 management expected a foreign technology tie-up to close in Q2 and PGCIL approval to follow. By November 2026 the tie-up had fallen through over sanctions. The company has started in-house design of a first 765 kV reactor and has begun ordering some materials.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development announced FY26; in-house design commenced by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are targeting commencement of the production during quarter 4 for this particular financial year, with completion and testing envisaged between quarter 4 of this year and quarter 1 of next year.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no 765 kV order, revenue target or capacity split. The host plant's 15,780 MVA capacity is shared with other products.",
+    "earnings_effect": "Management said the tech tie-up and new product development would 'eat up some of the margins', and guides blended margins as stable. The tie-up fee and royalty discussed in July no longer apply now that the tie-up has lapsed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the 765 kV development program, our engineering team has commenced in-house design of the first 765 kV reactor."
+     },
+     {
+      "doc": "T1",
+      "quote": "While the proposed international technology partnership could not be progressed due to international sanctioned related constraints."
+     }
+    ],
+    "watch": "Without a technology partner, both the in-house design and the PGCIL revalidation are unproven, and the timeline has already moved back."
+   },
+   {
+    "name": "Atlanta Trafo plant (ex-BTW) acquisition",
+    "kind": "acquisition",
+    "what": "In April 2025 the company bought the 90% stake held by China's Baoding Tianwei Baobian (BTW) in a joint venture with its promoters, and the remaining 10% from a promoter entity. This gave it a 15,780 MVA plant able to build up to 765 kV. The plant commenced operations in Q3 FY26 and is now a wholly owned subsidiary, which the company plans to merge into itself. It is currently used mainly to give extra manufacturing slots for existing orders.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired April 2025; operations commenced Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 260,
+     "target": "Once fully ramped up, the facility alone represents a revenue potential of about 600 crore to 700 crore annually at an optimum utilization.",
+     "market": null
+    },
+    "numbers_note": "The enterprise value of about INR 2,600 million equals ₹260 crore. It includes about ₹80 crore of BTW borrowings. The plant produced 580 MVA in FY26 and was at 7% to 8% utilization in Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹600 to ₹700 crore at optimum utilization would be about 29% to 34% of today's ₹2,076 crore of sales. Against sales guided to grow about 40% a year, that falls to roughly 10% to 25% three years out.",
+    "earnings_effect": "Not separately stated. Acquisition debt raised finance costs in FY26 and was fully repaid by March 2026. Start-up costs at new plants were said to dent Q2 FY26 margins.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Once fully ramped up, the facility alone represents a revenue potential of about 600 crore to 700 crore annually at an optimum utilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "Jambusar facility which is 765 kVA plant, that is at around 7% to 8% utilization level."
+     }
+    ],
+    "watch": "The plant is barely used, and its high-voltage purpose depends on a 765 kV programme that lost its technology partner."
+   },
+   {
+    "name": "Exports, including entry into the United States",
+    "kind": "geography",
+    "what": "The company had no export sales in Q1 FY27. It received its first sizeable export order (₹20 crore, 132 kV) in FY26. In Q2 FY27 it won its first US order, for a special-duty transformer. It reports active US inquiries for about 120 transformers totalling 9,300 MVA and has shortlisted two US partners to build an Atlanta brand there. Management now targets exports at about 15% of revenue within two years, shortened from the three years it stated earlier in 2026.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First export order FY26; first US order Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 20,
+     "capex_cr": null,
+     "target": "Our medium-term aspiration is for exports to contribute approximately 15% of the overall revenue within the next 2 years.",
+     "market": "Active US inquiries of approximately 120 transformers aggregating to 9,300 MVA"
+    },
+    "numbers_note": "₹20 crore is the first sizeable export order from FY26 (T5). The value of the US order is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated target is about 15% of revenue from exports within two years. Today exports are close to nil.",
+    "earnings_effect": "Management says export margins are 'much better' but will not quantify them. Exports are meant to protect lower-kV margins if domestic overcapacity arrives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During quarter 2, we secured our first U.S. order for the special duty transformer for a new transformer manufacturing facility to be set up in the United States."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our medium-term aspiration is for exports to contribute approximately 15% of the overall revenue within the next 2 years."
+     }
+    ],
+    "watch": "Export lead times are long, and almost nothing has been booked against a 15% target."
+   },
+   {
+    "name": "Battery energy storage (BESS) transformers",
+    "kind": "business_line",
+    "what": "The company is supplying converter-duty and pooling power transformers for grid battery storage projects. It reports BESS orders in its order book and an active inquiry pipeline. It sees this as a new demand vertical alongside renewables and data centres.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First BESS order reported around Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Active inquiry pipeline of approximately 3,400 MVA worth INR184 crores"
+    },
+    "numbers_note": "₹184 crore is an inquiry pipeline, not orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is a ₹184 crore inquiry pipeline, about 9% of trailing sales if fully won. The size of orders already booked is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We currently have an active inquiry pipeline of approximately 3,400 MVAs worth INR184 crores"
+     },
+     {
+      "doc": "T3",
+      "quote": "We have BESS orders in our order book."
+     }
+    ],
+    "watch": "Order values are not disclosed, and management says BESS transformer designs are still changing."
+   },
+   {
+    "name": "Dedicated inverter-duty transformer plant (Unit 6)",
+    "kind": "capacity",
+    "what": "This is a ₹65 crore plant adding about 5,000 MVA for inverter-duty transformers used in solar, BESS and EV charging. Civil work is complete and machinery is being installed, with commissioning expected before the end of Q3 FY27. Moving inverter-duty production out of Unit 2 frees that plant for 66 kV and 132 kV work. The company already makes inverter-duty transformers, so this adds volume rather than a new product.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approved 11 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 65,
+     "target": "We expect commissioning before the end of quarter 3, financial year '27, adding approximately 5,000 MVA of capacity",
+     "market": null
+    },
+    "numbers_note": "The original plan was completion within nine months of November 2025. It has slipped to the end of Q3 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the plant. It is 5,000 MVA against 63,060 MVA of total capacity.",
+    "earnings_effect": "Management called the margin impact negligible because the capex is small.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "approved the proposal for incurring capital expenditure amounting to Rs. 65,00,00,000/(Rupees Sixty-five Crores only) for setting up a new manufacturing facility dedicated to the"
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect commissioning before the end of quarter 3, financial year '27, adding approximately 5,000 MVA of capacity with planned capital expenditure of INR65 crores."
+     }
+    ],
+    "watch": "Commissioning has already slipped once, and new competitors are adding inverter-duty capacity."
+   },
+   {
+    "name": "Tank and radiator backward integration (AE Components)",
+    "kind": "capacity",
+    "what": "A wholly owned subsidiary is building a robotic plant near Vadod to make transformer tanks, frames and radiators for the company's own use. Groundbreaking is done and commissioning is targeted for October 2027. Management says the aim is supply security and quality for export markets, not margin.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned since FY26; capex approved 31 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 193.58,
+     "target": "Commissioning is targeted by October 2027.",
+     "market": null
+    },
+    "numbers_note": "The capex estimate rose from ₹170–180 crore (May 2026) to ₹193.58 crore. Tanks and radiators are 4% to 5% of transformer cost.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The output is captive. Tanks and radiators are only 4% to 5% of transformer cost, and no outside sales are planned.",
+    "earnings_effect": "Management says the plant is not meant to improve margins. Depreciation and possible term-loan cost will come on line from FY28.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "approximately ₹193.58 Crore for setting up a new manufacturing facility for the production of"
+     },
+     {
+      "doc": "T3",
+      "quote": "backward integration for radiators and tanks is not because of margin improvement."
+     }
+    ],
+    "watch": "The cost has risen and the timeline has moved to October 2027."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-25",
+    "what": "95 units of 50 MVA, 132/33 kV power transformers (4,750 MVA); received after the September order book date",
+    "customer": "Transmission Corporation of Andhra Pradesh (APTRANSCO)",
+    "value_cr": 523.21,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "Atlanta Electricals strengthens order book with Rs 523.21 crore"
+   },
+   {
+    "date": "2025-11-26",
+    "what": "25 transformers, mainly 220/66 kV 160 MVA power transformers",
+    "customer": "Gujarat Energy Transmission Corporation (GETCO)",
+    "value_cr": 297.71,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Atlanta Electricals Limited Wins ₹297.71 Crore Orders from Gujarat Energy Transmission"
+   },
+   {
+    "date": null,
+    "what": "160 MVA, 50 MVA and 31.5 MVA power transformers, booked in Q1 FY27; a ₹190 crore part (53 units of 50 MVA) was filed on 2 May 2026 (F013)",
+    "customer": "Rajasthan Rajya Vidyut Prasaran Nigam (RVPNL)",
+    "value_cr": 291.68,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "a INR291.68 crores order from RVPNL, which is the Rajasthan utility, for the supply of 160 MVA, 50 MVA, and 31.5 MVA power transformers"
+   },
+   {
+    "date": "2026-06-03",
+    "what": "23 units of 160 MVA, 220/66 kV power transformers",
+    "customer": "Punjab State Transmission Corporation (PSTCL)",
+    "value_cr": 285.15,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "The aggregate order value is X 285.15 Crore (Rupees Two Hundred Eighty-Five Crore Fifteen"
+   },
+   {
+    "date": "2026-08-18",
+    "what": "Letter of intent for 12 units of 160 MVA, 220/132 kV auto transformers",
+    "customer": "APTRANSCO",
+    "value_cr": 193.92,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "The total contract value of the order is Rs 193.92 crore (including GST)."
+   },
+   {
+    "date": null,
+    "what": "400 kV class transformer and 400 kV bus reactor plus 132 kV transformer for the Pugal project; the company's first 400 kV order",
+    "customer": "BNC Power Projects",
+    "value_cr": 184,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "We have secured marquee EHV orders of INR184 crores fromBNC Power Projects for the Pugalproject"
+   },
+   {
+    "date": "2026-01-29",
+    "what": "13 power transformers (100 MVA and 150 MVA, 220 kV class)",
+    "customer": "Karnataka Power Transmission Corporation (KPTCL)",
+    "value_cr": 146,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "The two orders from Karnataka Power Transmission Corporation Ltd., worth X146 crore,"
+   },
+   {
+    "date": "2026-01-29",
+    "what": "15 power transformers of 125 MVA and 100 MVA, 220 kV, for NTPC projects",
+    "customer": "Datta Power Infra Private Limited",
+    "value_cr": 142,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Pradesh, worth X142 crore, comprise the supply of Ten 125 MVA, 220 kV Power Transformers"
+   },
+   {
+    "date": null,
+    "what": "Inverter-duty transformers for renewable projects",
+    "customer": "Adani Green Energy",
+    "value_cr": 134,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We also received orders from Adani Green Energy for supply of inverter duty transformers totalling to INR134 crores"
+   },
+   {
+    "date": null,
+    "what": "Transformers for solar pooling substations at Bikaner, Bijapur and Pugal",
+    "customer": null,
+    "value_cr": 116,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In solar segment, we secured orders of INR116 crores forsolar pooling substations across Bikaner, Bijapur, and Pugal projects."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3196.97,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on 30th September 2026, our outstanding order book stood at INR3,196.97 crores"
+  },
+  "partnerships": [
+   {
+    "date": "2025-04",
+    "kind": "acquisition",
+    "with": "Baoding Tianwei Baobian Electric (BTW), 90% stake; Atlanta UHV Transformers LLP, 10% stake",
+    "what": "Full ownership of the BTW Atlanta plant, now Atlanta Trafo Limited",
+    "opens": "A 15,780 MVA plant able to make transformers and reactors up to 765 kV, with a record of supplying 400 kV and 765 kV units",
+    "value_cr": 260,
+    "doc": "P1",
+    "quote": "Built by Baoding Tianwei Baobian Electric Co (BTW). - One of world’s largest manufacturers for power transformers"
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "technology_tie_up",
+    "with": "Unnamed international technology partner",
+    "what": "A planned 765 kV technology tie-up, with a one-time fee of US$3–5 million and a royalty discussed in July 2026, which has now lapsed",
+    "opens": "Would have opened faster entry into 765 kV; the company now relies on in-house design",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "While the proposed international technology partnership could not be progressed due to international sanctioned related constraints."
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "partnership",
+    "with": "Two unnamed US partners",
+    "what": "Shortlisted support partners, one of which would take the Atlanta brand forward in the US",
+    "opens": "Own-brand sales of 220 kV and below transformers in the US",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "two of these partners have been shortlisted as our support partners in the United States."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large multi-year transmission build-out is under way, with planned spending through 2032",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "Government's response, INR9.6 trillion is planned transmission capex through 2032."
+   },
+   {
+    "condition": "The Green Energy Corridor announcement adds intrastate demand for transformers of all voltage classes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We saw this Green Energy Corridor, announcement coming in that certainly is going to throw up more requirement for the transformers in all voltage classes."
+   },
+   {
+    "condition": "Higher transformer oil, copper and steel prices squeezed margins on legacy fixed-price contracts; most new orders carry price-variation clauses",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The moderation was primarily attributable to elevated commodity and raw material prices, particularly transformer oil, copper and steel"
+   },
+   {
+    "condition": "Management says transformer supply falls short of demand across voltage ranges despite peer capacity additions",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Supply deficit is there across all ranges according to us, including IDT."
+   },
+   {
+    "condition": "Chinese equipment makers are now allowed into PSU tenders through Indian plants; no impact seen so far",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "we have not observed any material impact on pricing discipline, bidding intensity, or overall market dynamics"
+   }
+  ],
+  "summary": "What is new here is mostly capacity and a move up the voltage ladder. The Vadod plant, started in July 2025, already supplies about a third of revenue and drove FY26's 49% growth. The ex-BTW Atlanta Trafo plant is running at only 7% to 8% utilization, although management puts its revenue potential at ₹600 to ₹700 crore a year. The 400 kV product is real but unproven: there are ₹184 to ₹275 crore of orders, but the first unit only entered manufacturing in late October 2026 and testing has slipped. The 765 kV programme lost its foreign technology partner and is now an in-house effort with no orders. Exports, including a first US order, are near zero today against a target of 15% of revenue within two years. Smaller additions are BESS transformers, a ₹65 crore inverter-duty plant and a ₹193.58 crore captive tank and radiator plant. Management expects higher-voltage and export margins to be better, but it guides overall EBITDA margin at a flat 16% to 18%, and Q2 FY27 came in at 15.3% after monsoon delays and fixed-price contracts.",
+  "nothing_new_because": null
+ }
+}

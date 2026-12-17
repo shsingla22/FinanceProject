@@ -1,0 +1,1079 @@
+{
+ "symbol": "NAZARA",
+ "stamp": "fec3b3705f10c47cc952a963f9bd52bc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:10",
+ "usage": {
+  "input": 108713,
+  "output": 17829,
+  "seconds": 139
+ },
+ "cost_usd": 0.791432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2036.0,
+   "sales_prev_ttm_cr": 2080.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 803.0,
+   "sales_growth_latest_quarter": 0.5266159695817489,
+   "opm_pct": 11.0,
+   "industry": "Digital Entertainment",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 490
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836729",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729925",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629220",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527624",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447698",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Franchise Agreement entered by Absolute Sports Private Limited a wholly-owned subsidiary of the Company with PWR Indian League and Tour Private Limited.",
+    "doc_id": "106439122",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated November 12, 2025, titled \"Nazara s Subsidiary Absolute Sports Enters Pickleball, Acquires Mumbai Franchise in Indian Pickleball League\".",
+    "doc_id": "106439133",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440272",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — Acquisition.",
+    "doc_id": "106440314",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Nazara: Q2FY26 Revenues grow 65.1% to INR 526.5 Cr, EBITDA grows 146.4% To INR 62 Cr\".",
+    "doc_id": "106440339",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — Investor Presentation.",
+    "doc_id": "106440346",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on acquisition of equity shares of Next Wave Multimedia Private Limited, a subsidiary of the Company.",
+    "doc_id": "106443134",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on acquisition of equity shares of Next Wave Multimedia Private Limited, a subsidiary of the Company.",
+    "doc_id": "106483274",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on Acquisition of Series A Compulsorily Convertible Preference Shares of Rusk Media Private Limited.",
+    "doc_id": "106497450",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on Acquisition of Series A Compulsorily Convertible Preference Shares of Rusk Media Private Limited.",
+    "doc_id": "106514146",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518004",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated February 03, 2026, titled \"Nazara: Q3FY26 EBITDA grows 29.4% to INR 68 Cr, EBITDA margin of 16.7%\".",
+    "doc_id": "106518056",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Investor Presentation.",
+    "doc_id": "106518067",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Update.",
+    "doc_id": "106523739",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026.",
+    "doc_id": "106560574",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding 'Investor Presentation'.",
+    "doc_id": "106560593",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled Nazara to Acquire Controlling Stake in Social Gaming Platform Bluetile and BestPlay for USD 100.3 million (Approx. INR 918 crores).",
+    "doc_id": "106560598",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Allotment of Bonus Equity Shares by Paper Boat Apps Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106568272",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited informs the Exchange regarding Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106574645",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Preferential issue — Nazara Technologies Limited informs the Exchange about Preferential issue",
+    "doc_id": "106574657",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated March 30, 2026, titled \"Nazara raises INR 500 crores through Preferential Issue of Warrants\".",
+    "doc_id": "106574668",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Update on acquisition of equity shares of Next Wave Multimedia Private Limited, a subsidiary of the Company.",
+    "doc_id": "106575088",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations 2015.",
+    "doc_id": "106575098",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update",
+    "doc_id": "106577736",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited informs the Exchange regarding the Outcome of Board Meeting held on May 12, 2026.",
+    "doc_id": "106619275",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated May 12, 2026, titled \"Nazara Reports Highest-Ever EBITDA in FY26 as its Global Gaming Platform Scales\".",
+    "doc_id": "106619295",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Investor Presentation.",
+    "doc_id": "106619302",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106619315",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — Nazara Technologies Limited updates the Exchange regarding Scheme of Amalgamation.",
+    "doc_id": "106619343",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on Acquisition of Pre Series C CCPS of Rusk Media Private Limited.",
+    "doc_id": "106646237",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on Investment by Wholly-Owned Subsidiary of the Company .",
+    "doc_id": "106647680",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on infusion of funds into Nazara Technologies UK Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106664932",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding 'Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on withdrawal of the Scheme of Amalgamation.",
+    "doc_id": "106689777",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106718075",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722926",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled Nazara reports Q1FY27 revenue of INR 429 crore and EBITDA of INR 46 crore; Appoints Raymond A. Stauffer as CEO; Accelerates 100% acquisition of Bluetile and BestPlay for USD 303 Million\"",
+    "doc_id": "106722932",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — Investor Presentation.",
+    "doc_id": "106722934",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106722938",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation — Resignation of Mr Arun Vijaykumar Gupta as Independent Director of the company w.e.f. August 04, 2026.",
+    "doc_id": "106722943",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Nazara Technologies Limited informs the Exchange regarding Appointment of Mr Raymond Albaladejo Stauffer as Chief Executive Officer of the company w.e.f. September 01, 2026 or such other date as may be determined by the Board upon receipt of all applicable regulatory, governmental, immigration, employment, foreign exchange and other statutory approvals, permissions, registrations and compliances a",
+    "doc_id": "106722953",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Resignation — Nazara Technologies Limited informs the Exchange regarding Resignation of Mr Nitish Mittersain as Chief Executive Officer of the company w.e.f. September 01, 2026, concurrent with the assumption of office by Mr. Raymond Albaladejo Stauffer as the CEO appointed by the Board of the Company",
+    "doc_id": "106722955",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106725051",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited informs the Exchange regarding Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106728430",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Preferential issue — Nazara Technologies Limited informs the Exchange about Preferential issue.",
+    "doc_id": "106728477",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Nazara to Raise &#8377;733.5 Crore through Preferential Issue\".",
+    "doc_id": "106728506",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update",
+    "doc_id": "106729929",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106743123",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - update.",
+    "doc_id": "106753062",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - update.",
+    "doc_id": "106768945",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding ''Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 which is self explanatory.",
+    "doc_id": "106771646",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated September 11, 2026, titled \"Nazara launches Bodycam in Fortnite through an official UEFN adaptation.\"",
+    "doc_id": "106778787",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update on Appointment of Chief Executive Officer.",
+    "doc_id": "106782104",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106786146",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated October 05, 2026, titled \"Step into the castle The Traitors: Interactive Game is out now on iOS and Android\".",
+    "doc_id": "106807240",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited informs the Exchange regarding Outcome of Board Meeting held on October 12, 2026.",
+    "doc_id": "106814826",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106814844",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation — Nazara Technologies Limited informs the Exchange regarding Resignation of Mr Rohit Sharma from the office of Whole-time Director of the Company with effect from the close of business hours on January 11, 2027.",
+    "doc_id": "106814867",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Resignation — Nazara Technologies Limited informs the Exchange regarding Resignation of Mr Rakesh Shah as Chief Financial Officer ( KMP ) of the Company with effect from the close of business hours on October 15, 2026.",
+    "doc_id": "106814892",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Nazara Technologies Limited informs the Exchange regarding Appointment of Mr Arun Agrawal as Chief Financial Officer and Key Managerial Personnel of the Company with effect from October 16, 2026.",
+    "doc_id": "106814909",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106816143",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Nazara Technologies Limited has submitted to the Exchange, the financial results for the quarter and half-year ended September 30, 2026",
+    "doc_id": "106829089",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Intimation Under Regulation 30(5) Of The SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106829119",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — Nazara Technologies Limited informs the Exchange regarding a press release dated October 26, 2026, titled Nazara reports record Q2FY27: revenue up 53% to INR 803 crore, EBITDA up 93% to INR 120 crore.",
+    "doc_id": "106829128",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Investor Presentation.",
+    "doc_id": "106829134",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update.",
+    "doc_id": "106837640",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106884681",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106885486",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nazara Technologies is a games company. It owns and runs game studios that sell mainly to players in the US, UK and other international markets, and it has a smaller presence in India. Its gaming segment covers three areas: mobile games (Kiddopia, Animal Jam, Fusebox's Love Island and other reality-TV titles, and since August 2026 Bluetile and BestPlay), PC and console publishing (Curve Games), and offline play centres (Funky Monkeys and SMAAASH). In Q2 FY27 gaming earned INR 656 crore, which was 82% of consolidated revenue of INR 803 crore. Within gaming, mobile was INR 550 crore, Curve INR 77 crore and offline INR 29 crore. The remainder came from businesses management calls non-core and is open to selling: AdTech (INR 124 crore), Absolute Sports/Sportskeeda (INR 23 crore) and an associate stake in NODWIN Gaming.",
+  "new": [
+   {
+    "name": "Bluetile and BestPlay acquisition (casual mobile games and rewarded-engagement platform)",
+    "kind": "acquisition",
+    "what": "Nazara bought 100% of two Spanish casual-games businesses, Bluetile and BestPlay, for a fixed USD 303 million (about INR 2,990 crore). They make evergreen casual games such as solitaire, word games and puzzles, plus hybrid-casual games, and earn almost all their revenue from in-game advertising. That is a revenue model Nazara's existing studios largely did not have. The businesses were consolidated from 1 August 2026, and their founder became Nazara's CEO. On a full-year basis they are roughly as large as the rest of Nazara combined.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Announced 18 March 2026 as a controlling stake; changed to 100% all-cash on 3 August 2026; consolidated from 1 August 2026",
+    "numbers": {
+     "revenue_cr": 329,
+     "revenue_period": "August–September 2026 (two months within Q2 FY27)",
+     "share_of_sales_pct": 41,
+     "growth_pct": 49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will not commit to any specific guidance (T1); management speaks only of 'qualitative growth' and year-on-year growth",
+     "market": "the market is extremely big and very profitable, and it expands into pretty much any geography in the world (T3)"
+    },
+    "numbers_note": "The 41% share is INR 329 crore divided by Q2 FY27 revenue of INR 803 crore, and it covers only two months of the quarter. Other stated figures: EBITDA of INR 64 crore for the two months; standalone Q1 FY27 revenue of INR 518 crore and EBITDA of INR 55 crore (T2); calendar 2025 revenue of about INR 1,460 crore and EBITDA of INR 254 crore (T3). The acquisition price was USD 303.02 million, about INR 2,990 crore (F065).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bluetile's calendar 2025 revenue of about INR 1,460 crore compares with Nazara's trailing four-quarter sales of INR 2,036 crore. In just two months it already made up 41% of quarterly revenue, so on a full-year basis it will be well over a quarter of sales.",
+    "earnings_effect": "Its margin is lower than the rest of gaming and moves with user-acquisition (UA) spending. Bluetile's margin was about 11% in Q1 FY27, when UA spend was 85% of revenue, against 17.6% a year earlier. EBITDA was INR 64 crore on INR 329 crore of revenue in August–September. The purchase is funded by about USD 100 million of planned debt and a preferential share issue, and it will add amortisation of acquired intangibles.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In their first two months as part of Nazara, Bluetile and BestPlay generated revenue of INR 329 crores, up 49%."
+     },
+     {
+      "doc": "T3",
+      "quote": "If you look at Bluetile, their CY '25 numbers were around INR 1,460 crores revenue and INR 254 crores of EBITDA."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, depending on the game, but, I would say, it is about 95%-96% in-app advertising, and the rest is in-app purchases."
+     }
+    ],
+    "watch": "Growth has been bought with heavy paid user acquisition, and margins depend on spending discipline. About USD 100 million of debt is still to be raised to finish paying for the business by April 2027."
+   },
+   {
+    "name": "Fusebox reality-TV game slate (The Traitors, Big Brother, Bigg Boss)",
+    "kind": "product",
+    "what": "Fusebox, which previously had one game (Love Island), has licensed further reality-TV brands and released games on them. Big Brother and Bigg Boss (for India) launched in FY26. The Traitors, for which Fusebox holds the global licence, launched on iOS and Android on 5 October 2026. Management says early Traitors players are monetising at about three times the rate of Love Island players, and it plans around seven game seasons across four brands in 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Bigg Boss launched November 2025; Big Brother earlier in FY26; The Traitors launched 5 October 2026",
+    "numbers": {
+     "revenue_cr": 82,
+     "revenue_period": "Q1 FY27 (all of Fusebox, mostly Love Island)",
+     "share_of_sales_pct": null,
+     "growth_pct": -4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The market is extremely big, there’s barely any competition (T1)"
+    },
+    "numbers_note": "The documents give no revenue figure for the new titles alone. INR 82 crore is all of Fusebox in Q1 FY27, and -4% is Fusebox's year-on-year revenue change in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure, target or guidance is given for the new brands. All of Fusebox was about INR 82 crore a quarter in Q1 FY27, and management would not give a timeline for a return to growth.",
+    "earnings_effect": "Not stated for the new titles. Management says it will raise UA and content spending as the data supports. Fusebox's Q2 EBITDA rose 7% even though revenue fell.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So the studio has really moved from a one-game studio to a four-game studio in one year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now, we have 4 IPs, and we have around 7 seasons planned for 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "Fusebox revenue fell 4% year-on-year on lower organic installs as downloads of similar games declined globally, while EBITDA grew 7%."
+     }
+    ],
+    "watch": "The new brands have not yet stopped Fusebox revenue from falling, and The Traitors' strong early metrics come from a small first group of players."
+   },
+   {
+    "name": "Curve Games PC/console publishing and its new release slate",
+    "kind": "acquisition",
+    "what": "Curve Games is a UK publisher of PC and console games, including Human: Fall Flat and Wobbly Life. It was acquired around mid-2025. Since then Nazara has funded new game signings, and FY27 releases include Wax Heads, Sovereign Tower, Dragon Shelter and the mobile launch of Wobbly Life. These new titles drove 27% revenue growth in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired about May 2025 ('coming up to 6 months since the acquisition' in November 2025); new releases from Q2 FY27",
+    "numbers": {
+     "revenue_cr": 77,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 9.6,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect to launch at least 6 new releases in this current year, maybe a couple more (T3)",
+     "market": null
+    },
+    "numbers_note": "The 9.6% share is INR 77 crore divided by INR 803 crore. FY26 revenue was INR 261 crore and EBITDA INR 101 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 revenue of INR 261 crore is about 13% of trailing sales of INR 2,036 crore. Q2 FY27 revenue was 9.6% of quarterly sales. With Bluetile now consolidated for full years, Curve's share is likely to settle near 5–10%.",
+    "earnings_effect": "Its margin is higher than the group's: 38.9% in Q2 FY27 and 39% in FY26. Management targets a 50% margin on every game it signs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In PC and consoles, Curve revenue grew 27% year-on-year to INR 77 crores and EBITDA grew 61% to INR 30 crores, with margin expanding from 30.8% to 38.9%."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect to launch at least 6 new releases in this current year, maybe a couple more."
+     }
+    ],
+    "watch": "Management itself does not expect any new title to approach the success of Human: Fall Flat, so growth depends on a steady run of mid-sized releases."
+   },
+   {
+    "name": "Offline gaming (SMAAASH and Funky Monkeys, with SMAAASH 2.0 format)",
+    "kind": "business_line",
+    "what": "Nazara runs physical play centres. Funky Monkeys is a children's play-centre chain that is opening new centres. SMAAASH was acquired through insolvency proceedings and consolidated from June 2025. A redesigned 'SMAAASH 2.0' format is ready but its launch awaits regulatory approvals. Nazara has raised its Funky Monkeys stake to 68.10% and lent SMAAASH up to INR 28 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SMAAASH consolidated from June 2025; SMAAASH 2.0 launch earlier guided for January–March 2027, now 'slightly delayed'",
+    "numbers": {
+     "revenue_cr": 29,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.6,
+     "growth_pct": 0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "can we get to 100 Funky Monkey centers in India, we surely can (T4)",
+     "market": null
+    },
+    "numbers_note": "Revenue was flat year-on-year in Q2 FY27, and 3.6% is INR 29 crore divided by INR 803 crore. FY26 revenue was INR 99 crore and EBITDA INR 27 crore. The INR 50 crore is the stated total commitment across both businesses, including the Funky Monkeys stake increase.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of INR 99 crore is about 5% of trailing sales of INR 2,036 crore. Q2 FY27 revenue was 3.6% and is shrinking as a share now that Bluetile is consolidated.",
+    "earnings_effect": "Margin is high: 26.2% in Q2 FY27. Management says the steady-state margin is 25–35% after lease costs, with an 18–24 month breakeven per centre.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our offline gaming businesses with Smaaash and Funky Monkeys also delivered profitability during FY '26, with revenues of INR 99 crores and EBITDA of INR 27 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "SMAAASH 2.0 design and rebranding is complete, with launch slightly delayed pending regulatory approvals."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, our overall commitment across these two businesses, including some stake increase in Funky Monkeys, is approximately INR 50 odd crore."
+     }
+    ],
+    "watch": "SMAAASH 2.0 has not yet shown that customers want the new format, and offline revenue was flat in Q2."
+   },
+   {
+    "name": "Group AI centres of excellence platform",
+    "kind": "technology",
+    "what": "Nazara has built shared teams, called centres of excellence, for marketing, data, product and technology, with AI used in each. These are now led by Bluetile's team and serve all the studios. Examples given: the marketing team produced over 290 ad creatives in one month, a single AI-ready data stack is being built for the group, and AI development frameworks are said to cut game development cycles sharply. A separate ad-monetisation centre of excellence is planned.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Built over roughly 18 months to FY26; Bluetile leadership took over the centres from Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in a year’s time, what we need to achieve is an AI-operated company group and set of studios (T1)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal capability that supports other revenue rather than a product sold separately, and the documents attach no figure to it.",
+    "earnings_effect": "Management expects it to allow growth without a matching rise in staff and to lift margins. Group costs rose while the centres were being built.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In a single month, the marketing COE team has produced over 290 ad creatives for 3 studios across the group."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the tech side, our new AI frameworks will reduce game development cycles by a lot – we are talking very high percentages."
+     }
+    ],
+    "watch": "The productivity gains are described in qualitative terms, and their effect on margins is not yet visible separately."
+   },
+   {
+    "name": "WildWorks new games (Go Slinky Go!, Animal Jam on Roblox)",
+    "kind": "product",
+    "what": "WildWorks, the studio behind Animal Jam, started its first new game in years, Go Slinky Go!, a casual game modelled on Monopoly Go. It also put Animal Jam on the Roblox platform. The Roblox game has been shelved, and Go Slinky Go! is still being reworked after weak retention in its soft launch.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Animal Jam soft-launched on Roblox in Q3 FY26; Go Slinky Go! soft launch in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is reported for either title, and neither has passed the company's internal gates to be scaled up.",
+    "earnings_effect": "Not stated. Management says UA spending will start only once the game's KPIs clear its thresholds.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "on Roblox, the traction that we saw hasn’t met our bar yet, so we have shelved the game for now."
+     },
+     {
+      "doc": "T1",
+      "quote": "On Go Slinky Go!, the early soft-launch retention metrics are not strong enough but we are doing several iterations and features which are underway through October and November, and we will scale this once the KPIs clear our green light gates."
+     }
+    ],
+    "watch": "Both new bets have so far missed their targets."
+   },
+   {
+    "name": "Bodycam on Fortnite (UEFN)",
+    "kind": "product",
+    "what": "Nazara released an official adaptation of the game Bodycam inside Fortnite, using Fortnite's creator tools (UEFN). This puts a Nazara game on a new third-party platform. The documents give no further details.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "11 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the press release title is available, with no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F051",
+      "quote": "Nazara launches Bodycam in Fortnite through an official UEFN adaptation."
+     }
+    ],
+    "watch": "None of the calls mention it, so whether it matters commercially is unknown."
+   },
+   {
+    "name": "Pickleball franchise (Indian Pickleball League, Mumbai)",
+    "kind": "business_line",
+    "what": "The sports-media subsidiary Absolute Sports bought the licence to run the Mumbai team in the new Indian Pickleball League. This is a sports franchise, a business Nazara was not in before.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "12 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All of Absolute Sports earned INR 23 crore in Q2 FY27, under 3% of sales, and the franchise is only a part of it. The business is also labelled non-core and open to sale.",
+    "earnings_effect": "It is loss-making so far: the company reports Absolute Sports' adjusted EBITDA excluding pickleball franchise costs.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "for acquiring license to operate and manage the Franchise in relation to a participating team in the ‘Indian Pickleball League’ for Mumbai territory"
+     },
+     {
+      "doc": "T1",
+      "quote": "Absolute Sports posted revenue of INR 23 crores and an adjusted EBITDA of INR 1.7 crores, excluding pickleball franchise costs and one-time expenses."
+     }
+    ],
+    "watch": "It sits in a business management plans to sell, and its costs are being excluded from adjusted profit."
+   },
+   {
+    "name": "Nazara Publishing India network (Nazara ID) and FAU-G publishing",
+    "kind": "business_line",
+    "what": "Nazara is building a direct-to-consumer network of players in India. It completed a project with Google to give players one Nazara ID across all the games it publishes, and it plans to publish games for global and Indian developers. It publishes nCore's FAU-G, a shooter game made in India, and has invested in nCore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described November 2025; nCore investment February and May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 4.76,
+     "capex_cr": null,
+     "target": "Can we get 50 million, 100 million gamers on our network and service them better? (T5)",
+     "market": "Today, India has 500 million gamers. (T5)"
+    },
+    "numbers_note": "INR 4.76 crore is the USD 500,000 convertible note investment in nCore Games, at the conversion rate the filing gives.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given. Management also says India still lacks the mobile monetisation seen in other markets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And what we have just completed is a large project with Google that's going to allow us to have one Nazara ID across all the games that we publish."
+     },
+     {
+      "doc": "F031",
+      "quote": "Under the terms of the Note, Nazara FZ LLC will invest USD 500,000 (United States Dollar Five Hundred Thousand) (i.e. equivalent to ~INR. 4.76 Crores), in one or more tranches."
+     }
+    ],
+    "watch": "The new management did not mention this network in the latest call, and Indian players still spend little on games."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-03",
+    "kind": "acquisition",
+    "with": "Bluetile Games S.L. and BestPlay Systems S.L. (Spain)",
+    "what": "100% acquisition for a fixed USD 303.02 million in cash. USD 85.5 million had been paid and USD 77 million followed in October 2026; the rest is due by April 2027.",
+    "opens": "Large-scale casual, ad-monetised mobile games, AI-native development, and a new CEO for the group",
+    "value_cr": 2990,
+    "doc": "F065",
+    "quote": "out of the total consideration of USD 303.02 million (equivalent to ~₹ 2990 Crores) payable by Nazara UK to the Sellers"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Owners of The Traitors TV format",
+    "what": "Global licence to make games on The Traitors",
+    "opens": "A new reality-TV game for Fusebox, launched October 2026",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "And we also acquired the global license for the Traitors IP."
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "licence",
+    "with": "PWR Indian League and Tour Private Limited",
+    "what": "Franchise licence for the Mumbai team in the Indian Pickleball League",
+    "opens": "Sports franchise ownership",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "for acquiring license to operate and manage the Franchise in relation to a participating team in the ‘Indian Pickleball League’ for Mumbai territory"
+   },
+   {
+    "date": "2026-05-28",
+    "kind": "acquisition",
+    "with": "Rusk Media Private Limited",
+    "what": "Minority investment: INR 14.99 crore of Pre Series C preference shares, after buying INR 27.15 crore of Series A preference shares from NODWIN in January 2026",
+    "opens": "A stake in Indian youth-media and reality content; revaluing the holding gave a one-time gain of INR 31 crore in Q4 FY26",
+    "value_cr": 14.99,
+    "doc": "F030",
+    "quote": "Consequent to the aforesaid allotment, the Company’s shareholding in Rusk has increased to 7.62% of its share capital on fully diluted basis."
+   },
+   {
+    "date": "2026-05-29",
+    "kind": "acquisition",
+    "with": "nCore Games, Inc. (makers of FAU-G)",
+    "what": "USD 500,000 convertible note, alongside an earlier minority stake and Nazara publishing FAU-G",
+    "opens": "Indian-made shooter games for the India publishing network",
+    "value_cr": 4.76,
+    "doc": "F031",
+    "quote": "Under the terms of the Note, Nazara FZ LLC will invest USD 500,000 (United States Dollar Five Hundred Thousand) (i.e. equivalent to ~INR. 4.76 Crores), in one or more tranches."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Mattel (Monster High)",
+    "what": "First outside brand brought into Animal Jam as a licensed tie-in",
+    "opens": "Licensed-brand content in Animal Jam, credited for WildWorks' 41% Q2 revenue growth",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In Q1 of FY ‘27, we launched our first IP integration with Mattel into Animal Jam through their Monster High property, and it was successful in April."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Aiba (Norway)",
+    "what": "AI tool for moderating chat in Animal Jam",
+    "opens": "AI-based child-safety moderation",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We are introducing a new moderation tool through Aiba, a Norwegian company that's using AI in chat moderation"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Google",
+    "what": "Project to create a single Nazara ID across all published games",
+    "opens": "A direct-to-consumer player network in India",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "And what we have just completed is a large project with Google that's going to allow us to have one Nazara ID across all the games that we publish."
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "acquisition",
+    "with": "Funky Monkeys Play Centre Private Limited",
+    "what": "INR 8 crore of new shares plus INR 1.9 crore bought from a founder, raising the stake to 68.10%",
+    "opens": "A larger share of the children's play-centre business",
+    "value_cr": 9.9,
+    "doc": "F049",
+    "quote": "Consequent to the aforesaid acquisition, the Company’s shareholding in Funky Monkeys has increased from 64.00% to 68.10% of its equity share capital."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Next Wave Multimedia Private Limited (founder shareholders)",
+    "what": "Bought the remaining 12.56% for INR 7.50 crore, taking ownership to 100%",
+    "opens": "Full ownership of the studio behind the World Cricket Championship (WCC) cricket games",
+    "value_cr": 7.5,
+    "doc": "F022",
+    "quote": "Consequent to the aforesaid acquisition, the Company’s equity shareholding in Nextwave has increased from 87.44% to 100% and accordingly, Nextwave has become a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Wider use of AI in game development, marketing creatives and user acquisition is lowering costs and speeding up content",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "One, of course, is AI and how we are leveraging AI to deliver more content to our existing user bases while maintaining the same cost, right?"
+   },
+   {
+    "condition": "App-store fees are falling, and Nazara is moving payments to its own web shops",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The second is today, platforms like Google, Apple, etc. take 30% of the subscription or IAP fees. But over a period of time, that is also coming down."
+   },
+   {
+    "condition": "Fewer downloads globally of games similar to Fusebox's titles",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Fusebox revenue fell 4% year-on-year on lower organic installs as downloads of similar games declined globally, while EBITDA grew 7%."
+   },
+   {
+    "condition": "Changes to Google's search algorithm (core updates) cut Sportskeeda's traffic",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We understand that the challenges with Google remain."
+   },
+   {
+    "condition": "India's ban on real-money gaming forced a full write-off of the PokerBaazi (Moonshine) investment",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Earlier we had written off about 90% of the risk, but there was some carrying value. After the recent judgments, we have written it off completely."
+   }
+  ],
+  "summary": "The one large new thing at Nazara is the USD 303 million (about INR 2,990 crore) purchase of the Spanish casual-games businesses Bluetile and BestPlay. They were consolidated from 1 August 2026 and earned INR 329 crore in two months, which is 41% of Q2 FY27 revenue of INR 803 crore. Their calendar 2025 revenue of about INR 1,460 crore compares with Nazara's trailing sales of INR 2,036 crore, so they will be well over a quarter of the company. They also changed how Nazara earns money (mostly in-game advertising) and who runs it, since their founder is now CEO. The acquisition explains most of the jump in Q2 revenue and EBITDA (up 93%). However, its margin depends on user-acquisition spending: about 11% in Q1 FY27, against about 19.5% in August–September. Paying for it requires about USD 100 million of new debt and a share issue. Smaller new items include the Curve PC/console business and its new releases (about 10% of sales at a 39% margin), Fusebox's new reality-TV games led by The Traitors (launched October 2026, promising early metrics but no revenue figure), offline play centres (about 4% of sales, with the SMAAASH 2.0 relaunch delayed), the AI centres of excellence, and minor bets such as Bodycam on Fortnite and a pickleball franchise. What is still unproven: whether Bluetile's growth holds at lower ad spending, whether Fusebox returns to growth, and whether WildWorks' new games work, given that the Roblox title has been shelved and Go Slinky Go! missed its retention targets. Management gives no numerical guidance.",
+  "nothing_new_because": null
+ }
+}

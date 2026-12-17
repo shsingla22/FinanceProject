@@ -1,0 +1,667 @@
+{
+ "symbol": "ARVSMART",
+ "stamp": "d0fe8eb25decdb9468578b8b35472445",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:18",
+ "usage": {
+  "input": 127108,
+  "output": 12468,
+  "seconds": 101
+ },
+ "cost_usd": 0.757792,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 796.0,
+   "sales_prev_ttm_cr": 616.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 157.0,
+   "sales_growth_latest_quarter": 0.11347517730496448,
+   "opm_pct": 35.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 1039
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855046",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743735",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646639",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539343",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434498",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847610",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730863",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Press Release — a press release dated November 28, 2025, titled \"Arvind SmartSpaces adds a new premium residential high-rise project in Ahmedabad with a top-line potential of Rs. 400 crore.\".",
+    "doc_id": "106457140",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Arvind SmartSpaces adds a new residential high-rise project in Bengaluru with a top-line potential of Rs. 550 crore\".",
+    "doc_id": "106468604",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Arvind SmartSpaces adds a new residential high-rise project inBengaluru with a top-line potential of Rs. 860 crore.\".",
+    "doc_id": "106522268",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Arvind SmartSpaces Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528480",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528489",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106528531",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Financial Results Q3 FY26\".",
+    "doc_id": "106528579",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Clarification on Postal Ballot Notice dated 10-02- 2026.'.",
+    "doc_id": "106550502",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Arvind SmartSpaces adds a new residential high rise project inBengaluru with a topline potential of Rs. 330 crore\".",
+    "doc_id": "106553946",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Submission Trust Deed'.",
+    "doc_id": "106559606",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Arvind SmartSpaces adds its first residential apartment project in Mumbai \".",
+    "doc_id": "106571433",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'In&#1048991;ma&#1048991;on of Secondary Market Purchase of Equity Shares of Arvind SmartSpaces Limited ( theCompany ) by ASL ESOP Trust and Media Release.'.",
+    "doc_id": "106572755",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106582145",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106582183",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Ms Shalaka Samant as Other of the company w.e.f. May 18, 2026.",
+    "doc_id": "106628013",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Arvind SmartSpaces Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632241",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr Mahajan & Aibara Associates as Other of the company w.e.f. May 20, 2026. Re-appointment of Internal Auditor",
+    "doc_id": "106632313",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Audited Financial Results for Q4 FY26.\".",
+    "doc_id": "106632367",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106651357",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106651368",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"We are attaching herewith a copy of Media Release dated 15th June, 2026, being issued by the Company titled as Arvind SmartSpaces adds new horizontal development project in Metal, South Ahmedabad with a top-line potential of Rs. 180 crore.\".",
+    "doc_id": "106663908",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106669834",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683687",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106683690",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106683722",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Arvind SmartSpaces Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730841",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 07, 2026.",
+    "doc_id": "106730847",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Unaudited Financial Results for Q1 FY27\".",
+    "doc_id": "106730859",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Intimation of physical letters sent to shareholders",
+    "doc_id": "106748523",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Appointment of Statutory Auditors in the Material Subsidiaries.",
+    "doc_id": "106751192",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"We are attaching herewith a copy of Media Release dated 22nd September, 2026, being issued by the Company titled as Arvind Sylva The Green Reserve sets a new benchmark for premium residential launch in Bengaluru .\".",
+    "doc_id": "106788323",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Arvind SmartSpaces adds a new residential high-rise project in Bengaluru with a top-line potential of Rs. 470 Cr - the project is spread across 2.5 acre and has a saleable area of 3.6 lakh sq. ft.\".",
+    "doc_id": "106796885",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Retirement — retirement",
+    "doc_id": "106802862",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Arvind SmartSpaces Limited has submitted to the Exchange, the financial results for the period ended Sep 30, 2026.",
+    "doc_id": "106847549",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106847562",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Arvind SmartSpaces Limited has informed the Exchange regarding Media Release &#8208; Unaudited Financial Results for Q2 & H1 FY27.\".",
+    "doc_id": "106847590",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106847622",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release (Revised) — a revised press release dated November 06, 2026, titled \"We are submitting updated media release.\".",
+    "doc_id": "106849246",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation — Resignation of Mr Vishal Balesh as Other of the company w.e.f. November 13, 2026.",
+    "doc_id": "106859148",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106859175",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'We are submitting herewith the Corporate Presentation for the month of November, 2026.'.",
+    "doc_id": "106863962",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Acquisition — We hereby inform you that the Company has completed today i.e. 20th November, 2026, the acquisition of 1,500 equity shares of face value &#8377;10/- each of Arvind Global Capability Center Private Limited ( GCC ) constituting 15% of its paid-up equity share capital.",
+    "doc_id": "106867311",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Arvind SmartSpaces is the real-estate development arm of the Lalbhai Group. It sells mainly residential property to mid-income and premium homebuyers: developed plots, villas and, increasingly, apartments. It is active in three regions: Gujarat (Ahmedabad and Vadodara), Bengaluru and the Mumbai Metropolitan Region (MMR). Its ongoing and planned portfolio is 92% residential and 8% commercial/industrial by value. Of the residential portfolio, 64% is horizontal (plots and villas) and 36% is vertical (apartments). Bookings in H1 FY27 were ₹1,338 crore, split Gujarat 49% and Bengaluru 51%; collections were 65% Gujarat. Revenue is recognised only when a project is completed, so reported sales of ₹796 crore over the last four quarters lag bookings, against unrecognised revenue of ₹4,550 crore at September 2026.",
+  "new": [
+   {
+    "name": "Entry into Mumbai (MMR) apartments and society redevelopment",
+    "kind": "geography",
+    "what": "Through FY26 and FY27 the company has assembled a Mumbai pipeline. It includes a premium society-redevelopment project in Santacruz (about ₹300 crore), its largest-ever high-rise in Goregaon (about ₹2,400 crore, a joint venture with Oxford Sigma at a 43.5% profit share), a plotted project in Pen-Khopoli (about ₹1,520 crore) and Harikripa (about ₹312 crore). None of these has launched yet. Management targets two Mumbai launches in H2 FY27, aimed at the premium segment of ₹2.5 crore to ₹5 crore homes. The company had one small completed Maharashtra project (Elan, ₹81 crore), but apartments and redevelopment in Mumbai are new to it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "March 2026 (Santacruz redevelopment) and April 2026 (Goregaon); Pen-Khopoli was in the pipeline earlier",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "two projects in Mumbai in the second half; premium category homes between INR2.5 crores to about INR5 crores in ticket size; Khopoli first phase somewhere between INR500 crores to INR600 crores",
+     "market": "the three markets together: anywhere between INR3 lakh crores to INR4 lakh crores in terms of annual residential absorption"
+    },
+    "numbers_note": "Maharashtra yet-to-be-launched estimated booking value is ₹4,265 crore, with estimated operating cash flow of ₹939 crore (P1, Sept 2026). These are booking values, not revenue. Revenue is recognised on completion; Goregaon is expected to take about 4 years once construction starts.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Mumbai pipeline of ₹4,265 crore is more than five times trailing sales of ₹796 crore. However, revenue is recognised only on completion: Goregaon takes about 4 years and plotted projects 2-3 years. So within three years mainly the Khopoli plotted first phase of ₹500-600 crore could reach reported sales.",
+    "earnings_effect": "Management says the Mumbai joint-development and redevelopment structures generate lower operating cash flow than outright projects. It also says JD projects sit at the lower end of its 22-25% EBITDA margin guidance, while premium pricing may earn some brand premium.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We entered the Mumbai residential apartment market through a premium redevelopment project in Santacruz"
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of the split, we are looking at getting two projects in Mumbai in the second half."
+     },
+     {
+      "doc": "T3",
+      "quote": "So hence, the OCF numbers are actually lower than the outright project."
+     }
+    ],
+    "watch": "No Mumbai project has launched yet. Approvals may push launches into Q4 or later, and the brand is untested against large incumbent developers in Mumbai."
+   },
+   {
+    "name": "Shift to premium high-rise (vertical) projects, led by Bengaluru",
+    "kind": "product",
+    "what": "The company has historically been mainly a plotted/horizontal developer. It is now building a vertical apartment business: Skycrest (launched Q4 FY26), Sylva on Sarjapur Road (its largest vertical launch, August 2026) and Iconia in Vastrapur, Ahmedabad (Q2 FY27). It plans to move the portfolio from 65:35 horizontal to 65% vertical over four years. Bengaluru now contributes half of bookings.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Skycrest launched in Q4 FY26; Sylva in August 2026; Iconia at the end of Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 507,
+     "capex_cr": null,
+     "target": "we will eventually want to reverse it over the next 4 years to have 65% towards vertical",
+     "market": null
+    },
+    "numbers_note": "order_value_cr holds Sylva's Q2 FY27 bookings of ₹507 crore (P1), not an order. Estimated total booking values are Sylva ₹861 crore, Skycrest ₹495 crore and Iconia ₹394 crore, with completion dates of 2029-2030. Sylva sits in HDFC Platform 2, where the Arvind investment is 33.33%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Sylva and Skycrest alone carry ₹1,356 crore of estimated booking value due for completion in 2029. That exceeds trailing sales of ₹796 crore. Management intends vertical projects to become the majority of the portfolio.",
+    "earnings_effect": "Management says outright projects sit at the higher end of its 22-25% EBITDA margin range. It also says Bengaluru price increases have lifted margins on some projects. Vertical projects carry longer construction and recognition cycles than plots.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within just 30 days of its launch, Arvind Sylva recorded bookings exceeding INR500 crores, representing approximately 60% of the project inventory by value."
+     },
+     {
+      "doc": "T1",
+      "quote": "while today, our portfolio is 65-35 horizontal, we will eventually want to reverse it over the next 4 years to have 65% towards vertical over the next 4 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Bengaluru is contributing 50% of our sales for H1."
+     }
+    ],
+    "watch": "Revenue on these projects lands only on completion around 2029. Execution on high-rise is still being built up, and cost inflation could squeeze margins."
+   },
+   {
+    "name": "Vadodara market entry (Arvind Greenfields)",
+    "kind": "geography",
+    "what": "The company entered Vadodara as an 'Ahmedabad plus one' market with a 98-acre joint-development plotted project (68.12% revenue share). It launched in Q4 FY26 and sold ₹178 crore, about 42% of the launched inventory. A further phase is planned.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Project signed around November 2025; launched in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Estimated total booking value is ₹422 crore for the current phase (₹203 crore booked so far) plus ₹276 crore for a future phase (P1). Completion is estimated in 2029.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹698 crore of total booking value spread over several years, with completion in 2029. This is set against a sales base of ₹796 crore that management expects to grow.",
+    "earnings_effect": "This is a joint-development structure, which management places at the lower end of its 22-25% EBITDA margin range.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Very recently we have entered into the Vadodara residential market, our 23rd project in Gujarat."
+     },
+     {
+      "doc": "T3",
+      "quote": "Similarly, in Vadodara, we launched Arvind Greenfields on Ajwa road and achieved bookings of 323 units, amounting to INR178 crores, representing nearly 42% of the launched inventory."
+     }
+    ],
+    "watch": "Sales after the launch (sustenance sales) in a new city have not been demonstrated yet."
+   },
+   {
+    "name": "Industrial park (Arvind Smartpark, Ahmedabad)",
+    "kind": "business_line",
+    "what": "This is a commercial/industrial plotted development under a joint-development agreement (70.5% revenue share). It was approved and launched in phases from Q4 FY26. Management expected slower absorption than in residential.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First phase approved and launched around Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Industrial will be between Rs. 600-650 crores of inventory. That is what we are getting approval for in the first phase.",
+     "market": null
+    },
+    "numbers_note": "Estimated booking value is ₹634 crore for the current phase plus ₹716 crore for a future phase. Only ₹40 crore has been booked so far (P1), at an average of ₹559 per sq ft. Completion is estimated in 2030.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Only ₹40 crore has been booked against ₹634 crore of inventory, with completion in 2030. Recognised revenue within three years is likely small against ₹796 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we are also at an advanced stage of approvals for our industrial project which is coming up in Ahmedabad"
+     },
+     {
+      "doc": "T4",
+      "quote": "So, with our absorption ratio on residential and industrial expected to be slightly slow because of the longer lead time of conversion in that particular asset."
+     }
+    ],
+    "watch": "Bookings have been slow, and the latest two calls do not mention the project."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 4550,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "UNRECOGNIZED REVENUE – As on 30 Sept 2026"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-06",
+    "kind": "joint_venture",
+    "with": "Oxford Sigma Group (Oxford Navrang Realtors Pvt. Ltd.)",
+    "what": "A 49% stake was acquired through subsidiary Arvind Skyline, with a profit-sharing joint venture for the MHADA redevelopment in Goregaon.",
+    "opens": "Its largest high-rise project and entry into Mumbai redevelopment (top-line potential of about ₹2,400 crore, 43.5% profit share).",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So our joint venture is with them. So there is a profit sharing agreement that we have with the Oxford Sigma Group."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "HDFC Capital Advisors",
+    "what": "A new platform extending the existing ₹600 crore HDFC platform, of which ₹350 crore has been used.",
+    "opens": "Additional on-call growth capital for any product type.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "And the idea of this new platform is an extension of that."
+   },
+   {
+    "date": "2026-09-28",
+    "kind": "partnership",
+    "with": "Landowner (not named)",
+    "what": "Joint development agreement for a high-rise project on Sarjapur Road, Bengaluru.",
+    "opens": "About ₹470 crore of top-line potential on 3.6 lakh sq ft.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "the Company entered into a joint development agreement for a residential high-rise project in Sarjapur Road, Bengaluru, with an estimated revenue potential of approximately Rs. 470 Cr"
+   },
+   {
+    "date": "2026-11-20",
+    "kind": "acquisition",
+    "with": "Arvind Global Capability Center Private Limited (related party)",
+    "what": "Acquired a 15% equity stake in a newly incorporated group company with nil turnover.",
+    "opens": "Not stated.",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Arvind Global Capability Center Private Limited ( GCC ) constituting 15% of its paid-up equity share capital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher construction costs from West Asia tensions, crude oil and currency moves. The company says its contingency budgets absorb about a 4% cost rise.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Geopolitical uncertainties, particularly the developments in West Asia, volatility in crude oil prices, currency fluctuations and inflationary pressures have created challenges for the broader economy and increased cost pressures across the construction value chain."
+   },
+   {
+    "condition": "House price appreciation is moderating after several strong years.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I don't think we will now see the kind of price increases that we may have seen in the last 3, 4 years."
+   },
+   {
+    "condition": "Customers, landowners and capital providers are consolidating towards organised, branded developers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The industry is also witnessing a shift towards organized developers with customers, landowners and capital providers increasingly favoring players with strong governance, execution and financial discipline"
+   },
+   {
+    "condition": "Homebuyers increasingly prefer quality, design and amenity-led homes, which favours the premium vertical shift.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Homebuyers are increasingly prioritizing quality, design, location, amenities, wellness and the overall living experience."
+   },
+   {
+    "condition": "Bengaluru regulatory restructuring slowed approvals in the short term.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "there were some changes in the Bangalore regulatory environment, and the processes are getting streamlined from a long-term basis with multiple municipal corporations and authorities getting created."
+   }
+  ],
+  "summary": "The company's core business, residential development in Gujarat and Bengaluru, is growing fast. Management raised FY27 booking guidance to ₹2,600-2,700 crore, 70-75% growth, after a record ₹906 crore quarter. What is genuinely new is entry into the Mumbai apartment and redevelopment market, where ₹4,265 crore of booking value is yet to launch and two launches are targeted for H2 FY27. The other new element is a deliberate shift to premium high-rise projects, led by Bengaluru's Sylva (over ₹500 crore sold in 30 days); Bengaluru now provides half of bookings. Smaller additions are Vadodara (about ₹700 crore of booking value) and a slow-selling Ahmedabad industrial park. Because revenue is recognised only on project completion, most of these new projects reach reported sales only around FY29-FY30. By then the vertical and Mumbai pipelines are each large relative to today's ₹796 crore of sales. Management guides to 22-25% EBITDA margins on new sales, below recent reported margins; it says joint-development and redevelopment deals earn less than outright ones. What remains unproven is the Mumbai launches and brand acceptance there, high-rise execution at scale, and margins under construction-cost inflation.",
+  "nothing_new_because": null
+ }
+}

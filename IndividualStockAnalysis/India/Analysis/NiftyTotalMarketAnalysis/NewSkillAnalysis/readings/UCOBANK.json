@@ -1,0 +1,905 @@
+{
+ "symbol": "UCOBANK",
+ "stamp": "f57fbfdadb62b12563f0ee25ad90bad3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:37",
+ "usage": {
+  "input": 110216,
+  "output": 11184,
+  "seconds": 89
+ },
+ "cost_usd": 0.664544,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 27590.0,
+   "sales_prev_ttm_cr": 25938.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7286.0,
+   "sales_growth_latest_quarter": 0.11457855285299057,
+   "opm_pct": 2.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 288
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106820286",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106716886",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106607500",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509535",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839086",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Interest Rate Updates'.",
+    "doc_id": "106465314",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Resignation — Resignation of Ms Rachna Khare as Non- Executive Independent Director of the company w.e.f. December 25, 2025.",
+    "doc_id": "106478499",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Provisional Business Figures of the Bank as on 31.12.2025'.",
+    "doc_id": "106486064",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — 'Interest Rate Updates w.e.f. 11.01.2026'.",
+    "doc_id": "106493969",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — UCO Bank has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499904",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Press Release on Unaudited Financial Results for the Quarter and Nine Month Ended 31st December 2025 '.",
+    "doc_id": "106499930",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Presentation on Financial Results for the Quarter and Nine Month Ended 31st December 2025 '.",
+    "doc_id": "106499943",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Updates — 'Notice of Strike by UFBU'.",
+    "doc_id": "106507493",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514713",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514714",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Election of One Shareholder Director : Convening of Extraordinary General Meeting and Notice for Specified/cut-off date for election '.",
+    "doc_id": "106524854",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Update on Benchmark Rates of the Bank",
+    "doc_id": "106528507",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Notice of Strike by AIBEA, BEFI and AIBOA'.",
+    "doc_id": "106529553",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106541390",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Extraordinary General Meeting : Update on Election of One Shareholder Director '.",
+    "doc_id": "106552308",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Mr.Rajesh Kumar Ailawadi as Shareholder Director of the company w.e.f. March 08, 2026.",
+    "doc_id": "106552789",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Interest Rate Updates'.",
+    "doc_id": "106553983",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Changes in the Senior Management of the Bank'.",
+    "doc_id": "106577272",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Provisional Business Figures of the Bank as on 31.03.2026'.",
+    "doc_id": "106579952",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Disclosure under SEBI SAST Regulations'.",
+    "doc_id": "106580107",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Update on Benchmark Rates of the Bank'.",
+    "doc_id": "106586388",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr Ravi Kumar Agrawal as Part time Non Official Director of the Bank w.e.f. April 11, 2026.",
+    "doc_id": "106587111",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr. Anjan Talukdar as Part Time Non-Official Director of the Bank w.e.f. April 11, 2026.",
+    "doc_id": "106587112",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Appointment — Appointment of Mr. Rajeev Gupta as CRO of the Bank w.e.f. April 14, 2026.",
+    "doc_id": "106588785",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Cessation — Cessation of Mr. Shashi Kant Kumar as CRO of the Bank w.e.f. April 14, 2026.",
+    "doc_id": "106588786",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr Neeraj Daporkar as CCO of the Bank w.e.f. April 24, 2026.",
+    "doc_id": "106600075",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Cessation — Cessation of Mr Ravi Shankar Narayan as CCO of the Bank w.e.f. April 24, 2026.",
+    "doc_id": "106600076",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — UCO Bank has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600523",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026 for equity and bond raising during the FY 2026-27",
+    "doc_id": "106600525",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Presentation on Financial Results for the quarter and year ended 31.03.2026'.",
+    "doc_id": "106600532",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Press Release on Financial Results for the Quarter and Year Ended 31st March 2026'.",
+    "doc_id": "106600534",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106609656",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Update on Benchmark Rates of the Bank w.e.f. 10.05.2026'.",
+    "doc_id": "106613281",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Cessation — Cessation of Mr Subhash Shankar Malik as Independent Director of the Bank w.e.f. May 08, 2026.",
+    "doc_id": "106614103",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr.Hari Har Mishra as Non- Executive Director(GOI Nominee Director) on the Board of the UCO Bank w.e.f. May 13, 2026 in place of Shri Sudhir Shyam",
+    "doc_id": "106622015",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'BRSR for the FY 2025-26'.",
+    "doc_id": "106634747",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Mr.Ashwani Kumar as Managing Director & CEO of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650642",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Interest Rate Updates'.",
+    "doc_id": "106659851",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Appointment — Assignment of Additional Charge of the post of Managing Director & Chief Executive Officer to Shri Rajendra Kumar Saboo.",
+    "doc_id": "106668350",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Provisional Business Figures of the Bank as on 30.06.2026'.",
+    "doc_id": "106684878",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — UCO Bank has submitted to the Exchange, the unaudited (reviewed) financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106706599",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \" Unaudited (Reviewed) Financial Results for the quarter ended 30th June, 2026 \".",
+    "doc_id": "106706630",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Presentation on Unaudited (Reviewed) Financial Results for the quarter ended 30th June, 2026 '.",
+    "doc_id": "106706637",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Revision in Benchmark Rates'.",
+    "doc_id": "106730569",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Manohar Lal Paliwal as Part- time Non-Official Director of the Bank w.e.f. August 12, 2026.",
+    "doc_id": "106743069",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026",
+    "doc_id": "106754451",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Extension of Additional Charge of the post of Managing Director & Chief Executive Officer of UCO Bank",
+    "doc_id": "106756396",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Interest Rate Updates' effective from 07-Sept-2026",
+    "doc_id": "106772696",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Notice of Strike by UFBU'.",
+    "doc_id": "106777514",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Extension of Tenure of Shri Vijaykumar Nivrutti Kamble, Executive Director",
+    "doc_id": "106789815",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Provisional Business Figures - 30.09.2026'.",
+    "doc_id": "106805367",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Interest Rate Updates'.",
+    "doc_id": "106810673",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — UCO Bank has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818467",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Presentation on Unaudited (Reviewed) Financial Results for the quarter and half year ended 30th September, 2026 '.",
+    "doc_id": "106818534",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Press Release on Unaudited (Reviewed) Financial Results for the quarter and half year ended 30th September, 2026'.",
+    "doc_id": "106818563",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106827014",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Updates on Non Deal Roadshow",
+    "doc_id": "106842996",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Interest Rate updates w.e.f. 07.11.2026'.",
+    "doc_id": "106851328",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Updates — 'Update on Non Deal Roadshow-Outcome'.",
+    "doc_id": "106854170",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Establishment of Medium Term Note(MTN) Programme USD 1.00 Billion'.",
+    "doc_id": "106864246",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Share Transfer Agent (RTA) KFin Technologies Limited'.",
+    "doc_id": "106870230",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Notice of Strike by AIBEA, BEFI and AIBOA'.",
+    "doc_id": "106876478",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Interest Rate Updates'.",
+    "doc_id": "106879190",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Extension of Additional Charge for the Post of Managing Director & Chief Executive Officer of UCO Bank to Shri Rajendra Kumar Saboo'.",
+    "doc_id": "106883918",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "UCO Bank is a Kolkata-headquartered, 90.95% government-owned public sector bank. It takes deposits and lends to retail, agriculture, MSME and corporate customers through 3,439 domestic branches and overseas branches in Hong Kong, Singapore and GIFT City. At September 2026 its domestic loan book of ₹2,56,698 crore was split into corporate and others (34.3%), retail (29.9%), MSME (19.8%) and agriculture (16.0%). Interest income was ₹7,286 crore in the September 2026 quarter and fee-based income ₹558 crore. Operating profit was ₹1,872 crore and net profit ₹786 crore.",
+  "new": [
+   {
+    "name": "Digital lending and deposit business (Project Parivartan)",
+    "kind": "platform",
+    "what": "Project Parivartan is the bank's digital transformation project. It runs straight-through digital journeys for loans and deposits, and its Phase 2 is turning the call centre into a profit centre. The digital business balance sheet grew from about ₹25,000 crore in March 2026 to about ₹35,000 crore in June and more than ₹48,000 crore in September 2026. About 70% of fixed deposits are now opened digitally. It is a new channel for existing products rather than a new business, but it is growing very fast.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Project Parivartan was launched on 6 January 2025, per the Q4 FY26 call; Phase 2 was launched in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 313,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 313% figure is the year-on-year growth in total digital business (assets plus liabilities) shown on the November 2026 presentation. The digital balance sheet of ₹48,000+ crore is a balance-sheet figure, not revenue. Digital assets on that slide total about ₹25,900 crore (retail ₹20,830 crore, agri ₹1,190 crore, MSME ₹3,880 crore), against global advances of ₹2,87,690 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Digitally sourced loans of about ₹25,900 crore are roughly 9% of global advances of ₹2,87,690 crore today. The interest they earn is not stated separately, so their share of the ₹27,590 crore of interest income is inferred only from the share of the loan book.",
+    "earnings_effect": "Management says digital journeys add to margins by reducing cost, but gives no profit figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "our digital business balance sheet has grown to Rs.48,000 plus crore as on 30th September, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "I can share, that we have around 35,000 crores of digital business balance sheet as on 30th June."
+     },
+     {
+      "doc": "T2",
+      "quote": "say 70% of fixed deposits are being made through the digital channel only."
+     }
+    ],
+    "watch": "The digital book is a channel for the same products, so its separate profitability and credit quality are not disclosed."
+   },
+   {
+    "name": "Vehicle loans",
+    "kind": "product",
+    "what": "Vehicle lending is an existing retail product that is now one of the fastest-growing parts of the loan book. It reached ₹9,737 crore at September 2026, up 61.91% year on year, and is 12.7% of retail advances. More than half of car loans are processed through a digital straight-through journey.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth rates of 40-73% were reported across FY26 and FY27 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 61.91,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 30% growth in Vehicle Loan can be maintained, even if with a higher base",
+     "market": null
+    },
+    "numbers_note": "₹97.37 bn converts to ₹9,737 crore. This is the outstanding loan book, equal to about 3.4% of global advances, not revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The book is about 3.4% of global advances today. At the roughly 30% growth management expects, against bank-wide credit growth guidance of 12-14%, it would stay in the low single digits as a share of the loan book and of interest income.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And then our Vehicle Loan growth is 65% year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "I expect that around 30% growth in Vehicle Loan can be maintained, even if with a higher base"
+     }
+    ],
+    "watch": "The high growth comes partly off a low base, and credit quality through a full cycle is unproven; vehicle gross NPA was 0.63%."
+   },
+   {
+    "name": "Gold loans",
+    "kind": "product",
+    "what": "Gold loans are held in both the agriculture and retail books and are driving growth in the retail 'others' portfolio. That portfolio grew 44.5% year on year to ₹19,960 crore. The total gold loan book was about ₹18,000 crore in April 2026, up from about ₹15,000 crore in January 2026.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "This is an existing product; its growth was highlighted through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The book of about ₹18,000 crore (₹5,400 crore retail and ₹12,200 crore agri) is as of April 2026. It is an outstanding loan book, not revenue. Yield is stated at around or slightly below 9%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹18,000 crore was about 7% of March 2026 advances of ₹2,62,752 crore. At a yield of about 9% it would earn roughly in line with that share of interest income.",
+    "earnings_effect": "Yield is stated at around 9%, slightly below 9%. No profit effect is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, put together, I think Rs.18,000 crores is our total gold loan portfolio as on date."
+     },
+     {
+      "doc": "T2",
+      "quote": "particularly in Gold Loan also, we are seeing good growth and that will also continue in Gold Loan."
+     }
+    ],
+    "watch": "Gold-price swings affect loan-to-value cover, and the latest total book size has not been restated since April 2026."
+   },
+   {
+    "name": "GIFT City IFSC Banking Unit",
+    "kind": "geography",
+    "what": "The bank opened an IFSC Banking Unit in GIFT City in the September 2026 quarter, adding to its Hong Kong and Singapore branches. Management cites the taxation and other benefits of GIFT City and says the unit is doing good business. It also says overseas growth will come from all three centres. Overseas advances stood at ₹30,992 crore, up 15.2% year on year, but no GIFT City figure is given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The unit opened in the July-September 2026 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No GIFT City business figure is stated. Total overseas advances of ₹30,992 crore are about 10.8% of global advances, and GIFT City is only a part of that.",
+    "earnings_effect": "Management cites taxation benefits but states no margin effect.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I already told you that we have opened a GIFT City branch in the last quarter, which has been doing good business as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "We all know the taxation benefit and other benefits in the GIFT City as well."
+     }
+    ],
+    "watch": "Management has said overseas lending at profitable pricing is a challenge, so scale and margins at the new unit are unproven."
+   },
+   {
+    "name": "USD 1 billion Medium Term Note programme",
+    "kind": "capacity",
+    "what": "On 17 November 2026 the bank established a USD 1.00 billion Medium Term Note programme listed at the GIFT City exchanges. This followed non-deal roadshows in Dubai and Singapore. It gives the bank a new source of foreign-currency funding for its overseas and GIFT City lending. The FY27 capital plan also allows bond raising of up to INR 50 billion and equity of up to INR 27 billion.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The programme was established on 17 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "USD 1.00 billion is about ₹8,500 crore at an assumed 85 per US$; the documents give no exchange rate. This is the programme limit; no issuance under it is reported.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a funding programme, not a revenue line. No issuance or deployment is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F060",
+      "quote": "UCO Bank has, today, established its USD 1.00 Billion Medium Term Note (MTN) Programme."
+     }
+    ],
+    "watch": "Issuance depends on market conditions and the bank's ability to price the notes; no drawdown has been reported."
+   },
+   {
+    "name": "CBDC (Digital Rupee) marketplace and offline IVR",
+    "kind": "product",
+    "what": "The bank launched a UCO Digital Rupee marketplace, where payments such as ticket bookings and gift cards can be made from the CBDC wallet. It also launched an IVR service that lets customers use CBDC offline. These build on the CBDC wallet introduced earlier.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the September 2026 quarter; the CBDC wallet was implemented in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No usage, volume or fee figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One is the UCO Digital Rupee marketplace, where the CBDC can be utilised through the CBDC wallet."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also launched our CBDC IVR services, whereby customers can utilise the CBDC offline also."
+     }
+    ],
+    "watch": "Customer adoption of CBDC and any revenue from it are unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 10000,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "we already have around 10,000 crore of sanction pipeline in corporate advances."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-15",
+    "kind": "mou",
+    "with": "Government of Bihar",
+    "what": "An MoU to handle salary accounts of state government employees.",
+    "opens": "Access to state government salary accounts, which supports low-cost CASA deposits.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have entered into an MOU with the Government of Bihar for their employees' salary accounts."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "Government of Rajasthan",
+    "what": "The bank has been empanelled for the state employees' salary account package.",
+    "opens": "Access to state government salary accounts.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have been empanelled by the state government of Rajasthan as well for the salary account package for their employees."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "Multi Commodity Exchange (MCX)",
+    "what": "Electronic fixed deposit receipts (eFDR) can now be made through MCX brokers, adding to the existing BSE and NSE arrangements.",
+    "opens": "A broker channel for raising term deposits.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Now we have added MCX also, the Multi Commodity Exchange, where brokers can make eFDR through our bank."
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "partnership",
+    "with": "Aditya Birla Money",
+    "what": "The UCO 3-in-1 product bundles a savings account, a demat account and a stock trading account.",
+    "opens": "Younger customers who invest in equities, and cross-sell fees.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "along with the trading account, stock trading account, with collaboration with our channel partner, Aditya Birla Money."
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "technology_tie_up",
+    "with": "Reserve Bank of India – Unified Lending Interface",
+    "what": "Integration with ULI for backend validation in the straight-through home loan and Ashray loan journeys.",
+    "opens": "Faster digital loan processing.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have integrated with the ULI of RBI, that is Unified Lending Interface for STP Home Loan Journey and STP Ashray Loan Journey."
+   },
+   {
+    "date": "2026-01-20",
+    "kind": "partnership",
+    "with": "Ministry of Finance – central government salary package",
+    "what": "The bank participates in the comprehensive salary package for central government employees.",
+    "opens": "Central government employee salary accounts and CASA deposits.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Recently, the Ministry of Finance has announced a comprehensive salary package for the central government employees where our bank is also participating"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI raised the repo rate by 0.25%. About 66% of the bank's advances are linked to the repo rate and reprice immediately, while deposit rates lag. Management expects higher NII and NIM to be sustained above its 2.8-2.9% guidance.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we have around 66% of our advances portfolio linked with the repo rate, the external benchmark lending rate."
+   },
+   {
+    "condition": "Bond yields have hardened, pressuring treasury profits. Treasury income fell to ₹29 crore in Q2 FY27 from ₹104 crore a year earlier. Management says the FVTPL book is small.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But as of now the yields are hardened, so in a hardening yield scenario, we all know that the treasury profitability is under pressure."
+   },
+   {
+    "condition": "Expected-credit-loss provisioning starts on 1 April 2027. The bank estimates a requirement of about ₹3,200 crore and already holds about ₹2,500 crore of buffers, and expects to keep providing in coming quarters.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, against the requirement, assessed around 3,200 plus, we have already a provision of 2,500, out of which 530 crore is the provisioning kept for the COVID, so that we are continuing."
+   },
+   {
+    "condition": "Credit demand is strong across the economy. The bank's advances grew 24.7% against guidance of 12-14%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the scenario is good and credit growth is happening in the economy as well."
+   },
+   {
+    "condition": "The mandatory move to the new tax regime forced a remeasurement of deferred tax assets, causing a one-time charge in Q1 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Rs. 1,237 crores one-time DTA charge has been provided in the profit & loss account."
+   }
+  ],
+  "summary": "UCO Bank is a mid-sized government-owned lender, and most of what is changing is faster growth of existing businesses rather than anything new to the company. Advances grew 24.7% against guidance of 12-14%, led by retail, agriculture and MSME lending. The clearest new element is the digital channel under Project Parivartan: its balance sheet passed ₹48,000 crore by September 2026, up from about ₹25,000 crore in March, and digitally sourced loans of about ₹25,900 crore are roughly 9% of the loan book. Vehicle loans (₹9,737 crore, +61.9%) and gold loans (about ₹18,000 crore) are existing products growing quickly, but each remains a single-digit share of the ₹2,87,690 crore loan book. Genuinely new steps are small or not yet earning: the GIFT City unit opened in Q2 FY27, the USD 1 billion MTN programme was set up in November 2026, CBDC services were launched, and salary-account tie-ups were signed with Bihar and Rajasthan. On earnings, the repo hike helps NII because 66% of loans are repo-linked. Against that, hardening yields pressure treasury income and about ₹700 crore of ECL provisioning remains before April 2027. Separate revenue and profit for any of these new or fast-growing lines are not disclosed, so their contribution to earnings is unproven.",
+  "nothing_new_because": null
+ }
+}

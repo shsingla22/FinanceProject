@@ -1,0 +1,787 @@
+{
+ "symbol": "KSHINTL",
+ "stamp": "96bd83a05dadf44507db7e05d5a1e12e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:03",
+ "usage": {
+  "input": 128277,
+  "output": 14780,
+  "seconds": 117
+ },
+ "cost_usd": 0.808708,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4320.0,
+   "sales_prev_ttm_cr": 2295.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1320.0,
+   "sales_growth_latest_quarter": 0.853932584269663,
+   "opm_pct": 7.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 703
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853507",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744750",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106649299",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531129",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106491638",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845656",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735588",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Outcome of Board Meeting — KSH International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106487715",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"KSH International Limited Announces Q2 and H1 FY2026 Results\".",
+    "doc_id": "106487754",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — change in designation of Mr. Rohit Kushal Hegde, Joint Managing Director of the Company.",
+    "doc_id": "106487981",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — authorization to Key Managerial Personnel and Senior Management Personnel for determination of materiality of events.",
+    "doc_id": "106488005",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — KSH International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525366",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Press Release: Company Delivers Strong Operating Performance, Volume Growth Accelerates as Sales from New Supa Facility Commence, and Capacity Increases to 43,445 MTs\".",
+    "doc_id": "106525434",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Resignation — Resignation of Mr. Sandesh Bhagwat as Chief Executive Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106525448",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"CARE Ratings Upgrades KSH International Credit Rating to A from A- and Maintains Stable Outlook\".",
+    "doc_id": "106543189",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — appointment of Mr. Hukumchand Lakhotiya as the Chief Executive Officer of the Company w.e.f. April 02, 2026.",
+    "doc_id": "106575609",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"KSH International Ltd. Appoints Hukumchand Lakhotiya as Chief Executive Officer\".",
+    "doc_id": "106575617",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr. Sarthak Arun Malvadkar as Company Secretary & Compliance Officer of the Company w.e.f. March 31, 2026.",
+    "doc_id": "106575621",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — appointment of Mr. Nakul Shivaji Patil as the Company Secretary & Compliance Officer of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106575625",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Intimation of commissioning of Roof Top Solar Power Plant'.",
+    "doc_id": "106628340",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — KSH International Limited has submitted to the Exchange, the Audited financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106639510",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"KSH International Limited Announces Q4 and FY2026 Results.\".",
+    "doc_id": "106639572",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Commencement of commercial production/operations — Commencement of production at New Upcast Facility situated at Village Biradwadi, Chakan, Tal. Khed, Dist. Pune",
+    "doc_id": "106723805",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — KSHINTL: KSH International Limited has submitted to the Exchange, Outcome of Board Meeting including the Unaudited Financial Results for the quarter ended June 30, 2026, and other matters as stated in the Outcome.",
+    "doc_id": "106735541",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"KSH International Limited Announces Q1 FY2027 Results\".",
+    "doc_id": "106735572",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — KSH International Limited has informed the Exchange, regarding renewal of factory license for Unit 3 of the Company situated at P 5, Multimodal and Industrial Park, Phase II, Khalumbre, Near Courtyard Marriott Hotel, Khalumbre, Khed, Pune, Maharashtra, 410501.",
+    "doc_id": "106766139",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Intimation Under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Receipt of request for re-classification from the 'Promoter Group' category to 'Public' Category.",
+    "doc_id": "106766396",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026, where the Board has approved request for re-classification of KSH Distriparks Private Limited from the Promoter Group category to Public category.",
+    "doc_id": "106770949",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Intimation of submission of application with BSE Limited seeking no objection for re-classification from the Promoter Group category to Public category'.",
+    "doc_id": "106775311",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'submission of application with National Stock Exchange of India Limited seeking no objection for re-classification from the Promoter Group category to Public category'.",
+    "doc_id": "106776421",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receipt of Consent to Operate (CTO) for Supa Facility.",
+    "doc_id": "106777787",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026.",
+    "doc_id": "106805085",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805107",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation — Resignation of Mr Ajay Shriram Patil as Non- Executive Independent Director of the company w.e.f. close of business hours on October 01, 2026.",
+    "doc_id": "106805136",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805205",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805237",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Receipt of Manufacturer approval from Power Grid Corporation of India Limited'.",
+    "doc_id": "106824694",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — KSH International Limited has submitted to the Exchange, Outcome of the Board Meeting.",
+    "doc_id": "106845508",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"KSH International Limited Announces Q2/H1 FY2027 Results\".",
+    "doc_id": "106845579",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106845612",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — securing order for supply of specialized magnet winding wires.",
+    "doc_id": "106877763",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KSH International makes magnet winding wires, the copper (and some aluminium) conductors used in the coils of transformers, motors, generators and compressors. It sells to more than 120 equipment makers in India and abroad, and copper is passed through to customers at cost. Specialized wires, led by continuously transposed conductors (CTC) for power transformers, made up about 75% of revenue in FY26 (₹2,187 crore). Standard round enamelled wires for motors, AC compressors and EVs made up about 25% (₹717 crore). Exports, all to transformer makers, were almost 32% of revenue in Q2 FY27, and sales over the last four quarters were ₹4,320 crore.",
+  "new": [
+   {
+    "name": "New export customers and geographies (Europe, Americas)",
+    "kind": "geography",
+    "what": "Once its new capacity was available, the company spent about six months on technical qualifications and test shipments with new overseas transformer makers. In Q2 FY27 export volumes began to rise from existing and new customers, and countries were added in Europe and the Americas. Export revenue grew 108% year on year, and exports rose to almost 32% of revenue in Q2 from 26% in Q1.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "New global clients were being onboarded from Q4 FY26, and volumes picked up in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 32,
+     "growth_pct": 108,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "bring it back to the historical 40% of the overall revenue (over the next 1 or 2 years)",
+     "market": null
+    },
+    "numbers_note": "The share and growth figures are for total exports in Q2 FY27. The documents do not separate out the revenue from new customers.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports were already almost 32% of revenue in Q2 FY27, and management targets a return to about 40% within one to two years.",
+    "earnings_effect": "Margin-accretive. Management says exports earn about 3% to 5% more than domestic sales, and a weaker rupee adds to this.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Export revenue in Q2 grew 108% year-over-year and 44% higher than last quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "Speaking of new customers, with our capacity available now, we are working with a number of new global transformer clients predominantly across the Americas and Europe as seen by our export growth performance in Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "as we have maintained exports is normally about 3%-4% higher in terms of value addition as opposed to local, so that was it."
+     }
+    ],
+    "watch": "Initial quantities with new customers are modest trial volumes, Middle East shipments face longer transit times and higher freight, and the currency benefit can reverse."
+   },
+   {
+    "name": "Supa plant Phase 1 and 2 capacity (doubling of capacity)",
+    "kind": "capacity",
+    "what": "The new Supa plant started production in October 2025. With Phase 2 largely complete (96%, about six months ahead of schedule), total capacity rose from 29,045 MT in FY25 to 57,845 MT by September 2026, and Supa has a consent to operate for 28,800 MTPA. In October 2026 Power Grid approved Supa to supply CTC and paper-insulated conductors for transformers and reactors up to 765 kV. This capacity is what is driving the company's 26% volume growth.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Phase 1 was completed at the end of September 2025, and Phase 2 was 96% complete by September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we believe that 26% volume growth for this year continues to be sustainable",
+     "market": null
+    },
+    "numbers_note": "The CFO put the Phase 2 project cost at around ₹150 to ₹160 crore, partly funded by the IPO. Revenue from Supa alone is not disclosed.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Supa's approved capacity of 28,800 MTPA is about half of the total 57,845 MT. Management expects 85% utilization within about two to three years of a plant starting.",
+    "earnings_effect": "New capacity brought upfront fixed costs, depreciation and some interest in FY26 and FY27. Management expects operating leverage gradually after Q4 FY27, and a rising share of standard wire will dilute EBITDA per ton.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Period end capacity stood at 57,845 metric tons and is now available for H2 of FY '27."
+     },
+     {
+      "doc": "F024",
+      "quote": "the total approved capacity to manufacture Specialised and Standard Magnet Winding Wires will be 28,800 MTPA for Supa Facilty."
+     },
+     {
+      "doc": "F030",
+      "quote": "This Manufacturer approval from PGCIL permits Company’s Supa Facility to manufacture and supply CTC, PICC and BPICC for Transformers/ Reactors up to 765 kV class for POWERGRID projects in India."
+     }
+    ],
+    "watch": "Overall utilization was 76% of available capacity in Q2, and filling the enlarged base depends on transformer makers continuing to expand."
+   },
+   {
+    "name": "Supa Phase 3 specialized-wire expansion",
+    "kind": "capacity",
+    "what": "On 4 November 2026 the board approved capex of up to ₹185 crore for Phase 3 at Supa. It adds specialized-wire capacity for transformers, railways, renewables and EVs, and takes total capacity to about 72,200 MT by Q1 FY29. The spend includes buying 10 more acres, which the company says could support roughly 20,000 tons of further capacity. Management says specialized-wire utilization has already passed 80%, the level at which it starts adding capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 4 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 185,
+     "target": "85% optimum capacity utilization on the 72,200 capacity installed between FY '30 and FY '31",
+     "market": "Management expects India CTC demand of about 120,000 to 130,000 tons by FY30, excluding exports."
+    },
+    "numbers_note": "Capex of up to ₹1,850 million equals ₹185 crore. Most of it falls in FY28, with a smaller part in H2 FY27, funded by internal accruals and long-term debt.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The roughly 14,355 MT addition is about 25% more than today's 57,845 MT and about 20% of the 72,200 MT total. It is due by Q1 FY29, and management expects 85% utilization only around FY30 to FY31.",
+    "earnings_effect": "Management expects it to be accretive to profitability, asset turns and ROCE at optimum utilization, with leverage rising slightly in the interim. Long-term EBITDA per ton is guided at about ₹85,000 after Phase 3.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "considered and approved capital expenditure of up to Rs 1,850 million for new Phase-3 expansion of Specialized Magnet Winging Wires at Company’s Supa Facility, which would ultimately increase Company’s total capacity to approximately 72,200 MTs by Q1 FY2028-29."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, here I would say, between FY '30 and FY '31, somewhere in between, we would be at an 85% optimum capacity utilization on the 72,200 capacity installed."
+     }
+    ],
+    "watch": "Most of the spend is still ahead, and the payoff depends on sustained transformer demand into FY30 to FY31."
+   },
+   {
+    "name": "HVDC transformer wires, domestic and first export trial",
+    "kind": "product",
+    "what": "The company says it is the only Indian supplier approved for HVDC transformer wires, its highest value-added product. From Q3 FY26 it began supplying against cumulative orders for 37 HVDC transformers in India, including an initial BHEL order for 11. In 2026 it received a trial order for 2 HVDC transformers overseas from one of the four global HVDC makers, for delivery within FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Domestic HVDC supplies began in Q3 FY26, and the overseas trial order came in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rupee values are given. Orders are stated only as numbers of transformers (37 domestic cumulative, and 2 overseas as a trial).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management describes current HVDC contribution as very small and negligible and gives no figures to size future HVDC sales.",
+    "earnings_effect": "Higher margin. Management calls it the highest value-addition product, and it lifts EBITDA per ton when its share rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last quarter, we received a trial order to supply specialized wires for 2 HVDC transformers overseas, which demonstrates that our HVDC opportunity is not just confined to India alone."
+     },
+     {
+      "doc": "T4",
+      "quote": "During the third quarter, we commenced supplying specialized winding wires towards cumulative orders of 37 HVDC transformers received to date."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, in the grand scheme of things, for us, it's quite, it's very small and negligible."
+     }
+    ],
+    "watch": "The export trial must still pass qualification, and HVDC tendering is lumpy."
+   },
+   {
+    "name": "Long-term multi-year supply agreements with global OEMs (Hitachi Energy, Virginia Transformer)",
+    "kind": "customer_class",
+    "what": "The company is moving from yearly value-addition contracts to multi-year agreements. It signed a five-year framework agreement with Hitachi Energy to supply its Indian and some global plants, and a three-year contract with Virginia Transformer Corporation (USA) in December 2026. Volumes and prices under the Hitachi framework are not yet fixed, and similar talks are under way with other customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The Hitachi framework was signed in Q1 FY27, and the VTC contract on 3 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe in the next 2 quarters, we would be able to give you an answer on this long-term agreement part of it",
+     "market": null
+    },
+    "numbers_note": "No contract values or volumes are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither agreement states a value or volume, so its weight in sales cannot be judged from the documents.",
+    "earnings_effect": "Management expects margins similar to the company average, with pricing terms for the Hitachi agreement still being worked out.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are very pleased to announce that we have entered into a five-year supply framework agreement with Hitachi Energy Global to supply winding wires to their Indian plants as well as their some of their global plants."
+     },
+     {
+      "doc": "F034",
+      "quote": "the Company has entered into a three-year long-term contract with Virginia Transformer Corporation, USA, to supply specialized magnet winding wires, executed on December 03, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "So your Hitachi, we have a 5-year framework agreement. We are still putting. In terms of volumes and everything, we are still to get that in place."
+     }
+    ],
+    "watch": "The frameworks have no fixed quantities or prices yet, so their revenue impact is unproven."
+   },
+   {
+    "name": "EV traction-motor wires including licensed PEEK-insulated wire",
+    "kind": "technology",
+    "what": "The company has taken a licence for HPW's patented PEEK-insulated wire technology to make in India the wire used in 800-volt EV traction motors. PEEK is not currently made in India, and trials and samples are being done with customers. It already supplies some two-wheeler EV volumes. Management says meaningful automotive volumes will come only after FY29.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Licence disclosed around the January 2026 results, and samples and trials are under way in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "somewhere between 5-10% of that capacity would be for the automotive sector",
+     "market": null
+    },
+    "numbers_note": "The 5% to 10% figure refers to the share of the 59,000 MT capacity set aside for automotive overall, not PEEK alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Automotive is to take 5% to 10% of about 59,000 MT of capacity. However, management says PEEK will make a meaningful difference only after FY29, so the three-year contribution is likely at the low end.",
+    "earnings_effect": "Higher margin. Management says EBITDA per ton on PEEK would be similar to CTC or slightly higher, and two-wheeler and compressor wires are low-margin, high-volume.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Our, I mean, why we have gone with HPW is that HPW is one of the two manufacturers with patented technology for PEEK wires."
+     },
+     {
+      "doc": "T1",
+      "quote": "for it to make a meaningful difference, I would have to say it will be post FY '29."
+     },
+     {
+      "doc": "T3",
+      "quote": "I would say, I mean, terms of EBITDA per ton, it will be similar to CTC or slightly higher."
+     }
+    ],
+    "watch": "EV programme qualification is the company's longest development cycle, and the 800-volt market in India has yet to mature."
+   },
+   {
+    "name": "Standard round wires for compressors, motors and EVs",
+    "kind": "business_line",
+    "what": "The company entered standard round wires only in FY22, targeting AC compressors, motors, DG-set alternators and two-wheeler EVs. Most of the new standard-wire capacity at Supa has come online, and revenue grew 119% year on year in Q2 FY27. BIS rules are shifting supply from imports to Indian makers.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "FY22, with a capacity-driven ramp-up in FY27.",
+    "numbers": {
+     "revenue_cr": 716.8,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 24.7,
+     "growth_pct": 119,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "75-25 remains the same, specialized and standard",
+     "market": null
+    },
+    "numbers_note": "₹7,168 million in FY26 equals ₹716.8 crore (P1). The 119% growth figure is for Q2 FY27 year on year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Standard wires are about 25% of revenue, and management expects the 75:25 split with specialized wires to hold.",
+    "earnings_effect": "Lower margin. Management says specialized wires earn about three times the EBITDA per ton of standard wires, so growth here dilutes blended EBITDA per ton but not absolute EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Standard wire growth was 119% in Q2 compared to a year ago and outpaced specialized magnet winding wire growth, but important to note that the growth is of a much smaller base than specialized wires."
+     },
+     {
+      "doc": "T3",
+      "quote": "if you look at specialized, it's about 3x more than standard wires in terms of EBITDA per ton."
+     }
+    ],
+    "watch": "Seasonal AC demand and utilization of the new standard capacity are still a work in progress."
+   },
+   {
+    "name": "Upcast copper-rod recycling and rooftop solar (backward integration)",
+    "kind": "technology",
+    "what": "In August 2026 the company began producing copper rod from its own scrap at a new 5,000 MT upcast facility in Chakan. In May 2026 it commissioned a 3.2 MW rooftop solar plant at Supa. Both are for captive use, to cut costs and improve sustainability.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Solar was commissioned on 18 May 2026, and upcast production started on 4 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst described the upcast investment as around ₹6 to 7 crore, which management did not dispute. There are no external sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Both are for captive consumption and generate no third-party revenue.",
+    "earnings_effect": "Small cost benefit. Management says the upcast plant adds only a few rupees per ton to gross profit, though it was cited as a minor contributor to Q2 EBITDA per ton.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "effective August 04, 2026, the Company has commenced production of copper rods for captive consumption and warehouse at Company’s new in-house Upcast Facility, being Unit No. 5,"
+     },
+     {
+      "doc": "T2",
+      "quote": "we see maybe it, it can just add maybe close to a few rupees to the bottom line, to the gross profit, but not more than that."
+     }
+    ],
+    "watch": "The benefit is limited by its scale, which is under 10% of the company's overall capacity."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-03",
+    "what": "Three-year long-term contract to supply specialized magnet winding wires",
+    "customer": "Virginia Transformer Corporation, USA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "the Company has entered into a three-year long-term contract with Virginia Transformer Corporation, USA, to supply specialized magnet winding wires, executed on December 03, 2026."
+   },
+   {
+    "date": null,
+    "what": "Five-year supply framework agreement for winding wires for Indian and some global plants; volumes and prices not yet fixed",
+    "customer": "Hitachi Energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We are very pleased to announce that we have entered into a five-year supply framework agreement with Hitachi Energy Global to supply winding wires to their Indian plants as well as their some of their global plants."
+   },
+   {
+    "date": null,
+    "what": "Cumulative orders for specialized wires for 37 HVDC transformers in India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "During the third quarter, we commenced supplying specialized winding wires towards cumulative orders of 37 HVDC transformers received to date."
+   },
+   {
+    "date": null,
+    "what": "Initial HVDC order covering 11 transformers",
+    "customer": "BHEL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "So, this BHEL order is an initial order right now, which they have placed for 11 transformers where the specialized winding wire is going to be used."
+   },
+   {
+    "date": null,
+    "what": "Trial order for specialized wires for 2 HVDC transformers overseas, from one of the four global HVDC makers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Last quarter, we received a trial order to supply specialized wires for 2 HVDC transformers overseas, which demonstrates that our HVDC opportunity is not just confined to India alone."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "HPW",
+    "what": "Licence of HPW's patented PEEK-insulated wire technology to make the wire in India",
+    "opens": "PEEK wire for 800-volt EV traction motors, a product not currently available in India",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Our, I mean, why we have gone with HPW is that HPW is one of the two manufacturers with patented technology for PEEK wires."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hitachi Energy",
+    "what": "Five-year supply framework agreement",
+    "opens": "Multi-year visibility on supply to Hitachi's Indian and global plants",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are very pleased to announce that we have entered into a five-year supply framework agreement with Hitachi Energy Global to supply winding wires to their Indian plants as well as their some of their global plants."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "partnership",
+    "with": "Virginia Transformer Corporation",
+    "what": "Three-year long-term supply contract",
+    "opens": "Multi-year supply to a US-owned transformer maker with plants in the US and Mexico",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "the Company has entered into a three-year long-term contract with Virginia Transformer Corporation, USA, to supply specialized magnet winding wires, executed on December 03, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sustained global investment in power generation, transmission and transformer capacity, driven by grid build-out, renewables and electrification. Transformer makers have order books extending to 2032.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We see sustained growth and investments across power generation, transmission and related equipment driven by grid infrastructure development, renewable energy integration, electrification and growth, electricity requirements from industrial and digital infrastructure."
+   },
+   {
+    "condition": "BIS standards are shifting standard-wire supply from imports to Indian manufacturers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "now because of BIS, the standard wires are necessarily being -- the supply base is shifting to Indian companies."
+   },
+   {
+    "condition": "A persistently weaker rupee is lifting export value addition and making imported CTC dearer.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Fourth point being a persistently weaker rupee"
+   },
+   {
+    "condition": "Disruption in the Middle East (about 10% to 11% of revenue) has lengthened transit times and raised transport costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "because of the disturbance, the transit times have increased significantly as compared to earlier times."
+   },
+   {
+    "condition": "One or two Indian transformer makers are backward-integrating into CTC.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "if customers within India are also backward integration, we have heard of one or two players."
+   }
+  ],
+  "summary": "KSH is a long-established maker of transformer and motor winding wires. Most of what is new is an expansion of its core business rather than a new business. The biggest change is capacity: the Supa plant has taken capacity from 29,045 MT to 57,845 MT, with Phase 3 (₹185 crore) approved to reach 72,200 MT by Q1 FY29. Together with new export customers in Europe and the Americas, this lifted Q2 FY27 revenue 85% to ₹1,320 crore and exports to almost 32% of sales, against a 40% target. Higher-value HVDC wires (including a first overseas trial order) and multi-year agreements with Hitachi Energy and Virginia Transformer add visibility, but neither has disclosed values, and HVDC is still described as negligible. The genuinely new technology, licensed PEEK wire for 800-volt EV motors, is at the sample stage, and management does not expect it to matter before FY29. Earnings have outrun guidance: EBITDA per ton reached about ₹1,01,000 in Q2, and long-term guidance was raised from ₹65,000-70,000 (May 2026) to ₹75,000 (August) and then ₹85,000 (November). Management warns that per-ton profit will dilute as lower-margin standard wire grows. What remains unproven is filling the much larger capacity, converting framework agreements and trial orders into volumes, and holding export gains if the currency benefit reverses.",
+  "nothing_new_because": null
+ }
+}

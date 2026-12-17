@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## HYUNDAI — Hyundai Motor India Ltd.
 
@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer** | Unsoo Kim (moved to another role in the company or group; last day 2025-12-31) | Tarun Garg (internal; from 2026-01-01) | effective | 2025-10-15 |
+| **Managing Director & Chief Executive Officer (CEO)** | Unsoo Kim (moved to another role in the company or group; last day 2025-12-31) | Tarun Garg (internal; from 2026-01-01) | effective | 2025-10-15 |
 
-- **Why Unsoo Kim is leaving, in the filing's words:** “Resignation and returning to South Korea to a strategic role at Hyundai Motor Company” Stays on as: a strategic role at Hyundai Motor Company, South Korea.
-- In the documents: “Hyundai Motor India Limited (HMIL) today announced that Mr. Tarun Garg has officially assumed charge as the Managing Director & Chief Executive Officer (MD & CEO), effective January 01, 2026.” — [2025-12-31 Change in Management](https://nsearchives.nseindia.com/corporate/HMILNSE_31122025165928_Reg_30_Resignation_31122025.pdf) · [2025-10-15 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025000459_BMOutcome.pdf) · [2025-10-15 Change in Management](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025001149_BMOutcome.pdf) · +1 more
+- **Why Unsoo Kim is leaving, in the filing's words:** “Resignation and returning to South Korea to a strategic role at Hyundai Motor Company” Stays on as: strategic role at Hyundai Motor Company, South Korea.
+- In the documents: “Mr. Tarun Garg, presently serving as Whole-time Director of the Company will succeed Mr. Unsoo Kim as the Managing Director & Chief Executive Officer (CEO) of the Company with effect from January 01, 2026, subject to approval of the Shareholders and in the intervening period will be MD & CEO designate.” — [2025-12-31 Change in Management](https://nsearchives.nseindia.com/corporate/HMILNSE_31122025165928_Reg_30_Resignation_31122025.pdf) · [2025-10-15 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025000459_BMOutcome.pdf) · [2025-10-15 Change in Management](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025001149_BMOutcome.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-10-28 Press Release](https://nsearchives.nseindia.com/corporate/HMILNSE_28102026151721_PRESSRELEASE28102026.pdf) · [2026-01-01 Press Release](https://nsearchives.nseindia.com/corporate/HMILNSE_01012026093340_News_Release_Tarun_Garg_sd.pdf) · [2025-12-31 Change in Management](https://nsearchives.nseindia.com/corporate/HMILNSE_31122025165928_Reg_30_Resignation_31122025.pdf) · [2025-10-15 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025000459_BMOutcome.pdf) · [2025-10-15 Change in Management](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025001149_BMOutcome.pdf) · [2025-10-15 Press Release](https://nsearchives.nseindia.in/corporate/HMILNSE_15102025095730_PR1.pdf)
 
@@ -21,11 +21,12 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 69,829 | 69,193 | 70,763 |
 | Sales growth (%) | 15.8 | -0.9 | 2.3 |
-| Operating profit (₹ cr) | 9,079 | 8,915 | 8,598 |
-| Operating profit margin (%) | 13.0 | 12.9 | 12.2 |
+| Operating profit (₹ cr) | 9,079 | 8,915 | 8,561 |
+| Operating profit margin (%) | 13.0 | 12.9 | 12.1 |
 | PAT (₹ cr) | 6,060 | 5,640 | 5,432 |
 | PAT growth (%) | 28.7 | -6.9 | -3.7 |
 | PAT margin (%) | 8.7 | 8.2 | 7.7 |
+| EPS (₹) | — | 69.4 | 66.8 |
 | Cash from operations (₹ cr) | 9,252 | 4,345 | 7,321 |
 | Free cash flow (₹ cr) | 6,020 | -948 | 3,070 |
 | ROCE (%) | 54.0 | 38.0 | — |
@@ -36,11 +37,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HYUNDAI.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹2,411.90 on 2025-10-14 (the close before) → ₹2,104.20 on 2026-11-26: **-12.8%**; Nifty 500 +3.9% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Unsoo Kim** — Managing Director & Chief Executive Officer, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Unsoo Kim** — Managing Director & Chief Executive Officer (CEO), in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -56,13 +55,13 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Tarun Garg** — Managing Director & Chief Executive Officer. from: internal; experience: over 32 years of automotive industry experience; qualifications: Mechanical Engineer from Delhi Technological University (formerly Delhi College of Engineering); MBA from Indian Institute of Management (IIM) Lucknow.
+**Tarun Garg** — Managing Director & Chief Executive Officer (CEO). from: internal; experience: over 32 years; qualifications: Mechanical Engineer from the prestigious Delhi Technological University (Formerly Delhi College of Engineering); MBA from the Indian Institute of Management (IIM) Lucknow.
 
-The filing's own profile: “Prior to bringing his expertise to HMIL, Mr. Garg had an illustrious career with Maruti Suzuki India Limited. He began as a Management Trainee, mastering the areas of logistics and sales planning and progressively advanced through a series of key roles. His journey there included position as Regional Sales Manager, Commercial Business Head, National Sales and Network Head and ultimately, Executive Director of Marketing, Logistics, Parts and Accessories.”
+The filing's own profile: “Mr. Tarun Garg is a Mechanical Engineer from the prestigious Delhi Technological University (Formerly Delhi College of Engineering), one of the best technological universities in India. He also holds a MBA from one of India's most premier business schools - the Indian Institute of Management (IIM) Lucknow. Prior to bringing his expertise to HMIL, Mr. Garg had an illustrious career with Maruti Suzuki India Limited. He began as a Management Trainee, mastering the areas of logistics and sales planning and progressively advanced through a series of key roles. His journey there included position as Regional Sales Manager, Commercial Business Head, National Sales and Network Head and ultimately, Executive Director of Marketing, Logistics, Parts and Accessories.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Whole-time Director and Chief Operating Officer | Hyundai Motor India Limited (HYUNDAI) | 2023 | 2025 |
+| Whole-time Director & COO | Hyundai Motor India Limited (HYUNDAI) | 2023 | 2025 |
 | Head of Sales, Service and Marketing | Hyundai Motor India Limited (HYUNDAI) | 2019 | 2023 |
 | Executive Director of Marketing, Logistics, Parts and Accessories | Maruti Suzuki India Limited (MARUTI) | — | — |
 | National Sales and Network Head | Maruti Suzuki India Limited (MARUTI) | — | — |
@@ -72,13 +71,7 @@ The filing's own profile: “Prior to bringing his expertise to HMIL, Mr. Garg h
 
 ### 5. On the calls
 
-5 passage(s) from 2 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **Nishit Jalan:** Thank you. Good evening, everyone, and welcome you all to the Q2 and H1 FY'26 earnings conference call of Hyundai Motor India Limited. Fro m the management team, today we have with us, Mr. Unsoo Kim, Managing Director, Mr. Taru n Garg - Chief Operating Officer, Mr. Wangdo Hur - Chief Financial Officer, Mr. Gopala Kr ishnan C S - Chief Manufacturing Officer, Mr. Saravanan T - Function Head, Finance and Mr. K S Hariharan - Head of Investor Relations from Hyundai Motor India Limited. Before we start, I would like to inform you that th e call is being recorded, and the audio call and transcript will be available at the company's websi te. I would now like to invite Mr. K S Hariharan, Head of Investor Relations, to start the call. Over to you, Mr. Hari.
+4 passage(s) from 1 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### May 2026 — about the seat
 

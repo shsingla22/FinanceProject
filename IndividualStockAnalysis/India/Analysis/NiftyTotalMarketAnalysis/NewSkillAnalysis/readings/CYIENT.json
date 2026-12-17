@@ -1,0 +1,1368 @@
+{
+ "symbol": "CYIENT",
+ "stamp": "d8aad234cc8294c8c760b4534449e19f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:05",
+ "usage": {
+  "input": 141702,
+  "output": 17812,
+  "seconds": 140
+ },
+ "cost_usd": 0.923048,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8086.0,
+   "sales_prev_ttm_cr": 7328.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2235.0,
+   "sales_growth_latest_quarter": 0.25491297024143744,
+   "opm_pct": 14.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 553
+  },
+  "left_out": [
+   "2 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832176",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717479",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657380",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651638",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106604324",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106824929",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-25",
+    "title": "Investor presentation",
+    "doc_id": "106755576",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Allotment of Stock options'.",
+    "doc_id": "106435848",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "Press Release — a press release dated November 15, 2025, titled \"Cyient Foundation & SIDBI Swavalamban Foundation LaunchAI & Future Skills Center of Excellence in Nagaland\".",
+    "doc_id": "106446985",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Azimuth AI & Cyient Semiconductors Launch India s First-Generation IP Powered Silicon Chip\".",
+    "doc_id": "106447451",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Cyient and CNH Industrial Construction Equipment Expand Strategic Partnership to Advance Autonomous Solutions\".",
+    "doc_id": "106455806",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106457118",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106458331",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Cyient Semiconductors Qualifies for Key Bid in Semi-Conductor Laboratory Mohali Revamp\".",
+    "doc_id": "106461730",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \" Navitas, Cyient Semiconductors enter into a strategic partnership to accelerate GaN adoption in India s AI, Mobility, Industrial, and Energy Markets \".",
+    "doc_id": "106463086",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Cyient Launches Network Modernization Customer Experience Center in Lisbon\".",
+    "doc_id": "106464071",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Cyient Strengthens Middle East Operations; to Drive Intelligent Engineering for Energy, Utilities, Transportation & Connectivity Sectors\".",
+    "doc_id": "106466122",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Board meeting held on December 17, 2025.",
+    "doc_id": "106470681",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106470683",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Cyient Semiconductors Acquires Majority Stake in Kinetic Technologies to Drive Custom Power IC Leadership for Edge AI and High-Performance Compute Markets\".",
+    "doc_id": "106470696",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106492067",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Cyient s Founder Chairman Dr. B.V.R. Mohan Reddy Conferred the Living Legend Award by Geospatial World\".",
+    "doc_id": "106497088",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Cyient Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504876",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Resignation — Resignation of Ms Matangi Gowrishankar as Independent Director of the company w.e.f. January 22, 2026.",
+    "doc_id": "106504918",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Grant of Stock Options'.",
+    "doc_id": "106504924",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Cyient Declares Strong Q3 FY26; YoY PAT Up 40%\".",
+    "doc_id": "106504961",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'update'.",
+    "doc_id": "106516121",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106518394",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Cyient Strengthens Leadership Team with Key Appointments to Accelerate Technology-Driven Growth\".",
+    "doc_id": "106521618",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106542767",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Cyient Foundation Recognises Student Innovations at Pitch Fest 2026''",
+    "doc_id": "106543452",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 03, 2026.",
+    "doc_id": "106549129",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Appointment — Appointment of Mr Shrinivas Kulkarni as Chief Financial Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106549137",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Appointment — Appointment of Mr Prabhakar Atla as Chief Operating Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106549138",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Cyient names Prabhakar Atla as COO and Shrinivas Kulkarni as CFO to accelerate the next phase of organizational evolution .\".",
+    "doc_id": "106549168",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549607",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106549695",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Trading Window'.",
+    "doc_id": "106550759",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Cyient and Prospecta to Transform Asset-Intensive Industries through Unified Master Data Foundation\".",
+    "doc_id": "106553751",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106565919",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 31, 2026.",
+    "doc_id": "106576490",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — 'Change in Management-Update'",
+    "doc_id": "106576501",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Acquisition Update'.",
+    "doc_id": "106583098",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Acquisition Update \".",
+    "doc_id": "106583117",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Cyient Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598229",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598259",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Cyient Board Approves &#8377;720 Crore Share Buy-Back\".",
+    "doc_id": "106598288",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Buyback — Buyback",
+    "doc_id": "106598602",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Clarification regarding the outcome filed on 23 April 2026 -Proposal for buyback of equity shares",
+    "doc_id": "106605455",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106610803",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Cyient Semiconductors Launches India s First GaN Power IC Family Leveraging Navitas Technology\".",
+    "doc_id": "106616693",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622992",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106638457",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release\".",
+    "doc_id": "106638459",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Cyient Named Leader Across All Three Quadrants of ISG Provider Lens 2026 Digital Engineering Services Report for North America\".",
+    "doc_id": "106646943",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Allotment of Shares'.",
+    "doc_id": "106647945",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106648903",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 30, 2026.",
+    "doc_id": "106648912",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Press Release — a press release dated May 30, 2026, titled \"Cyient Enters Agreement to Acquire TAO Digital\".",
+    "doc_id": "106648971",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting",
+    "doc_id": "106659283",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106662230",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Press Release — a press release dated Jun 13, 2026, titled \"Press Release\".",
+    "doc_id": "106662723",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Submission pursuant to Regulation 5(v) of the Securities and Exchange Board of India (Buy-Back of Securities) Regulations, 2018, as amended (Buyback Regulations)",
+    "doc_id": "106663400",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Buyback — Letter of Offer for Buyback of equity shares",
+    "doc_id": "106668421",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Buyback — Addendum to the Letter of Offer - Buyback",
+    "doc_id": "106668970",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from July 15, 2026",
+    "doc_id": "106700726",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Cyient Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708248",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Appointment — Appointment of Mr. Muralidhar Yadama as Independent Director of the company w.e.f. July 23, 2026.",
+    "doc_id": "106708277",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Grant of Stock Options'.",
+    "doc_id": "106708350",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Cyient Delivers Resilient Q1 Performance, Led by Continued Growth in Transportation and Mobility \".",
+    "doc_id": "106708356",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Dissolution of Buyback Committee-2026'.",
+    "doc_id": "106708374",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106709972",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Cyient Elevates Andrew Smith as COO to Drive Global Delivery Excellence & Accelerate Growth\".",
+    "doc_id": "106710028",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106735610",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106752282",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — dissolution of Infotech HAL Limited, Joint Venture Company",
+    "doc_id": "106752723",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Cyient Unveils New Brand Positioning Nothing Less \".",
+    "doc_id": "106754262",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Receipt of approval from the Competition Commission of India",
+    "doc_id": "106757124",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106769950",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106770053",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106782403",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106787321",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106788356",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Cyient Establishes Intelligent Engineering Solutions toAccelerate Technology-led Growth; Launches CYiNGINE\".",
+    "doc_id": "106808062",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106808728",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106821392",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106821399",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Cyient Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824917",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Grant of Stock Options",
+    "doc_id": "106825012",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106825025",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press Release\".",
+    "doc_id": "106825071",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106825165",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release\".",
+    "doc_id": "106831842",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Change in Corporate Office Address of RTA",
+    "doc_id": "106842050",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Press Release\".",
+    "doc_id": "106855142",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106863136",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106865266",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106865635",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Cyient Semiconductors Secures Strategic Investment from GlobalFoundries\".",
+    "doc_id": "106865636",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Allotment of shares upon exercise of stock options'.",
+    "doc_id": "106874695",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106877300",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — 'Dissolution of step-down subsidiary.'",
+    "doc_id": "106879086",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Cyient Recognized by Frost & Sullivan for Global Innovation Leadership in Intelligent Lifecycle Engineering\".",
+    "doc_id": "106880292",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Cyient Semiconductors and CG Semi Take Made-in-India SiliconGlobal\".",
+    "doc_id": "106881343",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cyient is a Hyderabad-based engineering services group with three main businesses. The core is DET (Digital, Engineering & Technology), which sells engineering, data and lifecycle services to aerospace, rail, automotive, telecom, utilities, energy, mining and healthcare customers. DET earned $657.6 Mn of the group's $820.8 Mn revenue in FY26, about 80%, and $174.2 Mn of $233.9 Mn in Q2 FY27. Cyient DLM is a 52.1%-owned listed electronics manufacturing subsidiary, with $142.5 Mn in FY26 (about 17%). Cyient Semiconductors is a fabless chip business: it had $25.7 Mn in FY26 (about 3%) and $19.3 Mn in Q2 FY27 alone, about 8% of group revenue, after buying Kinetic Technologies.",
+  "new": [
+   {
+    "name": "Cyient Semiconductors (custom ASIC and power-chip products, including Kinetic)",
+    "kind": "business_line",
+    "what": "Cyient carved out a fabless semiconductor company that designs custom chips (ASICs) for customers and sells its own power-management chips (ASSPs). In April 2026 it bought 74% of Kinetic Technologies, which brought more than 250 products and 100 IPs. It has raised outside capital at about a $500-510 Mn valuation. Revenue has grown for six quarters in a row and is now a visible part of group sales.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Carved out about a year before May 2026; Kinetic consolidated from Q1 FY27 (closed April 8, 2026)",
+    "numbers": {
+     "revenue_cr": 184.7,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 8.3,
+     "growth_pct": 8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will get to a $100 million kind of a number for this year (April 2026); breakeven 'somewhere in FY2028' (October 2026)",
+     "market": "addressable market opportunity of approximately $8.5 billion (May 2026 call); Power IC Market $80B by 2035 (Investor Day)"
+    },
+    "numbers_note": "Revenue of ₹1,847 Mn is from the Q2 FY27 presentation (P1). The share figure is ₹1,847 Mn against group revenue of ₹22,350 Mn. The 8% growth is quarter-on-quarter; Q2 FY26 revenue was ₹542 Mn, which was before Kinetic. Kinetic contributed $11.8-11.9 Mn of the Q2 revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Q2 run-rate of about ₹185 cr a quarter is roughly ₹740 cr a year, about 9% of trailing sales of ₹8,086 cr. Management's earlier $100 Mn FY27 aim is about ₹956 cr at ₹95.57, roughly 12%. Further growth from high-voltage products in FY28 would keep it in the 10-25% band.",
+    "earnings_effect": "Loss-making and dilutive for now. Q2 FY27 EBIT was -16.2% and PAT after minority interest was a loss of ₹45 cr. Management says the loss is entirely product R&D and that the custom ASIC core is self-sustaining. Wafer-cost inflation will weigh on near-term margins. Breakeven is targeted in FY2028, possibly a quarter or two later than planned.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue for the quarter was $19.3 million, which was up 8% quarter-on-quarter. This is our sixth consecutive quarter of sequential growth, a record we are proud of, and one that reflects the breadth of our portfolio."
+     },
+     {
+      "doc": "T5",
+      "quote": "But we will get to a $100 million kind of a number for this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The breakeven timeline remains intact. We will breakeven somewhere in FY2028."
+     }
+    ],
+    "watch": "Management now expects growth to soften because of foundry capacity limits and memory shortages, and breakeven has already slipped from 'late FY27, early FY28' to FY2028."
+   },
+   {
+    "name": "High-voltage power chips for AI data centers",
+    "kind": "product",
+    "what": "Cyient Semiconductors is developing its own high-voltage power chips (ASSPs) for AI data-center power delivery, including work on 800-volt architectures through the Open Compute Project. It has filed patents and qualified its wafer process and probe test flows. It has not yet sampled to customers. Management calls this central to its long-term strategy and the reason the semiconductor business is loss-making.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Research phase completed and development in full swing by July 2026; first customer samples expected end-2026 or early 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should start to see substantial revenue from that chip during the course of FY2028",
+     "market": "The share of power for data centers is going up from 2% in 2025 to 8% in 2030 (May 2026 call)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue estimate, order value or capacity for these products. They say only that revenue should begin in FY28.",
+    "earnings_effect": "Investment phase. Management says product R&D accounts fully for the semiconductor EBIT loss, and the high-voltage work will consume cash for four to five quarters at least.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The high voltage chip will tape out as it is called, which is basically released for production early next year and we should start to see substantial revenue from that chip during the course of FY2028 and the breakeven will also be in FY2028, as I said earlier."
+     },
+     {
+      "doc": "P1",
+      "quote": "High-voltage power products for AI data centers are on track, and we expect these investments to start translating into revenue in the next fiscal year."
+     }
+    ],
+    "watch": "The chips have not yet taped out or reached customer samples, so timing and customer adoption are unproven."
+   },
+   {
+    "name": "GaN power IC family with Navitas",
+    "kind": "product",
+    "what": "In May 2026 Cyient Semiconductors launched seven 650V gallium-nitride (GaN) power ICs for the Indian market, using Navitas technology. This is its first commercial GaN product family. The current market is mostly chargers, and the company is hiring and choosing distribution partners in India.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "May 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, orders or target for the GaN products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "Seven new GaN power ICs with 650V rating introduced, targeting emerging applications across Edge AI Computing and E-Mobility"
+     },
+     {
+      "doc": "T4",
+      "quote": "We are working closely with Navitas to get GaN enabled in India, and the 7 products that we launched in India are primarily on the 650 volts of GaN."
+     }
+    ],
+    "watch": "These are resold or licensed technology products in a market currently dominated by chargers, so they may not become material."
+   },
+   {
+    "name": "TAO Digital acquisition (AI data and platform engineering)",
+    "kind": "acquisition",
+    "what": "Cyient bought 100% of TAO Digital, a US-based AI-native data and software platform engineering firm. The deal is valued at $218 Mn, with $130 Mn paid upfront and funded with about $120 Mn of 5-year debt. TAO closed in September 2026, with one month consolidated in Q2. It adds data-for-AI, platform engineering, cloud work and roughly 3,000 people, mainly in automotive, high-tech and healthtech. Cyient plans to cross-sell these services into its engineering clients.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement May 30, 2026; closed September 2026 (F073 dated Sep 4, 2026)",
+    "numbers": {
+     "revenue_cr": 92,
+     "revenue_period": "One month (September 2026) within Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "for the next 12 months I think they could be closer to $100 to $110 million, but this is just a very rough order of magnitude estimate",
+     "market": "a shift from a narrow view of a $100 billion TAM that is ER&D outsourcing to an estimated $2 trillion market (June 2026 call)"
+    },
+    "numbers_note": "₹92 cr is the gap between reported DET revenue of ₹1,664 cr and organic DET revenue of ₹1,572 cr in T1; in dollars it is $9.6 Mn, about 5.5% of DET revenue. The share of group sales is left null because only one month is included. The $218 Mn deal value is about ₹1,853 cr at 85 per US$, the default rate, since F073 and T3 give no rate.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A $100-110 Mn yearly run-rate at the Q2 average of ₹95.57/$ is about ₹956-1,051 cr, or 12-13% of trailing sales of ₹8,086 cr, before any cross-selling.",
+    "earnings_effect": "Management says TAO already adds to margins and PAT after deal costs, interest, earn-out changes and amortisation. Its EBIT margin is close to DET's, and its EBITDA margin is much higher. Group finance costs rose because of the acquisition debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "TAO Digital contributed $9.6 million or about roughly 5.5% of the overall revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "My sense is for the next 12 months I think they could be closer to $100 to $110 million, but this is just a very rough order of magnitude estimate at this point in time."
+     },
+     {
+      "doc": "T1",
+      "quote": "TAO Digital added to both margins and PAT in Q2 and that holds after all the M&A related costs, the borrowing costs, the fair value changes, and the earnout liabilities, amortization of acquired intangibles are all taken into account."
+     }
+    ],
+    "watch": "Only one month has been consolidated, the run-rate is a 'rough' estimate, about 20% of TAO is lower-value data digitisation, and cross-selling into Cyient's clients is still to be proven."
+   },
+   {
+    "name": "CYiNGINE platform and Intelligent Engineering Solutions unit (AI lifecycle and aftermarket services)",
+    "kind": "technology",
+    "what": "Cyient launched CYiNGINE, an agentic-AI lifecycle engineering platform, and in October 2026 set up a new business unit, Intelligent Engineering Solutions, to sell repeatable AI solutions. These include an Agentic AI MRO (maintenance, repair and overhaul) offering launched in Q2. The aim is to move from project work in design to recurring, outcome-based work across a product's whole life, especially aftermarket service. Technology order intake is still small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Platform rollout described in April 2026; MRO platform launched at Farnborough in July 2026; IES unit formed October 6, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 39.7,
+     "order_book_cr": null,
+     "order_value_cr": 98,
+     "capex_cr": null,
+     "target": "goal to get to about 70-30 mix, 70 being more sticky long-term annuity revenue (DET overall)",
+     "market": "$2.4 - 3.2T addressable value pool against $100 Bn visible ER&D TAM (Investor Day)"
+    },
+    "numbers_note": "₹98 cr is Q2 FY27 technology order intake of $10.3 Mn at ₹95.57/$. It covers all technology work, not CYiNGINE alone. Growth of 39.7% is year-on-year technology order intake.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the platform or the IES unit. Only technology order intake ($10.3 Mn a quarter) is stated, and it includes other technology work.",
+    "earnings_effect": "Management presents technology-investment payoff as one lever in raising DET EBIT margin from about 13.2% to about 15%. The investment spend is front-loaded.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "CYiNGINE our agentic AI enabled lifecycle engineering intelligence platform, brings together governed industrial data, deep engineering domain knowledge, and modern AI stack to help customers improve outcomes across engineering, service, and quality."
+     },
+     {
+      "doc": "T1",
+      "quote": "Technology order intake stood at $10.3 million, up 39.7% year-over-year"
+     }
+    ],
+    "watch": "Outcome-based AI engagements are early, and there is no revenue disclosure to show the platform is changing the business mix."
+   },
+   {
+    "name": "Consumer-products customer class via €50 Mn-a-year frame agreement",
+    "kind": "customer_class",
+    "what": "Cyient signed a multi-year frame agreement with a global consumer products company, with potential of up to €50 Mn a year. Management describes this as taking its process-industries capability beyond its traditional energy market. Because it carries no committed volumes, it is excluded from order intake until work orders (SOWs) are booked against it.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27 (announced October 22, 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It will take one or two years to ramp up to full expectation.",
+     "market": null
+    },
+    "numbers_note": "The €50 Mn figure is not converted because the documents give no euro rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If fully realised, €50 Mn a year would be a mid-single-digit share of ₹8,086 cr in sales. However, the documents give no euro rate and the analyst on the call noted that such frameworks often do not realise their full value.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we signed a multi-year frame agreement with a potential to execute up to €50 million annually as the upside potential for a global leader in consumer product groups."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will take one or two years to ramp up to full expectation."
+     }
+    ],
+    "watch": "There is no committed revenue, and frame agreements often fall short of their headline value."
+   },
+   {
+    "name": "Defense and unmanned aerial systems",
+    "kind": "business_line",
+    "what": "Management is investing in defense engineering to hedge a possible downturn in commercial aviation, and names defense as one of the group's three highest-growth opportunities. In October 2026 the board approved buying the remaining 49% of CSSPL, an unmanned aerial systems company that has had no turnover.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment commentary through 2026; CSSPL stake approval October 22, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "$320B Defense electronics (2035) (Investor Day, DLM section)"
+    },
+    "numbers_note": "CSSPL's turnover for the last three years is stated as nil.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No defense revenue, orders or targets are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also planning in terms of hedging against potential downturn in commercial by making strong investments in the defense space where the capabilities that we leverage are the same."
+     },
+     {
+      "doc": "F085",
+      "quote": "This is to inform that the Board has accorded approval for the acquisition of remaining 49% stake in Cyient Solutions and Systems Private Limited (CSSPL)"
+     }
+    ],
+    "watch": "There are no defense wins or revenue yet, and the drone business has never had sales."
+   },
+   {
+    "name": "Middle East, India and Japan regional push",
+    "kind": "geography",
+    "what": "Cyient set up dedicated Middle East operations and announced the acquisition of an Abu Dhabi-based technology consulting and digital services firm in December 2025. It has carved out India (including PSU customers), Japan and the Middle East as regional units with local sales and delivery.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Middle East operations announced December 11, 2025; regional units presented August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "NEAR TERM Mid double digit YoY growth. MEDIUM TERM 20%+ YoY Growth.",
+     "market": "Engineering-services outsourcing across our three regions ~$218B"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not clearly state current revenue for these regions as a separate figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Announces Strategic Acquisition of Abu Dhabi-based Technology Consulting and Digital Services Company"
+     },
+     {
+      "doc": "P2",
+      "quote": "Three regions carved out, because procurement, rules and relationships are all local."
+     }
+    ],
+    "watch": "West Asia conflict has already pushed out energy deals in the region."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-22",
+    "what": "Multi-year frame agreement with potential of up to €50 Mn a year in engineering services; excluded from order intake",
+    "customer": "A global leader in consumer product groups",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "we signed a multi-year frame agreement with a potential to execute up to €50 million annually as the upside potential for a global leader in consumer product groups."
+   },
+   {
+    "date": "2026-12-03",
+    "what": "Multi-year outcome-based managed services agreement for mobile network transformation; starts March 1, 2027; 5-year term plus 2-year extension",
+    "customer": "Major telecommunications services provider in Europe",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F094",
+    "quote": "This is a multiyear outcome-based managed services engagement with committed TCO savings and revenue projection while ensuring sustained service quality and performance"
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Large custom ASIC engagement; ASIC order intake up 50% quarter-on-quarter",
+    "customer": "A global semiconductor company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Order intake for the custom ASIC business grew 50% QoQ, and we secured a large engagement with a global semiconductor company."
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Fab modernization program at Mohali",
+    "customer": "Semiconductor Complex of India (SCL)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We won a deal from the Semiconductor Complex of India to upgrade their fab in Mohali and many other deals"
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Multi-year deal to digitalise a service parts catalog",
+    "customer": "A large energy OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "with one of the large energy OEMs, we won a multi-year large deal for digitalization of their service parts catalog."
+   },
+   {
+    "date": "2026-04-23",
+    "what": "Supplier consolidation engagement replacing incumbent vendors",
+    "customer": "A midsized global aerospace airframe manufacturer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We won a supplier consolidation engagement with a midsized global aerospace airframe manufacturer, replacing incumbent vendors and consolidating delivery with Cyient."
+   },
+   {
+    "date": "2026-04-23",
+    "what": "Multi-year framework agreement as one of three strategic suppliers for signaling and systems integration",
+    "customer": "A leading global rail OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We secured a multiyear framework agreement with leading global rail OEM on signaling and systems"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-09-30 (DLM order book stated only as a record, with no figure)",
+   "doc": "T1",
+   "quote": "The order book surpassed the record level achieved in the previous quarter and is highest it has ever been."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-04",
+    "kind": "acquisition",
+    "with": "TAO Digital Solutions Inc.",
+    "what": "100% acquisition; $218 Mn valuation including earn-out, $130 Mn upfront",
+    "opens": "AI data engineering, platform software and cloud capability, plus clients in automotive, high-tech and healthtech",
+    "value_cr": 1853,
+    "doc": "F073",
+    "quote": "Cyient Limited has successfully completed the acquisition of 100% stake (on fully diluted basis) in Tao Digital Solutions Inc."
+   },
+   {
+    "date": "2026-04-08",
+    "kind": "acquisition",
+    "with": "Kinetic Technologies",
+    "what": "74% stake bought for $85 Mn by Cyient Semiconductors Singapore, funded with debt",
+    "opens": "Low-voltage power-management chip products, about 250 products and 100+ IPs",
+    "value_cr": 722.5,
+    "doc": "F036",
+    "quote": "has successfully completed the acquisition of a majority stake of 74% (on Fully diluted basis) for a consideration of USD 85Mn in Kinetic Technologies."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "partnership",
+    "with": "GlobalFoundries",
+    "what": "$10 Mn strategic equity investment (CCPS) in Cyient Semiconductors at a $510 Mn post-money valuation",
+    "opens": "Expanded custom ASIC capability and long-term wafer supply assurance",
+    "value_cr": 85,
+    "doc": "F092",
+    "quote": "announced that it has approved a USD 10 million strategic equity investment by GlobalFoundries (GF)"
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "partnership",
+    "with": "EAAA India Alternatives (Edelweiss)",
+    "what": "₹300 cr financing of Cyient Semiconductors: ₹200 cr NCDs and ₹100 cr convertible equity",
+    "opens": "Separate capital structure to fund semiconductor R&D",
+    "value_cr": 300,
+    "doc": "F047",
+    "quote": "The transaction includes an equity investment of approximately USD 10 Mn (INR 100 Crores) at a post-money equity valuation of USD ~500 Mn (INR 4600 Crores), alongside structured debt capital"
+   },
+   {
+    "date": "2026-05-11",
+    "kind": "technology_tie_up",
+    "with": "Navitas Semiconductor",
+    "what": "GaN technology used for Cyient's first GaN power IC family",
+    "opens": "Gallium-nitride power products for India",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "developed using Navitas Semiconductor’s (Nasdaq: NVTS) industry leading GaN technology."
+   },
+   {
+    "date": "2026-11-11",
+    "kind": "partnership",
+    "with": "3-GIS",
+    "what": "Cyient to offer 3-GIS network management software with its services",
+    "opens": "Software-plus-services offering to telecom and utility operators",
+    "value_cr": null,
+    "doc": "F088",
+    "quote": "Cyient will offer 3-GIS solutions alongside its engineering, implementation, migration, and managed services across North America, EMEA, and Asia-Pacific."
+   },
+   {
+    "date": "2026-10-22",
+    "kind": "acquisition",
+    "with": "Blue Bird Aero Systems (49% of CSSPL)",
+    "what": "Buying the remaining 49% of the unmanned aerial systems JV",
+    "opens": "Full ownership of a drone business, which has no turnover yet",
+    "value_cr": null,
+    "doc": "F085",
+    "quote": "This is to inform that the Board has accorded approval for the acquisition of remaining 49% stake in Cyient Solutions and Systems Private Limited (CSSPL)"
+   },
+   {
+    "date": "2025-12-11",
+    "kind": "acquisition",
+    "with": "Abu Dhabi-based technology consulting and digital services company",
+    "what": "Acquisition announced alongside dedicated Middle East operations",
+    "opens": "Local presence in the Middle East energy, utilities, transportation and connectivity markets",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Announces Strategic Acquisition of Abu Dhabi-based Technology Consulting and Digital Services Company"
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "partnership",
+    "with": "Prospecta",
+    "what": "Partnership on master data",
+    "opens": "A data foundation offering for asset-intensive industries",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "Cyient and Prospecta to Transform Asset-Intensive Industries through Unified Master Data Foundation"
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "partnership",
+    "with": "CG Semi",
+    "what": "Semiconductor collaboration announced by press release",
+    "opens": "Not stated beyond the title",
+    "value_cr": null,
+    "doc": "F097",
+    "quote": "Cyient Semiconductors and CG Semi Take Made-in-India Silicon Global"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI-driven chip demand with tight foundry capacity, raising wafer prices",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Foundries are running at full utilization and capacity is constrained across the ecosystem, which is leading to higher wafer prices and longer planning cycles."
+   },
+   {
+    "condition": "Memory shortage weakening consumer and edge-AI end demand for the semiconductor business",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The shortage and rising cost of memory is also affecting end demand in consumer and edge AI applications, which are our focus areas."
+   },
+   {
+    "condition": "Aircraft volume growth driving aerospace aftermarket and lifecycle work",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "given the volume increase of number of aircrafts driven by sheer growth in consumer traffic, we are seeing that demand reflecting in our numbers."
+   },
+   {
+    "condition": "West Asia war and high oil prices threatening commercial aviation and delaying energy projects",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "yes, potentially there is a headwind with what is going on with oil prices and potentially a negative turn for commercial aviation in the future"
+   },
+   {
+    "condition": "Fiber rollouts, AI data-center build-out and grid modernisation sustaining network and utility engineering demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "continued fiber rollouts and the global build-out of AI data centers are sustaining well in demand, while rising power needs and grid modernization are driving investment in network design, asset data, and spatial intelligence."
+   }
+  ],
+  "summary": "Cyient's main new businesses are a fabless semiconductor arm and the TAO Digital acquisition, both moving it beyond its traditional engineering services. The semiconductor business, built with the April 2026 Kinetic purchase, earned about ₹185 cr in Q2 FY27, about 8% of group revenue. Management earlier aimed for about $100 Mn this year, which would be roughly 12% of sales. TAO Digital closed in September and, on the CFO's rough $100-110 Mn run-rate, would add about 12-13% of sales at an EBIT margin similar to the core business and higher at the EBITDA level. Smaller new threads are the CYiNGINE AI lifecycle platform and its new business unit, a €50 Mn-a-year frame agreement that opens consumer-products customers, defense and drone ambitions, GaN power chips, and a Middle East, India and Japan regional push; none yet has a stated revenue figure. The semiconductor business is loss-making (EBIT -16% in Q2), with breakeven pushed into FY2028. It depends on high-voltage AI data-center chips that have not yet taped out, and it faces wafer and memory shortages. The acquisitions also moved DET from net cash to slight net debt. TAO's growth, the cross-selling thesis and the frame agreement's ramp-up are all still unproven.",
+  "nothing_new_because": null
+ }
+}

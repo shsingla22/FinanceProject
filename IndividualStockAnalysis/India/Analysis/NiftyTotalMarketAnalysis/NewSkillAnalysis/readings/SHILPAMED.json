@@ -1,0 +1,1135 @@
+{
+ "symbol": "SHILPAMED",
+ "stamp": "16375251e0d9d9c8975bdc5a87ca1b34",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:09",
+ "usage": {
+  "input": 134975,
+  "output": 21751,
+  "seconds": 165
+ },
+ "cost_usd": 0.97492,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1842.0,
+   "sales_prev_ttm_cr": 1341.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 529.0,
+   "sales_growth_latest_quarter": 0.4297297297297298,
+   "opm_pct": 27.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 376
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854763",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734539",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641086",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527854",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449918",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846812",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726178",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Shilpa Pharma Lifesciences Limited, a material subsidiary of Shilpa Medicare Limited, has been awarded the prestigious Gold Medal by EcoVadis, for Excellence in Sustainability",
+    "doc_id": "106434211",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Shilpa Medicare Announces Positive Phase 3 Results for OERIS A Novel Once&#8208;Weekly Ondansetron Extended&#8208;Release Injection for Chemotherapy&#8208;Induced Nausea and Vomiting (CINV)",
+    "doc_id": "106434500",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Postal ballot Results - Newspaper advertisment",
+    "doc_id": "106436758",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441574",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Shilpa Medicare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441606",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Shilpa announces the launch of NODUCATM for the first time in India to treat metabolic dysfunction associated fatty liver disease (MAFLD)",
+    "doc_id": "106447117",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — USFDA Inspection of Shilpa Medicare Ltd. Unit IV, Jadcherla, Telangana",
+    "doc_id": "106452487",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463137",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Shilpa Medicare Receives Initial Authorization for Rotigotine Transdermal Patch from Europe",
+    "doc_id": "106466890",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Ex-parte ad-interim injunction order regarding pharmaceutical drug product",
+    "doc_id": "106482448",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Sale purchase agreement toward sell of Koanna Healthcare Canada Inc (Wholly owned subsidiary)",
+    "doc_id": "106498005",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Assignment of ESG Rating by SES ESG Research Pvt Ltd",
+    "doc_id": "106498895",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Shilpa Medicare and mAbTree Biologics receive FDA Orphan Drug Designation, Advancing Treatment for Rare Blood Cancers\".",
+    "doc_id": "106509490",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523484",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Shilpa Medicare Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523494",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Integrated financials for third quarter and nine months ended 31 December 2025",
+    "doc_id": "106523509",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Investor Presentation of the Company for the quarter ended 31 December 2025",
+    "doc_id": "106523526",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Shilpa announces the filing of ROTIGOTINE Transdermal System, USP, its FIRST TRANSDERMAL PATCH ANDA to the USFDA",
+    "doc_id": "106524297",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Shilpa Medicare Limited ('SML') has entered into a binding agreement with NXITherapeutics AG based out of Basel, Switzerland for development, supply of a New Chemical Entity (NCE).",
+    "doc_id": "106533319",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — General Updates regarding Revised attachment to Annexure I., on Execution of Agreement with NXI Therapeutics AG",
+    "doc_id": "106535625",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Press Release\".",
+    "doc_id": "106543187",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Amalgamation/Merger — NCLT order on merger of Shilpa Therapeutics Private Limited a wholly owned subsidiary with Shilpa Media Limited",
+    "doc_id": "106550697",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Amalgamation/Merger — certified true copy of NCLT order",
+    "doc_id": "106559372",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'initial disclosure of the Company identified as a Large Corporate '.",
+    "doc_id": "106585383",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Retirement — Retirement of Dr. Jayant Karajgi, Chief Operating Officer (COO) Formulations of the Company (SMP)",
+    "doc_id": "106597247",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — Appointment of Dr. Vellaian Karuppiah as Chief Operating Officer (COO) Formulations (Senior Managerial Personnel)",
+    "doc_id": "106597668",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Shilpa Medicare Limited has submitted to the Exchange, Outcome of Board meeting held today, i.e., on 22 May 2026",
+    "doc_id": "106635897",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — USFDA Inspection at Unit VI, Dabaspet, Bengaluru",
+    "doc_id": "106649264",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Shilpa Biocare Pvt Ltd, a Wholly owned Subsidiary of Shilpa Medicare and Gate2Brain Sign Strategic Equity Partnership to Advance First-in-Class Brain Cancer Therapy\".",
+    "doc_id": "106653147",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release, titled \"Press release on announcement of commissioning of a state-of-art Antibody Drug Conjugate (ADC) GMP Manufacturing Facility by Shilpa Biologicals Private Ltd, a material subsidiary of Shilpa Medicare Ltd.\".",
+    "doc_id": "106671806",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106672949",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Shilpa Biologicals Pvt Ltd, a wholly owned subsidiary of Shilpa Medicare enters into a Co-development and supply agreement with Orion Corporation ( Orion ), Finland\".",
+    "doc_id": "106680686",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Machine Readable copy of Financial Results '.",
+    "doc_id": "106685775",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Management — the resignation of Dr. Sridevi Khambhampaty, as Chief Executive Officer (CEO) of Shilpa Biologicals Private Limited, a material subsidiary of Shilpa Medicare Limited.",
+    "doc_id": "106698859",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Mr Dr. Uday N. Harle as Chief Executive Officer (CEO) of Shilpa Biologicals Private Limited, a Wholly Owned Subsidiary of Shilpa Medicare Limited w.e.f. August 03, 2026. (Senior Managerial Personnel).",
+    "doc_id": "106721423",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Shilpa Medicare Limited has submitted to the Exchange, the Unaudited standalone and consolidated financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726125",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Dividend Updates.",
+    "doc_id": "106746908",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Response on the news item captioned Shilpa Medicare recalls over 27k vials of chemotherapy drug in US published in the online edition of The Economic Times on August 17, 2026 Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106748356",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants.",
+    "doc_id": "106749700",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106777638",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Shilpa Medicare's Novel Complex Injectable OERIS (Ondansetron Extended-Release Injection, 100 mg/mL) receives final approval from Subject Expert Committee (SEC) for grant of marketing authorization.\".",
+    "doc_id": "106778769",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — USFDA Inspection of Shilpa Medicare Limited, Unit VII, Analytical Services Division, Hyderabad.",
+    "doc_id": "106784870",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Assignment of ESG Rating by CRISIL ESG Ratings.",
+    "doc_id": "106789207",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — \"Europe GMP Approval of Shilpa Medicare Ltd. Unit 4, Jadcherla, Telangana.\"",
+    "doc_id": "106813474",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Shilpa Medicare Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846773",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — update on Corporate Insolvency Resolution Process of FTF Pharma Private Limited, a Wholly Owned Subsidiary of Shilpa Medicare Limited",
+    "doc_id": "106847540",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Receipt of Establishment Inspection Report (EIR) from USFDA for Unit VII of Shilpa Medicare Limited,Analytical Services Division, Hyderabad.",
+    "doc_id": "106871497",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — change in the Corporate Office address of the Registrar and Transfer Agent of the Company.",
+    "doc_id": "106875374",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Shilpa Biologicals Pvt Ltd, Licenses Its First ADC Biosimilar to Cristália in Brazil, Latin America s Largest Pharma Market\".",
+    "doc_id": "106876518",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106882448",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011.'",
+    "doc_id": "106882485",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Shilpa Pharma Lifesciences Signs Strategic MOU with Fujifilm and ITOCHU to Explore Supply of Semiconductor Materials.\".",
+    "doc_id": "106884529",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shilpa Medicare makes active pharmaceutical ingredients (APIs), mainly oncology and non-oncology, with a growing contract development and manufacturing (CDMO) arm that includes peptides and polymers. It also makes finished formulations, sold through partners in Europe, the US, India and rest-of-world markets, and runs a biologics business covering biosimilars, biologics CDMO and novel biologics. Its customers are generic and innovator pharma companies, marketing partners and tender buyers. In 1HFY27, API was 47% of revenue (₹470 crore), formulations 40% (₹407 crore), biologics 12% (₹117 crore) and others 1%. Sales for the last four quarters were ₹1,842 crore, against ₹1,341 crore in the four quarters before. The company reports Q2FY27 revenue of ₹538 crore, while the data source shows ₹529 crore.",
+  "new": [
+   {
+    "name": "NorUDCA (Noduca), first-in-class NAFLD drug in India",
+    "kind": "product",
+    "what": "NorUDCA is the company's first new chemical entity and a first-in-class treatment for fatty liver disease. India approved it in August 2025 and the company launched it in November 2025, under its own brand and through three large Indian marketing partners. It drove India formulation sales to more than double, and the company plans to take it to RoW markets (FY28), Europe (FY29) and further indications.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in India in 3QFY26 (November 2025)",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "2QFY27 (all domestic formulations, led by NorUDCA)",
+     "share_of_sales_pct": 3.7,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect at least we will get ~10% of the treated NAFLD populations, that will get convert to NorUDCA (over the next 3 to 5 years)",
+     "market": "NAFLD affects ~25% of the world's population, including an estimated 188 million individuals in India"
+    },
+    "numbers_note": "The company gives no product-level sales. The ₹20 crore is total domestic formulation revenue, which it says was 'supported by the NorUDCA launch'. Growth is stated only as 'more than doubled', and 3.7% is ₹20 crore of ₹538 crore quarterly revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Domestic formulations run at about ₹20–24 crore a quarter, or roughly ₹80–95 crore a year, which is about 4–5% of ₹1,842 crore. RoW sales are expected from FY28 and Europe only in FY29.",
+    "earnings_effect": "Management describes NorUDCA as part of the complex, high-gross-margin portfolio driving margins. No product margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our India business grew 2.5x in H1 on a Y-o-Y basis, led by Nor-UDCA, a novel first-in-class treatment for NAFLD."
+     },
+     {
+      "doc": "P1",
+      "quote": "Domestic revenue more than doubled YoY to INR 20 crs, supported by the NorUDCA launch"
+     },
+     {
+      "doc": "T5",
+      "quote": "we expect at least we will get ~10% of the treated NAFLD populations, that will get convert to NorUDCA."
+     }
+    ],
+    "watch": "Domestic revenue fell from ₹24 crore in 1QFY27 to ₹20 crore in 2QFY27, and management will not disclose product sales, so the pace of uptake is unproven."
+   },
+   {
+    "name": "Limited-competition formulations in Europe (Nilotinib and others)",
+    "kind": "geography",
+    "what": "The company now sells differentiated and limited-competition finished products in Europe through partners, led by a Nilotinib product launched in FY25, with Axitinib and others added since. European formulation revenue more than doubled to ₹82 crore in 2QFY27, and it is now one of the largest pieces of the formulation business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Nilotinib launched in Europe in FY25; Europe revenue scaled through FY26–FY27",
+    "numbers": {
+     "revenue_cr": 82,
+     "revenue_period": "2QFY27",
+     "share_of_sales_pct": 15.2,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is stated as 'more than doubled'. FY26 Europe formulation revenue was 'over INR200 crores'. The share is ₹82 crore of ₹538 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At ₹82 crore a quarter, Europe is already about 15% of quarterly revenue. Rotigotine, Tadalafil film and complex generics are lined up for FY28.",
+    "earnings_effect": "Formulations carry much higher gross margins than API, according to management. Profit share is booked within product sales.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Europe formulations revenue more than doubled YoY to INR 82 crs, on the back of continued portfolio expansion and market penetration"
+     },
+     {
+      "doc": "T5",
+      "quote": "So today, a major of our European revenue is coming from Nilotinib, a differentiated product which in launched last year."
+     }
+    ],
+    "watch": "Generic competition has started in Nilotinib, which is tender-based, so revenue can fall as multi-year tenders roll over."
+   },
+   {
+    "name": "US 505(b)(2) complex products",
+    "kind": "product",
+    "what": "Three complex 505(b)(2) products, including a ready-to-use Pemetrexed injection, are commercial in the US. They are made mostly at contract manufacturing sites because the Jadcherla plant is under US FDA remediation. US formulation revenue was ₹80 crore in FY26, ₹45 crore in 1QFY27 and ₹35 crore in 2QFY27, and more than five such products are in development.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approved in FY25; launches began in FY26",
+    "numbers": {
+     "revenue_cr": 35,
+     "revenue_period": "2QFY27 (all US formulations)",
+     "share_of_sales_pct": 6.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹35 crore is total US formulation revenue, not 505(b)(2) alone. The FY26 US figure of ₹80 crore was given by an analyst on the call and accepted by management.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "US revenue of ₹35–45 crore a quarter is about ₹140–180 crore a year, or 8–10% of ₹1,842 crore. More than five further 505(b)(2) products are due over the next 2–3 years.",
+    "earnings_effect": "Described as complex products with no generic competitors that drive gross margins. No figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "US revenue grew to INR 35 crs, driven by our niche 505(b)(2) portfolio gaining meaningful commercial traction"
+     },
+     {
+      "doc": "T3",
+      "quote": "Three commercial 505(b)(2) products are currently approved in U.S.A. and all products are doing good, and we expect the volumes to grow steadily quarter-on-quarter."
+     }
+    ],
+    "watch": "US revenue fell from ₹45 crore to ₹35 crore quarter-on-quarter, and the company recalled 27,923 vials of Pemetrexed injection in the US in July 2026 (F038)."
+   },
+   {
+    "name": "Biologics: biosimilars, biologics CDMO and licensing",
+    "kind": "business_line",
+    "what": "After years of investment, biologics is now 12% of revenue and growing fast. Adalimumab is sold in India, and Aflibercept is due for an India launch in FY27. Nivolumab is in human trials and partnered with Orion for Europe, an ADC biosimilar is licensed for Brazil, and there are six or more biologics CDMO programmes. Revenue mixes CDMO, biosimilar sales and licensing income.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Built over several years; revenue roughly doubled in FY26 to ₹150 crore and is scaling in FY27",
+    "numbers": {
+     "revenue_cr": 65,
+     "revenue_period": "2QFY27",
+     "share_of_sales_pct": 12,
+     "growth_pct": 150,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the growth potential of Biologics is significantly higher, especially because it's a new area and it's on a lower base",
+     "market": "7 biosimilars whose molecules have average global sales of more than USD10 billion"
+    },
+    "numbers_note": "1HFY27 biologics revenue was ₹117 crore, up 92%. The company does not split it into CDMO, biosimilar sales and licensing.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Biologics is already 12% of sales at about ₹230 crore annualised and growing 90–150%. However, export biosimilar revenue (Nivolumab, Pembrolizumab) is expected only in FY29/FY30.",
+    "earnings_effect": "Management says these divisions went from ROCE-negative to 'ROCE-positive, albeit at a lower level, because of the higher asset base'. It expects operating leverage as underused plants fill.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Biologics is now a real business focus and no longer an asset under monetization. It contributes 12% of our revenue today, with a portfolio of 7 biosimilars whose molecules have average global sales of more than USD10 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenues were INR65 crores for the quarter, growing at 150% year-on-year, and INR117 crores for the first half of FY '27, growing at 92% year-on-year."
+     }
+    ],
+    "watch": "Part of the revenue is lumpy licensing and milestone income, and the large export biosimilar launches are years away."
+   },
+   {
+    "name": "Integrated ADC platform and first ADC biosimilar",
+    "kind": "technology",
+    "what": "The company commissioned an integrated antibody-drug conjugate (ADC) drug-substance GMP plant at Dharwad in June 2026, making its own payload, linker, antibody and conjugate. It licensed its first ADC biosimilar, a breast cancer therapy, to Cristália for Brazil in December 2026, and is also offering the platform to CDMO clients.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Facility commissioned June 2026; first licence December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Shilpa’s First ADC biosimilar is expected to enter human studies in 1HFY28",
+     "market": "SBPL 1 (ADC) ~USD 3 bn global market"
+    },
+    "numbers_note": "USD 3 bn is about ₹25,500 crore at an assumed 85 per US$. This is a third-party global market estimate, not a Shilpa revenue estimate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or licence value is stated, and human studies start only in 1HFY28.",
+    "earnings_effect": "Not stated; investment phase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Commissioned a fully operational, integrated ADC Drug Substance GMP manufacturing facility in Dharwad — one of the very few in India — positioning Shilpa as an end-to-end CDMO partner for global oncology innovators."
+     },
+     {
+      "doc": "F049",
+      "quote": "Shilpa Biologicals to develop and manufacture the breast cancer therapy; Cristália to register and commercialize it in Brazil."
+     }
+    ],
+    "watch": "The ADC biosimilar's entry into human studies slipped from FY27 to FY28, and the facility's qualification is still in progress."
+   },
+   {
+    "name": "Specialty small-molecule CDMO (API CDMO, peptides, polymers)",
+    "kind": "business_line",
+    "what": "The company runs 25+ small-molecule CDMO programmes for innovators. One NCE has been commercial since FY26, four are under registration and two are in Phase III. A European customer's commercial supplies start in 2HFY27, and there are new Japanese and US polymer customers. Specialty CDMO revenue grew about 36% year on year in 2QFY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First commercial NCE supply in 4QFY26",
+    "numbers": {
+     "revenue_cr": 110,
+     "revenue_period": "FY26 (API-side CDMO)",
+     "share_of_sales_pct": null,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "4 programs under registration with global regulators; approvals expected over the next 18–24 months",
+     "market": null
+    },
+    "numbers_note": "₹110 crore is management's approximate FY26 API CDMO revenue, about 6% of ₹1,842 crore. The 36% growth is for 2QFY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "CDMO revenue is about ₹110 crore, roughly 6% of sales, growing 36%. One of four registered programmes is expected to commercialise next year and three the year after.",
+    "earnings_effect": "Management names CDMO among its high-gross-margin focus areas. It also has equity-linked deals where the outcome could be 'materially higher' than normal CDMO.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Specialty CDMO revenue grew ~36% YoY for the quarter, driven by new client acquisitions in developed markets"
+     },
+     {
+      "doc": "T1",
+      "quote": "And of the 4 late-stage programs, we expect at least one of them to get commercialized next year and 3 of them to get commercialized in the subsequent year."
+     }
+    ],
+    "watch": "Timing depends entirely on partners' approvals. The August call expected three commercial programmes in FY28, but the November call said one next year and three the year after."
+   },
+   {
+    "name": "Peptides and GLP-1 (semaglutide) with new large peptide capacity",
+    "kind": "capacity",
+    "what": "The company is adding two peptide lines to its four, building what it calls one of India's largest solid-phase peptide capacities for GLP-1, HPAPI and CDMO work, due by end-FY27. It has developed semaglutide API by both synthetic and semi-synthetic routes along with its own formulations. Its EU semaglutide dossier was filed in 2QFY27 and RoW filings are under way.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Peptide capex announced in FY26; semaglutide validation completed in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "commission one of the largest integrated peptide manufacturing capacities by the end of FY '27",
+     "market": "Semaglutide global market of USD 60+ bn as per IQVIA"
+    },
+    "numbers_note": "₹40 crore is the peptide facility capex management gave in February 2026 (T4). In November 2026 an analyst referred to a 'USD 50 million peptide investment', about ₹425 crore at an assumed 85 per US$, which management described as phased and dependent on utilisation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to size utilisation or revenue until the second half of next year, and no peptide revenue is stated.",
+    "earnings_effect": "Not stated. Peptides are named among the high-gross-margin focus businesses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, we have 4 manufacturing lines in peptides, and we are adding an additional 2 manufacturing lines."
+     },
+     {
+      "doc": "T1",
+      "quote": "So as I already mentioned, I did not say that we already have orders in hand."
+     }
+    ],
+    "watch": "P1 claims a 'strong order book in Peptide segment', but the CEO said there are only customer indications and no orders in hand. Management also admitted it is late in semaglutide against many competitors."
+   },
+   {
+    "name": "Recombinant human albumin (new biological entity)",
+    "kind": "product",
+    "what": "The company has developed a yeast-fermented recombinant human albumin over more than eight years and built a dedicated fermentation plant. Orion has the rights to sell it in Europe for therapeutic use, and samples have been sent to US clients for non-therapeutic (excipient) use. Phase III trials in India and the EU are now to start in 2HFY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In development for over 8 years; Orion partnership already in place",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India and EU commercialization in FY29/FY30",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refused to give revenue guidance, and commercialisation is FY29/FY30, beyond the three-year horizon.",
+    "earnings_effect": "Investment phase, with a large fermentation asset already built and earning nothing. The company receives development and regulatory milestones from Orion.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Shilpa has been investing in the development of this novel product for over 8 years and has also set-up a large-scale"
+     },
+     {
+      "doc": "P1",
+      "quote": "Phase III clinical trials for India and EU to start in 2HFY27."
+     }
+    ],
+    "watch": "The start of Phase III has slipped repeatedly: Q4FY26 in the November 2025 call, then 1HFY27, now 2HFY27. Commercialisation has moved from FY28–FY29 to FY29/FY30."
+   },
+   {
+    "name": "Oxylanthanum carbonate (OLC) exclusive CDMO for Unicycive",
+    "kind": "order",
+    "what": "Shilpa is the exclusive integrated API and formulation manufacturer for Unicycive's OLC, a US 505(b)(2) drug for hyperphosphatemia, and has commissioned a dedicated production block. The NDA received a complete response letter over a third-party formulation site and has been refiled with a revised FDA decision date of March 2027. Shilpa earns milestones at filing, approval and launch, plus long-term supply.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Dedicated block commissioned 4QFY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We don’t project any meaningful contribution coming from OLC in FY27.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No supply volumes, contract value or milestone amounts are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On Unicycive Therapeutics, where Shilpa has an exclusive integrated API and formulation manufacturing partnership, our partner has already filed the NDA with one additional site, and has received a revised PDUFA date of March 2027."
+     },
+     {
+      "doc": "T3",
+      "quote": "We don’t project any meaningful contribution coming from OLC in FY27."
+     }
+    ],
+    "watch": "Approval has already slipped several times, and P1 notes that manufacturing of the drug product is 'under discussion'."
+   },
+   {
+    "name": "Rotigotine transdermal patch (first patch product)",
+    "kind": "product",
+    "what": "This is the company's first transdermal patch, a generic of Neupro for Parkinson's and Restless Legs Syndrome, made at its Bengaluru patch and film plant. It has EU marketing authorisation and a European partner, and the US ANDA was filed in February 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EU authorisation December 2025; US filing February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "set to launch in the first half of next year",
+     "market": "Europe ~USD 222 million; US USD 112 million"
+    },
+    "numbers_note": "These are about ₹1,887 crore (Europe) and ₹952 crore (US) at an assumed 85 per US$, and they are total market sizes, not Shilpa revenue. P1 still shows a 2HFY27 EU launch, but the later T1 call says first half of FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only market sizes are given, with no share or revenue target.",
+    "earnings_effect": "Not stated; described as a complex product with very few generic players.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "The total addressable European market for Rotigotine is estimated at ~USD 222 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "the launch got delayed by a couple of quarters. And the main reason was that there was one variation approval with the European agency for one of the raw materials, which took us an additional 2 quarters, but it is set to launch in the first half of next year."
+     }
+    ],
+    "watch": "The launch has slipped from FY27 to 1HFY28, and the US approval still depends on an FDA inspection of the plant that resulted in five Form 483 observations."
+   },
+   {
+    "name": "OERIS long-acting Ondansetron injection",
+    "kind": "product",
+    "what": "OERIS is a novel once-weekly extended-release ondansetron injection for chemotherapy-induced nausea and vomiting. It completed Phase III in India and won final SEC approval for marketing authorisation in September 2026, and global clinical development for the US, EU and RoW is under way.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "SEC approval September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect the Ondansetron launch to happen in the first half of FY '28",
+     "market": "Global Market USD 375+ mn"
+    },
+    "numbers_note": "About ₹3,190 crore at an assumed 85 per US$; this is the global market, not the India opportunity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said it is too early to size the opportunity, and no India market figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Following positive Phase III results in India; SEC Approval received from CDSCO"
+     },
+     {
+      "doc": "T1",
+      "quote": "So we expect the Ondansetron launch to happen in the first half of FY '28."
+     }
+    ],
+    "watch": "The India launch slipped from FY27 to 1HFY28 while state licences are awaited, and the marketing partner has not been named."
+   },
+   {
+    "name": "Equity-plus-CDMO stakes in novel drug developers",
+    "kind": "partnership",
+    "what": "The company now takes stakes in, or exclusive manufacturing roles with, novel-drug developers. These are mAbTree (a PD-L2 antibody with FDA orphan designation), Alveolus Bio (an inhaled live biotherapeutic), NXI Therapeutics (an NCE) and Gate2Brain (a 30.4% stake in a brain-cancer peptide-drug conjugate). The aim is supply revenue and, management agrees, potentially more than a normal CDMO would earn.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY26–FY27; Gate2Brain June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2 partnered NBE programs, with Shilpa as exclusive manufacturing partner, expected to enter human studies in 2HFY27",
+     "market": "> USD 30bn addressable market (third-party estimates for the indications)"
+    },
+    "numbers_note": "P1 notes that its market figures are third-party estimates for the indications, not Shilpa revenue forecasts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "All programmes are pre-clinical or Phase I, and no values are stated.",
+    "earnings_effect": "Not stated; investment phase.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Most recently, Gate2Brain became our fourth partnership for a novel asset, with Shilpa taking a stake in the company and stepping in as its integrated CMC, manufacturing and regulatory partner for G2B-002"
+     }
+    ],
+    "watch": "These are early clinical assets with high failure risk, and management declines to disclose the size of the investments."
+   },
+   {
+    "name": "Semiconductor process chemicals with Fujifilm and ITOCHU",
+    "kind": "business_line",
+    "what": "The API subsidiary signed an MOU with Fujifilm and ITOCHU to explore supplying high-purity materials, including semiconductor process chemicals, to Fujifilm. This would be a non-pharma end-market for the company.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an exploratory MOU with no value or volume stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "Under the MOU, the three companies will explore stable sourcing and supply of high-purity materials, including semiconductor process chemicals with controlled metal content, for Fujifilm."
+     }
+    ],
+    "watch": "An MOU to 'explore' is not a supply contract, and there is no stated timeline."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-30",
+    "what": "Co-development and exclusive supply agreement for a Nivolumab biosimilar in Europe; Shilpa earns development and regulatory milestones plus long-term supply revenue",
+    "customer": "Orion Corporation, Finland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "has entered into Co-development and supply agreement with Orion Corporation (“Orion”) a globally recognized pharmaceutical company headquartered in Finland."
+   },
+   {
+    "date": "2026-12-02",
+    "what": "Licence of first ADC biosimilar (breast cancer) for Brazil; Shilpa develops and manufactures",
+    "customer": "Cristália",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F049",
+    "quote": "Shilpa Biologicals to develop and manufacture the breast cancer therapy; Cristália to register and commercialize it in Brazil."
+   },
+   {
+    "date": "2026-02-24",
+    "what": "Licensing agreement to commercialise a biosimilar across Latin America",
+    "customer": "SteinCares, Costa Rica",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "Please find enclosed a press release on licensing agreement between Shilpa Biologicals Pvt Ltd (SBPL), a material subsidiary of Shilpa Medicare Ltd, and Steincares, to commercialize its biosimilar across Latin America."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Binding agreement to develop and supply a new chemical entity",
+    "customer": "NXI Therapeutics AG, Switzerland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "Shilpa Medicare Limited ('SML') has entered into a binding agreement with NXI Therapeutics AG based out of Basel, Switzerland for development, supply of a New Chemical Entity (NCE)."
+   },
+   {
+    "date": null,
+    "what": "CDMO commercial supplies to a European customer starting in 2HFY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Commercial supplies to a European customer are set to commence in 2HFY27, marking a key upcoming revenue milestone"
+   },
+   {
+    "date": null,
+    "what": "New Japanese CDMO customer with commercial supplies due by end-FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Added a new customer from Japan, with commercial supplies expected to commence by end of FY27"
+   },
+   {
+    "date": null,
+    "what": "New US customer in the polymer division with initial orders",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Onboarded a new US customer in polymer division, with initial orders received and execution expected to be completed by 2HFY27"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-30",
+    "kind": "partnership",
+    "with": "Orion Corporation",
+    "what": "Co-development and exclusive supply of a Nivolumab biosimilar for Europe; Orion also partners recombinant albumin for Europe",
+    "opens": "Regulated European market for Shilpa's biosimilars and albumin",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "has entered into Co-development and supply agreement with Orion Corporation (“Orion”) a globally recognized pharmaceutical company headquartered in Finland."
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "licence",
+    "with": "Cristália",
+    "what": "First licence of the company's ADC biosimilar",
+    "opens": "Brazil, and validation of the ADC platform",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "Shilpa Biologicals to develop and manufacture the breast cancer therapy; Cristália to register and commercialize it in Brazil."
+   },
+   {
+    "date": "2026-02-24",
+    "kind": "licence",
+    "with": "SteinCares",
+    "what": "Biosimilar licence across Latin America",
+    "opens": "Latin America for biosimilars (described as the first entry into the region)",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "Please find enclosed a press release on licensing agreement between Shilpa Biologicals Pvt Ltd (SBPL), a material subsidiary of Shilpa Medicare Ltd, and Steincares, to commercialize its biosimilar across Latin America."
+   },
+   {
+    "date": "2026-06-03",
+    "kind": "acquisition",
+    "with": "Gate2Brain",
+    "what": "30.4% strategic equity stake plus CMC, manufacturing and regulatory role for G2B-002",
+    "opens": "Novel brain-cancer peptide-drug conjugate with orphan designations",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Shilpa Biocare Pvt Ltd (“Biocare”) - a wholly owned subsidiary of Shilpa Medicare Limited, intends to make a Strategic Equity Partnership of 30.4% in Gate2Brain (G2B)."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "partnership",
+    "with": "NXI Therapeutics AG",
+    "what": "Development and supply of an NCE for autoimmune or alloimmune disorders",
+    "opens": "Full-lifecycle CDMO role in a novel small molecule",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Shilpa Medicare Limited ('SML') has entered into a binding agreement with NXI Therapeutics AG based out of Basel, Switzerland for development, supply of a New Chemical Entity (NCE)."
+   },
+   {
+    "date": "2026-12-11",
+    "kind": "mou",
+    "with": "FUJIFILM Corporation and ITOCHU Corporation",
+    "what": "Explore supply of high-purity semiconductor process chemicals",
+    "opens": "A non-pharma, semiconductor-materials end market",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "Under the MOU, the three companies will explore stable sourcing and supply of high-purity materials, including semiconductor process chemicals with controlled metal content, for Fujifilm."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "partnership",
+    "with": "mAbTree Biologics AG",
+    "what": "Exclusive co-development and manufacturing of a novel antibody that received FDA orphan designation",
+    "opens": "Novel biologics for rare blood cancers",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "granted Orphan Drug Designation (ODD) to their flagship breakthrough biologic product, an investigational monoclonal antibody being developed for the treatment of Essential Thrombocythemia (ET) and Polycythemia Vera (PV)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global raw material cost inflation in APIs, cutting gross margin by about 700 bp year on year",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And in API, raw material costs have gone up globally. So until raw material prices settle down, this will continue."
+   },
+   {
+    "condition": "GLP-1 patent expiries opening generic peptide demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "there are large GLP-1 products, which are going off patent this year, and if we consider global landscape as well there are multiple markets where the patent expiries are happening in next 2 to 3 years."
+   },
+   {
+    "condition": "Generic competition entering Nilotinib in Europe",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And coming to Nilotinib, yes, some generic players have started coming into the market."
+   },
+   {
+    "condition": "US FDA remediation at the Jadcherla formulation plant, pushing US products to contract sites",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we are working with the U.S. FDA on the remediation measures. But that doesn't have any impact on our revenues or on our business plan for the next 2 to 3 years."
+   },
+   {
+    "condition": "Threatened US tariffs on imported generic drugs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "I think the entire industry in India is still monitoring how the Trump administration will behave on that, and what the terms and conditions will be."
+   }
+  ],
+  "summary": "Shilpa is turning from a mainly oncology-API maker into a multi-engine company, and revenue grew about 37% over the last four quarters to ₹1,842 crore. Three of the new pieces are already visible in the numbers. Biologics brought in ₹65 crore in 2QFY27, up 150% and about 12% of sales. Limited-competition European formulations brought in ₹82 crore a quarter (about 15%), and US 505(b)(2) products about ₹35 crore a quarter. The first-in-class NorUDCA lifted Indian formulation sales to about ₹20 crore a quarter, and specialty CDMO (about ₹110 crore in FY26) is growing about 36%. Behind these sits a long pipeline that is not yet selling: a peptide/GLP-1 capacity due by end-FY27, an integrated ADC plant and first ADC licence, recombinant albumin (commercial only by FY29/FY30), the OERIS injection and Rotigotine patch (both now 1HFY28), the OLC CDMO (FDA decision March 2027), stakes in novel drug developers, and an exploratory semiconductor-chemicals MOU. Management says filling under-used biologics, CDMO and patch capacity should lift EBITDA margins, which are now about 28–29%. So far, however, gross margin fell from 72% to 65% because of a heavier API mix and raw material inflation. Much of the pipeline has slipped by one to several quarters. Management will not give product-level sales, order values or guidance, and peptide 'orders' turn out to be customer indications only, so most of the upside cannot be sized from the documents.",
+  "nothing_new_because": null
+ }
+}

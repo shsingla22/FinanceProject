@@ -1,0 +1,685 @@
+{
+ "symbol": "HAPPYFORGE",
+ "stamp": "d9cdfeb9b4121deb07eddb8f2a95dda2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:24",
+ "usage": {
+  "input": 132423,
+  "output": 13286,
+  "seconds": 106
+ },
+ "cost_usd": 0.795412,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1765.0,
+   "sales_prev_ttm_cr": 1437.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 501.0,
+   "sales_growth_latest_quarter": 0.3289124668435013,
+   "opm_pct": 31.0,
+   "industry": "Castings & Forgings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 380
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858315",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736698",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645634",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536937",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441484",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847630",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724039",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Memorandum of Understanding/Agreements — signing of lease agreement for land for setting up solar power plant",
+    "doc_id": "106496234",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 09, 2026.",
+    "doc_id": "106526167",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Happy Forgings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526171",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Amendment in Code of Fair Disclosure of UPSI'.",
+    "doc_id": "106526227",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026",
+    "doc_id": "106526332",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — ''.'Reporting of violation under SEBI (PIT) Regulations , 2015\"",
+    "doc_id": "106565929",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106633775",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Happy Forgings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633796",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106633840",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'enhancement in solar power project'.",
+    "doc_id": "106633879",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Record date for the purpose of final dividend'.",
+    "doc_id": "106633901",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Book Closure for the purpose of dividend'.",
+    "doc_id": "106634004",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press release dated 21st May 2026\".",
+    "doc_id": "106634132",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — \" Annual Secretarial Compliance Report FY 2025-26\"",
+    "doc_id": "106636340",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'BRSR for the year ended 31st March 2026'.",
+    "doc_id": "106681475",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — sending letters to shareholders who have not registered their email ID pursuant to Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106684920",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Happy Forgings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723892",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 04, 2026.",
+    "doc_id": "106723907",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press release dated 4th August 2026\".",
+    "doc_id": "106724046",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'corrigendum to the letter submitted for financial results for the quarter ended 30th June 2026'.",
+    "doc_id": "106724348",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Happy Forgings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847392",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106847406",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — expansion in capacity",
+    "doc_id": "106847449",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press release dated 5th November 2026\".",
+    "doc_id": "106847640",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 read with para 3(7)(ii) of the Securities And Exchange Board Of India Circular No. SEBI/HO/CFD/Pod2/P/CIR/2023/18 Dated February 03, 2023 read with master circular for compliance with the provisions of the Securities and Exchange Board of India (Listing Oblig",
+    "doc_id": "106862202",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — ''Disclosure pursuant to 7 (2) (b) of the SEBI (prohibition of Insider Trading) Regulation,2015\"",
+    "doc_id": "106864974",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — ''Disclosure under Regulation 29(2) of SEBI(SAST) Regulation, 2015'.'.",
+    "doc_id": "106865034",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Completion Of Sale Of Certain Equity Shares Of The Face Value Of Rs.2 Each ('Equity Shares') Of Happy Forgings Limited ('Company') Held By Mr. Paritosh Kumar, Mr. Ashish Garg, M/s Paritosh Kumar Garg HUF And M/s Ashish Garg & Sons HUF, Promoters Of The Company, ('Sellers') In The Open Market For Achieving Minimum Public Shareholding ('Sale').'.",
+    "doc_id": "106865069",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Happy Forgings makes heavy forged and precision-machined components, mainly crankshafts plus axle, transmission, steering and other safety-critical parts, for Indian and global vehicle and equipment makers. About 90% of sales are forged-and-machined parts. In H1 FY27 sales were ₹950 crore. Commercial vehicles were 33% of revenue, farm equipment 30% (31% in the presentation), industrials 16%, off-highway 12% and passenger vehicles 9%. Exports were about 28% of revenue: 12% direct and 16% deemed or indirect.",
+  "new": [
+   {
+    "name": "Ultra-heavy forgings for data-center, genset, gas-engine and energy uses",
+    "kind": "business_line",
+    "what": "The company is building a new heavy forging facility around one of the world's largest forging hammers. It will make components weighing 300 to 3,000 kg, against a current maximum of about 250 kg. Of the ₹650 crore programme, about ₹500 crore goes to the heavy line: roughly ₹300 crore for a hammer line that can forge any heavy part and ₹200–250 crore for machining lines dedicated to large data-center genset engines. About ₹300 crore has been invested so far. The equipment has arrived, with cold trials planned for January–February and hot trials by March. Revenue is factored in only from Q3–Q4 FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Investment began about two years ago; commercial revenue expected from H2 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 300,
+     "order_value_cr": 300,
+     "capex_cr": 500,
+     "target": "Aim to close nearly ₹500 crore of further orders by this financial year (March 2027), out of almost ₹1,000 crore in discussion; asset turn up to 1.3x",
+     "market": "Hammer capacity of about 2,000 tons at up to ₹800/kg machined is described as an opportunity of almost ₹1,600–1,800 crore per annum; ₹1,000 crore of orders would be about 5% of the total market"
+    },
+    "numbers_note": "The ₹300 crore secured order is per annum, under a contract running to 2033. The capex figure is the heavy portion of the ₹650 crore programme; ₹150 crore of that programme belongs to the separate vertical upsetter line.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The secured ₹300 crore per annum alone equals about 17% of last-four-quarter sales of ₹1,765 crore. A further ₹500 crore is targeted, and the line's stated potential is ₹1,600–1,800 crore a year. The total company will also be larger by then.",
+    "earnings_effect": "Management calls it a premium business with very high gross margin. In August 2026 it gave gross margins of about 80–85% on fully machined parts and 60–65% on forged crankshafts, with roughly 50% of that translating into EBITDA margin. Depreciation and a low asset turn (up to 1.3x) weigh on returns in the investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already secured orders of roughly Rs.300 crores, which is for the large data center application, for which customer has already invested, and there is a clear visibility up to 2033, as the customer has also invested on the plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our equipments have already arrived, and the cold trials will probably start in January and February."
+     },
+     {
+      "doc": "T2",
+      "quote": "the realizations are high and the gross margins are in a range of, you know, kind of 80%."
+     }
+    ],
+    "watch": "No revenue comes before Q3 FY28. The further ₹500 crore of orders depends on proving capability in trials, and analysts raised data-center capex risk around the US elections."
+   },
+   {
+    "name": "Passenger vehicle components, including North American PV exports",
+    "kind": "business_line",
+    "what": "The company entered lightweight PV crankshafts and components about 2.5 years ago. PV has risen from 5% to 9% of revenue in H1 FY27, almost doubling year on year. A 4,000-ton press line built for a North American PV customer began ramping up in Q1–Q2 FY27, and much of its output is currently in transit. Further North American PV and EV programmes start from FY28, and two new domestic PV programmes start in Q4 FY27 and Q2 FY28.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Started 2 to 2.5 years ago (SUV crankshafts from 2024); North American line ramping from Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "PV should be 12% to 15% of revenues (August 2026); ₹80–100 crore of sales projected from the North American line",
+     "market": null
+    },
+    "numbers_note": "Segment revenue 'almost doubled' in H1 FY27; no exact growth figure is given. The ₹80 crore capex is the PV budget for FY26 from November 2025. PV was 25–30% of the ₹950 crore order book in August 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets 12–15% of revenues from PV, up from 9% now. The North American line alone is projected at ₹80–100 crore, about 5% of ₹1,765 crore.",
+    "earnings_effect": "Management says export PV products carry high gross margins and that the new segments come at higher realization.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Passenger vehicle contribution has now increased to 9% of our total revenues in H1 FY2027 compared to 5% in H1 FY2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "Roughly around Rs.80 crores, Rs.100 crores of sales is projected from this facility."
+     },
+     {
+      "doc": "T2",
+      "quote": "Also, the PV, we should be looking at 12% to 15% of our revenues."
+     }
+    ],
+    "watch": "Revenue is concentrated in two or three customers, and North American sales on DAP/DDP terms sit in transit, so recognition can slip."
+   },
+   {
+    "name": "North America as an export market",
+    "kind": "geography",
+    "what": "Direct and indirect US business is small: 7–8% as of February 2026. The company now has North American PV programmes, portable genset industrial programmes and an ₹80 crore North American CV programme for a large engine maker's new global development. It has set up a dedicated marketing team in North America.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "PV ramp from December 2025 to Q1 FY27; North American CV programme in trial and testing as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 80,
+     "capex_cr": null,
+     "target": "U.S. direct and indirect business 'will definitely inch up to 15% to 16% going forward'",
+     "market": null
+    },
+    "numbers_note": "The 7.5% share is the midpoint of the stated 7–8%, as of February 2026. The ₹80 crore order value is the North American CV programme only.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management guided US exposure rising from 7–8% to 15–16% of revenue.",
+    "earnings_effect": "Not stated specifically for this market. Exports are described as higher-margin, but ocean freight costs on exports nearly doubled last quarter.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So Mitul, so right now, we are around 7% to 8% on direct and indirect business to U.S. This will definitely inch up to 15% to 16% going forward."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the export side, we already have good order wins from North American region, and the PV programs and the industrial programs for the small portable gensets are all for the North American market, which is going well on time."
+     }
+    ],
+    "watch": "US tariff terms have swung sharply (50% at one stage) and could again stall programmes such as the portable genset order."
+   },
+   {
+    "name": "Near-net vertical upsetter line for wind pinions and heavy tractor axles",
+    "kind": "capacity",
+    "what": "A separate ₹150 crore near-net forging line (an 8,000T vertical upsetter) will make heavier wind-turbine pinion shafts and axle parts for North American 500–600 HP tractors. Management says these parts were beyond the company's earlier size range. The business is described as already booked, with development started, for customers such as Bonfiglioli and Liebherr.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under commissioning in August 2026; trials from Q3 FY27 and output from Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In November 2025, ₹50 crore of the then ₹350 crore heavy-line orders was for 500 HP tractors. No current value is stated for this line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the ₹150 crore capex and say the business is booked, but state no revenue figure for this line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Out of Rs.650 crores, Rs.150 crores is towards wind and North American tractor products, which is altogether a different line."
+     },
+     {
+      "doc": "T1",
+      "quote": "For which customers like Bonfiglioli, Liebherr, and all these customers are there, for which we are already catering, and this is the complete range that we will be offering to them."
+     }
+    ],
+    "watch": "Export tractor demand in the US and Europe remains weak, which could slow uptake of the heavy tractor parts."
+   },
+   {
+    "name": "Additional ₹500 crore machining and forging expansion",
+    "kind": "capacity",
+    "what": "In November 2026 the board approved ₹500 crore of new capex, about 70% for machining and 30% for small press forging lines, on land already acquired. It will be built in phases across FY28–FY29 for PV (including more North American PV programmes), industrials and CV exports. Together with the heavy project, it takes capacity to about 2,17,000 tons of forging and 1,16,000 tons of machining. Machining utilization is near 80% and expected to reach about 90% by Q4.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval on 2026-11-05",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Implemented in a phased manner across FY2028 and FY2029; adds 59,000 MT forging and 34,000 MT machining combined with the heavy-component project",
+     "market": null
+    },
+    "numbers_note": "Funding mixes debt and internal accruals; about ₹300 crore of debt is to be sanctioned, with actual use possibly lower.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attributed to this capex specifically. The CFO spoke of adding about ₹500 crore of top line and ₹150 crore of EBITDA in a year across all initiatives.",
+    "earnings_effect": "The CFO said capex intensity will be bigger than in the last three years. Debt-funded, so finance costs and depreciation rise before utilization.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "Board has approved a capex of Rs. 500 crores for expansion of its existing forging and machining capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "We look at our machining capacity utilization levels, they were already peaked out at 80% in last quarter, which is expected to touch close to 90% by Q4."
+     }
+    ],
+    "watch": "It is mostly capacity for existing kinds of parts; returns depend on order ramp-ups arriving as new lines come on."
+   },
+   {
+    "name": "Captive solar power plant",
+    "kind": "capacity",
+    "what": "The company leased about 80 acres in Muktsar, Punjab, for a captive solar plant. The plant is about 33 MW (30 MW DC plus 3.5 MW), with total outlay of up to ₹170 crore, and about 90% of the capex is done. Generation should start in Q4 FY27 and be full from Q1 FY28. It lowers costs rather than adding sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land lease executed January 2026; first generation expected Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 170,
+     "target": "Almost ₹30 crore of power saving; almost 1.5% added to EBITDA",
+     "market": null
+    },
+    "numbers_note": "The ₹170 crore is the stated upper limit of the outlay ('up to Rs.170 crores').",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds no sales. Its stated effect is about ₹30 crore of yearly power savings, or roughly 1.5 percentage points of EBITDA margin.",
+    "earnings_effect": "Management states it will add almost 1.5% to EBITDA margin, about ₹30 crore a year of power savings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also have the solar line probably starting in Q4, which will start adding almost 1.5% to our EBITDA."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking at almost Rs.30 crores of power saving on account of this plant."
+     }
+    ],
+    "watch": "Commissioning has already been pushed from Q3 to Q4 FY27, and winter months in north India reduce generation."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Machining orders for large data-center genset engine crankshafts from the new heavy line, about ₹300 crore per annum, contracted to 2033",
+    "customer": null,
+    "value_cr": 300,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "No, no, this is Rs.300 crores per annum."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "About ₹140 crore of new business in the preceding four months, mainly industrial (data center) and PV",
+    "customer": null,
+    "value_cr": 140,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "we were able to acquire another Rs.140 crores of new businesses across various sectors, largely on the industrial side"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "About ₹95 crore of export orders won in the quarter, largely for the Asian region",
+    "customer": null,
+    "value_cr": 95,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have also gained almost Rs.95 crores of orders in last quarter, and that is for exports to Asian region"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "North American CV crankshaft programme for a large engine maker's new global development",
+    "customer": "one large engine manufacturer (unnamed)",
+    "value_cr": 80,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Out of that, if you see, some Rs.80 crores are towards the North American CV programs, which is for the new global development for one large engine manufacturer, which we are doing now."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Booked business for the ₹150 crore vertical upsetter line (wind pinions, North American heavy tractors); development started",
+    "customer": "customers such as Bonfiglioli and Liebherr",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Yes, yes. This is already booked, for which development has already started."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Large European industrial order starting FY29",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "On the industrial side as well, we have gained a large order from Europe, and the commencement of that will actually start from FY '29 onwards."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Further EV programme with the existing North American PV client, starting FY28",
+    "customer": "existing North American PV client",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "And we have further gained more programs, one more program with the same client, which is going to start from FY '28 onwards. That's on the EV side."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Two new domestic PV programmes",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Also the domestic PV, we have entered two new programs, which should be starting in Q4 and Q2 of next financial year."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Domestic farm-equipment market share gain after a win with a large tractor OEM",
+    "customer": "a large domestic tractor OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we have gained a substantial market share this year, from 42% to almost 46%."
+   }
+  ],
+  "order_book": {
+   "value_cr": 950,
+   "as_of": "2026-08-05 (Q1 FY27 call)",
+   "doc": "T2",
+   "quote": "supported by a strong order book representing around Rs.950 crores of peak incremental annual revenue potential over the next two years to three years."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "Heavy-engine / genset OEM customers (unnamed)",
+    "what": "Customers co-invest in the dedicated heavy machining lines and tooling",
+    "opens": "Lower capital risk on the data-center and heavy engine crankshaft lines, with contracted volumes to 2033",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "At the same time, customers are also willing to invest on the machining lines along with us."
+   },
+   {
+    "date": "2026-01-13",
+    "kind": "mou",
+    "with": "Multiple landowners in Muktsar, Punjab",
+    "what": "29-year 11-month lease of about 80 acres for the captive solar plant",
+    "opens": "Captive renewable power that cuts power costs",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "the Company has executed a long-term lease agreement for land required for setting up the solar power plant"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global shortage of capacity able to forge very large engine components, as data-center and energy demand grows",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "because right now, if you talk about the facilities, there is hardly any facilities available worldwide to manufacture such products of this size."
+   },
+   {
+    "condition": "Rising raw material prices and shipment costs; steel is passed through with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While higher raw material prices and increased shipment cost may exert some near-term pressure on margins, we expect that our gross margin and EBITDA per kg metrics will continue to trend upwards"
+   },
+   {
+    "condition": "Ocean freight spike from the geopolitical situation, only partly recovered from customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, our selling costs in the case of exports have nearly doubled in the last quarter."
+   },
+   {
+    "condition": "Under the India–US trade terms, India's duties compare favourably with China and Brazil, shifting forged-component sourcing",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "India will be at an advantageous position if you compare it with China as well as Brazil because a lot of forged and machine components of this size are actually coming out of Brazil in the U.S. markets."
+   },
+   {
+    "condition": "Softening domestic tractor demand into late 2026",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "probably November and December months looked little weak."
+   }
+  ],
+  "summary": "The genuinely new part of Happy Forgings is the ultra-heavy forging business for data-center gensets, gas engines, wind, oil and gas and mining. It has ₹300 crore per annum of orders secured to 2033 against last-four-quarter sales of ₹1,765 crore, and almost ₹1,000 crore more in discussion. It has no revenue yet: trials start January–March 2027 and sales begin only in Q3–Q4 FY28. Passenger vehicles, entered about 2.5 years ago, are already scaling, from 5% to 9% of revenue with a 12–15% target, helped by a dedicated North American line projected at ₹80–100 crore. The company is also pushing into North America, where it aims to lift US exposure from 7–8% to 15–16%. It has approved another ₹500 crore, partly debt-funded, mainly for machining capacity for PV, industrials and CV exports. Management says the heavy business carries 60–85% gross margins, and the solar plant should add about 1.5 points of EBITDA margin, but heavy capex and depreciation come first. Still unproven: winning the further ₹500 crore of heavy orders after trials, the durability of data-center demand, US tariffs, and freight and raw material cost recovery.",
+  "nothing_new_because": null
+ }
+}

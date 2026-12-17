@@ -1,0 +1,1125 @@
+{
+ "symbol": "SHYAMMETL",
+ "stamp": "4e6cbdca27d7acac3c21c3df7a9b15de",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:05",
+ "usage": {
+  "input": 177372,
+  "output": 14637,
+  "seconds": 112
+ },
+ "cost_usd": 1.0022280000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 21076.0,
+   "sales_prev_ttm_cr": 16781.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5960.0,
+   "sales_growth_latest_quarter": 0.3342287888963511,
+   "opm_pct": 14.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 286
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852407",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709552",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626150",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513501",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442382",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838442",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703662",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2025",
+    "doc_id": "106436878",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Disclosure of material issue — Shyam Metalics And Energy Limited has informed regarding Intimation of Acquisition and Signing of Solar Power Purchase Agreement and Share Subscription and Shareholders Agreement",
+    "doc_id": "106437606",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Disclosure of material issue — Shyam Metalics And Energy Limited has informed regarding intimation of Acquisition and signing of Solar Power Purchase Agreement and share subscription's Agreement.",
+    "doc_id": "106437623",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106461854",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Commencement of commercial production/operations — we are pleased to inform you that Ramsarup Industries Limited (RIL), step-down subsidiary of the Company has commissioned its Modern Blast Furnace along with Linear Sinter Plant and started its commercial production from today on 30th December 2025.",
+    "doc_id": "106482271",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106488469",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — voluntarily assigned with an ESG rating of 55 by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106491871",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — voluntarily assigned with an ESG rating of 55 by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106491895",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — conversion of Statutory Auditor s Partnership Firm into a Limited Liability Partnership ( LLP )",
+    "doc_id": "106498204",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106499917",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — Board meeting held on January 24, 2026.",
+    "doc_id": "106507214",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — Shyam Metalics And Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507217",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Appointment — Appointment of Mr Subrata Bhattacharya as Non- Executive Independent Director of the company w.e.f. February 01, 2026.",
+    "doc_id": "106507220",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates on Postal Ballot Notice approval, fixation of cut-off date.",
+    "doc_id": "106507226",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507238",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — Fresh Capex Announcement of &#8377; 6660 Crores and Voluntary Liquidation of Step down Subsidiary of the Company",
+    "doc_id": "106507239",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Press Release — a press release dated January 24, 2026, titled \"Pursuant to Regulation 30 of SEBI (LODR) Regulations 2015, we are pleased to inform you that a press release was issued titled SMEL reports strong Volume & Revenue growth in Q3 FY26 Volumes grew by 25% YoY, Revenues grew by 18% YoY the Board approved fresh CAPEX of Rs. 6,660 crores .\".",
+    "doc_id": "106507357",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — intimation under Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulations,2015",
+    "doc_id": "106511437",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106519160",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — voluntarily assigned with an ESG rating of 63.7 by SES ESG Research Pvt. Ltd.",
+    "doc_id": "106535353",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106551309",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106580959",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Clarification Regarding Social Media Rumours CPCB Directions and Relief Obtained in Respect of Certain Units at Rengali Plant, Sambalpur, Odisha",
+    "doc_id": "106587816",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — Disclosure under Regulation 30 read with Schedule IIT of the SEBI (Listing Obligations and Disclosure Requirements) Regulations. 2015 Commencement of Commercial Production of Phase II of Colour Coated Sheets Facility",
+    "doc_id": "106591308",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Shyam Metalics Strengthens Value-Added Steel Portfolio with Commissioning of Phase II CRM Facility at Jamuria; Scales Up Capacity to 0.40 MTPA\".",
+    "doc_id": "106592598",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106592740",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Shyam Metalics Expands Pakuria Operations with Addition of Two Annealing Furnaces (25 MT & 30 MT) and Commissioning of 2300 mm Vertical Foil Separator (LGSS)\".",
+    "doc_id": "106595226",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Shyam Metalics Announces Upcoming Launch of Aluminium Flat Rolled Products and Foil Manufacturing Facility in Sambalpur, Odisha\".",
+    "doc_id": "106597861",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Shyam Metalics Accelerates Expansion Vision; With &#8377;8,700 crores already deployed, the steel giant proposes to add fresh capital of &#8377;2700 Crore to its existing &#8377;16,060 crore pipeline, executing the balance over the next 3 to 4 years.\".",
+    "doc_id": "106603551",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106610676",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Shyam Metalics And Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616649",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates regarding Fresh Capex of &#8377; 2700 Crore approved by the Board of Directors",
+    "doc_id": "106616667",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates regarding Appointment of Internal & Cost Auditor for FY 2026-27",
+    "doc_id": "106616677",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Press Release - Shyam Metalics delivers stellar and robust Q4 & FY26 performance\".",
+    "doc_id": "106617121",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — the ESG rating of 46 based on the information/data of the Company available in the public domain by ESG Risk Assessments and Insights Limited, a Category I Subscriber-Pays ESG rating provider registered with SEBI",
+    "doc_id": "106647483",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Nomination and Remuneration considered and approved the exercise of options pursuant to SMEL Employee Stock Incentive Plan - 2023.",
+    "doc_id": "106650819",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106655699",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Exercise of Options by Eligible Employees",
+    "doc_id": "106664196",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Disclosure of material issue — Shyam Metalics And Energy Limited has informed regarding the Company's acquisition of 26% shares by Emerge Green Power Private Limited resulting it into becoming Associate of the Company.",
+    "doc_id": "106667061",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Exercise of Options by Eligible Employees and Consequent Allotment of Shares.",
+    "doc_id": "106674688",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106687223",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Shyam Metalics Commissions Aluminium Foil Facility in Odisha; Aluminium FRP plant on Track for September Launch\".",
+    "doc_id": "106699746",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106701364",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Shyam Metalics And Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703233",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106703253",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates on Fixation of date for Annual General Meeting as Tuesday, 25th August, 2026",
+    "doc_id": "106703261",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press Release was issued w.r.t. Financial Results for Q1 FY2026-27\".",
+    "doc_id": "106703296",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706572",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates regarding Intimation of Tax Deduction on Dividend",
+    "doc_id": "106708004",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Shyam Sel and Power Limited Commissions 8.90 MWp Captive Solar Power Project at Jamuria\".",
+    "doc_id": "106712912",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"SHYAM METALICS AND ENERGY LIMITED ANNOUNCES COMMISSIONING OF NEW 1.5 MTPA BENEFICIATION PLANT\".",
+    "doc_id": "106714646",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106715455",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Weblink letter to the Shareholders",
+    "doc_id": "106722722",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106728571",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106730433",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates regarding Vesting of Options on Completion of 1 year of Grant",
+    "doc_id": "106761996",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates regarding the ESG Rating provided to the Company by ESG Risk Assessments and Insights Limited.",
+    "doc_id": "106768178",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Grant of Options to 1 Eligible Employee under ESIP - 2023",
+    "doc_id": "106770931",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106772535",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates on ESG Rating \"53\" to the Company by CRISIL ESG Ratings and Analytics Limited",
+    "doc_id": "106781476",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Exercise of Options by the Eligible Employee of the Company",
+    "doc_id": "106791555",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Vesting of Options on Completion of 3rd Year of Grant on 25th September, 2026.",
+    "doc_id": "106792809",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "General Updates — intimation of vesting of options under SMEL Employee Stock Incentive Plan- 2023",
+    "doc_id": "106796233",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Intimation of Exercise of Options by Eligible Employees under SMEL ESOP II - 2023",
+    "doc_id": "106796646",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Agreements — Memorandum of Understanding with Govt. of Maharashtra",
+    "doc_id": "106805993",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Shyam Metalics Signs MoU with Maharashtra Govt. to SetUp ¥50,000 Crore Integrated Steel Complex in Chandrapur\".",
+    "doc_id": "106806520",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106807752",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Press Release titled - Shyam Metalics Group Secures Strategic Mining Rights for Phutamura Coal Block to Strengthen Backward Integration\".",
+    "doc_id": "106815281",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106824477",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Shyam Metalics Subsidiary Shyam Sel and Power Limited Secures NCLT Sanction for Merger of Shree Venkateshwara Electrocast Private Limited; Effective Retroactively from April 01, 2024\".",
+    "doc_id": "106825772",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Shyam Metalics And Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837946",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — 3. The proposal to acquire a 51% controlling equity stake in Alom Solar Private Limited, On acquisition, Alom Solar Private Limited becomes the Subsidiary of Shyam Metalics and Energy Limited and 4. the Proposal for the initial Capital Expenditure (Capex) budget of approximately &#8377;360 Crores further Based on the recommendation of the Nomination and Remuneration Committee and subject to approv",
+    "doc_id": "106837967",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Shyam Metalics Reports Phenomenal Growth in Revenue, EBITDA & PAT andSubstantial Growth in RoE & RoCE in Q2 FY27\".",
+    "doc_id": "106838264",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106844462",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106846684",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106850425",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Press Release — a press release dated November 09, 2026, titled \"Shyam Metalics Reaffirms Credit Ratings of CRISIL AA+/Stable and CRISIL A1+ ; Bank Debt Ratings Enhanced to &#8377;4,500 Crore.\".",
+    "doc_id": "106852993",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Exercise of Options by Eligible Employee of the Company",
+    "doc_id": "106870332",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Acquisition of Stake directly by Shyam Sel and Power Limited in Ramsarup Industries Limited",
+    "doc_id": "106872501",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875624",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106879820",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shyam Metalics is an integrated metals producer with plants in West Bengal, Odisha, Madhya Pradesh and Jharkhand. It makes carbon steel intermediates (iron pellets, sponge iron, pig iron and billets), finished long steel (TMT, structurals and wire rods sold under the SEL Tiger brand), cold-rolled and colour-coated flat steel, ferro and specialty alloys, stainless steel long products and aluminium foil, and it runs 467 MW of captive power. Steel products made up about 76% of revenue in Q2 FY27. Carbon steel alone is about 39% of revenue, followed by pig iron, iron pellets, specialty alloys and stainless steel. Exports were 21% of FY26 revenue, and most of the aluminium foil goes abroad. Sales were ₹5,960 crore in Q2 FY27, up 33.4% year on year, with an operating EBITDA margin of 13.8%. PAT was also lifted by a switch from written-down-value to straight-line depreciation.",
+  "new": [
+   {
+    "name": "Stainless steel flat complex at Sambalpur (plus scaling of stainless long products)",
+    "kind": "capacity",
+    "what": "The company already sells stainless long products from Mittal Corp, which it acquired in October 2023, at roughly 0.09 MT a year. It is now building an integrated stainless flat complex at Sambalpur: a 0.6 MT melt shop, a hot strip mill, cold rolling, precision cold rolling and bright annealing. Commissioning is targeted for March 2029. Stainless volumes and prices are already rising: Q2 FY27 volume grew 20.7% and realisation 35.2%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stainless long products since the Mittal Corp acquisition (Oct 2023); flat expansion approved by the Board in May 2026",
+    "numbers": {
+     "revenue_cr": 1322,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2830,
+     "target": "FY31E stainless revenue ₹11,969 crore and EBITDA ₹1,108 crore (P1); 'approximately INR1,100 crores EBITDA from stainless steel' by FY31 (T1)",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹2,830 crore is the P1 'Total Stainless Steel' budget, of which ₹675 crore had been incurred by 30 Sep 2026. T1 calls the programme 'INR2,700 crores'. T3 splits that ₹2,700 crore into ₹1,800 crore for stainless and ₹900 crore for the SBQ mill. Volume grew 20.7% and realisation 35.2% year on year in Q2 FY27 (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY31E stainless revenue of ₹11,969 crore equals about 57% of today's ₹21,076 crore sales and 28% of the projected FY31 revenue of ₹42,647 crore. The flat plant only commissions in March 2029, so about three years out it will still be ramping from today's ~7%.",
+    "earnings_effect": "Margin-accretive. Management cites ₹13,000–15,000 EBITDA per tonne for stainless against ₹6,000–7,000 for carbon steel. Q2 FY27 stainless EBITDA was ₹10,058 per tonne. FY31E EBITDA share rises from 3% to 18%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Stainless steel represents our other significant opportunity where we are diversifying by investing INR2,700 crores expansion in our Odisha plant, with complete downstream processing capability together is scheduled both to be commissioned target by March 2029, including the SBQ plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "By FY31, we expect this business to contribute approximately INR1,100 crores EBITDA from stainless steel and INR1,000 crores EBITDA from SBQ business, respectively."
+     },
+     {
+      "doc": "T1",
+      "quote": "Stainless steel realization has also increased by 35.2% on year-on-year basis."
+     }
+    ],
+    "watch": "The flat plant is new technology for the company and will compete with established flat producers. About 25–35% of its product needs imported nickel, and commissioning is more than two years away."
+   },
+   {
+    "name": "SBQ / auto-grade specialty bar mill at Kharagpur",
+    "kind": "capacity",
+    "what": "This is a ₹900 crore, 0.8 MT special-bar-quality combo mill at Ramsarup (Kharagpur). It will turn pig iron the company now sells into auto and engineering steel grades. ₹154 crore had been spent by 30 September 2026, and commissioning is targeted for 31 March 2029.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Approved May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 900,
+     "target": "FY31E SBQ revenue ₹4,704 crore and EBITDA ₹1,019 crore (P1); 'INR1,000 crores EBITDA from SBQ business' by FY31 (T1)",
+     "market": null
+    },
+    "numbers_note": "T2 said the SBQ mill would be commissioned 'by end of next year'. T1 and T3 give March 2029.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY31E SBQ revenue of ₹4,704 crore is about 22% of current sales of ₹21,076 crore and 11% of projected FY31 revenue. It starts only from 2029.",
+    "earnings_effect": "High margin: the FY31E plan gives ₹1,019 crore of EBITDA on ₹4,704 crore of revenue (about 22%) and a 16% share of group EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "while the INR900 crores and 0.8 million tons specialty bar combo mill auto steel project at Kharagpur will extend our presence into the specialized steel grade."
+     },
+     {
+      "doc": "T3",
+      "quote": "We will be setting up a long specialty wire mill with a furnace at Kharagpur with a capacity of 8 lakh tonnes at an estimated capital outlay of INR900 crores. This project is targeting to commission by 31st March 2029."
+     }
+    ],
+    "watch": "The implied margin is very high for a new entrant that must qualify with auto customers, and the timeline has already moved."
+   },
+   {
+    "name": "Hot strip mill (HR coil) at Jamuria",
+    "kind": "capacity",
+    "what": "This is a 1.58 MT steel melt shop plus thin-slab hot strip mill costing ₹5,400 crore, of which ₹1,020 crore had been incurred by September 2026. It will consume the company's own pig iron and sponge iron and feed its cold-rolling and colour-coating lines. It moves the company into hot-rolled flat steel, a product it does not make today.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Part of the capex announced in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5400,
+     "target": "Expected FY31E HR coil sales of 1.09 MT (P1); plant 'going to be commissioned by 2028' (T1)",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for HR coil separately. It sits within the FY31E carbon steel revenue of ₹17,933 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a volume target (1.09 MT of HR coil sales in FY31E) is stated, with no revenue figure.",
+    "earnings_effect": "Management says all new businesses earn above ₹10,000 EBITDA per tonne. The FY31 plan shows carbon steel's EBITDA share falling from 73% to 46%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Since we are growing in the HR flat product, which the plant of Jamuria is going to be commissioned by 2028, we just don't want to be 1.5 million, 2 million ton player."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are seeing now, presently, there's a huge shortage of HR."
+     }
+    ],
+    "watch": "This is the largest single project and exposes the company more to cyclical commodity flat steel, which analysts on T1 questioned."
+   },
+   {
+    "name": "Aluminium foil expansion, FRP backward integration and new foil products",
+    "kind": "capacity",
+    "what": "An 18,000 TPA foil plant at Sambalpur started commercial production on 16 July 2026, taking foil capacity to about 42,000 TPA. A 60,000 TPA flat-rolled products plant will make the company's own foil stock. The ₹800 crore downstream programme also adds fin stock and EV battery foil. Management says it is qualified with 2–3 battery customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Foil business since FY22; Sambalpur foil commissioned July 2026; FRP pending",
+    "numbers": {
+     "revenue_cr": 821,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": "FY31E aluminium revenue ₹2,331 crore and EBITDA ₹277 crore on 47,100 MT (P1)",
+     "market": null
+    },
+    "numbers_note": "In Q2 FY27, aluminium volume rose 3% and realisation 27.7% year on year (T1). P1 shows the aluminium programme at ₹550 crore, excluding the already-commissioned foil plant, while T1 and P2 give ₹800 crore. The battery foil plant is ₹25 crore for 0.005 MMTPA.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY31E aluminium revenue of ₹2,331 crore is about 11% of current sales of ₹21,076 crore and 5% of projected FY31 revenue. Today it is ₹821 crore, about 5% of sales.",
+    "earnings_effect": "Highest-margin segment: ₹48,578 EBITDA per tonne in Q2 FY27, against management's stated ~₹40,000. Own foil stock is expected to lift margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In July, we commissioned 18,000 tons per annum of aluminum foil facility at Sambalpur, taking total foil capacity to approximately 42,000 tons per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "The INR800 crores of downstream aluminum program also includes a planned 60,000 tons per annum of FRP facility, which strengthens our backward integration and reduce dependency on external foil stock and supports margins improving."
+     },
+     {
+      "doc": "T3",
+      "quote": "2 to 3 customers are there."
+     }
+    ],
+    "watch": "Current margins are helped by Middle East supply disruption that may not last. The FRP plant has slipped from a September launch to 'soon', and battery foil revenue is unquantified."
+   },
+   {
+    "name": "Colour-coated / CRM flat steel Phase II",
+    "kind": "capacity",
+    "what": "Phase II of the Jamuria cold-rolling and colour-coating complex started commercial production on 16 April 2026. It lifts capacity from 0.25 to 0.40 MTPA of roofing sheets, galvalume and colour-coated products sold under SEL Tiger. Carbon-steel flat volumes more than doubled year on year in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Phase I in FY25–26; Phase II April 2026",
+    "numbers": {
+     "revenue_cr": 1242,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 7,
+     "growth_pct": 109.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 603,
+     "target": "FY31E CRM revenue ₹2,976 crore and EBITDA ₹645 crore (P1)",
+     "market": null
+    },
+    "numbers_note": "The 109.7% figure is year-on-year growth in Q2 FY27 carbon-steel flat volume (P1), not revenue. The ₹603 crore is the total CRM greenfield capex in P2.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY31E CRM revenue of ₹2,976 crore is about 14% of current sales. Q2 FY27 flat volume of 81,493 t at ₹85,111/t is already about ₹694 crore a quarter.",
+    "earnings_effect": "CR coil EBITDA was ₹8,394 per tonne in Q2 FY27, above carbon steel at ₹7,446. Management guided ₹10,000–11,000 per tonne for FY27.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "With the commissioning of Phase II, the Company has added an incremental capacity of 0.15 Million Tonnes Per Annum (MTPA) for Colour Coated Sheets."
+     },
+     {
+      "doc": "T1",
+      "quote": "The carbon steel flat product sales more than double year-on-year basis to approximately 81,500 tons, while stainless steel volume grew by 20.7% to approximately 29,850 tons."
+     }
+    ],
+    "watch": "Competitors are adding coated lines (raised on T1), and the company buys HR feedstock until its own mill arrives."
+   },
+   {
+    "name": "Railway wagon manufacturing",
+    "kind": "business_line",
+    "what": "This is a greenfield wagon plant at Kharagpur under subsidiary Ramsarup Industries, costing ₹200 crore for 4,800 wagons a year in two phases. It uses the company's own steel and its captive railway siding. ₹88 crore had been spent by September 2026, and Phase 1 is 'expected to commence soon'.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in the January 2026 capex",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "FY31E revenue ₹1,788 crore and EBITDA ₹180 crore on 4,704 wagons (P1)",
+     "market": null
+    },
+    "numbers_note": "P2 expected Phase 1 operations in September 2026; P1 (Oct 2026) says only 'soon'. No wagon orders are disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY31E wagon revenue of ₹1,788 crore is about 8.5% of current sales and 4% of projected FY31 revenue.",
+    "earnings_effect": "Lower margin than the group: FY31E EBITDA of ₹180 crore on ₹1,788 crore revenue, about 10%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "like it is a very low capex, like the total capex is close to hardly INR200 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Phase 1 operations expected to commence soon"
+     }
+    ],
+    "watch": "No orders are disclosed, and wagons depend on Indian Railways tenders in a market where the company has no track record."
+   },
+   {
+    "name": "Phutamura captive coal block (via 51% of Alom Solar)",
+    "kind": "acquisition",
+    "what": "The company is acquiring 51% of Alom Solar Private Limited, which won the Phutamura coal block in Chhattisgarh (about 170 MT of estimated reserves). Project capex is ₹360 crore, with the company's share about ₹184–185 crore. Production is expected from July 2027 and will supply captive coal for power and steel.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 360,
+     "target": "Incremental EBITDA of about ₹400 crore by FY31",
+     "market": null
+    },
+    "numbers_note": "The company's share of capex is ₹183.6 crore (P1), or 'close to INR185 crores' (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The coal is captive, so it lowers costs rather than adding external sales. No revenue figure is given.",
+    "earnings_effect": "About ₹400 crore of incremental EBITDA by FY31, equal to about 17% of FY26 operating EBITDA of ₹2,333 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With estimate reserve of 170 million tons and the production expected by July 2027, the block will support long-term captive coal requirement and reduce the dependency on the external sources."
+     },
+     {
+      "doc": "T1",
+      "quote": "The estimated capex for the said project is going to be INR360 crores, where our share is going to be close to INR185 crores. An initiative is expected to generate an incremental EBITDA of close to INR400 crores by FY31."
+     }
+    ],
+    "watch": "Mining is new to the company. Coal-mine start-ups often face clearance delays, and a separate ED attachment of ₹159.51 crore relates to an illegal-coal-mining probe (F026)."
+   },
+   {
+    "name": "Maharashtra 9 MTPA integrated steel complex",
+    "kind": "capacity",
+    "what": "The company signed a non-binding MoU with the Government of Maharashtra on 1 October 2026 for a 9 MTPA, ₹50,000 crore integrated steel complex in Chandrapur. The first phase would be 4.5–5 MT. Management says land acquisition will take 1–1.5 years and execution will come only after 2029–30.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50000,
+     "target": "9 MTPA over 8–10 years, first phase 4.5–5 MT",
+     "market": null
+    },
+    "numbers_note": "The ₹50,000 crore investment is stated in the MoU; nothing has been committed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing will be built within three years, and no revenue guidance is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F065",
+      "quote": "has entered into a non-binding Memorandum of Understanding (MoU) with the Government of Maharashtra on October 1, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, our total business plan for Maharashtra for 9 million tons is going to be done in 8 to 10 years, one."
+     }
+    ],
+    "watch": "The project is non-binding, bigger than the whole current capex programme, and would test the company's no-debt policy."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-31",
+    "kind": "acquisition",
+    "with": "Alom Solar Private Limited",
+    "what": "Proposed 51% controlling stake in the successful bidder for the Phutamura coal block.",
+    "opens": "Captive coal mining.",
+    "value_cr": 183.6,
+    "doc": "T1",
+    "quote": "One more development during the quarter was proposed by acquiring 51% controlling stake in a company called Alom Solar Private Limited, the successful bidder for the Phutamura coal block in Chhattisgarh, advance our strategy to create integrated operation."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "mou",
+    "with": "Government of Maharashtra",
+    "what": "Non-binding MoU for a 9 MTPA, ₹50,000 crore steel complex at Chandrapur.",
+    "opens": "A new geography and access to Gadchiroli iron ore.",
+    "value_cr": 50000,
+    "doc": "F065",
+    "quote": "has entered into a non-binding Memorandum of Understanding (MoU) with the Government of Maharashtra on October 1, 2026."
+   },
+   {
+    "date": "2026-06-18",
+    "kind": "acquisition",
+    "with": "Emerge Green Power Private Limited",
+    "what": "26% equity stake plus a solar power purchase agreement, making the company a captive user.",
+    "opens": "Lower-cost renewable power on an opex model.",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Shyam Metalics and Energy Limited (SMEL) has acquired 26% Equity Share Capital in Emerge Green Power Private Limited (EGPPL) and consequently become an Associate Company of the Company."
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "acquisition",
+    "with": "Shree Venkateshwara Electrocast Private Limited",
+    "what": "NCLT-approved merger into subsidiary Shyam Sel and Power.",
+    "opens": "Consolidates aluminium foil operations; over ₹15 crore of tax benefit from carried-forward losses.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "As a part of our efforts to streamline operation, the NCLT has also approved the amalgamation of Shree Venkateshwara Electro steel cast into a Shyam Sel Limited consolidating our aluminum foil operations."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "acquisition",
+    "with": "Ramsarup Industries Limited",
+    "what": "Preferential allotment raising the group's holding in this existing step-down subsidiary to 98.06%.",
+    "opens": "Funds the Kharagpur SBQ, blast furnace and wagon projects housed in Ramsarup.",
+    "value_cr": null,
+    "doc": "F079",
+    "quote": "SSPL directly holds 95.15% of the paid-up equity share capital of RIL"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian steel demand is growing about 8% a year while global demand is flat.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India remains the major source of growth with the demand expected to increase 7.9% in 2026 and 8% in 2027."
+   },
+   {
+    "condition": "Shortage of hot-rolled coil in India.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing now, presently, there's a huge shortage of HR."
+   },
+   {
+    "condition": "Safeguard duty on steel imports, with prices rising from January 2026.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "On the regulatory side, we welcome the decision to impose the safeguard duty on steel import."
+   },
+   {
+    "condition": "Middle East disruption has shut foreign aluminium foil plants and lifted demand and prices for the company's foil.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "aluminum is good because of the lot of disruption in the Middle East."
+   },
+   {
+    "condition": "Raw material costs have risen after the oil disruption; management says this has largely been passed through.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The raw material prices have gone up."
+   }
+  ],
+  "summary": "Shyam Metalics is moving from commodity iron and long steel towards value-added and new metals, all funded internally under a total planned capex of ₹18,785 crore, of which ₹8,864 crore is still to be spent. Two things are already showing in the numbers. Colour-coated and cold-rolled flat steel more than doubled its volume after a capacity step-up in April 2026. Aluminium foil now has 42,000 TPA of capacity and earns about ₹48,600 EBITDA per tonne. The bigger pieces are still being built for 2028–29: a 1.58 MT hot strip mill, a stainless flat complex targeting ₹11,969 crore revenue in FY31, a ₹900 crore SBQ auto-steel mill targeting ₹4,704 crore, and a wagon plant targeting ₹1,788 crore. A captive coal block is also expected to add about ₹400 crore of EBITDA by FY31. Against today's ₹21,076 crore of sales these targets are large, and the company's FY31 plan shows revenue rising to ₹42,647 crore and EBITDA to ₹6,636 crore. In that plan, stainless steel and SBQ would carry 34% of EBITDA. Most of this is unproven: the main plants commission only around March 2029, no wagon or SBQ orders are disclosed, and current aluminium and stainless margins are helped by price conditions. Q2 FY27 PAT growth was also flattered by the depreciation-method change. The Maharashtra 9 MTPA MoU is non-binding and a post-2029 idea.",
+  "nothing_new_because": null
+ }
+}

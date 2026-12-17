@@ -1,0 +1,581 @@
+{
+ "symbol": "EMIL",
+ "stamp": "a4633f230e52dbe8d63b76ccedf7faa3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:33",
+ "usage": {
+  "input": 126114,
+  "output": 7479,
+  "seconds": 60
+ },
+ "cost_usd": 0.6540360000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8172.0,
+   "sales_prev_ttm_cr": 6799.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1900.0,
+   "sales_growth_latest_quarter": 0.19421747328724082,
+   "opm_pct": 7.0,
+   "industry": "Diversified Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 664
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854340",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736856",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643799",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532291",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444607",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846947",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730942",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Electronics Mart India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434596",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106447581",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455165",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106470554",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106478536",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106497456",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106507242",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — the company has submitted the unaudited financial results for the third quarter ended 31st December 2025",
+    "doc_id": "106526056",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106526133",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106564404",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106578671",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106619163",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Electronics Mart India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635833",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"EMIL informed the exchange about the press release on financial results for the period ended 31st March 2026\".",
+    "doc_id": "106636096",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106657767",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106661054",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Closure of operations — Closure of operations",
+    "doc_id": "106668800",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106669919",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106680104",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106693621",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106711157",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Electronics Mart India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730846",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press release for unaudited financial results for Q1 FY 2026-27\".",
+    "doc_id": "106730878",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 29, 2026 for (I) Approval of Annual Report for the FY 2025-26, and (II) Calling the 08th AGM of the Company along with Approval of the Notice of the AGM.",
+    "doc_id": "106761326",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Closure of operations — Closure of operations",
+    "doc_id": "106762935",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — the Integrated Annual Report for the Financial Year 2025-26",
+    "doc_id": "106764852",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — letter dispatched to Members providing web link of the Integrated Annual Report for the FY 2025-26",
+    "doc_id": "106776619",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106786296",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106842344",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Electronics Mart India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846827",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — the press release dated 05th November 2026 for the un-audited financial results for the second quarter and first half year ended 30th September 2026.",
+    "doc_id": "106846885",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106866139",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — the incorporation of a Joint Venture/Associate Company.",
+    "doc_id": "106870421",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — the detailed information on the incorporation of Joint-Venture/Associate Company - BYSK Retail Private Limited and the investment made therein.",
+    "doc_id": "106880214",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106884032",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106885249",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106885648",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106886199",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Electronics Mart India Ltd. (EMIL) is a consumer electronics and durables retailer. It runs mainly company-operated multi-brand stores under the Bajaj Electronics and Electronics Mart names, plus a few specialist and exclusive-brand stores. At the end of September 2026 it had 229 stores (222 multi-brand, 7 exclusive-brand) across Hyderabad, upcountry Telangana, Andhra Pradesh and Delhi NCR, and the South cluster supplies most of its sales. In H1 FY27, mobiles were 45% of product revenue, large appliances (TVs, ACs, refrigerators, washing machines) 41%, and small appliances, IT and others 14%. Sales for the last four quarters to September 2026 were ₹8,172 crore.",
+  "new": [
+   {
+    "name": "Entry into West Bengal (Kolkata cluster)",
+    "kind": "geography",
+    "what": "West Bengal is EMIL's first new state cluster since it entered NCR in 2022. Before opening, the company hired and trained a Kolkata team and signed 22 properties. It opened its first three Kolkata stores on 10, 12 and 14 December 2026. Management plans about 30 stores in Kolkata over the next 24 months and will buy some properties instead of leasing them.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First store opened 10 December 2026 (Park Street, Kolkata)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "5 stores will be operational by Diwali. And by 31st of March, by end of Q4 FY27, we should be operational by 10 to 12 stores. (Q1 call); The next 24 months, 30 stores you can consider.",
+     "market": "it is 1/3 the size of NCR region"
+    },
+    "numbers_note": "The ₹50 crore capex is the stated spend on buying properties in Kolkata this year. Separately, the Q4 FY26 call said Kolkata real-estate acquisition would not exceed about ₹100 crore over 12-14 months. Store fit-out capex is about ₹2.5 crore per 10,000 sq ft store. The opening timeline slipped twice: in August management guided 5 stores by Diwali, and on the 5 November call it said 4-5 stores by mid-November. The filings show the first store opened only on 10 December.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "NCR, with about 35 stores, made about ₹585-590 crore in FY26, roughly 8% of FY26 sales of ₹7,183 crore, and is targeted at ₹800+ crore in FY27. Management says West Bengal is one-third the size of NCR and plans about 30 stores there in two years, so within three years it is likely to be a smaller share of the current ₹8,172 crore than NCR is today.",
+    "earnings_effect": "This is an investment phase. Employee costs rose about 18% year on year partly because the Kolkata team was hired months ahead of opening. Management expects a 12-14 month learning cycle in a new market. It also says payback should be quicker than in the North, where H1 FY27 store-level EBITDA margin was 3.4% against 9.3% in the South.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "has commenced the commercial operations of a new multi-brand consumer electronics store in Kolkata, West Bengal, on 10th December 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "Kolkata, though we signed up 22 properties, out of which 15 will open up in another three quarters or two quarters."
+     },
+     {
+      "doc": "T2",
+      "quote": "another INR 50-odd crores would be the investment that would go through in buying out properties in Kolkata."
+     }
+    ],
+    "watch": "Opening dates have already slipped. EMIL's last new cluster, NCR, took about three years to approach even low single-digit margins, and the same could happen in Kolkata."
+   },
+   {
+    "name": "BYSK Retail – furniture retail joint venture",
+    "kind": "partnership",
+    "what": "In November 2026 EMIL subscribed to 50% of BYSK Retail Private Limited, a newly incorporated furniture retail brand, which became a joint venture or associate of EMIL. The company describes this as a step into allied retail categories beyond consumer electronics and durables. It follows a December 2025 board authority to explore organic and inorganic expansion.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Incorporated 25 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The amount invested is not given in the parts of the filings available here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, investment size, store plan or target is given. As a 50% joint venture or associate, its sales may also not be consolidated line by line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "has subscribed to 50% of the paid-up share capital of BYSK Retail Private Limited, which has been incorporated on 25th November 2026"
+     },
+     {
+      "doc": "F034",
+      "quote": "has invested in BYSK Retail Private Limited (BYSK), a furniture retail brand, as part of its strategy to selectively explore opportunities in allied retail categories."
+     }
+    ],
+    "watch": "Furniture is a category EMIL has never run, and the documents give no size, partner details or plan by which to judge it."
+   },
+   {
+    "name": "Premium and emerging categories (built-in appliances, dishwashers, audio, accessories, smart home)",
+    "kind": "product",
+    "what": "EMIL is building up newer, higher-margin categories. These include built-in kitchen appliances, dishwashers, premium audio, accessories, and smart-home and home-cinema products, sold partly through specialist formats such as Kitchen Stories, Easy Kitchens and Audio & Beyond. In Q2 FY27 these categories grew at strong double-digit rates. Management says they lift gross margin but are still small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built up over FY26-FY27, helped by the GST cut of September 2025",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "expected contribution (management said ₹50-100 crore), period not specified",
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A contribution of INR50 crores-INR100 crores will come from them.",
+     "market": null
+    },
+    "numbers_note": "The 35% growth is for built-in appliances in Q2 FY27. Dishwashers grew 41%, tablets 52% and wearables 26%. The revenue figure is the top of management's stated ₹50-100 crore range.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management's stated ₹50-100 crore against ₹8,172 crore of trailing sales is about 0.6-1.2%. Management itself said it 'will not move the needle'.",
+    "earnings_effect": "Higher gross margin than the core mix, per management, though too small to change overall margin much.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Built-in appliances grew at 35%, dishwashers grew at 41%, tablets grew at 52%, and wearables grew at 26%."
+     },
+     {
+      "doc": "T2",
+      "quote": "A contribution of INR50 crores-INR100 crores will come from them. But it will not move the needle at INR10,000 crores number."
+     },
+     {
+      "doc": "T3",
+      "quote": "these product categories have a higher gross margin, and that is helping us improve."
+     }
+    ],
+    "watch": "These categories grow from a very small base and depend on premium consumer demand holding up."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-25",
+    "kind": "joint_venture",
+    "with": "BYSK Retail Private Limited",
+    "what": "50% subscription in a newly incorporated furniture retail company",
+    "opens": "Furniture retail, a category allied to but outside consumer electronics",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "has subscribed to 50% of the paid-up share capital of BYSK Retail Private Limited, which has been incorporated on 25th November 2026"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Niche international home-cinema, audio and smart-home brands (e.g. Bang & Olufsen, Hisense, Trinnov Audio) via the Smart Home Expo",
+    "what": "Tie-ups with global premium brands showcased at the company-powered Smart Home Expo",
+    "opens": "Premium home cinema, audio and connected-home ranges",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Deepened partnerships with several niche and leading international brands spanning home cinema, audio, and connected home ecosystems"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Memory-chip shortages are pushing up prices of mobiles and laptops. Buying stock before price increases and selling after them added about 150 bps to gross margin in Q1 FY27 and about 30 bps in Q2. Management does not expect this gain to repeat in H2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "All these put together, we had definitely 30 bps of advantage because of this price escalations in mobile category."
+   },
+   {
+    "condition": "The same price rises are cutting volumes of entry-level phones and laptops. EMIL is less exposed because it mainly sells premium models.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We've definitely seen jump in ASP in that category and decline in the volume in that segment."
+   },
+   {
+    "condition": "An extended summer carried AC sales into Q2, which is normally a lean season for ACs.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Air conditioners grew at 52% as the extended summer carried into a quarter."
+   },
+   {
+    "condition": "Last year's GST rate cut created a high base for TVs, so TV sales are expected to be flat this festive season.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "except for televisions, which are going to be a little more flattish because last year we saw a lot of pent-up demand and televisions booming"
+   },
+   {
+    "condition": "Unorganized players are losing share to organized retailers in EMIL's markets.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And now we are seeing a trend of unorganized players moving out and organized players taking over."
+   }
+  ],
+  "summary": "EMIL remains a regional electronics and appliance retailer, and most of its recent jump came from the core business: H1 FY27 revenue rose 30% and EBITDA nearly doubled, helped by a strong summer and a temporary chip-driven price gain on inventory. The main genuinely new thing is West Bengal. Its first three Kolkata stores opened in December 2026, with about 30 stores planned over 24 months and about ₹50 crore of property purchases this year. Management sizes West Bengal at one-third of NCR, which today is roughly 8% of sales, so the cluster can probably reach 2-5% of sales in about three years. In the meantime it costs money, through staff hired ahead of openings and slow early margins. EMIL has also taken a 50% stake in BYSK Retail, a new furniture retail venture, but disclosed no figures to size it by. Premium categories such as built-in appliances, dishwashers and audio are growing fast and carry higher margins, but management puts them at only ₹50-100 crore, under 2% of sales. The chip-driven gross-margin windfall is explicitly temporary, management guides gross margin back to about 15% in H2, and the Kolkata timeline has already slipped.",
+  "nothing_new_because": null
+ }
+}

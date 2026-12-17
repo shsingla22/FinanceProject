@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## DEEPAKNTR — Deepak Nitrite Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Executive Director & Chief Executive Officer** | Maulik Mehta (end of term; last day 2026-05-08) | — not named | seat vacant — no successor named | 2026-04-03 |
 
-- **Why Maulik Mehta is leaving, in the filing's words:** “Completion of term as Executive Director & CEO of the Company on 8th May 2026.” Stays on as: Deputy Managing Director of the Company, with effect from 9th May 2026 for a period of 5 (five) years.
+- **Why Maulik Mehta is leaving, in the filing's words:** “Completion of term as Executive Director & CEO of the Company on 8th May 2026.” Stays on as: Deputy Managing Director (re-appointed and elevated for 5 years with effect from 2026-05-09).
 - In the documents: “Accordingly, Shri Mautik Mehta has ceased to be the Executive Director & Chief Executive officer of the Company upon completion of his previous tenure on 8th May, 2026.” — [2026-05-09 Change in Management](https://nsearchives.nseindia.com/corporate/DEEPAKNTR_09052026110206_NSECEOCESSATION.pdf) · [2026-04-03 Change in Director(s)](https://nsearchives.nseindia.com/corporate/DEEPAKNTR_03042026190235_NSE-3-4-2026.pdf)
 
 *All 2 filing(s) read for the seats:* [2026-05-09 Change in Management](https://nsearchives.nseindia.com/corporate/DEEPAKNTR_09052026110206_NSECEOCESSATION.pdf) · [2026-04-03 Change in Director(s)](https://nsearchives.nseindia.com/corporate/DEEPAKNTR_03042026190235_NSE-3-4-2026.pdf)
@@ -36,8 +36,6 @@
 | Working-capital days | 70.0 | 64.0 | 61.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/DEEPAKNTR.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹1,377.70 on 2026-04-02 (the close before) → ₹1,521.80 on 2026-11-26: **+10.5%**; Nifty 500 +15.0% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

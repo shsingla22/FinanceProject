@@ -186,11 +186,11 @@ From the documents:
 - *call of 23 Oct 2026* — “Now if you look at the themes that we are seeing in the financial services, vendor consolidation in pockets is still a big thing.”
 - *call of 27 Jan 2026* — “In addition, there was a one-time impact of 230 basis points on EBIT margin on account of increased provisioning for gratuity and leave encashment in accordance with the New Labour Code announced by the Government of India.”
 
-**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 25 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

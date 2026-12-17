@@ -1,0 +1,677 @@
+{
+ "symbol": "ACI",
+ "stamp": "a2d9dbb93c0d1e824ceba84a8660f0c2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:23",
+ "usage": {
+  "input": 130133,
+  "output": 14904,
+  "seconds": 117
+ },
+ "cost_usd": 0.818612,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1180.0,
+   "sales_prev_ttm_cr": 1113.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 297.0,
+   "sales_growth_latest_quarter": 0.27467811158798283,
+   "opm_pct": 24.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 767
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851447",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731210",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629931",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529465",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452143",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840596",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106721014",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board Meeting outcome",
+    "doc_id": "106445662",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Agreements — Agreements",
+    "doc_id": "106473033",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Management — changes in the Board Composition & Changes in Senior Management Personnel",
+    "doc_id": "106501228",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Archean Chemical Industries Limited has submitted to the Exchange, the Unaudited financial results (Standalone and Consolidated) for the Quarter and Nine Months ended December 31, 2025.",
+    "doc_id": "106520385",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Memorandum of Understanding with the Government of Gujarat",
+    "doc_id": "106528865",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Amalgamation/Merger — The Board of Archean Chemical Industries Limited, has approved the Merger of Idealis Chemicals Private Limited (Wholly Owned Subsidiary of the Company) with Idealis Mudchemie Private Limited (Wholly Owned Subsidiary of Idealis Chemicals Private Limited).",
+    "doc_id": "106561640",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106570021",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Large Corporte Disclosure'.",
+    "doc_id": "106606221",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Archean Chemical Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617861",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106617863",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — The Board of Directors in its meeting held on May 11, 2026, considered and recommend a finaldividend of Rs 2.50/- per equity share of Rs. 2/- each (125%) for the financial year ended March31, 2026, out of the profits of the Company, which shall be paid/despatched within 30 dayssubject to the approval of the Members at the ensuing Annual General Meeting of the Company.Pursuant to Regulation 42 of S",
+    "doc_id": "106617864",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Revision in Large Corporate Disclosure'.",
+    "doc_id": "106617869",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Agreements — Fiscal Support Agreement by SiCSem Private Limited (Subsidiary of Archean Chemical Industries Limited) with the India Semiconductor Mission (\"ISM\"),",
+    "doc_id": "106619347",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Agreements — Execution of Fiscal Support Agreement by SiCSem Private Limited (Subsidiary of Archean Chemical Industries Limited) with the India Semiconductor Mission (\"ISM\")",
+    "doc_id": "106619379",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106647917",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Disclosure of material issue — Archean Chemical Industries Limited has informed regarding subscription to the rights issue of equity shares of its wholly owned subsidiary, Acume Chemicals Private Limited ( Acume Chemicals ).",
+    "doc_id": "106648958",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Appointment — Re-Appointment of Mr. Kandheri Munuswamy Mohandass, Mr. Chittoor Ghatambu Sethuram as Non- Executive Independent Director of the company and M/S. PKF Sridhar & Santhanam LLP as statutory auditors of the Company in the 17th Annual General Meeting of the Company held on Jun 12, 2026.",
+    "doc_id": "106662366",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106683751",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106699068",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — clarification on increase in the volume movement of security",
+    "doc_id": "106700717",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Archean Chemical Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718022",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Archean Chemical Industries Limited has submitted to the Exchange, the unaudited financial results for the quarter ended & half year ended September 30, 2026.",
+    "doc_id": "106834984",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Signing of MOU with Andhra Pradesh Economic Development Board",
+    "doc_id": "106858895",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — appointment of CEO in SiCSem Private Limited",
+    "doc_id": "106869926",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Archean Chemical Industries makes marine chemicals from sea brine at Hajipir in the Rann of Kutch: industrial salt, elemental bromine and sulphate of potash (SOP). It sells mainly to export customers; exports were 79% of standalone revenue in Q2 FY27. In that quarter industrial salt was about 55% of standalone revenue, bromine about 44% and SOP about 1%. Subsidiaries make bromine derivatives (Acume Chemicals) and oilfield mud chemicals (Idealis Mudchemie, the former Oren Hydrocarbons), and a silicon carbide semiconductor fab is being built in Odisha (SiCSem). Consolidated FY26 revenue was about ₹1,108 crore.",
+  "new": [
+   {
+    "name": "SiCSem silicon carbide semiconductor fab and ATMP unit, Odisha",
+    "kind": "business_line",
+    "what": "SiCSem is a 70%-owned step-down subsidiary building India's first ISM-approved commercial compound semiconductor fab and assembly/packaging unit at Info Valley, Bhubaneswar. Its products will be silicon carbide MOSFETs and power devices. The Fiscal Support Agreement with the India Semiconductor Mission was signed on 11 May 2026. The environmental clearance came in mid-October 2026, civil construction has started and the first equipment consignments are shipping. It is a large bet outside the company's chemicals business and will be funded largely with new debt.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "ISM approval and groundbreaking in November 2025; FSA signed 11 May 2026; construction started in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2067,
+     "target": "Annual capacity of 60,000 wafers and packaging capacity of 96 million units; construction of around 18 to 24 months (about 24 months end-to-end)",
+     "market": "The SiC market is forecast to grow at a 26% CAGR through 2030 reaching to USD 14+ Bn"
+    },
+    "numbers_note": "The FSA filing states a project cost of about ₹2,067 crore. The MD put it at about US$240 million in T1, with a little under half of that coming from ISM support. About ₹462.8 crore had been invested year-to-date. Archean expects to invest a further ₹1,000–1,100 crore, mostly debt-funded and front-loaded. No revenue target is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (60,000 wafers a year) and project cost (₹2,067 crore) but no revenue or pricing. Production is also more than two years away, so its share of sales about three years out cannot be sized from the documents.",
+    "earnings_effect": "This is an investment phase. Neun/SiCSem posted an EBITDA loss of ₹1.7 crore in Q2 FY27. About ₹1,000–1,100 crore of new debt is planned for the project, which will raise finance costs before any revenue arrives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In mid-October, we also got the EC for the project, and obviously, first consignments of equipment have started shipping from dispatch locations and should start arriving at our sites in due course."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is largely going to be funded through debt, right? Archean Chemical will take debt to fund a large part of that."
+     },
+     {
+      "doc": "P1",
+      "quote": "60,000 wafers & packaging capacity of 96 million units"
+     }
+    ],
+    "watch": "The company has no semiconductor track record, talent is described as scarce, and the timelines have already moved from 24–30 months to 18–24 months of construction; debt-funded spending comes before any revenue."
+   },
+   {
+    "name": "Bromine derivatives (Acume Chemicals)",
+    "kind": "business_line",
+    "what": "Acume converts the company's own bromine into clear brine fluids (calcium and sodium bromide), organic bromides such as NPBr, a PTA catalyst and zinc bromide. The plant is at Jhagadia, with 5,000 MTPA of PTA catalyst capacity and 13,000 MTPA of clear brine fluid capacity. Revenue grew 81% year-on-year in Q2 FY27, four new products were commercialised in the quarter and eight more are in development. Exports to Southeast and East Asia began and made up about 15% of volume. The parent has approved up to ₹170 crore of new equity.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Plant commissioned around FY25; revenue up nearly 300% in FY26; first EBITDA-positive quarter in Q1 FY27",
+    "numbers": {
+     "revenue_cr": 36,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹65.8 crore; FY26: ₹81 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 81,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "about 40% capacity utilisation now; management earlier targeted 60% to 70% utilisation; 'we are expecting to obviously continue to see that increase over the next couple of quarters'",
+     "market": null
+    },
+    "numbers_note": "The ₹250 crore is the direct capex originally envisaged for bromine derivatives, of which close to ₹190 crore had been spent by November 2025 (T5). It is separate from the rights-issue investment of up to ₹170 crore (F016).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "H1 FY27 revenue of ₹65.8 crore annualises to about ₹130 crore, roughly 11% of last-twelve-month sales of ₹1,180 crore, at about 40% utilisation. Reaching the stated 60–70% utilisation would keep it above 10%.",
+    "earnings_effect": "Near break-even at the operating level: EBITDA was a loss of about ₹1 crore in Q2 FY27 and ₹0.9 crore positive for H1. The business still lost ₹12.8 crore before tax in H1. Management expects operating leverage, but a weaker organic mix weighs on margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue for the quarter was INR36 crores, up 81% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And for the quarter, we reported an EBITDA loss of around INR1 crores."
+     },
+     {
+      "doc": "F016",
+      "quote": "The Company proposes to invest an amount not exceeding Rs. 170,00,00,000 (Rupees One Hundred Seventy Crores Only), by subscribing to equity shares of Acume Chemicals, in one or more tranches, pursuant to the said rights issue."
+     }
+    ],
+    "watch": "The ramp-up has run 12–18 months behind plan, pricing has been aggressive as a new entrant, and demand for organic products from agrochemicals is weak."
+   },
+   {
+    "name": "Oilfield mud chemicals (Idealis Mudchemie, former Oren Hydrocarbons)",
+    "kind": "acquisition",
+    "what": "The company bought Oren Hydrocarbons out of NCLT liquidation for about ₹76.9 crore to make drilling-fluid products such as starch, PAC, bentonite and barite. Three plants have been commissioned and customer trials are under way, but only occasional campaign orders have come in. The Gujarat bentonite plant, expected to give 40–45% of volume, is still waiting for state approvals. It is a new end-market (oil and gas drilling) for the company.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Acquired in FY25 (renamed 9 October 2024); three plants commissioned over the 12 months to Q1 FY27",
+    "numbers": {
+     "revenue_cr": 0.4,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 76.9,
+     "target": "'by Q1 next year, we should really be able to start ramping up the business'; the original acquisition estimate was INR150 crores of revenues",
+     "market": null
+    },
+    "numbers_note": "₹76.9 crore is the acquisition consideration (Rs. 7,690.74 lakhs), not new capex. The ₹150 crore revenue estimate dates from the acquisition and has not been reaffirmed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The original ₹150 crore revenue estimate would be about 13% of ₹1,180 crore. About 40–45% of it depends on the Gujarat bentonite plant, which is still blocked, so the unblocked part is roughly ₹80–90 crore (about 7%).",
+    "earnings_effect": "Loss-making: EBITDA was a loss of ₹2.7 crore and pre-tax loss ₹8.1 crore in H1 FY27, as the company invests ahead of revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "for the rest of this year, we are not giving a volume guidance for the business because of this uncertainty."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we remain confident that by Q1 next year, we should really be able to start ramping up the business."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think we had given a guidance of INR150 crores was basically divided across three products"
+     }
+    ],
+    "watch": "Regulatory approvals for the Gujarat plant are unresolved, and Middle East oil and gas demand has kept orders to occasional campaigns."
+   },
+   {
+    "name": "Sulphate of potash re-engineered process",
+    "kind": "product",
+    "what": "SOP, a chloride-free potash fertiliser, has been made since 2015 but output collapsed because of feedstock problems. The company re-engineered the process: plant-scale trials converting KTMS to Schoenite succeeded, SOP fine-tuning is ongoing and the plant modification is due to be capitalised this financial year. Full-year FY27 volume guidance was cut from 9,000–10,000 tons to about 3,500–4,000 tons.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Re-engineering under way through FY26; Q1 FY27 revenue rose to ₹11.3 crore",
+    "numbers": {
+     "revenue_cr": 2.18,
+     "revenue_period": "Q2 FY27 (Q1 FY27: ₹11.3 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 3,500 to 4,000 tons for FY27; FY28 'significantly higher than what we gave as guidance this year' (9,000 to 10,000 tons); prices of about INR59,000 to INR60,000 per ton",
+     "market": "Installed capacity of 1,32,000 MTPA; India is a net importer of SOP"
+    },
+    "numbers_note": "T1 gives conflicting full-year volumes (3,500–4,000 tons in one answer, 4,500 tons in the next).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If FY28 exceeds 10,000 tons at about ₹60,000 per ton, revenue would be above ₹60 crore, about 5% of ₹1,180 crore. Full use of the 132,000-ton capacity would be far larger, but no plan for that is stated.",
+    "earnings_effect": "Earlier management called SOP the highest-margin product if prices hold; no current margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we are right now probably expecting to be around 3,500 tons for the year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. SOP, FY27 Q2, we have done 444 metric tons, and the total value was INR2.18 crores."
+     }
+    ],
+    "watch": "Feedstock throughput is behind plan and the business has a history of repeated delays."
+   },
+   {
+    "name": "Zinc bromide battery storage (Offgrid Energy Labs) and Andhra Pradesh gigafactory MoU",
+    "kind": "partnership",
+    "what": "The company holds a strategic stake in Offgrid Energy Labs, which develops zinc bromide batteries; Archean is its primary zinc bromide supplier. Offgrid opened a 10 MWh pilot line in the UK on 7 July 2026. In November 2026 Archean signed a non-binding MoU with Andhra Pradesh to explore a battery gigafactory of up to 5 GWh at Visakhapatnam, with an indicative investment of about ₹2,000 crore through a proposed SPV.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Investment announced October 2024; 18.14% stake acquired May 2025; pilot opened July 2026; MoU November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "Proposed manufacturing capacity of up to 5 GWh per annum (non-binding MoU)",
+     "market": "The global demand for stationary energy storage is expected to exceed $30 billion by 2030"
+    },
+    "numbers_note": "₹2,000 crore is the indicative gigafactory investment under a non-binding MoU, through an SPV possibly with partners. The Offgrid investment of US$12 million is about ₹102 crore at an assumed ₹85 per US$.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for zinc bromide supplies or for batteries. Management says it is too early to put specific plans around a gigafactory.",
+    "earnings_effect": "Not stated; Offgrid is an associate investment and the gigafactory is only being explored.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Offgrid has inaugurated its first Zinc Bromide based battery (ZincGel®) pilot manufacturing facility"
+     },
+     {
+      "doc": "F023",
+      "quote": "The proposed project envisages a manufacturing capacity of up to 5 GWh per annum, with an indicative investment of approximately Rs.2,000 crore"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have worked closely with them to complete REACH certification for zinc bromide supplies as well."
+     }
+    ],
+    "watch": "The pilot is unproven at scale, the MoU is non-binding, and a ₹2,000 crore project would come on top of the semiconductor spending."
+   },
+   {
+    "name": "Bromine debottlenecking and brine field expansion",
+    "kind": "capacity",
+    "what": "After weather-related recovery problems, the company is debottlenecking bromine output toward a 25,000-ton annual run rate, against about 18,000 tons historically. It is also adding 8,000 hectares of brine field, in two phases of 4,000 hectares, to the existing 16,000. The first phase is due to start operating around end-Q3 or early Q4 FY27 and feeds both salt and bromine. Bromine revenue rose 76% in Q2 FY27 on higher volumes and prices.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Recovery from mid-February 2026; brine field phase 1 in capital work in progress at September 2026",
+    "numbers": {
+     "revenue_cr": 127.5,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 76,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 volume at the lower end of 18,000–20,000 tons; run rate of around 25,000 tons next year; 40,000 tons later with the flame retardant project",
+     "market": null
+    },
+    "numbers_note": "Bromine is about 44% of standalone Q2 revenue. Of chemicals-business CWIP of about ₹80 crore, most is the brine field and SOP; no separate capex figure is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bromine is already about 44% of standalone revenue. Moving from about 18,000 tons to a 25,000-ton run rate would lift it by about 40% at stable prices of about ₹300 per kg.",
+    "earnings_effect": "Higher volume should help margins; management says recovery gains have offset sulfur and lime inflation. Capex stays within depreciation apart from the flame retardant project.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In financial terms, Bromine revenue for Q2 FY27 was INR127 crores, up 76% from the same period last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We had given earlier guidance on the fact that we expect next year to be at a run rate of around 25,000 tons, and we are on schedule there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our total brine field, when it is fully expanded, will be 24,000 hectares."
+     }
+    ],
+    "watch": "Power cuts, winter and monsoon dilution of brine have repeatedly cut output, and H1 volume of about 8,300 tons needs a much stronger H2 to reach guidance."
+   },
+   {
+    "name": "Flame retardant bromine project",
+    "kind": "business_line",
+    "what": "A planned 10,000 MTPA flame retardant plant that would take the company into a large downstream bromine market. It is to be lined up together with expanding bromine capacity toward 40,000 tons. Its status is 'Under Evaluation', and the timing has slipped from 12–18 months (stated November 2025) to somewhere between FY28 and FY29.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed since at least FY26; still under evaluation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "10,000 MTPA; 'somewhere between, I would say '27-'28 and '28-'29'",
+     "market": null
+    },
+    "numbers_note": "Its capex was earlier said to sit within the ₹250 crore derivatives plan; no separate figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only capacity (10,000 MTPA) is stated, with no price or revenue figure and no firm start date.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And then we will line up the flame retardant and the next step up on bromine together."
+     },
+     {
+      "doc": "T1",
+      "quote": "I won't timestamp it specifically, but somewhere between, I would say '27-'28 and '28-'29."
+     }
+    ],
+    "watch": "It has been delayed repeatedly and is still 'Under Evaluation' with no construction started."
+   },
+   {
+    "name": "New salt export markets (Vietnam, Oman)",
+    "kind": "geography",
+    "what": "To offset order deferrals from PVC and caustic soda customers, the company has been seeking salt customers in new regions. It won new orders from Vietnam and Oman in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "An initiative started a couple of quarters before Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or value is given for the new markets.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "during this quarter, we did see some success with some new orders from these markets, especially from Vietnam and Oman."
+     }
+    ],
+    "watch": "It is unclear whether these are repeat customers or one-off spot orders."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-02-06",
+   "doc": "T4",
+   "quote": "So we have still around 6,500 tons in backlog."
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-11",
+    "kind": "partnership",
+    "with": "India Semiconductor Mission, Government of India",
+    "what": "Fiscal Support Agreement giving government capex support to the SiCSem fab",
+    "opens": "Funding for entry into silicon carbide power semiconductors",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "has executed the Fiscal Support Agreement (\"FSA\") with the India Semiconductor Mission (\"ISM\"), on May 11, 2026, pursuant to the Semicon India Programme of the Government of India."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "mou",
+    "with": "Andhra Pradesh Economic Development Board",
+    "what": "Non-binding MoU to explore a battery energy storage gigafactory at Visakhapatnam",
+    "opens": "Battery manufacturing in India based on Offgrid's zinc bromide chemistry",
+    "value_cr": 2000,
+    "doc": "F023",
+    "quote": "to explore the establishment of a Battery Energy Storage Giga Factory at Visakhapatnam, Andhra Pradesh."
+   },
+   {
+    "date": "2026-07-07",
+    "kind": "partnership",
+    "with": "Offgrid Energy Labs Inc.",
+    "what": "Investee opened a 10 MWh zinc bromide battery pilot line in the UK; Archean is the primary zinc bromide supplier",
+    "opens": "Energy storage and pull-through demand for zinc bromide",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Offgrid has inaugurated its first Zinc Bromide based battery (ZincGel®) pilot manufacturing facility"
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "mou",
+    "with": "Government of Gujarat",
+    "what": "MoU for a captive salt jetty with 7 MMTPA throughput",
+    "opens": "Own port capacity for salt exports, potentially lowering logistics costs",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "for development of captive salt jetty and associated infrastructure with throughput of 7 MMTPA (million metric tonnes per annum) along the coastline of Gujarat."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Clas-SiC Wafer Fab Limited, UK",
+    "what": "Strategic stake with exclusive access to Clas-SiC's silicon carbide technology in India",
+    "opens": "Technology and training for the SiCSem fab",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "ACIL has made a strategic acquisition of 21.33% stake in Clas-Sic Wafer Fab Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A Middle East supply shortage pushed bromine prices up; the company's realisations rose 36% year-on-year, though spot prices have since eased",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The demand for bromine has increased sharply due to global demand-supply imbalance as a result of the conflict."
+   },
+   {
+    "condition": "Sharp inflation in diesel, sulfur, coal and propanol costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Supply shortages due to the Middle East crisis, where a lot of sulfur gets manufactured, has also resulted in a sharp increase in sulfur prices, which have more than doubled."
+   },
+   {
+    "condition": "Weak PVC and caustic soda markets leading salt customers to defer orders",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Despite a solid order book, shipments were impacted by deferrals of major or multiple orders, largely due to the state of the overall PVC and caustic soda market."
+   },
+   {
+    "condition": "Weak domestic agro and pharma demand plus competition pressuring domestic bromine prices",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Those demand trends, along with higher competitive intensity, has resulted in high pricing pressure in domestic markets."
+   },
+   {
+    "condition": "Completion of the Hajipir–port road works, which had lengthened truck trips by 15% to 30%",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It has completed, and we are now operating on the new roads effective early October."
+   }
+  ],
+  "summary": "The genuinely new parts of Archean are its subsidiaries and investments rather than its salt and bromine core. Bromine derivatives (Acume) are the only new business already visible in the numbers: ₹36 crore in Q2 FY27, up 81%, about 11% of sales on an annualised basis, and roughly break-even at the EBITDA level. The oilfield mud chemicals business bought out of NCLT has barely any revenue (₹0.4 crore in H1), with an old ₹150 crore estimate that is no longer reaffirmed. The silicon carbide fab (₹2,067 crore project, construction started, debt-funded) and the zinc bromide battery venture (pilot line in the UK, ₹2,000 crore non-binding MoU for a gigafactory) are large but have no stated revenue and are two or more years from production. Within the core, the bromine debottlenecking toward 25,000 tons and the high bromine prices caused by the Middle East shortage are the biggest near-term earnings drivers, against heavy fuel and sulfur inflation. SOP and the flame retardant project have both slipped again. The main unproven points are execution, given the company's record of delays, and the balance-sheet strain from funding the semiconductor fab mainly with debt.",
+  "nothing_new_because": null
+ }
+}

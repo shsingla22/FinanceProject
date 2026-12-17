@@ -59,7 +59,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Competition: Pressure from imports and other domestic players.”
 - *annual report, year to 31 Mar 2026* — “Shift towards green steel and renewable energy opens up opportunities for cost and brand”
 
-**Across the industry** (Iron & Steel Products): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel Products): of the 29 other companies read, 97% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,0 +1,890 @@
+{
+ "symbol": "PARKHOSPS",
+ "stamp": "f4560358b57f8049e2a334411cf55dca",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:42",
+ "usage": {
+  "input": 126854,
+  "output": 16642,
+  "seconds": 128
+ },
+ "cost_usd": 0.840256,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1857.0,
+   "sales_prev_ttm_cr": 1511.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 511.0,
+   "sales_growth_latest_quarter": 0.24634146341463414,
+   "opm_pct": 20.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 532
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866250",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733112",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624878",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515405",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858283",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106721388",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106471986",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106471987",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106471988",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Disclosure of material issue — Acquisition of Febris Multi-speciality Hospital Narela, New Delhi",
+    "doc_id": "106475870",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Outcome of Board Meeting — Board meeting held on January 05, 2026.",
+    "doc_id": "106487143",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Disclosure of material issue — Park Medi World Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106487145",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Park Medi World Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509301",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106509322",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Q3 & 9M FY26 Earnings Release \".",
+    "doc_id": "106509515",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Acquisition — update on acquisition of KPIMS Agra",
+    "doc_id": "106513441",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106545679",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553448",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106553450",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Product launch — Product launch - Launch of Hospital in Panchkula",
+    "doc_id": "106553451",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — completion of Acquisition",
+    "doc_id": "106562631",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Product launch — update on launch of Hospital in Panchkula",
+    "doc_id": "106571682",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Product launch — launch of Hospital in Panchkula",
+    "doc_id": "106585947",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106608340",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Park Medi World Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618059",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106618067",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Earnings Release for Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106618121",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624944",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Key Performance Indicators",
+    "doc_id": "106624997",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Acquisition — incorporation of step down subsidiary",
+    "doc_id": "106631547",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 25, 2026.",
+    "doc_id": "106638460",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Acquisition — Acquisition of The Medicity Hospital, Rudrapur, Uttarakhand",
+    "doc_id": "106638461",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106656087",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106680565",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Acquisition — Update on the Acquisition of The Medicity Hospital, Rudrapur",
+    "doc_id": "106719203",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Product launch — the launch of The Medicity Hospital, Rudrapur",
+    "doc_id": "106721219",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Park Medi World Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721341",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106721342",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 03, 2026.",
+    "doc_id": "106721345",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Park Group of Hospitals declares Q1 FY 27 Unaudited Results\".",
+    "doc_id": "106721386",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106756732",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — letter to shareholders containing weblink of Annual Report and Notice of AGM for the Financial Year 2025-2026",
+    "doc_id": "106760367",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106761976",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106761977",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Re-filing of Financial Results for the Quarter Ended June 30, 2026 in Machine Readable/Searchable Format'.",
+    "doc_id": "106774634",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Acquisition — incorporation of a Wholly owned subsidiary",
+    "doc_id": "106775376",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Operations and Management Agreement with Axis Educational Society",
+    "doc_id": "106781459",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Park Group of Hospitals Wins Three Honours at Healthcare Pioneers of Delhi 2026\".",
+    "doc_id": "106786968",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106816679",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106825773",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106850399",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106850414",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Park Medi World Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858218",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Earnings Release for Q2 & H1 FY'27 Unaudited results\".",
+    "doc_id": "106858273",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — Update on the acquisition of Mehar Hospital, Zirakpur",
+    "doc_id": "106871685",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Product launch — the launch of Mehar Hospital, Zirakpur",
+    "doc_id": "106874943",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Park Medi World runs a chain of multi-super-speciality hospitals in North India for middle- and lower-income patients at affordable rates. At 30 September 2026 it had 17 hospitals with 4,290 beds across Haryana, Delhi, Punjab, Rajasthan, Uttar Pradesh and Uttarakhand. Mehar Hospital in Zirakpur was added on 1 December 2026. In-patient care made up about 93.8% of H1 FY27 revenue and out-patient care about 6.2%. Government schemes (CGHS, ECHS, ESIC, Ayushman Bharat) paid about 76% of Q2 FY27 revenue, and self-pay plus private insurance or TPA paid about 24%. High-end specialties (cardiology, neurology, oncology, urology, orthopaedics, gastroenterology) were about 64% of Q2 revenue.",
+  "new": [
+   {
+    "name": "Entry into Uttar Pradesh through the Agra acquisition (KPIMS)",
+    "kind": "geography",
+    "what": "The company bought KP Institute of Medical Sciences, a 360-bed hospital in Agra, for ₹245 crore. It reopened the hospital in February 2026 with all super-specialities. This is its first hospital in Uttar Pradesh. Management describes Agra as the western 'pivot' of a state plan that adds Kanpur, Gorakhpur and Prayagraj.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired 19 December 2025 (completed 20 March 2026); commissioned 15 February 2026",
+    "numbers": {
+     "revenue_cr": 5,
+     "revenue_period": "monthly run rate as of May 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 245,
+     "target": "current year, we are expecting a top line, it will add about INR90 crores in our top line and it will become EBITDA positive",
+     "market": "Uttar Pradesh population of 26-27 crore; Agra immediate micro market of about 21 lakh"
+    },
+    "numbers_note": "₹245 crore is the acquisition price; a further ₹7.5 crore was spent on equipment. The H1 FY27 revenue of ₹72 crore from the three new units (Agra, Panchkula, Rudrapur) is not split by unit.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated FY27 revenue of about ₹90 crore is about 4.8% of trailing sales of ₹1,857 crore. Management targets 75-80% occupancy over three years but gives no later revenue figure.",
+    "earnings_effect": "Dilutive for now. The three new units ran at negative 8% EBITDA in H1 FY27. The CFO said in May 2026 that Agra will add to revenue 'but not much on the EBITDA margin'.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The total value for this transaction is 245 crores for 360 beds."
+     },
+     {
+      "doc": "T3",
+      "quote": "So Agra we started from Feb 2026. It is, that it's already adding close to INR5 crores in our top line per month. So current year, we are expecting a top line, it will add about INR90 crores in our top line and it will become EBITDA positive."
+     },
+     {
+      "doc": "T3",
+      "quote": "by FY’28, we will have nearly 1,060 bed capacity in a state which has a population of nearly 26-27 crores."
+     }
+    ],
+    "watch": "Agra cost about ₹68 lakh per bed, roughly double the group norm, so its return depends on occupancy rising well above the roughly 30% it ran at before the acquisition."
+   },
+   {
+    "name": "Entry into Uttarakhand through The Medicity Hospital, Rudrapur",
+    "kind": "acquisition",
+    "what": "The company bought 80% of V3 Healthcare, which owns the 330-bed NABH-accredited Medicity Hospital in Rudrapur, at a ₹177 crore valuation. It relaunched the hospital on 2 August 2026, its first hospital in Uttarakhand (the company's sixth state). Management says the unit was EBITDA-positive from the start. The remaining 20% is to be bought later.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition completed 31 July 2026; launched 2 August 2026",
+    "numbers": {
+     "revenue_cr": 5,
+     "revenue_period": "monthly run rate, November 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 141.6,
+     "target": "₹7.5 crore per month by December 2026 and more than ₹10 crore per month by April 2027; about ₹100 crore in year one and about ₹140 crore the next year, with EBITDA of ₹35-36 crore",
+     "market": "Kumaon region of Uttarakhand"
+    },
+    "numbers_note": "₹141.6 crore is the consideration for 80% (₹1,416 mn) against a ₹177 crore valuation. Management expected further capex of ₹10-12 crore. Timing for buying the last 20% differs: the August presentation says 'by FY’30', while the November call says by end-FY27 or Q1 FY28.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated next-year target of ₹140 crore is about 7.5% of trailing sales of ₹1,857 crore. Against the stated FY28 group revenue guidance of about ₹2,550 crore it is about 5.5%.",
+    "earnings_effect": "Close to group margins if targets are met: the stated year-two EBITDA of ₹35-36 crore on ₹140 crore revenue is about 25%. Management says the unit was already EBITDA-positive.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "the Company has today i.e. July 31, 2026, successfully completed the acquisition of 80% shareholding of V3 Healthcare Private Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "we started from 1st August and we are already EBITDA positive. So currently, we have a run rate which is close to INR5 crores per month. And for December, we are expecting that will touch INR7.5 crores. And for April, 2027 that we are expecting it will grow more than INR10 crores per month."
+     },
+     {
+      "doc": "T2",
+      "quote": "Next year we feel that we will ramp it up to about Rs.140 crores and the EBITDA will be around Rs.35-36 crores and PAT should be around Rs.21-22 crores."
+     }
+    ],
+    "watch": "This is a new state with no nearby Park cluster, at about ₹54 lakh per bed, and the ₹140 crore target is a management projection not yet shown in reported numbers."
+   },
+   {
+    "name": "Operations-and-management (O&M) contracts: Kanpur and Gorakhpur",
+    "kind": "business_line",
+    "what": "The company is starting to run hospitals it does not own, under long-term operation and management agreements. A subsidiary signed a 28-year agreement with Axis Educational Society to run a 300-bed hospital in Kanpur, due to start in Q4 FY27. A 400-bed Gorakhpur hospital is listed as an O&M acquisition for April 2027. Management presents this as an asset-light way to add beds faster with less upfront capital.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Kanpur agreement signed 16 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Kanpur commissioning Q4 FY'27; Gorakhpur 400 beds by Apr 2027",
+     "market": "Kanpur micro market of about 20-21 lakh and Gorakhpur about 12 lakh, as stated in May 2026"
+    },
+    "numbers_note": "₹30 crore is the Kanpur investment stated in the January 2026 call. No contract value, fee structure or revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are 700 beds against 4,290 operating today, but the documents give no revenue, fee or margin figure for the O&M units.",
+    "earnings_effect": "The company says O&M 'Enables faster ramp-up with lower upfront capital intensity'. Margin economics are not stated.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "entered into operation and management agreement with Axis Educational Society (AES) for operating and managing a 300-bed multi-super speciality hospital, namely Axis Hospital and Research Centre located in Kanpur, Uttar Pradesh, for a term of 28 years."
+     },
+     {
+      "doc": "P1",
+      "quote": "Park’s 1st O&M Asset"
+     },
+     {
+      "doc": "P1",
+      "quote": "Acquisition - O&M / 400 / Apr 2027"
+     }
+    ],
+    "watch": "The company has never run an O&M asset, and the revenue-sharing terms and economics are not disclosed."
+   },
+   {
+    "name": "Prayagraj 550-bed public-private partnership (PPP) hospital",
+    "kind": "order",
+    "what": "Prayagraj Municipal Corporation awarded the company a PPP mandate to build a 550-bed multi-super-speciality hospital and run it on a 45-year lease. The company has set up a special purpose subsidiary for it. Commissioning is targeted for about November-December 2028. This is the company's first PPP hospital and part of its Uttar Pradesh plan.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Awarded 26 August 2026; SPV incorporated 8 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Commission in November 2028; 550 beds by December 2028",
+     "market": null
+    },
+    "numbers_note": "The filing states an investment of about ₹200 crore. The November call says the capex provision is ₹210 crore, of which ₹85 crore will be reimbursed by the government, leaving net capex of about ₹125-130 crore (about ₹25 lakh per bed).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The hospital opens only around December 2028, at the edge of a three-year horizon, and the documents give no revenue figure for it.",
+    "earnings_effect": "Not stated beyond the low net capex per bed. It will be in an investment phase until about 2029.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "the Company has been awarded a mandate under the Public–Private Partnership (PPP) model by the Prayagraj Municipal Corporation, Uttar Pradesh, for the development and operation of a 550-bed multi-super-speciality hospital in Prayagraj, Uttar Pradesh."
+     },
+     {
+      "doc": "F035",
+      "quote": "operate the facility under a long-term lease for a period of 45 years and entails an investment of approximately INR 200 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "550 beds for which capex provision is INR210 crores of which INR85 crores will be reimbursed by government."
+     }
+    ],
+    "watch": "Construction, the government reimbursement and a greenfield ramp-up of about four years all have to go to plan, so the hospital contributes little before FY30."
+   },
+   {
+    "name": "Tricity cluster build-out: Panchkula greenfield, Zirakpur acquisition, Mohali expansion",
+    "kind": "capacity",
+    "what": "The company opened its largest-ever greenfield hospital, 350 beds in Panchkula, on 10 April 2026 for ₹125 crore. It bought and launched the 150-bed Mehar Hospital in Zirakpur (about ₹107 crore; launched 1 December 2026). It is adding 150 beds at Mohali by September 2027. Together these take the Chandigarh Tricity cluster to about 1,000 beds.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Panchkula 10 April 2026; Zirakpur 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 232,
+     "target": "Zirakpur: FY28 revenue of about ₹70-75 crore with an EBITDA of about 25-26%",
+     "market": "Patients from J&K, Himachal Pradesh, Uttarakhand and upper Uttar Pradesh who otherwise travel to Delhi"
+    },
+    "numbers_note": "₹232 crore adds Panchkula (₹125 crore) and Zirakpur (about ₹107 crore). Mohali expansion capex is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Zirakpur alone targets ₹70-75 crore in FY28, about 4% of trailing sales of ₹1,857 crore. Panchkula's 350 greenfield beds add more over a stated four-year ramp, but no Panchkula revenue figure is given.",
+    "earnings_effect": "Near-term drag. Greenfield units take 12-15 months to break even, and the new units ran at negative 8% EBITDA in H1 FY27. Management expects new hospitals to give about 20% of FY28 revenue but only 10-12% of EBITDA.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The total capex that we have done is INR125 crores to have 350 beds."
+     },
+     {
+      "doc": "T2",
+      "quote": "first year of operations we feel that we should be able to generate a revenue of about roughly FY28, Rs.70-75 crores with an EBITDA of about 25-26%."
+     },
+     {
+      "doc": "T1",
+      "quote": "but FY28, that will contribute close to 20% of the revenue. And again, you can say about 10% to 12% of the EBITDA."
+     }
+    ],
+    "watch": "Adding about 650 beds in one regional market at once could keep occupancy low, as network occupancy has already fallen from 68% to 56%."
+   },
+   {
+    "name": "Delhi and Gurugram additions: Febris Narela (insolvency purchase) and Park Platinum",
+    "kind": "capacity",
+    "what": "The company bought the 200-bed Febris hospital in Narela, Delhi, through the insolvency process for ₹50.68 crore, for commissioning in Q4 FY27. It is also adding 100 beds at Palam Vihar, Gurugram, under the Park Platinum name, which takes the Gurugram cluster to 750 beds.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Febris acquired December 2025; Palam Vihar expansion approved 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 105,
+     "target": "Both commissioning Q4 FY'27",
+     "market": null
+    },
+    "numbers_note": "₹105 crore adds the Narela total capex of about ₹80 crore (May 2026 call) and the Palam Vihar capex of ₹25 crore. Narela was earlier slated for Q2 FY27 and has slipped to Q4 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are 300 beds in existing clusters, but no revenue figure is stated for either.",
+    "earnings_effect": "Not stated. Low capex per bed (Palam Vihar about ₹25 lakh).",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "has acquired Durha Vitrak Private Limited which owns and operates Febris Multispeciality Hospital."
+     },
+     {
+      "doc": "F028",
+      "quote": "The newly expanded facility will be branded as Park Hospital Platinum and is expected to commence its operation in November, 2026."
+     }
+    ],
+    "watch": "Both projects have already slipped: Narela from Q2 to Q4 FY27, and Park Platinum from November 2026 to Q4 FY27."
+   },
+   {
+    "name": "Shift to high-end tertiary and quaternary care (robotics, transplants, oncology)",
+    "kind": "product",
+    "what": "The company is pushing high-acuity care: robotic surgery on three da Vinci systems, kidney transplants at five hospitals, robot-assisted joint replacement and a 200-bed oncology-dedicated extension at Ambala due October 2027. High-end specialties rose to about 64% of Q2 FY27 revenue, from about 57% in FY26. This is the main driver of ARPOB (average revenue per occupied bed) growth of 12-13%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ongoing; super-speciality share up 730 bps year-on-year in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 64,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ARPOB growth guidance of 10%-12% annualised; Ambala oncology extension +200 beds by Oct 2027",
+     "market": null
+    },
+    "numbers_note": "The 64% figure is the share of revenue from high-end specialties as a group, not from a single new service.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "High-end specialties already make up about 64% of Q2 FY27 revenue, up 730 bps year-on-year.",
+    "earnings_effect": "Mixed. It lifts ARPOB, but management blamed part of the Q2 gross-margin squeeze on lower margins from the medicines and implants these procedures use, and expects this to normalise in Q3-Q4.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "High-end specialties contributed approximately 64% of the revenue in Q2 financial year 2027, up by 730 basis points year-on-year"
+     },
+     {
+      "doc": "T1",
+      "quote": "On account of this, the cost of medicines that we have used, we have in this quarter, taken a hit there in terms of not realizing the same margin on the consumption of these medicines."
+     },
+     {
+      "doc": "T2",
+      "quote": "like in Ambala, we are adding 200-beds, largely for onco-dedicated facilities with the best of worldclass radiation, surgical and onco facility."
+     }
+    ],
+    "watch": "Cost of material consumed rose 65% year-on-year in Q2, and it is unproven that the richer mix will restore the 26-27% EBITDA margin."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-26",
+    "what": "PPP mandate to build and run a 550-bed multi-super-speciality hospital on a 45-year lease (company investment of about ₹200 crore; no contract revenue value stated)",
+    "customer": "Prayagraj Municipal Corporation, Uttar Pradesh",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "the Company has been awarded a mandate under the Public–Private Partnership (PPP) model by the Prayagraj Municipal Corporation, Uttar Pradesh, for the development and operation of a 550-bed multi-super-speciality hospital in Prayagraj, Uttar Pradesh."
+   },
+   {
+    "date": "2026-09-16",
+    "what": "28-year agreement to operate and manage a 300-bed hospital in Kanpur",
+    "customer": "Axis Educational Society",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F041",
+    "quote": "entered into operation and management agreement with Axis Educational Society (AES) for operating and managing a 300-bed multi-super speciality hospital, namely Axis Hospital and Research Centre located in Kanpur, Uttar Pradesh, for a term of 28 years."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "V3 Healthcare Private Limited (The Medicity Hospital, Rudrapur)",
+    "what": "Bought 80% of a 330-bed NABH-accredited hospital",
+    "opens": "Entry into Uttarakhand, the company's sixth state",
+    "value_cr": 177,
+    "doc": "F029",
+    "quote": "the Company has today i.e. July 31, 2026, successfully completed the acquisition of 80% shareholding of V3 Healthcare Private Limited."
+   },
+   {
+    "date": "2026-03-20",
+    "kind": "acquisition",
+    "with": "K P S Wellness and SVPD Healthcare (KP Institute of Medical Sciences, Agra)",
+    "what": "Bought 100% of a 360-bed hospital",
+    "opens": "Entry into Uttar Pradesh",
+    "value_cr": 245,
+    "doc": "F015",
+    "quote": "the Company has today i.e. March 20, 2026, has successfully completed the acquisition of SVPD Healthcare Private Limited (one of the target entities)."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "acquisition",
+    "with": "Mehar Mediserve LLP (Mehar Hospital, Zirakpur)",
+    "what": "Bought a 150-bed hospital",
+    "opens": "Deepens the Tricity cluster",
+    "value_cr": 107,
+    "doc": "F049",
+    "quote": "the Company has today i.e. November 26, 2026, successfully completed the acquisition of Mehar Mediserve LLP."
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "partnership",
+    "with": "Axis Educational Society",
+    "what": "28-year operation and management agreement for a 300-bed Kanpur hospital",
+    "opens": "First asset-light O&M hospital; second Uttar Pradesh location",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "entered into operation and management agreement with Axis Educational Society (AES) for operating and managing a 300-bed multi-super speciality hospital, namely Axis Hospital and Research Centre located in Kanpur, Uttar Pradesh, for a term of 28 years."
+   },
+   {
+    "date": "2026-08-26",
+    "kind": "partnership",
+    "with": "Prayagraj Municipal Corporation",
+    "what": "PPP concession to build and operate a 550-bed hospital on a 45-year lease",
+    "opens": "First PPP hospital; a further Uttar Pradesh location",
+    "value_cr": 200,
+    "doc": "F035",
+    "quote": "operate the facility under a long-term lease for a period of 45 years and entails an investment of approximately INR 200 crore."
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "acquisition",
+    "with": "Durha Vitrak Private Limited (Febris Multispeciality Hospital, Narela)",
+    "what": "Bought a 200-bed Delhi hospital through the insolvency (IBC) process",
+    "opens": "Second Delhi hospital",
+    "value_cr": 50.68,
+    "doc": "F004",
+    "quote": "has acquired Durha Vitrak Private Limited which owns and operates Febris Multispeciality Hospital."
+   },
+   {
+    "date": "2026-01-05",
+    "kind": "acquisition",
+    "with": "Mahip Hospitals Private Limited (Krishna Super-speciality Hospital, Bathinda)",
+    "what": "Bought the full shareholding of the 250-bed Bathinda hospital, which it already operated",
+    "opens": "Brought the Bathinda unit into a subsidiary in Punjab",
+    "value_cr": 40,
+    "doc": "F006",
+    "quote": "has inter alia considered and approved the acquisition of whole of existing shareholding of Krishna Super-speciality Hospital"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The CGHS rate revision of October 2025 (a 12-15% hike) has now flowed through to most government payers. Management estimates an effective 6% lift to revenue and about ₹58-60 crore of benefit in FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "If you do that math for 7 months only, you find that the implications for FY27 will be about INR58 crores, INR60 crores."
+   },
+   {
+    "condition": "A shortage of hospital beds in North India: bed density is below national and global averages.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "North India on average remains below both levels, indicating a significant supply gap"
+   },
+   {
+    "condition": "A gradual shift in the patient mix from government schemes toward self-pay and private insurance (76:24 in Q2 FY27, targeting 70:30 in 12-18 months).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Government insurance schemes contribute approximately 76% of our revenue in the quarter, with self-pay and private insurance or TPA contributing 24%"
+   },
+   {
+    "condition": "Claim disallowances by payers rose to 13.5% from 11% a year earlier, and receivable days rose to about 160 at September 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "currently, we are at 13.5% as compared to 11% in the same period last year."
+   },
+   {
+    "condition": "Caps on margins for cancer drugs. Management says this has negligible effect on Park because many scheme patients get medicines from government dispensaries.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "It is not that significant, it is negligible. We can safely say it has no implication for Park."
+   }
+  ],
+  "summary": "Most of what is new at Park Medi World is geographic expansion and new ways of adding beds, not new kinds of business. The company entered Uttar Pradesh through Agra (₹245 crore, launched February 2026) and Uttarakhand through Rudrapur (80% for ₹141.6 crore, launched August 2026). It is also starting asset-light O&M contracts (300 beds in Kanpur, 400 in Gorakhpur) and a 550-bed PPP hospital in Prayagraj. Today these are small: the three units opened in 2026 brought in ₹72 crore of H1 FY27 revenue at negative 8% EBITDA. Management expects new hospitals to supply about 20% of a guided ₹2,550 crore FY28 revenue but only 10-12% of EBITDA, so they dilute margins for now. Rudrapur alone targets ₹140 crore next year, about 7.5% of current sales. The cost of this expansion shows in the numbers: Q2 EBITDA margin fell to 20% from 27%, net profit fell 31%, and occupancy fell to 56%. FY27 revenue guidance was trimmed from ₹2,080 crore (August) to about ₹2,050 crore (November), while the capacity target was raised to 6,590 beds by December 2028. The CGHS rate revision is a clear tailwind worth about ₹58-60 crore in FY27. Still unproven are the economics of the O&M and PPP models, the ramp-up of higher-cost acquisitions, and whether margins return to 26-27%.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "symbol": "INGERRAND",
+ "stamp": "a982958e1fb46c7b9c0e3a08f53f2114",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:57",
+ "usage": {
+  "input": 86301,
+  "output": 5620,
+  "seconds": 43
+ },
+ "cost_usd": 0.457604,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1532.0,
+   "sales_prev_ttm_cr": 1341.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 398.0,
+   "sales_growth_latest_quarter": 0.2360248447204969,
+   "opm_pct": 21.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 501
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Resignation of Mr. Natesh K, Secretarial Auditor of the company w.e.f. November 13, 2025.",
+    "doc_id": "106441305",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Results - September 30, 2025",
+    "doc_id": "106443895",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of M/s. Govindraj Akshay & Associates, Practicing Company Secretaries (ICSI Firm Registration No. P2025KR479000), as Secretarial Auditor of the company w.e.f. November 14, 2025.",
+    "doc_id": "106444395",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Ingersoll Rand (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531973",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Quarterly Results Dec 2025\".",
+    "doc_id": "106531991",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — RE-Appointment of P R Shubhakar as Executive Director of the company w.e.f. March 07, 2026 for the period of two years.",
+    "doc_id": "106532323",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Ingersoll Rand (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647241",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Appointment of Secretarial Auditor and Cost Auditor",
+    "doc_id": "106647640",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Retirement — Retirement of Mr. Sekhar Natarajan Effective July 26 2026",
+    "doc_id": "106705358",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Appointment — Appointment of Mr as Chairman of the company w.e.f. July 27, 2026.",
+    "doc_id": "106705359",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Ingersoll Rand (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741345",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106744629",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates - Chairman Speech - 104th AGM",
+    "doc_id": "106744729",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - 104th AGM",
+    "doc_id": "106744794",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Out come of the Board meeting",
+    "doc_id": "106851438",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ingersoll-Rand (India) makes and sells industrial air compressors, dryers, blowers, spare parts and related services under the Ingersoll Rand, CompAir, Gardner Denver and Champion brands. Its main customers are the automotive, metals, pharmaceutical and textile industries. Air Solutions is its only segment. Revenue from operations for FY2025-26 was ₹1,392.37 crore, up 4.2%. Of that, domestic sales were ₹1,018.73 crore (about 73%), export sales ₹253.86 crore (about 18%), services ₹99.65 crore (about 7%) and other operating revenue ₹20.14 crore. Exports go largely to its parent group, and the company says it 'depends substantially' on the group entity ITS LLC for export sales. It is debt-free, 75% owned by the promoter and has no subsidiaries.",
+  "new": [
+   {
+    "name": "Sanand manufacturing plant",
+    "kind": "capacity",
+    "what": "A second factory at Sanand, Gujarat, added to the existing Naroda plant in Ahmedabad. It was inaugurated in October 2025 and its assets have been capitalised. Production has begun at low volume, and the company expects volumes to grow in FY2026-27. Management says the plant will be used to launch new and localised air-treatment and compression-system products.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Inaugurated October 13, 2025; low-volume production began during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "volumes are expected to grow during the next financial year 2026-27",
+     "market": null
+    },
+    "numbers_note": "The documents give no capex, capacity or output figure for Sanand. Total gross block was ₹279.71 crore at March 2026, but that is for the whole company, not this plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no capacity, revenue or target for the plant, so its contribution cannot be sized against trailing sales of ₹1,532 crore. Latest-quarter sales grew 23.6%, but the documents do not attribute any of that growth to Sanand.",
+    "earnings_effect": "Not stated. Depreciation fell slightly in FY2025-26, from ₹17.06 crore to ₹15.11 crore. No margin effect of the plant is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The new manufacturing facility at Sanand, Gujarat has been completed and the same was inaugurated on October 13, 2025 in the presence of members of Senior Leadership Team of Ingersoll Rand Inc."
+     },
+     {
+      "doc": "R1",
+      "quote": "The capitalization of installed assets has been completed, production at low scale/volume has begun and volumes are expected to grow during the next financial year 2026-27."
+     },
+     {
+      "doc": "R1",
+      "quote": "It will play a pivotal role in launching new and localized air treatment and compression system applications."
+     }
+    ],
+    "watch": "With no stated capacity or output, it is unproven whether the plant adds meaningful volume or mainly shifts and localises existing production."
+   },
+   {
+    "name": "Champion value brand",
+    "kind": "product",
+    "what": "A new brand, Champion, aimed at cost-conscious customers in the 7–160 kW compressor range, sold with a matching range of air-treatment products. It takes the company into the price-sensitive value segment. The company itself says this segment faces heavy price pressure from domestic makers and cheap imports from China.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, volume or target for Champion, so it cannot be sized against ₹1,532 crore of trailing sales.",
+    "earnings_effect": "Not stated. It is aimed at the value segment, where the report says price pressure 'remains significant'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company successfully launched a new brand, “Champion”, aimed at delivering superior value to cost conscious customers in the 7–160 kW range, along with a complementary portfolio of air treatment products."
+     },
+     {
+      "doc": "R1",
+      "quote": "Price pressure remains significant in the value segment, while the availability of spurious products and non-compliant compressor packages continues to affect market discipline, customer confidence and margins."
+     }
+    ],
+    "watch": "A value brand in a segment flooded with low-cost imports could win volume at lower margins or take sales from the company's own premium brands."
+   },
+   {
+    "name": "Low-pressure oil-free screw compressors",
+    "kind": "product",
+    "what": "Low-pressure oil-free rotary screw compressors in the 75–200 kW range were introduced for pharmaceuticals, glass and power customers. Management names oil-free low-pressure solutions for the power and infrastructure sectors as a focus of its innovation roadmap. It also says customers in pharma, food, electronics and semiconductors are shifting to oil-free air.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders or target for the range, so it cannot be sized against trailing sales of ₹1,532 crore.",
+    "earnings_effect": "Not stated in figures. The report says oil-free demand gives 'significant opportunities for differentiated and higher-value product offerings'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In the oil free segment, the Company introduced low pressure oil free rotary screw compressors in the 75–200 kW range, catering to the stringent requirements of industries such as pharmaceuticals, glass, and power."
+     },
+     {
+      "doc": "R1",
+      "quote": "This trend provides significant opportunities for differentiated and higher-value product offerings."
+     }
+    ],
+    "watch": "There is no evidence yet of orders or revenue from the new range."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "New Labour Codes notified in November 2025 raised employee-benefit liabilities. The one-time past-service cost of ₹11.80 crore was booked as an exceptional item and is the main reason profit before tax fell.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the Company has estimated the liability for employee benefits, which has resulted in an incremental expense on account of recognition of past service costs amounting to Rs.1,180 lakhs during the year ended March 31, 2026."
+   },
+   {
+    "condition": "Shipping disruption in the Red Sea and Middle East is lengthening transit times and raising freight costs for imported components and exports.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The risks associated with Red Sea and Middle East shipping disruptions have resulted in longer transit times, rerouting of shipments through the Cape of Good Hope and increased freight costs, requiring proactive inventory and sourcing strategies to ensure uninterrupted customer supply."
+   },
+   {
+    "condition": "Intense competition, including low-cost imports from China and Southeast Asia.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The industry continues to face intense competition from multinational brands, domestic manufacturers and low-cost imports from China and other Southeast Asian countries."
+   },
+   {
+    "condition": "Customers in quality-sensitive industries are shifting to oil-free compressed air.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Industries such as pharmaceuticals, food & beverage, electronics, healthcare and semiconductor manufacturing are increasingly adopting oil-free technologies to meet stringent quality and contamination control requirements."
+   },
+   {
+    "condition": "Strong capital-goods investment in India, driven by public infrastructure spending and private capex.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s capital goods sector experienced a massive structural shift during year 2025, driven by robust government infrastructure outlays, accelerating private capital expenditure, and the \"Make in India\" initiative."
+   }
+  ],
+  "summary": "Ingersoll-Rand (India) is a mature, single-segment air-compressor maker, and little about it is truly new. Three things stand out. First, a second plant at Sanand was inaugurated in October 2025 and is producing at low volume. Second, it launched a value brand, Champion, for cost-conscious buyers in the 7–160 kW range. Third, it introduced 75–200 kW low-pressure oil-free screw compressors for pharma, glass and power customers. None of these comes with any revenue, capacity, order or target figure, so none can be sized against trailing sales of ₹1,532 crore. Separately, because of a group restructuring, export sales to the parent group will run through Industrial Technologies and Services LLC, with up to ₹225 crore of transactions approved for FY2026-27. That is a change of counterparty, not a new business. Sales have picked up, with the latest quarter up 23.6%, but the documents do not tie this to Sanand or the new products. FY2025-26 profit was held back by a one-time ₹11.80 crore labour-code charge, and freight disruption and cheap imports remain the main pressures. Still unproven: how much volume Sanand adds, and whether the Champion and oil-free ranges reach meaningful scale at acceptable margins.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,663 @@
+{
+ "symbol": "PRICOLLTD",
+ "stamp": "7b8a936e9245953dcf73b478ae481108",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:10:39",
+ "usage": {
+  "input": 82002,
+  "output": 13560,
+  "seconds": 106
+ },
+ "cost_usd": 0.599208,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4599.0,
+   "sales_prev_ttm_cr": 3305.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1356.0,
+   "sales_growth_latest_quarter": 0.34657398212512414,
+   "opm_pct": 11.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 605
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106868829",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854147",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724325",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628888",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516040",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106866100",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718829",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Pricol Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511499",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press release in respect of the unaudited Financial Results for the quarter and nine months ended 31st December 2025.\".",
+    "doc_id": "106511546",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — incorporation and investment in wholly owned subsidiary",
+    "doc_id": "106511564",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Declaration under Regulation 31(4) and (5) of SEBI (SAST) Regulations'.",
+    "doc_id": "106578423",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Rumour Verification - Regulation 30(11) — clarification regarding incorrect information circulating on social media",
+    "doc_id": "106585023",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Pricol Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623026",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Other Subjects, held on May 14, 2026.",
+    "doc_id": "106623286",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press release in respect of the Audited Financial Results for the quarter and year ended 31st March 2026\".",
+    "doc_id": "106623322",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'The Board has fixed 5th August 2026 (Wednesday) as the date for 15th Annual GeneralMeeting of the Company, which will be held through Video Conference.'.",
+    "doc_id": "106623357",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation — Resignation of Mrs Mrs.Vanitha Mohan as Chairman of the company w.e.f. May 14, 2026.",
+    "doc_id": "106623426",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr.Vikram Mohan as Chairman & Managing Director of the company w.e.f. May 14, 2026.",
+    "doc_id": "106623440",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Ms.Madhura Mohan as Additional Director and Whole time Director with the designation Executive Director w.e.f. May 14, 2026.",
+    "doc_id": "106623449",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr.Siddharth Manoharan as Additional Director and Whole time Director with the designation Group Executive Director w.e.f. May 14, 2026.",
+    "doc_id": "106623459",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — re-appointment of Mr.G.Sivagurunathan as Cost Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106623469",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106623499",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 27, 2026.",
+    "doc_id": "106678443",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Demerger — Demerger",
+    "doc_id": "106678449",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Press Release — Pricol Limited submitted the copy of media note with respect to Scheme of Demerger",
+    "doc_id": "106678451",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Pricol Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717551",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press release in respect of the unaudited Financial Results for the quarter ended 30th June 2026\".",
+    "doc_id": "106717607",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — designating Mr.Ravi Raja Singh as Senior Management Personnel of the company w.e.f. July 30, 2026.",
+    "doc_id": "106717627",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Pricol Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844319",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release - Unaudited Financial Results for the quarter ended 30th September 2026\".",
+    "doc_id": "106844341",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2026.",
+    "doc_id": "106860055",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Agreements — Share Purchase Agreement",
+    "doc_id": "106860059",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Pricol and Warburg Pincus Jointly Announce Agreement for Promoter Stake Sale in Pricol Autotech Limited\".",
+    "doc_id": "106860063",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pricol makes automotive components for Indian and overseas vehicle makers in three segments. The first is driver information and connected vehicle solutions (DICVS): instrument clusters, TFT and LCD displays, telematics and sensors. The second is actuation, control and fluid management systems (ACFMS): fuel pump modules, oil and water pumps, cabin tilt systems, and now disc brakes, switches and throttles. The third is precision polymer products (P3L), which makes plastic exterior, interior and functional parts. In FY26 consolidated revenue from operations was about ₹3,964 crore. Management put DICVS at about 60% of revenue, ACFMS at about 20% and P3L at about 20%. Two-wheelers are the largest end market, and customers include TVS, Bajaj, Honda, Suzuki, Hero, Royal Enfield, Tata Motors, Ashok Leyland, JCB and Caterpillar. The company is now demerging DICVS into Pricol Autotech Limited, and the promoter family has agreed to sell its stake in that company to Warburg Pincus. After this, Pricol Limited will hold only the ACFMS and P3L businesses.",
+  "new": [
+   {
+    "name": "Demerger of DICVS into Pricol Autotech and promoter stake sale to Warburg Pincus",
+    "kind": "business_line",
+    "what": "The board approved a scheme to demerge the instrument cluster and connected-vehicle business (DICVS) into a new company, Pricol Autotech Limited. Shareholders will receive one Autotech share for each Pricol share. Separately, the promoter family signed a share purchase agreement to sell its entire 38.51% stake in Pricol Autotech to Topaz Terrace Investments, an affiliate of Warburg Pincus, for up to ₹1,663.07 crore. A mandatory open offer for up to another 26% will follow. The listed Pricol Limited that remains will be a much smaller company built on ACFMS and P3L.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "The board approved the demerger scheme on 2026-06-27. The share purchase agreement was approved on 2026-11-13.",
+    "numbers": {
+     "revenue_cr": 2400,
+     "revenue_period": "FY26 (DICVS, approximate)",
+     "share_of_sales_pct": 60,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1663.07,
+     "capex_cr": null,
+     "target": "Completion after the demerger becomes effective, after the open offer period ends and after approvals including CCI.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,663.07 crore is paid to the promoter sellers, not to Pricol Limited. The ~₹2,400 crore revenue and ~12% EBITDA margin for DICVS in FY26 are the presentation's approximate figures. Timing estimates have shifted: in July (T3) management said the demerger would take at least four quarters; in November (T2) it said a couple of quarters until the final orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a carve-out, not an addition. About 60% of today's sales (~₹2,400 crore of FY26's ~₹3,964 crore) leaves Pricol Limited. That leaves ACFMS (about ₹750 crore in FY26) and P3L (₹924 crore in FY26) as the remaining company.",
+    "earnings_effect": "Pricol Limited loses its largest business, which earned about a 12% EBITDA margin. The P3L business that stays earns about 9-10%. The documents state no pro-forma earnings for the remaining company.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "The Scheme provides for demerger of the Driver Information & Connected Vehicle Solutions (“DICVS”) Business (as defined in the Scheme) of the Company to the Resulting Company and matters incidental thereto."
+     },
+     {
+      "doc": "P1",
+      "quote": "Consideration : Up to INR 1,663.07 crore for the entire 38.51% stake."
+     },
+     {
+      "doc": "T4",
+      "quote": "On the DICVS our revenue is about 60% of our total revenue, and ACFMS is about 20% and P3L would be about 20%."
+     }
+    ],
+    "watch": "The demerger still needs regulatory, NCLT and shareholder approval, and the remaining company has no stated standalone financials yet."
+   },
+   {
+    "name": "Precision polymer products (P3L) expansion",
+    "kind": "acquisition",
+    "what": "P3L is the plastics business Pricol acquired from the TVS group (Sundaram Auto Components), which had about 1.5 months of operations in FY25. Under TVS ownership it could not sell to other two-wheeler makers. It has since won Honda, Ather, Royal Enfield, River, Simple Energy, Raptee and others. It runs at nearly full capacity, so Pricol is building or commissioning plants in Mysuru, Sanand, Chhatrapati Sambhajinagar, Narsapura, Hosur and Bhiwadi. It is also setting up a polymer technology centre of excellence and tool room to work on in-mould painting, self-healing and fibre-reinforced plastics. After the demerger, P3L becomes one of the two businesses of Pricol Limited.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired late in FY25. The current capacity build-out runs through FY27, with plants ramping up to around September/October 2027.",
+    "numbers": {
+     "revenue_cr": 312,
+     "revenue_period": "Q2 FY27 (FY26: ₹924 crore)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "The current plant that we are setting up will hit a run rate of Rs. 2,400 crores by September or October 2027. The presentation says P3L targets a doubling of revenue by FY29.",
+     "market": null
+    },
+    "numbers_note": "The 35% growth is management's statement that all three divisions grew at about the company rate of 35% in Q2. Stated capex has varied: ~₹400 crore (T3, July 2026) and ₹350 crore over the next six quarters (T2, November 2026). The stated capacity target has risen from ~₹2,000 crore of turnover (T3) to a ~₹2,400 crore run rate (T1). About ₹65 crore of FY26 revenue was a foaming contract returned to TVS.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A stated run rate of ₹2,400 crore by late 2027 is about 52% of the ₹4,599 crore trailing sales. FY26 revenue of ₹924 crore was already about 20% of sales. P3L would be a far larger share of Pricol Limited after the demerger.",
+    "earnings_effect": "Margins are below the group average: 9.24% EBITDA in FY26, 7.8% in Q1 FY27 and 9.9% in Q2 FY27. Management expects margins to soften for about two years because of forward investment, then return to about 10% and rise. ROCE will dip before settling at 16-18%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And on the P3L business, the current plant that we are setting up will hit a run rate of Rs. 2,400 crores by, let us say, October or September of 2027."
+     },
+     {
+      "doc": "T2",
+      "quote": "Nandan, for Q2, revenue for P3L stands at Rs. 312 crores with 9.9% of EBITDA."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, there will be a softening of margins over two years before the benefits of all of this start kicking in."
+     }
+    ],
+    "watch": "Six plants must ramp up on time, and margins under 10% have so far been squeezed by polymer and LPG price spikes."
+   },
+   {
+    "name": "Disc brakes",
+    "kind": "product",
+    "what": "Disc brakes are a new braking product inside ACFMS. In FY26 the company ran pilots with EV start-ups. Production for a large Indian two-wheeler maker began in FY27. Pricol has 0.5 million units of capacity, and management says real revenue starts in FY28.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilot runs in FY26. Series production for a major Indian OEM from around Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Disc brake and switches will start to take relevance only from FY28.",
+     "market": null
+    },
+    "numbers_note": "Management said non-brake products were 96%-97% of about ₹750 crore of FY26 ACFMS revenue. No disc brake revenue figure is stated. Capacity is 0.5 million units.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or price per unit is given. The only data are the 0.5 million unit capacity and the statement that non-brakes are 96-97% of ACFMS revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have also started production on disc brakes for one of the major Indian OEMs as well, which is again a positive sign for that particular division and the future products that we are planning to grow there."
+     },
+     {
+      "doc": "T3",
+      "quote": "As I mentioned, disc brakes, the real revenues will only kick in from FY28."
+     },
+     {
+      "doc": "T5",
+      "quote": "For disc brake capacity, we have created a capacity of 0.5 million units at this point in time."
+     }
+    ],
+    "watch": "Management has said it will not make ABS for now, so disc brake growth depends on winning more OEM programmes without the ABS system."
+   },
+   {
+    "name": "Switches and throttles",
+    "kind": "product",
+    "what": "Switches and throttles are a new control-product line in ACFMS, designed jointly with Domino, a European maker of switches and throttles for premium two-wheelers. The company has won its first switches order from Suzuki and is talking to other two-wheeler makers. Capacity is being added, including a new ACFMS plant in Bhiwadi.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The Domino study was under way by January 2026. The first Suzuki order was reported in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Disc brake and switches will start to take relevance only from FY28.",
+     "market": null
+    },
+    "numbers_note": "In May 2026 (T4) management said Domino-related revenue would start trickling in after 18-24 months.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is stated for switches or throttles alone. The only figure is ACFMS-wide capacity for about ₹1,500 crore of business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "For the switches business, which is the recently launched business, we have acquired our first business from Suzuki and engaging with a few other two-wheeler makers."
+     },
+     {
+      "doc": "T5",
+      "quote": "And Domino is one of the pioneers in making switches and throttles to various premium two-wheeler customers in the Europe region."
+     }
+    ],
+    "watch": "Only one customer has been named, and the product is not expected to matter before FY28."
+   },
+   {
+    "name": "ACFMS capacity expansion and pump exports",
+    "kind": "capacity",
+    "what": "Pricol is building a new ACFMS plant in Bhiwadi and expanding its southern plant by 50%. Together these give capacity for about ₹1,500 crore of ACFMS business, roughly double the FY26 level. Exports, led by large water pumps for Caterpillar in the US, are a stated growth focus, with committed volumes already won from some export customers.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Capex cycle started in FY27. The southern plant expansion completes in phases over about three quarters from November 2026.",
+    "numbers": {
+     "revenue_cr": 750,
+     "revenue_period": "FY26 (ACFMS)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "We are aiming for a 10% growth rate over the market. Exports are to reach 10% of revenue, from around 7% now.",
+     "market": null
+    },
+    "numbers_note": "The 30% growth is FY26 ACFMS growth. The ~₹120 crore capex is the ACFMS share of the ~₹700 crore group capex cycle (T3). In January 2026 (T5) management put total exports at about 10% of revenue; in May 2026 (T4) it said about 7%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Capacity for about ₹1,500 crore of ACFMS business is about 33% of the ₹4,599 crore trailing sales. Most of this is the existing pump business.",
+    "earnings_effect": "Management said the remaining business has about a 12% margin and that richer products will change the margin profile, but gave no figure. ACFMS has little import content, but labour costs have risen.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are setting up capacities to cater to about Rs. 1,500 crores of business on the ACFMS vertical, which once the plants are commissioned, it will take a few quarters to achieve that hit rate."
+     },
+     {
+      "doc": "T4",
+      "quote": "Bulk of the revenue, 96%-97% of the revenue comes from non-brakes. Overall, this year, it's about INR 750 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "As we mentioned in the previous earning call, Caterpillar is one of our largest customers in the U.S. where we export to the larger water pumps."
+     }
+    ],
+    "watch": "Management admitted it missed its earlier 20% export goal, and the new capacity needs a few quarters to fill."
+   },
+   {
+    "name": "E-cockpit (DICVS)",
+    "kind": "technology",
+    "what": "The company has developed an integrated e-cockpit and shown a proof of concept to passenger vehicle customers. Management concedes that multinational rivals have a scale and cost advantage. This product belongs to DICVS, so it moves to Pricol Autotech.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Proof of concept stage as of January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or target are stated. The product leaves Pricol Limited with the demerger.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have shown the proof of concept to our customers and they have accepted it."
+     },
+     {
+      "doc": "T3",
+      "quote": "But I must admit that some of our multinational competitors will have an edge over us in the e-cockpit because of the global buying advantages."
+     }
+    ],
+    "watch": "There are no orders, and the cost disadvantage against much larger rivals is unresolved."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-31",
+    "what": "Sizeable plastics (P3L) business won from Honda, taken in phases because of capacity limits",
+    "customer": "Honda",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Honda wanted to give us more business than what we wanted, but because we don't have the capacity and it's going to take some time to create the capacity, we said we will take it in phases."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Honda Motorcycles set to become a key P3L customer in the next financial year, alongside TVS, Ather, Royal Enfield and Autoliv",
+    "customer": "Honda Motorcycles",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So our top key customers are TVS, Ather Energy, Royal Enfield, Autoliv, and we have also won sizable business with Honda Motorcycles who will also become a key customer in the upcoming financial year."
+   },
+   {
+    "date": "2026-07-31",
+    "what": "First switches order",
+    "customer": "Suzuki",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "For the switches business, which is the recently launched business, we have acquired our first business from Suzuki and engaging with a few other two-wheeler makers."
+   },
+   {
+    "date": "2026-07-31",
+    "what": "Disc brake production started for a major Indian two-wheeler maker",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We have also started production on disc brakes for one of the major Indian OEMs as well, which is again a positive sign for that particular division and the future products that we are planning to grow there."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-13",
+    "kind": "acquisition",
+    "with": "Topaz Terrace Investments (affiliate of Warburg Pincus)",
+    "what": "Share purchase agreement for the promoter group's 38.51% stake in Pricol Autotech, the demerged DICVS business",
+    "opens": "Brings a new controlling shareholder with more capital for DICVS. Pricol Limited keeps ACFMS and P3L.",
+    "value_cr": 1663.07,
+    "doc": "F025",
+    "quote": "has approved the execution of a share purchase agreement (“Share Purchase Agreement”) amongst Topaz Terrace Investments (an affiliate entity of Warburg Pincus LLC)"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Sundaram Auto Components",
+    "what": "Took over the Mysuru plant for P3L and commissioned it, doubling capacity",
+    "opens": "More polymer moulding capacity",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "As we speak, we have just commissioned a factory in Mysuru for Pricol precision products, doubling our capacity after taking it over from Sundaram Auto Components."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "BOE",
+    "what": "Exclusive MoU for in-house backlight modules for LCD and TFT displays, with production about 10-12 months from May 2026",
+    "opens": "Backward integration in displays for DICVS. Management says it adds no incremental revenue.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So, we have signed an MOU, which is exclusive between PRICOL and BOE, who is the world's largest display maker, to do backward integration in terms of our LCD and TFT development."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Domino",
+    "what": "Joint design and development of switches and throttles",
+    "opens": "A new ACFMS control-product line for two-wheelers",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "And Domino is one of the pioneers in making switches and throttles to various premium two-wheeler customers in the Europe region."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "TYW",
+    "what": "Use of selected TYW technologies",
+    "opens": "New products for existing customers",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "With regard to TYW, it's a technological partnership where we are using their select technologies to develop products for our existing customers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp input cost increases linked to the West Asia crisis, only partly recoverable from customers. Management estimated the hit at 1-2% of EBITDA margin.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "Polymer prices have gone up by about 55%. Aluminum has gone up by about 62%."
+   },
+   {
+    "condition": "Memory chip and bare PCB costs rising because of AI-driven demand",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And third is the memory cost increase which has gone up primarily because of surge in the AI."
+   },
+   {
+    "condition": "Rupee at an all-time low, raising the cost of imported electronic parts",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the resumption of the war in Iran and those neighboring regions will continue to have an impact on the rupee, which is at an all-time low against the US dollar."
+   },
+   {
+    "condition": "Government-mandated minimum wage increases in three states where Pricol operates",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And minimum wages in three states that we are operating have also gone up very sharply because of the government intervention in the 1st Quarter."
+   },
+   {
+    "condition": "Record two-wheeler demand in Q2 FY27, Pricol's largest end market",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And you would have seen two-wheeler has recorded the highest growth ever in the history of two-wheeler at 35%."
+   }
+  ],
+  "summary": "The biggest change at Pricol is structural. The instrument cluster business (DICVS, about ₹2,400 crore and about 60% of FY26 sales) is being demerged into Pricol Autotech, and the promoters are selling their 38.51% stake in it to Warburg Pincus for up to ₹1,663 crore. The listed Pricol Limited will be left with ACFMS (about ₹750 crore in FY26) and the P3L polymer business (₹924 crore in FY26). P3L is the main growth engine: it acquired new customers such as Honda, Ather and Royal Enfield after leaving TVS ownership, and is building six plants that management says will reach a ₹2,400 crore run rate by late 2027. That figure would be about half of today's trailing sales and much more than half of the remaining company. ACFMS is adding capacity for about ₹1,500 crore of business, plus early-stage disc brakes (production started for a major OEM) and switches and throttles (first Suzuki order), but neither will matter before FY28. On earnings, P3L runs at 9-10% EBITDA, below the group's 11-12%, and management expects margins to soften for about two years during heavy investment. Input cost, currency and wage pressures from the West Asia crisis are cutting an estimated 1-2% from margins. Still unproven: demerger approvals, on-time ramp-up of the new plants, the profitability of the remaining company on its own, and real revenue from disc brakes and switches.",
+  "nothing_new_because": null
+ }
+}

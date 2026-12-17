@@ -1,0 +1,778 @@
+{
+ "symbol": "TRITURBINE",
+ "stamp": "fd8c54a02819f0f723617f82073c1ea9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:33",
+ "usage": {
+  "input": 126946,
+  "output": 15185,
+  "seconds": 118
+ },
+ "cost_usd": 0.8114840000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2238.0,
+   "sales_prev_ttm_cr": 1918.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 491.0,
+   "sales_growth_latest_quarter": -0.029644268774703608,
+   "opm_pct": 13.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 400
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865170",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747492",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635967",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528557",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449022",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855679",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735340",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Triveni Turbine Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435257",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Change in Registered Office and Corporate Office.",
+    "doc_id": "106435453",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Appointment — Appointment of M/s. Ernst & Young LLP as an Internal Auditor of the company.",
+    "doc_id": "106435528",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Resignation — Resignation of Surabhi Chandna as Head - Investor Relations & Value Creation of the company w.e.f. closure of business hours on November 12, 2025.",
+    "doc_id": "106439839",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Press Release pertaining to the inauguration of Triveni Turbines Centre of Excellence\".",
+    "doc_id": "106451807",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Triveni Turbine Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518111",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106518150",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106518159",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Communication To Shareholders- Intimation On Tax Deduction On Dividend'.",
+    "doc_id": "106521847",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates under Regulation 30 of SEBI Listing Regulations- Merger between two step-down wholly owned subsidiaries of the Company.",
+    "doc_id": "106590406",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Triveni Turbine Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627976",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Re-Appointment of Mr Vijay kumar Thadani as Independent Director of the company w.e.f. December 15, 2026, subject to shareholders approval in ensuing AGM..",
+    "doc_id": "106628051",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr Vipin Sondhi as Independent Director of the company w.e.f. March 17, 2027. subject to shareholders approval in ensuing Annual General Meeting.",
+    "doc_id": "106628068",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Recommendation of Final Dividend for FY 2025-26.",
+    "doc_id": "106628101",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Investors brief for Q4 & FY26 ended on March 31, 2026\".",
+    "doc_id": "106628326",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Triveni Turbine Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735063",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026 regarding Issuance of Corporate Guarantees.",
+    "doc_id": "106735096",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Investors brief for Q1 FY27\".",
+    "doc_id": "106735243",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26 along with Independent Assurance Report on BRSR Core indicators.",
+    "doc_id": "106744230",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation — Resignation of Mr. Sachin Parab as Chief Operating Officer of the company w.e.f. October 01, 2026.",
+    "doc_id": "106805471",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805485",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Triveni Turbine Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855481",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2026 regarding corporate guarantee.",
+    "doc_id": "106855502",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Investors brief for Q2 & H1 FY27 ended on September 30, 2026\".",
+    "doc_id": "106855666",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Non-Participation in Investor/ analyst Conference.",
+    "doc_id": "106870562",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company.",
+    "doc_id": "106887723",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Triveni Turbine designs and makes industrial steam turbines of up to 100 MW. It sells them for power and heat generation to customers in more than 20 industries, including steel, cement, sugar, distilleries, process cogeneration, biomass, waste-to-energy, oil & gas (API turbines) and utilities. It also runs an aftermarket business covering spares, service and refurbishment of its own and third-party rotating equipment up to 1,000 MW, from facilities in India, the USA and South Africa. In FY26 revenue was ₹2,181 crore and exports were 58% of sales. In Q2 FY27 revenue of ₹491 crore split into product ₹343 crore (about 70%) and aftermarket ₹148 crore (about 30%), and exports fell to 30% of revenue from 55% a year earlier. The closing order book was ₹2,453 crore, of which 59% is export and 26% is aftermarket.",
+  "new": [
+   {
+    "name": "Gas turbine refurbishment and parts contract (Southern Africa) and push into gas turbine services",
+    "kind": "business_line",
+    "what": "Through its South African subsidiary, the company has won long-term contracts to upgrade and replace parts on gas turbines for one of the largest utilities in the SADC region. A European partner supplies components, technology and IP. This takes the company beyond steam turbines into gas turbine services and parts, which management calls a strategic push. It builds on refurbishment of third-party rotating equipment, which has driven the aftermarket order book to more than double year on year, to ₹639 crore.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contract described on the Q2 FY27 call (November 2026); gas turbine maintenance and repair enquiries were first mentioned in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Total potential of $80-90 million, playing out over four to five years.",
+     "market": null
+    },
+    "numbers_note": "$80-90 million is about ₹680-765 crore at 85 per US$; the documents give no exchange rate. Management calls it a potential, not a firm order value, and will book only what can be billed within each year. The aftermarket closing order book of ₹639 crore covers all aftermarket work, not only this contract.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Roughly ₹680-765 crore over 4-5 years works out to about ₹140-190 crore a year. That is about 6-8% of trailing sales of ₹2,238 crore, if the full potential is realised.",
+    "earnings_effect": "Management calls the refurbishment and aftermarket side 'a very lucrative market' and says aftermarket carries higher margins than even exports. No margin is given for this contract.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The company has undertaken quite unique opportunities in the refurbishment space, securing contracts for gas turbine refurbishment on a long-term contract basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "The current contract which you talk about is from our South African subsidiary in that SADC region, with one of the largest utility providers there."
+     },
+     {
+      "doc": "T1",
+      "quote": "The total potential of this is somewhere in the region between $80 million to $90 million, and it will play out over four to five years."
+     }
+    ],
+    "watch": "The value is a potential that depends on overhauls being done and needs being assessed, and the work relies on a European partner's components and IP."
+   },
+   {
+    "name": "United States market (Houston facility) for refurbishment and new turbines",
+    "kind": "geography",
+    "what": "The company has set up a workshop and subsidiary in the US. It is aimed first at refurbishing the country's large installed base, with turbines for the US to be supplied from India. Enquiries in the US have risen sharply, from data center combined cycle plants, energy storage, carbon capture, geothermal and industrial customers. The subsidiary is still loss-making.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Investment years FY25-FY26; the first product orders came in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 should be at least a break-even year for the US subsidiary. From FY28, management said 'we should be at a minimum achieving those targets that you are setting', replying to an analyst's ₹200-300 crore revenue figure. The US is not expected to exceed 20% of the order book at maximum potential.",
+     "market": "US enquiries are about 3 GW out of an 18 GW product enquiry book, or 'nearly 15% plus' of the enquiry book (May 2026)."
+    },
+    "numbers_note": "The ₹200-300 crore figure came from an analyst, and management agreed to it as a minimum from FY28. The US subsidiary lost about ₹21 crore in 9M FY26 and made a 'substantial loss' in Q1 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹200-300 crore of US revenue from FY28 would be about 9-13% of trailing sales of ₹2,238 crore. Management caps US potential at 20% of the order book.",
+    "earnings_effect": "This is an investment phase. The subsidiary lost over ₹20 crore in each of FY25 and FY26 and made a substantial loss in Q1 FY27. Management targets break-even in FY27 and profit from FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The US market has gone up quite substantially in terms of the Enquiry visibility, which is again split between data center combined cycle operations as well as other industrials."
+     },
+     {
+      "doc": "T4",
+      "quote": "but will be a launch platform for us to take on from FY 2028 onwards, where we should be at a minimum achieving those targets that you are setting."
+     },
+     {
+      "doc": "T2",
+      "quote": "As you would imagine, even in this first Q1, we've incurred a substantial loss in the U.S. subsidiary operations."
+     }
+    ],
+    "watch": "Refurbishment work needs state-by-state licensing and the brand is weak in the US, so orders convert slowly and break-even has slipped before."
+   },
+   {
+    "name": "Steam turbines for combined cycle gas plants, including data centers",
+    "kind": "product",
+    "what": "In Q2 FY27 the company won its first combined cycle order: a 50 MW steam turbine added to an existing gas turbine plant, sold directly to the client, whose end user is a data center. The opening has come because gas turbine lead times have stretched, leading developers to add steam bottoming cycles. Management now says this market is less than 5% of the enquiry book. In May 2026 it had said data centers were 'well in excess of half' of the enquiry book, so the stated size has shrunk sharply.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First order in Q2 FY27 (July-September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said 'We are not looking at very rapid growth in this market.'",
+     "market": "Less than 5% of the enquiry book (T1)."
+    },
+    "numbers_note": "No value is given for the order.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management sizes combined cycle at under 5% of the enquiry book and expects no rapid growth, which points to a small share of sales.",
+    "earnings_effect": "The order is priced like other export orders, whose margins management says are multiples of domestic margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's 50 MW capacity, and on a 3:1 basis, that would mean that it's a 150 MW gas turbine power plant, which would be in front of this steam turbine requirement."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see this as a market, but the gas turbine combined cycle market overall, as part of our Enquiry book it'd be less than 5% of the entire Enquiry book."
+     },
+     {
+      "doc": "T1",
+      "quote": "But it follows the average pricing that we follow in the export market, which is quite lucrative and has margins which are significantly higher and multiples of the domestic margin."
+     }
+    ],
+    "watch": "Management calls this a tough market dominated by gas turbine makers, and US water permits delay these projects."
+   },
+   {
+    "name": "Boiler feedwater pump drive turbines for utility thermal power plants",
+    "kind": "customer_class",
+    "what": "The company now supplies drive turbines, and in some cases complete pump packages, for boiler feedwater pumps at large coal power plants in India. This market was historically served by BHEL and imports. In Q2 FY27 it won BFW pump packages for an ultra-supercritical project, and further bids to EPC contractors are due for finalisation in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First orders in FY26; package orders in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Bids to EPCs 'will come for order finalization in Q4'.",
+     "market": "About 50-55 turbines, or close to 8 GW, spread over two to three years (Nov 2025). The drive turbine opportunity is tied to India's planned 80 GW thermal capacity addition."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents size the market at about 8 GW over two to three years but give no value or expected market share for the company.",
+    "earnings_effect": "Management says higher-specification markets such as boiler feed pump drives carry higher price per megawatt and higher margins than process cogeneration.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we made inroads in the combined cycle gas turbine segment, as well as boiler feedwater pump segment for thermal power plants."
+     },
+     {
+      "doc": "T5",
+      "quote": "So that is the size of the market roughly around maybe closer to 8 GW size of the market will be there."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we see a lot of inquiries, and we have bid to EPC companies, and those will come for order finalization in Q4."
+     }
+    ],
+    "watch": "Management calls this drive turbine market cyclical, depending on thermal power capacity being ordered, and package orders that include pumps bring in bought-out scope."
+   },
+   {
+    "name": "CO2-based long-duration energy storage (NTPC project)",
+    "kind": "technology",
+    "what": "The company is supplying a CO2-based energy storage plant to NTPC with a technical partner. It took the order at near-zero margin to validate the technology, acting as a 'mini EPC'. About 15% of billing is left, to be spread equally over Q3 and Q4 FY27, with commissioning in Q4 FY27. Management will not discuss repeat orders until the plant is running.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Order booked in FY25; commissioning is now expected in Q4 FY27, after earlier targets of Q1 and then Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 175,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Maybe we can answer this after Q4' on further orders.",
+     "market": null
+    },
+    "numbers_note": "₹175 crore was the unexecuted balance at the end of Q4 FY26. By the Q2 FY27 call, about 15% of the order value remained. The full order value is not stated by the company.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Beyond this single order, no follow-on orders or market size are stated, and management calls the question premature.",
+    "earnings_effect": "This has been a drag on margins. In May 2026 management put the order at about 3% PBT; it is now 'marginally a loss', with possible claims later.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "a strategic order that we've taken on the NTPC CO2-based energy storage project, which was essentially meant to validate technology and to prove a use case for our equipment."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is marginally a loss."
+     },
+     {
+      "doc": "T1",
+      "quote": "The amount of billing left on that order is approximately 15% of the order value, and it will be spread equally between Q3 and Q4 and will not impact margins"
+     }
+    ],
+    "watch": "Round-trip efficiency and cost under Indian conditions are unproven, and commissioning has already slipped twice."
+   },
+   {
+    "name": "Geothermal steam turbines (product entry)",
+    "kind": "product",
+    "what": "In Q4 FY26 the company won its first geothermal product orders, adding to its earlier geothermal refurbishment work. Geothermal is a growing part of the enquiry book, with prospects in Southeast Asia and the US.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q4 FY26 (January-March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In three to four years 'the Geothermal market will be a large market for us. It will contribute very meaningfully.'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says geothermal will 'contribute very meaningfully' but gives no figure.",
+    "earnings_effect": "Management places geothermal among high-specification markets with higher value and margin per megawatt.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "our entry into the geothermal products segment is a key milestone for the company in a technically demanding segment and a segment which constitutes a growing part of our enquiry book."
+     },
+     {
+      "doc": "T3",
+      "quote": "the Geothermal market will be a large market for us. It will contribute very meaningfully. I think the ORC market will also be large for us."
+     }
+    ],
+    "watch": "No order values or revenue are disclosed, so the scale of the business is untested."
+   },
+   {
+    "name": "Organic Rankine Cycle (ORC) turbines",
+    "kind": "product",
+    "what": "This is a newly introduced turbine that generates power from low-temperature waste heat and geothermal sources. Enquiries are growing worldwide, including in the Americas.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Introduced around FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said 'the ORC market will also be large for us.'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no orders or figures, only a qualitative statement that the market will be large.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The enquiry pipeline is increasing for this thing and as ORC solution, the customers looking for the power generation from low heat."
+     }
+    ],
+    "watch": "No orders are disclosed yet."
+   },
+   {
+    "name": "CO2 heat pumps and MVR steam compressors",
+    "kind": "product",
+    "what": "These new products include a 126°C CO2 heat pump with a demo unit at Peenya and mechanical vapour recompression compressors, sold together as a replacement for small packaged boilers. The company has its first heat pump order and seven to eight MVR orders in execution.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Introduced in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Not meaningful to turnover 'for a couple of years'.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says these products will remain small as a contribution to the company and will not be meaningful to turnover for a couple of years.",
+    "earnings_effect": "Management expects them to be 'high profit' but small.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Going forward, we think the MVR and the heat pump market will remain small as a contribution to Triveni Turbine"
+     },
+     {
+      "doc": "T4",
+      "quote": "Coming to MVR, initial orders we picked up, are sizable around seven, eight orders, which are under execution."
+     }
+    ],
+    "watch": "Adoption is slow because customers want proof of efficiency and payback."
+   },
+   {
+    "name": "Small gas turbine development (thrust application)",
+    "kind": "technology",
+    "what": "The company has begun research on the Brayton cycle with academic and industrial partners to develop small gas turbines for thrust, not power, applications. The aim is to position itself as a gas turbine OEM alongside its refurbishment business.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Disclosed on the Q2 FY27 call (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management describes a multi-year development cycle and gives no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The gas turbine development on the product side is not for power generation. It will be more for the thrust application."
+     }
+    ],
+    "watch": "This is at an early R&D stage, and management says new technologies are three to four years from contributing significantly."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-12",
+    "what": "Long-term gas turbine parts upgrade, replacement and installation contracts",
+    "customer": "One of the largest utilities in the SADC region (through the South African subsidiary)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "The total potential of this is somewhere in the region between $80 million to $90 million, and it will play out over four to five years."
+   },
+   {
+    "date": null,
+    "what": "50 MW steam turbine for a combined cycle plant; the end user is a data center",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So, this is a combined cycle operation. The end user is a data center."
+   },
+   {
+    "date": null,
+    "what": "Boiler feedwater pump packages with drive turbines for an ultra-supercritical power project in India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "During the quarter, we made inroads in the combined cycle gas turbine segment, as well as boiler feedwater pump segment for thermal power plants."
+   },
+   {
+    "date": null,
+    "what": "First geothermal product orders in Q4 FY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "our entry into the geothermal products segment is a key milestone for the company in a technically demanding segment and a segment which constitutes a growing part of our enquiry book."
+   },
+   {
+    "date": null,
+    "what": "US industrial orders for process cogeneration in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We did get orders in this current quarter as well from the US for industrial applications for process cogeneration requirement."
+   },
+   {
+    "date": null,
+    "what": "API turbine orders from Europe in Q1 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In this particular quarter, we have secured API business orders from Europe as well."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2453,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Healthy outstanding order book at ₹ 24.53 billion, increase of 10.5% YoY."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "technology_tie_up",
+    "with": "Unnamed European partner",
+    "what": "Supplies components, technology, knowledge and IP for the gas turbine refurbishment contracts",
+    "opens": "Gas turbine services and parts, a field the company was not in",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And this we will do with our European partner who will be providing us components and technology, as well as certain knowledge and IP along the way."
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "technology_tie_up",
+    "with": "CO2 energy storage technical partner (named by an analyst as Energy Dome)",
+    "what": "Technology partner for the NTPC CO2 energy storage project",
+    "opens": "Long-duration energy storage",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have a very strong relationship with our technical partner."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "acquisition",
+    "with": "TSE Engineering (Pty) Ltd, South Africa",
+    "what": "Bought the remaining 30% for ZAR 10.97 million (₹5.6 crore), then merged TSE into Triveni Turbines Africa with effect from April 1, 2026",
+    "opens": "Unified operations in Africa, expanding from the SADC region to Sub-Saharan Africa",
+    "value_cr": 5.6,
+    "doc": "T4",
+    "quote": "we've taken complete 100% control of TSE Engineering, which has been reported to the exchanges."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "acquisition",
+    "with": "Triveni Turbines Africa (Pty) Ltd",
+    "what": "Merger of TSE Engineering into TTAPL, both step-down wholly owned subsidiaries",
+    "opens": "A single African subsidiary",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "approved the merger wherein TSE has been merged into TTAPL and the same is effective from April 01, 2026."
+   },
+   {
+    "date": "2025-11-21",
+    "kind": "partnership",
+    "with": "Indian Institute of Science (IISc), Bengaluru",
+    "what": "Triveni Turbines Centre of Excellence",
+    "opens": "Research in energy transition",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "inauguration of Triveni Turbines Centre of Excellence at the Indian Institute of Science (IISc), Bengaluru to drive research in energy transition."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Long gas turbine delivery times are pushing developers, including data centers, toward combined cycle steam add-ons",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "With the ongoing demand for gas turbines, the delivery is anywhere between 3 to 4 years to 5years."
+   },
+   {
+    "condition": "Expansion of thermal power capacity in India is driving demand for drive turbines",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There is a very strong growth in the thermal power generating segment in the country, and you have all the large utility power producers expanding capacity quite significantly."
+   },
+   {
+    "condition": "Freight rates rose three to four times, deferring export dispatches; management says this is now easing",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "execution of certain orders, especially on the export side, have gotten deferred by clients because freight rates have gone up between 3x to 4x"
+   },
+   {
+    "condition": "Commodity price increases are squeezing fixed-price orders",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There were some disruptions in commodity price increases that we saw in Q1, which will get normalized by the time we get to Q4"
+   },
+   {
+    "condition": "US duty on the company's products cut to 18%",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "certain uncertainties seem to have been lifted with the reduction in the duty structure for the United States for our products, which will now revert to an 18% duty."
+   }
+  ],
+  "summary": "Triveni is still essentially a steam turbine company, but it is adding several new lines. The largest by stated value is a long-term gas turbine refurbishment and parts contract in Southern Africa with a European partner, with a potential of $80-90 million over four to five years. That is roughly ₹140-190 crore a year at 85 per US$, or about 6-8% of trailing sales of ₹2,238 crore, if fully realised. The US subsidiary is the other sizeable bet: management backs at least ₹200-300 crore of revenue from FY28 (about 9-13% of sales), but the subsidiary is still loss-making. First orders have also come in new segments: a 50 MW combined cycle turbine for a data center, boiler feedwater pump drive packages for Indian utility plants, and geothermal turbines. However, management now puts combined cycle at under 5% of the enquiry book, down from an earlier claim that data centers were over half of it. The NTPC CO2 energy storage project has been a margin drag, now marginally loss-making, and its follow-on potential is unproven until commissioning in Q4 FY27. Heat pumps, MVR compressors, ORC and small gas turbines are early and small. Most of the new work is aftermarket, export or high-specification business that management says carries higher margins, but none of it has yet shown up clearly in the numbers: Q2 FY27 revenue fell 3% and EBITDA margin was 17.5%.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,869 @@
+{
+ "symbol": "JKCEMENT",
+ "stamp": "58f9b12f6547cecd41f0220d83a49d82",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:43",
+ "usage": {
+  "input": 110129,
+  "output": 13428,
+  "seconds": 107
+ },
+ "cost_usd": 0.709076,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15116.0,
+   "sales_prev_ttm_cr": 12883.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3733.0,
+   "sales_growth_latest_quarter": 0.2365021530308049,
+   "opm_pct": 14.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 235
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106831770",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705400",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641597",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502057",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-18",
+    "title": "Investor presentation",
+    "doc_id": "106702604",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-23",
+    "title": "Investor presentation",
+    "doc_id": "106637969",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106460329",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General UpdatesUpdate on expansion of 6 MnTPA interalia including 1 MnTPA at Panna - intimation underRegulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106460334",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106460339",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Declared as Preferred Bidder for an e-Auction of a Limestone Block'.",
+    "doc_id": "106476606",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updateswe wish to inform you that the Company has, today i.e. January 16, 2026, commissioned the following expansion: --1.00 MnTPA Cement Grinding Capacity at JK Cement Works, Panna (Increased from 2.00 MnTPA to 3.00 MnTPA);-1.00 MnTPA Cement Grinding Capacity at JK Cement Works, Hamirpur (Increased from 2.00 MnTPA to 3.00 MnTPA);",
+    "doc_id": "106498935",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Board meeting held on January 17, 2026.",
+    "doc_id": "106499883",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — JK Cement Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499889",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Investor Presentation for Q3 FY2025-26'.",
+    "doc_id": "106499929",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General UpdatesIn terms of the Regulation 30(5) of the Listing Regulations, KMP of the Company, continues to be authorized for determining the materiality of events or information",
+    "doc_id": "106499947",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates - commissioned 3.00 MnTPA Cement Grinding Unit at JK Cement Works, Buxar",
+    "doc_id": "106511222",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General UpdatesReceipt of notice under Legal Metrology Act, 2009 by J. K. Cement Saifco Private Limited, a subsidiary of J.K. Cement Limited",
+    "doc_id": "106559604",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General UpdatesSelected as Preferred Bidder for the Itauri - Jharkua Limestone Block situated in Panna, Madhya Pradesh",
+    "doc_id": "106561303",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General UpdatesUpdate on the intimation submitted on March 17, 2026, regarding issue of Notice to JK Cement Saifco Pvt Ltd. a Subsidiary Company under Legal Metrology Act. Matter has been compounded vide order passed by the Deputy Controller Legal Metrology Department, UT of Jammu and Kashmir",
+    "doc_id": "106561398",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General UpdatesIncrease in Cement grinding capacity at Company's Muddpur Plant by 1 MnTPA through debottlenecking and optimization of existing production system.",
+    "doc_id": "106561404",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General UpdatesSelected as Preferred Biddier for Dommarnandyala Block-3 of Limestone Block situated in YSR Kadapa District, Andhra Pradesh",
+    "doc_id": "106561426",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106571009",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106590382",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106597842",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600583",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106601460",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106604250",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Action(s) initiated or orders passed — receipt of GST demand order",
+    "doc_id": "106627610",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Issuance of LOI by Govt of Madhya Pradesh for Mining Lease of Itauri Jharkua Block'.",
+    "doc_id": "106630984",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Issuance of LOI for Dommarnandyala Block-3 Limestone Block'.",
+    "doc_id": "106632326",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — JK Cement Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637919",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106637946",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106653776",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — execution of mining lease of Mahan Coal mine.",
+    "doc_id": "106656265",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Shareholders Communication regarding Deduction of Tax at Source (TDS) on Dividend for FY 2025-26'.",
+    "doc_id": "106665827",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Dispatch of Reminder Lettersto Shareholders holding equity shares in Physical Form for updation of PAN, KYC andNomination Details'.",
+    "doc_id": "106667015",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates - Declaration of Preferred Bidder",
+    "doc_id": "106672136",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106676213",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Letter to Shareholders whose email address are not registered providing Website Link of Integrated Annual Report'.",
+    "doc_id": "106677171",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106678708",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates -Additional Commissioner (Appeals), SGST",
+    "doc_id": "106686897",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106702091",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — JK Cement Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702589",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 18, 2026.",
+    "doc_id": "106702592",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106716174",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates -Commissioning Of J.K. White Nathdwara, Rajasthan",
+    "doc_id": "106739771",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Action(s) initiated or orders passed — order received from ROC",
+    "doc_id": "106745281",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Action(s) initiated or orders passed — order passed by ROC, Uttar Pradesh-I",
+    "doc_id": "106808955",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — JK Cement Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827511",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106827516",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Investor Presentation on the Financial result for the quarter ended September 30, 2026'.",
+    "doc_id": "106827608",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — In Continuation to our letter JKCL/SE/2026-27/56 dated October 24, 2026 regarding Outcome of Board Meeting and Unaudited Financial Result (Standalone and Consolidated) for the second quarter and half year ended September 30, 2026, please find enclosed herewith Certificate from the Statutory Auditors on Security Cover, Compliance with all Covenants and book value of assets as at September 30, 2026 ",
+    "doc_id": "106827611",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — approval for investment in Equity Shares of Clean Renewable Energy KK 1E Private Limited. The investment is being made for sourcing solar power for the Company's Muddapur plant (under the captive power arrangement).",
+    "doc_id": "106866630",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — JK Cement Limited has informed the Exchange that it has re-uploaded the Unaudited Financial Results for the Second Quarter and Half Year Ended September 30, 2026 in machine-readable/legible form. There is no change in the results, which were originally uploaded on October 24, 2026. '.",
+    "doc_id": "106874492",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106879282",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106879575",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Updates — 'Incident at Greenfield Project Site in Jaisalmer, Rajasthan'.",
+    "doc_id": "106879681",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Update on the incident at the Greenfield Project Site in Jaisalmer, Rajasthan'.",
+    "doc_id": "106886680",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "J.K. Cement makes and sells grey cement (32.40 MTPA after the December 2026 Vizianagaram start-up) across North, Central, East and South India, and white cement and wall putty (3.65 MTPA including 0.6 MTPA at its Fujairah, UAE subsidiary). It sells through about 91,000 dealers and retailers to trade (retail and housing) and non-trade (projects and institutional) buyers. In the June 2026 quarter, consolidated grey net sales were ₹3,044 crore and white net sales ₹918 crore, about 77% and 23% of total net sales of ₹3,962 crore. Smaller lines are paints (JK Maxx and Acro brands), ready-mix concrete (RMC), construction chemicals, tile adhesives and gypsum plaster. Trailing four-quarter sales are ₹15,116 crore, up from ₹12,883 crore.",
+  "new": [
+   {
+    "name": "Paints business (JK Maxx / Acro)",
+    "kind": "business_line",
+    "what": "The company entered decorative paints so it could keep its wall-putty customers at the paint counter. It has grown the business over about three years, sells mostly through the putty platform, and works within a Board cap of ₹600 crore of investment. In October 2026 the Board approved a new 75,000 KL paint plant costing ₹130 crore, which management says completes the company's investment in paints. After that, the business is expected to fund itself.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Management said in July 2026 that the business had been growing for the last 3 years; FY26 revenue was ₹380 crore.",
+    "numbers": {
+     "revenue_cr": 250,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹116 crore; FY26: ₹380 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "FY27 revenue of INR500 crores to INR550 crores; FY28 growing another INR150 crores minimum; 3% to 5% EBITDA margin in FY28; positive EBITDA in FY27",
+     "market": null
+    },
+    "numbers_note": "₹130 crore is the new paint plant, within an overall ₹600 crore cap for the paint business. H1 revenue of ₹250 crore is management's round figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY28 guidance implies about ₹650-700 crore of revenue (₹500-550 crore plus ₹150 crore). Against trailing sales of ₹15,116 crore that is about 4-5%, and the share would be smaller if cement sales keep growing.",
+    "earnings_effect": "The business is just past heavy losses. FY26 had a loss of over ₹40 crore at EBITDA, Q1 FY27 broke even and Q2 FY27 lost ₹2 crore. Management targets positive EBITDA in FY27 and 3-5% EBITDA margins in FY28, well below cement margins. It also aims for gross margins of around 35-38% against peers' 40%-plus.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue paint revenue in this quarter is INR116 crores. And we maintain our guidance for the year as a whole, because we have already reached a level of around INR250 crores in first half."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Board also noted and approved the JK Maxx proposal, which was to put up a white cement -- a paint plant of 75,000 KL and with the overall cost of INR130 crores, which is within the overall limit sanctioned for the paint business of INR600 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, 700 is see 5% we are initially we say, yes, we'll be targeting 5%, but I am definitely 3% to 5% should be the EBITDA."
+     }
+    ],
+    "watch": "Paints are an oversupplied market and the business swung back to a ₹2 crore loss in Q2, so full-year break-even and FY28 margins are not yet proven."
+   },
+   {
+    "name": "Ready-mix concrete (RMC) and construction chemicals",
+    "kind": "business_line",
+    "what": "The company is building a network of RMC plants on a tolling model so it can win project customers who would otherwise buy cement elsewhere. It went from about 5 plants at March 2026 to 23 by October 2026. It targets 50 plants by March 2027 and about 100 by FY28. Revenue from RMC and construction chemicals rose from about ₹5 crore in Q4 FY26 to about ₹60 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About five plants by March 2026; revenue first disclosed separately in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 60,
+     "revenue_period": "Q2 FY27 (RMC plus construction chemicals; Q1 FY27: about ₹50 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50 plants by March 2027 and about 100 by FY28; Q4 FY27 'may touch INR100 crores'; about INR250 crores topline in FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹60 crore figure combines RMC and construction chemicals. In July, management gave Q1 RMC alone as ₹35-40 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A run-rate of ₹100 crore a quarter would be about ₹400 crore a year, roughly 2.6% of trailing sales of ₹15,116 crore. Doubling the plant count to about 100 by FY28 could lift that towards 5%, but no revenue guidance is given at that scale.",
+    "earnings_effect": "This is a low-margin business: management puts standalone RMC EBITDA margins at 4% to 7%. It is currently around break-even or making small losses, because each plant takes months to reach break-even volume under fixed tolling costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, we have now -- as of now, we have 23 plants in operation. And we target to be by March '27, 50 plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "Construction chemicals and RMC, mainly the RMC, because we started from the previous quarter only. And then INR60 crores number is the RMC and the construction chemical."
+     },
+     {
+      "doc": "T2",
+      "quote": "The RMC is a requirement either the margin is in cement, RMC standalone as a business it is 4% to 7% EBITDA margins."
+     }
+    ],
+    "watch": "Margins are thin and the business depends on fast plant ramp-ups under fixed tolling commitments, so the rollout could weigh on profit before it adds to it."
+   },
+   {
+    "name": "6 MTPA Central India expansion and entry into Bihar / East",
+    "kind": "capacity",
+    "what": "Between October 2025 and January 2026 the company commissioned a 3.3 MTPA clinker line at Panna. It also added 1 MTPA of grinding each at Panna, Hamirpur and Prayagraj, and opened a new 3 MTPA grinding unit at Buxar, Bihar, which takes it into the East market. This capacity drives the current 19% grey volume growth. Management says it has gained market share in Central India. The Bihar unit is running at about 50% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Clinker Line 2 commissioned 3 December 2025; Buxar commissioned 29 January 2026; whole project complete by March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2850,
+     "target": "Grey volume guidance of 23 million tons plus for FY27",
+     "market": null
+    },
+    "numbers_note": "The 19% is H1 FY27 grey volume growth (11.3 million tons against 9.49 million tons), not revenue from these plants alone. ₹2,850 crore is the announced Panna project cost; management expects savings of about ₹200-300 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The 6 MTPA is about 19% of the 32.3 MTPA grey capacity. Grey cement is about 77% of sales, so a ramped-up expansion would plausibly be in the 10-25% band.",
+    "earnings_effect": "Management says Central India has a fuel cost advantage from domestic coal, and the Bihar unit shortens lead distance. However, earlier non-trade price pressure and the ramp-up cost meant EBITDA per ton fell from ₹1,229 to ₹982 year on year in Q1.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In March last fiscal, we completed a 6 million ton expansion. So the expansion volumes are there, and in yes, we have in the other markets also, but it is not to that extent. The major volumes are from Central India."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the half year, the grey cement volumes have increased by 19% -- 19.38% at 11.3 million tons as compared to 9.49 million tons."
+     },
+     {
+      "doc": "F010",
+      "quote": "January 29, 2026, commissioned 3.00 MnTPA Cement Grinding Unit at JK Cement Works, Buxar, Bihar."
+     }
+    ],
+    "watch": "New rival capacity in Central India (management cites Jaypee plants from Q3) and rising fuel costs could limit pricing as the new volumes are placed."
+   },
+   {
+    "name": "7 MTPA North India greenfield (Jaisalmer, Bikaner, Bhatinda)",
+    "kind": "capacity",
+    "what": "The project has three parts: an integrated plant at Jaisalmer with 4 MTPA of clinker and 3 MTPA of cement, and split grinding units of 2 MTPA each at Bikaner and Bhatinda. The company is supply-constrained in the North, where it runs at 85-90% of effective capacity. Commissioning is scheduled for H1 FY28 at Jaisalmer and Bikaner, and by September 2027 at Bhatinda, taking grey capacity to about 40 MTPA. A fatal accident on 5 December 2026 briefly halted work, but the company says there is no impact on timelines.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Work started at Jaisalmer by January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4805,
+     "target": "Commission in first half of FY28; 40 MTPA by FY28",
+     "market": null
+    },
+    "numbers_note": "Capex is the sum of stated project costs: Jaisalmer ₹3,630 crore, Bikaner ₹565 crore and Bhatinda ₹610 crore. ₹1,428 crore had been spent by June 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "7 MTPA added to 32.3 MTPA is about a 22% capacity increase, against grey cement at about 77% of sales. This puts its contribution about three years out in the 10-25% band if it ramps up.",
+    "earnings_effect": "Management expects no dilution of profitability, saying the plant will serve markets it cannot supply today. The build lifts net debt to EBITDA to a peak of about 2.25-2.35 at the end of FY27 and net debt towards about ₹6,000 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So at the integrated site, the work is in advance stage and it is on schedule. And we are confident to commission the plant in first half of FY28."
+     },
+     {
+      "doc": "T3",
+      "quote": "The project cost for this -- for the integrated unit is expected around INR3,630 crores, and we have already spent about INR742 crores up to March."
+     },
+     {
+      "doc": "F052",
+      "quote": "The assessment of the potential impact referred to in our earlier intimation has been completed, and there is no adverse impact on the project timelines or on the operations of the Company."
+     }
+    ],
+    "watch": "Bhatinda approvals were still awaited in October, and several rivals are adding capacity in Rajasthan at the same time, which could pressure prices in North India."
+   },
+   {
+    "name": "Captive coal mines (Mahan and West of Shahdol)",
+    "kind": "capacity",
+    "what": "The company signed the mining lease for the Mahan underground coal mine in Madhya Pradesh in June 2026 and has begun site work. West of Shahdol is to follow. This is backward integration into fuel, and the company also has an option to sell coal externally. Management expects coal from the mine at about ₹1-1.25 per kcal, against current costs moving towards ₹2.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mining lease executed 5 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Make Mahan operative in first half of FY29",
+     "market": null
+    },
+    "numbers_note": "Reserves are about 70 MT at Mahan and about 26 MT at West of Shahdol (P1). In July 2026 the target was coal from end FY28; it is now H1 FY29.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The mines mainly cut costs; the documents give no figure for external coal sales.",
+    "earnings_effect": "Management expects a substantial fuel cost saving, at about ₹1-1.25 per kcal against ₹1.71 in Q2 FY27 and above ₹2 expected next. It also expects a lower fuel price risk.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We see that, you know, in sometime in first quarter or first half of FY29 that this mine, this is what we are targeting in first half of FY29 to make this Mahan operative."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. So, we expect, you know, the coal cost to be within INR1, INR1.25."
+     }
+    ],
+    "watch": "The start date has already slipped from end FY28 to H1 FY29, and an underground mine adds execution risk."
+   },
+   {
+    "name": "Nathdwara wall putty plant",
+    "kind": "capacity",
+    "what": "A 0.6 MTPA white-cement-based wall putty plant was commissioned in August 2026 at a cost of ₹195 crore. It lifts white cement and putty capacity to 3.65 MTPA and reduces reliance on toll manufacturing. Existing capacity had been running at about 90% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned 12 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 195,
+     "target": "Grow putty in double digits year-on-year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The plant adds about 16% to white and putty capacity (0.6 of 3.65 MTPA), a segment that is about 23% of consolidated net sales. That points to a few percent of total sales.",
+    "earnings_effect": "Not stated for this plant. Management says white cement margins are broadly similar to the company average, and that further white cement price rises look 'quite challenging'.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "Consequent to the above the Company’s overall White Cement & Wall Putty production capacity stands at 3.65 MnTPA (including capacity of its subsidiary company)."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are already, you know, operating at a very at about 90% capacity utilization."
+     }
+    ],
+    "watch": "Putty competition has intensified, and white volumes received a one-off boost from blocked UAE imports that may reverse."
+   },
+   {
+    "name": "Next 10-12 MTPA brownfield leg (Muddapur and Panna) and new limestone blocks",
+    "kind": "capacity",
+    "what": "To reach 50 MTPA by FY30, the company plans 10-12 MTPA of brownfield expansion at Muddapur (Karnataka) and Panna, about 5-6 MTPA at each. During the year it won or received letters of intent for several limestone blocks, including Itauri-Jharkua near Panna and Dommarnandyala in Andhra Pradesh. Board approval for the expansion has not yet been sought.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Guided as the FY30 roadmap through 2026; limestone LOIs received May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50 MTPA by FY30; capex of about INR2,500 crores yearly",
+     "market": null
+    },
+    "numbers_note": "The presentation also cites 'Planned capex of ₹5,000-6000 crore in the next two years', which appears to cover all projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "10-12 MTPA on a 40 MTPA base would be a 25-30% capacity addition. However, it is not Board-approved and commissioning around FY30 falls at or beyond the three-year horizon.",
+    "earnings_effect": "Management says brownfield capex costs less per ton than greenfield and expects net debt to EBITDA to return within 1.5 two to three years after the peak.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is around like 5 to 6 million ton at each location."
+     },
+     {
+      "doc": "F023",
+      "quote": "the Government of Madhya Pradesh, Mineral Resource Department, has issued a Letter of Intent (LOI) to the Company for grant of a mining lease for limestone in respect of ItauriJharkua Limestone Block"
+     }
+    ],
+    "watch": "Management has said this leg could be deferred if cash flows come under geopolitical stress."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "Sri Chakra Cement Limited (and landowners)",
+    "what": "Acquired 0.24 MnTPA of cement grinding assets and about 34 acres at Vizianagaram, Andhra Pradesh; commercial production started 5 December 2026.",
+    "opens": "A small grinding foothold in coastal Andhra Pradesh",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "the Company has today, i.e. December 05, 2026, commenced commercial production and dispatch at the said cement grinding unit “JK Cement Works”, located at Annamarajupeta, Vizianagaram, Andhra Pradesh."
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "acquisition",
+    "with": "O2 Renewable Energy V Private Limited (shares bought from JSW Neo Energy Limited)",
+    "what": "Raised its stake in a renewable power SPV from 16.76% to 28.97%.",
+    "opens": "Captive green power supply",
+    "value_cr": 5.19,
+    "doc": "F003",
+    "quote": "Pursuant to the aforesaid acquisition, the Company’s overall shareholding in the SPV will increase from 16.76% to 28.97%."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "acquisition",
+    "with": "Clean Renewable Energy KK 1E Private Limited",
+    "what": "Took a 27.03% equity stake.",
+    "opens": "Captive solar power for the Muddapur plant",
+    "value_cr": 5.14,
+    "doc": "F047",
+    "quote": "The investment is being made for sourcing solar power for the Company’s Muddapur plant (under the captive power arrangement)."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "acquisition",
+    "with": "Mehrauni Electro Power Private Limited",
+    "what": "Made a further equity subscription for 18.31% post-allotment, after an initial ₹2.10 crore for 9.77% in April 2026.",
+    "opens": "Captive power supply",
+    "value_cr": 4.91,
+    "doc": "F039",
+    "quote": "representing 18.31% of the equity share capital of SPV (post allotment), pursuant to the execution of Second Supplementary Shareholders’ Agreement (SSHA)."
+   },
+   {
+    "date": "2026-04-27",
+    "kind": "acquisition",
+    "with": "Truere Guj SPV Private Limited",
+    "what": "Subscribed to a 26% equity stake.",
+    "opens": "Captive power supply (power SPV)",
+    "value_cr": 4.22,
+    "doc": "F020",
+    "quote": "representing 26% of the equity share capital of SPV, pursuant to the execution of Share Subscription and Shareholders’ Agreement (SSHA)."
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "acquisition",
+    "with": "Truere Current Private Limited",
+    "what": "Subscribed to a 26% equity stake.",
+    "opens": "Captive power supply (power SPV)",
+    "value_cr": 2.81,
+    "doc": "F021",
+    "quote": "to Rs.2,81,45,490 (Rupees Two Crore Eighty One Lakh Forty Five Thousand Four Hundred Ninety only), representing 26% of the equity share capital of SPV"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Petcoke and domestic coal prices have surged on the geopolitical situation, lifting fuel cost from ₹1.71 per kcal towards ₹2 and adding about ₹80-100 per ton in each of Q3 and Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, in the next quarter, with the rising Indian coal prices and the petcoke prices, we will definitely be above INR2."
+   },
+   {
+    "condition": "Cement prices have risen about ₹20 per bag since mid-September, and management sees room for a further ₹10-15.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there has been an overall increase in price of around INR20 per bag, both trade, non-trade combined."
+   },
+   {
+    "condition": "Shipping restrictions in the Middle East limit the Fujairah white cement subsidiary to GCC sales.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So Fujairah is not able to export any cement or clinker to any other part of the world, except for the GCC nations."
+   },
+   {
+    "condition": "Lower white cement imports from the UAE into India have created extra domestic white cement and putty volumes for the company's Indian plants.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "a lot of volume was coming from UAE, the imports which were coming from UAE, that did not come here."
+   },
+   {
+    "condition": "Large new capacity is coming in Rajasthan and Central India, so competition is expected to intensify.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "When we took the expansion, we had factored in that competition would definitely intensify."
+   }
+  ],
+  "summary": "Most of what is new at J.K. Cement is more of its core grey cement business. The 6 MTPA Central India and Bihar expansion is already driving about 19% grey volume growth. The 7 MTPA North India greenfield project (about ₹4,805 crore) is due in H1 FY28 and would lift capacity by about 22%, which could plausibly account for 10-25% of sales once it ramps up. The genuinely new lines are small. Paints made about ₹250 crore in H1 FY27, are guided at ₹500-550 crore for FY27 and about ₹650-700 crore in FY28, roughly 4-5% of current sales, at only 3-5% EBITDA margins. RMC and construction chemicals are at about ₹60 crore a quarter, heading to about ₹100 crore, with 4-7% margins. Captive coal from the Mahan mine (from H1 FY29) is a cost lever: management expects about ₹1-1.25 per kcal against fuel costs now heading above ₹2. Near-term earnings face a fuel-cost squeeze that is only partly offset by price hikes. Still unproven are paint profitability, how fast RMC ramps up, the coal mine timeline and pricing as large new rival capacity arrives in Rajasthan and Central India.",
+  "nothing_new_because": null
+ }
+}

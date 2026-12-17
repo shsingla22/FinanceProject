@@ -1,0 +1,1301 @@
+{
+ "symbol": "JSWDULUX",
+ "stamp": "a804c82ebfdb02d23c4ef92e199c2511",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:41:30",
+ "usage": {
+  "input": 100709,
+  "output": 11313,
+  "seconds": 90
+ },
+ "cost_usd": 0.6290960000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3704.0,
+   "sales_prev_ttm_cr": 3894.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 962.0,
+   "sales_growth_latest_quarter": 0.15209580838323356,
+   "opm_pct": 12.0,
+   "industry": "Paints",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 466
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854501",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748118",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106700363",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633992",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525917",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844594",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738623",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106436796",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106438565",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106441449",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — Morgan Stanley India Company Pvt Ltd has submitted to the Exchange a copy of Post offer advertisement under Regulation 18(12) of the SEBI (SAST) Regulations, 2011 as amended ( SEBI (SAST) Regulations\") for the attention of the public shareholders of the company.",
+    "doc_id": "106444180",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106458867",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459981",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106460011",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106465451",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — reclassification of promoters under regulation 31A LODR",
+    "doc_id": "106465453",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Re-lodgement Of Transfer Requests Of Physical Share- Monthly Update-November'.",
+    "doc_id": "106467203",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates - Regulation 7(2) of PIT Regulation disclosure",
+    "doc_id": "106467274",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates - Regulation 7(2) of PIT Regulation disclosure",
+    "doc_id": "106467277",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates - Regulation 7(1) of PIT Regulation disclosure received from JSW Paints Limited",
+    "doc_id": "106467279",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106468565",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — sale of shares by the erstwhile promoter.",
+    "doc_id": "106472314",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — disclosure under Regulation 7(2) of PIT Regulations",
+    "doc_id": "106472318",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106473005",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106474688",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106479297",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106481199",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106481204",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106483149",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106483155",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106485264",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106485266",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106491305",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106491308",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106493361",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106493362",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106493364",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106493367",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Board meeting held on January 09, 2026.",
+    "doc_id": "106493372",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Appointment — Appointment of Mr Shantanu Maharaj Khosla as Independent Director of the company w.e.f. January 09, 2026.",
+    "doc_id": "106493374",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Change in Management — redesignation of Mr. Rajiv Rajgopal as Jt. Managing Director & Chief Executive Officer",
+    "doc_id": "106493377",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Appointment — Appointment of Mr Parth Jindal as Chairman of the company w.e.f. January 09, 2026.",
+    "doc_id": "106493379",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Re-lodgement Of Transfer Requests Of Physical Share- Monthly Update-December 2025'.",
+    "doc_id": "106497127",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 28, 2026.",
+    "doc_id": "106509966",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Disclosure of material issue — Akzo Nobel India Limited has informed regarding Disclosure of material issue pertaining to Board's approval to the proposed change of name of the Company, consequent changes in its Memorandum and Articles of Association, subject to shareholders' approval through postal ballot (e-voting) process.",
+    "doc_id": "106509990",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Akzo Nobel India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516642",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Akzo Nobel India announces Q3 and 9 months financial results for FY 2025-26\".",
+    "doc_id": "106516646",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Re-lodgement Of Transfer Requests Of Physical Shares- Monthly Update-Jan 2026'.",
+    "doc_id": "106528277",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106536674",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Resignation — Resignation of Ms Neelima Kataria as HR Director of the company w.e.f. May 06, 2026.",
+    "doc_id": "106538463",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Disclosure of material issue — Akzo Nobel India Limited has informed regarding Disclosure of material issue pertaining to passing of resolutions by shareholders through evoting under postal ballot process.",
+    "doc_id": "106548870",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106553093",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Name Change — Akzo Nobel India Limited has informed the Exchange that the name has been changed from Akzo Nobel India Limited to JSW Dulux Limited",
+    "doc_id": "106555327",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106557032",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106558941",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 23, 2026.",
+    "doc_id": "106564240",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Disclosure of material issue — Akzo Nobel India Limited has informed regarding Disclosure of material issue, inter alia, pertaining to change in directors, approval of JSW Dulux Limited - Employee Stock Option Scheme, 2026 and a proposal for seeking shareholders approval through postal ballot (E-voting only)",
+    "doc_id": "106564253",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106564295",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Name and Symbol Change — AKZOINDIA: Members of the Exchange are hereby informed that the name of Akzo Nobel India Limited shall be changed to JSW Dulux Limited and symbol be changed to JSWDULUX w.e.f. April 15, 2026.",
+    "doc_id": "106583888",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106596924",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Disclosure of material issue — JSW Dulux Limited has informed regarding Disclosure of material issue pertaining to passing of resolutions by shareholders through e-voting under postal ballot process.",
+    "doc_id": "106602461",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106618394",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — JSW Dulux Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621451",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — appointment of cost auditor",
+    "doc_id": "106621538",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Ms Ritika Chopra as Senior Management Personnel of the company w.e.f. May 13, 2026.",
+    "doc_id": "106621595",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106640352",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644184",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Please find enclosed the Business Responsibility and Sustainability Report for the FY 2025-26",
+    "doc_id": "106664547",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — letter to those members who have not registered their email IDs, informing them about the Notice of the Annual General Meeting and the Annual Report.",
+    "doc_id": "106665663",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106687665",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "News Verification — The Exchange has sought clarification from JSW Dulux Limited with respect to recent news item captioned Akzo Nobel rejects Nippons $8.6 billion offer for paint business. The response from the Company is awaited.",
+    "doc_id": "106695929",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "News Verification — The Exchange has sought clarification from JSW Dulux Limited with respect to recent news item captioned Akzo Nobel rejects Nippons $8.6 billion offer for paint business. The response from the Company is attached.",
+    "doc_id": "106696519",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106703108",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Mr Hemant Sahai as Independent Director of the company w.e.f. August 02, 2026.",
+    "doc_id": "106721433",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106727435",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106727438",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106730936",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — JSW Dulux Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736831",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Stock split — JSW Dulux Limited has informed the Exchange that the Board of Directors at its meeting held on August 11, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 10 equity shares of Re. 1 each.",
+    "doc_id": "106736863",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736871",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"JSW Dulux Limited announces Q1 FY 26-27 Results\".",
+    "doc_id": "106736877",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106739639",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation — Resignation of Mr Krishna Rallapalli as Wholetime Director and Chief Financial Officer of the company w.e.f. October 14, 2026.",
+    "doc_id": "106744301",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation — Resignation of Mr Krishna Rallapalli as Executive Director of the company w.e.f. October 14, 2026.",
+    "doc_id": "106744348",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106744480",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106744483",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106744602",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106747759",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106749848",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation — Resignation of Mr Rohit Ghanshyamdas Totla as Executive Director of the company w.e.f. November 17, 2026.",
+    "doc_id": "106752450",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106752651",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106755207",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106756858",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106764966",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106772476",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106773030",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106780535",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106786271",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106792282",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation — Resignation of Mr Rajiv Lochan Jha as Company Secretary & Compliance Officer of the company",
+    "doc_id": "106804828",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106804890",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106805703",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106816961",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106822390",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106824960",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — JSW Dulux Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844558",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Mr Bahram Navroz Vakil as Independent Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106844713",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — proposed change in registered office of the company.",
+    "doc_id": "106844727",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Disclosure of material issue — JSW Dulux Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106846437",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106873494",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 15, 2026.",
+    "doc_id": "106887252",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106887274",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Appointment — Appointment of Mr Ritesh Bhansali as Executive Director of the company w.e.f. December 15, 2026.",
+    "doc_id": "106887279",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Appointment — Appointment of Mr Ritesh Bhansali as Chief Financial Officer of the company w.e.f. December 15, 2026.",
+    "doc_id": "106887282",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Appointment — Appointment of Mr Rahul Mahajan as Executive Director of the company w.e.f. December 15, 2026.",
+    "doc_id": "106887286",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JSW Dulux Ltd., formerly Akzo Nobel India, makes and sells paints. It has two segments: decorative paints, sold through about 22,000 retailers under brands such as Dulux Velvet Touch and Weathershield, and industrial coatings, sold to about 4,000 business customers in marine and protective, coil and packaging, automotive and vehicle-refinish and other uses. Management says decorative is broadly 57-60% of sales and industrial 40-43%. The company describes itself as India's fourth-largest paint maker, with a 5% share in decorative and 7% in industrial paints. It runs five plants with 305 million litres a year of capacity and has been controlled by JSW Paints (JSW Group) since late 2025; the powder-coatings and research-centre businesses were carved out to AkzoNobel.",
+  "new": [
+   {
+    "name": "Project Akshaya: integration and cross-manufacturing with sister company JSW Paints",
+    "kind": "partnership",
+    "what": "After the JSW takeover, the company started a programme with group company JSW Paints. It covers making each other's products in each other's plants, a joint supply chain, one projects (B2B decorative) business, merged functions and a common ERP system due around December 2026. The documents report savings that are rising each quarter, and management has given a target for how much of EBITDA (operating profit) the programme should supply.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Started after the JSW acquisition; first savings reported in Q1 FY27 (April-June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "try and get at least about a 7% to 10% of the overall EBITDA coming through the savings coming through the Akshaya project",
+     "market": null
+    },
+    "numbers_note": "Savings realised were ₹2.4 crore in Q1 FY27 and ₹7.3 crore in Q2 FY27. These are cost savings, not sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost programme, not a sales line, so it has no share of sales. Management's target is savings equal to 7-10% of full-year EBITDA; quarterly EBITDA was ₹110.9 crore in Q2 FY27.",
+    "earnings_effect": "Directly adds to EBITDA through lower costs. Management says the savings will fund growth initiatives, so not all of it may reach profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've seen about INR7.3 crores realized in Q2, which is driven by supply chain efficiencies."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are trying to at least on a full year basis, try and get at least about a 7% to 10% of the overall EBITDA coming through the savings coming through the Akshaya project."
+     },
+     {
+      "doc": "P2",
+      "quote": "Unlocking Synergies through operational efficiencies; ₹2.4 Cr realised"
+     }
+    ],
+    "watch": "The two companies must run separately for governance reasons, related-party issues have to be managed, and the ERP migration due in December is a risk to execution."
+   },
+   {
+    "name": "Entry into mid-market, mass and lower-priced segments (decorative and industrial)",
+    "kind": "business_line",
+    "what": "Under AkzoNobel the company played mainly in premium products. The JSW owners have told it to compete in every segment. It cut price premiums that were 5-9% above rivals and is pushing mass and economy emulsions, undercoats, putty and texture, and mid-market industrial products. In Q2 FY27 these products drove much of the 20%+ volume growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Price corrections from September-October 2025; segment entry mandated after the JSW acquisition",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "T1 states decorative volume grew almost 20%, but only about 8-8.5% excluding putty, texture and similar lower-margin products. No sales figure is given for these segments.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue split by segment is disclosed; management declined to break up segments. The gap between about 20% and 8-8.5% decorative volume growth shows lower-priced products are now a large source of volume.",
+    "earnings_effect": "Lowers margin. Q2 FY27 had an 8.4% adverse mix effect, and gross margin fell to 36.8% from 41.7% on a comparable basis. Management says entry will be done only where it is not margin dilutive to absolute EBITDA.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As you know both in the decorative and in the industrial businesses, we were very strong in the premium side and now we are going to, in a profitable manner, play in some of the other segments or opportunities that we have not done earlier under AkzoNobel."
+     },
+     {
+      "doc": "T5",
+      "quote": "I think mid-market is a huge opportunity, again, because of the challenges of being a part of AkzoNobel’s looking at margins, we never looked at it."
+     }
+    ],
+    "watch": "Volume bought with lower prices and lower-margin products may dilute margins, and management itself says it is unclear how much growth is price-led versus demand-led."
+   },
+   {
+    "name": "Automotive OEM coatings",
+    "kind": "technology",
+    "what": "The company had no business supplying paint to car makers' production lines (auto OEM); the former parent did not pursue it. Management said in May 2026 it was working on the technology and aimed for a serious play by the last quarter of FY27. The two latest presentations cite order wins with automotive OEMs.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Work started after the JSW ownership change; order wins cited in the Q1 and Q2 FY27 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "towards the later part of the fiscal, we should be in a position, at least by the last quarter to have serious play",
+     "market": "the vehicle is virtually growing -- the industry is growing at 20% CAGR"
+    },
+    "numbers_note": "The presentations do not say whether the 'Automotive OEM' wins are production-line OEM paint or other automotive coatings. No values are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target size is stated, and management refused to give the automotive share of revenue.",
+    "earnings_effect": "Not stated; management says it will need investment in brand and technology.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We do not have a play, as you know, in Auto OEM space. That's a technology that we are working on."
+     },
+     {
+      "doc": "P1",
+      "quote": "B2B: Strong order wins in Infrastructure, Power, Coil sectors and Automotive OEM’s"
+     }
+    ],
+    "watch": "The technology is still being developed and no revenue is disclosed, so it is unproven whether the company can win line-fill business at scale."
+   },
+   {
+    "name": "Adjacencies: waterproofing and woodcare (incl. Sadolin Hydro PU, Aquatech interior waterproofing)",
+    "kind": "product",
+    "what": "The company has launched new waterproofing and woodcare products. These include an interior waterproofing range under Aquatech and an entry into water-based PU wood finishes with Sadolin Hydro PU. Management says these adjacencies are growing faster than the core business and names them a strategic pillar.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launches in FY26 and FY27 (water-based PU and interior waterproofing in the Q1 FY27 deck)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or growth figure is given for these categories.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But we've grown faster in our adjacencies, which is basically waterproof and wood care."
+     },
+     {
+      "doc": "P2",
+      "quote": "Entry into water-based PU segment in Woodcare via launch of Sadolin Hydro PU"
+     }
+    ],
+    "watch": "Management itself says new entrants are competing hardest in waterproofing and woodcare."
+   },
+   {
+    "name": "Luxury finishes under Velvet Touch (Velvet Touch Finishes, VT Eterna)",
+    "kind": "product",
+    "what": "The company launched a luxury finishes portfolio under its Velvet Touch premium brand, including a super-luxury range. It is backing VT Eterna with a new advertising campaign. This extends its premium lead into a higher price tier.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched around Q4 FY26 (by May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is given. Premium is about 45% of decorative sales, but the luxury finishes line is not sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also launched finally our luxury finishes portfolio under the Velvet Touch umbrella."
+     },
+     {
+      "doc": "P1",
+      "quote": "New ad campaign of VT Eterna"
+     }
+    ],
+    "watch": "This is close to a refresh of an existing premium brand, and its sales contribution is not disclosed."
+   },
+   {
+    "name": "JSW Group and new sunrise-sector customers for industrial coatings (JSW MG, steel-linked customers, data centres)",
+    "kind": "customer_class",
+    "what": "As part of JSW Group, the company is targeting industrial customers linked to the group. These include JSW MG Motor and customers that coat steel; the chairman says 70% of industrial coatings go onto steel. It has also started supplying new end-markets such as data centres and fire-proofing for green energy. Industrial sales grew over 32% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26, after JSW took control",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Nothing short of being the number one player in industrial will be acceptable for JSW Dulux.",
+     "market": null
+    },
+    "numbers_note": "The 32%+ growth applies to the whole industrial segment, not to these new customers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue from group or sunrise-sector customers is disclosed. Industrial as a whole is 40-43% of sales.",
+    "earnings_effect": "Industrial margins are currently lower. Management says it is at high single-digit EBITDA margins in industrial because price increases are lagging raw-material costs.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "why is that important is because 70% of industrial coatings is applied on to steel surfaces and as JSW Steel is the leading steel player, that gives us a huge advantage when we approach the customers who need industrial coatings."
+     },
+     {
+      "doc": "T3",
+      "quote": "We tapped emerging opportunities in sunrise sectors such as data centers, provided protective coatings for landmark infrastructure projects and new airports in Jewar, Jodhpur and many more."
+     },
+     {
+      "doc": "T2",
+      "quote": "JSW MG will not just take us because we are part of the group, but unless you are a better paint, it's very difficult."
+     }
+    ],
+    "watch": "Industrial growth is currently coming at high single-digit EBITDA margins, and group-linked business brings related-party governance questions."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-14",
+    "what": "Coil-coating marquee projects including the Navi Mumbai Airport",
+    "customer": "Navi Mumbai Airport",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we won a lot of marquee projects, including the Navi Mumbai Airport, etc."
+   },
+   {
+    "date": "2026-07-10",
+    "what": "Protective coatings for new airports and infrastructure",
+    "customer": "Airports at Jewar, Jodhpur and others",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We tapped emerging opportunities in sunrise sectors such as data centers, provided protective coatings for landmark infrastructure projects and new airports in Jewar, Jodhpur and many more."
+   },
+   {
+    "date": "2026-07-10",
+    "what": "Marine coatings for warships and commercial ships",
+    "customer": "Indian warships and commercial ships",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "From India’s latest warships to commercial ships, our marine coatings enhanced the durability of our country’s assets."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "B2B order wins across infrastructure, power, coil and automotive OEMs",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "B2B: Strong order wins in Infrastructure, Power, Coil sectors and Automotive OEM’s"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T4",
+   "quote": "we've got strong order book in oil and gas infrastructure and both on blade and dry-dock business."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-12",
+    "kind": "partnership",
+    "with": "JSW Paints Limited (promoter / sister company)",
+    "what": "Project Akshaya: cross-manufacturing, a unified projects business, supply chain, ERP and functional integration",
+    "opens": "Cost savings, use of each other's plant capacity and a combined offering to project customers",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, some of the areas that we have started work on is cross manufacturing. So, today we make JSW Paints in our Gwalior factory and we make JSW Dulux in the plant of JSW Paints to start with."
+   },
+   {
+    "date": "2026-07-10",
+    "kind": "licence",
+    "with": "AkzoNobel (global)",
+    "what": "Licensing agreement giving access to AkzoNobel's industrial-coatings R&D, patents and technologies",
+    "opens": "Continued global technology for the industrial business after the ownership change; royalty continues to be paid",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "on the industrial side we continue to enjoy and receive all their research and development, all their patents, all their technologies under the licensing agreement"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "partnership",
+    "with": "Porsche",
+    "what": "Automotive coatings tie-up",
+    "opens": "A premium automotive customer for refinish and specialty coatings",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "As you may know, we also signed up with Porsche."
+   },
+   {
+    "date": "2026-02-03",
+    "kind": "acquisition",
+    "with": "AkzoNobel (seller of decorative IP)",
+    "what": "Acquisition of the decorative IP and the Dulux brand by the listed company in June 2025, ending the decorative royalty",
+    "opens": "Ownership of the Dulux brand, with roughly ₹60-65 crore a year of royalty saved and redeployed into growth",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In the month of June 2025, we acquired the decorative IP, and the Dulux brand is now owned by Akzo Nobel India Limited listed entity."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw-material inflation, driven by elevated crude oil prices, is running far ahead of price increases, especially in industrial coatings",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The COGS increase was almost 30%, right, 30% to 35%. And obviously, the price increase has been just about 6% to 7%."
+   },
+   {
+    "condition": "A weak rupee (about ₹94.5-96 per US$) is raising the cost of imported inputs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In this quarter, we've seen elevated crude levels, and we've seen elevated the dollar to rupee conversions at INR96."
+   },
+   {
+    "condition": "An additional anti-dumping duty is raising input costs and has not yet been passed on in prices",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "What's yet to be covered is the antidumping duty additional 2%, which has got done, which we'll wait to see how the industry responds."
+   },
+   {
+    "condition": "New entrants keep competitive intensity high, though pricing discipline is somewhat better because most players have taken price increases",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So my answer is yes, competitive intensity in terms of market activation, discounting continues to run, maybe at slightly lower levels than it used to be a couple of years, but it's still the same."
+   },
+   {
+    "condition": "Trade disruptions are pushing up titanium dioxide prices, leading the company to pre-buy inventory",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Trade disruptions impacting TiO2 prices"
+   }
+  ],
+  "summary": "The newest element is that the former Akzo Nobel India is now run by JSW Group under a growth-first mandate. Four things follow from it. First, Project Akshaya integration with JSW Paints delivered ₹2.4 crore of savings in Q1 FY27 and ₹7.3 crore in Q2, against a target of 7-10% of EBITDA. Second, the company is entering mid-market, mass and undercoat segments it previously avoided, which drove much of its 20%+ volume growth. Third, it is building an automotive OEM coatings business it never had, with first order wins cited. Fourth, it is chasing group-linked and sunrise-sector industrial customers such as JSW MG, steel-linked buyers and data centres. Smaller launches in waterproofing, water-based PU woodcare and luxury finishes extend the existing portfolio. The documents give no revenue figure for any of these, so none can be sized against trailing sales of ₹3,704 crore. That figure is below the prior year's ₹3,894 crore because of the carved-out businesses, although Q2 sales of ₹962 crore were up 15.2%. The earnings effect so far is negative: lower-priced products and lagging industrial price increases cut comparable gross margin to 36.8% from 41.7% and EBITDA margin to 11.5%. Akshaya savings and an EBITDA-margin aim of close to 13% for the second half are the offsets. Still unproven are whether volume-led growth can rebuild margins, whether the auto OEM business scales, and whether the integration (including the December ERP switch) goes smoothly.",
+  "nothing_new_because": null
+ }
+}

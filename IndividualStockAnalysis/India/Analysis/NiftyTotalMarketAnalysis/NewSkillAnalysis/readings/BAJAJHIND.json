@@ -1,0 +1,233 @@
+{
+ "symbol": "BAJAJHIND",
+ "stamp": "1922a04ba6f4a8746b90062cb4cdabd2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:51",
+ "usage": {
+  "input": 90425,
+  "output": 2573,
+  "seconds": 22
+ },
+ "cost_usd": 0.41316,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5143.0,
+   "sales_prev_ttm_cr": 5435.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 968.0,
+   "sales_growth_latest_quarter": -0.16335350043215213,
+   "opm_pct": -4.4,
+   "industry": "Sugar",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 836
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Bajaj Hindusthan Sugar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439107",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — Change of common email id for Investors of Registrar and Share Transfer Agent of the Company",
+    "doc_id": "106484313",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Bajaj Hindusthan Sugar Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531578",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106531591",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Cessation — Cessation of Mr. Ramani Ranjan Mishra as Non- Executive Nominee Director of the company w.e.f. May 13, 2026.",
+    "doc_id": "106622103",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Bajaj Hindusthan Sugar Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648031",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of Mr Dr. Anil Rishiraj as Non- Executive Director of the company w.e.f. May 29, 2026.",
+    "doc_id": "106648239",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106714909",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Pursuant to Section 91 of the Companies Act, 2013 and Regulation 42 of SEBI (LODR) Regulations, 2015, submitting herewith notice for closure of transfer books for 94th AGM of the Company'.",
+    "doc_id": "106722280",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Bajaj Hindusthan Sugar Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741255",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Appointment of Mr. Nand Lal Kalra as Independent Director of the company w.e.f. August 28, 2026.",
+    "doc_id": "106759570",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Appointment of Mr. Sanoj Kumar Potdar as Non- Executive, Nominee Director (PNB) of the company w.e.f. August 28, 2026.",
+    "doc_id": "106759571",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Appointment of Dr. Anil Rishiraj as Non- Executive, Non-Independent Director of the company w.e.f. May 29, 2026.",
+    "doc_id": "106759572",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Change in Management — change in Management i.e. Appointment of Mrs. Priyanaka Baya (DIN: 05249229) as Woman Independent Director of the Company and Cessation of Ms. Shalu Bhandari (DIN: 00012556) as Woman Independent Director due to completion of two consecutive terms of 5 years.",
+    "doc_id": "106782351",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Bajaj Hindusthan Sugar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854995",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2026 and sale / divestment of the Company's entire (100%) shareholding in Bajaj Hindusthan (Singapore) Private Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106855008",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — outcome of Circular Resolution passed by the Board of Directors of the Company on November 13, 2026.",
+    "doc_id": "106859218",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management i.e. appointment of Mrs. Priyanaka Baya (DIN: 05249229) as Woman Independent Director of the Company.",
+    "doc_id": "106886194",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bajaj Hindusthan Sugar is an integrated sugar company in Uttar Pradesh. It runs fourteen sugar mills with 1,36,000 tonnes per day of crushing capacity, six distilleries making industrial alcohol and ethanol with 800 kilolitres per day of capacity, and fourteen co-generation plants with 449 MW. It sells sugar and molasses, sells ethanol and industrial alcohol (including ENA), and exports surplus power to the Uttar Pradesh state grid. In FY2025-26 standalone revenue from operations was ₹5,420.17 crore. It sold 11,70,786 MT of sugar and 97,015 KL of alcohol/ethanol, and exported 147.23 MUs of power. The documents provided do not state each segment's share of sales.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Regulated cane prices are high while sugar realisations are subdued. The company says this mismatch has squeezed its margins and balance sheet for years.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Due to the recurring and prolonged mismatch between the high raw material (cane) procurement cost and the almost flat finished goods (sugar) realisations, mounting cane dues and non-settlement of subsidy claims under the Sugar Promotion Policy of Uttar Pradesh government"
+   },
+   {
+    "condition": "Subsidy receivables are delayed, which strains liquidity.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "a combination of structural industry challenges including the mismatch between regulated sugarcane prices and subdued sugar realisations, along with delayed subsidy receivables have placed considerable pressure on our balance sheet."
+   },
+   {
+    "condition": "Ethanol blending is a national energy-security priority, which supports demand for the company's distillery output.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "ethanol has emerged as a strategic national priority."
+   },
+   {
+    "condition": "Management cites better ethanol realisations and healthier sugar inventories across the industry.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Continued improvements in ethanol realisations, healthier sugar inventories and strengthening industry fundamentals further reinforce the attractiveness of our integrated business model."
+   }
+  ],
+  "summary": "The documents show nothing genuinely new in what the company makes or sells. It remains a sugar, distillery and co-generation business with the same 14 mills, 800 KLPD of distillery capacity and 449 MW of power. The year's main change was financial. The lender resolution plan was implemented, which turned YTM and RoR dues into equity shares and CCPS, deferred the OCDs with a six-year moratorium and a 0.20% coupon, and brought ₹1,000 crore of promoter-arranged funds. These moves lifted FY26 standalone profit after tax to ₹137.96 crore, against a restated loss of ₹751.14 crore, mainly because finance cost fell to ₹25.80 crore. The company also decided in November 2026 to sell its Singapore subsidiary, which holds the Indonesian coal mines; this is a divestment of a non-core asset. The chairman speaks of Sustainable Aviation Fuel, iso-butanol and flex-fuel as future opportunities, but the documents show no step taken toward them. Operations are under pressure: in FY26 cane crushed fell to 10.097 MMT from 11.320 MMT, no ethanol was sold from B-heavy molasses, and the latest quarter's sales fell 16.3% with a -4% operating margin. Lenders will also hold up to about half the equity, which dilutes existing shareholders.",
+  "nothing_new_because": "The documents describe a financial restructuring and a non-core asset sale rather than any new product, market, capacity or order, and the bio-energy ambitions (SAF, iso-butanol) are stated intentions with no step taken."
+ }
+}

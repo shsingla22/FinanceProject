@@ -1,0 +1,1176 @@
+{
+ "symbol": "RITES",
+ "stamp": "a305b7917bab34f9f20f64663da8e3e6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:53",
+ "usage": {
+  "input": 113830,
+  "output": 18761,
+  "seconds": 149
+ },
+ "cost_usd": 0.8305400000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2466.0,
+   "sales_prev_ttm_cr": 2217.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 557.0,
+   "sales_growth_latest_quarter": 0.014571948998178597,
+   "opm_pct": 22.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 597
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858368",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736724",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641890",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530147",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448696",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845191",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724496",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — RITES: RITES Limited has submitted to the Exchange that Board of Directors of the Company at its meeting held today i.e. November 11, 2025 has considered and approved the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and Half year ended September 30, 2025 and also declared the 2nd (Second) Interim Dividend of Rs. 2.00/- per share (i.e. 20%) for the financia",
+    "doc_id": "106436866",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release titled \"RITES Q2FY26 Revenue &#8377;579 cr; PAT &#8377;109 cr Declares 2nd Interim Dividend of &#8377;2/share\" dated November 11, 2025.",
+    "doc_id": "106437369",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Bagging/Receiving of orders/contracts — Receiving major order from Cochin International Airport Limited",
+    "doc_id": "106439341",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — RITES Limited has informed the Exchange that in reference to our intimation dated November 14, 2025 , we would like to inform you that investor meet with FII & DII Group at Citi India Infrastructure Tour 2025 scheduled to be held on 20th November, 2025 at 13:30 Hours to 14:30 Hours in person stands cancelled.",
+    "doc_id": "106447116",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Press Release titled RITES & APEDB sign MoU to spur infra growth in Andhra Pradesh\" .",
+    "doc_id": "106448364",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Management — change in Senior Management of the Company",
+    "doc_id": "106464294",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106465224",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Press Release titled RITES & Botswana Government sign MoU to ModerniseRailway and Transport Infrastructure in Botswana\".",
+    "doc_id": "106472721",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of orders from Ndalama Capital (Pty) Ltd., South Africa",
+    "doc_id": "106474526",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Bagging/Receiving of orders/contracts — major order secured from Berhard Development Corporation (Private) Limited, Zimbabwe",
+    "doc_id": "106482784",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Bagging/Receiving of orders/contracts — Major Order Secured from ICVL Mozambique .",
+    "doc_id": "106507806",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514283",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106515000",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a Press Release titled RITES & SAIL sign MoU for loco leasing & maintenance services dated February 02, 2026",
+    "doc_id": "106516641",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — RITES Limited has submitted to the Exchange that Board of Directors of the Company at its meeting held today i.e. February 04, 2026 has considered and approved the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and nine months ended om December 31, 2025 and also declared the 3rd (Second) Interim Dividend of Rs.1.90 /- per share (i.e.19 %) for the Financial y",
+    "doc_id": "106519351",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release titled \"RITES Q3FY26 Revenue &#8377;635 cr; PAT &#8377;115 cr Declares 3rd Interim Dividend of &#8377;1.9/share\" dated February 04, 2026.",
+    "doc_id": "106519608",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — RITES Limited has informed the Exchange that in terms of Ministry of Railways Order, Shri Vinod Kumar Sharma, ITS (1999) has assumed the charge of Chief Vigilance Officer of RITES on February 09, 2026, for an initial period of 03 years from the date of assumption of charge of the post or until further orders, whichever is the earlier.",
+    "doc_id": "106526403",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106533261",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106543724",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106545383",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Bagging/Receiving of orders/contracts — Update on Major Order Secured for Railway Electrification work for project Mysuru- Hassan-Mangaluru includingHassan-Arsikere ,",
+    "doc_id": "106551723",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Bagging/Receiving of orders/contracts — major order secured from Public Works (Roads) Directorate, Government of West Bengal",
+    "doc_id": "106552118",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106561620",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106563260",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Bagging/Receiving of orders/contracts — Update regarding Major Order Secured from National Aluminium Company Limited (NALCO).",
+    "doc_id": "106584014",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106584276",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106587117",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106588438",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Intimation of closure of MMG-Metro Management Group Limited",
+    "doc_id": "106588774",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106608276",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106609964",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Intimation regarding opening of Representative Office in the Philippines.",
+    "doc_id": "106622137",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106622368",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106628061",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — RITES Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629285",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release titled RITES FY26 Revenue &#8377;2525 cr; PAT &#8377;454 cr RITES Q4FY26 Revenue &#8377;799 cr; PAT &#8377;139 cr recommends Final Dividend of &#8377;2.75/share",
+    "doc_id": "106630062",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"RITES & Crisil sign MoU to offer data-driven solutions\".",
+    "doc_id": "106643517",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106644256",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656430",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — RITES Limited has informed the Exchange that Board of Directors of the Company in their meeting held today i.e. 25th June, 2026 has accorded its approval for formation and investment of capital in proposed Joint Venture Company between RITES Limited and NICC Infrastructure Construction LLC in the form of a Limited Liability Company (LLC) in United Arab Emirates (UAE).",
+    "doc_id": "106674268",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106675185",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"RITES, CONCOR enter into MoU for Logistics Infrastructure Consultancy\".",
+    "doc_id": "106679758",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — major order secured from Babasaheb Bhimrao Ambedkar University (BBAU).",
+    "doc_id": "106682458",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106687875",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Bagging/Receiving of orders/contracts — Intimation regarding Major Order Secured.",
+    "doc_id": "106688133",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Board Comments On Fine Levied By The Stock Exchanges'.",
+    "doc_id": "106691889",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from Patna Metro Rail Corporation Limited",
+    "doc_id": "106694652",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106701304",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release titled \"RITES & MECON sign MoU to explore business avenues\" dated July 20, 2026,",
+    "doc_id": "106704115",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — RITES Limited has submitted to the Exchange that Board of Directors of the Company at its meeting held today i.e. August 04, 2026 has considered and approved the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended on June 30, 2026 and also declared the 1st (First) Interim Dividend of Rs.1.40 /- per share (i.e.14%) for the Financial year 2026-27.",
+    "doc_id": "106723682",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"RITES Q1FY27 Revenue &#8377;561 cr; PAT &#8377;98 cr; Declares Interim Dividend of &#8377;1.4/share\".",
+    "doc_id": "106724485",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"RITES & HPCL sign MoU for rail infra consultancy\".",
+    "doc_id": "106732261",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Intimation of Sale of Entire Equity Shareholding held by RITES in Elicius Energy Private Limited, Associate Company .",
+    "doc_id": "106749790",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — Extension of tenure of Shri Rahul Mithal, CMD, RITES Limited",
+    "doc_id": "106751359",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106752453",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Intimation of 52nd Annual General Meeting, E-voting and Fixation of Record Date for Final Dividend for FY 2025-26",
+    "doc_id": "106755468",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Intimation regarding opening of Branch Office in the Republic of South Africa.",
+    "doc_id": "106760159",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Notice of the 52nd Annual General Meeting (AGM) and Integrated Annual Report for the Financial Year 2025-26",
+    "doc_id": "106768028",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Web link of the Integrated Annual Report for the financial year 2025-26",
+    "doc_id": "106768215",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Appointment of Statutory Auditors by Comptroller & Auditor General of India for the Financial Year 2026-27",
+    "doc_id": "106775509",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation Of ESG Rating By Niche Ninety Nine Capability And Certifications (OPC) Private Limited",
+    "doc_id": "106784834",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Bagging/Receiving of orders/contracts — Update regarding Major Order Secured.",
+    "doc_id": "106787469",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"RITES, NHIDCL collaborate to boost highway & infra projects\".",
+    "doc_id": "106789057",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — initiation of the process for closure of RITES (Afrika) Proprietary Limited ( Wholly-owned subsidiary of RITES Limited)",
+    "doc_id": "106792768",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "General Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106806455",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106808934",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — ESG Rating assigned by CRISIL ESG Ratings & Analytics Limited",
+    "doc_id": "106812346",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Awarding of order(s)/contract(s) — emerging as Lowest Bidder (L-1) in tender from Sri Lanka Railways",
+    "doc_id": "106840813",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — RITES Limited has submitted to the Exchange the outcome of the Board meeting held on 04.11.2026.",
+    "doc_id": "106844620",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — that the Board took note that the proposal for formation of JV with NICC Infrastructure Construction LLC and contribution of capital therein is not materializing, this is in continuation to our intimation dated June 25, 2026 w.r.t approval for formation and investment of capital in JV with NICC Infrastructure Construction LLC.",
+    "doc_id": "106844791",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"RITES Q2FY27 Revenue &#8377;583 cr; PAT &#8377;97 cr Declares 2nd Interim Dividend of &#8377;1.9/share\".",
+    "doc_id": "106845849",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106854370",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — change in senior management of the Company.",
+    "doc_id": "106860158",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — RITES signs MoU with National Mission for Clean Ganga, an authority under the Environment (Protection) Act, 1986 (EPA).",
+    "doc_id": "106864111",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation regarding appointment of Investor Relations Agency.",
+    "doc_id": "106876059",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Intimation of ESG Rating Assigned by SES ESG Research Private Limited",
+    "doc_id": "106883877",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders",
+    "doc_id": "106886263",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RITES is a government-owned transport infrastructure consultancy. It sells project management, design, feasibility and quality-assurance (inspection) services, mostly to railways, public-sector companies and governments. It also runs cost-plus 'turnkey' projects, exports rolling stock (locomotives and coaches), leases locomotives, and buys power for Indian Railways through its subsidiary REMC Ltd. In H1 FY27 the standalone segment revenue was: consultancy ₹557 crore, turnkey ₹364 crore, leasing ₹98 crore and exports ₹2 crore. That is roughly 55%, 36%, 10% and near zero of segment revenue. REMC Ltd added ₹79 crore of operating revenue. The ₹9,388 crore order book (30 Sep 2026) is 48% turnkey, 29% consultancy, 19% exports, 3% leasing and 1% REMCL.",
+  "new": [
+   {
+    "name": "Rolling-stock exports won in global competitive tenders: passenger coaches for Bangladesh and DMU train sets for Sri Lanka",
+    "kind": "product",
+    "what": "RITES won a roughly ₹900 crore order for 200 passenger coaches (10 rakes) from Bangladesh. Management calls it its first export order in 50 years won in a global competitive tender. The first rake of 18–20 coaches was shipped in October 2026, after slipping out of Q2. In November 2026 RITES was declared lowest bidder (L1) for Sri Lanka diesel/power multiple-unit train sets worth about ₹400 crore. These extend RITES from locomotive exports into coaches and train sets, which are large against its ₹2,466 crore annual sales.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Bangladesh order in hand before FY26; first rake shipped October 2026 (Q3 FY27); Sri Lanka L1 declared 2 November 2026",
+    "numbers": {
+     "revenue_cr": 2,
+     "revenue_period": "H1 FY27, standalone export segment (all exports)",
+     "share_of_sales_pct": null,
+     "growth_pct": -97.6,
+     "order_book_cr": 1815,
+     "order_value_cr": 900,
+     "target": "Export FY27: 'definitely not less than about INR 300 crores for this FY' (Q1 call). Q2 call: 'at least about two rakes minimum in Q3/ Q4', with the remaining seven Bangladesh rakes in FY28.",
+     "market": null
+    },
+    "numbers_note": "₹900 crore is the Bangladesh order as stated in T2. The ₹1,815 crore order book is the whole export book at 30 Sep 2026. The Sri Lanka bid is about ₹400 crore (US$41.45 million) at L1 stage and is not yet an order. Export revenue of ₹2 crore is H1 FY27; FY26 exports were about ₹300 crore, mostly Mozambique locomotives.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The export order book of ₹1,815 crore plus the ₹400 crore Sri Lanka bid equals about 90% of trailing sales of ₹2,466 crore. Management says this book should largely be executed by FY28. It aims for the international (Videsh) business to be about 15% of revenue this year, and a ≥₹300 crore FY27 export target would be about 12% of sales. Three years out, the share depends on winning about one export order a quarter, as targeted.",
+    "earnings_effect": "Lower margin than consultancy. Management agreed that competitively won export orders settle at about 12–13% segment margin, against about 25% historically and about 33% in consultancy. In H1 FY27 the export segment lost ₹2 crore because nothing was shipped.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Bangladesh export order was our first export order in 50 years on a global competitive tender basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "about INR 900 odd crores is the order from Bangladesh, which is about 200 coaches."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's about $ 41,000,000 about INR 400 crores."
+     }
+    ],
+    "watch": "Deliveries have repeatedly slipped. In May the plan was at least 3–4 rakes in FY27; by November it was about three including the first. The Sri Lanka contract is still only an L1 bid, not a signed order."
+   },
+   {
+    "name": "Converted in-service Indian Railways diesel locomotives exported to African Cape-gauge railways",
+    "kind": "product",
+    "what": "RITES has developed a design to convert spare broad-gauge diesel locomotives, freed up by Indian Railways' electrification, to Cape and standard gauge, and to export them to African railways. It has won several orders: about 30 locomotives per the May 2026 call, and 'about 20 odd' per the November call. These include ₹160 crore for 10 locomotives to South Africa and a US$3.6 million Zimbabwe order. Two prototype locomotives are ready to ship. Once the prototypes are approved, management expects a steady flow of deliveries and follow-on orders.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Orders from Q2 FY26 onward; prototypes ready by November 2026, not yet shipped",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 160,
+     "target": "'by next year, this will become a steady flow of locomotives, both in delivery as well as getting further orders'",
+     "market": null
+    },
+    "numbers_note": "₹160 crore is the single South Africa order for 10 locomotives cited in T5. The Zimbabwe order of US$3.6 million is about ₹31 crore at an assumed ₹85 per US$. No total value for all conversion orders is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The two stated orders total about ₹190 crore (₹160 crore plus about ₹31 crore), or about 8% of trailing sales of ₹2,466 crore. Spread over 18–24 months of delivery, that is roughly 3–5% of sales a year, more if prototype approval brings further orders.",
+    "earnings_effect": "Not stated separately. It falls within the export segment, whose margin management puts at about 12–13%. Management describes the work as proprietary design work, and some of these orders were won on nomination rather than competitive tender.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, two locomotives are ready, and they will be shipped out in the coming months because these are the first trial developmental locomotives."
+     },
+     {
+      "doc": "T5",
+      "quote": "This is 10 in service locomotives to South Africa at about INR 160 crore."
+     }
+    ],
+    "watch": "The first shipments were promised for 'early FY26-27' and still had not gone by November 2026, and the rest of the orders depend on African railways approving the prototypes."
+   },
+   {
+    "name": "REMC Ltd diversifying into renewable-energy and international consultancy",
+    "kind": "business_line",
+    "what": "REMC Ltd, the subsidiary that buys power for Indian Railways, is branching into renewable-energy and net-zero consultancy for other clients. It is also seeking international work, helped by a November 2026 MoU with the International Solar Alliance. It has won 7–8 such orders in six months, worth about ₹10 crore, and some revenue began in Q2 FY27. This matters because electrification of Indian Railways is nearly complete, which caps REMCL's core business.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY27; first revenue in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 10,
+     "order_value_cr": null,
+     "target": "'by the end of this FY, next FY, this will be a substantial contribution in terms of the top and bottom line'",
+     "market": null
+    },
+    "numbers_note": "The ₹10 crore order book covers only the new renewable consultancy orders. REMCL's total FY26 revenue was about ₹163 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "An order book of about ₹10 crore is about 0.4% of trailing sales of ₹2,466 crore. Even all of REMCL (₹163 crore in FY26) is about 7% of sales.",
+    "earnings_effect": "REMCL runs at '50% plus PAT margins'. The margin on the new renewable consultancy work is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of consultancy in renewables and net zero, etc., we've already got about 7-8 orders in the last six months, an order book of roughly about INR 10 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "the growth in the consultancy revenue from this stream of power purchase will be limited to only the growth in the volumes of traffic on the IR network."
+     }
+    ],
+    "watch": "The orders are tiny so far, and REMCL's H1 FY27 profit was flat."
+   },
+   {
+    "name": "International consultancy push into the Middle East and South-East Asia",
+    "kind": "geography",
+    "what": "Through an MoU with Etihad Rail, RITES has started work in Jordan and set up an office in the UAE. It has also opened a representative office in the Philippines and a branch office in South Africa for business development. A planned UAE joint venture with NICC Infrastructure Construction was dropped in November 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Etihad Rail MoU work from 2025; Philippines office May 2026; South Africa branch August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The RITES Videsh order book (exports plus international consultancy) was ₹2,100 crore at 30 Jun 2026, but no figure is given for these new geographies alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or order value for the Middle East or South-East Asia.",
+    "earnings_effect": "Not stated. Management notes that international travel costs are a margin pressure.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The MoU with Etihad Rail has got us work in Jordan, which we are doing with them."
+     },
+     {
+      "doc": "F032",
+      "quote": "RITES has opened a Representative Office in the Philippines operating under the name of “Rites Limited SE-Asia Rep. Ofc.” to cater business development activities."
+     }
+    ],
+    "watch": "The NICC UAE joint venture did not materialise, and no sizeable Middle East order has been disclosed."
+   },
+   {
+    "name": "Quality-assurance (inspection) business rebuilt for non-railway clients, including AI-based inspection",
+    "kind": "customer_class",
+    "what": "RITES lost its railway nomination advantage in inspection in FY24. It then rebuilt the quality-assurance vertical around non-railway clients and now inspects renewable-energy items, PCs and tablets, as well as rails and axles. It has also won orders for AI-based tools, including rail inspection. Non-railway clients are now over 60% of QA revenue, and QA's contribution grew about 15% year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Business re-engineering from FY24; back to FY24 revenue levels in FY26",
+    "numbers": {
+     "revenue_cr": 70,
+     "revenue_period": "Q1 FY27 (about, per management)",
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": "'by next year you will see a double-digit growth in terms of the QA contribution to my consultancy'",
+     "market": null
+    },
+    "numbers_note": "QA revenue is spread across verticals. Management gave 'about INR 70 odd crores' for Q1 FY27 but in May said a separate breakup is difficult.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "QA is not reported as a separate segment, and the documents give no target for the non-railway or AI part.",
+    "earnings_effect": "Revenue has recovered, but 'with a tighter margin' than before competition. Management said 'the bottom-line contribution from QA will not be there' at the old level.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And also, we've got the recent orders for AI based tools including inspection of rails."
+     },
+     {
+      "doc": "T3",
+      "quote": "The non-IR element is roughly about 60%+."
+     }
+    ],
+    "watch": "This is a recovery to old revenue levels under competitive pricing rather than new profit growth."
+   },
+   {
+    "name": "Vande Bharat trains on a standard-gauge platform for export",
+    "kind": "product",
+    "what": "Management said in August 2026 that it had begun approaching countries about exporting Vande Bharat trains on a standard-gauge platform. Initial talks with Indian Railways on building a first prototype have started. The November call did not mention it.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Q1 FY27 call, August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no prototype, order or value in the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have already initiated the possibility of exporting Vande Bharat on the standard gauge platform to certain geographies."
+     }
+    ],
+    "watch": "No prototype or customer exists yet, and the latest call is silent on it."
+   },
+   {
+    "name": "Cost-plus turnkey projects now driving revenue growth",
+    "kind": "business_line",
+    "what": "These are not new. In cost-plus turnkey projects for institutions such as IITs, IIMs and hospitals, the whole project cost flows through RITES's revenue, although its role is that of a consultant. A young turnkey order book of about ₹4,500 crore has started executing: turnkey revenue rose 66% in Q2 FY27 and 39% in H1. Turnkey is now about half the order book and the main source of growth.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Large order build-up over FY25–FY26; execution pick-up from Q4 FY26",
+    "numbers": {
+     "revenue_cr": 364,
+     "revenue_period": "H1 FY27, standalone",
+     "share_of_sales_pct": 36,
+     "growth_pct": 39.2,
+     "order_book_cr": 4511,
+     "order_value_cr": null,
+     "target": "Management does not see turnkey exceeding 'more than 50 odd percent on an average basis of the total order book'",
+     "market": null
+    },
+    "numbers_note": "The 36% share is ₹364 crore divided by about ₹1,021 crore of standalone segment revenue excluding other income in H1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Turnkey is already 36% of H1 FY27 segment revenue, and its ₹4,511 crore order book is about 1.8 times trailing sales.",
+    "earnings_effect": "Very low margin of about 1.5–2%, so a rising turnkey share pulls group EBITDA margin down towards management's 18–20% 'red line'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Even the turnkey order that we have about INR 4,500 crores, none of them are EPC contracts."
+     },
+     {
+      "doc": "P1",
+      "quote": "Turnkey project caught momentum in execution and locomotive utilization led to increase in Leasing revenue"
+     }
+    ],
+    "watch": "It adds revenue but almost no profit, and it dilutes margins."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "Lowest bidder for supply of broad-gauge DMU train sets; not yet a formal letter of award",
+    "customer": "Sri Lanka Railways",
+    "value_cr": 400,
+    "new_segment": true,
+    "doc": "F068",
+    "quote": "The estimated value of the bid is approximately Rs. 400 Crore (USD 41.45 Million)."
+   },
+   {
+    "date": "2026-07-06",
+    "what": "Supply and commissioning of 4000 HP Cape-gauge diesel-electric locomotives, US$35.82 million (about ₹304 crore at an assumed ₹85/US$); not yet added to order book",
+    "customer": "Volantis Asset Finance (Pty) Ltd., South Africa",
+    "value_cr": 304,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "Contract Agreement shall be signed against this communication after due diligence at both ends and thereafter, the same shall be added to order book."
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Five new Cape-gauge diesel-electric locomotives with maintenance, US$20.6 million (about ₹175 crore at an assumed ₹85/US$; management cites about ₹150–180 crore)",
+    "customer": "ICVL Mozambique",
+    "value_cr": 175,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "RITES has received Letter of Intent (LOI) from ICVL, Mozambique in connection with supply of New Cape Gauge Diesel Electric Locomotives with provision for Preventive Maintenance Services including consumable spares"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Cost-plus PMC for campus infrastructure at Lucknow (₹169 crore per the Q1 FY27 presentation)",
+    "customer": "Babasaheb Bhimrao Ambedkar University",
+    "value_cr": 169,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "RITES has received work of Project Management Consultancy services for planning, design and development of infrastructural facilities and other related works in campus of Babasaheb Bhimrao Ambedkar University (BBAU) on Cost Plus PMC Fee basis."
+   },
+   {
+    "date": "2026-07-11",
+    "what": "Consultancy for implementation of the Patna Metro, in a consortium",
+    "customer": "Patna Metro Rail Corporation Limited",
+    "value_cr": 79.22,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "RITES Share is Rs. 79.22 Crore approx."
+   },
+   {
+    "date": "2025-12-30",
+    "what": "Supply of in-service Cape-gauge diesel-electric locomotives, US$3.6 million (about ₹31 crore at an assumed ₹85/US$)",
+    "customer": "Berhard Development Corporation (Private) Limited, Zimbabwe",
+    "value_cr": 31,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "USD 3,600,000.00 (USD Three Million Six Hundred Thousand only)"
+   },
+   {
+    "date": "2026-06-25",
+    "what": "Locomotive wet lease and siding operation and maintenance for 48 months (₹29 crore per the Q1 FY27 presentation)",
+    "customer": "Neyveli Uttar Pradesh Power Limited",
+    "value_cr": 29,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "Comprehensive Operation & Maintenance of NUPPL/GTPP Railway Siding and hiring of locomotives on a wet-lease basis for 48 months."
+   },
+   {
+    "date": "2026-12-14",
+    "what": "Third-party inspection of goods for Indian Railways over 3 years",
+    "customer": "Western Railway",
+    "value_cr": 27.54,
+    "new_segment": false,
+    "doc": "F077",
+    "quote": "Rs. 27.54 Crores excluding GST"
+   },
+   {
+    "date": "2025-12-23",
+    "what": "Supply and commissioning of in-service Cape-gauge ALCO diesel-electric locomotives",
+    "customer": "Ndalama Capital (Pty) Ltd., South Africa",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "RITES has received letter of award from Ndalama Capital (Pty) Ltd., South Africa for supply and commissioning of in service diesel electric locomotives"
+   }
+  ],
+  "order_book": {
+   "value_cr": 9388,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order book at ₹ 9,388 crore"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-25",
+    "kind": "joint_venture",
+    "with": "NICC Infrastructure Construction LLC (UAE)",
+    "what": "Proposed UAE joint venture company; the board noted in November 2026 that it is not materialising",
+    "opens": "Would have opened UAE project work; now on hold",
+    "value_cr": null,
+    "doc": "F070",
+    "quote": "Took note that the proposal for formation of JV with NICC Infrastructure Construction LLC and contribution of capital therein is not materializing"
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "mou",
+    "with": "International Solar Alliance",
+    "what": "MoU signed by REMCL",
+    "opens": "International renewable-energy consultancy for REMCL",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we signed our MOU under this Renewable Energy Conference that has been happening in New Delhi, with the global ISA, International Solar Alliance, which opens up the opportunities for international consultancy by REMCL."
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "mou",
+    "with": "Government of Botswana, Ministry of Transport and Infrastructure",
+    "what": "Collaboration on modernising railway and transport infrastructure",
+    "opens": "Government-level consultancy work in Botswana",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "RITES Ltd., a prime transport infrastructure consultancy, today signed a Memorandum of Understanding (MoU) with the Government of the Republic of Botswana, represented by its Ministry of Transport and Infrastructure, to collaborate on the development and modernisation of transport infrastructure in Botswana."
+   },
+   {
+    "date": "2026-09-23",
+    "kind": "mou",
+    "with": "NHIDCL",
+    "what": "Consultancy and technical support for highway and tunnel projects in the North-East and strategic areas",
+    "opens": "Highway and tunnel DPRs, audits and structural health assessments",
+    "value_cr": null,
+    "doc": "F063",
+    "quote": "RITES Limited, a leading multidisciplinary engineering and consultancy organization, signed a Memorandum of Understanding (MoU) with National Highways & Infrastructure Development Corporation Limited (NHIDCL) to provide specialized consultancy and technical support services"
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "mou",
+    "with": "Container Corporation of India (CONCOR)",
+    "what": "PMC for CONCOR terminals, entrusted work by work",
+    "opens": "Logistics-terminal consultancy",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "to collaborate on Project Management Consultancy (PMC) services from concept to commissioning for the development and improvement of CONCOR's terminals and establishments."
+   },
+   {
+    "date": "2026-08-07",
+    "kind": "mou",
+    "with": "Hindustan Petroleum Corporation Limited",
+    "what": "Consultancy for railway sidings at HPCL facilities",
+    "opens": "Rail-siding work for an oil marketing company",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "to provide consultancy services for the development of railway siding infrastructure across HPCL’s facilities."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "mou",
+    "with": "Steel Authority of India Limited",
+    "what": "Locomotive wet leasing and higher-schedule maintenance for SAIL plants and mines",
+    "opens": "More leasing and maintenance work",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "The MoU provides a framework for collaboration to support SAIL’s plants and mines through specialised railway services, including wet leasing of locomotives and higher schedule maintenance of SAIL-owned diesel-electric locomotives."
+   },
+   {
+    "date": "2026-07-20",
+    "kind": "mou",
+    "with": "MECON Ltd",
+    "what": "Jointly identify and pursue projects",
+    "opens": "Metal, mining and energy-sector opportunities",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "to collaborate in identifying business opportunities and jointly pursuing projects."
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "mou",
+    "with": "National Mission for Clean Ganga",
+    "what": "Long-term mechanism for DPRs, tender documents and project engineering",
+    "opens": "River and wastewater project consultancy",
+    "value_cr": null,
+    "doc": "F074",
+    "quote": "This MoU will establish a long term working mechanism between RITES and NMCG to collaborate on the preparation of Detailed Project Reports (DPRs), Tender Documents and Project Engineering Services."
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "mou",
+    "with": "Crisil Limited",
+    "what": "Joint data-driven infrastructure consultancy",
+    "opens": "Analytics-backed advisory work",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "The partnership aims at combining RITES’ extensive capabilities in transport infrastructure and engineering consultancy with Crisil’s strengths in data intelligence, analytics, research, and market insights to deliver integrated, data-driven infrastructure solutions."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Pay revision for public-sector employees (8th Pay Commission / 3rd PSU pay revision), effective 1 January 2027, with provisioning from Q4 FY27",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And it is effective from 1st January 2027. So, the provisioning as part of good governance has to be started from Q4. It's quite a substantial amount."
+   },
+   {
+    "condition": "Shift from nomination to competitive bidding; about 70% of new orders are now competitive, permanently lowering margins",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, with that trend now being there, the possibility of coming back to the margins of 25% plus EBITDA margins, which were there five years back, that is not a possibility at all."
+   },
+   {
+    "condition": "Near-complete railway electrification limits growth of REMCL's power-purchase business",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the growth in the consultancy revenue from this stream of power purchase will be limited to only the growth in the volumes of traffic on the IR network."
+   },
+   {
+    "condition": "Electrification frees up spare Indian Railways diesel locomotives that RITES can convert and export",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "which Indian Railways has large number of diesel locomotives now and are available because of electrification."
+   },
+   {
+    "condition": "Rail-sector order flow continues despite questions about budget constraints",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, as far as we are concerned, all our verticals are getting orders from the rail sector. Our rail infra vertical is getting orders."
+   }
+  ],
+  "summary": "The genuinely new element at RITES is rolling-stock export won in open global tenders. This includes a roughly ₹900 crore Bangladesh coach order (its first such win in 50 years), a roughly ₹400 crore Sri Lanka train-set bid at L1, and a new product of converted Indian Railways diesel locomotives for African railways. The export order book is ₹1,815 crore, about three-quarters of trailing sales of ₹2,466 crore, yet H1 FY27 export revenue was only ₹2 crore because the first Bangladesh rake slipped into October. Management's earlier ≥₹300 crore FY27 export target implies about 12% of sales. The November call scaled delivery expectations down to about three rakes in FY27, with seven in FY28. Exports carry about 12–13% margins against about 33% in consultancy. Most current growth comes from low-margin (1.5–2%) cost-plus turnkey work, so margins are drifting towards the 18–20% EBITDA floor, and a substantial pay-revision provision starts in Q4 FY27. Smaller adjacencies are REMCL's renewable consultancy (about ₹10 crore order book), Middle East and South-East Asia offices, non-railway and AI-based inspection, and a Vande Bharat export idea; they are early or unsized. What is unproven is whether export deliveries can keep to schedule and whether new export wins can refill the book after FY28.",
+  "nothing_new_because": null
+ }
+}

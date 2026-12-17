@@ -1,0 +1,887 @@
+{
+ "symbol": "TCI",
+ "stamp": "52d22f7ff73f6bceab4414830d118dca",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:19",
+ "usage": {
+  "input": 74299,
+  "output": 10732,
+  "seconds": 85
+ },
+ "cost_usd": 0.511836,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5209.0,
+   "sales_prev_ttm_cr": 4670.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1388.0,
+   "sales_growth_latest_quarter": 0.15186721991701235,
+   "opm_pct": 10.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 719
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847930",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731571",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653706",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531601",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836304",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106721730",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Re- lodgement of transfer requests of physical shares'.",
+    "doc_id": "106438980",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 '.",
+    "doc_id": "106463083",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 '.",
+    "doc_id": "106464046",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 '.",
+    "doc_id": "106465238",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Re- lodgement of transfer requests of physical shares'.",
+    "doc_id": "106466147",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers)Regulations, 2011'.",
+    "doc_id": "106468244",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers)Regulations, 2011'.",
+    "doc_id": "106470016",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Intimation with respect to transfer of equity shares under Section 124(6) of the Companies Act, 2013 to the Investor Education and Protection Fund (IEPF) Authority'.",
+    "doc_id": "106472299",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers)Regulations, 2011'.",
+    "doc_id": "106473981",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Re- lodgement of transfer requests of physical shares'.",
+    "doc_id": "106498026",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Agreements — Agreements-Disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106508389",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations 2015'.",
+    "doc_id": "106508393",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.-Outcome of Board Meeting held on Wednesday, February 04, 2026, and Unaudited Financial Results for the 3rd quarter and nine months ended on December 31, 2025 (Standalone and Consolidated)",
+    "doc_id": "106520326",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.-Unaudited Financial Results for the 3rd quarter and nine months ended on December 31, 2025 (Standalone and Consolidated)",
+    "doc_id": "106520344",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Transport Corporation of India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.-Unaudited Financial Results for the 3rd quarter and nine months ended on December 31, 2025 (Standalone and Consolidated)",
+    "doc_id": "106520355",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr Rajendra Sharma as Other of the company w.e.f. February 04, 2026.-appointment of Mr. Rajendra Sharma as CEO Designate TCI Freight and Senior Management Personnel of the Company with effect from February 04, 2026",
+    "doc_id": "106520380",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-approved the material related party transactions between TCI-CONCOR Multimodal Solutions Pvt. Ltd., subsidiary of the Company, and Container Corporation of India Limited, aggregating up to Rs. 5000 Million (Rupees Five Thousand Million Only), excluding taxes, during financial year 2026, subject to the approval of shareholders of the Company by passing ordinary resolution through po",
+    "doc_id": "106520384",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-cut-off date for eligible shareholders to get notice of postal ballot and e-voting has been fixed as Tuesday, February 10, 2026",
+    "doc_id": "106520388",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-5. Approved and fixed the e-voting period which would begin on Friday, February 13, 2026, at 09:00 A.M. (IST) and would end on Saturday, March 14, 2026, at 05:00 P.M. (IST)",
+    "doc_id": "106520393",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-6. Appointment of M/s. V K Bajaj & Associates through its Partner Mr. Vasanth Kumar Bajaj, Practicing Company Secretary (Membership No. FCS 6868, CP No. 5827), to act as the Scrutinizer",
+    "doc_id": "106520401",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-approved the Policy on Related Party Transactions",
+    "doc_id": "106520406",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \": Press Release on Unaudited Financial Results for the 3rd quarter and nine months ended on December 31, 2025 (Standalone and Consolidated)\".",
+    "doc_id": "106520426",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-Communication to Shareholders",
+    "doc_id": "106520431",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates-Dividend Update",
+    "doc_id": "106520435",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release dated February 17, 2026, titled \"Press Release on TCI and FLYING WHALES announce a strategic collaboration to strengthen integratedlogistics solutions in India \".",
+    "doc_id": "106537633",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates-Allotment of Equity Shares under ESOP-2017-5th Tranche, 6th Tranche & 7th Tranche",
+    "doc_id": "106546317",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106568045",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — Cessation of Mr. Ishwar Singh Sigar as Chief Executive Officer (KMP) of TCI Freight Division of the Company w.e.f. close of business hours on March 31, 2026",
+    "doc_id": "106576113",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr Ishwar Singh Sigar as Chief Executive Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576130",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Resignation — Resignation of Mr Sunil Kumar as Compliance Officer of the Company w.e.f. March 31, 2026.",
+    "doc_id": "106577240",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Updates — 'Re- lodgement of transfer requests of physical shares'.",
+    "doc_id": "106593475",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Transport Corporation of India Limited has submitted outcome of Board Meeting to the Exchange for approval of the audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106641312",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Ms. Hansa Sharma as Compliance Officer of the Company w.e.f. May 26, 2026.",
+    "doc_id": "106641411",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release on Audited Financial Results for the 4th Quarter/ Financial Year ended March 31, 2026 (Standalone and Consolidated)\".",
+    "doc_id": "106641962",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Intimation of Annual General Meeting ( AGM ) and Record Date for declaration of final dividend for financial year 2026.",
+    "doc_id": "106674980",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — Communication to Shareholders: Intimation on Tax Deduction at Source ( TDS )/ withholding tax on final dividend for financial year ended March 31, 2026 ( FY26 ).",
+    "doc_id": "106679345",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year ended March 31, 2026.",
+    "doc_id": "106687744",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — letter to the shareholders containing the weblink of the Company s website from where Notice of the 31st Annual General Meeting (AGM) and Annual Report for the financial year 2025-26 can be accessed.",
+    "doc_id": "106687853",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Re- lodgement of transfer requests of physical shares- As per SEBI Special Window Requirement'.",
+    "doc_id": "106703639",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Action(s) taken or orders passed — receipt of a rectification order.",
+    "doc_id": "106704928",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Transport Corporation of India Limited has submitted to the Exchange, the Un-Audited Financial Results for the period ended Jun 30, 2026.",
+    "doc_id": "106717033",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, on Unaudited Financial Results (Standalone and Consolidated) for the First Quarter Ended on June 30, 2026.",
+    "doc_id": "106717262",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Intimation with respect to transfer of equity shares under Section 124(6) of the Companies Act, 2013 to the Investor Education and Protection Fund (IEPF) Authority'.",
+    "doc_id": "106779161",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 29, 2026 pertaining to the Buyback of equity shares of the Company and matters incidental thereto.",
+    "doc_id": "106799913",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — The incorporation of a Wholly Owned Subsidiary company in People's Republic of China ( WOS )",
+    "doc_id": "106799929",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Buyback — Buyback of equity shares of the Company and matters incidental thereto.",
+    "doc_id": "106799938",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Intimation regarding promoters intention to participate in the Buyback - Promoter Group of the Company, vide their letters dated September 29, 2026, have communicated their intention to not participate in the Buyback'.",
+    "doc_id": "106800781",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Submission of Public Announcement for Buyback of fully paid-equity shares'.",
+    "doc_id": "106802433",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Submission of Board Resolution for Buyback of fully paid-equity shares'.",
+    "doc_id": "106802779",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Submission of Corrigendum to Public Announcement for Buyback of fully paid-equity shares'.",
+    "doc_id": "106804523",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Letter of Offer for buyback of fully paid-up equity shares through tender offer route",
+    "doc_id": "106815048",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Re- lodgement of transfer requests of physical shares- As per SEBI Special Window Requirement'.",
+    "doc_id": "106818622",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Transport Corporation of India Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106830144",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — Appointment of CEO- Designate, TCI Seaways Division and Senior Management Personnel",
+    "doc_id": "106830154",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Issue of Securities — Issuance of Non-Convertible Debentures",
+    "doc_id": "106830165",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half year ended on September 30, 2026\".",
+    "doc_id": "106830586",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106834882",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Post Buyback Public Announcement — Post Buyback Public Announcement",
+    "doc_id": "106836064",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Extinguishment of shares pursuant to buyback of equity shares",
+    "doc_id": "106840290",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106841808",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Cessation — cessation of tenure of two consecutive terms of five years each of Mr. Vijay Sankar as Non- Executive Independent Director of the company from close of business hours on November 03, 2026.",
+    "doc_id": "106841818",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Mr. Nishant Arya as Additional Director categorised as Non- Executive Independent Director of the company w.e.f. November 03, 2026.",
+    "doc_id": "106841868",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — Intimation regarding appointment of Mr. Nishant Arya (DIN: 00004954) as an AdditionalDirector categorised as a Non-Executive Independent Director and cessation of directorship of Mr. Vijay Sankar (DIN: 00007875) upon completion of his tenure as a Non-Executive Independent Director of the Company",
+    "doc_id": "106841878",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Intimation regarding change in address of Registrar and Transfer Agent ( RTA ) of the Company'.",
+    "doc_id": "106856411",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — cut-off date for Postal Ballot",
+    "doc_id": "106866272",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Transport Corporation of India is an integrated multimodal logistics company that moves and stores goods for Indian businesses by road, rail and coastal ship. It has three divisions. Supply Chain Solutions does contract logistics, warehousing, yards and rail car movement, mostly for the auto sector. Freight does full-truckload and part-load trucking. Seaways runs six Indian-flagged coastal vessels. It also holds joint ventures in rail container logistics (with CONCOR), cold chain, and Japanese-auto logistics (Transystem, with Mitsui). Of FY26 consolidated revenue of ₹49,650 Mn (₹4,965 crore), Supply Chain was ₹18,617 Mn (about 37%), Freight ₹17,543 Mn (about 35%) and Seaways ₹6,151 Mn (about 12%); these shares are computed from the stated figures. Seaways earns by far the highest margin, with a 37% EBIT margin in FY26 against 2-3% for Freight.",
+  "new": [
+   {
+    "name": "Two new 500-TEU container ships for TCI Seaways",
+    "kind": "capacity",
+    "what": "TCI ordered two new cellular container vessels of about 7,300 DWT each from a Chinese shipyard. It took delivery of the first, TCI Setu, on October 29, 2026, with operations planned from around the end of November. The second is expected in early January 2027. Management says together they add about 17-18% to the fleet's 78,000 DWT, adding capacity to the company's highest-margin division.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction agreement disclosed July 27, 2024; first vessel delivered October 29, 2026; second expected January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 237,
+     "target": "Seaways business growth of about 15-20% in FY27 and 'FY28 would be in excess of 20%'; 'volumes will go up by 15-20% in line with the capacity expansion'",
+     "market": "Coastal shipping market stated as under USD 1,000 Mn (about ₹8,500 crore at 85 per US$)"
+    },
+    "numbers_note": "₹237 crore is the FY27 budget for ships (₹2,370 Mn), of which ₹148 crore was spent in H1 FY27. It also covers a possible advance on a third ship. Seaways revenue was ₹615 crore in FY26. The market figure is converted at 85 per US$ because the document gives no rate. In August (T2) the ships were expected in September-November; the latest call (T1) moves the second ship to January.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management expects 15-20% more Seaways volume. Applied to FY26 Seaways revenue of ₹615 crore, that is roughly ₹90-125 crore of extra revenue. This is about 1.8-2.4% of current sales of ₹5,209 crore, and less against a larger future base.",
+    "earnings_effect": "Seaways guides a 30-40% EBITDA margin, far above the group average. Management also says the new ships add depreciation and possibly finance costs, and may cause small operating losses while they stabilise over a few months. Profitability 'might subdue a little bit' for one or two quarters.",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "has taken delivery of one 500TEU cellular container carrier on October 29, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we are adding roughly about 20% of 17-18% new capacity. So that should help in FY28 numbers."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, there could be some little bit operational losses, etc, that could happen, which will possibly get absorbed into the overall cost that is there."
+     }
+    ],
+    "watch": "Freight rates move with bunker fuel prices, so if fuel falls, rates and pricing may fall too, and ramping the new ships to full utilisation takes months."
+   },
+   {
+    "name": "Cold chain business scaling on quick-commerce contracts",
+    "kind": "business_line",
+    "what": "TCI's cold chain venture provides temperature-controlled warehousing and distribution. Helped by contracts won in the second half of FY26, especially from quick-commerce customers, it grew about 50% in H1 FY27, and management says its profitability has jumped. It is still small against the group.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Contracts won in Q3-Q4 FY26 began contributing in FY27",
+    "numbers": {
+     "revenue_cr": 79.3,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 50.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cold Chain about 40%",
+     "market": "Cold chain (reefer + storage) market stated at ~USD 14,000 Mn, about ₹1,19,000 crore at 85 per US$"
+    },
+    "numbers_note": "Revenue is ₹793 Mn in H1 FY27, against ₹1,095 Mn (₹109.5 crore) in FY26. The JV table lists a 20% strategic partner's share. The documents do not say whether this revenue is consolidated, so no share of sales is given. The market figure is converted at 85 per US$.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If the guided ~40% growth held for three years, FY26 revenue of ₹109.5 crore would reach roughly ₹300 crore. That is about 4-6% of current sales of ₹5,209 crore, and less against a larger future base.",
+    "earnings_effect": "Management says profitability has jumped: H1 profit is already double the full-year FY26 level. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Gold chain business grew at about 50% on the back of new contracts, especially on the quick commerce side."
+     },
+     {
+      "doc": "T1",
+      "quote": "Profitability has also jumped up. It is already double of what it was for the full year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I mean, Concor should grow at 10-15%. Cold Chain about 40%."
+     }
+    ],
+    "watch": "The base is small and growth rests on a few new contracts in one fast-moving customer group."
+   },
+   {
+    "name": "Quick commerce as a growing customer group",
+    "kind": "customer_class",
+    "what": "Management repeatedly names quick-commerce companies as a fast-growing source of warehousing, supply-chain and cold-chain work. It says supply chains are being redesigned around them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; cited in the Q1 and Q2 FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "E-commerce logistics to reach USD 107 Bn by 2032"
+    },
+    "numbers_note": "No revenue from quick-commerce customers is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for quick-commerce customers.",
+    "earnings_effect": "Not stated, apart from higher cold chain profitability. Management also notes labour-cost pressure in running large warehouses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But Quick Commerce continues to have a very strong footprint as well as growth trajectory."
+     },
+     {
+      "doc": "T2",
+      "quote": "Quick commerce is accelerating, and we are seeing that a lot of supply chains are getting rejigged because of that also."
+     }
+    ],
+    "watch": "The size of this business is not disclosed, so its contribution cannot be checked."
+   },
+   {
+    "name": "Integrated bulk rail-to-packing-to-channel service for a consumer staples customer",
+    "kind": "product",
+    "what": "TCI is testing an end-to-end service for one consumer staples customer. It moves product in bulk by rail, packs it at a packing facility, and delivers it directly to B2B channels. Management says that if this grows it could be rolled out across India for this customer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described in the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value is given for this pilot.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this is an integrated play that we are experimenting with."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the idea is that if we can grow this, we can do it pan India for this customer."
+     }
+    ],
+    "watch": "It is a single-customer experiment with no stated scale."
+   },
+   {
+    "name": "Solar product kitting and home delivery for renewables customers",
+    "kind": "product",
+    "what": "For solar manufacturers, TCI moves product in bulk by road and rail. For home installations under the government rooftop solar scheme, it kits solar products in warehouses and in some cases delivers them to homes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in the Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With the Pradhan Mantri Yojana of providing solar power to homes, we are providing a kitting facility and then delivery to homes, also in some cases out of that warehouse for some clients."
+     }
+    ],
+    "watch": "It depends on a government scheme and its size is undisclosed."
+   },
+   {
+    "name": "Possible international short-sea routes and a new China subsidiary",
+    "kind": "geography",
+    "what": "Management says the new ships may opportunistically serve routes to Colombo, Myanmar, Thailand and Indonesia, although demand remains mainly domestic. Separately, the board approved incorporating a wholly owned subsidiary in China; the filing states no purpose.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "China subsidiary approved September 29, 2026; routes mentioned in the October 30, 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The purpose of the China subsidiary is not stated in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes, revenue or investment are stated for overseas routes or the China subsidiary.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There is some opportunities that are coming up on the Colombo sector, some opportunities coming up on the Myanmar, Thailand, Indonesia sectors."
+     },
+     {
+      "doc": "F045",
+      "quote": "The incorporation of a Wholly Owned Subsidiary company in People's Republic of China ( WOS )"
+     }
+    ],
+    "watch": "Management calls the overseas routes opportunistic and the core demand domestic, so these may never become material."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-17",
+    "kind": "partnership",
+    "with": "FLYING WHALES",
+    "what": "A strategic collaboration announced by press release.",
+    "opens": "The filing says only that it aims to strengthen integrated logistics solutions in India; no scope, timeline or value is given.",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "TCI and FLYING WHALES announce a strategic collaboration to strengthen integrated logistics solutions in India"
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "joint_venture",
+    "with": "Container Corporation of India Limited",
+    "what": "The board approved material related party transactions of up to ₹500 crore between TCI's subsidiary TCI-CONCOR Multimodal Solutions and CONCOR, subject to shareholder approval.",
+    "opens": "It continues the existing rail container JV rather than opening a new business. The JV grew 10.5% in H1 FY27 and management guides 10-15% growth.",
+    "value_cr": 500,
+    "doc": "F017",
+    "quote": "approved the material related party transactions between TCI-CONCOR Multimodal Solutions Pvt. Ltd., subsidiary of the Company, and Container Corporation of India Limited, aggregating up to Rs. 5000 Million"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fuel and bunker prices spiked after the West Asia crisis, raising Seaways costs. Seaways EBITDA margin fell to 40.6% in Q2 FY27 from 46.3% a year earlier.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The EBIT growth was slightly muted because of the increase in fuel costs that hit us a little bit."
+   },
+   {
+    "condition": "Higher diesel prices pushed up freight rates, lifting reported revenue. Management says about two-thirds of Freight's Q2 growth came from pricing, but margins stayed flat.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Volume in some areas are a little muted, but value growth has come up because of the increase in freight rates as well as diesel prices that have led to freight rate increases."
+   },
+   {
+    "condition": "Auto sales are slowing as buyers wait for festive discounts and weigh a switch to EVs. This affects Supply Chain, where 75-80% of business comes from the auto sector.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As I said, there is a slight slowdown on the sales side of the automotive business, but the pre-stocking, etc. continues."
+   },
+   {
+    "condition": "The Dedicated Freight Corridor was completed in June. Management sees it as a service TCI will use rather than a competitor, though it could hurt fleet owners on some routes.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "For us, it's not competitive. It's just more we're going to use them and use those services for our business growth. So it's positive overall."
+   },
+   {
+    "condition": "Warehouse labour is scarce because workers left cities during the LPG shortage that followed the Middle East crisis, raising hiring costs.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And manpower is a little bit of a challenge in the system because, as you know, post the Middle East crisis, a lot of labour moved out of cities and towns, etc., because there's no LPG for cooking."
+   }
+  ],
+  "summary": "Little at Transport Corporation of India is truly new; it remains a road, rail and coastal logistics group growing at about 10-15%. The most concrete addition is two new 500-TEU container ships for its high-margin Seaways division. The first was delivered on October 29, 2026 and the second is due in January 2027, adding about 17-18% capacity. At the guided 15-20% volume uplift, that is roughly ₹90-125 crore of extra revenue, under about 2.5% of current sales of ₹5,209 crore, with the full effect in FY28. These ships carry a 30-40% EBITDA margin but bring extra depreciation and a few months of ramp-up losses. The cold chain venture is the fastest-growing piece: it grew 50% to ₹79 crore in H1 FY27 on quick-commerce contracts, with about 40% growth guided, and could reach a few percent of sales in three years. Other items are small or unsized: quick-commerce customers, an integrated rail-to-packing pilot, solar kitting, possible overseas short-sea routes, a new China subsidiary and a collaboration with FLYING WHALES. Fuel-driven pricing is flattering reported revenue while margins stay flat, and volatile bunker prices make Seaways earnings hard to predict.",
+  "nothing_new_because": null
+ }
+}

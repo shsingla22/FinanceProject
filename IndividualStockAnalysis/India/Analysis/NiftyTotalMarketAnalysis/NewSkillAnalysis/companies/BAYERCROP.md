@@ -20,13 +20,15 @@ Not read.
 
 Not read.
 
+**Across the industry** (Pesticides & Agrochemicals): of the 11 other companies read, 82% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| — | ownership: same owner different vehicle | Exchange deal data show Bayer CropScience Aktiengesellschaft sold 11.91% of the shares and Bayer AG bought 11.91%. Both are Bayer group entities, so the holding moved between group vehicles and the ultimate owner is unchanged. No filing text describes the transfer. | not counted |
+| — | ownership: same owner different vehicle | Bayer CropScience Aktiengesellschaft sold 11.91% of the company's shares in a bulk or block deal. Its parent, Bayer AG, bought the same 11.91%. The holding moved inside the Bayer group, so the ultimate owner did not change. | not counted |
 
 ## A newer company
 
@@ -48,11 +50,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | — | not read |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | — | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **0** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **12** | 30% of the rating |
-| **Rating** | **4 — E** |  |
+| **Rating** | **37 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

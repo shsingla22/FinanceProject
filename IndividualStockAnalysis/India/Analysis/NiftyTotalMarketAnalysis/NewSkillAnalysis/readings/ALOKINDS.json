@@ -1,0 +1,307 @@
+{
+ "symbol": "ALOKINDS",
+ "stamp": "b4241b3d745f86110f89449630ee275f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:19:01",
+ "usage": {
+  "input": 91531,
+  "output": 7241,
+  "seconds": 57
+ },
+ "cost_usd": 0.5109440000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3912.0,
+   "sales_prev_ttm_cr": 3690.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1078.0,
+   "sales_growth_latest_quarter": 0.14558979808714123,
+   "opm_pct": 3.8,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 943
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Diversification/Disinvestment — This is to inform that Alok Industries International Limited, a step down wholly owned subsidiary of the Company, has informed today i.e., on December 16, 2025, entered into Share Purchase Agreement with CRESCON, a.s. for sale of its 100% equity stake in Mileta a.s. for an aggregate cash consideration of EUR 558,825. Upon completion of the sale, Mileta a.s. will cease to be a subsidiary of the Com",
+    "doc_id": "106469798",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Alok Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498243",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Resignation — Resignation of Shri Harsh Bapna as Chief Executive Officer of the company w.e.f. January 31, 2026.",
+    "doc_id": "106513191",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — Contact details of Key Managerial Personnel of the Company authorised under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106514821",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 is attached.",
+    "doc_id": "106529019",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 33 and other applicable provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we enclose the following: (a) Audited Standalone and Consolidated Financial Results for the quarter / year ended March 31, 2026; and (b) Auditors Reports with unmodified opinions on the aforesaid Audited Standalone and Consolidated Financial Result. The Board o",
+    "doc_id": "106591733",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — appointment of Shri Rajbir Saini as Manager of the Company w.e.f. April 28, 2026.",
+    "doc_id": "106603004",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — Contact details of Key Managerial Personnel of the Company authorised under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106603050",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — The Business Responsibility and Sustainability Report of the Company for the financial year 2025-26 is attached.",
+    "doc_id": "106679193",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Grabal Alok (UK) Limited ( GAL ), a step-down subsidiary of the Company, incorporatedin the United Kingdom, has been dissolved effective July 11, 2026. Accordingly, GAL hasceased to be a subsidiary of the Company with effect from the aforesaid date.",
+    "doc_id": "106696367",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Consolidated and Standalone) for the quarter ended June 30, 2026.",
+    "doc_id": "106700270",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Diversification/Disinvestment — Update on sale of 100% Stake in Mileta a.s.",
+    "doc_id": "106813308",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106818876",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Alok Industries is a vertically integrated Indian textile maker with plants at Vapi and Silvassa. In cotton it runs from spinning through weaving, processing, finished fabric, bedsheets, towels and garments. In polyester it runs from continuous polymerisation to chips, POY, FDY, DTY and PSF. It sells to domestic and overseas retailers, brands, garment exporters, traders and its promoter group (Reliance Industries and Reliance Retail). For FY26 standalone sales of ₹3,525.30 crore, the split was: Apparel Fabric 30.52%, Polyester 29.52%, Home Textiles 20.17%, Spinning 18.29% and Packaging 1.50%. Domestic sales were ₹2,813.02 crore and exports ₹712.28 crore. The company remains heavily loss-making: consolidated loss after tax was ₹744.11 crore in FY26 and standalone net worth was negative ₹19,676 crore.",
+  "new": [
+   {
+    "name": "Polyester run as capacity booking / job-work",
+    "kind": "business_line",
+    "what": "Since March 2024 the company has shifted most of its polyester business to a 'Manufacturing Capacity Booking' (job-work) model. The related-party disclosure shows job-work services sold to its promoter Reliance Industries, priced at cost plus a margin. Polyester sales were ₹1,040.81 crore in FY26, almost entirely domestic, down 4.83% on the year. This changes how about 30% of the business earns money: a processing fee rather than product margins.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "March 2024",
+    "numbers": {
+     "revenue_cr": 1040.81,
+     "revenue_period": "FY2025-26 (standalone)",
+     "share_of_sales_pct": 29.52,
+     "growth_pct": -4.83,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not say how much of the ₹1,040.81 crore is job-work income rather than product sales. The members' approval caps sales and job-work to RIL at up to ₹1,500 crore a year for FY24 to FY28.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Polyester was already ₹1,040.81 crore, or 29.52% of FY26 standalone sales of ₹3,525.30 crore. That is about 27% of the trailing ₹3,912 crore sales figure.",
+    "earnings_effect": "Job-work is priced 'on cost-plus margin' per the related-party disclosure. The documents do not quantify its effect on margins.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "However, the Company has shifted its major polyester business to Manufacturing Capacity Booking (Job-work model) from March 2024."
+     },
+     {
+      "doc": "R1",
+      "quote": "The pricing for sale/ purchase transactions is at market rates; and for job-work, it is on cost-plus margin."
+     }
+    ],
+    "watch": "The model depends on a single related party (RIL), and polyester sales fell 4.83% in FY26."
+   },
+   {
+    "name": "Sustainable / technical fibres using RIL's Recron technologies",
+    "kind": "technology",
+    "what": "During FY26 the company says it accelerated a move toward high-performance, sustainable fibre using Reliance Industries' Recron technologies, including Kooltex and Green Gold. It describes this as a strategic shift in its product portfolio toward technical home textiles and specialised blends. No sales, volumes or investment figures are given.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Domestic technical textiles market of US$ 30 billion in 2025-26, expected to reach US$ 54 billion by 2030-31 (industry figure, not company-specific)."
+    },
+    "numbers_note": "The market figures are in US$ and describe the whole Indian industry. No conversion has been made because they do not size the company's own opportunity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for these products, so they cannot be sized against the ₹3,912 crore trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, Alok accelerated its transition toward high-performance, sustainable fiber by leveraging Reliance Industries Limited’s advanced Recron technologies, including Kooltex and Green Gold, enabling a strategic shift in its product portfolio toward technical home textiles and specialized blends."
+     }
+    ],
+    "watch": "This is a stated strategic shift with no revenue disclosed, and home textile sales actually fell 12.28% in FY26."
+   },
+   {
+    "name": "Rapid growth in apparel woven fabric",
+    "kind": "product",
+    "what": "Apparel woven fabric is an existing line, but it grew fastest in FY26. Sales rose 31.32% to ₹693.74 crore, mostly domestic (₹664.43 crore). This made it the largest single product line at 19.68% of standalone sales. It helped lift total Apparel Fabric revenue about 19%, offsetting falls in home textiles, polyester and spinning.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not stated; growth visible in FY2025-26 versus FY2024-25",
+    "numbers": {
+     "revenue_cr": 693.74,
+     "revenue_period": "FY2025-26 (standalone)",
+     "share_of_sales_pct": 19.68,
+     "growth_pct": 31.32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Domestic apparel market projected to grow at a CAGR of ~9% to US$ 180 billion by 2030 from US$ 115 billion (industry figure)."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 sales of ₹693.74 crore are already about 18% of the ₹3,912 crore trailing sales figure. The documents give no target for the line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Apparel Woven Fabric witnessed a growth of around 31% in the sales revenue as compared to the previous year."
+     }
+    ],
+    "watch": "This is growth in an existing commodity-like fabric business with no stated margin, and the company's overall operating EBITDA margin before provisions was only 2.27%."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Reliance Industries Limited (promoter)",
+    "what": "Use of RIL's Recron fibre technologies, including Kooltex and Green Gold, in the company's products.",
+    "opens": "Technical home textiles and specialised blends.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, Alok accelerated its transition toward high-performance, sustainable fiber by leveraging Reliance Industries Limited’s advanced Recron technologies, including Kooltex and Green Gold, enabling a strategic shift in its product portfolio toward technical home textiles and specialized blends."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US reciprocal tariffs on Indian textile exports, rising to 50% from August 2025. The US share of exports fell to 38.07% from 46.33%, and exports fell 15.59%.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Additionally, the imposition of US reciprocal tariffs, escalating to 50% on Indian textile exports from August 2025, directly impacted the Company’s export realizations, particularly in home textiles and fabrics where the US is the primary market."
+   },
+   {
+    "condition": "GST 2.0 cut GST on man-made fibre to 5% from 18% and on man-made yarn to 5% from 12%, correcting an inverted duty structure.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Simultaneously, GST on man-made fiber was reduced from 18% to 5%, and on man-made yarns from 12% to 5% addressing a longstanding inverted duty structure that had suppressed margins across the MMF value chain."
+   },
+   {
+    "condition": "Conclusion of the India-EU free trade agreement in January 2026, which once in force will remove tariffs on much textile trade.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "with its position expected to strengthen over the medium term following the conclusion of the India-EU FTA in January 2026, which, once ratified and in force, will eliminate tariffs on a significant portion of T&A exports."
+   },
+   {
+    "condition": "Withdrawal of anti-dumping duty and quality-control orders on polyester imports, increasing import competition.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The withdrawal of the Anti-Dumping Duty on certain polyester imports has intensified competitive pressure in the synthetic segment."
+   },
+   {
+    "condition": "Polyester prices up about 20% on higher crude oil prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "rising crude oil prices, partly influenced by geopolitical developments, have led to an increase of ~20% in polyester prices, which may add to cost pressures in the near term."
+   }
+  ],
+  "summary": "Little at Alok Industries is genuinely new. The biggest change is that most of its polyester business, about 30% of sales (₹1,040.81 crore in FY26), has been run since March 2024 as cost-plus job-work largely tied to its promoter Reliance Industries. That turns it into a processing-fee business, though the documents do not quantify the margin effect. The company also says it is shifting its portfolio toward technical home textiles and sustainable blends using RIL's Recron technologies, but it gives no revenue or targets, so this cannot be sized. Within existing lines, apparel woven fabric grew about 31% to ₹693.74 crore (about 18% of trailing sales), mainly in the domestic market. The consolidated base is also shrinking: the Czech subsidiary Mileta (FY26 sales ₹189.62 crore) was sold on October 9, 2026, and the dormant UK subsidiary was dissolved. Industry conditions are mixed: 50% US tariffs cut exports 15.59%, while GST cuts on man-made fibre and the India-EU FTA are stated tailwinds. None of this yet addresses the core problem: interest (₹600 crore) and depreciation (₹259 crore) far exceed operating EBITDA, leaving a standalone loss of ₹779.81 crore in FY26.",
+  "nothing_new_because": null
+ }
+}

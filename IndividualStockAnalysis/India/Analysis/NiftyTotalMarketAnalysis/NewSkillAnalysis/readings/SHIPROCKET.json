@@ -1,0 +1,443 @@
+{
+ "symbol": "SHIPROCKET",
+ "stamp": "1799dc4baedf6175abac6ce80027939b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:14:28",
+ "usage": {
+  "input": 60329,
+  "output": 10522,
+  "seconds": 84
+ },
+ "cost_usd": 0.45175600000000005,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2320.35,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 673.65,
+   "sales_growth_latest_quarter": 0.3468151465472429,
+   "opm_pct": -0.39,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 626
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857567",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106779421",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846806",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-08",
+    "title": "Investor presentation",
+    "doc_id": "106773924",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106750164",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015.",
+    "doc_id": "106750167",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and isclosure Requirements Regulations), 2015 ( Listing Regulations )'.",
+    "doc_id": "106750171",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015.'",
+    "doc_id": "106750188",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Shiprocket Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106773074",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"Press Release\".",
+    "doc_id": "106773117",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — letter to Shareholders providing Web-Link",
+    "doc_id": "106774982",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814585",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Shiprocket Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846424",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Shiprocket Limited has informed the Exchange regarding a press release for the Quater and Half Year dated September 30, 2026, titled \"Press Release\".\".",
+    "doc_id": "106846481",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release (Revised) — a revised press release dated November 05, 2026, titled \"Shiprocket Q2 FY27: Turns PAT positive. Revenue up 35% YoY; Adjusted EBITDA climbs to &#8377;142 Mn\".",
+    "doc_id": "106846749",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106881489",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shiprocket is an asset-light e-commerce enablement platform for Indian small and mid-sized merchants, mainly direct-to-consumer (D2C) sellers trading outside the marketplaces. It does not own a delivery fleet. In the September 2026 quarter (Q2 FY27), revenue was ₹674 crore, up 35% year on year. The Core segment is multi-courier shipping aggregation across 42+ courier partners plus value-added services such as Early COD and Delivery Boost. Core earned ₹461.5 crore (about 69% of revenue) at a 12.8% adjusted EBITDA margin. The Emerging segment covers MarTech (now branded Fastrr: checkout, ads and engagement), Omnichannel (quick-commerce replenishment, cargo and fulfilment) and Cross-border. Emerging earned ₹212.2 crore (about 31%, up from 26% a year earlier) at a -21.2% adjusted EBITDA margin. The company listed on 19 August 2026, and Q2 FY27 profit after tax was ₹0.6 crore.",
+  "new": [
+   {
+    "name": "Fastrr (MarTech: one-click checkout, Engage and marketing suite)",
+    "kind": "business_line",
+    "what": "Fastrr is a checkout and marketing-technology business sold to the same D2C merchants who ship through Shiprocket. It includes one-click checkout with address fill and fraud scoring, retargeting journeys, payment nudges and ads. The checkout business came with the 2023 merger with Pickrr, and management says the business started from zero three years ago. Revenue grew 102% year on year in Q2 FY27, down from 193% in Q1. It powers about US$1.3 billion of annualised GMV. About 20,000 merchants use checkout out of roughly 236,000 active merchants. It matters because management describes it as higher margin than the rest of Emerging and as a cross-sell into the existing base.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Checkout came with the 2023 Pickrr merger; management says the business started from 0% three years ago and was rebranded Fastrr in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 102,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the current growth rate is 'something that is not difficult to sustain'; no numeric target is given.",
+     "market": "Fewer than 10% of Shiprocket's merchants use MarTech products; 'several tens of thousands of websites' still run older checkouts."
+    },
+    "numbers_note": "Fastrr revenue is not disclosed separately; it sits inside Emerging (₹212.2 crore in Q2 FY27). The annualised GMV of ₹11,200 crore uses the company's own conversion of US$1.3 billion. The presentation separately gives TTM GMV of ₹91,400 Mn, which is ₹9,140 crore. These are GMV figures, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Fastrr revenue is not disclosed. It is one of three businesses within Emerging, which is 31% of sales, and the presentation does not call it the largest of them, so its share of total sales cannot be sized from the documents.",
+    "earnings_effect": "Management calls MarTech higher margin than the rest of Emerging and names it as a driver of Emerging's contribution margin rising from 10.1% to 15.4% year on year. Emerging as a whole still loses money at the adjusted EBITDA level (-21.2% margin).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MarTech is now rebranded as Fastrr, and grew 102% year-on-year and powers about US$ 1.3 billion of annualized GMV, that's about INR11,200 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are at 10% because we started this business from 0% three years ago."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is at a slightly better margin, and there is a lot of potential here."
+     }
+    ],
+    "watch": "Growth halved from 193% in Q1 to 102% in Q2 as the base effect fades, management acknowledges competition in checkout, and segment revenue and profit are not disclosed."
+   },
+   {
+    "name": "Fastrr Ads / AI Ads (advertising for merchants)",
+    "kind": "product",
+    "what": "This is a newer leg of Fastrr. It generates ad creatives with AI and runs merchants' ads on Instagram, Facebook and WhatsApp, using Shiprocket's delivery and purchase data to target and to measure net return on ad spend. It was launched with product enhancements in Q1 FY27. The Q2 presentation shows fewer than 250 merchants using Ads, against about 20,000 on checkout. It extends Shiprocket from logistics and checkout into merchants' marketing spend.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as 'the newest part' of MarTech on the Q1 FY27 call (September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says roughly 25% to 30% of the ₹32,000 crore of FY26 GMV goes into marketing."
+    },
+    "numbers_note": "The presentation shows Ads at '<250 merchants' on a TTM basis. No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or merchant economics are disclosed for Ads; only a merchant count below 250 is given.",
+    "earnings_effect": "Not stated separately. Management says the decision-maker is the same person who buys checkout, so it expects bundling to raise the take rate within MarTech.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Fastrr has Ads, which helps merchants advertise, and Checkout, which converts shoppers."
+     },
+     {
+      "doc": "T2",
+      "quote": "This AI Ads produces ad creatives in minutes."
+     },
+     {
+      "doc": "T2",
+      "quote": "The newest part there is for us to help them drive more traffic and better traffic, better ROAS on their on their ads, right, which is through platforms like Instagram, and Facebook, and WhatsApp."
+     }
+    ],
+    "watch": "Uptake is tiny (fewer than 250 merchants), and it is unproven whether small merchants will pay for it at scale."
+   },
+   {
+    "name": "Omnichannel: appointment-based replenishment of quick-commerce dark stores",
+    "kind": "business_line",
+    "what": "D2C brands pay Shiprocket to book delivery slots and truck their stock into quick-commerce warehouses and dark stores (Blinkit, Zepto, Instamart). The service is integrated with those platforms' purchase-order systems and gives brands real-time PO visibility. It sits within Omnichannel alongside cargo and fulfilment. Omnichannel is the largest part of Emerging and grew 79% year on year in Q2 FY27, down from 92% in Q1. Close to half of Omnichannel is said to run through this replenishment service, so the business is tied to the growth of quick commerce.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Omnichannel was built 'a few years ago'; automatic quick-commerce slot booking was shown as live in the Q1 FY27 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 79,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says 'there is a lot of confidence that we should see sustained growth'; no numeric target is given.",
+     "market": "Tied to quick-commerce growth; the company is 'very bullish on D2C and on quick commerce'."
+    },
+    "numbers_note": "Omnichannel revenue is not disclosed. Emerging revenue was ₹212.2 crore in Q2 FY27, and Omnichannel is stated to be its largest part.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Emerging is 31% of sales (₹212 crore of ₹674 crore in Q2 FY27), and Omnichannel is stated to be the largest of its three businesses. That implies more than about a third of Emerging, or roughly 10% or more of total sales today. It is growing at 79% against 35% for the company.",
+    "earnings_effect": "Management says margins are 'healthy' and similar to its other logistics-style businesses. Investment in its own network keeps Omnichannel's margin slightly lower in the short term.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It has three businesses. Omnichannel is up 92%. This is the largest part of emerging."
+     },
+     {
+      "doc": "T1",
+      "quote": "Omnichannel grew 79% year-on-year this quarter on fairly healthy merchant additions."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is investing in its own network now, that keeps the margin slightly lower in the shorter term, but this can really be a very big advantage."
+     }
+    ],
+    "watch": "Growth is slowing (92% to 79%), the business depends on quick-commerce platforms, and margins are being held down by network investment."
+   },
+   {
+    "name": "Hyperlocal delivery for retail stores, supermarkets and restaurants",
+    "kind": "customer_class",
+    "what": "Shiprocket is extending its shipping platform into same-day and hyperlocal delivery for retail stores, hypermarkets, supermarkets and restaurants. Restaurants also use Fastrr to run Facebook ads and to take orders through Shiprocket checkout. Management says multiple well-known brands and restaurants have signed up, but calls these categories 'very early'. This opens customer classes beyond online D2C sellers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described as new categories being tried on the Q2 FY27 call (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given. Management calls it 'very early'.",
+    "earnings_effect": "Management says hyperlocal carries lower revenue per transaction, which is one reason core revenue (+25%) grew slower than core transactions (+31%).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, multiple well-known brands have signed with us, and also restaurants."
+     },
+     {
+      "doc": "T1",
+      "quote": "Thirdly, there are new categories like hyper-local, which carry a little lower revenue per transaction."
+     }
+    ],
+    "watch": "It is early and dilutes revenue per transaction. An analyst also asked whether the food-delivery move could conflict with shareholder Eternal; management denied any conflict."
+   },
+   {
+    "name": "Agentic AI platform (RADAR control tower and Analytics agent)",
+    "kind": "technology",
+    "what": "RADAR is an AI control tower that scores delivery stress by pincode and courier, alerts merchants, and can auto-block stressed couriers. The Analytics agent lets sellers query their own business data in chat alongside the dashboard. The company says it has moved the platform to an 'agentic experience', with the Analytics agent in beta with about 1,000 users. These tools support the core shipping business rather than being a separate revenue line.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shown in the Q2 FY27 presentation and call (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "About 1,000 beta users; no revenue is attributed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate monetisation is stated. Management says RADAR data is given to every seller.",
+    "earnings_effect": "Management cites investment in AI as a reason core margins are 'largely stable in the shorter term'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We moved the Shiprocket platform to an agentic experience, with an AI embedded across sellers' daily workflow. We have launched it in beta to about 1,000-odd users."
+     },
+     {
+      "doc": "T1",
+      "quote": "RADAR is our AI-powered control tower."
+     }
+    ],
+    "watch": "It is not clear whether these tools will be charged for or only defend share, and the AI spending is keeping core margins flat for now."
+   },
+   {
+    "name": "Aitlas (AI-search visibility tool) with Hydra AI writer",
+    "kind": "product",
+    "what": "Aitlas measures how a brand appears in answers from ChatGPT, Gemini, Claude, Perplexity and Google AI Overviews. It reports a visibility score, mention rate, share of voice and citation rate, and identifies prompts where the brand does not appear. The Hydra AI writer then generates content to fill those gaps. It targets the shift of product discovery from search engines to AI assistants.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Presented on the Q2 FY27 call (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No users, pricing or revenue are disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Aitlas tracks how brands appear across ChatGPT, Gemini, Claude, Perplexity, and Google's AI Overviews, and it finds the gaps and helps fix them."
+     },
+     {
+      "doc": "T1",
+      "quote": "As you know, discovery is moving from Google to AI assistants, so now there is no second page, so that makes AI visibility the new SEO."
+     }
+    ],
+    "watch": "This is an unproven product with no disclosed adoption, entering a field where demand from small merchants is untested."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Blinkit, Zepto and Instamart (quick-commerce platforms)",
+    "what": "Integration with the quick-commerce platforms' purchase-order systems so that brands' stock can be delivered into their warehouses on booked slots.",
+    "opens": "Lets Shiprocket sell paid replenishment services to D2C brands that sell on quick commerce. The brands pay; the platforms do not.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Basically, we work with D2C brands who need slotted deliveries into certain quick commerce outlets, Blinkit, Zepto, Instamart, and we do integrations with their PO systems."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Quick commerce is growing fast, and D2C brands need help keeping dark stores stocked.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you know, quick commerce is growing very well. This business will more and more get indexed to quick commerce, and it continues to grow fast."
+   },
+   {
+    "condition": "Online's share of Indian retail is expected to roughly double by 2030, with about 45% of online GMV coming from tier-2 and smaller cities.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Online is about 8% of retail, heading to about 15% by 2030."
+   },
+   {
+    "condition": "Courier (3PL) partners are turning their own focus to the D2C segment that Shiprocket serves.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "One of the 3PL players in its earning call highlighted their increased focus on the D2C market, and I presume this to be one of our top supply partners."
+   },
+   {
+    "condition": "Product discovery is shifting from search engines to AI assistants, which creates demand for AI-visibility tools.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As you know, discovery is moving from Google to AI assistants, so now there is no second page, so that makes AI visibility the new SEO."
+   },
+   {
+    "condition": "Rival providers are competing for the checkout and MarTech market.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "From a competition lens, yes, there is competition."
+   }
+  ],
+  "summary": "The newer parts of Shiprocket sit in its Emerging segment, which earned ₹212 crore in Q2 FY27. That is 31% of revenue, up from 26% a year earlier, and it grew 61% against 25% for core shipping. The largest new engine is Omnichannel quick-commerce replenishment: it is the biggest part of Emerging, so it is likely already about a tenth or more of total sales, and it grew 79% (down from 92% in Q1). Fastrr (checkout plus ads) grew 102% (down from 193% in Q1) and is described as higher margin, but its revenue is not disclosed, so its future share of sales cannot be sized. Fewer than 10% of merchants use it, and Ads has fewer than 250 merchants. Newer steps are hyperlocal delivery for stores and restaurants, an agentic AI layer (RADAR and an Analytics agent in beta) and the Aitlas AI-visibility tool; all are early and carry no revenue figures. On earnings, Emerging still loses money (-21.2% adjusted EBITDA margin, improved from -31.5%), while core earns about 12.8%. Group adjusted EBITDA was only 2.1% of revenue, and profit after tax turned barely positive at ₹0.6 crore, helped by other income on the ₹846 crore IPO proceeds. Still unproven: whether Emerging can reach breakeven, whether growth holds as base effects fade, whether hyperlocal and AI products can be monetised, and how far couriers moving into D2C squeeze the core business.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "symbol": "JUSTDIAL",
+ "stamp": "6486776c86569ca104b4f31d26eb8bef",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:52",
+ "usage": {
+  "input": 30215,
+  "output": 4141,
+  "seconds": 35
+ },
+ "cost_usd": 0.20367999999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1283.0,
+   "sales_prev_ttm_cr": 1177.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 343.0,
+   "sales_growth_latest_quarter": 0.13201320132013206,
+   "opm_pct": 26.0,
+   "industry": "Internet & Catalogue Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 784
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106822480",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-11",
+    "title": "Investor presentation",
+    "doc_id": "106694520",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106479880",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106479881",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Just Dial Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106496535",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Press Release - Unaudited Financial Results for the third quarter and ninemonths ended December 31, 2025\".",
+    "doc_id": "106496560",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106567632",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106567648",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Outcome of Board Meeting — Just Dial Limited has submitted to the Exchange, the financial results for the financial year ended March 31, 2026.",
+    "doc_id": "106588783",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Resignation — Resignation of Mr. Abhishek Bansal as Chief Financial Officer and Key Managerial Personnel of the Company w.e.f the close of business hours on April 15, 2026.",
+    "doc_id": "106588800",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Press Release on Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106588805",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — Contact details of Key Managerial Personnel of the Company authorised under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106590730",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — Mr. Rakesh Ojha, Chief Business Officer (South and West) and a Senior Management Personnel of the Company, has resigned from the Company to explore opportunities outside the Company effective from the close of business hours on May 5, 2026",
+    "doc_id": "106610103",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106610131",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 10, 2026.",
+    "doc_id": "106694319",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106694384",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation — Resignation of Mr. Dinesh Taluja as Non- Executive Director of the company with effect from close of business hours on July 10, 2026.",
+    "doc_id": "106694403",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Appointment — Appointment of Mr Dinesh Taluja as Chief Financial Officer of the company w.e.f. July 11, 2026.",
+    "doc_id": "106694417",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694494",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Press Release Unaudited Financial Results for the first quarter ended June 30, 2026\".",
+    "doc_id": "106694517",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'BRSR'.",
+    "doc_id": "106733577",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106763384",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Just Dial Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106822417",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Contact Details of Key Managerial Personnel of the Company authorised under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106822457",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Just Dial announces results for the quarter ended September 30, 2026\"",
+    "doc_id": "106822475",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106835101",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026'.",
+    "doc_id": "106874783",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Just Dial runs Justdial, a local search and discovery platform in India. Consumers reach it on mobile (85.1% of unique visitors in Q2 FY27), desktop (12.4%) and the 88888-88888 voice line (2.5%), and it connects them with small and medium businesses. Almost all operating revenue comes from fixed fees that businesses pay for search-led advertising campaigns; there were 656,520 paid campaigns at September 30, 2026. Operating revenue was ₹342.8 crore in Q2 FY27, up 13.1% year on year, at a 26.4% operating EBITDA margin. Other income from a ₹6,113.9 crore treasury added ₹54.6 crore in the quarter. The documents report no segments; JD Mart (B2B), JD Pay, bills and recharge, flights and JD Omni are shown as products with no revenue split.",
+  "new": [
+   {
+    "name": "AI-led merchant tools, including Lead Bank",
+    "kind": "product",
+    "what": "The October 2026 presentation shows a set of AI tools for paying businesses. Lead Bank offers AI-qualified leads that a business can unlock and contact. Onboarding, verification and multilingual support are automated over WhatsApp. AI can reply to reviews for the business, and a real-time merchant analytics dashboard shows performance. These tools did not appear in the July 2026 presentation, and management now lists 'Democratize AI for Indian SMEs' as a key strength. Lead Bank matters most because unlocking leads could be a monetisation route alongside fixed-fee campaigns, but the documents do not say how it is priced.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First shown in the investor presentation filed 2026-10-19; not listed in the July 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, user, pricing or cost figure for these tools.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, uptake or target is stated, so the tools cannot be sized against trailing sales of ₹1,283 crore. Paid campaigns, the base these tools serve, grew only 5.2% year on year to 656,520.",
+    "earnings_effect": "Not stated. Over the same period the operating EBITDA margin fell to 26.4% from 28.7%, and other expenses rose to 12.7% of operating revenue from 10.3%. The documents do not link either change to these tools.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "100% AI-qualified leads, ready for businesses to unlock and contact"
+     },
+     {
+      "doc": "P1",
+      "quote": "Automated business onboarding, verification and multilingual support via Whatsapp"
+     },
+     {
+      "doc": "P1",
+      "quote": "Scale distribution to Democratize AI for Indian SMEs"
+     }
+    ],
+    "watch": "There is no evidence yet that merchants pay for these tools or that they lift campaign numbers, revenue per campaign or margins."
+   },
+   {
+    "name": "AI-assisted discovery for consumers and B2B buyers (Ask Genie, JD Mart Conversational RFQ, review insights)",
+    "kind": "technology",
+    "what": "The October 2026 presentation shows AI features on the user side. Ask Genie lets a user state a need once and receive quotes on WhatsApp. The JD Mart Conversational RFQ assistant turns a B2B buyer's requirement into matched, verified sellers. LLM-powered review insights condense reviews into one summary. These features aim to improve lead quality and user engagement on an existing platform. The July 2026 deck listed only 'Get quotes' and 'Review Insights' as products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ask Genie and Conversational RFQ first appear in the investor presentation filed 2026-10-19.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given. Quarterly unique visitors were 198.4 million in Q2 FY27, up 0.4% year on year, but the documents do not attribute this to these features.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are user-side features with no separate revenue stream, stated uptake or target, so they cannot be sized against sales of ₹1,283 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "State the need once, receive quotes on WhatsApp"
+     },
+     {
+      "doc": "P1",
+      "quote": "AI assistant that turns a buyer's requirement into matched, verified sellers"
+     },
+     {
+      "doc": "P1",
+      "quote": "Thousands of reviews distilled into one clear view"
+     }
+    ],
+    "watch": "Traffic is flat year on year and app downloads per day fell 21.9%, so the features have not yet shown up in engagement figures."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "India's new labour code on Social Security, effective November 21, 2025, widened the definition of wages for gratuity and extended coverage to fixed-term employees. Just Dial booked a one-time past service cost of ₹21.08 crore as an exceptional item in Q3 FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Effective November 21, 2025, the new labour code on Social Security, 2020, amended the definition of \"wages\" for gratuity calculations and expanded coverage to fixed-term employees."
+   }
+  ],
+  "summary": "The only genuinely new element at Justdial is a set of AI-led products first shown in the October 2026 presentation. For merchants these are Lead Bank, AI onboarding and support over WhatsApp, AI review replies and an analytics dashboard; for users and B2B buyers they are Ask Genie and the JD Mart Conversational RFQ. All of these are extensions of the existing local search and SME advertising business, not new businesses. The documents give no revenue, uptake, pricing or cost figures for any of them, so their contribution against trailing sales of ₹1,283 crore cannot be sized. Lead Bank is the one item that could open a new revenue model by charging businesses to unlock leads, but how it is monetised is not stated. Meanwhile the core business grew operating revenue 13.1% year on year in Q2 FY27, while the operating EBITDA margin slipped to 26.4% from 28.7%. There are no stated orders, partnerships or acquisitions, and the only industry change disclosed is the labour code's one-time gratuity cost. Whether the AI tools lift paid campaigns, revenue per merchant or margins remains unproven.",
+  "nothing_new_because": null
+ }
+}

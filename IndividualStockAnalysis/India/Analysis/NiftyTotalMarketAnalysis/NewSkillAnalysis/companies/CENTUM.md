@@ -227,7 +227,7 @@ From the documents:
 - *call of 20 Feb 2026* — “Clearly, the increase of the defense capex budget has been important and significant”
 - *call of 20 Feb 2026* — “So we clearly are seeing the increased spending on defense hardware coming in over there.”
 
-**Across the industry** (Aerospace & Defense): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Aerospace & Defense): of the 21 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

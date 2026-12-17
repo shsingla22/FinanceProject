@@ -1,0 +1,1356 @@
+{
+ "symbol": "BRIGADE",
+ "stamp": "55dfb90a00561451afd7ec4ee29f0f21",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:21",
+ "usage": {
+  "input": 136930,
+  "output": 20253,
+  "seconds": 156
+ },
+ "cost_usd": 0.95278,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5345.0,
+   "sales_prev_ttm_cr": 5588.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1196.0,
+   "sales_growth_latest_quarter": -0.13521330441070134,
+   "opm_pct": 35.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 378
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 7 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840441",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751527",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617153",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524380",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834942",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742646",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Girish Mahendra Agrawal as Sr. Vice President - Accounts & Finance, as Senior Management Personnel of the company w.e.f. November 13, 2025.",
+    "doc_id": "106442044",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Material Information - Brigade Group signs lease deed for 4.859 acres with Electronics Technology Parks in Thiruvananthapuram Taluk, Kerala",
+    "doc_id": "106455459",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Brigade Group signs Joint Development Agreement for Premium Residential Project in Begumpet, Hyderabad. Strategic Expansion with Development Potential of 0.5 million sq.ft. and Rs. 800+ Crores Revenue",
+    "doc_id": "106457692",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Press Release — a press release dated November 29, 2025, titled \"Brigade Group signs Joint Development Agreement for Premium Residential Project in Begumpet, Hyderabad. Strategic Expansion with Development Potential of 0.5 million sq.ft. and Rs. 800+ Crores Revenue\".",
+    "doc_id": "106457693",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 read with Para B of part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106460352",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Material Information - Brigade Enterprises Limited Acquires 4.04 Acres in Neopolis Phase 3 Auction Strengthens Presence in Hyderabad s Growth Corridor",
+    "doc_id": "106460935",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"Brigade Enterprises Limited Acquires 4.04 Acres in Neopolis Phase 3 Auction Strengthens Presence in Hyderabad s Growth Corridor\".",
+    "doc_id": "106460940",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106467870",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Issue of Commercial Papers of Rs.200 Crores.",
+    "doc_id": "106472514",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"BuzzWorks Partners with Born Good to Integrate High-Performance, Plant-Based Cleaning Solutions Across its Managed Workspaces\".",
+    "doc_id": "106491494",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Material Information",
+    "doc_id": "106512674",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Brigade Group Signs Agreement to Purchase Prime Land Parcel in Secunderabad. Company to develop &#8377;650 Cr Residential Project\".",
+    "doc_id": "106512680",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Brigade Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512944",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Brigade's Q3 FY26 Revenue grows 6% to &#8377;1,623 Crores as compared to Q3 FY25; PAT at &#8377;206 Crores, Quarterly collections at &#8377; 1,760 Crores in Q3 FY26\".",
+    "doc_id": "106512995",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Resignation — Resignation of Mr. Pradyumna Krishna Kumar as Interim Chief Financial Officer of the company w.e.f. February 02, 2026.",
+    "doc_id": "106513007",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr. Yogesh Patel as Chief Financial Officer of the company w.e.f. February 02, 2026.",
+    "doc_id": "106513014",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — appointment of Internal Auditors of the Company for the financial year 2026-27.",
+    "doc_id": "106513024",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — appointment of Cost Auditors of the Company for the financial year 2026-27.",
+    "doc_id": "106513032",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Retirement — Retirement",
+    "doc_id": "106514276",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Brigade Group Accelerates Kerala Expansion with Landmark WTC and Brigade Square Launch \".",
+    "doc_id": "106530408",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release (Revised) — a revised press release dated February 11, 2026, titled \"Brigade Group Accelerates Kerala Expansion with Landmark WTC and Brigade Square Launch\".",
+    "doc_id": "106530575",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106538433",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"Brigade Group Debuts Flagship Brigade Showcase in Hyderabad on February 21 and 22\".",
+    "doc_id": "106541300",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"India s First WiredScore Platinum-Certified World Trade Center\".",
+    "doc_id": "106545332",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Strategic Partnership between Brigade Group and Primus Senior Living to Develop Senior Living Communities\".",
+    "doc_id": "106545651",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"M R Jaishankar, Executive Chairman of Brigade Enterprises Limited, Honoured with Lifetime Achievement Award at The Economic Times Real Estate Awards 2026\".",
+    "doc_id": "106545847",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Material Information - Brigade Group Launches Brigade Stellaris in Chennai",
+    "doc_id": "106546811",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Brigade Group Launches Brigade Stellaris in Chennai .",
+    "doc_id": "106546820",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Brigade Group Signs Leasing of Approximately 1,56,000 sq ft at Brigade Twin Towers\".",
+    "doc_id": "106549019",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Brigade Forays into Industrial Real Estate with Brigade Industrial Park\".",
+    "doc_id": "106553823",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"BuzzWorks strengthens presence in Hyderabad by leasing office space to MyComplianceOffice\".",
+    "doc_id": "106557044",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Material Information Brigade Group Launches Brigade Belvedere with a Revenue Potential of over Rs. 1,100 Crores :",
+    "doc_id": "106566934",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Brigade Group Launches Brigade Belvedere with a Revenue Potential of over Rs. 1,100 Crores\".",
+    "doc_id": "106566957",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Material Information - Brigade Group Launches Brigade Lumina in Bengaluru with a Revenue Potential of over Rs. 700 Crores",
+    "doc_id": "106569010",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"Brigade Group Launches Brigade Lumina in Bengaluru with a Revenue Potential of over Rs. 700 Crores\".",
+    "doc_id": "106569020",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106573963",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Appointment — Appointment of Dr. Anurag Priyadarshi as Head- ESG, a Senior Management Personnel with effect from today i.e. April 03, 2026.",
+    "doc_id": "106579432",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Material Information Brigade Group Signs JDA for 8.63 Acres, Unlocking a 39 Acre Development in East Bengaluru",
+    "doc_id": "106590487",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Brigade Group Signs JDA for 8.63 Acres, Unlocking a 39 Acre Development in East Bengaluru\".",
+    "doc_id": "106590491",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — Agreement For Acquisition Of Equity Shares And Optionally Convertible Redeemable Preference Shares By Brigade Enterprises Limited And Equity Shares And Optionally Convertible Debentures By GSS India Opportunities AIF Scheme I",
+    "doc_id": "106600642",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Material Information Brigade Group acquires 5.72 acres land in Hyderabad, to develop a residential project",
+    "doc_id": "106602469",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Brigade Group acquires 5.72 acres land in Hyderabad, to develop a residential project\".",
+    "doc_id": "106602472",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Acquisition of equity shares by the Company",
+    "doc_id": "106604462",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Brigade Group and Bain Capital Form Joint Venture to Develop Approx. 2 Mn Sq Ft Mixed-Use Project in Bengaluru\".",
+    "doc_id": "106604474",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Brigade Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611582",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Bonus — Brigade Enterprises Limited has informed the Exchange that the Board of Directors at its meeting held on May 06, 2026, have considered and approved bonus at the ratio of 1 : 3, i.e 1 Equity Shares for every 3 Equity Shares held.",
+    "doc_id": "106611631",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Brigade Revenue Increases 11% to &#8377; 5,909 Crore in FY26; EBITDA at &#8377; 1,638 Crore\".",
+    "doc_id": "106611651",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"BuzzWorks Marks Strategic Entry into Mysuru; Unveils Multi-City Expansion Blueprint for 2026\".",
+    "doc_id": "106624289",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Material Information - Brigade Group Signs JDA for Rs. 850-Crore Premium Residential Project in Hyderabad",
+    "doc_id": "106640182",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Brigade Group Signs JDA for Rs.850-Crore Premium Residential Project in Hyderabad\".",
+    "doc_id": "106640192",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled Revocation of the Environmental Clearance (EC) for Residential Project 'Brigade Morgan Heights' in Chennai.",
+    "doc_id": "106666936",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106694209",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694212",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026.",
+    "doc_id": "106699174",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106699176",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 17, 2026.",
+    "doc_id": "106701419",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates- Deduction of tax at source on dividend Shareholders Communication",
+    "doc_id": "106703990",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Material Information-Brigade Group Launches Brigade Misty Greens, a Premium Residential Development in Mysuru with a Revenue Potential of over Rs. 300 Crores",
+    "doc_id": "106704795",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Brigade Group Launches Brigade Misty Greens, a Premium Residential Development in Mysuru with a Revenue Potential of over Rs. 300 Crores\".",
+    "doc_id": "106704806",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106705895",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates-Letter to shareholders in relation to Integrated Annual Report of the Company for the financial year 2025-26",
+    "doc_id": "106705896",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Material Information-Brigade Group Acquires Land Parcel on Kanakapura Road for Premium Residential Development with GDV of Approx. Rs. 400 Crores",
+    "doc_id": "106715875",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Brigade Group Acquires Land Parcel on Kanakapura Road for Premium Residential Development with GDV of Approx. Rs. 400 Crores\".",
+    "doc_id": "106715896",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Brigade Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742544",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release Brigade Group Delivers 47% Growth in Profit Before Tax, with Revenue of &#8377;1,179 Crores and EBITDA of &#8377;425 Crores in Q1 FY27\".",
+    "doc_id": "106742587",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Acquisition of Equity Shares by the Company",
+    "doc_id": "106750122",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"Brigade Group Signs Lease Agreement with US based HealthEdge at Brigade Square, Thiruvananthapuram\".",
+    "doc_id": "106750861",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Material Information Brigade Group Enters Coimbatore with a Residential Development",
+    "doc_id": "106762710",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Brigade Group Enters Coimbatore with a Residential Development\".",
+    "doc_id": "106762722",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Brigade Group Announces the opening of PVR INOX CINEMAS at Arcadia, Brigade Cornerstone Utopia\".",
+    "doc_id": "106764190",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Incorporation of wholly owned subsidiaries",
+    "doc_id": "106765153",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Material Information - Brigade Group Expands Hyderabad Footprint with Launch of Brigade Barcelona in Neopolis with a Revenue Potential of over Rs. 2,700 Crores",
+    "doc_id": "106769903",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"Brigade Group Expands Hyderabad Footprint with Launch of Brigade Barcelona in Neopolis with a Revenue Potential of over Rs. 2,700 Crores\".",
+    "doc_id": "106769927",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106784284",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Show Cause Notice Received from GST Authority",
+    "doc_id": "106792150",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Acquisition of Equity Shares by the Company",
+    "doc_id": "106794963",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106801065",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Brigade Group Completing 40 Years, Unveils Ambitious Growth Roadmap for the Next Three Years with investment outlay of around Rs. 40K Crores\".",
+    "doc_id": "106810942",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Press Release Presentation\".",
+    "doc_id": "106811029",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"Brigade Group Unveils Special 19th Edition of its Flagship Property Expo, Brigade Showcase, as it Celebrates 40 Years\".",
+    "doc_id": "106812665",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Brigade Group and Hyatt Announce Plans for Two New Hyatt Regency Hotels in Bengaluru\".",
+    "doc_id": "106828027",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Brigade Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834855",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Brigade Group Reports Revenue of Rs. 1250 Cr in Q2 FY27; Profit Before Tax grows 47% YoY\".",
+    "doc_id": "106834881",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Agreements — Agreements",
+    "doc_id": "106846003",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Material Information Brigade Group Announces the Launch of Brigade Autograph, a 40-acre Premium Integrated Development in East Bengaluru\"",
+    "doc_id": "106866069",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Material Information- Brigade Group Acquires 2.25- Acre Land Parcel in Secunderabad for Approx. &#8377;1000 Crore Premium Residential Development",
+    "doc_id": "106869108",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Brigade Group Acquires 2.25- Acre Land Parcel in Secunderabad for Approx. Rs. 1000 Crore Premium Residential Development\".",
+    "doc_id": "106869124",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"Brigade Group Records &#8377;1,600 Crores in Sales during Launch Weekend at Brigade Autograph, a Premium Mixed-use Lifestyle Township in Bengaluru\".",
+    "doc_id": "106869693",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Brigade Group s BuzzWorks Announces Foray into Chennai with 65,000 sq ft\".",
+    "doc_id": "106871641",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Government of Karnataka and Brigade REAP Announce Bengaluru Sustainability Summit 2027\".",
+    "doc_id": "106875494",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Material Information- Allotment of securities by Wholly owned subsidiary to International Finance Corporation ( IFC )",
+    "doc_id": "106876993",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Brigade Group and International Finance Corporation (IFC) Announce Rs. 840 Crore Partnership to Develop Sustainable Mid-Segment Housing in India\".",
+    "doc_id": "106877007",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Issuance of Commercial Paper",
+    "doc_id": "106877018",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Brigade Enterprises is a South Indian property developer. It sells homes, mainly in Bengaluru, Hyderabad, Chennai and Mysuru. It leases offices and malls to companies and retailers, and it runs hotels through Brigade Hotel Ventures. Of Q2 FY27 consolidated income of ₹1,250 crore, Real Estate (residential sales) contributed ₹760 crore (61%), Leasing ₹329 crore (26%) and Hospitality ₹161 crore (13%). Leasing earns much higher margins (72% EBITDA in H1 FY27) than Real Estate (22%) and Hospitality (34%).",
+  "new": [
+   {
+    "name": "Brigade Autograph integrated township, East Bengaluru",
+    "kind": "product",
+    "what": "Brigade Autograph is a 40-acre mixed-use township on Whitefield–Kadugodi Main Road. It combines premium homes, a World Trade Center, a Hyatt Regency, an Orion Mall and a proposed hospital, and it is a joint venture with Krishna Priya Estates. Its first residential phase, Floris, launched in November 2026 and booked ₹1,600 crore of sales over the launch weekend. That one weekend is more than half of the ₹2,888 crore the company pre-sold in all of H1 FY27. It is the company's own type of business at a much larger scale, and it is central to meeting the ₹9,000 crore FY27 pre-sales guidance.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First phase launched on 19 November 2026 (F085); launch-weekend sales announced 24 November 2026 (F088).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For now, we reiterate the INR9,000 crores presales guidance.",
+     "market": null
+    },
+    "numbers_note": "₹1,600 crore is booked sales (pre-sales), not recognised revenue. Revenue is recognised only when a project is completed and handed over. The total GDV of about ₹12,000 crore covers the whole township, including non-residential parts. Brigade's share in the JV with Krishna Priya Estates is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The township's GDV of about ₹12,000 crore is more than twice trailing sales of ₹5,345 crore. The ₹1,600 crore booked in one weekend equals about 30% of trailing sales. Revenue from the first phase will only be recognised on completion, so the three-year contribution depends on construction timing and Brigade's JV share, neither of which is stated.",
+    "earnings_effect": "Not stated for this project. Management guides Real Estate EBITDA margin of 22% to 24% for FY27. It has said premium projects run at the higher end of a 27% to 35% project-level margin.",
+    "evidence": [
+     {
+      "doc": "F088",
+      "quote": "Brigade Group has received an outstanding response at the launch of the first phase of Brigade Autograph, a 40-acre mixed-use premium lifestyle township on Whitefield–Kadugodi Main Road in East Bengaluru."
+     },
+     {
+      "doc": "F088",
+      "quote": "The project is being developed as a Joint Venture between Brigade Group and Krishna Priya Estates."
+     },
+     {
+      "doc": "F088",
+      "quote": "Brigade Autograph has a GDV of about ₹12,000 crores"
+     }
+    ],
+    "watch": "Launch-weekend bookings must turn into collections and completed handovers, and the JV split with the landowner partner will limit how much reaches Brigade's own revenue and profit."
+   },
+   {
+    "name": "Industrial real estate: Brigade Industrial Park, Devanahalli",
+    "kind": "business_line",
+    "what": "The company has entered industrial real estate with a 25-acre park in the Hi-Tech, Defence & Aerospace Park near Bengaluru airport. The park is planned at about 2 million sq ft of leasable space for aerospace and defence, IT/ITES and data centre occupiers. Block 1 (0.3 million sq ft) was launched in Q1 FY27 and is under construction, at an estimated cost of ₹134 crore of which ₹31 crore had been spent by September 2026. Management says it will come into operation by FY30.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 10 March 2026 (F030); Block 1 counted as a commercial launch in Q1 FY27 (P2, P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 134,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹134 crore is the estimated cost of Block 1 only (₹103 crore still to spend as of 30 Sep 2026). No cost or rent is given for the full 2 million sq ft.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only Block 1 (0.3 million sq ft out of about 9.6 million sq ft of operating leasing area) is under way, and it becomes operational around FY30. Its contribution within three years is therefore negligible against ₹5,345 crore of sales.",
+    "earnings_effect": "Investment phase. As a leasing asset it would carry Leasing-segment margins, which were 72% EBITDA in H1 FY27, once let.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Brigade Group has announced its foray into industrial real estate, with the launch of Brigade Industrial Park, a 25-acre industrial development in Devanahalli, North Bengaluru."
+     },
+     {
+      "doc": "F030",
+      "quote": "this new development will offer around 2 million square feet of leasable space and will cater to"
+     },
+     {
+      "doc": "T2",
+      "quote": "Leasing demand during the quarter remained broad-based, led by industrial and manufacturing, flexible workspace and life sciences."
+     }
+    ],
+    "watch": "There is no stated rent, tenant or timetable beyond Block 1, and the company has no track record in industrial leasing."
+   },
+   {
+    "name": "Commercial leasing in Hyderabad: World Trade Center and Orion Mall",
+    "kind": "geography",
+    "what": "The company is building its first office and mall assets in Hyderabad: a 1.72 million sq ft World Trade Center and Orion Mall, wholly owned by Brigade. The estimated cost is ₹1,809 crore, of which ₹341 crore had been spent by September 2026. It is the largest single item in the ₹3,352 crore balance commercial capex. Management expects it to be operational by FY30. It is part of a plan to grow the leasing portfolio to about 12.5 million sq ft by FY29, with about ₹1,700 crore of rental income in FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Launched (construction start) in Q1 FY27 (P2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1809,
+     "target": "We will be adding Hyderabad that will have about 5% of the portfolio.",
+     "market": null
+    },
+    "numbers_note": "₹1,809 crore is estimated total cost, with ₹1,468 crore still to spend as of 30 Sep 2026. The ₹1,700 crore FY29 rental income figure is for the whole leasing portfolio, not for Hyderabad alone.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the asset comes into operation by FY30, so it adds little to sales within three years. Its stated weight is only about 5% of the future commercial portfolio.",
+    "earnings_effect": "Heavy investment phase funded partly by debt; management expects net debt/equity to rise from 0.31 toward 0.4–0.5 by March 2027. Once let, leasing margins are 72%–80% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Beyond our operating portfolio, we have 6.8 million square feet of commercial development under construction, including the World Trade Center and Orion Mall in Hyderabad with balance capital expenditure of approximately INR3,350 crores to complete this pipeline."
+     },
+     {
+      "doc": "T3",
+      "quote": "We will be adding Hyderabad that will have about 5% of the portfolio."
+     }
+    ],
+    "watch": "This is a large build in a new office market with no stated rents or pre-leasing. Office demand for large floor plates softened during the West Asia disruption."
+   },
+   {
+    "name": "Office leasing in Thiruvananthapuram (Brigade Square, WTC Technopark)",
+    "kind": "geography",
+    "what": "The company completed Brigade Square, its first IT office building in Technopark, Thiruvananthapuram (about 0.19 million sq ft), in Q2 FY27. The building is fully pre-leased, including about 1.62 lakh sq ft to US-based HealthEdge. The company also laid the foundation for a 20-floor World Trade Center at Technopark Phase I. Management expects Thiruvananthapuram to be about 7% of the future commercial portfolio.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "WTC foundation laid 11 February 2026 (F021); Brigade Square completed Q2 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We're adding Trivandrum, which will have about 7% of the portfolio.",
+     "market": null
+    },
+    "numbers_note": "Rent for Brigade Square is not stated. The P2 capex table showed an estimated cost of ₹76 crore for Brigade Square.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Brigade Square is about 0.19 million sq ft of a 9.62 million sq ft operating portfolio. The portfolio's whole office lease revenue was ₹201 crore in Q2, so this building is a small fraction of total sales.",
+    "earnings_effect": "Leasing-segment margins (72% EBITDA in H1 FY27) once rent starts. No separate figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q2, we added 0.27 million square feet to our operational leasing portfolio with the completion of Brigade Square in Trivandrum, a 185,000 square feet project that's 100% pre-leased."
+     },
+     {
+      "doc": "F067",
+      "quote": "Brigade Group has signed up a lease agreement with HealthEdge, a U.S. headquartered healthcare technology company backed by Bain Capital, for a super built-up area of approximately 1.62 lakh sq. ft. across 11 floors of Brigade’s first IT Office building, Brigade Square in Thiruvananthapuram."
+     }
+    ],
+    "watch": "The WTC in Thiruvananthapuram has no stated cost, timeline or tenants yet."
+   },
+   {
+    "name": "Senior living communities with Primus Senior Living",
+    "kind": "product",
+    "what": "The company has partnered with Primus Senior Living to develop three senior living communities in Bengaluru and other South Indian cities, with an expected GDV of about ₹750 crore. Two of the three are inside larger Brigade townships. The first small senior-friendly project, Azalea at Brigade Meadows, launched in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Partnership announced 26 February 2026 (F025); Azalea launched Q2 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹750 crore is the expected GDV of the three communities, not revenue. Azalea is 0.06 million sq ft (P1).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A total GDV of ₹750 crore equals about 14% of trailing sales of ₹5,345 crore. Recognised over several years on completion, the yearly share would fall in the low single digits.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "The upcoming projects will have an expected Gross Development Value (GDV) of approximately Rs. 750 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "A small senior-friendly project, Azalea at Brigade Meadows in Bengaluru rounded out the quarter's launches."
+     }
+    ],
+    "watch": "Only one small project has launched, and demand for senior living is untested in the company's results."
+   },
+   {
+    "name": "Entry into Coimbatore residential",
+    "kind": "geography",
+    "what": "The company announced its first project in Coimbatore: a residential development on 5.4 acres in Saravanampatti, the city's IT belt. It is a joint development with the landowner, with an estimated GDV of about ₹600 crore. Coimbatore now appears in the company's land bank.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "31 August 2026 (F068).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹600 crore is GDV, not revenue, and part of it may belong to the landowner under the joint development.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A GDV of about ₹600 crore is about 11% of trailing sales of ₹5,345 crore. Spread over the construction cycle and shared with the landowner, it would add a few percent of sales in the years it is recognised.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F068",
+      "quote": "Brigade group has announced its entry into Coimbatore with plans to launch a residential development spread across land area of 5.4 acres in Saravanampatti, through a Joint Development with the land owner."
+     },
+     {
+      "doc": "F068",
+      "quote": "The estimated Gross Development Value (GDV) is approximately Rs. 600 Crores."
+     }
+    ],
+    "watch": "No launch date has been given, and the project is not in the stated next-four-quarter pipeline split, which covers only Bengaluru, Chennai, Hyderabad and Mysore."
+   },
+   {
+    "name": "Mid-segment housing platform with IFC",
+    "kind": "partnership",
+    "what": "The company and the International Finance Corporation will jointly invest up to ₹840 crore, ₹420 crore each, in middle-income housing projects. The platform aims at up to 3,000 homes across South India. IFC and Brigade have each invested ₹150 crore in the first project, through NCDs issued by a wholly owned subsidiary, Venusta Ventures. This supports management's stated shift in product mix back toward mid-segment homes.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Framework agreement 4 November 2026 (F084); first allotment and announcement 2 December 2026 (F091, F092).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 840,
+     "target": "The investment will help develop up to 3,000 homes across South India.",
+     "market": null
+    },
+    "numbers_note": "₹840 crore is the combined investment commitment of IFC and Brigade, not GDV or revenue. The release also states it as about USD 90 Mn.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give an investment amount and a home count but no GDV, prices or timetable, so the revenue cannot be sized.",
+    "earnings_effect": "Not stated. IFC's money comes in as NCDs, a debt-like instrument, at the subsidiary.",
+    "evidence": [
+     {
+      "doc": "F092",
+      "quote": "IFC and Brigade Group will jointly invest up to ₹840 crore (~USD 90 Mn), with each contributing up to ₹420 crore (~USD 45 Mn)."
+     },
+     {
+      "doc": "T3",
+      "quote": "it's a unit mix and a product mix that we're going to see shifting back towards mid-segment, upper mid-segment and away from ultra-luxury over the next financial year."
+     }
+    ],
+    "watch": "Mid-segment homes sell at lower prices than the company's recent premium mix, so margins and velocity on these projects are not yet known."
+   },
+   {
+    "name": "Bain Capital 50:50 JV for Whitefield mixed-use project",
+    "kind": "partnership",
+    "what": "The company formed a 50:50 joint venture with a Bain Capital fund to develop about 2 million sq ft of Grade A office plus a planned 250-key five-star hotel. The site is about 11 acres on ITPL Main Road, Whitefield. Total project investment is about ₹2,200 crore, with completion targeted about 40 months after approval. Because Vibrancy Real Estates became a JV, it is no longer consolidated line by line; this produced a ₹36.6 crore exceptional gain in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreements signed 26 April 2026; JV effective 29 April 2026 (F040, F043, F044).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹2,200 crore is the total project investment shared 50:50 by the partners.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "As an equity-accounted JV, its revenue does not enter consolidated sales. Completion is about 40 months after approval in any case.",
+    "earnings_effect": "Earnings would come through share of JV profit rather than revenue. A one-time ₹36.6 crore PAT gain was booked on reclassification in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "The project will be developed through a 50:50 joint venture between the two partners with a total project investment of approximately INR 2200 Cr."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have the potential to develop about 2 million square feet of office, and we are also planning around 250-key hotel for the project."
+     }
+    ],
+    "watch": "Approvals and the long build period mean no income for several years."
+   },
+   {
+    "name": "Hotel expansion including two Hyatt Regency hotels",
+    "kind": "capacity",
+    "what": "The hospitality arm, BHVL, has a 1,700-key development pipeline across nine hotels and targets 3,300 keys by FY31. In October 2026 the company signed management agreements with Hyatt for two Hyatt Regency hotels in Bengaluru totalling 600 rooms, including one at the new Autograph township. This expands an existing segment rather than starting a new one.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Pipeline cited since Q3 FY26 (T4); Hyatt agreements 26 October 2026 (F081).",
+    "numbers": {
+     "revenue_cr": 604,
+     "revenue_period": "FY26 Hospitality segment revenue",
+     "share_of_sales_pct": 13,
+     "growth_pct": 13,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Looking ahead, BHVL has a 1,700 key development pipeline, targeting 3,300 keys by FY '31.",
+     "market": null
+    },
+    "numbers_note": "Revenue and growth are for the whole existing Hospitality segment in FY26 (13% growth over FY25). The 13% share of sales is from Q2 FY27. T4 stated an INR800 crores hospitality capex budget for the coming fiscal.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Hospitality is already 13% of income (₹161 crore of ₹1,250 crore in Q2 FY27). New keys mostly arrive toward FY31, so it likely stays in this band over three years.",
+    "earnings_effect": "Hospitality EBITDA margin was 37% in Q2 FY27. BHVL PAT more than doubled after debt repayment following its IPO.",
+    "evidence": [
+     {
+      "doc": "F081",
+      "quote": "Together, the two hotels are expected to add 600 rooms to Brigade’s hotel portfolio in Bengaluru."
+     },
+     {
+      "doc": "T2",
+      "quote": "Looking ahead, BHVL has a 1,700 key development pipeline, targeting 3,300 keys by FY '31."
+     }
+    ],
+    "watch": "International travel and conference demand were hurt by the West Asia conflict, and the new hotels are years from opening."
+   },
+   {
+    "name": "BuzzWorks managed offices in Mysuru and Chennai",
+    "kind": "geography",
+    "what": "The company's managed-office brand, BuzzWorks, entered Mysuru (Brigade Vantage, 500+ seats) and Chennai, where it has 65,000 sq ft across two centres. It plans to add 1 lakh sq ft in Chennai by FY28.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Mysuru May 2026 (F048); Chennai November 2026 (F089).",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "expected annual revenue of the two Chennai facilities",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company to add 1 lakh sq ft in the city by FY28.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹10 crore of annual revenue is about 0.2% of ₹5,345 crore of trailing sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F089",
+      "quote": "New facilities at Brigade Tech Boulevard and Brigade Vantage to generate an annual revenue of ₹10 crores that"
+     }
+    ],
+    "watch": "This is too small to move the company's results."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-20",
+    "what": "Lease of about 1.62 lakh sq ft across 11 floors at Brigade Square, Thiruvananthapuram",
+    "customer": "HealthEdge",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F067",
+    "quote": "Brigade Group has signed up a lease agreement with HealthEdge, a U.S. headquartered healthcare technology company backed by Bain Capital, for a super built-up area of approximately 1.62 lakh sq. ft. across 11 floors of Brigade’s first IT Office building, Brigade Square in Thiruvananthapuram."
+   },
+   {
+    "date": "2026-03-03",
+    "what": "Leasing of about 1.56 lakh sq ft at Brigade Twin Towers, Bengaluru",
+    "customer": "MANN+HUMMEL Filter Private Ltd and Labcorp",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "Brigade Group Signs Leasing of Approximately 1,56,000 sq ft at Brigade Twin Towers"
+   },
+   {
+    "date": "2026-03-13",
+    "what": "BuzzWorks managed-office lease of 550 seats in Hyderabad",
+    "customer": "MyComplianceOffice (MCO)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "lease of 550 seats in its Mindspace Business Park, Hyderabad premises to Dublin based"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-29",
+    "kind": "joint_venture",
+    "with": "Bain Capital (GSS India Opportunities AIF Scheme I)",
+    "what": "50:50 JV to develop a mixed-use office and hotel project of about 2 million sq ft in Whitefield, Bengaluru",
+    "opens": "Institutional equity partner for large commercial projects",
+    "value_cr": 2200,
+    "doc": "F044",
+    "quote": "The project will be developed through a 50:50 joint venture between the two partners with a total project investment of approximately INR 2200 Cr."
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "partnership",
+    "with": "International Finance Corporation (IFC)",
+    "what": "Joint investment of up to ₹840 crore in sustainable mid-segment housing",
+    "opens": "Funding for a mid-segment housing platform of up to 3,000 homes",
+    "value_cr": 840,
+    "doc": "F092",
+    "quote": "IFC and Brigade Group will jointly invest up to ₹840 crore (~USD 90 Mn), with each contributing up to ₹420 crore (~USD 45 Mn)."
+   },
+   {
+    "date": "2026-11-24",
+    "kind": "joint_venture",
+    "with": "Krishna Priya Estates",
+    "what": "JV developing the 40-acre Brigade Autograph township",
+    "opens": "The company's largest integrated township, GDV about ₹12,000 crore",
+    "value_cr": null,
+    "doc": "F088",
+    "quote": "The project is being developed as a Joint Venture between Brigade Group and Krishna Priya Estates."
+   },
+   {
+    "date": "2026-02-26",
+    "kind": "partnership",
+    "with": "Primus Senior Living",
+    "what": "Three senior living communities with expected GDV of about ₹750 crore",
+    "opens": "Senior living homes",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "The upcoming projects will have an expected Gross Development Value (GDV) of approximately Rs. 750 crores."
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "partnership",
+    "with": "Hyatt Hotels Corporation",
+    "what": "Management agreements for two Hyatt Regency hotels in Bengaluru, 600 rooms",
+    "opens": "A new global hotel brand in the portfolio",
+    "value_cr": null,
+    "doc": "F081",
+    "quote": "Together, the two hotels are expected to add 600 rooms to Brigade’s hotel portfolio in Bengaluru."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "partnership",
+    "with": "Landowner (joint development agreement), Gunjur",
+    "what": "JDA for 8.63 acres that unlocks a 39-acre residential township in East Bengaluru",
+    "opens": "A large township with GDV of about ₹7,200 crore; the value shown is GDV, not a transaction value",
+    "value_cr": 7200,
+    "doc": "F038",
+    "quote": "The 39-acre development, planned primarily as a large-scale residential township, will have an estimated gross development value (GDV) of about ₹7,200 crore."
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "partnership",
+    "with": "Landowner (joint development agreement), Kompally",
+    "what": "JDA for a 5.6-acre premium residential project in Hyderabad",
+    "opens": "More Hyderabad residential supply; the value shown is revenue potential",
+    "value_cr": 850,
+    "doc": "F049",
+    "quote": "We would like to inform you that the Company has signed today a Joint Development Agreement for a residential project spread across 5.6 acres in the high-growth corridor of Kompally, Hyderabad."
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "partnership",
+    "with": "Landowner (joint development agreement), Coimbatore",
+    "what": "JDA for a 5.4-acre residential project",
+    "opens": "Entry into Coimbatore; the value shown is GDV",
+    "value_cr": 600,
+    "doc": "F068",
+    "quote": "The estimated Gross Development Value (GDV) is approximately Rs. 600 Crores."
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "acquisition",
+    "with": "Seller of a 2.25-acre land parcel, Secunderabad",
+    "what": "Outright purchase for a premium residential project with revenue potential of about ₹1,000 crore",
+    "opens": "More Hyderabad residential supply; the value shown is the purchase price",
+    "value_cr": 180,
+    "doc": "F086",
+    "quote": "We would like to inform you that Brigade Group has acquired prime 2.25-acre land parcel in Secunderabad through an outright purchase at 180 Crores."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "acquisition",
+    "with": "Telangana Industrial Infrastructure Corporation (auction)",
+    "what": "Purchase of 5.72 acres at Osman Nagar, Hyderabad at ₹44 crore per acre for a residential project",
+    "opens": "More Hyderabad residential land; total price not stated",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "We would like to inform you that the Company has acquired prime land parcel of Plot 6 at Osman Nagar, Hyderabad comprising 5.72 acres, through an auction conducted by Telangana Industrial Infrastructure Corporation (TGIIC) at a price of Rs. 44 Crores for per acre."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Home prices and the mix toward costlier homes keep rising: average realisation was up 29% year on year in Q2 FY27, even as sold volume fell 31%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Average realization stood at INR13,841 per square foot, a strong 29% year-on-year improvement, driven by disciplined pricing increases in our existing projects and a sustained shift in contribution of higher-end homes in our overall product mix."
+   },
+   {
+    "condition": "Office demand is shifting toward Grade A, green-certified parks led by global capability centres.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Occupier demand continues to reflect a flight to quality with GCCs accounting for 41% of Q2 office leasing and green certified tech parks capturing 61% of market absorption."
+   },
+   {
+    "condition": "Environmental clearance for Brigade Morgan Heights in Chennai was revoked. Sales were refunded and the project was removed from the launch pipeline, which T1 confirms excludes it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Our planned relaunch of Brigade Morgan Heights highlighted last quarter was impacted by the project's environmental clearance being revoked by SEIAA."
+   },
+   {
+    "condition": "The West Asia conflict delayed large office requirements and hurt hotel conference business, slowing the lease-up of WTC Bengaluru.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So a lot of the RFPs that we saw for 2 lakh square feet, 1 lakh square feet kind of disappeared"
+   },
+   {
+    "condition": "The RBI raised the repo rate by 25 bps; management says buyers' use of home loans is unchanged so far.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "While the RBI raised repo rates by 25 bps after a long period of stable rates, this has not impacted customer sentiment on ground as the share of our customer taking home loans continues to hold steady."
+   }
+  ],
+  "summary": "Most of what is new at Brigade is a larger version of its existing businesses rather than a new business. The biggest near-term item is the 40-acre Brigade Autograph township in East Bengaluru. It is a JV with GDV of about ₹12,000 crore and booked ₹1,600 crore in its launch weekend, against trailing sales of ₹5,345 crore, but its revenue will only be recognised as homes are completed. Genuinely new lines are small or early: an industrial park in Devanahalli (Block 1 under construction, ₹134 crore cost, operating around FY30), senior living with Primus (₹750 crore GDV), entry into Coimbatore (₹600 crore GDV), and a ₹840 crore mid-segment housing platform with IFC. Each is likely to contribute under 2% to 5% of sales within three years. The commercial build-out in Hyderabad and Thiruvananthapuram, plus the Bain JV, adds high-margin rental income (72%–80% EBITDA) but mainly from FY29–FY30. Management guides FY29 rental income of about ₹1,700 crore and net debt/equity rising toward 0.4–0.5x in the meantime. Compared with earlier calls, T1 keeps the ₹9,000 crore FY27 pre-sales guidance, but H1 delivered only ₹2,888 crore. That leaves about ₹6,100 crore for H2, which depends on launches like Autograph converting quickly. Approval delays, the Morgan Heights clearance dispute and slower absorption of high-ticket homes remain the main unproven points.",
+  "nothing_new_because": null
+ }
+}

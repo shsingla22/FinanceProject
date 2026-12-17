@@ -1,0 +1,716 @@
+{
+ "symbol": "IDEAFORGE",
+ "stamp": "b0839c276fdbe5b78796cb4f195d902b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:04",
+ "usage": {
+  "input": 106041,
+  "output": 16412,
+  "seconds": 128
+ },
+ "cost_usd": 0.752404,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 332.47,
+   "sales_prev_ttm_cr": 91.46,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 91.29,
+   "sales_growth_latest_quarter": 1.239695780176644,
+   "opm_pct": 18.58,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 951
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854760",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747880",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616760",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511250",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840661",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735498",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106444950",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106445309",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Ideaforge Technology Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505353",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release for the Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106505357",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "News Verification — The Exchange has sought clarification from Ideaforge Technology Limited with respect to recent news item captioned ideaForge, DMP Sign MoU To Develop AI Drones And Enter Japanese Market. The response from the Company is awaited.",
+    "doc_id": "106602896",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "News Verification — The Exchange has sought clarification from Ideaforge Technology Limited with respect to recent news item captioned ideaForge, DMP Sign MoU To Develop AI Drones And Enter Japanese Market. The response from the Company is attached.",
+    "doc_id": "106603688",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Ideaforge Technology Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606448",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release for the Financial year ended March 31, 2026\".",
+    "doc_id": "106606457",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 03, 2026.",
+    "doc_id": "106654166",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Audited Standalone and Consolidated Financial Statements for the year ended March 31, 2026'.",
+    "doc_id": "106689099",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Outcome of the Fund Raising Committee held on July 07, 2026'.",
+    "doc_id": "106689673",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Outcome of the Fund Raising Committee held on July 10, 2026'.",
+    "doc_id": "106694255",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Business Responsibility and Sustainability Report of the Company for the FY 2025-26 which is a part of the Annual Report'.",
+    "doc_id": "106696034",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106714791",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106719199",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Ideaforge Technology Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106735490",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press release for the financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106735546",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106802350",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106805980",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Agreements — Ideaforge Technology Limited has entered into loan agreement dated October 09, 2026, with Technology Development Board for availing loan of Rs. 151 Crores (One Hundred and Fifty-One Crores) in tranches for YETI - Heavy lift long range autonomous aerial logistics vehicle",
+    "doc_id": "106813025",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation — Resignation of Mr Nilesh Ranj as Company Secretary & Compliance Officer of the company w.e.f. December 25, 2026.",
+    "doc_id": "106817820",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106818228",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Termination of Joint Venture Agreement between ideaForge Technology Inc.(wholly-owned subsidiary of ideaForge Technology Limited) and First Breach Inc.",
+    "doc_id": "106827182",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Ideaforge Technology Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840645",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press release for the financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106840650",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Resubmission of financial results for the period ended 30-Sep-2026 in Machine Readable Form / Legible copy.'.",
+    "doc_id": "106880336",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885075",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ideaForge designs and makes drones (UAVs) and owns the key technology inside them: autopilot, radio links, camera payloads, navigation that works when GPS is jammed, and ground-control software. Its products are the NETRA and Q-series quadcopters, the SWITCH hybrid fixed-wing drone and the larger ZOLT tactical drone, plus FLYGHT software and drone-as-a-service. It sells mainly to the Indian Ministry of Defence and Army, and also to police, paramilitary, geospatial and enterprise customers. Defence was 72% and civil 28% of revenue in Q2 FY27 (67% and 33% in H1 FY27). FY26 revenue was ₹286.1 crore and the last four quarters total about ₹332 crore.",
+  "new": [
+   {
+    "name": "Combat drones: ZOLT UCAV, loitering munitions, air-launched effects and hunter-killer teaming",
+    "kind": "business_line",
+    "what": "The company is moving from surveillance-only drones into armed systems. It launched a combat variant of ZOLT in October 2026 and is developing loitering munitions, one-way attack drones, long-range strike drones and air-launched effects. Some of this is built in-house and some with partners; partners supply the explosives. Management aims to have these systems in customer field trials in H2 FY27 and to bid in the government's fast-track procurement programmes.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced as a strategic theme on the Q4 FY26 call (May 2026); ZOLT UCAV launched October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maturing the relevant systems and preparing them for customer field trials in H2 FY '27, including participation in emerging fast-track procurement opportunities",
+     "market": "Estimated INR 20,000 crore fast-track procurement across ISR and combat UAV categories, plus DAC clearances worth INR 2.12 lakh crore that include integrated surveillance and strike systems and long-range kamikaze drones"
+    },
+    "numbers_note": "The ₹20,000 crore figure is the whole programme across ISR and combat drones, not the company's share. Management said each fast-track case has a budget of up to ₹2,000 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no combat order, bid outcome or revenue target. A single fast-track case of up to ₹2,000 crore would be several times the company's ₹332 crore annual sales, but the documents give nothing to size the company's likely share.",
+    "earnings_effect": "Investment phase. Product development spending runs at about ₹80–90 crore a year across all programmes. The documents state no margin for combat products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In October, we launched the ZOLT UCAV variant, introducing combat capabilities to the platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "our focus is now on maturing the relevant systems and preparing them for customer field trials in H2 FY '27, including participation in emerging fast-track procurement opportunities."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are now extending our technology base into combat drone capabilities, including long-range strike platforms, loitering munitions and Kamikaze systems through a combination of in-house development and strategic partnerships."
+     }
+    ],
+    "watch": "No combat order exists yet, munitions depend on partners, and management says it has no ready product for some fast-track RFPs, such as jet-based one-way attack systems."
+   },
+   {
+    "name": "ZOLT tactical UAV (electric and hybrid)",
+    "kind": "product",
+    "what": "ZOLT is a larger, vehicle-portable tactical drone, bigger than the company's older quadcopters and SWITCH. It won emergency-procurement orders from the Ministry of Defence in FY26 and moved to series production in Q1 FY27 to fulfil them. A hybrid version with an engine flew 100 km and 6+ hours in field tests, and it is the platform bid in the first fast-track RFP.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First orders in Q3 FY26 (November 2025); series production in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 75,
+     "capex_cr": null,
+     "target": "it is being fielded for commercial opportunities in this financial year to secure fresh order book",
+     "market": "First fast-track RFP centred on the hybrid ZOLT; management said each fast-track case budget is up to INR2,000 crores"
+    },
+    "numbers_note": "₹75 crore is the November 2025 MoD order for AFDS/Tactical class UAVs (F001). A separate ₹32 crore order was for hybrid UAVs (F002). T4 gives over ₹100 crore of emergency orders for ZOLT and SWITCH together. No ZOLT-specific revenue is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The single ₹75 crore tactical-class order is about 23% of the last-four-quarter sales of ₹332 crore. That level would only recur if the hybrid ZOLT wins in fast-track procurement, which is not yet decided.",
+    "earnings_effect": "Not stated for ZOLT specifically. Management says EW-resilient defence deliveries carry more margin than civil business.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "ZOLT moved to series production to fulfil open MoD orders"
+     },
+     {
+      "doc": "T4",
+      "quote": "During the quarter, we secured capital emergency procurement orders from the Indian Army worth more than INR100 crores for our tactical class ZOLT UAV and mini UAV SWITCH."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, this one particularly is centered around the hybrid variant of our ZOLT platform. And yes, we have participated in it."
+     }
+    ],
+    "watch": "Follow-on ZOLT orders depend on the outcome of the first fast-track tender, which is still under evaluation."
+   },
+   {
+    "name": "Electronic-warfare-resilient drones (anti-jamming, GPS-denied navigation)",
+    "kind": "technology",
+    "what": "The company built its own anti-jamming antenna (CRPA), its own visual navigation for use when GPS is jammed, and resilient radio links. In Q4 FY26 these systems passed army acceptance testing and were inducted. Those deliveries produced the record Q4 FY26 revenue of ₹141 crore and drive most of the current defence business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Investment began 3–4 years before FY26; deployed and inducted in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No EW-specific revenue is disclosed. Defence was 72% of Q2 FY27 revenue and 67% of H1 FY27 revenue. Q4 FY26 revenue of ₹141 crore at 67.6% gross margin is for the whole company.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Defence is 67–72% of sales, and management says EW resilience is now a baseline requirement in defence procurement, so EW-capable systems already underpin well over a quarter of sales.",
+    "earnings_effect": "Higher margin. Management says the EW-resilient defence business has more margin contribution than civil. Gross margin was 67.6% in the EW-heavy Q4 FY26, against FY27 guidance of 50–55%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In Q4, EW resilience moved from being a developmental and demonstrable capability to a deployed and inducted capability."
+     },
+     {
+      "doc": "T2",
+      "quote": "Today, because EW resilience is a necessity on the defence side, that business has more margin contribution than the civil business, which is not delivering an EW resilient product."
+     }
+    ],
+    "watch": "Counter-drone technology changes every quarter, so the advantage lasts only as long as the company keeps ahead of new jamming threats."
+   },
+   {
+    "name": "YETI heavy-lift logistics drone",
+    "kind": "product",
+    "what": "YETI is a large cargo drone designed for high-altitude military resupply, carrying 50–200 kg over 200–50 km, with commercial logistics planned later. The first technology demonstrator completed a tethered hover test in Q1 FY27, and work has started on the second. In October 2026 the company signed a ₹151 crore loan with the Technology Development Board, which it must match with its own money.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Concept unveiled 2022-23; TDB loan agreement signed 9 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect tentatively early commercial explorations to start from the coming FY (said in May 2026); in November 2026: development cycle to continue well into the coming financial year",
+     "market": null
+    },
+    "numbers_note": "The ₹151 crore is a TDB loan (about 10 years at 4%) drawn against milestones and matched equally by the company. It is funding, not revenue or capex. An analyst cited an Army RFI for 2,715 logistics drones; the company gave no sizing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "YETI has no order, revenue target or customer, and development continues into FY28, so the documents give nothing to size it by.",
+    "earnings_effect": "Investment phase. The company funds half of the project cost alongside the 4% TDB debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also signed an agreement with the Technology Development Board for INR 151 crores in debt funding under the Government of India's RDI scheme."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we expect the development cycle to continue well into the coming financial year."
+     },
+     {
+      "doc": "T2",
+      "quote": "For example, YETI, in my opinion, is the only platform in the world from whatever we have searched that is designed to take off at 6,500 meters takeoff altitude."
+     }
+    ],
+    "watch": "This is a long, technically hard programme with milestone-based funding and no customer commitment yet."
+   },
+   {
+    "name": "United States market",
+    "kind": "geography",
+    "what": "In Q4 FY26 the company won its first US order, from the Lamar Police Department in Texas, for school safety. It had planned local US production through a joint venture with First Breach, but that JV was terminated in October 2026 before it began operating. US defence and federal sales now wait on Blue sUAS certification, which management calls a very involved process.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First US order in Q4 FY26; JV terminated 23 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management cited one live US programme of about USD30 million among many drone programmes"
+    },
+    "numbers_note": "The value of the first US order is not stated; management called it an early pilot order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a pilot order exists, and larger US sales depend on a certification with no stated timeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We received our first order in the U.S. from the Lamar Police Department in Texas, where our drones will support student safety across a school district."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the U.S. front, as recently disclosed, we have mutually terminated proposed joint venture agreement with First Breach."
+     },
+     {
+      "doc": "T1",
+      "quote": "the bigger unlock in the U.S. will happen once these certifications are done"
+     }
+    ],
+    "watch": "With the JV gone and Blue sUAS certification pending, there is no clear route yet to US scale."
+   },
+   {
+    "name": "Other international markets: Japan, South America, Africa, Middle East",
+    "kind": "geography",
+    "what": "The company signed an MoU with Digital Media Professionals to enter Japan and develop AI drones, and a Japanese partner now exhibits its drones permanently. It has held demonstrations in South America, and partners there and in Africa are buying not-for-resale demonstration units. It is also exploring partnerships and joint ventures in the Middle East.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Japan MoU around April 2026; South America demonstrations in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export order value, pipeline value or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also signed a strategic MOU with Digital Media Professionals Inc. in Japan to enter Japan and develop next-generation AI drones."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also successfully conducted product demonstrations for prospective customers in South America and are pursuing these engagements towards commercial opportunities."
+     }
+    ],
+    "watch": "Earlier international wins, such as an African L1 bid, have stayed 'work in progress' without converting to orders."
+   },
+   {
+    "name": "FLYGHT CLOUD software and drone-as-a-service",
+    "kind": "product",
+    "what": "FLYGHT CLOUD adds AI video analysis, search, dashboards and stockpile and mapping analytics on top of the drones. Customers increasingly buy it as a subscription together with the hardware, and the company also runs paid surveillance services and paid pilots for mining and enterprise customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced 2022-23; new features released each quarter in FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No software or service revenue is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we are seeing that evidence today as well, where platforms are being bought along with the software subscriptions so that the customer can, like I mentioned during my speech, get a solution out of the platform rather than merely getting a hardware."
+     },
+     {
+      "doc": "T4",
+      "quote": "In some cases or in most cases now, actually, we are doing paid POCs."
+     }
+    ],
+    "watch": "Stand-alone software revenue is unproven and not reported separately."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-14",
+    "what": "Supply of AFDS/Tactical class UAVs (the ZOLT category) with accessories, to be delivered within 12 months",
+    "customer": "Ministry of Defence",
+    "value_cr": 75,
+    "new_segment": true,
+    "doc": "F001",
+    "quote": "Receipt of Order worth approx. INR 75 Crores (all inclusive) to supply AFDS/Tac cal class UAVs"
+   },
+   {
+    "date": "2025-11-14",
+    "what": "Supply of hybrid UAVs with accessories, to be delivered within 6 months",
+    "customer": "Ministry of Defence",
+    "value_cr": 32,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "Receipt of Order worth approx. INR 32 Crores (all inclusive) to supply Hybrid UAVs"
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Multiple purchase orders for UAVs, accessories and training",
+    "customer": "Civil customers",
+    "value_cr": 23.62,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Purchase Orders aggregating to ₹23.62 Crore (all inclusive) for the supply of Unmanned Aerial Vehicle"
+   },
+   {
+    "date": null,
+    "what": "First US order, a pilot order for school-safety drones",
+    "customer": "Lamar Police Department, Texas",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We received our first order in the U.S. from the Lamar Police Department in Texas, where our drones will support student safety across a school district."
+   }
+  ],
+  "order_book": {
+   "value_cr": 202.2,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our closing order book as of 30th September stood at INR 202.2 crores"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-23",
+    "kind": "joint_venture",
+    "with": "First Breach Inc. (US)",
+    "what": "Planned US joint venture for local assembly and manufacturing, terminated before it began operating",
+    "opens": "Nothing now; the US route to local production must be rebuilt with other partners",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "has entered into a termination agreement on October 23, 2026 with First Breach Inc."
+   },
+   {
+    "date": "2026-10-09",
+    "kind": "partnership",
+    "with": "Technology Development Board (Government of India)",
+    "what": "₹151 crore loan in tranches under the RDI scheme, matched equally by the company",
+    "opens": "Low-cost funding (about 10 years at 4%) for YETI development",
+    "value_cr": 151,
+    "doc": "T1",
+    "quote": "We also signed an agreement with the Technology Development Board for INR 151 crores in debt funding under the Government of India's RDI scheme."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Digital Media Professionals Inc. (Japan)",
+    "what": "Strategic MoU to enter Japan and develop AI drones",
+    "opens": "Entry into the Japanese market",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We also signed a strategic MOU with Digital Media Professionals Inc. in Japan to enter Japan and develop next-generation AI drones."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed munitions makers",
+    "what": "Partners supply munitions for combat drones; the company will not take explosives licences itself",
+    "opens": "Combat payloads without the company handling munitions",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We are partnering with a lot of people who handled munitions traditionally for the government."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "GalaxEye (investee)",
+    "what": "Development of a drone-borne radar",
+    "opens": "A radar payload for operations in fog",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "With respect to GalaxEye, the mandate is to build a drone-borne radar system, which we have developed."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "TECHEAGLE (investee)",
+    "what": "Exploring use of TECHEAGLE platforms",
+    "opens": "More platforms to bid in fast-track procurement",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In terms of TECHEAGLE, we are exploring working with them on their platforms for some opportunities that are relevant for the possible FTP cycle as well."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "C-DAC",
+    "what": "Integrating drones into India's emergency response network",
+    "opens": "New civil emergency-response use cases and drone-as-a-service",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Our collaboration with C-DAC to integrate drones into India's emergency response network will unlock new use cases and opportunities"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "An estimated ₹20,000 crore fast-track drone procurement programme across ISR and combat categories; the first tender is at an advanced stage of evaluation",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As discussed in previous calls, the estimated INR 20,000 crore fast-track procurement opportunities across ISR and combat UAV categories represent a significant development for the industry."
+   },
+   {
+    "condition": "The Defence Acquisition Council cleared ₹2.12 lakh crore of proposals, including long-range UAS, surveillance UAVs and kamikaze drone systems",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Defence Acquisition Council has recently cleared proposals from defence services worth INR 2.12 lakh crore, including programs for long-range UAS, surveillance UAV, integrated surveillance and strike systems, and long-range kamikaze drone systems."
+   },
+   {
+    "condition": "DFPDS 2026 nearly doubled field commanders' procurement limits, which should lift command-level buying",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the Indian Ministry of Defense has nearly doubled the operational procurement limits for field commanders of Indian defense forces through revision of the delegation of Financial Powers to Defense Services 2026."
+   },
+   {
+    "condition": "EW resilience is becoming a mandatory requirement in defence procurement",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Over the last few quarters, we have spoken about EW resilience moving from a desirable feature to a baseline requirement."
+   },
+   {
+    "condition": "Shortages of thermal cameras and electronics are delaying supplies",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, due to the current ongoing geopolitical conflicts, there is a pressure on the supply chain of thermal cameras and the electronic supply chain also is seeing a certain pressure where the timeline delays are happening."
+   }
+  ],
+  "summary": "The newest thing at ideaForge is its move from surveillance drones into combat drones: ZOLT UCAV, loitering munitions and air-launched effects. These have no orders yet and are aimed at customer field trials in H2 FY27 and at a ₹20,000 crore fast-track procurement programme. Two newer products are already real. EW-resilient drones drove the record Q4 FY26 revenue of ₹141 crore and support a defence business that is 67–72% of sales at higher margins. The ZOLT tactical drone won about ₹75 crore of MoD orders (about 23% of last-four-quarter sales of ₹332 crore) and is in series production. YETI, the US market, other export markets and FLYGHT CLOUD software are all early, with no disclosed revenue, and the US joint venture was terminated in October 2026. The order book has fallen to ₹202.2 crore at 30 September 2026, from about ₹310 crore at the start of FY27, and management gives no inflow figure. In the latest call it says the previous year's orders finish in Q3 and some may spill into Q4, rather than all being done by Q3 as said in August. Earnings turned positive in Q2 FY27 (PAT ₹6.5 crore, EBITDA margin 25.4%). Whether the combat and fast-track bets refill the order book is the main unproven point; the ₹500 crore QIP funds this period of investment.",
+  "nothing_new_because": null
+ }
+}

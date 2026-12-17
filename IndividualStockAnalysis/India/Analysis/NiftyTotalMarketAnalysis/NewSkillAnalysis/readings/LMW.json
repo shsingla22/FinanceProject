@@ -1,0 +1,703 @@
+{
+ "symbol": "LMW",
+ "stamp": "afdf2656085d057de673dfef653f82b3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:23:32",
+ "usage": {
+  "input": 70605,
+  "output": 15856,
+  "seconds": 127
+ },
+ "cost_usd": 0.59954,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3684.0,
+   "sales_prev_ttm_cr": 3086.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1132.0,
+   "sales_growth_latest_quarter": 0.37712895377128963,
+   "opm_pct": 9.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 389
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106828359",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718899",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638503",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515808",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — the intimation regarding the Memorandum of Understanding (MOU) with the Government of Tamil Nadu.",
+    "doc_id": "106454232",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 15, 2025.",
+    "doc_id": "106468193",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — the intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Update",
+    "doc_id": "106475236",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Intimation of ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106492473",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — LMW Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509865",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — the intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Update",
+    "doc_id": "106518235",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — Intimation of ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015 .",
+    "doc_id": "106541674",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — an intimation sent to the shareholders of the Company holding shares in physical mode for updating their KYC details.",
+    "doc_id": "106605975",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — an intimation sent to the shareholders of the Company regarding the transfer of Equity Shares in respect of which dividend has not been claimed for seven consecutive years to the Investor Education and Protection Fund ( IEPF )",
+    "doc_id": "106622939",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — LMW Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631704",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Intimation of Annual General Meeting '.",
+    "doc_id": "106631781",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106631842",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Proposal to obtain Shareholders approval at the ensuing AGM for the Material Related Party transactions'.",
+    "doc_id": "106631863",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — the intimation of Appointment of Senior Management personnel of the Company under Regulation 30 of the SEBI Listing Regulations, 2015.",
+    "doc_id": "106631879",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — the intimation under Regulation 30 of SEBI (LODR) Regulations, 2015- Acquisition.",
+    "doc_id": "106631897",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Action(s) taken or orders passed — the Action(s) taken or orders passed under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106662294",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Acquisition — the Update on Acquisition of Additional Shares in Wholly Owned Subsidiary Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106675940",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — LMW Limited has informed the Exchange that, pursuant to Regulation 36(1)(b) of the SEBI(LODR)Regulations, 2015, the Company has sent a letter to Members providing a web link including the exact path of the Annual Report 2025-26.",
+    "doc_id": "106680838",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — the Intimation of ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106691468",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — the Unaudited Financial Results (Standalone and Consolidated), including the segment-wise results of the Company, for the quarter ended 30th June 2026, approved by the Board of Directors at its meeting held on 24th July 2026, in terms of Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106709529",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — the approval of the Postal Ballot Notice by the Board of Directors.",
+    "doc_id": "106709533",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates.",
+    "doc_id": "106712246",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — LMW Limited has informed the exchange of the intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Change in Senior Management Personnel (SMP) of the Company.",
+    "doc_id": "106719356",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — the intimation of Change of Name of Wholly Owned Subsidiary Company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 .",
+    "doc_id": "106761372",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — the ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106767820",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — the Unaudited Financial Results (Standalone and Consolidated), including the segment-wise results of the Company, for the quarter and half-year ended 30th September 2026, approved by the Board of Directors at its meeting held on 21st October 2026, in terms of Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106823292",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Capacity addition — the Capacity Addition.",
+    "doc_id": "106823296",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106823300",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Management — Change in Senior Management Personnel ( SMP ) of the Company under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106879154",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Management — a change in Management under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106879218",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — the ESG Rating under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106885961",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "LMW Limited makes capital equipment in three main businesses. The Textile Machinery Division (TMD) sells spinning machinery and spares, mostly to Indian spinning mills, with overseas sales through LMW Holding's units in Dubai and China. The Machine Tool Division (MTD) sells CNC turning and machining centres, plus a foundry, and over half its sales go to the auto sector. The Advanced Technology Centre (ATC) makes aerospace metallic parts and composites, about 90% for export. In H1 FY27 standalone revenue was ₹2,045 crore: TMD ₹1,121 crore (about 55%), MTD and Foundry ₹794 crore (about 39%, of which about 9% is foundry) and ATC ₹135 crore (about 7%). Within TMD sales, 67% was domestic, 8% exports and 25% spares.",
+  "new": [
+   {
+    "name": "ATC aerospace business: order book jump and new facility",
+    "kind": "business_line",
+    "what": "ATC supplies precision engine parts, sheet metal, structurals, assemblies and special processes to aerospace Tier 1 and Tier 2 suppliers, mainly for export. Its order book rose from about ₹360 crore (to be executed over 18 months, stated in May 2026) to about ₹1,000 crore (over three to three and a half years) by July 2026, and was still about ₹1,000 crore in October. A new ATC facility with about ₹150 crore of buildings is planned under a non-binding MoU with the Tamil Nadu government; machinery will be added on top of that. It matters because ATC is the company's highest-margin segment and is growing faster than the rest.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing division; the order book stepped up between May and July 2026, and the Tamil Nadu MoU was signed in November 2025.",
+    "numbers": {
+     "revenue_cr": 135,
+     "revenue_period": "H1 FY27 (Apr-Sep 2026); FY26 was ₹207 crore",
+     "share_of_sales_pct": 6.6,
+     "growth_pct": 39,
+     "order_book_cr": 1000,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "The opportunity is definitely there but we don't give out numbers as to what we will do.",
+     "market": "Management described the aircraft and defence market as 'probably its trillions', with India's share of manufacturing still very small."
+    },
+    "numbers_note": "The share of sales (135/2,045) and the growth rate (135 vs 97) are calculated from stated figures. The ₹150 crore covers buildings only; machinery capex comes on top. No commissioning date has been given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A ₹1,000 crore order book over 3 to 3.5 years implies roughly ₹285-330 crore a year. An analyst estimated a ₹300-400 crore peak at current capacity and the CFO said the 'ballpark figure might seem right'. Against trailing sales of ₹3,684 crore, and a company that is itself growing, that is about 5-10%.",
+    "earnings_effect": "Higher margin than the rest of the company. Analysts cited segment margins of about 20% for FY26 and 22% recently. The CFO credits technically challenging parts and some forex benefit. The business needs heavy working capital and pays its own capex ahead of growth.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The order book for ATC is in the region of thousand crores of orders for execution over a period of three years, three to three and a half years."
+     },
+     {
+      "doc": "T1",
+      "quote": "With respect to ATC, the turnover for the first half stands at ₹135 crores, as against a corresponding turnover of ₹97 crores in the previous year's first half."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are going to have I think 150 crores worth of land building being built."
+     }
+    ],
+    "watch": "Customers can push out or pull in long-term orders, and the new facility has no commissioning timeline yet."
+   },
+   {
+    "name": "ATC entry into Indian defence and domestic aerospace",
+    "kind": "customer_class",
+    "what": "ATC has historically been about 90% export. It is now addressing Indian defence programmes (drones, missiles, radar) and the space programme, offering structures, sub-assemblies, machining and special processes but not electronics. Management attributes the recent increase in ATC to this domestic push. The company bids in defence tenders but would not name programmes.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Space-programme work goes back to the composites facility. The defence focus is described as current in the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for the domestic or defence share. The last stated ATC split was 90% export and 10% domestic, in July 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no domestic or defence revenue, order or target figures. It sits inside ATC's ₹1,000 crore order book.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And right now, this transition and the increase what you see is basically because of we are addressing more of the Indian ecosystem."
+     },
+     {
+      "doc": "T1",
+      "quote": "We do participate in a lot of tenders which do come through."
+     }
+    ],
+    "watch": "Defence work is spread across many suppliers and LMW will not name programmes, so the size of the wins cannot be checked."
+   },
+   {
+    "name": "ATC composites for aerospace",
+    "kind": "technology",
+    "what": "ATC set up a composites facility about four years ago, first for the Indian space programme (for example the PSLV nose cone). It has since pivoted to aerospace and existing metallics customers. Composites were about 20-22% of ATC revenue. Their share of the ATC order book rose from about 25% (July 2026) to about 30% (October 2026). Spare capacity is higher here, with utilisation near 50%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Facility invested about four years before May 2026. Billing on aerospace composites began 'from last couple of quarters' as of January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give only percentages: about 30% of an ATC order book of about ₹1,000 crore, and about 20-22% of ATC revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 30% of ATC's roughly ₹285-330 crore annual order-book run rate is about ₹85-100 crore a year, roughly 2-3% of ₹3,684 crore sales.",
+    "earnings_effect": "Composite billing lifted ATC margins in the December 2025 quarter, though the CFO said margins 'will come back to normal'. Existing spare capacity means little new capex is needed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The percentage of metallics versus composite is around 30% on composite side and 70% would still be metallics."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our composites offtake is as a utilization would still be closer to 50%."
+     }
+    ],
+    "watch": "Composites have taken years to fill and the CFO said this business 'has to stabilize'."
+   },
+   {
+    "name": "Machine tool growth and new capacity unit",
+    "kind": "capacity",
+    "what": "Machine tool demand is rising from China+1, machine upgrades, defence and electronics manufacturing (EMS), and MTD is growing close to 50% this year. Utilisation is around 75-90%. The board approved a further capacity addition in October 2026 in an existing, previously unused building that becomes a third unit. Management says capacity is mainly assembly space and can be ramped quickly with extra shifts.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Growth through FY26 and FY27. The capacity addition was approved on 21 October 2026.",
+    "numbers": {
+     "revenue_cr": 794,
+     "revenue_period": "H1 FY27, MTD plus Foundry (about 9% foundry); FY26 ₹1,205 crore",
+     "share_of_sales_pct": 39,
+     "growth_pct": 43,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": "I think it is closer to a 50% growth for the current year.",
+     "market": "Indian market about 17,000-18,000 machines, roughly $2-2.5 billion in value, with about 50-55% of value imported."
+    },
+    "numbers_note": "Growth (794 vs 555) and share (794/2,045) are calculated. The ₹10 crore capex and the 10% addition on a base of 6,750 machines come from an analyst citing the exchange filing; the filing text (F027) shown here is cut off. $ market not converted.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "MTD and Foundry are already about 39% of H1 FY27 standalone sales and growing faster than the company as a whole.",
+    "earnings_effect": "Management says higher volume brings operating leverage and better margins. Earlier peak segment margins were 12-14%, and about 11-11.5% was reached in Q4 FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The turnover in the Machine Tool Division and Foundry is ₹794 crores for the first half ended September 2026, as against ₹555 crores for the corresponding previous period."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it is not a calibrated expansion; it is a planned expansion."
+     }
+    ],
+    "watch": "Many competitors are expanding capacity, which could pressure prices and margins."
+   },
+   {
+    "name": "J-series machining centres for electronics manufacturing (EMS)",
+    "kind": "product",
+    "what": "LMW has developed the J-series machining centres, six models from J1 to J6. The J1 and J2 are small drill-tap centres aimed at electronics manufacturing and its tooling supply chain. The CFO says the product has been successfully delivered and is well accepted, but he would not discuss specific customers. Machining centres are about 23-24% of MTD by mix and earn more turnover per machine than turning centres.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced within the last five years of machining-centre launches; discussed from January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 7,000-8,000 such machines a year in India, before counting new EMS investment, at about ₹25-30 lakh (₹0.25-0.30 crore) each."
+    },
+    "numbers_note": "₹25-30 lakh per machine converted to ₹0.25-0.30 crore. No sales figure is given for the J-series.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A market size is given but no LMW volumes, revenue or target, so its share of sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "J-series is very good. There are actually six models in J series which of course you can see online."
+     },
+     {
+      "doc": "T4",
+      "quote": "the volume of business within India for this particular type of machine in in itself is closer to 7 to 8,000 machines or a little bit more per year from the Indian ecosystem point of view itself"
+     }
+    ],
+    "watch": "The machining-centre share of MTD has stayed near 20-25%, so there is no proof yet that EMS demand is shifting the mix."
+   },
+   {
+    "name": "Lakshmi Auto Winder (first Indian-made autoconer)",
+    "kind": "product",
+    "what": "The automatic winder, the final packaging step of spinning, has until now been an imported machine. LMW says it is the first to make it in India. It has been sold to a few mills in South India, and management expects more deliveries next year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown at an exhibition before January 2026. First supplies in the South by July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the ramp-up will probably happen by next year in terms of more deliveries",
+     "market": "₹1,500-plus crore immediately available; winding is 25-30% of a spinning mill's machinery investment."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹1,500+ crore addressable market is about 40% of LMW's sales, but no revenue, order or share target is given for LMW.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Lakshmi Auto Winder has had a start. It is there; it has been sold to a few customers in South."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, yes, you're looking at probably ₹1,500-plus crores to start with in terms of the market, which is available immediately, or a little bit more as well."
+     }
+    ],
+    "watch": "It has only been delivered to a few customers in one region, against established imported brands."
+   },
+   {
+    "name": "Robotic auto-piecing for spinning",
+    "kind": "product",
+    "what": "This is a labour-saving automation solution for spinning, aimed first at high-wage markets such as Turkey. Machines are with customers, but adoption is slow because Turkey is not investing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But these machines are there with our customers and are being accepted. But the automation would take time, but the solution is out there right now for the customers to adopt if required."
+     }
+    ],
+    "watch": "Its main target market, Turkey, is in a downturn."
+   },
+   {
+    "name": "LMW Holding (Dubai) overseas arm, including GCC machine tool exports",
+    "kind": "geography",
+    "what": "All foreign entities (LMW Global in Dubai, LMW China and offices in seven or eight countries) have been brought under LMW Holding in the UAE. The board approved up to US$30 million of investment, and additional shares were acquired in June 2026. The aim is to rebuild exports to 23-25% of sales, reach Africa from Dubai and sell machine tools into the GCC, where about ₹20 crore was exported before the war hurt that market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Present in the GCC for about two years as of May 2026. Share acquisition completed 25 June 2026.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "LMW Global H1 FY27 (FY26: ₹184 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 41,
+     "order_book_cr": 163,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are looking at a return over the next three years where we can build an equally strong and a large export portfolio which we had in the past at around 23 to 25% of exports",
+     "market": null
+    },
+    "numbers_note": "The US$30 million investment is about ₹255 crore at an assumed 85 per US$; the document gives no rate. It is investment in the subsidiary, not plant capex. Growth is calculated from 100 vs 71. LMW China H1 revenue was ₹36 crore with a ₹128 crore order book.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "LMW Global did ₹184 crore in FY26, about 5% of consolidated revenue of ₹3,353 crore, and its order book is ₹163 crore. The export target of 23-25% covers all divisions, not this arm alone.",
+    "earnings_effect": "Loss-making. LMW Global lost ₹32 crore in FY26 against a ₹1.9 crore profit the year before, because overseas office costs are not absorbed by the low turnover.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "For the current year the loss stands at 32 crores as against a profit of 1.9 crores for the previous year and the order book stands at 44 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have actually clocked I would say closer to around some 20 Odd crores on export of these machines to this particular location."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, Machine Tool Division, till the war started, we were having some traction in terms of export into the GCC market, especially where pumps and valves and, you know, the oil and gas segment was very, very strong."
+     }
+    ],
+    "watch": "Its key markets (Bangladesh, Turkey, and now the GCC because of the war) are weak, and losses continue until volume returns."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-27",
+    "what": "ATC order book stepped up to about ₹1,000 crore of long-term aerospace orders, from about ₹360 crore in May 2026",
+    "customer": "Aerospace Tier 1/Tier 2 suppliers (not named)",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The order book for ATC is in the region of thousand crores of orders for execution over a period of three years, three to three and a half years."
+   },
+   {
+    "date": "2026-05-21",
+    "what": "Sharp textile machinery order intake in Q4 FY26, lifting the TMD order book from ₹2,600 crore to ₹3,300 crore",
+    "customer": "Domestic spinning mills (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we have actually got a significant increase in order book compared to the last quarter."
+   },
+   {
+    "date": "2026-10-22",
+    "what": "Further net TMD order inflow in Q2 FY27, mostly project (expansion) orders",
+    "customer": null,
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "our net order inflow is up by around 200 odd crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3400,
+   "as_of": "2026-10-22 (Q2 FY27 call)",
+   "doc": "T1",
+   "quote": "With respect to the order book, we hold an order book currently of around ₹3,400 crores, of which an active order book is roughly ₹2,600 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-25",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu (through its nodal agency Guidance)",
+    "what": "Non-binding MoU for infrastructural support and regulatory facilitation",
+    "opens": "Approvals and incentives for the planned new ATC facility, with about ₹150 crore of buildings",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "We wish to inform you that the Company has signed a non-binding Memorandum of Understanding (MOU) with the Government of Tamil Nadu (GoTN) through its Nodal Agency"
+   },
+   {
+    "date": "2026-06-25",
+    "kind": "acquisition",
+    "with": "LMW Holding Limited, UAE (wholly owned subsidiary)",
+    "what": "Acquisition of additional shares, a capital infusion; the board approved up to US$30 million (about ₹255 crore at an assumed 85 per US$)",
+    "opens": "Funding for the overseas arm's working capital and export growth, including the GCC and Africa",
+    "value_cr": 255,
+    "doc": "F017",
+    "quote": "inform you that the said transaction for the acquisition of additional shares in the wholly owned subsidiary LMW Holding Limited has been completed."
+   },
+   {
+    "date": "2026-10-22",
+    "kind": "joint_venture",
+    "with": "Infinium Developers",
+    "what": "Revenue-sharing development of a 4.2-acre land parcel",
+    "opens": "Non-core realisation of about ₹20-24 crore over 24-30 months",
+    "value_cr": 22,
+    "doc": "T1",
+    "quote": "In terms of value, I will have to put it around anywhere from ₹20 to ₹24 crores value."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity costs are rising sharply and electronics are scarce, and TMD sells at fixed prices with no pass-through yet. Foundry and ATC have pass-through clauses.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you know, All the commodity prices have gone up. The availability of electronics has become a challenge."
+   },
+   {
+    "condition": "China+1 and machine upgrades are driving machine tool demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the China+1, which we spoke about a few years back today, we are actually seeing it happening on the ground."
+   },
+   {
+    "condition": "Textile machinery demand is recovering after a two-year slump, so TMD returned to a six-day week; the order book reached ₹3,400 crore.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F006",
+    "quote": "the Company has decided to revert to six working days in a week at its Textile Machinery Division ('TMD') all facilities located in Coimbatore with effect from Wednesday, the 04th day of February 2026."
+   },
+   {
+    "condition": "State textile policies, export programmes and FTAs support spinning investment.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think the Karnataka government has introduced a 4000-crore textile policy"
+   },
+   {
+    "condition": "Competitors are adding machine tool capacity and new products in India.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So we would we actually see a lot of competition coming in Machine Tool and that is where we everyone is expanding, everyone is building NPD etc."
+   }
+  ],
+  "summary": "The newest and most material change at LMW is its aerospace division (ATC). Its order book jumped from about ₹360 crore in May 2026 to about ₹1,000 crore by July, to be executed over three to three and a half years, alongside a new ₹150 crore facility planned in Tamil Nadu and a push into Indian defence and composites. ATC did ₹135 crore in H1 FY27 (about 7% of standalone sales, up 39%). The order book implies roughly ₹285-330 crore a year, or about 5-10% of the company's ₹3,684 crore trailing sales, at margins of about 20-22% that are well above the group average. In machine tools, which are already about 39% of sales and growing close to 50% this year, the J-series machining centres for electronics manufacturing and new capacity extend existing strength. In textile machinery, the first Indian-made auto winder targets an immediately available market of about ₹1,500 crore but has only reached a few southern customers, and auto-piecing is slow to catch on. The Dubai-based overseas arm is being funded with up to US$30 million to rebuild exports but lost ₹32 crore in FY26. The July 2026 amendment of the objects clause to add pharma, specialty chemicals, EVs and robotics is only an enabling resolution with no step taken, so it is not counted as new. Still unproven: the timeline for the new ATC plant, execution against customer push-outs, cost inflation in TMD with no price pass-through yet, and whether overseas losses can be turned around.",
+  "nothing_new_because": null
+ }
+}

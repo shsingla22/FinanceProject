@@ -1,0 +1,911 @@
+{
+ "symbol": "RELTD",
+ "stamp": "eea9442562b080a71013a89dfb0b3d20",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:30",
+ "usage": {
+  "input": 64130,
+  "output": 14987,
+  "seconds": 117
+ },
+ "cost_usd": 0.55626,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 570.0,
+   "sales_prev_ttm_cr": 495.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 190.0,
+   "sales_growth_latest_quarter": 0.5833333333333333,
+   "opm_pct": 26.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 1022
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853686",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-29",
+    "title": "Investor presentation",
+    "doc_id": "106801361",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-01-27",
+    "title": "Investor presentation",
+    "doc_id": "106508736",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106456155",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 05, 2025.",
+    "doc_id": "106461833",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — As per NSE email received for Machine Readable form / Legible copy intimation, we are submitting one more time financial results for the period ended September 30, 2025.",
+    "doc_id": "106472915",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Selection of Solar Power Generators (SPGs) on the basis of Build Own and Operate (BOO) for Establishing Solar Power Plant/Project of an aggregate capacity of 62 MW(AC)",
+    "doc_id": "106492726",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Ravindra Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498407",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Business Updates for Quarter 3 - December 31, 2025",
+    "doc_id": "106498551",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "General Updates — Revised General Updates",
+    "doc_id": "106507484",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Intimation under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations 2015'.",
+    "doc_id": "106552950",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Business update regarding its Associate Entity - Energy In Motion Limited",
+    "doc_id": "106567417",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Intimation under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations 2015'.",
+    "doc_id": "106572305",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106575779",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106575951",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Business Updates of Electrical Vehicle Business",
+    "doc_id": "106594681",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Ravindra Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604339",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Ravindra Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604354",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates for Renewable Energy Business and Electric Vehicle Business Activities update of the Company.",
+    "doc_id": "106604701",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Disclosures under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106607368",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-03",
+    "title": "General Updates — General Updates regarding electrical vehicle business.",
+    "doc_id": "106607626",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — Intimation regarding receipt of Form C - SEBI (Prohibition of Insider Trading) Regulations, 2015 [Regulation 7 (3) read with Regulation 6(2) Continual Disclosure]",
+    "doc_id": "106611637",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Rights Issue — Ravindra Energy Limited has informed the Exchange that Board of Directors at its meeting held on May 16, 2026, has decided to issue equity shares on rights basis in the ratio of 1 : 9, i.e 1 Equity Shares for every 9 Equity Shares held. Issue Price is Rs. 101 per share.",
+    "doc_id": "106626097",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Rights Issue — Ravindra Energy Limited has informed the Exchange that Board of Directors at its meeting held on May 27, 2026, has decided to issue equity shares on rights basis in the ratio of 1 : 9, i.e 1 Equity Share for every 9 Equity Shares held. Issue Price is Rs. 101 per share.",
+    "doc_id": "106644467",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Disclosure under PIT Regulation '.",
+    "doc_id": "106651573",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Disclosure under 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106654006",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Disclosure under Regulation 7(3) of SEBI (Prohibition of Insider Trading) Regulations, 2015. '.",
+    "doc_id": "106654128",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Submission of Letter of Offer in connection with the forthcoming rights issue'.",
+    "doc_id": "106654159",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106661247",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — We are pleased to release an update regarding our associate company Energy In Motion Limited (EIM).",
+    "doc_id": "106664701",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Disclosures under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106666827",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — Submission regarding Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106668420",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015.",
+    "doc_id": "106668428",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Disclosure received under SEBI (Prohibition of Insider Trading) Regulation 2015'.",
+    "doc_id": "106671564",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — Intimation of Closure of the Rights Issue of Ravindra Energy Limited",
+    "doc_id": "106673303",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — Intimation on completion of Rights Issue process by Ravindra Energy Limited",
+    "doc_id": "106682470",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Utilisation of Funds — As per objects of REL Rights Issue funds utilization, REL has invested Rs. 150 Crores in Energy In Motion Limited (EIM) an associate entity of the company.",
+    "doc_id": "106682479",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Disclosure under Regulation 7(2) & 7(3) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106683831",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — General Business Announcement about Associate company - Energy In Motion Limited (EIM) Signs 500 MWh Battery Pack Deal with Contemporary Amperex Technology Co., Limited (CATL)",
+    "doc_id": "106691364",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — Energy in Motion partners with HPCL to set-up charging and battery swapping infrastructure at retail outlets across India for deployment of Electric Heavy Commercial Vehicles",
+    "doc_id": "106711310",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Agreements — Company has executed a loan agreement with Tata Capital Limited (lender) for Term Loan facility of Rs 100 Crore.",
+    "doc_id": "106718035",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Disclosures under SEBI (Prohibition of Insider Trading) Regulations, 2015 received from Mr. Narendra Murkumbi, Promoter and Director of the Company'.",
+    "doc_id": "106731986",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Disclosures under SEBI (Prohibition of Insider Trading) Regulations, 2015 received from Khandepar Investments Private Limited, Promoter of the Company'.",
+    "doc_id": "106732018",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Ravindra Energy Limited has submitted to the Exchange, the restated consolidated audited financial results for Q4 FY 2025-26, Audited Financial Statements for period ended March 31, 2026 and unaudited Standalone and consolidated financial results for Q1 of FY 2026-27",
+    "doc_id": "106745564",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'General Business update for Quarter 1-ended June 30, 2026'.",
+    "doc_id": "106745904",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Reappointment of Mr Shantanu Lath, as Whole-time Director designated as Chief Executive Officer of the company w.e.f. August 11, 2026.",
+    "doc_id": "106745981",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — ''Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Pledge Creation Khandepar Investments Private Limited'.",
+    "doc_id": "106753197",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Ravindra Energy Limited has informed the Exchange regarding ''Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Pledge Creation by Promoter '.",
+    "doc_id": "106753198",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'submission of disclosure received under Regulation 31(1) of SEBI (SAST) Regulation 2011 for creation of encumbrance on shares by Promoters '.",
+    "doc_id": "106753225",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — Energy In Motion Limited (Associate Entity) Signs a Strategic MoU with Oil Field Warehouse & Services Limited and Radiance Green Mobility Pvt Ltd for Deployment of 500 Electric Heavy Commercial Vehicles.",
+    "doc_id": "106763499",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106789971",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Announcement of Merger between Energy In Motion Limited (Transferor Company) and Ravindra Energy Limited (Transferee Company)\".",
+    "doc_id": "106789996",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106801224",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015 - Pledge Creation.",
+    "doc_id": "106805933",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Disclosures under SEBI (PIT) Regulations 2015'.",
+    "doc_id": "106810263",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — We are pleased to inform our stakeholders that our jointly controlled entity, Energy In Motion Limited (EIM), has issued the press release - Energy in Motion Limited Opens Electric Heavy-Duty Commercial Vehicle Complex at Talegaon, Pune",
+    "doc_id": "106819540",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Ravindra Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845298",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'General Business Announcement - Energy In Motion Limited Signs a Strategic MoU with Sorigin GreenMobility Private Limited for Deployment of 500 Electric Heavy Commercial Vehicles'.",
+    "doc_id": "106845455",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Business Updates for Q2 FY 2026-27",
+    "doc_id": "106846115",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Agreements — we write to inform you that the Company has executed a loan agreement with Tata Capital Limited (lender) for a Rupee Term Loan facility of Rs 100 crore.",
+    "doc_id": "106849205",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Pledge Creation.'.",
+    "doc_id": "106851617",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Updates — Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations,2015.",
+    "doc_id": "106861396",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Disclosures under SEBI PIT Regulations 2015'.",
+    "doc_id": "106864077",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 Pledge Creation",
+    "doc_id": "106874674",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ravindra Energy Limited (REL) is a distributed solar power company in Maharashtra and Karnataka. It builds solar plants for itself (EPC), sells the power under long-term agreements mainly to state electricity distributors (MSEDCL, Karnataka DISCOMs and HESCOM) and to private open-access and rooftop customers, and trades electricity. In the September 2026 quarter, revenue of ₹190 crore split as follows: EPC and service-concession revenue ₹133 crore (about 70%), electricity generation ₹31 crore (about 16%) and electricity trading ₹26 crore (about 14%). Operating solar capacity was 261.21 MW, with another 231.10 MW under construction. REL also owns 49.54% of Energy In Motion Limited (EIM), a loss-making maker of electric heavy trucks and operator of battery-swapping stations. EIM is accounted as an associate, so only its losses, not its sales, appear in REL's figures. A merger now under way will fold EIM fully into REL, which will be renamed Energy In Motion.",
+  "new": [
+   {
+    "name": "Electric heavy-truck business (EIM OEM), to be merged into REL",
+    "kind": "business_line",
+    "what": "EIM sells 55-tonne battery-swappable electric tractor-trailers (the 'Ashwa') to port, cement, steel and logistics operators, mostly without the battery. In September 2026 REL announced a merger that brings EIM's sales fully inside the listed company, which will be renamed Energy In Motion. EIM's quarterly sales roughly tripled to ₹130.8 crore in Q2 FY27. On its own, that quarter is about two-thirds of REL's ₹190 crore quarter. This would turn REL from a solar company into mainly an electric-vehicle company.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "EIM was set up jointly by REL and the J M Baxi group. It had sold 125 trucks by December 2025 and 452 by September 2026. The merger was announced on 23 September 2026 and is targeted to complete around September 2027.",
+    "numbers": {
+     "revenue_cr": 130.8,
+     "revenue_period": "Q2 FY27 (Jul-Sep 2026), EIM vehicle sales",
+     "share_of_sales_pct": null,
+     "growth_pct": 197.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Guiding that 'the second half sales will be significantly stronger than the first half'; target 'to turn positive in the next financial year'; merger completion 'something like September ‘27'",
+     "market": "India medium and heavy-duty truck market of 3,40,000 trucks a year, of which EIM's focus segment (heavy tractors, tippers and trucks above 25 tonnes) is 2,15,000 vehicles a year (P1)"
+    },
+    "numbers_note": "Growth of 197.3% is quarter on quarter (₹130.8 crore against ₹44 crore); no year-on-year figure is given. EIM is an associate, so its sales are not in REL's ₹570 crore trailing sales, and share_of_sales is left null. The ₹150 crore capex figure is REL's rights-issue investment into EIM (F034), not EIM's own capex. Average truck price is about ₹60 lakh (₹0.6 crore).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "EIM's Q2 sales of ₹130.8 crore annualise to about ₹523 crore, close to REL's trailing ₹570 crore of sales. The planned run rate of 200 trucks a month at about ₹0.6 crore each implies roughly ₹1,440 crore a year. After the merger the truck business would be the largest part of the combined company's sales.",
+    "earnings_effect": "Loss-making today. Contribution margin is about 6%, down from about 8% because of the weak rupee. EIM's losses cut REL's Q2 consolidated profit from ₹26 crore to ₹19 crore, and its H1 profit from ₹38.1 crore to ₹20.7 crore. Management says losses are narrowing and targets profit next financial year, with an annual run rate of about 2,000 vehicles described as 'very positive'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sales were about INR 130.8 crores versus INR 44 crores in the previous quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our contribution margin right now is about 6%. It was earlier in the 8% range. The weakness of the rupee has had a small effect on it."
+     },
+     {
+      "doc": "F049",
+      "quote": "Ravindra Energy Limited announces merger with its associate company Energy In Motion Limited; Combined Entity to be renamed Energy In Motion"
+     }
+    ],
+    "watch": "The merger still needs exchange, SEBI and NCLT approvals, margins are thin and falling, and the business depends on imported battery cells and motor parts."
+   },
+   {
+    "name": "Battery-swapping and charging network with battery-as-a-service (EIM Megaplex)",
+    "kind": "business_line",
+    "what": "EIM sells trucks without batteries. It then supplies swappable batteries and energy to customers under seven-year subscription packages through its own swap-cum-charge stations, which are being moved into a new subsidiary, EIM Megaplex. Network sales rose to ₹10.7 crore in Q2. Stations are planned to grow from 8 to 40 by March 2027 and to 160 by FY2029-30. This would give the company a recurring energy-service revenue stream alongside one-off truck sales.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Two stations were operating in December 2025 and eight by the time of the November 2026 call. India's largest heavy-vehicle swap station began commercial operation at Nhava Sheva in May 2026.",
+    "numbers": {
+     "revenue_cr": 10.7,
+     "revenue_period": "Q2 FY27 (Jul-Sep 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": 64.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'from the current eight charging stations to 15 by December ‘26 and to 40 by March ‘27'; by FY 2029-30: '160 Swap Stations' serving '6,000 trucks · 7,280 battery packs · 400 MWp solar'",
+     "market": null
+    },
+    "numbers_note": "Growth of 64.6% is quarter on quarter (₹10.7 crore against ₹6.5 crore). Planned network capex is ₹3,500-4,000 crore over three years, with ₹800-1,000 crore of equity (P1); capex_cr is left null because only a range is given. Energy packages are ₹14-33 lakh (₹0.14-0.33 crore) per vehicle per year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Q2 network sales of ₹10.7 crore annualise to about ₹43 crore, about 7.5% of REL's ₹570 crore trailing sales. A five-fold increase in stations to 40 by March 2027, and packages of ₹14-33 lakh a vehicle a year across a targeted fleet of thousands of trucks, could take network sales to well over ₹100 crore a year within three years.",
+    "earnings_effect": "Investment phase. Swap-station utilisation is below 30%, and management says the network 'needs two, three more quarters to mature'. Its costs are being deliberately allowed to run ahead of sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our network sales were at INR 10.7 crores versus INR 6.5 crores in the previous quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "these energy packages start at around INR 14 lakhs per year for low running road application and go up to as high as INR 33 lakhs per year for each vehicle. Our contract is seven years."
+     },
+     {
+      "doc": "P1",
+      "quote": "All swapping stations, chargers and battery packs will be held under EIM Megaplex Ltd."
+     }
+    ],
+    "watch": "The build-out needs ₹3,500-4,000 crore that is meant to be funded largely by selling the existing solar assets, which has not yet happened."
+   },
+   {
+    "name": "Talegaon (Pune) truck assembly and battery-pack plant",
+    "kind": "capacity",
+    "what": "EIM inaugurated an integrated complex at Talegaon, Pune in October 2026. It houses a truck assembly line with capacity of 5,000 vehicles a year, a battery-pack assembly plant of 2.40 GWh a year and a battery testing laboratory. The first India-assembled truck rolled out on 30 October 2026, and regular production is to start in January 2027 at about 200 vehicles a month. This replaces imported complete trucks with local assembly and is the base of the localisation plan.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The January 2026 presentation said construction was in progress. The complex was inaugurated on 14 October 2026, and full production is planned from January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we will start actual production at the run rate of about 200 basis per month from January'",
+     "market": null
+    },
+    "numbers_note": "The documents give no capex figure for the plant. Its potential overlaps with the electric heavy-truck business above.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "200 trucks a month at an average price of about ₹60 lakh is roughly ₹1,440 crore a year, more than twice REL's ₹570 crore trailing sales. Full capacity of 5,000 vehicles a year would be about ₹3,000 crore. This is the same revenue as the truck business, not additional to it.",
+    "earnings_effect": "Not stated directly. Management expects local sourcing to improve as volumes grow, and says the weak rupee helps the competitiveness of Indian-made components.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have designed it for a capacity of 5,000 vehicles a year."
+     },
+     {
+      "doc": "F053",
+      "quote": "The integrated complex brings together an Electric Heavy Commercial Vehicle Assembly Facility, a Lithium-ion Battery Pack Assembly Factory and an Independent Battery Testing Laboratory"
+     }
+    ],
+    "watch": "Production has not yet started at scale, and filling 5,000 units a year needs sales far above the 142 trucks sold in Q2."
+   },
+   {
+    "name": "CATL battery-pack assembly tie-up",
+    "kind": "technology",
+    "what": "EIM signed a supply agreement with CATL for 0.5 GWh of upgraded LFP cells and battery-pack kits. EIM is the launch customer in India for this pack, which it will assemble at Talegaon. Management says this is the first time a new OEM in India has assembled CATL truck packs. It secures the most critical imported input and should improve battery life.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The letter of agreement was signed on 8 July 2026. Kits are expected later in Q3 FY27 and assembly from January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No rupee value is given for the 0.5 GWh supply agreement.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The tie-up is an input to truck and battery-as-a-service sales, not a separately sold product, and no value is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Under the agreement, CATL will supply 0.5 GWh of its LFP cells consisting of the upgraded CB7T0 cell Model & L324D06 battery pack platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "We announced tie up with CATL, the world's largest battery manufacturer, to assemble their truck battery pack in India."
+     }
+    ],
+    "watch": "Battery cells remain imported from China, so supply or trade restrictions are a risk."
+   },
+   {
+    "name": "Electricity trading",
+    "kind": "business_line",
+    "what": "REL trades about 120 MW of electricity a month and earned ₹26 crore from trading in Q2 FY27. Management also positions this trading book as a way to source cheaper power for EIM's charging network.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management describes it as a large trading book 'this year' (FY27). The documents give no earlier figure for it.",
+    "numbers": {
+     "revenue_cr": 26,
+     "revenue_period": "Q2 FY27 (Jul-Sep 2026)",
+     "share_of_sales_pct": 13.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is ₹26 crore out of the quarter's ₹190 crore of revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Trading is already about 13.7% of quarterly revenue. No growth target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For the quarter ended, the turnover for electricity generation was INR 31 crores. Electricity trading, we are at INR 26 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, to highlight that we have a large electricity trading book in Ravindra Energy this year. We are doing close to about 120 MW of electricity trading every month"
+     }
+    ],
+    "watch": "The documents give no margin for trading, which is usually a low-margin activity, and no plan to grow it."
+   },
+   {
+    "name": "New truck models: heavy e-tipper and rigid e-truck",
+    "kind": "product",
+    "what": "EIM is developing two new vehicles: a heavy electric tipper with a swappable battery and a rigid electric truck with a fixed battery pack. Both are to launch within 12 months. They would take EIM beyond its single tractor-trailer model into tipper and rigid-truck segments, which P1 shows as large diesel markets.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Both appear as 'Upcoming Products' in the September 2026 presentation and were confirmed on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'two other products, which we expect to launch in the next 12 months'",
+     "market": "Annual diesel truck sales shown in P1 include rigid 16-25T, rigid 25-35T, tractor-trailer 35-55T and tipper segments (figures of 1,75,000, 90,000, 90,000 and 35,000 units appear without a clear segment mapping)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes or revenue targets are given for either model.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We ourselves are working on two other products, which we expect to launch in the next 12 months."
+     },
+     {
+      "doc": "P1",
+      "quote": "Rigid e-truck with fixed battery pack"
+     }
+    ],
+    "watch": "Neither model has been launched yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-09",
+    "what": "13 letters of award to build, own and operate 62 MW (AC) of solar plants under 25-year power purchase agreements",
+    "customer": "Hubli Electricity Supply Company Limited (HESCOM)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Ravindra Energy Limited (REL) has received 13 (Thirteen) Letter of Awards (LOA) from ‘Hubli Electricity Supply Company Limited’ (HESCOM) to establish, develop and operate an aggregate capacity of 62 MW(AC) Solar Power Generators (SPGs) project"
+   },
+   {
+    "date": "2026-03-25",
+    "what": "Supply of 66 electric tractor-trailers plus battery-and-charging service, for port operations at Kandla and JNPT",
+    "customer": "Transvolt Mobility Private Limited (EIM order)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F009",
+    "quote": "for supply of 66 Nos of the EIMFoton 55-ton e-tractor"
+   },
+   {
+    "date": "2026-06-16",
+    "what": "Deployment of about 45 electric heavy tractor-trailers carrying clinker for UltraTech Cement from Rajasthan to Delhi-NCR",
+    "customer": "Paradeep Parivahan Limited, for UltraTech Cement Limited (EIM order)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F027",
+    "quote": "Energy In Motion (EIM) and Paradeep Parivahan Limited (PPL) have commenced the deployment of approximately 45 EIM Ashwa 4x2, 55-tonne electric heavy-duty vehicles for UltraTech Cement Limited"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2025-12-31",
+   "doc": "P2",
+   "quote": "125 units sold (Dec25), and 263 units order book"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-23",
+    "kind": "acquisition",
+    "with": "Energy In Motion Limited (EIM), co-owned with the J M Baxi group",
+    "what": "Scheme of merger under which EIM will be merged into REL, and REL will be renamed Energy In Motion",
+    "opens": "Brings the electric-truck and battery-network business fully into the listed company instead of holding it as a 49.54% associate",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "in which REL currently holds a 49.54% stake, have approved a Scheme of Merger pursuant to which EIM will be merged with and into REL."
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "technology_tie_up",
+    "with": "Contemporary Amperex Technology Co., Limited (CATL)",
+    "what": "0.5 GWh supply of upgraded LFP cells and battery-pack kits for assembly in India",
+    "opens": "Local assembly of the latest CATL heavy-vehicle battery packs",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Under the agreement, CATL will supply 0.5 GWh of its LFP cells consisting of the upgraded CB7T0 cell Model & L324D06 battery pack platform."
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "partnership",
+    "with": "Hindustan Petroleum Corporation Limited (HPCL)",
+    "what": "Agreement for EIM to set up and operate fast-charging and battery-swapping infrastructure at selected HPCL retail outlets",
+    "opens": "Highway sites for the swap network through a nationwide fuel-retail chain of more than 25,000 outlets",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Energy In Motion Limited (EIM) has executed an Agreement with Hindustan Petroleum Corporation Limited (HPCL) to establish & operate fast charging cum battery swapping infrastructure for heavy commercial vehicles at select HPCL retail outlets across India."
+   },
+   {
+    "date": "2026-04-20",
+    "kind": "mou",
+    "with": "Drivn (an EV leasing platform)",
+    "what": "MoU to deploy about 1,000 electric trucks over two years through Drivn's leasing customers",
+    "opens": "Leasing and financing channel for fleet operators",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Under this partnership, the two companies will work together to deploy approximately 1,000 electric trucks over the next two years through Drivn’s customer network."
+   },
+   {
+    "date": "2026-09-01",
+    "kind": "mou",
+    "with": "Oil Field Warehouse & Services Limited and Radiance Green Mobility Pvt Ltd",
+    "what": "MoU for deployment of 500 electric heavy commercial vehicles on the Mumbai-Pune, Mundra-Ahmedabad and Mumbai-Delhi corridors",
+    "opens": "Long-haul freight corridor customers",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "has entered into a strategic MoU with Oil Field Warehouse & Services Limited (OWS Ltd) and Radiance Green Mobility Private Limited for deployment of 500 electric heavy commercial vehicles (e-HCVs) across key high density freight corridors in India."
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "mou",
+    "with": "Sorigin Green Mobility Private Limited",
+    "what": "MoU for deployment of 500 electric heavy commercial vehicles over two years",
+    "opens": "Additional corridor fleet demand",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "has announced the signing of a strategic MoU with Sorigin Green Mobility Private Limited for deployment of 500 electric heavy commercial vehicles (e-HCVs) over a period of two years."
+   },
+   {
+    "date": "2026-05-03",
+    "kind": "partnership",
+    "with": "Nhava Sheva Freeport Container Terminal (NSFT)",
+    "what": "Commercial operation of a 3 MW battery-swapping and charging station inside JNPT port",
+    "opens": "A high-utilisation anchor port site for the network",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "the state-of-the-art automated station can serve upwards of 160 heavy electric vehicles (EV) per day with its installed power capacity of 3 MW"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Diesel prices have risen sharply against the background of the Iran war, widening the cost advantage of electric trucks",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "All-in-all, with the background of Iran war, the rising price of diesel, which has increased significantly"
+   },
+   {
+    "condition": "Electric heavy trucks are now competitive with diesel on total cost per tonne-kilometre, with a stated payback of about two and a half years",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Overall, as I said, in most groups now, electric trucks are price competitive on a total cost per ton per kilometer basis, which is what matters."
+   },
+   {
+    "condition": "Banks and NBFCs now finance electric trucks bought without a battery",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I can tell you we have more than 10 banks now lending to our customers for our vehicle without battery, which itself is a major breakthrough."
+   },
+   {
+    "condition": "Continued dependence on imported battery cells and motor parts, at a time of Chinese technology restrictions in energy storage",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, there are two, three critical things for which India will be dependent on import for some time. For example, the battery cell and some critical parts of the electric motor."
+   },
+   {
+    "condition": "A weak rupee has cut truck contribution margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Our contribution margin right now is about 6%. It was earlier in the 8% range. The weakness of the rupee has had a small effect on it."
+   }
+  ],
+  "summary": "The main new thing at Ravindra Energy is that it is turning itself from a distributed solar developer into an electric heavy-truck and battery-swapping company by merging in its 49.54% associate, Energy In Motion. EIM's sales tripled to ₹130.8 crore in Q2 FY27, and its network sales rose to ₹10.7 crore. Annualised, EIM is already close in size to REL's ₹570 crore of trailing sales. A new 5,000-vehicle-a-year Talegaon plant starts regular production in January 2027 at about 200 trucks a month, which at roughly ₹60 lakh a truck could exceed REL's current sales twice over. The swap network is planned to grow from 8 to 40 stations by March 2027, backed by a CATL battery tie-up and MoUs for about 2,000 trucks. REL has also built an electricity trading book (₹26 crore in Q2, about 14% of revenue) and says it will stop bidding for new government solar tenders and may sell its solar assets to fund the network. For earnings, the new business is loss-making for now: contribution margin is about 6%, swap utilisation is below 30%, and EIM's losses halved REL's H1 profit to ₹20.7 crore. Management targets break-even next financial year. Still unproven are the conversion of MoUs into sales, the merger approvals (expected around September 2027), the ₹3,500-4,000 crore network funding that depends on solar asset sales, and reliance on imported battery cells.",
+  "nothing_new_because": null
+ }
+}

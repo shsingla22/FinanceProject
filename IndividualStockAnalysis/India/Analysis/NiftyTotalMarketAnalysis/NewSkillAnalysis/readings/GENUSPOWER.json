@@ -1,0 +1,619 @@
+{
+ "symbol": "GENUSPOWER",
+ "stamp": "79a9d6140a9ecd21079aa9656bf4bbf8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:53",
+ "usage": {
+  "input": 96761,
+  "output": 10327,
+  "seconds": 82
+ },
+ "cost_usd": 0.593584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5157.0,
+   "sales_prev_ttm_cr": 3632.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1133.0,
+   "sales_growth_latest_quarter": -0.013925152306353383,
+   "opm_pct": 20.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 602
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869778",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641324",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539018",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445635",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106865015",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744915",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498325",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106502617",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526512",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Genus Power Infrastructures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526578",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Nathu Lal Nama as Executive Director of the company w.e.f. February 09, 2026.",
+    "doc_id": "106526593",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and nine-months ended December 31, 2025\".",
+    "doc_id": "106527727",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Acquisition — Acquisition of step-down wholly-owned subsidiaries of the Company",
+    "doc_id": "106528332",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Intimation of Receipt of Consent to Operate (CTO)'.",
+    "doc_id": "106546621",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106551791",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Apportionment of Cost of Acquisition of Equity Shares of Genus Power Infrastructures Limited ( Company ) consequent upon demerger'.",
+    "doc_id": "106586893",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106587100",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Appointment — Appointment of Mr. Mohit Mathur as Other of the company w.e.f. May 01, 2026.",
+    "doc_id": "106606978",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Appointment — Appointment of Mr. Sandeep Jain as Non- Executive Independent Director of the company w.e.f. May 02, 2026.",
+    "doc_id": "106607354",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Outcome of Postal Ballot notice dated February 09, 2026'.",
+    "doc_id": "106614304",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Genus Power Infrastructures Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626457",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Appointment — Appointment of Vinod Raheja as Chief Financial Officer of the company w.e.f. May 18, 2026.",
+    "doc_id": "106626493",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release on the Audited Financial Results for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106628781",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Issuance of letter to the Shareholders in respect of shares liable to transfer to the IEPF Authority.",
+    "doc_id": "106689376",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Outcome of Postal Ballot notice dated May 16, 2026",
+    "doc_id": "106718776",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Genus Power Infrastructures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741922",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter ended June 30, 2026.\".",
+    "doc_id": "106744589",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026.",
+    "doc_id": "106828969",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Board Resolution for Buy-Back'.",
+    "doc_id": "106831724",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106831749",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Letter of offer for Buy-back of Equity Shares '.",
+    "doc_id": "106840042",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106843868",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Genus Power Infrastructures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860922",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and half-year ended September 30, 2026.\".",
+    "doc_id": "106862491",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Appointment — Appointment of Mr. Ganesh Kashyap as Other of the company w.e.f. November 17, 2026.",
+    "doc_id": "106863740",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106864579",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885318",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Genus Power designs and makes electricity meters, mostly smart meters, with annual manufacturing capacity of over 1.8 crore meters. It sells them in two ways. First, it acts as an Advanced Metering Infrastructure Service Provider (AMISP) for state power distribution companies under the government's RDSS smart-metering scheme: it installs meters and runs them for 8–9 years through a platform it owns 26% of with GIC, which owns 74%. Second, it supplies meters directly to utilities, to other AMISPs such as Adani, and to export customers. In the March 2026 order book, about ₹23,000 crore came through the GIC platform (about ₹16,000 crore of installation and the rest operation and maintenance) and about ₹2,000 crore came from regular meter orders. The documents give no segment split of sales. Standalone H1 FY27 revenue was ₹2,497 crore, up 19.4% on the year.",
+  "new": [
+   {
+    "name": "Recurring operation & maintenance (O&M) revenue from installed AMISP meters",
+    "kind": "business_line",
+    "what": "As AMISP projects move from installing meters to running them, Genus earns monthly service revenue on each meter that the power distributor has accepted through site testing. Management says all its projects are now operational. More than 1.45 crore of the 1.7 crore installed meters have cleared site acceptance tests. This gives the company an annuity-like income stream over contracts of 8–9 years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Operational go-live of the first projects during FY26; about ₹150 crore of O&M revenue in FY26 (T2)",
+    "numbers": {
+     "revenue_cr": 150,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exceed ₹300 crore in FY27 (T1); ₹600–700 crore from FY28, with further potential of ₹1,100–1,200 crore over subsequent years (P2)",
+     "market": null
+    },
+    "numbers_note": "In May 2026 (T2), management said O&M would reach about ₹800 crore a year in two to three years. The August 2026 presentation (P2) gave ₹600–700 crore for FY28, rising to ₹1,100–1,200 crore later. The November call (T1) committed only to more than ₹300 crore in FY27 and 'substantial' O&M revenue from FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Against FY28 revenue guidance of ₹7,000 crore, ₹600–700 crore would be about 9–10% of sales. ₹1,100–1,200 crore would be about 16–17% of ₹7,000 crore, or about 21–23% of the last four quarters' ₹5,157 crore.",
+    "earnings_effect": "Management says EBITDA margins on the annuity business will be about the same as on installation. It also says O&M carries no commodity-cost risk, unlike the fixed-price hardware portion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sarthak, we had O&M revenue of about INR150 crores in H1. We expect it to exceed INR300 crores in this financial year itself."
+     },
+     {
+      "doc": "P2",
+      "quote": "O&M revenue remains limited currently but is expected to become meaningful from FY28, potentially reaching Rs. 600–700 crore, with further potential to reach Rs. 1,100–1,200 crore over the subsequent years as the installed base matures."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have always maintained the same thing that our EBITDA margins will be almost similar, whether it is in the installation business we are into or we are doing the annuity business."
+     }
+    ],
+    "watch": "The O&M targets have been stated differently in each successive document, and timely payment depends on how fast power distributors run site acceptance tests and pay."
+   },
+   {
+    "name": "Smart gas meters",
+    "kind": "product",
+    "what": "Genus makes gas meters with communication capability and is aiming at a government push to install 12 crore smart gas meters. The gas regulator PNGRB has set up a dedicated initiative called PACE. Genus says it already has a 14–16% share of gas meters and plans to raise it to 20%. Management expects smart gas meter specifications to be finalised by the end of FY27 and tendering to gain traction in FY28.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Gas meters were launched earlier. The smart gas meter push is described across the FY26–FY27 calls.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 20,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Take market share from 14–16% to 20%; 'next financial year onwards, it will become a good significant business for Genus'",
+     "market": "About ₹35,000–36,000 crore of gas meters to be procured by Indian gas utilities over the next five to six years (12 crore smart gas meters)"
+    },
+    "numbers_note": "The order book of ₹15–20 crore is as of February 2026 (T3); the upper end is shown. Management declined to give a revenue figure for FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A 14–20% share of a ₹35,000–36,000 crore market spread over five to six years implies roughly ₹800–1,400 crore a year, or about 12–20% of the ₹7,000 crore FY28 revenue guidance. This holds only if tendering starts as expected and Genus keeps its share.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect PNGRB to finalize smart gas meter specifications by end of FY27 and tendering for smart meter gas meters to gain meaningful traction in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "Genus currently has a market share of 14 to 16%, which we definitely plan to take it up to 20%."
+     },
+     {
+      "doc": "T3",
+      "quote": "Right now the order book is just INR15-INR20 crores for gas meters and around INR15 crores for water meters, which is very small, but it is picking up."
+     }
+    ],
+    "watch": "The specifications are not yet final and tendering has not begun, so both the timing and the procurement model (prepaid, RDSS-style or simple supply) are unproven."
+   },
+   {
+    "name": "Export markets (Africa, Middle East, Southeast Asia, Asia Pacific including Australia, SAARC)",
+    "kind": "geography",
+    "what": "Genus is rebuilding an export business that shrank after COVID. It has obtained product certifications and approvals in new markets and has an export order book of close to ₹100 crore, which management says it never had before. In May 2026 it said its products for Australia, a market with different specifications, were ready and could produce reasonable numbers within three to six months.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Renewed focus described from FY26; export order book of about ₹100 crore as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 100,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Export business of about ₹500 crore within the next three to four years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹500 crore is about 7% of the ₹7,000 crore FY28 revenue guidance and about 10% of the last four quarters' ₹5,157 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Currently, we have an order book of almost close to INR100 crores in the export business, which was never the case historically."
+     },
+     {
+      "doc": "T1",
+      "quote": "the next three to four years, we are confident that our export business will be to the tune of INR500 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our products are ready, all the approvals and everything is on the cards and we should be in a position to do reasonable numbers from next three to six months."
+     }
+    ],
+    "watch": "The ₹500 crore target has kept being placed two to four years out, and the current order book is only about a fifth of it."
+   },
+   {
+    "name": "Smart water meters",
+    "kind": "product",
+    "what": "Genus has launched water meters and has done small projects with municipal corporations. Management sees water metering, in India and abroad, as potentially as large as electricity metering in the long run. It calls the current position 'a very preliminary beginning'.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Focus over the last three years, as stated in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 15,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Couple of years down the line, you will see we are talking a lot about the water meter business",
+     "market": "Presentation cites US$340 billion+ of global spending by water utilities on digital transformation over 10 years, 41% of it on metering and customer management"
+    },
+    "numbers_note": "The order book of about ₹15 crore is as of February 2026 (T3).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is an order book of about ₹15 crore, roughly 0.3% of annual sales, and there is no revenue target, so the business cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is a very preliminary beginning. We have been focusing on this business from last three years."
+     },
+     {
+      "doc": "T3",
+      "quote": "Right now the order book is just INR15-INR20 crores for gas meters and around INR15 crores for water meters, which is very small, but it is picking up."
+     }
+    ],
+    "watch": "Management has described water as a large opportunity for several years without giving any revenue or order milestone."
+   },
+   {
+    "name": "Own RF mesh communication and software (HES, MDMS, energy-stack data services)",
+    "kind": "technology",
+    "what": "Genus has developed its own interoperable RF mesh communication and its own head-end system (HES) and meter data management system (MDMS). It uses them mainly in its own projects for now. Management plans to sell RF meters and software outside its own projects. It also sees a role for AMISPs in the government's energy-stack data integration and in value-added data services.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Software division started three to four years before the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders or targets for external RF or software sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Right now, our major focus has been, of course, Genus is using its own RF solution primarily for its own projects."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, we are selling more of non-RF meters. But yes, over the period of time, we'll sell RF meters also."
+     }
+    ],
+    "watch": "No outside customer for the RF or software products is named."
+   },
+   {
+    "name": "Kotputli injection-moulding plant",
+    "kind": "capacity",
+    "what": "Genus has started regular production at a new moulding plant in Kotputli, Rajasthan. The plant makes plastic parts for the company's own meters. The first phase was described as 40 machines.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Consent to operate effective 10 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The plant supplies parts for the company's own meters (backward integration), so it adds no external sales of its own.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "The Company has commenced regular production of moulding parts at the said facility."
+     }
+    ],
+    "watch": "No cost saving from the plant is quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 22634,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on 30th September 2026, our total order book, including all SPVs and the GIC Platform, stood at INR22,634 crores, excluding taxes."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "GIC (Singapore)",
+    "what": "Platform for smart metering projects. GIC holds 74% and Genus 26%. Genus had invested about ₹487 crore by March 2026 and expects to invest another ₹600–700 crore by FY28–Q1 FY29.",
+    "opens": "Capacity to bid for and carry 3–5 crore more meters without fresh capital. Genus is GIC's exclusive AMISP partner in India.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Our strategic platform, GIC, backed by long-term non-recourse project financing and AA- rated project SPVs, can support 3 to 5 crores additional meters without the need of fresh capital."
+   },
+   {
+    "date": "2026-01-20",
+    "kind": "acquisition",
+    "with": "Newlectric Innovation Private Limited",
+    "what": "Purchase of the remaining 86.49% stake, making the company a wholly-owned subsidiary (Genus already held 13.51%).",
+    "opens": "not stated in the documents",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "has entered into a Share Purchase Agreement (“SPA”) on January 20, 2026, for the acquisition of 86.49% of the equity shares of Newlectric Innovation Private Limited (“NIPL”)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher raw material costs from West Asia supply disruptions and currency moves on imported components. Contracts are fixed-price with no pass-through, so these costs led management to cut FY27 margin guidance to 18% from about 20%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On year-on-year basis, margin moderated, mainly because of elevated raw material costs amid supply disruptions related to the West Asia situation and currency movements on imported components"
+   },
+   {
+    "condition": "About 15 crore smart meters are still to be tendered nationally. Large tenders are live or expected from Tamil Nadu (2 crore meters, submissions due February), West Bengal and Haryana. Genus has won no major order in about 18 months.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Against an estimated requirement of 31 to 32 crores smart meters in the country, approximately 15 crores meters are still to be tendered."
+   },
+   {
+    "condition": "Smart meter installations in Uttar Pradesh have slowed ahead of elections. Management expects a normal pace only from April.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "After the elections only. We expect the installations to become normal from April onwards."
+   },
+   {
+    "condition": "Government push on piped natural gas, including the PNGRB's PACE initiative and a goal of 12 crore smart gas meters.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So a dedicated initiative has been set up by PNGRB, which is called PACE, PNG Acceleration for Clean Energy."
+   },
+   {
+    "condition": "Consolidation among AMISPs: Adani has taken over IntelliSmart. Adani is one of Genus's largest meter customers, though Genus also bid for IntelliSmart.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Adani is one of our major customers for meters. We are one of the largest suppliers to Adani for smart meters."
+   }
+  ],
+  "summary": "Genus is mainly a smart electricity meter maker and RDSS service provider. Its order book has fallen to ₹22,634 crore from ₹30,110 crore with no major new wins, so what is new lies in what comes after installation. The most advanced new item is recurring O&M revenue from installed meters: about ₹150 crore in H1 FY27, more than ₹300 crore targeted for FY27, and ₹600–700 crore guided for FY28 rising to ₹1,100–1,200 crore later. That would be about 10–20% of sales, at margins management says match the core business. The new businesses are smart gas meters (order book about ₹15–20 crore, a ₹35,000–36,000 crore market over five to six years, a 14–16% share), exports (order book about ₹100 crore, target ₹500 crore in three to four years, about 7% of FY28 guided sales) and water meters (about ₹15 crore of orders). External sales of its own RF mesh and software are also at an early stage. None of these is yet visible in the reported numbers. Gas depends on specifications not yet finalised, and the export and water targets have repeatedly been set two or more years out. Against this, management has guided revenue of ₹6,000–6,500 crore for FY27 and about ₹7,000 crore for FY28. It says operating cash flow turned positive in H1 FY27, earlier than the FY28 timeline it gave in May. Margins are under pressure from raw material costs on fixed-price contracts.",
+  "nothing_new_because": null
+ }
+}

@@ -167,14 +167,14 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 12 Feb 2026 | CMD: effective | Deepak Gupta takes over from Sandeep Kumar Gupta (internal); Chairman and Managing Director. retirement | 80 |
 | 22 Jun 2026 | CFO: effective | Satish Kumar Sinha takes over from R K Jain (internal); Director (Finance) & Chief Financial Officer. retirement | 25 |
 
-From the filings: “Shri Deepak Gupta (DIN 09503339 ) has assumed the charge as Chairman and Managing Director of the Company w.e .f. 01.03.2026.”
+From the filings: “This is to inform that MoPNG vide letter No. CA-31022/1/2024-PNG (49119) dated 12.02.2026 appointed Shri Deepak Gupta, Director (Projects), GAIL to the post of the Chairman and Managing Director of GAIL w.e.f. the date of assumption of charge of the post on or after 01.03.2026, till the date of his superannuation i.e. 28.02.2029, or until further orders, whichever is earlier.”
 
 ## A newer company
 

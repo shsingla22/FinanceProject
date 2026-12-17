@@ -1,0 +1,431 @@
+{
+ "symbol": "PFIZER",
+ "stamp": "7f6d6e1af0cb10e1a4f9acbdb17b7958",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:25",
+ "usage": {
+  "input": 87279,
+  "output": 6696,
+  "seconds": 51
+ },
+ "cost_usd": 0.48303599999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2654.0,
+   "sales_prev_ttm_cr": 2375.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 727.0,
+   "sales_growth_latest_quarter": 0.13239875389408096,
+   "opm_pct": 36.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 390
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Pfizer Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439372",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106472206",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Exclusive Supply and Marketing Agreement for Pfizer Limited s brands Corex Dx,Corex LS, Dolonex, and Neksium with Cipla Limited.\".",
+    "doc_id": "106472208",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106474995",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476863",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106480056",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106501689",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Pfizer Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526929",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576299",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Delay/default in the payment of fines/penalties/dues etc. to authority — Delay/default in the payment of fines/penalties/dues etc. to authority",
+    "doc_id": "106599357",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 12, 2026.",
+    "doc_id": "106619269",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Pfizer Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619319",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — Appointment of Cost Auditor",
+    "doc_id": "106619388",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Letter to shareholders providing the weblink to access the Annual Report for Financial Year 2025 26.'.",
+    "doc_id": "106689257",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "News Verification — The Exchange has sought clarification from Pfizer Limited with respect to recent news item captioned Pfizer suspends Premarin vaginal cream in India, raising concerns over menopause care.. The response from the Company is awaited.",
+    "doc_id": "106701228",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "News Verification — The Exchange has sought clarification from Pfizer Limited with respect to recent news item captioned Pfizer suspends Premarin vaginal cream in India, raising concerns over menopause care.. The response from the Company is attached.",
+    "doc_id": "106701872",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106711965",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Pfizer Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713470",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of the Board Meeting held today i.e., September 7, 2026.",
+    "doc_id": "106772366",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106784540",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106784573",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106784576",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) initiated or orders passed — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform that the Company has, on September 28, 2026, received an Order dated September 25, 2026, issued by the Deputy / Additional Commissioner of Income tax Transfer Pricing, levying a penalty of Rs. 1,26,34,050/- based on the Transfer Pricing audit conducted for the Assessment Year",
+    "doc_id": "106799840",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Pfizer Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841640",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Intimation of Change in the Corporate Office Address of the Registrar and ShareTransfer Agent of the Company.'.",
+    "doc_id": "106875756",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pfizer Ltd. makes and sells branded medicines and vaccines in India from a single Pharmaceuticals segment, with a manufacturing plant in Goa. It sells to doctors, hospitals and pharmacies through four business units: Vaccines (Prevenar 13 and 20), Internal Medicine (Eliquis, Folvite, Ovral L, Gelusil, Becosules, Dolonex and others), Hospitals (anti-infectives such as Zavicefta and Emblaveo), and Inflammation & Immunology (Enbrel, Betrecep). The documents give no sales split by unit. In FY2026 revenue from operations was ₹2,520 crore and net sales ₹2,377 crore. Sales for the four quarters to September 2026 were ₹2,654 crore, and latest-quarter sales grew 13.2%.",
+  "new": [
+   {
+    "name": "Prevenar 20 adult pneumococcal vaccine",
+    "kind": "product",
+    "what": "Prevenar 20 is a 20-valent pneumococcal conjugate vaccine for adults, launched in August 2025. The company calls it a strategic expansion into adult immunisation, a segment it describes as largely underpenetrated in India; its existing Prevenar 13 leads the paediatric private market. Within months of launch it reached a 12.1% value share of the pneumococcal vaccines market and protected about 2,00,000 adults.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The Vaccines Business Unit remains focused on sustaining leadership in paediatric immunisation and scaling adult vaccination.",
+     "market": "Pneumococcal vaccines market (no rupee size stated); 12.1% value share per IQVIA MAT March 2026"
+    },
+    "numbers_note": "No revenue figure for Prevenar 20 is disclosed; only market share and the number of adults vaccinated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give market share (12.1%) and vaccinations (about 2,00,000 adults) but no rupee revenue or market size, so its share of the company's ₹2,654 crore trailing sales cannot be sized.",
+    "earnings_effect": "Not stated for the product. Management names it among the brands driving FY2026 growth, a year in which pre-exceptional PBT rose 21.5% and EBITDA margin was 35.9%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In August 2025, your Company launched Prevenar 20 a next-generation pneumococcal conjugate vaccine, representing a strategic expansion into adult immunisation."
+     },
+     {
+      "doc": "R1",
+      "quote": "Since its launch in August 2025, the vaccine achieved a 12.1% value market share and continues to contribute to steady momentum in your Company’s adult immunisation efforts."
+     }
+    ],
+    "watch": "Adult vaccine uptake in India has historically been low, and the documents give no revenue to show how much it adds."
+   },
+   {
+    "name": "Emblaveo ICU anti-infective",
+    "kind": "product",
+    "what": "Emblaveo (aztreonam-avibactam) is a hospital antibiotic for multidrug-resistant Gram-negative infections in intensive care. It was launched in October 2025 at a national infectious-disease conference. It extends the Hospitals business, which already leads in ceftazidime-avibactam through Zavicefta (42% share). Management names it among the brands delivering strong momentum.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The HBU will continue to focus on scaling recently launched innovations",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, market size or target is given for Emblaveo, so it cannot be set against the ₹2,654 crore sales base.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Emblaveo, an ICU-based therapy for multidrug-resistant Gram-negative infections, was launched in October 2025"
+     },
+     {
+      "doc": "R1",
+      "quote": "Our growth was supported by the resilient strength of our portfolio, with core brands such as Prevenar and Eliquis, and Zavicefta along with our newly launched ICU-based therapy, Emblaveo, delivering strong momentum during the year."
+     }
+    ],
+    "watch": "It is a niche, stewardship-controlled ICU antibiotic, so volumes may stay small relative to company sales."
+   },
+   {
+    "name": "Nurtec ODT for migraine",
+    "kind": "product",
+    "what": "Nurtec ODT (rimegepant) is a CGRP-receptor antagonist in orally disintegrating tablet form. It is launched for acute migraine in adults who respond poorly to triptans. It is a new treatment class for the company, sold mainly through neurologists and psychiatrists. The company reports engagement with about 3,400 doctors and onboarding of over 500 new patients a month in the early phase.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2026 (exact month not stated)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Looking ahead, the focus remains on disciplined scale-up—strengthening prescription fulfilment, patient persistence, institutional access and continuous education",
+     "market": "Migraine affects an estimated 213 million people in India annually (patient count, not rupee value)"
+    },
+    "numbers_note": "Only patient counts are given; there is no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only metrics are over 500 new patients per month and about 3,400 doctors engaged. Without price or revenue data its contribution to ₹2,654 crore sales cannot be sized.",
+    "earnings_effect": "Not stated. The documents describe continuing investment in specialist education and field execution.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A key milestone during the year was the launch of Nurtec ODT (Rimegepant) in India, a first-of-its-kind orally disintegrating migraine treatment that offers a new avenue of relief in a therapeutic area with significant unmet need."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the early growth phase, onboarding scaled to over 500 new patients per month, with a sustained upward trend."
+     }
+    ],
+    "watch": "It is approved only for patients who failed triptans, a narrow group, so scale-up and patient persistence are unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-19",
+    "kind": "partnership",
+    "with": "Cipla Limited",
+    "what": "Exclusive supply and marketing agreement under which Cipla markets and distributes four Pfizer brands (Corex Dx, Corex LS, Dolonex, Neksium) for an initial five years.",
+    "opens": "Wider reach for existing brands through Cipla's distribution network, especially in Tier 2 cities and beyond. The company took a ₹41.73 crore charge for separation of field-force and other staff.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "for marketing and distribution of four brands of the Company, viz., Corex Dx, Corex LS, Dolonex, and Neksium for an initial period of 5 years."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "GoApptiv",
+    "what": "Ongoing distribution collaboration using GoApptiv's technology-enabled channel to sell consumer-facing Internal Medicine brands such as Becosules.",
+    "opens": "Deeper market penetration for consumer-centric brands.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, your Company strengthened engagement with channel partners through its ongoing collaboration with GoApptiv, leveraging its distribution capabilities and technology-enabled solutions to enhance availability and expand reach."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Mylan Pharmaceuticals Private Limited",
+    "what": "Partnership around the CNS brands Ativan and Pacitane.",
+    "opens": "Better access to therapies in central nervous system segments.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The strategic partnership with Mylan Pharmaceuticals Private Limited strengthened access to therapies in the central nervous system space."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Price increases were the main growth driver of the Indian pharmaceutical market in FY2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Price increases (4.4%) remained the key growth driver, followed by contributions from new introductions (2.8%) and volume (2.7%)."
+   },
+   {
+    "condition": "The chronic segment is growing faster than the acute segment, which favours brands such as Eliquis.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Chronic segment grew 13.6% over MAT March 2025, compared to 7.5% growth in the Acute segment for the same period."
+   },
+   {
+    "condition": "Rising adult vaccination and life-course immunisation support demand for the vaccines portfolio.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The demand growth would be further supported by increased adoption of innovative therapies, rise in adult vaccination, an increasing focus on life course immunisation and improving access to healthcare services beyond metropolitan markets."
+   },
+   {
+    "condition": "Trade generics are taking share from branded generics and are spreading into chronic therapies.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "IQVIA India estimates that trade generics accounted for around 12% of the market by value in 2025."
+   },
+   {
+    "condition": "Stricter quality and regulatory standards raise compliance costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "These developments may increase compliance costs and operational complexity in the near term for pharmaceutical companies."
+   }
+  ],
+  "summary": "What is new at Pfizer Ltd. is three product launches from its parent's pipeline in FY2026. Prevenar 20 (adult pneumococcal vaccine, August 2025) moves the company into adult immunisation and already holds a 12.1% value share of the pneumococcal vaccines market. Emblaveo (ICU antibiotic, October 2025) and Nurtec ODT (migraine) extend its hospital and neuroscience franchises. The company also moved four older brands to Cipla under a five-year exclusive marketing deal and took a ₹41.73 crore staff-separation charge. The documents give no revenue for any launch, so their size against the ₹2,654 crore trailing sales cannot be measured. Growth to date comes largely from existing brands such as Eliquis (+30%), with company sales up about 12% and a 36% operating margin. For a company of this size, the launches would need to scale meaningfully to change the earnings picture, and adult vaccine uptake and Nurtec's narrow approved use are the main things still unproven.",
+  "nothing_new_because": null
+ }
+}

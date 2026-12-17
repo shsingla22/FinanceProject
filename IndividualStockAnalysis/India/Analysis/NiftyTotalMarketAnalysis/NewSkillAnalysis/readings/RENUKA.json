@@ -1,0 +1,377 @@
+{
+ "symbol": "RENUKA",
+ "stamp": "a2e8ab38fc8b6025474ad2cd2efc2cd4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:04",
+ "usage": {
+  "input": 89544,
+  "output": 7590,
+  "seconds": 62
+ },
+ "cost_usd": 0.509976,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8846.0,
+   "sales_prev_ttm_cr": 9793.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1905.0,
+   "sales_growth_latest_quarter": -0.23463238248292484,
+   "opm_pct": 1.6,
+   "industry": "Sugar",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 838
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Acquisition — an update on acquisition of/investment in shares of its wholly owned subsidiary by way of conversion of loan into equity on Rights basis.",
+    "doc_id": "106437399",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Shree Renuka Sugars Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) for the quarter and nine months ended 31st December 2025",
+    "doc_id": "106522022",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on Thursday, 5th February 2026",
+    "doc_id": "106522029",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106549400",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — The Company hereby intimates about the changes in the Board of Directors of the Company.",
+    "doc_id": "106559432",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106559436",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Action(s) initiated or orders passed — The Company hereby intimates regarding receipt of penalty order dated 18th March 2026 from the Office of the Assistant Commissioner of State Tax Unit-103, Gandhidham",
+    "doc_id": "106564092",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106601378",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Shree Renuka Sugars Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615300",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up - Execution of definitive agreements for marketing and distribution of sugar under the Madhur Brand",
+    "doc_id": "106645690",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Resignation — Resignation of Mr. Jean-Luc Bohbot as Non-Executive Director of the Company with effect from 2nd July 2026.",
+    "doc_id": "106684495",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106685380",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Shree Renuka Sugars Limited has submitted to the Exchange, the unaudited financial results (Standalone and Consolidated) for the period ended June 30, 2026.",
+    "doc_id": "106726813",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106726855",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Cessation — Cessation of Mr. Vijendra Singh as Executive Director and Dy. CEO of the company w.e.f. August 31, 2026.",
+    "doc_id": "106726860",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — date of its 30th Annual General Meeting",
+    "doc_id": "106726887",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr. Vipin Kumar Rathi as the Additional Whole-Time Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106726901",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr. Ravi Gupta as Executive Director of the company w.e.f. October 28, 2026.",
+    "doc_id": "106726934",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr. Kwek Ju Yang Mark as Non- Executive Director of the company w.e.f. September 22, 2026.",
+    "doc_id": "106726935",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Action(s) taken or orders passed — the compounding order recieved by the Company under Section 441 of the Companies Act, 2013",
+    "doc_id": "106796177",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Shree Renuka Sugars Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) for the quarter and half year ended 30th September 2026.",
+    "doc_id": "106836657",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106888097",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shree Renuka Sugars is a Wilmar-controlled integrated sugar and agri-energy company. It refines imported raw sugar at two port refineries (Kandla and Haldia), mills cane at six mills in Karnataka and Maharashtra plus subsidiary mills, makes ethanol and alcohol for oil marketing companies and potable or industrial buyers, generates power from bagasse, and sells the Madhur packaged-sugar brand. In FY2025-26 revenue from operations was ₹8,522 crore. Refining contributed ₹6,102 crore (about 72%), milling ₹1,165 crore (about 14%), ethanol ₹923 crore (about 11%) and co-generation ₹332 crore (about 4%). Export revenue was ₹6,228 crore. The company lost ₹699 crore in the year and its net worth is negative at ₹(1,246) crore. Sales over the last four quarters fell to ₹8,846 crore from ₹9,793 crore, and the latest quarter's sales were down 23.5% at a 2% operating margin.",
+  "new": [
+   {
+    "name": "Madhur brand handed to AWL Agri Business for marketing and distribution",
+    "kind": "partnership",
+    "what": "On 28 May 2026 the company signed a Supply Agreement, a Brand License Agreement and an Employee Transfer Agreement with AWL Agri Business, a Wilmar group company. Renuka will keep making and packing Madhur sugar and will sell it to AWL. AWL will run pan-India marketing, distribution and logistics through about 113 depots and access to over 0.95 million retail outlets. The arrangement runs for five years from 1 July 2026, and Renuka keeps the trademark under what it calls a royalty-led, asset-light model. Madhur already holds a 37% share of India's branded packaged-sugar segment and sold 146,713 MT in FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Definitive agreements signed 28 May 2026; effective from 1 July 2026 for 5 years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India's branded packaged sugar segment, in which Madhur has a 37% market share"
+    },
+    "numbers_note": "The documents give Madhur's volume (146,713 MT sold in FY26) but no Madhur revenue, royalty rate or contract value.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, royalty rate or volume target for the AWL arrangement is disclosed. Its effect on total sales of about ₹8,846 crore cannot be sized from the documents.",
+    "earnings_effect": "Described as a 'royalty-led asset-light model'. The documents quantify no margin or profit effect.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Under the aforesaid arrangement, the Company will continue to manufacture and package Madhur sugar, while AWL will handle its marketing, distribution, logistics and supply chain management through its distribution network, in terms of the definitive agreements."
+     },
+     {
+      "doc": "R1",
+      "quote": "This royalty-led asset-light model will also help the Company to participate in the brand’s long-term growth while retaining the ownership of Madhur brand."
+     },
+     {
+      "doc": "F010",
+      "quote": "The proposed arrangement is a material related party transaction for the Company and hence is subject to shareholders’ approval under Regulation 23 of SEBI Listing Regulations."
+     }
+    ],
+    "watch": "This is a material related-party deal with a Wilmar sister company, and the pricing and royalty terms are not disclosed, so it is unproven whether it raises Renuka's own earnings or mainly shifts brand economics to AWL."
+   },
+   {
+    "name": "Larger ethanol business (capacity raised to 1,250 KLPD, cane-juice led)",
+    "kind": "capacity",
+    "what": "The company expanded distillery capacity to 1,250 KLPD across three distilleries, which can run on cane juice, syrup, B-heavy and C-heavy molasses. Ethanol is not a new business. It is, however, the one segment growing while sugar refining and milling shrank. In FY26 production rose 6.31% to 169,192 KL, ethanol EBITDA rose 8%, and B-heavy ethanol sales grew 65%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The annual report's timeline lists the expansion from 720 KLPD to 1,250 KLPD among recent milestones; the exact year is not clearly stated.",
+    "numbers": {
+     "revenue_cr": 923.3,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 10.8,
+     "growth_pct": 6.31,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "keeping it ready for higher blends & flex fuel adoption",
+     "market": "OMC contracted quantity of approximately 862 crore litres for ESY 2025-26, of which sugar-based supply was about 210 crore litres (34%)"
+    },
+    "numbers_note": "₹9,233 Mn converted to ₹923.3 crore. The 10.8% share is set against FY26 revenue of ₹85,220 Mn. The 6.31% growth figure refers to production, not revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Ethanol revenue of ₹923 crore is already about 10.8% of FY26 revenue and about 10.4% of trailing sales of ₹8,846 crore. No new capacity is announced, so the band rests on the existing base rather than stated growth plans.",
+    "earnings_effect": "Ethanol EBITDA grew 8% in a year when group EBITDA roughly halved, which makes it the most resilient profit stream. However, ethanol procurement prices were unchanged during the year.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In line with India’s accelerated ethanol blending programme, the Company has significantly expanded its ethanol production capacity to 1,250 KLPD, supported by continuous investments in distillery expansion and process optimisation."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our ethanol business, however, stood out as a bright spot, with production growing by 6% and EBITDA growing by 8%, led by cane juice ethanol."
+     }
+    ],
+    "watch": "Three risks are unresolved: grain-based ethanol now supplies most of India's ethanol, procurement prices were flat, and the E20 target is essentially met, so further growth depends on flex-fuel and higher-blend demand that is still nascent."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Coca-Cola global sugar tender for 175,000 MT covering 2026 and 2027, shipped in containers at a cash premium of US$24/MT",
+    "customer": "Coca-Cola",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Coca-Cola global sugar contract for 175,000 MT during 2026 and 2027, secured through containerised shipments at a cash premium of USD 24/MT, together with established export markets including Bangladesh, Sri Lanka, Africa and Somalia, provides a stable forward order book with lower exposure to domestic competitive pressures."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-28",
+    "kind": "licence",
+    "with": "AWL Agri Business Ltd. (Wilmar group company)",
+    "what": "Supply, brand licence and employee transfer agreements under which AWL markets and distributes Madhur sugar made by Renuka, for 5 years from 1 July 2026",
+    "opens": "Pan-India reach for Madhur through AWL's network of about 113 depots and 0.95 million retail outlets, plus e-commerce, modern retail, QSR and HORECA channels",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Shree Renuka Sugars Limited (“the Company”) entered into definitive agreements with AWL Agri Business Ltd. (“AWL”) on 28th May 2026 for the supply, marketing and distribution of refined sugar sold under the “Madhur” brand"
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "acquisition",
+    "with": "KBK Chem-Engineering Private Limited (wholly owned subsidiary)",
+    "what": "Conversion of a ₹57.37 crore loan into 2,49,122 rights equity shares of its EPC subsidiary",
+    "opens": "Nothing new. It recapitalises an existing distillery EPC subsidiary.",
+    "value_cr": 57.37,
+    "doc": "F001",
+    "quote": "We hereby inform you that the acquisition of shares of KBK has been completed."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global white-sugar premiums fell through the year, squeezing margins at the company's largest segment, export refining",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "White sugar premiums declined from USD 121/MT in the first quarter to USD 93/MT by the final quarter, reducing refinery margins and placing pressure on export-oriented refiners."
+   },
+   {
+    "condition": "Lower domestic sugar sale quota, higher input costs and weak power prices hit the milling business",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "a sharp dip in domestic sugar sales due to lower quota allocation, higher input costs and weak power realisations heavily affected our integrated milling business."
+   },
+   {
+    "condition": "Indian sugar stocks are at one of their lowest levels in years, supporting domestic prices (ex-mill around ₹43/kg in July 2026)",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The industry entered Sugar Season 2026-27 with one of the lowest opening stock positions in recent years, reflecting two consecutive years of relatively tight supply and continued diversion of sugar towards ethanol."
+   },
+   {
+    "condition": "Ethanol procurement prices were flat while grain-based ethanol grew to dominate national supply",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Ethanol procurement prices remained unchanged during the year."
+   },
+   {
+    "condition": "Rollout of flex-fuel vehicles and E85 fuel could lift ethanol demand beyond E20",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The launch of India's first flex-fuel passenger vehicles and two-wheelers, together with the rollout of E85 fuel at select retail outlets, represents an important milestone in expanding ethanol consumption beyond conventional E20 blending."
+   }
+  ],
+  "summary": "Little is genuinely new at Shree Renuka Sugars. The main new step is the May 2026 deal handing marketing and distribution of its Madhur brand to Wilmar sister company AWL for five years from July 2026. The company keeps the trademark and describes the deal as a royalty-led, asset-light model, but discloses no revenue, royalty rate or value, so its effect on sales of about ₹8,846 crore cannot be sized. The ethanol business, built up to 1,250 KLPD, is the only growing segment: ₹923 crore of FY26 revenue (about 11%), with EBITDA up 8%. Its outlook depends on flex-fuel and higher-blend demand while procurement prices are flat and grain ethanol dominates. A 175,000 MT Coca-Cola contract for 2026-27 at a US$24/MT premium supports refinery volumes, but it comes from an existing customer and no rupee value is given. The plan to make bio-fertiliser from press mud is only being explored, with no step disclosed, so it is not counted as new. Against these items, the core refining business faces sharply lower white-sugar premiums, and the company is loss-making with negative net worth, so none of the new items is yet large enough to change the earnings picture. No call transcript or presentation was provided, and the contents of the latest filings (F021 quarterly results, F022 order) are not shown.",
+  "nothing_new_because": null
+ }
+}

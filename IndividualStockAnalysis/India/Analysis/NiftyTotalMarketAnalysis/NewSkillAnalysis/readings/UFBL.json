@@ -1,0 +1,465 @@
+{
+ "symbol": "UFBL",
+ "stamp": "19dff00672c0b6491f09566fda6127ed",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:30",
+ "usage": {
+  "input": 124595,
+  "output": 9956,
+  "seconds": 83
+ },
+ "cost_usd": 0.6975,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1592.22,
+   "sales_prev_ttm_cr": 1223.4,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 429.35,
+   "sales_growth_latest_quarter": 0.40881349258432875,
+   "opm_pct": 13.97,
+   "industry": "Restaurants",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 1059
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853620",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737787",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643663",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521246",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447930",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839366",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723628",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — United Foodbrands Limited has submitted the financial results for the quarter and 6 months' ended September 30, 2025 to the Exchange, .",
+    "doc_id": "106436851",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106460064",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Acquisition — Acquisition of Shares of Limited Liability Companies in the Kingdom of Thailand",
+    "doc_id": "106470326",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Increase in percentage of Shareholding of Promoter & Promoter Group members consequent to acquisition of shares by Promoter Group members'.",
+    "doc_id": "106481460",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — United Foodbrands Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512919",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 30, 2026.",
+    "doc_id": "106512924",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Clarification Regarding Recent Media Reports Relating To Levy OfService Charge At Barbeque Nation Restaurants'.",
+    "doc_id": "106534263",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Acquisition — incorporation of a Step Down Subsidiary in the State of Qatar",
+    "doc_id": "106544373",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Agreements — Execution of Loan Agreement with Red Apple Kitchen Consultancy Private Limited, a Subsidiary of the Company",
+    "doc_id": "106554010",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — United Foodbrands Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629228",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Corporate Presentation - May 2026",
+    "doc_id": "106646008",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Disclosure under regulation 30 of the SEBI LODR Regulations.",
+    "doc_id": "106651171",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Update on the Scheme of Amalgamation between Blue Planet Foods Private Limited and Red Apple Kitchen Consultancy Private Limited, subsidiaries of the Company",
+    "doc_id": "106652456",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of rectification order from the Deputy Commissioner of Income Tax, Bengaluru",
+    "doc_id": "106664800",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — United Foodbrands Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723581",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Corporate Presentation - August 2026'.",
+    "doc_id": "106738779",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — ' Intimation regarding dispatch of letters to the shareholders of United Foodbrands Limited whose email addresses are not registered for circulating Annual report for the financial year 2025-26'.",
+    "doc_id": "106752756",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Acquisition — incorporation of a step-down subsidiary in United Kingdom",
+    "doc_id": "106817442",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — United Foodbrands Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839341",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Corporate Presentation-November 2026'.",
+    "doc_id": "106862812",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "United Foodbrands (formerly Barbeque-Nation Hospitality) runs dine-in restaurants and delivery kitchens. It had 274 restaurants at September 2026, made up of 216 Barbeque Nation India, 16 Barbeque Nation International (Middle East and Southeast Asia) and 42 Premium casual-dining restaurants under the Toscano and Salt brands. In Q2 FY27 consolidated revenue was ₹429 crore. By segment, Barbeque Nation India had ₹328.4 crore, International ₹43.9 crore and Premium CDR ₹60.8 crore; the segment figures are reported before any eliminations. By channel, dine-in was about 84% of sales and delivery about 16%. Management says about 90% of dine-in volumes come through its own app, website, call centre and walk-ins.",
+  "new": [
+   {
+    "name": "Big Buffet value format for Tier 2/Tier 3 markets",
+    "kind": "product",
+    "what": "Big Buffet is a lower-priced Barbeque Nation buffet at about ₹450 average price. It was built to fill weak weekday and lunch sessions and to make smaller towns viable. It now runs in about 25% of restaurants, either as the only format or alongside the regular buffet. Management says it brings in a new group of customers and has raised its view of India's addressable restaurant count from 400–450 to about 600.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Campaigned from Q2 FY26 (T5); in August 2026 management said it had 'enough data for almost 6 quarters' (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We would expand this in most of the Tier 2, Tier 3 markets in India.",
+     "market": "600 restaurants across 700 districts in the country is a doable thing as we expand"
+    },
+    "numbers_note": "Revenue from Big Buffet is not disclosed separately. The ~25% figure is a share of restaurants, not of sales. The average price of about ₹450 compares with about ₹800 for the regular buffet (T5).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the share of restaurants running the format (almost 25%) and the ~₹450 price point. Big Buffet revenue is not split out, so its share of ₹1,592 crore of trailing sales cannot be sized.",
+    "earnings_effect": "It lowers realisation per guest. Management says average realisation in Q2 FY27 was about 7–8% lower year on year, partly because of the mix shift toward Big Buffet. It describes the unit economics as 'very, very encouraging' and relies on higher volumes and operating leverage to offset the lower price.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we launched the concept of Big Buffet, which was at an extremely high value of around INR450 average pricing."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are operating it in almost 25% of restaurants. Some are exclusive and some are mixed formats of Big Buffet versus regular, which is, again, giving us one more lever to drive our SSSG."
+     },
+     {
+      "doc": "T1",
+      "quote": "We were earlier looking at around 400 - 450 restaurants, but now I believe 600 restaurants across 700 districts in the country is a doable thing as we expand."
+     }
+    ],
+    "watch": "The lower price per guest permanently dilutes gross margin, and the 600-restaurant addressable market is management's belief, not something yet demonstrated."
+   },
+   {
+    "name": "New international markets: Saudi Arabia, Thailand, Qatar and UK",
+    "kind": "geography",
+    "what": "Barbeque Nation International is opening countries it was not in before. It opened its first restaurant in Riyadh in Q2 FY26 and acquired two Thai companies as step-down subsidiaries in December 2025. It launched in Bangkok (Hyatt Regency) in Q2 FY27, incorporated a Qatar subsidiary in February 2026 and incorporated a UK subsidiary in October 2026. The international segment as a whole grew revenue 59% in Q2 FY27 and is now about a tenth of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Riyadh opened in Q2 FY26 (T5); Thai companies acquired December 16, 2025 (F003); Qatar entity incorporated February 24, 2026 (F008); Thailand restaurant launched Q2 FY27 (T1); UK entity incorporated October 13, 2026 (F018)",
+    "numbers": {
+     "revenue_cr": 43.9,
+     "revenue_period": "Q2 FY27 (quarter to September 2026), whole International segment",
+     "share_of_sales_pct": 10.2,
+     "growth_pct": 59.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "International will focus on scaling Southeast Asia and follow a cautious approach in Middle East.",
+     "market": null
+    },
+    "numbers_note": "All revenue and growth figures are for the whole International segment (16 restaurants), not just the new countries, which are not disclosed separately. Revenue of ₹439 million is ₹43.9 crore; share = 439/4,293. H1 FY27 segment revenue was ₹82.4 crore. Capex of ₹30 crore is the FY27 plan for 5 international restaurants at about ₹6 crore each (T3). In January 2026 management aimed for 23–25 international restaurants by end-FY27 (T4).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already 10.2% of Q2 FY27 sales (₹43.9 crore of ₹429.3 crore) and grew 59%. Its annualised revenue per outlet is about ₹12.6 crore, against a stated aim of 23–25 restaurants from 16. The new countries' own contribution cannot be sized from the documents.",
+    "earnings_effect": "International has historically been the highest-margin segment, with restaurant operating margin of 23–24% in FY26. Q2 FY27 margin fell to 16.6% because of Middle East input-cost inflation and high setup costs in Thailand.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We successfully opened our first restaurant in Riyadh, Saudi Arabia during the quarter, which was very well received by our guests."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, we launched in Thailand this quarter and the setup cost in the initial months were very high."
+     },
+     {
+      "doc": "F018",
+      "quote": "has incorporated a private company limited by shares under the name “UFBL UK Limited” in England and Wales."
+     }
+    ],
+    "watch": "Middle East geopolitics and inflation are already compressing segment margins, and the UK and Qatar entities have no stated restaurants or revenue yet."
+   },
+   {
+    "name": "Own digital ordering, reservation and loyalty platform",
+    "kind": "technology",
+    "what": "The company has built its own app, website, AI-assisted reservation centre and loyalty programme. These now route most dine-in demand without third-party aggregators. Over 65% of Barbeque India dine-in transactions come through its own digital channels, against about 31% in Q1 FY26. Loyalty adoption has roughly tripled in a year. Management credits the platform, together with value offers, for dine-in volume growth of over 55%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Deal module on own app and website rolled out in Q2 FY26 (T5); own digital channels rose from 30.8% of dine-in transactions in Q1 FY26 to 65.3% in Q2 FY27 (P1, P2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The platform does not earn revenue of its own; it is an enabler of dine-in sales. Monthly active users are about 2.3 million, up 132.5% year on year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a channel for existing dine-in sales rather than a separate revenue line, so no share of the ₹1,592 crore can be attributed to it from the documents.",
+    "earnings_effect": "Marketing spend rose to about 3% of revenue. Loyalty redemption provisions of about 0.3% of sales were charged to corporate overhead in Q2 FY27. Management argues that owning the customer relationship avoids aggregator costs.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Strong digital engagement with ~2.3 Mn monthly active users across owned platforms (Y-o-Y growth of 132.5%)"
+     },
+     {
+      "doc": "P1",
+      "quote": "~3X YoY increase in adoption of loyalty program, driving increased share of repeat business"
+     },
+     {
+      "doc": "T1",
+      "quote": "Within our dine-in business, more than 80% of our customers are now pre-reserving their visits compared to around 70% a year ago."
+     }
+    ],
+    "watch": "Loyalty liabilities and marketing spend are growing, and the volume gains have not yet produced the gross-margin recovery management guided to."
+   },
+   {
+    "name": "Delivery brands (Barbeque in a Box, UBQ, Dum Safar)",
+    "kind": "product",
+    "what": "The company runs delivery through three virtual brands sold mainly through aggregators: Barbeque in a Box for kebabs and tikkas, UBQ for daily meals, and Dum Safar for biryani. Delivery is not new, having run for 7–8 years. It is growing as fast as the rest of the business, with value items such as a 'Bachelor Biryani' from ₹129, and management calls it an untapped lever.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Operating for 'almost 7, 8 years' (T2)",
+    "numbers": {
+     "revenue_cr": 68.1,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 15.9,
+     "growth_pct": 47.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I still believe that delivery has still not reached its potential as of now.",
+     "market": null
+    },
+    "numbers_note": "Revenue of ₹681 million is ₹68.1 crore. H1 FY27 delivery revenue was ₹139.8 crore (16.3% of sales).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Delivery is already 15.9% of Q2 FY27 sales and grew 47.4%, about in line with the company's 40.9%. No separate target share is given.",
+    "earnings_effect": "Lower flow-through than dine-in because of aggregator commissions, packaging and marketing. Management estimated these at about 30% incremental cost, and says a 2-point mix shift to delivery cost about 60 bps of mature margin in Q1 FY27. It is described as accretive at the contribution level.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have 3 very strong brands through which we do delivery. One is Barbeque in a Box, which is focused on kebabs and tikkas, UBQ on daily meals and Dum Safar on biryani."
+     },
+     {
+      "doc": "T2",
+      "quote": "Delivery is also noncaptive for us. We depend on aggregators for these delivery businesses."
+     }
+    ],
+    "watch": "It depends on third-party aggregators and dilutes margins as its share rises."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-16",
+    "kind": "acquisition",
+    "with": "United Foodbrands Thai Holding Co., Ltd. and United Foodbrands Thai Co., Ltd. (seller not named)",
+    "what": "The Dubai wholly owned subsidiary bought the shares of two Thai limited companies, which became step-down subsidiaries.",
+    "opens": "A legal vehicle for entering Thailand; the first Bangkok restaurant opened in Q2 FY27.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "has purchased the shares of “United Foodbrands Thai Holding Co., Ltd.” and “United Foodbrands Thai Co., Ltd.”, Limited Liability Companies domiciled in the Kingdom of Thailand"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Input-cost inflation is higher than management expected, worst in the Middle East where some commodity prices rose 30–40%. Consolidated gross margin slipped 30 bps quarter on quarter in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But I'll also say that the inflationary environment is slightly more than what we had expected, and there is some impact of that continuing."
+   },
+   {
+    "condition": "Minimum wage revisions have raised manpower costs; management says they are already in the cost base.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We also have higher manpower costs due to minimum wage changes that we have seen."
+   },
+   {
+    "condition": "Dining-out demand is strong; every region grew SSSG above 20% in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think today's operating environment, thankfully, the demand side is very strong."
+   },
+   {
+    "condition": "GST rate reductions gave the industry some lift in late 2025.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "At industry level, there has been some positivity from the GST rate reductions, that has been impacting the business."
+   },
+   {
+    "condition": "A CCPA order on restaurant service charges; the company says it stopped levying service charge in March 2025, so there is no impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F007",
+    "quote": "Since the Barbeque Nation restaurants have not been levying service charge, the recent CCPA order has no impact on the Company’s current business or financial performance."
+   }
+  ],
+  "summary": "Little at United Foodbrands is a genuinely new business. The rapid growth (Q2 FY27 revenue up 40.9% to ₹429 crore, SSSG 24.5%, dine-in volumes up 56%) comes mainly from a value-led, volume-first turnaround of the existing Barbeque Nation format plus more restaurants. The most meaningful new elements are three. First, the ~₹450 Big Buffet format, now in about 25% of restaurants, which management says lifts India's addressable market to about 600 restaurants. Second, entry into new countries, with Saudi Arabia and Thailand open and Qatar and UK entities incorporated, inside an International segment that is about 10% of sales and growing 59%. Third, an owned digital and loyalty platform that now carries over 65% of India dine-in transactions. Delivery (about 16% of sales) is long-established and growing in line with the company. None of these has separately disclosed revenue except at segment or channel level. Earnings are improving through operating leverage: Q2 adjusted pre-Ind AS EBITDA margin was 6.1% versus 1.1% a year earlier. However, the lower-price formats dilute gross margin, and the 100–150 bps gross-margin recovery and 9–10% FY27 EBITDA margin guided in May 2026 were not reaffirmed in November 2026 (H1 was 7.1%). The FY30 network target was raised from 400–425 to 425–450 restaurants. Unproven are whether the volume gains hold once the business laps its strong FY26 base, whether Big Buffet's lower price can earn mature margins, and whether the newest countries can match the segment's historical 23–24% margins amid Middle East inflation.",
+  "nothing_new_because": null
+ }
+}

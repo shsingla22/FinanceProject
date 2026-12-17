@@ -1,0 +1,735 @@
+{
+ "symbol": "BATAINDIA",
+ "stamp": "9adba1a8bd49386adaa7a5bbf41307ca",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:40",
+ "usage": {
+  "input": 76192,
+  "output": 8946,
+  "seconds": 72
+ },
+ "cost_usd": 0.483688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3614.0,
+   "sales_prev_ttm_cr": 3450.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 862.0,
+   "sales_growth_latest_quarter": 0.07615480649188511,
+   "opm_pct": 17.0,
+   "industry": "Footwear",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 644
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853455",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747353",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657455",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539458",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842572",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738885",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106435488",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — Pursuant to SEBI Circular dated July 2, 2025, Bata India Limited has informed about Re-Lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106451036",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — Pursuant to SEBI Circular dated July 2, 2025, Bata India Limited has informed about Re-Lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106476274",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Demand Order",
+    "doc_id": "106482871",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed regarding VRS",
+    "doc_id": "106491625",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Disclosure of material issue — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has intimated regarding update on VRS",
+    "doc_id": "106493403",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Bata India Limited has informed about the Unaudited Financial Results for the Quarter and Nine Months ended December 31, 2025, pursuant to Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106527037",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Results Press Release",
+    "doc_id": "106527059",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Pursuant to SEBI Circular dated July 2, 2025, Bata India Limited has informed about Re-Lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106532350",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Resignation — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP",
+    "doc_id": "106545579",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106590647",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Cut-off date for Postal Ballot",
+    "doc_id": "106590665",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about other information to Shareholders",
+    "doc_id": "106597936",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about changes in SMP",
+    "doc_id": "106602599",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602614",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Pursuant to SEBI Circular dated January 30, 2026, Bata India Limited has informed about Lodgement and Re-lodgement of Physical Shares",
+    "doc_id": "106602816",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Outcome of pending litigation(s) / dispute(s)",
+    "doc_id": "106615440",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Proceedings (Interim) of Postal Ballot",
+    "doc_id": "106637977",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about the Newspaper Publications",
+    "doc_id": "106640225",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Board Meeting Outcome for Declaration of Audited Financial Results alongwith Auditor's Reports thereon for the Quarter and Financial Year ended March 31, 2026, details of Dividend, AGM and Record Date",
+    "doc_id": "106644100",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Results Press Release",
+    "doc_id": "106644155",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106666654",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Pursuant to SEBI Circular dated January 30, 2026, Bata India Limited has informed about Lodgement and Re-lodgement of Physical Shares",
+    "doc_id": "106672568",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about tax communication to shareholders",
+    "doc_id": "106678444",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Bata India Limited has informed about Business Responsibility and Sustainability Report for the financial year ended March 31, 2026, pursuant to Regulation 34 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106701602",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Pursuant to Regulations 30 and 34 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Annual Report 2025-26",
+    "doc_id": "106701722",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about other information to Shareholders",
+    "doc_id": "106701768",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Pursuant to Regulation 36 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about communication to Shareholders",
+    "doc_id": "106701791",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Newspaper Advertisements",
+    "doc_id": "106701873",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Declaration of Unaudited Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106737571",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Press Release",
+    "doc_id": "106737758",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — Bata India Limited has informed that the Board of Directors at its meeting held on August 11, 2026, declared an Interim dividend of Rs. 25 per equity share, for the current financial year ending March 31, 2027",
+    "doc_id": "106737797",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106740516",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — Bata India Limited has made disclosure regarding updated contact details under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106753902",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Pursuant to SEBI Circular dated January 30, 2026, Bata India Limited has informed about Lodgement and Re-lodgement of Physical Shares",
+    "doc_id": "106766691",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP",
+    "doc_id": "106776374",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106776411",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP",
+    "doc_id": "106786385",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about changes in SMP",
+    "doc_id": "106790098",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about changes in SMP",
+    "doc_id": "106790099",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about changes in SMP",
+    "doc_id": "106790100",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106803345",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — Bata India Limited has made disclosure regarding updated contact details under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106803463",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP",
+    "doc_id": "106812571",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106812595",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP",
+    "doc_id": "106841542",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Pursuant to Regulations 30 and 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Board Meeting Outcome for Declaration of Unaudited Financial Results for the Quarter and Half Year ended September 30, 2026",
+    "doc_id": "106842368",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about Press Release",
+    "doc_id": "106842401",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Pursuant to SEBI Circular dated January 30, 2026, Bata India Limited has informed about Lodgement and Re-lodgement of Physical Shares",
+    "doc_id": "106874500",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, Bata India Limited has informed about change in SMP",
+    "doc_id": "106875414",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bata India sells footwear across India through about 2,043 company-operated and franchise stores in 880 cities, plus e-commerce marketplaces, its own website and app, and a wholesale network of 17,000+ multi-brand outlets. Brands named include Bata, Hush Puppies, Power, Floatz and North Star. In June 2026 management said company-operated stores make up about 65% of sales and other channels about 35%: franchise close to 10%, e-commerce 8-10% and distribution 10-12%. The Q2 FY27 presentation puts e-commerce at 13.3% of turnover. Hush Puppies is about 18-20% of turnover, roughly ₹700 crore. Sales over the last four quarters were ₹3,614 crore.",
+  "new": [
+   {
+    "name": "Reimagined product line, including a sneaker push and globally designed ranges",
+    "kind": "product",
+    "what": "Management is rebuilding its product range with fewer tool kits, styles and colourways and with group-designed standardised kits, and is pushing into sneakers. The CEO admits the company 'missed the bus' on sneakers. New product lines are due largely in H2 FY27, aimed at younger consumers. The previous CEO had promised a 'significant change' in the portfolio by March 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The product funnel work was opened in about Q3 FY26 (late 2025); new lines are expected largely in H2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "New product lines 'largely in H2 of FY27'; company ambition to double India turnover by 2030",
+     "market": null
+    },
+    "numbers_note": "The documents give no sales figure for sneakers or for the new range. The CEO said he would share sneaker details at a later quarter. The new CEO (T1) declined to give an arrival date, whereas the former CEO (T2) pointed to January-March 2027.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contribution or target is stated for the new lines or for sneakers. The only number is the company-wide ambition to double turnover by 2030 from about ₹3,614 crore of trailing sales.",
+    "earnings_effect": "Management says the premium-leaning range should lift average selling prices and gross margin. Advertising has been raised to about 3-3.5% of sales from about 2.5% to support it, which is an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A big focus here, Sameer, is also to make sure we get into the sneakerization trend that we -- I mean, sort of we missed the bus, I would say that."
+     },
+     {
+      "doc": "T1",
+      "quote": "Well, the sneaker contribution today is not as high as we would like to, which is where our emphasis is in trying to make sure that we get a strong foothold in here."
+     },
+     {
+      "doc": "T1",
+      "quote": "Secondly, as we get the new product lines coming in, largely in H2 of FY27, we expect it will become more attractive for consumers to come in, including the younger generation that Sameer earlier referred to, and we hope this will be helpful for us."
+     }
+    ],
+    "watch": "The range has been promised for several quarters and is not yet in stores at scale, so its reception with younger buyers is untested."
+   },
+   {
+    "name": "Export sourcing hub supplying the global Bata group",
+    "kind": "geography",
+    "what": "Over the past 1-1.5 years Bata India has set up a dedicated sourcing hub that supplies both India and the wider Bata group. Management expects exports to jump from the historical 0.7-1 million pairs, helped by a newly signed free-trade agreement and the group's presence in Europe.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The hub was set up over roughly 2024-25, per the February 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'You will see a significant jump over the next 2, 3 years'; no number given",
+     "market": null
+    },
+    "numbers_note": "Historical exports were stated as 700,000 to 1 million pairs. No rupee value was given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only historical pair volumes are stated, with no rupee value or target. The size cannot be set against ₹3,614 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So basically, we have, over the last, I think, 1, 1.5 years, set up basically a dedicated sourcing hub, right, which supplies not only to India but also to the globe of Bata, right?"
+     },
+     {
+      "doc": "T4",
+      "quote": "We have been in the ballpark of about 700,000 to 1 million pairs historically."
+     }
+    ],
+    "watch": "Export plans were not mentioned in the two latest calls, and the trade agreement still has to be put into operation."
+   },
+   {
+    "name": "Franchise (franchise-owned) store channel",
+    "kind": "customer_class",
+    "what": "Franchise stores were historically a weak area for Bata. The channel has grown from under 50 stores 4-5 years ago to about 750, mainly in Tier 3 and smaller towns. It delivered high double-digit growth in Q1 FY27 and double-digit growth in Q2 FY27. Management says it earns more EBIT per pair than other channels.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last 4-5 years; 750 stores by June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Get 'very close to 1,000' franchise stores in about 12 months (stated June 2026); 'about 1,000 plus in the next couple of years' (February 2026)",
+     "market": "About 600 potential trade areas for franchise"
+    },
+    "numbers_note": "The share is stated as 'close to double digit' (T3, FY26). Growth is described as high double-digit in Q1 FY27 and double-digit in Q2 FY27, with no exact percentage.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Franchise is already close to 10% of sales. Growth from about 750 toward 1,000+ stores, growing faster than the company, would lift its share above 10%.",
+    "earnings_effect": "Lower gross margin percentage than company-operated stores, which shows up as optical gross-margin dilution. Management says it is accretive at EBIT per pair, and no rent is paid by Bata.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Now historically, Bata was not good at franchise, right?"
+     },
+     {
+      "doc": "T3",
+      "quote": "Franchise would be, let's say, close to double digit."
+     },
+     {
+      "doc": "T3",
+      "quote": "On a per pair basis, I make more money from an EBIT perspective if I sell that pair in a franchise versus any other channel which I do."
+     }
+    ],
+    "watch": "Faster franchise growth keeps diluting reported gross margin, and the ~1,000-store target has not yet been reached."
+   },
+   {
+    "name": "E-commerce and omnichannel (marketplaces, Bata.com, app, quick delivery)",
+    "kind": "business_line",
+    "what": "E-commerce has been the fastest-growing channel for about five years and is now 13.3% of turnover. It covers B2B and B2C marketplaces, Bata.com and an app with 450k+ downloads. Over 1,000 stores fulfil online orders, and Myntra's quick-delivery MNow runs through 300+ stores. Growth slowed to 5.4% in Q2 FY27 because some B2B partners deferred orders, after 13% growth in Q1.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Scaling over the last ~5 years; the app was launched in about mid-2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 13.3,
+     "growth_pct": 5.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'our ambition is to grow it even faster going forward'",
+     "market": null
+    },
+    "numbers_note": "13.3% share and 5.4% growth are for Q2 FY27 (P1). Q1 FY27 growth was 13% with a 14% share (P2). FY26 was stated as 12-13% (or 8-10%) in T3.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 13.3% of turnover. 13.3% of ₹3,614 crore is roughly ₹480 crore. Continued above-company growth would keep it in the 10-25% band.",
+    "earnings_effect": "Management says profitability is broadly at par, possibly slightly lower than the overall business, and that it has a lower gross margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "E.Com Digital 13.3% of BIL turnover"
+     },
+     {
+      "doc": "P1",
+      "quote": "eCommerce grew by 5.4% vs LY."
+     },
+     {
+      "doc": "T1",
+      "quote": "E-commerce business continues to grow at a healthy pace despite the impact of deferment of orders from selected B2B partners."
+     }
+    ],
+    "watch": "Growth slowed sharply in Q2 FY27 because B2B partners deferred orders."
+   },
+   {
+    "name": "Hush Puppies and premium brands (Floatz, Power)",
+    "kind": "product",
+    "what": "Hush Puppies is the fastest-growing brand, at about ₹700 crore and 18-20% of turnover, sold through about 160 exclusive stores. Management targets 200+ exclusive stores. Together with Floatz and Power, these premium brands drive the price-led growth that management calls premiumisation.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "An established brand now growing faster than the company.",
+    "numbers": {
+     "revenue_cr": 700,
+     "revenue_period": "approximately annual, as stated February 2026",
+     "share_of_sales_pct": 19,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 200+ Hush Puppies exclusive stores in the next 12 months (stated February 2026)",
+     "market": null
+    },
+    "numbers_note": "₹700 crore is the stated ballpark. The share is stated as 18-20%; the midpoint of 19% is used.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 18-20% of turnover, roughly ₹700 crore against ₹3,614 crore of sales.",
+    "earnings_effect": "Premiumisation lifts average selling prices, and management ties it to gross-margin support.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "On the other piece of Hush Puppies' contribution, I would say that it is in the ballpark of about 18% to 20% to our turnover."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is about -- overall, it's in the range of about, I think, INR700 crores, I would say, right?"
+     },
+     {
+      "doc": "T3",
+      "quote": "The premium portfolio of HP and Power continues to outpace the overall growth."
+     }
+    ],
+    "watch": "This is an existing brand rather than a new one, and it faces rising competition in the premium segment."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-03",
+    "kind": "partnership",
+    "with": "Myntra (MNow)",
+    "what": "Myntra's quick-delivery service MNow is live through 300+ Bata stores.",
+    "opens": "Fast home delivery of Bata products from its own stores through a marketplace partner.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Myntra’s MNow live through 300+ stores"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw-material cost inflation of about 5-6% (crude-derived synthetics), met with price increases of a similar size",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So broadly, the cost push what we have witnessed is in the range of about 5% to 6%."
+   },
+   {
+    "condition": "GST rationalisation (GST 2.0) reviving demand at lower price points",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So -- which I would say is, I think, an underlying structural impact of GST 2.0, which should continue in general for the foreseeable future."
+   },
+   {
+    "condition": "Consumer shift to sneakers, where nimbler competitors moved first",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As nimbler players entered the market, and as the world moved toward the sneakerization trend, we didn't move in an agile way."
+   },
+   {
+    "condition": "Commodity and currency volatility, including non-cash foreign-exchange losses on licence fees",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The commodity and the currency volatility, which continues to be extremely volatile, right, both commodity and currency, so as I said, we are extremely conscious in terms of the cost push, and how to mitigate that cost push; first is looking at the inefficiencies within the system."
+   },
+   {
+    "condition": "A newly signed free-trade agreement that could open exports",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Now obviously, with the FTA that has just come in, right, it will obviously take some time to get operationalized, which we all know."
+   }
+  ],
+  "summary": "Little at Bata India is new to the company; what it has are adjacent channels and a product overhaul. The channels already in the numbers are franchise stores (about 750, close to 10% of sales, growing double digits) and e-commerce (13.3% of turnover, though growth slowed to 5.4% in Q2 FY27). Both could stay in or move further into the 10-25% band as they keep outgrowing the company. They carry lower gross margins but, management says, equal or better EBIT per pair. The most important new element is a reimagined product range with a push into sneakers, an area the new CEO admits Bata missed. These lines are due largely in H2 FY27, but no sales, contribution or target is stated, so their size is unclear. An export sourcing hub for the global Bata group, helped by a new trade agreement, is still at the developing stage, with no rupee figures. Against these, raw-material inflation of 5-6%, currency volatility and the sneaker shift are headwinds, while GST cuts help lower price points. What remains unproven is whether the new products can turn price-led, mid-single-digit growth into the volume growth needed to double turnover by 2030.",
+  "nothing_new_because": null
+ }
+}

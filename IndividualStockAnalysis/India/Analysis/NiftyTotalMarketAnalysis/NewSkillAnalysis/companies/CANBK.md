@@ -130,16 +130,16 @@ From the documents:
 - *call of 29 Jul 2026* — “So it will be costing less than what we are as of now holding in bulk deposit.”
 - *call of 17 Oct 2026* — “Total exposure to drought-prone area is around ₹10,000 crore to ₹13,000 crore.”
 
-**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 11 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 31 Dec 2025 | MD & CEO: effective | Hardeep Singh Ahluwalia takes over from K. Satyanarayana Raju (internal); Managing Director & Chief Executive Officer. retirement | 80 |
-| 1 Jun 2026 | MD & CEO: effective | Brajesh Kumar Singh takes over from Hardeep Singh Ahluwalia (government appointee); Managing Director & Chief Executive Officer (MD & CEO). interim holder replaced | 100 |
+| 31 Dec 2025 | MD & CEO: effective | Hardeep Singh Ahluwalia takes over from K. Satyanarayana Raju (internal); Managing Director & Chief Executive Officer of the Bank. retirement | 80 |
+| 1 Jun 2026 | MD & CEO: effective | Brajesh Kumar Singh takes over from Hardeep Singh Ahluwalia (external); Managing Director & Chief Executive Officer (MD & CEO), Canara Bank. interim holder replaced | 100 |
 
 From the filings: “Shri Hardeep Singh Ahluwalia, Executive Director, Canara Bank, has been assigned additional charge of the post of MD & CEO, Canara Bank, with effect from 01.01.2026 for a period of three months, i.e., up to 31.03.2026, or until the appointment of a regular incumbent to the post of MD & CEO, Canara Bank, or until further orders, whichever is earlier.”
 

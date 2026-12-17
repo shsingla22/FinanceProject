@@ -1,0 +1,632 @@
+{
+ "symbol": "CYIENTDLM",
+ "stamp": "42bb7fbd56da38f94234c027656bc3fc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:26:06",
+ "usage": {
+  "input": 98799,
+  "output": 11416,
+  "seconds": 91
+ },
+ "cost_usd": 0.623516,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1439.0,
+   "sales_prev_ttm_cr": 1461.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 393.0,
+   "sales_growth_latest_quarter": 0.2636655948553055,
+   "opm_pct": 9.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 686
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825908",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709756",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601154",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508072",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818761",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705131",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Appointment — Appointment of Mr Giridhar Aramane as Non- Executive Independent Director of the company w.e.f. November 26, 2025.",
+    "doc_id": "106455219",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Cyient Dlm Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502189",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Cyient DLM Announces Q3 FY26 Performance\".",
+    "doc_id": "106502625",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Cyient Dlm Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106595720",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Cyient DLM Reports Q4 and Full Year FY26 Results; Maintains Double-Digit EBITDA Amid Market Headwinds\".",
+    "doc_id": "106595776",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106605495",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr Ramakanth Alapati as as President & Chief Strategy and Growth Officer of the Company",
+    "doc_id": "106628405",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Please find attached Press Release\".",
+    "doc_id": "106628907",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — ': Allotment of Shares upon exercise of stock options '.",
+    "doc_id": "106655665",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106704023",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Cyient Dlm Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705122",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Cyient DLM Announces Q1FY27 Results\".",
+    "doc_id": "106705203",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106732521",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746940",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Please find enclosed the intimation of change in name of our Step-Down Subsidiary",
+    "doc_id": "106788624",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Cyient Dlm Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818757",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Cyient DLM Announces Q2 FY27 Results\".",
+    "doc_id": "106818859",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106818981",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Grant of Stock options to the associates of the Company",
+    "doc_id": "106819821",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106841998",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106858996",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Please find the enclosed press release on Hindustan Shipyard Limited Signing an MOU \".",
+    "doc_id": "106860286",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106861180",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cyient DLM is an electronics manufacturing services (EMS) company that makes high-reliability electronics for global original equipment makers, mostly under customer designs (build-to-print), with a growing design-led build-to-spec arm now called Electronic Products. In Q2 FY27 aerospace made up 47% of revenue, industrial 31%, medtech 14%, defence 7% and auto and others 1%. By product, PCBA (printed circuit board assemblies) was 48% of revenue and box build 27%. The business is mostly export: 93% of revenue came from outside India and 7% from India. It also runs a US manufacturing subsidiary, formerly Altek Electronics, now named Cyient DLM Electronics Inc.",
+  "new": [
+   {
+    "name": "Build-to-spec / Electronic Products (B2S)",
+    "kind": "business_line",
+    "what": "Under build-to-spec, Cyient DLM designs products upfront and co-owns the IP (intellectual property) with the customer, then takes on long-term manufacturing. Management says four major design programs are close to US$1 billion over 7 to 9 years, including a Japanese eVTOL (electric air taxi) customer. The contracts are not yet in the order book. The company expanded its B2S lab from 6,000 to 15,000 sq ft, and B2S revenue already began in FY26. This is the main lever behind the 13–18% margin ambition for FY30 onward.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "B2S revenue realisation began in FY26 (Q3 FY26 call); the four anchor-customer design programs were disclosed in January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 6.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 8500,
+     "capex_cr": null,
+     "target": "B2S revenue 'about 6% to 7% in the current year, and we expect to go to double-digit in the next year' (said for FY26 → FY27); production of the four programs from FY29, full ramp from FY30; margin framework ~13–18% in the FY30+ transform phase",
+     "market": null
+    },
+    "numbers_note": "Share of sales of 6.5% is the midpoint of the stated 6–7% for FY26. The order value of ₹8,500 crore converts the stated 'close to $1 billion' at 85 per US$; that sum is spread over 7–9 years and is not in the order book. The latest call (T1) moved first production to FY29 and full ramp to FY30, where the April call had pointed to late FY27/FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "B2S was already 6–7% of FY26 revenue, and management targeted double digits for FY27. The US$1 billion (about ₹8,500 crore) of programs spread over 7–9 years is roughly ₹950–1,200 crore a year at full run-rate, against trailing sales of ₹1,439 crore. However, full production only starts around FY29–FY30.",
+    "earnings_effect": "Higher margin than the core business. Management guided 250–300 bps of extra consolidated EBITDA margin from B2S. For now, product development costs are expensed and not capitalised, and they cut Q2 FY27 margin to 8.7%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The build-to-spec revenue is about 6% to 7% in the current year, and we expect to go to double-digit in the next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So all the 4 programs are really coming now currently close to $1 billion, which are not there currently in our order book, okay?"
+     },
+     {
+      "doc": "T2",
+      "quote": "you will be getting additional 250 bps to 300 bps additional margins when we have a consolidated EBITDA margin due to the B2S opportunities."
+     }
+    ],
+    "watch": "The programs are still in design and testing, the timeline has already slipped to FY29/FY30, and only some contracts are signed."
+   },
+   {
+    "name": "AI data-center infrastructure",
+    "kind": "business_line",
+    "what": "Cyient DLM plans to enter EMS for AI and data-center hardware, such as box builds, cables, cooling controls and power electronics, as one of its new sectors in the FY27–FY29 'expand' phase. Sales directors were hired in Q1 FY27. As of the October call, however, the company had only just started exploring the area and had no customers or products to name.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Named as a growth area in the January 2026 call; formally made a target sector in the July 2026 strategy.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the FY27–29 expand phase with a margin framework of ~11–13%; update promised by end of the financial year",
+     "market": "Company estimate of ~$58 billion addressable EMS opportunity in AI and data-center infrastructure"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to say what share of revenue the new sectors will contribute. It has no orders or revenue in AI data centers yet.",
+    "earnings_effect": "Management describes this as high-margin business that supports the 11–13% margin framework. Current spending on sales staff is weighing on margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we estimate an addressable EMS opportunity of closely around $58 billion in AI and data center infrastructure."
+     },
+     {
+      "doc": "T1",
+      "quote": "And on the other 2 areas, where I said earlier, so I think we just started exploring it right now, and it may take some time for us to get to a number there."
+     }
+    ],
+    "watch": "No customer, product or order exists yet, and global AI-server EMS margins were noted by an analyst to be mid-single digits."
+   },
+   {
+    "name": "Robotics",
+    "kind": "business_line",
+    "what": "Robotics is the second new sector in the expand phase. Here the company would supply high-reliability subsystems, control electronics and test assemblies. Like AI data centers, it is at the exploration stage.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Added to the strategy in the July 2026 (Q1 FY27) presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the FY27–29 expand phase with ~11–13% margin framework",
+     "market": "Global robotics market $111 Bn by 2030 (ABI Research, cited in the presentation)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company has stated no revenue, orders or targets for robotics.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The lane one is robotics, which needs high reliability subsystems, control electronics and test assemblies."
+     },
+     {
+      "doc": "T1",
+      "quote": "And on the other 2 areas, where I said earlier, so I think we just started exploring it right now, and it may take some time for us to get to a number there."
+     }
+    ],
+    "watch": "This is purely at intent stage, with an update promised only by the end of FY27."
+   },
+   {
+    "name": "Semiconductor capital equipment",
+    "kind": "business_line",
+    "what": "Cyient DLM builds power boxes, PCBAs, wire harnesses and integrated subassemblies for makers of semiconductor equipment. It started series production for a semiconductor customer by Q4 FY26 and has had revenue from this area in the last two quarters. Management expects growth every quarter from here.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Series production initiated around Q4 FY26 (April 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects more revenue growth 'over the next 6 to 12 months' (July 2026) and growth 'every quarter' (October 2026)",
+     "market": "Record 2026 semiconductor equipment sales of $165.9 Bn (SEMI, cited in the presentation)"
+    },
+    "numbers_note": "Semiconductor revenue is reported within industrial and is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. Industrial plus semiconductor equipment was said to be just under 40% of the sales pipeline, but semiconductor is not split out.",
+    "earnings_effect": "Management says this growth should give some margin leverage; no figure is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In addition, we have commenced series supply for a new automotive product line and initiated series production for a semiconductor mission supply partner."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the last 2 quarters, we have the revenues on that."
+     }
+    ],
+    "watch": "The size is undisclosed, and semiconductor equipment demand is cyclical."
+   },
+   {
+    "name": "Box build (system integration) scaling",
+    "kind": "product",
+    "what": "Box build means assembling complete units rather than just circuit boards. Cyient DLM has offered it for some time, but it is now growing fast: up about 85% year on year in both Q1 and Q2 FY27, reaching 27% of revenue. Management calls this a shift to higher-value integration.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Its share has risen through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 27,
+     "growth_pct": 86,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The CFO said 27% of revenue and 85% growth; the presentation says +86%. The presentation chart labels are garbled.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Box build is already 27% of Q2 FY27 revenue and growing roughly three times faster than the company as a whole.",
+    "earnings_effect": "Described as higher-value integration. In Q2, management also cited revenue mix as one reason for higher material costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the same time, we are seeing strong momentum in box build, which now contributes 27% of revenue and grew 85% year-on-year."
+     },
+     {
+      "doc": "P1",
+      "quote": "Box Build +86% YoY drives the shift to higher-value integration."
+     }
+    ],
+    "watch": "Box build carries higher material content, which can dilute percentage margins."
+   },
+   {
+    "name": "US subsidiary (ex-Altek, now Cyient DLM Electronics Inc)",
+    "kind": "acquisition",
+    "what": "Cyient DLM acquired Altek Electronics in the US about a year before January 2026. It completed the integration and renamed the business Cyient DLM Electronics Inc in September 2026. The unit has an ITAR-certified facility (cleared for US defence work) and one US defence project, and a sales team is pursuing growth there. However, earn-out provisions were reversed in FY26 and Q2 FY27, which suggests performance was below the acquisition plan.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired roughly early 2025; renamed on 2026-09-23.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Unit revenue is not disclosed. The earn-out reversals were ₹19.6 crore in Q2 FY26 and ₹18.2 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management does not disclose the subsidiary's revenue.",
+    "earnings_effect": "Lower EBITDA margin than the India business, as management stated. The earn-out reversals created one-off other income.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "name of our step-down subsidiary company in the US has been changed from “Altek Electronics, Inc.” to “Cyient DLM Electronics Inc”"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have the ITAR facility, which as we said, is the ITAR certified one."
+     },
+     {
+      "doc": "T3",
+      "quote": "U.S. business is going to be lower, and that's something which is expected, because U.S. manufacturing will have a lower EBITDA margin."
+     }
+    ],
+    "watch": "The earn-out reversals and ongoing US tariff uncertainty raise doubts about the unit's growth."
+   },
+   {
+    "name": "Maritime and defence electronics with Hindustan Shipyard",
+    "kind": "partnership",
+    "what": "In November 2026 Cyient DLM signed an MoU with Hindustan Shipyard Limited, a state-owned shipbuilder. The aim is to explore collaboration on indigenisation (replacing imports with Indian-made parts), advanced electronics, manufacturing and lifecycle support for maritime and defence applications. This is a possible new opening in Indian naval and shipbuilding electronics.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-11-14",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The MoU is to explore collaboration only, with no stated value or orders.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Cyient DLM, Hindustan Shipyard Limited Sign MoU to Explore Collaboration in Maritime & Defence Electronics"
+     }
+    ],
+    "watch": "An MoU is non-binding and may never turn into orders."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-21",
+    "what": "FY26 order intake, giving a book-to-bill ratio of 1.5x",
+    "customer": null,
+    "value_cr": 1768,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "I am pleased to share that we secured an order intake of over $208 million for the year, resulting in a robust book-to-bill ratio of 1.5x."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Q1 FY27 order intake from existing and new customers, about 70% from existing and 30% from new",
+    "customer": null,
+    "value_cr": 551.9,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Order intake for the period stood at INR551.9 crores with a healthy book-to-bill ratio of 1.5."
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Q2 FY27 order intake at a book-to-bill ratio of about 1.6x; management put it at roughly ₹600 crore plus",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Now if you look at it, what we had in the last quarter and this quarter is close to INR600 crores plus."
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Four build-to-spec design programs valued at close to US$1 billion over 7–9 years. Contracts are partly signed and not in the order book.",
+    "customer": null,
+    "value_cr": 8500,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So all the 4 programs are really coming now currently close to $1 billion, which are not there currently in our order book, okay?"
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Build-to-spec contract with a large eVTOL (electric air taxi) customer, described as a Japanese customer. Signed but not in the order book; production expected from FY29.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "As I said, the contracts have been signed, but it is not there in our order book."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Renewed order intake from Israeli defence customers after earlier approval delays",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "That's what we had good order intake we had from the Israeli customers and we see the continued momentum in Q2 and beyond also going forward."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2813.7,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our order book reached an all-time high of INR28.1 billion, increasing by approximately INR2.1 billion sequentially."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-14",
+    "kind": "mou",
+    "with": "Hindustan Shipyard Limited",
+    "what": "MoU to explore collaboration in advanced electronics for maritime and defence",
+    "opens": "Indigenised maritime and naval defence electronics, manufacturing and lifecycle support in India",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Cyient DLM, Hindustan Shipyard Limited Sign MoU to Explore Collaboration in Maritime & Defence Electronics"
+   },
+   {
+    "date": "2026-09-23",
+    "kind": "acquisition",
+    "with": "Altek Electronics, Inc. (US), now Cyient DLM Electronics Inc",
+    "what": "Integration of the earlier US acquisition completed and the subsidiary renamed",
+    "opens": "US manufacturing presence and an ITAR-certified facility for US defence customers",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "name of our step-down subsidiary company in the US has been changed from “Altek Electronics, Inc.” to “Cyient DLM Electronics Inc”"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electronic component shortages, especially in memory, with longer lead times that slow conversion of the order book into revenue",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "despite the continued supply chain shortages, longer lead times and geopolitical uncertainties, especially driven by what is happening in the memory market."
+   },
+   {
+    "condition": "The West Asia conflict is delaying inbound cargo and logistics and raising costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "there are some delays in the logistics in terms of shipments and we are also seeing some of the costs going up due to these West Asia crisis at this point of time."
+   },
+   {
+    "condition": "US tariffs on Indian exports made customers hold back on orders",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "A number of our customers have been in a wait-and-watch mode to ensure or to understand how the tariff situation settles before they start picking up more inventory."
+   },
+   {
+    "condition": "Rising electronic content in products, demand for AI infrastructure, supply-chain diversification (China+1) and the wider shift to outsourcing manufacturing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Rising electronic content, growing AI infrastructure demand, global supply chain diversification, increasing investments across our focus sectors and broader outsourcing trends continue to create a very strong and favorable demand environment."
+   }
+  ],
+  "summary": "Cyient DLM is a high-reliability electronics contract manufacturer, led by aerospace. After a weak FY26, revenue is growing about 26–34% a year, with an order book of ₹2,814 crore. The most substantial new element is build-to-spec/Electronic Products: it was 6–7% of FY26 revenue, and management cites about US$1 billion (roughly ₹8,500 crore at 85 per US$) of design programs over 7–9 years, including an eVTOL customer, that are not yet in the order book. Production is now expected only from FY29, with full ramp from FY30. Management says B2S could add 250–300 bps to consolidated EBITDA margin, but for now the expensed product development and new sales staff have pushed Q2 FY27 margin down to 8.7%, with full-year guidance of about 9–10%. Box build is already significant at 27% of revenue, growing about 85%. Semiconductor-equipment supply is in early series production. AI data centers and robotics are only at the exploration stage, with nothing to size them by beyond large market estimates. The US subsidiary (ex-Altek) and the Hindustan Shipyard MoU add geography and defence reach, but neither has disclosed revenue. What remains unproven: whether the B2S programs reach production on time, whether the new sectors win any customers, and whether margins return to double digits from FY28 as promised.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "symbol": "VEDPOWER",
+ "stamp": "d91aa9426cc047ad52af2361840af7ae",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:38",
+ "usage": {
+  "input": 35094,
+  "output": 8733,
+  "seconds": 73
+ },
+ "cost_usd": 0.315036,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7742.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2066.0,
+   "sales_growth_latest_quarter": 0.18735632183908035,
+   "opm_pct": 15.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 516
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840464",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724764",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834708",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715719",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Audited Financial Statements for the financial year ended March 31, 2026 '.",
+    "doc_id": "106664661",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664971",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664988",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Production Release for the first quarter ended June 30, 2026.",
+    "doc_id": "106685800",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106702735",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106708441",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Vedanta Power Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715661",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release and Investor Presentation \".",
+    "doc_id": "106715712",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Updation of CIN",
+    "doc_id": "106721143",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Resignation — Resignation of Mr. Bhagya Hasija as Company Secretary & Compliance Officer of the company w.e.f. September 02, 2026.",
+    "doc_id": "106766921",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106766925",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106766929",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — Please refer the enclosed Production release for Second quarter FY'27 of Vedanta Power Limited.",
+    "doc_id": "106806284",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — Clarification on recommendations issued by proxy advisory firm on Agenda Items of Postal Ballot Notice of Vedanta Power Limited (formerly known as Talwandi Sabo Power Limited) (the Company or VPL or VEDPOWER )",
+    "doc_id": "106814508",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Vedanta Power Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2026.",
+    "doc_id": "106834679",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Vedanta Power Reports Highest-Ever Quarterly Performance in Q2 FY27, Backed by Strong Operational Excellence; EBITDA Soars 122% and Revenue Rises 38% YoY\".",
+    "doc_id": "106834709",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Appointment — Appointment of Ms. Surneet Kaur as Company Secretary & Compliance Officer of the company w.e.f. December 01, 2026.",
+    "doc_id": "106872821",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 27, 2026, with respect to Appointment of Company Secretary & Compliance officer of the Company",
+    "doc_id": "106872826",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Please refer the enclosed file",
+    "doc_id": "106875818",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vedanta Power is a thermal power producer, formerly Talwandi Sabo Power Limited. It was demerged effective 1 May 2026 and listed on 15 June 2026. It sells electricity mainly to state distribution companies under long-term agreements: 74% of capacity (3,080 MW) is tied up with Punjab, Odisha and Tamil Nadu, and the rest is sold on shorter terms. It runs 4,180 MW across four coal plants: Talwandi Sabo in Punjab (1,980 MW), Meenakshi Energy in Andhra Pradesh (1,000 MW), Jharsuguda in Odisha (600 MW) and Sakti in Chhattisgarh (600 MW operating, a further 600 MW under commissioning). In Q2 FY27, of 5,593 MU sold, Talwandi Sabo supplied 2,945 MU (about 53%), Meenakshi 1,470 MU (about 26%), Jharsuguda 873 MU (about 16%) and Sakti 305 MU (about 5%). The company reports Q2 FY27 revenue of ₹2,908 crore. That differs from the data source's ₹2,066 crore for the quarter, possibly because one is standalone and one is consolidated.",
+  "new": [
+   {
+    "name": "Sakti Thermal Power Plant: Unit 1 revival and Unit 2 (600 MW) commissioning",
+    "kind": "capacity",
+    "what": "Sakti is a 1,200 MW plant in Chhattisgarh. It began operating in Q2 FY26 with one 600 MW unit and sold 2,729 MU in FY26. A boiler incident on 14 April 2026 cut its output and dragged down Q1 FY27 earnings. Unit 1 was re-synchronised on 25 October 2026, and Unit 2 (600 MW) is planned to start up by Q4 FY27, which would take company capacity from 4,180 MW to 4,780 MW.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Sakti started operations in Q2 FY26; Unit 1 was re-synchronised on 25 Oct 2026; Unit 2 start-up is planned by Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5209,
+     "target": "Unit #2 (Project) planned start up activities by Q4FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹5,209 crore is the approved capex for the 1,200 MW plant. ₹3,592 crore had been spent up to Q2 FY27, leaving ₹1,617 crore unspent. No plant-level revenue is disclosed. Only 200 MW of Sakti is under a power purchase agreement (till 2031).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "With only 600 MW running, Sakti sold 2,729 MU of the company's 18,018 MU in FY26, about 15%. Once both units run, Sakti's 1,200 MW would be about 25% of the planned 4,780 MW capacity.",
+    "earnings_effect": "Management says stable operations will add to EBITDA and free cash. The outage was the main reason Q1 FY27 EBITDA fell to ₹291 crore. Most of the unit is not under contract, and the documents do not state its margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Sakti: Synchronised on 25 Oct 2026. Sustained and stable operations will add to EBITDA and Free Cash."
+     },
+     {
+      "doc": "P1",
+      "quote": "Unit #2 (Project) planned start up activities by Q4FY27"
+     },
+     {
+      "doc": "P2",
+      "quote": "EBITDA of ₹291 Cr, the quarter's soft spot, driven largely by the Sakti boiler incident."
+     }
+    ],
+    "watch": "Unit 1 restarted later than the Q2 FY27 start-up planned in July, Unit 2 is not yet commissioned, and most of Sakti's output has no power purchase agreement."
+   },
+   {
+    "name": "Meenakshi Energy turnaround (acquired 1,000 MW plant)",
+    "kind": "acquisition",
+    "what": "Meenakshi Energy is a 1,000 MW plant in Andhra Pradesh, acquired in 2023. The company restored its full capacity in 2025, and it is now a large and fast-growing part of output: 1,470 MU sold in Q2 FY27 (+111% YoY) and ₹213 crore of EBITDA in H1 FY27. It holds a five-year 300 MW power purchase agreement with Tamil Nadu and is moving from imported to domestic coal.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Acquired in 2023; full 1,000 MW capacity restored in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 26,
+     "growth_pct": 111,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a push towards 100% domestic coal",
+     "market": null
+    },
+    "numbers_note": "The 26% is Meenakshi's share of Q2 FY27 sales volume (1,470 of 5,593 MU), not of revenue; no plant revenue is disclosed. The 111% is volume growth year on year; the presentation says 112%. Plant EBITDA was ₹101 crore in Q2 FY27 and ₹213 crore in H1 FY27, about 30% of company EBITDA of ₹712 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Meenakshi's 1,000 MW would be about 21% of the 4,780 MW capacity once Sakti Unit 2 runs. It is already about 26% of quarterly volume.",
+    "earnings_effect": "It is already a large EBITDA contributor, with ₹213 crore in H1 FY27. Management says the switch to domestic coal paves the way for better margins and more stable revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "MEL: 1,470 MUs sold (+9% QoQ, +111% YoY), quarterly EBITDA of INR 101 Cr, and a push towards 100% domestic coal."
+     },
+     {
+      "doc": "P1",
+      "quote": "At Meenakshi Energy Limited in Andhra Pradesh, where the company restored the plant’s full 1,000 MW capacity in 2025 following its 2023 acquisition"
+     },
+     {
+      "doc": "P2",
+      "quote": "Transitioning from Imported to 100% domestic coal underway thus paving way for better margins and stable revenue visibility in future"
+     }
+    ],
+    "watch": "Quarterly EBITDA slipped from ₹112 crore in Q1 to ₹101 crore in Q2, and only 300 MW of the 1,000 MW is under a power purchase agreement."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-29",
+    "what": "Five-year power purchase agreement for 300 MW from Meenakshi Energy",
+    "customer": "Tamil Nadu Power Development Corporation Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "at Meenakshi, these include a five-year power purchase agreement for 300 MW with Tamil Nadu Power Development Corporation Limited."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Recently secured 100 MW power supply contract",
+    "customer": "Kerala",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "such as Punjab, Odisha, 500 MW contract with Tamil Nadu and recently secured 100 MW contract with Kerala."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "200 MW power purchase agreement for Sakti till 2031 at a competitive tariff",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "200MW PPA till 2031 – Competitive Tariff"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Higher realised power prices: the company's net sales realisation rose year on year.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "NSR was INR 5.20/kWh against INR 4.74/kWh a year ago."
+   },
+   {
+    "condition": "Long-run growth in Indian power demand, given low per-capita consumption.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India’s low per capita power consumption – High growth potential"
+   },
+   {
+    "condition": "Domestic coal linkages covering about 85% of capacity support fuel cost and supply.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Domestic coal linkages and contracted supply arrangements continue to support fuel and revenue visibility"
+   },
+   {
+    "condition": "A regulator's ruling allowed recovery of legacy ash disposal costs at Jharsuguda; this is a largely one-off gain.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Favourable judgement from OERC for recovery of legacy ash disposal cost. Recovered ₹58 Cr in 2QFY27 (EBITDA & FCF)"
+   },
+   {
+    "condition": "States have begun privatising power distribution, a possible future opportunity the company names but has taken no step on.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "States have now begun privatization of power distribution"
+   }
+  ],
+  "summary": "Nothing at Vedanta Power is new to the company. It remains a coal-fired power producer, and its growth comes from ramping up and turning around plants it already owns. The two largest drivers are the 1,000 MW Meenakshi plant, about 26% of Q2 FY27 volume with ₹213 crore of H1 EBITDA, and the 1,200 MW Sakti plant, where Unit 1 restarted on 25 October 2026 and Unit 2 is due by Q4 FY27. Once both Sakti units run, Sakti could be roughly a quarter of capacity, against about 15% of FY26 volume. These ramp-ups lifted Q2 FY27 EBITDA 122% to ₹421 crore and brought Net Debt/EBITDA down to 4.47x. Further plans are not counted here as new because no step has been taken: a 12,780 MW goal by FY33 through 8,000 MW at Sakti is 'yet to be board approved', and nuclear, power distribution and a captive coal block are only stated ambitions or evaluations. Still unproven: Sakti's stable running after the boiler incident, Unit 2's timely commissioning, and selling the large uncontracted part of Sakti and Meenakshi output. The call transcripts on file contain only cover letters, so there is no call commentary. Also, the data source's quarterly sales of ₹2,066 crore differ from the company's reported revenue of ₹2,908 crore.",
+  "nothing_new_because": null
+ }
+}

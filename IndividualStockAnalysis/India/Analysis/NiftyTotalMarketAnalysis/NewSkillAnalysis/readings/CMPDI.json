@@ -1,0 +1,673 @@
+{
+ "symbol": "CMPDI",
+ "stamp": "2cf3066bed660fbbbf644d4b6d2c4d60",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:36",
+ "usage": {
+  "input": 25587,
+  "output": 6286,
+  "seconds": 49
+ },
+ "cost_usd": 0.228068,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2430.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 593.0,
+   "sales_growth_latest_quarter": 0.07427536231884058,
+   "opm_pct": 41.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 457
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826289",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106704106",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Retirement — Retirement",
+    "doc_id": "106582192",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Appointment — Appointment of Mr Bhim Singh as Other of the company w.e.f. April 06, 2026.",
+    "doc_id": "106582193",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Appointment — Appointment of Mr Satish Neeraj Kumar as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106582194",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Central Mine Planning & Design Institute Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596057",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106596071",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Other Outcome of Board Meeting held on 21-04-2026'.",
+    "doc_id": "106596119",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Audited Financial Results of Central Mine Planning & Design Institute Limited (Standalone) for the 4th Quarter and Financial Year ended 31st March 2026 and recommendation of Final Dividend for FY 2025-26 in Machine readable pdf format'.",
+    "doc_id": "106598178",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Mr V N Dupatawala as Other of the company w.e.f. May 04, 2026.",
+    "doc_id": "106608253",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106608254",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Appointment — Appointment of Mr Anand Mohan as Director (Technical) of the company w.e.f. May 11, 2026.",
+    "doc_id": "106617443",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106619250",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106625115",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106625402",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Outcome of Board Meeting held on 20-05-2026'.",
+    "doc_id": "106632444",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates- Change of CIN of CMPDIL",
+    "doc_id": "106634168",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106681285",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106682021",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106682714",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 10, 2026.",
+    "doc_id": "106693893",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr Anand Shekhar Singh as Non- Executive Independent Director of the company w.e.f. July 15, 2026.",
+    "doc_id": "106699302",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr Rajesh Davera as Non- Executive Independent Director of the company w.e.f. July 15, 2026.",
+    "doc_id": "106699303",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Appointment — Appointment of Mr Rajesh Davera as Non- Executive Independent Director of the company w.e.f. July 15, 2026.",
+    "doc_id": "106699711",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Central Mine Planning & Design Institute Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704150",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106704157",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106704162",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106719879",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Change in Management — Intimation of Appointment of Shri Molleti Ganapathi Rao as Non Official IndependentDirector on the Board of CMPDIL by Ministry of Coal vide letter No. 21/21/2022- Estt (B) dated 14.08.2026 with the approval of the President of India.",
+    "doc_id": "106746128",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — 51st AGM Proceedings of CMPDIL along with Chairman Speech held on 17.08.2026",
+    "doc_id": "106747106",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of of Shri Molleti Ganapathi Rao [DIN- 11900656] as as Non- Executive Independent Director of the company w.e.f. August 19, 2026.",
+    "doc_id": "106750034",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Imposition of Fines by NSE & BSE",
+    "doc_id": "106757147",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — change in Management that shri Pradeep Kumar Sonkar transferred from existing position to Regional Institute -VI, Singrauli, CMPDIL(wef 15th September,2026)",
+    "doc_id": "106780793",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — change in Management that shri VM Kumar, appointed as SMP upon assuming charge as HoD(Civil) consequent to transfer of Shri Pradeep Kumar Sonkar to RI-VI, Singrauli w.e.f. September 15, 2026.",
+    "doc_id": "106780794",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — change in Management that shri Shashank Bhushan Tiwari, transferred from existing position to other subsidiary of CIL, to be released wef 12th October,2026",
+    "doc_id": "106780795",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Appointment — Appointment of M/S Sanjay Bajoria & Associates as Statutory Auditor of the company For FY 2026-2027",
+    "doc_id": "106783406",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Appointment — Reappointment of M/S Shome & Banerjee as Cost Accountant of the company for FY 2026-2027",
+    "doc_id": "106783465",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783490",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106817318",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Central Mine Planning & Design Institute Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826280",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026.",
+    "doc_id": "106826282",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "General Updates — Copy of Newspaper Publications for publication of Un-Audited Financial Results for the quarter / half-year ending 30th September'2026",
+    "doc_id": "106827823",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106842053",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — change in address of corporate office of RTA w.e.f. 01.12.2026",
+    "doc_id": "106870461",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Action(s) taken or orders passed — orders passed by the open court of the Hon'ble Customs, Excise and Service Tax Appellate Tribunal (CESTAT), Kolkata to set aside the Service Tax demand of &#8377;30.08 crore, along with interest and penalty.",
+    "doc_id": "106870845",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874398",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) taken or orders passed — imposition of FInes by NSE and BSE",
+    "doc_id": "106874559",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106877821",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106878430",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106878982",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Central Mine Planning & Design Institute (CMPDIL) is a consultancy in coal and mineral exploration, mine planning and engineering, environmental monitoring and geomatics. It works from a Ranchi headquarters and 7 Regional Institutes. Its main client is Coal India and its subsidiaries, which owed ₹738.16 crore of the ₹983.53 crore in trade receivables at 30 September 2026; the Ministry owed ₹177.24 crore and others ₹68.13 crore. In H1 FY2026-27 net sales were ₹1,074.68 crore, split as follows: Exploration ₹498.00 crore (about 46%), Planning & Design ₹219.47 crore (about 20%), Environment ₹181.81 crore (about 17%) and Geomatics ₹175.40 crore (about 16%).",
+  "new": [
+   {
+    "name": "Rare-earth (REE) and critical-mineral exploration",
+    "kind": "business_line",
+    "what": "The Government of Rajasthan has granted CMPDIL an exploration licence for the Nawatala Dewigarh rare-earth block in Barmer. The company says exploration there will start soon. In H1 it also signed an MoU with Duke University, USA, on critical minerals. This moves the company from mainly coal exploration towards non-coal critical minerals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Licence reported among Q1 FY2026-27 events (April–June 2026); exploration 'to soon start' as of the October 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no value, spend or revenue for the REE block or for the Duke University MoU.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, budget or target is stated. It cannot be set against the company's ₹2,430 crore of trailing four-quarter sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Exploration License granted by Govt. of Rajasthan to CMPDI for carrying out exploration activities under EL license in Nawatala Dewigarh REE block in Barmer Rajasthan."
+     },
+     {
+      "doc": "P1",
+      "quote": "Exploration to soon start in REE EL block won by CMPDI"
+     },
+     {
+      "doc": "P1",
+      "quote": "MoU signed with Duke University USA for collaboration in areas of critical minerals and sustainable development"
+     }
+    ],
+    "watch": "Exploration had not yet begun at the last filing, and the documents do not say how this licence will produce revenue or what it will cost."
+   },
+   {
+    "name": "Overseas consultancy: Tete East Coal Project DPR, Mozambique",
+    "kind": "geography",
+    "what": "CMPDIL signed an agreement with ICVL to prepare the Detailed Project Report for the Tete East coal project in Mozambique. This is consultancy work outside India for a client other than Coal India. The company already describes itself as a leader in the international arena, so this extends existing work rather than starting a new business.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY2026-27 (April–June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No contract value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given. A single DPR assignment cannot be sized against ₹2,430 crore of trailing sales from these documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Agreement signed with ICVL to provide consultancy regarding preparation of DPR for Tete East Coal Project at Mozambique, Africa."
+     }
+    ],
+    "watch": "The contract is unvalued, and it is not shown whether more overseas work will follow."
+   },
+   {
+    "name": "Nomination-basis work for NTPC Mining Ltd",
+    "kind": "customer_class",
+    "what": "In June 2026 CMPDIL signed a three-year MoU with NTPC Mining Ltd. The MoU is meant to help NTPC Mining award additional coal mining and allied assignments to CMPDIL on a nomination basis. Fees will be agreed project by project. This could widen the client base beyond Coal India.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "MoU dated 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The MoU states no direct financial commitment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company states that the MoU carries no direct financial commitment and that fees are to be mutually agreed per project, so there is nothing to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "Facilitate the award of additional coal mining and allied assignments to CMPDIL on a nomination basis. MoU does not involve any direct financial commitment."
+     }
+    ],
+    "watch": "An MoU without committed work may bring few or no actual assignments."
+   },
+   {
+    "name": "Coal gasification technology development with CSIR-CIMFR",
+    "kind": "technology",
+    "what": "In H1 FY2026-27 CMPDIL signed an MoU with CSIR-CIMFR to develop coal gasification technologies. This is a technology-development tie-up, not a revenue line. Separately, the company reports higher R&D/S&T job revenue in its Planning & Design segment.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "H1 FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "R&D/S&T jobs added ₹15.08 crore to Planning & Design sales in H1. The documents do not link that figure to gasification.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, budget or target is given for the gasification work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "MoU signed with CSIRCIMFR for development of Coal Gasification technologies"
+     }
+    ],
+    "watch": "This is an early-stage research MoU with no stated commercial plan."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Consultancy to prepare the Detailed Project Report for the Tete East Coal Project in Mozambique",
+    "customer": "ICVL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Agreement signed with ICVL to provide consultancy regarding preparation of DPR for Tete East Coal Project at Mozambique, Africa."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-14",
+    "kind": "mou",
+    "with": "Mineral Exploration and Consultancy Limited (MECL)",
+    "what": "Five-year MoU under which MECL carries out detailed exploration work assigned by CMPDIL, covering coal and other mineral blocks",
+    "opens": "Outsourced exploration capacity, including for non-coal minerals; it renews an arrangement dating back to FY2008-09",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "MoU executed with MECL for exploration activities in Coal and noncoal minerals."
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "mou",
+    "with": "NTPC Mining Limited",
+    "what": "Three-year MoU for consultancy on the development and operation of NTPC Mining's mines",
+    "opens": "Nomination-basis assignments from a coal miner outside the Coal India group",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "MoU does not involve any direct financial commitment."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "ICVL",
+    "what": "Agreement to prepare the DPR for the Tete East Coal Project, Mozambique",
+    "opens": "Overseas consultancy work",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Agreement signed with ICVL to provide consultancy regarding preparation of DPR for Tete East Coal Project at Mozambique, Africa."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "CSIR-CIMFR",
+    "what": "MoU to develop coal gasification technologies",
+    "opens": "A possible role in coal gasification technology",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "MoU signed with CSIRCIMFR for development of Coal Gasification technologies"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Duke University, USA",
+    "what": "Collaboration on critical minerals and sustainable development",
+    "opens": "Know-how in critical minerals",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "MoU signed with Duke University USA for collaboration in areas of critical minerals and sustainable development"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Government of Rajasthan",
+    "what": "Exploration licence for the Nawatala Dewigarh REE block, Barmer",
+    "opens": "Rare-earth exploration",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Exploration License granted by Govt. of Rajasthan to CMPDI for carrying out exploration activities under EL license in Nawatala Dewigarh REE block in Barmer Rajasthan."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Coal exploration drilling volumes are rising. FY2025-26 drilling beat its target, and Exploration sales rose 13% in H1 on departmental and outsourced drilling.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F006",
+    "quote": "The achievement of drilling in 2025-26 is 11.505 lakh m, which is 105% of the target and with a growth of about 14%."
+   },
+   {
+    "condition": "Higher diesel prices are raising the cost of materials used in drilling.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Cost of Materials Consumed increased by 4.64 Cr, driven primarily by higher Diesel prices alongwith increased consumption of Drilling Accessories and other tools."
+   },
+   {
+    "condition": "A salary revision for non-executive staff is adding to employee costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Employee Benefit Expenses grew by ₹4.64 Cr, primarily due to Non Executive Salary Revision Provision of ₹4.01 Cr."
+   }
+  ],
+  "summary": "CMPDIL is a coal-focused exploration and mining consultancy that depends heavily on Coal India. Its H1 FY2026-27 net sales grew 12% to ₹1,074.68 crore, and profit after tax rose 23% to ₹311.11 crore. Most of that growth came from more of the existing business: drilling, Planning & Design jobs, and higher interest on fixed deposits. The new items are small, early steps. The largest is an exploration licence for a rare-earth block in Rajasthan, where exploration had not yet started; it is supported by a critical-minerals MoU with Duke University. The others are a DPR assignment for a coal project in Mozambique, a nomination-basis MoU with NTPC Mining, and a coal gasification technology MoU with CSIR-CIMFR. None of these carries a stated value, revenue figure or target, so none can be sized against trailing sales of ₹2,430 crore, and the documents say nothing about their effect on margins. No order book is disclosed. Whether any of these moves will turn into meaningful revenue is still unproven.",
+  "nothing_new_because": null
+ }
+}

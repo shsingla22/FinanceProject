@@ -1,0 +1,885 @@
+{
+ "symbol": "TMB",
+ "stamp": "f0f919596834d283f19f6869201442c7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:57",
+ "usage": {
+  "input": 144900,
+  "output": 10638,
+  "seconds": 86
+ },
+ "cost_usd": 0.79236,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6501.0,
+   "sales_prev_ttm_cr": 5472.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1820.0,
+   "sales_growth_latest_quarter": 0.28803963198867666,
+   "opm_pct": 21.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 488
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106884115",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835161",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717170",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606327",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525097",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828353",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711812",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"TMB Celebrated its 104th Foundation Day (11.11.2025) in the august presence of Padma Shri. Dr. Mylswamy Annadurai, Moon Man of India, Former Director, ISRO\".",
+    "doc_id": "106441387",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106445358",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 19, 2025.",
+    "doc_id": "106450165",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — ''Opening of New Branch\"",
+    "doc_id": "106455161",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \" TMB Launches New Digital Platform (Finnone Neo) to Make Loan Processing and Approvals Faster and Simpler for Customers\".",
+    "doc_id": "106456079",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — the Revision in Repo Linked Lending Rate (RLLR) of the Bank",
+    "doc_id": "106472709",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472738",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — the press releases dated December 22, 2025, titled \"TMB partners with Rugr FinTech to accelerate UPI collection through hosted UPI Switch Tech Fini and TMB partners with Fin Meadows Technologies Private Limited to strengthen UPI infrastructure across India through their Tech Fini UPI Switch\".",
+    "doc_id": "106474763",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Change in Senior Management Personnel of the Bank",
+    "doc_id": "106478910",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106478965",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Press Release — a press release dated December 26, 2025, titled \"TMB Launches Online EPF Payment Facility\".",
+    "doc_id": "106479138",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Provisional Business Figures of the Bank as on 31st December, 2025",
+    "doc_id": "106485165",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485985",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Change in Senior Management Personnel of the Bank",
+    "doc_id": "106501224",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106508647",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Tamilnad Mercantile Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519218",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Unaudited Financial Results of the Bank for the Quarter Ended December 31, 2025\".",
+    "doc_id": "106520243",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — the Revision in Marginal Cost of Funds Based Lending Rate (MCLR) of the Bank",
+    "doc_id": "106523654",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106545761",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Cessation — Cessation of Mr.V.Jayaraman as Executive Vice President - Information Technology of the Bank w.e.f. March 05, 2026.",
+    "doc_id": "106550594",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106559177",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Monetary Demand raised by the Assessment Unit, Income Tax Department - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106560667",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — the Newspaper advertisement published for the proposed transfer of equity shares to Investor Education and Protection Fund",
+    "doc_id": "106562353",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Change in Management — the extension of service period of the Chief Risk Officer of the Bank.",
+    "doc_id": "106566197",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Intimation under Regulation 8(2) of SEBI (Prohibition of Insider Trading), Regulations, 2015",
+    "doc_id": "106566207",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106572457",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Monetary Demand raised by the Assessment Unit, Income Tax Department - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106575565",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Monetary Demand raised by the Assessment Unit, Income Tax Department - Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106575606",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Provisional Business Figures of the Bank as on 31st March, 2026",
+    "doc_id": "106577382",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Tamilnad Mercantile Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600999",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Audited Financial Results for the Quarter and Financial Year Ended March 31, 2026\".",
+    "doc_id": "106601748",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — rectification order received from the Income Tax Department under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106623413",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106630876",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106643646",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106645203",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 05, 2026 -Intimation of 104th Annual General Meeting of the Bank and Record date for the proposed dividend",
+    "doc_id": "106656328",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Management — change in Senior Management Personnel of the Bank",
+    "doc_id": "106656382",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — the Revision in Marginal Cost of Funds Based Lending Rate (MCLR) of the Bank",
+    "doc_id": "106656900",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR) for FY 2025-26 .",
+    "doc_id": "106667153",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106668919",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106680110",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Provisional Business Figures of the Bank as on 30th June, 2026",
+    "doc_id": "106683493",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — the Revision in Marginal Cost of Funds Based Lending Rate (MCLR) of the Bank",
+    "doc_id": "106687292",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106696973",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Action(s) taken or orders passed — the order passed by the Appellate Tribunal under SAFEMA, New Delhi",
+    "doc_id": "106697689",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Action(s) taken or orders passed — the order passed by the Appellate Tribunal under SAFEMA, New Delhi",
+    "doc_id": "106700592",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — 'Change in Email Domain of the Bank'.",
+    "doc_id": "106705575",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Tamilnad Mercantile Bank Limited has submitted to the Exchange, the Unaudited financial results of the Bank for the period ended Jun 30, 2026.",
+    "doc_id": "106711731",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Unaudited Financial Results for the Quarter Ended June 30, 2026.\".",
+    "doc_id": "106712564",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106757321",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106799940",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Provisional Business Figures of the Bank as on 30th September, 2026",
+    "doc_id": "106804592",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106805709",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — the revision in Repo Linked Lending Rate (RLLR) of the Bank",
+    "doc_id": "106810050",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106812411",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Tamilnad Mercantile Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828320",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Unaudited Financial Results of the Bank for the Quarter and Half Year Ended September 30, 2026\".",
+    "doc_id": "106829163",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — the Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Awards bagged at Oracle Excellence Awards 2026",
+    "doc_id": "106833919",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — the Clarification on ECL framework data provided in the Investor / Analyst presentation on the Unaudited Financial Results of the Bank for the quarter and half-year ended September 30, 2026",
+    "doc_id": "106836238",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — the Revision in Marginal Cost of Funds Based Lending Rate (MCLR) of the Bank",
+    "doc_id": "106851681",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — \"Opening of New Branches\"",
+    "doc_id": "106854082",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — the Celebration of the 105th Foundation Day of the Bank today (11.11.2026) in the august presence of Shri C. P. Radhakrishnan, Hon'ble Vice President of India, as the Chief Guest, and Shri Rajendra Vishwanath Arlekar, Hon'ble Governor of Tamil Nadu, as the Guest of Honour",
+    "doc_id": "106855336",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Authorisation for Key Managerial Personnel (KMP) for the purpose of Determining Materiality of Events or Information",
+    "doc_id": "106877934",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — \"Opening of New Branch",
+    "doc_id": "106877955",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — the revision in Repo Linked Lending Rate (RLLR) of the Bank",
+    "doc_id": "106878958",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — \"Opening of New Branch\"",
+    "doc_id": "106884880",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tamilnad Mercantile Bank is a Thoothukudi-based old private-sector bank with 631 branches as of 30 September 2026, 171 of them outside Tamil Nadu. It takes deposits (₹69,546 crore, CASA 25.35%) and lends ₹60,691 crore. By segment, lending is Agriculture ₹25,094 crore (41.35%), MSME ₹17,267 crore (28.45%), Retail ₹14,886 crore (24.53%) and Others ₹3,444 crore (5.67%). Gold (jewel) loans of ₹29,280 crore, split across the agri and retail books, make up about 48% of advances. Sales here means interest income, which was ₹1,820 crore in Q2 FY27, up 28.8% year on year.",
+  "new": [
+   {
+    "name": "Jewel (gold) loan book scaled to about half of all lending",
+    "kind": "business_line",
+    "what": "Gold loans are an old product for the bank. Rising gold prices in FY26 and FY27 turned them into the main growth driver: the portfolio rose from ₹21,022 crore in Q2 FY26 to ₹29,280 crore in Q2 FY27, about 48% of advances. Management treats a board-level cap of 50% as a hard limit. After the gold price fell sharply, especially on 26 November 2026, the bank expects growth in this book to slow, and on the 10 December call it set out its LTV cushions and recovery work.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Rapid growth through FY26 (retail, largely gold, up 62.33% YoY at March 2026), continuing into H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The 50% threshold is an internal board-level benchmark for the Jewel Loan portfolio, and we have no intention of breaching it.",
+     "market": null
+    },
+    "numbers_note": "Portfolio ₹29,280 crore, 48.24% of advances, as of 30.09.2026 (P1/T2). No interest income figure is given for gold loans alone, so share of sales is left null. ROA has been stated three ways: 2.05% (April 2026 call), 2.89% (P1 slide) and about 2.8% (T1). Under T1, consumption gold loans are about ₹5,409 crore (18%) and income-generating loans about four-fifths of the book.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Gold loans are already about 48% of the ₹60,691 crore loan book and earn a 10.69% yield, against about 10.32% for advances overall. They therefore make up roughly half of interest income. The 50% board cap limits how far that share can rise, so it should stay large rather than grow.",
+    "earnings_effect": "Higher margin than the rest of the bank: management puts the jewel loan ROA at about 2.8% against about 2.18% for the bank as a whole. It says pricing will not be cut, but income growth from this book will slow.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Jewel Loan portfolio currently accounts for approximately 48% of total advances."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Jewel Loan portfolio delivers an ROA of approximately 2.8%, making it an attractive business for the bank."
+     },
+     {
+      "doc": "T1",
+      "quote": "The current number of breached accounts stands at approximately 28,450."
+     }
+    ],
+    "watch": "Gold has fallen from about $5,608 to about $3,764 an ounce. A further 10% drop would leave about ₹27 crore of loans above the value of the gold securing them, and renewals will now bring lower loan amounts, so both growth and asset quality could suffer."
+   },
+   {
+    "name": "MSME lending revival on a new centralised credit platform (CMCs, LOS/LMS, Business Rules Engine)",
+    "kind": "technology",
+    "what": "In November 2025 the bank moved MSME and other non-gold credit to Credit Management Centres running a new loan origination and management system from Nucleus Software. A Business Rules Engine is being added for loans below ₹50 lakh. MSME advances had been shrinking in Q1 FY26; they grew 23.62% YoY to ₹17,267 crore by September 2026. Management is counting on MSME and retail to offset the slowdown in gold loans.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "LOS and first CMC launched 27 November 2025; LMS Phase 1 rolled out 26 November 2026, Phases 2–3 in testing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 23.62,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 280,
+     "target": "We expect MSME and other non-Jewel Loan segments to increasingly contribute to overall advances growth.",
+     "market": null
+    },
+    "numbers_note": "Growth is the YoY rise in MSME advances (₹17,267 crore, 28.45% of advances). The ₹280 crore capex is the bank's total FY27 IT budget, not MSME-specific spending.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "MSME already makes up 28.45% of advances, about ₹17,267 crore of ₹60,691 crore, and is growing at 23.62% against a guided ~22% for the whole bank. Its share should stay above 25%.",
+    "earnings_effect": "Management expects MSME ROA (2.58% at March 2026) to fall as the book widens, because finer pricing is needed to win new customers. This is lower than the gold loan ROA.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "If you look at the MSME, as I promised, has inched up and today stands at 23.62%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The BRE is ready for both new MSME accounts and renewals."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, ROA in MSME advances from 2.58% that we have showcased is going to come down."
+     }
+    ],
+    "watch": "Fast growth in a less-seasoned, lower-priced MSME book could raise slippages. MSME already carries the highest NPA ratio among the core segments, at 0.91%."
+   },
+   {
+    "name": "Co-lending with NBFCs",
+    "kind": "partnership",
+    "what": "The bank is building a co-lending and pool-purchase platform and has signed one NBFC tie-up. Management said real volumes would come only once the platform is in place. The Q2 FY27 presentation lists the co-lending platform under technology but gives no volumes.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Platform under construction from early 2026; one NBFC tie-up signed",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "And you will see some co-lending space expansion happening in the next year.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes, targets or partner sizes are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Co-lending is one area that we are trying to get into."
+     },
+     {
+      "doc": "T5",
+      "quote": "though we have a tie-up already, we have already started up on the tie-up with NBFCs, we have already done one tie-up."
+     }
+    ],
+    "watch": "The later calls give no further progress, and co-lending carries the NBFC partners' credit risk."
+   },
+   {
+    "name": "UPI merchant acquiring via hosted UPI switch and payment aggregators",
+    "kind": "technology",
+    "what": "In December 2025 the bank set up a hosted UPI switch (TechFini, bought from Fin Meadows Technologies). It also made Rugr FinTech a referral partner to bring in RBI-licensed payment aggregators who would route UPI merchant collections through TMB. This is a fee and float business the bank was not in before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No transaction volumes, fee income or targets are given in any document.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "This initiative leverages TMB’s Hosted UPI Switch – TechFini, procured from Fin Meadows Technologies Pvt. Ltd., to deliver a secure, scalable, and compliant UPI acquiring infrastructure."
+     }
+    ],
+    "watch": "None of the calls mention it, and a November 2025 RBI penalty for indirectly charging UPI payers shows the area carries compliance risk."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-27",
+    "kind": "technology_tie_up",
+    "with": "Nucleus Software (Noida)",
+    "what": "New Loan Origination System (Finnone Neo) and the first Credit Management Centre",
+    "opens": "Centralised, faster MSME and retail loan processing that supports the MSME revival",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "In this technology collaboration, the Bank has partnered with “Nucleus Software” based at Noida."
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "partnership",
+    "with": "Rugr FinTech Private Limited",
+    "what": "Referral partner to bring payment aggregators onto TMB's UPI switch",
+    "opens": "UPI merchant-collection (acquiring) business",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "announced its strategic engagement with Rugr FinTech Private Limited (Rugr) as a referral partner to source RBI-licensed Payment Aggregators (PAs) for UPI merchant collections."
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "technology_tie_up",
+    "with": "Fin Meadows Technologies Pvt. Ltd.",
+    "what": "Hosted UPI switch TechFini",
+    "opens": "UPI acquiring infrastructure",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "This initiative leverages TMB’s Hosted UPI Switch – TechFini, procured from Fin Meadows Technologies Pvt. Ltd., to deliver a secure, scalable, and compliant UPI acquiring infrastructure."
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "partnership",
+    "with": "Employees’ Provident Fund Organisation (EPFO)",
+    "what": "Online EPF payment collection through TMB internet banking",
+    "opens": "Government collection business and related float",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "today announced the successful launch of online collection of Employees’ Provident Fund (EPF) payments through its Internet Banking platform, with direct integration between the EPFO portal and TMB’s Internet Banking application."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An NBFC (not named)",
+    "what": "Co-lending tie-up",
+    "opens": "Lending through NBFC partners",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "though we have a tie-up already, we have already started up on the tie-up with NBFCs, we have already done one tie-up."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "partnership",
+    "with": "TransUnion CIBIL",
+    "what": "Tie-up being set up to monitor jewel loan borrowers' credit scores",
+    "opens": "Better risk monitoring of the gold loan book",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have initiated the process of entering into a tie-up with TransUnion CIBIL to monitor the credit scores of these customers."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Manipal BFSA Academy",
+    "what": "Training of locally hired probationary officers",
+    "opens": "Staffing for expansion outside Tamil Nadu",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In fact, we have already a tie-up with Manipal BFSA Academy to train them."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A sharp fall in gold prices cuts the LTV cushion on the gold book, lowers loan amounts at renewal and slows gold loan growth.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Gold prices touched an all-time high of approximately $5,608 per ounce on 28 January and have subsequently corrected to around $3,764 per ounce, where they have been hovering between $3,700 and $3,800 over the last few days."
+   },
+   {
+    "condition": "The Expected Credit Loss provisioning framework starts on 1 April 2027. The bank estimates a ₹385 crore impact, of which ₹304 crore is already covered.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F059",
+    "quote": "The ECL framework becomes applicable only from April 1, 2027, with the impact eligible for recognition through retained earnings or phased over five years from FY28, in accordance with RBI regulations."
+   },
+   {
+    "condition": "Higher policy rates reprice the bank's floating-rate loans upward.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we expect some benefit as loans reset over the next three months"
+   },
+   {
+    "condition": "Stronger competition for deposits is pushing up the cost of funds; cost of deposits rose to 5.85%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have observed some banks becoming more aggressive in mobilising deposits, and we are monitoring the resulting competitive environment."
+   },
+   {
+    "condition": "New IRDAI norms cut insurance distribution commission by about 20%, on a small base of ₹9 crore in H1.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, the impact is approximately 20%, which won't be more than made up of incremental business."
+   }
+  ],
+  "summary": "Little at TMB is truly new; the story is an old business that has grown large. Gold loans have expanded to ₹29,280 crore, about 48% of advances, earn an ROA near 2.8%, and drove record profit of ₹451 crore in Q2 FY27. That book is now under pressure. Gold has fallen about a third from its January peak, about 28,450 accounts breach internal LTV limits, and management expects jewel loan growth to slow, though it keeps guidance for about 22% advance growth, NIM of about 4.1%, ROA above 2% and NPA below 1%. The main offset is a revived MSME book of ₹17,267 crore, up 23.62% YoY, built on new Credit Management Centres and a new loan origination and management platform from Nucleus Software; management itself expects MSME returns to fall as the book widens. Genuinely new lines, namely co-lending with an NBFC and a UPI acquiring switch with Rugr FinTech and Fin Meadows, are at an early stage with no figures, so their potential cannot be sized. Unproven is whether MSME and retail can replace gold loan growth without hurting margins or asset quality while deposit costs rise and ECL provisioning begins.",
+  "nothing_new_because": null
+ }
+}

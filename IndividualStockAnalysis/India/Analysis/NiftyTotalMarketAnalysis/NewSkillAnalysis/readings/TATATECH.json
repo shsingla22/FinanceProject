@@ -1,0 +1,879 @@
+{
+ "symbol": "TATATECH",
+ "stamp": "07831e732d2a7b558f518ce3fc730c79",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:29",
+ "usage": {
+  "input": 92406,
+  "output": 17021,
+  "seconds": 130
+ },
+ "cost_usd": 0.7100440000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6302.0,
+   "sales_prev_ttm_cr": 5170.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1699.0,
+   "sales_growth_latest_quarter": 0.28420256991685555,
+   "opm_pct": 16.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 296
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821501",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106704903",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615057",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106501223",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106865721",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817334",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — completion of acquisition of ES-Tec GmbH and its subsidiaries",
+    "doc_id": "106455968",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Resignation — resignation of Ms. Savitha Balachandran as CFO and KMP of the company w.e.f. close of business hours on December 30, 2025.",
+    "doc_id": "106457031",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Appointment — appointment of Mr. Uttam Gujrati as Chief Financial Officer of the company w.e.f. December 31, 2025.",
+    "doc_id": "106457042",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459231",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482419",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Tata Technologies Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106499110",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Press Release- unaudited financial results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106499142",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — appointment of Mr. Dhiman Gupta as Non- Executive Director of the company w.e.f. January 16, 2026.",
+    "doc_id": "106499248",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Resignation — Resignation of Resignation of Mr. Balaje Rajan as Non- Executive Director of the company w.e.f. close of business hours on January 15, 2026.",
+    "doc_id": "106499256",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Resignation — Resignation of Mr. Vikrant Gandhe as Company Secretary, Compliance Officer & Key Managerial Personnel of the company w.e.f. close of business hours on January 16, 2026.",
+    "doc_id": "106499263",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — disclosure under regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 authorising KMPs to determine Materiality of events or information.",
+    "doc_id": "106499400",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Tata Technologies announces winners of InnoVent 2026, focused on Smart Mobility; offers career opportunities to all finalists\".",
+    "doc_id": "106506004",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Grant of Stock Options Under 'Tata Technologies Limited Share Based Long Term Incentive Scheme 2022",
+    "doc_id": "106512107",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release- Tata Technologies showcases WATTSync s readiness for India s Battery Aadhaar ecosystem, aligning with global battery passport standards\".",
+    "doc_id": "106527600",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a \"Press Release: Tata Technologies and WITTENSTEIN High Integrity Systems announce strategic partnership to advance Software-Defined Vehicle development\".",
+    "doc_id": "106547780",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Appointment — Appointment of Mr Raghav Mulay as Company Secretary, Compliance Officer & KMP of the company w.e.f. April 14, 2026.",
+    "doc_id": "106589556",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Management — change in role of SMP",
+    "doc_id": "106589567",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Authorization of Key Managerial Personnel to Determine Materiality of Events or Information",
+    "doc_id": "106589568",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for approval of audited financial results for financial year ended March 31, 2026 and recommendation of final and special dividend",
+    "doc_id": "106608287",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Financial results for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106608310",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Frost & Sullivan Awards Tata Technologies 2026 Company of the Year in Autonomous Vehicle Engineering\".",
+    "doc_id": "106627114",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Intimation of 32nd Annual General Meeting and Record Date",
+    "doc_id": "106648066",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled - Tata Technologies secures SAP PartnerEdge Sell authorization, helps strengthen enterprise and AI-led transformation capabilities.",
+    "doc_id": "106650591",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — letters being sent to those Shareholders whose e-mail IDs are not registered with Company.",
+    "doc_id": "106654796",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Tata Technologies launches the 4th edition of InnoVent hackathon for engineering students, in collaboration with Emerson and Amazon Web Services (AWS), focused on AI at the Edge \".",
+    "doc_id": "106655025",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Tenneco LLC and Tata Technologies Strengthen Global Partnership for Mobility Transformation\".",
+    "doc_id": "106683555",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Tata Technologies Limited has submitted to the Exchange, the unaudited financial results for the period ended June 30, 2026.",
+    "doc_id": "106701656",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106701662",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "News Verification — The Exchange has sought clarification from Tata Technologies Limited with respect to recent news item captioned Tata Tech shares rise 7% as report says Honda outsourced new vehicle programme to company to cut costs. The response from the Company is awaited.",
+    "doc_id": "106730525",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "News Verification — The Exchange has sought clarification from Tata Technologies Limited with respect to recent news item captioned Tata Tech shares rise 7% as report says Honda outsourced new vehicle programme to company to cut costs. The response from the Company is attached.",
+    "doc_id": "106730825",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106730834",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Tata Technologies Limited with respect to recent news item captioned Why are Tata group stocks falling today? TTML, Tata Chem, TMPV dip up to 5%. The response from the Company is awaited.",
+    "doc_id": "106800499",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "News Verification — The Exchange has sought clarification from Tata Technologies Limited with respect to recent news item captioned Why are Tata group stocks falling today? TTML, Tata Chem, TMPV dip up to 5%. The response from the Company is attached.",
+    "doc_id": "106801708",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Tata Technologies Limited has submitted to the Exchange, the Outcome of Board Meeting for Unaudited Standalone and Consolidated Financial Results for the period ended September 30, 2026.",
+    "doc_id": "106817285",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106817328",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Clarification on Machine Readable Form / Legible copy of Financial Results submitted for the period ended September 30, 2026'.",
+    "doc_id": "106876786",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Technologies is a global engineering services and digital company. It designs and develops vehicles, aircraft parts and industrial machinery for manufacturers, mainly automotive OEMs. Its anchor customers are Tata group companies JLR and Tata Motors, and it also serves BMW, Volkswagen (through ES-Tec), Airbus and others. Sales have two segments. Services made about 80% of operating revenue in Q2 FY27 (₹1,356 crore of ₹1,699 crore). Technology Solutions, which covers PLM software products and an education business, made about 20% (₹343 crore). Within services, automotive was about 80% and non-automotive (aerospace and industrial heavy machinery) about 20%. Anchor accounts were 48.9% of services revenue in Q1 FY27, and about 65% of services revenue was delivered offshore.",
+  "new": [
+   {
+    "name": "Turnkey full-vehicle programs for large traditional OEMs, led by a US$138 million European luxury win",
+    "kind": "order",
+    "what": "The company develops whole vehicles end to end, from concept to launch, for large established OEMs. It earlier did this mainly for its anchor customers and for volatile new-energy start-ups. It won a full-vehicle program in Q3 FY26 and a Japanese OEM program in April 2026. In Q2 FY27 it won a US$138 million program covering two vehicles for a European luxury OEM, which management calls a landmark. That program runs for about two and a half years and is ramping in H2 FY27. Management sees these programs as an entry point to sell engineering, software and digital work over the life of each product.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First full-vehicle win in 18 months came in Q3 FY26 (December 2025 quarter). The US$138 million program was won in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1318,
+     "capex_cr": null,
+     "target": "Management expects these programs to make a more meaningful contribution in the second half of FY27.",
+     "market": "Full-vehicle programs typically run 18 to 36 months with deal values in the tens of millions of dollars (T3)."
+    },
+    "numbers_note": "US$138 million is converted at about ₹95.5 per US$. This rate is implied by P2, where Q2 FY27 revenue was ₹16,988 million against US$177.9 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "US$138 million over about 2.5 years is roughly US$55 million (about ₹525 crore) a year. That is about 8% of trailing sales of ₹6,302 crore, before counting the Japanese and other full-vehicle programs, whose values are not stated.",
+    "earnings_effect": "In the mobilisation phase these programs need upfront investment in talent and readiness, which management said caused near-term margin dilution in Q1 FY27. Higher subcontracting costs during ramp-ups were also flagged in Q2. Management expects margins to expand in H2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These included a landmark US$138 million full vehicle engineering program with a leading European luxury automotive OEM, spanning two vehicle programs."
+     },
+     {
+      "doc": "T4",
+      "quote": "in the third quarter, we won the first full vehicle program that we, as an organization, have won in the last 18 months."
+     },
+     {
+      "doc": "T2",
+      "quote": "While these investments created some near-term margin dilution, they are critical to successfully scaling these multiyear programs and capturing the growth opportunity ahead."
+     }
+    ],
+    "watch": "Revenue from these programs is only starting to ramp, and fixed-term turnkey programs carry execution and follow-on risk, as management acknowledged from its earlier new-energy-vehicle work."
+   },
+   {
+    "name": "Entry into Japan through a full-vehicle program for a Japanese OEM",
+    "kind": "geography",
+    "what": "In April 2026 the company won a full-vehicle program with a leading Japanese automotive OEM, a customer it had no prior relationship with in this space. Management calls this its entry into the Japanese market at meaningful scale. The program was ramping during FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The deal value is not stated. T3 says full-vehicle programs typically have deal values in the tens of millions of dollars.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, revenue or target is given for the Japanese program or for Japan as a market.",
+    "earnings_effect": "Not stated separately. It is part of the full-vehicle ramp-ups that required upfront investment.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The second one is a Full-Vehicle Program with a leading Japanese automotive OEM, marking our entry into the Japanese market at a meaningful scale and further strengthening our Asia footprint."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've not done a great deal in Japan in the past."
+     }
+    ],
+    "watch": "This is one customer and one program, and the documents do not yet show follow-on Japanese business."
+   },
+   {
+    "name": "Aerospace as a second growth engine (Airbus and North American propulsion customers)",
+    "kind": "business_line",
+    "what": "Aerospace has grown from a small base into a growth vertical. Work includes engineering, manufacturing engineering, MRO and digital, mainly for Airbus through the EMES3 supplier program, plus North American engine makers and Air India MRO. Revenue was about US$10.2 million in Q1 FY27, up 38.1% year on year. Management targets about US$100 million in the next two to three years and hopes to take part in Airbus's planned new single-aisle aircraft.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last four to five years. Revenue doubled for four consecutive years from a low base.",
+    "numbers": {
+     "revenue_cr": 97,
+     "revenue_period": "Q1 FY27 (quarter to June 2026)",
+     "share_of_sales_pct": 5.8,
+     "growth_pct": 38.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the next couple of 3 years, I think that we can trend very successfully towards the $100 million target for Aerospace",
+     "market": "Airbus EMES3 program: 17 engineering services organizations that compete for $1 billion of outsourced spend every year."
+    },
+    "numbers_note": "US$10.2 million is converted at about ₹94.9 per US$, implied by Q1 FY27 revenue of ₹16,646 million against US$175.4 million. The 5.8% share is US$10.2 million divided by US$175.4 million total Q1 revenue. The US$100 million target equals about ₹950 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A US$100 million target (about ₹950 crore) is about 15% of today's trailing sales of ₹6,302 crore. If total sales keep growing at the double-digit rate management guides to, it would be closer to 10%, so the band sits at the upper edge of 5 to 10%.",
+    "earnings_effect": "Not stated. Management says differentiation in aerospace rests on trust and execution, not low-cost delivery.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our Aerospace revenues grew to approximately $10.2 million. This was up 6.4% Q-o-Q and 38.1% Y-o-Y."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I certainly think in the next couple of 3 years, I think that we can trend very successfully towards the $100 million target for Aerospace."
+     },
+     {
+      "doc": "T1",
+      "quote": "Over time, we believe aerospace can become a meaningful contributor to both growth and diversification."
+     }
+    ],
+    "watch": "Growth slowed from doubling each year to 38% year on year, and the business still leans on Airbus as its flagship account."
+   },
+   {
+    "name": "ES-Tec acquisition (Germany, Volkswagen, embedded/SDV engineering)",
+    "kind": "acquisition",
+    "what": "In November 2025 the company bought 100% of ES-Tec GmbH. ES-Tec gives it a large relationship with the Volkswagen Group in embedded electronics and software-defined vehicle (SDV) engineering, and fills what management called a strategic gap in Germany. ES-Tec contributed about US$9 million in Q4 FY26. Its demand has since been subdued because its largest German customer is restructuring. Management expects more softness in Q3 FY27 and stabilisation in 2027.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed 27 November 2025",
+    "numbers": {
+     "revenue_cr": 83,
+     "revenue_period": "Q4 FY26 (quarter to March 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We fully expect ES-Tec to not only bounce back, but to be an integral part of the globalization plans that we are building for not just VW",
+     "market": "VW is the largest ER&D spender in the automotive sector (T4)."
+    },
+    "numbers_note": "US$9 million is converted at about ₹92 per US$, implied by Q4 FY26 services revenue of ₹12,196 million against US$132.6 million. In Q2 FY27, reported revenue growth of 28.4% against organic growth of 25.1% implies a smaller inorganic contribution, but the company does not disclose ES-Tec revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About US$9 million a quarter (about ₹330 crore a year) is about 5% of trailing sales of ₹6,302 crore. Demand is currently subdued and group sales are growing, which points to 2 to 5% unless cross-selling into VW succeeds.",
+    "earnings_effect": "Not stated directly. ₹24 crore of one-time acquisition costs were booked in Q3 FY26, and Germany softness is cited as a drag on margin expansion.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, ES-Tec contribution in quarter 4 has been about $9 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Demand at ES-Tec remains subdued, particularly from its largest customer in Germany."
+     }
+    ],
+    "watch": "Its biggest customer, VW, is cutting headcount, so the promised recovery and cross-sell synergies are not yet proven."
+   },
+   {
+    "name": "BMW TechWorks India joint venture",
+    "kind": "partnership",
+    "what": "This is a joint venture with BMW, based in India, that does software-led automotive engineering. It has grown past 2,000 engineers. Its revenue is not consolidated; the company books its share of profit plus deferred income. Management says it has opened direct framework agreements with BMW in Europe, and that BMW keeps investing in it while cutting staff in Germany.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Announced about 18 months before May 2026, per T3",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 115,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The JV is equity-accounted. Its total contribution in Q2 FY27 was ₹19.7 crore: share of profit of ₹11.4 crore (up 115% year on year) plus ₹8.3 crore deferred income. That compares with group PBT of ₹242 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "JV revenue is not part of consolidated sales, so its direct sales effect is nil. Its effect shows in profit, at about ₹19.7 crore a quarter or roughly 8% of PBT.",
+    "earnings_effect": "Positive and growing. It adds to profit through share of profit and deferred income, and management says it is ahead of expectations.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Quarter two, our share of profit from BMW TechWorks India increased 20% sequentially and 115% year-on-year to INR 11.4 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "BMW TechWorks continues to scale successfully and has now crossed the milestone of 2,000 engineers."
+     }
+    ],
+    "watch": "The benefit flows through profit, not sales, and depends on BMW's continued commitment to the India set-up."
+   },
+   {
+    "name": "Tenneco US$100 million, 5-year transformation engagement",
+    "kind": "order",
+    "what": "This is a 5-year engagement with Tenneco, signed on 30 June 2026. It goes beyond engineering into program management, supply-chain development, process optimisation and digital transformation. Most of it is new business. Ramp-up started in Q2 FY27 and is expected to scale toward the end of calendar 2026 and into FY28. Management calls it a blueprint for work across the automotive supply chain.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Signed 30 June 2026; execution began in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 955,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$100 million is converted at about ₹95.5 per US$, implied by P2. It includes a small element of renewal of existing business.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "US$100 million over 5 years is about US$20 million (about ₹190 crore) a year, or about 3% of trailing sales of ₹6,302 crore.",
+    "earnings_effect": "Management said the ramp-up will bring in additional headcount and therefore additional cost. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The most significant win was our $100 million strategic engagement with Tenneco, which expands our relationship beyond traditional engineering services into a multiyear transformation program spanning engineering, digital technologies, AI-enabled processes and operational modernization."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's a 5-year deal, and there is a certain small element of renewal in terms of existing business because we're wrapping that into the deal, but the majority of this deal is new business."
+     }
+    ],
+    "watch": "This is the company's first large operations-transformation deal, and its ramp pace and margins are not yet visible."
+   },
+   {
+    "name": "End-to-end platform development for a North American commercial vehicle maker",
+    "kind": "order",
+    "what": "In Q2 FY27 a leading North American commercial vehicle manufacturer chose the company to lead end-to-end development of a new vehicle platform. The scope includes the digital SDV infrastructure for the platform. This extends the full-vehicle model into commercial vehicles in North America.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value or revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "A leading North American commercial vehicle manufacturer has selected Tata Technologies to lead the end-to-end development of a new vehicle platform and support the associated digital ecosystem."
+     }
+    ],
+    "watch": "The size and timing of revenue are undisclosed."
+   },
+   {
+    "name": "Embedded software and software-defined vehicle engineering",
+    "kind": "product",
+    "what": "Embedded software and SDV engineering have become a fast-growing part of services. Revenue in this line grew at a 60% CAGR over three years and rose 8.5% quarter on quarter in Q1 FY27. ES-Tec, a SAFE RTOS partnership with WITTENSTEIN and new SDV wins add to it. Management describes this work as more recurring and less cyclical than mechanical turnkey programs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last three years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 8.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The growth figure is quarter on quarter in dollar terms for Q1 FY27. No absolute revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives growth rates but no revenue for this line.",
+    "earnings_effect": "Management says it enhances earnings stability and margin defensibility. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Revenue from our Embedded Software segment has grown at a solid 60% CAGR in the last 3 years."
+     },
+     {
+      "doc": "T4",
+      "quote": "Over time, this transition enhances both earnings stability and margin defensibility."
+     }
+    ],
+    "watch": "No absolute size is disclosed, so its weight in sales cannot be checked."
+   },
+   {
+    "name": "AI-native delivery (chromosome.ai / Chromosome AI platform)",
+    "kind": "technology",
+    "what": "The company has built a proprietary AI platform and has nearly 1,000 associates building and deploying AI agents across engineering and business processes. Management says it is moving from AI-assisted to AI-native delivery to cut development time and cost. It describes AI as both a margin lever and a selling point.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing through FY26 and FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "AI is a delivery tool, not a separately reported revenue line.",
+    "earnings_effect": "Management presents AI as a margin lever, with aggressive unit-cost targets built into its margin plan. No quantified effect is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, nearly 1,000 Tata Technologies associates are developing and deploying AI agents across our engineering and business processes."
+     },
+     {
+      "doc": "T2",
+      "quote": "We see AI as both a margin lever and as a strategic differentiator"
+     }
+    ],
+    "watch": "The margin benefit is asserted but not measured, and AI could also reduce billable effort."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-14",
+    "what": "Full-vehicle engineering program covering two vehicles; about two and a half years",
+    "customer": "Leading European luxury automotive OEM (name confidential)",
+    "value_cr": 1318,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "These included a landmark US$138 million full vehicle engineering program with a leading European luxury automotive OEM, spanning two vehicle programs."
+   },
+   {
+    "date": "2026-07-01",
+    "what": "5-year engineering, digital and operational transformation engagement (₹955 crore at about ₹95.5/US$)",
+    "customer": "Tenneco LLC",
+    "value_cr": 955,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "Tenneco LLC and Tata Technologies Strengthen Global Partnership for Mobility Transformation- A $100 Million Strategic Engagement"
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Full-vehicle program; the company's entry into Japan",
+    "customer": "Leading Japanese automotive OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The second one is a Full-Vehicle Program with a leading Japanese automotive OEM, marking our entry into the Japanese market at a meaningful scale and further strengthening our Asia footprint."
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Multi-year ownership of enterprise PLM service transformation and operations",
+    "customer": "European luxury automotive OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The first one involves a large multi-year partnership with a European luxury automotive OEM to own their enterprise PLM service transformation and operations across all their product domains"
+   },
+   {
+    "date": "2026-10-14",
+    "what": "End-to-end development of a new vehicle platform and its digital ecosystem",
+    "customer": "Leading North American commercial vehicle manufacturer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "A leading North American commercial vehicle manufacturer has selected Tata Technologies to lead the end-to-end development of a new vehicle platform and support the associated digital ecosystem."
+   },
+   {
+    "date": "2026-01-16",
+    "what": "Strategic full-vehicle program, the first full-vehicle win in 18 months",
+    "customer": "Global automotive OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We secured a strategic full vehicle program with a global automotive OEM, reinforcing our position as a trusted partner for end-to-end product development."
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Taking over responsibility for a strategic engineering center",
+    "customer": "North American Tier 1 supplier",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "A North American Tier 1 has selected Tata Technologies to assume responsibility for a strategic engineering center, reflecting growing customer confidence in our delivery capabilities."
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Range Extender Vehicle program",
+    "customer": "Leading global OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In automotive, we deepened our relationship with a leading global OEM through a Range Extender Vehicle program"
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Systems, software and embedded engineering engagement",
+    "customer": "Leading North American industrial equipment manufacturer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also secured a strategic engagement with a leading North American industrial equipment manufacturer, expanding our role across systems engineering, software engineering and embedded software development."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-27",
+    "kind": "acquisition",
+    "with": "ES-Tec GmbH and subsidiaries",
+    "what": "Acquisition of 100% of the shares through the Singapore subsidiary",
+    "opens": "Germany, the Volkswagen Group relationship, and embedded/SDV engineering capacity",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "the acquisition of 100% shareholding of ES-Tec GmbH, and its subsidiaries (collectively, ES-Tec Group) through the Company"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "BMW (BMW TechWorks India)",
+    "what": "India-based engineering joint venture with more than 2,000 engineers",
+    "opens": "Access to BMW programs and direct framework agreements with BMW in Europe",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Our joint venture with BMW continues to perform strongly and remains ahead of our expectations."
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "partnership",
+    "with": "Tenneco LLC",
+    "what": "US$100 million, 5-year strategic engagement",
+    "opens": "Operations, supply-chain and digital transformation work beyond engineering",
+    "value_cr": 955,
+    "doc": "F026",
+    "quote": "Tenneco LLC and Tata Technologies Strengthen Global Partnership for Mobility Transformation- A $100 Million Strategic Engagement"
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "technology_tie_up",
+    "with": "WITTENSTEIN High Integrity Systems",
+    "what": "Integration of SAFE RTOS into the company's automotive software stack",
+    "opens": "Functional-safety-certified SDV offerings, such as ISO 26262",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Tata Technologies and WITTENSTEIN High Integrity Systems entered a strategic partnership to accelerate Software-Defined Vehicle (SDV) development"
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "licence",
+    "with": "SAP",
+    "what": "SAP PartnerEdge Sell authorization",
+    "opens": "Reselling and implementing SAP Cloud ERP and SAP Business AI in India and the US",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "that it has secured SAP PartnerEdge Sell authorization across India and the United States"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Airbus (EMES3 supplier program)",
+    "what": "Place among the engineering suppliers to Airbus",
+    "opens": "Aerospace engineering work share and the planned new single-aisle aircraft",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Our participation in the EMES3 program in Airbus is a very exclusive endorsement that Airbus have given to 17 engineering services organizations that compete for $1 billion of outsourced spend every year."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Western OEMs are slimming down under Chinese competition and outsourcing more engineering and full-product development",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We believe OEMs will increasingly focus on what defines their brands while outsourcing more engineering and product development activity."
+   },
+   {
+    "condition": "German OEM restructuring (VW, BMW) is softening demand in the German business and at ES-Tec",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are also managing through a period of temporary demand softness in parts of our Germany business as customers undertake restructuring and cost-optimization measures."
+   },
+   {
+    "condition": "Aircraft demand exceeds Airbus and Boeing build capacity, and Airbus plans a new single-aisle aircraft",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That's likely to scale to over 40,000, and the likes of Airbus and Boeing are not in a position to be able to build quickly enough aircraft to satisfy the demand."
+   },
+   {
+    "condition": "EV adoption is slowing and OEMs are adding ICE and hybrid propulsion to EV platforms; the company says it is propulsion-agnostic",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And I think what we're starting to see now with the tapering of EV adoption is a lot of opportunity that is being positioned in and around taking BEV platforms and introducing and packaging ICE propulsion systems in various forms into that same platform."
+   },
+   {
+    "condition": "A change in Ind AS 115 revenue recognition for OEM-hosted SaaS licences spreads revenue over the licence term",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This change reduced Technology Solutions revenue by INR 12.6 crores during the quarter."
+   }
+  ],
+  "summary": "The most important new development is that large traditional OEMs now hand the company whole vehicle programs, end to end. The biggest so far is a US$138 million (about ₹1,318 crore) two-vehicle program for a European luxury OEM, running about 2.5 years, which is roughly 8% of trailing sales of ₹6,302 crore a year. A Japanese full-vehicle win opened Japan as a new market. A US$100 million, 5-year Tenneco deal (about 3% of sales a year) takes the company into operations and supply-chain transformation work. Aerospace is a second growth engine at about US$10.2 million a quarter (about 6% of sales), growing 38% year on year, with a stated aim of about US$100 million in two to three years, which would be roughly 10 to 15% of today's sales. The ES-Tec acquisition (about US$9 million a quarter) and the unconsolidated BMW TechWorks JV (₹19.7 crore of profit contribution in Q2 FY27, about 8% of PBT) give it a foothold in Germany. However, ES-Tec demand is currently weak because of VW restructuring. On earnings, ramp-ups need upfront investment, and the operating margin has stayed at 16.1%. Management has also softened its earlier promise of an 18% exit margin for FY27 (T3) into a '18% and 20% as the North Star' (T1). What remains unproven is how fast the new programs turn into revenue and whether ES-Tec recovers in 2027. The company states no order book.",
+  "nothing_new_because": null
+ }
+}

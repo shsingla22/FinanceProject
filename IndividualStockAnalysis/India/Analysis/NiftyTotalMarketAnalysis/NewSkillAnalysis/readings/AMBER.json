@@ -1,0 +1,1279 @@
+{
+ "symbol": "AMBER",
+ "stamp": "24b7ae35d9d6390ebbf3ba5bda82bdfa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:30",
+ "usage": {
+  "input": 142853,
+  "output": 19992,
+  "seconds": 152
+ },
+ "cost_usd": 0.971252,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13606.0,
+   "sales_prev_ttm_cr": 10983.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2627.0,
+   "sales_growth_latest_quarter": 0.5950212507589556,
+   "opm_pct": 3.7,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 319
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866160",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750130",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106675735",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636985",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537044",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857943",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743411",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Amendment(s) — Amber Enterprises India Limited has informed the Exchange that pursuant to Regulation 30 of SEBI LODR Regulations and in reference to the intimation dated 07 September 2025, Amendment Agreements to the Shareholders Agreement and Securities Subscription Agreement have been executed amongst the parties, on 13 November 2025.",
+    "doc_id": "106442272",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Agreements — We hereby inform the exchanges that, IL JIN Electronics (India) Private Limited a Material Subsidiary of the Company, has entered into Definitive Transaction Agreements on 14 November 2025 for acquisition on majority stake in Shogini Technoarts Private Limited",
+    "doc_id": "106445761",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — We hereby inform the exchanges that, IL JIN Electronics (India) Private Limited a Material Subsidiary of the Company, has entered into Definitive Transaction Agreements on 14 November 2025 for acquisition on majority stake in Shogini Technoarts Private Limited",
+    "doc_id": "106445771",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Pursuant to relevant provisions of SEBI LODR Regulations, we are hereby intimating the exchange regarding Press Release dated 14 November 2025, titled Amber Group enters into a definitive agreement to take majority stake in Shogini Technoarts Pvt Ltd \".",
+    "doc_id": "106445809",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Acquisition — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited ( IL JIN ), a material subsidiary of the Company, has further indirectly acquired 0.96% stake in the equity share capital of (1989) (R\"G) Ltd., through ILJIN Holding Ltd, an Israel based wholly owned subsidiary of IL JIN.",
+    "doc_id": "106453018",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Acquisition — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, has acquired 80% stake in the equity share capital of Shogini Technoarts Pvt Ltd on 1 December 2025, for a total purchase consideration of approximately Rs. 506 Crore.",
+    "doc_id": "106458440",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Amber Enterprises India Limited has informed the Exchange that the Company is planning to invest Rs. 500 Crore for expansion of its state-of-the-art Research & Development (R&D) Centre in Punjab.",
+    "doc_id": "106471622",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited, material subsidiary of the Company has further acquired stake in the equity share capital of Unitronics (1989) (R\"G) Ltd. through ILJIN Holding Ltd, the wholly owned subsidiary of IL JIN Electronics (India) Private Limited.",
+    "doc_id": "106483375",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Amber Enterprises India Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (LODR) Regulations, Ascent-K Circuit Private Limited and Shogini Technoarts Pvt Ltd, step-down subsidiaries of the Company, have received formal approval under the Electronics Components Manufacturing Scheme (ECMS), today i.e. on 02nd January 2026.",
+    "doc_id": "106486224",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Amber Enterprises India Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we hereby inform you that the Company and Ascent-K Circuit Private Limited, a step-down subsidiary of the Company, have been allotted land by the YEIDA for the establishment of new manufacturing facilities.",
+    "doc_id": "106501187",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Disclosure of material issue — Amber Enterprises India Limited has informed that in furtherance to our earlier intimation dated 05th March 2025 and pursuant to Regulation 30(13) of SEBI (LODR) Regulations, the Company received a Stay Order from the Hon'ble High Court of Gujarat at Ahmedabad in connection with the Show Cause Notice received by the Company.",
+    "doc_id": "106503378",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Amber Enterprises India Limited has informed the Exchange that in furtherance to our earlier intimation dated 05th March 2025 and pursuant to Regulation 30 of SEBI (LODR) Regulations, the Company received a Stay Order from the Hon'ble High Court of Gujarat at Ahmedabad in connection with the Show Cause Notice received by the Company.",
+    "doc_id": "106503382",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Amber Enterprises India Limited has submitted to the Exchange, the Outcome of Board Meeting held on 09th February 2026, to discuss the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106527398",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release dated 10th February 2026 on the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106527404",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Agreements — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited, a Material Subsidiary of the Company, has entered into Definitive Transaction Agreements on 14 February 2026 with MoMagic Wireless Private Limited and other independent parties as mentioned in the enclosed intimation.",
+    "doc_id": "106535260",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Acquisition — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited, a Material Subsidiary of the Company, has entered into Definitive Transaction Agreements on 14 February 2026 with MoMagic Wireless Private Limited and other independent parties as mentioned in the enclosed intimation.",
+    "doc_id": "106535264",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Amendment(s) — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, on 15 February 2026, has executed an Amendment Agreement to the Joint Venture Agreement dated 18 September 2023 with Stelltek Technologies Private Limited, the joint venture company of IL JIN, and Nexxbase Marketing Private Limited, the joint venture part",
+    "doc_id": "106536225",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Acquisition — Amber Enterprises India Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (LODR) Regulations, IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, on 15 February 2026, has executed an Amendment Agreement to the Joint Venture Agreement dated 18 September 2023 with Stelltek Technologies Private Limited, the joint venture company of IL JIN, and ",
+    "doc_id": "106536226",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Issue of Securities — Amber Enterprises India Limited has informed you that the Board of Directors of IL JIN Electronics (India) Private Limited, a material subsidiary of Amber Enterprises India Limited, has approved the raise of additional capital aggregating to Rs. 3,28,12,28,750/- by way of a Rights Issue of equity shares.",
+    "doc_id": "106561616",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Acquisition — Amber Enterprises India Limited has informed you that the Company has approved tomake an additional investment in IL JIN Electronics (India) Private Limited (\"IL JIN\"), a material subsidiary of the Company, by subscribing to the Rights Issue approved by the Board of Directors of IL JIN.",
+    "doc_id": "106561627",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from Amber Enterprises India Limited with respect to recent news item captioned Sharp partners with Amber Enterprises for producing ACs in India. The response from the Company is awaited.",
+    "doc_id": "106564029",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "News Verification — The Exchange has sought clarification from Amber Enterprises India Limited with respect to recent news item captioned Sharp partners with Amber Enterprises for producing ACs in India. The response from the Company is attached.",
+    "doc_id": "106564496",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Agreements — execution of an Agreement by Sidwal Refrigeration Industries Private Limited, a material subsidiary of the Company with J P Fincap Private Limited on 30th March 2026, for sale of all the equity shares i.e. 10,97,98,850, held by Sidwal in Shivaliks Mercantile Limited",
+    "doc_id": "106574681",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment by Sidwal Refrigeration Industries Private Limited (\"Sidwal\"), a material subsidiary of the Company of the entire 49% equity stake held by Sidwal in its joint venture, Shivaliks Mercantile Limited (\"Shivaliks\") on 30th March 2026, consequent to which Shivaliks has ceased as Joint Venture of Sidwal",
+    "doc_id": "106574730",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Acquisition — Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited ( IL JIN ), a material subsidiary of the Company, has further indirectly acquired ordinary shares of Unitronics (1989) (R\"G) Ltd. through ILJIN Holding Ltd, an Israel-based wholly owned subsidiary of IL JIN, in one or more tranches.",
+    "doc_id": "106577238",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Acquisition — Acquisition of 16.60% equity stake in MoMagic Wireless Private Limited ( MoMagic ) by IL JIN Electronics (India) Private Limited ( IL JIN ), a material subsidiary of the Company, by subscription to fresh issue of equity shares allotted by MoMagic to IL JIN",
+    "doc_id": "106579417",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Agreements — Pursuant to Regulation 30 of the SEBI LODR Regulations, we hereby inform the exchange that the Company, has entered into Share Purchase Agreement on 03 April 2026 for acquisition of the remaining 50% equity stake in Amber Resojet Private Limited ( Amber Resojet ).Consequent to this acquisition, Amber Resojet will become a wholly owned subsidiary of the Company.",
+    "doc_id": "106579443",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI LODR Regulations, we hereby inform the exchange that the Company, has entered into Share Purchase Agreement on 03 April 2026 for acquisition of the remaining 50% equity stake in Amber Resojet Private Limited ('Amber Resojet').Consequent to this acquisition, Amber Resojet will cease as Joint Venture and will become a wholly owned subsidiary of the Company.",
+    "doc_id": "106579447",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI LODR Regulations, we are hereby informing the exchange that the Company has acquired remaining 50% stake in the equity share capital of Amber Resojet Private Limited (Amber Resojet) on 10th April 2026, for an aggregate purchase consideration of INR 1,74,44,908.42. Consequent to the aforesaid acquisition, Amber Resojet has ceased as a Joint Venture of the Company a",
+    "doc_id": "106586792",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Amalgamation/Merger — Pursuant to Regulation 30 of SEBI LODR Regulations, we are hereby informing the exchange regarding an update on hearing of the joint first motion application bearing no. CA(CAA)/11/Chd/Pb/2026 held on 17 April 2026, filed in relation to scheme of amalgamation between the Company and AmberPR Technoplast India Private Limited, the Wholly Owned Subsidiary of the Company, wherein the Hon'ble National ",
+    "doc_id": "106593072",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Acquisition — Pursuant to Regulation 30 of LODR Regulations, we wish to inform the exchange that in context of Rights issue process of IL JIN Electronics (India) Private Limited (\"IL JIN\"), a material subsidiary of the Company, the Company has been allotted 12,46,430 equity shares by IL JIN on 21st April 2026.",
+    "doc_id": "106595972",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Pursuant to Regulation 30 of LODR Regulations, we wish to inform the exchange that in context of Rights issue process of IL JIN Electronics (India) Private Limited (\"IL JIN\"), a material subsidiary of the Company, the Company has been allotted 12,46,430 equity shares by IL JIN on 21st April 2026.",
+    "doc_id": "106595978",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Scheme of Arrangement — Amber Enterprises India Limited has informed the Exchange that Merger & Amalgamation Committee of the Board of Directors of the Company has approved the change in the Appointed Date of the Scheme of Amalgamation of Amberpr Technoplast India Private Limited, the Wholly Owned Subsidiary of the Company with and into Amber Enterprises India Limited.",
+    "doc_id": "106606366",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Amber Enterprises India Limited has informed the Exchange that the Board of Directors at its meeting held on 15th May 2026, has approved the Audited Financial Results (Standalone and Consolidated) of the Company for the quarter and financial year ended 31st March 2026.",
+    "doc_id": "106625987",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated 16 May, 2026 on the Audited Financial Results (Standalone and Consolidated) of the Company for the quarter and financial year ended 31 March 2026.",
+    "doc_id": "106625989",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Acquisition — incorporation of a Company in India, by IL JIN Electronics (India) Private Limited [the material subsidiary of the Company, in Collaboration with Singularity Des Electronics Private Limited namely ILJIN Technologies Private Limited ( ILJIN Technologies ), Pursuant to the aforesaid collaboration ILJIN Technologies is classified as the subsidiary of IL JIN and, consequently, a step-down subsidiary o",
+    "doc_id": "106656998",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Scheme of Arrangement — Pursuant to Regulation 30 of SEBI LODR Regulations, we hereby inform the exchange that the Company has received an Order dated 5th June 2026 on 8th June 2026, passed by Hon'ble National Company Law Tribunal, Chandigarh Bench, bearing Order No. CA(CAA) No. 11/Chd/Pb/2026, wherein the Hon'ble Tribunal approved the dispensation of the meeting of equity shareholders, secured and unsecured creditors of",
+    "doc_id": "106657787",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Memorandum of Understanding/Agreements — Execution of Share Purchase Agreements on 18th June 2026, by IL JIN Electronics (India) Private Limited ( IL JIN ), a Material Subsidiary of Amber Enterprises India Limited ( the Company / Amber ), for Acquisition of Additional Equity Stake by IL JIN in Ascent Circuits Private Limited, a subsidiary of IL JIN and a Step-down Subsidiary of the Company. Pursuant to the execution of the SPAs, IL JIN p",
+    "doc_id": "106666658",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Acquisition — Execution of Share Purchase Agreements on 18th June 2026, by IL JIN Electronics (India) Private Limited ( IL JIN ), a Material Subsidiary of Amber Enterprises India Limited ( the Company / Amber ), for Acquisition of Additional Equity Stake by IL JIN in Ascent Circuits Private Limited, a subsidiary of IL JIN and a Step-down Subsidiary of the Company. Pursuant to the execution of the SPAs, IL JIN p",
+    "doc_id": "106666666",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — execution of a Manufacturing Collaboration Agreement between Amber Group (Amber Enterprises India Limited including all its subsidiaries & affiliates) with Oppo Mobiles India Private Limited on 18th June 2026 for manufacturing of Mobiles Phone in India, which will lead to adoption of new line of business in Amber Group.",
+    "doc_id": "106667180",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated June 18, 2026, titled \"Amber Group signed the Manufacturing Collaboration agreement with Oppo Mobiles India Private Limited\".",
+    "doc_id": "106667197",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Acquisition — Amber Enterprises India Limited has informed you that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, has acquired an additional 37.50% equity stake in Ascent Circuits Private Limited, a subsidiary of IL JIN and a step-down subsidiary of the Company on 19th June 2026.",
+    "doc_id": "106668178",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation — Amber Enterprises India Limited has informed you that Mr. Manjunath Punyamurthy, Managing Director of Ascent Circuits Private Limited, a subsidiary of IL JIN Electronics (India) Private Limited and a step-down subsidiary of the Company, has resigned from his position as Managing Director in Ascent, with effect from the close of business hours on 18th June 2026.",
+    "doc_id": "106668279",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106668348",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Press Release — a press release dated June 26, 2026, titled \"Schweizer Electronic and Ascent Circuits Plan Strategic Indo-German PCB Cooperation\".",
+    "doc_id": "106677314",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, Ascent Circuits Private Limited and Sidwal Refrigeration Industries Private Limited have ceased to be classified as Material Subsidiaries of the Company, with effect from financial year 2026 27.",
+    "doc_id": "106677718",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we hereby inform you that a Groundbreaking Ceremony for the proposed greenfield manufacturing facilities of Amber and Ascent-K Circuit Private Limited, is scheduled to be held on 27th June 2026 at YEIDA, Uttar Pradesh.",
+    "doc_id": "106677779",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Press Release — a press release dated Jun 27, 2026, titled \"Amber Group Conducted Groundbreaking Ceremony of Two Advanced Manufacturing Facilities at YIEDA, Jewar, Uttar Pradesh which is self- explanatory.",
+    "doc_id": "106678669",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI LODR Regulations 2015 we wish to inform the Exchange that the timeline for completion of the second tranche of acquisition of equity stake in MoMagic Wireless Private Limited by IL JIN Electronics India Private Limited a material subsidiary of the Company has been extended to 30th September 2026 or such other date as mutually agreed between the parties to the Defi",
+    "doc_id": "106681510",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we hereby inform you that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, has acquired an additional 1.00% equity stake in Ascent Circuits Private Limited, a subsidiary of IL JIN and a step-down subsidiary of the Company on 3rd July 2026.",
+    "doc_id": "106686055",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI LODR Regulations, 2015 as amended we wish to inform the exchange that, the Board of Directors of IL JIN Electronics (India) Private Limited, in its meeting held today i.e. 11th July, 2026, approved certain key matters as enclosed in the disclosure.",
+    "doc_id": "106694914",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Amalgamation/Merger — Pursuant to Regulation 30 of SEBI LODR Regulations, we hereby inform the exchange that the Company has received an order dated 03rd July 2026, passed by Hon'ble National Company law Tribunal, Chandigarh Bench in CP (CAA) No. 18/Chd/Pb/2026 connected with CA(CAA) No. 11/Chd/Pb/2026 received by the Company on 15th July 2026. The said order in relation to the scheme is annexed in the disclosure.",
+    "doc_id": "106699077",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Disruption of Operations — We wish to inform the Exchange of a fire incident occurred during the early hours of 4th August 2026 at the factory of our material subsidiary, IL JIN Electronics (India) Private Limited (\"IL JIN\"), situated Plot No. 28, Ecotech - III, Extn - II Udyog Kendra, Greater Noida, Uttar Pradesh - 201306.",
+    "doc_id": "106723386",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Amber Enterprises India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743401",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held on Thursday, 13th August 2026, has, inter alia, considered and approved the Change in Director/KMP/SMP.",
+    "doc_id": "106743402",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held on Thursday, 13th August 2026, has, inter alia, considered and approved the Notice of 36th Annual General Meeting of the Company.",
+    "doc_id": "106743403",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held on Thursday, 13th August 2026, has, inter alia, considered and approved the re-appointment of Ms. Sabina Moti Bhavnani as Non-Executive Independent Director of the Company for a second term of five (5) consecutive years with effect from 19th Septembe",
+    "doc_id": "106743407",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held on Thursday, 13th August 2026, has, inter alia, considered and approved the re-appointment of Mr. Prakash Iyer as Non-Executive Independent Director of the Company for a second term of five (5) consecutive years with effect from 19th September 2026, ",
+    "doc_id": "106743408",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held on Thursday, 13th August 2026, has, inter alia, considered and approved the De-classification of Senior Management Personnel (\"SMP\") of the Company.",
+    "doc_id": "106743409",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — Pursuant to the relevant provisions of SEBI (LODR) Regulations, 2015 as amended, please find enclosed a press release dated 14th August 2026, regarding the Unaudited Financial Results (Standalone and Consolidated) of the Company for the 1st Quarter (April to June) of the financial year 2026-27.",
+    "doc_id": "106743410",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Pursuant to Regulation 30 SEBI (LODR) Regulations, 2015, as amended, we wish to inform you that the Board of Directors of the Company, at its meeting held on Thursday, 13th August 2026, has, inter alia, considered and approved the appointment of Mr. Sudhir Goyal as the Chief Financial Officer of IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, with effect from 13th",
+    "doc_id": "106743412",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Disclosure of material issue — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of IL JIN Electronics (India) Private Limited ( IL JIN ), a material subsidiary of Amber Enterprises India Limited, at its meeting held on 13th August 2026, inter alia considered and approved the appointment of Independent Directors, Resignation of existing Independent Director and App",
+    "doc_id": "106743413",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106743418",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform the exchange that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company has allotted 30,49,12,000 equity shares to the Company pursuant to Bonus Issue on 17th August 2026",
+    "doc_id": "106747331",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform the exchange that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company has been converted from a private limited company into a public limited company and subsequently its name has been changed to IL JIN Electronics (India) Limited with effect from 18th August 2026.",
+    "doc_id": "106748181",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Pursuant to Regulation 30 and in terms of Regulation 36(1)(b) of the SEBI LODR Regulations, 2015 we wish to inform the Exchange that the Company has sent a letter to the shareholders providing the web link for accessing the Notice and Annual Report of 36th Annual General Meeting of the Company",
+    "doc_id": "106759473",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find enclosed the specimen copy of letter being sent to the shareholders regarding the unclaimed dividends and relevant shares of the Company liable to be transferred to the IEPF.",
+    "doc_id": "106772736",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Appointment — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that the Members of the Company at the 36th AGM held on Wednesday, 16th September 2026, have, inter alia, approved the re-appointment of Mr. Prakash Iyer as Non- Executive Independent Director of the company for a second term of five consecutive years w.e.f. September 19, 2026.",
+    "doc_id": "106782090",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Appointment — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that the Members of the Company at the 36th AGM held on Wednesday, 16th September 2026, have, inter alia, approved the re-appointment of Ms. Sabina Moti Bhavnani as Non- Executive Independent Director of the company for a second term of five consecutive years w.e.f. September 19, 2026.",
+    "doc_id": "106782091",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that the timeline for completion of the second tranche of investment in MoMagic Wireless Private Limited by IL JIN Electronics (India) Limited, a material subsidiary of the Company, has been further extended to 30th November 2026, or such other date as may be mutually agreed upon by the parties to the Defini",
+    "doc_id": "106802211",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Amalgamation/Merger — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to update the exchange on the Scheme of Amalgamation of AmberPR Technoplast India Private Limited with and into the Company. In context of hearing held on 25th September 2026, the Company has received an order dated 25th September 2026 received on 1st October 2026, passed by Hon'ble National Company Law Tribunal, in CP(CAA) No. 18/Chd/Pb/",
+    "doc_id": "106805422",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI LODR Regulations, 2015, we wish to update the Exchange on the insurance claim recovery process pertaining to the fire incident that occurred at the Factory Unit of the Company's material subsidiary, IL JIN Electronics (India) Limited.",
+    "doc_id": "106807368",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI LODR Regulations, 2015, we would like to inform the exchange that Amber Enterprises India Limited has incorporated a new wholly owned subsidiary company in India, namely Amber Digital Technologies Private Limited.",
+    "doc_id": "106807930",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — We hereby inform the exchange that the Board of Directors of IL JIN Electronics (India) Limited (Formerly known as IL JIN Electronics (India) Private Limited) at its meeting held on 16th October 2026 approved the appointment of Mr. Satendra Singh as Chief Executive Officer and Whole Time Director of IL JIN with effect from 16th October 2026 for a term of 5 (five) consecutive years. Further, the Bo",
+    "doc_id": "106821209",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106821284",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Agreements — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform the exchange that, IL JIN Electronics (India) Limited, a material subsidiary of the Company has entered into a Share Swap Agreement on 18th October 2026, in terms of the said agreement IL JIN shall acquire 23,401 equity shares of Ascent Circuits representing the balance 1.50% of its equity stake on fully dilutive basis, from Ms.",
+    "doc_id": "106821438",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform the exchange that, IL JIN Electronics (India) Limited, a material subsidiary of the Company has entered into a Share Swap Agreement on 18th October 2026, in terms of the said agreement IL JIN shall acquire 23,401 equity shares of Ascent Circuits representing the balance 1.50% of its equity stake on fully dilutive basis, from Ms.",
+    "doc_id": "106821439",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Agreements — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform the exchange that, IL JIN Electronics (India) Limited, a material subsidiary of the Company has entered into a Share Swap Agreement on 18th October 2026, in terms of the said agreement IL JIN shall acquire 1,75,680 equity share of Power-One Micro Systems Private Limited, representing its balance 40% equity stake on fully dilutiv",
+    "doc_id": "106821441",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI LODR Regulations, we wish to inform the exchange that, IL JIN Electronics (India) Limited, a material subsidiary of the Company has entered into a Share Swap Agreement on 18th October 2026, in terms of the said agreement IL JIN shall acquire 1,75,680 equity share of Power-One Micro Systems Private Limited, representing its balance 40% equity stake on fully dilutiv",
+    "doc_id": "106821442",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that IL JIN Electronics (India) Limited, a material subsidiary of the Company (\"IL JIN\") has completed acquisition of the balance 1.50% equity stake of Ascent Circuits Private Limited (\"Ascent Circuits\"), from Ms. Manju Thomas, shareholder of Ascent Circuits, pursuant to Share Swap Agreement executed on 18th",
+    "doc_id": "106842609",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Acquisition — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that IL JIN Electronics (India) Limited, a material subsidiary of the Company (\"IL JIN\") has completed the acquisition of the balance 40% equity stake of Power-One Micro Systems Private Limited (\"Power-One\") from Mr. Ramanna Rajesh Mayasandra, Mr. Harsha Venkatesh, Dwaith Advisory Private Limited and Mrs. Do",
+    "doc_id": "106842705",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — In furtherance to our earlier intimation dated 11th July 2026 and pursuant to Regulation 30 of SEBI LODR Regulations, IL JIN Electronics (India) Limited (formerly known as IL JIN Electronics (India) Private Limited), a material subsidiary of the Company, has filed the Draft Red Herring Prospectus dated 6th November 2026, on 7th November 2026 with the SEBI, BSE and NSE in connection with its propos",
+    "doc_id": "106852048",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI LODR Regulations and further to our intimation dated 7th November 2026, we wish to inform the stock exchanges that the Board of Directors of the Company, at its meeting held on Thursday, 12th November 2026, has, inter alia, considered and approved the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended 30th September 2026",
+    "doc_id": "106857826",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — Pursuant to the relevant provisions of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended, please find enclosed a press release dated 12th November 2026, regarding the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and half year ended 30th September 2026.",
+    "doc_id": "106857951",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI LODR Regulations, we wish to update the exchange that the operations have been resumed at the factory unit of IL JIN Electronics (India) Limited, a material subsidiary of the Company, situated at Greater Noida, post the fire incident occurred on 4th August 2026.",
+    "doc_id": "106858885",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that Ascent Circuits Private Limited, a wholly owned subsidiary of IL JIN Electronics (India) Limited, a Material Subsidiary of Amber Enterprises India Limited ( Amber ) and a step-down subsidiary of Amber, has entered into a Memorandum of Understanding with Guidance, Government of Tamil Nadu.",
+    "doc_id": "106871608",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Amalgamation/Merger — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange on the hearing held on 27th November 2026 pertaining to the Scheme of Amalgamation of AmberPR Technoplast India Private Limited with and into the Company, in context of which the matter has been heard at length and the order has been reserved.",
+    "doc_id": "106873045",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Amber Enterprises is a B2B contract manufacturer with three divisions. Consumer Durables makes room and commercial air conditioners and their components for appliance brands; it had FY26 revenue of ₹8,383 crore out of ₹12,186 crore consolidated, about 69%. Electronics (subsidiary IL JIN) covers PCB assembly, bare printed circuit boards, power electronics and industrial automation; it had FY26 revenue of ₹3,268 crore, about 27%. Railway Sub-systems & Defence (Sidwal) makes HVAC, doors, gangways and pantries for railways, metro and defence; it had FY26 revenue of ₹535 crore, about 4%. In H1 FY27 the split was Consumer Durables ₹3,985 crore, Electronics ₹2,233 crore and Railways ₹297 crore of ₹6,515 crore, and in Q2 FY27 Electronics (₹1,248 crore) was larger than Consumer Durables (₹1,227 crore).",
+  "new": [
+   {
+    "name": "Mobile phone manufacturing for Oppo, OnePlus and Realme",
+    "kind": "business_line",
+    "what": "Amber signed a manufacturing collaboration agreement with Oppo Mobiles India on 18 June 2026 to assemble phones for three brands in a facility subleased from Oppo. It first does assembly and SMT, and later aims to add HDI PCBs and other components. In October 2026 it incorporated a wholly owned subsidiary, Amber Digital Technologies, to house the business under Amber rather than IL JIN. Trial production is due in Q4 FY27 and commercial production in Q1 FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement executed 18 June 2026; Amber Digital incorporated October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "begin with around 8 million units in the first year, followed by a calibrated phase-wise ramp-up and expect to double to almost about 15 million, 16 million in the second year of operations",
+     "market": "India's mobile phone market, described as the second largest mobile phone market in the world"
+    },
+    "numbers_note": "Capex is stated only as below ₹50 crore to start. No revenue per unit is given. Revenue may be booked on a gross (sale-purchase) basis or on a job-work basis, and this has not been finalised, so reported sales could differ widely for the same profit.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give unit volumes (8 million in year 1, about 15 million in year 2) but no price or revenue per unit. Management says the arrangement is fixed on the bottom line, while the top line depends on whether Oppo chooses gross or job-work billing, so the share of sales cannot be sized from the documents.",
+    "earnings_effect": "Lower margin than the existing business. Management cites an industry EBITDA of 1.5% to 2% excluding PLI, with net working capital of about 4 to 10 days. It says standalone ROCE would be over 30% to 35%, and margins should improve as local value addition rises over 5 to 6 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to on the mobile business, after a thorough deliberation, we have decided to house mobile business under Amber, including production for OPPO, OnePlus, and Realme brands."
+     },
+     {
+      "doc": "T2",
+      "quote": "On timeline, we are on course to commence the trial production by quarter 4 of FY '27 and commercial production to begin quarter 1 of FY '28."
+     },
+     {
+      "doc": "T3",
+      "quote": "If we consider minus the PLI part of it, normally, the industry is operating at 1.5% to 2% of EBITDA levels, depending on which model do you make."
+     }
+    ],
+    "watch": "Production has not started, the revenue-recognition basis is undecided, and the business depends on a single customer group at very thin margins."
+   },
+   {
+    "name": "Bare PCB manufacturing, including HDI PCBs (Ascent, Shogini, Ascent-K Circuit)",
+    "kind": "capacity",
+    "what": "Through IL JIN, Amber has built a bare PCB business. It bought control of Ascent Circuits and now owns 100% of it. It acquired 80% of Shogini (Pune) in December 2025 for about ₹506 crore. It formed Ascent-K Circuit, a JV with Korea Circuit, to make HDI, flex and semiconductor-substrate PCBs at Jewar, and broke ground there in June 2026. A multilayer PCB plant at Hosur is under construction. All three projects have ECMS approvals, and management says the group can become India's largest PCB maker.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ascent stake earlier; Shogini acquired 1 December 2025; Ascent-K groundbreaking June 2026",
+    "numbers": {
+     "revenue_cr": 600,
+     "revenue_period": "FY26 (approximate, per management)",
+     "share_of_sales_pct": 4.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4700,
+     "target": "from quarter 3, quarter 4 onwards of FY '28, we will start the mass production of HDI plant (T4); T1 now says Ascent Hosur by H1 calendar 2027 and Korea Circuit in calendar 2028",
+     "market": "PCB, PCBA and power electronics together are a TAM of about $16 billion to $17 billion, expected to reach about $35 billion to $40 billion"
+    },
+    "numbers_note": "Revenue of about ₹600 crore is management's approximate FY26 figure, and the 4.9% share is calculated against FY26 sales of ₹12,186 crore. Capex of ₹4,700 crore is the sum of the stated ECMS projects: about ₹3,200 crore at Jewar, about ₹1,000 crore at Hosur and ₹500 crore at Shogini, spread over several years. The first Jewar phase is ₹1,200 crore. A further ~₹500 crore Ascent MoU with Tamil Nadu (F086) is not included. Subsidies of about 48% (ECMS) and 42% (UP) will come with a lag.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states asset turns of 0.8 to 1x. On that basis, Hosur (~₹1,000 crore) and Jewar phase 1 (₹1,200 crore) imply roughly ₹1,760 to ₹2,200 crore of added revenue, on top of about ₹600 crore today. That is roughly ₹2,400 to ₹2,800 crore, or about 18% to 20% of current trailing sales of ₹13,606 crore, provided both plants run at full capacity within about three years.",
+    "earnings_effect": "Higher margin than the group average. Management calls it normally a 15% to 16% (elsewhere 16% to 17%) EBITDA business, but it is currently about 12% to 13% because copper clad laminate and gold costs are passed on with a two-quarter lag. It is asset-heavy, with large upfront capex and subsidies arriving over 5 to 6 years.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The bare PCB business collectively with Ascent, Shogini and Ascent-K is well positioned to emerge as India's largest and most comprehensive PCB manufacturer, offering solutions from single-layer PCBs to advanced HDI products."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have already announced a capex of close to about INR3,200 crores in Jewar and about INR1,000 crores in Hosur."
+     },
+     {
+      "doc": "T1",
+      "quote": "our expected timeline is to start Ascent Hosur expansion by H1 calendar year '27, and Korea Circuit will start in calendar year '28."
+     }
+    ],
+    "watch": "Timelines have already slipped: Hosur trial production was guided for September 2026 in February and is now H1 calendar 2027, while copper clad laminate shortages and cost inflation are squeezing margins until price pass-through catches up."
+   },
+   {
+    "name": "Power electronics and industrial automation (Power-One, Unitronics)",
+    "kind": "acquisition",
+    "what": "In FY26 IL JIN acquired Power-One (UPS, solar inverters, battery energy storage systems, EV chargers) and a majority of Israel-listed Unitronics (PLCs and HMIs, selling mainly into the US and Europe). Unitronics is now 50.4% owned, and Power-One became 100% owned in November 2026 through a share swap. Amber plans to bring Unitronics products to India, develop HVAC controllers with it, and supply it PCBs and moulded parts.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Power-One acquired August 2025; Unitronics October 2025; Power-One fully owned November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "there's a very decent growth of 35% to 40% coming in",
+     "market": "the TAM of Power-One and Unitronics products is about $6.5 billion at current level"
+    },
+    "numbers_note": "Management said the electronics division's non-PCBA revenue was about ₹1,000 crore in FY26, of which about ₹600 crore was PCB. It did not state the power electronics and automation figure separately, so revenue is left null. The $6.5 billion TAM is about ₹55,250 crore at 85 per US$, a rate assumed because the documents give none.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If the remainder implied by management's FY26 split (~₹1,000 crore non-PCBA less ~₹600 crore PCB, so roughly ₹400 crore) grows at the stated 35% to 40% for three years, it reaches about ₹1,000 to ₹1,100 crore. That is roughly 7% to 8% of current trailing sales of ₹13,606 crore.",
+    "earnings_effect": "Margin-accretive. Power-One earns about 15% EBITDA and Unitronics about 24% to 25% on a maintainable basis, against a group operating margin of about 7% to 8%. A further margin lift from purchase leverage is expected only after about 1.5 years.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "As far as Power-One is concerned, it's about 15%."
+     },
+     {
+      "doc": "T5",
+      "quote": "But on an average, it is 24%, 25% on a maintainable basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "there's a very decent growth of 35% to 40% coming in."
+     }
+    ],
+    "watch": "Unitronics is a foreign listed company in which Amber holds just over half, and its 1,000-plus crore growth path is not separately disclosed, so its contribution cannot be tracked."
+   },
+   {
+    "name": "Commercial air conditioners",
+    "kind": "product",
+    "what": "Amber began making commercial ACs about three years ago, including tower, cassette and ductable units from 3 to 17.5 tonnes. It adds products and customers every year. Management named commercial AC as the first driver of the 41% Q2 FY27 growth in Consumer Durables.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About three years ago (per T1, November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for commercial ACs, only that they contributed to Consumer Durables growth of 41% in Q2 FY27.",
+    "earnings_effect": "Management says the growing light commercial AC portfolio improves premiumisation and realisation, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As everyone knows that we started the commercial AC business three years back. Every year we have been adding the new product portfolio, plus every year we have been adding new customers."
+     },
+     {
+      "doc": "T5",
+      "quote": "We have already successfully launched our Tower series, Cassette series, Ductable series from 3 ton to 17.5 tons."
+     }
+    ],
+    "watch": "Its size is undisclosed, and the Consumer Durables division as a whole earned only ₹4 crore of operating EBITDA in Q2 FY27."
+   },
+   {
+    "name": "New railway sub-systems: couplers, pantographs, brakes (Yujin JV), doors and gangways",
+    "kind": "partnership",
+    "what": "Sidwal has a JV with Korea's Yujin Machinery to make couplers, pantographs, driving gears and brakes. The JV has a ₹178 crore coupler order book and a first brakes order, and awaits RDSO approval before commercial production in H2 FY27. A new Faridabad greenfield plant for HVAC, doors and gangways is operational and ramping up. These products deepen Sidwal's share of the bill of materials of a train.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Yujin facility ready by FY26; Faridabad plant operational by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 178,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Daljit Singh (T1): doubling top-line guidance 'still is intact'; FY27 railway revenue growth now about 15%-20%",
+     "market": null
+    },
+    "numbers_note": "₹178 crore is the Yujin coupler order book only. The whole railway division order book is ₹2,750+ crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹178 crore coupler book is about 1.3% of trailing sales of ₹13,606 crore. The entire railway division (₹535 crore in FY26, about 4% of sales) would be about ₹1,070 crore, or 8%, if its doubling target is met, but only part of that comes from these new products.",
+    "earnings_effect": "Railway margins are currently depressed by legacy fixed-price contracts. Q2 FY27 operating EBITDA was only ₹7 crore, and FY27 margin is guided at 8% to 10%, recovering gradually toward a normalised 14% to 16% by FY29. No separate margin is given for the new products.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have received INR178 crore order book in Yujin for Couplers, and we are now expecting a first order on the Pantographs also."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the Sidwal expansion front, the greenfield facility for heating, ventilation, air conditioning, doors, and gangways in Faridabad is now operational"
+     }
+    ],
+    "watch": "RDSO approvals take 12 to 15 months, and the railway growth guide was cut in T1 from 30%-35% to 15%-20% because project offtakes were delayed."
+   },
+   {
+    "name": "Data centre cooling",
+    "kind": "customer_class",
+    "what": "Sidwal has developed in-row and in-rack cooling for data centres, has won two customers, and has executed three projects. Liquid and immersion cooling are under development. Management expects meaningful traction in about the third year.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Products developed and first projects executed by FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "somewhere about third year, we should see a good traction on the data center in Sidwal coming up",
+     "market": null
+    },
+    "numbers_note": "Customers gave Amber about 5% to 7% of their requirement in the first year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for data centre cooling.",
+    "earnings_effect": "Management says data centre contracts carry price-variation clauses, unlike Indian Railway fixed-price contracts, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And we've already executed 3 projects, very marquee projects in India on the data center in rack and in row cooling side."
+     },
+     {
+      "doc": "T5",
+      "quote": "But in the in-row and in-rack, we have cracked two good customers."
+     }
+    ],
+    "watch": "The share of customer business is very small, and the liquid cooling products are still in development."
+   },
+   {
+    "name": "Defence cooling products",
+    "kind": "customer_class",
+    "what": "Sidwal started a defence vertical about four years ago. It was doing ₹4 to ₹7 crore a year and expected about ₹50 crore in FY26. Management hopes defence will contribute at least 20% of Sidwal's revenue within two years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About four years before February 2026",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "FY26 expectation",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We hope that in next 2 financial years, defence vertical will start contributing at least 20% in the Sidwal's books.",
+     "market": null
+    },
+    "numbers_note": "₹50 crore was a full-year FY26 expectation stated in February 2026, not a reported figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "20% of a Sidwal division doubled from ₹535 crore (about ₹1,070 crore) is about ₹214 crore. That is roughly 1.6% of trailing sales of ₹13,606 crore.",
+    "earnings_effect": "Defence contracts carry price-variation clauses; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "But this year, we expect that we will do about INR50-odd crores in the defence order book."
+     }
+    ],
+    "watch": "The business is small and depends on lumpy defence orders."
+   },
+   {
+    "name": "Medical, defence and aerospace electronics (ILJIN Technologies)",
+    "kind": "business_line",
+    "what": "In June 2026 IL JIN incorporated ILJIN Technologies with Singularity Des Electronics, holding 60%. It is a separate platform for medical, defence and aerospace electronics, which management names as the next value segments for the electronics division over 3 to 4 years.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Incorporated 4 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Now we wish to add medical and defense and aerospace moving forward for next 3 to 4 years' time.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or investment figures for this platform.",
+    "earnings_effect": "Positioned as higher-value, higher-margin work; no figures are stated.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "to carry on the business of electronics in the field of medical, defence and aerospace"
+     },
+     {
+      "doc": "T2",
+      "quote": "Now we wish to add medical and defense and aerospace moving forward for next 3 to 4 years' time."
+     }
+    ],
+    "watch": "Only an entity has been formed; no customers or revenue have been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-10",
+    "what": "Business visibility from the collaboration with Titagarh for HVAC, doors and gangways",
+    "customer": "Titagarh",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Our collaboration with Titagarh has translated into business visibility worth about INR700 crores for Heating Ventilation Air Conditioning products as well as new products which were launched, doors and gangways"
+   },
+   {
+    "date": "2026-05-18",
+    "what": "Coupler order book for the Yujin JV",
+    "customer": null,
+    "value_cr": 178,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "We have received INR178 crore order book in Yujin for Couplers, and we are now expecting a first order on the Pantographs also."
+   },
+   {
+    "date": "2026-06-20",
+    "what": "Manufacturing collaboration to make about 8 million phones in the first year",
+    "customer": "Oppo Mobiles India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "Amber Group has entered into a manufacturing collaboration agreement with Oppo Mobiles India Private Limited, executed on June 18."
+   },
+   {
+    "date": "2026-02-10",
+    "what": "Two-year full-capacity offtake agreement for the Ascent-K HDI PCB plant",
+    "customer": "Korea Circuit",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "Offtake agreement has already been signed. The first 2 years, complete capacity offtake will be done by KCC themselves."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "First order for brakes in the Yujin JV",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "And the first order on the Brakes also has been received"
+   },
+   {
+    "date": "2026-02-10",
+    "what": "Two customers won for in-row and in-rack data centre cooling",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "But in the in-row and in-rack, we have cracked two good customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2750,
+   "as_of": "November 2026 (Q2 FY27 presentation); Railway Sub-systems & Defence division only",
+   "doc": "P1",
+   "quote": "2,750+ Cr"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-18",
+    "kind": "partnership",
+    "with": "Oppo Mobiles India",
+    "what": "Manufacturing collaboration for OPPO, OnePlus and Realme phones in a subleased facility",
+    "opens": "Entry into mobile phone manufacturing",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Amber Group has entered into a manufacturing collaboration agreement with Oppo Mobiles India Private Limited, executed on June 18."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Korea Circuit",
+    "what": "Ascent-K Circuit JV for an HDI PCB plant at Jewar, with a first phase of ₹1,200 crore out of about ₹3,200 crore",
+    "opens": "HDI, flex and semiconductor-substrate PCBs",
+    "value_cr": 3200,
+    "doc": "P1",
+    "quote": "Ascent-K Circuit: JV between ILJIN and Korea Circuit for HDI, Flex and Semiconductor Substrates PCBs"
+   },
+   {
+    "date": "2025-12-01",
+    "kind": "acquisition",
+    "with": "Shogini Technoarts",
+    "what": "Acquired 80% of the Pune PCB maker",
+    "opens": "Single-sided, multilayer, metal clad and flex PCB capacity and customers",
+    "value_cr": 506,
+    "doc": "F006",
+    "quote": "Amber Enterprises India Limited has informed the Exchange that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, has acquired 80% stake in the equity share capital of Shogini Technoarts Pvt Ltd on 1 December 2025, for a total purchase consideration of approximately Rs. 506 Crore."
+   },
+   {
+    "date": "2026-06-19",
+    "kind": "acquisition",
+    "with": "Ascent Circuits shareholders",
+    "what": "Raised the stake in Ascent Circuits from 60% to 97.5% (about ₹328 crore), then to 100% via a share swap in November 2026",
+    "opens": "Full ownership of the multilayer PCB business and the Hosur expansion",
+    "value_cr": 328,
+    "doc": "F042",
+    "quote": "Amber Enterprises India Limited has informed you that IL JIN Electronics (India) Private Limited, a material subsidiary of the Company, has acquired an additional 37.50% equity stake in Ascent Circuits Private Limited, a subsidiary of IL JIN and a step-down subsidiary of the Company on 19th June 2026."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "acquisition",
+    "with": "Unitronics (Israel)",
+    "what": "Increased the stake to 50.4%, taking majority ownership",
+    "opens": "Industrial automation products and US/European markets",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we have now increased our stake in Unitronics, Israel to 50.4%, achieving the majority ownership."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "partnership",
+    "with": "Sumitronics",
+    "what": "Cooperation agreement to jointly pursue automotive PCBA business",
+    "opens": "Automotive PCBA customers that were reluctant to onboard IL JIN",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "It's a cooperation agreement with Sumitronics."
+   },
+   {
+    "date": "2026-06-26",
+    "kind": "technology_tie_up",
+    "with": "Schweizer Electronic AG",
+    "what": "Planned strategic cooperation with Ascent Circuits in printed circuit boards",
+    "opens": "Automotive and industrial PCB know-how and European and US customers",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "Schweizer Electronic and Ascent Circuits Plan Strategic Indo-German PCB Cooperation"
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "joint_venture",
+    "with": "Singularity Des Electronics",
+    "what": "ILJIN Technologies, 60% held by IL JIN",
+    "opens": "Medical, defence and aerospace electronics",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Pursuant to the aforesaid collaboration, IL JIN holds 60% of the equity share capital of ILJIN Technologies,"
+   },
+   {
+    "date": "2026-04-03",
+    "kind": "acquisition",
+    "with": "MoMagic Wireless",
+    "what": "First tranche of a 19.92% stake (16.60% acquired for about ₹20 crore); the second tranche has been extended to 30 November 2026",
+    "opens": "Wireless communication modules (cellular, BLE, Wi-Fi)",
+    "value_cr": 20,
+    "doc": "F026",
+    "quote": "Acquisition of 16.60% equity stake in MoMagic Wireless Private Limited"
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "mou",
+    "with": "Guidance, Government of Tamil Nadu",
+    "what": "MoU for about ₹500 crore of further bare PCB expansion by Ascent over five years from 2027",
+    "opens": "More bare PCB capacity in Tamil Nadu",
+    "value_cr": 500,
+    "doc": "F086",
+    "quote": "has entered into a Memorandum of Understanding with Guidance, Government of Tamil Nadu."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity (copper, aluminium, steel, resin) and currency inflation compressing Consumer Durables margins; costs are passed on with a quarterly lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Margins came under pressure due to increase in commodity prices, foreign currency fluctuation, minimum wage revision, and cost pertaining to new Sri City plant, which is currently under the ramp-up phase."
+   },
+   {
+    "condition": "Shortage and price rise of copper clad laminate, the key PCB input; as a tier-2 supplier Amber passes costs on with a two-quarter lag",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Well, I think on the shortages front, definitely there is a shortage on the CCL part, which is getting addressed now."
+   },
+   {
+    "condition": "Minimum wage revisions in Haryana and UP raising conversion costs, including under fixed-price railway contracts",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And second is, of course, the factors of currency and commodity and minimum wage in Haryana, which was shot up by 35% in one go."
+   },
+   {
+    "condition": "ECMS and Uttar Pradesh capital subsidies for electronic component plants",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "So in this case, like Ascent-K Circuit, we'll be getting about 48% on plant and machinery back from -- through ECMS scheme."
+   },
+   {
+    "condition": "30% anti-dumping duty on imported PCBs up to 6 layers protecting domestic makers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "But whereas you would have seen that there is an antidumping duty imposed by government to a tune of 30%."
+   }
+  ],
+  "summary": "Amber is turning from a room-AC contract maker into a three-division manufacturing group, and most of what is new sits in electronics. The bare PCB business, including the planned HDI plant with Korea Circuit, is already about ₹600 crore of sales. Plants costing about ₹4,700 crore are planned, which at the stated 0.8 to 1x asset turns could take PCBs to roughly 18% to 20% of current sales, at margins of 15% to 16% once cost pass-through catches up. Acquired power electronics and automation businesses (Power-One at about 15% EBITDA, Unitronics at 24% to 25%) are growing 35% to 40% and could reach roughly 7% to 8% of sales. The genuinely new mobile phone business for Oppo starts trial production in Q4 FY27 with 8 million units in year one. Its sales impact cannot be sized because the gross versus job-work basis is undecided, and it earns only 1.5% to 2% EBITDA. Smaller new lines in railways (Yujin couplers and brakes with a ₹178 crore order book), data centre cooling, defence and medical/aerospace electronics are at first-order or formation stage. What remains unproven: the PCB plants have slipped to H1 calendar 2027 and calendar 2028, commodity and wage inflation cut Q2 FY27 Consumer Durables EBITDA to ₹4 crore, the railway growth guide was cut to 15% to 20%, and the planned IL JIN IPO may dilute Amber's share of electronics profits.",
+  "nothing_new_because": null
+ }
+}

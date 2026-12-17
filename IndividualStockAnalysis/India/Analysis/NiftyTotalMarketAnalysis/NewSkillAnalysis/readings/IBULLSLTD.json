@@ -1,0 +1,766 @@
+{
+ "symbol": "IBULLSLTD",
+ "stamp": "a358960d672b5e36bf3d39c7f0284ae1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:22:05",
+ "usage": {
+  "input": 42375,
+  "output": 13432,
+  "seconds": 104
+ },
+ "cost_usd": 0.43814,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1197.0,
+   "sales_prev_ttm_cr": 536.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 332.0,
+   "sales_growth_latest_quarter": 0.4067796610169492,
+   "opm_pct": 52.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 709
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611857",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-04-29",
+    "title": "Investor presentation",
+    "doc_id": "106604440",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Newspaper Advertisement - Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106464436",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106472604",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Intimation regarding report received from Registrar and Share Transfer Agent on Relodgementof Transfer Requests of Physical Shares'.",
+    "doc_id": "106474180",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Compliance Status of Regulation 6(1) and 7(1) of SEBI (Listing Obligations and Disclosure Require-ments) Regulations, 2015, as amended, for the quarter ended December 31, 2025'.",
+    "doc_id": "106487522",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Grant of Stock Options under Indiabulls Limited Employee Stock Option Scheme 2025 '.",
+    "doc_id": "106501192",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Indiabulls Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516151",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 2, 2026",
+    "doc_id": "106516163",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Business Update for the quarter ended December 31, 2025'.",
+    "doc_id": "106516165",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Modification in the Trust Deed of Udaan Employee Welfare Trust'.",
+    "doc_id": "106542668",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Report of Independent Directors and Audit Committee of Board of Directors of Indiabulls Limited (formerly Yaari Digital Integrated Services Limited) [ the Company ], pursuant to Scheme of Arrangement and SEBI Master Circular No. SEBI/HO/CFD/POD-2/P/CIR/2023/93 dated June 20, 2023 ( SEBI Master Circular ), as amended.'.",
+    "doc_id": "106559547",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Update on Business Developments of Indiabulls Limited'.",
+    "doc_id": "106561980",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Indiabulls Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604083",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Earning Update for the quarter and financial year ended March 31, 2026'.",
+    "doc_id": "106604097",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Outcome of Board Meeting held on April 29, 2026'.",
+    "doc_id": "106604113",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106625398",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Outcome of Board Meeting — Investment of INR 1000.07 Crore in the Company through issuance of convertible warrants Disclosure in terms of Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106653816",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106653834",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Allotment of fully paid-up equity shares pursuant to exercise of employee stock options un-der Indiabulls Limited Employee Stock Option Scheme 2025 '.",
+    "doc_id": "106657804",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Grant of Stock Options under Indiabulls Limited Employee Stock Option Scheme 2025 '.",
+    "doc_id": "106675611",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Indiabulls Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708658",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Earning Update for the quarter ended June 30, 2026'.",
+    "doc_id": "106708677",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Indiabulls Limited Reports Q1 FY27 Results\".",
+    "doc_id": "106708689",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Clarification to Stock Exchanges on In-principle Application for Preferential Issue of the Company'.",
+    "doc_id": "106722457",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Update on hearing in PIL against Promoter '.",
+    "doc_id": "106749128",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Allotment of fully paid-up equity shares pursuant to exercise of employee stock options under Indiabulls Limited Employee Stock Option Scheme 2025 '.",
+    "doc_id": "106750059",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Update on Business Developments of Indiabulls Limited'.",
+    "doc_id": "106755414",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106757850",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Appointment — Appointment of Ms Sushi Singh as Non- Executive Independent Director of the company w.e.f. August 26, 2026.",
+    "doc_id": "106757851",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation — Resignation of Brig Labh Singh Sitara as Non- Executive Independent Director of the company w.e.f. August 26, 2026.",
+    "doc_id": "106757852",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106757897",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — Convening of 19th Annual General Meeting of the Company.",
+    "doc_id": "106762832",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Notice convening 19th Annual General Meeting of Members of Indiabulls Limited (formerly Yaari Digital Integrated Services Limited) ( the Company ), along with Annual Report of Financial Year 2025-26'.",
+    "doc_id": "106768559",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report of Indiabulls Limited (formerly Yaari Digital Integrated Services Limited) ( the Company ) for the financial year ended March 31, 2026. '.",
+    "doc_id": "106768560",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Submission of certificates in compliance with the provisions of Corporate Governance and Non-disqualification of Directors, as required under Regulation 34(3) read with Schedule-V to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )'.",
+    "doc_id": "106768561",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Acquisition — Acquisition of 70% of the issued, subscribed and paid-up equity share capital of the Fintech Cloud Private Limited and execution of definitive agreement, in this regard.",
+    "doc_id": "106779384",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'acquisition of 70% of the issued, subscribed and paid-up equity share capital of Fintech Cloud Private Limited and execution of definitive agreement , in this regard'.",
+    "doc_id": "106779386",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Receipt of certificate of registration as CIC",
+    "doc_id": "106806054",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106806055",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Indiabulls Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846601",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Earning Update for the quarter and half year ended September 30, 2026'.",
+    "doc_id": "106846610",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release w.r.t the Financial Results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106846662",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Outcome of Board Meeting of Indiabulls Limited ( the Company ) held on November 5, 2026 and disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106846701",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Intimation of change in the address of Corporate Office of Registrar and Share Transfer Agent of Indiabulls Limited (formerly Yaari Digital Integrated Services Limited)'.",
+    "doc_id": "106875845",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106881542",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Updates — Modification in the Trust Deed of Surya Employee Welfare Trust'.",
+    "doc_id": "106882789",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indiabulls Limited is the company formed when Dhani Services and Indiabulls Enterprises merged into Yaari Digital under an NCLT scheme that took effect on 14 October 2025. It now runs two verticals. The first is real estate development: luxury and mid-income housing, plotted land and commercial property in Gurugram, Mumbai and Ludhiana, built on owned land and through joint ventures. The second is financial services: stock broking, asset reconstruction, a legacy NBFC loan book of about ₹1,000 crore that is being run down, digital payments, equipment leasing and an investment in a US SMB lending platform. FY26 revenue was ₹880.7 crore. Of that, about ₹259 crore came from real estate, recognised in Q4 alone, and broking revenue was ₹124.4 crore. Management expects real estate to contribute nearly 80% of group profit.",
+  "new": [
+   {
+    "name": "Real estate development, now consolidated in the listed company",
+    "kind": "business_line",
+    "what": "The real estate business of the former Indiabulls Enterprises came into the listed company through the merger. Q4 FY26 was the first quarter in which it recognised real estate revenue. FY26 launches include Indiabulls Estate & Club (Phase 1), Indiabulls Heights and Green Avenue. Together they booked ₹2,752 crore of sales, of which ₹259 crore has been recognised and ₹2,493 crore is still to be recognised. The stated GDV pipeline has grown from ₹21,366 crore in April 2026 to ₹27,308 crore by August 2026.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Merger effective 14 October 2025; first revenue recognised in Q4 FY26 (January–March 2026).",
+    "numbers": {
+     "revenue_cr": 259,
+     "revenue_period": "FY26 (all of it recognised in Q4 FY26)",
+     "share_of_sales_pct": 29.4,
+     "growth_pct": null,
+     "order_book_cr": 2493,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Real estate profits in FY27 expected to grow at least 2x, and FY28 at least 3x; PAT of ₹1,000–1,500 crore in the coming five to seven years.",
+     "market": "Total GDV potential ₹27,308 crore (August 2026), including JV partners' share of roughly 20%; 39.74 lakh sq ft with ₹6,029 crore GDV planned for launch in FY27."
+    },
+    "numbers_note": "Share of sales is ₹259 crore divided by FY26 revenue of ₹880.7 crore. Revenue is recognised on a percentage-of-completion basis. The GDV includes JV partners' share. The F022 Q1 FY27 figure of '₹3,003 Cr bookings across 22.75 lakh sqft' appears cumulative rather than for the quarter alone, because FY26 itself sold 21.6 lakh sq ft.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The unrecognised backlog of ₹2,493 crore and the ₹27,308 crore GDV, which management expects to realise over about seven years (roughly ₹3,900 crore a year), are each large against trailing sales of ₹1,197 crore. Real estate already made up about 29% of FY26 revenue.",
+    "earnings_effect": "This is the main profit engine: about ₹143 crore of Q4 FY26 earnings and nearly 80% of expected group profit. An inherited tax shield of about ₹3,000 crore means PBT and PAT will be the same for some time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Q4 FY26 marks the first quarter of real estate revenue recognition in the company's books."
+     },
+     {
+      "doc": "T1",
+      "quote": "with real estate profits in FY27 expected to grow at least 2x from what it is today, and FY28 will be at least 3x from what it is here."
+     },
+     {
+      "doc": "F026",
+      "quote": "With this, total GDV of all projects of the Company stands increased to Rs. 27,308 crores."
+     }
+    ],
+    "watch": "Percentage-of-completion accounting makes earnings depend on construction and approval timelines. Collections were only ₹400 crore against ₹2,752 crore booked in FY26."
+   },
+   {
+    "name": "Indiabulls Tower, Prabhadevi (Mumbai) – commercial asset for lease",
+    "kind": "capacity",
+    "what": "This is a commercial building in Prabhadevi/Worli, Mumbai, of about 2.5 lakh sq ft, to be held and leased rather than sold. Construction has started, and management expects the building to be ready in three to four years. The corrected transcript annotation puts annual rent at ₹100–120 crore, replacing the ₹1,000 crore said on the call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Launched in FY26; construction had started by April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Expected to generate stable annuity of 100-120 crores per year based on going market rates, from the fourth year onwards.",
+     "market": null
+    },
+    "numbers_note": "On the call management said ₹1,000 crore a year of rent. The company's own correction notes in T1 revise this to ₹100–120 crore. The corrected figure is used here.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Rent of ₹100–120 crore a year is about 8–10% of trailing sales of ₹1,197 crore. It would only start around the fourth year, so it may fall just outside a three-year window.",
+    "earnings_effect": "Recurring annuity rental income, after about ₹600 crore of spending to build it. Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect roughly about 100-120 crores of annual rent from Indiabulls tower Prbhadevi, Mumbai Property based on the going market rates."
+     },
+     {
+      "doc": "T1",
+      "quote": "This spend on this asset would be roughly about INR600 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we should expect from the fourth year onwards this rental yield to start flowing into our balance sheet."
+     }
+    ],
+    "watch": "Management misstated the rent tenfold on the call, and leasing depends on the building being completed on time and on prevailing Mumbai office rents."
+   },
+   {
+    "name": "Development-management model – Dwarka Expressway project",
+    "kind": "business_line",
+    "what": "In August 2026 the company agreed with a private landlord to provide development management for a residential project on about 10.84 acres on the Dwarka Expressway in Gurugram. The project has about 21 lakh sq ft of saleable area and a GDV of about ₹3,700 crore. Phases 1 and 3 have RERA registration, and launch was expected by mid-October 2026. Running a project for a landowner, rather than owning it or holding it in a JV, is a new way for the company to use its brand and execution capacity.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement disclosed 25 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to be launched by mid October 2026.",
+     "market": "GDV of around ₹3,700 crore; 21 lakh sq ft saleable."
+    },
+    "numbers_note": "The ₹3,700 crore is the project's gross sales value, not revenue to the company. The company's fee or share is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state the development-management fee or the company's share of the ₹3,700 crore GDV, so its contribution to sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "We wish to inform that the Company has entered into an understanding and agreement with a private landlord for undertaking Development Management of a residential project proposed to be developed on approximately 10.84 acres on Dwarka expressway, Gurugram."
+     },
+     {
+      "doc": "F026",
+      "quote": "The project has an estimated saleable area of 21 lakh sq. ft. with Gross Sales Value (GDV) of around Rs. 3,700 crores."
+     }
+    ],
+    "watch": "The economics to Indiabulls are undisclosed, so the headline GDV may overstate what reaches its revenue."
+   },
+   {
+    "name": "Asset reconstruction (ARC) business",
+    "kind": "business_line",
+    "what": "The company buys stressed loan portfolios from banks and NBFCs and recovers them through about 2,200 collection staff on its own payroll. Management said it started the business about a year before the April 2026 call. It reports ₹622 crore of fee-paying AUM, ₹3,794 crore under collection, ₹288 crore of FY26 recoveries and ₹533 crore of net worth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About a year before April 2026, per management.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the profits will roll in from ARC, which will start from next year",
+     "market": null
+    },
+    "numbers_note": "Recoveries of ₹288 crore in FY26 are collections, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or profit figure is given for the ARC. Only AUM (₹622 crore fee-paying) and recoveries (₹288 crore) are stated.",
+    "earnings_effect": "In its first year, collections are being set against acquisition cost. Profits are expected from the next year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So that's a business we started about a year back. We are just in the mode of collection, so the first year will go in getting adjusting the collections to the cost of our acquisition, and then the profits will roll in from ARC, which will start from next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The asset reconstruction business currently manages fee-paying assets under management of INR622 crores, with assets under allocation totalling INR3,794 crores."
+     }
+    ],
+    "watch": "Recovery rates on stressed portfolios are unproven over a full cycle, and no profit has yet been reported from this business."
+   },
+   {
+    "name": "Online/discount broking and Indiabulls Algo platform",
+    "kind": "product",
+    "what": "Alongside its long-standing offline, branch-based broking, the company is building online discount broking and a retail algo-trading platform with a team hired from another online broker. It added 28,000 clients in Q4 FY26 against 3,016 a year earlier. All of FY26's broking PBT of about ₹28 crore still came from the offline business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The team joined about a year before April 2026; client additions picked up in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "you will see in the next one-year good amount of growth coming in from this business",
+     "market": "India's securities brokerage market USD 4.25 billion in 2025, expected USD 6.21 billion by 2030."
+    },
+    "numbers_note": "Total broking revenue was ₹124.4 crore in FY26, including offline. The online share is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given for the online and algo business separately from total broking of ₹124.4 crore.",
+    "earnings_effect": "Not stated for online. Current broking profit (about ₹28 crore PBT) comes entirely from the offline business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are actively scaling our presence in digital and discount broking with the addition of 28,000 customers in Q4 FY26, particularly building new-age platform such as Algo, which was now among the early movers in offering algo trading solutions to retail customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is purely coming in from our offline broking business, which is a branch platform."
+     }
+    ],
+    "watch": "The company is entering a discount-broking market crowded with established players after three years of lost ground, with no stated revenue yet."
+   },
+   {
+    "name": "Spring Cash LLC (US AI-powered SMB financing platform) investment",
+    "kind": "geography",
+    "what": "The company holds a strategic investment, made about six months before April 2026, in a US SMB lending platform. The platform has onboarded 150+ businesses and funded $102 million. Management treats it as an investment, not a P&L business, and plans an India rollout through its NBFC ecosystem.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "About October 2025 (six months before the April 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India rollout planned leveraging learnings from the U.S.",
+     "market": null
+    },
+    "numbers_note": "Management said the investment was made at a $30 million valuation, about ₹255 crore at an assumed ₹85 per US$. The amount Indiabulls invested is not clearly stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says this is an investment and not a P&L business, and gives no sales figure or target for an India rollout.",
+    "earnings_effect": "No P&L contribution. Any value would come from valuation gains.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Healthy traction in the U.S. market with 150+ businesses onboarded and $102M funded, validating underwriting models and digital workflows"
+     },
+     {
+      "doc": "T1",
+      "quote": "So that's not a P&L business for us, but that's an investment for us over there."
+     }
+    ],
+    "watch": "The company previously exited fintech lending for weak unit economics, and an India SMB rollout would test that again."
+   },
+   {
+    "name": "UPI and PPI payment licences",
+    "kind": "technology",
+    "what": "The company expected UPI and PPI licences in the June 2026 quarter. It would use them as a link connecting its online businesses and payment gateway. Management says UPI itself does not make money.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Expected in Q1 FY27, per the April 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states that UPI does not make any money and serves only to connect its other online businesses.",
+    "earnings_effect": "None expected directly, per management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The UPI and the PPI licenses are to come in this quarter. But as we all know, UPI does not make any money, but it's just as a nodal to connect all our online businesses and payment gateway, et cetera, for that."
+     }
+    ],
+    "watch": "No filing in the year confirms that the licences were received."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-25",
+    "what": "Development-management agreement for a residential project on about 10.84 acres on the Dwarka Expressway, Gurugram, with a GDV of about ₹3,700 crore; the company's own fee is not stated.",
+    "customer": "A private landlord (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "The project has an estimated saleable area of 21 lakh sq. ft. with Gross Sales Value (GDV) of around Rs. 3,700 crores."
+   },
+   {
+    "date": "2026-07-23",
+    "what": "Real estate bookings reported with Q1 FY27 results; the figure appears cumulative across launched projects.",
+    "customer": "Home and plot buyers",
+    "value_cr": 3003,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "For the quarter, the Company recorded bookings of ₹3,003 Cr and collections of ₹519 Cr across 22.75 lakh sqft and 965 units sold."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2493,
+   "as_of": "2026-03-31",
+   "doc": "P1",
+   "quote": "Balance Revenue to be recognized from Sales booked"
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-20",
+    "kind": "joint_venture",
+    "with": "A private land-owning entity (unnamed)",
+    "what": "Joint venture to develop a premium commercial project on about 2.38 acres in Sector 103, Gurgaon, along the Dwarka Expressway.",
+    "opens": "Commercial office, retail and service-apartment development on the Dwarka Expressway.",
+    "value_cr": 600,
+    "doc": "F011",
+    "quote": "The Company has entered into a Joint Venture with a private land-owning entity for the development of a premium commercial project on approximately 2.38 acres in Sector 103, Gurgaon, along the Dwarka Expressway."
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "partnership",
+    "with": "A private landlord (unnamed)",
+    "what": "Development management of a residential project on about 10.84 acres on the Dwarka Expressway.",
+    "opens": "A fee-style development-management model on third-party land, adding ₹3,700 crore to the stated GDV.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "We wish to inform that the Company has entered into an understanding and agreement with a private landlord for undertaking Development Management of a residential project proposed to be developed on approximately 10.84 acres on Dwarka expressway, Gurugram."
+   },
+   {
+    "date": "2026-09-11",
+    "kind": "acquisition",
+    "with": "Fintech Cloud Private Limited",
+    "what": "Definitive agreement to acquire 70% for ₹1,050 crore at a ₹1,500 crore equity valuation. On 5 November 2026 the parties agreed not to take it forward.",
+    "opens": "It would have opened technology services for NBFC origination, underwriting and servicing; it has been called off.",
+    "value_cr": 1050,
+    "doc": "F035",
+    "quote": "to acquire 70% of the issued, subscribed and paid-up equity share capital of the Target Company for a consideration of Rs. 1050,00,00,000/- (Indian Rupees One Thousand Fifty Crores)"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Spring Cash LLC, USA",
+    "what": "Strategic minority investment in a US AI-powered SMB financing platform.",
+    "opens": "Exposure to US SMB credit and a planned India SMB lending rollout.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Continues to be a strategic investment in Spring Cash LLC, USA, reflecting long-term commitment to building a scalable SMB credit platform"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gurugram's share of tier-I residential sales is rising.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Amongst the tier I cities in the residential sales market, Gurugram’s share rose from 6.1% in CY21 to 14.6% in CY25, underscoring its growing demand momentum"
+   },
+   {
+    "condition": "Premiumisation in Gurugram housing, with ticket sizes rising.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "In CY25, the average ticket size in gurugram increased by 30% yoy and units with a ticket size > Rs 5 crores accounted for 63% of total revenue"
+   },
+   {
+    "condition": "Prices on the company's launched projects have risen about 15% since launch.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "our project has appreciated by approximately 15% from a launch price"
+   },
+   {
+    "condition": "Indian brokerage market growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "India’s securities brokerage market, valued at USD 4.25 billion in 2025, is expected to grow to USD 6.21 billion by 2030"
+   },
+   {
+    "condition": "Industry-wide slowdown in broking.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Despite an industry-wide slowdown, broking revenue remained resilient, with momentum improving in Q4FY26"
+   }
+  ],
+  "summary": "The genuinely new thing at Indiabulls Limited is that real estate development now sits inside the listed company. It was first recognised in Q4 FY26 with ₹259 crore of revenue, about 29% of FY26 sales, and it largely explains why trailing sales rose from ₹536 crore to ₹1,197 crore. FY26 projects left ₹2,493 crore of booked sales still to be recognised, and the stated GDV pipeline reached ₹27,308 crore by August 2026 (including JV partners' share of about 20%). Management guides real estate profit to at least 2x in FY27 and 3x in FY28, and expects PAT to equal PBT for a while because of an inherited tax shield of about ₹3,000 crore. Smaller new pieces are a leased Mumbai office tower (₹100–120 crore a year of rent from about year four, after ₹600 crore of spending, as corrected from ₹1,000 crore on the call), a Dwarka Expressway development-management deal whose fee is undisclosed, an ARC that expects profits only from FY27, and online/algo broking that has no separate revenue yet. The ₹1,050 crore Fintech Cloud acquisition was called off. Growth is being funded by a ₹1,000.07 crore preferential warrant issue, with ₹250 crore received by Q2 FY27. Still unproven are construction and collection pace (₹400 crore collected against ₹2,752 crore booked in FY26), the economics of the development-management model, and a reopened PIL/EOW matter against the promoter.",
+  "nothing_new_because": null
+ }
+}

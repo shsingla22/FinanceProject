@@ -1,0 +1,1103 @@
+{
+ "symbol": "PREMIERENE",
+ "stamp": "74402cefc41366ac54f67d4120d9db05",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:53",
+ "usage": {
+  "input": 126497,
+  "output": 16702,
+  "seconds": 130
+ },
+ "cost_usd": 0.840028,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9261.0,
+   "sales_prev_ttm_cr": 6992.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2632.0,
+   "sales_growth_latest_quarter": 0.43277082199237893,
+   "opm_pct": 28.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 232
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855349",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741803",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631851",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511357",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845671",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729303",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Updates of joint venture'.",
+    "doc_id": "106456201",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476392",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Press Release — a press release dated December 31, 2025, titled \"Premier Energies Secures Orders Worth &#8377; 2307.30 Crores in Q3 FY26\".",
+    "doc_id": "106483374",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "News Verification — The Exchange has sought clarification from Premier Energies Limited with respect to recent news item captioned Premier Energies To Add 7.4 GW Cell, 6 GW Module Capacity Annually At Rs 11,000-Crore Capex. The response from the Company is awaited.",
+    "doc_id": "106494555",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "News Verification — The Exchange has sought clarification from Premier Energies Limited with respect to recent news item captioned Premier Energies To Add 7.4 GW Cell, 6 GW Module Capacity Annually At Rs 11,000-Crore Capex. The response from the Company is attached.",
+    "doc_id": "106494942",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Premier Energies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505283",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 22, 2026.",
+    "doc_id": "106505311",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Commissioning of 400 MW Solar Photovoltaic Cell Mono perc facility at E City Maheeshwaram, Telangana.",
+    "doc_id": "106505337",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526924",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Acquisition — Acquisition of 51% equity stake in HeliosAnthos Energies Private Limited (Joint Venture with BA Prerna Renewables Private Limited)",
+    "doc_id": "106526933",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Premier Energies Forms Strategic Joint Venture to Strengthen EPC Capabilities in Renewable Energy\".",
+    "doc_id": "106528646",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Premier Energies Limited with respect to recent news item captioned Waaree Energies, Premier Energies, solar stocks trim losses after clarification on US tariff; still down 5-10%.. The response from the Company is awaited.",
+    "doc_id": "106544447",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "News Verification — The Exchange has sought clarification from Premier Energies Limited with respect to recent news item captioned Waaree Energies, Premier Energies, solar stocks trim losses after clarification on US tariff; still down 5-10%.. The response from the Company is attached.",
+    "doc_id": "106544519",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Premier Energies Unveils India s First Zero Busbar Solar Cell.\".",
+    "doc_id": "106545239",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106548856",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"Premier Energies Commissions 5.6 GW Solar Facility; Crosses 10 GW Module Capacity with Advanced G12R TOPCon 0BB Panels.\".",
+    "doc_id": "106573817",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Acquisition — Completion of Acquisition of Transcon Ind Limited",
+    "doc_id": "106579144",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Premier Energies Secures Orders Worth &#8377; 2,577 Crores in Q4 FY26\".",
+    "doc_id": "106584404",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Premier Energies Unveils India s First All-Black G12R DCR Solar Module at RenewX Chennai\".",
+    "doc_id": "106600648",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106608516",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Communication To Shareholders - Intimation Of Tax Deduction At Source (TDS)",
+    "doc_id": "106611569",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Acquisition — Updates on Acquisition",
+    "doc_id": "106617400",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Premier Energies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624915",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624930",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624940",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Premier Energies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625051",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106625102",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation — Resignation of Mr Ravella Sreenivasa Rao as Company Secretary & Compliance Officer of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625119",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr Hitesh Kumar Jain as Company Secretary & Compliance Officer of the company w.e.f. May 16, 2026.",
+    "doc_id": "106625132",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Re-appointment of M/s. Protiviti India Member Private Limited as Internal Auditor of the Company.",
+    "doc_id": "106625177",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Re-appointment of Ms Deloittee Haskins & Sells, Chartered Accountants as Statutory Auditors of the Company subject to shareholders approval.",
+    "doc_id": "106625197",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106626023",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Premier Energies Recognised as Grade A Manufacturer in Wood Mackenzie s Global Solar PV Module Manufacturer Ranking 2026\".",
+    "doc_id": "106654951",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026.",
+    "doc_id": "106684800",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Premier Energies Secures Orders Worth &#8377; 3,011 Crore in Q1 FY 2027\".",
+    "doc_id": "106688379",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026.",
+    "doc_id": "106692576",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Incorporation of a Wholly Owned Subsidiary",
+    "doc_id": "106700217",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Premier Energies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729018",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106729042",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106729158",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106729210",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Premier Energies Reports Strong Q1 FY27 Results\".",
+    "doc_id": "106730356",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"CRISIL Upgrades Premier Energies Long-Term Credit Rating to A+/Positive \".",
+    "doc_id": "106747879",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'The Business Responsibility and Sustainability Report of the Company for the financial year 2025-26, is attached.'.",
+    "doc_id": "106761706",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 01, 2026.",
+    "doc_id": "106764799",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Acquisition — Intra-group shareholding reorganization",
+    "doc_id": "106764818",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778088",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Premier Energies, RCT India, part of RCT Germany to Form JV for 12 GWh BESS Manufacturing Targeting India and Global Markets\".",
+    "doc_id": "106778102",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — winding-up of IBD Solar Powertech (Pvt.) Ltd",
+    "doc_id": "106783649",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Premier Energies Commissions India s Largest Solar Cell Facility, becomes largest Cell manufacturer with 10.6 GW capacity\".",
+    "doc_id": "106785636",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — Chairman s address delivered at the 31st Annual General Meeting of the Company, held today i.e., Monday, September 21, 2026.",
+    "doc_id": "106786139",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Incorporation of a Wholly Owned Subsidiary in Singapore",
+    "doc_id": "106789677",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"Premier Energies Secures New Orders Worth &#8377; 4,001 Crore in Q2 FY 2027\".",
+    "doc_id": "106813058",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Agreements — Share Allotment cum Shareholders Agreement executed between Premier Battery Technologies Private Limited, Premier Energies Storage Solutions Private Limited and RCT Nexor Energy Private Limited.",
+    "doc_id": "106819138",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Premier Energies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845218",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106845350",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Premier Energies Reports Strong Q2 FY27 Results\"",
+    "doc_id": "106846304",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Communication To Shareholders - Intimation Of Tax Deduction At Source (TDS)",
+    "doc_id": "106853454",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-29",
+    "title": "Press Release — a press release dated November 29, 2026, titled \"Premier Energies Marks India's Leap into Space Solar\".",
+    "doc_id": "106873644",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — the change in the Corporate Office address of KFin Technologies Limited, Registrar and Share Transfer Agent (\"RTA\") of the Company effective from December 1, 2026",
+    "doc_id": "106874554",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Premier Energies makes solar cells and solar modules in Telangana (Hyderabad area) and sells them almost entirely in India. Its customers are power producers, module makers that buy its cells, EPC contractors, commercial and industrial buyers, and rooftop and KUSUM buyers reached through retail channels. In Q2 FY27, solar cells and modules brought in ₹2,510 crore of the ₹2,632 crore consolidated revenue from operations, about 95%. Transformers, through the 51% owned subsidiary Transcon, brought in ₹122 crore, about 4.6%. Within solar, the revenue-mix chart shows modules at roughly 77% and cells at roughly 18% of Q2 FY27 sales. Exports are about 1%. Management says the order book is about 48% cells and 48% modules, and about 68-70% of it is domestic-content (DCR) business.",
+  "new": [
+   {
+    "name": "Transformers (Transcon acquisition)",
+    "kind": "acquisition",
+    "what": "The company bought 51% of Transcon Ind Limited in two tranches, and Transcon became a subsidiary from April 3, 2026. Transcon makes power transformers, and its Neotrafo unit is adding HV and EHV capacity. In Q2 FY27 the business had revenue of ₹122 crore and PAT of ₹18 crore. Its order book is ₹330-340 crore, it won its first EHV order, and it gained approved-vendor status with an international major. This is the company's first business outside solar.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "First tranche December 2025; subsidiary from April 3, 2026",
+    "numbers": {
+     "revenue_cr": 122.2,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 4.6,
+     "growth_pct": null,
+     "order_book_cr": 340,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expecting the business to more than treble in revenues over a period of three years; earlier: top line of over INR1000 crores in the next two to two and a half years (by FY28)",
+     "market": null
+    },
+    "numbers_note": "Revenue is the transformer segment figure of ₹1,221.55 million. The order book is ₹3.4 Bn in the Q2 presentation, which includes Neotrafo; the Q2 call says ₹330 crore. The acquisition consideration was about ₹500.3 crore, paid as ₹250.0 crore plus ₹250.3 crore. That is the price of the stake, not capex. Base revenue was about ₹400 crore last year (T2).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets more than treble the roughly ₹400 crore base, or over ₹1,000 crore by FY28. That is about 11-13% of the latest ₹9,261 crore annual sales. Solar sales are set to grow as the 7 GW cell line ramps, so the band is 5-10% of total sales in three years.",
+    "earnings_effect": "Lower margin than solar. Management calls 15% EBITDA the normalized level, against about 29% in solar. Q2 FY27 transformer EBITDA was 14.7% and PAT margin 8%. Q1 was higher at about 27% because of hedged inventory.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Transcon, our subsidiary, has reported another good quarter with revenue and PAT of INR122 crores and INR18 crores respectively."
+     },
+     {
+      "doc": "T1",
+      "quote": "In general, we are expecting the business to, like we said last time, more than treble in revenues over a period of three years."
+     },
+     {
+      "doc": "T1",
+      "quote": "the normalized margins on this business is about 15%."
+     }
+    ],
+    "watch": "Type testing and customer acceptance for large and EHV transformers take 8-12 months, and export conversion is slow, so the ramp could lag the capacity build."
+   },
+   {
+    "name": "7 GW TOPCon cell plant at Naidupeta",
+    "kind": "capacity",
+    "what": "This is a 7 GW N-type TOPCon G12R solar cell plant in Andhra Pradesh, built at a cost of ₹3,293 crore. It lifts cell capacity from 3.6 GW to 10.6 GW. The plant was commissioned in September 2026 and was in trial runs at the Q2 call, with ALMM inspection pending and commercial production expected shortly. Most of its output is meant to go into the company's own DCR modules rather than be sold as cells.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Commissioned September 2026; trial runs underway",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3293,
+     "target": "about 25%-30% CUF ramp-up in December on the Naidupeta plant, and gradually move towards about 70% CUF by end of March",
+     "market": null
+    },
+    "numbers_note": "Timing slipped. In August the company targeted first revenue in September and 50-60% utilization by November. In November it guided 25-30% CUF in December.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The plant is 7 GW of the 10.6 GW cell capacity, about two-thirds. Management said March-quarter output would be more than double current cell production. Its output flows into DCR modules that sell at about ₹21.5-22 per watt.",
+    "earnings_effect": "Management expects operating leverage and a 'major step up' in financial performance. Depreciation rises to about ₹240-250 crore a quarter in H2 FY27, against ₹117 crore in Q2.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "Spread across 101 acres and developed at a capital expenditure of ₹3,293 crore, the facility is India’s largest solar cell manufacturing plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect to do about 25%-30% CUF ramp-up in December on the Naidupeta plant, and gradually move towards about 70% CUF by end of March."
+     }
+    ],
+    "watch": "ALMM enlistment and the ramp have already slipped once, and higher depreciation will weigh on profit until volumes come through."
+   },
+   {
+    "name": "5.6 GW Seetharampur module plant",
+    "kind": "capacity",
+    "what": "This is a highly automated 5.6 GW module plant, commissioned in March 2026 and inaugurated in July. It doubles module capacity to 11.1 GW. Module production rose to 1,199 MW in Q2 FY27 from 953 MW in Q1.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant's output is not split out from total module sales, which are about 77% of revenue.",
+    "earnings_effect": "Management says the plant uses about 40% less manpower per gigawatt. Pure module assembly margins have, in its words, almost vanished, so its value depends on pairing with in-house cells.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Premier Energies Limited has commissioned its 5.6 GW solar module manufacturing facility at Seetharampur, Telangana with trial produc on commenced."
+     }
+    ],
+    "watch": "Its capacity runs ahead of cell supply until Naidupeta ramps, and non-DCR modules earn single-digit EBITDA."
+   },
+   {
+    "name": "10 GW ingot-wafer plant",
+    "kind": "capacity",
+    "what": "The company is building backward integration into ingots and wafers at Naidupeta, in two 5 GW phases, ahead of the ALMM-3 rule that will require domestic wafers. Land, water and power approvals are in place and site work is underway. Ingot equipment has not yet been ordered. Only a small deposit has been placed with a wafer equipment vendor. Taiwan's SAS is the technology partner.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction work commenced by January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5900,
+     "target": "commission the Phase 1 by December 2027, and Phase 2, which is additional 5 GW, taking the total capacity about 10 GW, by June 2028",
+     "market": null
+    },
+    "numbers_note": "The Phase 2 date differs across documents: December 2028 in T4 and P1, June 2028 in T1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Output is intended mainly for the company's own cells, and no revenue figure is given.",
+    "earnings_effect": "Management says that under ALMM-3 the profit pool shifts upstream to ingots and wafers, so this is meant to protect margins. It is in an investment phase.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "for the 10-gigawatt Ingot wafers, the total expected capex is around INR5900 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the ingots, we still haven't placed the orders for the ingot and wafer."
+     }
+    ],
+    "watch": "Proposed Chinese export controls on equipment could delay sourcing of ingot-wafer machinery."
+   },
+   {
+    "name": "Battery energy storage (BESS) assembly with RCT",
+    "kind": "business_line",
+    "what": "The company is building a 12 GWh BESS plant at Seetharampur, starting with a 6 GWh first phase. It will do cell-to-pack and pack-to-container assembly through a joint venture with RCT, a German BESS firm with products certified for Europe and the US. Land has been acquired, construction has started, and the JV agreement was signed in October 2026. Operations are expected in Q2 2027. No supplier of LFP cells has yet been firmly tied up.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 2025; RCT term sheet September 10, 2026; JV agreement October 15, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 280,
+     "target": "we expect to operationalize the Battery Energy Storage System in Q2 2027",
+     "market": "Market opportunity size estimated at INR 600 Bn per annum (₹60,000 crore)"
+    },
+    "numbers_note": "Capex of ₹280 crore is stated for a 6 GWh phase (T4). The market size of INR 600 Bn is converted to ₹60,000 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given. Mission 2028 says all allied products together should be about 25% of group revenue, but BESS is not sized on its own.",
+    "earnings_effect": "Not stated. It is in an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the Battery Energy Storage System, we expect to operationalize the Battery Energy Storage System in Q2 2027."
+     },
+     {
+      "doc": "F047",
+      "quote": "for establishing Premier Energies Storage Solutions Private Limited (PESSPL), as a strategic joint venture company of PBTPL and RCT India, for setting up a 12 GWh BESS manufacturing facility including the first phase, with a capacity of 6 GWh plant"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have not have a firm tie-up as on date."
+     }
+    ],
+    "watch": "This is assembly only, using imported Chinese cells, and it competes with cheap Chinese BESS imports until a localization rule takes effect."
+   },
+   {
+    "name": "Aluminium frames plant (JV with Nuevosol)",
+    "kind": "capacity",
+    "what": "The company is building an 18,000 MT per year plant to extrude and anodize aluminium frames for its modules. It is run through Premier-Green Aluminium, 80% owned with Nuevosol. Equipment has been ordered and ground was broken in July 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV formed 2025; groundbreaking July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 260,
+     "target": "we expect commissioning by December 2026 (T4)",
+     "market": null
+    },
+    "numbers_note": "The Q2 presentation lists later target dates for the projects, so the December 2026 date may have moved.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The plant is mainly for captive supply of a component, with no external sales target stated.",
+    "earnings_effect": "Not stated. Aluminium is about 11% of module cost, so captive supply could reduce cost.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The total capex on aluminum is going to be INR260 crores, and we expect commissioning by December 2026."
+     }
+    ],
+    "watch": "The commissioning date is unconfirmed in the latest documents."
+   },
+   {
+    "name": "EPC services JV (HeliosAnthos)",
+    "kind": "business_line",
+    "what": "In February 2026 the company formed HeliosAnthos, a 51% owned EPC joint venture with BA Prerna Renewables. It will build solar, wind, BESS and hybrid projects. EPC is now about 1% of the order book, and Q2 FY27 orders included EPC project execution.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The equity stake cost ₹10.45 lakh (₹0.10 crore). EPC is shown as 1% of the order book by value.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No target is given. EPC is about 1% of the order book.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Premier Energies shall hold 51% equity stake along with management control, while BA Prerna Renewables Private Limited shall hold the remaining 49% equity stake."
+     }
+    ],
+    "watch": "EPC is a lower-margin, working-capital-heavy business, and its scale is unproven."
+   },
+   {
+    "name": "Space-grade solar cells (RCT Space stake)",
+    "kind": "technology",
+    "what": "The company agreed to buy 10% of RCT Space GmbH of Germany, with a technology partnership to make radiation-hardened space-grade cells on its existing PERC and TOPCon lines. A joint R&D centre in India is also planned.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "November 29, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F059",
+      "quote": "Premier Energies Limited has agreed to acquire a 10% equity stake in RCT Space GmbH, Germany through its subsidiary company."
+     }
+    ],
+    "watch": "This is a niche market with no stated volumes, so it is likely to stay small against solar sales."
+   },
+   {
+    "name": "US cell plant and Europe exports",
+    "kind": "geography",
+    "what": "Management says it is at advanced stages of choosing a US site for cell manufacturing with its JV partner (Heliene), with finalization in 12-18 months. In Europe it is opening an office and hiring a sales team. Exports are about 1% of sales and of the order book today.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "US JV announced earlier, paused, and restarted in 2026; Europe office plan August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 12-18 months (to finalize the US factory)",
+     "market": "Europe demand about 80 gigawatt per annum (T3)"
+    },
+    "numbers_note": "The 1% share refers to exports overall.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is stated for either market.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you talk of MIP, we are clear that Make in America is the answer, and hence we are at advanced stages to finalize our factory location in the U.S."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, we are in advanced stages of opening our European office and even hiring a sales team over there."
+     }
+    ],
+    "watch": "The US plan was paused before, and both markets depend on trade policy and on the EU FTA."
+   },
+   {
+    "name": "Solar inverters",
+    "kind": "business_line",
+    "what": "The planned 51% acquisition of K-Solare with Syrma SGS was dropped in May 2026. The company says it remains committed to inverters and is looking at other approaches, including a JV.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "October 2025 plan; terminated May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No current plan has figures attached.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "The Company remains committed to solar inverter and renewable energy electronics segment and is evaluating alternative approaches to develop this business."
+     }
+    ],
+    "watch": "No concrete step remains after the acquisition was terminated."
+   },
+   {
+    "name": "Zero Busbar cell and All-Black G12R DCR module",
+    "kind": "product",
+    "what": "In 2026 the company launched what it calls India's first Zero Busbar TOPCon cell and an all-black G12R DCR module for rooftops. The Zero Busbar cell uses about 10% less silver and has slightly higher efficiency.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "February and April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are product variants within existing cell and module sales, and are not sized.",
+    "earnings_effect": "Lower silver use reduces cost. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Premier Energies Limited, one of India’s largest integrated solar manufacturers, today unveiled India’s first Zero Busbar (0BB) TOPCon Solar Cell at Intersolar Gandhinagar"
+     }
+    ],
+    "watch": "These are refinements of existing products rather than new revenue streams."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-09",
+    "what": "Q2 FY27 orders for 2,308 MW of cells and modules plus EPC project execution",
+    "customer": "Mix of power producers, module manufacturers, EPC companies and others",
+    "value_cr": 4001,
+    "new_segment": false,
+    "doc": "F053",
+    "quote": "has received orders aggregating to ₹4,001 crores in the July–September quarter."
+   },
+   {
+    "date": "2026-07-07",
+    "what": "Q1 FY27 orders for 1,846 MW of cells and modules",
+    "customer": "Mix of power producers, module manufacturers, EPC companies and others",
+    "value_cr": 3011,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "Premier Energies Limited has received orders aggregating ₹3,011 crore in April-June quarter."
+   },
+   {
+    "date": "2026-04-09",
+    "what": "Q4 FY26 orders for 1,600 MW of cells and modules",
+    "customer": "Domestic IPPs, module manufacturers and EPC contractors",
+    "value_cr": 2577,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Premier Energies Limited has received orders aggregating to ₹2,577 crore in Q4 FY 2026 for supply of 1,600 MW solar cells and modules."
+   },
+   {
+    "date": "2025-12-31",
+    "what": "Q3 FY26 orders, execution across FY27 and FY28",
+    "customer": "Domestic IPPs and other customers",
+    "value_cr": 2307.3,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "Premier Energies Limited has secured new orders aggregating to ₹ 2307.30 crores during Q3 FY26."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Transcon's first extra-high-voltage (EHV) transformer order",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Bagged first EHV order"
+   }
+  ],
+  "order_book": {
+   "value_cr": 16260,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "A highlight of the quarter was new order wins totaling INR4,001 crores for cells and modules in a highly competitive market, taking our total order book to INR16,260 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-03",
+    "kind": "acquisition",
+    "with": "Transcon Ind Limited",
+    "what": "Completion of the 51% stake in two preferential tranches",
+    "opens": "Power and distribution transformers, including HV/EHV, plus exports",
+    "value_cr": 500.3,
+    "doc": "F017",
+    "quote": "Consequently, Transcon Ind Limited has become a subsidiary of the Company with effect from April 3, 2026."
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "joint_venture",
+    "with": "RCT Energy India / RCT Nexor (RCT Group, Germany)",
+    "what": "BESS manufacturing JV, 12 GWh with a 6 GWh first phase",
+    "opens": "Battery storage containers, EMS software, and RCT's customers in Europe and the US",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "for establishing Premier Energies Storage Solutions Private Limited (PESSPL), as a strategic joint venture company of PBTPL and RCT India, for setting up a 12 GWh BESS manufacturing facility including the first phase, with a capacity of 6 GWh plant"
+   },
+   {
+    "date": "2026-11-29",
+    "kind": "technology_tie_up",
+    "with": "RCT Space GmbH, Germany",
+    "what": "10% equity stake plus technology partnership",
+    "opens": "Space-grade solar cells and modules",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "Premier Energies Limited has agreed to acquire a 10% equity stake in RCT Space GmbH, Germany through its subsidiary company."
+   },
+   {
+    "date": "2026-02-09",
+    "kind": "joint_venture",
+    "with": "BA Prerna Renewables Private Limited",
+    "what": "HeliosAnthos EPC JV, 51% owned",
+    "opens": "EPC for solar, wind, BESS and hybrid projects",
+    "value_cr": 0.1,
+    "doc": "F010",
+    "quote": "Premier Energies shall hold 51% equity stake along with management control, while BA Prerna Renewables Private Limited shall hold the remaining 49% equity stake."
+   },
+   {
+    "date": "2025-11-27",
+    "kind": "joint_venture",
+    "with": "Nuevosol Energy Private Limited",
+    "what": "Premier-Green Aluminium, 80/20 JV",
+    "opens": "Captive aluminium module frames",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Consequent to this allotment, Premier Energies Limited now holds 80% of the equity share capital of the JV Company, and the remaining 20% is held by Nuevosol Energy Private Limited."
+   },
+   {
+    "date": "2026-05-04",
+    "kind": "acquisition",
+    "with": "Hexa Energy BH Five Private Limited",
+    "what": "Minimum 26% stake in a renewable power SPV",
+    "opens": "Captive renewable power for the Naidupeta cell plant",
+    "value_cr": 68.7,
+    "doc": "F020",
+    "quote": "with the intention to acquire a minimum 26% equity stake aggregating to INR 68.70 Crore in Hexa Energy BH Five Private Limited"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "SAS (Sino-American Silicon), Taiwan",
+    "what": "Technology partnership for ingot-wafer",
+    "opens": "Know-how on wafer equipment choice and line ramp-up",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Coming to our partnership with SAS in Taiwan, that is more of a technology partnership."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Heliene (US)",
+    "what": "US solar cell manufacturing JV, discussions restarted",
+    "opens": "US cell manufacturing",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "on solar cells we had announced our JV with Heliene. We had put it on a pause. We have reinitiated discussions now."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "ALMM-2 domestic-cell rule extends to C&I projects commissioned from January 2027, adding to rooftop and KUSUM demand",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The government has said that any projects commissioned from 1st January onwards will have to use DCR modules."
+   },
+   {
+    "condition": "Oversupply in non-DCR modules has pushed prices down from about ₹14-15 to about ₹12.5 per watt, with single-digit EBITDA",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Non-DCR pricing obviously has come down quite sharply."
+   },
+   {
+    "condition": "Commodity inflation and shipping delays after the Middle East war",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Commodity price inflation in wake of the Middle East war has hit the solar sector with material increases in prices of key raw materials and delay in delivery timelines."
+   },
+   {
+    "condition": "Proposed Chinese export controls on high-tech solar equipment",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On cell line, we are fully covered. On ingot-wafer, we will be waiting to hear from the Chinese government after the November 15th"
+   },
+   {
+    "condition": "New cell entrants quoting low DCR prices, about ₹17-18 per watt in a SECI tender, against the ₹20 per watt IPP price the company cites",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think they have taken this order at about INR17 or INR18, which was at a discount to be able to get credentials, and that is not reflective of the market prices."
+   }
+  ],
+  "summary": "The company that exists today is a solar cell and module maker whose sales grew 43% in the latest quarter. Its biggest near-term change is the 7 GW Naidupeta cell plant, built for ₹3,293 crore, which roughly triples cell capacity. Most of its output is meant to feed higher-priced DCR modules, but it was still in trial runs at the November call and is guided to reach only about 70% utilization by March. The one truly new business with revenue is transformers through Transcon. It earned ₹122 crore in Q2 FY27, about 4.6% of sales. Management targets more than tripling it in three years, which would make it about 5-10% of sales, at a lower 15% EBITDA margin than solar's roughly 29%. Several other new lines are still being built or are only announced: battery storage assembly with RCT (capex ₹280 crore, operations from Q2 2027), a ₹5,900 crore ingot-wafer plant (first phase December 2027), aluminium frames, an EPC JV, space-grade cells, a US cell plant and inverters. None of these yet has a revenue target. Rising depreciation from the new plants, a buildup in inventory, falling non-DCR prices, and Chinese equipment export controls are the main things to watch. Compared with the earlier calls, FY27 capex guidance has fallen from ₹5,100 crore to about ₹2,400 crore.",
+  "nothing_new_because": null
+ }
+}

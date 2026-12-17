@@ -1,0 +1,802 @@
+{
+ "symbol": "STYL",
+ "stamp": "67020b3009034819bae128109cd015b4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:10:20",
+ "usage": {
+  "input": 107483,
+  "output": 18544,
+  "seconds": 142
+ },
+ "cost_usd": 0.8008120000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1559.0,
+   "sales_prev_ttm_cr": 1368.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 405.0,
+   "sales_growth_latest_quarter": 0.15056818181818188,
+   "opm_pct": 25.0,
+   "industry": "Financial Technology (Fintech)",
+   "broad_industry": "Financial Technology (Fintech)",
+   "market_value_rank": 755
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850561",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718958",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641183",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522464",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448667",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835355",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708721",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106438292",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Seshaasai Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438295",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Please find enclosed herewith Press Release.\".",
+    "doc_id": "106438302",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Press Release — a press release dated December 26, 2025, titled \"Seshaasai Technologies Secures Contract with Large PSU Bank for Debit Card Procurement and Personalization\".",
+    "doc_id": "106478073",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106512068",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Seshaasai Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512077",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Seshaasai Technologies Reports Steady Q3FY26 Performance with 10.1% RevenueGrowth YoY and Strong 27.5% EBITDA Margin\".",
+    "doc_id": "106512079",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release (Revised) — a revised press release dated January 30, 2026, titled \"Seshaasai Technologies Reports Steady Q3FY26 Performance with 10.1% RevenueGrowth YoY and Strong 26.95% EBITDA Margin\".",
+    "doc_id": "106512507",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106523351",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Seshaasai Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and recommendation of Final Dividend and Appointment of Secretarial Auditor",
+    "doc_id": "106628469",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Seshaasai Technologies Reports Strong Q4FY26 with 9.6% YoY Revenue Growthand EBITDA Margin at 30.8%\".",
+    "doc_id": "106628494",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — appointment of Secretarial Auditor",
+    "doc_id": "106628502",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Financial Results for March 31, 2026'.",
+    "doc_id": "106641181",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Seshaasai Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708688",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Seshaasai Technologies Reports Strong Q1FY27 with 21.1% YoY Revenue Growth and PAT at &#8377;603.4 million up by 63.8% YoY\".",
+    "doc_id": "106708704",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — The 33rd Annual General Meeting of the Company is scheduled to be held on Wednesday, September 16, 2026 at 10.00 AM (IST) through video conferencing / other Audio-Visual Means. The Company has fixed Tuesday, August 18, 2026 as the Record Date for the purpose of determining members eligible to receive dividend for the financial year 2025-26",
+    "doc_id": "106738481",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Communication sent to Shareholders for Deduction of Tax on Dividend",
+    "doc_id": "106742134",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Letters to be sent to the shareholders - Notice and Annual Report for the financial year 2025-26",
+    "doc_id": "106754898",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition/Purchase of Immovable Property",
+    "doc_id": "106756591",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled Seshaasai Technologies Secures Contract with Leading Public Sector Life Insurer for Centralized Printing and Fulfilment Services\".",
+    "doc_id": "106793152",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Seshaasai Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835232",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106835260",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Seshaasai Technologies Limited has informed the Exchange regarding a press release dated October 29, 2026, titled \"Please find enclosed herewith Press Release\".",
+    "doc_id": "106835274",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Seshaasai Technologies makes and personalises payment cards (debit, credit, metal, transit and prepaid cards), cheque books and merchant QR kits. It also runs secure communication and fulfilment for banks, insurers, government and enterprises, covering statements, policy kits, citizen and tax ID cards, branch supplies and logistics platforms. Its third line is IoT products: RFID tags and inlays, SIM cards and BLE/sensor devices. In FY26 (sales ₹1,441 crore) payment solutions were about 50% of revenue, communication and fulfilment 39% and IoT 11%. In Q2 FY27 (sales ₹405 crore) payment solutions were ₹218.3 crore, communication and fulfilment ₹129.0 crore and IoT ₹55.2 crore. BFSI customers gave about 80% of Q2 FY27 revenue, and the company states a 31.9% share of Indian credit and debit card issuance in FY25.",
+  "new": [
+   {
+    "name": "IoT solutions led by RFID tags (scaling segment)",
+    "kind": "business_line",
+    "what": "The company makes RFID tags and inlays and supplies them mainly to retailers and renewable-energy companies, along with its izeIoT platform and hardware. Management says it started this business about three years ago. It is now the fastest-growing segment: revenue roughly doubled in FY26 quarters and grew 45.6% year on year in Q2 FY27. A large Indian retailer's programme ramped up in Q1 FY27, and the company is extending RFID into eyewear, FMCG, pharma and Tier-2 retailers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started about three years before the January 2026 call; FY26 IoT growth was about 45%",
+    "numbers": {
+     "revenue_cr": 55.19,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 45.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 IoT growth of about 45% over FY26, then 35% to 40% in FY28; IoT to contribute close to 15% to 18% of revenue at the end of FY27",
+     "market": "Retail, logistics, pharmaceuticals, food supply chains and manufacturing traceability; management says the market is still in early stages of adoption"
+    },
+    "numbers_note": "Q2 FY27 IoT revenue was ₹551.9 million (₹55.19 crore). IoT was 18% of revenue in Q1 FY27 (₹67.4 crore) and 11% in FY26. H1 FY27 IoT growth was 45.8%. The figures include SIM card revenue, which is not given separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets IoT at 15% to 18% of revenue by the end of FY27, against TTM sales of ₹1,559 crore. It also guides 35% to 40% growth in FY28, ahead of the company's overall 8% to 12% revenue growth guidance, which would keep the share in the 10–25% band.",
+    "earnings_effect": "Management says IoT margins are about the same as payment solutions and above communication and fulfilment, near the blended EBITDA margin of about 25%. In-house inlay making is expected to add margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "IoT solutions revenue grew 45.6% year-on-year to Rs. 551.9 million."
+     },
+     {
+      "doc": "T2",
+      "quote": "we should be able to probably have IoT still contribute close to 15% to 18% of our revenue at the end of the year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Payment solutions and IoT are more or less the same. Communication fulfilment is slightly lower."
+     }
+    ],
+    "watch": "Revenue is lumpy: it depends on retail seasonality and one-time bulk tagging when a new brand migrates, as Q2 FY27's fall from Q1 shows."
+   },
+   {
+    "name": "SIM cards for telecom operators",
+    "kind": "product",
+    "what": "The company began supplying physical SIM cards to a telecom operator in Q3 FY26. It now meets about 20% to 25% of the SIM needs of what it calls the third-largest telecom operator in India. Installed capacity is about 7 million SIMs a month. Utilisation rose from about 30% (Q4 FY26) to 40% (Q1 FY27) and is expected at 70–75% in October–November 2026. Qualification is underway with a second large operator.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "SIM supplies began in Q3 FY26; the company said the division started contributing materially in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India's telecom market is about 90% prepaid; subscriber churn and new acquisitions support recurring demand for physical SIM cards"
+    },
+    "numbers_note": "SIM revenue is reported inside IoT solutions and is not disclosed separately. Capacity is about 7 million SIMs a month.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (7 million a month) and utilisation (70–75%) but no price per SIM or revenue figure, so its share of sales cannot be sized from them.",
+    "earnings_effect": "Not stated separately. Management says the SIM build-up is why it is holding extra chip inventory.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I am also happy to share that the SIM card division started contributing materially to revenue in this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "This month, next month, we should be close to about 70-75% of our capacity utilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "In parallel, product qualification is underway for SIM card supplies to another large telecom operator."
+     }
+    ],
+    "watch": "The business rests on one operator so far, and qualifying with a second operator is not yet complete."
+   },
+   {
+    "name": "eSIM manufacturing and personalisation",
+    "kind": "technology",
+    "what": "The Bengaluru facility received GSMA SAS-UP certification for SIM and eSIM manufacturing, personalisation, data generation and PKI certificate handling. eSIMs are aimed at smart meters, vehicles and appliances. Capacity is 2 to 3 million eSIMs a month, depending on form factor. Qualification with one telco is being finished, and customer-side integration testing is expected to take about six months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "GSMA SAS-UP certification received in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No eSIM revenue factored into the FY27 plan; hope to begin something by the turn of the year, with prospects lined up for next financial year",
+     "market": "Cross-industry potential spanning Telecom, Automotive, Industrial Automation, Utilities; management calls utility meters an immense opportunity"
+    },
+    "numbers_note": "The timing has slipped. In May 2026 (T3) management expected eSIM revenue from H2 FY27; in October 2026 (T1) it said none was factored for this year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity of 2–3 million eSIMs a month but no revenue, pricing or customer volumes. Revenue is targeted only for FY28.",
+    "earnings_effect": "Not stated. Management says the IoT and eSIM product mix should help margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During this quarter, our Bengaluru facility received the GSMA SAS-UP certification for SIM and eSIM manufacturing and personalization, data generation, PKI certificate handling"
+     },
+     {
+      "doc": "T1",
+      "quote": "As per our original plan as well, we have not factored any revenue of eSIM in part of our business plan for this year, but I think we hope to at least begin something by the turn of the year, and we have got good prospects lined up for the next financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we have a range of between 2 to 3 million eSIMs a month."
+     }
+    ],
+    "watch": "Qualification cycles are long and the start has already been pushed out; there is no named eSIM customer yet."
+   },
+   {
+    "name": "Metal and premium cards with a new Bengaluru facility",
+    "kind": "capacity",
+    "what": "The company has sold metal cards for about three years and received its metal card patent in February 2026. Metal cards were about 4% of payment solutions revenue in FY26, and volumes picked up in Q2 FY27. A new Bengaluru facility with 3x the current metal card capacity is due to start operating soon. Separately, the company bought a ₹17.2 crore factory property in Peenya, Bangalore, to expand manufacturing capacity. Bids are pending in a domestic payment-scheme RFP and a global fintech RFP for metal cards.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Metal cards sold for about three years; global scheme approvals in March 2023; patent granted February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 17.2,
+     "target": "New facility at 3x the current metal card capacity; management expects metal card share to improve in the coming year",
+     "market": null
+    },
+    "numbers_note": "Metal cards were about 4% of payment solutions revenue in FY26 (stated as a share of the segment, not of total sales). The ₹17.2 crore capex is the Peenya property (₹172.05 million, F019), whose stated purpose is general manufacturing expansion; the documents do not tie it specifically to metal cards.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 4% of a payment segment that is roughly half of sales is about 2% of total sales today. A tripling of capacity, if filled, would put metal cards in the 2–5% band or a little above.",
+    "earnings_effect": "Management says metal cards offer superior margins to the rest of the card business.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "right now, the metal card overall in our payment solution business contributes close to about 4% in the payment."
+     },
+     {
+      "doc": "T1",
+      "quote": "it is 3x the current metal card capacity which we are trying to keep ourselves ready in time such that when the market demand picks up, we are ready for execution."
+     },
+     {
+      "doc": "T2",
+      "quote": "This category not only offers us superior margins but also strengthens our position in the high-value card issuance market."
+     }
+    ],
+    "watch": "Management has said metal demand came later than expected, and the large domestic and global RFPs are still undecided."
+   },
+   {
+    "name": "Payment card exports to Europe and Africa",
+    "kind": "geography",
+    "what": "The company began exporting premium plastic payment cards to Europe and Africa in Q1 FY27. It sells through channel partners and personalisation bureaus overseas. Metal card exports are at the sampling and qualification stage. Exports were only about ₹3 crore in FY26 but reached about 5% of the payment card business in H1 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Exports to Europe and Africa commenced in Q1 FY27",
+    "numbers": {
+     "revenue_cr": 3,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In H1 FY27 exports were about 5% of the payment card business (stated as a share of the segment, not of total sales). Payment solutions revenue in H1 FY27 was about ₹376.5 crore, so 5% is roughly ₹19 crore, or about 2.4% of H1 sales; this is arithmetic, not a company figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 5% of a payment segment worth roughly half of sales is about 2.4% of total sales now. Management says it has good visibility to sustain this, and metal export talks could add more.",
+    "earnings_effect": "Not stated. Management says exports focus on niche premium and metal products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think, the export revenue here of the overall revenue in H1 is close to about 5% of the total payment card business."
+     },
+     {
+      "doc": "T3",
+      "quote": "Revenue from exports has been about INR 3 crores in FY '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the export side, we have done exports to Europe and Africa."
+     }
+    ],
+    "watch": "The export base is very young, and metal card exports are not yet qualified."
+   },
+   {
+    "name": "Mass-transit and government benefit cards",
+    "kind": "customer_class",
+    "what": "The company supplies transit payment cards for metros and for state free-transport schemes, working with banks, fintechs and system integrators. Three programmes are running, and management named mass transit and debit cards as the main drivers of Q2 FY27 payment growth (+38% on the previous quarter). Management declined to give the revenue figure.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Three state government transit projects described in May 2026; a Maharashtra programme was planned from January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Non-BFSI customers (transit integrators, forex and gift cards) were about 4% of the payment card business as of May 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refused to disclose mass-transit revenue, and the documents give no order values to size it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But overall, I would say the major contributors would have been the mass transit program and the debit card."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the mass transit is a volume segment which is going up. We have got three programs running right now on that."
+     }
+    ],
+    "watch": "Management itself called it a one-off programme, so its durability depends on government schemes."
+   },
+   {
+    "name": "RFID and sensor traceability in new sectors (pharma, FMCG, eyewear, cold chain)",
+    "kind": "business_line",
+    "what": "Beyond retail and renewables, the company runs pilots with pharma and FMCG brands and has begun revenue in eyewear. Through its investment in Alomind Labs it is also working on BLE data loggers for shipment and cold-chain monitoring. It has rolled out Bluetooth/RFID asset-tracking software at a large government power plant.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilots and POCs described through FY26 and FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says pharmaceutical traceability is driven by regulatory requirements, product authentication needs and supply chain visibility"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These activities are still POCs and small revenues, and the documents give no figures for them.",
+    "earnings_effect": "Not stated. Management calls these value-added, higher-margin customised solutions.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are some pilots also happening with large brands in the FMCG space. And we are also doing some pilots with customers in pharma."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are particularly excited about the opportunities in the pharmaceutical traceability, where regulatory requirements, product authentication needs, and supply chain visibility are driving industry-wide investments."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, we are also beginning to work on projects now, which are sizable volumes on data logging for shipment movement, cold chain monitoring, etc."
+     }
+    ],
+    "watch": "Pilots may not convert into volume orders; management says pharma and grocery in India may lag the West by 12 to 18 months."
+   },
+   {
+    "name": "In-house RFID inlay manufacturing",
+    "kind": "technology",
+    "what": "The company bonds chips onto RFID antennas to make its own inlays instead of buying them from third parties. It has three plants able to do this and uses its own inlays for solar-panel tags. Management presents this as a way to cut import dependence and raise margins as volumes scale.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Equipment in place for about 2.5 years as of May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and margin lever inside IoT rather than a separate source of sales, and the documents give no figure for it.",
+    "earnings_effect": "Management says inlays made in-house carry better margins than bought-in inlays once scale is reached.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Definitely, when we buy the inlay from a third party versus when you make the inlay yourself, it will have better margins."
+     },
+     {
+      "doc": "T3",
+      "quote": "now we have 3 plants which can do inlay manufacturing."
+     }
+    ],
+    "watch": "Management says more scale is needed before the savings are meaningful."
+   },
+   {
+    "name": "IPO-funded capacity expansion (Navi Mumbai, Kundli, Nagpur, Bengaluru)",
+    "kind": "capacity",
+    "what": "New facilities at Navi Mumbai and Kundli started operating in Q4 FY26, and Nagpur and Bengaluru are under construction. Annual capex is guided at ₹140–160 crore. Of the ₹197.9 crore IPO capex object, ₹84.9 crore had been used by September 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "IPO completed September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 197.9,
+     "target": "INR 140 crores to INR 160 crores per year of capital expenditure",
+     "market": null
+    },
+    "numbers_note": "The IPO capex object is ₹1,979.1 million, of which ₹849.2 million was used by 30 September 2026 (P1). In May 2026 (T3) the FY27 capex plan was ₹160–200 crore; in July (T2) it was ₹140–160 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue capacity for the new plants.",
+    "earnings_effect": "Not stated. Depreciation in Q2 FY27 was lower than a year earlier.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We would like to update that our Navi Mumbai and Kundli facilities have become operational in Q4 of FY '26, while the Nagpur and Bengaluru facilities are still under construction."
+     },
+     {
+      "doc": "T2",
+      "quote": "we will probably maintain the range we have said earlier, about INR 140 crores to INR 160 crores per year of capital expenditure, even in this financial year."
+     }
+    ],
+    "watch": "The added capacity only pays off if card, metal and IoT volumes rise to fill it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-30",
+    "what": "Multi-year tenders with four PSU banks for payment cards (including a large debit card contract) and with three PSU banks for cheque books and merchant QR kits",
+    "customer": "PSU banks",
+    "value_cr": 489,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "These multi-year contracts based on volume allocation represent a business potential of approximately INR489 crores for Seshaasai as per the budgeted tender value over the tender period."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Multi-year communication and fulfilment contracts with five banking and government customers",
+    "customer": "Banks and government institutions",
+    "value_cr": 210,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "These multi-year contracts based on the value allocation represent the business potential of approximately INR210 crores for Seshaasai as per the budgeted tender value over the contract period."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Two multi-year tenders won in Q1 FY27",
+    "customer": "Leading PSU banks",
+    "value_cr": 73,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In this quarter, we won two multi-year tenders from leading PSU banks, which represent approximately INR 73 crores in revenue over the tender period."
+   },
+   {
+    "date": "2026-05-19",
+    "what": "Multi-year payment tender won in Q4 FY26",
+    "customer": "A leading PSU bank",
+    "value_cr": 8.7,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In this quarter, we won a multi-year tender from a leading PSU bank, which represents approximately INR 8.7 crores in revenue over the tender period."
+   },
+   {
+    "date": "2025-12-26",
+    "what": "Debit card procurement and personalisation contract",
+    "customer": "A large PSU bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Seshaasai Technologies Secures Contract with Large PSU Bank for Debit Card Procurement and Personalization"
+   },
+   {
+    "date": "2026-01-30",
+    "what": "RFID tag supplies to India's largest retailer for two fashion sub-brands, with a shortlisting for its major RFID rollout; management expected it to become its largest account",
+    "customer": "Largest Indian retail giant (more than 19,000 stores)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "a special win for us which is the largest Indian retail giant having more than 19,000 stores for whom we have begun our supplies for two of their fashion sub-brands"
+   },
+   {
+    "date": "2026-07-24",
+    "what": "SIM card supply covering 20–25% of a large operator's needs",
+    "customer": "Third-largest telecom operator in India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "You know, it is the third-largest telecom operator in the country. We are currently catering to 20% to 25% of their requirement of the SIMs."
+   },
+   {
+    "date": "2026-09-25",
+    "what": "Three-year renewal for centralised printing and fulfilment, as one of two appointed providers",
+    "customer": "Leading public sector life insurer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "Seshaasai Technologies Secures Contract with Leading Public Sector Life Insurer for Centralized Printing and Fulfilment Services"
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Three-year renewal of a fulfilment solutions contract",
+    "customer": "A leading PSU bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We added one new enterprise account in the quarter and renewed a 3-year contract with a leading PSU bank for fulfillment solutions offering."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "One multi-year payment card tender won in Q2 FY27",
+    "customer": "A PSU bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "won one multi-year tender during this quarter."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-30",
+    "kind": "acquisition",
+    "with": "Alomind Labs",
+    "what": "A further round of investment in Alomind Labs, which makes data-logging and sensor products",
+    "opens": "BLE and sensor data loggers for shipment movement and cold-chain monitoring",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we did one more round of investment in this quarter, into Alomind Labs, where the products have become very, very mature."
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "acquisition",
+    "with": "IoT companies not named in the documents (a subsidiary, Atoll Solutions, is named in T1)",
+    "what": "Selective acquisitions in the IoT space",
+    "opens": "BLE and sensor-based technologies alongside the RFID roadmap",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "To strengthen our position, we have also made selective acquisitions in the IoT space."
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "partnership",
+    "with": "System integrators (not named)",
+    "what": "Partnerships to build end-to-end RFID solutions",
+    "opens": "Integrated hardware, software and data offerings beyond selling tags",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are strengthening system-integrated partnerships to develop differentiated end-to-end solutions integrating hardware, software, and data intelligence."
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "partnership",
+    "with": "Overseas channel partners and personalisation bureaus (not named)",
+    "what": "Channel partners that buy the company's cards for overseas markets",
+    "opens": "Export markets in Europe and Africa",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "what we have been doing is we have been building channel partners and especially personalization bureaus in other geographies who want cards to be taken from us."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "technology_tie_up",
+    "with": "Not named",
+    "what": "Strategic technology partnerships for product authentication",
+    "opens": "Anti-counterfeiting and product authentication capabilities",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "aligned certain strategic technology partnerships for building advanced product authentication and anti-counterfeiting capabilities in our product offerings."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "An elevated USD-INR exchange rate plus higher fuel and logistics costs linked to the West Asia conflict are raising input costs; gross margin was 331 bps lower year on year in Q2 FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The external environment continues to be challenging with the USD-INR remaining elevated, higher fuel prices having its impact on logistics and input material costs."
+   },
+   {
+    "condition": "Long semiconductor lead times, with memory chip prices rising on AI demand, are forcing the company to hold larger chip inventories",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, what is happening in our segments is that the lead times have been very, very high for semiconductor supplies."
+   },
+   {
+    "condition": "Wider RFID adoption as tags and hardware get cheaper and early deployments show results",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Increasing affordability of RFID tags and hardware, coupled with proven benefits from successful deployments, is accelerating broader adoption."
+   },
+   {
+    "condition": "Card renewal volumes are expected to recover as cards from the post-COVID issuance surge come up for renewal",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Post-covid issuance surge to have corresponding renewal volumes moving in tandem."
+   },
+   {
+    "condition": "A possible merchant discount rate (MDR) on high-value UPI transactions would narrow UPI's cost advantage over cards",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But I mean, net-net, that factor is a factor which obviously has a bias in our favor if MDR comes in."
+   }
+  ],
+  "summary": "The genuinely new parts of Seshaasai are its IoT businesses. RFID tags are already scaling: IoT revenue was ₹55 crore in Q2 FY27, up 45.6%, and management targets 15–18% of revenue by end-FY27 and 35–40% growth in FY28. That is enough to make IoT a 10–25% share of the ₹1,559 crore sales base, at margins management says match the core card business. Physical SIM cards for telecom operators are a business new to the company: supplies started in Q3 FY26 for one large operator, and capacity utilisation is expected at 70–75%. eSIMs are certified but have no revenue, and their start has slipped from H2 FY27 to FY28. Within payments, metal cards (about 4% of the segment, with 3x capacity coming), Europe/Africa card exports (about 5% of the payment card business in H1 FY27) and mass-transit cards are adjacent extensions. Each is likely to be a low single-digit share of total sales, and metal cards carry higher margins. The core business remains BFSI cards and fulfilment (about 80% of revenue) under PSU-bank contracts, and margins are being squeezed by the weak rupee, war-related logistics costs and chip supply tightness. Still unproven: SIM revenue beyond one operator, any eSIM customer, demand for the metal capacity, and whether RFID pilots in pharma, FMCG and cold chain turn into volume orders.",
+  "nothing_new_because": null
+ }
+}

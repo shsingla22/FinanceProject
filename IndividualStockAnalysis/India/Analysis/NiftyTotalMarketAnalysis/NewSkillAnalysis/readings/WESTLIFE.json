@@ -1,0 +1,523 @@
+{
+ "symbol": "WESTLIFE",
+ "stamp": "0ade233986044094ac25a67674d1dfc1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:49",
+ "usage": {
+  "input": 97952,
+  "output": 7676,
+  "seconds": 62
+ },
+ "cost_usd": 0.545328,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2808.45,
+   "sales_prev_ttm_cr": 2556.34,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 746.73,
+   "sales_growth_latest_quarter": 0.1634026641738724,
+   "opm_pct": 12.5,
+   "industry": "Restaurants",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 615
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106828547",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724009",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616806",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526463",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826140",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717025",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106460957",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106468570",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — WESTLIFE FOODWORLD LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519387",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — Submission of Press Release for the quarter ended 31st December 2025.",
+    "doc_id": "106519567",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"McDonald s India opens a new restaurant at Metro-Linked Irrum Manzil hub in Hyderabad\".",
+    "doc_id": "106574798",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — WESTLIFE FOODWORLD LIMITED has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106612776",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release for the quarter ended 31st March 2026\".",
+    "doc_id": "106612785",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates - Earnings Presentation for Q4 FY 2026",
+    "doc_id": "106612801",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates - Recommendation of final dividend by Company's subsidiary i.e. Hardcastle Restaurants Private Limited",
+    "doc_id": "106612853",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates - ESOP grant of option by the Company.",
+    "doc_id": "106612866",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"McDonald's India (W&S) unveils a new brand campaign-'Let's Family at McD' to mark 30 years of being woven into everyday Indian life. \".",
+    "doc_id": "106654786",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106666508",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — WESTLIFE FOODWORLD LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026 and and declaration of interim dividend.",
+    "doc_id": "106716962",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — declaration of interim dividend and fixing of record date.",
+    "doc_id": "106716979",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \" Submission of Press Release for the quarter ended 30th June, 2026.\".",
+    "doc_id": "106717017",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Dr. Deepa Bhajekar as Non- Executive Independent Director of the company w.e.f. July 31, 2026.",
+    "doc_id": "106717047",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates - the amended Code of Fair Disclosure and Code of Conduct of Insider Trading for the Company and its Subsidiary.",
+    "doc_id": "106717133",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Newspaper Advertisement - Declaration of Interim Dividend",
+    "doc_id": "106719090",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Newspaper Advertisement for 'Unaudited Financial Result for the quarter ended 30th June 2026.'",
+    "doc_id": "106719117",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Newspaper Advertisement for Notice of 43rd Annual General Meeting through Video Conferencing/Other Audio Visual Means ( VC/OAVM ).",
+    "doc_id": "106719124",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — - The Company submits to the Stock Exchanges the Business Responsibility and Sustainability Report for the Financial year 2025-26 which also forms a part of the Annual Report for the Financial year 2025 -26.",
+    "doc_id": "106723908",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — WESTLIFE FOODWORLD LIMITED has informed the Exchange - pursuant to provision of Section 36(1)(b) of the SEBI (LODR) Regulations, 2015, the Company has sent a letter providing a weblink for accessing the Notice of the 43rd Annual General Meeting and the Annual Report for the FY 2025-26 to those members who have not registered their email id with the Company/Registrar and Share Transfer Agent or the",
+    "doc_id": "106724329",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Newspaper Advertisement for dispatch of Notice of 43rd Annual General Meeting and Annual Report for the financial year 2025-26.",
+    "doc_id": "106726186",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation — Resignation of Ms. Amisha Jain as Non- Executive Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106743792",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106744147",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Chairman s Speech 43rd Annual General Meeting'.",
+    "doc_id": "106757738",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Press Release for McDonald's India (W&S) brings festive families together with the new Spicy Patakha Range.\".",
+    "doc_id": "106814110",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — WESTLIFE FOODWORLD LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826070",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Submission of Press Release on Unaudited Financials for the quarter and half year ended 30th September 2026.\".",
+    "doc_id": "106826113",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled McDonald s India teams up with KING movie for a nationwide fan collaboration.",
+    "doc_id": "106883513",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Westlife Foodworld runs McDonald's restaurants in West and South India through its subsidiary Hardcastle Restaurants. As of September 2026 it had 492 restaurants across 80 cities, selling burgers, chicken, fries, coffee (McCafé), desserts and breakfast. It sells through dine-in, takeaway, drive-thru, on-the-go and delivery. In Q2 FY27, on-premise (dine-in and takeaway) was 59% of sales and off-premise (delivery, on-the-go and drive-thru) was 41%. Digital channels (apps and self-ordering kiosks) were over 75% of sales. Quarterly sales were ₹747 crore, up 16.3% year on year, with same-store sales growth of 10.1%.",
+  "new": [
+   {
+    "name": "Everyday value platform (₹99 everyday value meal)",
+    "kind": "product",
+    "what": "This is an entry-price ₹99 meal plus a wider set of value offers. The company trialled it in mid-2025, launched it in the West in December 2025 and rolled it into the South from March 2026. Management names it the primary driver of guest-count growth. Guest counts have grown in double digits every month of Q2 FY27, and same-store sales growth rose from -3.2% in Q3 FY26 to 10.1% in Q2 FY27. It is a pricing and menu proposition on the existing business, not a new business line, but it is the main source of the current turnaround.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Trials in July to September 2025; launched in the West in December 2025; rolled out in the South from March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management aspires to at least high single-digit growth: 'high single digit, we have maintained is a minimum for us -- for the growth, which we aspire to do'",
+     "market": null
+    },
+    "numbers_note": "The company does not break out sales from the value platform. It says it views its whole menu as 'value'. An analyst on the call described the value share as 'single-digit', but management did not confirm a figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the value platform. Its effect shows only indirectly, in the jump of sales growth from 2.6% (Q3 FY26) to 16.3% (Q2 FY27) on TTM sales of ₹2,808 crore.",
+    "earnings_effect": "Management says the platform is not margin dilutive. Adjusted gross margin held at 67.6%, and operating EBITDA grew 29% with margin up 130 bps to 13.1% in Q2 FY27, driven by operating leverage.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The everyday value meal price at INR99 was launched in West in December and is seeing very healthy momentum in dine-in footfalls."
+     },
+     {
+      "doc": "T2",
+      "quote": "before we launched the 99 Value platform first in West, then systematically did it in South in March."
+     },
+     {
+      "doc": "P1",
+      "quote": "Growth remained firmly anchored in value, with the everyday value meal continuing to serve as the primary driver of guest count growth."
+     }
+    ],
+    "watch": "It is unproven whether guest-count gains from low entry prices will last and convert into higher bill values without eroding gross margin once the base effect fades."
+   },
+   {
+    "name": "McCafé monthly coffee subscription",
+    "kind": "product",
+    "what": "This is a digital monthly subscription that gives a McCafé beverage on each of up to 10 visits a month for ₹55. It was launched in the December 2025 quarter to build a daily coffee habit and repeat visits. McCafé is now in 100% of eligible stores. Management says coffee is high margin.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Quarter ended December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company does not break out McCafé revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No McCafé or subscription revenue is disclosed. Management declined to say whether McCafé's share could rise by 200 to 300 bps.",
+    "earnings_effect": "Management says a higher beverage mix helps profitability. It cited almost 80% margin on a ₹149 coffee.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "last quarter we launched a monthly coffee subscription program to drive repeat visits and strengthen McCafé loyalty."
+     },
+     {
+      "doc": "T3",
+      "quote": "in which a McCafé beverage is available if you come 10 times in a month only for INR 55"
+     },
+     {
+      "doc": "T4",
+      "quote": "But obviously, if overall consumption goes up, high-margin products sell more, it will be beneficial from a profitability point of view."
+     }
+    ],
+    "watch": "There is no disclosure of uptake, and specialty coffee chains are expanding in the same market."
+   },
+   {
+    "name": "Own delivery platform and in-house delivery riders (McDelivery)",
+    "kind": "technology",
+    "what": "The company is building its own McDelivery app channel alongside third-party aggregators. It has brought delivery riders in-house, starting with quick-delivery work in Mumbai. Management says its own channel is the fastest-growing part of delivery but from a small base. It wants to understand the full costs before rolling the model out to other regions.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Growth investments over roughly the six months to January 2026; in-house riders and the Mumbai model discussed in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says delivery is growing at double digit and expects to keep achieving that number; rollout will happen 'at some point in time'",
+     "market": null
+    },
+    "numbers_note": "Off-premise (all delivery, on-the-go and drive-thru) was 41% of Q2 FY27 sales and grew 15%. The own-platform share is not disclosed. MAU is about 4.2 million and cumulative app downloads are over 58 million.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales figure for the own delivery channel, only that its base is smaller than the aggregator channel.",
+    "earnings_effect": "Not quantified. Management says it does not want to grow the channel at the cost of margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have brought back all the delivery rider into our fold."
+     },
+     {
+      "doc": "T1",
+      "quote": "But right now, we want to be able to have a model in which we fully understand all the costs around it, and then deploy to larger regions."
+     },
+     {
+      "doc": "T3",
+      "quote": "For our own channel, we see the highest amount of growth coming on our own channel. Obviously, the base of our own channel is smaller, relatively speaking."
+     }
+    ],
+    "watch": "Management notes that Mumbai's order density may not exist in other cities, so the economics of an in-house fleet outside Mumbai are unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "HPCL, BPCL and Jio-bp",
+    "what": "Fuel-retail partnerships for restaurants on highways.",
+    "opens": "Highway and infrastructure-led locations. This is more stores of the same kind and is already part of the 60+ stores a year guidance.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Actually, we've got partnerships with HPCL, BPCL, and now Jio-bp. So, that is those partnerships are meant to expand our footprint on the highways."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "McDonald's (master franchisor)",
+    "what": "An agreed new royalty base under the franchise relationship.",
+    "opens": "A settled royalty structure. Royalty has held at 5.6% of sales in Q1 and Q2 FY27, the same as in Q2 FY26.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we've come to an agreement in terms of what the base should be. And this year is very well reflective of that base."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Third-party delivery aggregators",
+    "what": "A reset relationship with one aggregator after a weak patch in late 2025.",
+    "opens": "A return of aggregator-led delivery growth. Off-premise sales grew 15% in Q2 FY27.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "I think our partnership, again, has reignited quite well with our -- with both the third-party operators too."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Input-cost inflation in oil, chicken and utilities. Management estimates over 190 bps of inflationary pressure in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Cost pressures persisted across commodities and utilities, particularly oil and chicken."
+   },
+   {
+    "condition": "Sharp minimum-wage increase in Karnataka.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The increase in minimum wages in Karnataka added to employee cost pressures during the quarter, impacting restaurant level margins."
+   },
+   {
+    "condition": "LPG supply shortage. It led to limited menus at some stores, and the conversion of stores to electric fryers slowed store openings in Q1 FY27.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "All our restaurants are operational with less than 10% of the restaurants operating on limited menu."
+   },
+   {
+    "condition": "BIS certification rules blocked imports of Happy Meal toys. Books are used as a substitute, and management expected toys to take nine months to a year to return.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "And needless to say, books haven't been able to do what toys used to do for us."
+   },
+   {
+    "condition": "High inflation pushing consumers toward value formats, as management argues.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think, in fact, we are a business that does really well when inflation is high because we are able to absorb it and continue to offer great value to our customers."
+   }
+  ],
+  "summary": "Little at Westlife is genuinely new. It remains a McDonald's franchisee in West and South India, and its growth comes mainly from a sharper value strategy on the existing menu, not from a new business. The ₹99 everyday value platform, launched in the West in December 2025 and in the South from March 2026, has driven double-digit guest-count growth. Same-store sales growth moved from -3.2% to 10.1%, and Q2 FY27 sales reached ₹747 crore, up 16%. Operating EBITDA rose 29% to a 13.1% margin, and management repeats guidance of 100 to 150 bps of margin improvement a year. Smaller additions are a McCafé monthly subscription and an in-house delivery-rider model being tested in Mumbai. None of these is sized in the documents, so their potential share of the ₹2,808 crore TTM sales cannot be judged. The store target has also shifted: the latest call states '580+ restaurants by March 2028', against '580 to 630 restaurants by December 2027' in the Q1 FY27 call, with 60 to 65 openings a year. What remains unproven is whether value-led traffic gains last and convert to higher bill values while wage, oil and chicken inflation continues.",
+  "nothing_new_because": null
+ }
+}

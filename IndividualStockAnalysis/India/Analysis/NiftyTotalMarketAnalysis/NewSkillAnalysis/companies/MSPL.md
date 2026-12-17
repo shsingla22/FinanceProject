@@ -117,7 +117,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “However, final profit margins remained constrained due to fluctuating coking coal and raw material costs, volatile global pricing and elevated logistics and freight costs arising from geopolitical disruptions towards the end of the year.”
 - *annual report, year to 31 Mar 2026* — “Inexpensive Chinese steel imports are squeezing Indian manufacturers by undercutting domestic prices and attracting cost-sensitive buyers.”
 
-**Across the industry** (Iron & Steel Products): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel Products): of the 29 other companies read, 97% have a condition working for them that is at least moderate.
 
 ## Management
 

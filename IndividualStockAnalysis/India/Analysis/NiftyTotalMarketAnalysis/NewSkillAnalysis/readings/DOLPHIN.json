@@ -1,0 +1,270 @@
+{
+ "symbol": "DOLPHIN",
+ "stamp": "74cdbca302357cf1725351beb0aba468",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:49",
+ "usage": {
+  "input": 89187,
+  "output": 6238,
+  "seconds": 51
+ },
+ "cost_usd": 0.481508,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 162.0,
+   "sales_prev_ttm_cr": 89.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 44.0,
+   "sales_growth_latest_quarter": 0.76,
+   "opm_pct": 63.0,
+   "industry": "Offshore Support Solution Drilling",
+   "broad_industry": "Oil",
+   "market_value_rank": 1055
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511090",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Dolphin Offshore Enterprises (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511094",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106555685",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Appointment — Appointment of Mr Vinit Rameshchandra Mundra as Non- Executive Independent Director of the company w.e.f. March 12, 2026.",
+    "doc_id": "106555700",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106555701",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106555702",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605960",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Dolphin Offshore Enterprises (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609471",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694184",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — outcome",
+    "doc_id": "106709543",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Appointment of Mr Rupesh Kantilal Savla as Managing Director of the company w.e.f. July 24, 2026.",
+    "doc_id": "106709564",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Submission of OCR copy of Financials results for the quarter ended on 30th June, 2026'.",
+    "doc_id": "106714155",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — ''.",
+    "doc_id": "106719141",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Outcome of Meeting",
+    "doc_id": "106838002",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dolphin Offshore Enterprises is a subsidiary of Deep Industries, held through Deep Onshore Services Private Limited, which owns 74.99%. It provides services to the offshore oil and gas industry. Almost all of its sales now come from Beluga International FZCO, a wholly owned Dubai subsidiary that owns and leases out 'Prabha', a DP2 accommodation barge. In FY2025-26 Beluga's standalone turnover was ₹108.59 crore, out of consolidated revenue from operations of ₹116.42 crore. The listed company on its own sold only spares and technical consulting worth ₹11.73 crore, down 21.18% on the year, and had no employees other than key managerial personnel. Its standalone profit of ₹37.54 crore came largely from ₹28.06 crore of other income and a ₹10.65 crore deferred tax credit. Sales for the four quarters to September 2026 were ₹162 crore, against ₹89 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Prabha DP2 accommodation barge leasing through Beluga International (Dubai)",
+    "kind": "business_line",
+    "what": "Beluga International was incorporated in Dubai in December 2023. It owns 'Prabha', previously named 'Vikrant Dolphin', a dynamically positioned (DP2) accommodation work barge for 275 people with a 330-ton crane. Beluga charters or leases the barge to international clients. The parent has funded it with ₹238.81 crore of loans to subsidiaries outstanding at March 2026, all repayable on demand. This one asset turned a small spares-and-consulting company into one with ₹116 crore of consolidated sales in FY26 and ₹162 crore over the last four quarters.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Beluga incorporated in December 2023; the barge contributed through FY2025-26",
+    "numbers": {
+     "revenue_cr": 108.59,
+     "revenue_period": "FY2025-26 (Beluga International standalone turnover)",
+     "share_of_sales_pct": 93,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Moving into the 26-27 fiscal year, this asset acts as a baseline financial engine, transforming macro sector tailwinds into highly predictable cash flows.",
+     "market": "Right now, there are only few barges like this which are available globally"
+    },
+    "numbers_note": "The 93% share is ₹108.59 crore of Beluga turnover divided by ₹116.42 crore of consolidated revenue. It overstates Beluga's share slightly if any inter-company sales are eliminated on consolidation. Loans to subsidiaries are ₹23,880.51 lakh, which is ₹238.81 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The barge business already produced ₹108.59 crore of ₹116.42 crore of consolidated FY26 revenue. Consolidated sales have since risen to ₹162 crore over the last four quarters, with the latest quarter up 76%.",
+    "earnings_effect": "This is a much higher-margin business than the old standalone business. Consolidated profit before tax was ₹59.91 crore on revenue of ₹116.42 crore, and the latest quarter's operating margin was 63%. Standalone profit before tax was only ₹26.18 crore, and most of that came from other income.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Leveraging its advanced Dynamic Positioning (DP2) capabilities, the asset has commanded premium charter rates from global exploration majors, driving robust top-line growth and asset utilization."
+     },
+     {
+      "doc": "R1",
+      "quote": "Moving into the 26-27 fiscal year, this asset acts as a baseline financial engine, transforming macro sector tailwinds into highly predictable cash flows."
+     }
+    ],
+    "watch": "Sales and profit depend on a single barge and its charter. The documents name no client, contract term or day rate, so any off-hire period or re-chartering risk would hit almost all of the company's revenue."
+   },
+   {
+    "name": "Beluga International (IFSC) – ship leasing from GIFT City",
+    "kind": "business_line",
+    "what": "Beluga International (IFSC) was incorporated as a wholly owned subsidiary in GIFT City, Gujarat on 9 March 2026 to carry on ship leasing. It received provisional IFSC registration on 10 July 2026. Its stated purpose is to support moving the Beluga business from Dubai to GIFT City. Shareholders were asked to approve related-party transactions of up to ₹350 crore between this subsidiary and Deep Industries, the ultimate parent. The subsidiary has no revenue yet, and at the time of the annual report its capital had not been paid in.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated 9 March 2026; provisional GIFT City registration 10 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 350,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹350 crore is the ceiling sought for related-party transactions with Deep Industries, such as loans, guarantees and services. It is not an order or a capex figure. Subscribed capital is stated as ₹1.82 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, asset or contract figure for this subsidiary. It may mainly re-house the existing Dubai leasing business rather than add new sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the Company, incorporated Beluga International (IFSC) Private Limited on 09th March 2026, as its Wholly Owned Subsidiary, in GIFT City, Gandhinagar, Gujarat, to undertake the business of ship leasing."
+     },
+     {
+      "doc": "F009",
+      "quote": "a wholly owned subsidiary of the Company has received a letter of provisional registration at Gujarat International Finance Tec-City (GIFT City)-IFSC, Gujarat on 10th July, 2026."
+     }
+    ],
+    "watch": "Registration is only provisional and no operations have started. The documents do not say whether this adds new vessels or only moves the existing barge business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Specialised DP2 barges are in short supply relative to demand, which supports utilisation and charter rates.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The global supply of such specialized assets remains limited compared with increasing demand, supporting healthy utilization levels and improving charter opportunities for technically capable operators."
+   },
+   {
+    "condition": "The offshore support vessel market is in an upcycle on higher offshore capital spending.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The offshore support vessel market remains in an upcycle driven by higher offshore capital expenditure, improving utilization levels and constrained vessel supply."
+   },
+   {
+    "condition": "Newbuild vessel prices have risen by more than 20%. This makes the company's planned vessel acquisitions more costly.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Shipyards have increased newbuild pricing indexes by over 20%, driven by high steel costs and limited yard capacity."
+   },
+   {
+    "condition": "War and unrest in the Middle East, including around the Strait of Hormuz, puts vessels at risk. The company also says it is shifting oil and gas activity toward West Africa.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Political unrest which can cause damage to vessels similar to what is happening in the Straits of Hormoz."
+   }
+  ],
+  "summary": "The genuinely new business is Prabha, a DP2 accommodation barge owned by the Dubai subsidiary Beluga International, which earns premium charter rates. It already makes up about 93% of consolidated sales: ₹108.59 crore of ₹116.42 crore in FY26. It drove consolidated sales up to ₹162 crore over the last four quarters and a 63% operating margin in the latest quarter. A new GIFT City leasing subsidiary got provisional registration in July 2026, but it has no revenue and seems mainly meant to take over the Dubai business. Management also says it plans to acquire AHTS, PSV and diving support vessels 'depending on the proximity of contract', funded by debt and equity. It has retained profits for this, but no vessel purchase or contract is disclosed. The company's earnings now rest on one asset funded by ₹238.81 crore of loans repayable on demand. Most of those loans come from parent-group borrowing, and debt-to-equity rose to 0.97. The documents disclose no charter client, contract tenure, order book or day rate. That leaves the durability of the barge income and any second asset unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,813 @@
+{
+ "symbol": "UTLSOLAR",
+ "stamp": "e1633570deedbb0d7baf50f2850a7841",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:05",
+ "usage": {
+  "input": 137271,
+  "output": 14618,
+  "seconds": 115
+ },
+ "cost_usd": 0.8414440000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4142.0,
+   "sales_prev_ttm_cr": 1984.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1307.0,
+   "sales_growth_latest_quarter": 1.301056338028169,
+   "opm_pct": 17.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 509
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106860749",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752550",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636404",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524301",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106469342",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-09",
+    "title": "Investor presentation",
+    "doc_id": "106853165",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106743099",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106452668",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — Intimation pursuant to Regulation 8(1) and 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106453242",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Intimation pursuant to regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106454052",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — Fujiyama Power Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106463411",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Appointment of Surya Kumar Yadav as a Brand Ambassador.\"",
+    "doc_id": "106463519",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — the press release on the Financial results for the Quarter & Half year ended September 30, 2025.",
+    "doc_id": "106463521",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Action(s) taken or orders passed — an order received pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106493292",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Commissioning of 1 GW Solar Cell Manufacturing Plant at Dadri, Uttar Pradesh \".",
+    "doc_id": "106504110",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — UTLSOLAR: Fujiyama Power Systems Limited has submitted to the Exchange the Outcome of Board meeting held on January 31, 2026, for the Unaudited Financial Results along with Limited Review Report for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106514829",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Press release on Unaudited Financial Results for the period ended December 31, 2025\".",
+    "doc_id": "106514862",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Fujiyama Power Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530482",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562534",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Action(s) initiated or orders passed — Intimation Under Regulation 30 Of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106579461",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — grant of Stock Options under Employee Stock Option Plan 2023 of the Company",
+    "doc_id": "106600286",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106600471",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Disclosure of material issue — the disclosure of a material event.",
+    "doc_id": "106604222",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Disruption of Operations — Disruption of Operations- Intimation regarding a fire incident",
+    "doc_id": "106612618",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Fujiyama Power Systems Limited has informed to the Exchange, about the outcome of Board Meeting",
+    "doc_id": "106623465",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106623579",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Audited Annual Financial results and Limited Reviewed Quarterly Financial results ended March 31, 2026\".",
+    "doc_id": "106623605",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release, titled \"Commissions 2,000 MW Solar Panel Manufacturing Facility Line and Update on Inverter and Battery Manufacturing Lines at Ratlam\".",
+    "doc_id": "106623618",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release (Revised) — a revised (signed) press release dated May 15, 2026, titled \"Commissions 2,000 MW Solar Panel Manufacturing Facility Line\".",
+    "doc_id": "106624188",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release (Revised) — a revised (signed) press release dated May 15, 2026, titled \"Audited annual financial results and Limited reviewed quarterly financial results ended March 31, 2026\".",
+    "doc_id": "106624193",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"1.2 GW TopCon Solar Cell Manufacturing Facility at Ratlam, Madhya Pradesh\".",
+    "doc_id": "106635200",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — a clarification sought by the Exchange",
+    "doc_id": "106644506",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — a Show Cause Notice received from the Office of Noida Customs Commissionerate",
+    "doc_id": "106667044",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release, titled \"Commissioning of 2 GW Power Electronics Manufacturing Facility at Ratlam\"",
+    "doc_id": "106732207",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Fujiyama Power Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742741",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Unaudited Financial Results\".",
+    "doc_id": "106743091",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106754774",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Capacity addition — enhancement of Lithium Batteries manufacturing capacities by 1 GWh at the Ratlam Plant, Madhya Pradesh",
+    "doc_id": "106754788",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Capacity addition — establishment of 1 GWh Tubular Batteries manufacturing facility at Hathras, Uttar Pradesh",
+    "doc_id": "106754794",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — the intimation of the weblink of the Annual Report for the financial year 2025-26",
+    "doc_id": "106766721",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106770065",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106817241",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106819008",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Fujiyama Power Systems Limited has issued clarification regarding media reports on China's proposed restrictions on export of solar cell technology",
+    "doc_id": "106823705",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Fujiyama Power Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848404",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release.",
+    "doc_id": "106849319",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) taken or orders passed — the order passed.",
+    "doc_id": "106867536",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Fujiyama Power Systems sells complete rooftop solar systems under the UTL Solar and Fujiyama Solar brands. A system is a solar panel, an inverter or other power-electronics unit, and a battery (lithium-ion or tubular), sold as on-grid, off-grid or hybrid kits. It sells mainly through more than 10,200 distributors, dealers and exclusive 'Shoppes' to households and small businesses in Tier 2 and Tier 3 towns; management says more than 85% of revenue comes from these retail customers. The company does not report segments. On the latest stated split (Q4 FY26), sales were roughly 40% solar panels, 40% power electronics and 20% batteries. In Q3 FY26 panels were ₹298 crore of ₹588 crore. Management also says more than half of revenue now comes from the on-grid, subsidy-linked (DCR) market.",
+  "new": [
+   {
+    "name": "On-grid / PM Surya Ghar subsidy market, opened by in-house DCR solar cells",
+    "kind": "business_line",
+    "what": "The company was historically an off-grid and backup business. It could not sell much into the subsidised on-grid rooftop market, because that market requires panels made with domestic (DCR) cells. It commissioned a 1 GW Mono PERC cell plant at Dadri in January 2026 for about ₹300 crore. On-grid sales then became the main source of growth: revenue rose 125% in Q1 FY27 and 130% in Q2 FY27, and management now says more than 50% of revenue comes from this market. About 70–80% of the DCR panels it sold used its own cells.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "1 GW Dadri cell plant commissioned January 21, 2026; on-grid sales scaled from Q4 FY26 onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 50,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "FY27 company revenue growth guidance of 70%, EBITDA margin 'sustainable' at 18% to 19%",
+     "market": "PM Surya Ghar: about 5 lakh households remain in the current phase to March 2027 (T1); the Q2 presentation says over 3.5 million households and ~10 GW+ remain; rooftop solar ~26 GW installed against an estimated 67 GW potential (T1)"
+    },
+    "numbers_note": "The share is management's 'more than 50%' for H1 FY27, given only as a share. Capex is the Dadri cell plant cost stated in T4/F008. The two sources give different figures for how much of the PM Surya Ghar scheme remains.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management states that more than 50% of revenue already comes from the on-grid and DCR market, against trailing sales of ₹4,142 crore.",
+    "earnings_effect": "Positive so far. Management says DCR cells carry higher margins, but it passes part of the gain to customers. FY26 EBITDA margin rose to 18.5% from 16.1% on backward integration. Management guides only for margins 'sustainable' at 18–19%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Right now, more than 50% of our revenue is coming from this on-grid and DCR-based market."
+     },
+     {
+      "doc": "T2",
+      "quote": "if you look at the major growth that has come this quarter, that is because of on-grid."
+     },
+     {
+      "doc": "T1",
+      "quote": "around 70%-80% is in-house and 20% to 30% of the DCR we sold is from outside."
+     }
+    ],
+    "watch": "Half of sales now depends on a subsidy phase that runs only to March 2027, and PM Surya Ghar 2.0 has not been notified."
+   },
+   {
+    "name": "Ratlam integrated plant (panels, power electronics, lithium batteries)",
+    "kind": "capacity",
+    "what": "Ratlam is a greenfield complex funded from the IPO. Its 2 GW solar panel line started in May 2026 and its 2 GW power-electronics line in August 2026; lithium-ion batteries are still to come. These lines roughly double the company's capacity in the products it already makes. Management gives a peak revenue of about ₹5,000 crore once the plant is fully used, which it expects by Q4 FY28.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Solar panel line commissioned May 14, 2026; power electronics August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 272,
+     "target": "peak revenue around Rs. 5,000 crore when fully utilized; full utilization expected Q4 FY28; about 50% utilization in FY27",
+     "market": null
+    },
+    "numbers_note": "₹272 crore is the stated capex for the three lines excluding land (T4/T5). Ratlam revenue to date is not disclosed.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A stated peak revenue of ~₹5,000 crore exceeds trailing sales of ₹4,142 crore. However, this is capacity for products the company already sells, not a new business.",
+    "earnings_effect": "Investment phase. Overheads incurred ahead of the ramp-up cut Q2 FY27 EBITDA margin to 17.1%, from 18.9% in Q1 FY27 and 18.1% a year earlier. Management says the fixed overheads will be spread over a larger revenue base as volumes fill.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We can expect total revenue, peak revenue from this facility when all the lines will be fully operational and fully utilized, around Rs. 5,000 crore."
+     },
+     {
+      "doc": "T3",
+      "quote": "Yeah, Q4 FY28, we can expect it to be fully utilized."
+     },
+     {
+      "doc": "T1",
+      "quote": "Additionally, overhead rose because we staffed and ran the Ratlam facility before its full volume arrived."
+     }
+    ],
+    "watch": "The ₹5,000 crore figure depends on full utilization of new lines that ran on one shift at roughly 40–50% utilization early on."
+   },
+   {
+    "name": "Lithium-ion battery scale-up to 3.5 GWh",
+    "kind": "capacity",
+    "what": "Lithium-ion battery capacity is 545 MWh today. The Ratlam battery line was upsized from 2 GWh to 3 GWh in August 2026, which would take total capacity to 3.5 GWh. Management says in-house demand already exceeds current capacity, so the new output would replace bought-in batteries. Commissioning has slipped several times: first Q2 FY27, now 'the coming quarter'.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approved the 1 GWh enhancement on August 24, 2026; original 2 GWh line was part of the IPO plan",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "expect it to come online in coming quarter",
+     "market": null
+    },
+    "numbers_note": "₹25 crore is the machinery cost stated for the original 2 GWh Ratlam lithium line (T4); the cost of the 1 GWh enhancement is not given. Batteries were about 20% of sales in Q4 FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for lithium batteries separately; batteries overall were about 20% of sales (T3).",
+    "earnings_effect": "Margin-accretive according to management, because the new capacity replaces purchased batteries rather than needing new customers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have upsized our facility from 2 GWh to 3 GWh and expect it to come online in coming quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our lithium-ion requirement also exceeding our current in-house capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "so this new capacity adds to margin from its first unit."
+     }
+    ],
+    "watch": "The commissioning date has already slipped from Q2 FY27 to 'coming quarter'."
+   },
+   {
+    "name": "1.2 GW TOPCon solar cell line at Ratlam",
+    "kind": "technology",
+    "what": "The company is adding a 1.2 GW TOPCon cell line, a newer cell technology, alongside its 1 GW Mono PERC line. This would raise cell capacity to 2.2 GW ahead of the domestic-cell rule that applies to all net-metered rooftop systems. The cost is ₹350 crore. The machines have been delivered, and commissioning is targeted for Q1 FY28. Management says the cells are for captive use, so they improve margins rather than add revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approved May 14, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "on track for Q1 FY28",
+     "market": "DCR cell market; country has about 35+ GW of cell capacity against 200 GW of module capacity (T1)"
+    },
+    "numbers_note": "The ₹350 crore excludes land.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states that cell output is captive backward integration that 'will not add the revenue'.",
+    "earnings_effect": "Expected to improve margins by replacing the 20–30% of DCR cells now bought from outside. Management declines to guide for higher margins, because DCR cell prices and policy are volatile.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Backward integration improves the margins, not the revenue, sir."
+     },
+     {
+      "doc": "F024",
+      "quote": "Rs. 350 Crore Investment to Expand Presence in the On-Grid Rooftop Solar Market"
+     },
+     {
+      "doc": "F037",
+      "quote": "the facility remains on track to be commissioned as originally planned"
+     }
+    ],
+    "watch": "The new cell technology has to ramp up, and the margin benefit depends on DCR cell prices staying high."
+   },
+   {
+    "name": "Zayo Energy and Zayo Cables: solar module components",
+    "kind": "acquisition",
+    "what": "In April 2026 the company raised its stake in two component makers from 19% to 50%, making them associate companies. Zayo Energy makes aluminium frames, PV ribbon, busbars and solder wire; Zayo Cables makes junction boxes, solar cable and EVA sheet. The companies have acquired land and plan production within about a year, with about ₹180–200 crore of capex. They will sell as an OEM both to Fujiyama and to other panel makers. In September 2026 Fujiyama also put ₹5 crore into convertible debentures of Zayo Energy.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition approved April 25, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "we can expect a top-line of Rs. 400 crores, Rs. 500 crores in the next financial year",
+     "market": null
+    },
+    "numbers_note": "Capex is the ₹180–200 crore total for both companies' plants. Fujiyama's equity share is about ₹50 crore, plus the ₹5.0 crore CCD investment. Because these are associates, their revenue would not appear in Fujiyama's consolidated sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹400–500 crore of revenue would equal roughly 10–12% of trailing sales of ₹4,142 crore. As 50% associates, however, their sales are not consolidated, so the contribution to reported sales cannot be sized.",
+    "earnings_effect": "Management says margin is not the primary objective; the goal is supply security. Margin guidance will come only once the plants run.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In the next financial year, I think we can't expect too much, but we can expect a top-line of Rs. 400 crores, Rs. 500 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, Zayo will supply as an OEM, it will supply to Fujiyama too"
+     },
+     {
+      "doc": "T2",
+      "quote": "overall capex that will be needed for these plants will be close to Rs. 180 crores to Rs. 200 crores."
+     }
+    ],
+    "watch": "The plants are not yet built, and the ₹400–500 crore top-line in their first year is a management expectation."
+   },
+   {
+    "name": "Battery energy storage systems (BESS)",
+    "kind": "business_line",
+    "what": "The company is gaining experience in larger battery energy storage. It has a 5 MW pilot at Dadri and a 10 MW installation planned at Ratlam. It is also evaluating storage for commercial and industrial customers. Management expects storage support under a possible PM Surya Ghar 2.0 to suit its battery-backed systems.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Large-scale BESS first discussed August 2026; pilot described in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity target has been stated for BESS.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also gaining experience in battery energy storage through 5 MW pilot at Dadri and planned 10 MW installation at Ratlam."
+     },
+     {
+      "doc": "T2",
+      "quote": "For the large-scale BESS, we are having something in our mind and we will definitely cover this in the coming quarters’ guidance"
+     }
+    ],
+    "watch": "This is still pilots only, with no customers or plan disclosed."
+   },
+   {
+    "name": "1 kVA on-grid micro-inverter and OEM supply to government tenders",
+    "kind": "product",
+    "what": "The company has launched a 1 kVA on-grid system it calls a micro-inverter. Management says it is the first indigenous design of its kind. It is trying to supply it as an OEM to bidders in government tenders, which is a customer class beyond its usual retail channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or tender values are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And in on-grid too, we launched a 1 KVA system, which we'll call a micro-inverter."
+     },
+     {
+      "doc": "T2",
+      "quote": "And currently many government tenders are coming out, we are participating in those too and trying to supply as an OEM to those who are participating."
+     }
+    ],
+    "watch": "No tender win has been disclosed."
+   },
+   {
+    "name": "Expansion into new states (South, East, West)",
+    "kind": "geography",
+    "what": "The company is building distribution in states where it was weak, through a mix of new and growing channels. Odisha and Uttarakhand moved to 'fully covered' in H1 FY27. It reports progress in Tamil Nadu and Kerala, efforts in Andhra Pradesh and Telangana, and selling into Maharashtra, Gujarat and Chhattisgarh from the Ratlam base. Fourteen states and union territories remain largely untapped. The target is more than 15,000 channel partners by the end of FY28.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing through FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At the end of 28, we believe more than 15,000 channel partners",
+     "market": "637 GW of rooftop solar potential across states (P1, CARE Report)"
+    },
+    "numbers_note": "Management could not give South revenue on the Q2 FY27 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No regional revenue is disclosed.",
+    "earnings_effect": "Front-loaded selling, marketing and service costs in new states contributed to the Q2 FY27 margin dip, according to management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In this half year, we added more than 100 distributors and more than 1,000 dealers. Odisha and Uttarakhand moved into the fully covered category."
+     },
+     {
+      "doc": "T1",
+      "quote": "14 more states and UTs are still largely in front of us."
+     }
+    ],
+    "watch": "Southern states face established competitors, and no regional figures are disclosed."
+   },
+   {
+    "name": "Hathras tubular battery plant (replaces the Bawal plant lost in a fire)",
+    "kind": "capacity",
+    "what": "A May 2026 fire destroyed the 1.3 GWh tubular battery plant at Bawal, and the company has since bought tubular batteries from outside suppliers. It is building a new 1 GWh plant at Hathras, Uttar Pradesh, expected in the coming quarter. In August management had planned to rent an existing plant instead. An insurance claim for the ₹143.6 crore loss is pending.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approved August 24, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to be commissioned in coming quarter",
+     "market": null
+    },
+    "numbers_note": "The 10% is tubular batteries' share of revenue as stated in T2.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Tubular batteries are 'generally 10% of our revenue' (T2), and this plant replaces lost in-house supply rather than adding a new product.",
+    "earnings_effect": "Buying from outside cost under 0.5% of gross margin. Restoring in-house supply should recover this.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A new 1 GW plant that replaces Bawal capacity lost in May fire is expected to be commissioned in coming quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "tubular battery s generally 10% of our revenue, and we believe that at company level the impact at the gross margin level will be below 0.5%."
+     }
+    ],
+    "watch": "Insurance recovery is still pending, and management describes lead-acid demand as declining."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-25",
+    "kind": "acquisition",
+    "with": "Zayo Energy Private Limited and Zayo Cables Private Limited",
+    "what": "Acquisition of an additional 31% in each company, taking the stake from 19% to 50% and making both associates",
+    "opens": "In-house supply of module components: frames, ribbon, busbars, junction boxes, cables and EVA sheet",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "has approved the acquisition of 31% of the paid-up equity"
+   },
+   {
+    "date": "2026-09-04",
+    "kind": "acquisition",
+    "with": "Zayo Energy Private Limited",
+    "what": "Subscription to 833 compulsorily convertible debentures",
+    "opens": "Funding for the associate's component plant",
+    "value_cr": 5.01,
+    "doc": "F034",
+    "quote": "aggregating to Rs. 5,00,57,469/-"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "From January 1, 2027, every net-metered rooftop system must use panels made with domestic (ALMM List-II) cells, subsidised or not",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "From the date, every net metered rooftop system in India, subsidized or not, must use panel made with domestic cell listed under ALMM List-II."
+   },
+   {
+    "condition": "Shortage of domestic cells relative to module capacity, which favours a company with its own cells",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As on June 2026, Country has about 35 + GW of cell capacity against 200 GW of module capacity."
+   },
+   {
+    "condition": "MNRE rules requiring PM Surya Ghar inverter suppliers to keep apps, servers and data in India",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Since August 2026, MNRE has required inverter suppliers under PM Surya Ghar to keep their apps, servers and data strictly in India, alongside mandatory M2M SIM dataloggers."
+   },
+   {
+    "condition": "The current PM Surya Ghar phase ends in March 2027 with few households left, and phase 2.0 is not yet notified",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "About 5 lakh households remain to be covered in this current phase, which runs until March 2027."
+   },
+   {
+    "condition": "Module oversupply has compressed margins on non-DCR panels",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, you rightly mentioned that in non-DCR, this fact is applicable because in non-DCR margins have depleted, but since right we have now this DCR in-house solar cell."
+   }
+  ],
+  "summary": "The genuinely new development is the company's move from off-grid and backup systems into the subsidised on-grid rooftop market. Its own 1 GW DCR cell plant, commissioned in January 2026, made this possible. That market now supplies more than half of revenue and drove sales growth of 125–130% in Q1 and Q2 FY27, to ₹4,142 crore over the last four quarters. The next steps are mostly capacity:\n- The Ratlam complex: panels and power electronics already running, lithium batteries due. Management puts its peak revenue at about ₹5,000 crore by Q4 FY28.\n- A ₹350 crore TOPCon cell line due in Q1 FY28, which management says adds margin rather than revenue.\n- 50% stakes in two module-component makers, Zayo Energy and Zayo Cables, which expect ₹400–500 crore of first-year sales. As associates, their sales will not be consolidated.\n- Battery storage pilots of 5 MW and a planned 10 MW, with no revenue plan yet.\nEarnings are in an investment phase: Q2 FY27 EBITDA margin fell to 17.1% on Ratlam overheads, marketing costs and bought-in tubular batteries, while management guides for 18–19%. Net debt has risen to about ₹800 crore and inventory to ₹1,230 crore. The main unproven points are:\n- Whether on-grid demand holds after the current PM Surya Ghar phase ends in March 2027.\n- Whether the Ratlam lines fill.\n- Whether the delayed battery lines arrive on time.\nThere were no disclosed orders or order book, which is typical of this retail-channel model.",
+  "nothing_new_because": null
+ }
+}

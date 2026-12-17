@@ -1,0 +1,638 @@
+{
+ "symbol": "JNPR",
+ "stamp": "d3bf21a7a66c099b5bab95f891c1a3e9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:39:02",
+ "usage": {
+  "input": 74575,
+  "output": 12687,
+  "seconds": 100
+ },
+ "cost_usd": 0.5520400000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 995.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 345.0,
+   "sales_growth_latest_quarter": 1.3630136986301369,
+   "opm_pct": 91.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 455
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848280",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106765173",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838891",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-27",
+    "title": "Investor presentation",
+    "doc_id": "106758243",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — Intimation under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 (\"SEBI PIT Regulations\") for submission of Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information framed under Regulation 8(1) of SEBI PIT Regulations",
+    "doc_id": "106728157",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106728164",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Juniper Green Energy emerges winning bidder for 230 MW under SECI's 1000 MW Firm and Dispatchable Renewable Energy Round-The-Clock Tender\".",
+    "doc_id": "106731849",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106740388",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'Press Release titled Juniper Green Energy Commissions Additional 167 MW Wind Capacity '.",
+    "doc_id": "106740401",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Redemption — Redemption of Unsecured, Unrated, Unlisted, Redeemable, Non-Convertible Debentures",
+    "doc_id": "106743130",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Award from Solar Energy Corporation of India Limited awarding 230 MW Contracted Capacity of Firm and Dispatchable Renewable Energy Round-the-Clock (FDRE-RTC) Power Project.",
+    "doc_id": "106746095",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Juniper Green Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106757969",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Bagging/Receiving of orders/contracts — Execution of Power Purchase Agreement with SJVN Limited",
+    "doc_id": "106758121",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release on the Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106758242",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106763451",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — change of Corporate Identity Number (CIN) of the Company",
+    "doc_id": "106766701",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106775321",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106777219",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106777976",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106779355",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106779364",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Commencement of commercial production/operations — commissioning of Wind-Solar Hybrid Power Project",
+    "doc_id": "106783729",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Commencement of commercial production/operations — commissioning of additional BESS capacity",
+    "doc_id": "106801336",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Commencement of commercial production/operations — commissioning of additional Wind Capacity",
+    "doc_id": "106805691",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106815059",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Commencement of commercial production/operations — commissioning of additional Wind Capacity",
+    "doc_id": "106820727",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiaries",
+    "doc_id": "106821389",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiaries",
+    "doc_id": "106822863",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiaries",
+    "doc_id": "106823975",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Commencement of commercial production/operations — commissioning of additional Wind Capacity",
+    "doc_id": "106824490",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Juniper Green Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837402",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106837560",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release on the Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106837757",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiaries",
+    "doc_id": "106857721",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Commencement of commercial production/operations — commissioning of BESS Capacity",
+    "doc_id": "106866862",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106866869",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106868381",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Bagging/Receiving of orders/contracts — execution of Power Purchase Agreement with NTPC Limited",
+    "doc_id": "106870873",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Commencement of commercial production/operations — commissioning of Wind Solar Hybrid Power Project",
+    "doc_id": "106881320",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Bagging/Receiving of orders/contracts — execution of Power Purchase Agreement with Gujarat Urja Vikas Nigam Limited",
+    "doc_id": "106885375",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Commencement of commercial production/operations — commissioning of additional capacity",
+    "doc_id": "106885376",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Juniper Green Energy is a renewable power producer. It builds and runs solar, wind, wind-solar hybrid, and firm and dispatchable renewable energy (FDRE) plants with battery storage (BESS), and sells the power mostly under 25-year power purchase agreements. As on date its operational capacity is 2,844 MWp plus 604 MWh of BESS, and its total portfolio is 11,218 MWp plus 8,989 MWh of BESS. Buyers are central agencies SJVN, NHPC, NTPC and SECI (75% of the portfolio), state utilities GUVNL and MSEDCL, Tata Power, and a small merchant share (2%). Q2 FY27 revenue from operations was ₹345 crore at an operating EBITDA margin of about 91%. The documents give no split of sales by technology or segment.",
+  "new": [
+   {
+    "name": "Firm and dispatchable renewable energy (FDRE) projects with batteries",
+    "kind": "business_line",
+    "what": "FDRE projects combine solar, wind and batteries so the plant can deliver power at contracted peak hours rather than only when the sun shines or the wind blows. In this period the company commissioned what it calls India's first FDRE project, under SJVN's tender (the Stellar projects). It now has 645 MWp plus 403 MWh of FDRE operating, 2,378 MWp plus 3,485 MWh under construction with PPAs signed, and 2,458 MWp plus 4,900 MWh awarded. Together with hybrids, FDRE makes up 84% of the portfolio, at tariffs of ₹4.25–4.76/kWh against ₹2.75–3.60 for older solar and hybrid plants.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First FDRE tender won at the end of 2023; first FDRE project commissioned in Q1 FY27 (March–October 2026 CODs for the Stellar project)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Most FDRE under-construction projects have expected COD between June 2027 and December 2027 (P1 schedule)",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated in MWp and MWh; no rupee revenue is given for FDRE separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Operational plus PPA-signed FDRE is 645 + 2,378 = 3,023 MWp of the 6,139 MWp operational and contracted base, about 49%. FDRE also carries the highest tariffs in the portfolio, so it should become the largest source of sales once these projects reach COD in 2027.",
+    "earnings_effect": "Management says the FDRE projects bid in 2023-24 earn returns close to 20%, against high teens for hybrids and mid-to-high teens for new bids. This is helped by battery prices falling to about US$100 per kWh all-in.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we commissioned India's first FDRE project under the SJVN FDRE tender, a genuine first for the country and a proof point for the model we have built our growth around"
+     },
+     {
+      "doc": "T1",
+      "quote": "Those numbers would be actually close to 20%, but,\nhybrids will be, I think high teens, and this number today sits between mid-to-high teen kind of\na number."
+     }
+    ],
+    "watch": "Most FDRE capacity reaches COD only in mid-to-late 2027 and depends on transmission lines being finished on time."
+   },
+   {
+    "name": "Merchant battery storage (BESS arbitrage)",
+    "kind": "business_line",
+    "what": "The company is installing batteries ahead of its FDRE contracts and running some of them as merchant capacity. These batteries charge cheaply from the grid during the day and sell power at evening and night peaks on the exchanges. About 1.5 GWh of the 4.5 GWh due by June 2027 is not tied to any PPA and will run as merchant for one to two years, including a 1,300 MWh battery at Bhadla. A 94.77 MWh merchant battery was commissioned at Stellar in November 2026. All 4.5 GWh is on firm contract with Envision.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First 100 MWh at Bikaner (Cosmic) from Oct'24/Jan'26; scaled from about 101 MWh in FY26 to about 698 MWh by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approximately 4.5 gigawatt-hours of installed capacity by June '27 and 10 gigawatt-hours by March '28",
+     "market": null
+    },
+    "numbers_note": "Management gives unit costs of about US$100–110 per kWh all-in. It says charging costs about ₹1–1.50 per unit and that power sells at about ₹8 on average, with sales up to ₹20 on the HPDAM market. No rupee revenue is given, and management says BESS revenue cannot be separated from its project revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The installed target rises from about 0.7 GWh now to 10 GWh by March 2028. However, the documents give no merchant revenue, and most batteries will eventually move into FDRE PPAs, so the merchant share of sales cannot be sized.",
+    "earnings_effect": "Management calls this year's merchant margins 'pretty significant' because of cheap daytime charging power and high night-time prices. Battery prices are expected to soften by a further 1–2%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "there is 1.5 gigawatt which is actually right now not linked to a project that will come up in the next couple of years, right? It will be for future. So that will definitely run as merchant."
+     },
+     {
+      "doc": "T1",
+      "quote": "we already have a 1,300 megawatt-hour battery there, which is in fact a merchant battery that we have put, right."
+     },
+     {
+      "doc": "T2",
+      "quote": "Okay, so the margins this year have been pretty significant, right, and those margins have been because of 2 things, right."
+     }
+    ],
+    "watch": "The arbitrage depends on standalone BESS tenders continuing to fail and on night-time exchange prices staying high, and both could reverse."
+   },
+   {
+    "name": "Thermal-mimic round-the-clock renewable contract (SECI FDRE-RTC)",
+    "kind": "order",
+    "what": "The company won 230 MW of contracted capacity in SECI's FDRE round-the-clock tender at ₹5.26/kWh, its highest tariff so far. The design is meant to replicate a thermal plant's round-the-clock output. The planned build is 870 MWp of solar and wind plus 2,200 MWh of BESS. The letter of award came on August 14, 2026, but the PPA is not yet signed because DISCOMs are still deciding which of them will buy. It will also be the company's first use of domestic-content (DCR) modules.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Won August 7, 2026; LOA dated August 14, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Once the PPA is signed, accordingly, as per the timelines, we will be commissioning the project",
+     "market": null
+    },
+    "numbers_note": "No rupee contract value is stated. Management first assumed DCR module costs of about ₹17 per watt (T2) and now cites about ₹18 (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "This is my own arithmetic from stated figures, not a company number. 230 MW at the 75–80% CUF management cites, over 8,760 hours, at ₹5.26/kWh gives roughly ₹800 crore a year. That compares with ₹995 crore of trailing sales today and a company aiming for ₹4,500 crore of run-rate EBITDA. It holds only once the PPA is signed and the plant is built.",
+    "earnings_effect": "Management targets mid-to-high-teen returns on this project.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We won two new tenders, the SECI Firm and Dispatch renewable energy round-the-clock tender for a planned 870 megawatts and 2,200 megawatt-hours of BESS against a 230-megawatt contracted capacity at a tariff of INR 5.26"
+     },
+     {
+      "doc": "T1",
+      "quote": "probably DISCOMs are taking more time to\njust to understand what they're getting."
+     }
+    ],
+    "watch": "There is no PPA yet. Earlier load-following SECI tenders of this type went unsigned, and in T1 management sounded less sure on timing than in T2, where it expected the PPA 'fast'."
+   },
+   {
+    "name": "Large-scale wind with 5 MW Envision turbines",
+    "kind": "technology",
+    "what": "Wind was a small part of the fleet (151 MW in FY26). In FY27 so far the company added 542 MW of wind, mostly with 51 units of the Envision E-182, which it describes as India's largest wind turbine by rotor diameter. Its wind fleet ran at a 50% CUF in H1 FY27 against 41.3% a year earlier, which lifted fleet CUF to 28.5%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY27 (April 2026 onwards)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity only; wind revenue is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Operational wind went from 151 MW to 693 MW, but revenue by technology is not given, and management says solar plus battery is now replacing wind in new FDRE designs.",
+    "earnings_effect": "Not stated directly. The higher wind CUF drove generation up 127% year on year in Q2.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Operational wind capacity increased by 542 MW from 151 MW in FY26 to 693 MW; wind CUF of 50% in Q2 FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have commissioned now close to 51 units of India's largest wind turbine by rotor diameter, the Envision E-182."
+     }
+    ],
+    "watch": "One year of 50% CUF may reflect a strong wind season, and management says wind generation varies and is harder to execute."
+   },
+   {
+    "name": "Portfolio build-out from 2.8 GW to about 6 GW",
+    "kind": "capacity",
+    "what": "Operational capacity is 2,844 MWp as on date and about 3,049 MWp per the December 11 filing. Management targets about 3.9 GWp by March 2027 and about 6 GW by FY28. A further 5,079 MWp is awarded but without PPAs. Cumulative capex reached about ₹18,900 crore at September 2026 and is guided to about ₹24,000 crore by March 2027.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ongoing; 1,036 MWp commissioned in FY27 till date",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5000,
+     "target": "FY28 close to 6 gigawatt capacity; run rate EBITDA close to INR 4,500 crores",
+     "market": null
+    },
+    "numbers_note": "The ₹5,000 crore is capex guided for H2 FY27 (T1), after ₹3,800 crore in H1. The year-end cumulative capex guide rose from ₹22,000 crore (T2) to ₹24,000 crore (T1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Run-rate EBITDA is ₹1,900 crore for today's 2.8 GW, ₹2,750 crore for March 2027 capacity and ₹4,500 crore for FY28 capacity. That is several times the ₹995 crore of trailing sales.",
+    "earnings_effect": "EBITDA margins are about 91%, but finance costs (₹201 crore in Q2) and depreciation (₹99 crore) absorb most of it. Reported Q2 PAT was ₹31 crore, or ₹54 crore adjusted for one-off items. Net debt is ₹11,607 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the EBITDA run rate is INR1,900 crores, right. That number, EBITDA\nrun rate that we expect for the March '27 capacity which is close to 3.9 gigawatt peak, is INR\n2,750 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So FY28,\nwe are looking at close to 6 gigawatt capacity being commissioned. The run rate EBITDA for that is close to INR 4,500 crores."
+     }
+    ],
+    "watch": "FY28 capacity depends on transmission lines already six to nine months late, and on converting awarded LOAs into signed PPAs."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-14",
+    "what": "Letter of award for a 230 MW contracted-capacity FDRE round-the-clock (thermal-mimic) project at ₹5.26/kWh, planned as 870 MWp plus 2,200 MWh of BESS",
+    "customer": "Solar Energy Corporation of India (SECI)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F007",
+    "quote": "the Company has received a Letter of Award (LOA) dated August 14, 2026 from Solar Energy Corporation of India Limited awarding 230 MW Contracted Capacity of Firm and Dispatchable Renewable Energy Roundthe-Clock (FDRE-RTC) Power Project."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "PPA for a 150 MW wind-solar hybrid project, with supply to start by June 30, 2028 for 25 years",
+    "customer": "NTPC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "Juniper Green Gem Private Limited, a wholly owned subsidiary of Juniper Green Energy Limited has executed a Power Purchase Agreement with NTPC Limited, to undertake and develop 150 MW capacity Wind Solar Hybrid Power Project."
+   },
+   {
+    "date": "2026-08-26",
+    "what": "PPA for a 50 MW FDRE project at ₹4.25/kWh",
+    "customer": "SJVN Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "Juniper Nirjara Energy Private Limited, the\nsubsidiary of Juniper Green Energy Limited has executed a Power Purchase Agreement with SJVN\nLimited to undertake and develop 50MW Firm and Dispatchable Renewable Energy Project."
+   },
+   {
+    "date": "2026-12-11",
+    "what": "PPA for a 50 MW wind project (won at ₹3.51/kWh), with supply to start by December 10, 2028",
+    "customer": "Gujarat Urja Vikas Nigam Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "Juniper Green Gamma Two Private Limited, a wholly owned subsidiary of Juniper Green Energy Limited has executed a Power Purchase Agreement with Gujarat Urja Vikas Nigam Limited, to undertake and develop 50 MW capacity Wind Power Project."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Envision (AESC cells; EMS by its affiliate)",
+    "what": "Firm contracts for the full 4.5 GWh of BESS as a fully integrated battery, conversion and energy-management package, with a 15–20 year service and warranty agreement",
+    "opens": "Battery storage at about US$100–110 per kWh all-in, which underpins both the FDRE projects and the merchant battery business",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So they are firm contracts. It's fully from Envision."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Power demand grew 10.2% in H1 FY27, with heavy pressure on the grid at evening peaks",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Power demand across the country has stayed strong this year with a 10.2% growth for H1."
+   },
+   {
+    "condition": "Standalone BESS capacity bid out in tenders has not been built, which keeps the night-time price gap wide for merchant batteries",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think there is\na strong expectation that this arbitrage would continue, because on the other side the BESS\nwhich was supposed to come up under the bidding on standalone, that has not come up."
+   },
+   {
+    "condition": "Battery prices are expected to soften further as lithium carbonate prices ease, partly offset by China removing a 6% export incentive",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we foresee a softening of 2% to around 1-2% on the battery prices."
+   },
+   {
+    "condition": "Transmission lines are delayed, causing about 2.5% revenue loss from curtailment in Q2; management says this has since been absorbed by batteries",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there was curtailment in Q2 close to around 2.5%"
+   },
+   {
+    "condition": "Some recent tenders have cleared at very aggressive tariffs, often with foreign utilities bidding, which limits where the company bids",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So say something like the solar park tender that\nhappened recently, which was very, very aggressive tariffs came in Rajasthan, right."
+   }
+  ],
+  "summary": "Juniper Green Energy is a renewable power producer that listed in August 2026, raising ₹1,800 crore. What is genuinely new is its shift from plain solar into firm and dispatchable renewable power backed by batteries. It commissioned what it calls India's first FDRE project, and FDRE now accounts for about half of its operating plus contracted capacity at the portfolio's highest tariffs. Batteries have also become a new merchant business: about 1.5 GWh of the 4.5 GWh due by June 2027 will sell evening and night power on the exchanges, at margins management calls significant, though it gives no rupee figure. A new SECI round-the-clock 'thermal mimic' award (230 MW contracted, ₹5.26/kWh) could on my arithmetic add around ₹800 crore of annual sales, roughly equal to today's ₹995 crore of trailing sales, but it still has no PPA. Management guides run-rate EBITDA from ₹1,900 crore today to ₹2,750 crore by March 2027 and about ₹4,500 crore at about 6 GW in FY28. Profits stay thin for now (Q2 reported PAT of ₹31 crore) because of heavy interest and depreciation on ₹11,607 crore of net debt. Between the two calls, management raised its year-end capex guide from ₹22,000 crore to ₹24,000 crore, and receivable days rose from 19 to 25. What remains unproven is PPA signing for about 5 GW of awarded capacity, timely transmission for the FY28 projects, and how long the merchant battery margins last.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,781 @@
+{
+ "symbol": "SAMHI",
+ "stamp": "2577df086a6e8c863a378713ea6b70d0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:16:18",
+ "usage": {
+  "input": 181764,
+  "output": 13178,
+  "seconds": 106
+ },
+ "cost_usd": 0.990616,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1326.0,
+   "sales_prev_ttm_cr": 1176.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 338.0,
+   "sales_growth_latest_quarter": 0.15358361774744034,
+   "opm_pct": 35.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 957
+  },
+  "left_out": [
+   "the end of T1 (it runs to 158,914 characters)",
+   "2 older transcripts of the year",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106887749",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857429",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735651",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643573",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-03-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106557104",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881503",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-25",
+    "title": "Investor presentation",
+    "doc_id": "106544261",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — the incorporation of a wholly-owned subsidiary company, namely, SAMHI Skyline Private Limited. The Ministry of Corporate Affairs, Government of India, has issued the Certificate of Incorporation on 16th day of January 2026. The relevant details as prescribed under regulation 30 of the SEBI LODR Regulations read with SEBI Master Circular dated 11th November 2024 is enclosed for your information & r",
+    "doc_id": "106500198",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106510188",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Unaudited Standalone & Consolidated Financial Results for the quarter & nine months ended 31st December 2025\".",
+    "doc_id": "106510273",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — the Investor Presentation on performance of the Company for the quarter & nine months ended 31st December 2025 which is enclosed herewith for your information & records.",
+    "doc_id": "106510278",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Unaudited Standalone & Consolidated Financial Results for the quarter & nine months ended 31st December 2025\".",
+    "doc_id": "106510307",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Samhi Hotels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510323",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — the necessary details as required under regulation 30 of the SEBI LODR Regulations are enclosed herewith in respect of extending a corporate guarantee/ issuing of non-disposal undertaking/ creation of pledge over security(ies) held by the Company in its wholly owned subsidiary, Duet India Hotels (Hyderabad) Private Limited, in favour of Axis Bank Limited (\"Lender/ Bank\") for the credit facility of",
+    "doc_id": "106510372",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — the sanction received from KIADB on layout plans for proposed industrial building situated in Whitefield, Bangalore, owned by Innmar Tourism & Hotels Private Limited, company's 100% subsidiary, to develop a second hotel with approx. 235 rooms. Please refer to attached disclosure for more details.",
+    "doc_id": "106543700",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Agreements — signing of operating agreement(s) by Duet India Hotels (Navi Mumbai) Private Limited, wholly owned subsidiary of the Company on 24th February 2026 in relation to their assets situated in Navi Mumbai, Thane, Maharashtra, with Marriott Hotels India Private Limited & its affiliates (\"Marriott\"). The signing will further expand SAMHI's partnership with Marriott. For more details, please refer to attac",
+    "doc_id": "106543711",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 05, 2026 in which the Board of Directors of the Company has approved investing the funds of the Company to acquire a 70% (seventy percent) partnership interest & an equivalent share in profits of RARE India, a partnership firm existing under the laws of India. Please refer to the disclosure enclosed herewith having necessary details of the transaction as requ",
+    "doc_id": "106550699",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Acquisition of interest in RARE India",
+    "doc_id": "106550701",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"the Company's majority investment in RARE India, it's first asset light & experiential leisure investment\".",
+    "doc_id": "106550712",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Business Update Presentation on strategic investment to acquire majority stake in RARE India, an established leisure platform with a plan to scale it into a B2C brand in affiliation with Marriott which is enclosed for your information & records.",
+    "doc_id": "106550724",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Business Update Presentation on strategic investment to acquire majority stake in RARE India, an established leisure platform with a plan to scale it into a B2C brand in affiliation with Marriott which is enclosed for your information & records.",
+    "doc_id": "106550726",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — scheduling of Business Update Call for 06th March 2026 at 10:00 a.m. IST",
+    "doc_id": "106550732",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — the transcripts of the Business Update Call held on Friday, 06th March 2026, as enclosed for your records.",
+    "doc_id": "106557104",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 15, 2026.",
+    "doc_id": "106590152",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Acquisition — : (1) Acquisition of equity interest in Clean Max Nile Private Limited and Clean Max Solomon Private Limited; and2) Investment of funds in Duet India Hotels (Hyderabad) Private Limited, a wholly owned subsidiary of the Company by way of secondary transfer",
+    "doc_id": "106590167",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Agreements — Agreements",
+    "doc_id": "106590370",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"signing of Agreement with INGKA for upscale 162 rooms hotel in Noida\".",
+    "doc_id": "106590411",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — its Business Update Note on securing partnership with INGKA Centres for leasing an upscale 162 rooms upscale hotel in Noida is enclosed for your information & records",
+    "doc_id": "106590486",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Samhi Hotels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634442",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106634472",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — execution of Deed of Guarantee(s) and Undertaking by the Company in favour of Citibank N.A., India (or the Security Trustee acting on behalf of the lenders), in relation to the loan facility availed/ to be availed by SAMHI Hotels (Ahmedabad) Private Limited, Company s 100% Subsidiary. The details as required under Regulation 30 of the SEBI LODR Regulations read with applicable SEBI Circular(s) are",
+    "doc_id": "106634578",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Investor Presentation on the performance of the Company for the Quarter 4 - FY 26.",
+    "doc_id": "106634725",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Audited Standalone and Consolidated Financial Results for Q4:FY26 \".",
+    "doc_id": "106634786",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — receipt Of Order From The Office Of The Divisional Commissioner, Revenue Department: Stamp And Registration Branch, Government Of National Capital Of Delhi ('Collector Of Stamps, GNCTD')",
+    "doc_id": "106665083",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Samhi Hotels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722818",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 03, 2026.",
+    "doc_id": "106722826",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — 100% acquisition of Itmenaan Lodges Private Limited (\"Target\"), pursuant to SPA to be executed.",
+    "doc_id": "106722836",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Investor Presentation on the performance of the Company for the Quarter 1 - FY 27.",
+    "doc_id": "106722869",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Unaudited Standalone and Consolidated Financial Results for the quarter ended 30th June 2026, duly approved by Board at its meeting held today\".",
+    "doc_id": "106722877",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the BRSR of the Company for the financial year 2025-26 as submitted herewith for your information & records, which also forms part of the integrated Annual report already submitted.",
+    "doc_id": "106732539",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — sending a letter providing web-link & exact path where the Integrated Annual Report for the FY 2025-26 can be accessed on Company''s website to all those shareholders who have not registered their email address with the Company/ RTA/ their DPs, in terms of regulation 36(1)(b) of the SEBI LODR Regulations. A copy of the said letter is also enclosed for your kind information & records.",
+    "doc_id": "106742943",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Update on issuance of Commencement Certificate from Maharashtra Industrial Development Corporation (A Government of Maharashtra Undertaking) to Duet India Hotels (Navi Mumbai) Private Limited",
+    "doc_id": "106814946",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Samhi Hotels Limited has submitted to the Exchange, the unaudited standalone & consolidated financial results for the quarter & six months ended September 30, 2026 as approved by the Board in its meeting held today along with Limited Review Report issued by the statutory auditors thereon.",
+    "doc_id": "106842542",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — extending of Corporate Guarantee in favour of ICICI Bank Limited, in relation to the loan facility availed/ to be availed by Duet India Hotels (Hyderabad) Private Limited, Company s 100% Subsidiary",
+    "doc_id": "106842663",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — First Sustainability Report of the Company for the financial year 2025-26, which is enclosed for your information & records",
+    "doc_id": "106842760",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Investor Presentation on the performance of the Company for the Quarter 2 - FY 27.",
+    "doc_id": "106842811",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Unaudited Standalone and Consolidated Financial Results for the quarter and six months ended 30th September 2026\".",
+    "doc_id": "106842955",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'submission of machine readable form / legible copy of financial results for the quarter & six months ended 30th September 2026 as sought vide your email dated 12th November 2026. However, the Company had already submitted searchable copy of such results o 03rd November 2026.'.",
+    "doc_id": "106857458",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SAMHI Hotels owns, leases and asset-manages business hotels in India's large office and aviation cities. Day-to-day operations are run by global operators: Marriott, IHG and Hyatt. It counts 38 owned or leased hotels with about 6,600 rooms including projects under development; 31 hotels with about 4,900 rooms were operating, and the company says 95% of its business comes from corporate customers. By segment, upscale hotels earn about 41% of revenue and mid-scale hotels (mainly Fairfield by Marriott and Holiday Inn Express) about 59%. Rooms make up about 75% of hotel revenue. FY26 revenue was about ₹1,280 crore, and the last four quarters to September 2026 were ₹1,326 crore.",
+  "new": [
+   {
+    "name": "RARE India leisure platform with Marriott's Outdoor Collection",
+    "kind": "acquisition",
+    "what": "SAMHI agreed to buy 70% of RARE India, a 20-year-old platform representing about 70 small experiential leisure hotels (about 900 rooms) in India, Nepal and Bhutan. It is SAMHI's first leisure business and its first asset-light one: RARE does not own the hotels and earns a commission on the bookings it brings in. RARE has an exclusive deal to be Marriott's Outdoor Collection by Marriott Bonvoy partner for India, Nepal, Sri Lanka and Bhutan. The first eight pilot hotels go live on Marriott.com in December 2026, with 30 to 40 hotels targeted by the end of FY27 and about 20 added each year after that.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Board approval on 5 March 2026; first eight hotels go live in December 2026",
+    "numbers": {
+     "revenue_cr": 3,
+     "revenue_period": "trailing, before the acquisition (subscription fees only)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 47.39,
+     "target": "Net fee income of about INR50 odd crores by FY30, crossing INR100 crores by FY32; INR5 to 6 lakh net fee per key with at least 2,000 rooms",
+     "market": "India leisure travel of USD 32.5bn in 2025, growing about 6.5% a year to USD 58.4bn by 2034 (P1)"
+    },
+    "numbers_note": "Total consideration of INR 473.9 million equals ₹47.39 crore. Revenue of ₹3 crore is the pre-deal trailing figure stated on the 6 March 2026 call. Guidance has moved later over the year: in August (T3) management spoke of ₹100-120 crore top line and ₹35-40 crore EBITDA within about two years; in November (T2), ₹15-20 crore top line in FY28; in December (T1), net fee income of about ₹50 crore by FY30.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹50 crore of net fee income by FY30 is roughly 2.3% of the FY30 revenue target of about ₹2,200 crore, and about 3.8% of today's ₹1,326 crore.",
+    "earnings_effect": "Higher margin than the hotel business, with very little capital needed. In T1 management put margins at about 60-70% and FY30 EBITDA at roughly ₹20-25 crore; in March it had cited margins of only 25-30%, because of the fee paid to Marriott.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "acquire a 70% (seventy percent) partnership interest and an equivalent share in the profits of RARE India"
+     },
+     {
+      "doc": "T1",
+      "quote": "With this, our phase one of eight pilot property goes live in the month of December."
+     },
+     {
+      "doc": "T1",
+      "quote": "That should get to about INR50 odd crores by FY30 and by FY32, we are very confident it will cross INR100 crores."
+     }
+    ],
+    "watch": "Revenue is almost nil today, the ramp-up targets have already slipped once, and Marriott's own representative said the economics only work once the network reaches 100-200 hotels."
+   },
+   {
+    "name": "W Hotel, HITEC City, Hyderabad (first luxury hotel)",
+    "kind": "capacity",
+    "what": "This is a 170-room W hotel on a long-term variable lease in HITEC City, Hyderabad. It will be SAMHI's first luxury hotel. Fit-out is under way, the general manager is in place, and opening is now expected in the first half of FY28, about two quarters later than earlier guided. Management expects it to stabilise in FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Secured in FY26; opening expected Q2 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Potential top line of up to about ₹170 crore, more than 10% of FY27 revenue on a stabilised basis",
+     "market": null
+    },
+    "numbers_note": "Capex of about ₹150 crore is the FY27 allocation for the W stated on the May 2026 call (T4). The February 2026 presentation put revenue potential at about ₹1,500mn, i.e. ₹150 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A stabilised top line of ₹150-170 crore against the FY30 revenue target of about ₹2,200 crore is roughly 7-8%.",
+    "earnings_effect": "Management expects margins above the portfolio average: the hotel benefits from Marriott clustering in Hyderabad, and rooms selling above ₹7,500 are not hit by the GST change. Because it is leased, it carries no land or building depreciation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "this includes a W in Hyderabad, our first luxury hotel in the heart of HITEC City, great market."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are very certain that we will open it in the first half of FY28, as Kiran said."
+     },
+     {
+      "doc": "T2",
+      "quote": "On a stabilized basis, we expect it to add about 10% to our FY27 income base at margins above"
+     }
+    ],
+    "watch": "The opening has already slipped twice because of approvals and fire inspections, and the luxury rates it needs are untested."
+   },
+   {
+    "name": "Westin and Tribute Portfolio, Whitefield, Bangalore",
+    "kind": "capacity",
+    "what": "SAMHI is building a new 220-room Westin tower next to the 142-room Trinity hotel it acquired in October 2024. Trinity is being renovated and rebranded to Marriott's Tribute Portfolio, creating an upscale complex of about 362-377 rooms. Construction is at basement and slab stage, and the shell is due in December 2027. GIC is funding ₹150 crore through the joint venture.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Layout sanction received 23 February 2026; Westin opening guided for FY30",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA potential of about ₹90 crore for the Westin and about ₹30 crore for Trinity/Tribute by FY32E; complex revenue potential about ₹230 crore",
+     "market": null
+    },
+    "numbers_note": "The revenue potential of ₹2,300mn (₹230 crore) is from the February 2026 presentation (P2). EBITDA potentials of ₹900mn and ₹300mn are from the December presentation (P1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹230 crore of stabilised revenue against about ₹2,200 crore in FY30 is about 10%, but the Westin opens only in FY30, so it contributes less within three years.",
+    "earnings_effect": "Management targets a combined ROCE of 14% or more by FY32.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "develop a second hotel with approx. 235 rooms together with 142 rooms of the existing operating"
+     },
+     {
+      "doc": "T1",
+      "quote": "For Westin Bangalore, the building gets delivered to us in December of 2027."
+     }
+    ],
+    "watch": "This is a ground-up construction project and is exposed to delays and cost overruns."
+   },
+   {
+    "name": "Westin and Fairfield, Navi Mumbai (700 rooms)",
+    "kind": "capacity",
+    "what": "After resolving a litigation, SAMHI is developing its largest project yet: about 700 rooms split between a Westin and a Fairfield by Marriott, on land that came with the ACIC portfolio. Operating agreements with Marriott were signed in February 2026 and the MIDC commencement certificate arrived in October 2026. Work on site is expected in early FY28, with opening around FY31.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Marriott agreements signed 24 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Potential revenue of almost ₹325 crore at current market RevPAR; EBITDA of ₹150-170 crore at a 13-14% yield",
+     "market": null
+    },
+    "numbers_note": "Capex guided at ₹900-1,000 crore. EBITDA of ₹1.5-1.7bn is from P1.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The hotel opens around FY31 and management excludes it from all revenue, EBITDA and cash-flow forecasts. Once stabilised, ₹325 crore would be about 11% of the FY32 revenue target of ₹2,900-3,000 crore.",
+    "earnings_effect": "Initial yields will be lower during the investment phase; the targeted yield is 13-14% on book value.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "a 700-room combination of Westin and Fairficld by Marriott with a"
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have actually ignored the Navi Mumbai project from any of the forecast we've given you which is revenue, EBITDA, CFO."
+     }
+    ],
+    "watch": "This is full greenfield development, which management itself says is where things 'will go wrong'."
+   },
+   {
+    "name": "Ingka Centres upscale hotel, Noida (variable lease)",
+    "kind": "partnership",
+    "what": "SAMHI signed a long-term lease with Ingka Centres, part of the group that owns IKEA Retail, for a hotel of about 162 rooms inside a 2.5 million sq ft mixed-use project in Sector 51, Noida. The landlord builds the structure and SAMHI pays only for fit-out. The project is at second-floor slab, and opening is guided for FY30.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "15 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given, and management excludes the hotel from its FY30 forecast.",
+    "earnings_effect": "The lease structure needs little capital; management says leasehold assets earn about 300 bps more ROCE than freehold ones.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We signed the 60 year lease with Ingka in heart of Noida."
+     }
+    ],
+    "watch": "Delivery depends on the landlord completing its scope of work on time."
+   },
+   {
+    "name": "Sheraton Hyderabad expansion (about 70 rooms)",
+    "kind": "capacity",
+    "what": "SAMHI reached an in-principle agreement with the owner of the adjacent building to add about 70 rooms and more F&B space to the Sheraton Hyderabad, taking the hotel to about 390 rooms. All leases at the site would be consolidated into a single 80-year term.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Disclosed at the Capital Markets Day, 8 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Hotel revenue rising from about ₹170 crore (phase 4) to about ₹250 crore (phase 5)",
+     "market": null
+    },
+    "numbers_note": "Revenue figures (₹1,700mn and ₹2,500mn) are from P1. The upfront deposit is ₹6 crore this year; the last expansion cost about ₹16 crore per floor.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹80 crore of added hotel revenue against about ₹2,200 crore in FY30 is roughly 3.6%.",
+    "earnings_effect": "Management says incremental rooms carry an EBITDA margin of almost 60%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we've come to an in-principle agreement with the building owner, adjacent building owner to add approximately 70 more rooms to our existing Sheraton in Hyderabad."
+     }
+    ],
+    "watch": "The agreement is in principle only, and timely delivery by end FY28 depends on approvals."
+   },
+   {
+    "name": "Marriott hotel, Sriperumbudur, Chennai",
+    "kind": "capacity",
+    "what": "SAMHI is adding a separate Marriott-branded hotel of about 135 rooms next to its existing 153-room Fairfield in Sriperumbudur, on land it already owns. Approvals have been applied for, and opening is guided for FY30.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval sought May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 0,
+     "capex_cr": 160,
+     "target": "Yield on cost of about 15-17%",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given, and management says the hotel has very little impact on FY30.",
+    "earnings_effect": "Management expects it to add to portfolio ROCE because no land cost is involved.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We expect the capex to be in the ZIP code of about INR160-0dd crores plus/minus."
+     }
+    ],
+    "watch": "The project is still at the approval stage."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-05",
+    "kind": "acquisition",
+    "with": "RARE India (partners of the firm)",
+    "what": "70% of a leisure hotel distribution platform",
+    "opens": "Experiential leisure and asset-light fee income",
+    "value_cr": 47.39,
+    "doc": "F011",
+    "quote": "acquire a 70% (seventy percent) partnership interest and an equivalent share in the profits of RARE India"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Marriott International",
+    "what": "RARE named exclusive Outdoor Collection by Marriott Bonvoy partner",
+    "opens": "Global distribution and Bonvoy loyalty members for RARE hotels",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "RARE India has signed as an exclusive partnership with Marriott for its outdoor collection by Marriott Bonvoy brand across India, Nepal, Sri Lanka and Bhutan."
+   },
+   {
+    "date": "2026-02-24",
+    "kind": "partnership",
+    "with": "Marriott Hotels India",
+    "what": "Operating agreements for the Westin and Fairfield in Navi Mumbai",
+    "opens": "Brands and operator for its largest project",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "This signing will further expand SAMHI’s partnership with Marriott."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "partnership",
+    "with": "INGKA Centres India (Ingka Group)",
+    "what": "Long-term lease for a hotel of about 162 rooms in Noida",
+    "opens": "Upscale presence in Noida with little capital",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We signed the 60 year lease with Ingka in heart of Noida."
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "acquisition",
+    "with": "Itmenaan Lodges Private Limited",
+    "what": "100% of an 8-acre estate in Uttarakhand that was a RARE hotel",
+    "opens": "A first owned leisure asset",
+    "value_cr": 12,
+    "doc": "F030",
+    "quote": "100% acquisition of Itmenaan Lodges Private Limited"
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "joint_venture",
+    "with": "Clean Max Nile and Clean Max Solomon",
+    "what": "49% equity in each company for group-captive solar power",
+    "opens": "Renewable power supply for its hotels",
+    "value_cr": 2.92,
+    "doc": "F018",
+    "quote": "renewable energy through Solar (group captive) arrangement in some hotels owned by the"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "GIC",
+    "what": "35% partner in an upscale hotel platform; ₹600 crore received, ₹150 crore still to come",
+    "opens": "Co-investment capital and first right on upscale hotels above 100 rooms",
+    "value_cr": 150,
+    "doc": "T1",
+    "quote": "But in future, they have to bring INR150 crores for Bangalore asset, which they committed to."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Hotel occupancy in SAMHI's core cities is at record levels, while new supply is growing only about 3% a year",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So today Bombay is at 78%, Hyderabad 75%, and NCR at 76%."
+   },
+   {
+    "condition": "A GST change removed the input tax credit on rooms sold below ₹7,500, costing about ₹10 crore a quarter and hurting mid-scale more than upscale",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the GST changes last year makes upscale a lot more profitable in terms of margin than the mid-scale where I don't get input tax credit."
+   },
+   {
+    "condition": "High fuel prices, rupee weakness and grounded aircraft are holding back air travel",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now fuel prices and rupee depreciation have been short-term headwinds for the sector."
+   },
+   {
+    "condition": "Rising repo rates lift interest cost on SAMHI's floating-rate debt",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Since most of our loans are flexible in nature, the interest cost will increase."
+   },
+   {
+    "condition": "Overbuilding of leisure resorts could pressure rates in leisure destinations",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Leisure after the pandemic boomed, so everybody now you see is building resorts."
+   }
+  ],
+  "summary": "SAMHI remains a business-hotel owner whose growth so far has come almost entirely from existing (same-store) hotels. The truly new element is RARE India, its first leisure and first asset-light business. RARE earns about ₹3 crore today and targets about ₹50 crore of net fee income by FY30, roughly 2-4% of sales, at margins of 60-70% that are well above the hotel business. Management's own RARE targets have slipped during the year. Beyond RARE, the change is a move up-market: the W Hyderabad, SAMHI's first luxury hotel, opens in the first half of FY28 with ₹150-170 crore of revenue potential (about 7-8% of FY30 sales). It is followed by the Westin/Tribute complex in Bangalore, the Ingka Noida hotel, the Sheraton expansion, the Marriott at Sriperumbudur and the 700-room Navi Mumbai project. Together these lift the upscale share of revenue from 41% to about 55%. Management targets about ₹2,200 crore of revenue in FY30 and ₹2,900-3,000 crore in FY32, funded from internal cash, and expects higher margins because upscale hotels are not hurt by the GST change. What is unproven: the W has already been delayed, most projects are still under construction, and RARE has no meaningful revenue yet.",
+  "nothing_new_because": null
+ }
+}

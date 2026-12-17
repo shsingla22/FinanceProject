@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## COHANCE — Cohance Lifesciences Ltd.
 
@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026)** | Vivek Sharma (resignation; last day 2026-04-30) | Umang Vohra (external; from 2026-05-01) | effective | 2026-04-27 |
+| **Executive Chairman & Group CEO** | Vivek Sharma (resignation; last day 2026-04-30) | Umang Vohra (external; from 2026-05-01) | effective | 2026-04-27 |
 
-- **Why Vivek Sharma is leaving, in the filing's words:** “steps down as Executive Chairman for personal reasons” Stays on as: Special Advisor to the Company for the next 9 (nine) months.
-- In the documents: “Mr. Vohra succeeds Mr. Vivek Sharma, who steps down as Executive Chairman for personal reasons .” — [2026-06-18 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/COHANCE_ROID_90086_KMP_Doc.zip) · [2026-06-17 Resignation](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_17062026223122_Cohance_Disclosure_17Jun26_.pdf) · [2026-04-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_27042026085659_Cohance_BM_Outcome_27042026_.pdf) · +1 more
+- **Why Vivek Sharma is leaving, in the filing's words:** “Mr. Vohra succeeds Mr. Vivek Sharma, who steps down as Executive Chairman for personal reasons.” Stays on as: Special Advisor to the Company for the next 9 (nine) months.
+- In the documents: “Mr. Vohra succeeds Mr. Vivek Sharma, who steps down as Executive Chairman for personal reasons.” — [2026-06-18 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/COHANCE_ROID_90086_KMP_Doc.zip) · [2026-06-17 Resignation](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_17062026223122_Cohance_Disclosure_17Jun26_.pdf) · [2026-04-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_27042026085659_Cohance_BM_Outcome_27042026_.pdf) · +1 more
 
 *All 9 filing(s) read for the seats:* [2026-10-12 General Updates](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_12102026194926_SE_disclosure_CG_Approval_Umang_Vohra.pdf) · [2026-10-09 Appointment](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_09102026201959_Cohance_Outcome_BM_09102026.pdf) · [2026-09-03 Committee Meeting Updates](https://nsearchives.nseindia.com/corporate/SUVENPHARMSUSHEEL_03092026195023_Cohance_Disclosure_Reg_30_3Sep2026_.pdf) · [2026-06-18 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/COHANCE_ROID_90086_KMP_Doc.zip) · [2026-06-17 Resignation](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_17062026223122_Cohance_Disclosure_17Jun26_.pdf) · [2026-04-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_27042026085659_Cohance_BM_Outcome_27042026_.pdf) · +3 more
 
@@ -19,29 +19,27 @@
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 1,051 | 1,198 | 2,269 |
-| Sales growth (%) | -21.6 | 14.0 | 89.4 |
-| Operating profit (₹ cr) | 406 | 375 | 427 |
-| Operating profit margin (%) | 38.6 | 31.3 | 18.8 |
-| PAT (₹ cr) | 300 | 265 | 150 |
-| PAT growth (%) | -27.0 | -11.7 | -43.4 |
-| PAT margin (%) | 28.5 | 22.1 | 6.6 |
-| EPS (₹) | 10.5 | 4.7 | — |
+| Sales (₹ cr) | 1,051 | 2,608 | 2,269 |
+| Sales growth (%) | -21.6 | 148 | -13.0 |
+| Operating profit (₹ cr) | 406 | 797 | 427 |
+| Operating profit margin (%) | 38.6 | 30.6 | 18.8 |
+| PAT (₹ cr) | 300 | 484 | 150 |
+| PAT growth (%) | -27.0 | 61.3 | -69.0 |
+| PAT margin (%) | 28.5 | 18.6 | 6.6 |
+| EPS (₹) | 11.8 | 19.1 | 4.7 |
 | Cash from operations (₹ cr) | 358 | 288 | 368 |
 | Free cash flow (₹ cr) | 307 | 132 | 169 |
 | ROCE (%) | 15.0 | 8.0 | — |
-| ROE (%) | 14.6 | 15.6 | 3.8 |
-| Borrowings (₹ cr) | 65.0 | 279 | 400 |
-| Debt / equity (x) | 0.0 | 0.2 | 0.1 |
+| ROE (%) | 14.6 | 13.3 | 3.8 |
+| Borrowings (₹ cr) | 65.0 | 486 | 400 |
+| Debt / equity (x) | 0.0 | 0.1 | 0.1 |
 | Working-capital days | 115 | 74.0 | 175 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/COHANCE.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹360.10 on 2026-04-24 (the close before) → ₹502.60 on 2026-11-26: **+39.6%**; Nifty 500 +6.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Vivek Sharma** — Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026), in the seat since FY2025 per the annual reports on file.
+**Vivek Sharma** — Executive Chairman & Group CEO, in the seat since FY2025 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,9 +55,9 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Umang Vohra** — Executive Chairman & Group CEO (Additional Director designated as Chairman from 1 May 2026, and Group Chief Executive Officer from 20 May 2026). from: external; experience: more than three decades.
+**Umang Vohra** — Executive Chairman & Group CEO. from: external; experience: more than three decades.
 
-The filing's own profile: “Mr. Vohra is one of the most accomplished leaders in the pharmaceutical industry. Over a career spanning more than three decades, he has led large, complex, global businesses through periods of strategic transformation while maintaining an unwavering focus on customers , quality and operational excellence. Most recently, as CEO and Managing Director of Cipla Limited, Mr. Vohra led the company’s transformation over the last decade to build a diversified global pharmaceutical enterprise.”
+The filing's own profile: “Mr. Vohra is one of the most accomplished leaders in the pharmaceutical industry. Over a career spanning more than three decades, he has led large, complex, global businesses through periods of strategic transformation while maintaining an unwavering focus on customers, quality and operational excellence. Most recently, as CEO and Managing Director of Cipla Limited, Mr. Vohra led the company's transformation over the last decade to build a diversified global pharmaceutical enterprise. Having worked in and transformed two very large and respected Pharma companies in India, Mr. Vohra brings an owner-mindset and vast experience in business to the Cohance platform.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

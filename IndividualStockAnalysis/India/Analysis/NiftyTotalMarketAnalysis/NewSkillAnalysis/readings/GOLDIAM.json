@@ -1,0 +1,757 @@
+{
+ "symbol": "GOLDIAM",
+ "stamp": "51973e132c1413ebdc96000c0bdf0bd6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:45:54",
+ "usage": {
+  "input": 119256,
+  "output": 9862,
+  "seconds": 81
+ },
+ "cost_usd": 0.674264,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1155.0,
+   "sales_prev_ttm_cr": 902.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 274.0,
+   "sales_growth_latest_quarter": 0.4196891191709844,
+   "opm_pct": 20.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 845
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863239",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739155",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106648819",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531824",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446473",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439095",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Goldiam International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439105",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Intimation of Press Release'.",
+    "doc_id": "106439147",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Intimation for opening of Twelfth(12th) store for lab-grown diamond jewellery retail at Nexus Elante Mall, Chandigarh- 160002 under the brand name ORIGEM .'.",
+    "doc_id": "106466900",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 Signing of Letters of Intent (LOIs) for New Retail Stores under the brand name ORIGEM .'.",
+    "doc_id": "106473704",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Intimation for opening of Thirteenth (13th) store for lab-grown diamond jewellery retail at Paschim Vihar, Delhi- 110063 under the brand name ORIGEM'.",
+    "doc_id": "106489903",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation for opening of Fourteenth (14th) store for lab-grown diamond jewellery retail at South City Mall, Kolkata 700068'.",
+    "doc_id": "106517271",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Intimation with regard to new Export Orders received -Ordinary course of Business'.",
+    "doc_id": "106519323",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Goldiam International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524915",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Press Release on the Performance of the Company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106524918",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'Investor Presentation '.",
+    "doc_id": "106524920",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'COMMUNICATION OF DEDUCTION OF TAX AT SOURCE ON DIVIDEND'.",
+    "doc_id": "106526827",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Intimation for opening of Fifteenth (15th) store for lab-grown diamond jewellery retail at Phoenix Marketcity Mall, Chennai, Tamil Nadu 600042 under the brand name ORIGEM'.",
+    "doc_id": "106531785",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — opening of Sixteenth (16th) store for lab-grown diamond jewellery retail at Nexus Whitefield Mall, Bengaluru, Karnataka-560066 under the brand name ORIGEM .",
+    "doc_id": "106534227",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Intimation of opening of Seventeenth (17th) store for lab-grown diamond jewellery retail at Nexus Koramangala Mall, Bengaluru under the brand name ORIGEM .'.",
+    "doc_id": "106545476",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Intimation of opening of Eighteenth (18th) and Nineteenth (19th) retail stores for lab-grown diamond jewellery under the brand name ORIGEM'.",
+    "doc_id": "106559002",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation of opening of twentieth (20th) retail store for lab-grown diamond jewellery under the brand name ORIGEM .'.",
+    "doc_id": "106566863",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation of opening of 21st retail store for lab-grown diamond jewellery under the brand name ORIGEM'.",
+    "doc_id": "106567554",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Resignation and Retirement of Senior Management Personnel",
+    "doc_id": "106576843",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — Intimation for Appointment in Senior Management Personnel",
+    "doc_id": "106576846",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended March 31, 2026'.",
+    "doc_id": "106579246",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Intimation of opening of Twenty-second (22nd) and Twenty-third (23rd) retail stores for lab-grown diamond jewellery under the brand name ORIGEM .'.",
+    "doc_id": "106579926",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Intimation of opening of 24th retail store for lab-grown diamond jewellery under the brand name ORIGEM .'.",
+    "doc_id": "106585357",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Intimation of Opening of New Retail Store in Place of Borivali Store for lab-grown diamond jewellery under the brand name ORIGEM .'.",
+    "doc_id": "106588208",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Press Release- Launch of India s First Digital 3D Ring Builder by Goldiam International Limited '.",
+    "doc_id": "106610618",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Regulation 30- Intimation regarding non-impact of increase in Customs Duty on gold to 15% (10% BCD + 5% cess)'.",
+    "doc_id": "106619909",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Outcome of Board Meeting Under Regulation 30(2) and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106643195",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Bonus — Goldiam International Limited has informed the Exchange that the Board of Directors at its meeting held on May 27, 2026, have considered and approved bonus at the ratio of 1 : 3, i.e 1 Equity Shares for every 3 Equity Shares held.",
+    "doc_id": "106643200",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Goldiam International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643216",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press Release on the Performance of the Company for the quarter and year ended March 31, 2026. \".",
+    "doc_id": "106643221",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Investor Presentation 27-5-2026",
+    "doc_id": "106643224",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Intimation of opening of 25th retail store for lab-grown diamond jewellery under the brand name ORIGEM",
+    "doc_id": "106657513",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Bonus — Bonus- Allotment of bonus equity shares",
+    "doc_id": "106695540",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106698348",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Intimation of opening of 26th retail store for lab-grown diamond jewellery under the brand name ORIGEM .'.",
+    "doc_id": "106721699",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Goldiam International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730792",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release in respect of Unaudited Financial Results for the quarter ended June 30, 2026.\".",
+    "doc_id": "106730800",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106747997",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106765642",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106769777",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Book Closure details for the purpose of 39th Annual General Meeting",
+    "doc_id": "106769792",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106774416",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Action(s) initiated or orders passed — Intimation under Regulation 30 (Para 20 of Part A of Schedule III)of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of Property Tax Notice from BMC.",
+    "doc_id": "106785233",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Updates — 'This is to inform that the Company has received an aggregate of Rs.12.60 crores (net TDS) from Goldiam Jewellery Limited (GJL)-Wholly Owned Subsidiary on September 18, 2026 towards 1st Interim Dividend for FY 2026-27 at the rate of Rs.140/- (i.e.1400%) per equity share of face value of Rs.10/- each declared by Board of Directors of GJL on September 15, 2026. '.",
+    "doc_id": "106785340",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Intimation Of ESG Rating-Crisil ESG Ratings & Analytics Limited'.",
+    "doc_id": "106813962",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Intimation regarding opening of 27th & 28th retail stores for lab-grown diamond jewellery under the brand name ORIGEM .'.",
+    "doc_id": "106814292",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Intimation regarding relocation of ORIGEM Retail Store to a Larger Premises at Phoenix Marketcity, Bengaluru.'.",
+    "doc_id": "106823250",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation regarding opening of 29th retail store for lab-grown diamond jewellery under the brand name ORIGEM .",
+    "doc_id": "106846462",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Goldiam International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852158",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"Press Release in respect of Unaudited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106852166",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Investor Presentation on financial results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106852190",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Declaration of 1st Interim Dividend for the FY 2026-27",
+    "doc_id": "106852200",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106854064",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — Intimation - Completion of Tenure of Independent Director of the Company",
+    "doc_id": "106854067",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Appointment — Appointment of Mr. Sacchin Pannkaj Ghadialli(DIN 01851405) as Non- Executive Independent Director of the company w.e.f. November 11, 2026.",
+    "doc_id": "106855224",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Re-constitution of committees'.",
+    "doc_id": "106855258",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Goldiam International makes diamond-studded gold jewellery in Mumbai's SEEPZ special economic zone and exports it, mainly to large US jewellery retailers through its subsidiary Goldiam USA. About 85-90% of B2B sales go straight to retailers and the rest to wholesalers. Lab-grown diamond (LGD) jewellery was 91.2% of export sales in Q2 FY27, online channels were 19.4% of revenue, and the US was 90-95% of B2B exports in FY26. The business is mostly bridal jewellery (about 85% of sales per the Nov-2025 call). A small but fast-growing India retail brand, ORIGEM, sells LGD jewellery through 29 company-owned stores and took ₹11.3 crore of revenue in Q2 FY27.",
+  "new": [
+   {
+    "name": "ORIGEM – India B2C lab-grown diamond jewellery retail brand",
+    "kind": "business_line",
+    "what": "ORIGEM is the company's own chain of lab-grown diamond jewellery stores in India. It takes Goldiam from export manufacturing into consumer retail. The chain had 29 company-owned stores as of the November 2026 call, and quarterly revenue rose from ₹5.56 crore in Q4 FY26 to ₹8.16 crore in Q1 FY27 and ₹11.3 crore in Q2 FY27. The company has added sales tools: a 3D ring builder, 9-carat gold jewellery, old-gold exchange, a 110% lifetime exchange, and a planned CRM system and jewellery purchase plan.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First stores opened around end-2024; the brand had 11 stores by November 2025 and 29 by November 5, 2026.",
+    "numbers": {
+     "revenue_cr": 11.3,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 4.1,
+     "growth_pct": 38.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "exit revenue of about INR7 crores per month for FY '27; close to that 100 store figure over 2-3 years; INR4 crores-INR5 crores revenue per year for mature stores",
+     "market": "LGD jewellery in India is 'perhaps low single digits' of the studded jewellery segment but growing fast"
+    },
+    "numbers_note": "Share of sales is ₹11.3 crore against the ₹274 crore latest-quarter sales given above. Growth is quarter on quarter, from ₹8.156 crore in Q1 FY27 to ₹11.3 crore in Q2 FY27. Opening one store costs about ₹3-3.3 crore, including about ₹1 crore of fit-out and rental deposit and ₹2-2.3 crore of inventory (T1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's FY27 exit target of about ₹7 crore a month equals about ₹84 crore a year, roughly 7% of the ₹1,155 crore trailing sales. Its longer aim of about 100 stores at ₹4-5 crore each would be much larger, but that rests on unproven store maturity.",
+    "earnings_effect": "ORIGEM is in an investment phase and is loss-making. The net (PAT-level) loss was about ₹3-3.5 crore per quarter in Q1 and Q2 FY27, and the EBITDA loss was about ₹15 crore for FY26. Older stores are crossing the store breakeven of about ₹18-19 lakh a month. Management says mature stores should pay back in about 3 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q2 FY 2027, ORIGEM stores recorded a total revenue of INR113 million"
+     },
+     {
+      "doc": "T1",
+      "quote": "in the range of about INR3 crores, INR3.5 crores per quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we are hoping and targeting an exit revenue of about INR7 crores per month for FY '27 for the ORIGEM business."
+     }
+    ],
+    "watch": "Store openings have repeatedly fallen short of plan (45-50 stores were targeted for FY27 exit, but there are 29 after a deliberate slowdown), competition includes Titan's beYon and VC-funded start-ups, and the losses continue."
+   },
+   {
+    "name": "US-origin dual/hybrid casting model",
+    "kind": "technology",
+    "what": "After US tariffs on Indian jewellery rose in 2025, Goldiam began casting gold in the US. It then sets diamonds and finishes the pieces in India and re-exports them as US-origin goods, under a US Customs ruling in its own name. Almost all of its US production now runs this way. Management says this makes the company 'tariff agnostic', and customers have accepted small price increases for it.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Q2 FY26 (July-September 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "between 200 to 300 basis point increment that we are expecting on a full year basis",
+     "market": null
+    },
+    "numbers_note": "The company does not state what share of revenue runs through this model, but it says 'almost all of our jewelry' is processed this way (T4).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The model covers almost all US B2B production, and the US was 90-95% of B2B exports in FY26.",
+    "earnings_effect": "Management expects a 200-300 basis point gross margin gain. The steady-state EBITDA margin (including other income) rose to 24% in Q1 FY27, and the Q2 FY27 EBITDA margin rose 176 basis points year on year. Management says the new margin level is sustainable.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It's about between 200 to 300 basis point increment that we are expecting on a full year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have a U.S. Customs and Border Protection ruling directly on our name"
+     },
+     {
+      "doc": "T5",
+      "quote": "Through its U.S. subsidiary, Goldiam began casting raw gold into unfinished jewellery pieces"
+     }
+    ],
+    "watch": "The margin gain depends on the current US customs origin ruling and tariff gap staying in place; the India-US deal cut jewellery tariffs from 50% to 18%, which narrows that gap."
+   },
+   {
+    "name": "High-value fashion jewellery (tennis bracelets and necklaces)",
+    "kind": "product",
+    "what": "Goldiam has mainly made bridal rings. It is now adding high-value fashion pieces, chiefly tennis bracelets and tennis necklaces. These sell well to US wholesalers and have won it new wholesale accounts. Samples have gone to major retailers, but volume sales to them have not started; management hopes to introduce the category with key retailers from Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched in the second half of FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "for the U.S. jewelry industry, bridal jewelry is about 50% of the market and fashion jewelry is about 50% of the market"
+    },
+    "numbers_note": "No revenue is given for this category alone. Fashion as a whole was about 15% of sales per T5, but that includes older fashion lines. Its sales are part of the $10-12 million H1 figure for new US wholesalers plus international customers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No category revenue or target is stated. The addressable US fashion market is said to be as large as bridal, and retail testing cycles take about a year.",
+    "earnings_effect": "Management says these high-value pieces help maintain or raise average selling prices and protect factory margins. They also need consignment inventory investment with retailers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have produced samples, and we have shipped to some retailers. Currently, on volume, we have not started even selling them to our major retail accounts."
+     },
+     {
+      "doc": "T3",
+      "quote": "So in general, for the U.S. jewelry industry, bridal jewelry is about 50% of the market and fashion jewelry is about 50% of the market."
+     }
+    ],
+    "watch": "Large US retailers have not yet bought it in volume, and the year-long consignment test cycle delays any visible revenue."
+   },
+   {
+    "name": "New non-US geographies (Middle East, Israel, Australia) and new US wholesale accounts",
+    "kind": "geography",
+    "what": "Goldiam has started selling to retailers and wholesalers in the Middle East and Israel and is deepening ties in Australia. It has meetings lined up with a large Australian retailer and US retailers it does not yet supply. Together with new US wholesale accounts, this cohort produced over $10-12 million of sales in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started in FY26; the first Israel and Middle East customers were mentioned in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we'll have a double-digit growth in non-American areas as well",
+     "market": null
+    },
+    "numbers_note": "The stated $10-12 million is about ₹85-102 crore at 85 per US$ (no rate is given in the document). It covers new US wholesalers and international customers combined, not geographies alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹85-102 crore in H1 FY27 against H1 total revenue of ₹655 crore is roughly 13-16% for the combined cohort today.",
+    "earnings_effect": "Management says regions outside the US rarely match the US margin profile. Middle East and Israel customers buy outright, which means a lower inventory investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In H1, we would have clocked over $10 million-$12 million of sales through that itself."
+     },
+     {
+      "doc": "T2",
+      "quote": "But other regions, it's very hard to pull out this sort of margin profile."
+     }
+    ],
+    "watch": "These are medium-scale customers with lower margins, and the new large-retailer accounts are still at the introductory-meeting stage."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-04",
+    "what": "Export orders for lab-grown diamond studded gold jewellery, to be executed by April 30, 2026",
+    "customer": "International USA & Middle East clients",
+    "value_cr": 80,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "the Company has received purchase orders of Rs.80 crores for manufacturing and export of lab-grown diamonds jewellery."
+   },
+   {
+    "date": "2026-07-15",
+    "what": "Export orders for lab-grown diamond jewellery, to be executed by October 31, 2026",
+    "customer": "International USA clients",
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "has received purchase orders of Rs.60 crores for manufacturing and export of lab-grown diamonds jewellery."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Export orders for lab-grown diamond jewellery, to be executed by December 31, 2026",
+    "customer": "International USA clients",
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "have received purchase orders aggregating to Rs. 60 crore for the manufacturing and export of lab-grown diamond jewellery."
+   },
+   {
+    "date": "2026-08-18",
+    "what": "Export orders for lab-grown diamond jewellery, to be executed by November 30, 2026",
+    "customer": "International USA clients",
+    "value_cr": 50,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "has received purchase orders of Rs.50 crores for manufacturing and export of lab-grown diamonds jewellery."
+   }
+  ],
+  "order_book": {
+   "value_cr": 225,
+   "as_of": "2026-06-30",
+   "doc": "T2",
+   "quote": "Goldiam's order book position as on June 30, 2026 was about INR2,250 million."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "In the US, jewellery buyers are shifting decisively from mined diamonds to lab-grown diamonds.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the shift in favor of LGD over mined diamond jewelry is definitive in the U.S."
+   },
+   {
+    "condition": "Large US retailers are consolidating their vendor base, helped by the complexity of meeting tariff and origin rules.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Goldiam is one of the key beneficiaries of this consolidation as we continue to gain our wallet share with these retailers."
+   },
+   {
+    "condition": "Lab-grown diamond prices have stopped falling and have risen in some categories.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We believe that in the last six months, prices are very stable, very firm, and in some categories, prices have grown by 5%-15%."
+   },
+   {
+    "condition": "Under the India-US trade deal, the US tariff on Indian jewellery fell from 50% to 18%; Goldiam's US-cast jewellery carries no tariff.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "When it comes to tariffs of jewelry or duty of jewelry, 50% has moved to 18%, which is a huge benefit, right?"
+   },
+   {
+    "condition": "Large Indian jewellers (such as Titan with beYon) and VC-funded start-ups are entering lab-grown diamond retail in India, where ORIGEM competes.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So, yes, it's great news that Titan has launched its lab-grown diamond foray with the launch of beYon."
+   }
+  ],
+  "summary": "Goldiam's core is still exporting lab-grown diamond bridal jewellery to large US retailers. That business is growing about 40-50% a year, helped by the US shift to lab-grown diamonds and by retailers consolidating vendors. The biggest genuinely new business is ORIGEM, its India retail brand. ORIGEM had ₹11.3 crore of Q2 FY27 revenue (about 4% of quarterly sales), loses about ₹3-3.5 crore a quarter, and targets about ₹7 crore of revenue a month by FY27 exit, roughly 7% of current trailing sales. The second new element is the US-origin casting model, which now covers almost all US production. Management expects it to add 200-300 basis points of margin and credits it for the 24% steady-state EBITDA margin. Two smaller additions are high-value tennis bracelets and necklaces (wholesale only so far) and new customers in the Middle East, Israel, Australia and US wholesale; that combined cohort produced over $10-12 million (about ₹85-102 crore) in H1 FY27. Still unproven: ORIGEM's store profitability and its slowed rollout, how durable the tariff-driven margin gain is now that tariffs have fallen to 18%, and whether major US retailers adopt the fashion range. Management also calls its order book, last stated at about ₹225 crore, not a meaningful metric.",
+  "nothing_new_because": null
+ }
+}

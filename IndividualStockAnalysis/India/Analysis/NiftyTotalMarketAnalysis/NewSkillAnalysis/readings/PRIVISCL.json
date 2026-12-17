@@ -1,0 +1,587 @@
+{
+ "symbol": "PRIVISCL",
+ "stamp": "d94c75753c703c54306a1be5da099dd6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:36",
+ "usage": {
+  "input": 102849,
+  "output": 14000,
+  "seconds": 110
+ },
+ "cost_usd": 0.691396,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2753.0,
+   "sales_prev_ttm_cr": 2343.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 760.0,
+   "sales_growth_latest_quarter": 0.11929307805596467,
+   "opm_pct": 26.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 487
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842424",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722287",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624282",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537002",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443640",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835744",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717527",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Outcome of Board Meeting — Board meeting held on November 15, 2025 - for withdrawal of application filed under Regulation 37 of SEBI (LODR) Regulations, 2015 for obtaining NOC from Stock Exchanges in respect of proposed Scheme of Amalgamation.",
+    "doc_id": "106446319",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — outcome of the Board Meeting held on November 15,2025 for withdrawal of the application under Regulation 37 of SEBI (LODR) Regulations, 2015 for obtaining NOC from stock exchanges in respect of proposed Scheme of Amalgamation",
+    "doc_id": "106446333",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on December 19, 2025. inter alia approved Scheme of Amalgamation",
+    "doc_id": "106472691",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025 to consider & Approve Scheme of Amalgamation",
+    "doc_id": "106472694",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Privi Speciality Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526897",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526932",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'approving an equity investment of Rs.50 Crores in Prigiv Specialities Private Limited, (Subsidiary Company) in the exixting shareholding ratio of 51:49. Privi Shall invest 51% of total equity investment, amounting to Rs.25.5 crors and the balance 49% shall be contributed by its JV Partner, Givaudan SA.'.",
+    "doc_id": "106526944",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Updates on Acquisition",
+    "doc_id": "106554000",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Subscription towardsEquity SHare Capital in its Joint Venture Company, Prigiv Specialties Private Limited",
+    "doc_id": "106570025",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Scheme of Arrangement — Receipt of Observation Letters from National Stock Exchange of India Limited in relation to the scheme of amalgamation between Privi Speciality Chemicals Limited ( Transferee Company/PSCL ), Privi Fine Sciences Private Limited ( Transferor Company 1/ PFSPL ) and Privi Biotechnologies Private Limited ( Transferor Company 2/ PBPL ) and their respective shareholders and creditors under sections 230 t",
+    "doc_id": "106610921",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Scheme of Arrangement — receipt of observation letter from BSE Limited in relation to Scheme of amalagamation between Privi Speciality Chemicals Limited ( Transferee Company/PSCL ), Privi Fine Sciences Private Limited ( Transferor Company 1/ PFSPL ) and Privi Biotechnologies Private Limited ( Transferor Company 2/ PBPL ) and their respective shareholders and creditors under sections 230 to 232 and other applicable provis",
+    "doc_id": "106611506",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Privi Speciality Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616724",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106616732",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106616743",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'BRSR FY 2025-26'.",
+    "doc_id": "106693516",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — a letter containing the exact web-link and path for accessing the Annual Report for the Financial Year 2025 26",
+    "doc_id": "106697193",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Privi Speciality Chemicals Limited has submitted to the Exchange, the Unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716967",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Outcome of Board Meeting '.",
+    "doc_id": "106716989",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Notice of Meeting of Equity Shareholders (Meeting) of the Company in the matter of Scheme of Amalgamation scheduled to be held on on Tuesday, October 27, 2026, at 12.30 p.m.",
+    "doc_id": "106807972",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Privi Speciality Chemicals Limited has submitted to the Exchange, the outcome of the Board Meeting held on October 29,2026.",
+    "doc_id": "106834005",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — outcome of the board meeting , declaration of financial results Q2 FY 27, interim dividend and proposed investment in solar power project.",
+    "doc_id": "106834065",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Amalgamation/Merger — the Notice pursuant to the Order dated November 6,2026 passed by the Hon ble NCLT, Mumbai Bench in the matter of Scheme of Amalgamation",
+    "doc_id": "106885049",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Privi Speciality Chemicals makes aroma chemicals, mainly pine-based. It sells more than 75 products to fragrance houses and FMCG companies around the world, and says it supplies 'all the top 15 blenders of the world' as well as companies such as P&G, Henkel and Reckitt. About 70% of revenue comes from exports, and about 70% of sales are under annual contracts with the remaining 30% sold spot. The company is backward integrated into processing crude sulphate turpentine (CST) and gum turpentine oil (GTO), with 48,000 MTPA of installed capacity that has now been raised to 54,000 MTPA. It does not give a segment split, saying this is a Board directive. Pine-based products are the main contributor, and camphor is only about 4–6% of revenue.",
+  "new": [
+   {
+    "name": "Phase 2: furfural-based maltol, ethyl maltol, renewable cyclopentanone and Musk T",
+    "kind": "capacity",
+    "what": "This is a new 12,000 MT production block for molecules the company does not make today. The products are maltol and ethyl maltol (used in flavours and as a pharma intermediate), cyclopentanone from a renewable route, and ethylene brassylate (Musk T), all built on furfural chemistry rather than pine. Management says over 95% of maltol and ethyl maltol is made in China, and it pitches the plant as a China-plus-one source. Plants are under construction: completion is targeted for around June 2027 with trials thereafter, and customers are being sampled from pilot production. Backward integration into making furfural in-house from corn cob is planned later, around FY28–29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase 2 work had commenced by February 2026 (T4). The latest call (T1) says revenue contribution starts from October 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "About close to ₹1,000 crore of revenue once Phase 2 is at its full capacity of 12,000 metric tons, with contribution starting from October 2027.",
+     "market": "Over 95% of maltol and ethyl maltol is made in China. The planned capacity is described as almost one-fourth of the global opportunity."
+    },
+    "numbers_note": "The ₹600 crore capex is the Phase 2 allocation from the February 2026 call (T4). In the latest call (T1), management says about ₹1,000 crore remains to be spent on Phase 2 and Phase 3 together. Timing has moved across documents: T4 said Q1 FY28, T1 says commercial sales from H2 FY28 (October 2027), and the presentations (P1, P2) say 'second half of 2028'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,000 crore at full capacity would be about 36% of trailing sales of ₹2,753 crore. However, full ramp-up is tied to 2030, so about three years out it is more likely to be roughly 20% of the ₹5,000 crore revenue the company targets.",
+    "earnings_effect": "Management expects margins on the new products to stay in the range of the current business, which runs at a 25–27% EBITDA margin. Spending is in the investment phase until late 2027.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect that entire Phase 2 to contribute about close to INR1,000 crores of revenue once it is in full capacity of 12,000 metric tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we expect the margins to continue in the range at which we are right now, okay, for the new products coming up."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, Maltol and Ethyl Maltol, both are right now made, I would say, over 95% is manufactured only in China."
+     }
+    ],
+    "watch": "This is new chemistry for the company with no offtake contracts disclosed yet, and the timelines have already been stated inconsistently (October 2027 on the call versus second half of 2028 in the presentation)."
+   },
+   {
+    "name": "Phase 3: 10+ high-end specialty molecules",
+    "kind": "product",
+    "what": "Phase 3 is a set of about 10–11 unnamed high-value specialty molecules. A few of them have uses outside fragrance and flavour, including pharma and electronic-chip manufacturing. Capex is outlined at ₹400–425 crore, and management expected all three phases to finish around June to September 2028.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Part of the three-phase expansion plan set out in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 425,
+     "target": "An additional revenue of close to another ₹450–500 crore.",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹400 crore to ₹425 crore. The upper end is shown above.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹450–500 crore is about 16–18% of trailing sales of ₹2,753 crore, but Phase 3 comes after Phase 2, so only part of it may be in the numbers three years out.",
+    "earnings_effect": "Described as high value and high margin products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And Phase 3, as we are talking about, where we indicated a broad capex of about INR400-odd crores, INR400 crores to INR425 crores, that will give an additional revenue of close to another INR450 crores to INR500 crores, broadly about that."
+     },
+     {
+      "doc": "T5",
+      "quote": "And then there are about 10-odd specialty molecules that we are working on, which obviously are high value and high margin products."
+     },
+     {
+      "doc": "T5",
+      "quote": "So, those would be sold to, for example, pharma industry or to electronic chip manufacturing."
+     }
+    ],
+    "watch": "The products are unnamed and still in development, so neither timing nor demand can yet be checked."
+   },
+   {
+    "name": "Phase 1: flagship capacity from 48,000 to 54,000 MTPA",
+    "kind": "capacity",
+    "what": "This adds 6,000 MTPA of capacity for existing products. It was completed on 30 September 2026, after repeated slips: the target moved from December 2025 to March/April 2026, then June 2026, then September 2026. Some volume arrives in Q3 FY27, with the bulk expected in Q4 FY27 when new annual contracts start, at an expected 85–90% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Completed 30 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Phase 1 has the potential of generating about ₹450 crore.",
+     "market": null
+    },
+    "numbers_note": "The ₹300 crore capex is the Phase 1 figure from T4.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹450 crore of potential revenue is about 16% of trailing sales of ₹2,753 crore.",
+    "earnings_effect": "Management says spreading fixed costs over a larger base supports margins. No separate margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As of 30th September 2026, this project has been completed."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in quarter 4, you will find significant volume growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "and the Phase 1, which has the potential of generating about INR450 crores."
+     }
+    ],
+    "watch": "Volume growth was only 4% in Q2 FY27, so the expected Q4 ramp-up still needs to show in the numbers."
+   },
+   {
+    "name": "PRIGIV joint venture with Givaudan",
+    "kind": "partnership",
+    "what": "PRIGIV is a 51:49 joint venture with Givaudan. It makes 40+ specialty products sold exclusively to Givaudan. It started commercial production in 2025, made its first profit in Q4 FY26 and was profitable again in Q2 FY27. The partners injected ₹50 crore of equity in March 2026 for an expansion, and the company is also evaluating a high-value specialty expansion with potential revenue of about ₹100+ crore. Revenue from the JV is not counted in the ₹5,000 crore (5K) plan.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "JV announced in 2021. Commercial production began in 2025.",
+    "numbers": {
+     "revenue_cr": 47,
+     "revenue_period": "H1 FY27 (Q2 FY27: about ₹28 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Around ₹225 crore of revenue for FY27-28. Earlier, management said at least ₹300 crore of revenue within the next 3 to 4 years.",
+     "market": null
+    },
+    "numbers_note": "FY26 revenue was about ₹55 crore (T3). In May 2026, management guided to about ₹130 crore for FY27, and the H1 run-rate of ₹47 crore is below that pace.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹225 crore is about 8% of trailing sales of ₹2,753 crore, and ₹300 crore would be about 11%.",
+    "earnings_effect": "PRIGIV moved from losses to small profits: about ₹2 crore of PBT in Q2 FY27 and a negligible loss over H1 FY27. A non-interest-bearing trade advance from Givaudan, still in process, is meant to cut its interest cost. Management expects consolidated margins to improve.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So as indicated by Mr. Sanjeev, in this quarter, we have achieved a sales of about INR28 crores with a positive PBT of about close to INR2 crores or so."
+     },
+     {
+      "doc": "T1",
+      "quote": "And based on that, we see a revenue of around INR225 crores and somewhere there, okay?"
+     },
+     {
+      "doc": "T2",
+      "quote": "But whatever is manufactured in the JV will be exclusively sold to Givaudan."
+     }
+    ],
+    "watch": "PRIGIV depends on a single customer, profitability is only just established, and the FY27 revenue guidance looks behind pace."
+   },
+   {
+    "name": "Merger of Privi Fine Sciences (and Privi Biotechnologies) into the company",
+    "kind": "acquisition",
+    "what": "Privi Fine Sciences is a group company, described in November 2025 as an associate. It makes Privial, Anethole and Cyclamen Aldehyde and has about 6,000 tons of capacity. The plant is waiting for regulatory and pollution-control permissions before it can expand. The NCLT passed an order on 6 November 2026 in the amalgamation, and management expects the merger to complete before the end of FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The scheme was approved by the Board on 19 December 2025, and the NCLT order is dated 6 November 2026.",
+    "numbers": {
+     "revenue_cr": 68,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 6,000 tons of capacity that could give potential revenue of about ₹300–350 crore, taking revenue to the ₹250–300 crore mark once permissions are in place.",
+     "market": null
+    },
+    "numbers_note": "The FY26 revenue of about ₹68 crore and loss of about ₹34.28 crore were cited by an analyst on the call, not stated by management. Management itself refers to 'so-called INR100-odd crores'. An earlier call (T4) gave a potential of about ₹400 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹300 crore is about 11% of trailing sales of ₹2,753 crore, and ₹350 crore about 13%.",
+    "earnings_effect": "The unit is loss-making today. Management says it will break even once permissions allow full capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have about 6,000 tons of capacity, which is there, which can possibly give us a potential revenue of about INR300 crores, INR350 crores, which we've been talking about basis the prices that is there."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it is waiting for some regulatory approvals."
+     },
+     {
+      "doc": "P1",
+      "quote": "PFSPL includes Privial, Anethole, and Cyclamen Aldehyde used in fine and functional flavours and fragrances"
+     }
+    ],
+    "watch": "The plant has missed earlier targets (₹100 crore by FY25) and still needs permissions, so the merger may first bring losses into the accounts."
+   },
+   {
+    "name": "Biorefinery: converting biomass and corn cob into aroma products",
+    "kind": "technology",
+    "what": "The company is developing biotechnology routes to turn biomass and bio-waste into several higher-value products, and patents are being filed. It is building a demonstration plant in Navi Mumbai to handle about 2 tons of biomass per day, with capex of about ₹70–75 crore. The plan is to build it over 12–15 months and then run it for a year before deciding on a large plant. Management says this is outside the 5K plan.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Lab work was at kilogram level in February 2026. The demonstration plant was in engineering by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "Beyond the ₹5,000 crore plan. A large-scale launch is expected only around 2028 or later.",
+     "market": null
+    },
+    "numbers_note": "Demonstration-plant capex is stated as ₹70 crore to ₹75 crore. The upper end is shown above.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given, and management says it is not part of the ₹5,000 crore roadmap.",
+    "earnings_effect": "An investment phase with no revenue. Management notes that capex cost is what often makes such plants uneconomic.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are putting up a demonstration plant in Navi Mumbai, which would handle about 2 tons of biomass per day, which is a sizable quantity, which will then help us in terms of subsequent scale-up."
+     },
+     {
+      "doc": "T2",
+      "quote": "One closing remark I would like to give, Sanjeev, about this particular case, that in the Rs. 5,000 crore roadmap, this is nowhere part of the story."
+     }
+    ],
+    "watch": "The economics at scale are unproven, and management itself calls the technology very complex."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-09",
+    "kind": "joint_venture",
+    "with": "Givaudan SA (via Prigiv Specialties Private Limited)",
+    "what": "A ₹50 crore equity infusion into the PRIGIV joint venture in the 51:49 ratio, with Privi putting in ₹25.5 crore. The shares were allotted on 26 March 2026.",
+    "opens": "Capacity to make additional products exclusively for Givaudan, targeting about ₹225 crore of JV revenue in FY27-28.",
+    "value_cr": 50,
+    "doc": "F007",
+    "quote": "approving an equity investment of Rs.50 Crores in Prigiv Specialties Private Limited, (Subsidiary Company) in the exixting shareholding ratio of 51:49."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "partnership",
+    "with": "Givaudan SA",
+    "what": "Givaudan agreed to give PRIGIV a non-interest-bearing trade advance to replace debt. An analyst cited the amount as ₹150 crore. As of October 2026 this was still in process.",
+    "opens": "Lower interest cost at the JV, so it can turn profitable.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Accordingly, Givaudan has agreed to provide noninterest-bearing trade advance, which will significantly reduce the debt burden and in turn, the interest cost."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "Privi Fine Sciences Private Limited and Privi Biotechnologies Private Limited (group companies)",
+    "what": "Amalgamation of the two group companies into the listed company. The NCLT Mumbai Bench passed its order on 6 November 2026.",
+    "opens": "About 6,000 tons of fine-chemical capacity (Privial, Anethole, Cyclamen Aldehyde) and the biotech R&D platform.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "the Notice pursuant to the Order dated November 6,2026 passed by the Hon ble NCLT, Mumbai Bench in the matter of Scheme of Amalgamation"
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "acquisition",
+    "with": "Radiance MH Sunrise Eleven Private Limited (solar SPV)",
+    "what": "Equity investment of about ₹1.78 crore in a captive solar power special-purpose company, paired with a power purchase agreement.",
+    "opens": "Lower-cost captive solar power.",
+    "value_cr": 1.78,
+    "doc": "F008",
+    "quote": "the Company has invested Rs.1,77,57,831/- by subscribing"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Customers in Europe and other developed markets are shifting sourcing away from China towards compliant, sustainable suppliers (China-plus-one).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "definitely there is a China plus One shift which is happening where most of our customers, being Europeans and the developed nations, are looking at a sustainable player."
+   },
+   {
+    "condition": "New trade terms with the US and Europe, with an 18% US duty confirmed for the company's product range and zero duty in some cases.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "As we enjoy 18% duty, it has been confirmed for our product range."
+   },
+   {
+    "condition": "The EU carbon border adjustment mechanism (CBAM) could favour low-carbon suppliers, but management says it has taken a back seat for now.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "But in the next 2 to 3 years, I can assure you with carbon footprint like ours, there will be duty advantages."
+   },
+   {
+    "condition": "GTO-based alpha-pinene prices are at historic highs. Management says it can pass costs on, but raw-material cost as a share of sales has risen versus last year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "As far as the balance Alpha-pinene that is made from GTO, the prices are right now at a high level."
+   },
+   {
+    "condition": "The West Asia war and shipping disruption are raising freight and feedstock volatility. Management says the impact is limited because about 70% of revenue comes from non-petroleum raw materials and freight is repriced quarterly.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So we do not have significant impact of this war and the situation like that."
+   }
+  ],
+  "summary": "Most of Privi's growth over the next three years depends on new plants rather than on what it sells today. Phase 1 (6,000 MTPA more of existing products, about ₹450 crore of potential revenue) was completed in September 2026, with volumes expected mainly from Q4 FY27. Phase 2 adds new furfural-based chemistry (maltol, ethyl maltol, renewable cyclopentanone and Musk T) with a stated ₹1,000 crore revenue potential from October 2027 onwards. That is about 36% of today's ₹2,753 crore trailing sales, though more likely around 20% of sales three years out. Phase 3 adds 10+ specialty molecules for another ₹450–500 crore. The Givaudan joint venture PRIGIV is scaling from ₹47 crore of H1 FY27 sales towards a ₹225 crore target and has just turned profitable. The Privi Fine Sciences merger, ordered by the NCLT in November 2026, brings a loss-making 6,000-ton plant that management says could reach ₹300–350 crore once permits arrive. Management guides to about 20% annual growth and margins on new products similar to today's roughly 25–27% EBITDA margin. However, H1 FY27 growth was about 15% with only 4% volume growth in Q2, project dates have repeatedly slipped (the presentation now says second half of 2028), and the new chemistry, the fine-sciences permits and the biorefinery economics are all unproven.",
+  "nothing_new_because": null
+ }
+}

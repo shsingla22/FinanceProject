@@ -1,0 +1,882 @@
+{
+ "symbol": "FUSION",
+ "stamp": "22a4d3a8cc51551ca5dbf55b03603c69",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:14",
+ "usage": {
+  "input": 84870,
+  "output": 6793,
+  "seconds": 55
+ },
+ "cost_usd": 0.47534,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1784.0,
+   "sales_prev_ttm_cr": 1783.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 486.0,
+   "sales_growth_latest_quarter": 0.2119700748129676,
+   "opm_pct": 18.0,
+   "industry": "Microfinance Institutions",
+   "broad_industry": "Finance",
+   "market_value_rank": 1032
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854151",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747508",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636466",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534955",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440491",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840026",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734794",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Notice for payment of first and final call on partly paid-up equity shares issued and allotted on rights basis,pursuant to Letter of Offer dated March 29, 2025 ( First and Final Call Notice )",
+    "doc_id": "106443892",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Press Release under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015\".",
+    "doc_id": "106454890",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Board meeting held on December 16, 2025 for the allotment of 16,000 (Sixteen Thousand) secured, rated, listed, redeemable, transferable, nonconvertible debentures each having a face value of Rs. 1,00,000/- (Rupees One Lakh only) of the aggregate nominal value of up to Rs. 160,00,00,000/- (Rupees One Hundred and Sixty Crores only) on private placement basis.",
+    "doc_id": "106469564",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — dropping the proceedings under section 73 from the JointCommissioner Corporate Circle, Varanasi, Uttar Pradesh.",
+    "doc_id": "106473251",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Board meeting held on December 29, 2025.",
+    "doc_id": "106480793",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Update on Rights Issue - Receipt of First and Final Call money on the partly paid-up equityshares of the Company.",
+    "doc_id": "106488048",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Fusion Finance Successfully Completes &#8377;800 Crore Rights Issue\".",
+    "doc_id": "106491821",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Leadership Update - Appointment of Chief Financial Officer and resignation of Interim Chief Financial Officer",
+    "doc_id": "106500028",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Appointment — Appointment of Mr Mr. Krishan Gopal as Chief Financial Officer of the company w.e.f. January 17, 2026.",
+    "doc_id": "106500032",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Cessation — Cessation of Mr Amandeep Singh as Interim Chief Financial Officer of the company w.e.f. January 17, 2026.",
+    "doc_id": "106500033",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Grant of ESOP - Disclosure under Regulation 30 and Regulation 51 of SEBI (Listing Obligations &Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106500041",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Intimation of Cautionary email received from National Stock Exchange of India Limited( NSE ) regarding the observations reported by Secretarial Auditor in Secretarial ComplianceReport for FY 2024-25.",
+    "doc_id": "106509405",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation of receipt of trading approval for 5,66,562 Equity Shares converted from partly paid-up equity shares to fully paid-up equity shares.'.",
+    "doc_id": "106509410",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Details of Compliance Officer and Registrar & Share Transfer Agent ( RTA ) of the Company. '.",
+    "doc_id": "106509624",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Grant of 55,000 stock options to the eligibleemployees of the Company under Fusion Employee Stock Option Plan 2023 ESOP 2023'.",
+    "doc_id": "106516252",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — Intimation of receipt of trading approval for 14,765 Equity Shares converted from partly paid-up equity shares to fully paid-up equity shares.",
+    "doc_id": "106519989",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524472",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Fusion Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524477",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Mr. Brahmanand Hegde as Non- Executive Independent Director of the company w.e.f. February 06, 2026.",
+    "doc_id": "106524490",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Financial Results for Q3 & 9M FY26\".",
+    "doc_id": "106524530",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — INTIMATION OF APPROVAL BY THE RIGHTS ISSUE COMMITTEE FOR ISSUANCE OF FIRST & FINALREMINDER CUM FORFEITURE NOTICE.",
+    "doc_id": "106528922",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — First And Final Reminder Cum Forfeiture Notice In Respect Of First And Final Call On The Outstanding Partly Paid-Up Equity Shares Of The Company Issued And Allotted On Rights Basis, Pursuant To Letter Of Offer Dated March 29, 2025.",
+    "doc_id": "106529920",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Intimation of receipt of trading approval for 197 Equity Shares converted from partly paid-upequity shares to fully paid-up equity shares.",
+    "doc_id": "106541431",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — Receipt of request for reclassifica&#1048991;on from'Promoter and Promoter Group' category shareholders to 'Public' category shareholders.",
+    "doc_id": "106541852",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Press Release titled Proposed Reclassification of Mr. Devesh Sachdev & Family from Promoter & Promoter Group to Public Category Shareholders .\".",
+    "doc_id": "106542787",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Fusion Finance Highlights Uttar Pradesh s Strategic Importance as One of India s Largest MFI and MSME Markets: Outlines State Level Priorities\".",
+    "doc_id": "106546486",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 27, 2026.",
+    "doc_id": "106546932",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 27, 2026.",
+    "doc_id": "106546935",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548528",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Action(s) initiated or orders passed — The company is receipt of an order dated March 16, 2026 issued by Registrar of Companies ROC, Delhi, for adjudication of the penalty, as per detailed disclosure enclosed",
+    "doc_id": "106558619",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 20, 2026.",
+    "doc_id": "106562645",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106562651",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 31, 2026.",
+    "doc_id": "106576282",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Ms Remika Agarwal as Non- Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576297",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Retirement — Retirement",
+    "doc_id": "106576302",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — the receipt of trading approval for 3626 Equity Shares converted from partly paid-upequity shares to fully paid-up equity shares.",
+    "doc_id": "106581101",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Intimation of receipt of trading approval for 3,14,391 Equity Shares converted from partly paid-up equity shares to fully paid-up equity shares.",
+    "doc_id": "106599994",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106602904",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Fusion Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625721",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106625727",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Amendments in Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information pursuant to provisions of Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106625800",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release in relation to Financial Results for the Quarter and Financial Year ended March 31,2026.\".",
+    "doc_id": "106625805",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Grant of Stock Options - Disclosure under Regulation 30 and Regulation 51 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106625812",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106638194",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Cessation — Cessation of Ms Ratna Dharashree Vishwanathan as Non- Executive Independent Director of the company w.e.f. May 23, 2026.",
+    "doc_id": "106638210",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — The Company is in receipt of an order passed by the Income Tax Appellate Tribunal, (ITAT) New Delhi for dismissal of the appeal filed by the Income Tax Officer (ITO) under the Income Tax Act, 1961.",
+    "doc_id": "106652894",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Second Reminder cum Forfeiture notice in respect of first and final call on the outstanding partly paid-up equity shares of the company issued and allotted on rights basis, pursuant to letter of offer dated march 29, 2025'.",
+    "doc_id": "106666020",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682368",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682369",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Intimation of receipt of approval of the application for Reclassification of Promoter/Promoters Group shareholders under Regulation 31A of SEBI LODR Regulations, 2015",
+    "doc_id": "106686192",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693738",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106714018",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Fusion Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734781",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release \".",
+    "doc_id": "106734841",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — Grant of ESOP - Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106735450",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Key Managerial Personnel (KMP s) of our Company are authorized to determine materiality of an event or information and make disclosures to stock exchange(s).",
+    "doc_id": "106735518",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106736837",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "News Verification — The Exchange has sought clarification from Fusion Finance Limited with respect to recent news item captioned Fusion Finance aims to cut microfin share, offer larger retail loans. The response from the Company is awaited.",
+    "doc_id": "106739189",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "News Verification — The Exchange has sought clarification from Fusion Finance Limited with respect to recent news item captioned Fusion Finance aims to cut microfin share, offer larger retail loans. The response from the Company is attached.",
+    "doc_id": "106740850",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746170",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106769000",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Transfer of stressed loan portfolio to Asset Reconstruction Company'.",
+    "doc_id": "106775505",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 15, 2026.",
+    "doc_id": "106781064",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Ms Chinmayi Trivedi as Chief Human Resource Officer of the company w.e.f. September 15, 2026.",
+    "doc_id": "106781075",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Cessation — Cessation of Mrs Pooja Mehta as CHRO of the company w.e.f. September 15, 2026.",
+    "doc_id": "106781076",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Grant of ESOP - Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106781079",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106781585",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Cessation — Cessation of Mrs Priyanka Seth Wadhera as Chief Strategy Officer of the company w.e.f. September 25, 2026.",
+    "doc_id": "106794549",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798959",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Details of Compliance Officer and Registrar to an Issue and Share Transfer Agent of the Company'.",
+    "doc_id": "106808341",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Fusion Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840017",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press Release in relation to Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106840064",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Forfeiture — Forfeiture",
+    "doc_id": "106863883",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — Machine readable file of Outcome of Board Meeting and Financial Results for guarter and half year ended September 30, 2026'.",
+    "doc_id": "106864834",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106867712",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106876829",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — the receipt of trading approval for 1000 Equity Shares converted from partly paid-up equity shares to fully paid-up equity shares",
+    "doc_id": "106878120",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Fusion Finance is a non-bank lender. Most of its book is microfinance: Joint Liability Group (JLG) loans to women entrepreneurs in rural and semi-rural India, through 1,475 branches with 19 lakh+ active customers. A smaller second vertical makes secured MSME loans (loans against property) in Tier 3 and 4 towns. At September 30, 2026 total AUM was ₹8,007 crore, of which MSME was ₹828 crore (about 10%) and microfinance the rest; the documents give no split of income by segment. Q2 FY27 total income was ₹486 crore and profit after tax ₹86 crore, after a loss-making FY26 that management calls 'a year of stabilization'.",
+  "new": [
+   {
+    "name": "Secured MSME business loans (loan against property)",
+    "kind": "business_line",
+    "what": "Fusion diversified into MSME loans in 2019. Management now calls this 'a key growth driver', expanding it by using the existing microfinance branch network (about 50 microfinance branches are to be used for MSME) and by entering Tamil Nadu. It has introduced collateral-backed loans of up to ₹25 lakh in focused states. In November 2026 the Board raised MSME ticket-size limits further. This matters because it moves the company toward larger secured loans and away from pure microfinance concentration.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2019 (diversified to MSME loans); being scaled as a priority from FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "MSME is emerging as a key growth driver, supported by the MFI branch infra and strategic expansion into Tamil Nadu.",
+     "market": null
+    },
+    "numbers_note": "MSME AUM was ₹828 crore at Sep 30, 2026 (about 10.3% of total AUM of ₹8,007 crore), up from ₹796 crore at Jun 30, 2026. Q2 FY27 MSME disbursements were ₹118 crore against ₹98 crore in Q1 FY27; the company says disbursement grew about 21% in Q2 FY27. No MSME revenue figure is stated. The MSME footprint fell from 90 branches in 8 states (Q1) to 86 branches in 7 states (Q2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MSME is already about 10.3% of AUM (₹828 crore of ₹8,007 crore), and management names it a key growth driver. However, its share of AUM was also about 10.3% at June 2026 (₹796 crore of ₹7,702 crore), so it is not yet gaining share. Its revenue share is not stated and may be lower than its AUM share if secured loans carry lower yields.",
+    "earnings_effect": "Not stated in figures. Management says using the existing MFI branch footprint gives 'capital-efficient growth and strong operating leverage'.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "MSME is emerging as a key growth driver, supported by the MFI branch infra and strategic expansion into Tamil Nadu."
+     },
+     {
+      "doc": "P1",
+      "quote": "Scaling the MSME franchise, with disbursement growing by ~ 21% in Q2FY27."
+     },
+     {
+      "doc": "F074",
+      "quote": "The Board approved the enhancement of the Company's MSME lending ticket size limits from 225 lakhs to 250 lakhs."
+     }
+    ],
+    "watch": "MSME's share of AUM has been flat at about 10%, and its branch and state count shrank in Q2, so faster growth is still to be proven."
+   },
+   {
+    "name": "Premium JLG loans up to ₹1 lakh",
+    "kind": "product",
+    "what": "This is a higher-ticket group loan of up to ₹1 lakh, aimed at better-off microfinance customers earning ₹3 to 6 lakh a year. It is a step up from the core small-ticket loans. Loans of ₹1 lakh or more appeared in the ticket-size mix for the first time in September 2026, at 3% of Fusion customers, against 0% in every earlier quarter shown.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown in the Q2 FY27 presentation (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ticket-size table shows the >=100k bucket at 3% of Fusion customers in Sep'26, against 0% in Jun'26. No AUM or income figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is that 3% of customers held loans of ₹1 lakh or more at Sep'26. There is no stated revenue, AUM or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Premium JLG Loans up to Rs 1 lakh for customers earning Rs.3 to 6 lakhs per annum."
+     }
+    ],
+    "watch": "Larger unsecured group loans raise the exposure per borrower, which could hurt asset quality if not tightly underwritten."
+   },
+   {
+    "name": "Individual loan product with MSME oversight",
+    "kind": "product",
+    "what": "This is a new individual (non-group) loan product, run with MSME oversight. The Q1 FY27 presentation said it 'will be launched'; the Q2 FY27 presentation says it has been launched. No volumes are disclosed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched between August and November 2026 (planned in P2, launched per P1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no AUM, disbursement or target for this product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Individual Loan Product with MSME oversight launched."
+     },
+     {
+      "doc": "P2",
+      "quote": "Individual Loan Product with MSME oversight will be launched."
+     }
+    ],
+    "watch": "There is no disclosure of size or credit performance yet."
+   },
+   {
+    "name": "In-house AI platform (AI Centre of Excellence, Fusion Vaani, Fusion Drishti)",
+    "kind": "technology",
+    "what": "The company is building its own AI tools for onboarding, underwriting, collections and fraud detection. These include Fusion Vaani, an in-house voice AI calling platform going live by end-November, and Fusion Drishti, an AI fraud detector that analyses Video PD recordings. Alongside this it is rolling out new LOS/LMS platforms (live in about 150 branches, the rest in H2 FY27). The company reports 10 Mn+ customers reached via AI.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Highlighted from FY27 presentations (August and November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fusion Vaani going live by end-November; remaining LOS/LMS branches to be rolled out in H2FY27",
+     "market": null
+    },
+    "numbers_note": "The Q1 FY27 deck cited a 74% reduction in call charges from AI. No capex figure is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost and risk tool, not a revenue line, so it adds no direct sales.",
+    "earnings_effect": "Management says it lowers per-call cost and vendor dependency and strengthens fraud and risk controls. P2 cites a 74% reduction in call charges.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our own voice AI calling platform, built end to end by the in-house team. It lowers per-call cost and vendor dependency while giving consistent, scalable call coverage."
+     },
+     {
+      "doc": "P1",
+      "quote": "Building an in-house AI Center of Excellence to drive automation, strengthen risk controls, and scale AI innovation."
+     }
+    ],
+    "watch": "The savings are not quantified against the ₹210 crore quarterly opex base, and the key tools were still in pilot or due to go live."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Industry-wide borrower deleveraging under tighter lending guardrails. The share of Fusion borrowers with 3 or more other lenders fell from 31.5% (Mar'24) to 5.8% (Sep'26), and credit cost fell about 65% year on year to ₹39 crore.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Leading industry wide deleveraging with risk guardrails calibrated tighter than industry norms."
+   },
+   {
+    "condition": "Approval under the government Credit Guarantee Scheme for MFIs (CGS MFI 2.0), which the company says lowers its funding cost and lets it price more competitively.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Received approval under the Credit Guarantee Scheme (CGS MFI 2.0), unlocking lower cost of fund and more competitive pricing proposition to accelerate customer acquisition and business growth."
+   },
+   {
+    "condition": "Floods in five states disrupted disbursement in Q2 FY27. Average monthly disbursement fell 5% quarter on quarter to ₹536 crore; management says it has since normalized.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Across Five states in Q2 FY27, floods disrupted customer access and business activity, collections were prioritized, with disbursement now normalized to normal run rates."
+   }
+  ],
+  "summary": "Fusion remains mainly a rural women's microfinance lender, recovering from a loss-making FY26: Q2 FY27 PAT was ₹86 crore, GNPA 1.6% and credit cost down 65% year on year. The most meaningful 'new' element is the push to scale secured MSME lending, an adjacent line started in 2019 that is now about ₹828 crore, or roughly 10% of the ₹8,007 crore AUM. Management calls it a key growth driver, and the Board raised MSME ticket-size limits in November 2026, but its share of AUM has been flat at about 10% and its revenue contribution is not disclosed. Smaller new products are a premium JLG loan of up to ₹1 lakh (3% of customers at Sep'26) and a newly launched individual loan product, neither of them sized. The in-house AI and LOS/LMS rollout is a cost and risk lever rather than a revenue source. The industry backdrop of borrower deleveraging under guardrails and CGS MFI 2.0 credit-guarantee approval is supportive of asset quality and funding cost. Nothing here is new to the company in the sense of a new industry; all of it is an adjacent extension still to prove it can shift the mix. The five call 'transcripts' in the pack contain only cover letters with links, so no management commentary from the calls could be used.",
+  "nothing_new_because": null
+ }
+}

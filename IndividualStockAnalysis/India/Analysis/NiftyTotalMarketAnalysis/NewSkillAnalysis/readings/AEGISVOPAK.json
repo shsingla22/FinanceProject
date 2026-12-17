@@ -1,0 +1,759 @@
+{
+ "symbol": "AEGISVOPAK",
+ "stamp": "9a0876da53f77c9465021656307f1d65",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:59:57",
+ "usage": {
+  "input": 115560,
+  "output": 19501,
+  "seconds": 148
+ },
+ "cost_usd": 0.85226,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 987.0,
+   "sales_prev_ttm_cr": 801.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 271.0,
+   "sales_growth_latest_quarter": 0.1681034482758621,
+   "opm_pct": 78.0,
+   "industry": "Oil Storage & Transportation",
+   "broad_industry": "Oil",
+   "market_value_rank": 273
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854530",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749498",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106663347",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521070",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437100",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731433",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-30",
+    "title": "Investor presentation",
+    "doc_id": "106648780",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2025.",
+    "doc_id": "106460769",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Issue of Securities — issuance of Non-Convertible Debentures ( NCDs ), for an amount upto Rs. 1030,00,00,000 on a Private Placement basis",
+    "doc_id": "106460772",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR Regulations is attached.",
+    "doc_id": "106479212",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Agreements — Execution of Share Purchase Agreement in relation to the purchase of Equity shares of HALPG from AGPL and Vopak.",
+    "doc_id": "106486378",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 05, 2026.",
+    "doc_id": "106487245",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Aegis Vopak Terminals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511610",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106513791",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Retirement — Retirement of Senior Management Personnel of the Company",
+    "doc_id": "106521625",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Agreements — Aegis Vopak Terminals Limited has informed the Exchange that the Company, ALL, AGPL, Itochu , HALPG and Vopak have entered into deed of adherence as per terms and conditions of SPA.",
+    "doc_id": "106534674",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026.",
+    "doc_id": "106570004",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Sale or disposal — Sale of 10% of the equity stake of Aegis Terminal (Pipavav) Limited, its Subsidiary Company to Itochu Corporation.",
+    "doc_id": "106570045",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Agreements — Execution of Deed of Assignment.",
+    "doc_id": "106570473",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Agreements — the execution of Share Purchase Agreements and Shareholders Agreement.",
+    "doc_id": "106572678",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106629492",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Aegis Vopak Terminals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645571",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — the re-appointment of M/s. Natwarlal Vyapari & Co. LLP as the Internal Auditors for the financial year 2026-27.",
+    "doc_id": "106645618",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Key Performance Indicators ( KPIs ) of the Company for the Quarter and Financial year ended March31, 2026.",
+    "doc_id": "106645826",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — addition in role and responsibilities of Mr. Sukumar Nandi, SMP of the Company.",
+    "doc_id": "106683032",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Date of payment of Final dividend'.",
+    "doc_id": "106687224",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106697089",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Aegis Vopak Terminals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726509",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Aegis Vopak Terminals Limited has informed the Exchange Intimation about revised Outcome of Board Meeting held on August 05, 2026",
+    "doc_id": "106727156",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Agreements — Agreement",
+    "doc_id": "106729151",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Agreements — Agreement",
+    "doc_id": "106729168",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Capacity addition — Capacity addition at Pipavav by Aegis Terminal (Pipavav) Limited (ATPL), subsidiary company.",
+    "doc_id": "106754625",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Agreements — Business Transfer Agreement executed between Aegis Logistics Limited and Aegis Terminal (Pipavav) Limited, subsidiary company.",
+    "doc_id": "106754631",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Incorporation of a wholly owned subsidiary",
+    "doc_id": "106795109",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Aegis Vopak Terminals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828293",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aegis Vopak Terminals (AVTL) owns and operates port tank-storage terminals in India. It stores liquids (petroleum products, chemicals, lubricants and vegetable oils) and LPG for oil marketing companies, multinationals, specialty chemical companies and traders. It earns storage and throughput fees and does not trade the products it stores. The company is a joint venture between Aegis Logistics and Royal Vopak. It has two reported segments. In FY26 gas (LPG) terminalling was 52.3% of revenue and liquid terminalling was 47.7%. In Q1 FY27 liquids were 54.1% and gas 45.9%, after Middle East supply disruptions cut gas revenue 3.5% year on year. Revenue for the latest quarter (Q2 FY27) was ₹271 crore at a 78% operating margin. The CFO also quoted the quarter as ₹217 crore, which appears to be a slip in the T1 transcript.",
+  "new": [
+   {
+    "name": "Ammonia storage terminal at Pipavav",
+    "kind": "business_line",
+    "what": "This is India's first independent ammonia storage and terminalling facility, with 36,000 MT of static capacity. It was commissioned in August 2026 and transferred into subsidiary Aegis Terminal (Pipavav) Ltd from promoter Aegis Logistics on a slump-sale basis. Hindustan Zinc has a 15-year take-or-pay contract for about one-third of the capacity, and ITOCHU bought 10% of the subsidiary. Ammonia is a product the company did not handle before, and management says it earns 2.5 to 3 times the LPG realization per tonne.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Commissioned August 2026 (T2); BTA executed 24 August 2026 (F025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 525,
+     "target": "it would probably be able to do a million tons theoretically. We are not again, like LPG, we are projecting 20% to 25% in the first year.",
+     "market": "CRISIL, as cited by management, sees a supply-demand gap of around 3 million tons by 2029"
+    },
+    "numbers_note": "Capex of USD 50 million is converted by the company itself to about ₹525 crore. AVTL holds 86% of the subsidiary after the ITOCHU sale. The ₹7,000/t distribution margin management also mentioned appears to belong to the group's distribution business, not AVTL's storage fees.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At 20–25% use of a theoretical 1 million t capacity (0.2–0.25 million t) and the stated storage charge of about ₹2,750/t, revenue would be about ₹55–69 crore. That is roughly 6–7% of the ₹987 crore trailing sales.",
+    "earnings_effect": "Management stresses the low ₹525 crore build cost and says 'even if you start at 25% capacity utilization as you begin, you have a huge payback'. Realization per tonne is 2.5–3 times LPG, so this should carry a margin at or above the existing business. It is still in ramp-up.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we have officially commissioned our specialized ammonia storage and terminaling facility at Pipavav with a static storage capacity of 36,000 metric tons, marking an important milestone in our infrastructure expansion journey."
+     },
+     {
+      "doc": "T2",
+      "quote": "but the realizations are 2.5 to 3 times the LPG realization."
+     },
+     {
+      "doc": "T1",
+      "quote": "Storage charges are around close to INR2,750 per metric ton."
+     }
+    ],
+    "watch": "Only about one-third of capacity is contracted, and the first-year utilization of 20–25% is a projection with no revenue yet reported."
+   },
+   {
+    "name": "JNPA greenfield liquid and LPG expansion",
+    "kind": "capacity",
+    "what": "JNPA is a newly added location where AVTL already runs about 101,900 cbm of liquid storage. The company is building 318,100 cbm more liquid storage, 77,286 MT of LPG storage and a 35,000 MT a year LPG bottling plant for about ₹1,675 crore. A further 51,998 MT refrigerated propane tank was approved in Q1 FY27. JNPA liquid capacity earns about twice the company's average rate per cbm, so this is the largest near-term addition to revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Project under way since FY26; bottling plant commissioned 15 October 2026; first ~100,000 cbm liquid phase due Q3 FY27 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1675,
+     "target": "the first phase of this liquid storage expansion, which is about 100,000 cubic meters will be commissioned in the third quarter of this year",
+     "market": null
+    },
+    "numbers_note": "The ₹1,675 crore excludes the separately approved 51,998 MT propane tank, for which no cost is stated. The timing has slipped: in June 2026 (T3) the first phase was due in Q1 FY27 with most capacity running by October, and in November 2025 (T5) part was due before the end of FY26.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "318,100 cbm at the stated JNPA realization of about ₹6,000 per cbm a year gives about ₹191 crore. That is about 19% of the ₹987 crore trailing sales, before any LPG throughput from the new 77,286 MT and 51,998 MT tanks.",
+    "earnings_effect": "Management says higher-realization locations such as JNPA lift liquid EBITDA per cbm and margins. The CFO said the new JNPA and Mumbai capacity are 'again going to further drive up the EBITDA margin'. Note that Mumbai is a parent (Aegis Logistics) asset, not AVTL's.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our larger greenfield expansion in that represents a significant investment of about INR1,675 crores, comprising an additional 318,000 cubic meters of liquids and approximately 77,286 metric tons of LPG storage."
+     },
+     {
+      "doc": "T1",
+      "quote": "As communicated earlier, the first phase of this liquid storage expansion, which is about 100,000 cubic meters will be commissioned in the third quarter of this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "You know JNPA gives you a realization of INR6,000 a year against your average blended rate of INR3,000."
+     }
+    ],
+    "watch": "Commissioning has repeatedly slipped, from FY26 to Q1 FY27 to Q3 FY27, and the ₹6,000 per cbm rate is a current-terminal figure that is not yet proven at three times the capacity."
+   },
+   {
+    "name": "Haldia LPG terminal acquisition (HALPG) – East Coast entry",
+    "kind": "acquisition",
+    "what": "AVTL bought 75% of Hindustan Aegis LPG Ltd from its own promoters, Aegis Gas and Vopak India, completing in early 2026. This added 25,000 MT of LPG storage and a bottling plant at Haldia, the company's first LPG terminal on the East Coast. The terminal has an exclusive terminalling agreement with HPCL to 2038. Throughput has passed 1.5 million t against a design capacity of 2.5 million t, and an HPCL pipeline to Panagarh is expected to add volume.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "SPA signed 2 January 2026 (F004); consolidated from Q4 FY26 with FY25 and FY26 restated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "The capacity most we can do is 2.5 million.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,000 crore is management's description of the Haldia asset purchase value (T4). Haldia revenue is not reported separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says the LPG tariff is the same across terminals at about ₹1,175–1,200/t. On that basis, more than 1.5 million t implies about ₹180 crore a year (about 18% of ₹987 crore). Full use of 2.5 million t would imply about ₹300 crore. The Panagarh pipeline was said to add about 0.25 million t.",
+    "earnings_effect": "Not stated separately. LPG terminalling EBITDA was guided at a shade over ₹1,100 per tonne.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Now, this acquisition brings 25,000 metric -- an additional 25,000 metric tons of LPG storage capacity at Haldia, marking AVTL's entry into the East Coast market."
+     },
+     {
+      "doc": "T4",
+      "quote": "Now, we are very close. We are getting very close to the capacity of throughput that we can do there. We have already crossed 1.5 million."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have already bought Haldia assets at INR1,000 crores."
+     }
+    ],
+    "watch": "The HPCL agreement is exclusive but not take-or-pay, so volumes depend on HPCL's own market share. The deal was a related-party purchase from the promoters."
+   },
+   {
+    "name": "New cryogenic LPG terminals at Pipavav and Mangalore",
+    "kind": "capacity",
+    "what": "A 48,000 MT cryogenic LPG terminal at Pipavav and an 82,000 MT one at Mangalore were commissioned in mid-2025. Mangalore is a new LPG location for the company. Management says the two can handle about 4 million t and 6 million t a year respectively. Together with VLGC capability at Kandla, they drove gas throughput from 3.3 to 3.9 million t in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "June/July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We like to at least grow in our volumes 25% yearon-year every year.",
+     "market": null
+    },
+    "numbers_note": "Revenue for these two terminals is not reported separately. Gas segment revenue was ₹482.6 crore in FY26, up 8.6%. In T5 management said the Pipavav terminal was transferred at about ₹600 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (about 10 million t a year combined) but no terminal-level throughput or revenue. Gas as a whole is already about half of sales.",
+    "earnings_effect": "Gas EBITDA per tonne dipped to 'a shade under 1100' versus about ₹1,200 while the new terminals ramped. Management expects it to recover as throughput turns rise.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I have also commissioned two very big cryogenic terminal last year at Pipavav 48,000 metric tons capable to do 4 million, and at Mangalore 82,000 metric tons capable to do 6 million tons."
+     },
+     {
+      "doc": "T3",
+      "quote": "Gas terminaling was INR482.6 crores, up 8.6% year-on-year, supported by cumulative gas throughput rising from 3.3 million tons in FY25 to 3.9 million tons in FY26."
+     }
+    ],
+    "watch": "Gas revenue fell 3.5% year on year in Q1 FY27 during the Hormuz disruption, so the ramp depends on import volumes and pipeline hook-ups."
+   },
+   {
+    "name": "Pipavav 15-year take-or-pay liquid contract with liquid rail gantry",
+    "kind": "order",
+    "what": "AVTL signed a 15-year take-or-pay agreement with an unnamed large conglomerate to handle more than 0.5 million t a year of petroleum products at Pipavav. The volume will be evacuated through a new liquid rail gantry the company is building. Management says it raises use of existing Pipavav capacity rather than needing new tanks. It was announced in January 2026, with operations expected from around the end of calendar 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced January 2026 (T4); operations expected by end of CY2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "committed volumes exceeding 0.5 million metric tons per annum",
+     "market": null
+    },
+    "numbers_note": "No contract value or rate is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the volume (more than 0.5 million t a year) is stated. No tariff is given for this business, so it cannot be sized against sales.",
+    "earnings_effect": "Not stated. Because it uses existing tanks, it should add revenue with little new capacity cost, but the documents give no figure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have secured a 15-year take-or-pay agreement with a leading conglomerate for petroleum product handling, with committed volumes exceeding 0.5 million metric tons per annum."
+     },
+     {
+      "doc": "T2",
+      "quote": "When we say in Pipavav 0.5 million liquid, that is utilizing our current, already current capacity."
+     }
+    ],
+    "watch": "The customer and economics are undisclosed, and the start depends on the rail gantry being finished on time."
+   },
+   {
+    "name": "LPG bottling and rail-loading (multimodal evacuation) assets",
+    "kind": "capacity",
+    "what": "AVTL is adding evacuation and bottling infrastructure next to its LPG terminals so they can turn over volume faster. This includes the 35,000 MT a year LPG bottling plant at JNPA, commissioned on 15 October 2026. It also includes an LPG rail gantry and bottling plant at New Mangalore costing ₹52.5 crore, under a framework agreement with Sea Lord Containers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mangalore framework agreement 30 January 2026 (F007); JNPA bottling plant commissioned 15 October 2026 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 52.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹52.5 crore covers the Mangalore rail gantry and bottling only. The JNPA bottling plant cost is inside the ₹1,675 crore JNPA project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or throughput figure is given for these assets. Their value is in raising throughput at the LPG terminals.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are also developing an LPG rail gantry and bottling infrastructure at new Mangalore Port with an investment of INR52.5 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have reached an important milestone with the commissioning of our LPG bottling plant with an annual capacity of 35,000 metric tons, which we did on October 15 of this year."
+     }
+    ],
+    "watch": "The Mangalore gantry was guided for September 2026 in T4 and its completion is not confirmed in later documents."
+   },
+   {
+    "name": "Liquid capacity additions at Kandla, Kochi and Mangalore",
+    "kind": "capacity",
+    "what": "Outside JNPA, AVTL is adding liquid tanks at existing ports. These are the 94,148 cbm CRL-4 terminal at Kandla (due next financial year), 49,577 cbm at Kochi (early FY28) and a further 60,000 cbm under evaluation at Mangalore. Management targets total liquid capacity rising from 1.7 to 2.2 million cbm this year and close to 3 million cbm next year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Kochi approved Q1 FY27 (F024); Kandla CRL-4 under construction since FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "And liquid, we jump from 1.7 to 2.2 in this year, 2.2 to close to 3 by next year,",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given for these projects in the documents. The 'close to 3' million cbm target includes JNPA. The August 2026 presentation shows 2.1 million cbm including announced capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Kandla 94,148 cbm plus Kochi 49,577 cbm is about 144,000 cbm. At the stated blended rate of about ₹3,000 per cbm a year, that is about ₹43 crore, or roughly 4% of ₹987 crore.",
+    "earnings_effect": "Not stated separately. Liquids are guided toward about ₹3,000 per cbm of EBITDA at the group level.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have a CRL-4 liquid terminal, which will add another 94,148 cubic meters."
+     },
+     {
+      "doc": "F024",
+      "quote": "intends to engage SCL for the construction of storage tanks for liquid products with an aggregate storage capacity of 49,577 cbm"
+     }
+    ],
+    "watch": "These are routine expansions at existing ports, and the 3 million cbm target relies on land parcels and projects not yet announced."
+   },
+   {
+    "name": "Vadhavan port participation",
+    "kind": "geography",
+    "what": "AVTL signed a non-binding MoU to build liquid and gas handling facilities at the proposed Vadhavan port, with a potential outlay of about ₹20,000 crore. Management says this could include LNG, ammonia, LPG and ethane terminals. Nothing has been allotted or built.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "MoU announced November 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20000,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹20,000 crore is a potential outlay under a non-binding MoU, not committed capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no land allotment, timeline or revenue estimate, so it cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have signed a non-binding Memorandum of Understanding to participate in the development of world-class liquid and gas handling facilities with a potential project outlay of approximately INR20,000 crores."
+     }
+    ],
+    "watch": "It is subject to approvals and land allocation and could take years or not happen."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "15-year take-or-pay agreement to handle more than 0.5 million t a year of petroleum products at Pipavav",
+    "customer": "Unnamed large conglomerate",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have secured a 15-year take-or-pay agreement with a leading conglomerate for petroleum product handling, with committed volumes exceeding 0.5 million metric tons per annum."
+   },
+   {
+    "date": null,
+    "what": "15-year take-or-pay contract for about one-third of the Pipavav ammonia terminal, serving the customer's DAP plant",
+    "customer": "Hindustan Zinc",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "we have given on long-term contract to Hindustan Zinc almost one-third of our capacity for a 15-year time period."
+   },
+   {
+    "date": null,
+    "what": "Exclusive LPG terminalling agreement at Haldia, acquired with HALPG",
+    "customer": "Hindustan Petroleum (HPCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The asset is anchored by a long-term exclusive terminaling agreement with Hindustan Petroleum, HPCL, which runs through 2038 and therefore providing strong revenue visibility."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-02",
+    "kind": "acquisition",
+    "with": "Aegis Gas (LPG) Pvt Ltd and Vopak India B.V. (promoter entities)",
+    "what": "Purchase of 75% of Hindustan Aegis LPG Ltd",
+    "opens": "East Coast LPG terminal at Haldia with bottling and an HPCL exclusive agreement",
+    "value_cr": 1000,
+    "doc": "F004",
+    "quote": "the Company has entered into Share Purchase Agreement dated January 02, 2026 with AGPL, Vopak and HALPG in relation to the purchase of Equity shares of HALPG from AGPL and Vopak, representing 51% and 24% respectively of the shareholding of HALPG."
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "partnership",
+    "with": "ITOCHU Corporation",
+    "what": "Sale of 10% of the ammonia subsidiary Aegis Terminal (Pipavav) Ltd, with ITOCHU intending to rise to 25% over three years",
+    "opens": "A Japanese trading-house partner for ammonia sourcing and growth",
+    "value_cr": 80.32,
+    "doc": "F011",
+    "quote": "its subsidiary Company to Itochu Corporation for an aggregate consideration of INR. 80,32,00,000/- (Indian Rupees Eighty Crores and Thirty Two Lakhs Only)."
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "acquisition",
+    "with": "Aegis Logistics Ltd (promoter)",
+    "what": "Business transfer of the 36,000 MT Pipavav ammonia terminal into the AVTL subsidiary",
+    "opens": "Entry into ammonia storage",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "to acquire specialized storage terminal for Ammonia with static capacity of 36,000 MT at Pipavav Port from ALL via slump sale basis on going concern basis"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Larsen & Toubro",
+    "what": "Non-binding MoU to jointly develop ammonia terminals at Kandla for L&T's green ammonia plans",
+    "opens": "A second ammonia location",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have also signed a non-binding Memorandum of Understanding with Larsen & Toubro for the potential joint development of ammonia terminals at Kandla, with discussions progressing towards a formal framework agreement."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Vadhavan port (counterparty not named)",
+    "what": "Non-binding MoU to build liquid and gas facilities",
+    "opens": "A new port location",
+    "value_cr": 20000,
+    "doc": "T3",
+    "quote": "We have signed a non-binding Memorandum of Understanding to participate in the development of world-class liquid and gas handling facilities with a potential project outlay of approximately INR20,000 crores."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Aegis Logistics Ltd (promoter)",
+    "what": "Framework agreement to build a 51,998 MT refrigerated propane tank at JNPA",
+    "opens": "More LPG capacity at JNPA",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "engage ALL for construction and development of an additional refrigerated double steel wall, full containment, insulated with suspended deck storage tank for propane with capacity of 51,998 MT tank and allied facilities"
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "Sea Lord Containers Ltd",
+    "what": "Framework agreement to build LPG rail loading and a bottling plant at New Mangalore",
+    "opens": "Rail evacuation and bottling at Mangalore",
+    "value_cr": 52.5,
+    "doc": "F007",
+    "quote": "Framework Agreement with Sea Lord Containers Limited (“SCL”) wherein Company intends to engage SCL for setting up and development of infrastructure inter alia, LPG Rail"
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Sea Lord Containers Ltd",
+    "what": "Framework agreement for the Kochi subsidiary to build 49,577 cbm of liquid tanks",
+    "opens": "Liquid capacity expansion at Kochi",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "intends to engage SCL for the construction of storage tanks for liquid products with an aggregate storage capacity of 49,577 cbm"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "New cross-country LPG pipelines connecting to AVTL terminals. Jamnagar–Loni is operational, Kandla–Gorakhpur is nearly complete, and Haldia–Panagarh is due.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As per the latest CRISIL Ratings report, the project is approximately 96% physically complete with the entire 1,958-kilometer main trunk pipeline laid."
+   },
+   {
+    "condition": "Middle East / Strait of Hormuz disruption cut India's LPG import volumes from March 2026",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Volumes were affected from March where it was generally a 50% down."
+   },
+   {
+    "condition": "India is short of LPG storage relative to a 90-day norm",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have around 1 million metric tons of static storage capacity as far as I know in India. That is not even equivalent to 10-day storage."
+   },
+   {
+    "condition": "Expected ammonia supply-demand gap in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "which talks about a supply-demand gap of around 3 million tons by 2029."
+   },
+   {
+    "condition": "Competitors (Petronet, OMCs, JSW Infra) are planning new LPG and propane storage",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "given recently, we have seen comments from Petronet LNG that they plan to build a 3 million ton propane storage at Dahej."
+   }
+  ],
+  "summary": "AVTL is an established port tank-storage company. Most of what is new is capacity and evacuation infrastructure around its liquids and LPG terminals, with one genuinely new product line: ammonia. The Pipavav ammonia terminal (₹525 crore) was commissioned in August 2026 with Hindustan Zinc and ITOCHU behind it. At management's projected 20–25% first-year utilization and about ₹2,750/t storage charge, it could reach roughly 6–7% of the ₹987 crore trailing sales. The largest near-term driver is the ₹1,675 crore JNPA expansion. Its 318,100 cbm of liquid storage at the stated ~₹6,000 per cbm JNPA rate could add around ₹190 crore (about 19% of sales) at higher-than-average margins, but its commissioning has slipped to Q3 FY27. The Haldia LPG acquisition already contributes: more than 1.5 million t of throughput at the ~₹1,200/t tariff implies about ₹180 crore. New cryogenic LPG terminals, pipeline hook-ups and a 15-year Pipavav liquids take-or-pay contract add volume, though gas revenue was hit by the Hormuz disruption in Q1 FY27. Still unproven are ammonia utilization beyond the one-third under contract, the JNPA ramp and timing, and the larger plans (Vadhavan, L&T ammonia at Kandla, inland and strategic storage), which are at MoU or intent stage only.",
+  "nothing_new_because": null
+ }
+}

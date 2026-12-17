@@ -134,17 +134,17 @@ From the documents:
 - *call of 21 Jul 2026* — “Regarding the stress in MSME, yes, it was there -- it is there and it's going to be there because the MSME are depending on mainly on our economy.”
 - *call of 21 Jul 2026* — “The FCNR we have already done 106 million up till now and we have not done any leveraging up till now, but we are in talk and we'll be going forward with that.”
 
-**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 11 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 28 Jan 2026 | CFO: effective | Dhirendra Jain takes over from Avinash Vasant Prabhu (internal); Chief Financial Officer (CFO) of the Bank. resignation | 25 |
+| 28 Jan 2026 | CFO: effective | Dhirendra Jain takes over from Avinash Vasant Prabhu (internal); Chief Financial Officer (CFO). resignation | 25 |
 
-From the filings: “In terms of Regulation 30 and Regulation 51 read with Point No. 7 of Para A of Part A of Schedule III of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, we wish to inform that CA Dhirendra Jain , has been appointed as the Chief Financial Officer (CFO) of the Bank vice CA Avinash Vasant Prabhu .”
+From the filings: “we wish to inform that CA Dhirendra Jain , has been appointed as the Chief Financial Officer (CFO) of the Bank vice CA Avinash Vasant Prabhu .”
 
 ## A newer company
 

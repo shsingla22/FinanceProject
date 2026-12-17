@@ -1,0 +1,945 @@
+{
+ "symbol": "PROTEAN",
+ "stamp": "411e3502fb149abb1e6c357371f77aea",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:21",
+ "usage": {
+  "input": 127146,
+  "output": 14750,
+  "seconds": 118
+ },
+ "cost_usd": 0.8035840000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1059.0,
+   "sales_prev_ttm_cr": 885.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 271.0,
+   "sales_growth_latest_quarter": 0.08400000000000007,
+   "opm_pct": 9.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 1045
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855081",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731285",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641414",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536850",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106479065",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847726",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724166",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Management — change in Management - resignation in senior management",
+    "doc_id": "106454116",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Grant of Employee Stock Options under Protean eGov Technologies Limited - Employee Stock Option Plan, 2017 ( ESOP 2017 )",
+    "doc_id": "106457097",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Management — change in Management - SMP resignation",
+    "doc_id": "106461980",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on December 16, 2025 for transacting urgent business",
+    "doc_id": "106469616",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 16, 2025 for transacting urgent business matters",
+    "doc_id": "106469619",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Management — change in Management - appointment of Additional Director",
+    "doc_id": "106469622",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Acquisition — Acquisition of stake in NSDL Payments Bank Limited",
+    "doc_id": "106469628",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"Press Release for acquisition of stake in NSDL Payments Bank Limited\".",
+    "doc_id": "106469651",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Change in Management — change in designation of Senior Management Personnel",
+    "doc_id": "106475324",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — receipt of contract",
+    "doc_id": "106493833",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Board meeting held on January 16, 2026 for transacting urgent business",
+    "doc_id": "106499511",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 16, 2026 for transacting urgent business",
+    "doc_id": "106499513",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Resignation — Resignation of Mr. Suresh Sethi as Managing Director & CEO of the company w.e.f. April 01, 2026.",
+    "doc_id": "106499521",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — Appointment of Mr. V Easwaran as Interim Chief Executive Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106499523",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Management — change in Management (i) resignation of Mr. Suresh Sethi as MD & CEO w.e.f April 1, 2026 (ii) appointment of Mr. V Easwaran as interim CEO w.e.f April 1, 2026",
+    "doc_id": "106499524",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Protean eGov Technologies Limited with respect to recent news item captioned Protean secures work order of Rs. 25 Crore for Digital Public Infrastructure and services for Ethiopia Agriculture Ecosystem. The response from the Company is awaited.",
+    "doc_id": "106517626",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Protean eGov Technologies Limited with respect to recent news item captioned Protean secures work order of Rs. 25 Crore for Digital Public Infrastructure and services for Ethiopia Agriculture Ecosystem. The response from the Company is attached.",
+    "doc_id": "106517901",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — outcome of circular resolutions passed by the board of Directors on February 3, 2026",
+    "doc_id": "106518332",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Re-appointment of Ms. Aruna Rao (DIN: 06986715) as Non- Executive Independent Director of the company for second term of three years w.e.f. March 31, 2026.",
+    "doc_id": "106518348",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106518353",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — change in Management i.e. Re-appointment of Ms. Aruna Rao as Independent Director for second term of three years",
+    "doc_id": "106518359",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on February 11, 2026",
+    "doc_id": "106530424",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Protean eGov Technologies Limited has submitted to the Exchange, the outcome of Board Meeting for declaring the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530441",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release for Q3FY26\".",
+    "doc_id": "106530501",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Management — change in Management i.e. completion of tenure of Ms. Preeti Mehta as Independent Director w.e.f. close of business hours on 14.02.2026",
+    "doc_id": "106530598",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Cessation — Cessation of Ms. Preeti Mehta (DIN: 00727923) as Non- Executive Independent Director of the company w.e.f. February 14, 2026.",
+    "doc_id": "106530607",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106530629",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Demerger — Demerger",
+    "doc_id": "106546875",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Change in Management — appointment of Chief Information Officer",
+    "doc_id": "106549543",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Demerger — Demerger between Protean Infosec Services Limited ( Demerged Company ) and Protean eGov Technologies Limited ( Resulting Company ) and their respective shareholders and Creditors.",
+    "doc_id": "106554046",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Awarding of order(s)/contract(s) — receipt of order(s)/contract(s) under Maharashtra Value Added Act, 2002 (MVAT) and under MVAT read with the CST ACt, 1956",
+    "doc_id": "106554109",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106557507",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — conference participations",
+    "doc_id": "106631478",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Conference Participation on May 27, 2026",
+    "doc_id": "106631489",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Protean eGov Technologies Limited has submitted to the Exchange, the outcome of Board Meeting for Q4&FY25-26",
+    "doc_id": "106632392",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — change in Management - (1) Appointment of Additional Director (Executive) designated as MD & CEO and KMP; (2) Appointment of Independent Director (Non-Executive)",
+    "doc_id": "106632458",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr. Ajay Rajan as Managing Director & CEO of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106632461",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr. Nandkumar Saravade as Non- Executive Independent Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106632463",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106632474",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release for Q4&FY25-26\".",
+    "doc_id": "106632485",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management - Cessation of interim CEO",
+    "doc_id": "106651545",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Mr. V Easwaran (DIN: 08055728) as the Interim Chief Executive Officer of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651562",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Resignation — Resignation of Mr. Dattaram Mhadgut - EVP & Chief Technology Officer of the company w.e.f. the close of business hours as on June 18, 2026.",
+    "doc_id": "106665611",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Change in Management — change in Senior Management Personnel - Resignation of Chief Technology Officer",
+    "doc_id": "106665614",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — ESOP allotment for June 2026",
+    "doc_id": "106666922",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — Change in Management to re-designate Dr. Harpreet Singh Anand (CHRO) as Chief Human Resources Officer and Chief Growth and Marketing Officer (CHRO & CGMO).",
+    "doc_id": "106669796",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — signing of Memorandum of Understanding with North East Centre of Technology Application and Reach (NECTAR) on July 3, 2026",
+    "doc_id": "106686065",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — ESOP grant to eligible employees",
+    "doc_id": "106692099",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of circular resolution passed by the Board of Directors",
+    "doc_id": "106698677",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Protean eGov Technologies Limited has submitted to the Exchange, the Unaudited Financial Results (standalone & consolidated) for the period ended Jun 30, 2026.",
+    "doc_id": "106724078",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release on Company's Operational & Financial Performance for Q1FY27\".",
+    "doc_id": "106724129",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management - Appointment of Statutory Auditor for first term of five years subject to approval of shareholders",
+    "doc_id": "106724313",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Communication to Shareholders - Tax Deduction at Source (TDS) / Withholding Tax on Final Dividend for FY 2025-26s",
+    "doc_id": "106747326",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106747489",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — letter to shareholders providing weblink for Integrated Annual Report for FY25-26",
+    "doc_id": "106760874",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Allotment of Equity Shares under ESOP Plan'.",
+    "doc_id": "106778044",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Retirement — Retirement of Senior Management Personnel",
+    "doc_id": "106803383",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Mr. Tejas Desai, Executive Vice President - Group Head, Internal Audit of the company w.e.f. October 01, 2026.",
+    "doc_id": "106803408",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in management due to retirement of Senior Management Personnel",
+    "doc_id": "106803438",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Protean eGov Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847695",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on Company Operational & Financial Performance of the company for Q2 & H1 FY 27 \".",
+    "doc_id": "106847772",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — Press Release titled 'Yubi and Protean eGov Technologies join forces to integrate India s trusted digital rails into the credit lifecycle'.",
+    "doc_id": "106854984",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Receipt of Order-In-Appeal from the Office of the Commissioner of Central Tax (Appeals-I), Bengaluru",
+    "doc_id": "106864674",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Press Release titled Protean eGov Technologies Partners with UP Police for Digital Modernization; Strengthening Data Security and Digital Policing'.",
+    "doc_id": "106868777",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Protean eGov Technologies builds and runs India's digital public infrastructure for government and for regulated financial firms. It earns fees for issuing PAN tax cards and running the tax information network. It is the central record-keeping agency for the national pension schemes NPS, APY and UPS. It also sells identity services (eKYC, Aadhaar authentication, online PAN verification, eSign) and runs a growing set of 'new initiatives': government RFP projects, Aadhaar Seva Kendras and enterprise products. In Q2 FY27, revenue of ₹271 crore split into Tax Services ₹121 crore (about 45%), CRA Services ₹80 crore (about 30%), Identity Services ₹27 crore (about 10%) and New Initiatives ₹42 crore (16%). For H1 FY27, new initiatives were 16% of revenue, up from 12% a year earlier.",
+  "new": [
+   {
+    "name": "Aadhaar Seva Kendra network for UIDAI",
+    "kind": "business_line",
+    "what": "Under a UIDAI mandate, Protean is setting up and running physical Aadhaar enrolment and update centres across India, mandated at 192 centres. It is paid monthly on transaction volumes as a managed service. As of October 2026, 187 centres were live, and management says the heavy set-up investment is over. Full-scale revenue was expected from around February–March 2027. At the bid estimate of about ₹200 crore a year, this is the largest single new revenue stream against roughly ₹1,059 crore of trailing sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First 34 centres operational in Q3 FY26 (by February 2026); 44 by May 2026, 102 by July 2026, 187 by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about INR 200 crores a year once fully rolled out, 'as per bid estimate'; quarterly revenue run rate to rise by INR 40 to 50 crores",
+     "market": null
+    },
+    "numbers_note": "Project revenue is not disclosed separately; it sits inside New Initiatives. The CFO said property, plant and equipment rose from ₹63 crore (March 2026) to ₹150 crore (September 2026), reflecting investment in the ASK project. In FY26 the company said it would add about 2,000 entry-level employees for the centres.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated bid estimate of about ₹200 crore a year is roughly 19% of trailing sales of ₹1,059 crore. It would be a little less against a larger revenue base in three years.",
+    "earnings_effect": "Lower margin than the platform businesses. The CFO said these centres 'are not EBITDA accretive' but will give 'sustainable stable margins'. Costs ran ahead of revenue during rollout, and management expects revenue to exceed costs over the next couple of quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With 150 Aadhaar Seva Kendra’s open till September and 187 out of the mandated 192 ASK centres live as of October’26, the major investments are all behind us"
+     },
+     {
+      "doc": "T4",
+      "quote": "Yes, it's 5 years, yes. So, per year, it will be INR 200 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "these are not EBITDA accretive, but at least they will generate sustainable stable margins in the business."
+     }
+    ],
+    "watch": "The ₹200 crore figure is a bid estimate, and the CFO said 'we have to see how the volumes drives in the sector', so footfall per centre is still unproven."
+   },
+   {
+    "name": "Government DPI turnkey projects (CERSAI CKYCRR 2.0, Bima Sugam, state registries)",
+    "kind": "business_line",
+    "what": "Protean acts as system integrator for large national platforms. These include rebuilding the central KYC registry (CKYCRR 2.0) for CERSAI, building the Bima Sugam insurance marketplace, and smaller state work such as Arunachal Pradesh's family registry. Revenue is recognised on effort during a roughly two-year build, then on multi-year maintenance. Management says the CKYCRR 2.0 build is nearing completion. These projects, with the ASKs and new products, lifted New Initiatives to ₹84 crore in H1 FY27, up 56%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Projects won over FY25–FY26; contributing revenue from FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": null,
+     "target": "New businesses 'should constitute about 25% of our total revenue in 2 to 3 years'",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore order value is for Bima Sugam only, covering implementation and support over roughly 4–6 years. No value is given for CERSAI. The New Initiatives segment as a whole was ₹42 crore in Q2 FY27 and ₹84 crore in H1 FY27 (16% of revenue), but that figure also includes the ASKs and new products.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Bima Sugam's ₹100 crore spread over 4–6 years is about ₹17–25 crore a year, roughly 2% of ₹1,059 crore. The documents give no value for CERSAI to add to it.",
+    "earnings_effect": "This was an investment phase. EBITDA carried ₹18 crore (Q1) and ₹10 crore (Q2) of upfront spend on the RFP project, ₹28 crore in H1. Management says this spend is now largely over and reported margins should move towards the underlying ~18%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Q2 and H1 EBITDA numbers carry INR10 crores and INR28 crores respectively of upfront spend and cost inflation on our RFP project, as reflected in increase in employee cost and other expenses, which is spent ahead of the full-year revenue accrual from these projects."
+     },
+     {
+      "doc": "T3",
+      "quote": "Is the entire revenue INR 100 crores is the entire revenue with its implementation and support for, I think, 4 or 5 years, I guess."
+     },
+     {
+      "doc": "T1",
+      "quote": "One thing to keep in mind is that revenue here is project-led, and project revenue often lands in a single quarter."
+     }
+    ],
+    "watch": "Project revenue is lumpy (New Business fell from ₹43 crore to ₹21 crore between Q2 and Q3 FY26), and maintenance-phase revenue is smaller than the build phase."
+   },
+   {
+    "name": "Bundled BFSI onboarding journeys (eSignPro, RISE with Protean, CKYC on-ramps, account aggregator)",
+    "kind": "product",
+    "what": "Protean is moving from selling single identity API calls to selling banks, NBFCs and insurers a single integrated onboarding journey. That journey covers KYC, account-aggregator data, analytics, document signing and stamping, and CKYC reporting, priced per journey rather than per call. eSignPro signed more than 25 enterprise customers in its first quarter of full monetisation. Protean has also signed 20+ mandates, with 30+ more in the pipeline, to connect regulated entities to the new CKYC registry. Identity Services revenue grew 24% year on year to ₹27 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "eSignPro and RISE with Protean launched in FY26; full monetisation of eSignPro from Q2 FY27; bundled strategy set out in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Today, if I am making X, the opportunity could be to make, say 3X, 5X, or 20X right?'",
+     "market": "Banks' spend on building and managing onboarding journeys; almost 9,000 regulated entities will need to connect to the modernised CKYC registry"
+    },
+    "numbers_note": "No separate revenue is given. Identity Services (₹27 crore in Q2 FY27) contains part of this, and some sits in New Initiatives.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives customer counts (25+ eSignPro clients; 20+ CKYC mandates signed and 30+ in the pipeline) but no revenue, pricing or target that would size the stream.",
+    "earnings_effect": "Management calls the enterprise pillar 'high-margin' and says it will, on a weighted basis, 'significantly enhance' overall margins. Moving from per-call to per-journey pricing is meant to shift the mix away from pass-through volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "eSignPro, which is our digital documentation suite, signed up more than 25 new enterprise customers in its first quarter of full monetization, including some very marquee BFSI and telecom companies."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have signed 20+ mandates, key mandates already and 30+ in the immediate pipeline on these adjacent value-added offerings for BFSI customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "We move from being priced per API call to being priced per journey and per outcome, which is a fundamentally different conversation on value."
+     }
+    ],
+    "watch": "No revenue or margin has been disclosed, and the CEO declined to give a growth or EBITDA figure, so the higher-margin claim is untested."
+   },
+   {
+    "name": "International DPI-in-a-Box (taking India Stack abroad)",
+    "kind": "geography",
+    "what": "Protean is packaging its Indian platforms (identity, registries, pension, tax, CKYC, agriculture) as a modular 'DPI-in-a-Box' to sell to foreign governments. It plans a partnership-led, capital-light approach, and has given the international business dedicated leadership. It won a ₹25 crore contract to build Ethiopia's agriculture DPI, and says it holds 4 international mandates across 3 markets. Management says an overseas mandate can be many times the size of an Indian one.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Ethiopia work order received January 9, 2026; strategy re-emphasised from August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 25,
+     "capex_cr": null,
+     "target": "'international business will be one of the significant contributors to our revenue in the time to come'",
+     "market": null
+    },
+    "numbers_note": "₹25 crore includes taxes and is spread over 2 to 3 years, covering design, development and maintenance.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only valued order, ₹25 crore over 2–3 years, is about ₹8–12 crore a year, roughly 1% of ₹1,059 crore. Larger potential is asserted but not quantified.",
+    "earnings_effect": "Management describes international as a 'high-revenue, high-margin' opportunity. It also says setting up JVs, branches and infrastructure abroad will require cash.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The contract is valued at INR 25 crore (including taxes)."
+     },
+     {
+      "doc": "T4",
+      "quote": "With this engagement, we have now secured 4 international mandates across 3 markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "The international mandate, what I get for, say, INR 100 crores here could easily be a USD 100 million mandate overseas."
+     }
+    ],
+    "watch": "In May 2026 management said foreign decision-making had slowed because of the war and supply-chain situation, and no new overseas win has been announced since Ethiopia."
+   },
+   {
+    "name": "AgriStack data monetisation for lenders and insurers",
+    "kind": "business_line",
+    "what": "Protean built the central AgriStack for the Ministry of Agriculture, which links farmer, land, soil and crop registries, and 11 crore farmer IDs have been created. Management wants to sell API access to banks, NBFCs and insurers for farm lending and crop insurance. That requires the government to open the stack to the ecosystem, which has not yet happened.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Stack delivered; monetisation awaiting government opening (as of November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Banks spend INR 9,000 crore to INR 11,000 crore annually buying priority sector lending certificates"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is a cost pool on the banks' side (₹9,000–11,000 crore a year), not a revenue estimate for Protean, and there is no timeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The central AgriStack that we built for the Ministry of Agriculture has gained significant momentum with 11 crores Farmer IDs have been created ahead of schedule."
+     },
+     {
+      "doc": "T1",
+      "quote": "Just to give you some sense, banks spend between INR 9,000 crore to INR 11,000 crores annually on buying priority sector lending certificates."
+     },
+     {
+      "doc": "T1",
+      "quote": "I won't have the timeline, to be frank. It is something which is in the government hand"
+     }
+    ],
+    "watch": "Everything depends on the Ministry opening the stack and on how commercial access is priced, and neither has been decided."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "UIDAI mandate to set up and run Aadhaar Seva Kendras across India (192 centres); bid estimate about ₹200 crore a year over 5 years",
+    "customer": "UIDAI",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Key project win we talked about earlier also include Bima Sugam and Aadhaar Seva Kendra mandate from UIDAI, and a strategic mandate to build an AI-powered digital agriculture platform for Ethiopia."
+   },
+   {
+    "date": null,
+    "what": "Bima Sugam insurance marketplace platform: implementation plus support",
+    "customer": "Bima Sugam",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Is the entire revenue INR 100 crores is the entire revenue with its implementation and support for, I think, 4 or 5 years, I guess."
+   },
+   {
+    "date": "2026-01-09",
+    "what": "Digital Public Infrastructure for Ethiopia's agriculture ecosystem, as system integrator",
+    "customer": "Ethiopia (government agriculture ecosystem)",
+    "value_cr": 25,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "The contract is valued at INR 25 crore (including taxes)."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Arun Parivar Patra state family registry platform: 12 months implementation plus 36 months O&M",
+    "customer": "Government of Arunachal Pradesh",
+    "value_cr": 5.99,
+    "new_segment": false,
+    "doc": "F054",
+    "quote": "The contract is valued at INR 5.99 Crore (including taxes)."
+   },
+   {
+    "date": null,
+    "what": "20+ mandates signed for CKYC on-ramp and bundled offerings with BFSI customers, 30+ more in the pipeline",
+    "customer": "BFSI regulated entities",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have signed 20+ mandates, key mandates already and 30+ in the immediate pipeline on these adjacent value-added offerings for BFSI customers."
+   },
+   {
+    "date": null,
+    "what": "More than 25 new enterprise customers for eSignPro",
+    "customer": "BFSI and telecom companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "eSignPro, which is our digital documentation suite, signed up more than 25 new enterprise customers in its first quarter of full monetization, including some very marquee BFSI and telecom companies."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1500,
+   "as_of": "2026-05-21",
+   "doc": "T3",
+   "quote": "The total outstanding order book as on date stood at more than INR 1,500 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-16",
+    "kind": "acquisition",
+    "with": "NSDL Payments Bank Limited",
+    "what": "4.95% equity stake",
+    "opens": "An anchor bank partner in a regulated setting, to co-create and certify banking technology that can then be sold across BFSI, plus shared distribution networks",
+    "value_cr": 30.2,
+    "doc": "F007",
+    "quote": "Proposal for acquisition of 4.95% equity stake in NSDL Payments Bank (NSDL PB) by making an equity investment of Rs.30.2 crore in NSDL PB."
+   },
+   {
+    "date": "2026-07-03",
+    "kind": "mou",
+    "with": "North East Centre for Technology Application and Reach (NECTAR)",
+    "what": "MoU for joint digital governance, ICT and geospatial projects",
+    "opens": "Government project work in the North Eastern Region",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "has entered into a Memorandum of Understanding (MoU) today i.e. July 3, 2026 with North East Centre for Technology Application and Reach (NECTAR)"
+   },
+   {
+    "date": "2026-11-11",
+    "kind": "partnership",
+    "with": "Yubi",
+    "what": "Integrating Protean's digital rails into the credit lifecycle",
+    "opens": "Distribution of identity and onboarding services into lending workflows",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "Yubi and Protean eGov Technologies join forces to integrate India’s trusted digital rails into the credit lifecycle"
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "mou",
+    "with": "Uttar Pradesh Police",
+    "what": "Five-year MoU on secure data exchange, digital identity, authentication and data management",
+    "opens": "Digital policing and law-enforcement work, a customer class outside its usual tax, pension and BFSI base",
+    "value_cr": null,
+    "doc": "F064",
+    "quote": "has Signed a strategic five-year Memorandum of Understanding (MoU) with the Uttar Pradesh Police"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "PFRDA push to widen pension coverage, with new schemes and a target of 40 crore NPS subscribers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With the concentrated efforts of PFRDA and the ecosystem, that gap is set to narrow, with the NPS ecosystem projected to reach 40 crores subscribers over the next five years"
+   },
+   {
+    "condition": "Revised CRA charge structure with AUM-linked fees, which has held back near-term CRA revenue growth",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the revenue side, CRA grew 2% year-on-year to INR 80 crores, given some of the regulatory pricing impact we had."
+   },
+   {
+    "condition": "PAN 2.0 transition, under which the revenue model for PAN distribution is still unclear",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, very difficult for us to comment at this stage as to how the revenue model on the PAN will evolve in next year."
+   },
+   {
+    "condition": "RBI-led account aggregator interoperability, which levels the field for smaller AA players such as Protean",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But now with the interoperability coming into place, the stage is now equal for everyone"
+   },
+   {
+    "condition": "Geopolitics-driven cost inflation in hardware and project inputs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "In addition, we also saw the margins getting affected by cost inflation driven by ongoing geopolitical tensions, which resulted in higher procurement costs for technology, hardware, white goods and the key inputs required for some of these projects."
+   }
+  ],
+  "summary": "What is new at Protean sits mostly in its 'New Initiatives' segment, which earned ₹84 crore in H1 FY27, 16% of revenue and up 56%; management aims for about 25% of revenue within 2–3 years. The biggest piece is the UIDAI Aadhaar Seva Kendra network: 187 of 192 centres were live by October 2026, and the bid estimate of about ₹200 crore a year is roughly 19% of trailing sales, though at stable rather than margin-accretive margins. Alongside it are government turnkey projects (CERSAI CKYCRR 2.0, Bima Sugam at about ₹100 crore, state registries), which are lumpy and carried ₹28 crore of upfront cost in H1 FY27 that management says is now largely over. The newer and potentially higher-margin bets are still early: bundled BFSI onboarding journeys (25+ eSignPro clients, 20+ CKYC mandates), international DPI-in-a-Box (one ₹25 crore Ethiopia order) and AgriStack monetisation, which awaits a government decision. None of these is sized by revenue, so their claimed margin uplift is unproven. Meanwhile, the core faces near-term pricing pressure in CRA and an unresolved PAN 2.0 revenue model.",
+  "nothing_new_because": null
+ }
+}

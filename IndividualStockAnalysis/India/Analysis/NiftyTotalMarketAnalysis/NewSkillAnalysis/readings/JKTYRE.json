@@ -1,0 +1,820 @@
+{
+ "symbol": "JKTYRE",
+ "stamp": "81ed87536263204d028feafa3a0491d2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:41",
+ "usage": {
+  "input": 69239,
+  "output": 16710,
+  "seconds": 131
+ },
+ "cost_usd": 0.611156,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17233.0,
+   "sales_prev_ttm_cr": 15313.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4841.0,
+   "sales_growth_latest_quarter": 0.20693093991523304,
+   "opm_pct": 7.0,
+   "industry": "Tyres & Rubber Products",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 581
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836366",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743675",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652352",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533347",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826952",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731139",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106450150",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106450167",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Scheme of Arrangement — Order of National Company Law Tribunal, Jaipur Bench dated 20th November 2025 sanctioning the Scheme.",
+    "doc_id": "106451197",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Scheme of Arrangement — Update on the Scheme of Amalgamation",
+    "doc_id": "106456816",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106461023",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — the effectiveness of the Scheme of Amalgamation (Scheme)",
+    "doc_id": "106474187",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"JK Tyre completes merger of Cavendish Industries Ltd., its subsidiary.\".",
+    "doc_id": "106476033",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 6th February 2026",
+    "doc_id": "106524012",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Nand Gopal Khaitan as Non- Executive Independent Director of the company w.e.f. February 09, 2026.",
+    "doc_id": "106524222",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — The Board of Directors at their meeting held today, inter alia , approved expansion for Truck & Bus Radial (TBR) Tyres, All Steel Light Truck Radial (ALSTR) Tyres and Passenger Car Radial (PCR) Tyres of Rs. 1,130 Crore.",
+    "doc_id": "106524368",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106528635",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106550673",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106550676",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Cessation — Cessation of Mr. Shreekant Somany as Non- Executive Independent Director of the company w.e.f. March 16, 2026 upon completion of his tenure.",
+    "doc_id": "106558020",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Report from the Audit Committee of Directors and Independent Directors of the Company certifying distribution of proceeds to eligible shareholders of fractional entitlements pursuant to the Scheme of Amalgamation of Cavendish Industries Ltd. with JK Tyre & Industries Ltd. and their respective shareholders.'",
+    "doc_id": "106564415",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106576946",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Appointment — joining of Shri Mandar Vighnahari Deo as President - India w.e.f. April 14, 2026.",
+    "doc_id": "106589282",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106590595",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — JK Tyre & Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641574",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106641717",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106641974",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106661244",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106696053",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed - Update to our letter dated 11th June 2026.",
+    "doc_id": "106707928",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — JK Tyre & Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730843",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106730865",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Chairman & Managing Director's Statement at the 73rd Annual General Meeting of the Company'.",
+    "doc_id": "106734932",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company- Show Cause Notice",
+    "doc_id": "106816188",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — JK Tyre & Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826586",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106826703",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates. Investment up to AED 4,00,000 (equivalent to approx. Rs. 1.05 Crore) in a Wholly owned subsidiary of the Company to be incorporated in Dubai, UAE.",
+    "doc_id": "106826917",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JK Tyre & Industries makes and sells tyres for trucks and buses, passenger cars, two- and three-wheelers, farm and off-road vehicles. It sells to vehicle makers (OEMs), to the replacement market through dealers and fleets, and abroad, with 9 plants in India and 2 in Mexico through its subsidiary JK Tornel. On a standalone basis in Q2 FY27, the latest call gives the product mix as truck and bus about 56%, passenger radials 28%, 2/3-wheelers 6% and non-truck bias tyres 10%. The market mix was replacement 60%, OEM 30% and exports 10%. JK Tornel in Mexico had FY26 revenue of ₹2,138 crore, and the group's consolidated FY26 revenue was ₹16,384 crore.",
+  "new": [
+   {
+    "name": "₹1,130 crore TBR/ASLTR/PCR capacity expansion",
+    "kind": "capacity",
+    "what": "The Board approved in February 2026 an expansion of truck-bus radial, all-steel light truck radial and passenger car radial capacity. The work is at Vikrant, Laksar and Banmore, costs ₹1,130 crore, and adds about 6.5–7% to capacity. It matters because Indian plants are running above 90% utilisation, so growth in volumes needs new capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approved 6 February 2026 (F010)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1130,
+     "target": "By Q2FY28 (F010); the CFO said in May 2026 it 'will get completed by Q3 of FY28'",
+     "market": null
+    },
+    "numbers_note": "The completion dates differ: F010 says Q2FY28 and the call T3 says Q3FY28. In February (T4) the CFO called this part of a ₹50 billion plan. In May (T3) the ₹4,980 crore plan was described as being in addition to it.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "In T1 the CFO guided an asset turn of about 1 to 1.1 times capex. Applied to ₹1,130 crore, that is roughly ₹1,130–1,243 crore of added turnover. Against last-four-quarter sales of ₹17,233 crore, this is about 6.6–7.2%.",
+    "earnings_effect": "It is funded by internal accruals and debt, and net debt rose to ₹5,696 crore (0.94x equity) by September 2026. Management says the added EBITDA will support the debt. No margin is stated for the new capacity.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the company has decided to further expand its capacities across TBR, ASLTR and PCR categories through expansions at various locations for an aggregate cost of INR 1,130 crores. This will increase our overall capacity by nearly 7%."
+     },
+     {
+      "doc": "T3",
+      "quote": "No, this Rs.1,130 crores will get completed by Q3 of FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "So if it is 1 to 1.1 multiple, then that much of turnover will get added to the future revenues."
+     }
+    ],
+    "watch": "The added revenue depends on the capacity being finished on time and on demand absorbing it while raw material costs squeeze margins and debt rises."
+   },
+   {
+    "name": "₹4,980 crore phased TBR/PCR brownfield expansion",
+    "kind": "capacity",
+    "what": "In May 2026 the Board approved a further phased brownfield expansion of truck-bus and passenger car radial capacity, mainly at the Chennai plant and also at Vikrant. It costs ₹4,980 crore and is meant to raise TBR and PCR capacity by 24%. Together with the ₹1,130 crore project, the total is ₹6,110 crore, planned with roughly 2:1 debt to equity.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Approved 26 May 2026 (F021)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4980,
+     "target": "TBR / PCR by 24%, by Financial Year 2029-30 (F021); 'in phases until 2029' (T3)",
+     "market": null
+    },
+    "numbers_note": "In T2 the MD described the 24% addition as coming over about four years. The CFO said FY27 cash capex across projects would be about ₹1,200 crore. The latest call (T1) says ₹800 crore was spent in H1 and about ₹500 crore more is due in the rest of the year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At the guided asset turn of 1 to 1.1, ₹4,980 crore implies about ₹4,980–5,478 crore of turnover once complete, or about 29–32% of ₹17,233 crore. Because it is phased to FY2029-30, only part of it is likely to be running about three years out.",
+    "earnings_effect": "It is debt-funded in part, and net debt rose by ₹1,251 crore between March and September 2026. Management says higher EBITDA will keep leverage comfortable. No margin is stated for this capacity.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "has approved to undertake further brownfield expansions for PCR and TBR segments at an aggregate cost of Rs.4,980 Cr in phases until 2029. This will increase TBR & PCR capacities by 24%"
+     },
+     {
+      "doc": "T1",
+      "quote": "This is going to be roughly around INR500 crores for the balance period."
+     }
+    ],
+    "watch": "This is a large multi-year spend made while margins are at 7%, so execution, demand and leverage all need to hold."
+   },
+   {
+    "name": "EV-specific tyres (Ranger HPe, JETWAY JUXe)",
+    "kind": "product",
+    "what": "JK Tyre sells EV-specific tyres: Ranger HPe for passenger cars and JETWAY JUXe for commercial vehicles. It has won fitments on electric versions of the Hyundai Creta and Tata Punch, the Renault Duster and the MG Hector Tomahawk. Management says EV volumes grew 24% quarter on quarter in Q2 FY27 and that it leads in electric trucks and buses.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approvals cited from the Q3 FY26 call (February 2026); still growing in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 24,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 24% is quarter-on-quarter EV volume growth in Q2 FY27. No EV revenue or share is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no EV revenue, volume base or target, so its size against ₹17,233 crore of sales cannot be judged.",
+    "earnings_effect": "Not stated. Management notes that EV tyres wear out 5–10% faster than tyres on conventional vehicles, which helps replacement demand.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are proud to share that our EV volumes have surged by 24% over the previous quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "JK Tyre has secured new OEM approvals for supplying EV tyres to Hyundai Creta and Tata Punch for their electric variants."
+     }
+    ],
+    "watch": "The growth is quoted only sequentially and from an undisclosed base, so the size of the business is unknown."
+   },
+   {
+    "name": "Premium passenger tyres (16 inch and above)",
+    "kind": "product",
+    "what": "Larger-rim premium passenger car tyres are a rising share of the passenger mix. They include the Levitas Ultra ultra-high-performance range. Management says about 30% of H1 FY27 passenger volumes were 16 inch and above, and that this segment has grown at about 20% a year.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Mix stated as about 27% a year before the February 2026 call and about 31% at that call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 20% is a CAGR over the past 2–3 years. The 30% is a share of passenger volumes, not of sales. The Q1 call (T2) put it at 35% of PCR sales volumes, so the figures are inconsistent.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Passenger radials are 28% of standalone revenue, and about 30% of passenger volumes are premium. That points to a mid-to-high single-digit share of sales on a volume basis, and the new PCR capacity is aimed at larger rim sizes.",
+    "earnings_effect": "Management calls premiumisation a driver of margin expansion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At JK Tyre, nearly 30% of passenger line volumes sold in H1 are towards premium SKUs i.e. 16 inch & above tyres."
+     },
+     {
+      "doc": "T4",
+      "quote": "where our premiumization is playing an important role in terms of margin expansion."
+     }
+    ],
+    "watch": "The share figures differ between calls (27%, 31%, 35%, 30%), and no revenue is given."
+   },
+   {
+    "name": "Embedded smart tyre for passenger cars",
+    "kind": "technology",
+    "what": "JK Tyre launched a passenger car tyre with an embedded sensor. The sensor tracks air pressure, temperature and air leaks. The company says it is the first in India to do so.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Introduced by the Q3 FY26 call (February 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, volumes or targets are given for the smart tyre.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "JK Tyre had introduced Embedded Smart Tyres for passenger cars to deliver real-time data on tyre operating conditions."
+     }
+    ],
+    "watch": "There is no evidence yet of customer uptake or revenue."
+   },
+   {
+    "name": "Mobility / fleet 'selling miles' service",
+    "kind": "business_line",
+    "what": "JK Tyre runs a fleet management and connected mobility service for commercial vehicles, which it calls 'selling miles'. It is supported by 100+ truck wheels service points and 700+ pitstops. Management says the business is growing at a high double-digit rate.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as ongoing across the FY26–FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give 'high double-digit growth' with no figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or customer numbers are given for the mobility business.",
+    "earnings_effect": "Not stated. Management presents it as an entry barrier against competitors in commercial vehicles.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our Mobility business continues to register high double-digit growth, driven by connected and intelligent solutions."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are very successfully running a fleet management program, and we call it selling miles, which is the mobility solution business"
+     }
+    ],
+    "watch": "Its size and profitability are undisclosed."
+   },
+   {
+    "name": "Expanded OTR (industrial and mining) range",
+    "kind": "product",
+    "what": "JK Tyre launched four new off-the-road tyre types for industrial and mining use. In Q2 FY27 it added further premium and application-specific OTR products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26 (February 2026), extended in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "OTR sales are not broken out. They sit within 'others/non-truck bias' at about 10% of standalone revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Also, four new types of OTR tyres have been launched for industrial and mining applications."
+     },
+     {
+      "doc": "T1",
+      "quote": "JK Tyre has further expanded its OTR range of tyres by introducing premium and application specific products."
+     }
+    ],
+    "watch": "No sales are disclosed, so it is unclear whether this becomes material."
+   },
+   {
+    "name": "Europe / UK exports under new trade agreements",
+    "kind": "geography",
+    "what": "Management is developing Europe-specific products to use the new India–UK and India–EU trade agreements. It already supplies parts of Europe, and in the latest call says it is still evaluating the UK tariff agreement.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FTAs referred to from the Q1 FY27 call (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Exports were 11.93% of standalone FY26 turnover (F023). Europe is not broken out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Europe or UK sales, orders or targets are given. Total exports are about 10–12% of standalone sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are developing and developed many Europe specific SKU’s . So that we will be definitely taking advantage of the welcoming FTA."
+     },
+     {
+      "doc": "T2",
+      "quote": "The recently signed FTAs with several nations including EU, UK etc. augurs well to strengthen India’s exports and trade"
+     }
+    ],
+    "watch": "The company gave no evidence of increased UK orders when asked directly."
+   },
+   {
+    "name": "JK Tornel: US exports, new US/Mexico passenger tyre, Southeast Asia trading",
+    "kind": "geography",
+    "what": "The Mexican subsidiary is recovering from a weak Q1 FY27. It is pushing exports to the US, where Q2 volumes grew at a triple-digit rate quarter on quarter. It is developing a passenger tyre for the Mexican and US markets and starting a trading business that sources from Southeast Asia, alongside an upgradation and modernisation project.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plans stated May 2026; recovery and US export growth reported October 2026",
+    "numbers": {
+     "revenue_cr": 479,
+     "revenue_period": "Q2 FY27 (JK Tornel total revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'you will observe in Q3 and then again in Q4, we are hoping that we will come back to the normal sales, which would be comparable to last year's sales'",
+     "market": null
+    },
+    "numbers_note": "₹479 crore is JK Tornel's total Q2 FY27 revenue, not revenue from the new initiatives. Tornel's FY26 revenue was ₹2,138 crore, and about 40% of Tornel's sales were exports (T4).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for US exports, the new passenger tyre or the trading business, so their incremental size cannot be judged.",
+    "earnings_effect": "Tornel's Q2 FY27 EBITDA was ₹23 crore on ₹479 crore of revenue. No margin is given for the new initiatives.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Additionally, we have identified a new growth opportunity in our trading business through potential sourcing from Southeast Asia and we have already initiated concrete steps in this direction."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are developing a new passenger-line tyre tailored for both Mexican and the US markets"
+     }
+    ],
+    "watch": "Tornel suffered input shortages and a labour slowdown in Q1 FY27, and its recovery is only one quarter old."
+   },
+   {
+    "name": "Dubai trading subsidiary (JK Global Trading FZ Co)",
+    "kind": "geography",
+    "what": "In October 2026 the Board approved setting up a wholly owned subsidiary in Dubai, UAE, to trade tyres, tubes, flaps and related products. Incorporation had only been initiated at the time of the filing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Approved 23 October 2026 (F031)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1.05,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "AED 4,00,000 converted at the filing's own figure of about ₹1.05 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The investment is about ₹1.05 crore, and no sales target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Investment up to AED 4,00,000 (equivalent to approx. Rs. 1.05 Crore) in a Wholly owned subsidiary of the Company to be incorporated in Dubai, UAE."
+     }
+    ],
+    "watch": "No business plan or revenue expectation has been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-27",
+    "what": "New OEM approvals for tyres on new vehicles",
+    "customer": "Tata Motors, Ashok Leyland, Mahindra, Switch Mobility, VECV, Euler Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Further, we have secured new approvals from India’s leading OEMs including Tata Motors, Ashok Leyland, Mahindra, Switch Mobility, VECV, Euler Motors etc. for their new vehicles."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "OEM approvals to supply EV tyres",
+    "customer": "Hyundai (Creta EV), Tata Motors (Punch EV)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "JK Tyre has secured new OEM approvals for supplying EV tyres to Hyundai Creta and Tata Punch for their electric variants."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Original fitment of the 18-inch Ranger HPe EV tyre",
+    "customer": "MG (Hector Tomahawk)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We are delighted to announce that the recently launched MG hector Tomahawk has been introduced on our EV specific tyre viz. Ranger HPe (18 inch size)"
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Original fitment of the Ranger HPe tyre",
+    "customer": "Renault (Duster)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Recently, Renault Duster has also been launched with our Ranger HPe tyre"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-22",
+    "kind": "acquisition",
+    "with": "Cavendish Industries Ltd (subsidiary)",
+    "what": "Amalgamation of the subsidiary into JK Tyre, effective 22 December 2025 from the appointed date of 1 April 2025",
+    "opens": "Brings the former subsidiary's plants directly into JK Tyre. Management cites operational and financial synergies and cheaper working capital.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Cavendish Industries Ltd. (a subsidiary of the Company)stands amalgamatedand dissolved without being wound up."
+   },
+   {
+    "date": "2026-03-05",
+    "kind": "acquisition",
+    "with": "Sunpulse Power Private Ltd",
+    "what": "Acquisition of at least 26% of the equity",
+    "opens": "The purpose is not given in the excerpt shown; the name refers to power.",
+    "value_cr": 5.04,
+    "doc": "F012",
+    "quote": "an investment of Rs.5,04 Crore for acquiring minimum 26% equity shares of Sunpulse Power Private Ltd"
+   },
+   {
+    "date": "2026-03-05",
+    "kind": "acquisition",
+    "with": "FPEL Burning Bright Private Ltd",
+    "what": "Acquisition of 26% of the equity",
+    "opens": "The purpose is not given in the excerpt shown.",
+    "value_cr": 1.53,
+    "doc": "F013",
+    "quote": "investment of Rs 1.53 Crore for acquiring 26% equity shares of FPEL Burning Bright Private Ltd."
+   },
+   {
+    "date": "2026-04-15",
+    "kind": "acquisition",
+    "with": "Roofsol Renewables Five Pvt. Ltd",
+    "what": "Acquisition of 26% of the equity",
+    "opens": "The purpose is not given in the excerpt shown; the name refers to renewables.",
+    "value_cr": 1.31,
+    "doc": "F018",
+    "quote": "approved an investment up to Rs.1.31 Crore for acquiring 260/,equity shares of Roofsol RenewablesFive Pvt. Ltd"
+   },
+   {
+    "date": "2026-08-07",
+    "kind": "acquisition",
+    "with": "STTY RE Banmore Ltd (related party, subsidiary of promoter-group Sago Trading Ltd)",
+    "what": "Acquisition of 26% of the equity",
+    "opens": "The purpose is not given in the excerpt shown; the name refers to Banmore, a JK Tyre plant location.",
+    "value_cr": 1.38,
+    "doc": "F026",
+    "quote": "investment up to Rs.1.38 Crore for acquiring 26% equity shares of STTY RE Banmore Ltd. (formerly known as STFN RE Ltd.)."
+   },
+   {
+    "date": "2026-08-10",
+    "kind": "mou",
+    "with": "National Institute of Engineering, Mysuru",
+    "what": "Industry–academia MoU signed by the R&D centre RPSCOE",
+    "opens": "Joint research in tyre engineering using AI and data-driven methods.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Our Global Tech & Innovation Centre, RPSCOE, has signed an MoU with the National Institute of Engineering, Mysuru, strengthening industry–academia collaboration."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material costs have surged because of the West Asia conflict. They rose about 30% over six months, and management guides a further 4–5% rise in Q3 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Cumulatively, we have seen a staggering 30% increase in the last 6 months."
+   },
+   {
+    "condition": "GST 2.0 reforms and the festive season lifted vehicle and tyre demand, especially OE sales.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India’s business has picked up significant growth momentum post GST 2.0 with an increase in OE sales by 65%, resulting in 32% growth in overall domestic sales on a year-onyear basis."
+   },
+   {
+    "condition": "Industry-wide price increases have allowed JK Tyre to raise realisations by 11–12% in six months, with 4–5% more planned. This only partly offsets the cost increase, and OEM pass-through lags.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So in 6 months, we have been able to increase it by 11% to 12%."
+   },
+   {
+    "condition": "New free trade agreements with the EU and UK could open export markets.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The recently signed FTAs with several nations including EU, UK etc. augurs well to strengthen India’s exports and trade"
+   },
+   {
+    "condition": "Renewal of the USMCA trade agreement supports JK Tornel's exports from Mexico to the US.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Yes, the USMCA agreement has been renewed for 10 years."
+   }
+  ],
+  "summary": "Little at JK Tyre is new to the company. The biggest change is capacity: a ₹1,130 crore expansion of about 7%, due around Q2–Q3 FY28, and a further ₹4,980 crore phased expansion that adds 24% to truck-bus and passenger radial capacity by FY2029-30. At the guided asset turn of 1 to 1.1, these could eventually add ₹6,000 crore or more of turnover against ₹17,233 crore of sales today, though only part of it within three years. Smaller growth lines include EV-specific tyres (volumes up 24% quarter on quarter, with fitments on Hyundai, Tata, Renault and MG EVs), premium 16-inch-plus passenger tyres (about 30% of passenger volumes), embedded smart tyres, a growing fleet-mobility service, OTR products, Europe exports, Mexico-to-US exports, Southeast Asia trading at Tornel and a planned Dubai trading subsidiary. None of these has a disclosed revenue figure. The dominant near-term factor is a roughly 30% raw-material cost surge that cut the consolidated EBITDA margin from 12.9% in Q4 FY26 to 7.1% in Q2 FY27 and pushed net debt up to ₹5,696 crore. The latest call (T1) softened earlier guidance. In August the CFO expected a return to 11–13% margins in H2 and 10–11% for FY27; in October management promised only 'some basic points' of improvement in Q3. Still unproven are whether price increases catch up with costs, whether the expansions earn their capex, and whether the EV and premium lines grow large enough to matter.",
+  "nothing_new_because": null
+ }
+}

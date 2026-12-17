@@ -1,0 +1,625 @@
+{
+ "symbol": "RELAXO",
+ "stamp": "730de830c1dd88d87ba4008ec47ff58a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:25:31",
+ "usage": {
+  "input": 74201,
+  "output": 6972,
+  "seconds": 57
+ },
+ "cost_usd": 0.436244,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2826.0,
+   "sales_prev_ttm_cr": 2645.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 702.0,
+   "sales_growth_latest_quarter": 0.11605723370429244,
+   "opm_pct": 12.0,
+   "industry": "Footwear",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 685
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867340",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653498",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450080",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859315",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742139",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Report on re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106435090",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442028",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Relaxo Footwears Limited has submitted to the Exchange, the Unaudited Financial Results for the quarter and half year ended September 30, 2025",
+    "doc_id": "106442037",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a Press Release on the Unaudited Financial Results of the Company for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106442120",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Report on Re-Lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106464323",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Report on re-lodgement of transfer requests of Physical Shares'.",
+    "doc_id": "106496075",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Relaxo Footwears Limited has submitted to the Exchange, the Unaudited Financial Results for the Quarter and Nine Months Ended December 31, 2025",
+    "doc_id": "106513299",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — Press Release on Unaudited Financial Results of the Company for the Quarter and Nine Months Ended December 31, 2025.",
+    "doc_id": "106513373",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Report on re-lodgement of transfer of physical shares'.",
+    "doc_id": "106539245",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Change in Management — Resignation of Chief Financial Officer of the Company",
+    "doc_id": "106555036",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026 - Appointment of Chief Financial Officer of the Company",
+    "doc_id": "106569963",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — Appointment of Chief Financial Officer of the Company w.e.f. April 1, 2026",
+    "doc_id": "106569974",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Updated Contact Details of the Company's nominated executives under Regulation 30(5) of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106570014",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Appointment of Co-Chief Executive Officers of the Company",
+    "doc_id": "106570053",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — re-designation of Mr. Gaurav Kumaar Dua from Whole-time Director to Co-Chief Executive Officer & Whole-time Director (Co- CEO & WTD) of the Company with effect from April 1, 2026.",
+    "doc_id": "106570066",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — re-designation of Mr. Ritesh Dua from Executive Vice President (Finance) to Co-Chief Executive Officer (Co-CEO) of the Company with effect from April 1, 2026.",
+    "doc_id": "106570081",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Report on lodgement/ re-lodgement of Transfer Requests and Dematerialisation of Physical Shares'.",
+    "doc_id": "106595295",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Newspaper Publication for opening of Special Window for Transfer and Dematerialization of Physical Shares'.",
+    "doc_id": "106598095",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 Appointment of Senior Management Personnel (SMP)",
+    "doc_id": "106608397",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Relaxo Footwears Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645817",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026, investment upto Rs. 2.50 crores by way of subscription to and/or acquisition of equity shares carrying voting rights in a special purpose vehicle.",
+    "doc_id": "106645853",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026, Change in Senior Management Personnel (SMP) of the Company.",
+    "doc_id": "106645868",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release on Audited Financial Results for the quarter and financial year ended on March 31, 2026\".",
+    "doc_id": "106645895",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Intimation regarding report received from Registrar and Share Transfer Agent on lodgement/ re-lodgement of Transfer Requests and Dematerialisation of Physical Shares'.",
+    "doc_id": "106661124",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates on Incorporation of Special Purpose Vehicle Clean Max MUOI Private Limited",
+    "doc_id": "106664464",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — 'report received from Registrar and Share Transfer Agent on lodgement/ re-lodgement of Transfer Requests and Dematerialisation of Physical Shares'.",
+    "doc_id": "106739690",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Relaxo Footwears Limited has submitted to the Exchange, the Unaudited Financial Results for the Quarter ended Jun 30, 2026.",
+    "doc_id": "106741938",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026 - Change in Whole-Time Director, KMPs and SMPs.",
+    "doc_id": "106741955",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — The Board of Directors, at its meeting held today, i.e., August 13, 2026, inter alia, approved the convening of the 42nd AGM and the re-appointment of the Whole-Time Director, KMPs and SMPs.",
+    "doc_id": "106741990",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — current production capacity of the Company s manufacturing plants.",
+    "doc_id": "106742099",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — Press Release on the Unaudited Financial Results of the Company for the quarter ended June 30, 2026",
+    "doc_id": "106742116",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Nomination and Remuneration Committee of the Company at its meeting held today i.e. Thursday, August 13, 2026, approved the grant of 5,03,500.",
+    "doc_id": "106742233",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year ended 2025-26.",
+    "doc_id": "106762273",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — Intimation under Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106762291",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Communication to Shareholders - Intimation on Tax Deduction at Source (TDS) on Dividend.",
+    "doc_id": "106772831",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation — Resignation of Mr Ankit Jain as Company Secretary & Compliance Officer of the company w.e.f. November 03, 2026.",
+    "doc_id": "106802425",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106802607",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106802637",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates on execution of definitive agreements with Clean Max MUOI Private Limited and Clean Max Enviro Energy Solutions Limited.",
+    "doc_id": "106807272",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — report received from Registrar and Share Transfer Agent on lodgement/ re-lodgement of Transfer Requests and Dematerialisation of Physical Shares.",
+    "doc_id": "106809802",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — the acquisition of 26% of the paid-up equity share capital of Clean Max MUOI Private Limited ('SPV').",
+    "doc_id": "106826780",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for Approval of Unaudited Financial Results for the quarter and half ended September 30, 2026.",
+    "doc_id": "106859101",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2026 - Setting up of a footwear manufacturing facility in Kenya through a joint venture, by Subscribing 51% stake in Joint Venture, and execution of definitive agreements.",
+    "doc_id": "106859142",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — Cancellation and Fresh Grant of Employee Stock Options under Phase V of the RFL ESOP Plan 2014.",
+    "doc_id": "106859179",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026.",
+    "doc_id": "106859229",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — report received from Registrar and Share Transfer Agent on lodgement/ re-lodgement of Transfer Requests and Dematerialisation of Physical Shares.",
+    "doc_id": "106875631",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Relaxo Footwears makes and sells mass-market and mid-priced footwear in India under three main brands. In FY26 Sparx was about 40% of revenue, Flite about 35% and Hawaii (Relaxo/Bahamas) about 25% (T2). Open footwear such as slippers and sandals is about 80% of sales and closed footwear about 20% (T1, T3). It sells mainly through general trade, with about 630 distributors and 70,000+ retailers, plus 445 exclusive brand outlets, e-commerce, modern trade and exports to about 37 countries. It makes almost everything in-house at 9 plants, with capacity recalibrated to about 9.1 lakh pairs a day. FY26 revenue was ₹2,702 crore, and sales for the four quarters to September 2026 were ₹2,826 crore.",
+  "new": [
+   {
+    "name": "Kenya manufacturing joint venture with Kenafric (Relaxo Kenafric Footwears Ltd)",
+    "kind": "geography",
+    "what": "Relaxo is setting up its first overseas factory, in Kenya, through a joint venture with Kenafric Group. Total investment is ₹70 crore, and Relaxo will hold 51% for up to ₹35.7 crore, making the venture a subsidiary. The plant will make Hawaii slippers and gumboots and sell them across East Africa first. Until now Relaxo served Africa only by exporting from India, which was held back by import tariffs and unreliable logistics. The board approved the venture and definitive agreements were executed on 13 November 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval and definitive agreements on 13 November 2026; production expected from Q1 FY2027-28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "Capacity we are eyeing at around 50,000 pairs per day. We are going to start around financial year 2027-2028 first quarter.",
+     "market": "As far is potential is concerned, it has huge potential (management, no figure given)"
+    },
+    "numbers_note": "₹70 crore is the total joint venture investment. Relaxo's own share is up to ₹35.7 crore for 51%. No revenue target is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The planned 50,000 pairs a day is about 5.5% of Relaxo's 9.1 lakh pairs-a-day capacity. The plant will make Hawaii slippers and gumboots, which sell at lower prices than the company average, so the sales share should be below the capacity share. This band is an inference from capacity, since no revenue figure is stated.",
+    "earnings_effect": "Not stated. The venture is in its investment phase until production starts in FY28, and Relaxo will consolidate 51% of the results.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are partnering with Kenafric Group to establish a joint venture named Relaxo Kenafric Footwears Limited, with total investment of INR 70 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, no. Capacity we are eyeing at around 50,000 pairs per day. We are going to start around financial year 2027-2028 first quarter."
+     },
+     {
+      "doc": "F043",
+      "quote": "Setting up of a footwear manufacturing facility in Kenya through a joint venture, by Subscribing 51% stake in Joint Venture, and execution of definitive agreements."
+     }
+    ],
+    "watch": "This is Relaxo's first overseas plant, and the documents give no evidence yet on local demand, the partner's execution or the profitability of low-priced slippers in Africa."
+   },
+   {
+    "name": "Push into premium sneakers and sports shoes (Sparx closed footwear, premium Flite and PU)",
+    "kind": "product",
+    "what": "Relaxo is moving its range upmarket into sneakers, sports shoes and athleisure. It is raising the Sparx price ceiling from about ₹1,700–1,800 to ₹2,500–2,800 and launching premium PU and Flite ranges. Sparx shoes are about ₹500 crore of sales and grew 18% in H1 FY27, while the mass Hawaii slipper business is losing volume. To support this, the company split its general trade sales team into a Sparx team and a Hawaii/Flite team from April 2026. It also reconfigured plant lines for fashion-forward footwear, which cut stated capacity from 10.5 to 9.1 lakh pairs a day.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing premiumisation effort. The higher price points, the sales team split (1 April 2026) and the capacity recalibration (13 August 2026) all date from FY27.",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "approximate annual run-rate stated in the November 2026 call",
+     "share_of_sales_pct": null,
+     "growth_pct": 18,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We'll try to grow in double digit in the shoe category and sneakers.",
+     "market": "Sports & Athleisure - Fastest-growing footwear category, expected to expand at ~10% CAGR"
+    },
+    "numbers_note": "The 18% growth is for the six months of H1 FY27. ₹500 crore is the stated figure for Sparx shoes only, against about ₹1,000 crore for the Sparx brand overall.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Sparx shoes at about ₹500 crore are already roughly 18% of trailing sales of ₹2,826 crore. Management aims to keep double-digit growth in this category.",
+    "earnings_effect": "Management says Sparx and Flite can pass on price increases and that premiumisation and the exclusive-outlet mix raise average realisation and gross margin. No margin figure is given for the category, and overall margins are currently under pressure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Around INR 500 crores only shoes, closed footwear."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have grown by 18% in sports shoes, and we try to maintain this in future."
+     },
+     {
+      "doc": "F030",
+      "quote": "Further, in line with evolving market trends, the Company is actively expanding into the fashionable footwear segment."
+     }
+    ],
+    "watch": "Closed footwear has stayed at about 20% of sales for years, and the company admits that competition from D2C brands and differentiated products has intensified."
+   },
+   {
+    "name": "Quick commerce channel (Blinkit, Zepto)",
+    "kind": "customer_class",
+    "what": "Relaxo has started selling through quick-commerce platforms Blinkit and Zepto, alongside its existing e-commerce channels. Management describes the early response as good but gives no figures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mentioned as started in the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or share for quick commerce.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We started with quick commerce also being present in Blinkit and Zepto, where we are getting a good response."
+     }
+    ],
+    "watch": "With no figures disclosed, it is unknown whether this channel is material or profitable."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-13",
+    "kind": "joint_venture",
+    "with": "Kenafric Group",
+    "what": "Joint venture Relaxo Kenafric Footwears Limited to manufacture footwear in Kenya, with Relaxo holding 51%",
+    "opens": "Local manufacturing in Africa that avoids import tariffs, starting with sales across East Africa",
+    "value_cr": 70,
+    "doc": "T1",
+    "quote": "Relaxo will hold 51% majority stake up to INR 35.7 crores investment, making RKFL as subsidiary to RFL."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "acquisition",
+    "with": "Clean Max MUOI Private Limited / Clean Max Enviro Energy Solutions Limited",
+    "what": "Purchase of a 26% stake in a renewable energy SPV, which becomes an associate of Relaxo",
+    "opens": "Captive renewable power under the group captive mechanism for Relaxo's Haryana plants",
+    "value_cr": 2.5,
+    "doc": "F041",
+    "quote": "the Company has, on October 23, 2026, acquired 2,600 equity shares having a face value of Rs 10 each representing 26% of the Paid-Up Equity Share Capital of Clean Max MUOI Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material prices have risen sharply and remain volatile because of the West Asia conflict. Rubber is at a record ₹300 per kg.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "For example, rubber, which has cost INR 300 kg, that is the highest ever."
+   },
+   {
+    "condition": "A statutory minimum wage revision in Haryana raised wages by more than 30% at Relaxo's main manufacturing base.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And secondly was the wages, the increase in Haryana, the wages were more than 30% increase in the wages."
+   },
+   {
+    "condition": "Demand is shifting from mass slippers toward premium sneakers and sports shoes. This helps Relaxo's Sparx and retail channels but hurts its Hawaii volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you are very well aware, whole market is shifting towards the premium portfolio like sneakers and sports shoes."
+   },
+   {
+    "condition": "BIS quality control rules cover only about 10% of the industry, because smaller makers are exempt. Relaxo bears the compliance cost while exempt unorganised players undercut it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Regarding the China matter, the government has put on quality control standards, and that has only affected 10% of the industry."
+   },
+   {
+    "condition": "GST on footwear priced under ₹2,500 was cut from 12% to 5%, which should improve Relaxo's competitiveness against unorganised players. In November 2026 management said the expected tailwind has largely not shown up in volumes.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The rollout of GST 2.0, which reduced tax rate on footwear priced below INR2,500 to 5% has strengthened our competitiveness versus the unorganized sector"
+   }
+  ],
+  "summary": "Little at Relaxo is truly new. It remains a mostly mass-market, open-footwear maker selling through general trade. The one business that is new to the company is a 51%-owned joint venture with Kenafric to make Hawaii slippers and gumboots in Kenya, with ₹70 crore of total investment and 50,000 pairs a day of planned capacity starting in Q1 FY28. That capacity is only about 5.5% of Relaxo's own, so on capacity grounds the venture is likely to add at most a few percent of sales. The larger shift is the push into premium sneakers and sports shoes: Sparx shoes are about ₹500 crore, roughly 18% of trailing sales, growing 18% in H1 FY27, and plant lines have been reconfigured for fashion footwear. The industry backdrop has turned against the company, with record raw material costs and a 30%+ Haryana wage increase forcing 15–18% price rises. Those price rises have led to falling Hawaii volumes and an EBITDA margin of 12.2% in Q2 FY27. Management's outlook has also weakened: in May 2026 it targeted about 1 percentage point of FY27 margin expansion and 4–5% volume growth, but by November it said margins would stay under pressure, and the GST-cut tailwind has not shown up in volumes. Unproven are the profitability of the premium mix, whether volumes recover after the price rises, and the execution of the Kenya plant.",
+  "nothing_new_because": null
+ }
+}

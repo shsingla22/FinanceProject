@@ -166,7 +166,7 @@ From the documents:
 - *call of 30 May 2026* — “Talking about the gold price duty, gold duty was initially set at 15%, later reduced to 6%, and has now been raised again to 15%.”
 - *call of 30 May 2026* — “Thus, with the volume of weddings increasing by approximately 7% to 8% annually, the gold jewellery industry is also advancing and expanding at a corresponding pace.”
 
-**Across the industry** (Gems, Jewellery And Watches): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Gems, Jewellery And Watches): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

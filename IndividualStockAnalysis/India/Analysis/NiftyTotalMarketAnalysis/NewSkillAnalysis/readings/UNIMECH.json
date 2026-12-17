@@ -1,0 +1,752 @@
+{
+ "symbol": "UNIMECH",
+ "stamp": "bf732e68514da388c5fc363b5efa845d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:18",
+ "usage": {
+  "input": 131459,
+  "output": 17091,
+  "seconds": 132
+ },
+ "cost_usd": 0.867656,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 347.0,
+   "sales_prev_ttm_cr": 247.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 123.0,
+   "sales_growth_latest_quarter": 0.9838709677419355,
+   "opm_pct": 40.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 636
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838620",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732823",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653233",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106607837",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538942",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831164",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722740",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Unimech Aerospace and Manufacturing Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440196",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106440993",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Others — further investment in Dheya Engineering Technologies Private Limited",
+    "doc_id": "106454207",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106480661",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Pursuant to Regulation 30 of the Listing Regulations, 2015, we hereby inform that Innomech Aerospace Toolings Private Limited, a wholly owned subsidiary of Unimech Aerospace and Manufacturing Limited ( the Company ) has bagged order worth &#8377;72.20 crores from Nuclear Power Corporation of India Limited (NPCIL)",
+    "doc_id": "106489658",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Pursuant to Regulation 30 and other applicable provisions of the Listing Regulations, this is to inform you that Directors at its meeting held today approved the proposal to enter into Joint Venture Agreement with Yusuf Bin Ahmed Kanoo Company Limited, Kingdom of Saudi Arabia ( YBAK ), for the formation of a Joint Venture Company in Saudi Arabia.",
+    "doc_id": "106501851",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Agreements — Intimation under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( Listing Regulations ) Joint Venture Agreement",
+    "doc_id": "106502295",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Intimation on conversion of Statutory Auditor s Firm into an LLP - Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106508318",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Unimech Aerospace and Manufacturing Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532112",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Resignation — Resignation of Mr. Akash Shetty as Company Secretary & Compliance Officer of the company w.e.f. March 03, 2026.",
+    "doc_id": "106537699",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Business update for the Quarter ended March 31, 2026 (Q4 FY26)'.",
+    "doc_id": "106581995",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — In compliance with Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, SEBI (LODR) Regulations , this is to inform you that the Company has approved an investment for an amount up to &#8377; 450 cr, along with its Wholly Owned Subsidiary namely Innomech Aersopace Toolings Private Limited towards the acquisition of Hobel Bellows Co. , a ",
+    "doc_id": "106597373",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"Unimech Signs Definitive Agreements to Acquire Hobel Bellows to Accelerate Capability Expansion and Drive Long-Term Value\".",
+    "doc_id": "106597398",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Completion of Acquisition of 'Hobel Bellows Co.', a partnership firm through 'Hobel Bellows Private Limited'.",
+    "doc_id": "106600841",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — UNIMECH: In continuation to our earlier disclosure dated February 12, 2026, submitted pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform you that the Company has incorporated a wholly owned subsidiary in the name and style of Uniflux Renewable Energy Private Limited .",
+    "doc_id": "106601015",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Unimech Aerospace and Manufacturing Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646269",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release for the Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106646326",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Unimech Aerospace and Manufacturing Limited Signs Long-Term Supply Agreement with FACC\".",
+    "doc_id": "106680878",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Unimech Aerospace and Manufacturing Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722466",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Issue of Securities — the issuance of Equity Shares and/or other eligible securities by way of Qualified Institutions Placement ( QIP ).",
+    "doc_id": "106722527",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release for the Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106722748",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106772602",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106772732",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Further investment in Dheya Engineering Technologies Private Limited pursuant to the Share Purchase Agreement (SPA) dated August 07, 2026",
+    "doc_id": "106773433",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — investment in Kanoo Unimech Advanced Manufacturing Solutions (Joint Venture Company)",
+    "doc_id": "106805173",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"Unimech Aerospace strengthens presence in Saudi Arabia s Oil & Gas market with SAR 15.3 million investment in Saudi JV\".",
+    "doc_id": "106805191",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — execution of Long-Term Agreement with Honeywell Aerospace US LLC",
+    "doc_id": "106827874",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Unimech Aerospace and Manufacturing Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831146",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Cessation — Cessation of Mr. Prathap B. Naidu as Senior Management of the Company w.e.f. November 01, 2026.",
+    "doc_id": "106831154",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106831171",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — In continuation of the disclosure submitted by the Company on October 27, 2026, regarding the acquisition of shares of Hobel Bellows Private Limited, and pursuant to Regulation 30 read with Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we hereby submit the additional details of the acquisition as required under ",
+    "doc_id": "106835089",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — expanding its footprint in the advanced manufacturing value chain by entering the Surface Engineering business through a total investment commitment of approximately &#8377;45.0 crore.",
+    "doc_id": "106871611",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Unimech Expands into Advanced Surface Engineering through a &#8377;45 Crore Investment\".",
+    "doc_id": "106871614",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Unimech Aerospace and Manufacturing makes highly engineered tooling for aircraft engine production, aircraft assembly and MRO (maintenance, repair and overhaul) shops, selling to engine tool licensees, engine OEMs and aircraft OEMs, mostly outside India; the company states about 95% exports. It also runs a newer Precision Components & Assemblies (PCA) business. PCA supplies aerospace, semiconductor-equipment, nuclear and oil-and-gas customers, and since May 2026 also the metallic bellows and exhaust systems of the acquired Hobel Bellows for locomotive and power-generation engines. In H1 FY27, aero tooling was about 67% of consolidated revenue and PCA about 33%, of which Hobel alone was 30% of total revenue. Sales for the last four quarters were ₹347 crore, with a latest-quarter operating margin of 40%.",
+  "new": [
+   {
+    "name": "Hobel Bellows acquisition (metallic bellows and exhaust systems)",
+    "kind": "acquisition",
+    "what": "In April 2026 Unimech bought Hobel Bellows, a Visakhapatnam maker of metallic bellows, flexible tubing, exhaust manifolds and assemblies, for ₹450 crore in cash. Hobel mostly exports to two large engine OEM groups for locomotive and power-generation engines. The deal brings metal forming, tube bending and welding skills that Unimech did not have, and a business with EBITDA margins above 50%. Management also plans to cross-sell these products into its aerospace, nuclear and semiconductor customers. Hobel is already a large part of sales, at 30% of H1 FY27 revenue.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed 27 April 2026; consolidated from 1 May 2026",
+    "numbers": {
+     "revenue_cr": 22,
+     "revenue_period": "two months to June 2026 (Q1 FY27)",
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": 100.1,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "INR1,000 crore vision, approximately 20%, of the total vision, will be achieved from Hobel side; growth can be closer to 15%-20%",
+     "market": "metallic bellows market estimated at around 2.6 billion (US$) with expected annual growth of 6%"
+    },
+    "numbers_note": "₹450 crore is the acquisition price, not capex. Hobel's standalone FY26 revenue was about ₹129 crore. The order book figure is ₹1,001 million as of 30 June 2026 (P2). The 30% share is of H1 FY27 consolidated revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Hobel was 30% of H1 FY27 revenue on about ₹129 crore of annual sales. Management says it should be about 20% of a ₹1,000 crore revenue vision, i.e. about ₹200 crore.",
+    "earnings_effect": "Margin-accretive: Hobel reported EBITDA margins above 50%, against roughly 38% for the group in H1. The purchase created about ₹322 crore of goodwill, which management says will not be amortised. Return on the ₹450 crore paid is put at about 25%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "For the year ended 31st March 2026, Hobel Bellows reported approximately INR129 crores in revenue along with EBITDA margins exceeding 50%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Within this, Hobel contributed 30% of total H1 consolidated revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, it is built in, the INR1,000 crore vision, approximately 20%, of the total vision, will be achieved from Hobel side."
+     }
+    ],
+    "watch": "About 93% of Hobel's revenue comes from two OEM groups, and cross-selling into aerospace first needs AS9100 and NADCAP approvals."
+   },
+   {
+    "name": "Aerospace 'flying parts' under long-term agreements (FACC, Honeywell, French Tier-1)",
+    "kind": "business_line",
+    "what": "Unimech is moving from short-cycle tooling into recurring production of parts that fly on aircraft. It has signed a five-year agreement with FACC worth US$7.5 million for aerostructure parts. It has a 10-year agreement with Honeywell Aerospace for engine and control-system components. It also holds a roughly US$43 million, 10-year award from a French Tier-1 door maker. Together these make up ₹589 crore of the ₹855 crore order book, but most parts still have to pass qualification before serial production.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FACC agreement signed June 2026; Honeywell agreement October 2026 (effective 1 April 2026); French award disclosed at the Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 589,
+     "order_value_cr": 589,
+     "capex_cr": null,
+     "target": "targeting the qualification of over 320 parts in full year FY27 alone; 'The harvesting would happen next year. This is a qualification year.'",
+     "market": "precision component segment described as more than $800 billion kind of market size"
+    },
+    "numbers_note": "₹589 crore covers the long-term agreements and award letters together, spread over 5 to 10 years. At 85 per US$ (no rate is given), FACC's US$7.5 million is about ₹64 crore and the French US$43 million is about ₹366 crore. No value is stated for Honeywell.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹589 crore spread over 5 to 10 years is roughly ₹59–118 crore a year, against ₹347 crore of current annual sales. Management expects tooling and precision components to reach about 50:50 at ₹1,000 crore of revenue.",
+    "earnings_effect": "Management says precision components carry slightly lower margins than tooling, so it expects some but not large margin compression.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "so INR589 crore is a number that we indicate as a part of our long-term wins"
+     },
+     {
+      "doc": "T1",
+      "quote": "There is a need for qualification, following which there is a production."
+     },
+     {
+      "doc": "T1",
+      "quote": "the precision component is generally, slightly lower margin than tooling, so, you would see some kind of compression, but I do not indicate, large compression in the margin."
+     }
+    ],
+    "watch": "Revenue depends on hundreds of parts passing first-article qualification, and the award-letter values are customer forecasts rather than firm purchase orders."
+   },
+   {
+    "name": "Components and assemblies for semiconductor equipment makers",
+    "kind": "customer_class",
+    "what": "Unimech machines metal and plastic parts and builds mechanical sub-assemblies for one established maker of semiconductor manufacturing equipment, and has two more such customers in the pipeline. It has qualified 60 parts, has 20 more targeted, and earned its first revenue from this in H1 FY27. It is also in early talks with a Dutch semiconductor equipment maker about supplying tooling.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About 20 months to two years of development; first revenue in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "step-up expected in H2",
+     "market": null
+    },
+    "numbers_note": "In February 2026 management put the then-qualified parts at about US$0.5 million for the following year, about ₹4 crore at 85 per US$ (no rate is given). No later figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure given, about US$0.5 million a year (roughly ₹4 crore), is about 1% of current sales. Management describes the opportunity as 'exponential' but gives no target to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In semiconductors, our two-year development efforts are bearing fruit, generating some revenue in H1 with step-up expected in H2."
+     },
+     {
+      "doc": "T1",
+      "quote": "Semiconductor, we have one established customer, two in the pipeline."
+     },
+     {
+      "doc": "T5",
+      "quote": "So, from a quantum perspective for the qualified ones that is already qualified ones, we are looking at about $0.5 million in the next year."
+     }
+    ],
+    "watch": "The business rests on one customer, and no revenue figure has been disclosed."
+   },
+   {
+    "name": "Nuclear reactor subsystems",
+    "kind": "business_line",
+    "what": "Unimech makes electromechanical subsystems for nuclear reactors and has about ₹87 crore of nuclear orders, including a ₹72.2 crore order from NPCIL for Tarapur units 3 and 4. It has qualified 13 to 15 sub-assemblies and plans to bid through Tier-1 contractors for four new reactors. The order book is about a quarter of current annual sales, with execution starting in H2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The company says it has been in nuclear for three to three and a half years; the large orders came in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 87,
+     "order_value_cr": 72.2,
+     "capex_cr": null,
+     "target": "close to around 50% of the existing order book to be executed in this financial year",
+     "market": null
+    },
+    "numbers_note": "₹87 crore is cumulative nuclear order wins as of August 2026. ₹72.2 crore is the single NPCIL order.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹87 crore executed over 12 to 18 months is roughly ₹58–87 crore a year, against ₹347 crore of current sales that management expects to grow. Further growth depends on winning new reactor tenders.",
+    "earnings_effect": "Management says it bids only above threshold margins but does not disclose segment margins. It says longer-cycle nuclear work will lengthen working capital toward 150–160 days.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In the energy sector, our cumulative nuclear order wins now stand at approximately INR87 crores with execution planned during the second half of the financial year."
+     },
+     {
+      "doc": "T5",
+      "quote": "in nuclear, we have been into nuclear business last three to three and a half years."
+     }
+    ],
+    "watch": "These are lumpy government tenders decided on lowest-price rules, and new reactor orders are not yet won."
+   },
+   {
+    "name": "Saudi Arabia joint venture with Kanoo (oil and gas machining)",
+    "kind": "geography",
+    "what": "Unimech (51%) and the Yusuf Bin Ahmed Kanoo group (49%) are building a precision machining and remanufacturing plant in Dammam for oil-and-gas and energy customers. This is Unimech's first factory outside India. Unimech put in its first SAR 15.3 million in October 2026, and commercial production is targeted for March or April 2027. Management targets US$30 million of revenue by year five.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV agreement signed 20 January 2026; first equity tranche completed 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 39.4,
+     "target": "$30 million revenue by year five, supported by 35% EBITDA margin and 20% PAT margin",
+     "market": null
+    },
+    "numbers_note": "₹39.4 crore is Unimech's first-tranche infusion as stated in F025. Total JV investment is about US$30 million, and the T1 call puts the JV capex outlay at ₹200–250 crore. At 85 per US$ (no rate is given), the US$30 million revenue target is about ₹255 crore. T1's 'USD4 billion' is a transcription slip for USD4 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The US$30 million (about ₹255 crore) revenue target is for year five. About three years out the plant will only just be operational and breaking even, so its share should be well below that target against a larger group revenue.",
+    "earnings_effect": "Investment phase: management expects breakeven over about three years and said the JV may pull down group margins for the year. The long-term target is a 35% EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We are targeting $30 million revenue by year five, supported by 35% EBITDA margin and 20% PAT margin, consistent with the high-precision nature of the business."
+     },
+     {
+      "doc": "T3",
+      "quote": "As communicated earlier, we expect this venture to achieve breakeven over a three-year horizon."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are targeting commercial manufacturing readiness by March or April '27."
+     }
+    ],
+    "watch": "The plant is not built yet, has no customer orders disclosed, and is exposed to Gulf regional risk."
+   },
+   {
+    "name": "Dheya Engineering micro gas turbines (exclusive manufacturing rights)",
+    "kind": "technology",
+    "what": "Unimech owns about 27% of Dheya Engineering and has exclusive rights to manufacture its indigenous micro gas turbine engines, which come in 20–100 kg thrust variants and are aimed at drones and defence. Dheya has started serial production of a 40 kg engine with Unimech and targets design-approval certification from CEMILAC by February 2027. Customers are still testing the engines, so no revenue has been stated.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Manufacturing agreement signed FY23–FY25; stake raised to 30% in FY26, now about 27%",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3.0,
+     "target": "targeting availability of all four variants by March '27",
+     "market": null
+    },
+    "numbers_note": "₹3.0 crore is the September 2026 secondary share purchase (F024). Dheya was valued at about ₹200 crore when Avaana Capital invested in September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or volume figure for Unimech's manufacturing role. In FY26 management said a Tier-1 test order of two engines 'could scale up to nearly 200 engines over time'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Unimech holds an approximate 27% equity stake in Dheya Engineering Technologies alongside exclusive manufacturing rights for their indigenous micro gas turbine and propulsion platforms."
+     },
+     {
+      "doc": "T1",
+      "quote": "At this point of time, it's mostly, testing out of the engine in the platform and stuff. The revenue would potentially follow this."
+     }
+    ],
+    "watch": "Revenue depends on certification and customer adoption, neither of which has happened yet."
+   },
+   {
+    "name": "In-house special-process cells and surface engineering (including the Aurai acquisition)",
+    "kind": "capacity",
+    "what": "Unimech is installing automated special-process cells (anodizing, plating, heat treatment, non-destructive testing) and assembly lines, so it can do these steps in-house for aerospace and semiconductor parts. Commissioning is due in December 2026 and NADCAP certification in March 2027. In November 2026 it also agreed to buy 76% of Aurai Technologies, a surface engineering business, for a ₹45 crore commitment.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Installation under way in October 2026; Aurai agreements signed 26 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": "Commissioning will be completed by December 26th, and Nadcap certification is targeted for March 27th.",
+     "market": null
+    },
+    "numbers_note": "₹45 crore is the Aurai commitment, of which about ₹16.2 crore is equity and the rest debt. The cost of the in-house cells is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is mainly an enabler for winning aerospace and semiconductor programmes. No revenue figure is given for it or for Aurai.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are installing dedicated automated special process cells and assembly lines at our existing facility. Trial runs are taking place this month and next."
+     },
+     {
+      "doc": "F032",
+      "quote": "is expanding its footprint in the advanced manufacturing value chain by entering the Surface Engineering business through a total investment commitment of approximately ₹45.0 crore."
+     }
+    ],
+    "watch": "NADCAP approval is still pending, and the Aurai deal is subject to conditions."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-28",
+    "what": "Program award for aerostructure (door) components over about 10 years",
+    "customer": "French aerospace Tier-1 (name not disclosed)",
+    "value_cr": 366,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We secured a flagship program award valued at USD43 million approximately spread over 10 years with qualification activities rapidly moving forward."
+   },
+   {
+    "date": "2026-01-07",
+    "what": "Supply of support equipment for Tarapur Atomic Power Station Units 3&4",
+    "customer": "Nuclear Power Corporation of India Limited (NPCIL)",
+    "value_cr": 72.2,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has bagged order worth ₹72.20 crores from Nuclear Power Corporation of India Limited"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Five-year long-term supply agreement for aerostructure components and flying parts",
+    "customer": "FACC Operations GmbH, Austria",
+    "value_cr": 64,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The agreement carries an initial value of USD7.5 million over a five-year period with opportunities for scope expansion over time."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Ground support equipment orders in aero tooling",
+    "customer": null,
+    "value_cr": 35,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "In the aero tooling business, we have ground support equipment orders worth of Rs. 35 crores."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Long-term agreement for aero-engine and control-system precision components and assemblies",
+    "customer": "Honeywell Aerospace US LLC",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F027",
+    "quote": "The LTA is effective from April 1, 2026 and remains in effect until November 1, 2036, unless extended or terminated in accordance with its terms."
+   }
+  ],
+  "order_book": {
+   "value_cr": 855,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "I am pleased to share that as of September 30th, our consolidated order book stands at INR855 crore representing an increase over of over 700% on a year-on-year basis"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-22",
+    "kind": "acquisition",
+    "with": "Hobel Bellows Co. (through Hobel Bellows Private Limited)",
+    "what": "All-cash purchase of a metallic bellows and exhaust-system maker",
+    "opens": "Metal forming and tube bending skills, plus locomotive and power-generation engine customers",
+    "value_cr": 450,
+    "doc": "F012",
+    "quote": "has approved an investment for an amount up to ₹ 450 cr, along with its Wholly Owned Subsidiary"
+   },
+   {
+    "date": "2026-01-20",
+    "kind": "joint_venture",
+    "with": "Yusuf Bin Ahmed Kanoo Company Limited, Saudi Arabia",
+    "what": "51:49 joint venture for a precision machining and remanufacturing plant in Dammam",
+    "opens": "First overseas plant and access to Saudi oil-and-gas customers",
+    "value_cr": 39.4,
+    "doc": "F007",
+    "quote": "The proposed JVC will establish an advanced precision machining and remanufacturing facility in the Kingdom of Saudi Arabia to cater to upstream and downstream oil & gas applications and allied energy sectors."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "acquisition",
+    "with": "Aurai Technologies Private Limited",
+    "what": "Purchase of a 76% stake through Hobel and Innomech",
+    "opens": "Surface engineering capability",
+    "value_cr": 45,
+    "doc": "F032",
+    "quote": "have signed definitive agreements to acquire a 76% equity stake in Aurai Technologies Private Limited"
+   },
+   {
+    "date": "2026-09-07",
+    "kind": "partnership",
+    "with": "Dheya Engineering Technologies Private Limited",
+    "what": "Further secondary purchase of shares in the micro gas turbine developer where Unimech holds exclusive manufacturing rights",
+    "opens": "Manufacturing of indigenous propulsion engines for defence and drones",
+    "value_cr": 3.0,
+    "doc": "F024",
+    "quote": "has acquired 850 Equity shares of Dheya Engineering Technologies Private Limited for an aggregate consideration of Rs. 2,99,82,364.50/- through a secondary purchase"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US tariffs on Indian goods cut from 50% to 18%, releasing deferred tooling orders",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "with tariff reduction, which happened earlier this month, with tariffs reducing to 18% from 50% effectively immediately."
+   },
+   {
+    "condition": "Unimech still shares part of the tariff cost on goods consumed in the US",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Going forward, we expect a relatively stable operating environment, although we may continue to absorb approximately 5% tariff sharing on parts and tooling consumed within the U.S. market."
+   },
+   {
+    "condition": "Data-centre demand for genset engines lifting orders for Hobel's bellows",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Demand from key customers is bullish for the coming years, driven by the strong demand of genset engines in data centre industry and they have already requested additional capacity, which we are absorbing using our available infrastructure."
+   },
+   {
+    "condition": "Global OEMs shifting manufacturing outsourcing to India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Additionally, global OEMs are increasingly shifting and expanding their manufacturing outsourcing to the Indian manufacturing ecosystem, resulting in robust pipeline of business opportunities."
+   },
+   {
+    "condition": "New Indian nuclear reactors going to tender",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "4 new reactors that you might be aware of, is in the bidding stage where different bidders are participating."
+   }
+  ],
+  "summary": "Unimech is turning from an aerospace tooling exporter into a broader precision-manufacturing group, and the biggest new piece is already in the numbers. Hobel Bellows, bought for ₹450 crore in April 2026, earns EBITDA margins above 50% and made up 30% of H1 FY27 revenue, which drove much of the 98% year-on-year rise in quarterly sales. The next wave is aerospace flying parts: long-term agreements with FACC and Honeywell and a roughly US$43 million award from a French Tier-1 make up ₹589 crore of the ₹855 crore order book. Spread over 5 to 10 years, that could be roughly ₹59–118 crore a year against ₹347 crore of current annual sales, but most parts are still in qualification and management calls FY27 'a qualification year'. Nuclear orders of about ₹87 crore start executing in H2 FY27, semiconductor-equipment parts have just begun selling to one customer, and the Saudi joint venture targets US$30 million of revenue by year five but is still being built. Earnings effects are mixed. Hobel lifts margins, precision components are slightly lower-margin than tooling, and the Saudi venture and new capacity are in an investment phase. Customer concentration at Hobel, qualification risk on the aerospace awards, and an equity fundraise expected in early 2027 are the main things still unproven.",
+  "nothing_new_because": null
+ }
+}

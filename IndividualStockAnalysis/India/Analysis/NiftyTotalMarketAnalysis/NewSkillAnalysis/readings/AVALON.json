@@ -1,0 +1,541 @@
+{
+ "symbol": "AVALON",
+ "stamp": "3e2ac039662c38eb8bfce48488ea88ad",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:34",
+ "usage": {
+  "input": 43907,
+  "output": 6952,
+  "seconds": 54
+ },
+ "cost_usd": 0.314668,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1907.0,
+   "sales_prev_ttm_cr": 1329.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 525.0,
+   "sales_growth_latest_quarter": 0.37434554973822,
+   "opm_pct": 13.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 439
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866534",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737550",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106621107",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530667",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440579",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857950",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725275",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Avalon Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520310",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release for the Quarter Ended December 31, 2025.\".",
+    "doc_id": "106520347",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mr Bhaskar Srinivasan (DIN: 02561215) as Non- Executive (Non-Independent) Director of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528255",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Avalon Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611905",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Press Release for the Quarter and Year Ended March 31, 2026\".",
+    "doc_id": "106611918",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Avalon Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725239",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release for the Quarter Ended June 30, 2026\".",
+    "doc_id": "106725272",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768533",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Agreements — the Joint Venture Agreement",
+    "doc_id": "106768626",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, on the Joint Venture Agreement between Avalon and Zollner.",
+    "doc_id": "106768633",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106768670",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Letter to shareholders whose e-mail address is not registered with Company/RTA/DPs'.",
+    "doc_id": "106770529",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Clarification on Media Reports regarding Proposed Stake Sale by Mr. Bhaskar Srinivasan s Promoter Group\".",
+    "doc_id": "106801729",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Disclosures under Reg 29(2) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106804594",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Agreements — Execution of Lease Agreement with State Industries Promotion Corporation of Tamil Nadu Limited ( SIPCOT ).",
+    "doc_id": "106811517",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — Clarification on the Disclosure made on September 03, 2026 regarding appointment and re-appointment of Directors of the Company.",
+    "doc_id": "106811596",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106817643",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — the incorporation of of Zollner Avalon Private Limited.",
+    "doc_id": "106822704",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830852",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Receipt of Reclassification Request from Mr. Bhaskar Srinivasan'.",
+    "doc_id": "106842158",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Avalon Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857846",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2026.",
+    "doc_id": "106857871",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release for the Quarter and Half Year ended September 30,2026\".",
+    "doc_id": "106857945",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Outcome of Board Meeting relating to the Reclassification Request of Mr. Bhaskar Srinivasan'.",
+    "doc_id": "106857978",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Submission of application with Stock Exchange for Reclassification of Mr.Bhaskar Srinivasan'.",
+    "doc_id": "106864145",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Avalon Technologies is an Indian electronics manufacturing services (EMS) company. It designs and builds printed circuit board assemblies, cables and wire harnesses, sheet metal and machined parts, magnetics and plastics, and complete 'box build' systems for industrial customers in mobility (railways, aerospace, automotive), industrials (power and automation, semiconductor equipment), communication, clean energy and medical. Box build made up 61% of revenue in H1 FY27. Indian customers gave 40% of H1 FY27 revenue and export customers 60%. Manufacturing is split 73% India and 27% USA, across 17 units in Chennai, Bengaluru and Atlanta. FY26 revenue was ₹1,603 crore and H1 FY27 revenue was ₹1,010 crore, up 43.1% year on year.",
+  "new": [
+   {
+    "name": "Zollner Avalon joint venture",
+    "kind": "partnership",
+    "what": "Avalon has agreed a joint venture with the German EMS company Zollner Elektronik AG to do PCBA, box-build and system integration manufacturing in India. Zollner will hold 51% and Avalon 49%, and Avalon may later move to 51%. The JV company was incorporated on October 19, 2026 as a wholly owned Avalon subsidiary, and Zollner is due to subscribe for 51% of it. Separately, the Board approved a ₹425 crore preferential issue of warrants to Zollner, subject to shareholder approval at an EGM. The company says the JV widens its access to global customers and adds new industry verticals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV agreement approved September 3, 2026; JV company incorporated October 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹425 crore is a warrant issue by Avalon to Zollner, not JV revenue or JV investment. No JV revenue, capex or target is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for the JV. Avalon is a 49% minority holder unless it exercises the option to reach 51%, so it is also unclear whether JV sales would be consolidated into Avalon's ₹1,907 crore trailing sales.",
+    "earnings_effect": "Not stated. The ₹425 crore warrant issue would bring in capital and enlarge the equity base if approved and exercised.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Zollner will hold a 51% stake and Avalon will hold a 49% stake. After occurrence of conditions set out in the JVA, Avalon may elect to acquire incremental 2% stake in the Company and own 51% of the Company."
+     },
+     {
+      "doc": "F010",
+      "quote": "Joint venture expands Avalon’s access to global customers, adds new industry verticals and advances its high-complexity manufacturing capabilities"
+     },
+     {
+      "doc": "P1",
+      "quote": "Avalon Technologies' Board approved a preferential issue of warrants of INR 425 crore to Zollner Elektronik AG (subject to shareholders’ approval at EGM)"
+     }
+    ],
+    "watch": "Nothing has been built or sold through the JV yet, and with a 49% stake Avalon may not consolidate its revenue."
+   },
+   {
+    "name": "New Tamil Nadu (Oragadam SIPCOT) site",
+    "kind": "capacity",
+    "what": "Avalon signed an MoU with the Government of Tamil Nadu for 25 acres of land. It then executed a lease deed with SIPCOT for plots at the SIPCOT Industrial Park in Oragadam, Kancheepuram District, to set up an industrial unit. The company describes the land as meant to drive its next decade of growth in advanced electronics manufacturing.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Lease deed executed October 8, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to drive the next decade of growth in advanced electronics manufacturing",
+     "market": null
+    },
+    "numbers_note": "No capex, capacity or timeline is stated in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the land area (25 acres) is given. There is no capex, capacity or revenue figure to set against ₹1,907 crore of trailing sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "has executed a Lease Deed today with the State Industries Promotion Corporation of Tamil Nadu Limited (“SIPCOT”) for the lease of land located at Plot No. A-53 & A-54, SIPCOT Industrial Park, Oragadam, Kancheepuram District, Tamil Nadu, for the purpose of setting up an industrial unit."
+     },
+     {
+      "doc": "P1",
+      "quote": "Signed MOU with Government of Tamil Nadu for 25 acres of land to drive the next decade of growth in advanced electronics manufacturing"
+     }
+    ],
+    "watch": "There is land but no stated investment, product scope or start date."
+   },
+   {
+    "name": "Semiconductor equipment manufacturing",
+    "kind": "business_line",
+    "what": "Avalon makes products for semiconductor manufacturing equipment, such as high-current semiconductor test boards. The latest presentation lists 'Semi-con Equipment' within industrials and adds 'Semiconductor Equipment' to its key focus areas in the most recent phase of its history. A senior vice president is named as responsible for its semiconductor equipment manufacturing operations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; already present in the August 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue for semiconductor equipment is not broken out; it sits inside the industrials segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is given separately for semiconductor equipment.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Responsible for Avalon’s semiconductor equipment manufacturing operations."
+     },
+     {
+      "doc": "P1",
+      "quote": "High Current Semiconductor Test Board"
+     }
+    ],
+    "watch": "Its size inside industrials is not disclosed, so its contribution cannot be checked."
+   },
+   {
+    "name": "Battery energy storage systems within clean energy",
+    "kind": "product",
+    "what": "The November 2026 presentation describes the clean energy business as having a presence in battery energy storage systems and renames the segment 'Solar & BESS'. The August 2026 presentation had described clean energy as solar, hydrogen and electric vehicles. Energy storage systems and bidirectional EV chargers are listed among the products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First shown in the November 2026 (Q2 FY27) presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The segment revenue split in the presentations cannot be reliably attributed to clean energy as extracted, so no share is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No BESS-specific revenue, orders or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Clean energy with presence in battery energy storage system"
+     },
+     {
+      "doc": "P2",
+      "quote": "Clean energy with presence in solar, hydrogen and electric vehicles industries"
+     }
+    ],
+    "watch": "Only a change in wording is visible; there are no BESS revenue or order figures."
+   },
+   {
+    "name": "Railway welding certification (EN 15085-2)",
+    "kind": "technology",
+    "what": "Avalon secured EN 15085-2 certification, which it says strengthens its capabilities in railway welding applications. This builds on its existing railway business in signalling, braking and Kavach systems.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported in the Q1 FY27 presentation (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or orders are tied to the certification.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Secured EN 15085-2 certification, strengthening our capabilities in railway welding applications"
+     }
+    ],
+    "watch": "A certification is not an order; no welding-related business has been reported."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 2367,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "INR 2,367 Cr #"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-03",
+    "kind": "joint_venture",
+    "with": "Zollner Elektronik AG",
+    "what": "A JV, Zollner Avalon Private Limited, for PCBA, box-build and system integration manufacturing in India. Zollner holds 51% and Avalon 49%, with an option for Avalon to go to 51%.",
+    "opens": "Access to global customers, new industry verticals and higher-complexity manufacturing",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Zollner will hold a 51% stake and Avalon will hold a 49% stake."
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "partnership",
+    "with": "Zollner Elektronik AG",
+    "what": "The Board approved a preferential issue of warrants to Zollner, subject to shareholder approval at an EGM.",
+    "opens": "Brings the JV partner in as a shareholder of Avalon and adds capital",
+    "value_cr": 425,
+    "doc": "P1",
+    "quote": "Avalon Technologies' Board approved a preferential issue of warrants of INR 425 crore to Zollner Elektronik AG (subject to shareholders’ approval at EGM)"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Tamil Nadu",
+    "what": "An MoU for 25 acres of land.",
+    "opens": "Land for future advanced electronics manufacturing capacity",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Signed MOU with Government of Tamil Nadu for 25 acres of land to drive the next decade of growth in advanced electronics manufacturing"
+   },
+   {
+    "date": "2026-10-08",
+    "kind": "partnership",
+    "with": "State Industries Promotion Corporation of Tamil Nadu Limited (SIPCOT)",
+    "what": "A lease deed for land at the SIPCOT Industrial Park in Oragadam.",
+    "opens": "A site for a new industrial unit",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "for the purpose of setting up an industrial unit."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Supply chains are diversifying, with manufacturing moving to India and the US, where Avalon has its plants.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Manufacturing moving to India & US"
+   },
+   {
+    "condition": "The EMS industry is growing quickly; the presentation cites a 27% CAGR from third-party sources.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "EMS Industry CAGR1: 27%"
+   },
+   {
+    "condition": "Electronic content is rising through Industry 4.0, IoT, robotics and AI.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Adoption of Industry 4.0, IoT, Robotics & AI"
+   }
+  ],
+  "summary": "Avalon is growing fast in its existing EMS business. Q2 FY27 revenue rose 37.4% to ₹525 crore, EBITDA margin improved to 12.6%, and the order book reached ₹2,367 crore, up 27.1% year on year. The main new development is the joint venture with Germany's Zollner Elektronik. The JV company has been incorporated, and a ₹425 crore warrant issue to Zollner awaits shareholder approval; Avalon says the JV opens global customers and new verticals. Avalon has also leased land at SIPCOT Oragadam under a 25-acre MoU with Tamil Nadu for future capacity. Within its existing segments it now highlights semiconductor equipment and battery energy storage, and it gained a railway welding certification. None of these new items has any stated revenue, capex or target, so their potential share of sales cannot be sized from the documents. The minority 49% JV stake also leaves open whether JV revenue will be consolidated at all. The five call 'transcripts' supplied are only cover letters with web links, so management commentary from the calls was not available.",
+  "nothing_new_because": null
+ }
+}

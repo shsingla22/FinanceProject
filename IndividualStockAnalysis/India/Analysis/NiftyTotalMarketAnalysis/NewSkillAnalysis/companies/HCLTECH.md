@@ -228,11 +228,11 @@ From the documents:
 - *call of 15 Jul 2026* — “Global datacenter demand is set to triple by 2030 with AI driving roughly 70% of that growth, and in India that growth is expected to happen at an even faster pace.”
 - *call of 15 Oct 2026* — “However, we know that the environment has been fluid and very dynamic, and the demand is influenced by various factors, so we remain cautious.”
 
-**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 25 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

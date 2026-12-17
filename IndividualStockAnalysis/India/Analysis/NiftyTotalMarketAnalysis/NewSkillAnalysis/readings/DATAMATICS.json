@@ -1,0 +1,731 @@
+{
+ "symbol": "DATAMATICS",
+ "stamp": "a9d90b8e3f330aa2a08f4b9052ab7df0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:42:47",
+ "usage": {
+  "input": 72796,
+  "output": 11650,
+  "seconds": 91
+ },
+ "cost_usd": 0.524184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2090.0,
+   "sales_prev_ttm_cr": 1880.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 547.0,
+   "sales_growth_latest_quarter": 0.11632653061224496,
+   "opm_pct": 21.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 857
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853644",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739013",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645107",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520028",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842290",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727077",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"'Rahul Kanodia, Vice Chairman & CEO, Datamatics, Conferred Honorary Doctorate by Amity University, Kolkata\".",
+    "doc_id": "106464004",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Datamatics Global Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509944",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026.",
+    "doc_id": "106510073",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106514398",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"Sameer Kanodia Wins the Prestigious CEO of the Year® Award for the Second Consecutive Year!\".",
+    "doc_id": "106541034",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106543536",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Resignation — Resignation of Mr. Himanshu Verma (DIN: 07832076) as Non- Executive Independent Director of the company w.e.f. March 23, 2026.",
+    "doc_id": "106565145",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Action(s) taken or orders passed — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106572957",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Datamatics Launches TruAI Underwriting to Transform Insurance Underwriting with Agentic AI.\".",
+    "doc_id": "106584942",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"''Mumbai Metro Lines 2B & 9 Go Live with Datamatics AFC and Mobile Ticketing Systems \".",
+    "doc_id": "106589998",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Second 100-Days Campaign - \"Saksham Niveshak\"'.",
+    "doc_id": "106599210",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — press release titled Datamatics Expands Client Relationship with a Fast-Growing American Insurtech Firm to Drive AI-Led Operations Transformation",
+    "doc_id": "106603712",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr. Hitesh Gajaria (DIN: 10044310) & Mr. Navnit Singh (DIN: 00424875) as Additional Non- Executive Independent Director of the company w.e.f. May 08, 2026.",
+    "doc_id": "106615189",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Re- constitution of Board committees.",
+    "doc_id": "106615212",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Datamatics Global Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634454",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106634541",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Datamatics FY26 Revenue up 15.3% YoY to &#8377; 1987.2 crore; EBITDA at &#8377; 371.6 crore up by 62.1% YoY\".",
+    "doc_id": "106634629",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Rahul L. Kanodia as Executive Director of the company w.e.f. February 22, 2027.",
+    "doc_id": "106634663",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — appointment of Internal Auditors.",
+    "doc_id": "106634696",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106642877",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — Press Release by the Company titled A Leading North American Transportation and Logistics Provider Selects Datamatics to Implement Salesforce CRM .",
+    "doc_id": "106691746",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Acquisition — completion of acquisition of remaining 20% stakes in TNQ Tech Private Limited by its Wholly owned subsidiary Lumina Datamatics Limited.",
+    "doc_id": "106720104",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Datamatics Global Services Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106726992",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Datamatics Q1FY27 Revenue up 9.9% YoY to Rs. 513.9 crore; PAT at Rs. 72.3 crore up by 43.5% YoY\".",
+    "doc_id": "106727037",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — Communication to Shareholders in respect of Tax Deduction at Source on Dividend",
+    "doc_id": "106748106",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'the 38th Annual General Meeting ( AGM ) of the Company is scheduled to be held on Friday, September 18, 2026 at 11:30 A.M. (IST) through Video Conferencing ( VC ) / Other Audio-Visual Means ( OAVM ).'.",
+    "doc_id": "106754245",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — Press Release by the Company titled Datamatics Recognized in the 2026 Gartner® Magic Quadrant for Finance & Accounting Business Process Outsourcing Report for the Fifth Consecutive Year .",
+    "doc_id": "106755444",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Letter To Members Providing Web-Link Of Annual Report For 2025-26",
+    "doc_id": "106757748",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106757793",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — Press Release by the Company titled Indo-American Chamber of Commerce Felicitates Dr. Lalit Kanodia for His Contribution to US-India Business Relations .",
+    "doc_id": "106758785",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106774447",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Cessation — Cessation of term of Mrs Kanika Mittal (DIN: 10859952) as Independent Director of the company w.e.f. September 21, 2026.",
+    "doc_id": "106786618",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — Press Release titled Prometric selects Datamatics to support its Global Remote Examination Operations.",
+    "doc_id": "106800014",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Management — appointment of Dr. Rajesh Gharpure as Chief Operating Officer of the Company",
+    "doc_id": "106818414",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — Press Release regarding Datamatics Appoints Dr. Rajesh Gharpure as President & Chief Operating Officer to Accelerate AI-led Growth.",
+    "doc_id": "106819849",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Datamatics Global Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842191",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Datamatics Q2FY27 Revenue up 11.5% YoY to Rs. 546.6 crore; PAT at Rs. 73.4 crore up by 16.1% YoY\".",
+    "doc_id": "106842269",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Cessation — Cessation of Mr Avnish Kshatriya (DIN: 10828173) as Non- Executive Independent Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106845443",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — Press Release titled ''Datamatics Recognised as a Major Contender in Everest Groups Finance and Accounting Services PEAK Matrix® Assessment for the Seventh Consecutive Year.\"",
+    "doc_id": "106862037",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106875291",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106883671",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Datamatics Global Services sells technology services, back-office and content operations, and customer-contact services. Its customers are mainly enterprises in the US (57% of revenue) and the UK and Europe (24%), with India at 12% and the rest of the world at 7%. In Q2 FY27 revenue was ₹546.6 crore across three segments. Digital Operations brought in ₹314.9 crore, about 58% (digital content and publishing services, including the acquired TNQTech, plus finance and accounting). Digital Technologies brought in ₹166.6 crore, about 30% (application modernisation, AI, cloud, Salesforce, and a fare-collection business). Digital Experiences brought in ₹65.1 crore, about 12% (contact centres). By industry, Education & Publishing is the largest at 29%, followed by BFSI at 19% and Technology & Consulting at 18%. The segment shares are computed from the stated segment revenues.",
+  "new": [
+   {
+    "name": "Agentic AI services portfolio (AI built into most services)",
+    "kind": "technology",
+    "what": "The company is turning its services into AI-led offerings. These include agentic AI agents for insurance, banking and logistics, AI voice agents for customer care, and Gemini Enterprise rolled out internally to all staff. Management says AI now runs through almost every engagement. A majority of the opportunities it sees and the deals it wins are AI-driven. It also expects revenue to grow without a matching rise in headcount. This matters because management names these AI platforms as the main driver of its target of about ₹3,000 crore of revenue in three years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "AI products such as TruAI and TruBot date back years. Agentic AI agents were built in 2025, and AI-led deals became the majority in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Three-year window of about INR 3,000-odd crores, with AI-based platforms named as the key revenue drivers, at a 15% CAGR (10% to 12% organic)",
+     "market": null
+    },
+    "numbers_note": "The company does not report AI revenue separately because AI is bundled into its services. R&D and transformation spend of about ₹40 to ₹50 crore a year is expensed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says about 55% of opportunities are heavily AI-driven and about 60% of FY27 deal wins were AI-led. It gives no revenue figure for AI, so its share of the ₹2,090 crore trailing sales cannot be sized from the documents.",
+    "earnings_effect": "R&D of ₹40 to ₹50 crore a year is expensed and booked in Digital Technologies, which holds down that segment's margin (9.5% in Q2 FY27). Management expects headcount to stay roughly flat as AI tools absorb growth, which supports group margins of about 20% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But I would say that from the opportunities that we are getting, approximately 55% are very heavily AI driven."
+     },
+     {
+      "doc": "T2",
+      "quote": "If you look at the current financial year, about 60% of the deals we won have been AI-led or largely AI-driven."
+     },
+     {
+      "doc": "T1",
+      "quote": "Increasingly today, all our services have some component of AI in it."
+     }
+    ],
+    "watch": "AI revenue is not disclosed. AI also lets clients automate in-house, which could shrink their outsourcing budgets."
+   },
+   {
+    "name": "TruAI Underwriting and agentic claims management for insurers",
+    "kind": "product",
+    "what": "TruAI Underwriting is an agentic AI solution for insurance underwriting, launched in April 2026. SBI Life became its first customer in May 2026. Agentic claims management was added in Q2 FY27, extending the offering across the policy life cycle. Management says it is in dialogue with all the top insurers in India and some in the US and Europe.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched on 9 April 2026; first customer (SBI Life) announced on 27 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it is 'very confident that, that will give us a good revenue stream'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for the product. Only one named customer is confirmed, plus an expanded US insurtech engagement covering underwriting.",
+    "earnings_effect": "Not stated separately. Revenue is recognised in Digital Technologies, which also carries the R&D cost.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Datamatics, a global Digital Technologies, Operations, and Experiences company, today announced the launch of TruAI Underwriting, an Agentic AI-based solution designed to support and streamline insurance underwriting decisions."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have started booking. We've got the first customer. We'll have a few more very soon."
+     },
+     {
+      "doc": "T1",
+      "quote": "In insurance, we added agentic claims management to our TruAI underwriting offering, extending our coverage across the policy life cycle."
+     }
+    ],
+    "watch": "Only one disclosed customer so far. Converting the stated dialogues with insurers into revenue is unproven."
+   },
+   {
+    "name": "KAi Modernization Factory (KAiBRE, KAiSDLC) for AI-led legacy modernisation",
+    "kind": "product",
+    "what": "This is a proprietary AI suite that reverse-engineers legacy systems, extracts their business rules and rebuilds them on new platforms. Management claims it delivers up to 40% cost savings and a 3x faster go-live. US consumer-products and engineering clients have selected it, and a Fortune 500 customer co-presented its results at a Gartner event. Management calls Digital Technologies demand for AI-led modernisation 'accelerated', and the segment grew 8.8% year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Projects kicked off in FY27 (stated on the Q1 FY27 call, August 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our priority is now converting these opportunities into production deployment and repeatable engagements",
+     "market": null
+    },
+    "numbers_note": "No product-level revenue is given. The Digital Technologies segment as a whole had revenue of ₹166.6 crore in Q2 FY27, up 8.8%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or order value for KAi. Management only says it is 'quite bullish' on Digital Technologies.",
+    "earnings_effect": "Not stated for the product. The Digital Technologies EBIT margin was 9.5% in Q2 FY27, held down by R&D booked there.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our KAi Modernization Factory delivers up to 40% of cost savings and a 3x faster go-live by lowering the transformation risk."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we are seeing a good traction we are getting on the KAi underwriting solution and the KAiSDLC and KAiBRE solutions."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our priority is now converting these opportunities into production deployment and repeatable engagements."
+     }
+    ],
+    "watch": "Management itself frames the task as converting interest into production deployments. AI projects also tend to be shorter, non-annuity work."
+   },
+   {
+    "name": "TNQTech acquisition (digital content / publishing services)",
+    "kind": "acquisition",
+    "what": "Subsidiary Lumina Datamatics bought 80% of TNQTech on 31 December 2024 and the remaining 20% on 31 July 2026, making it wholly owned. The business has been fully integrated into the Digital Content part of Digital Operations. Management says the combined business ranks among the top three digital content outsourcing companies globally. Digital Operations is now the fastest-growing segment, up 15.6% year on year in Q2 FY27 with a 21.8% EBIT margin.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First 80% tranche completed on 31 December 2024; became wholly owned on 31 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says the company ranks amongst the top three digital content outsourcing companies in the world"
+    },
+    "numbers_note": "TNQTech revenue is not disclosed. On the Q1 FY27 call management put its growth at 'somewhere in the range of about 12% to 14%'. An analyst referred to an INR 200 crore final-tranche payout and management confirmed the payout fell in the quarter. Net cash fell from ₹710.2 crore to ₹557 crore, which the company attributes mainly to that payment. Purchase-price intangibles are amortised over 12 quarters to Q3 FY28: Q2 FY27 adjusted EBIT was ₹99.3 crore against reported EBIT of ₹92.2 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "TNQTech sits inside Digital Operations, which is ₹314.9 crore of the ₹546.6 crore Q2 FY27 revenue. TNQTech's own revenue is not stated, so its share cannot be sized.",
+    "earnings_effect": "Management credits growth and operating leverage in Digital Operations for the 21.8% segment EBIT margin. A non-cash amortisation charge reduces reported EBIT until Q3 FY28.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "LDL has completed the acquisition of second tranche of the remaining 20% stakes i.e. 2,02,000 equity shares of Rs. 10/- (Face value) each, from the existing shareholders of TNQTech."
+     },
+     {
+      "doc": "T1",
+      "quote": "But to your point, TNQ has also had a healthy growth. So I think that, that acquisition has panned out extremely well for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "This amortization of intangible assets started from Q4 FY25 and will be fully amortized by Q3 FY28."
+     }
+    ],
+    "watch": "TNQTech's standalone revenue and margin are not disclosed. Management also called publishing a laggard in AI adoption because of IP concerns."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-27",
+    "what": "Agentic AI underwriting automation; this is TruAI Underwriting's first customer.",
+    "customer": "SBI Life Insurance",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "SBI Life Insurance, one of India's most trusted life insurers, has appointed Datamatics to redefine underwriting operations using Agentic AI-powered automation."
+   },
+   {
+    "date": "2026-09-29",
+    "what": "24/7 multilingual support for global remote examination operations, delivered from India, the Philippines and Peru.",
+    "customer": "Prometric",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "Prometric, a global leader in credentialing and skills development, has selected Datamatics to support its remote examination operations globally."
+   },
+   {
+    "date": "2026-04-29",
+    "what": "Expansion from customer engagement into claims, collections and underwriting operations.",
+    "customer": "An American insurtech firm in small business insurance",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Going forward, Datamatics will also service mission-critical processes such as Claims, Collections, and Underwriting."
+   },
+   {
+    "date": "2026-04-15",
+    "what": "Implementing partner for automatic fare collection and mobile ticketing on Mumbai Metro Lines 2B and 9.",
+    "customer": "Mumbai Metro Lines 2B & 9",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "announced that it is privileged to be associated with Phase 1 of Mumbai Metro line 2B and 9 as implementing partner of Automatic Fare Collection (AFC) and mobile ticketing systems."
+   },
+   {
+    "date": "2026-07-09",
+    "what": "Salesforce Cloud CRM implementation.",
+    "customer": "A leading North American transportation and logistics company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "it has been selected by a leading North American transportation and logistics company to implement Salesforce Cloud, enhancing CRM effectiveness and customer experience across its operations."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "AI-powered voice agent for customer care.",
+    "customer": "A leading US integrated pet care company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Datamatics will implement an AI-powered voice agent solution to further enhance the customer experience"
+   },
+   {
+    "date": null,
+    "what": "AI-led legacy application modernisation (Q1 FY27 deal win).",
+    "customer": "A leading US based consumer products company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Selected Datamatics to modernize legacy applications through a strategic transformation initiative, improving application performance, scalability, and reliability."
+   },
+   {
+    "date": null,
+    "what": "AI-powered modernisation of legacy platforms (Q1 FY27 deal win).",
+    "customer": "A global engineering solutions provider serving energy, defense, aerospace, and industrial sectors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Expanded Datamatics relationship to modernize legacy platforms and enable a future-ready technology landscape through AI-powered application transformation."
+   },
+   {
+    "date": null,
+    "what": "AI-enabled payer mapping for revenue cycle operations (Q2 FY27 deal win).",
+    "customer": "A leading healthcare revenue cycle management company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Selected Datamatics for AI-enabled payer mapping, streamlined workflows, and enhanced accuracy and efficiency across revenue cycle operations."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "TNQ Tech Private Limited (via Lumina Datamatics)",
+    "what": "Completed the purchase of the remaining 20% stake, making TNQTech wholly owned.",
+    "opens": "Full ownership of a scaled digital content and publishing services business.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "TNQTech has become the Wholly Owned Subsidiary of LDL and Wholly Owned Step-Down Subsidiary of the Company with effect from July 31, 2026."
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "partnership",
+    "with": "Google",
+    "what": "Gemini Enterprise rolled out across the organisation, with Google training staff on it.",
+    "opens": "AI productivity for all employees and Google technology inside its AI solutions.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In partnership with Google, we have certified 200 employees on Gemini Enterprise in the past 1 month as Phase 1 of this exercise."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Microsoft and Google",
+    "what": "Co-developed a small language model and copilot.",
+    "opens": "AI solutions built on hyperscaler platforms.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Small language model & copilot developed in collaboration with Microsoft and Google"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Clients are automating with AI themselves and moving work to their own captive centres (GCCs), which can shrink outsourcing budgets. On the latest call (T1) management said it is not currently seeing GCC moves, unlike a year earlier.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So tworisks. One is automation by themselves and the second is the captives."
+   },
+   {
+    "condition": "Enterprise demand for AI is winning the company larger, higher-value engagements.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Customers are choosing us because we pair AI innovation with disciplined delivery, and that is helping us win larger, higher-value engagements from both existing and new clients."
+   },
+   {
+    "condition": "Market softness from war and geopolitical uncertainty.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There is still a degree of softness in the market because of the war and the uncertainties."
+   },
+   {
+    "condition": "AI projects are shorter in tenure than traditional annuity deals, although management says deal sizes are going up.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The projects are becoming smaller tenure projects versus the large annuity deals that they were in the industry traditionally"
+   },
+   {
+    "condition": "Higher hardware prices are affecting the fare-collection business.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There is some impact of the hardware, but that's the Fare Collection business that we have, and that has been impacted a little bit by the hardware."
+   }
+  ],
+  "summary": "What is new at Datamatics is mostly a shift of its existing services toward AI rather than an entry into new businesses. It launched agentic AI products: TruAI Underwriting, with SBI Life as its first customer, and the KAi legacy-modernisation suite. Management says about 60% of FY27 deal wins and 55% of opportunities are AI-driven, but AI revenue is not disclosed because it is bundled into services. The TNQTech acquisition, wholly owned since July 2026, is already a significant part of Digital Operations. That segment is now the growth and margin leader, up 15.6% with a 21.8% EBIT margin in Q2 FY27, though in January 2026 management had expected Digital Technologies to lead FY27. Guidance for FY27 rose from high single digits to roughly 9% to 9.5% growth, with EBITDA margins around 20% (21.1% in Q2 FY27). There is a three-year target of about ₹3,000 crore of revenue, against ₹2,090 crore trailing, with AI platforms and bolt-on acquisitions named as drivers. Still unproven: none of the new AI products has disclosed revenue or order values, no order book is given, and clients automating in-house or moving work to captives could shrink outsourcing demand.",
+  "nothing_new_because": null
+ }
+}

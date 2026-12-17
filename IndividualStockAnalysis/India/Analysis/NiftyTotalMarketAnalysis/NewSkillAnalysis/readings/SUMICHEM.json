@@ -1,0 +1,429 @@
+{
+ "symbol": "SUMICHEM",
+ "stamp": "a40c9e5848183d3b2d9558c3a9007384",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:15",
+ "usage": {
+  "input": 93022,
+  "output": 10512,
+  "seconds": 84
+ },
+ "cost_usd": 0.582328,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3222.0,
+   "sales_prev_ttm_cr": 3308.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 907.0,
+   "sales_growth_latest_quarter": -0.02473118279569897,
+   "opm_pct": 20.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 347
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836853",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654884",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106829437",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712602",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Report on violation related to Code of Conduct under the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106485915",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Sumitomo Chemical India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508033",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Cessation — Cessation of Mr Yoshihisa Inoue as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106563729",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Sumitomo Chemical India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641583",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Management — change in Management - Promotion of Dr. Suresh Ramachandran to the position of Managing Director.",
+    "doc_id": "106641604",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106641610",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Sumitomo Chemical India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711710",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106711713",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Sumitomo Chemical India Limited has submitted to the Exchange, the financial results for the quarter and half-year ended 30th September, 2026.",
+    "doc_id": "106828474",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sumitomo Chemical India is a debt-free agrochemical company, majority-owned by Sumitomo Chemical Japan (SCC). It sells crop-protection products to Indian farmers through about 15,000 distributors, and it exports to around 50 countries, including to its parent. In H1 FY27 its revenue of ₹1,971 crore split by product as insecticides 38%, herbicides 25%, animal nutrition and environmental health about 11%, metal phosphides about 9%, plant growth regulators (PGR) about 9% and fungicides about 8%. Domestic sales were 85% of revenue and exports 15%; generics were 72% and specialty products 28%.",
+  "new": [
+   {
+    "name": "Dahej herbicide-intermediate plant for the parent",
+    "kind": "capacity",
+    "what": "This is a greenfield plant at Dahej, costing about ₹150 crore, that will make one intermediate for one blockbuster herbicide and supply it to Sumitomo Chemical Japan. It is the first project at a site that management wants to grow, over 5 to 10 years, into a manufacturing hub for the parent's patented molecules. More projects are being studied, but none has been approved yet. It matters because today the company's custom manufacturing for the parent is small.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approved the capex in January 2026; commercial production is expected in Q2 FY2028-29.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Commercialization in Q2 FY2028-29; \"payback period is less than 5 years and the margin profile should be in line with the company level margins\"",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for the plant. In T1, management first said Q2 FY2027-28, then corrected it to Q2 FY2028-29 (calendar July–October 2028), which matches P1. Existing custom-synthesis sales to the parent are about ₹100–150 crore a year (T2).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the asset turnover 'very healthy' but gives no revenue figure. For scale, current sales to the parent of ₹100–150 crore are about 3–5% of trailing sales of ₹3,222 crore, and the plant starts contributing only around FY29.",
+    "earnings_effect": "Margins are expected to be in line with company-level margins, with a payback of under 5 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this INR150 crores is specifically a dedicated facility only for this particular intermediate for one herbicide."
+     },
+     {
+      "doc": "T1",
+      "quote": "it is a very healthy turnover ratio and the payback period is less than 5 years and the margin profile should be in line with the company level margins."
+     }
+    ],
+    "watch": "The plant depends on the parent's demand and export registrations, it makes a single intermediate, and follow-on Dahej projects have not been approved."
+   },
+   {
+    "name": "Tarapur fitments for new molecules (including local INDIFLIN manufacture)",
+    "kind": "capacity",
+    "what": "The company has approved two capex projects of about ₹10 crore each at its existing Tarapur plant to add 3 to 4 products. The January 2026 presentation described them as mainly for supply to the parent. T1 now says they are aimed largely at the Indian market, and that INDIFLIN (Excalia Max) will be made at Tarapur for Indian demand by the end of this financial year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced during the last 12 months; the first part is due this financial year and the second by the end of FY2027-28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "First part completed within the current financial year, second by end of FY2027-28",
+     "market": null
+    },
+    "numbers_note": "P1 shows one ₹10 crore fitment for two molecules (one fungicide, one herbicide), commercialization in Q4 FY2027-28, primarily for supply to the parent. T1 describes two ₹10 crore capex projects, mainly for the domestic market.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. The capex is only ₹20 crore against trailing sales of ₹3,222 crore.",
+    "earnings_effect": "Not stated, beyond the P1 payback note of under 5 years from start of operations.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During last 12 months, we have announced two capex at Tarapur site, both of these are INR10 crores each."
+     },
+     {
+      "doc": "T1",
+      "quote": "So currently we have not approved any capex for setting up the capacity for INDIFLIN for the global requirement point of view."
+     }
+    ],
+    "watch": "The documents disagree on whether this output is for the parent or the domestic market, and no revenue is given."
+   },
+   {
+    "name": "Excalia Max (INDIFLIN) and other parent-proprietary specialty launches",
+    "kind": "product",
+    "what": "Excalia Max (INDIFLIN) and the rice herbicide Lentigo are patented parent technologies launched in India in FY26. Excalia Max grew about 50% in H1 FY27 despite the drought. Key specialty brands together grew about 22% in H1. Products launched in the past three years are about 8% of domestic revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in FY26 (Excalia Max during the FY26 kharif season).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expect to introduce \"1 or 2 new products every year\" from the parent pipeline",
+     "market": null
+    },
+    "numbers_note": "The 50% growth is for Excalia Max in H1 FY27. The 8% share (T2) covers all products launched in the last three years, as a share of domestic revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for Excalia Max or Lentigo. All launches of the past three years together are about 8% of domestic revenue.",
+    "earnings_effect": "Not stated for these products specifically. Management links specialty and branded growth to a higher-margin revenue mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We were able to grow the molecule almost by 50% in the first half itself despite the challenging season."
+     },
+     {
+      "doc": "T2",
+      "quote": "Lentigo and Excalia Max, which are our proprietary technology, patented technologies from our parent company."
+     },
+     {
+      "doc": "T2",
+      "quote": "Products launched in the past 3 years now contributes to approximately 8% of our total domestic revenue"
+     }
+    ],
+    "watch": "The specialty share of revenue fell to 28% from 30% in H1, and no product-level revenue is disclosed."
+   },
+   {
+    "name": "Topgrain grain-filling biostimulant",
+    "kind": "product",
+    "what": "Topgrain is a patented biostimulant from affiliate Sumitomo BioRational. India is the first country in the world to launch it commercially. It was introduced to a limited number of rice farmers in Q2 FY27 and has label claims on paddy and wheat. A wheat launch is planned for February–March, and a full national launch next year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27 (about August–September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Next year full-fledged launch across the country",
+     "market": null
+    },
+    "numbers_note": "Biologicals as a whole are about 8–10% of company revenue (T2). The parent's biorational business of about US$500 million is the parent's size, not an addressable market for this company.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated. Management says only that it expects Topgrain to become a big product in rice and wheat.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the entire world, we are proud to announce that India is the first country to commercially launch this product anywhere in the world."
+     },
+     {
+      "doc": "T1",
+      "quote": "Fortunately, we have got label claim on the largest acreage crops like paddy and wheat."
+     }
+    ],
+    "watch": "Yield benefits are still being measured at harvest, supplies were limited, and adoption depends on the drought-affected rabi season."
+   },
+   {
+    "name": "Helibex insecticide",
+    "kind": "product",
+    "what": "Helibex (pyridalyl plus emamectin) is a new insecticide for caterpillar pests. It was launched to a limited extent from August 2026.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The second product is Helibex, which is an insecticide launched to a limited extent starting from August to control key caterpillar pest."
+     }
+    ],
+    "watch": "This is an addition to an existing category, launched into a weak insecticide season (insecticides fell 9% in Q2)."
+   },
+   {
+    "name": "Possible high-purity semiconductor chemicals",
+    "kind": "business_line",
+    "what": "The parent, Sumitomo Chemical Japan, has signed an MOU with an Indian semiconductor fab developer to supply high-purity chemicals. The Indian listed company takes part in the discussions. However, it has signed no MOU, and no role has been defined for it. In May the tone was that an announcement would come 'very soon'; in October management stressed that the discussions are still immature.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "The parent signed the MOU during SEMICON 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no structure, value or role for the listed company. Management says its products are not candidates to start immediately.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sumitomo Chemical India is in some way part of those discussions, but nothing concrete, firm, structure or any kind of a specific role has been defined."
+     },
+     {
+      "doc": "T2",
+      "quote": "hopefully, very soon, you may officially hear from us about the project of purified chemicals for semiconductor business."
+     }
+    ],
+    "watch": "The business may end up in a separate parent-owned entity rather than the listed company; management would not comment on which."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Sumitomo Chemical Japan (parent) and an Indian semiconductor fab developer (unnamed)",
+    "what": "MOU signed by the parent, not by the listed company, on semiconductor chemicals.",
+    "opens": "A possible entry into semiconductor chemicals, if a role is assigned to the listed company.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "and the MOU was also been signed during SEMICON 2026"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Sumitomo Chemical Japan (SCC)",
+    "what": "For 2–3 existing products, the parent waives the obligation to buy technicals from it. The company instead pays a small royalty for the know-how and brand.",
+    "opens": "Cheaper third-party sourcing of technicals, which management says raises margins.",
+    "value_cr": 2,
+    "doc": "T2",
+    "quote": "In our annual report, we plan to disclose a cap of INR2 crore, but the actual number of royalty is expected to be lower than this."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Sumitomo Chemical Japan (SCC)",
+    "what": "India has been moved into the parent's first tier for early-stage trials of new molecules. Two molecules are already under trial in India.",
+    "opens": "Earlier access to parent discovery molecules; management expects 1–2 new products a year over 3–5 years.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "India has now been elevated by our parent company, SCC, Japan, to the same tier as Japan, Brazil, North America, and Europe for the early-stage testing and early introduction of new molecules from our parent company, SCC's global discovery pipeline."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A drought-year monsoon (about 13% deficit) cut sowing and spraying; Q2 volumes fell by a high single-digit percentage.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As per the IMD, this was the fourth weakest monsoon since 2001 and the weakest since 2015."
+   },
+   {
+    "condition": "A strong El Nino through February 2027, and reservoirs about 25% lower than a year ago, threaten rabi acreage in H2.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It could be one of the strongest El Nino events since 1950."
+   },
+   {
+    "condition": "Input costs rose with the Middle East war and the weaker rupee. Prices were raised, then softened from June, leaving high-cost inventory that hit Q2 gross margin by 240 bps.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The industry, therefore, carried high cost inventory into the period of lower volume and softer prices in Q2."
+   },
+   {
+    "condition": "India's ban on paraquat may open demand for glyphosate, a flagship product (Mera 71).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The competitive molecule, one molecule which is named Paraquat was recently banned by the Government of India."
+   },
+   {
+    "condition": "Higher crop prices after poor harvests may raise farmers' ability to spend on crop protection.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Lower harvest estimates have pushed up the commodity prices; whether it's rice, cotton, pulses, oilseeds."
+   }
+  ],
+  "summary": "Little at Sumitomo Chemical India is truly new. Most of what changes is more manufacturing for its parent and more patented parent molecules sold in India. The largest step is a ₹150 crore Dahej plant making one herbicide intermediate for the parent, due in Q2 FY2028-29, with margins in line with the company and a payback under five years. No revenue figure is given for it; existing sales to the parent are only ₹100–150 crore against sales of ₹3,222 crore. Two ₹10 crore Tarapur fitments add 3–4 products, now described as mostly for the domestic market. On products, Excalia Max grew about 50% in H1, and Topgrain had its first global launch in India, with a full launch planned next year. Neither has disclosed revenue; all launches of the past three years make up about 8% of domestic revenue. A semiconductor-chemicals opportunity exists only as a parent MOU with no defined role for the listed company, and T1 is more cautious than May's 'very soon'. Near term, the drought and El Nino weigh on volumes, so none of these new items can yet be sized against total sales.",
+  "nothing_new_because": null
+ }
+}

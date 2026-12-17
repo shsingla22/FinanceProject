@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## GODREJCP — Godrej Consumer Products Ltd.
 
@@ -13,7 +13,7 @@
 - **Why Sudhir Sitapati is leaving, in the filing's words:** “I feel that the task I had set for myself here is done and this is the right time to move on.”
 - In the documents: “This is to inform you that Mr. Sudhir Sitapati (DIN: 09197063), Managing Director & Chief Executive Officer of the Company, vide his email dated August 10, 2026, has tendered his resignation from directorship (Managing Director & Chief Executive Officer) of the Company, with effect from August 11, 2026.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +1 more
 
-*All 13 filing(s) read for the seats:* [2026-10-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_07102026195229_SE_Scrutinizer_Report_Voting_Result-Signed.pdf) · [2026-09-07 Shareholders meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_07092026231405_SE_Notice_of_Postal_Ballot_11082026_Signed.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026154616_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Press Release](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155304_Press_Release_F1_-_signed.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155601_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · [2026-08-11 Cessation](https://nsearchives.nseindia.com/corporate/GODREJCP_11082026155900_SE_BM_Outcome_-_Aug_11_-_signed.pdf) · +7 more
+*All 19 filing(s) read for the seats:* [2026-12-08 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/GODREJCP_08122026184139_SE_Disclosure_signed.pdf) · [2026-12-08 Appointment](https://nsearchives.nseindia.in/corporate/GODREJCP_08122026184402_SE_Disclosure_signed.pdf) · [2026-12-08 Cessation](https://nsearchives.nseindia.in/corporate/GODREJCP_08122026184551_SE_Disclosure_signed.pdf) · [2026-12-08 Resignation](https://nsearchives.nseindia.in/corporate/GODREJCP_08122026184806_SE_Disclosure_signed.pdf) · [2026-12-08 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.in/corporate/GODREJCP_ROID_105721_KMP_Doc.zip) · [2026-12-08 Press Release](https://nsearchives.nseindia.in/corporate/GODREJCP_08122026184949_SE_Press_Release_Signed.pdf) · +13 more
 
 ### 2. Financials — the last three years
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GODREJCP.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,033.00 on 2026-08-10 (the close before) → ₹947.50 on 2026-11-26: **-8.3%**; Nifty 500 +1.4% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Sudhir Sitapati** — Managing Director & Chief Executive Officer, in the seat since FY2022 per the filing.
@@ -57,16 +55,16 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Aasif Malbari** — Managing Director & Chief Executive Officer. from: internal; experience: three decades in the FMCG and auto industries; qualifications: Chartered Accountant and Company Secretary who secured the All India First Rank in both the CA Intermediate and Final examinations. He is a graduate of Sydenham College, University of Mumbai..
+**Aasif Malbari** — Managing Director & Chief Executive Officer. from: internal; experience: three decades; qualifications: Chartered Accountant and Company Secretary who secured the All India First Rank in both the CA Intermediate and Final examinations. He is a graduate of Sydenham College, University of Mumbai..
 
-The filing's own profile: “Aasif has spent three decades in the FMCG and auto industries, at GCPL, Tata Motors, and Hindustan Unilever. As Global CFO, he directly oversees business strategy and has played a critical role in partnering leadership teams across geographies to advance growth and strengthen performance. Aasif has delivered an outstanding transformation of GCPL's Africa business. Prior to joining GCPL, Aasif served as Chief Financial Officer at Tata Passenger Electric Mobility and Director at Tata Motors Passenger Vehicles, where he played a key role in scaling the business significantly, including its reorganisation and a USD 1 billion fundraise in the electric vehicle business.”
+The filing's own profile: “Aasif has spent three decades in the FMCG and auto industries, at GCPL, Tata Motors, and Hindustan Unilever. As Global CFO, he directly oversees business strategy and has played a critical role in partnering leadership teams across geographies to advance growth and strengthen performance. Aasif has delivered an outstanding transformation of GCPL's Africa business. ... Prior to joining GCPL, Aasif served as Chief Financial Officer at Tata Passenger Electric Mobility and Director at Tata Motors Passenger Vehicles, where he played a key role in scaling the business significantly, including its reorganisation and a USD 1 billion fundraise in the electric vehicle business. Earlier in his career, he worked at Hindustan Unilever across a range of finance and business roles.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Global Chief Financial Officer and President Godrej Africa | Godrej Consumer Products Limited (GODREJCP) | — | 2026 |
 | Chief Financial Officer | Tata Passenger Electric Mobility | — | — |
 | Director | Tata Motors Passenger Vehicles (TMPV) | — | — |
-| a range of finance and business roles | Hindustan Unilever (HINDUNILVR) | — | — |
+| finance and business roles | Hindustan Unilever (HINDUNILVR) | — | — |
 
 ### 5. On the calls
 

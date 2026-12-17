@@ -130,16 +130,17 @@ From the documents:
 - *call of 11 May 2026* — “See, in the medium to longer term, the GST rate cut is obviously going to benefit the industry, and Britannia being a leader is also going to benefit that maybe even more.”
 - *call of 12 Nov 2026* — “Although the cost of operations across Middle East still remains high, largely driven by costs and freight, where you are having to pay a large premium for transporting goods from the region and even across the region.”
 
+**Across the industry** (Packaged Foods): of the 10 other companies read, 70% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 5 Nov 2025 | MD & CEO: effective | Rakshit Hargave takes over from Varun Berry (external); Chief Executive Officer and Managing Director. resignation | 100 |
-| 29 Sep 2026 | CFO: effective | Ramamurthy Jayaraman takes over from N. Venkataraman (internal); Chief Financial Officer and Key Managerial Personnel. moved to another role in the company or group | 25 |
+| 29 Sep 2026 | CFO: effective | Ramamurthy Jayaraman takes over from N. Venkataraman (internal); Chief Financial Officer. moved to another role in the company or group | 25 |
 
-From the filings: “The Board at the meeting also appointed Mr. Rakshit Hargave as Managing Director and Chief Executive Officer from 15th December 2025.”
+From the filings: “Appointment of Mr. Ramamurthy Jayaraman, Vice President – Corporate Finance, as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from 1 October 2026.”
 
 ## A newer company
 
@@ -160,12 +161,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 81 | 1 × 72 + 0.3 × 19 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
-| 1b. A new management | 100 | a new chief executive from outside |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **89** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1b. A new management | 25 | a new chief financial officer |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **71** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **6** | 30% of the rating |
-| **Rating** | **51 — C** |  |
+| **Rating** | **41 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

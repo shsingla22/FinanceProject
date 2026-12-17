@@ -152,6 +152,8 @@ From the documents:
 - *call of 11 Feb 2026* — “The budget also highlights a strong focus on biopharma with INR 100 billion allocation over 5 years to develop India's end-to-end biologics and biosimilars ecosystem.”
 - *call of 19 Nov 2026* — “The demand from the government and the semi-government side, which is a research institute still, I think, is yet to recover and pick up.”
 
+**Across the industry** (Medical Equipment & Supplies): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -178,11 +180,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 94 | 1 × 72 + 0.3 × 50 + 0.15 × 47 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 50 | an appointment to the chief executive's seat |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **79** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **83** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **80** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **55 — B** |  |
+| **Rating** | **58 — B** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -188,11 +188,11 @@ From the documents:
 - *presentation of 22 Jul 2026* — “The above GRMs are weighted average of three refineries & before factoring the impact of Special”
 - *presentation of 23 Oct 2026* — “The above GRMs are before factoring the impact of Special Additional Excise Duty and Road & Infrastructure Cess, levied w.e.f. 27th March 2026.”
 
-**Across the industry** (Refineries & Marketing): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Refineries & Marketing): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

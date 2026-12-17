@@ -146,7 +146,7 @@ From the documents:
 - *call of 17 Aug 2026* — “Now, because of AI, we are able to bid for much larger projects because AI has levelled the field vis-a-vis smaller companies like us and the larger companies.”
 - *call of 12 Nov 2026* — “No impact from vendor consolidation, but we see competition from the Tier 1s and the Tier 2s because they are also starting to focus on the midsize.”
 
-**Across the industry** (Computers - Software & Consulting): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Computers - Software & Consulting): of the 25 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

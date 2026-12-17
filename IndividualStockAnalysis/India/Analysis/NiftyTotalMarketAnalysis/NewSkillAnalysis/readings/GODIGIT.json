@@ -1,0 +1,635 @@
+{
+ "symbol": "GODIGIT",
+ "stamp": "c1acb2c8cc3c4bf6d8da59be60193276",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:11:54",
+ "usage": {
+  "input": 128562,
+  "output": 9530,
+  "seconds": 78
+ },
+ "cost_usd": 0.704848,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11994.0,
+   "sales_prev_ttm_cr": 10566.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3089.0,
+   "sales_growth_latest_quarter": -0.06393939393939396,
+   "opm_pct": 12.0,
+   "industry": "General Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 334
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857739",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717697",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611120",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511966",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106480710",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847584",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708471",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472775",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"Go Digit Infoworks Service Private Limited to Amalgamate with Go Digit General Insurance Limited\".",
+    "doc_id": "106472779",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106472785",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Go Digit General Insurance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505094",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release\".",
+    "doc_id": "106505103",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — GST Search",
+    "doc_id": "106524626",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106552120",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106569996",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — General Updates-ESG Rating",
+    "doc_id": "106579482",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Scheme of Arrangement — receipt of Observation Letters from NSE and BSE with No Adverse Observation",
+    "doc_id": "106598356",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Go Digit General Insurance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602854",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Press Release\".",
+    "doc_id": "106602867",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 28, 2026.",
+    "doc_id": "106602877",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106602881",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Transparency report 14.0\".",
+    "doc_id": "106611006",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106640986",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'intimation of the date of the 10th Annual General Meeting of the Company'.",
+    "doc_id": "106694974",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'BRSR Report for FY2025-26'.",
+    "doc_id": "106697710",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Go Digit General Insurance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708443",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Press Release\".",
+    "doc_id": "106708472",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Intimation of the rescheduled date of Annual General Meeting'.",
+    "doc_id": "106708484",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Notice of rescheduled 10th Annual General Meeting",
+    "doc_id": "106710177",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "News Verification — The Exchange has sought clarification from Go Digit General Insurance Limited with respect to recent news item captioned CCI clears Go Digit Infoworks merger with insurer; Fairfax entity to hold 57.28% stake. The response from the Company is awaited.",
+    "doc_id": "106715065",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "News Verification — The Exchange has sought clarification from Go Digit General Insurance Limited with respect to recent news item captioned CCI clears Go Digit Infoworks merger with insurer; Fairfax entity to hold 57.28% stake. The response from the Company is attached.",
+    "doc_id": "106715247",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Scheme of Arrangement — receipt of approval from the Competition Commission of India",
+    "doc_id": "106715859",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Amalgamation/Merger — receipt of NCLT order allowing the first motion application filed in relation to the Scheme",
+    "doc_id": "106743932",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Scheme of Arrangement — Scheme of Arrangement - Receipt of detailed order of the approval of the Scheme from the Competition Commission of India",
+    "doc_id": "106765115",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106778120",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation — Resignation of Mr Giridhar Aramane as Non- Executive Independent Director of the company w.e.f. September 10, 2026.",
+    "doc_id": "106778123",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106778130",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106778139",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Scheme of Arrangement — update in relation to Scheme of Amalgamation of the Company",
+    "doc_id": "106790002",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Notice convening meeting of equity shareholders of the Company in accordance with the order of Hon'ble NCLT, Mumbai Bench",
+    "doc_id": "106799233",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Fairfax Declared Strategic Buyer in Auction to Acquire Interest in IDBI Bank; Plans to Contribute Digit Insurance and IIFL Capital to IDBI Bank\".",
+    "doc_id": "106819328",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Go Digit General Insurance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847539",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Financial Presentation Q2 and H1 FY2026-27\".",
+    "doc_id": "106847607",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Transparency Report\".",
+    "doc_id": "106864740",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — regarding grant of registration as IFSC Insurance Office (IIO) in branch form",
+    "doc_id": "106866224",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873257",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Cessation — Cessation of Mr Easwara Narayanan as Chief Operating Officer and Member of Senior Management of the company w.e.f. November 30, 2026.",
+    "doc_id": "106873259",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Dispute leading to invocation of arbitration proceedings",
+    "doc_id": "106885205",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Go Digit General Insurance is a digital, multi-line non-life insurer selling motor, health, travel, personal accident, fire, marine, engineering, liability and other insurance. It sells mainly through partners: brokers, carmaker (OEM) channels, banks, agents and digital platforms. In FY2026 motor made up 68.7% of gross direct premium and fire 6.6%, other lines 6.8%, and health, travel and PA the remaining 17.9%. Motor was 63.5% of gross direct premium in H1 FY27. Within motor, private car was 44%, two-wheeler 32% and commercial vehicles 24% for the year. Gross direct premium fell 1.2% in Q2 FY27 against industry growth of 7%. Management says this is deliberate: in a soft market it is choosing profitability over growth.",
+  "new": [
+   {
+    "name": "Specialty / niche commercial lines",
+    "kind": "business_line",
+    "what": "For FY27 the company set up a new 'miscellaneous' reinsurance treaty to write niche commercial risks that specialist brokers said lacked capacity. By the November 2026 call the product had been launched, pricing and rating models were built, it was being put on the broker portal, and some volumes had started. Management still gives fewer than 20 quotes at a time. In April 2026 the chairman said these lines could bring about ₹1,000 crore of premium within three to five years. In November he declined to judge their size for another six months.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Introduced with the FY2026-27 reinsurance programme (April 2026 call); product in market by the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this specialized line of business are capable of giving Digit about INR1,000 crores premium in the next three to five years",
+     "market": "described as a capacity-constrained market served by about 8 to 10 specialised brokers; no size stated"
+    },
+    "numbers_note": "The ₹1,000 crore figure is premium over three to five years, not revenue in a given year. It is the chairman's personal view, and he stresses that the company gives no guidance.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹1,000 crore of premium set against trailing four-quarter sales of ₹11,994 crore is about 8.3%. The horizon is three to five years, so the three-year share may be lower.",
+    "earnings_effect": "Management says the specialty lines should provide a cushion for both the top line and the bottom line. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So this year, I think our focus is to introduce some new lines of business in commercial."
+     },
+     {
+      "doc": "T3",
+      "quote": "this specialized line of business are capable of giving Digit about INR1,000 crores premium in the next three to five years."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is now also being put on the portal, though the number of quotes we are giving today may be less than 20."
+     }
+    ],
+    "watch": "Volumes are tiny today and management itself wants six more months before calling the business substantial, so the ₹1,000 crore ambition is unproven."
+   },
+   {
+    "name": "Possible bank parent and bancassurance channel via IDBI Bank",
+    "kind": "partnership",
+    "what": "Fairfax, the parent of Digit's promoter, was declared strategic buyer in the auction for an interest in IDBI Bank. Fairfax plans to contribute its Digit shareholding to IDBI Bank. Management says Digit has never had a large bank in its group. If the transaction goes through and the bank becomes Digit's corporate agent, Digit would try to build a bancassurance relationship, a channel it calls more profitable than others. Separately, Digit says it has recently started working with large public sector banks.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Fairfax release of 14 October 2026; public sector bank tie-ups described as recent in the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no premium figure, timeline or target for a bank channel. Management says it is not privy to when the transaction may complete.",
+    "earnings_effect": "Management says bancassurance business is typically more profitable than other channels. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "Plans to Contribute Digit Insurance and IIFL Capital to IDBI Bank"
+     },
+     {
+      "doc": "T1",
+      "quote": "And we know that bancassurance business typically, both in life, GI, health, is more profitable compared to the other channels."
+     },
+     {
+      "doc": "T1",
+      "quote": "we recently started with the large public sector banks, we work with NBFCs"
+     }
+    ],
+    "watch": "The deal is between Fairfax and the Government of India, Digit is not privy to its timing, and the bank becoming Digit's corporate agent is conditional."
+   },
+   {
+    "name": "Direct crop insurance participation",
+    "kind": "business_line",
+    "what": "Digit previously wrote crop insurance only through inward reinsurance. In April 2026 management said it would also bid in government crop tenders directly that year, after building capability for some time. By July 2026, however, the company had dropped inward crop and group health reinsurance because pricing was unattractive. No direct crop win is reported in any later document.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the April 2026 call for FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No premium, tender or target figures are given for direct crop business.",
+    "earnings_effect": "Not stated. Management describes crop tender rates as having gone down.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So I think we'll wait for this, but the capability building for crop has been going on for some time and we would participate in crop on the direct side this year because on pricing, etcetera, we have had a decent exposure."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now most of it is actually coming in because we -- the drop in the reinsurance inward business, essentially in health and crop, so group health and crop, where pricing was unattractive."
+     }
+    ],
+    "watch": "No direct tender win is reported, and management's stance on crop pricing suggests it may stay out."
+   },
+   {
+    "name": "GIFT City IFSC Insurance Office branch",
+    "kind": "geography",
+    "what": "In November 2026 the company was granted registration as an IFSC Insurance Office, to set up a branch at the International Financial Services Centre in GIFT City, Gujarat. This gives it a base for business written out of India's international financial centre. No plans, products or volumes are stated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Registration disclosed 19 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures or plans for the branch beyond the registration.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "the Company has been granted registration as International Financial Service Centre (IFSC) Insurance Office (IIO) for setting up a branch office at the International Financial Services Centre, GIFT City, Gujarat."
+     }
+    ],
+    "watch": "No business plan or volume has been disclosed, so its contribution is unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-14",
+    "kind": "acquisition",
+    "with": "Fairfax Financial Holdings / IDBI Bank",
+    "what": "Fairfax was declared strategic buyer for an interest in IDBI Bank and plans to contribute its Digit shareholding to IDBI Bank.",
+    "opens": "A potential large-bank parent and bancassurance channel for Digit, if the bank becomes its corporate agent.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "Plans to Contribute Digit Insurance and IIFL Capital to IDBI Bank"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Large public sector banks (not named)",
+    "what": "Digit recently began distributing through large public sector banks.",
+    "opens": "A wider bank distribution channel.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we recently started with the large public sector banks, we work with NBFCs"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Soft pricing across most lines, high commissions and no motor third-party price increase for five years, while claims costs rise. The company is cutting volume in private car, commercial vehicles and fire as a result.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The market is still soft other than property, where since midSeptember, we have seen some increase. No TP price hikes till now."
+   },
+   {
+    "condition": "Fire and property pricing has started to firm since mid-September 2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And with some pricing discipline coming back in fire, we hope the next quarters and couple of quarters are better from that perspective."
+   },
+   {
+    "condition": "The regulator's discussion paper on expense-of-management and commission rules. It may cap commissions and give crop and similar business one-third weightage. Management expects this could improve group health pricing and says it sees no reason Digit would be worse off.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think when you look at this discussion paper, I think it acknowledges that the present EoM guidelines have not resulted in the outcome which was intended."
+   },
+   {
+    "condition": "The June 2026 Supreme Court motor third-party judgment (Shishupal) raising homemaker compensation. It is being interpreted differently by high courts, and Digit is responding with underwriting changes and faster settlements.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "whenever a judgment has come from the past experience, Sarla Verma, Pranay Sethi, etcetera, it normally takes 3 years for the full impact to work through."
+   },
+   {
+    "condition": "The industry-wide move to Ind AS (from April 2027 for all insurers) ends upfront booking of reinsurance commission. Combined with high equity markets, management says this threatens peers' profit props more than Digit's.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Both are now under threat due to IFRS or Indian Accounting Standards and the present stock market level."
+   }
+  ],
+  "summary": "Little at Go Digit is genuinely new. The core motor, health and commercial business is being deliberately shrunk in a soft market: gross written premium fell 3.6% in Q2 FY27, and the company is choosing profit over growth. The most concrete new item is a set of niche specialty commercial lines. These launched in FY27 but are still at fewer than 20 quotes. The chairman has said they could bring about ₹1,000 crore of premium in three to five years, about 8% of trailing sales of ₹11,994 crore, but in November he declined to size them for another six months. A possible bancassurance channel would follow Fairfax's plan to contribute Digit to IDBI Bank, which management calls a more profitable channel, but its timing and terms are outside Digit's control. A GIFT City IFSC branch registration and a stated intent to bid directly for crop tenders are unquantified. In the industry, firmer fire pricing, possible commission and expense-of-management reform, and the move to Ind AS could help. A soft market and the new third-party compensation judgment weigh against.",
+  "nothing_new_because": null
+ }
+}

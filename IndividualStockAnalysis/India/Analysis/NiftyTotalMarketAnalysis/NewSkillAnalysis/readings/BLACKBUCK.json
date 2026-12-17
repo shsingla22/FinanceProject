@@ -1,0 +1,622 @@
+{
+ "symbol": "BLACKBUCK",
+ "stamp": "f6b9db6f0a617e7456ee700518316cc6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:42",
+ "usage": {
+  "input": 79940,
+  "output": 11715,
+  "seconds": 96
+ },
+ "cost_usd": 0.55406,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 796.0,
+   "sales_prev_ttm_cr": 531.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 235.0,
+   "sales_growth_latest_quarter": 0.5562913907284768,
+   "opm_pct": 22.0,
+   "industry": "Transport Related Services",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 559
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846591",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722198",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633968",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531667",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834129",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715202",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106448678",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Disclosure Received under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeover) Regulations, 2011.'.",
+    "doc_id": "106450083",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Disclosure Received under Regulation 29(2) of SEBI (Substantial Acquisition of Shares andTakeover) Regulations, 2011.'.",
+    "doc_id": "106450128",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468621",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Cessation — Cessation of Ms Shilpi Pandey as Chief People Officer of the company w.e.f. January 20, 2026.",
+    "doc_id": "106499367",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — BLACKBUCK LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521303",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Disclosure Received under Regulation 29(2) of SEBI (Substantial Acquisition of Shares andTakeover) Regulations, 2011.'.",
+    "doc_id": "106537084",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Cessation — Cessation of Ms Manish Singh as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106564158",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106567757",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106597015",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617510",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — BLACKBUCK LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629303",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — ''.Communication to the Shareholders w.r.t. Change of the registered office of the Company",
+    "doc_id": "106637342",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation — Resignation of Mr Barun Pandey as Company Secretary Compliance Officer & Head legal of the company w.e.f. July 31, 2026.",
+    "doc_id": "106645928",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106645942",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106666722",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Disclosure under Regulation 31(1) of SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106681926",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106710780",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — BLACKBUCK LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715184",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — grant of Stock Options equivalent to 50308 equity shares under BlackBuck Limited Employee Stock Option Scheme 2016",
+    "doc_id": "106715749",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106718796",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year ended March 31, 2026'.",
+    "doc_id": "106756572",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Letter to shareholders who have not registered email address",
+    "doc_id": "106758048",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 11, 2026.",
+    "doc_id": "106778687",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778718",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — ESOP Trust Deed",
+    "doc_id": "106791756",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106791871",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Investment in wholly owned subsidiary through Rights Issue",
+    "doc_id": "106797593",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 12, 2026.",
+    "doc_id": "106814426",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — BLACKBUCK LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834116",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Statement of Deviation and Variation",
+    "doc_id": "106834225",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — 'Intimation regarding change in Corporate Office Address of KFin Technologies Limited, the Registrar and Share Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106869681",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — change in name of wholly owned subsidiary under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015''.",
+    "doc_id": "106871902",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106887509",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BlackBuck runs a mobile app and a network of more than 10,000 physical touchpoints for Indian truck operators, with about 895,000 average monthly transacting customers in Q2 FY27. It reports two groups of businesses. 'Core' covers payments (mainly FASTag tolling, plus fuel payments) and telematics (GPS vehicle tracking, AIS-mandated tracking devices and fuel sensors). It made ₹161.39 crore of the ₹235.33 crore Q2 FY27 revenue from operations, about 69%. 'Growth businesses' cover Superloads (a managed load marketplace) and vehicle-finance loan origination for partner lenders. They made ₹73.94 crore, about 31%, and grew 166% year on year.",
+  "new": [
+   {
+    "name": "Superloads (managed full-stack load marketplace)",
+    "kind": "business_line",
+    "what": "Superloads matches loads with trucks and runs the whole trip for the customer: demand, payments, collections and execution. It earns a commission, and gross revenue is booked. This is unlike the older low-touch loads classifieds, which earn subscription income. It started in Bangalore and is now live in 14 cities. Management calls it the main area of investment and an AI-first business, and it is the main driver of the fast-growing 'growth businesses' segment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Bangalore was the first hub; 10 more cities were launched by March–April 2026, taking it to 14 cities (Q1 FY27 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A hub becomes relevant at about 5,000 loads a month (200–250 a day). Over the long term, '50 to 60% of that hit revenue can flow into EBITDA'. A separate segment disclosure is expected 'three to four quarters down the line' (said in July 2026).",
+     "market": "Management says that even at its target 'playbook' scale it would hold under 2.5% of the overall market and under 5% of the TAM. India has '300 plus industrial hubs' and Superloads is in 14 of them."
+    },
+    "numbers_note": "Superloads revenue is not disclosed separately. The growth businesses segment (Superloads plus vehicle finance) made ₹73.94 crore in Q2 FY27, up 166% year on year and 25% quarter on quarter, and ₹132.93 crore in H1 FY27. The city split changed between calls: the July 2026 call said four initial cities (Bangalore, Hyderabad, Mumbai, Chennai) plus 10 new ones. The October 2026 call said 2 earlier cities plus 12 newer ones.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The growth businesses already made ₹73.94 crore of ₹235.33 crore Q2 FY27 revenue, about 31%, and grew 166% year on year. Management describes Superloads as the business leading that growth. The split between Superloads and vehicle finance is not given, so Superloads' own share is not stated.",
+    "earnings_effect": "It is in an investment phase and is loss-making at the EBITDA level, though management says it is positive at contribution margin. Mature cohorts reportedly break even in 3–4 months, and 6–9-month cohorts earn 30–40% EBITDA. The step-up in Superloads spending helped push total expenses up 36%, and adjusted EBITDA grew 29% against revenue growth of 56%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Growth businesses grew by 166% Y-o-Y and 25% Q-o-Q in Q2’FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "we are present in 14 cities, of which 2 cities are earlier cities and the remaining 12 are newer cities."
+     },
+     {
+      "doc": "T4",
+      "quote": "we'll probably able to demonstrate that maybe 50 to 60% of that hit revenue can flow into EBITDA on a long-term basis when the stability sort of comes in."
+     }
+    ],
+    "watch": "Superloads revenue and losses are not disclosed separately, management admitted in May 2026 that 'the pace of super loads definitely could have been much stronger', and even the first hub had not yet reached the 5,000-loads-a-month scale."
+   },
+   {
+    "name": "Vehicle finance origination for partner lenders",
+    "kind": "business_line",
+    "what": "BlackBuck sources and services truck loans for partner lenders, using its app and its data on truck operators. It earns sourcing (origination) fees and collection or operating fees. The loans sit mostly on partners' books, and BlackBuck co-lends about 10% through its subsidiary Blackbuck Finserve. The company invested ₹100 crore in that subsidiary through a rights issue and gave it a corporate guarantee.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described in May 2026 as 'a bit older business compared to super loads'; no start date given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA break-even in FY27; management said 'we are on track to achieve that'.",
+     "market": null
+    },
+    "numbers_note": "Assets managed by partners were close to ₹600 crore at FY26, of which about 10% was on BlackBuck's own books. The ₹100 crore rights-issue investment in Blackbuck Finserve (December 2025, filing F004) is equity in a subsidiary, not capex. Vehicle-finance revenue is not split out from the growth businesses segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue is commission only and is not reported separately from Superloads. The only size figures are about ₹600 crore of partner-managed loans and a FY27 break-even target, which cannot be turned into a share of sales.",
+    "earnings_effect": "It is loss-making today and expected to reach EBITDA break-even in FY27. After that management expects it to generate cash and move into a 'core business kind of a trajectory'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Close to 600 crores is the assets managed by our partners overall in our books. About 10 percentage is basically on our books."
+     },
+     {
+      "doc": "T1",
+      "quote": "Talking about vehicle finance, where we gave a narrative at the start of the year that this will be the year of EBITDA break-even, we are on track to achieve that."
+     }
+    ],
+    "watch": "Growth depends on partner lenders' credit appetite, and management itself says it 'may not be a nonlinear business'."
+   },
+   {
+    "name": "Own-issued BlackBuck FASTags through the PPI subsidiary",
+    "kind": "product",
+    "what": "Until now BlackBuck sold FASTags issued by partner banks. It now also issues its own tags through a subsidiary holding a prepaid payment instrument (PPI) licence. That subsidiary was referred to as BlackBuck TZF and has been renamed BlackBuck Payments Private Limited. BlackBuck put ₹22 crore into it through a rights issue in September 2026, and Q2 FY27 saw a 'significant uptick' in tags issued this way.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Uptick reported in Q2 FY27; start date not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Long term, management expects a coexisting model in which partners still do the majority of the volume.",
+     "market": "Tolling GTV was ₹7,070 crore in Q2 FY27. Management put BlackBuck's market share in the late 40s per cent in February 2026."
+    },
+    "numbers_note": "The ₹21.99 crore rights-issue investment in TZF Logistics Solutions (F028) is equity in a subsidiary. The subsidiary was later renamed BlackBuck Payments Private Limited (F033).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, tag count or take-rate figure is given for own-issued tags. Management says partner-issued tags will remain the majority.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within that, the whole full stack business on tolling where we have our own Fastags using our own subsidiary, Blackbuck TZF, where we have our PPI entity, we saw a significant uptick in issuing our tags as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Long-term, as we have always maintained, it will be a partner-led model where everything will be essentially coexisting, and the part with partners will still be doing the majority of numbers."
+     }
+    ],
+    "watch": "The economics of self-issued tags compared with partner tags are not disclosed, and running its own PPI brings regulatory exposure."
+   },
+   {
+    "name": "AIS-mandated telematics devices",
+    "kind": "product",
+    "what": "State mandates now require AIS-standard tracking devices, and BlackBuck is winning share in this market. AIS sales doubled in Q4 FY26, and device sales then hit successive record highs in Q1 and Q2 FY27. Revenue is recognised over the subscription period, so deferred revenue is building up, and renewals are expected to add high-margin income later.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "AIS sales doubled in Q4 FY26; record device sales followed in Q1 and Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "AIS is mandatory across 10 states (May 2026)."
+    },
+    "numbers_note": "Telematics revenue is not split from the core segment, which made ₹161.39 crore in Q2 FY27, up 31% year on year. Deferred revenue grew 56% year on year. Q2 core growth of 11% quarter on quarter was attributed largely to telematics.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No telematics or AIS revenue figure is given. The only indicators are 56% growth in deferred revenue and record device sales.",
+    "earnings_effect": "It weighs on margins in the near term. Telematics has a lower contribution margin, devices are depreciated over two years (depreciation roughly doubled year on year), and customer acquisition costs are paid upfront. Management expects renewals, at first-year renewal rates in the early 70s per cent rising into the 80s, to flow strongly into EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The large part of the acceleration is because of AIS mandates happening across states for various different use cases and inside that we are playing a material role by capturing incremental market share"
+     },
+     {
+      "doc": "T1",
+      "quote": "you would have seen that growth on deferred revenues also has been 56% year-on-year"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, telematics needs investment in the device, which we depreciate over a period of two years."
+     }
+    ],
+    "watch": "Growth depends on state mandates, and the expected renewal profits have yet to show up in reported earnings."
+   },
+   {
+    "name": "Fuel sensor and dash cam",
+    "kind": "product",
+    "what": "These are higher-end telematics products added to basic GPS tracking. The fuel sensor is selling and is described as a newer business that keeps compounding. The dash cam is in pilot. Management says the company is 'getting into' both 'in a big way', but they account for only a very small part of the telematics acceleration.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fuel sensor described as newer in May 2026; dash cam in pilot as of October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or unit figures are given; management only says they are a very small part of the telematics acceleration.",
+    "earnings_effect": "Higher-end products renew at rates 5–10 percentage points better than basic GPS; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "a very small part of the acceleration is attributed to new product launches like the fuel sensor and dash cam, which we are getting into in a big way."
+     },
+     {
+      "doc": "T1",
+      "quote": "and dash cam we are piloting as we speak"
+     }
+    ],
+    "watch": "Both products are small and the dash cam is still only a pilot."
+   },
+   {
+    "name": "AI-led workflows (load placement and KYC automation)",
+    "kind": "technology",
+    "what": "BlackBuck uses AI calling to contact truckers for load placement, and about 40–50% of Superloads loads are now AI-enabled. It has also automated FASTag KYC desks, cutting their headcount by about 85% and their cost by 65–70%. Management credits AI-driven productivity for Superloads' growth and expects margin gains in older workflows.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described in the Q1 FY27 call (July 2026) as being rolled out over roughly nine months.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and productivity lever, not a revenue line, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Management expects it to 'help probably improve margins further'. The KYC desk cost has fallen 65–70%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "close to about 40 to 50% of the loads give or take on any day are AI enabled today."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we've seen, we've been able to reduce the headcounts in these desks by like 85%."
+     }
+    ],
+    "watch": "No company-wide savings figure is given, and total expenses still rose 36% year on year."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "State mandates are requiring AIS-standard vehicle tracking devices, which is driving record telematics sales.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "AIS is now mandatory across 10 states which drives the growth of AIS"
+   },
+   {
+    "condition": "The West Asia conflict and oil crisis cut intercity truck movement in April 2026. Management says tolling has since largely normalised.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the first quarter was obviously the entire oil crisis and movement being a bit of a deceleration lead to the first quarter downward trend otherwise it could have been better."
+   },
+   {
+    "condition": "Oil marketing companies suspended the loyalty programme on which BlackBuck's fuel payments business is built. As of July 2026 there was only a partial recovery.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "they have suspended their loyalty program temporarily."
+   },
+   {
+    "condition": "A proposed merchant discount rate (MDR) on UPI could affect FASTag recharges. Management expects close to zero impact because of sub-₹2,000 transactions and the pre-debit mandate route.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, using mix of these strategies, we believe the impact of MDR on UPI will be significantly close to zero possibly for our business."
+   },
+   {
+    "condition": "A large logistics company has signalled it may enter tolling, fuelling and vehicle finance for truck operators. Management sees no near-term threat.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "delhivery in the recent filing highlighted that they might enter into this overall tolling, fuelling, and even vehicle financing business for truck operators."
+   }
+  ],
+  "summary": "BlackBuck's newest and largest bet is Superloads, a managed load marketplace now in 14 cities. Together with partner-led vehicle-finance origination, it makes up the 'growth businesses', which earned ₹73.94 crore in Q2 FY27, about 31% of revenue, up 166% year on year. The company does not split Superloads from vehicle finance, so Superloads' own size is not stated. Within the core business, the newer elements are AIS-mandated telematics devices, now at record sales and a large driver of growth, and FASTags issued through BlackBuck's own PPI subsidiary, newly renamed BlackBuck Payments. These sit alongside the fuel sensor, a dash cam still in pilot, and AI automation that has sharply cut some operating costs. For now the new businesses weigh on earnings. Adjusted EBITDA grew 29% against revenue growth of 56%, core operating leverage slipped to about 50%, telematics depreciation roughly doubled, and Superloads and vehicle finance are loss-making. Management's targets are vehicle-finance EBITDA break-even in FY27 and long-run Superloads EBITDA of 50–60% of its net revenue, but neither is yet visible in segment figures. The company also incorporated a new subsidiary, BlackBuck Transport Services, in September 2026, though the filings shown do not state its purpose. There were no large orders or named partnerships in the year.",
+  "nothing_new_because": null
+ }
+}

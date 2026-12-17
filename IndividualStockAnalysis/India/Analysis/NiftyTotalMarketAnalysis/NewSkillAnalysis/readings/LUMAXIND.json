@@ -1,0 +1,730 @@
+{
+ "symbol": "LUMAXIND",
+ "stamp": "1270c5bc7c40c6493305369d111d7de5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:57:00",
+ "usage": {
+  "input": 115835,
+  "output": 16042,
+  "seconds": 122
+ },
+ "cost_usd": 0.78418,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4818.0,
+   "sales_prev_ttm_cr": 3742.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1342.0,
+   "sales_growth_latest_quarter": 0.330029732408325,
+   "opm_pct": 8.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 808
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842354",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748670",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656057",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541192",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446662",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106829184",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733325",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Lumax Industries Limited has submitted to the Exchange outcome of the Board meeting held on February 10, 2026 which inter-alia includes the Standalone and Consolidated Un-audited Financial Results of the Company for the 3rd Quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106527925",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Cessation — Lumax Industries Limited has informed the Exchange that Board of Directors of the Company have taken note of the cessation of Mr. Alok Verma from the position of Senior Vice President - Projects and Manufacturing Support, Senior Management Personnel of the Company, w.e.f the close of business hours of November 30, 2025, upon attaining the age of superannuation",
+    "doc_id": "106527949",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Investor Release of Financial Results for the 3rd Quarter and Nine Months ended December 31, 2025\".",
+    "doc_id": "106528913",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Lumax Industries Limited has submitted to the Exchange, the outcome of Board Meeting held on May 28, 2026 along with the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645544",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Re-appointment of Mr. Tadayoshi Aoki (DIN: 08053387) as Senior Executive Director - Whole Time Director (KeyManagerial Personnel) of the Company for the further tenure of Three (3) years w.e.f. February03, 2027",
+    "doc_id": "106645821",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Change in Designation, of Mr. Deepak Jain (DIN: 00004972) from Chairman and Managing Director to Chairman (Whole Time Director - Key Managerial Personnel) w.e.f. May 28, 2026,",
+    "doc_id": "106645822",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Change in Designation, of Mr. Anmol Jain (DIN: 00004993) from Joint Managing Director (Key Managerial Personnel) to Managing Director (Key Managerial Personnel) w.e.f. May 28, 2026.",
+    "doc_id": "106645823",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — The Board of Directors in their meeting held on May 28, 2026 , consider and approved for convening and holding the 45th Annual General Meeting (\"AGM\") of the Company on Monday , 24th August, 2026 for the Financial year ended March 31, 2026 through Video Conferencing/other Audio -visual means",
+    "doc_id": "106645902",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — Investor Release of Financial Results for the 4th Quarter and year ended March 31, 2026",
+    "doc_id": "106646181",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Intimation to Shareholders for Transfer of Unpaid/Unclaimed Dividend for the Financial Year 2018- 19 and the underlying Equity Shares to Investor Education and Protection Fund (IEPF).",
+    "doc_id": "106668758",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Intimation for change in the date of 45th Annual General Meeting and cut-off date for the purpose of determining the shareholders entitled to attend and/or vote at the ensuing Annual General Meeting of Lumax Industries Limited",
+    "doc_id": "106700557",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Communication to Shareholders - Intimation regarding Tax Deduction at Source on Dividend",
+    "doc_id": "106702045",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — The Board of Directors of the Company through Circular Resolution have, today i.e. July 20, 2026, approved the proposal to designate Mr. C S Singh, Chief Technology Officer (CTO) - 4W as Senior Management Personnel of the Company with effect from July 20, 2026.",
+    "doc_id": "106703782",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — The Board of Directors of the Company through Circular Resolution have, today i.e. July 20, 2026, approved the proposal to designate Mr. Suva Ranjan Das, Chief Technology Officer - Electronics and Technologies as Senior Management Personnel of the Company with effect from July 20, 2026.",
+    "doc_id": "106703783",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — The Board of Directors of the Company through Circular Resolution have, today i.e. July 20, 2026, approved the proposal to designate Mr. Suveer Sheopuri, Business Marketing Head 2W Vertical as Senior Management Personnel of the Company with effect from July 20, 2026.",
+    "doc_id": "106703784",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — The Board of Directors of the Company through Circular Resolution have, today i.e. July 20, 2026, approved the proposal to designate Mr. Pramod Saini, Business Marketing Head - 4W (Group 2) as Senior Management Personnel of the Company with effect from July 20, 2026.",
+    "doc_id": "106703785",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — The Board of Directors of the Company through Circular Resolution today i.e. July 20, 2026, have considered and approved the cessation of Mr. Norihisa Sato, Executive Vice President Global Relations Department, as Senior Management Personnel of the Company, with effect from July 20, 2026",
+    "doc_id": "106703810",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depositories.",
+    "doc_id": "106721172",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Lumax Industries Limited has submitted to the Exchange the outcome of the Board meeting held on August 08, 2026 including Un-audited Standalone and Consolidated Financial Results for 1st Quarter ended June 30, 2026.",
+    "doc_id": "106733166",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Investor Release of Financial Results for the 1st Quarter ended June 30, 2026.\".",
+    "doc_id": "106733341",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Lumax Industries Limited has submitted to the Exchange, the Outcome of the Board Meeting held on Monday, October 26, 2026.",
+    "doc_id": "106828342",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Change in Management — Extension of the term of Mr. Raajesh Kumar Gupta as the Company Secretary (Key Managerial Personnel designated as Senior Management Personnel) of the Company for a period of One (1) year with effect from January O 1, 202 7 consequent to attaining the age of Superannuation on December 3 1, 2026 based on the recommendation of the Nomination & Remuneration Committee.",
+    "doc_id": "106828347",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Investor Release of Financial Results for the 2nd Quarter and Half Year ended September 30,2026.\".",
+    "doc_id": "106828862",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Intimation regarding change in address of the Corporate Office of Registrar to an Issue and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106842390",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lumax Industries makes automotive lighting (headlamps, tail lamps, fog lamps, signal lamps and the electronics inside them) and sells almost entirely to vehicle makers (OEMs) in India. Its technology partner and 37.5% shareholder is Stanley Electric of Japan. In H1 FY27, passenger vehicles were 63% of revenue, two- and three-wheelers 31%, and commercial vehicles and others 6%. Front lighting was 68%, rear lighting 22% and other products 10%, and LED lamps made up 63% of revenue. Maruti Suzuki is the largest customer at about 26% of H1 FY27 manufacturing sales, followed by M&M, HMSI and Tata Motors. Hyundai is served through the associate SL Lumax, which is equity-accounted and not included in sales.",
+  "new": [
+   {
+    "name": "Bengaluru greenfield plant for Maruti Suzuki and Toyota programmes",
+    "kind": "capacity",
+    "what": "In 2025 the board approved a new plant in Bengaluru, Karnataka, at a capital cost of about ₹140 crore. It will serve newly won Maruti Suzuki and Toyota Kirloskar orders, including Lumax's first headlamp business with Toyota. Capex for it was brought forward into FY26, and commissioning is expected from Q4 FY27. Management says about one-third of the order book will be delivered into the Bengaluru region.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval disclosed on the November 10, 2025 call; commissioning expected from Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 140,
+     "target": "peak annualized turnover of around Rs. 450 crores once fully ramped up",
+     "market": null
+    },
+    "numbers_note": "The ₹140 crore capex and ₹450 crore peak turnover are from the November 2025 call. Later calls only confirm the Q4 FY27 commissioning date.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A peak turnover of ₹450 crore equals about 9% of trailing four-quarter sales of ₹4,818 crore. It would be a somewhat smaller share of the larger sales base three years out.",
+    "earnings_effect": "Not stated for the plant itself. Management expects operating leverage from new capacity in general to lift EBITDA margins toward 12-13%.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Also, the board has approved the setting up of a new manufacturing facility in Bengaluru, Karnataka with a capital investment of approximately Rs. 140 crores."
+     },
+     {
+      "doc": "T5",
+      "quote": "Once fully ramped up, the plant is expected to achieve a peak annualized turnover of around Rs. 450 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "our Bengaluru plant expansion to support Maruti and Toyota's upcoming models is progressing satisfactorily and is expected to be commissioned from Q4 of FY 27."
+     }
+    ],
+    "watch": "Revenue depends on the launch timing and volumes of the specific Maruti and Toyota models, and the plant has not yet started production."
+   },
+   {
+    "name": "Skoda-Volkswagen business from Chakan Phase 2",
+    "kind": "customer_class",
+    "what": "Lumax started Phase 2 of its Chakan facility around Q4 FY26, mainly to supply Skoda and Volkswagen. That business drove the 'Others' customer group up 133% year on year in Q1 FY27. Management guided FY27 revenue of ₹250-300 crore from the ramp-up and expects its Volkswagen/Skoda tail-lamp wallet share to rise from about 30% to about 70%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Operations commenced around March-April 2026 (Q4 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 133,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ramp up will take up in FY 27 to INR250 crores to INR300 crores",
+     "market": null
+    },
+    "numbers_note": "The 133% growth applies to the whole 'Others' customer group in Q1 FY27, which also includes John Deere, TVS and Ashok Leyland. 'Others' was ₹154 crore (12%) of Q2 FY27 manufacturing sales, but no separate Skoda-VW revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Guided FY27 revenue of ₹250-300 crore equals about 5-6% of trailing sales of ₹4,818 crore. A planned rise in tail-lamp wallet share from 30% to about 70% supports at least holding that share.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We recently commenced operations for Phase 2 of our Chakan facility, which will primarily cater to the requirements of Skoda and Volkswagen, further strengthening our presence in the Western region."
+     },
+     {
+      "doc": "T4",
+      "quote": "ramp up will take up in FY 27 to INR250 crores to INR300 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "And Volkswagen India or Škoda India, where currently we are at about 30% of the tail lamp wallet share, this is likely to go up to close to about 70% or so over the next 2 to 3 years."
+     }
+    ],
+    "watch": "The revenue depends on Skoda-Volkswagen's India volumes, which the documents do not discuss."
+   },
+   {
+    "name": "Full lighting system for Maruti e Vitara (export EV programme)",
+    "kind": "order",
+    "what": "Lumax supplies the full lighting system, including India's first ADB headlamp, for Maruti Suzuki's e Vitara electric SUV. Maruti plans to export the e Vitara to over a hundred countries. Lumax invested significantly in its Gujarat facility for this model. Management sized the programme at ₹400-500 crore a year if Maruti reaches its intended volumes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production had recently started as of November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "annual revenue of about close to Rs. 400 crores to Rs. 500 crores annually at a 150,000-170,000 annual volume",
+     "market": null
+    },
+    "numbers_note": "The revenue potential depends on Maruti reaching 150,000-170,000 units a year, as stated in November 2025. No actual revenue is disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹400-500 crore a year equals about 8-10% of trailing sales of ₹4,818 crore, conditional on Maruti hitting its planned e Vitara volumes.",
+    "earnings_effect": "Management said the margin is in a similar range to other Maruti lighting business.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So, that model is largely the eVitara, which has been recently launched. We are on the full lighting system there."
+     },
+     {
+      "doc": "T5",
+      "quote": "I do expect this business to have probably an annual revenue of about close to Rs. 400 crores to Rs. 500 crores annually at a 150,000-170,000 annual volume, which they do intend on making going forward."
+     }
+    ],
+    "watch": "The figure was a conditional estimate, and later documents do not report e Vitara volumes or revenue."
+   },
+   {
+    "name": "Adaptive Driving Beam (ADB) and intelligent lighting",
+    "kind": "technology",
+    "what": "Lumax says it was the first company in India to introduce ADB, an intelligent matrix headlamp, launched on Maruti's e Vitara. Development work is done with Stanley and at its Czech and Taiwan engineering centres. It is also developing projection, OLED, DLP, multi-pixel LED and laser lighting. ADB raises content per vehicle but is currently limited to a couple of models.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 onwards (ADB launch on the e Vitara)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ADB as a technology, perhaps over the next 3 to 5 years, will gain traction",
+     "market": "Passenger car lighting content today of INR 15,000 to INR 20,000 per vehicle, which management expects to reach INR 22,000 to INR 25,000 over 4-5 years"
+    },
+    "numbers_note": "P1 states an ADB-equipped EV carries about 20-25% more lighting content than a comparable model. No ADB revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or target is given for ADB. Management only says adoption is limited to a couple of models and should gain traction over 3-5 years.",
+    "earnings_effect": "Management says new technologies may slightly raise raw-material consumption but will support EBITDA through higher content per vehicle and operating leverage.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Having said that, again, we are proud to say that we were actually the first company in Indian automotive lighting landscape, which introduced the ADB despite these global giants and the global lighting makers, which you mentioned having presence in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the penetration of ADB is very right now limited to just about a couple of models."
+     }
+    ],
+    "watch": "Global players such as Hella, Valeo and Marelli can offer integrated camera-ADAS lighting, and Lumax's ADB has no camera integration."
+   },
+   {
+    "name": "Electronics localization and proprietary Lumax LED modules",
+    "kind": "technology",
+    "what": "Lumax runs its own in-house SMT (circuit-board assembly) electronics line at Bawal and has localized 60-70% of bare PCBs. It aims to raise overall LED localization from 30-35% to over 50%, including LED driver and light-control modules. It is also developing proprietary Lumax standard lighting modules made in India. Management expects localization to add 70-90 bps to margins over 2-3 years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "SMT lines started about six years ago; the module localization plan is in discussion",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50%+ LED localisation target, up from 30–35%",
+     "market": null
+    },
+    "numbers_note": "In the Q2 FY27 call the CFO said auto lighting is not in the PLI scheme. This contradicts the P1 slide citing 'PLI eligibility'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost-and-margin lever, not a sales line. No revenue is attached to it.",
+    "earnings_effect": "Management expects about 70-90 bps of margin gain from localization and currency/import benefits over 2-3 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the bare PCB is localized around 60-70%. SMT (Surface Mount Technology), which is our own in-house captive unit, is 100% localized."
+     },
+     {
+      "doc": "T2",
+      "quote": "And based on the currency and the import benefits, we foresee that somewhere around 70 to 90 bps gain will definitely flow into the business."
+     },
+     {
+      "doc": "T2",
+      "quote": "Simultaneously, we are investing in the development of proprietary Lumax standard lighting modules, which are engineered specifically for the Indian market requirements, validated for local operating conditions and manufactured in India."
+     }
+    ],
+    "watch": "Management has no firm plan yet, and module localization depends on Stanley and on scale beyond Lumax's own needs."
+   },
+   {
+    "name": "Wallet-share gains at Maruti, HMSI, Toyota, Suzuki 2W and others",
+    "kind": "order",
+    "what": "The order book implies higher shares of lighting purchases at several OEMs. Maruti headlamp/tail lamp share is expected to rise from 25-30% to 35-40%. HMSI tail lamps go from under 20% to near 50%. Toyota gains front lighting share of 15-20% from zero, and Suzuki two-wheelers roughly double to above 30%. About 60% of the ₹2,580 crore order book, around ₹1,500 crore, is due for start of production in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Orders won during FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2580,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost 60% of the order book gets delivered in FY 28, which is almost close to INR 1,500 crore revenue",
+     "market": null
+    },
+    "numbers_note": "₹1,500 crore is management's estimate of order-book revenue entering production in FY28, across all customers.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹1,500 crore of new-programme revenue in FY28 is about 31% of trailing sales of ₹4,818 crore. Part of it replaces existing models rather than adding to them.",
+    "earnings_effect": "Not stated specifically. Management expects operating leverage on growth to help margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Also, Honda Motorcycle and Scooter India, we've got a significant order win, specifically on the tail lamps, where the current wallet share was less than 20%, and we are expected to increase our wallet share near to 50% on the tail lamp."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, the wallet share at Maruti Suzuki on a headlamp, tail lamp put together is anywhere between 25-30%, and this wallet share will be increasing to anywhere between 35-40% over the next 2 to 3 years."
+     }
+    ],
+    "watch": "Order-book revenue depends on OEM model launches and volumes, which can slip."
+   },
+   {
+    "name": "HVAC panels for Honda",
+    "kind": "product",
+    "what": "Through its Stanley partnership, Lumax began making HVAC (air-conditioning control) panels in Q3 FY24 for one customer, Honda Cars. It is a product outside lighting. Revenue is about ₹18-20 crore a year against an expected peak of ₹35-40 crore, because Honda's volumes disappointed. Management says the focus remains lighting.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Production started in Q3 FY24",
+    "numbers": {
+     "revenue_cr": 19,
+     "revenue_period": "annualized, as of August 2026 (stated as INR 18-20 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "peak revenue for that one particular customer was expected to be around between INR 35 - 40 crore",
+     "market": null
+    },
+    "numbers_note": "Revenue is the midpoint of the stated ₹18-20 crore annualized range.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the expected ₹35-40 crore peak is under 1% of trailing sales of ₹4,818 crore, and there are no other customers.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "HVAC, we got for Honda, I think we did about close to INR 18 - 20 crore revenue in an annualized basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "Unfortunately, the volumes of Honda itself have taken a beating, not in line with what was estimated."
+     }
+    ],
+    "watch": "There is only one customer, and its volumes are weak."
+   },
+   {
+    "name": "Export lighting supply via OEM international purchasing offices",
+    "kind": "geography",
+    "what": "Lumax is talking to OEMs' international purchasing offices in India about supplying lamps for vehicles made globally. It lists exports as a growth pillar through the Stanley network. Management expects only a minuscule amount of export revenue, in 2-3 years.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussions ongoing as of October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "probably in the next 2 to 3 years, we can see some export revenue to come in",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management describes any export revenue as a minuscule number compared with domestic sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And probably in the next 2 to 3 years, we can see some export revenue to come in. But again, it will be a minuscule number compared to the domestic."
+     }
+    ],
+    "watch": "There are no orders yet, and such engagements typically take a couple of years to fructify."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-27",
+    "what": "First headlamp (front lighting) business for a forthcoming Toyota Kirloskar model, served from the new Bengaluru plant",
+    "customer": "Toyota Kirloskar Motor",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "The order book has been attained for the headlamp business for one of the forthcoming models. And with that, we should be about close to 15-20% of the front lighting share."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Significant tail-lamp order win lifting wallet share from under 20% to near 50%",
+    "customer": "Honda Motorcycle and Scooter India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Also, Honda Motorcycle and Scooter India, we've got a significant order win, specifically on the tail lamps, where the current wallet share was less than 20%, and we are expected to increase our wallet share near to 50% on the tail lamp."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "All tail lamps for the Skoda Kushaq facelift",
+    "customer": "Skoda",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have also received orders from Skoda for the Kushaq facelift where we'll be supplying all tail lamps."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "Headlamp, turn indicator, tail lamp and lid lamp for the Urban Cruiser Ebella",
+    "customer": "Toyota Kirloskar Motor",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Another order win is from Toyota Kirloskar for Urban Cruiser Ebella for headlamp and small turn indicator lamps, and tail lamp and lid lamp."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "Front fog, cornering, map reading, sun visor and roof lamps for the XUV 7XO",
+    "customer": "Mahindra & Mahindra",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In the passenger vehicle segment, we have won orders from Mahindra XUV 7XO, where we are supplying the front fog lamp, cornering lamp, map reading, sun visor and roof lamp."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "Headlamps and front turn signal lamps for the E-Access electric scooter",
+    "customer": "Suzuki Motorcycle India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In the 2-wheeler segment, we have won a prestigious order from Suzuki Motorcycles for the E-Access for the supply of front turning signal lamps and headlamps."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Front foglamps and auxiliary tail lamps for the Tata Sierra",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In the passenger vehicle segment, we have won orders from Tata Motors for the newly launched Sierra, where we'll be supplying the front foglamps and auxiliary tail lamps."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Headlamps for the flagship Apache RTX300",
+    "customer": "TVS Motor",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In the 2-wheeler segment, we have won a prestigious order from TVS for the flagship Apache RTX300 for the supply of headlamps."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Headlamps, tail lamps and reflectors for last-mile e-rickshaws",
+    "customer": "Mahindra (Last Mile Mobility)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In the 3-wheeler segment, we have also received orders from Mahindra for the Last Mile Mobility e-rickshaws, where we'll be supplying headlamps, tail lamps and reflex reflectors."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Headlamps for the Traveller 2 commercial vehicle",
+    "customer": "Force Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And in Commercial Vehicles, we have won orders from Force Motors to supply head lamps for Traveller 2."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2580,
+   "as_of": "Q2 FY27 (October 27, 2026 call; results to September 30, 2026)",
+   "doc": "T1",
+   "quote": "Our order book is at INR 2,580 crore, and LED lighting accounts for approximately 80% of the order book, while EV (Electric Vehicle) program accounts for approximately 11%."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Stanley Electric, Japan (37.5% shareholder, partner since 1984)",
+    "what": "A long-standing joint venture covering lighting, HVAC panels and electronics. Lumax is now in discussions with Stanley on localizing LED modules and light-control electronics in India.",
+    "opens": "Access to global lighting technologies such as ADB, projection and OLED, and a possible route to localized LED electronics. This is not a new tie-up in the last year.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Stanley, which is the world leader for lighting technologies, continues to have a very deep presence and support to Indian markets."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Lumax Group China office (global resource centre)",
+    "what": "The Lumax Group recently opened an office in China as a global sourcing centre.",
+    "opens": "Lower-cost sourcing of components and tooling from China. This is a group-level step, not a Lumax Industries partnership.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Rather, the Group has actually recently opened office in China, it's a global resource centre to see how we can do a lot more kind of diligent trading with China."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has raised material, polymer and electronic-component costs. Recovery from OEMs comes with a lag, costing about 100-120 bps of margin in H1 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Material cost impact continued in Q2 FY 27 due to West Asia conflict and elevated prices for electronic components."
+   },
+   {
+    "condition": "Strong vehicle demand after GST 2.0 rate cuts, with Q2 FY27 industry production up 19%. Management expects growth to ease in H2 FY27 on a higher base.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This was supported by better affordability after GST (Goods and Services Tax) 2.0, resilient demand in both rural and urban markets, strong freight activity, infrastructure-led growth and a gradual pickup in the replacement cycle."
+   },
+   {
+    "condition": "The shift to LED and advanced lighting is raising lighting content per vehicle.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "With the rapid shift of LED technology, advanced lighting systems, Daytime Running Lights (DRLs) and signature designs, the content per vehicle continues to rise."
+   },
+   {
+    "condition": "Imported electronics are in volatile supply, causing short-term disruption to OEM output.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, yes, the situation on the supply chain is extremely volatile based on availability on imports and specifically on electronics."
+   },
+   {
+    "condition": "OEMs have not agreed to monthly price amendments for input costs, so cost recovery stays quarterly or half-yearly.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So as of now, we are still looking at quarterly or six monthly amendments."
+   }
+  ],
+  "summary": "Lumax is an established automotive lighting maker, and most of what is new is an extension of that core business. The biggest new pieces are new capacity and customers: Chakan Phase 2 for Skoda-Volkswagen (₹250-300 crore guided for FY27), a ₹140 crore Bengaluru plant for Maruti and Toyota (₹450 crore peak turnover, from Q4 FY27), and the e Vitara full-lighting programme (sized at ₹400-500 crore a year if Maruti hits its volumes). Each of these could reach roughly 5-10% of today's ₹4,818 crore trailing sales. The ₹2,580 crore order book, with about ₹1,500 crore due to start production in FY28, adds wallet-share gains at Maruti, HMSI, Toyota, Suzuki two-wheelers and Volkswagen, which supports management's raised FY27 growth guidance of 25%+. On technology, Lumax was first in India with ADB headlamps and is localizing electronics, targeting 70-90 bps of margin gain. The only product that is genuinely new to the company, HVAC panels, is tiny at about ₹18-20 crore and struggling. Earnings are currently squeezed by West Asia-driven input costs, with H1 FY27 EBITDA margin at 8.7%. Management's 10.5-11% H2 margin target and its early-teens margin aim within 2-3 years are both unproven. Note that T1 says LED is about 80% of the order book while P1 and the CFO say about 88%, and that the CFO said lighting is not in the PLI scheme despite a P1 slide citing PLI eligibility.",
+  "nothing_new_because": null
+ }
+}

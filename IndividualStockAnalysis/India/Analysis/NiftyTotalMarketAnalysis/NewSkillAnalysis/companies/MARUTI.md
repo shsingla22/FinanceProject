@@ -152,11 +152,11 @@ From the documents:
 - *filing of 15 Dec 2026* — “owing to sustained increases in input costs, the Company has decided to increase the prices of select models by up to INR 30,000 (Ex – showroom price, Delhi).”
 - *filing of 27 Oct 2026* — “In export markets, despite the challenging geopolitical situation, the Company could achieve sales of 108,119 units in Q2 FY 2026-27”
 
-**Across the industry** (Passenger Cars & Utility Vehicles): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Passenger Cars & Utility Vehicles): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

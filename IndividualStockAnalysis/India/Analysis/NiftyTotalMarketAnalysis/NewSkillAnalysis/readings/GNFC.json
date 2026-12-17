@@ -1,0 +1,1124 @@
+{
+ "symbol": "GNFC",
+ "stamp": "3fdaf892ebbf593f158227f113f908a8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:10:28",
+ "usage": {
+  "input": 117328,
+  "output": 12411,
+  "seconds": 97
+ },
+ "cost_usd": 0.7175320000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9215.0,
+   "sales_prev_ttm_cr": 7523.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2773.0,
+   "sales_growth_latest_quarter": 0.4090447154471544,
+   "opm_pct": 7.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 604
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850494",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738939",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638087",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535469",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448509",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840148",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726841",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Gujarat Narmada Valley Fertilizers and Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025 and other matters.",
+    "doc_id": "106439798",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Results for the Quarter and Half year ended 30th September, 2025\".",
+    "doc_id": "106440090",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — the appointment of Cost Auditor.",
+    "doc_id": "106440098",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — ESG rating assigned by ESG Risk Assessments & Insights Limited.",
+    "doc_id": "106451658",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106475406",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Contract with Toyo Engineering India Private Limited (Toyo) for supply of Ammonium Nitrate II plant on LEPC basis\".",
+    "doc_id": "106475410",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476852",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106481519",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106481523",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Resignation — Resignation of Mr THIRUVENKADAM NATARAJAN as Managing Director of the company w.e.f. December 29, 2025.",
+    "doc_id": "106481530",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr RAJKUMAR BENIWAL as Managing Director of the company w.e.f. December 29, 2025.",
+    "doc_id": "106481535",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Resignation — Resignation of Mr SYED JAWAID HAIDER as Non- Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106485291",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485293",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106485294",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Voting Results of Postal Ballot process conducted through Remote e-voting",
+    "doc_id": "106486218",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106486784",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106486785",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Resignation — Resignation of Mr SANJEEV KUMAR as Non- Executive Director of the company w.e.f. January 02, 2026.",
+    "doc_id": "106486786",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106509716",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106509717",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Appointment — Appointment of Mr Ashwini Kumar, IAS as Non- Executive Director of the company w.e.f. January 27, 2026.",
+    "doc_id": "106514488",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — the communication to shareholders - special window for transfer and dematerialisation of physical securities",
+    "doc_id": "106521114",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Gujarat Narmada Valley Fertilizers and Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528453",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Results for the Quarter and Nine months ended 31st December, 2025\".",
+    "doc_id": "106528608",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr Rajkumar Beniwal as Managing Director of the company w.e.f. December 29, 2025.",
+    "doc_id": "106528645",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106528682",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106528687",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr Rajender Kumar as Non- Executive Director of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528691",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Change in Authorisation for determining materiality.",
+    "doc_id": "106528718",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106536198",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — ESG Ratings assigned by CFC Finlease Private Limited.",
+    "doc_id": "106543561",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551747",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — ESG Ratings assigned by ESG Risk Assessments & Insights Limited.",
+    "doc_id": "106555944",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Voting Results of Postal Ballot process conducted through Remote e-voting.",
+    "doc_id": "106573017",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — ESG Rating assigned by NSE Sustainability Ratings & AnalyticsLimited",
+    "doc_id": "106579326",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Communication to Shareholders",
+    "doc_id": "106579665",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — the Communication to Shareholders - special window for transfer and dematerialisation of physical securities",
+    "doc_id": "106589178",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Gujarat Narmada Valley Fertilizers and Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627837",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Results for the Quarter and Year ended 31st March, 2026\".",
+    "doc_id": "106628031",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — appointment of Statutory Auditor by the Board, subject to the approval of Shareholders.",
+    "doc_id": "106628138",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106650623",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106661817",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — the communication to shareholders - special window for transfer and dematerialisation of physical securities",
+    "doc_id": "106662735",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Communication on Tax Deduction at Source (TDS) on Dividend for the F.Y. 2025-26.",
+    "doc_id": "106694582",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Notice to shareholders of the company regarding transfer of shares to IEPF.",
+    "doc_id": "106720759",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Effect(s) on listed entity due to changed regulatory framework applicable",
+    "doc_id": "106721116",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Notice to shareholders of the Company regarding transfer of equity shares to IEPF Account.",
+    "doc_id": "106721761",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — intimation to Physical shareholders for furnishing KYC",
+    "doc_id": "106723707",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Gujarat Narmada Valley Fertilizers and Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726637",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Results for the Quarter ended 30th June, 2026\".",
+    "doc_id": "106726747",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — appointment of Cost Auditors.",
+    "doc_id": "106726782",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Intimation of 50th Annual General Meeting of the Company",
+    "doc_id": "106733184",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Book closure for the purpose of 50th AGM'.",
+    "doc_id": "106733203",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'date of payment of dividend '.",
+    "doc_id": "106733208",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Communication to shareholders - Newspaper Advertisement",
+    "doc_id": "106734449",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — the communication to shareholders - Special window for transfer and dematerialisation of physical securities",
+    "doc_id": "106734503",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Letter to Shareholders in respect of transfer of equity shares of the Company to Investor Education and Protection Fund (IEPF).",
+    "doc_id": "106749083",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106751023",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106751025",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Ms Mamata Biswal as Non- Executive Independent Director of the company w.e.f. August 20, 2026.",
+    "doc_id": "106751034",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — Submission of Business Responsibility & Sustainability Report for FY 2025-26.",
+    "doc_id": "106753547",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — sending of letter to the Shareholder under regulation 36 (1) (b) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106753572",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106772088",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106776976",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Resignation — Resignation of Mr RAJKUMAR BENIWAL as Managing Director of the company w.e.f. September 09, 2026.",
+    "doc_id": "106776983",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Appointment of Mr SANJEEV KUMAR as Managing Director of the company w.e.f. September 09, 2026.",
+    "doc_id": "106776985",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106778011",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — appointment of Statutory Auditors of the Company",
+    "doc_id": "106782099",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Appointment — Appointment of Mr SANJEEV KUMAR as Managing Director of the company w.e.f. September 09, 2026.",
+    "doc_id": "106782134",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Change in Authorisation for determining Materiality.",
+    "doc_id": "106782138",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — ESG Ratings assigned by ESG Risk Assessments & Insights Limited.",
+    "doc_id": "106783060",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"50th Annual General Meeting (AGM) of Gujarat Narmada Valley Fertilizers & Chemicals Limited\".",
+    "doc_id": "106784624",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — ESG rating issued by SES ESG Research Private Limited",
+    "doc_id": "106787607",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Intimation of ESG Rating by CRISIL ESG Ratings & Analytics Limited.",
+    "doc_id": "106789265",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106803000",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Mrs GAURI KUMAR as Non- Executive Independent Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106803016",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — newspaper advertisement.",
+    "doc_id": "106808375",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Communication to shareholders - Special window for transfer and dematerialisation of physical securities",
+    "doc_id": "106812469",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Communication to Shareholders.",
+    "doc_id": "106817149",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Gujarat Narmada Valley Fertilizers and Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839999",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Results for the Quarter and Half year ended 30th September, 2026\".",
+    "doc_id": "106840143",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — general clarification regarding intimations submitted on November 02, 2026.",
+    "doc_id": "106840634",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — change In the Corporate Office Address And Contact details Of Registrar And Transfer Agent (RTA)",
+    "doc_id": "106842357",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Voting Results of Postal Ballot process conducted through Remote e-voting.",
+    "doc_id": "106850923",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Press Release — a press release dated November 27, 2026, titled \"Press Release on Signing of MoU between GAIL (India) Limited & Gujarat Narmada Valley Fertilizers & Chemicals Limited\".",
+    "doc_id": "106873272",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874654",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106875590",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Communication to Shareholders - Special window for transfer and dematerialisation of physical securities",
+    "doc_id": "106882554",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106886601",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106886607",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106886685",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GNFC is a Gujarat government-promoted maker of fertilizers and industrial chemicals, with plants at Bharuch and Dahej. Its chemicals include TDI (a foam raw material), aniline, acetic acid, ethyl acetate, weak and concentrated nitric acid, ammonium nitrate melt, technical grade urea and formic acid. Its fertilizers are neem-coated urea and ammonium nitrophosphate, and a small 'Others' segment is mainly its IT business, (n)Code. In H1 FY27 chemicals brought in about ₹3,200 crore of segment revenue, roughly 64%, fertilizers about ₹1,766 crore, roughly 35%, and others about ₹45 crore. Chemicals earned a ₹602 crore segment profit while fertilizers lost ₹123 crore.",
+  "new": [
+   {
+    "name": "Nitric acid / ammonium nitrate expansion (WNA-III, AN Melt-II, ammonia loop)",
+    "kind": "capacity",
+    "what": "GNFC is building three linked projects at Bharuch: a 200 KTPA weak nitric acid plant (WNA-III, ₹1,420 crore), a 163 KTPA ammonium nitrate melt plant (AN Melt-II, about ₹450 crore, supplied by Toyo), and a 50 KTPA ammonia loop expansion (₹331 crore). The AN Melt-II plant roughly doubles the existing 175,000 t AN melt capacity. About 70,000 t a year of the new nitric acid will be sold in the open market. These plants are the company's main volume growth for 2027-28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Upstream approved around August 2024; AN Melt-II approved by the Board in November 2025; Toyo contract awarded December 2025; commissioning expected around mid-2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2201,
+     "target": "we foresee the revenue to increase by INR1,200 crores to INR1,500 crores and contribution to improve by around INR500 crores to INR600 crores",
+     "market": "Ammonium nitrate demand growing at a 6% to 7% CAGR, with around 4 to 4.5 lakh tonnes currently imported"
+    },
+    "numbers_note": "The capex figure is the sum of ₹1,420 crore, about ₹450 crore and ₹331 crore stated in T5. The revenue and contribution guidance (T2) is given for the whole ₹2,800 crore project pipeline, which also includes the Dahej coal-based power plant.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's ₹1,200-1,500 crore added revenue equals about 13-16% of trailing sales of ₹9,215 crore.",
+    "earnings_effect": "Management guides about ₹500-600 crore of added contribution. That is large against H1 FY27 PBT of ₹657 crore, although contribution is before fixed costs and depreciation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But by and large, we foresee the revenue to increase by INR1,200 crores to INR1,500 crores and contribution to improve by around INR500 crores to INR600 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "So a substantial portion of that is going to be consumed under melt. And there will be some portion available for merchant sale to the tune of roughly 70,000 tonnes out of 203,000 metric tonnes per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "In case of only one project, we have a delay of three months, but the recouping plan is already discussed with the lump sum turnkey contractor."
+     }
+    ],
+    "watch": "The WNA plant is running about three months late, and recent realizations for nitric acid and AN melt fell on import competition, so the guided gains depend on prices."
+   },
+   {
+    "name": "Dahej captive coal-based steam and power plant (CCPP)",
+    "kind": "capacity",
+    "what": "This ₹613 crore coal-based plant at Dahej replaces costly gas for the TDI-II plant. It began supplying steam on 25 July 2026 and power from around August 2026. For now power still comes mainly from the grid, which is cheaper at current coal prices, and the guaranteed test run is due this quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Steam from 25 July 2026; power from around August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 613,
+     "target": "we are likely to save around INR30,000 to INR40,000 per metric ton of TDI because of the current prices of gas and coal",
+     "market": null
+    },
+    "numbers_note": "In February 2026 management put the net contribution at around ₹82 crore (₹110 crore gross). In May 2026 it estimated savings of ₹10-12 crore a month. The savings move with the gap between gas and coal prices.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost-saving plant with no stated sales of its own. Its benefit shows up in TDI costs, not in revenue.",
+    "earnings_effect": "It should lower TDI-II costs. Management cited about ₹82 crore net a year earlier and ₹30,000-40,000 per tonne of TDI more recently. The size depends on gas and coal prices, and the power portion is not yet being used.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Regarding your question on the captive coal-based plant, it has started generating steam from the 25th of July. Around August, it has started catering to the power requirement."
+     },
+     {
+      "doc": "T4",
+      "quote": "At gross level, it is around Rs. 110 crores. At net level, it is going to generate around Rs. 82 crores, and net of its relevant direct cost."
+     }
+    ],
+    "watch": "High coal prices already make grid power cheaper, so the realised saving may fall short of earlier estimates."
+   },
+   {
+    "name": "New CFBC coal boiler at Bharuch",
+    "kind": "capacity",
+    "what": "The Board approved a fifth boiler at Bharuch, a more efficient CFBC coal-fired design. Management expects about 83% efficiency against 71-75% for the existing boilers. It is intended mainly for reliability, with energy savings as a bonus.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approved by the Board around February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 490,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹480-500 crore; ₹490 crore is the midpoint.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It adds no sales and is a reliability and energy-cost project.",
+    "earnings_effect": "Management cites energy cost savings but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "One is the capacity building for the fifth boiler, which is at Bharuch. Expected CAPEX is roughly to the tune of Rs. 480 crores to Rs. 500 crores, current is the estimate."
+     }
+    ],
+    "watch": "The timeline and final cost are not yet fixed and depend on appointing a project management consultant."
+   },
+   {
+    "name": "Bisphenol-A and polyols (with upstream phenol) at Dahej",
+    "kind": "business_line",
+    "what": "GNFC is evaluating 150 KTPA of bisphenol-A and 100 KTPA of polyols at Dahej, with its own upstream phenol line. Both are import substitutes. Market survey and feasibility work are under way, and an investment decision was expected after end-2026.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed in November 2025; listed as 'under consideration' in the November 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7500,
+     "target": null,
+     "market": "the current projections are this market is growing at the rate of roughly 7% both"
+    },
+    "numbers_note": "Capex is stated as a ballpark of ₹7,000-8,000 crore; ₹7,500 crore is the midpoint.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The project would not run within three years since no investment decision has been taken.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The expected capex of both taken together might work out to the range of roughly INR7,000 crores to INR8,000 crores as of now, which is a ballpark figure."
+     },
+     {
+      "doc": "T3",
+      "quote": "The new projects identification will have clarity by end of this calendar year for taking it to the investment table-grade decisions."
+     }
+    ],
+    "watch": "There is no Board approval yet, the cost is close to the company's net worth, and technology and dumping risks are untested."
+   },
+   {
+    "name": "350 KTPA acetic acid capacity (INEOS licensing talks)",
+    "kind": "capacity",
+    "what": "GNFC lists a 350 KTPA acetic acid plant at Bharuch as under consideration. It has moved from a planned joint venture with INEOS to discussing a technology licence for the added capacity.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "INEOS licensing dialogue disclosed in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, revenue or timeline is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we had earlier plan of JV with INEOS. Now we are talking to them about licensing for additional capacity. So that dialogue is on with INEOS."
+     }
+    ],
+    "watch": "Acetic acid economics swung to cash losses in 2026 because of methanol costs, and the existing plant was shut for weeks."
+   },
+   {
+    "name": "Coal-to-chemicals and petrochemical MoUs (GMDC, GAIL)",
+    "kind": "partnership",
+    "what": "The Board approved an MoU with GMDC to evaluate coal-to-chemicals using gasification, including underground coal gasification. In November 2026 GNFC also signed an MoU with GAIL to jointly evaluate downstream petrochemical projects. Both are feasibility studies only.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "GMDC MoU approved 5 August 2026; GAIL MoU signed 27 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are evaluation MoUs with no project, capex or revenue stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "Approved the proposal for execution of a Memorandum of Understanding (MOU) with Gujarat Mineral Development Corporation Limited (GMDC) to jointly evaluate opportunities across the coal-to-chemicals value chain using gasification technologies, including Underground Coal Gasification (UCG)."
+     },
+     {
+      "doc": "F085",
+      "quote": "GAIL (India) Limited (“GAIL”) and Gujarat Narmada Valley Fertilizers & Chemicals Limited (“GNFC”) has signed a Memorandum of Understanding (“MoU”) for jointly evaluating the feasibility of development of downstream petrochemical projects."
+     }
+    ],
+    "watch": "MoUs to evaluate often do not become projects."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-23",
+    "what": "GNFC awarded (not won) the contract to supply its Ammonium Nitrate-II plant on LEPC basis. T4 puts the value at about ₹357 crore.",
+    "customer": "Toyo Engineering India Private Limited (supplier)",
+    "value_cr": 357,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Pursuant to Regulation 30 of Listing Regulations, we inform that Gujarat Narmada Valley Fertilizers & Chemicals Limited (GNFC) has awarded contract to Toyo Engineering India Private Limited (Toyo) for supply of Ammonium Nitrate -II plant on LEPC basis."
+   },
+   {
+    "date": null,
+    "what": "GNFC awarded a lump-sum turnkey contract for the ₹1,420 crore WNA-III project, of which about ₹1,100 crore sits with the LSTK contractor.",
+    "customer": null,
+    "value_cr": 1100,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Like we have, let's say, an LSTK contract out of Rs. 1,420 crores, Rs. 1,100 crores, an odd amount is already with an LSTK contractor."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-27",
+    "kind": "mou",
+    "with": "GAIL (India) Limited",
+    "what": "MoU to jointly evaluate downstream petrochemical projects",
+    "opens": "A possible entry into petrochemicals using GAIL's infrastructure",
+    "value_cr": null,
+    "doc": "F085",
+    "quote": "GAIL (India) Limited (“GAIL”) and Gujarat Narmada Valley Fertilizers & Chemicals Limited (“GNFC”) has signed a Memorandum of Understanding (“MoU”) for jointly evaluating the feasibility of development of downstream petrochemical projects."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "mou",
+    "with": "Gujarat Mineral Development Corporation Limited (GMDC)",
+    "what": "MoU to evaluate coal-to-chemicals using gasification, including underground coal gasification",
+    "opens": "Coal-based feedstock for chemicals, which would reduce reliance on costly gas and oil",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Approved the proposal for execution of a Memorandum of Understanding (MOU) with Gujarat Mineral Development Corporation Limited (GMDC) to jointly evaluate opportunities across the coal-to-chemicals value chain using gasification technologies, including Underground Coal Gasification (UCG)."
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "licence",
+    "with": "INEOS",
+    "what": "Talks on a technology licence for added acetic acid capacity, replacing an earlier joint-venture plan",
+    "opens": "A large acetic acid expansion (350 KTPA under consideration)",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we had earlier plan of JV with INEOS. Now we are talking to them about licensing for additional capacity. So that dialogue is on with INEOS."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "War-driven high prices for oil, gas and coal are raising feed, fuel and utility costs, and these cannot be fully passed on.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Period-to-period impacts have been different, but in general, energy prices are on an escalated level across the board."
+   },
+   {
+    "condition": "Import competition cut realizations for TGU, AN melt and weak nitric acid in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Basically, these are competitive forces, okay, which have created these impacts on various chemicals."
+   },
+   {
+    "condition": "New Chinese TDI capacity is adding competition in GNFC's key product.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Wanhua has commissioned 360 kt new plant."
+   },
+   {
+    "condition": "The anti-dumping duty on TDI imports was extended for five years.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Anti-dumping duty, just yesterday we came to know, is extended for another five years on the TDI."
+   },
+   {
+    "condition": "The urea energy norm was revised from 6.20 to 6.37 Gcal/MT, with a one-time gain booked in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "As per preliminary assessment, there will be positive financial impact of approximately ₹ 61 crores for Apr-25 to Jun-26 which will be accounted for in Q-2-FY-26-27 after detailed examination."
+   }
+  ],
+  "summary": "Little at GNFC is new to the company. The main change is capacity growth in products it already makes. The ₹2,800 crore programme adds 200 KTPA of weak nitric acid, 163 KTPA of AN melt and 50 KTPA of ammonia, due around mid-2027. Management guides that the programme adds ₹1,200-1,500 crore of revenue, about 13-16% of trailing sales of ₹9,215 crore, and ₹500-600 crore of contribution. The ₹613 crore Dahej coal-based power plant began supplying steam in July 2026 and should cut TDI costs. However, power from it is not yet used because grid power is cheaper. Genuinely new areas exist only on paper: bisphenol-A and polyols at a ballpark ₹7,000-8,000 crore, MoUs with GMDC on coal gasification and with GAIL on petrochemicals, and INEOS licence talks for a 350 KTPA acetic acid plant. None of these has an investment decision. The industry backdrop is mixed: war-driven energy costs, import competition and new Chinese TDI capacity squeezed Q2 FY27 profit (PBT ₹241 crore against ₹416 crore in Q1). Against that, the extended TDI anti-dumping duty and the higher urea energy norm help.",
+  "nothing_new_because": null
+ }
+}

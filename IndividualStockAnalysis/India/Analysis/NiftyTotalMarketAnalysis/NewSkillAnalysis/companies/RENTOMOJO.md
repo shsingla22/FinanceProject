@@ -1,26 +1,34 @@
 # RENTOMOJO LIMITED (RENTOMOJO) — what is new
 
+**In short.** The documents on file show nothing that counts as genuinely new at Rentomojo. The year's filings cover the IPO and listing in September 2026, the Q1 and Q2 FY27 results, an AGM, auditor appointments, ESOP share allotments, a monitoring agency report confirming no deviation in the use of IPO proceeds, and an adjourned NCLT petition. The growth is real and large: revenue from operations rose 52.8% year on year to ₹142.1 crore in Q2 FY27, and H1 FY27 revenue rose 52.0% to ₹268.4 crore. That growth comes from the existing rental model, with more items ordered, live items and live subscribers, not from a new product, market or customer class. The press release mentions 'adjacent categories' alongside furniture and home appliances, but gives no detail, revenue or target for them. A news item in F001 says the company plans to raise debt as it targets 80-83% occupancy, but that is financing for the existing business, not a new line. Q1 reported profit was hit by a one-time ₹11.37 crore exceptional loss from a fire incident. No call transcript or presentation text was available, so anything new discussed there could not be checked.
+
 Industry: E-Retail/ E-Commerce · rank 813 by market value · sales of the last four quarters ₹471 cr (latest quarter +52.7% on a year earlier) · judged on 15 Dec 2026.
 
-**Not read by the reading model.** This page has only the management, listing and chart parts; nothing is said here about new products, orders or partnerships.
+**Read by claude-opus-5-5 on 17 Dec 2026:** 26 filings of the year (19 letters opened).
+
+## What the company does today
+
+Rentomojo is an online rental and subscription business. It rents furniture, home appliances and adjacent categories directly to consumers, and calls itself India's largest full-stack D2C online rental and subscription platform for furniture and home appliances. It listed on the NSE and BSE on 17 September 2026 after its IPO. In Q2 FY27 (quarter to September 2026), revenue from operations rose 52.8% year on year to ₹142.1 crore and normalised EBITDA rose 52.7% to ₹58.8 crore. The documents on file give no segment split or share of sales by category.
 
 ## What is new
 
-Not read.
+**Nothing new was found in the documents.** The filings describe fast growth of the existing furniture and appliance rental business and IPO-related compliance, with no new business line, geography, order, partnership, capacity or industry change set out in the documents.
 
 ## Orders
 
-Not read.
+The documents state no order book.
+
+No order win large enough to name was found in the year's calls and filings.
 
 ## Joint ventures, partnerships and acquisitions
 
-Not read.
+None was found in the year's documents.
 
 ## Industry conditions
 
-Not read.
+The documents speak of no condition in the industry that changes the company's prices, demand or supply.
 
-**Across the industry** (E-Retail/ E-Commerce): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
+**Across the industry** (E-Retail/ E-Commerce): of the 9 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
@@ -46,13 +54,13 @@ The rating comes after the findings and is built from them by fixed tables; the 
 
 | Part | Score | How |
 |---|---:|---|
-| 1a. New business and products | — | not read |
+| 1a. New business and products | 0 | nothing new found |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **60** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 40 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **24** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **100** | 15% of the rating |
 | **3. New high off a proper base** | **14** | 30% of the rating |
-| **Rating** | **52 — C** |  |
+| **Rating** | **33 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

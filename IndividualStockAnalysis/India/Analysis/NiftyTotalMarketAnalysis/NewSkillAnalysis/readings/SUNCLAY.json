@@ -1,0 +1,416 @@
+{
+ "symbol": "SUNCLAY",
+ "stamp": "e2cca42883bb0f410e92241a52420509",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:56",
+ "usage": {
+  "input": 91779,
+  "output": 6986,
+  "seconds": 56
+ },
+ "cost_usd": 0.5068360000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2309.0,
+   "sales_prev_ttm_cr": 2123.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 698.0,
+   "sales_growth_latest_quarter": 0.4101010101010101,
+   "opm_pct": 4.6,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1060
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106456680",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Resignation — Resignation of Mr Rajesh Narasimhan as Non- Executive Director of the company w.e.f. November 28, 2025.",
+    "doc_id": "106456681",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106491498",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Sundaram Clayton Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511015",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Sundaram Clayton continues to report strong growth in EBITDA for Q3 FY 2025-26\".",
+    "doc_id": "106511027",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106521802",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Appointment — change in directorate",
+    "doc_id": "106545386",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Resignation — Resignation of Mr Vivek S Joshi as Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106545388",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106563244",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106569848",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 30, 2026.",
+    "doc_id": "106573576",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Sundaram Clayton Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622166",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Re-appointment of Statutory Auditors",
+    "doc_id": "106622177",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Announcement under Regulation 30 (LODR) - Press release\".",
+    "doc_id": "106622184",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Sundaram Clayton Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713267",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release - Sundaram Clayton reports strong revenue growth for Q1 FY 2026-27\".",
+    "doc_id": "106713327",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — '' Re-appointment of Statutory Auditors for a term of five consecutive years.",
+    "doc_id": "106713820",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Resignation — Resignation of Mr P Kaniappan as Non- Executive Independent Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106816425",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106816439",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Sundaram Clayton Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843834",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106843845",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release - Sundaram-Clayton reports strong performance in Q2 FY27; standalone revenue grows 37%; PAT rises 96% \".",
+    "doc_id": "106843867",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sundaram-Clayton makes aluminium die-cast parts for the automotive industry: cast, machined and sub-assembled components for medium and heavy commercial vehicles and passenger cars. Its customers are vehicle makers and Tier 1 suppliers in India, the US and Europe. On a standalone basis in FY2025-26, Medium & Heavy Commercial Vehicles made up 74% of revenue, Passenger Vehicles 25% and two-wheelers 1%. Exports were 53% of turnover, with ₹952.97 crore of export sales against ₹811.10 crore domestic. The company exited its lower-margin two-wheeler die-casting business at Hosur in March 2025. It also sold 16 acres of surplus land at Padi in Chennai for ₹558.62 crore, which produced a ₹513.49 crore exceptional gain, and is using the proceeds to cut debt. Consolidated sales for the four quarters to September 2026 were ₹2,309 crore, against ₹2,123 crore a year earlier.",
+  "new": [
+   {
+    "name": "US manufacturing subsidiary (Sundaram Holding USA Inc.)",
+    "kind": "geography",
+    "what": "The company has set up a manufacturing plant in the United States, run through its subsidiary SHUI. The plant makes aluminium die-cast parts for North American commercial vehicle makers, which want suppliers located closer to them. SHUI says confirmed orders for the next three years cover nearly all of its current annual installed capacity, and output is being ramped up. It is already roughly an eighth of group sales, but it is still making large losses.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Running in both FY2024-25 and FY2025-26; the report says operations are being progressively ramped up.",
+    "numbers": {
+     "revenue_cr": 276.19,
+     "revenue_period": "FY2025-26 (year to 31 March 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": 14.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "SHUI has already secured business corresponding to nearly 100% of its current annual installed capacity",
+     "market": null
+    },
+    "numbers_note": "Growth is computed from the stated income of ₹276.19 crore against ₹240.60 crore. The figure is 'income', and the documents give no share of consolidated sales. SHUI's loss before tax was ₹300.34 crore in FY2025-26, against ₹258.27 crore the year before.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "SHUI's ₹276.19 crore income is about 12% of the ₹2,309 crore trailing consolidated sales. Its capacity is nearly fully booked for three years, but the documents give no capacity or revenue target, so growth beyond 'ramp-up' cannot be sized.",
+    "earnings_effect": "This is a heavy drag on earnings today. SHUI's loss before tax was ₹300.34 crore in FY2025-26, wider than the ₹258.27 crore loss of the year before. That one loss is larger than the standalone profit before exceptional items of ₹113.34 crore. If the ramp-up removes these losses, the swing in group profit would be large.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Based on confirmed orders received from North American customers for the next three years, SHUI has already secured business corresponding to nearly 100% of its current annual installed capacity."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Profit/(Loss) Before Tax stood at ` (300.34) crore compared to a loss before tax of ` (258.27) crore in the previous year"
+     }
+    ],
+    "watch": "Losses widened in FY2025-26 even as income grew. The North American truck market fell 20% in Class 8 that year. It is unproven that full capacity bookings will turn into profits."
+   },
+   {
+    "name": "Thervoy Kandigai smart mega die-casting plant",
+    "kind": "capacity",
+    "what": "The company started full operations at a new, highly automated die-casting plant at Thervoy Kandigai near Chennai. The plant uses robotic manufacturing cells, automated storage and retrieval systems, mobile robots and a private 5G network. It serves powertrain, structural, chassis and lightweighting applications, and its land was freed by moving operations away from Padi. The company expects the plant to draw more than 90% of its energy from renewable sources.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Full-fledged operations commenced during FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no capacity, capex or revenue figure for the plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, revenue or utilisation figure is given for the plant, so its contribution cannot be sized.",
+    "earnings_effect": "The company links its EBITDA margin gain, to 17.2% from 12.6%, partly to consolidating plants for manufacturing synergies. No figure is given for this plant alone. Depreciation rose to ₹133.68 crore from ₹115.55 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company commenced full fledged operations from its new smart mega die-casting plant at Thervoy Kandigai, Chennai, Tamil Nadu."
+     },
+     {
+      "doc": "R1",
+      "quote": "The plant caters to growing demand for reliable, high quality aluminium die-cast components across powertrain, structural, chassis, and lightweighting applications."
+     }
+    ],
+    "watch": "Many Indian die-casters and vehicle makers are adding capacity, so filling the new plant at good prices is not assured."
+   },
+   {
+    "name": "Structural and lightweighting castings (high-vacuum, new alloys)",
+    "kind": "technology",
+    "what": "Research work is under way on structural vehicle parts using high-vacuum casting, new alloys for structural uses, and co-developing lighter castings with customers. This would move the company from mainly powertrain and machined housings into structural body and chassis parts. These parts are expected to gain demand as vehicle makers cut weight and shift to zero-emission vehicles.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Listed among ongoing and future R&D activities for FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total R&D spending was ₹20.67 crore in FY2025-26. No amount is given for this programme.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is stated for structural parts.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Structural parts validation using high Vacuum technology"
+     },
+     {
+      "doc": "R1",
+      "quote": "Development of new alloys for structural application"
+     }
+    ],
+    "watch": "It is still at validation and development, with no stated customer orders."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Confirmed multi-year orders from North American customers covering nearly all of SHUI's current annual installed capacity for the next three years",
+    "customer": "North American commercial vehicle customers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Based on confirmed orders received from North American customers for the next three years, SHUI has already secured business corresponding to nearly 100% of its current annual installed capacity."
+   },
+   {
+    "date": null,
+    "what": "Strategic orders from key customers and new customers onboarded during FY2025-26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "the Company secured strategic orders from key customers during the year and further expanded its customer base by onboarding new customers in FY2025–26"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-27",
+    "kind": "acquisition",
+    "with": "Navia Two Power Private Limited",
+    "what": "Acquired 11.63% of a special-purpose company that owns a captive power plant, for ₹1,16,280.",
+    "opens": "Captive renewable power under electricity rules. This supports the company's renewable-energy goals rather than opening a new business.",
+    "value_cr": 0.01,
+    "doc": "F001",
+    "quote": "Navia is special-purpose vehicle for the purpose of owning and operating a Captive Power Plant, in terms of the regulatory requirement for captive power consumption under electricity laws."
+   },
+   {
+    "date": "2026-03-21",
+    "kind": "acquisition",
+    "with": "Navia Two Power Private Limited",
+    "what": "Additional investment through a rights issue, taking the holding from 11,628 to 50,675 shares.",
+    "opens": "A larger captive power supply.",
+    "value_cr": 7.45,
+    "doc": "F009",
+    "quote": "the Company has made additional investment aggregating to Rs. 7,44,63,409/-"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Lightweighting and the shift to zero-emission vehicles are expected to raise aluminium content per vehicle.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This transition, coupled with an increasing focus on light-weighting, is expected to drive higher aluminium content per vehicle, creating structural growth opportunities."
+   },
+   {
+    "condition": "North American truck sales fell sharply in FY2025-26 because of tariff and emission-rule uncertainty, high interest rates and weak freight. The company expects an 8-10% recovery in Class 8 trucks in FY2026-27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The Class 8 and Class 5-7 trucks sales declined sharply in FY 2025-26 by 20% and 16% respectively, due to policy uncertainty around tariffs, EPA emission norms cautiousness, high interest rates and freight weakness."
+   },
+   {
+    "condition": "The GST 2.0 tax reforms lifted domestic commercial vehicle demand. Indian M&HCV volumes rose 15% in FY2025-26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The rollout of GST 2.0 reforms has provided a strong impetus to domestic CV sales, with consumption demand driving new vehicle purchases by fleet operators."
+   },
+   {
+    "condition": "Customers prefer suppliers located near them to reduce carbon footprint and tariff exposure. The company's US plant positions it for this.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The threat to business from this potential change in sourcing policy is mitigated as the Company has already set up a manufacturing facility in the United States (US)."
+   },
+   {
+    "condition": "New die-casting capacity is being added across India, increasing competition and making price increases hard to obtain.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Several Indian die casting companies and OEMs have set up or have been setting up new capacities over the past few years."
+   }
+  ],
+  "summary": "Most of what is new at Sundaram-Clayton is a reshaping of its existing aluminium die-casting business, not a new line of business. It sold its two-wheeler die-casting unit and surplus Padi land, and moved production to a new automated mega-plant at Thervoy Kandigai. The biggest new element is its US subsidiary SHUI, which earned ₹276.19 crore in FY2025-26, about 12% of trailing consolidated sales. SHUI says confirmed orders fill nearly all of its installed capacity for three years. However, SHUI lost ₹300.34 crore before tax in FY2025-26, more than the standalone business earned before exceptional items, so turning the US plant profitable is the main swing factor for group earnings. Structural and lightweighting castings are still at the R&D and validation stage, with no stated orders. Recent momentum is strong: latest-quarter consolidated sales grew 41% year on year, and the Q2 FY27 press release reports standalone revenue up 37% and PAT up 96%. The latest quarter's operating margin was only 5%, and the documents give no order book, capacity or revenue targets for the new plants. Their eventual size therefore remains unproven.",
+  "nothing_new_because": null
+ }
+}

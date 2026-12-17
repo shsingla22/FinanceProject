@@ -1,0 +1,742 @@
+{
+ "symbol": "KEI",
+ "stamp": "68f3e0e7bafb8a4c8725ca3fb5a8ac1c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:08",
+ "usage": {
+  "input": 116078,
+  "output": 13323,
+  "seconds": 107
+ },
+ "cost_usd": 0.730772,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13392.0,
+   "sales_prev_ttm_cr": 10703.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3776.0,
+   "sales_growth_latest_quarter": 0.38517975055025677,
+   "opm_pct": 10.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 217
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834660",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735037",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618897",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510928",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-21",
+    "title": "Investor presentation",
+    "doc_id": "106823611",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731918",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — receiving an award, under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106448835",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — 'Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106452506",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Update on Trial Production/Commercial Production at New Manufacturing Facility at Sanand (Ahmedabad), Gujarat",
+    "doc_id": "106458264",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Commencement of commercial production/operations — Update on Trial Production/Commercial Production at New Manufacturing Facility at Sanand (Ahmedabad), Gujarat",
+    "doc_id": "106465104",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106468584",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106475137",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106491980",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — KEI Industries Limited has submitted to the Exchange regarding Outcome of Board Meeting Disclosure/ Announcements pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015.",
+    "doc_id": "106503738",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Voluntary Delisting — Outcome of Board Meeting Disclosure/ Announcements pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 .",
+    "doc_id": "106503747",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Board of Directors Approved voluntary delisting of the Company's Equity Shares from The Calcutta Stock Exchange Limited (CSE), pursuant to Regulations 5 and 6 of the SEBI (Delisting of Equity Shares) Regulations, 2021.",
+    "doc_id": "106503774",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — Intimation of Publication of Advertisement regarding voluntary delisting of the Equity Shares of the Company from The Calcutta Stock Exchange Limited.",
+    "doc_id": "106507175",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106507196",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Intimation of Voluntary Delisting of Equity Shares of the Company from The Calcutta Stock Exchange Ltd ( CSE )",
+    "doc_id": "106517069",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India ('SEBI') (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('Listing Regulations').",
+    "doc_id": "106540396",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — Intimation of cancellation of Analyst / Institutional Investor Call / Meet under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106548859",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106563113",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation of Corporate Governance Rating/Grading under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106574708",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — Disclosures under Regulation 31(4) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for the financial year ended on 31st March, 2026.'.",
+    "doc_id": "106579428",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Intimation of newspaper publication Special Window for Transfer and Dematerialisation of Physical Securities",
+    "doc_id": "106581789",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Intimation of receipt of ISO/ IEC 27001:2022 Certification for Information Security Management System (ISMS)'.",
+    "doc_id": "106595879",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — KEI Industries Limited has submitted to the Exchange, Outcome of Board Meeting / Announcements pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015",
+    "doc_id": "106608382",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "News Verification — The Exchange has sought clarification from KEI Industries Limited with respect to recent news item captioned KEI Industries Shares Tumble More Than 3% Amid Reports Of Income Tax Dept Raids. The response from the Company is awaited.",
+    "doc_id": "106612312",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Rumour Verification - Regulation 30(11) — Intimation / clarification under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations, 2015 ( the Listing Regulations ).",
+    "doc_id": "106612554",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "News Verification — The Exchange has sought clarification from KEI Industries Limited with respect to recent news item captioned KEI Industries Shares Tumble More Than 3% Amid Reports Of Income Tax Dept Raids. The response from the Company is attached.",
+    "doc_id": "106618119",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations, 2015 ( the Listing Regulations )",
+    "doc_id": "106619747",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 Power Purchase Agreement",
+    "doc_id": "106632329",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Acquisition — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015 Power Purchase Agreement",
+    "doc_id": "106632340",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — Intimation under Regulation 30 of the SEBI (Listing Obligations & Disclosures Requirements) Regulations, 2015 - Change in Designation.",
+    "doc_id": "106651541",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Appointment of Ms. Rashmika Mandanna as Brand Ambassador",
+    "doc_id": "106673304",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"KEI Industries Limited welcomes Rashmika Mandanna as its Brand Ambassador\".",
+    "doc_id": "106673309",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — KEI Industries Limited has submitted to the Exchange about Outcome of Board Meeting / Announcements pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106722464",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — re-appointment of Mr. Akshit Diviaj Gupta (DIN: 07814690) as Whole-Time Director of the Company for a further period of Five (5) years from May 10, 2027 to May 09, 2032, subject to the approval of the shareholders at the ensuing Annual General Meeting.",
+    "doc_id": "106722480",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Fixation of the date of Annual General Meeting as Monday, September 28, 2026 at 03:00 p.m. through Video Conferencing / Other Audio Visual Means (VC/OAVM).",
+    "doc_id": "106722507",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Capacity addition — Intimation under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015- Capacity Addition.",
+    "doc_id": "106722835",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106744355",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Disclosure pursuant to Regulation 47 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106762440",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805131",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106811254",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817648",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting Disclosure/ Announcements pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015",
+    "doc_id": "106823598",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106824864",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106886499",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887714",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KEI Industries makes electrical cables and wires: extra-high-voltage (EHV, up to 400 kV), high- and low-tension power cables, control and instrumentation cables, solar cables, and house and flexible wires. It also makes stainless steel wire and runs a small EPC (project contracting) business that it is closing down. Wires and cables were ₹3,639 crore of ₹3,777 crore of sales in Q2 FY27 (96.35%). In that quarter, by channel, dealers and distributors (retail) were 59% of sales, domestic institutional (B2B) customers 26%, exports 13%, and domestic EPC plus stainless steel wire the remaining 2%. Customers include power utilities, oil and gas, railways and metros, data centres, renewables, real estate and industry, in India and in 60+ countries.",
+  "new": [
+   {
+    "name": "Sanand greenfield cable plant (Phase 1 LT/HT running, Phase 2 EHV/HT due March 2027)",
+    "kind": "capacity",
+    "what": "Sanand in Gujarat is a ₹2,000 crore greenfield plant for low-tension, high-tension and EHV power cables. Phase 1 (LT/HT) began commercial production on 10 December 2025, about 6 months late. Billing reached about ₹200 crore a month by roughly September 2026. Phase 2 (EHV and further HT) is due by end-March 2027. Before Sanand, the Rajasthan cable plants were at peak capacity, and management blamed that constraint for its slower volume growth. Sanand is the main source of the company's volume growth for FY27-FY29.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Trial production 1 December 2025; commercial production of Phase 1 on 10 December 2025",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "monthly billing rate reached by about September 2026 (T1)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "₹1,500-2,000 crore revenue from Sanand in FY27 (T2); ₹6,000 crore at full capacity, rising to about ₹7,000 crore within 2 years with balancing equipment; peak revenue in FY28-29; asset turn 'more than 3, sir, less than 4' (T1)",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹2,000 crore is the total project cost. Payments to 30 September 2026 were ₹1,876 crore, with about ₹200 crore more to be spent in H2 FY27. In January 2026 (T4) management had given an FY27 Sanand revenue figure of ₹2,700 crore. In August (T2) it gave ₹1,500-2,000 crore and called the ₹3,000 crore figure from a media interview a slip of the tongue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Stated full potential is ₹6,000-7,000 crore by FY28-29, which is 45-52% of last-four-quarter sales of ₹13,392 crore. Even against a company that grows 20% a year, it would stay above a quarter of sales.",
+    "earnings_effect": "Management says margins rise as Sanand ramps up, through economies of scale, EHV and exports. EBITDA margin is guided at about 11% for FY27, then 11-11.5%, moving towards 12% across FY27-FY28. Full depreciation comes from FY28. Return ratios are expected to recover from next year.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "today the Company has started First Phase of Commercial Production for LT/HT Cables at its Green field unit"
+     },
+     {
+      "doc": "T2",
+      "quote": "So Achal, earlier we told that this total INR2,000 crores will give us the production of INR6,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For Sanand, as of now until last month, it's reached INR200 crores per monthly bill."
+     }
+    ],
+    "watch": "Ramp-up has been slower than first guided (6-month delay, FY27 figure cut from ₹2,700 crore to ₹1,500-2,000 crore), and filling the plant with stock lifted inventory by ₹600-700 crore."
+   },
+   {
+    "name": "Tripling of EHV cable capacity at Sanand",
+    "kind": "capacity",
+    "what": "KEI has made EHV cables for about 15 years from its existing plants, which are at full capacity and sell about ₹700 crore a year. A 152-metre tower line at Sanand will add more than ₹1,500-1,700 crore of yearly EHV capacity. Commercial production is due by March 2027, and Sanand EHV sales are expected from about the September 2027 quarter after type tests and approvals. EHV is the company's highest-margin product line.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction under way; commissioning targeted by end-March 2027 (delayed about 6 months from earlier plans)",
+    "numbers": {
+     "revenue_cr": 403,
+     "revenue_period": "H1 FY27 (existing plants)",
+     "share_of_sales_pct": 5.8,
+     "growth_pct": 35.34,
+     "order_book_cr": 793,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "new capacity 'more than INR 1,500 crores to INR 1,700 crores in terms of value or maybe more' (T1); 'close to 9% to 10% will be the contribution from EHV cable' (T2)",
+     "market": "more than ₹3,000 crore (T2)"
+    },
+    "numbers_note": "The 5.8% share is ₹403 crore of H1 FY27 sales of ₹6,962 crore. The EHV order book of ₹793 crore is as of 30 June 2026 (T2). EHV capex is part of the ₹2,000 crore Sanand project and is not broken out.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says EHV will contribute 9-10% of sales once the new capacity is added. Existing ₹700 crore plus ₹1,500-1,700 crore of new capacity would be about ₹2,200-2,400 crore, against today's ₹13,392 crore of sales and a growing base.",
+    "earnings_effect": "Higher margin than the rest of the business: EHV operating margin is about 15%, against 10.5% for institutional LT/MT, 11% for retail and just over 11% for exports.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So new capacity additional will be more than INR 1,500 crores to INR 1,700 crores in terms of value or maybe more depending on the metal valuation."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our extra high-voltage operating margin was close to 15% as compared to low voltage and medium- voltage power cable institution side was 10.5% and retail side was 11% and export was more than 11%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total EHV sale this quarter is INR 217 crores against INR 172 crores in the previous period last year."
+     }
+    ],
+    "watch": "The EHV phase has already slipped once, needs plant-specific approvals, and faces competitors (Universal Cables, Sterlite, LS Cable and imports) that are also adding capacity."
+   },
+   {
+    "name": "Electron-beam solar wires",
+    "kind": "technology",
+    "what": "KEI installed electron-beam cross-linking equipment at Sanand to make solar wires by the electron-beam process. Management said in May 2026 that the facility had started, and in August that it was operational in the second quarter. It adds a process KEI did not previously run, aimed at solar and renewable demand.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Expected April 2026 (T4); operational in Q2 FY27 (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Quarter after quarter, it will keep growing.' (T3)",
+     "market": null
+    },
+    "numbers_note": "No revenue, capacity or capex figure is given separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for electron-beam solar wires. They are only part of the Sanand LV/MV/electron-beam capacity.",
+    "earnings_effect": "Management says margin will be similar to the company average.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And also now we are manufacturing solar wires by electron beam process. So we have set up this electron beam facilities in our Sanand plant and which has started."
+     },
+     {
+      "doc": "T2",
+      "quote": "Then we added the machinery over there, which is operational now in the second quarter for the electron beam cable."
+     }
+    ],
+    "watch": "There is no disclosure of volumes or customers, so its contribution cannot be tracked."
+   },
+   {
+    "name": "United States export push (data centres, oil and gas, distribution)",
+    "kind": "geography",
+    "what": "KEI built a US business supplying medium-voltage HT cables for data centres, plus oil and gas and distribution projects. Sales reached about ₹40 crore a month before US tariffs stalled them. Shipments restarted in 2026, and the US is now about half of a ₹991 crore export order book. Overall exports were flat in H1 FY27 because of the Middle East war and US duties.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Built up to August 2025, stalled by tariffs, restarted in FY27",
+    "numbers": {
+     "revenue_cr": 40,
+     "revenue_period": "monthly sales rate reached up to August 2025 (T3)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Total exports 17-18% of sales in FY27 (T2), down from about 20% stated in May 2026 (T3)",
+     "market": null
+    },
+    "numbers_note": "US orders are 'almost 50%' of the ₹991 crore export order book as of Q2 FY27, roughly ₹495 crore, but no exact US figure is stated. The US order book was ₹50-60 crore at 31 March 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A return to the earlier ₹40 crore-a-month rate is about ₹480 crore a year, roughly 3.6% of ₹13,392 crore of sales. The US half of the export order book is similar in size.",
+    "earnings_effect": "Exports earn an average EBITDA margin of about 11%, slightly above institutional domestic cables.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "America order is almost 50% of the order book."
+     },
+     {
+      "doc": "T3",
+      "quote": "So up till August last year, we have reached close to INR40 crores per month sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "But presently, our market, what we have built for data center is only for the medium voltage HT cables to U.S."
+     }
+    ],
+    "watch": "US tariff policy has already halted this business once, and total exports have been flat for H1 FY27."
+   },
+   {
+    "name": "Salarpur (Bhiwadi) new LV/MV cable plant",
+    "kind": "capacity",
+    "what": "In August 2026 the board approved a new ₹700 crore wires and cables unit at Salarpur, Rajasthan, on land bought in FY26 for ₹72-92 crore. It is for low- and medium-voltage power cables and is expected to take about 2 years. It is part of planned capex of about ₹600 crore a year for 3-4 years to support 20% growth.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 3 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "About 2 years to complete; supports '20% CAGR' growth",
+     "market": null
+    },
+    "numbers_note": "No revenue capacity figure is stated for Salarpur.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹700 crore capex is stated. No revenue capacity or asset-turn figure is given for this plant.",
+    "earnings_effect": "Not stated; it is funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So our total capex of Salarpur is INR700 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, no. It is for low-voltage and medium -voltage power cable."
+     }
+    ],
+    "watch": "It adds the same kind of capacity as Sanand while Sanand is still ramping up."
+   },
+   {
+    "name": "Backward integration into galvanised armour wire and MV compounds",
+    "kind": "capacity",
+    "what": "KEI uses about 5,000 tonnes a month of galvanised steel armour wire and plans to make its own. GI wires appear among the proposed capacities in the Salarpur approval. It also plans to make medium-voltage XLPE compounds, which it now buys from suppliers, over at least 2 years.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed May 2026; GI wire included in the Salarpur capacity filing of 3 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This output is for captive use, replacing purchased inputs, so it adds little or nothing to reported sales.",
+    "earnings_effect": "Not quantified; management says the consumption level 'makes it economic sense'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Similarly, we are also considering manufacturing our own galvanized steel wire, cable armor wire because we have a substantial consumption of close to 5,000 tons a month, so which makes it economic sense to do that."
+     }
+    ],
+    "watch": "No cost or saving figure is given, and the compound project is at least 2 years away."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-31",
+    "what": "EHV power cable order where KEI is L1 (lowest bidder)",
+    "customer": null,
+    "value_cr": 233,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And L1 on EHV, another order is INR233 crores."
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Three contracts to supply 132 kV EHV cables in the UAE",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In UAE, KEI has bagged three contracts for supply of 132 kV cables and gaining acceptance as a EHV, extra high-voltage cable manufacturer in Middle East."
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Qualification under National Grid UK framework agreement for voltages up to 400 kV",
+    "customer": "National Grid UK",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "KEI is the only Indian company to qualify in National Grid UK framework agreement for maximum voltages up to 400 kV."
+   },
+   {
+    "date": "2026-01-22",
+    "what": "Supply to the solar power chain, including a polysilicon factory",
+    "customer": "Reliance (Jamnagar polysilicon factory)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In domestic market, we are supplying to entire solar power chain, including Reliance polysilicon factory at Jamnagar."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5185,
+   "as_of": "2026-10-22 (Q2 FY27 call)",
+   "doc": "T1",
+   "quote": "Total order book at the moment in Wire and Cable segment is INR 4,927 crores, EPC INR 258 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-20",
+    "kind": "acquisition",
+    "with": "Solarcraft Power India 24 Private Limited",
+    "what": "26% stake (with other captive users) in equity and CCDs, plus a solar power purchase agreement",
+    "opens": "Captive solar power of up to 11.25 MW in Rajasthan for its plants",
+    "value_cr": 5.9,
+    "doc": "F026",
+    "quote": "to subscribe/acquire 26% (along with other captive users) of its Securities i.e. Equity Share Capital and Compulsory Convertible Debentures (CCD) of Solarcraft Power India 24 Private Limited for an investment of Rs. 5.90 Crores"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Broad demand from data centres, power generation including thermal and renewables, T&D, railways, metros and housing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There is a good demand and demand growth of our wires and cables in data center, power, T&D, renewable energy like solar and wind and also even the thermal power projects now coming up in a big way, electric vehicles infrastructure, railway electrification, metros, urban infrastructure as well."
+   },
+   {
+    "condition": "Sharp rise in copper prices lifts sales values (costs are passed on) but ties up working capital, so management caps growth at about 25-30%",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Sir, if you see the volume growth 16% to 17% and price has increased by 50%, this means you are talking of a 67% to 70% sales value growth."
+   },
+   {
+    "condition": "New entrants in house wires",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "You see in last 1-year, we have seen a few new entrants on pan-India basis like Torrent, Surya, Roshni, Luker, etcetera, and a few other small companies entering Wire segment."
+   },
+   {
+    "condition": "Middle East war and US customs duties disrupting export shipments",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The export is impacted because of non-dispatch of – non-execution of several orders of Middle East because of the war with Iran and also due to the custom duty issues in United States."
+   },
+   {
+    "condition": "Strong US demand from industry and energy",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "At the current timing, the America is very, very strong demand, whether it's industry or it is from energy side."
+   }
+  ],
+  "summary": "What is new at KEI is mostly bigger capacity in businesses it already knows, not new businesses. The main item is the ₹2,000 crore Sanand plant, which began LT/HT production in December 2025 and was billing about ₹200 crore a month by around September 2026. Its stated potential of ₹6,000-7,000 crore by FY28-29 equals roughly half of today's ₹13,392 crore of annual sales. Phase 2 at Sanand, due by March 2027, roughly triples EHV capacity, adding more than ₹1,500-1,700 crore of value to about ₹700 crore today. EHV earns about a 15% operating margin against roughly 11% elsewhere, and management expects it to reach 9-10% of sales. Smaller new items are electron-beam solar wires (operational, unsized), a restarted US export business (about half of a ₹991 crore export order book), a ₹700 crore Salarpur LV/MV plant, and plans to make armour wire and compounds in-house. On earnings, management in the latest call (T1) guides about 11% EBITDA margin for FY27, rising towards 12% over FY27-FY28 as Sanand fills. In the August call (T2) it had spoken of an 11-12% range. It also raised FY27 growth guidance to 25%+ from 20%+, and lowered its FY27 export target from about 20% of sales to 17-18%. Still unproven: the pace of the Sanand ramp-up (already delayed and cut), timely EHV commissioning and approvals, US exports under tariff risk, and an H1 inventory build of about ₹1,200 crore that management says will normalise by March 2027.",
+  "nothing_new_because": null
+ }
+}

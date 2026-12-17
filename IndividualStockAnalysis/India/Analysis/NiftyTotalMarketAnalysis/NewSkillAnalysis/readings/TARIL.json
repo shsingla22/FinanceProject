@@ -1,0 +1,770 @@
+{
+ "symbol": "TARIL",
+ "stamp": "946431be80187b921418fe0bbec98d9e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:39",
+ "usage": {
+  "input": 131506,
+  "output": 12993,
+  "seconds": 100
+ },
+ "cost_usd": 0.785884,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2831.0,
+   "sales_prev_ttm_cr": 2224.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 739.0,
+   "sales_growth_latest_quarter": 0.6065217391304347,
+   "opm_pct": 17.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 642
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106824061",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106710909",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106600657",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499213",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447471",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-13",
+    "title": "Investor presentation",
+    "doc_id": "106815872",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703971",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106434712",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Disclosure regarding World Bank s Debarment Notice and its Impact on the Company",
+    "doc_id": "106436017",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — World Bank Case Update Order Value of USD 24.74 Million",
+    "doc_id": "106443451",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Cessation — Cessation of Mr Ajay S. Patil as Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106448370",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106453963",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460830",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106473001",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106486775",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — Board meeting held on January 08, 2026.",
+    "doc_id": "106491550",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — Transformers And Rectifiers (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106491562",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Resignation Letter of Mr. Mukul Srivastava as the Chief Executive Officer (CEO) of the Company '.",
+    "doc_id": "106491733",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 05, 2026.",
+    "doc_id": "106550257",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Updation To List Of Key Managerial Personnel (Kmps) Under Regulation 30(5) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106550262",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 21st April, 2026 and submission of Audited Standalone and Consolidated Financial Results of the Company for the quarter and financial year ended 31st March, 2026: Disclosure under SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ).",
+    "doc_id": "106595588",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Press Release\".",
+    "doc_id": "106596460",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts of Export Order",
+    "doc_id": "106600655",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106629033",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106635198",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106681223",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Reconciliation of Share capital Audit for the quarter ended 3o th June 2026'.",
+    "doc_id": "106698202",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Transformers And Rectifiers (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703717",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Press Release- Q1-2026-27\".",
+    "doc_id": "106703958",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106723411",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106743575",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106758738",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106761279",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR) for the Financial Year 2025-26'.",
+    "doc_id": "106761452",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Press Release — a press release dated August 29, 2026, titled \"Press Release -Landmark Order\".",
+    "doc_id": "106761680",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release (Revised) — a revised press release dated August 31, 2026, titled \"Revised Press Release - TARIL Marks Strategic Entry into India s Nuclear Power Sector with Landmark NPCIL Order for Transformers and Reactors\".",
+    "doc_id": "106762073",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Updates on Incorporation of Subsidiary Company in the United Kingdom",
+    "doc_id": "106777744",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106805943",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106806036",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Transformers And Rectifiers (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106815850",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Press Release on the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended 30th September, 2026. \".",
+    "doc_id": "106815928",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release - Update on Manufacturing Facilities at Chiyada, Gujarat\".",
+    "doc_id": "106829746",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Transformers and Rectifiers (India) Ltd (TARIL) makes power, distribution, furnace, rectifier and specialty transformers and shunt reactors, from 33 kV up to 1,200 kV. It sells mainly to state and national utilities such as PGCIL and GETCO, to EPC contractors, to industrial and renewable-energy customers, and to export buyers in 40+ countries. Exports were about 8% of Q2 FY27 revenue. In H1 FY27 the presentation gives revenue shares of 56% for power transformers, 10% for reactors, 6% for distribution, 3% for furnace, 1% for rectifier and 11% for specialty transformers. Power transformers make up 83% of the ₹7,237 crore order book. Consolidated sales were ₹2,831 crore over the last four quarters, and management guides about 25% growth for FY27 (around ₹3,200 crore) at a 16% EBITDA margin.",
+  "new": [
+   {
+    "name": "Backward integration into components, with planned third-party sales",
+    "kind": "business_line",
+    "what": "TARIL is building in-house plants for CTC conductor, pressboard/insulation, RIP bushings and fabrication. A CRGO processing unit is already operating. Together these should cover 80–85% of its raw material needs. First use is captive. Management says CTC sales to outside buyers start from Q1 FY28, and a second phase will sell to other transformer makers. The aim is both supply security and a new revenue stream.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "CRGO processing acquired and operational by FY26. CTC was to commission in Q2 FY27 per the July 2026 call; T1 moved this to commissioning around Diwali, with commercial production in Q4 FY27. All facilities are targeted by Q1 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "roughly around INR800 crores to INR1,000 crores additional revenue from third-party sales; 200–300 bps margin expansion, full effect by FY29",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹900–1,000 crore; the upper end is shown. About ₹500 crore of this is to come through finance leasing, and ₹121 crore of QIP proceeds remained unutilised at H1 FY27. Captive use is stated as about 60% (T1) or 60–65% (T2). T1 cites CTC capacity of 3,000 MTPA while P1 shows 8,000 MTPA in Phase I; the documents do not reconcile these.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states ₹800–1,000 crore of extra revenue from third-party component sales. That is roughly 10–14% of its ₹7,000–8,000 crore FY29 revenue aim, and about 28–35% of today's ₹2,831 crore sales.",
+    "earnings_effect": "Management guides 200–300 bps of margin expansion from backward integration. The effect builds gradually through FY28, with the full effect by FY29. Depreciation rises from FY28 once the assets are capitalised.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In the first phase, this will be entirely for the TARIL. And in the second phase, we will look to see into the market. There is a third-party sale. So that will roughly give us additional, say, around INR800 crores to INR1,000 crores additional revenue from this."
+     },
+     {
+      "doc": "T1",
+      "quote": "And from Q1 next year, you will see sales in the market also from CTC plant of TARIL."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are looking at around 200 basis point to 300 basis point margin expansion through this backward integration."
+     }
+    ],
+    "watch": "Commissioning dates have already slipped by about a quarter, and third-party sales depend on approvals and on outside customers who are not yet identified."
+   },
+   {
+    "name": "Entry into nuclear power (NPCIL generator transformers)",
+    "kind": "customer_class",
+    "what": "TARIL won its first order in the nuclear power sector: generator transformers rated 400 kV-plus for NPCIL's Kaiga Units 5 and 6. It competed against Crompton and other large manufacturers. Management expects repeat orders because NPCIL is building more nuclear plants.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "August 2026 (press release dated 29 August 2026, revised 31 August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This will be repetitive in nature",
+     "market": "management said transformers would be about 15–18% for greenfield nuclear projects, with the basis left unclear in the call"
+    },
+    "numbers_note": "The documents do not state the order value.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no order value and no pipeline figure for nuclear work. The only sizing comment is an unclear '15% to 18%' share of project cost.",
+    "earnings_effect": "Not stated, though management calls it a high-value infrastructure segment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "First-ever order of nuclear power sector, supplying generator transformers for NPCIL Kaiga Units 5 and 6, marking the strategic entry into high-level infrastructure and high-value infrastructure segment"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. This is repetitive in nature. These are generator transformers and the NPCIL is putting up a few more projects of nuclear power in India."
+     }
+    ],
+    "watch": "This is a single order of undisclosed size, and nuclear award timing depends on NPCIL's project pace."
+   },
+   {
+    "name": "HVDC converter transformers",
+    "kind": "technology",
+    "what": "PGCIL gave TARIL a ₹53.33 crore order to repair a 397 MVA HVDC converter transformer. Management describes this as a first for an Indian company. If the repaired unit runs successfully, PGCIL may qualify TARIL to manufacture HVDC transformers. Management says it is using its own 'hybrid' design, and that HVDC transformers are about 40% of a project's capex.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Repair order filed 4 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 53.33,
+     "capex_cr": null,
+     "target": "within next 18 months, we'll be fully be able to do the HVDC and converter transformers",
+     "market": "currently 1–2 HVDC tenders a year, expected to rise to 10–12 tenders of about 3 units each; HVDC transformer around 40% of project capex"
+    },
+    "numbers_note": "The timeline has lengthened. T4 (January 2026) expected orders 'post 27'. T2 (July 2026) said 15–16 months to manufacturing. T1 (October 2026) says repair takes 4–5 more months, then 6–7 months of running, so qualification is at least about 1.5 years away.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given. The only figures are the ₹53.33 crore repair order and a tender count, and qualification is still about 1.5 years away.",
+    "earnings_effect": "Management says margins are better in HVDC because few players compete; no figure is given.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "has secured Order of Rs. 53.33 Cr/-."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I just update, so we are currently repairing the transformer, so with that will be another four to five months' time, then the successful running of that transformer will take another six to seven months."
+     },
+     {
+      "doc": "T3",
+      "quote": "That should be around 40% of overall capex of the project."
+     }
+    ],
+    "watch": "Qualification keeps slipping, and established MNCs such as Hitachi and GE Vernova usually supply the full HVDC package."
+   },
+   {
+    "name": "Changodar capacity expansion (total capacity to 75,000 MVA)",
+    "kind": "capacity",
+    "what": "Changodar capacity rises from 12,000 to 35,000 MVA, taking total capacity to about 75,000 MVA. The plant will make distribution, IDT and renewable-energy transformers and power transformers up to 220 kV. Commercial production was expected around Diwali 2026 after monsoon-related delays. An EHV expansion at Moraiya is to follow once Changodar is finished.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Originally due in Q1 FY27; delayed; commercial production expected around Diwali 2026 per T1",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Expanded transformer manufacturing capacity supports revenue potential of Rs. 5,000-Rs. 6,000 Crore",
+     "market": null
+    },
+    "numbers_note": "The increment was described as 15,000 MVA in T4 but as 25,000 MVA (12,000 to 35,000) in T1. The average realisation is stated as about ₹7 lakh per MVA.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 23,000 MVA of added capacity at the stated ₹7 lakh per MVA is about ₹1,600 crore at full use, or about ₹1,300 crore at 80–85% utilisation. That is roughly 20–25% of the ₹5,000–6,000 crore revenue potential the company states for total capacity.",
+    "earnings_effect": "Management cites operating leverage from higher utilisation, and Q2 FY27 standalone EBITDA margin rose to 16.1% from 8.8%. FY27 EBITDA guidance is kept at 16%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our ongoing transformer manufacturing expansion at Changodar is near completion, with the commercial production expected to commence around Diwali."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. Capex is around INR150 odd crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Expanded transformer manufacturing capacity supports revenue potential of Rs. 5,000-Rs. 6,000 Crore."
+     }
+    ],
+    "watch": "The plant has been delayed repeatedly, Moraiya was running at only 57% utilisation, and ramp-up depends on component availability."
+   },
+   {
+    "name": "UK subsidiary for UK and European markets",
+    "kind": "geography",
+    "what": "In September 2026 TARIL incorporated Maxwell Grid Transformers (UK) Private Limited. Its purpose is customer support and a larger presence in the UK and Europe, with possible local assembly and later manufacturing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Europe: ~6–7% CAGR"
+    },
+    "numbers_note": "Management also says exports will stay at 10–15% of business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or investment figure is given. Total exports are capped by policy at about 10–15% of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Maxwell Grid Transformers (UK) Private Limited has been duly incorporated in the United Kingdom."
+     },
+     {
+      "doc": "T1",
+      "quote": "In September 2026, we established a subsidiary in UK to strengthen our customer support and expand our presence in the UK and European markets."
+     }
+    ],
+    "watch": "Nothing has been sold yet, and the plans for local assembly and manufacturing are only intentions."
+   },
+   {
+    "name": "Data centre transformers",
+    "kind": "customer_class",
+    "what": "Management says TARIL already supplies data centres in India and abroad regularly and is a registered manufacturer for large facilities. It names data centres as a new source of demand.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or pipeline figure for data centres is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are already a regular supplier to a lot of large data centers in India and abroad."
+     }
+    ],
+    "watch": "The business is unquantified, so it cannot be told apart from ordinary transformer sales."
+   },
+   {
+    "name": "Battery energy storage (BESS) transformers",
+    "kind": "product",
+    "what": "TARIL is not executing any BESS work yet. It has open inquiries and expects first orders in Q3 FY27, and calls this a new market it is still assessing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are sure that in this quarter we should get some orders for BESS transformers",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management has not sized the market or any target.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No. We are not currently executing any BESS pipeline. But yes, there are inquiries that are currently ongoing, and we are sure that in this quarter we should get some orders for BESS transformers."
+     }
+    ],
+    "watch": "No order has been won yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-30",
+    "what": "Ultra Mega Order for transformers of various ratings, delivery within 30 months; TARIL's largest single order",
+    "customer": "Power Grid Corporation of India Limited (PGCIL)",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Ultra Mega Order from PGCIL above INR1,000 crores for manufacturing of transformers of various ratings within 30 months."
+   },
+   {
+    "date": "2025-11-25",
+    "what": "53 transformers of various types, delivery by next financial year",
+    "customer": "Gujarat Energy Transmission Corporation Limited (GETCO)",
+    "value_cr": 389.97,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "has secured Order of Rs. 389.97 Cr/-."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "6 transformers and 2 reactors, delivery on or before August 2028",
+    "customer": "GETCO",
+    "value_cr": 228.26,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "has secured Order of Rs. 228.26 Crore."
+   },
+   {
+    "date": "2026-05-19",
+    "what": "4 transformers and 5 reactors for RRVPNL substations, delivery by March 2028",
+    "customer": "Bhanwariya Infra Projects Private Limited (RRVPNL projects)",
+    "value_cr": 175,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "has secured Order of Rs. 175 Crore."
+   },
+   {
+    "date": "2026-04-27",
+    "what": "Export order for 5 transformers to the USA, delivery by mid-2027",
+    "customer": "PDC AK LPIV, LLC",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "has secured Export Order of USD 16,258,352/- (equivalent to approx. Rs. 150 Crore)"
+   },
+   {
+    "date": "2025-12-04",
+    "what": "Repair, erection, testing and commissioning of a 397 MVA HVDC converter transformer",
+    "customer": "PGCIL",
+    "value_cr": 53.33,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "has secured Order of Rs. 53.33 Cr/-."
+   },
+   {
+    "date": "2026-08-29",
+    "what": "Generator transformers for Kaiga Units 5 and 6; TARIL's first nuclear order",
+    "customer": "NPCIL",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "First-ever order of nuclear power sector, supplying generator transformers for NPCIL Kaiga Units 5 and 6, marking the strategic entry into high-level infrastructure and high-value infrastructure segment"
+   },
+   {
+    "date": "2026-08-29",
+    "what": "Large transformer order, delivery over 35 months",
+    "customer": "Megha Engineering and Infrastructures Limited (MEIL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "Scheduled of delivery within next 35 Months"
+   },
+   {
+    "date": "2026-10-02",
+    "what": "500 MVA and 200 MVA auto transformers, delivery within 15–28 months",
+    "customer": "Damodar Valley Corporation",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Scheduled of delivery within 15 to 28 Months"
+   },
+   {
+    "date": "2026-10-02",
+    "what": "80 MVAR and 125 MVAR shunt reactors and 500 MVA auto transformers, described as 'Large Orders'",
+    "customer": "GETCO",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "Scheduled of delivery within 24 to 30 Months"
+   }
+  ],
+  "order_book": {
+   "value_cr": 7237,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our unexecuted order book stood at 7,237 crore, up by 32% yearon-year, providing strong revenue visibility over the medium term."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "CRGO processing unit (counterparty not named)",
+    "what": "Acquired a CRGO processing unit that already supplies TARIL",
+    "opens": "In-house CRGO (electrical steel) processing as part of backward integration, with 20,000 MTPA Phase I capacity shown as operational",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have already started getting CRGO from our newly acquired CRGO processing unit."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong transformer demand from transmission, renewables, data centres, railways and EV infrastructure",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "From an industry perspective, the underlying demand environment continues to remain supportive."
+   },
+   {
+    "condition": "Competitors are fully booked, so there is no price war",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I don't see there is a huge price war or lowering of margins by competitors. Everybody has enough orders in hand."
+   },
+   {
+    "condition": "Critical raw materials are scarce amid Middle East disruption, forcing TARIL to hold high inventory",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But yes, the timely availability of certain critical raw materials is still an issue that we are trying to figure out by keeping a large inventory"
+   },
+   {
+    "condition": "Raw material prices (copper, CRGO, transformer oil) remain high, mostly covered by price variation clauses",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes. So sir, the prices, etcetera, are still on the higher side. But what we have, we have a majority of order which is having, say, a price variation clause."
+   },
+   {
+    "condition": "DGTR investigation into CRGO steel imports could bring an anti-dumping duty",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The DGTR has initiated an investigation into CRGO steel imports, which could potentially lead to imposition of a provisional anti-dumping duty."
+   }
+  ],
+  "summary": "TARIL is mainly a capacity and execution story in a strong transformer market. The newer elements sit around that core. The largest new item is backward integration into CTC, pressboard, bushings, fabrication and CRGO, at ₹900–1,000 crore of capex. Management expects it to add 200–300 bps of margin by FY29 and eventually ₹800–1,000 crore of third-party sales, which would be roughly 10–14% of its ₹7,000–8,000 crore FY29 revenue aim. The Changodar expansion takes capacity to about 75,000 MVA, which management says supports ₹5,000–6,000 crore of revenue against ₹2,831 crore today; it has slipped repeatedly and was due to start around Diwali 2026. Genuinely new segments are entry into nuclear power, with a first NPCIL order of undisclosed value, and a route into HVDC converter transformers through a ₹53.33 crore PGCIL repair order. HVDC qualification is still about 1.5 years away, and neither nuclear nor HVDC can yet be sized from the documents. A UK subsidiary, data-centre supply and possible BESS orders are early or unquantified. Order momentum is real: the order book is ₹7,237 crore, up 32% year on year, including a PGCIL order above ₹1,000 crore. The main things still unproven are backward-integration timelines, third-party demand for components, and the company's record of missed guidance in FY26.",
+  "nothing_new_because": null
+ }
+}

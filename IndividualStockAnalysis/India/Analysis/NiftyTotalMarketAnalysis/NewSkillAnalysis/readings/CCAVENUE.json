@@ -1,0 +1,927 @@
+{
+ "symbol": "CCAVENUE",
+ "stamp": "bd979d457db39e514ae323ecaf062bc9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:17",
+ "usage": {
+  "input": 124168,
+  "output": 14426,
+  "seconds": 111
+ },
+ "cost_usd": 0.785192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10430.0,
+   "sales_prev_ttm_cr": 5476.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2879.0,
+   "sales_growth_latest_quarter": 0.4651399491094148,
+   "opm_pct": 3.4,
+   "industry": "Financial Technology (Fintech)",
+   "broad_industry": "Financial Technology (Fintech)",
+   "market_value_rank": 793
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854822",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746732",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652350",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536763",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447348",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850291",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736587",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Rights Issue — Outcome of Rights Issue Committee Meeting for Record Date and First and Final Call money payment period.",
+    "doc_id": "106434844",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Infibeam Avenues Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441406",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Grant of Authorization to operate as a Physical Payment Aggregator (in addition to the existing Online Payment Aggregator License) by Reserve Bank of India.",
+    "doc_id": "106445348",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Call Notice for payment of First and Final Call on Partly Paid-up Equity Shares issued and allotted on Rights Issue Basis pursuant to the Letter of Offer dated June 19, 2025'.",
+    "doc_id": "106450035",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Transmission of Shares'.",
+    "doc_id": "106455049",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 11, 2025.",
+    "doc_id": "106466068",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Appointment — Appointment of Ms Neharika Vohra as Independent Director of the company w.e.f. December 11, 2025.",
+    "doc_id": "106466069",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Appointment — Appointment of Mr Vishwas Ambalal Patel as Managing Director & CEO of the company w.e.f. December 11, 2025.",
+    "doc_id": "106466070",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Name Change — the Change in Name of the Company from Infibeam Avenues Limited to AvenuesAI Limited , subject to the approval of the Shareholders of the Company, the Ministry of Corporate Affairs and other applicable statutory authorities, as required.",
+    "doc_id": "106466076",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Infibeam Avenues Ltd to be rebranded as AvenuesAI Ltd\".",
+    "doc_id": "106466096",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Infibeam Avenues Limited Announces Planned Elevation of Mr. Vishwas Patel as Managing Director & CEO AND IIMA Professor Dr. Neharika Vohra Appointed Independent Director\".",
+    "doc_id": "106466100",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Conversion — Conversion of 68,21,82,616 Partly Paid-Up Equity Shares into Fully Paid-Up Equity Shares of the Company upon receipt of the Final Call Money - Rights Issue",
+    "doc_id": "106469546",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Transmission of Shares'.",
+    "doc_id": "106473965",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"RediffPay Initiates CUG Testing Ahead of UPI Launch, Post Securing TPAP License from NPCI\".",
+    "doc_id": "106480312",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Name Change — Infibeam Avenues Limited has informed the Exchange that the name has been changed from Infibeam Avenues Limited to AvenuesAI Limited and change in Logo of the Company.",
+    "doc_id": "106502612",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Revised CA Certificate pursuant to the Change of Name of the Company '.",
+    "doc_id": "106509983",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Name and Symbol Change — INFIBEAM: Members of the Exchange are hereby informed that the name of Infibeam Avenues Limited shall be changed to AvenuesAI Limited and symbol be changed to CCAVENUE w.e.f. February 03, 2026.",
+    "doc_id": "106511643",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Infibeam Avenues Ltd Completes its Corporate Rebranding to AvenuesAI Limited New Stock Ticker CCAVENUE to Debut on Stock Exchanges\".",
+    "doc_id": "106513025",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Conversion — Conversion of 79,41,270 Partly Paid-up Equity Shares of the Company into Fully Paid-Up Equity Shares upon receipt of the Final Call Money.",
+    "doc_id": "106528288",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — AvenuesAI Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533630",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106533642",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Amendment in the Code of Conducts and Policies of the Company",
+    "doc_id": "106533652",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Change in Website and Email id of the Company'.",
+    "doc_id": "106533656",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Disclosure under Regulation 30(5) of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106533662",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Transmission of Shares'.",
+    "doc_id": "106552905",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — filing of Pre-DRHP by Rediff.com India Limited, a Subsidiary of our Company in relation to proposed IPO of Equity Shares.",
+    "doc_id": "106576177",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — Disclosure of Non Applicability of Large Corporate (LC) Entity.",
+    "doc_id": "106599840",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 29, 2026.",
+    "doc_id": "106646953",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — AvenuesAI Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646957",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Acquisition — Acquisitions",
+    "doc_id": "106646964",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Receipt of In-Principle Approval by Avenues World FZ LLC, Step Down Subsidiary Company from Central Bank of the UAE for a Retail Payment Services - Category III License",
+    "doc_id": "106655146",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Authorisation for setting up a payment system for Issuance and Operation of Prepaid Payment Instruments by Reserve Bank of India",
+    "doc_id": "106710434",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — AvenuesAI Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736480",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026 for Unaudited (Standalone And Consolidated) Financial Results, Update Increase in Investment limit, Scheme of Amalgamation, Variation in Objects of the Rights Issue, Consolidation of Equity Shares and Convening of 16th Annual General Meeting.",
+    "doc_id": "106736497",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Amalgamation/Merger — amalgamation of Nueromind Technologies Private Limited ( Transferor Company ), the Wholly Owned Subsidiary, with and into AvenuesAI Limited ( Transferee Company )",
+    "doc_id": "106736504",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Acquisition — Update on Investment.",
+    "doc_id": "106736509",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Variation in Objects of the Rights Issue.",
+    "doc_id": "106736528",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — Last & Final Reminder cum Forfeiture Notice to the holders of Partly Paid-up Equity Shares.",
+    "doc_id": "106736620",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106767839",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Intimation for Dispatch of Notice of Forfeiture of Partly Paid-Up Equity Shares due to Non-Payment of First & Final Call Money.'",
+    "doc_id": "106818955",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — AvenuesAI Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850065",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106850076",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — Filing of Updated Draft Red Herring Prospectus-I ( UDRHP-I ) by Rediff.com India Limited, a Subsidiary of our Company.",
+    "doc_id": "106861019",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a Press Release dated December 07, 2026, titled \"AvenuesAI Secures Rs. 90 Crore International Contract for AI-Powered Transaction Intelligence and Enterprise Solutions\".",
+    "doc_id": "106880246",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AvenuesAI (formerly Infibeam Avenues) runs CCAvenue, a payment gateway and payment aggregator for more than 10 million online and offline merchants. It also runs BillAvenue bill payments, ResAvenue hotel reservation and payment software, enterprise e-commerce software platforms, and payment operations in the UAE, Saudi Arabia and Oman. Since FY2026 it also consolidates Rediff (about 82% owned), whose businesses are email, enterprise software and consumer payments. Reported sales are mostly gross payment flows: Q2 FY27 gross revenue was ₹2,879 crore, but net revenue was only ₹151 crore. Total payments processed (TPV) were ₹1.77 lakh crore and the net take rate was 5.06 basis points. The documents do not state each segment's share of sales.",
+  "new": [
+   {
+    "name": "Rediff consumer and enterprise ecosystem (Rediff, RediffOne) and planned Rediff IPO",
+    "kind": "acquisition",
+    "what": "Rediff was transferred into the group in FY2026 and is now about 82% owned and consolidated. Its businesses are RediffOne (enterprise email and a business software suite), content, and consumer payments. Management positions it as a low-customer-acquisition-cost consumer layer for the group. Rediff filed an updated draft IPO prospectus (UDRHP-I) on 14 November 2026.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Transferred into the group in FY2026; pre-DRHP filed 31 March 2026; UDRHP-I filed 14 November 2026",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "annualised run-rate as of November 2026 ('upwards of')",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "Rediff will perhaps invest upwards of $75 million to $100 million (Rs. 500 crore to Rs. 700 crores) in the next three years",
+     "market": null
+    },
+    "numbers_note": "Revenue is a floor ('much more than INR200 crores'). Management puts profit at about ₹100 crore a year. Capex is the top of the ₹500–700 crore range stated in the November 2025 call (T5).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "More than ₹200 crore of annualised revenue is about 2% of last-twelve-month sales of ₹10,430 crore. It is a far larger share of the ₹600-crore-a-year net revenue base. About ₹100 crore of annual profit compares with H1 FY27 group PAT of ₹156 crore.",
+    "earnings_effect": "Management states Rediff is profitable at about ₹100 crore a year, so it already contributes a large part of group profit. Further investment in Rediff is planned.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of profitability, Rediff will generate about INR100 crores worth of profit a year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, AvenuesAI owns about 82 odd percentage in Rediff, and it gets consolidated as part of our P&L and balance sheet."
+     },
+     {
+      "doc": "F043",
+      "quote": "The IPO will be subject to receipt of the required regulatory approvals."
+     }
+    ],
+    "watch": "The revenue and profit figures are management's verbal ballpark numbers, not disclosed segment accounts, and the IPO timing and valuation are not set."
+   },
+   {
+    "name": "RediffPay consumer UPI app",
+    "kind": "product",
+    "what": "RediffPay is a consumer UPI payments app built on Rediff's user base. It received its NPCI third-party app (TPAP) licence in December 2025 and then ran closed-user-group testing. It received onboarding permission in October 2026, pending security and compliance steps. This would take the company from merchant-side acquiring into consumer-side payments.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "TPAP licence and closed-user-group testing from December 2025; onboarding permission around October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We've not assumed much from RediffPay because it's a UPI payment option (for FY27 guidance)",
+     "market": null
+    },
+    "numbers_note": "The documents disagree on its status. The May 2026 call said it was 'live and in production'. The November 2026 call says onboarding permissions came only the previous month, pending security and compliance. A ₹40 crore marketing budget was mentioned in November 2025.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, user or volume figures are given. Management excludes it from FY27 guidance.",
+    "earnings_effect": "Not stated, apart from a ₹40 crore marketing budget. UPI is currently free to consumers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We got onboarding permissions pending all the security and compliances as of last month, middle of last month."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think we've not assumed much from RediffPay because it's a UPI payment option."
+     }
+    ],
+    "watch": "It enters a market dominated by large incumbents with zero-MDR economics, and it is still clearing compliance steps."
+   },
+   {
+    "name": "TISco transaction intelligence and AI enterprise services (Quantum Minds contract)",
+    "kind": "business_line",
+    "what": "TISco is an AI transaction-intelligence and scoring initiative. It uses payment data for merchant intelligence, risk, fraud and credit scoring. In December 2026 the company signed a ₹90 crore, 30-month contract with Quantum Minds L.L.C. in the Middle East. The contract covers AI-powered transaction intelligence, business scoring and financial analytics. This is the first sizeable external AI services revenue disclosed.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "TISco described from mid-2026; Quantum Minds contract on 7 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 90,
+     "capex_cr": 294,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is the roughly ₹294 crore of rights-issue money earmarked for AI software, which management says is largely not yet deployed. Earlier calls said existing AI revenue is 'not material'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹90 crore over 30 months is about ₹36 crore a year, roughly 0.35% of ₹10,430 crore of annual sales. No other AI revenue is quantified.",
+    "earnings_effect": "This is an investment phase. Management says costs are front-loaded and flat FY27 EPS guidance reflects reinvestment in AI. Margin on the contract is not stated.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "Middle East, involving an initial engagement valued at Rs. 90 crore over 30 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "TISco is still being conceptualized, developed, and we will approach commercialization responsibly."
+     },
+     {
+      "doc": "T1",
+      "quote": "We think the probability is against us to make it successful, or for it to become successful."
+     }
+    ],
+    "watch": "Management itself says the odds of success are against it, and the AI rights-issue money is largely undeployed."
+   },
+   {
+    "name": "Embedded lending distribution via stakes in Online PSB Loans and Ratnaafin",
+    "kind": "partnership",
+    "what": "The board approved buying a 7% stake in Online PSB Loans (OPL), a public-sector-backed digital credit platform. It also approved up to 2.5% of Ratnaafin Capital, an NBFC, for not more than ₹70 crore. The plan is to distribute merchant and checkout credit through regulated partners without lending from the company's own balance sheet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Approved 29 May 2026; Ratnaafin limit raised 11 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹70 crore is the Ratnaafin investment ceiling. The OPL consideration is not stated in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says these stakes are held as investments, give no P&L or cash contribution today, and will be monetised only in the medium to long term. Nothing is given to size them.",
+    "earnings_effect": "There is no current earnings or cash-flow contribution. Any future effect would come from distribution fees, which are not quantified.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Considered and approved the acquisition of 7.00% stake from the existing Shareholders of Online PSB Loans Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "These are long-term strategic investments. They don't contribute to cash flow into the company."
+     }
+    ],
+    "watch": "Revenue depends on future ecosystem integration that has no stated timeline."
+   },
+   {
+    "name": "On-premise enterprise AI (PrivateGPT, small language models) and Nueromind merger",
+    "kind": "technology",
+    "what": "Through Phronetic AI, the company is developing on-premise small-language-model AI that runs inside clients' own infrastructure, and plans to sell turnkey AI solutions under the PrivateGPT name. The wholly owned AI subsidiary Nueromind is being merged into the parent.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in the Q1 FY27 call, August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about anywhere from 9 to 18 months out, where you'll start seeing some good impact",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated. Management says existing AI revenue is not material relative to the P&L.",
+    "earnings_effect": "Investment phase. Management says forward investment in AI is why FY27 EPS guidance is flat.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The platform enables enterprises to deploy AI within their own infrastructure, offering greater control over sensitive data and security."
+     },
+     {
+      "doc": "T2",
+      "quote": "In terms of impact to our business is concerned, I think it's about anywhere from 9 to 18 months out, where you'll have -- you'll start seeing some good impact, we believe."
+     },
+     {
+      "doc": "T3",
+      "quote": "We do have specific AI revenue as well, which from a size of the P&L is not material, but we think that there's a lot more potential in that."
+     }
+    ],
+    "watch": "Management concedes enterprise AI adoption has been slow and earlier AI bets (for example XDuce in the US) have lagged their stated aims."
+   },
+   {
+    "name": "Agentic payments (PayCentral, CommerceAI 2.0, AI Suite)",
+    "kind": "product",
+    "what": "PayCentral is an agent-to-agent payment platform built on Google's Agent Payments Protocol. CommerceAI 2.0 and an AI Suite (AI Forms, AI Invoicing, AI Integration) launched at Global Fintech Fest 2026. Management sees a possible add-on fee of a few basis points on transactions completed by AI agents.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "PayCentral launched in Q2 FY26 (late 2025); AI Suite launched at Global Fintech Fest 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "very low single-digit bps across all the transaction volume",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says consumer use of agents is still early and gives no revenue figures.",
+    "earnings_effect": "Pitched as add-on basis points on top of gateway fees; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Through Phronetic AI, we launched PayCentral, which we believe is India's first agentic payment platform built on Google's Agent Payments Protocol."
+     },
+     {
+      "doc": "T2",
+      "quote": "As far as consumers opting to actually transact using agents, that is still in the early phases."
+     }
+    ],
+    "watch": "Adoption of agent-initiated payments is unproven."
+   },
+   {
+    "name": "New payment licences: prepaid wallets (GoWallet) and physical/offline payment aggregation",
+    "kind": "technology",
+    "what": "In November 2025 the RBI granted a physical (offline) payment aggregator licence, which lets the company extend from online acquiring to point-of-sale merchants. In July 2026 the RBI authorised the company to issue and operate prepaid payment instruments (GoWallet).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Physical payment aggregator licence 14 November 2025; prepaid instrument authorisation 24 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India POS penetration is about 30% of merchants versus about 90% in Brazil and China (per management)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume figures are given for either licence.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "has authorized our Company i.e. AvenuesAI Limited (GoWallet) to set up a payment system for Issuance and Operation of Prepaid Payment Instruments under the Payment and Settlement Systems Act, 2007."
+     },
+     {
+      "doc": "F003",
+      "quote": "has granted final authorization to our Company to operate as a Payment Aggregator in Physical also (in addition to the existing Online Payment Aggregator License)"
+     }
+    ],
+    "watch": "These are licences, not yet revenue, in markets with entrenched competitors."
+   },
+   {
+    "name": "International payments expansion (UAE licence upgrade, Saudi, Oman, planned US entry)",
+    "kind": "geography",
+    "what": "The company operates in the UAE, Saudi Arabia and Oman. It received in-principle approval from the UAE central bank for a Retail Payment Services Category III licence. It is targeting the US next and holds in-principle IFSC licences at GIFT City. Management says international margins are much better than in India.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "UAE since 2018; CBUAE in-principle approval 4 June 2026; US targeted for the next quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targeting 12-15% international contribution to payments net revenue by FY28 (presentation slide)",
+     "market": null
+    },
+    "numbers_note": "The target is a share of payments net revenue, not of gross sales. A shareholder noted an earlier 30% international target set in February 2024 had not been met.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only target is 12–15% of payments net revenue by FY28. No international share of gross sales is stated.",
+    "earnings_effect": "Higher margin than India, per management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already have an international presence across the UAE, Saudi Arabia, and Oman."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, international margins are much better than India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Looking at the United States in the next quarter."
+     }
+    ],
+    "watch": "Past international targets were missed, and Middle East geopolitics has slowed growth."
+   },
+   {
+    "name": "Distribution partnerships (Apple Pay, Amazon Pay, Visa Passkey, Shiprocket, YES BANK, DCB Bank, WhatsApp)",
+    "kind": "partnership",
+    "what": "In Q2 FY27 CCAvenue added Apple Pay, Amazon Pay Balance, Visa Payment Passkey and WhatsApp in-chat payments. It also added bank-led distribution through YES BANK and DCB Bank, and a checkout tie-up with Shiprocket. Management expects these to add payment volume.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Q2 FY27 (Global Fintech Fest 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least INR50,000 crores - INR1 lakh crores of incremental TPV in the next 24 months by all the partnerships",
+     "market": null
+    },
+    "numbers_note": "The target is in payment volume (TPV), not revenue. Quarterly TPV is currently about ₹1.77 lakh crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only an incremental volume target, ₹0.5–1 lakh crore over 24 months against about ₹1.77 lakh crore of TPV per quarter. The revenue conversion is not stated.",
+    "earnings_effect": "Management cites higher-margin card payments and value-added fees; not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think we should be able to get to at least INR50,000 crores -INR1 lakh crores of incremental TPV in the next 24 months by all the partnerships, and that's our internal estimate."
+     }
+    ],
+    "watch": "Volume gains have come with falling take rates, so the effect on revenue may be small."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-07",
+    "what": "30-month technology services and regional commercialisation agreement for AI-powered transaction intelligence, business scoring and financial analytics",
+    "customer": "Quantum Minds L.L.C (Middle East)",
+    "value_cr": 90,
+    "new_segment": true,
+    "doc": "F044",
+    "quote": "Middle East, involving an initial engagement valued at Rs. 90 crore over 30 months."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-29",
+    "kind": "acquisition",
+    "with": "Online PSB Loans Limited",
+    "what": "Purchase of a 7% stake",
+    "opens": "Distribution of digital credit from public-sector banks to the company's merchants",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Considered and approved the acquisition of 7.00% stake from the existing Shareholders of Online PSB Loans Limited."
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "acquisition",
+    "with": "Ratnaafin Capital Private Limited",
+    "what": "Investment of up to 2.5% of the NBFC, with the limit raised to ₹70 crore",
+    "opens": "Embedded SME lending without taking lending risk onto the company's balance sheet",
+    "value_cr": 70,
+    "doc": "F035",
+    "quote": "approved the increase in the investment limit from an amount not exceeding Rs. 66.00 Crores to not exceeding Rs. 70.00 Crores for acquiring not exceeding 2.50% stake of Post issue capital in Ratnaafin Capital Private Limited."
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "partnership",
+    "with": "Quantum Minds L.L.C",
+    "what": "AI services and regional commercialisation agreement",
+    "opens": "External commercial revenue from AI transaction intelligence",
+    "value_cr": 90,
+    "doc": "F044",
+    "quote": "Middle East, involving an initial engagement valued at Rs. 90 crore over 30 months."
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Authorisation to issue and operate prepaid payment instruments (GoWallet)",
+    "opens": "Wallets and stored-value products",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "has authorized our Company i.e. AvenuesAI Limited (GoWallet) to set up a payment system for Issuance and Operation of Prepaid Payment Instruments under the Payment and Settlement Systems Act, 2007."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Final authorisation as a physical payment aggregator",
+    "opens": "Offline and point-of-sale merchant acquiring",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "has granted final authorization to our Company to operate as a Payment Aggregator in Physical also (in addition to the existing Online Payment Aggregator License)"
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "licence",
+    "with": "Central Bank of the UAE",
+    "what": "In-principle approval for a Retail Payment Services Category III licence for Avenues World FZ LLC",
+    "opens": "Broader customer reach and products in the UAE",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We received in-principle approval from Central Bank of UAE for Retail Payment Services, which is a Cat III license for Avenues."
+   },
+   {
+    "date": "2025-12-29",
+    "kind": "licence",
+    "with": "NPCI",
+    "what": "Third-party app provider (TPAP) licence for RediffPay",
+    "opens": "Consumer UPI payments",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "approval from the National Payments Corporation of India (NPCI) for its Third-Party Application Provider"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Shiprocket",
+    "what": "CCAvenue powers Shiprocket's faster checkout",
+    "opens": "Deeper reach into e-commerce enablement merchants",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "This ties CCAvenue more closely to the fast-growing eCommerce enablement segment."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "YES BANK and DCB Bank",
+    "what": "Gateway for the YES Smart Pay receivables platform; AI Forms for DCB Bank's education customers",
+    "opens": "Bank-led distribution of the CCAvenue platform",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Both deals widen bank-led distribution of CCAvenue"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Apple (Apple Pay)",
+    "what": "Apple Pay enabled across the CCAvenue merchant network",
+    "opens": "Card-based checkout for hospitality and cross-border payments",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "On September 30, Apple Pay was extended to the wider merchant network for in-store, in-app and online payments."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Merchant fees (MDR) on UPI are expected, with part of the company's currently free UPI volume becoming chargeable. Timing is not yet set.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Today, almost 38%-40% now of our transactions that we are processing for free for UPI. Almost 30% of those UPI will become chargeable under the MDR regime."
+   },
+   {
+    "condition": "Competitive pricing is compressing take rates; net take rate fell to 5.06 basis points and net revenue fell 1% year on year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Payments as a business is a fairly competitive business."
+   },
+   {
+    "condition": "Faster merchant settlement is becoming a competitive requirement, and it drove negative operating cash flow of ₹192 crore in H1 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Faster settlements can also create timing-related working capital requirements for our business."
+   },
+   {
+    "condition": "Enterprise adoption of AI has been slower than management expected.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So enterprise adoption of AI has been slow."
+   },
+   {
+    "condition": "Geopolitical instability in the Middle East is slowing growth there.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I think, of course, there is geopolitical instability, and that geopolitical instability will cause those disruptions."
+   }
+  ],
+  "summary": "The core CCAvenue payments business is growing volume fast but not revenue: TPV rose 51% year on year while net revenue fell 1%, because take rates were cut to win scale. The biggest new piece is Rediff. It is consolidated, has more than ₹200 crore of annualised revenue (about 2% of sales) and about ₹100 crore of annual profit per management, and its IPO filing is pending. RediffPay has only just received onboarding permission and is excluded from guidance. The AI push (TISco, on-premise AI, agentic payments) has one concrete commercial result: a ₹90 crore, 30-month Middle East contract, worth about ₹36 crore a year or under 1% of sales. The lending stakes in OPL and Ratnaafin, and the new wallet and offline-acquiring licences, have no revenue yet. Management keeps FY27 EPS guidance flat at ₹8.75–9.50 because it is reinvesting in these bets. Upside could come from UPI MDR and higher-margin international business. The key unknowns are whether the AI and consumer bets earn returns (management says TISco's odds are against it) and whether take-rate compression and settlement-driven cash outflow persist.",
+  "nothing_new_because": null
+ }
+}

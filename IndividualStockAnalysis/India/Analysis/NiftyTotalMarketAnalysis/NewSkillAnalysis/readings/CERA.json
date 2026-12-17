@@ -1,0 +1,503 @@
+{
+ "symbol": "CERA",
+ "stamp": "f444ccae86cd883cde2b67f650b72be4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:01",
+ "usage": {
+  "input": 112061,
+  "output": 10971,
+  "seconds": 88
+ },
+ "cost_usd": 0.667664,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2212.0,
+   "sales_prev_ttm_cr": 1907.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 603.0,
+   "sales_growth_latest_quarter": 0.2748414376321353,
+   "opm_pct": 12.0,
+   "industry": "Sanitary Ware",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 706
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856790",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739104",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622973",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526699",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447798",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844580",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-18",
+    "title": "Investor presentation",
+    "doc_id": "106628033",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Cera Sanitaryware Limited has submitted to the Exchange regarding outcome of the Board Meeting dated 11th November, 2025",
+    "doc_id": "106436667",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Board Meeting Outcome - Investor Communication'.",
+    "doc_id": "106436813",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Cera Sanitaryware Limited has submitted to the Exchange, regarding Outcome of the Board Meeting for the approval of the Unaudited Financial Results for the quarter and nine months ended on 31st December, 2025",
+    "doc_id": "106519234",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Board Meeting Outcome - Investor Communication'.",
+    "doc_id": "106519269",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Intimation of Exercise of Stock Options under the Cera Sanitaryware - Employee Stock Option Scheme 2024'.",
+    "doc_id": "106538414",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106550122",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106571381",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106576128",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Cera Sanitaryware Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614339",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Board Meeting Outcome - Investor Communication'.",
+    "doc_id": "106614378",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Intimation of Vesting of Stock Options under the Cera Sanitaryware -Employee Stock Option Scheme 2024'.",
+    "doc_id": "106656414",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Intimation of Exercise of Stock Options under the Cera Sanitaryware - Employee Stock Option Scheme 2024'.",
+    "doc_id": "106665944",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106679446",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Resignation — Resignation of Mr. Ramesh Baliga as Chief Business Officer-Polymers and Emerging Business India w.e.f. September 30, 2026.",
+    "doc_id": "106704847",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Cera Sanitaryware Limited has submitted to the Exchange regarding Outcome of Board Meeting containing the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730621",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Board Meeting Outcome - Investor Communication'.",
+    "doc_id": "106730696",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Cera Sanitaryware Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843755",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106843783",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — ' Board Meeting Outcome - Investor Communication'.",
+    "doc_id": "106843808",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation regarding Grant of Stock Options under Cera Sanitaryware - Employee Stock Options Scheme 2024'.",
+    "doc_id": "106844099",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cera Sanitaryware makes and sells bathroom products in India: sanitaryware such as toilets and basins, faucets, tiles and wellness products. It sells through dealers and retailers and directly into real-estate projects. In Q2 FY27, sanitaryware was 45% of revenue, faucetware 43%, tiles 10% and wellness 2%. Retail was 61% of revenue and projects 39%. The company reported FY26 revenue of ₹2,050 crore and expects about ₹2,450 crore for FY27. About 59% of sanitaryware and 45% of faucetware is bought from outside manufacturers, mostly in the Morbi cluster. Since exiting two small LLPs in September 2025 it has no subsidiaries and reports standalone figures only.",
+  "new": [
+   {
+    "name": "Senator luxury brand (with CERA Luxe)",
+    "kind": "product",
+    "what": "Senator is a new premium/luxury bathroom brand aimed one level above Cera's existing premium range, at a segment served mainly by multinational brands. It sells through its own flagship stores, a new dealer set, and a planned projects range. The company had 40 flagship stores by FY26 and targets 60. It is the company's attempt to enter the fast-growing metro luxury segment where it had little presence.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Team building and store rollout began in FY26; sales started from Q3 FY26.",
+    "numbers": {
+     "revenue_cr": 10.5,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27: Senator 'roughly INR 40-45 crore' (May 2026). In November 2026 management said 'INR 50 crore, INR 60 crore, INR 70 crore', but in the same call put Senator and Polipluz together at about INR 70 crore.",
+     "market": null
+    },
+    "numbers_note": "The targets have been cut and are inconsistent. In November 2025 management expected ₹150 crore from Senator and Polipluz together by FY27. In February 2026 this was ₹100–120 crore, in May 2026 ₹70–80 crore, and in November 2026 about ₹70 crore. The flagship-store targets also differ between calls (35→50 in T2, 40→60 in T3).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹40–70 crore expected in FY27 is about 1.6%–2.9% of the ₹2,450 crore FY27 revenue management expects. Growing into the 2–5% band within three years would need continued scale-up.",
+    "earnings_effect": "Senator is loss-making in its investment phase: an FY26 loss of about ₹7 crore, with ₹10–12 crore of publicity planned for FY27. Management targets 20–22% margins at maturity, and says profit after all publicity costs comes 'next year'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Under Senator, we have successfully expanded our retail footprint with 40 flagship stores operational during the year and are targeting to scale this up to 60 stores by next financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "This year the total losses were in the region of INR 7 crore for Senator and for Polipluz it was in the region of INR 1.5 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Like for Senator, we are talking about, let us say, it should be ending the year with something like INR 50 crore, INR 60 crore, INR 70 crore in revenue."
+     }
+    ],
+    "watch": "Revenue targets have been cut repeatedly, and the executive running Senator and Polipluz resigned with effect from September 2026, so the scale-up remains unproven."
+   },
+   {
+    "name": "Polipluz value brand",
+    "kind": "product",
+    "what": "Polipluz is a low-priced sanitaryware brand for rural, semi-urban and Tier 3–4 markets. These markets are dominated by unorganised players. The brand reached 102 distributors and 1,120 dealers in FY26 and targets 200 distributors and 2,000 dealers by end-FY27. It extends Cera downward into a segment it did not address before.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY26.",
+    "numbers": {
+     "revenue_cr": 8.5,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27: 'in the range of INR 30 to INR 35 crore'; network of 200 distributors and 2,000 dealers by end-FY27",
+     "market": "A segment 'currently dominated by unorganized players offering substandard products' (P2)"
+    },
+    "numbers_note": "The latest call (T1) gives only a combined figure: about ₹70 crore for Senator and Polipluz together in FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The FY27 target of ₹30–35 crore is about 1.2–1.4% of the ₹2,450 crore FY27 revenue management expects.",
+    "earnings_effect": "Polipluz lost about ₹1.5 crore in FY26 while in its investment phase. Management earlier said it expects about 25% margins at maturity.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Under Polipluz, we have onboarded 102 distributors and 1,120 dealers during FY26, with a target to expand the network to 200 distributors and 2,000 dealers by the end of FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "And for FY27, we are projecting that Senator should be able to generate roughly INR 40-45 crore and the Polipluz would be in the range of INR 30 to INR 35 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "Let us say, Senator and POLIPLUZ taken together would be accounting for something like, you can say, INR 70 crore for both of them taken together."
+     }
+    ],
+    "watch": "Revenue so far is tiny, and it is unproven whether a branded player can win share at low price points against unorganised rivals."
+   },
+   {
+    "name": "Faucetware capacity raised to 5 lakh pieces a month",
+    "kind": "capacity",
+    "what": "Cera raised its in-house faucet capacity from 4 lakh to 5 lakh pieces a month from September 2026 by adding balancing equipment in its existing plant. This came earlier than the Q4 FY27 date first given. The plant has space to go to 6–7 lakh pieces in phases if demand holds. Faucetware revenue grew 38% in Q2 FY27, and the plant ran at 107% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 38,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5,
+     "target": "Review faucetware demand in Q4 FY27; possible further rise from 5 lakh 'to around 6 lakh or 7 lakh in a phased manner'",
+     "market": null
+    },
+    "numbers_note": "The 38% growth figure is for total faucetware revenue in Q2 FY27, not for the added capacity. The capex is the approximate figure given in T3.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for the added capacity. Faucetware is already 43% of sales and about 45% of it is outsourced, so the new capacity mostly shifts supply in-house.",
+    "earnings_effect": "Management says moving production from outsourcing to in-house has no margin impact per se, because the in-house and outsourced product mixes differ.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In faucetware, we have been able to increase monthly production from 4 lakh units to 5 lakh units by adding certain balancing equipments of plant and machinery within the same facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "If there is a possibility that the demand increases further, then we have the space and availability within our current manufacturing facility to raise it further from 5 lakh to around 6 lakh or 7 lakh in a phased manner."
+     },
+     {
+      "doc": "T3",
+      "quote": "we are undertaking capacity expansion to increase the production capacity to 5 lakh pieces per month with minimal capex outlay of approximately INR 5 crore."
+     }
+    ],
+    "watch": "Faucet margins depend on passing on brass costs, which rose 58% year-on-year, so added volume does not guarantee added profit."
+   },
+   {
+    "name": "Possible greenfield sanitaryware plant",
+    "kind": "capacity",
+    "what": "Cera bought land for a new sanitaryware plant and has deferred construction for some time. Sanitaryware utilisation has now recovered to 82%, and management will decide on construction by the end of Q4 FY27. Once construction starts the plant would take about 18 months to build.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land bought earlier; decision due by end of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Decision on construction 'by the end of Q4'",
+     "market": null
+    },
+    "numbers_note": "The plant was first estimated at ₹130 crore including ₹27 crore of land already bought. The first phase is now estimated at about ₹150 crore on top of the land. No capacity figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no capacity or revenue for the plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we will review the situation by the end of this year in terms of taking a further decision with respect to the greenfield project, for which the land has already been procured."
+     },
+     {
+      "doc": "T3",
+      "quote": "the greenfield project was initially estimated at around INR 130 crore, of which land portion has already been purchased, that is at INR 27 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "Once the decision with respect to the construction of this greenfield project is taken, the project will take around 18 months from the date of its start."
+     }
+    ],
+    "watch": "Construction is not yet approved and has already been deferred once."
+   },
+   {
+    "name": "Growth in new focus states (UP, Bihar, Jharkhand, Odisha and others)",
+    "kind": "geography",
+    "what": "Cera historically sold most in the South, led by Kerala. Over the past few years it has pushed distribution into focus markets. Uttar Pradesh is now its leading zone, and Bihar, Jharkhand, Odisha, Chhattisgarh and Madhya Pradesh are showing traction. Management credits this push with offsetting weaker traditional regions and winning market share.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "A growth strategy 'initiated some time ago'; results visible from FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no regional revenue figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No regional sales figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Uttar Pradesh has emerged as an important market for us, and the focus markets such as Bihar, Jharkhand, Odisha, Chhattisgarh, and MP have also shown traction."
+     },
+     {
+      "doc": "T4",
+      "quote": "Now the trend has been reversed. You will find that the UP is the leading in the entire zones."
+     }
+    ],
+    "watch": "The size and profitability of these markets are not disclosed, so their contribution cannot be checked."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-09",
+    "kind": "partnership",
+    "with": "McDonald's, Tea Post, Connplex, JSW One Homes, Shalby Hospitals, Federal Bank and others",
+    "what": "Franchise and institutional tie-ups with consumer-facing brands.",
+    "opens": "Brand visibility and institutional supply through these brands' outlets.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "These include association with well-recognized names such as McDonald's, Tea Post, Connplex, JSW One Homes, Shalby Hospitals, Federal Bank, and other prominent brands across sectors."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Brass, the main faucet input at 60–65% of cost, rose 58% year-on-year to ₹932/kg in Q2 FY27, squeezing faucet margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Similarly, the average cost of brass during Q2 FY27 stood at INR 932 per kg compared with INR 589 per kg in Q2 FY26 and INR 837 per kg in Q1 FY27, representing an increase of 58% on Y-o-Y basis and 11% on quarter-on-quarter basis."
+   },
+   {
+    "condition": "The West Asia conflict caused gas shortages and price spikes that disrupted unorganised Morbi manufacturers. Cera's subsidised GAIL gas cushioned it and helped it keep supply and gain share.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "From a supply side perspective, as most of you are aware, the industry has been witnessing disruptions in parts of the unorganized sector, particularly in Morbi, due to gas availability challenges arising from the ongoing geopolitical situation."
+   },
+   {
+    "condition": "Industry-wide price increases: Cera has raised faucet prices 24% and sanitaryware prices 12%, in line with peers.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "most of them have taken price increases in the line of, you can say, 16% to 18% in the case of faucets and 10% to 12% in the case of sanitaryware for most players."
+   },
+   {
+    "condition": "Higher prices are pushing consumers toward branded players, alongside a recovery in retail demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There has been some benefit because of the fact that the prices have gone up, and the consumers tend to move more towards the branded players as opposed to unbranded ones."
+   },
+   {
+    "condition": "Outsourcing partners passed on gas cost rises, lifting Cera's procurement cost by 12%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So a total of 9% + 3%, you can say 12% has gone up as a procurement cost from our outsourcing partners."
+   }
+  ],
+  "summary": "The core story at Cera is a volume-led recovery in its existing sanitaryware and faucet business: revenue grew 27.4% in Q2 FY27, helped by retail demand returning, share gains in new focus states such as UP, and supply problems at gas-hit Morbi rivals. The genuinely new elements are two brands launched in FY26, Senator in luxury and Polipluz in the value segment, but they are small. Together they had about ₹19 crore of revenue in FY26 and are guided to about ₹70 crore in FY27, under 3% of the roughly ₹2,450 crore FY27 revenue management expects. Their targets have been cut from ₹150 crore in November 2025 to ₹70 crore now. Both brands lost about ₹8.5 crore in FY26 and are still in an investment phase, though management claims 20–25% margins at maturity. Capacity steps are incremental: faucet capacity rose 25% to 5 lakh pieces a month in September 2026 for about ₹5 crore, and a possible greenfield sanitaryware plant (about ₹150 crore, land already bought) awaits a decision by end-FY27. Earnings are currently driven more by input costs than by anything new: brass is up 58% year-on-year and the EBITDA margin was 12.2% against 14.2% a year earlier. Management guides a 13–14% FY27 margin as price increases flow through. Nothing new is yet large enough to change the company's sales base; the main unproven question is whether the premium and value brands can scale while their targets keep slipping.",
+  "nothing_new_because": null
+ }
+}

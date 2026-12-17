@@ -1,0 +1,477 @@
+{
+ "symbol": "SANATHAN",
+ "stamp": "7acc0317bfd9860440953c7142ea825c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:35",
+ "usage": {
+  "input": 200029,
+  "output": 10840,
+  "seconds": 159
+ },
+ "cost_usd": 1.175636,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5387.0,
+   "sales_prev_ttm_cr": 3038.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1804.0,
+   "sales_growth_latest_quarter": 1.2053789731051343,
+   "opm_pct": 9.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 888
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853373",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728734",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633268",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530577",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441799",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845289",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723942",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sanathan Textiles Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523930",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management which pertains to reappointment of Mrs. Rupal Vora.",
+    "doc_id": "106523942",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Please find attached the press release pertaining to the financial statements for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106524358",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Sanathan Textiles Limited has informed the Exchange that Sanathan Polycot Private Limited a wholly owned subsidiary of the Company, has entered into a Share Subscription and Shareholders Agreement ( SSSHA ) and a Power Supply and Consumption Agreement ( PSCA ) to acquire 26% stake in Serentica Renewables India 33 Private Limited, a subsidiary of Serentica Renewables India Private Limited, in tranc",
+    "doc_id": "106566239",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — the press release pertaining to Phase I ramp up completion of Punjab Facility",
+    "doc_id": "106577665",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Intimation of calendar of events for the postal ballot process'.",
+    "doc_id": "106603833",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Sanathan Textiles Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625472",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release on Audited Financial Results for the Quarter and Financial Year ended March 31, 2026 \".",
+    "doc_id": "106625537",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Media/ Analyst Briefing Note'.",
+    "doc_id": "106650720",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Sanathan Textiles on track to double Technical Textiles Capacity at Silvassa\".",
+    "doc_id": "106707443",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Sanathan Textiles Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722436",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — re-appointment of M/s Walker Chandiok & Co., LLP as the Statutory Auditor of the Company for a second consecutive term of 5 years and re-appointment of M/s. Mahajan & Aibara Chartered Accountants LLP, as an Internal Auditor of the Company for the Financial year 2026-27 and re-appointment of M/s. Saroj K Babu & Co., Cost Accountants, Firm Reg. No.: 100591 as a Cost Auditor of the Company for the Fi",
+    "doc_id": "106722437",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of M/s Walker Chandiok and Co LLP as Statutory Auditors of the Company for a consecutive second term of 5 years",
+    "doc_id": "106722520",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release - Un-audited Standalone and Consolidated Financial Results of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106722575",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"Sanathan Textiles announces Commercial Production from Expanded Technical Textiles Capacity at Silvassa\".",
+    "doc_id": "106751589",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106818479",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Intimation Of Calendar Of Events For Postal Ballot Process'.",
+    "doc_id": "106818814",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Sanathan Textiles Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844861",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106844946",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release Un-audited Standalone and Consolidated Financial Results for the Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106845004",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Sanathan Textiles set to commence Phase 2 at its Punjab Facility \".",
+    "doc_id": "106870788",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sanathan Textiles makes yarn in three lines: polyester filament yarn, cotton yarn, and yarns for technical textiles. It sells to fabric, apparel, home-textile and industrial users across India, plus some exports. It has two plants: Silvassa, which makes all three yarns, and a new polyester-only plant in Punjab. Installed capacity is 488,250 MTPA (polyester 456,250, cotton 14,000, technical textiles 18,000). In Q2 FY27, polyester was close to 87% of consolidated revenue, cotton close to 10% and technical textiles close to 3%.",
+  "new": [
+   {
+    "name": "Punjab integrated polyester plant, Phase 1 (700 TPD)",
+    "kind": "capacity",
+    "what": "This is a greenfield, fully integrated polyester filament yarn plant at Wazirabad, Punjab, close to the North Indian textile market. It was commissioned on 27 August 2025 at 350 TPD and reached its full Phase 1 capacity of 700 TPD by March 2026. It ran at close to 90% utilisation in Q2 FY27 and sold about 64,000 tonnes, more than Silvassa's 58,000 tonnes. It more than doubled the company's polyester capacity, explains almost all of the 120% year-on-year jump in consolidated sales, and became profit-positive in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Commissioned 27 August 2025; Phase 1 ramp-up completed by end of March 2026 (press release 1 April 2026).",
+    "numbers": {
+     "revenue_cr": 550,
+     "revenue_period": "Q1 FY27 (quarter to June 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2150,
+     "target": "about INR 2,600 crores at Punjab for FY27; north of INR 4,000 crores once Phase 2 is commissioned; EBITDA of close to INR30,000 per ton next year",
+     "market": "1 Mn MTPA pre-existing polyester yarn market in North India"
+    },
+    "numbers_note": "The ₹2,150 crore is the total project cost stated in November 2025. Q2 FY27 Punjab revenue is not stated separately. Consolidated revenue of ₹1,804 crore minus standalone revenue of ₹992 crore implies roughly ₹812 crore for the subsidiary, but that figure is derived, not reported.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management targets about ₹2,600 crore from Punjab in FY27 and north of ₹4,000 crore after Phase 2, against FY28 company revenue guidance of ₹7,200–7,300 crore. That would make Punjab more than half of sales. Its Q2 volume (64,000 t) was already over half of the 122,000 t sold.",
+    "earnings_effect": "The plant was loss-making in its first quarters because full depreciation and interest hit the P&L. EBITDA per ton was only about ₹2,500–3,000 in Q1 FY27 at 76–77% utilisation. It turned profit-positive in Q2 FY27, and management targets about ₹30,000 per ton of polyester EBITDA next year against roughly ₹11,000–14,000 per ton at Silvassa.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Of the volume sold, approximately 58,000 metric tons of sale came from Silvassa and 64,000 metric tons of sale from the Punjab facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "Further, I am happy to inform that this quarter, our Punjab plant has become PAT positive, due to which the consolidated profit after tax more than doubled, rising 157% quarter-on-quarter to INR61 crores, and 204% year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we are targeting Punjab to give us next year about close to INR30,000 per ton."
+     }
+    ],
+    "watch": "The ₹30,000-per-ton EBITDA target is far above anything the plant has shown so far, and margins depend on polyester spreads that swung sharply with West Asia-driven PTA/MEG prices."
+   },
+   {
+    "name": "Punjab Phase 2 expansion (700 to 900–950 TPD)",
+    "kind": "capacity",
+    "what": "Phase 2 adds about 200–250 TPD of polymerisation and spinning at the Punjab plant (P1 shows 250 TPD / 91,250 MTPA; the CMD speaks of reaching 900 TPD). Utilities, buildings and warehousing were already built in Phase 1, so only spinning lines and texturising machines are needed. A press release on 25 November 2026 said the company is set to commence Phase 2. The first portion is due in December 2026, with full ramp-up by June–July 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned since 2025. The first part was due to commission in December 2026 per the November 2026 call and the 25 November 2026 press release.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "By June, July, we should be able to finish that entire ramping up to 900 tons per day.",
+     "market": null
+    },
+    "numbers_note": "Capex was given as 'about INR150 crores or INR125 crores to INR150 crores' (T4) and 'Rs. 150 crores to Rs. 200 crores' (T5); the upper end of the latest range is used. Capacity is stated as 250 TPD in the presentation but the CMD speaks of 900 TPD total.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Punjab is guided to about ₹2,600 crore with Phase 1 and north of ₹4,000 crore after Phase 2. The difference of roughly ₹1,400 crore is about 19% of FY28 revenue guidance of ₹7,200–7,300 crore.",
+    "earnings_effect": "Not stated directly. Management says most of the infrastructure was built with Phase 1, so incremental capex is small relative to the added capacity, which should spread fixed costs further.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The first portion of the second phase of Punjab will commission by December, sometime in December."
+     },
+     {
+      "doc": "T1",
+      "quote": "By June, July, we should be able to finish that entire ramping up to 900 tons per day."
+     },
+     {
+      "doc": "F021",
+      "quote": "Sanathan Textiles set to commence Phase 2 at its Punjab Facility"
+     }
+    ],
+    "watch": "The timeline has moved over the year: end-FY27 completion in May, full commissioning in Q1 next year in August, and a partial start in December with full ramp by mid-2027 in November. Selling the extra volume into the North depends on demand holding."
+   },
+   {
+    "name": "Doubling of technical-textile yarn capacity at Silvassa (9,000 to 18,000 MTPA)",
+    "kind": "capacity",
+    "what": "The company doubled capacity for high-tenacity and low-shrinkage technical yarns, used in geogrids, ropes, protective gear, automobiles and medical uses, at Silvassa. Commercial production began on 20 August 2026. Management says the new capacity was already running at about 94–95% and its output was placed in domestic and export markets. This is a higher-value niche, but small against total sales.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 20 August 2026.",
+    "numbers": {
+     "revenue_cr": 33,
+     "revenue_period": "Q1 FY27, before the expansion (whole technical-textile line)",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "additional top line of about INR150 crores, INR160 crores a year; about INR80 crores, INR90 crores additional for FY 2027",
+     "market": null
+    },
+    "numbers_note": "The 3% share is of Q2 FY27 consolidated revenue. Capex of about ₹80 crore was funded from internal accruals (T4).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Technical textiles were about 3% of consolidated revenue in Q2 FY27, and the expansion adds about ₹150–160 crore a year. Against FY28–29 revenue guidance of ₹7,200–8,000 crore, the whole line would stay at roughly 3–4% of sales.",
+    "earnings_effect": "Management says technical textiles earn a higher EBITDA per ton than the rest of the business, so the doubling should lift the margin mix.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Sanathan Textiles Limited today announces that it has commenced commercial production from its expanded Technical Textiles yarn manufacturing capacity at its Silvassa facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "Typically, this would give us an additional top line of about INR150 crores, INR160 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Looking ahead, typically the technical textile segment does give us a higher EBITDA per ton, and with the doubling of the capacity, definitely that will have an impact on the numbers."
+     }
+    ],
+    "watch": "The margin premium is asserted but not quantified, and at about ₹150 crore the addition is too small to move group sales much."
+   },
+   {
+    "name": "Greenfield cotton-yarn spinning plant at Dhar, Madhya Pradesh (PM MITRA park)",
+    "kind": "capacity",
+    "what": "This is a new cotton-yarn plant of about 72,500 spindles on 50 acres in the PM MITRA park at Dhar, Madhya Pradesh. Land was bought for about ₹26 crore and power is available at ₹4.50 per unit. The project was moved from a planned Silvassa expansion. Work on the ground is to start in early January 2027, with production by end of calendar 2027 and full stabilisation by end of FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in November 2025; land paid for; construction to start early January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "about INR350 crores to INR375 crores of incremental revenue (August 2026); earlier stated as INR 400 to INR 450 crores (May 2026) and Rs. 450 crores to Rs. 500 crores (November 2025)",
+     "market": null
+    },
+    "numbers_note": "Capex was stated as Rs. 420–445 crore in November 2025 and about ₹400 crore from 2026. The revenue estimate has come down across calls; the latest figure stated (T2) is used.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹350–375 crore of incremental revenue (asset turn of 0.8–0.85 on ₹400 crore capex) against FY29 revenue guidance of ₹7,700–8,000 crore is roughly 4.5–5% of sales.",
+    "earnings_effect": "Management says cotton earns a higher EBITDA margin than man-made fibre but has about half the asset turn, so returns are similar. It cites a payback of about six to six-and-a-half years, plus subsidised land and power.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Yes, so we are trying to put in about INR400 crores of capex there at MP to install that 72,500 spindles of cotton yarn."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, about INR350 crores to INR375 crores of incremental revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "We aim to start getting set foot on ground by early January, and we aim to get into production by end of the calendar year and stabilize fully by the end of the financial year."
+     }
+    ],
+    "watch": "The start date has slipped from commissioning in Q1 FY28 to production by end of calendar 2027, the revenue estimate has been cut twice, and raw-cotton prices have been volatile."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-24",
+    "kind": "acquisition",
+    "with": "Serentica Renewables India 33 Private Limited (subsidiary of Serentica Renewables India Private Limited)",
+    "what": "The Punjab subsidiary, Sanathan Polycot, agreed to buy a 26% stake in tranches and signed a power supply agreement for 32 MW of captive hybrid wind-solar power, to be delivered in phases.",
+    "opens": "Cheaper captive renewable power for the plants. Management cites a payback of about three years, a negligible benefit in FY27 and the full benefit next year.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "for sourcing renewable power as a captive consumer for a contracted capacity of 32 MW."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "About 5 million tonnes of new domestic PTA capacity (GAIL, IOCL, Reliance) is due over roughly two years. This should cut reliance on imported raw material and, management says, raise yarn margins.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I will not comment on is it a fair estimate or not, but yes, there will be an increase on the margins due to the lower raw material supply to us."
+   },
+   {
+    "condition": "No major new polyester yarn capacity has been announced in India since this company's Punjab project, and new plants take about two and a half years to build.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I do not see for the next two and a half years anything too substantial to be added to the yarn."
+   },
+   {
+    "condition": "The India-EU trade agreement removes the disadvantage against Bangladesh in the EU. Management expects Silvassa exports to rise to double digits from a 4–17% range.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There, with the FTA coming in, yes, we will now be at an advantage in terms of yarn exports also, and more so with the fabric and garment exports."
+   },
+   {
+    "condition": "The West Asia conflict drove sharp swings in PTA, MEG, cotton and gas prices. Buyers deferred purchases in April–May 2026; prices stabilised and were passed on in Q2 FY27, and crude was rising again in October.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Geopolitical tensions in West Asia disrupted the PTA and MEG feedstock markets, and the polyester yarn prices moved up sharply as a result of this."
+   },
+   {
+    "condition": "The removal of BIS quality-control orders in November 2025 let in cheaper Chinese FDY, which hurt prices at the time. By November 2026 management says landed Chinese yarn is dearer than domestic yarn and imports are minimal.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If you look at it, since the time BIS has been removed, there's very little imports that has come into the country."
+   }
+  ],
+  "summary": "The big new thing at Sanathan is the Punjab polyester plant. Commissioned in August 2025 and at full 700 TPD since March 2026, it already sells more yarn than the old Silvassa site and is why consolidated sales roughly doubled to ₹1,804 crore in Q2 FY27. Phase 2 starts from December 2026 and is to be fully ramped by mid-2027, which management says takes Punjab to north of ₹4,000 crore of revenue, more than half of guided FY28 sales of ₹7,200–7,300 crore. Two smaller additions follow: the technical-textile doubling at Silvassa (about ₹150–160 crore a year, higher margin, producing since August 2026) and a ₹400 crore cotton plant in Madhya Pradesh (about ₹350–375 crore of revenue, production by end of 2027). Each will be under 5% of sales. On earnings, Punjab moved from heavy depreciation and interest drag to profit in Q2 FY27, with PAT up 157% quarter-on-quarter to ₹61 crore. Management has raised FY27 guidance to over ₹6,000 crore of revenue and north of ₹560 crore of EBITDA, up from ₹520–540 crore in August, but has dropped the earlier promise of double-digit EBITDA margins in favour of EBITDA per ton. Still unproven: the targeted ₹30,000-per-ton EBITDA at Punjab, Phase 2 and cotton-plant timelines that have repeatedly slipped, and margins exposed to volatile PTA, MEG and cotton prices. Supply-side tailwinds (new domestic PTA, no new yarn capacity, the EU trade deal) support the case.",
+  "nothing_new_because": null
+ }
+}

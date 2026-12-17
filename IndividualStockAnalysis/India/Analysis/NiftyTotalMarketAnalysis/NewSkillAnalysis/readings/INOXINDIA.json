@@ -1,0 +1,954 @@
+{
+ "symbol": "INOXINDIA",
+ "stamp": "6eeb3b6b2737fe4c7fddedd51184e5af",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:13",
+ "usage": {
+  "input": 135660,
+  "output": 20067,
+  "seconds": 157
+ },
+ "cost_usd": 0.94398,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1717.0,
+   "sales_prev_ttm_cr": 1401.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 456.0,
+   "sales_growth_latest_quarter": 0.2737430167597765,
+   "opm_pct": 19.0,
+   "industry": "Other Industrial Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 377
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852579",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734467",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629625",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540216",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437804",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842699",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722550",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532511",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — INOX India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532529",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Result Press Release for the Quarter ended on 31st December, 2025\".",
+    "doc_id": "106532573",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — transmission of shares amongst the Promoter andPromoter Group",
+    "doc_id": "106539459",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — INOX India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619213",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release - INOX India Ltd announces Q4 and FY26 results\".",
+    "doc_id": "106619280",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — submission of Form C",
+    "doc_id": "106632306",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"INOX India Ltd secures multiple orders worth &#8377;322 Cr.\".",
+    "doc_id": "106633060",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — submission of Form-C",
+    "doc_id": "106640097",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — submission of Form-C by Ms. Lata Madhusudan Rungta",
+    "doc_id": "106641961",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Submission of Form C by Mrs. Manju Jain",
+    "doc_id": "106641979",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — submission of Form C by Manju Jain",
+    "doc_id": "106644207",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Intimation of 49th AGM",
+    "doc_id": "106645519",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — submission of Form-C by Ms. Lata Rungta",
+    "doc_id": "106665291",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — submission of Form-C by Ms. Manju Jain",
+    "doc_id": "106665294",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — submission of Form-C by Ms. Lata Rungta",
+    "doc_id": "106669582",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — submission of Form-C by Ms. Manju Jain",
+    "doc_id": "106669591",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — submission of Form-C by Ms. Manju Jain",
+    "doc_id": "106680861",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — submission of Form-C by Mr. Parag Kulkarni, Director of the Company",
+    "doc_id": "106683413",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"INOX India Ltd secures multiple orders worth Rs. 939 Cr.\".",
+    "doc_id": "106689973",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — INOX India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722511",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Result Press Release for the Quarter ended on 30th June, 2026\".",
+    "doc_id": "106722540",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — receipt of Listing and Trading approval for 1,58,959 equity shares",
+    "doc_id": "106782227",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — INOX India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842619",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Result Press Release for the Quarter and Half Year ended on 30th September, 2026.\".",
+    "doc_id": "106842655",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — receipt of Listing and Trading approval for 43,852 equity shares",
+    "doc_id": "106872566",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"INOXCVA Signs &#8377;500 Crore Investment MoU with Gujarat Government to Strengthen Space-Sector and Advanced Cryogenic Manufacturing Capabilities\".",
+    "doc_id": "106877766",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "INOX India (INOXCVA) designs and makes cryogenic equipment: tanks, trailers, vaporizers, cylinders, LNG terminals and fuel tanks, and specialised systems for science and space. It sells to industrial gas companies, LNG users, research institutions, space companies and breweries in more than 100 countries, and about 60% of sales are exports. In H1 FY27 Industrial Gas made up 57% of revenue, LNG 18%, Cryo-Scientific 18% and Others (including kegs) 7%. FY26 revenue was ₹1,632 crore and trailing four-quarter sales are ₹1,717 crore.",
+  "new": [
+   {
+    "name": "Launch-infrastructure equipment for a US private space company (large tanks and LOX/methane subcoolers)",
+    "kind": "customer_class",
+    "what": "Across Q4 FY26, Q1 FY27 and Q2 FY27 a US private space company ordered large 1,000–1,500 m³ cryogenic tanks. In Q2 it added 16 kettle-type subcoolers for liquid oxygen and liquid methane, which the company calls the largest single order in its history. The subcoolers are a new product type for INOX: cryogenic heat exchangers rather than storage tanks. The space backlog is about ₹1,100 crore, roughly half the order book, and management says it is due for delivery by March 2028. The first two tanks have been dispatched.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First tank order in Q2 FY26 (2 x 1,500 m³ tanks); the subcooler order came in Q2 FY27 (July–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1100,
+     "order_value_cr": 1000,
+     "capex_cr": null,
+     "target": "we will be delivering those equipment by next financial year March, that is 2028 March",
+     "market": "There are 3, 4 more projects which are in the pipeline"
+    },
+    "numbers_note": "Management gives the order as 'more than a INR1,000 crores' and the space backlog as about ₹1,100 crore. The subcoolers are said to be 60–70% of the space backlog. The share executed in FY27 is given inconsistently on the same call: 10–15% in one answer, 15–20% in another.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹1,000 crore is to be executed mostly in FY28: 80–90% after 10–20% in FY27. That is a sum equal to well over half of trailing sales of ₹1,717 crore. About three years out it stays large only if some of the '3, 4 more projects' turn into orders, so 10–25% is the middle case.",
+    "earnings_effect": "Management says these complex products carry better margins than standard tanks, and freight is in the customer's scope (ex-works). In management's words: 'Margins will improve because of this order.'",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our order book already reflects the growing importance of the space sector with approximately INR1,100 crores of orders from space sector customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of this total order which we have received from this U.S. aerospace customer, around 10% to 15% will be completed this year by the end of March, that is FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. There should be. Margins will improve because of this order."
+     }
+    ],
+    "watch": "This is a first-of-its-kind product built from imported forgings for a single customer, so delays, cost overruns or no repeat orders would leave a large revenue gap after FY28."
+   },
+   {
+    "name": "Indian space programme: ISRO third launch pad, private launch startups and onboard flight hardware (AS9100D)",
+    "kind": "business_line",
+    "what": "INOX received AS9100D aerospace certification in Q1 FY27. This lets it bid for onboard flight components such as propellant tanks; until now it supplied only ground equipment. It has bid for ISRO's semi-cryogenic engine test facility and is preparing for the third launch pad tender. ISRO has visited its site for the LVM3 manufacturing bid. It also supplies small orders to four of the top five Indian private launch startups.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "AS9100D certification received in Q1 FY27; ISRO launch-pad tender expected since 2025 but still not released",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "ISRO third launch pad around ₹3,850 crore (publicly presented, may rise 10–15%); private startups project around ₹2,000–3,000 crore over 3–5 years"
+    },
+    "numbers_note": "The ₹3,850 crore is the whole launch-pad project, not INOX's share. The ₹2,000–3,000 crore is what the private startups project for the sector, not an order pipeline for INOX.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, share or value is stated for INOX. The documents size only the whole projects, and the tender timing has slipped repeatedly: 'by December end' in T5, 'before March' in T4, 'by month-end' in T2, 'in another few months' in T1.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With this certification, we are now eligible to supply onboard system as well, opening up significantly large opportunity within the global aerospace value chain."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, the ISRO size what is publicly presented is around INR3,850 crores for the entire current launch pad."
+     },
+     {
+      "doc": "T1",
+      "quote": "maybe to the tune of around INR2,000 crores to INR3,000 crores put together with private sectors."
+     }
+    ],
+    "watch": "The ISRO tenders have been delayed for over a year and the company is not yet formally declared qualified, so this may yield nothing for some time."
+   },
+   {
+    "name": "Semiconductor fab infrastructure (gas storage, transport equipment and ultra-clean process piping)",
+    "kind": "customer_class",
+    "what": "INOX supplies cryogenic tanks, vaporizers and piping to semiconductor projects in Assam and Dholera, and it won an initial piping scope at Tata Electronics' Dholera fab. It has bid for two larger packages for ultra-high-purity and bulk gases. It also opened the SemiOrbit orbital-welding training centre, because skilled welders are a bottleneck.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Entered 'in just last 2, 3 quarters' (said in August 2026); first piping order in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 30,
+     "capex_cr": null,
+     "target": null,
+     "market": "around INR1.6 lakh crores projects in semiconductor are already approved by the government"
+    },
+    "numbers_note": "The ₹30 crore is the Dholera tank and transport-equipment order (T2). Earlier orders were about ₹8 crore (Assam) and ₹10–12 crore (Dholera). The ₹1.6 lakh crore is total fab investment, not INOX's addressable market. The piping order value was called 'very small to mention'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Orders so far total about ₹50 crore, under 3% of ₹1,717 crore sales. Management says the opportunity is 'very difficult to quantify', and the larger bids are not yet won.",
+    "earnings_effect": "not stated for this business specifically; management says few manufacturers can meet the quality standard, so it expects 'a better chance to get good margins' (T5)",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we secured a key order and commenced execution for the initial piping scope at a leading semiconductor manufacturing facility in Dholera."
+     },
+     {
+      "doc": "T1",
+      "quote": "While these larger opportunities have not yet translated into confirmed orders, we believe semiconductor manufacturing represents a promising area"
+     },
+     {
+      "doc": "T2",
+      "quote": "But we have recently received from Dholera project around INR30 crores odd plus for the tank, for the storage and this thing, and transport equipment."
+     }
+    ],
+    "watch": "Piping is new work for INOX and depends on scarce skilled welders, and the two large bids are still pending."
+   },
+   {
+    "name": "Stainless-steel beverage kegs for global breweries",
+    "kind": "business_line",
+    "what": "INOX began making kegs in 2023 at its Savli plant, which has capacity of 300,000 kegs a year. It is approved by Heineken, AB InBev and Molson Coors, and by 4 of 5 targeted global brewers. In Q2 FY27 it signed a 3-year global supply agreement with a leading brewer (Heineken, per the presentation), and keg sales grew about 446% year on year. The plant ran at only 25–30% utilisation, which weighed on costs.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "2023 (ventured into stainless-steel keg manufacturing); Savli plant since 2024",
+    "numbers": {
+     "revenue_cr": 26.13,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 1.6,
+     "growth_pct": 446,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "from 30% utilization to 50% to 60% utilization by end of the year",
+     "market": "120 million kegs installed globally, 4–5% replacement demand, about 4–5 million kegs a year"
+    },
+    "numbers_note": "The share of 1.6% is ₹26.13 crore against FY26 revenue of ₹1,632 crore. The growth of 446% is Q2 FY27 keg sales year on year; FY26 keg revenue was slightly below FY25's ₹27.15 crore. The brewer's 4 lakh-keg requirement is shared among several vendors.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 61,000 kegs earned ₹26 crore in FY26. Full use of the 300,000-keg capacity would imply roughly five times that, near ₹130 crore, or about 7% of current sales. Management only targets 50–60% utilisation, which points to the 2–5% range.",
+    "earnings_effect": "Low utilisation and added Savli staff have raised costs. Management says non-standard kegs 'offer superior margin potential compared to standard commodity keg'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q2 FY27, beverage keg sales grew approximately 446% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The stated requirement for 2027 exceeds around 4 lakh kegs across 22 countries."
+     },
+     {
+      "doc": "T3",
+      "quote": "For the Kegs business, FY '25 was around INR27.15 crores, whereas FY '26 was around INR26.13 crores."
+     }
+    ],
+    "watch": "Management itself calls kegs 'a little dicey', and allocations are shared among vendors, so utilisation could stay low."
+   },
+   {
+    "name": "Mini-LNG terminals for island nations (Bahamas and follow-ons)",
+    "kind": "geography",
+    "what": "INOX supplies small-scale LNG import terminals that replace imported diesel for island power. The roughly ₹240 crore Bahamas project delivered about ₹160 crore of revenue in FY26, and all 10 large tanks were dispatched within a year. Follow-on orders came for Eleuthera and Great Abaco, and bids are out for Andaman and Nicobar and for Indonesia.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Earlier terminals in Scotland (2019) and the Caribbean (2021); Bahamas was the largest LNG order",
+    "numbers": {
+     "revenue_cr": 160,
+     "revenue_period": "FY26 (Bahamas only)",
+     "share_of_sales_pct": 9.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 240,
+     "capex_cr": null,
+     "target": null,
+     "market": "small-scale LNG market valued at $10 billion in 2023, projected $16 billion by 2028"
+    },
+    "numbers_note": "The 9.8% share is ₹160 crore against FY26 revenue of ₹1,632 crore. Each new project was earlier sized at 'around INR200 crores or so' (T5).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "One ₹240 crore project produced about ₹160 crore in a year, close to 10% of sales. Keeping that share needs one new ₹200 crore-class project roughly every year, and the Andaman and Indonesia bids are still pending.",
+    "earnings_effect": "Management says LNG and Cryo-Scientific carry better margins than standard Industrial Gas products (T5)",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So the total order value was around INR240 crores. We have supplied around INR160 crores in this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, we are very positive about the Andaman Nicobar tender."
+     }
+    ],
+    "watch": "Revenue is lumpy: LNG fell from 28% of FY26 sales to 15% in Q2 FY27 as Bahamas wound down, and no new large terminal has been won yet."
+   },
+   {
+    "name": "Marine LNG fuel tanks for ships",
+    "kind": "product",
+    "what": "Cochin Shipyard ordered six 800 m³ LNG fuel tanks for LNG-powered ships, which marked INOX's entry into marine LNG. It also won a European order for two 150 m³ marine fuel tanks.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 85,
+     "capex_cr": null,
+     "target": "more and more orders will be coming in due course of time",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹85 crore spread over 2–3 years is about ₹30–40 crore a year, roughly 2% of ₹1,717 crore sales. No larger pipeline is quantified.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This is a landmark order for INOX India and marks our entry into the marine LNG ecosystem, a market currently undergoing a major structural transition towards the cleaner fuels."
+     },
+     {
+      "doc": "T3",
+      "quote": "The order value is around INR85 crores, and we have to complete between 2 to 3 years."
+     }
+    ],
+    "watch": "Deliveries are paced by ship construction, and repeat orders are not yet visible."
+   },
+   {
+    "name": "LNG systems for Indian Railways dual-fuel trains",
+    "kind": "customer_class",
+    "what": "INOX supplied 2,200-litre LNG storage and regasification systems for diesel-LNG dual-power railway units. After RDSO approval and the launch of an LNG train, it received 4 more orders, of which 2 have been dispatched.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First supply about a year before February 2026; follow-on orders in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or fleet target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Following the recent launch of an LNG train by Indian Railways, we have received 4 related orders, of which 2 have been dispatched."
+     }
+    ],
+    "watch": "Scale depends on whether the Railways converts more engines beyond trials."
+   },
+   {
+    "name": "Kandla ultra-large tank plant and the ₹500 crore Gujarat expansion MoU",
+    "kind": "capacity",
+    "what": "INOX is building a port-side plant at Kandla on 7 acres of leased land. It will make tanks 8–9 m in diameter, up to 60 m long and up to 500 tonnes, which the existing plants cannot make. Operations were expected around end-2026 to early 2027. In December 2026 it signed an MoU with Gujarat for a proposed ₹500 crore investment at Savli and Kandla focused on space-sector fluid servicing systems.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired and announced May 2026; MoU signed December 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "hopefully by December end or mid of January, we should be in a position to start the operation at Kandla",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is a proposed investment under an MoU, not a committed spend. The completion date is given differently across calls: December/January in T2, 'by March' in T1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant enables large LNG, aerospace and storage tanks, but no revenue capacity is stated.",
+    "earnings_effect": "Funded from internal accruals. New-plant staffing at Savli previously raised employee costs, and depreciation from new capacity has already lowered profit growth.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The Kandla facility will substantially enhance our capability to manufacture ultra large tanks with diameter 8 to 9 meters, length up to 60 meters, and weight up to 500 tons."
+     },
+     {
+      "doc": "F027",
+      "quote": "outlining a proposed investment of ₹500 crore to strengthen its advanced engineering and manufacturing capabilities at Savli, Vadodara, and Kandla, Kutch"
+     }
+    ],
+    "watch": "Commissioning dates have shifted, and the ₹500 crore is only an MoU."
+   },
+   {
+    "name": "Water microfactories with Wayout (Sweden)",
+    "kind": "partnership",
+    "what": "Under a technology tie-up with Wayout, INOX will make containerised units that turn river, sea or ground water into drinking water. The units hold about 20,000 litres a day and use INOX kegs for distribution. The first unit is being built at Savli.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement announced in Q1 FY27 (2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The unit price is expected to be under INR 1 million (₹10 lakh, i.e. ₹0.1 crore) for the microfactory with its kegs and dispenser.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "At under ₹0.1 crore per unit, about 170 units would be needed to reach even 1% of sales, and no order or volume target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also entered into a partnership with Wayout of Sweden to manufacture modular water microfactories in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we have started manufacturing the first microfactory at our Savli plant."
+     }
+    ],
+    "watch": "It is still a prototype with no customer orders, and it lies outside INOX's cryogenic core."
+   },
+   {
+    "name": "Liquid-nitrogen cooling for data centres",
+    "kind": "technology",
+    "what": "Under an MoU with a European rack and IT-infrastructure maker, INOX is developing liquid-nitrogen-based cooling for data centres, which the two would sell as a joint solution. The design has just been completed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU disclosed May 2026; R&D discussions since 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commercialization should take at least 1 to 1.5 years now.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an R&D project with no sizing beyond management saying there are 'plenty of opportunities'.",
+    "earnings_effect": "Management expects 'good margins' if it succeeds (T4). For now it is R&D spend.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I'm happy to share that we have signed an MoU with European company to jointly develop liquid nitrogen-based cooling solution for the data center."
+     },
+     {
+      "doc": "T1",
+      "quote": "Data center cooling prototype, we have just designed it now, and it will take around 6 to 8 months for conceptualizing finally."
+     }
+    ],
+    "watch": "The timeline keeps slipping (6–12 months, said in February and May 2026), and no prototype exists yet."
+   },
+   {
+    "name": "Liquid-air long-duration energy storage tanks (Highview Power)",
+    "kind": "customer_class",
+    "what": "INOX supplied the largest liquid-air storage tanks for Highview's first UK liquid-air energy storage plant. It has bid on Highview's next projects, which management says could be 8–10 times the size of the first order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First order received 2024; supplied around early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "LDES Council: 2–8 TW of long-duration storage by 2040, US$1.7–3.6 trillion investment"
+    },
+    "numbers_note": "The value of the first order is not given in rupees.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The next order is said to be 8–10 times the first, but the first order's value is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "You are correct, the size of the value or the order value will be around 8x to 10x of the present order booking we are having."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, we have supplied the equipments, but the new project initiation is slightly delayed now at their place because of some issues, may be the regulatory issues I was told."
+     }
+    ],
+    "watch": "The customer's next project is delayed for regulatory reasons."
+   },
+   {
+    "name": "Defence and medical cryogenics (submarine AIP oxygen tank, MRI cryostat)",
+    "kind": "product",
+    "what": "INOX built a liquid-oxygen tank for a submarine air-independent propulsion system and delivered it to L&T, where it is under final testing. Its first MRI machine cryostat is under trials, and an expression of interest for 5 machines is awaited.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "LOX submarine tank production completed Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values or volumes are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the MRI, yes, the first machine and that is under trials now."
+     },
+     {
+      "doc": "T1",
+      "quote": "And on the oxygen tank for the AIP system, we have delivered this product to L&T, and it is under final testing."
+     }
+    ],
+    "watch": "Both products depend on passing trials, and management called the MRI project 'low'."
+   },
+   {
+    "name": "Own entry into the US market after the non-compete ends",
+    "kind": "geography",
+    "what": "A non-compete agreement keeps INOX from entering the US market on its own until 2028, and the company has begun preparatory work.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed August 2026; possible from 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No plan or sizing is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So we cannot enter that market before the year of '28."
+     }
+    ],
+    "watch": "This is only an intention, and nothing can happen before 2028."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "16 LOX/methane subcoolers and 16 large 1,500 m³ tanks for launch infrastructure, described as the largest single order in company history. The total includes earlier tank orders.",
+    "customer": "Leading US private space/aerospace company",
+    "value_cr": 1000,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So this is a project which is put together, LOX and subcooler and the tanks is more than a INR1,000 crores."
+   },
+   {
+    "date": "2026-07-08",
+    "what": "Multiple orders announced by press release. This likely overlaps with the space orders above.",
+    "customer": null,
+    "value_cr": 939,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "INOX India Ltd secures multiple orders worth Rs. 939 Cr."
+   },
+   {
+    "date": "2026-05-21",
+    "what": "Multiple orders announced by press release.",
+    "customer": null,
+    "value_cr": 322,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "INOX India Ltd secures multiple orders worth &#8377;322 Cr."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "High-value repeat order for large cryogenic tanks in Q1 FY27 (Industrial Gas).",
+    "customer": "US major private aerospace company",
+    "value_cr": 217,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "includes high value order of ₹ 217 Cr from US major private Aerospace Co. (IG)"
+   },
+   {
+    "date": "2026-05-13",
+    "what": "Aerospace order received in Q4 FY26.",
+    "customer": "Leading US-based private space company",
+    "value_cr": 200,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "During Q4, we received a significant aerospace order from a leading U.S. based private space company with a total order value of approximately INR200 crores."
+   },
+   {
+    "date": "2026-05-13",
+    "what": "Six 800 m³ LNG fuel tanks for LNG-powered ships, the company's entry into marine LNG.",
+    "customer": "Cochin Shipyard",
+    "value_cr": 85,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "The order value is around INR85 crores, and we have to complete between 2 to 3 years."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Domestic orders for transportation equipment, train tanks and large storage tanks.",
+    "customer": "Domestic players",
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we received orders worth approximately INR60 crores from domestic players covering transportation equipment, train tanks, and large storage tanks."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Specialised cryogenic equipment for the LIGO-India gravitational-wave observatory.",
+    "customer": "LIGO-India project",
+    "value_cr": 35,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we secured an order worth approximately INR35 crores for specialized cryogenic equipment for another important opportunity in India's scientific research ecosystem"
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Storage and transport equipment for a semiconductor project at Dholera.",
+    "customer": "Dholera semiconductor project",
+    "value_cr": 30,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "But we have recently received from Dholera project around INR30 crores odd plus for the tank, for the storage and this thing, and transport equipment."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "22 cryogenic modules for CERN's HL-LHC particle physics project, a first order from CERN.",
+    "customer": "CERN",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Secured order for 22 Nos of cryogenic modules for the HL-LHC project of CERN, the world's largest particle physics laboratory"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2268,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our order backlog scaled a new peak of INR2,268 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-03",
+    "kind": "mou",
+    "with": "Government of Gujarat",
+    "what": "Proposed investment at Savli and Kandla in fluid servicing systems and cryogenic equipment for launch complexes and propulsion test facilities.",
+    "opens": "Larger capacity for space-sector ground equipment and ultra-large tanks.",
+    "value_cr": 500,
+    "doc": "F027",
+    "quote": "outlining a proposed investment of ₹500 crore to strengthen its advanced engineering and manufacturing capabilities at Savli, Vadodara, and Kandla, Kutch"
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "technology_tie_up",
+    "with": "Wayout (Sweden)",
+    "what": "Technology transfer to manufacture modular water microfactories in India.",
+    "opens": "A drinking-water equipment business outside cryogenics, using INOX kegs.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We also entered into a partnership with Wayout of Sweden to manufacture modular water microfactories in India."
+   },
+   {
+    "date": "2026-05-13",
+    "kind": "mou",
+    "with": "Unnamed European data-centre rack and IT-infrastructure company",
+    "what": "Joint development of liquid-nitrogen cooling for data centres.",
+    "opens": "A possible data-centre cooling market.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "I'm happy to share that we have signed an MoU with European company to jointly develop liquid nitrogen-based cooling solution for the data center."
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "partnership",
+    "with": "ITM SLS Baroda University (with INOX Air Products and Swagelok Bombay)",
+    "what": "SemiOrbit skill centre for orbital welding and semiconductor process piping.",
+    "opens": "Skilled welders needed to execute semiconductor fab piping work.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are also partnered with ITM SLS Baroda University to establish a dedicated skill development center focused on semiconductor pipeline fabrication and orbital welding."
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "partnership",
+    "with": "Heineken",
+    "what": "Three-year global keg supply agreement, with the allocation so far for 2027.",
+    "opens": "Recurring keg volumes from the world's second-largest brewer.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Entered agreement with Heineken for 3-year global supply requirement"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A global build-out of space launch infrastructure using liquid propellants, with private launch companies expanding.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We see the aerospace and space industry is very lucrative going forward, and a lot of such challenging projects are coming worldwide."
+   },
+   {
+    "condition": "The West Asia conflict has raised freight costs and disrupted shipping, delaying dispatches and cutting Q2 FY27 margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Definitely July whole month also, the prices of logistics, which was earlier like if you want to send a container to Europe, it was costing, say, $3,000, $4,000. Now it is $8000, $9000."
+   },
+   {
+    "condition": "Energy-security concerns are increasing demand for LNG storage and transport.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The current geopolitical environment has also reinforced the importance of energy security and reliable storage infrastructure."
+   },
+   {
+    "condition": "Price competition with global players in standard tanks, which has led to aggressive pricing.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For standard tanks, yes, we do have to compete with worldwide players in the market."
+   },
+   {
+    "condition": "A regulatory change now allows LNG fuel tanks on pressure-vessel tankers, which could open retrofits.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "PNGRB has now allowed use of LNG fuel tanks on the pressure vessel as well."
+   }
+  ],
+  "summary": "The genuinely new and large item at INOX India is launch-infrastructure work for a US private space company: big cryogenic tanks plus a first-ever order for LOX and methane subcoolers. Together they make up about ₹1,100 crore of the ₹2,268 crore order book, against trailing sales of ₹1,717 crore. Most of this is due for delivery in FY28, after only 10–20% in FY27, so it could equal well over half a year's current sales in one year. Management expects it to lift margins, since the products are complex and freight is the customer's cost. Smaller new lines are in early stages: semiconductor fab equipment and piping (orders of roughly ₹50 crore), beverage kegs (₹26 crore in FY26, now growing fast under a Heineken supply agreement, but the plant is at only 25–30% utilisation), marine LNG tanks (₹85 crore Cochin Shipyard order), and LNG rail systems. Island mini-LNG terminals already reached about 10% of sales in FY26 but are lumpy. Further options are still developing or announced: AS9100 onboard flight hardware and ISRO's ₹3,850 crore launch-pad tender, the Kandla large-tank plant with a ₹500 crore MoU, water microfactories with Wayout, data-centre nitrogen cooling, and liquid-air storage. Unproven: whether the first-of-its-kind subcooler order is delivered on time and profitably, whether the US customer places repeat orders after FY28, and whether ISRO, semiconductor and keg volumes materialise. Meanwhile, competitive pricing and higher freight cut the Q2 FY27 EBITDA margin to 21.3%.",
+  "nothing_new_because": null
+ }
+}

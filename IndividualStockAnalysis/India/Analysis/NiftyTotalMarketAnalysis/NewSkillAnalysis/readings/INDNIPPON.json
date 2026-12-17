@@ -1,0 +1,384 @@
+{
+ "symbol": "INDNIPPON",
+ "stamp": "6629a33115dcd956c686f691125644a9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:57",
+ "usage": {
+  "input": 22456,
+  "output": 6055,
+  "seconds": 47
+ },
+ "cost_usd": 0.210924,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1222.0,
+   "sales_prev_ttm_cr": 947.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 347.0,
+   "sales_growth_latest_quarter": 0.271062271062271,
+   "opm_pct": 10.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1017
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-30",
+    "title": "Investor presentation",
+    "doc_id": "106874331",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-21",
+    "title": "Investor presentation",
+    "doc_id": "106752620",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — India Nippon Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443914",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — India Nippon Electricals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534540",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106534801",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106546892",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — India Nippon Electricals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645098",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — Annual General Meeting of the Company to be held on Thursday, 30th July 2026 at 10:00 am IST through Video conference and/or Other audio visual means.",
+    "doc_id": "106645435",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106645488",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — Intimation of Book Closure for the purpose of Annual General Meeting.",
+    "doc_id": "106691148",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — Dispatch of letter containing web link of Annual Report pursuant to Regulation 36(1)(b) of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106691151",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106720046",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — India Nippon Electricals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732103",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106732406",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Cessation — Cessation of Mr Elango Srinivasan as Chief Financial Officer of the company w.e.f. September 30, 2026.",
+    "doc_id": "106732449",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — the Change in KMP and Appointment of SMP.",
+    "doc_id": "106732457",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106732491",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — India Nippon Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857465",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "India Nippon Electricals makes electronic ignition systems, chiefly flywheel magnetos, for two-wheeler, three-wheeler and portable-engine makers. It says it holds the No. 1 position in flywheel magnetos. In FY26, two-wheelers made up 85% of revenue, three-wheelers 6% and general-purpose engines 9%. Domestic sales were 92% and exports 8%. FY26 revenue was ₹1,068.5 crore. H1 FY27 revenue was ₹652 crore, up 31% year on year, and the company has no debt. It is also adding sensors, controllers, DC-DC converters, ISG controllers and other EV parts.",
+  "new": [
+   {
+    "name": "EV electronics, led by DC-DC converters",
+    "kind": "product",
+    "what": "The company has built a range of two-wheeler EV parts at a technology centre in Tamil Nadu. The range covers DC-DC converters, motor controllers, traction motors, instrument clusters and tyre-pressure monitoring. It has now supplied a cumulative 1 million DC-DC converters, and it won new DC-DC converter business in Q1 FY27. This matters because EVs do not use the ignition systems that are its core product.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; the documents describe the company as having 'recently entered the market for electric vehicles'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give unit volumes (cumulative 1 million DC-DC converters) but no EV revenue or share of sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No EV revenue, order value or target is disclosed. The only figure is a cumulative 1 million DC-DC converters supplied, so the business cannot be sized against trailing sales of ₹1,222 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "EV Business Growth: Reached a significant milestone with the cumulative supply of 1 million DC-DC Converters for electric vehicle applications, reinforcing the Company's growing presence in the EV segment."
+     },
+     {
+      "doc": "P2",
+      "quote": "Secured new business across ISG Controllers, DC-DC Converters, Sensors, Actuators and Controllers, broadening the product portfolio."
+     },
+     {
+      "doc": "P1",
+      "quote": "Colored LCD cluster in proto stage and TFT Cluster is in development stage."
+     }
+    ],
+    "watch": "The company gives no EV revenue at all, so it is unproven whether EV parts are material or can offset the threat EVs pose to its ignition business."
+   },
+   {
+    "name": "EFI control units under a BorgWarner licence",
+    "kind": "partnership",
+    "what": "The company has signed a technical licensing partnership with BorgWarner for electronic fuel injection control units (EFI ECUs) for two- and three-wheelers. The company says this lets it enter the EFI system product segment, which it was not in before. The documents report no orders, launch or revenue from it yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described only as 'recently entered'; no date is given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders, target or market size for EFI ECUs.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Recently entered into a Technical Licensing partnership with Borg Warner, a globally leading automotive supplier, for the Control unit for Electronic Fuel Injection (EFI ECU) which will enable to enter a new product segment of the EFI system and serve customers for two and threewheeler applications."
+     }
+    ],
+    "watch": "There are no disclosed customer wins or production start, so whether the licence turns into sales is unproven."
+   },
+   {
+    "name": "ISG controllers, sensors and actuators",
+    "kind": "product",
+    "what": "The company won new orders in both Q1 and Q2 FY27 for integrated starter generator (ISG) controllers, sensors, actuators and controllers. Its product slide describes an ISG system that combines the starter motor and generator in one unit. Management says these wins create 'a robust pipeline for future growth', which would move the company beyond ignition parts.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "New orders were reported in Q1 FY27 and Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No order values are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The orders are described only in words, with no value, volume or timing, so they cannot be set against trailing sales of ₹1,222 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "New Business Wins: Secured new orders across ISG Controllers, Sensors, Actuators, and Controllers, further strengthening the product portfolio and creating a robust pipeline for future growth."
+     }
+    ],
+    "watch": "Without order values or start-of-production dates, it is unclear when or whether these products will add noticeably to sales."
+   },
+   {
+    "name": "Supply to super-premium two-wheelers",
+    "kind": "customer_class",
+    "what": "In Q1 FY27 the company started production (start of production, or SoP) of parts for the super-premium two-wheeler segment. This extends its existing two-wheeler business into a higher-end class of applications.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for the super-premium programme.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Commenced SoP for the Super-Premium 2-wheeler segment, further strengthening the Company’s positioning across premium applications."
+     }
+    ],
+    "watch": "Super-premium volumes are likely small, and the documents do not size the programme."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-30",
+    "what": "New orders in Q2 FY27 for ISG controllers, sensors, actuators and controllers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "New Business Wins: Secured new orders across ISG Controllers, Sensors, Actuators, and Controllers, further strengthening the product portfolio and creating a robust pipeline for future growth."
+   },
+   {
+    "date": "2026-08-21",
+    "what": "New business in Q1 FY27 across ISG controllers, DC-DC converters, sensors, actuators and controllers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Secured new business across ISG Controllers, DC-DC Converters, Sensors, Actuators and Controllers, broadening the product portfolio."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "BorgWarner",
+    "what": "Technical licensing partnership for electronic fuel injection control units (EFI ECUs)",
+    "opens": "Entry into EFI systems for two- and three-wheeler customers, a product segment the company was not in.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Recently entered into a Technical Licensing partnership with Borg Warner, a globally leading automotive supplier, for the Control unit for Electronic Fuel Injection (EFI ECU) which will enable to enter a new product segment of the EFI system and serve customers for two and threewheeler applications."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East tensions are driving commodity price inflation and supply-chain disruption, raising input costs. Cost recovery from customers is still being negotiated.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Cost implications: Geopolitical tensions in the Middle East led to commodity price inflation and supply chain disruptions, resulting in increased input cost pressures and operational challenges."
+   },
+   {
+    "condition": "Supply of NdFeB magnets is constrained amid China-related trade dynamics.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Continued supply-side challenges in NdFeB magnets amid geopolitical developments and evolving China-related trade dynamics."
+   },
+   {
+    "condition": "Two-wheeler industry demand is growing strongly (14% in Q2, 17% in H1), and the company is growing faster than the industry.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Record Sales Performance: Delivered an exceptional 28% year-on-year sales growth in Q2, significantly outperforming the two-wheeler industry growth of 14%, and achieved the highest-ever quarterly sales."
+   },
+   {
+    "condition": "Conversion costs are rising, including manpower, fuel and consumables.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Commodity inflation and higher conversion costs, including manpower, fuel and consumables, continued to weigh on the operating environment."
+   }
+  ],
+  "summary": "Most of the company's current growth comes from its existing flywheel-magneto ignition business riding strong two-wheeler demand: Q2 FY27 revenue was ₹347.5 crore, up 27.5% year on year. The new elements are an EV electronics range, led by DC-DC converters (cumulative 1 million supplied); new orders for ISG controllers, sensors and actuators; supply to super-premium two-wheelers; and a BorgWarner licence for EFI control units, which opens a product segment the company was not in. None of these has a disclosed revenue, order value or target, so their size against trailing sales of ₹1,222 crore cannot be judged from the documents. Earnings are under pressure from commodity inflation, Middle East supply disruption and NdFeB magnet shortages. Q2 EBITDA margin fell 159 bps to 9.67%, and PAT fell 6% as other income collapsed from ₹5.8 crore to ₹0.4 crore. Still unproven: whether the EV and EFI lines become material, and whether customers will compensate the company for higher input costs.",
+  "nothing_new_because": null
+ }
+}

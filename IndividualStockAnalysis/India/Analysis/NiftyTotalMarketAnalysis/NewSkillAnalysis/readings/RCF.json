@@ -1,0 +1,977 @@
+{
+ "symbol": "RCF",
+ "stamp": "0e0c7e6f1f60f83eb2f6b94b9d7644d3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:39",
+ "usage": {
+  "input": 108520,
+  "output": 15541,
+  "seconds": 122
+ },
+ "cost_usd": 0.7449,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18466.0,
+   "sales_prev_ttm_cr": 16912.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5063.0,
+   "sales_growth_latest_quarter": -0.04345361798601932,
+   "opm_pct": 6.0,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 766
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Rashtriya Chemicals and Fertilizers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444293",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.This is to inform that Board at its meeting held today i.e., November 14, 2025 has considered and approved the Un-audited Financial Results (Standalone and Consolidated) of the Company for the quarter and half year ended September 30, 2025. Pursuant to Regulation 33 & 52 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015, please find ",
+    "doc_id": "106444295",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454048",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106457011",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106465007",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — ''.Change in Board of Directors of the Company",
+    "doc_id": "106485035",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485254",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106485332",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — ''.",
+    "doc_id": "106499219",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Grant of patent for the Invention Titled A SYSTEM AND A PROCESS FOR COATING A FERTILIZER by The Patient Office, Government of India. '.",
+    "doc_id": "106499793",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106515002",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516041",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516097",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Rashtriya Chemicals and Fertilizers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531722",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106531739",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Declaration of Interim Dividend for the financial year 2025-26'.",
+    "doc_id": "106531752",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'E-mail Communication to members of Rashtriya Chemicals and Fertilizers LimitedE-mail Communication to members of Rashtriya Chemicals and Fertilizers LimitedTDS Intima'.",
+    "doc_id": "106533852",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534395",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534398",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539278",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'receipt of notice from National Stock Exchange of India Limited (NSE) and BSE Limited (BSE) dated February 27,2026 regarding non- compliance with the provisions of Regulation 17(1) of SEBI LODR Regulations for the quarter ended December 31,2025 and has been imposed with a fine of Rs. 5,42,800/- each for such non-compliance '.",
+    "doc_id": "106547347",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Updates — 'Change in Senior Management'.",
+    "doc_id": "106547605",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Change in Senior Management'.",
+    "doc_id": "106548191",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562348",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Disclosure of material issue — Rashtriya Chemicals and Fertilizers Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106567879",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Cessation — Cessation of Ms Aneeta C. M as Other of the company w.e.f. April 17, 2026.",
+    "doc_id": "106593412",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Appointment — Appointment of Mr Dr.Krishna Kant Pathak (DIN: 08328847) as Other of the company w.e.f. April 21, 2026.",
+    "doc_id": "106595741",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — ''.",
+    "doc_id": "106601322",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Cessation — Cessation of Ms Anujla Murm as Independent Director of the company w.e.f. May 09, 2026.",
+    "doc_id": "106615725",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106633732",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633789",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Submission of Large Entity Disclosure '.",
+    "doc_id": "106634249",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106644803",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — ''.",
+    "doc_id": "106667965",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Change in Senior Managment'.",
+    "doc_id": "106682984",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Outcome of Board Meeting — This is to inform that Board at its meeting held today i.e., July 7,2026 has considered and approved the following:1. Raising of funds by way of a Further Public Offering through a fresh issue of Equity Shares by the Company aggregating up to Rs. 1,500 Crore (Rupees One Thousand Five Hundred Crore only) subject to receipt of the approval of the shareholders of the Company, Department of Fertilizer",
+    "doc_id": "106688986",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 07, 2026.",
+    "doc_id": "106688987",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106710904",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ''.",
+    "doc_id": "106715264",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Effect(s) on listed entity due to changed regulatory framework applicable",
+    "doc_id": "106719334",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Rashtriya Chemicals and Fertilizers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741677",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106741701",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757025",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Appointment — Appointment of Mr Rajnikant Bhulabhai Tandel as Non- Executive Independent Director of the company w.e.f. August 31, 2026.",
+    "doc_id": "106762752",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Intimation regarding convening of 48th Annual General Meeting (AGM), closure of register of members & share transfer books and e-voting facility'.",
+    "doc_id": "106767726",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'BUSINESS RESPONSIBILITY & SUSTAINABILITY REPORT2025-26'.",
+    "doc_id": "106767761",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'E-mail Communication to members of Rashtriya Chemicals and Fertilizers Limited'.",
+    "doc_id": "106767862",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — '2. The Register of Members and Share Transfer Books of the Company will remain closed from Saturday, September 19, 2026, to Friday, September 25, 2026 for taking record of the Members of the Company for the purpose of AGM.'.",
+    "doc_id": "106768224",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — Appointment of Ms Raju and Pr as Other of the company w.e.f. September 25, 2026.",
+    "doc_id": "106794872",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106794906",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Pursuant to Regulation 30 of the SEBI LODR, we wish to inform that the shareholders of the Company at the 48th Annual General Meeting held on September 25, 2026 have approved the following by way of Special Resolutions: '.",
+    "doc_id": "106795477",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Rashtriya Chemicals and Fertilizers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856766",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Ms Nazhat J Shaikh as Executive Director of the company w.e.f. December 01, 2026.",
+    "doc_id": "106856792",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Ms Nazhat J Shaikh as Chief Financial Officer of the company w.e.f. December 01, 2026.",
+    "doc_id": "106856793",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106858767",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — ''.",
+    "doc_id": "106867269",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106873391",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rashtriya Chemicals and Fertilizers is a government-owned (Navratna) fertilizer and chemicals maker. It makes urea at its Thal and Trombay units and the complex fertilizer Suphala 15:15:15 at Trombay, and sells them to farmers. It also trades imported DAP, MOP, TSP and NPK grades and imports urea on the Government's account as a State Trading Enterprise. In 2025-26 revenue from operations was ₹18,480.17 crore, up 9.13%. The Industrial Products Division sells ammonia, ammonium nitrate, nitric acids and other chemicals; its net sales were ₹1,625.94 crore, about 8.8% of revenue. Fertilizer sales volume was 38.12 lakh MT: 21.25 lakh MT of urea, 6.53 lakh MT of Suphala and 9.27 lakh MT of bought-out products. Over the last four quarters to Sep 2026, sales were ₹18,466 crore. The latest quarter was 4.3% lower than a year earlier, at a 6% operating margin.",
+  "new": [
+   {
+    "name": "New NPK fertilizer plant at Thal (1,200 MTPD, DAP basis)",
+    "kind": "capacity",
+    "what": "The company is building a second complex-fertilizer plant at Thal. It can make various NPK grades, so the company can produce in India what it now partly imports and trades. Larsen & Toubro is building it on a lump-sum turnkey basis. The work order was given in October 2024 and completion is expected by March 2027. Today the company makes NPK only at Trombay (Suphala, 6.53 lakh MT sold), so this materially adds to its own NPK output.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Work order awarded to L&T in October 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1494,
+     "target": "Project is expected to be completed by March 2027.",
+     "market": "India is largely dependent upon Imported NPK nutrients to meet its domestic requirements."
+    },
+    "numbers_note": "Capex of ₹1,494 crore includes taxes. The documents give no revenue or price per tonne for the plant's output.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "1,200 MTPD equals roughly 4 lakh MT a year at full running. That is about 10% of the 38.12 lakh MT the company sold in 2025-26, and about 60% of current Suphala volume. Rupee share depends on realisations the documents do not give, and part of the output may replace traded imported NPK.",
+    "earnings_effect": "Not stated for this plant. The company says better margins on its own complex fertilizer (Suphala) were a main driver of the 2025-26 profit rise. Depreciation and finance costs will rise once the plant is capitalised.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the Company is setting up NPK Fertilizer plant having capacity of 1200 MTPD (DAP basis) at Thal."
+     },
+     {
+      "doc": "R1",
+      "quote": "The estimated Project Cost of the project is ` 1494 Crore including taxes. Project is expected to be completed by March 2027."
+     }
+    ],
+    "watch": "Completion by March 2027 and the plant's margins depend on getting phosphoric acid and other imported raw materials at workable prices under the subsidy regime."
+   },
+   {
+    "name": "Captive phosphoric acid plant at Thal (300 MTPD)",
+    "kind": "capacity",
+    "what": "The board gave in-principle approval on 12 February 2026 for a 300 MTPD phosphoric acid plant at Thal, at about ₹865.25 crore. Phosphoric acid is a key raw material for NPK fertilizer. The plant is meant to reduce dependence on imported acid and to feed the new NPK plant. It is listed as a project under consideration, with capacity to come within 24 months of the letter of intent.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "In-principle board approval on 12 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 865.25,
+     "target": "Period within which the proposed capacity is to be added: 24 months from Letter of Intent",
+     "market": null
+    },
+    "numbers_note": "Capex includes taxes. The plant is captive, so it is not expected to produce external sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The acid is for the company's own NPK production, so it adds little or nothing to reported sales. Its value would show in costs and supply security, which the documents do not quantify.",
+    "earnings_effect": "Described as backward integration to reduce import dependence and improve the competitiveness of NPK operations. No margin figure is given. Financing is a combination of debt and equity.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is planning to set up a captive 300 MTPD capacity Phosphoric Acid Plant at Thal unit."
+     },
+     {
+      "doc": "F015",
+      "quote": "Rationale: The proposed plant is aimed at strengthening the Company's backward"
+     }
+    ],
+    "watch": "This is still at in-principle stage with no contract awarded, and it needs imported rock phosphate, so the cost benefit is unproven."
+   },
+   {
+    "name": "Talcher coal-gasification urea JV (Talcher Fertilizers Ltd)",
+    "kind": "partnership",
+    "what": "With Coal India, GAIL and FCIL, the company is building a coal-gasification fertilizer complex at Talcher, Odisha: a 2,200 MTPD ammonia plant and a 3,850 MTPD urea plant. It uses domestic coal instead of imported gas. RCF holds 20.25% and has put in ₹1,102.15 crore, including ₹200 crore in 2025-26, against a committed ₹2,169.67 crore. In November 2026 the board approved a corporate guarantee and about ₹220 crore more equity linked to the Government's coal-gasification incentive scheme. Commissioning is expected by December 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV incorporated earlier; site work in progress; latest equity approval 20 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 19062.22,
+     "target": "The project is expected to be commissioned by December 2027.",
+     "market": null
+    },
+    "numbers_note": "₹19,062.22 crore is the whole project cost. RCF's equity share is ₹2,169.67 crore, of which ₹1,102.15 crore has been contributed. A further approx. ₹220 crore was approved in November 2026. The JV is equity-accounted, so its sales are not RCF's sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The JV is consolidated under the equity method, so its revenue does not enter RCF's sales. Only RCF's share of the JV's profit or loss is recorded. Any marketing arrangement for its urea is not stated.",
+    "earnings_effect": "Investment phase. Share of JV results in 2025-26 consolidated accounts was a loss of ₹2.36 crore, and TFL itself reported a loss of ₹11.67 crore. It also requires continuing equity and a corporate guarantee.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The estimated Project capital cost is approx. `19,062.22 Crore (RCF equity share is `2,169.67 Crore)."
+     },
+     {
+      "doc": "R1",
+      "quote": "The project is expected to be commissioned by December 2027."
+     },
+     {
+      "doc": "F056",
+      "quote": "Board approved an equity contribution of approx. ~220 crore, subject to finalisation of the financial incentive amount approved under the Scheme"
+     }
+    ],
+    "watch": "Coal gasification is untried for the company, a Chinese LSTK contractor carries execution risk, and cost overruns would call for more equity and guarantees."
+   },
+   {
+    "name": "Nano fertilizers (Nano DAP, Nano Urea, Nano NPK)",
+    "kind": "product",
+    "what": "The R&D division developed Nano DAP, which was registered under the Fertilizer Control Order in March 2026 and is due to launch in 2026-27. The company sold its own Nano Urea for the first time in 2025-26 (80.5 KL). Field and toxicology trials on Nano NPK and Nano Urea are complete. These are liquid, low-volume replacements for bulk fertilizer, a technology the company did not sell before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First Nano Urea sale in 2025-26; Nano DAP registered 16 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The product is scheduled to be launched in the market during the year 2026-27.",
+     "market": null
+    },
+    "numbers_note": "The only volume stated is 80.5 KL of Nano Urea sold. No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, price or sales target for nano products. The only volume stated, 80.5 KL, is negligible against ₹18,466 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The product has been registered in the FCO, gazette dated 16th March 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "First time sold RCF manufactured Nano Urea of 80.5 KL."
+     }
+    ],
+    "watch": "Farmer adoption of nano products and their effect on the company's bulk urea and DAP volumes are unproven."
+   },
+   {
+    "name": "Organic and speciality fertilizers (PDM, PROM, FOM) and planned subsidiary",
+    "kind": "business_line",
+    "what": "The company is pushing organic inputs. Sales of potash derived from molasses (PDM) nearly doubled to 40,550 MT. It sold 732.75 MT of phosphate-rich organic manure (PROM) and promotes these under the PM-PRANAM scheme. In April 2025 the board gave in-principle approval for a wholly owned subsidiary for organic and innovative inorganic fertilizers, subject to several government approvals.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Growing in 2025-26; subsidiary approved in principle on 3 April 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 94,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 94% growth is PDM volume (40,550 MT). Combined City Compost/PDM/PROM/FOM sales were 0.48 lakh MT, against 38.12 lakh MT of total fertilizer sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "These products totalled 0.48 lakh MT, about 1.3% of the company's 38.12 lakh MT fertilizer volume in 2025-26, and are likely lower-value per tonne.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Achieved all-time high PDM sale of 40,550 MT, nearly doubling over last year (94% growth)."
+     },
+     {
+      "doc": "R1",
+      "quote": "has accorded in-principle approval for formation of a Wholly Owned Subsidiary (WoS) in India"
+     }
+    ],
+    "watch": "The subsidiary still needs approvals from the Ministry, DIPAM, NITI Aayog and CCEA, and the volumes remain small."
+   },
+   {
+    "name": "Urea Gold (sulphur-coated urea), now patented",
+    "kind": "product",
+    "what": "Urea Gold is the company's own slow-release urea with 37% nitrogen and 17% sulphur. A patent for the coating process was granted in January 2026. Production fell to 0.10 lakh MT in 2025-26 from 0.26 lakh MT. The chairman says it is expected to scale up with Government policy support.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "In production before 2024-25; patent granted 16 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Company is expected to scale up production of the same in the coming year.",
+     "market": null
+    },
+    "numbers_note": "Production of 0.10 lakh MT was down about 62% from 0.26 lakh MT.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "0.10 lakh MT is under 0.5% of the company's 21.25 lakh MT of urea sales. No capacity or target volume is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the unit produced 0.10 lakh MT of Sulpur Coated Urea compared to 0.26 lakh MT produced during the previous year."
+     },
+     {
+      "doc": "F010",
+      "quote": "This patent has been officially granted vide Patent Number 578371 on January"
+     }
+    ],
+    "watch": "Output is shrinking, not growing, so the promised scale-up is unproven."
+   },
+   {
+    "name": "Industrial chemicals capacity: new AN Melt and liquid CO2 plants",
+    "kind": "capacity",
+    "what": "A new 1.40 lakh MT a year ammonium nitrate melt plant started in 2024-25, adding to 1.90 lakh MT of existing capacity, aimed at the coal (mining explosives) industry. A new 100 MTPD liquid CO2 plant at Trombay has started, and liquid CO2 sales hit a record 10,831 MT. Even so, Industrial Products Division sales slipped to ₹1,625.94 crore from ₹1,654.77 crore, amid competition and falling international prices.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "AN Melt plant started 2024-25; liquid CO2 plant started recently per the 2025-26 report",
+    "numbers": {
+     "revenue_cr": 1625.94,
+     "revenue_period": "FY2025-26 (whole Industrial Products Division)",
+     "share_of_sales_pct": 8.8,
+     "growth_pct": -1.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue, share and growth are for the whole division, not the new plants. The share is computed as ₹1,625.94 crore ÷ ₹18,480.17 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new plants. The whole division is about 8.8% of sales and fell 1.7% in 2025-26 despite the added capacity.",
+    "earnings_effect": "The company says sale of high-volume products like ammonia and ammonium nitrate melt will help turnover and profitability. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "a new AN Melt plant with capacity of 1.40 Lakhs MT per annum has already started in 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "New 100 MTPD liquid CO2 plant at Trombay has started."
+     }
+    ],
+    "watch": "Division sales fell despite the new capacity, so pricing pressure may absorb the volume gain."
+   },
+   {
+    "name": "Diversification plan: agrochemicals and widened business objects",
+    "kind": "business_line",
+    "what": "The Industrial Products Division plans to enter agrochemicals. In September 2026 shareholders approved a rewritten Memorandum of Association. Its main objects now cover pesticides and crop protection, explosives, power from renewable sources, sewage and effluent treatment and treated water, and asset monetisation through REITs and InvITs. This lets the company act on its Navratna status, but no investment in these areas is stated.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 7 July 2026; shareholders approved 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "IPD is also planning to enter in Agrochemical business which is a booming industry."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no investment, product, capacity or revenue target for agrochemicals or the other new objects.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "IPD is also planning to enter in Agrochemical business which is a booming industry."
+     },
+     {
+      "doc": "R1",
+      "quote": "To diversify and expand the business activities of the Company into new and emerging sectors aligned with its long-term growth strategy."
+     }
+    ],
+    "watch": "These are enabling changes only; no product, plant or partner has been named."
+   },
+   {
+    "name": "Proposed urea JVs: Vidarbha with GAIL and Russia with Uralchem",
+    "kind": "partnership",
+    "what": "In July 2026 the company signed an MoU with GAIL for a 1.27 MMTPA gas-based urea plant in Vidarbha, Maharashtra, through a special-purpose vehicle along GAIL's pipeline. In December 2025 it signed an MoU, with NFL and IPL, with Russia's JSC Uralchem for a joint-venture urea plant in Russia. A feasibility study is under way. Either would add large urea capacity, roughly 60% of the company's own urea sales in Vidarbha's case, but both are only MoUs.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Uralchem MoU December 2025; GAIL MoU 29 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Vidarbha plant is 1.27 MMTPA, i.e. 12.7 lakh MT, against company urea sales of 21.25 lakh MT. No equity split, cost or timeline is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Both are at MoU or feasibility stage, with no cost, ownership split or timeline. A JV structure may also keep the revenue out of RCF's sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "have entered into a Memorandum of Understanding (MoU) on July 29 ,2026 for establishing a gas-based fertilizer project in the"
+     },
+     {
+      "doc": "R1",
+      "quote": "RCF, NFL and IPL have signed a Memorandum of Understanding (MoU) with Russian Company – M/s JSC Uralchem in December 2025 for setting up a Joint Venture Urea plant in Russia."
+     }
+    ],
+    "watch": "Neither has reached a final investment decision, and gas availability and pricing are already a stated industry problem."
+   },
+   {
+    "name": "Ammonia plant energy revamp at Thal (Topsoe scheme)",
+    "kind": "technology",
+    "what": "The company is implementing Topsoe's energy-saving scheme on the Thal ammonia plant, with an estimated cost of about ₹1,308 crore. In September 2026 the board approved a ₹797 crore (plus taxes) purchase order to Larsen & Toubro for the revamp. The target saving is 0.40 Gcal per tonne of ammonia, with completion expected by June 2029.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "L&T purchase order approved 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 797,
+     "capex_cr": 1308,
+     "target": "The expected energy saving is 0.40 Gcal/MT of Ammonia at existing Ammonia production level and expected to be completed by June 2029.",
+     "market": null
+    },
+    "numbers_note": "₹1,308 crore is the estimated project cost including taxes. ₹797 crore is the L&T order, excluding taxes.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is an efficiency project at existing production levels, so it adds no stated sales.",
+    "earnings_effect": "Lower energy consumption per tonne of ammonia. The profit gain is not quantified, and depreciation and interest will rise.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "has accorded its approval for Placement of the Purchase Order, on Mis. Larsen and Toubro Limited for RS.797 Crores (Seven Hundred and Ninety Seven Crores) plus taxes on lowest tender basis"
+     },
+     {
+      "doc": "R1",
+      "quote": "Estimated Project Capital Cost is about ` 1308 Crore including taxes."
+     }
+    ],
+    "watch": "How much of the energy saving the company keeps depends on urea pricing policy, which the documents do not discuss."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-25",
+    "what": "Purchase order placed by RCF (not an order won) for detailed engineering, supply, construction and commissioning of the Thal ammonia plant revamp",
+    "customer": "Larsen and Toubro Limited (contractor to RCF)",
+    "value_cr": 797,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "has accorded its approval for Placement of the Purchase Order, on Mis. Larsen and Toubro Limited for RS.797 Crores (Seven Hundred and Ninety Seven Crores) plus taxes on lowest tender basis"
+   },
+   {
+    "date": null,
+    "what": "Urea imports of about 30 lakh MT handled on the Government's account as State Trading Enterprise in 2025-26",
+    "customer": "Department of Fertilizers, Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "the Company has imported approx. 30 lakh MT quantity of Urea through issue of total three (3) Global tenders during the year 2025-26."
+   },
+   {
+    "date": null,
+    "what": "Supply of 60,000 MT of bagged urea to Nepal under the India–Nepal G2G agreement",
+    "customer": "Krishi Samagri Company Limited (Nepal)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "60,000 MT Bagged Urea have been delivered to three designated warehouses in Nepal during FY2025-26."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-20",
+    "kind": "joint_venture",
+    "with": "Talcher Fertilizers Ltd (with Coal India, GAIL, FCIL)",
+    "what": "Corporate guarantee to the Ministry of Coal and about ₹220 crore more equity for the coal-gasification urea JV",
+    "opens": "Coal-based urea and ammonia production, a technology new to the company",
+    "value_cr": 220,
+    "doc": "F056",
+    "quote": "Board approved an equity contribution of approx. ~220 crore, subject to finalisation of the financial incentive amount approved under the Scheme"
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "mou",
+    "with": "GAIL (India) Limited",
+    "what": "MoU for a 1.27 MMTPA gas-based urea plant in Vidarbha through an SPV",
+    "opens": "Large new urea capacity outside its two existing units",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "have entered into a Memorandum of Understanding (MoU) on July 29 ,2026 for establishing a gas-based fertilizer project in the"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "JSC Uralchem (Russia), with NFL and IPL",
+    "what": "MoU, signed December 2025, for a joint-venture urea plant in Russia; feasibility study under way",
+    "opens": "Overseas urea production with access to Russian feedstock",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The feasibility study for the project is currently underway."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Department of Fertilizers and ICAR",
+    "what": "Tripartite agreement with funding from RCF for contract research evaluating Nano Urea across agro-ecological zones",
+    "opens": "Field evidence to support selling nano fertilizers",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Tripartite Memorandum of Agreement (MoA) with DoF and M/s Indian Council of Agricultural Research (ICAR), New Delhi and financial contribution for contract research"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Mahatma Phule Krishi Vidyapeeth, Rahuri",
+    "what": "Collaborative research MoU with an agricultural university",
+    "opens": "Research support for new fertilizer products",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "a MOU has been signed with Mahatma Phule Krishi Vidyapeeth, Rahuri, Maharashtra."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia crisis cut gas availability, and several urea plants advanced their shutdowns. National urea output fell 4.32% and energy prices became more volatile.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "primarily due to a reduction in urea production as several Urea units preponed their shutdowns owing to lean season & on the wake of West Asia crisis which impacted availability of gas."
+   },
+   {
+    "condition": "The fertilizer subsidy budget may fall short as gas and raw-material prices rise. Late subsidy payments would raise working capital, borrowings and finance costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "coupled with any delay in subsidy disbursements, could increase the working capital requirements of fertiliser companies, resulting in higher borrowings and finance costs across the sector."
+   },
+   {
+    "condition": "India's fertilizer imports surged, and the company handles Government urea imports and trades imported fertilizers. This lifted its revenue in 2025-26.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Urea imports surged by 83.28%, DAP imports by 35.57%, and NPK imports by 63.20% compared to FY 2024-25."
+   },
+   {
+    "condition": "Revised NBS subsidy rates, extra compensation for DAP and TSP, and higher freight subsidy rates supported revenue and profit.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "higher subsidy income due to increased P&K fertiliser sales and revision in NBS rates"
+   },
+   {
+    "condition": "Policy and demand are shifting toward nano, bio, speciality and balanced fertilizers, which the company is developing.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Initiatives promoting nano fertilizers, bio-fertilizers, fortified and speciality fertilizers, precision nutrient management and balanced use of fertilizers are gaining increasing importance."
+   }
+  ],
+  "summary": "RCF is a large, government-owned urea and complex-fertilizer maker and trader. Most of what is new is capacity and backward integration in its existing business rather than new markets.\n\nThe nearest and largest item is the ₹1,494 crore NPK plant at Thal, due by March 2027. At full running, 1,200 MTPD would equal roughly a tenth of current fertilizer volume, so it could add about 5–10% to sales, though no revenue figure is given. Around it sit a ₹865 crore captive phosphoric acid plant, still only approved in principle, and a ₹1,308 crore ammonia energy revamp for which an ₹797 crore L&T order was placed in September 2026.\n\nOutside its core, the company holds 20.25% of the Talcher coal-gasification urea JV, due December 2027. Because the JV is equity-accounted, it will not add to RCF's sales and is currently loss-making and needs more equity. The company has also signed urea MoUs with GAIL (Vidarbha) and Uralchem (Russia).\n\nNew products are still small:\n- Nano DAP was registered in March 2026 and launches in 2026-27; only 80.5 KL of Nano Urea has been sold so far.\n- PDM and other organic products make up about 1% of volume.\n- Urea Gold output fell to 0.10 lakh MT.\n\nAgrochemicals and the widened business objects approved in September 2026 are intentions without any stated investment.\n\nThe heavy capex programme is being funded through a ₹1,500 crore FPO approval and ₹1,100 crore of NCDs. Until the plants run, it means higher depreciation and interest. The latest quarter's sales fell 4.3% at a thin 6% operating margin, gas supply is disrupted and the subsidy budget may fall short, so none of the new capacity has yet proved its earnings.",
+  "nothing_new_because": null
+ }
+}

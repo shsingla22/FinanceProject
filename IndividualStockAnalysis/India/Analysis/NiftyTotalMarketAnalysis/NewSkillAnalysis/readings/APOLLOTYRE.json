@@ -1,0 +1,856 @@
+{
+ "symbol": "APOLLOTYRE",
+ "stamp": "fd9dd23096aa37645c9bbde56503c76c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:19",
+ "usage": {
+  "input": 93136,
+  "output": 9377,
+  "seconds": 75
+ },
+ "cost_usd": 0.560084,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 30445.0,
+   "sales_prev_ttm_cr": 26744.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7968.0,
+   "sales_growth_latest_quarter": 0.1664470794905577,
+   "opm_pct": 11.0,
+   "industry": "Tyres & Rubber Products",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 314
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851228",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736944",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627882",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528252",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448699",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846336",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730625",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106435042",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Apollo Tyres Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442322",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2025.",
+    "doc_id": "106442336",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106442354",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — appointment of Independent Directors.",
+    "doc_id": "106458275",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Cut-off date for Postal Ballot.",
+    "doc_id": "106461085",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106461946",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106465084",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106491846",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — the Re-Lodgement Of Transfer Requests Of Physical Shares",
+    "doc_id": "106493023",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Communication being sent to the shareholders on Tax Deduction at Source (TDS) / withholding tax on Interim Dividend for FY26.",
+    "doc_id": "106508228",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Apollo Tyres Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520182",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106520223",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Code of Practices and Procedures for Fair Disclosure of Unpublished PriceSensitive Information'.",
+    "doc_id": "106520241",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Cessation — Cessation of Mr Vinod Rai as Non- Executive Independent Director of the company w.e.f. February 09, 2026 pursuant to completion of his tenure on February 8, 2026.",
+    "doc_id": "106525821",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — participation by the Company in the Investor Conference.",
+    "doc_id": "106536765",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106538870",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106541736",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — update on ESG Rating.",
+    "doc_id": "106544311",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — report on re-lodgment of transfer requests of physical shares.",
+    "doc_id": "106557051",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Resignation — Resignation of Mr Berjis Desai as Independent Director of the company w.e.f. April 07, 2026.",
+    "doc_id": "106582416",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106589463",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — ' Re-Lodgment Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106590530",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106591764",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Report on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106620820",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Apollo Tyres Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622545",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026 with respect to re-appointment of Ms. Lakshmi Puri as an Independent Director for 2nd term of 5 years subject to the approval of shareholders.",
+    "doc_id": "106622586",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026 with respect to appointment of Cost Auditor consequent to completion of tenure of the existing Cost Auditor.",
+    "doc_id": "106622599",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Retirement — Retirement of Senior Management Personnel",
+    "doc_id": "106650657",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106655919",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Report on re-lodgment of transfer requests of Physical Shares'.",
+    "doc_id": "106661920",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Communication to Shareholders: Intimation on Tax Deduction at Source (TDS)/ withholding taxon Dividend for FY26",
+    "doc_id": "106671107",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — copy of Reminder Letter sent to holders of physical securities for furnishing of KYC details",
+    "doc_id": "106681669",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Closure of operations — an Update on Information related to Company's Netherlands based wholly owned subsidiary.",
+    "doc_id": "106682398",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — ''Business Responsibility and Sustainability Report for FY26'.",
+    "doc_id": "106687366",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR - Letter to the Shareholders/ Debentureholders of the Company.",
+    "doc_id": "106687371",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — report on Re-lodgement of Transfer Requests of Physical Shares.",
+    "doc_id": "106700246",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Apollo Tyres Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729105",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106729227",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106729244",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106729350",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106732289",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — report on Re-Lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106739412",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106741585",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Rajeev Kumar Sinha as Executive Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106741600",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106744145",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — cut-off date for postal ballot",
+    "doc_id": "106755901",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106767765",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106784554",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — report on re-lodgement of transfer requests of physical shares",
+    "doc_id": "106787669",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Resignation — Resignation of Mr Gaurav Kumar as Chief Financial Officer of the company w.e.f. October 06, 2026.",
+    "doc_id": "106808542",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Cessation — Cessation of Mr Gaurav Kumar as Chief Financial Officer of the company w.e.f. October 06, 2026.",
+    "doc_id": "106808553",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106808614",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — report on 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106817437",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106842230",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Apollo Tyres Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844488",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106844500",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — KMPs authorized to determine materiality of an event",
+    "doc_id": "106844510",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Mr Ravi Kumar Shingari as Chief Financial Officer of the company w.e.f. November 04, 2026.",
+    "doc_id": "106844554",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares.'.",
+    "doc_id": "106864847",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — cut-off date for Postal Ballot",
+    "doc_id": "106872032",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Report on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106887247",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Apollo Tyres makes and sells tyres for trucks and buses, passenger vehicles, light trucks, farm and off-highway vehicles and two-wheelers, under the Apollo and Vredestein brands. It sells to vehicle makers and, mostly, to the replacement market: 78% of H1 FY27 consolidated revenue was replacement and 22% OEM. By region, H1 FY27 revenue of about ₹15,400 crore was 69% India, 26% Europe (including the ReifenCom distribution business) and 5% other. By product it was 40% truck and bus, 37% passenger vehicle, 10% farm and off-highway, 7% light truck and 6% other. Trailing four-quarter sales were ₹30,445 crore, up from ₹26,744 crore, and the latest quarter's operating margin was 11%.",
+  "new": [
+   {
+    "name": "Andhra Pradesh PCR and TBR capacity expansion (₹5,800 crore)",
+    "kind": "capacity",
+    "what": "In early 2026 the board approved ₹5,800 crore of capex at the Andhra Pradesh plant, spread over FY27 to FY29. It adds about 10,500 passenger car tyres a day to an India car-tyre capacity of about 58,000, and 3,600 truck tyres a day to about 15,000. Management says India plants are running at 85% to 92% utilisation and that it would otherwise lose market share. The first capacity is expected around the end of FY27, with ramp-up through FY28 and the full benefit in FY30.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval announced on the Q3 FY26 call (February 2026); capacity addition filed 2026-02-04",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5800,
+     "target": "about 17%-18% of capacity to our India PCR capacity and about a 20%+ TBR addition; full benefit of these capexes will be there in FY'30",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue figure for the new capacity. The band below is my arithmetic on stated capacity shares and the revenue mix.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Passenger vehicles are 23% and truck & bus 52% of standalone revenue. Adding about 18% PCR and about 20% TBR capacity implies roughly 14% more standalone volume. Standalone is about 69% of consolidated sales, so the addition is roughly 10% of total sales if fully used.",
+    "earnings_effect": "Investment phase. The CFO says ROCE may dip in the short term but the stable-state target remains mid-teens. Net debt to EBITDA, 0.9x in September 2026, is expected to stay below the long-term goal of 2.0x even at the peak.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the Board of Directors in the recent meeting approved a INR 5,800 crores capex for our AP plant for expanding both the PCR and TBR capacities, spread over the next three financial years, that is FY'27, '28, and '29."
+     },
+     {
+      "doc": "T4",
+      "quote": "So our India capacity is a little short of 60,000, so let's say about 58,000 tyres per day, and we are adding 10,500; so we are adding about 17%-18% of capacity to our India PCR capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "The India capacity will probably, I think, start coming on stream towards the end of this year and then ramp up through FY '28."
+     }
+    ],
+    "watch": "Demand may slow from a high base just as capacity arrives, and capex per tonne has risen to about ₹17 crore, which could weigh on returns."
+   },
+   {
+    "name": "Hungary passenger-car tyre capacity expansion",
+    "kind": "capacity",
+    "what": "The Hungary plant is adding about 4,000 passenger car tyres a day, taking it from about 17,000 to 21,000. Production starts in H2 FY27. The added capacity also helps absorb the higher-end passenger car tyres previously made at the closed Enschede plant in the Netherlands.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Expansion announced earlier; on track to start production in FY27 (T5, T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Hungary would go up from about 17,000 car tyres to 21,000",
+     "market": null
+    },
+    "numbers_note": "Part of the roughly ₹500 crore of FY27 capex not spent in India, out of ₹3,500 crore total. No separate figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The expansion is about 23.5% more Hungary car-tyre capacity. Europe is 26% of consolidated revenue, and passenger car tyres are only part of Europe, so the addition is a low single-digit share of total sales.",
+    "earnings_effect": "Not stated separately. Management ties it to the European margin recovery and premiumisation; Europe's ultra-high-performance (UHP) tyre mix was 52% in Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So Hungary would go up from about 17,000 car tyres to 21,000."
+     },
+     {
+      "doc": "T2",
+      "quote": "the Hungary capacity is being expanded by 4,000 passenger car tyres per day"
+     }
+    ],
+    "watch": "The European market has been flat to negative, so the new capacity may not fill quickly."
+   },
+   {
+    "name": "European manufacturing restructuring: Enschede closure and shift to Hungary, India and outsourced agri",
+    "kind": "capacity",
+    "what": "The Netherlands (Enschede) plant stopped production in June 2026. Its products are moving to Hungary and India, and truck radial production has moved from Hungary to the Andhra Pradesh plant. High-end agri tyres, which no other Apollo plant can make, are now partly bought from two offtake partners. Management targets high-teens EBITDA margins for Europe, against 10.3% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Works council settlement in September 2025; production stopped end June 2026 (F034, T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we remain committed to building a European business capable of delivering high teen operating margins",
+     "market": null
+    },
+    "numbers_note": "Stated costs are in euros: about €55 million cash provision, a €43 million non-cash asset write-off and a €2.3 million exceptional item in Q2 FY27. No rupee conversion rate is given, so these are left out of the crore fields.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This changes margins, not sales. Agri was about 12% of European revenue, and some loss-making OE agri business may be given up.",
+    "earnings_effect": "Management expects higher European margins (high teens over the medium term) and a payback of about 2 years. Near term, it cost revenue in agri and truck tyres and trimmed Q2 FY27 European margin to 10.3%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Over the medium term, we remain committed to building a European business capable of delivering high teen operating margins."
+     },
+     {
+      "doc": "T5",
+      "quote": "Based on our expectations, the payback period should be about 2 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "And hopefully from next financial year, we should see largely stable operations in Europe"
+     }
+    ],
+    "watch": "Recovery has already taken longer than first expected. Agri and OHT supply is not stable until next year, and European demand remains weak."
+   },
+   {
+    "name": "Vredestein premium brand in India",
+    "kind": "product",
+    "what": "Apollo is selling its European premium brand Vredestein in India as an absolute premium brand at the top end of the passenger car market. It posted record volumes in Q2 and Q3 FY26 and was again cited as a growth driver in Q2 FY27. It is still small, at about 10,000 tyres a month.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Highest-ever India volumes reported in Q2 FY26 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the proportion of this premium will keep going up",
+     "market": null
+    },
+    "numbers_note": "Volume only: about 10,000 tyres a month out of 450,000 to 500,000 India passenger car tyres, about 2% of that volume.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is about 2% of India passenger car tyre volume. Passenger vehicles are 23% of standalone revenue, so even with a price premium it is well under 2% of total sales.",
+    "earnings_effect": "Not stated. It is positioned as premium within the company's premiumisation push.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "it's at a level of 10,000 tyres a month in a total mix of 4,50,000 to 5,00,000 but it continues to go up"
+     },
+     {
+      "doc": "P1",
+      "quote": "Premiumisation momentum sustained, driven by strong growth in larger-rim PCR tyres and Vredestein"
+     }
+    ],
+    "watch": "The volume is too small to matter to group results for several years."
+   },
+   {
+    "name": "OEM approvals for electric vehicle platforms",
+    "kind": "customer_class",
+    "what": "In Q1 FY27 the company said it secured OEM approvals and nominations that include multiple EV platforms. No customers, volumes or values are given.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures to size EV fitments.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Alongside securing several OEM approvals and nominations, including for multiple EV platforms, we expanded our replacement portfolio"
+     }
+    ],
+    "watch": "Nominations may not turn into material volumes, and OEM business is lower margin than replacement."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "New tyre approvals and engagements with leading OEMs",
+    "customer": "BMW, Mercedes-Benz, Mahindra, Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "On the innovation front, we further strengthened our product portfolio through new approvals and engagements with leading OEMs including BMW, Mercedes-Benz, Mahindra and Tata Motors."
+   },
+   {
+    "date": "2026-05-15",
+    "what": "Fresh passenger vehicle tyre approvals from OEMs",
+    "customer": "BMW, MINI, Genesis, KIA, Mahindra",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In passenger vehicle tyres, we secured fresh approval from leading OEMs, including BMW, MINI, Genesis, KIA and Mahindra."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-14",
+    "kind": "partnership",
+    "with": "BCCI (Indian cricket team)",
+    "what": "Lead title and jersey sponsorship of the Indian cricket team",
+    "opens": "Wider brand reach, especially in rural markets for car, two-wheeler and farm tyres. Management links it to faster replacement growth.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In a landmark move, Apollo Tyres has become the lead title and jersey sponsor of the Indian cricket team."
+   },
+   {
+    "date": "2026-08-07",
+    "kind": "partnership",
+    "with": "Unnamed offtake partners (two), located 'at the cusp of Asia and Europe'",
+    "what": "Contract supply of high-end agri tyres after the Enschede closure, covering about 20% to 25% of the European agri business",
+    "opens": "Keeps the high-end agri range supplied without building a plant.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So right now, we have identified an offtake partner."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp raw material inflation: the basket is up about 25%, with natural rubber near ₹300/kg, and a further mid-to-high single-digit rise expected in Q3 FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Since April 2026, raw material costs have increased by approximately 25%, making this one of the steepest and fastest cost inflation episodes we have experienced in many years."
+   },
+   {
+    "condition": "Industry-wide tyre price increases of 13% to 15%, followed by competitors",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And yeah, so till October end, we would have taken across as I said, across various categories between 13% to 15% and which is more or less in line with the industry trend."
+   },
+   {
+    "condition": "Strong Indian tyre demand helped by lower GST rates",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "The momentum was driven by a more positive demand environment in India, coupled with the added boost from the reduced GST rates for the industry."
+   },
+   {
+    "condition": "EU anti-dumping duty on Chinese tyres",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Clearly, Chinese were taking a certain amount of share at the lower end, which would feed into the Apollo brand volumes."
+   },
+   {
+    "condition": "Weak European tyre market",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Turning to Europe, the operating environment remained challenging during the quarter."
+   }
+  ],
+  "summary": "Apollo Tyres has no new business line. What is new is mostly capacity, footprint and industry conditions. The largest item is the ₹5,800 crore Andhra Pradesh expansion over FY27 to FY29, which adds about 18% to India car-tyre and 20% to truck-tyre capacity. By my arithmetic it could add around 10% to group sales once fully used in FY30, but it weighs on ROCE in the meantime. Hungary is adding about 4,000 car tyres a day, and the Enschede plant closed in June 2026, with production moved to Hungary, India and agri offtake partners. Management targets high-teens European margins, against 10.3% in Q2 FY27, but recovery is running late and agri supply is not stable until next year. Vredestein in India and EV platform approvals are small. Near-term earnings depend on industry conditions: raw material costs are up about 25% against price increases of 13% to 15%, which cut the consolidated EBITDA margin to 10.7%. Management expects raw material costs to peak around year-end, while Indian demand remains strong after the GST cut and BCCI sponsorship.",
+  "nothing_new_because": null
+ }
+}

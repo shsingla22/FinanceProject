@@ -1,0 +1,798 @@
+{
+ "symbol": "DEVYANI",
+ "stamp": "e8465751f91e6f0343c49052c381957e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:16",
+ "usage": {
+  "input": 102404,
+  "output": 13356,
+  "seconds": 106
+ },
+ "cost_usd": 0.676736,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5977.71,
+   "sales_prev_ttm_cr": 5240.71,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1519.43,
+   "sales_growth_latest_quarter": 0.10363537316143101,
+   "opm_pct": 15.29,
+   "industry": "Restaurants",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 416
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847304",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724366",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633263",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530342",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106496223",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839252",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715066",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106466369",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106467311",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Updates on Acquisition.",
+    "doc_id": "106483082",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Outcome of Board Meeting — Board meeting held on January 01, 2026.",
+    "doc_id": "106485402",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106485404",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Agreements — Agreements",
+    "doc_id": "106485406",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Press Release\".",
+    "doc_id": "106485409",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106485629",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Sustainability Report 2024-25",
+    "doc_id": "106489470",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"Press Release on Sustainability Report\".",
+    "doc_id": "106490776",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Updates on Acquisition.",
+    "doc_id": "106492060",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Devyani International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519114",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106519154",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519159",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Others — Others",
+    "doc_id": "106519194",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106519196",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106519206",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release\".",
+    "doc_id": "106519232",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'allotment of Equity Shares under Employees Stock Option Scheme of the Company'.",
+    "doc_id": "106528591",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106550651",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — additional acquisition of equity stake in Sky Gate Hospitality Private Limited.",
+    "doc_id": "106552917",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553878",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Scheme of Arrangement — Scheme of Amalgamation of wholly owned subsidiaries with and into the Company",
+    "doc_id": "106553893",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Update on Acquisition.",
+    "doc_id": "106562356",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106568710",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579477",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates - Change of Registered Office",
+    "doc_id": "106580448",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Devyani International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624231",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624238",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624240",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release\".",
+    "doc_id": "106624308",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Action(s) taken or orders passed — update on action(s) taken or orders passed",
+    "doc_id": "106660992",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement",
+    "doc_id": "106663533",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — update on acquisition.",
+    "doc_id": "106683629",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Devyani International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106714904",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release\".",
+    "doc_id": "106715082",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — voluntary strike-off of non-operational subsidiary of the Company",
+    "doc_id": "106757421",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 26, 2026.",
+    "doc_id": "106757912",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Scheme of Arrangement — Amended Scheme of Arrangement",
+    "doc_id": "106757915",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106763023",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106763064",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — disclosure under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106778037",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — intimation of ESG Rating.",
+    "doc_id": "106784781",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — the intimation of ESG Rating",
+    "doc_id": "106820332",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106838360",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Devyani International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839209",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press Release\".",
+    "doc_id": "106839267",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106873192",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Amalgamation/Merger — update on Scheme of Amalgamation",
+    "doc_id": "106873198",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873202",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'shifting of corporate office of the Company s Registrar to an Issue and Share Transfer Agent'.",
+    "doc_id": "106874622",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement",
+    "doc_id": "106874769",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — filing of Joint First Motion Application in relation to the proposed Scheme of Arrangement amongst Sapphire Foods India Limited and Devyani International Limited",
+    "doc_id": "106875989",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106877060",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Devyani International runs quick-service restaurants. It is the largest franchisee of Yum! Brands in India and Nepal, operating KFC and Pizza Hut, and it also runs KFC in Thailand and Nigeria, Costa Coffee and other franchised brands in India, and its own Indian brands Vaango and Biryani By Kilo (via the Sky Gate acquisition). At 30 September 2026 it had 1,923 stores in India and 2,325 globally. In H1 FY27, consolidated revenue was ₹3,100 crore. India contributed ₹2,094 crore (about two-thirds), of which KFC India was ₹1,327 crore (about 43%) and Pizza Hut India about ₹368 crore (about 12%). International contributed ₹1,032 crore (about one-third). Own brands were ₹193 crore (about 6%) and franchisee brands such as Costa about ₹110 crore (about 3.5%).",
+  "new": [
+   {
+    "name": "Merger with Sapphire Foods (the other large KFC and Pizza Hut franchisee in India)",
+    "kind": "acquisition",
+    "what": "Sapphire Foods is to be amalgamated into Devyani through a share swap of 177 Devyani shares for every 100 Sapphire shares. The appointed date is 1 April 2026. Management says the combined company will have more than 3,000 stores and about ₹8,000 crore of annualised turnover. It targets net annual synergies of ₹210–225 crore, from lower overheads, extra Yum! incentives and procurement savings. The merger brings Sapphire's KFC and Pizza Hut territories, such as Mumbai, under Devyani and ends the three-way decision-making between Yum!, Sapphire and Devyani that management blamed for Pizza Hut's weakness.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved by both boards on 1 January 2026; scheme amended 26 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we continue to remain optimistic about closing the merger process by the end of the current financial year; net synergies of approximately INR 210 crore to INR 225 crore a year, about 60% in the first year after approval and 100% within two years",
+     "market": "QSR segment at more than $25 billion within a food services market above $100 billion (T5); Redseer puts food services at about USD 90 billion, growing to USD 150 billion by FY31 (T1)"
+    },
+    "numbers_note": "The ₹8,000 crore figure is for the combined entity on an annualised basis, stated in January 2026. Devyani will also pay Yum! a one-time fee of ₹320 crore, which it says will be capitalised. Sapphire's standalone revenue is not stated separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A combined turnover of about ₹8,000 crore against Devyani's trailing ₹5,978 crore implies Sapphire adds roughly ₹2,000–2,400 crore. That is about 35–40% of Devyani's current sales.",
+    "earnings_effect": "Management states net synergies of ₹210–225 crore a year. That compares with Devyani's own H1 FY27 operating EBITDA (pre-Ind AS) of about ₹276 crore (₹151 crore in Q1 plus ₹125 crore in Q2). Management also targets a positive Pizza Hut brand contribution in year one and low double digits later. Against this sit the one-time ₹320 crore Yum! fee, integration costs, and a possible post-merger slowdown in store openings that management itself flags.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The merged entity will have more than 3,000 stores globally and a turnover of approximately INR 8,000 crore on an annualised basis, a portfolio of marquee brands, including KFC, Pizza Hut, Costa Coffee, Vaango, Biryani By Kilo, etc. and a pan-India distribution reach covering multiple formats."
+     },
+     {
+      "doc": "T4",
+      "quote": "the estimated annual merger synergies of approximately INR 210 crore to INR 225 crore will allow us a greater headroom to invest in India and grow the business."
+     },
+     {
+      "doc": "T1",
+      "quote": "In summary, we continue to remain optimistic about closing the merger process by the end of the current financial year."
+     }
+    ],
+    "watch": "NCLT and shareholder approvals are still pending. The first-motion application was filed only on 1 December 2026, after the exchange no-objection letters were received on 30 November 2026. The synergy figures and the Pizza Hut turnaround are so far only management targets."
+   },
+   {
+    "name": "Taking over technology, supply chain and Pizza Hut marketing from Yum!, plus an in-house tech platform",
+    "kind": "technology",
+    "what": "As part of the merger deal, Devyani will take over technology and supply-chain management for KFC and Pizza Hut from Yum!, and marketing and innovation for Pizza Hut. These are functions it has never run before. It is building a unified platform called DIL Commerce (own apps and web) with a core in-house team, outsourcing the build-out to Cognizant. It has hired a new CTO and a new CMO. Management sees this as a lever on delivery speed, pricing and innovation.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced with the merger in January 2026; Cognizant tie-up disclosed July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will be able to manage all the tech-related changes within our existing budgets, including whatever charges we pay to the Yum!",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is not a revenue line. The documents give no figure for its sales effect, and its cost is netted inside the ₹210–225 crore synergy estimate.",
+    "earnings_effect": "Management says the costs fit within existing budgets and are already netted in the synergies. It says the benefits will come a few quarters after the merger.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "For Pizza Hut, we will be taking over marketing and innovation, and we will be taking over technology and supply chain function as well."
+     },
+     {
+      "doc": "T3",
+      "quote": "In parallel, we are making strong progress on DIL Commerce, our unified technology platform designed to strengthen operational execution, deepen customer engagement and create a scalable digital backbone for future growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have decided to build a core team in-house and then outsource the buildout to Cognizant Technologies."
+     }
+    ],
+    "watch": "Devyani has never run technology, supply chain or brand marketing, and management admits it has been weak on technology."
+   },
+   {
+    "name": "Biryani By Kilo and Sky Gate Indian-food brands",
+    "kind": "acquisition",
+    "what": "Devyani acquired about 80.7% of Sky Gate Hospitality (Biryani By Kilo, Goila Butter Chicken) in June 2025. It bought the remaining ~11.4% for about ₹57.5 crore in March 2026, and the NCLT approved Sky Gate's amalgamation into Devyani in November 2026. Biryani By Kilo has moved from losses to near double-digit brand contribution. It is adding a small, lower-capex BBK Express format (26 stores) and testing dine-in, airport and sattvik vegetarian offers. Management wants it to become a ₹1,000 crore brand.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Subsidiary from 10 June 2025; wholly owned from 7 March 2026",
+    "numbers": {
+     "revenue_cr": 95,
+     "revenue_period": "Q2 FY27 (own brands portfolio: Vaango plus Biryani By Kilo)",
+     "share_of_sales_pct": 6.3,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our objective is to make sure that this brand gets to INR 1,000 crore brand in the next few years; brand contribution of about 14%-15% in the short to medium term",
+     "market": "Biryani category of INR 30,000 crore to INR 40,000 crore, organised and unorganised; the largest brand is about INR 300-350 crore"
+    },
+    "numbers_note": "The ₹95 crore includes Vaango; Biryani By Kilo's standalone revenue is not stated. The share of 6.3% is ₹95 crore against Q2 sales of ₹1,519 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹1,000 crore target is about 17% of today's ₹5,978 crore trailing sales, and roughly 12% of a merged ₹8,000+ crore base. Today the whole own-brands portfolio runs at about ₹380 crore a year.",
+    "earnings_effect": "Own brands earned a 9.4% brand contribution margin in Q2, below the 13% consolidated level, after earlier losses. Management targets 14–15% and notes the brand pays no royalty.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "our objective is to make sure that this brand gets to INR 1,000 crore brand in the next few years."
+     },
+     {
+      "doc": "T1",
+      "quote": "As a result, our Own Brands portfolio posted a revenue of INR 95 crore, nearly 11% higher year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "in the short to medium term, our objective is to get Biryani By Kilo brand contribution to about 14%-15% level."
+     }
+    ],
+    "watch": "Revenue is growing only about 11% a year from a ₹95 crore quarterly base, so a ₹1,000 crore brand needs a large step-up that has not been shown."
+   },
+   {
+    "name": "KFC global initiatives for India: 'Kwench' beverages, sauces and boneless chicken",
+    "kind": "product",
+    "what": "Yum!'s global KFC push into beverages (the Kwench sub-brand), sauces and boneless snacking is to be brought to India. Devyani says the Kwench product and capex work is mostly done and a test launch is being planned. Sauces and boneless chicken would follow once Kwench is established.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed in the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, store or capex figures for these launches.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "One is on the beverages, there is a sub-brand called “Kwench”, and we are already discussing in India to experiment with “Kwench”."
+     },
+     {
+      "doc": "T2",
+      "quote": "So “Kwench”, I would say, most of the homework is done from a capex perspective and from product optimization perspective."
+     }
+    ],
+    "watch": "There is no test launch date yet, and the November 2026 call did not mention it."
+   },
+   {
+    "name": "Sanook Kitchen (Thai/Asian food brand)",
+    "kind": "product",
+    "what": "Devyani opened its first Sanook Kitchen outlet, a Thai and Asian food brand, in Gurgaon, where it is the sole India franchisee. In the same period it discontinued another trial brand, Tea Live, after testing it in India and Thailand.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Quarter ended December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It has a single outlet and no stated plan. It sits inside franchisee brands, which earned about ₹55 crore of sales in Q2.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also launched our first Sanook Kitchen outlet in Gurgaon."
+     }
+    ],
+    "watch": "This is an unproven single-store concept, and the company has just closed a similar trial brand (Tea Live)."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-01",
+    "kind": "acquisition",
+    "with": "Sapphire Foods India Limited",
+    "what": "Scheme of arrangement to merge Sapphire into Devyani through a share swap",
+    "opens": "Sapphire's KFC and Pizza Hut territories, scale of more than 3,000 stores, and single decision-making on Yum! brands in India",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "the Transferee Company shall issue and allot 177 (One Hundred Seventy Seven) fully paid up equity shares of Re. 1/- each of the Transferee Company for every 100 (One Hundred) fully paid up equity shares of Rs. 2/- each held by shareholders of the Transferor Company."
+   },
+   {
+    "date": "2026-01-06",
+    "kind": "licence",
+    "with": "Yum! Brands",
+    "what": "Revised arrangement tied to the merger: Devyani takes over technology and supply chain, plus Pizza Hut marketing and innovation, with 10-year incentives, flexibility on Pizza Hut store numbers, and a one-time fee",
+    "opens": "Control of functions previously run by Yum!",
+    "value_cr": 320,
+    "doc": "T5",
+    "quote": "So Avi, INR320 crore, the fee that we are going to be paying to Yum, that is a onetime payment, whereas synergies will accrue year after year for the entire whatever lifespan of the business."
+   },
+   {
+    "date": "2026-03-07",
+    "kind": "acquisition",
+    "with": "Promoters/founders of Sky Gate Hospitality",
+    "what": "Purchase of the remaining ~11.4% of Sky Gate (Biryani By Kilo, Goila Butter Chicken), making it wholly owned",
+    "opens": "Full ownership of Devyani's Indian-food brand platform",
+    "value_cr": 57.5,
+    "doc": "F021",
+    "quote": "the Company has completed the acquisition of additional ~ 11.4% equity stake in Sky Gate from the Promoters/ Founders of Sky Gate for total consideration of ~ Rs. 57.5 crore and hence Sky Gate has become a wholly-owned subsidiary of the Company w.e.f. March 7, 2026."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "technology_tie_up",
+    "with": "Cognizant Technologies",
+    "what": "Outsourced build-out of Devyani's own technology stack (apps, web, platform)",
+    "opens": "In-house digital capability ahead of taking over technology from Yum!",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we have decided to build a core team in-house and then outsource the buildout to Cognizant Technologies."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commercial LPG prices have roughly doubled year on year after the Middle East conflict and earlier supply shortages",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "LPG availability has normalized, but the prices are nearly double as compared to the previous year."
+   },
+   {
+    "condition": "Steep state minimum-wage increases, especially in Karnataka, Kerala, Andhra and Telangana",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Several states have announced steep minimum wage hike, further compounding the margin pressure."
+   },
+   {
+    "condition": "Food inflation and rising interest rates squeezing household budgets and pushing QSR players toward value pricing",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With food inflation firming and interest rates beginning to rise, we expect discretionary spending to stay under pressure as our peers have also already indicated."
+   },
+   {
+    "condition": "Organised food service expected to grow far faster than the unorganised market",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Within this, the organized players are expected to grow at 17% to 18% per annum, against just 3% to 4% for the unorganized market, a good tailwind for a company of our scale."
+   },
+   {
+    "condition": "Nationwide food-safety inspection drive disrupting store operations",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "A heightened inspection drive from the food authorities across the country disrupted store operations during the inspections."
+   }
+  ],
+  "summary": "The big new thing at Devyani is the pending merger with Sapphire Foods. Management says it creates a business of about ₹8,000 crore annual turnover and more than 3,000 stores, roughly 35–40% more sales than Devyani's current ₹5,978 crore, with targeted net synergies of ₹210–225 crore a year. Those synergies are large against Devyani's own H1 FY27 operating EBITDA of about ₹276 crore. Alongside the merger, Devyani is taking over technology, supply chain and Pizza Hut marketing from Yum!, building its own tech platform with Cognizant, and paying Yum! a one-time ₹320 crore fee. The second new line is Indian food through Biryani By Kilo. It turned profitable at brand level after acquisition, is now wholly owned, and sits in an own-brands portfolio running at about ₹95 crore a quarter (about 6% of sales); management targets a ₹1,000 crore brand. Smaller items are planned KFC beverage, sauce and boneless launches and a one-outlet Sanook Kitchen test. The merger has CCI and stock-exchange clearance, and the first-motion application was filed on 1 December 2026, but NCLT and shareholder approvals, the synergies and the Pizza Hut turnaround are all still unproven. Near-term earnings face LPG, wage and food-cost inflation and weak discretionary demand.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,900 @@
+{
+ "symbol": "TITAGARH",
+ "stamp": "f16d4ba4a211a1198eac34549a3c4824",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:23",
+ "usage": {
+  "input": 44642,
+  "output": 15313,
+  "seconds": 118
+ },
+ "cost_usd": 0.484828,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3265.0,
+   "sales_prev_ttm_cr": 3386.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 793.0,
+   "sales_growth_latest_quarter": -0.007509386733416723,
+   "opm_pct": 13.0,
+   "industry": "Railway Wagons",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 556
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862813",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749491",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653933",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540804",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106453331",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858362",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744252",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106443039",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Presentation on Strategic Plan and Outlook'.",
+    "doc_id": "106443069",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — TITAGARH RAIL SYSTEMS LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443145",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106470625",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Press Release — a press release dated December 20, 2025, titled \"Titagarh Rolls Out the 1st Trainset of Ahmedabad Metro - Hon ble Chief Minister of Gujarat, Shri Bhupendrabhai Patel visited the plant of Titagarh in Kolkata to receive the train\".",
+    "doc_id": "106473197",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 31, 2025.",
+    "doc_id": "106484411",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106484432",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Titagarh and ABB sign Agreement to deliver propulsion for 25kV Metro. Framework includes Transfer of Technology for TCMS for 25kV Driverless metro and transfer of manufacturing of converters and Traction Motors under the Make in India policy of the Government of India\".",
+    "doc_id": "106508470",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106528737",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534945",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106534949",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Statement of Deviation(S) Or Variation(S) In Utilisation of Funds Raised Through Preferential Issue",
+    "doc_id": "106534980",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Intimation Regarding Sale/Transfer/Disposal Of A Business Unit Of Overseas Associate Company",
+    "doc_id": "106550668",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026. for formation of Joint Venture Company with Bharat Heavy Electricals Limited and others",
+    "doc_id": "106561392",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106570426",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106572498",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573035",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Press Release issued by Titagarh Naval Systems Limited, a wholly owned subsidiary of the Company\".",
+    "doc_id": "106580921",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-19",
+    "title": "Press Release — a press release dated April 19, 2026, titled \"Titagarh Naval Systems Limited (a wholly owned subsidiary of Titagarh Rail Systems Limited) Launches Fourth Diving Support Craft A23 (YARD 328) for Indian Navy\".",
+    "doc_id": "106593685",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Statement of Deviation(S) Or Variation(S) In Utilisation of Funds Raised Through Preferential Issue",
+    "doc_id": "106621947",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Outcome of Board Meeting — TITAGARH RAIL SYSTEMS LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106650375",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — declaration of dividend for the financial year 2025-26",
+    "doc_id": "106650379",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Titagarh Rail Systems Limited and TuTr Hyperloop, an IIT Madras-incubated deep-tech startup pioneering indigenous Hyperloop technologies enter into a strategic collaboration agreement to advance indigenous Hyperloop Technology for India's First Hyperloop-Enabled Freight Mobility Solutions\".",
+    "doc_id": "106684814",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated July 02, 2026, titled -Titagarh Naval Systems Limited (a wholly owned subsidiary of Titagarh Rail Systems Limited) Launches Fifth & Final Diving Support Craft A24 (YARD 329) for Indian Navy\".",
+    "doc_id": "106721040",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — TITAGARH RAIL SYSTEMS LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740134",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106740158",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106740885",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106750239",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated August 21, 2026, titled \"Titagarh Rail Systems Inaugurates New Design and Operations Centre at Uttarpara, WB, Advancing the Vision of Hon ble Chief Minister Shri Suvendu Adhikari Ji, in the Presence of Shri Tapas Roy, Hon ble Minister of Industry & Commerce, and Sh",
+    "doc_id": "106753189",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates - Signing of Memorandum of Undertaking",
+    "doc_id": "106757777",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Change in Management — restructuring in Management",
+    "doc_id": "106771300",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 07, 2026.",
+    "doc_id": "106773440",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Communication to Shareholders w.r.t. Tax Deduction at Source on Dividend Payout",
+    "doc_id": "106774784",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — letters sent to shareholders in pursuant to Regulation 36(1)(b) and 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106775301",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Signing of Joint Venture Agreement with Bharat Heavy Electricals Ltd",
+    "doc_id": "106780678",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Titagarh Rail Systems and Bharat Heavy Electricals Limited Sign Contract for Long-Term Maintenance of Vande Bharat Sleeper Trainsets\".",
+    "doc_id": "106781083",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106832902",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — TITAGARH RAIL SYSTEMS LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854485",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106864980",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Titagarh Naval Systems Limited delivers DSC A21 to the Indian Navy at Naval Dockyard, Mumbai\".",
+    "doc_id": "106868651",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Titagarh Rail Systems bags new order from JSW for 181 BFNSM1 wagons and 3 BVCM wagons; Gets approval to manufacture auto carrier wagons expanding its product offering\".",
+    "doc_id": "106868732",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Activation of Comprehensive Annual Maintenance Contract for Pune Metro Rail Project",
+    "doc_id": "106876036",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Titagarh-Built Diving Support Craft (DSC A21) Inducted into the Indian Navy Fleet\".",
+    "doc_id": "106881853",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Titagarh Rail Systems makes railway rolling stock in India. It builds freight wagons for Indian Railways and private customers (Freight Rail Systems), metro coaches and Vande Bharat trains with propulsion parts and maintenance services (Passenger Rail Systems), and naval and other vessels through its wholly owned subsidiary Titagarh Naval Systems. In Q2 FY27 standalone revenue was ₹772.81 crore: freight ₹472.63 crore (61.16%) and passenger ₹300.18 crore (38.84%). For FY26 the split was 82.84% freight and 17.16% passenger. Consolidated sales for the four quarters to Sep 2026 were ₹3,265 crore, slightly down from ₹3,386 crore, because freight revenue fell while passenger revenue grew.",
+  "new": [
+   {
+    "name": "Metro coaches (Passenger Rail Systems) scaling up",
+    "kind": "business_line",
+    "what": "The passenger rail business, mainly metro coaches, has become the growth engine. In Q2 FY27 the company invoiced 51 metro cars and booked its highest-ever quarterly passenger revenue of ₹300.18 crore, against ₹122.21 crore a year earlier. Passenger rail rose from 15.50% of standalone revenue a year ago to 38.84%, and the metro order book is about ₹4,758 crore. This is the main shift in the company's mix away from wagons.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Passenger rolling stock was built up after the 2015 Firema acquisition. The ramp is visible from FY26 (63 metro coaches produced, against 12 in FY25).",
+    "numbers": {
+     "revenue_cr": 300.18,
+     "revenue_period": "Q2 FY27 (standalone segment revenue)",
+     "share_of_sales_pct": 38.84,
+     "growth_pct": 146,
+     "order_book_cr": 4758,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Metro production 200–220 coaches in FY27; ~275–300 in FY28; 500 capacity by FY30E",
+     "market": "Combined identified pipeline opportunity of ~ ₹ 16,365 cr across three regions"
+    },
+    "numbers_note": "Revenue, share and growth are for the whole Passenger Rail segment, standalone. The ₹4,758 crore order book is metro only. The whole passenger order book is about ₹10,801 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Passenger rail is already 38.84% of Q2 FY27 standalone revenue (₹300.18 crore of ₹772.81 crore). Management targets freight falling to 40-50% of revenue in FY28 and 30-40% in FY30, which implies passenger and other businesses making up most of the rest.",
+    "earnings_effect": "Higher margin than wagons. Passenger rail EBIT margin was 16.75% in Q2 FY27, against 10.99% for freight, and overall EBIT margin rose to 13.23% from 11.66% a year earlier.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PRS revenue (₹ Cr) – more than doubled year-on-year"
+     },
+     {
+      "doc": "P1",
+      "quote": "Rolling-stock order book: 9,144 wagons + 1,721 coaches incl. Vande Bharat"
+     },
+     {
+      "doc": "P1",
+      "quote": "A breakthrough quarter: record Passenger Rail performance, landmark partnerships and a strong, diversified order book"
+     }
+    ],
+    "watch": "Producing about 200 coaches in FY27 needs a sharp step-up from 51 cars in Q2, and the growth depends on new metro tenders being converted from the pipeline."
+   },
+   {
+    "name": "Vande Bharat sleeper trainset manufacturing",
+    "kind": "product",
+    "what": "The company is building Vande Bharat sleeper trainsets (16-car, 160 kmph, KAVACH-compliant) with BHEL. Titagarh holds 51% and handles car body, coach assembly and interiors, and BHEL holds 49% and handles propulsion. The order book was 1,280 Vande Bharat coaches at June 2026, and mainline (Vande Bharat) orders are about ₹5,469 crore. This takes the company into mainline Indian Railways passenger trains, beyond metro.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Earlier disclosures dated 2 March 2023 and 11 April 2023. The prototype is due for testing by Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 5469,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Production ramp-up to 192 coaches in FY28 and 384 coaches in FY30",
+     "market": null
+    },
+    "numbers_note": "The ₹5,469 crore is the mainline (Vande Bharat) part of the passenger order book at 30 Sep 2026, including orders booked later.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹5,469 crore order book covers about 1,280 coaches. At 192 coaches in FY28, rising toward 384 in FY30, the yearly billing implied by the order book is roughly ₹800–1,600 crore, against current sales of ₹3,265 crore. That is about a quarter of today's sales, and a smaller share if the rest of the company grows.",
+    "earnings_effect": "Not stated. No revenue yet, and the business is in its investment and prototype phase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Prototype train on track to be ready for testing by Q4 FY27"
+     },
+     {
+      "doc": "P1",
+      "quote": "TRSL (51%): car body fabrication, coach assembly and interiors;"
+     },
+     {
+      "doc": "P2",
+      "quote": "Order book of 491 metro coaches and 1,280 Vande Bharat coaches,"
+     }
+    ],
+    "watch": "Revenue depends on the prototype passing testing and on production ramping to 192 coaches in FY28, years after the 2023 award."
+   },
+   {
+    "name": "Vande Bharat maintenance JV with BHEL",
+    "kind": "partnership",
+    "what": "A 50:50 company with BHEL, under a joint venture agreement signed 15 September 2026, will maintain 80 Vande Bharat sleeper trainsets for 35 years. Depots are at Shakur Basti (Delhi) and Jogeshwari (Mumbai). Titagarh's share of the JV order book is about ₹7,000 crore. This gives the company a long-term, recurring maintenance income stream.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Board approval 19 March 2026; JV agreement 15 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 7000,
+     "order_value_cr": null,
+     "capex_cr": 0.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹7,000 crore is Titagarh's share of the JV order book. The JV's initial paid-up capital is ₹50 lakh, or ₹0.5 crore. The documents do not say whether JV revenue will be consolidated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹7,000 crore spread over 35 years is about ₹200 crore a year, roughly 6% of current sales. However, it sits in a 50:50 JV, and maintenance can only start once trainsets are delivered, which is not before FY28.",
+    "earnings_effect": "Not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "TRSL share of JV order book ~₹7,000 Cr"
+     },
+     {
+      "doc": "F035",
+      "quote": "with shareholding in equal proportion i.e. 50% each to undertake maintenance of 80 Vande Bharat Trainsets"
+     }
+    ],
+    "watch": "Income depends on trainsets being built and delivered first, and how the JV's results reach Titagarh's accounts is not stated."
+   },
+   {
+    "name": "Forged wheels JV with Ramkrishna Forgings",
+    "kind": "capacity",
+    "what": "A 49%-owned JV is building a forged railway wheel plant in Chennai with capacity of 228,000 wheels a year. The company describes it as Asia's second largest. Trial production has started, 300 trial wheels are under inspection by Indian Railways, and commercial production is due from about December 2026. Titagarh's share of the JV order book is about ₹6,326 crore.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LOA from Indian Railways received earlier. Trial production in 2026; commercial production expected Nov/Dec 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 6326,
+     "order_value_cr": null,
+     "capex_cr": 2181,
+     "target": "~20,000–25,000 wheels expected to be supplied in FY27; ~80k in FY28E; ~2.05 lakh p.a. by FY30E",
+     "market": null
+    },
+    "numbers_note": "₹2,181 crore is the JV's total project cost across two phases, not Titagarh's own capex. ₹532.65 crore of equity has been put in by both partners. Changed since Q1: the project cost was 'around ₹2,000 crores' and equity '₹500 crores'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a 49% JV carried as an equity-accounted investment (₹250.73 crore on the consolidated balance sheet), so its sales would not add to Titagarh's reported sales. The documents give no revenue figure for it.",
+    "earnings_effect": "Investment phase. It contributes through share of JV profit or loss. The consolidated cash flow shows 'Share of Loss of an Associate and Joint Ventures' of ₹1.24 crore in H1 FY27, which covers all associates and JVs.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "300 trial wheels produced and under inspection by Indian Railways; approval expected shortly."
+     },
+     {
+      "doc": "P1",
+      "quote": "The JV will establish Asia’s 2nd largest manufacturing plant in India to produce 228,000 forged wheels per annum."
+     }
+    ],
+    "watch": "Indian Railways approval of the trial wheels and the ramp from 2,000–3,000 to 4,000–5,000 wheels a month are still to be proven."
+   },
+   {
+    "name": "Propulsion systems and locomotive traction motors",
+    "kind": "technology",
+    "what": "The company signed an agreement with ABB for 25kV metro propulsion, including transfer of technology for the train control system (TCMS) and local manufacture of converters and traction motors. It became an approved Indian Railways vendor for 3-phase locomotive traction motors, with capacity of 1,200 a year, and won its first traction-motor order from Chittaranjan Locomotive Works (CLW). The propulsion and components order book is about ₹250 crore. This moves the company into the electrical heart of trains, which it previously bought in.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "ABB agreement 27 January 2026; vendor approval 19 August 2026; first traction-motor LOA 18 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 250,
+     "order_value_cr": 65.38,
+     "capex_cr": null,
+     "target": "Propulsion: Prototype (FY27E), Limited Series Production (FY28E), Full Production including internal use (FY30E)",
+     "market": null
+    },
+    "numbers_note": "The ₹65.38 crore CLW order includes GST.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹250 crore propulsion order book is about 7.7% of one year's sales, but it will be delivered over several years. The first motor order of ₹65.38 crore is about 2% of sales of ₹3,265 crore.",
+    "earnings_effect": "Not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Titagarh and ABB sign Agreement to deliver propulsion for 25kV Metro."
+     },
+     {
+      "doc": "F039",
+      "quote": "The order is valued at ₹65.38 crores (Incl. GST)."
+     }
+    ],
+    "watch": "Propulsion is still at prototype stage, and the motor business depends on winning further Indian Railways tenders."
+   },
+   {
+    "name": "Wagon leasing",
+    "kind": "business_line",
+    "what": "In February 2026 the company was registered as a Wagon Leasing Company under the Indian Railways scheme, which lets it own wagons and lease them out. Its first contract, from Balmer Lawrie, leases 2 BFNS rakes for 10 years.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Licence signed 9 February 2026; first LOI 24 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 44.41,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹44.41 crore includes GST and is spread over 10 years.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹44.41 crore over 10 years is about ₹4.4 crore a year, around 0.1% of sales. The documents give no wider target.",
+    "earnings_effect": "Not stated. Owning leased wagons would tie up capital on the balance sheet.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Company and marks its entry into the wagon leasing segment."
+     },
+     {
+      "doc": "F015",
+      "quote": "The order is valued at ₹44.41 Crores (incl. of GST)."
+     }
+    ],
+    "watch": "There is only one small contract so far, and the documents show no further plan or capital commitment."
+   },
+   {
+    "name": "Rail Borne Maintenance Vehicles (safety and signalling)",
+    "kind": "product",
+    "what": "The company won its first order in Safety and Signalling Systems: design, manufacture and maintenance of 62 Rail Borne Maintenance Vehicles for Indian Railways. These are self-propelled machines used to maintain track and overhead equipment.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LOA dated 17 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is not given in the excerpt of the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value, target or capacity for this product.",
+    "earnings_effect": "Not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "This maiden order marks a significant strategic milestone for TRSL, signalling the Company’s successful entry into a high-value, technology-driven and safety-critical segment."
+     }
+    ],
+    "watch": "The product has not yet been delivered, and the order's size is undisclosed."
+   },
+   {
+    "name": "Falta shipyard brownfield expansion",
+    "kind": "capacity",
+    "what": "Titagarh Naval Systems, which took over the shipbuilding business from 1 January 2026, is expanding the Falta shipyard. The project costs about ₹610 crore and has in-principle government capital assistance of about ₹129 crore. It aims at Navy, Coast Guard, ONGC and export work, including vessels up to 120 m and e-tugs. The shipbuilding order book is about ₹449 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "In-principle approval April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 449,
+     "order_value_cr": null,
+     "capex_cr": 610,
+     "target": null,
+     "market": "targeting opportunities with ONGC, IWAI, Indian Navy, Coast Guard, and Sagarmala"
+    },
+    "numbers_note": "The subsidy of ₹1,28,89,06,006 equals ₹128.89 crore. The Q1 deck had said capex of ~₹600 crore and ₹169 crore of assistance; the Q2 deck gives ~₹610 crore and ~₹129 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹449 crore order book is about 14% of one year's sales, spread over several years. Further growth depends on an export order that is still under discussion.",
+    "earnings_effect": "Not stated. The business is in an investment phase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Setting up Brownfield Shipyard at Falta with a total project cost of ~ Rs 610 crores"
+     },
+     {
+      "doc": "F018",
+      "quote": "The said project is eligible for Capital Assistance (subsidy) of up to ₹1,28,89,06,006"
+     }
+    ],
+    "watch": "The subsidy is only in-principle, and the major export order is still in 'advanced discussions'."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-15",
+    "what": "35-year maintenance of 80 Vande Bharat sleeper trainsets through the 50:50 JV with BHEL (Titagarh's share)",
+    "customer": "Indian Railways (via JV with BHEL)",
+    "value_cr": 7000,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "TRSL share of JV order book ~₹7,000 Cr"
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Additional 4,955 BOXNHL wagons under the option clause of an existing contract, valued at ₹1,716.90 crore plus GST",
+    "customer": "Ministry of Railways",
+    "value_cr": 1716.9,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "an additional quantity of 4,955 BOXNHL wagons valued at INR 1716.90 crores plus GST, has been ordered on the Company on the same price, terms and conditions as per the original contract."
+   },
+   {
+    "date": "2026-03-27",
+    "what": "720 wagons",
+    "customer": "JSW Port Logistics Private Limited",
+    "value_cr": 226.35,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "The order is valued at ₹226.35 Crores (exclusive of G.S.T)."
+   },
+   {
+    "date": "2026-12-01",
+    "what": "Comprehensive Annual Maintenance Contract for 34 metro rakes delivered to Pune Metro",
+    "customer": "Maharashtra Metro Rail Corporation Limited",
+    "value_cr": 82.31,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "The total contract value of the award is ₹82.31 crore (inclusive of GST and applicable present value factor)."
+   },
+   {
+    "date": "2026-11-18",
+    "what": "3-phase traction motors for WAG-9 locomotives, the first order in this segment",
+    "customer": "Chittaranjan Locomotive Works",
+    "value_cr": 65.38,
+    "new_segment": true,
+    "doc": "F039",
+    "quote": "The order is valued at ₹65.38 crores (Incl. GST)."
+   },
+   {
+    "date": "2026-03-24",
+    "what": "Lease of 2 BFNS rakes for 10 years, the first wagon leasing contract",
+    "customer": "Balmer Lawrie & Co. Ltd.",
+    "value_cr": 44.41,
+    "new_segment": true,
+    "doc": "F015",
+    "quote": "The order is valued at ₹44.41 Crores (incl. of GST)."
+   },
+   {
+    "date": "2025-12-17",
+    "what": "62 Rail Borne Maintenance Vehicles, the first Safety and Signalling Systems order",
+    "customer": "Indian Railways",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "secured its first order under the Safety and Signalling Systems from Indian Railways"
+   },
+   {
+    "date": "2026-11-23",
+    "what": "181 BFNSM1 wagons and 3 BVCM wagons, plus approval to make auto carrier wagons",
+    "customer": "JSW",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "Titagarh Rail Systems bags new order from JSW for 181 BFNSM1 wagons and 3 BVCM wagons"
+   }
+  ],
+  "order_book": {
+   "value_cr": 15369,
+   "as_of": "2026-09-30 (including orders booked subsequently); about ₹28,695 crore including Titagarh's share of the JVs",
+   "doc": "P1",
+   "quote": "Standalone incl. WOS ~₹15,369 Cr"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-15",
+    "kind": "joint_venture",
+    "with": "Bharat Heavy Electricals Limited",
+    "what": "50:50 company to maintain 80 Vande Bharat sleeper trainsets for 35 years",
+    "opens": "Long-term, recurring train maintenance income",
+    "value_cr": 7000,
+    "doc": "F035",
+    "quote": "Heavy Electricals Limited for Vande Bharat Trainset Maintenance"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Ramkrishna Forgings Limited",
+    "what": "49%-owned forged wheel plant in Chennai with capacity of 228,000 wheels a year",
+    "opens": "Railway wheel manufacturing, a business the company was not in",
+    "value_cr": 6326,
+    "doc": "P1",
+    "quote": "The Company holds 49 % stake in the Joint Venture."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "technology_tie_up",
+    "with": "ABB",
+    "what": "Propulsion for 25kV metro, with transfer of technology for TCMS and local manufacture of converters and traction motors",
+    "opens": "In-house propulsion and traction electronics",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Titagarh and ABB sign Agreement to deliver propulsion for 25kV Metro."
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "mou",
+    "with": "Siemens",
+    "what": "Non-binding MoU to evaluate international metro rolling stock projects, case by case",
+    "opens": "Possible export metro work",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "signed a non-binding Memoranda of Understanding with Siemens, to jointly evaluate and explore international metro rolling stock opportunities, on a case-to-case basis."
+   },
+   {
+    "date": "2026-02-09",
+    "kind": "licence",
+    "with": "Ministry of Railways (Railway Board)",
+    "what": "Registration as a Wagon Leasing Company",
+    "opens": "Owning and leasing wagons",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Company and marks its entry into the wagon leasing segment."
+   },
+   {
+    "date": "2026-07-02",
+    "kind": "partnership",
+    "with": "TuTr Hyperloop (IIT Madras-incubated startup)",
+    "what": "Strategic collaboration on indigenous hyperloop technology for freight",
+    "opens": "Early-stage hyperloop freight technology",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "enter into a strategic collaboration agreement to advance indigenous Hyperloop Technology for India's First Hyperloop-Enabled Freight Mobility Solutions"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The planned expansion of the Indian Railways wagon fleet leaves a large gap still to be bought.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Wagon fleet to go from 3 lakh in FY2022 to 6 lakh by FY2030."
+   },
+   {
+    "condition": "Wagon output is limited by how fast Indian Railways issues tenders. Dispatches are about 400 a month against capacity of 1,000 a month, and freight revenue fell from ₹666.11 crore to ₹472.63 crore year on year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Ramp-up to full capacity is gated by the pace of Indian Railways tender issuance, not by capability."
+   },
+   {
+    "condition": "Railway capital spending is at a record level.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Highest-ever Railways budget in India's history — ₹2.78L crore in FY27"
+   },
+   {
+    "condition": "Policy now allows private ownership and leasing of wagons.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "leasing and private ownership of wagons and freight terminals encouraged."
+   },
+   {
+    "condition": "New high-speed rail corridors are being planned. The company has no order in this segment and treats it as a future opportunity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "DPRs for 6 of 7 new corridors already submitted to Ministry of Railways"
+   }
+  ],
+  "summary": "The five call-transcript filings contain only cover letters, so this reading rests on the two presentations and the year's exchange filings. The biggest change is the shift from wagons to passenger trains. Passenger rail, mainly metro, reached a record ₹300.18 crore in Q2 FY27, 38.84% of standalone revenue against 15.50% a year earlier, with an EBIT margin of 16.75% against 10.99% for wagons. That shift is lifting margins and offsetting a weak freight quarter. Coming behind it are Vande Bharat sleeper trains (about ₹5,469 crore of orders, prototype due by Q4 FY27, 192 coaches targeted in FY28) and a 35-year Vande Bharat maintenance JV with BHEL (Titagarh's share about ₹7,000 crore). Smaller new lines are a 49% forged-wheel JV starting commercial production around December 2026, propulsion and locomotive traction motors (first ₹65.38 crore order, with ABB technology), wagon leasing, rail maintenance vehicles, and a Falta shipyard expansion. Together these could make non-wagon business more than half of sales within about three years if management's targets are met, but Vande Bharat output, wheel approvals and propulsion are all still unproven. The JVs may also add to profit through equity share rather than to reported sales.",
+  "nothing_new_because": null
+ }
+}

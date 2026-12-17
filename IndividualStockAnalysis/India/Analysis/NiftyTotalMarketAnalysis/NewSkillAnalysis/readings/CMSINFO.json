@@ -1,0 +1,674 @@
+{
+ "symbol": "CMSINFO",
+ "stamp": "8346a34f23b00dc6447c7d435fa680f9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:23:41",
+ "usage": {
+  "input": 126911,
+  "output": 15257,
+  "seconds": 122
+ },
+ "cost_usd": 0.812784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2536.0,
+   "sales_prev_ttm_cr": 2436.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 650.0,
+   "sales_growth_latest_quarter": 0.0673234811165846,
+   "opm_pct": 26.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 929
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865014",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742562",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630011",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539377",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106436983",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859891",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736141",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106484515",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Ms Vidya Krishnan as Independent Director of the company w.e.f. January 02, 2026.",
+    "doc_id": "106486083",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"CMS wins landmark RS.1000 Cr SBI integrated cash solutions contract for approx. 5000 ATMs\" which is self-explanatory.",
+    "doc_id": "106489904",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"India s consumption broadens beyond Metros as cash usage remains resilient in CY 25:CMS Report\" which is self-explanatory.",
+    "doc_id": "106509167",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — CMS Info Systems Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106532805",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"CMS Info Systems reports Q3 FY26 performance Services Revenue QoQ growth of 4%, SBI order win of Rs. 1,000 Cr\".",
+    "doc_id": "106532817",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Allotment of shares under CMS Employees Stock Option Plan 2016 of CMS Info Systems Limited",
+    "doc_id": "106550661",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — an update on acquisition of Securens Systems Private Limited.",
+    "doc_id": "106553112",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — acquisition of underlying operating assets pertaining to the ATM Management solutions business of Financial Software and Systems Private Ltd. ( FSS ) along with novation of customer contracts. (Approximately 8,000 ATM)",
+    "doc_id": "106573301",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Press Release — a press release dated March 29, 2026, titled \"CMS Info Systems strengthens ATM Management Solutions Platform through acquisition of FSS s Managed Services business\".",
+    "doc_id": "106573395",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106576210",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Press Release — a press release dated May 10, 2026, titled \"CMS Info Systems wins 5-year ATM Managed Services mandate from HDFC Bank - Order valued at &#8377;400 Cr across 6,000 ATMs\"\".",
+    "doc_id": "106616144",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — CMS Info Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623588",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"CMS Info Systems Q4 Services Revenue Crosses &#8377;600 Cr for the First Time; EBITDA Margin Expands 280 bps to 25.6%; Board Approves &#8377;168 Cr Buyback\".",
+    "doc_id": "106623591",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at their meeting held today i.e. May 14, 2026 have 1. Recommended Final Dividend and 2. Approved Buyback of fully paid equity shares of the Company",
+    "doc_id": "106623593",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Public Announcement - Buyback of Shares — Public Announcement - Buyback of Shares along with copy of Board Resolution",
+    "doc_id": "106627593",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Buyback — Submission of Letter of Offer dated May 23, 2026 for the Buyback of up to 49,39,126 fully paid&#8208;up equity shares of face value of Rs. 10 at Rs. 340.",
+    "doc_id": "106639784",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Please find attached herewith the Clarificatory letter from Mr. Rajiv Kaul, Exec VC & CEO Intention to participate in the ongoing Buyback",
+    "doc_id": "106653472",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from Jun 19, 2026",
+    "doc_id": "106667962",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — The Company hereby informs that the Nomination and Remuneration Committee of the Company has approved allotment of 365000 equity shares of the Company pursuant to CMS Employees Stock Action Plan 2016 and CMS Employees Stock Action Plan 2023",
+    "doc_id": "106668048",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Appointment — Appointment of Mr. William Poole VIII as Non- Executive Independent Director of the company for a period of 3 years w.e.f. August 10, 2026.",
+    "doc_id": "106733852",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Please find enclosed the Media Release titled CMS Info Systems Appoints Will Poole, Global Technology Operator and AI Investor, as Independent Director .",
+    "doc_id": "106733854",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — CMS Info Systems Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106735508",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"The Company issued Media Release titled -CMS Info Systems reports highest-ever quarterly services revenue at Rs 625 Cr, Rs. 500 Cr new order wins- which is being issued by the Company in connection with the Unaudited Financial Results and Statements (Standalone & Consolidated) for the quarter ended June 30, 2026.\".",
+    "doc_id": "106735529",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106786855",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — CMS Info Systems Limited has submitted to the Exchange bout outcome of Board meeting held on 13th November, 2026.",
+    "doc_id": "106859882",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"The Company hereby informs the exchange regarding press release dated November 13, 2026, on Un-Audited (Standalone and Consolidated) for the quarter and half year ended September 30, 2026, titled \"CMS Info Systems reports fourth consecutive quarter of record services revenue at Rs. 644 Cr. Q2FY27, up 16.2% YoY\"\".",
+    "doc_id": "106859910",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Please find enclosed the Outcome of Board Meeting held on November 13, 2026, noting the resignation of Company Secretary and Compliance Officer.",
+    "doc_id": "106859922",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106859998",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CMS Info Systems runs India's largest cash-management and ATM-services network. It sells ATM cash management, retail and currency logistics, ATM managed services, card personalisation, and technology products (the HAWKAI Vision AI remote-monitoring platform and ALGO MVS ATM software), mainly to banks, ATM operators and large retailers. Quarterly sales are about ₹650 crore, almost all of it services. By its own three-platform split, Q2 FY27 services revenue was 56% ATM Management Solutions, 24% Retail and Currency Logistics, and 20% Tech and Payments. In the reported segments, Cash Logistics revenue was ₹404 crore and Managed Services was ₹321 crore in Q2 FY27. The company says it holds 60% of ATM cash management and 38% of retail cash solutions. Transaction-linked ATMs are about 12% of revenue.",
+  "new": [
+   {
+    "name": "Technology & Payment Solutions platform (HAWKAI Vision AI, ALGO MVS, cards)",
+    "kind": "business_line",
+    "what": "This platform was built after the 2022 listing. Its main engine is HAWKAI, AI-based remote video monitoring of bank branches, ATMs and other sites, which the Securens acquisition scaled up. It reached 20% of services revenue in Q2 FY27, two quarters earlier than the company's own target, at an annualised ₹508 crore. It matters because it is the company's main growth line and its higher-margin mix shift.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "HAWKAI was created after the IPO in 2022 and grew from 7% of services revenue in FY22 to 16% in FY26 and 20% in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 508,
+     "revenue_period": "Q2 FY27 annualised (Q2 x 4)",
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Technology and Payments platform to grow 35% to 40% in FY27 (Aug 2026); FY30 aspiration of 20-22% of services revenue of ₹3,750–3,950 Cr",
+     "market": "HAWKAI TAM ₹8,000 Cr (₹3,000 Cr BFSI, ₹5,000 Cr non-BFSI); three platforms together target a ₹20,000 Cr TAM"
+    },
+    "numbers_note": "₹508 crore is the company's annualised Q2 figure, not a reported full-year revenue. The 20% share is of services revenue, not total revenue. HAWKAI alone was described as about ₹200 crore of revenue in May 2026. FY27 capex of ₹100–125 crore is stated to be mainly in Tech & Payments rollouts.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The platform is already about 20% of services revenue (₹508 crore annualised against trailing sales of ₹2,536 crore). Management's FY30 aspiration is 20–22% of ₹3,750–3,950 crore of services revenue, which keeps it within the 10–25% band.",
+    "earnings_effect": "Management calls it higher-margin and credits its growing share for part of the EBITDA margin rise to about 27%. The FY26 capex of ₹351 crore for HAWKAI and ALGO development has raised depreciation, which is weighing on EBIT for now; the company expects depreciation to ease as a share of revenue from FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Tech and payments reached 20% of our service revenues in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "On a Q2 annualized basis, this business is now about INR500 crores of revenue, which is more than four times its FY22 level."
+     },
+     {
+      "doc": "T2",
+      "quote": "increasing share of the higher-margin Tech and Payments revenue growth in this space."
+     }
+    ],
+    "watch": "Management says competition is broadening and it loses some bids on price. The higher depreciation has to be earned back through new bank RFP wins."
+   },
+   {
+    "name": "HAWKAI expansion into non-banking end-markets",
+    "kind": "customer_class",
+    "what": "HAWKAI started in banking (BFSI) and is now being sold to quick-commerce dark stores, gold-loan companies, NBFCs, manufacturing and EV infrastructure. The company implemented 1,300-plus dark stores for a quick-commerce player and received a follow-on order for 500 more sites. Some customers want only the software, running on their own hardware. This opens a market the company sizes as larger than its banking market.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Quick-commerce rollout reported in November 2025; expansion into gold loans, NBFCs, manufacturing and EV reported in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "₹5,000 Cr non-BFSI TAM"
+    },
+    "numbers_note": "No revenue is disclosed for the non-banking customers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a ₹5,000 crore non-BFSI market estimate but no revenue, orders or target for this part of HAWKAI.",
+    "earnings_effect": "Not stated separately. Management says the platform cost is shared across sectors and that solution customisation is client-specific.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've, for example, given you some illustrations in the past of working with quick commerce. Since then, we've expanded beyond that into gold loans, NBFCs, manufacturing, for example."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have moved into the EV space, and I think we have a couple of other large industries which we are looking to enter from HAWKAI."
+     },
+     {
+      "doc": "T5",
+      "quote": "We have successfully implemented 1,300-plus dark stores for a leading quick cost player and received an additional order for 500 sites."
+     }
+    ],
+    "watch": "An analyst on the call questioned CMS's edge outside banking. Management itself says it loses on price to competitors with different cost structures."
+   },
+   {
+    "name": "ALGO MVS multi-vendor ATM software",
+    "kind": "product",
+    "what": "ALGO MVS is a software platform that runs bank ATM and recycler networks across hardware vendors. It also lets banks offer non-cash services such as account opening and video KYC at the machine. It is deployed at SBI, was due to go live at ICICI in H2, and a third large bank has signed for a rollout across 12,000 machines. Management called it a new opportunity for the company.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Deployed at SBI before FY27; ICICI go-live expected in H2 FY27; third bank won in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue is not disclosed separately; it sits inside the Tech & Payments platform.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or target is given for ALGO MVS on its own.",
+    "earnings_effect": "Management says the development cost has mostly been spent already and sits in FY26 capex and depreciation, so new wins should add revenue against that existing cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On ALGO MVS, which is a software platform, we have added our third marquee bank with a rollout across 12,000 machines."
+     },
+     {
+      "doc": "T2",
+      "quote": "This has already been deployed in SBI and will go live at ICICI in Q3."
+     }
+    ],
+    "watch": "Its revenue contribution is undisclosed, and further wins depend on bank RFP timing."
+   },
+   {
+    "name": "Acquisition of FSS's ATM managed services business",
+    "kind": "acquisition",
+    "what": "CMS bought the ATM managed-services operating assets of Financial Software and Systems (FSS), and the customer contracts were novated to CMS. The deal added about 8,000 ATMs and gave CMS access to mid-sized private banks it can cross-sell to. Integration is complete, with final closing steps due by January 2027.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Board approval 28 March 2026; consolidated from 1 April 2026.",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "Q1 FY27 (approximate accrual)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 115,
+     "capex_cr": null,
+     "target": "synergy benefits from FSS integration should start flowing in H2",
+     "market": null
+    },
+    "numbers_note": "₹115 crore is the stated maximum purchase consideration. The ₹20 crore Q1 accrual was given as approximate while contracts were still being novated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹20 crore of revenue in Q1 FY27 against quarterly sales of about ₹635–650 crore is roughly 3% of sales.",
+    "earnings_effect": "It adds depreciation, which management cites as weighing on Managed Services EBIT (10.6% margin in Q2). Synergies are expected from H2 FY27. Part of the acquired book is transaction-linked.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Transaction adds ~8,000 units and new private sector banking relationships, executing on CMS's publicly stated consolidation strategy"
+     },
+     {
+      "doc": "T2",
+      "quote": "In Q1, I think it will be roughly close to a INR20 crores accrual from FSS."
+     },
+     {
+      "doc": "T2",
+      "quote": "Apart from that, synergy benefits from FSS integration should start flowing in H2."
+     }
+    ],
+    "watch": "Some of the acquired contracts are transaction-linked, a model hit by the currency supply squeeze, and the expected synergies are still to show."
+   },
+   {
+    "name": "Large fixed-fee integrated contracts, including the first direct PSU-bank cash outsourcing (SBI) and HDFC Bank",
+    "kind": "customer_class",
+    "what": "CMS has moved its new business entirely to fixed-fee, integrated ATM contracts covering cash, managed services and HAWKAI. It signed long-term deals with SBI, ICICI Bank and HDFC Bank. The SBI contract is described as the first direct large PSU-bank cash outsourcing of bank-owned ATMs. The company says this sets a reference for other PSU banks to follow.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SBI contract awarded December 2025 and live from January 2026; HDFC Bank mandate May 2026, now live.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1400,
+     "capex_cr": null,
+     "target": "HDFC contract should add Rs.50-75 Crores of revenue in the year (May 2026); SBI incremental about INR 50 crores per year",
+     "market": "about 6,000 to 8,000 ATM units in bank RFP pipelines, about INR2,000 crores total contract value opportunity (Feb 2026)"
+    },
+    "numbers_note": "₹1,400 crore is the sum of the stated SBI (₹1,000 crore over 10 years, of which ₹500 crore is incremental) and HDFC Bank (₹400 crore over 5 years) contract values.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Using management's advice to divide contract value by tenure, SBI is about ₹100 crore a year and HDFC about ₹80 crore a year, together about ₹180 crore or roughly 7% of trailing sales of ₹2,536 crore. Counting only SBI's incremental part (about ₹50 crore a year) plus HDFC gives about 5%.",
+    "earnings_effect": "Management lists the higher share of fixed-price contracts as one driver of the margin expansion. These contracts avoid the transaction-volume risk that hurt the BLA estate.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "This is the first such direct large PSU bank cash outsourcing contract, covering ~5,000 bank-owned ATMs across India."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our total revenue from this is INR1,000 crores over 10 years, of which INR 500 crores would be incremental revenue to CMS."
+     },
+     {
+      "doc": "T2",
+      "quote": "Over the last 18 months, we have signed large long-term contracts with State Bank of India, ICICI Bank, and HDFC Bank."
+     }
+    ],
+    "watch": "Management notes that ATM bases under these contracts change over time, so annual revenue may not match contract value divided by tenure."
+   },
+   {
+    "name": "In-house AI agents and machine learning in core cash operations",
+    "kind": "technology",
+    "what": "CMS has built its own AI agents that process 99% of daily cash indents and close over 60% of HAWKAI monitoring alerts. It has also used machine learning to cut its route network by 10%, and has put cash forecasting and vault automation live. Management presents this as a structural cost advantage rather than a product it sells.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Route optimisation September 2025 to March 2026; forecasting and vault automation went live around Q4 FY26/Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA margin of about 27% for FY27",
+     "market": null
+    },
+    "numbers_note": "Tech spend is stated at about 1.5–1.6% of revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal cost lever, not a revenue line, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Management cites productivity from route optimisation and automation as a driver of the EBITDA margin rising to 26.7–27.2%, despite wage and fuel inflation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our AI agents, built by our own teams, process 99% of our cash indents on a daily basis with high accuracy, and they close over 60% of our monitoring alerts on our HAWKAI software platform."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our immediate focus was on our route network and using ML, we are able to reduce our route network by a sharp 10% in the September 2025 to March 2026 part."
+     }
+    ],
+    "watch": "An analyst argued that adjusting for higher lease and ESOP costs leaves underlying margin gains much smaller than the headline figures."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-07",
+    "what": "10-year integrated cash solutions contract for about 5,000 bank-owned ATMs (₹500 crore of it incremental to CMS)",
+    "customer": "State Bank of India",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "This is the first such direct large PSU bank cash outsourcing contract, covering ~5,000 bank-owned ATMs across India."
+   },
+   {
+    "date": "2026-05-10",
+    "what": "5-year integrated ATM managed services mandate including HAWKAI, 6,000 ATMs",
+    "customer": "HDFC Bank",
+    "value_cr": 400,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The largest of these is the HDFC Bank mandate, which we announced in May, 6,000 ATMs over 5 years at a TCV of INR400 crores."
+   },
+   {
+    "date": null,
+    "what": "Total order wins in H1 FY27, led by Tech & Payments",
+    "customer": null,
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Order wins in the first half of the year were INR700 crores."
+   },
+   {
+    "date": null,
+    "what": "HAWKAI branch remote-monitoring mandate: command centre plus monitoring of 8,000+ branches",
+    "customer": "A large PSU bank (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the first half, we won our second large PSU bank branch RMS mandate, a central command center implementation across 650 branches, and monitoring of the bank's entire network of 8,000+ branches."
+   },
+   {
+    "date": null,
+    "what": "ALGO MVS software rollout across 12,000 machines",
+    "customer": "A marquee bank (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "On ALGO MVS, which is a software platform, we have added our third marquee bank with a rollout across 12,000 machines."
+   },
+   {
+    "date": null,
+    "what": "Two product mandates for about 1,000 currency recyclers, delivering in H2 FY27",
+    "customer": "Public sector banks (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In Q1, we won 2 of those RFPs for replacement and growth of about 1,000 recyclers for banks."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2000,
+   "as_of": "2026-03-31",
+   "doc": "T3",
+   "quote": "We end FY2026 with a solid order book, not only from size, which is Rs.2,000 Crores, but even if we say so, it is high quality wins."
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-28",
+    "kind": "acquisition",
+    "with": "Financial Software and Systems Private Limited (FSS)",
+    "what": "Acquisition of the operating assets of FSS's ATM managed services business, with novation of its customer contracts (about 8,000 ATMs)",
+    "opens": "Consolidation of ATM managed services and access to mid-sized private banks for cross-selling HAWKAI and ALGO",
+    "value_cr": 115,
+    "doc": "F010",
+    "quote": "Transaction adds ~8,000 units and new private sector banking relationships, executing on CMS's publicly stated consolidation strategy"
+   },
+   {
+    "date": "2026-03-09",
+    "kind": "acquisition",
+    "with": "Securens Systems Private Limited",
+    "what": "Completed buying 100% of Securens, a Vision AI remote-monitoring company, which is now a wholly owned subsidiary",
+    "opens": "Scale in Vision AI remote monitoring, adding to HAWKAI",
+    "value_cr": 70,
+    "doc": "F008",
+    "quote": "accordingly, Securens has become a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Banks supplied as little as about 70% of indented currency from February to August 2026, cutting ATM transactions. Supply has since recovered to about 80% or more, but ATM dispense is still about 10% below last year.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Currency supply was disrupted from February till August, and ATM transactions had a cascading downward impact in that period."
+   },
+   {
+    "condition": "Steep statutory minimum-wage increases and higher fuel costs on contracts that were priced years ago",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On costs, as we said last quarter, statutory minimum wages have risen by 6% to as much as 60% across key states, and fuel cost is up by 8%."
+   },
+   {
+    "condition": "Industry-wide repricing of contracts: largely done with private banks and retailers, while PSU-bank revisions are pending through an IBA committee",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With private sector banks and retail customers, our revised pricing is now in place across most of these contracts."
+   },
+   {
+    "condition": "Banks and the industry are shifting ATM outsourcing from transaction-priced to fixed-price, integrated contracts",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The industry as a whole is now moving to fixed-price contracts, a model which we moved to early."
+   },
+   {
+    "condition": "Off-site ATMs are shrinking after a large operator exited, which hurts the transaction-linked ATMs that make up about 12% of CMS revenue",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Off-site ATMs in India have come down from about 88,000 to 73,000 over the last two years, as banks have rationalized their networks post the exit of a large operator."
+   }
+  ],
+  "summary": "The main new element at CMS is its Technology & Payment Solutions platform, led by the HAWKAI Vision AI monitoring business. It is no longer small: about 20% of services revenue in Q2 FY27, at an annualised ₹508 crore, which is more than four times its FY22 level. The platform is still expanding into new ground, with non-banking customers (quick commerce, gold loans, NBFCs, EV) and ALGO MVS ATM software now at a third large bank. Neither of those has disclosed revenue. In the core business, two acquisitions (Securens and FSS, the latter adding about ₹20 crore a quarter) and large fixed-fee contracts with SBI (₹1,000 crore over 10 years) and HDFC Bank (₹400 crore over 5 years) move the ATM business away from transaction-linked pricing. Against trailing sales of ₹2,536 crore, Tech & Payments can plausibly stay in the 10–25% band, in line with the FY30 aspiration of 20–22% of services revenue, and the new bank contracts add roughly 5–7% of sales. Management credits the tech mix, fixed-fee contracts and AI-driven productivity for raising EBITDA margin guidance to about 27%, up from 25–26% in May. Against that, the FY26 capex of ₹351 crore and the acquisitions have pushed up depreciation, so H1 FY27 PAT was flat. Compared with earlier calls, the FY27 services revenue guidance was trimmed to ₹2,650–2,750 crore because of the currency supply squeeze. Still unproven are the non-banking HAWKAI traction, ALGO revenue, PSU-bank repricing, and whether depreciation eases from FY28 as promised.",
+  "nothing_new_because": null
+ }
+}

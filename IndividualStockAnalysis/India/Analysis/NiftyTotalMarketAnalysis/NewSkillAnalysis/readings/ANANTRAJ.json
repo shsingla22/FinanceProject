@@ -1,0 +1,715 @@
+{
+ "symbol": "ANANTRAJ",
+ "stamp": "bc69f7e41de0c5e073bd19ceb0e9da6e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:29",
+ "usage": {
+  "input": 61098,
+  "output": 15798,
+  "seconds": 127
+ },
+ "cost_usd": 0.560352,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2582.0,
+   "sales_prev_ttm_cr": 2299.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 662.0,
+   "sales_growth_latest_quarter": 0.04912836767036444,
+   "opm_pct": 30.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 348
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449815",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833114",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736655",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106437334",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Report on action taken under the Special Window for re-lodgement of transfer requests for the month of October, 2025'.",
+    "doc_id": "106440238",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106446231",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106455228",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Report on action taken under the Special Window for re-lodgement of transfer requests for the month of November, 2025.'.",
+    "doc_id": "106471579",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Board meeting held on January 21, 2026.",
+    "doc_id": "106503981",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Report on action taken during the Special Window for re-lodgement of transfer requests (December 1, 2025, to January 6, 2026)'.",
+    "doc_id": "106513186",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-08",
+    "title": "Press Release — a press release dated February 08, 2026, titled \"Submer and Anant Raj partner to accelerate sovereign, AI-ready infrastructure across India\".",
+    "doc_id": "106525503",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106584480",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "News Verification — The Exchange has sought clarification from Anant Raj Limited with respect to recent news item captioned Breaking: ED conducts raids at Anant Raj Limited s Delhi office in money laundering case. The response from the Company is awaited.",
+    "doc_id": "106599553",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "News Verification — The Exchange has sought clarification from Anant Raj Limited with respect to recent news item captioned Breaking: ED conducts raids at Anant Raj Limited s Delhi office in money laundering case. The response from the Company is attached.",
+    "doc_id": "106600473",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106601503",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106601507",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106604056",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Acquisition — Updates on Acquisition",
+    "doc_id": "106605834",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Anant Raj Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617261",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Appointment — Appointment of Mr. Anish Sarin as Additional Director designated as Whole-time Director of the company w.e.f. May 11, 2026.",
+    "doc_id": "106617370",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106617381",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Agreements — Memorandum of Understanding",
+    "doc_id": "106651493",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Acquisition — Updates on Acquisition",
+    "doc_id": "106663521",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 27, 2026.",
+    "doc_id": "106678488",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Intimation of letter sent by the Company to those shareholders whose e-mail address are not registered with the Company/RTA, as required under the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106697515",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106703384",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Updates on Acquisition",
+    "doc_id": "106704672",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106705469",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 21, 2026.",
+    "doc_id": "106705475",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Anant Raj Board Approves Strategic Demerger to Create Two Focused Independent Listed Companies\".",
+    "doc_id": "106705511",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Anant Raj Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733426",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Receipt of RERA Registration Certificate'.",
+    "doc_id": "106751345",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Anant Raj Cloud, Orange Business Singapore Sign MoU with Haryana Govt to take the State s Cloud Services to Global Markets\".",
+    "doc_id": "106809138",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106809140",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Anant Raj Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832079",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Outcome of Board Meeting'.",
+    "doc_id": "106832088",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Anant Raj is a Delhi-NCR real estate developer. Its main asset is a luxury residential township on Golf Course Extension Road, Sector 63A, Gurugram, where it sells plots, independent floors, apartments and high-rise group housing. It also has a residential joint venture with Birla Estate and an affordable housing project at Tirupati. Alongside sales of homes, it earns rent from 1.92 million sq. ft. of leased commercial space and hotels, and since about 2022–24 it runs data centres and a sovereign cloud through its subsidiary Anant Raj Cloud. Data centre and cloud revenue was ₹115.41 crore of ₹661.53 crore revenue in Q2 FY27 (about 17%); the documents give no further segment shares, and management said in T1 that segment reporting applies only once a segment passes 10% of revenue.",
+  "new": [
+   {
+    "name": "Data centre colocation and cloud business (Anant Raj Cloud)",
+    "kind": "business_line",
+    "what": "A real estate company has built a data centre business in its own buildings at Manesar (21 MW IT load) and Panchkula (7 MW). It rents rack space and power infrastructure (colocation) and sells cloud services, with 28 MW operational. Revenue from this line rose from ₹35.47 crore in Q2 FY26 to ₹115.41 crore in Q2 FY27. The board has approved a scheme to demerge it into a separately listed company, Ashok Cloud, with shareholders receiving one Ashok Cloud share for each Anant Raj share.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "The company's timeline shows it entered the data centre business around 2022 and commenced it in 2024; 28 MW was operationalised in 2025.",
+    "numbers": {
+     "revenue_cr": 115.41,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026); H1 FY27 ₹205.41 crore",
+     "share_of_sales_pct": 17.4,
+     "growth_pct": 225,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "Develop the data centre 'to the extent which will be able to generate INR 1,200 crores in next financial year with full occupancy' from 63 MW (T1); 63 MW by end of FY2026-27; 357 MW by FY2031-32",
+     "market": "India generates 28% of the world's data but houses only 1% of it (T1, management)"
+    },
+    "numbers_note": "Share of sales is ₹115.41 crore ÷ ₹661.53 crore in Q2 FY27. Growth compares this with ₹35.47 crore in Q2 FY26. The capex figure is the approximate capital employed of ₹700 crore stated in November 2025, not a fresh capex figure. Colocation revenue is reported net of pass-through power costs.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management's stated ₹1,200 crore revenue from 63 MW (substantially in FY27, fully in FY28) equals about 46% of the current ₹2,582 crore annual sales. Q2 FY27's ₹115 crore run-rate is already 17%.",
+    "earnings_effect": "Management says the business earns a 75% EBITDA margin for both colocation and cloud, and that this 'will go up only'. The company's overall EBITDA margin is 31.72%, so a larger data centre share raises group margins. After the demerger, these earnings would move to Ashok Cloud.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Revenue from Data Center, Infrastructure and Allied services stood at ₹ 115.41 Cr."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, we will develop the Data Center to the extent which will be able to generate INR 1,200 crores in next financial year with full occupancy."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, sir. To be exact, 75%. It will go up only, sir. It will not go down."
+     }
+    ],
+    "watch": "The ₹1,200 crore figure assumes full occupancy of 63 MW, and the 63 MW date has slipped from 'December ‘26' (T1) to 'end of FY 2026–27' (P1). The planned demerger would also take this business out of Anant Raj Ltd."
+   },
+   {
+    "name": "Ashok Cloud sovereign cloud services",
+    "kind": "product",
+    "what": "Ashok Cloud is a 'sovereign' public cloud that started in October 2024 with infrastructure-as-a-service. It is adding platform services such as containers, and it is empanelled with MeitY as a Sovereign Cloud Service Provider. Cloud revenue was ₹13.87 crore in Q2 FY26. Management plans to raise cloud capacity from about 6 MW to 14 MW within the 63 MW, and says moving to platform services can double revenue per MW.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "October 2024",
+    "numbers": {
+     "revenue_cr": 13.87,
+     "revenue_period": "Q2 FY26",
+     "share_of_sales_pct": 2.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'25% of the 357 MW IT load capacity will be utilized for cloud services'; about 6 MW up and running within 63 MW, with provision for 14 MW",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹13.87 crore ÷ ₹630.79 crore in Q2 FY26. No cloud split is given for FY27 quarters. Management quoted cloud revenue of 'approximately INR 12 crores' per month per MW. Cloud revenue includes power costs, unlike colocation.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says the data centre mix is about 75% colocation and 25% cloud. Applied to the ₹1,200 crore target, that is roughly ₹300 crore, about 12% of current sales of ₹2,582 crore.",
+    "earnings_effect": "Management says cloud EBITDA is about 75%, the same as colocation, even after absorbing power costs. It expects margins to improve as platform and managed services are added.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We started our Ashok Cloud in October ‘24 and we got very good response and now we are multiplying that."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, Colocation is INR 21.6 crores and from Cloud it is INR 13.87 crores."
+     },
+     {
+      "doc": "P2",
+      "quote": "25% of the 357 MW IT load capacity will be utilized for cloud services subject to adjustment based on evolving market demand"
+     }
+    ],
+    "watch": "Cloud demand claims are management's own, there is no FY27 cloud revenue split, and cloud carries power-cost risk that colocation does not."
+   },
+   {
+    "name": "Data centre capacity expansion: Rai, Manesar, Panchkula and Andhra Pradesh",
+    "kind": "capacity",
+    "what": "The company is adding 35 MW at Manesar and Rai (Sonipat) to reach 63 MW by end FY27. It plans 117 MW by FY28 and 357 MW by FY32. Rai has a ready building for 100 MW, with work started on the first 20 MW. A new 50 MW campus in Andhra Pradesh was added under an MoU with the state, taking the long-term plan from 307 MW (stated in T1) to 357 MW.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "35 MW development commenced in Q2 FY26; Andhra Pradesh MoU signed 14 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4500,
+     "target": "63 MW by end FY2026–27; 117 MW to commence by FY28; 357 MW planned IT load by FY32",
+     "market": null
+    },
+    "numbers_note": "₹4,500 crore is the stated direct investment for the Andhra Pradesh 50 MW campus only. Management said its additional spend in existing buildings is ₹26 crore per MW. P2 cites a Haryana MoU envisaging ₹25,000 crore of investment for 307 MW.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The 63 MW step alone underpins the stated ₹1,200 crore target, about 46% of current sales. The rise to 117 MW by FY28 would add more, but no revenue figure is given for it. This overlaps with the data centre business entry above.",
+    "earnings_effect": "This is an investment phase funded from QIP proceeds and cash flows, with no debt planned. No margin figure is given for the new capacity.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company expects to achieve an aggregate IT load capacity of 63 MW by the end of FY 2026–27 along with AI enabled Infrastructure/ Workload."
+     },
+     {
+      "doc": "P1",
+      "quote": "50 MW IT Load to be executed in 2 phases with approx. direct investment of Rs. 4,500 Cr by ARCPL"
+     },
+     {
+      "doc": "T1",
+      "quote": "Ashwani, 20 megawatts is in Rai, sir. And the balance is in Manesar."
+     }
+    ],
+    "watch": "Expansion timelines have already slipped slightly, and filling 357 MW depends on demand that is not contracted in the documents."
+   },
+   {
+    "name": "AI-ready, liquid-cooled infrastructure with Submer",
+    "kind": "technology",
+    "what": "Anant Raj Cloud signed a strategic collaboration with Spain's Submer Technologies to build AI-ready data centre infrastructure. The company says it will commence AI-enabled services during FY27. P2 describes this as high-density, liquid-cooled infrastructure enabled through the partnership.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "8 February 2026 (Submer collaboration)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "AI enabled services to commence during the current financial year (FY27)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or customer figure for AI services.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "has entered into a strategic collaboration to enhance AI infrastructure at Anant Raj Data centers with Submer Technologies, S.L."
+     },
+     {
+      "doc": "P1",
+      "quote": "Further, the Company is on track to commence Artificial Intelligence (AI) enabled services during the current financial year"
+     }
+    ],
+    "watch": "No AI customers or revenue are disclosed yet."
+   },
+   {
+    "name": "Overseas customers via Singapore subsidiary and Orange Business tie-up",
+    "kind": "geography",
+    "what": "The company incorporated Anant Raj Cloud Singapore on 15 June 2026 to source clients from Singapore, Southeast Asia and other global markets for its Haryana data centres. On 6 October 2026 that subsidiary and Orange Business Services Singapore signed an MoU with the Haryana government to market Ashok Cloud overseas and onboard foreign customers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "June 2026 (Singapore subsidiary); October 2026 (Orange/Haryana MoU)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer or capacity allocation is stated for overseas clients.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "a Wholly Owned Subsidiary of Anant Raj Limited namely Anant Raj Cloud Singapore Pte. Ltd ., has been incorporated successfully in Singapore on June 15, 2026."
+     },
+     {
+      "doc": "F030",
+      "quote": "to undertake global marketing of Ashok Cloud and Data Centre services hosted in Haryana and to facilitate onboarding of overseas customers to host their data in Haryana."
+     }
+    ],
+    "watch": "An MoU and a new subsidiary have produced no disclosed overseas contracts so far."
+   },
+   {
+    "name": "Delhi lease-led commercial and hospitality redevelopment",
+    "kind": "geography",
+    "what": "Management calls this its first development in Delhi, after focusing on Haryana. It is redeveloping the Bel-La Monde hotel site in Chattarpur (Anant Raj Center 1), adding 4.90 lakh sq. ft. of commercial, serviced-apartment and hotel space, with the first phase due by FY28. A further 6.10 lakh sq. ft. at Anant Raj Center 2 awaits approval, and the Ashok Tower retail and office project in Gurugram targets FY2029. Together these are meant to grow rental income.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Bel-La Monde redevelopment commenced in 2024; construction ongoing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected additional rental after completion: ₹55 Cr p.a. (Center 1) and ₹75 Cr p.a. (Center 2); ₹210 Cr p.a. potential incremental annual rental including Ashok Tower",
+     "market": null
+    },
+    "numbers_note": "The ₹75 crore for Center 2 is subject to approval for raising FSI from 0.15 to 1.75. P2's footnote itemises only ₹130 crore of the ₹210 crore total.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Only Center 1 (₹55 crore a year, first phase by FY28) is under construction, which is about 2% of ₹2,582 crore sales. The full ₹210 crore would be about 8%, but most of it falls beyond three years or awaits approvals.",
+    "earnings_effect": "Rental annuity income; the documents give no margin figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, now in Delhi, we have already started with our first development which is 7 lakh square feet"
+     },
+     {
+      "doc": "P1",
+      "quote": "Expected additional rental after completion: ₹ 55 Cr p.a."
+     }
+    ],
+    "watch": "Size is stated as 7 lakh sq. ft. in T1 but 4.90 lakh sq. ft. in P1, and Center 2 still depends on a pending FSI approval."
+   },
+   {
+    "name": "Luxury high-rise group housing in Sector 63A (The Estate Residences, The Estate One, GH3)",
+    "kind": "product",
+    "what": "The township has moved from plots and floors into high-rise luxury apartments. The Estate Residences (248 units) has been launched at an average ₹18,000 per sq. ft. The Estate One (352 units, ₹2,180 crore estimated revenue) received RERA registration on 20 August 2026 and is ready to launch. A third group housing project (₹2,886 crore estimated revenue) awaits its licence.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The Estate Residences launched in 2025; The Estate One RERA dated 20 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1850,
+     "capex_cr": null,
+     "target": "The Estate One estimated revenue ₹2,180 Cr; Group Housing 3 estimated revenue ₹2,886 Cr",
+     "market": null
+    },
+    "numbers_note": "₹1,850 crore is the stated booking value of Group Housing 1 (The Estate Residences), of which ₹428 crore had been collected as of November 2025. Revenue is booked on percentage completion.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated estimated revenue of the two new projects (₹5,066 crore) plus ₹1,850 crore for The Estate Residences is about 2.7 times current annual sales. The pace of recognition is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Upcoming Luxury Group Housing (The Estate One) with saleable area; 0.90 msf , built-up area 1.22 msf & estimated revenue: ₹2,180 Cr"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, sir, for Group Housing, we have already collected INR 428 crore out of INR 1,850 crores."
+     },
+     {
+      "doc": "F029",
+      "quote": "for its new Luxury Residential Group Housing project, i.e. \"The Estate One\" situated at Golf Course Extension Road, Sector-63 A, Gurugram, Haryana"
+     }
+    ],
+    "watch": "The Estate One was planned for launch in FY26 (T1) and was still 'to be launched soon' in October 2026, and Q2 FY27 revenue grew only 4.9%."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Empanelment as a MeitY Sovereign Cloud Service Provider and as a BSNL Data Centre Service Provider, opening government and telecom work",
+    "customer": "MeitY (Government of India) and BSNL",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Empaneled with MEITY as a Sovereign Cloud service provider and with BSNL as a Data Center service provider."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-08",
+    "kind": "technology_tie_up",
+    "with": "Submer Technologies, S.L. (Spain)",
+    "what": "Strategic collaboration to enhance AI infrastructure at Anant Raj data centres",
+    "opens": "AI-ready, liquid-cooled data centre capacity and AI services",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "has entered into a strategic collaboration to enhance AI infrastructure at Anant Raj Data centers with Submer Technologies, S.L."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "mou",
+    "with": "Andhra Pradesh Economic Development Board, Government of Andhra Pradesh",
+    "what": "MoU for new data centre facilities with an IT park in Andhra Pradesh",
+    "opens": "A first data centre campus outside Haryana (50 MW planned)",
+    "value_cr": 4500,
+    "doc": "F003",
+    "quote": "for the development of new Data Center facilities along with IT Park in State of Andhra Pradesh and to make investment for development of Data Center and Cloud Services."
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "mou",
+    "with": "Haryana Enterprises Promotion Centre, Government of Haryana",
+    "what": "Framework MoU supporting data centre and cloud investment in Haryana",
+    "opens": "State support for the Haryana campuses; P2 cites ₹25,000 crore investment and 307 MW envisaged",
+    "value_cr": 25000,
+    "doc": "F019",
+    "quote": "aimed at facilitating mutual engagement and supporting investment and development of Data Center and Cloud Services in the State of Haryana."
+   },
+   {
+    "date": "2026-10-06",
+    "kind": "mou",
+    "with": "Orange Business Services Singapore Pte. Ltd. and Government of Haryana",
+    "what": "MoU for global marketing of Ashok Cloud and onboarding overseas customers",
+    "opens": "Overseas customers for the Haryana data centres",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "to undertake global marketing of Ashok Cloud and Data Centre services hosted in Haryana and to facilitate onboarding of overseas customers to host their data in Haryana."
+   },
+   {
+    "date": "2026-06-15",
+    "kind": "acquisition",
+    "with": "Anant Raj Cloud Singapore Pte. Ltd. (new wholly owned subsidiary)",
+    "what": "Incorporation of a Singapore subsidiary",
+    "opens": "International business development for cloud and data centres",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "a Wholly Owned Subsidiary of Anant Raj Limited namely Anant Raj Cloud Singapore Pte. Ltd ., has been incorporated successfully in Singapore on June 15, 2026."
+   },
+   {
+    "date": "2025-11-26",
+    "kind": "acquisition",
+    "with": "Blessed Landbase LLP",
+    "what": "Two wholly owned subsidiaries acquired 100% of a real estate LLP",
+    "opens": "Additional real estate holding; the LLP had nil turnover",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "Both Wholly Owned Subsidiaries have acquired a 50% partnership interest in the LLP, resulting in the acquisition of 100% partnership interest collectively."
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "Romano Projects Private Limited",
+    "what": "Acquired the remaining 25% to make it a wholly owned subsidiary",
+    "opens": "Full ownership of an existing subsidiary",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Consequent to the completion of this acquisition, Romano Projects Private Limited has become a Wholly Owned Subsidiary of the Company."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "partnership",
+    "with": "Destination Properties Private Limited",
+    "what": "Supplementary agreement modifying an existing collaboration for a group housing project",
+    "opens": "Continued development of a residential group housing project in Gurugram",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "has entered into a Supplementary Agreement modifying certain terms of existing collaboration arrangement with Destination Properties Private Limited for development of a residential group housing project in Gurugram, Haryana."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Data localisation: management says India generates far more data than it stores domestically, and that demand for local hosting is growing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India today generates 28% of the data in the world and India houses today only 1%."
+   },
+   {
+    "condition": "An expected Indian data protection law is seen by management as boosting demand for sovereign cloud",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "All major countries today have their Data Protection Act and all and very soon India will also have it."
+   },
+   {
+    "condition": "A proposed tax benefit for data centres has been mentioned by government but is not yet in effect",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "No, not in effect. This is something which the government initiated and as we all read about it."
+   },
+   {
+    "condition": "Limited supply of luxury housing in the Golf Course Extension Road micro-market and in Delhi",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In this micro market, the supply is very limited."
+   }
+  ],
+  "summary": "What is new at Anant Raj is a data centre and sovereign cloud business (Anant Raj Cloud / Ashok Cloud) built inside the company's existing buildings. It brought in ₹115 crore in Q2 FY27, about 17% of revenue, up from ₹35 crore a year earlier, and management says it earns a 75% EBITDA margin against 32% for the group. Management targets ₹1,200 crore of revenue from 63 MW once that capacity is full, equal to about 46% of current annual sales. Beyond that, it plans 117 MW by FY28 and 357 MW by FY32, including a 50 MW Andhra Pradesh campus, with AI-ready infrastructure through Submer and overseas marketing through a Singapore subsidiary and Orange Business. In real estate, the newer elements are high-rise luxury group housing (The Estate One, ₹2,180 crore estimated revenue, now RERA-registered) and Delhi lease-led redevelopment worth an expected ₹55 crore a year of rent. Several risks remain unproven. Full occupancy of the new capacity is not yet shown, the 63 MW date and The Estate One launch have both slipped, and overall revenue grew only 4.9% in Q2 FY27. Most importantly, the board has approved demerging the data centre business into a separately listed Ashok Cloud, so the fastest-growing, highest-margin part would leave Anant Raj Ltd. Shareholders would instead receive Ashok Cloud shares one-for-one. The exchange also sought clarification in April 2026 on a news report of ED raids at the company's Delhi office (F010); the company's response is attached to F011, but its content is not given in these documents.",
+  "nothing_new_because": null
+ }
+}

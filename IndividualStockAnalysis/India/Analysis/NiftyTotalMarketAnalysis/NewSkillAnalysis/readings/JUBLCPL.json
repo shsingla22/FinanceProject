@@ -1,0 +1,564 @@
+{
+ "symbol": "JUBLCPL",
+ "stamp": "694d986ef3f785e1ca0b340c7ae4c136",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:00",
+ "usage": {
+  "input": 93690,
+  "output": 10618,
+  "seconds": 83
+ },
+ "cost_usd": 0.58712,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2018.0,
+   "sales_prev_ttm_cr": 1733.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 590.0,
+   "sales_growth_latest_quarter": 0.14563106796116498,
+   "opm_pct": 4.7,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 981
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2025-03-31",
+    "title": "Annual report for the year to 2025-03-31 (its opening part)",
+    "doc_id": "AR2025",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — an order passed by Assistant Commissioner, GST, Chittorgarh, Rajasthan",
+    "doc_id": "106469203",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Letters Dispatched To Shareholders Whose Shares Are Lying In IEPF Account / Demat Suspense Accounts'.",
+    "doc_id": "106486328",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Jubilant Agri and Consumer Products Limited has submitted to the Exchange, the financial results for the quarter ended December 31, 2025.",
+    "doc_id": "106526301",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Investor Presentation",
+    "doc_id": "106527088",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Assistant Commissioner of State Tax-Maharashtra",
+    "doc_id": "106533886",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — resubmission of Financial Results for the Quarter and Nine Months Ended December 31, 2025, in machine-readable document.",
+    "doc_id": "106540147",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Scheme of Arrangement — Scheme of Arrangement- No Objection Certificate- Observation letter from NSE and BSE",
+    "doc_id": "106592986",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Jubilant Agri and Consumer Products Limited has submitted to the Exchange, the financial results for the Quarter and Financial Year ended March 31, 2026.",
+    "doc_id": "106641978",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Investors Presentation for Quarter and Financial Year ended March 31, 2026.",
+    "doc_id": "106642396",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Capacity addition — update on Capacity addition.",
+    "doc_id": "106654059",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Demerger — Hon'ble NCLT Order allowing first motion application.",
+    "doc_id": "106692695",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Hon'ble NCLT Convened meeting of Unsecured Creditors to be held on September 05, 2026.",
+    "doc_id": "106720933",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — dispatch of letters to Shareholders of the Company for Annual Report of the Company for FY 2025-26.",
+    "doc_id": "106733428",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Grant of ESOP'.",
+    "doc_id": "106736583",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Jubilant Agri and Consumer Products Limited has submitted to the Exchange regarding Un-audited Standalone and Consolidated Financial Results for the period ended Jun 30, 2026.",
+    "doc_id": "106736931",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Investors Presentation'.",
+    "doc_id": "106737138",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106749844",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — proceedings of Hon'ble NCLT Convened Meeting of Unsecured Creditors held on September 05, 2026.",
+    "doc_id": "106771914",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — the voting results of the Hon'ble NCLT-convened Meeting of Unsecured Creditors held on September 05, 2026.",
+    "doc_id": "106772168",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Demerger — Second Motion Petition for Scheme of Arrangement for Demerger",
+    "doc_id": "106812993",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — JUBLCPL: Jubilant Agri and Consumer Products Limited has submitted to the Exchange, the Un-audited Standalone and Consolidated Financial Results for the Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106847988",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Investor Presentation for the Quarter and Half Year ended September 30, 2026'.",
+    "doc_id": "106848072",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Drop of GST Demand.",
+    "doc_id": "106875917",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jubilant Agri and Consumer Products makes and sells two kinds of products. The first is performance polymers and chemicals: woodworking adhesives and wood finishes sold to consumers under the Jivanjor, Charmwood and Ultra Italia brands; solid polyvinyl acetate for chewing-gum makers worldwide (Vamipol); and VP, SBR and NBR latex for tyre-cord and conveyor-belt makers (Encord). The second is agri products: Single Super Phosphate fertiliser and crop nutrients under the Ramban brand, sold mainly in northern India. In FY2024-25 consolidated revenue from operations was ₹1,561 crore. Performance Polymers & Chemicals contributed 71% and Agri 29% (segment revenue ₹1,128.3 crore, P&K Fertilisers ₹441.5 crore and Agri Nutrients ₹15.3 crore), and exports were about 20% of revenue. Sales for the four quarters to September 2026 were ₹2,018 crore, and the latest quarter's operating margin was 5%. The company is demerging its Agri Products and Sulphuric Acid business into a new subsidiary, Jubilant Agri Solutions Limited. That scheme has received exchange observation letters and creditor approval, and a second-motion petition has been filed with the NCLT.",
+  "new": [
+   {
+    "name": "Adhesive polymer capacity at Savli (Samlaya)",
+    "kind": "capacity",
+    "what": "The company approved a capacity expansion of its Performance Polymers facility at Samlaya (Savli), Vadodara. That plant has until now made latex; adhesives were made at Gajraula and Sahibabad. Commercial production of Polymer (Adhesive) partly began on 3 June 2026, and the rest of the capacity is due within 6 to 8 months. This adds adhesive-polymer manufacturing at a third site.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Approval intimated 4 November 2025; partial commercial production from 3 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The remaining capacity is expected to be commissioned in coming 6 to 8 months.",
+     "market": null
+    },
+    "numbers_note": "The filing states no capacity size, capex or revenue for the expansion.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, capex or revenue figure, so the expansion cannot be sized against ₹2,018 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "we wish to inform that the Company has partially commenced its commercial production of Polymer (Adhesive) with effect from today i.e. June 03, 2026."
+     },
+     {
+      "doc": "F010",
+      "quote": "The remaining capacity is expected to be commissioned in coming 6 to 8 months."
+     }
+    ],
+    "watch": "The size of the expansion, its cost and the demand to fill it are not disclosed, and the remaining capacity is not yet commissioned."
+   },
+   {
+    "name": "Construction Latex (ENBUILD)",
+    "kind": "product",
+    "what": "The latex business launched Construction Latex under the ENBUILD brand in FY2024-25. This takes the latex business beyond its tyre-cord and conveyor-belt customers into construction chemicals. Management says the product should drive market share gains and add a new market to a business whose automotive demand is muted.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for Construction Latex.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company strategically broadened its product portfolio with the launch of Construction Latex in FY2024-25, which is expected to drive market share gains and strengthen the Company’s position in the construction chemicals space, underpinned by a superior product quality."
+     }
+    ],
+    "watch": "There is no evidence yet of how much Construction Latex sells, and the company is entering a construction-chemicals market it was not in before."
+   },
+   {
+    "name": "Maintenance adhesives and construction chemicals divisions",
+    "kind": "business_line",
+    "what": "The Consumer Products business has extended beyond woodworking adhesives and wood finishes. It has added new offerings in maintenance adhesives and construction chemicals, and the annual report shows product portfolios for a Maintenance Division and a Construction Chemical Division. Management presents these as brand extensions that reduce the business's dependence on a narrow range of products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for these divisions.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We also expended our portfolio with new offerings in maintenance adhesives and construction chemicals."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company has addressed product concentration risk through line extensions that address various micro niches in terms of application and brand extensions into the maintenance and construction chemical segments."
+     }
+    ],
+    "watch": "These are new categories against established competitors, and there is no disclosure of their scale."
+   },
+   {
+    "name": "Jivanjor packaging adhesives",
+    "kind": "product",
+    "what": "The company has extended the Jivanjor water-based adhesive brand into packaging adhesives for offset/rigid and flexible packaging. This takes it into a packaging end-market it did not serve before. The products were still in market trials, with positive customer feedback, and more packaging products are planned.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The products are at the trial stage and no revenue or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The products are currently undergoing trials in the market and have received positive feedback from customers."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company will add more products in the future targeted at the Packaging industry, to tap the growth opportunities in the sector."
+     }
+    ],
+    "watch": "Whether the trials turn into regular industrial packaging business is unproven."
+   },
+   {
+    "name": "Bulk complex fertiliser NPS 20:20:0:13",
+    "kind": "product",
+    "what": "The Agri business says it is poised to enter the bulk complex fertiliser segment, targeting NPS 20:20:0:13. This would take it beyond Single Super Phosphate into a type of complex fertiliser that the annual report describes as a competitor to SSP. No step beyond this stated intent is reported. The Agri business is also being demerged out of the listed company.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the FY2024-25 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As part of its strategic growth plan, the Company is poised to enter the bulk complex fertiliser segment"
+     }
+    ],
+    "watch": "Nothing has been built or sold yet, and after the demerger this would sit in Jubilant Agri Solutions rather than in the listed company."
+   },
+   {
+    "name": "Agri expansion into new states",
+    "kind": "geography",
+    "what": "The Ramban agri business focused on expanding into Gujarat, Maharashtra, Chhattisgarh and West Bengal, beyond its base in Uttar Pradesh, Uttarakhand, Bihar, Rajasthan and Madhya Pradesh. Management credits this expansion with agri segment growth of about 54% in FY2024-25. P&K Fertilisers revenue rose to ₹441.5 crore from ₹282.3 crore.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY2024-25",
+    "numbers": {
+     "revenue_cr": 441.5,
+     "revenue_period": "FY2024-25, P&K Fertilisers segment (all states)",
+     "share_of_sales_pct": 28.3,
+     "growth_pct": 56.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹4,415 million converted to ₹441.5 crore. The figure is the whole P&K Fertilisers segment, not the new states alone. The share is against FY2024-25 revenue from operations of ₹1,561 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new states separately, and the whole Agri business is being demerged into Jubilant Agri Solutions.",
+    "earnings_effect": "The P&K Fertilisers segment narrowed its loss to ₹11 crore in FY2024-25 from ₹21.6 crore, which the company attributes to sales growth and improved realisations.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The strategic focus involved expanding into Gujarat, Maharashtra, Chhattisgarh, and West Bengal while simultaneously strengthening the dealer network in Bihar, Rajasthan, Madhya Pradesh, Haryana and Punjab states."
+     }
+    ],
+    "watch": "The fertiliser business is still loss-making at segment level and is leaving the listed company through the demerger."
+   },
+   {
+    "name": "Bio-stimulants and new crop nutrients (JUBISTAR and others)",
+    "kind": "product",
+    "what": "The Agri business added new crop-nutrition products. These include JUBISTAR, a bio-stimulant made from Australian bull kelp; Calcium Nitrate; and Super Ultra Gold, a fortified SSP. Together with Bio-Poshan and Shakti Zyme they form a bio-stimulant range that the company is actively promoting.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2024-25",
+    "numbers": {
+     "revenue_cr": 15.3,
+     "revenue_period": "FY2024-25, Agri Nutrients segment",
+     "share_of_sales_pct": 1.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹153 million converted to ₹15.3 crore. This is the whole Agri Nutrients segment, and the documents do not say that segment covers only these products.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The Agri Nutrients segment had ₹15.3 crore of revenue, about 1% of FY2024-25 sales, and no target is given.",
+    "earnings_effect": "The Agri Nutrients segment earned a ₹5.3 crore segment result in FY2024-25, up from ₹2.2 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "JUBISTAR stands out with its unique formulation, sourced from Australian bull kelp using a proprietary cold extraction process."
+     }
+    ],
+    "watch": "These products are small and sit in the Agri business that is being demerged."
+   },
+   {
+    "name": "Middle East branch (Jubilant Agri and Consumer Products MEA)",
+    "kind": "geography",
+    "what": "The company has a branch office in the Dubai Development Authority Free Zone. It was set up to explore marketing the company's products in the Middle East and other countries.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or target is given for the branch.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "which was setup to explore the business opportunity to market the products in the Middle East and other countries."
+     }
+    ],
+    "watch": "The branch is exploratory, with no reported sales."
+   },
+   {
+    "name": "New food polymer customers in Japan, Mexico and Europe",
+    "kind": "customer_class",
+    "what": "The solid PVAc (chewing-gum base) business added new customers in Japan, Mexico and Europe and raised its global market share. Management says this helped volumes and profitability.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The global chewing gum market size was estimated to be around US$28.69 billion in 2024."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new customers.",
+    "earnings_effect": "The company reports improved profitability in solid PVAc from better cost management and price realisations.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2024-25, the business has worked around these pivots and has been able to include some new customers in Japan, Mexico, and Europe."
+     }
+    ],
+    "watch": "The end-market is low-growth, sugary gum sales are declining, and a handful of customers hold most of the market."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "A shortage of other phosphatic fertilisers, together with expectations of a normal monsoon, lifted SSP demand.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The P&K Fertilisers segment saw a high double-digit growth in the Q4 of FY2024-25 due to the anticipation of a normal monsoon and shortage of other phosphatic fertilisers."
+   },
+   {
+    "condition": "Red Sea and Middle East disruptions raised ocean freight costs and lengthened export transit times.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This has not only led to increased ocean freight costs but also extended shipping times from India to Europe and the Americas due to the rerouting of vessels."
+   },
+   {
+    "condition": "Higher input and freight costs held down latex margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Margins for the business remained constrained due to higher input costs and export freight costs."
+   },
+   {
+    "condition": "Muted Indian automotive growth limits OEM tyre demand for latex.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Indian Automotive sector is likely to deliver muted growth in FY2025-26, with a few key segments expected to see a decline."
+   },
+   {
+    "condition": "SSP demand depends on the prices of competing DAP and NPK fertilisers and on the Nutrient Based Subsidy.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The demand for SSP is highly sensitive to the international prices of these alternatives and their raw materials (rock phosphate, sulfur), as well as to government policies like the Nutrient Based Subsidy (NBS)."
+   }
+  ],
+  "summary": "Most of what is new at Jubilant Agri and Consumer Products consists of extensions next to its existing businesses rather than new businesses. These are Construction Latex (ENBUILD), maintenance adhesives and construction chemicals, packaging adhesives still in trials, and adhesive-polymer capacity at Savli that partly started production in June 2026, with the rest due within 6 to 8 months. None of these has a disclosed revenue, capacity or capex figure, so none can be sized against the ₹2,018 crore of trailing sales. The biggest change is structural: the Agri Products and Sulphuric Acid business is being demerged into Jubilant Agri Solutions. That business was 29% of FY2024-25 revenue, and its new states, bio-stimulants and planned NPS complex fertiliser go with it. After the demerger the listed company would be essentially a polymers, adhesives and chemicals business. The documents do not say what any of the new products do to margins. Profitability looks under pressure: the latest quarter's operating margin was 5%, against the 9.4% EBITDA margin the annual report gives for FY2024-25, although the two measures may not be defined the same way. No call transcripts or presentation contents were provided, so management's latest commentary could not be checked. Whether the construction, packaging and maintenance extensions become material is still unproven.",
+  "nothing_new_because": null
+ }
+}

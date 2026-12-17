@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## KPITTECH — KPIT Technologies Ltd.
 
@@ -6,64 +6,63 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Two early founders, Ajay Bhagwat and Ashwini Bhagwat, holding 0.82% together, asked to be reclassified from promoter to public. The board approved on 29 January 2026 and both exchanges on 29 April 2026. Promoter holding fell from 39.42% to 38.6%. Control is unchanged.
+**Ownership — A promoter leaves; no new one arrives.** Early co-founders Ajay and Ashwini Bhagwat, who held 0.82% together, asked to be reclassified from promoter to public shareholders. The board approved, and BSE and NSE gave approval on 29 April 2026. The Patil and Pandit promoters remain and keep control.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Ajay Shridhar Bhagwat | founder family | 0.80% | 0.80% (now held as a public shareholder) |
+| Outgoing | Ajay Shridhar Bhagwat | founder family | 0.80% | 0.80% (now held as public) |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Bhagwat family (Ajay Shridhar Bhagwat; Ashwini Ajay Bhagwat): **0.82%**, kept as a public shareholder; Staying promoter — Pandit family (Proficient Finstock LLP; Nirmala Shashishekhar Pandit); Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil); Shrikrishna Manohar Patwardhan; Sachin Dattatraya Tikekar; K And P Management Services Pvt Ltd; Hemlata A Shende: **38.6%**. *Basis: Shareholding pattern at 30 June 2026, after exchange approval of reclassification on 29 April 2026.*
+**Final shareholding:** Outgoing promoter — Bhagwat family (Ajay Shridhar Bhagwat; Ashwini Ajay Bhagwat): **0.82%**, kept as a public shareholder; Staying promoter — Patil and Pandit families (Proficient Finstock LLP); Patil family (Kishor Parshuram Patil); Pandit family; Patil-led founder group (Other promoters): **38.6%**. *Basis: after exchange approval on 29 April 2026; promoter-group holding at 30 June 2026.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Ajay Bhagwat sold about 0.02% on the open market in December 2025. He and Ashwini Bhagwat then applied on 17 January 2026 to be reclassified as public shareholders and kept their 0.82%. BSE and NSE approved on 29 April 2026.
+**How the promoter left:** Reclassification — Nobody arrived. The Bhagwats kept their 22,46,839 shares (0.82%) and were reclassified from promoter to public under Regulation 31A. They asked on 17 January 2026, the board approved on 29 January, and BSE and NSE approved on 29 April 2026.
 
 - mode: reclassification of promoters · control does not change
-- Why the seller is selling, in their words: “Not involved in operations for two decades, off the board for ten years, runs separate business Renu Electronics; the holding is purely a financial investment.”
-- Management changing with it: None linked to it. The outgoing promoters have not been on the board for ten years, and the company says the reclassification has no impact on governance, management or control.
+- Why the seller is selling, in their words: “No link to the company's day-to-day operations for two decades. Runs a separate company, Renu Electronics. Off the board for 10 years. Holding is purely a financial investment.”
+- Management changing with it: None tied to the reclassification. The Bhagwats have not been on the board for 10 years. On the same day, Parag Shah was appointed independent director and Anup Sable became COO, separately.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Two early founders, Ajay Bhagwat and Ashwini Bhagwat, holding 0.82% together, asked to be reclassified from promoter to public. The board approved on 29 January 2026 and both exchanges on 29 April 2026. Promoter holding fell from 39.42% to 38.6%. Control is unchanged.
+**What is happening:** Early co-founders Ajay and Ashwini Bhagwat, who held 0.82% together, asked to be reclassified from promoter to public shareholders. The board approved, and BSE and NSE gave approval on 29 April 2026. The Patil and Pandit promoters remain and keep control.
 
 - **Leaving as promoter:** Bhagwat family (Ajay Shridhar Bhagwat), 0.8% → 0.8% (kept, now as a public shareholder); Bhagwat family (Ashwini Ajay Bhagwat), 0.02% → 0.02%
-- **Staying as promoter:** Pandit family (Proficient Finstock LLP), was 32.41%; Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil), was 4.92%; Pandit family (Nirmala Shashishekhar Pandit), was 0.48%; Shrikrishna Manohar Patwardhan, was 0.4%; Sachin Dattatraya Tikekar, was 0.27%; K And P Management Services Pvt Ltd, was 0.11%; Hemlata A Shende, 0% → 0%
+- **Staying as promoter:** Patil and Pandit families (Proficient Finstock LLP), was 32.41%; Patil family (Kishor Parshuram Patil), was 4.88%; Pandit family, was 0.48%; Patil-led founder group (Other promoters), was 0.82%
 - **Arriving as promoter:** nobody
-- **Control:** Founder promoter group led by Proficient Finstock LLP → Same founder promoter group led by Proficient Finstock LLP; Nirmala Pandit now its SBO
+- **Control:** Patil and Pandit founder families via Proficient Finstock LLP → Patil and Pandit founder families via Proficient Finstock LLP
 
-**Final shareholding:** Outgoing promoter — Bhagwat family (Ajay Shridhar Bhagwat; Ashwini Ajay Bhagwat): **0.82%**, kept as a public shareholder; Staying promoter — Pandit family (Proficient Finstock LLP; Nirmala Shashishekhar Pandit); Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil); Shrikrishna Manohar Patwardhan; Sachin Dattatraya Tikekar; K And P Management Services Pvt Ltd; Hemlata A Shende: **38.6%**. *Basis: Shareholding pattern at 30 June 2026, after exchange approval of reclassification on 29 April 2026.*
+**Final shareholding:** Outgoing promoter — Bhagwat family (Ajay Shridhar Bhagwat; Ashwini Ajay Bhagwat): **0.82%**, kept as a public shareholder; Staying promoter — Patil and Pandit families (Proficient Finstock LLP); Patil family (Kishor Parshuram Patil); Pandit family; Patil-led founder group (Other promoters): **38.6%**. *Basis: after exchange approval on 29 April 2026; promoter-group holding at 30 June 2026.*
 
-**How the promoter left:** Reclassification — Nobody arrived. Ajay Bhagwat sold about 0.02% on the open market in December 2025. He and Ashwini Bhagwat then applied on 17 January 2026 to be reclassified as public shareholders and kept their 0.82%. BSE and NSE approved on 29 April 2026.
+**How the promoter left:** Reclassification — Nobody arrived. The Bhagwats kept their 22,46,839 shares (0.82%) and were reclassified from promoter to public under Regulation 31A. They asked on 17 January 2026, the board approved on 29 January, and BSE and NSE approved on 29 April 2026.
 
-**Share price since the announcement:** ₹1,163.10 (2026-01-19) → ₹528.95 on 2026-12-01: −54.5% in 10 months (under a year: not annualised); Nifty 500 +3.7% over the same days. Price only, dividends not included.
+> **Small holding.** The promoter who left held only 0.82% of the company; the promoter who stays — Patil and Pandit families (Proficient Finstock LLP), was 32.41%; Patil family (Kishor Parshuram Patil), was 4.88%; Pandit family, was 0.48%; Patil-led founder group (Other promoters), was 0.82% — is unchanged. Control after: Patil and Pandit founder families via Proficient Finstock LLP.
 
-> **Small holding.** The promoter who left held only 0.82% of the company; the promoter who stays — Pandit family (Proficient Finstock LLP), was 32.41%; Kishor Patil family (Kishor Parshuram Patil and Anupama Kishor Patil), was 4.92%; Pandit family (Nirmala Shashishekhar Pandit), was 0.48%; Shrikrishna Manohar Patwardhan, was 0.4%; Sachin Dattatraya Tikekar, was 0.27%; K And P Management Services Pvt Ltd, was 0.11%; Hemlata A Shende, 0% → 0% — is unchanged. Control after: Same founder promoter group led by Proficient Finstock LLP; Nirmala Pandit now its SBO.
-
-**How it was structured:** Single leg: a reclassification of promoters, with no shares sold, issued or transferred. Ajay and Ashwini Bhagwat asked to move their 0.82% from promoter to public. The board approved, the company applied to both exchanges, and both gave no-objection. Promoter holding fell from 39.42% to 38.6%. The Bhagwats keep their shares. Control is unchanged.
+**How it was structured:** There was one step: a promoter reclassification under Regulation 31A. Two early co-founders, Ajay and Ashwini Bhagwat, asked to move their 0.82% from the promoter category to public. The board approved it on 29 January 2026, and BSE and NSE approved it on 29 April 2026. No shares changed hands. The Patil and Pandit promoters keep control.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Ajay and Ashwini Bhagwat (promoter category) | Same holders, now public shareholders | 2,246,839 | 0.82% | — | — | completed |
+| reclassification of promoters | Bhagwat family (outgoing promoters) | public shareholders category | 2,246,839 | 0.82% | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,097.70 | −9.3% | — | — | — | **39.44%** | *NSE shareholding register* |
-| 2026-01-05 | *Quyosh Energia Private Limited (promoter) acquired via open market, trades of 29-DEC-2025 to 31-DEC-2025* *— holds 0.81% after* | 0.81% of the capital | — | ₹1,151.00 | −1.4% | +4.9% | — | — | — | *Reg 29 disclosure* |
-| 2026-01-17 | Ajay and Ashwini Bhagwat sent request letters to be reclassified from promoter to public, and KPIT disclosed them. **Control: Proficient Finstock-led promoter group.** | — | — | ₹1,163.10 (next session, 2026-01-19) | −2.0% | +1.1% | — | 0.82% | 39.42% | Exchange disclosure, 17 January 2026 |
-| 2026-01-18 | KPIT clarified the Bhagwats are early founders with no board or management role, so control is unaffected. **Control: Proficient Finstock-led promoter group.** | — | — | ₹1,163.10 (next session, 2026-01-19) | −2.0% | +1.1% | — | 0.82% | — | Exchange disclosure, 18 January 2026 |
-| 2026-01-29 | The board approved the reclassification of both Bhagwats to public, subject to approval from BSE and NSE. **Control: Proficient Finstock-led promoter group.** | — | — | ₹1,042.80 | −5.7% | −10.3% | — | 0.82% | — | Board meeting outcome, 29 January 2026 |
-| 2026-02-02 | KPIT submitted the reclassification application for both Bhagwats to BSE and NSE. **Control: Proficient Finstock-led promoter group.** | — | — | ₹998.50 | −4.2% | −4.2% | — | 0.82% | — | Exchange disclosure, 2 February 2026 |
-| 2026-04-29 | NSE and BSE each issued a no-objection letter reclassifying Ajay and Ashwini Bhagwat as public shareholders. **Control: Proficient Finstock-led promoter group.** | — | — | ₹740.05 | +0.8% | −25.9% | — | 0.82% | — | NSE and BSE letters, 29 April 2026 |
-| 2026-04-30 | KPIT told the exchanges that both approvals had been received for the Bhagwats' 2,246,839 shares. **Control: Proficient Finstock-led promoter group.** | — | — | ₹759.05 | +2.6% | +2.6% | — | 0.82% | — | Exchange disclosure, 30 April 2026 |
-| 2026-06-30 | The first quarter-end shareholding register after reclassification showed promoter and group holding at 38.6%. **Control: Proficient Finstock-led promoter group.** | — | — | ₹671.55 | −5.7% | −11.5% | — | — | 38.6% | NSE shareholding register, June 2026 |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 39.42%)* | — | — | ₹671.55 | −5.7% | −11.5% | — | — | **38.6%** | *NSE shareholding register* |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **39.44%** | *NSE shareholding register* |
+| 2025-12-31 | The promoter group, including the Bhagwats, held 39.42%; Proficient Finstock LLP held 32.41% and Kishor Patil 4.88%. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | 39.42% | 39.42% | Disclosure, 17 Jan 2026 |
+| 2026-01-05 | *Quyosh Energia Private Limited (promoter) acquired via open market, trades of 29-DEC-2025 to 31-DEC-2025* *— holds 0.81% after* | 0.81% of the capital | — | — | — | — | — | — | — | *Reg 29 disclosure* |
+| 2026-01-17 | Ajay and Ashwini Bhagwat asked to be reclassified from promoter to public, and the company disclosed the request. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | 39.42% | 39.42% | Reg 31A(8)(a) disclosure, 17 Jan 2026 |
+| 2026-01-18 | The company said the Bhagwats have had no operating or board role, so reclassifying them will not affect control. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | — | — | Update disclosure, 18 Jan 2026 |
+| 2026-01-29 | The board approved the reclassification, subject to approval from BSE and NSE. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | — | — | Board outcome, 29 Jan 2026 |
+| 2026-02-02 | The company applied to BSE and NSE for approval of the reclassification. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | — | — | Reg 31A(8)(c) disclosure, 2 Feb 2026 |
+| 2026-04-29 | NSE and BSE approved the reclassification, so the Bhagwats' shares now count as public. **Control: Patil and Pandit families (Proficient Finstock LLP).** | 2,246,839 shares (0.82%) | — | — | — | — | — | — | — | NSE and BSE letters, 29 Apr 2026 |
+| 2026-04-30 | The company told the exchanges it had received their approval of the reclassification. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | — | — | Reg 31A disclosure, 30 Apr 2026 |
+| 2026-06-30 | The NSE shareholding register showed the promoter group at 38.6% after the reclassification. **Control: Patil and Pandit families (Proficient Finstock LLP).** | — | — | — | — | — | — | 38.6% | 38.6% | NSE shareholding register, Q1 FY27 |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 39.42%)* | — | — | — | — | — | — | — | **38.6%** | *NSE shareholding register* |
 
-**Share price over the change:** ₹1,209.80 on 2025-09-29, the last close before the first step → ₹528.95 on 2026-12-01: **−56.3%** (Nifty 500 +6.6% over the same days).
+*Share price: the exchange's price files on hand do not cover these dates.*
 
-**Before:** Promoters 39.42%: Proficient Finstock 32.41%, Kishor Patil family 4.92%, Pandit individuals 0.48%, Patwardhan 0.40%, Tikekar 0.27%, K and P Management 0.11%, Hemlata Shende 0.00%, Bhagwats 0.82%. Public: not stated.
+**Before:** Promoter group 39.42%: Proficient Finstock LLP 32.41%, Kishor Patil 4.88%, Bhagwats 0.82%, other Patil, Pandit and related promoters the rest. Public 60.58% (100% minus 39.42%).
 
-**After:** Promoters 38.6%, still led by Proficient Finstock. The Bhagwats keep 0.82% (Ajay 0.80%, Ashwini 0.02%) as public shareholders. Individual promoter holdings after reclassification: not stated.
+**After:** Promoter group 38.6% (NSE, 30 June 2026), led by Proficient Finstock LLP and the Patil and Pandit families. The Bhagwats keep their 0.82%, now as public shareholders.
 
-- In the documents: “In light of above, their reclassification from the ‘Promoter’ category to the ‘Public’ category will not have any impact on the Company’s governance, management, or control.”
+- In the documents: “This is to inform you that, the Company has received approval from National Stock Exchange of India Limited (NSE) and BSE Limited (BSE) on April 29, 2026, regarding the applications seeking reclassification of the Two Promoters Mr. Ajay Bhagwat & Ms. Ashwini Bhagwat (“Outgoing Promotors”) as public shareholder.”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 39.44% (2025-09-30) → 39.42% (2025-12-31) → 39.42% (2026-03-31) → 38.6% (2026-06-30) → 38.6% (2026-09-30)
 **Reg 29 disclosures in the window:** promoters sold 0.02% and bought 0.81%.
@@ -92,11 +91,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/KPITTECH.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,187.20 (2026-01-16) and ₹522.20 (2026-11-26) — not comparable: the price moved by more than a split or demerger would explain away — check for a corporate action.
-
 ### 3. Track record — the outgoing management
 
-**Ajay Shridhar Bhagwat** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 0.80% → 0.80% (now held as a public shareholder).
+**Ajay Shridhar Bhagwat** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 0.80% → 0.80% (now held as public).
 
 ### 4. Track record — the incoming management
 

@@ -1,0 +1,282 @@
+{
+ "symbol": "FOSECOIND",
+ "stamp": "2f342d524c32917a7bd3879cf85e9786",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:44:17",
+ "usage": {
+  "input": 12040,
+  "output": 4317,
+  "seconds": 38
+ },
+ "cost_usd": 0.1345,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 692.0,
+   "sales_prev_ttm_cr": 593.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 199.0,
+   "sales_growth_latest_quarter": 0.3178807947019868,
+   "opm_pct": 17.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 848
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106747004",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-12",
+    "title": "Investor presentation",
+    "doc_id": "106619222",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106438556",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Update on acquisition by the Company of 75% of the total paid-up equity share capital of Morganite Crucible (India) Limited held by the promoters of Morganite Crucible (India) Limited",
+    "doc_id": "106440591",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Outcome of Board Meeting — Foseco India Limited has submitted to the Exchange, the financial results (standalone and consolidated) for the financial year ended December 31, 2025.",
+    "doc_id": "106544815",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106544821",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Appointment — Appointment of Joshi Apte & Associates as Cost Auditor of the company w.e.f. January 01, 2026.",
+    "doc_id": "106544833",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — Foseco India Limited has filed with the Exchange 'Machine Readable / Legible copy of Financial Results'.",
+    "doc_id": "106549706",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Foseco India Limited has submitted to the Exchange, the standalone and consolidated financial results for the period ended March 31, 2026.",
+    "doc_id": "106619180",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Appointment — Re-appointment of Ernst & Young LLP, Internal Auditor of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106619181",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 12, 2026 - Sale of Equity Shares of Subsidiary Company",
+    "doc_id": "106619383",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — Business Responsibility & Sustainability Report (BRSR) for the year ended 31 December 2025",
+    "doc_id": "106632733",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates - Regulation 36 of SEBI (LODR) Letter providing web-link of the Annual Report",
+    "doc_id": "106639947",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — General Updates on Sale of Shares of Subsidiary Company",
+    "doc_id": "106669708",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "General Updates — General Updates - Regulation 46 of SEBI (LODR) - Providing Web-Link of the Investor Presentation posted on the website of the Company",
+    "doc_id": "106678775",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106742754",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106742777",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Foseco India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742851",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Foseco India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026, together with the review report of the statutory auditors.",
+    "doc_id": "106851444",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Public Announcement-Open Offer — Citigroup Global Markets India Private Limited (Manager to Open Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Foseco India Limited (Target Company) under Regulations 3(1), 4 and 5(1) read with Regulations 13(1), 13(2)(e), 14 and 15(1) and other applicable provisions of the Securities and Exchange Board of India (Substantial Acqui",
+    "doc_id": "106875165",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Agreements — execution of the co-operation agreement entered into by Vesuvius plc (the ultimate holding company) of the company",
+    "doc_id": "106875826",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — the Public announcement in relation to the open offer to the public shareholders of the Company under the SEBI (SAST) Regulations",
+    "doc_id": "106875837",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The documents provided say little about what Foseco India sells day to day. The two investor presentations [P1, P2] are only cover letters that point to the company's website, and no call transcript was supplied. The data source labels the company Specialty Chemicals, and its ultimate holding company is Vesuvius plc. Sales for the four quarters to September 2026 were ₹692 crore, against ₹593 crore in the four quarters before, and the latest quarter was ₹199 crore, up 31.8%, at a 17% operating margin. Since November 2025 it has also owned a listed subsidiary, Foseco Crucible (India) Limited, formerly Morganite Crucible (India) Limited. No segment split or customer breakdown is stated.",
+  "new": [
+   {
+    "name": "Acquisition of 75% of Morganite Crucible (India) Limited, now Foseco Crucible (India) Limited",
+    "kind": "acquisition",
+    "what": "Under a share purchase agreement dated 22 August 2025, Foseco India agreed to buy up to 42,00,000 shares, or 75%, of Morganite Crucible (India) Limited from its promoters, Morganite Crucible Limited and Morgan Terrassen B.V. The company updated the exchanges on the acquisition on 12 November 2025. On the same date it allotted its own shares on a preferential basis to the same two sellers, with 5,90,744 shares shown for the first allottee. The target was renamed Foseco Crucible (India) Limited and is described as a subsidiary. In May to June 2026 Foseco sold 1.77% of it in the open market for about ₹12.0 crore so that the subsidiary meets minimum public shareholding rules. This adds a separate listed crucible business to the group, and the company's consolidated results now include it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Agreement signed 22 August 2025; acquisition update and share allotment 12 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only rupee figure stated is the sale of 1.77% of the subsidiary for approximately INR 11,99,72,779, which is about ₹12.0 crore [F012]. The documents state no purchase price, no subsidiary revenue and no contribution to consolidated sales. Consolidated sales rose 16.7% year on year to ₹692 crore and the latest quarter rose 31.8%, but the documents do not attribute any of that growth to this acquisition. The stage is set at 'launched' because this is an operating business whose size within the group is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for Foseco Crucible (India) Limited, so it cannot be sized against Foseco India's ₹692 crore of trailing sales. The 1.77% stake sold for about ₹12.0 crore is a market value for the shares, not a sales figure.",
+    "earnings_effect": "Not stated. Foseco issued its own shares to the sellers on a preferential basis, which dilutes existing shareholders, but no figure is given for the effect on earnings per share.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "for acquisition by the Company of up to 42,00,000 fully paid up equity shares of the Target Company from the Sellers, constituting 75% of the total paid up equity share capital of the Target Company on a fully diluted basis."
+     },
+     {
+      "doc": "F001",
+      "quote": "approved the allotment of the equity shares of the Company, on a preferential basis, to the following allottees"
+     },
+     {
+      "doc": "F012",
+      "quote": "the Company has successfully completed the sale of 99,081 equity shares constituting 1.77% of the total paid up equity share capital of Foseco Crucible (India) Limited (formerly known as Morganite Crucible (India) Limited)"
+     }
+    ],
+    "watch": "The documents never state how large the crucible business is, what margin it earns or what was paid for it, so its contribution to sales and profit, and the dilution from the share issue, remain unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-08-22",
+    "kind": "acquisition",
+    "with": "Morganite Crucible Limited and Morgan Terrassen B.V., the promoters of Morganite Crucible (India) Limited",
+    "what": "Purchase of 42,00,000 shares, or 75%, of Morganite Crucible (India) Limited, now Foseco Crucible (India) Limited. Part of the deal involved a preferential issue of Foseco India shares to the sellers.",
+    "opens": "A controlling stake in a listed crucible maker, which is now a subsidiary.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "for acquisition by the Company of up to 42,00,000 fully paid up equity shares of the Target Company from the Sellers, constituting 75% of the total paid up equity share capital of the Target Company on a fully diluted basis."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "acquisition",
+    "with": "RHI Magnesita N.V. and RHI Magnesita Holdings Limited",
+    "what": "RHI Magnesita and Vesuvius plc, Foseco India's ultimate holding company, announced a recommended cash and share offer for all of Vesuvius's shares. As a result, a public announcement of an open offer to Foseco India's public shareholders was filed under the SEBI takeover regulations, and Vesuvius entered into a co-operation agreement.",
+    "opens": "A likely change in Foseco India's ultimate parent from Vesuvius to RHI Magnesita, and an open offer to its minority shareholders. The documents do not state any business effect on Foseco India.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "they have agreed the terms of a recommended cash and share offer to be made by the Bidders for the entire issued and to be issued share capital of Vesuvius"
+   }
+  ],
+  "industry": [],
+  "summary": "The one new business at Foseco India in these documents is its purchase of 75% of Morganite Crucible (India) Limited, now Foseco Crucible (India) Limited. The deal was agreed in August 2025 and the company updated the exchanges on it in November 2025, when it also issued its own shares to the sellers on a preferential basis. In mid-2026 Foseco sold 1.77% of the subsidiary for about ₹12.0 crore to meet public shareholding rules. Consolidated sales grew 16.7% to ₹692 crore over the last four quarters, and the latest quarter grew 31.8% at a 17% operating margin. The documents state no revenue, margin or price for the crucible business, so neither its share of that growth nor its potential share of sales can be measured. The other major development is RHI Magnesita's recommended offer for Vesuvius plc, announced on 30 November 2026. That offer would change Foseco India's ultimate parent and has triggered an open offer to its public shareholders, but the documents state no effect on its products, prices or demand. No orders, order book or industry conditions are stated, and the investor presentations supplied are only cover letters.",
+  "nothing_new_because": null
+ }
+}

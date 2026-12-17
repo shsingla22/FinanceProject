@@ -183,17 +183,19 @@ From the documents:
 - *call of 13 Nov 2026* — “Actually, see this, sir, the strain on APE growth is because of the market conditions affecting our ULIPs performance.”
 - *call of 28 May 2026* — “there are some expected regulatory changes particularly in respect of the risk-based capital being planned to be introduced.”
 
+**Across the industry** (Life Insurance): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 13 Aug 2026 | ownership: stake change no control change | The Government of India, LIC's promoter, sold 6.5% of the capital, taking its holding from 96.5% to 90.0%. It remains the only promoter and still controls the company. The route of the sale is recorded only as "Others". | not counted |
-| 24 Jun 2026 | CFO: effective | Shatmanyu Shrivastava takes over from Sunil Agrawal (internal); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
+| 13 Aug 2026 | ownership: stake change no control change | The President of India, acting through the Ministry of Finance, sold 6.5% of LIC's capital. The Government's holding fell from 96.5% to 90.0%. The Government remains the sole promoter and still controls the company. | not counted |
+| 24 Jun 2026 | CFO: effective | Shatmanyu Shrivastava takes over from Sunil Agrawal (internal); Chief Financial Officer. resignation | 25 |
 | 30 Sep 2026 | CFO: effective | Sonija M. S. takes over from Shatmanyu Shrivastava (internal); Chief Financial Officer (Key Managerial Personnel). retirement | 25 |
 
-From the filings: “Pursuant to Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 (“Listing Regulations”), this is to inform that Shri Sunil Agrawal, Chief Financial Officer and Key Managerial Personnel, Life Insurance Corporation of India (“the Corporation”) vide letter dated June 24, 2026, has resigned to pursue better prospects.”
+From the filings: “His resignation will be effective from the close of business hours of July 14, 2026 when he would cease to be Chief Financial Officer and Key Managerial Personnel of the Corporation.”
 
 ## A newer company
 
@@ -215,11 +217,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 28 | 1 × 19 + 0.3 × 19 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **32** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **48** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **83** | 15% of the rating |
 | **3. New high off a proper base** | **19** | 30% of the rating |
-| **Rating** | **36 — D** |  |
+| **Rating** | **44 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

@@ -1,0 +1,743 @@
+{
+ "symbol": "PTC",
+ "stamp": "23e350760a93bc4a05d7cf583e21d1e6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:02",
+ "usage": {
+  "input": 93142,
+  "output": 10783,
+  "seconds": 84
+ },
+ "cost_usd": 0.588228,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17889.0,
+   "sales_prev_ttm_cr": 15813.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5812.0,
+   "sales_growth_latest_quarter": 0.06466385784942297,
+   "opm_pct": 2.5,
+   "industry": "Power Trading",
+   "broad_industry": "Power",
+   "market_value_rank": 875
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850964",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735093",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641311",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541334",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448754",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840269",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725106",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — PTC India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437984",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Re-appointment of Mr. Prakash Mhaske as Non- Executive Independent Director of the company w.e.f. January 16, 2026 for a period of 3 years.",
+    "doc_id": "106438038",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr. Sukhdev Singh as Non- Executive Independent Director of the company w.e.f. November 11, 2025 for a period of 3 years",
+    "doc_id": "106438039",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106438060",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Summary of unaudited standalone and consolidated financial results for quarter and half year ended 30th September 2025\".",
+    "doc_id": "106438094",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — comments of Board on fine imposed by NSE & BSE",
+    "doc_id": "106438961",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Resignation — Resignation of Shri Arabandi Venu Prasad as Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106442279",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Cessation — Cessation of Sangeeta Kaushik (DIN-09157948) as Non- Executive Director (Nominee Director) of the company w.e.f. November 21, 2025 due to withdrawal of her nomination by NTPC Ltd. (nominating company)",
+    "doc_id": "106452221",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106455809",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Newspaper advertisements regarding its postal ballot notice, as published in newspapers on 10th December 2025.",
+    "doc_id": "106465021",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Agreements — Joint Venture Agreement signed with NLC India Renewables Ltd. on 12th December 2025.",
+    "doc_id": "106467669",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — PTC India Limited has filed intimation under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements), 2015 as per letter enclosed.",
+    "doc_id": "106506614",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — PTC India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106536004",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 14, 2026.",
+    "doc_id": "106536045",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Press release for Q3 and 9 months FY 2025-26 results\".",
+    "doc_id": "106536049",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106548910",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Cessation — Cessation of Dr. Jayant Dasgupta as Independent Director of the company w.e.f. April 13, 2026.",
+    "doc_id": "106587952",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Cessation — Cessation of Mrs Rashmi Verma as Independent Director of the company w.e.f. April 13, 2026.",
+    "doc_id": "106587953",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Cessation — Cessation of Mr Narendra Kumar as Independent Director of the company w.e.f. April 13, 2026.",
+    "doc_id": "106587954",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Management — change in designation of Dr. Manoj Kumar Jhawar (DIN: 07306454) from 'Chairman & Managing Director' to 'Managing Director & CEO' w.e.f. 13th April 2026.",
+    "doc_id": "106590137",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Appointment — Appointment of Sh. Sukhdev Singh (DIN: 03288811), existing Independent Director, as Non-Executive Chairman of the Company w.e.f. from the date of receipt of consent of CMDs of all four promoter companies, for a period till the completion of his existing tenure as an Independent Director i.e. up to 10th November 2028.",
+    "doc_id": "106591859",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr. Mohammad Afzal as Nominee Director (Non-Executive) of the company w.e.f. April 30, 2026, as per attached intimation.",
+    "doc_id": "106606512",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr Rajiv Ranjan Jha as Nominee Director of the company w.e.f. May 01, 2026, as per attached intimation.",
+    "doc_id": "106606513",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — PTC India Limited has informed the Exchange that Sh. Sukhdev Singh (DIN: 03288811), Independent Director, has assumed the charge as Non-Executive Chairman of the Company w.e.f. 15th May 2026, as per attached intimation.",
+    "doc_id": "106624704",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — PTC India Limited has informed the Exchange that Board of Directors of PTC in their meeting held on 15th May 2026 has appointed Sh. Umesh Kumar Nand (DIN: 11471412) as Non-Executive Nominee Director of NHPC Ltd. on the Board of PTC w.e.f. 15th May 2026, as per attached intimation.",
+    "doc_id": "106625361",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — PTC India Limited has submitted to the Exchange, the audited financial results (standalone & consolidated) for the quarter and year ended March 31, 2026.",
+    "doc_id": "106630138",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — decision taken by Board regarding its subsidiary, as per attached letter.",
+    "doc_id": "106630169",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release: Results for Q4 FY26 & FY 2025-26\".",
+    "doc_id": "106630223",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation about signing of Power Purchase Agreement'.",
+    "doc_id": "106686147",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Action(s) initiated or orders passed — Demand Notices received from Income Tax department toward Penalty as per details enclosed.",
+    "doc_id": "106717367",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Action(s) initiated or orders passed — Demand Notice received from Income Tax department toward Penalty as per details enclosed.",
+    "doc_id": "106721006",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — PTC India Limited has submitted to the Exchange, the unaudited financial results (standalone and consolidated) for the period ended Jun 30, 2026 along with limited review report of statutory auditors thereon, as approved by the Board in its meeting held on 4th August 2026.",
+    "doc_id": "106725067",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release for Q 1 FY 27\".",
+    "doc_id": "106725105",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — ESG rating given by CRISIL ESG Ratings & Analytics Ltd.",
+    "doc_id": "106749585",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — PTC India Limited has provided the Exchange the Business Responsibility and Sustainability Report for FY 2025-26.",
+    "doc_id": "106766142",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — letters sent to shareholders whose email addresses are not registered, providing them with weblink of Company's website where Annual Report FY 2025-26 can accessed",
+    "doc_id": "106768162",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — incorporation of Joint Venture Company, as per disclosure attached",
+    "doc_id": "106783185",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — extension of term of Executive Director (being Senior Management Personnel)",
+    "doc_id": "106802716",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Cessation — Cessation of Mr Rajiv Kumar Rohilla (DIN:10371161) as Non- Executive Nominee Director of the company w.e.f. October 15, 2026, as per attached disclosure.",
+    "doc_id": "106819209",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr. Amol Babulal Taori (DIN:11890590) as Non- Executive Nominee Director on the Board of the company as nominee of Power Grid Corporation of India Ltd. w.e.f. October 23, 2026.",
+    "doc_id": "106820681",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — ESG rating given by Crisil ESG Ratings & Analytics Ltd., as per attached disclosure.",
+    "doc_id": "106822715",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — PTC India Limited has informed the Exchange that the Board of PTC in its meeting held on 26th October 2026 has approved the incorporation of wholly owned subsidiary for setting up mineral exchange as per attached disclosure",
+    "doc_id": "106828287",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — PTC India Limited submit to the Exchange, the unaudited standalone and consolidated financial results for quarter and half year ended September 30, 2026.",
+    "doc_id": "106840096",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press release on unaudited financial results for quarter ended 30th September 2026\".",
+    "doc_id": "106840254",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Acquisition — incorporation of its wholly owned subsidiary on 25th November 2026, as per attached disclosure",
+    "doc_id": "106870604",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PTC India is a power trading company. It buys electricity from generators and sells it to state distribution companies (DISCOMs), commercial and industrial (C&I) consumers and utilities in Bhutan, Nepal and Bangladesh. It trades on the power exchanges and through short-, medium- and long-term bilateral contracts, and it also earns rebate and surcharge income and consultancy fees. In FY26 it traded 92.8 billion units, and about 60% of its volume now comes through exchange products. Its operating portfolio of long- and medium-term contracts exceeds 7,500 MW, of which 46% is hydro. Reported sales of ₹17,889 crore are gross bilateral turnover, because exchange turnover is excluded as agency business; the economics rest on a standalone operational income of only about ₹450 crore a year. The group also holds the NBFC subsidiary PTC India Financial Services (PFS), which it is trying to sell, and a 22.5% stake in Hindustan Power Exchange (HPX).",
+  "new": [
+   {
+    "name": "Mineral exchange subsidiary",
+    "kind": "business_line",
+    "what": "PTC plans to set up and run a regulated, delivery-based electronic exchange for minerals under the new Mineral Exchange Rules, 2026. The regulator is the Indian Bureau of Mines. The board approved a wholly owned subsidiary with equity of up to ₹65 crore on 26 Oct 2026, and PTC India Mineral Exchange Limited was incorporated on 25 Nov 2026. Management's case is that trade now done on e-auction platforms must migrate to exchanges, that PTC helped build IEX and HPX, and that its existing C&I clients include steel and mining companies.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 26 October 2026; subsidiary incorporated 25 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 65,
+     "target": null,
+     "market": "Mineral trade now done outside exchanges and on e-reverse auction platforms (for example MSTC and Mjunction), which regulation requires to move to exchange platforms; five minerals including iron ore are proposed initially"
+    },
+    "numbers_note": "The ₹65 crore is the board-approved ceiling for equity investment, not money already spent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target, volume or fee figures for the exchange. The only figure is the ₹65 crore equity ceiling, so it cannot be sized against sales of ₹17,889 crore.",
+    "earnings_effect": "Investment phase. Management says the investment is not very big, and hopes the platform could give long-term earnings visibility if it builds volumes. No margins are stated.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "The Board also approved equity investment of up to Rs. 65 crores in proposed subsidiary."
+     },
+     {
+      "doc": "F045",
+      "quote": "The certificate of incorporation has been received on 25th November, 2026 from Ministry of Corporate Affairs, Government of India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently MSTC and Mjunction, they do a lot of trading on their electronic platforms, but as per the regulation, they also have to migrate all these trades to an exchange platform."
+     }
+    ],
+    "watch": "PTC has not yet received IBM registration (it asked for more time to apply), and it is unproven whether a new exchange can win buyers and sellers from established platforms."
+   },
+   {
+    "name": "Renewable-asset joint venture with NLC India Renewables (NIRL PTC Renewables Ltd)",
+    "kind": "partnership",
+    "what": "PTC and NLC India Renewables formed a joint venture to develop up to 2,000 MW of green energy projects: solar, wind, hydro and battery storage. The JV agreement was signed in December 2025, government (DPE) approval followed, and the JV company was incorporated in September 2026. Its board has met, and a business plan is being drawn up. PTC would be the minority partner and would contribute trading and customer-finding skills.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV agreement 12 December 2025; JV incorporated 16 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Green Energy Projects (up to 2000 MW) on pan India basis in phased manner",
+     "market": null
+    },
+    "numbers_note": "₹500 crore is the board's in-principle limit for PTC's investment. In Nov 2025 management said NLC would put in about three times that amount, making a corpus of around ₹2,000 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or project figures are given. Management says little business is expected in the next one to two years, and new projects typically take 3 to 4 years to get grid connectivity. As a minority JV, its revenue may not be consolidated into PTC's sales.",
+    "earnings_effect": "Investment phase. The documents state no return or margin.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "development of Green Energy Projects (up to 2000 MW) i.e., solar, wind, hydro, battery storage system, etc. on pan India basis in phased manner"
+     },
+     {
+      "doc": "T2",
+      "quote": "We had sought permission of the Board to invest up to Rs. 500 crore rupees into that JV, but that will unfold over a period of time as to what kind of projects we are deciding to execute."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in the near-term 1 year, 2 year I think it will be unwise to expect a lot of business activity"
+     }
+    ],
+    "watch": "Projects depend on grid connectivity and approvals that may take 3 to 4 years, and PTC sold its own renewable assets (PEL) only recently."
+   },
+   {
+    "name": "1,200 MW long-term solar PPA with NTPC Renewable Energy",
+    "kind": "order",
+    "what": "In July 2026 PTC signed a 25-year power purchase agreement to buy 1,200 MW of solar power from NTPC Renewable Energy under a bilateral arrangement. This is a large addition to an operating long- and medium-term portfolio of more than 7,500 MW, at a time when management says new long-term conventional contracts are largely closed to traders. Long-term trades earn the company's highest per-unit margin.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "PPA signed 3 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe FY29, we can expect that",
+     "market": null
+    },
+    "numbers_note": "No rupee value, tariff or volume is stated. 1,200 MW is about 16% of the 7,500 MW long- and medium-term portfolio by capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value or expected units are given, so it cannot be set against sales of ₹17,889 crore. Flows are expected only from about FY29.",
+    "earnings_effect": "Long-term trade earned 7.98 paise per unit in Q2 FY27 against 2.89 paise overall, so the PPA should help margins once it flows. The documents do not quantify the effect.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "PTC India Limited has entered into a Power Purchase Agreement on 3rd July 2026 with NTPC Renewable Energy Ltd."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, that is a long-term, but there, it will take some time to come online. So, maybe FY29, we can expect that."
+     },
+     {
+      "doc": "T1",
+      "quote": "For long term trade it is 7.98 paisa per unit."
+     }
+    ],
+    "watch": "Supply starts only around FY29, and T1 notes that renewable projects are facing commissioning slippages."
+   },
+   {
+    "name": "Battery energy storage (BESS) sourcing and trading",
+    "kind": "technology",
+    "what": "PTC has floated an expression of interest to procure 500 MW / 2,000 MWh of battery storage capacity on a long-term basis. It is weighing whether to own storage assets or rent them. It already trades power from early BESS operators. The aim is to buy cheap daytime power, store it, and sell into the evening peak, profiting from wide intra-day price swings.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EoI first described in the Nov 2025 call (500 MW solar plus 250 MW/1,000 MWh storage); enlarged to 500 MW/2,000 MWh by Nov 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Installed energy storage capacity in India still below 20 GWh; diurnal prices range from under Rs 1 to the Rs 10 per unit ceiling"
+    },
+    "numbers_note": "The EoI size changed between documents; the latest (T1/P1) figure, 500 MW/2,000 MWh, is used.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the EoI size is given. There is no revenue, spread or investment figure.",
+    "earnings_effect": "Management says margins will depend on how the portfolio evolves and that storage could widen spreads. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "and have floated 500-megawatt / 2000 megawatt-hour for procurement of long-term power in the renewable energy space."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are looking both type of opportunities, whichever comes cheaper."
+     },
+     {
+      "doc": "T3",
+      "quote": "even for BESS also, we were the first to start trading BESS power"
+     }
+    ],
+    "watch": "Management itself expects new storage capacity over the next 12 to 18 months to moderate the price spikes this strategy relies on."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-03",
+    "what": "25-year PPA to buy 1,200 MW of solar power under a bilateral arrangement",
+    "customer": "NTPC Renewable Energy Ltd (seller)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "PTC India Limited has entered into a Power Purchase Agreement on 3rd July 2026 with NTPC Renewable Energy Ltd."
+   },
+   {
+    "date": null,
+    "what": "Short-term winter export of up to 1,200 MW of power to Bhutan",
+    "customer": "Bhutan",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "The contract for supply of 1200 megawatt power in winter months to Bhutan has been signed."
+   },
+   {
+    "date": null,
+    "what": "Extension of a 204 MW medium-term power supply contract to Nepal up to 2028",
+    "customer": "Nepal",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Extending contract of 204 MW supply of power to Nepal for medium term up to 2028."
+   },
+   {
+    "date": null,
+    "what": "Three-year work order to procure power for Indian Railways",
+    "customer": "Railway Energy Management Company Ltd (REMCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "3 Year Work Order from Railway Energy Management Company Ltd. (REMCL) for the procurement of power for Indian Railways"
+   },
+   {
+    "date": null,
+    "what": "100 MW renewable energy long-term PPA, with the plant expected to be operational in Q1 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "we have executed PPA of 100 MW and the plant is expected to get operational by the first quarter of the financial year 2027."
+   },
+   {
+    "date": null,
+    "what": "74 MW green power sourcing",
+    "customer": "MRPL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Sourcing of Green Power for MRPL"
+   },
+   {
+    "date": null,
+    "what": "Consultancy assignment for the PM Surya Ghar rooftop solar programme",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Consultancy assignment for Accelerator Program of PM Surya Ghar: Muft Bijli Yojana."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-12",
+    "kind": "joint_venture",
+    "with": "NLC India Renewables Ltd (wholly owned by NLC India)",
+    "what": "JV to develop up to 2,000 MW of solar, wind, hydro and battery storage projects; JV company NIRL PTC Renewables Ltd incorporated 16 Sep 2026",
+    "opens": "Part-ownership of renewable and storage generation assets, plus trading rights over their power",
+    "value_cr": 500,
+    "doc": "F011",
+    "quote": "development of Green Energy Projects (up to 2000 MW) i.e., solar, wind, hydro, battery storage system, etc. on pan India basis in phased manner"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "SECI",
+    "what": "MoU to pursue merchant-side renewable power opportunities together",
+    "opens": "Merchant renewable power volumes, with SECI contracting the power and PTC selling it",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So that MoU with SECI basically aims and intends to mutually beneficial opportunities on the merchant side of power renewable energy business."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "DISCOMs have more cash and pay on time, cutting PTC's surcharge and rebate income",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Profit before tax has decreased mainly due to decrease in our net surcharge income due to good liquidity of the DISCOMs."
+   },
+   {
+    "condition": "Rising renewable share and scarce storage cause wide intra-day price swings, which create trading and storage opportunities",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the power market is witnessing significant diurnal price variation ranging from less than Rs. 1 per unit to regulatory ceiling of Rs. 10 per unit."
+   },
+   {
+    "condition": "Traders are barred from bidding in long-term conventional power tenders, which limits new high-margin long-term contracts",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Actually, you have to understand that for the long-term trades now in the SBD, the traders are not permitted to bid."
+   },
+   {
+    "condition": "Power exchange market coupling, which could shift volume to the associate HPX, is still awaiting regulation",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We are still awaiting regulatory directives in that regard."
+   },
+   {
+    "condition": "The Middle East conflict has raised gas costs and delayed renewable projects, indirectly affecting PTC's trading partners",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Obviously directly we are not affected, but it affects the trading behavior of our partners and that indirectly affects us."
+   }
+  ],
+  "summary": "PTC India remains a thin-margin power trader. Volumes are rising fast (up 24% in Q2 FY27), but profit is falling because healthier DISCOMs pay on time, cutting surcharge and rebate income. Four new threads stand out. The most genuinely new is a mineral exchange: a wholly owned subsidiary was incorporated in November 2026 with up to ₹65 crore of equity, but it still needs Indian Bureau of Mines registration. The second is the NLC India Renewables JV for up to 2,000 MW of green projects, with up to ₹500 crore from PTC; management itself expects little activity for one to two years. The third is a 25-year, 1,200 MW solar PPA with NTPC Renewable Energy, due around FY29, which adds to the high-margin long-term book (7.98 paise per unit against 2.89 paise overall). The fourth is a 500 MW/2,000 MWh battery storage procurement aimed at intra-day price spreads. None of these produces revenue today, and the documents give no revenue targets, so none can be sized against ₹17,889 crore of sales. For now they are investments, not earnings. Separately, the company is trying to sell its stake in PFS and NTPC is becoming its sole promoter; neither is a new business.",
+  "nothing_new_because": null
+ }
+}

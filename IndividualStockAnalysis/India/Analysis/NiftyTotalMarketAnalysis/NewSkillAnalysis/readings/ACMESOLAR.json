@@ -1,0 +1,1875 @@
+{
+ "symbol": "ACMESOLAR",
+ "stamp": "92d83b4302393d34ae6d3fb6f5ffedcd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:16",
+ "usage": {
+  "input": 179092,
+  "output": 17898,
+  "seconds": 143
+ },
+ "cost_usd": 1.074328,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2790.0,
+   "sales_prev_ttm_cr": 1815.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 887.0,
+   "sales_growth_latest_quarter": 0.8952991452991452,
+   "opm_pct": 85.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 279
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 64 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845498",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725310",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106623339",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520418",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434317",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833223",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717715",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"ACME Solar awarded 450 MW -1800 MWh SJVN FDRE-IV project\".",
+    "doc_id": "106436303",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"ICRA Assigns 'ICRA AA-/Stable' Rating toRs 990 crore Long-Term Bank Facilities of ACME Solar s project in Rajasthan\".",
+    "doc_id": "106436968",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) read with Regulation 6 of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106439917",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106444347",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106445557",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Press Release\".",
+    "doc_id": "106447463",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106449881",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Press Release\".",
+    "doc_id": "106450500",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"ACME Solar emerges winningbidder for 130 MW Railways REMCL Round The Clock RenewableEnergy tender\".",
+    "doc_id": "106452774",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106453731",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Financial Results for the period ended September 30, 2025 in Machine Readable Form'.",
+    "doc_id": "106463438",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106464467",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106465199",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468043",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106469664",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"ACME Solar appoints Ayalur Kumar as chief procurement officer and supply chain\".",
+    "doc_id": "106470351",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"ACME Solar secures INR 4725 crore financing and expands banking base\".",
+    "doc_id": "106470962",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106475720",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106475873",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106476659",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106477224",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106479137",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Credit Rating - ACME Venus Urja Private Limited, wholly owned subsidiary of ACME Solar Holdings Limited'.",
+    "doc_id": "106483024",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106485240",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106485243",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106489378",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr Yogesh Kumar Sanklecha as SMP of the company w.e.f. January 15, 2026.",
+    "doc_id": "106497708",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Cessation — Cessation of Mr Rahula Kumar Kashyapa as SMP of the company w.e.f. January 20, 2026.",
+    "doc_id": "106498524",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106499923",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"ACME Solar commissions additional 12 MW wind power project in Gujarat\".",
+    "doc_id": "106500334",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"ACME Solar elevates Yogesh Sanklecha as Head of Business Development and designated as Senior Management Personnel\".",
+    "doc_id": "106500340",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506676",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Acme Solar Holdings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512064",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release on Q3 FY 26 Results\".",
+    "doc_id": "106512075",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106512242",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"ACME Solar signs PPA for NHPCLtd s 250 MW ISTS-Connected FDRE Tranche-VI project\".",
+    "doc_id": "106512399",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Newspaper Publication of Financial Results\".",
+    "doc_id": "106514411",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106516546",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"ACME Solar appoints Rahul Kaushik as Head of Process Transformation\".",
+    "doc_id": "106518799",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release\".",
+    "doc_id": "106522835",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release\".",
+    "doc_id": "106522836",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — update on commissioning of additional 4 MW out of 100 MW capacity of wind power project",
+    "doc_id": "106525487",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106527417",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106528929",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106539721",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106544863",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106548579",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106549143",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Credit Rating - ACME Raisar Solar Energy Private Limited'.",
+    "doc_id": "106551792",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106551920",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Commencement of commercial production/operations — receipt of certificate of commissioning of 4 MW capacity of wind power project",
+    "doc_id": "106553123",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106555221",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Press Release\".",
+    "doc_id": "106555451",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Commencement of commercial production/operations — Commissioning of second phase of 33.335 MW/160.51 MWh out of 300 MW/1409.34 MWh capacity of Battery Energy Storage System (BESS) Project.",
+    "doc_id": "106556190",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"ACME Solar Commissions 143 MW / 481 MWh Battery Energy Storage System in Rajasthan\".",
+    "doc_id": "106556453",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Commencement of commercial production/operations — update on commissioning of additional 8 MW out of 100 MW capacity of wind power project",
+    "doc_id": "106559896",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Commencement of commercial production/operations — Update on commissioning of additional 4 MW out of 100 MW capacity of wind power project",
+    "doc_id": "106561816",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Commencement of commercial production/operations — Commencement of fourth phase of 95 MW capacity of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106564502",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Commencement of commercial production/operations — Commencement of first phase of 60 MW capacity of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106564504",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"ACME Solar commissions additional 155 MW / 470 MWh Battery Energy Storage System projects in Rajasthan\".",
+    "doc_id": "106564768",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Commencement of commercial production/operations — Commissioning of second phase of 35.714 MW capacity of Battery Energy Storage System (BESS) Project at Jaimalsar, Bikaner, Rajasthan",
+    "doc_id": "106566236",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Commencement of commercial production/operations — Update on commissioning of additional 4 MW capacity of wind power project in Gujarat.",
+    "doc_id": "106570281",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Receipt of show cause cum demand notice",
+    "doc_id": "106573332",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Commencement of commercial production/operations — Update on commissioning of third phase of 11.429 MW capacity of Battery Energy Storage System (BESS) Project in Rajasthan",
+    "doc_id": "106573443",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Commencement of commercial production/operations — Update on commissioning of third phase of 33.333 MW capacity of Battery Energy Storage System (BESS)Project located in Rajasthan",
+    "doc_id": "106576488",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Commencement of commercial production/operations — Update on commissioning of fourth phase of 33.333 MW capacity of Battery Energy Storage System(BESS) Project located in Rajsthan",
+    "doc_id": "106577709",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Commencement of commercial production/operations — Commissioning of Fifth Phase of 76 MW Capacity of Battery Energy Storage System (BESS) Project in Rajasthan",
+    "doc_id": "106581068",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Commencement of commercial production/operations — Commissioning of Fifth Phase of 33.334 MW Capacity of Battery Energy Storage System (BESS) Project in Rajasthan",
+    "doc_id": "106581072",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Commencement of commercial production/operations — Commissioning of additional 4 MW out of 100 MW capacity of Wind power project in Gujarat.",
+    "doc_id": "106584137",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Commencement of commercial production/operations — commissioning of fourth phase of 32.366 MW / 145.435 MWh capacity of BESS Project in Rajasthan",
+    "doc_id": "106588782",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Commencement of commercial production/operations — commissioning of additional 4 MW capacity of wind power project in Gujarat",
+    "doc_id": "106588790",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Commencement of commercial production/operations — commissioning of sixth phase of 38 MW / 80.252 MWh capacity of BESS Project in Rajasthan",
+    "doc_id": "106588801",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on show cause cum demand notice",
+    "doc_id": "106588832",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Commencement of commercial production/operations — Receipt Of Certificate Of Commissioning Of 16 MW Capacity Of Wind Power Project in Gujarat.",
+    "doc_id": "106593059",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on show cause cum demand notice",
+    "doc_id": "106594851",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"ACME Solar has achieved major milestone of cumulatively operationalising 2 GWh BESS capacity in Rajasthan\".",
+    "doc_id": "106596335",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Update on credit rating - ACME Dhaulpur Powertech Private Limited'.",
+    "doc_id": "106598087",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Commencement of commercial production/operations — updation on commissioning of additional capacity of BESS project in Rajasthan",
+    "doc_id": "106604633",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Commencement of commercial production/operations — update on commissioning of additional capacity of BESS project in Rajsthan",
+    "doc_id": "106608804",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on filing of an appeal before Appellate Tribunal for Electricity",
+    "doc_id": "106608818",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Credit Rating-ACME Sidlaghatta Solar Energy Private Limited'.",
+    "doc_id": "106610329",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Commencement of commercial production/operations — receipt of certificate of commissioning",
+    "doc_id": "106611907",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Acme Solar Holdings Limited has submitted to the Exchange - Outcome of the meeting of the Board of Directors of ACME Solar Holdings Limited held on 07.05.2026",
+    "doc_id": "106613934",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press Release on Q4 and FY26 results \".",
+    "doc_id": "106613935",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106615070",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — submission of Newspaper Publication w.r.t. Audited Financial Results for the Quarter and Financial Year ended March 31, 2026",
+    "doc_id": "106615781",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "General Updates — incorporation of wholly owned subsidiaries",
+    "doc_id": "106616211",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106617570",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Commencement of commercial production/operations — Update on commissioning of additional capacity of BESS project in Rajasthan",
+    "doc_id": "106617580",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Commencement of commercial production/operations — Update on commissioning of additional capacity of BESS project in Rajasthan",
+    "doc_id": "106617587",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Credit rating of ACME Platinum Urja Private Limited' (Wholly Owned Subsidiary)",
+    "doc_id": "106628193",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106636892",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Awarding of order(s)/contract(s) — Execution of Power Purchase Agreement",
+    "doc_id": "106640632",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Commencement of commercial production/operations — update on commissioning of additional capacity of BESS project in Rajasthan",
+    "doc_id": "106644394",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106651579",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Commencement of commercial production/operations — Update on commissioning of additional capacity of BESS project in Rajsthan",
+    "doc_id": "106651613",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106655267",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106655301",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"ACME Solar successfully completes INR 2,800 Crore Qualified Institutional Placement\".",
+    "doc_id": "106655515",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106662368",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Credit rating - ACME Heergarh Powertech Private Limited'.",
+    "doc_id": "106667177",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation — Resignation of Mr RISHI KUMAR MISHRA as Senior Management Personnel from the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106675823",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106676860",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106676873",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Commencement of commercial production/operations — Update on commissioning of Battery Energy Storage System (BESS) project",
+    "doc_id": "106682643",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Commencement of commercial production/operations — commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106699492",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"ACME Solar raises INR 2,646.64crore project funding for 450MW/1800MWh FDRE Project from REC Ltd\".",
+    "doc_id": "106699586",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Media Statement'.",
+    "doc_id": "106701821",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Commencement of commercial production/operations — commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106704009",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Bagging/Receiving of orders/contracts — execution of Power Purchase Agreement",
+    "doc_id": "106704388",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"ACME Solar operationalizes 3.62 GWh Battery Energy Storage System projects in Rajasthan\".",
+    "doc_id": "106708791",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Credit Rating of ACME Eco Clean Energy Private Limited and ACME Pokhran Solar Private Limited'.",
+    "doc_id": "106710412",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"ACME Solar raises INR 3,404.57 crore project funding for ACME Urja One 250 MW FDRE Project from Power Finance Corporation Limited\".",
+    "doc_id": "106714637",
+    "opened": false
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of the Board of Directors of ACME Solar Holdings Limited held on July 29, 2026",
+    "doc_id": "106716095",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release on Q1 FY27 results\".",
+    "doc_id": "106716170",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — submission of Newspaper Publication of Unaudited Financial Results for the Quarter ended June 30, 2026",
+    "doc_id": "106719661",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Full redemption of offshore dollar bonds through domestic refinancing\".",
+    "doc_id": "106738218",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — Acme Solar Holdings Limited has informed the Exchange theat 'ACME Solar Holdings Limited wins 300 MW capacity in SECI s 6000 MWh (1500MW X 4Hrs) Assured Peak Power Tender (FDRE-IX)'.",
+    "doc_id": "106755393",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106756731",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"ACME Solar raises INR 1571 crore project funding from IIFCL for ACME Renewtech Sixth 300 MW Assured Peak Power Project\".",
+    "doc_id": "106758262",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Commencement of commercial production/operations — Commissioning Of Battery Energy Storage System (BESS) Project in Rajasthan",
+    "doc_id": "106759610",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Bagging/Receiving of orders/contracts — receiving of Letter of Award.",
+    "doc_id": "106760361",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106765141",
+    "opened": false
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of M/s. BSR & Co. LLP as joint Statutory Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106765152",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106768897",
+    "opened": false
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106768922",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — approval of Incorporation of a wholly-owned subsidiary company in United Arab Emirates",
+    "doc_id": "106778124",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Commencement of commercial production/operations — Commissioning of solar power project in Rajasthan",
+    "doc_id": "106779830",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Commencement of commercial production/operations — Commissioning of Battery Energy Storage Systems (BESS) Project",
+    "doc_id": "106780139",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Acquisition — Incorporation of four wholly owned subsidiaries.",
+    "doc_id": "106781001",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"ACME Solar commissions 66.68 MW Solar Capacity and 300 MWh BESS Capacity in Rajasthan\".",
+    "doc_id": "106781304",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Commencement of commercial production/operations — update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106783873",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Amalgamation/Merger — the Scheme of Amalgamationamongst ACME Pokhran Solar Private Limited, ACME Sikar Solar Private Limited, ACME Eco Clean Energy Private Limited and ACME Solar Holdings Limited and their respective shareholders and creditors",
+    "doc_id": "106784931",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Acquisition — incorporation of wholly owned subsidiary",
+    "doc_id": "106785567",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Commencement of commercial production/operations — Update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106804084",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Commencement of commercial production/operations — Commissioning of Battery Energy Storage Systems (BESS) Project",
+    "doc_id": "106804105",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'ACME Solar operationalizes additional cumulative BESS capacity of 107.36 MW / 437.49 MWh in Rajasthan'.",
+    "doc_id": "106804567",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Appointment — Appointment of Mr. Nikhil Dhingra as Joint Managing Director & CEO of the company w.e.f. October 03, 2026. subject to approval of members of the Company.",
+    "doc_id": "106806409",
+    "opened": false
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Commencement of commercial production/operations — an update on commissioning of solar component of the Hybrid Power Project",
+    "doc_id": "106807515",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — incorporation of wholly owned subsidiaries",
+    "doc_id": "106808859",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Acquisition — incorporation of wholly owned subsidiaries",
+    "doc_id": "106816151",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — formation of a wholly owned subsidiary company in United Arab Emirates",
+    "doc_id": "106818038",
+    "opened": false
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Bagging/Receiving of orders/contracts — execution of PPA",
+    "doc_id": "106820695",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — ACME Solar s signs PPA for 300 MW / 1200 MWh assured peak supply SECI FDRE Project at INR 6/unit.",
+    "doc_id": "106821479",
+    "opened": false
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project at Rajasthan",
+    "doc_id": "106827040",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Commencement of commercial production/operations — an update on the commissioning of its Battery Energy Storage System (BESS) Project",
+    "doc_id": "106830966",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Acme Solar Holdings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833210",
+    "opened": false
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release on Q2 FY27 results\".",
+    "doc_id": "106833219",
+    "opened": false
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Bagging/Receiving of orders/contracts — execution of Power Purchase Agreement",
+    "doc_id": "106833479",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — signing of PPA with NTPC for 400 ISTS connected FDRE Project'.",
+    "doc_id": "106835666",
+    "opened": false
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — ACME Solar Holdings Limited has submitted Newspaper Publication of Unaudited Financial Results for the Quarter and half year ended September 30, 2026",
+    "doc_id": "106836156",
+    "opened": false
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Commencement of commercial production/operations — updation on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106837982",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Commencement of commercial production/operations — ACME Solar Holdings Limited has informed the Stock Exchanges regarding an update on the commissioning of the solar component of the Hybrid Power Project.",
+    "doc_id": "106840501",
+    "opened": true
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'ACME Solar commissions additional 66.68 MW solar capacity at its Hybrid Project in Rajasthan'.",
+    "doc_id": "106841019",
+    "opened": false
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Bagging/Receiving of orders/contracts — Execution of Power Purchase Agreement",
+    "doc_id": "106862970",
+    "opened": true
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106864165",
+    "opened": true
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Bagging/Receiving of orders/contracts — execution of Power Purchase Agreement. Press release is also enclosed",
+    "doc_id": "106864385",
+    "opened": true
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Commencement of commercial production/operations — Commissioning of Firm and Dispatchable Renewable Energy ( FDRE ) Project",
+    "doc_id": "106866667",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Commencement of commercial production/operations — Commissioning of Battery Energy Storage Systems (BESS) Project",
+    "doc_id": "106867864",
+    "opened": true
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106867866",
+    "opened": true
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Updates — ACME Solar Holdings Limited wins 50 MW of contracted capacity in GUVNL s e-reverse auction",
+    "doc_id": "106868349",
+    "opened": false
+   },
+   {
+    "id": "F162",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106870546",
+    "opened": true
+   },
+   {
+    "id": "F163",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106870584",
+    "opened": true
+   },
+   {
+    "id": "F164",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Commencement of commercial production/operations — Commissioning of Battery Energy Storage Systems (BESS) Project",
+    "doc_id": "106871152",
+    "opened": true
+   },
+   {
+    "id": "F165",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Commencement of commercial production/operations — commissioning of solar component of the Hybrid Power Project",
+    "doc_id": "106872232",
+    "opened": true
+   },
+   {
+    "id": "F166",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106873322",
+    "opened": true
+   },
+   {
+    "id": "F167",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106874755",
+    "opened": true
+   },
+   {
+    "id": "F168",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — ACME Solar s Key Business Update",
+    "doc_id": "106874939",
+    "opened": false
+   },
+   {
+    "id": "F169",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating by SES ESG Research Private Limited",
+    "doc_id": "106875956",
+    "opened": false
+   },
+   {
+    "id": "F170",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage System (BESS) Project",
+    "doc_id": "106879238",
+    "opened": true
+   },
+   {
+    "id": "F171",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — Revision in ESGRating by SES ESG Research Private Limited",
+    "doc_id": "106879660",
+    "opened": false
+   },
+   {
+    "id": "F172",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106881821",
+    "opened": true
+   },
+   {
+    "id": "F173",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Commencement of commercial production/operations — an update on commissioning of Battery Energy Storage Systems (BESS) Project",
+    "doc_id": "106886618",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ACME Solar is an independent power producer. It sells electricity from about 2,990 MW of operating solar and wind plants, mostly in Rajasthan, under 25-year fixed-tariff PPAs. Most buyers are central agencies such as SECI, NTPC, SJVN and NHPC, with some state discoms. Since early 2026 it also runs about 5.2 GWh of battery storage (BESS) that sells evening peak power to states on short-term contracts. In Q2 FY27, revenue from operations was ₹887 crore, of which BESS power sales were ₹324 crore (about 37%) and renewable generation the rest. Behind this sits a 4,310 MW PPA-signed under-construction portfolio of FDRE and hybrid projects, plus an in-house EPC arm that builds its plants.",
+  "new": [
+   {
+    "name": "Battery storage (BESS) selling short-term peak power",
+    "kind": "business_line",
+    "what": "The company installs batteries early at its operating substations, charges them cheaply and sells power at evening peak to states on short-term contracts of 6 to 12 months, plus some merchant sales. Batteries were first commissioned in February 2026 and reached about 5.2 GWh by October 2026. This is the main driver of the 89.5% year-on-year jump in quarterly sales. The capacity is eventually meant to serve the long-term FDRE PPAs, while management keeps about 10 GWh on a rolling basis for short-term sale.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "First BESS phase commissioned with COD 27 February 2026 (F046); ramped to about 5.2 GWh by October 2026.",
+    "numbers": {
+     "revenue_cr": 324,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹550 crore; Q1 FY27: ₹226 crore)",
+     "share_of_sales_pct": 36.5,
+     "growth_pct": null,
+     "order_book_cr": 3100,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 cumulative BESS commissioning 10 GWh → 12+ GWh; on a rolling basis about 10 GWh of BESS operated subject to tariff realisations",
+     "market": "~50 GWh of peak power bids rolled out (till Sep'27), with 200–250 GWh of short-term peak power tenders expected in the near to medium term"
+    },
+    "numbers_note": "Share of sales is ₹324 crore divided by ₹887 crore revenue from operations in Q2 FY27. The order book figure is the stated 'INR 3,100+ Cr' locked in for part of FY27 (₹1,600+ crore) and FY28 (₹1,500+ crore) capacity. Capitalised cost is stated as below ₹1 crore per MWh.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "BESS already made ₹324 crore of ₹887 crore quarterly sales (about 37%). The more than ₹1,600 crore locked in for FY27 alone equals about 57% of the ₹2,790 crore trailing four-quarter sales.",
+    "earnings_effect": "BESS EBITDA margin is lower than the renewable business, at 78% in Q2 and 80.1% in H1 FY27 against about 90% for renewables, because purchased charging power sits in operating costs. Management states an annual EBITDA-to-capex yield of more than 20%. It also says BESS cash flows reduce the equity needed for new projects.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Through short-term BESS contracts, we have locked in more than INR1,600 crores of revenue for partial sale of FY27 capacity and more than INR1,500 crores for partial sale of capacity for FY28, with the balance to be tied up through future bids."
+     },
+     {
+      "doc": "T2",
+      "quote": "Out of the total revenue of INR954 crores in this quarter, INR226 crores came from BESS power sales, comprising approximately 85% revenue from short-term contracts and balance from merchant sales."
+     },
+     {
+      "doc": "T2",
+      "quote": "BESS power sale is delivering a healthy annual EBITDA to capex yield of more than 20%."
+     }
+    ],
+    "watch": "Several things are unproven: short-term peak tariffs and spreads could narrow as peers add batteries, charging power is bought at exchange prices with no tie-up, and capacity migrates into lower-priced long-term PPAs."
+   },
+   {
+    "name": "FDRE, assured-peak and hybrid projects with storage",
+    "kind": "capacity",
+    "what": "The company is building a 4,310 MW PPA-signed portfolio of firm and dispatchable renewable (FDRE), assured-peak and wind-solar hybrid projects, needing about 17 GWh of batteries. These are sold mainly to SECI, NTPC, SJVN and NHPC at higher tariffs than its plain-solar base, up to ₹6.00 to 6.74 per unit for assured peak power. About 1.9 GW is partially commissioned through early battery and solar charging. The first FDRE contracted capacity of 57.69 MW was commissioned at Neemuch in November 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "PPAs signed from 2025 onwards; first full FDRE contracted-capacity commissioning on 19 November 2026 (F158).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6500,
+     "target": "FY27: about 1.5 GW full commissioning (could slip by a quarter depending on GNA), 2.5–3 GW in FY28; 2030 target raised from 10 GW/25 GWh to 15 GW/50 GWh; 20 GW/70 GWh by 2032",
+     "market": "20+ GW expected upcoming tendering across Solar + BESS, FDRE (RTC / assured peak / load following), CfD and PHSP"
+    },
+    "numbers_note": "₹6,500 crore is capex done in FY27 to the Q2 call, stated by the CEO; he expects H2 to be higher. In July (T2) FY27 capex guidance was ₹15,000–20,000 crore; in T1 he gave no exact H2 figure. The weighted average tariff is ₹4.5/kWh for under-construction projects against ₹3.4/kWh for operating ones.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The 4,310 MW PPA-signed under-construction capacity exceeds the 2,990 MW operating base and carries a higher average tariff (₹4.5 against ₹3.4 per kWh). The operating base produced roughly ₹2,200 crore of FY26 EBITDA including other income.",
+    "earnings_effect": "Management targets high-teen returns, never below 16%, and cites an EBITDA-to-capex yield of about 14–15% on the SJVN assured-peak project. Under-construction debt costs 9%+, falling below 9% after commissioning. Capitalising partially commissioned assets brings depreciation and interest into the P&L.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Total portfolio of 8,370 MW including 20 GWh of BESS installation, with 7,300 MW PPA signed"
+     },
+     {
+      "doc": "T1",
+      "quote": "And by 2030, our renewable target rises from 10 gigawatts with 25 gigawatt-hour of BESS to 15 gigawatts and 50 gigawatt-hour of battery, doubling the storage component."
+     },
+     {
+      "doc": "F158",
+      "quote": "has commissioned FDRE contracted capacity of 57.69 MW (comprises of total solar installed capacity of 100.02 MW, along with Battery Energy Storage System (BESS) installed capacity of 57.69 MW / 265.38 MWh) out of the total contracted capacity of 250 MW of the FDRE project"
+     }
+    ],
+    "watch": "Full commissioning depends on CTU substations and GNA going live on time, and the FY27 target of 1.5 GW could slip by a quarter or more."
+   },
+   {
+    "name": "Wind generation",
+    "kind": "technology",
+    "what": "The company added wind to a solar-only fleet: a 100 MW Gujarat wind project was commissioned in stages and completed in April 2026, alongside 50 MW at Pokhran. Wind now totals 150 MW of contracted capacity, about 2% of the portfolio. Its CUF of 41.6% in Q2 FY27 is well above the solar fleet's.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Wind commissioning began in 2025 (78 MW by November 2025); the 100 MW project reached full commissioning in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No wind revenue is stated. Tariffs are ₹2.90–3.01/kWh with GUVNL.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Wind is 150 MW, or 2% of the 8,370 MW portfolio and about 5% of the 2,990 MW operating base. Its higher CUF lifts its share of generation, but the share should fall as the FDRE portfolio is commissioned.",
+    "earnings_effect": "Management says wind's higher CUF helped lift portfolio CUF and generation; no margin figure is given separately.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "In Q2 FY27, wind operational assets with 150 MW contracted capacity delivered an average CUF of 41.6%"
+     },
+     {
+      "doc": "F071",
+      "quote": "With this, ACME Eco Clean Energy Private Limited has achieved full commissioning of its capacity of 100 MW."
+     }
+    ],
+    "watch": "Management said wind is more exposed to the new deviation-settlement (DSM) rules, and that seasonality is high and still being learned."
+   },
+   {
+    "name": "New offtaker classes: Indian Railways and a private discom",
+    "kind": "customer_class",
+    "what": "The company signed a 130 MW round-the-clock renewable PPA with Northeast Frontier Railway through REMCL, its first railway customer. It requires 75% annual availability for three years and 85% thereafter. It also signed its first private-utility PPA, a 50 MW FDRE with Tata Power-D, whose battery component was being commissioned in November 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Tata Power PPA signed in Q2 FY26; railway LOA in December 2025 and PPA in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Tariffs are ₹4.35/kWh (railway RTC) and ₹4.43/kWh (Tata Power FDRE). No revenue figures are stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Together these are 180 MW against an 8,370 MW portfolio (about 2%), at above-average tariffs.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "This project is for procurement of power by Indian Railways and requires a minimum annual availability of 75% for the first three years from commissioning and 85% thereafter."
+     },
+     {
+      "doc": "T5",
+      "quote": "This is our first with a private utility."
+     }
+    ],
+    "watch": "The high availability commitment on the railway RTC project is untested, and the railway wind connectivity is only partially secured."
+   },
+   {
+    "name": "Standalone BESS leasing to a discom",
+    "kind": "product",
+    "what": "Two small standalone battery projects (450 MWh and 100 MWh) for NHPC/Andhra Pradesh are paid a monthly capacity charge. The company stores power supplied by the discom rather than generating it. The PPA is signed, but the zero date had not started as of May 2026 while a trading-margin issue was debated.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "PPA signed in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Tariffs are ₹2.22 lakh and ₹2.10 lakh per MW per month (₹0.0222 and ₹0.021 crore per MW per month).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says this is less than 1% of capex and that it is not focusing on such bids.",
+    "earnings_effect": "Bid IRR stated as mid- to high-teens.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It's more like a leasing model wherein you are not putting any generation storage, you're just storing the power, which you are getting from the DISCOM and then you are just discharging the batteries."
+     },
+     {
+      "doc": "T3",
+      "quote": "This is less than 1% of the capex."
+     }
+    ],
+    "watch": "The project start is held up by the state regulator's trading-margin debate."
+   },
+   {
+    "name": "Data centres and other non-government customers",
+    "kind": "business_line",
+    "what": "Management lists data centres, green hydrogen and molecules, and CfD as levers for its raised 2030 target. It says it has begun hiring a team for data centres. It still expects SECI and other AAA-rated agencies to remain the main channel, and nothing from the promoter's ACME Cleantech is assumed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed from the Q1 FY27 call (July 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2030 RE target from 10 GW generation capacity → 15 GW leveraging FDRE/assured peak power, CfD, RE power for Green Hydrogen/Molecules, Data Centers amongst others",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, contract or revenue is attached to data centres. Management says it is still working out profitability.",
+    "earnings_effect": "not stated (management says profitability metrics are still being figured out)",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So yes, it is a very promising sector, and we are building team around it."
+     },
+     {
+      "doc": "P1",
+      "quote": "2030 RE target from 10 GW generation capacity → 15 GW leveraging FDRE/assured peak power, CfD, RE power for Green Hydrogen/Molecules, Data Centers amongst others"
+     }
+    ],
+    "watch": "There is no customer or contract yet, and management says returns must match its mid-to-high-teen hurdle."
+   },
+   {
+    "name": "Wholly owned subsidiary in the UAE",
+    "kind": "geography",
+    "what": "The board approved, and the company then formed, a wholly owned subsidiary in the United Arab Emirates. The documents do not say what it will do.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Approval filed 10 September 2026; formation filed 14 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only filing headlines are available; the purpose is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No business, investment or revenue is stated for the entity.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F142",
+      "quote": "formation of a wholly owned subsidiary company in United Arab Emirates"
+     }
+    ],
+    "watch": "Its purpose is undisclosed; it may be a holding or financing vehicle rather than an operating business."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-02",
+    "what": "Two PPAs totalling 450 MW for an FDRE assured-peak project (tariff ₹6.74/kWh per P1)",
+    "customer": "SJVN Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "has executed two Power Purchase Agreements (PPAs) with SJVN Limited for contract capacities of 300 MW and 150 MW, aggregating to a total capacity of 450 MW under a Firm and Dispatchable Renewable Energy (FDRE) Power Project."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "400 MW FDRE PPA under NTPC FDRE Tranche 01 (management cited a ₹0.33/unit tariff cut from ₹4.70)",
+    "customer": "NTPC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F149",
+    "quote": "has executed a Power Purchase Agreement (PPA) with NTPC Limited (NTPC) for a Firm and dispatchable Renewable Energy (FDRE) power project for a contract capacity of 400 MW under NTPC’s FDRE Tranche 01."
+   },
+   {
+    "date": "2026-10-16",
+    "what": "300 MW / 1,200 MWh assured-peak FDRE-IX PPA at ₹6/unit",
+    "customer": "SECI",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F144",
+    "quote": "ACME Solar s signs PPA for 300 MW / 1200 MWh assured peak supply SECI FDRE Project at INR 6/unit."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "300 MW FDRE Tranche VII assured-peak PPA (tariff ₹6.28/kWh per P1)",
+    "customer": "SECI",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F093",
+    "quote": "has executed a Power Purchase Agreement (PPA) with Solar Energy Corporation of India Limited (SECI) for contract capacity of 300 MW, under Firm and Dispatchable Renewable Energy (FDRE) Tranche VII – Assured Peak Power Project."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "300 MW wind-solar hybrid PPA under Hybrid Tranche IX (tariff ₹3.25/kWh per P1)",
+    "customer": "SECI",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F110",
+    "quote": "has executed a Power Purchase Agreement (PPA) with Solar Energy Corporation of India Limited (SECI) for a Wind-Solar Hybrid project for a contract capacity of 300 MW under Hybrid Tranche IX."
+   },
+   {
+    "date": "2026-01-29",
+    "what": "250 MW FDRE PPA under the Greenshoe option at ₹4.33/kWh",
+    "customer": "NHPC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "has executed a Power Purchase Agreement (PPA) with NHPC Limited to set up a 250 MW FDRE Project."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "220 MW solar with BESS PPA at Morena Solar Park (tariff ₹2.764/kWh per P1)",
+    "customer": "Rewa Ultra Mega Solar Limited (RUMSL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F155",
+    "quote": "has executed a Power Purchase Agreement (PPA) with Rewa Ultra Mega Solar Limited (RUMSL) to set up a 220 MW Solar with Battery Energy Storage System (BESS) project at Morena Solar Park in Madhya Pradesh."
+   },
+   {
+    "date": "2026-02-19",
+    "what": "190 MW hybrid project with assured peak supply",
+    "customer": "SECI",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "has executed a Power Purchase Agreement (PPA) with SECI Limited to set up a 190 MW Hybrid Power Project with assured peak power supply."
+   },
+   {
+    "date": "2026-11-18",
+    "what": "150 MW hybrid PPA under NTPC Hybrid IV Tranche (tariff ₹3.32/kWh per P1)",
+    "customer": "NTPC Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F157",
+    "quote": "has executed a Power Purchase Agreement (PPA) with NTPC Limited (NTPC) for a Hybrid Power Project for a contract capacity of 150 MW under NTPC’s Hybrid IV Tranche."
+   },
+   {
+    "date": "2026-08-26",
+    "what": "130 MW round-the-clock renewable PPA, the company's first railway customer (₹4.35/kWh)",
+    "customer": "Northeast Frontier Railway (via REMC Limited)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F119",
+    "quote": "has executed a Power Purchase Agreements (PPA) with Northeast Frontier Railway (NFR) to set up a 130 MW Round the clock (RTC) renewable energy power project."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "October 2026 (Q2 FY27 presentation); the company states its portfolio in MW, not ₹ crore",
+   "doc": "P1",
+   "quote": "Total portfolio of 8,370 MW including 20 GWh of BESS installation, with 7,300 MW PPA signed"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "CATL, Hithium, Ganfeng Li Energy, Trina, CLOU and others",
+    "what": "Battery supply contracts covering about 19 GWh of BESS",
+    "opens": "Secures the battery supply behind the 12+ GWh FY27 commissioning target and the FDRE portfolio, at a stated capitalised cost below ₹1 crore per MWh.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "~19 GWh BESS contracted with reputed suppliers including CATL, Hithium, Ganfeng Li Energy, Trina, CLOU amongst others"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "States are shifting short-term procurement from round-the-clock thermal power to battery-backed peak power, and peak power is in deficit",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "BESS is a new form of power which has developed trust with now maybe 10 to 12 governments, which maybe our peers and us have supplied to."
+   },
+   {
+    "condition": "Large new assured-peak storage tenders, with viability-gap funding and fast commissioning, favour developers that already have batteries at live substations",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "SECI has launched a large 4 gigawatt/16 gigawatthour auction for 4 hours of assured peak power, which requires commissioning within the required 12 months."
+   },
+   {
+    "condition": "Ministry of Power now allows curtailed solar to charge batteries for merchant sale without buyer consent where GNA is delayed",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "MoP issued order permitting BESS charging from curtailed solar energy under the PPA where GNA is delayed and thereafter merchant sale of energy from such BESS without requiring any NOC from REIA/buying entity."
+   },
+   {
+    "condition": "Delays in transmission and GNA (grid access) hold back full commissioning of the generation side of the FDRE projects",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, we understand the delays in the GNA, and we have reoriented our strategy around it in terms of the BESS commissioning which we have done."
+   },
+   {
+    "condition": "Management expects battery prices to fall: lithium carbonate is lower, partly offset by copper prices and a Chinese export tax",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So it's a combination of factors, but overall the battery doesn't look to be going up at all. It will go down."
+   }
+  ],
+  "summary": "What is new at ACME Solar is battery storage. Since February 2026 it has installed about 5.2 GWh of batteries at its existing substations and sells peak power to states on short-term contracts. BESS revenue was ₹324 crore in Q2 FY27, about 37% of sales, and is the main reason quarterly sales rose 89.5%. More than ₹3,100 crore is already locked in for FY27 and FY28, and the FY27 commissioning target was raised in the October call from 10 to 12+ GWh. The second big change is a 4,310 MW PPA-signed pipeline of FDRE, assured-peak and hybrid projects that pair solar or wind with batteries at higher tariffs. It is larger than today's 2,990 MW operating base, and its first full FDRE commissioning came in November 2026; the 2030 target was raised to 15 GW and 50 GWh. BESS earns lower EBITDA margins (78–80%) than plain renewables (about 90%) but a stated yield on capex above 20%, and Q2 PAT more than doubled. Smaller new items are wind (150 MW), first railway and private-discom customers, a tiny standalone storage lease, a data-centre ambition with no contract, and an undisclosed UAE subsidiary. Still unproven: whether peak-power spreads hold as more batteries arrive, exposure to exchange prices for charging power, and whether grid connections arrive on time for the generation side of the FDRE projects.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,876 @@
+{
+ "symbol": "JUBLINGREA",
+ "stamp": "3dbd2fbfebaf4e8989039cc3f580394f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:13",
+ "usage": {
+  "input": 114855,
+  "output": 13330,
+  "seconds": 107
+ },
+ "cost_usd": 0.72602,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4924.0,
+   "sales_prev_ttm_cr": 4267.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1394.0,
+   "sales_growth_latest_quarter": 0.24353256021409453,
+   "opm_pct": 15.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 570
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839131",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712597",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647733",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526410",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830085",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706410",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106449877",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451943",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451957",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451958",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Machine Readablble Financial Results'.",
+    "doc_id": "106467180",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479077",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Jubilant Ingrevia Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519924",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106519969",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release and presentation on the financials and operational performance ofthe Company for the quarter ended December 31, 2025\".",
+    "doc_id": "106521296",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Presentation on the financials and operational performance of the Company for the quarter ended December 31, 2025'.",
+    "doc_id": "106521302",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106521812",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106526441",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — entering into the Share Purchase Agreement with Remidex Pharma Private Limited",
+    "doc_id": "106557216",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106563216",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106569277",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574706",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595798",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106609639",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106633390",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Jubilant Ingrevia Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641149",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of M/s J.K. Kabra & Co. as Cost Auditors of the company for FY 2026-27",
+    "doc_id": "106641162",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641166",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press release and presentation on the financials and operational performance of the Company for the Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106641186",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106657815",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Grant of Stock Options under Jubilant Ingrevia Employees Stock Option Scheme 2021",
+    "doc_id": "106706142",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Jubilant Ingrevia Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706273",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Outcome of the Board Meeting",
+    "doc_id": "106706278",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release and presentation on the financials and operational performance of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106706405",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — submission of newspaper publication of unaudited standalone and consolidated financial results for quarter ending June 30, 2026",
+    "doc_id": "106709541",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Business Responsibility and Sustainability Report ( BRSR ) for the Financial Year 2025-26",
+    "doc_id": "106721020",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — communication to the shareholders regarding deduction of tax at source (TDS) on Final Dividend for FY 2025-26",
+    "doc_id": "106721029",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — the Company has sent a letter to those shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants.",
+    "doc_id": "106721038",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Jubilant Ingrevia Limited has informed the Exchange that the Board of Directors of the Company, at its meeting held today, approved the Company's entry into a Binding Term Sheet with Zettaone Technologies India Private Limited ( Zettaone ) for the acquisition of a 40% strategic equity stake in Zettaone",
+    "doc_id": "106748820",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Jubilant Ingrevia Limited Enters into a Binding Agreement with Zettaone Technologies India Pvt. Ltd. for the Acquisition of a 40% Strategic Stake for INR 189.2 crore\".",
+    "doc_id": "106748900",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Proceedings and Voting Results of the 7th Annual General Meeting held on August 26, 2026 along with Scrutinizer Report pursuant to Regulation 30 & 44 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106758082",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106792104",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation of Record Date for Maturity of Commercial Paper'.",
+    "doc_id": "106793195",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026 for incorporation of a wholly owned subsidiary",
+    "doc_id": "106805555",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026.",
+    "doc_id": "106805561",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805595",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Utilisation of Funds — Utilisation of Funds",
+    "doc_id": "106810062",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — incorporation of wholly-owned subsidiary",
+    "doc_id": "106815805",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817461",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on October 27, 2026",
+    "doc_id": "106830058",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Grant of Stock Options under Jubilant Ingrevia Employees Stock Option Scheme 2021",
+    "doc_id": "106830068",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106830095",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release and Presentation on the financials and operational performance of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106830114",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106852925",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Resignation — Resignation of Mr Varun Gupta as Chief Financial Officer of the company w.e.f. November 30, 2026.",
+    "doc_id": "106865899",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106866050",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — Company s Response/Clarification to the Proxy Advisory Report issued by Institutional Investor Advisory Services (IIAS)",
+    "doc_id": "106870837",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106876952",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Intimation of Record Date for maturity of Commercial Paper'.",
+    "doc_id": "106876957",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Outcome of Postal Ballot",
+    "doc_id": "106878073",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106883737",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jubilant Ingrevia is an Indian chemicals maker with three segments. Specialty Chemicals (40% of H1 FY27 revenue) covers pyridine and picolines, fine chemicals and CDMO, which is custom development and manufacturing for agrochemical, pharma, personal-care and semiconductor customers. Nutrition & Health Solutions (19%) sells vitamin B3, choline and premixes for animal feed, food and cosmetics. Chemical Intermediates (40%) sells acetic anhydride, ethyl acetate and other acetyls. By end-use, H1 FY27 revenue was pharma 28%, industrial 27%, agro 20%, nutrition 18% and consumer 7%; India was 54% of sales and exports about 46%. Sales for the last four quarters were ₹4,924 crore, and Q2 FY27 revenue was ₹1,394 crore with EBITDA of ₹221 crore.",
+  "new": [
+   {
+    "name": "Large agrochemical innovator CDMO contract (Bharuch plant)",
+    "kind": "order",
+    "what": "This is a five-year, US$300 million contract to make an agrochemical intermediate for a leading agrochemical innovator. Production runs at a dedicated new plant at Bharuch, built by the subsidiary Jubilant Agro Sciences. Commercial production and dispatches started on 21 March 2026. In Q1 FY27 the customer asked for a temporary pause on part of the volume because raw-material prices rose. The first order lot has since been delivered, but volumes beyond it are still being negotiated.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Contract signed October 2024; commercial production and dispatch from 21 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2875,
+     "capex_cr": null,
+     "target": "Management states protection that 'will more than cover for whatever EBITDA expectations we have communicated to the markets'",
+     "market": null
+    },
+    "numbers_note": "US$300 million over 5 years, converted at ₹95.83 per US$ (the closing rate in P1) to about ₹2,875 crore, or roughly ₹575 crore a year. Analysts on the calls referred to about US$60 million a year. The documents give no revenue booked from the contract so far.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A full annual run-rate of about US$60 million (about ₹575 crore) would be roughly 12% of trailing sales of ₹4,924 crore. Actual revenue depends on volumes the customer has not yet confirmed.",
+    "earnings_effect": "Management says the margin is above its 20% EBITDA threshold, and that agro CDMO margins run at 20–25%. That is below the roughly 25% specialty margin. Management says contractual protection covers the promised EBITDA even if volumes fall short.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "has commenced the commercial production of Agro Intermediate as per the Company’s CDMO contract with a leading Agrochemical Company at Bharuch Site"
+     },
+     {
+      "doc": "T2",
+      "quote": "But in the unforeseen circumstances of they not giving us any volume, we have full protection, which will more than cover for whatever EBITDA expectations we have communicated to the markets."
+     },
+     {
+      "doc": "T4",
+      "quote": "I would not be able to give the specific margins, but that will be north of that threshold for sure."
+     }
+    ],
+    "watch": "The customer is under financial strain and future volumes are unconfirmed, so revenue could fall well short of the contract value even if EBITDA is protected."
+   },
+   {
+    "name": "CDMO and fine-chemicals molecule pipeline (incl. pharma innovators, personal care)",
+    "kind": "business_line",
+    "what": "Through a key-account programme, the company has built a funnel of more than 100 molecules with over ₹3,500 crore of peak revenue potential. More than 25 of these are confirmed, meaning commercial supplies have started. Pharma work now includes innovators, with the pharma pipeline up about threefold after roadshows in the US and Europe, and about 70% of pharma opportunities are non-pyridine chemistries. Management says the CDMO business grows 30–40% a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pipeline first announced around October 2025; confirmed molecules rose from 16 (Feb 2026) to 20+ (May 2026) to 25+ (Jul 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak potential of 'almost INR1,500 crore plus' excluding the big contract, of which 'at least one third' is to be booked in FY27; close to ₹2,000 crore including the big contract",
+     "market": "Funnel of 100+ molecules with ₹3,500+ crore peak revenue potential"
+    },
+    "numbers_note": "In T2 (July) the ₹1,500 crore figure was said to include the big agro molecule. In T1 (October) management says ₹1,500 crore+ excludes it and about ₹2,000 crore includes it. The T1 framing is used here.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's ramp is 20–25% of peak in year one, 50–60% in year two and 80%+ in year three. Applied to ₹1,500 crore of peak potential, that gives about ₹1,200 crore in three years, around 24% of today's ₹4,924 crore sales. Part of this replaces or overlaps existing fine-chemicals revenue.",
+    "earnings_effect": "Management says these molecules carry specialty-chemical-level margins of about 25%, often under exclusive or semi-exclusive arrangements, and pharma CDMO earns 25–30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "even if I keep the big contract aside, we still have a big pipeline which I mentioned in my opening remarks also, with the peak potential of almost INR1,500 crore plus and at least one third of that we will we will clock in in in this year, in this fiscal year itself"
+     },
+     {
+      "doc": "T3",
+      "quote": "what we expect is in the first year, they give at least 20%, 25% of their peak revenue."
+     },
+     {
+      "doc": "T4",
+      "quote": "And in most of those situations, we will have exclusive or semi-exclusive kind of arrangement with the customers with Specialty Chemical kind of margins."
+     }
+    ],
+    "watch": "Specialty segment EBITDA grew only 10% in H1 FY27, and pharma molecules in Phase II/III carry real attrition risk, so the ramp is not yet visible in the numbers."
+   },
+   {
+    "name": "Personal-care / cosmetic-grade vitamin B3 and consumer vertical",
+    "kind": "product",
+    "what": "A new plant was built for personal-care-grade niacinamide and niacin, with 5,000 tonnes a year of capacity. It is running at about 50% of planned volumes, and the target is 70%+ by the end of the year. Alongside it, the company is developing more than 20 cosmetics products and personal-care CDMO projects. The consumer end-market rose from 3% of revenue in Q1 FY27 to 7% in H1 FY27. Nutrition segment revenue grew 50% year-on-year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Plant commissioned in FY26 (described as 'last year' in T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Consumer share 'will hopefully reach double digits within next few quarters'; plant utilisation to 70%+ by end of year",
+     "market": null
+    },
+    "numbers_note": "The 7% is the consumer end-market share of H1 FY27 revenue from the P1 application split. It includes products other than cosmetic B3.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Consumer is already 7% of sales. Management targets double digits within a few quarters, which would put it at about ₹500 crore or more on ₹4,924 crore of sales.",
+    "earnings_effect": "Higher-margin than feed-grade B3. The company says nutrition margins improved to 15% because of the larger cosmetics and food contribution.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "it is still at only 7% of our overall portfolio. We are hoping that this slice in our overall pie chart will increase much faster going forward and will hopefully reach double digits within next few quarters."
+     },
+     {
+      "doc": "T2",
+      "quote": "That plant was created for 5,000 tons annual capacity."
+     },
+     {
+      "doc": "P1",
+      "quote": "Margins improved, supported by increased contribution from the Cosmetics and food segment"
+     }
+    ],
+    "watch": "B3 pricing is cyclical and softening in feed, and growth beyond cosmetic B3 depends on early-stage products."
+   },
+   {
+    "name": "Electronics and semiconductor chemicals",
+    "kind": "business_line",
+    "what": "This is a new vertical selling high-purity chemicals to the semiconductor and electronics industry. It has 10+ customers across the EU, the US and Japan and 15+ products in its pipeline, with some already in qualification. The company is building a semiconductor R&D lab and cleanroom at Greater Noida and developing purification technology. Revenue is still very small.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Vertical launched within the Pinnacle journey (about two years ago); small commercial volumes supplied by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target. Management only says revenue is 'very small' and expects a slow ramp-up.",
+    "earnings_effect": "Investment phase: spending on equipment, teams, the R&D lab and the cleanroom. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We already have some revenues coming in, but very small."
+     },
+     {
+      "doc": "T1",
+      "quote": "In semiconductors, we continue to see growing inquiries and an expanding application pipeline, supported by our upcoming R&D and cleanroom facility in Greater Noida."
+     },
+     {
+      "doc": "T1",
+      "quote": "our semiconductor funnel has already increased by almost 30% in last few months"
+     }
+    ],
+    "watch": "Semiconductor customers qualify suppliers slowly, so meaningful revenue may take years."
+   },
+   {
+    "name": "ZettaOne Technologies – 40% stake in electronics design and manufacturing services",
+    "kind": "acquisition",
+    "what": "Through the new wholly owned subsidiary Jubilant Advanced Electronics, the company is buying a 40% stake in ZettaOne for ₹189.2 crore, with an option to go to 51% next year. ZettaOne works in electronics design and manufacturing services. It is meant to give Jubilant access to electronics, semiconductor, aerospace and defence customers for its electronic chemicals, while Jubilant helps ZettaOne scale up manufacturing. ZettaOne is also building a plant near Bengaluru.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Binding term sheet 18 August 2026; share subscription and purchase agreement executed by 8 November 2026",
+    "numbers": {
+     "revenue_cr": 99,
+     "revenue_period": "FY26 (ZettaOne)",
+     "share_of_sales_pct": null,
+     "growth_pct": 65,
+     "order_book_cr": null,
+     "order_value_cr": 189.2,
+     "capex_cr": null,
+     "target": "'60-70% growth expected in FY27 with mid-teen EBITDA'",
+     "market": "Management says the Indian electronics design and manufacturing market 'is growing at 35%, 40% every year'"
+    },
+    "numbers_note": "The P1 chart shows ZettaOne revenue of ₹51, ₹79 and ₹99 crore across FY24–FY26, with '~2x growth in last two years'. The order of these values is read from the chart and may be imprecise. The growth figure of 65% is the midpoint of the 60–70% FY27 guidance. At 40%, ZettaOne is an associate and its revenue is not consolidated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If the option to 51% is exercised and ZettaOne grows 60–70% from about ₹99 crore, it would add roughly ₹160 crore or more of consolidated revenue, about 3% of ₹4,924 crore. While it stays a 40% associate, its contribution to reported sales is nil.",
+    "earnings_effect": "ZettaOne is guided to mid-teen EBITDA margins, below the specialty business. At 40% only a share of its profit would be booked. Management stresses the synergy value for Jubilant's own chemicals business.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "with an option to increase its shareholding to 51% during the next year, subject to the terms and conditions of the SPA."
+     },
+     {
+      "doc": "P1",
+      "quote": "60-70% growth expected in FY27 with mid-teen EBITDA"
+     },
+     {
+      "doc": "T1",
+      "quote": "we have recently signed an agreement to acquire 40% stake in Zettaone with an investment of INR189 crore."
+     }
+    ],
+    "watch": "This is a small, fast-growing business outside chemicals, and both its growth and the claimed synergies are untested."
+   },
+   {
+    "name": "Remidex Pharma acquisition – human nutrition premixes",
+    "kind": "acquisition",
+    "what": "In March 2026 the company bought 100% of Remidex Pharma, a Bangalore maker of micronutrient premixes and nutraceuticals that is also a contract manufacturer. The purpose is to forward-integrate into human-nutrition premixes for existing B3 and choline customers. Integration is complete, and the company reports traction with Tier-1 Indian customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Share purchase agreement 13 March 2026; acquisition completed 30 March 2026",
+    "numbers": {
+     "revenue_cr": 24.27,
+     "revenue_period": "FY2024-25 (Remidex turnover)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The purchase price is not given in the documents.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Remidex turnover of ₹24.27 crore is about 0.5% of ₹4,924 crore of sales, and no target is given.",
+    "earnings_effect": "Not stated separately. Premixes are said to show 'strong pricing improvement, supporting healthy margin performance'.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "the Company has acquired 100% equity stake in Remidex pursuant to the Share Purchase Agreement entered into with Remidex."
+     },
+     {
+      "doc": "F013",
+      "quote": "Turnover of Remidex during FY 2425 was Rs. 24.27 Cr."
+     }
+    ],
+    "watch": "It is too small to move group numbers unless premix cross-selling scales quickly."
+   },
+   {
+    "name": "Gajraula multipurpose plant",
+    "kind": "capacity",
+    "what": "This is a new multipurpose plant at Gajraula for CDMO and fine chemicals, under construction since Q3 FY26 and due to be commissioned by the end of 2026. It is the main item in planned capex of ₹400–500 crore a year. Management says plants built over the past three years will reach about 70%+ utilisation by end of FY27, so new capacity is needed.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction began Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commissioning by calendar year-end 2026; company capex of 'at least INR400 crore to INR500 crore every year'",
+     "market": null
+    },
+    "numbers_note": "The plant's own capex and revenue capacity are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue capacity for the plant.",
+    "earnings_effect": "Not stated for this plant. The company applies a 20% EBITDA and 20%+ ROCE threshold to new capex.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The new Multi-Purpose Plant remains on track for commissioning by year-end, strengthening our CDMO and Fine Chemicals growth roadmap."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Gajraula multipurpose plant will be ready in in next few months itself"
+     }
+    ],
+    "watch": "Returns depend on the CDMO pipeline converting quickly enough to fill the new capacity."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-21",
+    "what": "Five-year CDMO contract to supply an agrochemical intermediate from the new Bharuch plant. Commercial production and dispatch began on this date. The contract was signed in October 2024 and is quoted at US$300 million.",
+    "customer": "A leading agrochemical innovator (not named)",
+    "value_cr": 2875,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "the commercial production of Agro Intermediate as per the Company’s CDMO contract with a leading Agrochemical Company at Bharuch Site"
+   },
+   {
+    "date": null,
+    "what": "A second, smaller agro CDMO molecule. The customer's 3–4 year outlook shows a path to 4–5 times last year's volume.",
+    "customer": "An agro innovator (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The 3- to 4-year outlook they had given us was showing us a path to take it to 4x to 5x for what we did last year."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-18",
+    "kind": "acquisition",
+    "with": "Zettaone Technologies India Pvt. Ltd. (via Jubilant Advanced Electronics Ltd)",
+    "what": "A 40% strategic stake, with an option to reach 51% next year",
+    "opens": "Entry into electronics design and manufacturing services, and access to semiconductor, electronics, aerospace and defence OEMs for an integrated chemicals offering",
+    "value_cr": 189.2,
+    "doc": "F048",
+    "quote": "JAEL has executed the Share Subscription and Share Purchase Agreement (\"SSPA\") for the acquisition of the aforesaid strategic equity stake in Zettaone"
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Remidex Pharma Private Limited",
+    "what": "A 100% acquisition, making Remidex a wholly owned subsidiary",
+    "opens": "Human-nutrition micronutrient premixes, nutraceuticals and contract manufacturing for pharma companies",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "the Company has acquired 100% equity stake in Remidex pursuant to the Share Purchase Agreement entered into with Remidex."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A competitor's acetic anhydride plant in Europe has closed. Jubilant, which holds a high-teens share of the European market, aims to double that share.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "with the competitor plants closure in Europe, we expect a further strengthening of demand and pricing going forward."
+   },
+   {
+    "condition": "Higher crude prices following the Middle East conflict have lifted realisations, with costs passed through to customers, though input and utility costs also rose.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Amid continued geopolitical uncertainties, volumes remained stable, while firmer crude prices supported improved realizations."
+   },
+   {
+    "condition": "Chinese overcapacity is holding down agrochemical and base-pyridine pricing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The agro-chemical segment remained under pressure with stable volumes but muted pricing, primarily due to excess capacity in China."
+   },
+   {
+    "condition": "Feed-grade vitamin B3 prices are softening, which may carry into Q3 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "except for maybe vitamin B3 where we have seen some decline in the last few weeks which may linger into Q3."
+   },
+   {
+    "condition": "Free trade agreements with the US and EU are expected to lower duties and help gain share in those markets.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "With the latest FTA signed with Europe and EU, we expect to gain share in these markets in the coming quarters."
+   }
+  ],
+  "summary": "The company is shifting from pyridine and acetyl commodities toward CDMO, fine chemicals and higher-value nutrition. The largest new item is a US$300 million (about ₹2,875 crore) five-year agrochemical CDMO contract that began shipping in March 2026. At full run-rate it would be about 12% of the ₹4,924 crore of trailing sales, but volumes beyond the first lot are unconfirmed and management relies on contractual protection of EBITDA. Beyond that contract, more than 25 confirmed CDMO and fine-chemicals molecules carry about ₹1,500 crore of peak revenue at specialty-level margins of about 25%. About a third of this is to be booked in FY27, and the stated ramp would make it about 20–25% of today's sales within three years. Personal-care and cosmetic-grade B3 has lifted the consumer end-market to 7% of revenue and is targeted to reach double digits. Electronics and semiconductor chemicals, plus the ₹189.2 crore stake in ZettaOne, are a genuinely new field, but revenue is tiny and ZettaOne is only an associate unless the option to 51% is used. Industry conditions mostly help: a European acetic anhydride closure and higher crude-linked prices support the acetyls segment, while Chinese overcapacity in pyridine and agro and softer B3 feed prices weigh on it. Management reaffirms FY27 EBITDA guidance of ₹750–800 crore, toward the upper end. Still unproven are the big contract's future volumes, the pace of conversion in the molecule pipeline (specialty EBITDA grew only 10% in H1), and the semiconductor bet.",
+  "nothing_new_because": null
+ }
+}

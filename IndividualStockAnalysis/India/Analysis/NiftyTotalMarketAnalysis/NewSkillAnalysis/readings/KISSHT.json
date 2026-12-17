@@ -1,0 +1,635 @@
+{
+ "symbol": "KISSHT",
+ "stamp": "e5af066884b4665102d406db6b5512fe",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:20",
+ "usage": {
+  "input": 111941,
+  "output": 9113,
+  "seconds": 76
+ },
+ "cost_usd": 0.6300239999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2612.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 732.0,
+   "sales_growth_latest_quarter": 0.4466403162055337,
+   "opm_pct": 30.0,
+   "industry": "Other Financial Services",
+   "broad_industry": "Finance",
+   "market_value_rank": 772
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844272",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724553",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655064",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833471",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716228",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106614789",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — ''Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 \"",
+    "doc_id": "106614790",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Investment by way of acquisition of equity shares of Si Creva Capital Services Private Limited (Si Creva), wholly owned subsidiary of the Company",
+    "doc_id": "106626072",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — OnEMI Technology Solutions Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106644252",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — approval by Board of Directors for incorporation of wholly owned subsidiary.",
+    "doc_id": "106644268",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — Investor Press release in relation to audited financial results for the quarter and financial year ended March 31, 2026 is enclosed.",
+    "doc_id": "106645221",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Key Performance Indicators as disclosed in the Prospectus of the Company dated May 05, 2026",
+    "doc_id": "106645264",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — newspaper advertisements with regard to dispatch of Postal Ballot Notice.",
+    "doc_id": "106647689",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — newspaper advertisements regarding the Audited Financial Results (Standalone & Consolidated) of the Company for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106647724",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Intimation regarding change of Corporate Identification Number ( CIN ) of OnEMI TechnologySolutions Limited'.",
+    "doc_id": "106654112",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — incorporation of Wholly Owned Subsidiary.",
+    "doc_id": "106666743",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Press Release — Press release on provisional business update for the quarter ended June 30, 2026.",
+    "doc_id": "106686597",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Appointment of Internal Auditor for the financial year 2026-27.",
+    "doc_id": "106692610",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — OnEMI Technology Solutions Limited has informed the Exchange with respect to receipt of grant of an AMFI Registration Number by our wholly owned subsidiary.",
+    "doc_id": "106698473",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — OnEMI Technology Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716181",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — appointment of Secretarial Auditor of the Company.",
+    "doc_id": "106716188",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Key Performance Indicators for the quarter ended June 30, 2026'.",
+    "doc_id": "106716262",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press release in relation to the Unaudited Financial Results for the quarter ended June 30, 2026.\".",
+    "doc_id": "106716265",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Resignation — Resignation of Mr. Piyush Kharbanda as Non- Executive Nominee Director of the company w.e.f. close of business hours of August 17, 2026.",
+    "doc_id": "106747591",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106747593",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 26, 2026.",
+    "doc_id": "106757861",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — convening of the 10th Annual General Meeting of the Company on September 22, 2026.",
+    "doc_id": "106757872",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Please find enclosed the Annual Report for financial year 2025-26 along with the Notice convening the 10th Annual General Meeting of the Company.",
+    "doc_id": "106759643",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — dispatch of the letter under Regulation 36(1)(b) of SEBI Listing Regulations - providing a weblink of the Annual Report for Financial Year Ended March 31, 2026 and the Notice convening the 10th Annual General Meeting.",
+    "doc_id": "106760460",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Outcome of Board Meeting.",
+    "doc_id": "106783716",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Preferential issue — Please find attached the outcome of Board meeting approving the Preferential issue.",
+    "doc_id": "106783720",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"OnEMI Technology Solutions Limited s Board Approves Fundraise of approximately &#8377;832 Crore through a Preferential Issue of Securities\".",
+    "doc_id": "106784080",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786709",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Ms. Ramadevi Satish Venigalla as the Secretarial Auditor of the Company.",
+    "doc_id": "106788193",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106803903",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Press Release — a press release dated October 03, 2026, titled \"Press release on provisional business update of the Company on consolidated basis for the quarter ended September 30, 2026\".",
+    "doc_id": "106806161",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Clarification in relation to proposed preferential issue on a private placement basis by the Company",
+    "doc_id": "106819852",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — Receipt of In-Principle Approvals for the proposed preferential issue on a private placementbasis.",
+    "doc_id": "106822657",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — OnEMI Technology Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833175",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833189",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Key Performance Indicators' for the quarter ended September 30, 2026.",
+    "doc_id": "106833394",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Kissht delivers strong Q2FY27 performance; AUM reached &#8377;9,317 Cr, PAT doubles YoY to &#8377;125 Cr\".",
+    "doc_id": "106833472",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Kissht Crosses &#8377;10,000 Crore AUM Milestone! \".",
+    "doc_id": "106844982",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 14, 2026.",
+    "doc_id": "106860351",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106860353",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Financial Results for the quarter and half-year ended September 30, 2026 in Machine Readableformat.'.",
+    "doc_id": "106881444",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881488",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "OnEMI Technology Solutions (brand Kissht) is a digital lender to mass-market and mass-affluent Indian borrowers, 45% salaried and 55% self-employed. It lends through its NBFC subsidiary Si Creva and through co-lending and assignment partners. Assets under management were ₹9,317 crore at September 2026, up 68% year on year. Unsecured personal loans made fully in its app are ₹8,580 crore (92.1% of AUM), and loans against property (LAP), sold through 107 branches, are ₹737 crore (7.9%). About 55% of AUM sits on partners' books ('off-book'), where Kissht earns servicing fees and gives up to 5% first-loss guarantees. Quarterly total income was ₹740 crore, almost all lending interest and fees. Insurance distribution is under 1.4% of total income.",
+  "new": [
+   {
+    "name": "Loan Against Property (secured lending)",
+    "kind": "business_line",
+    "what": "Kissht has built a branch-based secured LAP business next to its digital personal-loan business. It uses model-based underwriting and AI property valuation, and more than 40% of LAP customers come from existing Kissht customers. AUM reached ₹737 crore across 107 branches in 9 states and union territories, up from 4.1% of AUM a year earlier to 7.9%. The maximum ticket was raised from ₹15 lakh (P2) to ₹30 lakh and the maximum tenure from 10 to 15 years (P1). Management says LAP turned profitable in Q2 FY27, one quarter ahead of its guided breakeven, and expects it to grow 15–20% a quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started about 2.5 years before July 2026 after pilots (T2); listed as launched in 2024 in the company's milestones (P1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Growth 'upwards of around 15% to 20% quarter on quarter'; 'in next two years, 2.5 times of what we are today'; ROE '20% plus even in this business'",
+     "market": "PL and LAP market projected to grow by 24% CAGR, to ₹33.4 Tn by FY30"
+    },
+    "numbers_note": "The stated 7.9% is LAP's share of AUM, not of revenue. LAP AUM was ₹617 crore at June 2026 and ₹518 crore at March 2026. Management gives LAP's average yield as about 21.8%, against roughly 36–37% all-in for personal loans, so LAP's share of income is below its share of AUM. No LAP revenue figure is disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "LAP is 7.9% of AUM today. Management targets 2.5x growth in two years, which would take ₹737 crore to roughly ₹1,840 crore, while the total book is guided to grow 60%+ in FY27. LAP's yield of about 21.8% is lower than personal loans', so its share of income should stay in the mid-to-high single digits.",
+    "earnings_effect": "The business was a drag on operating expenses until it broke even in Q2 FY27. Its yield is lower than personal loans', but management targets an ROE of 20% or more because it supports higher leverage and spreads fixed costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Talking about our LAP business, we continue to scale steadily. AUM is Rs. 737 crore, or 7.9% of the total, up from 4.1% a year ago."
+     },
+     {
+      "doc": "T1",
+      "quote": "LAP has turned positive this quarter"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, all in all, to your question, the growth rate is going to be almost, in next two years, 2.5 times of what we are today."
+     }
+    ],
+    "watch": "The book is young and unseasoned, and the ticket size has just doubled to ₹30 lakh, so credit losses over a full cycle are not yet proven."
+   },
+   {
+    "name": "Shift to higher-quality, higher-income borrowers",
+    "kind": "customer_class",
+    "what": "Kissht is deliberately moving its personal-loan book toward borrowers with higher bureau scores and incomes. It does this through targeted app campaigns, a heavier focus on iOS users, and sourcing partnerships with wealth and broking firms in the top 30 cities. Loans to borrowers scoring above 760 rose from 20.8% to 24.8%, and average ticket and tenure have risen. Management prices these loans lower and says the lower credit cost more than pays for it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pursued since before the May 2026 IPO; management refers to sourcing improvements since December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Share of the high-quality, higher-income segment: 'today being at 20% will become upwards of 50%'",
+     "market": null
+    },
+    "numbers_note": "The 20.8% to 24.8% figure is the share of loans to borrowers with bureau scores above 760. It is a mix figure, not revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The CFO says this segment, about 20% today, will rise to upwards of 50%. These borrowers sit within the personal-loan business, which is 92% of AUM.",
+    "earnings_effect": "Revenue yield falls: total income as a share of average AUM fell from 39.4% to 34.2% year on year. Acquisition cost is higher, about ₹1,200 against a blended ₹850. Against this, impairment cost fell from 9.3% to 6.2% of average AUM, and management says return on assets is held at or above 5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Loans to customers with bureau scores above 760 has risen from 20.8% to 24.8%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The CAC for this segment goes to as high as Rs. 1,200, and again, I'm talking about blended."
+     },
+     {
+      "doc": "T1",
+      "quote": "today being at 20% will become upwards of 50%."
+     }
+    ],
+    "watch": "Prime borrowers are contested by larger banks and NBFCs, so yields may fall faster than credit costs."
+   },
+   {
+    "name": "Mutual fund distribution (Invincible Minds subsidiary)",
+    "kind": "business_line",
+    "what": "Kissht set up a wholly owned subsidiary, Invincible Minds Private Limited, to distribute mutual funds and other wealth products to its borrowers. It incorporated the subsidiary in June 2026, and the subsidiary received an AMFI registration number in July 2026. Management says many customers already invest in SIPs and that this will add fee income. No revenue has been disclosed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval May 27, 2026; incorporated June 2026; AMFI registration granted July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or investment figure. For reference, the existing insurance distribution fee line is under 1.4% of total income.",
+    "earnings_effect": "Management says it will 'enhance our fee income'. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Separately, we have begun to build capabilities in mutual fund distribution."
+     },
+     {
+      "doc": "T2",
+      "quote": "An offering like this will help serve them well and enhance our fee income."
+     },
+     {
+      "doc": "F014",
+      "quote": "The ARN is valid from July 13, 2026 to July 12, 2029."
+     }
+    ],
+    "watch": "There is no evidence yet of sales or uptake, and the line was not mentioned in the Q2 FY27 call."
+   },
+   {
+    "name": "AI in underwriting, collections and fraud",
+    "kind": "technology",
+    "what": "Kissht has moved its credit models to transformer-based systems, now at version 42 with an AUC of 75%, up from 66% in 2023. It uses AI voice agents for early-stage collections and multi-agent AI for fraud and early-warning triggers. Voice-agent recovery rose from about 70% to over 85% of a human caller's rate across recent quarters. This is a cost and risk tool, not a source of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Transformer models since 2025, per the company's underwriting slide",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Part of the IPO and preferential-issue proceeds (25%) is earmarked for corporate uses including AI investment. No separate amount is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The technology does not generate revenue directly. Management links it to lower credit and collection costs.",
+    "earnings_effect": "Management says each AI initiative lowers a cost or a risk. Operating expenses fell from 18.0% to 17.6% of average AUM quarter on quarter, but no direct saving is quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On collections, our voice agents in early buckets now recover at more than 85% of a human caller's rate."
+     },
+     {
+      "doc": "P1",
+      "quote": "Achieving >85% of human recovery rate in early delinquency cases"
+     }
+    ],
+    "watch": "Model gains are proven only through a benign credit period, and the AI benefits are not separately visible in the accounts."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed wealth and broking firms, and other customer aggregators",
+    "what": "Customer-sourcing tie-ups that target people earning more than ₹1 lakh a month, mainly in the top 30 cities",
+    "opens": "Access to higher-income, lower-risk borrowers (mutual fund and market investors)",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "attract those customers, so basically partnership with some of the big, you know, wealth firms, big broking firms."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "More than 45 lending partners, of which 8+ are off-book partners (banks and NBFCs)",
+    "what": "Co-lending, direct assignment and 100% partner-booked arrangements. These existed before but grew to 54.9% of AUM.",
+    "opens": "Asset-light growth: the company says it needs no new capital until AUM reaches ₹30,000 crore",
+    "value_cr": 5118,
+    "doc": "T1",
+    "quote": "a 45:55 split with more than 45 lending partners."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI raised the repo rate by 25 basis points to 5.50%, so system borrowing costs are rising. Kissht says its own cost of borrowing still fell, from 14.45% to 13.76%, helped by better credit ratings.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the RBI has raised the repo rate by 25 basis points to 5.50%, in what is clearly a calibrated tightening."
+   },
+   {
+    "condition": "Industry retail credit balances grew 19% while borrower numbers grew under 9%, meaning household leverage is rising. Kissht says it has cut lending to borrowers with three or more live loans and to gold-loan borrowers.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The implication is clear, indebtedness is rising far faster than the borrower base."
+   },
+   {
+    "condition": "RBI is making account aggregators interoperable by December 2026, giving lenders consent-based access to verified financial data.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We also welcome the RBI's move to make account aggregators interoperable by December 2026."
+   },
+   {
+    "condition": "IRDAI has proposed changes to insurance commissions and loan-linked insurance. Management expects no material impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Insurance is less than 1.4% of our total income, our offerings have always been voluntary, and we expect no material impact on earnings."
+   },
+   {
+    "condition": "Consumption demand is improving through the festive season.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "E-commerce festive season sales are up 20-22%."
+   }
+  ],
+  "summary": "Kissht is mainly a fast-growing digital personal-lender. Its clearest new business is the branch-based loan-against-property book: ₹737 crore, 7.9% of AUM against 4.1% a year earlier, profitable since Q2 FY27, and guided to grow about 2.5x in two years. Because LAP yields about 21.8% against about 36% for personal loans, its share of income will lag its share of AUM, likely staying in the mid-to-high single digits of sales over three years. The larger change is inside the personal-loan book: a deliberate move to higher-quality, higher-income borrowers, about 20% today and targeted above 50%. This has cut total income from 39.4% to 34.2% of average AUM year on year and impairment cost from 9.3% to 6.2%, while profit doubled to ₹125 crore. A mutual fund distribution subsidiary now holds an AMFI registration but has no disclosed revenue. Gold and auto loans are only being studied. Management raised FY27 AUM growth guidance from 40%+ to 60%+ and raised ₹832 crore of fresh equity. What is unproven is LAP credit behaviour at larger tickets, whether prime-borrower yields hold against bank competition, and whether the low credit cost lasts as industry leverage rises.",
+  "nothing_new_because": null
+ }
+}

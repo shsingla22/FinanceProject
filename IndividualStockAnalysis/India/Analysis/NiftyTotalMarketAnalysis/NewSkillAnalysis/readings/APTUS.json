@@ -1,0 +1,322 @@
+{
+ "symbol": "APTUS",
+ "stamp": "e725c41c9e4253d9a3e71e484bf909c7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:47",
+ "usage": {
+  "input": 29705,
+  "output": 4124,
+  "seconds": 36
+ },
+ "cost_usd": 0.20129999999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2352.0,
+   "sales_prev_ttm_cr": 1998.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 624.0,
+   "sales_growth_latest_quarter": 0.1470588235294117,
+   "opm_pct": 53.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 540
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857056",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730407",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622380",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532498",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435246",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844683",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718904",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Intimation of Receipt of Approval for Reclassification of Promoter and Promoter Group",
+    "doc_id": "106462391",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Aptus Value Housing Finance India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519330",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press release for 3rd Quarter\".",
+    "doc_id": "106519388",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106552703",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Appointment of Mr Mr. Mukul Mathur as Non- Executive Independent Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560369",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106602887",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Aptus Value Housing Finance India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611855",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Audited Financials 2026\".",
+    "doc_id": "106611860",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Audited Financial Results for the FY 2026",
+    "doc_id": "106611917",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106620975",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Aptus Value Housing Finance India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718880",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release\".",
+    "doc_id": "106718889",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Earnings Call Clarification'.",
+    "doc_id": "106721686",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Aptus Value Housing Finance India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844647",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Investor Press Release for the quarter ended 30th September 2026\".",
+    "doc_id": "106844674",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106858281",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Change In The Corporate Office Of The Registrar And Share Transfer Agent Of The Company'.",
+    "doc_id": "106867429",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aptus Value Housing Finance lends home loans, quasi-home loans (loans against a self-occupied home) and small business loans, mainly to self-employed, low-income customers in Tier-2, 3 and 4 towns of South India. It serves 1.99 lakh customers through 397 branches. Consolidated AUM was ₹14,177 crore at September 2026: ₹10,086 crore is in the housing finance company and ₹4,091 crore in its NBFC subsidiary, Aptus Finance. By state, AUM is 43% Andhra Pradesh, 30% Tamil Nadu, 18% Telangana and 7% Karnataka, with 2% in Odisha and Maharashtra. Total income for H1 FY27 was ₹1,245 crore and PAT ₹528 crore, with return on assets of 7.7% and return on equity of 20.1%.",
+  "new": [
+   {
+    "name": "Entry into Maharashtra and Odisha",
+    "kind": "geography",
+    "what": "The company is expanding out of its South Indian base into two new states, Maharashtra and Odisha, by opening branches next to its existing areas. These states held 0% of AUM in FY25, 1% in FY26 and 2% in H1 FY27. The company opened 58 branches in H1 FY27, and it says branch additions will be focused largely on these new markets and on underserved parts of Telangana and Andhra Pradesh. It matters because the loan book is concentrated in four southern states, and the company presents this as 'the next phase of growth outside South India'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown as 0% of AUM in FY25, rising to 1% in FY26 and 2% in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give only the share of AUM (2% of ₹14,177 crore at H1 FY27), not revenue or income for these states. Branches under one year old average ₹3.2 crore of AUM each, against ₹52.1 crore for branches older than three years.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The new states moved from 0% to 2% of consolidated AUM in about 18 months, and most new branches are directed there. No target is stated, so a share of about 2–5% of the book (and income) in three years rests on that trajectory alone.",
+    "earnings_effect": "Not stated for these states specifically. Consolidated operating expenses rose to ₹189 crore in H1 FY27 from ₹150 crore a year earlier, and cost-to-income rose to 15.2% from 13.8%, during the branch build-out. New branches carry little AUM so far.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Enhancing momentum in Maharashtra and Odisha, while sustaining leadership in the South to strengthen the growth trajectory"
+     },
+     {
+      "doc": "P1",
+      "quote": "Branch additions will largely be focused on the new markets like Maharashtra and Odisha, in addition to the underserved pockets of the states like Telangana and Andhra Pradesh."
+     }
+    ],
+    "watch": "Asset quality and branch productivity in unfamiliar states are unproven, and the young branches could weigh on costs before they reach the scale of older ones."
+   },
+   {
+    "name": "Connector sourcing channel",
+    "kind": "technology",
+    "what": "Until now the company sourced loans 100% in-house through its own sales staff, customer referrals and its apps. It has now 'newly launched' a connectors channel, meaning leads come from outside intermediaries, alongside digital marketing and its Customer and Bandhu apps. This widens how the company finds borrowers without changing what it lends.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as newly launched in the Q2 FY27 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pursue alternate channels via connectors, digital marketing, Customer and Bandhu Apps",
+     "market": null
+    },
+    "numbers_note": "The presentation shows sourcing shares of 78.2%, 11.7% and 10.1%, but it does not clearly link them to channels, so no share is assigned to connectors.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a channel for finding borrowers, not a separate revenue line, and the documents give no figure for its volume.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Lead generated via the newly launched connectors channel"
+     }
+    ],
+    "watch": "Leads from outside intermediaries may carry different credit quality and cost than the in-house model the company credits for its pricing power and low takeover of loans."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "National Housing Bank refinance is available at an effective rate of around 7.90% after concessions for women borrowers, SC/ST borrowers and the company's rating. This is below the 8.1% consolidated cost of borrowing in Q2 FY27.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F013",
+    "quote": "Upon applying the applicable concessions, including those available in respect of women borrowers, SC/ST borrowers and based on the Company rating, the effective rate offered by NHB would be in the range of around 7.90%."
+   },
+   {
+    "condition": "India's new labour code added a cost that the company excluded from its Q3 FY26 profit figures.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F003",
+    "quote": "Excluding additional cost on account of new labour code"
+   }
+  ],
+  "summary": "Aptus remains an affordable home-loan and small-business lender to self-employed borrowers in smaller South Indian towns, and little about it is truly new. The main new element is its entry into Maharashtra and Odisha, which have grown from 0% to 2% of a ₹14,177 crore AUM since FY25 and are the focus of most new branches. A newly launched connector sourcing channel adds a way to find borrowers but is not a new line of business. Against trailing sales of ₹2,352 crore, the new states could plausibly reach a low single-digit share of the book in three years, but the company gives no target. The build-out coincides with consolidated cost-to-income rising to 15.2% from 13.8% and gross NPA rising to 1.68% from 1.55%. Cheaper NHB refinance at about 7.90% is a modest funding tailwind. Note that the four call-transcript filings (T1–T5) contain only cover letters with links, so management's spoken commentary is not available here; T2's cover letter also mislabels the call as 'Q1 FY26'.",
+  "nothing_new_because": null
+ }
+}

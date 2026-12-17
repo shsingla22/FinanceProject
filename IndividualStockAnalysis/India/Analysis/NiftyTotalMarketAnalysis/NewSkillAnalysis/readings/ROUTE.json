@@ -1,0 +1,852 @@
+{
+ "symbol": "ROUTE",
+ "stamp": "fde10d9d2540fad46c0d64c5a9535762",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:59",
+ "usage": {
+  "input": 128094,
+  "output": 12177,
+  "seconds": 99
+ },
+ "cost_usd": 0.755916,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4570.0,
+   "sales_prev_ttm_cr": 4529.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1180.0,
+   "sales_growth_latest_quarter": 0.05451295799821265,
+   "opm_pct": 10.0,
+   "industry": "Other Telecom Services",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 1027
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842533",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715786",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625672",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537803",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434782",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831286",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708813",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106451794",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Mark Reid, Proximus Group CFO, has decided to leave Proximus\".",
+    "doc_id": "106470270",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of Mr Seckin Arikan as Non- Executive Director of the company w.e.f. January 22, 2026.",
+    "doc_id": "106505886",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Resignation — Resignation of Mr Mark James Reid as Non- Executive Director of the company w.e.f. January 22, 2026.",
+    "doc_id": "106505891",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Resignation — Resignation of Mr Mark James Reid as Chairman of the company w.e.f. January 22, 2026.",
+    "doc_id": "106505895",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of Mr Seckin Arikan as Chairman of the company w.e.f. January 22, 2026.",
+    "doc_id": "106505901",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Re-composition of the Committees'.",
+    "doc_id": "106505908",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Sale or disposal — De-registration of a Step-Down Wholly Owned Subsidiary.",
+    "doc_id": "106512038",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026 on unaudited financial results for quarter ended December 31, 2025.",
+    "doc_id": "106527165",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — ROUTE MOBILE LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527166",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Mr Tushar Agnihotri as Chief Executive Officer of the company w.e.f. February 09, 2026.",
+    "doc_id": "106527172",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — change in Management - Re-designation of Mr. Rajdipkumar Gupta as Managing Director, appointment of Mr. Tushar Agnihotri as Chief Executive Officer.",
+    "doc_id": "106527175",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106527181",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Route Mobile Limited announces Q3 FY26 Results and Leadership Update\".",
+    "doc_id": "106527183",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Third Interim Dividend'.",
+    "doc_id": "106528671",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Resignation — Resignation of Mr Milind Pathak, Chief Corporate Marketing Officer and categorized as Senior Management Personnel of the company w.e.f. close of business hours on February 26, 2026.",
+    "doc_id": "106546481",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106549643",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Shareholders Satisfaction Survey'.",
+    "doc_id": "106580955",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Resignation — Resignation of Mr Milind Pathak as Chief Corporate Marketing Officer of the company w.e.f. April 08, 2026.",
+    "doc_id": "106584010",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106603242",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — ROUTE MOBILE LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613708",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Re-appointment of Mr Nicolas Lecomte as Internal Auditor of the company.",
+    "doc_id": "106613718",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Appointment of Mr Gaurav Jhunjhunwala as Senior Management Personnel of the company w.e.f. May 07, 2026.",
+    "doc_id": "106613726",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Appointment of Mr Alyque Sequeira as Senior Management Personnel of the company w.e.f. May 07, 2026.",
+    "doc_id": "106613730",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Variation in the object/ terms of utilisation of the Initial Public Offering proceeds",
+    "doc_id": "106613733",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Route Mobile Limited announces Q4FY26 & FY26 Results\".",
+    "doc_id": "106613741",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — appointment of M/s. M S K A & Associates LLP as the Statutory Auditors, subject to approval of members.",
+    "doc_id": "106637044",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Intimation pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106673565",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+    "doc_id": "106680244",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Route Mobile partners with Truecaller to strengthen global business messaging\".",
+    "doc_id": "106682881",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation — Resignation of Senior Management Personnel of the Company.",
+    "doc_id": "106683610",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106683699",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 13, 2026.",
+    "doc_id": "106695996",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Agreements — Loan Agreements",
+    "doc_id": "106696055",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Route Mobile signs Business Transfer Agreement through its subsidiary, Route Connect Private Limited, to acquire Heltar Technologies Private Limited's AI-drivenomnichannel customer engagement business\".",
+    "doc_id": "106696122",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — ROUTE MOBILE LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708796",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Intimation of Annual General Meeting Date'.",
+    "doc_id": "106708804",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"Route Mobile Limited announces Q1 FY27 Results\".",
+    "doc_id": "106708811",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Interim Dividend'.",
+    "doc_id": "106710315",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106715940",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — ' Communication to Shareholders - Intimation on Tax Deduction on Final Dividend'.",
+    "doc_id": "106717873",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Route Mobile launches new Salesforce-native messaging app on AgentExchange\".",
+    "doc_id": "106728572",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — Business Responsibility and Sustainability Report.",
+    "doc_id": "106735353",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Letter to Shareholders under Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015 - Annual Report and AGM Notice for FY 2025-26.",
+    "doc_id": "106735375",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr Marko Erkic as Senior Management Personnel of the company w.e.f. September 01, 2026.",
+    "doc_id": "106765004",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Marko Erkic appointed as CEO of Masiv.\"",
+    "doc_id": "106765020",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Adoption of New Logo of the Company",
+    "doc_id": "106788218",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — ROUTE MOBILE LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831278",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Rescission of the earlier approval for variation in the object/terms of utilisation of the Initial Public Offering (\"IPO\") proceeds.",
+    "doc_id": "106831281",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Route Mobile Limited announces Q2FY27 Results\".",
+    "doc_id": "106831287",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Interim Dividend'.",
+    "doc_id": "106832780",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"365squared launches AI-powered voice fraud protection solution, 365callguard\".",
+    "doc_id": "106841524",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Intimation regarding the change in the address of the Corporate Office of the Registrar to an Issue and Share Transfer Agent'.",
+    "doc_id": "106874238",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Route Mobile is a cloud communications (CPaaS) company. It sells mainly A2P SMS messaging, plus WhatsApp, RCS, email and voice, to enterprises, OTT players and mobile network operators across India, the Middle East, Africa, Latin America, Europe and Asia. Last-four-quarter sales were ₹4,570 crore, and the latest quarter's operating margin was 10%. Management says international long-distance (ILD) SMS is roughly one-fourth to one-third of revenue. 'New products' (RCS, WhatsApp and other IP messaging) are just over 10%, and operator firewall solutions are a single-digit percentage. By vertical in H1 FY27, financial services were 15% of revenue, digital natives 12%, telecom 9% and Tier 1 CPaaS partners 9%. India was the largest termination market at 35%, and sister company Telesign has accounted for about 14–15% of revenue.",
+  "new": [
+   {
+    "name": "New products portfolio: RCS, WhatsApp and IP messaging",
+    "kind": "product",
+    "what": "These are non-SMS business-messaging channels sold to enterprises. Some, such as WhatsApp conversational commerce and RCS, are carried over the company's own direct operator links. The portfolio has grown for several years but was only about 8% of revenue in FY26. In Q2 FY27 it accelerated to ₹128 crore, up 36.7% year on year, and became more than a tenth of revenue. This is the main channel the company is counting on to replace declining SMS volumes.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Has grown since at least FY22 (43% CAGR FY22–FY26); accelerated in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 128.4,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 10.9,
+     "growth_pct": 36.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the new product contribution 'will keep improving in the months and quarters to come'; no numeric target given",
+     "market": "Management states roughly 60% of the market is still dominated by SMS, with a shift towards RCS and WhatsApp"
+    },
+    "numbers_note": "₹1,284 mn in P1 equals ₹128.4 crore. The share of 10.9% is ₹128.4 crore divided by Q2 revenue of ₹1,179.67 crore; the company says 'more than 10%'. About ₹5 crore of the quarter came from the Heltar acquisition.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Q2 revenue of ₹128 crore runs at about ₹513 crore a year, roughly 11% of ₹4,570 crore sales. It is growing 30%+ while the company guides overall growth to mid single digits, so the share should rise into the 10–25% band if that gap persists.",
+    "earnings_effect": "The CFO says these products carry higher margins than core messaging traffic and lifted gross margin to 22.4% in Q2. In July, however, management declined to commit to margin expansion from them, and WhatsApp price cuts have earlier held revenue back.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our new products portfolio comprising RCS, WhatsApp and other IP-based messaging solutions grew 36.7% year-on-year and 35.8% quarter-on-quarter to INR.128 crores in Q2."
+     },
+     {
+      "doc": "T1",
+      "quote": "These carry higher margins than our core messaging traffic."
+     },
+     {
+      "doc": "T3",
+      "quote": "One, on the product side, RCS, WhatsApp, and AI enabled messaging have grown at a 43% compounded annual growth rate over the period FY22 to FY26."
+     }
+    ],
+    "watch": "The 36% growth followed a weak base: growth was only 11% in FY26 and there was a sequential dip in Q3 FY26. The September 2026 RCS price rise in India could also slow marketing use of RCS."
+   },
+   {
+    "name": "Heltar: AI conversational engagement layer (acquisition)",
+    "kind": "acquisition",
+    "what": "Route Mobile acquired the AI-driven, no-code customer-engagement business of Heltar Technologies through a slump sale. The deal was signed on 13 July 2026 and closed on 29 July 2026. Heltar adds AI agents and automated customer journeys over WhatsApp, RCS and voice. The company plans to sell it into its enterprise base and through Proximus Global sales teams, so it can charge subscription and AI fees rather than only per-message prices. Early wins include a healthcare provider and a fashion brand in India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "July 2026 (closed 29 July 2026)",
+    "numbers": {
+     "revenue_cr": 5,
+     "revenue_period": "Q2 FY27 (part quarter after closing)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 33.7,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹33.7 crore is the total purchase consideration: ₹23.9 crore paid at closing and ₹9.8 crore deferred for 18 months. It was funded from internal accruals through a ₹35 crore loan to subsidiary Route Connect. The ₹5 crore revenue is management's 'around INR5 crores odd number'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹5 crore a quarter is roughly ₹20 crore a year, under 0.5% of ₹4,570 crore sales. Management calls it 'not a very large revenue scale acquisition', and no target is given.",
+    "earnings_effect": "The presentation says it can capture higher margins through subscription and AI fees and outcome-based pricing. No margin figures are given, and the core team is being expanded with new hires.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The total consideration was INR.33.7 crores, of which INR.23.9 crores was paid at closing from internal accruals while the remaining INR.9.8 crores is deferred and payable 18 months from closing."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the acquisition is just a mid-single-digit kind of revenue contribution in the quarter, around INR5 crores odd number."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capture higher margins"
+     }
+    ],
+    "watch": "Its value depends on cross-selling to a base that mostly uses a single channel. Management said in July that scaling would be gradual, with traction expected from the last quarter of FY27."
+   },
+   {
+    "name": "AI-driven SMS and voice firewall solutions for mobile operators",
+    "kind": "business_line",
+    "what": "Through its subsidiary 365squared, the company sells AI-based A2P SMS and voice firewall and fraud-detection platforms to mobile network operators. These are paid on fixed-plus-variable or licence terms. Firewalls are now deployed at 12 operators, including a multi-country Claro deal in Latin America that is now producing stable revenue. In November 2026 it launched 365callguard, an AI voice-fraud product. It also offers RCS MaaP servers and 'CPaaS in a box' to operators.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Offered for some years; the operator push and the Claro ramp came in FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it is in 'fairly advanced stage of discussions' and is 'hoping for certain conversions in the next few quarters'",
+     "market": null
+    },
+    "numbers_note": "Management states only that firewall revenue is a 'singledigit percentage' of revenue; no figure is disclosed. Firewall revenue is booked under the SMS segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is single-digit percent of revenue today with an active pipeline. No revenue figure, order value or target is given to size it three years out.",
+    "earnings_effect": "Clearly higher margin than the core business: blended gross margin is 50–60% and up to 70% on some customers, against about 22% for the company overall.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our AI-driven Firewall Solutions are now deployed at 12 operators, and we see a healthy pipeline of new opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Hemal, these are some data points which we've not disclosed publicly, but it is still singledigit percentage contribution to revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "But on a blended overall business basis, it would be somewhere in the 50% to 60% range."
+     }
+    ],
+    "watch": "Deals have long sales cycles and the Claro deployment ran late. Growth depends on converting a pipeline that has not been quantified."
+   },
+   {
+    "name": "Network APIs: Konera with Proximus Global",
+    "kind": "technology",
+    "what": "These are telecom network APIs, such as silent verification, SIM-swap detection and device location, offered to enterprises through Proximus Global's Konera initiative. The company has made a first deployment of silent verification for Aakash Education in India and is pitching the product to other enterprises. Because the APIs need integrations with mobile operators, management sees them as hard for rivals to copy.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Konera launched in India 'a few months' before May 2026; Aakash deployment around FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says it is 'a very early stage to quantify'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size, only one named deployment.",
+    "earnings_effect": "Not stated, beyond management describing firewall and network APIs together as offering potential high-margin, recurring revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Together with network API, which we are developing with the Proximus Global ecosystem, they provide an additional growth opportunity alongside enterprise messaging."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's a very early stage to quantify, but what we can see the value out of it is going to be phenomenal."
+     }
+    ],
+    "watch": "There is only one disclosed customer and no revenue figure, so commercial demand is unproven."
+   },
+   {
+    "name": "Truecaller partnership for verified business messaging",
+    "kind": "partnership",
+    "what": "In July 2026 the company signed a partnership with Truecaller to offer verified business communication and rich media across Truecaller's global user base. It is being tested with enterprises in several geographies. Management says it is too early to size.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated; management says it is 'too early for us to give you an accurate assessment'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are testing the Truecaller as a platform with certain customers."
+     },
+     {
+      "doc": "F030",
+      "quote": "Route Mobile partners with Truecaller to strengthen global business messaging"
+     }
+    ],
+    "watch": "There is no live monetised case yet, and how the partnership earns money is undefined."
+   },
+   {
+    "name": "Salesforce-native messaging app on AgentExchange",
+    "kind": "product",
+    "what": "Launched in August 2026, the app lets enterprises send SMS and WhatsApp messages directly from Salesforce, with zero-code deployment, workflow automation and analytics. It opens a sales route through the Salesforce ecosystem.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customers or target are disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launched a new messaging application on Salesforce AgentExchange in August 2026, enabling enterprises to send SMS and WhatsApp messages directly from Salesforce."
+     }
+    ],
+    "watch": "No adoption data has been given."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Multi-country A2P SMS firewall deployment across select Claro networks in Latin America, on fixed plus variable terms. Deployment was delayed but revenue is now flowing and described as stable.",
+    "customer": "Claro",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Claro is a multi-country firewall deal for us, which means that we have to deploy a certain platform, with all of these telecom operators."
+   },
+   {
+    "date": "2026-02-10",
+    "what": "WhatsApp-based last-mile logistics solutions deployed for two large global retailers.",
+    "customer": "Two of the world's largest retail chains (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We successfully deployed WhatsApp based last-mile logistic solutions for two of the world's largest retail chains"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-29",
+    "kind": "acquisition",
+    "with": "Heltar Technologies Private Limited (business undertaking)",
+    "what": "Slump-sale acquisition of an AI-led omnichannel engagement business through subsidiary Route Connect",
+    "opens": "AI agents and no-code customer journeys on top of CPaaS channels, with subscription and AI-fee revenue",
+    "value_cr": 33.7,
+    "doc": "F040",
+    "quote": "the acquisition of the AI-led Omnichannel Business Undertaking has been successfully completed on July 29, 2026."
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "partnership",
+    "with": "Truecaller",
+    "what": "Partnership for verified business messaging",
+    "opens": "Access to Truecaller's user reach for branded and rich-media business communication",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Route Mobile partners with Truecaller to strengthen global business messaging"
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "technology_tie_up",
+    "with": "Salesforce (AgentExchange)",
+    "what": "Salesforce-native SMS and WhatsApp messaging app",
+    "opens": "A distribution route to Salesforce enterprise users",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Route Mobile launches new Salesforce-native messaging app on AgentExchange"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Proximus Global (Konera, BICS, Telesign)",
+    "what": "Joint development of network APIs and cross-selling through group operator and enterprise relationships",
+    "opens": "Network API products and access to operators for firewall deals",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Together with network API, which we are developing with the Proximus Global ecosystem, they provide an additional growth opportunity alongside enterprise messaging."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "partnership",
+    "with": "Infosys and Tech Mahindra",
+    "what": "System-integrator go-to-market partnerships",
+    "opens": "Larger enterprise deals through integrators",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In Q3, we have expanded our customer pipeline in partnership with Infosys and Tech Mahindra."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Structural decline in international long-distance (ILD) A2P SMS as large enterprises move to OTT channels. ILD is about a quarter to a third of revenue.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "ILD business continues to face growth challenges, and we remain focused on managing it for absolute gross profit rather than volume."
+   },
+   {
+    "condition": "Enterprise messaging, especially marketing campaigns, is shifting from SMS to WhatsApp and RCS. This favours the company's fast-growing new products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It's only that the blend may shift this time. What it used to be heavily SMS, maybe now split across SMS, WhatsApp and RCS."
+   },
+   {
+    "condition": "Indian telcos raised RCS prices from 1 September 2026, with marketing messages nearly doubling. The long-term effect on brand demand is still uncertain.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the RCS, there have been price changes, which has been communicated by telcos to us. This has come into effect from 1st of September."
+   },
+   {
+    "condition": "Cuts to WhatsApp pricing during FY26 lowered realisations on growing volumes.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So in terms of volume, it has gone higher in terms of contribution, but the pricing on WhatsApp itself was revised during the year."
+   },
+   {
+    "condition": "Enterprises are speeding up AI adoption in customer engagement, which raises demand for AI-native CPaaS.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Third, Route Mobile is building an AI-native CPaaS platform at precisely the moment enterprises are accelerating AI adoption in their customer engagement strategies."
+   }
+  ],
+  "summary": "Route Mobile is still mainly an A2P SMS aggregator, with its ILD business in structural decline. The clearest new driver is the RCS, WhatsApp and IP messaging portfolio: ₹128 crore in Q2 FY27, up 36.7% year on year, now just over 10% of revenue and described as higher margin than core messaging. At that pace it could reach 10–25% of sales. Operator firewall solutions, now at 12 operators including Claro, earn 50–60% gross margins but are only a single-digit percentage of revenue, and their growth depends on an unquantified pipeline. Smaller new steps are the ₹33.7 crore Heltar AI acquisition (about ₹5 crore of revenue a quarter), network APIs with Proximus Global (one named customer), a Truecaller tie-up still in testing, and a Salesforce app. None of these can yet be sized against ₹4,570 crore of sales. Management guides only mid-single-digit revenue growth and a return to about a 12% EBITDA margin, so the new lines improve the revenue mix more than they change the company's scale. Still unproven are the effect of India's September 2026 RCS price rise on demand and whether the firewall, Heltar and network API pipelines convert into revenue.",
+  "nothing_new_because": null
+ }
+}

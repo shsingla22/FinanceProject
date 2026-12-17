@@ -1,0 +1,669 @@
+{
+ "symbol": "WELSPUNLIV",
+ "stamp": "fff7fc809a1bed4f5883cc53badc1c61",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:16:01",
+ "usage": {
+  "input": 36353,
+  "output": 11256,
+  "seconds": 93
+ },
+ "cost_usd": 0.37053200000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10330.0,
+   "sales_prev_ttm_cr": 9838.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2838.0,
+   "sales_growth_latest_quarter": 0.16263826300696427,
+   "opm_pct": 12.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 354
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842628",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747240",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629962",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537814",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447850",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-23",
+    "title": "Investor presentation",
+    "doc_id": "106868533",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836219",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on November 12, 2025",
+    "doc_id": "106439137",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Welspun Living Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439168",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106439172",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Mr Manish Bansal as Chief Financial Officer of the company w.e.f. January 01, 2026.",
+    "doc_id": "106440802",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Welspun Living Becomes World No. 1 in S&P Global s ESG Ranking in Textile, Apparel & LuxuryGoods Category in 2025\".",
+    "doc_id": "106470199",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Mr. Vikram Bector - Group CHRO as Senior Management Personnel of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484388",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106498189",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Welspun Living Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531596",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on February 12, 2026.",
+    "doc_id": "106531602",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106541336",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561338",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106561343",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — acquisition of stake in Welspun Corporate Services Limited",
+    "doc_id": "106561358",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — the Acquisition of stake in Welspun Corporate Services Limited (formerly known as Welspun Home Textiles Limited)",
+    "doc_id": "106568605",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — the Board of Director s approval for a capital expenditure of US $13 million for setting up a pillow manufacturing unit at Nevada, USA by its subsidiary company Welspun USA Inc. to expand the product category in Home textiles segment business in USA.",
+    "doc_id": "106577115",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606082",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management (Senior Management Personnel) of the Company.",
+    "doc_id": "106606092",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606109",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Welspun Living Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624400",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026.",
+    "doc_id": "106624406",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Buyback — Buyback",
+    "doc_id": "106624417",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — acquisition of stake in CleanMax Dhyuthi Private Limited",
+    "doc_id": "106624448",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106624458",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106625781",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Buyback — Board Resolution for Buyback of Equity Shares",
+    "doc_id": "106629611",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106629796",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Payment of fine in abeyance to BSE Limited.",
+    "doc_id": "106630670",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Buyback — Letter of Offer in relation to Buyback of Equity shares of the Company.",
+    "doc_id": "106639003",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106662213",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — full commencement of commercial production in the pillow manufacturing unit at Nevada, USA",
+    "doc_id": "106664288",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Buyback — Certificate of Extinguishment of Equity Shares pursuant to Buyback",
+    "doc_id": "106668256",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106710093",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106710513",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — transfer of stake of Welspun Captive Power Generation Limited (WCPGL) to Welspun Corp Limited (WCL)",
+    "doc_id": "106710524",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — transfer of stake of Welspun Captive Power Generation Limited to Welspun Corp Limited.",
+    "doc_id": "106719546",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Welspun Living Limited has submitted to the Exchange Unaudited Financial Results of the Company for quarter ended June 30, 2026.",
+    "doc_id": "106741797",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106758863",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Update on acquisition of 26% equity stake in Clean Max Dhyuthi Private Limited.",
+    "doc_id": "106763368",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR)",
+    "doc_id": "106767043",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Disclosure pursuant to Regulation 36 of SEBI Listing Regulations regarding Letter to the shareholders containing web-link of Annual Report & Notice of AGM of Company for FY2025-26",
+    "doc_id": "106770141",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Welspun Living Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2026.",
+    "doc_id": "106836208",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 21, 2026.",
+    "doc_id": "106868308",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — the Outcome of Board Meeting held on November 21, 2026.",
+    "doc_id": "106868309",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Welspun Living makes and sells home textiles: bath products (towels, bath robes, bath rugs), sleep products (sheets, pillows, utility bedding), flooring (wall-to-wall carpet, carpet tiles, area rugs) and advanced textiles (spunlace, needle punch, wet wipes). It sells mainly B2B to large global retailers. It says it is the #1 supplier of towels and bath rugs in the US. It also sells its own brands in India and abroad. In Q2 FY27, home textiles were 93% of revenue (₹2,689 crore) and flooring 7% (₹216 crore). By region, the US is 59% of revenue, UK & EU 18%, rest of world 10% and India 13%. Branded businesses are about 22% of sales and 'innovation' products about 25%.",
+  "new": [
+   {
+    "name": "Terry towel capacity expansion of ~30% (Welspun Home Solutions)",
+    "kind": "capacity",
+    "what": "On November 21, 2026 the board approved capital expenditure of up to ₹3,200 crore in a wholly owned subsidiary, Welspun Home Solutions Limited. Part of this adds about 29,000 MT of terry towel capacity, taking the company to about 130K MT, which management calls the largest in the world. Management says demand from existing retailers is already in place. This is more of the core towel business rather than a new line, but it is a large step against the existing bath linen capacity of 96,400 MT, which ran at 83% utilisation in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on November 21, 2026; presented at Investor Day on November 23, 2026 as an investment over the next 18-24 months.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1600,
+     "target": "Terry towel capacity expansion by ~30% to ~130K MT, largest in the world; Headroom for incremental growth With demand from existing retailers already in place",
+     "market": null
+    },
+    "numbers_note": "The ~₹1,600 crore is the towel-capacity part of the ~₹3,200 crore total shown on the Investor Day slide. The other ~₹1,600 crore goes to backward integration and the R&D centre. The current bath linen capacity of 96,400 MT plus ~29,000 MT comes to ~125,400 MT, slightly below the stated '~130K MT'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity rises about 30% (+~29,000 MT on 96,400 MT of bath linen capacity). However, the documents give neither the revenue of the bath/towel segment nor the revenue the new capacity is expected to add, so it cannot be sized against ₹10,330 crore of sales.",
+    "earnings_effect": "Not stated separately for the towel capacity. Funding includes up to ₹2,400 crore of borrowing by the subsidiary, so the company's current net-cash position (net debt of -₹2 crore at Sep-26) will move back to net debt. Management says it will keep net debt to EBITDA up to 1x.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "is aimed at expanding Terry Towel manufacturing capacity of ~29,000 MT and enhancing backward integration"
+     },
+     {
+      "doc": "P1",
+      "quote": "Terry towel capacity expansion by ~30%"
+     },
+     {
+      "doc": "P1",
+      "quote": "~₹3,200 Cr investment over next 18-24 months"
+     }
+    ],
+    "watch": "The added capacity only pays off if utilisation holds while US tariffs and freight stay manageable, and the debt-funded build will reverse the newly reached net-cash position."
+   },
+   {
+    "name": "Backward integration into spinning and weaving, plus a new R&D centre",
+    "kind": "capacity",
+    "what": "The same ₹3,200 crore programme includes about ₹1,600 crore to add spinning and weaving capacity, so the company makes more of its own yarn and fabric instead of buying or outsourcing it. It also includes a new R&D centre. Management says this should lower input yarn cost, shorten lead times and improve compliance. This is a step back up the value chain, next to its existing manufacturing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on November 21, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1600,
+     "target": "200-300 bps EBITDA uplift From backward integration, lowering input yarn cost",
+     "market": null
+    },
+    "numbers_note": "₹1,600 crore is the backward-integration portion shown on the Investor Day slide. The R&D centre falls within the ₹3,200 crore total, with no separate figure given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is mainly captive input supply, which lowers cost rather than adding external sales. Its stated benefit is a 200-300 bps EBITDA margin uplift, not revenue.",
+    "earnings_effect": "Management states a 200-300 bps EBITDA margin uplift from lower input yarn cost. This supports its medium-term aspiration of a 15-16% EBITDA margin, against 12.9% in Q2 FY27. The programme carries an investment and borrowing phase first.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "200-300 bps EBITDA uplift"
+     },
+     {
+      "doc": "F043",
+      "quote": "shares or debentures, (ii) borrowing of up to ₹2,400 crore by the wholly owned subsidiary"
+     }
+    ],
+    "watch": "The margin uplift is a target on an asset not yet built, and spinning economics depend on cotton prices, which the company itself flags as rising."
+   },
+   {
+    "name": "Onshore US pillow manufacturing (Ohio and Nevada)",
+    "kind": "product",
+    "what": "The company now makes pillows inside the US, in Ohio and in Nevada. The Nevada unit cost US$13 million and was built by subsidiary Welspun USA Inc. It began partial production on March 31, 2026 and full production on June 15, 2026. The pillow business grew 2.4 times year on year in Q2 FY27. Effective capacity is 10.1 million pieces, running at 67% utilisation. Management cites a potential market share of about 5%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Capex approved July 30, 2025; Nevada partial production from March 31, 2026; full production from June 15, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 140,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110.5,
+     "target": "Onshore pillow capacity (Ohio and Nevada) with ~5% market share potential",
+     "market": null
+    },
+    "numbers_note": "The capex of US$13 million is converted at 85 per US$ (no rate is given in the documents), giving ₹110.5 crore. Growth of 140% is the stated '2.4X YoY'. Q2 FY27 output was 1.7 million pieces.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (10.1 million pieces effective) and a ~5% share potential, but no pillow revenue or price per piece. It therefore cannot be set against ₹10,330 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "capital expenditure of US $13 million for setting up a pillow manufacturing unit at Nevada,"
+     },
+     {
+      "doc": "P2",
+      "quote": "Nevada fully commenced production"
+     },
+     {
+      "doc": "P2",
+      "quote": "2.4X YoY"
+     }
+    ],
+    "watch": "Pillow revenue and profitability are not disclosed, and the plant was still only 67% utilised in its first full quarter."
+   },
+   {
+    "name": "Branded, India domestic and hospitality growth push",
+    "kind": "business_line",
+    "what": "The company is building its own brands (Welspun, Welhome, Christy and Spaces), its India business and its hospitality and GCC segments, alongside its core B2B supply to retailers. Branded businesses are already about 22% of revenue. In Q2 FY27, global branded sales of ₹383 crore grew 33% and domestic branded sales of ₹185 crore grew 29%, while the domestic business overall grew 28.2%. Management targets 20%+ CAGR for global brands and hospitality, and ₹1,500 crore of India revenue in the medium term.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not stated; branded sales already ~22% of revenue by Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 22,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Global Brands and Hospitality: Drive 20%+ CAGR in the medium term; India: ₹1,500 Cr revenue in the medium term, through wider distribution (e-com, quick-com) and an expanding GCC and hospitality segment",
+     "market": null
+    },
+    "numbers_note": "The documents do not give one total branded revenue figure. Q2 FY27 channel figures are global branded ₹383 crore and domestic branded ₹185 crore, both on gross sales. The 32% growth is the stated 'OVERALL BRANDED +32% YoY'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Branded is already ~22% of sales. Growing it at the stated 20%+ CAGR while total revenue grows at the stated 15% CAGR from ~₹11,000 crore would lift its share only modestly, to around the mid-20s. India alone at ₹1,500 crore is about 15% of today's ₹10,330 crore sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Drive 20%+ CAGR in the medium term"
+     },
+     {
+      "doc": "P1",
+      "quote": "₹1,500 Cr revenue in the medium term, through wider distribution (e-com, quick-com)"
+     },
+     {
+      "doc": "P2",
+      "quote": "Domestic business delivering robust growth of 28.2% YoY"
+     }
+    ],
+    "watch": "No margin is given for the branded or hospitality segments, so whether faster growth here raises group profitability is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-25",
+    "kind": "acquisition",
+    "with": "Welspun Corporate Services Limited (Welspun Group entity)",
+    "what": "The company bought a 35% stake for ₹35,000 in a centralised group corporate-services platform, which is now an associate.",
+    "opens": "Shared group services such as HR, legal, compliance, tax and advisory. This is not a new business.",
+    "value_cr": 0.0035,
+    "doc": "F014",
+    "quote": "Consequent to the same, the Company is holding 35% equity stake in WCSL and"
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Welspun Corp Limited (promoter group company)",
+    "what": "This was a sale, not a purchase: the company sold its 51% stake in Welspun Captive Power Generation Limited to Welspun Corp for ₹67.65 crore. The unit is now an associate rather than a subsidiary.",
+    "opens": "Nothing new. It is described as part of a move towards renewable and green energy.",
+    "value_cr": 67.65,
+    "doc": "F035",
+    "quote": "Consequent to the same, WCPGL will cease to be a Subsidiary of the Company and will"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "Clean Max Dhyuthi Private Limited / Welspun Corp Limited",
+    "what": "A planned purchase of a 26% stake in a captive solar and renewable power company for ₹760 lakh was cancelled.",
+    "opens": "It would have given captive renewable power supply. It was cancelled, so it opens nothing.",
+    "value_cr": 7.6,
+    "doc": "F038",
+    "quote": "Accordingly, the proposed acquisition by WLL will not be executed and the"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US tariffs on Indian home textiles are now at 10%, at par with Pakistan and Bangladesh and below the 12.5% on China, Vietnam and Turkey. Earlier the company faced 50% US tariffs on its largest market.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "US tariffs at par or better vs. peer exporters"
+   },
+   {
+    "condition": "India's free trade agreements are widening market access. The UK FTA has been live since July 2026, the New Zealand FTA since October 2026 and the EU FTA is concluded, while a US trade deal is under discussion. Management puts the home textile market across active FTA partners at over $85 billion.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "India-US BTA in advanced talks | India-UK FTA LIVE (Jul’26) | India-EU FTA"
+   },
+   {
+    "condition": "Global retailers and hospitality chains are shifting sourcing towards India as a trusted supplier base.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "India: Strong, Stable, Sustainable Sourcing Hub"
+   },
+   {
+    "condition": "The West Asia conflict keeps Brent crude volatile, making fibre and freight costs a swing factor.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "fibre & freight costs a swing factor to monitor"
+   },
+   {
+    "condition": "Cotton and crude-linked input costs are rising. Management says it offsets this through long-term procurement positions and transparent pricing with customers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Rising cotton and crudelinked costs"
+   }
+  ],
+  "summary": "Welspun Living has little that is new to the company. Most of what is new is a large reinvestment in its core towel business. The biggest item is the ₹3,200 crore programme approved on November 21, 2026: about ₹1,600 crore adds ~30% terry towel capacity (to ~130K MT), and about ₹1,600 crore goes to backward integration into spinning and weaving plus an R&D centre. Management says the backward integration should lift EBITDA margin by 200-300 bps. The documents give no revenue figure for the new towel capacity. Smaller adjacent moves are already selling: US-made pillows from Ohio and Nevada (pillow business 2.4x year on year, Nevada fully producing since June 2026), and a branded, India and hospitality push. Branded sales are already about 22% of sales, India is targeted at ₹1,500 crore, and global brands and hospitality at 20%+ CAGR. Industry conditions have turned favourable: India's 10% US tariff is at par with or below rivals, and new UK, EU and New Zealand trade agreements widen access. Management guides to ~₹11,000 crore revenue and ~13% EBITDA margin for FY27, with a medium-term aspiration of 15% revenue CAGR and a 15-16% EBITDA margin. What is unproven: the margin uplift, which depends on assets not yet built; the up to ₹2,400 crore of subsidiary borrowing, which will reverse the new net-cash position; and cotton and freight volatility. The five call transcript filings contain only cover letters with links, so no call commentary was available to check against the presentations.",
+  "nothing_new_because": null
+ }
+}

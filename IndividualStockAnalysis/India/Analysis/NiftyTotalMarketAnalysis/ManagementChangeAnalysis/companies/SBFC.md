@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## SBFC — SBFC Finance Ltd.
 
@@ -8,32 +8,31 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & CEO** | Aseem Dhru (moved to another role in the company or group; last day 2026-03-31) | Mahesh Dayani (internal; from 2026-04-01) | effective | 2026-01-24 |
+| **Managing Director & CEO** | Aseem Dhru (resignation; last day 2026-03-31) | Mahesh Dayani (internal; from 2026-04-01) | effective | 2026-01-24 |
 
-- **Why Aseem Dhru is leaving, in the filing's words:** “last week l had requested the board to allow me t~ hand over the rei!')s to Mahesh with whom the company was co-founded and on whom the NRC and Board have full confidence.” Stays on as: Executive Vice-Chairman (first announced as Non-Executive Non-Independent Director designated as Vice-Chairman; revised on 2026-02-03 to Executive Vice-Chairman for 1st April, 2026 to 31st March, 2031).
-- In the documents: “Mr. Mahesh Dayani (DIN: 06561389 ), Executive Director of the Company has been re -designated as ‘Managing Director & CEO’ of the Company for a term of five consecutive years effective from 1st April, 2026 to 31st March, 2031, liable to retire by rotation , subject to approval of shareholders of the Company .” — [2026-01-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_24012026155242_OutcomeofBM.pdf) · [2026-01-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SBFC_24012026155524_OutcomeofBM.pdf) · [2026-01-24 Press Release](https://nsearchives.nseindia.com/corporate/SBFC_24012026155806_PressReleaseJan2026.pdf) · +1 more
+- **Why Aseem Dhru is leaving, in the filing's words:** “I intended that as the ceo works to get the quarter right I focus my energies to get the decade right.” Stays on as: Executive Vice-Chairman (term 1st April, 2026 to 31st March, 2031, subject to shareholder approval); first announced as Non-Executive Non-Independent Director designated as Vice-Chairman.
+- In the documents: “The Board of Directors has named Mr. Mahesh Dayani, currently the Executive Director, as the next MD & CEO with effect from April 01, 2026.” — [2026-01-24 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_24012026155242_OutcomeofBM.pdf) · [2026-01-24 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SBFC_24012026155524_OutcomeofBM.pdf) · [2026-01-24 Press Release](https://nsearchives.nseindia.com/corporate/SBFC_24012026155806_PressReleaseJan2026.pdf) · +1 more
+  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
 
 *All 14 filing(s) read for the seats:* [2026-09-18 Allotment of Securities](https://nsearchives.nseindia.com/corporate/SBFC_18092026211422_Intimation_for_Allotment_of_Debentures_final.pdf) · [2026-07-25 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_25072026152513_OutcomeoffinancialresultsSigned.pdf) · [2026-07-15 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SBFC_15072026175811_IntimationBMJuly.pdf) · [2026-07-15 Change in Management](https://nsearchives.nseindia.com/corporate/SBFC_15072026180451_IntimationBMJuly.pdf) · [2026-07-15 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/SBFC_ROID_91904_KMP_Doc.zip) · [2026-06-18 General Updates](https://nsearchives.nseindia.com/corporate/SBFC_18062026122010_DispatchofAGMNotice.pdf) · +8 more
 
 ### 2. Financials — the last three years
 
-| | Mar 2023 | Mar 2024 | Mar 2025 |
+| | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Revenue (₹ cr) | 734 | 1,019 | 1,306 |
-| Revenue growth (%) | 38.8 | 38.8 | 28.2 |
-| Financing profit (₹ cr) | 209 | 329 | 475 |
-| Financing profit margin (%) | 28.5 | 32.3 | 36.4 |
-| PAT (₹ cr) | 150 | 237 | 345 |
-| PAT growth (%) | 131 | 58.0 | 45.6 |
-| PAT margin (%) | 20.4 | 23.3 | 26.4 |
-| EPS (₹) | 1.7 | 2.2 | 3.2 |
-| Cash from operations (₹ cr) | -1,245 | -1,155 | -1,415 |
-| Free cash flow (₹ cr) | -1,253 | -1,167 | -1,427 |
-| ROE (%) | 8.7 | 8.5 | 10.8 |
+| Revenue (₹ cr) | 1,019 | 1,305 | 1,679 |
+| Revenue growth (%) | 38.8 | 28.1 | 28.7 |
+| Financing profit (₹ cr) | 329 | 475 | 623 |
+| Financing profit margin (%) | 32.3 | 36.4 | 37.1 |
+| PAT (₹ cr) | 237 | 345 | 451 |
+| PAT growth (%) | 58.0 | 45.6 | 30.7 |
+| PAT margin (%) | 23.3 | 26.4 | 26.9 |
+| EPS (₹) | 2.2 | 3.2 | 4.1 |
+| Cash from operations (₹ cr) | -1,155 | -1,415 | — |
+| Free cash flow (₹ cr) | -1,167 | -1,427 | — |
+| ROE (%) | 8.5 | 10.8 | 12.1 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SBFC.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹101.86 on 2026-01-23 (the close before) → ₹86.95 on 2026-11-26: **-14.6%**; Nifty 500 +6.1% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -41,30 +40,30 @@
 
 The company's results over the part of the tenure the reports on file cover:
 
-| Mar 2023 → Mar 2025 | At the start | At the end | Change |
+| Mar 2023 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Revenue (₹ cr) | 734 | 1,306 | +33.4% a year over 2 years |
-| Financing profit (₹ cr) | 209 | 475 | +50.8% a year over 2 years |
-| PAT (₹ cr) | 150 | 345 | +51.7% a year over 2 years |
-| Financing profit margin (%) | 28.5 | 36.4 | +7.9 pts |
-| ROE (%) | 8.7 | 10.8 | +2.1 pts |
+| Revenue (₹ cr) | 734 | 1,679 | +31.8% a year over 3 years |
+| Financing profit (₹ cr) | 209 | 623 | +43.9% a year over 3 years |
+| PAT (₹ cr) | 150 | 451 | +44.3% a year over 3 years |
+| Financing profit margin (%) | 28.5 | 37.1 | +8.6 pts |
+| ROE (%) | 8.7 | 12.1 | +3.4 pts |
 
 - Also on file: Chairman at SAFARI (FY2025–FY2026, annual reports).
 
 ### 4. Track record — the incoming management
 
-**Mahesh Dayani** — Managing Director & CEO. from: internal; experience: over 26 years; qualifications: Bachelor’s degree in Commerce from the University of Calcutta and a Post Graduate Diploma in Business Administration from ICFAI Business School, Hyderabad; Associate Member of the Indian Institute of Bankers; Rank Holder in CAIIB.
+**Mahesh Dayani** — Managing Director & CEO. from: internal; experience: over 26 years; qualifications: Bachelor's degree in Commerce from the University of Calcutta and a Post Graduate Diploma in Business Administration from ICFAI Business School, Hyderabad. He is also an Associate Member of the Indian Institute of Bankers. Rank Holder in CAIIB.
 
-The filing's own profile: “Mr. Mahesh Dayani is the Executive Director of the Company. He had been the Chief Business Officer of the Company from November 1, 2017 until his appointment as Executive Director effective from 28th February, 2025. Mr. Dayani holds a Bachelor’s degree in Commerce from the University of Calcutta and a Post Graduate Diploma in Business Administration from ICFAI Business School, Hyderabad. He is also an Associate Member of the Indian Institute of Bankers. With over 2 6 years of experience across Wholesale, Commercial, Transaction and Retail Banking, Mr. Dayani has successfully built businesses in both commercial and retail assets with prominent banks such as HDFC Bank, ING Vysya Bank and Kotak Mahindra Bank.”
+The filing's own profile: “Mr. Mahesh Dayani is the Executive Director of the Company. He had been the Chief Business Officer of the Company from November 1, 2017 until his appointment as Executive Director effective from 28th February, 2025. Mr. Dayani holds a Bachelor's degree in Commerce from the University of Calcutta and a Post Graduate Diploma in Business Administration from ICFAI Business School, Hyderabad. He is also an Associate Member of the Indian Institute of Bankers. With over 26 years of experience across Wholesale, Commercial, Transaction and Retail Banking, Mr. Dayani has successfully built businesses in both commercial and retail assets with prominent banks such as HDFC Bank, ING Vysya Bank and Kotak Mahindra Bank.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Executive Director | SBFC Finance Limited (SBFC) | 2025 | 2026 |
 | Chief Business Officer | SBFC Finance Limited (SBFC) | 2017 | 2025 |
-| — | HDFC Bank (HDFCBANK) | — | — |
 | Key Managerial Personnel and Key Leadership Team | ING Vysya Bank | — | — |
 | Key Managerial Personnel and Key Leadership Team | Kotak Mahindra Bank (KOTAKBANK) | — | — |
 | Key Leadership Team | ING Global | — | — |
+| — | HDFC Bank (HDFCBANK) | — | — |
 
 ### 5. On the calls
 

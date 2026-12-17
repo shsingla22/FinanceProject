@@ -1,0 +1,703 @@
+{
+ "symbol": "WINDMACHIN",
+ "stamp": "a47e711bc611a18e87612df7922e97d4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:57",
+ "usage": {
+  "input": 51093,
+  "output": 11071,
+  "seconds": 86
+ },
+ "cost_usd": 0.42579199999999995,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 652.12,
+   "sales_prev_ttm_cr": 478.45,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 182.78,
+   "sales_growth_latest_quarter": 0.33767564402810324,
+   "opm_pct": 0.87,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 1013
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842993",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733459",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Update on Shifting of Existing Manufacturing Facility from Chhatral and Vatva to New State of the Art Integrated Manufacturing Facility at Chibhda, Rajkot'.",
+    "doc_id": "106452877",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — the intimation of Trading approval for 2606203 equity shares of face value Rs. 2/- each received from NSE and BSE on December 26, 2025.",
+    "doc_id": "106479150",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106489844",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Intimation Of In-Principle Approval For Issue Of 737680 Equity Shares Of Rs. 2/- Each On Preferential Basis, Received From National Stock Exchange Of India Limited And BSE Limited",
+    "doc_id": "106511835",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Windsor Machines Limited has submitted to the Exchange, the outcome of Board Meeting held on January 30, 2026 for the financial results for the quarter and period ended December 31, 2025.",
+    "doc_id": "106513098",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 07, 2026.",
+    "doc_id": "106524925",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — allotment of 737680 equity shares of the Company having face value of Rs. 2/- each.",
+    "doc_id": "106524954",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates on sale of Industrial Plots including the existing factory building structures thereon at Plots Number 5402, 5403, 5404 and 5405 at Phase IV, GIDC Vatva, Ahmedabad-382445, Gujarat",
+    "doc_id": "106528675",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — update on acquisition of 100% of Equity Share Capital of Unitech Workholding Systems Private Limited.",
+    "doc_id": "106528754",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — 'Pronouncement of Order by National Company Law Tribunal, Ahmedabad Bench ( NCLT ) regarding the Scheme of Amalgamation between Global CNC Private Limited, a wholly owned subsidiary of Windsor Machines Limited, with Windsor Machines Limited and their respective Shareholders and Creditors.'",
+    "doc_id": "106561750",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Intimation of allotment of equity shares on conversion of warrants as per SEBI ICDR Regulations and SEBI LODR Regulations",
+    "doc_id": "106572569",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Update on Shifting of Existing Manufacturing Facility from Vatva to New State of the Art Integrated Manufacturing Facility at Chibhda, Rajkot.'.",
+    "doc_id": "106575990",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates on Intimation of Effectiveness of the Scheme of Amalgamation and submission of the Amended Memorandum of Association of the Company.",
+    "doc_id": "106576071",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — General Updates on Application for Promoter Reclassification (Erstwhile Promoters i.e. Castle Equipments Private Limited and Ghodbunder Developers Private Limited)",
+    "doc_id": "106579797",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — intimation of allotment of equity shares on conversion of warrants as per SEBI ICDR Regulations and SEBI LODR Regulations",
+    "doc_id": "106588728",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — the intimation of Trading approval for 7,37,680 equity shares of face value Rs. 2/- each received from National Stock Exchange of India Limited and BSE Limited on April 22, 2026.",
+    "doc_id": "106598073",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Non-Applicability of SEBI Circular SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021, as updated as on April 13, 2022 and SEBI/HO/DDHS/DDHSRACPOD1/P/CIR/2023/172 dated October 19, 2023 Fund Raising by Issuance of Debt Securities by Large Entities.'.",
+    "doc_id": "106601276",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Senior Management Personnel of Windsor Machines Limited",
+    "doc_id": "106606298",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Windsor Machines Limited has submitted to the Exchange, the outcome of the Board Meeting held on May 09, 2026.",
+    "doc_id": "106616052",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — the Investor Presentation on Financial Results for quarter and year ended March 31, 2026",
+    "doc_id": "106616107",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Appointment — Appointment of Mr Dharmendra Becharbhai Varasada as Additional Director designated as Executive Director of the company w.e.f. May 09, 2026 subject to approval of shareholders of the Company",
+    "doc_id": "106616108",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Resignation — Resignation of Mr Vinit Dharamshibhai Bediya as Non- Executive Director of the company w.e.f. closing business hours on May 09, 2026.",
+    "doc_id": "106616109",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Windsor Machines Limited has informed the Exchange that the Board of Directors of the Company, in their meeting held today i.e. May 09, 2026 has authorised and update the details of the Key Managerial Personnels of the Company for the purpose of determining materiality of an event or information and for making disclosures to the Stock Exchanges.",
+    "doc_id": "106616112",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106616185",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Update on sale of industrial plots including the existing building structures thereon located at Wagale Thane Industrial Area, Maharashtra.",
+    "doc_id": "106617307",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Intimation of Receipt of Approval for Reclassification Application of Promoter under Regulation 31A of SEBI LODR Regulations",
+    "doc_id": "106626162",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Intimation regarding the Completion of the Acquisition of the Non-agriculture Land located at Chibhda, Rajkot",
+    "doc_id": "106637509",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — the intimation of Trading approval for 7,00,000 equity shares of face value Rs. 2/- each received from National Stock Exchange of India Limited and BSE Limited on June 11, 2026",
+    "doc_id": "106661237",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — intimation of allotment of equity shares on conversion of warrants as per SEBI ICDR Regulations and SEBI LODR Regulations",
+    "doc_id": "106668286",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Intimation Of Trading Approval For 27,80,000 Equity Shares Of Face Value Rs. 2/- Each Received From National Stock Exchange Of India Limited And BSE Limited",
+    "doc_id": "106674160",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — intimation of allotment of equity shares on conversion of warrants as per SEBI ICDR Regulations and SEBI LODR Regulations",
+    "doc_id": "106687548",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026.",
+    "doc_id": "106698903",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Management — change in Management pursuant to the SEBI LODR Regulations",
+    "doc_id": "106698957",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Windsor Machines Limited has submitted to the Exchange, the outcome of the meeting of the Board of Directors of the Company held August 08, 2026 wherein the financial results for the quarter ended Jun 30, 2026 have been considered and approved.",
+    "doc_id": "106733332",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — trading approval for 1,04,24,811 Equity shares of face value Rs. 2/- each allotted on preferential basis, from National Stock Exchange of India Limited and BSE Limited.",
+    "doc_id": "106740182",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — The 63Rd Annual General Meeting, Book Closure And E-Voting",
+    "doc_id": "106766860",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — trading approval for 17,32,405 Equity shares of face value Rs. 2/- each allotted pursuant to conversion of warrants on preferential basis, from National Stock Exchange of India Limited and BSE Limited",
+    "doc_id": "106782284",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — Disclosure for the Reconstitution of Stakeholders Relationship Committee .",
+    "doc_id": "106785230",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Appointment — Appointment of Mr Mohan Ramachandran as an additional director designated as Whole-time Director & Chief Executive Officer of the company w.e.f. October 05, 2026, subject to approval of the members of the Company.",
+    "doc_id": "106807423",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Resignation — Resignation of Mr Vinay Bansod as Executive Director of the company w.e.f. October 15, 2026.",
+    "doc_id": "106807432",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Windsor Machines Limited has informed the Exchange that the Board of Directors of the Company, in their meeting held today i.e. October 05, 2026 has authorised and updated the details of the Key Managerial Personnels of the Company for the purpose of determining materiality of an event or information and for making disclosures to the Stock Exchanges",
+    "doc_id": "106807456",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Windsor Machines Limited has submitted to the Exchange, the outcome of the Outcome of The Meeting of The Board of Directors of the Company Held on November 03, 2026.",
+    "doc_id": "106842743",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106849397",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Windsor Machines makes industrial machinery used to manufacture other products. Its three divisions are plastic injection moulding machines (53% of H1FY27 revenue), CNC metal-cutting machine tools (31%) and plastic pipe and blown-film extrusion lines (16%). A small workholding and tooling subsidiary, Unitech, sits alongside them. It sells mainly in India (90% of H1FY27 revenue of ₹331.6 crore) to customers in automotive, consumer goods, packaging, construction, defence, aerospace, agriculture and medical, and it exports to Africa, Nepal, Sri Lanka, Bangladesh and the Middle East.",
+  "new": [
+   {
+    "name": "CNC machine tools business (acquired Global CNC)",
+    "kind": "acquisition",
+    "what": "In February 2025 the company bought 100% of Global CNC Pvt. Ltd. for ₹343 crore, which took it into metal-cutting CNC machine tools for the first time. Before that it made only plastics-processing machinery. Global CNC was merged into the company with effect from March 31, 2026, and the division moved into the new Rajkot plant in Q2FY26. It is already about a third of sales and was the main driver of FY26 revenue growth of 54.7%.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired February 2025; amalgamation effective March 31, 2026",
+    "numbers": {
+     "revenue_cr": 190.4,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 33.1,
+     "growth_pct": 14.3,
+     "order_book_cr": null,
+     "order_value_cr": 59,
+     "capex_cr": null,
+     "target": null,
+     "market": "Aerospace, Defense, Pumps & Valves, Auto, Medical, Oil & Gas, Railway, Agriculture, General Engg."
+    },
+    "numbers_note": "Acquisition cost was ₹343 crore. Growth of 14.3% is Q2FY27 revenue of ₹56.6 crore against ₹49.5 crore in Q2FY26. H1FY27 CNC revenue was ₹102.8 crore (₹46.2 + ₹56.6 crore), or 31% of sales. The ₹59 crore is the October 2026 government tender order. FY26 includes Unitech from Feb 10, 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "CNC already provides 31% of H1FY27 sales and 33.1% of FY26 sales (₹190.4 crore of ₹570.5 crore). CNC also has the largest share of plant capacity, 1,800 of 3,600 machines a year.",
+    "earnings_effect": "In FY26 CNC earned a higher EBIT margin (11.1%) than injection moulding (5.9%) or extrusion (2.5%). Its quarterly EBIT margin then fell from 18.6% in Q2FY26 to 5.0% in Q2FY27. Management attributes the CNC difficulties to a global shortage of controlling units.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Entered CNC manufacturing by acquiring 100% stake in Global CNC Pvt. Ltd. for ₹343 Cr, strengthening position in manufacturing sector."
+     },
+     {
+      "doc": "P1",
+      "quote": "While the CNC division encountered some challenges due to the ongoing global shortage of controlling units, the CNC order book has grown significantly."
+     },
+     {
+      "doc": "F013",
+      "quote": "Companies Act, 2013 read with the Rules framed thereunder has been effective from March 31, 2026."
+     }
+    ],
+    "watch": "CNC margins have collapsed from 18.6% to 5.0% EBIT in a year, and it is unproven whether they recover once the controller shortage eases."
+   },
+   {
+    "name": "Unitech Workholding Systems (fixtures and tooling)",
+    "kind": "acquisition",
+    "what": "In February 2026 the company bought 100% of Unitech Workholding Systems for ₹42 crore. Unitech makes hydraulic fixtures, modular clamping elements and dies. The aim is to sell CNC machines bundled with fixtures and tooling as one package. Unitech is consolidated from February 10, 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": 9.2,
+     "revenue_period": "H1FY27",
+     "share_of_sales_pct": 2.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "H1FY27 revenue is the sum of the stated Q1FY27 ₹4.2 crore and Q2FY27 ₹5.0 crore. Share is against H1FY27 revenue of ₹331.6 crore. Acquisition consideration was ₹42 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Unitech's run-rate of about ₹4–5 crore a quarter is roughly 2.8% of H1FY27 sales. The documents give no growth target that would take it materially higher.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Completed Unitech acquisition for ₹42 Cr, strengthening tooling capabilities and market presence."
+     },
+     {
+      "doc": "P1",
+      "quote": "The acquisition allows Windsor to provide bundled solutions (Machines + Fixtures & Tooling) as a complete package, creating synergies with the CNC division and increasing market share."
+     },
+     {
+      "doc": "P1",
+      "quote": "Q1’27 Revenue – ₹4.2 Cr | Q2’27 Revenue – ₹5.0 Cr"
+     }
+    ],
+    "watch": "Unitech is small, and the claimed bundling synergies with CNC are not yet shown in the numbers."
+   },
+   {
+    "name": "Integrated Rajkot plant and capacity expansion",
+    "kind": "capacity",
+    "what": "The company has moved production from four legacy plants into one integrated plant at Chibhda, Rajkot. This raised capacity from 1,500 to 3,600 machines a year, and the site can be expanded to 8,400. The money comes from the fund raise, which includes ₹310 crore earmarked for capex. Along with the plant, the company is shifting standard units to a make-to-stock model to cut delivery times to 15–30 days from 2–3 months. The plant is described as fully operational.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Operational consolidation from April 2025; injection moulding and CNC moved in Q2FY26, extrusion in Q4FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 310,
+     "target": "Capacity: 1,500 → 3,600 machines; Expandable up to 8,400",
+     "market": null
+    },
+    "numbers_note": "The ₹310 crore is stated as capex 'From fund raise'. Relocation costs were ₹4.8 crore in FY26.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "All three divisions are now made at Rajkot, so the plant underlies essentially all sales. Capacity has risen 2.4 times, from 1,500 to 3,600 machines a year, against 1,190 machines sold in FY26 and 764 in H1FY27.",
+    "earnings_effect": "Management expects integrated manufacturing and higher utilisation to bring structural cost efficiencies and higher margins. So far EBITDA margin has fallen, from 6.2% in Q2FY26 to 0.9% in Q2FY27, and depreciation is up 22.8% year on year.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Capacity: 1,500 → 3,600 machines"
+     },
+     {
+      "doc": "P1",
+      "quote": "Integrated manufacturing and higher capacity utilization expected to deliver structural cost efficiencies, thus higher margins."
+     },
+     {
+      "doc": "P1",
+      "quote": "New plant fully operational"
+     }
+    ],
+    "watch": "The promised margin gains have not appeared yet. Inventory has jumped from ₹215.2 crore to ₹334.9 crore under make-to-stock, which carries working-capital risk."
+   },
+   {
+    "name": "Government tender CNC orders",
+    "kind": "order",
+    "what": "In October 2026 the CNC division won government tender orders worth ₹59 crore for 38 machines. These come on top of the ₹273 crore order book at September 30, 2026. The win is about 22% of that order book and about 9% of trailing four-quarter sales.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 273,
+     "order_value_cr": 59,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not say whether government is a new customer class for the company.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹59 crore is about 9% of trailing four-quarter sales of ₹652 crore if executed within a year. It is a single order, and no recurring government demand is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Subsequent to the quarter, the CNC division secured Government tender orders worth ₹59 Cr for 38 machines in Oct’26, which are over and above the order book stated above."
+     }
+    ],
+    "watch": "Execution depends on CNC output, which is currently held back by the global shortage of controlling units."
+   },
+   {
+    "name": "KL 3200-ton injection moulding machine",
+    "kind": "product",
+    "what": "In September 2024 the company launched a 3,200-ton two-platen injection moulding machine, which it describes as India's largest locally made one. It positions the machine as import substitution in the high-tonnage segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales or order figure for this machine.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Successfully launched KL 3200-ton machine (Sep’24) – India’s largest locally manufactured injection moulding machine."
+     }
+    ],
+    "watch": "No revenue is disclosed, so its contribution cannot be judged."
+   },
+   {
+    "name": "High-capacity blown film line (1,000 kg/hr)",
+    "kind": "product",
+    "what": "The extrusion division is developing a blown film line that it describes as India's highest-capacity line, at 1,000 kg per hour.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Extrusion as a whole fell to 16% of H1FY27 sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Developing India’s highest capacity line (1000 kg/hr)"
+     }
+    ],
+    "watch": "It is still in development, and the extrusion division's revenue and margins are weak (0.5% EBIT in Q2FY27)."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Government tender orders for 38 CNC machines, won in October 2026",
+    "customer": "Government (tender)",
+    "value_cr": 59,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Subsequent to the quarter, the CNC division secured Government tender orders worth ₹59 Cr for 38 machines in Oct’26, which are over and above the order book stated above."
+   }
+  ],
+  "order_book": {
+   "value_cr": 273,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "The consolidated order book stood at ₹273 Cr in Q2FY27."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-10",
+    "kind": "acquisition",
+    "with": "Unitech Workholding Systems Private Limited",
+    "what": "Purchase of 100% of the equity share capital",
+    "opens": "Workholding fixtures and tooling that can be bundled with CNC machines",
+    "value_cr": 42,
+    "doc": "F009",
+    "quote": "the Windsor has completed the acquisition of 100 % (one hundred percent) of issued and paid-up equity share capital of Unitech for total consideration of INR 42.00 Crores."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Global CNC Private Limited",
+    "what": "Amalgamation of the wholly owned CNC subsidiary into the company, sanctioned by NCLT",
+    "opens": "Brings the CNC machine tools business into the listed company",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Companies Act, 2013 read with the Rules framed thereunder has been effective from March 31, 2026."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "mou",
+    "with": "Lloyds Engineering Works Limited",
+    "what": "MoU for the proposed sale of the Vatva industrial plots and factory buildings",
+    "opens": "Sale of a legacy plant left empty by the move to Rajkot",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "the Company has entered into a Memorandum of Understanding (MOU) today, i.e. Tuesday, February 10, 2026, with M/s. Lloyds Engineering Works Limited"
+   },
+   {
+    "date": "2026-05-10",
+    "kind": "mou",
+    "with": "Allerindia Developers LLP",
+    "what": "MoU for the proposed sale of the Wagale Thane industrial plots and buildings",
+    "opens": "Sale of a further legacy asset; the company says legacy assets are being monetised for more than ₹300 crore",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "the Company has entered into a Memorandum of Understanding (MOU) on Sunday, May 10, 2026, with M/s. Allerindia Developers LLP"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Anti-dumping duty imposed for five years from June 2025 on injection moulding machines imported from China and Taiwan",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "DGTR imposed anti-dumping duty for 5 years (w.e.f. Jun’25) on Injection Moulding Machines imported from China and Taiwan."
+   },
+   {
+    "condition": "Global shortage of controlling units, which is holding back CNC output",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "While the CNC division encountered some challenges due to the ongoing global shortage of controlling units, the CNC order book has grown significantly."
+   },
+   {
+    "condition": "Elevated raw material costs from supply-chain disruption that could not be passed on immediately",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "EBITDA margins moderated during the quarter as elevated raw material costs, driven by supply chain disruptions, could not be immediately passed on to customers."
+   },
+   {
+    "condition": "Disruption from the Middle East conflict",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Despite significant disruption arising from the Middle East conflict, the company delivered a healthy Revenue growth of 31.4% YoY to ₹148.9 Cr"
+   },
+   {
+    "condition": "Management states that underlying demand is strong, as shown by the order book",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "The underlying demand for our products remains strong, as is reflected in a robust order book that provides revenue visibility."
+   }
+  ],
+  "summary": "Windsor has changed a great deal since new promoters took control in September 2024. It raised ₹725 crore in equity and bought its way into CNC machine tools with Global CNC (₹343 crore). That business is already about 31% of sales (₹190.4 crore in FY26). It has also added a small workholding business through Unitech (₹42 crore; about ₹9.2 crore of H1FY27 revenue, under 3% of sales). Production has moved into a single Rajkot plant that lifts capacity from 1,500 to 3,600 machines a year, expandable to 8,400. Together these drove sales from ₹478 crore to ₹652 crore over the last four quarters, and the order book reached ₹273 crore at September 2026, plus a ₹59 crore government CNC tender in October. Earnings have gone the other way. EBITDA margin fell to 0.9% in Q2FY27, and the quarter showed an adjusted loss of ₹5.3 crore, which management blames on raw material costs, wage increases and a shortage of CNC controllers. Still unproven are whether the promised plant efficiencies and margin recovery arrive, whether CNC margins (down from 18.6% to 5.0% EBIT) rebuild, and whether the heavy inventory build under make-to-stock turns into sales. No call transcript was among the documents, so this reading rests on the two presentations and the exchange filings.",
+  "nothing_new_because": null
+ }
+}

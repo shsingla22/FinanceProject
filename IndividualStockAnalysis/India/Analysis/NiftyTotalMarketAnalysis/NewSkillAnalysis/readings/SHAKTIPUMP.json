@@ -1,0 +1,997 @@
+{
+ "symbol": "SHAKTIPUMP",
+ "stamp": "fce3cd94f4dbbe335c7adac2ecfdf42a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:02:39",
+ "usage": {
+  "input": 129355,
+  "output": 14116,
+  "seconds": 110
+ },
+ "cost_usd": 0.79974,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3014.0,
+   "sales_prev_ttm_cr": 2602.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 746.0,
+   "sales_growth_latest_quarter": 0.12012012012012008,
+   "opm_pct": 9.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 781
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838016",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720481",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625268",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540222",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539920",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826969",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-25",
+    "title": "Investor presentation",
+    "doc_id": "106711001",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — Report on Transfer Requests of Physical Shares re-lodged under the special window under SEBI Circular dated July 2, 2025 ( SEBI Circular ) for the period from October 01, 2025 to October 31, 2025",
+    "doc_id": "106453261",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Resignation — Resignation of Mrs Vandana Bhagavatula as Non- Executive Independent Director of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462536",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Company has emerged as the leading contributor with 8,846 pumps the highest number by any participating companies in Guinness World Record achievement under the Magel Tyala Solar Pump.",
+    "doc_id": "106463144",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Shakti Pumps (India) Limited has informed the Exchange that Board of Directors of the Company have reconstituted the Audit Committee of the Board through resolution passed by circulation on December 10, 2025.",
+    "doc_id": "106465244",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Awarding of order(s)/contract(s) — Shakti Pumps (India) Limited has informed the Exchange that the Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 16,025 Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana /PM Kusum B Scheme. The total value of the 16025 pumps is around Rs. 443.78 Crores (inclusive of GST).",
+    "doc_id": "106465963",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Companny has received its second order from the state of Jharkhand. Jharkhand Renewable Energy Development Agency has given Letter of Award for 1,200 Nos. of Solar Water Pumping Systems (SWPS) under Component-B of PM-KUSUM scheme. The total amount of the order value is for around Rs. 23.98 Crores (inclusive of GST).",
+    "doc_id": "106466887",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that the Company has received a Work Order from Madhya Pradesh Urja Vikas Nigam Limited for 2,033 stand-alone Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Component-B of PM-KUSUM scheme. The total value of the 2,033 pumps is around Rs. 71.25 Crores (inclusive of GST).",
+    "doc_id": "106466959",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — ' Report On Transfer Requests of Physical Shares Re-Lodged under the Special Window' under SEBI Circular dated July 2, 2025 for the period from November 01, 2025 to November 30, 2025",
+    "doc_id": "106472596",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received a Letter of Empanelment/Award from Maharashtra State Electricity Distribution Company Limited for 12,883 Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana /PM Kusum B Scheme. The total value of the 12,883 pumps is around Rs. 356.77 Crores (inclusive of GST)",
+    "doc_id": "106474775",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Press Release on Empanelment with MSEDCL under the Magel Tyala Saur Krushi Pump Yojana / PM KUSUM B Scheme.",
+    "doc_id": "106475043",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has has received a Work Order from Madhya Pradesh Urja Vikas Nigam Limited for 1,897 Stand-alone Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Component-B of PM-KUSUM scheme. The total value of the 1,897 pumps is around Rs. 65.20 Crores (inclusive of GST)",
+    "doc_id": "106476387",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Bagging/Receiving of orders/contracts — Company has received Work Order from Jharkhand Renewable Energy Development Agency for 1,000 Nos. of stand-alone off Grid Solar Photovoltaic Water Pumping Systems (SPWPS) under Component-B of PM-KUSUM scheme. The total amount of the order value is for around Rs. 21.00 Crores (inclusive of GST).",
+    "doc_id": "106482417",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received New Work Order from Madhya Pradesh Urja Vikas Nigam Limited for 4,840 Stand-alone Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Component-B of PM-KUSUM scheme. The total value of the 4,840 pumps is around Rs. 170.25 Crores (inclusive of GST).",
+    "doc_id": "106483565",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has further received New Work Order from Madhya Pradesh Urja Vikas Nigam Limited for 1,952 Stand-alone Off-Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Component-B of PM-KUSUM scheme. The total value of the 1,952 pumps is around Rs. 67.32 Crores (inclusive of GST)",
+    "doc_id": "106485105",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received Work Order from Haryana Renewable Energy Department (HAREDA) for 792 Solar Water Pumping Systems (SWPS) pumps under Component-B of PM-KUSUM scheme. The total value of the 792 pumps is around Rs. 23.54 Crores (inclusive of GST)",
+    "doc_id": "106485908",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 3 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106489147",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received 1st letter of Award from Karnataka Renewable Energy Development Limited for 16780 Standalone Off- Grid DC Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Component B of PM KUSUM scheme. The total value of the 16,780 pumps is around Rs. 654.03 Crores (inclusive of GST).",
+    "doc_id": "106494090",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Press Release regarding Maiden Order received from Karnataka under the PM KUSUM B Scheme.",
+    "doc_id": "106494277",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Press Release on Maiden Order received from Karnataka under the PM KUSUM B Scheme.",
+    "doc_id": "106494333",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 75.00 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106499350",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — ' Report on Transfer Request of Physical Shares Re-Lodged under the Special Window' under SEBI Circular dated July 2, 2025 for the period from December 01, 2025 to January 06, 2026.",
+    "doc_id": "106503593",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — ESG report issued by SES ESG Research Private Limited on our Company. The overall ESG Score of the Company has been increased from 60.7 in FY 2023-24 compared to 67.6 for FY 2024-25.",
+    "doc_id": "106507183",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held today i.e. February 13, 2026.",
+    "doc_id": "106534533",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Shakti Pumps (India) Limited has submitted to the Exchange, the Consolidated and Standalone financial results for the period ended December 31, 2025.",
+    "doc_id": "106534587",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mrs. Bela Jani as an Additional Cum Non- Executive Woman Independent Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534610",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — the earnings and operational update for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106534738",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 5.00 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106565872",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 17 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited on April 17, 2026.",
+    "doc_id": "106593432",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-19",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange the Company has invested Rs. 7.00 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106593658",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 10.00 Crores in its wholly owned subsidiary i.e. Shakti EV Mobility Private Limited.",
+    "doc_id": "106595718",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 6,580 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana. The total value of order is Rs. 155.24 Crores (inclusive of GST).",
+    "doc_id": "106605175",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Shakti Pumps (India) Limited has submitted to the Exchange, Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026",
+    "doc_id": "106613671",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106613707",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — the earnings and operational update for the quarter and year ended March 31, 2026.",
+    "doc_id": "106613926",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 10 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106662003",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 15,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps under Magel Tyala Saur Krushi Pump Yojana. The total value of the 15,000 pumps is around Rs. 353.89 Crores (inclusive of GST).",
+    "doc_id": "106686686",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that the Company has invested Rs. 5.00 Crores in its wholly owned subsidiary i.e. Shakti EV Mobility Private Limited.",
+    "doc_id": "106701392",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Shakti Pumps (India) Limited has submitted to the Exchange, Un-audited Consolidated & Standalone Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106710041",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — the earnings and operational update for the quarter ended June 30, 2026.",
+    "doc_id": "106710516",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 5.00 Crores in its wholly owned subsidiary i.e. Shakti EV Mobility Private Limited.",
+    "doc_id": "106751017",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Shakti Pumps (India) Limited has informed the Exchange that ICRA ESG Rating Limited has upgraded the Company's overall ESG Rating.",
+    "doc_id": "106759307",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Resignation — Resignation of Dr. Chinmay Jain from the position of Chief Technology Officer, member of the Senior Management Personnel of the Company w.e.f. August 25, 2026.",
+    "doc_id": "106761294",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106761503",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 11 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106771134",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 10,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps. The total value of the 10,000 pumps is around Rs. 235.92 Crores (inclusive of GST).",
+    "doc_id": "106776618",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 11 crores in its wholly owned subsidiary i.e Shakti Energy Solutions Limited.",
+    "doc_id": "106780025",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 4,755 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps. The total value of the 4,755 pumps is around Rs. 112.18 Crores (inclusive of GST).",
+    "doc_id": "106808085",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that the Company has invested Rs. 10 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106811197",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 5 crores in it's Wholly Owned Subsidiary i.e Shakti EV Mobility Private Limited.",
+    "doc_id": "106814398",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that the Company has invested Rs. 10 Crores in it's Wholly Owned Subsidiary i.e Shakti Energy Solutions Limited.",
+    "doc_id": "106814416",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that the Company has invested Rs. 12 Crores in its wholly owned subsidiary i.e. Shakti EV Mobility Private Limited.",
+    "doc_id": "106824721",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Shakti Pumps (India) Limited has submitted to the Exchange, the Un-audited Consolidated and Standalone financial results for the quarter and half year ended September 30, 2026 along with Limited Review Report.",
+    "doc_id": "106826837",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — the earnings and operational update for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106826965",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 30,24,23,900 in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106868289",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Bagging/Receiving of orders/contracts — Shakti Pumps (India) Limited has informed the Exchange that the Company has received a Letter of Empanelment from Maharashtra State Electricity Distribution Company Limited for 20,000 Off-Grid Solar Photovoltaic Water Pumping Systems (SPWPS) pumps. The total value of the 20,000 pumps is around Rs. 471.85 Crores (inclusive of GST).",
+    "doc_id": "106877097",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Acquisition — Shakti Pumps (India) Limited has informed the Exchange that Company has invested Rs. 16 Crores in its wholly owned subsidiary i.e. Shakti Energy Solutions Limited.",
+    "doc_id": "106882779",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Commencement of commercial production/operations — Shakti Pumps (India) Limited has informed the Exchange that Shakti Energy Solutions Limited, awholly-owned subsidiary of the Company, has successfully completed trial runs of its0.5 GW Solar Module manufacturing facility and it is now fully operational.",
+    "doc_id": "106886493",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shakti Pumps makes submersible and solar pumps, motors, controllers, VFDs, inverters and solar structures in Pithampur, Madhya Pradesh. Most of its sales come from installing complete solar pumping systems for farmers under state and central government schemes, chiefly PM-KUSUM and Maharashtra's Magel Tyala. In FY26 consolidated revenue was ₹2,698 crore: government projects ₹2,081 crore (about 77%), exports ₹411 crore (about 15%) and other customers ₹206 crore (about 8%; industrial, OEM, retail and rooftop). Sales for the four quarters to September 2026 were ₹3,014 crore, up about 16%. The latest quarter's operating margin was about 9%, against roughly 20% a year earlier, because of lower tender realisations, higher raw-material costs and higher logistics costs.",
+  "new": [
+   {
+    "name": "0.5 GW DCR solar module plant",
+    "kind": "capacity",
+    "what": "The wholly owned subsidiary Shakti Energy Solutions has built a 0.5 GW solar module plant. It started trial production in October 2026 and was declared fully operational on 14 December 2026. The plant will replace panels the company now buys from outside, at about 50-60 MW a month, for its solar pumps. Management also wants it to support rooftop sales and to supply panels to export customers who have been asking for them. This is the company's first step into solar module manufacturing.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Trial production October 2026; fully operational 14 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Ramp of about 40%-50% in the first month, 60%-70% in the second, then around 85%; margin benefit expected to become visible next quarter",
+     "market": "Captive need of about 50 to 60 MW a month of panels, plus rooftop and export customers"
+    },
+    "numbers_note": "No separate capex figure is given for the 0.5 GW line. It sits inside a total capex plan of about ₹1,700 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Most of the output is meant for the company's own pumps, so it mainly cuts cost rather than adding sales. No external revenue figure or target is given.",
+    "earnings_effect": "Management expects margins to improve once panel manufacturing begins. It says the benefit will not be immediate because approvals, licences, testing and stabilisation are still under way. The combined module and cell capacity is expected to add about 3% to EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "Shakti Energy Solutions Limited, a wholly-owned subsidiary of the Company, has successfully completed trial runs of its 0.5 GW Solar Module manufacturing facility and it is now fully operational."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will gradually replace externally sourced solar panels with production from our 500 MW facility."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, we are buying around 50 to 60 MW every month."
+     }
+    ],
+    "watch": "The start date slipped from end-Q1 FY27 to December 2026, and the margin gain is still unquantified."
+   },
+   {
+    "name": "2.2 GW DCR solar cell and module plant",
+    "kind": "capacity",
+    "what": "Shakti Energy Solutions is building a greenfield 2.2 GW solar cell and module plant at Pithampur. This would make the company backward-integrated into cells, which the presentation says account for 40-50% of the cost of a solar pump set. About ₹200 crore had been spent by October 2026. The parent keeps injecting equity into the subsidiary, most recently ₹30 crore in November and ₹16 crore in December 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction through 2026; commissioning expected in FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "Facility scheduled for completion in FY28, with strong revenue contributions expected after March 2028",
+     "market": "Captive consumption for pumps and rooftop, plus exports and the domestic market"
+    },
+    "numbers_note": "₹1,200 crore is the solar-plant investment cited in the February 2026 call (T4), with ₹400-500 crore of debt planned and a term-loan arrangement of about ₹800 crore. The total capex plan, including pumps, VFDs and structures, is ₹1,700 crore. The target date has moved between calls: April 2027 (T4), March 2028 (T3), September 2027 (T2) and FY28 (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the capacity will be largely absorbed internally and by exports, but gives no external sales figure.",
+    "earnings_effect": "Management expects about a 3% EBITDA margin expansion once total capacity is commissioned. It also expects about 50% of the working capital now tied up in panel LCs and deposits to be released. In the meantime, finance costs will rise because of term loans.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The 2.2 GW facility is scheduled for completion in FY28, with strong revenue contributions expected after March 2028."
+     },
+     {
+      "doc": "T2",
+      "quote": "After the total capacity is commissioned, we expect a 3% expansion in margins at the EBITDA level."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of this, approximately INR200 crores have been spent so far on the 2.2 GW solar cell plant."
+     }
+    ],
+    "watch": "The timeline has repeatedly slipped, and the project adds debt while margins are already compressed."
+   },
+   {
+    "name": "Solar rooftop (Shakti Energy Solutions)",
+    "kind": "business_line",
+    "what": "The company sells rooftop solar systems built around its own inverters, targeting the PM Surya Ghar scheme. It works through more than 90 onboarded dealers and has registered as a brand owner under the scheme. Revenue is still small: ₹8 crore in Q1 FY27 and ₹17 crore in H1 FY27. Management says the business has been held back by not having Shakti-branded panels, which the new module plant now provides.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started building channels and placing inverters during FY26",
+    "numbers": {
+     "revenue_cr": 17,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1.1,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No revenue guidance; target EBITDA margin of about 15% once own modules are available",
+     "market": "PM Surya Ghar: 50.06 lakh installations till 4 August 2026, about 1 lakh a day, with a 1-crore-household target by FY27E"
+    },
+    "numbers_note": "The share of sales is ₹17 crore against H1 FY27 revenue of ₹1,605 crore. The 58% growth is for Q2 FY27 against Q2 FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The current run rate is about ₹34 crore a year, roughly 1% of ₹3,014 crore in sales. Management gives no target that would lift it materially.",
+    "earnings_effect": "Management targets about 15% EBITDA once it has its own modules. It also says PM Surya Ghar B2B business carries slightly lower margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "while Solar Rooftop business reported Revenue of ₹ 170 Mn in H1 FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in this quarter, compared to the same quarter last year, we had a good 58% growth in the revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "And in this, if we combine the current industry benchmark and module, we are targeting around 15%."
+     }
+    ],
+    "watch": "Management admits it has 'not done a significant number in rooftop', and the segment competes with larger players."
+   },
+   {
+    "name": "EV motors, controllers and chargers (Shakti EV Mobility)",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary, formed in December 2021, designs EV traction motors and controllers in-house, using the company's power-electronics experience from VFDs. Products are at vehicle-level trials with auto OEMs, and JBM is named as an existing customer. The parent's cumulative equity investment reached ₹92 crore in October 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary formed December 2021; still in validation in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 114,
+     "target": "Revenue to ramp after 8-9 months of validation, with meaningful contribution from FY28; 'It will be a big contributor'",
+     "market": null
+    },
+    "numbers_note": "₹114 crore is the planned capex (₹1,140 Mn), of which ₹92 crore had been invested by October 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given. The presentation itself calls it 'a medium-term optionality rather than a near-term revenue driver'.",
+    "earnings_effect": "Investment phase. No margin figures are given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Cumulative investment of ₹ 920 Mn till date, out of a planned ₹ 1,140 Mn capex"
+     },
+     {
+      "doc": "T2",
+      "quote": "The product is currently in the validation and testing phase, which is a time-taking process."
+     }
+    ],
+    "watch": "The revenue start has been pushed back call after call, and automotive approval cycles are long."
+   },
+   {
+    "name": "Entry into Karnataka (southern market)",
+    "kind": "geography",
+    "what": "In January 2026 the company won its first large order from Karnataka: 16,780 solar pumps worth ₹654 crore including GST. Management says it has installed about 12,000 pumps there and quickly reached about a 40% share of the state scheme. Karnataka still made up ₹202 crore of the October 2026 order book.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 202,
+     "order_value_cr": 654.03,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order values include GST, so they are higher than the revenue they will produce.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹654 crore order, including GST, is about 22% of one year's sales. It runs over more than a year, and ₹202 crore is still outstanding. Repeat state awards are not stated.",
+    "earnings_effect": "Management said the southern orders are 'on a good margin' and carry higher-HP pumps than Magel Tyala.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "The total value of the 16,780 pumps is around Rs. 654.03 Crores (inclusive of GST)."
+     },
+     {
+      "doc": "T1",
+      "quote": "As soon as we entered, our market share reached around 40%, even though we entered quite late."
+     }
+    ],
+    "watch": "Payments from the Karnataka state agency, and any follow-on orders, are not yet assured."
+   },
+   {
+    "name": "Retail / cash sales of solar pumps",
+    "kind": "customer_class",
+    "what": "This is a non-tender channel that sells solar and other pumps directly to farmers and customers through dealers, outside government subsidy schemes. It was ₹77 crore in FY26 and ₹41 crore in H1 FY27. Management cites about 70% growth in the domestic business. It diversifies revenue away from government tenders and collects cash faster.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growing through FY26 (68% growth in 9M FY26)",
+    "numbers": {
+     "revenue_cr": 41,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 2.6,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expect this segment to deliver good growth going forward",
+     "market": null
+    },
+    "numbers_note": "The share is ₹41 crore against H1 FY27 sales of ₹1,605 crore. The 70% growth figure covers rooftop, solar domestic and industrial combined.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹77 crore in FY26 was about 2.9% of sales. Continued high growth could keep it in the 2-5% band, but no target is given.",
+    "earnings_effect": "Not stated directly. The company says the channel improves working capital efficiency.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "₹ 770 Mn – Revenue from Cash Sales in FY26"
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, we recorded approximately 70% growth across rooftop, solar domestic and industrial business, reflecting positive momentum in business diversification"
+     }
+    ],
+    "watch": "Management itself says farmers tend to wait for subsidised scheme pumps rather than pay full price."
+   },
+   {
+    "name": "Complete solar pumping systems for African governments (Uganda)",
+    "kind": "geography",
+    "what": "The company executed a US$35.30 million contract for the Government of Uganda to supply solar water pumping systems. It is now pursuing a second phase, which Uganda has asked India Exim Bank to fund. Until now exports were mainly standalone pumps. Complete kits with structures and, soon, panels are a step up.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Operations in Uganda since 2023; pilot completed by 2026",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "H1 FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 300,
+     "target": "In the next 6 months, we may have updates to share",
+     "market": "ISA aggregated demand for more than 2,70,000 solar pumps across 22 countries"
+    },
+    "numbers_note": "US$35.30 million is converted at 85 per US$ (≈ ₹300 crore), since the documents give no rate. ₹20 crore is the ~₹200 Mn Uganda revenue in H1 FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Phase 2 has no stated value and is not yet funded.",
+    "earnings_effect": "Exports earn about 10% higher margin than the domestic business, per management.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Executed contract worth USD 35.30 million from Government of Uganda for supplying solar-powered water pumping"
+     },
+     {
+      "doc": "T1",
+      "quote": "They have already written to India Exim Bank for funding the second phase."
+     }
+    ],
+    "watch": "Phase 2 depends on Exim Bank funding, and large government projects are lumpy."
+   },
+   {
+    "name": "Doubling of pump, motor, VFD and structure capacity",
+    "kind": "capacity",
+    "what": "The company is doubling its core capacities. The VFD/inverter capacity (to 4 lakh units) and the structure capacity (to 2 lakh units) are already done, and the pump and motor plant is under construction. Current pump and motor utilisation is about 68%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Expected online from Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue of INR5,000 crores by FY29 (group target)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capacity for the existing business, not a new revenue stream. The ₹5,000 crore FY29 target would be about 1.7x current sales of ₹3,014 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The VFD and structure facilities have already been completed, while work on the remaining capex projects continues."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are making these investments with the goal of becoming a INR5,000 crores company over the next three years."
+     }
+    ],
+    "watch": "Utilisation is only about 68%, so the extra capacity needs KUSUM 2.0 volumes to fill it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-12",
+    "what": "16,780 off-grid solar pumps under PM-KUSUM B (maiden Karnataka order)",
+    "customer": "Karnataka Renewable Energy Development Limited",
+    "value_cr": 654.03,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "The total value of the 16,780 pumps is around Rs. 654.03 Crores (inclusive of GST)."
+   },
+   {
+    "date": "2026-12-02",
+    "what": "20,000 solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 471.85,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "total value of the 20,000 pumps is around Rs. 471.85 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2025-12-11",
+    "what": "16,025 solar pumps under Magel Tyala / PM-KUSUM B",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 443.78,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "The total value of the 16025 pumps is around Rs. 443.78 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2025-12-23",
+    "what": "12,883 solar pumps under Magel Tyala / PM-KUSUM B",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 356.77,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "The total value of the 12,883 pumps is around Rs. 356.77 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-07-04",
+    "what": "15,000 solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 353.89,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "total value of the 15,000 pumps is around Rs. 353.89 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-09-09",
+    "what": "10,000 solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 235.92,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "total value of the 10,000 pumps is around Rs. 235.92 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2025-12-31",
+    "what": "4,840 solar pumps under PM-KUSUM B",
+    "customer": "Madhya Pradesh Urja Vikas Nigam Limited",
+    "value_cr": 170.25,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "The total value of the 4,840 pumps is around Rs. 170.25 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-04-30",
+    "what": "6,580 solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 155.24,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "total value of the 6,580 pumps is around Rs. 155.24 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2026-10-06",
+    "what": "4,755 solar pumps under Magel Tyala",
+    "customer": "Maharashtra State Electricity Distribution Company Limited",
+    "value_cr": 112.18,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "total value of the 4,755 pumps is around Rs. 112.18 Crores (inclusive of GST)"
+   },
+   {
+    "date": "2025-12-12",
+    "what": "2,033 solar pumps under PM-KUSUM B",
+    "customer": "Madhya Pradesh Urja Vikas Nigam Limited",
+    "value_cr": 71.25,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "The total value of the 2,033 pumps is around Rs. 71.25 Crores (inclusive of GST)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 751,
+   "as_of": "2026-10-23 (inclusive of GST); the ₹471.85 crore Maharashtra order of 2 December 2026 came after this date",
+   "doc": "P1",
+   "quote": "Our order book stood at ₹ 7,510 Mn as of 23rd October 2026."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "JBM (auto OEM customer)",
+    "what": "Supplies and tests EV motors and controllers, with more varieties being developed for this customer",
+    "opens": "An entry into EV drivetrain components for auto OEMs",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have developed some motors, testing has also been done, and we have also started increasing varieties for our existing customer, JBM."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Government of Uganda / India Exim Bank",
+    "what": "A second phase of the Uganda solar water pumping project, for which Uganda has sought Exim Bank funding",
+    "opens": "Complete solar-system project exports in Africa",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are also in discussions for the second phase, and the Ministry and Government of Uganda are ready to proceed."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw-material costs (steel, copper, aluminium) rose again because of the Strait of Hormuz conflict, squeezing margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The conflict around the Strait of Hormuz has led to a renewed increase in raw material costs."
+   },
+   {
+    "condition": "PM-KUSUM 2.0, the next central solar pump scheme, is still awaiting central clearance after months of delay",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Look, at present, the PM-KUSUM 2.0 scheme is awaiting clearance from the Central Government."
+   },
+   {
+    "condition": "Market-mode rate-contract tenders with low rates, and only one active tender in Maharashtra, limit pricing",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "as of today, pricing flexibility remains limited in the solar business, which accounts for majority of our sales."
+   },
+   {
+    "condition": "An Asian Development Bank funding condition caps any single bidder at 25% of the Maharashtra tender",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In this tender, our allocation of 25,000 pumps was limited by an Asian Development Bank condition that caps any single bidder’s share at 25%."
+   },
+   {
+    "condition": "Domestic content (DCR) rules require locally made solar cells and modules in scheme projects, which favours the new in-house module and cell capacity",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "There is a strict regulatory compliance with DCR norms that mandate use of locally manufactured components in projects including PM KUSUM"
+   }
+  ],
+  "summary": "Shakti Pumps is still mainly a government-scheme solar pump installer: about 77% of FY26 sales came from government projects. Sales are growing, about 16% over the last four quarters, but operating margin has fallen from about 20% to about 9%. The most concrete new thing is backward integration into solar panels. A 0.5 GW module plant became fully operational on 14 December 2026, and a 2.2 GW cell and module plant (about ₹1,200 crore) is due in FY28. Both are mainly captive, and management expects about a 3% EBITDA margin gain once fully commissioned, rather than much new external revenue. The newer revenue lines are still small: solar rooftop was ₹17 crore and retail/cash sales ₹41 crore in H1 FY27, together under 4% of sales. EV motors and controllers have absorbed ₹92 crore of investment with no stated revenue and are still in validation. Karnataka is a meaningful new geography, with a ₹654 crore order and a claimed 40% share, and African complete-system projects are a possible add-on. Unproven are the margin recovery, the much-delayed PM-KUSUM 2.0, plant timelines that have repeatedly slipped, and the ₹5,000 crore FY29 revenue target.",
+  "nothing_new_because": null
+ }
+}

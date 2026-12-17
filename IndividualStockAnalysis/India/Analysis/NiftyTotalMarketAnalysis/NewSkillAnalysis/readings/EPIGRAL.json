@@ -1,0 +1,499 @@
+{
+ "symbol": "EPIGRAL",
+ "stamp": "3505453fa858e6312e8101aaf2ee6a8a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:39:39",
+ "usage": {
+  "input": 304140,
+  "output": 10694,
+  "seconds": 244
+ },
+ "cost_usd": 1.77312,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2784.0,
+   "sales_prev_ttm_cr": 2467.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 746.0,
+   "sales_growth_latest_quarter": 0.2708688245315163,
+   "opm_pct": 18.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 876
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852843",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717926",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610972",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517778",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442276",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839447",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711754",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.Outcome of Board Meeting held on Monday, 10th November, 2025 and submission of Un-Audited Financial Results (Standalone & Consolidated) for the Second Quarter and Half Year ended on 30th September, 2025.",
+    "doc_id": "106434588",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release on Un-Audited Financial Results Q2 FY26\".",
+    "doc_id": "106434592",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Appointment — Appointment of MR. RAKESH AGRAWAL as Chief Financial Officer of the company w.e.f. November 10, 2025.",
+    "doc_id": "106434603",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Epigral Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434906",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Intimation for receipt of Order from Income Tax Department.",
+    "doc_id": "106485245",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Epigral Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512962",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106512975",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release on Un-Audited Financial Results Q3 FY26\".",
+    "doc_id": "106512979",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release titled Epigral Limited awarded EcoVadis Silver Medal \".",
+    "doc_id": "106517842",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — Re-appointment of Non-Executive Independent Directors for Second Term.",
+    "doc_id": "106591723",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — Epigral Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607332",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026, titled \"Press Release on Audited Financial Results Q4 & FY2026\".",
+    "doc_id": "106607346",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Epigral Limited has submitted the Annual Report of F.Y. 2025-26.",
+    "doc_id": "106625200",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Epigral Limited has submitted the BRSR of F.Y. 2025-26.",
+    "doc_id": "106625207",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Incorporation of a Wholly owned Subsidiary namely \"Epigral Advanced Materials Limited\".",
+    "doc_id": "106689718",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Epigral Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711740",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106711745",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Press Release on Un-Audited Financial Results Q1 FY27\".",
+    "doc_id": "106711752",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106835114",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Epigral Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839433",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"UNAUDITED FINANCIAL RESULTS - Q2 FY27\".",
+    "doc_id": "106839446",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Epigral makes chemicals at a single integrated complex at Dahej, Gujarat. Its chlor-alkali products (caustic soda at 400 KTPA and caustic potash at 21 KTPA) go to alumina, textile and chemical makers. Its derivatives and specialty products are CPVC resin (75 KTPA), epichlorohydrin or ECH (50 KTPA), chloromethanes, hydrogen peroxide and the chlorotoluenes value chain, sold to pipe makers, epoxy users and pharma and agrochemical intermediate makers. Derivatives and specialty made up 57% of revenue in Q2 FY27 and chlor-alkali 43%; FY26 revenue was ₹2,542 crore and exports are only about 4-5% of sales (T3).",
+  "new": [
+   {
+    "name": "Epoxy Resin & Formulations plant",
+    "kind": "business_line",
+    "what": "In July 2026 the board approved a 1,25,000 TPA epoxy resin and formulations plant at Dahej, using the company's own ECH and caustic soda; it is expected to commission in H2 FY28. A pilot plant is ready and customer approvals are about to begin. This reverses the January 2026 call, where management said it had no plan to integrate forward into epoxy. Management says it will start with basic grades, move to specialty grades later, and may export at first, including to Europe.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval announced 27 July 2026; pilot plant ready by the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Peak revenue of INR1,300 crores to INR1,500 crores for epoxy and MPP combined; revenue expected from FY29 onwards",
+     "market": "Indian epoxy demand of around 2.5 lakh to 3 lakh tons, expected to grow at a double-digit percentage"
+    },
+    "numbers_note": "The ₹600 crore capex and the ₹1,300-1,500 crore peak revenue cover epoxy and the multipurpose plant together. The company declined to split them.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two projects together can reach ₹1,300-1,500 crore at peak (T2). Management separately puts the chlorotoluene plus MPP total at ₹700-800 crore, against ₹300-350 crore for chlorotoluenes alone. Subtracting implies roughly ₹850-1,100 crore for epoxy, about 17-22% of the ₹5,000 crore FY31 revenue estimate (T1). Revenue only starts in FY29, so three years out it will still be ramping.",
+    "earnings_effect": "Lower EBITDA margin percentage than the existing business, because epoxy turns over roughly 4x its investment versus much less for current products. Management says the absolute profit is substantial and the project fits its target ROCE of around 20%. Funding is about 60% debt and 40% internal accruals.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are entering into the Epoxy Resin & Formulations with a capacity of 125,000 tons per annum and setting up a multipurpose plant."
+     },
+     {
+      "doc": "T2",
+      "quote": "Combining both the projects, the peak can be in the range of INR1,000 crores to INR1,500 crores -- INR1,300 crores to INR1,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The pilot plants for epoxy resin and MPP, multipurpose plant, are now ready, and we will soon begin the customer approval process."
+     }
+    ],
+    "watch": "Unproven points: the company has never sold epoxy, several Indian players are adding capacity, initial volumes may depend on exports, and margins will be structurally lower."
+   },
+   {
+    "name": "Multi-Purpose Plant (MPP) for ECH and chlorotoluene derivatives",
+    "kind": "capacity",
+    "what": "Also approved in July 2026, this plant will make downstream derivatives of ECH and chlorotoluenes. Its target markets are pharmaceutical and agrochemical intermediates and water treatment chemicals that India currently imports. A pilot plant is ready to shorten customer approvals, which management says took too long for chlorotoluenes. Commissioning is expected in H2 FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 27 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to around INR500 crores revenue from the specialty portfolio including chlorotoluene derivatives, maybe FY29 or FY30; INR700 crores to INR800 crores top line for chlorotoluenes plus MPP together",
+     "market": null
+    },
+    "numbers_note": "Capex is included in the combined ₹600 crore with epoxy and was not split.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Chlorotoluenes plus MPP are guided at ₹700-800 crore, with chlorotoluenes alone at ₹300-350 crore. That implies about ₹400-450 crore from the MPP, or roughly 8-9% of the ₹5,000 crore FY31 estimate.",
+    "earnings_effect": "Estimated margin of 22-23%, in line with the company average, after a ramp-up of 1.5-2 years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And again, once the multipurpose plant commissioned and that starts ramping up, that all put together, we should land end up in the range of INR700 crores to INR800 crores kind of top line."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the estimated margin would be in the range of 22%, 23% kind of thing."
+     }
+    ],
+    "watch": "Customer approvals in pharma and agro intermediates have historically been slow, and the products are not yet named."
+   },
+   {
+    "name": "Chlorotoluenes value chain",
+    "kind": "product",
+    "what": "This plant was commissioned in March 2025 and is described as India's first chlorotoluenes value chain, making OCT, PCT and related intermediates for pharma and agrochemical customers. Customer approvals took most of FY26. Volumes are now rising every quarter, and management expects close to ₹100 crore of revenue in FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned March 2025; sizeable revenue from FY27",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "FY27 (management expectation)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "Around INR300 crores to INR350 crores at optimum utilization levels, reached in FY28",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore figure is management's 'close to' expectation for the year, not a reported number.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A peak of ₹300-350 crore equals about 11-13% of current trailing sales of ₹2,784 crore. Against the larger company of ₹3,600-5,000 crore expected later, it is about 6-10%.",
+    "earnings_effect": "It weighed on FY26 profit through expenses, depreciation and interest with little revenue. Management expects overall profitability to improve as it ramps, and does not disclose product margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this year, probably we are going to have almost close to INR100 crores revenue generation from the chlorotoluene plant."
+     },
+     {
+      "doc": "T2",
+      "quote": "So in terms of capex that in chlorotoluenes, we have done a capex around INR250 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Chlorotoluene side as of now is around INR300 crores."
+     }
+    ],
+    "watch": "The ramp has already been slower than first guided, with sizeable revenue once expected from Q4 FY26, and competitors are entering the same chemistry."
+   },
+   {
+    "name": "Doubling of CPVC resin and ECH capacity",
+    "kind": "capacity",
+    "what": "The company is adding 75 KTPA of CPVC resin, taking total capacity to 150 KTPA (described as the world's largest), and 50 KTPA of ECH, taking total capacity to 100 KTPA. Trial runs are under way and commissioning is expected within a quarter. The expected date slipped from Q2 FY27 in the July presentation to Q3 FY27 in the November presentation. Management expects a gradual ramp from about 15-20% utilization to optimum levels in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in FY2025; commissioning expected Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gross block of about INR3,500 crores after commissioning, able to fetch revenue of around INR3,600 crores, INR3,700 crores at optimum utilization",
+     "market": "Indian CPVC demand around 280,000 tonnes, expected to reach 5 lakh tonnes by FY29-30; CPVC demand growing ~12-13% CAGR and ECH ~15% CAGR"
+    },
+    "numbers_note": "The expansions add about ₹500-600 crore of gross block. The ₹3,600-3,700 crore revenue figure also includes the ramp-up of existing capacity and chlorotoluenes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says the post-expansion asset base can produce ₹3,600-3,700 crore of revenue, against FY26 revenue of ₹2,542 crore. Part of that roughly ₹1,100 crore gap comes from these two expansions.",
+    "earnings_effect": "Not stated specifically. Current utilization is low (CPVC 60-65%, ECH 75-80%), and management expects lower utilization for the first 6-12 months after commissioning.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Capex of enhancing CPVC Resin, ECH and Wind Solar Hybrid Power Plant capacity are in last lag of project and should be commissioned in a quarters time"
+     },
+     {
+      "doc": "T1",
+      "quote": "It can fetch a revenue in the range of around INR3,600 crores, INR3,700 crores."
+     }
+    ],
+    "watch": "New CPVC supply from competitors may hold down utilization and prices for a year or more, and the existing CPVC plant is itself running at only 60-65%."
+   },
+   {
+    "name": "Solar-grade hydrogen peroxide",
+    "kind": "product",
+    "what": "The company is moving into a value-added grade of hydrogen peroxide for solar applications, with the plant to be commissioned in Q4 FY27. Management calls it a niche application whose volume is small relative to the existing plant.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced on the November 2026 call; commissioning Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the volume is not substantial compared with the size of the existing hydrogen peroxide plant (60 KTPA); no revenue figure is given.",
+    "earnings_effect": "Not stated, beyond the description as a value-added grade.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But yes, we are going into the value addition in terms of the hydrogen peroxide for the solar application in the coming -- in quarter 4, we will commission the plant."
+     }
+    ],
+    "watch": "It is small and unquantified, so it is unlikely to move consolidated numbers."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Wind-solar hybrid power SPV (counterparty not named)",
+    "what": "26% equity in an SPV for wind-solar hybrid power, with a 20-year offtake commitment. One project is commissioned and a second (19.8 MW) is due in Q3 FY27.",
+    "opens": "Cheaper renewable power, which management expects to meet 30-35% of the complex's power demand in 2-3 years, reducing exposure to coal-based energy costs.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Only we are going to invest 26% of the equity of the SPV company, and we're just giving a commitment for the long term of 20 years."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "High raw material costs linked to the West Asia crisis squeezed margins: Q2 FY27 EBITDA margin was 18% versus 25% in Q1.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "However, the EBITDA margins were impacted by high raw material prices from the volatile situations in West Asia."
+   },
+   {
+    "condition": "Coal and energy prices rose sharply, cutting chlor-alkali profitability.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the increase in the coal prices, the energy prices had impacted particular the chlor-alkali, where the profitability would have gone down."
+   },
+   {
+    "condition": "Chlorine prices have moved from deeply negative (about minus ₹7,000 in Q3 FY26) to about zero, as energy costs are passed through chlorine and downstream demand grows.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now I think going forward, we will not see the chlorine prices in the negative zone going forward from here onwards."
+   },
+   {
+    "condition": "Competitors are adding CPVC capacity faster than demand can absorb it in the short term.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So 1 year can be here and there because the supply comes in a big way, where the demand goes gradually."
+   },
+   {
+    "condition": "Management expects global caustic soda prices to rise in Q3-Q4 because of high winter energy costs in Europe.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Slightly, it has increased because we believe that in the quarter 3 and quarter 4, the caustic global price will increase further because of the high energy cost in Europe because of the winter season."
+   }
+  ],
+  "summary": "The biggest new thing at Epigral is its move into epoxy resin and formulations, a business it was not in and had ruled out as recently as January 2026. Together with a multipurpose plant for ECH and chlorotoluene derivatives, it carries a ₹600 crore capex and a combined peak revenue target of ₹1,300-1,500 crore, about half of today's ₹2,784 crore trailing sales. Both plants are only at the pilot stage, commission in H2 FY28 and generate revenue from FY29. Epoxy will carry a lower margin percentage, while the MPP is guided at 22-23%. The chlorotoluenes chain commissioned in March 2025 is finally selling, with about ₹100 crore expected in FY27 and ₹300-350 crore at peak, though its ramp has run slower than first guided. The doubling of CPVC and ECH capacity is in trial runs, a quarter later than the July presentation said, and enters a CPVC market where competitor supply is rising. Management's path to about ₹5,000 crore of revenue by FY31 rests on all of these ramping up. None is proven yet, and near-term margins are under pressure from West Asia-driven raw material costs and higher energy costs.",
+  "nothing_new_because": null
+ }
+}

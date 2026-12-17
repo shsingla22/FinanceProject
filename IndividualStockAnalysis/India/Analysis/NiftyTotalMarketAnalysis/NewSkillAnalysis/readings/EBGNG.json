@@ -1,0 +1,758 @@
+{
+ "symbol": "EBGNG",
+ "stamp": "303f8e85fe665629dc5c7e474fb967fd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:26",
+ "usage": {
+  "input": 118367,
+  "output": 14144,
+  "seconds": 113
+ },
+ "cost_usd": 0.756348,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2176.0,
+   "sales_prev_ttm_cr": 1555.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 625.0,
+   "sales_growth_latest_quarter": 0.4204545454545454,
+   "opm_pct": 15.0,
+   "industry": "Computers Hardware & Equipments",
+   "broad_industry": "IT - Hardware",
+   "market_value_rank": 670
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853333",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725743",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616978",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529856",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434253",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842298",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717420",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'submission of reply as sought by exchange'.",
+    "doc_id": "106455627",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Outcome of Circular Resolutions passed by Board of Directors of the Company on December 12, 2025'.",
+    "doc_id": "106467379",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Adoption of refreshed logo of the Company'.",
+    "doc_id": "106490447",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521750",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — GNG Electronics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521763",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Q3 FY26 Earnings Release\".",
+    "doc_id": "106522490",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"GNG Electronics Limited Announces Strategic Distribution Partnerships with Ingram Micro India Pvt. Ltd. and Supertron Electronics Pvt. Ltd. to Accelerate Nationwide Expansion of Refurbished ICT Solutions\".",
+    "doc_id": "106539397",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Agreements — the execution of Supplemental Agreement with Kotak Mahindra Bank Ltd",
+    "doc_id": "106559351",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Agreements — execution of Supplemental Working Capital Facilities Agreement with DBS Bank India Ltd",
+    "doc_id": "106560689",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Agreements — Execution of Addendum to Working Capital Loan Agreement with Axis Bank Limited",
+    "doc_id": "106564062",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Agreements — Execution of Supplemental and Amendatory Agreement with ICICI Bank Limited",
+    "doc_id": "106564075",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Intimation Under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106576426",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"GNG Electronics Limited Statement on Certain Social Media Posts\".",
+    "doc_id": "106597298",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — GNG Electronics Limited has submitted to the Exchange, the financial results for the quarter and year March 31, 2026.",
+    "doc_id": "106609629",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'annual secretarialcompliance report for the year ended 31st March, 2026.'.",
+    "doc_id": "106609963",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Appointment of Internal Auditor for Financial Year 2026-27'.",
+    "doc_id": "106610005",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"FY26 Earnings Release\".",
+    "doc_id": "106610154",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Grant of Stock Options under Electronics Bazaar Employees Stock Option Scheme 2024 '.",
+    "doc_id": "106645275",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Intimation of proposed sale of shares by Promoter in open market to achieve minimum public shareholding'.",
+    "doc_id": "106660408",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'receipt of disclosure from Vidhi S Khandelwal, Promoter of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106661116",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'sale of equity shares of the Company by Vidhi S Khandelwal, Promoter of the Company for achieving Minimum Public Shareholding'.",
+    "doc_id": "106661141",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'receipt of disclosure from Mr. Ajay Pancholi, Director of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106663334",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'receipt of disclosure from Mr. Ajay Pancholi, Director of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106672864",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'receipt of disclosure from Mr. Ajay Pancholi, Director of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106679807",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'disclosure received from Mr. Ajay Pancholi, Director of the Company under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106681759",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"GNG Electronics Limited Announces Strategic Distribution Partnership with Redington Limited to Accelerate Nationwide Expansion of Refurbished ICT Solutions.\".",
+    "doc_id": "106682900",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — GNG Electronics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717229",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Q1 FY27 Earnings Release\".",
+    "doc_id": "106718082",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106759517",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Outcome of Board Meeting — Revised Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106759981",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Book Closure for 20th AGM'.",
+    "doc_id": "106765166",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Letter sent to shareholders of Company under Regulation 36(1)(B) Of SEBI LODR'.",
+    "doc_id": "106765239",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'receipt of disclosure from Vidhi S Khandelwal, Promoter of Company under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106804067",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Lease of Premises by Electronics Bazaar FZC, Subsidiary of the Company'.",
+    "doc_id": "106817817",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — GNG Electronics Limited has submitted to the Exchange the outcome of board meeting held on November 03, 2026 along with the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841923",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Q2 FY27 Earnings Release\".",
+    "doc_id": "106842899",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'disclosure received from Mr. Ajay Pancholi, Director the Company under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106868680",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106887343",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GNG Electronics refurbishes used laptops, desktops and other ICT devices bought from banks, leasing companies, corporates and IT-asset-disposition firms. It sells them under its own brand, Electronics Bazaar, with a 1-year warranty abroad and a 3-year warranty in India. Buyers are mainly businesses, institutions, distributors and channel partners in 55 countries. Laptops make up about 78-80% of revenue. By geography in Q1 FY27, India was 36% of sales, the Middle East 12%, the US 24%, Europe 23% and others 5%. Refurbishment is done mainly in the UAE (Sharjah) and Navi Mumbai.",
+  "new": [
+   {
+    "name": "National IT distributors carrying refurbished PCs (Ingram Micro, Supertron, Redington)",
+    "kind": "partnership",
+    "what": "From February 2026 the company signed India's large IT distributors, Ingram Micro India and Supertron (February 2026) and Redington (July 2026), to distribute its refurbished computers nationwide. These distributors had previously sold only new computers. This opens an organised channel into Tier 2 and Tier 3 India, SMBs and enterprises that the company had not used before. India business grew 45% year-on-year in Q2 FY27, but the company gives no revenue from these distributors.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ingram Micro and Supertron announced in February 2026; Redington on 1 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "overall our pie should increase and their share should be significant",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed for the distributors. In May 2026 management called their contribution 'minuscule'. In July 2026 it called it 'significant'. India as a whole was 36% of Q1 FY27 sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no revenue, share or target for the distributor channel. It can only be bounded by India's 36% share of sales (Q1 FY27), of which the distributors are an unstated part.",
+    "earnings_effect": "Margin effect is not stated. The channel needs credit like that given on new PCs: receivables are said to be 40-45 days, and normal channel credit is 60-90 days. Receivables rose from ₹206.8 crore (Mar-26) to ₹306.2 crore (Sep-26).",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Importantly, the fact that these two distributors, who have traditionally been focused primarily on the distribution of brand new computers will now also distribute our refurbished products"
+     },
+     {
+      "doc": "F026",
+      "quote": "entered into a strategic distribution partnership with Redington Limited, India’s largest distributor of IT products, for the nationwide distribution of its refurbished computers across India."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's a very, very small percentage. It's a minuscule percentage, I can tell you this."
+     }
+    ],
+    "watch": "No revenue from these distributors has been disclosed, and the channel adds to receivables and working capital."
+   },
+   {
+    "name": "Premium-priced Electronics Bazaar brand (decommoditised refurbished PCs)",
+    "kind": "product",
+    "what": "Almost all sales now carry the company's own Electronics Bazaar brand: about 97% in November 2025 and 100% by November 2026. Management positions the brand as a trusted premium product rather than a commodity. It says this lets it raise prices from about 30% of a new PC's price towards 40-45%. Gross margin rose from 19.9% in Q2 FY26 to 25.1% in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Built over recent years; about 97% of revenue in November 2025 and 100% by November 2026",
+    "numbers": {
+     "revenue_cr": 624.8,
+     "revenue_period": "Q2 FY27 (total company, all branded)",
+     "share_of_sales_pct": 100,
+     "growth_pct": 42.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "On the top line for this financial year, we should grow by 40% over previous financial year; PAT margin 1.5% above FY26",
+     "market": "1 billion people in India carry a phone, 60 million own a computer; 30 crore students"
+    },
+    "numbers_note": "The revenue shown is the whole company, because essentially all sales are branded. FY26 PAT margin was 7.0%, so the guided FY27 PAT margin is about 8.5%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The brand already covers about 100% of the ₹624.8 crore Q2 FY27 sales. What is new is pricing power rather than added volume.",
+    "earnings_effect": "Management says it gives higher margin. Of the roughly 400-500 bps rise in gross margin, 125-150 bps came from buying inventory early, and 'the substantial part' came from higher prices and acceptance of the brand.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Rather than treating refurbished as a commodity, our laptops are sold as Electronics Bazaar refurbished laptops, which is a distinct brand positioning, and we are decommoditizing the refurbished space."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of this, it will be fair to assume that somewhere between 125 to 150 basis points is on account of the advanced inventory strategic decisions that have been taken."
+     },
+     {
+      "doc": "T1",
+      "quote": "And that gap of our ability to peg our product from 30% to 40% to 45% presents a very, very unique opportunity in front of us."
+     }
+    ],
+    "watch": "Part of the margin gain comes from cheap inventory bought ahead of price rises and from high new-PC prices, so it may not hold if memory prices correct."
+   },
+   {
+    "name": "Infrastructure-level refurbishment (servers, storage, data-centre hardware)",
+    "kind": "business_line",
+    "what": "In November 2025 the company announced it was entering refurbishment of servers, storage, data-centre hardware and enterprise IT infrastructure. It said it had secured long-term space in Mumbai, the UAE and the US for testing and refurbishment centres for this work. No revenue, customers or progress have been reported in any later call.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in the Q2 FY26 call, November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order, capacity or target for server or data-centre refurbishment.",
+    "earnings_effect": "Not stated. Management says the expansion is asset-light and does not need heavy capex.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This marks the beginning of our entry into infrastructure level refurbishment, a natural progression from our leadership in laptop and ICT devices."
+     },
+     {
+      "doc": "T5",
+      "quote": "the company has preemptively secured long-term spaces across India, Mumbai, primarily, UAE, and the United States, which will serve as high-capacity refurbishment and testing centers for advanced computing systems, including servers, data centers, hardware, and enterprise-grade IT infrastructure."
+     }
+    ],
+    "watch": "None of the four 2026 calls mentions this line again, so there is no evidence it is producing sales."
+   },
+   {
+    "name": "Consumer EMI affordability programme",
+    "kind": "product",
+    "what": "In May 2026 the company said it was launching EMI financing through dealers, with leading consumer finance companies, offering premium refurbished laptops from ₹1,000 a month. Similar tie-ups were being explored abroad. The aim is to reach first-time buyers, students and small businesses. No later update was given.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced in the Q4 FY26 call, May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "first-time computer buyers, students and small businesses"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for EMI-financed sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "making a premium refurbished laptop available to end customers through our dealers for as low as ₹1,000 per month through structured EMI partnerships with leading consumer finance players in India"
+     }
+    ],
+    "watch": "The financing partners and uptake are unnamed and unreported."
+   },
+   {
+    "name": "Exclusive Electronics Bazaar SMB store (Jaipur)",
+    "kind": "customer_class",
+    "what": "In Q2 FY27 the company opened its first exclusive Electronics Bazaar store for small and medium businesses in Jaipur, with channel partner Techjack. Customers can see the product and the warranty before buying. Management calls it a template to replicate in other cities.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (July-September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a template we can replicate in other cities",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a single partner-run store with no revenue stated, set against ₹2,176 crore of trailing four-quarter sales. No rollout count is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also opened our first exclusive Electronics Bazaar stores for small and medium businesses in Jaipur in partnership with our channel partner, Techjack."
+     }
+    ],
+    "watch": "There is no stated plan for how many more stores, or on what economics."
+   },
+   {
+    "name": "Expansion into new countries and Asia Pacific",
+    "kind": "geography",
+    "what": "The company sold to 38 countries at the start of FY26, 46 at the end of FY26, 49 by June 2026 and 55 by September 2026. In November 2026 it said it was hiring in Singapore and Vietnam to push sales in Japan, Australia, New Zealand and ASEAN. It also cited a 3,000-laptop single order from an Australian customer.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Countries added through FY26-FY27; Asia Pacific push announced November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 5% is the 'others' geography (outside India, the Middle East, the US and Europe) in Q1 FY27. Asia Pacific on its own is not disclosed. In FY26, rest of world was 14%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the 5% 'others' share in Q1 FY27 is given. No revenue or target is stated for Asia Pacific.",
+    "earnings_effect": "Not stated. Management says overseas realisations are higher than in India.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We'll also now expand our footprint in Asia Pacific region with hiring of talent happening in Singapore, Vietnam. We'll increase our penetration and sales in Japan, Australia, New Zealand and all ASEAN countries."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of the end of Q2 FY27, Electronics Bazaar supplies to 55 countries, up from 49 at the end of Q1."
+     }
+    ],
+    "watch": "The Asia Pacific push is at the hiring stage, with no disclosed revenue."
+   },
+   {
+    "name": "Expanded refurbishment capacity (UAE SAIF Zone lease, more facilities)",
+    "kind": "capacity",
+    "what": "The company grew from 3 to 8 facilities in the UAE and doubled its space in Navi Mumbai. In October 2026 its UAE subsidiary signed a 25-year lease for 2,238.77 sq m in the Sharjah Airport International Free Zone (SAIF Zone) to expand capacity. Management states capacity of about 150,000 units a month. That compares with about 225,000 units processed in Q2 FY27 and expected utilisation of 40-50%.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Facility additions through FY26; SAIF Zone lease executed 14 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 150k units per month capacity",
+     "market": null
+    },
+    "numbers_note": "Capacity is given in units, not rupees. No capex is disclosed, and the company describes itself as asset-light.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The capacity serves the whole business rather than a new product. At a stated 40-50% utilisation and under 1 million units expected for FY27, it leaves room for roughly double the volume, but no sales figure is attached.",
+    "earnings_effect": "Employee costs are running ahead of revenue because staff are hired and trained in advance; operating leverage is expected later.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "This lease has been undertaken to meet the increasing operational requirements and to expand refurbishing capacity in the region."
+     },
+     {
+      "doc": "T3",
+      "quote": "We can say that we have capacity of doing around 150k units per month."
+     }
+    ],
+    "watch": "The concentration of capacity in the UAE leaves it exposed to West Asia disruption, which management says has not affected operations so far."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Sourcing deal to buy about 60,000 higher-generation desktops from a large US bank. This is a procurement contract, not a sale.",
+    "customer": "Unnamed large US bank (supplier)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "from a very large bank of the US and that is around 60,000 good desktops of a higher generation coming at very good price."
+   },
+   {
+    "date": null,
+    "what": "Single bulk order of about 3,000 laptops from an Australian customer.",
+    "customer": "Unnamed customer in Australia",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And from the sales side, our customer in Australia bought some 3,000 laptops from us one shot, because only we had the inventory."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-18",
+    "kind": "partnership",
+    "with": "Ingram Micro India Pvt. Ltd. and Supertron Electronics Pvt. Ltd.",
+    "what": "Separate strategic distribution partnerships for nationwide distribution of refurbished computers in India.",
+    "opens": "Large organised IT distribution channels that previously sold only new PCs.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Importantly, the fact that these two distributors, who have traditionally been focused primarily on the distribution of brand new computers will now also distribute our refurbished products"
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "partnership",
+    "with": "Redington Limited",
+    "what": "Strategic distribution partnership for nationwide distribution of refurbished computers in India.",
+    "opens": "India's largest IT distributor as a channel for refurbished PCs.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "entered into a strategic distribution partnership with Redington Limited, India’s largest distributor of IT products, for the nationwide distribution of its refurbished computers across India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Techjack (channel partner)",
+    "what": "Operates the first exclusive Electronics Bazaar store for SMBs, in Jaipur.",
+    "opens": "A branded retail format for SMB customers.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We also opened our first exclusive Electronics Bazaar stores for small and medium businesses in Jaipur in partnership with our channel partner, Techjack."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Leading consumer finance players in India (unnamed)",
+    "what": "Structured EMI partnerships for refurbished laptops from ₹1,000 a month.",
+    "opens": "Financed purchases by first-time buyers, students and small businesses.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "making a premium refurbished laptop available to end customers through our dealers for as low as ₹1,000 per month through structured EMI partnerships with leading consumer finance players in India"
+   },
+   {
+    "date": "2026-10-31",
+    "kind": "partnership",
+    "with": "Gaurav Chaudhary (Technical Guruji)",
+    "what": "Marketing tie-up for Electronics Bazaar campaigns, live from 31 October 2026.",
+    "opens": "Wider consumer and brand awareness.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have tied up with Gaurav Chaudhary, popularly known as Technical Guruji and one of the most followed technology creators in the world for Electronics Bazaar marketing campaigns."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI demand is absorbing global memory capacity, creating a shortage of DRAM, NAND and SSDs for PCs that suppliers expect to last for years.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The simple reading is that the large part of the world's memory capacity is going to AI and the personal computer is further back in the queue."
+   },
+   {
+    "condition": "New PC prices have risen sharply, by about 80%, widening the saving a refurbished PC offers and letting the company price higher.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "A year ago, the sweet spot for a laptop in India was around INR35,000 to INR40,000. That same computer today is now between INR65,000 to INR72,000."
+   },
+   {
+    "condition": "Global new-PC shipments are falling about 20% in H2 calendar 2026 (11.3% for the full year), pushing demand towards refurbished devices.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "IDC has since released its numbers for the September quarter, and the decline has come in at 20.1% year-on-year, which is 62.7 million units shipped as against 78.5 million shipped in the same quarter last year."
+   },
+   {
+    "condition": "Companies are extending leases and delaying purchases, so fewer used PCs come up for disposal and sourcing costs are rising. This forces the company to hold heavy inventory: ₹911.6 crore at Sep-26 against ₹743.1 crore at Mar-26.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That is also leading to a situation where companies are extending their leases and delaying their purchases, which is resulting in a situation where less and less material is coming for disposition."
+   },
+   {
+    "condition": "Enterprises and governments are under pressure to extend device life and cut e-waste.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On sustainability, enterprises and governments are increasingly asked to extend the life of what they own and to reduce e-waste and a professionally refurbished device answers both."
+   }
+  ],
+  "summary": "The biggest new factor is outside the company: an AI-driven memory shortage has raised new-PC prices by about 80% and cut shipments by about 20%. Together with a fully branded Electronics Bazaar product, this lifted Q2 FY27 revenue 42% to ₹624.8 crore, gross margin to 25.1% (from 19.9%) and EBITDA margin to 15.0%. Management has raised FY27 guidance three times, most recently to 40% revenue growth and a PAT margin 1.5 points above FY26's 7%. Genuinely new business steps are a nationwide distributor channel (Ingram Micro, Supertron, Redington), a first SMB store in Jaipur, an Asia Pacific push, a consumer EMI programme and a planned entry into server and data-centre refurbishment. None of these has a disclosed revenue figure, so none can be sized against ₹2,176 crore of trailing sales. Of the margin gain, 125-150 bps is explicitly credited to inventory bought ahead of price rises. Margins therefore depend partly on memory prices staying high, while working capital has swelled: inventory is ₹911.6 crore, receivables ₹306.2 crore and net debt about ₹427 crore. Still unproven are how much the new channels, the server line and the EMI scheme actually sell, and whether the higher pricing holds if component prices correct.",
+  "nothing_new_because": null
+ }
+}

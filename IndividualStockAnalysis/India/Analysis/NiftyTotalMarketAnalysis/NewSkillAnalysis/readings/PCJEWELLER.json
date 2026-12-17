@@ -1,0 +1,791 @@
+{
+ "symbol": "PCJEWELLER",
+ "stamp": "f2ca28b566fac79be45df71dc32de3d7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:30",
+ "usage": {
+  "input": 120679,
+  "output": 8349,
+  "seconds": 64
+ },
+ "cost_usd": 0.649696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3733.0,
+   "sales_prev_ttm_cr": 2888.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1054.0,
+   "sales_growth_latest_quarter": 0.2775757575757576,
+   "opm_pct": 29.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 496
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — PC Jeweller Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437542",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Results Presentation'.",
+    "doc_id": "106437591",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation of imposition of fine as per SOP'.",
+    "doc_id": "106437693",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106446602",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106461961",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106475605",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "Updates — 'Business update for the quarter ended 31st December 2025'.",
+    "doc_id": "106487052",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Allotment of 6,85,50,000 equity shares on conversion of Fully Convertible Warrants & consequential changes in the paid-up equity share capital",
+    "doc_id": "106505085",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — PC Jeweller Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508466",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Results Presentation'.",
+    "doc_id": "106508499",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106508530",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — approval for registering / onboarding as a franchisee brand with various states / union territories and approval for opening large franchisee showrooms",
+    "doc_id": "106508546",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Allotment of 51,24,68,600 equity shares on conversion of Fully Convertible Warrants & consequential changes in the paid-up equity share capital",
+    "doc_id": "106514557",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Update on reduction of outstanding debt payable to banks under theJoint Settlement Agreement with Consortium Lenders'.",
+    "doc_id": "106514760",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106542729",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106543538",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106564392",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding with NSDC",
+    "doc_id": "106572004",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106573179",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106576173",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Business update for the Quarter ended 31st March 2026'.",
+    "doc_id": "106580620",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Allotment of 106,19,31,680 equity shares on conversion of Fully Convertible Warrants & consequential changesin the paid-up equity share capital",
+    "doc_id": "106587040",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Update on reduction of outstanding debt payable to banks under theJoint Settlement Agreement with Consortium Lenders'.",
+    "doc_id": "106587094",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106587380",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Update on debt reduction'.",
+    "doc_id": "106592797",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106602844",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — PC Jeweller Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643797",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106643815",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Results Presentation'.",
+    "doc_id": "106643881",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684722",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106689266",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106692345",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106697459",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106698762",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 16, 2026.",
+    "doc_id": "106700287",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106700301",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Increase in Authorised Capital — increase in Authorised Capital",
+    "doc_id": "106700364",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106705336",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106717189",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106718065",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106722686",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106722808",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — PC Jeweller Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735061",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735115",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106748644",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106767714",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106773595",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'BRSR Report 2025-26'.",
+    "doc_id": "106773607",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106774194",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106777566",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106787206",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106787405",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106789572",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106789746",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106792277",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106794135",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106802207",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 30, 2026.",
+    "doc_id": "106802695",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106802975",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106802982",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805005",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106810251",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106811894",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — PC Jeweller Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106823733",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Presentation for the quarter & six months ended September 30, 2026'.",
+    "doc_id": "106823754",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Noting by the Board of the fines imposed by stock exchanges for delay in submission of trading approval application'.",
+    "doc_id": "106823769",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106838142",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding outcome of the meeting of Qualified Institutions Placement Committee",
+    "doc_id": "106874718",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding outcome of the meeting of QIP Committee",
+    "doc_id": "106883204",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Disclosure of material issue — PC Jeweller Limited has informed regarding intimation of allotment of 38,11,72,152 equity shares & consequential changes in the paid-up equity share capital",
+    "doc_id": "106883362",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PC Jeweller makes, trades and sells gold, diamond, precious-stone and studded jewellery and silver articles, mainly to retail customers in India. As of March 31, 2026 it had 52 'PC Jeweller' showrooms, 4 of them franchised, in 37 cities, plus an online storefront. Jewellery is 100% of turnover and exports are nil. FY2025-26 revenue from operations was ₹3,352.88 crore standalone and ₹3,353 crore consolidated, up from ₹2,243 crore the year before. Sales for the four quarters to September 2026 were ₹3,733 crore.",
+  "new": [
+   {
+    "name": "Franchise network of micro-entrepreneurs through government entrepreneurship programmes (CM-YUVA Uttar Pradesh, NSDC national drive, other states)",
+    "kind": "customer_class",
+    "what": "The company is building a franchise channel with goldsmith and micro-entrepreneurs in rural and semi-urban India, set up under government programmes. It was onboarded as a franchise brand on Uttar Pradesh's CM-YUVA portal and signed an MoU to help set up 1,000 franchise units in the state. It also signed an MoU with NSDC to be the lead franchise partner for the gems and jewellery sector, aiming to onboard up to 2,00,000 micro-entrepreneurs over five years. In January 2026 the Board approved signing similar arrangements with other states and union territories. This is a different model and customer reach from its 48 owned showrooms, which are mainly in cities.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "CM-YUVA approval December 4, 2025, MoU December 19, 2025; NSDC MoU March 26, 2026; Board approval for other states January 27, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "1,000 jewellery retail franchise units in Uttar Pradesh under CM-YUVA; development and onboarding of upto 2,00,000 micro-entrepreneurs in India over a 5 year period under the PC Jeweller Brand (NSDC)",
+     "market": "Indian retail gems and jewellery industry projected to grow at a CAGR of 12.20% between 2025 and 2030 (company chart: ₹7,204 bn in CY25 to ₹12,784 bn in CY30E)"
+    },
+    "numbers_note": "The documents give no revenue, unit count opened, investment or per-unit economics for this channel. The 2,00,000 figure is a target for developing entrepreneurs, not a committed number of stores.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The targets are large next to the current network of 52 showrooms: 1,000 units in UP and up to 2,00,000 micro-entrepreneurs nationally. However, no franchise revenue, units opened or revenue per unit is stated, so the channel's share of the ₹3,733 crore sales base cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "PC Jeweller will support trained goldsmith entrepreneurs in rural and semi-urban areas of Uttar Pradesh to establish 1,000 jewellery retail franchise units thereby promoting entrepreneurship, youth employability and economic development, while enhancing the Company’s visibility, scalability and retail network."
+     },
+     {
+      "doc": "F018",
+      "quote": "to partner as the Industry/Franchise Partner for the Gems & Jewellery Sector for the development and onboarding of upto 2,00,000 micro-entrepreneurs in India over a 5 year period under the PC Jeweller Brand."
+     },
+     {
+      "doc": "F012",
+      "quote": "to expand its reach to the customers in all parts of the country particularly rural and semi-urban areas, the Board approved entering in to more such strategic partnerships"
+     }
+    ],
+    "watch": "These are MoUs and portal onboardings with no franchise units, revenue or economics reported yet, so it is unproven whether small rural franchisees will open at scale and sell profitably."
+   },
+   {
+    "name": "Large-format franchisee showrooms",
+    "kind": "business_line",
+    "what": "Besides micro-franchises, the company is seeking business partners to open large-format franchised showrooms. The Board approved opening such showrooms in January 2026, and the Managing Director says partner response has been very encouraging. The company already had 4 franchise showrooms, so this extends an existing model rather than starting a new one.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval January 27, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No number of showrooms, revenue or investment is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no target count or revenue for large-format franchise stores, so their share of sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the response received by the Company from prospective business partners for establishing large format franchisee showrooms has been very encouraging."
+     }
+    ],
+    "watch": "No signed franchise agreements or openings are reported, so it is not yet clear the interest will turn into stores."
+   },
+   {
+    "name": "Gold mining in the Republic of Chad (PCJ Mining SARL)",
+    "kind": "business_line",
+    "what": "A subsidiary incorporated PCJ Mining SARL in Chad to extract precious metal ores. The Chad mining ministry granted it a one-year, renewable licence for semi-mechanized artisanal gold mining. The company describes this as a chance to explore mining and possibly integrate backward into its own raw material. The entity had not started operations by the end of FY2025-26.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Incorporated February 2026; mining licence announced April 28, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Paid-up capital is stated as 10,00,000 CFA francs and turnover as nil. The documents disagree on ownership: F015 calls PCJ Gems & Jewellery a wholly-owned subsidiary, while the BRSR shows the company holding 51.02% of it and an effective 33.67% of PCJ Mining SARL.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No reserves, output, investment or revenue target is given, and the operation is yet to commence, so its share of sales cannot be sized.",
+    "earnings_effect": "Not stated. The entity had not commenced business operations during FY2025-26.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "PCJ Mining SARL has been granted license for semi-mechanized artisanal mining of gold by the Ministry of Petroleum, Mining and Oil Geology, Republic of Chad for a period of one year which may be further renewed in accordance with the applicable laws."
+     },
+     {
+      "doc": "R1",
+      "quote": "It was incorporated in Republic of Chad by PCJ Gems & Jewellery Limited during the year under review and is authorized to carry on the business of extraction of precious metal ores."
+     }
+    ],
+    "watch": "The licence covers only one year, operations have not started, nothing has been disclosed about deposits or spending, and the company has no prior mining experience."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-19",
+    "kind": "mou",
+    "with": "CM YUVA Mission, Department of MSME and Export Promotion, Government of Uttar Pradesh",
+    "what": "MoU for entrepreneurship development and employment generation, following onboarding as a franchise brand on the CM-YUVA portal",
+    "opens": "A franchise channel of goldsmith entrepreneurs in rural and semi-urban Uttar Pradesh, targeting 1,000 retail franchise units",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "the Company has entered into a Memorandum of Understanding with CM YUVA Mission under Department of MSME and Export Promotion, Government of Uttar Pradesh for Entrepreneurship Development & Employment Generation on December 19, 2025"
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "mou",
+    "with": "National Skill Development Corporation (Ministry of Skill Development & Entrepreneurship, Government of India)",
+    "what": "Selected as the lead Industry/Franchise Partner for the gems and jewellery sector under NSDC's entrepreneurship drive",
+    "opens": "A nationwide pool of up to 2,00,000 micro-entrepreneurs under the PC Jeweller brand over five years, plus skilled artisans",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "This will provide the Company an opportunity to expand its retail presence as well as contribute to the society by employment generation, entrepreneurship development and local economic growth through a nationwide network of entrepreneurs."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "licence",
+    "with": "Ministry of Petroleum, Mining and Oil Geology, Republic of Chad",
+    "what": "One-year, renewable licence for semi-mechanized artisanal gold mining granted to PCJ Mining SARL",
+    "opens": "Gold mining and possible vertical integration",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "This will give the Group an opportunity to explore mining and possibly creating potential vertical integration prospects as well."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher gold prices lifted the value of jewellery demand while volumes fell. The company says its gold stock, carried at FIFO cost, is valued well below current market prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Company’s exposure to commodities has been calculated at FIFO basis whereas the current market price of gold and silver are considerably higher than the same."
+   },
+   {
+    "condition": "High gold prices are leading consumers to buy fewer grams and rely more on exchange schemes.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "consumers moderated purchase volumes and increasingly relied on exchange schemes to manage affordability."
+   },
+   {
+    "condition": "Jewellery buying continues to shift towards organised, branded retailers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The shift towards organised and branded jewellery retailing continues to gain momentum, supported by greater consumer awareness of purity, certification, transparent pricing and reliable exchange policies."
+   },
+   {
+    "condition": "Mandatory hallmarking has been extended to 380 districts.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "taking the total number of districts covered under mandatory hallmarking to 380."
+   },
+   {
+    "condition": "Government programmes are promoting franchise-led entrepreneurship in jewellery.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Policy support for skill development and entrepreneurship is also gaining momentum"
+   }
+  ],
+  "summary": "PC Jeweller is a domestic jewellery retailer recovering from distress. Sales for the four quarters to September 2026 were ₹3,733 crore, up 29%. It completed repayment of all 14 consortium banks by September 25, 2026, raised ₹520 crore through a QIP in December 2026, and in Q2 FY27 began recovering old export receivables, with about ₹142 crore received. What is genuinely new is mostly at the announcement stage. The main item is a franchise channel built through government entrepreneurship schemes: 1,000 targeted units under Uttar Pradesh's CM-YUVA and up to 2,00,000 micro-entrepreneurs under the NSDC MoU, plus planned large-format franchise showrooms. The other is a gold-mining licence in Chad held by a step-down subsidiary that has not started operations. None of these has reported revenue, units opened, investment or margins, so their potential share of sales cannot be sized from the documents. The nearer-term earnings changes come from the balance sheet: the company says being debt-free will save interest cost. No call transcript was provided, so management commentary on franchise economics is not available.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,761 @@
+{
+ "symbol": "BLISSGVS",
+ "stamp": "decd97972199777ad18b18059f93005c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:35",
+ "usage": {
+  "input": 107260,
+  "output": 8416,
+  "seconds": 68
+ },
+ "cost_usd": 0.59736,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1074.0,
+   "sales_prev_ttm_cr": 859.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 313.0,
+   "sales_growth_latest_quarter": 0.2827868852459017,
+   "opm_pct": 26.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 681
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — Bliss GVS Pharma Limited has informed the Exchange that Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we would like to inform you that Bliss GVS International PTE Ltd , Singapore, a wholly owned subsidiary of Bliss GVS Pharma Limited ( the Company ), has incorporated a wholly owned subsidiary namely Theralife Pharma Ltd , Nairobi, Kenya.",
+    "doc_id": "106454310",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Board meeting held on December 23, 2025.",
+    "doc_id": "106475003",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Appointment — Appointment of Mr Narsimha Shibroor Kamath as Managing Director & CEO of the company w.e.f. December 23, 2025.",
+    "doc_id": "106475263",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we would like to inform you that Bliss GVS International PTE Ltd , Singapore, a wholly owned subsidiary of Bliss GVS Pharma Limited ( the Company ), has incorporated a wholly owned subsidiary namely THERALIFE PHARMA RDC PRIVATE LIMITED , Kinshasa Gombe, Democratic Republic of the Congo'.",
+    "doc_id": "106508488",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — The Board Meeting of Bliss GVS Pharma Limited ( the Company ) was held today i.e. Tuesday, February 10, 2026, at the registered office has considered and approved the following matter(s) amongst others:1. Approved the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and nine months ended December 31, 2025. A copy of unaudited Standalone and Consolidated Financ",
+    "doc_id": "106528069",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — the contact details of KMPs for reporting of Material Events to Stock Exchanges.",
+    "doc_id": "106528350",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Grant of Options under Bliss GVS Pharma Limited Employee Stock Options Plan 2019'.",
+    "doc_id": "106528357",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mrs Shruti Vishal Rao as Executive Director of the company w.e.f. close of business of February 10, 2026.",
+    "doc_id": "106528628",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mrs Vibha Gagan Sharma as Executive Director of the company w.e.f. close of business hours of February 10, 2026.",
+    "doc_id": "106528629",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Appointment — Appointment of Mr. Pralay Roy as Other of the company w.e.f. February 12, 2026.",
+    "doc_id": "106532542",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106533310",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — the communication to the shareholders regarding tax deduction on the interim dividend declared on February 10, 2026.",
+    "doc_id": "106538387",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Outcome of Board Meeting — We would like to inform you that, based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company has approved and passed the resolutions by circulation on April 03, 2026 as enclosed.",
+    "doc_id": "106579412",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Appointment — Appointment of Mr Mr. Vijayanarayanan Mahadevan as Non- Executive Independent Director of the company w.e.f. April 03, 2026.",
+    "doc_id": "106579415",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Appointment — Appointment of Mr Deepak Rameshchandra Shah as Non- Executive Independent Director of the company w.e.f. April 03, 2026.",
+    "doc_id": "106579416",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Bliss GVS Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619521",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Grant of Options under Bliss GVS Pharma Limited Employee Stock Options Plan 2019",
+    "doc_id": "106619590",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Bliss GVS Pharma Limited has informed the Exchange that the Board has approved the Final Dividend for the FY 2025-2026.",
+    "doc_id": "106619605",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106619606",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Bliss GVS Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619621",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106638263",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 23, 2026.",
+    "doc_id": "106638269",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106638274",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Public Announcement-Open Offer — SBI Capital Markets Limited (Manager to the Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Bliss GVS Pharma Limited under Regulation 3(1) and Regulation 4 read with Regulation 13(1), Regulation 14 and Regulation 15(1) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 ",
+    "doc_id": "106638742",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Mr. Santosh Parab (DIN: 01622988) has completed his second and final term as an Independent Director. Consequently, he ceased to be a Director of the Company with effect from the close of business hours on May 25, 2026, and shall also cease to be a member of the Committees with effect from the same date.",
+    "doc_id": "106639814",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106645413",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'a copy of newspaper publication regarding the Detailed Public Statement in connection with the Open Offer made to the public shareholders of the Company'.",
+    "doc_id": "106651518",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Public Announcement-Open Offer — SBI Capital Markets Limited (Manager to the Open Offer) has submitted to the Exchange a copy of Detailed Public Statement in terms of Regulation 3(1) and Regulation 4 read with Regulation 13(4), Regulation 15(2) and other applicable Regulations of The Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, to the Public Shareholders o",
+    "doc_id": "106652153",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Public Announcement-Open Offer — SBI Capital Markets Limited has Submitted to the Exchange a copy of newspaper publication regarding the Detailed Public Statement in connection with the Open Offer made to the public shareholders of the Company.",
+    "doc_id": "106652160",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Intimation of WHO-GMP Compliance of Manufacturing Facility located at Survey No. 43 & 44, Vevoor Village, Palghar (East).",
+    "doc_id": "106652831",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Submission Of Draft Letter Of Offer In Relation To The Open Offer Made To The Public Shareholders Of Bliss GVS Pharma Limited Under The SEBI (Substantial Acquisition Of Shares And Takeovers) Regulations, 2011",
+    "doc_id": "106659090",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'the communication sent to shareholders regarding Intimation of Tax Deduction on Dividend.'.",
+    "doc_id": "106668357",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Please find enclosed herewith the intimation for the Book Closure for the purpose of 41st Annual General Meeting of the Company.'.",
+    "doc_id": "106671379",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 03, 2026.",
+    "doc_id": "106686201",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Appointment of Mr Santosh Parab as Non- Executive Director of the company w.e.f. July 03, 2026.",
+    "doc_id": "106686204",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Appointment of Mr Rahul Adakmol as Chief Executive Officer of the company w.e.f. July 15, 2026.",
+    "doc_id": "106686205",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation — Resignation of Mr Narsimha Shibroor Kamath as Chief Executive Officer of the company w.e.f. July 14, 2026.",
+    "doc_id": "106686206",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106686252",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Contact details of KMPs for reporting of Material Events to Stock Exchanges'.",
+    "doc_id": "106698469",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "General Updates — Addendum to Public Announcement and Detailed Public Statement for the Open Offer made by Anupam Rasayan Limited, the acquirer for the addition of PAC.",
+    "doc_id": "106702889",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Public Announcement-Open Offer — SBI Capital Markets Limited has informed to the Exchange about Addendum to Public Announcement and Detailed Public Statement for the Open Offer made by Anupam Rasayan Limited, the acquirer for the addition of PAC",
+    "doc_id": "106703208",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — SBI Capital Markets Ltd has Submitted to the Exchange a copy of letter of offer.",
+    "doc_id": "106705560",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Letter of Offer dated July 18, 2026 received from SBI Capital Markets Limited, the manager to the Open Offer appointed by Anupam Rasayan India Limited along with PAC'.",
+    "doc_id": "106705624",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'the intimation of recommendations by the Committee of Independent Directors pursuant to Regulation 26(7) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 on Open Offer made by the Anupam Rasayan India Limited together with PAC to the Public Shareholders of the Bliss GVS Pharma Limited.'",
+    "doc_id": "106707037",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — '' Notice to Shareholders w.r.t. transfer of unclaimed Final Dividend 2018-2019 and its Corresponding Shares to Investor Education and Protection Fund (IEPF) Authority\".",
+    "doc_id": "106707847",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Cessation — Cessation of Mr. Sachin Saboo as Other of the company w.e.f. July 24, 2026.",
+    "doc_id": "106710419",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106710424",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — SBI Capital Markets Ltd has submitted to the Exchange a copy of pre-offer advertisement in accordance with Regulation 18(7) of the SEBI (SAST) Regulations, 2011, as amended, and corrigendum to the detailed public statement for the attention of the public shareholders of the company.",
+    "doc_id": "106711951",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Bliss GVS Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026 along with the Limited Review Report and the draft of the Postal Ballot Notice seeking the approval of members of the Company for the appointment of Mr. Santosh Parab (DIN: 01622988) as a Director of the Company in the capacity of Non-Executive Non-Independent Director of the Company.",
+    "doc_id": "106740112",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates regarding grant of options under Bliss GVS Pharma Limited - Employee Stock Options Plan 2019.",
+    "doc_id": "106740192",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — SBI Capital Markets Ltd has submitted to the Exchange a copy of Post offer advertisement in accordance with Regulation 18(12) of the SEBI (SAST) Regulations, 2011, as amended, for the attention of the public shareholders of the company.",
+    "doc_id": "106766106",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026 relating to the consummation of the transaction contemplated in the share purchase agreement dated May 23, 2026",
+    "doc_id": "106799019",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — change in Management pursuant to the Change in Control of the Company.",
+    "doc_id": "106799029",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of the 2nd Board Meeting held on September 28, 2026 at shorter Notice regarding re-classification from the \"Promoter and Promoter Group\" category to the \"public\" category.",
+    "doc_id": "106799036",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106799887",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026.",
+    "doc_id": "106805549",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Disclosure Submitted to Stock Exchanges on September 28, 2026 under Regulation 31A(10) of the SEBI Listing Regulations in relation to re-classification from the promoter and promoter group category to the public category. '.",
+    "doc_id": "106817665",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Bliss GVS Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834799",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — the outcome of Nomination and Remuneration Committee meeting held today i.e. on October 29, 2026, the members has granted 2,95,000 stock options under Bliss GVS Pharma Limited - Employee Stock Option Plan 2019.",
+    "doc_id": "106834813",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation under Regulations 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Grant of Marketing Authorisation from MHRA, UK for Mesalazine 1g Suppositories'.",
+    "doc_id": "106844769",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106850535",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106869890",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals for Eudra Good Manufacturing Practice (EU GMP) compliance for Company s Manufacturing Facility at Palghar, Maharashtra, India",
+    "doc_id": "106875931",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bliss GVS Pharma makes and exports finished medicines. It is best known for suppositories and pessaries, and it also makes tablets, capsules, dry syrups, sachets, creams, ointments and gels. It sells mainly through distributors in more than 60 countries, and Sub-Saharan Africa is its largest market, at 'more than 80% of our sales volume'. Of FY2025-26 consolidated revenue of ₹927 crore, the annual report's regional chart appears to put about ₹670 crore (72%) in Africa, ₹125 crore in Europe, ₹82 crore in Asia, ₹31 crore in North America, and smaller amounts in Central/South America and Oceania. It reports no other segment split. Since September 28, 2026, Anupam Rasayan India Limited and Mates Visa Consultancy have controlled the company as its new promoters, after buying shares from the founders and making an open offer.",
+  "new": [
+   {
+    "name": "Semi-solid (creams, ointments, gels) plant at Vevoor with EU GMP approval",
+    "kind": "capacity",
+    "what": "The company commissioned a semi-solid plant at Vevoor, Palghar in 2025 and kept building it out in FY2025-26. The annual report lists Unit 4 at Vevoor with capacity of 200 million units a year of ointments, creams and gels. In November 2026 the Vevoor site received EU GMP certification from Portugal's regulator for tablet and semi-solid dosage forms, and earlier in 2026 it passed a WHO-GMP inspection. The EU approval lets the company supply these dosage forms to regulated European markets from this site, beyond its traditional suppository base.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plant commissioned in 2025; EU GMP certificate disclosed 2026-11-24",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 69,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹69 crore capex is a combined figure covering both the Vevoor semi-solid facility and the suppository/pessary expansion at Unit 2. The documents do not split it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (200 million units a year at Unit 4) but no revenue, pricing or target for semi-solids, so its share of the ₹1,074 crore trailing sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Commissioned a state-of-the-art semi-solid plant at Vevoor, marking a key step in our growth strategy."
+     },
+     {
+      "doc": "R1",
+      "quote": "In parallel, we continued to scale our manufacturing capabilities, with significant progress in our semi-solid manufacturing facility at Vevoor, Palghar, alongside the expansion of suppositories and pessaries manufacturing at Unit 2."
+     },
+     {
+      "doc": "F062",
+      "quote": "has received certificate of Eudra Good Manufacturing Practice (EU GMP) Compliance from the National Authority of Medicines and Health Products, Portugal, being the Regulatory Authority of Portugal, for tablet and semi-solid dosage forms."
+     }
+    ],
+    "watch": "No revenue from semi-solids has been disclosed, so it is unproven whether the new capacity and approvals will turn into material sales."
+   },
+   {
+    "name": "Push into regulated markets (Europe, UK, US, Canada)",
+    "kind": "geography",
+    "what": "Management says its business in the United States, Canada and Europe grew further, supported by a growing list of approved products. It says more of its products are now being sold commercially in the US and Canada. In November 2026 its UK subsidiary, Asterisk Lifesciences, won a UK MHRA marketing authorisation for Mesalazine 1g suppositories. The Palghar suppository facility also received a fresh EU GMP certificate in December 2026. These markets diversify the company away from its heavy dependence on Africa.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing. Approvals in these markets build on earlier US FDA and EU GMP certifications; the latest UK approval came on 2026-11-04.",
+    "numbers": {
+     "revenue_cr": 156,
+     "revenue_period": "FY2025-26 (Europe about ₹125.4 crore plus North America about ₹30.6 crore)",
+     "share_of_sales_pct": 16.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "North America accounts for 36% of the global pharmaceutical market in 2025 (industry figure)"
+    },
+    "numbers_note": "The regional figures come from an unlabelled chart in the annual report: ₹ Mn 6,698 / 1,254 / 130 / 65 / 306 / 818, which add up to the ₹9,271 Mn revenue. Matching them to Africa / Europe / Central-South America / Oceania / North America / Asia follows the order of the labels. The Europe figure also includes non-regulated countries such as Georgia.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Europe and North America together were about ₹156 crore of ₹927 crore in FY2025-26 (about 17%). New approvals such as the MHRA licence and the EU GMP certificates support growth, but the company gives no target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "and Europe expanded further, supported by a growing portfolio of approved products and strong customer partnerships."
+     },
+     {
+      "doc": "R1",
+      "quote": "As a result, an increasing number of products from our portfolio are being successfully commercialised in markets such as the United States and Canada."
+     },
+     {
+      "doc": "F060",
+      "quote": "has obtained marketing authorization from the Medicines & Healthcare products Regulatory Agency (MHRA) for Mesalazine 1g Suppositories."
+     }
+    ],
+    "watch": "The regional split depends on reading an unlabelled chart, and the company does not report growth or margins for regulated markets."
+   },
+   {
+    "name": "Own operations in Kenya and the Democratic Republic of the Congo (Theralife subsidiaries)",
+    "kind": "geography",
+    "what": "Through its Singapore subsidiary, the company set up Theralife Pharma Ltd in Nairobi, Kenya in November 2025 and Theralife Pharma RDC in Kinshasa, DRC in January 2026. Management describes the start of its own operations in Kenya as a significant step towards serving key Sub-Saharan markets directly. In the same period it sold its 51% stake in Greenlife Bliss Healthcare and divested Bliss GVS Healthcare in Nairobi, so this is a reshaping of its African front end.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Kenya subsidiary from 2025-11-25; DRC subsidiary from 2026-01-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filings state the share capital as 1,000 shares of KES 100 for Kenya and USD 1,000 for the DRC. No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for these subsidiaries. Africa as a whole is already about 72% of sales, so this mainly changes how the company reaches existing markets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In emerging markets, the commencement of our own operations in Kenya represents a significant step in deepening our presence in Sub-Saharan Africa."
+     },
+     {
+      "doc": "F001",
+      "quote": "has incorporated a wholly owned subsidiary namely “Theralife Pharma Ltd”, Nairobi, Kenya."
+     },
+     {
+      "doc": "F004",
+      "quote": "has incorporated a wholly owned subsidiary namely “THERALIFE PHARMA RDC PRIVATE LIMITED”, Kinshasa – Gombe, Democratic Republic of the Congo."
+     }
+    ],
+    "watch": "The new subsidiaries have no disclosed turnover, and going direct after divesting earlier African ventures is unproven."
+   },
+   {
+    "name": "Suppository and pessary capacity expansion at Unit 2, Palghar",
+    "kind": "capacity",
+    "what": "The company expanded its suppository and pessary facility at Unit 2, Palghar in 2026. The annual report lists capacity of 380 million units a year at Unit 2 and 576 million units a year at Unit 3. Management describes the expansion as targeted at escalating global demand. This adds more of the company's core product rather than anything new.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "2026 (listed as a 2026 milestone)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Part of the combined ₹69 crore capex shared with the Vevoor semi-solid plant; the documents do not split it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give neither the revenue share of suppositories nor the capacity added, so the expansion cannot be sized against sales.",
+    "earnings_effect": "Management credits improved capacity utilisation, along with operational efficiencies, for the FY2025-26 EBITDA margin of 18%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Expansion of new state of the art suppositories and Pessaries facility in Unit 2, Palghar, India"
+     },
+     {
+      "doc": "R1",
+      "quote": "Capacity Expansion on Suppository: To support escalating global demand, the company is executing targeted capacity expansion on suppository lines across its advanced manufacturing facilities."
+     }
+    ],
+    "watch": "Demand is concentrated in Sub-Saharan Africa, so extra capacity depends on that region's buying and on currency conditions there."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-28",
+    "kind": "acquisition",
+    "with": "Anupam Rasayan India Limited (with Mates Visa Consultancy Private Limited as person acting in concert)",
+    "what": "Under a share purchase agreement dated May 23, 2026 with the founding promoters and some public shareholders, followed by an open offer for up to 26% of shares at ₹299 each, Anupam Rasayan acquired control of the company and became its promoter.",
+    "opens": "A new controlling shareholder. The documents state nothing about business plans or synergies.",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "Anupam Rasayan India Limited and Mates Visa Consultancy Private Limited acquired control of Bliss GVS Pharma Limited (“Company”) and classified as Promoters of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising trade protectionism, tariffs and stricter import rules in export markets",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Increased trade protectionism, higher tariffs and stringent import regulations are creating uncertainty for exporters."
+   },
+   {
+    "condition": "Sub-Saharan Africa, the company's main market, is expected to keep growing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Further, growth in sub-Saharan Africa is projected at 4.3% in CY 2026, supported by macroeconomic stabilisation and structural reform initiatives in primary economies."
+   },
+   {
+    "condition": "Pricing pressure and buyer consolidation in generic export markets",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Pricing pressure and consolidation among buyers in major export markets are impacting margins in the generics segment."
+   },
+   {
+    "condition": "Proposed India–EU free trade agreement",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "A proposed Free Trade Agreement between India and the European Union is likely to enhance market access for pharmaceuticals and medical devices"
+   },
+   {
+    "condition": "West Asia tensions disrupting energy and trade flows",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Geopolitical tensions in West Asia continue to disrupt global energy supply chains and trade flows, fuelling inflationary pressures."
+   }
+  ],
+  "summary": "Bliss GVS remains a suppository-led exporter of medicines that depends heavily on Sub-Saharan Africa, and little about it is new to the company. The most new-looking items are four. First, a semi-solid (cream, ointment and gel) plant at Vevoor, commissioned in 2025, which won EU GMP approval for tablets and semi-solids in November 2026. Second, a steady push into regulated markets: Europe and North America appear to have been about ₹156 crore, or 17%, of FY2025-26 revenue of ₹927 crore, helped by approvals such as a new UK licence for Mesalazine suppositories. Third, new subsidiaries in Kenya and the DRC to serve Africa directly. Fourth, more suppository capacity at Unit 2, with the expansion and the semi-solid plant together costing about ₹69 crore. None of these has a stated revenue, target or order book, so apart from the regulated-market share their future size cannot be judged from the documents. Sales grew 25% to ₹1,074 crore over the last four quarters, and the latest quarter's operating margin of 26% is well above the FY2025-26 EBITDA margin of 18%; the documents do not tie this improvement to any of the new items. Separately, Anupam Rasayan India took control of the company on September 28, 2026, but the filings say nothing about what it plans to change.",
+  "nothing_new_because": null
+ }
+}

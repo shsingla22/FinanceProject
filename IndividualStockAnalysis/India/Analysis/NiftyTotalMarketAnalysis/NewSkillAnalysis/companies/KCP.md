@@ -77,7 +77,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Lower international sugar prices and higher raw material costs impacted profitability; however, the business continues to maintain strong operational fundamentals and remains well positioned for long-term growth.”
 - *annual report, year to 31 Mar 2026* — “The competition from the unorganised sectors continued to put pressure on the business margins.”
 
-**Across the industry** (Cement & Cement Products): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cement & Cement Products): of the 19 other companies read, 95% have a condition working for them that is at least moderate.
 
 ## Management
 

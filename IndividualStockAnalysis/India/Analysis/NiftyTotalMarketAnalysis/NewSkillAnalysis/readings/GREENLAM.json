@@ -1,0 +1,545 @@
+{
+ "symbol": "GREENLAM",
+ "stamp": "7661cba47953ffdb72e319d690795225",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:45",
+ "usage": {
+  "input": 90648,
+  "output": 10625,
+  "seconds": 85
+ },
+ "cost_usd": 0.575092,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3236.0,
+   "sales_prev_ttm_cr": 2766.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 875.0,
+   "sales_growth_latest_quarter": 0.08292079207920788,
+   "opm_pct": 10.0,
+   "industry": "Plywood Boards/ Laminates",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 783
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858715",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747087",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106658817",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517639",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447378",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-07",
+    "title": "Investor presentation",
+    "doc_id": "106852729",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732038",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Receipt of export excellence award.",
+    "doc_id": "106447398",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Greenlam Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511913",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Senior Management Personnels of the Company",
+    "doc_id": "106511958",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release for Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106512007",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106512047",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — appointment of Mr. Puneet Sharma as Chief Revenue Officer (India Business) in the category of Senior Management Personnel of the Company w.e.f. February 09, 2026.",
+    "doc_id": "106526730",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548672",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106580892",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Greenlam Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636804",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106636913",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636933",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release for the Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106636988",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation — Resignation of Mr Prashant Prakash Srivastava as Other of the company w.e.f. May 30, 2026.",
+    "doc_id": "106649500",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649581",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — a letter sent to those shareholders whose e-mail addresses are not registered, with providing the weblink of Company s website from where the Integrated Annual Report and Notice of 13th Annual General Meeting for the FY 2025-26 can be accessed.",
+    "doc_id": "106690382",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106716035",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Greenlam Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731661",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release\".",
+    "doc_id": "106732021",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Acquisition in Bhadla Minigrid Solar 4 Private Limited, a special purpose vehicle established for owning and operating a captive power plant.",
+    "doc_id": "106770160",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Mr Nishit Bansal as Chief Human Resources Officer of the company w.e.f. September 22, 2026.",
+    "doc_id": "106787135",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803723",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Intimation regarding receipt of Show Cause Notice",
+    "doc_id": "106837183",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates -Update on Show Case Notice",
+    "doc_id": "106844766",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Greenlam Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847278",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release for Q2 FY27 Results\".",
+    "doc_id": "106847623",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Greenlam Industries makes decorative surfaces and panels for homes, offices, furniture makers and contractors, selling in India and in more than 120 countries. Laminates & Allied (high-pressure laminates, compact panels and exterior cladding) is the core business. In Q2 FY27 it had ₹658 crore of the ₹875 crore consolidated revenue, about 75%. Plywood & Allied (plywood, decorative veneer, engineered wood floors and doors) had ₹110 crore, about 13%. Panel & Allied (plain, pre-laminated and moisture-resistant chipboard) had ₹107 crore, about 12%. Management cut its FY27 consolidated revenue growth guidance to 16–18% from 18–20% after laminates did not grow in Q2.",
+  "new": [
+   {
+    "name": "Chipboard (particle board) business at Naidupeta",
+    "kind": "business_line",
+    "what": "Greenlam began commercial operations of a fully automated chipboard plant at Naidupeta, Andhra Pradesh in 2024-25. The plant has an annual capacity of 292,380 cubic metres and makes plain, pre-laminated and high-moisture-resistant boards. In about 18 months the business has reached ₹107 crore of revenue a quarter, and it has now been EBITDA positive for two consecutive quarters. It is the company's newest and fastest-growing segment.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commercial operations commenced in 2024-25; FY26 was the first full year of operation.",
+    "numbers": {
+     "revenue_cr": 107.0,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹201.6 crore; FY26: ₹213 crore)",
+     "share_of_sales_pct": 12.2,
+     "growth_pct": 123.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 70% capacity utilisation for FY27. An 18–20% EBITDA margin at full capacity and a better mix, with optimum utilisation expected in FY29.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹107.0 crore of ₹875.2 crore in Q2 FY27. Segment capital employed is ₹768.8 crore. The documents do not state the total project capex.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "H1 FY27 revenue was ₹201.6 crore at 61% utilisation. Full use of the 292,380 CBM capacity at the H1 realisation of ₹22,673 per CBM works out to about ₹660 crore a year, roughly 20% of the ₹3,236 crore trailing sales.",
+    "earnings_effect": "The segment has moved from losses (FY26 EBITDA loss of ₹23 crore) to a pre-forex EBITDA of ₹8.7 crore in Q2 FY27, an 8.1% margin. That is still below the group's 9.9%. FY26 profit was depressed by this unit's operating losses and by its interest and depreciation. Management says the margin can reach 18–20% at full utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the chipboard business too, again, we did reasonably well there too. We crossed INR100 crores revenue, INR107 crores exactly."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I can say that on a full capacity utilization on a better product mix, it can achieve a margin of 18%, 20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "On chipboard, we are right now in the highest cost environment situation."
+     }
+    ],
+    "watch": "Utilisation has stayed at 61% for two quarters, and margins depend on cost conditions and on competition from other recently added organised capacity."
+   },
+   {
+    "name": "High-moisture-resistant (HMR) chipboard and value-added pre-lam range",
+    "kind": "product",
+    "what": "Greenlam launched a high-moisture-resistant grade of chipboard, which management says was earlier not widely available in the Indian market. It has also added matching edge bands and plans more premium products for this category. HMR boards sell at a higher realisation per cubic metre than plain board. This is part of the push to raise the value mix of the chipboard business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q3 FY26 per T3 and T4. T2 refers to Q4 of the last year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pre-lam is about 45–50% of chipboard volume and is moving up. The ambition is to laminate nearly 100% of production.",
+     "market": null
+    },
+    "numbers_note": "HMR is stated only as 15–20% of the Panel & Allied segment. No rupee figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At 15–20% of the ₹107 crore quarterly chipboard revenue, HMR is about ₹16–21 crore a quarter, roughly 2% of company sales. It would grow with the chipboard business.",
+    "earnings_effect": "Realisation per cubic metre is higher than for plain board. This helped chipboard realisation rise 24% year on year in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of HMR, it's in the range of around 15%-20%. We don't give the exact detail, but it's in the range of 15%-20%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Now 2 or 3 companies have launched that, where the realization per cubic meter is higher than the plain board."
+     }
+    ],
+    "watch": "Competitors have launched similar boards, so any premium may narrow."
+   },
+   {
+    "name": "Plywood business (Tindivanam plant) and its new regional markets",
+    "kind": "business_line",
+    "what": "The greenfield plywood plant at Tindivanam, Tamil Nadu has 18.9 million sq m of annual capacity and began operating in 2023-24. It sells under the Mikasa brand. The business started in South India, added Western India about a year ago and entered Eastern India early in FY27. Plywood volumes grew 23% in Q2 FY27, but utilisation is only 46% and the plywood line is still loss-making.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercial operations commenced in 2023-24. Management says it has been in the market for nearly three years.",
+    "numbers": {
+     "revenue_cr": 110.2,
+     "revenue_period": "Q2 FY27, whole Plywood & Allied segment",
+     "share_of_sales_pct": 12.6,
+     "growth_pct": 7.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full capacity utilisation around FY 2029. The single plant can reach about ₹450 crore of plywood revenue. Plywood EBITDA of about 8–8.5% needs 80–90% utilisation.",
+     "market": null
+    },
+    "numbers_note": "The revenue figure includes decorative veneer, engineered floors and engineered doors. Plywood revenue alone is not stated; Q2 plywood sales were 1.94 million sq m at ₹257 per sq m. The targets have slipped: in June 2026 (T3) management expected near-full utilisation by FY28 and EBITDA breakeven in FY27, while the latest call (T1) points to FY29.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ceiling of about ₹450 crore of plywood revenue from the existing plant is about 14% of the ₹3,236 crore trailing sales. It would be a smaller share if the rest of the company keeps growing, and management says it needs a second plant to target ₹1,000 crore.",
+    "earnings_effect": "Plywood & Allied lost ₹1.4 crore at the pre-forex EBITDA level in Q2 FY27, against ₹3.9 crore a year earlier. Veneer, floors and doors are now EBITDA positive; plywood still makes a small loss.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Because with this plant, we can go up to about INR450 crores of revenue in plywood on the current pricing and the current mix."
+     },
+     {
+      "doc": "T1",
+      "quote": "Currently, we are meaningfully present in South India. We added Western India about a year back, and East market we started in the early part of this financial year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, INR20, which will be close to around 8%, 8.5% EBITDA."
+     }
+    ],
+    "watch": "The ramp-up has repeatedly been slower than guided, and management calls one plant subscale for a pan-India business."
+   },
+   {
+    "name": "Tier-two (mid-segment) plywood brand for South India",
+    "kind": "customer_class",
+    "what": "In October 2026 Greenlam added a tier-two plywood brand for the South Indian market. Until then it had sold only premium plywood, and regional and national competitors are active in this segment. This reverses the stance taken in the June and August 2026 calls, when management said it would stay in the premium segment. An earlier step was the soft launch of a lower variant, BWP+, at the end of Q3 FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects it to help improve plywood plant utilisation.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume figure for the tier-two brand. It shares the ₹450 crore plywood ceiling of the existing plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We were only playing in the premium segment of the market, and in the month of October, we've added the tier two brand for South India market."
+     },
+     {
+      "doc": "T2",
+      "quote": "In terms of strategy, we want to focus right now on the segment which we have rather than moving on to the another segment."
+     }
+    ],
+    "watch": "A lower-priced brand may lift volumes but could weigh on plywood realisation and on the premium brand's positioning."
+   },
+   {
+    "name": "Two new laminate press lines at Naidupeta (2 million sheets)",
+    "kind": "capacity",
+    "what": "Greenlam is adding two laminate press lines at its existing Andhra Pradesh plant, raising laminate capacity by 2 million sheets from 24.52 million. Management says the output is aimed mainly at international, and specifically European, markets and at categories nearing full utilisation. Equipment orders have been placed, and commercial production is expected in Q4 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "About ₹375–400 crore of revenue from the two lines. Commercial production is expected in Q4 FY27.",
+     "market": null
+    },
+    "numbers_note": "The ₹70 crore is the FY27 capex earmarked for the laminate expansion.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹375–400 crore of revenue at full use is about 12% of the ₹3,236 crore trailing sales.",
+    "earnings_effect": "Not stated for the new lines. Management says the laminate business has historically earned about 16–17% EBITDA margins, against 12.0% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And these two lines of 2 million sheets and boards will generate about, in the range of Rs. 375 crores to Rs. 400 crores of revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "and our capex for the year is budgeted around INR130 crores, INR135 crores, which includes INR70 crores towards the laminate expansion."
+     }
+    ],
+    "watch": "Existing laminate lines ran at only 79% utilisation and volumes fell 12% in Q2 FY27, so filling the new lines depends on export demand and logistics improving."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-04",
+    "kind": "acquisition",
+    "with": "Bhadla Minigrid Solar 4 Private Limited",
+    "what": "Agreements to acquire a 26% equity stake (20,65,001 shares) in a special purpose vehicle that owns and operates a captive power plant.",
+    "opens": "Captive renewable power supply under the electricity rules for captive consumption. It does not open a new business line.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "we wish to inform that the Company has entered into agreements for acquisition of 20,65,001 equity shares, constituting 26% of the equity share capital of Bhadla Minigrid Solar 4 Private Limited, a special purpose vehicle established for owning and operating a captive power plant"
+   },
+   {
+    "date": "2026-04-06",
+    "kind": "acquisition",
+    "with": "Local shareholders of PT. Greenlam Indo Pacific (Indonesia)",
+    "what": "The Singapore and Malaysia subsidiaries bought the remaining 33% local stake, making the Indonesian company a wholly owned step-down subsidiary.",
+    "opens": "Full ownership of an existing Indonesian subsidiary. It does not open a new market.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "have jointly acquired the entire 33% local shareholding of PT. Greenlam Indo Pacific, a subsidiary of Singapore Subsidiary in Indonesia"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has caused container and vessel shortages, very high freight costs and longer transit times, which delayed laminate exports.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In the export, as we already mentioned, that we have faced challenges in terms of availability of containers, ships, and the freight cost extremely high in that and longer transit period."
+   },
+   {
+    "condition": "Chemical prices, about one-third of raw materials, have swung sharply. The company raised prices and then partly rolled them back, and Q2 gross margin fell 310 bps.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Overall, on a net basis, we have passed on 7% to 8% of the price hikes."
+   },
+   {
+    "condition": "European demand is not growing, but local European producers are struggling, which lets Indian exporters take share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But I think that's an opportunity to win market share versus the local European producers, which has been going on for several years."
+   },
+   {
+    "condition": "Quality Control Orders for furniture are expected to drive growth in organised particle board demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the particle board market is projected to undergo meaningful growth considering the QCO implementation for furniture manufacturing of furniture products in India."
+   },
+   {
+    "condition": "US tariffs on Indian laminates remove the cost advantage in the US. Management says the US is about 4–6% of export business.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "So, if you take a entire 50%, then the cost competitiveness is not there."
+   }
+  ],
+  "summary": "The genuinely new business at Greenlam is chipboard. The Naidupeta plant began in 2024-25 and is already ₹107 crore a quarter, about 12% of sales, growing 124% year on year and now modestly EBITDA positive. At full capacity it could be roughly a fifth of current sales, with a stated 18–20% margin by around FY29. Plywood is the second, older build-out. It is now in South, West and East India and has added a tier-two brand in October 2026, reversing earlier guidance, but it still makes small losses and its full-utilisation target has slipped to FY29. The existing plant caps plywood revenue at about ₹450 crore. Two laminate lines worth a stated ₹375–400 crore of revenue arrive in Q4 FY27, but that is more of the core business, and existing laminate lines ran at only 79% in a quarter when laminate revenue was flat and margins fell to 12%. The new businesses could lift group margins if utilisation rises, but both still earn below the laminate business, and the timelines have repeatedly moved out.",
+  "nothing_new_because": null
+ }
+}

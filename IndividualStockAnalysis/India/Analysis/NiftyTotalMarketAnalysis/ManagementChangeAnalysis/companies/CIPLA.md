@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## CIPLA — Cipla Ltd.
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CIPLA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,581.10 on 2025-10-29 (the close before) → ₹1,450.00 on 2026-11-26: **-8.3%**; Nifty 500 +0.6% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Umang Vohra** — Managing Director & Global Chief Executive Officer, in the seat since FY2017 per the filing.
@@ -59,11 +57,10 @@ The company's results while they held the seat (the year before they took it, to
 
 **Achin Gupta** — Managing Director & Global Chief Executive Officer. from: internal; experience: over two decades; qualifications: M Tech degree from IIT Delhi, specializing in Biochemical Engineering and Biotechnology and an MBA from IIM, Ahmedabad.
 
-The filing's own profile: “Achin Gupta has been serving as the Global Chief Operating Officer of the Company since February 2025. He joined Cipla in 2021 as the CEO of the One India business and has been an integral member of the Management Council. He has driven strong growth, expanded Cipla’s reach in chronic therapies and underserved geographies, and strengthened its core operations. Under his leadership, the India business delivered market-leading profitability, modernized its retail force, and introduced consumer-focused innovations. Achin also forged strategic global partnerships, positioning Cipla as a preferred innovation-led collaborator.”
+The filing's own profile: “Achin Gupta has been serving as the Global Chief Operating Officer of the Company since February 2025. He joined Cipla in 2021 as the CEO of the One India business and has been an integral member of the Management Council. He has driven strong growth, expanded Cipla’s reach in chronic therapies and underserved geographies, and strengthened its core operations. Under his leadership, the India business delivered market-leading profitability, modernized its retail force, and introduced consumer-focused innovations. Achin also forged strategic global partnerships, positioning Cipla as a preferred innovation-led collaborator. Achin holds a M Tech degree from IIT Delhi, specializing in Biochemical Engineering and Biotechnology and an MBA from IIM, Ahmedabad.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| MD & GCEO Designate | Cipla Limited (CIPLA) | 2026 | 2026 |
 | Global Chief Operating Officer | Cipla Limited (CIPLA) | 2025 | 2026 |
 | CEO of the One India business | Cipla Limited (CIPLA) | 2021 | — |
 

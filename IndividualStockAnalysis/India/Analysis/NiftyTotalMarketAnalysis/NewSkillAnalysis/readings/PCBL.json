@@ -1,0 +1,988 @@
+{
+ "symbol": "PCBL",
+ "stamp": "177507e944da65e8091d8d8a4e4207e5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:50:18",
+ "usage": {
+  "input": 99130,
+  "output": 15040,
+  "seconds": 116
+ },
+ "cost_usd": 0.6973199999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8859.0,
+   "sales_prev_ttm_cr": 8375.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2474.0,
+   "sales_growth_latest_quarter": 0.14325323475046203,
+   "opm_pct": 12.0,
+   "industry": "Carbon Black",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 502
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850417",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727166",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106612531",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526542",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839458",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715380",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106442204",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Submission of Certificate from Statutory Auditor in terms of Regulation 169(5) of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 ( ICDR Regulations )'.",
+    "doc_id": "106444493",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454328",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.for the month of November 2025",
+    "doc_id": "106464112",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Financial Results for the period ended 30th September 2025'.",
+    "doc_id": "106466820",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'PCBL(TN) Limited, a Wholly Owned Subsidiary of the Company is now certified with ISCC PLUS'.",
+    "doc_id": "106482742",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — change in Management. Intimation of appointment of Mr.",
+    "doc_id": "106487958",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106493116",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106510366",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Disclosure under Regulation 57 of SEBI (LODR) 2015 Regulations in the format as prescribed in SEBI Master Circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000103 dated July 11, 2025.'.",
+    "doc_id": "106513265",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — PCBL Chemical Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517455",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — financial result for the quarter and nine months ended 31st december,2025",
+    "doc_id": "106524247",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — Re-lodgement of Transfer Requests of Physical Shares.",
+    "doc_id": "106528315",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Intimation regarding the outcome of the meeting of the Fund Raising Committee of the Board of Directors of PCBL Chemical Limited (formerly known as PCBL Limited) ( Company ), pursuant to Regulations 30 and 51 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) w.r.t amendments to the debenture tr",
+    "doc_id": "106553119",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Re-lodgement of transfer requests of physical shares for the month of February, 2026'.",
+    "doc_id": "106556068",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Intimation regarding outcome of the meeting of the debenture holders of PCBL Chemical Limited pursuant to Regulation 51(2) of the SEBI LODR 2015, as amended w.r.t approval to the amendment to the debenture trust deed dated January 20, 2024 for deferring the testing of a financial covenant.",
+    "doc_id": "106557149",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Change in Management — change in Management-Appointment/Completion of tenure of Independent Woman Director of the Company",
+    "doc_id": "106569814",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Order issued by the Office of Assistant Commissioner, State Tax Bhagwanpur, Haridwar, Uttarakhand.",
+    "doc_id": "106570305",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Commencement of commercial production/operations — Commissioning of additional Brownfield capacity of 30,000 MT of Carbon Black by M/s PCBL (TN) Limited, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106570913",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of March,2026'.",
+    "doc_id": "106598150",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — PCBL Chemical Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605504",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Financial Results for the period ended 31-Mar-2026'.",
+    "doc_id": "106609965",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Annual Secretarial Compliance Report for FY 2025-26'.",
+    "doc_id": "106631940",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of April, 2026'.",
+    "doc_id": "106633177",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Change in Management — Change in Senior Management Personnel",
+    "doc_id": "106658948",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Capacity addition — Capacity addition by Commissioning of a new specialty production line with a gross capacity of 20,000 MTPA at its Mundra Plant in Gujarat",
+    "doc_id": "106661171",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the Month of May, 2026'.",
+    "doc_id": "106662286",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of June, 2026'.",
+    "doc_id": "106692323",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Cessation — Cessation of Mr RK Agarwal as Non- Executive Independent Director of the company w.e.f. July 25, 2026.",
+    "doc_id": "106711130",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — PCBL Chemical Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715185",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'financial results for the period ended 30-Jun-2026'.",
+    "doc_id": "106719649",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Order issued by the Office of Assistant Excise And Taxation Officer, Sonipat, Haryana",
+    "doc_id": "106720165",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — approval received under the Electronics Components Manufacturing Scheme (ECMS) for its Acetylene Black Project",
+    "doc_id": "106748273",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of July, 2026'.",
+    "doc_id": "106748527",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — Appointment of Mr. RohitMaindwal as Chief & Executive Director Specialty Blacks",
+    "doc_id": "106752318",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106756301",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106783470",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Disclosure under Regulations 30 and 51 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106784752",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Retirement — Retirement of Mr. Kaushik Mukherjee (FCS-5000) as the Company Secretary and Compliance Officer of the Company, at close of business hours of 30th September, 2026 on attaining superannuation.",
+    "doc_id": "106787412",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Mr. Ravi Varma as Company Secretary & Compliance Officer of the company w.e.f. October 01, 2026.",
+    "doc_id": "106787416",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of August, 2026'.",
+    "doc_id": "106791945",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of September, 2026'.",
+    "doc_id": "106809725",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation — Resignation of Mr. Gautam Kalia as Chief - International Markets (Rubber), Senior Management Personnel of the Company w.e.f. October 09, 2026.",
+    "doc_id": "106812917",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106812938",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Updates — 'Incorporation of Nanovace Advanced Materials Limited, a wholly-owned subsidiary of Nanovace Technologies Limited, a Subsidiary Company of PCBL Chemical Limited'.",
+    "doc_id": "106813645",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106816132",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — PCBL Chemical Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839384",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Updates- Patents",
+    "doc_id": "106842129",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Change in Management — change in Management. Appointment of Mr. Rituraj Singh Kalra as Executive Director & Chief -International Markets (Rubber Blacks) w.e.f. 9th November, 2026.",
+    "doc_id": "106853666",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of October 2026'.",
+    "doc_id": "106857086",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — ''Disclosure under Regulations 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations) ESG Rating\".",
+    "doc_id": "106875823",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of November 2026'.",
+    "doc_id": "106877476",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PCBL Chemical is India's largest carbon black maker. It sells tyre-grade, performance-chemical and specialty carbon blacks to Indian and global tyre and industrial customers, with 900 KTPA of installed carbon black capacity, of which 132 KT is specialty. It also owns Aquapharm (167 KTPA), which sells phosphonates, polymers, green chelates and oil-field chemicals for water treatment, home care and oil & gas, and it sells surplus power from 122 MW of co-generation plants. In FY26 consolidated revenue was ₹8,189 crore, of which Aquapharm was ₹1,443 crore. In Q2 FY27 carbon black volume was 134,180 tonnes (tyre 77,914; performance chemicals 39,698; specialty 16,568), and 41,337 tonnes of that was exported.",
+  "new": [
+   {
+    "name": "Nanovace nano-silicon and silicon-carbon battery anode materials",
+    "kind": "business_line",
+    "what": "Through Nanovace, a 51% joint venture with Australia's Kinaltek, PCBL is developing high-purity nano-silicon for lithium-ion battery anodes using a proprietary chemical reduction process. It is now also moving into silicon-carbon composite anode materials. The pilot plant at Palej has started producing samples, which are in internal qualification before customer validation. A 2,000-tonne commercial plant is planned around the end of FY28, and a new subsidiary, Nanovace Advanced Materials Limited, was incorporated in October 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pilot plant expected live by March 2026 (T4); Consent to Operate for R&D received by July 2026 (T2); first samples by November 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2,000-ton commercial plant that 'at full utilization level, it should generate about Rs. 1,700 crore topline and about 50% of that should be flowing down to bottom-line'; full run-rate expected end FY29 or beginning FY30",
+     "market": "Global silicon carbon anode market estimated at approximately $1.2 billion in 2025, projected to grow at over 25% annually through 2035"
+    },
+    "numbers_note": "Capex is given only in US$: pilot plant $4-5 million and full-scale plant $25-30 million. At ₹85 per US$ (no rate stated in the documents) the full-scale plant is roughly ₹213-255 crore. The market size of $1.2 billion is roughly ₹10,200 crore at ₹85 per US$.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "If the stated ₹1,700 crore of revenue at full utilisation is reached, it would equal about 19% of current trailing sales of ₹8,859 crore. Management itself places full run-rate at end FY29 to FY30, so the band depends entirely on that timeline being met.",
+    "earnings_effect": "Much higher margin than the core business: management states about 50% of revenue would flow to the bottom line at full utilisation. Until then it is an investment phase with R&D teams in India, Australia and Europe.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Through Nanovace, our 51% joint venture with Australian technology partner, Kinaltek, we are developing high-purity nano-silicon using a proprietary chemical reduction process with the potential for lower cost, lower carbon manufacturing."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our pilot project in Palej has started creating some samples, making an important milestone in the scale-up of the technology."
+     },
+     {
+      "doc": "T4",
+      "quote": "And at full utilization level, it should generate somewhere around close to about Rs. 1,700 crore kind of topline and almost 50% of that going to bottom-line."
+     }
+    ],
+    "watch": "No customer has yet validated the material, and the commercial plant, ramp-up and pricing all remain unproven new technology."
+   },
+   {
+    "name": "Acetylene black plant for batteries",
+    "kind": "capacity",
+    "what": "PCBL is building a 4,000 MTPA acetylene black plant. Acetylene black is a conductive carbon used in lithium-ion batteries. The project received approval under the government's Electronics Components Manufacturing Scheme (ECMS), with a proposed investment of about ₹329 crore. Engineering for phase one is complete and product development is under way with a technology collaborator.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Work initiated by February 2026 (T4); ECMS approval in August 2026 (F033).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 329,
+     "target": "expected to be commissioned by the end of FY27",
+     "market": null
+    },
+    "numbers_note": "₹329 crore is the proposed investment stated in the ECMS approval filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (4,000 MTPA) and investment (₹329 crore) but no price or revenue target to size it against sales of ₹8,859 crore.",
+    "earnings_effect": "Management describes it as a high-value, margin-accretive segment.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "the Company has received approval under the Electronics Components Manufacturing Scheme (ECMS) for its Acetylene Black Project with a proposed investment of approximately ₹329 crore."
+     },
+     {
+      "doc": "T4",
+      "quote": "Work on the 4,000 MTPA Acetylene black plant has been initiated, and we expect it to be commissioned by the end of FY27"
+     }
+    ],
+    "watch": "The product is not yet commercial, and its timing and customer qualification in batteries are unproven."
+   },
+   {
+    "name": "Super-conductive specialty black line",
+    "kind": "product",
+    "what": "PCBL has commissioned a 1,000 MTPA super-conductive carbon black facility at Palej. It serves battery, conductive polymer and electronics applications, and market development has begun. Commissioning had earlier been delayed by a gas shortage.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Trial runs in Q3 FY26 (T4); operational in Q1 FY27 (P2); commissioned per the November 2026 call (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "1,000 MTPA is about 0.1% of the 900 KTPA carbon black capacity. No revenue is stated, but even at premium prices this volume is very small against ₹8,859 crore of sales.",
+    "earnings_effect": "Described as high-value and margin-accretive; no figures are given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have set up a 1,000 metric ton per annum super-conductive specialty black facility in Palej and have commenced market development activities across battery, conductive polymers and electronic applications."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Super Conductive Black facility has been commissioned, while Acetylene Black is progressing towards its planned time line and the project has received approvals under the relevant ECMS framework."
+     }
+    ],
+    "watch": "No sales or customer approvals have been reported yet."
+   },
+   {
+    "name": "Green chelates (GLDA, MGDA, IDS) at Aquapharm",
+    "kind": "product",
+    "what": "Aquapharm makes biodegradable green chelates that replace phosphonates in detergents. It has received a formal GLDA allocation from P&G and is qualifying with Henkel and Reckitt in the US and Europe. Order booking is running ahead of its 4,000-ton capacity, and a new facility is under discussion.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "P&G allocation and IDS REACH registration in Q3 FY26 (T4); Henkel supplies targeted from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Supports Aquapharm FY27 target of double-digit revenue growth (T1); earlier 20-25% top-line growth was guided (T3)",
+     "market": null
+    },
+    "numbers_note": "Capacity is 4,000 tons; no revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or new-capacity size is given. Aquapharm as a whole was ₹1,443 crore in FY26, and current chelate capacity is only 4,000 tons.",
+    "earnings_effect": "Management says it is positive for both revenue and margin, but partly offsets European phosphonate sales that customers are switching away from.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On green chelates, order booking is running ahead of our current capacity, and we are now getting qualified with key accounts like P&G, Reckitt and Henkel."
+     },
+     {
+      "doc": "T4",
+      "quote": "For GLDA, we received a formal allocation from P&G (MENA and Europe for the first time) and we are also on track to initiate supplies to Henkel from Q1 FY'27 in Europe."
+     },
+     {
+      "doc": "T3",
+      "quote": "We ourselves have limited capacity, our overall green chelates capacity is 4,000 tons."
+     }
+    ],
+    "watch": "Growth is capped by capacity until a new plant is approved, and it cannibalises existing phosphonate sales in Europe."
+   },
+   {
+    "name": "PBTC phosphonate production ramp-up",
+    "kind": "product",
+    "what": "Aquapharm began producing its own PBTC, a phosphonate used in water treatment, and sampled it across major water-treatment companies. Demand is described as very strong, and the product is moving into its next phase of ramp-up. China's removal of its 13% VAT export rebate on PBTC improves Aquapharm's competitiveness.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Sampling began in Q3 FY26 (T4); ramp-up in FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue figure is given for PBTC.",
+    "earnings_effect": "Management stated in T4 that the VAT change will move its PBTC margin up significantly.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the same time, we are experiencing very strong demand for our PBTC product line and working to increase its contribution to the business."
+     },
+     {
+      "doc": "T4",
+      "quote": "China VAT refund of 13% revocation for products like PBTC will help us to expedite sales conversion."
+     }
+    ],
+    "watch": "Its scale is undisclosed and its margin depends on Chinese pricing policy."
+   },
+   {
+    "name": "Gulf desalination (SWRO) chemicals",
+    "kind": "customer_class",
+    "what": "From its Saudi plant, Aquapharm is positioning for the Gulf's shift from thermal desalination to seawater reverse osmosis (SWRO). It has received a first-time letter of intent from Saudi water authorities for RO anti-scalants and won a new 3-year anti-scaling contract.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of intent reported in February 2026 (T4); 3-year contract reported in July 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract values are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "From Saudi water authorities, we received a letter of intent from them for anti-scalant for RO plants and anti-foaming for thermal plants (both for the first time)."
+     },
+     {
+      "doc": "T2",
+      "quote": "The effort is already delivering good wins, including a new 3-year anti-scaling contract and active qualification with more customers."
+     }
+    ],
+    "watch": "The size of these wins against Aquapharm's sales is unknown."
+   },
+   {
+    "name": "New Aquapharm products: synthetic thickeners, biocides, corrosion inhibitors",
+    "kind": "product",
+    "what": "Aquapharm won its first commercial order for synthetic thickeners. It is also qualifying biocides and corrosion inhibitors with key US oil and gas operators, and is entering new US basins and Latin America.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First thickener order reported in November 2026 (T1); the major oil and gas impact is expected next year (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order values or targets are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our strategic focus on innovation is beginning to deliver tangible results, highlighted by our first commercial order for synthetic thickeners."
+     },
+     {
+      "doc": "T1",
+      "quote": "Concurrently, we are actively advancing customer qualifications for our biocides and corrosion inhibitors with key U.S. oil and gas operators."
+     }
+    ],
+    "watch": "Aquapharm's oil and gas sales fell 20% year on year in Q2 as US customers held back investment."
+   },
+   {
+    "name": "Backward integration into coal tar distillation",
+    "kind": "capacity",
+    "what": "PCBL plans to distil coal tar to diversify feedstock away from crude-linked CBFS, most of which is bought from the US Gulf Coast. Supplier contracts and technology choice are almost finalised, and the capex announcement is expected shortly. Management says raw material for the plant is available.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Feasibility studies were flagged in April 2026 (T3); final approval was pending in November 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex has not yet been disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The project is mainly for captive feedstock, and no size is stated.",
+    "earnings_effect": "Management says the distillation margins would be an incremental part of the value chain, alongside feedstock diversification.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As I said, last time, we were looking at both the supplier contracts as well as the technology we want to use. That is now almost finalized."
+     },
+     {
+      "doc": "P1",
+      "quote": "Cost & efficiency optimization programs in place; backward integration into Coal Tar, Yellow Phosphorus"
+     }
+    ],
+    "watch": "The project has been slipping quarter to quarter and is not yet approved."
+   },
+   {
+    "name": "US and Europe local supply chain (Texas, Antwerp, railcars)",
+    "kind": "geography",
+    "what": "PCBL is setting up a US entity, a presence in Texas, US railcar logistics and an Antwerp warehouse so it can hold local stock and win annual contracts from large tyre makers. India's lower US tariff and the fall in Russian supply are the reasons given. In Q1 FY27 Europe took about 16,000 tonnes and the US about 4,800 tonnes.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Infrastructure being built in FY27 (T1, T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "U.S., we will see a volume increase next year",
+     "market": "Western Europe imports about 500,000 tons of carbon black a year (T3)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue target is given for these markets.",
+    "earnings_effect": "Exports are being pursued only where margins are adequate; freight is not always passed through.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are strengthening our presence in Europe and North America through Antwerp warehouse and U.S. entity, improving supply chain flexibility, customer engagement, and local support."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, in the U.S., roughly about 40% to 50% of volume is sold through railcars."
+     }
+    ],
+    "watch": "Export volume fell 18% quarter on quarter in Q2, and US customers still worry about tariff volatility."
+   },
+   {
+    "name": "New carbon black capacity: Tamil Nadu 90 KT and Mundra 20 KT specialty line",
+    "kind": "capacity",
+    "what": "PCBL added 90,000 tonnes of rubber carbon black capacity in Tamil Nadu (January and March 2026). It also added a 20,000 MTPA specialty line at Mundra for high-speed, digital and UV printing, which took total capacity to 900 KTPA and specialty capacity to 132 KT.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "January to June 2026 (F009, F019, F026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Q2 FY27 volume of 134,180 tonnes is well below 900 KTPA ÷ 4, so the new capacity is largely spare for now.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management has cut its volume ambition: the earlier roughly 7% volume growth is now described as challenging.",
+    "earnings_effect": "Management is prioritising margin over volume and may delay capex.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "This state-of-the-art line is designed to cater to high-growth, value-added application segments such as high-speed printing, digital printing and ultraviolet (UV) printing."
+     },
+     {
+      "doc": "T2",
+      "quote": "With this, our total installed carbon black capacity now stands at 900,000 metric tons per annum, a milestone that firmly establishes PCBL among world's leading carbon black producers."
+     }
+    ],
+    "watch": "Utilisation is low, and specialty volume fell year on year in Q2."
+   },
+   {
+    "name": "Recovered carbon black product (ECOZEN6000R)",
+    "kind": "product",
+    "what": "After ISCC PLUS certification, the Tamil Nadu subsidiary launched ECOZEN6000R, which blends virgin carbon black with recovered carbon black from end-of-life tyres.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "December 2025 (F006).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; management describes circularity efforts as early stage (T4).",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "PCBL(TN) launches ECOZEN6000R as a Sustainable Carbonaceous Material"
+     }
+    ],
+    "watch": "There is no evidence of sales yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-03",
+    "what": "Formal GLDA green chelate allocation, MENA and Europe, for the first time",
+    "customer": "P&G",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "For GLDA, we received a formal allocation from P&G (MENA and Europe for the first time) and we are also on track to initiate supplies to Henkel from Q1 FY'27 in Europe."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "Letter of intent for RO anti-scalant and thermal anti-foaming chemicals",
+    "customer": "Saudi water authorities",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "From Saudi water authorities, we received a letter of intent from them for anti-scalant for RO plants and anti-foaming for thermal plants (both for the first time)."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "New 3-year anti-scaling contract in the Gulf desalination market",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The effort is already delivering good wins, including a new 3-year anti-scaling contract and active qualification with more customers."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "First commercial order for synthetic thickeners",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Our strategic focus on innovation is beginning to deliver tangible results, highlighted by our first commercial order for synthetic thickeners."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Kinaltek (Australia)",
+    "what": "51% joint venture Nanovace to develop nano-silicon by a proprietary chemical reduction process",
+    "opens": "Battery anode materials (nano-silicon and silicon-carbon composites) for lithium-ion batteries",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Through Nanovace, our 51% joint venture with Australian technology partner, Kinaltek, we are developing high-purity nano-silicon using a proprietary chemical reduction process with the potential for lower cost, lower carbon manufacturing."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "technology_tie_up",
+    "with": "Unnamed technology collaborator",
+    "what": "Product development for acetylene black",
+    "opens": "Conductive carbon for batteries and energy storage",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Engineering for the first phase of the modular manufacturing facility has been completed, and we have initiated product development activities with our technology collaborator."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Russian refinery outages are shrinking Russian exports of carbon black and of CBFS feedstock, which tightens global supply and supports prices for Indian producers.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This shrinking of the Russian supplies is impacting both their export of carbon black as well as CBFS and keeping global feedstock availability relatively tight."
+   },
+   {
+    "condition": "The West Asia conflict has raised freight and war-risk costs on feedstock and exports, and some export volume has been dropped as uneconomic.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Freight and logistics costs have risen very sharply with shortage of vessels, availability and longer transit times."
+   },
+   {
+    "condition": "With crude volatile around $100-110, customers are destocking and buying cautiously, which weighed on Q2 volumes.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Some customers continue to maintain lean inventories and adopt a wait-and-watch approach amid expectations of softening prices, adding to the pressure on quarterly volumes."
+   },
+   {
+    "condition": "Lower US tariffs on Indian carbon black than on rival Asian origins, plus new trade deals (EU FTA, UK, EFTA), improve export access.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Indian carbon black now attracts a materially lower tariff than from competing Asia and Middle East origins."
+   },
+   {
+    "condition": "India has provisionally imposed anti-dumping duty on HEDP and ATMP imports, which compete with Aquapharm's phosphonates.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the second question, yes, antidumping in India, that's provisional right now."
+   }
+  ],
+  "summary": "PCBL is still overwhelmingly a carbon black company. Trailing sales are ₹8,859 crore, and the new carbon black and specialty capacity is largely spare while management chooses margin over volume. Q2 FY27 EBITDA per tonne was about ₹17,500 excluding a ₹2,300-per-tonne tariff refund. In the latest call (T1) management cut its volume ambition from about 7% growth but kept its guidance of double-digit growth in EBITDA per tonne. The most important genuinely new thing is advanced battery materials. These are the Nanovace nano-silicon and silicon-carbon anode joint venture with Kinaltek, plus acetylene black (₹329 crore investment with ECMS approval) and a commissioned super-conductive black line. Nanovace alone is guided at about ₹1,700 crore of revenue with about 50% margin at full utilisation of a 2,000-ton plant, which would be roughly 19% of today's sales. However, it is only at the pilot-sample stage, the commercial plant is due around end FY28, and full run-rate is not expected before FY29-FY30. At Aquapharm, green chelates (P&G allocation, Henkel and Reckitt qualification), PBTC, Gulf desalination contracts and synthetic thickeners are at first-order stage with no disclosed values. Aquapharm's FY27 guidance has softened from 20-25% growth (T3) to double-digit growth (T1). Industry conditions are mixed: tighter Russian supply and better tariff access help, while freight costs and customer destocking hurt near-term volumes.",
+  "nothing_new_because": null
+ }
+}

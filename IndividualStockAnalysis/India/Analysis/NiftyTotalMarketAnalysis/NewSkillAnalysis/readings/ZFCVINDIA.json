@@ -1,0 +1,812 @@
+{
+ "symbol": "ZFCVINDIA",
+ "stamp": "3f1f318beeccf0155cccf37bfa10ab4d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:03",
+ "usage": {
+  "input": 106319,
+  "output": 13839,
+  "seconds": 109
+ },
+ "cost_usd": 0.702056,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4511.0,
+   "sales_prev_ttm_cr": 3863.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1215.0,
+   "sales_growth_latest_quarter": 0.3307776560788609,
+   "opm_pct": 14.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 305
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106873117",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722714",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634125",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538097",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439987",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-04",
+    "title": "Investor presentation",
+    "doc_id": "106878319",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-21",
+    "title": "Investor presentation",
+    "doc_id": "106785671",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Press Release titled ZF Commercial Vehicle Control Systems India Limited Se-cures an ADAS Business Nomination from an Indian E-Mobility CV OEM \".",
+    "doc_id": "106460062",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106472481",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472517",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106473853",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Clarification w.r.t. sale of ZF Group's ADAS business to Harman International Inc",
+    "doc_id": "106497063",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106505191",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Retirement — Retirement of SMP",
+    "doc_id": "106513211",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr. Mukund Govindarajan as Other of the company w.e.f. February 04, 2026. as SMP",
+    "doc_id": "106519545",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 10th February 2026",
+    "doc_id": "106528151",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541182",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Outcome of Shareholders Visit held today",
+    "doc_id": "106551442",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Resignation — Resignation of Ms Muthulakshmi M as Company Secretary & Compliance Officer of the company w.e.f. March 24, 2026.",
+    "doc_id": "106565980",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Ms C V Kavviya as Compliance Officer of the company w.e.f. March 25, 2026.",
+    "doc_id": "106567064",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \" ZF Commercial Vehicle Control Systems India Limited Secures Another ADAS Business Nomination from an Indian CV OEM \".",
+    "doc_id": "106575500",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106597252",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601741",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106601745",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation — Resignation of Mr Lars Orlik as Non- Executive Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106606166",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Ms Claudia Christina Jehle as Non- Executive Director of the company w.e.f. May 04, 2026.",
+    "doc_id": "106607990",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting",
+    "doc_id": "106620854",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Bonus — ZF Commercial Vehicle Control Systems India Limited has informed the Exchange that the Board of Directors at its meeting held on May 13, 2026, have considered and approved bonus at the ratio of 5 : 1, i.e 5 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106620883",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106673692",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682293",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation — Resignation of Ms Sweta Agarwal as Chief Financial Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682305",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report &Limited Assurance Statement for FY 2025-26'.",
+    "doc_id": "106684612",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106686081",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — ZF Commercial Vehicle Control Systems India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709576",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106709589",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \" ZF CVCS India Secures ESC Business Nominations from Three Major OEMs as India Prepares for New Truck Safety Mandate\".",
+    "doc_id": "106713412",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Action(s) initiated or orders passed — receipt of show cause notice",
+    "doc_id": "106738604",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr Rakesh Mishra as Chief Financial Officer of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763682",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation — Resignation of Mr. Ponraj Pandian as Other of the company w.e.f. September 15, 2026.",
+    "doc_id": "106780987",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106784759",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"ZF CVCS India Secures NABL Accreditation for its HemiAnechoic Chamber, Strengthening Advanced Vehicle Validation Capabilities\".",
+    "doc_id": "106802470",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106805969",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — ZF Commercial Vehicle Control Systems India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858535",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — change in authorization under Regulation 30(5) of SEBI(LODR)",
+    "doc_id": "106858550",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — amendments to the Company's Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106869150",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Action(s) initiated or orders passed — favourable orders passed by CESTAT, Chennai",
+    "doc_id": "106872086",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by EPFO",
+    "doc_id": "106881803",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by GST Authority",
+    "doc_id": "106883774",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ZF Commercial Vehicle Control Systems India (formerly WABCO India, part of ZF Group) makes braking, air-management and vehicle-control systems for commercial vehicles. Its products include compressors, actuators, valves, ABS/ESC, EBS, ECAS and AMT kits. In FY 2025-26 total revenue was ₹4,302 crore. OE supply to Indian truck and bus makers was ₹1,978 crore (about 46%), aftermarket ₹583-584 crore (about 14%), exports of goods ₹1,025 crore (about 24%, split roughly 50/50 between the Americas and Europe and billed through a ZF European entity), and service income, mainly engineering services for ZF's global centres, ₹509 crore (about 12%). Trailing four-quarter sales to September 2026 were ₹4,511 crore, with the September 2026 quarter up 33.1% on a sharp commercial-vehicle upcycle.",
+  "new": [
+   {
+    "name": "ESC for trucks under the October 2027 mandate",
+    "kind": "product",
+    "what": "Electronic Stability Control is already mandatory on most buses, and a regulation extends it to all vehicles above 6 tonnes from October 2027. The company has won ESC nominations from three major truck OEMs, with start of production scheduled for Q3 2027. It aims to keep about 70% market share and is localising the system. Management says ESC alone adds nearly ₹10,000 of content per vehicle.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Bus ESC mandate from September 2025; truck nominations announced 28 July 2026; truck SOP Q3 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are looking to retain our strength at around 70% share of the overall market and above.",
+     "market": "ESC adds ~₹10,000 value per vehicle on applicable platforms; CV >6T production was 463,000 vehicles in FY 2025-26"
+    },
+    "numbers_note": "No revenue or order value is stated. In Feb 2026 (T4) ESC content was put at ₹20,000-25,000; T1 and P1 now give ~₹10,000 of added value per vehicle, i.e. the uplift over basic ABS.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 463,000 CV >6T vehicles a year × ~₹10,000 added value × ~70% share gives roughly ₹320 crore. That is about 7% of ₹4,511 crore trailing sales, before any volume growth. Not every platform is covered, since city, special-application and 4-axle N3 vehicles are excluded.",
+    "earnings_effect": "Not stated directly. Management says localisation (40-50% now, above 75% by SOP) is meant to keep cost at the expected level.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "The nominations cover truck platforms across 24V and 12V architectures, with Start of Production (SOP) scheduled for Q3 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking to retain our strength at around 70% share of the overall market and above. We have already been awarded by three major OEMs and looking to extend that business across other OEMs as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "the ESC mandate, which alone is expected to add nearly INR 10,000 per vehicle"
+     }
+    ],
+    "watch": "Three risks: the mandate date could slip (it slipped before), new competitors are developing similar solutions, and the actual content per vehicle could come in lower."
+   },
+   {
+    "name": "ADAS (OnGuardMAX and a regulation-only 'light' variant)",
+    "kind": "technology",
+    "what": "An Indian ADAS regulation (AEB, LDW, DDAW, BSIS, MOIS) takes effect for buses and trucks from October 2027. The company has nominations for its full 16-feature OnGuardMAX suite from new-energy/e-mobility OEMs. It is developing a cheaper 5-feature regulation-only variant to reach mainstream OEMs. Customers now expect about half the earlier indicated price of ₹40,000-45,000 per vehicle.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First nomination December 2025; second March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "From all the other truck and bus manufacturers, we will be 100%, that is all the new mobility OEMs.",
+     "market": "ADAS mandated for M2, M3, N2, N3 categories from Oct 2027; earlier content indication ₹40,000-45,000 per vehicle, customer expectation about half of that"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Wins so far are only with new-energy OEMs, which are a small volume pool (~5k electric CVs today, ~50k by 2030 per P1). Mainstream OEMs have separated ADAS from braking and are being courted by cheaper rivals. No volumes or values are stated.",
+    "earnings_effect": "Pricing pressure: customers expect roughly half of the earlier price, and the company is designing a cheaper light version. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "However, based on the latest outlook and the feedback from customers, their expectation is somewhere half of that."
+     },
+     {
+      "doc": "T1",
+      "quote": "Going forward, in the next couple of years, we are also coming out with a light solution, as mentioned a little while earlier, which will be just about regulatory compliant with regards to the five features that are requested."
+     },
+     {
+      "doc": "F014",
+      "quote": "the Company has secured another Advanced Driver Assistance Systems (ADAS) Business nomination from an Indian Commercial Vehicle OEM."
+     }
+    ],
+    "watch": "Mainstream truck OEMs may award ADAS to lower-priced players from the passenger-car world, leaving ZF with only the small new-mobility pool."
+   },
+   {
+    "name": "E-mobility content: e-compressor, EBS, ECAS for electric buses",
+    "kind": "product",
+    "what": "On electric buses the company supplies e-compressors, EBS and ECAS, and says its content per bus jumps about fivefold over an ICE bus. It localised the e-compressor, doubled its output in a year, and won Tata Motors' Atmanirbhar award for it. Electric bus sales reached 2,228 units in Q2 FY27. ECAS could also benefit from a proposed ultra-low-floor city-bus rule, and the company is localising ECAS.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ramping through FY 2025-26 and FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "~5k electric CVs in FY 2025-26 (~1.1%) forecast to ~50k electric CVs by 2030 (~8%); ECAS price expected at about ₹25,000-30,000 per vehicle at volume"
+    },
+    "numbers_note": "No e-mobility revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a fivefold content multiple and the forecast EV volumes, but no rupee content or revenue for e-mobility, so the business cannot be sized without estimating.",
+    "earnings_effect": "Management says localisation improves cost competitiveness and profitability. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It has also enabled us to double e-compressor output over the last year."
+     },
+     {
+      "doc": "T5",
+      "quote": "So our contribution in an electric bus almost jumps about fivefold because of the e-compressor addition."
+     },
+     {
+      "doc": "T1",
+      "quote": "The increasing penetration of electric buses, with over 15,000 buses already on Indian road, is creating a significant new avenue for aftermarket growth."
+     }
+    ],
+    "watch": "E-bus volumes depend on government tenders (PM e-Bus Sewa, GCC) and charging infrastructure, and some OEMs import e-compressors."
+   },
+   {
+    "name": "Third-party testing and validation services at the proving ground",
+    "kind": "business_line",
+    "what": "The company's test track is booked by OEMs until Q2 FY 2027-28, with about 200 vehicles queued for ESC homologation testing. Its hemi-anechoic chamber won NABL accreditation in September 2026, and the first NVH testing invoice has been raised. It plans to extend testing to passenger cars, two- and three-wheelers and special vehicles. It also built indigenous ADAS test equipment that it may export.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "ESC test track inaugurated Nov 2024; NABL accreditation September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Testing revenue is not separated from service income (₹509 crore in FY26, mostly engineering services to ZF).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the bookings and the first invoice are disclosed. No revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our dedicated Electronic Stability Control (ESC), test track is booked in advance until Q2 FY 2027-28, with close to 200 vehicles from OEMs queued for testing ahead of upcoming ESC regulations."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already raised our first invoice for NVH testing services."
+     }
+    ],
+    "watch": "Demand for ESC homologation testing may fade once the regulation wave passes."
+   },
+   {
+    "name": "Project SPARK: new aftermarket product categories",
+    "kind": "product",
+    "what": "Under SPARK the company is adding parts it did not sell before to its aftermarket channel: disc brake rotors, DEF, wheel-bearing grease, clutch master cylinders, an EV door-control retrofit, and over 10 merchandise items. Further items in the pipeline include brake pads, air springs, cameras and NOx/DEF sensors. Aftermarket grew 27% in Q2 FY27, and management calls it a priority because of its profitability.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Clutch master cylinders launched March 2026; rotors, DEF and grease launched in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total aftermarket revenue was ₹584 crore in FY26; SPARK's share of it is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new categories.",
+    "earnings_effect": "Management describes the aftermarket as having an attractive profitability profile. Merchandise and traded items may carry different margins, which is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We recently launched Disc Brake Rotors, Diesel Exhaust Fluid (DEF), Wheel Bearing Grease, and Clutch Master Cylinder."
+     },
+     {
+      "doc": "T1",
+      "quote": "Given its attractive profitability profile, expanding this segment remains a key strategic priority for long-term profitable growth."
+     }
+    ],
+    "watch": "These are commodity-like adjacent parts where the ZF brand may command less premium."
+   },
+   {
+    "name": "LCV segment (hydraulic ESC and braking)",
+    "kind": "customer_class",
+    "what": "The company is moving below its core above-6-tonne market into light commercial vehicles. Hydraulic ESC is already in series supply and ramping up ahead of rules for school buses and lighter vehicles. A wider braking platform is being designed to meet LCV cost expectations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Hydraulic ESC in series supply by FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "an analyst cited a target of about EUR19 million by 2030 (T1); management said 'This is at the initial stage.'",
+     "market": null
+    },
+    "numbers_note": "The euro target was quoted by an analyst, not converted because no euro rate is given. An analyst in T2 cited '90 million', so the stated target is inconsistent between calls.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gave no progress figure, and the cited target is in euros with inconsistent references across calls.",
+    "earnings_effect": "Management says margins are a key issue in this high-volume segment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is at the initial stage. We are working on the market potential. Volumes are very high, and in this segment, the margins is a key issue."
+     }
+    ],
+    "watch": "Price-sensitive LCV OEMs may not accept ZF's cost level."
+   },
+   {
+    "name": "Off-highway, trailer and defence extension",
+    "kind": "customer_class",
+    "what": "The company is taking CV braking technology into construction, mining and agriculture equipment, and into trailers through TEBS and a compact iEBS platform. It already holds about 50% of pneumatic braking in construction equipment and supplies most tractor OEMs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing; highlighted in September 2026 presentation and Q2 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Construction equipment 140,000 units in FY26; tractors 1,100,000 units in FY26 (P2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or content figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In off-highway and trailer, we are taking proven CV technologies into construction, mining, and agriculture equipment trailers (with TEBS and a compact iEBS platform)."
+     },
+     {
+      "doc": "P2",
+      "quote": "ZF CVCS maintains a market-leading ~50% share in pneumatic braking systems."
+     }
+    ],
+    "watch": "Hydraulic braking dominates construction equipment, which limits the pneumatic opportunity."
+   },
+   {
+    "name": "Capacity expansion and new ASP cartridge export line",
+    "kind": "capacity",
+    "what": "The company commissioned seven new production lines in July-September 2026: a crankshaft line at Oragadam, and actuator and valve lines at four plants. It also added a robotic ASP-cartridge line for export customers, with SOP in early Q4 FY27. Further capacity is planned across all brake-system aggregates, with FY27 capex guided at ₹180-190 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Q2 FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 190,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex figure is the upper end of the ₹180-190 crore FY27 guidance from T3; it covers the whole company, not only these lines.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attached to the new lines.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have commissioned an additional line for export customer, with validation expected to be completed this quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "We're looking at about a spend of about INR180 crores to INR190 crores."
+     }
+    ],
+    "watch": "Capacity added at the top of a sharp CV upcycle could be underused if demand turns."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-28",
+    "what": "ESC business nominations for multi-year domestic truck programmes, SOP Q3 2027",
+    "customer": "Three leading Indian CV OEMs (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "Secured business nominations from three leading commercial vehicle OEMs in India for multi-year domestic programs."
+   },
+   {
+    "date": "2025-12-03",
+    "what": "ADAS business nomination",
+    "customer": "An Indian e-mobility CV OEM (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F001",
+    "quote": "the Company has secured an ADAS Business nomination from an Indian e-mobility Commercial Vehicle OEM."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Second ADAS business nomination",
+    "customer": "An Indian CV OEM (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F014",
+    "quote": "the Company has secured another Advanced Driver Assistance Systems (ADAS) Business nomination from an Indian Commercial Vehicle OEM."
+   },
+   {
+    "date": "2026-09-11",
+    "what": "Atmanirbhar Excellence Award for localising the e-compressor (customer recognition, not an order)",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "ZF has been awarded the Atmanirbhar Excellence Award at the Tata Motors Annual Supplier Meet 2026 on September 11 in Pune, for the successful localization of its E-Compressor technology, powering electric bus and truck applications."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Academia (not named)",
+    "what": "Co-developed indigenous ADAS validation test equipment, now deployed at the test track",
+    "opens": "A cheaper alternative to imported test systems and possible export sales of test equipment",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In collaboration with academia, we developed indigenous test equipment for validating Advanced Driver Assistance System (ADAS)."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Local EMS partners (not named)",
+    "what": "Localising the ESC ECU and other parts ahead of truck ESC SOP",
+    "opens": "Lower cost on the truck ESC programme, with localisation planned to exceed 75% by SOP",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So we are working on a high level of localization with our local EMS partners where we have possibilities to localize the ECU as well as some of the other products which we are using."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp upswing in Indian commercial vehicle production, with OEMs guiding further growth",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "with CV more than 6-ton production growing by 47.7% in Q2 FY 2026-27."
+   },
+   {
+    "condition": "Safety regulation (ESC and ADAS) for all vehicles above 6 tonnes from October 2027",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "All vehicles that are greater than 6-ton segment would be impacted by the regulations, which would be rolled out effective October 2027."
+   },
+   {
+    "condition": "Aluminium and other commodity cost inflation, recovered from customers with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So typically, the recovery will be on a quarterly basis. So there will be a delay of one quarter on the recovery."
+   },
+   {
+    "condition": "Export demand recovering after US tariff disruption",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Looking ahead, we expect demand to remain healthy, with continued growth anticipated in the U.S. market and sustained demand across Europe."
+   },
+   {
+    "condition": "Rising inflation and RBI rate tightening",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In response, the RBI raised the repo rate to 5.5% and shifted its policy stance to calibrated tightening."
+   }
+  ],
+  "summary": "This is a long-established braking and control-systems leader, so most of what is new is higher content per vehicle rather than new businesses. The biggest item is truck ESC: three major OEMs have nominated the company ahead of the October 2027 mandate, and management targets about 70% share at roughly ₹10,000 added value per vehicle. Set against about 463,000 CV >6T vehicles a year, that is about ₹320 crore, or around 7% of current ₹4,511 crore sales, from FY28 onward. ADAS is genuinely new to the company, but it has won only new-energy OEMs, customers expect about half the earlier price, and a cheaper regulation-only version is still in development. Management has also lowered its content-per-vehicle ambition to ₹50,000-55,000 from ₹40,000-43,000, which is less than earlier hopes. E-mobility products (e-compressor output doubled), third-party testing services, new SPARK aftermarket categories, LCV hydraulic ESC and off-highway are growing, but none has disclosed revenue. On earnings, management guided FY27 margins as roughly flat; aftermarket and localisation help, while commodity costs, recovered with a one-quarter lag, and lower ADAS pricing weigh. What is unproven: truck ESC revenue does not start until Q3 2027, ADAS share with mainstream OEMs is uncertain, and current growth leans heavily on a cyclical CV upswing.",
+  "nothing_new_because": null
+ }
+}

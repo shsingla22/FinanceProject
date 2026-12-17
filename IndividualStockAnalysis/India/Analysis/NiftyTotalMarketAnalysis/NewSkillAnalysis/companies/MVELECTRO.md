@@ -178,7 +178,7 @@ From the documents:
 - *call of 23 Nov 2026* — “there is an increase in copper and raw material or other prices, the price will proportionately increase at the time of billing.”
 - *call of 23 Nov 2026* — “However, still, I mean, you have seen that Hind Rectifiers has been receiving the developmental purchase order in the past also.”
 
-**Across the industry** (Industrial Products): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Industrial Products): of the 35 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

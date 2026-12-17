@@ -1,0 +1,724 @@
+{
+ "symbol": "SAMBHV",
+ "stamp": "473413e5826c5920470621923a29d5a8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:41:16",
+ "usage": {
+  "input": 309710,
+  "output": 14460,
+  "seconds": 163
+ },
+ "cost_usd": 1.6288799999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2842.0,
+   "sales_prev_ttm_cr": 2003.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 836.0,
+   "sales_growth_latest_quarter": 0.4413793103448276,
+   "opm_pct": 12.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 867
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842360",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733098",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625313",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520128",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442105",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835150",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722900",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — granting of approval of Environmental Clearance to its Wholly owned Subsidiary Sambhv Tubes Private Limited.",
+    "doc_id": "106453845",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106463488",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Q3FY26 Sales Volume\".\".",
+    "doc_id": "106485868",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Resignation — Resignation of Mr Prashant Sharma as Other of the company w.e.f. February 07, 2026.",
+    "doc_id": "106491982",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) impacting the Company",
+    "doc_id": "106513974",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Sambhv Steel Tubes Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514818",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106514833",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Revision of Outcome of Board Meeting dated January 31, 2026.'.",
+    "doc_id": "106515691",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding with the Ministry of Steel (MoS), Government of India regarding Production Linked Incentive ( PLI )",
+    "doc_id": "106526312",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106577659",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Acquisition — Revised Intimation in continuation with the announcement of Acquisition dated April 01, 2026",
+    "doc_id": "106578523",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Sales Volume Update\"\".",
+    "doc_id": "106578588",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Closure of operations — Temporary Closure of Power Plant, Kiln and Furnaces at Manufacturing Unit, Sarora, Tilda, Raipur.",
+    "doc_id": "106606374",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Sambhv Steel Tubes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615877",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106615952",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106615954",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106615958",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Resignation — Resignation of Mr Mayank Agrawal as AVP - CEO's Office & Investor Relations of the company w.e.f. May 31, 2026.",
+    "doc_id": "106616007",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106616035",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Capacity addition — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 Receipt of Consent to Operate (CTO) of Cold Rolling Mill Capacity from 58,000 MTPA to 1,16,000 MTPA.",
+    "doc_id": "106630305",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Capacity addition — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 Receipt of Consent to Establish (CTE) for Cold Rolling Mill (Stainless Steel) Project at Kuthrel Unit-II",
+    "doc_id": "106630323",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Sales Volume Update\".",
+    "doc_id": "106684942",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026.",
+    "doc_id": "106698478",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Preferential issue — Preferential issue of Convertible Equity Warrants",
+    "doc_id": "106698479",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — Clarification to the Corrigendum dated July 28, 2026, to the Extraordinary General Meeting Notice.",
+    "doc_id": "106716519",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Sambhv Steel Tubes Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722717",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106722776",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106722780",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — granting of approval of Environmental Clearance",
+    "doc_id": "106739149",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — physical letter to the shareholders of Sambhv Steel Tubes Limited",
+    "doc_id": "106753462",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — The Company has informed about the general updates relating to the proposed preferential issue of 8,695,400 fully convertible equity warrants.",
+    "doc_id": "106783402",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Press Release — a press release dated October 02, 2026, titled \"Sales Volume Update\".",
+    "doc_id": "106805970",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Appointment of Monitoring Agency for Preferential Issue of Warrants",
+    "doc_id": "106808912",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Sambhv Steel Tubes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834039",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106834066",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106837570",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sambhv Steel Tubes runs backward-integrated steel plants in Chhattisgarh. It turns iron ore and coal into sponge iron, slabs and narrow hot-rolled coil, and then into finished products. It sells three kinds of finished product: structural ERW black pipes and tubes (to distributors, dealers, OEMs and government projects); pre-galvanised (GP) coils and pipes; and stainless-steel cold-rolled coils, mostly 200 series, sold to pipe and utensil makers. Value-added products were 3,56,000 tonnes of FY26 sales volume of 3,96,000 tonnes. In Q2FY27 sales volume split into about 67,020 t of structural pipes, about 14,445 t of stainless steel and about 32,126 t of GP. The documents do not clearly state each segment's share of sales value. FY26 revenue was ₹2,413 crore. The Q2FY27 quarter brought revenue of ₹836 crore and an operating EBITDA margin of about 12%.",
+  "new": [
+   {
+    "name": "Kesda greenfield stainless-steel plant, Phase I (3.6 lakh tpa, thin and wider gauges)",
+    "kind": "capacity",
+    "what": "This is a fully integrated stainless-steel melting, hot-rolling and HRAP plant at Kesda, with cold rolling at Kuthrel Unit-II and a 25 MW captive power plant. It roughly quadruples the existing 1,16,000 tpa of stainless capacity. The plant will make wider coil (about 600–650 mm, against 330 mm today) and very thin 0.1–0.4 mm gauges, which management says are currently imported. Part of the output will be sold as hot-rolled annealed and pickled (HRAP) coil, which the company does not sell today. Machinery has been ordered and civil works are largely done. Commissioning is targeted for March 2027 (Q4FY27).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in FY26 and environmental clearance received in November 2025. Management says it is on track for March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 810,
+     "target": "About 1 lakh to 1.2 lakh tonnes of additional stainless sales in FY28, adding about ₹2,000 crore of sales. Utilisation of 30–35% in the first year and 60–65% by FY29.",
+     "market": "Thin-gauge flat stainless that is imported or processed by the unorganised sector: about 70,000–80,000 tonnes per month (T2)."
+    },
+    "numbers_note": "The capex figure is INR 8,100 million (₹810 crore) for the process plant. The 25 MW Kesda power plant is about ₹125 crore extra. Total Phase I cost was stated earlier as about ₹930–940 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management guides about ₹2,000 crore of added stainless sales in FY28 from Kesda. That is about 70% of the last four quarters' sales of ₹2,842 crore. It would still be over 40% of the roughly ₹4,500 crore FY28 revenue management cited earlier.",
+    "earnings_effect": "Stainless EBITDA is ₹12,000–13,000 per tonne today. Management guided about ₹10,000 per tonne on HRAP and ₹15,000+ on CR coil, and said HR margins will be lower in the starting phase. The plant qualifies for PLI incentives of roughly 10–15% of revenue. It also lifts net debt/EBITDA to about 1.4–1.5x and adds about ₹200–300 crore of working capital.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Phase-I includes 0.36 MMTPA Stainless-steel Coils production capacity with estimated CAPEX of INR 8,100 Million, targeted for commissioning by Q4FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "we will be adding around INR2,000 crores of sales in FY28 from stainless steel."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we will be manufacturing 0.1 mm to 0.4 mm of coil."
+     }
+    ],
+    "watch": "Selling a fourfold jump in stainless volume while Chinese 200/300-series imports are depressing prices is unproven, and so is the ramp-up of a new integrated plant."
+   },
+   {
+    "name": "Stainless-steel seamless pipes and tubes",
+    "kind": "business_line",
+    "what": "This is a new business: austenitic (304/316) stainless seamless pipes up to 12 inches, made by piercing and pilgering from round bars bought domestically. It will sit in a subsidiary. Phase I capacity is 14,400 tpa. Management describes the land as being acquired and plant and machinery as about to be signed. A PLI 1.2 MoU covers sales to priority sectors. The plant is targeted to go live by March 2028, with a fully integrated 50,000 tpa planned by 2030.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Studied since FY26 (T4). Announced with the Q2FY27 results in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 148,
+     "target": "About 10,000 tonnes of production by FY30, about ₹400 crore of revenue and about ₹60–70 crore of EBITDA by the second year of full operation. Utilisation of about 30% in FY29 and 60–65% in FY30.",
+     "market": "A documented domestic market of about 2–3 lakh tonnes per annum. Management estimates it could grow 10x in 10 years, and says about 90% of pipe above 6 inches is imported."
+    },
+    "numbers_note": "Management cited ₹148 crore and also 'INR150 crores'. It spoke of a further ₹400 crore by FY31 as an aspiration only. T1 quotes realisation as 'INR400 per ton', which appears to mean per kg; it is not used here.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated target is about ₹400 crore of revenue by FY30. That is about 14% of the trailing ₹2,842 crore, but only about 5–9% of a company already guided to roughly ₹4,500 crore or more by FY28. FY29, the first year, is guided at only about 30% utilisation.",
+    "earnings_effect": "Higher margin than the core business. Management expects a 15–16% EBITDA margin (peers about 18%), plus about 13% of revenue as PLI incentive. It is an investment phase until at least FY29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are now entering high-growth, highmargin business of stainless-steel seamless pipes and tubes with investment of INR148 crores, with production capacity of 14,400-ton per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "So with that, we are having EBITDA margin in terms of this capacity, we will be around INR60 crores to INR70 crores, which we will be feeling is a comfortable number by second year of full operation."
+     },
+     {
+      "doc": "T1",
+      "quote": "And then we have recently announced seamless pipe manufacturing capability, our manufacturing plant, which will be live by March 2028."
+     }
+    ],
+    "watch": "This is a new technology and customer base. OEM and critical-sector approvals take 1–2 years after production starts, and several peers are adding capacity."
+   },
+   {
+    "name": "Stainless-steel CR coils and the 'Sambhv' co-branded pipe network",
+    "kind": "product",
+    "what": "Stainless coil production started in November 2024. Capacity was doubled to 1,16,000 tpa in May 2026. The coils, about 90% 200 series, are sold largely to small pipe makers. The company has signed 30 co-branding MoUs under which partners make pipes under the Sambhv brand. Supply to MoU partners is about 1,200 t per month, with a target of 2,500 t per month by year-end.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "November 2024. The co-branding network grew from 10 MoUs at FY26 end to 30.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 50,000–60,000 tonnes of stainless coil sales in FY27 (T1). 2,500 t per month through MoU holders.",
+     "market": null
+    },
+    "numbers_note": "Segment revenue is not stated. Q1FY27 stainless sales were 14,760 t out of 1,07,771 t total.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Guided FY27 volume of 50,000–60,000 t at the stated 200-series realisation of about ₹1,30,000 per tonne implies roughly ₹650–780 crore. That is about a quarter of trailing sales of ₹2,842 crore.",
+    "earnings_effect": "Higher EBITDA per tonne than the carbon-steel business. Stainless earned ₹12,000–13,000 per tonne in Q2FY27, down from ₹15,000–16,000 because of the QCO relaxation and Chinese imports.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "No, for SS we had already started with 58,000 from November 2024."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, we are supplying approximately 1,200 tons of material to these partners, and our target is to reach a supply volume of around 2,500 tons to MOU holders by the end of this year."
+     },
+     {
+      "doc": "P1",
+      "quote": "Expanded “Sambhv” co-branding network to 30 MoU partners with stainless-steel pipe manufacturers"
+     }
+    ],
+    "watch": "Margins depend on government import policy. Volume growth stalled in Q2FY27 despite the added capacity."
+   },
+   {
+    "name": "DFT mill for larger-diameter ERW pipes (1.5 lakh tpa)",
+    "kind": "capacity",
+    "what": "This is a brownfield direct-forming-technology mill at Sarora. It takes structural pipe capacity from 3.5 to 5 lakh tpa and lets the company make larger sizes, roughly 7 to 14 inches. Management says these sizes are about 20% of the market and the company does not serve them today. Equipment ordering is about 80% complete, and commissioning is targeted for Q2FY28 (September 2027).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced at the FY26 results in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "About 50,000 tonnes of sales adding about ₹300 crore of sales in FY28.",
+     "market": "Sizes the company does not make, which management puts at about 20% of the pipe market."
+    },
+    "numbers_note": "Capex is INR 500 million (₹50 crore).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹300 crore of guided FY28 sales is about 11% of trailing sales of ₹2,842 crore, and about 6–7% of the larger FY28 company.",
+    "earnings_effect": "Management says the DFT mill lifts EBITDA on pipe made from bought-in coil from about ₹2,000–2,500 per tonne to ₹3,500–4,000 per tonne. That is still below the in-house-coil pipe margin of about ₹7,500 per tonne.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Ongoing Brownfield Expansion at Sarora, adding 0.15 MMTPA capacity of Structural Pipes & Tubes through DFT route, targeted for commissioning by Q2FY28"
+     },
+     {
+      "doc": "T1",
+      "quote": "So that will be adding around INR300 crores of sales"
+     }
+    ],
+    "watch": "Larger sizes rely partly on bought-in coil and on approvals, and they compete with established large-diameter makers."
+   },
+   {
+    "name": "Captive power expansion (30 MW Sarora, 25 MW Kesda, 8 MW solar)",
+    "kind": "capacity",
+    "what": "Sarora currently buys about half its electricity from the grid at ₹7.50–8 per unit. Three plants are being added: a 30 MW plant at Sarora (₹150 crore), a 25 MW plant at Kesda, and an 8 MW rooftop solar plant at Kuthrel (₹25 crore). The target is 90% captive power by 2030.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in May 2026. Kesda power is due Q4FY27 and Sarora by September 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Cost saving of ₹60–70 crore a year from the Sarora plant. About 1–1.5% of EBITDA margin (₹1,000–1,500 per tonne) at 90%+ captive power.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the Sarora plant only. Kesda power is about ₹125 crore and solar ₹25 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This adds no sales. It is a cost saving of ₹60–70 crore a year against trailing EBITDA of roughly ₹400 crore.",
+    "earnings_effect": "It raises margin. Management targets 2.5–3% of EBITDA margin accretion by 2030 from power and other cost projects.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So that capex of 30 megawatt power plant of INR150 crores will be live by September 2027, which will help me cost saving of INR60 crores to INR70 crores at minimum."
+     }
+    ],
+    "watch": "Savings depend on timely commissioning and on coal costs."
+   },
+   {
+    "name": "Ferro alloys project (environmental clearance)",
+    "kind": "business_line",
+    "what": "In August 2026 the company received environmental clearance for a Unit-3 project at Sarora covering ferro alloys (4 submerged arc furnaces of 18 MVA) and a 60 MW captive power plant. The documents give no investment, capacity in tonnes or timeline for the ferro alloys part.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Environmental clearance dated August 11, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, revenue or capex for ferro alloys is stated, and management did not discuss it on the calls.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "proposed project of producing Ferro Alloys (SAF 18 MVA × 4 Nos.) and an FBC-based Captive Power Plant (CPP) of 60 MW by Sambhv Steel Tubes Limited (Unit-3)"
+     }
+    ],
+    "watch": "This is only a regulatory approval. No board-approved investment or plan has been described."
+   },
+   {
+    "name": "Government and institutional approvals (EIL, metros, shipyards)",
+    "kind": "customer_class",
+    "what": "The company has received product approvals from government buyers. These include 11 departments in the six months to November 2025, then Engineers India and Chennai Metro, and most recently Mazagaon Dock and Goa Shipyard. Management says these approvals open institutional sales to private and government organisations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "From mid-2025 onwards.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or orders from these customers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Product Approvals received from leading government organizations including Mazagaon Dock Shipbuilders, Goa Shipyard etc."
+     }
+    ],
+    "watch": "Approvals have not yet been shown to turn into disclosed orders."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-09",
+    "kind": "mou",
+    "with": "Ministry of Steel, Government of India",
+    "what": "PLI Scheme 1.2 for specialty steel, covering thin precision-gauge stainless sheets (0.18–0.4 mm).",
+    "opens": "Incentives of roughly 10–15% of revenue on the Kesda thin-gauge stainless output, capped at about ₹200 crore according to T3.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "entered into a Memorandum of Understanding (MoU) with the Ministry of Steel (MoS), Government of India on February 09, 2026"
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Vajra Alloys Private Limited (subsidiary of Krishca Strapping Solutions)",
+    "what": "A 15% equity stake in a planned super-alloy maker.",
+    "opens": "Access to nickel super alloys (Inconel, Monel) as raw material for possible alloy seamless pipes.",
+    "value_cr": 7.52,
+    "doc": "F010",
+    "quote": "the Company has entered into a Share Subscription and shareholder’s Agreement with Vajra Alloys Private Limited on March 31, 2026"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Ministry of Steel (PLI 1.2) for seamless pipes",
+    "what": "A PLI MoU for seamless pipe sales to priority sectors.",
+    "opens": "About 13% of revenue as incentive on seamless pipes sold to sectors such as data centres, semiconductors, defence and nuclear.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So, second, we have also received our PLI approval and we have also signed MoU under PLI 1.2 for seamless pipe sales to the certain priority sector."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "30 stainless-steel pipe manufacturers",
+    "what": "Co-branding MoUs under which partners make pipes from Sambhv coil under the Sambhv brand.",
+    "opens": "A branded stainless pipe presence without the company building its own pipe mills.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Expanded “Sambhv” co-branding network to 30 MoU partners with stainless-steel pipe manufacturers"
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "partnership",
+    "with": "Sachin Ramesh Tendulkar / SRT Sports Management",
+    "what": "A five-year endorsement agreement from December 7, 2026.",
+    "opens": "Brand visibility for steel, stainless and alloy steel products.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "the Company has executed a Services Agreement dated October 30, 2026 (“Agreement”) with Mr. Sachin Ramesh Tendulkar"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Relaxed QCO import norms have allowed low-priced Chinese 200/300-series stainless coil into India. Stainless EBITDA fell to ₹12,000–13,000 per tonne from ₹15,000–16,000.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because of the relaxation of QCO and heavy import from China -- I would say rather heavy dumping from China on 200 series and 300 series coil in India-- the margin shrank a bit"
+   },
+   {
+    "condition": "Hot-rolled coil is in short supply. The company makes more than 80% of its own coil, so it is not affected.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So for me, it is a very ideal scenario where as per your statement market is not getting coil but I am manufacturing my own coil."
+   },
+   {
+    "condition": "Carbon-steel pipe and GP prices have risen in Q3FY27: MS pipe at ₹63–64 per kg against ₹60–61 in Q2, and GP at ₹78–79 against ₹72–73.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "so current realization which is going on for Q3 is approximately INR63 to INR64 for pipe segment"
+   },
+   {
+    "condition": "Demand for stainless seamless pipe is tight, with long waiting periods. This supports the planned new business.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If I see current waiting period for getting a seamless pipe is six months to eight months."
+   },
+   {
+    "condition": "The government is evaluating a minimum import price on 200-series and anti-dumping duty on 300-series stainless steel. Nothing has been imposed yet.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So government is also evaluating, as per our best of the knowledge minimum import price for 200 series, anti-dumping for specifically 300 series"
+   }
+  ],
+  "summary": "The biggest new thing is scale in stainless steel. The ₹810 crore Kesda Phase I plant (3.6 lakh tpa, due March 2027) adds thin-gauge and wider coil and HRAP sales. Management guides about ₹2,000 crore of added sales in FY28, which is about 70% of trailing sales of ₹2,842 crore. Stainless coil itself only began in November 2024 and is already a meaningful part of the business: about 14,000–15,000 t a quarter, sold partly through 30 co-branding partners. The genuinely new-to-company venture is stainless seamless pipe: ₹148 crore of capex for 14,400 tpa, due March 2028, targeting about ₹400 crore of revenue and ₹60–70 crore of EBITDA by FY30, which is about 5–9% of a larger company. A ₹50 crore DFT mill adds larger-diameter ERW pipes worth about ₹300 crore of sales from FY28. Captive power is expected to save ₹60–70 crore a year. On earnings, stainless and seamless carry higher EBITDA per tonne, plus PLI incentives. Against that, stainless margins have already been squeezed by Chinese imports after the QCO relaxation, and debt and working capital rise through FY28. Compared with August, the latest call raised the FY27 EBITDA band to ₹8,000–8,500 per tonne and guided value-added volume of 4.1–4.25 lakh tonnes. Still unproven: whether a quadrupled stainless capacity can be sold at good prices, the ramp-up of a new integrated plant, and the seamless approvals cycle. The Phase II/III plans (₹1,500–2,000 crore) and the ferro alloys clearance have no board-approved plan yet.",
+  "nothing_new_because": null
+ }
+}

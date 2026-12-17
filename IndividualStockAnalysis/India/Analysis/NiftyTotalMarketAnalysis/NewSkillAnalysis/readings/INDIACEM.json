@@ -1,0 +1,539 @@
+{
+ "symbol": "INDIACEM",
+ "stamp": "9ecdf242722f43252d0606c559077b7f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:05:44",
+ "usage": {
+  "input": 89125,
+  "output": 9782,
+  "seconds": 77
+ },
+ "cost_usd": 0.55214,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4504.0,
+   "sales_prev_ttm_cr": 4280.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1142.0,
+   "sales_growth_latest_quarter": 0.022381378692927445,
+   "opm_pct": 13.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 580
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830382",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106708630",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106607271",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512766",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821252",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-18",
+    "title": "Investor presentation",
+    "doc_id": "106702544",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106459291",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — order received from Joint Commissioner of GST & Central Excise, Chennai South Commissionerate.",
+    "doc_id": "106483001",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Orders received from GST Authorities",
+    "doc_id": "106484368",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — The India Cements Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506133",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Scheme of Amalgamation'.",
+    "doc_id": "106556708",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106558502",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Scheme of Amalgamation'.",
+    "doc_id": "106573194",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — The India Cements Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600376",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106626071",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106660191",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Resignation — Resignation of Mr Ashok Ramchandran as Non- Executive Director of the company w.e.f. Jun 23, 2026.",
+    "doc_id": "106671258",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106671292",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106671472",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Letter To Shareholder - Transfer Of Dividend And Corresponding Shares To The Investor Education And Protection Fund'.",
+    "doc_id": "106684440",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Convening the ensuing Annual General Meeting'.",
+    "doc_id": "106692434",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the year ended 31.03.2026'.",
+    "doc_id": "106702139",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — The India Cements Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702472",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Intimation Pursuant To Regulation 36(1)(B) Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106702557",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106707011",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106729890",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Chairman Speech at the 80th Annual General Meeting of the Company'.",
+    "doc_id": "106735066",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Change in Email Address of the Company'.",
+    "doc_id": "106741813",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106766373",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106818909",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — The India Cements Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821235",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — shifting of registered office of the Company.",
+    "doc_id": "106821239",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106866555",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The India Cements Limited makes and sells grey cement, mainly in South India. It is now a subsidiary of UltraTech Cement, and its plants are at Sankar Nagar, Sankari, Chilamkur, Dalavoi, Yerraguntla, Vishnupuram, Malkapur, Banswara and Chennai, with 14.45 MTPA of cement capacity as of FY25. Under a tolling arrangement with the parent, it now makes and sells cement under the UltraTech brand. The parent carries the direct marketing and distribution costs, and from Q1 FY27 the company reports ex-factory sales. In Q2 FY27 it sold 2.83 million tonnes (up 16.2% year on year) on revenue of ₹1,142 crore and earned ₹148 crore of EBITDA, or ₹510 per tonne operating EBITDA. The documents give no segment split; cement is effectively the whole business.",
+  "new": [
+   {
+    "name": "Switch to the UltraTech brand under a tolling arrangement with the parent",
+    "kind": "partnership",
+    "what": "The company stopped selling its own cement brands and now manufactures and sells the parent's UltraTech brand. UltraTech bears the direct marketing and distribution costs and charges a markup per bag. Migration went from 31% of volumes in Q2 FY26 to 58% in December 2025 and 100% by March 2026. This changes the company's pricing position, its cost structure and how its revenue is reported. Freight is now netted out, which is why reported logistics cost fell from ₹198 crore to ₹40 crore year on year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Brand conversion began in FY26 and was 100% complete at the end of March 2026; ex-factory reporting started in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 993,
+     "revenue_period": "Q1 FY27, like-for-like net of freight (vs ₹821 crore a year earlier)",
+     "share_of_sales_pct": 100,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA of INR1,000 per ton for India Cements, of which INR800 in India Cements books and INR200 in UltraTech books",
+     "market": null
+    },
+    "numbers_note": "The 100% share reflects completed brand migration, not a separate revenue line. Reported revenue is not comparable with earlier periods because of the ex-factory accounting change. Part of the economics of India Cements' volume (about ₹200 per tonne, per management) is booked at UltraTech rather than at this company.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "All of the company's cement already sells under the UltraTech brand. In Q4 FY26 only 0.39 of 3.12 million tonnes was still non-UltraTech brand.",
+    "earnings_effect": "The company says the brand transition cut marketing cost: other costs per tonne fell 17% year on year in Q2 FY27, and operating EBITDA per tonne rose by ₹177 year on year. However, management says about ₹200 per tonne of the targeted ₹1,000 per tonne will sit in UltraTech's books, not this company's.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "India Cements manufactures and sells the UltraTech brand, but does not carry any direct marketing and distribution costs."
+     },
+     {
+      "doc": "T2",
+      "quote": "the revenues were INR993 crores as compared to INR821 crores on a like-forlike basis, which is a 21% growth in revenues, backed by a 19% growth in their volumes."
+     },
+     {
+      "doc": "T3",
+      "quote": "So you will see INR800 in India Cements books and INR200 of that coming in UltraTech books."
+     }
+    ],
+    "watch": "Related-party pricing (the parent's per-bag markup) decides how much of the brand benefit reaches India Cements' minority shareholders."
+   },
+   {
+    "name": "₹2,000 crore plant upgradation and efficiency programme",
+    "kind": "technology",
+    "what": "The parent approved about ₹2,000 crore of investment for this company. It covers converting 4/5-stage preheaters to 6-stage preheaters, upgrading coolers, 24 MW of waste heat recovery, 263 MW of renewable power and 2.8 MTPA of capacity expansion. ₹1,728 crore was committed by September 2026, and upgradation shutdowns started in Q2 FY27 and are to continue through Q3 and Q4. Management ties this programme to its target of ₹1,000 per tonne EBITDA, against ₹510 per tonne in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Programme committed after the acquisition by UltraTech; spending rose from ₹144 crore (January 2026) to ₹1,728 crore committed by September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "EBITDA of INR1,000 per ton for India Cements remains very much in sight with the full benefit of the capex program flowing through the P&L from Q4 fiscal '28",
+     "market": null
+    },
+    "numbers_note": "T3 splits the programme as ₹1,592 crore for efficiency plus ₹400 crore for capacity expansion. The ₹1,000 per tonne target includes about ₹200 per tonne booked at UltraTech.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost programme rather than a revenue line. Its stated effect is on EBITDA per tonne (from ₹510 in Q2 FY27 to ₹1,000 by Q4 FY28), not on sales.",
+    "earnings_effect": "This is near-term negative. In Q2 FY27, shutdowns raised stores costs and forced clinker purchases; other costs rose 22% quarter on quarter, and EBITDA per tonne fell from ₹603 to ₹510. Management says margins should step up sharply once the work is complete, with Q4 FY28 promised as 'a fabulous quarter'.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Upgradation Projects started across Plants and expected to be continued in Q3 and Q4"
+     },
+     {
+      "doc": "T1",
+      "quote": "India Cements, where we clocked INR500 per ton in their books will get a lot of cost improvement advantage now to take us to a 4-digit mark"
+     },
+     {
+      "doc": "T3",
+      "quote": "We had committed INR1,592 crores for India Cements for efficiency improvement, plus another INR400 crores for capex on capacity expansion"
+     }
+    ],
+    "watch": "The ₹1,000 per tonne goal is a target 18 months away. Meanwhile, the shutdowns are depressing margins, and fuel inflation from the West Asia conflict could offset the savings."
+   },
+   {
+    "name": "Cement capacity expansion from 14.45 to 17.55 MTPA",
+    "kind": "capacity",
+    "what": "The company plans to add 3.10 MTPA of cement capacity by FY28: 1.80 MTPA at Chennai, 0.90 MTPA at Banswara and 0.40 MTPA at Dalavoi. That would take total capacity from 14.45 MTPA to 17.55 MTPA. The documents tie about ₹400 crore of the programme to capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Part of the post-acquisition investment programme; targeted for completion by FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "17.55 MTPA cement capacity by FY28",
+     "market": null
+    },
+    "numbers_note": "P1 shows a 3.10 MTPA addition in its table, while the initiatives slide says about 2.8 Mtpa.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The new 3.10 MTPA is about 18% of the planned 17.55 MTPA. If it runs at the same utilisation as the existing plants, it could supply a similar share of sales.",
+    "earnings_effect": "Not stated separately; management lists new capacity and operating leverage among the drivers toward ₹1,000 per tonne.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expansion of Cement Capacities by 2.8 Mtpa"
+     },
+     {
+      "doc": "T3",
+      "quote": "We had committed INR1,592 crores for India Cements for efficiency improvement, plus another INR400 crores for capex on capacity expansion"
+     }
+    ],
+    "watch": "No commissioning dates are given for each plant, and Southern pricing has historically been volatile."
+   },
+   {
+    "name": "Captive renewable power through stakes in green-energy companies",
+    "kind": "partnership",
+    "what": "Over the year the company bought minority stakes in four renewable power generators to secure captive green power. These are First Energy 8 (10.76%), FPEL Services (12.48%), Amplus TN One Energy (26%) and Zenataris Renewable Energy (3.62%). The renewable share of its power rose from 7.1% to 24.7% year on year. Renewable power cost ₹4.86 per kWh against ₹6.70 from the state grid, and total power cost per tonne fell 14% year on year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First stake agreement filed March 2026; further stakes in June, September and October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a step change in the green power trajectory from around 3% of their power requirements to about 86% of their power requirements by the end of fiscal '28 (T2); presentation shows green power (RE+WHRS) from 6% to 80% by FY29",
+     "market": null
+    },
+    "numbers_note": "The stake values are not given in the filings excerpted. The two targets differ: T2 says about 86% by FY28, while P1/P2 say 80% by FY29.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an input-cost measure, not a sales line.",
+    "earnings_effect": "It lowers power cost. Power cost per tonne fell from ₹615 to ₹527 year on year in Q2 FY27, helped by cheaper renewable power. Fuel costs, however, rose.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "and Shareholders Agreement to acquire 26% equity shares of Amplus TN One Energy"
+     },
+     {
+      "doc": "T2",
+      "quote": "a step change in the green power trajectory from around 3% of their power requirements to about 86% of their power requirements by the end of fiscal '28."
+     }
+    ],
+    "watch": "Power is about 16% of costs, while fuel (34% of costs and up 14% year on year) is the larger exposure and is not addressed by these stakes."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-16",
+    "kind": "acquisition",
+    "with": "First Energy 8 Private Limited",
+    "what": "Acquisition of a 10.76% stake together with a captive power agreement",
+    "opens": "Captive renewable power at lower cost",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "the Company has entered into Captive Power Agreement and Share Subscription"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "acquisition",
+    "with": "FPEL Services Private Limited",
+    "what": "Acquisition of a 12.48% stake together with an energy supply agreement",
+    "opens": "Captive renewable power",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "equity shares of FPEL SERVICES PRIVATE LIMITED, a company engaged in"
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "acquisition",
+    "with": "Amplus TN One Energy Private Limited",
+    "what": "Acquisition of a 26% stake together with power purchase agreements",
+    "opens": "Captive renewable power in Tamil Nadu",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "and Shareholders Agreement to acquire 26% equity shares of Amplus TN One Energy"
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "acquisition",
+    "with": "Zenataris Renewable Energy Private Limited",
+    "what": "Acquisition of a 3.62% stake together with an energy supply agreement",
+    "opens": "Captive renewable power",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "and Shareholders Agreement to acquire 3.62% equity shares of Zenataris Renewable"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fuel costs rose sharply after the West Asia conflict flared up again. The company's fuel cost per tonne rose 14% year on year and 9% quarter on quarter in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Pet coke prices have shot through the roof."
+   },
+   {
+    "condition": "Cement prices rose from late September into October. The parent says spot prices are about 5% above the Q2 average. India Cements' own net realisation was still down 1.3% quarter on quarter in Q2.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Prices for your benefit have risen substantially in the month of October and continue to stay high."
+   },
+   {
+    "condition": "The South, this company's core market, is described as the strongest region for prices, volumes and capacity utilisation.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "South have been the strongest momentum in prices, volume and capacity utilization."
+   },
+   {
+    "condition": "Domestic coal is in short supply for cement makers because Coal India is giving priority to power plants.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Domestic coal is squeezed because Coal India is first catering to the domestic TPP."
+   },
+   {
+    "condition": "Tamil Nadu has imposed a levy of ₹160 per tonne. Management says it is already accounted for and that no reversal is expected.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So that INR160 per ton of Tamil Nadu levy, is this accounted for in this quarter or not?"
+   }
+  ],
+  "summary": "What is new at India Cements is mostly its new owner's playbook rather than a new business. All its cement now sells under the UltraTech brand through a tolling arrangement with the parent. A ₹2,000 crore programme is underway: kiln upgrades, waste heat recovery and renewable power, plus 3.10 MTPA of extra capacity that would take it to 17.55 MTPA by FY28. It has also taken minority stakes in four renewable power companies to cut power costs. Volumes grew 16.2% year on year in Q2 FY27, and the added capacity is about 18% of the planned FY28 total, so it could lift sales by a similar order of magnitude. The main earnings case is margin: management targets ₹1,000 per tonne EBITDA by Q4 FY28 against ₹510 in Q2 FY27, but about ₹200 per tonne of that sits in UltraTech's books, not this company's. The upgrade shutdowns and fuel inflation from the West Asia conflict are hurting margins now. The Ultravolt wires-and-cables launch, the growth in UltraTech's overall capacity and its dividend plans, all discussed on these calls, belong to the parent and are not businesses of India Cements. The board has also approved shifting the registered office from Tamil Nadu to Maharashtra, subject to shareholder and regulatory approval.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,828 @@
+{
+ "symbol": "RELIGARE",
+ "stamp": "55abeeeba7b7412b18d90f784ad5fd6a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:52",
+ "usage": {
+  "input": 173248,
+  "output": 8008,
+  "seconds": 65
+ },
+ "cost_usd": 0.853152,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9254.0,
+   "sales_prev_ttm_cr": 7648.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2381.0,
+   "sales_growth_latest_quarter": 0.14636494944631684,
+   "opm_pct": -3.9,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 646
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865079",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749955",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628448",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541565",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450199",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857764",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740565",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Religare Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442906",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Babu Rao P as Group Chief Compliance Officer w.e.f. November 13, 2025 in addition to his existing role of Group General Counsel of the company.",
+    "doc_id": "106443036",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Pratul Gupta as Chief Financial Officer of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443037",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Management — approval of appointment of Director subject to receipt of RBI approval",
+    "doc_id": "106443038",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106469586",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Appointment of Chairperson for period starting from January 01, 2026 to March 31, 2026'.",
+    "doc_id": "106486319",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding Care Health Insurance Limited, a material Subsidiary of Religare Enterprises Limited '.",
+    "doc_id": "106512714",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Religare Enterprises likely to announce demerger and listing of Care Health Insurance. The response from the Company is awaited.",
+    "doc_id": "106517851",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "News Verification — The Exchange has sought clarification from Religare Enterprises Limited with respect to recent news item captioned Religare Enterprises likely to announce demerger and listing of Care Health Insurance. The response from the Company is attached.",
+    "doc_id": "106518492",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Outcome of Board Meeting of Religare Enterprises Limited ( the Company ) Change in Registered office and Change in place of keeping of books of accounts",
+    "doc_id": "106535661",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Religare Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535709",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Demerger — Scheme of Arrangement between Religare Enterprises Limited ( Demerged Company / REL ) and Religare Finvest Limited ( Resulting Company / RFL ) and their respective shareholders and creditors ( Scheme of Arrangement or Scheme )",
+    "doc_id": "106536008",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Religare Enterprises Ltd Announces Strategic Demerger to Unlock Shareholder Value and Accelerate Growth Across Insurance and Financial Services Businesses\".",
+    "doc_id": "106536009",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549147",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560846",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr. Arjun Lamba as Whole Time Director designated as Executive Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106574614",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574791",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Resignation — Resignation of Mrs Richa Mishra, Director & Group Head Human Resources of the Company (designated as Senior Managerial Personnel of the Company) w.e.f. April 06, 2026.",
+    "doc_id": "106582153",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Intimation of EGM",
+    "doc_id": "106587049",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — General Updates w.r.t Appointment of Mr. Ajay Shah as MD & CEO of Care Health Insurance Limited, a material subsidiary of Religare Enterprises Limited",
+    "doc_id": "106600638",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — General Updates w.r.t Appointment of Mr. Manish Vishnu Dodeja as Whole Time Director of Care Health Insurance Limited, a material subsidiary of Religare Enterprises Limited",
+    "doc_id": "106600639",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — General Updates w.r.t Cessation of Mr. Anuj Gulati as MD & CEO of Care Health Insurance Limited, a material subsidiary of Religare Enterprises Limited",
+    "doc_id": "106600640",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605836",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106613189",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613379",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — ''. General Updates",
+    "doc_id": "106615209",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106615281",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Religare Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619410",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106619427",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'General Announcement'.",
+    "doc_id": "106619459",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Details of KMP under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106619470",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Religare Enterprises Limited FY26 consolidated revenue at &#8377;8,493.84 crore; Strategic initiatives to accelerate momentum in FY27\".",
+    "doc_id": "106619513",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'General Updates w.r.t Religare Finvest Limited (a material subsidiary of REL)'.",
+    "doc_id": "106671556",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'General Updates w.r.t Religare Housing Development Finance Corporation Limited (step-down subsidiary of REL)'.",
+    "doc_id": "106675704",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'General Updates Credit Rating of Religare Housing Development Finance Corporation Limited , a step down subsidiary of Religare Enterprises Limited",
+    "doc_id": "106681883",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106681935",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Demerger — receipt of Observation Letter with no objection from National Stock Exchange of India Limited and no adverse observations from BSE Limited in relation to the Scheme of Arrangement between Religare Enterprises Limited ( Demerged Company / REL ) and Religare Finvest Limited ( Resulting Company / RFL ) and their respective shareholders and creditors (\"Scheme\")",
+    "doc_id": "106689465",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106691133",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106691136",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Resignation of Mr Anuj Jain as Company Secretary & Compliance Officer of the company w.e.f. July 31, 2026.",
+    "doc_id": "106719780",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — update on announcement dated June 20, 2024",
+    "doc_id": "106722558",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Update on announcements dated February 26, 2025 and May 12, 2026",
+    "doc_id": "106727350",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729560",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR Regulations 2015-Update on Demerger Scheme",
+    "doc_id": "106730552",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI LODR Regulations 2015",
+    "doc_id": "106730572",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106740166",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Religare Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740231",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr Arjun Lamba as Managing Director of the company w.e.f. August 12, 2026.",
+    "doc_id": "106740251",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Religare delivers robust Q1 FY27 performance, strengthens earnings momentum\".",
+    "doc_id": "106740260",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106740268",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106755721",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General intimation about AGM",
+    "doc_id": "106763061",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764507",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106764558",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'BRSR for FY 2025-26'.",
+    "doc_id": "106767012",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Updates — ''.",
+    "doc_id": "106779953",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — establishment of new Corporate Office of the Company",
+    "doc_id": "106784766",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784772",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Management — re-designation of Mr. Arjun Lamba as Managing Director",
+    "doc_id": "106794148",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Update about appointment in subsidiary'.",
+    "doc_id": "106808110",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Ms Dipti Jayesh Khandelwal as Company Secretary & Compliance Officer of the company w.e.f. October 31, 2026.",
+    "doc_id": "106835865",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106837515",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106842217",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845410",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845431",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — credit rating of Religare Housing Development Finance Corporation Limited, a step down subsidiary of Religare Enterprises Limited",
+    "doc_id": "106850915",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Announcement under Regulation 30(9) of SEBI LODR Regulations 2015'.",
+    "doc_id": "106851824",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Religare Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857505",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Religare Enterprises reports steady Q2 and H1 FY27 results, gears up for its next phase of execution-led growth\".",
+    "doc_id": "106857534",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — update on the governance review",
+    "doc_id": "106857543",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — ''Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106875861",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — allotment of equity shares by Care Health Insurance Limited (CHIL) material subsidiary of the company, in its rights issue in pursuance of Regulation 30 of SEBI (LODR) Regulation, 2015",
+    "doc_id": "106886457",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Religare Enterprises is a listed holding company (a core investment company) with two segments. Insurance is Care Health Insurance, which the company calls India's second-largest standalone health insurer; REL held 63.2% of it as stated in the November 2025 call. Financial services covers Religare Broking (retail broking, margin funding and e-governance services), Religare Finvest (an NBFC that is only now restarting lending) and Religare Housing Development Finance (affordable housing loans). In H1 FY27 insurance produced ₹4,439 crore of the ₹4,728 crore segment revenue, about 94%, and financial services produced ₹287 crore, about 6%. The consolidated loss of ₹145 crore for the half arises because Care's Ind AS 117 profit is not yet reflected in the consolidated accounts, owing to a one-year forbearance.",
+  "new": [
+   {
+    "name": "Religare Finvest restarts retail lending (LAP, business loans, used car loans)",
+    "kind": "business_line",
+    "what": "Religare Finvest had made no new loans for about 7 to 10 years while it worked under the RBI's Corrective Action Plan. After that plan was lifted, it disbursed its first new loan, a loan against property in Noida, on 6 November 2026. It has opened branches in Lucknow, Kanpur and Noida, offers loans against property, business loans and used car loans, and plans to enter Tamil Nadu, Maharashtra and Rajasthan next. This matters because it puts to work a balance sheet with about ₹963 crore of tangible net worth and ₹660 crore of cash and liquid investments that currently earns very little.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First loan disbursed on 6 November 2026; branches opened in the first week of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Current year 'lower than INR100 crores' of disbursement. 'next year we have a target of INR1,500 to INR1,700 crores of disbursement' (as on March '28). An aspiration of a 'INR10,000 crores, INR15,000 crores book size' 'over a four- to five-year timeframe'. Target yield 'around 15.5%'.",
+     "market": null
+    },
+    "numbers_note": "RFL's current income (₹58.7 crore net total income in H1 FY27) comes mostly from recoveries on its legacy NPA book, not from new lending. The legacy SME book is about ₹43 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If disbursements of ₹1,500–1,700 crore by March 2028 build a book of roughly that size, interest at the stated target yield of about 15.5% would be about ₹230–265 crore a year. That is roughly 2.5–3% of last-twelve-month sales of ₹9,254 crore. The ₹10,000–15,000 crore book is a 4–5 year aspiration, so it falls largely beyond the three-year window.",
+    "earnings_effect": "The business is in an investment phase. RFL's pre-provision operating profit was negative ₹5.1 crore in Q1 FY27, and management expects branches to take 15 to 18 months to reach full productivity. The stated aim is an overall ROA of about 2.5–2.8% in the short term, with 2–2.5% on secured products.",
+    "evidence": [
+     {
+      "doc": "F067",
+      "quote": "Religare Finvest Limited (“RFL”), a material subsidiary of the Company, has re-started it’s lending business and has disbursed its first loan today i.e. November 06, 2026 post removal of Corrective Action Plan (CAP) imposed by Reserve Bank of India."
+     },
+     {
+      "doc": "T1",
+      "quote": "but next year we have a target of INR1,500 to INR1,700 crores of disbursement."
+     },
+     {
+      "doc": "T2",
+      "quote": "for about a INR10,000 crores, INR15,000 crores book size."
+     }
+    ],
+    "watch": "Underwriting quality, branch productivity and funding for a newly rebuilt team with no recent track record are all unproven, and new branches take 15 to 18 months to mature."
+   },
+   {
+    "name": "Housing finance rebuild with ₹250 crore capital commitment",
+    "kind": "business_line",
+    "what": "The affordable housing subsidiary's AUM has been flat at about ₹243 crore because it could not access market funding while its parent was under the RBI's corrective plan. REL has committed ₹250 crore of capital, a new CEO has been hired, IT is being rebuilt, and management says the business will restart in January. The focus is self-employed borrowers in Tier-2 and Tier-3 towns.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Capital earmarked in the September 2025 preferential issue; restart stated for January (T1, November 2026).",
+    "numbers": {
+     "revenue_cr": 14.39,
+     "revenue_period": "H1 FY27 total income",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we can easily target a four digit kind of a franchise in few years' (T5)",
+     "market": "Affordable housing market growing at ~20% CAGR (industry estimate, P1)"
+    },
+    "numbers_note": "The ₹14.39 crore of H1 FY27 income is about 0.3% of the ₹4,717 crore consolidated H1 total income.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the 'four digit' (₹1,000 crore-plus) AUM ambition at the roughly 15% portfolio yield would give about ₹150 crore of income. That is under 2% of sales of ₹9,254 crore.",
+    "earnings_effect": "The business is loss-making: a loss of ₹8.35 crore in Q2 FY27 and ₹13.35 crore in H1, driven by higher technology and depreciation costs. In May 2026 management asked for 12 to 18 months to reach profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our housing finance business is also coming along, this will start in January."
+     },
+     {
+      "doc": "T5",
+      "quote": "we can easily target a four digit kind of a franchise in few years"
+     }
+    ],
+    "watch": "The book has not grown for years and losses widened in Q2 FY27, so the turnaround is still only a plan."
+   },
+   {
+    "name": "Care Health GIFT City reinsurance operations",
+    "kind": "geography",
+    "what": "Care Health began operations at GIFT City in June 2024 to accept reinsurance business. It acts as a reinsurer for foreign insurers based in Dubai and the Middle East, which takes Care beyond Indian direct health insurance.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are disclosed, and it is not mentioned in the two latest calls.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no premium, profit or target for the GIFT City business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And we started Gift City operations in June 2024 to underwrite RE acceptance business and policies across the globe."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are acting as a reinsurer for foreign insurance companies they are based out of Dubai and Middle East and this is how we are expanding over the years."
+     }
+    ],
+    "watch": "Its size and profitability are undisclosed, so it may remain immaterial."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The GST exemption on individual health insurance policies has lifted retail demand. Care's retail business grew 44% in H1 FY27 on a full-premium basis.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The exemption of GST on individual health insurance policy materially improved affordability for customers by removing the 18% exposure, which supported stronger demand across the segment."
+   },
+   {
+    "condition": "The 1/n accounting rule for long-term policies defers premium and profit. As a result, Care reports I-GAAP losses (a ₹255 crore loss before tax in H1 FY27) and its solvency ratio, calculated on I-GAAP, is pressured to 1.55x. Management expects normalisation from about October 2027.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So 1/n was introduced by the regulator in October '24, and these are transition years, so, and hence there is a loss in 1/n basis."
+   },
+   {
+    "condition": "Proposed IRDAI distribution rules could force some servicing back in-house, require discounts to be passed to customers, and shift the channel mix. Management says about 55–56% of the business is unaffected.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So while the regulation there may be a short-term pain, but overall combined, my sense is we will be able to maintain 99% to 100% on this."
+   },
+   {
+    "condition": "IRDAI is working on risk-based solvency calculated on Ind AS numbers. Management says this would add over ₹1,000 crore to the net worth base used for solvency, but it is still at draft stage.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So the moment the solvency is shifted on an Ind AS basis, this INR1,000 crores is going to add to that base and we are going to see a very different number for the solvency."
+   },
+   {
+    "condition": "Competition in health insurance is high, and management expects it to rise as new players enter.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So intensity is high on the health insurance, we all understand it and we know that."
+   }
+  ],
+  "summary": "Most of Religare is not new: about 94% of segment revenue comes from Care Health Insurance, whose fast growth (35% GWP growth in H1 FY27) is driven mainly by an industry change, the GST exemption on individual health policies, rather than a new business. The main new item is Religare Finvest's return to lending, with loans against property, business loans and used car loans, after a gap of 7 to 10 years. It disbursed its first loan on 6 November 2026 and targets ₹1,500–1,700 crore of disbursements by March 2028 at a yield of about 15.5%. At that scale it would add roughly 2.5–3% of current sales in interest income. The ₹10,000–15,000 crore book aspiration is set over four to five years. The housing finance restart, due in January 2027 with ₹250 crore of committed capital, and Care's GIFT City reinsurance arm are too small or too undisclosed to move group sales. For earnings, both lending businesses are in an investment phase: RFL's operating profit before provisions was negative in Q1 FY27 and housing finance lost ₹13 crore in H1. RFL's stated aim is an ROA of 2.5–2.8% once scaled. Execution by newly hired teams is unproven, and the group's main value-unlocking step, the demerger, was rejected by the RBI in August 2026.",
+  "nothing_new_because": null
+ }
+}

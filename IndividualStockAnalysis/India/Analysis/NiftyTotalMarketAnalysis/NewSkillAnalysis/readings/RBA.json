@@ -1,0 +1,795 @@
+{
+ "symbol": "RBA",
+ "stamp": "f35562f574045a478ea9e48445f8a6db",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:16",
+ "usage": {
+  "input": 105916,
+  "output": 11855,
+  "seconds": 97
+ },
+ "cost_usd": 0.6607639999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3090.0,
+   "sales_prev_ttm_cr": 2673.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 845.0,
+   "sales_growth_latest_quarter": 0.20199146514935995,
+   "opm_pct": 13.0,
+   "industry": "Restaurants",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 734
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842376",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728271",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628984",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524100",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834644",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722087",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106461237",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — the Order received by the Company under Food Safety and Standards Act, 2006.",
+    "doc_id": "106474726",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Action(s) taken or orders passed — Order received by the Company under Legal Metrology Act, 2009",
+    "doc_id": "106499818",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Board meeting held on January 20, 2026.",
+    "doc_id": "106502707",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press release on the acquisition of controlling stake in the Company by Inspira Global.\"",
+    "doc_id": "106502709",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Preferential issue — Preferential issue of Equity Shares and Warrants.",
+    "doc_id": "106502714",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Receipt of Public announcement in relation to open offer.'",
+    "doc_id": "106502723",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Public Announcement-Open Offer — Motilal Oswal Investment Advisors Limited has submitted to the Exchange a copy of Public Announcement under Regulations 3(1) and 4 Read with Regulations 13(1), 14 and 15(1) of the securities and Exchange Board of India (SAST) Regulations, 2011 and Subsequent amendments thereto for the attention of the public shareholders of the company",
+    "doc_id": "106502729",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — receipt of Detailed Public Statement in relation to Open Offer",
+    "doc_id": "106509532",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — Motilal Oswal Investment Advisors Ltd has submitted to the Exchange a copy of Detailed public statement in terms of Regulations 3(1) and (4) Read with Regulations 13(4), 14(3), and 15(20 and other applicable provisions of the SEBI (SAST) Regulations, 2011 as amended from time to time, to the public shareholders ( as defined below) of the company.",
+    "doc_id": "106510109",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Restaurant Brands Asia Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518026",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release on the Unaudited Financial Results of Restaurant Brands Asia Limited for the quarter ended December 31, 2025\".",
+    "doc_id": "106518100",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Additional information with respect to the notice of \"01/2025-26 extra-ordinary general meeting\" dated January 20, 2026 for the extra-ordinary general meeting of the Company scheduled to be held on Friday, February 13, 2026 (\"EGM Notice\")'.",
+    "doc_id": "106518477",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106599868",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Restaurant Brands Asia Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623098",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Financial Results for the quarter ended March 31, 2026\".",
+    "doc_id": "106623117",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — receipt of approval of Competition Commission of India for the Proposed Transaction.",
+    "doc_id": "106632397",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial Year 2025-26.'.",
+    "doc_id": "106635484",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — Motilal Oswal Investment Advisors Ltd has submitted to the Exchange a copy of letter of Offer.",
+    "doc_id": "106641730",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Outcome of Board Meeting — Outcome of Fund Raising Committee Meeting held on Jun 02, 2026.",
+    "doc_id": "106652886",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — Motilal Oswal Investment Advisors Limited has submitted the Exchange a copy of pre offer advertisement in accordance with Regulation 18(7) of the SEBI (SAST) Regulations, 2011, and subsequent amendments thereto, and corrigendum to the detailed public statement with respect to the open offer, for the attention of the public shareholders of the company.",
+    "doc_id": "106656167",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — completion of subscription of redeemable cumulative non-convertible preference shares.",
+    "doc_id": "106669962",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Action(s) taken or orders passed — the Order received by the Company under Food Safety and Standards Act, 2006.",
+    "doc_id": "106681887",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 07, 2026.",
+    "doc_id": "106689713",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — Press Release on completion of acquisition of Restaurant Brands Asia Limited by Inspira Global.",
+    "doc_id": "106689715",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106689720",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Reclassification of Promoter and Member of the Promoter Group of Restaurant Brands Asia Limited",
+    "doc_id": "106689725",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106689731",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106691709",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106691712",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — Motilal Oswal Investment Advisors Ltd has submitted to the Exchange a copy of Post offer Advertisement under Regulation 18(12) of the SEBI (SAST) Regulations, 2011, as amended (SEBI(SAST) Regulations\")for the attention of the Public shareholders of the company.",
+    "doc_id": "106692486",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106693321",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106700623",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Thirteenth (13th) Annual General Meeting'.",
+    "doc_id": "106708681",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — Business Responsibility and Sustainability Report for the FY 2025-26",
+    "doc_id": "106714360",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Restaurant Brands Asia Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722040",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106722061",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release on the Unaudited Financial Results of Restaurant Brands Asia Limited for the quarter ended June 30, 2026\".",
+    "doc_id": "106722071",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) taken or orders passed — the Orders received by the Company under Food Safety and Standards Act, 2006.",
+    "doc_id": "106752591",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Action(s) taken or orders passed — the Order received by the Company under Food Safety and Standards Act, 2006.",
+    "doc_id": "106769568",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Press Release on Burger King® India hits 600 Restaurants, marking a milestone in its growth story\".",
+    "doc_id": "106777567",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — completion of subscription of redeemable cumulative non-convertible preference shares of PT Sari Burger Indonesia",
+    "doc_id": "106780628",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106781715",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Intimation regarding launch of new corporate website and change in email address for Investor Relations / Grievances",
+    "doc_id": "106832349",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Restaurant Brands Asia Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834618",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106834629",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Press Release on the Unaudited Financial Results for the quarter ended September 30, 2026.",
+    "doc_id": "106834658",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106834678",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Management — appointment of Chief Executive Officer - India Business.",
+    "doc_id": "106834702",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Management — designating the officials of the Company as Senior Management Personnel.",
+    "doc_id": "106834719",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Acquisition — Acquisition of OCPS, Conversion of Loan into OCPS and change in terms of NCPS of PT Sari Burger Indonesia (Subsidiary).",
+    "doc_id": "106834745",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Burger King® India Powers Up the Fandom with The Bold New Doomsday Whopper Inspired by Avengers: Doomsday Ahead of the Anticipated Theatrical Release\".",
+    "doc_id": "106843672",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Restaurant Brands Asia Limited has been allotted equity shares of Navitas Anant Renewables Two Private Limited.",
+    "doc_id": "106852238",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Appointment — Appointment of Ms. Nithyalakshmi Subramanian (DIN: 11183504) as an Additional Director (Non-Executive and Independent) of the company w.e.f. December 15, 2026.",
+    "doc_id": "106886365",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Restaurant Brands Asia runs Burger King quick-service restaurants in India and Indonesia, and Popeyes restaurants in Indonesia, selling burgers, chicken, café drinks and desserts to dine-in, takeaway and delivery customers. In Q2 FY27 consolidated revenue was about ₹845 crore. Burger King India had 607 restaurants in 144 cities and gave 83% of revenue. Burger King Indonesia had 137 restaurants and gave 15%, and Popeyes Indonesia had 25 restaurants and gave 2%. In July 2026 control of the company passed to a new promoter group, Inspira Global (Lenexis Foodworks and associates), through a preferential issue and warrants.",
+  "new": [
+   {
+    "name": "BK Café beverage and snack layer (India)",
+    "kind": "product",
+    "what": "BK Café was launched in 2022 to fill a beverage gap. Management says it is now in almost all Indian restaurants. It is meant to build visit frequency in the hours between meals and, later, at breakfast, and eggs have been brought in selectively in some markets. The company does not report café sales separately but has a long-term target for café volume per restaurant.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in 2022; available in almost all restaurants by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over the next 4, 5 years, to get that volume to come somewhere close to INR25,000 per restaurant per day",
+     "market": null
+    },
+    "numbers_note": "Café sales are already included in reported India ADS (₹131,000 per restaurant per day). The company does not disclose the café's current share.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹25,000 per restaurant per day against India ADS of ₹131,000 is about 19% of India restaurant sales, or roughly 16% of group sales if the target were fully met. The target is 4-5 years out, the current café level is not disclosed, and part of it is already in the base, so about three years out a band of 5-10% is the stated-data reading.",
+    "earnings_effect": "Management says ancillary items such as drinks and waffle cones carry very high gross margin and are helping lift India gross margin, which reached 70.4% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our ambition is over the next 4, 5 years, to get that volume to come somewhere close to INR25,000 per restaurant per day."
+     },
+     {
+      "doc": "T2",
+      "quote": "So Burger King Cafe continues to grow, and we have long-term strategy to make this a prominent part of our menu structure."
+     }
+    ],
+    "watch": "Café sales are never broken out, and management says newer restaurants run at lower café volumes, so progress toward ₹25,000 a day cannot be checked."
+   },
+   {
+    "name": "Premium limited-time-offer platform and co-branded launches (Korean, Peri-Peri, Avengers)",
+    "kind": "product",
+    "what": "Burger King India has added a premium layer above its value menu through limited-time flavour burgers priced around ₹200. Korean Season 1 was followed by Korean Season 2 and then Peri-Peri, and each beat the last on volume. From November 2026 the company is running a full co-branded Avengers programme covering product and packaging. Management says this premium layer brings in extra sales and raises the average bill.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Korean range in FY26; Korean Season 2 in Q1 FY27; Peri-Peri in July 2026; Avengers from November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 30% is volume growth of each limited-time offer over the previous one, not revenue growth. Product-mix figures are not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives no revenue or share figures for the premium offers and says it does not share product mix for competitive reasons.",
+    "earnings_effect": "Management says the premium items carry a higher average check and higher rupee gross margin. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now Korean Season 1 was a strong performance, Korean Season 2 that came in quarter one this year was 30% better volumes than Korean Season 1, and Peri-Peri helped us deliver 30% better volumes than Korean Season 2."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is a full integration of product, packaging, a complete program"
+     }
+    ],
+    "watch": "Limited-time offers are temporary by nature, and management itself says growth will keep coming mainly from traffic rather than from a higher bill."
+   },
+   {
+    "name": "Families pillar and kids meal platform (India)",
+    "kind": "customer_class",
+    "what": "In Q2 FY27 the company added 'Families' as a new strategic pillar for India, aimed at a customer segment it had not targeted before. A kids meal platform is launching from November-December 2026, with a family range of products to follow. Management expects it to add volume and some increase in the average bill.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced in October 2026; launching November-December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or traffic figure for the family or kids programme.",
+    "earnings_effect": "Management expects the extra volume to give operating leverage, helping restaurant EBITDA move from about 13% toward 15%. No separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Families program is what we're launching this month, this in November, and you will start to experience over the next several months the efforts around our Family program, which will now become one of our pillars as we move forward as a business."
+     },
+     {
+      "doc": "T1",
+      "quote": "In this, you will find a kids family program that is being launched."
+     }
+    ],
+    "watch": "Nothing has been sold yet, so whether families add meaningful traffic is unproven."
+   },
+   {
+    "name": "Burger King Indonesia turnaround: Super Hemat value platform and asset upgrade",
+    "kind": "product",
+    "what": "After two consumer boycotts hit the business, Burger King Indonesia launched a new value platform, Super Hemat, in late September 2026. Management says it added about 35-40 transactions per day per restaurant, and a national rollout is planned in Q3. The company is now putting fresh capital into the subsidiary in tranches, for losses, working capital and upgrades to HVAC, broilers, kitchen equipment and store fronts. Management says no new Indonesian restaurants are planned this year or next.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Super Hemat launched late September 2026; preference-share investments in June and September 2026",
+    "numbers": {
+     "revenue_cr": 116.5,
+     "revenue_period": "Q2 FY27 (Burger King Indonesia)",
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to improve every restaurant on a daily basis by 5 million IDR per day per restaurant; from 19-20 million IDR ADS to about 25 million, and back toward the past 15% restaurant EBITDA margin and 27 million IDR ADS",
+     "market": null
+    },
+    "numbers_note": "Revenue is ₹1,165 million for Q2 FY27 (P1). An analyst put the planned capital at ₹130 crore and management confirmed it. Investments completed so far: IDR 35 billion (June 2026) and IDR 100 billion (September 2026), which is roughly ₹19 crore and ₹54 crore at the 186 IDR/INR rate used in P1. capex_cr is left null because this is not all capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The target uplift of IDR 5 million per restaurant per day across 137 restaurants is about IDR 250 billion a year, or about ₹134 crore at 186 IDR/INR. That is roughly 4% of trailing sales of ₹3,090 crore, on top of a segment that is already about 15% of sales.",
+    "earnings_effect": "Burger King Indonesia has been positive at restaurant EBITDA for three quarters, but Indonesia as a whole still lost ₹11.9 crore at company EBITDA in Q2 FY27. Management says reaching about 25 million IDR ADS would give a fantastic restaurant-level EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We launched this in late September, and we've seen some fantastic results. In fact, we have added about 35 to 40 additional traffic per day per restaurant with just this program."
+     },
+     {
+      "doc": "T1",
+      "quote": "You would not see us remitting the entire block at one go, it will go in tranches based on based on the milestones or based on the performances"
+     },
+     {
+      "doc": "T1",
+      "quote": "to improve every restaurant on a daily basis by 5 million IDR per day per restaurant."
+     }
+    ],
+    "watch": "Earlier value programmes in Indonesia failed, Popeyes is still loss-making and under strategic review, and the traffic gain rests on about six weeks of data."
+   },
+   {
+    "name": "Electric broilers, energy-efficient equipment and a captive solar power SPV",
+    "kind": "technology",
+    "what": "The company designed a new electric broiler with a US vendor partner and says it uses half the energy of the old one. It is now installed across Indian restaurants and is being taken to Indonesia. In November 2026 the company bought a 26% stake in Navitas Anant Renewables Two, a special purpose vehicle that will supply solar power to its Indian restaurants. Management says these steps are cutting energy spend even as energy prices rise.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Broiler rollout began FY26 (250 restaurants by February 2026); solar SPV stake allotted 7 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1.1,
+     "target": "improve the overall utilities, as we had mentioned, in the region of around 0.7% to 0.8% going forward",
+     "market": null
+    },
+    "numbers_note": "The ₹1.1 crore is the cost of the solar SPV stake only. Spending on broilers and other equipment is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost saving rather than a source of sales. Management guides to a utility-cost improvement of about 0.7-0.8% of sales.",
+    "earnings_effect": "Management says the savings offset energy-cost inflation and should lift restaurant margins by about 0.7-0.8 percentage points through lower utilities.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we expect that it should improve the overall utilities, as we had mentioned, in the region of around 0.7% to 0.8% going forward."
+     },
+     {
+      "doc": "F053",
+      "quote": "the Company has been allotted 11,00,000 equity shares of ₹10/- each of Navitas Anant Renewables Two Private Limited, for an aggregate consideration of ₹1,10,00,000/- (Rupees One Crore and Ten Lakhs only)."
+     }
+    ],
+    "watch": "The savings so far are offsetting inflation rather than visibly widening margins."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-07",
+    "kind": "acquisition",
+    "with": "Inspira Global (Lenexis Foodworks, Aayush Agrawal Trust, Inspira Foodworks, Mr. Aayush Agrawal)",
+    "what": "Took control of the company through a ₹900 crore preferential issue at ₹70 per share, warrants of ₹700 crore, a share purchase from the earlier promoters, and an open offer.",
+    "opens": "About ₹1,000 crore of liquidity on the balance sheet, with about ₹450 crore more possible from warrants. Management says there is currently no plan to use this capital for growth in India and a plan will follow.",
+    "value_cr": 900,
+    "doc": "T4",
+    "quote": "They would be infusing, by way of equity infusion through preferential allotment, INR900 crores, and we'll be simultaneously issuing warrants, which would be to the tune of INR700 crores."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "partnership",
+    "with": "Restaurant Brands International (franchisor)",
+    "what": "Franchisor marketing support for Burger King Indonesia.",
+    "opens": "Extra marketing money to back the new Indonesian value strategy.",
+    "value_cr": 76.5,
+    "doc": "T2",
+    "quote": "has committed to invest USD9 million over the next 3 years in the Indonesian market."
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "licence",
+    "with": "Avengers (Avengers: Doomsday film property)",
+    "what": "Co-branded Doomsday Whopper and a full product and packaging programme in Burger King India.",
+    "opens": "A larger premium limited-time-offer platform built around a film tie-in.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Please look up on Burger King app in the next few days, you will see a pre-book of our partnership with Avengers."
+   },
+   {
+    "date": "2026-11-07",
+    "kind": "joint_venture",
+    "with": "Navitas Anant Renewables Two Private Limited",
+    "what": "A 26% equity stake in a solar power SPV.",
+    "opens": "Captive solar power supply for Indian restaurants to cut utility costs.",
+    "value_cr": 1.1,
+    "doc": "F053",
+    "quote": "the Company has been allotted 11,00,000 equity shares of ₹10/- each of Navitas Anant Renewables Two Private Limited, for an aggregate consideration of ₹1,10,00,000/- (Rupees One Crore and Ten Lakhs only)."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Nestle (KitKat)",
+    "what": "Co-branded desserts.",
+    "opens": "Higher-margin dessert and beverage limited-time offers.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "On the desert side, co-branding with Nestle KitKat to offer consumers an elevated experience in the deserts"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Restaurant demand in India recovered in 2026 after several muted quarters.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And this quarter, you've heard nothing but positive from the industry."
+   },
+   {
+    "condition": "Consumer boycotts of Western restaurant chains in Indonesia have faded.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Luckily, these things are so far behind now in Indonesia."
+   },
+   {
+    "condition": "A sudden rise in chicken costs across the market.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "because of the headwinds that we saw on chicken that happened suddenly in the entire market."
+   },
+   {
+    "condition": "LPG supply disruption in India.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "It's the LPG restaurants that have had a challenge."
+   },
+   {
+    "condition": "The new labour code and wage inflation.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "There is a onetime impact of INR2.3 crores that we've taken into our P&L."
+   }
+  ],
+  "summary": "Most of this company's growth is more of the same: Burger King India grows through traffic and new restaurants, with 14% same-store sales growth in Q2 FY27 and plans to raise openings to 80-100 a year. The genuinely new elements are mostly adjacent extensions. The first is BK Café, which has a target of about ₹25,000 per restaurant per day over 4-5 years; that could be roughly 5-10% of group sales about three years out, but its current size is not disclosed. The second is a premium limited-time-offer platform, with each launch about 30% bigger than the last and an Avengers co-brand now under way. The third is a new Families and kids pillar launching in November-December 2026. In Indonesia, a new value platform (Super Hemat) and a tranche-based capital injection of about ₹130 crore aim to add IDR 5 million per restaurant per day, which is about ₹134 crore a year or roughly 4% of sales. Indonesia still loses money at company EBITDA and Popeyes is under strategic review. Energy-saving electric broilers and a captive solar stake should help margins by about 0.7-0.8% of sales. The new promoter, Inspira Global, has brought about ₹1,000 crore of cash with no stated use yet, so any new business it might fund has not been announced.",
+  "nothing_new_because": null
+ }
+}

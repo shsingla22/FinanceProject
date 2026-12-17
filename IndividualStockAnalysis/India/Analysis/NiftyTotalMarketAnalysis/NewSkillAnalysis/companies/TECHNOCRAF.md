@@ -89,6 +89,8 @@ From the documents:
 - *call of 23 Nov 2026* — “So, it is excavation of the ground and the local authorities in cities, they do not allow you to excavate the ground for the laying of sewer lines.”
 - *call of 23 Nov 2026* — “And sometimes with the West Asia crisis, it was delayed a little bit, but usually it's around 4.5 months.”
 
+**Across the industry** (Water Supply & Management): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

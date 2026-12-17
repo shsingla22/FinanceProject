@@ -1,0 +1,741 @@
+{
+ "symbol": "DALBHARAT",
+ "stamp": "cf3661f2445f608fb10a7092544969a0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:53",
+ "usage": {
+  "input": 103637,
+  "output": 11015,
+  "seconds": 84
+ },
+ "cost_usd": 0.6348480000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15204.0,
+   "sales_prev_ttm_cr": 14325.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3563.0,
+   "sales_growth_latest_quarter": 0.042727538776704765,
+   "opm_pct": 14.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 272
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832117",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713889",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606784",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506315",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - Update",
+    "doc_id": "106451918",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457668",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457705",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — General Updates. Clarification on media reports.",
+    "doc_id": "106457786",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Allotment of equity shares upon exercise of stock options'.",
+    "doc_id": "106475499",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106480054",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485253",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Acquisition — Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Update on Acquisition",
+    "doc_id": "106497733",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Sale or disposal — Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Disposal of stake in an Associate",
+    "doc_id": "106499621",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Commencement of commercial production/operations — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Update on Capacity Expansion",
+    "doc_id": "106502610",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503428",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates. Earnings Release / Investor Presentation Q3 & 9M FY26",
+    "doc_id": "106503447",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and nine monthsended December 31, 2025\".",
+    "doc_id": "106503453",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Update Re-submission of Legible/Machine-Readable copy of Unaudited FinancialResults (Standalone & Consolidated) ( Results ) for the quarter and nine months endedDecember 31, 2025'.",
+    "doc_id": "106506339",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555190",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106562562",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570496",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Updates — 'General update'.",
+    "doc_id": "106573433",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Release of attached properties of the Dalmia Cement (Bharat) Limited, material subsidiary of the company",
+    "doc_id": "106596337",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602467",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Press Release on Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106602474",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates. Earnings Release / Investor Presentation Q4 FY26 and FY26",
+    "doc_id": "106602475",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106604696",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106606998",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106614582",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Capacity addition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) Capacity Addition",
+    "doc_id": "106635168",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release on Execution of Business Transfer Agreement to acquire 5.2 MnTPA Cement capacity in Central Region from Jaiprakash Associates Ltd (acquired by Adani Group)\".",
+    "doc_id": "106635169",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 23, 2026.",
+    "doc_id": "106638004",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Updates — 'Convening of the 13th Annual General Meeting ( AGM ) of the Company on Tuesday, June 30, 2026 at 11:30 A.M. (IST) through Video Conferencing ( VC ) / Other Audio- Visual Means ( OAVM ) in accordance with the relevant circulars issued by the Ministry of Corporate Affairs'.",
+    "doc_id": "106638073",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Capacity addition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( Listing Regulations ) Update on Capacity Addition",
+    "doc_id": "106647832",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Web-link of the Integrated Annual Report 2025-26 of the Company",
+    "doc_id": "106656092",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Communication to shareholders through E-mail, containing a brief note on the provisions relating to deduction of tax at source (TDS) on Dividend as per the Income Tax Act, 2025,",
+    "doc_id": "106656103",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106669026",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709496",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Management — change in Management. Based on the recommendations of the Nomination & Remuneration Committee, the Board has considered and approved the appointment of Mr. Yatin Malhotra as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from August 01,2026 in place of Mr. Dharmender Tuteja who will superannuate from the services of the Company on July 31, 2026.",
+    "doc_id": "106709528",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106709544",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Earnings Release / Investor Presentation Q1 FY27",
+    "doc_id": "106709561",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Identification of Company s subsidiary as Successful Resolution Applicant for Bhilai Jaypee Cement Limited and issuance of Letter of Intent thereof by the Resolution Professional",
+    "doc_id": "106713873",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Effect(s) on listed entity due to changed regulatory framework applicable",
+    "doc_id": "106754925",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106783734",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Dalmia Bharat Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106828478",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Press Release on Unaudited Financial Results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106828493",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates. Earnings Release / Investor Presentation Q2 & H1 FY 27",
+    "doc_id": "106828503",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Communication to shareholders related to TDS on Interim Dividend as per Income Tax Act, 2025",
+    "doc_id": "106830995",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation regarding change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106847475",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 23, 2026, inter-alia approving buyback of equity shares",
+    "doc_id": "106868609",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares. Submission of the public announcement dated November 25, 2026 (\"Public Announcement\") for the buyback of fully paid-up equity shares of face value of INR 2/- (Indian Rupees Two only) each (\"Equity Shares\") by Dalmia Bharat Limited (\"Company\") from the open market through the stock exchange mechanism, pursuant to the provisions of the Securities and Exchange",
+    "doc_id": "106871739",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Buyback — Buyback. Board Resolution & Public Announcement pertaining to Buyback",
+    "doc_id": "106871780",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — We wish to inform you that as per the requirements of Securities and Exchange Board of India(Buy-Back of Securities) Regulations, 2018, as amended, the Company has today i.e. onNovember 27, 2026, sent an intimation through electronic mode regarding its Buyback Offerthrough open market to its shareholders.",
+    "doc_id": "106873104",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106875642",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dalmia Bharat makes and sells cement. It calls itself the fourth-largest cement player in India and serves over 23 states, mainly in the East, Northeast and South, with a growing presence in the West and now in Central India. Its cement capacity stands at 54.7 MnTPA after the Jaypee acquisition. Sales go to trade channels (dealers and retailers, 67% of volume in Q4 FY26) and to non-trade buyers such as infrastructure projects. Premium products reached a 25% share of the portfolio in Q1 FY27. The documents do not give sales by region or segment. Q2 FY27 revenue was ₹3,563 crore on 7.1 million tons sold.",
+  "new": [
+   {
+    "name": "Central India entry via acquired Jaypee cement plants",
+    "kind": "acquisition",
+    "what": "The company bought Jaiprakash Associates' cement plants at Rewa (Madhya Pradesh) and at Churk, Chunar and Sadwa (Uttar Pradesh) for an enterprise value of ₹2,850 crore. The plants add 5.2 MnTPA of cement and 3.3 MnTPA of clinker capacity, and give the company its first owned plants in Central India. Chunar grinding began commercial production in June 2026 and Rewa on 1 December 2026. Management says the assets are still in a loss-making ramp-up phase that dilutes group EBITDA per ton.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition completed 29 May 2026; Chunar commercial production 20 June 2026; Rewa commercial production 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2850,
+     "target": "35% to 40% utilization by end of FY27; near EBITDA breakeven by end FY27 (Q4 FY27); Dalmia-standard EBITDA by end FY28",
+     "market": "Both MP and UP have almost 25% of India's population living here"
+    },
+    "numbers_note": "₹2,850 crore is the acquisition enterprise value. In addition, the Q1 call cited about ₹550 crore as the initial refurbishment and efficiency spend. Q1 exceptional items of ₹182 crore were mainly acquisition stamp duty and fees. The documents give no revenue figure for these plants.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The plants are 5.2 MnTPA out of 54.7 MnTPA total capacity, about 9.5%. Management targets only 35–40% utilization by end FY27 and fuller ramp-up through FY28, so their share of sales should stay below their share of capacity for some time.",
+    "earnings_effect": "Negative for now. The plants diluted group EBITDA by about ₹50 per ton in Q2 FY27, and management expects about ₹100–125 per ton in Q3 FY27 once Rewa is capitalised. The target is breakeven by Q4 FY27 and Dalmia-level EBITDA per ton by end FY28. Depreciation is expected to rise by about ₹100 crore in FY27 as these plants and Belgaum are commissioned.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "for acquisition of cement plants located at Rewa (Madhya Pradesh), Churk, Chunar and Sadwa (Uttar Pradesh), with 5.2 MnTPA cement capacity and 3.3 MnTPA clinker capacity, at an Enterprise Value of Rs 2,850 Cr."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect this dilution to increase to about INR100 to INR125 per ton in quarter 3 as Rewa commences commercial production before it progressively reduces as Central operations scale up."
+     },
+     {
+      "doc": "T1",
+      "quote": "I'm confident that we are on track to achieve a 35% to 40% utilization of these assets by end of financial year '27."
+     }
+    ],
+    "watch": "These are older plants that were shut for a long time. Q2 had teething issues, and management has not said at what utilization the plants break even, so both the breakeven and the margin targets are unproven."
+   },
+   {
+    "name": "Bhilai Jaypee Cement (BJCL) insolvency acquisition",
+    "kind": "acquisition",
+    "what": "The company's subsidiary DCBL was chosen as the successful resolution applicant for Bhilai Jaypee Cement and received a Letter of Intent on 28 July 2026. BJCL owns a 2.2 MnTPA grinding unit in Chhattisgarh and a 1.1 MnTPA clinker unit in Madhya Pradesh. The deal still needs NCLT and regulatory approval, and management describes it as 'if it happens'.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Letter of Intent received 28 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "with BJCL 'we would be touching roughly 70' million tons",
+     "market": null
+    },
+    "numbers_note": "The documents do not state the consideration.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The 2.2 MnTPA grinding capacity would be about 3% of the roughly 70 MnTPA total capacity management expects if the deal closes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "BJCL owns a 2.2 MnTPA Grinding Unit in Bhilai (Chhattisgarh) along with a 1.1 Mn TPA Clinker Unit at Babupur (Madhya Pradesh)."
+     },
+     {
+      "doc": "T1",
+      "quote": "BJCL would be as and when it happens, if it happens, we would be touching roughly 70."
+     }
+    ],
+    "watch": "The deal depends on NCLT approval and could fall through."
+   },
+   {
+    "name": "Organic expansion: Belgaum clinker line and cement mill, Pune and Kadapa",
+    "kind": "capacity",
+    "what": "The company is building new capacity in its existing South and West markets: a 3.6 MnTPA clinker line at Belgaum, a 3 MnTPA cement mill, a grinding unit at Pune and an expansion at Kadapa. The Belgaum clinker line started trial runs in October 2026, ahead of schedule, and commercial production is aimed before Q4. Pune and Kadapa are due in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Projects announced earlier; Belgaum clinker trial run began October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6800,
+     "target": "total capacity of around 67 million tons with Central, Belgaum, Pune and Kadapa during FY28",
+     "market": null
+    },
+    "numbers_note": "About ₹6,800 crore is the announced capex for the two projects, as cited on the January 2026 and April 2026 calls. FY27 company capex guidance is ₹3,200–3,400 crore, of which about ₹2,200 crore is for projects.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The organic projects take capacity from about 49.5 to 61.5 MnTPA, an addition of 12 MnTPA. That is about 18% of the roughly 67 MnTPA expected total, subject to how fast utilization ramps up.",
+    "earnings_effect": "Depreciation is expected to rise by a further ₹100–150 crore in FY28 when Kadapa and Pune are commissioned. Management says Belgaum capacity will help in the Q4 peak demand season.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'm happy to mention that we have recently lit our new clinker line at Belgaum and commenced trial runs ahead of schedule."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our expectations at Pune and Kadapa are also progressing as planned and are expected to come during financial year '28, taking our total capacity to around 67 million tons."
+     }
+    ],
+    "watch": "The company's capacity utilization has stayed around 60–65% for years and Pune has already been delayed, so new capacity may sit underused."
+   },
+   {
+    "name": "Umrangso (Assam) 3.6 MnTPA clinker line",
+    "kind": "capacity",
+    "what": "A new 3.6 MnTPA clinker line in the Northeast began commercial production in January 2026. It fully supplies clinker to about 8 MnTPA of cement capacity in that region. The company says it now has surplus clinker there and may add a grinding unit nearby.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production began 20 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is clinker capacity, not cement capacity, and the documents give no separate sales figure for it.",
+    "earnings_effect": "Its capitalization raised Q1 FY27 depreciation by 12% year on year to ₹361 crore. Management calls the Northeast one of its most profitable regions, but Q2 FY27 volumes there were hit by floods.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I am happy to share that we have started commercial production from the new clinker line at Umrangso in Assam with a capacity of 3.6 million tons of clinker per annum."
+     }
+    ],
+    "watch": "Northeast demand was weak in Q2 FY27, and the extra clinker needs grinding capacity that has not yet been announced."
+   },
+   {
+    "name": "Weather365 premium-plus cement",
+    "kind": "product",
+    "what": "Weather365 is a new premium-plus cement launched in Q1 FY27. Management says the market response has been strong and is speeding up its rollout to new markets. At the same time, the company is phasing out its long-standing Konark brand to focus on premium products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 25% figure is the share of all premium products in Q1 FY27, not Weather365 alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales figure or target for Weather365.",
+    "earnings_effect": "Management presents premiumization as improving the quality of revenue. Phasing out the Konark brand was part of ₹339 crore of Q2 FY27 exceptional items.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our recently launched premium offering, Weather365, has received an exceptional response from the market, prompting us to accelerate its rollout into newer markets."
+     },
+     {
+      "doc": "T2",
+      "quote": "During the quarter, we also introduced Weather365, our premium-plus offering, which has received an encouraging response from customers."
+     }
+    ],
+    "watch": "Its contribution has not been quantified, and it is a variant within an existing cement portfolio."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-29",
+    "kind": "acquisition",
+    "with": "Jaiprakash Associates Limited (acquired by Adani Group) and Adani Infra (India) Ltd",
+    "what": "Acquired the cement undertaking at Rewa, Churk, Chunar and Sadwa",
+    "opens": "Owned capacity in the Central India market (Madhya Pradesh and Uttar Pradesh)",
+    "value_cr": 2850,
+    "doc": "F030",
+    "quote": "has completed the acquisition of cement undertaking, comprising of plants located at Rewa (Madhya Pradesh), Churk, Chunar and Sadwa (Uttar Pradesh), with 5.2 MnTPA cement capacity and 3.3 MnTPA clinker capacity"
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "acquisition",
+    "with": "Bhilai Jaypee Cement Limited (under insolvency)",
+    "what": "Resolution plan approved by the creditors; Letter of Intent received",
+    "opens": "Further Central and Chhattisgarh capacity, pending NCLT approval",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "BJCL owns a 2.2 MnTPA Grinding Unit in Bhilai (Chhattisgarh) along with a 1.1 Mn TPA Clinker Unit at Babupur (Madhya Pradesh)."
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "acquisition",
+    "with": "Oyster Green Hybrid Five Private Limited (SPV of Oyster Renewable Energy)",
+    "what": "41% stake (26% fully diluted) to source captive hybrid wind and solar power",
+    "opens": "Captive renewable power for the Kadapa plant",
+    "value_cr": 17.35,
+    "doc": "F023",
+    "quote": "to acquire 41% stake (26% on fully-diluted basis) in Oyster Green Hybrid Five Private Limited, an SPV of Oyster Renewable Energy Private Limited, in one or more tranches, at an aggregate consideration of Rs. 17.35 Cr (approx)"
+   },
+   {
+    "date": "2026-03-20",
+    "kind": "acquisition",
+    "with": "Ventora Energy Private Limited (SPV of Ultra Mega Power)",
+    "what": "26% stake to source captive wind power",
+    "opens": "Up to 8.1 MW of captive wind power in Tamil Nadu",
+    "value_cr": 4.42,
+    "doc": "F016",
+    "quote": "to acquire 26% stake in Ventora Energy Private Limited, an SPV of Ultra Mega Power Private Limited, in one or more tranches, at an aggregate consideration of Rs. 4.42 Cr (approx), to source wind power as a captive consumer for a capacity up to 8.1 MW located in the State of Tamil Nadu."
+   },
+   {
+    "date": "2026-01-14",
+    "kind": "acquisition",
+    "with": "TrueRE Surya Private Limited",
+    "what": "26% equity stake to source captive solar power",
+    "opens": "Up to 128 MW of captive solar power in Tamil Nadu",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "DCBL has acquired 2,62,60,337 equity shares (26% of equity share capital) of TrueRE Surya Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "War-related fuel and input cost inflation: petcoke above $180 per ton, plus higher packing-bag and diesel costs. Management expects about ₹75–80 per ton of further cost increase in Q3 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "With crude prices remaining above $100 a barrel and maritime disruptions continuing, international petcoke prices has surged to about over $180 per ton."
+   },
+   {
+    "condition": "Cement prices rose in September and October 2026. Prices in the South and East are about ₹15 per bag above the Q2 average.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Both September and October have seen healthy price increases, helping us recover a part of the cost inflation."
+   },
+   {
+    "condition": "National cement demand is growing in high single digits, helped by government capex. Management takes 7–8% as the industry growth rate.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Cement demand has also remained robust, growing in high single digit on a Y-o-Y basis during this quarter."
+   },
+   {
+    "condition": "Amendments to the MMDR Act removed the mineral bearing land tax from 22 August 2026. Contingent liabilities fell by about ₹198 crore. Tamil Nadu is still collecting the tax.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you are aware, following the recent amendments to the MMDR Act, the mineral bearing land tax is no longer applicable with effect from August 22."
+   },
+   {
+    "condition": "East and Northeast demand was weak because of floods and heavy rain, which hurt the company's core markets.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While East and Northeast markets remained subdued during the quarter due to severe floods and heavy rainfall, we saw healthy momentum in both South and West markets with growth approaching double digits."
+   }
+  ],
+  "summary": "The main new thing at Dalmia Bharat is its entry into Central India through the ₹2,850 crore purchase of Jaypee's 5.2 MnTPA cement plants. Chunar began commercial production in June 2026 and Rewa on 1 December 2026, and a further 2.2 MnTPA Bhilai deal is awaiting NCLT approval. The Central plants are about 9.5% of capacity, but they are currently reducing EBITDA: by about ₹50 per ton in Q2 FY27 and an expected ₹100–125 per ton in Q3. Management targets breakeven by Q4 FY27 and Dalmia-level margins by end FY28. Alongside this, organic expansion at Belgaum (trial runs since October 2026), Pune and Kadapa should take total capacity to about 67 MnTPA in FY28, roughly a quarter more than today. That growth is more of the same in existing markets. The new Weather365 premium-plus cement is selling, but its size is not stated. Unproven points include the ramp-up of old, long-shut plants, the company's persistently low utilization (around 60–65%), Q2 volume underperformance in the East, and leverage that management says has slightly crossed 2x net debt to EBITDA at its peak. The industry backdrop is mixed: high fuel and input costs work against the company, while recent price increases, steady demand and the MMDR tax relief work in its favour.",
+  "nothing_new_because": null
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## UJJIVANSFB — Ujjivan Small Finance Bank Ltd.
 
@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer (MD & CEO)** | Sanjeev Nautiyal (retirement; last day 2026-09-01) | Carol Furtado (interim; internal; from 2026-09-01) | effective | 2026-09-01 |
 
-- **Why Sanjeev Nautiyal is leaving, in the filing's words:** “expressed his desire to seek an early retirement from the Bank with 3 months’ notice period” Stays on as: on leave until expiry of notice period on 2026-11-30 (retirement from the Bank).
-- In the documents: “He will cease to be the MD & CEO and Key Managerial Personnel of the Bank effective from today September 1, 2026 .” — [2026-11-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_13112026191424_117_EGM_Outcome_13112026.pdf) · [2026-10-16 Press Release](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_16102026141047_102_Intimation_Press_Release_Q2FY27.pdf) · [2026-09-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_01092026115532_72_Intimation_Retirement_01092026.pdf) · +1 more
+- **Why Sanjeev Nautiyal is leaving, in the filing's words:** “expressed his desire to seek an early retirement from the Bank with 3 months' notice period” Stays on as: on leave until retirement from the Bank on November 30, 2026.
+- In the documents: “He will cease to be the MD & CEO and Key Managerial Personnel of the Bank effective from today September 1, 2026.” — [2026-11-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_13112026191424_117_EGM_Outcome_13112026.pdf) · [2026-10-16 Press Release](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_16102026141047_102_Intimation_Press_Release_Q2FY27.pdf) · [2026-09-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_01092026115532_72_Intimation_Retirement_01092026.pdf) · +1 more
 
-*All 5 filing(s) read for the seats:* [2026-11-20 General Updates](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_20112026162548_121_Intimation_extension_of_Interim_CEO_20112026.pdf) · [2026-11-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_13112026191424_117_EGM_Outcome_13112026.pdf) · [2026-10-16 Press Release](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_16102026141047_102_Intimation_Press_Release_Q2FY27.pdf) · [2026-09-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_01092026115532_72_Intimation_Retirement_01092026.pdf) · [2026-09-01 General Updates](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_01092026191531_75_Intimation_RBI_Approval_Interim_CEO_01092026.pdf)
+*All 6 filing(s) read for the seats:* [2026-11-27 General Updates](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_27112026203533_123_Intimation_RBI_approval_extension_of_Interim_CEO_27112026.pdf) · [2026-11-20 General Updates](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_20112026162548_121_Intimation_extension_of_Interim_CEO_20112026.pdf) · [2026-11-13 Shareholders meeting](https://nsearchives.nseindia.in/corporate/UJJIVANBANK_13112026191424_117_EGM_Outcome_13112026.pdf) · [2026-10-16 Press Release](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_16102026141047_102_Intimation_Press_Release_Q2FY27.pdf) · [2026-09-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_01092026115532_72_Intimation_Retirement_01092026.pdf) · [2026-09-01 General Updates](https://nsearchives.nseindia.com/corporate/UJJIVANBANK_01092026191531_75_Intimation_RBI_Approval_Interim_CEO_01092026.pdf)
 
 ### 2. Financials — the last three years
 
@@ -26,14 +26,12 @@
 | PAT (₹ cr) | 1,100 | 1,281 | 726 |
 | PAT growth (%) | 365 | 16.5 | -43.3 |
 | PAT margin (%) | 26.4 | 22.6 | 11.4 |
-| EPS (₹) | 3.8 | 3.6 | 4.7 |
+| EPS (₹) | 5.6 | 6.5 | 3.8 |
 | Cash from operations (₹ cr) | 1,593 | 2,028 | 1,843 |
 | Free cash flow (₹ cr) | 1,349 | 1,863 | 1,661 |
 | ROE (%) | 19.6 | 21.1 | 10.7 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/UJJIVANSFB.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹69.11 on 2026-08-31 (the close before) → ₹56.87 on 2026-11-26: **-17.7%**; Nifty 500 +2.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -53,21 +51,15 @@ The company's results while they held the seat (the year before they took it, to
 
 **Carol Furtado** — Managing Director & Chief Executive Officer (MD & CEO) (interim). from: internal; experience: over three decades.
 
-The filing's own profile: “Ms. Carol Furtado is a seasoned banker with over three decades of extensive experience across business, strategy, operations, people and institutional functions. Carol is a key member of the leadership team that laid the foundation and built Ujjivan throughout the journey. She is also recognised for developing leaders, empowering teams and building a culture of ownership and accountability. In her existing role as Executive Director at Ujjivan Small Finance Bank, she has contributed significantly to business growth, transformation and organisational development .”
+The filing's own profile: “Ms. Carol Furtado is a seasoned banker with over three decades of extensive experience across business, strategy, operations, people and institutional functions. Carol is a key member of the leadership team that laid the foundation and built Ujjivan throughout the journey. She is also recognised for developing leaders, empowering teams and building a culture of ownership and accountability. In her existing role as Executive Director at Ujjivan Small Finance Bank, she has contributed significantly to business growth, transformation and organisational development.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director (Whole-Time Director) | Ujjivan Small Finance Bank Limited (UJJIVANSFB) | — | — |
+| Executive Director (Whole-Time Director) | Ujjivan Small Finance Bank Limited (UJJIVANSFB) | — | 2026 |
 
 ### 5. On the calls
 
-5 passage(s) from 4 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **Pritesh Bumb:** I welcome you all to Q2 FY '26 earnings Call of Ujjivan Small Finance Bank. Today, we have with us Mr. Sanjeev Nautiyal, MD and CEO; and the whole senior management team of the bank. I would like to thank the management for giving us the opportunity to host this call. And on that note, I would like to hand over the call to Mr. Nautiyal for his opening remarks.
+4 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Jan 2026 — about the seat
 

@@ -1,0 +1,847 @@
+{
+ "symbol": "SCI",
+ "stamp": "d380a8b2bba2557b186ad009f742fd63",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:53:14",
+ "usage": {
+  "input": 28285,
+  "output": 8624,
+  "seconds": 68
+ },
+ "cost_usd": 0.28562,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7263.0,
+   "sales_prev_ttm_cr": 5296.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2291.0,
+   "sales_growth_latest_quarter": 0.7109783420463032,
+   "opm_pct": 36.0,
+   "industry": "Shipping",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 520
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625309",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442509",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-11",
+    "title": "Investor presentation",
+    "doc_id": "106616656",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Communication sent to Shareholders as a part of 100 days -Saksham Niveshak Campaign.",
+    "doc_id": "106437373",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr Raju Lakshmanan as Non- Executive Director of the company w.e.f. November 04, 2025.",
+    "doc_id": "106437523",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106457056",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — ''Board Comments on fine levied by the Exchange\".",
+    "doc_id": "106462070",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106476938",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106481392",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106484254",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106485104",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106493017",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "News Verification — The Exchange has sought clarification from Shipping Corporation Of India Limited with respect to recent news item captioned State-run cos to launch container shipping line. The response from the Company is awaited.",
+    "doc_id": "106508064",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "News Verification — The Exchange has sought clarification from Shipping Corporation Of India Limited with respect to recent news item captioned State-run cos to launch container shipping line. The response from the Company is attached.",
+    "doc_id": "106508603",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements)Regulations,2015.",
+    "doc_id": "106516417",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — signing of Memorandum of Understanding (MoU) with Container Corporation of India Ltd. (CONCOR), Jawahar Lal Nehru Port Authority (JNPA), and V.O. Chidambarnar Port Authority (VOCPA), Chennai Port Authority (CPA) and Sagarmala Finance Corporation Ltd. (SMFCL).",
+    "doc_id": "106517847",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106519537",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524440",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524482",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106538915",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Appointment — Appointment of Mr Nitin Khamesra as Director (Finance) of the company w.e.f. February 23, 2026.",
+    "doc_id": "106542628",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106542632",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Cessation — Cessation of Mr Raju Lakshmanan as Non- Executive Director of the company w.e.f. February 23, 2026.",
+    "doc_id": "106542669",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106542676",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Appointment — Appointment of Mr Mukesh Mangal as Non- Executive Director of the company w.e.f. February 23, 2026.",
+    "doc_id": "106543480",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547284",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106557169",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — SCI has executed a Shipbuilding Contract with Mazagon Dock Shipbuilders Ltd (MDL) on 18th March 2026 for construction of one (1 no.) 3000 DWT Methanol Dual Fuel Platform Supply Vessel (PSV).",
+    "doc_id": "106560269",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr Rajesh Kumar Sinha as Non- Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106575795",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106577367",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr Priya Sheel Hada as Non- Executive Independent Director of the company.",
+    "doc_id": "106586799",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr Gulabbhai Rohit as Non- Executive Independent Director of the company.",
+    "doc_id": "106586837",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Cessation — Cessation of Mr Satish Kumar Chawla as Non- Executive Independent Director of the company .",
+    "doc_id": "106586853",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Mr Chandran Durai Daniel as Executive Director of the company w.e.f. May 05, 2026.",
+    "doc_id": "106609837",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106609858",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Limited has informed the Exchange that the Board at its meeting held on 08.05.2026 considered and approved the Audited Standalone and Consolidated Financial Results for the quarter and Financial Year ended 31.03.2026. Further, the Board has recommended Final Dividend of Re 1/- per equity share of face value of Rs. 10/- each i.e. 10% per share, subject to approval of s",
+    "doc_id": "106615298",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'considering and approving the Audited Standalone and Consolidated Financial Results for the quarter and Financial Year ended 31.03.2026. Further, the Board has recommended Final Dividend of Re 1/- per equity share of face value of Rs. 10/- each i.e. 10% per share, subject to approval of shareholders at the ensuing Annual General Meeting (AGM) of the Company.'.",
+    "doc_id": "106615390",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106634404",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015",
+    "doc_id": "106644584",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Mr Vikram Dingley as Executive Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106650647",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106650756",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Board Comments on fine levied by the Exchange'.",
+    "doc_id": "106652598",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106652757",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106652758",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Communication sent to Shareholders as part of Second 100 days - Saksham Niveshak Campaign.",
+    "doc_id": "106675581",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 -Communication made to Physical Shareholders for updating KYC details.",
+    "doc_id": "106685735",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106707594",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106710400",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Limited has submitted to the Exchange, Standalone and Consolidated financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729579",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Shipping Corporation Of India Limited has informed the Exchange that the Company in direct continuation has extended time charter period of 9034 TEU container ship (m.v. SCI Delhi) for further seven years.",
+    "doc_id": "106733319",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — ''Intimation with respect to 76th Annual General Meeting to be held on 23.09.2026'.",
+    "doc_id": "106742423",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements)Regulation ,2015 -Change in Director",
+    "doc_id": "106745545",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106749343",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Mrs Bharati Raman Gotarna as Non- Executive Independent Director of the company w.e.f. August 19, 2026.",
+    "doc_id": "106750761",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106757014",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — letter sent to shareholders providing the web link including the exact path for the 76th Annual Report for Financial Year 2025-26.",
+    "doc_id": "106758929",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Board Comments on Fine levied by the Exchange'.",
+    "doc_id": "106762042",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Change in Director",
+    "doc_id": "106791585",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Appointment — Appointment of Mr. Vipul Singhal as Non- Executive Director of the company w.e.f. September 25, 2026.",
+    "doc_id": "106796710",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106836911",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106836927",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Shipping Corporation Of India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845496",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106857132",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106867846",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106869032",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106873925",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106874363",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "The Shipping Corporation of India is a government-controlled shipping company: the Government of India holds 63.75% and LIC holds 35.21%. It owns 58 vessels with an average age of 15.5 years: 28 crude, product and VLCC tankers, 3 gas carriers, 15 bulk carriers, 2 liner/container ships and 10 offshore supply vessels. It also manages 40 vessels for others, including the Andaman & Nicobar administration and ONGC. It reports four segments: Liner (container services India–Europe, coastal India and India–Maldives), Bulk, Tanker, and Technical & Offshore. Tanker is by far the largest; the FY24–FY26 charts show it at between ₹3,417 and ₹3,942 crore a year against consolidated operating revenue of ₹5,046–5,780 crore. Sales for the four quarters to September 2026 were ₹7,263 crore, against ₹5,296 crore a year earlier, and the latest quarter grew 71.1% at a 36% operating margin.",
+  "new": [
+   {
+    "name": "Tanker freight boom from the Strait of Hormuz disruption",
+    "kind": "technology",
+    "what": "This is a new industry condition, not a new product. The March 2026 presentation describes a Middle East conflict that effectively closed the Strait of Hormuz. VLCC earnings on key routes rose from about $80,000–150,000 per day to 'very high levels', and Aframax and LR II product tanker rates spiked in March 2026. Tankers are SCI's largest segment, so higher freight rates feed straight into its revenue.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Rates rose sharply from January 2026 and spiked after the conflict began in Q4 FY2025-26 (January–March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue figure tied to the rate surge. The company's own sales growth (+71.1% in the latest quarter) is consistent with it, but no document attributes that growth to it.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The tanker segment is already the largest, at ₹3,417–3,942 crore a year in the FY24–FY26 charts against total operating revenue of ₹5,046–5,780 crore, so any rate condition affecting it touches well over a quarter of sales.",
+    "earnings_effect": "Not stated as a margin figure. The presentation says rates are elevated but that many owners are competing for the cargoes available, and that global seaborne crude shipments fell 16%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Presently, the Strait of Hormuz transits are disrupted for over a month."
+     },
+     {
+      "doc": "P1",
+      "quote": "TD8 experienced a sharp spike, with TCEs rising to around $138,000 per day."
+     }
+    ],
+    "watch": "Freight spikes caused by a conflict can reverse quickly once the strait reopens, and lower crude volumes could cut cargo availability."
+   },
+   {
+    "name": "Very Large Gas Carriers Sahyadri and Shivalik",
+    "kind": "capacity",
+    "what": "SCI has inducted two second-hand Very Large Gas Carriers (LPG, about 82,000 m³ each, built in 2008 and 2009) into its fleet. They will run on the Persian Gulf to India route. This extends its gas-carrying fleet, which the fleet table shows at 3 gas vessels.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Inducted by the time of the FY2025-26 results presentation (May 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No acquisition cost or revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, charter rate or cost for the two vessels.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "SCI has proudly inducted 2 Very Large Gas Carrier (VLGC)"
+     }
+    ],
+    "watch": "The ships are 17–18 years old and are deployed on the Persian Gulf route, which is currently disrupted."
+   },
+   {
+    "name": "Container shipping venture with CONCOR, ports and Sagarmala Finance",
+    "kind": "partnership",
+    "what": "In February 2026 SCI signed a government-led MoU with CONCOR, JNPA, VOC Port, Chennai Port and Sagarmala Finance. The purpose is to acquire, own, lease and operate container vessels and containers and to offer end-to-end logistics. SCI also has tenders running for six new-build 1,700 TEU container vessels, for itself and for proposed joint venture companies. This would greatly enlarge a liner business that today owns only 2 ships.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU signed on 3 February 2026; the exchange sought news clarification on 27 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Planning to induct suitable tonnage to meet the increasing domestic & EXIM trade requirements.",
+     "market": null
+    },
+    "numbers_note": "No investment or vessel cost is stated. The six-vessel tender is for SCI and the proposed JVCs together.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an MoU and a tender for six 1,700 TEU vessels are disclosed. No revenue, capex or SCI ownership share is given. For scale, the existing liner segment earns ₹716–1,036 crore a year.",
+    "earnings_effect": "Not stated. The existing EXIM container business saw revenue and profitability decline on soft freight.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The purpose of this collaboration is to acquire, own, lease and operate container vessels, containers and related assets for EXIM and Coastal trade as mutually agreed upon"
+     },
+     {
+      "doc": "P1",
+      "quote": "New-building 1700 TEU Container Vessels"
+     }
+    ],
+    "watch": "It is only an MoU plus a tender. Ownership split, funding and the timing of ship deliveries are not disclosed, and EXIM container freight is currently weak."
+   },
+   {
+    "name": "Tanker-owning ventures with state oil companies",
+    "kind": "partnership",
+    "what": "In September 2025 SCI signed an MoU with BPCL, HPCL/ONGC and IOCL to jointly acquire, own and operate vessels carrying crude, products and petrochemicals. SCI has tenders running for 4 new-build MR tankers and 4 new-build Aframax tankers, for itself and for proposed joint venture companies. This ties its tanker fleet growth to captive cargo from India's main oil companies.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU signed on 19 September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No vessel cost or JV stake is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Eight tankers are under tender against an owned tanker fleet of 31. No revenue, cost or SCI share in the JVs is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Under this MoU, companies plans to jointly acquire, own, operate, and manage vessels."
+     },
+     {
+      "doc": "P1",
+      "quote": "New-building Aframax Tankers"
+     }
+    ],
+    "watch": "New-build deliveries are years away, and returns depend on the JV terms and the ownership share, which are not disclosed."
+   },
+   {
+    "name": "Methanol dual-fuel Platform Supply Vessel",
+    "kind": "technology",
+    "what": "SCI has contracted Mazagon Dock Shipbuilders to build one 3,000 DWT methanol dual-fuel Platform Supply Vessel. It will be the first ship in SCI's fleet planned to run on green methanol, under the National Green Hydrogen Mission. It adds to an offshore fleet of 10 vessels, at a time when the company describes the market as firm and Indian-flag tonnage as limited.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Shipbuilding contract signed on 18 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The contract value is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Technical & Offshore segment earns about ₹276–298 crore a year from 10 offshore vessels. One more vessel adds only a small fraction of ₹7,263 crore in sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "SCI has executed a Shipbuilding Contract with Mazagon Dock Shipbuilders Ltd (MDL) on 18th March 2026 for construction of one (1 no.) 3000 DWT Methanol Dual Fuel Platform Supply Vessel (PSV)."
+     }
+    ],
+    "watch": "This is a single vessel with no stated delivery date, and the supply and cost of green methanol are unproven."
+   },
+   {
+    "name": "Coastal container expansion to new ports",
+    "kind": "geography",
+    "what": "SCI's coastal container service ran at 99% utilisation with a 10% year-on-year rise in freight rates. The company plans to extend it to Goa, Mangalore and Colombo and is evaluating Kolkata/Haldia. It calls coastal trade 'the engine for future growth'.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Plans stated in the FY2025-26 results presentation (May 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Coastal revenue is not disclosed separately from the liner segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No coastal revenue or target is given. The whole liner segment is ₹716–1,036 crore a year.",
+    "earnings_effect": "The presentation cites pricing power in the domestic segment, with coastal freight rates up 10% year on year. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expanding port coverage to new hubs like Goa, Mangalore, and Colombo and actively evaluating service extension up to Kolkata / Haldia."
+     }
+    ],
+    "watch": "Expansion depends on inducting more tonnage, and the liner fleet currently has only 2 owned ships."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-08",
+    "what": "Extension of the time charter of the 9,034 TEU container ship m.v. SCI Delhi for a further seven years. The filing does not say whether the ship is chartered in or chartered out.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "in direct continuation has extended time charter period of 9034 TEU container ship (m.v. SCI Delhi) for further seven years."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-03",
+    "kind": "mou",
+    "with": "CONCOR, JNPA, V.O. Chidambaranar Port Authority, Chennai Port Authority and Sagarmala Finance Corporation",
+    "what": "Jointly acquire, own, lease and operate container vessels, containers and related assets.",
+    "opens": "A larger state-backed container line with end-to-end logistics for EXIM and coastal trade.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "has signed a Memorandum of Understanding (MoU) with Container Corporation of India Ltd. (CONCOR), Jawahar Lal Nehru Port Authority (JNPA), and V.O. Chidambarnar Port Authority (VOCPA), Chennai Port Authority (CPA) and Sagarmala Finance Corporation Ltd. (SMFCL)."
+   },
+   {
+    "date": "2025-09-19",
+    "kind": "mou",
+    "with": "Bharat Petroleum, Hindustan Petroleum/ONGC and Indian Oil",
+    "what": "Jointly acquire, own, operate and manage tankers for petroleum, products, petrochemicals and other hydrocarbon cargo.",
+    "opens": "Fleet growth backed by the cargo of India's state oil companies.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Under this MoU, companies plans to jointly acquire, own, operate, and manage vessels."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The effective closure of the Strait of Hormuz pushed crude tanker rates to very high levels.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "After the beginning of the conflict, the rates rose to very high levels."
+   },
+   {
+    "condition": "The same disruption caused a shortage of refined products and a spike in product tanker rates.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "The disruption to supply chains due to the effective closure of the Strait of Hormuz and ongoing attacks on refineries in the region have created a shortage of refined products."
+   },
+   {
+    "condition": "Dry bulk charter rates were well above the seasonal norm.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "BDI for Q4 25-26 ( Jan – March 2026) period was 74 % higher than the BDI for the same period in 2025."
+   },
+   {
+    "condition": "Soft international container freight hurt the EXIM liner business.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Revenue & profitability declined, reflecting the industry-wide soft freight market and the lack of a traditional peak season, compounded by capacity redeployments ."
+   },
+   {
+    "condition": "Offshore vessel demand in India is firm and Indian-flag tonnage is limited.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "This domestic demand, coupled with limited Indian-flag tonnage, is expected to keep the market firm in the near to medium term."
+   }
+  ],
+  "summary": "The biggest change at SCI is not a new business but a new industry condition. The Middle East conflict and the effective closure of the Strait of Hormuz drove crude and product tanker rates sharply higher from early 2026, and dry bulk rates were 74% above the prior year. Tankers are SCI's largest segment, which fits with sales rising to ₹7,263 crore over the last four quarters from ₹5,296 crore, though no document attributes the growth to rates. The genuinely new initiatives are early-stage: MoUs to build state-backed container and tanker fleets with CONCOR, the ports and the oil PSUs, tenders for 14 new-build vessels, two second-hand VLGCs already inducted, and a first methanol dual-fuel offshore vessel ordered from Mazagon Dock. None of these has a stated revenue, cost or ownership share, so their eventual size against sales cannot be judged from the documents. The rate tailwind is the near-term earnings driver but could reverse when the conflict eases, while the fleet initiatives are years from contributing. Both call 'transcripts' (T1, T2) contain only the cover letters, so no management commentary from the calls was available.",
+  "nothing_new_because": null
+ }
+}

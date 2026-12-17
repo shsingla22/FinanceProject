@@ -1,0 +1,864 @@
+{
+ "symbol": "SJVN",
+ "stamp": "f9658f24570e80fbea179defc4174025",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:19",
+ "usage": {
+  "input": 46111,
+  "output": 12352,
+  "seconds": 96
+ },
+ "cost_usd": 0.431484,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6216.0,
+   "sales_prev_ttm_cr": 3124.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2244.0,
+   "sales_growth_latest_quarter": 1.1744186046511627,
+   "opm_pct": 71.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 326
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633276",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441668",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — SJVN Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434599",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025, regarding Raising of Funds",
+    "doc_id": "106434606",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — change in Management - Appointment of CFO",
+    "doc_id": "106434611",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106443631",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106458909",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106467661",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges'.",
+    "doc_id": "106472359",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106476891",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Press Release titled Chief Minister of Assam inaugurated SJVN s 70 MWDhubri Solar Power Project \".",
+    "doc_id": "106498215",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of M/s MAS Services Limited as Registrar to an Issue and Share Transfer Agent of the Company w.e.f. January 23, 2026.",
+    "doc_id": "106506785",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Retirement — Retirement",
+    "doc_id": "106513153",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106513521",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"SJVN Achieves COD of 70 MW Dhubri Solar Power Projectin Assam\".",
+    "doc_id": "106521978",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"SJVN s Rampur HPS Sets New Benchmark with Fastest-Ever 2,000 MU Generation\".",
+    "doc_id": "106523765",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — SJVN Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529876",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — approval for raising of funds through issuance of unsecured, rated, taxable, redeemable, non-convertible, non-cumulative debentures on private placement basis in Board meeting held on February 11, 2026.",
+    "doc_id": "106529903",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Intimation / Communication in respect of deduction of tax at source on InterimDividend for financial year 2025-26'.",
+    "doc_id": "106538277",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106545591",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Retirement — Retirement",
+    "doc_id": "106546572",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Press Release titled SJVN s Nathpa Jhakri Hydro Power Station CrossesHistoric 150 Billion Units Milestone \".",
+    "doc_id": "106552980",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106556042",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Appointment — Appointment of Mr Parthajit De as Executive Director of the company w.e.f. March 19, 2026.",
+    "doc_id": "106561320",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"SJVN achieves 1 Billion Units Generation Milestone at 1,000MW Bikaner Solar Power Project\".",
+    "doc_id": "106561574",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Tripartite agreement between the Company, erstwhile RTA and new RTA'.",
+    "doc_id": "106566834",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"SJVN s 412 MW Rampur Hydro Power Station surpassedHighest-Ever Generation\".",
+    "doc_id": "106571792",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \" SJVN Achieved Significant Milestones in Energy Generationin FY 2025 26\".",
+    "doc_id": "106577380",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Appointment — Appointment of Mr Parthajit De as Chief Financial Officer of the company w.e.f. April 10, 2026.",
+    "doc_id": "106586480",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Mrs Udeeta Tyagi as Independent Director of the company w.e.f. April 16, 2026.",
+    "doc_id": "106591848",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106599654",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr Senniappan Marasamy as Senior Management of the company w.e.f. April 30, 2026.",
+    "doc_id": "106605851",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Cessation — Cessation of Mr Mohammad Afzal as Non- Executive Director of the company w.e.f. April 30, 2026.",
+    "doc_id": "106609568",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — entrustment of additional charge of Director (Projects) of the Company to Mr. Suprakash Adhikari w.e.f. May 12, 2026.",
+    "doc_id": "106620442",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Appointment — Appointment of Mr Diwakar Nath Misra as Part-time Official Director - Government of India Nominee of the Company w.e.f. May 14, 2026.",
+    "doc_id": "106623406",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — SJVN Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624437",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — SJVN Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626119",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Presentation on Audited Financial Results for the quarter and year ended onMarch 31, 2026'.",
+    "doc_id": "106633636",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Declaration of Unmodified Opinion in Audit Report '.",
+    "doc_id": "106636917",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106661260",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661978",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"SJVN Signs Power Purchase Agreements with GUVNL for Supply of Green Power from Hydro Electric Projects in Himachal Pradesh\".",
+    "doc_id": "106679810",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Press Release — a press release dated July 04, 2026, titled \"Hon'ble Prime Minister Inaugurates SJVN's 1000 MW Bikaner Solar Power Project\".",
+    "doc_id": "106686903",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106697241",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106699013",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Cessation — Cessation of Mr Shubh Karan Singh as Non- Executive Director of the company w.e.f. July 20, 2026.",
+    "doc_id": "106704725",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106704730",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106717474",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — SJVN Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718974",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719735",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106720940",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"SJVN Achieves COD of 75 MW Jamui Solar Power Projectin Bihar\".",
+    "doc_id": "106737859",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release (Revised) — a revised press release dated August 11, 2026, titled \"SJVN Achieves COD of 75 MW Jamui Solar PowerProject in Bihar\".",
+    "doc_id": "106738462",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757023",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Successful Completion of 72-Hour Trial Run of 660 MW Unit-2 of 1320 MW Buxar Thermal Power Project in Bihar\".",
+    "doc_id": "106763028",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106777953",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106779117",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges'.",
+    "doc_id": "106784189",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Mr Raman Gharsanghi as Non- Executive Nominee Director of the company w.e.f. October 12, 2026.",
+    "doc_id": "106814698",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106819819",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — SJVN Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836392",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106836409",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Press Release — a press release dated November 21, 2026, titled \"Prime Minister Shri Narendra Modi Dedicated Second Unit of SJVN's 1320 MW Buxar Thermal Power Project in Bihar to the Nation\".",
+    "doc_id": "106868267",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'SJVN achieves Commercial Operation of 45 MW out of 50 MW Sonitpur Solar Power Project in Assam'.",
+    "doc_id": "106868304",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Hon ble Prime Ministers of India and Nepal Jointly LayFoundation Stone of SJVN s 669 MW Lower Arun Hydro Electric Project\".",
+    "doc_id": "106869240",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SJVN is a government-owned power generator. Its core is hydropower in Himachal Pradesh, chiefly the 1,500 MW Nathpa Jhakri and 412 MW Rampur stations. Its wholly owned subsidiary SJVN Green Energy Limited (SGEL) sells solar power, and another wholly owned subsidiary, SJVN Thermal Private Limited (STPL), runs the 1,320 MW Buxar coal plant in Bihar. It sells mainly to state distribution companies under long-term power purchase agreements, and also owns two transmission lines and acts as a government Renewable Energy Implementing Agency that tenders projects. In May 2026 installed capacity was 4,196 MW across 15 operating projects, with 3,926.5 MW under construction. The documents give no split of sales by segment. Sales for the four quarters to September 2026 were ₹6,216 crore, about double the ₹3,124 crore of the year before.",
+  "new": [
+   {
+    "name": "Buxar 1,320 MW coal-fired thermal power plant",
+    "kind": "business_line",
+    "what": "This is SJVN's first thermal power plant. It is a two-unit, 660 MW-each supercritical coal plant in Bihar, built through the wholly owned subsidiary STPL. Unit-1 began commercial operation on 14 November 2025 and Unit-2 on 12 September 2026. At full output it is designed to generate about 9,828 million units a year, and 85% of that is tied to Bihar under a long-term power purchase agreement. That annual output is close to the 13,302 million units the whole company generated in FY26, so the plant is large against the existing business.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Unit-1 commercial operation 14 November 2025; Unit-2 commercial operation 12 September 2026",
+    "numbers": {
+     "revenue_cr": 522,
+     "revenue_period": "FY26 (Unit-1 only, about 4.5 months of operation)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7221.09,
+     "target": "\"we are very much sure that during this FY '27, we are going to have a profit from the Buxar Thermal Power plant\"; regulated equity of about ₹4,000 crore once both units run",
+     "market": "85% of output allocated to Bihar under a long-term PPA; the balance to the north-eastern grid"
+    },
+    "numbers_note": "The capex figure of ₹7,221.09 crore is the stated investment in Unit-2 only. Management put Unit-1's capitalised cost at about ₹7,000 crore. The ₹522 crore of revenue is STPL's FY26 figure, which management described as covering 'the last three months'. The documents do not give the plant's revenue for the latest quarter.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Design output is 9,828.72 million units a year, and management cited an average tariff of about ₹5.4 per unit. That implies about ₹5,300 crore a year at full design output, against company sales of ₹6,216 crore. Unit-1 alone earned ₹522 crore in roughly one quarter of FY26.",
+    "earnings_effect": "Loss-making so far. STPL earned ₹522 crore of revenue against about ₹644 crore of expenses in FY26, a total comprehensive loss of about ₹93 crore. Management said the plant ran at about 60% load because of curtailment and daytime solar, and becomes profitable only above about 70% load. Management expects a profit in FY27. Depreciation and finance costs are now charged to the profit and loss account.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We commissioned first unit of 660 Megawatt of 1320 Megawatt Buxar Thermal Power plant, which went for commercial operation on 14th of November 2025, marking a significant journey for SJVNL in the thermal power sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "STPL, that is Buxar Unit-1, that earned a revenue of around INR 522 crores in this year, in the last three months. And the total expenses were around INR 644 crores."
+     },
+     {
+      "doc": "F055",
+      "quote": "is scheduled to achieve the Commercial Operation of Unit-II (660 MW) of the 1,320 MW (2X660 MW) Buxar Thermal Power Project on September 12, 2026, at 00:00 HRS"
+     }
+    ],
+    "watch": "Profit depends on the plant running above about 70% load, while buyers have curtailed thermal power during sunny daytime hours. The Board has also approved merging STPL into SJVN, subject to Government of India approval."
+   },
+   {
+    "name": "Solar generation scale-up through SGEL, led by the 1,000 MW Bikaner project",
+    "kind": "capacity",
+    "what": "SJVN's solar arm SGEL brought the 1,000 MW Bikaner solar project into full commercial operation on 24 December 2025, built at a cost of ₹5,492 crore. It also commissioned Dhubri (70 MW) in Assam in February 2026, Jamui (75 MW) in Bihar in August 2026, and 45 MW at Sonitpur in Assam in November 2026. Management plans about 1,555 MW more solar by March 2027 and about 650 MW in FY28. Solar existed before, but this step-up makes it a materially larger part of the company.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Bikaner commercial operation in phases through 2025, fully on 24 December 2025",
+    "numbers": {
+     "revenue_cr": 510,
+     "revenue_period": "FY26 (SGEL as a whole)",
+     "share_of_sales_pct": null,
+     "growth_pct": 119.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5492,
+     "target": "\"there will be addition of around 1,555 Megawatt of solar capacity by March '27\"; about 650 MW more in FY28",
+     "market": null
+    },
+    "numbers_note": "Growth is worked out from SGEL revenue of ₹510 crore in FY26 against ₹232 crore in FY25. The capex figure is the Bikaner project cost only. The Jamui project cost was stated as ₹1,342 crore in F050 and corrected to ₹342 crore in the revised release F051.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Bikaner alone is expected to generate 2,454.55 million units in its first year at a maximum tariff of ₹2.57 per unit, which is about ₹630 crore a year. Adding SGEL's other plants and roughly 2,200 MW of planned additions at an average tariff of about ₹2.60 per unit points to solar sales of roughly 10–25% of the ₹6,216 crore base.",
+    "earnings_effect": "Loss-making. SGEL lost ₹258 crore in FY26 against a ₹151 crore loss in FY25, with expenses of ₹802 crore against revenue of ₹510 crore. Management blamed lower capacity utilisation, Bikaner's partial first year, and depreciation and finance costs. It expects a substantial improvement in FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For this year, the revenue of SGEL was INR 510 crores against INR 232 crores in the last year and expenses were INR 802 crores against INR 415 crores in the last year."
+     },
+     {
+      "doc": "F008",
+      "quote": "project will generate 2,454.55 million units of electricity in its first year of operation, and approximately 56,838 million units cumulatively over 25 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are facing curtailment in Bikaner. We have commissioned 1,000 Megawatt, but there is a curtailment of around 120 Megawatt."
+     }
+    ],
+    "watch": "Several things are still unproven. About 120 MW at Bikaner is curtailed until reactor equipment arrives, promised for October 2026. About 300 MW at Khavda may be curtailed because transmission is delayed. Low tariffs of about ₹2.6 per unit have so far produced losses."
+   },
+   {
+    "name": "Nepal hydropower: Arun-III, Lower Arun and Upper Karnali",
+    "kind": "geography",
+    "what": "SJVN is building the 900 MW Arun-III hydro project in Nepal. Management targets commissioning all four units by December 2028, and the project's power is tied up under a PPA with Uttar Pradesh. On 23 November 2026 the Prime Ministers of India and Nepal laid the foundation stone of the 669 MW Lower Arun project, which costs ₹5,792 crore. Management also named the 900 MW Upper Karnali project as going into construction.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Arun-III under construction before the period; Lower Arun foundation stone laid 23 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5792,
+     "target": "Arun-III: \"commission the entire plant, all the four units, by December '28\"",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the stated cost of Lower Arun only. No cost or tariff is given for Arun-III or Upper Karnali.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no tariff, design energy or revenue figure for the Nepal projects. Arun-III is not due before December 2028, which is at the edge of the three-year window.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are progressing well. And we have a plan to commission the entire plant, all the four units, by December ‘28."
+     },
+     {
+      "doc": "F063",
+      "quote": "Landmark ₹5,792 Crore Hydropower Project to Strengthen India–Nepal Energy Partnership and Accelerate Clean Energy Development"
+     }
+    ],
+    "watch": "Arun-III has already faced geological problems at the dam's right bank and delays in Nepal government approvals."
+   },
+   {
+    "name": "Renewable Energy Implementing Agency role, including battery storage tenders",
+    "kind": "business_line",
+    "what": "The Ministry of New and Renewable Energy has named SJVN a Renewable Energy Implementing Agency. In this role SJVN tenders and awards renewable projects to developers and signs power sale agreements with state utilities. It has awarded about 16 GW across solar, wind, hybrid and storage, including 2,000 MWh of battery storage in Uttar Pradesh and Haryana. Only about 6 GW of the awarded capacity has signed sale agreements.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing; 4 GW awarded and about 2,177 MW of sale agreements signed during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give capacity figures only, with no revenue or margin from this role. In November 2025 the figures were 13.74 GW awarded and 3.74 GW of sale agreements signed. In May 2026 they were about 16 GW awarded and about 6 GW signed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or fee figure is stated for this role.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As a Renewable Energy Implementing Agency, SJVNL has awarded 16 Gigawatt renewable energy projects across solar, wind, hybrid and storage segments."
+     },
+     {
+      "doc": "T1",
+      "quote": "SJVNL as a bid implementing agency for battery energy storage system has successfully awarded 2000 Megawatt Hour BESS projects across Uttar Pradesh and Haryana."
+     }
+    ],
+    "watch": "About 9 GW of awarded capacity has no buyer yet, and management said it is 'very, very difficult to say' how much will be converted into signed agreements."
+   },
+   {
+    "name": "Rooftop solar under PM-Surya Ghar and on government buildings",
+    "kind": "business_line",
+    "what": "SJVN has been made responsible for implementing the PM-Surya Ghar free-electricity scheme in Himachal Pradesh, Punjab and Arunachal Pradesh. It is also installing rooftop solar on government buildings covering 18 ministries. So far 21.1 MW has been awarded and is under execution.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described in the November 2025 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The scheme aims to provide free electricity to 1 crore households across India"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only 21.1 MW has been awarded and no revenue figure is given. That is small against a company with 4,196 MW installed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "SJVN Limited has been entrusted with the responsibility of implementing this scheme across three states that is Himachal Pradesh, Punjab and Arunachal Pradesh."
+     },
+     {
+      "doc": "T2",
+      "quote": "So far, total capacity of 21.1 megawatt has been awarded and execution of work is underway."
+     }
+    ],
+    "watch": "The May 2026 call did not mention this activity again, so its progress is unknown."
+   },
+   {
+    "name": "Large Arunachal Pradesh hydro projects: Etalin and Attunli",
+    "kind": "capacity",
+    "what": "SJVN is preparing the 3,097 MW Etalin project, which management called India's biggest hydro project, and the 688 MW Attunli project. In November 2025 Etalin had forest and environment clearances and land acquisition was in its final stages. Management hoped to start construction in FY27. Three more Arunachal projects are at the pre-feasibility stage.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Status given in the November 2025 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Start construction at Etalin \"from the next financial year as early as possible\"",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "These projects are not yet in construction. Management lists no hydro commissioning before FY29–30, so they cannot add sales within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But regarding the two other projects, which one is the biggest hydro project in India, that is 3,097 megawatt, Etalin, and other is this around 688 megawatt, Attunli."
+     }
+    ],
+    "watch": "These projects were not mentioned in the May 2026 call, and management is reviewing its long-term growth targets."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-14",
+    "what": "Long-term power purchase agreement allocating 85% of Buxar thermal output to Bihar",
+    "customer": "State of Bihar",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "The project will generate 9,828.72 Million Units of electricity annually, out of which 85% power has been allocated to Bihar under a long-term Power Purchase Agreement."
+   },
+   {
+    "date": "2026-06-29",
+    "what": "PPAs to supply power from the Dhaulasidh (66 MW), Luhri Stage-I (210 MW) and Sunni Dam (382 MW) hydro projects",
+    "customer": "Gujarat Urja Vikas Nigam Limited (GUVNL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "SJVN has signed Power Purchase Agreements (PPAs) with Gujarat Urja Vikas Nigam Limited (GUVNL) for the supply of power from its upcoming hydro electric projects in Himachal Pradesh"
+   },
+   {
+    "date": null,
+    "what": "PPA for power from Arun-III (900 MW), Luhri Stage-I (210 MW) and Sunni Dam (380 MW), signed in the July–September 2025 quarter",
+    "customer": "Uttar Pradesh Power Corporation Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In another significant development PPA has been signed with Uttar Pradesh Power Corporation Limited for supply of power from our one international project 900 megawatt Arun-III and 210 megawatt Luhri Stage-I and 380 megawatt Sunni Dam Hydroelectric Project during this quarter."
+   },
+   {
+    "date": "2025-09-21",
+    "what": "200 MW Khavda solar project, with power sold at ₹2.88 per unit",
+    "customer": "Gujarat Urja Vikas Nigam Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The generated power will be supplied to Gujarat Urja Vikas Nigam Limited at a tariff of 2.88 per unit."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-23",
+    "kind": "partnership",
+    "with": "Government of Nepal",
+    "what": "SJVN is the development partner for the 669 MW Lower Arun hydro project; the two Prime Ministers laid its foundation stone",
+    "opens": "A second large hydro project in Nepal",
+    "value_cr": 5792,
+    "doc": "F063",
+    "quote": "for reposing confidence in SJVN as a development partner."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Transmission lines are short of capacity and connectivity dates for new solar plants are being postponed, which delays commissioning and causes curtailment",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Though we were given the connectivity on some other dates, but now the connectivity dates have been postponed due to the delay in the transmission line."
+   },
+   {
+    "condition": "A new Central Electricity Authority rule requires reactor equipment at solar plants; supply of that equipment is limited, causing about 120 MW of curtailment at Bikaner",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Actually, this requirement came from the Central Electricity Authority."
+   },
+   {
+    "condition": "Distribution companies are reluctant to sign PPAs for tendered renewable capacity, and newer bids have come in at different tariffs, leaving about 9 GW of awarded capacity without a buyer",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And the demand is not that much, frankly speaking, because ultimately, this power has to be purchased by the DISCOMs, distribution companies."
+   },
+   {
+    "condition": "Plentiful daytime solar power leads buyers to curtail thermal output, which held Buxar to about 60% load",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And because of the daytime, there is a lot of solar power, so we were running it on 60% PLF only."
+   },
+   {
+    "condition": "A true-up tariff order for 2019–24 let SJVN book ₹679 crore of earlier-year sales from its hydro stations in FY26; this is a one-time gain",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The increase was primarily driven by recognition of earlier year sales amounting to INR 679 crores pursuant to truing up tariff order for the tariff period 2019-2024 in respect of Nathpa Jhakri and Rampur Hydropower Station"
+   }
+  ],
+  "summary": "The genuinely new business at SJVN is coal-fired thermal power. The 1,320 MW Buxar plant reached full commercial operation in September 2026. At its stated design output of about 9,828 million units a year and a tariff of about ₹5.4 per unit, it could bring in around ₹5,300 crore a year, close to the company's entire current sales of ₹6,216 crore. The doubling of sales over the last year and the 117% jump in the latest quarter coincide with Buxar's start-up, but the documents do not break down the quarter. Separately, solar through SGEL is scaling up around the 1,000 MW Bikaner plant: revenue rose from ₹232 crore to ₹510 crore in FY26, and about 2,200 MW more is planned by FY28, which could make solar 10–25% of sales. Both new businesses lost money in FY26, about ₹93 crore at Buxar and ₹258 crore at SGEL, because of low plant loads, curtailment, and new depreciation and interest costs. Management expects both to improve in FY27, but that is not yet shown. The Nepal hydro projects, the implementing-agency role (with about 9 GW of awarded capacity lacking buyers) and rooftop solar cannot yet be sized. Management has also put its earlier 25 GW-by-2030 target under review.",
+  "nothing_new_because": null
+ }
+}

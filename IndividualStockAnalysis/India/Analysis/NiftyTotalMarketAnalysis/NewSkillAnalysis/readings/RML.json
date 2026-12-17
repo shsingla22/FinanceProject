@@ -1,0 +1,493 @@
+{
+ "symbol": "RML",
+ "stamp": "e3dfa09a924f655730d28fc42ef2d04c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:56",
+ "usage": {
+  "input": 32384,
+  "output": 5039,
+  "seconds": 40
+ },
+ "cost_usd": 0.23031600000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4342.0,
+   "sales_prev_ttm_cr": 3538.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1237.0,
+   "sales_growth_latest_quarter": 0.34602829162132753,
+   "opm_pct": 9.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 948
+  },
+  "left_out": [
+   "3 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869248",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106759687",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640131",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617403",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106543308",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859520",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106751606",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) taken or orders passed — Order for compounding received under Legal Metrology Act and payment of the same.",
+    "doc_id": "106457075",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — Monthly Update - November 2025",
+    "doc_id": "106466039",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — GST order received by the Company Office of the Principal Commissioner of CGST and Central Excise, Chennai",
+    "doc_id": "106482968",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — GST order received by the Company from Office of the Principal Commissioner of CGST and Central Excise, Chennai.",
+    "doc_id": "106484504",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — Update for the period December 01, 2025 to January 06, 2026",
+    "doc_id": "106492648",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure on Show Cause Notice received from Principal Commissioner of Income Tax, Chennai.",
+    "doc_id": "106493856",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of meeting of the Board of Directors held on February 04, 2026 approving financial results and other matters is enclosed. The meeting of the Board of Directors commenced at 12:20 hrs and concluded at 15:43 hrs. (IST).",
+    "doc_id": "106519576",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — Q3 FY26 Earnings Release",
+    "doc_id": "106519596",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — Details of change in Internal Auditor and Senior Management person is enclosed.",
+    "doc_id": "106519602",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure on Show Cause notice received from Assessment Unit, National Faceless Assessment Centre, Income Tax Department.",
+    "doc_id": "106541845",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on order received from Principal Commissioner of Income Tax, Chennai",
+    "doc_id": "106547419",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Management — Changes in SMP leadership effective June 01, 2026",
+    "doc_id": "106562262",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Order passed by Assessment Unit, National Faceless Assessment Centre, Income Tax Department for AY 2023-24",
+    "doc_id": "106573268",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Action(s) taken or orders passed — Rectification order passed by Centralised Processing Centre, Income tax Department, Bangalore for AY 2021-22.",
+    "doc_id": "106584129",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of meeting of the Board of Directors held on May 06, 2026 approving financial results, dividend and other matters is enclosed. The meeting of the Board of Directors commenced at 12:15 hrs and concluded at 13:45 hrs. (IST).",
+    "doc_id": "106611020",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106611028",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Q4 FY26 Earnings Release\".",
+    "doc_id": "106611031",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — Payment date for final dividend is August 14, 2026.",
+    "doc_id": "106611041",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — Further to our letter no. RML/SE/141/2025-26 dated February 04, 2026, intimating superannuation of Mr. T Giriprasad, President - Aftermarket Products Business. We enclose copy of his letter intimating the same.",
+    "doc_id": "106651452",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682046",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Pursuant to the approval of the Board of Directors at their meeting held today, the Company has entered into a Business Transfer Agreement ('BTA') with M/s. Hindustan Composites Limited for acquisition of its friction business on going concern on a slump sale basis, subject to customary closing conditions as per BTA.",
+    "doc_id": "106682159",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — Press Release in connection with acquisition of friction business of M/s. Hindustan Composites Limited is enclosed",
+    "doc_id": "106682160",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Agreements — Pursuant to the approval of the Board of Directors at their meeting held today, the Company has entered into a Business Transfer Agreement ('BTA') with M/s. Hindustan Composites Limited for acquisition of its friction business on going concern on a slump sale basis, subject to customary closing conditions as per BTA.",
+    "doc_id": "106682173",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — The letter sent to shareholders whose e-mail is not registered is enclosed.",
+    "doc_id": "106694557",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of meeting of the Board of Directors held on August 05, 2026, inter-alia, approving un-audited financial results for Q1 FY 2026-27 and appointment of cost auditor for FY 2026-27 are enclosed. The meeting of the Board of Directors commenced at 10:54 hrs (IST) and concluded at 13 : 26 hrs. (IST).",
+    "doc_id": "106726089",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — Q1 FY27 Earnings Release",
+    "doc_id": "106726109",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — The Company has today, i.e. August 20, 2026, completed the acquisition of the friction business of M/s. Hindustan Composites Limited, pursuant to fulfilment of the conditions precedent and customary closing conditions as per the Business Transfer Agreement.",
+    "doc_id": "106751596",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — Press Release in connection with completion of acquisition of friction business of M/s. Hindustan Composites Limited is enclosed.",
+    "doc_id": "106751597",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — Details of appointment of Senior Management Personnel is enclosed.",
+    "doc_id": "106751603",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Sale or disposal — The Company has provided update with regard to Sale of Surplus Land Parcel (3.48 acres) located at Velachery, Chennai.",
+    "doc_id": "106803866",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Disclosure Under Regulation 7(2) Read With Regulation 6(2) Of SEBI Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106807457",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — This is to inform that the Board of Directors at their meeting held today, have inter-alia approved the un-audited financial results for the quarter and half year ended September 30, 2026. The meeting of the Board commenced at 10:53 hrs (IST) and concluded at 14:58 hrs (IST).",
+    "doc_id": "106841765",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — Q2 FY27 Earnings Release",
+    "doc_id": "106841791",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — Bi-Monthly Newspaper Publication for Re-lodgement of shares.",
+    "doc_id": "106869278",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rane (Madras) Limited makes safety-critical auto components: steering and linkage products, brake friction products, engine valves, guides and tappets, and light-metal castings such as steering pinion and pump housings. It also sells a range of aftermarket parts. Its customers are vehicle makers and suppliers in India and abroad across passenger vehicles, commercial vehicles, tractors, two- and three-wheelers, railways and off-highway equipment, from 19 plants (18 in India and 1 in Mexico). FY26 total revenue was ₹3,879 crore, with 27% from international markets. In Q2 FY27 sales split by business as Steering & Linkages 53%, Brake Components 15%, Aftermarket 13%, Engine Components 12% and Light Metal Castings 7%. By market the split was India OEM/OES 56%, international 31% and India aftermarket 13%. By vehicle segment, passenger vehicles were 59% and commercial vehicles 21%.",
+  "new": [
+   {
+    "name": "Acquisition of Hindustan Composites' friction business",
+    "kind": "acquisition",
+    "what": "The company signed a business transfer agreement on 30 June 2026 to buy the friction (brake lining, pad and related) business of Hindustan Composites Limited as a going concern on a slump-sale basis, at an enterprise value of ₹370 crore. The deal closed on 20 August 2026. It brings two plants in Maharashtra, which takes the company from 17 to 19 plants. Management says it creates a friction business with more than ₹1,000 crore of combined sales, strengthens commercial-vehicle OE and rail brake products, and will add to EPS from the first year. Q2 FY27 sales already include it from 20 August, and Brake Components rose from 13% of sales in Q1 to 15% in Q2.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement signed 2026-06-30; acquisition completed 2026-08-20",
+    "numbers": {
+     "revenue_cr": 315,
+     "revenue_period": "FY26 (acquired business, before acquisition)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 370,
+     "capex_cr": null,
+     "target": "The acquisition creates a ₹1,000+ crore combined friction business and will be EPS accretive from the year one onwards",
+     "market": null
+    },
+    "numbers_note": "₹370 crore is the stated enterprise value of the deal. The acquired business had FY26 revenue of ₹315 crore and FY26 profit before tax of ₹40 crore. The documents give no post-acquisition revenue for it separately.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The acquired business had ₹315 crore of FY26 revenue. Against trailing four-quarter sales of ₹4,342 crore that is about 7%, before any growth or synergies.",
+    "earnings_effect": "Management says the deal will be EPS accretive from year one. The acquired business earned a ₹40 crore PBT on ₹315 crore revenue in FY26, a pre-tax margin of about 12.7%.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "the Company has entered into a Business Transfer Agreement ('BTA') with M/s. Hindustan Composites Limited for acquisition of its friction business on going concern on a slump sale basis"
+     },
+     {
+      "doc": "P2",
+      "quote": "The acquisition creates a ₹1,000+ crore combined friction business and will be EPS accretive from the year one onwards"
+     },
+     {
+      "doc": "P1",
+      "quote": "Net sales includes the acquired Friction business with effect from August 20, 2026."
+     }
+    ],
+    "watch": "Integration of the two Maharashtra plants is unproven, and it has not yet been shown that the stated sourcing and manufacturing synergies and the EPS accretion actually arrive."
+   },
+   {
+    "name": "Program wins including EV applications",
+    "kind": "customer_class",
+    "what": "In Q1 FY27 the company won 24 new programs worth over ₹2,040 crore in lifetime value. These span existing and new customers and include electric-vehicle applications. In Q2 FY27 it added 26 more programs worth ₹614 crore, of which 59% by value was for export. The documents do not say how much of the lifetime value relates to EVs.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (as stated in the Q1 FY27 presentation)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2,040 crore lifetime value covers all 24 Q1 programs, not EV programs alone. The EV portion is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents only say that the Q1 wins include EV applications and give no value for them, so there is nothing to size this by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The orders span both existing and new customer relationships, including EV applications, with an average program"
+     }
+    ],
+    "watch": "The EV content of the order wins is not quantified and could be minor."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-20",
+    "what": "24 new programs secured in Q1 FY27 across multiple vehicle segments, including EV applications. 54% of the lifetime value is for export. Average program life is about six years.",
+    "customer": null,
+    "value_cr": 2040,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "These programs represent a Lifetime Value (LTV) of over Rs. 2,040 Crs."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "26 new programs secured in Q2 FY27, with about 59% of the lifetime value for export. Average program life is about five years.",
+    "customer": null,
+    "value_cr": 614,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Order wins remained strong during Q2 FY27, with the Company securing 26 new programs across multiple vehicle segments, adding Rs. 614 crore to its order book in terms of Lifetime Value (LTV)"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Hindustan Composites Limited",
+    "what": "Purchase of HCL's friction business as a going concern on a slump-sale basis, completed on 2026-08-20.",
+    "opens": "Greater scale in friction products, a stronger position in commercial-vehicle OE and rail brakes, two Maharashtra plants, and added distribution and R&D capability.",
+    "value_cr": 370,
+    "doc": "F027",
+    "quote": "pursuant to fulfilment of the conditions precedent and customary closing conditions, the said transaction has been completed today"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong demand from Indian vehicle makers across segments",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Sales to Domestic OE customers grew by 31% mainly due to higher offtake across vehicle segments."
+   },
+   {
+    "condition": "Strong international demand for steering products",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Sales to International customers increased by 57% supported by strong offtake of steering products."
+   }
+  ],
+  "summary": "The one clearly new element at Rane (Madras) is the acquisition of Hindustan Composites' friction business. It closed on 20 August 2026 for an enterprise value of ₹370 crore and brought ₹315 crore of FY26 revenue and ₹40 crore of FY26 profit before tax. That revenue is about 7% of trailing sales of ₹4,342 crore. Management says the deal creates a friction business of more than ₹1,000 crore and will add to EPS from year one, and Brake Components already rose from 13% to 15% of sales in Q2 FY27. Order wins were large: ₹2,040 crore of lifetime value in Q1 FY27 and ₹614 crore in Q2, mostly for export. These include some EV applications, but no EV value is given. The rest of the 34.6% sales growth comes from existing steering, engine and casting businesses riding strong domestic and export demand, which is more of the same rather than new. Q2 FY27 profit after tax of ₹326.7 crore is inflated by a one-time ₹292.1 crore net gain on the sale of the Velachery land, which is not a recurring business. Still unproven are the integration and synergy benefits of the acquisition, and how much of the new order wins actually reaches revenue. The call transcripts provided contain only covering letters, so they offer no further management commentary.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,571 @@
+{
+ "symbol": "TBOTEK",
+ "stamp": "23af37052d91de7a92716afe0f136559",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:43",
+ "usage": {
+  "input": 124373,
+  "output": 10014,
+  "seconds": 81
+ },
+ "cost_usd": 0.6977720000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3390.0,
+   "sales_prev_ttm_cr": 1947.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 866.0,
+   "sales_growth_latest_quarter": 0.5246478873239437,
+   "opm_pct": 16.0,
+   "industry": "Tour, Travel Related Services",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 387
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847109",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726840",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654985",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537922",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434221",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-03-05",
+    "title": "Investor presentation",
+    "doc_id": "106550200",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-11",
+    "title": "Investor presentation",
+    "doc_id": "106530915",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Modification to the ESOP Trust Deed'.",
+    "doc_id": "106459867",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — TBO Tek Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530046",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530118",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"TBO Tek Ltd posts a solid Q3 FY26 performance driven by broadbased growth and integration of Classic Vacations \".",
+    "doc_id": "106530138",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Ms. Aditi Madhok-Naarden joins TBO as Global Chief Human Resources Officer\".",
+    "doc_id": "106542661",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Cessation — Cessation of Mr. Ankush Arora as Chief Human Resource Officer of the company w.e.f. February 28, 2026 (close of business hours)",
+    "doc_id": "106546728",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Submission of Deed of Variation to the Trust Deed of TBO Employees Benefit Trust'.",
+    "doc_id": "106558447",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of Mr Deepak Khanna a member of senior management w.e.f. April 30, 2026.",
+    "doc_id": "106606912",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — TBO Tek Limited has submitted to the Exchange, Outcome of the Board Meeting dated May 28, 2026.",
+    "doc_id": "106645735",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106645752",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — the appointment of Internal Auditors for Financial Year 2026-27.",
+    "doc_id": "106645753",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release on Financial Results.",
+    "doc_id": "106645778",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — the Shareholder's Letter.",
+    "doc_id": "106645930",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Please find enclosed the Investor Presentation.",
+    "doc_id": "106651850",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — the name change of Wholly Owned Subsidiary.",
+    "doc_id": "106661026",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "General Updates — Please find enclosed the Investor Presentation.",
+    "doc_id": "106678774",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Please find enclosed the Outcome of the Board Meeting.",
+    "doc_id": "106715726",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106715762",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — Please find enclosed the Press Release.",
+    "doc_id": "106715835",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Please find enclosed the Shareholder's Letter on the Unaudited Standalone and Consolidated Financial Results for the quarter ended on June 30, 2026.",
+    "doc_id": "106715846",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Please find enclosed the Shareholders Letter on Unaudited Standalone and Consolidated Financial Results for the quarter ended on June 30, 2026 (Revised).",
+    "doc_id": "106716399",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106726310",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Please find enclosed the letter dispatched to the Members of the Company for the Annual Report of Financial Year 2025-26",
+    "doc_id": "106734349",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106759601",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106823855",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Please find enclosed the Outcome of Board Meeting.",
+    "doc_id": "106840046",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Shareholders Letter on Financial Results",
+    "doc_id": "106840570",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — Press Release on Financial Results",
+    "doc_id": "106840577",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Share Transfer Agent'.",
+    "doc_id": "106844389",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Cessation — Cessation of Mr Vikas Jain as Chief Financial Officer of the company w.e.f. November 23, 2026.",
+    "doc_id": "106869231",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TBO Tek runs a business-to-business travel distribution platform. It sells hotel rooms, airline tickets and ancillaries (transfers, car rentals, cruises, rail, insurance) to travel agents, travel advisors and enterprise buyers such as tour operators, travel management companies, online travel agencies and apps, across about 140 source markets. Its two reported businesses are Hotels + Ancillaries and Airlines. In the quarter to September 2026, gross transaction value (GTV, the value of bookings made through the platform) was ₹11,695 crore: Hotels + Ancillaries ₹7,889 crore, up 39% on a year earlier, and Airlines ₹3,807 crore, up 18%. The documents do not give each segment's share of revenue. Hotel GTV is split roughly half and half between small retail agents and enterprise API customers. Europe is now the largest source market, ahead of the Middle East, and North America has grown sharply since the Classic Vacations acquisition.",
+  "new": [
+   {
+    "name": "Classic Vacations (North American luxury travel advisor business)",
+    "kind": "acquisition",
+    "what": "TBO acquired Classic Vacations, a 47-year-old US luxury travel brand. It serves about 10,000 North American travel advisors, has about 1,500 direct luxury hotel contracts and an average hotel booking of $8,600. The deal closed on 1 October 2025 and the business has been consolidated since Q3 FY26. TBO hotel supply is already plugged into Classic and has risen to about 8% of Classic GTV; about 20 sales staff have been hired and a CRM has been put in. The reverse integration, putting the TBO platform into Classic, has a beta expected in late November 2026 and a gradual rollout after that. The acquisition gives TBO a large position in North America and in luxury travel, a segment management sees as more resistant to AI.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Transaction closed 1 October 2025; consolidated from the December 2025 quarter (Q3 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would definitely endeavor to find high double-digit growth in North America as a whole over the next three or four years (T4); full-year EBITDA margin of about 2.5% of GTV agreed as 'a fair assessment' (T2)",
+     "market": "Virtuoso and Travel Leaders each report more than $25 billion of GTV flowing through their consortia (T2); North America probably contributes more to luxury travel than the rest of the world combined (T2)"
+    },
+    "numbers_note": "Classic GTV was $475 million for January–December 2024 (P1), about ₹4,038 crore at an assumed ₹85 per US$. North America hotel GTV was ₹1,267 crore in Q3 FY26, up 279% (P2). In Q3 FY26 reported revenue was ₹784 crore against TBO organic revenue of ₹524 crore (P2); the difference of about ₹260 crore is our own subtraction and is not stated as Classic revenue. Classic's take rate was 24.94%, of which about 12.4% is commission passed through to advisors (T4).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "In Q3 FY26, reported revenue of ₹784 crore against organic revenue of ₹524 crore implies the newly consolidated business was about a third of quarterly revenue. Trailing sales rose to ₹3,390 crore from ₹1,947 crore a year earlier, which is consistent with Classic's high-take-rate revenue now being a large share of sales.",
+    "earnings_effect": "Classic earns about 11% gross profit on GTV, against roughly 5.5% for the organic hotel business. Management says its gross profit per $1 of GTV is about double that of the organic business. Classic converts gross profit to adjusted EBITDA less efficiently than the organic business (19.6% against 25.3% in Q3 FY26), but EBITDA as a share of GTV is higher (2.46%). Management expects the two conversion rates to move closer together over time. The deal also brought amortisation of a supplier-relationship intangible of about $50 million over 15 years and a $70 million acquisition loan, of which $10 million has been prepaid.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the upside with Classic is that the GP is significantly more, right? It is almost double the GP of the organic business"
+     },
+     {
+      "doc": "T4",
+      "quote": "Within this, the organic business delivered a conversion of 25.3%, while Classic Vacation delivered a conversion of 19.6%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Just mathematically, yes, because I do not think I can claim that Classic can overnight start to grow, say, 30%"
+     }
+    ],
+    "watch": "Classic has not grown much historically and management concedes it will pull down group growth for now. The platform migration is still in beta, and any revenue synergy is unproven."
+   },
+   {
+    "name": "New European source markets (Germany, France, Eastern Europe)",
+    "kind": "geography",
+    "what": "From early 2025, TBO invested in sales teams in new European source markets such as Germany, France and Eastern Europe, as well as deepening existing ones like the UK and Ireland. Management says some of the new markets are growing at close to triple digits from a small base. Europe as a whole has become TBO's largest source market and grew about 36% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Market development investment starting early 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Europe hotel GTV was ₹1,862 crore in Q3 FY26, up 34%, and 30% of hotel GTV (P2). These figures cover all of Europe, not only the new markets, and are GTV rather than revenue. No separate figure is given for the new markets.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe the new European markets only as triple-digit growth on a small base and give no revenue or GTV for them, so their future share of TBO's ₹3,390 crore of sales cannot be sized.",
+    "earnings_effect": "The investment phase is over. Management says SG&A (selling, general and administrative cost) growth is now well below gross profit growth, so incremental business from these markets should largely flow to EBITDA.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Continental Europe led the growth with significant growth in key European markets like Italy and Spain and entry into the German and French markets where large consortia are prevalent and we have started to enter those potential clients."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think almost triple-digit growth in certain those markets, but on a small base."
+     }
+    ],
+    "watch": "Riots across major European cities in October 2026 caused cancellations and weaker demand, and management did not give a size for the new markets."
+   },
+   {
+    "name": "New APAC source markets (Australia, Singapore, Hong Kong)",
+    "kind": "geography",
+    "what": "TBO has put sales teams into Asia-Pacific markets where it was small or absent, including Australia, Singapore and Hong Kong. APAC grew 34% in Q3 FY26, and management said APAC grew more than 30% again in Q2 FY27. The region is still one of TBO's smallest.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investment cycle from early 2025; Australia singled out in November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "described as the world's most populated market and the largest travel market by passengers (T5)"
+    },
+    "numbers_note": "APAC hotel GTV was ₹510 crore in Q3 FY26, up 34%, and 8% of hotel GTV (P2). This is GTV, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "APAC is 8% of hotel GTV. The documents give no revenue figure or target for the newer APAC markets, so their future share of sales cannot be sized.",
+    "earnings_effect": "Management calls APAC a very price-competitive market compared with Europe and North America. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "2) In addition, several newer markets, while currently smaller in scale, are growing at triple digit rates, including Singapore and Hong Kong."
+     },
+     {
+      "doc": "T5",
+      "quote": "Australia is very small for us but growing at a very fast pace."
+     }
+    ],
+    "watch": "Pricing is competitive and the base is small, so fast growth may not turn into meaningful profit."
+   },
+   {
+    "name": "Voya AI itinerary tool and AI booking channels (MCPs on Claude and ChatGPT)",
+    "kind": "technology",
+    "what": "Voya is an AI-first tool that lets travel advisors build complex luxury itineraries, share them with travellers and close bookings. TBO also launched experimental MCP connections (interfaces that let AI assistants query its inventory) on Claude and ChatGPT in late 2026. It is considering opening its multi-trip tools as headless services that other bots can use. Management positions this as a move towards complex luxury travel, which it believes AI agents will not easily take over.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Voya announced with FY26 results (May 2026); MCPs launched a few weeks before the 3 November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management says capex on Voya is very minimal and sits in intangibles. No figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says only a few bookings have come through Voya and that it is 'nothing that is going to impact on your top line'.",
+    "earnings_effect": "Built in-house by a lean team. Management says it is not affecting the cost structure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "VOYA remains very much experimental at this point in time."
+     },
+     {
+      "doc": "T1",
+      "quote": "We launched our MCPs on Claude and ChatGPT in a very experimental manner a few weeks ago."
+     }
+    ],
+    "watch": "This is still an experiment with no revenue, and AI agents could instead take simpler bookings away from travel agents."
+   },
+   {
+    "name": "TBO Platinum luxury hotel program",
+    "kind": "product",
+    "what": "Platinum is a curated collection of luxury hotels that TBO promotes to premium agents. The hotels pay TBO an override commission, and about 80% of the supply is contracted directly. The program grew from more than 150 hotels in November 2025 to more than 180 hotels in more than 70 locations by March 2026. Management says it has shown hotels that TBO can steer agent bookings towards them.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Older program; 150+ hotels by November 2025, 180+ by March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the program subscale at about 150 hotels and gives no revenue figure.",
+    "earnings_effect": "Higher margin. Override commissions are incremental revenue and are said to add to take rates and to the bottom line.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "While from an enterprise perspective it is subscale right now to talk about its 150 hotels only"
+     },
+     {
+      "doc": "T5",
+      "quote": "Yes, Raghav the business is shaping up well we have crossed the 150 mark on the total number of participating hotels."
+     }
+    ],
+    "watch": "The program is small against more than 1 million hotels on the platform and has no disclosed revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-01",
+    "kind": "acquisition",
+    "with": "Classic Vacations",
+    "what": "Acquisition of a US luxury travel company serving about 10,000 travel advisors, with about 1,500 direct luxury hotel contracts",
+    "opens": "The North American luxury travel advisor market, links with consortia such as Virtuoso and Travel Leaders, and the US-to-Europe travel corridor",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "As of 1st October, the transaction has been closed and Classic Vacation has started to integrate into the business."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East war has disrupted travel worldwide since late February 2026. It hit TBO's largest source market and also routes that depend on Gulf airlines.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The increasing disturbances in the Middle East caused severe disruption in travel across the globe and the disruption expanded far beyond Middle East."
+   },
+   {
+    "condition": "In October 2026, attacks on Saudi airports and riots across European cities caused cancellations and lower demand, and management expects a tough Q3 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The crisis in Saudi with the attacks happening on Saudi airports meant that both Saudi inbound and Saudi outbound has been very badly hit."
+   },
+   {
+    "condition": "Rupee depreciation inflates reported GTV and revenue from TBO's international business relative to constant currency.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There was almost an 11% gap in our hotel GTV when we looked at in constant currency versus INR"
+   },
+   {
+    "condition": "AI assistants are becoming a channel for researching and booking travel. Management expects simple point-to-point and flight-plus-hotel bookings to move to bots, but sees no imminent threat to its business.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So yes, it does feel like consumer behavior will, some of it will divert attention towards using these bots to research and book travel."
+   },
+   {
+    "condition": "Airline take rates have fallen because of lower airline incentives and lower refund income, though gross profit was largely protected by passing on more than half of the impact.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes. Swapnil, yes, like, the take rates have come down to 2% versus 2.3% or 2.4%, which used to happen earlier."
+   }
+  ],
+  "summary": "The biggest new thing at TBO Tek is the acquisition of Classic Vacations, a US luxury travel advisor business consolidated since October 2025. On the company's own figures, it already looks like roughly a third of revenue: Q3 FY26 reported revenue was ₹784 crore against ₹524 crore organic, and trailing sales jumped to ₹3,390 crore from ₹1,947 crore. Classic earns about double the gross profit per unit of GTV of the organic business, but converts less of that gross profit into EBITDA (about 20% against 25%). Management concedes Classic will drag on growth until its new sales hires and the platform integration, now in beta, start to deliver. Smaller new items are new European and APAC source markets growing fast from a small base, the Platinum luxury hotel program, and experimental AI tools (Voya and MCP connections to Claude and ChatGPT); none of these has disclosed revenue. The industry backdrop is hostile. The Middle East war, Saudi airport attacks and European riots are depressing demand, and management only hopes for some constant-currency growth in Q3 FY27, while a weaker rupee flatters reported numbers. Still unproven are whether Classic can return to growth, whether cross-selling materialises, and whether the operating leverage of the last two quarters survives a weak season. Separately, there is an ₹8 crore loss from suspected employee fraud in the UAE subsidiary, an unprovisioned FEMA penalty under appeal, and the CFO left on 23 November 2026.",
+  "nothing_new_because": null
+ }
+}

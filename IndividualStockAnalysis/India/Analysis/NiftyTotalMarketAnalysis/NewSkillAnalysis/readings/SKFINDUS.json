@@ -1,0 +1,776 @@
+{
+ "symbol": "SKFINDUS",
+ "stamp": "ad9196792e036930c0443b54a94ad9f9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:42:55",
+ "usage": {
+  "input": 65232,
+  "output": 15639,
+  "seconds": 125
+ },
+ "cost_usd": 0.573708,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3821.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1043.0,
+   "sales_growth_latest_quarter": 0.2829028290282902,
+   "opm_pct": 10.0,
+   "industry": "Abrasives & Bearings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 470
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863992",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749879",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629616",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856142",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743420",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) (read with Schedule III) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated January 27, 2026 we wish to inform you that the Board of Directors of the Company at its meeting he",
+    "doc_id": "106518491",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) (read with Schedule III) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated January 27, 2026 we wish to inform you that the Board of Directors of the Company at its meeting he",
+    "doc_id": "106518513",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Cessation — We wish to inform you that the Board of Directors of the Company at its meeting held today i.e. on February 03, 2026 took note of the resignation tendered by Mr. Ranjan Kumar as Company Secretary and Compliance Officer of SKF India (Industrial) Limited with effect from the closure of the business hours of January 31, 2026, due to pursuance of an external opportunity.",
+    "doc_id": "106518534",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Pursuant to Regulation 30 and other applicable provisions of SEBI LODR, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors in its meeting held on February 03, 2026 has considered and approved the appointment of Ms. Poorva Bang as the Company Secretary & Compliance Officer of the company in pursuance to the provisions of Secti",
+    "doc_id": "106518618",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Pursuant to Regulation 30 and other applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with Schedule III, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors in its meeting held on February 03, 2026 has considered and approved the appointment of Ms. Deeksha Hapa",
+    "doc_id": "106518656",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — We wish to inform you that the Board of Directors of the Company at its meeting held today, i.e. on February 03, 2026, has approved the setting up of a new plant/unit/factory at Pune, Maharashtra. Disclosure required pursuant to Regulation 30 of SEBI LODR read with the SEBI Master Circular no. SEBI/HO/CFD/PoD2/CIR/P/0155 dated November 11, 2024, with regards to setting up of a new plant/unit/facto",
+    "doc_id": "106518678",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby submit the copy of Press Release in connection with Unaudited Financial Results for the third quarter and nine months ended December 31, 2025",
+    "doc_id": "106520255",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — Pursuant to the Regulation 8(2) of the SEBI PIT Regulations, we wish to inform you that the Board of Directors of the Company at its Meeting held on February 03, 2026, has, inter alia, adopted the Code of practices and procedures for fair disclosure of Unpublished Price Sensitive Information (UPSI).",
+    "doc_id": "106520321",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — We hereby inform you that pursuant to the Order passed by the Hon ble National Company Law Tribunal ( NCLT ) dated September 26, 2025 sanctioning the Scheme of Arrangement between SKF India Limited ( SKF India or the Demerged Company ) and SKF India (Industrial) Limited ( SKF Industrial or the Resulting Company or the Company ) and their respective shareholders and creditors ( Scheme ) In complian",
+    "doc_id": "106526435",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Management — Pursuant to Regulation 30 and other applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with Schedule III, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors has approved the appointment of Ms. Manasa Nagaraju, Head of IT & Digitalization as part of Senior Manag",
+    "doc_id": "106589970",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — In continuation to our intimation dated 05th May 2026 and pursuant to SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that Board of Directors of the Company at their meeting held today i.e. 12th May, 2026 commenced at 4:00 pm (IST) and concluded at 8:45 pm (IST), has, inter-alia, considered, discussed and approved the following :1) Financial Results: ",
+    "doc_id": "106619635",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — Dear Sir/Madam,In continuation to our intimation dated 05th May 2026 and pursuant to SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that Board of Directors of the Company at their meeting held today i.e. 12th May, 2026 commenced at 4:00 pm (IST) and concluded at 8:45 pm (IST), has, inter-alia, considered, discussed and approved the following :1) Fina",
+    "doc_id": "106619699",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Pursuant to the provisions of Section 148 of the Companies Act, 2013 read with Companies (Cost Records and Audit) Rules, 2014 and other applicable provisions, and based on the recommendation of the Audit Committee, the Board of Directors, at their meeting held on 12th May 2026, has approved the appointment of M/s Joshi Apte & Associates, Cost Accountants (Firm Reg. No. 000240), a Peer-reviewed fir",
+    "doc_id": "106619703",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Pursuant to the provisions of Section 204 of the Companies Act, 2013 read with the Regulation 24 of SEBI (LODR) Regulations, based on the recommendation of the Audit Committee of the Company, the Board of Directors at their meeting held on 12th May 2026, has approved the appointment of M/s. J B Bhave & Co, a peer-reviewed firm of Practicing Company Secretaries (Firm Reg. No. S1999MH025400), as the",
+    "doc_id": "106619706",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Based on the recommendation of the Audit Committee, the Board of Directors, at its meeting held on 12th May 2026, has appointed M/s Samdani & Co, Chartered Accountants (Firm Reg. no. 142734W) as Tax and GST Auditors of the Company for the Financial Year 2026-27.",
+    "doc_id": "106619707",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — Recommended final dividend of Rs. 10/- per equity share for the financial year ended 31% March 2026,subject to approval of the shareholder at the ensuing 2 Annual General Meeting ( AGM ) of the Company.The record date for reckoning the list of shareholders entitled to receive the final dividend shall beFriday, 03\" July 2026. The said dividend, if approved by the shareholders will be paid on or bef",
+    "doc_id": "106619742",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — In compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find attached the Press Release dated 13th May 2026 issued by Company in connection with results for the fourth quarter and year ended 31st March 2026, approved by the Board of Directors of the Company at their meeting held on 12th May 2026. A copy of Press Release is enclosed herew",
+    "doc_id": "106620758",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — In continuation to our intimation dated 03rd August 2026, and pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ), we wish to inform you that Board of Directors of the Company at its meeting held today i.e. 11th August 2026 commenced at 4:00 PM (IST) and concluded on 6:40 PM (IST), has, inter-alia, considered, discussed and approved the items mentione",
+    "doc_id": "106737888",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Financial Results for quarter ended 30th June 2026'.",
+    "doc_id": "106737906",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Cessation — Cessation of Mr Mukund Vasudevan as Managing Director of the company w.e.f. August 31, 2026.",
+    "doc_id": "106737917",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Pursuant to Regulation 30 and Para A Part A of Schedule III and other applicable provisions of SEBI (Listing Obligation and Disclosure Requirements Regulation), 2015 ( SEBI LODR ) read with SEBI Master Circular no. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors in its ",
+    "doc_id": "106737924",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — Pursuant to Regulation 30 and other applicable provisions of SEBI (Listing Obligation and Disclosure Requirements Regulation), 2015 ( SEBI LODR ) read with SEBI Master Circular no. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors in its meeting held on 11th August 2026 h",
+    "doc_id": "106737931",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — Intimation of Opening of Branch Office.",
+    "doc_id": "106737941",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Pursuant to Regulation 30 and Para A Part A of Schedule III and other applicable provisions of SEBI (Listing Obligation and Disclosure Requirements Regulation), 2015 ( SEBI LODR ) read with SEBI Master Circular no. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024, we wish to inform you that based on the recommendation of the Audit Committee, the Board of Directors in its meeting held on 11th A",
+    "doc_id": "106738060",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106738117",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find attached the Press Release issued by Company in connection with the Unaudited Financial Results for the first quarter ended 30th June 2026, approved by the Board of Directors of the Company at their meeting held on 11th August 2026.",
+    "doc_id": "106739195",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find attached the Press Release issued by Company.",
+    "doc_id": "106742953",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Cessation — With reference to our intimation dated 11th August 2026, we hereby inform you that Mr. MukundVasudevan (DIN: 05146681) has resigned from the office of Managing Director of SKF India(Industrial) Limited with effect from the closure of business hours on 31st August 2026, pursuant to a change in his role within the SKF Group.",
+    "doc_id": "106763870",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — With reference to our intimation dated 11th August 2026, pursuant to Regulation 30 and Para A Part A of Schedule III and other applicable provisions of SEBI (Listing Obligation and Disclosure Requirements Regulation), 2015 ( SEBI LODR ) read with SEBI Master Circular no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated 30th January 2026, we wish to inform you that Mr. Mukund Vasudevan (DIN: 05146681)",
+    "doc_id": "106763894",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — With reference to our intimation dated 11th August 2026, pursuant to Regulation 30 and other applicable provisions of SEBI (Listing Obligation and Disclosure Requirements Regulation), 2015 ( SEBI LODR ) read with SEBI Master Circular no. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated 30th January 2026 ( SEBI Master Circular ), we wish to inform change in designation of Mr. Sujeeth Pai (DIN: 0776392",
+    "doc_id": "106763906",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106763920",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Management — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III and other applicable provisions of SEBI LODR and the SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated 30th January 2026, we wish to inform you that based on the recommendation of the Nomination and Remunerat",
+    "doc_id": "106819300",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Management — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III and other applicable provisions of SEBI LODR and the SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated 30th January 2026, we wish to inform you that based on the recommendation of the Nomination and Remunerat",
+    "doc_id": "106819302",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — In continuation to our intimation dated 26th October 2026, and pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ), we wish to inform you that Board of Directors of the Company at its meeting held today i.e. 4th November 2026 commenced at 4:00 PM (IST) and concluded on 5:30 PM (IST), has, inter-alia, considered, discussed and approved Unaudited Financ",
+    "doc_id": "106845234",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — In continuation to our intimation dated 26th October 2026, and pursuant to SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ), we wish to inform you that Board of Directors of the Company at its meeting held today i.e. 4th November 2026 commenced at 4:00 PM (IST) and concluded on 5:30 PM (IST), has, inter-alia, considered, discussed and approved Unaudited Financ",
+    "doc_id": "106845315",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find attached the Press Release issued by Company in connection with the Unaudited Financial Results for the second quarter ended 30th September 2026, approved by the Board of Directors of the Company at their meeting held on 4th November 2026.",
+    "doc_id": "106847042",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SKF India (Industrial) sells bearings and units, condition monitoring and services. Its customers are industrial OEMs, aftermarket distributors and export buyers, and it also sells to the automotive company SKF India. It became a separate listed company after the demerger from SKF India Limited, which took effect on 1 October 2025. In Q2 FY27 the customer mix was OEM 51%, distribution 33%, and exports plus sales to SKF India (Auto) 16%. Within OEM sales, general machinery is 26%, rail 17%, wind 16%, heavy industries 16%, agri & electrical 14% and metals 11%. Management says these OEM shares are roughly halved when measured against total sales. Sales to SKF India are about 6% of revenue, and the company imports close to 55% of the products it sells.",
+  "new": [
+   {
+    "name": "New TRB line at Pune and the step-up in exports",
+    "kind": "capacity",
+    "what": "The company has started a new tapered roller bearing (TRB) line at its Pune factory. Part of the new capacity has been allocated to exports. Exports rose from about 12% to 16% of the sales mix between Q1 and Q2 FY27, and management names exports as one of the four main growth drivers of the quarter. One more TRB channel is planned by early 2027.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "TRB line operational in Q1 FY27 (June 2026 quarter); exports stepped up in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 16,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "one additional TRB channel by 2027",
+     "market": "agriculture, gearbox and off-highway customers, aftermarket, and exports to Europe, Middle East and Africa"
+    },
+    "numbers_note": "The 16% is management's spoken figure for exports in Q2. On the slide, 16% is the combined bucket of exports and sales to SKF India (Auto), and the CFO says sales to SKF India alone are about 6% of revenue, so the true export share may be lower. The capacity figures also differ by document: the May 2026 call gives TRB capacity rising from 600,000 to 886,000 pieces, while the August 2026 presentation gives 3 million units annually.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports plus sales to SKF India already make up 16% of Q2 sales (about ₹167 crore of the ₹1,043 crore quarter), up from 12% one quarter earlier. More TRB capacity is coming, so this bucket is already above 10% of sales.",
+    "earnings_effect": "The documents give no margin for exports. Management says TRB localisation reduces exposure to imports and makes the company more competitive, and the May 2026 call states the line work cut cost by almost 18%.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Added capacity of 3 million units annually to support future growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have allocated a part of that capacity to exports, and based on that, we've seen a healthy jump in the export volume that we've had from our Pune factory."
+     },
+     {
+      "doc": "T1",
+      "quote": "The change, the biggest change has been in exports where we've gone from about 12% of our total mix being exports to 16% of our total mix being exports, and this is 16% of the OE sales that we do."
+     }
+    ],
+    "watch": "The documents give no export value in rupees, and the export share is blended with sales to SKF India, so it is unclear how much of the jump is lasting export business."
+   },
+   {
+    "name": "Ahmedabad medium CRB line and further localisation channels",
+    "kind": "capacity",
+    "what": "The Ahmedabad factory has commissioned a new medium cylindrical roller bearing (CRB) line with about 220,000 units of annual capacity. It serves gearboxes, motors, railways, agriculture and the aftermarket. Two more full channels and one roller channel are expected in Ahmedabad over the next year. The aim is to replace imports for general machinery, which was mostly imported, and to reach 70–75% localisation there by 2028.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Line inaugurated in the quarter before the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we plan to get about maybe 70%, 75% localization in the machinery say by 2028",
+     "market": "gearboxes, motors, railways, agriculture and aftermarket"
+    },
+    "numbers_note": "Management will not give a revenue figure because these products are already sold today as imports.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says this is not new revenue but import substitution. It expects only 'maybe a 15% higher growth' in the markets these channels address, and gives no base figure to size that against.",
+    "earnings_effect": "Management says localisation lowers manufacturing cost and lead times and is meant to offset higher steel, oil and logistics costs.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Adds annual capacity of ~220,000 units, supporting growth across gearboxes, motors, railways, agriculture and aftermarket."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, having said that, we do expect from the channels that we get in the markets that we're addressing, we get to see maybe a 15% higher growth than we see today given we are more competitive."
+     },
+     {
+      "doc": "T1",
+      "quote": "So progress there, and the goal is we plan to get about maybe 70%, 75% localization in the machinery say by 2028."
+     }
+    ],
+    "watch": "The cost saving from localisation has not been quantified and could be absorbed by steel and oil cost inflation."
+   },
+   {
+    "name": "New greenfield Pune factory",
+    "kind": "capacity",
+    "what": "In February 2026 the board approved a new factory at Pune, to be set up over 2026–2030 and self-financed. It will host the existing 12 channels and add 8 new ones. Management expects production to start from 2028 and the channel transfer to be complete by the end of calendar 2028. Until then, the company relies on sweating existing lines, job work from SKF India and sourcing from other SKF factories.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 3 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 653.5,
+     "target": "Pune factory up and running by end 2028; payback of five to seven years on the whole investment",
+     "market": null
+    },
+    "numbers_note": "The filing gives an estimated project cost of 6,535 million rupees (₹653.5 crore). The calls and presentations quote a wider total investment of ₹800–950 crore through 2030, with figures of ₹800 crore plus, ₹850–900 crore and ₹900–950 crore all cited.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue capacity is stated for the plant. Much of it relocates existing channels, and it only completes at the end of 2028, close to the three-year horizon.",
+    "earnings_effect": "Management expects margin pressure and higher depreciation until 2028, and margin improvement afterwards. The May 2026 call gave about 15% PBT margin by FY29-30 as the conservative target.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "We wish to inform you that the Board of Directors of the Company at its meeting held today, i.e. on February 03, 2026, has approved the setting up of a new plant/unit/factory at Pune, Maharashtra."
+     },
+     {
+      "doc": "T2",
+      "quote": "So from a payback perspective, what we are looking at is around five to seven years, right, for the entire investments that we are making"
+     },
+     {
+      "doc": "T2",
+      "quote": "In the near term, as we -- investments, make investments, we think that there will be dip, right?"
+     }
+    ],
+    "watch": "The stated capex figures vary from ₹653.5 crore to ₹950 crore, and capacity is constrained until the plant is running."
+   },
+   {
+    "name": "Re-entry into wind energy OEMs",
+    "kind": "customer_class",
+    "what": "The company had exited the wind business. It is now returning because localisation has made it competitive again. Wind is at its highest-ever share, 16% of OEM sales, grew more than 40% in H1 FY27, and includes a ₹140 crore one-year contract with a global gearbox OEM. In the May 2026 call, orders from ZF and Suzlon drove 91% quarter-on-quarter growth in wind.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Visible from Q4 FY26 (March 2026 quarter)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": 140,
+     "target": "we expect wind will continue to grow in the near future",
+     "market": "India is the 4th largest wind capacity in the world, with capacity growth of +10% YoY"
+    },
+    "numbers_note": "Wind is 16% of OEM sales. Management says OEM segment shares are roughly halved when measured against total sales. The 40% plus growth is for H1 FY27 year on year.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At 16% of OEM sales, wind is roughly 8% of total sales by management's halving rule. No target is given beyond continued growth.",
+    "earnings_effect": "This is OEM business, which management describes as high single-digit margin against high double-digit margin in distribution. Wind growth therefore dilutes the mix, though management argues OEM sales drive later aftermarket demand.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The reason you are right, we did exit wind business. Because of localization we are now getting back into it."
+     },
+     {
+      "doc": "T1",
+      "quote": "So if you look at overall for H1, we've had a strong growth of around 20% year-on-year, predominantly driven by segments like wind, which has grown by around 40% plus."
+     },
+     {
+      "doc": "P2",
+      "quote": "Wind : INR 140 Cr contract with a global gearbox OEM"
+     }
+    ],
+    "watch": "Wind orders are mostly one-year contracts at low OEM margins, and growth depends on wind capacity additions continuing."
+   },
+   {
+    "name": "Re-entry into tractor (agri) OEMs and the new agri & electrical segment",
+    "kind": "customer_class",
+    "what": "Through localisation, the company is returning to parts of the tractor business it had exited, and also to rail freight. Wins include a ₹35 crore contract with a leading tractor OEM and a ₹32.5 crore platform-stage order with a large tractor maker. Motors and agri were carved out of general machinery into a new agri & electrical segment, which is 14% of OEM sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Orders disclosed in May and August 2026; segment created post-demerger",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 35,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The agri & electrical segment is 14% of OEM sales and includes motors, not only tractors. The ₹32.5 crore and ₹35 crore tractor orders may overlap.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The two stated tractor orders of ₹35 crore and ₹32.5 crore together equal about 1.8% of trailing sales of ₹3,821 crore. The whole agri & electrical segment, including motors, is roughly 7% of sales.",
+    "earnings_effect": "This is OEM business, which management says carries lower margins than distribution.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, there are many areas, even the agricultural tractor business, some of it was we exited and now we are getting back into it due to localization."
+     },
+     {
+      "doc": "P2",
+      "quote": "Agri: INR 35 Cr contract with a leading tractor OEM"
+     },
+     {
+      "doc": "T1",
+      "quote": "So we now have a new segment which is called agri and electrical."
+     }
+    ],
+    "watch": "The documents give no separate tractor revenue, and the OEM orders are typically one-year awards."
+   },
+   {
+    "name": "Solutions business: remanufacturing, condition monitoring and O&M",
+    "kind": "business_line",
+    "what": "This covers remanufacturing used bearings with a three-year warranty, condition monitoring and predictive maintenance, and running bearing shops for customers such as steel mills. Management is adding technology and salespeople to sell directly to end users.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Existing; investment in it discussed in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expect that to grow even faster",
+     "market": null
+    },
+    "numbers_note": "Stated as around 6% to 7% of India business. No rupee figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is already about 6–7% of the business, and management expects faster growth but gives no target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Today, it is small, but we see huge potential. It is less than 10%, now it's around 6% to 7% of India business."
+     },
+     {
+      "doc": "T2",
+      "quote": "The second is all the condition monitoring, the predictive business, predictive maintenance, reliability solutions to increase plant uptime or to increase their mean time between failure kind of solutions which we offer."
+     }
+    ],
+    "watch": "It was not mentioned in the latest call and no growth figure has been disclosed."
+   },
+   {
+    "name": "Data centres, humanoid robots and hybrid ceramic bearings",
+    "kind": "business_line",
+    "what": "The company has launched energy-efficient hybrid ceramic bearings for electric drives. It is looking at bringing the parent's robotics, humanoid and data-centre product range to India. Today these products are imported, and traction is limited to basic data-centre equipment such as generators and pumps.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed at the 2026 AGM and the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls both data centres and humanoids 'not significant yet' and gives no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "You asked about humanoids and data centers. Yes, that is exciting, but it's early days for India."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will continue to serve aftermarket and when the need arises, but right now, both these are exciting opportunities, not significant yet in our business in SKF India."
+     },
+     {
+      "doc": "T3",
+      "quote": "Today, the volume is not enough in India for us to make it locally."
+     }
+    ],
+    "watch": "These markets are early, the products are imported, and most data-centre equipment OEMs buy outside India."
+   },
+   {
+    "name": "Proprietary bearing launches (solid oil, DuraPro, rail wheelset, 250°C food grade)",
+    "kind": "product",
+    "what": "The company has introduced several new bearing types: sealed, lubricated-for-life solid oil bearings, which won a mining and construction application; DuraPro carbonitrided bearings for tractors; unitised railway wheelset bearings that extend maintenance intervals by up to 20%; and food-grade bearings rated to 250°C.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or order values for these products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this is a new application in mining and construction where we've been able to get a big win."
+     },
+     {
+      "doc": "P2",
+      "quote": "Railway wheel-set bearing solutions extending maintenance intervals by up to 20%"
+     }
+    ],
+    "watch": "These are variants within existing bearing lines and their sales contribution has not been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-14",
+    "what": "One-year bearing supply contract for wind gearboxes",
+    "customer": "a global gearbox OEM",
+    "value_cr": 140,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Wind : INR 140 Cr contract with a global gearbox OEM"
+   },
+   {
+    "date": "2026-08-14",
+    "what": "Customised CRB contract for a tractor OEM",
+    "customer": "a leading tractor OEM",
+    "value_cr": 35,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Agri: INR 35 Cr contract with a leading tractor OEM"
+   },
+   {
+    "date": "2026-05-13",
+    "what": "TRB and CRB supply designed in at platform stage, supplied from Pune and Ahmedabad (may overlap with the ₹35 crore order)",
+    "customer": "one of the largest tractor companies in India",
+    "value_cr": 32.5,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We recently won an order of almost 32.5 crores with a tractor company, one of the largest tractor companies here."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Full-year contract for a complete drive system, won after solving a motor-vibration issue",
+    "customer": "a large private supplier of motors to Indian Railways",
+    "value_cr": 15,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Railways : INR 15 Cr contract with a large private player for complete drive system"
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Full bearing supply scope for a steel project, won on lead time cut from 8 months to 2 months through localisation",
+    "customer": "an EPC player or OEM for a steel project",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Heavy Industries: Secured full bearing supply scope for a steel project, enabling INR 5Cr+ in customer savings."
+   },
+   {
+    "date": "2026-05-13",
+    "what": "Wind order deliveries that drove 91% quarter-on-quarter wind growth",
+    "customer": "ZF and Suzlon",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And these OEMs specifically were wind, which grew 91.0% quarter-on-quarter, driven by orders from ZF and Suzlon, significant order deliveries."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Solid oil bearing win in a new mining and construction application",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So this is a new application in mining and construction where we've been able to get a big win."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Steel input prices are up about 16%, and Chinese steel suppliers have not yet passed on their increases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We're seeing steel prices up about, about 16%, which is the latest price that we have."
+   },
+   {
+    "condition": "Higher oil prices are raising logistics, supplier and heat-treatment costs; this is only partly offset by price increases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We're seeing oil prices much higher, which impacts our logistics costs."
+   },
+   {
+    "condition": "Sustained wind capacity additions in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This is going to be, I think, the 5th consecutive quarter where we are seeing a lot of additional capacity come into wind and companies delivering on their promise."
+   },
+   {
+    "condition": "A pickup in steel and cement activity is driving material-handling demand in heavy industries",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we see the steel industries pick up and the cement industries pick up, we see material handling pick up a lot."
+   },
+   {
+    "condition": "Government spending is shifting from rolling stock to track, reducing rail bearing demand",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Other segments within the industrial are also growing, barring rail, where we are seeing some decline because of government relatively reducing their investments on the rolling stock, but investing more on tracks."
+   }
+  ],
+  "summary": "Little here is truly new to the company. Most of what is new is localisation capacity that lets it win back OEM markets it had exited, rather than new businesses. The Pune TRB line is the most visible change: it has already lifted exports, together with sales to SKF India, to 16% of Q2 sales from 12%, about ₹167 crore of a ₹1,043 crore quarter. Wind, which the company re-entered thanks to localisation, is about 16% of OEM sales (roughly 8% of total sales), grew more than 40% in H1, and includes a ₹140 crore gearbox contract; tractors are back too, with orders of ₹35 crore and ₹32.5 crore. The Ahmedabad CRB line and the planned ₹653.5 crore new Pune plant (₹800–950 crore of total investment through 2030) replace imports rather than add new revenue, and the plant only completes at the end of 2028. Data-centre, humanoid and hybrid-bearing opportunities are described as early and not significant. On earnings, the growth is tilted to lower-margin OEM business (high single digit versus high double digit in distribution) while steel prices are up about 16% and oil costs are rising. Margin guidance has also drifted lower across the three calls: from about 13% near term and 15% by FY29-30 (May), to 14–16% PBT (August), to an adjusted figure of about 13% (November), against 12.9% reported in Q2. The cost benefits of localisation, the durability of export volumes and the timing of the new plant all remain unproven.",
+  "nothing_new_because": null
+ }
+}

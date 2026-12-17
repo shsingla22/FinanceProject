@@ -1,0 +1,418 @@
+{
+ "symbol": "3MINDIA",
+ "stamp": "8293e88f3f2f0c25a65cdb1a7293d0df",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:49:59",
+ "usage": {
+  "input": 19271,
+  "output": 5472,
+  "seconds": 47
+ },
+ "cost_usd": 0.18652400000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5502.0,
+   "sales_prev_ttm_cr": 4750.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1452.0,
+   "sales_growth_latest_quarter": 0.14691943127962093,
+   "opm_pct": 15.0,
+   "industry": "Diversified",
+   "broad_industry": "Diversified",
+   "market_value_rank": 236
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-27",
+    "title": "Investor presentation",
+    "doc_id": "106642803",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-03-11",
+    "title": "Investor presentation",
+    "doc_id": "106554964",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106455837",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106475023",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531588",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — 3M India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531598",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106531606",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates Advance Pricing Agreementwith the Central Board of Direct Taxes",
+    "doc_id": "106543488",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — SES ESG rating",
+    "doc_id": "106554933",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates on PG&F business",
+    "doc_id": "106574989",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106591555",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106598026",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — Updates under SEBI (LODR) Regulations, 2015 Chapter IV, Regulation 30(5)",
+    "doc_id": "106626886",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — 3M India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635895",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106635904",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106635930",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates on ESG Rating",
+    "doc_id": "106643967",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates Sale of land and building - Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106676365",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106705025",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates - temporary closure/shutdown of operations of company at its Ahmedabad Plant due to heavy rains in Ahmedabad",
+    "doc_id": "106710036",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'BRSR Report for the year ended March 31, 2026'.",
+    "doc_id": "106723704",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — '3M India Limited has informed the Exchange about General Updates'.",
+    "doc_id": "106737713",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — 3M India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743905",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779824",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106808929",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106822867",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Resignation — Resignation of Ms Kong Sau Wai Elizabeth as Non- Executive Director of the company w.e.f. November 06, 2026.",
+    "doc_id": "106822868",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates - Amendment of the agreements executed in relation to the healthcare business",
+    "doc_id": "106829131",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — 3M India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849738",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106849776",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106849778",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "3M India is the listed Indian arm of 3M Company, USA. It sells tapes, coatings, non-wovens, acoustic and emission-control materials, respirators, cable accessories, healthcare products and consumer goods to automotive makers, industry, utilities, hospitals and households. It reports four business groups. In FY2025-26, on total sales of ₹5,090 crore (+14.5%), Transportation & Electronics was ₹1,846 crore (36%, +10.1%), Safety & Industrial ₹1,640 crore (32%, +16.0%), Health Care ₹1,017 crore (20%) and Consumer ₹537 crore (11%). Sales for the four quarters to September 2026 were ₹5,502 crore, and the latest quarter grew 14.7% at a 15% operating margin.",
+  "new": [
+   {
+    "name": "Ranjangaon plant expansion and new manufacturing lines",
+    "kind": "capacity",
+    "what": "The company shows an expansion area at its Ranjangaon (Pune) plant. It lists capacity expansion and new manufacturing lines for selected product portfolios as part of its local supply-chain strategy, alongside more outsourcing and contract manufacturing. The documents do not say which products, how much capacity, how much it costs or when it starts.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Shown in the March 2026 and May 2026 investor presentations; no start date given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex, capacity or revenue figure is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, capex or revenue figure for the expansion, so it cannot be set against the ₹5,502 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Ranjangaon Plant Expansion area in green"
+     },
+     {
+      "doc": "P1",
+      "quote": "Capacity expansion & new mfg. lines for selected product portfolios"
+     }
+    ],
+    "watch": "The scope, timing and cost of the expansion are not disclosed, so its effect on sales cannot yet be judged."
+   },
+   {
+    "name": "Localised 'For-India' products",
+    "kind": "product",
+    "what": "Management's strategy includes developing new products for priority Indian markets and making locally what was earlier imported, supported by its Bangalore R&D centre and two customer technical centres. One concrete example is an 'absorber' for Tata Motors, which the company has localised and for which it received an award. The documents give no revenue figure for localised products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; the Tata Motors award is shown in the May 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For-India new products for priority markets",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales from localised products are stated, so no share of the ₹5,502 crore trailing sales can be derived.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "For-India new products for priority markets"
+     },
+     {
+      "doc": "P1",
+      "quote": "Award recognizes our efforts to successfully localize “absorber” in India."
+     }
+    ],
+    "watch": "Localisation is presented as a strategy with single examples and no disclosed revenue, so its scale is unproven."
+   },
+   {
+    "name": "Cable accessories for solar, wind and power utilities",
+    "kind": "business_line",
+    "what": "The company presents its cable accessories and touch-proof terminations as being used in solar and wind power projects. Energy is listed among 3M's global priority verticals, and the Delhi power distributor BSES named 3M its 'Innovation Partner of the Year'. This extends an existing electrical products line into renewable and utility projects. The documents give no figures for it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown in the March 2026 and May 2026 presentations; no start date given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or market size are given for energy applications, so they cannot be sized against total sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "3M Cable Accessories and Touchproof Terminations in Solar & Wind power projects"
+     },
+     {
+      "doc": "P1",
+      "quote": "BSES Delhi recognises 3M as “Innovation Partner of the Year”."
+     }
+    ],
+    "watch": "This appears as an example on a sales slide with no disclosed orders or revenue, so it may stay a minor part of sales."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-26",
+    "kind": "licence",
+    "with": "Solventum entities (3M Healthcare US Opco, LLC; 3M Healthcare LATAM/APAC Export Corporation; Solventum Intellectual Properties Company; 3M Unitek Corporation)",
+    "what": "The company entered into, and later amended, licensed manufacturing, reselling and distributorship, and sales agent agreements covering its health care business. The filing is cut off, so the amended terms are not visible.",
+    "opens": "Nothing new. These agreements set the terms on which the existing Health Care business (₹1,017 crore, 20% of FY2025-26 sales) continues after the healthcare business was separated into Solventum.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "we hereby inform you that the Company has entered into the following agreements (collectively, the “Transaction Agreements”):"
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "partnership",
+    "with": "Counterparty not named; the agreement follows 3M Company, USA's sale of its Precision Grinding & Finishing business to Nimbus",
+    "what": "A transition distribution services agreement under which the company gives limited support after it exits the Precision Grinding & Finishing (PG&F) business.",
+    "opens": "Nothing new. It winds down a trading business that had about ₹26 crore of sales in FY2024-25.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "The Company will provide limited post closing support under a Transition Distribution Services Agreement for up to 12 months, extendable by an additional 6 months, solely to ensure continuity of supply to customers during the transition phase."
+   }
+  ],
+  "industry": [],
+  "summary": "Very little at 3M India is genuinely new. It remains a broad-line materials, safety, healthcare and consumer products company that grew about 14.5% in FY2025-26 to ₹5,090 crore, and ₹5,502 crore over the four quarters to September 2026. The new elements in the documents are incremental: an expansion of the Ranjangaon plant with new manufacturing lines, localised 'For-India' products such as an absorber supplied to Tata Motors, and cable accessories sold into solar, wind and utility projects. None of these has a disclosed revenue, order, capex or target figure, so none can be sized against total sales. The year's larger changes are not growth drivers. The company is exiting the PG&F trading business (about ₹26 crore of FY2024-25 sales). It booked a one-off ₹170.95 crore tax expense under an Advance Pricing Agreement and approved a ₹82 crore sale of non-operating land in Pune. It also signed amended agreements with Solventum covering its 20%-of-sales healthcare business, whose terms are not visible in the filing. No large orders, order book or industry condition is stated, and no call transcript was provided. Nothing in the documents suggests a new business big enough to change the company's earnings trajectory.",
+  "nothing_new_because": null
+ }
+}

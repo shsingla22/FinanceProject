@@ -1,0 +1,1127 @@
+{
+ "symbol": "GPIL",
+ "stamp": "2b9fc95552193b4d42c9aeae2dc72ae7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:00",
+ "usage": {
+  "input": 360129,
+  "output": 14342,
+  "seconds": 243
+ },
+ "cost_usd": 2.018136,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6131.0,
+   "sales_prev_ttm_cr": 5397.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1632.0,
+   "sales_growth_latest_quarter": 0.2477064220183487,
+   "opm_pct": 12.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 441
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866437",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741220",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636248",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530226",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450078",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106861017",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733060",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Conclusion of Public Hearing for Expansion of Ari Dongri Iron Ore Mines from existing 2.35 MTPA to 6 MTPA.",
+    "doc_id": "106441780",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444434",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Godawari Power And Ispat limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444467",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106444527",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106444528",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Submission of Press Release regarding Q2H1 and FY26 Financial & Operational Performance.\".",
+    "doc_id": "106445567",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Acquisition — Godawari Power And Ispat limited has informed the Exchange intimation regarding further investment/acquisition in Godawari New Energy Private Limited, a Wholly owned subsidiary on 18.11.2025.",
+    "doc_id": "106450074",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Receipt of Consent to Operate for Expansion of Iron Ore Palletization Plant from 2.7 Million Tones Capacity (MTPA) to 4.7 MTPA",
+    "doc_id": "106460238",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Outcome of Board Meeting — Board meeting held on December 04, 2025 pertaining to approval for Investment in Deccan Gold Mines Ltd (DGML) and to act as Specific Investor in the proposed Rights Issue of DGML.",
+    "doc_id": "106460903",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Acquisition — Acquisition pertaining to approval for Investment in Deccan Gold Mines Ltd (DGML) and to act as Specific Investor in the proposed Rights Issue of DGML",
+    "doc_id": "106460907",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — commercial operation started in additional 2 MTPA Iron Ore Pellet Plant from Today (i.e. 08.12.2025) onwards.",
+    "doc_id": "106463066",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Enhancement of Battery Energy Storage System (BESS) Project Capacity from 10 GWh to 20 GWh in first phase proposed to be set up by the Company s Wholly Owned Subsidiary namely Godawari New Energy Private Limited (GNEPL).",
+    "doc_id": "106467225",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Acquisition — Acquisition of 7,39,50,000 Preference Shares of Godawari New Energy Private Limited by way of Rights Basis.",
+    "doc_id": "106470292",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates regarding ESG Rating Upgrade.",
+    "doc_id": "106480991",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Updates regarding to act as Specific Investor in the Rights Issue of Deccan Gold Mines Ltd (DGML).'.",
+    "doc_id": "106483826",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Agreements — Agreements",
+    "doc_id": "106488883",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates regarding Successful completion of presentation before State Environmental AssessmentCommittee for grant of Environmental Clearance for expansion of Ari DongriIron Ore Mines from existing 2.35 MTPA to 6 MTPA.",
+    "doc_id": "106490422",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Acquisition — further Investment/acquisition in Godawari New Energy Private Limited (GNEPL), a wholly-owned subsidiary.",
+    "doc_id": "106502097",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Grant Of Environmental Clearance For Expansion in Capacity of Ari Dongri Iron Ore Mines From Existing Capacity 2.35 MTPA To 6 MTPA.",
+    "doc_id": "106514908",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523895",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Godawari Power And Ispat limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523949",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Sale or disposal — Sale of entire stake of 37.85% held in Ardent Steel Private Limited, an associate Company of Godawari Power & Ispat Limited.(Please refer point no. 5 of the attached outcome of Board Meeting dated 06.02.2026)",
+    "doc_id": "106524118",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Acquisition — making an additional investment in Godawari New Energy Private Limited a Wholly Owned Subsidiary. (Please refer Point No. 6 of attached Outcome of Board Meeting dated 06.02.2026)",
+    "doc_id": "106524119",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates regarding Consent to operate in expanded Ari Dongri Iron Ore Mines.",
+    "doc_id": "106527485",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — receipt of Consent to Operate for enhanced capacity of Banded Magnetite Quartz (BMQ) Beneficiation Plant situated at Village Kachche, Dist: Uttar Baster, Kanker, Chhattisgarh on 12.02.2026.",
+    "doc_id": "106532175",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — Receipt of Consent to Operate at enhanced capacity of Sponge Iron Division (SID)",
+    "doc_id": "106547620",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Updates on Disposal of Stake in Ardent Steel Private Limited, An Associate Company.",
+    "doc_id": "106551514",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106554715",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106562086",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Updates on the Scheme of Amalgamation of Godawari Energy Limited with Godawari Power And Ispat Limited and their eespective Shareholders.'.",
+    "doc_id": "106564151",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106565318",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — regarding Disposal of Stake in Ardent Steel Private Limited.",
+    "doc_id": "106565319",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Capacity addition — Approval for Setting up of 1.00 MTPA Integrated Steel Plant.",
+    "doc_id": "106565335",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Business Update-FY26.",
+    "doc_id": "106577153",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Godawari Power and Ispat limited has informed the Exchange intimation regarding receipt of consent to Operate for 6.91 MW Waste Heat Recovery Based Power Plant Situated at Siltara Industrial Area, Raipur, Chhattisgarh.",
+    "doc_id": "106578526",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Execution of Supply Agreement for Purchase of Key Battery Raw Materials that is Lithium Ferro Phosphate (LFP) Cells for manufacturing of First Phase of 20 GWH of Battery Energy Storage System, by Godawari New Energy Private Limited (GNEPL) a Wholly Owned Subsidiary of Godawari Power and Ispat Limited.'.",
+    "doc_id": "106588509",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Acquisition — Acquisition/Investment in Godawari New Energy Private Limited, a wholly owned Subsidiary of the Company.",
+    "doc_id": "106590564",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Updates on Disposal of Stake in Ardent Steel Private Limited'.",
+    "doc_id": "106594319",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Updates regarding Execution of Supply Agreement for Purchase of Balance of System for 5 MWh DC Block on CKD basis for first phase of 20 GWH Battery Energy Storage System, by Godawari New Energy Private Limited (GNEPL) a Wholly Owned Subsidiary of Godawari Power and Ispat Limited.",
+    "doc_id": "106598190",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'demise of Mrs. Madhu Agrawal, Member of Promoter Group.'.",
+    "doc_id": "106607800",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates related to change in CIN",
+    "doc_id": "106612559",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Godawari Power And Ispat limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629880",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates about Commencement of Operations at 25 MWp Captive Solar Power Plant.",
+    "doc_id": "106629996",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Acquisition. Please refer point no. 3 of the outcome of Board Meeting dated 19.05.2026.",
+    "doc_id": "106630160",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — submission of Disclosure under Regulation 30(5) of LODR, 2015",
+    "doc_id": "106630231",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Re-appointment of Internal Auditor and Cost Auditor. Please refer point no. 7 and 8 of the Outcome of Board Meeting dated 19.05.2026 along with Annexure E.",
+    "doc_id": "106630284",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Godawari Power And Ispat limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630407",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Updates on disposal of stake in Ardent Steel Private Limited'.",
+    "doc_id": "106634288",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Acquisition — further Acquisition in Godawari New Energy Private Limited, a Wholly Owned Subsidiary.",
+    "doc_id": "106655798",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates regarding execution of facility agreement for grant of Inter Corporate Loan of Rs. 40 Crores to DGML on 05.06.2026.",
+    "doc_id": "106656083",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates regarding Commencement of Commercial Operations at 6.91 MW Waste Heat Recovery Based Power Plant situated at Siltara Industrial Area, Raipur, Chhattisgarh",
+    "doc_id": "106671390",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Inclusion of name of Godawari Power and lspat Limited in the 2025 Burgundy Private Hurun India 500 List.",
+    "doc_id": "106674847",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106681632",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106686745",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Closure of operations — Temporarily Suspension of Operations at 2.00 MTPA Iron Ore Pellet Plant situated at Phase II, Siltara Industrial Area, Raipur, Chhattisgarh w.e.f. 14.07.2026.",
+    "doc_id": "106696792",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026 for partial divestment of investment in Jammu Pigments Limited.",
+    "doc_id": "106709571",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Sale or disposal — partial divestment of investment in Jammu Pigments Limited.",
+    "doc_id": "106709575",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates about Disposal of Stake in Jammu Pigments Limited, An Associate Company",
+    "doc_id": "106714958",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates regarding grant of inter corporate loan of Rs. 20.00 Crores on 03.08.2026 by Hira Ferro Alloys Limited, A subsidiary company of Godawari Power and Ispat Limited.",
+    "doc_id": "106722557",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Godawari Power And Ispat limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731574",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Management — the re-appointment and fixation of remuneration of Mr. Abhishek Agrawal (DIN 02434507) Mr. Siddharth Agrawal (DIN 02180571) and Mr. Dinesh Kumar Gandhi (DIN 01081155) as Whole-Time Directors of the Company, subject to approval of shareholders in ensuing AGM scheduled to be held on 19th September, 2026 for a further period of 5 years for their respective tenures.",
+    "doc_id": "106731652",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Letter to Shareholders regarding weblink of Annual Report for FY 2025-26'.",
+    "doc_id": "106756328",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Intimation about resumption of Operations in 2.00 MTPA Iron Ore Pellet Plant situated at Phase-II, Siltara Industrial Area, Raipur, Chhattisgarh'.",
+    "doc_id": "106761158",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Godawari Power And Ispat limited has informed the Exchange Intimation regarding receipt of offer Letter for allotment of Industrial Land at AURIC Bidkin Industrial Area, Maharashtra.",
+    "doc_id": "106792975",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Acquisition — Further Investment/Acquisition in Godawari New Energy Private Ltd (GNEPL), A Wholly Owned Subsidiary",
+    "doc_id": "106800267",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Proposed incorporation of Godawari Energy Solutions Private Limited as Wholly Owned Subsidiary Company of Godawari power and Ispat Limited.",
+    "doc_id": "106805023",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates regarding Environment Clearance received by the Godawari New Energy Private Limited (AWholly Owned Subsidiary Company) for construction of Industrial Building at AURIC Bidkin Industrial Area, District Chhatrapati Sambhaji Nagar, Maharashtra.",
+    "doc_id": "106807983",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Updates on Disposal of Stake in Jammu Pigments Limited, An Associate Company.'.",
+    "doc_id": "106817114",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Acquisition — Godawari Power And Ispat limited has informed the Exchange intimation regarding incorporation of Godawari Energy Solutions Private Limited, a wholly owned subsidiary of Godawari Power and Ispat Limited on 17.10.2026.",
+    "doc_id": "106821190",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates regarding receipt of \"Consent to Operate\" the enhanced capacity of Steel Melting Shop (SMS) from 5,25,000 MTPA to 5,75,000 MTPA.",
+    "doc_id": "106831750",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Updates on Grant of Inter Corporate Loan of Rs. 20.00 Crore from surplus fund by Hira Ferro Alloys Limited (HFAL) A Subsidiary Company and part of Promoter Group of Godawari Power and Ispat Limited (GPIL) to Deccan Gold Mines Limited (DGML).",
+    "doc_id": "106842219",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Updates on Disposal of Stake in Jammu Pigments Limited, An Associate Company of GPIL.'.",
+    "doc_id": "106842220",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Godawari Power And Ispat limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859427",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Godawari power and ispat Limited, Unveils New Brand Identity, Heralds a New Chapter of Growth\".",
+    "doc_id": "106859530",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Acquisition — allotment of 5,00,00,000 Preference shares aggregating Rs. 50.00 Cr by Godawari New Energy Private Limited, A wholly owned Subsidiary of Godawari Power and Ispat Limited on 12.11.2026",
+    "doc_id": "106859947",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — receipt of regulatory permission allowing tree felling over an aggregate area of 60.84 hectares of land for dumping of overburden / mine refuse at Ari Dongri Iron Ore Mines.",
+    "doc_id": "106865985",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — permission/approval for dumping of overburden / mine refuses of Ari Dongri Iron Ore Mines",
+    "doc_id": "106878384",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Revised Intimation regarding permission/approval for dumping of overburden / mine refuses of Ari Dongri Iron Ore Mines",
+    "doc_id": "106878686",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 10, 2026.",
+    "doc_id": "106883868",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106883869",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Godawari Power & Ispat is an integrated steel maker in Chhattisgarh. It mines its own iron ore at Ari Dongri and Boria Tibu and turns it into pellets, sponge iron, steel billets, MS rounds, HB wire, rolled structural products, galvanized fabricated structures and ferro alloys, backed by captive solar, waste-heat and biomass power. Iron ore pellets are its largest product by volume. About 3 million tons a year are planned for merchant sale, and management says merchant pellets go mostly to sponge-iron makers within about 100 km of Raipur. The documents do not give each segment's share of sales; consolidated sales were ₹5,381 crore in FY26 and ₹6,131 crore in the four quarters to September 2026.",
+  "new": [
+   {
+    "name": "20 GWh battery energy storage system (BESS) manufacturing",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary, Godawari New Energy, is building a 20 GWh plant at AURIC Bidkin in Maharashtra to assemble grid-scale battery storage containers of 5 MWh and above. Cells come from EVE Power and the balance of system from Roche Energy; assembly machines from Lead Intelligent Wuxi are being shipped. ₹609 crore had been spent by September 2026, and the funding is closed: ₹2,795 crore of bank facilities, of which ₹700 crore is a term loan. At full scale, revenue would be about twice the company's current sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in August 2025 at 10 GWh. Raised to 20 GWh in December 2025. First container now expected in June-July 2027 (Q1-Q2 FY28); the May 2026 call had said March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1425,
+     "target": "Turnover of about INR13,000 crores at 80% capacity (15 GW) and about INR600 crores of EBITDA a year; about 5 GW of output in the first year (to March 2028); payback of three to three and a half years.",
+     "market": "Management says 90%-95% of Indian BESS demand comes from government tenders (SECI, Coal India, NTPC, state discoms) and that most supply is still imported."
+    },
+    "numbers_note": "The capex is ₹1,425 crore in the presentation text and ₹1,400 crore in its capex table. Management has cut its margin guidance from 12%-13% (May 2026 call) to 5%-7% over the long term.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹13,000 crore at 80% utilisation is about twice the ₹6,131 crore of trailing sales. Even the first-year 5 GW, at the stated ₹90-95 lakh per MWh, would be several thousand crore. Three years out it could be the largest revenue line.",
+    "earnings_effect": "This is a low-margin business: management guides a 5%-7% EBITDA margin, against 12%-23% for the existing steel business. It would add about ₹600 crore of EBITDA at 15 GW but dilute group margins. It is in the investment phase today, funded half by debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See on a 80% capacity, which is 15 gigawatt full capacity, the turnover will be about INR13,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, on the longer-term basis, BESS margin should be between 5%-7% only."
+     },
+     {
+      "doc": "P1",
+      "quote": "Executing 20 GWh Battery Energy Storage System (BESS) project at planned capex of Rs. 1,425 Cr. to be funded by Debt to Equity as 1:1."
+     }
+    ],
+    "watch": "There are no customer orders yet, management calls the capacity being announced by rivals 'alarming', margin guidance has already been cut, and the timeline has slipped by about a quarter."
+   },
+   {
+    "name": "3 GWh commercial and industrial (C&I) BESS line",
+    "kind": "product",
+    "what": "The board approved a second assembly line for small storage cabinets of 261 kWh and 418 kWh. These serve shops and businesses that now rely on diesel generators. The line will sit next to the 20 GWh plant and needs no extra land. Management calls the segment fast-growing and served mostly by imports.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval in Q2 FY27 (November 2026). Machine supply is expected from July-August 2027 and commissioning by December 2027 to March 2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 135,
+     "target": "Commissioning targeted by March '28",
+     "market": "Management says demand in India is growing exponentially and there are hardly a couple of local suppliers."
+    },
+    "numbers_note": "On the call management gave December 2027 for commissioning; the presentation and opening remarks say March 2028.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or price figure is given for this line. Its capacity is 3 GWh, against 20 GWh for the grid line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Additionally, company has decided to set up a 3 gigawatt BESS project for manufacturing small capacity storage system with a capacity of 261 kilowatt-hour and 418 kilowatt-hour for commercial and industrial applications, entailing the capex of INR135 crores, and the project is targeted for commissioning by March '28."
+     }
+    ],
+    "watch": "It is a new, more consumer-like market for the company, with no stated pricing, customers or margin."
+   },
+   {
+    "name": "0.7 MnT cold rolling mill (CRM) complex for coated flat steel",
+    "kind": "capacity",
+    "what": "The company is building a cold rolling and coating complex: pickling, galvalume/ZAM and GI coating lines, and colour coating. It will buy hot-rolled coil and sell value-added flat steel, a product range it does not make today. The project was moved from Chhattisgarh to AURIC Bidkin in Maharashtra after the integrated steel plant was put on hold. The land lease is executed, equipment is ordered, and ₹109 crore had been spent by September 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in 2025 for Chhattisgarh. Relocated in August 2026. Land offer received in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1100,
+     "target": "Commissioning December 2027, which may stretch to March 2028; about 50% utilisation (3-3.5 lakh tons) in the first year and about 90% from FY29.",
+     "market": null
+    },
+    "numbers_note": "Capex rose from ₹900-950 crore to ₹1,100 crore, of which ₹550 crore is debt. Revenue guidance: about ₹3,000-4,000 crore at full scale (May 2026 call) and about ₹2,000 crore at 50% capacity (February 2026 call).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹3,000-4,000 crore of full-scale revenue equals roughly 50%-65% of today's ₹6,131 crore. Once the BESS ramp-up is included, total sales would be much larger, which puts the CRM at about 10%-25% of total sales three years out.",
+    "earnings_effect": "Management guides an EBITDA margin of 7%-10%, rising to 10%-11% with Maharashtra incentives (SGST refund, interest subvention). That is below the existing business, so it dilutes group margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The CRM, we see a top line of about 3 to 4000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, currently we've been envisaged December '27 commissioning. At the moment, it might stretch to March '28, that's it."
+     },
+     {
+      "doc": "T2",
+      "quote": "We should touch 10%-11% with incentives."
+     }
+    ],
+    "watch": "The timeline has slipped from March 2027 to December 2027 or March 2028. The company is new to branded flat steel and will compete with JSW and Tata."
+   },
+   {
+    "name": "Container manufacturing line (BESS and marine containers)",
+    "kind": "product",
+    "what": "The board approved a ₹100 crore line at the CRM site to make 20-foot containers and small cabinets. These will feed the BESS units and also be sold as marine containers. The line was first planned alongside the BESS plant.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "20 ft containers - 10,000 nos and small cabinets - 11,200 nos",
+     "market": null
+    },
+    "numbers_note": "On the call management said commissioning by March 2027; the presentation table says March 2028.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only unit capacity is given. There is no price or revenue figure, and much of the output appears to be for captive BESS use.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Approved setting up of a Container Manufacturing Line for BESS & Marine Containers at a cost of Rs 100 Crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Additionally, Board has approved capex of INR100 crores from internal accrual for container manufacturing line alongside the CRM complex."
+     }
+    ],
+    "watch": "The documents disagree on the commissioning date, and it depends on CRM site construction, which is waiting for environmental clearance."
+   },
+   {
+    "name": "Godawari Energy Solutions: in-house BESS EPC and tender bidding",
+    "kind": "customer_class",
+    "what": "A new subsidiary, incorporated in October 2026, will bid for government BESS tenders and act as EPC contractor. The aim is to create captive demand for 40%-50% of the 20 GWh output. It has started bidding but has not won anything.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 1 October 2026; incorporated 17 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least 40%-50% of BESS output to be consumed through the company's own tender wins.",
+     "market": "Government tenders, which management says are 90%-95% of BESS demand."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a sales channel for the BESS output rather than separate sized revenue. No tender value is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have formed a new company called Godawari Energy Solutions Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "Rather, we have already started bidding for tenders. Of course, we haven't won anything yet."
+     }
+    ],
+    "watch": "There have been no wins yet, and EPC may tie up capital and guarantees."
+   },
+   {
+    "name": "Ari Dongri mine expansion to 6 MTPA with a 5.4 MnT beneficiation plant",
+    "kind": "capacity",
+    "what": "The mine has clearance to grow from 2.35 MTPA to 6 MTPA. Output has been held back because there was no land to dump overburden, which forced costly market purchases of ore. Tree-felling permission came on 19 November 2026 and dumping approval on 3 December 2026. The beneficiation plant (capex ₹325 crore, ₹258 crore spent) is due in Q3 FY27. Together these should restore fully captive, higher-grade ore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Environmental clearance January 2026; consent to operate February 2026; dumping approval December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 325,
+     "target": "Slight improvement in Q4 FY27, 70%-80% of capacity from Q1 FY28, about 5-5.2 MnT in FY28 and 100% captive from FY29.",
+     "market": null
+    },
+    "numbers_note": "FY27 mining guidance was cut from 3.4 to 2.5 MnT and pellet guidance from 4.0 (labelled 4.4 on the call) to 3.5 MnT.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ore is used captively, not sold, so it adds no separate revenue line. Its effect is through pellet volumes and costs.",
+    "earnings_effect": "Management says pellets earn barely ₹500-700 per ton EBITDA today, and more than ₹4,000 per ton at full mining at a ₹10,000 pellet price. It also expects to resume high-grade pellet sales at a ₹1,000+ premium from Q4 FY27. It expects Q3 FY27 margins similar to Q2's 12%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At full mining capacity, at a pricing of INR10,000, we should do an EBITDA of more than INR4,000 on pellet itself."
+     },
+     {
+      "doc": "F076",
+      "quote": "following which, the Company expects to gradually increase its iron ore mining operations at full capacity of 6 million tons per annum."
+     },
+     {
+      "doc": "P1",
+      "quote": "*Iron Ore Mining: Guidance reduced from 3.4 million tons to 2.5 million tons."
+     }
+    ],
+    "watch": "Approvals have repeatedly come late (management itself admits a substantial delay), and the ramp-up still depends on building infrastructure and on the monsoon."
+   },
+   {
+    "name": "New 2 MnT gas-fired pellet plant (capacity 2.7 to 4.7 MnT)",
+    "kind": "capacity",
+    "what": "A natural-gas-fired grate-kiln pellet plant started commercial production in December 2025, lifting pellet capacity by 74%. It drove a 39% rise in H1 FY27 pellet sales volumes. It was shut from July to late August 2026 because market-bought ore and gas costs made it uneconomic.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commercial operation 8 December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 39,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Utilisation of the 4.7 MnT pellet capacity expected to ramp up to 75% in FY27.",
+     "market": null
+    },
+    "numbers_note": "The growth figure is H1 FY27 pellet sales volume versus H1 FY26, from the presentation table.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The extra 2 MnT of pellets, at the ₹9,500-10,500 per ton band management calls sustainable, is about ₹2,000 crore a year. That is roughly a third of today's sales, and smaller as a share once BESS ramps up. Part of it is already in current sales.",
+    "earnings_effect": "Thin today on bought-in ore (about ₹500 per ton). Higher once ore is captive.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Pellet capacity enhanced by 74% to 4.7 MnT with capex of Rs. 600 Cr."
+     },
+     {
+      "doc": "F011",
+      "quote": "we are pleased to inform you that the Iron Ore Palletization Plant started its commercial operations on additional capacity of 2 MTPA at Siltara Industrial Area, Raipur, Chhattisgarh from today (i.e. 08.12.2025) onwards."
+     }
+    ],
+    "watch": "It depends on costly natural gas and on regional pellet prices, where management notes overcapacity in some areas."
+   },
+   {
+    "name": "Pellet exports and planned DR-grade pellets",
+    "kind": "geography",
+    "what": "The company shipped two export vessels of pellets in June-July 2026 at prices close to domestic levels. It plans to enter the higher-premium direct-reduction (DR) pellet market, mainly the Middle East, once its ore is fully captive in FY28.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "June-July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Enter the DR pellet market once 100% of pellet capacity is fed from own mines (FY28).",
+     "market": "Middle East DR pellet buyers; management cites a DR premium of about $28 against about $13 for BF pellets."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export volume or value targets are stated.",
+    "earnings_effect": "Higher premiums are expected on DR pellets; export prices so far were at par with domestic.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We did export two vessels in July -- in June and July, and then we had to stop exports because of shutting of our another pellet plant."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, we very much have plans to enter the DR market, which is mainly the Middle East."
+     }
+    ],
+    "watch": "Exports are opportunistic, and DR quality depends on the mine ramp-up."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-13",
+    "kind": "partnership",
+    "with": "EVE Power Co. Ltd (China)",
+    "what": "Five-year supply agreement for 628 Ah LFP battery cells",
+    "opens": "A secure cell supply for the 20 GWh BESS plant",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "The supply agreement with EVE for LFP Cells is a 5 year long term contract for 628 Ah LFP Cells"
+   },
+   {
+    "date": "2026-04-23",
+    "kind": "partnership",
+    "with": "Shanghai Shenyi Roche Energy Technology (China)",
+    "what": "Supply of balance of system for 5 MWh DC blocks on CKD basis",
+    "opens": "All BESS components other than cells",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "a Company incorporated in Republic of China for supply of Balance of System for 5 Mwh DC Block on CKD basis to GNEPL"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Lead Intelligent Wuxi (China)",
+    "what": "Supply of BESS assembly equipment",
+    "opens": "The manufacturing line for BESS containers",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "BESS assembly equipment to be supplied by Lead Intelligent Wuxi, with FAT expected by August-end."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "FIMER India and Hopewind",
+    "what": "Power conversion system (PCS) supply agreements",
+    "opens": "Locally sourced PCS needed to meet domestic-content rules",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "PCS supply agreements executed with FIMER India and Hopewind."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "acquisition",
+    "with": "Solarcraft Power India 32 Private Limited",
+    "what": "Equity investment to become a group-captive consumer of 33 MWac and 40 MWac of solar power",
+    "opens": "Cheaper renewable power without putting the solar plant on GPIL's balance sheet",
+    "value_cr": 53.6,
+    "doc": "F080",
+    "quote": "The proposed total investment in the Solarcraft will be Rs 53.60 Crores to become Captive Consumer of 33 MW ac and 40 MW ac respectively."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "GAIL",
+    "what": "Seven-year MoU for natural gas supply",
+    "opens": "Fuel for the new gas-fired pellet plant",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have done a 7-year MoU with GAIL for supply of natural gas."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia crisis has raised imported coal and energy costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Profitability remained under pressure both period due to elevated iron ore sourcing cost from market and higher coal prices amid the West Asia Crisis."
+   },
+   {
+    "condition": "Natural gas prices rose sharply under new PNGRB guidelines (about 40%-45%), hurting the gas-fired pellet plant.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But the issue is, as per the new guidelines of PNGRB, so the value -- the purchase value of the gas has gone up drastically."
+   },
+   {
+    "condition": "Some regions have pellet overcapacity, which keeps prices under pressure.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because there are certain regions where there's overcapacity of pellets, so prices are under pressure."
+   },
+   {
+    "condition": "Many players have announced new BESS manufacturing capacity, which raises the risk of oversupply.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in last six months, the amount of capacity has been announced by different players. It is alarming"
+   },
+   {
+    "condition": "Domestic steel consumption is growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, domestic steel demand outlook remains encouraging, with crude steel production growing 2.9% Y-o-Y and finished steel consumption increasing 7.6% Y-o-Y during H1 FY27"
+   }
+  ],
+  "summary": "The genuinely new thing at Godawari is a move from steel into battery energy storage. A 20 GWh container plant in Maharashtra (capex ₹1,425 crore, ₹609 crore spent) is due in mid-2027. It is backed by EVE cell and Chinese equipment tie-ups, a small 3 GWh commercial-and-industrial line, a container line and a new EPC subsidiary that bids for government tenders. Management sizes BESS at about ₹13,000 crore of turnover at 80% capacity, roughly twice today's ₹6,131 crore of sales. But it has cut the margin guidance to 5%-7% (from 12%-13% in May) and has no orders yet. A 0.7 MnT cold rolling and coating complex (₹1,100 crore), relocated to Maharashtra and now due December 2027 to March 2028, adds a flat-steel product line worth about ₹3,000-4,000 crore at a 7%-11% margin. Both projects would make the company much larger but lower its group margin, and the 1 MnT integrated steel plant is on hold. In the core business, the new 2 MnT pellet plant is already lifting volumes, and the long-delayed mine-dumping approvals arrived in November-December 2026. Management says these should restore pellet EBITDA from about ₹500 per ton to over ₹4,000 per ton from Q4 FY27 to FY28, after Q2 FY27 margins fell to 12%. Still unproven: BESS demand and pricing amid rival capacity, the execution timelines, and the mine ramp-up after repeated approval delays.",
+  "nothing_new_because": null
+ }
+}

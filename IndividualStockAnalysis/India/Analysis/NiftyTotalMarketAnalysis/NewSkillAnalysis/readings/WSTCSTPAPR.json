@@ -1,0 +1,486 @@
+{
+ "symbol": "WSTCSTPAPR",
+ "stamp": "6c98834b13a248e490d56dd76ec989f9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:43:27",
+ "usage": {
+  "input": 99501,
+  "output": 6673,
+  "seconds": 51
+ },
+ "cost_usd": 0.531464,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4609.0,
+   "sales_prev_ttm_cr": 4055.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1277.0,
+   "sales_growth_latest_quarter": 0.22435282837967407,
+   "opm_pct": 15.0,
+   "industry": "Paper & Paper Products",
+   "broad_industry": "Paper, Forest & Jute Products",
+   "market_value_rank": 852
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 12, 2025.",
+    "doc_id": "106439063",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — West Coast Paper Mills Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439073",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on Financial Results\".",
+    "doc_id": "106439143",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates-Disclosure under 23(9) of SEBI LODR, Related Party Transactions",
+    "doc_id": "106439183",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106462888",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Re-lodgement of transfer requests of physical shares'.",
+    "doc_id": "106496285",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — West Coast Paper Mills Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531641",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106531648",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106531654",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Press Release on Financial Results\".",
+    "doc_id": "106531681",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Cut-Off date for Postal Ballot through e-voting'.",
+    "doc_id": "106536714",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical shares'.",
+    "doc_id": "106593376",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical shares'.'.",
+    "doc_id": "106629653",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — West Coast Paper Mills Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643333",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106643440",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press Release on Financial Results\".",
+    "doc_id": "106643524",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Regulation 23(9) of SEBI LODR Regulations-Disclosure of Related Party Transactions.",
+    "doc_id": "106643636",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Board Recommended a Dividend of Rs.3/- (150%) per Equity Share",
+    "doc_id": "106643760",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106644043",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — intimation of 71st Annual General Meeting and Dividend Updates",
+    "doc_id": "106665307",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical shares'.",
+    "doc_id": "106668755",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — West Coast Paper Mills Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738871",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for Unaudited Financial Results for the Quarter ended 30th June 2026 held on 12th August 2026",
+    "doc_id": "106738897",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release on Unaudited Financial Results for the Quarter ended June 30,2026\".",
+    "doc_id": "106738961",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Proceedings of 71st AGM, Voting Results and Report of Scrutinizer'.",
+    "doc_id": "106747488",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — West Coast Paper Mills Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850206",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Financials Results for Quarter and half year ended 30th September 2026 and Outcome of the Board Meeting.",
+    "doc_id": "106850238",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release on Unaudited Financial Results for the Quarter and Half year ended on 30th September 2026 and additional capacity expansion of Optical Fiber and Optical Fiber Cable of West Coast Optilinks, a division of West Coast Paper Mills Limited.\".",
+    "doc_id": "106850287",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — West Coast Paper Mills Limited has informed the Exchange pursuant to Regulation 23(9) of SEBI (LODR) Regulations 2015 on related party transactions, consolidated basis for the half year ended on September 30 2026.",
+    "doc_id": "106850344",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106877660",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Cut-Off date for Postal Ballot through e-Voting'.",
+    "doc_id": "106880013",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "West Coast Paper Mills makes writing and printing paper, paperboard (including cup stock) and pulp at its integrated mill in Dandeli, Karnataka, sold mostly through dealers and distributors under the WESCO brand. It also makes optical fibre cable and, since FY2025-26, optical fibre through its West Coast Optilinks division at Mysore and Hyderabad. On a standalone basis, paper and paperboard was 89% of FY2025-26 turnover and optical fibre cable and optical fibre 11%. Consolidated revenue of ₹4,279 crore in FY2025-26 also includes its 72.45%-owned listed subsidiary Andhra Paper Limited, another paper maker.",
+  "new": [
+   {
+    "name": "Optical fibre manufacturing plant (Fab City, Hyderabad)",
+    "kind": "capacity",
+    "what": "The company commissioned a plant that makes optical fibre itself, the main input for its cable business, which until then it did not make. In its first year the plant produced 26.50 lakh fibre-km and sold 8.13 lakh fibre-km, worth ₹35 crore of turnover. Management says the plant gives backward integration and more reliable supply for the cable operations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26 (newly commissioned during the year; nil turnover in FY2024-25)",
+    "numbers": {
+     "revenue_cr": 35,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "strong long-term demand for optical fibre from digital infrastructure, 5G, broadband, data centres and smart utility networks (no figure given)"
+    },
+    "numbers_note": "The ₹35 crore is about 1.4% of standalone FY26 revenue of ₹2,498 crore and about 0.8% of consolidated FY26 revenue of ₹4,279 crore. The chairman's letter gives fibre sales as 8.14 lakh FKM and the directors' report as 8.13 lakh FKM.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Stated fibre turnover of ₹35 crore is under 1% of trailing sales of ₹4,609 crore. In November 2026 the board approved further fibre and cable capacity expansion, but the documents provided give no size, capex or revenue target for it.",
+    "earnings_effect": "Not stated for the fibre plant alone. The cable division reported a 15% operating EBITDA margin in FY26, and in Q2 FY27 it improved on higher realisations and product mix.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Turnover of Optical Fiber (OF) was ` 35 Crores during the year as against ` Nil in the last year."
+     },
+     {
+      "doc": "R1",
+      "quote": "the operationalisation of the optical fibre plant has strengthened backward integration and improved supply reliability for our cable operations."
+     }
+    ],
+    "watch": "Most of the fibre produced in the first year was not sold outside (26.50 lakh FKM made against 8.13 lakh FKM sold), and the documents give no utilisation, margin or customer data for the plant."
+   },
+   {
+    "name": "New optical fibre cable capacity at Hyderabad and further fibre and cable expansion",
+    "kind": "capacity",
+    "what": "Alongside the fibre plant, the company commissioned a new optical fibre cable factory at Hyderabad, which raised installed cable capacity. On 6 November 2026 the board approved a further expansion of both fibre and cable capacity at West Coast Optilinks. Cable turnover fell in FY26 to ₹227 crore from ₹252 crore, but the cable division improved in Q1 and Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Hyderabad cable facility commissioned in FY2025-26; further expansion approved 2026-11-06",
+    "numbers": {
+     "revenue_cr": 227,
+     "revenue_period": "FY2025-26 (optical fibre cable turnover, whole division)",
+     "share_of_sales_pct": null,
+     "growth_pct": -10,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The -10% is ₹227 crore against ₹252 crore. The revenue covers the whole cable division, not just the new capacity. Details of the November 2026 expansion are in an annexure not included in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Cable plus fibre turnover was about ₹262 crore in FY26, roughly 6% of consolidated revenue of ₹4,279 crore. No size or target is given for the new expansion.",
+    "earnings_effect": "The cable division reported a 15% operating EBITDA margin in FY26, against 12% in paper. In Q2 FY27 cable was said to improve on efficiency, realisations and product mix.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The commissioning of the new optical fibre cable manufacturing facility has enhanced installed capacity"
+     },
+     {
+      "doc": "F027",
+      "quote": "Board of Directors have approved additional capacity expansion of Optical Fiber and Optical Fiber Cable of West Coast Optilinks, a Division of West Coast Paper Mills Limited."
+     },
+     {
+      "doc": "F028",
+      "quote": "However, the Cable Division showed improvement, driven by better operational efficiency, higher realizations and an optimized product mix."
+     }
+    ],
+    "watch": "Cable sales volume was flat and turnover fell in FY26, so new capacity is being added ahead of demonstrated volume growth."
+   },
+   {
+    "name": "Cable exports / international business",
+    "kind": "geography",
+    "what": "Cable exports rose to ₹23 crore (FOB) in FY26 from ₹3 crore the year before. Management says the cable division is growing its international business. The company reports selling in 12 countries.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26 step-up",
+    "numbers": {
+     "revenue_cr": 23,
+     "revenue_period": "FY2025-26 (FOB)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "growing International Business",
+     "market": null
+    },
+    "numbers_note": "₹23 crore is about 0.5% of trailing sales of ₹4,609 crore. Growth works out to about 667% from a ₹3 crore base, but the document does not state a percentage.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹23 crore, cable exports are about 0.5% of trailing sales of ₹4,609 crore. No export target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Similarly, Export of Cable during the year was ` 23 Crores (FOB) against ` 3 Crores (FOB) in the last year."
+     },
+     {
+      "doc": "R1",
+      "quote": "Additionally, Company’s Cable Division is expanding its product portfolio to consolidate position in Indian Market as well as growing International Business."
+     }
+    ],
+    "watch": "The base is small and there is no disclosed customer, order or target to show the export growth will last."
+   },
+   {
+    "name": "New value-added paper grades (Xellent Pro Shrink Wrap, Wesco Stylocoat, Wesco Dura Board for carry bags)",
+    "kind": "product",
+    "what": "In FY26 the Dandeli mill launched an upgraded shrink-wrap grade, a double-coated printing board, and a high-burst board aimed at the carry-bag market. These are variants on existing paper machines rather than a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for these grades.",
+    "earnings_effect": "Described as strengthening the value-added portfolio; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "New products such as Xellent Pro Shrink Wrap, Wesco Stylo Coat and Wesco Dura Board were introduced to strengthen our value-added portfolio and expand our presence in specialised applications."
+     },
+     {
+      "doc": "R1",
+      "quote": "Wesco Dura board (110, 120 gsm) – Product developed for introducing in Carry Bag market with High Burst Factor."
+     }
+    ],
+    "watch": "Paper capacity is already running at 99.98% utilisation, so these grades can only change the product mix, not add volume."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Low-priced paper imports are pressuring domestic prices and realisations.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F010",
+    "quote": "The paper industry continued to operate in a challenging environment during Q3 with margins impacted mainly by rising imports of paper resulting in competitive pricing pressure."
+   },
+   {
+    "condition": "Wood and other input costs are high, and in Q2 FY27 they again hurt the paper division.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F028",
+    "quote": "During the quarter, higher input costs impacted the Paper Division's performance."
+   },
+   {
+    "condition": "Industry profitability is being squeezed by imports, volatile raw material costs and softer realisations.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "At the same time, pressure from low-priced imports, volatile raw material costs and softer realisations in certain segments impacted industry profitability."
+   },
+   {
+    "condition": "Demand is shifting towards sustainable, paper-based packaging.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The increasing preference for sustainable and paper-based packaging solutions also strengthened the long-term outlook for the industry."
+   },
+   {
+    "condition": "Digital infrastructure, 5G and data centres are driving demand for optical fibre.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The rapid expansion of digital infrastructure, 5G deployment, broadband connectivity, data centres and smart utility networks is creating strong longterm demand for optical fibre solutions."
+   }
+  ],
+  "summary": "The one genuinely new thing at West Coast Paper is that it now makes optical fibre itself. The Hyderabad fibre plant was commissioned in FY2025-26 and earned ₹35 crore of turnover, under 1% of consolidated sales, alongside a new cable factory and a jump in cable exports to ₹23 crore from ₹3 crore. In November 2026 the board approved a further expansion of fibre and cable capacity, but the documents provided give no size, capex or revenue target, so its eventual weight cannot be sized from them. The whole cable division was about ₹262 crore in FY26, roughly 6% of consolidated sales, and earned a 15% EBITDA margin against 12% in paper. Cable volumes were flat and cable turnover fell in FY26, although the division improved in the first half of FY27. New paper grades are mix improvements from a mill already running at full capacity. The paper business still dominates and remains exposed to cheap imports and high wood costs, which cut FY26 consolidated profit by 54%. The cable business is too small to offset that unless the expansion turns out to be large. No order wins, order book or partnerships are disclosed, and there are no call transcripts among the documents.",
+  "nothing_new_because": null
+ }
+}

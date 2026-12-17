@@ -1,0 +1,207 @@
+{
+ "symbol": "BANARISUG",
+ "stamp": "360b0440b5829405d302b142f24fcb97",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:29:58",
+ "usage": {
+  "input": 34040,
+  "output": 1724,
+  "seconds": 17
+ },
+ "cost_usd": 0.17064000000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1438.0,
+   "sales_prev_ttm_cr": 1906.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 340.0,
+   "sales_growth_latest_quarter": -0.4055944055944056,
+   "opm_pct": 13.0,
+   "industry": "Sugar",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 898
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Bannari Amman Sugars Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523431",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Resignation — Resignation of Mr M PONNUSWAMI as Non- Executive Independent Director of the company w.e.f. April 17, 2026.",
+    "doc_id": "106592769",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Cessation — Cessation of Mr S SATHISH KUMAR as Vice President Unit-2 of the company w.e.f. February 27, 2026.",
+    "doc_id": "106634183",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106634196",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Bannari Amman Sugars Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644133",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Ms B M & ASSOCIATES as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106644168",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Re-Appointment of M/s NANDHAKUMAR & SUNDARAN as Internal Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106644169",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Re-Appointment of Mr. M NAGARAJAN as Cost Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106644170",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Cyber Security Incident",
+    "doc_id": "106680032",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Order received from the District Collector, Erode District, Tamilnadu'.",
+    "doc_id": "106684411",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Interim Stay grant by Madras High Court'.",
+    "doc_id": "106724306",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Bannari Amman Sugars Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745331",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Show Cause Notice received from GST Authority'.",
+    "doc_id": "106749562",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — submission of \"Business Responsibility and Sustainability Report for year ended 31st March, 2026''.",
+    "doc_id": "106753488",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Intimation under Regulation 3O of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106753492",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates change in company's Corporate Identity Number (CIN)",
+    "doc_id": "106817199",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Bannari Amman Sugars Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854806",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Updates — 'Show Cause Notice received from GST Authority'.",
+    "doc_id": "106860406",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bannari Amman Sugars makes sugar and runs related businesses from five units, with power co-generation, a distillery, wind mills, granite processing and bio-compost alongside. It reports four segments: Sugar, Power, Distillery and Granite Products. The documents provided do not give each segment's share of sales. Revenue from operations for the year to March 2026 was ₹1,916.7 crore (₹191,667.27 lakh), against ₹1,793.0 crore a year earlier, and profit after tax was ₹147.9 crore against ₹104.7 crore. Recent quarters have been much weaker: sales for the four quarters to September 2026 were ₹1,438 crore against ₹1,906 crore for the four quarters before, and the latest quarter's sales of ₹340 crore were down 40.6% on a year earlier.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The annual report's management discussion lists a growing demand for ethanol and renewable energy among industry conditions. This is relevant because the company runs a distillery and power co-generation units. The extracted text gives only the heading, with no figures or discussion, and in the scrambled layout the heading appears near the 'Threats' list.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Growing Demand for Ethanol and Renewable"
+   }
+  ],
+  "summary": "The documents show nothing that is genuinely new at Bannari Amman Sugars: no new business line, product, geography, large order, partnership or new capacity. The one structural-looking event is the alteration of the object clause and the resulting change of the company's identity number in October 2026 (F016). The company itself states that its principal business is still sugar manufacture and that there is no change in the nature or scope of its business. The year's other filings are adverse rather than new. They cover a cyber security incident at the Tamil Nadu distillery that the company says did not affect operations (F009). They also cover three tax demands: a ₹12.72 crore electricity-tax recovery, currently under an interim stay from the Madras High Court (F010, F011), and two Karnataka GST show cause notices of about ₹29.8 crore and ₹5.19 crore including interest and penalty (F013, F018). Meanwhile sales have fallen sharply, with the latest quarter down 40.6% year on year and trailing four-quarter sales down to ₹1,438 crore from ₹1,906 crore. The documents do not explain this fall. The annual report extract consists mostly of section headings, so it gives no detail on prospects or industry conditions beyond titles such as ethanol demand and El Niño.",
+  "nothing_new_because": "The documents describe an established sugar, power, distillery and granite business with no new segment, product, order, partnership or capacity, and the one object-clause change is stated by the company to leave its business unchanged."
+ }
+}

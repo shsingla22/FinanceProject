@@ -1,0 +1,476 @@
+{
+ "symbol": "KKCL",
+ "stamp": "7e5cf66dd052e1cd3c4bf90a8eb6cc91",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:43",
+ "usage": {
+  "input": 86214,
+  "output": 7835,
+  "seconds": 65
+ },
+ "cost_usd": 0.501556,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1277.0,
+   "sales_prev_ttm_cr": 1131.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 373.0,
+   "sales_growth_latest_quarter": 0.053672316384180796,
+   "opm_pct": 21.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1031
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849985",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734531",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626144",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535596",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846685",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729424",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Appointment — Appointment of Mr Deepak A Bhatnagar as Other of the company w.e.f. December 03, 2025.",
+    "doc_id": "106460162",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Kewal Kiran Clothing Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528365",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Result Release\".",
+    "doc_id": "106528593",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"The newspaper advertisement of extract of audited of financial results for the quarter ended December 31, 2025. \".",
+    "doc_id": "106530039",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Kewal Kiran Clothing Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616005",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106616040",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Kewal Kiran Clothing Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616046",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Extract of financial results\".",
+    "doc_id": "106617034",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Appointment — Appointment of Ms Farzeen Khan as Other of the company w.e.f. August 01, 2026.",
+    "doc_id": "106720927",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Kewal Kiran Clothing Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729322",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729440",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"extract ad\".",
+    "doc_id": "106731075",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Corrignedum of Extract of Financial Results for the quarter ended June 30, 2026 in the Newspaper Free Press Journal and Navshakti\".",
+    "doc_id": "106733064",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106763916",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr Ajay Thotlani as Other of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763923",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106766112",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"AGM notice \".",
+    "doc_id": "106767825",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106837877",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Kewal Kiran Clothing Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840550",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840601",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Extract ad\".",
+    "doc_id": "106841793",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kewal Kiran Clothing designs, manufactures and sells branded casual and denim apparel and accessories in India, plus small exports mainly to the Middle East. Its brands are Killer (the flagship), Lawman, Integriti, Easies, Junior Killer (boys' wear) and Kraus (women's denim and casual wear, in which it holds a 50% stake). Jeans make up about half of sales: 48% in H1 FY27 and 47% in Q2 FY27. Retail (exclusive brand outlets plus large-format store counters) was 57% of H1 FY27 sales and non-retail (multi-brand outlets, e-commerce, factory outlet, exports) was 43%. It ran 675 exclusive brand outlets at September 2026 and reported consolidated FY26 revenue of ₹1,213 crore at a roughly 20% EBITDA margin.",
+  "new": [
+   {
+    "name": "Kraus women's denim and casual wear",
+    "kind": "acquisition",
+    "what": "Kraus is a women's denim and casual wear brand in which the company bought a 50% stake. It is the company's main step into women's wear. When bought, Kraus sold mainly through large-format stores. The company has since added multi-brand outlets, online sales, exports to the Middle East and its own Kraus stores (37 at September 2026), and has lifted the brand's EBITDA margin from about 12% at acquisition to about 20%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The investor presentation timeline lists the 50% acquisition of Kraus Jeans among recent milestones. FY26 was described as the first full year with Kraus in both the opening and closing figures.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the target for Kraus stores has been increased from 50 to 75 stores",
+     "market": null
+    },
+    "numbers_note": "The 25% is Q2 FY27 growth ('over 25%'). Growth was over 20% in FY26 and 37.5% in Q3 FY26. Management does not give brand-wise revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Kraus revenue figure is disclosed. Management only says the Killer brand operates on roughly three times Kraus's base, and Killer's own share of sales is not stated, so Kraus cannot be sized against ₹1,277 crore of trailing sales.",
+    "earnings_effect": "Management says Kraus EBITDA margins are now in line with the company's, after rising from about 12% at acquisition to about 20% (23.7% in Q3 FY26). Its working capital cycle is longer than the company average.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The brand Kraus delivered a growth of over 25%, representing an encouraging milestone in our strategy to strengthen our presence in the womens wear segment."
+     },
+     {
+      "doc": "T4",
+      "quote": "So when we acquired it, it was around 12% to 13%. No, 12%. Okay, and currently it's about 20%"
+     },
+     {
+      "doc": "T1",
+      "quote": "The base also is different where Killer is operating on a 3x of what Kraus is operating on."
+     }
+    ],
+    "watch": "Kraus needs more working capital than the rest of the business, its new channels (multi-brand outlets, exports) are described as too early to judge, and the company owns only half of it."
+   },
+   {
+    "name": "Junior Killer kidswear",
+    "kind": "product",
+    "what": "Junior Killer is a boys' wear extension of the Killer brand. It sells through multi-brand outlets and large-format stores. Management reports high growth and a rising number of counters. It will be sold as a section inside larger Killer stores rather than through its own shop network.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "It was already selling in FY26. The presentation timeline lists 'Launched Brand Junior Killer' among recent milestones.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or growth figure is given; growth is described only as 'high'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or counter figure for Junior Killer that could be set against ₹1,277 crore of trailing sales.",
+    "earnings_effect": "Not stated specifically. Management said Junior 'does okay' within the average of company margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Posted high sales growth in FY26 validating our focused entry into Kidswear."
+     },
+     {
+      "doc": "T2",
+      "quote": "Junior Killer continued to gain strong traction across MBO and LFS, validating a focused entry into kidswear."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will be a sub-part of Killer."
+     }
+    ],
+    "watch": "Its size is never disclosed, so it is unproven whether it adds more than marginally to company sales."
+   },
+   {
+    "name": "Ethnic wear entry (Punya)",
+    "kind": "business_line",
+    "what": "The company has begun a selective entry into ethnic wear. An analyst referred to it as the recently introduced Punya brand. Management calls it one of several experimental 'pivots' and says it is too early to comment. In the latest call management denied that ethnic wear drove recent growth.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "It was first discussed in the February 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market figure is given. Management said in November 2026 that the pivots have not been cracked 'as well as we thought' and asked for two more quarters.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Selective entry into Ethnic wear underway to address adjacent consumption occasion"
+     },
+     {
+      "doc": "T4",
+      "quote": "As we mentioned in our presentation that we are doing lot many pivots. This is one of our pivot. It's too early to comment on it."
+     },
+     {
+      "doc": "T1",
+      "quote": "Firstly, your understanding that it was driven by more ethnic is a wrong presumption."
+     }
+    ],
+    "watch": "Management itself says it has not yet found the right formula for these pivots."
+   },
+   {
+    "name": "Footwear foray",
+    "kind": "business_line",
+    "what": "The investor presentation says a footwear foray has been initiated, with early design, sourcing and go-to-market groundwork. In the latest call, however, management said nothing has yet been done in footwear. The latest call is taken as the more current position.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "First mentioned as being explored in the February 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation and the November 2026 call conflict. The call says no work has been done yet.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given, and management says no work has started.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Footwear foray initiated: Early groundwork in terms of design and sourcing, and GTM underway"
+     },
+     {
+      "doc": "T1",
+      "quote": "We haven't worked anything on the footwear segment up till now."
+     }
+    ],
+    "watch": "It is only an intention; it may never reach selling."
+   },
+   {
+    "name": "Lawman repositioned as a direct-to-consumer brand",
+    "kind": "product",
+    "what": "Lawman, an existing brand, was pulled out of the distributor network and turned into a brand sold mainly through its own exclusive stores and online. Revenue dipped during the transition. The latest call cuts Lawman's store target from 175 to 125 in favour of fewer, larger stores.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "The pivot started about 14-15 months before February 2026, so roughly late 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The Lawman target has been revised from 175 stores to 125 stores",
+     "market": null
+    },
+    "numbers_note": "Lawman and Integriti stores together numbered 80 at September 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Lawman revenue is disclosed.",
+    "earnings_effect": "Management says making each store profitable was the first-year challenge. Margins for the repositioned brands may be below the company average initially.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Lawman target has been revised from 175 stores to 125 stores, reflecting a more focused D2C-led strategy centered on establishing larger, higher-quality stores in strategic selected locations that strengthens the brand visibility."
+     }
+    ],
+    "watch": "The lower store target and pruning of stores suggest the shift to selling directly to consumers is still being worked out."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Fabric and cotton costs are rising. The company plans to offset this by raising prices or cutting discounts; gross margins held in H1 FY27, but pressure is expected in Q3-Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So there has been a price hike in terms of the fabric."
+   },
+   {
+    "condition": "Inflation driven by geopolitics is weighing on consumer sentiment, contributing to weaker Q2 FY27 growth and about -10% same-store sales growth at Killer stores for H1.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Ongoing geopolitical tensions led to sustained inflationary pressures which weighed on consumer sentiment"
+   },
+   {
+    "condition": "Heavy discounting across the market. The company is choosing to cut discounts and push full-price sales, which may slow its sales growth.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing that discount in the markets have grown too much."
+   },
+   {
+    "condition": "Conflict in the Middle East has disrupted exports. Exports are small for the company and are expected to be flat or to decline.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "And that’s the reason exports have been a little bit disturbed."
+   }
+  ],
+  "summary": "Kewal Kiran is a mature menswear and denim company: jeans are about half of sales and the flagship Killer brand dominates its 675 stores. The most meaningful new element is Kraus, its 50%-owned women's denim brand. Kraus is growing over 25% a year with margins now in line with the company's, and its store target was raised from 50 to 75. However, its revenue is not disclosed beyond Killer being about three times its size, so its share of the ₹1,277 crore trailing sales cannot be sized. Junior Killer (boys' wear) is growing but undisclosed. Ethnic wear is an early experiment that management says it has not yet cracked. Footwear exists only on paper, and management says no work has started. Lawman's move to a direct-to-consumer model is a repositioning of an old brand, and its store target was cut. Management guides only for double-digit group revenue growth in FY27 (down from about 15%), with no extra margin expected from these initiatives. Further acquisitions are talked about but none has been announced. On the documents, nothing new is yet large or proven enough to change the company's earnings profile on its own.",
+  "nothing_new_because": null
+ }
+}

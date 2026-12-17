@@ -1,0 +1,822 @@
+{
+ "symbol": "EFCIL",
+ "stamp": "a8bc586015ab221b116ba1659b079c6d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:49:10",
+ "usage": {
+  "input": 145037,
+  "output": 10375,
+  "seconds": 84
+ },
+ "cost_usd": 0.787648,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1178.0,
+   "sales_prev_ttm_cr": 863.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 332.0,
+   "sales_growth_latest_quarter": 0.3019607843137255,
+   "opm_pct": 40.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 1069
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852567",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724760",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653888",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541335",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447509",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841004",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716211",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — EFC (I) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438439",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — Intimation under Regulation 30 and 31A (8) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015..",
+    "doc_id": "106438447",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on financial results of Q2 for FY 2025-26\".",
+    "doc_id": "106438554",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106440290",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Amalgamation/Merger — Submission of Order regarding Scheme of Arrangement",
+    "doc_id": "106441407",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation of submission of application for reclassification from 'promoter ' category to 'public' category in accordance with Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations. 2015, as amended (\"SEBI LODR Regulations\").'.",
+    "doc_id": "106445492",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Amalgamation/Merger — Submission of Certified True Copy of Order regarding Scheme of Arrangement.",
+    "doc_id": "106447894",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 28, 2025.",
+    "doc_id": "106457066",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106479223",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Acquisition — Acquisition of Compulsory Convertible Debentures.",
+    "doc_id": "106504640",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Intimation regarding receipt of No-objection Letter for reclassification from Promoter category to Public category under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106511433",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Intimation regarding receipt of approval for reclassification from Promoter category to Public category under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106511461",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — \"Intimation regarding receipt of approval for reclassification from Promoter category to Public category under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015\"",
+    "doc_id": "106511476",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — EFC (I) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535947",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — the Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106535969",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Press Release on Financial Results of Quarter 3 of Financial Year 2025-26.\".",
+    "doc_id": "106536014",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Rights Issue — EFC (I) Limited has informed the Exchange that Board of Directors at its meeting held on April 3, 2026, has considered and approved the issuance of fully paid-up equity shares of the Company of face value of Rs. 2 each for an amount not exceeding Rs. 160 crore by way of a rights issue.",
+    "doc_id": "106579071",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Outcome of Board Meeting — EFC (I) Limited has informed the Exchange that Board of Directors at its meeting held on April 3, 2026, has considered and approved the issuance of fully paid-up equity shares of the Company of face value of Rs. 2 each for an amount not exceeding Rs. 160 crore by way of a rights issue.",
+    "doc_id": "106579074",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Rights Issue — EFC (I) Limited has informed the Exchange that Board of Directors at its meeting held on April 3, 2026, has considered and approved the issuance of fully paid-up equity shares of the Company of face value of Rs. 2 each for an amount not exceeding Rs. 160 crore by way of a rights issue.",
+    "doc_id": "106579075",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"EFC ACHIEVES OVER 90 PERCENT OCCUPANCY IN RECORD TIME AT SPRINT BUSINESS CENTER WAKADEWADI, PUNE, A FULLY OWNED ASSET OF THE COMPANY.\".",
+    "doc_id": "106582021",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligationsand Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106599960",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Acquisition — incorporation of wholly-owned subsidiary company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106604603",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Rights Issue — EFC (I) Limited has informed the Exchange that Board of Directors at its meeting held on May 01, 2026, has decided to issue 1,06,62,786 equity shares on rights basis in the ratio of 8 : 103, i.e 8 Equity Shares for every 103 Equity Shares held. Issue Price is Rs. 150 per share.",
+    "doc_id": "106606782",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Rights Issue — The Board of Directors has approved the issuance of 1,06,62,786 Rights Equity on Issue price of Rs. 150 for an amount aggregating to Rs. 159,94,17,900",
+    "doc_id": "106606788",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Letter of Offer for the Rights Issue'.",
+    "doc_id": "106611103",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Acquisition — incorporation of wholly-owned subsidiary under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106611624",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Acquisition — EFC (I) Limited has informed the Exchange about incorporation of wholly-owned subsidiary under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106611969",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — incorporation of wholly-owned subsidiaries under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106613378",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Rights Issue — EFC (I) Limited has informed the Exchange that Board of Directors at its meeting held on May 25, 2026, has approved allotment of equity shares on rights basis.",
+    "doc_id": "106639780",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — EFC (I) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646285",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Approval of Standalone and Consolidated Financial Results for the Quarter and Year ended March 31, 2026",
+    "doc_id": "106646292",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Ms Dhirubhai Shah and Co LLP as Other of the company w.e.f. May 28, 2026.",
+    "doc_id": "106646310",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.'",
+    "doc_id": "106646313",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — Press release on the Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106646323",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — the Submission of Corrigendum and Revised Consolidated Financial Results for the quarter and year ended March 31, 2026",
+    "doc_id": "106655260",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — EFC (I) Limited has submitted to the Exchange, the Outcome of Board Meeting.",
+    "doc_id": "106716003",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Unaudited (Standalone and Consolidated) financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106716019",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Demerger — Update on Scheme of Arrangement for Demerger of Material Wholly owned Subsidiary into and with Step down subsidiaries.",
+    "doc_id": "106716031",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Demerger — Intimation of Scheme of Arrangement (Demerger).",
+    "doc_id": "106716038",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Q1 FY27 Results: EFC (I) Limited Reports a Strong Q1 FY27, Reflecting Consistent & Accelerating YoY Growth.\"",
+    "doc_id": "106716216",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Acquisition — Acquisition regarding Ultrafresh Modular Solutions Limited",
+    "doc_id": "106741170",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"EFC (I) Limited to Acquire 100 percent Stake in Ultrafresh Modular Solutions Limited\".",
+    "doc_id": "106741181",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — press release dated August 17, 2026, titled \"EFC (I) Limited expands Pune presence with new managed office facility at Koregaon Park Annex.\"",
+    "doc_id": "106746628",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 18, 2026.",
+    "doc_id": "106748413",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106748415",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Acquisition — Update on Acquisition.",
+    "doc_id": "106748422",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Diversification/Disinvestment — Completion of Sale of 100 percentEquity Shares in Sanvritti Alpha Private Limited, a Wholly Owned Subsidiary",
+    "doc_id": "106770811",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Issuance of Letters to Shareholders Under Regulation 36(1)(B) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106775607",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106775758",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Demerger — Order of NCLT in respect of Scheme of Arrangement (Demerger).",
+    "doc_id": "106788225",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Demerger — Scheme of Arrangement (Demerger) - Notice to Equity Shareholders and Unsecured Creditors.",
+    "doc_id": "106792006",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Update on acquisition of Ultrafresh Modular Solutions Limited.",
+    "doc_id": "106805190",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Demerger — Final Date of Hearing of the Petition of Scheme of Arrangement (Demerger) between EFC Limited and EFC (I) Limited",
+    "doc_id": "106830765",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — EFC (I) Limited has submitted to the Exchange, about the Outcome of Board Meeting.",
+    "doc_id": "106840999",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Unaudited (Standalone and Consolidated) financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106841000",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Q2 & H1 FY27 Results: EFC (I) Limited Reports Strong Q2 Results, Reflecting Profitable Growth and Operational Strength\".",
+    "doc_id": "106841002",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "EFC (I) Limited sells managed office space to companies, mostly large enterprises and global capability centres, across about 39 cities. It also does office interior design-and-build (fit-out) work and manufactures furniture through its subsidiary Ek Design. In H1 FY27 the company reported consolidated revenue of about ₹615 crore. Leasing contributed about ₹322 crore (roughly 52%), Design & Build about ₹230 crore (roughly 37%) and Furniture about ₹63 crore (roughly 10%). In FY26 the split was Leasing ₹536 crore (52%), Design & Build ₹438 crore (42%) and Furniture ₹63 crore (6%), out of ₹1,037 crore in total.",
+  "new": [
+   {
+    "name": "Furniture manufacturing (Ek Design) scaling up",
+    "kind": "business_line",
+    "what": "Ek Design began as an in-house furniture supplier and is now selling to outside institutions, OEM and white-label buyers, export customers and online marketplaces. Management describes it as about a two-year-old business. Its revenue roughly tripled in FY26 and more than doubled again year on year in H1 FY27. It is the fastest-growing part of the company and the one management calls its margin lever.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About two years before May 2026 (T3: 'it is just a two year old business')",
+    "numbers": {
+     "revenue_cr": 63,
+     "revenue_period": "H1 FY27 (Apr-Sep 2026); FY26 was also about ₹63 crore",
+     "share_of_sales_pct": 10,
+     "growth_pct": 137,
+     "order_book_cr": 63,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EBITDA of more than 25% at optimal capacity; utilisation of 60-70% by FY27-end; growth of over 50% in FY27",
+     "market": "India furniture market of US$25-29 bn (2025), per third-party estimates in P1"
+    },
+    "numbers_note": "The share of sales is H1 FY27 furniture revenue of ₹63 crore over H1 consolidated revenue of ₹615 crore. The order book of ₹63+ crore is from P1. T3 states manufacturing capacity of about ₹200-275 crore in value terms.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already about 10% of H1 FY27 sales. Stated capacity of about ₹200-275 crore at Ek Design alone would equal 17-23% of the current ₹1,178 crore trailing sales if filled. Management targets 60-70% utilisation and more than 50% growth.",
+    "earnings_effect": "Management says the segment should earn about 25% EBITDA at optimal utilisation, against a FY26 segment result of about ₹15.6 crore on ₹63 crore. Margins have swung widely so far: the Q1 FY27 segment result was only ₹2.1 crore on ₹28.6 crore, which management attributed to under-used capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Furniture segment reported revenue of approximately 35 crores in quarter 2 FY27 compared to 14 crores in the corresponding quarter last year, representing growth of approximately 149%."
+     },
+     {
+      "doc": "T3",
+      "quote": "In FY '26, Furniture revenue stood at more than 63 crore, growing 200% YoY."
+     },
+     {
+      "doc": "T2",
+      "quote": "We expect achieving an EBITDA of more than 25% easily under this vertical."
+     }
+    ],
+    "watch": "Utilisation has repeatedly lagged earlier targets (75-80% by Q1-Q2 FY27 was promised in February 2026), and the Q1 FY27 margin of about 7% shows profits are not yet stable."
+   },
+   {
+    "name": "Ultrafresh acquisition – modular home kitchens and wardrobes, North India plant",
+    "kind": "acquisition",
+    "what": "In October 2026 EFC completed the acquisition of 100% of Ultrafresh Modular Solutions, previously a 51% subsidiary of TTK Prestige, through a share swap. Ultrafresh makes modular kitchens, wardrobes and home storage. It brings a factory at Nalagarh in Himachal Pradesh and a network of more than 150 studios. This takes EFC into residential, consumer-facing furniture and gives it manufacturing in North India.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Agreement announced 13 August 2026; acquisition completed 1 October 2026",
+    "numbers": {
+     "revenue_cr": 36.3,
+     "revenue_period": "FY26 (Ultrafresh standalone)",
+     "share_of_sales_pct": 3,
+     "growth_pct": 11.8,
+     "order_book_cr": null,
+     "order_value_cr": 54,
+     "capex_cr": null,
+     "target": null,
+     "market": "an industry offering a $6.54 billion market opportunity (P1)"
+    },
+    "numbers_note": "The consideration of ₹54 crore was paid in 19,99,996 EFC shares at ₹270 each. Management says this is about 1.49 times Ultrafresh's FY26 revenue. The share of sales is ₹36.3 crore over ₹1,178 crore trailing sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Ultrafresh's FY26 revenue of ₹36.3 crore equals about 3% of EFC's ₹1,178 crore trailing sales. It grew at about 8% a year over three years, and no target has been given for it.",
+    "earnings_effect": "Ultrafresh's margins are not stated. Management calls the deal EPS-accretive in the long term, but admits the share base has increased because of the issue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Previously a 51% subsidiary of TTK Prestige Limited — now a wholly owned subsidiary of EFC (I) Limited"
+     },
+     {
+      "doc": "T1",
+      "quote": "Ultrafresh brings an established presence in modular furniture solutions, particularly kitchens, wardrobes and other customized home furniture products."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this, the acquisition that we carried out, in fact, was at about 1.49 times of their FY26 revenue."
+     }
+    ],
+    "watch": "This is a slow-growing consumer business new to EFC. Integration and the claimed synergies are untested, and the deal was paid for in shares valued above the then market price."
+   },
+   {
+    "name": "Owned-property acquisition and monetisation model",
+    "kind": "business_line",
+    "what": "EFC buys older commercial floors, refits and fills them as managed offices, and then sells them while continuing to operate them. Its first full cycle was the sale of the Konark Alpha floors in Pune through its SPV Sanvritti Alpha for ₹39 crore in September 2026, after an outlay of about ₹29 crore. A demerger approved by the NCLT will keep owned assets and their debt in the subsidiary EFC Limited, separate from the listed leasing and Design & Build business.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First asset bought March 2025; first sale completed September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 39,
+     "capex_cr": 29.06,
+     "target": "about 9% of my portfolio is under ownership, and that is what we are trying to achieve it to up to 20%",
+     "market": null
+    },
+    "numbers_note": "The ₹29.06 crore outlay is the stated acquisition cost of ₹25.86 crore plus fit-out of ₹3.20 crore, per P1. The ₹39 crore is the sale value. The owned-to-leased centre count is 16:166.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one sale has been made, and the documents do not say whether sale proceeds or gains are booked as revenue. That makes the contribution to sales impossible to size.",
+    "earnings_effect": "P1 shows owned centres earning about a 45% EBT margin. Management says the sale earned about 39-40% return on capital (about 30% IRR) and helps cut asset-backed debt.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "EFC has sold the said Assets through SPV for a total value of INR 39 crores leading to unlocking the maximised value from the said underlying Assets."
+     },
+     {
+      "doc": "T1",
+      "quote": "And as a result, for the company, we generated around 39 to 40% on return on capital on these transactions."
+     },
+     {
+      "doc": "T5",
+      "quote": "about 9% of my portfolio is under ownership, and that is what we are trying to achieve it to up to 20%."
+     }
+    ],
+    "watch": "One successful sale in a rising Pune market does not prove the model repeats. Gains will be lumpy and depend on property prices and debt."
+   },
+   {
+    "name": "Design & Build for external and institutional clients",
+    "kind": "business_line",
+    "what": "The interior fit-out business (Whitehills) increasingly wins outside work, including government Passport Seva Kendras, energy-sector and institutional projects, and data-centre interiors. More than 85% of its order book now comes from outside clients. The business is not new; it was about 40% of sales already in FY24. It is listed here because it remains the main stated growth engine.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Already about 40% of sales in FY24",
+    "numbers": {
+     "revenue_cr": 230,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 37,
+     "growth_pct": 17,
+     "order_book_cr": 300,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we have set a target of 50 to 60%, and that is a target that we all are geared up to achieve",
+     "market": "India institutional interior fit-out market of USD 15.25 Bn (2026), per P2"
+    },
+    "numbers_note": "FY26 revenue was ₹437.8 crore, up 66%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment was 37-42% of sales in H1 FY27 and FY26. Its ₹300 crore order book supports continued scale.",
+    "earnings_effect": "Management states 18-22% margins for this segment, below Leasing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "An important aspect of this business is that it is increasingly developing independently of our leasing operations."
+     },
+     {
+      "doc": "T2",
+      "quote": "So more than 85% is from the outside business"
+     }
+    ],
+    "watch": "H1 FY27 growth of 17% is far below the 50-60% full-year target. The target depends on a heavy second half, and the business ties up working capital."
+   },
+   {
+    "name": "Retail leasing (showrooms and shop spaces)",
+    "kind": "customer_class",
+    "what": "In November 2025 EFC announced it would lease, fit out and furnish showroom spaces of 5,000+ sq ft for large retail chains across cities. This would extend its office model to a new class of customer. No progress, revenue or contract has been reported in any later call or presentation.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give targets, and the initiative has not been mentioned since.",
+    "earnings_effect": "Management said the business would not dilute group margins; no figures were given.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In November 2025, we announced our foray into retail leasing with premium showroom and shop spaces in key commercial hubs in India."
+     }
+    ],
+    "watch": "There has been no follow-up in four later calls, so the initiative may have stalled."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "General works contract for a new Passport Seva Kendra at Pune, under a rate contract for PSKs across India (complete interior turnkey fit-out), awarded September 2025",
+    "customer": "Passport Seva Kendra programme (government)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "EFC India was awarded another general work contract for a new Passport Seva Kendra at Pune in September."
+   },
+   {
+    "date": null,
+    "what": "Furniture export order to Saudi Arabia, more than 80% shipped by Q2 FY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "During the quarter, we have successfully completed more than 80% of shipment of for exporting the furniture products to Saudi Arabia as part of our previously announced international export order."
+   }
+  ],
+  "order_book": {
+   "value_cr": 300,
+   "as_of": "Q2 FY27 (call of 2026-11-03), Design & Build",
+   "doc": "T1",
+   "quote": "And that is primarily because of the kind of order book that we already have, which is more than 300 crores plus."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "Ultrafresh Modular Solutions Limited (formerly 51% owned by TTK Prestige)",
+    "what": "100% acquisition through a share swap",
+    "opens": "Modular home furniture (kitchens, wardrobes), a Nalagarh plant in North India and 150+ studios",
+    "value_cr": 54,
+    "doc": "P1",
+    "quote": "Previously a 51% subsidiary of TTK Prestige Limited — now a wholly owned subsidiary of EFC (I) Limited"
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "acquisition",
+    "with": "Ek Design Industries Limited (existing subsidiary)",
+    "what": "Increase in stake from 76% in the furniture-making subsidiary",
+    "opens": "Greater ownership of the furniture business",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "EFC (I) Limited holds 76% Equity Shares of Ek Design before this acquisition."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Pepperfry and Amazon",
+    "what": "Online sales channels for Ek Design furniture",
+    "opens": "Consumer online sales of furniture",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Online sales through Pepperfry and Amazon"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global capability centres are the main driver of large office leasing in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "GCCs drove 53% of all transactions above 100,000 sq. ft. in H1 2026, with deal volumes up 30% Y-o-Y"
+   },
+   {
+    "condition": "Flexible and managed office space reached record demand and about a fifth of office leasing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Flex: record H1 2026 with 191,306 seats (+68% YoY); flex is ~20% of ~43 MSF office leasing (C&W)"
+   },
+   {
+    "condition": "Material and service prices rose sharply, squeezing Q2 FY27 margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "this quarter, in particular, there has been quite substantial increase in the prices of materials, prices of different services that has been availed."
+   },
+   {
+    "condition": "BIS certification rules for furniture and government efforts to cut imports",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "considering the new regulations that the government has put it in form of BIS registration, and also how the government is looking at reducing the import dependency"
+   },
+   {
+    "condition": "Furniture market shifting from unorganised to branded, standards-compliant makers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "A fragmented market with steady growth forecasts is moving towards branded, standards-compliant manufacturers, supported by housing, office and hospitality demand."
+   }
+  ],
+  "summary": "EFC's core is managed-office leasing plus office fit-out, and neither is new; together they make up about 90% of sales. The genuinely new or fast-changing parts are furniture manufacturing and the property buy-and-sell model. Furniture (Ek Design) went from about 3% of sales in FY24 to about 10% in H1 FY27, growing over 100% a year. Its stated capacity of ₹200-275 crore means it could reach 10-25% of sales if filled, at a targeted EBITDA of about 25%. Margins have been erratic so far, falling to about 7% in Q1 FY27. The October 2026 acquisition of Ultrafresh for ₹54 crore in shares adds a new home modular-kitchen business, a North India plant and ₹36 crore of revenue, about 3% of sales; it grows slowly and is not yet integrated. The owned-property model produced one ₹39 crore sale at a reported ~40% return on capital, and the pending demerger will house these assets separately, but its scale and accounting impact are unclear. The retail-leasing foray announced in November 2025 has not been mentioned since. Two figures need watching: the Design & Build H1 FY27 growth of 17% against a 50-60% full-year target, and T1's H1 revenue of ₹650 crore, which differs from the ₹615 crore in the presentation.",
+  "nothing_new_because": null
+ }
+}

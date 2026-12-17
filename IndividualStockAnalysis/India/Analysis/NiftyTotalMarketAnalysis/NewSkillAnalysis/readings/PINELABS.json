@@ -1,0 +1,1238 @@
+{
+ "symbol": "PINELABS",
+ "stamp": "a36b9af5aa3251a7d709946b0bdc0ab7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:19:55",
+ "usage": {
+  "input": 158177,
+  "output": 18034,
+  "seconds": 138
+ },
+ "cost_usd": 0.993388,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2988.0,
+   "sales_prev_ttm_cr": 2467.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 806.0,
+   "sales_growth_latest_quarter": 0.24,
+   "opm_pct": 16.0,
+   "industry": "Financial Technology (Fintech)",
+   "broad_industry": "Financial Technology (Fintech)",
+   "market_value_rank": 370
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844269",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721911",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106650869",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517557",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106464005",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834034",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713536",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations)'.",
+    "doc_id": "106444330",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 (Listing Regulations)'.",
+    "doc_id": "106444346",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 (Listing Regulations)'.",
+    "doc_id": "106444371",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 (PIT Regulations)'.",
+    "doc_id": "106444389",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on December 03, 2025.",
+    "doc_id": "106460120",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Outcome of Board Meeting — Pine Labs Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106460156",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Pine Labs reported Q2 FY26 revenue of &#8377;650 Cr, 6% QoQ growth and 18% YoY growth; Adj. EBITDA grew 62% YoY leading to second consecutive positive PAT Quarter\".",
+    "doc_id": "106460159",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Setu launches India's first Agentic Bill Payments Experience on ChatGPT and Claude\".",
+    "doc_id": "106464429",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Board meeting held on December 17, 2025.",
+    "doc_id": "106470319",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Appointment — Appointment of Ms Makarand M. Joshi & Co. as Other of the company w.e.f. April 01, 2025.",
+    "doc_id": "106470324",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Appointment — Appointment of Secretarial Auditor",
+    "doc_id": "106470344",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106502043",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506412",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Press Release — a press release dated January 26, 2026, titled \"UAE's Wio Bank inks partnership with global fintech Pine Labs to modernise Merchant Acquiring Infrastructure\".",
+    "doc_id": "106507524",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509460",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Pine Labs Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509534",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Pine Labs reported Q3 FY26 revenue of &#8377;744 Cr (24%+ YoY); Adj. EBITDA grew 59% YoY to &#8377;171 Cr with 5%+ margin expansion; PAT grew to &#8377;42 Cr underscoring continued profitability improvement\".",
+    "doc_id": "106509542",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Pine Labs expands its footprint in Sri Lanka by deploying an API-first Card Issuing and Processing Platform for Pan Asia Bank\".",
+    "doc_id": "106509705",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)-Analyst / Investor Meet Intimation",
+    "doc_id": "106512109",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513916",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106521754",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Investor Conference",
+    "doc_id": "106531507",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Pine Labs collaborates with OpenAI to engineer the era of Agentic Commerce in India\".",
+    "doc_id": "106539992",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541290",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Pine Labs awarded multi-year contracts by top 3 Indian OMCs for nationwide Digital Payments Platform Modernisation\".",
+    "doc_id": "106542310",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106572463",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106572467",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Certificate under SEBI (Depositories and Participants) Regulations, 2018'.",
+    "doc_id": "106581016",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Resignation — Resignation of Mr Navin Ashokkumar Chandani as President & Chief Business Officer Issuing of the company w.e.f. April 06, 2026.",
+    "doc_id": "106581031",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "News Verification — The Exchange has sought clarification from Pine Labs Limited with respect to recent news item captioned Karnataka Bank inks pact with Pine Labs for point-of-sale service. The response from the Company is awaited.",
+    "doc_id": "106596454",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "News Verification — The Exchange has sought clarification from Pine Labs Limited with respect to recent news item captioned Karnataka Bank inks pact with Pine Labs for point-of-sale service. The response from the Company is attached.",
+    "doc_id": "106596744",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600350",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Press Release — a press release dated April 25, 2026, titled \"Pine Labs acquires Shopflo to build India s leading unified commerce and payments platform\".",
+    "doc_id": "106600352",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Global fintech Pine Labs enters the Philippines market with GCash for Business as its first payments partner\".",
+    "doc_id": "106618202",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Pine Labs Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639525",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"As per enclosed file\".",
+    "doc_id": "106639848",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Update on Strike off of Mopay Services Private Limited.",
+    "doc_id": "106653539",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Investor and Analyst Day 2026",
+    "doc_id": "106653754",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Update on Acquisition'.",
+    "doc_id": "106660275",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"The AI Agent Can Now Pay. Pine Labs Launches P3P - India s First Agentic Payment Protocol Built on UPI\".",
+    "doc_id": "106660972",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106664258",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106680139",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Resignation — Resignation of Anand Raisinghani as Other of the company w.e.f. July 17, 2026.",
+    "doc_id": "106702146",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106702258",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Pine Labs Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713524",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Q1 FY27 Performance\".",
+    "doc_id": "106713540",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation of 28th Annual General Meeting of the Company'.",
+    "doc_id": "106749870",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Annual Report pursuant to Regulation 34(1) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106752347",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Communication to shareholders for weblink of the Annual Report for the FY 2025-26'.",
+    "doc_id": "106755708",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Pine Labs Appoints Jayaram Karthik as Chief Operations Officer\".",
+    "doc_id": "106765961",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Pine Labs to Deploy 10 Lakh Soundboxes Across India to Power Digital Commerce\".",
+    "doc_id": "106790536",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Pine Labs and Google Cloud Collaborate to Advance Agentic Commerce in India\".",
+    "doc_id": "106790973",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — a press release dated September 29, 2026, titled \"Pine Labs extends five-year technology partnership with Woolworths Group\".",
+    "doc_id": "106799581",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106823590",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Pine Labs Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834015",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Q2 FY27 Performance\".",
+    "doc_id": "106834029",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106878315",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pine Labs runs payment and commerce technology for merchants, banks and brands. Its larger segment, Digital Infrastructure and Transaction Platform (DITP), covers in-store POS terminals, the online payment gateway, flow-based services such as EMI/affordability, DCC and UPI, and fintech infrastructure such as bill payments (Setu); it made ₹532 Cr of the ₹806 Cr Q2 FY27 revenue (about 66%). The Issuing and Acquiring Platform (IAP) covers prepaid, gift-card and credit processing plus card distribution; it made ₹275 Cr (about 34%) and grew 31% year on year. International revenue is about 15% of the total across 22+ markets. Q2 FY27 adjusted EBITDA was ₹155 Cr, a 19% margin.",
+  "new": [
+   {
+    "name": "UPI MDR monetisation and 10 lakh soundbox rollout",
+    "kind": "technology",
+    "what": "NPCI has proposed a 0.4% merchant fee (MDR) on UPI payments above ₹2,000. Pine Labs processes about ₹20,000 Cr of UPI value a month on its terminals and has so far earned little from it. To capture UPI payments it currently misses at its own merchants, it has announced it will deploy 10 lakh soundboxes, charging per transaction rather than rent. The rollout of the MDR has been deferred pending regulatory clarity.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Soundbox plan announced 24 September 2026; MDR framework discussed in Q2 FY27 materials (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 68,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "believe we are on track to process ~₹33-34k Cr monthly GTV in FY28; ~10 lakh soundbox deployments over the medium term",
+     "market": "~₹20k Cr monthly UPI GTV; more than 65% of UPI GTV from transactions above ₹2,000"
+    },
+    "numbers_note": "The growth figure is the stated 68% CAGR of UPI GTV over two years. An analyst put the annual revenue range at ₹80-230 Cr and the CEO said 'the numbers are correct'. Management itself gave no revenue figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹80-230 Cr a year, the range the CEO confirmed, equals 2.7-7.7% of trailing sales of ₹2,988 Cr. Against sales that keep growing at 20%+ for three years, it falls to about 2-5%.",
+    "earnings_effect": "Described as a high-margin revenue stream that scales with volumes. The main added cost is salespeople, which the CEO calls more material than the soundbox capex.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Rollout has been deferred pending regulatory clarity, but our distribution, technology, and operations are ready to execute immediately once the final framework and implementation date are announced."
+     },
+     {
+      "doc": "T1",
+      "quote": "Jayant, the numbers are correct, but I am going to tell you a funny back story here."
+     },
+     {
+      "doc": "F051",
+      "quote": "today announced a strategic investment to deploy 10 lakh Soundboxes across India"
+     }
+    ],
+    "watch": "The MDR has no implementation date, and large merchants will negotiate the commercials, so the revenue may arrive late or smaller than the range."
+   },
+   {
+    "name": "Oil marketing company (OMC) payments and loyalty contracts",
+    "kind": "order",
+    "what": "Pine Labs won multi-year contracts from BPCL, HPCL and IOCL to deploy and run digital payments at fuel outlets. It plans about 125,000-130,000 terminals, of which about 90,000-100,000 have been rolled out. Revenue comes mainly from transactions rather than terminal rent. It also took over Indian Oil's loyalty programme for five years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Contracts announced 23 February 2026; rollout from Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 60,
+     "capex_cr": null,
+     "target": "about 125,000 to 130,000 terminals deployments",
+     "market": "50,000 pumps; the company states 50% market share in fuel retail outlets"
+    },
+    "numbers_note": "The order value is the Indian Oil loyalty contract only, stated as Rs.60-65 Cr over five years. The value of the payments contracts is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said the deal adds about 30-40 basis points to revenue growth, roughly ₹8-11 Cr on FY26 sales of ₹2,711 Cr. The loyalty contract is about ₹12-13 Cr a year.",
+    "earnings_effect": "Network and SIM upgrade costs for OMC sites raised Q1 FY27 connectivity costs. Revenue is flow-based.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "today announced that it has won multiple landmark contracts from three of the leading Oil and Marketing Companies (OMCs) in India"
+     },
+     {
+      "doc": "T3",
+      "quote": "it is Rs.60 Crores to Rs.65 Crores kind of a revenue business for a five-year period, where we are basically taking over the loyalty program out there."
+     },
+     {
+      "doc": "T3",
+      "quote": "I would say almost like 30 to 40 basis points would be because of this deal that we have already bagged."
+     }
+    ],
+    "watch": "Transaction volumes at remote fuel outlets have to ramp up before the contracts pay back the network costs."
+   },
+   {
+    "name": "International expansion (UAE, Philippines, Malaysia, Singapore, others)",
+    "kind": "geography",
+    "what": "Pine Labs is building payments businesses abroad, mostly as a software and processing provider. In the UAE it works for Emirates NBD and Wio Bank. In the Philippines it works for GCash, which was its entry partner in May 2026. In Malaysia it has close to 1 lakh POS and is the largest instalment-payments provider. It also launched POS in Singapore and has won airline and retail gift-card programmes.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Malaysia from about 2019-2020; UAE and Philippines added in 2026",
+    "numbers": {
+     "revenue_cr": 114,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 15,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I believe over the next year or two years, we should start seeing break even in those businesses",
+     "market": null
+    },
+    "numbers_note": "₹114 Cr and 21% growth are for Q1 FY27, when international was 16% of revenue. The share was 15% in Q2 FY27, and SEA revenue grew about 40% YoY.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "International is already 15% of revenue (FY26 and Q2 FY27). SEA is growing about 40%, but a Singapore distribution client exited in Q2.",
+    "earnings_effect": "Newer entities are loss-making. Their losses cannot offset India profits for tax, so the consolidated tax rate is lifted to about 37-48%. Mature markets such as Malaysia are said to be very profitable.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "During Q1, International revenue grew 21% YoY and contributed ~16% (~₹ 114 Cr) of the consolidated revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "in UAE, we are now starting to process 1 lakh transactions a day."
+     }
+    ],
+    "watch": "The new geographies still lose money, and growth dipped in Q2 when a large retailer left Singapore."
+   },
+   {
+    "name": "Credit card processing for banks and fintechs",
+    "kind": "business_line",
+    "what": "Pine Labs runs credit card issuing and acquiring processing for banks. One example is a full-stack credit card management system for Pan Asia Bank in Sri Lanka. Management says this business, rarely discussed separately, is now about Rs.100 Cr of yearly revenue across many countries.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not stated; the Pan Asia Bank win was announced 28 January 2026",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "full year (as stated in July 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "credit processing for banks & fintechs in 17+ markets"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹100 Cr is roughly 3.3% of trailing sales of ₹2,988 Cr. No growth target is given.",
+    "earnings_effect": "Not stated. Management says processing carries near-100% contribution margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "that business on a full year basis is almost now Rs.100 Crores of revenues purely on what we do on credit processing, both issuing and acquiring."
+     },
+     {
+      "doc": "F018",
+      "quote": "Pine Labs will deploy a full-stack Credit Card Management System for Pan Asia"
+     }
+    ],
+    "watch": "There is no separate disclosure, so its growth cannot be tracked."
+   },
+   {
+    "name": "Online payment gateway (Plural) and Shopflo checkout",
+    "kind": "product",
+    "what": "Pine Labs' online gateway now serves the top Q-commerce and e-commerce players, IRCTC, Lenskart and others. Online and bill payments have grown at about 50-60% a year. The Shopflo acquisition, completed June 2026, adds a checkout product for D2C merchants.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scaling over the last three to four years; Shopflo since 10 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Will it help us to deliver to, let us say, a 50% to 60% growth on the online side of the business? Absolutely.",
+     "market": null
+    },
+    "numbers_note": "Online payments GTV was ₹27k Cr in Q2 FY27. Online revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Growth of about 60% is stated, but no revenue base is given to size it.",
+    "earnings_effect": "Not stated. The CEO says there is no pricing pressure online.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have actually now grown that business almost by 60% on a year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "we now have the top four Q-commerce companies using our payment gateway for daily transactions."
+     }
+    ],
+    "watch": "Revenue is not disclosed, and Shopflo is described as immaterial to revenue."
+   },
+   {
+    "name": "Mid-market merchant segment",
+    "kind": "customer_class",
+    "what": "Beyond its large enterprise base, Pine Labs is pushing into mid-market merchants such as apparel brands, cafés, restaurants and duty-frees. It has added about 500-680 salespeople to win them. These merchants want integrated billing and payments and take flow-based services.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investment stepped up over FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "49% is growth in mid-market DCPs (Q2 FY27). Q1 materials cite 40% YoY mid-market revenue growth.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure for the segment is given.",
+    "earnings_effect": "Investment phase. The CEO says salespeople take about nine months to become productive, which weighed on H1 FY27 margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our Mid-market investments are delivering strong results, with DCPs growing 49% YoY & monetization deepening beyond subscriptions through higher flow-based revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have almost deployed close to about 100,000 terminals in the mid market segment."
+     }
+    ],
+    "watch": "The sales hiring has to turn into revenue within the nine months management expects."
+   },
+   {
+    "name": "Gaming and entertainment gift-card distribution",
+    "kind": "product",
+    "what": "Pine Labs added gaming gift cards to its distribution, naming Xbox, Roblox and Nintendo. It describes gaming as a new platform with better take rates, and says entertainment gifting GTV is up 4x. Roblox cards were sold through a third-party distributor and have been suspended.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the second half of this year we should be able to scale our gaming distribution when it comes to gift cards",
+     "market": "500 Mn+ active gamers base in India"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given.",
+    "earnings_effect": "Better take rates are stated. Distribution generally carries 30-40% contribution margin against near-100% for processing.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "We expanded gaming gift card solutions with onboarding brands like Xbox, Roblox, Nintendo to tap 500 Mn+ active gamers base in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Gaming is a new platform which has given us better take rates as well."
+     },
+     {
+      "doc": "P1",
+      "quote": "Pine Labs had immediately suspended sale of Roblox gift cards"
+     }
+    ],
+    "watch": "The Roblox suspension shows how much depends on formal agreements with the brands."
+   },
+   {
+    "name": "Employee benefits / tax-benefit card (Prism)",
+    "kind": "product",
+    "what": "This is a multi-wallet meal and expense card that lets employers offer tax-saving benefits, sold to corporates Pine Labs already serves. It was showcased at the Global Fintech Fest. Launch has repeatedly slipped: 'next few weeks' in May, 'by October' in July, and end-November to early December in the October call.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Planned since May 2026; launch targeted end-November/early December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "50m+ formal employees"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given.",
+    "earnings_effect": "Management said its accounting could shift contribution margin by 2-3%, or could be fully net-revenue at 75%+.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "By the end of November, we will have an employee tax benefit card out in the market"
+     },
+     {
+      "doc": "P1",
+      "quote": "Multi-wallet, compliant, widely accepted card on Pine Labs' acceptance and issuing network; employers offer tax benefits"
+     }
+    ],
+    "watch": "The launch date has slipped twice, and there is no revenue yet."
+   },
+   {
+    "name": "Bharat Yatra mobility (NCMC) card and digital mobility card",
+    "kind": "product",
+    "what": "Bharat Yatra is a national transit prepaid card sold mainly through Blinkit and Zepto. A digital mobility card, launched with a global tech player, makes the phone the ticket.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Publicised January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "50mn+ daily metro & bus commuters"
+    },
+    "numbers_note": "Monthly card distribution rose from about 15,000 (July 2026) to 25,000-30,000 (October 2026).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Card counts are given, but no revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we now distributed somewhere close to 25,000 to 30,000 cards on a monthly basis on the Bharat Yatra prepaid card, which is being used for daily transit."
+     },
+     {
+      "doc": "P1",
+      "quote": "Addresses India’s 50mn+ daily metro & bus commuters"
+     }
+    ],
+    "watch": "Revenue per card is unknown and likely small."
+   },
+   {
+    "name": "Data, marketing and underwriting services (GrowthHub/GrowthX, SignalIQ)",
+    "kind": "product",
+    "what": "Pine Labs now earns from merchant insights, marketing and advertising services, booked within flow-based income. SignalIQ is an AI credit-underwriting tool for lenders, signed with six banks and NBFCs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SignalIQ launched in Q4 FY26; data services growing over the last two years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The data related services marketing and advertising related revenues will continue to increase.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These services sit inside flow-based income, which grew about 25%. No separate figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So we built out an entire tech platform around what we call as growth hub and that revenue has now started to become fairly interesting for us"
+     },
+     {
+      "doc": "P1",
+      "quote": "Fintech Infrastructure continued to scale with transactions growing 33%+ YoY and SignalIQ now processing 125,000+ loans monthly."
+     }
+    ],
+    "watch": "No revenue disclosure yet."
+   },
+   {
+    "name": "Agentic commerce platform (P3P, OpenAI and Google Cloud tie-ups)",
+    "kind": "technology",
+    "what": "P3P is a UPI-based protocol that lets AI agents complete payments within rules the user sets. It is live with Vijay Sales and Gullak. The wider agentic commerce stack was demonstrated on Big Basket. Pine Labs plans to bundle software with payments.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "OpenAI tie-up February 2026; P3P launched 11 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated.",
+    "earnings_effect": "It adds to data, cloud and tech costs, which were ₹67 Cr in Q2 FY27, up 22% YoY.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "Today, Pine Labs, India’s leading merchant commerce platform, announces the Pine Labs Payment Protocol (P3P)"
+     },
+     {
+      "doc": "P1",
+      "quote": "significant software monetization bundled with payments; live transaction demonstrated on Big Basket at GFF"
+     }
+    ],
+    "watch": "Consumer willingness to let agents pay is unproven, as the CEO himself notes."
+   },
+   {
+    "name": "Cross-border import payments (PA-CB)",
+    "kind": "product",
+    "what": "Indian customers pay overseas sellers with local payment methods, and Pine Labs handles compliance, refunds and settlement. Its first UK customer is live.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Described as one of the company's highest-margin revenue streams.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Pine Labs is one of the few payment companies with this capability—and one of our highest-margin revenue streams"
+     },
+     {
+      "doc": "P2",
+      "quote": "Launched & Scaled PACB Import business."
+     }
+    ],
+    "watch": "Its size is undisclosed."
+   },
+   {
+    "name": "Stablecoin-backed prepaid card platform (international)",
+    "kind": "technology",
+    "what": "This is a backend that lets banks and fintechs outside India issue Visa or Mastercard prepaid cards funded from stablecoin wallets. Pine Labs would be paid per transaction.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Sales activity planned from about June 2026; showcased October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No client or revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Issuers and fintechs offer open-loop prepaid cards funded by any stablecoin wallet; merchants still settle in local currency."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are going to be starting in the next one month actually sales activities to get more clients on the stable coin backed prepaid platform for us."
+     }
+    ],
+    "watch": "No client has been announced."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-23",
+    "what": "Multi-year contracts to deploy and manage digital payments at fuel outlets (about 125,000-130,000 POS)",
+    "customer": "BPCL, HPCL, IOCL",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "today announced that it has won multiple landmark contracts from three of the leading Oil and Marketing Companies (OMCs) in India"
+   },
+   {
+    "date": null,
+    "what": "Five-year management of the Indian Oil Extra Power loyalty card, stated as Rs.60-65 Cr",
+    "customer": "Indian Oil",
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "it is Rs.60 Crores to Rs.65 Crores kind of a revenue business for a five-year period, where we are basically taking over the loyalty program out there."
+   },
+   {
+    "date": "2026-01-26",
+    "what": "Modernising merchant acquiring infrastructure",
+    "customer": "Wio Bank (UAE)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "today announced a strategic partnership with Wio Bank, the Middle East’s leading digital financial platform."
+   },
+   {
+    "date": "2026-01-28",
+    "what": "Full-stack credit card management system",
+    "customer": "Pan Asia Bank (Sri Lanka)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Pine Labs will deploy a full-stack Credit Card Management System for Pan Asia"
+   },
+   {
+    "date": "2026-05-12",
+    "what": "Entry into the Philippines as GCash for Business's payments partner",
+    "customer": "GCash",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "GCash for Business, backed by the largest cashless ecosystem in"
+   },
+   {
+    "date": "2026-09-29",
+    "what": "Five-year extension of the gift card technology partnership",
+    "customer": "Woolworths Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F053",
+    "quote": "today announced the extension of its technology partnership with Woolworths Group"
+   },
+   {
+    "date": null,
+    "what": "Gift card programme",
+    "customer": "British Airways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And we just signed British Airways when it comes to gift card program."
+   },
+   {
+    "date": null,
+    "what": "Processing for the largest organised restaurant chain in the US",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We signed up, as I told you, the biggest restaurant chain, organized restaurant chain for processing services in that market."
+   },
+   {
+    "date": null,
+    "what": "POS deployment across all Tanishq stores",
+    "customer": "Tanishq",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "through this Q2 we are now deployed all across all the stores of Tanishq."
+   },
+   {
+    "date": null,
+    "what": "Bill payments deal with a large consumer biller, going live in Q3 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "one of the largest billers, consumer billers in the country has signed up with Pine Labs."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-19",
+    "kind": "technology_tie_up",
+    "with": "OpenAI",
+    "what": "Embedding OpenAI models in the merchant platform",
+    "opens": "Agentic commerce",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "Pine Labs to embed OpenAI APIs models into the core of a global merchant ecosystem."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "technology_tie_up",
+    "with": "Google Cloud",
+    "what": "Collaboration on agentic commerce for Indian merchants",
+    "opens": "AI-agent-driven merchant sales",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "Pine Labs today announced a strategic collaboration with Google Cloud"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "acquisition",
+    "with": "Shopflo Technologies",
+    "what": "100% acquisition of an online checkout company",
+    "opens": "D2C checkout and conversion tools",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Consequent to completion of the acquisition, Shopflo has become a wholly owned subsidiary of the Company with effect from June 10, 2026."
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "acquisition",
+    "with": "Agya Technologies (NBFC-Account Aggregator)",
+    "what": "Setu raised its stake from 25.40% to 100%",
+    "opens": "A licensed account aggregator for data-based services",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "BTPL has completed the acquisition of 100% stake from existing 25.40% stake in Agya Technologies"
+   },
+   {
+    "date": "2026-01-26",
+    "kind": "partnership",
+    "with": "Wio Bank",
+    "what": "Merchant acquiring technology",
+    "opens": "UAE acquiring",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "today announced a strategic partnership with Wio Bank, the Middle East’s leading digital financial platform."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Emirates NBD",
+    "what": "Offline and online payments technology",
+    "opens": "UAE acquiring",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have partnered with Emirates NBD, and with Wio Bank"
+   },
+   {
+    "date": "2026-05-12",
+    "kind": "partnership",
+    "with": "GCash",
+    "what": "POS software, instalments and value-added services",
+    "opens": "The Philippines market",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "GCash for Business, backed by the largest cashless ecosystem in"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed global payments technology player",
+    "what": "Scaling Tap & Pay and UPI transactions",
+    "opens": "More mid-market acceptance",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "In Q2, we entered a new strategic partnership with a global payments technology player to scale Tap & Pay and UPI transactions"
+   },
+   {
+    "date": "2026-09-29",
+    "kind": "partnership",
+    "with": "Woolworths Group",
+    "what": "Five-year gift card technology extension",
+    "opens": "Continued anchor business in ANZ",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "today announced the extension of its technology partnership with Woolworths Group"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A proposed 0.4% MDR on UPI payments above ₹2,000; rollout deferred",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The MDR framework on UPI (P2M) creates meaningful upside for Pine Labs."
+   },
+   {
+    "condition": "Chip shortage forcing larger advance payments for devices and delaying deployments",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "you also are now having to pay almost 80% advance to lock-in prices given that chip shortages are there"
+   },
+   {
+    "condition": "Store payments shifting to UPI on screen-based terminals",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "75% to 77% of the transactions on our POS machine is now a UPI transaction."
+   },
+   {
+    "condition": "Electronics and mobile phone price increases weighing on EMI demand",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "You have to remember that this was also one of the quarters where in terms of electronics, mobile phones, there has been huge price ups in the markets."
+   },
+   {
+    "condition": "Budget changes favouring employee meal and expense cards",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We think what has come through in this budget gives a fillip to some of those services."
+   }
+  ],
+  "summary": "Most of Pine Labs' growth comes from extending an established platform rather than from wholly new businesses. Several new strands are visible: UPI monetisation through the proposed MDR and a 10 lakh soundbox rollout, large OMC fuel-outlet contracts, new countries (UAE, Philippines, Singapore), new prepaid uses (gaming, employee benefits, Bharat Yatra), and early agentic-commerce and stablecoin products. Two items carry stated numbers. International is already about 15% of revenue (₹114 Cr in Q1 FY27), and credit processing is about ₹100 Cr a year. The UPI MDR could add ₹80-230 Cr a year, a range the CEO confirmed as correct; that is roughly 3-8% of today's ₹2,988 Cr trailing sales, but it is not yet implemented. Most other products give no revenue figure and are likely small within three years. The near-term earnings effect is an investment phase: added salespeople, higher cloud and tech costs, and loss-making overseas entities that push the tax rate to 37-48%. Lower-margin card distribution has diluted contribution margin. Management still expects full-year adjusted EBITDA margin of 'at least' 21% and revenue growth above 23-23.5%. Still unproven: MDR timing and how much large merchants will pay, the slipping employee-benefits launch, and break-even in new geographies.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "symbol": "PANAMAPET",
+ "stamp": "3ca4775ca2a264feac11478fd7b4086d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:38",
+ "usage": {
+  "input": 88407,
+  "output": 3729,
+  "seconds": 31
+ },
+ "cost_usd": 0.42820800000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5055.0,
+   "sales_prev_ttm_cr": 2889.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1722.0,
+   "sales_growth_latest_quarter": 1.2276843467011642,
+   "opm_pct": 17.0,
+   "industry": "Lubricants",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 1033
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Panama Petrochem Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436639",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Announcement Under Regulation 30'.",
+    "doc_id": "106461147",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Panama Petrochem Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527825",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Panama Petrochem Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646704",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 29, 2026.",
+    "doc_id": "106646780",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106684398",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106687302",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Announcement under Regulation 30'.",
+    "doc_id": "106687391",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106699791",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709458",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106713338",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106715079",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Panama Petrochem Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738465",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Panama Petrochem Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843807",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 03, 2026.",
+    "doc_id": "106877496",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106880092",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Buyback — Buyback",
+    "doc_id": "106880093",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Buyback — Buyback",
+    "doc_id": "106880227",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Buyback — Buyback",
+    "doc_id": "106881136",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Panama Petrochem makes speciality petroleum products. Its key products are liquid paraffin oil (white oil), petroleum jelly and transformer oil, sold to businesses that make printing ink, textiles, rubber and tyres, pharmaceuticals, cosmetics and electrical transformers. Products under the 'Panoil' brand made up 99.19% of standalone sales in FY2025-26 and wax made up 0.81%; exports were 35.69% of standalone turnover. There are five Indian plants plus a wholly owned plant in Ras Al Khaimah, UAE (Panol Industries RMC FZE), whose sales of ₹1,102.45 crore were about 36% of consolidated revenue of ₹3,064.26 crore in FY2025-26.",
+  "new": [
+   {
+    "name": "New export-oriented (EOU) units at Ambernath, Maharashtra",
+    "kind": "capacity",
+    "what": "The company bought land at Lodha Industrial and Logistic Park II in Ambernath, Thane district. In December 2025 it received Development Commissioner approval to set up an Export Oriented Unit there. It received a factory licence in July 2026 and began commercial operations at the new units on 6 July 2026. This adds capacity for the same speciality petroleum products, under an export-oriented status.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Conveyance deed referred to as dated December 14, 2023; EOU approval intimated December 4, 2025; commercial operations commenced July 6, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no capacity, capex or revenue figure for the Ambernath units. The ₹41.59 crore paid for office premises at Khar (F008) is separate and is not plant capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, revenue or target is stated for the new units. Their contribution cannot be sized against trailing four-quarter sales of ₹5,055 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "approval from the Development Commissioner for setting up of a EOU Unit at Plot No. B6,"
+     },
+     {
+      "doc": "F007",
+      "quote": "you that the Company has commenced the commercial operations at its new units located at"
+     },
+     {
+      "doc": "R1",
+      "quote": "Plot No. B5 and B6, Lodha Industrial and Logistic Park II, Ambernath, District-Thane -421306."
+     }
+    ],
+    "watch": "Sales jumped to ₹1,722 crore in the September 2026 quarter (+122.8% year on year), but no document attributes this to Ambernath. Utilisation and margins of the new units are undisclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Feedstock (base oil and crude-linked) costs are volatile because of developments in West Asia, which pressures margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Feedstock costs remained volatile due to developments in global energy"
+   },
+   {
+    "condition": "The rupee is volatile. Management lists currency fluctuation as a threat, and the company's foreign-exchange outflow (₹1,265.64 crore) exceeds its inflow (₹700.24 crore).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Fluctuation in currency rate."
+   },
+   {
+    "condition": "Demand for speciality and value-added petroleum products is rising from end-markets such as tyres, personal care, pharma and power.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Rising demand for specialty products."
+   },
+   {
+    "condition": "Changes in government policy on base oil imports could hurt the company, although management calls extreme changes remote.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Changes in Government policies, especially regarding import"
+   },
+   {
+    "condition": "Global tariff measures, driven mainly by the United States, are disrupting trade and supply chains.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Tariff-related measures intensified, primarily driven by"
+   }
+  ],
+  "summary": "Little is genuinely new at Panama Petrochem. The one clear new item is the export-oriented plant at Ambernath, which began commercial operations on 6 July 2026; it makes the same speciality petroleum products and adds capacity. The documents give no capacity, capex or revenue figure for it, so its possible share of sales cannot be sized. Reported sales have risen sharply: ₹5,055 crore in the last four quarters against ₹2,889 crore in the four before, and the latest quarter is up 122.8%. None of the documents explains what drove this, so it cannot be credited to Ambernath or to any new product. Other recent events are not new businesses: the purchase of Mumbai office premises for ₹41.59 crore and a share buyback announced in December 2026, whose details are not in the documents. Industry conditions are mixed, with volatile feedstock costs and a volatile rupee against rising demand for speciality products.",
+  "nothing_new_because": null
+ }
+}

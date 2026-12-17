@@ -1,0 +1,525 @@
+{
+ "symbol": "SPECTRUM",
+ "stamp": "1a4c5bd978f63cf877d63c8f22bc0e9b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:53",
+ "usage": {
+  "input": 93882,
+  "output": 9740,
+  "seconds": 75
+ },
+ "cost_usd": 0.570328,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 676.0,
+   "sales_prev_ttm_cr": 443.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 198.0,
+   "sales_growth_latest_quarter": 0.6779661016949152,
+   "opm_pct": 19.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 795
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 14, 2025.",
+    "doc_id": "106445962",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106445982",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Spectrum Electrical Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106446142",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Updates — Submission of financial results for the quarter and half year ended September 30, 2025 in Searchable Format'.",
+    "doc_id": "106467659",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Spectrum Electrical Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505203",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519991",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — the Acquisition of 100% Stake in Alric Electric Private Limited (Target Company).",
+    "doc_id": "106551809",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — '''Compliance of Regulation 31 (4) of SEBI SAST Regulations.",
+    "doc_id": "106580396",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Execution of Memorandum of Understanding (MOU) with the Government of Maharashtra.'.",
+    "doc_id": "106611887",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Spectrum Electrical Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642312",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106642316",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106642398",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106710380",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Spectrum Electrical Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742970",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106742976",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates regarding reappointment of Internal Auditor and Cost Auditor of the Company.",
+    "doc_id": "106743131",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Spectrum Electrical Industries Limited Receipt of In-Principle Approval from the Stock Exchanges for Preferential Issue.",
+    "doc_id": "106763153",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106769976",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 20, 2026.",
+    "doc_id": "106785628",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787924",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — receipt of Listing Approval from the Stock Exchanges.",
+    "doc_id": "106805651",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106808838",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates - Regarding appointment of Chief People Officer and Head - CSR",
+    "doc_id": "106845483",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 07, 2026.",
+    "doc_id": "106852340",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Spectrum Electrical Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852356",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Spectrum Electrical Industries is a B2B/OEM contract manufacturer from Jalgaon, Maharashtra, with plants at Jalgaon, Nashik and Bengaluru. It supplies the electrical and LV switchgear industry with electroplated and surface-finished parts, precision metal stampings, engineering-plastic mouldings, tools and moulds, metal enclosures, distribution boards, control panels and EV chargers. It says a substantial share of revenue comes from a limited number of multinational customers. FY2025-26 consolidated revenue was ₹525.94 crore and PAT was ₹44.48 crore. Sales for the last four quarters reached ₹676 crore. The documents give no split of sales by segment.",
+  "new": [
+   {
+    "name": "Alric Electric – own market-facing electrical brand (acquisition)",
+    "kind": "acquisition",
+    "what": "In March 2026 Spectrum bought 100% of Alric Electric Pvt. Ltd. and formally launched it as a premium, market-facing brand. Alric sells MCBs, RCCBs, distribution boards, wiring devices and wiring accessories. Spectrum's business until now has been contract manufacturing for OEMs, so this is its first step into selling under its own brand through channels. Alric is also a customer of Spectrum: in FY26 Spectrum sold ₹12.47 crore of goods to it and bought ₹8.66 crore from it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition completed 6 March 2026; brand formally launched March 2026",
+    "numbers": {
+     "revenue_cr": 70.81,
+     "revenue_period": "FY2025-26 (Alric's full-year turnover per Form AOC-1; consolidated only from 6 March 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scale Alric: establish the brand in a market of established incumbents — expanding the product portfolio, building channel depth and product availability",
+     "market": null
+    },
+    "numbers_note": "Turnover of ₹70,81,33,134 and PAT of ₹1,78,81,638 (about ₹1.79 crore) are taken from Form AOC-1. The acquisition price was ₹1.11 crore (F007). Part of Alric's sales is linked to intercompany trade with Spectrum (₹12.47 crore sold to Alric in FY26). The annual report says Alric qualifies as a material subsidiary for FY2026-27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Alric's FY26 turnover of ₹70.81 crore is about 10% of trailing sales of ₹676 crore even before any growth. Intercompany eliminations reduce its net contribution, and no target figure is given.",
+    "earnings_effect": "Alric's FY26 PAT of about ₹1.79 crore on ₹70.81 crore of turnover is a net margin of roughly 2.5%, against 8.46% for the consolidated company, so it currently dilutes margins. Management describes brand-building as slow and requiring investment.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "FY 2025–26 also marked the acquisition & subsequent formal launch of Alric Electric Pvt. Ltd. in March 2026, establishing a distinct market facing electrical products business within the wider Spectrum enterprise."
+     },
+     {
+      "doc": "R1",
+      "quote": "Alric’s product architecture introduced in FY 2025–26 spans protection devices including MCBs and RCCBs, distribution boards, wiring devices and wiring accessories, with further product families planned."
+     },
+     {
+      "doc": "R1",
+      "quote": "Alric is a customer of Spectrum; Spectrum is the manufacturing and engineering platform on which Alric builds its product ambitions."
+     }
+    ],
+    "watch": "Building a branded business against established incumbents is unproven for an OEM supplier, and Alric's thin margin and intercompany sales may make its real stand-alone contribution smaller than its turnover suggests."
+   },
+   {
+    "name": "Integrated copper route (forging to silver plating) and silver-graphite line",
+    "kind": "capacity",
+    "what": "Spectrum has built an in-house chain for current-carrying copper parts: forging, precision machining, brazing, welding and silver plating. This lets it deliver a finished copper component without outsourcing any step. It also cites a silver-graphite manufacturing line that it calls the first of its kind in India. The aim is higher-value electromechanical assemblies for LV switchgear OEMs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Built during FY2025-26; status given as commissioning",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Move copper processing, critical welding, EMS and data-centre-related ODM initiatives from capability creation towards commercial execution and scale.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, order or target figures for the copper route.",
+    "earnings_effect": "Not stated. It is described as higher-value work.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Copper forging, precision machining, precision brazing and welding and silver plating together create an integrated route to a customer-ready precision component."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our silver-graphite manufacturing line first in of its kind in the country."
+     }
+    ],
+    "watch": "The line is still being commissioned and no customer orders or revenue have been disclosed."
+   },
+   {
+    "name": "Critical welding for air circuit breaker (ACB) mechanisms",
+    "kind": "technology",
+    "what": "Spectrum has commissioned specialised precision welding for ACB mechanisms. In this safety-critical application, suppliers are qualified slowly and changed rarely, so winning qualification can mean sticky, higher-value business with switchgear OEMs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Established during FY2025-26; status given as commissioned",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "High tech critical welding for precision ACB mechanisms extends Spectrum into specialised applications where precision, process control and repeatability are decisive"
+     }
+    ],
+    "watch": "Customer qualification in safety-critical parts is slow, so revenue timing is uncertain."
+   },
+   {
+    "name": "Electronic Manufacturing Services (EMS)",
+    "kind": "business_line",
+    "what": "Spectrum plans an EMS unit of about 40,000 sq. ft. with an investment of about ₹20 crore. It would make electronic components, sub-assemblies and higher-value electronic products, which takes the company beyond metals and plastics. The company links the project to the government's Electronics Components Manufacturing Scheme.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Groundwork laid in FY2025-26; execution in FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "Commercialisation and ramp-up are expected to progress through the year ahead.",
+     "market": "India’s electronics manufacturing requirement is growing faster than domestic capacity can absorb it"
+    },
+    "numbers_note": "The annual report labels the status 'Project Conceived' in one section, while the CMD's letter says the project is moving to 'an advanced stage of execution in FY2026–27'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹20 crore capex is stated. No revenue target or customer is given, so the size of the business cannot be judged.",
+    "earnings_effect": "Not stated. It is in its investment phase.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The EMS project envisages an investment of approximately ₹20 crore & around 40,000 sq.ft. of dedicated infrastructure."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our Electronic Manufacturing Services project is moving from conception to an advanced stage of execution in FY2026–27."
+     }
+    ],
+    "watch": "EMS is a new technology area for the company, with no disclosed customers, and is a competitive, low-margin field."
+   },
+   {
+    "name": "Data-centre components and solutions via ODM",
+    "kind": "business_line",
+    "what": "Spectrum is setting aside about 1 lakh sq. ft. to design and make data-centre critical components, sub-systems and customised solutions. It would work with global OEM partners on an ODM basis, meaning it carries a product from concept through design to finished product rather than building to a customer's drawing. This is both a new end-market and a new business model for the company.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Activity commencing in FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only floor space (about 1 lakh sq. ft.) is stated. No revenue, orders or partners are named.",
+    "earnings_effect": "Not stated. It is described as more specialised and technology-intensive.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Approximately 1 lakh sq. ft. is being allocated to this opportunity."
+     },
+     {
+      "doc": "R1",
+      "quote": "In parallel, Spectrum is allocating approximately 1 lakh sq. ft. of infrastructure to develop technology-critical data-centre components, sub-systems and customised product solutions through deeper collaboration with global OEM partners."
+     }
+    ],
+    "watch": "No OEM partner, order or design win has been disclosed, so this remains an intention."
+   },
+   {
+    "name": "New ~3 lakh sq. ft. Jalgaon smart facility, Nashik/Bengaluru expansion and ₹110 crore Maharashtra investment",
+    "kind": "capacity",
+    "what": "The company is building an integrated smart manufacturing facility of about 3 lakh sq. ft. at Jalgaon and has commissioned new infrastructure at Nashik and Bengaluru. In May 2026 it signed an MoU with the Government of Maharashtra for a proposed ₹110 crore expansion. After FY26 it also raised about ₹325 crore through a preferential issue of shares and warrants, which it says will strengthen its capital structure by reducing debt.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY2025-26 onward; MoU signed 6 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110,
+     "target": "Commission and ramp up the infrastructure created during FY 2025–26, with emphasis on utilisation, productivity, quality, delivery and capital efficiency.",
+     "market": null
+    },
+    "numbers_note": "The ₹110 crore is a proposed investment under the MoU (F009). The ₹325 crore preferential issue is described as aimed mainly at reducing debt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue capacity is stated for the new floor space.",
+    "earnings_effect": "Not stated. Management stresses converting capacity into utilisation and stronger returns.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The development of a new integrated smart manufacturing facility of approximately 3 lakh sq. ft. at the mother location, Jalgaon together with new and expanded infrastructure at Nashik and Bengaluru, represents a significant step in preparing the operating platform for the next phase."
+     },
+     {
+      "doc": "F009",
+      "quote": "for the purpose of a proposed expansion investment of ₹ 110 crore in the State of Maharashtra."
+     }
+    ],
+    "watch": "Capacity has been built ahead of demand, so returns depend on filling it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-06",
+    "kind": "acquisition",
+    "with": "Alric Electric Private Limited",
+    "what": "Acquired 10,000 equity shares (100%) from existing shareholders",
+    "opens": "An own-brand, market-facing business in MCBs, RCCBs, distribution boards and wiring devices",
+    "value_cr": 1.11,
+    "doc": "F007",
+    "quote": "Rs.1,11,00,000/- (Rupees One Crore Eleven Lakhs Only)"
+   },
+   {
+    "date": "2026-05-06",
+    "kind": "mou",
+    "with": "Department of Industries, Government of Maharashtra",
+    "what": "MoU for a proposed expansion investment, with state facilitation of approvals and incentives",
+    "opens": "Additional capacity in Maharashtra with possible fiscal incentives",
+    "value_cr": 110,
+    "doc": "F009",
+    "quote": "The Government of Maharashtra will facilitate the Company in obtaining necessary permissions, registrations, approvals, clearances, fiscal incentives, etc., from the concerned State departments"
+   },
+   {
+    "date": "2026-09-22",
+    "kind": "mou",
+    "with": "Government of Maharashtra",
+    "what": "PPP to develop and upgrade the Government ITI (Boys) at Jalgaon as a CSR initiative",
+    "opens": "A skilled-labour pipeline. This is a CSR initiative, not a revenue line.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "the Company will contribute towards the development and upgradation of infrastructure, training facilities, equipment, and other activities aimed at strengthening vocational education and skill development at the ITI as part of its Corporate Social Responsibility ('CSR') initiatives."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A government scheme supports domestic electronic component manufacturing, the segment the EMS project targets",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Electronics Components Manufacturing Scheme, launched in 2025, is directed at building domestic capability in electronic components, sub-assemblies and related inputs."
+   },
+   {
+    "condition": "Demand for electronics manufacturing in India is outpacing domestic capacity",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s electronics manufacturing requirement is growing faster than domestic capacity can absorb it"
+   },
+   {
+    "condition": "Investment in transmission, renewables and industrial infrastructure supports demand for electrical equipment",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "continued investment in transmission, renewable energy and industrial infrastructure strengthens the ecosystem in which the Company’s"
+   },
+   {
+    "condition": "Volatile input costs and currency, plus execution risk on a large capital programme",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "We also closely monitor volatility in input costs and foreign currency, execution risks associated with a capital programme of this scale"
+   }
+  ],
+  "summary": "The documents provided are the FY2025-26 annual report and a year of exchange filings; there are no call transcripts or presentations. The biggest new thing is Alric Electric, a branded MCB, RCCB, distribution-board and wiring-device business bought for ₹1.11 crore and launched in March 2026. Alric turned over ₹70.81 crore in FY26, which is about 10% of trailing sales of ₹676 crore, so it could plausibly be 10-25% of sales, though part of its trade is with Spectrum itself. At roughly 2.5% net margin against the group's 8.46%, Alric currently dilutes margins. Spectrum is also building new capabilities that are not yet earning revenue: an integrated copper forging-to-silver-plating route, critical ACB welding, a ₹20 crore EMS unit and a 1 lakh sq. ft. data-centre ODM platform. It is adding a ~3 lakh sq. ft. Jalgaon facility and has signed a ₹110 crore expansion MoU, funded partly by a roughly ₹325 crore preferential raise aimed mainly at cutting debt. Sales grew strongly (latest quarter +67.8%), but the documents do not attribute that growth to any of these new initiatives. No orders, order book or revenue targets are disclosed for any of the new platforms, so their size and margin effect remain unproven.",
+  "nothing_new_because": null
+ }
+}

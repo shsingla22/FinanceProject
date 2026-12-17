@@ -1,0 +1,553 @@
+{
+ "symbol": "CCL",
+ "stamp": "dfc18ffad7c64dfc8b7c965669a39cf7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:44",
+ "usage": {
+  "input": 103444,
+  "output": 11513,
+  "seconds": 93
+ },
+ "cost_usd": 0.644036,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4686.0,
+   "sales_prev_ttm_cr": 3777.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1211.0,
+   "sales_growth_latest_quarter": 0.07453416149068315,
+   "opm_pct": 18.0,
+   "industry": "Tea & Coffee",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 491
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823678",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717023",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617025",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526119",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434476",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Appointment of Mr Srinivas Atla as Chief Human Resources Officer of the company w.e.f. November 13, 2025.",
+    "doc_id": "106442943",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Board meeting held on January 12, 2026.",
+    "doc_id": "106494520",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — CCL Products (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520391",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Resignation — Resignation of Mr Thirumala Prasad Rajanandam as Deputy General Manager Commercial of theCompany, who is a Senior Managerial Personnel of the company w.e.f. with effect from the closing business hours of March 18, 2026 vide his letter dated March 06, 2026.",
+    "doc_id": "106560606",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — CCL Products (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613180",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — the recommendation of final dividend of Rs. 3/- for the FY 25-26.",
+    "doc_id": "106613531",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — changes in the structure of Senior Management Personnel",
+    "doc_id": "106613541",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company, at their just concluded meeting, have decided on the following matters: 1. Approved the un-audited standalone & consolidated financial results for the quarter ended June 30, 2026, as recommended by the Audit Committee and reviewed by the Statutory Auditors. 2. Resolved to hold the 65th Annual General Meeting (AGM) of the Company on September 08, 2026 at 10:00",
+    "doc_id": "106712395",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712458",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — the link of the recording of the 65th Annual General Meeting",
+    "doc_id": "106774831",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — CCL Products (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106819267",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106819268",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106820130",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106820136",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106862838",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106862853",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CCL Products makes instant coffee (spray-dried, freeze-dried and small packs) and sells it mainly to other coffee brands and private labels around the world, on a cost-plus basis. It has plants in India and Vietnam with about 77,000 tonnes of capacity, running at about 70% utilisation. FY26 turnover was ₹4,466 crore. The domestic business was about ₹650 crore of that, roughly 15% of sales, and about ₹440 crore of it was the company's own Continental brand, roughly 10% of sales. The rest of the domestic business is bulk and private label. Exports make up the large majority of sales, and management says about 70% of export sales are on FOB terms. The company also owns the Percol coffee brand in the UK.",
+  "new": [
+   {
+    "name": "Continental branded coffee in India",
+    "kind": "business_line",
+    "what": "The company's own consumer coffee brand in India has grown into a business of about ₹440 crore a year. Management calls it the number 3 brand nationally, with double-digit shares at Reliance, DMart and on e-commerce, and close to double digits on quick commerce. It began in the South and is now pushing into the North and West mainly through online channels, with direct distribution to about 140,000 outlets. It moves the company from pure B2B supply toward a consumer (FMCG) business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over the last 6 to 7 years; growing 40–50% in value in FY26 and about 25% (by volume) in FY27.",
+    "numbers": {
+     "revenue_cr": 440,
+     "revenue_period": "FY26 (Q2 FY27 about ₹140 crore)",
+     "share_of_sales_pct": 9.9,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are looking at anything between INR550 crores, INR600 crores of only branded play (FY27); would love to double it every 3 years",
+     "market": "Category in-home volume growing low single digits; growth comes from market share gains"
+    },
+    "numbers_note": "Share of sales is computed as ₹440 crore against FY26 turnover of ₹4,465.8 crore. The 25% growth is the current Q2 FY27 rate, which management says is volume-backed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY27 guide of about ₹550 crore is about 11.7% of trailing sales of ₹4,686 crore. Management's aim to double the business every three years would keep it in the 10–25% band even as total sales grow.",
+    "earnings_effect": "Lower margin than the company as a whole. Management deliberately holds the brand at about a 4–6% EBITDA margin and ploughs extra profit back into marketing and new categories for the next 3–4 years.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The domestic business has achieved a gross turnover of INR650 crores, approximately out of which the brand sales were around about INR440 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are looking at anything between INR550 crores, INR600 crores of only branded play."
+     },
+     {
+      "doc": "T3",
+      "quote": "As far as the profitability, I already mentioned that we probably are at around 4%, 5% EBITDA level."
+     }
+    ],
+    "watch": "The business depends on heavy marketing spend in a market where competitors are pushing hard on price, and it is held at thin margins on purpose."
+   },
+   {
+    "name": "New capacity: 16,000 t freeze-dried in Vietnam and 16,000 t spray-dried in India",
+    "kind": "capacity",
+    "what": "In the last expansion the company roughly doubled capacity, adding about 35,000 tonnes in subsidiaries. This included 16,000 tonnes of freeze-dried capacity in Vietnam and 16,000 tonnes of spray-dried capacity in India (Tirupati). The full Vietnam freeze-dried capacity was running from Q2 FY26, and this drove the jump in EBITDA per kg to about ₹135–140. Freeze-dried utilisation is now ahead of the average, and management says it may be near full in 1 to 1.5 years.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Vietnam freeze-dried capacity fully in play from Q2 FY26; new units were at 15–20% utilisation in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "15% volume growth and similar EBITDA growth for FY27; next 3-4 years around 15% volume growth",
+     "market": "Single-digit (about 10–11%) share of the global outsourced instant coffee market at 77,000 t; 12–13% at peak utilisation"
+    },
+    "numbers_note": "The documents give no revenue split by plant. The capex for this round is not restated, though management said a comparable 6,000 t freeze-dried line cost about ₹500 crore last time.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The new units are about half of the 77,000 t total. The old capacity was already fully used, and management says the majority of future growth will come from the subsidiaries that hold the new plants.",
+    "earnings_effect": "Higher margin. As a rule of thumb, freeze-dried earns 30–40% more EBITDA per kg than spray-dried. Management now says the mix benefit is in the base, so EBITDA per kg should stay at about ₹135–140.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Now if you know in India also, we had increased 16,000 tons of SD and Vietnam also 16,000 tons of FD."
+     },
+     {
+      "doc": "T1",
+      "quote": "largely also because by this time last year, second quarter onwards, the full Vietnam FD capacity was in play."
+     },
+     {
+      "doc": "T2",
+      "quote": "generally, a freeze-dried would earn you anywhere between 30% to 40% more EBITDA than spray-dried as a thumb rule."
+     }
+    ],
+    "watch": "Freeze-dried capacity may fill within 1 to 1.5 years. More growth would then need a new line of about 6,000 t (about ₹500 crore, no decision yet) or a lower-margin third-party tie-up."
+   },
+   {
+    "name": "International consumer brands (Percol UK, US launch of London Blend/Perk Up, Nepal, Vietnam, Middle East)",
+    "kind": "geography",
+    "what": "Percol, the UK brand acquired earlier along with London Blend and Perk Up, now sells about ₹25–30 crore a year. The company has finalised deals with US chains to launch one or two of the acquired brands. It has officially launched its brand in Nepal and is preparing test marketing in Vietnam and talks with distributors in the Middle East. Taken together, the international consumer business is about ₹30 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Percol acquired earlier; US deals and the Nepal launch were reported in the Q2 FY27 call (October 2026).",
+    "numbers": {
+     "revenue_cr": 30,
+     "revenue_period": "FY27 expected (Percol ₹25–30 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we probably are looking to kind of get to INR100 crores within 2 years or 3 years or so (UK)",
+     "market": null
+    },
+    "numbers_note": "Management said to take the total international branded business at 'around INR30 crores'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A ₹100 crore target for the UK alone is about 2.1% of trailing sales of ₹4,686 crore, and the other markets are only at the seeding stage.",
+    "earnings_effect": "Loss-making for now. Management cites about ₹1–2 crore of annual loss and hopes for profit from next year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As of now, we are looking at a similar kind of a number between INR25 crores, INR30 crores that we will end this year at."
+     },
+     {
+      "doc": "T1",
+      "quote": "So 1 or 2 brands very soon, we have finalized the deals with a couple of chains in the U.S. market for 1 or 2 of these brands."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have officially launched our brand in the Nepal market."
+     }
+    ],
+    "watch": "Building brands abroad is costly and slow. Management itself expects some markets to fail."
+   },
+   {
+    "name": "Domestic private label and bulk B2B",
+    "kind": "customer_class",
+    "what": "The company set up a separate team to supply Indian private labels and other B2B buyers. It says it now makes about 80% of India's private-label instant coffee, and it added 2–3 private labels in a six-month period in FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Highlighted in the Q2 FY26 call (November 2025).",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "H1 FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Derived by management as domestic sales of ₹310 crore minus branded sales of ₹210 crore in H1 FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About ₹100 crore in a half year is around 4% of sales, but no target is given.",
+    "earnings_effect": "Lower gross margin but higher net margin than the brand business, because it carries no marketing spend.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Today, as we speak, almost 80% of the private label that we are doing in India -- 80% of private label in India, we are doing."
+     },
+     {
+      "doc": "T5",
+      "quote": "So if you remove INR210 crores, almost INR100 crores is B2B, which is both bulk and private label, right?"
+     }
+    ],
+    "watch": "Private-label contracts can be won and lost quickly."
+   },
+   {
+    "name": "Malgudi traditional snacks",
+    "kind": "product",
+    "what": "This is a first move beyond coffee into South Indian snacks (chegodi, murukku, banana chips) under the Malgudi brand. It began as a 100–150 store pilot in Hyderabad, was widened in July 2026, and more products are being added. It is part of the stated aim to become an FMCG company. An earlier plant-based meat venture was shut down.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Micro-launch around February 2026; broader launch late July 2026.",
+    "numbers": {
+     "revenue_cr": 2,
+     "revenue_period": "FY27 expected",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maybe a couple of crores is what we are looking to right now build this year",
+     "market": null
+    },
+    "numbers_note": "'A couple of crores' is taken as about ₹2 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹2 crore expected this year against ₹4,686 crore of sales, and management will only scale up next year if test results hold.",
+    "earnings_effect": "Investment phase, funded from the branded business; no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we added one more product, which is banana chips to the portfolio, and we're adding a couple of more by this quarter end as well."
+     },
+     {
+      "doc": "T2",
+      "quote": "Maybe a couple of crores is what we are looking to right now build this year, considering we are still keeping it focused into some areas."
+     }
+    ],
+    "watch": "The product is still in test market, and the company's earlier non-coffee venture (plant-based meat) was closed."
+   },
+   {
+    "name": "Tea under Continental (institutional tea and consumer iced tea)",
+    "kind": "product",
+    "what": "The company supplies tea to vending clients and has launched iced tea and a Continental tea offering for consumers. It reports good early offtake where the Continental brand is strong.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mentioned from November 2025; response updated in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And on the Continental, if you remember, we had spoken about the tea segment that we are getting into."
+     },
+     {
+      "doc": "T5",
+      "quote": "So there is these things like tea in the institutional segment, iced tea for the consumers."
+     }
+    ],
+    "watch": "Management says it will wait for proven offtake before expanding the tea range."
+   },
+   {
+    "name": "Far East customers",
+    "kind": "geography",
+    "what": "Two years ago the company began 'seeding' the Far East, which had been a weak region for it. It now says it is getting many new B2B clients there.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Seeding began about two years before October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are getting a lot of new clients from that market as well."
+     }
+    ],
+    "watch": "The size of this business is not disclosed."
+   },
+   {
+    "name": "Instant cold brew and specialty instant coffee",
+    "kind": "product",
+    "what": "The company developed an instant cold brew coffee, which management says is selling well. It is also experimenting with bringing specialty coffee and micro-ground formats into instant coffee for B2B clients.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; discussed in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Management says premium and value-added products earn better margins; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Then things like instant cold brew, which was like unheard of phenomena, we developed it and that is going handsomely for us."
+     }
+    ],
+    "watch": "No sales are disclosed, so the scale cannot be judged."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-06",
+    "kind": "partnership",
+    "with": "Mukkonda Renewables (26% stake)",
+    "what": "Equity stake in a hybrid renewable power project",
+    "opens": "Green power for 50–60% of the company's energy needs within 12–18 months, with some saving in operating cost",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "And almost 50% to 60% of our energy requirements will be suffice to this arrangement."
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "partnership",
+    "with": "Unnamed US retail chains",
+    "what": "Deals to list one or two of the acquired brands (London Blend, Perk Up) in the US",
+    "opens": "First own-brand coffee sales in the US",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So 1 or 2 brands very soon, we have finalized the deals with a couple of chains in the U.S. market for 1 or 2 of these brands."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Green coffee prices have fallen and are range-bound at US$3,400–3,800 per tonne. This lowers value growth but brings back medium- and long-term contracts and frees up working capital.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As far as the green coffee prices are concerned, while it is still fluctuating, but has been range bound in the region of USD3,400 to USD3,800 per ton."
+   },
+   {
+    "condition": "Global demand is shifting toward premium freeze-dried coffee.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The FD demand in the world market has been better than the SD demand."
+   },
+   {
+    "condition": "Freight, insurance and fuel costs are higher after the Middle East crisis. Most of this is passed on, but CIF contracts already signed absorb the increase.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And the third thing is that there has been a bit of increase in the freight and fuel cost that has also contributed to this."
+   },
+   {
+    "condition": "Smaller rupee depreciation than last year has reduced forex gains (about ₹11 crore in H1 FY27 versus about ₹40 crore a year earlier, per an analyst).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "because last year, there was a little higher depreciation than what it has happened this year for rupee."
+   },
+   {
+    "condition": "High US tariffs on India. The company has offset these by supplying US customers from Vietnam.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "India is at high tariff levels."
+   }
+  ],
+  "summary": "Most of what is new at CCL builds on its existing B2B instant coffee business. The biggest new element, the doubled capacity, especially 16,000 tonnes of freeze-dried capacity in Vietnam, is already in the numbers. It lifted EBITDA per kg to about ₹135–140, and management now says that mix benefit is in the base, so EBITDA should grow in line with roughly 15% volume growth. The genuinely different business is the Continental consumer brand in India: about ₹440 crore in FY26 (about 10% of sales), guided to about ₹550 crore in FY27 and aimed to double every three years, which would keep it at 10–25% of sales. It runs at only about 4–6% EBITDA margin because profits are reinvested. Newer bets are still small: international brands at about ₹30 crore and loss-making, with a ₹100 crore UK target and fresh launches in the US and Nepal; Malgudi snacks at about ₹2 crore; and tea. Freeze-dried capacity may be full within 1 to 1.5 years. Management expects to decide by Q4 FY27 or Q1 FY28 between a new line of about 6,000 t (about ₹500 crore) and a lower-margin strategic tie-up; no step has been taken yet. No large orders or order book are disclosed.",
+  "nothing_new_because": null
+ }
+}

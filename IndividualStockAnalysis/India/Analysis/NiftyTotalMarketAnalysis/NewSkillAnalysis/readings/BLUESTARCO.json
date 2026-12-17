@@ -1,0 +1,644 @@
+{
+ "symbol": "BLUESTARCO",
+ "stamp": "3c07090e53360ef1dc1ba4986293be1a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:28",
+ "usage": {
+  "input": 118568,
+  "output": 8910,
+  "seconds": 73
+ },
+ "cost_usd": 0.652472,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13306.0,
+   "sales_prev_ttm_cr": 12230.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2931.0,
+   "sales_growth_latest_quarter": 0.2101568951279933,
+   "opm_pct": 7.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 268
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847531",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742597",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619031",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519972",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439553",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836687",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730528",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Resignation — Resignation of Venkata Rao Ponnada as Executive Director of the company w.e.f. February 28, 2026.",
+    "doc_id": "106498131",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Blue Star Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511294",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511297",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106511300",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Blue Star posts modest growth in Consolidated Revenue and Operating Profit\".",
+    "doc_id": "106511329",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Board level changes in Blue Star\".",
+    "doc_id": "106511335",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — ''Investor Update for the Third Quarter and Nine Months ended on December 31, 2025.",
+    "doc_id": "106512670",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Communication to shareholders Financial Results for the Third Quarter and Nine Months ended on December 31, 2025",
+    "doc_id": "106513985",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106515202",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Blue Star unveils a comprehensive new range of Unitary Cooling products to drive next phase of growth\".",
+    "doc_id": "106553760",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation — Resignation of Mr Arvind Singhal as Independent Director of the company w.e.f. May 30, 2026.",
+    "doc_id": "106605867",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606097",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606145",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Blue Star Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611339",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Blue Star s Revenue grows by 3.6%to Rs 12,402 crores and PBIDTA excluding Other Income grows by 6.2% to Rs 930 crores in FY26 despite a challenging year; registers Net Profit of Rs 527 crores\".",
+    "doc_id": "106611343",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — ''.Annual General Meeting to be held on August 6, 2026",
+    "doc_id": "106611384",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Blue Star Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611405",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Segregation of Code of Internal Procedures and Conduct for Regulating, Monitoring and Reporting of Trading by Insiders and Code of Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106611682",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Investor Update for the Fourth Quarter and Financial Year ended March 31, 2026.",
+    "doc_id": "106612455",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Communication to shareholders Financial Results for the Fourth Quarter and Financial Year ended on March 31, 2026",
+    "doc_id": "106613391",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106629934",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Communication to shareholders - Intimation on tax deduction at source on dividend for FY 2025-26",
+    "doc_id": "106656104",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106696371",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Intimation under Regulations 30 and 36 of the Securities and Exchange Boardof India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\") - Letter to Members",
+    "doc_id": "106696378",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106708930",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Blue Star Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728466",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Appointment — Appointment of Mr Nikhilesh Panchal as Independent Director of the company w.e.f. August 14, 2026.",
+    "doc_id": "106728473",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106728478",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Blue Star's Q1FY27 Consolidated Revenue grows 13.3% to Rs 3,377.92 crores; rising input costs impact margins\".",
+    "doc_id": "106728549",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Investor Update for the First Quarter ended on June 30, 2026'.",
+    "doc_id": "106730524",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Communication to shareholders Financial Results for the First Quarter ended on June 30, 2026",
+    "doc_id": "106732503",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Sale or disposal — Execution of Business Transfer Agreement by Blue Star Engineering & Electronics Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106745647",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Disclosure of material issue — Blue Star Limited has informed regarding Update on completion of sale and transfer of MedTech business of Blue Star Engineering & Electronics Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106766249",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Update under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106780774",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Other Restructuring — Voluntary strike off of Blue Star Air Conditioning & Refrigeration (U) Limited, a step down subsidiary of the Company",
+    "doc_id": "106817773",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Blue Star Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834441",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Blue Star s Q2FY27 consolidated revenue grows 21% to Rs 2930.95 crores; Operating Profit grows by 10.5% to Rs 202.58 crores\".",
+    "doc_id": "106834467",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Nithianand S as Group President, Supply Chain & Procurement of the company w.e.f. November 01, 2026.",
+    "doc_id": "106834523",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Senthil Thangam as President, Air Conditioning & Refrigeration Solutions Group of the company w.e.f. November 01, 2026.",
+    "doc_id": "106834524",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Investor Update for the Second Quarter and Half Year ended on September 30, 2026'.",
+    "doc_id": "106835894",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Communication to shareholders Financial Results for the Second Quarter and Half Year ended on September 30, 2026",
+    "doc_id": "106837576",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106838557",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Grant of Options under Blue Star Employees Stock Option Scheme 2024 ( ESOP 2024 ').",
+    "doc_id": "106842579",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106867747",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Blue Star makes and sells air conditioning and refrigeration equipment and runs an electro-mechanical (MEP) contracting business, selling to households, commercial and industrial customers, data-centre operators and infrastructure owners in India, with exports to the Middle East, the US and Europe. Segment 1 (Electro-Mechanical Projects and Commercial Air Conditioning Systems) had revenue of ₹6,762.8 crore in FY26, about 55% of the ₹12,402 crore total. Segment 2 (Unitary Products: room ACs and commercial refrigeration) had ₹5,332.4 crore, about 43%. Segment 3 (Professional Electronics and Industrial Systems) had ₹306.8 crore, about 2.5%; it sold its MedTech business on August 31, 2026. In Q2 FY27, Segment 1 was ₹1,936 crore, Segment 2 ₹898 crore and Segment 3 ₹97 crore of ₹2,931 crore.",
+  "new": [
+   {
+    "name": "Data-centre MEP projects",
+    "kind": "customer_class",
+    "what": "Blue Star does the mechanical, electrical and plumbing (MEP) contracting for data centres. This has become the main growth driver of its projects business. Management says it already holds close to ₹2,000 crore of data-centre orders and expects about ₹4,000 crore of bookings this year. It is moving people and resources away from infrastructure projects (metro, railway electrification, water) toward data centres and factories. The projects are short (8 to 12 months), carry favourable payment terms and have price-escalation clauses, so they suit the company better than long infrastructure jobs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Mentioned as a growth vertical in the November 2025 call. Strong order bookings came from Q1 FY27 (April to June 2026).",
+    "numbers": {
+     "revenue_cr": 2000,
+     "revenue_period": "FY27 (per the October 2026 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue of Rs. 2,000 cr now going up to Rs. 4,000 cr in 3-year time; Rs. 4,000 cr from data center segment alone by FY30 against a conservative Blue Star revenue of Rs. 20,000 cr",
+     "market": "Around Rs.10,000 cr to Rs. 12,500 cr worth of data-centre orders may get finalized this year; the data-centre EPC market is estimated at around Rs. 12,000 cr"
+    },
+    "numbers_note": "The FY27 revenue figure has changed between calls. In August 2026 management guided about ₹1,350-1,400 crore of FY27 data-centre revenue on ₹3,000 crore of inflow. In October 2026 it confirmed ₹2,000 crore of FY27 revenue and about ₹4,000 crore of order booking. The order-book figure of ₹2,000 crore is the 'close to Rs. 2,000 cr worth of orders' stated in T1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets ₹4,000 crore of data-centre revenue within about 3 years (by FY30), against its own conservative company revenue of ₹20,000 crore, which is about 20%. Even today's ₹2,000 crore is about 15% of the last four quarters' sales of ₹13,306 crore.",
+    "earnings_effect": "Margins are higher than the rest of the segment. Management says a pure data-centre business could earn a 10-12% EBIT margin, against the Segment 1 guidance of 7% to 7.5%. It says Segment 1 could move to 8.5% as data centres grow, but it gives no firm guidance until execution peaks, expected around Q4 FY27. Cash flow benefits from good payment terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It translates into a revenue of Rs. 2,000 cr now going up to Rs. 4,000 cr in 3-year time."
+     },
+     {
+      "doc": "T1",
+      "quote": "The data center alone could be 10% to 12%."
+     },
+     {
+      "doc": "T2",
+      "quote": "We expect the order inflow for the full financial year from data center MEP projects to be around Rs.3,000 Crore and in revenue terms, it should translate to close to around Rs 1,400 Crore."
+     }
+    ],
+    "watch": "Execution is only starting, Q2 billing was slowed by project delays, and management itself calls the data-centre ordering rush cyclical, with a dip expected after it."
+   },
+   {
+    "name": "Heat-pump exports to US and European brands (custom design and manufacturing)",
+    "kind": "geography",
+    "what": "Blue Star designs and makes air-to-air and air-to-water heat pumps for other brands in the US and Europe under a custom design and manufacturing (CDM) model; it does not sell under its own brand there. Products have been approved by a couple of customers, and trial orders have completed two summer and winter seasons. Shipments to the US continue. Management describes the business as 'on the verge of scaling', held back by uncertainty over US trade tariffs. It is also developing products for a few more OEMs in the US and Europe.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Supplies scaled in Q1 and Q2 FY26 (April to September 2025) after approvals and trial marketing were completed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "additional export revenue of USD100 million per annum from FY28 (about ₹850 crore at 85 per US$), over FY26 exports of USD80-85 million",
+     "market": null
+    },
+    "numbers_note": "The documents give no rupee rate, so USD 100 million is converted at 85 per US$, giving about ₹850 crore. Heat-pump revenue on its own is not disclosed; total FY26 exports were stated as about USD 80-85 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated target is USD 100 million (about ₹850 crore) of additional exports a year from FY28. That is about 6.4% of the last four quarters' sales of ₹13,306 crore, and somewhat less against a larger future sales base.",
+    "earnings_effect": "Not stated for this business specifically. Management calls North America 'the most profitable market for air conditioning industry'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With product approvals in place for a few customers, we are looking to scale this business to generate additional export revenue of USD100 million per annum from FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the international business front, with growing acceptance of our heat pump solutions in the U.S. market, the supplies continued despite challenging supply chain and logistics environment."
+     }
+    ],
+    "watch": "Scaling depends on resolving India-US trade tariffs and on European heat-pump demand, which management says remains weak without government subsidies."
+   },
+   {
+    "name": "Data-centre cooling equipment (chillers; liquid-cooling CDUs sought)",
+    "kind": "technology",
+    "what": "Besides MEP contracting, Blue Star sells chillers adapted for data centres. It launched data-centre chillers in 2024 and is developing more models. It does not yet have liquid-cooling technology (cooling distribution units, or CDUs) and is in discussions with possible partners under non-disclosure agreements. Management says it cannot sell chillers in the US.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Data-centre chillers were launched in 2024 (company timeline). CDU tie-up talks are ongoing as of 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Indian data-centre chiller market around Rs. 2,000 cr maximum. Liquid-cooling CDU market around Rs. 500 cr, which can become Rs. 3,000 cr or more in 3-year time."
+    },
+    "numbers_note": "Management puts Blue Star's share of data-centre chillers at 10% to 12% (August 2026 call) and its normal chiller share at about 15% (October 2026 call).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A 10-15% share of a chiller market of at most ₹2,000 crore would be about ₹200-300 crore, roughly 2% of sales or less. The CDU opportunity cannot be sized because the company has no technology or partner yet.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The liquid cooling, even for Indian market, as of now, we don't have the technology."
+     },
+     {
+      "doc": "T1",
+      "quote": "The chiller part of it may be around Rs. 2,000 cr maximum."
+     }
+    ],
+    "watch": "No CDU technology partner has been announced, and the company competes with large multinationals in chillers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-30",
+    "what": "Data-centre MEP orders held, with about ₹2,000 crore more expected in FY27, taking the year's data-centre booking to about ₹4,000 crore (aggregate figure, not a single contract)",
+    "customer": null,
+    "value_cr": 2000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have indicated that we are already close to Rs. 2,000 cr worth of orders we have, and we will do another Rs. 2,000 cr, the order booking may be Rs. 4,000 cr."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Segment 1 order inflow for Q1 FY27, driven mainly by data centres (aggregate figure)",
+    "customer": null,
+    "value_cr": 2435,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The order inflow for the quarter was strong at Rs.2,435 Crore in Q1 FY27 to Rs.1,963 Crore in Q1 FY26, a growth of 24%."
+   }
+  ],
+  "order_book": {
+   "value_cr": 7229,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "One is the carried forward order book as of September 30, 2026, which marginally grew to Rs. 7,229 cr as compared to Rs. 7,120 cr as of September 30, 2025."
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-19",
+    "kind": "acquisition",
+    "with": "Al Malki Trading & Contracting Co. (for the balance 51% of Blue Star Qatar W.L.L.)",
+    "what": "Buying the remaining 51% of the Qatar subsidiary to simplify its shareholding, with no change in control",
+    "opens": "Nothing new; full ownership of an existing Middle East operation",
+    "value_cr": 0.5,
+    "doc": "F021",
+    "quote": "The total consideration for the proposed acquisition shall not exceed ₹ 50 lakh."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "technology_tie_up",
+    "with": "Undisclosed partners",
+    "what": "Exploratory discussions, under non-disclosure agreements, for liquid-cooling CDU technology for data centres",
+    "opens": "Data-centre liquid-cooling equipment, which the company does not have today",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "These, we are exploring multiple tie-ups across multiple geographies, which are classified in nature because we have signed non-disclosure agreements."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material, commodity and currency costs keep rising. Room ACs need about an 18% price increase since January and commercial refrigeration about 24-25%, and about 5% of that is still not passed on even after the October 2026 price hike.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Right now, the thing is there is a raw material price increase. It keeps going up."
+   },
+   {
+    "condition": "Room AC manufacturing capacity in India, including contract manufacturers, is well above demand, so management expects continued price competition.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "It will be 1.7 to 2x if they want to produce, this is what will be available."
+   },
+   {
+    "condition": "Data-centre construction in India is booming, with ₹10,000-12,500 crore of MEP orders expected to be finalised this year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now the data center segment growth is unprecedented."
+   },
+   {
+    "condition": "An extended summer and the start of festival stocking lifted room AC industry demand sharply in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in Q2 standalone, the industry growth would have been as high as 35% to 40%."
+   },
+   {
+    "condition": "A monsoon shortfall and rising interest rates could slow demand, especially in smaller towns.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The monsoon shortfall, consequent drop in farm income and interest rate hike can have a potential impact on demand."
+   }
+  ],
+  "summary": "The main new development at Blue Star is the rapid growth of data-centre MEP contracting. In October 2026 management confirmed about ₹2,000 crore of FY27 data-centre revenue, up from the ₹1,350-1,400 crore it guided in August, and targets ₹4,000 crore within about three years, roughly 20% of a ₹20,000 crore company. This work earns more than the rest of the business: about a 10-12% EBIT margin against 7-7.5% for Segment 1. Management says Segment 1 could reach about 8.5%, but it is not yet guiding to that. The second new line is contract manufacturing of heat pumps for US and European brands. It is past trial orders, and the company targets an extra USD 100 million (about ₹850 crore, or about 6% of current sales) of exports a year from FY28, but this depends on US tariffs being resolved. Data-centre chillers are a small adjacent line, and the company lacks liquid-cooling technology and has no announced partner. Against this, the core room AC business, about 43% of sales with commercial refrigeration, has suffered a margin collapse to 2.3% in Q2 FY27 from rising input costs and excess industry capacity. That will likely weigh on earnings more than the new lines can help in the near term. Data-centre execution at scale, the cyclicality of data-centre ordering and the tariff outcome are all still unproven.",
+  "nothing_new_because": null
+ }
+}

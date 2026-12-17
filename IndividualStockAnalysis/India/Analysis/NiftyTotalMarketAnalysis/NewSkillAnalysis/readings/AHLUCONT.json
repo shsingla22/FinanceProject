@@ -1,0 +1,733 @@
+{
+ "symbol": "AHLUCONT",
+ "stamp": "7e43be36c38d0a2c0cad77ff01626e88",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:38",
+ "usage": {
+  "input": 120667,
+  "output": 14063,
+  "seconds": 116
+ },
+ "cost_usd": 0.7639279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4973.0,
+   "sales_prev_ttm_cr": 4350.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1464.0,
+   "sales_growth_latest_quarter": 0.2438402718776551,
+   "opm_pct": 8.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 921
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865886",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751282",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655787",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540354",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451821",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106861852",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746721",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Ahluwalia Contracts (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444779",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444789",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446205",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106449721",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106470197",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482454",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106487736",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Recent Award\".",
+    "doc_id": "106498818",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106515919",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Ahluwalia Contracts (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535780",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106535807",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106536794",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537722",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560306",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106572799",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106580164",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"COPY OF NEWS PAPER CUTTING FOR SPECIAL WINDOW FOR FRESH LODGEMENT/ RE-LODGEMENT OF SHARE TRANSFER REQUESTS\".",
+    "doc_id": "106599180",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106630897",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"News Paper Cutting for Notice of Board Meeting\".",
+    "doc_id": "106633155",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Sub: Outcome of the Board Meeting held on May 30, 2026Dear Sir/Madam, We wish to inform you about the outcome of the Board Meeting held on May 30, 2026 pursuant to Regulation 30 & 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as detailed below: The Board has, inter-alia, considered and approved the following items among other agenda items:1 The Statement of Audited",
+    "doc_id": "106649590",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"Financial Results Published News Paper Cutting for the FY 2025-26\".",
+    "doc_id": "106652447",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679200",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106690736",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106732873",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Ahluwalia Contracts (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744844",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746717",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106800110",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106801755",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106816964",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106818696",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820949",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106851120",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"News Published for Board Meeting\".",
+    "doc_id": "106852072",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Ahluwalia Contracts (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860773",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106860786",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106860801",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106860806",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 15, 2026, titled \"Q2 Results 30-09-2026 News Paper Cutting\".",
+    "doc_id": "106862103",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106880255",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ahluwalia Contracts is a building contractor that designs and constructs residential towers, commercial and industrial buildings, institutional campuses, hospitals, airports and railway stations for private developers and for central and state governments. The documents give no split of sales by segment, only of the ₹19,628 crore unexecuted order book at 30 September 2026. By segment that book is residential 40.1%, commercial/industrial 19.2%, institutional 18.1%, infrastructure 16.7%, hospital 5.4% and hotel 0.5%. By client it is private 63.9%, central government 27.3% and state government 8.3%. The business is concentrated in the north: the North region is 52.9% of the order book and NCR about 48.6%. In Q2 FY27 about ₹520 crore of ₹1,463 crore turnover came from NCR. Q2 FY27 EBITDA margin was 7.6%, against 9.5% for FY26.",
+  "new": [
+   {
+    "name": "Central Vista Common Central Secretariat building (CPWD)",
+    "kind": "order",
+    "what": "In January 2026 the company won its largest contract to date: two secretariat buildings in New Delhi under the Central Vista programme, built on a design-build EPC basis with a two-year timeline. Demolition and foundations are done, and monthly billing is ramping from ₹43 crore in October 2026 towards more than ₹200 crore a quarter. The project is exempt from NCR pollution (GRAP) construction bans, so it cushions the company's weakest season.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Awarded 16 January 2026 (F008); execution on the ground began in early 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2534.1,
+     "order_value_cr": 2601.4,
+     "capex_cr": null,
+     "target": "About INR700 crores billing in FY27 and about INR1,000 crores in FY28; about INR150 crores in Q3 FY27 and INR200 crores+ in Q4 FY27.",
+     "market": null
+    },
+    "numbers_note": "Order value and unexecuted value are ₹26,014 Mn and ₹25,341 Mn excluding GST (P1). The award filing states ₹3,069.70 crore including GST.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's FY28 target of about ₹1,000 crore is roughly 20% of trailing sales of ₹4,973 crore. The project is due for completion in FY29, so this share peaks around FY28 and then falls away.",
+    "earnings_effect": "The contract carries a WPI-based escalation clause. Management says early EPC billing makes the material-cost share look high, and that this should come down over the next six to nine months as structural items are fully billed. The project also offsets GRAP losses in Q3.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Rs. 3069.70 Crores (Including GST)"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. In October, we achieved a turnover of about INR43 crores in Central Vista, which is likely"
+     },
+     {
+      "doc": "T2",
+      "quote": "Next year, it would be about INR1,000 crores."
+     }
+    ],
+    "watch": "This is a single large, complex, time-compressed project that completes in FY29, so it lifts sales for about two years and then has to be replaced."
+   },
+   {
+    "name": "CSMT (Mumbai) railway station redevelopment ramp-up",
+    "kind": "order",
+    "what": "This is the company's first large railway-terminus redevelopment, won in 2023. It was slow for about 1.5 years because designs had to be redone. Designs are now mostly approved, and monthly billing rose from ₹50 crore to ₹80 crore. It is now becoming a meaningful revenue contributor.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Bagged in 2023 (P1). Pickup described in T1, November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1397.1,
+     "order_value_cr": 2076.3,
+     "capex_cr": null,
+     "target": "Billing of about INR150 crores in Q3 and close to INR200 crores in Q4 FY27; about INR700 crores in FY28 (T2).",
+     "market": null
+    },
+    "numbers_note": "Figures are excluding GST (P1: ₹20,763 Mn order value, ₹13,971 Mn unexecuted). In T2 the FY27 target was cut to ₹400-500 crore, from about ₹600 crore given in T3.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A stated FY28 run-rate of about ₹700 crore is roughly 14% of trailing sales of ₹4,973 crore. The remaining ₹1,397 crore caps how long that can last.",
+    "earnings_effect": "The project was bid at company-level margins, but the long delays hurt its costs. Management hopes to recover these through extra work or claims.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So CST is now picked up, Shravan. CST is now picked up."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are going to be doing a billing of about INRl50 crores in Q3"
+     },
+     {
+      "doc": "T4",
+      "quote": "So yes, there has been an impact on the cost."
+     }
+    ],
+    "watch": "Work on platforms depends on railway traffic blocks, and further delays could squeeze this project's margin."
+   },
+   {
+    "name": "India Jewellery Park, Mumbai",
+    "kind": "order",
+    "what": "This is a ₹2,157 crore EPC contract in Mumbai, now the company's second-largest order. The client has still not issued notice to proceed because of permission and land issues. Once notice is given, work needs about three months to start.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "In the order book since before FY26. A start was promised for April 2026 (T4) but has not happened.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2157.0,
+     "order_value_cr": 2157.0,
+     "capex_cr": null,
+     "target": "T2 (Aug 2026): about INR100 crores in FY27 and about INR450 crores in FY28. T1 (Nov 2026): no turnover expected this quarter, and no number given for Q4.",
+     "market": null
+    },
+    "numbers_note": "Figures are excluding GST (P1: ₹21,570 Mn, fully unexecuted). The latest call has withdrawn the FY27 revenue expectation in practice.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The earlier FY28 target of ₹450 crore is about 9% of trailing sales of ₹4,973 crore. That target predates the latest call, where no timing was given.",
+    "earnings_effect": "Management says the contract has an escalation clause, so it expects no margin hit from the delay.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are not expecting any turnover this quarter either."
+     },
+     {
+      "doc": "T2",
+      "quote": "Next year, the billing should be to the tune of about INR450 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, no, that's not a possibility."
+     }
+    ],
+    "watch": "The start date keeps slipping, and the whole ₹2,157 crore remains unexecuted."
+   },
+   {
+    "name": "Expansion outside NCR: South (Bangalore, Hyderabad), Mumbai and Assam",
+    "kind": "geography",
+    "what": "The company was historically North-centric. It now has 24% of its order book in the West (Mumbai) and 15% in the East, with Assam growing. It reports about ₹2,000 crore of orders from Bangalore and is bidding in Hyderabad. It is also taking residential work in the south and west, which it avoids in NCR.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built up over FY25-FY27. Regional offices are in Mumbai, Kolkata and Bengaluru.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1433.5,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Assam, Mumbai, Bangalore and Hyderabad named as regions 'we're looking to grow'.",
+     "market": null
+    },
+    "numbers_note": "The order-book figure is the South region's unexecuted book, ₹14,335 Mn (7.3%), from P1. Management's spoken figure of about ₹2,000 crore for Bangalore does not match it.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The South is 7.3% of the ₹19,628 crore order book (₹1,434 crore), which implies a mid-single-digit to under-10% share of sales once executed.",
+    "earnings_effect": "An investor said southern residential projects are normally margin-accretive and management replied 'I think so'. Diversifying away from NCR also reduces exposure to GRAP bans.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, 24% of our order book comes from there."
+     },
+     {
+      "doc": "T1",
+      "quote": "INR2,000 crores coming in only from Bangalore."
+     },
+     {
+      "doc": "P1",
+      "quote": "Unexecuted value of Projects in NCR ~ 48.6% of the Order Book."
+     }
+    ],
+    "watch": "NCR is still about half the book, and the size of the South business is reported inconsistently."
+   },
+   {
+    "name": "Kolkata land monetisation",
+    "kind": "business_line",
+    "what": "Five wholly owned subsidiaries that hold a long-held tract of land in Kolkata are being merged into the company. The merger is needed to get clearances to develop or sell the land. Whether the company develops the land itself or sells it outright is undecided.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The amalgamation scheme was approved by the board on 14 February 2026 (F011).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is given for the land.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no land value, development plan or revenue figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "we are now looking to leverage this land."
+     },
+     {
+      "doc": "T5",
+      "quote": "Whether we do that ourselves of that nature or we sell it outright, that is something"
+     }
+    ],
+    "watch": "The scheme depends on NCLT and other clearances, and the route to cash is undecided."
+   },
+   {
+    "name": "Off-site fabrication and standardised construction",
+    "kind": "technology",
+    "what": "Management says double-digit margins depend on industry-wide standardisation, prefabrication and pre-engineered buildings. Central Vista is already using off-site fabricated steel structures. It is debating precast and pre-engineered MEP, but says this is two to three years away.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed since FY26 calls. In use at Central Vista from 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit margins once standardisation takes hold, 'at least two to three years' away.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a method of working, not a revenue line, and no figure is given.",
+    "earnings_effect": "Management links it to recovering double-digit EBITDA margins over two to three years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is because the structure is fabricated off-site and brought to site and, like a Lego set, erected"
+     },
+     {
+      "doc": "T3",
+      "quote": "We are internally debating on how to use technologies, which are being used in more developed"
+     }
+    ],
+    "watch": "It depends on clients standardising designs and on skill-building outside the company's control."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-16",
+    "what": "Construction of Common Central Secretariat Buildings 8 & 9, Central Vista Division-12, EPC, 21 months",
+    "customer": "Central Public Works Department, New Delhi",
+    "value_cr": 3069.7,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Rs. 3069.70 Crores (Including GST)"
+   },
+   {
+    "date": "2025-12-17",
+    "what": "Construction and development of a pilgrimage complex at Punauradham, Sitamarhi, Bihar, EPC, 42 months",
+    "customer": "Bihar State Tourism Development Corporation Ltd",
+    "value_cr": 888.38,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Rs. 888.38 Crores (Including GST)"
+   },
+   {
+    "date": "2026-03-18",
+    "what": "New greenfield airport at Bundi, Kota, Rajasthan, 18 months",
+    "customer": "Airports Authority of India",
+    "value_cr": 393.04,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Rs. 393.04 Crores (Excluding GST)"
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Construction of several blocks at Bennett University, Greater Noida",
+    "customer": "Bennett University (The Times Group)",
+    "value_cr": 310.0,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "Rs. 310.00 Crores (Inclusive of GST)"
+   },
+   {
+    "date": "2026-12-07",
+    "what": "Shell and core civil works for a mall, multiplex and multi-level car park at Majiwada, Maharashtra, 23 months",
+    "customer": "Sparkle Two Mall Developers Pvt. Ltd",
+    "value_cr": 252.0,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "Rs. 2 5 2 . 0 0 Crores ( e x c l u d i n g GST) - Approx."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Scope increase on DLF City Center Downtown. The order value rose from ₹10,947 Mn (P2) to ₹12,891 Mn (P1).",
+    "customer": "DLF",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "No, this is an increase in scope of work."
+   }
+  ],
+  "order_book": {
+   "value_cr": 19627.92,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "The company's net order book as of September 30, 2026, is INRI 9,627.92 crores, to be executed"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Minimum wages in Haryana and UP (NCR) rose 35-40%, raising labour costs on about half the portfolio. About 50% of clients without a labour escalation clause have since agreed to pay escalation going forward.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "increased significantly in NCR, which contributes nearly 50% to our total portfolio."
+   },
+   {
+    "condition": "Recurring GRAP/NGT pollution construction bans in NCR every winter. Management expects Q3 FY27 turnover to dip by up to 10% quarter on quarter.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you know, construction in NCR is shut at the moment on account of GRAP guidelines, and"
+   },
+   {
+    "condition": "Supply-chain disruption and price volatility from the Middle East war, especially for electromechanical items. Lead times have stretched to five to eight weeks.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "been very, very badly affected, primarily on account of the war in the Middle East."
+   },
+   {
+    "condition": "The EPF wage ceiling was raised, bringing about 85% of labour and staff under PF. Management estimates a margin hit of about 0.5 percentage point unless clients compensate.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "EPF wage ceiling has gone up from INRl5,000-INR25,000."
+   },
+   {
+    "condition": "A structural shortage of skilled construction labour is pushing the industry towards mechanisation and capex. Management says this also raises entry barriers.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But labour shortage is here to stay."
+   }
+  ],
+  "summary": "Ahluwalia's newness lies mainly in a few very large building contracts now moving into execution, not in any new business line. Central Vista (₹2,601 crore excluding GST, exempt from NCR pollution bans) targets about ₹700 crore of billing in FY27 and about ₹1,000 crore in FY28, roughly 20% of trailing sales of ₹4,973 crore. CSMT railway station (₹1,397 crore left) has finally picked up, with about ₹700 crore targeted for FY28, roughly 14% of sales. India Jewellery Park (₹2,157 crore, about 9% of sales on the earlier FY28 target of ₹450 crore) still has no notice to proceed. The company is also diversifying geographically: the South is 7.3% of the order book and the West 24%, while NCR remains about 49%. Earnings are under pressure from NCR wage hikes, PF changes, GRAP bans and supply disruption: Q2 FY27 EBITDA margin was 7.6% against 9.5% in FY26. Management guides similar margins for H2 FY27 and 8.5-9% for FY28, with revenue growth of 15%+ in FY27 and 15-20% in FY28. Still unproven are the Jewellery Park start, the recovery of labour-cost escalation from clients, and how the company replaces Central Vista after it completes in FY29.",
+  "nothing_new_because": null
+ }
+}

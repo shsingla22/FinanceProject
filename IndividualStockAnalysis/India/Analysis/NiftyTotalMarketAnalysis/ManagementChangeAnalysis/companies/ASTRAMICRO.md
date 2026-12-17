@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## ASTRAMICRO — Astra Microwave Products Ltd.
 
@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director** | S. Gurunatha Reddy (resignation; last day 2026-09-30) | M. V. Reddy (internal; from 2026-10-01) | effective | 2026-04-03 |
+| **Managing Director** | S. Gurunatha Reddy (moved to another role in the company or group; last day 2026-09-30) | M. V. Reddy (internal; from 2026-10-01) | effective | 2026-04-03 |
 
-- **Why S. Gurunatha Reddy is leaving, in the filing's words:** “I am glad to take on the additional responsibility of overseeing the ongoing demerger of the Space and Meteorology business and thereafter shall join Astra Space Technologies Pvt Ltd as a Director subject to the approval of the Board.” Stays on as: Leaves the Board too (ceases as Managing Director and Director from close of business 30 September 2026, superseding the April plan to continue as Executive Director); to oversee the demerger and thereafter join Astra Space Technologies Private Limited as a Director, subject to Board approval.
+- **Why S. Gurunatha Reddy is leaving, in the filing's words:** “to oversee the ongoing demerger of the Space and Meteorology business pursuant to the Scheme of Arrangement” Stays on as: To join Astra Space Technologies Private Limited as a Director, subject to Board approval. The April 2026 plan for him to stay on as Executive Director was dropped: in August 2026 he resigned his directorship too, with effect from 2026-09-30..
 - In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company, at its meeting held on August 10, 2026, approved the appointment of Dr. M. V. Reddy (DIN: 00421401), presently serving as the Joint Managing Director, as the Managing Director of the Company with effect from October 1, 2026.” — [2026-04-03 Resignation](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182628_Resignation.pdf) · [2026-04-03 Change in Management](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182749_Resignation.pdf) · [2026-04-03 Press Release](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182957_PressReleasefull.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-08-22 Shareholders meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_22082026141503_AGMNotice.pdf) · [2026-08-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_10082026131039_OutcomeofBoardMeeting.pdf) · [2026-08-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_10082026131830_OutcomeofBoardMeeting.pdf) · [2026-08-10 Change in Management](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_10082026132949_OutcomeofBoardMeeting.pdf) · [2026-08-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_ROID_95715_KMP_Doc.zip) · [2026-08-10 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ASTRAMICRO_ROID_95718_KMP_Doc.zip) · +6 more
@@ -36,8 +36,6 @@
 | Working-capital days | 269 | 283 | 267 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ASTRAMICRO.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹898.40 on 2026-02-11 (the close before) → ₹1,620.60 on 2026-11-26: **+80.4%**; Nifty 500 +1.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

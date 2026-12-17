@@ -1,0 +1,595 @@
+{
+ "symbol": "KIRIINDUS",
+ "stamp": "5265b3a5c1613e73c83813bf0040a0e6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:03",
+ "usage": {
+  "input": 122792,
+  "output": 12834,
+  "seconds": 104
+ },
+ "cost_usd": 0.7478480000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1035.0,
+   "sales_prev_ttm_cr": 799.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 299.0,
+   "sales_growth_latest_quarter": 0.403755868544601,
+   "opm_pct": -1.6,
+   "industry": "Dyes And Pigments",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 950
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856633",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747935",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653271",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535640",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444742",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848704",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739863",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106468948",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disinvestment",
+    "doc_id": "106483855",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483857",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Kiri Industries Receives US$689 Million from DyStar Stake Sale, Concludes Decade-Long Legal Battle\".",
+    "doc_id": "106486158",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Further Investment in its Wholly Owned Subsidiary Company.",
+    "doc_id": "106486855",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Approval under PLI Scheme for white goods.'.",
+    "doc_id": "106509879",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation for issuance of Letter of Intent for installation of hybrid Power Project in Gujarat'.",
+    "doc_id": "106509941",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Kiri Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527944",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106527947",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106527948",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mr Raja Mohaniya as Other of the company w.e.f. February 09, 2026.",
+    "doc_id": "106528747",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106535631",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548349",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106562484",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Investor presentation under Reg-30 of SEBI LODR Regulations, 2015'.",
+    "doc_id": "106562501",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Updated Investor Presentation under Regulation 30 of SEBI LODR Regulations, 2015'.",
+    "doc_id": "106562527",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "General Updates — Allotment of Equity Shares upon conversion of Warrants",
+    "doc_id": "106587512",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 11, 2026.",
+    "doc_id": "106587513",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Submission of Certificate Under Regulation 169(5) Of SEBI (ICDR)Regulations, 2018'.",
+    "doc_id": "106590146",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Agreements — Disclosure under Regulations 30 and 30A read with Clause 5A, Para A, Part A, Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) - Execution of Assignment Agreement by Wholly Owned Subsidiary",
+    "doc_id": "106602729",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Disclosure of Warning Letter received from Stock Exchanges pursuant to Regulation 30 read with Schedule-III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ).",
+    "doc_id": "106603083",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Kiri Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649166",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Kiri Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738715",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation of Incorporation of a Wholly Owned Subsidiary Company'.",
+    "doc_id": "106749966",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762856",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106762946",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Reportingfor the year ended March 31, 2026'.",
+    "doc_id": "106768285",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Acquisition of shares of Makilala Mining Company, Inc. by Equinaire Holdings Limited through public auction.'.",
+    "doc_id": "106775807",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Incorporation of a Wholly Owned Subsidiary Company in Chile'.",
+    "doc_id": "106823311",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Intimation of detailed Object of the issue of 60,82,600 convertible warrants on Preferential basis pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106823497",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Acquisition of Shares of Makilala Mining Company, Inc. by Equinaire Holdings Limited through Public Auction Completion of Share Transfer Process'.",
+    "doc_id": "106832128",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation of In-principle Approval received for Issue and allotment of 60,82,600 Warrants convertible into Equity Shares to be issued on a preferential basis.'.",
+    "doc_id": "106843828",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Kiri Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846982",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kiri Industries makes reactive dyes, dye intermediates (chiefly H-Acid and Vinyl Sulphone) and basic chemicals in Gujarat. It sells them to textile, leather and paper users in India and abroad, and about half of its dyes are exported. In H1 FY27 standalone sales were 55% dye intermediates, 31% dyes and 14% basic chemicals. Management says about 95% of the intermediates it makes are used inside the group, either by Kiri itself or by its 40% joint venture Lonsen Kiri, whose profit is equity-accounted (₹16 crore share in Q2 FY27). After receiving US$689 million from the sale of its DyStar stake in December 2025, the company also earns large, volatile treasury income. In Q2 FY27 that treasury book produced an unrealised fair-value loss of ₹57 crore, and consolidated operating EBITDA was close to zero on ₹299 crore of revenue.",
+  "new": [
+   {
+    "name": "Integrated copper smelter, refinery and downstream copper products (Indo Asia Copper)",
+    "kind": "business_line",
+    "what": "Through its subsidiary Indo Asia Copper Limited, Kiri is building a copper complex near Pipavav Port at Jafrabad, Gujarat. The plan is 5 lakh tonnes a year of copper, made into cathodes, rods, tubes and foil, with gold, silver and selenium recovered as by-products. Equipment orders have been placed and deliveries have started at site, civil work is under way, and Tata Consulting Engineers is the owner's engineer. The copper tube plant has received approval under the PLI scheme for white goods. The downstream plants (tube, rod, scrap furnace and part refinery) are due first, in FY28, with the smelter following in 2028-29. Measured against the dyes business, this would turn Kiri into a far larger, copper-led company.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project begun at end-2024 / early 2025; construction timeline of 36 months counted from 1 October 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 8100,
+     "target": "Phase one commencing in first half FY2028; almost all downstream (about 2.6 lakh tons copper) operational next financial year; at full operation 0.5 million tons copper; FY2029-30 to capture majority of operational revenues",
+     "market": "India copper demand ~1.8 Mn tonnes against ~0.8 Mn tonnes of domestic refined output, a ~1 Mn tonne structural supply gap (P1)"
+    },
+    "numbers_note": "₹8,100 crore is the copper complex alone. The fertilizer plant adds about ₹3,600 crore and the renewable power and jetty about ₹1,600 crore, giving roughly ₹13,300 crore in all. The company plans about ₹4,000 crore of equity. Capital already deployed was put at ₹1,400 crore, all equity, in T2 (Aug 2026); T3 (Jun 2026) had said ₹2,500 crore 'in various forms'. Guidance has also moved: in Feb 2026 management guided FY28 revenue of ₹20,000–25,000 crore, in June 2026 it said ₹40,000 crore plus, and in Aug 2026 it said the FY28 figure no longer holds.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management says even 1 lakh ton at today's prices means about ₹15,000 crore of revenue, and almost all downstream capacity of about 2.6 lakh tons is due in FY28. Either figure is many times the company's present ₹1,035 crore of annual sales.",
+    "earnings_effect": "The project is in its investment phase, and costs are capitalised, so FY27 losses are described as insignificant. Earlier, management guided FY28 EBITDA of ₹1,200–1,500 crore rising to ₹4,500–5,000 crore in three to four years, a project IRR of about 25% and ROE of 22–30%. It has since said these projections keep changing. Total debt is expected to reach ₹8,000–9,000 crore in FY28 at 8.5–9% interest. Management says the plants must run at least at 50% utilisation to service that debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The project remains on track for phase one commencing in first half FY’2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "But next financial year, almost all downstream will be operational and all downstream combined together would be around 2.6 lakhs tons copper would be operational."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, that INR 20,000 crore-INR 25,000 crore of revenue in 2027-2028 doesn't hold."
+     }
+    ],
+    "watch": "Financial closure was still incomplete at the last update (over 50% of debt committed), concentrate supply rests mostly on non-binding MoUs, and revenue and EBITDA guidance has already been withdrawn once."
+   },
+   {
+    "name": "Phosphatic (NP/NPK) fertilizer plant and fertilizer trading (IndoAsia Agrotech Fertilizers)",
+    "kind": "business_line",
+    "what": "A fertilizer complex beside the smelter will turn the smelter's by-product sulphuric acid into phosphoric acid and then into NP/NPK fertilizer. Planned capacity is 3.5 lakh MTPA of phosphoric acid and 10.5 lakh MTPA of NP/NPK. Kiri subscribed ₹70 crore of equity to make IndoAsia Agrotech Fertilizers a 99.93% subsidiary. The company also planned to start trading fertilizers in FY27 to build a brand before production begins, but no document confirms that trading has started. The fertilizer plant itself is due in early 2029.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plan disclosed with the copper project; IAFL equity investment intimated 20 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3600,
+     "target": "Fertilizers operational in first quarter of 2029; 1.1 million tons (11 lakh tons) of fertilizer once running; fertilizer trading to start during FY27",
+     "market": "India imports about 8–9 million tonnes of phosphatic fertilizer (DAP/NPK) a year"
+    },
+    "numbers_note": "No revenue or margin figure is given for fertilizer.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (10.5–11 lakh tonnes a year) and capex (₹3,600 crore) but no revenue figure. With no price or revenue stated, its share of sales cannot be sized from the documents.",
+    "earnings_effect": "Not stated, beyond describing fertilizer as a value-added way to use the smelter's waste acid. Rock phosphate supply is described as fully tied up.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The fertilizer project is estimated at around INR 3,600 crore, while capital expenditure for the renewable power project and jetty is expected to be approximately INR 1,600 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "Balance of the plant, which is primarily the smelter, the sulphuric acid plant and fertilizers will be operational in first quarter of 2029."
+     },
+     {
+      "doc": "T3",
+      "quote": "And the company would start trading fertilizers during this year, this financial year."
+     }
+    ],
+    "watch": "The plant depends on the smelter, which comes last in the schedule, and the documents do not show that the planned fertilizer trading has begun."
+   },
+   {
+    "name": "Upstream copper mining: 40% of Makilala Mining (Philippines) and a Chile subsidiary",
+    "kind": "acquisition",
+    "what": "Kiri's subsidiary Equinaire Holdings bought a loan to Makilala Mining Company from Maharlika Investment Corporation. It then enforced the loan's security at a public auction and took 40% of the company, with the share transfer completed in October 2026. The mine (the MCB copper-gold project) is expected to produce about 140,000 tons of concentrate a year, of which about 100,000 tons would go to Kiri's Indian smelter. That is about 6–7% of the smelter's needs. Kiri also set up Andemina SpA in Chile to pursue mineral resources.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Loan assignment April–May 2026; 40% stake won at auction 8 September 2026; transfer recorded October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 340,
+     "target": "Mine expected on stream by 2028-29; around 100,000 tons copper concentrate to India, 70% of output",
+     "market": null
+    },
+    "numbers_note": "Management says Kiri may need to invest 'a little bit more than USD 40 million' in equity, out of total mine capex of about US$280 million. Both are converted at an assumed ₹85 per US$, since no rate is given: ₹340 crore and about ₹2,380 crore. The rest of the funding is still under evaluation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a minority 40% stake with no stated revenue to Kiri. Its value is supply security, covering about 6–7% of a 1.6 million ton concentrate requirement, not sales.",
+    "earnings_effect": "Not stated. Legal expenses linked to it were said to be under ₹3 crore in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Accordingly, the transfer process has been completed, and EHL has become the registered holder of the aforesaid 20,000,000 shares of MMCI, together with the rights attached thereto."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now, it will produce 140,000 tons copper concentrate and around 100,000 tons copper concentrate would come to India to our facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we also completed the acquisition of 40% stakes in Makilala Mining Company Inc, in the Philippines and incorporated Andamina SPA in Chile to pursue mineral resource opportunities."
+     }
+    ],
+    "watch": "Celsius, another shareholder, is appealing the arbitration and court outcomes, the mine has not yet been developed, and its funding is undecided."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-09",
+    "kind": "acquisition",
+    "with": "Makilala Mining Company, Inc. (40% acquired by Equinaire Holdings at public auction)",
+    "what": "Purchase of 20,000,000 shares, equal to 40% of the copper-gold miner, through enforcement of loan security.",
+    "opens": "Upstream copper concentrate supply for the Indian smelter.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Equinaire Holdings Limited (“EHL”), a wholly owned subsidiary of Company, is declared the successful bidder in the public auction conducted on 8 September 2026 (the “Auction”) for the sale of 20,000,000 shares in Makilala Mining Company, Inc. (“MMCI”), representing 40% of MMCI’s outstanding capital stock (the “Auction Shares”)."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "acquisition",
+    "with": "Maharlika Investment Corporation (assignment of its loan to Makilala Mining)",
+    "what": "Takeover of the loan to Makilala Mining, with its securities, as a precursor to an off-take arrangement.",
+    "opens": "Preferential supply of copper ore/concentrate.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "The acquisition of the loan represents a precursor transaction that is expected to enable the Group to benefit from an off-take arrangements, ensuring preferential supply of copper ore/concentrate from Makilala Mining Company, Inc. for its upcoming copper facility being developed by Indo Asia Copper Limited."
+   },
+   {
+    "date": "2026-03-20",
+    "kind": "acquisition",
+    "with": "IndoAsia Agrotech Fertilizers Limited",
+    "what": "₹70 crore equity subscription that makes IAFL a 99.93% subsidiary.",
+    "opens": "The fertilizer business.",
+    "value_cr": 70,
+    "doc": "F014",
+    "quote": "Upon allotment of the aforesaid equity shares, IAFL will become a subsidiary of the Company, and the Company will hold 99.93% of the equity share capital of IAFL."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "licence",
+    "with": "IFCI Limited on behalf of DPIIT (PLI Scheme for White Goods)",
+    "what": "PLI approval for copper tubes made by Indo Asia Copper, with committed investment of ₹258.97 crore.",
+    "opens": "Incentive of up to 4% of net sales on copper tubes for air conditioners.",
+    "value_cr": 258.97,
+    "doc": "F006",
+    "quote": "The applicable incentive rate for the approved category is up to 4% of the net sales, subject to the limits and conditions specified"
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "mou",
+    "with": "IB Vogt Solar India Private Limited and Four-Square Green Energy Private Limited",
+    "what": "Letter of Intent for a hybrid power project at Kamlapur, Rajkot District.",
+    "opens": "Renewable power for the project.",
+    "value_cr": 100.8,
+    "doc": "F007",
+    "quote": "The total estimated project cost is approximately INR 10,079.50 Lakh (excluding land cost and applicable taxes) for a hybrid power project"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Global copper miners and traders (not named for confidentiality)",
+    "what": "Non-binding MoUs for copper concentrate, to be firmed into contracts closer to need.",
+    "opens": "Raw material for the smelter. Management later said about 80% of requirements now have visibility.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, as we speak, today, we are having MoUs of 1 million ton of copper concentrate, and if we go for our 100% production, we will be requiring around 1.5 million or 15 lakh."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Tata Consulting Engineers (TCE)",
+    "what": "Owner's engineer for the copper project, covering design approval, detailed engineering and project control.",
+    "opens": "Execution capability for a large project in a sector new to the company.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "TCE has been deployed as an owner's engineers of the company since the end of last year, and they are involved in project management and control."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A new Chinese rule requiring continuous rather than batch nitration has cut China's H-Acid output to below half of about 100,000 tons. Management sees no stabilisation before March 2027.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "One, the Chinese production has drastically reduced, and that has happened because of the implementation of the new regulation which requires the nitration to be conducted as a continuous nitration rather than a batch nitration."
+   },
+   {
+    "condition": "H-Acid prices have jumped from about ₹400–500 to ₹1,600–1,800. Dye prices follow with a two-to-three-month lag, which management says will lift Q3 and especially Q4 FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, but the price increase from INR 500 to INR 1600, INR 1800 is much larger height than the increase in the cost."
+   },
+   {
+    "condition": "Higher fuel, power, effluent treatment and raw material costs (sulphur, naphthalene) are squeezing operating margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the cost front, operating profitability was impacted by higher input cost, particularly fuel, power and effluent treatment expenses that we spent in the quarter."
+   },
+   {
+    "condition": "The extra H-Acid margin is expected to disappear once Chinese producers comply and restart. India's H-Acid capacity already exceeds domestic consumption.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The price increase may reflect the proportionate increase in the raw materials but incremental exceptional margin will go away the moment the production stabilizes in China."
+   },
+   {
+    "condition": "India depends on imports to meet much of its copper demand, which the company counts on to absorb its new copper output.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India remains a net importer of refined copper"
+   }
+  ],
+  "summary": "What is new at Kiri is its move from a roughly ₹1,000 crore dyes and intermediates company into copper and fertilizers. The plan is an integrated complex in Gujarat costing about ₹13,300 crore: 5 lakh tonnes of copper with tubes, rods and foil, plus about 10.5–11 lakh tonnes of NP/NPK fertilizer. It is being funded from the US$689 million DyStar proceeds and planned debt. Nothing from it is in sales yet. Downstream copper plants are due in FY28 and the smelter and fertilizer plant in 2028-29, and management's own example puts 1 lakh tons of copper at about ₹15,000 crore of revenue, far above today's sales. Management once guided ₹1,200–1,500 crore of EBITDA in FY28 but has since said its FY28 projections no longer hold. Debt is planned to reach ₹8,000–9,000 crore. Kiri has also taken 40% of the Makilala copper mine in the Philippines and set up a Chile subsidiary to secure concentrate. In the existing business, the main new condition is a China-driven H-Acid shortage that has roughly tripled prices; management expects this to show in Q3–Q4 FY27 but to fade once Chinese output returns. Still unproven: full financial closure, binding concentrate contracts, the timelines, and the Makilala litigation.",
+  "nothing_new_because": null
+ }
+}

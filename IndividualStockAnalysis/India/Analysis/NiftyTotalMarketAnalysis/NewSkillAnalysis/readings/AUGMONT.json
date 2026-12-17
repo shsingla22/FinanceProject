@@ -1,0 +1,433 @@
+{
+ "symbol": "AUGMONT",
+ "stamp": "cea02977efbb24927dbc93306b1bb761",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:06",
+ "usage": {
+  "input": 51611,
+  "output": 10810,
+  "seconds": 85
+ },
+ "cost_usd": 0.422644,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 86468.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 15836.0,
+   "sales_growth_latest_quarter": -0.2699612760464687,
+   "opm_pct": 1.0,
+   "industry": "Precious Metals",
+   "broad_industry": "Non - Ferrous Metals",
+   "market_value_rank": 649
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855176",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106846027",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-21",
+    "title": "Investor presentation",
+    "doc_id": "106786697",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Appointment of Company Secretary and Compliance Officer under Regulation 6 (1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 ( Listing Regulations )'.",
+    "doc_id": "106763067",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Appointment of Registrar and Share Transfer Agent under Regulation 7 (1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 ( Listing Regulations )'.",
+    "doc_id": "106763073",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'intimation of Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive information, under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading), 2015'.",
+    "doc_id": "106763083",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Key Managerial Personnel (KMP) authorized to determine the materiality of events or information and to make the requisite disclosures to the stock exchange(s) under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015 (Listing Regulations)'.",
+    "doc_id": "106763089",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Augmont Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106786692",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Press Release — a press release dated September 26, 2026, titled \"Press Release\".",
+    "doc_id": "106795480",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106805041",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Press Release — a press release dated October 03, 2026, titled \"Press Release - Intimation of award received\".",
+    "doc_id": "106806403",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — change in Corporate Identification Number (CIN) of the AugmontEnterprises Limited",
+    "doc_id": "106821937",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — Fire Incident at the manufacturing unit of M/s. Ideal Fiscal Services Limited the Material Subsidiary of the Company.",
+    "doc_id": "106824896",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Augmont Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845802",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release pertaining to the unaudited standalone and consolidated financial resultsof the Company for the quarter and half year ended 30th September 2026.\".",
+    "doc_id": "106846024",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875755",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Augmont is an Indian gold and silver platform. Its business runs from buying and refining metal (two refineries with 284 tonnes a year of combined capacity) through bullion trading to retail sales of gold and silver products. The Augmont SPOT enterprise platform sells gold and silver bars, jewellery and diamonds to about 5,300 jewellers, bullion dealers and manufacturers, acting as counterparty on every trade. It also supplies ETF fund houses and buyers abroad, and this enterprise side made 92.9% of FY26 revenue of ₹94,186 crore. The Gold For All consumer platform made 7.1% of FY26 revenue and about 13% of Q2 FY27 revenue (₹1,984 crore of ₹15,836 crore). It sells digital gold and silver, coins, bars and EMI jewellery, and also offers gold-loan technology and old-gold buying. Margins are very thin: Q2 FY27 consolidated EBITDA margin was 1.14% and PAT was ₹120 crore.",
+  "new": [
+   {
+    "name": "Electronic Gold Receipts (EGR) role with NSE",
+    "kind": "partnership",
+    "what": "Electronic Gold Receipts let physical gold be deposited and turned into receipts held in demat accounts, which can then be traded, pledged, redeemed or lent on the exchange. NSE empanelled Augmont in September 2026 as a key partner to promote EGRs. Augmont will act as authorised gold and EGR liquidity provider and will run collection centres where old gold can be converted into EGRs. The company says it will earn spreads, delivery charges and minting charges, as it does in digital gold. The relationship moved from an MoU (Q1 presentation) to an agreement (Q2 presentation), and management expected the product to start in the December 2026 quarter.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU signed by Q1 FY27; NSE empanelment announced 26 September 2026; agreement referred to in the November 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it is very early to quantify the opportunity or provide a specific outlook for EGR",
+     "market": "Indian households hold about 31,000 tonnes of gold, valued at ₹314.9 lakh crore (US$3.4 trillion), of which EGR could put a part to productive use"
+    },
+    "numbers_note": "The ₹314.9 lakh crore figure is the value of all household gold, not a revenue pool for Augmont.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give any revenue or profit figure for EGR. It said its near-term focus is building the ecosystem rather than near-term revenue, so there is nothing to size the business by.",
+    "earnings_effect": "Not stated in figures. Management says Augmont will earn spreads as a liquidity provider, including delivery and minting charges, which gives it an extra income stream that gold ETFs do not offer.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In case of EGR, Augmont's role is that it is an authorized gold liquidity provider, authorized EGR liquidity provider, and collection center services for EGR segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we believe that in this quarter, the product will start."
+     },
+     {
+      "doc": "F006",
+      "quote": "NSE empanels Augmont as key partner for promotion of Electronic Gold Receipts"
+     }
+    ],
+    "watch": "EGR is a new exchange product with no adoption history, and management itself calls it too early to quantify."
+   },
+   {
+    "name": "Scale-up of old-gold (scrap) recycling as a sourcing channel",
+    "kind": "business_line",
+    "what": "Augmont has moved a large part of its gold buying from imports to recycled old gold from jewellers and consumers, and refines that gold in its own two refineries. Scrap rose from about 3% of procurement in Q2 FY26 to about 24.5% in Q2 FY27, roughly eight times. The company earns a margin both when it buys the old gold and when it sells the refined bars. However, the scrap cycle ties up capital for 3-4 days against 1.8-2 days for normal flows. That means fewer capital turns, which management gives as the main reason Q2 revenue fell 27% while profit rose.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Accelerated from Q1 FY27; Sell Old Gold service started 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "What we expect is that the scrap procurement will remain at healthy levels going forward as well.",
+     "market": "India recycles an estimated 300 to 400 tonnes of gold a year"
+    },
+    "numbers_note": "The 24.5% figure is scrap's share of procurement, not of sales. The documents give the change as about 8x and give no rupee revenue figure for scrap. Consumer Sell Old Gold amounts were ₹1,798 crore in Q1 FY27, up 334.62% year on year (INR 17,980 million).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a sourcing channel rather than a revenue line. It makes up about 24.5% of procurement, but no share of sales is stated. Its effect on reported revenue is negative, because capital turns slow.",
+    "earnings_effect": "Higher margin but lower revenue. The Q2 presentation calls higher-margin scrap structural and expects it to carry forward. Standalone Q2 PAT rose to ₹85 crore from ₹34 crore. This changed from Q1, when the scrap push 'carried a near-term cost of acquisition in the form of compressed margins'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So there has been an 8x increase in our gold recycling business on a year-to-year basis."
+     },
+     {
+      "doc": "P1",
+      "quote": "Scrap earns higher margins but ties up more capital."
+     },
+     {
+      "doc": "P1",
+      "quote": "Higher-margin scrap is structural, and we expect it to carry forward."
+     }
+    ],
+    "watch": "Management says scrap margins are market-determined and depend on market conditions. Part of the recent boost is tied to import policy, so both the margin gain and the share of scrap could fade."
+   },
+   {
+    "name": "Gold For All consumer platform (digital gold, coins, EMI jewellery, gold-loan tech, Sell Old Gold)",
+    "kind": "product",
+    "what": "Gold For All is the consumer platform built during COVID. It sells digital gold and silver with SIPs, coins and bars, and EMI jewellery. It also provides the technology for gold loans that partner NBFCs make, and buys old gold from consumers. It has 52.3 million registered customers, 245 fintech partners and 122 centres. Older than two years, it is only now becoming a meaningful and fast-growing part of revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Gold For All platform 2020; digital gold 2013; gold loans 2020; Sell Old Gold 2023",
+    "numbers": {
+     "revenue_cr": 1984,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 13,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Digital gold market in India expected to grow to 55 tonnes (Technopak)"
+    },
+    "numbers_note": "Gold For All revenue grew from ₹1,178 crore in FY24 to ₹6,687 crore in FY26. Digital gold revenue grew from ₹288 crore to ₹2,159 crore over the same years. Gold-loan AUM of ₹1,270 crore (Q1 FY27) is lent by partner NBFCs and is not Augmont revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Consumer revenue was ₹1,984 crore of ₹15,836 crore in Q2 FY27, or about 13%, up from 7% of FY26 revenue. It grew 47% year on year while enterprise revenue fell 32%. No target is given.",
+    "earnings_effect": "Not stated separately. The Q1 presentation said margins on the core platform businesses 'remained well within expected range'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the revenue contribution in this quarter from Gold for All Business has increased to 13% of the overall revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our consumer revenue has also gone up, by 47% year-on-year, although enterprise revenues have gone down by 32%."
+     },
+     {
+      "doc": "P2",
+      "quote": "SPOT revenue grew 55% YoY, Digital Gold more than doubled at 120% YoY, and Gold Loans saw AUM expand 134% YoY to ₹1,270 Cr."
+     }
+    ],
+    "watch": "Part of the rise in share in Q2 reflects the shrinking enterprise revenue, and the segment's margins are not disclosed."
+   },
+   {
+    "name": "Diamond marketplace (lab-grown and natural diamonds)",
+    "kind": "product",
+    "what": "Augmont runs an online marketplace that matches diamond growers and polishers with jewellers. It does the quality checks and delivery, and carries no inventory. Natural diamonds have been added to the lab-grown range, and the platform serves India and selected markets including the UAE and USA. Stones listed grew from 800,000 (Q1 presentation) to 900,000 (Q2 presentation), and management cited about one million on the call. Carats sold rose from 3,415+ to 8,036+.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "LGD platform launched 2025 (trading facilitated on SPOT in fiscal 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Lab-grown diamond jewellery retail market in India expected to reach ₹6,300 crore by FY30 (Technopak; ₹63 billion)"
+    },
+    "numbers_note": "No revenue is stated. The platform has sold 8,036+ carats to about 250 dealers.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Indian lab-grown diamond jewellery market is put at ₹6,300 crore by FY30, about 7% of Augmont's trailing sales of ₹86,468 crore. Augmont is one marketplace without inventory, so even a large share of that market would stay small against its sales.",
+    "earnings_effect": "Not stated. The call describes diamonds as one of the higher-margin products added for the same jewellers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Again, here we are a marketplace. We do not carry any inventory."
+     },
+     {
+      "doc": "P1",
+      "quote": "900,000 stones listed from growers and dealers"
+     },
+     {
+      "doc": "T1",
+      "quote": "The lab grown diamond market is expected to grow, to Rs.6,300 Crores, by FY30"
+     }
+    ],
+    "watch": "No revenue or margin has been disclosed, and the volumes sold so far are small."
+   },
+   {
+    "name": "Securities trading licence for subsidiary Augmont Trading Limited",
+    "kind": "technology",
+    "what": "Subsidiary Augmont Trading Limited received SEBI registration for securities trading, clearing and settlement. Management says this lets the subsidiary trade directly on MCX. The documents do not say how it will be used commercially.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or use plan is stated for the licence.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we also got the trading license for a subsidiary to trade directly on MCX."
+     },
+     {
+      "doc": "P1",
+      "quote": "Subsidiary Augmont Trading Limited receives SEBI registration for securities trading, clearing and settlement."
+     }
+    ],
+    "watch": "It is not yet shown how direct exchange access will add revenue or profit."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-26",
+    "kind": "partnership",
+    "with": "National Stock Exchange of India Limited",
+    "what": "Empanelment as key partner for promoting Electronic Gold Receipts. This follows an MoU (Q1 FY27) and became an agreement (Q2 FY27 presentation).",
+    "opens": "Roles as authorised gold and EGR liquidity provider and EGR collection centre, earning spreads and delivery and minting fees",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "NSE empanels Augmont as key partner for promotion of Electronic Gold Receipts"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "SEBI (registration of subsidiary Augmont Trading Limited)",
+    "what": "Registration for securities trading, clearing and settlement",
+    "opens": "Direct trading on MCX through the subsidiary",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Subsidiary Augmont Trading Limited receives SEBI registration for securities trading, clearing and settlement."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "DGFT",
+    "what": "Licence to import silver after silver became a restricted commodity, with imports routed via IIBX",
+    "opens": "Silver supply at a time when others faced shortages, which helped Q2 FY27 profit",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "We secured the DGFT licence and imported via IIBX while others faced supply challenges."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gold prices are up almost 40% year on year, so the same equity-funded working capital buys fewer tonnes and bank debt cannot fund gold purchases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "However, as compared to last year, the gold prices have gone up by almost 40% on a year-on-year basis"
+   },
+   {
+    "condition": "Government measures to curb gold and silver imports, alongside softer demand, cut Q2 FY27 revenue",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Revenue from operations was ₹15,836 Cr, down 27.0% YoY and 16.4% QoQ, with softer demand and government measures on gold and silver flows also playing a part."
+   },
+   {
+    "condition": "Silver became a restricted import; Augmont's licence let it supply while others could not, which management calls a situational rather than lasting benefit",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "When silver became a restricted commodity, the strength of the Augmont ecosystem and our multi-source procurement strategy came into play."
+   },
+   {
+    "condition": "Consumers are increasingly exchanging old gold for new jewellery, feeding scrap that must be refined",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "One is, obviously, the whole behaviorism of consumers has moved towards exchange of old gold to new gold."
+   },
+   {
+    "condition": "Middle East geopolitical disruption hurt export (international jewellery) volumes",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Geopolitical disruptions in the Middle East weighed on export volumes this quarter on a YoY basis."
+   }
+  ],
+  "summary": "Augmont is a very large, very thin-margin bullion trading and refining platform with about ₹86,468 crore of trailing sales. The biggest change in the numbers is the shift of procurement to recycled old gold, from about 3% to about 24.5% of procurement. This cut Q2 FY27 revenue by 27% but lifted consolidated PAT to a record ₹120 crore. A situational silver-import advantage under a DGFT licence also helped. Management now calls higher-margin scrap structural, a change from Q1, when it said the scrap push compressed margins. The consumer Gold For All platform is the fastest-growing line: ₹1,984 crore in Q2, about 13% of revenue against 7% in FY26, up 47% year on year, so it could plausibly be 10-25% of sales. Genuinely new are the EGR partnership with NSE (expected to start this quarter, with no figures given), a diamond marketplace with no stated revenue, and a subsidiary's exchange trading licence. None of these can be sized from the documents. What remains unproven is whether scrap margins and the silver benefit last, whether EGR is adopted, and how quickly the ₹620 crore of IPO capital turns into revenue. A fire at the material jewellery subsidiary's Jaipur SEZ unit in October 2026 is also expected to disrupt export manufacturing.",
+  "nothing_new_because": null
+ }
+}

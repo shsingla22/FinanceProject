@@ -79,6 +79,8 @@ From the documents:
 - *call of 5 Nov 2026* — “Imports too are no longer cheaper versus domestic supplies, recent container freight increases has added to the complexity.”
 - *call of 5 Nov 2026* — “The recent implementation of Furniture Quality Control Order 2025 is expected to further support growth of wood panel demand in the country.”
 
+**Across the industry** (Plywood Boards/ Laminates): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -103,11 +105,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 23 | 1 × 19 + 0.3 × 12 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **27** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **43** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **66** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **25 — E** |  |
+| **Rating** | **33 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

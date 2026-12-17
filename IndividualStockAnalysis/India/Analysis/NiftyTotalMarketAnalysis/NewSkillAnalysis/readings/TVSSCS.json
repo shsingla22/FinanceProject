@@ -1,0 +1,893 @@
+{
+ "symbol": "TVSSCS",
+ "stamp": "3366d0c43d7a931fdfe0acfb493e56a3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:02:30",
+ "usage": {
+  "input": 128677,
+  "output": 13735,
+  "seconds": 107
+ },
+ "cost_usd": 0.7894080000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12770.0,
+   "sales_prev_ttm_cr": 10199.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3687.0,
+   "sales_growth_latest_quarter": 0.3845287269996245,
+   "opm_pct": 7.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 782
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867140",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746962",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651159",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537748",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451721",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859946",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735475",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442363",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release - Q2 FY 26 Unaudited Standalone and Consolidated Financial Results\"\".",
+    "doc_id": "106442420",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board Meeting Outcome for Approval of Unaudited Standalone and Consolidated Financial Results for the Quarter and Half year ended September 30,2025.",
+    "doc_id": "106442481",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442744",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Details of Litigation.",
+    "doc_id": "106452769",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Acquisition — further investment up to Rs. 100 Crore, in FIT 3PL Warehousing Private Limited, a wholly owned subsidiary of the Company to facilitate business expansion",
+    "doc_id": "106464480",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106465259",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106467674",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106469443",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106472556",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476315",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106484376",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026.",
+    "doc_id": "106494787",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr. Vikas Chadha as Global Chief Executive Officer of the company w.e.f. January 22, 2026.",
+    "doc_id": "106497634",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Appointment of Mr. Vikas Chadha as Global Chief Executive Officer of the Company with effect from January 22, 2026.\".",
+    "doc_id": "106497640",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Closure of M/s. Transtar International Freight Sdn.Bhd, Malaysia, a Step-down subsidiary of the Company'.",
+    "doc_id": "106508653",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Acquisition — FIT 3PL Warehousing Private Limited (\"FIT 3PL\"), a wholly owned subsidiary of TVS Supply Chain Solutions Limited, approved the execution of definitive agreements for the proposed acquisition of 100% of the paid-up share capital of Swamy & Sons 3PL Private Limited (\"Target Entity\") by way of a combination of primary and secondary acquisition of shares (\"Proposed Transaction\") on 28th January 2026",
+    "doc_id": "106509689",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled FIT 3PL Warehousing Private Limited (\"FIT 3PL\"), a wholly owned subsidiary of TVS Supply Chain Solutions Limited, approved the execution of definitive agreements for the proposed acquisition of 100% of the paid-up share capital of Swamy & Sons 3PL Private Limited (\"Target Entity\") by way of a combination of primary and secondary acquisition of shares ",
+    "doc_id": "106509711",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106510491",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Tvs Supply Chain Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528508",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release - Q3 FY 26 Unaudited Standalone and Consolidated Financial Results for the Quarter and nine months ended December 31,2025.\"\".",
+    "doc_id": "106528574",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026.",
+    "doc_id": "106536805",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026.",
+    "doc_id": "106553807",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106569628",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106576472",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — TVS SCS Global Freight Solutions Limited, a wholly owned subsidiary of TVS Supply Chain Solutions Limited has received an order from Income Tax Assessment Authority.",
+    "doc_id": "106577303",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577392",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106591593",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106599501",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — TVS Supply Chain Solutions Limited ( Company ) has not been identified as a Large Corporate as per SEBI Circular dated October 19, 2023.",
+    "doc_id": "106604338",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — TVS SCS Global Freight Solutions Limited, a wholly owned subsidiary of TVS Supply Chain Solutions Limited has filed an appeal before Commissioner of Income Tax (Appeals).",
+    "doc_id": "106606407",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106634496",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106636390",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106636981",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Tvs Supply Chain Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640106",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Appointment — Appointment of Mr.Vikas Chadha as an Additional Director and Managing Director of the company w.e.f. July 01, 2026, subject to the approval of Shareholders",
+    "doc_id": "106640146",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation — Resignation of Mr. Ravi Viswanathan, Director of the Company and stepping down as Managing Director of the Company w.e.f. Jun 30, 2026.",
+    "doc_id": "106640173",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release for Audited Standalone & Consolidated Financial Statements for the Quarter and Year ended March 31,2026.\".",
+    "doc_id": "106640198",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106654578",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026.",
+    "doc_id": "106654584",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106681662",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106682278",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — '' General Update on Managing Director\".",
+    "doc_id": "106683602",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation — Resignation of Mr. Anand Kumar as Non- Executive, Non-Independent Director of the company w.e.f. July 07, 2026.",
+    "doc_id": "106689430",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — Annual Report for the Financial Year 2025-2026.",
+    "doc_id": "106694748",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting pursuant to Regulation 34(2)(f) of SEBI (LODR), 2015 for the Financial Year 2025-2026'.",
+    "doc_id": "106694805",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Amalgamation/Merger — We would like to inform that Hon'ble National Company Law Tribunal, Chennai Bench has sanctioned the Scheme of Amalgamation.",
+    "doc_id": "106694969",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Management — TVS Supply Chain Solutions Limited has informed the Stock Exchange that Mr. Ramanan Ranganathan will assume the role of Chief Strategy and Transformation Officer.",
+    "doc_id": "106720551",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — TVS Supply Chain Solutions Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106735260",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release for Unaudited Standalone and Consolidated for the quarter ended June 30,2026\".",
+    "doc_id": "106735362",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — Unaudited Standalone and Consolidated Financial Results in Machine Readable Format For the quarter ended June 30,2026.",
+    "doc_id": "106752485",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — press release dated August 24, 2026.",
+    "doc_id": "106753797",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Amalgamation/Merger — TVS Supply Chain Solutions Limited has informed the Stock exchanges that the Hon'ble National Company Law Tribunal, Bengaluru Bench has Sanctioned the Scheme of Amalgamation.",
+    "doc_id": "106805027",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Update on Acquisition.",
+    "doc_id": "106808888",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — TVS Supply Chain Solutions Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated financial results for the quarter and halfyear ended September 30, 2026.",
+    "doc_id": "106859668",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release Q2 FY27 Unaudited Standalone & Consolidated Financial Results\".",
+    "doc_id": "106859792",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106863818",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Amalgamation/Merger — Corrigendum to the order of the NCLT, Bengaluru Bench sanctioning the Scheme of Amalgamation",
+    "doc_id": "106887563",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TVS Supply Chain Solutions is an asset-light supply chain services company that sells mainly to large industrial, automotive, consumer and technology customers, including 100 Fortune 500 companies. It operates in 26 countries across Asia, Europe, North America and Oceania. It has two segments. Integrated Supply Chain Solutions (ISCS) covers sourcing, in-plant logistics, warehousing, transport and aftermarket work, and was 70% of H1 FY27 revenue of ₹7,022 crore. Global Forwarding Solutions (GFS) covers ocean and air freight and was 30% (33% in Q2 FY27). By geography, India was 31% of H1 FY27 revenue and the rest of the world 69%. In FY26 Europe was the largest ISCS region at ₹4,822 crore, against ₹2,192 crore for India and about ₹1,021 crore for North America.",
+  "new": [
+   {
+    "name": "Aerospace & defence supply chain JV with ALA (TVS SCS ALA India)",
+    "kind": "partnership",
+    "what": "This is a 51:49 joint venture with ALA Mena to provide certified supply chain services to aerospace and defence customers in India. ALA's existing contracts with aircraft makers are expected to move into the JV. The JV has been formed, the shares were allotted on 6 October 2026, and its warehouse has EN 9120:2018 certification. Management says it is ready to do business but has no revenue yet. It is a sector the company was not in before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU in early 2026; JV agreement approved 4 June 2026; shares allotted 6 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10.19,
+     "target": "we aspire to reach almost Rs. 2,000 crores in year 5 of the operations",
+     "market": "It's a huge market, aerospace and defence (no figure given)"
+    },
+    "numbers_note": "The ₹10.19 crore is the board-approved further investment in the JV entity, not plant capex. Revenue is expected to begin in Q4 FY27; the August call had said H2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The year-5 aspiration of ₹2,000 crore equals about 16% of trailing sales of ₹12,770 crore. Three years out is only about year 2–3 of operations, and management said in November that FY28 will see an impact but not a big one. That points to a low single-digit share.",
+    "earnings_effect": "Management expects it to be margin accretive because entry barriers are high, and says ALA's own PBT margin was in the high single digits, well above the company's current 1.4% PBT margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Look, we aspire to reach almost Rs. 2,000 crores in year 5 of the operations."
+     },
+     {
+      "doc": "T1",
+      "quote": "At this moment, in these numbers, there is no revenue that is associated with ALA JV."
+     },
+     {
+      "doc": "T2",
+      "quote": "This industry being regulated and entry barriers are very high; this will definitely be margin accretive."
+     }
+    ],
+    "watch": "Revenue start has already slipped from H2 to Q4 FY27, and the ₹2,000 crore figure depends on ALA's customer contracts actually moving to the Indian JV."
+   },
+   {
+    "name": "Swamy & Sons 3PL acquisition (FMCG logistics in India)",
+    "kind": "acquisition",
+    "what": "The company acquired 100% of Swamy & Sons 3PL through its subsidiary FIT 3PL, completed in May 2026. The deal gives it an entry into FMCG logistics in India and regional distribution, where it was previously mostly in consumer durables. It added warehouse space in India and contributed ₹74 crore of revenue in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Definitive agreements 28 January 2026; completed May 2026 (consolidated from 22 May 2026)",
+    "numbers": {
+     "revenue_cr": 74,
+     "revenue_period": "Q2 FY27 (₹104 crore in H1 FY27)",
+     "share_of_sales_pct": 2.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue figures are the 'inorganic growth' bars in the P1 revenue bridge; 74/3,687 is about 2.0%. The ₹59.6 crore acquisition outflow in H1 FY27 is an acquisition cost, not capex. Before the deal, Swamy & Sons revenue was stated at about ₹200 crore a year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Q2 FY27 revenue of ₹74 crore annualises to about ₹300 crore, which is about 2.3% of trailing sales of ₹12,770 crore. With group sales guided to grow over 20% a year, that share is likely to fall below 2% unless the business grows much faster than the group.",
+    "earnings_effect": "Management says it is margin accretive at both EBITDA and PBT level, and that it was funded from internal cash with no new debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The results for Q2 and H1 FY27 include Swamy & Sons that we acquired in May 2026. This acquisition is margin accretive for us both on EBITDA and PBT."
+     },
+     {
+      "doc": "T4",
+      "quote": "Disha, Swamy & Sons on average basis, their revenue is about INR200 crores, and their margins are slightly higher than our current business."
+     }
+    ],
+    "watch": "The deal is small against group sales, and no growth target has been given for the FMCG business."
+   },
+   {
+    "name": "Sankyu (Japan) strategic MoU and 0.5% equity stake",
+    "kind": "partnership",
+    "what": "The company signed an MoU with Sankyu Inc. of Japan to combine its warehousing and transport with Sankyu's engineering, maintenance and on-site industrial support. The aim is to serve Japanese manufacturers, with possible extension beyond Asia, the Middle East and Africa. Sankyu intends to buy 0.5% of TVS SCS, and the regulatory approval is pending. The business collaboration agreement is expected in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "MoU signed August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY28, we will have an impact on the P&L, positive impact on the P&L because of the Sankyu partnership",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or deal value is stated. Management only says the impact in FY28 will be positive but not material.",
+    "earnings_effect": "Management describes the effect as positive from FY28; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "Sankyu intends to acquire a 0.5% equity stake in TVS SCS"
+     },
+     {
+      "doc": "T1",
+      "quote": "So again, FY28, we will have an impact on the P&L, positive impact on the P&L because of the Sankyu partnership."
+     }
+    ],
+    "watch": "It is still an MoU, with no signed operating agreement and the equity investment awaiting regulatory approval."
+   },
+   {
+    "name": "North America large robotic warehouse project and regional scale-up",
+    "kind": "capacity",
+    "what": "A large build-to-suit, robotics-enabled facility in North America went live in Q3 FY26, and a second site went live in Q4 FY26. Both serve key customers with manufacturing support. The project is now turning into revenue, and management aspires to reach about US$0.5 billion in North America.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Went live in Q3 FY26",
+    "numbers": {
+     "revenue_cr": 1021,
+     "revenue_period": "FY26 (ISCS North America)",
+     "share_of_sales_pct": 9.3,
+     "growth_pct": 28.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our aspiration is to get to about $0.5 billion in North America.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,021 crore is read from the P1 regional chart; the 28.3% is the stated annual growth from FY22 to FY26. Share is 1,021/11,003 of FY26 revenue. US$0.5 billion converts to about ₹4,250 crore at 85 per US$; no timeline was given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "North America was about 9% of FY26 sales and is growing about 28% a year. The US$0.5 billion (about ₹4,250 crore) aspiration would be about a third of trailing sales of ₹12,770 crore, but no date is attached. A share in the 10–25% band is therefore the stated-trajectory reading.",
+    "earnings_effect": "Higher depreciation and lease interest are weighing on earnings for now. No margin figure is given for the region.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In North America, we launched one of our large engagements, which went live in Q3 FY26, and we expect the volumes to start ramping up in the coming quarters."
+     },
+     {
+      "doc": "T5",
+      "quote": "Our aspiration is to get to about $0.5 billion in North America."
+     },
+     {
+      "doc": "T1",
+      "quote": "The increase in depreciation and interest on lease liabilities is primarily due to the new project in Northern America that we started in last year H2."
+     }
+    ],
+    "watch": "The US$0.5 billion aspiration has no timeline, and the region depends on a few large customers in only two verticals (industrial and auto)."
+   },
+   {
+    "name": "Renewable energy and power-sector customers in India",
+    "kind": "customer_class",
+    "what": "Over the last year the company has won several renewable and clean-energy customers in India for both warehousing and freight. These include a global renewable energy leader, an Asia-based renewable energy provider, an energy storage manufacturer and a wind turbine maker. Management names renewables as a growth vertical behind the 136% rise in GFS India revenue.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Wins reported from Q3 FY26 onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 136% growth figure is for GFS India as a whole, not for renewables alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figure is given for this vertical. 'Rail and Utilities' was 2.4% of FY26 customer revenue, but renewables are not split out.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Especially in India, our relentless focus on growth verticals such as renewables, automobiles, has led to a year-on-year growth of 136%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Particularly, India continued to deliver exceptionally well on business development with multiple large strategic wins across automotive, renewables and industrials."
+     }
+    ],
+    "watch": "The vertical is not sized anywhere, so it is unclear how much of the growth is renewables rather than automotive or one-off export volumes."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "Renewal of significant customer contracts in Europe with durations of 2 to 10 years",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have also successfully renewed significant customer contracts in Europe with a duration of 2-10 years."
+   },
+   {
+    "date": null,
+    "what": "Large North America engagement at a new build-to-suit facility, live from Q3 FY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In North America, we launched one of our large engagements, which went live in Q3 FY26, and we expect the volumes to start ramping up in the coming quarters."
+   },
+   {
+    "date": "2026-03-10",
+    "what": "40,000 sq. ft. warehouse in the Chennai Free Trade and Warehousing Zone to support Caterpillar's multi-country sourcing",
+    "customer": "Caterpillar",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "setting up a 40,000 sq. ft. warehousing facility at the Free Trade and Warehousing Zone (FTWZ) in Mannur Village, approximately 30 km from Chennai, India."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Integrated solutions win listed with a sovereign defence authority",
+    "customer": "Top Sovereign defence authority (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Top Sovereign defence authority"
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Pipeline/win listed with a European aircraft maker",
+    "customer": "European aircraft OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "European aircraft OEM"
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Pipeline/win listed with an Indian aerospace and defence manufacturer",
+    "customer": "Leading Indian aerospace & defense manufacturer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Leading Indian aerospace & defense manufacturer"
+   },
+   {
+    "date": "2026-02-11",
+    "what": "ISCS mandate from a global renewable energy leader in India",
+    "customer": "Global renewable energy leader (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "A sample of the mandates that we have secured on the ISCS side, a global renewable energy leader in India"
+   }
+  ],
+  "order_book": {
+   "value_cr": 8200,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Backed by an all-time high business development pipeline of Rs. 8,200 crores and a very steady conversion rate, we are targeting 20%+ revenue growth across both the segments in FY27."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-06",
+    "kind": "joint_venture",
+    "with": "ALA Mena Engines and Machinery Spare Parts Trading DWC-LLC (ALA Group, Italy)",
+    "what": "51:49 joint venture, TVS SCS ALA India Private Limited, for aerospace and defence supply chain services in India",
+    "opens": "Certified aerospace and defence logistics in India, a sector the company was not in, plus access to ALA's existing aircraft-maker customers",
+    "value_cr": 10.19,
+    "doc": "F054",
+    "quote": "approved the allotment of 1,99,90,000 equity shares to TVS SCS and ALA Mena, in the proportion of 51% and 49%, respectively, in the Target Entity."
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "joint_venture",
+    "with": "A.L.A Corporation",
+    "what": "Board approval of the joint venture agreement and further investment of up to ₹10.19 crore in the JV entity",
+    "opens": "Aerospace and defence sectors in India",
+    "value_cr": 10.19,
+    "doc": "F039",
+    "quote": "has approved the execution of a Joint Venture Agreement with A.L.A Corporation for the purpose of further investment of up to INR 10,19,00,000 (Indian Rupees Ten Crores and Nineteen Lakhs) in TVS Packaging Solutions Private Limited"
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "acquisition",
+    "with": "Swamy & Sons 3PL Private Limited",
+    "what": "100% acquisition through subsidiary FIT 3PL, including a primary investment of about ₹59.56 crore",
+    "opens": "FMCG and FMCD logistics and regional distribution in India",
+    "value_cr": 59.56,
+    "doc": "F034",
+    "quote": "to facilitate business expansion and strengthen the capabilities in Fast-Moving Consumer Goods & Fast-Moving Consumer Durables"
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "mou",
+    "with": "Sankyu Inc. (Japan)",
+    "what": "Strategic MoU across supply chain and engineering services; Sankyu intends to buy a 0.5% stake",
+    "opens": "Engineering, maintenance and on-site industrial support services, and access to Japanese manufacturers",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "Sankyu intends to acquire a 0.5% equity stake in TVS SCS"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Freight rates moved up in 2026 after a long decline, adding to volume-led GFS growth",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "recording substantial growth of 79.1% year-on-year and 30.6% sequentially on the back of significant volume growth as well as upward movement in the freight rates."
+   },
+   {
+    "condition": "Container and freight capacity shortages after the war, which management treats as a chance to win business",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, the situation, the unavailability and all of that, we see this as an opportunity also because the team works very hard with the customers to find out opportunities to meet their requirements."
+   },
+   {
+    "condition": "Localisation of India's aerospace and defence supply chain",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "this is the beginning of a partnership, which will also mushroom more as the aerospace and defence sector becomes more localized."
+   },
+   {
+    "condition": "Trade deals with the US and the EU that could stabilise global forwarding",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "With the U.S. trade deal hopefully getting commenced by, in phases from March and the European FTA, I think the opportunity for us to see the global forwarding business stabilize in the next fiscal is something which we are looking forward to."
+   },
+   {
+    "condition": "Risk of recession from war-driven supply chain disruption",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "I think like any other company at this moment, the biggest risk that I see is a recession coming."
+   }
+  ],
+  "summary": "Most of TVS SCS's current growth comes from its existing businesses, not from anything new. Sales rose 38.5% in Q2 FY27, driven by new contracts in existing services, a restructured freight business (GFS revenue up 79%) and higher freight rates. The genuinely new item is a 51:49 aerospace and defence joint venture with ALA. It is certified but has no revenue yet; revenue is expected from Q4 FY27, and management aspires to about ₹2,000 crore by year 5, about 16% of trailing sales of ₹12,770 crore, at margins above the group's. The Swamy & Sons acquisition gives an entry into FMCG logistics in India. It is already in the numbers at ₹74 crore in Q2, about 2% of sales, and is margin accretive but small. The Sankyu MoU is only at the announced stage, and the large North America robotics project is an expansion of an existing region (about ₹1,021 crore in FY26) with a US$0.5 billion aspiration that has no timeline. Compared with earlier calls, the latest call raised FY27 revenue guidance from mid-teens to over 20% and targets doubling operating PBT to about ₹200 crore. However, the 4% PBT margin goal slipped from Q4 FY27 to Q4 FY28. Still unproven: whether the defence JV converts ALA's customers on time, and how much of the GFS surge holds if freight rates fall.",
+  "nothing_new_because": null
+ }
+}

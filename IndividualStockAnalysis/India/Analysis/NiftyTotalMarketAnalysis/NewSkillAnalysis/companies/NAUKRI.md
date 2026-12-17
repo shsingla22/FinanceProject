@@ -205,14 +205,16 @@ From the documents:
 - *call of 30 Oct 2026* — “All said and done, IT companies are not hiring as many people as they were hiring earlier.”
 - *call of 30 Oct 2026* — “In fact, premium jobseeker views on Naukri grew by 25% year on year in Q2.”
 
+**Across the industry** (Internet & Catalogue Retail): of the 3 other companies read, 33% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 28 Oct 2026 | MD & CEO: announced, not yet effective | Sanjeev Bikhchandani takes over from Hitesh Oberoi (internal); Executive Vice Chairman, Managing Director and Group Chief Executive Officer (Key Managerial Personnel). resignation | 80 |
-| 26 Jun 2026 | CFO: effective | Himanshu Agarwal takes over from Ambarish Raghuvanshi (external); Chief Financial Officer (Key Managerial Personnel), and Additional Director of the Company, to be designated as Whole-time Director and Chief Financial Officer of the Company. interim holder replaced | 25 |
+| 28 Oct 2026 | MD & CEO: effective | Sanjeev Bikhchandani takes over from Hitesh Oberoi (internal); Managing Director and Chief Executive Officer (Key Managerial Personnel); successor designated Executive Vice Chairman, Managing Director and Group Chief Executive Officer. resignation | 80 |
+| 26 Jun 2026 | CFO: effective | Himanshu Agarwal takes over from Ambarish Raghuvanshi (external); Chief Financial Officer (Key Managerial Personnel), designated as Whole-time Director and Chief Financial Officer. interim holder replaced | 25 |
 
 From the filings: “The Board of Directors took note of the decision of Mr. Hitesh Oberoi (DIN: 01189953) to step down from his positions as Managing Director and Chief Executive Officer (Key Managerial Personnel) of the Company, with effect from the close of business hours on December 2, 2026, after nearly 27 years with Info Edge.”
 
@@ -238,11 +240,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 71 | 1 × 50 + 0.3 × 50 + 0.15 × 42 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 80 | a new chief executive from inside |
-| 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **91** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 87 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **83** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **16** | 30% of the rating |
-| **Rating** | **55 — C** |  |
+| **Rating** | **50 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

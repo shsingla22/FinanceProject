@@ -1,0 +1,1646 @@
+{
+ "symbol": "TEXRAIL",
+ "stamp": "d2c44543975bd1bf8c765b94ee062626",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:53:25",
+ "usage": {
+  "input": 135784,
+  "output": 28679,
+  "seconds": 225
+ },
+ "cost_usd": 1.1167159999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3834.0,
+   "sales_prev_ttm_cr": 4841.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 868.0,
+   "sales_growth_latest_quarter": -0.31001589825119236,
+   "opm_pct": 9.0,
+   "industry": "Railway Wagons",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 824
+  },
+  "left_out": [
+   "the letters of 27 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863973",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734338",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630306",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533753",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446579",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Texmaco Rail & Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436990",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Announcement under Reg 30 of SEBI LODR",
+    "doc_id": "106437938",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release\".",
+    "doc_id": "106438952",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106445569",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106450816",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106456925",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106467004",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106468288",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106470503",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates about Intimation regarding cessation of Wholly Owned Subsidiary - Panihati Engineering Udyog Private Limited",
+    "doc_id": "106473131",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Texmaco Rail & Engineering Completes Hydro-Mechanical Systems for 2000 MW Subansiri Lower Hydroelectric Project, Strengthening India s Renewable Energy Capacity\".",
+    "doc_id": "106491244",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106492808",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106492816",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106492825",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'ESG Rating by CFC Finlease Private Limited '.",
+    "doc_id": "106499216",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — change in firm name of Statutory Auditors of the Company.",
+    "doc_id": "106505071",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Texmaco Rail & Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526331",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on the unaudited financial results for the quarter and nine months ended 31st December, 2025\".",
+    "doc_id": "106527176",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — submission of Investor Presentation pertaining to unaudited financial results for the quarter and nine months ended 31st December, 2025",
+    "doc_id": "106527222",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106536501",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106537123",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Strategic Joint&#8239;Venture Shareholders &#8239;Agreement with RVNL\".",
+    "doc_id": "106540286",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release (Revised) — Corrigendum to Press Release dated 19th February, 2026.",
+    "doc_id": "106541289",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106544791",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106559269",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106561053",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "General Updates — General Updates on investor presentation",
+    "doc_id": "106563264",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 22.91 Crore (excl. taxes) from North Central Railway",
+    "doc_id": "106573444",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106575358",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Long Term Incentive Plan ( LTIP ) Scheme in its Board Meeting held on March 31, 2026.",
+    "doc_id": "106575541",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Outcome of Board Meeting — Fund Raising in its Board Meeting held on March 31, 2026.",
+    "doc_id": "106575549",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576366",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 41.47 Crores (excl. taxes) from M/s. Sushila Transport Pvt. Ltd.",
+    "doc_id": "106577681",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106578466",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106580394",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 23.57 Crores (excl. taxes) from Hindalco Industries Limited",
+    "doc_id": "106587642",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 27.18 Crore (excl. taxes) from Ultratech Cement Limited",
+    "doc_id": "106589383",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 0.39 Crore (excl. taxes) from South Eastern Railway",
+    "doc_id": "106590247",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106593330",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106596945",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106602504",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Launch of Global Capability Centers (GCCs) across India under the brand name \"invariz\" powered by ServiceNow platform marking Company's entry into AI-led global services and digital solutions \".",
+    "doc_id": "106603780",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts worth Rs. 187.28 Crores (excl. taxes) from Southern Railway",
+    "doc_id": "106604698",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106614461",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106614473",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106615389",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Texmaco Rail & Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619227",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Re-appointment of Internal Auditor & Cost Auditor for FY 2026-27.",
+    "doc_id": "106619270",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of Letter of Award of Rs. 4,045 crores from Tsiko Africa Logistics (Pty) Ltd. alongwith Barberry Holdings (Pty) Ltd.",
+    "doc_id": "106619356",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated 12.05.2026 titled \"TEXMACO secures landmark South African Rail Order opportunity worth more than INR 4,045 crores \".",
+    "doc_id": "106619365",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — submission of Investor Presentation pertaining to audited financial results of the Company for the quarter and year ended 31st March, 2026",
+    "doc_id": "106620185",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Updates as per NSE's mail dated 14.05.2026'.",
+    "doc_id": "106622325",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Clarification To Institutional Investor Advisory Services (IiAS) Voting Recommendation - Texmaco Rail & Engineering Ltd. - Postal Ballot'.",
+    "doc_id": "106624756",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of 2 Letters of Acceptance worth Rs. 191.99 Crores (incl. taxes) from South Central Railway",
+    "doc_id": "106625731",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of letter of award of order worth Rs. 28.58 Crores (incl. taxes) from Vedanta Aluminium Metal Limited",
+    "doc_id": "106638252",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Induction Of New Partner In The Existing Joint Venture Of The Company (Touax Texmaco Railcar Leasing Private Limited)",
+    "doc_id": "106653944",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Touax Group, Texmaco Rail and TrinityRail form landmark Partnership to transform India's Rs. 3 Lakh Crore Freight Rail Ecosystem-First of its kind Global Railcar Leasing Platform announced in India.\"",
+    "doc_id": "106654211",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Bagging/Receiving of orders/contracts — receiving a letter of intent worth Rs. 253.28 Crore (incl. taxes) from JSW (South) Rail Logistics Private Limited",
+    "doc_id": "106668423",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Bagging/Receiving of orders/contracts — receipt of letter(s) of award worth Rs. 11.65 Crores (incl. taxes) from Odisha Power Transmission Corporation Limited",
+    "doc_id": "106668969",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Acceptance worth Rs. 6.28 Crores (incl. taxes) from Western Railway",
+    "doc_id": "106673028",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Acceptance worth Rs. 5.49 Crores (incl. taxes) from Northern Railway",
+    "doc_id": "106677986",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Intent worth Rs. 4.71 Crores (incl. taxes) from Mangalore Coal Terminal Private Limited",
+    "doc_id": "106678546",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Orders worth Rs. 351.16 Crores in aggregate (incl. taxes) from JSW (South) Rail Logistics Private Limited and Sushila Transport Private Limited",
+    "doc_id": "106683871",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Acceptance worth Rs. 26.56 Crores (incl. taxes) from South Central Railway.",
+    "doc_id": "106684962",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Award worth Rs. 70.72 Crores (incl. taxes) from Central Warehousing Corporation.",
+    "doc_id": "106688686",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Intimation of resignation of Chief Financial Officer of the Company '.",
+    "doc_id": "106697634",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation of allotment of securities in Touax Texmaco Railcar Leasing Private Limited (Joint Venture Company) to the new Joint Venture Partner namely TrinityRail Global, Inc.",
+    "doc_id": "106710251",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Order worth Rs. 0.74 Crores (incl. taxes) from South Western Railway",
+    "doc_id": "106717031",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Texmaco Rail & Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722051",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Submission of Investor Presentation pertaining to Unaudited Financial Results for the quarter ended 30th June, 2026.",
+    "doc_id": "106723334",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106730495",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding with The Signalling Company, NV.",
+    "doc_id": "106734960",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Purchase Order worth Rs. 77.76 Crores (incl. taxes) from IVC Logistics Limited",
+    "doc_id": "106740026",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Agreements — Execution of Share Subscription & Shareholder''s Agreement",
+    "doc_id": "106745317",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Cessation of Wholly Owned Subsidiary - Texmaco Defence Technologies Limited",
+    "doc_id": "106745534",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — Investment in the Shares of its Subsidiary",
+    "doc_id": "106750205",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting for the Financial Year 2025-26'.",
+    "doc_id": "106754677",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding with Bochumer Verein Verkehrstechnik GmBH",
+    "doc_id": "106759285",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation — Resignation of Mr. Kishor Kumar Rajgaria as Chief Financial Officer of the company w.e.f. August 31, 2026.",
+    "doc_id": "106763313",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106763351",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Award worth USD 135 Million from Tsiko Africa Logistics (Pty) Ltd. together with Barberry Holdings (Pty) Ltd.",
+    "doc_id": "106763978",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Bagging/Receiving of orders/contracts — receipt of order worth Rs. 24.48 Crores (incl. taxes) from Transport Corporation of India Limited",
+    "doc_id": "106765250",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Orders worth Rs. 131.36 Crores in aggregate (incl. taxes) from Transport Corporation of India Limited and Touax Texmaco Railcar Leasing Private Limited",
+    "doc_id": "106771826",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771915",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Order worth Rs. 27.82 Crores (incl. taxes) from Hindalco Industries Limited",
+    "doc_id": "106777776",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784460",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Acquisition of Indolem Technologies Systems Private Limited by Subsidiary Company Texmaco Defence Technologies Limited",
+    "doc_id": "106802911",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Bagging/Receiving of orders/contracts — receipt of order worth Rs. 3.65 Crores (incl. taxes) from West Central Railway",
+    "doc_id": "106806174",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Bagging/Receiving of orders/contracts — Amendment in Contract from Ministry of Railways",
+    "doc_id": "106834056",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Texmaco Rail & Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847039",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106847071",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — Reappointment of Director",
+    "doc_id": "106847078",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Orders worth Rs. 428.55 Crores in aggregate (incl. taxes) from Ultratech Cement Ltd, Jujhar Logistics & Travels Ltd and APL Logistics Vascor Automotive Pvt. Ltd.",
+    "doc_id": "106848893",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — Investor Presentation for the quarter and half year ended 30th September, 2026",
+    "doc_id": "106854652",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106860352",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106861217",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106864992",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106867506",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106868224",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106869101",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106872021",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — incorporation of step down wholly-owned subsidiary company",
+    "doc_id": "106884127",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Texmaco Rail & Engineering makes railway freight wagons and steel castings, selling to Indian Railways, private wagon buyers and export customers. It also runs rail infrastructure contracting: electrification (the 'Bright Power' Infra Electrical division) and track, signalling and green energy work (the 'Infra Rail & Green' division). In the September 2026 quarter, standalone revenue was about ₹863 crore. Freight cars were 62.3% of standalone turnover, down from 74.7% a year earlier, and infra electrical rose to 27.8%. Consolidated sales for the last four quarters were ₹3,834 crore, against ₹4,841 crore in the four quarters before, because Indian Railways placed fewer wagon orders.",
+  "new": [
+   {
+    "name": "South Africa wagon supply and 15-year maintenance contract",
+    "kind": "geography",
+    "what": "In May 2026 Texmaco received a Letter of Award worth ₹4,045 crore from a South African train operator. It covers more than 2,235 freight wagons plus long-term maintenance. The award is roughly equal to the company's annual sales, and it pushed exports to 54% of the order book from 9% a year earlier. Management plans a facility in South Africa for the maintenance work. Revenue starts only in FY28.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of Award dated 12 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 4045,
+     "capex_cr": null,
+     "target": "Management said 'we expect that 50% should be adding up in the revenue of the coming year, coming financial year' for the wagon part; delivery runs through FY27, FY28 and one more quarter",
+     "market": null
+    },
+    "numbers_note": "The award was stated as USD 43,05,72,749, equal to ₹4,045 crore. In August 2026 management said this value covers only the wagons and the 15-year maintenance. They put maintenance at 30–35% of the value and the wagon part at 'a little more than INR2,000 crores'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About half of a wagon portion of roughly ₹2,000 crore in FY28 is ₹1,000 crore or more, which is about 26% of the trailing ₹3,834 crore of sales in that peak year. After wagon delivery ends, the remaining maintenance (30–35% of ₹4,045 crore spread over 15 years) is much smaller, so the contribution averaged over three years falls in the 10–25% band.",
+    "earnings_effect": "Management says export business carries 'very high profit margin' and calls these 'very good profitable orders'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "Tsiko Africa Logistics (Pty) Ltd. together with Barberry Holdings (Pty) Ltd has issued Letter of Award of USD 43,05,72,749 (equivalent to INR 4045 crores) for Rolling Stock Freight Wagons/ Locomotives/Components and long term maintenance thereof."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will be next fiscal onwards, sir, not in this fiscal."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is also reflected in our order book, where export has shot up to 54% against 9% on a Y-o-Y basis, fuelling upward trend in the profit margin because the export business has very high profit margin."
+     }
+    ],
+    "watch": "This is a Letter of Award whose delivery quantity 'may be less also, it may be more', no revenue arrives before FY28, and the company booked a ₹700 crore contingency provision citing large contracts that miss their expected outcome."
+   },
+   {
+    "name": "Diesel-electric locomotives for South Africa",
+    "kind": "product",
+    "what": "In September 2026 Texmaco won a separate award worth USD 135 million to design, make, supply and commission Wabtec ES43ACi 4,500 HP diesel-electric locomotives for the same South African operator. Texmaco has not built locomotives before. Management says the locomotives will be made mostly in India. The partner arrangement and the supplying entity are still under discussion.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Letter of Award filed 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1147.5,
+     "capex_cr": null,
+     "target": "Delivery within 20 to 24 months of signing",
+     "market": null
+    },
+    "numbers_note": "USD 135 million converted at ₹85 per US$, because the filing gives no rate. An analyst on the November call cited about ₹1,300 crore; management did not state that figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,147.5 crore delivered over about two years is roughly ₹575 crore a year, about 15% of ₹3,834 crore of sales while deliveries run. No further locomotive orders are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F081",
+      "quote": "Tsiko Africa Logistics (Pty) Ltd. together with Barberry Holdings (Pty) Ltd has issued Letter of Award of USD 135 Million for Design, Manufacture, Supply and Commission of TYPE: Wabtec ES43ACi – 4,500 HP Diesel-Electric Locomotives."
+     },
+     {
+      "doc": "T1",
+      "quote": "And regarding the locomotive, obviously, Texmaco will be part of the manufacturing, cannot be providing some of the stuffs to the integrator, but it's under discussion."
+     },
+     {
+      "doc": "T1",
+      "quote": "I mentioned that the locomotives mostly will be supplied from India."
+     }
+    ],
+    "watch": "This is a first locomotive job with an undecided execution structure and partner, so cost and timing risks are untested."
+   },
+   {
+    "name": "Shift of the wagon business to private and export customers",
+    "kind": "customer_class",
+    "what": "Indian Railways used to supply 90–95% of wagon orders. Texmaco's freight order book is now mostly private Indian buyers (steel, cement, aluminium, automobile logistics, leasing) and export customers, who take specialised wagons. Private and export orders rose from 21% of the freight order book in FY25 to 96.4% in Q1 FY27. After the Indian Railways option order in October, management put the share at 80–85%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "FY25–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 8000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management aims not to depend on one customer or domain for 'more than 40%'",
+     "market": "An analyst said the private market is about 10,000 wagons a year; management said it can remain in the range of 12,000 to 15,000"
+    },
+    "numbers_note": "The ₹8,000 crore is management's figure for the freight rolling stock order book in November 2026, executable over this year and next. It includes South Africa.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Freight cars are 62.3% of standalone turnover, and 80–85% of the freight order book is private and export.",
+    "earnings_effect": "Management says specialised wagons carry higher pricing and margin. Volumes are lower than for commodity wagons built for Indian Railways.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The share of private sector and export orders increased from 21% in FY25 to 79% in FY26 and further to 96.4% in Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's more around 80%, 85% is private and export, and around 15% to 16% is Indian Railway."
+     },
+     {
+      "doc": "T1",
+      "quote": "Freight cars contributed 62.3% of standalone turnover this quarter compared to 68.8% in Q1 and 74.7% same quarter last year."
+     }
+    ],
+    "watch": "Sales fell 31% year on year because specialised wagon output 'will never match with the numbers of the commodity wagon', so volume recovery is unproven."
+   },
+   {
+    "name": "Electrical infrastructure (Bright Power) scale-up, including power transmission",
+    "kind": "business_line",
+    "what": "The railway electrification business is not new, but it is growing fast. FY26 revenue grew 66% to ₹610 crore. Q1 FY27 revenue was ₹175 crore, up 76.8%, and Q2 was almost ₹250 crore. The division is also bidding outside railways, for example a transmission-line order from Odisha Power Transmission Corporation.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": 610,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 27.8,
+     "growth_pct": 66,
+     "order_book_cr": 1600,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said the quarterly run rate 'has all the possibilities to touch upon 4-figure'",
+     "market": null
+    },
+    "numbers_note": "The 27.8% is the share of standalone Q2 FY27 turnover that management described as 'infra electrical business'.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹250 crore a quarter is about ₹1,000 crore a year, about 26% of ₹3,834 crore of sales. The ₹1,600 crore backlog is to be executed over about the next four to six quarters.",
+    "earnings_effect": "EBIT margin was 10.8% in FY26, and Q1 FY27 was 150 basis points better year on year. In November 2025 management cited 'higher teens EBITDA'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "has grown by 66% to a revenue of INR610 crores with an EBIT margin of 10.8%, and it shows phenomenal growth for days to come."
+     },
+     {
+      "doc": "T1",
+      "quote": "we reached almost INR250 crores in one quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we have an order backlog of around INR1,600 crores to be executable within this financial year and next four quarters."
+     }
+    ],
+    "watch": "Contract revenue is lumpy and needs continuous new tender wins to keep growing."
+   },
+   {
+    "name": "Railway signalling, interlocking and Kavach (Infra Rail & Green)",
+    "kind": "business_line",
+    "what": "The Infra Rail & Green division has been winning signalling work: MRVC signalling (₹219 crore), automatic block signalling (₹192 crore), gate interlocking (₹187 crore), MSDAC and electronic interlocking, and a first Kavach-related order (₹26.56 crore). It signed an MoU with The Signalling Company of Belgium for ETCS and Kavach development. The division turned to a positive EBIT margin in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Orders from February 2026 onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 41,
+     "order_book_cr": 1159.94,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1,159.94 crore order book (including taxes, July 2026) covers the whole Infra Rail & Green division, not signalling alone. The 41% is management's Q2 quarter-on-quarter rail infra growth.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,159.94 crore executed over the stated 18–24 month terms is about ₹580–770 crore a year, roughly 15–20% of ₹3,834 crore. The signalling part alone is smaller.",
+    "earnings_effect": "Low margin so far. The division moved from an EBIT loss to a 1.4% EBIT margin in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "F064",
+      "quote": "With this new order, the outstanding order book of the Company's Infra Rail & Green Energy division stands at Rs. 1,159.94 Crores (inclusive of taxes)."
+     },
+     {
+      "doc": "T2",
+      "quote": "The Rail Infra and the Green -- the Infra Rail & Green business reported a positive EBIT margin of 1.4% compared to an EBIT loss in the corresponding quarter last year"
+     },
+     {
+      "doc": "F072",
+      "quote": "to establish a strategic collaboration regarding ETCS solution including but not limited to the purpose of the contemplated Kavach development for the Indian market."
+     }
+    ],
+    "watch": "Margins are thin, Kavach is still at the MoU stage, and legacy contracts have hurt this division before."
+   },
+   {
+    "name": "Defence business (Texmaco Defence Technologies)",
+    "kind": "business_line",
+    "what": "Texmaco set up a defence subsidiary with ₹200 crore of capex earmarked. A defence fund, Calculus, agreed to invest up to ₹200 crore for a 30% stake. The subsidiary then acquired Indolem Technologies Systems. Management mentioned areas that 'may include autonomous kind of vehicles' but has not disclosed products.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval around May 2026; fund agreement 14 August 2026; acquisition 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore capex is Texmaco's earmark. A separate ₹200 crore is the outside fund's investment in the subsidiary.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for defence.",
+    "earnings_effect": "Investment phase. Effect on earnings not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we first came to you to inform that we have earmarked a capex of around INR200 crores around defence business, right?"
+     },
+     {
+      "doc": "F074",
+      "quote": "Upon completion of the proposed subscription, Calculus shall hold 30% of the equity share capital of TDTL, and TDTL shall accordingly cease to be a wholly-owned subsidiary and shall become a subsidiary of the Company."
+     },
+     {
+      "doc": "T3",
+      "quote": "which may include autonomous kind of vehicles and other stuff."
+     }
+    ],
+    "watch": "There are no disclosed products, customers or orders yet."
+   },
+   {
+    "name": "Invariz global capability centres and AI services",
+    "kind": "business_line",
+    "what": "Texmaco launched a network of global capability centres under the 'invariz' brand, running on the ServiceNow platform. They provide design and AI-led digital services, first internally and then to outside clients. The first centre was soft-launched in Faridabad at the end of 2025.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Soft launch late 2025; brand launch 29 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "The company had soft launched the first centre in Faridabad at the end of last year, with plans to scale operations to other locations."
+     },
+     {
+      "doc": "T3",
+      "quote": "Ultimately, the vision is that it will be a commercial AI."
+     },
+     {
+      "doc": "T4",
+      "quote": "That we want to start that in next 2 quarters, we believe we have got some orders."
+     }
+    ],
+    "watch": "External revenue has not been shown, and the business is far from Texmaco's engineering core."
+   },
+   {
+    "name": "Wagon leasing joint venture expanded with TrinityRail",
+    "kind": "partnership",
+    "what": "TrinityRail of the US joined Touax and Texmaco in the Indian wagon-leasing joint venture. Texmaco's stake falls from 50% to 34%. The JV runs about 35 rakes and is ready to invest in about 100 more. It places wagon orders with Texmaco, for example ₹132 crore in December 2025 and ₹106.88 crore in September 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 3 June 2026; shares allotted to Trinity July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 106.88,
+     "capex_cr": null,
+     "target": "Management wants 'at least a 50% share in terms of the business from a jump from 15% to 50%' of leasing",
+     "market": null
+    },
+    "numbers_note": "An analyst cited ₹1,800 crore of JV investment over 3–5 years for about 100 trains, and management answered 'Yes'. That is JV spending, not Texmaco sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not say how much of the JV's planned spending becomes Texmaco wagon orders.",
+    "earnings_effect": "Texmaco's share of JV profit is now 34%. A one-time JV gain of about ₹75–76 crore (an analyst's figure) was booked as exceptional income, which the CFO called non-recurring.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "our stakes will be 34%, from 50% to 34%."
+     },
+     {
+      "doc": "T2",
+      "quote": "So today, we have around 35 rakes operating in -- through leasing. And on a near term, we are absolutely ready to invest around to start with around 100 rakes further."
+     }
+    ],
+    "watch": "The value to Texmaco depends on how much of the JV's demand is placed with it, now that it holds a smaller stake."
+   },
+   {
+    "name": "Wabtec joint venture: air brakes and condition monitoring",
+    "kind": "partnership",
+    "what": "A JV with Wabtec is entering air-brake equipment and a predictive maintenance and condition-monitoring system. It is also working on new wagon and bogie designs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Texmaco with Wabtec is coming up into the air brake equipment sphere, which remains a very critical component, and we believe there is a significant market in India to work around that."
+     },
+     {
+      "doc": "T2",
+      "quote": "it is also coming up with some predictive maintenance and condition monitoring system, which is going to be a new entry into the market by anybody in the domain."
+     }
+    ],
+    "watch": "No products, orders or revenue have been disclosed."
+   },
+   {
+    "name": "Railway wheels and wheelsets",
+    "kind": "business_line",
+    "what": "Texmaco signed an MoU with Bochumer Verein Verkehrstechnik of Germany to explore wheels, wheelsets and axles. The aim includes internal use, after wheelset shortages from Rail Wheel Factory held back wagon output in FY26.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "MoU August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an MoU exists, with no capex, capacity or revenue figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F078",
+      "quote": "to record the broad terms for exploring and pursuing potential collaboration in the field of railway wheels, wheelsets, axles and related rail vehicle components."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we intend to be in the wheel business."
+     }
+    ],
+    "watch": "Two competitors are said to be near the end of building their wheel plants, and Texmaco has only an MoU."
+   },
+   {
+    "name": "Texmaco Nymwag tank-wagon joint venture",
+    "kind": "partnership",
+    "what": "This is an Indian JV with Nymwag, a European tank-wagon maker, set up to bring new wagon designs to India and for export. It has initial G-105 approval from the railways' standards body and needs a prototype order to proceed. Its plant is almost ready to produce.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We got the initial approval of G-105 certification, and we are under the condition that first we have to create a prototype or start manufacturing something."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the plant is almost production ready."
+     }
+    ],
+    "watch": "It still waits on a railway prototype order."
+   },
+   {
+    "name": "Passenger mobility: coach interiors, bogie frames, planned coaches",
+    "kind": "business_line",
+    "what": "Through Saira Asia, Texmaco makes passenger-coach interiors, including for Vande Bharat. It has small developmental orders for coach bogie frames. It plans to manufacture passenger coaches and metro cars, helped by a design MoU with Hormann.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Saira Asia acquired before FY26; bogie frame orders April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 30,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Saira Asia had 'a little less than INR30 crores' of orders in its first year. Bogie frame orders were ₹0.93, ₹0.39 and ₹3.06 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated orders total about ₹34 crore against ₹3,834 crore of sales. Coach manufacturing is only a plan.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We could have around a little less than INR30 crores order in the last year after we took over."
+     },
+     {
+      "doc": "F034",
+      "quote": "West Central Railway has awarded an order of Rs. 0.93 crore as a developmental order for 38 nos. Bogie frame for ICF design coaches."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are planning to go into the manufacturing of the passenger coaches also."
+     }
+    ],
+    "watch": "Management says it will not enter metro or coaches until it is sure of profit, so timing is open."
+   },
+   {
+    "name": "Track products: weldable CMS crossings",
+    "kind": "product",
+    "what": "The foundry has become an approved source of weldable crossings for Indian Railways' track renewal. It has orders from several railway zones, the largest worth ₹48.60 crore with delivery to January 2029.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Supplies started around Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 60.26,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is the sum of crossing orders worth ₹48.60, ₹2.79, ₹5.74 and ₹3.13 crore filed in November 2026.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹60 crore of orders spread over up to two years is well under 2% of ₹3,834 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And we are an approved developed source by railway. And our supply has started this quarter, last quarter."
+     },
+     {
+      "doc": "F095",
+      "quote": "North Western Railway has awarded an order of Rs. 48.60 crores for Supply of 968 sets of 1 in 12 BG Weldable CMS Crossing for 60E1 Rail in R-260 Grade on PSC Sleepers in accordance with RDSO Drg."
+     }
+    ],
+    "watch": "The orders are small and phased."
+   },
+   {
+    "name": "Real estate development of surplus land",
+    "kind": "business_line",
+    "what": "After restructuring, about 12 acres of land near Kolkata became free. The company created a separate division to develop it rather than sell it.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed before November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value or timeline is given. Management says the division will not be long-running.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "It is 12 acres of land."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we decided that this will be a separate business division."
+     }
+    ],
+    "watch": "Management mentioned land-ceiling law issues, and development timing is undefined."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-12",
+    "what": "Freight wagons with long-term maintenance for a South African train operator (Letter of Award)",
+    "customer": "Tsiko Africa Logistics (Pty) Ltd. with Barberry Holdings (Pty) Ltd.",
+    "value_cr": 4045,
+    "new_segment": true,
+    "doc": "F049",
+    "quote": "Tsiko Africa Logistics (Pty) Ltd. together with Barberry Holdings (Pty) Ltd has issued Letter of Award of USD 43,05,72,749 (equivalent to INR 4045 crores) for Rolling Stock Freight Wagons/ Locomotives/Components and long term maintenance thereof."
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Wabtec ES43ACi diesel-electric locomotives; USD 135 million converted at an assumed ₹85 per US$",
+    "customer": "Tsiko Africa Logistics (Pty) Ltd. with Barberry Holdings (Pty) Ltd.",
+    "value_cr": 1147.5,
+    "new_segment": true,
+    "doc": "F081",
+    "quote": "Tsiko Africa Logistics (Pty) Ltd. together with Barberry Holdings (Pty) Ltd has issued Letter of Award of USD 135 Million for Design, Manufacture, Supply and Commission of TYPE: Wabtec ES43ACi – 4,500 HP Diesel-Electric Locomotives."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Three private wagon orders, the largest worth ₹329.53 crore from Jujhar Logistics for 15 auto-carrier rakes",
+    "customer": "Ultratech Cement, Jujhar Logistics & Travels, APL Logistics Vascor Automotive",
+    "value_cr": 428.55,
+    "new_segment": false,
+    "doc": "F093",
+    "quote": "the Company has received three orders aggregating to Rs. 428.55 Crores, details of which are as under:"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Option-clause addition of 1,020 BOXNS wagons",
+    "customer": "Ministry of Railways",
+    "value_cr": 412.32,
+    "new_segment": false,
+    "doc": "F089",
+    "quote": "it has increased the ordered quantity for Manufacture and Supply of BOXNS wagons from 3,400 to 4,420 (i.e. by an additional quantity of 1,020 BOXNS wagons valued at Rs. 412.32 crores)"
+   },
+   {
+    "date": "2026-11-14",
+    "what": "464 auto-carrier wagons",
+    "customer": "IVC Logistics Limited",
+    "value_cr": 362.85,
+    "new_segment": false,
+    "doc": "F096",
+    "quote": "IVC Logistics Limited has awarded an order of Rs. 362.85 crores for supply & manufacturing of 464 wagons comprising Auto Car Taller wagon type ACT 3 and Brake Van type BVCM wagon."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "BLSS, BLCS and BFNV rakes",
+    "customer": "JSW Group",
+    "value_cr": 357.11,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "JSW Group has awarded an order of Rs. 357.11 crores for Manufacture and Supply of BLSS, BLCS and BFNV Rakes along with BVCM Wagons."
+   },
+   {
+    "date": "2026-07-01",
+    "what": "BFNSM1 and ACT1 rakes",
+    "customer": "JSW (South) Rail Logistics and Sushila Transport",
+    "value_cr": 351.16,
+    "new_segment": false,
+    "doc": "F063",
+    "quote": "the Company has received two orders aggregating to Rs. 351.16 Crore, details of which are as under:"
+   },
+   {
+    "date": "2026-11-21",
+    "what": "553 BFNSM1 and BVCM wagons (Letters of Intent)",
+    "customer": "JSW Rail Infra Logistics and JSW (South) Rail Logistics",
+    "value_cr": 230.58,
+    "new_segment": false,
+    "doc": "F099",
+    "quote": "the Company has received 2 LOIs aggregating to Rs. 230.58 Crores, details of which are as under:"
+   },
+   {
+    "date": "2026-02-16",
+    "what": "Signalling equipment for a Mumbai suburban line",
+    "customer": "Mumbai Railway Vikas Corporation Ltd.",
+    "value_cr": 219.18,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "M/s. Mumbai Railway Vikas Corporation Ltd. has awarded an order of Rs. 219.18 crores for Design, Supply, Installation, Testing and Commissioning of Signalling equipments/gears"
+   },
+   {
+    "date": "2026-05-15",
+    "what": "Automatic block signalling works",
+    "customer": "South Central Railway",
+    "value_cr": 191.99,
+    "new_segment": false,
+    "doc": "F054",
+    "quote": "South Central Railway has issued 2 Letters of Acceptance having total value of Rs. 191.99 Crores for Comprehensive Signalling and Telecommunication Works for Provision of Automatic Block Signalling System."
+   }
+  ],
+  "order_book": {
+   "value_cr": 9923,
+   "as_of": "2026-06-30",
+   "doc": "T2",
+   "quote": "As of June 30, 2026, company's order book is standing at INR9,923 crores"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-03",
+    "kind": "joint_venture",
+    "with": "TrinityRail Global (with Touax)",
+    "what": "Trinity joined the Touax Texmaco wagon-leasing joint venture; Texmaco's stake falls to 34%",
+    "opens": "A larger wagon-leasing platform for private Indian freight customers, which in turn places wagon orders with Texmaco",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "our stakes will be 34%, from 50% to 34%."
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "partnership",
+    "with": "Vagus Def Tech & Aerospace Fund-1 (Calculus)",
+    "what": "The fund invests up to ₹200 crore in Texmaco Defence Technologies for a 30% stake",
+    "opens": "Outside capital for the new defence business",
+    "value_cr": 200,
+    "doc": "F074",
+    "quote": "for investment up to Rs. 200 Crores, whereby the first Rs. 100 Crores will be invested by way of subscribing to fresh issuance of equity shares"
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "acquisition",
+    "with": "Indolem Technologies Systems Private Limited",
+    "what": "Acquired by the defence subsidiary",
+    "opens": "Defence technology capability; details not given",
+    "value_cr": null,
+    "doc": "F087",
+    "quote": "Acquisition of Indolem Technologies Systems Private Limited by Subsidiary Company Texmaco Defence Technologies Limited"
+   },
+   {
+    "date": "2026-08-27",
+    "kind": "mou",
+    "with": "Bochumer Verein Verkehrstechnik GmbH, Germany",
+    "what": "MoU to explore collaboration on wheels, wheelsets and axles",
+    "opens": "A possible wheel and wheelset business",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "to record the broad terms for exploring and pursuing potential collaboration in the field of railway wheels, wheelsets, axles and related rail vehicle components."
+   },
+   {
+    "date": "2026-08-10",
+    "kind": "mou",
+    "with": "The Signalling Company NV, Belgium",
+    "what": "Strategic collaboration on ETCS and Kavach development",
+    "opens": "Train-protection signalling systems for India",
+    "value_cr": null,
+    "doc": "F072",
+    "quote": "to establish a strategic collaboration regarding ETCS solution including but not limited to the purpose of the contemplated Kavach development for the Indian market."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "mou",
+    "with": "Škoda Digital S.R.O., Czech Republic",
+    "what": "MoU to explore railway digitalisation solutions",
+    "opens": "Railway digital solutions",
+    "value_cr": null,
+    "doc": "F071",
+    "quote": "to explore the potential for exploring business opportunities in the field of railway digitalization solutions."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Rail Vikas Nigam Limited (RVNL)",
+    "what": "Joint venture for rolling stock and rail infrastructure; shareholders' agreement press release dated 19 February 2026 (F022)",
+    "opens": "Larger rail projects in India and abroad, but no tender has been won yet",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So we are waiting for the right size of tender or opportunities to work with."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Wabtec",
+    "what": "JV for air-brake equipment and condition monitoring, plus new bogie designs",
+    "opens": "Critical wagon components and digital maintenance products",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Texmaco with Wabtec is coming up into the air brake equipment sphere, which remains a very critical component, and we believe there is a significant market in India to work around that."
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "partnership",
+    "with": "ServiceNow",
+    "what": "The invariz global capability centres run on the ServiceNow platform",
+    "opens": "AI-led global services and digital solutions",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "under the brand name - invariz powered by ServiceNow platform - marking its entry into AI-led global services and digital solutions."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "HORMANN Vehicle Engineering GmbH",
+    "what": "Design partner for the global capability centre",
+    "opens": "Passenger mobility and locomotive design services",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Texmaco has also signed an MOU with HORMANN Vehicle Engineering GmbH as a partner of our Global Capability Center association to offer world-class passenger mobility designing services, including locomotives."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian Railways has placed far fewer wagon orders, apart from an option-clause top-up in October 2026",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "so we are almost INR386 crores lower, predominantly in the freight car business."
+   },
+   {
+    "condition": "Private buyers are ordering more specialised wagons, helped by railway policies that encourage private investment and new designs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And a lot of private wagon orders are coming and railway is also working to come up with a lot of policies for introduction of new design wagons."
+   },
+   {
+    "condition": "Geopolitical supply-chain stress and high oil and gas prices disrupted component supply in early FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I think it was a general phenomenon because the oil and gas prices were so high, and we had to always control the consumption considering that there could be a crisis."
+   },
+   {
+    "condition": "Changing US tariffs hurt foundry exports to the US; management says conditions are now stabilising",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our rail adjacency business like profitable export to the U.S. found a bit of rough weather because of constant fluctuation of tariff situation."
+   },
+   {
+    "condition": "Wheelset supply depends on the government's Rail Wheel Factory; this curbed FY26 output but is easing",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And we are dependent on the supply of Rail Wheel Factory."
+   }
+  ],
+  "summary": "The biggest new thing at Texmaco is the South African award: ₹4,045 crore for wagons and 15-year maintenance, plus a USD 135 million (about ₹1,150 crore at ₹85 per US$) award for locomotives, a product it has never built. Together they exceed a year of sales (₹3,834 crore), but per the latest call they bring no revenue until FY28. Already visible in the numbers are the move of the wagon business to private and export buyers (80–85% of the freight order book, per the November 2026 call) and the fast-growing electrical infrastructure division (about ₹250 crore a quarter, ₹1,600 crore backlog, roughly 26% of sales on a yearly run rate). Several ventures are at an early stage: defence (₹200 crore earmarked, an outside fund taking 30%, one acquisition), signalling and Kavach, the invariz AI centres, the Wabtec, Nymwag and enlarged Trinity leasing JVs, a wheels MoU, passenger-coach parts and track crossings. None of these has disclosed revenue of any size. Management's Vision 2030 aims to reach ₹9,000–10,000 crore of sales, with ₹5,000–6,000 crore from these new businesses, and to lift margins toward the mid-teens. Today's EBITDA margin is about 10%. Changes in the latest call: the locomotive part is now a separate, priced award; South African revenue is pushed fully to FY28; and the private and export share eased from 96.4% to 80–85% after the Indian Railways option order. Unproven: execution of a first locomotive order and a South Africa facility; whether ₹700 crore of contingency provisions, booked against reserves and flagged by the auditors, signal contract risk; and a 31% year-on-year fall in sales that management keeps saying will rebound.",
+  "nothing_new_because": null
+ }
+}

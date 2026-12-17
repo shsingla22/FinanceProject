@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## PETRONET — Petronet LNG Ltd.
 
@@ -13,7 +13,7 @@
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Pursuant to Regulation 30 of SEBI LODR Regulations, 2015, it is hereby informed that the Board, in its Meeting held on 2nd October 2026, has approved the appointment of Shri Sanjay Kumar (DIN: 08346704), Director (Marketing), GAIL (India) Limited as Managing Director & CEO of the Company with effect from the date of vacancy i.e. 13th May 2027 on the recommendation of Nomination and Remuneration Committee of the Board.” — [2026-10-02 Change in Management](https://nsearchives.nseindia.com/corporate/PETRONET_02102026181613_intimationappointmentsigned21026.pdf)
 
-*All 3 filing(s) read for the seats:* [2026-10-02 Change in Management](https://nsearchives.nseindia.com/corporate/PETRONET_02102026181613_intimationappointmentsigned21026.pdf) · [2026-03-18 Appointment](https://nsearchives.nseindia.com/corporate/PETRONET_18032026202805_intimationappointment_sd.pdf) · [2026-03-02 Change in Director(s)](https://nsearchives.nseindia.com/corporate/PETRONET_02032026104840_SEintimationchangeindirectorsi23.pdf)
+*All 4 filing(s) read for the seats:* [2026-12-08 Change in Director(s)](https://nsearchives.nseindia.in/corporate/PETRONET_08122026162107_SEintimationchangeindirectorsi.pdf) · [2026-10-02 Change in Management](https://nsearchives.nseindia.com/corporate/PETRONET_02102026181613_intimationappointmentsigned21026.pdf) · [2026-03-18 Appointment](https://nsearchives.nseindia.com/corporate/PETRONET_18032026202805_intimationappointment_sd.pdf) · [2026-03-02 Change in Director(s)](https://nsearchives.nseindia.com/corporate/PETRONET_02032026104840_SEintimationchangeindirectorsi23.pdf)
 
 ### 2. Financials — the last three years
 
@@ -21,7 +21,7 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 52,729 | 50,982 | 43,495 |
 | Sales growth (%) | -12.0 | -3.3 | -14.7 |
-| Operating profit (₹ cr) | 5,209 | 5,525 | 5,335 |
+| Operating profit (₹ cr) | 5,209 | 5,525 | 5,338 |
 | Operating profit margin (%) | 9.9 | 10.8 | 12.3 |
 | PAT (₹ cr) | 3,652 | 3,973 | 3,913 |
 | PAT growth (%) | 9.8 | 8.8 | -1.5 |
@@ -36,8 +36,6 @@
 | Working-capital days | 9.0 | 7.0 | 2.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/PETRONET.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹285.50 on 2026-10-01 (the close before) → ₹326.45 on 2026-11-26: **+14.3%**; Nifty 500 +10.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

@@ -1,0 +1,479 @@
+{
+ "symbol": "INDOTECH",
+ "stamp": "8374f9f3e74a80d1d69aeb0d127e42bc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:29",
+ "usage": {
+  "input": 100458,
+  "output": 7772,
+  "seconds": 62
+ },
+ "cost_usd": 0.557272,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 901.0,
+   "sales_prev_ttm_cr": 730.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 238.0,
+   "sales_growth_latest_quarter": 0.3005464480874316,
+   "opm_pct": 13.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 977
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — the outcome of the Board meeting held on November 13, 2025",
+    "doc_id": "106441641",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — the outcome of the board meeting and unaudited financial results for the quarter and half year ended Sept 30, 2025 - Updated",
+    "doc_id": "106442072",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106442737",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Indo Tech Transformers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444585",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106455262",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — intimation of ESG report for the FY 2024-25",
+    "doc_id": "106465760",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders",
+    "doc_id": "106492616",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Indo Tech Transformers Limited has submitted to the Exchange, the outcome and financial results for the period ended December 31, 2025.",
+    "doc_id": "106520423",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Submission of outcome of board meeting and financial results in Machine Readable Form/ Legible Copy'.",
+    "doc_id": "106527585",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Bagging/Receiving of orders/contracts — amendment to the disclosure made on 09th January 2026",
+    "doc_id": "106555051",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Indo Tech Transformers Limited has submitted to the Exchange, the audited financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106631882",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106632308",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Intimation of Annual Secretarial Compliance Report for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106633367",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Corrigendum to BM Outcome dated May 20, 2026'.",
+    "doc_id": "106635937",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Re-submission of financial results for the period ended 31st March 2026 in Machine Readable Form'.",
+    "doc_id": "106660982",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106677383",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — ''Expansion of Product Portfolio to 400 kV Transformer Segment\"",
+    "doc_id": "106709949",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Indo Tech Transformers Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106737778",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Corporate Action - Intimation of book closure from September 17, 2026 to September 23, 2026'.",
+    "doc_id": "106738005",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Date of the AGM, Record Date, Book Closure and Cut-off Date for E-Voting",
+    "doc_id": "106759296",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of orders",
+    "doc_id": "106762452",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging orders - Corrigendum to submission dated August 31, 2026",
+    "doc_id": "106764667",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders",
+    "doc_id": "106766976",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Investor Presentation for the quarter ended on June 30, 2026'.",
+    "doc_id": "106777792",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Investor Presentation for the quarter June 30, 2026'.",
+    "doc_id": "106778556",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Product launch — expansion of product portfolio to 400 kV Transformer segment",
+    "doc_id": "106789466",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Prestigious Order for Supply of Power Transformers for a Steel Plant in the Eastern Region of India",
+    "doc_id": "106827724",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Indo Tech Transformers Limited has submitted to the Exchange, the unaudited financial results for the quarter and half yearly ended September 30, 2026.",
+    "doc_id": "106856504",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — Investor presentation for the quarter and half year ended on September 30, 2026",
+    "doc_id": "106864022",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indo-Tech Transformers makes power and distribution transformers at a single plant in Kancheepuram, Tamil Nadu. It sells to transmission and distribution utilities, EPC contractors, industrial customers and renewable-energy developers. It reports one business with no segment split, and has no subsidiaries. Revenue from operations was ₹782.08 crore in FY2025-26 and ₹901 crore over the four quarters to September 2026. The company is 70.29% held by Shirdi Sai Electricals Limited, which is itself a transformer maker. The Chairman says the company deliberately keeps a strong industrial focus and limits its utility business.",
+  "new": [
+   {
+    "name": "Entry into 400 kV (extra-high-voltage) transformers",
+    "kind": "product",
+    "what": "Until now the company's range stopped at 220 kV. In July 2026 NTPC qualified it to supply 400 kV transformers for battery energy storage (BESS) projects. It has since won a first order for two 90 MVA 400 kV units through an EPC contractor. In September 2026 it won a ₹42.88 crore award from Leap Green Energy that includes two 125 MVA 400/33 kV units. This opens larger transmission, BESS and renewable-evacuation projects that its old range could not serve.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "NTPC approval and first order disclosed 24 July 2026; second 400 kV award disclosed 23 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 42.88,
+     "capex_cr": 360,
+     "target": "enhancement of plant capacity to 50,000 MVA upto 400 KV range of Transformers executable over the following Financial Years 2028-2029",
+     "market": "We expect strong growth in transformer demand, particularly in the 220 kV and 400 kV voltage classes."
+    },
+    "numbers_note": "The ₹42.88 crore Leap Green award (₹42,88,14,000) covers two 400/33 kV units and two 230/33 kV units, so only part of it is 400 kV. The value of the first 2 x 90 MVA 400 kV order is not stated. The ₹360 crore capex is for the whole expansion to 50,000 MVA, not only for 400 kV.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only valued order touching 400 kV is ₹42.88 crore, about 4.8% of trailing sales of ₹901 crore, and it is only partly 400 kV. The documents give no revenue target for the 400 kV range, so its future share cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "This approval marks a significant milestone in the Company's technological capabilities and expands its product portfolio from the existing 220 kV range to the 400 kV range."
+     },
+     {
+      "doc": "F017",
+      "quote": "we received order for supply of 2 nos. 90 MVA 400 kV transformers through one of the reputed EPC."
+     },
+     {
+      "doc": "F026",
+      "quote": "2 transformers of 125 MVA each in the 400/33 kV voltage class for a Solar project for the account Magnolia Powertec Private Limited"
+     }
+    ],
+    "watch": "The company has not yet delivered or field-proven any 400 kV unit, and the full 400 kV-capable capacity is not due until March 2029."
+   },
+   {
+    "name": "Phased capacity expansion from 14,000 MVA to 50,000 MVA",
+    "kind": "capacity",
+    "what": "Capacity rose from 9,000 MVA in FY2024-25 to 12,000 MVA in FY2025-26 and to 14,000 MVA by June 2026. The plant is running at 80-90% utilisation. The board has approved four capex tranches: ₹75 crore to reach 16,000 MVA, ₹25 crore for 20,000 MVA, ₹35 crore for 25,000 MVA, and ₹360 crore for 50,000 MVA including 400 kV. That is about ₹495 crore in total, against net worth of about ₹374 crore at March 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First capex approved 31 December 2024; tranches added 13 November 2025, 20 May 2026 and 26 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 495,
+     "target": "to expand manufacturing capacity from 9,500 MVA to 50,000 MVA in a phased manner over the next two years",
+     "market": null
+    },
+    "numbers_note": "The ₹495 crore total equals the sum of the ₹75, ₹25, ₹35 and ₹360 crore approvals. The annual report's MD&A says 'over the next two years', but the exchange filing (F016) gives March 2029 as the completion date. The CFO says 25,000 MVA by FY2026-27, while F012 says 25,000 MVA by FY2028-29. Net worth of ₹37,370 lakh was converted to ₹373.7 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Going from 14,000 MVA, already 80-90% used, to 50,000 MVA more than triples capacity. If filled, the added output would exceed the current ₹901 crore of sales. The documents state no revenue per MVA and no sales target, so this band depends on utilisation and timing.",
+    "earnings_effect": "Management says it can run about 16,000 MVA on SAP S/4HANA and AI 'without a proportionate increase in management manpower'. The MD&A says the capex is funded from internal accruals. No margin guidance is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Board has approved a capital expenditure plan of approximately INR 495 crore to expand manufacturing capacity from 9,500 MVA to 50,000 MVA in a phased manner over the next two years."
+     },
+     {
+      "doc": "F016",
+      "quote": "has considered and approved an additional Capital Expenditure (CAPEX) Proposal of INR 360 Crores for enhancement of plant capacity to 50,000 MVA upto 400 KV range of Transformers executable over the following Financial Years 2028-2029."
+     },
+     {
+      "doc": "R1",
+      "quote": "followed by a further ramp-up to 14,000 MVA in June 2026."
+     }
+    ],
+    "watch": "The spend exceeds net worth; the AGM sought borrowing powers of ₹500 crore above net worth despite the 'internal accruals' wording; and documents give conflicting timelines for the expansion."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-02",
+    "what": "Supply of 26 power transformers (17 x 80 MVA 220/33 kV and 9 x 80 MVA 132/33 kV)",
+    "customer": "Andhra Pradesh Transmission Corporation Limited (AP TRANSCO)",
+    "value_cr": 165.55,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "The aggregate value of the order under the said PO is INR 165.55 Crores plus applicable taxes."
+   },
+   {
+    "date": "2025-11-26",
+    "what": "Supply of 11 transformers (112/160, 87.5/125 and 70/100 MVA) for NTPC projects, for delivery August-October 2026",
+    "customer": "Four EF Constructions",
+    "value_cr": 91.26,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "The aggregate value of the order under the said PO is INR 91.26 Crores plus applicable taxes."
+   },
+   {
+    "date": "2026-01-09",
+    "what": "Supply of 6 x 220 kV 165 MVA transformers. This order was cancelled on 11 March 2026 because of project delay.",
+    "customer": "ReNew Wind Energy (JAMB) Private Limited",
+    "value_cr": 64.99,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "Reason for terminations – Project Delay"
+   },
+   {
+    "date": "2026-08-31",
+    "what": "Supply of 5 power transformers (3 x 170/175 MVA and 2 x 125 MVA), for delivery January-April 2027",
+    "customer": "Waaree Renewable Technologies Limited",
+    "value_cr": 55,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "The aggregate value of the order under the said LoA is INR 55 Crores plus applicable taxes (Rounded Off)."
+   },
+   {
+    "date": "2026-10-24",
+    "what": "Supply of 4 x 220/33 kV power transformers for a steel plant in eastern India",
+    "customer": "Shyam SEL & Power Limited",
+    "value_cr": 47.485,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "These prestigious orders have an aggregate value of ₹47.485 Crores plus applicable taxes."
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Two 125 MVA 400/33 kV transformers for a solar project and two 125 MVA 230/33 kV transformers for a wind project",
+    "customer": "Leap Green Energy Group",
+    "value_cr": 42.88,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "amounting to Rs. 42,88,14,000 plus applicable GST."
+   },
+   {
+    "date": "2026-03-11",
+    "what": "Orders from various renewable projects received in one week",
+    "customer": null,
+    "value_cr": 80,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "The company has received orders worth around 80 Crores in last 1 week from various renewable projects"
+   },
+   {
+    "date": "2026-07-24",
+    "what": "First 400 kV order: 2 x 90 MVA 400 kV transformers for NTPC BESS projects through an EPC contractor",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "we received order for supply of 2 nos. 90 MVA 400 kV transformers through one of the reputed EPC."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1339.1,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "The Company’s order book stood at approximately INR 1339.1 Crores as on March 31, 2026, providing strong revenue visibility for FY 2026-27 and beyond."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Demand for higher-voltage transformers is rising with transmission build-out and upward revisions to generation plans.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "We expect strong growth in transformer demand, particularly in the 220 kV and 400 kV voltage classes."
+   },
+   {
+    "condition": "New sources of demand from data centres, battery storage, STATCOMs, HVDC and reactors.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Data centres, battery energy storage systems, STATCOMs, HVDC transmission corridors, and reactors will further accelerate this demand."
+   },
+   {
+    "condition": "The national 500 GW renewable target needs transformers for power evacuation.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s target of achieving 500 GW of renewable energy capacity by 2030 continues to provide significant opportunities for the transformer industry."
+   },
+   {
+    "condition": "Raw material costs (copper, CRGO steel, oil) are putting pressure on prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Owing to the raw material cost, the price pressure is immense, and it is impacting the entire industry."
+   },
+   {
+    "condition": "Competition is intense in utility tenders.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The transformer industry remains competitive, particularly in utility tenders."
+   }
+  ],
+  "summary": "Indo-Tech is still a single-product transformer maker, but two things about it are new. First, it has moved into 400 kV extra-high-voltage transformers. NTPC qualified it for BESS projects in July 2026, and it has two first orders, one unvalued and one ₹42.88 crore award that is only partly 400 kV. Neither has been delivered yet, and no revenue target is given, so the size of this business cannot be judged. Second, and much larger, it is expanding capacity from 14,000 MVA to 50,000 MVA with about ₹495 crore of approved capex. That is more than its net worth of about ₹374 crore and is due by March 2029. If the new capacity is filled, it could add more than today's ₹901 crore of trailing sales. Demand looks supportive: the order book was ₹1,339 crore at March 2026, about 1.5 times trailing sales, and recent wins include a ₹165.55 crore AP TRANSCO order. That utility order sits against the Chairman's stated policy of limiting utility exposure. The documents say nothing about the margins of 400 kV products or the new capacity. The open risks are execution of the expansion, conflicting timelines, possible borrowing despite the 'internal accruals' claim, and raw-material price pressure. No call transcript or partnership appears in the documents.",
+  "nothing_new_because": null
+ }
+}

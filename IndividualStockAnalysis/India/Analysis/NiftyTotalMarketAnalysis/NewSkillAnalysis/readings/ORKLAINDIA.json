@@ -1,0 +1,748 @@
+{
+ "symbol": "ORKLAINDIA",
+ "stamp": "0db0417808aa6cc921ff68cd57290669",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:45",
+ "usage": {
+  "input": 115577,
+  "output": 14440,
+  "seconds": 114
+ },
+ "cost_usd": 0.751108,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2697.0,
+   "sales_prev_ttm_cr": 2458.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 776.0,
+   "sales_growth_latest_quarter": 0.19384615384615378,
+   "opm_pct": 16.0,
+   "industry": "Other Food Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 673
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855443",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734552",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640802",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537865",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449836",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-01",
+    "title": "Investor presentation",
+    "doc_id": "106875343",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844478",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441854",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Consolidated results for the quarter ended 30th September 2025\".",
+    "doc_id": "106441950",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Orkla India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441975",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106489334",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Change of Corporate Identification Number of Orkla India Limited'.",
+    "doc_id": "106498822",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI(LODR) Regulations, 2015'.",
+    "doc_id": "106504745",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530029",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Orkla India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530043",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release on financial results for the quarter ended December 31, 2025\".",
+    "doc_id": "106530066",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Outcome of Board Meeting held on March 10, 2026",
+    "doc_id": "106554016",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI(LODR) Regulations, 2015'.",
+    "doc_id": "106593923",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"A Taste of Tradition: MTR brings back its annual cultural and culinary fest- MTR Karunadu Swada 2026\".",
+    "doc_id": "106599903",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Notification to Stock Exchange'.",
+    "doc_id": "106602570",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"MTR Launches its MTR Minute Fresh Batter Range in Hyderabad\".",
+    "doc_id": "106603836",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Orkla India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629549",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Orkla India Limited reports resilient FY26; advances strategic transformation for future growth\".",
+    "doc_id": "106629579",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Re-appointment of Internal Auditor",
+    "doc_id": "106629678",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Outcome of Board Meeting held on June 09, 2026'.",
+    "doc_id": "106659089",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"MTR strengthens its breakfast leadership with the launch of Protein Breakfast Range \".",
+    "doc_id": "106701395",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106705351",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report FY 2025-26'.",
+    "doc_id": "106711101",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Orkla India Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106724102",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Orkla India records double-digit revenue growth in Q1 FY 27, back after eight quarters \".",
+    "doc_id": "106724130",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"MTR Reinforces its Commitment to North Karnataka with New Regional Offerings\".",
+    "doc_id": "106746646",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"MTR Expands its Sweets Portfolio with New Formats and Innovations\".",
+    "doc_id": "106811178",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106814807",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Resignation — Resignation of Mr Atle Vidar Nagel Johansen as Chairman of the company w.e.f. October 26, 2026.",
+    "doc_id": "106829812",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Appointment — Appointment of Ms Maria Syse Nybraaten as Chairperson of the company w.e.f. October 27, 2026.",
+    "doc_id": "106829863",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Reconstitution of Committees",
+    "doc_id": "106830788",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Orkla India Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the period ended September 30, 2026.",
+    "doc_id": "106844467",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Orkla India delivers broad-based Q2 growth; revenue rises 19.4% and PAT grows 19.2%\".",
+    "doc_id": "106844687",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Grant of Employee Stock Options under the Orkla India Limited Employee Stock Option Plan 2025",
+    "doc_id": "106849412",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 23 and 24, 2026.",
+    "doc_id": "106869904",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106869908",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — Reconstitution of Committees",
+    "doc_id": "106869910",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office Address of the Registrar and Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106875195",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Orkla India is a packaged food company built on two heritage brands, MTR (Karnataka and Andhra Pradesh) and Eastern (Kerala). It sells spices (pure spices such as chilli and coriander, and blended masalas) and convenience foods (breakfast mixes, meals and sweets), mostly through general trade in South India and increasingly through digital and quick commerce. In FY26 spices were 65% of revenue and convenience foods 35%. By geography, South India was 70%, international 21% (about 70% of that from the GCC, i.e. the Gulf states) and the rest of India 9%. Revenue for the four quarters to September 2026 was ₹2,697 crore. The latest quarter's 19.4% growth came mainly from price increases on spices, with volume up 2.9%.",
+  "new": [
+   {
+    "name": "Project Bolt: digital-commerce-led pan-India expansion",
+    "kind": "business_line",
+    "what": "Project Bolt is the company's programme to build digital and quick commerce into a growth platform. Its purpose is to take MTR's South Indian breakfast, meals and sweets to younger consumers in India's top 28 cities, beyond the company's southern strongholds. The company has invested in people, technology, analytics, social media content and digital-first innovations. Digital commerce rose to 10% of domestic revenue in Q2 FY27, and digital sales outside South India grew 33.6%. This matters because it is the main route by which a largely regional company can reach national demand.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Project Bolt was announced with the Q4 FY26 results in May 2026; T1 says it is in the final quarter of implementation. Digital commerce itself grew 38% in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 23.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Take South Indian food to younger and affluent consumers in India's largest cities through digital commerce.",
+     "market": "Convenience foods and packaged spices sold through digital commerce in the top 28 cities, forecast to grow at a 25.8% three-year CAGR to ₹59bn (₹5,900 crore) by FY29"
+    },
+    "numbers_note": "The 10% share is of domestic revenue, not total revenue. Domestic revenue was 81.1% of Q2 FY27 revenue, so digital commerce is roughly 8% of total sales. Growth of 23.0% is for Q2 FY27. ₹59bn = ₹5,900 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Digital commerce is 10% of domestic sales, which is roughly 8% of total sales. It is growing at 23% year on year, faster than the company overall, so it would pass 10% of total sales within about three years if that pace holds. Part of this growth is customers shifting channel rather than new sales.",
+    "earnings_effect": "Management says gross and contribution margins are higher in digital commerce because the products sold there lean towards convenience foods. Project Bolt brand and advertising spend is a time-bound investment that is currently holding down EBITDA. Excluding Bolt and PLI (production-linked incentive) effects, H1 FY27 EBITDA grew 12.2% against 7.8% reported.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Digital commerce increased its contribution to our domestic business from 8.9% in Q1 FY27 to 10% in Q2 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the same time, digital commerce revenues from rest of India has grown at 33.6% year-on-year in Q2, encouraging evidence that the channel can help our brands travel beyond their traditional strongholds."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the answer is the contribution margins are much better in digital commerce because of the mix of products we sell."
+     }
+    ],
+    "watch": "Margin after the heavy brand spending on these platforms is not disclosed, and part of the growth may be existing customers moving from offline to online channels."
+   },
+   {
+    "name": "Ready-to-eat sweets (Mysore Pak range and new sweet formats)",
+    "kind": "product",
+    "what": "MTR has moved from powdered sweet mixes such as Gulab Jamun into ready-to-eat sweets, led by Mysore Pak. These are sold in about 50,000 outlets and pushed nationally through quick commerce in the top 28 metros. In October 2026 MTR launched 8 more sweet products, taking the sweets portfolio to 27 offerings, with close to 15 launches for this festive season.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "T5 describes the ready-to-eat Mithai launches in Q2 FY26. T4 says they were launched 'about a couple of years ago'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 47.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 47.5% growth is for the FY26 festive season (Q2 plus Q3 combined). Sales are not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for ready-to-eat sweets. The whole convenience foods category was ₹271 crore in Q2 FY27, and sweets are one of its three platforms.",
+    "earnings_effect": "Not stated for sweets specifically. Management says convenience foods carry significantly better margins than pure spices.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "However, our ready-to-eat sweets, which we recently launched about a couple of years ago, products like Mysore Pak, the segment has delivered a strong growth of 47.5% during the full festive season, which is quarter two plus quarter three combined."
+     },
+     {
+      "doc": "F025",
+      "quote": "is strengthening its presence in the sweets category with the launch of 8 new products, taking its portfolio to a total of 27 offerings spanning traditional favourites"
+     },
+     {
+      "doc": "T1",
+      "quote": "In the Sweets segment, again, it's a segment that is exploding in terms of number of entrants in this market."
+     }
+    ],
+    "watch": "Management itself calls competition in sweets substantial, and the results of this festive season (Q3 FY27) are not yet reported."
+   },
+   {
+    "name": "MTR Minute Fresh wet batter expanded to Hyderabad",
+    "kind": "geography",
+    "what": "MTR's fresh idli-dosa batter was kept in Bangalore only until its business model was stable. It was launched in Hyderabad in April 2026 and has taken 5% to 7% of that market. Management says it will stabilise Hyderabad before entering other large cities.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The product has been in Bangalore for about two to three years. The Hyderabad launch was on 29 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our focus now is to stabilize Hyderabad before we take to the next, large cities in India.",
+     "market": null
+    },
+    "numbers_note": "The 5–7% figure is market share in Hyderabad, not a share of company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed. The product is sold in only two cities, where MTR is the number two brand in wet batter.",
+    "earnings_effect": "Management said the business model and its margin had reached a level that justifies expanding to other metros. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "MTR Foods, a part of Orkla India, today announced the launch of its MTR Minute Fresh Batter range in Hyderabad."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we had already picked up 5% to 7% market share in Hyderabad market, and we will continue."
+     },
+     {
+      "doc": "T4",
+      "quote": "The good news is that the business model with its margin has reached a position where we can now look for expansion of the same to other metro towns."
+     }
+    ],
+    "watch": "Fresh batter has short shelf life and faces established competition, so each new city must prove itself one at a time."
+   },
+   {
+    "name": "MTR Prakriti premium single-origin spices (digital-first brand)",
+    "kind": "product",
+    "what": "MTR Prakriti is MTR's first digital-first brand. It sells premium single-origin spices (Byadgi and Guntur chilli, Araku turmeric, Kumbhraj coriander, and now hing) through its own D2C (direct-to-consumer) site and quick-commerce platforms in five metros. It targets affluent consumers across India rather than the South only.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "It was described as 'recently launched' in the February 2026 call (Q3 FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents say 38% of sales come from non-South markets and that the D2C repeat rate is 21%. No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is disclosed.",
+    "earnings_effect": "Not stated. It is positioned as premium.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "To serve this emerging need, we have recently launched MTR Prakriti, MTR's first-ever digital-first brand with its own dedicated D2C site and the only D-com-led business targeting all India led by metros."
+     },
+     {
+      "doc": "T3",
+      "quote": "38% of our sales are coming from non-South markets, indicating a strong acceptance of our core regions beyond our core regions."
+     }
+    ],
+    "watch": "This is a niche premium line with no disclosed scale."
+   },
+   {
+    "name": "Gen Z / protein breakfast portfolio",
+    "kind": "product",
+    "what": "The company launched six products aimed at younger consumers, including its first protein-rich breakfast range, which is palm-oil free and uses plant protein. These are sold mainly through digital commerce in large cities and form part of 38 innovations launched in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27. The Protein Breakfast Range press release is dated 17 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And finally, we have launched 6 new innovations to build a portfolio focused on Gen Z, our first protein-rich breakfast for younger consumers who are seeking convenient and nutritional-led meal solutions."
+     },
+     {
+      "doc": "F019",
+      "quote": "100 years, announced the launch of its Protein Breakfast Range, further strengthening its leadership in the breakfast category through consumer-led innovation."
+     }
+    ],
+    "watch": "It is too early to know whether these launches will repeat-purchase and scale."
+   },
+   {
+    "name": "MTR entry into pure spices in Karnataka and Andhra Pradesh",
+    "kind": "product",
+    "what": "Before the Eastern acquisition, about 90% of MTR's spice sales were blended masalas. Using Eastern's pricing and buying know-how, MTR moved seriously into pure spices from 2022. It has more than doubled its volumes since then, and its household penetration rose from 20.3% to 30.6% in Karnataka and from 4.3% to 13% in Andhra Pradesh.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2022",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 40% is volume growth in Q2 FY26. Pure spices across the group are about 26% of total revenue, but MTR's share of that is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "MTR's pure-spice revenue is not disclosed. Management did not have the salience figure to hand when asked.",
+    "earnings_effect": "Lower margin than the existing business. Pure spices are priced at about a 10% markup over the wholesale commodity price, and management says convenience foods earn significantly better margins than pure spices.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We made the shift in 2022 and over the last three years we've actually more than doubled the volumes of MTR in these in Karnataka and in Andhra Pradesh"
+     },
+     {
+      "doc": "T1",
+      "quote": "On the single spices or the pure spices as we call it, in that space we keep a 10% markup on top of the wholesale prices of the raw commodity."
+     }
+    ],
+    "watch": "Pure spices behave like a commodity, so revenue swings with chilli and coriander prices and margins are thin."
+   },
+   {
+    "name": "Eastern convenience foods (5-minute breakfast, Madhuram sweet mixes)",
+    "kind": "product",
+    "what": "Eastern is mainly a spices brand (about 50% pure spices and 45% blended). The company is building it into a 'complete foods player' with Kerala breakfasts that cook in five minutes (puttu, appam) and the Madhuram payasam range. These are sold in Kerala and to the Malayali diaspora in the GCC. The Kerala distribution restructuring, which created a dedicated convenience-food network, supports this push.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in the November 2025 call (Q2 FY26). The separate convenience-food distribution network in Kerala was completed in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, the thought process is to clearly make Eastern a complete foods player rather than having such a dominant play in pure spices.",
+     "market": null
+    },
+    "numbers_note": "Convenience foods are the balance of Eastern's sales after about 50% pure spices and about 45% blended spices, so roughly 5%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed. Convenience foods are only around 5% of Eastern's own mix.",
+    "earnings_effect": "Management expects it to strengthen and improve Eastern's margin profile over the long term. It says the new value-added Eastern products are much more profitable than earlier ones.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the thought process is to clearly make Eastern a complete foods player rather than having such a dominant play in pure spices."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we're currently executing a plan where we will continue to build the convenience foods portfolio in Eastern."
+     }
+    ],
+    "watch": "This depends on the Kerala distribution restructuring, which runs to March 2027 and in which Eastern has lost market share."
+   },
+   {
+    "name": "Eastern Arabic masalas for local Gulf consumers",
+    "kind": "customer_class",
+    "what": "Beyond its traditional Malayali diaspora customers, Eastern sells a range of Arabic spices aimed at local Arab households in the GCC. The range now accounts for one-third of Eastern's household penetration in Saudi Arabia. GCC revenue grew 22.7% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built over roughly four years, according to the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 22.7% growth is for the whole GCC business, not the Arabic range alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the Arabic range. International sales were 18.9% of Q2 FY27 revenue, with GCC about 70% of that.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "At a second level, we are accelerating our penetration with a launch of Arabic masalas to appeal to the local Arabic population."
+     },
+     {
+      "doc": "T4",
+      "quote": "Eastern Arabic range now contributes to one-third of brand Eastern's household penetration in Saudi Arabia."
+     }
+    ],
+    "watch": "Household penetration is not the same as revenue, and the GCC is exposed to West Asia disruption."
+   },
+   {
+    "name": "Non-dairy ready meals for UK and Europe",
+    "kind": "geography",
+    "what": "Non-tariff barriers block exports of dairy-containing products to the UK and Europe. The company has been reformulating its paneer-based ready meals into a non-dairy range so it can sell them in those markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Q1 FY27, according to the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our innovation agenda on the international business was focused on reformulating our popular paneer-based ready meals into a non-dairy range for UK and European markets."
+     }
+    ],
+    "watch": "There is no evidence yet of sales or listings."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Spice prices have reversed sharply into inflation after two years of deflation. The spice cost index was up 48.2% year on year in Q2 FY27, driven by chilli and coriander. The company has raised prices by about 20%, which lifted revenue growth to 18.4%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Revenue growth was led by pricing actions taken to address significant input cost inflation."
+   },
+   {
+    "condition": "The same input-cost inflation is squeezing margins. Q2 FY27 EBITDA margin fell about 100 basis points year on year to 15.9%, and price increases are also slowing spice volumes.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This year, the commodity cycle has reversed sharply, resulting in significant input cost inflation."
+   },
+   {
+    "condition": "The rise of quick commerce gives an efficient route to reach consumers outside the South.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But what we have realized after the emergence of quick commerce is that quick commerce is a far more efficient medium to drive that growth, right?"
+   },
+   {
+    "condition": "Spices are slowly shifting from loose to branded. The organised share of the South Indian market is about 40%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If you look at the last 5 years, we have seen a shift from almost 30%-35% organized to almost 40% organized market."
+   },
+   {
+    "condition": "The production-linked incentive (PLI) scheme ends after FY27. The company recognised ₹20.5 crore of PLI in FY25 and some PLI again in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "And I'd just also like to remind you, this is also the last year for the PLI scheme, so FY ‘26-‘27 is also the last year of the PLI scheme."
+   }
+  ],
+  "summary": "The company's 2026 jump in growth (19.4% revenue growth in Q2 FY27) is driven mainly by an industry change: spice prices swung from deflation to inflation and were passed on in roughly 20% price increases. Volume grew only 2.9%, and EBITDA margin fell to 15.9%. The most material new thing is Project Bolt, the digital and quick commerce push that takes MTR's South Indian foods to the top 28 cities. Digital commerce is already 10% of domestic sales (roughly 8% of total sales), is growing 23%, and grew 33.6% outside South India. It could reach 10% or more of total sales in about three years, at higher contribution margins, though Bolt's brand spending is currently holding back EBITDA. The other new items are product and market extensions: ready-to-eat sweets (up 47.5% in the FY26 festive season), fresh batter in Hyderabad (5–7% market share), MTR Prakriti premium spices, a protein breakfast range, MTR's move into pure spices, Eastern's convenience foods, Arabic masalas in the Gulf and non-dairy meals for Europe. None of these has disclosed revenue, so their size cannot be judged from the documents. There are no acquisitions, partnerships or order-type wins; management only states that M&A is a priority. Still unproven: whether volumes recover once price increases settle, whether digital growth is incremental rather than channel migration, and whether the Kerala distribution restructuring (due to finish by March 2027) wins back lost share.",
+  "nothing_new_because": null
+ }
+}

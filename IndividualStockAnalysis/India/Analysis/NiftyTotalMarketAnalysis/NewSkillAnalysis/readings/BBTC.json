@@ -1,0 +1,422 @@
+{
+ "symbol": "BBTC",
+ "stamp": "e76d97bae5c42eb7b1d1dddc5d9dad94",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:58",
+ "usage": {
+  "input": 94393,
+  "output": 5230,
+  "seconds": 44
+ },
+ "cost_usd": 0.48217200000000005,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20671.0,
+   "sales_prev_ttm_cr": 18859.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5698.0,
+   "sales_growth_latest_quarter": 0.15274125025288288,
+   "opm_pct": 18.0,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 579
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Bombay Burmah Trading Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443850",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106448592",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — The Bombay Burmah Trading Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534228",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534268",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106534284",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Updates — ' Communication To Members Regrading TDS'.",
+    "doc_id": "106536024",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 26, 2026.",
+    "doc_id": "106569454",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — the sale of Tea Plantations -Dunsandle Estate",
+    "doc_id": "106569461",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106572453",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Resignation — Resignation of Mr. Rajiv Arora as Chief Operating Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576264",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — The Bombay Burmah Trading Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620897",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — The Bombay Burmah Trading Corporation Limited has informed the Exchange that the Board has approved the date of convening the 161st Annual General Meeting (AGM) of the members of the Corporation on Thursday, 13th August, 2026 through video conference/other audio-visual means and record date for determining names of members entitled to attend and vote at the AGM is fixed at Thursday, 6th August, 20",
+    "doc_id": "106620911",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Intimation to shareholders holding shares in physical mode for KYC updation",
+    "doc_id": "106652500",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation — Resignation of Mrs Gandhali Upadhye as Company Secretary & Compliance Officer of the company w.e.f. July 10, 2026.",
+    "doc_id": "106694006",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694017",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106702050",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Annual Report for the Financial Year ended 31st March 2026 and the Web-link of the Notice of Annual General Meeting and the Annual Report.",
+    "doc_id": "106702055",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106705445",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106724925",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Resignation — Resignation of Mr. Jeya Harris Naveen as Chief Operating Officer - Electromags Division (Senior Management Personnel) of the company w.e.f. August 04, 2026.",
+    "doc_id": "106724926",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — The Bombay Burmah Trading Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741372",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106757425",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 30, 2026.",
+    "doc_id": "106802586",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — appointment of Company Secretary and Compliance Officer",
+    "doc_id": "106802611",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr. Saghan Srivastava as Company Secretary & Compliance Officer of the company w.e.f. September 30, 2026.",
+    "doc_id": "106802705",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Appointment — Appointment of Mr Vijay Aditya Raghavan as the Chief Operating Officer of the Corporation's Electromags Division w.e.f. October 12, 2026.",
+    "doc_id": "106813778",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106814940",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation regarding shifting of corporate office of the Registrar and Share Transfer Agent'.",
+    "doc_id": "106847560",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — The Bombay Burmah Trading Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858540",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106858548",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106858552",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106858566",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bombay Burmah Trading Corporation is a Wadia Group holding and operating company. Its consolidated sales were ₹19,241.05 crore in FY2025-26, against standalone total revenue of only ₹427.27 crore, so almost all consolidated sales come from subsidiaries. The documents name Britannia Industries Limited as its one material listed Indian subsidiary and Leila Lands Limited (Mauritius) as a material overseas subsidiary, but they do not break the consolidated sales down by subsidiary. Its own businesses are tea plantations in Tamil Nadu (22% of standalone turnover), auto electric components under the Electromags name (65%, ₹191.77 crore) and dental products under Dental Products of India (13%, ₹37.71 crore). Sales for the last four quarters were ₹20,671 crore, 9.6% above the ₹18,859 crore of the four quarters before.",
+  "new": [
+   {
+    "name": "Tea exports to China",
+    "kind": "geography",
+    "what": "In FY2025-26, buyers in China became active purchasers of the company's tea, especially its lower-priced CTC grades. Management lists China exports as an opportunity that reduces its dependence on Middle Eastern and European markets. Total tea exports nevertheless fell over the year, and the documents do not state the China figure.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26, as described in the Management Discussion and Analysis for that year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total tea exports, of which China is one part, were ₹6.92 crore in FY2025-26 against ₹11.54 crore in FY2024-25, or 14% of tea sales. The China portion is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All tea exports were ₹6.92 crore in FY2025-26, about 0.03% of ₹20,671 crore in trailing consolidated sales. Even the whole tea division is a small fraction of standalone revenue of ₹427 crore.",
+    "earnings_effect": "Management says China demand gave better realisations on CTC grades, which normally sell at low prices. The documents give no profit figure for it.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "China was predominately active with purchase of BBTCL tea and contributed to our exports."
+     },
+     {
+      "doc": "R1",
+      "quote": "This enabled us with better realization for our CTC leaf grades, which normally have a low ASP and weak markets."
+     },
+     {
+      "doc": "R1",
+      "quote": "Exports to China and reduced dependance on trade with middle East and European countries."
+     }
+    ],
+    "watch": "Total tea exports fell by about 40% in the year and the tea estate base is shrinking, so it is unproven that China demand will be lasting or material."
+   },
+   {
+    "name": "EV-related components at Electromags",
+    "kind": "product",
+    "what": "The Electromags auto electric components division says its growth came partly from expansion in components for electric vehicles. It supplies original equipment makers such as Lucas TVS, Hero MotoCorp and TVS Motors. Division turnover rose to ₹191.77 crore from ₹174.52 crore. The documents do not separate out EV revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mentioned in the FY2025-26 annual report; no start date is given",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The documents say the automotive electronic components market is projected to exceed USD 65 billion by 2026, and that India's auto components industry had a turnover of about USD 80 billion in FY25."
+    },
+    "numbers_note": "The market figures are in US dollars as the documents state them and are not converted. No EV-specific revenue is given. Electromags as a whole had a turnover of ₹191.77 crore in FY2025-26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The entire Electromags division, ₹191.77 crore, is about 0.9% of ₹20,671 crore in trailing consolidated sales. Any EV portion is therefore well under 2%.",
+    "earnings_effect": "Not stated for EV parts. Electromags as a whole earned a segment operating margin of 6.43% in FY2025-26, against 6.40% in the year before.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Growth was driven by increased supplies to OEMs, expansion in EV‑related components, and steady export demand."
+     }
+    ],
+    "watch": "There is no figure, customer or capacity tied to EV parts, so it is unclear whether this is a real new line or just part of the existing mix."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "A new four-year plantation wage agreement raised wages by 7% and labour costs by about 9% for the year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The four-year wage agreement effective July 2025 has increased wages by 7%, translating to an overall ~9% rise in labour costs for the year."
+   },
+   {
+    "condition": "The Tea Board of India has withdrawn its incentives for orthodox tea production and exports.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The discontinuation of orthodox tea production and export incentives by the Tea Board of India reduces"
+   },
+   {
+    "condition": "Geopolitical tension in the Middle East, Russia and Turkey is expected to cut tea exports.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The exports will fall with the rise in geopolitical tensions in the Middle East and in Europe’s two largest tea markets, Russia & Turkey all of which together account for around 10% of total global consumption."
+   },
+   {
+    "condition": "Erratic weather cut the company's tea production by 16% in the year and raises pest risk.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Climate volatility and pest pressure: Unpredictable weather patterns, linked to broader shifts in Global Warming are disrupting traditional production cycles."
+   },
+   {
+    "condition": "Electrical and electronic content per vehicle is rising, which supports demand for Electromags' products.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "By FY 2025–26, electrical and electronic systems have become a dominant constituent of vehicle architecture, accounting for approximately 40–45% of overall vehicle value, compared to about 20% two decades earlier."
+   }
+  ],
+  "summary": "Very little at this company is genuinely new. The material available here is the opening part of the FY2025-26 annual report and a year of exchange filings, with no call transcripts or presentations. Consolidated sales of about ₹20,671 crore come mostly from subsidiaries, of which Britannia is the material listed Indian one, and the documents say nothing new about them. In its own businesses, the only new elements are tea sales to Chinese buyers and an unquantified expansion in EV-related parts at the ₹192 crore Electromags division. Both are well under 1% of consolidated sales, and no target or capacity is stated for either. The tea business is actually shrinking: the Singampatti estates were shut in June 2024 and the Dunsandle Estate was sold for ₹120 crore in March 2026. Industry conditions in tea are mostly adverse: higher wages, withdrawn subsidies, weather damage and weaker export markets, partly offset by a 7% rise in average selling price. Nothing among these new items can move consolidated earnings, and their scale and durability are unproven.",
+  "nothing_new_because": null
+ }
+}

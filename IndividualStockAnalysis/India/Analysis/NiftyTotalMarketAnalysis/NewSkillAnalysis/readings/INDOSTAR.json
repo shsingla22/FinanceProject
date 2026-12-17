@@ -1,0 +1,565 @@
+{
+ "symbol": "INDOSTAR",
+ "stamp": "0ee4735059da99913c57309d0c631cd6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:27",
+ "usage": {
+  "input": 132393,
+  "output": 10381,
+  "seconds": 85
+ },
+ "cost_usd": 0.7371920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1439.0,
+   "sales_prev_ttm_cr": 1447.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 382.0,
+   "sales_growth_latest_quarter": 0.07002801120448177,
+   "opm_pct": 5.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 958
+  },
+  "left_out": [
+   "the end of P1 (it runs to 70,687 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106848039",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727140",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653791",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537026",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835283",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716154",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Preferential issue — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for allotment of 1,08,69,565 Equity Shares pursuant to conversion of Warrants",
+    "doc_id": "106453832",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Financial Results for the quarter and half year ended September 30, 2025 in readable format'.",
+    "doc_id": "106464284",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — change in Management - Appointment of Chief Operating Officer for Vehicle Finance Segment",
+    "doc_id": "106468032",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — sale of portion of commercial vehicle loan portfolio",
+    "doc_id": "106481374",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Intimation under Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI (LODR) Regulations, 2015\")- Conversion of Statutory Auditor''s Firm into an LLP.",
+    "doc_id": "106499272",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Management — Re-designation of Mr. Amit Kothari as Chief AI Officer and Appointment of Mr. Shivam Choudhary as Chief Technology Officer W.e.f. January 20, 2026",
+    "doc_id": "106502651",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Resignation — Resignation of Mr. Arvind Uppal as Chief Business Officer Vehicle Finance of the company w.e.f. February 03, 2026.",
+    "doc_id": "106520126",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526064",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — IndoStar Capital Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526270",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release in connection with the Unaudited Financial Results (Standalone and Consolidated) for the quarter and Nine months ended December 31, 2025\".",
+    "doc_id": "106527072",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — ' IndoStar Capital Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025 in in Machine Readable Form '.",
+    "doc_id": "106540338",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106582648",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Order passed by SEBI for cancellation of certificate of registration of IndoStar Credit Fund, a Category II Alternative Investment Fund ( AIF )",
+    "doc_id": "106640023",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Order passed by SEBI for cancellation certificate of registration of IndoStar Recurring Return Credit Fund, a Category II Alternative Investment Fund ( AIF )",
+    "doc_id": "106640040",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — IndoStar Capital Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643324",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.",
+    "doc_id": "106643329",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Intimation under Regulation 8 of SEBI PIT Regulations'.",
+    "doc_id": "106643624",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release in connection with Audited Result (Standalone & Consolidated) for the quarter and Financial year ended March 31, 2026\".",
+    "doc_id": "106644812",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — IndoStar Capital Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715234",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release issued by the Company in connection with the unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106716144",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release (Revised) — a revised press release dated July 29, 2026, titled \"Press Release issued by the Company in connection with the unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026 \".",
+    "doc_id": "106716152",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — Business Responsibility Sustainability Report for the Financial Year ended 2025-26.",
+    "doc_id": "106764496",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Letter to the Shareholders - AGM Notice and Annual Report 2025-26'.",
+    "doc_id": "106766014",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — IndoStar Capital Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834489",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106834515",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation — Resignation of Ms Shikha Jain as Company Secretary & Compliance Officer of the company w.e.f. October 29, 2026.",
+    "doc_id": "106834598",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Ms Reshma G Ramchandani as Company Secretary & Compliance Officer of the company w.e.f. October 30, 2026.",
+    "doc_id": "106834633",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Change in Company Secretary and Compliance Officer'.",
+    "doc_id": "106834635",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106834653",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"please find enclosed Press Release to be issued by the Company in connection with the unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106835276",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — ''.",
+    "doc_id": "106880161",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IndoStar Capital Finance is a retail non-banking finance company. It lends mainly against vehicles in semi-urban and rural India: commercial vehicles, passenger vehicles (cars), construction equipment and farm equipment, much of it used vehicles. It has a smaller but fast-growing Micro Loan Against Property (Micro LAP) business. At 30 September 2026 assets under management were ₹8,459 crore: vehicle finance ₹7,923 crore (about 97% of AUM, 95% of Q2 FY27 disbursements) and Micro LAP ₹280 crore (about 3% of AUM, 5% of disbursements), across 475 branches in 24 states and union territories. The documents give no split of revenue by segment, and the company sold its housing finance subsidiary in FY26.",
+  "new": [
+   {
+    "name": "Micro LAP (small-ticket loans against property)",
+    "kind": "business_line",
+    "what": "Micro LAP lends against residential property to self-employed borrowers and small business owners. It runs from existing vehicle finance branches, so no new branches are built for it. Since launch in 2024 it has grown to 154 co-located branches in 10 states and UTs, up from 71 branches in 2 states a year earlier. Uttar Pradesh, Bihar and West Bengal went live in Q2 FY27, and Karnataka and Madhya Pradesh are planned for Q3–Q4. The company has also added a connector/DSA channel, which brings in 20–25% of business. It matters because its yields are higher than vehicle finance (about 20%) and its loan-to-value is low (about 40%), so it can lift the company's mix if the credit quality holds.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in 2024 (P1: 'Launched Micro LAP (Loan Against Property) product in 2024')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 177,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Internal target to 'get to somewhere between 10% to 15% in the next 3 years' of the AUM mix (T1, October 2026). The July 2026 call had said 'about 15% to 20% over next 3 to 5 years'.",
+     "market": "₹67.6 lakh crore (₹6,760,000 crore) of MSME credit outstanding (Dec-25), growing 16% YoY (P1)"
+    },
+    "numbers_note": "The 177% growth is year-on-year growth in AUM, to ₹280 crore. Q2 FY27 disbursements were ₹74 crore, up 174% year-on-year. Micro LAP is about 3% of AUM. The documents give no revenue for the segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets 10–15% of AUM within three years, against about 3% today (₹280 crore of ₹8,459 crore). Its disbursement yield of about 20.8% is above vehicle finance at 17.4%, so its share of revenue should be at least its share of AUM. That points to roughly 10–15%+ of sales.",
+    "earnings_effect": "The business carries a higher yield than vehicle finance: disbursement yield was 20.8% in Q2 FY27 against 17.4% in vehicle finance. Because it shares branches with vehicle finance, it grows without branch capex. Asset quality so far is very clean, with gross Stage 3 of 0.18%. Management says it will accept slightly lower yields to raise ticket sizes towards ₹10 lakh.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AUM closed the quarter at INR280 crores, up 177% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we have set our internal target is get to somewhere between 10% to 15% in the next 3 years, right?"
+     },
+     {
+      "doc": "T2",
+      "quote": "I think what we're targeting broadly on our AUM mix is about 15% to 20% over next 3 to 5 years for Micro LAP."
+     }
+    ],
+    "watch": "The book is not yet seasoned (management says delinquencies in this business show up after about 24 months), and the target was cut between the July and October calls."
+   },
+   {
+    "name": "Passenger vehicle financing and verticalised CE/FE lending",
+    "kind": "product",
+    "what": "The company has deliberately shifted vehicle finance away from medium and heavy commercial vehicles. It is growing car/passenger vehicle, construction equipment and farm equipment lending, each now run as a separate vertical with its own national sales manager. Passenger vehicle disbursements grew almost 75% over the past year. Their share of vehicle finance disbursements rose from 23% to 31%, while the M&HCV share fell from 31% to 27%. Management says no single segment will be allowed to exceed 35–40% of the book.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Diversification under way since FY24, when passenger vehicles were 8% of disbursements. The CV, PV, FE and CE verticals were put in place in FY26–FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 75,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Not to 'cross 35% to 40% in any other segment' (T1)",
+     "market": "Vehicle finance AUM of ₹11 lakh crore by Mar-27E (P1)"
+    },
+    "numbers_note": "The 75% figure is passenger vehicle disbursement growth over one year. Cars were 21% of vehicle finance AUM at Q1 FY27 (T2). Shares are of disbursements or AUM, not revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Cars were 21% of vehicle finance AUM in Q1 FY27 and passenger vehicles 31% of Q2 FY27 disbursements. Vehicle loans run about 3–3.5 years, so the book should drift toward the disbursement mix, up to the stated 35–40% cap per segment. Yields on these loans are not stated separately.",
+    "earnings_effect": "Not stated separately. Management describes diversification as lowering concentration risk and volatility. Prime and new-vehicle lending carries lower yields and lower credit cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our disbursements in passenger vehicle segment has grown by almost 75% over last 1 year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Over the last 1 year, our MHCV disbursement share has come down from 31% to 27% and passenger vehicle share has gone up from 23% to 31%."
+     },
+     {
+      "doc": "T1",
+      "quote": "All our 4 national sales managers are on board for CV, PV, FE and CE verticals and are building significant capacities and capabilities in each of these verticals for future growth."
+     }
+    ],
+    "watch": "Management calls the passenger vehicle segment very sensitive to rates (the transcript reads 'tax sensitive'), so growth depends on pricing as the repo rate rises."
+   },
+   {
+    "name": "Prime customers and new-vehicle lending",
+    "kind": "customer_class",
+    "what": "In FY26 the company began serving prime borrowers and new-vehicle buyers, which it had not served before. It offers them risk-based pricing at lower yields. Customers with CIBIL scores of 725 and above now make up 85% of the portfolio, up from 80% a year earlier, and new-to-credit customers have fallen to about 4%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Added around late 2025 / FY26 (T4, February 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 85% figure is the share of customers with CIBIL scores of 725 and above across the portfolio. It is not the share of the newly added prime or new-vehicle segment alone, which the documents do not size.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not separate the newly added prime and new-vehicle lending from the rest of vehicle finance, which is about 97% of AUM.",
+    "earnings_effect": "Management says yields and credit costs on these loans are lower. The all-in vehicle finance yield fell from about 18–18.25% to about 17.25%, but NIM stayed broadly the same because funding costs fell (T4).",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We've added prime segment, which we're not serving earlier, thereby expanding our addressable market. The yields and credit cost on loans to this segment would be lower."
+     },
+     {
+      "doc": "T3",
+      "quote": "We also expanded our target market to include adjacent segments like new vehicles and more prime customer segments with appropriate credit filters."
+     }
+    ],
+    "watch": "Lower yields need funding costs to keep falling, but the repo rate has just risen."
+   },
+   {
+    "name": "Data science and AI-led underwriting and collections",
+    "kind": "technology",
+    "what": "The company set up a dedicated data science practice in February 2026. Bureau-based scorecards now drive in-principle approvals and straight-through processing in used car and CV loans. It uses a predictive model for every stage of delinquency, AI bot calling for collections, and a model that predicts fresh NPAs six months ahead. A settlement model, a self-service BI layer and further scorecards (new car, Micro LAP, farm and construction equipment) are due over the next two quarters.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "65% straight-through processing for Car and SCV and 70% scorecard coverage by March 2027 (P1)",
+     "market": null
+    },
+    "numbers_note": "Straight-through processing rates have reached 74% in used car and 68% in CV (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal capability, not a revenue line, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Management says AI bots perform on par with human callers, giving an opportunity to optimise collection cost. Faster turnaround and better credit selection are meant to support growth and lower credit cost. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In February 2026, we set up a dedicated data science practice with the ultimate objective of deciding every credit and collection decision basis data along with the extensive usage in other business and support areas."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have reached STP rate of 74% in used car business and 68% in CV."
+     },
+     {
+      "doc": "T1",
+      "quote": "The bots are performing on par with our human collar, which gives us a clear opportunity to optimize collection cost."
+     }
+    ],
+    "watch": "The models are young and untested through a credit downturn, and no cost savings have been quantified."
+   },
+   {
+    "name": "Insurance corporate agency",
+    "kind": "business_line",
+    "what": "The company holds an IRDAI corporate agency licence obtained in February 2024 and has a Principal Officer for insurance. Micro LAP loans are fully covered by life insurance. The documents give no figures on insurance distribution income.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "February 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or volume is stated for insurance distribution.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "IRDAI corporate agency licence (Feb 2024)"
+     }
+    ],
+    "watch": "No disclosure shows whether this produces any meaningful fee income."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The RBI raised the repo rate by 25 bp to 5.50% as inflation rose, which raises the cost of about ₹1,000 crore of floating-rate borrowings. Management says it will pass the increase on to borrowers, and expects repricing of older high-cost debt to offset it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In response, the MPC committee increased the repo rate by 25 basis points to 5.50% and adopted a calibrated tightening stance."
+   },
+   {
+    "condition": "Vehicle finance credit at NBFCs is growing healthily.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Vehicle finance credit within the NBFC sector grew 15.4% year-on-year as of August 2026, reflecting healthy activity levels across transportation linked segments."
+   },
+   {
+    "condition": "Used vehicles are taking a larger share of NBFC vehicle portfolios, which is IndoStar's core market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "ICRA has also highlighted the growing role of pre-owned vehicle financing with the share of used vehicles in NBFC portfolios expected to exceed 41% by FY27."
+   },
+   {
+    "condition": "An uneven monsoon and El Nino conditions weigh on rural demand and on farm-linked borrowers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "uneven monsoon distribution and strengthening El Nino conditions created concerns around agriculture activity and rural demand in certain regions."
+   },
+   {
+    "condition": "Diesel prices rose with the West Asia crisis. The stress did not materialise, so the ₹49 crore management overlay created in Q4 FY26 was released in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Over the last 6 months, the portfolio had absorbed the diesel price increase well."
+   }
+  ],
+  "summary": "IndoStar's main new business is Micro LAP, a property-backed small-business loan book launched in 2024 and run from its vehicle finance branches. It has reached ₹280 crore of AUM (about 3% of the ₹8,459 crore book), growing 177% year-on-year. Management targets 10–15% of AUM within three years, down from the 15–20% over three to five years it gave in July. Because Micro LAP yields about 20% against about 17% in vehicle finance, reaching that target would make it roughly a tenth or more of the company's ₹1,439 crore annual revenue and should raise margins, if asset quality holds. Gross Stage 3 is only 0.18% today, but the book is unseasoned. Within vehicle finance the company has added prime and new-vehicle customers and is growing passenger vehicles fast: disbursements are up almost 75% and now make up 31% of vehicle finance disbursements. These extend its existing business at lower yields rather than starting something new. A data science and AI programme begun in February 2026 is meant to cut credit and collection costs, but no savings are quantified. The documents report no orders, partnerships or acquisitions. The repo rate hike is the main industry headwind, while healthy vehicle credit growth and the rising share of used vehicles are tailwinds. Earnings remain thin (Q2 FY27 PAT ₹13 crore), and the FY29 PAT target of ₹450–500 crore depends mostly on the run-off of the old vehicle book lowering credit costs, not on the new businesses.",
+  "nothing_new_because": null
+ }
+}

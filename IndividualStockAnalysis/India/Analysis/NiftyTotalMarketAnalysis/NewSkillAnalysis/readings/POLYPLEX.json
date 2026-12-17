@@ -1,0 +1,657 @@
+{
+ "symbol": "POLYPLEX",
+ "stamp": "6454fc1439b89967eabeeb728d4b6f31",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:11:29",
+ "usage": {
+  "input": 58041,
+  "output": 10945,
+  "seconds": 88
+ },
+ "cost_usd": 0.451064,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8131.0,
+   "sales_prev_ttm_cr": 6994.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2324.0,
+   "sales_growth_latest_quarter": 0.29542920847268683,
+   "opm_pct": 12.0,
+   "industry": "Packaging",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 973
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-02-17",
+    "title": "Investor presentation",
+    "doc_id": "106537746",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2025-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106449126",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Polyplex Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442988",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106443012",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Clarification'.",
+    "doc_id": "106449095",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Polyplex Corporation Limited has submitted to the Exchange, the unaudited financial results for the period ended December 31, 2025.",
+    "doc_id": "106534841",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106568144",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Agreements — Agreements",
+    "doc_id": "106568199",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106568336",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106568341",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106572266",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Business Unit Head - Saraprint Division (Senior Management Personnel) of the company w.e.f. May 01, 2026.",
+    "doc_id": "106605057",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates for completion of acquisition of 51% of the share capital of TechNova Printrite Products Private Limited by Polyplex Corporation Limited.",
+    "doc_id": "106606269",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr. Rakesh Bhartia as Non- Executive Independent Director of the company w.e.f. May 12, 2026.",
+    "doc_id": "106615161",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Cessation — Cessation of Mr. Ranjit Singh as Non- Executive Independent Director of the company w.e.f. May 11, 2026.",
+    "doc_id": "106618113",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Polyplex Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638139",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation — Resignation of Sanjiv Chadha as Non- Executive Director of the company w.e.f. May 23, 2026.",
+    "doc_id": "106638178",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Ranjit Singh as Non- Executive Director of the company w.e.f. May 25, 2026.",
+    "doc_id": "106638179",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106638191",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Presentation on Audited Financial Results (Consolidated) for the Quarter and Year ended March 31, 2026.",
+    "doc_id": "106643790",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Newspaper Advertisement for Notice of Postal Ballot by way of remote evoting.",
+    "doc_id": "106656105",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended)",
+    "doc_id": "106670072",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — ''.",
+    "doc_id": "106683676",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (as amended) (the Listing Regulations )- Revised",
+    "doc_id": "106683727",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — date of Annual General Meeting''.",
+    "doc_id": "106710285",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Newspaper Notice for information regarding 41st Annual General Meeting of the Company to be held through VC/OAVM",
+    "doc_id": "106729490",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729501",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Polyplex Corporation Limited has submitted to the Exchange the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106737626",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Investor Presentation on the consolidated financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106742658",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Submission of Newspaper Notice regarding dispatch of Annual Report for the FY 2025-26 and Notice of 41st AGM",
+    "doc_id": "106747242",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — presentation made at the 41st AGM held on September 08, 2026.",
+    "doc_id": "106775204",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Update on the final sale consideration of Acquisition.",
+    "doc_id": "106805492",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Capacity addition — proposed Capacity addition by Polyplex Thailand, a material subsidiary of the Company.",
+    "doc_id": "106810338",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Alteration/revision(s) — Alteration/revision(s)",
+    "doc_id": "106851549",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Polyplex Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859599",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — solar power project with Clean Max''.",
+    "doc_id": "106859727",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Investor presentation on the Consolidated Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106862482",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Closure of operations — closure of the CPP production line in Thailand",
+    "doc_id": "106869833",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Capacity addition — installing BOPET Film Line project in Thailand",
+    "doc_id": "106869835",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirement) Regulations, 2015 (Listing Regulations)",
+    "doc_id": "106875386",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Polyplex makes plastic films: thin and thick BOPET, BOPP, CPP and blown PP/PE films. It also makes the PET resin that goes into them and value-added products such as coated, metallised and holographic films and transfer-metallised paper. It sells to converters serving packaging and industrial end-uses, which were 64% and 36% of turnover for the first nine months of FY26. It has about 2,735 customers in about 86 countries, and its top 10 film customers were 27% of FY25 turnover. It runs 7 plants in India, Thailand, Turkey, Indonesia and the USA, and holds a 51% economic interest in the overseas businesses through its Thai-listed subsidiary PTL.",
+  "new": [
+   {
+    "name": "New BOPET film line in the USA (ramping up)",
+    "kind": "capacity",
+    "what": "Polyplex started a new PET film line and an offline coater in the USA in 2025. The presentations say this line drove the group's volume growth through FY26, while the plant is still ramping up and has lowered group capacity utilisation. Management expects the US ramp-up to support a gradual improvement in margins.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "2025 (company timeline: 'New PET film line and OLC in USA')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Incremental volumes from the continued ramp-up of the U.S. facility ... are expected to support a gradual improvement in margins and overall profitability",
+     "market": null
+    },
+    "numbers_note": "The documents give no separate revenue or capacity figure for the US line. Group sales volume rose 8% year on year in 9M FY26 and 12% in Q2 FY26, and the company attributes this mainly to the US start-up.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The company attributes most of the 8% year-on-year volume growth in 9M FY26 (275,188 MT) to the US line. That suggests the line already accounts for roughly that share of group volume and will grow as it ramps up. This is an inference from the stated volume growth; there is no stated revenue figure for the line.",
+    "earnings_effect": "Investment phase. Fixed costs are elevated because of the larger footprint and utilisation has dipped during the ramp-up. Management expects the line to support a gradual improvement in margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Volume growth was driven by the start-up of the new U.S. production line."
+     },
+     {
+      "doc": "P1",
+      "quote": "Fixed costs stayed elevated, reflecting the expanded operating footprint following the commissioning of new capacity"
+     },
+     {
+      "doc": "P2",
+      "quote": "Compared to the corresponding quarter, sales volume is significantly higher owing to the startup of a new line in the USA"
+     }
+    ],
+    "watch": "US packaging demand has been tepid because of reciprocal tariffs, and the ramp-up has so far added fixed cost faster than profit."
+   },
+   {
+    "name": "New BOPET film line and two metallizers in India",
+    "kind": "capacity",
+    "what": "Polyplex is building a new BOPET film line (US$58 million) and metallizers (US$7 million) in India. Both are expected to start in H2 FY26-27. The stated rationale is that Indian PET film demand is growing at 10%+ and that the line will optimise the cost structure.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under implementation per the November 2025 and February 2026 presentations; start-up guided for H2 FY 26-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 552.5,
+     "target": "Likely start-up H2 FY 26-27",
+     "market": "PET Film Demand expected to grow at 10%+, making it the fastest-growing market in the world"
+    },
+    "numbers_note": "Capex of US$58 million (line) plus US$7 million (metallizers) = US$65 million, converted at 85 per US$ because the document states no rate. The capacity of the new India line is not clearly stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for the India line, so it cannot be sized against ₹8,131 crore of trailing sales. For reference only, a comparable 10.6-metre line in Thailand is stated at 53,000 MT for about US$78 million.",
+    "earnings_effect": "Stated rationale is 'Cost Structure Optimization'. The margin effect is not quantified.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PET Film Demand expected to grow at 10%+, making it the fastest-growing market in the world"
+     },
+     {
+      "doc": "P1",
+      "quote": "Two Metallizers in India"
+     }
+    ],
+    "watch": "The line starts into an industry the company describes as in overcapacity with sustained pricing pressure."
+   },
+   {
+    "name": "New 53,000 MT BOPET line and metallizer at Rayong, Thailand",
+    "kind": "capacity",
+    "what": "In November 2026 the board of the Thai subsidiary PTL approved a new 10.6-metre BOPET film line of 53,000 MT a year, plus an 11,000 MT a year metallizer, at the existing Rayong factory. The investment is THB 2,655 million (about US$78.41 million), funded by term loans and internal accruals. Completion is due 20-24 months after the main machinery contract is closed.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Approved by the PTL board; disclosed 2026-11-24",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 666.5,
+     "target": "Within 20-24 months from the closure of the main machinery procurement contract",
+     "market": null
+    },
+    "numbers_note": "US$78.41 million converted at 85 per US$ (no rate stated) = about ₹666.5 crore. PTL's existing capacity is 98,045 MT a year at 80% utilisation.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "53,000 MT is about 14% of the roughly 367,000 MT annualised group film volume (275,188 MT in nine months). The line will only be partly ramped about three years out, and standard BOPET realisations are soft, so the share of sales is likely to be in the 5-10% band.",
+    "earnings_effect": "Stated aim is better efficiency, product quality and operating cost competitiveness. It adds term debt during the build. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "has approved to set up a project to add to its capacity by installing BOPET Film Line project at its existing factory in Rayong, Thailand."
+     },
+     {
+      "doc": "F037",
+      "quote": "THB 2,655 Mn (equivalent to approx. 78.41 Mn USD)"
+     }
+    ],
+    "watch": "Timing depends on a machinery contract not yet reported as closed, and the capacity arrives during industry overcapacity."
+   },
+   {
+    "name": "Second-hand five-layer BOPP/BOPE film line in Thailand",
+    "kind": "capacity",
+    "what": "In October 2026 PTL approved a second-hand 6.6-metre five-layer BOPP/BOPE film line adding 12,000 MT a year. The investment is US$15.2 million (about ₹147 crore), funded from internal accruals, for completion in Q4 FY2027-28. The main equipment is being bought for about US$2.91 million from Taghleef Industries, a company owned by Al Ghurair Petrochemicals, which is an indirect major shareholder of PTL.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Disclosed 2026-10-07",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 147,
+     "target": "Capacity to be added in Q4, FY 2027-28",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹147 crore is as stated by the company.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "12,000 MT is about 3% of the roughly 367,000 MT annualised group film volume.",
+    "earnings_effect": "Not stated. The rationale given is only 'To expand the business of the Company'.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "has approved to set up a project to add to its capacity by installing a second hand 6.6 mtr, five layer BOPP / BOPE film line in Thailand."
+     },
+     {
+      "doc": "F031",
+      "quote": "15.2 Mn USD (INR 147 Crores approx.)"
+     }
+    ],
+    "watch": "The equipment is second-hand and bought from an entity linked to a major shareholder, which is a related-party arrangement investors should watch."
+   },
+   {
+    "name": "Acquisition of 51% of TechNova Printrite Products",
+    "kind": "acquisition",
+    "what": "Polyplex signed agreements on 25 March 2026 and completed the purchase of 51% of TechNova Printrite Products Private Limited on 30 April 2026, which made it a subsidiary. After post-closing adjustments the final consideration was set at ₹73.49 crore. The documents do not describe what TechNova Printrite sells or its revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Completed 2026-04-30",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 73.49,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹7,348.83 lakh final consideration = ₹73.49 crore; the initial figure was ₹6,209.75 lakh. The October 2026 update (F030) refers to the target as 'PDPL', which does not match the earlier name. 'Adjacent' is a judgement only, because the target's business is not described.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or profit figure for the target is given in the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "completed the acquisition of 51% (fifty one percent) of the share capital of TechNova Printrite Products Private Limited (TPPPL), for a total investment of ~INR 6,209.75 lakhs, subject to post-closing adjustments as per the provisions of the Share Purchase Agreement."
+     },
+     {
+      "doc": "F030",
+      "quote": "the final sale consideration for the above stake has been arrived at INR 7,348.83 Lakh"
+     }
+    ],
+    "watch": "The business and earnings of the target are undisclosed, and the price rose by about 18% after closing adjustments."
+   },
+   {
+    "name": "Downstream capacity additions (coaters, laminator, blown film)",
+    "kind": "capacity",
+    "what": "Smaller downstream projects are being added. A coater and laminator in India (US$4 million) started in October 2025 and February 2026. A blown film line in Thailand (US$5 million) started in February 2026. A silicone coater in Turkey (US$10 million) is due in Q1 FY26-27. The stated aim is to widen the product range, raise the share of specialty films and grow industrial applications.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "October 2025 to Q1 FY 26-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 161.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$19 million total converted at 85 per US$ (no rate stated).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity figures are given for these projects.",
+    "earnings_effect": "Aimed at increasing the share of specialty (D-PAC) films, which the company says earn an incremental margin over standard products. No figure is given for these projects.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expansion of the product portfolio"
+     },
+     {
+      "doc": "P1",
+      "quote": "Increasing the share of speciality films"
+     }
+    ],
+    "watch": "The individual projects are small against ₹8,131 crore of sales, and their contribution is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "TechNova Printrite Products Private Limited (sellers / continuing sellers)",
+    "what": "Acquisition of 51% of the share capital, which made it a subsidiary",
+    "opens": "Not described in the documents",
+    "value_cr": 73.49,
+    "doc": "F030",
+    "quote": "the final sale consideration for the above stake has been arrived at INR 7,348.83 Lakh"
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "partnership",
+    "with": "Taghleef Industries Inc., USA (owned by Al Ghurair Petrochemicals LLC, an indirect major shareholder of PTL)",
+    "what": "Purchase of a second-hand BOPP/BOPE film line for about US$2.91 million",
+    "opens": "12,000 MT a year of added BOPP/BOPE capacity in Thailand",
+    "value_cr": 24.7,
+    "doc": "F031",
+    "quote": "The main equipment for the project i.e. the film line is being acquired at a cost of about USD 2.91 Mn., from Taghleef Industries Inc., USA"
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "partnership",
+    "with": "BECIS solar 1 Private Limited",
+    "what": "Equity investment of up to ₹1.1 crore in an SPV to install solar projects at Khatima and Bazpur on an opex model",
+    "opens": "Captive solar power for the Indian plants",
+    "value_cr": 1.1,
+    "doc": "F007",
+    "quote": "to install solar energy projects under Opex model at Company’s Khatima and Bazpur plants."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "partnership",
+    "with": "Clean Max Neht Private Limited",
+    "what": "A proposed ₹11 crore equity stake in a solar SPV, which the board later dropped",
+    "opens": "Nothing; the proposal was withdrawn",
+    "value_cr": 11,
+    "doc": "F034",
+    "quote": "decided not to proceed with the above proposal due to change in economies/ savings from the said investment."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Industry overcapacity is putting sustained pressure on film prices and margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "The operating environment continued to be highly competitive with industry overcapacity exerting sustained pressure on pricing and consequently, EBITDA margins"
+   },
+   {
+    "condition": "US reciprocal tariffs on India have been reduced, which the company expects to lift exports from India at better margins",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "With the recent reduction in reciprocal tariffs on India, we anticipate higher exports to USA from India with improved margins"
+   },
+   {
+    "condition": "Global thin BOPET demand is growing steadily, led by Asia and India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Global thin film demand has remained resilient, with growth expected at over 5% annually."
+   },
+   {
+    "condition": "New thin PET film capacity is concentrated in China",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The majority of new capacity additions scheduled for commissioning are concentrated in China."
+   },
+   {
+    "condition": "Western demand is muted because of tariff uncertainty and geopolitical risks",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "demand in the Western markets has been relatively muted, impacted by reciprocal tariff uncertainties and broader geopolitical risks"
+   }
+  ],
+  "summary": "Polyplex is an established global film maker, and almost everything new about it is more capacity in films it already makes, not a new business. The largest item already in the numbers is the US PET film line started in 2025. It drove the 8-12% group volume growth through FY26 but has so far raised fixed costs while film prices stayed soft. Coming next are a US$58 million BOPET line plus metallizers in India (H2 FY26-27), and two Thai projects approved in late 2026: a 53,000 MT BOPET line with a metallizer (about ₹666 crore, roughly 14% of current volume when full) and a 12,000 MT second-hand BOPP/BOPE line (₹147 crore). The company also bought 51% of TechNova Printrite for ₹73.49 crore, but the documents do not say what that business does or earns. Trailing sales rose to ₹8,131 crore from ₹6,994 crore, and the latest quarter grew 29.5%; the documents do not split how much of this comes from the US line or the acquisition. Against these additions, the industry is in overcapacity with Chinese supply growing, and the company has announced the closure of a CPP line in Thailand. Separately, AGP Holdco, which holds 24.28% of Polyplex, acquired 18.09% of the Thai subsidiary PTL through a tender offer in August 2026. No earnings-call transcript was provided, so management's latest view on the margin path after the Sep 2026 quarter is not available.",
+  "nothing_new_because": null
+ }
+}

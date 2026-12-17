@@ -1,0 +1,742 @@
+{
+ "symbol": "EPL",
+ "stamp": "9ed874208f7201ed22f43fe45e9f7e0b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:21",
+ "usage": {
+  "input": 119967,
+  "output": 13411,
+  "seconds": 107
+ },
+ "cost_usd": 0.7480880000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5404.0,
+   "sales_prev_ttm_cr": 4433.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1567.0,
+   "sales_growth_latest_quarter": 0.29933665008291865,
+   "opm_pct": 18.0,
+   "industry": "Packaging",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 671
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855149",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106760820",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632111",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106582376",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540492",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844815",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736901",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — EPL Limited has submitted to the Exchange, the Unaudited Financial Results for the quarter and half year ended on September 30, 2025",
+    "doc_id": "106436750",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — Intimation of postal ballot for seeking Shareholders approval inter alia for adoption of Employee Stock Option Scheme 2025, in terms of Regulation 29 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, is enclosed herewith.",
+    "doc_id": "106436835",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Acquisition — Investment in EPL Packaging (Thailand) Co. Ltd.",
+    "doc_id": "106464534",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "General Updates — Submission of ESOP Trust Deed in terms of Reg. 3(3) of the Securities and Exchange Board of India (Share Based EmployeeBenefits and Sweat Equity) Regulations, 2021 (as amended)",
+    "doc_id": "106473260",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Resignation — Resignation of Ms Ayshwarya Vikram as Non- Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106482785",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — General Updates on Change in the Board of Directors",
+    "doc_id": "106485270",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — EPL Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended on December 31, 2025",
+    "doc_id": "106533963",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Intimation regarding authority to determine the materiality of an event or information in terms of Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, is enclosed herewith.",
+    "doc_id": "106534040",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 29, 2026 to consider and approve the Scheme of amalgamation (by way of merger by absorption) of Indovida India Private Limited with EPL Limited and their respective shareholders ( Scheme ), along with the execution of requisite agreements in relation to the Scheme.",
+    "doc_id": "106573420",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Amalgamation/Merger — Outcome of Board Meeting held on March 29, 2026 to consider and approve the Scheme of amalgamation (by way of merger by absorption) of Indovida India Private Limited with EPL Limited and their respective shareholders ( Scheme ), along with the execution of requisite agreements in relation to the Scheme, details of which are enclosed as a part of the intimation.",
+    "doc_id": "106573422",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Press Release — a press release dated March 29, 2026, titled \"EPL and Indovida to Merge, Creating a Consumer Packaging Leader for Emerging Markets.\".",
+    "doc_id": "106573423",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Agreements — We wish to inform that the Board of Directors at its meeting held on March 29, 2026, inter alia considered and approved the execution of: (i) Merger Implementation Agreement by and amongst the Company, Indovida India Private Limited and Indorama Netherlands B.V.; (ii) Shareholders'' Agreement by and amongst the Company, Epsilon Bidco Pte. Ltd. and Indorama Netherlands B.V.; and (iii) Transition Se",
+    "doc_id": "106573430",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Supplemental Trust Deed' dated April 16, 2026, received by the Company on April 20, 2026",
+    "doc_id": "106594323",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — EPL Limited has submitted to the Exchange, the Audited Standalone and Consolidated Financial Results for the quarter and financial year ended on March 31, 2026",
+    "doc_id": "106622667",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — Press Release titled - 'EPL Limited Reports Strong Quarter with 17.6% Revenue Growth , is enclosed herewith",
+    "doc_id": "106623722",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receipt of approval from the Competition Commission of India (\"CCI\")",
+    "doc_id": "106643756",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates on Dispatch of communication to the holders of physical securities of EPL Limited regarding mandatory requirements of furnishing of PAN, KYC details and Nomination etc.",
+    "doc_id": "106668427",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Acquisition — investment in EPL Packaging (Thailand) Co. Ltd.",
+    "doc_id": "106686537",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company has, at its meeting held today i.e. on August 11, 2026, inter alia considered and approved the Unaudited Standalone and Consolidated Financial Results of the Company, for the quarter ended on June 30, 2026 ( Unaudited Financial Results ).The Unaudited Financial Results along with the respective Limited Review Report(s) dated August 1",
+    "doc_id": "106736844",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release titled - EPL Limited Reports Strong Q1 FY27 Performance with 25.3% Record Revenue Growth \".",
+    "doc_id": "106736985",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Date of 43rd AGM of the Company '.",
+    "doc_id": "106753450",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Dispatch of communication to the Shareholders - weblink and QR code of Integrated Annual Report for the FY 2025-26 including Notice of 43rd AGM.",
+    "doc_id": "106756597",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106813100",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106813128",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Violation of Insider Trading Code of Conduct'.",
+    "doc_id": "106816237",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — Intimation of receipt of request letter for re-classification of Epsilon Bidco Pte. Ltd. from ''promoter'' to ''public'' category, is enclosed herewith.",
+    "doc_id": "106820366",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Scheme of Arrangement — Receipt of Observation Letters from BSE and NSE in relation to Scheme of Amalgamation of Indovida India Private Limited with the Company and their respective shareholders",
+    "doc_id": "106821906",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 21, 2026 in relation to re-classification of Epsilon Bidco Pte. Ltd. from the promoter category to the public category",
+    "doc_id": "106823655",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Submission of Application for reclassification of Epsilon Bidco Pte. Ltd. from promoter category to public category by EPL Limited'.",
+    "doc_id": "106826902",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — Intimation with regards to issuance and allotment of Commercial Papers, is enclosed herewith.",
+    "doc_id": "106830462",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — EPL Limited has submitted to the Exchange, the Unaudited Financial Results for the quarter and half year ended on September 30, 2026.",
+    "doc_id": "106844619",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release titled - EPL Limited Reports Outstanding Q2 FY27 Performance with 30% Revenue Growth\".",
+    "doc_id": "106844915",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Record date for the purpose of maturity of Commercial Papers issued by EPL Limited'.",
+    "doc_id": "106862808",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Change in Management — Intimation wrt appointment of Mr. Nitin Kumar Shantha as a Chief Information Officer and Senior Management Personnel of the Company with effect from November 16, 2026",
+    "doc_id": "106862902",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Certificate confirming fulfilment of payment obligations of Commercial Papers issued by EPL Limited'.",
+    "doc_id": "106868848",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Issuance and Allotment of Commercial Papers amounting to Rs. 60 Crore of EPL Limited'.",
+    "doc_id": "106869333",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Scheme of Arrangement — receipt of order from Hon'ble National Company Law Tribunal, Mumbai Bench, in relation to Scheme of Amalgamation of Indovida India Private Limited with the Company and their respective shareholders, thereby inter alia directing the Company to convene meetings of the Equity Shareholders and Unsecured Creditors of the Company for the purpose of considering and, if thought fit, approving the proposed",
+    "doc_id": "106878176",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Violation of Company's Insider Trading Code of Conduct'.",
+    "doc_id": "106883778",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "EPL makes laminated and extruded plastic tubes, the packaging used for toothpaste, creams, cosmetics, medicines and some food and home products. It sells empty printed tubes to large global and Indian consumer and pharma companies, which fill them in their own plants. It runs 21 plants in 11 countries. In the September 2026 quarter, tube revenue split into Oral Care 44%, Beauty & Cosmetics 43%, Pharma 8% and others 5%. By region, the Americas give about 28% of annual revenue, AMESA (which includes India) 27%, Europe 23% and East Asia Pacific (EAP) 22%. Sales for the four quarters to September 2026 were ₹5,404 crore. The latest quarter grew 30%, of which about 20.3% was underlying growth after stripping out inflation-led price pass-through.",
+  "new": [
+   {
+    "name": "Merger with Indovida (rigid plastic packaging: preforms, bottles, caps and closures)",
+    "kind": "acquisition",
+    "what": "EPL is absorbing Indovida, Indorama Ventures' rigid plastic packaging business, through a share swap. Indovida mainly makes PET preforms for beverage companies such as Coca-Cola and Pepsi. It operates in Southeast Asia and Africa, including Vietnam, Nigeria, Ghana and Tanzania, where EPL has no presence. The deal brings EPL into a new format, a new end-market (beverages) and new countries. Approvals received so far are CCI, 10 of 10 foreign antitrust clearances and no-objection letters from both stock exchanges. The NCLT application has been filed and the tribunal has ordered shareholder and creditor meetings. Completion is targeted for Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved the scheme on March 29, 2026",
+    "numbers": {
+     "revenue_cr": 3800,
+     "revenue_period": "Calendar year 2025 (Indovida)",
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Synergies of US$35 million to US$50 million a year, coming through in the 3 years after the merger. Combined revenue of about INR8,300 crores and EBITDA of about INR1,750 crores.",
+     "market": "Rigid packaging is described as a category much bigger than tubes in addressable market. About 90% of Indovida's revenue comes from emerging markets in Southeast Asia and Africa."
+    },
+    "numbers_note": "The 25% growth is Indovida's revenue growth in its latest published quarter, as cited by EPL management. Indovida's EBITDA is stated as INR800 crores plus and its PAT as INR410 crores. The synergy range converts to about ₹298–425 crore a year at 85 per US$ (the documents give no rate). EPL's share count rises from 32.5 crore to about 51 crore after the merger.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Indovida's ₹3,800 crore of 2025 revenue, set against EPL's ₹5,404 crore of last-four-quarter sales, would be about 41% of combined sales. Management states combined revenue of about ₹8,300 crore.",
+    "earnings_effect": "Management calls the merger EBIT margin, EPS and ROCE accretive. Indovida's 2025 EBITDA margin was 21.3%, and its latest published quarter showed 27%, against EPL's underlying 20%. Indovida's PAT of about ₹410 crore is roughly equal to EPL's. EPL's share count rises about 57%, and Indovida is net cash, so post-merger debt to EBITDA falls to about 0.25x. Most of the synergies are expected on the top line.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In the year 2025, Indovida delivered over INR3,800 crores in revenue, EBITDA margin of 21.3% and ROCE of 23.7% and a volume CAGR of 8% over the last 5 years, including organic and inorganic expansions, which are an integral part of the core business model."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total synergy benefit on account of the merger will be US$35 million to US$50 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have now filed our application with the National Company Law Tribunal, bringing us a step closer to the important milestone for EPL, with the process advancing as planned."
+     }
+    ],
+    "watch": "Completion still needs shareholder approval (including a majority of minority shareholders) and NCLT sanction. Indovida's 2025 performance weakened before its recent rebound, and the synergies depend on slow-to-execute entries into new countries."
+   },
+   {
+    "name": "Beauty & Cosmetics (B&C) pivot becoming the largest category",
+    "kind": "business_line",
+    "what": "EPL has deliberately shifted toward beauty and cosmetics tubes. It has separated its sales force for B&C, set up an innovation centre of excellence and added extrusion and decoration capabilities. B&C grew 42.9% in the September 2026 quarter and in September overtook Oral Care as EPL's largest category. Management estimates it gained 130 basis points of global B&C market share in a year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Strategic pivot over the last few quarters; four straight quarters of 20%+ growth by February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 43,
+     "growth_pct": 42.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management believes it can double its market share in the next few years, from 8% to 16%.",
+     "market": "B&C market size is twice that of Oral and growing at twice the rate. The global B&C market is growing in high single digits."
+    },
+    "numbers_note": "The 43% share is B&C's share of tube revenue in Q2 FY27. The broader 'Personal Care & beyond' category, which includes B&C and Pharma, had H1 FY27 revenue of ₹15,184 million (₹1,518.4 crore), up 32.4%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "B&C is already 43% of tube revenue and is growing about twice as fast as Oral Care (42.9% against 19.2%), so its share is likely to stay above 25%.",
+    "earnings_effect": "Gross margin is similar to Oral Care, and EBITDA margin is slightly higher in B&C. Heavy opex and capex spending on capabilities is currently holding back operating leverage.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Beauty & Cosmetics delivered exceptional performance at 42.9% growth, while Oral Care continued its strong performance with a growth of 19.2%."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the month of September, B&C revenues exceeded that of Oral Care, becoming our largest category."
+     },
+     {
+      "doc": "T2",
+      "quote": "Currently, our market share is 8%. This, we believe, can go up to 16%."
+     }
+    ],
+    "watch": "Part of the reported growth is inflation-led pricing, and B&C has many smaller customers who must be won and kept continually, so growth may normalise."
+   },
+   {
+    "name": "Extruded tubes and step-up in B&C capacity (extrusion, printing, decoration)",
+    "kind": "capacity",
+    "what": "EPL historically made mainly laminated tubes and had little presence in extruded tubes, which make up almost 80% of the B&C market. It is adding extrusion lines in China, India and Europe, capacity in the US, and high-end printing and decoration. Capex in H1 FY27 nearly doubled year on year. Most of the projects are brownfield expansions at existing plants.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26–FY27; FY26 capex was INR480 crores-plus",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 315,
+     "target": "Full-year FY27 capex in the range of about INR625 crores to INR700 crores.",
+     "market": "In B&C, extruded contributes to almost 80% of the market."
+    },
+    "numbers_note": "The ₹315 crore is total company capex for H1 FY27 (₹3,150 million), not extrusion alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for extruded tubes. Its sales are reported inside B&C.",
+    "earnings_effect": "This is an investment phase. Higher depreciation from ahead-of-the-curve capex cut PAT growth to 5.6%, and ROCE slipped to 18.2%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the past, we were very limited in our presence in extruded. And as we've entered the extruded segment especially in countries like China, we are gaining share because we are operating almost in a white space."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've invested in extruded tube capabilities in China. We've also made those investments in India and Europe."
+     },
+     {
+      "doc": "P1",
+      "quote": "PAT growth of 5.6% impacted by higher depreciation (due to ahead of the curve investments), higher ETR (due to lower Europe profit) and FX losses."
+     }
+    ],
+    "watch": "Normal utilisation is only 60–65%. If B&C growth slows, the elevated capex will weigh on returns."
+   },
+   {
+    "name": "Thailand plant (entry into Southeast Asia)",
+    "kind": "geography",
+    "what": "EPL built a greenfield plant in Thailand, a large B&C market, using Indorama infrastructure to enter in under nine months. The plant was commercialised in November 2025 and has gone through customer validation and certification. EPL has kept injecting equity into the subsidiary. Management says the plant has a strong customer pipeline and recent wins with multinational customers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Plant commercialised November 2025 (Q3 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 42.5,
+     "target": "Volumes from Thailand to start in the next couple of quarters (said May 2026) and scale gradually, repeating the Brazil example.",
+     "market": "Thailand is described as a large and attractive beauty & cosmetics market."
+    },
+    "numbers_note": "The capex figure converts the stated US$5 million greenfield investment at 85 per US$. Separate equity infusions were ₹14.83 crore (Dec 2025) and ₹14.45 crore (Jul 2026).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target figure is given for Thailand.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "we commercialized our Thailand plant in this quarter itself, Quarter 3."
+     },
+     {
+      "doc": "T3",
+      "quote": "FY27, we will start seeing volumes from Thailand in the next couple of quarters."
+     },
+     {
+      "doc": "F018",
+      "quote": "the Company has on July 3, 2026, invested a further amount of 4,95,00,000 Thai Baht (equivalent to Rs. 144.54 Million) in EPTL"
+     }
+    ],
+    "watch": "The ramp-up is organic rather than tied to an anchor customer, and no Thailand revenue has been disclosed, so the scale is unproven."
+   },
+   {
+    "name": "Brazil",
+    "kind": "geography",
+    "what": "EPL entered Brazil about three years ago with a single customer and now serves multiple customers. Management calls Brazil a standout and its template for new-country entries. It continues to drive Americas growth, which was 25.3% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About three years before May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Brazil's revenue is not disclosed separately from the Americas region, which is about 28% of sales.",
+    "earnings_effect": "Not stated. Management said investment in Brazil and US capabilities was weighing on Americas margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As far as Americas is concerned, again, Brazil has been a standout performance – it's a blockbuster for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "We started with a single customer, but we've got multiple customers there."
+     }
+    ],
+    "watch": "There is no disclosed figure to confirm Brazil's size or profitability."
+   },
+   {
+    "name": "Premium B&C tube formats (tube-in-tube, applicators, embellishments)",
+    "kind": "product",
+    "what": "EPL is launching higher-value tube formats for beauty brands. These include dual-chamber tube-in-tube packs, silicone and metal applicator tips, seamless 360° printing (Neoseam), metallization and micro-engraving. Some of these are still outsourced because EPL does not yet make them in-house.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recent; tube-in-tube was scaling in China by February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for these formats. Tube-in-tube is said to command an 8x premium over standard tubes.",
+    "earnings_effect": "Outsourcing of value-added processes is raising opex for now. Margin effect not otherwise stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Some of our most exciting innovations like tube-in-tube formats in China are getting to scale and command a 8x premium over standard tubes."
+     }
+    ],
+    "watch": "Their contribution to sales is not disclosed, and in-house capability for some processes is not yet available."
+   },
+   {
+    "name": "Sustainable (Platina, recyclable) tubes",
+    "kind": "product",
+    "what": "EPL's recyclable Platina tubes have grown from 10% of the product mix in FY23 to 41% in H1 FY27. Management says they help win share with global brands.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Scaling since FY23 (10% of mix)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 41,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share was 44% in Q1 FY27 (P2) and 41% for H1 FY27 (P1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "These tubes are already 41% of the product portfolio.",
+    "earnings_effect": "The extra cost is fully recovered, but no additional margin is earned. Margins are similar to conventional tubes.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "41% of our portfolio now comprises of sustainable tubes."
+     },
+     {
+      "doc": "T1",
+      "quote": "There is a slightly higher cost of making the sustainable tubes, which we fully recover. However, we don't make additional margin on it."
+     }
+    ],
+    "watch": "The share dipped from 44% in Q1 to 41% for H1, and the product adds no extra margin."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-29",
+    "kind": "acquisition",
+    "with": "Indovida India Private Limited (Indorama Ventures group)",
+    "what": "Merger by absorption through a share swap. About 18.5 crore new EPL shares will be issued, with EPL valued at ₹339 per share.",
+    "opens": "Rigid packaging (preforms, bottles, closures), beverage customers, and Southeast Asian and African markets",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Scheme of amalgamation (by way of merger by absorption) of Indovida India Private Limited (“Indovida India”) with the Company and their respective shareholders (“Scheme”), on a going concern basis"
+   },
+   {
+    "date": "2026-03-29",
+    "kind": "partnership",
+    "with": "Indorama Netherlands B.V. and Epsilon Bidco Pte. Ltd.",
+    "what": "Merger implementation and shareholders' agreements. After the merger, IVL will hold 51.8% and become promoter.",
+    "opens": "A new promoter group with a petrochemical parent",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Merger Implementation Agreement by and amongst the Company, Indovida India Private Limited and Indorama Netherlands B.V."
+   },
+   {
+    "date": "2026-03-29",
+    "kind": "partnership",
+    "with": "Indorama Ventures (IVL) group",
+    "what": "Transition service agreements that preserve preferential, arm's-length access to IVL raw materials",
+    "opens": "Secure polymer supply from a large petrochemical group",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We've also agreed transition service agreements to ensure that access will remain available to us as we go into the future."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Indorama Ventures (IVL) group",
+    "what": "EPL used Indorama infrastructure, at arm's length, to set up in Thailand",
+    "opens": "Entry into Thailand in under nine months",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Last year, as we've shared, we entered Thailand and we leveraged the Indorama infrastructure to do so."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East conflict is pushing up polymer and other input costs. EPL passes these through in prices, which inflates reported revenue by about 10 points but dilutes reported margin to 18.9% (underlying 20.4%) and swells working capital.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The ongoing conflict in Middle East is keeping commodity prices elevated and disrupting supply chains."
+   },
+   {
+    "condition": "Supply disruption is a challenge across the industry. EPL kept supplying customers, even using air freight, and says it is gaining share as a result.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have been recognized by this by our customers, and we are seeing share gains almost across all markets we operate in."
+   },
+   {
+    "condition": "Premiumization is driving consumer demand in India, EPL's high-share B&C market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We feel very strong about the consumption, which is happening in the market, especially premiumization, which is driving the market."
+   },
+   {
+    "condition": "The global B&C tube market is growing in high single digits.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The B&C market globally, we believe, is growing in high single digits."
+   },
+   {
+    "condition": "Sustainability is increasingly influencing customer choice of packaging.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "Sustainability is increasingly influencing customer choice and our capabilities are well aligned with this shift."
+   }
+  ],
+  "summary": "The biggest new thing at EPL is the pending merger with Indovida. It adds rigid beverage packaging, roughly ₹3,800 crore of revenue, and new markets in Southeast Asia and Africa. That would be about 41% of combined sales. Management calls the deal margin and EPS accretive and expects US$35–50 million of yearly synergies within three years. It still needs shareholder and NCLT approval, with completion targeted for Q4 FY27. Within the existing business, the pivot to Beauty & Cosmetics has become significant: B&C grew 42.9% last quarter, is now 43% of tube revenue and overtook Oral Care in September. It is backed by a move into extruded tubes, which make up almost 80% of the B&C market, and by capex of ₹625–700 crore in FY27. Thailand (launched November 2025) and Brazil are newer geographies, but neither has disclosed revenue. On earnings, the capex step-up is lifting depreciation and held PAT growth to 5.6%. Commodity inflation from the Middle East conflict inflates reported revenue while diluting reported margins, though EPL says it recovers costs fully. Still unproven are deal completion and synergy delivery, how much of the current 30% growth survives once inflation-led pricing fades, and whether Europe's operational problems are fixed within the 2–4 quarters management expects.",
+  "nothing_new_because": null
+ }
+}

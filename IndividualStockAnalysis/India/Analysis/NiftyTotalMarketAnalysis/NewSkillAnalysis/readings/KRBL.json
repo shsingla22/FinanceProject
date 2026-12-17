@@ -1,0 +1,639 @@
+{
+ "symbol": "KRBL",
+ "stamp": "636e38345606ee2fa82ecff4d853988c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:10",
+ "usage": {
+  "input": 95319,
+  "output": 9450,
+  "seconds": 75
+ },
+ "cost_usd": 0.570276,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6226.0,
+   "sales_prev_ttm_cr": 6219.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1727.0,
+   "sales_growth_latest_quarter": 0.14295168762408994,
+   "opm_pct": 19.0,
+   "industry": "Other Agricultural Products",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 610
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854757",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752445",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636157",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106545758",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451284",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840292",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106743623",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 13, 2025",
+    "doc_id": "106442768",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — KRBL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442782",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — update on the report by AZB & Partners",
+    "doc_id": "106442885",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — KRBL Limited wins Gold Award at LACP 2025 Spotlight Awards.",
+    "doc_id": "106447860",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Appointment — Appointment of Mr. Sudhir Garg as Non- Executive Independent Director of the company w.e.f. December 04, 2025.",
+    "doc_id": "106460941",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — \"KRBL Limited honored with Excellence in Family Business Awards 2025\"",
+    "doc_id": "106467321",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — KRBL Limited won Best Mid-Day Meal Initiative of the Year - 2025 award at Indian Social Impact Awards 2025",
+    "doc_id": "106471296",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — \"Media Interactions of Mr. Akshay Gupta, Head - Bulk Exports\"",
+    "doc_id": "106496170",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506059",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"India Gate Foods Enters Low- Glycemic Index Rice Segment with Launch of India Gate Uplife Lite Everyday Rice\".",
+    "doc_id": "106526490",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — KRBL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535750",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — about Media Interaction of Mr. Ashish Jain, Chief Financial Officer with ET NOW.",
+    "doc_id": "106537729",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Resignation — Resignation of Mr. Piyush Asija as Company Secretary & Compliance Officer of the company w.e.f. February 27, 2026.",
+    "doc_id": "106540406",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106546704",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Media Interaction of Mr. Ashish Jain, Chief Financial Officer of the Company with NDTV Profit.",
+    "doc_id": "106550578",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — general update under Regulation 30.",
+    "doc_id": "106575729",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Intimation of change of name of the Wholly Owned Subsidiary'.",
+    "doc_id": "106618942",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — KRBL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623172",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — Disclosure under Regulation 30(5) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106623568",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Media Interaction of Mr. Ashish Jain, Chief Financial Officer with NDTV Profit'.",
+    "doc_id": "106627444",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Product launch — Product launch",
+    "doc_id": "106659875",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Product launch — Product launch",
+    "doc_id": "106686073",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — KRBL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742127",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Media Interaction of Mr. Ashish Jain, Chief Financial Officer of the Company with ET NOW'.",
+    "doc_id": "106744234",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — Media Interaction of Mr. Ashish Jain, Chief Financial Officer of the Company with 'NDTV Profit News'",
+    "doc_id": "106754190",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Letter to Shareholders w.r.t. Notice of AGM and Annual Report for the financial year ended March 31, 2026'.",
+    "doc_id": "106772846",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — KRBL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839692",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Media Interaction of Mr. Ashish Jain, Chief Financial Officer of the Company with \"ET NOW\"",
+    "doc_id": "106841965",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — the Media Interaction of Mr. Ashish Jain, Chief Financial Officer of the Company with \"NDTV Profit\"",
+    "doc_id": "106841984",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Media Interaction of Mr. Ashish Jain, Chief Financial Officer of the Company with ET NOW Swadesh",
+    "doc_id": "106844783",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106850883",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "News Verification — The Exchange has sought clarification from KRBL Limited with respect to recent news item captioned KRBL shares fall nearly 4% after FSSAI orders recall of India Gate Basmati Rice batch over fungicide residue.. The response from the Company is awaited.",
+    "doc_id": "106886430",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "News Verification — The Exchange has sought clarification from KRBL Limited with respect to recent news item captioned KRBL shares fall nearly 4% after FSSAI orders recall of India Gate Basmati Rice batch over fungicide residue.. The response from the Company is attached.",
+    "doc_id": "106887110",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KRBL sells rice, mainly branded basmati under the India Gate name, to Indian households through general trade, modern trade, e-commerce and quick commerce. It also exports basmati, both branded and in bulk, to more than 90 countries; the Middle East is its main export region. In H1 FY27, domestic sales were ₹2,611 crore and exports ₹541 crore, out of ₹3,223 crore revenue from operations, which puts domestic at roughly four-fifths of sales. Of the FY26 figures given (domestic ₹4,444 crore and exports ₹1,555 crore), management says 75% of exports go to the Middle East and Persian Gulf. Small adjacencies include branded regional (non-basmati) rice, masalas, poha, Uplife health rice and edible oil, and power.",
+  "new": [
+   {
+    "name": "Branded regional (non-basmati) rice",
+    "kind": "product",
+    "what": "KRBL sells branded regional rice varieties: Gobindobhog, Wada Kolam and Sona Masoori, mostly aged rice sold in bulk packs. This business has grown much faster than the core and reached ₹271 crore in FY26. Management targets 25% growth on the FY26 base and plans more varieties on quick commerce. A new facility at Gangavathi was due to start operating by the end of Q3 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Entered 'in just a few years' before FY26, per the Q4 FY26 call; it has been growing at 25–38% since.",
+    "numbers": {
+     "revenue_cr": 271,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 38,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are looking at 25% growth on that number in the current year",
+     "market": "could be in the range of INR3,000 crores to INR4,000 crores (for the three varieties sold)"
+    },
+    "numbers_note": "T3 gives ₹271 crore for branded non-basmati in FY26. T2 gives about ₹270 crore for branded regional rice in FY26. Q2 FY27 regional volumes grew 42% year on year and H1 volumes grew 32%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹271 crore is about 4% of the ₹6,226 crore trailing sales. Compounding at the stated 25% target for three years gives roughly ₹530 crore, about 8% of current sales.",
+    "earnings_effect": "Not stated as a margin figure. Management says quick-commerce economics make more regional varieties feasible.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Branded non-basmati business for the full year grew by 38% year-on-year. This is now a INR271 crores category business in just a few years and growing rapidly."
+     },
+     {
+      "doc": "T1",
+      "quote": "Regional rice also performed well, with quarter 2 volumes growing 42% year-on-year. The H1 growth in regional rice now stands at 32% from last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our new facility at Gangavathi is expected to become operational by the end of quarter 3, supporting the next phase of growth in this portfolio."
+     }
+    ],
+    "watch": "The category is fragmented and price-driven bulk-pack business, and southern regional rice prices have swung sharply with the failed crop."
+   },
+   {
+    "name": "Quick commerce channel",
+    "kind": "customer_class",
+    "what": "Quick-commerce platforms have become a distinct and fast-growing channel for India Gate. Management says it now contributes 8–9% of the India business, with category-leading share. The platforms have asked KRBL to list more regional rice varieties.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Described as gaining salience through FY26, per the Q3 FY26 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Stated as 8–9% of the India business, not of total sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "8–9% of domestic revenue, with domestic at about four-fifths of sales, implies roughly 7% of total sales today. No growth target is given.",
+    "earnings_effect": "Not stated directly. Management says branded players have an advantage there because there are no loose or regional players.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Quick commerce to our overall India business contributes about 8%-9%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our market share is 41.1% in quick commerce, which is the leading market share in the category."
+     }
+    ],
+    "watch": "Part of this growth is a shift from KRBL's own general-trade sales rather than new demand, and platform investment needs are high."
+   },
+   {
+    "name": "Masalas and ready-to-cook blends (incl. Biryani Kit)",
+    "kind": "product",
+    "what": "India Gate Classic masalas started with biryani masala. Ready-to-cook regional meal mixes were added in Q4 FY26 and a Biryani Kit was launched in July 2026. Sales are small but growing fast. Management wants a ₹25 crore annualized run rate by the end of FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Meal-mix variants launched in Q4 FY26; Biryani Kit launched July 4, 2026.",
+    "numbers": {
+     "revenue_cr": 4.5,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "exit financial year '27 at an annualized masala revenue run rate of approximately INR25 crore",
+     "market": null
+    },
+    "numbers_note": "H1 FY27 sales were ₹4.5 crore against ₹3.1 crore a year earlier. Q1 FY27 value growth was stated as 74%, and the Q1 annualized run rate as about ₹9 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the ₹25 crore run-rate target is about 0.4% of ₹6,226 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In masalas, first half sales increased to approximately INR4.5 crores from INR3.1 crores a year earlier."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our ambition remains to exit financial year '27 at an annualized masala revenue run rate of approximately INR25 crore."
+     }
+    ],
+    "watch": "Reaching the target requires roughly a fivefold jump from the H1 rate in a few months."
+   },
+   {
+    "name": "India Gate Poha",
+    "kind": "product",
+    "what": "Poha is KRBL's first non-rice kitchen staple under India Gate. It launched in June 2026 across 22 North Indian cities. Early distribution reached about 44% of the rice outlet base in launch towns, and 30% of stocking retailers reordered.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 10, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market size is given for poha.",
+    "earnings_effect": "Not stated. Management says it will scale based on 'the quality of the economics'.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "Marking entry into the category of everyday kitchen staples, we are pleased to announce the launch of the first product in this portfolio – India Gate Poha."
+     },
+     {
+      "doc": "T1",
+      "quote": "By mid-September, poha had reached approximately 44% of our existing rice outlet base in the launch towns. Of the retailers who had stocked it, around 30% had already placed a repeat order."
+     }
+    ],
+    "watch": "Repeat purchase and economics are unproven beyond the first few months."
+   },
+   {
+    "name": "Uplife edible oil and health staples",
+    "kind": "product",
+    "what": "Uplife is a health brand covering blended edible oil, including the 'Heart Balance' oil-control pack, plus brown, low-GI, quinoa and black rice. Edible oil sold ₹12 crore in FY26 and about ₹6 crore in Q2 FY27. E-commerce sales have been slow and costly, and management is renegotiating terms with platforms.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Uplife was launched in the year before February 2026, and Uplife Lite rice in February 2026.",
+    "numbers": {
+     "revenue_cr": 6,
+     "revenue_period": "Q2 FY27 (edible oil)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we'll see a healthy double-digit, I would say, growth in the category this financial year",
+     "market": "the category of blended edible oil today is at about INR1,600 crores to INR1,700 crores"
+    },
+    "numbers_note": "FY26 edible oil revenue was ₹12 crore. Management says one brand holds 85–90% of the blended-oil category.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹24 crore annualized on the Q2 rate, which is under 0.5% of ₹6,226 crore sales.",
+    "earnings_effect": "Investment phase. Management says e-commerce 'investment requirements have been high'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think close to about 6 crores is what we did in this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Some of the e-commerce platforms, rate of sale has been a little slow and investment requirements have been high."
+     }
+    ],
+    "watch": "The category is dominated by one brand, and management itself calls building it 'a long-term journey'."
+   },
+   {
+    "name": "Samalkha (Panipat) land for warehousing and packaging",
+    "kind": "capacity",
+    "what": "KRBL bought about 125–130 acres at Samalkha, Panipat, which it describes as a ₹425 crore real-estate investment. It intends to use about 50–60 acres for its own warehousing and packaging next to its space-constrained Barota plant, and to sell or monetize the rest. Separately, the planned move of the Ghaziabad plant has been postponed by 2–3 years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land registry was under way in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹100 crore is the stated investment for the packaging plant. ₹425 crore is the stated total real-estate investment made.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a capacity and treasury move, not a revenue line. No output or revenue is stated.",
+    "earnings_effect": "Not stated. Management expects a land profit on the parcels it sells.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The 60-acre parcel is strategically located and is currently intended for KRBL's own warehousing."
+     },
+     {
+      "doc": "T4",
+      "quote": "No. But still we have done an investment of INR425 crores."
+     }
+    ],
+    "watch": "The plan has shifted between monetization and own use, and real-estate capital allocation is outside the core rice business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "A leading global consulting firm (not named)",
+    "what": "Digitized order-to-cash system covering distributor orders, stock allocation, collections and claims",
+    "opens": "Better distributor servicing and working-capital control in the domestic business",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "In Partnership with a leading global consulting firm, the extensive O2C Project came to life"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Zepto and Blinkit",
+    "what": "Eid marketing partnership featuring India Gate Classic Biryani Masala and rice",
+    "opens": "Visibility for rice and masalas on quick-commerce platforms",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Lastly, but not least, our campaign on Eid, we did a strategic partnership with Zepto and Blinkit"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East shipping disruption through the Strait of Hormuz, with elevated freight and war-risk premiums, cut KRBL's bulk exports to almost zero in H1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Transit through the Strait of Hormuz has been intermittent, and freight and war risk premiums remain elevated and sensitive to every development."
+   },
+   {
+    "condition": "Basmati paddy prices are up sharply in the new season, which raises input cost as low-cost inventory is used up.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Despite a larger crop, basmati paddy prices have risen sharply."
+   },
+   {
+    "condition": "Regional and non-basmati rice prices have risen after a weak southern crop, which supports basmati price increases in India.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In our view, firmer prices for regional fine rice provide some support for domestic basmati pricing."
+   },
+   {
+    "condition": "Tighter US sanctions on Iran have made payment and banking channels harder for what was a 100,000-ton-a-year market for KRBL.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Payment and banking channels have become considerably more difficult since U.S. sanctions were tightened in August, and that market will take longer to normalize."
+   },
+   {
+    "condition": "A news report says FSSAI ordered a recall of an India Gate batch over fungicide residue, and the exchange sought clarification from the company.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F032",
+    "quote": "KRBL shares fall nearly 4% after FSSAI orders recall of India Gate Basmati Rice batch over fungicide residue."
+   }
+  ],
+  "summary": "KRBL is still overwhelmingly a branded basmati company, and little about it is truly new. The largest new piece is branded regional (non-basmati) rice: about ₹271 crore in FY26 (roughly 4% of sales), growing 25–38% a year. Compounding at the targeted 25% could take it to around 8% of current sales in three years. Quick commerce is already about 8–9% of domestic sales. The other launches are each well under 1% of sales even on management's targets: masalas (₹4.5 crore in H1, with a ₹25 crore run-rate target), poha (no revenue disclosed), and Uplife edible oil (about ₹6 crore a quarter). None of these will move earnings much. The bigger swing factors are industry conditions. Middle East shipping disruption and Iran sanctions cut exports 41% in H1. Sharply higher paddy prices led management to guide Q3 EBITDA to 16–20% and the full year to 17–19%, down from 21–24% in H1, as cheaper old-crop inventory runs off. Compared with earlier calls, export guidance has moved from 'minimum 15%' growth (Feb 2026) to matching FY26's ₹1,555 crore or beating it by 5–10%, which depends on the Gulf normalizing. Still unproven: the export recovery, consumer acceptance of Q3 price increases, the scale-up of the new categories, the pending execution of the Reliable Trading arbitral award, and the reported FSSAI batch recall.",
+  "nothing_new_because": null
+ }
+}

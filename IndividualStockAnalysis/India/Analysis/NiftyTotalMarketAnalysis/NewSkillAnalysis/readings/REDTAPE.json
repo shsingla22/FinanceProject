@@ -1,0 +1,647 @@
+{
+ "symbol": "REDTAPE",
+ "stamp": "d783c4a3a79f464734db0c37a1a820f3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:16:31",
+ "usage": {
+  "input": 90332,
+  "output": 9490,
+  "seconds": 74
+ },
+ "cost_usd": 0.551128,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2419.0,
+   "sales_prev_ttm_cr": 2123.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 475.0,
+   "sales_growth_latest_quarter": -0.03455284552845528,
+   "opm_pct": 16.0,
+   "industry": "Footwear",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 727
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856928",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744393",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652387",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106453110",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845540",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735421",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106443952",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Redtape Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443973",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Financial Results for the 2nd Quarter and Half Year ended September 30th, 2025'.",
+    "doc_id": "106444013",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106446980",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Outcome of Investor meet '.",
+    "doc_id": "106447642",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106453114",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462407",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Compliance status of Regulation 6 & 7 of SEBI (LODR) Regulation 2015'.",
+    "doc_id": "106494540",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "News Verification — The Exchange has sought clarification from Redtape Limited with respect to recent news item captioned Exclusive: Founders of India's RedTape eye stake sale, tap Blackstone, KKR, sources say. The response from the Company is awaited.",
+    "doc_id": "106495995",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "News Verification — The Exchange has sought clarification from Redtape Limited with respect to recent news item captioned Exclusive: Founders of India's RedTape eye stake sale, tap Blackstone, KKR, sources say. The response from the Company is attached.",
+    "doc_id": "106496541",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531593",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Redtape Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531608",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Financial Results for Quarter ended December 31st 2025'.",
+    "doc_id": "106531622",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Highlights - Financial Results Q3 - FY 2025-26'.",
+    "doc_id": "106537975",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Compliance Status Under REGULATION 6 and 7 of SEBI (Listing Obligation and Disclosure Requirement) Regulations,2015'.",
+    "doc_id": "106579501",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106583796",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Redtape Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641085",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106641113",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Ms Surinder Mahajan & Associates, Internal Auditor as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106641122",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr Arun Kumar Srivastava as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106641124",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — ''.",
+    "doc_id": "106641143",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release- Financial Results for the year ended 31st March 2026\".",
+    "doc_id": "106641587",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Redtape Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642214",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Updates on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106668747",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Compliance Status of Regulation 6 & 7 of SEBI (LODR) Regulation, 2015 for the quarter ended 30 June 2026'.",
+    "doc_id": "106686756",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Notice of 5th Annual General Meeting",
+    "doc_id": "106720873",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Annual Report for FY 2025-26",
+    "doc_id": "106720875",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Redtape Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734297",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Results for Quarter ended June 30, 2026'.",
+    "doc_id": "106734318",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Results for Quarter ended June 30, 2026'.",
+    "doc_id": "106734451",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release\".",
+    "doc_id": "106735441",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106757567",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106804957",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Redtape Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843917",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release-Financial Results for the 2nd Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106845287",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RedTape Limited sells branded, mid-priced footwear, apparel and accessories to Indian consumers, mostly in Tier-1, Tier-2 and Tier-3 towns, under the RedTape, Mode, Bond Street and Ozark brands. In Q2 FY27, footwear was 63% of revenue, apparel 32% and accessories 5%. The RedTape brand alone was 95% of revenue. It sells through 756 stores in 369 cities, which are a mix of company-run and franchise-run stores that bill under the company's name, and through online marketplaces and its own website. Online was about 31% of Q2 FY27 revenue, and management describes its usual mix as about 70% retail and 30% online. FY26 revenue was ₹2,415 crore. Q2 FY27 revenue was ₹474 crore, down 3.5% year on year, which the company attributes to the Big Billion Days sale moving from September to October.",
+  "new": [
+   {
+    "name": "RedTape.com own website",
+    "kind": "product",
+    "what": "The company is building its own direct-to-consumer website alongside the marketplaces that carry most of its online sales. Website sales were ₹31.9 crore in Q2 FY27, against ₹3.9 crore a year earlier. In November 2025 the website was only about 5% of online sales, and management set a target of 20% of online sales. This matters because it reduces dependence on marketplaces that push for deeper discounts and have cut rebate income.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "In November 2025 the website was about 5% of online sales and a team was put in place to grow it. Q2 FY27 shows a 712% year-on-year jump.",
+    "numbers": {
+     "revenue_cr": 31.9,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 6.7,
+     "growth_pct": 712,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would like to grow it to 20% by the end of next year (of the online business)",
+     "market": null
+    },
+    "numbers_note": "The 6.7% share is computed as ₹31.9 crore ÷ ₹474 crore Q2 FY27 revenue. The 712% growth figure is from the Q2 FY27 presentation (P1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The website already made up about 6.7% of Q2 FY27 revenue (₹31.9 crore of ₹474 crore). The stated target is 20% of an online channel that is about 30% of sales, which works out to about 6% of total sales. Hitting or exceeding that target would keep the website in the 5–10% band.",
+    "earnings_effect": "Not stated for the website specifically. Management says e-commerce must be a profitable channel and that it will not let e-commerce erode margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sales through our website reached INR31.9 crores during the quarter, compared with INR3.9 crores in the corresponding period last year."
+     },
+     {
+      "doc": "T4",
+      "quote": "The target which we have given to our team is, we would like to grow it to 20% by the end of next year."
+     }
+    ],
+    "watch": "A single quarter's jump may reflect promotions or event timing, and the documents do not say whether website sales carry a different cost of customer acquisition or margin."
+   },
+   {
+    "name": "Accessories (sunglasses, hard luggage, grooming, bags)",
+    "kind": "business_line",
+    "what": "RedTape is extending from footwear and apparel into sunglasses, hard luggage, backpacks and grooming products sold in its own stores and online. Accessories brought in ₹75 crore in FY26 (3% of revenue). They rose to 5% of revenue in Q1 and Q2 FY27, with ₹23.75 crore in Q2. Management calls this its fastest-growing and highest-margin category. Sunglasses are now in about 80% of stores, while hard luggage sells mainly online.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Sunglasses and hard luggage were launched in the year before August 2026 (FY26), building on earlier belts, wallets and caps.",
+    "numbers": {
+     "revenue_cr": 23.75,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We want to increase the share of accessories",
+     "market": null
+    },
+    "numbers_note": "FY26 accessories revenue was ₹75 crore (3% of FY26 revenue).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Accessories rose from 3% of FY26 revenue (₹75 crore) to 5% in Q1 and Q2 FY27 (₹21.92 crore and ₹23.75 crore). Management states it wants to increase this share. Continued growth from 5% points to the 5–10% band, though no numeric target is given.",
+    "earnings_effect": "Management says accessories carry the highest margin profile in the portfolio and help same-store sales growth and EBITDA.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Accessories gave us a revenue of INR75 crores throughout the year, small in absolute terms today, but growing the fastest and carrying the highest margin profile."
+     },
+     {
+      "doc": "P1",
+      "quote": "Footwear contributed 63% of Q2 FY27 revenue, followed by apparel at 32% and accessories at 5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Almost 80% of our stores now carry sunglasses because we we're seeing a good traction in sunglasses in our retail stores."
+     }
+    ],
+    "watch": "Management has not published a category growth rate or margin figure, and hard luggage is in only 10–15% of stores because that category has moved online."
+   },
+   {
+    "name": "Ozark outdoor and trekking brand",
+    "kind": "product",
+    "what": "Ozark is a new rugged outdoor and trekking footwear brand built by the company, priced at about ₹2,100–2,500, which is above RedTape's core price points. Management says response has been better than expected and that it is scaling Ozark's retail footprint. Ozark was about 3% of revenue in both Q1 and Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "It was recently launched as of November 2025 (FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are scaling the Ozark retail footprint accordingly",
+     "market": "The consumer appetite for a credible Indian brand in the performance outdoor category is larger than we initially estimated"
+    },
+    "numbers_note": "The 3% share is from the Q1 and Q2 FY27 brand mix. No rupee revenue is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Ozark is already 3% of revenue and management says it is scaling the brand. No numeric target is stated, so the band assumes modest growth from 3%.",
+    "earnings_effect": "Not stated. Management says it lifts average selling prices.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have built a new brand name Ozark. It is a rugged, outdoor and adventure brand and it has been getting better than anticipated response."
+     },
+     {
+      "doc": "P1",
+      "quote": "RedTape contributed 95% of Q2 FY27 revenue. Mode + Bond Street accounted for 1%, Ozark for 3%, and other brands for 1%."
+     },
+     {
+      "doc": "T4",
+      "quote": "The ASP for this brand is on the tune of INR2,100 to INR2,500."
+     }
+    ],
+    "watch": "Ozark's share was flat at 3% between Q1 and Q2 FY27, and outdoor demand is a niche."
+   },
+   {
+    "name": "Sprandi sportswear brand (acquired rights)",
+    "kind": "acquisition",
+    "what": "In April 2026 RedTape acquired the rights to the international sportswear brand Sprandi for India and nearby countries. It plans to sell shoes first and apparel later, as a mid-priced brand through online and retail channels. The launch was guided for September end in the August presentation and had moved to November end in the November presentation. No sales have been reported yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "April 2026 (exchange intimation dated 2026-04-08)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We plan to make Ozark and Sprandi bigger by the year.",
+     "market": null
+    },
+    "numbers_note": "No acquisition value is disclosed. Territories differ between documents: F016 lists India, Nepal, Bhutan and Sri Lanka, while P2 and T2 also include Bangladesh.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target figure for Sprandi, only that it will launch with large volumes.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "REDTAPE Limited has acquired international sports footwear brand i.e. SPRANDI for India, Nepal, Bhutan & Sri Lanka."
+     },
+     {
+      "doc": "T2",
+      "quote": "Initially shoes, but later on apparel also which resonate with the sportswear category will be put across in this brand."
+     }
+    ],
+    "watch": "The launch has already slipped from September end to November end, and the brand is untested in India."
+   },
+   {
+    "name": "Exports and international distribution",
+    "kind": "geography",
+    "what": "RedTape is pushing to sell abroad through master distributors and retailers. It has appointed a UK master distributor, Style Label Manchester, and transactions have started. It also has franchise stores in the UAE and other countries. Exports were only about ₹2.5 crore in Q1 FY27, but management has spoken of exports reaching 10% of the business in two to five years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The UK re-entry through Amazon was noted in November 2025, and the UK master distributor was appointed by August 2026.",
+    "numbers": {
+     "revenue_cr": 2.5,
+     "revenue_period": "Q1 FY27 (exports)",
+     "share_of_sales_pct": 0.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "two to five years, we'll see 10% of the business coming from export",
+     "market": null
+    },
+    "numbers_note": "The 0.5% share is computed as ₹2.5 crore ÷ ₹480 crore Q1 FY27 revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Exports are about 0.5% of sales today against a stated 10% target over two to five years. In the same November 2025 call management also said it will not be very focused on Western markets, and in August 2026 it declined to give numbers. On that basis, 2–5% is a more cautious reading three years out.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For example, we have appointed a master distributor in UK by the name of Style Label Manchester and the transaction has already started."
+     },
+     {
+      "doc": "T4",
+      "quote": "But having said that, export is definitely on our agenda and we will, in the coming years, in the coming, I think, two to five years, we'll see 10% of the business coming from export."
+     }
+    ],
+    "watch": "The starting base is tiny, and management in August 2026 said it was too early to commit to any numbers."
+   },
+   {
+    "name": "Mode and Bond Street brands",
+    "kind": "product",
+    "what": "Mode (premium apparel) and Bond Street (casual/formal footwear) were launched or relaunched in FY26 as additional brands on the same platform, aimed at accessible price points. Together they are about 1% of revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are targeting these brands to be in the 500 to 1000 retail scenario brands",
+     "market": null
+    },
+    "numbers_note": "The share is from the Q2 FY27 brand mix (Mode and Bond Street combined).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The two brands together are 1% of revenue, and no growth target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Bond Street and Mode are two other homegrown brands, which we have launched in the financial year 2026, serving the occasion wear and formal consumer and the casual wear too at an accessible price."
+     }
+    ],
+    "watch": "Management itself describes the segment as very competitive, and the brands have shown no visible growth in share so far."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-08",
+    "kind": "acquisition",
+    "with": "Sprandi (brand rights)",
+    "what": "Acquisition of rights to the international sports footwear brand Sprandi",
+    "opens": "A dedicated sportswear brand for India and neighbouring countries, starting with shoes and adding apparel later",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "REDTAPE Limited has acquired international sports footwear brand i.e. SPRANDI for India, Nepal, Bhutan & Sri Lanka."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Style Label Manchester",
+    "what": "Appointed as master distributor in the UK",
+    "opens": "Wholesale distribution in the UK export market",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "For example, we have appointed a master distributor in UK by the name of Style Label Manchester and the transaction has already started."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST on footwear priced below ₹2,500 was cut from 18% to 5%, which covers nearly all of RedTape's products.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The GST reduction on footwear below INR2,500 was a meaningful volume catalyst for us, specifically because nearly all of our products sit in that bracket."
+   },
+   {
+    "condition": "Online marketplaces are pushing brands to offer deeper discounts to drive turnover. RedTape held back, and its online share fell to 22% in Q1 FY27 before recovering to 31% in Q2.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In the e-commerce channel, online marketplaces continued to push for higher discounting to drive turnover."
+   },
+   {
+    "condition": "E-commerce platforms have sharply reduced the rebate income they pay brands. Per the CFO, this fell to about ₹8–9 crore in Q1 FY27 from about ₹28 crore a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Basically, the rebate income which the e-commerce platforms gives that has been reduced considerably."
+   },
+   {
+    "condition": "Costs are rising for inputs, labour (minimum wage hikes) and sourcing, and the company is absorbing them rather than raising prices (MRPs).",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "At the same time, the quarter also saw near-term unevenness across channels and pressure across key cost lines including inputs, labour and sourcing."
+   },
+   {
+    "condition": "Under the BIS quality-standard rules, the company still holds some non-compliant (non-BIS) inventory, which it can sell only because the industry has been given a time extension.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We still have some non-BIS inventory and the industry has got an extension for a year."
+   }
+  ],
+  "summary": "RedTape remains mostly a single-brand footwear and apparel retailer: the RedTape brand is 95% of revenue, footwear 63% and apparel 32%. The new things are small adjacent extensions rather than a new business. The fastest-moving is its own website, RedTape.com, which made ₹31.9 crore in Q2 FY27 (about 6.7% of quarterly sales, up 712% year on year) against a target of 20% of online sales, which is roughly 6% of total sales. Accessories grew from 3% of FY26 revenue (₹75 crore) to 5% in Q2 FY27, and management calls them its highest-margin category. The Ozark outdoor brand is about 3% of revenue, and Mode plus Bond Street about 1%. The Sprandi sportswear rights acquired in April 2026 have not yet launched, and the launch has slipped from September end to November end. Exports are tiny (about ₹2.5 crore in Q1 FY27), set against an aspiration of 10% of the business in two to five years. Together these could plausibly reach 10–20% of sales in three years, with accessories likely to help margins. However, the documents do not give margins or growth rates for most of these lines, and Sprandi and exports are unproven.",
+  "nothing_new_because": null
+ }
+}

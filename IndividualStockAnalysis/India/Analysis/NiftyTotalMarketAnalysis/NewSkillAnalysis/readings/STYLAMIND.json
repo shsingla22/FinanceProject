@@ -1,0 +1,741 @@
+{
+ "symbol": "STYLAMIND",
+ "stamp": "758a39f6ab0960bff6ba85e97060fc5e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:19",
+ "usage": {
+  "input": 72814,
+  "output": 8523,
+  "seconds": 70
+ },
+ "cost_usd": 0.461716,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1221.0,
+   "sales_prev_ttm_cr": 1095.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 341.0,
+   "sales_growth_latest_quarter": 0.16780821917808209,
+   "opm_pct": 17.0,
+   "industry": "Plywood Boards/ Laminates",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 785
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854268",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712093",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519557",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106707799",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444352",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Results For The Second Quarter (Q2) and Half Year ended September 30, 2025.",
+    "doc_id": "106444401",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Investor Presentation on Unaudited Financial Results of the Company for the Second Quarter (Q2) and Half Year Ended September 30,2025. '.",
+    "doc_id": "106444672",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — The Company has been honoured with the \"Second Best Exporter of Decorative Laminates\" award and has received the highest recognition for export for the year 2023-24 & 2024-25 from the plastics export promotion council.",
+    "doc_id": "106447239",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Outcome of Board Meeting — Intimation Under Regulation 30 Read With Schedule III Of The SEBI LODR.",
+    "doc_id": "106478187",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — Intimation under Regulation 30 read along with Schedule III of the Securities and Exchange Board of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106478189",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106478204",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Public Announcement-Open Offer — ICICI Securities ltd has submitted to a copy of PUBLIC ANNOUNCEMENT FOR THE ATTENTION OF THE PUBLIC SHAREHOLDERS OF STYLAM INDUSTRIES LIMITED UNDER REGULATION 3(1) AND REGULATION 4 READ WITH REGULATIONS 13(1), 14 AND 15(1) OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011 AND SUBSEQUENT AMENDMENTS THERETO.",
+    "doc_id": "106479085",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Public Announcement-Open Offer — ICICI Securities Limited has Submitted to the Exchange a copy of detailed public statement in terms of Regulation 3(1) and Regulation 4 read with Regulation 13(4), Regulation 14(3), Regulation 15(2) and other applicable Regulations of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, to the public shareholders of the Company",
+    "doc_id": "106485948",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Intimation under Regulation 30 and other applicable provisions of the SEBI LODR 2015 - Detailed public statement (DPS), with respect to the open offer made by Aica Kogyo Company, Limited to the public shareholders of the Company.",
+    "doc_id": "106486086",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — ICICI Securities Ltd, MUFG Intime India Private Ltd has submitted the Exchange a copy of Corrigendum to the public Announcement ( As Defined Below) and Detailed public statement ( As Defined Below) for the attention of the public shareholders of the company.",
+    "doc_id": "106488795",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — A copy of the draft letter of offer ('DLoF'), with respect to the open offer made by Aica Kogyo Company, Limited to the public shareholders of the Company.",
+    "doc_id": "106493657",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506001",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Stylam Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506009",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Regulations ).'.",
+    "doc_id": "106506028",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — Investor Presentation on Unaudited Financial Results of the Company for the Third Quarter (Q3) and Nine Months Ended December 31,2025.",
+    "doc_id": "106506306",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534024",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mr. Nobuyoshi Sakai as Additional Nominee Director under the category of Non- Executive Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534085",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mr. Santosh Kumar Agrawal as Non- Executive Independent Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534094",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Resignation — Resignation of Mr. Vinod Kumar as Non- Executive Independent Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534106",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Resignation — Resignation of Mr. Sachin Bhatla as Executive Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534111",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Resignation — Resignation of Mr. Tirloki Nath Singla as Non- Executive Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534119",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106534131",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 18, 2026.",
+    "doc_id": "106538891",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Resignation — Resignation of Ms. Rajesh Gill as Non- Executive Independent Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538897",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Resignation — Resignation of Mr. Manav Gupta as Executive Director of the company w.e.f. February 17, 2026.",
+    "doc_id": "106538900",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Intimation Under Regulation 30 Read With Regulation 31(A)(8) Of SEBI (LODR), 2015 Following Receipt Of Request For De-Classification From Promoters.",
+    "doc_id": "106538911",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106566758",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — The Board of Directors at their meeting held on 25 March 2026 approved the alteration of the Articles of Association by amending article 85.",
+    "doc_id": "106566822",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Public Announcement-Open Offer — ICICI Securities Limited has Submitted to the Exchange a copy of pre-offer advertisement in accordance with Regulation 18(7) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, and corrigendum to the detailed public statement for the attention of the public shareholders of the Stylam Industries Limited (Target Company).",
+    "doc_id": "106595466",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Stylam Industries Limited has submitted to the Exchange, the Audited Standalone & Consolidated Financial Results For The Financial Year Ended March 31, 2026.",
+    "doc_id": "106612542",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — Investor Presentation on Audited Financial Results of the Company for the Fourth Quarter (Q4) and Year ended March 31, 2026.",
+    "doc_id": "106612922",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — ICICI Securities Limited has submitted to the Exchange a copy of POST-OFFER ADVERTISEMENT IN ACCORDANCE WITH REGULATION 18(12) OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011, AS AMENDED, FOR THE ATTENTION OF THE PUBLIC SHAREHOLDERS OF the Company.",
+    "doc_id": "106631936",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 17, 2026.",
+    "doc_id": "106665637",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106665650",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Outcome of Board Meeting — amendment of Articles of Association of the Company.",
+    "doc_id": "106665653",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Tirloki Nath Singla as Non- Executive Independent Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665676",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Kenji Ebihara as Non- Executive Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665680",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Naruhiro Amada as Executive Director (Whole Time Director) of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665684",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Nobuyuki Omura as Non- Executive Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665686",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Yuji Iwatsuka as Non- Executive Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665689",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Koshi Suzuki as Non- Executive Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665690",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Makoto Tanaka as Non- Executive Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665693",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr. Adisak Thiaphairat as Non- Executive Director of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665698",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Stylam Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706322",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 35th Annual General Meeting of The Company is scheduled on Friday, August 28, 2026.",
+    "doc_id": "106707248",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — the BRSR for the FY ended 2025-26.'.",
+    "doc_id": "106724733",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'the Annual Report for the Financial Year 2025-26.'.",
+    "doc_id": "106725001",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — ''the letter to the Shareholders.",
+    "doc_id": "106726807",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production.",
+    "doc_id": "106787141",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Update on board meeting.",
+    "doc_id": "106828078",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Stylam Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831664",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Stock split — Stylam Industries Limited has informed the Exchange that the Board of Directors at its meeting held on October 28, 2026, has considered and approved subdivision of 1 equity shares of Rs. 5 each into 84740300 equity shares of Re. 1 each.",
+    "doc_id": "106831727",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — amendments to MOA.",
+    "doc_id": "106831738",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — Investor Presentation on Unaudited Financial Results of the Company for Second Quarter (Q2) and Half Year Ended September 30, 2026.",
+    "doc_id": "106834565",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — the revised Investor Presentation for the Second Quarter (Q2) and Half year ended September 30, 2026.",
+    "doc_id": "106842346",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106865725",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Stylam Industries makes high-pressure decorative laminates and related surfaces at Panchkula, Haryana. Its range includes compact laminates, exterior cladding (Fascia), anti-fingerprint and high-gloss laminates, restroom cubicles and acrylic solid surfaces. It sells mainly abroad, to more than 80 countries: in FY26 exports were about ₹831 crore of roughly ₹1,129 crore of revenue, and management puts domestic at about 25% of revenue. Europe is described as its biggest market (management said 'more than 50%'), and the US and Middle East are each said to be about 10-15%. Sales for the four quarters to September 2026 were ₹1,221 crore, and the latest quarter grew 16.8%.",
+  "new": [
+   {
+    "name": "Third laminate plant (Manak Tabra-2)",
+    "kind": "capacity",
+    "what": "This is a new four-press laminate plant next to the existing Manak Tabra site. It began commercial production on 22 September 2026, after slipping from September 2025 to March 2026 and then to August/September 2026. It adds about 5.25 crore square metres a year against an existing 8.60 crore square metres, so it lifts capacity by roughly 60%. It makes the same high-pressure laminates the company already makes, but adds sizes such as a seven-foot press that management says only two other companies in the world have. Management says the existing plants were already about 90-95% utilised.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Announced January 2024; commercial production from 22 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 320,
+     "target": "INR250 crores to INR300 crores turnover this year from the new plant; 25%, 30% utilization in FY27, 60% to 70% plus in FY28; Rs. 700 crores to Rs. 1000 crores revenue at high utilisation",
+     "market": "About 70% for export markets and 30% for domestic, per the January 2026 call"
+    },
+    "numbers_note": "The ₹320 crore capex includes GST (T3). Earlier guidance differs. In January 2026 the company expected ₹300-400 crore in year one at 30-40% utilisation. In July and November 2026 it guided ₹250-300 crore at 25-30% utilisation. The company-wide FY27 target of ₹1,500-1,600 crore given in January 2026 was not repeated on the November call.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management states ₹700-1,000 crore of revenue at 75-80% utilisation within about two years, and 60-70% utilisation in FY28. Set against trailing sales of ₹1,221 crore, that would be roughly 35-45% of a combined company.",
+    "earnings_effect": "Management expects little rise in fixed costs, mainly direct costs, and near-zero maintenance in the first one or two years. It says the plant should earn better margins and bring economies of scale. Depreciation from the plant only started at the end of September 2026.",
+    "evidence": [
+     {
+      "doc": "F050",
+      "quote": "We are now pleased to inform you that the company has commenced commercial production at the said plant w.e.f. September 22, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "The second question, the plant, I think we are expecting maybe 25%, 30% utilization of the new plant in this year, definitely 60% to 70% plus in FY28."
+     },
+     {
+      "doc": "T3",
+      "quote": "Revenue wise, I think it would be adding around between Rs. 700 crores and Rs. 1000 crores."
+     }
+    ],
+    "watch": "Ramp-up depends on export demand while Middle East shipping and freight are disrupted, and the plant's timeline has slipped repeatedly."
+   },
+   {
+    "name": "Strategic partnership with Aica Kogyo (Japan)",
+    "kind": "partnership",
+    "what": "Japanese laminate maker Aica Kogyo bought the exiting promoter family's shares and made an open offer, and now holds about 40% as a strategic partner. Its nominees joined the board in June 2026, while the Gupta family continues to run the company. Possible benefits management has mentioned are technology transfer and Aica buying Stylam's acrylic solid surfaces. As of November 2026, management says nothing concrete has come of it yet.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Share purchase agreement signed 26 December 2025; Aica on the board from June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or product figure for any business with Aica.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But anyhow, for AICA, there is nothing as of now."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, involvement would be just in terms of technology transfer once they are aligned with us."
+     },
+     {
+      "doc": "T3",
+      "quote": "Again, one is the Japanese would be also buying this product."
+     }
+    ],
+    "watch": "No technology transfer, sourcing or product deal has been agreed yet, and Aica now holds more shares than the operating promoters."
+   },
+   {
+    "name": "Relaunch of acrylic solid surfaces",
+    "kind": "product",
+    "what": "Stylam began making acrylic solid surfaces around 2019-20 and has capacity for 300,000 panels a year. Management admits the line was neglected during the family dispute, and in July 2026 described it as 'completely empty'. It is now being treated as a fresh business in both domestic and export markets, alongside the domestic laminate revamp.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Product introduced 2019-20; relaunch under way from 2026",
+    "numbers": {
+     "revenue_cr": 4.28,
+     "revenue_period": "Q3 FY26 (quarter to December 2025)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "you will see a change in both export and domestic in solid",
+     "market": null
+    },
+    "numbers_note": "₹4.28 crore came from 5,574 sheets in Q3 FY26. The figure of 'more than INR300 crores of revenue potential' was stated by an analyst, not by management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Current sales are about ₹4.28 crore a quarter, under 2% of sales. Management gives no revenue target, only the 300,000-panel capacity and a promise of 'gradual' change.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In only solid surfaces, number of sheets sold are 5574 and amount is Rs. 4.28 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "100% Acrylic Solid Surface production capacity of 300,000 panels per year."
+     },
+     {
+      "doc": "T1",
+      "quote": "It won't be a magic, but you will see a change in both export and domestic in solid."
+     }
+    ],
+    "watch": "The line has barely sold for years, and the promised turnaround has repeatedly been put one to two quarters out."
+   },
+   {
+    "name": "Acquisition of 51% of Haripur Kraft Co.",
+    "kind": "acquisition",
+    "what": "On 19 November 2026 the board approved buying a 51% stake in Haripur Kraft Co., a partnership firm. The filing's details on size, turnover and rationale are cut off in the documents provided. Separately, kraft paper is named on the calls as one of the company's raw materials. In July 2026 management also said its next capex would be in a product 'going along laminates'.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 19 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The deal value and the target's turnover are not in the visible text.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No turnover, price or purpose is stated in the available text.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "has approved the proposal for acquisition of a 51% stake of M/s Haripur Kraft Co. (Partnership Firm)."
+     }
+    ],
+    "watch": "Its size, price and strategic purpose have not been disclosed in these documents."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-26",
+    "kind": "partnership",
+    "with": "Aica Kogyo Company, Limited (Japan)",
+    "what": "Aica bought the exiting promoter group's shares and made an open offer. It now holds about 40% as a strategic partner and has board nominees.",
+    "opens": "Possible technology transfer and possible sourcing of acrylic solid surfaces by Aica; nothing is agreed yet.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "the seller Group t has entered into a share purchase agreement with Aica Kogyo Company, Limited"
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "acquisition",
+    "with": "Haripur Kraft Co. (partnership firm)",
+    "what": "Acquisition of a 51% stake, approved by the board.",
+    "opens": "Not stated in the visible text.",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "has approved the proposal for acquisition of a 51% stake of M/s Haripur Kraft Co. (Partnership Firm)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East war has pushed up ocean freight and energy costs and cut vessel availability. Management puts the hit at about ₹11 crore in Q2 and 3-3.5% of margin.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We also mentioned in the presentation very clearly that almost 3%, 3.5% is due to energy cost and freight cost."
+   },
+   {
+    "condition": "Raw material prices (phenol, melamine, papers) are described as at their peak, and export price increases are hard to push through.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Right now, what is happening, the raw material is at the peak."
+   },
+   {
+    "condition": "European and other overseas makers face high energy, labour and raw material costs, which lets Indian exporters take market share. Export volumes rose more than 30% in H1.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, I think that would be one of the points where we as a manufacturer are taking their market share."
+   },
+   {
+    "condition": "Export competition increasingly comes from unorganised Indian players, which limits pricing power.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the competition is not only with organized players, now the competition is with local Indian unorganized players as well as -- that is the main competition we are facing now."
+   },
+   {
+    "condition": "Under the India-EU trade deal, the 6.5% EU import duty may go to zero. Management expects this no earlier than early 2027.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Maybe it can be a positive sign for organized Indian players because European we would be able to compete more with the European manufacturers."
+   }
+  ],
+  "summary": "The main new thing at Stylam is its third laminate plant, which started commercial production on 22 September 2026 and adds roughly 60% to capacity. It makes the same products, plus some large sizes few rivals offer. Management guides ₹250-300 crore from the plant in FY27 at 25-30% utilisation and 60-70% utilisation in FY28. At high utilisation it expects ₹700-1,000 crore, which would be well over a quarter of a company now selling ₹1,221 crore a year. Management expects better margins from the plant because of low fixed and maintenance costs. However, group EBITDA margin is currently down to about 17-18% because of war-driven freight, energy and raw material costs. Three other changes are at an early stage: the Aica Kogyo partnership (about 40% stake, no business deal yet), a relaunch of the neglected acrylic solid surface line (₹4.28 crore a quarter), and a just-approved 51% acquisition of Haripur Kraft Co., whose size and purpose are not disclosed in these documents. Still unproven are how fast the new plant fills while Middle East shipping is disrupted, whether the long-promised domestic and acrylic turnaround shows up in Q3-Q4, and whether Aica brings anything concrete.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,784 @@
+{
+ "symbol": "HIKAL",
+ "stamp": "3dfd43493ea421bfe8f6499d16b18eab",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:22",
+ "usage": {
+  "input": 118613,
+  "output": 13671,
+  "seconds": 108
+ },
+ "cost_usd": 0.747872,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1850.7,
+   "sales_prev_ttm_cr": 1699.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 434.2,
+   "sales_growth_latest_quarter": 0.3632653061224489,
+   "opm_pct": 10.34,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 1065
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847342",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739378",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653848",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538313",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449947",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841909",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728792",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106441879",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press release on the financial results of the Company for the quarter and half-year ended September 30, 2025\".",
+    "doc_id": "106441930",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — Hikal Limited has informed the Exchange Intimation Under Regulation 30,30A of SEBI Listing Regulations.",
+    "doc_id": "106460302",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI Listing Regulations '.",
+    "doc_id": "106461107",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — ''c",
+    "doc_id": "106461966",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Frauds/Default by employees — certain irregularities / alterations by employees",
+    "doc_id": "106479259",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Hikal Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530109",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Q3 FY26 Earnings Release\".",
+    "doc_id": "106530152",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Intimation of Amendment to the Code of Internal Procedures and Conduct for Regulating, Monitoring and Reporting Trading by Designated Persons of the Company'.",
+    "doc_id": "106530261",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Communication to Shareholders: Interim Dividend For FY 2025-26- Intimation Tax Deduction at Source (TDS) Withholding Tax On Interim Dividend For FY 2025-26 '.",
+    "doc_id": "106532304",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Intimation Under Regulation 30,30A of SEBI Listing Regulations",
+    "doc_id": "106539139",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Intimation Under Regulation 7 (2) Of SEBI Prohibition Of Insider Trading Regulations, 2015'.",
+    "doc_id": "106539239",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Retirement — Retirement",
+    "doc_id": "106589249",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Hikal Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643454",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Appointment of Director",
+    "doc_id": "106643468",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Appointment of SMP",
+    "doc_id": "106643474",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Frauds/Default by employees — Frauds/Default by employees",
+    "doc_id": "106643484",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Q4 & FY26 Earnings Release\".",
+    "doc_id": "106643597",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Hikal awarded EcoVadis Gold Medal for Sustainability Excellence\".",
+    "doc_id": "106715613",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Hikal Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728511",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Q1 FY27 Results Execution Led Performance\".",
+    "doc_id": "106728818",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 26, 2026.",
+    "doc_id": "106757179",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757192",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Communication to Shareholders-Intimation of Tax Deduction on Dividend'.",
+    "doc_id": "106759065",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106762411",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106762539",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Press Release- Hikal ventures into Personal Care : New cGMP Panoli facility begins Commercial Production.\".",
+    "doc_id": "106787441",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Press Release on Sameer Hiremath's appointment as Chairman and Managing Director\".",
+    "doc_id": "106790131",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106800227",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026.",
+    "doc_id": "106804631",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106804783",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release on Hikal's Bengaluru API earns SwissMedic GMP Certification\".",
+    "doc_id": "106835655",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press Release- Hikal limited signs Multi- year Global CDMO contract with leading Agrochemical Company\".",
+    "doc_id": "106838911",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Hikal Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841659",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of the Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106841701",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Q2 FY27 Earnings Release\".",
+    "doc_id": "106841891",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106883814",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hikal makes active pharmaceutical ingredients (APIs), intermediates and crop-protection chemicals in India and sells them worldwide. It sells both its own products (generic APIs such as Gabapentin, and legacy agrochemicals) and contract development and manufacturing (CDMO) services for innovator companies in human health, animal health and crop protection. In FY26 consolidated revenue was ₹1,713 crore: Pharmaceuticals ₹1,021 crore (60%) and Crop Protection ₹692 crore (40%). In Q2 FY27 revenue was ₹434 crore, split 64% Pharmaceuticals and 36% Crop Protection, and pharma revenue was 51% CDMO and 49% own products.",
+  "new": [
+   {
+    "name": "Animal Health CDMO business",
+    "kind": "business_line",
+    "what": "Hikal makes APIs, intermediates and new chemical entities (NCEs) for global animal-health innovators. The business is anchored by a 10-year multi-product contract signed in 2021 and a dedicated manufacturing site. It passed roughly ₹100 crore of revenue in FY26. Management has 6 products in the CDMO development pipeline and 3 new key starting materials (KSMs) under validation, and calls the business one of its higher-margin growth platforms.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "2021, with the 10-year multi-product contract signed with a leading global animal-health innovator",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "FY26 (\"approximately over Rs. 100 crores\")",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "growing the business to about INR400 crores by FY '30",
+     "market": null
+    },
+    "numbers_note": "The ₹150 crore capex is for the dedicated Animal Health manufacturing site and was invested over about 3 years (T2). The target changed over the year. In May 2026 (T3) management spoke of an ₹500 crore-plus business in 4 to 5 years. The August and November 2026 calls (T2, T1) give about ₹400 crore by FY30.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹400 crore FY30 target is about 22% of the last four quarters' sales of ₹1,851 crore. Today's roughly ₹100 crore is about 6% of FY26 sales of ₹1,713 crore.",
+    "earnings_effect": "Management expects 20%-plus EBITDA margins once the business reaches operating leverage, above the company's 9.8% H1 FY27 EBITDA margin. Gross margins are stated at 45% to 50%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The Animal Health has now scaled an annual turnover of approximately over Rs. 100 crores last year and continues to witness strong customer traction"
+     },
+     {
+      "doc": "T1",
+      "quote": "we continue to work towards our overall ambition of growing the business to about INR400 crores by FY '30."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the margin profile that we expect once we reach that operational leverage will be 20% plus EBITDA margins for the Animal Health business."
+     }
+    ],
+    "watch": "Volumes depend on customers' product registrations across geographies and on NCEs passing approval, and the revenue target has already been cut from ₹500 crore-plus to about ₹400 crore."
+   },
+   {
+    "name": "Personal Care / Specialty Ingredients (UV filters, skincare actives)",
+    "kind": "business_line",
+    "what": "Hikal is entering GMP-grade specialty ingredients for cosmetics and skincare, focused on next-generation UV filters. It plans to sell both its own products and CDMO services to FMCG and cosmetic companies. Commercial production started at a new multipurpose line at Panoli, built by repurposing part of an impaired agrochemical asset. Customer validations are still under way.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Two products were commercialised in Q3 FY26 (T4). The Panoli line was commissioned and commercial production commenced in July to September 2026 (P2, F027).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "as we grow in the next three years, post this year, we expect to cross about Rs. 200 crores in revenue in the business",
+     "market": null
+    },
+    "numbers_note": "The documents give no current revenue and no separate capex. FY27 is described as a launch year with very small volumes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A stated ₹200 crore within about three years after FY27 is about 11% of the last four quarters' sales of ₹1,851 crore. It would be a smaller share if the company grows at its guided mid-teens rate.",
+    "earnings_effect": "Management guides to EBITDA margins of over 20%, similar to pharma and above the current company margin. It is currently in its launch and investment phase.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, I think that if you take this year as we are just launching this year, I would say it is a launch year with very small volumes. But as we grow in the next three years, post this year, we expect to cross about Rs. 200 crores in revenue in the business."
+     },
+     {
+      "doc": "T2",
+      "quote": "Over 20%, EBITDA."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the Specialty Ingredients portfolio, we achieved an important milestone with the commencement of the commercial production of our new multipurpose facility at Panoli."
+     }
+    ],
+    "watch": "Products are still in customer validation, the customers are new to Hikal, and no revenue has yet been reported."
+   },
+   {
+    "name": "Multi-year agrochemical CDMO contract with a Europe-based global agrochemical company",
+    "kind": "order",
+    "what": "Hikal signed a long-term, typically evergreen contract to make a niche, proprietary off-patent active ingredient for a new customer. The customer is focused on a niche segment of crop protection, and sales will mostly go to regulated export markets. The work grew out of about 3 years of process development and registration support. Hikal will backward-integrate into the key starting material.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced November 2, 2026 (F033). Commercial launch is expected towards the end of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about INR50 crores to INR75 crores per year at peak, expected by calendar year '29, early 2030",
+     "market": null
+    },
+    "numbers_note": "The peak figure is an annual revenue estimate given on the call, not a contract value.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹50 to ₹75 crore a year at peak is about 2.7% to 4.1% of the last four quarters' sales of ₹1,851 crore.",
+    "earnings_effect": "Management calls it a high-margin business, with contribution margin above both the crop division's and the company's, and EBITDA well above the company margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think it will be about INR50 crores to INR75 crores per year, but very high-margin business."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's a high-margin business with a contribution margin well in excess of the contribution margin of the current crop division and even higher than the contribution margin of the company, I would say, with a CDMO niche molecule."
+     }
+    ],
+    "watch": "Volumes ramp only as the customer secures regulatory approvals market by market, and the molecule is already off patent."
+   },
+   {
+    "name": "High-potency API (HPAPI) and ADC linker/payload capability",
+    "kind": "technology",
+    "what": "Hikal opened a high-potency laboratory at its Pune R&D centre, certified OEB 5 at lab scale, and offers antibody-drug conjugate (ADC) linker and payload services at lab scale. This lets it bid for oncology CDMO requests it previously could not take. A commercial HPAPI manufacturing facility in Pune is planned over FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The HPAPI lab was inaugurated in Q2 FY26 (T5).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11,
+     "target": "planned HPAPI manufacturing facility in Pune targeted over FY '28",
+     "market": null
+    },
+    "numbers_note": "Lab capex is stated as about ₹10 to ₹11 crore. No capex is given for the planned plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. Management says it will take 3 to 5 years to scale up meaningfully.",
+    "earnings_effect": "Not stated beyond being described as a high-value segment. It is in the investment phase.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So currently, we only invested in a laboratory. So it's only about INR10 crores, INR11 crores of investment."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our next milestone in this journey will be the planned HPAPI manufacturing facility in Pune targeted over FY '28."
+     }
+    ],
+    "watch": "Revenue is 3 to 5 years away, and commercial-scale OEB 5 facilities are capital-intensive and still unbuilt."
+   },
+   {
+    "name": "Retooling of the large Panoli multipurpose agrochemical plant into a pharma and animal-health CDMO facility",
+    "kind": "capacity",
+    "what": "Hikal built a roughly ₹300 crore multipurpose agrochemical asset, took a ₹47 crore impairment on it in Q4 FY26, and is converting it in phases. Phase I has been repurposed and now houses the Personal Care line. Phase II, for human-health and animal-health CDMO projects, is to be repurposed by the end of next year, based on customer contracts.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Impairment and retooling decision in Q4 FY26 (T3). Phase I was completed in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Phase II repurposed by end of next year based on the customer contracts",
+     "market": null
+    },
+    "numbers_note": "T3 refers to 'the balance INR250 crores of retooling'. It is not clear whether this is new spending or the remaining book value of the asset, so capex is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity figure is given for the repurposed asset. Management said it will start generating significant revenues and save about 12 months of execution time.",
+    "earnings_effect": "Not stated. Major revenue was expected from FY28 onwards (T5).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The second phase, which will be for our human health CDMO and animal health CDMO projects, which will be repurposed by end of next year based on the customer contracts."
+     },
+     {
+      "doc": "T3",
+      "quote": "We're impairing INR47 crores and the balance INR250 crores of retooling to build in new lines for our Pharma and Animal Health business."
+     }
+    ],
+    "watch": "The asset has already been part-impaired once, and its payback depends on CDMO contracts actually ramping."
+   },
+   {
+    "name": "New pilot plants (Pune cGMP, Panoli) and a second-site DMF filing programme",
+    "kind": "capacity",
+    "what": "Hikal commissioned a cGMP pilot plant at its Pune R&D centre (20L to 2,000L reactors) and a new pilot plant at its US FDA-approved Panoli site. The Panoli site lets the company file DMFs away from the Bangalore site, which is under a warning letter. A DMF (Drug Master File) is the US regulatory filing an API supplier makes so its customers can use its ingredient. Management expects about 4 filings from Panoli this year, rising to 6 to 7 a year once Bangalore clears, against 2 to 3 historically.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Panoli pilot plant in FY26. Pune cGMP pilot plant in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 4 DMF filings from Panoli this year; 6 to 7 if Bangalore comes back",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attached. Management says it typically takes 3 to 5 years from DMF filing to launch.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we expect to file about 4 products from our Panoli side this year."
+     },
+     {
+      "doc": "P2",
+      "quote": "Commissioned a new cGMP pilot plant in Pune, enhancing pharmaceutical development and scale-up capabilities."
+     }
+    ],
+    "watch": "This is a long, uncertain path from filing to revenue."
+   },
+   {
+    "name": "New-generation generic APIs (anti-diabetics, anticoagulants, oncology) and NCE KSM supply",
+    "kind": "product",
+    "what": "Hikal is moving its own-product portfolio away from legacy molecules such as Gabapentin. The new products are anti-diabetic gliflozins and gliptins, anticoagulants such as Apixaban and Rivaroxaban, and oncology, gastro and CNS molecules. It is also in innovators' supply chains for key starting materials (KSMs) of NCEs, including Milvexian. Apixaban is getting commercial orders from Latin America.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Developed over the last 3 to 4 years, according to the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In T5 management said new generics will contribute almost 50% of revenue going forward, but gave no figures. Gabapentin's share is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figures are given. Several molecules depend on patent expiries from FY28 onwards and on US FDA clearance of the Bangalore site.",
+    "earnings_effect": "Management says new products carry higher margins than the legacy portfolio.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Yes, we are getting commercial orders from Latin America. And so Apixaban is ahead."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are in the supply chain of Milvexian. So we have no generic plan as yet. So as the product gets approved, we'll supply the KSM, which is still maybe 1 to 2 years away."
+     },
+     {
+      "doc": "T1",
+      "quote": "And oncology is a new area that we'll be launching very shortly as well."
+     }
+    ],
+    "watch": "US approvals from Bangalore are blocked until the FDA warning letter is lifted, and timing depends on patent expiries and innovators' clinical success."
+   },
+   {
+    "name": "Expansion into Japan, Latin America (Brazil) and South Korea",
+    "kind": "geography",
+    "what": "The pharma business is building customer traction in Latin America, Japan and Korea. It won regulatory approvals in China and Brazil for 2 products and is setting up a Brazil office with a dedicated leader. Crop customer engagement in Japan has also increased.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26 to FY27, per the documents.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "key product launches in Japan and Brazil are in plan for FY '27 and '28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue by geography is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Customer traction also strengthened across Latin America, Japan and Korea. In addition, regulatory approvals were secured in China and Brazil for 2 products, widening market access and supporting future demand."
+     },
+     {
+      "doc": "T3",
+      "quote": "In Latin America, we are strengthening our front-end presence with a dedicated leadership addition and are in the process of establishing an office in Brazil."
+     }
+    ],
+    "watch": "No figures are given, so it is not possible to tell whether these markets are material."
+   },
+   {
+    "name": "Food and nutraceutical custom ingredients",
+    "kind": "product",
+    "what": "Hikal makes custom food and nutraceutical ingredients and expects 2 custom products to reach peak output.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "reach peak output within the next 18 to 24 months (as of November 2025)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In the food and nutraceutical ingredients space, we are on track to scale operations and expect to reach peak output within the next 18 to 24 months."
+     }
+    ],
+    "watch": "The business is barely discussed and its size is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "A multi-year, typically evergreen CDMO contract to make and supply a niche off-patent agrochemical active ingredient worldwide. Peak revenue is estimated at ₹50 to ₹75 crore a year by calendar 2029 or early 2030.",
+    "customer": "Europe-based global agrochemical company (new customer, not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we have signed a multiyear contract with a European-based global agrochemical company to supply a specialized product to markets worldwide."
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Animal Health development contracts for two molecules from global innovators.",
+    "customer": "Global animal-health innovators (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "At the same time, I am pleased to tell you that we have been awarded new development contracts for two molecules from global innovators."
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Pharma CDMO development work won from small and mid-size biotech companies in the US and Europe. Expected development revenue is $4 to $5 million for FY26, about ₹34 to ₹43 crore at ₹85/US$.",
+    "customer": "Small and mid-size biotech and pharma companies (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "So, this year itself, we will get around $4 to $5 million of development revenue from these customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Raw-material, solvent and energy costs rose sharply because of the Middle East war. Some key solvents and commodities are up more than 100%, and pass-through to customers comes with a lag.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Elevated raw material prices have impacted, as Sameer has mentioned, our margins this year with key solvents and certain commodity prices increasing sharply by over 100%."
+   },
+   {
+    "condition": "Chinese oversupply and dumping keep global agrochemical prices depressed.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Chinese competition kept global prices under severe pressure with customers buying only for immediate requirements."
+   },
+   {
+    "condition": "Agrochemical channel inventory built up after COVID is being depleted, so real volume demand is returning.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The dumping of China has continued, but the channel inventory is getting depleted. So actual demand is coming back."
+   },
+   {
+    "condition": "Innovators are shifting CDMO outsourcing towards India under 'China Plus One' supply-chain diversification.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "On the CDMO side, we continue to see robust customer engagement supported by global China Plus One outsourcing trend, which is driving innovators to increasingly diversify supply chain towards India."
+   },
+   {
+    "condition": "The US FDA is inspecting more strictly. Hikal's Bangalore site is under a warning letter, which adds about ₹20 crore a year of remediation cost and blocks new US approvals until re-inspection.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The U.S. FDA is looking at companies with a far tougher lens than what they were a year or 2 years ago."
+   }
+  ],
+  "summary": "The genuinely new pieces at Hikal are two diversifications next to its core pharma and crop chemicals: an Animal Health CDMO business and a Personal Care/UV-filter ingredients business. A smaller new piece is a fresh, high-margin agrochemical CDMO contract. Animal Health is already roughly ₹100 crore (about 6% of FY26 sales) and targets about ₹400 crore by FY30, about 22% of the last four quarters' ₹1,851 crore; that target was cut from the ₹500 crore-plus mentioned in May 2026. Personal Care has started commercial production at Panoli but is still in customer validation, with a stated goal of crossing ₹200 crore within about three years after FY27 (about 11% of current sales). The new agrochemical contract is guided at ₹50 to ₹75 crore a year at peak (about 3 to 4% of sales). Management guides 20%-plus EBITDA margins for both new businesses and well-above-average margins for the agro contract, against a company EBITDA margin of 9.8% in H1 FY27. Longer-dated bets on HPAPI/ADC chemistry, a retooled Panoli CDMO plant and new-generation generics have no revenue figures yet. Separately, management says clearing the US FDA re-inspection, hoped for by the end of FY27, would add about ₹150 crore of pharma revenue. All of this is unproven: none of the new businesses is reported separately, Personal Care has no revenue yet, and the targets depend on customer approvals and FDA clearance.",
+  "nothing_new_because": null
+ }
+}

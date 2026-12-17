@@ -1,0 +1,617 @@
+{
+ "symbol": "SANGHVIMOV",
+ "stamp": "d3edd81a0087800980af9e268f696a58",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:52",
+ "usage": {
+  "input": 120360,
+  "output": 12040,
+  "seconds": 95
+ },
+ "cost_usd": 0.72224,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1244.0,
+   "sales_prev_ttm_cr": 958.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 277.0,
+   "sales_growth_latest_quarter": 0.319047619047619,
+   "opm_pct": 31.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 920
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853162",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732120",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642988",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533831",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443559",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840728",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719791",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Submission of Machine-Readable / Legible Financial Results for the period ended September 30, 2025'.",
+    "doc_id": "106458465",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Press Release regarding the signing of a Memorandum of Understanding (MoU) of indigenously manufactured heavy cranes with Action Construction Equipment Limited (ACE)\".",
+    "doc_id": "106466144",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471642",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Awarding of order(s)/contract(s) — Sangreen Future Renewables Private Limited, material subsidiary of Sanghvi Movers Limited has been awarded large work orders Independent Power Producers (IPP's).",
+    "doc_id": "106474213",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary in The Republic of Botswana",
+    "doc_id": "106497196",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106500920",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sanghvi Movers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523832",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523853",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — Press release on the Unaudited Financial Results (Standalone & Consolidated) for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106523986",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Incorporation of Wholly Owned Step-Down Subsidiary of Sanghvi Movers Limited",
+    "doc_id": "106524289",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — appointment of Chief Operating Officer under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106589806",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — launch of second phase of 100 days Campaign - Saksham Niveshak.",
+    "doc_id": "106592519",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Audited Financial Results (Standalone & Consolidated) for the quarter and year ended March 31, 2026",
+    "doc_id": "106631459",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press release on the Audited Financial Results (Standalone & Consolidated) for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106632256",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026",
+    "doc_id": "106718908",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — Press release on the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026",
+    "doc_id": "106719179",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Appointment — Appointment of M/s M S K A & Associates LLP as Statutory Auditors of the company w.e.f. August 24, 2026.",
+    "doc_id": "106757349",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation — Resignation of Mr Amitabha Mukhopadhyay as Non- Executive Independent Director of the company w.e.f. September 07, 2026.",
+    "doc_id": "106773431",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106773445",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106773446",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Resignation — Resignation of Mr Amitabha Mukhopadhyay as Non-Executive Independent Director of the company w.e.f. September 07, 2026.",
+    "doc_id": "106774991",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Report Under Regulation 10(7) Of The SEBI (Substantial Acquisition Of Shares And Takeovers) Regulations, 2011",
+    "doc_id": "106808089",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results (Standalone & Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106839465",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — Appointment of Mr Aditya Bhartia as Independent Director of the company w.e.f. November 02, 2026.",
+    "doc_id": "106839473",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — Press release on the Unaudited Financial Results (Standalone & Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106839792",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — Conversion of status of Sangreen Future Renewables Private Limited (Material Subsidiary) from a Private Limited Company to a Public Limited Company",
+    "doc_id": "106864015",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Certain statutory records presently not traceable",
+    "doc_id": "106868525",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106873533",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sanghvi Movers rents heavy cranes, mainly crawler and tyre-mounted machines, to customers building wind farms, refineries, steel and cement plants, thermal and nuclear power plants and infrastructure. It runs from India and also operates in Saudi Arabia, Qatar and Botswana. Through its subsidiary Sangreen Future Renewables it also builds wind farms on a turnkey engineering-and-construction (E&C) basis. In H1 FY27 the group's revenue came about 62% from crane rental, 36% from renewables E&C and 2% from a project EPC segment that is being wound up. The fleet is 510 cranes with a gross block of ₹3,391 crore.",
+  "new": [
+   {
+    "name": "Sangreen Future Renewables – wind-farm engineering & construction",
+    "kind": "business_line",
+    "what": "In 2024 the company moved its renewables business into a wholly owned subsidiary, Sangreen Future Renewables. Sangreen now offers full-scope wind-farm work: land and permits, mechanical erection, electrical, civil and logistics. Revenue has roughly doubled each year, and the business is now about a third of group sales. Management has raised its FY27 revenue-mix expectation for this business from one-third to 40%. In November 2026 the subsidiary was converted into a public limited company.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Carved out as a wholly owned subsidiary in 2024 (T3). It builds on the parent's long history of wind-turbine erection.",
+    "numbers": {
+     "revenue_cr": 365,
+     "revenue_period": "H1 FY27 total income (before inter-company elimination)",
+     "share_of_sales_pct": 36,
+     "growth_pct": null,
+     "order_book_cr": 854,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For the full year, now we expect broadly 60 to 40 mix between crane rental and renewable E&C; 'This year, it is our expectation to once again double.' Margins expected to settle around 12% to 15%.",
+     "market": "Wind target of 100 GW by 2030; Sangreen enquiry pipeline ₹4,837 crore (P1)"
+    },
+    "numbers_note": "The ₹365 crore is segment total income before ₹121 crore of group inter-company elimination. The 36% share is of H1 FY27 revenue from operations.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "FY27 guidance is total income of ₹1,400–1,500 crore with a 60:40 crane-to-E&C mix. That puts E&C at roughly ₹560–600 crore, about 40% of sales. Its ₹854 crore order book already exceeds a full year of its current revenue.",
+    "earnings_effect": "This business earns a lower margin than cranes but needs little capital. Its H1 EBITDA margin was about 14%, against 46% for India cranes, and it is guided to 12–15%. That pulls the blended margin down (39% to 36% in H1) but adds absolute EBITDA. ROCE is 63% on a trailing-twelve-month basis. Contracts are fixed-price, with no pass-through of cost escalation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During H1 FY27, the group revenue mix comprised approximately 62% from crane rental, 36% from renewables engineering and construction and 2% from project EPC."
+     },
+     {
+      "doc": "T1",
+      "quote": "The renewable E&C business generated H1 total income of INR365 crores and EBITDA margin of approximately 14%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this comprises INR683 crores in India and Botswana, that is crane rental business and INR45 crores in GCC from crane rental, and 854 crores in renewable E&C business."
+     }
+    ],
+    "watch": "Revenue is recognised on a percentage-of-completion basis and depends on grid connectivity, right-of-way, turbine supply and monsoon. Management says 8–10% of the order book may slip into next year. Fixed-price contracts expose it to cost escalation."
+   },
+   {
+    "name": "GCC crane rental – Saudi Arabia and Qatar",
+    "kind": "geography",
+    "what": "Commercial crane rental began in Saudi Arabia in Q2 FY26 through Sanghvi Movers Middle East. A Qatar step-down subsidiary was added in February 2026, and new orders were won there. In H1 FY27 the GCC fleet of 54 cranes ran at 86% utilisation with a 3.8% monthly yield, well above India's 2.24%, and turned EBITDA-positive. West Asia shipping disruption has forced about ₹80 crore of the planned Saudi capex to be pushed into FY28.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Saudi operations began in Q2 FY26, with first billing in September 2025. The Qatar subsidiary was incorporated in February 2026.",
+    "numbers": {
+     "revenue_cr": 39,
+     "revenue_period": "H1 FY27 total income",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 45,
+     "order_value_cr": null,
+     "capex_cr": 246,
+     "target": "'we are eyeing 5% market share in the next 3 to 5 years' (T4); 'It has been a stated ambition that we will become a top three crane rental player in the next 5 years' (T5)",
+     "market": "$1B+ crane rental market in Saudi Arabia (P1); management cites a '$1 trillion construction opportunity' (T1)"
+    },
+    "numbers_note": "The ₹246 crore is the total KSA capex available for FY27 (₹127 crore carried forward from FY26 plus ₹118 crore new). About ₹80 crore of it has been deferred to FY28. Gross block in the GCC is ₹148 crore. The $1B market figure is not converted because the documents give no rate; at 85 per US$ it would be about ₹8,500 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "H1 FY27 GCC income of ₹39 crore is about 6% of group H1 total income of ₹689 crore. The order book is only ₹45 crore (4–5 months of revenue) and capex is being re-phased. A 5% share of a $1B+ market would be larger, but no step towards that beyond current capex is quantified.",
+    "earnings_effect": "Yields are higher, but the H1 EBITDA margin of 24% is about half of India's 46%. Management attributes this to start-up costs and expects it to move towards the 40–45% industry level. ROCE was 0% on a trailing-twelve-month basis. DSO is long, at 165 days.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The GCC crane rental business reported H1 total income of 39 crores, utilization of 86% and yield at 3.80%. And a positive EBITDA margin of 24%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The total capex plan that has been designed about INR80 crores to INR90 crores is being postponed to next financial year."
+     },
+     {
+      "doc": "F010",
+      "quote": "the Company has incorporated a wholly owned step-down subsidiary of Sanghvi Movers Limited in Qatar in the name and style of Sanghvi Mover Middle East Heavy Lift Limited."
+     }
+    ],
+    "watch": "Scale-up depends on shipping and port conditions in West Asia. GCC yield has already slipped from 4.1% in Q1 to 3.8%, and receivables are slow to collect."
+   },
+   {
+    "name": "Botswana / Africa crane rental",
+    "kind": "geography",
+    "what": "The company won its first order outside the GCC in Botswana and incorporated a wholly owned subsidiary there in January 2026. All Botswana cranes were commissioned on schedule, and about $1.1 million was repatriated to India. Management says it is evaluating other African markets.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Subsidiary incorporated January 2026; first order disclosed February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Botswana is reported together with India crane rental, so no separate revenue is given. The $1.1 million is cash repatriated, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or target is stated for Botswana or Africa on its own.",
+    "earnings_effect": "Management called the contract cost-neutral: 'there is no incremental cost for me'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we have completed Botswana commissioning on schedule, repatriating almost $1.1 million to India."
+     },
+     {
+      "doc": "F005",
+      "quote": "the Company has incorporated a wholly owned subsidiary in Botswana in the name and style of Sanghvi Movers Botswana Proprietary Limited."
+     }
+    ],
+    "watch": "It is unclear whether Botswana becomes a recurring business or stays a single customer-led contract."
+   },
+   {
+    "name": "Asset-light cross-rental and hired ancillary equipment",
+    "kind": "product",
+    "what": "Instead of buying more cranes, the company now meets some extra demand with hired-in ancillary equipment and cross-rented cranes. Management describes this as a new asset-light revenue stream. It accounts for about a 10% shift in the India crane-rental revenue mix.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Visible from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure given is a '10% shift in revenue mix to ancillary equipment' within India crane rental.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a 10% mix shift within India crane rental is stated, with no absolute revenue.",
+    "earnings_effect": "This stream earns a lower margin but uses no capital. It took about 3 percentage points off the core crane EBITDA margin (53% in FY26 to 46% in H1 FY27). Management says it adds to ROCE.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "More hired ancillary equipment in place of capex, and a new assetlight cross-rental crane revenue stream."
+     },
+     {
+      "doc": "T2",
+      "quote": "We served incremental demand through higher ancillary equipment and through cross rental of cranesu, this is rather than doing fresh capital expenditures."
+     }
+    ],
+    "watch": "It steadily dilutes the core crane margin, and its size and profitability are not disclosed."
+   },
+   {
+    "name": "Spider cranes",
+    "kind": "product",
+    "what": "Under an understanding with a company called Mt&t, the company has started leasing out spider cranes, a product outside its usual crawler and tyre-mounted fleet. Management lists it as its first product-portfolio extension under Elevate 2030.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in February 2026 as begun 'last year'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 target: 'Incremental product segment'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So we lease out spider cranes to them."
+     },
+     {
+      "doc": "P1",
+      "quote": "Crane → Spider Cranes"
+     }
+    ],
+    "watch": "The scale is unknown and probably small."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-22",
+    "what": "Large wind work orders awarded to the material subsidiary Sangreen Future Renewables",
+    "customer": "Independent Power Producers (unnamed)",
+    "value_cr": 428.72,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "has been awarded large work orders worth Rs. 428.72 Crores from prominent Independent Power Producers (IPP's)."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "New crane rental orders in Qatar, a country new to the company",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have secured new orders in Qatar"
+   },
+   {
+    "date": "2026-02-09",
+    "what": "First order in Botswana, the company's first in Africa",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "And we are particularly excited that we have secured our first order outside of KSA in Botswana, making our entry into a new region and opening the door to long-term opportunities across Africa."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1582,
+   "as_of": "2026-10-23",
+   "doc": "T1",
+   "quote": "On order book as of 23rd October 2026 group order book stood at INR1,582 crores, which is representing growth of 26% from INR1,253 crores as reported earlier on 24th July 2026."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-10",
+    "kind": "mou",
+    "with": "Action Construction Equipment Limited (ACE)",
+    "what": "MoU on indigenously manufactured heavy cranes",
+    "opens": "A possible domestic source of heavy cranes alongside its imports from Germany and China. No terms are stated.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "regarding the signing of a Memorandum of Understanding (MoU) of indigenously manufactured heavy cranes with Action Construction Equipment Limited (ACE)."
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "mou",
+    "with": "Wind turbine OEMs (unnamed)",
+    "what": "Framework discussions and MoUs that position Sangreen as an exclusive E&C partner",
+    "opens": "Access to wind E&C work from turbine makers, including new entrants.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Framework discussions and MOUs with OEMs that establish Sangreen as an exclusive E&C delivery partner"
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "partnership",
+    "with": "Nabros",
+    "what": "Preferred partnership for surface logistics in wind",
+    "opens": "Stronger delivery capability for wind projects.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Preferred partnership with Nabros, India’s #1 surface logistics provider in wind, strengthens delivery capabilities."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Mt&t",
+    "what": "Understanding under which the company leases spider cranes",
+    "opens": "Entry into the spider-crane product segment.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So for example, last year, we have an understanding with a company called Mt&t, where we have gone into spiders."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India had a record year for wind installations, with a large pipeline under construction.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Record year for wind — 6.05 GW added in FY26 (+46%), highest ever; 29 GW under construction as of Apr 2026."
+   },
+   {
+    "condition": "Shipping and port disruption from the West Asia conflict is delaying crane deliveries to Saudi Arabia, and part of the capex has moved to FY28.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So shipping and port disruption in West Asia have delayed new crane deployment in Saudi Arabia, and we have moved part of the capex to FY28."
+   },
+   {
+    "condition": "A steel safeguard duty has cut imports and supports domestic steel capacity build-out.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The safeguard duty cuts imports by almost 1/3, supporting domestic expansion, which again works in favor of heavy lifting."
+   },
+   {
+    "condition": "The SHANTI Act opens nuclear power to private players, a long-cycle source of heavy-lift demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The Shanti Act has opened up the sector to private players and groups such as Tata, Reliance, Adani has responded to the first small modular reactor tender."
+   },
+   {
+    "condition": "Higher crude prices, inflation and a repo-rate increase raise fuel and borrowing costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The West Asia conflict has pushed the prices of crude and inflation and RBI raised the repo rate by 25 basis points in October."
+   }
+  ],
+  "summary": "The genuinely new parts of Sanghvi Movers are two growth engines added to its Indian crane-rental core. The bigger one is Sangreen's wind-farm E&C business. It produced ₹365 crore of income in H1 FY27 (36% of revenue), holds an ₹854 crore order book, and is now guided to about 40% of FY27 revenue (up from one-third earlier), roughly ₹560–600 crore against guided total income of ₹1,400–1,500 crore. It earns only about 14% EBITDA (guided 12–15%) against 46% for India cranes, so it lifts absolute EBITDA and ROCE while lowering the blended margin. The second engine is GCC crane rental in Saudi Arabia and Qatar. It earned ₹39 crore in H1 FY27, about 6% of group income, at a high 3.8% monthly yield and a 24% EBITDA margin, but has only a ₹45 crore order book, and about ₹80 crore of its FY27 capex has been pushed to FY28 because of West Asia shipping disruption. Smaller new items are a Botswana entry, spider-crane leasing and an asset-light cross-rental stream. The cross-rental stream is diluting the core crane margin. Still unproven: whether E&C margins hold as volume rises under fixed-price contracts with percentage-of-completion slippage, and whether GCC margins can climb towards the 40–45% management expects once capex resumes.",
+  "nothing_new_because": null
+ }
+}

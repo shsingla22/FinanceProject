@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## ETERNAL — Eternal Ltd.
 
@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer)** | Deepinder Goyal (resignation; last day 2026-02-01) | Albinder Singh Dhindsa (internal; from 2026-02-01) | effective | 2026-01-21 |
+| **Director, Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer and Key Managerial Personnel (incoming)** | Deepinder Goyal (resignation; last day 2026-02-01) | Albinder Singh Dhindsa (group company; from 2026-02-01) | effective | 2026-01-21 |
 
-- **Why Deepinder Goyal is leaving, in the filing's words:** “Of late, I have found myself drawn to a set of new ideas that involve significantly higher -risk exploration and experimentation. These are the kinds of ideas that are better pursued outside a public company like Eternal.” Stays on as: Vice Chairman & Director on the Board (recommended by the Board, effective upon shareholders' approval, for a period of 5 years).
+- **Why Deepinder Goyal is leaving, in the filing's words:** “Of late, I have found myself drawn to a set of new ideas that involve significantly higher -risk exploration and experimentation. These are the kinds of ideas that are better pursued outside a public company like Eternal.” Stays on as: Vice Chairman & Director on the Board (recommended, effective upon shareholders' approval, for a period of 5 years).
 - In the documents: “Approved the appointment of Albinder Singh Dhindsa (currently, CEO-Blinkit) as Chief Executive Officer and Key Managerial Personnel of the Company w.e.f. February 01, 2026.” — [2026-02-06 Cessation](https://nsearchives.nseindia.com/corporate/ZOMATO_06022026205813_Intimationsigned.pdf) · [2026-01-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026154849_Outcomesigned.pdf) · [2026-01-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026155723_Outcomeisgnedrevised.pdf) · +1 more
 
 *All 5 filing(s) read for the seats:* [2026-07-22 Updates](https://nsearchives.nseindia.com/corporate/ZOMATO_22072026161031_Eternalfairdsiclosurecodesigned.pdf) · [2026-02-06 Cessation](https://nsearchives.nseindia.com/corporate/ZOMATO_06022026205813_Intimationsigned.pdf) · [2026-01-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026154849_Outcomesigned.pdf) · [2026-01-21 Change in Director(s)](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026155723_Outcomeisgnedrevised.pdf) · [2026-01-21 Change in Management](https://nsearchives.nseindia.com/corporate/ZOMATO_21012026160056_Outcomeisgnedrevised.pdf)
@@ -37,11 +37,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ETERNAL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹269.60 on 2026-01-20 (the close before) → ₹367.70 on 2026-11-26: **+36.4%**; Nifty 500 +5.0% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Deepinder Goyal** — Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer), in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Deepinder Goyal** — Director, Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer and Key Managerial Personnel (incoming), in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -57,29 +55,17 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Albinder Singh Dhindsa** — Chief Executive Officer and Key Managerial Personnel (outgoing holder: Director, Managing Director & Chief Executive Officer). from: internal.
+**Albinder Singh Dhindsa** — Director, Managing Director & Chief Executive Officer (outgoing); Chief Executive Officer and Key Managerial Personnel (incoming). from: group company.
 
 The filing's own profile: “Blinkit's journey from acquisition to breakeven happened under his leadership. He built the team, the culture, the supply chain, the operating rhythm. He has the DNA of a battle -hardened founder and his ability to execute far exceeds mine. He is more than capable of leading Eternal as Group CEO.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| CEO -Blinkit | Blinkit | — | 2026 |
+| CEO-Blinkit | Blinkit | — | 2026 |
 
 ### 5. On the calls
 
-11 passage(s) from 5 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **Registered Address:** The same is also hosted on the website of the Company at https://b.zmtcdn.com/investor relations/Q2FY26 -earnings -call-transcript.pdf . For Eternal Limite d (Formerly known as Zomato Limited) Sandhya Sethia Company Secretary & Compliance Officer Place: Gurugram Date: October 23, 2025 Encl.: As above Eternal Limited (formerly known as Zomato Limited) Q2FY26 Earnings Conference Call Transcript October 16, 2025 Management representatives : 1. Akshant Goyal – Chief Financial Officer, Eternal Limited 2. Albinder Singh Dhindsa – Founder & Chief Executive Officer, Blinkit 3. Kunal Swarup – Head , Corporate Development, Eternal Limited Page 2 of 17 Moderator: Ladies and gentlemen, a very good evening, and welcome to Eternal Limited's Q 2FY2 6 earnings conference c all. From Eternal's management team, we have with us today Akshant Goyal, Chief Financial Officer; Albinder Singh Dhindsa, Founder and CEO Blinkit; and Kunal Swarup, Head of Corporate Development. Before we begin, a few quick announcements for the attendees. Anything said on this call, which reflects the outlook for the future, or which could be construed as a forward looking statement, may involve risks and uncertainties. Such statements or comments are not guarantees of future performance, and actual results may differ from those statements.
-
-**Question and answer**
-
-> **Gaurav Malhotra:** Hi, good evening, everyone. I just have two to three questions. So first, when I see the NOV to GOV for quick commerce, that has sort of moved up, I think moved down by a couple of percentage points. So , is it more of the ongoing festive season and the ongoing different sales which everyone is doing, or is there an increased competitive pressure which you are seeing right now? Page 4 of 17 Albinder Singh Dhindsa : Gaurav, it's mostly because of the change in mix of products. So , JAS quarter has a couple of festivals , Rakhi being a big one. T hat is one of the reasons that you will see the difference being there.
->
-> **Akshant Goyal:** And Gaurav, just to add directionally, as the share of general merchandise and non branded products on the platform grows, we are likely to continue to see this trend and therefore you can see in our data that we have shared over the past four quarters , this metric has sort of consistently come down which means NOV is a smaller and smaller percentage of GOV, which is also why we highlighted that we believe NOV is a more relevant metric to track versus GOV.
+9 passage(s) from 4 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Jan 2026 — about the seat
 

@@ -1,0 +1,639 @@
+{
+ "symbol": "JYOTICNC",
+ "stamp": "5bdf978405655664f6b64a7a44ee24ba",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:35",
+ "usage": {
+  "input": 119764,
+  "output": 13165,
+  "seconds": 106
+ },
+ "cost_usd": 0.742356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2285.0,
+   "sales_prev_ttm_cr": 1944.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 602.0,
+   "sales_growth_latest_quarter": 0.18503937007874005,
+   "opm_pct": 22.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 327
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850734",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744291",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654999",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539054",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447180",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841519",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731114",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Action(s) initiated or orders passed — order passed",
+    "doc_id": "106448693",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450257",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Jyoti CNC Automation expands presence in France with commencementof operations at the Huron facility, doubling overall capacity\".",
+    "doc_id": "106451737",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Board meeting held on January 19, 2026.",
+    "doc_id": "106501018",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Mrs Prafulla P. Shenoy as Additional Director designated as an Independent Director of the company w.e.f. January 19, 2026.",
+    "doc_id": "106501028",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106527912",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106587637",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106587638",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106589279",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106589281",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Jyoti CNC Automation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646736",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Jyoti CNC Automation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646888",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106650320",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Jyoti CNC Automation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730897",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747549",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106796240",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Jyoti CNC Automation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841358",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jyoti CNC Automation makes CNC machine tools in Rajkot, India, and through its French subsidiary Huron Graffenstaden. Its range runs from entry-level machines (up to ₹50 lakh) through mid-range machines (₹50 lakh to ₹2 crore) to high-end 5-axis machines (above ₹2 crore). Customers include aerospace and defence firms, automotive and auto-component makers, general engineering firms, electronics manufacturers (EMS) and die-and-mould shops, in India and abroad. In Q2 FY27 consolidated revenue was ₹602 crore. By sector, 21% came from aerospace and defence, 36% from automotive and auto components, 28% from general engineering, 7% from EMS, 1% from die and moulds and 7% from other industries. Management aims to keep exports at about 35–40% of sales.",
+  "new": [
+   {
+    "name": "10,000-machine capacity expansion at Rajkot (6,000 to 16,000 machines a year)",
+    "kind": "capacity",
+    "what": "The company has added capacity for 10,000 machines a year at Rajkot, taking installed capacity from 6,000 to 16,000. The new assembly, machine shop, sheet metal and paint shop were put to use in Q2 FY27, when it dispatched a record of about 1,900 machines. A new lost-foam vacuum-casting foundry is still being finished; it will raise foundry capacity from 1,500 to 5,000 tonnes a month. This is the main driver of the volume growth management is guiding to.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Put to use during Q2 FY27 (July–September 2026); the foundry is expected to be completed in Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 5082,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "cross 8,000 machines in FY27 (3,317 in H1, about 4,700 in H2); grow 25% to 30% a year for the next 2–3 years; maintain a 25% EBITDA margin",
+     "market": "around 60% of India's CNC machine demand is met through imports; India's machine tool market is about USD 4 billion"
+    },
+    "numbers_note": "Management puts the total outlay at ₹450–500 crore, of which ₹183 crore had been spent at the time of the Q2 FY27 call. The order book shown is the company-wide figure, not one specific to this capacity.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The new capacity is 10,000 of the 16,000 machines a year the company can now make. FY27 volume is guided at over 8,000 machines against 5,550 in FY26 and a 6,000-machine old capacity, so most incremental sales will come from the new lines.",
+    "earnings_effect": "Costs are being booked ahead of revenue: about 950 people were added in the last six months, and the interest on the expansion has been expensed rather than capitalised. Management expects operating leverage and maintains that the EBITDA margin will not go below 25%, although the average price per machine is falling (₹32–35 lakh) as entry-level volumes rise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we dispatched approximately 1,900 machines, marking the highest quarterly dispatches in the history of the company's operations. This is on the back of additional 10,000 machines which we put to use during this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already touched 3,317 machines and expecting to close to 4,700 plus machines in the next 2 quarters there"
+     },
+     {
+      "doc": "T1",
+      "quote": "Already all the equipment is under transit, okay, and it will reaching there in this month end, and we are expecting to complete this quarter."
+     }
+    ],
+    "watch": "The plan depends on ramping up thousands of mostly lower-priced entry-level machines while CNC controller supply is tight and inventory runs at about 190 days, and the foundry has already slipped from October."
+   },
+   {
+    "name": "In-house CNC controllers, drives, motors and operator interfaces (ECMS-approved electronics plant)",
+    "kind": "technology",
+    "what": "The company is developing its own CNC controllers, drives, motors and operator interfaces to replace imports from Siemens and FANUC. The HUMA operator interface is already in use. On 17 August 2026 the government approved a ₹1,020.65 crore investment over five years under the Electronic Components Manufacturing Scheme, with up to 25% capital subsidy, and a matching state grant has been applied for. A controller team of more than 110 engineers has worked on this for about 1.5 years, and commercialisation is expected in about two years. Management frames this as the first step in becoming a 'mechatronics' company, with robotics and industrial automation planned after that.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Controller R&D team for about 1.5 years; ECMS approval on 17 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1020.65,
+     "target": "commercialization will happen in the next 2 years' time; gross margin expected to increase close to 4% to 5%",
+     "market": null
+    },
+    "numbers_note": "Management puts the total project cost at ₹1,250–1,300 crore, with a first phase of ₹400–450 crore over one year. The central subsidy is about ₹255 crore, and the company expects to receive 50% or more of ₹1,020 crore once the state grant is added. The output is mainly for use in the company's own machines.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents describe the controllers as a captive input for the company's own machines and give no external sales target, so the case rests on margin, not on new revenue.",
+    "earnings_effect": "Management expects gross margin to rise by about 4–5 percentage points once its own controllers, drives and motors are fitted across its machines. Until then, R&D and capex are rising, and management says margin gains will be reinvested in R&D.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Capital Investment Proposal of the Company aggregating to Rs. 1,020.65 Crores over next five years at company’s existing manufacturing facility at Rajkot has received an approval under the Electronic Components Manufacturing Scheme"
+     },
+     {
+      "doc": "T1",
+      "quote": "Through this initiative, we aim to develop in-house manufacturing capabilities for key components such as CNC controllers, motors, drives, and operator interfaces."
+     },
+     {
+      "doc": "T5",
+      "quote": "And we are expecting gross margin to be increased close to a 4% to 5% over there."
+     }
+    ],
+    "watch": "Management itself concedes that customer acceptance of a new controller is a challenge, and only a few global players have succeeded with commercially accepted controllers."
+   },
+   {
+    "name": "Huron (France) capacity doubling for high-end 5-axis machines",
+    "kind": "capacity",
+    "what": "Huron Graffenstaden roughly doubled its French capacity in November 2025. It can now produce about €75 million (about ₹750 crore) of large high-end machines a year, against €30–32 million before. Management guides Huron to about ₹300 crore of revenue in FY27, weighted to the second half. Revenue recognition has been held back by delays in European end-user export licences and by a French export-control investigation, which led to a ₹67 crore revenue reversal in Q4 FY26.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "New production facility commenced on 19 November 2025",
+    "numbers": {
+     "revenue_cr": 248,
+     "revenue_period": "FY26 (Huron standalone, of which ₹105 crore was supplied to Jyoti)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to a INR300 crore of a targets in FY27, with Huron-level EBITDA of 8% to 10% (5% to 10% per the Q2 FY27 question)",
+     "market": null
+    },
+    "numbers_note": "Huron dispatched about ₹42 crore in Q2 FY27, but only about ₹15 crore showed in consolidated revenue after intercompany elimination. About ₹65 crore of reversed revenue is still pending licence clearance. Management says about 70% of the goods in Huron's machines come from India.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹300 crore FY27 target is about 13% of trailing sales of ₹2,285 crore, and full capacity is about ₹750 crore. Intercompany elimination makes the net consolidated contribution smaller than these gross figures.",
+    "earnings_effect": "Huron runs at a lower 8–10% EBITDA margin. Unbilled machines carry full cost, which pulled consolidated margin down to 21.8% in Q2 FY27 against 27.9% standalone. Management says recognising the deferred revenue would lift consolidated EBITDA margin by 3–4 points.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, for a larger machine in our capacity, we are able to execute in terms of value-wise, close to EUR75 million there. It's close to INR750 crores there."
+     },
+     {
+      "doc": "T1",
+      "quote": "And definitely, we are on a track to reach out to close to a INR300 crore of a targets to be there."
+     },
+     {
+      "doc": "T3",
+      "quote": "our company has reversed a revenue amounting to INR67 crores during the quarter, which had previously been recognized under the percentage of completion method called POCM."
+     }
+    ],
+    "watch": "Revenue depends on European export licences for customers in China and Turkey, and the French investigation has no timeline (management said it could take 2, 3 or 5 years)."
+   },
+   {
+    "name": "NX double-column machine for railways and heavy engineering",
+    "kind": "product",
+    "what": "The company launched the NX series in Q1 FY27. These are large high-precision double-column machines aimed mainly at railway bogie and wagon makers, plus commercial vehicles, infrastructure, power and heavy engineering. This class of machine was largely imported from Taiwan and Korea. The first model is 6 metres, and 8 and 10 metre versions are under development. First orders from railway component suppliers were received in the launch quarter.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched in Q1 FY27 (April–June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India imported more than 300 machines of this category last year, at about ₹3–5 crore each"
+    },
+    "numbers_note": "The documents give import volume and unit price but no company revenue or order value for the NX series.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is stated. The stated import market (over 300 machines at ₹3–5 crore) implies an annual import pool of roughly ₹900–1,500 crore, but nothing is given on how much of it the company could win.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We recently launched a new product, NX, a high-precision double column machine. The product is targeted to cater primarily to railway sector along with the commercial vehicles, infra, power and heavy engineering."
+     },
+     {
+      "doc": "T2",
+      "quote": "Particularly for the heavy engineering, last year, India has imported more than 300 machines of this categories there."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we have received some of the orders in this quarter also against this machine for the railway component suppliers over there."
+     }
+    ],
+    "watch": "Only 'some' orders have been reported, and the larger 8 and 10 metre models are still under development."
+   },
+   {
+    "name": "MTX 100 compact 5-axis multitasking turn-mill centre",
+    "kind": "product",
+    "what": "This is a newly developed compact 5-axis machine that combines turning, milling, gear cutting and grinding in one setup. It is aimed at aerospace, defence, automotive and EV, and oil and gas customers who need complex, high-precision parts.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Recently developed, announced on the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, revenue or target are stated for this machine.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One of the product development front, we recently developed the MTX 100, a compact 5axis multitasking turn-mill center."
+     }
+    ],
+    "watch": "No customer orders have been disclosed, so commercial traction is unproven."
+   },
+   {
+    "name": "Equipment for semiconductor manufacturing (nano-precision)",
+    "kind": "business_line",
+    "what": "The company is developing equipment and nano-precision processes for semiconductor equipment builders, aligned with India Semiconductor Mission 2.0. It says it is working on 8 to 10 different technologies, from casting to inspection units, and expects a commercial product in about two years. Nothing has been sold yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mentioned on the Q2 FY26 call (November 2025) as two years from commercialisation; reiterated in February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the next 2 years definitely we will come with the commercial product to be launched",
+     "market": "Indian semiconductor market to grow from USD 52 bn in FY 2024-25 to USD 103.4 bn by 2030 (industry market, not the company's addressable equipment market)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no revenue, order or capex figure for this line, and the stated market size is for semiconductors as a whole, not the company's niche.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Around 8 to 10 different technologies we are developing over here in equipment side to serve to our Semiconductor Mission 2.0 there."
+     },
+     {
+      "doc": "T4",
+      "quote": "So I think we are seeing that in the next 2 years definitely we will come with the commercial product to be launched there."
+     }
+    ],
+    "watch": "Nano-precision is described as a first for the company and for India, and the timeline has been 'two years away' since late 2025."
+   },
+   {
+    "name": "Data-centre component manufacturers as customers",
+    "kind": "customer_class",
+    "what": "Management says customers making data-centre components have started using its existing machines and that it is developing products for them. It describes rising demand from AI and data-centre build-outs worldwide.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned on the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given for this customer group.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Many of our customers have started using our existing product as well as we are developing product for them."
+     }
+    ],
+    "watch": "Management itself says China leads data-centre component manufacturing, so Indian demand is still emerging."
+   },
+   {
+    "name": "China sales operations and new US sales office",
+    "kind": "geography",
+    "what": "In February 2026 management said it had recently started China operations and had won a good number of orders from China that quarter. China now appears among its foreign subsidiaries. It also completed company registration for a US sales office and said operations would start within 2 to 3 months, but later documents give no update on the US.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "China operations started around Q3 FY26; US registration completed by February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "exports to be maintained around 35% to 40% of sales",
+     "market": null
+    },
+    "numbers_note": "The 35–40% export target covers all export markets, not China and the US alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given for China or the US specifically.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have recently now started our China operations also there."
+     },
+     {
+      "doc": "T4",
+      "quote": "Hopefully, this operation will be started within the next 2 to 3 months."
+     },
+     {
+      "doc": "P1",
+      "quote": "Foreign subsidiaries: France, Germany, Canada, Turkey, China"
+     }
+    ],
+    "watch": "Huron's exports to Chinese customers are among those held up by European end-user licence delays."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "Q2 FY27 order intake, about half from the auto sector, partly OEMs adding EV capacity",
+    "customer": null,
+    "value_cr": 800,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we recorded a robust order book intake of INR800 crores during the quarter, taking our total order book to INR5,082 crores as of September 30, 2026."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Q4 FY26 order intake, led by auto and general engineering",
+    "customer": null,
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "our order intake for Q4 FY26 stood at INR700 crores plus, driven by all sectors and particularly by auto and general engineering segment."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Q1 FY27 order intake",
+    "customer": null,
+    "value_cr": 600,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "this year, the first quarter, we took almost INR600 crores"
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Order for about 6 high-end machines from Ukraine, to be executed by Huron",
+    "customer": "Ukrainian customer",
+    "value_cr": 70,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "out of that, around 6 machine and close to around INR70 crores is from the Ukraine."
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Defence-related order from the French government",
+    "customer": "French government",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Including French government, we received a good order there."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "First orders out of about ₹200 crore expected from MBDA",
+    "customer": "MBDA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So already out of that few orders we have received in this quarter."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "First orders for the new NX double-column machine",
+    "customer": "Railway component suppliers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And we have received some of the orders in this quarter also against this machine for the railway component suppliers over there."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Orders from China after starting China operations",
+    "customer": "Customers in China",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So in this quarter, we got a good number of orders from China as well there."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5082,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "taking our total order book to INR5,082 crores as of September 30, 2026."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Around 60% (management also says 62%) of India's CNC machine demand is met through imports, leaving a large import-substitution opportunity",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Despite the large domestic opportunity, around 60 percentage of the India's CNC machine demands is currently met through imports, largely from Japan, Europe, and South Korea."
+   },
+   {
+    "condition": "Global machine-tool orders have surged, driven by AI and data-centre build-outs, stretching CNC controller delivery times to more than double",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, there is a CNC controller supply chain is increasing. The concern is becoming increasing due to the worldwide this machine tools order intake is increased dramatically now."
+   },
+   {
+    "condition": "European export controls and slower end-user certificates for 5-axis and dual-use machines are delaying Huron's dispatches and revenue recognition",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Usually right now, the time has increased to give a end-user certificate because they are in a war situation."
+   },
+   {
+    "condition": "The Middle East conflict is raising energy, raw-material and freight costs. The company says it offsets this by raising prices on new orders (it raised prices from 1 May 2026).",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "India has also felt the impact of this development, particularly through higher energy cost, rising raw materials prices, and increased freight costs for manufacturers."
+   },
+   {
+    "condition": "Trade deals with the EU and US cut duty on imported controllers to zero, lowering input costs",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "This is going to be 0 for us. So basically that will be a cost advantage is going to come to us."
+   }
+  ],
+  "summary": "The biggest new thing is scale. The company has put to use a 10,000-machine expansion at Rajkot, taking capacity from 6,000 to 16,000 machines a year, and is guiding to more than 8,000 machines in FY27 against 5,550 in FY26, with 25–30% annual growth. This capacity is the bulk of future sales, but it is weighted to cheaper entry-level machines, and costs (about 950 new staff and interest) are being booked ahead of revenue. Huron's doubled French capacity (about ₹750 crore potential, ₹300 crore targeted for FY27) could add roughly a tenth of sales. However, export-licence delays and a French export-control investigation have pushed consolidated EBITDA margin down to 21.8%, against 27.9% standalone and a 25% guidance. The most genuinely new business is in-house CNC controllers, drives and motors, backed by a ₹1,020.65 crore ECMS-approved investment with 25% central subsidy. It is mainly a margin play (management expects 4–5 points of gross margin) about two years from commercialisation, and customer acceptance is unproven. Smaller new threads include the NX railway machine with first orders, the MTX 100, semiconductor equipment still in development, data-centre customers, and China and US sales operations. None of these has a stated revenue figure, and the documents report no new partnerships in the last year.",
+  "nothing_new_because": null
+ }
+}

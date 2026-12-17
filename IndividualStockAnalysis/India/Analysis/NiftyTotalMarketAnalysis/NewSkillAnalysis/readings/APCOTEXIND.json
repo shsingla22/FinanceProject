@@ -1,0 +1,485 @@
+{
+ "symbol": "APCOTEXIND",
+ "stamp": "1bf88acca30b893e8b074db1d88baf08",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:20",
+ "usage": {
+  "input": 103535,
+  "output": 8895,
+  "seconds": 72
+ },
+ "cost_usd": 0.59204,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1754.0,
+   "sales_prev_ttm_cr": 1417.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 499.0,
+   "sales_growth_latest_quarter": 0.48071216617210677,
+   "opm_pct": 12.0,
+   "industry": "Rubber",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1007
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839815",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725940",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622322",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517544",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439509",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833158",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106716728",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — the order passed by the Assistant Commissioner of the State Tax, Mumbai, Maharashtra.",
+    "doc_id": "106482939",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Apcotex Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511304",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026. The Board inter-alia, considered and approved the Audited Financial Results for the quarter and nine months ended 31st December 2025.",
+    "doc_id": "106511338",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106513369",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Action(s) initiated or orders passed — order passed by the Faceless Appeal Centre (NFAC), Income Tax Department, Ministry of Finance, Government of India.",
+    "doc_id": "106557211",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106571717",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106571776",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Appointment — Re-appointment of Ravishankar Sharma as Executive Director of the company for a term of 2 years w.e.f. May 01, 2026. The re-appointment is subject to approval of shareholders in the ensuing AGM of the Company.",
+    "doc_id": "106571791",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Acquisition — Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Acquisition of shares of Opera Vayu (Narmada) Private Limited.",
+    "doc_id": "106598631",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Acquisition — Revised Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Acquisition of shares of Opera Vayu (Narmada) Private Limited",
+    "doc_id": "106599305",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 06, 2026.",
+    "doc_id": "106611427",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Apcotex Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611461",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106611483",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106611502",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Intimation pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015 w.r.t. Communication to shareholders regarding launch of \"Second 100 Days Campaign - Saksham Niveshak\" by IEPFA",
+    "doc_id": "106636454",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Communication To Shareholders - Intimation On Tax Deduction On Dividend'.",
+    "doc_id": "106649689",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 regarding Letters sent to Shareholders.",
+    "doc_id": "106652495",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find enclosed a copy of letter dispatched to the shareholders holding shares in physical mode as a reminder to update KYC details, in compliance with SEBI Master Circular dated 6th February, 2026.",
+    "doc_id": "106668867",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Management — Intimation under Regulation 30 read with Part A of the Schedule III of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106675967",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Apcotex Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715176",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Acquisition — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Execution of Agreement.",
+    "doc_id": "106825389",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Apcotex Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832043",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Acquisition — Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 Acquisition of shares of Amplus Ampere Private Limited",
+    "doc_id": "106837963",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Action(s) taken or orders passed — orders passed by Assistant Commissioner, Division - VI, CGST & C. EX. Raigad Commissionerate.",
+    "doc_id": "106851287",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Apcotex Industries makes emulsion polymers in two families. Synthetic latex (XSB, VP, styrene-acrylic and nitrile latex) is made at Taloja, Maharashtra (103,000 MTPA) and Valia, Gujarat (50,000 MTPA nitrile latex). Synthetic rubber (nitrile rubber/NBR and allied products, 21,000 MTPA at Valia, plus high styrene rubber, 7,000 MTPA at Taloja) makes up the rest. Customers are in paper, carpet, construction, textiles, tyre cord, gloves, automobile, footwear and rubber goods. In Q2 FY26 management put the split at about 30% rubber and 70% latex: paper and construction about 16-18%, carpet and textiles 11-12%, nitrile latex 15-16%, and tyre cord about 10% of sales. India is 65-67% of sales and the wider Middle East about 12%. Sales for the four quarters to September 2026 were ₹1,754 crore.",
+  "new": [
+   {
+    "name": "₹210-220 crore Valia expansion: NBR capacity roughly doubled plus a new synthetic latex line at Valia",
+    "kind": "capacity",
+    "what": "In November 2025 the board approved 37,000 MTPA of synthetic latex and 14,600 MTPA of nitrile rubber and allied products at Valia. Management says the two additions together can bring ₹550-600 crore of revenue. Synthetic latex has so far been made only at Taloja, and management describes the new Valia line as next-generation technology. The NBR part uses an innovative debottlenecking route that adds almost 100% to NBR capacity for about ₹130-140 crore. As of the October 2026 call, NBR is on track for April 2027 and the SBR latex plant may slip to Q2 FY28. About ₹65 crore of ₹220 crore had been spent.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval announced November 2025 (Q2 FY26 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 210,
+     "target": "combined revenue potential of INR 550 crores to INR 600 crores; NBR on stream about April 2027, SBR latex perhaps Q2 FY28; full utilisation over two to three years",
+     "market": null
+    },
+    "numbers_note": "The capex was ₹210 crore at approval (T5) and is cited as ₹220 crore in later calls (T1, T2). About ₹65 crore had been spent by the October 2026 call, with ₹155 crore still to go. The revenue potential is stated only for both projects together.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At full use, ₹550-600 crore equals 31-34% of trailing sales of ₹1,754 crore. Management expects utilisation to ramp over two to three years from April 2027, so about three years out the added sales are more likely in the 10-25% band.",
+    "earnings_effect": "Management says the project will earn a good return even without anti-dumping duty. It says NBR margins are probably slightly higher than synthetic latex. Part of the funding is debt, so interest cost may rise.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "These two capacity additions have a combined revenue potential of INR 550 crores to INR 600 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "As I mentioned earlier, our goal is about April ‘27. So, we are on track right now on April ‘27."
+     },
+     {
+      "doc": "T1",
+      "quote": "And also our other synthetic latex, SBR latex plant in Valia, which will come on stream perhaps in the 2nd Quarter of next year, it looks like right now."
+     }
+    ],
+    "watch": "Ramp-up could be slower than planned against NBR imports that face no anti-dumping duty and competitors' new latex capacity, and the SBR latex timeline has already slipped by about a quarter."
+   },
+   {
+    "name": "Nitrile latex for gloves now a meaningful, full-capacity business (expansion under consideration)",
+    "kind": "product",
+    "what": "Apcotex commissioned a 50,000 MTPA nitrile latex plant around March/April 2023 to supply medical, industrial and household glove makers. Its customers are in South-East Asia, South Asia and Turkey. Global overcapacity left margins very low through FY24-FY25. Utilisation is now close to full and margins have improved, briefly above 15% in Q1 FY27. A further 50-60% expansion is planned and ready, but the board deferred the decision again in October 2026.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Plant commissioned March/April 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Decision on further nitrile latex expansion 'in the next couple of quarters'; capacity could be expanded by '50% to 60%'",
+     "market": null
+    },
+    "numbers_note": "The share is management's rough estimate of 15-20% of FY26 revenue (T3), shown here as the low end. In Q2 FY26 it gave 15-16% (T5).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The business is already about 15-20% of revenue at close to full capacity. Any further growth depends on the deferred 50-60% expansion, while the Valia expansion raises the rest of sales.",
+    "earnings_effect": "Its margins have been structurally lower than the base business and were near 0% EBITDA in some quarters. They improved through FY26 and were above 15% in Q1 FY27, then normalised in Q2.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Overall percentage revenue of Nitrile latex will be probably, I am guessing, 15% to 20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, first of all, we are running at close to full capacity in nitrile latex, number one."
+     },
+     {
+      "doc": "T1",
+      "quote": "We had a board meeting yesterday, and we have not taken a call on the nitrile latex further expansion yet because Q1, as I mentioned earlier, was a little bit of a blip."
+     }
+    ],
+    "watch": "Global glove-supply-chain overcapacity remains, so the Q1 FY27 margin spike may not last."
+   },
+   {
+    "name": "Battery binders and other specialty grades (oil drilling, bio-based)",
+    "kind": "product",
+    "what": "Apcotex is developing latex-based binders for the battery industry, an end-market it does not serve today. It has already developed specialty grades for oil drilling, technical textiles and specialty paper. It is also working on bio-based raw materials. A new R&D centre costing ₹20-25 crore was approved to support this work.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Battery binders mentioned as under development from May 2026 (T3); oil-drilling grades developed over the last few years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹20-25 crore R&D centre spend (T3) covers all R&D, not battery binders alone, so it is not entered as capex for this item.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says battery binders may be a 'niche small segment' and that the specialty products 'will be a lower volume of the total volume'. No revenue figure is given.",
+    "earnings_effect": "Management says these products give better margins than the traditional basket but will not be a 'major game changer'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are one or two. For example, battery binder is something we are working on. I do not know if it is going to be a very big segment. It may be a niche small segment for us."
+     }
+    ],
+    "watch": "No customers, approvals or revenue have been disclosed for battery binders."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "Amplus Ceres Solar Private Limited",
+    "what": "Board approved a power purchase agreement and a minimum 2.55% equity stake in the power producer",
+    "opens": "Captive renewable power supply; no new business",
+    "value_cr": 0.72,
+    "doc": "F007",
+    "quote": "Approved entering into Power Purchase Agreement (PPA), Share Subscription Cum Shareholders Agreement (SSSHA) and for the said purpose has also approved to subscribe to the minimum 2.55% of the equity shares of the power producer i.e. Amplus Ceres Solar Private Limited"
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "acquisition",
+    "with": "Amplus Energy One Private Limited",
+    "what": "Board approved a power purchase agreement and a minimum 2.14% equity stake in the power producer",
+    "opens": "Captive renewable power supply; no new business",
+    "value_cr": 1.32,
+    "doc": "F007",
+    "quote": "approved to subscribe to the minimum 2.14% of the equity shares of the power producer i.e. Amplus Energy One Private Limited"
+   },
+   {
+    "date": "2026-04-23",
+    "kind": "acquisition",
+    "with": "Opera Vayu (Narmada) Private Limited",
+    "what": "Completed purchase of a 5.12% stake tied to a power purchase agreement (wind power in Gujarat)",
+    "opens": "Captive renewable power credits; no new business",
+    "value_cr": 3.375,
+    "doc": "F010",
+    "quote": "we wish to inform that the Company has completed the acquisition of 33,75,000 (5.12%) equity shares of Opera Vayu (Narmada) Private Limited"
+   },
+   {
+    "date": "2026-10-31",
+    "kind": "acquisition",
+    "with": "Amplus Ampere Private Limited (shares bought from NRB Bearings Limited)",
+    "what": "Completed purchase of a 1.275% stake tied to a power purchase agreement",
+    "opens": "Captive renewable power supply; no new business",
+    "value_cr": 0.72,
+    "doc": "F023",
+    "quote": "the Company has completed the acquisition of 7,20,000 (1.275%) equity shares of Amplus Ampere Private Limited which were held by NRB Bearings Limited for a total value of INR 72,00,000/- (Rupees Seventy Two Lakhs Only) on 31 st October 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia war and the closure of the Strait of Hormuz constrained supply. Some competitors shut while Apcotex kept running, which lifted Q1 FY27 margins to a record 22%.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And the supply was definitely constrained in Q1, and that helped us, along with some inventory gains."
+   },
+   {
+    "condition": "The same war hurt Middle East exports, which are about 12% of sales, through higher freight and weaker customers. Chinese latex is now entering Apcotex's Turkish and Egyptian markets.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "For the first time, we are seeing in Turkey and Egypt, for example, Chinese latex coming in there."
+   },
+   {
+    "condition": "The Finance Ministry did not notify the anti-dumping duty on NBR imports that DGTR recommended. High ocean freight has partly protected Apcotex instead.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, anti-dumping has not worked out, but nonetheless, in the meanwhile, these kinds of higher ocean freight rates have helped us to some extent for sure."
+   },
+   {
+    "condition": "Capacity for nitrile latex and gloves built during COVID still leaves the market oversupplied, though some old plants have shut.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But it is still an overcapacity in the market today."
+   },
+   {
+    "condition": "The US duty on Chinese gloves rose to 100% from January 2026. This helps Apcotex's glove-making customers in South-East and South Asia.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Yes, I believe that is now in place. Yes, it has been imposed from January’26."
+   }
+  ],
+  "summary": "Apcotex has no new business line. What is new is mostly more capacity in products it already makes, plus a strong but probably temporary change in industry conditions. The main item is the ₹210-220 crore Valia expansion. It roughly doubles NBR capacity from April 2027 and adds 37,000 MTPA of synthetic latex at a second site around Q2 FY28. Management sizes the combined revenue potential at ₹550-600 crore, which is 31-34% of trailing sales of ₹1,754 crore, but expects it to take two to three years to fill. Nitrile latex for gloves, launched in 2023, is now about 15-20% of revenue and running near full capacity; a further expansion is ready but the board has deferred the decision. Battery binders are the one genuinely new end-market, and management itself calls it niche. On earnings, the West Asia supply disruption produced a record 22% EBITDA margin in Q1 FY27, which fell back to about 12% in Q2. Management talks of 15-16% average margins and says NBR margins are slightly above synthetic latex. Still unproven are how fast the new capacity fills without anti-dumping protection, whether nitrile latex margins hold, and whether Middle East exports recover against new Chinese competition.",
+  "nothing_new_because": null
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## VEDL — Vedanta Ltd.
 
@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Executive Director and additionally designated him as Chief Executive Officer and Key Managerial Personnel of the Company** | — (new seat) | Arun Misra (internal; from 2026-08-01) | effective | 2026-07-30 |
+| **Executive Director designated as Chief Executive Officer of the Company** | — (new seat) | Arun Misra (internal; from 2026-08-01) | effective | 2026-07-30 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “The Board of Directors, on recommendation of Nomination and Remuneration Committee of the Company, on July 30, 2026, have considered and approved the re -appointment of Mr. Arun Misra (DIN: 01835605) as an Executive Director and additionally designated him as Chief Executive Officer and Key Managerial Personnel of the Company for a term of 01 (one) year effective from August 01, 2026 to July 31, 2027, subject to approval of the shareholders of the Company.” — [2026-07-30 Appointment](https://nsearchives.nseindia.com/corporate/VEDL_30072026151439_VEDLSEIntimationOtherMatterssigned.pdf) · [2026-07-30 Appointment](https://nsearchives.nseindia.com/corporate/VEDL_30072026151459_VEDLSEIntimationOtherMatterssigned.pdf) · [2026-07-30 Appointment](https://nsearchives.nseindia.com/corporate/VEDL_30072026151513_VEDLSEIntimationOtherMatterssigned.pdf) · +1 more
@@ -37,25 +37,23 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/VEDL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹284.55 on 2026-06-29 (the close before) → ₹238.00 on 2026-11-26: **-16.4%**; Nifty 500 +4.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Arun Misra** — Executive Director and additionally designated him as Chief Executive Officer and Key Managerial Personnel of the Company. from: internal; experience: 35 years of rich and diverse experience in Tata Steel; qualifications: bachelor's degree in electrical engineering from IIT, Kharagpur; Diploma in Mining and Beneficiation from the University of New South Wales Sydney; Diploma in General Management from CEDEP, France.
+**Arun Misra** — Executive Director designated as Chief Executive Officer of the Company. from: internal; experience: 35 years; qualifications: bachelor's degree in electrical engineering from IIT, Kharagpur; Diploma in Mining and Beneficiation from the University of New South Wales Sydney; Diploma in General Management from CEDEP, France.
 
-The filing's own profile: “Mr. Arun Misra was appointed as an Executive Director w.e.f. August 01, 2023. Mr. Misra has also been the CEO of Hindustan Zinc Limited ("HZL"), a subsidiary of the Company, overseeing the operations and growth of HZL. Mr. Misra was appointed as Deputy CEO, HZL on November 20, 2019 and was elevated to CEO & WTD, HZL with effect from August 01, 2020 till July 31, 2026. He is the 1st ever Indian Chairperson of the International Zinc Association.”
+The filing's own profile: “Mr. Arun Misra was appointed as an Executive Director w.e.f. August 01, 2023. Mr. Misra has also been the CEO of Hindustan Zinc Limited ("HZL"), a subsidiary of the Company , overseeing the operations and growth of HZL. Mr. Misra was appointed as Deputy CEO, HZL on November 20, 2019 and was elevated to CEO & WTD, HZL with effect from August 01, 2020 till July 31, 2026 . He is the 1st ever Indian Chairperson of the International Zinc Association.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director | Vedanta Limited (VEDL) | 2023 | — |
-| CEO & WTD | Hindustan Zinc Limited (HINDZINC) | 2020 | 2026 |
-| Deputy CEO | Hindustan Zinc Limited (HINDZINC) | 2019 | 2020 |
-| Vice President - Raw Materials Division | Tata Steel (TATASTEEL) | — | — |
 | Maintenance Head (Electrical), West Bokaro Coal Washery | Tata Steel (TATASTEEL) | 1988 | — |
+| Vice President - Raw Materials Division | Tata Steel (TATASTEEL) | — | — |
+| Deputy CEO | Hindustan Zinc Limited (HINDZINC) | 2019 | 2020 |
+| CEO & WTD | Hindustan Zinc Limited (HINDZINC) | 2020 | 2026 |
+| Executive Director | Vedanta Limited (VEDL) | 2023 | — |
 
 Results of **Hindustan Zinc Limited** while they were CEO & WTD there (the filing's profile):
 

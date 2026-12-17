@@ -1,0 +1,591 @@
+{
+ "symbol": "SIS",
+ "stamp": "68a95b8f48dda43d3b9b7257855a7486",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:58",
+ "usage": {
+  "input": 75118,
+  "output": 7419,
+  "seconds": 62
+ },
+ "cost_usd": 0.44885200000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18094.0,
+   "sales_prev_ttm_cr": 14097.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4816.0,
+   "sales_growth_latest_quarter": 0.2811918063314711,
+   "opm_pct": 4.6,
+   "industry": "Other Consumer Services",
+   "broad_industry": "Other Consumer Services",
+   "market_value_rank": 770
+  },
+  "left_out": [
+   "1 older transcripts of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855808",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739637",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617074",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520142",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106457045",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106454030",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Resignation — change in Directors of the Company.",
+    "doc_id": "106455210",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — SIS Limited has submitted to the Exchange, the unaudited financial results of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106511734",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106511851",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release unaudited financial results for the quarter ended December 31, 2025.\"",
+    "doc_id": "106511923",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — revised Earning Update for the quarter ended December 31, 2025.",
+    "doc_id": "106512948",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — SIS Limited has submitted to the Exchange, the audited financial results of the Company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106606694",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Appointment — the appointment of Mrs. Rita Kishore Sinha as Executive Chairperson of the Company.",
+    "doc_id": "106606700",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release Audited financial results for the quarter ended March 31, 2026\".",
+    "doc_id": "106606703",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — SIS Limited informed the exchange regarding the acquisition of 4.20% shareholding in Updater Services Limited. The acquisition of shares forms part of the Company's treasury management operations.",
+    "doc_id": "106656426",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — SIS Limited informed the exchange regarding the additional acquisition of equity shares of Updater Services Limited.",
+    "doc_id": "106661392",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-14",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26.",
+    "doc_id": "106662891",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — SIS Limited informed the exchange regarding the additional acquisition of equity shares of Updater Services Limited.",
+    "doc_id": "106668412",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting regarding Buyback of Equity Shares of the Company.",
+    "doc_id": "106679887",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — the continuation of Mr. Arvind Kumar Prasad (DIN: 02865273) as Whole-Time Director of the Company upon his attaining the age of 70 years, until the end of his current term on April 23, 2027.",
+    "doc_id": "106679932",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated June 29, 2026, titled \"Press Release - Proposed Buyback of Equity Shares of the Company\".",
+    "doc_id": "106680249",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — SIS Limited informed the exchange regarding the additional acquisition of equity shares of Updater Services Limited.",
+    "doc_id": "106680285",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — SIS Limited informed the exchange regarding the additional acquisition of equity shares of Updater Services Limited.",
+    "doc_id": "106686361",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — SIS Limited informed the exchange regarding the additional acquisition of equity shares of Updater Services Limited.",
+    "doc_id": "106694908",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — SIS Limited informed the exchange regarding the acquisition of additional equity shares of Updater Services Limited.",
+    "doc_id": "106702395",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — SIS Limited has submitted to the Exchange regarding the unaudited financial results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106727171",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company, at its meeting held today, Wednesday August 5, 2026, has approved the buyback of fully paid-up equity shares of the Company, through the open market route, using mechanism for acquisition of shares through stock exchange, in accordance with the Securities and Exchange Board of India (Buy-Back of Securities) Regulations, 2018.",
+    "doc_id": "106727255",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 5, 2026, titled \"Press Release Unaudited Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106727299",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Public Announcement - Buyback of Shares — Submission of a public announcement dated August 6, 2026, for the buyback of fully paid-up equity shares of face value of &#8377;5/- each by SIS Limited from the open market route.",
+    "doc_id": "106732427",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — buyback of equity shares of the Company through the Open Market route.",
+    "doc_id": "106741663",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — the commencement of the buyback of the equity shares of the Company.",
+    "doc_id": "106743143",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — SIS Limited informed the exchange regarding the acquisition of additional equity shares of Updater Services Limited.",
+    "doc_id": "106751268",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — SIS Limited informed the exchange regarding the acquisition of additional equity shares of Updater Services Limited.",
+    "doc_id": "106770533",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — SIS Limited informed the exchange that its wholly owned subsidiary, SIS Global Workforce Solutions Private Limited, has incorporated a wholly owned subsidiary, SIS Global Workforce Solutions Finland Oy.",
+    "doc_id": "106783140",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — SIS Limited has informed that 6,89,000 equity shares of face value of Rs. 5/- each have been extinguished pursuant to the ongoing buyback through the open market route on the stock exchanges.",
+    "doc_id": "106813316",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — SIS Limited has informed that 14,85,134 equity shares of face value of Rs. 5/- each have been extinguished pursuant to the ongoing buyback through the open market route on the stock exchanges.",
+    "doc_id": "106820787",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Closure of Buy Back — SIS Limited has informed that the buyback of its equity shares through the open market route on the stock exchanges closed on October 16, 2026.",
+    "doc_id": "106820889",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation — Resignation of Mr Vineet Toshniwal as Other of the company w.e.f. January 31, 2027.",
+    "doc_id": "106822488",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106822498",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Post Buyback Public Announcement — post buyback public announcement dated October 19, 2026, for the buyback of fully paid-up equity shares of face value of INR 5/- each from the open market route.",
+    "doc_id": "106822860",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — SIS Limited has informed that 3,28,540 equity shares of face value of Rs. 5/- each have been extinguished pursuant to the buyback through the open market route on the stock exchanges.",
+    "doc_id": "106827120",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — the demise of Shri Ravindra Kishore Sinha, Chairman Emeritus of the Company.",
+    "doc_id": "106837130",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — SIS Limited has submitted to the Exchange, the unaudited Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844772",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — the continuation of Mr. Upendra Kumar Sinha (DIN: 00010336) as Independent Director of the Company upon his attaining the age of 75 years, until the end of his current term on June 28, 2030.",
+    "doc_id": "106844987",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 4, 2026, titled \"Press Release - Unaudited financial results for the quarter ended September 30, 2026.",
+    "doc_id": "106845202",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SIS Limited sells manpower-based security services, facility management (cleaning and soft services) and cash logistics, mainly to corporate, industrial, hospital, bank and government clients, in India and abroad (chiefly Australia and New Zealand). It prices on a percentage service fee over a fully compliant wage cost, so minimum wage increases pass through to clients. In Q1 FY27 (April to June 2026), of consolidated revenue of ₹4,604 crore, India Security contributed ₹2,004 crore (about 44%), International Security ₹1,982 crore (about 43%) and Facility Management ₹642 crore (about 14%). The cash business is a separate unit for which an IPO has been filed and deferred. Sales for the four quarters to September 2026 were ₹18,094 crore, up 28% on the prior four quarters, and the latest quarter's operating margin was 5%.",
+  "new": [
+   {
+    "name": "A P Securitas (APS) acquisition in India Security",
+    "kind": "acquisition",
+    "what": "SIS bought 51% of A P Securitas, which management calls the number 6 or 7 security company in India, and has consolidated it since 1 October 2025. It is the main reason India Security revenue grew 34-37% year on year, against about 11% without it. APS runs at a lower margin than SIS. Management plans to close the gap through branch consolidation, shared back-office services, integrated procurement and technology cross-sell. The remaining 49% is to be bought over the next couple of years.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Consolidated from 1 October 2025 (Q3 FY26)",
+    "numbers": {
+     "revenue_cr": 332,
+     "revenue_period": "Q1 FY27 (quarter to June 2026)",
+     "share_of_sales_pct": 7.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Margin from 4.2% toward SIS's 5.5%: 'over the next 18 months odd ... this should be close to converging'; 'budget at least 1 year, 1.5 years'",
+     "market": "Indian security services 'constitute more than INR 1 lakh crores worth of market opportunity' (T4)"
+    },
+    "numbers_note": "Share of sales is ₹332 crore divided by Q1 FY27 consolidated revenue of ₹4,604 crore. Q1 FY27 EBITDA was ₹12.2 crore. Goodwill created was about ₹130 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹332 crore a quarter is about ₹1,330 crore a year, roughly 7% of the ₹18,094 crore trailing sales. No separate growth target is given for APS.",
+    "earnings_effect": "APS dilutes margin today, at 4.2% EBITDA in Q4 FY26 against 5.5% for SIS's own India Security business. It also adds PPA amortisation and finance cost. Management expects the margin to converge over 12-18 months through synergies.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For this quarter the revenue of A P Securitas was INR 332 crore, and EBITDA was INR 12.2 crore."
+     },
+     {
+      "doc": "T3",
+      "quote": "The APS Q4 EBITDA percentage is 4.2%."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, we only have acquired 51% stake in the Company, and we still have to acquire 49% subsequently over the next couple of years."
+     }
+    ],
+    "watch": "Whether the margin gap with SIS actually closes, and what buying the remaining 49% will cost, are both unproven."
+   },
+   {
+    "name": "SIS Global Workforce Solutions Finland Oy (Europe workforce entity)",
+    "kind": "geography",
+    "what": "A wholly owned SIS subsidiary, SIS Global Workforce Solutions, has set up a wholly owned company in Helsinki, Finland. The filing says it has not started commercial operations. The filings do not state its purpose. In the January 2026 call, management called the India-Europe FTA's provision for contractual service suppliers an opportunity it was 'watching very closely'.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Incorporated 31 August 2026; disclosed 17 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are disclosed. The link to the India-Europe FTA comes from the January 2026 call and is not stated in the filing.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, investment or target for this entity. They only say it has not started operations.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "it has incorporated a wholly owned subsidiary in the name of “SIS Global Workforce Solutions Finland Oy” in Helsinki, Finland."
+     },
+     {
+      "doc": "F029",
+      "quote": "The entity is newly incorporated and has not commenced commercial operations."
+     },
+     {
+      "doc": "T4",
+      "quote": "We believe there is certainly an opportunity here. And as and when we have something material, we will come back to you."
+     }
+    ],
+    "watch": "This conflicts with earlier statements. In May 2026 management said 'there is no new international market that we are looking at' and that immigration rules do not allow guards to be taken abroad, so the business model is still undefined."
+   },
+   {
+    "name": "VProtect alarm monitoring",
+    "kind": "product",
+    "what": "VProtect is SIS's alarm monitoring service. It sells to banks and retailers (B2B) and to homes, shops and small businesses (B2C). Management said it was nearly at 30,000 connections and about ₹10 crore of monthly revenue, at a higher margin than the core guarding business. It started several years ago but is now reported as a running business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "An initiative from about three to four years before January 2026",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "monthly run rate, as stated in January 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "About ₹120 crore a year at the stated monthly run rate. The sister initiative One SIS is also about ₹10 crore a month and has broken even.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹120 crore a year is roughly 0.7% of ₹18,094 crore trailing sales. No growth target is given.",
+    "earnings_effect": "Management said it adds close to 15% EBITDA margin, roughly three times the group's approximately 5% margin, though on a very small base.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We are very happy to share with you that we are almost at 30,000 connections. That brings us to close to, again, INR 10 crores monthly revenue."
+     },
+     {
+      "doc": "T4",
+      "quote": "And if my memory serves me right, it is adding close to 15% EBITDA margin."
+     }
+    ],
+    "watch": "The figures were given from memory, and the business is too small to move group earnings unless it grows much faster."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Multi-year event security contracts in Australia: a 10-year contract with the Australian Grand Prix and a multi-year contract with the Australian Open. They add about AUD 20 million of revenue each January-March quarter.",
+    "customer": "Australian Grand Prix; Australian Open",
+    "value_cr": 120,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have signed a 10-year contract with Australian Grand Prix, a multiple-year contract with Australian Open."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-01",
+    "kind": "acquisition",
+    "with": "A P Securitas",
+    "what": "Acquisition of a 51% stake, consolidated from 1 October 2025. The remaining 49% is to be bought over the next couple of years.",
+    "opens": "More scale in India Security and synergy room for margins.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "From 1st October onwards we have done the consolidation."
+   },
+   {
+    "date": "2026-09-04",
+    "kind": "acquisition",
+    "with": "Updater Services Limited",
+    "what": "Open-market purchases through June-September 2026 built a 10% stake in a listed facility-management company with ₹1,762 crore turnover. The company describes this as a treasury operation.",
+    "opens": "Nothing stated. Management called it a treasury operation, adding only 'that is the single stock we have bought till now'.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "the aggregate shareholding of the Company in UDS stands at 66,97,313 equity shares, representing 10.00% of the paid-up equity share capital of UDS."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The new Labour Codes make the client (the principal employer) liable for contract workers' dues and require filings under a single labour identification number. This removes the compliance cost advantage of informal providers and should shift share to compliant firms like SIS.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Labor codes, as we have always maintained, will ensure level playing field for all service providers."
+   },
+   {
+    "condition": "States held back minimum wage increases while waiting for the Labour Codes and are now announcing large catch-up hikes. Because SIS passes wages through to clients, these raise its revenue per guard.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "States like Haryana, Uttar Pradesh, Karnataka, Telangana, Uttarakhand, some examples which have passed through minimum wage hikes ranging from 20% to 47%."
+   },
+   {
+    "condition": "The changed definition of wages under the Labour Codes forced a one-time provision for past gratuity and leave liabilities. ₹38.8 crore was later reversed, and SIS hopes to recover the rest from clients.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The company recognized a one-time exceptional charge of INR 290 crores, associated with prior-period gratuity and leave liabilities."
+   },
+   {
+    "condition": "In the international business, it is hard to find staff with security clearances for government and defence sites. The resulting overtime lowers margins.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "And in effect, what happens is that for us to service these sites, we incur, let's say, overtime in those sites and that pulls our margin down."
+   },
+   {
+    "condition": "Under the Code on Wages, clients share liability for paying workers by the 7th of the month. Management expects this to push clients to pay SIS sooner, which could reduce receivable days.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "In fact, I see it doing the contrary, which is encouraging customers to pay earlier because now they are equally liable for payment on time."
+   }
+  ],
+  "summary": "SIS is a large, established guarding, facility-management and international security company, and little about it is truly new. The biggest change is in its industry. The Labour Codes and the state minimum wage hikes they triggered (20-47% in several states) are a strong tailwind, because SIS passes wages through at a percentage fee and should gain share from non-compliant rivals. That benefit was offset once by a ₹290 crore gratuity and leave provision. The largest business addition is the 51%-owned A P Securitas. It brings about ₹332 crore a quarter, roughly 7% of sales, but runs at a 4.2% margin that management expects to lift toward 5.5% within 12-18 months. A new Finland subsidiary for 'global workforce solutions' is the only genuinely new geography. It has not started operations, and the documents give no figures or purpose. VProtect alarm monitoring earns higher margins but, at about ₹120 crore a year, is under 1% of sales. The 10% stake built in Updater Services is described as treasury, and its strategic intent is unproven. The latest transcript filing (T1, Q2 FY27) contains only the cover letter, so the most recent management commentary available is from August 2026.",
+  "nothing_new_because": null
+ }
+}

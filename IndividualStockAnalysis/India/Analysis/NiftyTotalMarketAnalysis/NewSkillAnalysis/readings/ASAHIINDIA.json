@@ -1,0 +1,527 @@
+{
+ "symbol": "ASAHIINDIA",
+ "stamp": "b53ecb8aa8ed4cfd0c4d535496a0843b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:08:49",
+ "usage": {
+  "input": 89381,
+  "output": 11253,
+  "seconds": 89
+ },
+ "cost_usd": 0.582584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5609.0,
+   "sales_prev_ttm_cr": 4684.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1586.0,
+   "sales_growth_latest_quarter": 0.37793223284100774,
+   "opm_pct": 22.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 321
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Asahi India Glass Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512876",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — the outcome of Board meeting held on January 30, 2026.",
+    "doc_id": "106512892",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106565330",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Diversification/Disinvestment — Disinvestment",
+    "doc_id": "106565340",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106574405",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106574419",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr Takahiro Tokuda as Non- Executive Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106574776",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Resignation — Resignation of Mr Setsuya Yoshino as Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106575826",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Disruption of Operations — intimation under Regulation 30 of SEBI (LODR), Regulations, 2015",
+    "doc_id": "106608355",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Asahi India Glass Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106643194",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 27, 2026.",
+    "doc_id": "106643206",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — the declaration with respect to the unmodified opinion on Financial Results of the Company for the Fourth quarter and year ended 31st March, 2026",
+    "doc_id": "106643217",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Asahi India Glass Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726046",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 05, 2026.",
+    "doc_id": "106726056",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Re-appointment of Mr Masao Fukami as Executive Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106726060",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — convening of 41st Annual General Meeting ( AGM ) of the Company on Friday, 18th September, 2026 through Video Conferencing ( VC ) / Other Audio Visual Means ( OAVM ), and closure of Register of Members and Share Transfer Books of the Company from 12th September, 2026 to 18th September, 2026 (both days inclusive) for the purpose of Annual General Meeting and Dividend.",
+    "doc_id": "106726067",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — the Communication sent to shareholders of the Company regarding deduction of tax at source (TDS) on payment of Final Dividend for FY 2025-26.",
+    "doc_id": "106749958",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — the Communication sent to Shareholders regarding the transfer of Equity Shares and unclaimed dividend to Investor Education and Protection Fund",
+    "doc_id": "106751368",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — BRSR FY 2025-26",
+    "doc_id": "106759899",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Communication sent to Shareholders.",
+    "doc_id": "106759978",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Asahi India Glass Limited has submitted to the Exchange, the financial results for for the Quarter and Half year ended 30th September 2026",
+    "doc_id": "106841553",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Earnings Release\".",
+    "doc_id": "106842632",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Investor Presentation on unaudited financial results of the Company (Standalone and Consolidated) for the quarter and half year ended 30th September, 2026.",
+    "doc_id": "106842649",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Asahi India Glass (AIS) makes glass in India. It sells automotive glass (windshields, sidelites, backlites, sunroofs and sub-assemblies) to car and vehicle makers. It sells architectural float, coated and processed glass to builders, fabricators and architects. It sells windows, glass installation and car-glass repair directly to consumers. In FY 2025-26 revenue from operations was ₹4,982.18 crore. Auto Glass contributed ₹3,369.31 crore (about 68%, with about 80% share of Indian passenger-car glass). Architectural Glass contributed ₹1,261.95 crore (about a quarter by simple division), with about 26% share of value-added glass. Consumer Glass revenue is not stated in the documents provided.",
+  "new": [
+   {
+    "name": "Soniyana (F3) float glass plant",
+    "kind": "capacity",
+    "what": "Soniyana is AIS's third float glass plant, in Rajasthan, and the largest single investment in the company's history. It was built to supply float glass to AIS's own automotive business and so reduce imports. Total float capacity now stands at 2,150 tonnes per day. Management says FY 2025-26 was a year of absorbing and stabilising this capacity, and that returns should follow from the next year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "The report says both that it was commissioned during FY 2025-26 and that the facility commenced in the previous year; it was fully operational in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Investments made in both these plants are expected to add to the results of our overall financial performance from next year.",
+     "market": null
+    },
+    "numbers_note": "No separate capex is given for the plant. It is the main part of an investment programme of about ₹2,500 crore over FY 2022-23 to FY 2024-25. Float capacity is shown as 2,150 TPD against 2,100 TPD a year earlier. The report gives inconsistent commissioning dates.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Much of the plant's output is used inside the company for auto glass, and no separate revenue or volume is disclosed. Its contribution to the ₹5,609 crore trailing sales cannot be sized.",
+    "earnings_effect": "The plant is still in its investment phase. Management says higher depreciation, higher finance costs and the time needed to optimise new capacity hurt FY 2025-26 returns. It adds that there is usually a lag between creating capacity and earning returns on it.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In support of its self-reliance ambition, AIS built its third float glass plant in Soniyana specifically to supply the automotive segment, reflecting the Company's aim to reduce import dependence and strengthen in-house capabilities for the design, development, and commissioning of glass processing equipment and tooling."
+     },
+     {
+      "doc": "R1",
+      "quote": "Higher input inflation and operating costs coupled with complex supply chain issues, higher depreciation and finance costs following the commissioning of our major projects, competitive pressure in architectural glass, and the time required to fully optimise newly created capacity, affected our returns."
+     },
+     {
+      "doc": "R1",
+      "quote": "Investments made in both these plants are expected to add to the results of our overall financial performance from next year."
+     }
+    ],
+    "watch": "Float glass faces cheap imports and new domestic capacity, so the plant's utilisation and pricing, and therefore its return on capital, are not yet proven."
+   },
+   {
+    "name": "Green hydrogen in float glass making",
+    "kind": "technology",
+    "what": "The Soniyana plant is AIS's first facility to use green hydrogen in float glass manufacturing. Supply comes from a 20-year agreement with Inox Air for 95 tonnes a year, made by solar-powered electrolysis. The company presents this as a hedge against energy costs and a low-carbon credential with customers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commissioned at Soniyana F3 in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Volume is about 95 tonnes per year under a 20-year agreement. No cost or value is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a fuel input for the plant, not a product, so it generates no sales of its own.",
+    "earnings_effect": "Not stated in figures. The company presents it as a way to diversify energy sources against higher energy costs.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "It is AIS’s first facility to use green hydrogen in float glass manufacturing, supported by a 20-year renewable hydrogen supply agreement with Inox Air for 95 tonnes per year through solar-powered electrolysis."
+     }
+    ],
+    "watch": "The cost of green hydrogen compared with conventional fuel, and how much of the furnace energy it actually replaces, are not disclosed."
+   },
+   {
+    "name": "AIS Consumer Glass Solutions (direct-to-consumer business)",
+    "kind": "business_line",
+    "what": "In FY 2025-26 AIS merged its consumer-facing downstream businesses (ADSL, AIA and GX) into one subsidiary, AIS Consumer Glass Solutions Limited. The subsidiary sells windows (AIS Windows), glass lifestyle solutions (GlasXperts) and car-glass repair (Windshield Experts, with 151 centres in 79 cities). The chairman calls it small so far but expects exponential growth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The merger into AIS-CG took place in FY 2025-26. The underlying brands existed before.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I am extremely optimistic about exponential growth of AIS-CG.",
+     "market": "We see meaningful long-term potential in customised and engineered glass & window solutions for homes, façades and interiors."
+    },
+    "numbers_note": "No revenue for the Consumer Glass segment is stated in the documents provided. In March 2026 the subsidiary also sold its 34% stake in an associate, Under Par Sports Technologies.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or capacity is given to size it against ₹5,609 crore trailing sales. The chairman himself describes it as small.",
+    "earnings_effect": "The company says the merger was meant to rationalise expenses and enable tax and procurement efficiencies. Its profitability is not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In FY 2025-26, three of the entities within this SBU – ADSL, AIA and GX – were merged into AIS Glass Solutions Ltd, later renamed AIS Consumer Glass Solutions Limited, consolidating the Company's consumer-facing brands under a single entity to rationalise expenses and sharpen its direct-to-consumer (D2C) focus."
+     },
+     {
+      "doc": "R1",
+      "quote": "We have remained small and slow in this business with the objective to understand consumer requirements and build our B2C processes. I am extremely optimistic about exponential growth of AIS-CG."
+     }
+    ],
+    "watch": "A consumer business is a different discipline from supplying car makers, and the documents give no revenue or profit to show it is scaling."
+   },
+   {
+    "name": "Kharkhoda on-site assembly unit for Maruti Suzuki",
+    "kind": "capacity",
+    "what": "AIS has set up an assembly unit inside Maruti Suzuki's Kharkhoda campus. Glass goes directly to the car assembly line just in time, on returnable racks. This deepens its link with its largest customer relationship and cuts logistics and packaging.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built during the recent investment cycle and operating in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given for the unit.",
+    "earnings_effect": "Not stated in figures. The company cites logistics savings, no packaging and no inventory buffer.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The third float-glass plant at Soniyana, Float line cold repair at Roorkee, Phase 2 expansion at Patan, and the on-site assembly facility at Kharkhoda have added significant capacity and capability."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Kharkhoda facility offers additional ESG advantages alongside AIS’s ability to operate close to customer production lines."
+     }
+    ],
+    "watch": "The unit depends on Maruti Suzuki's Kharkhoda production volumes."
+   },
+   {
+    "name": "Auto glass capacity expansion (Patan phases, new laminated lines)",
+    "kind": "capacity",
+    "what": "AIS is adding automotive glass capacity in stages. Laminated capacity rose to 10 million+ pieces from 8.8 million, and tempered capacity to 7.6 million+ car sets from 7 million. Patan Phase 3 is under way and Phase 4 has been initiated. Further laminated lines, encapsulation, backlite and press-bend windshield capacity are planned for FY 2026-27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Ongoing. Patan Phase 2 is done, and Phases 3 and 4 started in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 169,
+     "target": "Planned capital investment of ₹43,900 lakh in FY 2026-27 will build further product and process capability",
+     "market": null
+    },
+    "numbers_note": "₹16,900 lakh (₹169 crore) was invested in FY 2025-26 expansion projects across Bawal, Chennai, Roorkee, Patan and sub-assembly sites. Planned FY 2026-27 investment is ₹43,900 lakh (₹439 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds to the existing ₹3,369 crore auto business rather than creating a separate revenue line. No incremental revenue is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Planned capital investment of ₹43,900 lakh in FY 2026-27 will build further product and process capability, including new laminated glass lines, expanded encapsulation capacity, backlite production and press-bend windshield capability."
+     },
+     {
+      "doc": "R1",
+      "quote": "AIS continued brownfield investments in Patan, Chennai, and Bawal. Patan Phase 3 is work has started, and Phase 4 implementation has been initiated."
+     }
+    ],
+    "watch": "This is incremental capacity in a business where AIS already holds about 80% share. Growth depends on vehicle volumes and on glass content per car."
+   },
+   {
+    "name": "Higher-technology auto glazing (AR-HUD, heated windshields, PDLC, illuminated sunroofs)",
+    "kind": "product",
+    "what": "AIS is developing higher-content automotive glass: augmented-reality head-up display windshields, heated windshields, switchable PDLC glass, illuminated sunroofs, PU encapsulation and frameless laminated sidelites. Management sees growth in the value of glass per vehicle, not just in vehicle numbers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Development programmes progressed in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total R&D spend was ₹696 lakh (about ₹7 crore) in FY 2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or targets are given for these products.",
+    "earnings_effect": "Not stated. Management presents premiumisation and higher value addition as a growth lever.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In the automotive segment, development programmes progressed for augmented-reality head-up display (AR HUD) windshields, heated windshields, solar control coatings, polymer-dispersed liquid crystal (PDLC) glass, illuminated sunroof solutions, PU encapsulation systems and frameless laminated sidelites."
+     }
+    ],
+    "watch": "These products are still at the development stage, with no stated customer orders or revenue."
+   },
+   {
+    "name": "Fire-rated glass",
+    "kind": "product",
+    "what": "AIS built a specialised fire-rated glass manufacturing capability during its investment cycle and is advancing its Pyrobel-T fire-resistant glass in the architectural business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built within the FY 2022-23 to FY 2024-25 investment programme. Advanced further in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "development of specialised manufacturing capabilities such as Fire-Rated Glass, and continued investment in advanced automotive glazing technologies."
+     },
+     {
+      "doc": "R1",
+      "quote": "During FY26, AIS advanced energy-efficient and high-performance glass solutions, including AIS Ecosense Spectra and AIS Pyrobel-T fire-resistant glass"
+     }
+    ],
+    "watch": "This is a niche product with no disclosed scale."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Inox Air",
+    "what": "A 20-year renewable hydrogen supply agreement for 95 tonnes per year, produced by solar-powered electrolysis, for the Soniyana F3 float plant.",
+    "opens": "Green hydrogen as a fuel in float glass making, which is new for AIS.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "It is AIS’s first facility to use green hydrogen in float glass manufacturing, supported by a 20-year renewable hydrogen supply agreement with Inox Air for 95 tonnes per year through solar-powered electrolysis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record passenger-vehicle sales and exports in FY 2025-26, which matters because AIS holds about 80% of the passenger-car glass market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Domestic passenger-vehicle sales rose by 7.9% to a record 4.64 million units, while exports increased by 17.5% to approximately 0.91 million units, also an all-time high."
+   },
+   {
+    "condition": "More glass per vehicle, and more sophisticated glass, through panoramic roofs, acoustic glass, HUD and ADAS-ready windshields.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Larger glazed areas, panoramic roofs, laminated sidelites, acoustic glazing, solar-control applications, head-up-display-compatible windshields and ADAS camera and sensor-integrated products are raising the technological content of each vehicle."
+   },
+   {
+    "condition": "Cheap float glass imports and new domestic capacity are pressuring architectural glass prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Additional domestic capacity and aggressively priced, cheaper imports from Chinese transplants in south-east Asian countries continued to exert pressure on the domestic float glass industry."
+   },
+   {
+    "condition": "A Minimum Import Price has been imposed on clear float glass imports; management calls it temporary support.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "I deeply thank the government of India for extending the much-needed temporary support to the domestic industry in the form of imposing a Minimum Import Price (MIP) on clear float glass from imports."
+   },
+   {
+    "condition": "Anti-dumping duties on clear float glass imports were recommended for a further five years after a 2026 sunset review.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "These defensive duties were recommended to continue for further five year to counter continued imports at dumped prices."
+   }
+  ],
+  "summary": "AIS is mainly an automotive glass maker that also makes architectural glass, and most of what is new is capacity from its largest-ever investment cycle rather than a new business. The cycle includes the Soniyana float plant (now 2,150 TPD total float capacity, partly to feed its own auto glass lines), the Kharkhoda on-site unit for Maruti Suzuki and the phased Patan expansion. A further ₹439 crore is planned for FY 2026-27 on laminated, encapsulation, backlite and press-bend capacity. The more genuinely new pieces are green hydrogen at Soniyana (an Inox Air supply deal), the consolidated direct-to-consumer subsidiary AIS Consumer Glass Solutions, and higher-technology auto glazing such as AR-HUD and PDLC still in development. None of these has a separately stated revenue, so their potential share of sales cannot be sized from the documents. Management says new capacity raised depreciation and finance costs and lowered FY 2025-26 returns, but expects contributions from the next year. The headline figures show the latest quarter's sales up 37.8% year on year with a 22% operating margin, and trailing sales of ₹5,609 crore against ₹4,684 crore. The documents provided give no explanation of that jump: the November 2026 filings are only cover letters, and there is no call transcript. What remains unproven is how much of the recent growth comes from the new capacity, whether the architectural business can earn returns against imports, and whether the consumer business grows beyond its current small size.",
+  "nothing_new_because": null
+ }
+}

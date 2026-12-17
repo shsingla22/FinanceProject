@@ -122,7 +122,7 @@ From the documents:
 - *call of 30 Oct 2026* — “Average yield for the period is 10.45% against the average cost of borrowing of 9.27%.”
 - *call of 30 Oct 2026* — “Obviously, we're not going to lend at the rates that you seem to be referring to, lending not for the sake of lending to DISCOMs.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 26 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 

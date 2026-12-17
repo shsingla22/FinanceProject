@@ -1,0 +1,681 @@
+{
+ "symbol": "INOXGREEN",
+ "stamp": "f41aa75384a2e8aacabf3f8c969b77ad",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:34",
+ "usage": {
+  "input": 119335,
+  "output": 13022,
+  "seconds": 104
+ },
+ "cost_usd": 0.73778,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 279.0,
+   "sales_prev_ttm_cr": 264.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 89.0,
+   "sales_growth_latest_quarter": 0.08536585365853666,
+   "opm_pct": 41.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 711
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865225",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739732",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652627",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540425",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451221",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859081",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731342",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Inox Green Energy Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444373",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "News Verification — The Exchange has sought clarification from Inox Green Energy Services Limited with respect to recent news item captioned Indias Inox Green loses grid access for 300 MW wind project as regulator backs revocation. The response from the Company is awaited.",
+    "doc_id": "106448557",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "News Verification — The Exchange has sought clarification from Inox Green Energy Services Limited with respect to recent news item captioned Indias Inox Green loses grid access for 300 MW wind project as regulator backs revocation. The response from the Company is attached.",
+    "doc_id": "106449153",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Inox Green to provide O&M services for 5 GW of renewable projects to be developed by INOXGFL Group & KP Group\".",
+    "doc_id": "106449462",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release (Revised) — a revised press release dated November 19, 2025, titled \"Press Release - Inox Green to provide O&M services for 5 GW of renewable projects to be developed by INOXGFL Group & KP Group\".",
+    "doc_id": "106449464",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "News Verification — The Exchange has sought clarification from Inox Green Energy Services Limited with respect to recent news item captioned Inox Green to Acquire Macquaries Renewable Platform Vibrant. The response from the Company is awaited.",
+    "doc_id": "106474038",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "News Verification — The Exchange has sought clarification from Inox Green Energy Services Limited with respect to recent news item captioned Inox Green to Acquire Macquaries Renewable Platform Vibrant. The response from the Company is attached.",
+    "doc_id": "106474792",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Inox Green enters into agreement with KEC for 625 MWp solar project O&M\".",
+    "doc_id": "106501620",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Financial Results",
+    "doc_id": "106533880",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mukesh Manglik as a WTD of the company w.e.f. May 19, 2026.",
+    "doc_id": "106533896",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539722",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"INOXGFL Group Companies Emerge as Successful Bidders For Wind World India s IPP and O&M Arms \".",
+    "doc_id": "106539741",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Scheme of Arrangement — Update on the Scheme of Arrangement between Inox Green Energy Services Limited and Inox Renewable Solutions Limited and their respective shareholders ( Scheme )",
+    "doc_id": "106557659",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Updates — 'Reporting Under SEBI (Prohibition Of Insider Trading) Regulations, 2015'.'.",
+    "doc_id": "106573185",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Demerger — the Certified true copy of the final order of Hon'ble NCLT, Ahmedabad Bench.",
+    "doc_id": "106603052",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Scheme of Arrangement — Scheme of Arrangement-Intimation of effective date of Scheme of Arrangement/ Demerger.",
+    "doc_id": "106608520",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Inox Green Energy Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647163",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106706663",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Scheme of Arrangement — fixation of Record Date pursuant to scheme of Arrangement.",
+    "doc_id": "106707119",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates - Receipt of NCLT Approval by the Consortium in the matter of Wind World (India) Limited",
+    "doc_id": "106714335",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates - Update on the Resolution Plan for Wind World (India) Limited",
+    "doc_id": "106722844",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Inox Green Energy Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731226",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Out come of board meeting held on 7th August, 2026",
+    "doc_id": "106731267",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Scheme of Arrangement — Intimation regarding allotment of equity shares pursuant to the Scheme of Arrangement between Inox Green Energy Services Limited and Inox Renewable Solutions Limited and their respective shareholders",
+    "doc_id": "106754817",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106791834",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106801470",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Qualified Institutional Placement — Allotment of Equity Shares to all Eligible Qualified Institutional Buyers.",
+    "doc_id": "106801496",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates on the Resolution Plan for Wind World (India) Limited and investment in Vibhav Energy Private Limited, a wholly owned subsidiary",
+    "doc_id": "106809134",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Inox Green Completes payment for the transfer of Wind World India s 4.5 GW Wind O&M Business as per the Business Transfer Agreement\".",
+    "doc_id": "106809137",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates- Allotment of Equity Shares by Vibhav Energy Private Limited, a wholly-owned subsidiary of the Company and consequential cessation of Vibhav Energy Private Limited as a wholly-owned subsidiary of the Company",
+    "doc_id": "106813318",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Inox Green Energy Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859041",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Inox Green Energy Services is a renewable-energy operations and maintenance (O&M) company and a subsidiary of turbine maker Inox Wind. It maintains wind turbines, solar plants and the shared infrastructure of renewable projects under long-term contracts of 5-20 years. As of September 2026 its stated portfolio was about 12.5 GWp: about 10.4 GW of wind and 2.1 GWp of solar. That figure counts the acquired Wind World India portfolio and a further ~2 GW investment that is not yet consolidated. In Q2 FY27 it reported revenue from operations of ₹88.8 crore and other income of ₹24.2 crore. Management says much of that other income is operating in nature, coming from value-added services. No segment split of sales is stated. Its power-evacuation (substation) business was demerged into Inox Renewable Solutions in 2026, leaving an asset-light O&M company.",
+  "new": [
+   {
+    "name": "Wind World India 4.5 GW wind O&M business (acquired)",
+    "kind": "acquisition",
+    "what": "Wind World India was insolvent, and its ~4.5 GW wind O&M business was bought out of that process (NCLT approval). The buyer was Vibhav Energy, which Inox Green owns 75% and Authum Investment owns 25%. Payment was completed on 6 October 2026, and the business is consolidated line by line from Q3 FY27. It made ₹580 crore of revenue in FY26, roughly double Inox Green's own annual sales. Its customers include Tata, ReNew, Greenko, Apraava and Hindustan Zinc.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "CoC approval 19 February 2026; NCLT approval 27 July 2026; payment completed 6 October 2026; consolidation from Q3 FY27",
+    "numbers": {
+     "revenue_cr": 580,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Current margins 'broadly 25%30% odd', which 'can go up to a 40% odd' within 'three to four quarters'; in the same call's opening remarks, 'margins to be upwards of 45%'. About ₹120 crore of additional revenue is expected in Q3 FY27.",
+     "market": null
+    },
+    "numbers_note": "Inox Green owns 75% through Vibhav, so profits will carry a 25% minority interest. Contracts carry about 5% annual price escalation. Management gave both 'up to a 40% odd' and 'upwards of 45%' as the margin target in T1. Earlier calls (T3) had said the acquired portfolios run at about 50%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "FY26 revenue of ₹580 crore compares with Inox Green's trailing four-quarter sales of ₹279 crore, so it would be about two-thirds of combined sales (580 of ~859). Management expects Q3 FY27 revenue to roughly double from Q2's ₹113 crore of total income.",
+    "earnings_effect": "Margins are stated at 25-30% today, below the ~50% Inox Green cites for its own wind O&M. They are targeted to rise to 40-45%+ through cost cuts, especially salaries, and through value-added services. Profit will carry a 25% minority interest.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Wind World did an annual revenue of INR580 crores in FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of Wind World, the margins which we expect currently is in the range of broadly 25%30% odd. With the value additions which we will do, that margins can go up to a 40% odd."
+     },
+     {
+      "doc": "F030",
+      "quote": "Consequent to the aforesaid allotments, the Company’s shareholding in Vibhav stands at 75% and the shareholding of Authum in Vibhav stands at 25%."
+     }
+    ],
+    "watch": "The margin uplift is still a plan, the target itself was stated inconsistently (40% vs 45%+), and the integration of an insolvent company's workforce and contracts is unproven."
+   },
+   {
+    "name": "Second ~2 GW wind O&M portfolio (pending acquisition)",
+    "kind": "acquisition",
+    "what": "Inox Green has invested to acquire a further ~2 GW wind O&M portfolio, which the documents call 'the other investment'. Completion is expected by March 2027, subject to NCLT and other regulatory approvals, with consolidation by Q4 FY27. Until then, only part of its earnings shows up in other income.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Investment made in FY26; completion expected by March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Earlier guidance, which includes both acquisitions: 'we maintain our FY27 EBITDA guidance to be upwards of INR600 crores' (T3), clarified in T2 as an annualised run rate from Q3/Q4. T1 does not restate it.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for this portfolio. In T3, management attributed about ₹40 crore of Q4 FY26 other income to the two acquisitions combined.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states its own wind portfolio earns ₹9-10 lakh per MW and says the acquired portfolios earn 'substantially higher'. 2,000 MW at ₹9 lakh is at least ₹180 crore, roughly 15-20% of a combined base near ₹1,000 crore. This is an inference from stated per-MW figures; no revenue for this portfolio is stated.",
+    "earnings_effect": "Management says the acquired portfolios run at about 50% EBITDA margin (T3) and will raise consolidated EBITDA further.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This includes the 4.5 GW Wind World India O&M portfolio, and additionally, approximately 2 GW wind O&M portfolio investment expected to be completed by March 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "The other investment is also expected to be consolidated post the receipt of regulatory approvals by Q4 FY27."
+     }
+    ],
+    "watch": "Completion depends on NCLT and regulatory approvals that have already slipped. The Wind World deal was expected in Q1 and closed in Q3."
+   },
+   {
+    "name": "Value-added services: turbine overhaul and life extension",
+    "kind": "product",
+    "what": "Inox Green now bills separately for turbine overhauls and for life-extension packages that aim to stretch turbines from 25 to up to 35 years. Management says this work was earlier done without separate billing. The revenue is booked in other income. Management plans to offer these services across the older Wind World fleet.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as 'recently' successful in the Q3 FY26 call (February 2026); separate billing 'from this year onwards' (T2)",
+    "numbers": {
+     "revenue_cr": 14,
+     "revenue_period": "Q2 FY27 (approximate)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹14 crore is Q2 FY27 other income of ₹24 crore less the roughly ₹10 crore management attributes to treasury. In T3, management put Q4 FY26 value-added services at about ₹10 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹14 crore a quarter is roughly ₹56 crore a year, against combined sales of about ₹860 crore once Wind World is included. Extending the services to the 4.5 GW Wind World fleet could keep it in this range; no target is stated.",
+    "earnings_effect": "Management names value-added services as a main lever for raising margins, including at Wind World.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also seeing good traction in value-added services, particularly wind turbine overhauling and life extension solutions."
+     },
+     {
+      "doc": "T1",
+      "quote": "That treasury amount would be somewhere around INR10 odd crores, and the balance is towards the value addition services."
+     }
+    ],
+    "watch": "Revenue is lumpy and is reported inside other income, so its size and growth are hard to verify."
+   },
+   {
+    "name": "Multi-brand O&M (I-Fox acquisition)",
+    "kind": "business_line",
+    "what": "Inox Green says it acquired I-Fox and is moving into servicing turbines made by other manufacturers, including 'one of the largest OEM'. It reports a first order from group company Inox Clean and says this will show in Q3/Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Disclosed in the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for I-Fox or for the multi-brand orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or capacity for multi-brand O&M.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "You know that we have acquired I-Fox, and we have a lot of multi-brand opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are getting into one of the largest OEM, which is there, and we have started getting an order from an Inox Clean itself."
+     }
+    ],
+    "watch": "Management elsewhere argues that only the original manufacturer can properly service its turbines, which sits awkwardly with servicing other brands. The first order is from a group company."
+   },
+   {
+    "name": "Repowering of old wind sites",
+    "kind": "business_line",
+    "what": "Management plans to offer end-to-end repowering: replacing old turbines on aged sites, many of them in the Wind World fleet, with Inox Wind turbines, backed by engineering and regulatory studies. It points to supportive policy moves.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed in the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Also some very, very good policy initiatives which are happening on the repowering front."
+     },
+     {
+      "doc": "T1",
+      "quote": "That Inox Wind turbines or Inox Solar modules will be used because we are not a land developer. We will give a comprehensive solution."
+     }
+    ],
+    "watch": "No contract, pilot or revenue has been disclosed, and much of the value may accrue to Inox Wind rather than Inox Green."
+   },
+   {
+    "name": "Group IPP (Inox Clean) and KP Group as captive portfolio sources",
+    "kind": "customer_class",
+    "what": "Group company Inox Clean plans 3 GW+ of renewable capacity a year, 20-30% of it wind, and management says all of its O&M comes to Inox Green. A November 2025 MoU between INOXGFL Group and KP Group covers O&M for 5 GW of jointly developed projects. Solar O&M is now limited to hybrid projects and Inox Clean projects; third-party solar is being dropped.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "KP Group MoU November 2025; Inox Clean solar projects added during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Inox Clean: '3 GW plus capacity of IPP portfolio every year' (T2); KP Group MoU: 5 GW",
+     "market": null
+    },
+    "numbers_note": "No rupee values are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity targets are stated but no revenue. Per-MW figures differ sharply: about ₹2 lakh per MW for solar against ₹8-10 lakh for wind.",
+    "earnings_effect": "Wind O&M is cited at about 50% margin; solar at 15-20%, which management called not commercially sensible outside group and hybrid work.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The entire portfolio for O&M comes to Green and the entire EPC that were to be done would come to RESCO."
+     },
+     {
+      "doc": "F004",
+      "quote": "Inox Green to provide O&M services for wind turbines and solar modules for 5 GW renewable projects to be developed under MoU between INOXGFL Group & KP Group"
+     }
+    ],
+    "watch": "This growth depends on related parties and MoUs. O&M only starts after commissioning, which lags turbine supply, and Inox Clean's capacity plans are unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-19",
+    "what": "MoU under which Inox Green would provide O&M for 5 GW of wind and solar projects to be jointly developed by INOXGFL Group and KP Group",
+    "customer": "KP Group (KP Energy, KPI Green) with INOXGFL Group companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Inox Green to provide O&M services for wind turbines and solar modules for 5 GW renewable projects to be developed under MoU between INOXGFL Group & KP Group"
+   },
+   {
+    "date": "2026-01-20",
+    "what": "Letter of award for O&M of a 625 MWp solar project at Bhadla, Rajasthan. Management later said it is dropping solar contracts that miss its margin criteria; whether this one continues is not stated.",
+    "customer": "KEC International",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "the Company has been awarded LoA from KEC International Ltd. (KEC) to provide O&M services for the 625 MWp solar project at Bhadla, Rajasthan."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "First multi-brand O&M order",
+    "customer": "Inox Clean",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So, we are getting into one of the largest OEM, which is there, and we have started getting an order from an Inox Clean itself."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-06",
+    "kind": "acquisition",
+    "with": "Wind World (India) Limited, via the resolution plan of the Inox Neo Energies and Authum consortium",
+    "what": "Purchase of Wind World's 4.5 GW wind O&M business through a business transfer agreement",
+    "opens": "Roughly triples the revenue base, adding ₹580 crore of FY26 revenue and a marquee client list",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Inox Green has completed the payment for the transfer of Wind World India’s 4.5 GW Wind O&M business through an NCLT process"
+   },
+   {
+    "date": "2026-10-09",
+    "kind": "joint_venture",
+    "with": "Authum Investment & Infrastructure Limited",
+    "what": "Authum holds 25% of Vibhav Energy, the subsidiary that owns the Wind World O&M business; Inox Green holds 75%. ₹150 crore of inter-corporate deposits were converted to equity: ₹50 crore from Inox Green and ₹100 crore from Authum.",
+    "opens": "Co-funding of the Wind World acquisition, in exchange for a minority share of its profits",
+    "value_cr": 150,
+    "doc": "F030",
+    "quote": "Consequent to the aforesaid allotments, the Company’s shareholding in Vibhav stands at 75% and the shareholding of Authum in Vibhav stands at 25%."
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "mou",
+    "with": "KP Group (KP Energy, KPI Green)",
+    "what": "Inox Wind and KP Energy to jointly develop 2.5 GW of wind projects; Inox Solar and KPI Green to develop 2.5 GW of solar; Inox Green to provide the O&M",
+    "opens": "A pipeline of up to 5 GW of O&M contracts",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "Inox Green to provide O&M services for wind turbines and solar modules for 5 GW renewable projects to be developed under MoU between INOXGFL Group & KP Group"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "I-Fox",
+    "what": "Acquisition mentioned in the Q2 FY27 call; terms not disclosed",
+    "opens": "Multi-brand O&M, i.e. servicing turbines made by other manufacturers",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "You know that we have acquired I-Fox, and we have a lot of multi-brand opportunities."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Unnamed second wind O&M company (~2 GW)",
+    "what": "Investment made; completion expected by March 2027, subject to NCLT and regulatory approvals",
+    "opens": "About 2 GW of additional wind O&M portfolio",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This includes the 4.5 GW Wind World India O&M portfolio, and additionally, approximately 2 GW wind O&M portfolio investment expected to be completed by March 2027."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Wind capacity additions are rising toward 8-10 GW a year, which grows the base of turbines needing O&M",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We believe India is entering a structurally stronger growth phase for wind energy, with annual additions potentially reaching 8 gigawatt to 10 gigawatt for the near to medium term."
+   },
+   {
+    "condition": "Tenders are shifting toward round-the-clock, firm and hybrid renewable power, which favours wind",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The nature of renewable energy procurement is evolving favorably for wind, with increasing emphasis on round-the-clock renewable energy, firm and dispatchable renewable energy and hybrid projects."
+   },
+   {
+    "condition": "Policy moves supporting the repowering of old wind sites",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Also some very, very good policy initiatives which are happening on the repowering front."
+   },
+   {
+    "condition": "Solar O&M earns far less per MW than wind, so the company is shrinking its third-party solar portfolio",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now, as you know, solar really makes INR20,000-INR30,000 a megawatt as opposed to the profitability of wind, which may be north of INR5 lakh, INR6 lakh a megawatt, right?"
+   },
+   {
+    "condition": "Few acquisition targets remain after consolidation of the bankrupt wind manufacturers",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "I don't think there are so many acquisition opportunities, obviously, in India."
+   }
+  ],
+  "summary": "The main new thing is scale. Inox Green has completed the purchase, through a 75%-owned subsidiary, of Wind World India's 4.5 GW wind O&M business. That business had ₹580 crore of FY26 revenue, about twice Inox Green's own trailing sales of ₹279 crore, and is consolidated from Q3 FY27. Management expects Q3 revenue to roughly double. A second ~2 GW acquisition is pending approval for March 2027, and the earlier guidance (T3) was FY27 EBITDA run-rate above ₹600 crore, which the latest call (T1) did not restate. Smaller new threads are:\n- billed overhaul and life-extension services, now about ₹14 crore a quarter;\n- a move into multi-brand O&M through the I-Fox acquisition;\n- planned repowering offerings;\n- a captive pipeline from group IPP Inox Clean and a 5 GW KP Group MoU.\n\nOn earnings, Wind World currently earns 25-30% margins, below Inox Green's stated ~50% wind margin. Its contribution therefore depends on promised cost cuts to 40-45%+ within three to four quarters, and 25% of its profit belongs to Authum. What changed in T1 is that third-party solar O&M is being dropped, which cut the portfolio from 13.3 to 12.5 GWp. The margin uplift, the timing of the second acquisition, and how much growth comes from related parties all remain unproven.",
+  "nothing_new_because": null
+ }
+}

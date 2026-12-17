@@ -1,0 +1,696 @@
+{
+ "symbol": "GSFC",
+ "stamp": "fd46d3d33d21a5d62fe23fba5eede6cf",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:44",
+ "usage": {
+  "input": 67105,
+  "output": 10493,
+  "seconds": 85
+ },
+ "cost_usd": 0.47828000000000004,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 13898.0,
+   "sales_prev_ttm_cr": 10107.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4741.0,
+   "sales_growth_latest_quarter": 0.48760589896454354,
+   "opm_pct": 3.0,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 752
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852513",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748404",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643629",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538094",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448680",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Gujarat State Fertilizers & Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437792",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \" media release giving highlights of the financial results, both standalone and consolidated, for the quarter and half year ended 30th September, 2025; and Investor Presentation for the conference call.\".",
+    "doc_id": "106438017",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106438020",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Resignation — Resignation of Mr S J Haider as Non- Executive Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106485262",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106486693",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Gujarat State Fertilizers & Chemicals Limited has informed about appointment of Managing Director by Nomination & Remuneration Committee",
+    "doc_id": "106488852",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106489970",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr. Ashwani Kumar, IAS as Non- Executive Director of the company w.e.f. January 28, 2026.",
+    "doc_id": "106509484",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511481",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513321",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Gujarat State Fertilizers & Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526528",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526555",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Media release and investor presentation for quarter and nine months ended 31/12/2025\".",
+    "doc_id": "106526684",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106565914",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'change in SMP'.",
+    "doc_id": "106575977",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106602804",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106604214",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632969",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Gujarat State Fertilizers & Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635755",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"we are enclosing media release giving highlights of the financial results, both standalone and consolidated, for the quarter and year ended 31st March, 2026; and Investor Presentation for the conference call scheduled on 25th May, 2026 at 03:30 P.M\".",
+    "doc_id": "106635789",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106647321",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Intimation regarding Second 100 Days Campaign Saksham Niveshak '.",
+    "doc_id": "106649175",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106677877",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Gujarat State Fertilizers & Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739328",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — re-appointment of cost auditors for FY 26-27",
+    "doc_id": "106739375",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"enclosing media release giving highlights of the financial results, both standalone and consolidated, for the quarter ended 30th June, 2026\".",
+    "doc_id": "106739421",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates for date of AGM, book closure, record date and dividend payment date",
+    "doc_id": "106761362",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates regarding cut-off date for e-voting at 64th AGM",
+    "doc_id": "106761364",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106762445",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — pls find the BRSR Report for FY 2025-26",
+    "doc_id": "106770292",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106788628",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"press release regarding launch of new products\".",
+    "doc_id": "106789070",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106816440",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817009",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Gujarat State Fertilizers & Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840180",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates - media release and investor presentation",
+    "doc_id": "106840283",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840291",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106874311",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat State Fertilizers & Chemicals makes and trades fertilizers for Indian farmers. Its fertilizers include urea, DAP, ammonium phosphate sulphate (APS), ammonium sulphate and NPK grades, made at its Vadodara (Fertilizer Nagar) and Sikka (Jamnagar) units, with imported DAP and other grades traded on top. It also runs an Industrial Products segment that sells caprolactam, nylon, melamine, HX Crystal, technical grade urea, anone and traded ammonia to industrial customers. In Q1 FY27 fertilizer sales were ₹2,947 crore and Industrial Products sales ₹635 crore, out of ₹3,581 crore, so fertilizers were about 82% and Industrial Products about 18% (our arithmetic). Fertilizer profit depends heavily on government subsidy: the CFO said that if the subsidy goes, there is no margin in any of the fertilizers.",
+  "new": [
+   {
+    "name": "Phosphoric acid and sulphuric acid plant at Sikka",
+    "kind": "capacity",
+    "what": "The Board approved a 600 MTPD phosphoric acid plant and a 1,800 MTPD sulphuric acid plant at the Sikka unit on 13 October 2026. The company says it has financed the project at about ₹3,000 crore and recently awarded the EPC contract. Today Sikka imports all its phosphoric acid and ammonia, so the plant makes the company make, for the first time, part of a raw material whose price has been very volatile.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Tender stage in August 2026 (T2); Board approval 13 October 2026 (F033); EPC contract awarded by November 2026 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "50% of the requirement will be met from the captive consumption; completion in 30 to 33 months",
+     "market": null
+    },
+    "numbers_note": "The plant is for in-house consumption, so it adds to margin rather than to reported sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The output will be used inside the company to replace purchased phosphoric and sulphuric acid. The documents give no sales figure for it, only a ₹3,000 crore cost and a 50% captive share of DAP/NPK requirement.",
+    "earnings_effect": "Management says making the acid in-house currently gives about a 20% margin advantage over buying it. It also expects better capacity use at Sikka. The project is in its investment phase until about 2029.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "The project features a planned capacity of 600 MTPD Phosphoric Acid (PA) and 1,800 MTPD Sulphuric Acid (SA) plant along with associated offsite and utilities at Sikka Unit."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we have financed this project at around INR3,000 crores and awarded the EPC contract recently."
+     },
+     {
+      "doc": "T1",
+      "quote": "But presently, we see that it has a comfortable 20% margin if we go by the PA production route rather than the purchasing of phosphoric acid and sulfuric acid."
+     }
+    ],
+    "watch": "The benefit depends on rock phosphate and sulphur prices at start-up, and the CFO said suppliers will not fix rock prices in long-term contracts."
+   },
+   {
+    "name": "Sulphuric Acid-V plant at Vadodara",
+    "kind": "capacity",
+    "what": "A 600 MTPD sulphuric acid plant (about 2 lakh tonnes a year) began commercial production on 7 January 2026. It supplies acid for ammonium sulphate and APS, and its steam replaces gas-fired boiler steam. It was commissioned just as sulphuric acid and sulphur prices rose sharply.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Commercial production from 7 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "near about Rs. 100 crores per annum advances available; payback in 2-3 years",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore a year is management's estimate of cost savings, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant is captive and is not meant to sell acid in the market, so it adds no reported sales. The stated benefit is about ₹100 crore a year of savings.",
+    "earnings_effect": "Management says it saves about ₹100 crore a year through cheaper acid and lower natural gas use for steam. This partly cushions higher sulphur and acid prices.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The installed daily capacity of manufacturing is 600 MTPD of Sulphuric Acid."
+     },
+     {
+      "doc": "T4",
+      "quote": "I think it is near about Rs. 100 crores per annum advances available by commissioning of this project."
+     }
+    ],
+    "watch": "The plant still needs sulphur, which rose 327% year on year in Q2 FY27, so the saving shrinks as sulphur costs rise."
+   },
+   {
+    "name": "Sikka C-Train converted for APS production",
+    "kind": "capacity",
+    "what": "The DAP train at Sikka was modified so it can make ammonium phosphate sulphate (APS) instead of DAP, depending on market demand. It was commissioned on 23 October 2026 with 1,200 MTPD of APS capability. This gives the company flexibility to switch its product mix at Sikka.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned 23 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "This is a swing between products on the same line, not extra total capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The line switches between DAP and APS, so it does not add volume. The documents give no revenue or margin figure for it.",
+    "earnings_effect": "Not stated. In August the CFO said APS and NPK production at Sikka depends on getting sulphur at a reasonable price.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "C-Train modification for 1,200 metric ton per day APS production in place of DAP as per market requirement at Sikka unit was commissioned on 23rd October '26."
+     }
+    ],
+    "watch": "The project slipped from the July-August date given in May to October, and APS economics remain hurt by high sulphur prices."
+   },
+   {
+    "name": "HX Crystal",
+    "kind": "product",
+    "what": "HX Crystal is a chemical developed by the company's own R&D. It is made by diverting an intermediate from the caprolactam chain. Two plants with 9,000 tonnes a year of combined capacity run at full capacity, and the company says it is the only producer in India. Management repeatedly named it a main driver of the Industrial Products turnaround.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The new plant had started production by November 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the company says it is the only producer in India"
+    },
+    "numbers_note": "Capacity is 9,000 tonnes a year. Management declined to share pricing or revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plants already run at full capacity and no expansion is stated. No revenue figure is given.",
+    "earnings_effect": "Margins are better than on caprolactam, and it helped turn the Industrial Products segment from a ₹17 crore loss to a ₹54 crore profit in Q2 FY26.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So that new plant has started the production, and we are getting a good margin on that."
+     },
+     {
+      "doc": "T5",
+      "quote": "Capacity is 9,000 metric ton per annum. We are having two plants, HX Crystal 1 and HX Crystal 2."
+     },
+     {
+      "doc": "T4",
+      "quote": "No, HX Crystal, the contribution is better, margins are better than the Caprolactam."
+     }
+    ],
+    "watch": "Growth is capped by 9,000 tonnes of capacity, and T1 notes subdued domestic HX demand, with exports expected to take up the slack."
+   },
+   {
+    "name": "SARDAR crop protection chemicals",
+    "kind": "product",
+    "what": "On 23 September 2026 the company launched seven crop protection chemical products under its SARDAR brand for the domestic market. This takes it into a farm input category beyond fertilizers, sold to the same farmers. No sales, margin or investment figures are given.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "23 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filings name the products and the category only. They give no revenue, capacity or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "the launch of new products under the SARDAR brand in the Crop Protection Chemicals category by the Company."
+     }
+    ],
+    "watch": "The launch was not mentioned on the November call, so how much the company is committing to this category is unknown."
+   },
+   {
+    "name": "Planned Dahej integrated chemical and fertilizer complex",
+    "kind": "business_line",
+    "what": "The company has bought land at Dahej as large as its Vadodara complex. It plans an integrated site there for new industrial products and some fertilizers, based on a BCG 10-year growth roadmap. Management said the Board approved projects in August 2026 but would disclose them only after technology tie-ups and financial models are final.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquisition stated in February 2026 (T4); Board approval mentioned in August 2026 (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, cost, capacity or timeline have been disclosed.",
+    "earnings_effect": "Management said in August that it would be a big impact for growth and profitability, without figures.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, we have already acquired the land at Dahej. So, any further facilities of IP products will be put in there."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is both mixed because in Dahej, we have acquired as big land as in the Fertilizer Nagar, Baroda unit."
+     }
+    ],
+    "watch": "The CFO said in August he would disclose more 'in the next quarter', but the November call gave no Dahej details."
+   },
+   {
+    "name": "Ammonia trading under long-term contracts",
+    "kind": "product",
+    "what": "The company imports ammonia through its own jetty and storage at Sikka. It resells part of each shipment to industrial buyers on long-term contracts priced at import cost plus a fixed margin. Management named it a leading driver of the Industrial Products turnaround in FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as an established activity by November 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to give its profit contribution, calling it price sensitive.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue figure is given.",
+    "earnings_effect": "Management describes a fixed margin over import price that is protected from ammonia price swings. Demand dipped in Q3 FY26 when ammonia prices were high.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Yes, yes. This is long-term contract actually. So whatever import price is there, I have narrated earlier with some delta, we are providing ammonia to the corporate."
+     }
+    ],
+    "watch": "Smaller buyers cut purchases when ammonia prices rose, so volumes are not secure."
+   },
+   {
+    "name": "Melamine and chemical exports",
+    "kind": "geography",
+    "what": "The company shifted melamine sales toward exports, where it says it gets at least 20% higher prices than in India. Management expects India's FTA with the European Union and US tariff concessions to help exports of melamine, caprolactam and HX Crystal. However, melamine production and sales were virtually nil in Q1 FY27 because of high gas costs and cheap Chinese imports.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Export push described in November 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export revenue figures are given.",
+    "earnings_effect": "Export prices are at least 20% higher than domestic prices, which management said lifted Industrial Products margins.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So we have increased the export side of the melamine. So we are realizing at least 20% higher sales price by exporting the melamine."
+     }
+    ],
+    "watch": "Melamine output nearly stopped in Q1 FY27, and the company is still waiting on its request for anti-dumping protection."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Raw material prices have surged: sulphur up 327% and natural gas up 62% year on year in Q2 FY27, cutting fertilizer segment EBIT from ₹224 crore to ₹17 crore",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "However, sharp increases in key raw material costs, particularly sulfur by 327%, natural gas by 62%, significantly impacted margins, compressing EBIT of the Fertilizer segment to INR17 crores only compared with INR224 crores in quarter 2 '26."
+   },
+   {
+    "condition": "The government's DAP special package compensates for international price swings and allows a margin of about 4%; it drove most of the 49% sales growth",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The growth was primarily driven by the higher DAP realization, with DAP revenue increasing by INR1,659 crores, supported by the government's DAP special package to compensate for international price variations."
+   },
+   {
+    "condition": "A weak monsoon, low reservoirs and the highest fertilizer inventories in three years are expected to curb rabi demand and increase competition",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The subdued southwest monsoon and lower reservoir levels, especially in the Southern India, are likely to constrain fertilizer demand."
+   },
+   {
+    "condition": "The caprolactam-benzene spread widened sharply, though management expects it to moderate in Q3 FY27",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The capro-benzene spread improved significantly from USD 512 per metric ton to USD 849 per metric ton."
+   },
+   {
+    "condition": "Cheap Chinese melamine imports, combined with higher gas costs, have made domestic melamine production unviable",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "that melamine production cost is not met because a lot of Chinese cheap imports are available in India."
+   }
+  ],
+  "summary": "Most of what is new at GSFC is backward integration and product-mix flexibility, not new businesses that add sales. The largest new item is a ₹3,000 crore phosphoric and sulphuric acid plant at Sikka, with the EPC contract awarded and completion due in 30-33 months; it will supply about half of the company's own acid needs, and management cites a roughly 20% margin advantage over buying the acid. The Sulphuric Acid-V plant (since January 2026, about ₹100 crore a year in savings) and the Sikka DAP/APS switch line (since October 2026) are already running. Smaller new items are the in-house HX Crystal product, now running at its full 9,000 tonnes a year, a SARDAR crop protection range launched in September 2026, ammonia trading and melamine exports; none has disclosed revenue, so their potential share of sales cannot be sized. The 49% sales jump in the latest quarter came from DAP prices under a government special package, not from anything new. Meanwhile sulphur and gas costs shrank the operating margin to 3%. Still unproven: the new NBS subsidy rates from 1 October, which management calls decisive for H2 margins; the undisclosed Dahej complex; and whether the Sikka plant pays off at future rock phosphate and sulphur prices.",
+  "nothing_new_because": null
+ }
+}

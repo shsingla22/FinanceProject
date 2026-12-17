@@ -1,0 +1,803 @@
+{
+ "symbol": "ROSSTECH",
+ "stamp": "36b982ef4b1209b431c1fc7916c15b07",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:44",
+ "usage": {
+  "input": 99675,
+  "output": 15781,
+  "seconds": 124
+ },
+ "cost_usd": 0.7143200000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 612.16,
+   "sales_prev_ttm_cr": 376.8,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 185.7,
+   "sales_growth_latest_quarter": 0.47486299737908033,
+   "opm_pct": 13.77,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 812
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856008",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106621995",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523016",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444557",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850170",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106714128",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Fund raise\".",
+    "doc_id": "106434190",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435686",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Rossell Techsys Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435699",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates - Capacity addition",
+    "doc_id": "106436291",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press release on Q2 results\".",
+    "doc_id": "106436839",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Rossell Techsys Recognized as Outstanding Supplier by Lockheed Martin\".",
+    "doc_id": "106443634",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Non deal roadshow '.",
+    "doc_id": "106447100",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'outcome of meetings'.",
+    "doc_id": "106453738",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — clarification on recent price and volume movement",
+    "doc_id": "106455710",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Rossell Techsys Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517453",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106517456",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press release on Financial Results\".",
+    "doc_id": "106519264",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"News Article by \"The Week\" Magazine - Senthil Balasubramanian - CEO - Rossell Techsys Limited\".",
+    "doc_id": "106575302",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"An article published by the Deccan Herald\".",
+    "doc_id": "106600817",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Receipt of order'.",
+    "doc_id": "106611836",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Rossell Techsys Limited has submitted to the Exchange, the financial results and Dividend for the period ended March 31, 2026.",
+    "doc_id": "106617184",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Capacity addition — Capacity addition - Lease of new facility",
+    "doc_id": "106617500",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press release on Q4 results\".",
+    "doc_id": "106619940",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 24, 2026, titled \"Rossell pins growth hopes on semiconductor ramp-up, adds US customers\".",
+    "doc_id": "106638864",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Addition in Promoter / Promoter group by way of gift of shares",
+    "doc_id": "106666311",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Rossell Techsys Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713343",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — re-appointment of Mr. Arvind Ghei & Mrs. Shobhana Joshi as Independent Directors of the company subject to approval of shareholders at the ensuing Annual General Meeting",
+    "doc_id": "106714895",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release by TOI dated July 29, 2026, titled How Aerospace Made India a Precision Engineering & Manufacturing Powerhouse , featuring an interview with Mr. Senthil Balasubramanian, Chief Executive Officer of Rossell Techsys Limited,\".",
+    "doc_id": "106715112",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Financial results for the quarter ended 30 June 2026\".",
+    "doc_id": "106716622",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Block Deal Transaction undertaken by Members of the Promoter Group",
+    "doc_id": "106719694",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Receipt of orders in ordinary course of business",
+    "doc_id": "106731950",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 18, 2026, regarding issue of up to 25,72,898 equity shares of the Company to the Proposed Investors (Non-Promoter Category) on a preferential basis, subject to the necessary approvals.",
+    "doc_id": "106784198",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106784210",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Disclosure of material issue — Rossell Techsys Limited has informed regarding ADDITIONAL INFORMATION IN RELATION TO THE PROPOSED PREFERENTIAL ISSUE",
+    "doc_id": "106829018",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Rossell Techsys Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849948",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of order.",
+    "doc_id": "106867235",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of orders.",
+    "doc_id": "106867259",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Bagging/Receiving of orders/contracts — receipt of order from an overseas customer in the Semiconductor segment",
+    "doc_id": "106884067",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rossell Techsys makes electrical wire harnesses, interconnect systems, electrical panel assemblies, electronic systems and automatic test equipment for global aerospace and defence OEMs such as Boeing and Lockheed Martin. In the last two years it has also started supplying harnesses for semiconductor-equipment makers and space/satellite programs. About 98% of revenue is exported, roughly 80% of it to North America. Aerospace and defence has historically been about 93% of revenue. In H1 FY27, about ₹130-140 crore of the ₹345 crore revenue (roughly 40%) came from non-aerospace-and-defence work, mainly semiconductor and space. Boeing was expected to be about 40% of FY26 revenue.",
+  "new": [
+   {
+    "name": "Semiconductor equipment wire harnesses",
+    "kind": "business_line",
+    "what": "Rossell builds wire harnesses for the tools that make and process semiconductor wafers. It qualified its first global semiconductor-equipment customer in FY26 and onboarded a second leading global OEM during FY27. In August 2026 the new customer placed its first order, followed in December 2026 by an order of over US$6.7 million. Management calls this one of the company's key growth drivers and expects semiconductor revenue to pick up sharply in Q3 and Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Volumes ramped after customer qualification in Q2 FY26; the second customer was onboarded in Q1-Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "Q3 FY26 (first quarter after qualification)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 57,
+     "capex_cr": null,
+     "target": "Space and semiconductor together: '300% to 400% growth' in FY27. Semiconductor alone: 'up to even US$200 million in three years or four years from now'",
+     "market": "Management describes it only as 'huge'; no figure is given"
+    },
+    "numbers_note": "Semiconductor revenue is not reported separately. Space plus semiconductor was about ₹100 crore in FY26 and about ₹140 crore in H1 FY27. The order value converts US$6.7 million at 85 ₹/US$ (about ₹57 crore). The US$200 million target equals about ₹1,700 crore at 85.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Non-aerospace-and-defence work (semiconductor plus space) is already about ₹140 crore of ₹345 crore H1 FY27 sales (about 40%), and management expects a 50/50 split by the end of FY27. The stated US$200 million (about ₹1,700 crore) semiconductor target is far larger than trailing sales of ₹612 crore.",
+    "earnings_effect": "Management says margins are in line with the rest of the business, at 17-22% EBITDA, helped by automation. However, material cost is higher than in defence, which has pushed gross margin down. Qualification (first-article inspection) work weighed on margins during the ramp.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I did mention earlier on the INR345 crores revenue that we've achieved over the first six months, approximately INR140 crores is non-aerospace and defense."
+     },
+     {
+      "doc": "T1",
+      "quote": "another customer on board, so now we are dealing with two very large respected multinational companies in the semicon domain."
+     },
+     {
+      "doc": "T2",
+      "quote": "the target is we can do up to even US$200 million in three years or four years from now."
+     }
+    ],
+    "watch": "Revenue rests on two customers whose orders are short-cycle and do not build a long backlog, and the higher material content could keep gross margins below the defence business."
+   },
+   {
+    "name": "Space and satellite wire harnesses",
+    "kind": "business_line",
+    "what": "Rossell supplies harnesses for satellite programs, with Amazon named as its space customer. In FY26 it moved from qualification to volume production and won a multi-year space contract of about ₹400 crore. In November 2026 it disclosed a further repeat order of over ₹50 crore from a major overseas space customer.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Qualification in FY26; first large production batches were delivered before the end of FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 400,
+     "capex_cr": null,
+     "target": "Space and semiconductor together: 'close to a 300% to 400% growth on our revenue from the previous year'",
+     "market": null
+    },
+    "numbers_note": "Space revenue is not reported separately from semiconductor; the two together were about ₹100 crore in FY26 and about ₹140 crore in H1 FY27. The ₹400 crore is a multi-year contract with no stated duration.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A ₹400 crore multi-year contract plus a ₹50 crore+ repeat order, set against trailing sales of ₹612 crore. Space and semiconductor together are already about 40% of H1 FY27 sales.",
+    "earnings_effect": "Management says margins are similar to the core business at 17-22%. Material cost is higher than in defence, and qualification costs depressed margins during entry.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The company secured a landmark multi-year space contract valued at approximately INR400 crores"
+     },
+     {
+      "doc": "F032",
+      "quote": "the Company has received an order from one of its major overseas customers from space & satellite segment amounting to over INR 50 cr."
+     },
+     {
+      "doc": "T2",
+      "quote": "Today we're not dealing with Blue Origin; we're dealing with Amazon for all our space requirements."
+     }
+    ],
+    "watch": "The business depends on very few space customers (management says only two or three companies matter), and orders are short-cycle rather than long-term."
+   },
+   {
+    "name": "Boeing T-7 program ramp-up",
+    "kind": "order",
+    "what": "Rossell holds strategic agreements of close to US$200 million with Boeing for wire harnesses and panels on the T-7 platform. The program was delayed by design changes. Deliveries have started, and management said in May 2026 that the ramp-up would come in the later part of FY27 and then grow for five to seven years.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "The agreement was signed 'a couple of years ago'; deliveries have started and the ramp-up is expected in late FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1700,
+     "capex_cr": null,
+     "target": "'consistently growing for the next five to seven years'",
+     "market": null
+    },
+    "numbers_note": "US$200 million converted at 85 ₹/US$ (no rate is given in the documents). This is a strategic agreement, not firm purchase orders; POs are placed 6-12 months before delivery.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹1,700 crore spread over five to seven years implies roughly ₹240-340 crore a year at full run-rate, against trailing sales of ₹612 crore that are themselves growing.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Yes, so we have strategic agreements of close to USD $200 million on the T-7 already."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, it will ramp up from later part of this year."
+     },
+     {
+      "doc": "T4",
+      "quote": "There have been a few delays on that program, but once the numbers go up, then like you said, our revenues will also go up."
+     }
+    ],
+    "watch": "The program has already slipped once, and strategic agreements turn into revenue only as Boeing's build rates rise."
+   },
+   {
+    "name": "New leased Aerospace Park facility",
+    "kind": "capacity",
+    "what": "Rossell leased a facility near its Bengaluru plant: about 140,000 sq ft, with an option to expand to 210,000 sq ft. Space and semiconductor programs will move there. This replaces the earlier plan to build 150,000 sq ft for ₹70 crore. The facility was inaugurated during Q2 FY27 and is expected to start operations early in Q4 FY27, later than the 1 April 2026 lease date first mentioned.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Decision disclosed in May 2026; the facility was inaugurated in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "'expected to deliver revenue levels comparable to our existing facility'",
+     "market": null
+    },
+    "numbers_note": "The ₹30 crore investment is from the May 2026 exchange filing and is funded by debt and internal accruals.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management says the new site is expected to deliver revenue comparable to the existing facility, which produces essentially all of today's ₹612 crore of trailing sales.",
+    "earnings_effect": "not stated; this is an investment phase with lease costs ahead of revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This additional facility, taken on lease, comprises of approximately 140,000 sq ft, with an option to expand to 210,000 sq ft, and is expected to commence early next quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "The space and semiconductor programs will be migrated to the new facility, which is expected to deliver revenue levels comparable to our existing facility."
+     }
+    ],
+    "watch": "The start date has already slipped from April 2026 to early 2027, and filling the capacity depends on semiconductor and space orders arriving."
+   },
+   {
+    "name": "MRO and aftermarket services",
+    "kind": "business_line",
+    "what": "Rossell obtained AS9110 MRO certification and a DPL licence, opening repair, overhaul and aftermarket work. It has engaged a reputed Indian defence player in defence MRO and says the capability is helping it do aftermarket work for Boeing and others in the US. Management gives no revenue figure.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "AS9110 certification was received around early 2026; entry into defence MRO was reported in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'you'll see some pickup on revenue in the coming quarters'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to size the opportunity; the CEO said putting a number on it is 'tricky'.",
+    "earnings_effect": "Higher margin than manufacturing, because it is a services business.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With our DPL license and AS9110 MRO certification now in place, we have formally unlocked the Indian market for manufacturing, repair, overhaul, and aftermarket services."
+     },
+     {
+      "doc": "P2",
+      "quote": "Entered the high-potential Defence MRO segment through engagement with a reputed Indian defence player"
+     },
+     {
+      "doc": "T1",
+      "quote": "This MRO capability is also helping us do some work for Boeing and other companies in the U.S., where we are also able to do aftermarket service."
+     }
+    ],
+    "watch": "No MRO revenue or contract value has been disclosed, and results have been promised for 'Q3 and Q4' without figures."
+   },
+   {
+    "name": "Indian domestic defence and aerospace market",
+    "kind": "geography",
+    "what": "Rossell has been almost entirely an exporter. It has now begun marketing to Indian public-sector and private defence companies and has won initial domestic orders, which it describes as modest in scale.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Initial orders were secured during FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is implied by management's statement that 98% of revenue is exported.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Domestic revenue is at most about 2% of sales today, and no target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We secured initial orders in the Indian defense and aerospace ecosystem, modest in scale today, but strategically significant in establishing our local credentials."
+     },
+     {
+      "doc": "T2",
+      "quote": "So I would say 98% of our revenue is all exported."
+     }
+    ],
+    "watch": "Domestic orders are still small, and there is no stated pipeline value."
+   },
+   {
+    "name": "Commercial aerospace programs",
+    "kind": "customer_class",
+    "what": "Rossell is a Tier 2 supplier in commercial aerospace and says it has been shortlisted by companies building an Indian supply base. It hoped to receive RFPs by Q2 FY27. Management called the opportunity potentially transformational, but the November 2026 call gave no update.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Positioning was described in the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we're hoping that we shall get some RFPs by the second quarter of this financial year'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, RFP value or target is stated; management only says commercial order sizes are larger than its defence, space or semiconductor orders.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "While we currently participate as a Tier 2 supplier in this space, we are now positioning ourselves for a more meaningful entry into commercial aerospace programs."
+     },
+     {
+      "doc": "T2",
+      "quote": "Rossell has been shortlisted as one of the suppliers they want to work with."
+     }
+    ],
+    "watch": "The hoped-for RFPs by Q2 FY27 were not mentioned in the November 2026 call."
+   },
+   {
+    "name": "US subsidiary RTI qualifications",
+    "kind": "geography",
+    "what": "The US subsidiary, Rossell Techsys Inc., is a small rented site in Arizona. It passed qualification audits by global aerospace and defence firms, received a Letter of Intent from an international defence company, and was approved to join developmental work on a satellite communications program. A space customer is encouraging a larger US presence.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Milestones were reported for Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or investment figure is given for RTI.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "receipt of a Letter of Intent from an international defence company, and approval to participate in developmental projects associated with a global satellite communications program."
+     },
+     {
+      "doc": "T2",
+      "quote": "One of our space customers is actively encouraging an expanded presence in the United States as well for our US subsidiary, RTI."
+     }
+    ],
+    "watch": "The Letter of Intent and developmental work have not been converted into disclosed orders, and the US expansion is still being evaluated."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Strategic agreements with Boeing for the T-7 platform (wire harnesses and panels)",
+    "customer": "Boeing",
+    "value_cr": 1700,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Yes, so we have strategic agreements of close to USD $200 million on the T-7 already."
+   },
+   {
+    "date": null,
+    "what": "Multi-year space contract won during FY26",
+    "customer": null,
+    "value_cr": 400,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The company secured a landmark multi-year space contract valued at approximately INR400 crores"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "New purchase orders received in Q1 FY27 (aggregate)",
+    "customer": null,
+    "value_cr": 240,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Business development remained robust, with ₹350 crore of bids submitted during the quarter and ₹240 crore of new purchase orders received."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Fresh order inflows in Q2 FY27 (aggregate)",
+    "customer": null,
+    "value_cr": 190,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "with fresh order inflows of approximately ₹190 crore"
+   },
+   {
+    "date": "2026-12-10",
+    "what": "First major order from the newly onboarded semiconductor customer, over US$6.7 million (about ₹57 crore at 85 ₹/US$)",
+    "customer": "Major overseas semiconductor-segment customer (unnamed)",
+    "value_cr": 57,
+    "new_segment": true,
+    "doc": "F033",
+    "quote": "the Company has secured an order valued at over USD 6.7 million from a major overseas customer recently onboarded in the semiconductor segment"
+   },
+   {
+    "date": "2026-11-20",
+    "what": "Repeat space and satellite order",
+    "customer": "Major overseas space & satellite customer (unnamed)",
+    "value_cr": 50,
+    "new_segment": true,
+    "doc": "F032",
+    "quote": "the Company has received an order from one of its major overseas customers from space & satellite segment amounting to over INR 50 cr."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "First order from the newly onboarded semiconductor customer",
+    "customer": "Leading global semiconductor participant (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "the Company has received its first order from a semiconductor customer recently onboarded in the ordinary course of business."
+   },
+   {
+    "date": "2026-11-20",
+    "what": "Another repeat space and satellite order (value not stated)",
+    "customer": "Major overseas space & satellite customer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F031",
+    "quote": "the Company has received an order from one of its major overseas customers from space & satellite segment in the normal course of business."
+   },
+   {
+    "date": "2026-05-06",
+    "what": "Repeat order from an overseas defence customer",
+    "customer": "Major overseas defence customer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "the Company has received an order from one of its major overseas defence customers in the normal course of business."
+   }
+  ],
+  "order_book": {
+   "value_cr": 910,
+   "as_of": "2026-11-06 (Q2 FY27 call); the presentation gives ₹900 crore as of 30 September 2026, plus strategic agreements of over ₹3,100 crore to be executed over five years",
+   "doc": "T1",
+   "quote": "One is a confirmed PO, which, you're correct, is INR910 crores. That needs to be executed over the next 2.5 Years."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A reputed Indian defence player (unnamed)",
+    "what": "Engagement to enter defence MRO",
+    "opens": "Recurring repair and overhaul revenue in the Indian defence market",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Entered the high-potential Defence MRO segment through engagement with a reputed Indian defence player"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Domestic partners (unnamed)",
+    "what": "Partnerships to build an India business",
+    "opens": "The Indian defence and aerospace market, after a 98% export focus",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "In parallel, we have established strong domestic partnerships that provide a robust platform for scaling our India business in '27 and beyond."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Global distributors (unnamed)",
+    "what": "Distributors hold material for Rossell and supply it on call",
+    "opens": "Lower inventory and working-capital needs",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "That's why now on the inventory side; we are working with different distributors around the world where they're going to be stocking the material for us."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Defence budgets rising in the US and Europe",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "If you have even seen, I think the US has increased their defence budget from $900 billion to $1.5 trillion."
+   },
+   {
+    "condition": "Semiconductor-equipment makers building supply bases in India (China and Korea diversification)",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Today, one of the customers we deal with have a big supply chain base in South Korea. And because it's such a growing market, they've decided to create a new supply base in India."
+   },
+   {
+    "condition": "US tariff exemptions for Rossell's shipments",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So Rossell was never impacted by the duties and the tariffs. Rossell has always been getting exemptions, so that really has not impacted us at all."
+   },
+   {
+    "condition": "Higher material content in space and semiconductor work, which lowers gross margin",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "If you look at it from the space side and from the semiconductor side, the material cost is much higher than the defence side."
+   },
+   {
+    "condition": "Raw-material price escalation on long-term contracts, only partly passed on",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We've added those in our contract. Some customers agree to it, some don't."
+   }
+  ],
+  "summary": "Semiconductor-equipment and space/satellite harnesses are genuinely new to Rossell and already visible in the numbers. Together they grew from about ₹100 crore in FY26 to about ₹140 crore in H1 FY27, roughly 40% of half-year sales. Management expects a 50/50 split with aerospace and defence by the end of FY27 and targets up to US$200 million (about ₹1,700 crore) from semiconductors alone in three to four years. Two new semiconductor customers, a ₹400 crore multi-year space contract and a doubling of floor space at the new leased facility (start-up slipped to early 2027) support that growth, alongside the US$200 million Boeing T-7 agreement that should ramp from late FY27. MRO, the Indian domestic market, commercial aerospace and the US subsidiary are early, with no revenue figures. Management says the new lines earn margins similar to the core 17-22% EBITDA band (raised to 18-23% in November 2026), though higher material content has lowered gross margin. EBITDA margin improved from 12.0% to 15.3% year on year in Q2 FY27, and the ₹300 crore equity raise should cut finance costs from Q3. Still unproven: H1 FY27 growth of 60% is below the roughly 87% management had pointed to, the business depends on a few semiconductor and space customers, margin targets have been repeatedly missed, and several promised items (the facility start date, commercial-aerospace RFPs) have slipped.",
+  "nothing_new_because": null
+ }
+}

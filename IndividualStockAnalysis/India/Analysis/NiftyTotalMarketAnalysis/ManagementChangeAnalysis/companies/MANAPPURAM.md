@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## MANAPPURAM — Manappuram Finance Ltd.
 
@@ -6,94 +6,109 @@
 
 ### 1. What is changing
 
-**Ownership — New co-promoter beside the existing one.** Bain Capital affiliates subscribed to a preferential issue of 9.89% equity plus warrants at ₹236. The mandatory open offer drew nil tenders. From 21 April 2026 Bain became a promoter with joint control alongside the Nandakumar family, who remain promoters.
+**Ownership — New co-promoter beside the existing one.** Bain Capital affiliates subscribed to new shares and warrants at ₹236 and made a mandatory open offer, in which no shares were tendered. On 21 April 2026 they became promoters with joint control alongside the existing Nandakumar family promoters.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
 | Outgoing | — | — | — | — |
-| Incoming | BC Asia Investments XXV Limited and BC Asia Investments XIV Limited | private-equity fund | — | 9.89% |
+| Incoming | BC Asia Investments XXV Limited and BC Asia Investments XIV Limited | private-equity fund | — | 9.89% (18.00% fully diluted if all warrants are converted) |
 
-**Final shareholding:** New promoter — Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited): **9.89%**; Staying promoter — Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group): **31.77%** (was 35.25%). *Basis: After the open offer closed on 20 April 2026 with nil tenders; warrants (a further 9% fully diluted) unconverted.*
+**Final shareholding:** New promoter — Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited): **9.89%**; Staying promoter — Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group): **31.77%** (was 35.25%). *Basis: after the open offer closed on 20 April 2026 with nil tenders, before the warrants are converted.*
 
-**How the stake was acquired:** Preferential issue + Open offer — On 27 March 2026 the company allotted 9,29,01,373 new equity shares (9.89%) to BC Asia Investments XXV and 9,29,01,373 warrants to BC Asia Investments XIV, both at ₹236. The open offer for 26% received nil tenders. Nothing was bought from the existing promoters.
+**How the stake was acquired:** Preferential issue + Open offer + Warrants / convertibles — On 27 March 2026 Bain's Investor 1 was allotted 9.29 crore new shares (9.89%) at ₹236 and Investor 2 was allotted 9.29 crore warrants. In the mandatory 26% open offer at ₹236 plus ₹12.29 interest, no shares were tendered. The warrants can be converted within 18 months.
 
 - mode: preferential issue · price ₹236 · deal value approximately ₹4,385 crore · control does not change
-- Open offer: price ₹236, size 26.00%, status completed
-- Management changing with it: On 5 May 2026 six independent directors resigned under the agreements. Bain nominees Rishi Mandawat and Ashish Kotecha and four new independent directors joined. Sumitha Nandan became Vice-Chairperson; Buvanesh Tharashankar became CFO.
+- Open offer: price ₹248.29 (₹236 offer price plus ₹12.29 interest), size 26.00%, status completed
+- Management changing with it: Six independent directors resigned on 5 May 2026. Bain partners Rishi Mandawat and Ashish Kotecha joined as nominee directors, and four new independent directors were appointed. Sumitha Nandan became Vice-Chairperson, and Buvanesh Tharashankar became CFO.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Bain Capital affiliates subscribed to a preferential issue of 9.89% equity plus warrants at ₹236. The mandatory open offer drew nil tenders. From 21 April 2026 Bain became a promoter with joint control alongside the Nandakumar family, who remain promoters.
+**What is happening:** Bain Capital affiliates subscribed to new shares and warrants at ₹236 and made a mandatory open offer, in which no shares were tendered. On 21 April 2026 they became promoters with joint control alongside the existing Nandakumar family promoters.
 
 - **Leaving as promoter:** nobody
 - **Staying as promoter:** Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group), 35.25% → 31.77%
 - **Arriving as promoter:** Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited), 9.89%
-- **Control:** The Nandakumar family (V.P. Nandakumar and Sushama Nandakumar) → The Nandakumar family and Bain Capital jointly
+- **Control:** the Nandakumar family (V.P. Nandakumar and Sushama Nandakumar) → the Nandakumar family and Bain Capital jointly
 
-**Final shareholding:** New promoter — Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited): **9.89%**; Staying promoter — Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group): **31.77%** (was 35.25%). *Basis: After the open offer closed on 20 April 2026 with nil tenders; warrants (a further 9% fully diluted) unconverted.*
+**Final shareholding:** New promoter — Bain Capital (BC Asia Investments XXV Limited and BC Asia Investments XIV Limited): **9.89%**; Staying promoter — Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group): **31.77%** (was 35.25%). *Basis: after the open offer closed on 20 April 2026 with nil tenders, before the warrants are converted.*
 
-**How the stake was acquired:** Preferential issue + Open offer — On 27 March 2026 the company allotted 9,29,01,373 new equity shares (9.89%) to BC Asia Investments XXV and 9,29,01,373 warrants to BC Asia Investments XIV, both at ₹236. The open offer for 26% received nil tenders. Nothing was bought from the existing promoters.
+**How the stake was acquired:** Preferential issue + Open offer + Warrants / convertibles — On 27 March 2026 Bain's Investor 1 was allotted 9.29 crore new shares (9.89%) at ₹236 and Investor 2 was allotted 9.29 crore warrants. In the mandatory 26% open offer at ₹236 plus ₹12.29 interest, no shares were tendered. The warrants can be converted within 18 months.
 
-**Share price since the announcement:** ₹217.50 (2025-03-20) → ₹265.10 on 2026-12-01: **+12.3% a year** (+21.9% in 1.7 years); Nifty 500 +8.6% a year (+15.1%). Price only, dividends not included.
-
-**How it was structured:** Entirely primary; the Nandakumar family sold nothing. Agreements signed 20 March 2025 triggered an open offer for 26.00%. On 27 March 2026 Manappuram allotted Bain 9.89% in new shares plus equal warrants at ₹236, diluting the family from 35.25% to 31.77%. The open offer drew nil tenders. Bain became joint-control promoter on 21 April 2026.
+**How it was structured:** Bain agreed with Manappuram and the Nandakumar family on 20 Mar 2025, which triggered a mandatory open offer. On 27 Mar 2026 Manappuram issued Bain 9.89% in new shares plus an equal number of warrants at ₹236 (about ₹4,385 crore in total). This cut the family to 31.77%. Nobody tendered in the 26% open offer, and Bain became a joint promoter on 21 Apr 2026.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| preferential issue | Manappuram Finance (new shares) | Bain Capital (BC Asia XXV) | 92,901,373 | 9.89% | ₹236 | — | completed |
-| warrants | Manappuram Finance (new warrants) | Bain Capital (BC Asia XIV) | 92,901,373 | 9% | ₹236 | — | pending |
-| open offer | public shareholders | Bain Capital (BC Asia XXV) | 0 | 0% | ₹236 | — | lapsed or nil |
+| preferential issue | Manappuram Finance (new shares) | Bain (BC Asia Investments XXV) | 92,901,373 | 9.89% | ₹236 | — | completed |
+| warrants | Manappuram Finance (new warrants) | Bain (BC Asia Investments XIV) | 92,901,373 | 9% | ₹236 | — | pending |
+| open offer | public shareholders | Bain (BC Asia Investments XXV) | 0 | 0% | ₹248.29 | nil | lapsed or nil |
 
-*Still pending:* warrants (Bain Capital (BC Asia XIV)): waits on Bain exercising and converting the warrants into shares.
+*Still pending:* warrants (Bain (BC Asia Investments XIV)): waits on Bain exercising them, 4–18 months after 27 Mar 2026.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2025-03-20 | Bain, the company and the Nandakumar family signed the subscription and shareholders' agreements, and the open offer was publicly announced. **Control: Nandakumar family.** | — | ₹236 | ₹217.50 | +1.7% | — | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
-| 2025-03-27 | The detailed public statement for the open offer was published. **Control: Nandakumar family.** | — | — | ₹232.83 | +0.3% | +7.0% | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
-| 2025-04-04 | The draft letter of offer for the open offer was issued. **Control: Nandakumar family.** | — | — | ₹232.83 | −0.7% | +0.0% | — | — | — | Regulation 18(6) disclosure, 28 March 2026 |
-| 2025-04-16 | Shareholders approved the amended articles of association and the special rights of Bain and the Nandakumars. **Control: Nandakumar family.** | — | — | ₹226.82 | +0.3% | −2.6% | — | — | — | Board outcome, 5 May 2026 |
-| 2025-08-27 | The company intimated RBI approval for change in management of Asirvad Micro Finance and Manappuram Home Finance. **Control: Nandakumar family.** | — | — | ₹263.00 (next session, 2025-08-28) | −1.5% | +15.9% | — | — | — | Company clarification, 9 January 2026 |
-| 2025-09-12 | SEBI issued its observation letter on the open offer. **Control: Nandakumar family.** | — | — | ₹291.20 | +1.4% | +10.7% | — | — | — | Kotak update, 20 September 2025 |
-| 2025-09-17 | The company intimated RBI approval for change in management of Manappuram Finance. **Control: Nandakumar family.** | — | — | ₹292.85 | −1.1% | +0.6% | — | — | — | Company clarification, 9 January 2026 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹280.80 | −0.7% | −4.1% | — | — | **35.25%** | *NSE shareholding register* |
-| 2026-01-09 | The company denied a news report of a regulatory delay and said RBI's final change-of-control approval was pending. **Control: Nandakumar family.** | — | — | ₹285.85 | −7.6% | +1.8% | 0% | 35.25% | 35.25% | Company clarification, 9 January 2026 |
-| 2026-02-13 | RBI gave final approval for Bain to acquire control and up to 41.66% of Manappuram Finance, with conditions. **Control: Nandakumar family.** | — | — | ₹302.65 | −1.9% | +5.9% | 0% | 35.25% | 35.25% | Company intimation, 14 February 2026 |
-| 2026-03-18 | RBI gave final approval for the indirect change of control of Asirvad and Manappuram Home Finance, completing all statutory approvals. **Control: Nandakumar family.** | — | — | ₹270.00 | +5.1% | −10.8% | 0% | 35.25% | 35.25% | Company intimation, 18 March 2026 |
-| 2026-03-25 | The letter of offer for the open offer was issued. **Control: Nandakumar family.** | — | — | ₹262.35 | +3.8% | −2.8% | 0% | 35.25% | 35.25% | Regulation 18(6) disclosure, 28 March 2026 |
-| 2026-03-27 | The company allotted Bain 92,901,373 shares and 92,901,373 warrants, held in escrow without voting rights until the open offer completed. **Control: Nandakumar family.** | 92,901,373 shares (9.89%) | ₹236 | ₹253.95 | −3.2% | −3.2% | 9.89% | 31.77% | 31.77% | Regulation 18(6) disclosure, 28 March 2026 |
-| 2026-03-27 | *Promoter-and-group holding at the quarter end (was 35.25%)* | — | — | ₹253.95 | −3.2% | −3.2% | — | — | **31.77%** | *NSE shareholding register* |
-| 2026-03-28 | Bain filed its takeover-regulations disclosure of the allotment, showing 9.89% of current capital and 18.00% fully diluted. **Control: Nandakumar family.** | — | — | ₹251.10 (next session, 2026-03-30) | −1.1% | −1.1% | 9.89% | 31.77% | 31.77% | Regulation 18(6) disclosure, 28 March 2026 |
-| 2026-04-20 | The open offer tendering period closed with nil tenders. **Control: Nandakumar family.** | — | ₹236 | ₹269.10 | +0.1% | +7.2% | 9.89% | 31.77% | 31.77% | Company intimation, 21 April 2026 |
-| 2026-04-21 | The shareholders' agreement took effect; Bain acquired control and became a promoter alongside the Nandakumar family. **Control: Nandakumar family and Bain Capital jointly.** | — | — | ₹281.80 | +4.7% | +4.7% | 9.89% | 31.77% | — | Company intimation, 21 April 2026 |
-| 2026-05-05 | The board noted Bain's promoter status, seated two Bain nominees, replaced six independent directors and called an EGM. **Control: Nandakumar family and Bain Capital jointly.** | — | — | ₹307.25 | +0.7% | +9.0% | — | — | — | Board outcome, 5 May 2026 |
-| 2026-06-30 | The quarter-end shareholding register showed promoter and promoter group at 41.66%. **Control: Nandakumar family and Bain Capital jointly.** | — | — | ₹324.20 | +2.8% | +5.5% | — | — | 41.66% | NSE shareholding register, 30 June 2026 |
-| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 31.77%)* | — | — | ₹324.20 | +2.8% | +5.5% | — | — | **41.66%** | *NSE shareholding register* |
+| 2025-03-20 | Bain, Manappuram and the Nandakumar family signed the share subscription and shareholders' agreements. **Control: Nandakumar family.** | — | ₹236 | — | — | — | 0% | — | — | Post-offer advertisement, 23 Apr 2026 |
+| 2025-03-20 | Bain announced a mandatory open offer for up to 26% of the expanded capital at ₹236 per share. **Control: Nandakumar family.** | — | ₹236 | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-03-21 | Bain put ₹57.64 crore in the offer escrow account and gave a ₹666 crore bank guarantee. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-03-27 | The detailed public statement of the open offer was published in newspapers. **Control: Nandakumar family.** | — | ₹236 | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-04-04 | The draft letter of offer was filed with SEBI. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-04-16 | At an EGM, shareholders approved the preferential issue and the amended articles that give Bain and the family special rights. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Pre-offer advertisement, 1 Apr 2026 |
+| 2025-04-23 | The last date for competing offers passed with no competing offer made. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-06-24 | The Competition Commission of India approved the deal. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-07-15 | IRDAI approved the deal for the insurance broking subsidiary MIBL. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-07-31 | The US SEC granted an exemption so the offer could be made to US shareholders. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-08-13 | The stock exchanges gave in-principle approval for the preferential issue. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-08-26 | RBI approved Bain's nominee directors for the boards of the subsidiaries AMFL and MHFL. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2025-09-12 | SEBI issued its observations on the draft offer and required 10% interest for the delay. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Kotak update, 20 Sep 2025 |
+| 2025-09-16 | RBI approved Bain's nominee directors for the Manappuram board. **Control: Nandakumar family.** | — | — | — | — | — | 0% | 35.25% | 35.25% | Letter of Offer, 25 Mar 2026 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **35.25%** | *NSE shareholding register* |
+| 2026-01-09 | Manappuram denied a report that the deal was delayed and said final RBI approval was pending. The bank guarantee rose to ₹675.38 crore. **Control: Nandakumar family.** | — | — | — | — | — | 0% | 35.25% | 35.25% | Clarification to exchanges, 9 Jan 2026 |
+| 2026-02-13 | RBI gave final approval for Bain to take control and up to 41.66% of Manappuram, and waived the public notice. **Control: Nandakumar family.** | — | — | — | — | — | 0% | 35.25% | 35.25% | Company intimation, 14 Feb 2026 |
+| 2026-02-27 | The bank guarantee for the open offer was raised to ₹683 crore. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2026-03-02 | Bain added ₹3.04 crore to the escrow account to cover the interest payable on the offer. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Pre-offer advertisement, 1 Apr 2026 |
+| 2026-03-17 | This was the identified date for deciding which shareholders would be sent the letter of offer. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2026-03-18 | RBI approved the indirect change of control of AMFL and MHFL, so all required approvals were now in hand. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Press release, 18 Mar 2026 |
+| 2026-03-20 | AMFL and MHFL published the public notices that RBI asked for. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Letter of Offer, 25 Mar 2026 |
+| 2026-03-24 | The bank guarantee was extended to 15 June 2026. **Control: Nandakumar family.** | — | — | — | — | — | 0% | — | — | Pre-offer advertisement, 1 Apr 2026 |
+| 2026-03-25 | The final letter of offer was issued at ₹236 per share plus ₹12.29 interest. **Control: Nandakumar family.** | — | ₹248.29 | — | — | — | 0% | 35.25% | 35.25% | Letter of Offer, 25 Mar 2026 |
+| 2026-03-27 | Manappuram allotted new shares to BC Asia XXV and warrants to BC Asia XIV. Both were held in escrow until the offer ended. **Control: Nandakumar family.** | 92,901,373 shares (9.89%) | ₹236 | — | — | — | 9.89% | 31.77% | 31.77% | Bain Reg 18(6) disclosure, 28 Mar 2026 |
+| 2026-03-27 | The independent directors' committee approved its view that the offer price was fair and reasonable, and noted the market price was higher. **Control: Nandakumar family.** | — | ₹248.29 | — | — | — | 9.89% | 31.77% | 31.77% | Pre-offer advertisement, 1 Apr 2026 |
+| 2026-03-27 | *Promoter-and-group holding at the quarter end (was 35.25%)* | — | — | — | — | — | — | — | **31.77%** | *NSE shareholding register* |
+| 2026-03-28 | Bain filed its takeover-code disclosures of the allotment with the stock exchanges. **Control: Nandakumar family.** | — | — | — | — | — | 9.89% | — | — | Bain Reg 18(6) disclosure, 28 Mar 2026 |
+| 2026-03-30 | The independent directors' recommendation was published, and sending the letter of offer to shareholders was completed. **Control: Nandakumar family.** | — | — | — | — | — | 9.89% | — | — | Pre-offer advertisement, 1 Apr 2026 |
+| 2026-04-02 | The pre-offer advertisement and corrigendum were published in newspapers. **Control: Nandakumar family.** | — | ₹248.29 | — | — | — | 9.89% | — | — | Pre-offer advertisement, 1 Apr 2026 |
+| 2026-04-06 | The open offer opened for tendering. **Control: Nandakumar family.** | — | ₹248.29 | — | — | — | 9.89% | — | — | Post-offer advertisement, 23 Apr 2026 |
+| 2026-04-20 | The open offer closed with no shares tendered. **Control: Nandakumar family.** | — | ₹248.29 | — | — | — | 9.89% | — | — | Post-offer advertisement, 23 Apr 2026 |
+| 2026-04-21 | Bain gained voting rights on its shares, acquired joint control and became a promoter alongside the Nandakumar family. **Control: Nandakumar family and Bain Capital jointly.** | — | — | — | — | — | 9.89% | 31.77% | 41.66% | Company intimation, 21 Apr 2026 |
+| 2026-04-23 | The post-offer advertisement confirmed nil tenders and that Bain holds 9.89%. **Control: Nandakumar family and Bain Capital jointly.** | — | — | — | — | — | 9.89% | — | — | Post-offer advertisement, 23 Apr 2026 |
+| 2026-05-05 | The board was rebuilt: six independent directors resigned, two Bain nominees and four new independents joined, and an EGM was called. **Control: Nandakumar family and Bain Capital jointly.** | — | — | — | — | — | — | — | — | Company intimation, 5 May 2026 |
+| 2026-06-30 | The exchange shareholding register showed the combined promoter group at 41.66%. **Control: Nandakumar family and Bain Capital jointly.** | — | — | — | — | — | — | — | 41.66% | NSE shareholding register, 30 Jun 2026 |
+| 2026-06-30 | *Promoter-and-group holding at the quarter end (was 31.77%)* | — | — | — | — | — | — | — | **41.66%** | *NSE shareholding register* |
 
-**Share price over the change:** ₹213.92 on 2025-03-19, the last close before the first step → ₹265.10 on 2026-12-01: **+23.9%** (Nifty 500 +16.2% over the same days).
+*Share price: the exchange's price files on hand do not cover these dates.*
 
-**Before:** Nandakumar family and promoter group 35.25%; Bain Capital nil; public shareholders not stated.
+**Before:** Nandakumar family promoters held 35.25% and the public held 64.75%. Bain held nothing.
 
-**After:** Nandakumar family and promoter group 31.77%; Bain Capital 9.89% (18.0% fully diluted if warrants convert, family then 28.9%); promoter group in total 41.66%; public shareholders not stated.
+**After:** Nandakumar family 31.77% and Bain Capital 9.89% control jointly as promoters (41.66% together). The public holds 58.34%. If all warrants convert, Bain holds 18.00% and the family 28.9% fully diluted.
 
-**Still to come:** Bain may convert 92,901,373 warrants at ₹236 into shares (9.00% fully diluted); management indicated about 18 months, date not stated. An EGM must approve the new directors; date not stated.
+**Still to come:** Bain may convert its 92,901,373 warrants between 4 and 18 months after 27 Mar 2026 (27 Jul 2026–27 Sep 2027); as of 30 Sep 2026 they were not yet converted. An EGM must approve the new directors (date not stated).
 
-- In the documents: “Pursuant to the proposed transaction and completion of the open offer, Bain Capital will be classified as a promoter of the Company and will jointly control the Company along with the existing promoters.”
+- In the documents: “on and from April 21, 2026, the Investors acquired control of the Company and have become 'promoters' of the Company, along with the existing promoters in accordance with and subject to the terms in the SSA, SHA and the provisions of the Listing Regulations”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 35.25% (2025-09-30) → 35.25% (2025-12-31) → 31.77% (2026-03-27) → 31.77% (2026-03-31) → 41.66% (2026-06-30) → 41.66% (2026-09-30)
 
-*Filings read for the ownership:* [2026-05-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104526_Reg30final.pdf) · [2026-05-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104934_Reg30final.pdf) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026105428_Reg30final.pdf) · [2026-05-05 General Updates](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026131525_Reg30final2NEW1.pdf) · [2026-04-21 General Updates](https://nsearchives.nseindia.com/corporate/MANAPPURAM_21042026171227_Open_Offer_Close.pdf) · [2026-03-30 Disclosure under SEBI Takeover Re…](https://nsearchives.nseindia.com/corporate/team_bbodade_30032026164149_30032026105104_disc.pdf) · +6 more
+*Filings read for the ownership:* [2026-05-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104526_Reg30final.pdf) · [2026-05-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104934_Reg30final.pdf) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026105428_Reg30final.pdf) · [2026-05-05 General Updates](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026131525_Reg30final2NEW1.pdf) · [2026-04-24 Updates](https://nsearchives.nseindia.com/corporate/team_bbodade_24042026165755_MANAPPURAM.zip) · [2026-04-21 General Updates](https://nsearchives.nseindia.com/corporate/MANAPPURAM_21042026171227_Open_Offer_Close.pdf) · +9 more
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer and Key Managerial Personnel** | V.P. Nandakumar (moved to another role in the company or group; last day 2026-12-31) | Ashish Singh (external; from 2027-01-01) | announced, not yet effective | 2026-08-11 |
 | **Chief Executive Officer and Key Managerial Personnel** | Deepak Reddy (resignation; last day 2026-12-31) | Ashish Singh (external; from 2027-01-01) | announced, not yet effective | 2026-07-03 |
+| **Managing Director and Chairperson** | V.P. Nandakumar (moved to another role in the company or group; last day 2026-12-31) | Ashish Singh (external; from 2027-01-01) | announced, not yet effective | 2026-08-11 |
 
-- **Why V.P. Nandakumar is leaving, in the filing's words:** “not stated” Stays on as: Non-Executive Chairperson of the Board with effect from January 1, 2027.
-- In the documents: “Appointment of Mr. Ashish Singh (DIN: 01768711) as the Managing Director & Chief Executive Officer and Key Managerial Personnel of the Company with effect from January 01, 2027, for a period of five years, subject to the approval of the shareholders of the Company.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · +1 more
 - **Why Deepak Reddy is leaving, in the filing's words:** “to pursue other personal and professional interests”
-- In the documents: “Mr. Deepak Reddy shall be relieved from the services of the Company with effect from the close of business hours on December 31, 2026.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-07-03 Resignation](https://nsearchives.nseindia.com/corporate/MANAPPURAM_03072026172226_Reg30CEOResignationfinal.pdf) · +1 more
+- In the documents: “Pursuant to Regulation 30 of the Listing Regulations, we hereby inform that Mr. Deepak Reddy has tendered his resignation from the position of Chief Executive Officer and Key Managerial Personnel of the Company, vide his resignation e -mail dated July 03, 2026, to pursue other personal and professional interests .” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-07-03 Resignation](https://nsearchives.nseindia.com/corporate/MANAPPURAM_03072026172226_Reg30CEOResignationfinal.pdf) · +1 more
+- **Why V.P. Nandakumar is leaving, in the filing's words:** “Continuation of Mr. V.P. Nandakumar as Managing Director and Chairperson of the Company up to December 31, 2026, and his redesignation as Non- Executive Chairperson of the Board with effect from January 1, 2027.” Stays on as: Non-Executive Chairperson of the Board.
+- In the documents: “Appointment of Mr. Ashish Singh (DIN: 01768711) as the Managing Director & Chief Executive Officer and Key Managerial Personnel of the Company with effect from January 01, 2027 , for a period of five years, subject to the approval of the shareholders of the Company.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · +1 more
 
-*All 19 filing(s) read for the seats:* [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026181627_OUTCOMEFINALsigned.pdf) · [2026-08-11 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026182243_OUTCOMEFINALsigned.pdf) · [2026-08-11 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026183026_OUTCOMEFINALsigned.pdf) · +13 more
+*All 14 filing(s) read for the seats:* [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026163609_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175305_OUTCOMEFINALsigned.pdf) · [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026175810_OUTCOMEFINALsigned.pdf) · [2026-08-11 Appointment](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026181627_OUTCOMEFINALsigned.pdf) · [2026-08-11 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026182243_OUTCOMEFINALsigned.pdf) · [2026-08-11 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_11082026183026_OUTCOMEFINALsigned.pdf) · +8 more
 
 ### 2. Financials — the last three years
 
@@ -113,11 +128,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/MANAPPURAM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹213.92 on 2025-03-19 (the close before) → ₹270.00 on 2026-11-26: **+26.2%**; Nifty 500 +15.4% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**V.P. Nandakumar** — Managing Director & Chief Executive Officer and Key Managerial Personnel, date of taking the seat not on file.
+**Deepak Reddy** — Chief Executive Officer and Key Managerial Personnel, date of taking the seat not on file.
 
 When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
@@ -129,48 +142,49 @@ When they took the seat is not in the documents or annual reports on file, so no
 | Financing profit margin (%) | 38.6 | 16.4 | -22.2 pts |
 | ROE (%) | 23.6 | 6.2 | -17.4 pts |
 
-**Deepak Reddy** — Chief Executive Officer and Key Managerial Personnel, in the seat since FY2026 per the filing.
+**V.P. Nandakumar** — Managing Director and Chairperson, date of taking the seat not on file.
 
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
+When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
+| Mar 2021 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Revenue (₹ cr) | 10,012 | 9,509 | -5.0% a year over 1 year |
-| Financing profit (₹ cr) | 1,913 | 1,561 | -18.4% a year over 1 year |
-| PAT (₹ cr) | 1,204 | 993 | -17.5% a year over 1 year |
-| Financing profit margin (%) | 19.1 | 16.4 | -2.7 pts |
-| ROE (%) | 9.7 | 6.2 | -3.5 pts |
+| Revenue (₹ cr) | 6,331 | 9,509 | +8.5% a year over 5 years |
+| Financing profit (₹ cr) | 2,443 | 1,561 | -8.6% a year over 5 years |
+| PAT (₹ cr) | 1,725 | 993 | -10.5% a year over 5 years |
+| Financing profit margin (%) | 38.6 | 16.4 | -22.2 pts |
+| ROE (%) | 23.6 | 6.2 | -17.4 pts |
 
 ### 4. Track record — the incoming management
 
-**BC Asia Investments XXV Limited and BC Asia Investments XIV Limited** (private-equity fund) — the incoming owner. Holding after: 9.89%.
+**BC Asia Investments XXV Limited and BC Asia Investments XIV Limited** (private-equity fund) — the incoming owner. Holding after: 9.89% (18.00% fully diluted if all warrants are converted).
 
 The incoming owner, read in full from the ownership documents:
 
 - **Beside them, staying as promoter:** Nandakumar family (V.P. Nandakumar, Sushama Nandakumar and promoter group), 35.25% → 31.77%
-- **Control after:** The Nandakumar family and Bain Capital jointly
-- **Who they are:** Two investment vehicles affiliated with Bain Capital, a private-equity firm. They acted with Bain Capital Asia Fund V, L.P. and other BC Asia entities in the open offer. Their place of incorporation, business history and standing are not stated in these documents.
-- **Who controls them:** Bain Capital; the acquirers are described as its affiliates, acting in concert with Bain Capital Asia Fund V, L.P. Stake not stated.
+- **Control after:** the Nandakumar family and Bain Capital jointly
+- **Who they are:** BC Asia Investments XXV and XIV are private holding companies registered in Mauritius. They belong to Bain Capital Private Equity, which the offer documents call one of the world's leading private investment firms. Through its funds it invests in technology, healthcare, consumer, financial services and industrial companies.
+- **Who controls them:** Their common parent is BC Asia Investments XXIV, which is funded by Bain Capital Asia Fund V. Control sits with Bain Capital Investors, LLC. No one owns more than 10% of it.
 - **Kind of owner:** private-equity or financial sponsor
-- **What else they own:** Emcure Pharmaceuticals; RSB Transmissions; Dhoot Transmission; Novopor; L&T Finance Holdings; Axis Bank
-- **Their record:** A nominee director's profile lists Bain Capital investments in Axis Bank, L&T Finance Holdings, Hero Motocorp, Emcure and others across Asia. Whether these are still held, were controlled, or how they performed is not stated.
-- **Why they are buying:** The company describes it as a strategic investment to fund the next phase of growth for Manappuram and its subsidiaries. The money is entirely fresh capital into the company; the existing promoters are not selling shares.
-- **What they plan for the company:** Joint control with the Nandakumar family, and reconstituted boards at Manappuram, Asirvad Micro Finance and Manappuram Home Finance with Bain nominees. Plans on merger, delisting, name, dividend or assets are not stated.
-- **Board and management changing with it:** Bain partners Rishi Mandawat and Ashish Kotecha joined as non-executive directors on 5 May 2026. Six independent directors resigned and four were appointed. Buvanesh Tharashankar replaced Bindu A.L. as CFO; Sumitha Nandan became Vice-Chairperson.
-- **Stake and price:** 9.89% of equity now, rising to 18.00% fully diluted if the 9.29 crore warrants convert, all at ₹236 per share. Total investment is about ₹4,385 crore. The 26% open offer drew nil tenders; premium not stated.
-- **Approvals:** RBI gave final approval for the company on 13 February 2026 and for the two subsidiaries on 18 March 2026; SEBI issued its observation letter in September 2025. Shareholder approval of the new directors is pending.
-- **Concerns the documents disclose:** RBI requires prior approval before Bain crosses 26%, and a plan to avoid holding two same-category NBFCs or housing financiers. The company denied a January 2026 report of regulatory delay.
-- **What the documents do not say:** Bain's fund size and financials, source of funds, intended holding period and exit route, warrant conversion terms, details of its special rights, and any overlapping lender it already controls.
-- **In the documents:** “Pursuant to the proposed transaction and completion of the open offer, Bain Capital will be classified as a promoter of the Company and will jointly control the Company along with the existing promoters.”
-- **Other companies in the universe where the exchange shows them disclosing a stake:** AADHARHFC (65.19% after, 2026-02-27); ASTERDM (29.71% after, 2026-07-15); BERGEPAINT (0% after, 2026-01-02); FEDERALBNK (0.73% after, 2026-06-11); GABRIEL (46.98% after, 2026-09-25); RBA (0% after, 2026-07-09); VIJAYA (3.23% after, 2026-07-08)
+- **What else they own:** Emcure Pharmaceuticals; Axis Bank; L&T Finance Holdings; Hero MotoCorp; Dhoot Transmission; Hugel
+- **Their record:** Bain Capital's nominee directors have worked there since 2008 and 2010. They have handled Asian investments in Axis Bank (one sat on its board), L&T Finance, Emcure and Hero MotoCorp. The documents do not say whether these are still held or how they turned out.
+- **Why they are buying:** Bain Capital says it will put in growth capital and help make Manappuram more professionally run, with better operating efficiency and risk management. All of its money goes to the company as new shares. The promoters are not selling.
+- **What they plan for the company:** Bain Capital will control the company jointly with the Nandakumar family. The boards of Manappuram, Asirvad Micro Finance and Manappuram Home Finance will be rebuilt. The RBI wants a plan so that the group has only one NBFC of each type. No merger, delisting or dividend plans are stated.
+- **Board and management changing with it:** Bain partners Rishi Mandawat and Ashish Kotecha joined the board. All six independent directors resigned and four new ones came in, including an ex-RBI executive director and a former Bajaj Finance deputy CEO. Buvanesh Tharashankar replaced Bindu A.L. as CFO.
+- **Stake and price:** Bain holds 9.89% through 9.29 crore new shares at ₹236. An equal number of warrants would take it to 18% fully diluted. ₹236 is 21% above the 60-day average of ₹194.57 but below the ₹262 market price. The investment is about ₹4,385 crore.
+- **How it is paid for:** Equity comes down a chain of Bain holding companies, with passive non-voting institutional investors alongside. The offer was backed by a ₹683 crore Kotak bank guarantee and about ₹61 crore in cash escrow.
+- **Approvals:** All approvals are in hand: RBI for Manappuram (Feb 2026) and its two subsidiaries (Mar 2026), CCI, IRDAI, the US SEC and the stock exchanges. Still pending: shareholder approval of the new directors, and RBI approval before going above 26%.
+- **Concerns the documents disclose:** No proceedings, SEBI actions or trading bans are disclosed against the acquirers. Approval delays forced 10% interest (₹12.29 per share) on the offer price. The company denied a January 2026 report of regulatory concerns.
+- **What the documents do not say:** The documents do not give the acquirers' or the fund's financials or assets under management, the planned holding period and exit, the results of Bain's past Indian financial-services deals, or the veto rights in the shareholders' agreement.
+- **In the documents:** “through the Underlying Transaction, the Acquirer and PAC 1 shall provide capital for growth and assist the Target Company on a professionalization journey that will enable it to drive better operational efficiency and risk management.”
+- **Other companies in the universe where the exchange shows them disclosing a stake:** 360ONE (18.21% after, 2025-07-24); AADHARHFC (65.19% after, 2026-02-27); ADANIPOWER (66.88% after, 2023-08-21); ADVENZYMES (0% after, 2024-07-01); AEGISLOG (0% after, 2025-10-06); AFFLE (3.29% after, 2023-06-21); ASTERDM (29.71% after, 2026-07-15); AVANTIFEED (0% after, 2025-03-10)
 
 *Nobody is leaving as promoter.*
 *The company:* Mar 2026: revenue ₹9,509 cr (-5.0%), PAT ₹993 cr (-17.5%), ROE 6.2%.
-*Documents:* [2026-05-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104526_Reg30final.pdf) · [2026-05-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104934_Reg30final.pdf) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026105428_Reg30final.pdf) · +9 more · [full detail](companies/MANAPPURAM.md)
+*Documents:* [2026-05-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104526_Reg30final.pdf) · [2026-05-05 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026104934_Reg30final.pdf) · [2026-05-05 Change in Management](https://nsearchives.nseindia.com/corporate/MANAPPURAM_05052026105428_Reg30final.pdf) · +12 more · [full detail](companies/MANAPPURAM.md)
 
-What the documents say about them: “Affiliates of Bain Capital, acting in concert with Bain Capital Asia Fund V, L.P. and other BC Asia entities. Their board nominees are Bain Capital partners Rishi Mandawat and Ashish Kotecha.”
+What the documents say about them: “Mauritius companies that are part of Bain Capital – Private Equity, one of the world's leading private investment firms. Through the deal they will provide growth capital and help the company professionalise, improving operational efficiency and risk management.”
 
-**Ashish Singh** — Managing Director & Chief Executive Officer and Key Managerial Personnel. from: external; experience: over 25 years.
+**Ashish Singh** — Chief Executive Officer and Key Managerial Personnel. from: external; experience: over 25 years.
 
 The filing's own profile: “Mr. Ashish Singh is a seasoned banker with over 25 years of experience in the retail banking space, with particular focus on rural lending businesses and retail liabilities. In his latest stint, he has been Head of Retail Liabilities at IDFC FIRST Bank. Previously, he was leading the Bank's Bharat Banking business, overseeing their entire asset product portfolio and branch network. He has also held senior positions at Fullerton India and ICICI Bank, with significant contributions to rural banking, product innovation, and financial inclusion.”
 
@@ -181,7 +195,7 @@ The filing's own profile: “Mr. Ashish Singh is a seasoned banker with over 25 
 | senior positions | Fullerton India | — | — |
 | senior positions | ICICI Bank (ICICIBANK) | — | — |
 
-**Ashish Singh** — Chief Executive Officer and Key Managerial Personnel. from: external; experience: over 25 years.
+**Ashish Singh** — Managing Director and Chairperson. from: external; experience: over 25 years.
 
 The filing's own profile: “Mr. Ashish Singh is a seasoned banker with over 25 years of experience in the retail banking space, with particular focus on rural lending businesses and retail liabilities. In his latest stint, he has been Head of Retail Liabilities at IDFC FIRST Bank. Previously, he was leading the Bank's Bharat Banking business, overseeing their entire asset product portfolio and branch network. He has also held senior positions at Fullerton India and ICICI Bank, with significant contributions to rural banking, product innovation, and financial inclusion.”
 

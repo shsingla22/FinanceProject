@@ -1,0 +1,602 @@
+{
+ "symbol": "SHARDAMOTR",
+ "stamp": "3ca683913b2f65515050e6764c5cf665",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:52",
+ "usage": {
+  "input": 119398,
+  "output": 15342,
+  "seconds": 119
+ },
+ "cost_usd": 0.784432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4076.0,
+   "sales_prev_ttm_cr": 2983.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1211.0,
+   "sales_growth_latest_quarter": 0.5387547649301143,
+   "opm_pct": 10.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 797
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867502",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748469",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647154",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536855",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449887",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858277",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736030",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Sharda Motor Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437844",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514626",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sharda Motor Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524337",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106524346",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106545391",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106574379",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Sharda Motor Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634562",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Sharda Motor Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735114",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106735147",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106735164",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764548",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106819246",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — ''.",
+    "doc_id": "106823332",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Sharda Motor Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857593",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of P. Kaniaapan as Non- Executive Independent Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857599",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Sharda Motor Industries signs technology license agreement with Shanghai HEDA for lightweight automotive structures\".",
+    "doc_id": "106880326",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sharda Motor Industries makes exhaust and emission-control systems for Indian vehicle makers. It also makes suspension and lightweighting parts (control arms, links and axle assemblies) and has a small export and supply-chain business. In FY26 the revenue split was CV emissions 44%, PV emissions 43%, suspension/lightweighting 9%, off-highway, genset and exports together 1%, supply chain 2% and miscellaneous 1%. The company says it holds about 30% value market share in PV and LCV emission systems and about 14% in PV and LCV control arms and links. Reported sales include catalysts that the customer directs and that pass straight through, so revenue growth overstates underlying growth: Q2 FY27 revenue rose 54% while gross profit rose 20% and value-added sales rose 27%.",
+  "new": [
+   {
+    "name": "Lightweighting vertical (control arms, links, axle assemblies)",
+    "kind": "business_line",
+    "what": "The company has made suspension assemblies since 1998. In 2025 it set this up as a separate lightweighting vertical, with a new Chakan-3 plant. It has won a series of PV control arm and link orders, some already in production (SOP Q3 to Q4 FY26) and the largest starting in Q1 FY28. Market share rose from 10% in FY24 to 12.5% in FY25 and about 14% in FY26. Management says the parts are powertrain-agnostic, so they also go into EVs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Lightweighting vertical and Chakan Plant-III set up in 2025; suspension assembly business since 1998",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if I put the FY27 orders and if I put the FY28 orders, we would almost be 3x from what we were last year in FY28; aspiration of a mid-teen to high-teen percentage share of the broader lightweighting portfolio",
+     "market": "Broader lightweighting portfolio assessed at INR 8,000 to 9,000 crore about 5 years out (company's internal assessment)"
+    },
+    "numbers_note": "The share of sales is the FY26 figure (9%; management also says 'approximately 10% of our gross sales'). The rupee revenue of the vertical is not stated. Management says the share is held down by catalyst pass-through inflating total sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says the vertical will be almost 3x its FY26 size by FY28 on booked orders. About 3 x 9% of FY26 sales of ₹3,397 crore is roughly ₹900 crore, or about 22% of trailing sales of ₹4,076 crore. A mid-to-high-teen share of an ₹8,000–9,000 crore market would mean about ₹1,200–1,500 crore in about 5 years.",
+    "earnings_effect": "Management calls it a good-margin business but says emission margins are relatively higher. New programmes are in ramp-up with start-up costs, which held Q2 FY27 gross profit growth (20%) below value-added sales growth (27%). Margins are expected to improve as the programmes mature.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This vertical already comprises of approximately 10% of our gross sales and will continue to be the growth engine for the future and be a large contributor."
+     },
+     {
+      "doc": "T3",
+      "quote": "But if I put the FY27 orders and if I put the FY28 orders, we would almost be 3x from what we were last year in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "This has not translated into the similar growth in gross profit because these new programs are still at ramp-up stage, at startup stage, and there are associated startup costs as well."
+     }
+    ],
+    "watch": "Growth depends on customer ramp-up schedules, which take about 1.5–2 years to reach peak, and margins have not yet been shown at scale."
+   },
+   {
+    "name": "Subframes and torsion beams via Donghee licence",
+    "kind": "technology",
+    "what": "In October 2025 the company signed a technology licence with Donghee Industrial of Korea. The licence upgrades its control arm technology and adds subframes and torsion beams, which the company did not make before. Using Donghee's capabilities, it won its first order in H1 FY27: an EV control arm assembly from an emerging Indian PV maker, with SOP in Q4 FY28. Several subframe RFQs are under active development. Winning them would need new capex, which the company says will follow the orders.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Technology licence signed October 2025; first Donghee-backed order in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 165.75,
+     "capex_cr": null,
+     "target": "Increasing Content Per Vehicle of Lightweighting portfolio to Rs.6K to Rs.18K from current level of Rs.2K to Rs.8K",
+     "market": "Kit value from the newer products (subframes, torsion beams) of INR 4,000 to 10,000 per car in the Indian PV market"
+    },
+    "numbers_note": "The order value is the $19.5 million lifetime value of the first order, converted at ₹85 per US$ (no rate is given in the documents). The annual value of $3.9 million is about ₹33 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated order is worth about ₹33 crore a year at peak, under 1% of ₹4,076 crore trailing sales. The subframe RFQs are not quantified, so any further upside cannot be sized.",
+    "earnings_effect": "The licence carries a royalty and a one-time payment (amounts not disclosed). Subframes would need new capex once orders are won. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This order notably has been secured by leveraging the global capabilities of Donghee, which is a very encouraging start to our partnership."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now, subframes winning would require establishment of the facility or the capex."
+     }
+    ],
+    "watch": "No subframe or torsion beam order has been won yet, the first order starts only in Q4 FY28, and these are long-gestation products."
+   },
+   {
+    "name": "Exports / Global business vertical (North America, Europe)",
+    "kind": "geography",
+    "what": "A global business vertical was set up in 2024 to sell to North American and European customers. Its targets are emission components for engines and gensets, commercial vehicles and agricultural equipment, plus temperature-controlled tubes and heat shields. It has won orders from a North American engine and genset maker, a large heavy-industry emissions company and a global agricultural equipment OEM. Exports were about 1% of sales and, as of Q2 FY27, the new orders had not yet started contributing.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Global Business Vertical established in 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": 799,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About US$2 billion across US and Europe for CV emission components (US$1.1 bn), tractor emission and muffler systems (US$85 mn), genset emission and muffler systems (US$225 mn), heat shields (US$100 mn) and temperature-controlled tubes (US$310 mn)"
+    },
+    "numbers_note": "The order book figure is the stated lifetime value of about $94 million, converted at ₹85 per US$. Combined peak annual value is $17.8 million, about ₹151 crore. The 1% share is the earlier stated export share of revenue (off-highway, gensets and exports together in FY26).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A stated combined peak annual value of $17.8 million (about ₹151 crore) is about 3.7% of trailing sales of ₹4,076 crore. Peak is typically reached 1.5–2 years after SOP.",
+    "earnings_effect": "Management says export margins will be higher, but extra working capital means they are broadly in line with domestic margins on a net basis.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have announced orders almost worth $17.8 million in combined peak business value, and I think it's around $94 million lifetime value."
+     },
+     {
+      "doc": "T1",
+      "quote": "From exports, it is still to kick in."
+     },
+     {
+      "doc": "T3",
+      "quote": "So on a net basis, these will broadly be in line with the domestic business margin."
+     }
+    ],
+    "watch": "The main genset order's SOP has already slipped from Q4 FY26 to Q2 and then Q3 FY27, and US tariffs or emission-rule changes could delay it again."
+   },
+   {
+    "name": "Premium two-wheeler emission systems",
+    "kind": "customer_class",
+    "what": "In H1 FY27 the company entered two-wheelers for the first time. It won an emission systems order from a leading premium motorcycle maker, with SOP in Q1 FY28. It plans to use existing R&D and plants with only incremental tooling, and for now will focus on executing these programmes rather than entering the commuter segment.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Exploring this segment was mentioned in the Q1 FY27 call (August 2026); order secured in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 343.4,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is the $40.4 million lifetime value converted at ₹85 per US$. The annual value of $8.1 million is about ₹69 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹69 crore a year at peak is about 1.7% of trailing sales of ₹4,076 crore.",
+    "earnings_effect": "Only controlled incremental investment is planned, mainly product-specific tooling and development. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We secured emission systems order from a leading premium motorcycle manufacturer with combined annual business value of approximately $8.1 million and lifetime value of approximately $40.4 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will leverage our existing R&D, testing, and manufacturing capabilities for these orders with controlled incremental investment, primarily towards product-specific tooling and development."
+     }
+    ],
+    "watch": "This is a single customer, production does not start until Q1 FY28, and it is unclear whether more two-wheeler business follows."
+   },
+   {
+    "name": "Temperature-controlled tubes (emission adjacency)",
+    "kind": "product",
+    "what": "This is a new thermal-management product. The company says it is the second company in India making it. Supply to one of India's largest off-highway equipment makers began in Q3 FY26 and is ramping up. Management plans to cross-sell it to other segments and target exports.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SOP commenced Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 148.75,
+     "capex_cr": null,
+     "target": null,
+     "market": "Export market for temperature-controlled tubes of US$310 million (US and Europe)"
+    },
+    "numbers_note": "The order value is the $17.5 million lifetime value of the off-highway order converted at ₹85 per US$. The annual value of $3.5 million is about ₹30 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The stated domestic order is about ₹30 crore a year, under 1% of trailing sales of ₹4,076 crore. Export tube orders are counted within the global business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The SOP of the previously announced temperature control tube order for a leading off-highway equipment manufacturer has commenced and is ramping up as planned."
+     }
+    ],
+    "watch": "Only one disclosed domestic customer so far."
+   },
+   {
+    "name": "Shanghai HEDA licence for lightweight automotive structures",
+    "kind": "partnership",
+    "what": "On 7 December 2026 the company announced a technology licence with Shanghai HEDA for lightweight automotive structures. This follows management's stated scouting of Chinese and Korean lightweighting technology. The documents give no scope, terms or orders.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-12-07",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the press-release title, with no products, customers or values.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Sharda Motor Industries signs technology license agreement with Shanghai HEDA for lightweight automotive structures"
+     }
+    ],
+    "watch": "There is nothing yet on what products it covers or whether customers will buy them."
+   },
+   {
+    "name": "AI infrastructure, robotics and drone components",
+    "kind": "business_line",
+    "what": "Management says it is looking for growth opportunities in AI infrastructure and robotic components, and lists drones, robotics and AI data centres as adjacent markets to enter through technology agreements or JVs. It describes this as very early.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Mentioned in Q3 FY26 call (February 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures, partners or orders are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And the second, we are also seeking growth opportunities in the AI infrastructure components plus robotic components. This is still very early initiative as it's very quickly evolving"
+     }
+    ],
+    "watch": "No concrete step has been disclosed, so this remains intent only."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-12",
+    "what": "Two control arm and link orders, combined $14M annual and $70M lifetime, SOP Q1 FY28. Value is lifetime at ₹85/US$.",
+    "customer": "One of the fastest growing PV company (existing customers)",
+    "value_cr": 595,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We are happy to announce 2 new orders in lightweighting vertical for control arms and links having combined annual value of US$14 million and lifetime value of US$70 million with SOP expected in Q1FY28."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Premium motorcycle emission systems, $8.1M annual and $40.4M lifetime, SOP Q1 FY28. Value is lifetime at ₹85/US$.",
+    "customer": "A leading premium motorcycle manufacturer",
+    "value_cr": 343.4,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We secured emission systems order from a leading premium motorcycle manufacturer with combined annual business value of approximately $8.1 million and lifetime value of approximately $40.4 million."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Volume increases on existing control arm and link programmes, $5M annual and $25M lifetime. Value is lifetime at ₹85/US$.",
+    "customer": "Two leading PV OEMs",
+    "value_cr": 212.5,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We have also bagged 2 orders for increase in volumes on existing programs for control arms and links from 2 leading PV OEMs."
+   },
+   {
+    "date": "2025-11-12",
+    "what": "Export emission adjacency order, $4.8M annual and $24M lifetime, SOP Q4 FY27. Value is lifetime at ₹85/US$.",
+    "customer": "Large heavy industry emissions company",
+    "value_cr": 204,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "Our global business vertical established last year also continues to gain traction with another order with annual value of US$4.8 million and lifetime value of US$24 million from a customer added in quarter 1."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "EV control arm assembly won with Donghee capabilities, $3.9M annual and $19.5M lifetime, SOP Q4 FY28. Value is lifetime at ₹85/US$.",
+    "customer": "An emerging Indian passenger vehicle manufacturer",
+    "value_cr": 165.75,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "The order with an annual business value of approximately $3.9 million and lifetime value of $19.5 million."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Export emission component orders, $3.7M annual and $18.5M lifetime, SOP Q3 to Q4 FY27. Value is lifetime at ₹85/US$.",
+    "customer": "North American largest engine and genset manufacturer",
+    "value_cr": 157.25,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "We are again happy to announce that we have bagged a couple of export orders with an aggregate value of USD3.7 million and an aggregate lifetime value of USD18.5 million."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Control arm order, $3M annual and $15M lifetime, SOP Q3 FY27. Value is lifetime at ₹85/US$.",
+    "customer": "A leading PV OEM",
+    "value_cr": 127.5,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "There is an order win of control arms of USD3 million annual and USD15 million lifetime value from a leading PV OEM."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "First order from a global agricultural equipment OEM for supplies to Europe, $2M annual and $10M lifetime, SOP Q1 FY28. P1 later shows $2.3M annual and $11.6M lifetime after an additional order. Value is lifetime at ₹85/US$.",
+    "customer": "Leading global agricultural equipment OEM",
+    "value_cr": 85,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "This current order has an annual value of approximately USD 2 million and a lifetime value of approximately USD 10 million with the SOP scheduled from Q1 FY28."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10",
+    "kind": "licence",
+    "with": "Donghee Industrial Co. Ltd., Republic of Korea",
+    "what": "Technology licence covering control arms, links, subframes and torsion beams, with a royalty and a one-time payment",
+    "opens": "Subframes and torsion beams, which the company did not make, plus global-level control arm technology. Already used to win an EV control arm order.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In October 2025, that is last month, we entered into a technology license agreement with Donghee Industrial Company Limited, Republic of Korea, to further strengthen our advanced suspension portfolio."
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "licence",
+    "with": "Shanghai HEDA",
+    "what": "Technology licence for lightweight automotive structures",
+    "opens": "Further lightweight structural products (scope not stated)",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Sharda Motor Industries signs technology license agreement with Shanghai HEDA for lightweight automotive structures"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong vehicle demand. PV production rose 24.9% and CV production 33.9% in Q2 FY27, although management expects a high Q3 base to moderate year-on-year growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Passenger vehicle production grew by 24.9% year-on-year to 16.59 lakh units, primarily led by utility vehicles, where production increased by 28.9%, reflecting continued consumer preference for this segment."
+   },
+   {
+    "condition": "CAFE III fuel-efficiency norms, notified September 2026 and effective April 2027, push OEMs toward lightweighting and multi-fuel powertrains that still need exhausts (all except pure EVs).",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "CAFE 3, notified in September 2026 and applicable from April 1st, 2027, provides a framework for progressively improving fleet-level fuel efficiency and carbon dioxide performance in passenger vehicles."
+   },
+   {
+    "condition": "Draft BS7 emission norms from April 2029 could raise emission-system content per vehicle, but they are not final.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The draft proposes an initial phase for passenger vehicles from April 2029, with further requirements phased in over subsequent years."
+   },
+   {
+    "condition": "WLTP testing under BS6 from April 2027 has brought some orders. In T1 management says the content gain is marginal, a stronger caveat than in earlier calls.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "However, the impact on content per vehicle is marginal."
+   },
+   {
+    "condition": "Cost pressure from non-indexed items (consumables, bought-out parts, inbound freight) is not passed through, while catalyst and direct materials are.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "That is something which has impacted marginally our results this quarter."
+   }
+  ],
+  "summary": "Sharda is still mainly an Indian exhaust and emission-systems maker. Its newest growth comes from the lightweighting vertical, which was about 9–10% of FY26 sales. Management says booked orders take the vertical to almost 3x its FY26 size by FY28, which would be roughly a fifth of current sales, and the Donghee licence adds subframes and torsion beams, though only one control arm order has come from it so far. Exports are about 1% of sales today. Booked export orders worth about $17.8 million a year at peak (about ₹151 crore, under 4% of sales) only begin shipping from Q3 FY27, after repeated delays to the genset order. Newer, smaller bets are a premium motorcycle emission order (about ₹69 crore a year from Q1 FY28), temperature-controlled tubes, a just-announced Shanghai HEDA licence, and early-stage AI and robotics ambitions. Headline growth of 54% is inflated by catalyst pass-through: value-added sales grew 27% and gross profit 20%. EBITDA margin fell to 10.4% from 12.8% as new programmes carry start-up costs, and management says emissions earn higher margins than lightweighting while exports net out roughly in line after working capital. Still unproven are the ramp-ups, the conversion of subframe RFQs, and whether the new lines lift margins rather than dilute them.",
+  "nothing_new_because": null
+ }
+}

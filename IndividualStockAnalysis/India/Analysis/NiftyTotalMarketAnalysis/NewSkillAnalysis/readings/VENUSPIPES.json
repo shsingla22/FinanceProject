@@ -1,0 +1,698 @@
+{
+ "symbol": "VENUSPIPES",
+ "stamp": "11398d98cff9b6de44ffdc3827aeb8de",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:35:34",
+ "usage": {
+  "input": 121750,
+  "output": 13323,
+  "seconds": 108
+ },
+ "cost_usd": 0.75346,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1281.0,
+   "sales_prev_ttm_cr": 1057.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 361.0,
+   "sales_growth_latest_quarter": 0.23630136986301364,
+   "opm_pct": 14.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 881
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858162",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747485",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653395",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532681",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447344",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848239",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734284",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Venus Pipes & Tubes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434660",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release on Unaudited Financial Results for the quarter and half yearended September 30, 2025\".",
+    "doc_id": "106434729",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Venus Pipes & Tubes Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521130",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521149",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".",
+    "doc_id": "106521209",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526718",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106640623",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Commences Commercial Operations of Fittings Facility and Expanded SeamlessPipes / Tubes Capacity\".",
+    "doc_id": "106640624",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Venus Pipes & Tubes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641136",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release\".",
+    "doc_id": "106641220",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641267",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Machine Readable / legible copy of the financial results.",
+    "doc_id": "106669884",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Venus Pipes & Tubes Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734222",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release\".",
+    "doc_id": "106734294",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106741330",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106741335",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106741357",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106741368",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741383",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re-appointment of Mr Arun Axaykumar Kothari as Chairman & Managing Director of the company w.e.f. September 14, 2026.",
+    "doc_id": "106741889",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re Appointment of Mr Megharam Sagramji Choudhary as Wholetime Director of the company w.e.f. September 14, 2026.",
+    "doc_id": "106741890",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re-appointment of Mr Dhruv Mahendrakumar Patel as Wholetime Director of the company w.e.f. September 14, 2026.",
+    "doc_id": "106741891",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re-appointment of Mr Kailash Nath Bhandari as Independent Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106741915",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re-appointment of Mr Shyam Agrawal as Independent Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106741916",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re-appointment of Mr Pranay Ashok Surana as Independent Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106741917",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Re-appointment of Mrs Komal Lokesh Khadaria as Independent Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106741918",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106747437",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"Press Release\".",
+    "doc_id": "106747456",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates 12th Annual General Meeting",
+    "doc_id": "106751298",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — dispatch of letters to members whose e-mail address is not registered with the Company/Registrar and Share Transfer Agent/Depositories Participants",
+    "doc_id": "106751552",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Change in Management — Re-appointment of Directors",
+    "doc_id": "106779802",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 16, 2026.",
+    "doc_id": "106782136",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106782180",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106822738",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Press Release — a press release dated October 20, 2026, titled \"Commences Pipe Spooling Operations Ahead of Schedule\".",
+    "doc_id": "106822739",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106837247",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Venus Pipes & Tubes receives Rs. 29 Crore Order Against Rs. 185 Crore LOI from Data Centre Customer for Pipe Spooling solutions\".",
+    "doc_id": "106837266",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Venus Pipes & Tubes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848118",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Intimation of Press Release on Unaudited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106848345",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Venus Pipes & Tubes makes stainless-steel seamless and welded pipes and tubes at a single integrated plant at Dhaneti (Kutch), Gujarat. It sells to Indian industry, mainly power, engineering, oil and gas and chemicals, and exports to 30+ countries, largely through distributors in the US and Europe. In Q2 FY27, revenue of ₹361.1 crore was 54.7% seamless pipes, 37.6% welded pipes, 2.5% fittings and 5.2% other products. Exports were ₹147.2 crore, or 41% of revenue. It has recently added fittings (May 2026) and pipe spooling (October 2026) to become an integrated piping-solutions supplier.",
+  "new": [
+   {
+    "name": "Pipe spooling for data centres",
+    "kind": "business_line",
+    "what": "The company has moved forward from pipes into pre-fabricated pipe spools: pipes, fittings and flanges welded and tested in its factory and then bolted together on site. It spent about ₹70 crore on a spooling and fabrication facility, backed by a ₹185 crore letter of intent from a single data-centre customer for cooling pipework. Commercial production started on 20 October 2026, ahead of the original end-2026 target. The first firm order of ₹29 crore followed on 30 October. Management plans to take spooling into power, then oil and gas, then nuclear.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LOI announced around May 2026; commercial production from 20 October 2026; first firm order 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 29,
+     "capex_cr": 70,
+     "target": "Around ₹70 crore of data-centre revenue in H2 FY27 at an EBITDA margin above 30%. The MD has said spooling should be almost 10%-15% of the top line in FY28. Installed plus planned spooling capacity can do about ₹250-300 crore of business a year. The whole LOI is targeted for completion by Q2 FY28 / December 2027.",
+     "market": "India data-centre capacity of about 1.3 GW in 2025, expected to grow about 8x to around 10.5 GW in five years (company's statement)"
+    },
+    "numbers_note": "No spooling revenue was booked in H1 FY27. Of the ₹185 crore LOI, ₹29 crore is now a firm order and about ₹155-156 crore is still to convert. The earlier plan in T2 was a start at the end of Q3 FY27; operations actually began in October 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated spooling capacity of ₹250-300 crore a year equals about 20-23% of last-four-quarter sales of ₹1,281 crore. Management's own FY28 target is 10-15% of the top line.",
+    "earnings_effect": "Management says spooling is much higher-margin than pipes. It targets above 30% EBITDA for data centres, about 30% for power, 20-25% for oil and gas and 35-40%+ for nuclear, against a 14.3% company margin in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "Commencement of commercial production of pipe spooling manufacturing today i.e. 20TH October, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are contemplating for the H2 around INR70 crores odd from data center, wherein we expect a margin of, an EBITDA margin of exceeding 30%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The whatever capacity we are installing, the existing capacity as well as the new capacity we are installing, that can do, say for example, year per annum business of the near about INR250 crores-INR300 crores."
+     }
+    ],
+    "watch": "Everything so far rests on one customer's LOI, most of which is not yet a firm order, and the 30%+ margins are targets that no delivered order has proven yet."
+   },
+   {
+    "name": "Pipe fittings and flanges",
+    "kind": "product",
+    "what": "This is a forward integration into stainless-steel fittings, sold to the same customers who buy the company's pipes. The plant cost about ₹60 crore and began commercial production on 26 May 2026. Customer approvals are still in progress, and H1 FY27 fittings revenue was only ₹8.9 crore. Management expects a much larger H2.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 26 May 2026",
+    "numbers": {
+     "revenue_cr": 8.9,
+     "revenue_period": "Q2 FY27 (also the H1 FY27 total)",
+     "share_of_sales_pct": 2.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "₹40-50 crore of fittings revenue in H2 FY27 at an EBITDA margin of about 17-20%. Peak revenue of ₹180-200 crore. 8-10% of the top line in FY28 (T2).",
+     "market": null
+    },
+    "numbers_note": "In August (T2), management guided fittings to 5-7% of FY27 sales. H1 actual of ₹8.9 crore plus H2 guidance of ₹40-50 crore points to a lower figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Stated peak revenue of ₹180-200 crore would be 14-16% of today's ₹1,281 crore sales. Management's own FY28 target is 8-10% of a top line it expects to grow about 20% a year.",
+    "earnings_effect": "Higher margin than the pipe business, at a stated 17-20% EBITDA versus 14.3% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "This is to inform you that, Commencement of commercial production of – 4,200 MTPA of Seamless Pipes/Tubes capacity, 6,000 MTPA of Mother Hollow Pipes capacity and Fittings manufacturing today i.e. 26th May 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "Further, we expect around INR50 odd crores from fitting business in the coming quarter to go, where we expect an EBITDA margin of exceeding 17%18%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We did an investment of roughly in the range of INR60 crores. We believe INR180 crores-INR200 crores can be a peak revenue that we can get from the business."
+     }
+    ],
+    "watch": "The ramp-up depends on customer-by-customer approvals, which have so far kept sales well below the earlier guidance."
+   },
+   {
+    "name": "Expanded seamless pipe capacity with backward integration",
+    "kind": "capacity",
+    "what": "The seamless expansion was enlarged from 4,800 to 6,000 MTPA. Of this, 1,800 MTPA started in November 2025 and 4,200 MTPA on 26 May 2026, together with 6,000 MTPA of mother-hollow (input) capacity. Seamless capacity is now 20,400 MTPA and fully backward integrated. Utilisation was above 80% in Q2 FY27, and management expects it to go above 90%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "1,800 MTPA from November 2025; 4,200 MTPA from 26 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In February 2026 (T4) management said the new seamless capacity could do roughly ₹220-250 crore of revenue at about 80% utilisation in FY27.",
+     "market": null
+    },
+    "numbers_note": "The whole seamless segment had revenue of ₹197.6 crore in Q2 FY27, up 20% year on year. Total capex for the seamless, welded and fittings expansion was stated as more than ₹200 crore and is not split out.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹220-250 crore of stated revenue potential from the new seamless capacity is about 17-20% of ₹1,281 crore of sales.",
+    "earnings_effect": "Not separately stated. Management expects higher utilisation and value-added tubing to lift margins, and says seamless has lower raw-material cost but higher indirect cost.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "However, considering the demand outlook and growing customer requirement, we decided to further enhance the project to 6,000 metric tons per annum by adding additional lines, including 1,800 metric tons per annum getting operational in November 2025 and 4,200 metric tons capacity getting operational today."
+     },
+     {
+      "doc": "T1",
+      "quote": "Secondly, apart from this, our seamless pipe manufacturing facility has also started last three, four months back only."
+     }
+    ],
+    "watch": "H1 FY27 volume grew only about 8%, so the targeted 15% volume growth for the year depends on a much stronger H2."
+   },
+   {
+    "name": "Value-added welded tubes (condenser tubes, longer-length welded pipes)",
+    "kind": "product",
+    "what": "The company has added condenser and value-added welded tubing for power, food-processing and pharma uses. It has also installed a tandem JCO press to make longer welded pipes, which management says few Indian players can make. The condenser line was running at only 25-30% utilisation in February 2026, pending power-sector approvals and tenders.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Condenser line operating by February 2026; JCO press completed by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 12,
+     "target": "Value-added welded tube revenue potential of ₹120-140 crore, of which about 70% was expected in FY27 (T4)",
+     "market": null
+    },
+    "numbers_note": "The ₹12 crore capex is for the JCO press as stated by an analyst in T3. Condenser capex is not split out.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹120-140 crore of stated potential is about 9-11% of ₹1,281 crore of sales, and a smaller share as total sales grow.",
+    "earnings_effect": "Described as higher-value product that should lift the blended margin toward the 18% target. Not quantified.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "On a capacity perspective we are running around 25% to 30% currently."
+     },
+     {
+      "doc": "T4",
+      "quote": "And on the side of value-added welded tube, which is INR120-INR140 in between that."
+     },
+     {
+      "doc": "T3",
+      "quote": "Third, we have also installed a tandem JCO press for manufacturing longer welded pipes."
+     }
+    ],
+    "watch": "Utilisation depends on winning power-sector approvals and tenders, and the latest call gives no update on it."
+   },
+   {
+    "name": "New domestic end-markets: CNG stations, semiconductors, solar",
+    "kind": "customer_class",
+    "what": "Beyond its traditional sectors, the company reports enquiries and early order conversion from CNG station infrastructure, semiconductor fabs and solar manufacturing. No values are given.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned from May 2026; order conversion reported in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for these sectors.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the same time, we are seeing encouraging inquiries and order conversion from newer areas such as CNG station infrastructure, semiconductor, and solar power."
+     }
+    ],
+    "watch": "The volumes are unquantified, and management said pipeline projects may not convert."
+   },
+   {
+    "name": "Export shift toward the United States",
+    "kind": "geography",
+    "what": "Exports reached a record ₹147.2 crore in Q2 FY27, up more than 55% on the previous quarter, led mainly by US distributors. The US now accounts for more than half of the export order book. Earlier in FY26 it was about 20-25% of exports, with Europe at 60-65%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "US orders picked up from Q1 FY27 after US tariff clarity in early 2026",
+    "numbers": {
+     "revenue_cr": 147.2,
+     "revenue_period": "Q2 FY27 (all exports)",
+     "share_of_sales_pct": 41,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exports to stay at or above 30% of revenue; about 40% of the pipe order book is exports",
+     "market": null
+    },
+    "numbers_note": "The figures are for all exports. The US share of revenue is not separately stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 40% of the order book is exports and more than 50% of that is the US, which is roughly 20% of the order book.",
+    "earnings_effect": "Exports are normally higher-margin, but higher export freight cut EBITDA per kg from ₹64 to ₹62 in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "while exports stood at all time high of INR 147 crores, growing by more than 55% sequentially and 27 YoY%"
+     },
+     {
+      "doc": "T1",
+      "quote": "Again, more than 50% is from U.S.A., and around 40 odd percent towards Europe."
+     }
+    ],
+    "watch": "US demand comes through distributors and is exposed to tariff changes and freight costs that the company could not fully pass on."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-26",
+    "what": "Letter of intent for stainless-steel pipe spools for data-centre cooling",
+    "customer": "A leading data-centre operator (unnamed)",
+    "value_cr": 185,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "our order book today stands at INR450 crores without LOI of INR185 crores that we have recently awarded by one of the leading data centers and remains well diversified."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "First firm pipe-spooling order converted from the ₹185 crore LOI",
+    "customer": "Data-centre customer (unnamed)",
+    "value_cr": 29,
+    "new_segment": true,
+    "doc": "F036",
+    "quote": "has received order worth Rs. 29 Crore for pipe spooling from a data centre customer, forming part of the Rs. 185 crore Letter of Intent (LOI) received earlier."
+   },
+   {
+    "date": "2026-05-26",
+    "what": "Lowest bidder (L1) in power-sector pipe tenders, expected to convert to orders",
+    "customer": "BHEL",
+    "value_cr": 50,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We had already L1 in some of the tender, which we're about to get order in the next 1 or 1.5 months, almost more than INR50 crores order we're L1."
+   }
+  ],
+  "order_book": {
+   "value_cr": 670,
+   "as_of": "2026-11-05",
+   "doc": "T1",
+   "quote": "Our order book also remains strong at over INR 670 crores, including INR ~30 crores order recently received from data center."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "India's data-centre build-out is creating demand for stainless-steel cooling pipework.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "India data center capacity, what we believe was around 1.3 gigawatt roughly in 2025, which is targeting to grow by 8x around 10.5 gigawatt in coming 5 years."
+   },
+   {
+    "condition": "A multi-year wave of power-sector (thermal) tenders is expected for stainless-steel boiler and condenser tubes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So we are anticipating in the next four to five years almost more than 8,0000 metric ton demand will come from the in-power sector."
+   },
+   {
+    "condition": "Higher export freight and fuel costs tied to the Middle East conflict cut Q2 FY27 margins. Power and fuel costs are up at least 1% of sales.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Additionally, higher export freight and fuel costs impacted margin."
+   },
+   {
+    "condition": "The EU cut its safeguard import quota for stainless-steel pipes. Management says the impact on the company is limited.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Whatever quotas Europe was having previously, they decreased quota by, say, for example, around 15%-20% year about."
+   },
+   {
+    "condition": "Anti-dumping duty on stainless-steel pipe imports protects domestic makers but is due to lapse around December 2027.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "It has come in December 2022. On stainless steel stainless pipe, and it is there for 5 years, so primarily, it should be ended by December 2027."
+   }
+  ],
+  "summary": "The genuinely new business at Venus is pipe spooling for data centres. It started production on 20 October 2026, has a ₹185 crore letter of intent from one customer, and has a first firm order of ₹29 crore. Management targets about ₹70 crore of spooling revenue in H2 FY27 at more than 30% EBITDA, and stated capacity of ₹250-300 crore a year (about 20% of today's ₹1,281 crore sales). Fittings, started in May 2026, are the second new line: ₹8.9 crore so far (2.5% of Q2 sales), with ₹40-50 crore expected in H2 and a ₹180-200 crore peak at a 17-20% margin. Alongside these sit larger seamless capacity, value-added welded and condenser tubes, early orders from CNG, semiconductor and solar customers, and a sharp rise in US exports. If the targets are met, these higher-margin lines plus about ₹28-30 crore of annual interest savings could lift earnings. That would follow the ₹372 crore preferential allotment, of which about ₹344 crore goes to repay debt. Earnings have been flat at ₹24-26 crore a quarter for many quarters, and Q2 FY27 EBITDA margin fell to 14.3% because of freight and higher prices. Management has pushed its 18% blended-margin goal to FY28. What is still unproven: the spooling business rests on one customer whose LOI is mostly unconverted, fittings are behind the earlier guidance, and no spooling margin has yet appeared in reported results.",
+  "nothing_new_because": null
+ }
+}

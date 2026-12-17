@@ -1,0 +1,806 @@
+{
+ "symbol": "SANDUMA",
+ "stamp": "6577a8da8bdab9bdf9f1ce0d29ae2867",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:12:57",
+ "usage": {
+  "input": 59786,
+  "output": 14079,
+  "seconds": 106
+ },
+ "cost_usd": 0.520724,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5601.0,
+   "sales_prev_ttm_cr": 4640.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1506.0,
+   "sales_growth_latest_quarter": 0.22240259740259738,
+   "opm_pct": 25.0,
+   "industry": "Iron & Steel",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 617
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844038",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729813",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — grant of Consent for Operation - Expansion (CFO-Expand)",
+    "doc_id": "106440503",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — approval of Scheme of Amalgamation between the Promoter Group Companies",
+    "doc_id": "106451039",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — receipt of allocation of Maximum Permissible Annual Production",
+    "doc_id": "106452093",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — clarification on increase in volume of the Company's shares",
+    "doc_id": "106468362",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Change in Management — change in position of Chief Risk Officer of the Company",
+    "doc_id": "106496494",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Sandur Manganese & Iron Ores Limited has submitted to the Exchange, the outcome of Board meeting held on 4 February 2026",
+    "doc_id": "106519889",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended 31 December 2025",
+    "doc_id": "106519954",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — early redemption of Non-Convertible Debentures",
+    "doc_id": "106520029",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Board comments on fine levied by Stock Exchange",
+    "doc_id": "106520088",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Notice of early redemption of Non-Convertible Debentures",
+    "doc_id": "106522159",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — completion of early redemption of Non-Convertible Debentures",
+    "doc_id": "106552901",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Delisting Approval for Non-Convertible Debentures from BSE Limited",
+    "doc_id": "106566068",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — execution of Forest Lease Agreement in favour of the Company for establishing a Downhill Conveyor Pipe System",
+    "doc_id": "106585321",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Order from Hon ble High Court of Karnataka",
+    "doc_id": "106606845",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "General Updates — update on closure of SPPL, Wholly Owned Subsidiary through voluntary liquidation",
+    "doc_id": "106607183",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Sandur Manganese & Iron Ores Limited has submitted to the Exchange, outcome of Board meeting inter-alia containing the financial results for the period ended March 31, 2026 and final dividend for the financial year 2025-26",
+    "doc_id": "106613512",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613530",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — appointment of Internal Auditor",
+    "doc_id": "106613562",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 09, 2026.",
+    "doc_id": "106692185",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Adoption of new line(s) of business — re-branding of the Group and venturing into new lines of business",
+    "doc_id": "106692254",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106692282",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Change in Management — change in position of Chief Financial Officer of the Company",
+    "doc_id": "106692479",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106692639",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — communication to shareholders regarding Deduction of Tax on Dividend, Update of BankAccount and Other Details",
+    "doc_id": "106698589",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Letter to shareholders whose e-mail addresses are not registered with Company/ Registrar to an Issue & Share Transfer Agent/ Depository Participants",
+    "doc_id": "106711502",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Sandur Manganese & Iron Ores Limited has submitted to the Exchange, the outcome of Board meeting inter-alia containing financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729194",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — unaudited standalone and consolidated financial results for the quarter ended 30 June 2026",
+    "doc_id": "106729234",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — authorisation for determining materiality of an event or information",
+    "doc_id": "106729257",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Acquisition — approval for incorporation of Wholly Owned Subsidiaries",
+    "doc_id": "106729347",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Acquisition — incorporation of Royal Sandur Academy Private Limited, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106744805",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Acquisition — icorporation of Royal Sandur Hospitality Private Limited, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106752544",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — change in name of Material Subsidiaries of the Company",
+    "doc_id": "106760372",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Action(s) taken or orders passed — receipt of penalty order by Royal Sandur Metals Private Limited (formerly Arjas Steel Private Limited), Material Subsidiary of the Company",
+    "doc_id": "106776617",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Acquisition — approval for incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106783366",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Acquisition — incorporation of Royal Sandur MedTech Private Limited, Wholly Owned Subsidiary of theCompany",
+    "doc_id": "106795297",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Royal Sandur forays into Medical Devices and Consumables; Royal Sandur MedTech leases land at Andhra Pradesh MedTech Zone, Visakhapatnam\".",
+    "doc_id": "106824642",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Sandur Manganese & Iron Ores Limited has submitted to the Exchange the outcome of Board meeting inter-alia containing the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842345",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended30 September 2026",
+    "doc_id": "106842408",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106842450",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Resignation — Resignation of Mrs Latha Pillai as Independent Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106842483",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106842563",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106842771",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Cessation — completion of term of G. P. Kundargi as an Independent Director w.e.f. November 11, 2026.",
+    "doc_id": "106855245",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Grant of Environmental Clearance by Ministry of Environment, Forest and Climate Change'.",
+    "doc_id": "106855360",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press and media release dated November 19, 2026, titled \"Sandur plans Rs.280 crore beneficiation capex, targets up to 1.7 MTPA of upgraded ore output\".",
+    "doc_id": "106865925",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — extension of validity of Forest Clearances for Mining Lease Nos.2678 and 2679",
+    "doc_id": "106875390",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sandur Manganese & Iron Ores is a merchant miner of manganese ore and iron ore from two leases in Sandur, Karnataka. It also makes ferroalloys (silicomanganese and ferromanganese), coke and captive power at its Vyasankere plant. Since November 2024 it has owned Royal Sandur Metals (formerly Arjas Steel) and its subsidiary Royal Sandur Green Steel, which make special bar quality (SBQ) alloy steel mainly for automotive OEMs at plants in Andhra Pradesh and Punjab. The documents give no segment shares of sales. In Q2FY27 consolidated total income was ₹1,519 crore against standalone total income of ₹593 crore, so the subsidiaries, which are mostly the steel business, now make up the larger part of the group's revenue.",
+  "new": [
+   {
+    "name": "Steel business (Royal Sandur Metals, formerly Arjas Steel)",
+    "kind": "acquisition",
+    "what": "The company bought Arjas Steel, an SBQ and alloy steel maker serving automotive OEMs, and took control on 11 November 2024. This moved it from merchant mining into specialty steel. In Q2FY27 the steel business sold 1.12 lakh tonnes at an average ₹78,422 per tonne. Sales volume was up 11% year on year and realisation was up 5% on the previous quarter.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquisition completed November 2024; consolidated with effect from 11 November 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Amongst the top 5 players in SBQ steel"
+    },
+    "numbers_note": "The 11% growth figure is year-on-year sales volume in Q2FY27, not revenue. The documents do not state steel revenue separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Stated Q2FY27 steel sales of 1.12 lakh tonnes at ₹78,422 per tonne work out to roughly ₹878 crore. That is more than half of the ₹1,506 crore of quarterly sales.",
+    "earnings_effect": "The company says SBQ steel earns better realisations and margins than commodity steel, and that steel profitability is robust. However, the consolidated EBITDA margin of 26% is well below the standalone mining-led margin of 44%. That gap implies steel earns lower margins than the mining business.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Integrated into SMIORE via strategic business acquisition with effect from 11 November 2024"
+     },
+     {
+      "doc": "P2",
+      "quote": "Arjas Steel has kept pace with its volume throughput, with production and sales volumes improving 10% and 9% YoY respectively."
+     }
+    ],
+    "watch": "Steel demand depends on the automotive cycle, and a lower-margin steel business now dominates group revenue."
+   },
+   {
+    "name": "Punjab green-steel (EAF) plant expansion",
+    "kind": "capacity",
+    "what": "A capex of ₹220 crore has been approved at step-down subsidiary Royal Sandur Green Steel to lift the Punjab plant's capacity from 1.20 to 1.70 lakh tonnes a year of SBQ steel. The electric arc furnace is due within 18 months of project start and the rolling mill within 22 months, followed by a 6-month ramp-up. The company presents this as strengthening its green-steel presence through the EAF route.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Capex approved in Q2FY27 (disclosed November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 220,
+     "target": "EAF within 18 months and rolling mill within 22 months from the start of the project, followed by a 6-month ramp-up to full production",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated in LTPA (lakh tonnes per annum); 0.5 LTPA is 50,000 tonnes.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Adding 0.5 lakh tonnes at the Q2FY27 steel realisation of ₹78,422 per tonne gives roughly ₹390 crore a year. That is about 7% of the trailing sales of ₹5,601 crore, reached only after about 28 months.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The project will enhance the plant’s capacity from 1.20 LTPA to 1.70 LTPA of Special Bar Quality (SBQ) steel."
+     }
+    ],
+    "watch": "Full output is more than two years away, and the documents do not say whether the project has formally started."
+   },
+   {
+    "name": "Bright bar and heat treatment facility",
+    "kind": "capacity",
+    "what": "Royal Sandur Metals is spending ₹100 crore on a new bright bar facility and a heat treatment facility, built as one integrated complex. It is meant to deepen the value-added steel product portfolio. Commissioning is expected within 20 months of project start.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in the Q2FY27 presentation, November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "expected to be commissioned within 20 months from project commencement",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity or revenue figure for the facility, only the ₹100 crore outlay.",
+    "earnings_effect": "The company presents it as part of a value-added product focus. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Royal Sandur M etals has undertaken a value-add project with a capital outlay of ₹100 crore towards setting up a new Bright Bar Facility and a Heat Treatment Facility"
+     }
+    ],
+    "watch": "Without capacity or pricing figures its contribution cannot be judged."
+   },
+   {
+    "name": "Medical devices and consumables (Royal Sandur MedTech)",
+    "kind": "business_line",
+    "what": "The company has set up a wholly owned subsidiary, Royal Sandur MedTech, to make medical consumables such as catheters, IV cannula, syringes and IV sets. In October 2026 the subsidiary leased 6.2 acres at the Andhra Pradesh MedTech Zone in Visakhapatnam. Its board has approved ₹390 crore of capex, with commercial production targeted by December 2027. This is a business entirely unrelated to mining and steel.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved the new line on 9 July 2026; subsidiary incorporated 25 September 2026; land lease October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 390,
+     "target": "to start the commercial production by December 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target, capacity or market size is stated. Only the ₹390 crore capex is given, which is about 7% of trailing sales of ₹5,601 crore.",
+    "earnings_effect": "Investment phase until production starts. Margins are not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Subsequently , the Board of Royal Sandur MedTech has approved a CAPEX of ₹390 cro re towards this project to start the comm ercial production b y December 2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "The facility will target the manufacturing of products including catheters, IV cannula, syringes and IV sets."
+     },
+     {
+      "doc": "F020",
+      "quote": "The Company will be venturing into new lines of business namely Hospitality; Academy (education, sports, infrastructure, training/ coaching and connected businesses); Medical Devices and Consumables Manufacturing."
+     }
+    ],
+    "watch": "The company has no stated experience, customers or regulatory approvals in medical devices, and there is no revenue target."
+   },
+   {
+    "name": "Hospitality and Academy ventures",
+    "kind": "business_line",
+    "what": "Under the new 'Royal Sandur' group identity, the company incorporated Royal Sandur Academy (14 August 2026) and Royal Sandur Hospitality (21 August 2026) as wholly owned subsidiaries. The Academy covers education, sports, infrastructure, training and coaching. Beyond incorporation, no project, capex or plan is described.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 9 July 2026; incorporated August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, revenue or project details for either venture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Royal Sandur Academy Private Limited has been incorporated as a Wholly Owned Subsidiary of the Company vide Certificate of Incorporation dated 14 August 2026"
+     },
+     {
+      "doc": "F031",
+      "quote": "Royal Sandur Hospitality Private Limited has been incorporated as a Wholly Owned Subsidiary of the Company vide Certificate of Incorporation dated 21 August 2026"
+     }
+    ],
+    "watch": "These are empty shells so far and could divert capital from the core business."
+   },
+   {
+    "name": "In-mine iron ore beneficiation plant",
+    "kind": "technology",
+    "what": "The company is building its first in-mine iron ore beneficiation plant at Deogiri. It is meant to upgrade ore from about 50% to over 60% iron content and to yield up to 1.7 MTPA of upgraded ore. Civil works are underway and critical equipment has been ordered. The first 3.5 MTPA unit is targeted for August 2027 (Q2FY28), and the plant has been reconfigured into two 3.5 MTPA units.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Commenced in Q1FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 280,
+     "target": "First 3.5 MTPA unit at Deogiri is targeted for commissioning in August 2027",
+     "market": null
+    },
+    "numbers_note": "The Q1FY27 presentation (P2) gave committed capex of ₹285 crore. The 19 November 2026 press release (F045) says about ₹280 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Up to 1.7 MTPA of upgraded ore is stated, but no realisation for upgraded ore is given. The output also replaces lower-grade ore sales rather than adding to them, so the revenue gain cannot be sized.",
+    "earnings_effect": "The company expects it to improve ore quality and optimise average iron ore sales realisations. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "First 3.5 MTPA unit at Deogiri is targeted for commissioning in August 2027; beneficiation process is expected to improve Fe (iron) content from about 50% to over 60%."
+     },
+     {
+      "doc": "P2",
+      "quote": "We have committed a capital expenditure of ₹285 crore towards this project, which is expected to be commissioned in Q2FY28."
+     }
+    ],
+    "watch": "The price premium for upgraded ore and the cost of beneficiation are not disclosed."
+   },
+   {
+    "name": "Enhanced environmental clearance for iron ore mining",
+    "kind": "capacity",
+    "what": "On 11 November 2026 the environment ministry granted an environmental clearance for Mining Lease 2678. It raises iron ore run-of-mine capacity from 7.85 to 9.42 MTPA and cuts manganese ore run-of-mine capacity from 1.34 to 0.733 MTPA. Operating at the higher level still needs further regulatory approvals. Separately, forest clearances for both leases were extended to 31 December 2033.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "EC granted 11 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The clearance is stated in run-of-mine tonnes, which differ from the 4.45 MTPA iron ore production capacity the company states.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not say how much saleable output or permitted annual production the higher clearance will translate into.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "has granted Environmental Clearance (EC) to the Company’s iron ore and manganese ore mine (Mining Lease No.2678) for enhancement of production of iron ore RoM capacity from 7.85 Million Tonnes Per Annum (MTPA) to 9.42 MTPA"
+     },
+     {
+      "doc": "F044",
+      "quote": "The Company will initiate further regulatory approvals for operating at enhanced levels."
+     }
+    ],
+    "watch": "Actual production limits are set by the Supreme Court-appointed Monitoring Committee and other approvals still to come."
+   },
+   {
+    "name": "Iron ore volume ramp-up to 4.45 MTPA capacity",
+    "kind": "capacity",
+    "what": "Iron ore production capacity has risen from 1.60 MTPA to 3.81 MTPA and then to 4.45 MTPA. In Q2FY27 iron ore production rose 30% and sales 59% year on year, to 12.45 lakh tonnes, at ₹2,975 per tonne.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Capacity raised in steps since FY24; at 4.45 MTPA in FY26 and FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 59,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 59% growth figure is Q2FY27 year-on-year sales volume, not revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "12.45 lakh tonnes at ₹2,975 per tonne is roughly ₹370 crore in Q2FY27, about a quarter of the ₹1,506 crore of quarterly sales.",
+    "earnings_effect": "The company describes fully mechanised iron ore mining as contributing to higher margins and substantial operating leverage.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "iron ore production capacity has risen from 1.60 MTPA to 3.81 MTPA, and further to 4.45 MTPA."
+     },
+     {
+      "doc": "P1",
+      "quote": "Iron ore production and sales grew 30% and 59% YoY respectively"
+     }
+    ],
+    "watch": "Iron ore realisation fell 4% in Q2FY27, and volumes are capped by permitted production limits."
+   },
+   {
+    "name": "Downhill conveyor system to the railway siding",
+    "kind": "technology",
+    "what": "A 1.2 km downhill pipe conveyor from the Kammathuru mine to the railway siding has been completed and capitalised in Q1FY27. The company says it is the first private mine in Ballari and Vijayanagara to set one up. Commercial use awaits Department of Mines and Geology approval to integrate the weighbridge with the ILMS portal. The company expects direct delivery to the siding to fetch better realisations.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Completed and capitalised in Q1FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "P2 said it was looking to commence commercial operations by Q2FY27; P1 says it still awaits DMG approval",
+     "market": null
+    },
+    "numbers_note": "The commercial-start target slipped between the Q1FY27 and Q2FY27 presentations.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a logistics improvement, and no revenue or realisation gain is quantified.",
+    "earnings_effect": "Expected to fetch better realisations. No figure is given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The project will enable environment-friendly transportation of ore as the ore will now be delivered directly to the railway siding, for the ease of our customers."
+     },
+     {
+      "doc": "P1",
+      "quote": "We await the approval from the Department of M ines and Geology (DM G) for the integratio n of the weig hbridge with the ILM S portal."
+     }
+    ],
+    "watch": "It is still not operating, pending a regulatory approval."
+   },
+   {
+    "name": "Restart of two idle coke oven batteries",
+    "kind": "capacity",
+    "what": "Only 2 of 4 coke oven batteries now run, mostly under a contract manufacturing agreement. Work has begun to restart the other two, with commercial production expected in Q4FY27. The extra waste-heat power is expected to support higher ferroalloy volumes.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Process initiated in Q1FY27; work commenced by Q2FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect to commence commercial production from these batteries in Q4FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No output, realisation or revenue figure is given for the restarted batteries.",
+    "earnings_effect": "The company expects higher energy generation to support higher ferroalloy volumes and better profitability for that segment.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "For the remaining 2 batteries, we have already commenced work to restart them, and we expect to commence commercial production from these batteries in Q4FY27."
+     }
+    ],
+    "watch": "Demand and pricing for the extra coke are not described."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Manganese ore prices have risen sharply: realisations were up 7% quarter on quarter and 43% year on year in Q2FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "manganese ore realisations improved further by 7% sequentially, building on the 15% improvement in Q1FY27, and now stand 43% higher YoY compared to Q2FY26."
+   },
+   {
+    "condition": "Steel prices rose across the industry, lifting the steel subsidiary's realisations.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "the improvement in sales realisations, up 6% sequentially following the recent price increases across the industry"
+   },
+   {
+    "condition": "Broader iron and steel market conditions have been improving, helping ferroalloys.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Market conditions for the broader iron and steel industry have been improving over the last few quarters, and this is now reflecting in an encouraging performance for the Ferroalloys segment as well."
+   },
+   {
+    "condition": "The Karnataka High Court upheld a forest department demand for ₹131.25 crore of compensatory afforestation cost plus land, tied to extending the forest lease.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F014",
+    "quote": "dismissed the Writ Petition filed by the Company to set aside the communication dated 20 June 2025 by the Deputy Conservator of Forests (DCF), State of Karnataka demanding cost of compensatory afforestation amounting to ₹131.25 crore and providing land for compensatory afforestation."
+   },
+   {
+    "condition": "Forest clearances for both mining leases were extended to the end of the lease period in 2033, removing the risk around the December 2026 expiry.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F046",
+    "quote": "has accorded its approval for extension of the validity of the existing Forest Clearances for Mining Lease (ML) Nos.2678 and 2679 co-terminus with the respective Mining Lease periods i.e., up to 31 December 2033"
+   }
+  ],
+  "summary": "The biggest change at Sandur is already in the numbers. The November 2024 acquisition of SBQ steel maker Royal Sandur Metals turned a high-margin merchant miner into a mostly steel company by revenue. Q2FY27 steel sales of 1.12 lakh tonnes at ₹78,422 per tonne amount to more than half of quarterly sales, which also explains why the consolidated EBITDA margin (26%) is far below the standalone mining margin (44%). The steel business is growing further through a ₹220 crore expansion of the Punjab EAF plant from 1.2 to 1.7 lakh tonnes, worth roughly 7% of current sales at today's prices but more than two years away, and a ₹100 crore bright bar and heat treatment complex. In mining, a ₹280–285 crore beneficiation plant (first unit August 2027), a new environmental clearance for higher iron ore output, a completed but not yet operating downhill conveyor, and the restart of two coke batteries in Q4FY27 should support volumes and realisations, but none is quantified in revenue terms. The genuinely new-to-company step is medical devices and consumables: ₹390 crore of capex, land leased at the Visakhapatnam MedTech Zone, and production targeted by December 2027. No revenue target is given and the company has no stated experience in the field. Hospitality and Academy subsidiaries have been incorporated but have no stated plans. Strong manganese and steel prices and the extension of forest clearances to 2033 are current tailwinds, while the ₹131.25 crore compensatory afforestation demand and a 4% dip in iron ore realisations are headwinds. The documents contain no call transcript and no order book.",
+  "nothing_new_because": null
+ }
+}

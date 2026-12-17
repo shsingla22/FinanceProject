@@ -1,0 +1,521 @@
+{
+ "symbol": "ICRA",
+ "stamp": "0f76d11770bd2b5539fb396cfbe4b99b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:55",
+ "usage": {
+  "input": 63810,
+  "output": 11049,
+  "seconds": 88
+ },
+ "cost_usd": 0.47622000000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 680.0,
+   "sales_prev_ttm_cr": 518.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 178.0,
+   "sales_growth_latest_quarter": 0.2992700729927007,
+   "opm_pct": 37.0,
+   "industry": "Ratings",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 900
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855574",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646935",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835179",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717888",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Resignation — Resignation of Mr Chandran & Raman, Chartered Accountants as Other of the company w.e.f. December 12, 2025.",
+    "doc_id": "106467268",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106470513",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — ICRA Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509874",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Q3 FY2026 RESULTS PRESS RELEASE\".",
+    "doc_id": "106509988",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation'.",
+    "doc_id": "106510105",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Disclosures under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106585521",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106627811",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106630102",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — ICRA Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634015",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106634050",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106634133",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Q4 FY2026 RESULTS PRESS RELEASE\".",
+    "doc_id": "106634175",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106679175",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Deed of modification'.",
+    "doc_id": "106683783",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report 2025-26'.",
+    "doc_id": "106686199",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation regarding letters to shareholders whose email id are not registered'.",
+    "doc_id": "106686269",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106713543",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — ICRA Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716999",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106717004",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release\".",
+    "doc_id": "106717008",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Group ICRA today unveiled its new visual identity'.",
+    "doc_id": "106717555",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106811288",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — ICRA Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834869",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Q2 FY2027 Results Press Release\".",
+    "doc_id": "106834941",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106835108",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation — Resignation of Mr Stephen Arthur Long as Non- Executive Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106851030",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106851060",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — Appointment of Mr Cheung Hoo Lau as Non- Executive Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106885062",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ICRA is an Indian credit rating agency. Its Ratings & ancillary services segment rates bank loans, bonds, commercial paper and securitisation deals for Indian borrowers. Its Risk & Analytics (R&A) segment sells data, analytics, outsourced knowledge services and risk/regulatory software to its anchor client Moody's, to banks, lenders and asset managers, and to global enterprises. In H1 FY2027 group revenue was ₹341.2 crore, of which Ratings was ₹182.6 crore (about 53%) and R&A the rest (about 47%). Management says R&A was 50% of group revenue at FY2026 end on a pro forma basis. Within R&A, the KnowTech services business (mostly Moody's work) is about 60% and the BankTech and CapTech software and data businesses about 40%. The anchor client's share of R&A revenue has fallen to 49% from 80% in FY2021.",
+  "new": [
+   {
+    "name": "BankTech risk and regulatory software platform built through the Fintellix and D2K acquisitions",
+    "kind": "acquisition",
+    "what": "ICRA bought Fintellix, a RiskTech/RegTech software company. Fintellix structures banks' data for regulatory reporting and runs credit-risk analytics such as early warning signals and expected credit loss (ECL). ICRA had earlier bought D2K, a banking software and engineering firm. Both became 100% owned in mid-2026, and management says operational integration was complete by end-September 2026. The two now sit with ICRA's older risk-management solutions in one BankTech division with a single product roadmap. This is the main driver behind the shift of ICRA's revenue mix away from Moody's work and toward product-led software.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Fintellix consolidated from October 2025 (first stake announced June 2025, 100% from 28 July 2026); D2K first acquired about three years ago, 100% control from mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management gives no guidance. It says product-led BankTech-type businesses earn 'anywhere between 20% to 35% EBITDA margins. And we will also be pursuing on those lines.'",
+     "market": "Every single lender or regulated entity in the banking space, as management puts it"
+    },
+    "numbers_note": "Fintellix revenue is not disclosed separately. R&A segment revenue rose from ₹103.6 crore in H1 FY2026 to ₹161.0 crore in H1 FY2027, and the company says this 'primarily reflected Fintellix consolidation'. Non-KnowTech businesses (BankTech plus CapTech) are about 40% of R&A, which works out to roughly 19% of group sales. A note to accounts cited on the May 2026 call puts Fintellix EBITDA at about 26%. R&A EBITDA was ₹47.1 crore in H1 FY2027, up 35%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "BankTech and CapTech together are about 40% of R&A, and R&A is about 47–50% of group sales. That puts them near 19–20% of the ₹680 crore trailing sales today. Management says the R&A quarterly run-rate has been flat at about ₹80 crore since the acquisition and gives no growth guidance, which supports staying in this band rather than above it.",
+    "earnings_effect": "Lower margin than the KnowTech business it is replacing in the mix. Management says BankTech and CapTech 'have slightly lower margins' and that the resulting margin compression was budgeted. Acquisition-related depreciation and amortisation kept R&A segment results flat at about ₹30 crore in H1, even though R&A EBITDA rose 35%. Management says the acquired companies need investment now and gives no timeline for them to add to earnings per share.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "R&A growth was led by the acquisition of Fintellix, with steady demand for risk and regulatory solutions and favourable currency movement"
+     },
+     {
+      "doc": "P1",
+      "quote": "The R&A segment results include acquisition-related depreciation and amortisation. R&A EBITDA increased by 35% YoY to ₹ 47.1 crore in H1 FY2027"
+     },
+     {
+      "doc": "T1",
+      "quote": "The KnowTech business contributes about 60% to the Risk & Analytics business and 40% is contributed to by the other businesses."
+     }
+    ],
+    "watch": "R&A revenue has been flat at about ₹80 crore a quarter since the acquisition, D2K and Fintellix have been loss-making at the net level according to an analyst on the call, and management will not give a date for them to turn profitable."
+   },
+   {
+    "name": "International expansion of Risk & Analytics into the US, Europe and Middle East",
+    "kind": "geography",
+    "what": "Management plans to sell its risk/regulatory software together with KnowTech services in the US, Europe and the Middle East, through both organic investment and acquisitions. Until now international sales outside Moody's were won mostly through partners or remote engagements, with very little local presence. The CFO says the company is now investing in the US.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated in the November 2026 call and the October 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management says more than half of non-Moody's R&A revenue is domestic. Group dollar revenue was roughly USD 18 million in FY2026, mostly the anchor-client work, and no separate figure is given for the new markets.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, investment amount or target is given for the new geographies.",
+    "earnings_effect": "Management says margins in the 20–35% EBITDA band depend on shifting the mix toward developed markets. It calls the current period a build-out and investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Along with that, we are looking to expand internationally. We have identified certain markets and certain opportunities, very specifically in Europe, the U.S and the Middle East."
+     },
+     {
+      "doc": "T1",
+      "quote": "But all of this, we have until now been able to acquire and deliver with very limited local presence in those markets, largely through partners or remote engagements."
+     },
+     {
+      "doc": "P1",
+      "quote": "Expansion opportunities across the US, Europe and Middle East; combining Knowledge Tech services with traditional risk tech solutions"
+     }
+    ],
+    "watch": "There is no stated budget, timeline or customer win yet, and management says it will compete against large global RegTech players, system integrators and the Big Four."
+   },
+   {
+    "name": "Enterprise risk offerings for insurers, brokers and private markets",
+    "kind": "customer_class",
+    "what": "R&A plans to move from point solutions in credit risk to broader enterprise-risk offerings. It wants to serve insurance companies, brokers and private-markets clients beyond its current base of banks, lenders, asset managers and regulators. Management describes this as an adjacent foray. The presentation shows it as a future target, not a current offering.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Set out in the October 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, customers or target for these new client classes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expanded offerings across Enterprise Risk Serving Insurance, Broker and Private Markets"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, it is all types of financial institutions, obviously, a high concentration within the lending universe, but we are trying to foray into some of the other adjacent areas."
+     }
+    ],
+    "watch": "This is a stated direction with no product launch or customer named."
+   },
+   {
+    "name": "AI-native and agentic products ('intelligence-as-a-service')",
+    "kind": "technology",
+    "what": "ICRA is embedding AI and agentic capabilities into its R&A products and data offerings. It aims to reposition R&A as an 'intelligence as a service' provider that combines software, proprietary data, models and services. It says it has introduced AI-native capabilities in select existing products and deployed AI agents in some internal processes.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "AI roadmap described in May 2026; AI-native capabilities in select products reported in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or investment figures are given for the AI offerings.",
+    "earnings_effect": "Management counts AI-led productivity gains among its future margin levers. It also says automation delivered to Moody's 'may not directly reflect in revenues', and automation has cut KnowTech growth.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Introduced AI-native capabilities across select existing products"
+     },
+     {
+      "doc": "T1",
+      "quote": "we are looking to redefine our products, reshape our products to become more AI-enabled, to have more AI embedded capabilities, to become more AI-centric."
+     }
+    ],
+    "watch": "AI may shrink billable services revenue, especially in KnowTech, faster than new AI products earn revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Fintellix India Private Limited",
+    "what": "Completed the acquisition of a majority of Fintellix, a risk and regulatory reporting software company, which has been consolidated from October 2025",
+    "opens": "Scaled RegTech/RiskTech products, technology and delivery capability for banks and regulators, in India and abroad",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the year, we completed the acquisition of Fintellix"
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "acquisition",
+    "with": "D2K Technologies India Private Limited (existing shareholders)",
+    "what": "ICRA Analytics agreed to buy the remaining 40% of D2K for ₹32 crore, taking it to 100%",
+    "opens": "Full control to invest in and integrate D2K's banking software and engineering capability into BankTech",
+    "value_cr": 32,
+    "doc": "F013",
+    "quote": "pursuant to which ICRA Analytics shall, upon closing, hold 100% of the equity share capital of D2K on a fully diluted basis."
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "acquisition",
+    "with": "Fintellix India Private Limited (minority holders)",
+    "what": "Bought the remaining 1.25% of Fintellix for ₹3.17 crore",
+    "opens": "Fintellix and its subsidiaries become wholly owned, allowing legal-entity simplification and full integration",
+    "value_cr": 3.17,
+    "doc": "F017",
+    "quote": "Fintellix has become a wholly-owned subsidiary of the Company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Banks move to an expected credit loss (ECL) framework from 1 April 2027, and capital market regulation is evolving",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "key regulatory developments, including banks transition to an expected credit loss framework effective 1st April 2027, along with the evolving capital market regulations are expected to sustain demand for risk modeling, data infrastructure and compliance-oriented solutions."
+   },
+   {
+    "condition": "RBI's Basel III credit risk-weight reset from 1 April 2027, which management expects to favour higher-quality rating agencies",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So we feel that if RBI goes ahead with this, we, as a rating agency, are likely to gain from this and this message has gone across to the market."
+   },
+   {
+    "condition": "Strong bank credit growth (21.4% YoY) as borrowers shift away from bonds because of high yields, which supports rating volumes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Bank credit growth has been supported by a shift in demand from bond market amid higher market yields and steady demand from corporate and retail segments."
+   },
+   {
+    "condition": "Elevated bond yields, rate hikes and a slowing economy keep bond issuance volatile; analysts note bond ratings carry higher fees than bank loan ratings",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Bond issuances will remain volatile as the outlook on macro factors remain uncertain and bond yields remain elevated."
+   },
+   {
+    "condition": "Automation and discontinued engagements are slowing the KnowTech services business, which is mostly done for Moody's",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "saw some moderation in growth due to discontinuation of certain engagements and increasing automation trends."
+   }
+  ],
+  "summary": "ICRA's genuinely new element is its build-out of a product-led Risk & Analytics business. The core of it is the Fintellix acquisition (consolidated from October 2025) and the D2K buyout, both fully owned by mid-2026 and integrated into a BankTech risk and regulatory software platform. These businesses, together with CapTech, already make up about 40% of R&A, or roughly a fifth of group sales of about ₹680 crore. On that basis they sit in the 10–25% band of group sales, but R&A revenue has been flat at about ₹80 crore a quarter since the acquisition and management gives no growth guidance. Their effect on earnings is negative for now: margins are lower than in the KnowTech business they replace, and acquisition amortisation kept R&A segment profit flat in H1 FY2027 despite 35% EBITDA growth. Management gives no date for the acquired units to add to profit. Further steps are at an early stage: expansion into the US, Europe and the Middle East is being invested in, offerings for insurers, brokers and private markets are only a stated target, and AI-native products are in development. None of these has stated revenue. Regulation is the main external tailwind, through the ECL transition and the Basel III reset from April 2027, while automation is eroding the Moody's services work.",
+  "nothing_new_because": null
+ }
+}

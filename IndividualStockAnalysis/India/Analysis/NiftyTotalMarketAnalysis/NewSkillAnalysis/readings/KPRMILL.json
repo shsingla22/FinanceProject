@@ -1,0 +1,240 @@
+{
+ "symbol": "KPRMILL",
+ "stamp": "87fb2890b9e467aeb1f444c99cb26e4a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:54",
+ "usage": {
+  "input": 19024,
+  "output": 6181,
+  "seconds": 54
+ },
+ "cost_usd": 0.199716,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7128.0,
+   "sales_prev_ttm_cr": 6696.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1940.0,
+   "sales_growth_latest_quarter": 0.18872549019607843,
+   "opm_pct": 26.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 238
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833969",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742147",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — K.P.R. Mill Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526026",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — K.P.R. Mill Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618385",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — the 23rd Annual General Meeting of the Members of K.P.R. Mill Limited will be held on Wednesday, the 29th day of July, 2026 at 02.30 P.M. Indian Standard Time (IST) through Video Conferencing ( VC ) / Other Audio Visual Means ( OAVM ).",
+    "doc_id": "106668680",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — Pursuant to Regulation 34(2)(f) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are submitting herewith the Business Responsibility and Sustainability Report for the Financial Year 2025 - 26, which also forms part of the 23rd Annual Report of the Company.",
+    "doc_id": "106678218",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — we wish to inform you that the Board of Directors of the Company at their Meeting held on 10th August, 2026 have approved the following Un-Audited Financial Results of the Company for the Quarter ended 30th June, 2026:1. Standalone 2. Consolidated In this connection, we are sending herewith the Certified True Copies of the aforesaid Results along with the Limited Review Report issued by the Statut",
+    "doc_id": "106734202",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Expansion and Modernization of Manufacturing Facilities across SegmentsWe wish to inform you that, the Board of Directors of K.P.R. Mill Limited (\"the Company\") in its meeting held on 10th August 2026 has approved a comprehensive capacity expansion and modernization plan across the Textil",
+    "doc_id": "106734219",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company at their Meeting held on 28th October, 2026 have approved the following Un-Audited Financial Results of the Company for the Quarter/Half-Year ended 30th September, 2026:1. Standalone 2. Consolidated In this connection, we are sending herewith the Certified True Copies of the aforesaid Results along with the Limited Review Reports iss",
+    "doc_id": "106831636",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "K.P.R. Mill is a vertically integrated textile and apparel maker in Coimbatore. It runs spinning mills (1,00,000 MT of yarn plus 10,500 MT of vortex viscose yarn), knitting, fabric processing and printing, and four garment plants with capacity for 204 million knitted garments a year. It exports garments to leading international brands in over 65 countries and sells yarn and fabric to over 1,500 regular domestic clients. It also runs a sugar (20,000 TCD), ethanol (470 KLPD) and co-generation business in Karnataka. In the H1 FY27 deck, garments are about ₹1,700 crore per half-year (roughly 44% of the ₹3,875 crore H1FY27 revenue), yarn and fabric ₹959–1,125 crore, sugar ₹343–416 crore and ethanol ₹248–400 crore. The extracted slide layout does not make clear which figure in each pair belongs to which half-year. North America is the largest export region at about 58–65% of exports.",
+  "new": [
+   {
+    "name": "₹1,225 crore expansion and modernisation programme across the textile chain",
+    "kind": "capacity",
+    "what": "On 10 August 2026 the Board approved seven projects. Three are greenfield: a garment plant in Odisha, a processing plant at Perundurai and a sweater factory. Four modernise and expand existing knitting and spinning units. Completion is scheduled from Q3 FY27 to Q2 FY28. The company expects about ₹2,000 crore of turnover from the programme, funded entirely from internal accruals, which matters because it is large against trailing sales of ₹7,128 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 10 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1225,
+     "target": "Expected Turnover from the above projects is around Rs.2,000 Crores",
+     "market": null
+    },
+    "numbers_note": "The ₹1,225 crore capex and ₹2,000 crore turnover cover all seven projects, including the Odisha and sweater projects listed separately below. Do not add those items to this one.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹2,000 crore of expected turnover is about 28% of trailing four-quarter sales of ₹7,128 crore. Against an enlarged base of about ₹9,128 crore it would be about 22%, which puts it in the 10–25% band. Some of it modernises existing units, so not all of it is incremental.",
+    "earnings_effect": "Not stated. The company says the capex is funded from internal accruals, and it reported net cash of ₹2,182 crore at H1FY27, so no debt burden is indicated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Total Investment for the above projects is Rs.1,225 Crores"
+     },
+     {
+      "doc": "P2",
+      "quote": "Expected Turnover from the above projects is around Rs.2,000 Crores"
+     },
+     {
+      "doc": "P2",
+      "quote": "Entire Capex will be met Through internal accruals"
+     }
+    ],
+    "watch": "The turnover target depends on on-time commissioning across seven projects and on export garment demand filling the new capacity. The H1FY27 deck (P1) gives no progress update on any of the projects."
+   },
+   {
+    "name": "Garment plant in Odisha (45 million garments a year)",
+    "kind": "geography",
+    "what": "This is a greenfield ready-made garment plant in Odisha costing ₹450 crore and due in Q1 FY28. It is the company's first garment facility outside its Tamil Nadu base as described in the documents. Its 45 million pieces would add about 22% to the existing 204 million garment capacity.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved 10 August 2026; completion expected in the 1st quarter of 2027-28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "1st Quarter of 2027-28 (expected completion)",
+     "market": null
+    },
+    "numbers_note": "This is part of the ₹1,225 crore programme above. No separate revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "45 million pieces against existing capacity of 204 million is about 22% more garment capacity. Garments are about 44% of sales, so the plant could add roughly 22% × 44% ≈ 10% of current sales. That is an inference from capacity, not a company figure.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "New Ready Made Garment manufacturing facility in ODISHA with a capacity of 45 Million"
+     },
+     {
+      "doc": "P1",
+      "quote": "4 State of the Art Garment facilities with a Capacity to produce 204 Million knitted Garments"
+     }
+    ],
+    "watch": "Garment volumes in H1 FY27 were flat at about 89–90 million pieces, well below the 204 million capacity, so filling more capacity is not proven."
+   },
+   {
+    "name": "Sweater manufacturing factory (2.5 million garments a year)",
+    "kind": "product",
+    "what": "This is a new ₹75 crore factory at Karumathampatti, Coimbatore, to make sweaters, due in Q4 FY27. The company otherwise describes itself as a knitted-garment maker, so sweaters extend its product range.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved 10 August 2026; completion expected in the 4th quarter of 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "4th Quarter of 2026-27 (expected completion)",
+     "market": null
+    },
+    "numbers_note": "This is part of the ₹1,225 crore programme above.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given. The 2.5 million pieces are about 1.2% of the existing 204 million garment capacity, which suggests a small contribution, but no price per piece is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "New Sweater Manufacturing"
+     }
+    ],
+    "watch": "This is a small, untested product line, and the documents give no customers or pricing for it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Government schemes to support the textile sector",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Government introduced new schemes to provide a boost to the textile sector."
+   },
+   {
+    "condition": "Free trade agreements with major economies",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "FTAs with major economies an encouraging factor."
+   }
+  ],
+  "summary": "The only genuinely new step in the documents is the ₹1,225 crore expansion and modernisation plan approved on 10 August 2026. It includes a first garment plant in Odisha (45 million pieces, ₹450 crore), a sweater factory (₹75 crore), a new processing plant and upgrades to knitting and spinning units. Management expects about ₹2,000 crore of turnover from it, roughly 28% of trailing sales of ₹7,128 crore, all funded from internal accruals; the company held net cash of ₹2,182 crore at H1FY27. Nothing from the programme is in sales yet, since completions run from Q3 FY27 to Q2 FY28, and the H1FY27 deck gives no progress update. Current results are strong without it: Q2 FY27 revenue rose 18.9% and EBITDA margin was 27.5%, against 20.4% a year earlier. That growth comes from the existing businesses; the sugar and ethanol figures look higher, but the extracted slides do not reliably show which period each value belongs to. The documents do not say what the projects will do to margins. The main uncertainty is whether export garment demand can fill new capacity, given that garment volumes were flat at about 90 million pieces in H1 against 204 million capacity. No orders, order book or partnerships are disclosed.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,703 @@
+{
+ "symbol": "BBOX",
+ "stamp": "ad8861c928586ff25646456744ab0650",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:45:31",
+ "usage": {
+  "input": 150355,
+  "output": 13461,
+  "seconds": 107
+ },
+ "cost_usd": 0.87064,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7005.0,
+   "sales_prev_ttm_cr": 6019.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1936.0,
+   "sales_growth_latest_quarter": 0.22145110410094637,
+   "opm_pct": 9.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 482
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866032",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751574",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657026",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540475",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448851",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859297",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740549",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Black Box Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106439490",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Adoption of revised Code of Conduct for prevention of insider trading'.",
+    "doc_id": "106439537",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on unaudited financial results for the quarter ended September 30, 2025.\".",
+    "doc_id": "106439723",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Intimation on conversion of Statutory Auditor s Firm into an LLP'.",
+    "doc_id": "106499352",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Black Box Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530913",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — the acquisition made by the step down subsidiary of the Company in Brazil",
+    "doc_id": "106531054",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Press Release for Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter ended December 31, 2025\".",
+    "doc_id": "106531058",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106536215",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"Black Box Completes Preferential Issue; Receives Rs. 386 Crore from Warrant Conversion\".",
+    "doc_id": "106573661",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Clarification with reference to significant movement in volume on the exchanges'.",
+    "doc_id": "106603198",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106619744",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Black Box completes acquisition of 2S Inovações Tecnológicas S.A.\".",
+    "doc_id": "106619745",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106635599",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — submission of Report for Violation of Code of Conduct under SEBI PIT Regulation",
+    "doc_id": "106635628",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Revised disclosure under Regulation 30 of SEBI LODR'.",
+    "doc_id": "106636615",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Black Box Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641185",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release for Audited Financial Results Q4FY26\".",
+    "doc_id": "106641229",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release (Revised) — a revised press release dated May 26, 2026, titled \"Press Release on Audited Financial Results Q4FY26\".",
+    "doc_id": "106641662",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Press Release on Alliance with AIONOS\".",
+    "doc_id": "106651156",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Change in Management — cessation of Senior Management Personnel",
+    "doc_id": "106686653",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Change in Management — revision of disclosure for cessation of Senior Management Personnel",
+    "doc_id": "106687954",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106692330",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106692349",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Black Box Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740355",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Unaudited Financial Results Q1FY27\".",
+    "doc_id": "106740427",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Black Box Limited has informed about revision in Company s Code of Conduct for Prevention of Insider Trading and Fair disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106740431",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — revision in Company s Code of Conduct for Prevention of Insider Trading and Fair disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106740533",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release on Data Centre Order from New Tier-1 U.S. Hyperscaler\".",
+    "doc_id": "106740534",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Financial Results Q1FY27' in Machine Readable Form.",
+    "doc_id": "106769560",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Black Box Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858297",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release on Unaudited Financial Results Q2FY27\".",
+    "doc_id": "106858309",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106868970",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"Press release on receipt of large customer order\".",
+    "doc_id": "106885816",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Black Box is a global digital-infrastructure integrator. It designs, builds and supports data-centre fit-outs, fibre and structured cabling, enterprise networks, modern-workplace systems and cybersecurity, and runs managed services for large enterprises and hyperscalers, mainly in the United States. North America was 66% of H1 FY27 revenue, Europe 10%, Latin America 7%, APAC 7%, India 6% and MEA 4%. By segment (as of FY26), Global Solutions Integration is about 84% of revenue, Technology Product Solutions (KVM, AV and control-room products) about 14%, and other services about 2%. Data centres were about 20% of Q2 FY27 revenue, against about 17% in FY26.",
+  "new": [
+   {
+    "name": "Hyperscale AI data-centre fit-out business",
+    "kind": "business_line",
+    "what": "Black Box installs the fibre and connectivity inside large AI data-centre campuses for hyperscalers and their general contractors. The work is almost entirely labour and services; the customer supplies the material. The company has won a new US hyperscaler ($131 mn), a further $55 mn multi-site order, and more than $250 mn of data-centre bookings in H1 FY27. It is hiring about 1,000 people in the US to execute this work. This is the main reason the order backlog roughly doubled to over $1 bn.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First data-centre site in 2012 (Sweden) and first North American site in 2017. A dedicated hyperscale team under Sean Maguire was built during FY26, and large hyperscaler wins followed from Q4 FY26 to Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2388,
+     "capex_cr": null,
+     "target": "We expect this contribution to increase to approximately 30% in FY27.",
+     "market": "$0.6tn+ data center infra market in 2025"
+    },
+    "numbers_note": "The 20% is data centres' share of Q2 FY27 revenue. The order value is H1 FY27 data-centre bookings of over $250 mn, converted at ₹95.51 per US$, the rate used in P1. At the Capital Markets Day (June 2026), data centres were said to be about 25% of the order book, rising toward 35-40%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management expects data centres to be about 30% of FY27 revenue. On FY27 revenue guidance of ₹7,800-8,000 crore, that is roughly ₹2,300-2,400 crore. Data-centre projects run 24-36 months and the backlog is now over $1 bn, so the share is set to stay above 25%.",
+    "earnings_effect": "Gross margin on hyperscaler work is 20-25%, below the company's roughly 30% blend. Management says the work is still accretive to the 10% EBITDA target because SG&A is spread over a larger base. Hiring ahead of revenue held EBITDA margin at 9.0% in Q2 FY27. Management expects to reach 10% in Q4 FY27 and 10-12% at scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The contribution of data centers to our Q2 FY27 revenue reached 20%, compared with approximately 17% in FY26. We expect this contribution to increase to approximately 30% in FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a gross margin perspective, it ranges between 20% and 25%, depending what kind of work that we are doing, averaging between 22% to 23% odd."
+     },
+     {
+      "doc": "P1",
+      "quote": "Data center order bookings added in H1 crossed $250 mn"
+     }
+    ],
+    "watch": "Several risks are unproven: mobilising and hiring about 700-800 more US workers on time, cash conversion (operating cash flow is only about 36% of EBITDA because first payments arrive late), dependence on a handful of hyperscalers, and any slowdown in their capex."
+   },
+   {
+    "name": "Acquisition of 2S Inovações Tecnológicas (Brazil)",
+    "kind": "acquisition",
+    "what": "Black Box acquired 2S, a Brazilian network and cybersecurity integrator and Cisco partner, effective 1 May 2026. It paid about ₹275 crore at closing, plus deferred payments and earn-outs over two years. The deal gives Black Box scale in Brazil and Latin America, where it previously did only about $14-15 mn of revenue. It is also the first step in a stated programme to add about ₹6,000 crore of acquired revenue by FY30.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement signed 12 February 2026; completed 13 May 2026, effective 1 May 2026.",
+    "numbers": {
+     "revenue_cr": 177,
+     "revenue_period": "H1 FY27 (from 1 May 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to add INR500 crore of revenues in FY '27",
+     "market": null
+    },
+    "numbers_note": "The ₹275 crore purchase price is an acquisition cost, not capex. Earn-outs and deferred payments could add up to about ₹100 crore more. The 20% growth is the company's stated recent CAGR for 2S; management expects 12-15% near term and at least 20% from FY28.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹500 crore a year of revenue set against FY27 revenue guidance of ₹7,800-8,000 crore is roughly 6%. H1 FY27 contribution was ₹177 crore of ₹3,655 crore.",
+    "earnings_effect": "Management expects an EBITDA run-rate of about ₹50 crore after integration, roughly a 10% margin, which is in line with the group target. The deal is funded partly with debt: borrowings rose to ₹1,185 crore and finance costs went up.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Contributed `177 cr in revenue in H1 FY27 from the Brazil-based acquisition of “2S Inovações Tecnológicas”"
+     },
+     {
+      "doc": "F006",
+      "quote": "for an amount of around Rs. 275 Crores, payable at closing subject to working capital adjustments and additional deferred payments including earn-outs linked to performance over the next two years."
+     },
+     {
+      "doc": "T4",
+      "quote": "we are expecting to generate an EBITDA run rate of around INR50 crore post integration and synergies"
+     }
+    ],
+    "watch": "Two things are unproven: whether the 90-day synergy plan delivers the ₹50 crore EBITDA, and whether Brazil's networking business keeps growing at about 20%."
+   },
+   {
+    "name": "Wind River platform software partnership",
+    "kind": "partnership",
+    "what": "Black Box signed a global partnership with Wind River, an edge and virtualisation software provider. It gives Black Box the right to resell Wind River licences, with preferred status in India and the Middle East, and to manage Wind River's end-user customer engagements. Management said this fills a 'platform' gap in its portfolio. Black Box bought a stock of licences at a deep discount on long payment terms.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced in the Q2 FY26 call, November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1350,
+     "capex_cr": null,
+     "target": "approximately INR1,350 crore in revenue over the next 5 years ($30 million annually)",
+     "market": null
+    },
+    "numbers_note": "The ₹1,350 crore covers five years. Licence inventory bought for the deal accounted for nearly all of an inventory rise of about ₹180 crore in Q2 FY26. The 2026 documents do not mention the partnership again.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹270 crore a year ($30 mn) against FY27 revenue guidance of ₹7,800-8,000 crore is roughly 3-3.5%.",
+    "earnings_effect": "Management guided a support and services margin of 20-30% and modelled a licence margin of about 35%, both above the company's current gross-margin blend.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "As part of this partnership, we have secured the rights to sell Wind River solutions globally with preferred status in India and Middle East."
+     },
+     {
+      "doc": "T5",
+      "quote": "This collaboration is expected to generate approximately INR1,350 crore in revenue over the next 5 years ($30 million annually)"
+     },
+     {
+      "doc": "T5",
+      "quote": "But on a blended basis, the license margin should be -- we are expecting at least I'm modeling right now at around 35%."
+     }
+    ],
+    "watch": "No revenue from the partnership has been reported since it was announced, and capital is tied up in licence inventory with instalments due from December 2026."
+   },
+   {
+    "name": "Entry into India data-centre and enterprise market",
+    "kind": "geography",
+    "what": "Management plans to target India's data-centre build-out and top enterprise accounts. It has named a new head for India, APAC and the Middle East and is working with consultants such as CBRE and JLL. India is about 6% of revenue today, and the company says it has not yet started serving the Indian data-centre market.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Set out at the Capital Markets Day, June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will become on a $2 billion scale probably $50 million will become $200 million",
+     "market": "net opportunity for Black Box in India is $7 billion to $8 billion"
+    },
+    "numbers_note": "The 6% share and the $200 mn target cover all of India, not only the new data-centre activity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is given for the new India data-centre work on its own. India as a whole is targeted at 8-10% of a $2 bn company.",
+    "earnings_effect": "Management calls India a low-margin geography.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have not started to even harness the markets in India, which we are planning to do."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, right now let's say if India is 7% to 8%, which is around $50 million, it will become on a $2 billion scale probably $50 million will become $200 million, which is like 4x from now."
+     },
+     {
+      "doc": "T3",
+      "quote": "India is typically a low-margin geography"
+     }
+    ],
+    "watch": "No India data-centre order has been disclosed, and margins in India are thin."
+   },
+   {
+    "name": "Next-generation AI platform for command-and-control centres (TPS)",
+    "kind": "product",
+    "what": "The Technology Product Solutions unit is building an AI platform on top of its Emerald KVM and control-room products. It aims to manage command centres more efficiently and flag problems early. The aim is to move the unit from selling products to providing platforms and services.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as in development at the Capital Markets Day, June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "But we're targeting $200 million by FY30.",
+     "market": "these seven verticals represent over $3 billion of total addressable market"
+    },
+    "numbers_note": "The $90 mn current revenue and $200 mn target are for the whole TPS unit (about 14% of sales), not for the new AI platform alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for the AI platform separately. TPS as a whole is targeted to grow from $90 mn to $200 mn by FY30.",
+    "earnings_effect": "TPS earns a 40% gross margin and targets a 10% EBITDA margin. An analyst noted rising EBIT losses in TPS in Q1 FY27; management said the unit needs scale.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are building a next-generation AI platform as I mentioned before."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, today, and Sanjeev mentioned at the very beginning, we're $90 million today in the current business for TPS. But we're targeting $200 million by FY30."
+     }
+    ],
+    "watch": "The platform is still being built and TPS is currently loss-making at the EBIT level."
+   },
+   {
+    "name": "New Saudi Arabia subsidiary",
+    "kind": "geography",
+    "what": "A UAE step-down subsidiary has incorporated Black Box Technologies Company in Saudi Arabia. At the same time, an Abu Dhabi entity was closed and a Dubai associate was divested.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Disclosed 22 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "MEA as a whole was about 4% of H1 FY27 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no plan or figure for Saudi Arabia.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Black Box Products FZE, UAE, Step down Subsidiary of the Company has incorporated an overseas subsidiary with the name of Black Box Technologies Company, Saudi Arabia."
+     }
+    ],
+    "watch": "This is only an incorporation; no business has been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-12",
+    "what": "Data-centre engagement with a new Tier-1 US hyperscaler (100% services)",
+    "customer": "New US-based global hyperscaler (unnamed)",
+    "value_cr": 1240,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Secured a $131 mn (~₹1,240 cr) engagement with a new U.S. based global hyperscaler"
+   },
+   {
+    "date": null,
+    "what": "Combined Q1 FY27 orders from financial services, healthcare, public services and retail",
+    "customer": null,
+    "value_cr": 757,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Financial services, healthcare, public services and retail contributed ~$80 mn (~₹757 cr)"
+   },
+   {
+    "date": null,
+    "what": "New multi-site data-centre order in Q2 FY27 ($55 mn at ₹95.51 per US$)",
+    "customer": "US-based global hyperscaler (unnamed)",
+    "value_cr": 525,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured a new $55 mn multi-site data center order from a U.S. based global hyperscaler"
+   },
+   {
+    "date": null,
+    "what": "Two healthcare services orders in Q2 FY27 (over $17.5 mn at ₹95.51 per US$)",
+    "customer": null,
+    "value_cr": 167,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured two large orders totaling over $17.5 mn in healthcare services"
+   },
+   {
+    "date": "2026-12-14",
+    "what": "Large customer order; no details given in the filing",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "Press release on receipt of large customer order"
+   }
+  ],
+  "order_book": {
+   "value_cr": 9975,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order backlog: $1,044 mn (~₹9,975 cr)"
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-13",
+    "kind": "acquisition",
+    "with": "2S Inovações Tecnológicas (Brazil)",
+    "what": "100% acquisition of a Brazilian network and cybersecurity integrator and Cisco partner",
+    "opens": "Scale in Brazil and Latin America, cross-selling, and a stronger position with Cisco",
+    "value_cr": 275,
+    "doc": "F011",
+    "quote": "all the terms and conditions pertaining to the aforesaid acquisition have been duly completed on May 13, 2026 at 2:00 a.m. IST, and the said acquisition is effective from May 1, 2026."
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "partnership",
+    "with": "AIONOS",
+    "what": "Strategic alliance; the filing gives only the press-release title",
+    "opens": "AI-led infrastructure and applications, as stated in the title; no other detail is given",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "AIONOS & BLACK BOX FORGE STRATEGIC ALLIANCE TO SCALE AI-LED INFRASTRUCTURE AND APPLICATIONS"
+   },
+   {
+    "date": "2025-11-13",
+    "kind": "licence",
+    "with": "Wind River (an Aptiv company)",
+    "what": "Global resale rights for Wind River software plus management of its end-user customer engagements",
+    "opens": "An edge and virtualisation software platform the company did not have before",
+    "value_cr": 1350,
+    "doc": "T5",
+    "quote": "This puts Black Box within the Platform space that we didn't have."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Hyperscaler AI capex is surging, driving large data-centre build-outs in the US",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The United States remains a key growth engine, with the four largest hyperscalers expected to collectively invest approximately $725 billion-$750 billion in 2026, and trillions collectively over the next few years."
+   },
+   {
+    "condition": "Prices for data-centre labour work are rising because demand exceeds supply",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But there's no doubt that prices have considerably increased related to most of our work, because the demand is outweighing the supply, as I had mentioned."
+   },
+   {
+    "condition": "A shortage of fibre and cables delayed projects in FY26 and cut FY26 revenue guidance; by Q1 FY27 management said supply had improved",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Over the quarter gone by, we have seen extended project execution timeline due to industrywide shortage of fibers and related accessories."
+   },
+   {
+    "condition": "Shortage of skilled data-centre technicians in North America is pushing up wage costs",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, from a rate point of view, it's a very constrained market. So, there is going to be some inflationary focus on that."
+   },
+   {
+    "condition": "US political and social pushback against data centres after the election; management says it sees no slowdown in its backlog",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We are not seeing anything slowing down in our current order backlog that is up for execution."
+   }
+  ],
+  "summary": "The main new thing at Black Box is its hyperscale AI data-centre fit-out business. It was about 20% of Q2 FY27 revenue and management expects about 30% in FY27, which is roughly ₹2,300-2,400 crore on revenue guidance of ₹7,800-8,000 crore. It is the main reason the order backlog rose 88% to $1,044 mn (about ₹9,975 crore). The 2S acquisition in Brazil adds about ₹500 crore a year (about 6% of sales) at roughly a 10% EBITDA margin. The Wind River software partnership could add about ₹270 crore a year, but no revenue has been reported since it was announced. Data-centre work carries a lower gross margin (20-25%) than the rest of the business, and the company is hiring heavily ahead of revenue, so EBITDA margin was 9.0% in Q2. Management expects 10% in Q4 FY27 and 10-12% at scale, plus PAT growth of 38-50% in FY27. Compared with earlier calls, the 10% margin target has slipped from 'FY27' to 'Q4 FY27', the $2 bn revenue target has moved from FY29 to FY30, and the hiring plan has grown to about 3,000 people by FY30. Still unproven are execution at much larger scale, weak cash conversion (about 36% of EBITDA), dependence on a few hyperscalers, and the debt-funded acquisition programme of about $700 mn of revenue.",
+  "nothing_new_because": null
+ }
+}

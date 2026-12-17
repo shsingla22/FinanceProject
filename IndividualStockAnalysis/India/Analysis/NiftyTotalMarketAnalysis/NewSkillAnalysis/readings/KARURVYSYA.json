@@ -1,0 +1,1299 @@
+{
+ "symbol": "KARURVYSYA",
+ "stamp": "9ca6d678158904269ab2f0589d39a9c1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:13",
+ "usage": {
+  "input": 158831,
+  "output": 14770,
+  "seconds": 122
+ },
+ "cost_usd": 0.930724,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11982.0,
+   "sales_prev_ttm_cr": 10382.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3235.0,
+   "sales_growth_latest_quarter": 0.15206552706552712,
+   "opm_pct": 19.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 276
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821304",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709587",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618634",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512703",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818647",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703451",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Karur Vysya Bank opens new branch in Madurai\".",
+    "doc_id": "106435753",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Karur Vysya Bank Extends CSR Support for Integrated Palliative and Geriatric Care Facility in Visakhapatnam\".",
+    "doc_id": "106435767",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 17, 2025 - Allotment of 1,54,722 Equity Shares to various employees under ESOS 2011 & 2018 Schemes",
+    "doc_id": "106447981",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"Karur Vysya Bank joins National Finance Olympiad to Promote Financial Literacy in Schools\".",
+    "doc_id": "106449170",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates (MCLR)'.",
+    "doc_id": "106452008",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Opening of New Branches'.",
+    "doc_id": "106454122",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Karur Vysya Bank Opens New Branch in Tirunelveli, Tamil Nadu and Kakinada, Andhra Pradesh\".",
+    "doc_id": "106455991",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Retirement — Retirement",
+    "doc_id": "106457678",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Intimation of grant of 52,017 options under KVB ESOS 2018 Scheme '.",
+    "doc_id": "106462117",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Revision in EBR-R of the Bank'.",
+    "doc_id": "106462440",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 12, 2025.",
+    "doc_id": "106467395",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 read with Prohibition of Insider Trading Regulations, 2015'.",
+    "doc_id": "106485101",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Revision in Base Rate and BPLR of the Bank.'.",
+    "doc_id": "106487579",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — ''Opening of New Branch'.",
+    "doc_id": "106493095",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Karur Vysya Bank Launches Capital Gains Account Scheme to Help Taxpayers Maximize Savings\".",
+    "doc_id": "106493102",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"Karur Vysya Bank Opens New Branch in Pune\".",
+    "doc_id": "106495097",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Karur Vysya Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506116",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Re-appointment of Mr B Ramesh Babu as Managing Director & CEO of the Bank for third term of two years with effect from July 29, 2026.",
+    "doc_id": "106506401",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Karur Vysya Bank announces Financial Results for the quarter/nine months ended 31st December 2025\".",
+    "doc_id": "106506463",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 23, 2026.",
+    "doc_id": "106506672",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates - Strike call given by the United Forum of Bank Unions (UFBU)",
+    "doc_id": "106507165",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Opening of New Branch'.",
+    "doc_id": "106515816",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Karur Vysya Bank Inaugurates Its 900th Branch in Tondiarpet, Chennai\".",
+    "doc_id": "106523288",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Approval granted by Reserve Bank of India (RBI) to ICICI Prudential Asset Management Company Ltd (ICICI AMC) for acquiring aggregate holding of up to 9.95% of the paid-up share capital or voting rights of the Bank'.",
+    "doc_id": "106530605",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"Karur Vysya Bank Partners with University of Madras to Launch South India s First Indigenous & Endangered Languages Laboratory\".",
+    "doc_id": "106539444",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates (MCLR)'.",
+    "doc_id": "106540401",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Opening of New Branch'.",
+    "doc_id": "106546931",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Karur Vysya Bank Expands Chennai Footprint with New Branch Inauguration in Pattabiram\".",
+    "doc_id": "106549052",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 04, 2026 - \"Re-appointment of CA Dr Chinnasamy Ganesan DIN 07615862 as Non-executive Independent Director of the Bank for second term\"",
+    "doc_id": "106549702",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106553646",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106562017",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Revision in Base Rate and BPLR of the Bank'.",
+    "doc_id": "106562338",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 read with Prohibition of Insider Trading Regulations, 2015'.",
+    "doc_id": "106577154",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106588282",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates (MCLR)'.",
+    "doc_id": "106593572",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'Opening of New Branch'.",
+    "doc_id": "106596720",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Approval received from Reserve Bank of India on re-appointment of Shri B Ramesh Babu, Managing Director & CEO of the Bank for third term of two years with effect from July 29, 2026'.",
+    "doc_id": "106600001",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Karur Vysya Bank expands presence in Thirupuvanam\".",
+    "doc_id": "106601120",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Karur Vysya Bank Inaugurates New Divisional Office in Tiruppur\".",
+    "doc_id": "106601124",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Karur Vysya Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612747",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates (MCLR)'.",
+    "doc_id": "106631457",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106641273",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Karur Vysya Bank Elevates Premium Banking Experience with Visa Credit Card Portfolio\".",
+    "doc_id": "106647065",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Opening of New Branch'.",
+    "doc_id": "106651310",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"KVB expands presence in Chennai with new Villivakkam branch\".",
+    "doc_id": "106655068",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Karur Vysya Bank raises FCNR deposit rates, offers up to 7.00% p.a. on US Dollar deposits\".",
+    "doc_id": "106662102",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"Karur Vysya Bank partners with Tambaram City Municipal Corporation to make Mullai Nagar greener; launches Sponge Park\".",
+    "doc_id": "106666660",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates (MCLR), Base Rate and BPLR'.",
+    "doc_id": "106668339",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 23, 2026.",
+    "doc_id": "106671256",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Management — changes in Senior Management",
+    "doc_id": "106671476",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Cessation — Cessation of Mr R Ramkumar as Non-Executive Non-Independent Director of the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106673326",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Reliving of Shri Shekhar Ramarajan, General Manager & Head - Corporate & Institutional Group (CIG), Senior Management Personnel",
+    "doc_id": "106682284",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682975",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 read with Prohibition of Insider Trading Regulations, 2015'.",
+    "doc_id": "106683130",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management - Intimation on charge taking by Shri Ravinder Aggarwal, Senior Management Personnel",
+    "doc_id": "106683746",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Business Responsibility and Sustainability Report.",
+    "doc_id": "106696295",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates'.",
+    "doc_id": "106702775",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Karur Vysya Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703344",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Karur Vysya Bank announces Financial Results for the quarter ended 30th June 2026.\".",
+    "doc_id": "106703527",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.",
+    "doc_id": "106703759",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106703960",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in Management - Intimation on charge taking by Shri Ravikumar Sadhana, Chief General Manager - Head - Corporate & Commercial Banking",
+    "doc_id": "106708693",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Re-organisation of Departments and changes in Senior Management Personnel",
+    "doc_id": "106750968",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Revision in Marginal Cost of Funds Based Lending Rates (MCLR)",
+    "doc_id": "106751562",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Opening of New Branches '.",
+    "doc_id": "106759595",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106759667",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106760761",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Karur Vysya Bank Opens 16 New Branches in a Single Day\".",
+    "doc_id": "106762036",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Intimation on charge taking by Shri Ramasamy G V, General Manager & Chief Financial Officer",
+    "doc_id": "106765164",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Order received from The Hon ble Income Tax Appellate Tribunal'.",
+    "doc_id": "106765238",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106768840",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Intimation of grant of options under KVB ESOS 2018 Scheme to Shri B Ramesh Babu, Managing Director & CEO of the Bank and Shri B Sankar, Executive Director of the Bank'.",
+    "doc_id": "106768855",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates - Strike call given by the United Forum of Bank Unions (UFBU)",
+    "doc_id": "106777737",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106781035",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Updates — 'Opening of New Branches'.",
+    "doc_id": "106785513",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Updates — 'Revision in Marginal Cost of Funds Based Lending Rates (MCLR), Base Rate and BPLR'.",
+    "doc_id": "106785524",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Karur Vysya Bank opens new branches in P N Pudur - Coimbatore and Labbaikudikadu\".",
+    "doc_id": "106789254",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — General Updates - Strike call given by the United Forum of Bank Unions (UFBU)",
+    "doc_id": "106791158",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 read with Prohibition of Insider Trading Regulations, 2015'.",
+    "doc_id": "106804668",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Revision in EBR-R of the Bank",
+    "doc_id": "106810239",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814496",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Karur Vysya Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818514",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Karur Vysya Bank announces financial results for the Quarter ended 30th September 2026\".",
+    "doc_id": "106818725",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106818877",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Completion of Tenure of Shri Chandrasekaran M S, Chief Operating Officer, Key Managerial Personnel and Senior Management Personnel and charge taking of Shri Ramshankar R, CGM as Chief Operating Officer",
+    "doc_id": "106819308",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates - Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 - Revision in Marginal Cost of Funds Based Lending Rates (MCLR)",
+    "doc_id": "106823789",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Opening of New Branches'.",
+    "doc_id": "106832360",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Karur Vysya Bank Expands Network to 929 Branches with Eight New Openings\".",
+    "doc_id": "106835840",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'opening of new branches'.",
+    "doc_id": "106863670",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates-Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Revision in Marginal Cost of Funds Based Lending Rates (MCLR), Base Rate and BPLR",
+    "doc_id": "106866487",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Karur Vysya Bank Strengthens Presence in Maharashtra with New Branch in Kalyan\".",
+    "doc_id": "106867313",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Interim Stay Granted in the Matter of Writ Petition Filed Before Hon ble High Court of Madras against Show Cause Notice Issued by State Tax Officer'.",
+    "doc_id": "106867803",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Karur Vysya Bank Expands Presence with New Branch in Ahmedabad\".",
+    "doc_id": "106868867",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates - Strike call given by the All India Bank Employees' Association (AIBEA)",
+    "doc_id": "106877054",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Opening of New Branch'.",
+    "doc_id": "106880584",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Karur Vysya Bank Expands Presence with New Branch in Telangana\".",
+    "doc_id": "106882512",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'receipt of request(s) from member of Promoter of the Bank seeking re-classification from Promoter to Public category in accordance with Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106887580",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Karur Vysya Bank is a Tamil Nadu-rooted private sector bank. It takes deposits of ₹1,28,123 crore, about 72% of them term deposits and 27.5% current and savings accounts. It lends ₹1,11,589 crore, mostly to small businesses, households and farmers in South India. As of September 2026 the loan book was split into Commercial/MSME ₹39,407 crore (about 35%), Retail ₹29,024 crore (26%), Agriculture ₹27,145 crore (24%) and Corporate ₹16,013 crore (14%). Gold (jewel) loans across all verticals are ₹32,153 crore, or 29% of advances. Income is mainly interest: Q2 FY27 net interest income was ₹1,497 crore against other income of ₹435 crore, of which fees were ₹290 crore. The bank earned a 2.1% return on assets with gross NPA of 0.69%.",
+  "new": [
+   {
+    "name": "Loan against property (LAP / mortgage) scaling through mortgage-focused branches",
+    "kind": "product",
+    "what": "Loans against property are an existing product that has become the bank's fastest-growing large retail line. The book reached ₹11,264 crore in September 2026, up from ₹7,413 crore a year earlier. The bank has rolled the practices of its open market channel into branches and raised the number of mortgage-focused branches from 144 to 175. It has also set up a central technical evaluation cell to value collateral. The bank is deliberately choosing LAP over home loans and vehicle loans, where it says pricing is uneconomic.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The open market channel was tried 4-5 years ago (T4). Mortgage-focused branches were expanded during FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 52,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give loans outstanding, not revenue. ₹11,264 crore is about 10.1% of gross advances of ₹1,11,589 crore. Growth was 52% year on year and 12% quarter on quarter.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "LAP is already about 10% of the loan book (₹11,264 crore of ₹1,11,589 crore) and is growing 52% a year, against total loan growth guided at 18-20%. Interest on loans is the bank's main source of income, so its share of income should track or exceed its share of loans if this pace holds.",
+    "earnings_effect": "No margin is stated. Management says LAP faces strong pricing competition, and that it lets accounts go rather than cut rates. That choice protects yield at the cost of growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Mortgage loans registered a growth of 12% over the previous quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Mortgage focused branches have been increased from 144 branches to 175 branches this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "But I can say, on an average, the ticket size comes between INR2 crores to INR3 crores."
+     }
+    ],
+    "watch": "Rivals are poaching LAP customers with lower rates, so growth could slow or yields fall, and asset quality is untested in a downturn."
+   },
+   {
+    "name": "Jewel (gold) loans repriced to fixed rates as the core growth engine",
+    "kind": "product",
+    "what": "Gold loans are long-standing, but they have grown fast and now make up 29% of all advances. Retail jewel loans grew 61% in FY26. Over the past year the bank moved the gold book from MCLR-linked pricing to fixed rates of 10.75% for agricultural loans and 14% for retail loans, which drove much of the rise in net interest margin. The bank keeps an internal cap of 35% of advances on gold loans and monitors loan-to-value centrally.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Long-standing. Conversion of the gold book from MCLR to fixed rates began in October 2025 and finished by October 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 23.03,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Internal limit of 35% of total advances (32% in terms of exposure)",
+     "market": null
+    },
+    "numbers_note": "₹32,153 crore is loans outstanding, about 29% of advances. Growth of 23.03% is year on year from P1. Revenue is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The book is 29% of loans and capped at 35%, but loans are not the bank's only income source. Management notes that the repricing benefit has now been used up.",
+    "earnings_effect": "Repricing to 10.75% fixed lifted yields. Management says the extra 1% repricing benefit will no longer recur, and competition may force lower rates.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The overall jewel loan portfolio of the bank stood at INR32,153 crores, constituting 29% of the total advances."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will not become 11.75%, that 1% additional benefit what we were getting earlier, you will not get that, it will get repriced."
+     }
+    ],
+    "watch": "Rivals offering higher loan-to-value and lower rates have already caused retail gold loans to shrink 1% in Q2, and a sharp fall in gold prices would test collateral cover."
+   },
+   {
+    "name": "NRI / FCNR(B) deposit drive after RBI relaxed rate ceilings",
+    "kind": "customer_class",
+    "what": "After RBI relaxed the interest rate ceilings on FCNR(B) deposits, the bank raised its US dollar FCNR rates to up to 7% p.a. It collected about ₹680 crore of fresh FCNR deposits in Q2 FY27. Management plans a dedicated NRI channel and wants to double or triple the FCNR base. It sees this as a way to win NRI customers for its other products. The bank cannot use the cheaper leverage route because it has no GIFT City or overseas office.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2026, when FCNR rates were raised (F046).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 680,
+     "capex_cr": null,
+     "target": "So we will try to either double it or triple it what all is possible",
+     "market": null
+    },
+    "numbers_note": "₹680 crore is deposits raised in Q2 FY27, not revenue. The pre-scheme base was stated as USD 130 million, which is about ₹1,105 crore at an assumed ₹85 per US$; the documents give no exchange rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a funding source, not an income line. The documents give no revenue or cross-sell figures to size it against ₹11,982 crore of sales.",
+    "earnings_effect": "These are relatively costly deposits at up to 7%. Management says FCNR flows, together with higher deposit rates, ease immediate funding pressure and support loan growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The RBI's relaxation on FCNRB interest rate ceilings has enabled the bank to source incremental FCNRB deposits of around INR680 crores during this quarter, indicating smaller uptick in the NRI business."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we will try to either double it or triple it what all is possible because it's a great occasion for us to increase the number of NRI customers."
+     },
+     {
+      "doc": "T3",
+      "quote": "A dedicated NRI channel is planned to be rolled out."
+     }
+    ],
+    "watch": "Whether NRI customers stay and buy other products once the rate advantage fades is unproven."
+   },
+   {
+    "name": "New small-ticket MSME products (GST-surrogate and open term loan) with relationship-manager model",
+    "kind": "product",
+    "what": "Two products launched in the March 2026 quarter lend to small businesses: one based on GST data for firms with thin financial records, and an open term loan. Together they had crossed ₹450 crore outstanding by September 2026. A dedicated team of relationship managers in the small business group added 228 new-to-bank customers in Q2.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "March quarter 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹450 crore is loans outstanding, about 0.4% of advances. Revenue is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹450 crore these loans are about 0.4% of a ₹1,11,589 crore loan book. Even several-fold growth would leave them a small share of income.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Tailor-made products such as GST surrogate for customers with limited financial data and open term loan product started during the March quarter have crossed INR450 crores outstanding at the end of this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Small business group relationship manager model is gaining momentum, and this team has added 228 - new-to-bank customers during the quarter."
+     }
+    ],
+    "watch": "Lending to borrowers with limited financial data has not yet been tested through a credit cycle."
+   },
+   {
+    "name": "Corporate credit substitutes (bonds/NCDs of A-rated customers)",
+    "kind": "product",
+    "what": "Instead of booking some corporate customers as loans, the bank now buys their bonds and NCDs, focusing on existing customers rated A and above. This book grew to ₹1,790 crore, up 66% year on year and 39% in Q2 FY27. Management says the approach carries lower operating cost and gives priority-sector benefits.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "A revised approach adopted a few quarters ago. FY26 incremental growth was ₹969 crore (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 66,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,790 crore is book outstanding at September 2026, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The book is about 1.6% of loans plus credit substitutes (₹1,790 crore of ₹1,13,379 crore). It is priced finer than loans, so its share of income is likely smaller still.",
+    "earnings_effect": "Lower yield than loans but better than government securities, with lower operating cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continued our focus on credit substitutes and had a growth of around INR500 crores during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are getting a better yield compared to placing the money in a G-Sec."
+     }
+    ],
+    "watch": "Finer pricing could weigh on margins if this book keeps growing faster than loans."
+   },
+   {
+    "name": "Credit card relaunch (Visa premium portfolio)",
+    "kind": "product",
+    "what": "The bank revamped its credit card business and relaunched it to existing customers, including a Visa premium portfolio announced in May 2026. It plans to extend the cards to new-to-bank customers in the second half of FY27. Management says it will grow the business in a measured way.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Relaunched in Q1 FY27 (May 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no card count, spend or balances.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have relaunched our credit card offering to our existing customers and plan to extend it to the new-to-bank customers in the second half of this year."
+     },
+     {
+      "doc": "F043",
+      "quote": "Karur Vysya Bank Elevates Premium Banking Experience with Visa Credit Card Portfolio"
+     }
+    ],
+    "watch": "Unsecured lending is only about 1.8% of the book, so the bank has little track record in cards."
+   },
+   {
+    "name": "Fee diversification: guarantees / non-fund business, transaction banking and insurance distribution",
+    "kind": "business_line",
+    "what": "The bank is building fee income from bank guarantees, transaction banking for corporates and MSMEs (including a dedicated KVB Corp app) and third-party product sales. It signed a general-insurance distribution agreement with Zurich Kotak in October 2026. The aim is to replace income from recoveries on written-off loans, which management expects to shrink.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The focus on guarantee business started in FY26 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth of 15% is total fee income year on year in Q2 FY27 (₹290 crore). The new streams are not broken out. Bancassurance income was ₹133 crore for nine months of FY26 (T4).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Total fee income runs at about ₹290 crore a quarter, against annual sales of ₹11,982 crore. The new streams within it are not separately stated.",
+    "earnings_effect": "Management presents these streams, together with CASA growth, as the way to offset a decline in write-off recoveries and hold return on assets near 2%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "First quarter also compared to last year quarter, the guarantee business income is up."
+     },
+     {
+      "doc": "T2",
+      "quote": "If the TPP income also works and this non-fund also works, these we can slowly take over this quarter, we are going to have a reduction in the write-off."
+     }
+    ],
+    "watch": "Proposed IRDA rules could cut bancassurance commissions sharply, by 60-70% in some cases according to management."
+   },
+   {
+    "name": "Branch push into Maharashtra, Gujarat and the North",
+    "kind": "geography",
+    "what": "Within a plan to open 50 branches in FY27, the bank is targeting Maharashtra and Gujarat after South India, then central and North India. It opened branches in Kalyan, Ahmedabad and Agra in October and November 2026. The network reached 929 branches by the end of October 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY27. A Pune branch opened in January 2026 and an Ahmedabad branch in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So this year, we'll be opening a few branches in both these states.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no business figures for the new states.",
+    "earnings_effect": "Management says branch expansion may add 0.5-1 percentage point to the cost-to-income ratio until new branches break even in about two years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And after that, our focus is on the Maharashtra as well as Gujarat."
+     },
+     {
+      "doc": "T2",
+      "quote": "So it may have a bearing of 0.5% to 1%."
+     }
+    ],
+    "watch": "New branches outside the home market add cost before they bring deposits."
+   },
+   {
+    "name": "Affordable housing loans via a partnership / co-lending",
+    "kind": "partnership",
+    "what": "The bank set up a partnership for affordable housing loans in FY26 and began lending in a small way. It was integrating technically with a co-lending partner, and says it will expand cautiously. Its main housing loan book is flat at ₹8,123 crore because it finds pricing competition uneconomic.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Over the past year, the bank has established a partnership for affordable housing, which will be expanded cautiously."
+     }
+    ],
+    "watch": "The documents give no figures, and housing pricing remains intensely competitive."
+   },
+   {
+    "name": "Loan against mutual funds and used-vehicle finance (in development)",
+    "kind": "product",
+    "what": "In July 2026 the bank said its loan-against-mutual-funds product would launch by the end of Q2 FY27, with IT integration mostly done. It is also working on entering used-vehicle finance, while letting its new-vehicle loan book shrink. Neither product is reported as launched in the October 2026 call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated. Management says used-vehicle yields are relatively better than new-vehicle loans.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Loan against mutual funds product is expected to be launched by the end of second quarter, and the integration with the IT has been more or less completed."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not yet there in the used vehicle. We are working on that particular project, and we may be able to get that."
+     }
+    ],
+    "watch": "Both products are plans with no reported revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-12",
+    "kind": "partnership",
+    "with": "Zurich Kotak General Insurance Co. Ltd",
+    "what": "Agreement to distribute general insurance products to the bank's customers.",
+    "opens": "A broader insurance distribution range, which management hopes will offset expected cuts in bancassurance commissions.",
+    "value_cr": null,
+    "doc": "F081",
+    "quote": "M/s. Zurich Kotak General Insurance Co. Ltd for the distribution of general insurance products to cater the requirements of the Bank's customers."
+   },
+   {
+    "date": "2026-05-29",
+    "kind": "partnership",
+    "with": "Visa",
+    "what": "Premium credit card portfolio issued with Visa.",
+    "opens": "A relaunched credit card business.",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "Karur Vysya Bank Elevates Premium Banking Experience with Visa Credit Card Portfolio"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed co-lending partner",
+    "what": "Co-lending for affordable housing loans.",
+    "opens": "Affordable housing lending.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have started affordable housing loans in a small manner, and we are in the final stages of technical integration with the co-lending partner also in addition to the lending."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Axio (now fully owned by Amazon)",
+    "what": "Existing buy-now-pay-later lending partnership, paused during the partner's ownership change. The BNPL book is ₹783 crore, down 13% year on year.",
+    "opens": "Nothing new. Management expects business to resume once the partner's internal restructuring is complete.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Now Amazon has fully taken over Axio."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Liquidity from FCNR inflows is expected to bring heavy loan-pricing competition that may push yields down.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As the market is flushed with liquidity on account of FCNRB flows, we expect huge competition in pricing from few banks, and it may bring down the yield going forward."
+   },
+   {
+    "condition": "RBI policy tightening (a 25 bp repo hike) is raising funding costs. Repo-linked loans reprice upward, which partly offsets this.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Funding costs are likely to remain under upward pressure due to RBI's policy tightening, liquidity absorption and competition for deposits."
+   },
+   {
+    "condition": "Proposed IRDA rules could sharply cut bancassurance commissions. Bancassurance was described by an analyst as about 18-19% of fee income.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So now that the LI and all few cases that drastically it's going to come down, maybe 60%, 70% also can come down in a few cases."
+   },
+   {
+    "condition": "Transition to expected credit loss (ECL) provisioning. Management says existing provisions of 1.65% of advances should cover it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There should not be a big hit on account of ECL."
+   },
+   {
+    "condition": "US tariffs and West Asia uncertainty are depressing capex and working-capital use among textile and export borrowers. Textiles are about 5% of loans.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But because of the many uncertainties outside what is happening, including U.S. tariffs and other issues are there."
+   }
+  ],
+  "summary": "Little at Karur Vysya Bank is truly new. Its gains come from shifting the mix within ordinary banking rather than from entering new businesses. The most important change is the rise of loans against property, now ₹11,264 crore (about 10% of loans) and growing 52% a year, together with fixed-rate gold loans at 29% of advances, which lifted the net interest margin to 4.26%. Smaller new lines are just starting: GST-based MSME loans (₹450 crore), corporate bonds held in place of loans (₹1,790 crore), a relaunched credit card, guarantee and insurance-distribution fees including a new Zurich Kotak tie-up, and an FCNR/NRI deposit drive that raised ₹680 crore in Q2. None except LAP can become a meaningful share of the bank's roughly ₹11,982 crore of annual income on the figures given. Loan against mutual funds and used-vehicle finance are still in development. For earnings, management expects margins to ease from 4.26% to 'above 4%' as the gold repricing benefit is used up and rate competition intensifies. It is counting on fees and CASA deposits to replace declining recoveries from written-off loans, which is unproven, as is LAP asset quality and the cost of the branch push into Maharashtra and Gujarat.",
+  "nothing_new_because": null
+ }
+}

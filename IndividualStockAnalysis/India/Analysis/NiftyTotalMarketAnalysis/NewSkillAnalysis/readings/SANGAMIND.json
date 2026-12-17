@@ -1,0 +1,563 @@
+{
+ "symbol": "SANGAMIND",
+ "stamp": "35a836020d6ad8e4665e710ad8435327",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:13",
+ "usage": {
+  "input": 65970,
+  "output": 12352,
+  "seconds": 97
+ },
+ "cost_usd": 0.51092,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3564.0,
+   "sales_prev_ttm_cr": 3064.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1045.0,
+   "sales_growth_latest_quarter": 0.32951653944020354,
+   "opm_pct": 12.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1006
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854654",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-04-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106601147",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443580",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844007",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-18",
+    "title": "Investor presentation",
+    "doc_id": "106702826",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Sangam (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435844",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — Agreement for Installation of Solar Power Plant for Captive Consumption",
+    "doc_id": "106478797",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Sangam (India) Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106503389",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Board meeting held on January 21, 2026.",
+    "doc_id": "106503402",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Re-Lodgment Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106507141",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Acquisition'",
+    "doc_id": "106509911",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Sangam (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596841",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Management — Re-appointment of Cost Auditors and Internal Auditors for the Financial Year 2026-27.",
+    "doc_id": "106596931",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation — Resignation of Mr. Sudhir Maheshwari , Non Executive and Independent Director, has tendered his resignation from the Board of Directors of the company with effect from the close of the business hours on 04th May, 2026",
+    "doc_id": "106609486",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106609917",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — submission of Business Responsibility and Sustainability Reporting (BRSR) of the Company for the FY 2025-26",
+    "doc_id": "106655209",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants",
+    "doc_id": "106656170",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Sangam (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702632",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 18, 2026.",
+    "doc_id": "106702639",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of Mr. Ranjan Jagetia as Non- Executive Independent Director of the company w.e.f. July 28, 2026.",
+    "doc_id": "106713763",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106748023",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — the Dispatch of letter to concerned shareholders for updation of PAN, KYC and Nomination Details.",
+    "doc_id": "106777981",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106805165",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Acquisition — Acquisition under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106807249",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Sangam (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843766",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106843776",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106855038",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sangam (India) is an integrated textile maker based in Bhilwara, Rajasthan, with 8 plants and over 12,000 employees. On the synthetic side it makes recycled polyester fibre from plastic waste, PV-dyed yarn and PV suiting fabric. On the cotton side it makes cotton yarn (ring-spun and open-end) and denim fabric, and it also has a small seamless-garment business of about 2% of revenue. Yarn is about 48% of revenue, with cotton yarn alone around 25%. The domestic market gives about 70% of revenue, and exports go to 50+ countries (₹1,167 crore in FY26). Sales over the twelve months to September 2026 were ₹3,564 crore, and the latest quarter was a record ₹1,045 crore at a 12% EBITDA margin.",
+  "new": [
+   {
+    "name": "Cotton yarn capacity expansion and modernisation",
+    "kind": "capacity",
+    "what": "This is the largest firmed project in a roughly ₹1,500 crore capex plan. It adds capacity and modernises old spinning machinery. Management says it will raise cotton yarn capacity by about 60–70% by quantity, and 40–50% of the new output will be used in-house for denim fabric. Completion is expected in Q2 FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Disclosed with the ₹1,500 crore capex plan in July 2026 (P2). In April 2026 management had said no capex was yet firmed up.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 620,
+     "target": "Expected annual EBITDA benefit ₹130 crore; completion Q2 FY28; capacity up close to about 60% to 70% on the cotton yarn side",
+     "market": null
+    },
+    "numbers_note": "The ₹620 crore project cost and ₹130 crore EBITDA benefit come from the P1 capex table. Management says the EBITDA figure excludes any state subsidies. Part of the EBITDA comes from cost savings on modernised machines, not only from new sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Cotton yarn is about 25% of ₹3,564 crore TTM sales, or roughly ₹890 crore. A 60–70% capacity increase, with 40–50% used captively, leaves roughly half of the increase to be sold outside. That half is in the region of 7–10% of current sales at today's prices.",
+    "earnings_effect": "The ₹130 crore EBITDA benefit on ₹620 crore of capex is large against TTM EBITDA of ₹422 crore. It is funded about 70–75% by debt, so net debt will rise toward about ₹1,500 crore before falling.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So broadly, I think we will, with the capex that is underway, I think we will add close to about 60% to 70% on the capacity on the cotton yarn side in terms of quantity."
+     },
+     {
+      "doc": "T1",
+      "quote": "So at least like whatever new capacity that we are adding, at least I think 40%, 50% of that new capacity will be used captive."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, sir. These EBITDA numbers are exclusive of any kind of subsidies."
+     }
+    ],
+    "watch": "The benefit depends on on-time commissioning in Q2 FY28, a debt-funded build while receivables are already stretched, and yarn spreads that management says it does not track."
+   },
+   {
+    "name": "PV yarn capacity addition and cost-saving project",
+    "kind": "capacity",
+    "what": "This is a ₹207 crore project to add PV-dyed yarn capacity and cut costs with new energy-efficient machinery, due in Q4 FY28. It sits alongside a push to raise in-house polyester fibre supply toward 75–80%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Disclosed with the capex plan in July–November 2026 (P2, P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 207,
+     "target": "Expected annual EBITDA benefit ₹50 crore; completion Q4 FY28",
+     "market": null
+    },
+    "numbers_note": "The documents give no added tonnage or revenue for this project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹207 crore cost and the ₹50 crore EBITDA benefit are stated. No capacity or revenue figure is given to size its sales.",
+    "earnings_effect": "The stated ₹50 crore annual EBITDA benefit mixes capacity growth and cost savings.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "PV yarn (Capacity Addition + Cost Saving Measures)"
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we'll probably want to increase that maybe take that to 75%, 80% in-house production levels."
+     }
+    ],
+    "watch": "No volume detail has been given, and completion is more than a year away."
+   },
+   {
+    "name": "Forward integration into denim and PV garments",
+    "kind": "business_line",
+    "what": "The July 2026 presentation describes an entry into garment manufacturing using the company's own denim and PV fabric. It plans automated units of 10 lakh denim garments and 5 lakh PV garments a month, ramped in step with customer commitments. Today the company only makes small seamless knitted garments.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Presented in the Q1 FY27 deck (July 2026). In April 2026 it was only described as 'thoughts'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Denim garments: 10 lakh pieces/month; PV garments: 5 lakh pieces/month; ramped up in phases, in step with customer commitments",
+     "market": "India's growing domestic apparel demand"
+    },
+    "numbers_note": "No capex or revenue figure is given for garmenting. The ~₹300 crore EBITDA at full utilisation applies to the whole ₹1,500 crore plan. The November 2026 deck lists no garment project among firmed projects, and management says only about 60% of the plan is detailed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Planned capacity is 15 lakh pieces a month, but no price, revenue or capex is stated to set against ₹3,564 crore of sales.",
+    "earnings_effect": "Not stated separately. Management says garmenting margins are 'a little higher' than its other divisions, and the existing seamless garment unit runs at only 37% utilisation.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "A calibrated entry into garment manufacturing — the natural next step for a company that already produces the fabric."
+     },
+     {
+      "doc": "P2",
+      "quote": "Garmenting is a new business for Sangam; capacity will be commissioned and scaled prudently, and progress will be reported as the units come on stream."
+     },
+     {
+      "doc": "T2",
+      "quote": "However, garments for our denim business or the PV fabric business, there is some kind of thoughts on that, that should we try with smaller capacities and look at that."
+     }
+    ],
+    "watch": "This plan is not yet firmed in the latest presentation. The company's existing garment unit has swung between 22% and 61% utilisation, and management says 'we are also learning as we speak'."
+   },
+   {
+    "name": "Government and institutional tender sales",
+    "kind": "customer_class",
+    "what": "The company is building sales to government organisations through tenders. These were close to ₹200 crore in H1 FY27, about 10% of revenue. Management says the business has protected margins but long payment cycles, and it drove receivable days up from 67 to 77.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Highlighted as a focus in H1 FY27 (T1, November 2026).",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management wants to keep it below about 10% of sales: 'we don't want to push it to a level where the percentage of sales goes up substantially'",
+     "market": "Management says 'the demand side potential is unlimited'"
+    },
+    "numbers_note": "₹200 crore is 'close to' the stated figure. It is about 10.5% of H1 revenue of ₹1,906 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹200 crore of ₹1,906 crore H1 revenue, roughly 10%. Management says it will keep this business below about 10% of sales.",
+    "earnings_effect": "Management says margins remain protected because few organised suppliers qualify. However, the business needs heavy working capital and helped push H1 FY27 operating cash flow to minus ₹41 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the focus also on government tenders, which was close to INR200 crores in the first half, it is a business we intend to build, but these payments come on a longer cycle and a good part of it is yet to be collected."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would still say, see, even when we are trying to grow that business, still in H1, if you see, it's only 10% of my revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that way, that gives us an edge over a lot of unorganized market competition. So that way your margins remain protected."
+     }
+    ],
+    "watch": "Slow government payments could keep receivables high and operating cash flow negative, despite the promise to return to March receivable levels."
+   },
+   {
+    "name": "Captive renewable power (solar, hybrid, wind)",
+    "kind": "technology",
+    "what": "The company is replacing grid power, its biggest cost, with captive renewables. These come through its own solar plants and equity stakes in hybrid projects. The renewable share went from about 10% last year to about 35% now, and is targeted at about 50% by March 2027 and about 70% in Q1 FY28. An 18 MW solar plant (₹105 crore) was commissioned in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "PPA and solar work began in FY26; 18 MW solar was commissioned in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Captive power close to about 50% by end of FY27, stabilizing at about 70% in Q1 FY28; INR50 crores to INR55 crores of further full-year EBITDA",
+     "market": null
+    },
+    "numbers_note": "The ~₹200 crore committed renewable spend is from April 2026 (T2). The 18 MW solar plant cost ₹105 crore and is expected to save ₹22 crore a year. This is a cost saving, not new revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It adds no sales. It cuts power cost by a stated ₹50–55 crore of further annual EBITDA, on top of savings already in the numbers.",
+    "earnings_effect": "Management says the remaining projects will add about ₹50–55 crore of EBITDA a year, against TTM EBITDA of ₹422 crore. Generation is seasonal, so quarterly benefits vary.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last year, captive power met close to 10% of our needs. Today it is close to about 35%, and by the end of this financial year it will be close to about 50%, before stabilizing at about 70% in Q1 of next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So those capacities will further yield about INR50 crores to INR55 crores of EBITDA in the future on a full year basis."
+     }
+    ],
+    "watch": "Management could not quantify the benefit already earned. The 20 MW hybrid project is not due until Q1 FY28."
+   },
+   {
+    "name": "Recycled polyester (green) fibre plant acquired and being expanded",
+    "kind": "acquisition",
+    "what": "The company acquired a recycled polyester fibre plant in Q3 FY26 (16,020 MT a year, 45 TPD, running at about 97% utilisation). It uses the fibre as an in-house input for PV yarn and fabric. Management says the plant has helped re-engineer products and lift yarn margins. The capex plan takes it to 85 TPD.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired in Q3 FY26 (October–December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rising to 85 TPD under the growth plan; in-house fibre share toward 75%–80%",
+     "market": null
+    },
+    "numbers_note": "The April 2026 call put the in-house share of polyester fibre needs at about 50%. The November 2026 call says about 40%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The output is mostly consumed captively, and no external revenue is stated.",
+    "earnings_effect": "Management says in-house fibre is helping increase yarn margins through product re-engineering and lower bill-of-material costs. Recycled content earns no price premium in India.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "*Green fibre plant acquired in Q3 FY26."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we have felt that over the last six months when we made this acquisition of the polyester fiber plant, we've been able to re-engineer a lot of products, work on our bill of material costs and on the yarn side."
+     }
+    ],
+    "watch": "The margin gain has not been quantified, and the expansion depends on collecting enough local plastic waste."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-05",
+   "doc": "T1",
+   "quote": "Well, typically, our order visibility across our divisions is roughly around anywhere between 45 days to 60 days or something that we have visibility upon."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-05",
+    "kind": "acquisition",
+    "with": "CGE II Hybrid Energy Private Limited and Continuum Green Energy Limited",
+    "what": "A power consumption agreement plus a share purchase and shareholders agreement in a hybrid energy company.",
+    "opens": "Captive renewable power for the Rajasthan plants.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "This transaction is undertaken with the objective of securing renewable energy under captive status for the Company’s manufacturing units located in the State of Rajasthan."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "acquisition",
+    "with": "Clean Max Kenai Private Limited",
+    "what": "A 49% equity stake in a wind–solar hybrid captive power company.",
+    "opens": "Up to 20 MW of captive hybrid renewable power.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "the company has entered into Share purchase agreement to acquire 49% equity shares of Clean Max Kenai Private Limited, a company engaged in generation and transmission of renewable energy."
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "partnership",
+    "with": "IB Vogt Solar India Private Limited",
+    "what": "An EPC contract for a 27 MWp solar power plant in Jaisalmer for captive use.",
+    "opens": "Own solar generation to cut power costs.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "entered into an EPC Contract / Agreement with IB Vogt Solar India Private Limited for setting up a 27.00 MWp (Variation ± 5%) solar power plant"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Not named in the documents",
+    "what": "Acquisition of a recycled polyester (green) fibre plant in Q3 FY26.",
+    "opens": "In-house recycled polyester fibre supply for PV yarn and fabric.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "*Green fibre plant acquired in Q3 FY26."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Export shipments are taking longer to reach customers, which stretches receivables and has led the company to be more measured on exports.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Second, the export shipments are taking longer to reach customers these days, which is why we have been more measured on exports this year."
+   },
+   {
+    "condition": "Global sourcing diversification and rising demand for value-added products favour Indian textile makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The Indian textile industry is at an exciting inflection point, driven by global sourcing diversification, emerging trade opportunities and rising demand for quality and value-added products."
+   },
+   {
+    "condition": "War-driven rises in raw material, dye, chemical and freight costs; management said in April 2026 that most of the increase was being passed on.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "What I would say that as of now, if nothing changes the way it is, we've been able to pass on a significant portion of the costs on the prices."
+   },
+   {
+    "condition": "The India–UK free trade agreement is expected to help the Indian textile industry, but benefits have not yet arrived.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, we do feel that this is going to be beneficial in general for the Indian textile industry. But I think it is still the benefits will still take time."
+   },
+   {
+    "condition": "US tariffs of 50% on Indian apparel challenge the industry, though Sangam sells less than 1% of its output to the US.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So unless there's something happens on that front at the government level, I would say that there will be challenges remaining for the textile garment business."
+   }
+  ],
+  "summary": "Sangam's main new step is a roughly ₹1,500 crore, mostly debt-funded capex plan to be completed by March 2029. This reverses the November 2025 stance that no major capex was planned for 12–18 months. About ₹960 crore of the plan is firmed, mainly a ₹620 crore cotton yarn expansion (60–70% more capacity, ₹130 crore expected EBITDA, due Q2 FY28) and a ₹207 crore PV yarn project (₹50 crore EBITDA, Q4 FY28), with benefits starting in FY28. A shift to captive renewable power (10% to about 35% now, about 70% by Q1 FY28) should add a further ₹50–55 crore of annual EBITDA from cost savings, and the Q3 FY26 acquisition of a recycled polyester fibre plant is already supporting yarn margins. A genuinely new customer class, government tenders, reached about ₹200 crore (about 10% of sales) in H1 FY27, but management will cap it near that level because of slow payments. An entry into denim and PV garments (15 lakh pieces a month) was presented in July 2026 but is not among the firmed projects, so it remains an announcement. Together, the stated EBITDA benefits of about ₹230–235 crore are large against TTM EBITDA of ₹422 crore. What is unproven is execution and timing, net debt rising toward about ₹1,500 crore, receivables at 77 days with negative H1 operating cash flow, and the unexplained 'disruption of operations' filings of October and November 2026.",
+  "nothing_new_because": null
+ }
+}

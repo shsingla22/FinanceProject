@@ -1,0 +1,1116 @@
+{
+ "symbol": "HSCL",
+ "stamp": "4edc9470a7c0dd91007e0e5f969031d9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:35",
+ "usage": {
+  "input": 138307,
+  "output": 17790,
+  "seconds": 137
+ },
+ "cost_usd": 0.9090280000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5595.0,
+   "sales_prev_ttm_cr": 4465.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1691.0,
+   "sales_growth_latest_quarter": 0.5788982259570494,
+   "opm_pct": 19.0,
+   "industry": "Carbon Black",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 255
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832814",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705582",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106607520",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509849",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821312",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-15",
+    "title": "Investor presentation",
+    "doc_id": "106698873",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Certificate from Statutory Auditor in terms of Regulation 169(5) of the ICDR Regulations'.",
+    "doc_id": "106435000",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Certificate from Statutory Auditor in terms of Regulation 169(5) of the ICDR Regulations'.",
+    "doc_id": "106442483",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — ''Monthly Report on Re-lodgement of transfer requests of physical shares for the month of October 2025''.",
+    "doc_id": "106443876",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Himadri Speciality Chemical Ltd Executes its First-Ever Liquid Coal Tar Pitch Export to the Middle East from its Terminal at the New Mangalore Port.\".",
+    "doc_id": "106457919",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Intimation regarding issuance and allotment of Commercial Paper amounting to Rs. 100 Crore.",
+    "doc_id": "106461200",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Monthly Report On Re-Lodgement of transfer requests of Physical Shares for the Month of November 2025.",
+    "doc_id": "106467044",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Submission of Sustainability Report for the financial year 2024-25'.",
+    "doc_id": "106470211",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation regarding issuance and allotment of Commercial Paper amounting to Rs. 200 Crore '.",
+    "doc_id": "106479106",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Acquisition — Update on investment in Sicona Battery Technologies Pty Ltd",
+    "doc_id": "106497675",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \" Himadri Speciality Chemical Ltd Secures EcoVadis Platinum for Second Consecutive Year \".",
+    "doc_id": "106498440",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Monthly Report on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106498441",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Himadri Speciality Chemical Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499079",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Investor Release\"",
+    "doc_id": "106499170",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519979",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Acquisition — Acquisition of 100% paid-up equity share capital of Himadri Power Limited",
+    "doc_id": "106519999",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106530108",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — This is to inform you that the name of Himadri Power Limited, Wholly Owned Subsidiary of the Company have been changed to Himadri Integrated Minerals and Resources Limited w.e.f 23 February 2026.",
+    "doc_id": "106542475",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Operations - Speciality Carbon Black at Mahistikry Plant, Hooghly, West Bengal",
+    "doc_id": "106543364",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \" Himadri Speciality Chemical Ltd Commences Commercial Operations of 70,000 MTPA Speciality Carbon Black Line at Mahistikry; Site Becomes World s Largest Single-Location Speciality Carbon Black Facility \".",
+    "doc_id": "106543569",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \" Himadri s CMD & CEO Anurag Choudhary Honoured as BT India s Best CEO 2026 in Chemicals Category \".",
+    "doc_id": "106578614",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Himadri Speciality Chemical Limited Recognised as India s LeadingESG Entity by Dun & Bradstreet",
+    "doc_id": "106578619",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Commencement of commercial production/operations — Commencement of first anode material production",
+    "doc_id": "106598141",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Himadri Speciality Chemical Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598162",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — re-appointment of Ms Ernst & Young, LLP as the Internal Auditor of the Company for the financial year 2026-27.",
+    "doc_id": "106598200",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Mr Sambhu Banerjee as the Cost Auditor of the Company for the financial year 2026-27.",
+    "doc_id": "106598201",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — re-appointment of Mr Girish Paman Vanvari as Non- Executive Independent Director of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106598202",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — re-appointment of Mr Gopal Ajay Malpani as Non- Executive Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106598203",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Acquisition — incorporation of foreign Wholly Owned Subsidiary in China",
+    "doc_id": "106598209",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Recommendation of Dividend",
+    "doc_id": "106598295",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Investor Release: 23rd April 2026, Kolkata\".",
+    "doc_id": "106598418",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Amendments in Company s Policies'.",
+    "doc_id": "106598484",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Intimation regarding second 100 Days Campaign Saksham Niveshak '.",
+    "doc_id": "106617511",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Intimation of Annual General Meeting and Record Date for payment of Final Dividend '.",
+    "doc_id": "106622683",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106625543",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Acquisition — update on investment in Sicona Battery Technologies Pty Ltd",
+    "doc_id": "106629429",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Letter to Shareholders whose email address are not registered providing Website Link of Integrated Annual Report '.",
+    "doc_id": "106633698",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106633704",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Re-Appointment of Independent Directors '.",
+    "doc_id": "106661224",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106667115",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release dated Jun 19, 2026, titled \" Himadri Speciality Chemical Increases Stake in International Battery Company to 20.47%, Reinforcing Commitment to Advanced Battery Technologies \".",
+    "doc_id": "106668299",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Opening of Office in Mumbai '.",
+    "doc_id": "106668897",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Intimation regarding issuance and allotment of Commercial Paper amounting to Rs. 150 Crore '.",
+    "doc_id": "106692534",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Himadri Speciality Chemical Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106698606",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106698657",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Investor Release: 15 July 2026, Kolkata\".",
+    "doc_id": "106698881",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Acquisition — Update on investment in Sicona Battery Technologies Pty Ltd",
+    "doc_id": "106756358",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Acquisition — incorporation of foreign Wholly Owned Subsidiary in Dubai, UAE",
+    "doc_id": "106763020",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — Himadri Speciality Chemical Limited has informed the Exchange that the Board of Directors ( Board ) at its meeting held today i.e., on 18 September 2026, inter-alia has considered and approved the alteration to the existing Memorandum of Association ( MOA ) of the Company subject to the approval of the Members of the Company.",
+    "doc_id": "106784960",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — This is to inform you that a meeting of the Board of Directors ( Board ) of Himadri Speciality Chemical Ltd ( Company ) is scheduled to be held on Monday, 21 September 2026, inter-alia, to consider and approve the proposed Scheme of Arrangement between Dalmia Bharat Refractories Limited ( DBRL ) and Himadri Speciality Chemical Ltd ( HSCL or Company ) and their respective shareholders and creditors",
+    "doc_id": "106785073",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 21, 2026 approving Scheme of Arrangement between Dalmia Bharat Refractories Limited ( Demerged Company ) and Himadri Speciality Chemical Ltd ( Resulting Company ) and their respective shareholders and creditors under Section 230-232 and other applicable provisions of the Companies Act, 2013",
+    "doc_id": "106785732",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Demerger — Scheme of Arrangement between Dalmia Bharat Refractories Limited ( Demerged Company ) and Himadri Speciality Chemical Ltd ( Resulting Company ) and their respective shareholders and creditors under Section 230-232 and other applicable provisions of the Companies Act, 2013",
+    "doc_id": "106785747",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Divestment of stake in a Step-down Subsidiary by Trancemarine and Confreight Logistics Private Limited, a Subsidiary of the Company",
+    "doc_id": "106790628",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \" Himadri Speciality Chemical Ltd Wins Golden Peacock Award for Sustainability 2026 \".",
+    "doc_id": "106811659",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — issuance and allotment of Commercial Paper amounting to Rs. 150 Crore ''.",
+    "doc_id": "106812840",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Himadri Speciality Chemical Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820469",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Outcome of Board Meeting held on 16 October 2026",
+    "doc_id": "106820582",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Press Release — a press release dated October 17, 2026, titled \"Investor Release: 17th October 2026, Kolkata\".",
+    "doc_id": "106821313",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — Revision of list of Senior Management Personnel of the Company",
+    "doc_id": "106837717",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 07, 2026.",
+    "doc_id": "106852196",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106877883",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \" Himadri Speciality Chemical Achieves Strong Rating in S&P Global s Corporate Sustainability Assessment 2026 \".",
+    "doc_id": "106881939",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Himadri Speciality Chemical processes coal tar and sells the products made from it. It runs 600,000 MTPA of coal tar distillation and says it has over 65% of India's coal tar pitch market, selling pitch mainly to aluminium smelters and graphite makers. It also makes carbon black (250,000 MTPA, of which 130,000 MTPA is speciality grades sold for plastics, inks, coatings, cables and batteries), naphthalene, speciality oils and SNF/PCE construction chemicals. The documents give no split of sales by segment; management says new materials such as CNT and super speciality black will also be reported in the 'carbon' segment. Exports were 33% of sales in Q2 FY27, against 26% a year earlier. The gap between consolidated sales (₹1,691 crore in Q2 FY27) and standalone sales (₹1,543 crore) is mostly Birla Tyres products traded through the group.",
+  "new": [
+   {
+    "name": "LFP cathode active material",
+    "kind": "business_line",
+    "what": "This is a move into lithium iron phosphate cathode material for lithium-ion cells, using technology developed in-house. A 2,000 TPA demonstration plant is due in Q3 FY27 to make plant-scale samples for customer qualification. A 40,000 TPA Phase 1 plant costing ₹1,125 crore is to follow, and the long-term ambition is 200,000 TPA at a stated ₹4,800 crore capex. Management calls it the first commercial LFP cathode plant outside China.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in December 2023 as part of the lithium-ion battery components plan. The 2,000 TPA plant is targeted for Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1125,
+     "target": "40,000 TPA giving about ₹3,000 crore of sales at today's prices. Year-1 utilisation of 50% plus, then 90% plus. FY29 is 'the year for LFP'. Long-term goal of 200,000 TPA.",
+     "market": "About 800 GWh of LFP today, which management says consumes about 1.6 million tonnes of LFP. The global battery market is projected to grow from about 1.6 TWh in 2025 to nearly 6.8 TWh by 2035."
+    },
+    "numbers_note": "The timing has drifted between calls. Q3 FY26 said 40,000 TPA 'on track for Q3 FY27'. Q4 FY26 said full Phase 1 operations in FY29. Q2 FY27 said 40,000 TPA is 'planned for commissioning next year' and deferred to 'FY28 end'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Full Phase 1 sales of ₹3,000 crore would be about 54% of the last four quarters' sales of ₹5,595 crore. The plant would only reach full use in about FY29–FY30, and year one runs at about 50% (around ₹1,500 crore), against a sales base that is also growing. On that basis a 10–25% share three years out is the realistic band.",
+    "earnings_effect": "Management says margins will come 'once we attain a particular capacity'. It sets a 30% ROCE floor for all projects at optimum utilisation. It says pricing will be in line with Chinese suppliers. It gives no margin guidance because the business is still in its investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The progress in customer engagements together with strong visibility on future demand gives us confidence to move into the next phase of expansion with 40,000 TPA capacity planned for commissioning next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, 40,000 tons as per the today's value will give you -- will give you a INR3,000 Crores top line."
+     },
+     {
+      "doc": "T1",
+      "quote": "So for the year 1, we are targeting 50% plus capacity utilisation. And from the next year, it will be 90% plus."
+     }
+    ],
+    "watch": "Customer qualification takes 12–18 months and no binding offtake has been disclosed. An analyst's model showed negative spreads at Chinese prices, so profitability is unproven."
+   },
+   {
+    "name": "Synthetic graphite anode material",
+    "kind": "capacity",
+    "what": "The company commissioned a 200 MTPA anode material plant at Mahistikry in April 2026. It uses its own engineered pitch and coke as feedstock and was built on more than 10 years of in-house research. The plant exists to get customer approvals: sample B has gone to Indian and global customers. A larger commercial plant is still being engineered and its capex has not been announced.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Production commenced on 23 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "Revenue potential of the 200 MTPA plant: ₹120–130 crore. The larger capacity and its capex are to be announced.",
+     "market": "1,600 GWh needs 1.6 million tons of anode, and about 70% of the market is synthetic."
+    },
+    "numbers_note": "The ₹120 crore is capex already spent, as stated in the Q1 FY27 call.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated figure is ₹120–130 crore of revenue potential for the 200 MTPA plant. That is about 2% of ₹5,595 crore today and less on a larger future base. Any bigger plant is unannounced and cannot be sized.",
+    "earnings_effect": "Not stated. The plant is at the sample stage with no realisations yet.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "the Company has achieved a significant milestone with the commencement of operations at its first anode material production facility at Mahistikry, Hooghly, West Bengal, with an initial installed capacity 200 MTPA."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, realisation is not a plan because now we are supplying samples. So we are in sample stage now."
+     },
+     {
+      "doc": "T2",
+      "quote": "So revenue potential for 200 metric tons will be INR120 Crores, INR130 Crores"
+     }
+    ],
+    "watch": "Approval cycles take 1.5–2 years, and there is no commercial-scale capex or timeline yet."
+   },
+   {
+    "name": "Silicon-carbon anode (Sicona SiCx licence)",
+    "kind": "technology",
+    "what": "Himadri holds an exclusive licence to localise and commercialise Sicona's SiCx silicon-carbon anode technology in India for world markets. It has completed its convertible-note investment in Sicona, which has since bought Advano (USA) and won AUD 45 million of Australian government (ARENA) funding. Management says it is at an advanced stage of announcing a capex for this, but has made no formal announcement.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The licence and investment were described in the FY26 calls. The last convertible-note tranche was paid in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capex and timelines to be announced once engineering is complete.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given.",
+    "earnings_effect": "Management says the price is 'far, far higher' than synthetic anode. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Through an exclusive technology licensing agreement, Himadri has secured right to access, localize, commercialize Sicona's proprietary silicon-carbon anode technology- SiCx® in India for the world."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. So, we are at the advanced stage of announcing capex for the project. We have not made any formal announcement as such."
+     }
+    ],
+    "watch": "The technology belongs to a partner at pilot scale, and Himadri has not yet committed manufacturing capex."
+   },
+   {
+    "name": "Carbon nanotubes (CNT)",
+    "kind": "product",
+    "what": "Himadri developed CNT technology in-house and is building a 200 MTPA plant costing about ₹70 crore, which it calls India's first. CNT is used as a conductive additive in batteries, and in electronics, coatings and lightweight materials. Management describes this plant as a first step before any scale-up.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in July 2026. Commissioning is targeted for Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 70,
+     "target": "Revenue of less than ₹100 crore from 200 MTPA. Scale-up to be decided later.",
+     "market": "Around 30,000 metric tons globally, growing every year."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management puts revenue at less than ₹100 crore, which is under 2% of ₹5,595 crore.",
+    "earnings_effect": "Described as 'high value-added margin products'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Backed by a planned capex of approximately INR70 Crores, our upcoming 200 MTPA CNT manufacturing facility targeted for commissioning in Q4FY27"
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, in that kind of, not INR100 Crores, less than INR100 Crores."
+     }
+    ],
+    "watch": "The product is unproven commercially, and NDAs signed so far are not orders."
+   },
+   {
+    "name": "Super speciality carbon black (SSCB)",
+    "kind": "product",
+    "what": "The company will convert 6,000 MTPA of existing commodity carbon black capacity into high-purity super speciality grades, at a capex of ₹170 crore. These grades are for niche uses in batteries, engineering plastics, fibres and coatings. Management says its margins are 'significantly higher' than speciality carbon black.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in July 2026. Targeted for Q4 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 170,
+     "target": "About 3x asset turn on capex, which management confirmed as around ₹500 crore of revenue. Commissioning Q4 FY28.",
+     "market": "Around 300,000 metric tons."
+    },
+    "numbers_note": "The ₹500 crore figure was put by an analyst and confirmed by management on the Q1 FY27 call.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹500 crore of revenue would be roughly 9% of ₹5,595 crore. It would be less on a grown base and is only reachable after Q4 FY28.",
+    "earnings_effect": "Management says super speciality margins are 'significantly higher' than speciality carbon black. ROCE is described as 'very strong'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are converting 6,000 MTPA of existing capacity with a capex of INR170 Crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Then super speciality carbon black depending on, again, which segment we are targeting, this will be also 3x of our investment -- capital investment, 3x asset ratio."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Super Speciality Carbon Black, our planned 6,000 TPA capacity remains targeted for Q4 FY28."
+     }
+    ],
+    "watch": "Customer approvals and pricing in a niche market are not yet shown, and output arrives only from FY28 end."
+   },
+   {
+    "name": "Anthraquinone and carbazole",
+    "kind": "capacity",
+    "what": "This is a forward integration from coal tar oils into two speciality chemicals now imported into India. The 5,300 TPA plant costs ₹248 crore. Phase 1 was planned for Q2 FY27 and Phase 2 for Q2 FY28; both are now to start together in Q4 FY27 to avoid a three-month shutdown.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned for some time. Phase 1 had been expected in Q2 FY27 (T3/T4) and was re-timed to Q4 FY27 in the Q2 FY27 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 248,
+     "target": "₹250–300 crore of revenue. Full capacity in Q4 FY27, then a quarter of trials and about nine months of full operation in FY28.",
+     "market": null
+    },
+    "numbers_note": "Phase 1 slipped from Q2 FY27 to Q4 FY27, while Phase 2 was pulled forward from Q2 FY28.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹250–300 crore of revenue against ₹5,595 crore is about 4.5–5.4%, and lower on a larger base.",
+    "earnings_effect": "Management says these are 'very high value-added products' that add to incremental margin from the start.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In anthraquinone and carbazole, our in-house engineering team has enabled us to accelerate execution with full capacity 5,300 TPA now targeted for commissioning together in Q4 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "For anthraquinone, carbazole, depending on the value, it can give you anything between INR250 Crores to INR300 Crores of top line."
+     }
+    ],
+    "watch": "Phase 1 has already missed its Q2 FY27 date, and it will be India's first commercial plant of its kind."
+   },
+   {
+    "name": "Birla Tyres (proposed demerger into Himadri)",
+    "kind": "business_line",
+    "what": "Birla Tyres was bought out of insolvency with Dalmia Bharat Refractories (DBRL) in October 2023 and restarted production on 29 May 2025. Himadri currently trades its tyres at a thin margin. In September 2026 the Board approved a scheme to demerge DBRL's tyre business into Himadri, with an appointed date of 1 October 2026. Plans include moving bias truck-tyre capacity towards off-the-road tyres and building a passenger car radial plant focused on EVs and SUVs by FY28.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production resumed on 29 May 2025. Demerger approved by the Board on 21 September 2026.",
+    "numbers": {
+     "revenue_cr": 140,
+     "revenue_period": "Q2 FY27 (trading sales through Himadri)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "₹3,000 crore of sales in 4–5 years. EBITDA breakeven this financial year.",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is FY27 tyre capex as stated in the Q1 FY27 call. Tyre sales were ₹187 crore in FY26 and ₹127 crore in Q1 FY27. Q2 FY27 EBITDA was ₹1 crore as trading margin.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Q2 run-rate of ₹140 crore a quarter (about ₹560 crore a year) is already about 10% of ₹5,595 crore. The target of ₹3,000 crore in 4–5 years implies a 10–25% share around three years out if the ramp holds.",
+    "earnings_effect": "Lower margin than the core business. It earns about ₹1 crore of EBITDA on ₹140 crore of trading sales and is not yet at breakeven, so consolidating it would dilute margins in the near term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We do a trading sales from Himadri and we achieved a top line of INR 140 crores on which we have an EBITDA of INR 1 crores as a trading margin."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will continue this trajectory and in next 4 years to 5 years the target is to reach INR3,000 Crores of top line in Birla tyres."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Board has proposed the demerger of tyre business from Dalmia Bharat Refractories Limited into Himadri Speciality Chemical Ltd , subject to the requisite statutory, regulatory, creditor, and shareholders' approvals."
+     }
+    ],
+    "watch": "Breakeven is not yet reached, the demerger needs approvals, and the business is a capital-hungry turnaround in a competitive industry."
+   },
+   {
+    "name": "Sand mining in Bengal",
+    "kind": "business_line",
+    "what": "The company has a sand mining business in West Bengal that sells to the construction industry and is reported under 'others'. It produced some profit in Q4 FY26, then stopped while waiting for environmental clearance, which caused negative EBITDA. Clearance was received in October 2026 and operations are to restart in Q3 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Profit was first visible in Q4 FY26. Operations were halted in Q1–Q2 FY27 pending clearance.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around ₹500 crore of top line over time.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹500 crore against ₹5,595 crore is about 9%. Management says the amount depends on the volumes achieved.",
+    "earnings_effect": "Management points to upside in mining profit once it operates. Idle costs reduced consolidated PAT in Q2 FY27 (₹231 crore consolidated vs ₹240 crore standalone).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'm happy to announce that we have received environmental clearance during the current month and the mining will be operational during the current quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "But on a broader basis, we look at around INR 500 crores of top line from this."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are basically into sand mining in Bengal."
+     }
+    ],
+    "watch": "The business depends on regulatory clearances and is unrelated to the core chemistry."
+   },
+   {
+    "name": "70,000 MTPA speciality carbon black expansion",
+    "kind": "capacity",
+    "what": "A new 70,000 MTPA speciality carbon black line at Mahistikry started commercial operation in February 2026. It raised speciality capacity to 130,000 MTPA and total carbon black capacity to 250,000 MTPA. It accounts for most of the 11% year-on-year volume growth in Q2 FY27, and carbon black ran at 88% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commercial operations began on 24 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "88% to 90–95% utilisation. EBITDA per tonne of ₹20,000–24,000 for the company.",
+     "market": "Speciality carbon black market of more than 1 million tonnes."
+    },
+    "numbers_note": "The 11% is company-wide standalone volume growth in Q2 FY27 year-on-year, not a figure for this line alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue split for carbon black or for the new line.",
+    "earnings_effect": "Company EBITDA per tonne rose from about ₹17,900 to about ₹21,000 year-on-year, which management attributes to value-added products. It fell from about ₹22,800 the previous quarter because of freight costs and lagged price pass-through.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "the Commercial Operations of the aforesaid expanded capacity of 70,000 MTPA have commenced with effect from 24 February 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "And during the current quarter, we had a capacity utilisation of 88%."
+     }
+    ],
+    "watch": "Gross margin fell about 500 bps year-on-year, and EBITDA per tonne fell quarter-on-quarter."
+   },
+   {
+    "name": "ENERGEX conductive carbon black for batteries and HV cables",
+    "kind": "product",
+    "what": "ENERGEX speciality conductive carbon black grades have been approved by customers for high-voltage cable and battery uses, and commercial orders followed in Q2 FY27. This takes the core business into energy and battery end-markets.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Approvals and first commercial orders in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order or revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our ENERGEX speciality carbon black grades received approval for high-voltage cable and battery applications followed by commercial orders."
+     }
+    ],
+    "watch": "The size of the orders is undisclosed."
+   },
+   {
+    "name": "Liquid coal tar pitch exports via Haldia and Mangalore terminals, and a Dubai trading arm",
+    "kind": "geography",
+    "what": "The company commissioned liquid coal tar pitch export terminals at Haldia and New Mangalore and made its first shipment of 3,600 tonnes to the Middle East in December 2025. It plans to export about 50,000 tonnes of pitch from its debottlenecked distillation capacity by FY28. In August 2026 it set up Ardent Impex FZCO in Dubai for global sales, trading and procurement. Exports have risen to 33% of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First Mangalore export in December 2025. Dubai subsidiary incorporated in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 33,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50,000 tons of coal tar pitch completely exported by FY28.",
+     "market": null
+    },
+    "numbers_note": "The 33% is the share of all exports in total sales in Q2 FY27, not of pitch exports alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A volume target is given but no value per tonne, so the share cannot be sized from the documents.",
+    "earnings_effect": "Freight rates 'on the top of the roof' hurt Q2 FY27 margins as exports rose. Management calls this temporary.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "See, by FY28, we expect the new commissioning capacity of 100,000 tons, which gives us 50,000 tons of coal tar pitch that will be completely exported to the global market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Corresponding quarter last year, we had 26% as export, today, we have 33%."
+     }
+    ],
+    "watch": "The Middle East focus is exposed to the regional conflict and to freight costs."
+   },
+   {
+    "name": "Durofresh branded naphthalene balls",
+    "kind": "customer_class",
+    "what": "The company has launched a retail brand of 99.5% purity naphthalene balls. This is its first consumer-facing product, built on its existing naphthalene business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full operations in FY28.",
+     "market": null
+    },
+    "numbers_note": "Management disowned an analyst's figure of ₹100 crore of EBITDA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But yes, we have added a brand in Durofresh. It is performing very well."
+     }
+    ],
+    "watch": "There is no disclosure of its scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Commercial orders for ENERGEX speciality carbon black grades after approval for high-voltage cable and battery applications.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Our ENERGEX speciality carbon black grades received approval for high-voltage cable and battery applications followed by commercial orders."
+   },
+   {
+    "date": "2025-12-01",
+    "what": "First liquid coal tar pitch export of 3,600 tonnes from the New Mangalore terminal to the Middle East.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In coal tar pitch, we achieved a key milestone with the commissioning of a Mangalore port terminal, successfully delivering 3,600 metric tons of liquid coal tar pitch to the Middle East."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-21",
+    "kind": "acquisition",
+    "with": "Dalmia Bharat Refractories Limited",
+    "what": "A Scheme of Arrangement to demerge DBRL's tyre business (Birla Tyres) into Himadri, with an appointed date of 1 October 2026.",
+    "opens": "Direct ownership and consolidation of a tyre manufacturing business.",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "Scheme of Arrangement between Dalmia Bharat Refractories Limited ( Demerged Company ) and Himadri Speciality Chemical Ltd ( Resulting Company ) and their respective shareholders and creditors"
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "licence",
+    "with": "Sicona Battery Technologies Pty Ltd",
+    "what": "The last tranche of convertible notes was paid, bringing Himadri's holding to 1,84,47,000 CCNs (AUD 18.447 million in total). This sits alongside an exclusive licence for SiCx silicon-carbon anode technology.",
+    "opens": "Silicon-carbon anode technology for manufacture in India.",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "an investment of amount AUD 16,94,000, pertaining to the last tranche has been remitted in the form of cash towards the subscription of 16,94,000 CCNs of face value AUD 1.00 each."
+   },
+   {
+    "date": "2026-06-18",
+    "kind": "partnership",
+    "with": "International Battery Company, Inc. (USA)",
+    "what": "A further USD 0.66 million investment raised the stake to 20.47% fully diluted, on top of USD 5.43 million invested earlier. IBC is trialling cells made with Himadri's LFP and anode materials.",
+    "opens": "Validation of Himadri's battery materials in real cells, and a route to cell makers that use IBC technology.",
+    "value_cr": 5.61,
+    "doc": "F039",
+    "quote": "the Company has made a further investment of USD 0.66 Million for acquiring further 6,00,000 Common Stock of IBC having face value of USD 0.00001 each."
+   },
+   {
+    "date": "2026-02-11",
+    "kind": "acquisition",
+    "with": "Himadri Power Limited (renamed Himadri Integrated Minerals and Resources Limited)",
+    "what": "Acquisition of 100% of the company for ₹2.5 lakh.",
+    "opens": "A new wholly owned subsidiary, renamed for minerals and resources. The documents do not explicitly link it to the sand mining business.",
+    "value_cr": 0.025,
+    "doc": "F016",
+    "quote": "Consequent to the said acquisition, Himadri Power Limited has become a Wholly Owned Subsidiary (“WOS”) of Himadri Speciality Chemical Ltd w.e.f. 11 February 2026."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Invati Creations",
+    "what": "A 40% stake with two nominee directors, for research on electrode materials.",
+    "opens": "Molecular engineering and intellectual property for battery materials.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "40% stake in Invati"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material and finished product prices have risen across segments. This lifted revenue 58% year-on-year, but price pass-through lags by about a month.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "No, it's general. All the segments, the value of raw material has gone up. And with more focus on value-added products, the selling price is also going up."
+   },
+   {
+    "condition": "Container freight rates have spiked because of the West Asia geopolitical situation, hurting margins as exports rise.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "You know with the geopolitical situation, the freight rates have gone up on the top of the roof."
+   },
+   {
+    "condition": "Strong projected growth in lithium-ion battery demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Global lithium-ion battery demand is projected to rise from around 1.6 terawatt hours in 2025 to nearly 6.8 terawatt hours by 2035."
+   },
+   {
+    "condition": "Global supply-chain realignment and China Plus One favour Indian suppliers of advanced materials.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Global supply chain realignment is also creating a significant opportunity for India."
+   },
+   {
+    "condition": "Robust carbon black demand, with utilisation at 88%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So Carbon Black business is doing strong. The demand is very robust."
+   }
+  ],
+  "summary": "Himadri is a coal tar and carbon black company that is building several new businesses, but almost none of them sell meaningfully yet. Today's growth (sales ₹5,595 crore over four quarters, up from ₹4,465 crore) comes from higher prices and a new 70,000 MTPA speciality carbon black line, plus about ₹140 crore a quarter of low-margin Birla Tyres trading sales. The largest new bet is LFP cathode material. Management says 40,000 TPA (₹1,125 crore capex) could add about ₹3,000 crore of sales, but the 2,000 TPA demo plant only starts in Q3 FY27 and full use is put at FY29. Birla Tyres, now being demerged into Himadri, targets ₹3,000 crore in 4–5 years. Sand mining (about ₹500 crore), super speciality carbon black (about ₹500 crore), and anthraquinone and carbazole (₹250–300 crore) are smaller adds due between Q3 FY27 and FY28. CNT and the 200 MTPA anode plant are each under ₹130 crore. Management guides to ₹1,100 crore-plus PAT in FY28, against ₹755 crore in FY26, and says the speciality products add margin, while tyres currently dilute it. Still unproven: customer qualification and profitable pricing in LFP and anodes against Chinese competition, the tyre turnaround, the regulatory approvals for mining and the demerger, and a first-half operating cash outflow that is being funded with short-term borrowing.",
+  "nothing_new_because": null
+ }
+}

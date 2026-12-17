@@ -1,0 +1,957 @@
+{
+ "symbol": "SSWL",
+ "stamp": "13fef5e911a019f56b266148ae1afc66",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:46",
+ "usage": {
+  "input": 136024,
+  "output": 17928,
+  "seconds": 145
+ },
+ "cost_usd": 0.902656,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6236.0,
+   "sales_prev_ttm_cr": 4697.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1930.0,
+   "sales_growth_latest_quarter": 0.6069941715237301,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 768
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837062",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705158",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656171",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512795",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449955",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826695",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-15",
+    "title": "Investor presentation",
+    "doc_id": "106698943",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation regarding report received from Registrar and Share Transfer Agent on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106436545",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Steel Strips Wheels Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106439230",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Sh. Rahul Kumar as Chief Financial Officer of the company w.e.f. November 12, 2025.",
+    "doc_id": "106439247",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates regarding the authorization to following persons for the purpose of determining the materiality of an event or information and for the purpose of making disclosure(s) to Stock Exchanges with effect from November 12, 2025.",
+    "doc_id": "106439264",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Appointment — Revision in the earlier intimated dated 12.11.2025 for Appointment of Mr Rahul Kumar as Chief Financial Officer of the company w.e.f. November 12, 2025.",
+    "doc_id": "106441578",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106457895",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466722",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Intimation regarding report received from Registrar and Share Transfer Agent on Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106466891",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 26, 2025.",
+    "doc_id": "106479080",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — i. Execution of Lease Agreement between the Company and AMW Autocomponent Limited (AACL), a wholly owned subsidiary of the Company.",
+    "doc_id": "106479087",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Capacity addition — Capacity addition through setting up new manufacturing units in the state of Gujarat for Alloy Wheels and Aluminum Steering Knuckle, subject to the receipt of necessary statutory and regulatory approvals and clearances, as may be required.",
+    "doc_id": "106479093",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025",
+    "doc_id": "106485006",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Intimation under Regulation 30 Of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015Reference: 1. Company Intimation dated 15.03.2022 2. Board Meeting Outcome dated 29.08.2024'.The details as in the attachment enclosed.",
+    "doc_id": "106499838",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating by SES ESG Research Private Limited'.",
+    "doc_id": "106501922",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Steel Strips Wheels Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106504642",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106514997",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106534860",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106547857",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Resignation — Resignation of Mr Sanjay Surajprakash Sahni as Non- Executive Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560461",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026. Steel Strips Wheels Limited (SSWL) delivered a record-breaking performance in March 2026, marking a significant milestone in the company's growth trajectory. The details in the letter attached.",
+    "doc_id": "106576710",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 09, 2026. It is informed that the Board of Directors of the Company in its meeting held today i.e. Thursday, April 9, 2026, inter alia, have approved to execute a Amendment Agreement To Shareholders Agreement with NuPower Renewables Private Limited (holding company of EUPL) and Echanda Urja Private Limited (EUPL), as well as Amendment Agreement to Energy Sale",
+    "doc_id": "106584731",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — General Updates. Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 for Further Investment in Echanda Urja Private Limited. Details as per attachment enclosed.",
+    "doc_id": "106584754",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026. SSWL Monthly Sales Grew by 18% YOY in April, 2026",
+    "doc_id": "106606871",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Steel Strips Wheels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026. As per attachment enclosed.",
+    "doc_id": "106646794",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106650571",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106653778",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation — Resignation of Mr Mohan Joshi as Executive Director of the company w.e.f. Jun 03, 2026.Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 {SEBI (LODR) Regulations, 2015), it is informed that Sh. Mohan Joshi, (DIN: 07526082), who occupies the post of Deputy Managing Director (Executive Director) of the Company, has tendered his resignation from",
+    "doc_id": "106653792",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company. The company has received a Show Cause Notice (hereinafter SCN ) from the office of the Principal Commissioner Of Customs, Custom House, Mundra Port, Kutch, Gujarat-370421.",
+    "doc_id": "106665390",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Pursuant to SEBI Circular no. SEBI/HO/MIRSD/DOS3/CIR/P/2018/139 dated November 6, 2018, pertaining to transfer of securities in physical mode, read with SEBI Circular no. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025 with regard to opening of special window for re-lodgement of transfer of shares in physical form, please find below the details of the Equity Shares transferred by the Com",
+    "doc_id": "106665469",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106682834",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Steel Strips Wheels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106698333",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026. SSWL Reports Highest-Ever Monthly Turnover. Details as per attachment enclosed.",
+    "doc_id": "106720973",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Changes in website'.With reference to the captioned subject, and pursuant to the Regulation 30 & 46 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (hereinafter SEBI (LODR) Regulations, 2015 }, we wish to inform you that the Company has made certain changes in its existing website. Thus, as a result of such changes, the links to the Disclosure under regulation 46 of th",
+    "doc_id": "106730842",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763602",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026. Pursuant to Regulation 30 and any other applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 { SEBI (LODR) Regulations, 2015 }, we hereby inform you that the Board of Directors of the Company at its meeting held today i.e. Thursday, September 03, 2026, have inter-alia approved the following: 1. Re-app",
+    "doc_id": "106767952",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026. Change in SMP as per attachment enclosed.",
+    "doc_id": "106767966",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates. Intimation for 40th annual general meeting, fixation of record date, Book closure and e-voting dates.",
+    "doc_id": "106768037",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates. Pursuant to the provisions of Regulation 30 and 34 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, enclosed please find herewith Annual Report for the Financial Year 2025-26 and Notice of 40th Annual General Meeting (AGM) of the Company for the financial year 2025-26.",
+    "doc_id": "106768127",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates. Pursuant to Regulation 34(2)(f) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations 2015, please find enclosed the Business Responsibility and Sustainability Report ( BRSR ), along with Independent Reasonable Assurance Report on BRSR Core provided by Intertek India Private Limited, for the Financial Year 2025-26",
+    "doc_id": "106768134",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates. Pursuant to Regulation 30 of the SEBI (LODR) Regulations 2015, please find enclosed herewith the specimen copy of letter sent to those shareholders, whose e-mail address are not registered in the records of the Company/Registrar and Share Transfer Agent (RTA) of the Company / their respective Depository Participants, inter-alia, providing the web-link and the exact path to access ",
+    "doc_id": "106771500",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Mr Virander Kumar Arya as Non- Executive Independent Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106803657",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Change in compositiof committees of the Board'.",
+    "doc_id": "106803667",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates. In continuation of the company intimation dated 03.09.2026, and pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 { SEBI (LODR) Regulations, 2015 }, we hereby inform you that the members of the Company at their 40th Annual General Meeting held on Wednesday, September 30, 2026, have inter alia approved t",
+    "doc_id": "106803740",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106804247",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — Pursuant to Regulation 30 and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with relevant SEBI Circular(s), please note that CRISIL ESG Ratings & Analytics Limited has voluntarily assigned the Company an overall ESG Rating 64 in category Strong , based on the data available in public domain.",
+    "doc_id": "106819912",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Steel Strips Wheels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and Interim Dividend, Change in SMP & new Manufacturing facility set up",
+    "doc_id": "106826022",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026. Appointment of Sh. Pranav Jain as Senior management Personnel w.e.f 23-10-2026.",
+    "doc_id": "106826057",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106826075",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Product launch — Product launch i.e Hot Stamping for Structural Body Parts of Passenger Vehicles",
+    "doc_id": "106826080",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106826098",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838995",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875110",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Steel Strips Wheels makes automotive wheels in India and sells them to vehicle makers and export customers. Its plants are in Punjab, Chennai, Jamshedpur and Mehsana. In H1 FY27, steel wheels brought in ₹1,927 crore (about 56% of revenue), alloy (aluminium) wheels ₹1,439 crore (about 42%) and aluminium steering knuckles ₹74 crore (about 2%). By vehicle type in FY26, passenger cars and utility vehicles were about 54% of sales, trucks 28%, tractors 13%, two- and three-wheelers about 2%, off-road (OTR) wheels 1% and knuckles 1%. Exports were ₹314 crore in H1 FY27, against H1 revenue of ₹3,440 crore.",
+  "new": [
+   {
+    "name": "Aluminium steering knuckles",
+    "kind": "business_line",
+    "what": "The company is applying its aluminium casting know-how to a second product, steering knuckles, which are used in electric and conventional cars. It supplies two OEMs from Mehsana at 0.5 million units a year and says it is running at full utilisation. A new knuckle plant at Bhuj is due to start commercial production in Q4 FY27; the latest call puts the Bhuj facility at 1.1 million units. Management says the Bhuj output is already sold.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercialisation began in 2025 (presentation timeline); the business sold 1.24 lakh units for ₹33 crore in H1 FY26.",
+    "numbers": {
+     "revenue_cr": 74,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 420,
+     "target": "FY27 knuckle revenue of 'INR110 crores to INR130 crores' (Q1 call); Bhuj knuckles peak 'about Rs. 200 crores' (Q3 FY26 call)",
+     "market": null
+    },
+    "numbers_note": "The October 2026 presentation gives two different H1 FY27 knuckle revenue figures: ₹74 crore on the product slide and ₹66 crore on the knuckle slide. The ₹420 crore capex covers both Bhuj plants (alloy wheels and knuckles) together. Earlier documents put Bhuj knuckle capacity at 0.6 million (1.1 million in total). The latest call (T1) says the Bhuj knuckle facility itself will have 1.1 million units of capacity.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "An earlier call put peak revenue from 1 million units of knuckle capacity at ₹240–270 crore. That is roughly 4% of the ₹6,236 crore of sales over the last four quarters.",
+    "earnings_effect": "Management says the business has already broken even and earns margins in the mid-teens. It also says the aluminium segment (wheels plus knuckles) earns about 40% more EBITDA per unit than steel wheels.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The aluminum knuckle facility will have an annual capacity of 1.1 million units. We are on track to commence commercial production of knuckles in the last quarter of this financial year, and aluminum wheel start in early April of next year."
+     },
+     {
+      "doc": "P1",
+      "quote": "In H1 FY27 we sold ~1.2 lac Knuckles which generated revenue of Rs. 66 Crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "So I can say that the aluminum segment, which comprised of aluminum wheels and aluminum knuckle is about 40% more than the steel segment, the EBITDA per wheel."
+     }
+    ],
+    "watch": "The company still has only two OEM customers, so whether the new capacity fills depends on winning approvals from more OEMs."
+   },
+   {
+    "name": "Hot stamping of car body structural parts",
+    "kind": "business_line",
+    "what": "The board has approved a hot stamping line at a new plant in Chhatrapati Sambhajinagar (Aurangabad), subject to regulatory clearances. The line will press lightweight structural body parts for passenger cars. Management says the plant is being built at the request of an anchor customer in Maharashtra and that it is in talks with two more customers. This takes the company outside wheels for the first time.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First mentioned as an idea in July 2026. The board approved it on 23 October 2026, and production is targeted for about late calendar 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 170,
+     "target": "'we should hit a turnover of close to INR400 crores on this investment'",
+     "market": null
+    },
+    "numbers_note": "The ₹170 crore is the hot stamping investment including land and buildings. It is part of the ₹1,400 crore Sambhajinagar outlay.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets turnover of about ₹400 crore from the line. That is about 6.4% of ₹6,236 crore of sales over the last four quarters, and it says more lines would follow if more customers sign.",
+    "earnings_effect": "No margin is stated for hot stamping. Management says the Sambhajinagar plant as a whole will be more automated and will earn above the company's current 24% return on capital employed (ROCE).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So I think we are targeting INR170 crores, all including land building, etcetera, and this. And we should hit a turnover of close to INR400 crores on this investment."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are doing this because the customer has asked us to set up this factory."
+     }
+    ],
+    "watch": "This is a technology the company has never run. It will compete with Gestamp, JBM and others, and the plant still needs regulatory clearances."
+   },
+   {
+    "name": "Bhuj alloy wheel plant (export and aftermarket focused)",
+    "kind": "capacity",
+    "what": "The company is building a 1.2 million alloy wheel plant on the former AMW site at Bhuj, which it leases from its subsidiary. Combined with debottlenecking at Mehsana, this takes alloy wheel capacity to about 6.6 million. With technical support from Arays of China, the plant is aimed mainly at overseas markets, especially the aftermarket, which is a customer class the company has not focused on before. Commercial supply is due to start in early April 2027 (FY28).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The board approved it in December 2025. The start has moved from trials in Q4 FY27 to commercial start in early April 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 420,
+     "target": "Peak revenue 'about, let us say, Rs. 600 crores from the wheels business' or 'close to Rs. 700 crores'; '80% utilization for next financial year'",
+     "market": "Alloy Wheel Market to grow at 12% p.a. over next 5 years (presentation)"
+    },
+    "numbers_note": "The ₹420 crore capex is shared with the Bhuj knuckle plant.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Peak revenue of ₹600–700 crore would be about 10–11% of today's ₹6,236 crore of sales. It would be a smaller share of the larger sales base expected by the time the plant is fully ramped.",
+    "earnings_effect": "Management describes the plant as a 'premium' project with 'very nice margins'. It says alloy wheels earn about twice the EBITDA per wheel of steel wheels on a car-to-car basis.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The aluminum wheel plant will add 1.2 million wheels of annual capacity, taking our total aluminum wheel capacity beyond 6.2 million."
+     },
+     {
+      "doc": "T2",
+      "quote": "this plant in Bhuj is predominantly coming in for market outside India to be catered and more so on the aftermarket side."
+     },
+     {
+      "doc": "T4",
+      "quote": "The peak revenue would be about, let us say, Rs. 600 crores from the wheels business."
+     }
+    ],
+    "watch": "Revenue depends on OEM and customer approvals of the new facility, which have slipped before, and on export demand being there when the plant starts."
+   },
+   {
+    "name": "Sambhajinagar greenfield wheel plant",
+    "kind": "capacity",
+    "what": "The board has approved a ₹1,400 crore greenfield plant in Maharashtra, spread over 60 months. It will make 2.5 million alloy wheels, 1.6 million steel wheels (1 million car and 0.6 million off-road) and house the hot stamping line. Management says the plant moves it closer to customers it served poorly before, such as John Deere, TAFE and buyers in South India. Funding is to come from debt, internal accruals and possibly strategic partners.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board approval on 23 October 2026, subject to regulatory clearances.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1400,
+     "target": "Return on capital 'plus 24%'",
+     "market": null
+    },
+    "numbers_note": "The ₹1,400 crore total includes the ₹170 crore hot stamping line. No revenue figure is given for the wheel capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for the wheel capacity, and the outlay runs over five years. For comparison only, the 1.2 million Bhuj alloy plant was guided at ₹600–700 crore of peak revenue.",
+    "earnings_effect": "Management says the plant will be at least 25% more productive than current plants and will earn a higher ROCE than the current 24%. An analyst on the call worked out only a 12–13% incremental return, which management disputed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The total project outlay is estimated at about INR1,400 crores, and it's going to be spread over the next 60 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are adding 1.6 million steel wheels, 1 million pass car and 0.6 million OTR."
+     }
+    ],
+    "watch": "It is a large outlay against equity of about ₹1,919 crore, will add to debt, and analysts questioned the return on it."
+   },
+   {
+    "name": "European OEM export business, including newly certified lightweight truck wheels",
+    "kind": "customer_class",
+    "what": "After US tariffs hit its steel wheel exports, the company shifted exports toward OEM programmes in Europe, Latin America and Asia; Europe was 52% of exports in H1 FY26. It says it has won hard-to-get lightweighting certifications that approve it to sell to truck makers such as MAN, Scania and Daimler, with supplies starting in Q4 FY27. Exports rose 69% year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Programmes were awarded from about 2024–25. The truck OEM certifications were announced in October 2026.",
+    "numbers": {
+     "revenue_cr": 314,
+     "revenue_period": "H1 FY27 (total exports)",
+     "share_of_sales_pct": null,
+     "growth_pct": 16,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 exports above INR600 crore, possibly INR700–750 crore; 'in 3 years' time an export of at least INR1,500 crores, if not INR2,000 crores'",
+     "market": null
+    },
+    "numbers_note": "The revenue and growth figures cover all exports, not only the new European OEM business. Growth was 16% for H1 FY27 and 69% for Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's three-year export target of ₹1,500–2,000 crore is 24–32% of today's ₹6,236 crore of sales, and a smaller share of a larger future sales base. Exports were ₹454 crore in FY26.",
+    "earnings_effect": "Exports earn higher margins. Earlier calls put export steel wheels at 13–15% EBITDA margins, against 8–9% for domestic steel wheels.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've won certain certifications for lightweighting wheels, which were very difficult to get by. It took us 12 years to get them, but now luckily or like it has happened."
+     },
+     {
+      "doc": "T1",
+      "quote": "But for sure, we will target in 3 years' time an export of at least INR1,500 crores, if not INR2,000 crores, but INR1,500 crores is visible in 3 years' time for us."
+     },
+     {
+      "doc": "T5",
+      "quote": "The export steel businesses are in the range of 13%, 14%, 15% margins."
+     }
+    ],
+    "watch": "Export targets have been missed before because of US tariffs. Freight disruption and the timing of a US trade deal remain open."
+   },
+   {
+    "name": "Wheels for electric scooters and three-wheelers",
+    "kind": "product",
+    "what": "The company says it is the leading supplier of wheels for electric scooters and three-wheelers, with about 80% share in EV scooters, using a technology it says no one else in India has. Labour shortages limited supply in the past, but monthly updates show the 2&3-wheeler segment growing 50–80% by value year on year in 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management says the product was 'a struggle for the last 2 years'. Sales were at a record in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'easily it will be 25% growth or maybe more' for the year in the EV segment, 'Maybe close to 40%'",
+     "market": null
+    },
+    "numbers_note": "The 2% share is for the whole 2-3 wheeler segment in FY26 and is not split out for EV.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The 2-3 wheeler segment is about 2% of sales and is growing faster than the company overall (for example, +82% by value in September 2026 against +52% for the company).",
+    "earnings_effect": "Management calls it 'a profitable segment' and 'a value-added segment'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "What I have to tell everyone is that we are the number one supplier of wheels for EV scooters, EV three wheelers. We have a technology that nobody in India has."
+     },
+     {
+      "doc": "T3",
+      "quote": "As I said, in the EV scooter space, I'm almost 80%. I'm almost a monopoly in this."
+     },
+     {
+      "doc": "F044",
+      "quote": "Growth in the 2&3 Wheeler category was primarily supported by rising electric"
+     }
+    ],
+    "watch": "The segment is small and depends on EV scooter adoption. Past supply was held back by labour shortages."
+   },
+   {
+    "name": "Flow-formed alloy wheels and new finishing capability",
+    "kind": "technology",
+    "what": "At customers' request, the company is converting part of its 5 million alloy wheel capacity to flow-formed (lighter, 'German process') wheels and adding a paint shop for tinted wheels. It says customers pay a higher price that recovers this capex over several years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capex was stated as ₹88–90 crore for 1 million flow-formed wheels. About ₹30 crore more was mentioned for the paint facility.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds capability within existing capacity rather than new volume, and no revenue figure is given.",
+    "earnings_effect": "Customers pay an additional price to cover the capex; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "But to add 1 million of flow formed wheels within that 5 million, I need to spend close to INR88 crores to INR90 crores."
+     },
+     {
+      "doc": "T5",
+      "quote": "So these are some of the reasons where the capex is being called, which is not adding capacity, but adding capability."
+     }
+    ],
+    "watch": "The return depends on customers actually paying the premium over 5–7 years."
+   },
+   {
+    "name": "High vent hole steel wheels",
+    "kind": "product",
+    "what": "These are steel wheels styled to look like alloy wheels but cost much less. Management says demand is rising and it is gaining market share with them. They support the recovery of the passenger car steel wheel business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Highlighted in the Q2 FY27 call (October 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These are wheels that are similar looking to aluminum wheels, but are made out of steel."
+     }
+    ],
+    "watch": "It may simply replace other steel wheel sales rather than add new ones."
+   },
+   {
+    "name": "Brownfield tractor/agricultural wheel line at Dappar",
+    "kind": "capacity",
+    "what": "The company is adding a line of about 0.5 million tractor wheel sets at Dappar. The line can also make passenger car wheels. Tractor wheels are a high-value segment in which the company's domestic share has risen to 45%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in July 2026, with partial output expected this financial year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 13,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The July call said about ₹150 crore; the October call says ₹120 crore. The 13% is the tractor segment's share of FY26 sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the extra capacity.",
+    "earnings_effect": "Management calls tractor wheels one of its 'highest value-added businesses'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "INR120 crores will go towards increasing our tractor wheel capacity by almost 0.5 million tractor sets in Dappar"
+     },
+     {
+      "doc": "T2",
+      "quote": "Agriculture wheel, but also it will be a fungible line to make a car wheel, passenger car wheel."
+     }
+    ],
+    "watch": "Tractor demand depends on the monsoon, and the CEO concedes that lower volumes would cut EBITDA per wheel."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-12",
+    "what": "Export orders for trailer wheels for the US market, signalling a restart of US business",
+    "customer": "A US customer (not named)",
+    "value_cr": 9.02,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "SSWL is glad to inform that it has bagged new Exports orders for various Trailer wheel"
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Anchor customer for the hot stamping plant in Maharashtra",
+    "customer": "An automaker in Maharashtra (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So, as I said, that we are putting up this hot stamping factory for a customer that is situated in Maharashtra, close to our factory."
+   },
+   {
+    "date": "2026-10-26",
+    "what": "OEM business won in car and truck steel wheels for Europe, starting Q4 FY27",
+    "customer": "European OEMs such as MAN, Scania, Daimler",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And we have this approval for selling to OEMs like MAN, Scania, all the big guys, Daimler, for example."
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Four European OEM alloy wheel programmes awarded, under development",
+    "customer": "European OEMs (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "with four programs from the European OEMs already awarded to us where program development and touring development is underway."
+   },
+   {
+    "date": "2026-07-16",
+    "what": "New knuckle business awarded by the two existing knuckle customers",
+    "customer": "Mahindra and one other OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And within these 2 customers that I talked about earlier, we have got new businesses awarded now,"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-13",
+    "kind": "technology_tie_up",
+    "with": "Liuzhou Arays Technology Co. and Hainan Jihoo Import & Export Co.",
+    "what": "Tripartite agreement for technical support to the Bhuj alloy wheel plant",
+    "opens": "The capability to make aftermarket alloy wheels for export markets",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "But yes, since the aftermarket wheels call for a different kind of capabilities, that is where Arays is going to support us."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "acquisition",
+    "with": "Echanda Urja Private Limited",
+    "what": "Purchase of 37,582 more shares for ₹3.76 lakh to source captive wind power",
+    "opens": "Additional renewable power for the Chennai plant",
+    "value_cr": 0.04,
+    "doc": "F022",
+    "quote": "procuring additional renewable (wind) power from EUPL for the Chennai plant of company under Groi:p Captive"
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "partnership",
+    "with": "Unnamed long-standing commodity players",
+    "what": "Possible strategic investors in the ₹1,400 crore Sambhajinagar project",
+    "opens": "Part of the funding for the greenfield plant",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So there are a couple of them, and they predominantly work in the commodity space."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "OEMs have granted price increases to cover non-raw-material input costs, ending years of low steel wheel pricing",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In addition, as mentioned on the last call, we have received price revisions from customers for increase towards input costs other than raw material, which has further supported our margins."
+   },
+   {
+    "condition": "Wheel capacity is short across the market, and the company says its plants are sold out",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "By the way, there's a shortage of capacity in the market."
+   },
+   {
+    "condition": "Demand rose across passenger cars, tractors, trucks and two-wheelers after India's GST cuts",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And this has happened right after the GST cuts in India."
+   },
+   {
+    "condition": "US tariffs on Indian goods have fallen to 10%, putting India level with Vietnam and Thailand",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And so now with the tariffs coming down to 10%, and now we feel that it's a level playing field for everyone"
+   },
+   {
+    "condition": "Competitors are taking domestic alloy wheel business at very low prices",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Yes, the domestic margins are crashing, and -- but we are not taking -- our competitors are taking businesses that are below cost margins."
+   }
+  ],
+  "summary": "Most of what is new at Steel Strips Wheels is an extension of its aluminium business plus one genuinely new line. Aluminium knuckles already sell about ₹66–74 crore a half-year (about 2% of sales). A Bhuj plant starting Q4 FY27 should take the business to roughly ₹240–270 crore at full use, around 4% of today's ₹6,236 crore of sales. The Bhuj alloy wheel plant, aimed at exports and the aftermarket with help from Arays, is guided to ₹600–700 crore of peak revenue from FY28. Exports are being rebuilt around European OEMs, including newly certified lightweight truck wheels, toward a three-year target of ₹1,500–2,000 crore. The only line truly new to the company is hot stamping of car body parts at the approved ₹1,400 crore Sambhajinagar plant: ₹170 crore of capex for about ₹400 crore of turnover from late 2027, built for one anchor customer. Management says these aluminium and export lines carry higher margins than steel wheels, and Q2 FY27 EBITDA margin was 12.2%. Note that Q2 FY27 revenue included about ₹140 crore of raw-material-linked supplementary sales. Still unproven are knuckle customer additions, approval timelines at Bhuj, a hot stamping technology the company has never run, US trade terms, and the return on the large new capex given debt.",
+  "nothing_new_because": null
+ }
+}

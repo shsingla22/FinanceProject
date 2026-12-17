@@ -1,0 +1,865 @@
+{
+ "symbol": "AWL",
+ "stamp": "64aa8dc64b2888d3338f3b1f54fd1ef9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:11:48",
+ "usage": {
+  "input": 103573,
+  "output": 15426,
+  "seconds": 120
+ },
+ "cost_usd": 0.722812,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 82318.0,
+   "sales_prev_ttm_cr": 69733.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 22202.0,
+   "sales_growth_latest_quarter": 0.26111900028401025,
+   "opm_pct": 2.8,
+   "industry": "Edible Oil",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 331
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842471",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723955",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609889",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526597",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830469",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717514",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106437834",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — disclosure under Regulation 30 (5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106444542",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Rescission/termination(s) — Rescission/termination(s)",
+    "doc_id": "106449858",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements Regulations 2015)- Intimation of request letter received from Adani Commodities LLP and Adani Enterprises Ltd for seeking re-classification as Promoter and Promoter Group.",
+    "doc_id": "106452405",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106453052",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 24, 2025.",
+    "doc_id": "106453053",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106453056",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Management — change in Senior Management Personnel (SMP)",
+    "doc_id": "106453057",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations- Submission of application for re-classification from promoters to public shareholders under Reg 31A",
+    "doc_id": "106456189",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106466823",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of SEBI LODR",
+    "doc_id": "106477008",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — disclosure pursuant to Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106477533",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Press release dated December 29, 2025 titled- Fortune brings the spirit of Pakko Gujarati to kitchens with their Fortune Cottonlite Festive Pack for Uttarayan .\".",
+    "doc_id": "106480837",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106482963",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484303",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Quarterly Updates Q3FY26",
+    "doc_id": "106488000",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — disclosure pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106508130",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — AWL Agri Business Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517160",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release on Unaudited Financial Results (Standalone & Consolidated) for the quarter and nine months ended on 31st December, 2025.\".",
+    "doc_id": "106517167",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534444",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015.",
+    "doc_id": "106546688",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI LODR- Receipt of NOC from exchanges for reclassification of Promoters/ Promoter Group",
+    "doc_id": "106551744",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR",
+    "doc_id": "106557496",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106564299",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \" \"AWL Agri Business strengthens flour portfolio, adds Fortune Atta with Multigrains for health-conscious households\". \".",
+    "doc_id": "106565591",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Quarterly Updates Q4FY26",
+    "doc_id": "106579602",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — AWL Agri Business Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602628",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Press Release on the Audited Consolidated and Standalone Financial Results for the quarter and year ended 31st March, 2026\".",
+    "doc_id": "106602642",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106602740",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Resubmission of Audited Consolidated and Standalone Financial Results for the quarter and year ended 31st March, 2026 as per intimation received from exchange. '.",
+    "doc_id": "106604178",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — execution of definitive agreements for marketing and distribution of sugar under Madhur brand",
+    "doc_id": "106645701",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled AWL Agri Business Limited strengthens Food portfolio throughstrategic collaboration with Shree Renuka Sugars Limited",
+    "doc_id": "106645717",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — AWL Agri Business Limited has submitted Business Responsibility and Sustainability Report for Financial year 2025-06",
+    "doc_id": "106662731",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106676918",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled AWL Agri Business welcomes Madhur to its growing portfolio of trusted Food Brands.",
+    "doc_id": "106682888",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Quarterly Updates Q1FY27'.",
+    "doc_id": "106686158",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Press Release Titled \"AWL Agri Business Limited backs expansion of regenerative Mustard Programme after demonstration farms delivers up to 30% higher yields\".\".",
+    "doc_id": "106692454",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697469",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106699916",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Press Release titled Alife Relaunches its Bathing Soap Portfolio with newvariants for everyday Beauty and Care\".\".",
+    "doc_id": "106701315",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — AWL Agri Business Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717450",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press release pertaining to Unaudited Financial Results (Standalone & Consolidated) for the quarter ended June 30, 2026 \".",
+    "doc_id": "106717511",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106717557",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "News Verification — The Exchange has sought clarification from AWL Agri Business Limited with respect to recent news item captioned FSSAI imposes penalty, adjudication order on AWL Agri Business Ltd. The response from the Company is awaited.",
+    "doc_id": "106731685",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "News Verification — The Exchange has sought clarification from AWL Agri Business Limited with respect to recent news item captioned FSSAI imposes penalty, adjudication order on AWL Agri Business Ltd. The response from the Company is attached.",
+    "doc_id": "106732919",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \" Fortune expandsmustard oil portfolio with launch of Fortune Yellow Mustard Oil. \".",
+    "doc_id": "106756124",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Ratings by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106767473",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106788267",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Quarterly updates Q2FY27'.",
+    "doc_id": "106807536",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — AWL Agri Business Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830330",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release on the Unaudited Financial Results for the quarter and half year ended on 30th September 2026\".",
+    "doc_id": "106830432",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AWL Agri Business, formerly Adani Wilmar, sells branded edible oils under brands including Fortune and King's. It also sells packaged foods such as wheat flour, rice (including Kohinoor basmati), pulses, besan, sugar and Tops sauces and pickles. A third segment, Industry Essentials, sells oleochemicals, castor products and de-oiled cakes to industrial buyers. In Q2 FY27 consolidated revenue was ₹22,202 crore: Edible Oil ₹17,067 crore (about 77%), Food & FMCG ₹2,216 crore (about 10%) and Industry Essentials ₹2,918 crore (about 13%). Food & FMCG revenue grew 32% that quarter at a 3% EBITDA margin. After the Adani group sold out in November 2025, Wilmar's subsidiary Lence is the remaining promoter.",
+  "new": [
+   {
+    "name": "Madhur sugar brand under licence from Shree Renuka Sugars",
+    "kind": "partnership",
+    "what": "In May 2026 AWL signed agreements with Shree Renuka Sugars to market, distribute and handle the logistics of refined sugar sold under the Madhur brand. Renuka keeps the brand and manufactures the sugar, and AWL pays a royalty on what it sells. Madhur joined the portfolio in July 2026 and adds a well-known packaged-sugar brand next to Fortune Sugar.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreements signed 28 May 2026; brand welcomed to the portfolio on 1 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scale from close to 15,000 tons a month to close to 20,000 tons a month by end of the year; full-year revenue close to INR 700 crore-INR 800 crore",
+     "market": null
+    },
+    "numbers_note": "The ₹700-800 crore figure is management's full-year expectation stated in the Q1 FY27 call, not reported revenue. The royalty is 0.5% of sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management expects ₹700-800 crore a year, which is under 1% of the ₹82,318 crore of last-four-quarter sales. Raising volume to 20,000 tons a month would still leave it under 2%.",
+    "earnings_effect": "Management said the margin would be about the same as the overall Food segment, which is guided at 3-4% EBITDA for FY27. The 0.5% royalty to Renuka comes out of that.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "SRSL will continue to manufacture and package Madhur sugar, while AWL will handle its marketing, distribution, logistics and supply chain management through its distribution network, in terms of the definitive agreements."
+     },
+     {
+      "doc": "T2",
+      "quote": "On the revenue, I think Madhur today sells close to 15,000 tons a month. Of course, our target is to scale it up further and make it close to 20,000 tons a month, by end of the year."
+     },
+     {
+      "doc": "T2",
+      "quote": "We will be paying a royalty of 0.5% on the sales that we will do for this Madhur brand."
+     }
+    ],
+    "watch": "AWL does not own the brand, so the gain depends on the licence terms and on Renuka's supply. Management also put volume ahead of margin."
+   },
+   {
+    "name": "Oleochemicals and specialty chemicals scale-up, with new Krishnapatnam capacity",
+    "kind": "business_line",
+    "what": "Within Industry Essentials, the oleochemicals and specialty chemicals business has risen to about 45% of segment revenue, up from about 30% a year earlier and over 40% in Q1. Its revenue grew 28% year-on-year in Q2 FY27. AWL calls itself India's largest basic oleochemicals maker and is adding capacity at its southern facility, Krishnapatnam, to make more higher-value specialty products. This mix shift drove segment EBITDA to ₹4,335 per ton, against guidance of ₹3,000-3,500.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Oleo was about 30% of the segment in Q4 FY26, over 40% in Q1 FY27 and about 45% in Q2 FY27. The Krishnapatnam installation is expected around Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Industry Essentials guidance of high single digit or low double digit growth; management called Q2's 26% volume growth a one-off",
+     "market": null
+    },
+    "numbers_note": "The documents give oleo's share of segment revenue (about 45%) but no rupee figure for oleo alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 45% of Q2 FY27 Industry Essentials revenue of ₹2,918 crore is roughly ₹1,300 crore, or about 6% of the ₹22,202 crore quarterly sales. Growth guided at around 10% plus new capacity keeps it in the 5-10% band.",
+    "earnings_effect": "The business earns high-single-digit operating margins, above the company's overall margin of about 3%. It lifted segment EBITDA per ton well above guidance, and segment ROCE was 17% on an LTM basis.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Oleochemicals and specialty chemicals now contribute around 45% of segment revenue, reflecting the increased importance of this business."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Oleochemicals & Specialty Chemicals business, contributing almost 45% of segment revenue, continues double-digit growth while maintaining healthy high-single-digit operating margins."
+     },
+     {
+      "doc": "T3",
+      "quote": "And our new installation coming up at Krishnapatnam by end of early Q1 of -- Q4 of '27 should be able to add more volume to this segment."
+     }
+    ],
+    "watch": "Management itself said Q2's 26% segment growth is not sustainable. It also said part of the segment, the de-oiled cakes, depends on price parity."
+   },
+   {
+    "name": "GD Foods / Tops sauces, pickles and noodles",
+    "kind": "acquisition",
+    "what": "AWL bought GD Foods, maker of the Tops brand, in April 2025. Tops sells sauces, pickles, noodles and convenience foods, mainly in North India. It is growing above 25% using AWL's distribution, and revenue rose 36% year-on-year in Q2 FY27 at a material margin of about 50%. AWL has started expanding Tops into East and Central India.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired April 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "East and Central India to be targeted 'in next maybe one one and a half years', then West and South",
+     "market": null
+    },
+    "numbers_note": "The 36% is Q2 FY27 revenue growth from P1. The call (T1) says growth is 'plus of 25%'. No absolute revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for GD Foods. It sits inside a Food & FMCG segment that is about 10% of sales.",
+    "earnings_effect": "Material margins have been kept at about 50-55%, much higher than the staples business. Distribution spending is the main cost focus.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have been growing at plus of 25% in GD Foods. And we have been able to maintain the margins also which were there."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now we have started working particularly on the east part of India and the central part of India."
+     }
+    ],
+    "watch": "The brand is still concentrated in North India, and growth in new regions is not yet proven."
+   },
+   {
+    "name": "Alternate channels led by quick commerce",
+    "kind": "customer_class",
+    "what": "AWL increasingly sells through modern trade, e-commerce and quick-commerce platforms. Alternate-channel revenue passed ₹5,200 crore in FY26, up 47%, and quick commerce grew 40% year-on-year in Q2 FY27. AWL reports more than 30% share of edible oil and leading shares in nuggets, besan and sugar on these platforms. Management expects these channels to supply 30-35% of volumes in the years ahead, against about 15% now.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Growing for several years. Quick-commerce LTM revenue passed ₹1,200 crore by Q3 FY26.",
+    "numbers": {
+     "revenue_cr": 5200,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 7.0,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to 30%, 35% of our volumes coming in from the alternate channel, which is today at 15%",
+     "market": null
+    },
+    "numbers_note": "The 7.0% share is ₹5,200 crore divided by FY26 revenue of ₹74,731 crore. The 15% figure refers to edible oil volumes; for food, alternate channels are about 25%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Alternate channels are about 7% of sales today and grow 40-47% a year. Management targets 30-35% of volumes 'in the years to come', which would put them above 10% within about three years.",
+    "earnings_effect": "In the April 2026 call management said these channels earn about 50-60 bps more margin than general trade. In the October 2026 call it said profitability is now 'more or less similar' because of spending on promotions and fill rates.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "Alternate Channel revenues in FY26 crossed ₹ 5,200 Crore, a growth of 47% YoY"
+     },
+     {
+      "doc": "T1",
+      "quote": "Within our alternate channel, quick commerce continued to deliver strong growth of 40%"
+     },
+     {
+      "doc": "T3",
+      "quote": "But I'm sure in the years to come, we will have close to 30%, 35% of our volumes coming in from the alternate channel, which is today at 15%."
+     }
+    ],
+    "watch": "Growth is slowing from a larger base, and the margin advantage is being spent on platform promotions."
+   },
+   {
+    "name": "Branded exports to Indian-diaspora markets",
+    "kind": "geography",
+    "what": "Over the last couple of years AWL has pushed Fortune-branded products into markets with large Indian diaspora: the US, UK, Europe, Australia and parts of the subcontinent. The business runs at about ₹800 crore and grew 72% year-on-year in Q2 FY27. Management calls it margin-accretive because exports earn a price premium. The cut in US tariffs on branded exports, from over 50% to 18%, was noted as a help.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management said focus began 'in last couple of years'",
+    "numbers": {
+     "revenue_cr": 800,
+     "revenue_period": "Current annual run-rate as stated in the Q2 FY27 call",
+     "share_of_sales_pct": 1.0,
+     "growth_pct": 72,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "soon in next couple of years going to be quite significant for us",
+     "market": null
+    },
+    "numbers_note": "The share is ₹800 crore divided by ₹82,318 crore of LTM sales. An analyst in the same call quoted growth of 59%; management's opening remarks say 72%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At about ₹800 crore it is roughly 1% of sales. Management gives no numeric target, so even fast growth leaves it near or just above 2% in three years.",
+    "earnings_effect": "Management describes it as 'very margin accretive' because exports carry a premium.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I mean, we are doing it close to INR800 crores kind of number in the branded exports."
+     },
+     {
+      "doc": "T1",
+      "quote": "But this is soon in next couple of years going to be quite significant for us, not only on the top line but also on volume because on the bottom line because it's a very margin accretive business"
+     },
+     {
+      "doc": "T4",
+      "quote": "because till now, the branded exports were attracting more than 50% of tariffs, which now come down to 18%."
+     }
+    ],
+    "watch": "The base is small and depends on diaspora demand and trade tariffs."
+   },
+   {
+    "name": "HoReCa (hotels, restaurants, caterers)",
+    "kind": "customer_class",
+    "what": "AWL has focused on the hotel, restaurant and catering channel for the last couple of years. It sells there partly through the Kohinoor Chef's Choice range. LTM revenue passed ₹800 crore, with growth of 22% in Q2 FY27 and 64% in Q4 FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Focus channel 'for the last couple of years' (Q4 FY26 call)",
+    "numbers": {
+     "revenue_cr": 800,
+     "revenue_period": "LTM to Sep 2026",
+     "share_of_sales_pct": 1.0,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is ₹800 crore divided by ₹82,318 crore of LTM sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "LTM revenue of about ₹800 crore is about 1% of sales. At 22% growth it would stay under 2% in three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our HoReCa business grew 22% with LTM revenue crossing INR800 crores"
+     }
+    ],
+    "watch": "Growth slowed from 64% in Q4 FY26 to 22% in Q2 FY27."
+   },
+   {
+    "name": "Fortune Pulses",
+    "kind": "product",
+    "what": "Branded pulses have become a fast-growing food category for AWL. Revenue grew over 40% year-on-year and passed ₹100 crore in Q2 FY27. Management sees room in a mostly unorganised category and is growing it through regional products and quick commerce.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "Q2 FY27 (quarter)",
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Pulses remain a largely unorganized category with significant headroom for branded penetration."
+    },
+    "numbers_note": "Quarterly revenue is stated as 'crossing INR100 crores'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹100 crore a quarter is about 0.5% of quarterly sales of ₹22,202 crore. Even at 40% a year it would stay under 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are particularly encouraged by the performance of Fortune pulses, which grew over 40% year-on-year with quarterly revenue crossing INR100 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Pulses remain a largely unorganized category with significant headroom for branded penetration."
+     }
+    ],
+    "watch": "The category is small and faces competition from unbranded loose pulses."
+   },
+   {
+    "name": "Health & convenience and premium range (Fortune Premio, multigrain atta, functional oils)",
+    "kind": "product",
+    "what": "AWL is building a premium and health-focused range. It includes Fortune Premio olive oil and cold-pressed mustard oil, Fortune multigrain atta launched in Q3/Q4 FY26, Xpert functional oils, soya nuggets, biryani kits, brown rice and sattu. The portfolio's LTM revenue is above ₹1,400 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fortune Premio launched around Q4 FY26; multigrain atta in Q3 FY26 (press release March 2026)",
+    "numbers": {
+     "revenue_cr": 1400,
+     "revenue_period": "LTM to Sep 2026",
+     "share_of_sales_pct": 1.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is ₹1,400 crore divided by ₹82,318 crore. In February 2026 management put new-product revenue at roughly ₹500 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At about ₹1,400 crore LTM it is 1.7% of sales, and no growth rate or target is given. Management said these products are 'at a very small scale' and do not change the company's overall numbers.",
+    "earnings_effect": "Higher margin than the base range. Management said Xpert immunity oil earns at least 3x the normal margin, but new products need spending on brand building first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our health and convenience portfolio is also gaining meaningfully with LTM revenues exceeding INR1,400 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "We launched our new series Fortune Premio, our premium brand in the -- under which we launched Olive Oil and also launched Cold Press Mustard Oil."
+     },
+     {
+      "doc": "T4",
+      "quote": "If you take our Xpert Oil, say, Immunity Oil, this oil gives us at least 3x more margin than the normal."
+     }
+    ],
+    "watch": "Premium products are sold only in metros, and food inflation near 7.7% is pressing on mass-market demand."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-28",
+    "kind": "licence",
+    "with": "Shree Renuka Sugars Limited",
+    "what": "Brand licence, supply and employee-transfer agreements. Renuka makes Madhur sugar and AWL markets and distributes it for a 0.5% royalty.",
+    "opens": "A leading packaged-sugar brand, plus access to Renuka's distribution network for Fortune products.",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "SRSL will continue to manufacture and package Madhur sugar, while AWL will handle its marketing, distribution, logistics and supply chain management through its distribution network, in terms of the definitive agreements."
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "acquisition",
+    "with": "Lence Pte Ltd (Wilmar International subsidiary)",
+    "what": "Lence bought a 13% stake from Adani Commodities and the shareholders' agreement was ended. Adani then sold its remaining 7% and was reclassified as public shareholders.",
+    "opens": "Wilmar becomes the only promoter. Management says it will draw more on Wilmar's R&D and technical expertise, especially in oleochemicals.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "ACL has sold 168,958,219 equity shares representing 13% of the issued and paid-up equity share capital of the Company to Lence by way of an off market transfer."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Solidaridad (NGO) with SEA",
+    "what": "A mustard farming programme covering about 3,500 model farms. A July 2026 press release reports up to 30% higher yields on the demonstration farms.",
+    "opens": "More domestic mustard seed supply for AWL's fast-growing mustard oil.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are doing one program on mustard farming with one NGO called Solidaridad in association with SEA, where we have adopted some 3,500 model mustard farms"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The government is enforcing standard pack sizes for edible oil from September 2026. This ends the cutting of pack sizes (for example to 750g) that competitors used to show lower shelf prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With standardized packs coming in, I think it will boost the volume growth number one and also it's good for companies like us because now nobody can play around with the grammage and sell the product at a lower price on the face of it."
+   },
+   {
+    "condition": "Wheat prices are rising. In FY26 flat wheat prices left AWL's harvest-time stock at a disadvantage to small local players.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Number two, on wheat, yes, currently the prices are going up for the wheat and in fact it is good for us given the fact that we carry good amount of inventory"
+   },
+   {
+    "condition": "Rainfall was about 13% below normal and food inflation is about 7.7%, which is putting pressure on rural demand. The RBI raised its policy rate by 25 bps.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And rural, as I said to you, rural we have already seen less than urban for us. And if this happens, then we may see some sluggishness in the rural demand."
+   },
+   {
+    "condition": "Sunflower oil supply has been disrupted. AWL built about ₹6,000 crore of extra inventory funded by debt, which made H1 operating cash flow negative and raised finance costs.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And number two, also to some extent the kind of supply chain disruption that we are witnessing in the sunflower particularly."
+   },
+   {
+    "condition": "The government cut the import duty on edible oil in late September 2026, while AWL was holding high-cost inventory.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes, there might be some impact, but I think we should be able to recover everything from our pricing"
+   }
+  ],
+  "summary": "AWL is still mainly an edible-oil company: oils are about 77% of sales, and nothing new yet changes that. The fastest-growing new parts are oleochemicals and specialty chemicals, about 45% of Industry Essentials or roughly 6% of sales, and alternate channels led by quick commerce, which passed ₹5,200 crore (about 7% of sales) in FY26. Oleochemicals earn high-single-digit margins and lifted segment EBITDA per ton above guidance; new Krishnapatnam capacity is due around Q4 FY27. Management hopes alternate channels reach 30-35% of volumes, but now says their margins are about the same as general trade. Smaller new pieces each remain at or under about 2% of sales: the licensed Madhur sugar brand (expected ₹700-800 crore a year), GD Foods/Tops (growing 25-36%), branded exports (about ₹800 crore, up 72%, margin-accretive), HoReCa (about ₹800 crore), Fortune pulses and a ₹1,400 crore health and convenience range. Management's 2030 goal is over ₹100,000 crore of revenue and ₹4,000 crore of EBITDA, and it aspires to high-single-digit Food margins from FY28. Still unproven: whether Industry Essentials growth lasts, which management itself called a one-off at 26%. Also unproven are whether Food margins can rise from about 3%, and whether rural demand holds up against a weak monsoon and high food inflation.",
+  "nothing_new_because": null
+ }
+}

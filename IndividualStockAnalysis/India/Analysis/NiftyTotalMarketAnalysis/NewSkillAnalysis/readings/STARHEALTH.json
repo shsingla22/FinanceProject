@@ -1,0 +1,689 @@
+{
+ "symbol": "STARHEALTH",
+ "stamp": "04c450529edef6313a07cdefa321bc29",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:50",
+ "usage": {
+  "input": 113726,
+  "output": 9150,
+  "seconds": 74
+ },
+ "cost_usd": 0.637904,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20055.0,
+   "sales_prev_ttm_cr": 17668.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5341.0,
+   "sales_growth_latest_quarter": 0.17101512826134613,
+   "opm_pct": 7.0,
+   "industry": "General Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 263
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837827",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725808",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609560",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518153",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881149",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831134",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015.",
+    "doc_id": "106464127",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106471306",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015.",
+    "doc_id": "106479785",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — receipt of request for reclassification from \"Promoter/Promoter Group\" category to \"Public\" category.",
+    "doc_id": "106500861",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Star Health and Allied Insurance Company Limited has submitted to the Stock Exchange, the standalone unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106510049",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Star Health reports 414% YoY Ind AS Profit growth to &#8377;449 Cr for Q3 FY26 Q3 Combined Ratio improves 317 bps to 98.9% driven by Loss Ratio moderation\".",
+    "doc_id": "106510093",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — Change in the name of Joint Statutory Auditor of the Company pursuant to conversion into LLP.",
+    "doc_id": "106510288",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release (Revised) — a revised press release dated January 28, 2026, titled \"Star Health reports 414% YoY Ind AS Profit growth to &#8377;449 Cr for Q3 FY26 Q3 Combined Ratio improves 317 bps to 98.9% driven by Loss Ratio moderation\".",
+    "doc_id": "106510757",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — disclosure under Regulation 31A(8)(c) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106513530",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Appointment — appointment of Mr. Himanshu Walia and Mr. Amitabh Jain as Whole-time Directors and Key Managerial Personnel of the company with effect from February 11, 2026.",
+    "doc_id": "106530426",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106581137",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — receipt of No-Objection for reclassification of Promoter or Promoter Group to Public Category",
+    "doc_id": "106602183",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Star Health and Allied Insurance Company Limited has submitted to the Exchange, the standalone audited financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106602938",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — declaration of financial results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106603101",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Star Health reports a 16% increase in PAT of INR 911 Crores in FY26 vs FY25; Growth and Operating Metrics improve sharply\".",
+    "doc_id": "106603153",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Updated Policy on Insider Trading'.",
+    "doc_id": "106603190",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — approval of shareholders for reclassification of shareholding entities from \"Promoter Group\" category to \"Public\" category.",
+    "doc_id": "106666766",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106677510",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106677702",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Rumour Verification - Regulation 30(11) — clarification on news item appearing in electronic media.",
+    "doc_id": "106709534",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — receipt of request for reclassification of shareholders from \"Promoter/Promoter Group\" category to \"Promoter\" category.",
+    "doc_id": "106713705",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Star Health and Allied Insurance Company Limited has submitted to the Exchange, the standalone limited reviewed financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106715650",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the declaration of standalone unaudited limited reviewed financial results for the quarter ended June 30, 2026",
+    "doc_id": "106715707",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Star Health reports PAT of 550 Crores in Q1 FY27, up 25% YoY; Underwriting Profit increases sharply to 111 Crores, compared to 16 Crores in Q1 FY26\".",
+    "doc_id": "106715934",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — disclosure under Regulation 31A(8)(C) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106722858",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — the receipt of requests for reclassification of shareholders from \"Promoter/Promoter Group\" category to \"Public\" category.",
+    "doc_id": "106738414",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — approval of Board of Directors for reclassification of shareholders from \"Promoter/Promoter Group\" category to \"Public\" category.",
+    "doc_id": "106741717",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — disclosure under Regulation 31A(8)(C) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106744210",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — the disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106757062",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Appointment — Appointment of Mr. Utpal Hemendra Sheth as Non- Executive Nominee Director of the company w.e.f. August 28, 2026.",
+    "doc_id": "106760731",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — disclosure under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106779271",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — approval of Board of Directors for withdrawal of application of reclassification of shareholders from \"Promoter/Promoter Group\" category to \"Public\" category.",
+    "doc_id": "106782255",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Disclosure under Regulation 31A(8)(C) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106783325",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — receipt of request for reclassification of promoter group entity to the public category.",
+    "doc_id": "106801908",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Star Health and Allied Insurance Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831103",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — approval of Board of Directors for Reclassification of Sthitaprajna Advisors LLP from Promoter Group Category to Public Shareholder Category.",
+    "doc_id": "106831114",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Star Health reports Normalised PAT of &#8377;390 Crores in Q2 FY27, up 70% YoY, fifth successive quarter of underwriting profit improvement\".",
+    "doc_id": "106831599",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Submission of reclassification application with exchanges as per Regulation 31A of SEBI Listing Obligations and Disclosure Requirements,Regulations 2015'.",
+    "doc_id": "106837290",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — approval of IRDAI for acquisition of equity shares of Star Health & Allied Insurance Company Limited (Company) by the schemes of HDFC Mutual Fund",
+    "doc_id": "106853647",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — the disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106867857",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106867876",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — Submission of financial results for the quarter ended September 30, 2026 on a machine-readable format.",
+    "doc_id": "106883992",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106886342",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Star Health and Allied Insurance is India's largest standalone health insurer. It sells mainly retail health insurance policies to individuals and families, and its retail health market share was 29% in H1 FY27. Sales over the last four quarters were ₹20,055 crore. In H1 FY27 agency agents brought in 85.3% of gross written premium, its own digital direct-to-customer (D2C) channel 5.2%, bank and other partnerships 7.1%, and group (corporate) business 2.4%. Management says more than 90% of retail business comes through its own channels (agency plus D2C), and about 93% of fresh retail premium comes from people buying health insurance for the first time.",
+  "new": [
+   {
+    "name": "Own digital direct-to-customer (D2C) channel",
+    "kind": "customer_class",
+    "what": "Star sells policies directly through its web, app and in-house advisers. It set up a separate digital business unit last year, which runs its own sales, technology, product, underwriting and operations. This is the company's fastest-growing channel: fresh retail premium from D2C rose 137% in H1 FY27, mostly from younger buyers new to insurance. Management targets about 35% of retail fresh premium from D2C by FY30.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The separate digital business unit was created last year (FY26). The presentations track D2C growth from FY24.",
+    "numbers": {
+     "revenue_cr": 236,
+     "revenue_period": "H1 FY27, D2C retail fresh GWP, 1/N basis",
+     "share_of_sales_pct": 5.2,
+     "growth_pct": 137,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "~35% retail fresh contribution by FY30E",
+     "market": null
+    },
+    "numbers_note": "₹236 crore is fresh retail premium only. The 5.2% share is D2C's contribution to overall gross written premium in H1 FY27. On the Q2 call management also said D2C's share of business had risen from 8% to 13%, apparently on a fresh-business basis.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "D2C already makes up 5.2% of overall GWP and its fresh premium is growing 137%. Management targets about 35% of retail fresh premium by FY30, up from 20%+ in H1 FY27, while the whole company targets roughly doubling GWP to about ₹36,000 crore. That implies D2C's share of total premium keeps rising but most likely stays below a quarter.",
+    "earnings_effect": "Management describes the channel as more profitable than the rest of the book. It says D2C has better combined ratios than the portfolio and no acquisition cost or commission on renewal. It is still in an investment phase, with continued spending on advisers, AI bots and field sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our proprietary digital D2C channel remains the fastest growing, with 137% year-on-year growth in H1, led by younger customers, higher sum insured levels, and rising participation from non-metro and tier 2 markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our D2C channel continues to have superior combined ratios."
+     },
+     {
+      "doc": "P2",
+      "quote": "5.2% Overall GWP Contribution"
+     }
+    ],
+    "watch": "The IRDAI's focus on 'dark patterns' in digital sales journeys could constrain digital marketing, and paid-channel acquisition costs could rise as the channel grows."
+   },
+   {
+    "name": "Telemedicine and home health care",
+    "kind": "product",
+    "what": "Star offers telemedicine consultations and home health care so that fever, infection and general-medicine cases are treated at home rather than in hospital. In H1 FY27 it ran about 1.3 lakh such consultations, more than 4.5 times the year before. Management credits this with cutting the frequency of medical claims by about 8%. It is a cost lever, not a revenue line.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Scaled up over FY26. In Q4 FY26 usage of these services grew almost 9 times.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give consultation counts (1.3 lakh in H1 FY27, 4.5x+ growth), not rupee figures. The company does not disclose the effect on its loss ratio.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a claims-cost initiative and produces no separate sales. The documents give no revenue figure for it.",
+    "earnings_effect": "Lowers claims costs. Medical claim frequency fell about 8%, which offset higher surgical frequency. Management cites 'loss cost, FWA etc.' as about 30% of the 211 basis-point improvement in the retail loss ratio.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Telemedicine and home health care cut medical frequency by ~8%"
+     },
+     {
+      "doc": "T1",
+      "quote": "our expanded home healthcare and telemedicine capabilities gained significant traction and served as a critical mechanism to manage our fever and infection-related cases."
+     }
+    ],
+    "watch": "Management itself said a quieter fever season had lowered Q4 FY26 claims frequency, so part of the gain may be seasonal rather than structural."
+   },
+   {
+    "name": "Pratham preferred-hospital network",
+    "kind": "product",
+    "what": "Pratham is a tier of preferred network hospitals. These hospitals give Star customers day-one discharge, concierge support and extra benefits, and in return receive more patients and faster settlement. About 2,400 hospitals joined in under a year. The company says claims at Pratham hospitals have a lower average size.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched within the last year (metrics as of November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation layout shows '30%+' next to 'of our claims from Pratham hospitals' and a placeholder '~X%' for the claim-size saving, so the size of the saving is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a claims-severity programme with no separate revenue.",
+    "earnings_effect": "Management says it brings a better cost of care, fewer disputes and less waste. No figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Pratham ~2,400 hospitals in under a year of launch"
+     }
+    ],
+    "watch": "The saving on claim size is not quantified, and hospitals' willingness to stay on agreed rates is untested over time."
+   },
+   {
+    "name": "AI-driven fraud control, AI sales and service bots, and new claims system",
+    "kind": "technology",
+    "what": "Star has moved all retail claims to a new core claims system. Its partnership with Amplify Health now automates the detection of fraud, waste and abuse (FWA). It has also deployed AI voice bots for sales and service and upgraded its customer-relationship (CRM) system to Salesforce. AI bots and field sales staff together already source a few percent of D2C policies.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The claims platform migration was nearly complete by April 2026. Amplify Health went live and the bots scaled during Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Technology spending grew 38% YoY in H1 FY27 and equals 2.4% of insurance revenue. No revenue is attributed to these tools.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These tools improve efficiency and do not generate sales of their own.",
+    "earnings_effect": "Management says the bots run at less than 20% of the cost of equivalent human staff and that the tools support expense-ratio gains of 30-40 basis points a year. This sits alongside higher technology spending in the meantime.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In underwriting and claims, our partnership with Amplify Health has gone live with automation of FWA capabilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "The bots processed over 7.5 million minutes of call volume while operating at less than 20% of the cost of equivalent human deployment."
+     }
+    ],
+    "watch": "The savings from reduced fraud and waste are only shown as relative multiples, and the bots' effect on sales conversion is still early."
+   },
+   {
+    "name": "OPD (outpatient) cover as a new category",
+    "kind": "product",
+    "what": "Management lists unlocking new categories such as outpatient (OPD) cover as a priority for product innovation. Its wellness and OPD features already record more than 1.5 lakh doctor consultations and more than 5 lakh lab tests. No standalone OPD product revenue is reported.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated at the Capital Markets Day, December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size for OPD.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Unlocking new categories such as OPD"
+     }
+    ],
+    "watch": "This is only a stated priority so far, with no product, pricing or claims experience disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-28",
+    "kind": "technology_tie_up",
+    "with": "Amplify Health",
+    "what": "Automation of fraud, waste and abuse (FWA) detection in claims and underwriting",
+    "opens": "Sharper fraud and waste detection across billing, tariff and medical-necessity checks",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In underwriting and claims, our partnership with Amplify Health has gone live with automation of FWA capabilities."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "technology_tie_up",
+    "with": "Salesforce",
+    "what": "Upgrade of the core customer-relationship (CRM) platform",
+    "opens": "More precise lead management and higher conversion in the D2C channel",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During the quarter, we upgraded our core customer relationship management platform to Salesforce."
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "technology_tie_up",
+    "with": "Medi Assist (claims processing platform)",
+    "what": "Migration of claims processing to a new platform",
+    "opens": "More efficient and effective claims management",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So, on the platform shift on the claims processing, that is now nearly complete."
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "partnership",
+    "with": "Bima Sugam platform",
+    "what": "Star is a shareholder in the industry-wide insurance platform",
+    "opens": "Access to a common platform for consumers to buy and service policies",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We are also a shareholder of the platform."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Retail health insurance became GST-exempt in September 2025. This lifted demand sharply, especially from first-time buyers. From H2 FY27 the boost moves into the comparison base, so headline growth rates will normalise.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The GST exemption demonstrated how strongly affordability unlocks demand for retail health insurance, particularly amongst the first-time buyers."
+   },
+   {
+    "condition": "The IRDAI's draft paper on distribution economics (September 2026) proposes a 20% cap on agent commission, a 10% cap on portability commission, a 25% expense-of-management limit by FY29 and one-insurer-per-segment agents. Star says this suits its agency-heavy model, but it must bring its expense of management down from 30.5% in FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The framework envisaged in the paper is closely aligned with the distribution model that Star Health has built over 2 decades."
+   },
+   {
+    "condition": "Medical inflation is running high, so claims costs keep rising and the company has to keep raising prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Various studies conducted by leading firms like Aon and Willis Towers Watson expect medical inflation in India to be higher than 12% to 13% in 2026."
+   },
+   {
+    "condition": "Customers increasingly buy multi-year policies, which make up close to 50% of fresh business. This gives visibility on future earned premium but delays when revenue is recognised.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Premium on these policies is earned over the term of the contract, and a growing portion of our future earned premium is already contracted."
+   },
+   {
+    "condition": "Government bond (G-Sec) yields have risen sharply, letting the company lock in higher yields on new bond investments.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we have increased the duration of the portfolio given the fact that G-Sec yields have substantially shot up."
+   }
+  ],
+  "summary": "Star Health is still essentially one business: retail health insurance sold mostly through 8.7 lakh agents. Little about it is new in the sense of a new market or line of business. The most meaningful new element is its own digital direct-to-customer (D2C) channel. That channel brought in ₹236 crore of fresh premium in H1 FY27, up 137%, and already accounts for 5.2% of total premium. Management targets about 35% of fresh retail premium from D2C by FY30, which could take it to roughly 5-10% of total sales. The other new elements are cost levers rather than sources of sales: telemedicine and home care, which cut medical claim frequency by about 8%; the Pratham preferred-hospital network of about 2,400 hospitals; and AI tools for fraud control, sales and service, including the Amplify Health tie-up and bots. Together with repricing, management credits these for five successive quarters of better underwriting results; H1 FY27 underwriting profit of ₹210 crore exceeded the whole of FY26. The company-level goals are to roughly double premium to about ₹36,000 crore by FY30, with a combined ratio of 96.5-97.5% and a normalised return on equity in the mid-to-high teens. Still unproven are whether the loss-ratio gains last once the GST boost is in the base, how the final IRDAI commission and expense rules land, and whether D2C margins hold as the channel scales.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1120 @@
+{
+ "symbol": "MINDACORP",
+ "stamp": "bda86d829bf6e71c5ac2f99a9f428324",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:33:39",
+ "usage": {
+  "input": 174730,
+  "output": 18102,
+  "seconds": 192
+ },
+ "cost_usd": 1.1907999999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7299.0,
+   "sales_prev_ttm_cr": 5495.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2189.0,
+   "sales_growth_latest_quarter": 0.426058631921824,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 425
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855154",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749381",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642848",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841792",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741611",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates - Transcription of Conference Call with Investors/Analysts held on November 06, 2025",
+    "doc_id": "106436933",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates Intimation under Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015 ( SEBI Listing Regulations )- Resignation of Group Chief Financial Officer",
+    "doc_id": "106444647",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Management regarding appointment of Mr. Supratik Roy as CEO-Emerging Businesses w.e.f. December 01, 2025",
+    "doc_id": "106458391",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Newspaper Clippings for Transfer of Equity Shares of the Company to the Investor Education and Protection Fund (IEPF) Account '.",
+    "doc_id": "106464101",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Notice for transfer of Equity Shares of the Company to the Investor Education and Protection Fund (IEPF) Account'.",
+    "doc_id": "106464180",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Intimation Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ESG Ratings'.",
+    "doc_id": "106466174",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Grant of Employee Stock Options under Minda Corporation Employee Stock Option Scheme 2017 '.",
+    "doc_id": "106473060",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation of Closure of Trading Window under the SEBI (Prohibition of Insider Trading) Regulations, 2015 '.",
+    "doc_id": "106478630",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended December 31, 2025'.",
+    "doc_id": "106487399",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106488657",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Schedule for Conference Call for Q3FY26'.",
+    "doc_id": "106505087",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Re-schedule for Conference Call for Q3FY26'.",
+    "doc_id": "106516361",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Un-Audited Financial Results for the quarter and nine months ended on December 31, 2025 and Limited Review Report (LRR)'.",
+    "doc_id": "106521447",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Press Release on Financial Results for Q3 ended on December 31, 2025'.",
+    "doc_id": "106521592",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Earnings Presentation on the Un-Audited Financial Results for Q3 and Nine Months ended December 31, 2025'.",
+    "doc_id": "106521610",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Minda Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521777",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Monitoring Agency Report on the utilization of proceeds raised through Issuance of Share Warrants on Preferential basis for the quarter ended December 31, 2025'.",
+    "doc_id": "106522085",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Transcription of Conference Call with Investors/Analysts held on February 05, 2026'.",
+    "doc_id": "106529956",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Submission of Postal Ballot Notice- seeking approval of the shareholders'.",
+    "doc_id": "106531487",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Intimation of signing of Joint Venture Agreement by Spark Minda Green Mobility Systems Private Limited, a wholly owned subsidiary (WOS) of Minda Corporation Limited with Turntide Drives Limited, United Kingdom",
+    "doc_id": "106553109",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Press Release\".",
+    "doc_id": "106553114",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Declaration of Results of e-voting for Postal Ballot'.",
+    "doc_id": "106558376",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Action(s) taken or orders passed — receipt of an Assessment order under Section 143(3) of the Income Tax Act, 1961 dated March 28, 2026 from the Office of the Assistant Commissioner of Income Tax, Central Circle-13, Delhi",
+    "doc_id": "106573402",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Minda Corporation Limited has informed the Exchange that the Minda Instruments Limited , a material subsidiary of the Company has received an Order from the office of Joint Commissioner of GST & Central Excise under Central Goods and Services Tax Act 2017 and Tamil Nadu Goods and Services Act 2017, for levy of penalty.",
+    "doc_id": "106575506",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended March 31, 2026'.",
+    "doc_id": "106584745",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106588579",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106636039",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106636170",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release on Financial Results for Q4 and Financial Year ended on March 31, 2026.\".",
+    "doc_id": "106636212",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Amendment(s) — Amendment(s)",
+    "doc_id": "106636838",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Minda Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639737",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "General Updates — a fire incident at its plant at Noida",
+    "doc_id": "106650340",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Disclosure of material issue — Minda Corporation Limited has informed regarding acquisition of further shares in Spark Minda Green Mobility Systems Private Limited(WOS) under right issue.",
+    "doc_id": "106703167",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — advance intimation to shareholders regarding transfer of unpaid and unclaimed dividend for FY 2018-19 and corresponding shares to IEPF ''.",
+    "doc_id": "106713987",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106714058",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — newspaper publication on 28.7.2026 regarding advance notice to shareholders for transfer of dividend of FY 2018-19 final and corresponding shares to IEPF.",
+    "doc_id": "106714085",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — publication of notice in newspaper regarding evoting information post dispatch of AGM Notice",
+    "doc_id": "106718597",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Minda Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741296",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"the company has announced press release for Financial Results for Q1FY27\".",
+    "doc_id": "106741363",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Press Release dated 18th August 2026 wrt Minda Instruments Limited a wholly owned subsidiary of the Company'.",
+    "doc_id": "106748677",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation — Resignation of Mr. Pardeep Mann as Company Secretary & Compliance Officer of the company w.e.f. August 21, 2026.",
+    "doc_id": "106752693",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106752883",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — participation in Elara Conference, themed ASHWAMEDH - ELARA INDIA DIALOGUE 2026 on 3rd September, 2026 in Mumbai.",
+    "doc_id": "106762314",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106780765",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 24, 2026.",
+    "doc_id": "106790877",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 24, 2026.",
+    "doc_id": "106790881",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 24, 2026.",
+    "doc_id": "106790887",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106790895",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106807553",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Disclosure of material issue — Minda Corporation Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106814830",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817451",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Minda Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841736",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release on the financials of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106841757",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106841986",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106850454",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106850516",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106851658",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 26, 2026.",
+    "doc_id": "106871165",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106871208",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 10, 2026.",
+    "doc_id": "106883871",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106883881",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Minda Corporation, the flagship of the Spark Minda group, makes automotive components and systems for Indian and export vehicle makers and the aftermarket. Its main lines are wiring harnesses, vehicle access systems (locks, latches, door handles), die castings, instrument clusters, and a growing set of EV power electronics, sensors and other electronics. In Q2 FY27, wiring harness was about 31% of revenue, vehicle access 24%, and die casting, clusters and other products about 15% each. By end market, management describes two- and three-wheelers as about 50%, commercial vehicles about 25% and passenger vehicles 18-20%; India is 89% of revenue. It also holds 49% of Flash Electronics, an associate whose revenue is not counted in consolidated sales.",
+  "new": [
+   {
+    "name": "EV products (chargers, power electronics, high-voltage harnesses, motor controllers)",
+    "kind": "product",
+    "what": "A portfolio of electric-vehicle parts: chargers, power electronics, high-voltage wiring and connectors, and controllers. It is sold through the wholly owned Spark Minda Green Mobility and the existing divisions. EV revenue grew 113% year on year in Q2 FY27 and is now about 10% of Minda Corp revenue. EV products also made up about 35% of new order wins in the quarter, up from over 15% of Q1 FY27 order wins, which signals a rising share of future revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over recent years; T2 states EV was close to 10% of revenue in Q1 FY27, growing 40% YoY, and T1 reports 113% YoY growth in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 10,
+     "growth_pct": 113,
+     "order_book_cr": null,
+     "order_value_cr": 400,
+     "capex_cr": null,
+     "target": "the EV share is expected to grow faster than the industry penetration",
+     "market": "Industry EV penetration of about 12-13% in two-wheelers and 8-9% in four-wheelers (T1)"
+    },
+    "numbers_note": "The ₹400 crore is the stated lifetime value (exceeding ₹400 crore) of a 3.5 kW charger order from a three-wheeler OEM. No rupee EV revenue figure is stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "EV is already 10% of revenue, is growing at 113%, and is 35% of the latest order wins. Management says the share will grow faster than industry penetration, so a share of 10-25% within three years is consistent with the order mix.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The EV product revenue grew by 113% year-on-year, contributing 10% of Minda Corporation's revenue and 15% at a group level."
+     },
+     {
+      "doc": "T1",
+      "quote": "EV product now represents close to about 35% of our order book value."
+     },
+     {
+      "doc": "P1",
+      "quote": "Won an order from a leading 3W OEM for a 3.5 Kw charger, with a lifetime value exceeding Rs. 400 crore."
+     }
+    ],
+    "watch": "The growth depends on how fast EVs are adopted across vehicle segments, and no margin for EV products has been disclosed."
+   },
+   {
+    "name": "TFT display module assembly plant (ECMS approval)",
+    "kind": "capacity",
+    "what": "Minda Instruments, a wholly owned subsidiary, received government approval under the Electronics Components Manufacturing Scheme to make display module sub-assemblies, a component India has largely imported. Management says it is one of two companies cleared for this component. A greenfield plant in the Pune/Chakan region, costing about ₹200 crore in phases, will first replace imported TFT displays used in its own instrument clusters (70-80% localisation planned). In a second phase it will sell complete display panels directly to passenger-vehicle OEMs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "ECMS approval announced 18 August 2026; production start expected about 18 months from November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "the SOP is expected to begin in about 18 months from now",
+     "market": null
+    },
+    "numbers_note": "Management agreed that fixed-asset turnover is expected to be about 3x to 4x, a figure the analyst suggested. Phase 1 output is mostly captive.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "At 3-4x asset turnover, ₹200 crore of capex implies ₹600-800 crore of gross output, about 8-11% of ₹7,299 crore in trailing sales. However, phase 1 output is consumed inside the group, and no external revenue target is given.",
+    "earnings_effect": "Management did not disclose margins. It says the plant will make its cluster business more competitive by replacing imports.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Here, we plan to see the investments to the tune of about INR 200 crores in phases, and the SOP is expected to begin in about 18 months from now."
+     },
+     {
+      "doc": "T1",
+      "quote": "currently, our displays, particularly the TFTs are completely imported and going forward, we plan to localize this or backward integrate this to the tune of about 70% to 80% in the quarters to come."
+     },
+     {
+      "doc": "F040",
+      "quote": "The approval makes Minda one of just two companies cleared for this component nationwide"
+     }
+    ],
+    "watch": "This is a new manufacturing technology for the company, the plant is still 12-18 months from production, and selling panels directly to OEMs is a later, unproven phase."
+   },
+   {
+    "name": "TFT instrument cluster programmes (₹1,000 crore+ order)",
+    "kind": "order",
+    "what": "The company won multiple 5- to 12-inch TFT instrument cluster orders across two-wheelers, three-wheelers, commercial vehicles and passenger vehicles. Their combined lifetime value exceeds ₹1,000 crore, and production starts in FY28. Most of these wins were made in association with Qualcomm. The orders move the cluster business toward larger digital displays and passenger-vehicle platforms.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders secured in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1000,
+     "capex_cr": null,
+     "target": "Production is planned to commence in FY28 and onwards.",
+     "market": null
+    },
+    "numbers_note": "The lifetime value is stated as exceeding ₹1,000 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management says orders typically run 48-60 months. On that basis, ₹1,000 crore+ is roughly ₹200-250 crore a year at run-rate, about 3% of ₹7,299 crore in trailing sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured multiple TFT orders from 5 inch to 12 inch, with lifetime value exceeding Rs. 1,000 crore and SOP planned in FY28"
+     },
+     {
+      "doc": "T1",
+      "quote": "And whatever customer wins that we have been having in terms of the TFT clusters, particularly, most of them have been in association with Qualcomm."
+     }
+    ],
+    "watch": "Revenue only begins in FY28, and conversion depends on customer launch schedules."
+   },
+   {
+    "name": "Advanced switches (Spark Minda Toyodenso JV)",
+    "kind": "partnership",
+    "what": "A 60:40 joint venture with Toyo Denso of Japan makes advanced switches. It has won significant orders from leading Japanese OEMs, with a lifetime order book above ₹1,000 crore. Minda has approved an aggregate equity investment of ₹90 crore in the JV. Mass production was guided for Q4 FY27 in May 2026 and Q1 FY28 in August 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV formed during FY26; production start in Q4 FY27 to Q1 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, the first year, which is FY28 next year, we are expected to reach somewhere again about INR 150 crores.",
+     "market": null
+    },
+    "numbers_note": "The order book is lifetime and stated as higher than ₹1,000 crore. The ₹90 crore is equity investment, not capex. The Q4 FY27 date is from T3; T2 says Q1 FY28. The JV is described as a subsidiary in F049, so it is likely consolidated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹150 crore of revenue in FY28, rising to a peak in FY29, is about 2% of ₹7,299 crore in trailing sales and could exceed that at peak.",
+    "earnings_effect": "Not stated; it is in the investment phase, with ₹90 crore of equity committed.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Additionally, in the year, through our newly formed joint venture with Toyodenso of Japan, we have secured significant orders for switches from leading Japanese OEMs with operations expected to commence in Q4 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the first year, which is FY28 next year, we are expected to reach somewhere again about INR 150 crores."
+     },
+     {
+      "doc": "F061",
+      "quote": "Pursuant to the proposed subscription, the Company's aggregate investment in Spark Minda Toyodenso India Private Limited will increase to Rs. 90 Crores, comprising 9,00,00,000 (Nine Crores) equity shares of Rs. 10/- each."
+     }
+    ],
+    "watch": "The start date has already moved from Q4 FY27 to Q1 FY28, and the orders currently rest on one anchor customer."
+   },
+   {
+    "name": "Sunroofs (Minda HCMF JV)",
+    "kind": "product",
+    "what": "Panoramic sunroofs are made through the Spark Minda HCMF joint venture, which Minda holds 50%. Production started in Q2 FY27 against a lifetime order of about ₹350 crore. Content is about ₹20,000 per sunroof. The company is on bidder lists with Korean, Chinese and Indian OEMs for new platforms.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Production started in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 350,
+     "order_value_cr": 350,
+     "capex_cr": null,
+     "target": "FY28 will be the first full year revenue.",
+     "market": null
+    },
+    "numbers_note": "₹350 crore is a lifetime order. The JV is shown under JVs and Associates at 50%, so its sales may not be consolidated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹350 crore over a 4-5 year order life is about ₹70-90 crore a year, about 1% of ₹7,299 crore in trailing sales, before any new wins.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sunroof also started production during this quarter, and we have secured our first power footstep order also from one of the anchor passenger vehicle customers."
+     },
+     {
+      "doc": "T3",
+      "quote": "So yes, for sunroof, we have received the lifetime order of about INR 350 crores last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The sunroof typically our range is INR 20,000 plus/minus."
+     }
+    ],
+    "watch": "There is only one order so far, and Indian OEM wins are still at the bidding stage."
+   },
+   {
+    "name": "Axial flux motors and high-voltage controllers (Spark Minda Turntide JV)",
+    "kind": "technology",
+    "what": "A joint venture with Turntide Drives (UK) makes motor controllers, axial flux motors and thermal pumps for Indian EVs. Axial flux is a motor technology the group's associate Flash Electronics does not have. The JV company was incorporated in April 2026. It has won controller business, with production expected from October-November 2026, and motor orders are still under discussion.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "JV agreement signed 9 March 2026; entity incorporated 11 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "probably, you can see the peak starting from next year because the EV penetration will increase",
+     "market": null
+    },
+    "numbers_note": "Minda's subsidiary holds 49% (P1: 49:51 joint venture), so the JV is likely equity-accounted rather than in consolidated sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or revenue target is given, and Minda holds a minority stake.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Turntide brings in from the motor perspective, axial flux technology, which Flash does not have and axial flux can be again used in all vehicle segments, particularly where the space is a constraint."
+     },
+     {
+      "doc": "T2",
+      "quote": "On the Turntide, we have already won businesses, and the SOPs are expected to happen from the month of October and November."
+     }
+    ],
+    "watch": "Management says axial flux motors cost more, motor orders are still only under discussion, and T1 gave no update on the production start."
+   },
+   {
+    "name": "Minda VAST consolidation (four-wheeler vehicle access)",
+    "kind": "acquisition",
+    "what": "After a change in its shareholder agreement with the joint-venture partner, Minda now fully consolidates Minda VAST, its four-wheeler vehicle access JV (door handles, locksets, latches, smart access). This took effect from FY27. Consolidation lifted passenger-vehicle and vehicle-access shares of revenue. It also produced a ₹106 crore exceptional gain (net of tax) in Q1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Consolidated from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "FY26 (when still an associate)",
+     "share_of_sales_pct": null,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "bring Minda VAST performance at par with overall Minda Corporation's performance from EBITDA delivery standpoint",
+     "market": null
+    },
+    "numbers_note": "Management said consolidation added about ₹125 crore of revenue in Q1 FY27. The 22% is VAST's Q1 FY27 growth.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹125 crore a quarter, or ₹500 crore a year, is about 7% of ₹7,299 crore in trailing sales.",
+    "earnings_effect": "It dilutes margins: VAST's EBITDA margin was 8.4% in Q1 FY27 against 11.5% for the company, though up from 6.5% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "From a Minda VAST perspective, last year, they did about, give or take, INR 500 crores revenue with an EBITDA margin of about 7%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And if I look at from a contribution of margin perspective, in quarter one previous year, it delivered a margin of 6.5%, and this quarter it has delivered a margin of 8.4%."
+     }
+    ],
+    "watch": "The added growth is accounting-driven, and margins must rise to company levels for it to add to earnings proportionately."
+   },
+   {
+    "name": "Passenger-vehicle high-voltage wiring",
+    "kind": "product",
+    "what": "The company has fully localised high-voltage cables for India's best-selling passenger vehicle and has a dedicated plant in north India for passenger-vehicle high-voltage needs. Other OEM programmes (CCS2 inlets with high-voltage cables) are under development. About 10% of wiring harness revenue is on EV platforms.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recently begun, per T1.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "About 10% of wiring harness revenue is on EV platforms; no passenger-vehicle-specific figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give the passenger-vehicle high-voltage share or any target.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we have now 100% localized the highvoltage cables for the top selling vehicle in India, the passenger vehicle in India, the highest-selling vehicle in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have a dedicated facility set up already in north part of India for the passenger vehicle high-voltage requirements."
+     }
+    ],
+    "watch": "Revenue depends on one main vehicle until other OEM programmes reach mass production."
+   },
+   {
+    "name": "Power footstep",
+    "kind": "product",
+    "what": "The company won its first-ever power footstep order from an anchor passenger-vehicle customer, adding a new powered body product for four-wheelers.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured the first-ever power footstep order from an anchor customer for its passenger vehicle."
+     }
+    ],
+    "watch": "This is a single first order with no stated value or start date."
+   },
+   {
+    "name": "Tyre pressure monitoring systems (TPMS)",
+    "kind": "product",
+    "what": "TPMS sensors are in the portfolio, with multiple orders across segments moving into production. Management links demand to safety regulation.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders stated as entering production in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order values or revenue are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Tire Pressure Monitoring System is one such key critical sensor, which is in the portfolio of Minda Corporation as well as we have multiple orders in place, also getting into start of production."
+     }
+    ],
+    "watch": "Customers, values and timing are undisclosed."
+   },
+   {
+    "name": "Export-focused die casting plant in Pune",
+    "kind": "capacity",
+    "what": "A fifth die casting plant in Pune is under commissioning. It will be mainly export-oriented, with larger equipment. It is one of 6-7 new plants the company says will start within 12-24 months.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under commissioning as of May 2026, with about 18 months to completion.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "FY27 group capex guidance is about ₹400-450 crore, not split by plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our fifth plant in Pune is under commissioning. That should take about 18 months from hereon because that will be a majorly export-related facility with much higher and much larger equipments and infrastructure."
+     }
+    ],
+    "watch": "Exports are only about 11% of revenue, and filling a large export plant depends on overseas wins."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Multiple 5- to 12-inch TFT instrument cluster orders across 2W, 3W, CV and PV; production in FY28",
+    "customer": null,
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured multiple TFT orders from 5 inch to 12 inch, with lifetime value exceeding Rs. 1,000 crore and SOP planned in FY28"
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Advanced switches orders for the Toyodenso JV from an anchor Japanese OEM (lifetime)",
+    "customer": "Leading Japanese OEMs",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So, Raghu, the lifetime order book is higher than INR 1,000 crore, which is a lifetime order book."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "3.5 kW charger order; production in Q1 next financial year",
+    "customer": "A leading three-wheeler OEM",
+    "value_cr": 400,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won an order from a leading 3W OEM for a 3.5 Kw charger, with a lifetime value exceeding Rs. 400 crore."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Sunroof lifetime order; production started in Q2 FY27",
+    "customer": null,
+    "value_cr": 350,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "So yes, for sunroof, we have received the lifetime order of about INR 350 crores last year."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Platform-level instrument cluster orders",
+    "customer": "Several leading OEMs",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And along with that, we have secured multiple platform-level instrument cluster orders from several leading OEMs."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "First-ever power footstep order",
+    "customer": "An anchor passenger-vehicle customer",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Secured the first-ever power footstep order from an anchor customer for its passenger vehicle."
+   }
+  ],
+  "order_book": {
+   "value_cr": 10000,
+   "as_of": "FY26 (year to 31 March 2026); a further ₹2,500 crore of lifetime orders was added in Q1 FY27, and no Q2 FY27 total was stated",
+   "doc": "T3",
+   "quote": "We recorded a lifetime order book of INR 10,000 crores, contributing about 20% from exports order."
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-09",
+    "kind": "joint_venture",
+    "with": "Turntide Drives Limited, UK",
+    "what": "49:51 JV company, Spark Minda Turntide, for motor controllers, axial flux motors and thermal pumps",
+    "opens": "Axial flux motor technology and high-voltage controllers for 3W and CV EVs",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "for the development and manufacturing of advanced new generation motor controllers, axial flux motors, pumps for thermal applications"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "joint_venture",
+    "with": "Toyo Denso Co. Ltd., Japan",
+    "what": "60:40 switches JV; additional equity of up to ₹30 crore approved, taking the total to ₹90 crore",
+    "opens": "Advanced switches for Japanese OEMs",
+    "value_cr": 90,
+    "doc": "F061",
+    "quote": "Pursuant to the proposed subscription, the Company's aggregate investment in Spark Minda Toyodenso India Private Limited will increase to Rs. 90 Crores, comprising 9,00,00,000 (Nine Crores) equity shares of Rs. 10/- each."
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "joint_venture",
+    "with": "Partner in Spark Minda HCMF (not named in documents)",
+    "what": "Sunroof JV funded as part of ₹63 crore invested in group companies in Q1 FY27",
+    "opens": "Sunroofs and power tailgates",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Spark Minda Green Mobility Solutions, Spark Minda HCMF for sunroofs, and Spark Minda Toyo Denso for switches, to support its future growth and expansion."
+   },
+   {
+    "date": "2026-05-22",
+    "kind": "acquisition",
+    "with": "VAST (JV partner in Minda VAST)",
+    "what": "Change in shareholder agreement allowing full consolidation of Minda VAST",
+    "opens": "Larger four-wheeler vehicle access and passenger-vehicle presence in reported revenue",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Minda Corporation will now consolidate our associate company, Minda VAST, into the Minda Corporation from this fiscal year"
+   },
+   {
+    "date": "2026-11-03",
+    "kind": "technology_tie_up",
+    "with": "Qualcomm",
+    "what": "Most TFT cluster wins made in association with Qualcomm",
+    "opens": "Advanced digital cockpit and cluster electronics",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And whatever customer wins that we have been having in terms of the TFT clusters, particularly, most of them have been in association with Qualcomm."
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "acquisition",
+    "with": "Sunsure Energy / Sunsure Solarpark Sixteen",
+    "what": "26% equity in a captive solar power company",
+    "opens": "Round-the-clock renewable power, with stated savings of ₹2-3 per unit",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "the Company has executed a Share Subscription Agreement with Sunsure Energy Private Limited and Sunsure Solarpark Sixteen Private Limited to acquire 26% equity of Sunsure Solarpark Sixteen Private Limited."
+   },
+   {
+    "date": "2026-10-14",
+    "kind": "acquisition",
+    "with": "Avener Green / Agganga Energy",
+    "what": "Share subscription in a solar power project company",
+    "opens": "Captive renewable power",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "the Company has executed a Share Subscription Agreement with Avener Green Private Limited and Agganga Energy Private Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record vehicle demand helped by GST cuts, festive buying and infrastructure activity",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Improved affordability following GST changes, festive purchase and infrastructure activity supported the demand."
+   },
+   {
+    "condition": "Rising commodity prices (copper, zinc, aluminium), passed through to customers with about a one-quarter lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "During the quarter, margins were affected by 3 key factors: elevated commodity pricing, increased input costs, although these increases are largely pass-through in nature with recovery from customers expected over the coming quarter."
+   },
+   {
+    "condition": "Minimum wage increases across several states raising labour cost",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Revision in minimum wages across several states added to our labour cost."
+   },
+   {
+    "condition": "Rising EV penetration in two-wheelers and four-wheelers",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you know, the industry penetration in 2-wheelers is somewhere about 12%-13% and in the 4-wheeler is somewhere about 8%, - 9% and our group is already about 15%."
+   },
+   {
+    "condition": "Government ECMS scheme supporting localisation of display modules",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Government approval to manufacture Display Module Sub-Assemblies, a component the country has largely imported until now"
+   }
+  ],
+  "summary": "Minda Corp's sales are growing about 40% year on year, to ₹2,189 crore in Q2 FY27. Part of this comes from consolidating Minda VAST (about ₹500 crore a year, at margins below the company's 11.5-12%), and part from organic growth. The fastest-growing new element is EV products: already about 10% of revenue, up 113% year on year, and 35% of the latest order wins, enough to reach 10-25% of sales within three years if this continues. The next wave is still mostly ahead of revenue: TFT cluster orders above ₹1,000 crore (production in FY28), the Toyodenso switches JV with orders above ₹1,000 crore and about ₹150 crore of revenue guided for FY28, a ₹350 crore sunroof order now in production, and a ₹400 crore+ charger order. Each of these is roughly 1-3% of the ₹7,299 crore trailing sales base on its own. The ₹200 crore TFT display module plant approved under ECMS and the Turntide axial flux JV are genuinely new technologies, but they are captive or minority-held and are 12-18 months from production. Management targets ₹17,500 crore group revenue (including associates) and a 12.5% EBITDA margin by 2030 but gives no margins for the new lines. Commodity, wage and freight inflation remain a lagged margin headwind. Execution of production start dates, which have already slipped for switches, is the main thing unproven.",
+  "nothing_new_because": null
+ }
+}

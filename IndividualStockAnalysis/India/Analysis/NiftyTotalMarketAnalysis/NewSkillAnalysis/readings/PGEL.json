@@ -1,0 +1,782 @@
+{
+ "symbol": "PGEL",
+ "stamp": "61771017d7c95d28e6714e9d6dcbf6fc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:40:49",
+ "usage": {
+  "input": 119756,
+  "output": 16599,
+  "seconds": 132
+ },
+ "cost_usd": 0.8110040000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6097.0,
+   "sales_prev_ttm_cr": 5037.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 934.0,
+   "sales_growth_latest_quarter": 0.4259541984732824,
+   "opm_pct": 6.0,
+   "industry": "Consumer Electronics",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 461
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843523",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739268",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106649310",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521920",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447732",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830968",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729918",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442035",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — PG Electroplast Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442046",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"When the Going gets tough, the Tough get Going\".",
+    "doc_id": "106442063",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — allotment of Equity Shares pursuant to PG Electroplast Employees Stock Options Scheme - 2020.",
+    "doc_id": "106442082",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation of Plant Visit of Analysts/Institutional Investors.'.",
+    "doc_id": "106444888",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "General Updates — Clarification on article titled \"PG Electroplast in Limelight After Red Flags in Financial Health Raise Warnings\" has been published on the HDFC Sky Platform Dated December 05, 2025.",
+    "doc_id": "106462735",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Update on article titled \"PG Electroplast in Limelight After Red Flags in Financial Health Raise Warnings\" has been published on the HDFC Sky Platform Dated December 05, 2025.",
+    "doc_id": "106464167",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Allotment of 3,54,500 Equity Shares pursuant to PG Electroplast Employees Stock Option Scheme 2020.",
+    "doc_id": "106465187",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates that PG Electroplast Limited through its Step-Down Subsidiary Next Generation Manufacturers Private Limited acquires 72-Acre Land Parcel in Kamargaon, Ahilyanagar.",
+    "doc_id": "106506036",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 02, 2026.",
+    "doc_id": "106516262",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — PG Electroplast Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516268",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates - Outcome of NRC meeting held on 02.02.2026",
+    "doc_id": "106516283",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106516338",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Execution Excellence in Challenging Environment\".",
+    "doc_id": "106516349",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates - Amendment to Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106516584",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Intimation'.",
+    "doc_id": "106552668",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 24, 2026.",
+    "doc_id": "106565970",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106566523",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573184",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates- Outcome of the NRC meeting held on April 20, 2026",
+    "doc_id": "106594420",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106629446",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — PG Electroplast Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644318",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Several Challenges Impact the quarterlyperformance\".",
+    "doc_id": "106644336",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — PG Electroplast Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729900",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Turning the Corner Growth Gathers Pace\".",
+    "doc_id": "106729916",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106769653",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — change in auditor of the Company.",
+    "doc_id": "106769660",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106770967",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Communication to Shareholders: Dividend for FY 2025-26 Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend'.",
+    "doc_id": "106770980",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Disclosure under Regulation 36(1)(b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106773248",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Outcome of Meeting of Board of Directors of Next Generation Manufacturers Private Limited ( NGM ) a Wholly Owned Step-Down Subsidiary of the company pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106827428",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — PG Electroplast Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830957",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Advancing with Discipline and Confidence\".",
+    "doc_id": "106830975",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — receipt of Show cause notice.",
+    "doc_id": "106859138",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PG Electroplast is an Indian contract manufacturer. It designs and assembles appliances and components for more than 70 Indian and global brands: room air conditioners, washing machines, air coolers, electronics such as TV motherboards and AC controllers, and plastic-moulded parts. In the half-year to September 2026 consolidated sales were ₹2,967.83 crore. The product business (ACs, washing machines and coolers) made up 70.3% of that. Within it, room ACs were ₹1,561.1 crore (about 53% of sales), washing machines ₹504.8 crore (about 17%) and coolers ₹19.2 crore. Electronics contributed 12.1% of sales and plastic moulding and components ₹520.7 crore (about 17.5%). It also owns 50% of a TV joint venture, Goodworth Electronics, which reports its own revenue outside consolidated sales.",
+  "new": [
+   {
+    "name": "Rotary compressor plant at Supa",
+    "kind": "capacity",
+    "what": "The company is building its own rotary AC compressor plant at Supa, Maharashtra, through its step-down subsidiary NGM. The first line has 2 million units of capacity and the building can hold four lines. Engineers from China are installing the machines, trial production was targeted for end-November 2026 and mass production for January–February 2027. Most output will go into the company's own ACs. Compressor imports are barred after 31 March 2027, which makes local supply valuable.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In November 2025 the company was waiting for a Chinese partner's government approval. By May 2026 it was going ahead alone, with machinery ordered and installation planned from August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "calendar year 27, should be anything between 1.5-1.8 million is what we are targeting for next year; a decision on a second 2 million line in April-May 2027",
+     "market": "The industry still imports around 50%-60% of its compressor needs; FY25 imports were 'maybe around 10 million compressors'; the domestic compressor price is roughly ₹2,800-3,000"
+    },
+    "numbers_note": "Capex for the compressor plant is not stated separately. Mass-production timing has slipped: 'October or November' and then 'December, January' (T2, Aug 2026) became 'January-February' (T1, Oct 2026).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One line gives about 1.6-1.7 million compressors at roughly ₹2,850-2,900 each. That is about ₹460-490 crore of output value, around 8% of the last four quarters' sales of ₹6,097 crore. But the company says most output will be used in-house, so the addition to reported external sales cannot be sized from the documents.",
+    "earnings_effect": "Management expects it to be margin accretive because most output replaces bought-in compressors. It said it would share a margin figure only after production starts, and earlier said the plant should be profitable in its first full year (FY28).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And there will be a gradual ramp-up for calendar year 27, we are hoping that we will do something around maybe 1.5 million plus compressors."
+     },
+     {
+      "doc": "T2",
+      "quote": "And you can take for the calculation point of view, about INR2,850 or INR2,900 kind of pricing per compressor."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we hope that given the fact that first line that we will be commissioning will be largely used for in-house manufacturing of AC, compressor will be margin additive for us."
+     }
+    ],
+    "watch": "The project is already more than 18 months late, the technology is acquired from outside India, and mass production, yields and cost competitiveness against established suppliers are not yet proven."
+   },
+   {
+    "name": "Refrigerator plant at Sri City",
+    "kind": "business_line",
+    "what": "The company is building a 1.2 million-unit refrigerator plant at Sri City in South India, on a roughly 50-acre campus. Commercial production is targeted for the last quarter of FY27. An anchor customer is tied up and other customers have given soft commitments. Phase 1 will make direct-cool and side-by-side models; frost-free and multi-door models come in Phase 2.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land was acquired and construction started by November 2025. The target of commercial production in Q4 FY27 has held across every call since then.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "FY '28, we are targeting 700k production, not more than that",
+     "market": null
+    },
+    "numbers_note": "₹300 crore is the amount earmarked within the FY26 capex (T4). In November 2025 the first-phase capex was put at 'around Rs. 350 crores'. The Phase 1 product mix has shifted between calls: single-door direct-cool first (T4), then direct-cool plus side-by-side (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (1.2 million), an FY28 volume target (700,000 units) and anchor-customer cover of about 30-35% of capacity. They give no price per refrigerator or revenue target, so its share of the ₹6,097 crore sales base cannot be computed. Applying the company's stated 4x fixed-asset-turn aim to the ₹300-350 crore capex is a management rule of thumb, not a stated figure for this plant.",
+    "earnings_effect": "Management says the margin profile will be similar to the existing business and hopes the plant will not make losses in its first year. Start-up costs will weigh until it ramps.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "1.2 million is the installed capacity for that and I think FY '28, we are targeting 700k production, not more than that."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, see, the margin profile will be similar to our current business, but we can give a definite color on this once, after the end of the last quarter of this Financial Year."
+     },
+     {
+      "doc": "T4",
+      "quote": "So out of the INR750 crores, INR300 crores we had earmarked for the refrigerator facility, which we are putting up in the Southern India."
+     }
+    ],
+    "watch": "Only one anchor customer is firm and the others are soft commitments; competitors are also adding refrigerator capacity, and first-year utilisation targets have varied between 30% and 55%."
+   },
+   {
+    "name": "Washing machine expansion (new 1.8 million-unit plant, fully automatic models)",
+    "kind": "capacity",
+    "what": "Washing machines have become the second-largest product line. A new 1.8 million-unit plant in DMIC, Greater Noida came online in Q1 FY27, taking total capacity to about 3 million units. The company is moving from semi-automatic into fully automatic top-load machines and a new 18-20 kg platform, and plans front-load models. Growth comes from brands outsourcing more and from gaining share of existing clients' business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The plant came online in the June 2026 quarter. The business grew 52% in FY26 and 60.7% in H1 FY27.",
+    "numbers": {
+     "revenue_cr": 504.8,
+     "revenue_period": "H1 FY27 (Apr-Sep 2026)",
+     "share_of_sales_pct": 17.0,
+     "growth_pct": 60.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "We are looking at about 40%-50% growth, at least in the washing machine; on reaching ₹1,000 crore in FY27: 'I will not say cross, but we will be nearby that number.'",
+     "market": null
+    },
+    "numbers_note": "The 17.0% share is computed as ₹504.8 crore divided by H1 sales of ₹2,967.83 crore. Capex of 'close to INR200 crore' covers the new campus and capacity (T4).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management points to roughly ₹1,000 crore in FY27, which is about 16% of the ₹6,097 crore trailing sales. Earlier it set a medium-term aim of about 15% of company revenue.",
+    "earnings_effect": "Margins are 'slightly better than RAC'. In Q1 FY27 a sharp rise in resin prices was not fully passed through, which hurt washing machine margins by much more than 20-30 basis points.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "the Washing Machines business grew 60.7% to 504.8 crores"
+     },
+     {
+      "doc": "T2",
+      "quote": "It's a state-of-the-art plant, one of the best in the industry with a capacity of 1.8 million washing machines annually."
+     },
+     {
+      "doc": "T5",
+      "quote": "Margins are, yes, slightly better than RAC."
+     }
+    ],
+    "watch": "Washing machines enter their off-season in the second half, and the new capacity needs 2-3 years to reach about 70% utilisation."
+   },
+   {
+    "name": "Electronics manufacturing (TV motherboards, AC controllers, battery management systems, CCTV)",
+    "kind": "business_line",
+    "what": "The company assembles TV motherboards, AC controllers, battery management systems and CCTV cameras. This business nearly doubled in H1 FY27 and reached 12.1% of sales. Management says much of the jump came from soaring memory-chip prices inflating motherboard values rather than from volume.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "It was small before FY27, at 5.3% of revenue in Q1 FY27. It jumped in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 12.1,
+     "growth_pct": 90.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I said Rs. 500-Rs. 600 crores. Yes, Rs. 550 is the number which we should target.",
+     "market": null
+    },
+    "numbers_note": "An analyst cited H1 electronics revenue of about ₹251 crore, but 12.1% of ₹2,967.83 crore is about ₹359 crore. The documents do not reconcile the two, so revenue_cr is left null.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY27 target of about ₹550 crore is roughly 9% of ₹6,097 crore. Management says second-half growth will normalise to volume, because memory content is lower in AC controllers and CCTV.",
+    "earnings_effect": "Lower margin than the rest of the business. Its fast growth was one reason gross contribution fell as a percentage of sales in Q2 FY27, though management describes the work as job work with stable margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Electronics business grew 90.3% YoY and contributed 12.1% of total revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "I said Rs. 500-Rs. 600 crores. Yes, Rs. 550 is the number which we should target."
+     },
+     {
+      "doc": "T1",
+      "quote": "Electronics business has a much lower margin."
+     }
+    ],
+    "watch": "Much of the growth is component price inflation that can reverse if memory prices fall."
+   },
+   {
+    "name": "Goodworth Electronics TV joint venture",
+    "kind": "partnership",
+    "what": "Goodworth Electronics is a 50:50 joint venture that mainly makes LED televisions. It ramped up sharply in FY26-FY27, helped by higher TV prices, and is the company's route into TVs. Its revenue is not part of consolidated sales; the company books its share of profit.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "It was already ramping in FY26, with ₹670 crore of revenue in 9M FY26.",
+    "numbers": {
+     "revenue_cr": 623.8,
+     "revenue_period": "H1 FY27 (JV revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": 29.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maybe around Rs. 800-Rs. 900 crores (FY27 JV sales)",
+     "market": null
+    },
+    "numbers_note": "Growth is computed from ₹623.8 crore against ₹483.4 crore. JV revenue is equity-accounted; the share of JV profit was ₹5.48 crore in H1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "JV revenue of ₹800-900 crore in FY27 sits outside consolidated sales. Its effect on the company comes through the share of JV profit (₹5.48 crore in H1 FY27), not through sales.",
+    "earnings_effect": "JV EBITDA rose to ₹22.7 crore from ₹10.3 crore in H1. The company's share of JV profit rose to ₹5.48 crore from ₹0.65 crore, which is small against H1 net income of ₹89.88 crore.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our 50:50 JV, Goodworth Electronics, posted revenues of INR 623.8 crores in 1HFY27 vs. INR 483.4 crores in 1HFY26, with EBITDA of INR 22.7 crores vs. INR 10.3 crores YoY."
+     },
+     {
+      "doc": "T1",
+      "quote": "Maybe around Rs. 800-Rs. 900 crores."
+     }
+    ],
+    "watch": "TV volumes are weak because prices have risen steeply, and the second half is the off-season."
+   },
+   {
+    "name": "Electronic component applications under ECMS (via Goodworth)",
+    "kind": "technology",
+    "what": "Through the Goodworth JV the company has applied under the government's ECMS scheme to make components: camera modules, display modules, mechanical enclosures and PCBs. Nothing had been approved as of the last update, and no technology partner or investment has been named.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Applications were filed by November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or capacity is stated, and investment depends on approvals and technology partners.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Yes. So we have filed the ECMS applications in 4-5 different component categories through our JV Entity Goodworth Electronics."
+     }
+    ],
+    "watch": "None of the applications was approved as of November 2025, and later calls do not update their status."
+   },
+   {
+    "name": "Point-of-sale (POS) devices for PAX Global",
+    "kind": "product",
+    "what": "The company signed an agreement to manufacture POS payment terminals for PAX Global. A pilot was expected in Q3 FY26 and models were under testing in February 2026. By October 2026 the project had stalled because of issues at the customer's end.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The agreement was in place by November 2025. It was stalled as of October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue was ever quantified, and management now says there is no progress on the project.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Amey, I got that. It's point-sale point-of-sale devices that we have entered into an agreement to manufacture for PAX Global."
+     },
+     {
+      "doc": "T1",
+      "quote": "That business is not going ahead right now because there are some issues at the customer end."
+     }
+    ],
+    "watch": "The project may never restart."
+   },
+   {
+    "name": "72-acre Kamargaon campus (Maharashtra greenfield)",
+    "kind": "capacity",
+    "what": "Under a ₹1,000 crore MoU with the Maharashtra government, step-down subsidiary NGM has bought a 72-acre site at Kamargaon, Ahilyanagar. It is meant as a large multi-product, backward-integrated western hub for future growth. Land is paid for and levelled, but construction has not started. Management has signalled lower FY28 capex of ₹150-200 crore while it consolidates.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The MoU was dated August 30, 2025. Land acquisition was completed by January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1000,
+     "capex_cr": 84,
+     "target": "This Rs. 1,000 crores CAPEX, we are supposed to do in next 4-5 years",
+     "market": null
+    },
+    "numbers_note": "₹84 crore is the amount spent on the land. ₹1,000 crore is the MoU investment commitment, not an order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, capacity or revenue have been assigned to the site.",
+    "earnings_effect": "not stated; management says FY27-FY28 will focus on sweating existing assets",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Next Generation Manufacturers Private Limited finishes acquisition of 72-Acre Land Parcel in Kamargaon, Ahilyanagar"
+     },
+     {
+      "doc": "T4",
+      "quote": "Apart from that, there is a land parcel, which we have bought in Supa for 72 acres, close to about INR84 crores has been spent on that."
+     }
+    ],
+    "watch": "It remains land without a stated plan, and the near-term capex guidance is low."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-07",
+    "what": "Anchor-customer commitment for the new Sri City refrigerator plant, covering about 30-35% of capacity",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "And we have already tied up with the anchor customer where we have already got a capacity commitment of around 30%, 35% from that customer."
+   },
+   {
+    "date": "2026-05-28",
+    "what": "Approval and commitments from an anchor customer for the rotary compressor plant",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We have received approval and commitments from our anchor customer for this facility as well."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T2",
+   "quote": "No, we do not share any order book numbers."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Goodworth Electronics (50:50 JV)",
+    "what": "LED TV manufacturing joint venture, also the vehicle for ECMS component applications",
+    "opens": "TV manufacturing and possible electronic component making",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Our 50:50 JV, Goodworth Electronics, posted revenues of INR 623.8 crores in 1HFY27 vs. INR 483.4 crores in 1HFY26, with EBITDA of INR 22.7 crores vs. INR 10.3 crores YoY."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "technology_tie_up",
+    "with": "Unnamed overseas technology source (Chinese engineers installing machines)",
+    "what": "Compressor technology acquired from outside India; an earlier Chinese partner deal was stuck awaiting Chinese government approval in November 2025",
+    "opens": "In-house rotary compressor manufacturing",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "But let me tell you, technology right now we have acquired from outside India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "PAX Global",
+    "what": "Agreement to manufacture point-of-sale devices; now stalled",
+    "opens": "Payment-terminal electronics",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Amey, I got that. It's point-sale point-of-sale devices that we have entered into an agreement to manufacture for PAX Global."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Spiro Mobility (EV motorcycles)",
+    "what": "Planned EV bike manufacturing in India, delayed because the partner lacks ARAI approval and has shifted focus to Africa",
+    "opens": "Electric two-wheeler contract manufacturing",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So that EV thing is getting delayed and our partner for whom we were supposed to start manufacturing in India, they are not able to get their motorcycle approved from ARAI"
+   },
+   {
+    "date": "2025-08-30",
+    "kind": "mou",
+    "with": "Government of Maharashtra",
+    "what": "MoU to invest ₹1,000 crore in a greenfield project at Kamargaon, Ahilyanagar",
+    "opens": "A large western manufacturing hub",
+    "value_cr": 1000,
+    "doc": "F009",
+    "quote": "Memorandum of Understanding with the Government of Maharashtra to invest ₹1000 crores in a greenfield project at Kamargaon, Ahilyanagar"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "₹1,000 crore investment plan over 4-5 years, starting with the Sri City refrigerator plant",
+    "opens": "A southern multi-product hub and refrigerators",
+    "value_cr": 1000,
+    "doc": "T5",
+    "quote": "So the CAPEX plan of Rs. 1,000 crores is spread over a period of 4 years to 5 years in Andhra Pradesh."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Compressor imports are barred after 31 March 2027, and only a 25% quota of FY25 imports is allowed until then",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, if you say in case of compressor, the compressor imports are not allowed after 31st March of 2027."
+   },
+   {
+    "condition": "Copper, aluminium and plastic inflation plus rupee depreciation raise input costs. Costs are passed on with a lag, which compresses percentage margins and swells inventory and working capital.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The bill of material for AC has moved from Rs. 14,000, which we used to have about 2 years back, to almost Rs. 18,500 now."
+   },
+   {
+    "condition": "A spike in memory-chip prices inflates TV motherboard revenue but lowers margin percentage and weakens TV volumes",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But in TV motherboards, the memory component is a significant portion and the prices there have gone up very significantly."
+   },
+   {
+    "condition": "Brands are outsourcing a rising share of room AC production",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "RAC outsourcing percentage is definitely going up. It is definitely going up, if you see the number."
+   },
+   {
+    "condition": "AC channel inventory has normalised after the FY26 glut, and secondary sales are strong",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And channel inventory is on a much lower side as compared to last year."
+   }
+  ],
+  "summary": "PG Electroplast is still mainly a room-AC contract manufacturer, with ACs at about 53% of H1 FY27 sales. Three new things matter.\n\n- **Washing machines (already large):** they are now a ₹500 crore-a-half-year line growing about 60%, backed by a new 1.8 million-unit plant. They are heading to about ₹1,000 crore, roughly 16% of the ₹6,097 crore sales base, at slightly better margins than ACs.\n- **Electronics (scaling):** it reached 12.1% of sales on 90% growth and targets about ₹550 crore, around 9% of sales. Much of that growth is memory-chip price inflation, and the business carries lower margins.\n- **Two new-to-company plants (not yet producing):**\n  - A rotary compressor line: 2 million units, trial production November 2026, mass production January-February 2027, mostly for in-house use. Management calls it margin accretive.\n  - A 1.2 million-unit refrigerator plant at Sri City: production in Q4 FY27, 700,000 units targeted for FY28. Management expects margins similar to the existing business.\n\nNeither plant has a revenue figure in the documents, so its share of sales cannot be sized. A ban on compressor imports after March 2027 favours the compressor plant.\n\nThe TV joint venture (₹800-900 crore FY27 revenue) adds only a small share of profit because it sits outside consolidated sales. Side projects such as POS terminals, EV bikes and ECMS components are stalled or unapproved.\n\nWhat is unproven: compressor and refrigerator execution, after an 18-month compressor delay and slipping start dates; whether commodity cost pass-through holds; and whether FY28 incentives of ₹105-110 crore and the 8% margin aspiration materialise.",
+  "nothing_new_because": null
+ }
+}

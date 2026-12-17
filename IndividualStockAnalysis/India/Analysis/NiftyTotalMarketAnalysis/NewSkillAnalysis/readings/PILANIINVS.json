@@ -1,0 +1,304 @@
+{
+ "symbol": "PILANIINVS",
+ "stamp": "6a3748cbbdffa7621f6a4066d7e5c6bb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:33:10",
+ "usage": {
+  "input": 94441,
+  "output": 4019,
+  "seconds": 35
+ },
+ "cost_usd": 0.458144,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 305.0,
+   "sales_prev_ttm_cr": 297.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 187.0,
+   "sales_growth_latest_quarter": 0.4496124031007751,
+   "opm_pct": 95.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 886
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106441337",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106465909",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Clarification on increase in Volume- reply to BSE Limited letter dated 18.12.2025'.",
+    "doc_id": "106471361",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Disclosure under Regulation 7 (1) (b) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106482661",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Disclosure under Regulation 7 (2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106482664",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106498283",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Pilani Investment and Industries Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525185",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates - allotment of non convertible debentures",
+    "doc_id": "106566911",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates- Board to consider Dividend, if any.",
+    "doc_id": "106629038",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Pilani Investment and Industries Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645654",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645662",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates- Decision on dividend to be proposed by the Board of Directors has been adjourned for being considered and decided at the adjourned meeting of the Board of Directors to be held on Thursday, 4th June, 2026 and the said decision will accordingly be intimated by the company and disclosures be made accordingly.",
+    "doc_id": "106645667",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106645729",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates- Board to consider dividend, if any, at its meeting to be held on 4th June, 2026",
+    "doc_id": "106647544",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 04, 2026.",
+    "doc_id": "106654902",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Communication To Shareholders For TDS Deduction On Dividend'.",
+    "doc_id": "106661993",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates- Business Responsibility and Sustainability Report for the financial year ended 31st March, 2026",
+    "doc_id": "106667848",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates- Letter Sent To Shareholders Providing Web-Link Of Annual Report For FY 2025-26",
+    "doc_id": "106667852",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106709426",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Letter Sent To The Physical Securityholders Of The Company'.",
+    "doc_id": "106726352",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Pilani Investment and Industries Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744353",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106744368",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Pilani Investment and Industries Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854308",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 10, 2026.",
+    "doc_id": "106854311",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pilani Investment and Industries Corporation is a Birla-group holding company. Since 27 May 2025 the Reserve Bank of India has registered it as a Core Investment Company. It earns money in two ways. It holds shares in group companies such as Aditya Birla Real Estate (a 33.29% associate), Grasim, Hindalco, UltraTech, Vodafone Idea and Aditya Birla Fashion. It also lends inter-corporate deposits to group companies. In FY2025-26 standalone income was about ₹293 crore: interest of ₹202.43 crore (about 69%), dividends of ₹83.05 crore (about 28%), and small amounts from sale of investments and rent. The company reports no separate segments.",
+  "new": [
+   {
+    "name": "Larger, borrowing-funded loans to promoter-group companies",
+    "kind": "business_line",
+    "what": "As a Core Investment Company, Pilani can lend only to group companies. It now does this at much larger scale and with borrowed money. In FY2025-26 it lent ₹2,760 crore to its promoter Birla Group Holdings and ₹190 crore to Azure Jouel. Interest from Birla Group Holdings, Applause Entertainment and Azure Jouel came to about ₹202 crore, matching total interest income. It raised ₹500 crore through its first listed debentures (rated AA+) and also issued commercial paper, and it put the money into group companies. Shareholders were then asked to approve outstanding loan limits of ₹2,200 crore, ₹600 crore and ₹700 crore to these three related parties. Two of them, Applause and Azure, made losses in FY2025-26, and the loans are unsecured.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The documents do not give a start date. Conversion to a Core Investment Company took effect on 27 May 2025, and the ₹500 crore debentures were allotted on 25 March 2026.",
+    "numbers": {
+     "revenue_cr": 202.43,
+     "revenue_period": "FY2025-26 standalone interest income",
+     "share_of_sales_pct": 69,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Inter Corporate Deposit /Loans having maximum amount outstanding at any point of time of ` 2,200 Crores (BGHPL), ` 600 Crores (Applause) and ` 700 Crores (Azure); interest at One Year HDFC Bank MCLR + 0.90% spread",
+     "market": null
+    },
+    "numbers_note": "Interest income of ₹20,243.35 lakh is converted to ₹202.43 crore. The share of about 69% is set against standalone total income of ₹293.49 crore. Interest by borrower: Birla Group Holdings ₹127.25 crore, Applause ₹18.41 crore, Azure ₹56.76 crore. The debentures raised ₹500 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Interest from group loans was already about ₹202 crore of ₹293 crore standalone income in FY2025-26, or about 69%. The approved limits allow up to ₹3,500 crore outstanding at about MCLR plus 0.90%, so this line will remain most of reported sales.",
+    "earnings_effect": "The company says its margins fell because the lending is funded by borrowing. Operating margin dropped to 33.69% from 69.66%, and interest cover dropped to 1.59 from 3.51. Standalone profit fell 57.58% to ₹71.86 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Being a CIC, it can give ICDs / Loans only to group companies and deployment of funds in group companies will ensure compliance with CIC Regulations."
+     },
+     {
+      "doc": "R1",
+      "quote": "Funds raised from the issue have been utilized towards investment in group companies as per the terms of issuance of NCDs."
+     },
+     {
+      "doc": "R1",
+      "quote": "Operating Profit Margin has decreased by 51.64 % due to increase in borrowings."
+     }
+    ],
+    "watch": "The loans are unsecured and go only to related parties, two of which made losses in FY2025-26 (Applause ₹52.37 crore, Azure ₹43.92 crore). The thin spread over borrowing cost has already halved margins."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Conversion from an investment-and-credit NBFC to a Core Investment Company took effect on 27 May 2025. The company's lending and investing are now confined to group companies.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the Company has received the fresh Certificate of Registration on conversion of the Company from Non-Banking Financial Company (NBFC-ICC) to Core Investment Company (CIC) with effect from 27th May, 2025."
+   },
+   {
+    "condition": "The management discussion cites faster Indian economic growth, which supports the investee companies whose dividends and value drive the company.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The year witnessed a real GDP growth estimated at 7.4% by the National Statistical Office as compared to growth rate of 6.5% during 2024-25."
+   }
+  ],
+  "summary": "This is a Birla-group holding company. The only real change is that it now lends to its own promoter group at much larger scale, funded with borrowed money. It became a Core Investment Company in May 2025, raised ₹500 crore of AA+-rated debentures plus commercial paper, and sought approval for up to ₹3,500 crore of unsecured loans to Birla Group Holdings, Applause Entertainment and Azure Jouel. Interest from these loans, about ₹202 crore, was already about 69% of FY2025-26 standalone income, so it is the main source of reported sales rather than a small add-on. The company says its margins halved because the business is funded by borrowing: standalone profit fell 58% and consolidated profit fell 68%, the latter also hit by a ₹34 crore share of loss in Aditya Birla Real Estate. Sales of ₹187 crore in the latest quarter (up 45%) are not explained in the documents given. What is unproven is whether lending at about MCLR plus 0.9% to loss-making related parties adds value for minority shareholders.",
+  "nothing_new_because": null
+ }
+}

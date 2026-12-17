@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## DABUR — Dabur India Ltd.
 
@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Global Chief Executive Officer and Whole-time Director** | Mohit Malhotra (resignation; last day 2026-11-13) | — not named | seat vacant — no successor named | 2026-11-04 |
 
-- **Why Mohit Malhotra is leaving, in the filing's words:** “I have accepted a leadership role overseas, effective 16 November 2026.”
+- **Why Mohit Malhotra is leaving, in the filing's words:** “I have accepted a leadership role overseas, effective 16 November 2026. I would be grateful if the Board could relieve me before that date”
 - In the documents: “Accepted the resignation of Mr. Mohit Malhotra {DIN: 08346826), Global Chief Executive Officer and Whole-time Director, from the Company, with effect from November 13, 2026 as he wishes to pursue personal interests.” — [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DABURA_04112026165214_ChangeinManagement.pdf) · [2026-11-04 Change in Management](https://nsearchives.nseindia.com/corporate/DABURA_04112026165546_ChangeinManagement.pdf) · [2026-11-04 Change in Company Secretary/Compl…](https://nsearchives.nseindia.com/corporate/DABURA_04112026171749_ChangeinManagement.pdf) · +1 more
 
-*All 9 filing(s) read for the seats:* [2026-11-05 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/DABUR_ROID_103682_KMP_Doc.zip) · [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DABURA_04112026165214_ChangeinManagement.pdf) · [2026-11-04 Change in Management](https://nsearchives.nseindia.com/corporate/DABURA_04112026165546_ChangeinManagement.pdf) · [2026-11-04 Change in Company Secretary/Compl…](https://nsearchives.nseindia.com/corporate/DABURA_04112026171749_ChangeinManagement.pdf) · [2026-11-04 Resignation](https://nsearchives.nseindia.com/corporate/DABURA_04112026172329_ChangeinManagement.pdf) · [2026-11-04 Appointment](https://nsearchives.nseindia.com/corporate/DABURA_04112026172933_ChangeinManagement.pdf) · +3 more
+*All 10 filing(s) read for the seats:* [2026-12-01 General Updates](https://nsearchives.nseindia.in/corporate/DABURA_01122026122718_CEO.pdf) · [2026-11-05 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/DABUR_ROID_103682_KMP_Doc.zip) · [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/DABURA_04112026165214_ChangeinManagement.pdf) · [2026-11-04 Change in Management](https://nsearchives.nseindia.com/corporate/DABURA_04112026165546_ChangeinManagement.pdf) · [2026-11-04 Change in Company Secretary/Compl…](https://nsearchives.nseindia.com/corporate/DABURA_04112026171749_ChangeinManagement.pdf) · [2026-11-04 Resignation](https://nsearchives.nseindia.com/corporate/DABURA_04112026172329_ChangeinManagement.pdf) · +4 more
 
 ### 2. Financials — the last three years
 
@@ -36,8 +36,6 @@
 | Working-capital days | -17.0 | -13.0 | -42.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/DABUR.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹381.65 on 2026-11-03 (the close before) → ₹418.50 on 2026-11-26: **+9.7%**; Nifty 500 +7.0% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

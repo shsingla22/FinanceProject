@@ -207,11 +207,11 @@ From the documents:
 - *call of 31 Oct 2026* — “because of our technical capability we were able to circumvent that and go to light rare earth and scale up faster and gain more.”
 - *call of 31 Jan 2026* — “The recent government notification on implementation of ADAS systems for M2, M3, N2, and N3 class of vehicles”
 
-**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 61 other companies read, 98% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

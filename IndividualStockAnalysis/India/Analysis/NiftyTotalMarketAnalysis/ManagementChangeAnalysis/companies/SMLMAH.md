@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## SMLMAH — SML Mahindra Ltd.
 
@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Executive Director & Chief Executive Officer** | Venkataraman Srinivas (moved to another role in the company or group; last day 2026-06-30) | Vinod Kumar Sahay (interim; internal; from 2026-07-01) | effective | 2026-06-10 |
 
-- **Why Venkataraman Srinivas is leaving, in the filing's words:** “I shall be stepping down from the position of Executive Director and Chief Executive Officer (CEO) of SML Mahindra Limited ("the Company") with effect from the close of 30th June 2026 on account of my transition to a new role within Mahindra Group.” Stays on as: a new role within the Mahindra Group (not specified).
+- **Why Venkataraman Srinivas is leaving, in the filing's words:** “on account of my transition to a new role within Mahindra Group” Stays on as: new role within the Mahindra Group.
 - In the documents: “Cessation of Dr. Venkataraman Srinivas (DIN: 11163042) as Executive Director & Chief Executive Officer of the Company with effect from the close of 30th June, 2026 on account of his transition to a new role within the Mahindra Group.” — [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026201214_outcome_OF_BM.pdf) · [2026-06-10 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202312_outcome_OF_BM.pdf) · [2026-06-10 Change in Director(s)](https://nsearchives.nseindia.com/corporate/SMLMAH_10062026202600_outcome_OF_BM.pdf) · +1 more
 
-*All 38 filing(s) read for the seats:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026164801_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Cessation](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165125_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165359_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165542_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165720_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Updates](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026171320_Reg_30_intimation_for_Matriality_authorization_SIGNED_PM.pdf) · +32 more
+*All 16 filing(s) read for the seats:* [2026-10-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026164801_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Cessation](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165125_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165359_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165542_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Appointment](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026165720_OutcomeofBoardMeeting12102026SIGNEDPMFINAL.pdf) · [2026-10-12 Updates](https://nsearchives.nseindia.com/corporate/SMLISUZU_12102026171320_Reg_30_intimation_for_Matriality_authorization_SIGNED_PM.pdf) · +10 more
 
 ### 2. Financials — the last three years
 
@@ -26,7 +26,7 @@
 | PAT (₹ cr) | 108 | 122 | 160 |
 | PAT growth (%) | 440 | 13.0 | 31.1 |
 | PAT margin (%) | 4.9 | 5.1 | 5.6 |
-| EPS (₹) | 74.5 | 84.1 | 110 |
+| EPS (₹) | 68.3 | 77.0 | 101 |
 | Cash from operations (₹ cr) | -50.0 | 177 | 156 |
 | Free cash flow (₹ cr) | -87.0 | 116 | 86.0 |
 | ROCE (%) | 24.0 | 27.0 | 31.0 |
@@ -37,37 +37,27 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SMLMAH.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹3,789.40 on 2026-06-09 (the close before) → ₹4,603.90 on 2026-11-26: **+21.5%**; Nifty 500 +7.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Venkataraman Srinivas** — Executive Director & Chief Executive Officer, in the seat since FY2026 per the filing.
+**Venkataraman Srinivas** — Executive Director & Chief Executive Officer, date of taking the seat not on file.
 
-The company's results while they held the seat (the year before they took it, to the last full year they held it):
+When they took the seat is not in the documents or annual reports on file, so no tenure can be drawn. For context only, the company's results over the last 5 fiscal years:
 
-| Mar 2025 → Mar 2026 | At the start | At the end | Change |
+| Mar 2021 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 2,399 | 2,838 | +18.3% a year over 1 year |
-| Operating profit (₹ cr) | 235 | 278 | +18.3% a year over 1 year |
-| PAT (₹ cr) | 122 | 160 | +31.1% a year over 1 year |
-| Operating profit margin (%) | 9.8 | 9.8 | +0.0 pts |
-| ROCE (%) | 27.0 | 31.0 | +4.0 pts |
-| ROE (%) | 31.9 | 30.8 | -1.1 pts |
-| Borrowings (₹ cr) | 327 | 289 | -38 |
+| Sales (₹ cr) | 591 | 2,838 | +36.9% a year over 5 years |
+| Operating profit (₹ cr) | -69.0 | 278 | loss to profit |
+| PAT (₹ cr) | -133 | 160 | loss to profit |
+| Operating profit margin (%) | -11.7 | 9.8 | +21.5 pts |
+| ROCE (%) | -20.0 | 31.0 | +51.0 pts |
+| ROE (%) | -52.2 | 30.8 | +83.0 pts |
+| Borrowings (₹ cr) | 261 | 289 | +28 |
 
 ### 4. Track record — the incoming management
 
-**Vinod Kumar Sahay** — Executive Director & Chief Executive Officer (interim). from: internal; qualifications: Bachelor's degree in Physics from Delhi University and a Master's in International Business & Marketing from Symbiosis, Pune; Fulbright CII Fellowship Scholar from Institute of International Education – New York / Carnegie Mellon University, Pittsburgh, USA.
+**Vinod Kumar Sahay** — Executive Director & Chief Executive Officer (interim). from: internal.
 
-The filing's own profile: “Mr. Vinod Kumar Sahay is a Member of Group Executive Board (GEB) of Mahindra Group. He joined Mahindra Group in 2015 and has previously served as President & Chief Purchase Officer at Mahindra & Mahindra Ltd, CEO of Mahindra Trucks & Buses and Construction equipment, and CEO of Mahindra Two Wheelers businesses. Prior to joining Mahindra Group, he spent 17 years at Tata Motors, holding various leadership roles in the Commercial Vehicles Business Unit of Tata Motors.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Executive Chairman (continuing) | SML Mahindra Limited (formerly SML Isuzu Limited) | 2025 | — |
-| President & Chief Purchase Officer | Mahindra & Mahindra Ltd (M&M) | — | — |
-| CEO | Mahindra Trucks & Buses and Construction equipment | — | — |
-| CEO | Mahindra Two Wheelers | — | — |
-| various leadership roles in the Commercial Vehicles Business Unit | Tata Motors (TMCV) | — | — |
+*The filings on file give no profile of this person, and the annual reports on file do not show them in an earlier seat.*
 
 ### 5. On the calls
 

@@ -214,11 +214,11 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 23 Dec 2025 | ownership: stake change no control change | Two Adani promoter-group entities, Carmichael Rail and Port Singapore Holding and Emerging Market Investment DMCC, disclosed acquiring 6.24% and 0.67% in December 2025. Promoter-group holding rose from 65.89% to 68.02%, then stood at 66.03% from June 2026. The same promoters remain in control. | not counted |
+| 29 Dec 2025 | ownership: stake change no control change | Adani group promoter entities bought more shares in December 2025. Carmichael Rail and Port Singapore acquired 6.24% and Emerging Market Investment DMCC acquired 0.67%. The promoter holding rose from 65.89% to 68.02%, then fell to 66.03% by June 2026. The Adani family still controls the company. | not counted |
 | 3 Feb 2026 | CFO: effective | Sreedhar Krishna Menon takes over from D. Muthukumaran (group company); Chief Financial Officer and Key Managerial Personnel. moved to another role in the company or group | 25 |
 
 From the filings: “Mr. Sreedhar Krishna Menon, who is currently serving as Chief Financial Officer of AdaniConnex, (a group Company) will assume the role of Chief Financial Officer and Key Managerial Personnel of the Company effective from March 1, 2026.”

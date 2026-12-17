@@ -163,7 +163,7 @@ From the documents:
 - *filing of 6 Nov 2026* — “For Q2 FY27, the Company recorded modest Revenue from Operations of ~Rs. 514 Cr due to delayed start of projects resulting from war in the middle east and domestic RoW issues.”
 - *filing of 6 Nov 2026* — “The EBITDA margin remained steady despite high commodity prices and other cost pressures.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

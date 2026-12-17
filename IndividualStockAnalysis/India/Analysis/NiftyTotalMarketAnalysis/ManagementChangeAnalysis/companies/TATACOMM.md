@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## TATACOMM — Tata Communications Ltd.
 
@@ -11,7 +11,7 @@
 | **Managing Director & Chief Executive Officer** | A. S. Lakshminarayanan (retirement; last day 2026-04-13) | Ganapathi S. Lakshminarayanan (external; from 2026-05-20) | effective | 2026-01-21 |
 
 - **Why A. S. Lakshminarayanan is leaving, in the filing's words:** “Retirement of Mr. A. S. Lakshminarayanan, Managing Director and Chief Executive Officer of the Company.”
-- In the documents: “Mr. Ganapathi S. Lakshminarayanan’s appointment as Managing Director & Chief Executive Officer of the Company is effective May 20, 2026 for a term of five consecutive years up to May 19, 2031 (both days inclusive).” — [2026-05-20 Appointment](https://nsearchives.nseindia.com/corporate/TATACOMM_20052026112819_18417.pdf) · [2026-04-13 Retirement](https://nsearchives.nseindia.com/corporate/TATACOMM_13042026180422_18396.pdf) · [2026-02-10 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_10022026200944_18364.pdf) · +1 more
+- In the documents: “Mr. A. S. Lakshminarayanan (DIN: 08616830) has retired as the Managing Director and Chief Executive Officer of the Company with effect from close of working hours on April 13, 2026.” — [2026-05-20 Appointment](https://nsearchives.nseindia.com/corporate/TATACOMM_20052026112819_18417.pdf) · [2026-04-13 Retirement](https://nsearchives.nseindia.com/corporate/TATACOMM_13042026180422_18396.pdf) · [2026-02-10 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_10022026200944_18364.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-07-23 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_23072026141945_18480.pdf) · [2026-05-20 Appointment](https://nsearchives.nseindia.com/corporate/TATACOMM_20052026112819_18417.pdf) · [2026-04-13 Retirement](https://nsearchives.nseindia.com/corporate/TATACOMM_13042026180422_18396.pdf) · [2026-02-10 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_10022026200944_18364.pdf) · [2026-02-03 Change in Management](https://nsearchives.nseindia.com/corporate/TATACOMM_03022026155145_18362.pdf) · [2026-01-21 General Updates](https://nsearchives.nseindia.com/corporate/TATACOMM_21012026135808_SEIntimationsigned.pdf)
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TATACOMM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,712.20 on 2026-01-20 (the close before) → ₹1,697.20 on 2026-11-26: **-0.9%**; Nifty 500 +5.0% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **A. S. Lakshminarayanan** — Managing Director & Chief Executive Officer, date of taking the seat not on file.
@@ -57,20 +55,19 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Ganapathi S. Lakshminarayanan** — Managing Director & Chief Executive Officer. from: external; experience: more than 30 years; qualifications: MBA with high distinction from the Ross School of Business at the University of Michigan, Ann Arbor; BS in Computer Science and Engineering, graduating as a gold medalist from Guindy Engineering College in Chennai, India.
+**Ganapathi S. Lakshminarayanan** — Managing Director & Chief Executive Officer. from: external; experience: more than 30 years of international management experience; qualifications: MBA with high distinction from the Ross School of Business at the University of Michigan, Ann Arbor; BS in Computer Science and Engineering, gold medalist from Guindy Engineering College in Chennai, India.
 
-The filing's own profile: “Mr. Ganapathi S. Lakshminarayanan (‘Ganesh’) was appointed as the Managing Director & CEO -Designate by the Board of Tata Communications on January 21, 2026. He has more than 30 years of international management experience, working with multinational corporations, B2B startups, and Indian enterprises. As the MD, Group Vice President for ServiceNow - India and SAARC, he was responsible for driving market growth for ServiceNow. Before joining ServiceNow, Ganesh was the CEO of Airtel Business in India and prior to that the CEO of Airtel's Enterprise Business unit.”
+The filing's own profile: “He has more than 30 years of international management experience, working with multinational corporations, B2B startups, and Indian enterprises. As the MD, Group Vice President for ServiceNow - India and SAARC, he was responsible for driving market growth for ServiceNow. Before joining ServiceNow, Ganesh was the CEO of Airtel Business in India and prior to that the CEO of Airtel's Enterprise Business unit. Academically, Ganesh has earned an MBA with high distinction from the Ross School of Business at the University of Michigan, Ann Arbor. Additionally, he holds a BS in Computer Science and Engineering, graduating as a gold medalist from Guindy Engineering College in Chennai, India.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Managing Director & CEO-Designate | Tata Communications Limited (TATACOMM) | 2026 | 2026 |
 | MD, Group Vice President for ServiceNow India and SAARC | ServiceNow | — | — |
 | CEO of Airtel Business in India | Airtel | — | — |
 | CEO of Airtel's Enterprise Business unit | Airtel | — | — |
-| Advisor | Sequoia Capital | — | — |
+| advisor | Sequoia Capital | — | — |
 | COO | Capillary Technologies (CAPILLARY) | — | — |
 | Chief Delivery Officer | Mu Sigma | — | — |
-| President and MD of Dell India; led the global consumer and SMB services group; directed Asia Pacific and Japan sales operations | Dell | — | — |
+| President and MD of Dell India | Dell | — | — |
 
 ### 5. On the calls
 

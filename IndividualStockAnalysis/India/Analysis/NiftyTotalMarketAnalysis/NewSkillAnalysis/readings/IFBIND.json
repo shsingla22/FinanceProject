@@ -1,0 +1,720 @@
+{
+ "symbol": "IFBIND",
+ "stamp": "6fc7dbda2e0a0ae37adcf5c8a402b5ae",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:21",
+ "usage": {
+  "input": 127223,
+  "output": 15962,
+  "seconds": 126
+ },
+ "cost_usd": 0.8281320000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6072.0,
+   "sales_prev_ttm_cr": 5312.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1576.0,
+   "sales_growth_latest_quarter": 0.1503649635036497,
+   "opm_pct": 5.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 837
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854355",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749878",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106663096",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528514",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440065",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839522",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106738112",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates-Incorporation of Step-Down Subsidiary",
+    "doc_id": "106467301",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — General Updates- Incorporation of Step-Down Subsidiary",
+    "doc_id": "106467369",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Outcome of Board Meeting — IFB Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507386",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106507389",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Resignation — Resignation of M/s. Shome & Banerjee, Cost Accountants as Other of the company w.e.f. January 24, 2026.",
+    "doc_id": "106507393",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Financial results for the period ended 31-Dec-2025 in Machine Readable Form'. Financial results for the period ended 31-Dec-2025 in Machine Readable Form",
+    "doc_id": "106509928",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106527892",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Appointment — Appointment of Mr Arup Dey as Executive Director of the company w.e.f. March 28, 2026.",
+    "doc_id": "106573031",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Cessation — Cessation of Mr PANAMANNA HARIHARAN NARAYANAN as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106573040",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Appointment — Appointment of Mr Arup Das as Executive Director of the company w.e.f. March 28, 2026.",
+    "doc_id": "106573045",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Appointment — Appointment of Mr Arup Das as Executive Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106579060",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Appointment — Appointment of Mr Manoj Kumar Vijay as Independent Director of the company w.e.f. April 09, 2026.",
+    "doc_id": "106585462",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Appointment — Appointment of Mr Sandeep Joseph Abraham as Managing Director & CEO of the company w.e.f. April 09, 2026.",
+    "doc_id": "106585466",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — ''. Merger of CB Management Services Private Limited with MUFG Intime India Private Limited",
+    "doc_id": "106621946",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — IFB Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640054",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Re-constitution of Committees'.",
+    "doc_id": "106640177",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation of 50th Annual General Meeting & Book Closure for Financial Year 2025-26'.",
+    "doc_id": "106686294",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Notice convening the 50th Annual General Meeting & Annual Report for the Financial Year 2025-26'.",
+    "doc_id": "106689535",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — IFB Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729811",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Re-constitution of Committees'.",
+    "doc_id": "106729832",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — IFB Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830837",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IFB Industries sells home appliances under the IFB brand to Indian households through dealers, large retail chains and e-commerce. Its range covers front- and top-loading washing machines, microwave ovens, dishwashers, air conditioners, kitchen appliances and refrigerators, along with service and IFB Essentials consumables. It also runs an Engineering division making fine-blanked and stamped parts for two- and four-wheeler makers, plus a Steel division, a Motor division and small overseas subsidiaries in Singapore, Thailand and Switzerland. In Q2 FY27 the Home Appliances Division had revenue of ₹1,173.88 crore against standalone total income of ₹1,512.54 crore, and Engineering had ₹284.48 crore. Management says appliances are about 80% of company revenue. Engineering earns a PBDIT margin of about 15%, against about 4.3% in appliances.",
+  "new": [
+   {
+    "name": "EV four-wheeler component plant in Gujarat (battery-can project)",
+    "kind": "business_line",
+    "what": "The Engineering division has won a letter of intent (LOI) from a Tata entity, about ₹150 crore, for an EV car product. The project is called the Battery Can project and its details are covered by an NDA. Land was acquired in Gujarat and factory construction has started, with manufacturing expected from September–October 2027. This is the company's first product made only for EVs, and the company presents it as a hedge against the shift away from combustion-engine parts.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LOI and Gujarat land acquired during FY26; construction under way as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 150,
+     "capex_cr": 103,
+     "target": "EV segment – ₹150 Crores of annualized business revenue",
+     "market": null
+    },
+    "numbers_note": "The stated capex has changed across calls. The Q1 call gave about ₹110 crore, the Q3 FY26 call gave ₹200 crore for Phase 1 including land, and the latest call gives ₹103 crore spread over 2026-27 and 2027-28. The LOI value of about ₹150 crore comes from the Q1 FY27 call.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A stated annualized revenue of ₹150 crore against trailing sales of ₹6,072 crore is about 2.5%.",
+    "earnings_effect": "Not stated for this project. It sits in the Engineering division, which earns about 15% PBDIT against about 4% in appliances. It is in an investment phase until 2027, and the company plans to fund it roughly 1:1 with debt and equity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are going ahead with the project. We have got the LOI, and construction of the factory is commenced."
+     },
+     {
+      "doc": "T1",
+      "quote": "The capex in Gujarat, where we will be making products for the EV four-wheeler, has a capex of INR103 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is under construction now and expect manufacturing to commence by 2027, September, October onwards."
+     }
+    ],
+    "watch": "In August 2026 management put the project on hold over doubts about Tata's battery plans before resuming it, so the customer's commitment and the ramp-up are still unproven."
+   },
+   {
+    "name": "In-house motorcycle chain manufacturing",
+    "kind": "capacity",
+    "what": "Import restrictions under BIS rules disrupted the existing aftermarket chain-sprocket kit business, which turns over about ₹80 crore a year. In response the company is setting up its own chain manufacturing line. Equipment has been identified and leasehold land finalised, with operations expected from March 2027. Making chains in-house would also let it offer sprocket-and-chain kits to vehicle makers (OEMs), not just the aftermarket.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Decided during FY26; expected operational March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Chain Manufacturing – ₹ 200 Crores of annualized business revenue",
+     "market": "The market size of this is significant"
+    },
+    "numbers_note": "In the Q3 FY26 call the Engineering CFO said ₹150–200 crore at the start, going up to ₹500 crore by the fourth year. The latest presentation states ₹200 crore annualized.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹200 crore annualized against ₹6,072 crore of trailing sales is about 3.3%. The earlier ₹500 crore fourth-year ambition would be about 8%.",
+    "earnings_effect": "Management says it adds to both top line and bottom line. Meanwhile the aftermarket unit is losing money (PBDIT of –₹2.41 crore in Q2 FY27) because of chain supply problems.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Equipment for the upcoming chain manufacturing line has been identified and leasehold land has been finalized and expected to be operational from Mar’27."
+     },
+     {
+      "doc": "T1",
+      "quote": "This not only adds to the existing bottom line, as well as our top line will also get considerably increased from present level."
+     }
+    ],
+    "watch": "The company has never made chains before, and both OEM acceptance and plant start-up by March 2027 are unproven."
+   },
+   {
+    "name": "Advanced Electronics division",
+    "kind": "business_line",
+    "what": "This is a new engineering venture doing high-end machining for the electronics sector, starting with work for Titan. It has since added two new projects in the semiconductor and oven-pallet segments. Revenue is still very small.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Started around November 2025",
+    "numbers": {
+     "revenue_cr": 5.14,
+     "revenue_period": "H1 FY27 (Apr–Sep 2026); ₹3.3 crore in Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The run rate is about ₹13 crore a year, against ₹6,072 crore of sales. No target is stated.",
+    "earnings_effect": "In the Q3 FY26 call, start-up expenses in electronics were said to have pulled Engineering PBDIT down to 14.5%.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Advanced Electronics venture has started. We supply to Titan. We are doing work for Titan."
+     },
+     {
+      "doc": "P1",
+      "quote": "In line with the growth strategy, the division has expanded its business portfolio by onboarding two new projects in the semiconductor and oven pallet segments"
+     }
+    ],
+    "watch": "The business is tiny and depends on a few customers, with no stated revenue target."
+   },
+   {
+    "name": "BLDC motors for appliances",
+    "kind": "product",
+    "what": "The company now makes BLDC motors in-house. Washing-machine motors have been supplied since Q3 FY25, with more than 550,000 shipped so far. Air-conditioner motors started in Q3 FY26, with mass production planned for H2 FY27. Supplies are captive so far. The company is talking to an outside washing-machine maker, 12 chimney makers and 6 air-cooler makers, and the stated goal is to sell 60% outside.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Washing-machine motors from Q3 FY25; AC motors from Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on track to supply more than 150000 units in H2 FY 27; ideal mix 40% internal, 60% external",
+     "market": "the market for AC motor is 5 million or 10 million"
+    },
+    "numbers_note": "No revenue figure is given. The appliance motor business is reported inside the Home Appliances Division.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Unit targets are given but no price or revenue, so the share of sales cannot be sized.",
+    "earnings_effect": "The former Chairman set a minimum of 10% margin and said the company does not yet achieve it. Imports from China set the price to beat.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Supplies of air conditioner motors began Q3 in FY 26, and we are on track to supply more than 150000 units in H2 FY 27."
+     },
+     {
+      "doc": "P1",
+      "quote": "We are currently in discussions with 12 chimney manufacturers and 6 air cooler manufacturers on their BLDC motor requirements."
+     },
+     {
+      "doc": "T4",
+      "quote": "Ideal scenario should -- 40% should be sold internally, 60% should be sold to others."
+     }
+    ],
+    "watch": "No outside customer has yet been confirmed, and Chinese competition on price may keep margins below the 10% target."
+   },
+   {
+    "name": "Air conditioners",
+    "kind": "product",
+    "what": "Air conditioners are a newer category, made in the company's own plant with capacity of about 75,000 units a month. Market share is only about 3–3.5%, and the aspiration is 7–10%. The company is pushing higher-tonnage and hot-and-cold models. Q1 FY27 volume growth was only 6–8%, after a change in energy-rating rules.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Before FY26; still building share",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "7% to 10% is what our aspiration is (market share)",
+     "market": null
+    },
+    "numbers_note": "AC revenue is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No AC revenue or market value is stated, so the category cannot be sized against the company's sales.",
+    "earnings_effect": "Not stated. The energy-rating change cost about ₹7 crore in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Market share are too small at this point of time, and we are making some inroads, but market shares are too small."
+     },
+     {
+      "doc": "T2",
+      "quote": "But yes, 7% to 10% is what our aspiration is."
+     },
+     {
+      "doc": "T4",
+      "quote": "We must do it. If we don't do it, we should exit ACs."
+     }
+    ],
+    "watch": "The category is fragmented, and growth has trailed the industry."
+   },
+   {
+    "name": "Refrigerators via associate IFB Refrigeration",
+    "kind": "product",
+    "what": "Refrigerators are made by IFB Refrigeration Ltd, an associate in which the company holds 41.40%, and partly sold through IFB Industries' branches. The associate sold 3.83 lakh units in FY26, up 31%, and had Q2 FY27 revenue of ₹142.1 crore. That revenue is not part of the company's consolidated sales. The associate is now loss-making because of material costs, and no further capex is planned.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Before FY26",
+    "numbers": {
+     "revenue_cr": 142.1,
+     "revenue_period": "Q2 FY27 (associate's own revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": 10.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "take it to at least one-third of our business to come from frost-free",
+     "market": null
+    },
+    "numbers_note": "The revenue and growth figures are for the associate company and are not consolidated. IFB Industries books only its share of profit or loss.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The business sits largely outside consolidated sales, so it adds mainly through share of profit or loss, which cannot be sized as a share of sales.",
+    "earnings_effect": "Negative for now: the share of associate loss was ₹6.23 crore in H1 FY27, against ₹3.23 crore a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have taken INR6.23 crores in the first half against last year INR3.23 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Due to substantial increase in the material cost up to 20 % , our PBDIT became negative ."
+     },
+     {
+      "doc": "T4",
+      "quote": "Second point is, will we go as per market demand for capex to make more higher-end products or refrigerator? Answer is no."
+     }
+    ],
+    "watch": "Losses at the associate are widening, and management has frozen capex until the business becomes profitable."
+   },
+   {
+    "name": "Schmid Automotive & Appliances GmbH (Swiss tooling centre)",
+    "kind": "technology",
+    "what": "This is a wholly owned step-down subsidiary formed in Switzerland in December 2025. It designs advanced fine-blanking and stamping tools for the company's Kolkata and Bangalore plants. It also takes outside work and has received orders from a Spanish company.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Incorporated 10 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management describes the investment only as low, because it is a design unit.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is a small design company and no revenue is stated. Its main value is cost and capability for the plants.",
+    "earnings_effect": "Management says the technology transfer is helping product cost and Engineering margins under pressure from vehicle makers to cut prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This transfer of technologies from our company in Switzerland to our plants has really added mileage to our product cost, and we are benefiting out of it."
+     },
+     {
+      "doc": "T3",
+      "quote": "So they have got some orders from a Spanish company."
+     }
+    ],
+    "watch": "The benefit is described only qualitatively."
+   },
+   {
+    "name": "Commercial laundry and dishwashing equipment (3X in three years)",
+    "kind": "product",
+    "what": "This is an existing industrial business in which the company says it is number one, with about 20–25% market share. It is migrating to new platforms in 11, 15 and 30 kg machines, with a 60 kg washer under validation. It is also preparing for export, including UK-specific 130 kg machines. In Q2 FY27, laundry grew 26% and commercial dishwashers grew 31%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Existing business; three-year 3X plan stated in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The objective is to reach a 3X Revenue Growth in three years.",
+     "market": "it is about INR400 crore-INR500 crores"
+    },
+    "numbers_note": "An analyst put last year's revenue at ₹104 crore and management did not dispute it. The company itself states no revenue figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Three times about ₹104 crore is about ₹300 crore, roughly 5% of today's ₹6,072 crore of sales. The stated market is only ₹400–500 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "In Q2 FY27, Laundry Business have grown by 26% over Q2 FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "Approximately about 20%-25% is the market share."
+     }
+    ],
+    "watch": "Tripling sales would require taking most of a ₹400–500 crore domestic market, or succeeding in export."
+   },
+   {
+    "name": "Automotive blower controllers",
+    "kind": "product",
+    "what": "The Automotive Motor division has begun supplying blower controllers for climate control in passenger cars. It has also developed a similar controller for buses. Division revenue grew 49.6% in Q2 FY27, but PBDIT is still negative.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recently, as of the Q2 FY27 presentation",
+    "numbers": {
+     "revenue_cr": 48.36,
+     "revenue_period": "H1 FY27, whole Automotive Motor division",
+     "share_of_sales_pct": null,
+     "growth_pct": 49.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "target monthly turnover of ₹8 crore",
+     "market": null
+    },
+    "numbers_note": "The figures are for the whole division, not for the controllers alone. The growth figure is for Q2.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The division's target of ₹8 crore a month is about ₹96 crore a year, around 1.6% of sales, and controllers are only part of it.",
+    "earnings_effect": "Loss-making: division PBDIT was –₹1.96 crore in H1 FY27. The company is seeking price resets from customers.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We have recently begun supplying blower controllers* for passenger car climate control and we expect this new product to contribute significantly to annual revenue growth ."
+     }
+    ],
+    "watch": "The division has not yet reached positive PBDIT."
+   },
+   {
+    "name": "Steel annealing capacity expansion",
+    "kind": "capacity",
+    "what": "The Steel division commissioned an annealing furnace in May 2026. This raised annealing capacity from about 1,500–1,700 tonnes a month to 2,800 tonnes a month. About 60% of output serves IFB's own plants and the rest goes to outside customers.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "May 2026",
+    "numbers": {
+     "revenue_cr": 115.77,
+     "revenue_period": "H1 FY27, Steel division",
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Division revenue is about ₹230 crore a year at the H1 rate, and the increase from extra capacity is a fraction of that.",
+    "earnings_effect": "Thin margins: H1 PBDIT was 3.35%, down because raw-material costs could not be fully passed on.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So from a level of 1,5001,700 tons, we have moved to 2,800 tons per month."
+     }
+    ],
+    "watch": "The new process is still being stabilised and the division's margins are low."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "LOI for an EV battery-can product, to be made at the new Gujarat plant",
+    "customer": "Tata (Tata Agratas)",
+    "value_cr": 150,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "we had bagged LOI from Tata, which is about INR150-odd crores."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Engineering new order bookings in H1 FY27, of which ₹152 crore is EV-positive",
+    "customer": null,
+    "value_cr": 220,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Order bookings totalled ₹220 Crores till YTD September, 2026 with ₹17 Crores in EV - negative (ICE) parts (8 percent of total), ₹51 Crores in EV - neutral modules (23 percent of total) and ₹152 crore in EV - positive (69 percent of total)."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Engineering new order wins in FY26, against a target of ₹250 crore",
+    "customer": null,
+    "value_cr": 153,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "the actual conclusion of these orders was INR 153 crores."
+   },
+   {
+    "date": null,
+    "what": "High-end machining work for an advanced electronics customer",
+    "customer": "Titan",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "Advanced Electronics venture has started. We supply to Titan. We are doing work for Titan."
+   }
+  ],
+  "order_book": {
+   "value_cr": 220,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Against the target of ₹500 Crores of new order booking during current FY 2026 - 27, the division has achieved order bookings worth ₹220 Crores ."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "McKinsey",
+    "what": "Consulting engagement on e-commerce processes and marketing-cost optimisation",
+    "opens": "Faster e-commerce growth and leaner marketing spend",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We then brought in McKinsey for a different project, which has now really given us traction in e-com."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Alvarez & Marsal",
+    "what": "Consulting engagement on material-cost innovation and a logistics control tower",
+    "opens": "Material and logistics cost savings in appliances",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Then comes logistics cost, which we are working with A&M and the logistics tower is being built."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity inflation and a weaker rupee are raising the cost of materials in appliances",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "material cost innovation of ₹ 71 Crores was offset by ₹92 Crores of commodity increase and ₹ 49 Crores of forex."
+   },
+   {
+    "condition": "Industry price hikes on large appliances are not enough to cover higher material costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So the industry has also taken price hikes, but the price hikes from the industry has not been good enough to manage the BOM that is there."
+   },
+   {
+    "condition": "BIS restrictions are making chain imports difficult",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "In view of recent regulatory changes which is making import of chains difficult, the Division is setting up in- house chain manufacturing line to de- risk our existing Aftermarket chain sprocket operation ."
+   },
+   {
+    "condition": "Buyers are moving to higher-capacity washing machines, where IFB still lacks a 12 kg+ front loader",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "In Q2 FY 27, the Front Load market continued its shift towards higher capacity washing machines, with the segment growing by approximately 40 %"
+   },
+   {
+    "condition": "The shift to electric vehicles is changing demand for auto components",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As regards diversification, because we feel that disruption is on the cards with the advent of EVs."
+   }
+  ],
+  "summary": "IFB is mainly a mature appliance maker earning about 4–6% PBDIT, and most of what is new sits in its higher-margin Engineering division. The biggest new item is an EV four-wheeler battery-can plant in Gujarat, backed by a Tata LOI of about ₹150 crore and ₹103 crore of capex, with production expected from September–October 2027. In August management had put this project on hold over doubts about Tata's plans; the November call says it is going ahead and construction has started. A motorcycle chain plant due in March 2027 targets ₹200 crore of annual revenue, and a braking-parts line targets ₹60 crore. Together with EV, these planned lines add up to about ₹410 crore, around 7% of today's ₹6,072 crore of trailing sales. Smaller new lines are also starting: Advanced Electronics (₹5 crore in H1), BLDC motors (largely captive, more than 150,000 AC motors planned for H2) and a Swiss tooling subsidiary. In appliances, air conditioners and refrigerators remain small-share categories, and the refrigeration associate is now loss-making. These engineering additions could lift group margins, since Engineering earns about 15% PBDIT, but none has meaningful revenue yet, the EV project depends on a single customer's decision, and commodity and forex costs are currently pushing appliance margins down.",
+  "nothing_new_because": null
+ }
+}

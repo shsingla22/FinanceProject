@@ -1,0 +1,455 @@
+{
+ "symbol": "NOCIL",
+ "stamp": "14fb0722b01d1a8a5379394bce565991",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:44",
+ "usage": {
+  "input": 95687,
+  "output": 8180,
+  "seconds": 67
+ },
+ "cost_usd": 0.546348,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1476.0,
+   "sales_prev_ttm_cr": 1315.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 427.0,
+   "sales_growth_latest_quarter": 0.3302180685358256,
+   "opm_pct": 8.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1001
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106871992",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847353",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734708",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624005",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539051",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834667",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106721902",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Demise of an Independent Director '.",
+    "doc_id": "106448877",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — NOCIL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530195",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530315",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Grant of Options under Long Term Incentive Plan-2024 (Performance Restricted Stock Units (PRSUs))",
+    "doc_id": "106530379",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Intimation about revision in Company's Code of Fair Disclosure Conduct to Regulate, Monitor and Report Trading by Insiders from 11th February, 2026'.",
+    "doc_id": "106530647",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Communication to shareholders regarding certificate of Tax Deduction on dividend '.",
+    "doc_id": "106546430",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106558420",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106579229",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — NOCIL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613561",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106613600",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106641690",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Communication to Shareholders -Intimation regarding Tax Deduction on Dividend'.",
+    "doc_id": "106658651",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106687450",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — NOCIL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721826",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106722756",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Unaudited Financial Results for the Quarter ended 30th June, 2026\".",
+    "doc_id": "106724517",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — NOCIL Limited has informed the Exchange Disclosure under Regulation 30 of SEBI( Listing Obligations and Disclosure Requirements) Regulations, 2015-Intimation of Appointment of the Statutory Auditors .",
+    "doc_id": "106764764",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Grant of Options under Long Term Incentive Plan-2024 ( Performance Restricted Stock Units (PRSUs)",
+    "doc_id": "106789953",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — NOCIL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834516",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Intimation of change in Corporate Office address of the Registrar and Transfer Agent (RTA)",
+    "doc_id": "106874371",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NOCIL describes itself as India's largest maker of rubber chemicals. It sells 20+ products, mainly accelerators (which speed up vulcanisation) and antioxidants/anti-degradants (which slow rubber ageing), from plants at Dahej and Navi Mumbai. Its main customers are domestic and international tyre makers, along with non-tyre and latex users, across 40+ countries. Antioxidants are about 60% of the business, specialty products about 15%, and exports about 33% of Q1 FY27 volume (domestic 67%). Sales for the last four quarters were ₹1,476 crore. Management guides FY27 revenue towards the upper end of ₹1,400–1,600 crore, at an EBITDA margin of around 10%.",
+  "new": [
+   {
+    "name": "₹250 crore TDQ antioxidant capacity expansion at Dahej",
+    "kind": "capacity",
+    "what": "This is a brownfield expansion of the existing TDQ antioxidant at Dahej. The company says it was delivered ahead of schedule and within budget, and trial production began in April 2026. Samples have gone to customers, and the plant is waiting for approvals before it is capitalised. Management said 'hopefully' in Q3 FY27. All of the output is for merchant sale, and an analyst described the addition as roughly 20% of the company's capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Capex announced 26 March 2024; trial batches started per the 3 April 2026 filing; customer approvals pending as of the 30 October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "we should seeing it start trickling in Quarter 4, but more into going into Quarter 1 of next year is when I see the numbers coming in",
+     "market": null
+    },
+    "numbers_note": "The capex is described as ₹250 crore (P1) and as 'less than Rs.250 crores' (T4). The CFO put the amount to be depreciated at about ₹220 crore (T1). The roughly 20% capacity figure comes from analysts' questions; management confirmed only that the output is merchant sales. Existing capacity is 115,000 MTA at about 70% utilisation (F007).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "If the plant reaches full use, adding roughly 20% to capacity, all of it merchant sales, could add a share of sales in the 10–25% band against today's ₹1,476 crore. That assumes TDQ realisations hold without anti-dumping protection. Management expects only a trickle in Q4 FY27 and a ramp from FY28.",
+    "earnings_effect": "Depreciation rises by about ₹1 crore a month (about ₹3 crore a quarter) once the plant is capitalised. Management expects better operating leverage from the extra Dahej production. No margin figure for TDQ is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our brownfield TDQ expansion at Dahej is progressing towards customer approvals, which we expect over the coming months."
+     },
+     {
+      "doc": "T1",
+      "quote": "The annual depreciation charge, which is typically on Rs.220 crores, may be about Rs.1 crore a month or Rs.3 crores per quarter."
+     },
+     {
+      "doc": "P1",
+      "quote": "The ₹250 Crore TDQ brownfield expansion at Dahej, delivered ahead of schedule and within budget, shows its execution strength."
+     }
+    ],
+    "watch": "The government did not approve anti-dumping duty on TDQ, and analysts note rising antioxidant imports and falling realisations, so filling the new capacity at profitable prices is unproven."
+   },
+   {
+    "name": "₹130 crore integrated specialty rubber chemicals project at Dahej",
+    "kind": "capacity",
+    "what": "In March 2026 the Board approved about ₹130 crore for a brownfield, integrated facility at Dahej. It covers some of the company's peak-utilisation specialty rubber chemicals and includes backward integration into their intermediates. Completion is targeted by H1 FY28, funded largely from internal accruals. Management says the project should lift specialty products from about 15% of the mix towards 20%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 16 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "completion targeted by H1FY28; specialty share 'we should be able to go to 20% is what our expectation is'",
+     "market": null
+    },
+    "numbers_note": "The 15% is management's stated current specialty share of the mix (T4). The CFO said the ₹130 crore will be spent over H2 FY27 and H1 FY28.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management said specialty is about 15% today and could reach 20% (T4), or 'at least another 5% to 10%' (T3). That puts the incremental contribution at roughly 5–10% of sales.",
+    "earnings_effect": "Not stated as a margin figure. Management describes specialty as higher value and says the project is funded largely from internal accruals.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "has accorded approval for incurring Capital Expenditure of approximately INR 130 Cr towards capacity expansion ( Rubber chemical along with proportionate intermediate ) at the Dahej Plant ."
+     },
+     {
+      "doc": "T4",
+      "quote": "We would be at about 15%. And I think with this, we should be able to go to 20% is what our expectation is."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, I would expect at least another 5% to 10%, we should see an additional."
+     }
+    ],
+    "watch": "Nothing has been built or sold yet, completion is more than six months away, and management has not disclosed the capacity added."
+   },
+   {
+    "name": "New-generation products in the pipeline",
+    "kind": "product",
+    "what": "The company has a couple of new products in development. One has had a soft launch through trials with customers and is ramping up slowly. Management expects these products eventually to add at least 10–12% to current volumes, with the pickup mainly in FY28 and FY29 once customer approvals come in.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Soft launch referred to on the February 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY '27 will start be on the slower side, but I expect that from FY 28 and FY 29, it should pick up speed.",
+     "market": null
+    },
+    "numbers_note": "The target is stated as volume, not value.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects these products to add at least 10–12% to current volumes by about FY28–FY29. If realisations are similar to the rest of the portfolio, that is roughly a 10% share of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "One of them, we have done a bit of a soft launch largely with trials with customers, and it's taking a slow ramp-up speed."
+     },
+     {
+      "doc": "T5",
+      "quote": "Eventually, surely, we expect these products should give us at least about 10% to 12% compared to current volumes, at least."
+     },
+     {
+      "doc": "T4",
+      "quote": "FY '27, it will still be in a pickup mode; might not make a significant impact on the overall volumes"
+     }
+    ],
+    "watch": "The products are not named, and the ramp depends on slow customer approvals; management has repeatedly said the near-term contribution will not be significant."
+   },
+   {
+    "name": "Alternative to 6PPD antioxidant",
+    "kind": "technology",
+    "what": "Regulators, starting in California, are examining the aquatic toxicity of 6PPD, which management calls the largest-volume rubber chemical. The industry is searching for a replacement. NOCIL says it is in advanced stages of developing an alternative, with dedicated teams.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed on the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or timing for the alternative. Management says any shift is 'still some time away'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So there are discussions and all players are looking to find an alternative, including us, and we are working on it."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are also in advanced stages, and we have got full teams dedicated working on this."
+     }
+    ],
+    "watch": "Rival alternatives are already in trials, and the regulatory timing is uncertain, so this could defend NOCIL's antioxidant business or threaten it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Anti-dumping duty imposed on sulphenamide accelerators (CBS and NS) from 20 June 2026. Management says it is only a small part of the portfolio and its benefit cannot be quantified.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the Central Government has approved the imposition of anti-dumping duty on Sulphonamides, covering both CBS and NS on 20th June 2026."
+   },
+   {
+    "condition": "Anti-dumping duty recommended for PILFLEX-13 was not notified by the government, and duty on TDQ was also not approved. That leaves the largest antioxidant products exposed to imports.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "PILFLEX-13, antidumping duty recommendation unfortunately could not be notified or did not get accepted by the Central government."
+   },
+   {
+    "condition": "Fuel, raw material and freight costs have risen with Middle East tensions. Selling prices were raised to cover input costs, but conversion costs went up.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So it's a combination of the fact that we have had significant increase in fuel costs, which have played out a role, both in terms of coal as well as gas."
+   },
+   {
+    "condition": "Domestic tyre demand has been lifted by GST 2.0, although management warns that a weaker monsoon and inflation could weigh on demand in the near term.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Domestic tire demand continued to benefit from the consumption tailwinds following GST 2.0."
+   },
+   {
+    "condition": "Low-priced imports, largely Chinese and partly routed through FTA countries, continue to pressure prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The quarter's performance also reflects the continued competitive pressures in the market, including the impact of import dumping."
+   }
+  ],
+  "summary": "NOCIL remains a rubber chemicals maker selling to tyre makers. What is new is mainly capacity, plus new industry conditions. The ₹250 crore TDQ antioxidant expansion at Dahej is built but not yet commercial: customer approvals are pending, a trickle of sales is expected in Q4 FY27, and the ramp comes in FY28. If fully used, it could add something like 10–25% to sales, but TDQ has no anti-dumping protection. A further ₹130 crore integrated specialty project, due by H1 FY28, is expected to lift specialty products from about 15% to about 20% of the mix. New-generation products, still in soft launch, are guided to add at least 10–12% to volumes by FY28–FY29. On earnings, the only stated figures are about ₹12 crore a year of extra depreciation once TDQ is capitalised and FY27 EBITDA margin guidance of around 10%, up from 7.7% in FY26; management also expects operating leverage. The anti-dumping duty on sulphenamides helps at the margin, but the rejected PILFLEX-13 duty, rising fuel and freight costs, and import dumping work against it. None of the new capacity or products has yet been shown in revenue, and no orders, order book or partnerships are disclosed. Management is also exploring acquisitions, but no step has been taken.",
+  "nothing_new_because": null
+ }
+}

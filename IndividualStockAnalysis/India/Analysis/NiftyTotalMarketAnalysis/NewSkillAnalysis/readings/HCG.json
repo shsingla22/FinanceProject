@@ -1,0 +1,759 @@
+{
+ "symbol": "HCG",
+ "stamp": "95c33f6520f78f49a5c7e1daf58d87d5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:34",
+ "usage": {
+  "input": 132051,
+  "output": 12175,
+  "seconds": 98
+ },
+ "cost_usd": 0.771704,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2712.3,
+   "sales_prev_ttm_cr": 2403.74,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 731.8,
+   "sales_growth_latest_quarter": 0.13132874700471509,
+   "opm_pct": 18.23,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 572
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853434",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734961",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641248",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534941",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106466301",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848833",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729843",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on November 12, 2025.",
+    "doc_id": "106439829",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Healthcare Global Enterprises Limited has submitted to the Exchange, the financial results for the quarter and six months ended September 30, 2025.",
+    "doc_id": "106439898",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — Appointment of Mr. Manu Sharma Das as the Chief Marketing Officer of the Company (Senior Management Personnel) who shall join on or before December 20, 2025.",
+    "doc_id": "106440042",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — acquisition of up to 10% equity stake in Cancer Care Kenya Limited, step-down subsidiary of the Company in Kenya.",
+    "doc_id": "106440151",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — investment in three (03) Wholly Owned Subsidiaries by the Company.",
+    "doc_id": "106440318",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025 with respect to Q2 & H1FY26 Financial & Business Update.",
+    "doc_id": "106440562",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — This is to inform you that the Board of Directors of the Company, at its meeting held on November 12, 2025, considered and approved the Unaudited Financial Results (Standalone and Consolidated) for the quarter and six months ended September 30, 2025 ( Unaudited Financial Results ). The said results were duly submitted to the stock exchanges on the same day.For ease of reference and enhanced clarit",
+    "doc_id": "106441889",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — Appointment of interim Chief Financial Officer and Key Managerial Personnel of the Company. Pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that, based on the recommendation of the Audit Committee and the Nomination and Remuneration Committee, the Board of Directors of the Company, at its meeting hel",
+    "doc_id": "106458192",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Healthcare Global Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522362",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106522380",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — the appointment of Mr. Pankaj Gautam as the Chief Information Officer of the Company.",
+    "doc_id": "106522484",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — the appointment of Dr. Naveen R Nagar as Head - Clinical Strategy of the Company.",
+    "doc_id": "106522485",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, on the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106524616",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 17, 2026.",
+    "doc_id": "106538378",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Rights Issue — Outcome of Board Meeting held on February 17, 2026 with respect to the approval received from the board of directors of the Company ( Board ), for the issuance of fully paid-up equity shares of the Company of face value of &#8377;10 each (the Equity Shares ) for an amount not exceeding &#8377; 42,500 Lakhs (Rupees Forty Two Thousand and Five Hundred Lakhs) by way of a rights issue to the eligible ",
+    "doc_id": "106538383",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Rights Issue — Healthcare Global Enterprises Limited has informed the Exchange that Board of Directors at its meeting held on February 24, 2026, has decided to issue equity shares on rights basis in the ratio of 1: 17 (1 Rights Equity Share for every 17 fully paid-up equity shares), to eligible equity shareholders, held as on the Record Date being March 02, 2026 at an Issue Price of Rs. 512 per share.",
+    "doc_id": "106543786",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Rights Issue — Healthcare Global Enterprises Limited has informed the Exchange that Board of Directors at its meeting held on February 24, 2026, has decided to issue equity shares on rights basis in the ratio of 1: 17 (1 Rights Equity Share for every 17 fully paid-up equity shares), to eligible equity shareholders, held as on the Record Date being March 02, 2026 at an Issue Price of Rs. 512 per share.",
+    "doc_id": "106543789",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — the Letter of Offer dated February 24, 2026 for Rights Issue of fully paid-up equity shares",
+    "doc_id": "106544039",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Healthcare Global Enterprises Limited has informed the Exchange that Healthcare Global (Tanzania) Private Limited ( HCG Tanzania ), a non-operating wholly owned indirect subsidiary of the Company, incorporated in Tanzania, has been wound up with effect from March 02, 2026",
+    "doc_id": "106570089",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Rights Issue — This is in continuation to the meetings of the Board of Directors ( Board ) of HealthCare Global Enterprises Limited ( Company ) held on February 17, 2026, approving the offer and issue of equity shares of the Company ( Equity Shares ) on a rights basis to eligible equity shareholders of the Company ( Issue ) and our intimation dated February 24, 2026, regarding the outcome of the meeting of the B",
+    "doc_id": "106572529",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Amendment(s) — Intimation regarding the execution of the (i) Second Amendment Agreement to the Share Purchase Agreement entered into for the acquisition of shares of Vizag Hospital and Cancer Research Centre Private Limited (Vizag Hospital) by HealthCare Global Enterprises Limited (the Company) from the Selling Shareholders and (ii) Second Amendment Agreement to the Shareholders Agreement by and between HealthCa",
+    "doc_id": "106573399",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Outcome of Board Meeting — Intimation regarding approval for investments in (i) HCG NCHRI Oncology LLP, wholly owned subsidiary for up to Rs. 98 Crore and (ii) Vizag Hospital and Cancer Research Centre Pvt Ltd (Vizag Hospital), a subsidiary of the Company for up to Rs. 155.66 crore for the acquisition of additional stake of 34% in the equity share capital of Vizag Hospital, directly from the selling shareholders..",
+    "doc_id": "106574215",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — completion of acquisition of additional 34% shares of Vizag Hospital and Cancer Research Centre Private Limited (Vizag Hospital). With this acquisition, the Company holds 85% equity share capital of Vizag Hospital.",
+    "doc_id": "106588725",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"HealthCare Global Enterprises Limited (HCG), India s largest dedicated cancer hospital network, today announced the launch of its new comprehensive cancer hospital in Byatarayanapura (Hebbal), strengthening access to advanced oncology care in North Bengaluru.\".",
+    "doc_id": "106629185",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Capacity addition — launch of its new comprehensive cancer hospital in Hebbal with up to 132 beds, strengthening access to advanced oncology care in North Bengaluru.",
+    "doc_id": "106629221",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — This is to inform that the Board of Directors of the Company at its meeting held on May 19, 2026, has, inter alia, considered and approved the Audited Financial Results of the Company (Standalone and Consolidated), Cash Flow Statement, Statement of Assets and Liabilities together with the Audit Report thereon for the quarter and year ended March 31, 2026.",
+    "doc_id": "106630469",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — The Board of Directors of the Company has, at their meeting held today, i.e., May 19, 2026, approved the divestment by way of sale of HealthCare Global Enterprises Limited s ( the Company ) entire equity shareholding in BACC Health Care Private Limited ( BACC ) to Inviga Healthcare Fund I and its nominee ( Buyer ), for a consideration of INR 37,64,44,788 (Indian Rupees Thirty Seven Crores Sixty Fo",
+    "doc_id": "106630574",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Re-appointment of Mr Rajiv Maliwal as Non- Executive Independent Director of the company for a period of 5 years w.e.f. May 25, 2026 .",
+    "doc_id": "106630584",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mr Sanjeev Kumar as Chief Financial Officer and KMP of the company w.e.f. May 25, 2026.",
+    "doc_id": "106630585",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mr Ravi Gothwal as AVP Investor Relations, designated as Senior Management Personnel of the company w.e.f. May 19, 2026.",
+    "doc_id": "106630586",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mr Vijay S. Shanbhag as Internal Auditor of the company w.e.f. May 30, 2026.",
+    "doc_id": "106630587",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled Press release on Annual Financial Results (Standalone and Consolidated) of the Company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106630666",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Memorandum of Understanding/Agreements — HealthCare Global Enterprises Limited (the Company) has entered into a Share Purchase Agreement (SPA) dated May 19, 2026, with BACC Health Care Private Limited (BACC) and Inviga Healthcare Fund I (Buyer) in relation to the divestment by way of sale of the Company s entire equity shareholding in BACC to the Buyer and its nominee, for a consideration of INR 37,64,44,788 (Indian Rupees Thirty Seven C",
+    "doc_id": "106630675",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Cessation — Resignation of Interim CFO: Pursuant to the approval accorded by the Board of Directors at its meeting held on May 19, 2026, for the appointment of Mr. Sanjeev Kumar as the Chief Financial Officer and Key Managerial Personnel of the Company, and consequent upon his assumption of office with effect from May 25, 2026, Dr. Manish Mattoo, Executive Director and Chief Executive Officer of the Company, ",
+    "doc_id": "106639640",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106639659",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Action(s) initiated or orders passed — Healthcare Global Enterprises Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI Listing Regulations read with sub-para 20 of Para A of Part A of Schedule III thereof, the Directorate General of Health Services, Central Drugs Standard Control Organization (Ethics Committee Division) has issued an order dated 12 June 2026 (received on 16 June 2026) addressed to the HCG Cen",
+    "doc_id": "106666221",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Healthcare Global Enterprises Limited has informed the Exchange that further to the intimation dated May 19, 2026, with respect to the approval of the Board of Directors of Company granted on May 19, 2026, for the execution of the Share Purchase Agreement (SPA) dated 19 May 2026 with BACC Health Care Private Limited (BACC) and Inviga Healthcare Fund I and its nominee (Buyer) in relation to the sal",
+    "doc_id": "106680207",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Memorandum of Understanding/Agreements — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we would like to inform that HCG Manavata Oncology LLP ( LLP ), a subsidiary LLP of Healthcare Global Enterprises Limited ( Company ) has entered into an agreement to acquire 26% equity stake in Epic Vighnaharta Renewable Energy Private Limited ( EVRE ) through su",
+    "doc_id": "106724985",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Healthcare Global Enterprises Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106729526",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — board approval for further investment of up to INR 16 Crore in HCG Rajkot Hospitals LLP, a wholly owned subsidiary of the Company.",
+    "doc_id": "106729693",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Appointment — re-appointment of M/s. Rao Murthy & Associates, Cost Accountants as Cost Auditor of the company for FY 2026-27.",
+    "doc_id": "106729772",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106729850",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Report' for FY 2026.",
+    "doc_id": "106758714",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Letter to Members of the Company containing weblink and path of Integrated Annual Report for the Financial Year 2025-26.",
+    "doc_id": "106760391",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — Healthcare Global Enterprises Limited has informed that Healthcare Global (Kenya) Private Limited ( HCG Kenya ), a step-down subsidiary of Healthcare Global Enterprises Limited ( Company ), has today, i.e., October 05, 2026, entered into a Share Purchase Agreement ( SPA ) with Meditec Systems Limited ( Meditec ) for acquisition of 10 (Ten) ordinary shares of Advanced Molecular Imaging Limited ( AM",
+    "doc_id": "106807434",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Healthcare Global Enterprises Limited has submitted to the Exchange, Unaudited Financial Results of the Company (Standalone and Consolidated), for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106848713",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026 on the unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106848841",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — change in website address of HealthCare Global Enterprises Limited",
+    "doc_id": "106869545",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HealthCare Global Enterprises (HCG) runs a chain of cancer-only hospitals: 26 hospitals across India and one in Kenya, with about 2,880 operational beds and 40 LINAC radiation machines. It treats cancer patients through medical, radiation and surgical oncology, diagnostics and supportive care. Patients pay in cash or through insurers and corporates; this non-institutional business is 69% of revenue, and government schemes make up the rest. In Q2 FY27 the South cluster was 40% of revenue (₹294 crore), the West 43% (₹315 crore), the East 11–13% (₹93 crore) and Kenya ₹30 crore. The company sold its fertility business (Milann) in June 2026 and now reports only oncology.",
+  "new": [
+   {
+    "name": "North Bengaluru (Hebbal) cancer hospital with MR-LINAC",
+    "kind": "capacity",
+    "what": "HCG opened a new greenfield comprehensive cancer hospital at Hebbal in North Bengaluru in May 2026, with up to 132 beds (56 operational at launch). In July 2026 it commissioned an MR-LINAC, an adaptive radiation therapy system, which it uses on a pay-per-use basis. The hospital is still loss-making while it ramps up. Management says it also lifts the flagship KR Road hospital, which is now growing above 20% against 16–17% before.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Operations began in May 2026; the MR-LINAC was commissioned in July 2026.",
+    "numbers": {
+     "revenue_cr": 9.9,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026); ₹6.7 crore in Q1 FY27; ₹16.6 crore in H1 FY27",
+     "share_of_sales_pct": 1.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Monthly EBITDA breakeven by Q4 FY27; optimal utilisation of 60%-65% between the third and fourth year of operation",
+     "market": null
+    },
+    "numbers_note": "Revenue was INR 99 Mn in Q2 FY27 and INR 67 Mn in Q1 FY27. The 1.4% share is ₹9.9 crore divided by Q2 revenue of ₹732 crore. EBITDA losses were INR 70 Mn (₹7.0 crore) in Q1 and INR 61 Mn (₹6.1 crore) in Q2, a total of ₹13.1 crore in H1.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At the Q2 run-rate the hospital earns about ₹40 crore a year, roughly 1.5% of ₹2,712 crore trailing sales. Its 132-bed capacity is about 4.6% of the 2,880 operational beds, and it is targeted to reach 60–65% utilisation by year three to four. That puts it in the 2–5% band.",
+    "earnings_effect": "It is in its investment phase and is currently a drag on EBITDA: a loss of ₹7.5 crore in Q1 and about ₹6 crore in Q2. Management targets monthly EBITDA breakeven in Q4 FY27 and counts the shrinking loss as a lever for margin expansion.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "the Company, has today launched its new comprehensive cancer hospital in Hebbal with up to 132 beds, strengthening access to advanced oncology care in North Bengaluru"
+     },
+     {
+      "doc": "T1",
+      "quote": "In Q1, we had a loss of INR 7.5 crore for the quarter. In Q2, it has come down to about INR 6 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "As stated earlier also, we are on track to hit monthly EBITDA\nbreakeven by end of Q4 of this financial year."
+     }
+    ],
+    "watch": "Breakeven depends on doctor practices building up and insurance empanelments completing as planned, and the loss shrank only modestly from Q1 to Q2."
+   },
+   {
+    "name": "High-complexity oncology programmes (robotic surgery, CAR-T, theranostics, advanced radiation)",
+    "kind": "technology",
+    "what": "HCG is adding high-end treatments across its network to lift revenue per patient:\n- new surgical robots (12 now) and robotic breast, spine and transoral surgery;\n- its first CAR-T cell therapy at Ahmedabad;\n- a 1,212-gene liquid biopsy panel and new nuclear medicine tracers.\nRobotic surgeries rose 37% year on year in Q2. These treatments drove a 14% rise in revenue per patient in the South cluster.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over FY26 and FY27; several first procedures took place in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 37,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ARPP growth \"at least ahead of inflation\"",
+     "market": null
+    },
+    "numbers_note": "The 37% growth refers to the number of robotic surgeries, not revenue. No revenue figure is given for these programmes.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for these programmes. They show up only in revenue per patient: +7% for the group and +14% in the South in Q2 FY27.",
+    "earnings_effect": "Management presents these treatments, together with a better payor mix, as the main drivers of margin expansion toward 21–22% EBITDA within about two years and 24–25% over four to five years. It gives no separate margin for them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This included a 37% year-on-year increase in robotic surgeries, alongside growing adoption of other advanced therapies and surgical procedures across our network."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the clinical front, key milestones included the first CAR T-cell therapy at HCG Ahmedabad, the introduction of a robotic breast surgical system at KR Road, Bengaluru, robotic spine surgery at HCG Rajkot, and transoral robotic surgery at HCG Vadodara."
+     }
+    ],
+    "watch": "Their contribution cannot be measured from the documents, and the new trade-margin cap on cancer drugs may offset gains in revenue per patient."
+   },
+   {
+    "name": "Medical value travel and Kenya (international business)",
+    "kind": "geography",
+    "what": "Revenue from foreign patients treated in India (medical value travel) and from the Kenya hospital is growing fast after HCG hired a head of international sales. The Kenya unit added a LINAC and 13 beds. Medical value travel exports also count toward HCG's import-duty export obligations (EPCG). Because of shortfalls on those obligations, the company took a ₹11.6 crore provision.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing business; the renewed push began in FY26, with an international sales head hired in 2025.",
+    "numbers": {
+     "revenue_cr": 30.2,
+     "revenue_period": "Kenya, Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 54,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Medical value travel to rise from about 3.5% of revenue to about 7% in the next four years (T4); expected at 4%-5% in FY27 (T1)",
+     "market": "Oncology is about 25%-30% of India's overall medical value travel (T4)"
+    },
+    "numbers_note": "Kenya revenue was INR 302 Mn in Q2 FY27, up about 54%. Medical value travel was about 3% of revenue in FY26 and is expected at 4–5% in FY27, growing about 25%.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets medical value travel at about 7% of revenue in four years, up from 4–5% this year. Kenya adds about ₹120 crore a year at the Q2 run-rate, about 4% of sales.",
+    "earnings_effect": "No margin is stated. The shortfall on export obligations caused a one-time EPCG provision of ₹11.6 crore, which is not a cash outflow so far.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MVT as a business is growing at 25% for us. Prior year, it was about 3%. This year, it will be anywhere between 4% - 5% of the overall."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our international Kenya operations, the revenue stood at INR 302 million, registering approximately 54% year-on-year growth during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "Currently, it is about 3.5%, Rajat, and our endeavour is to take it to about 7% in the next four years."
+     }
+    ],
+    "watch": "Unrest in the Middle East and Bangladesh has already cut international patient flows below plan."
+   },
+   {
+    "name": "1,000-bed expansion programme to FY30 (brownfield plus Whitefield and Maharashtra greenfields)",
+    "kind": "capacity",
+    "what": "HCG plans to grow operational beds from 2,734 (March 2026) to about 3,680 by FY30. About 60% of the new beds come from brownfield additions at existing centres, such as Cuttack (75 beds) and Vizag (50 beds). The rest come from new greenfield hospitals in Whitefield (Bengaluru) and Maharashtra. It added 146 beds in H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced at the December 2025 investor meet; 146 beds were operationalised in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 550,
+     "target": "1,000 beds by FY30; the first greenfield (Whitefield) to open around the end of FY28 and the Maharashtra one the year after",
+     "market": null
+    },
+    "numbers_note": "Bed capex is about INR 1,500 Mn in FY27, INR 3,000 Mn in FY28–FY29 and INR 1,000 Mn in FY30, a total of about ₹550 crore excluding maintenance capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says newer centres will provide 20–25% of growth, and existing hospitals 75–80%. With mid-teens growth on ₹2,712 crore, the three-year increment is about ₹1,400 crore. A fifth to a quarter of that is roughly ₹280–350 crore, or about 7–9% of sales.",
+    "earnings_effect": "Brownfield beds cost about ₹45 lakh each and ramp up faster. Greenfield hospitals go through start-up losses, as North Bengaluru shows.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Bed Addition: 1,000 beds by FY30, led by 60%\nbrownfield expansion"
+     },
+     {
+      "doc": "T2",
+      "quote": "One of them is in our South cluster in Whitefield. The other one is in Maharashtra in our West cluster."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think for the next couple of years, our existing hospitals with expansion within them will deliver at least 75% to 80% of our growth and the rest will come from newer centers."
+     }
+    ],
+    "watch": "The greenfield sites are not yet finalised; management said it will share details later."
+   },
+   {
+    "name": "Day-care cancer centres",
+    "kind": "business_line",
+    "what": "HCG plans to grow its asset-light day-care centres from five to 13–15 over 24 months. They are meant to reach more affluent local markets and feed patients into its main hospitals. No progress update was given in later calls.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "adding about 8 to 10 Day-Care centers over the next 24 months",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capex figure for the day-care centres.",
+    "earnings_effect": "Management describes them as needing only marginal capex; no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are doubling our Day-Care centers. Currently we have five, we are adding about 8 to 10 Day-Care centers over the next 24 months across multiple markets."
+     }
+    ],
+    "watch": "There is no evidence of execution after the May 2026 statement."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-13",
+    "kind": "acquisition",
+    "with": "Selling shareholders of Vizag Hospital and Cancer Research Centre",
+    "what": "Bought a further 34% of the Vizag hospital, taking HCG's holding from 51% to 85%",
+    "opens": "A larger share of profits from a market where HCG says it holds about 50% market share; paid out of rights issue proceeds",
+    "value_cr": 154.5,
+    "doc": "F023",
+    "quote": "the Company has completed acquisition of additional 1,93,441 equity shares representing 34% equity share capital of Vizag Hospital from the Selling Shareholders for a total aggregate purchase consideration of INR 154,50,17,135.82"
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "acquisition",
+    "with": "Meditec Systems Limited (seller); Advanced Molecular Imaging Limited (target)",
+    "what": "HCG Kenya agreed to buy shares of Advanced Molecular Imaging Limited",
+    "opens": "Not stated in the filing text provided; the target's name suggests molecular imaging in Kenya",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "entered into a Share Purchase Agreement ( SPA ) with Meditec Systems Limited ( Meditec ) for acquisition of 10 (Ten) ordinary shares of Advanced Molecular Imaging Limited"
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "acquisition",
+    "with": "Cancer Care Kenya Limited (step-down subsidiary)",
+    "what": "Board approved buying up to 10% more of the Kenya subsidiary and guaranteeing its loans for expansion",
+    "opens": "Funding for capacity expansion in Kenya",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "acquisition of up to 10% equity stake in Cancer Care Kenya Limited, step-down subsidiary of the Company in Kenya."
+   },
+   {
+    "date": "2026-08-04",
+    "kind": "acquisition",
+    "with": "Epic Vighnaharta Renewable Energy Private Limited",
+    "what": "Subsidiary HCG Manavata Oncology LLP agreed to take a 26% stake for ₹38 lakh",
+    "opens": "Not stated; the counterparty is a renewable energy company",
+    "value_cr": 0.38,
+    "doc": "F038",
+    "quote": "has entered into an agreement to acquire 26% equity stake in Epic Vighnaharta Renewable Energy Private Limited"
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "technology_tie_up",
+    "with": "MR-LINAC supplier (F025 names it the Elekta Unity MR-Linac)",
+    "what": "HCG uses the MR-LINAC at North Bengaluru on a pay-per-use basis rather than owning it",
+    "opens": "Access to advanced adaptive radiation technology without upfront capex",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So, Anubhav, MR-Linac is on a pay-per-use basis to create an asset-light model for us."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A trade-margin cap of 30% on non-scheduled anti-cancer drugs, effective November 2026, now covers most of the cancer drugs HCG uses.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Based on our assessment on an absolute basis, we estimate a mid-to-high single-digit percentage impact to EBITDA on an annualized basis."
+   },
+   {
+    "condition": "Government pricing changes (CGHS revision and price capping) led HCG to stop using some high-value, low-margin chemotherapy drugs, which cut revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So the impact in Q1 has been about 1.5% on our top line."
+   },
+   {
+    "condition": "The Karnataka Wage Act 2026 raised employee costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "incremental employee cost amounting to approximately INR 60 million on account of revision in Karnataka Wage Act 2026."
+   },
+   {
+    "condition": "Rising cancer incidence and a shortage of treatment capacity are driving demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T5",
+    "quote": "And we can see cancer is a fast-growing speciality in this country, probably the fastest, growing at a 13% to 14% growth per annum, out of which 9% to 10% is driven by volume alone"
+   },
+   {
+    "condition": "Geopolitical unrest in the Middle East and Bangladesh has disrupted the flow of international patients.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Because of the disturbance in Middle East and Bangladesh, which has been prevailing for a while, that’s really impacted our projections versus the actual numbers"
+   }
+  ],
+  "summary": "HCG is an established cancer hospital chain. What is new is mostly more capacity and more complex treatment, not a new business.\n\n- **North Bengaluru hospital:** the clearest new item, opened in May 2026 with India's most advanced MR-LINAC. It earned ₹9.9 crore in Q2 FY27, about 1.4% of sales, and still loses about ₹6 crore a quarter. Breakeven is targeted for Q4 FY27.\n- **Complex treatments:** robotic surgery (up 37%), CAR-T and precision diagnostics are lifting revenue per patient. They are not sized separately.\n- **International business:** medical value travel is 4–5% of revenue with a 7% target, and Kenya grew 54%.\n- **Bed expansion:** about 1,000 beds by FY30 (around ₹550 crore of bed capex) could add roughly 5–10% to sales within three years, based on management's split of where growth comes from.\n\nThe biggest change in the latest call (T1) is a new headwind: the 30% trade-margin cap on cancer drugs, effective November 2026. Management expects a mid-to-high single-digit annualised hit to EBITDA but no material impact from FY28. Still unproven: how fast North Bengaluru breaks even, whether the drug-price impact fades as promised, and whether the greenfield hospitals will be built on time.",
+  "nothing_new_because": null
+ }
+}

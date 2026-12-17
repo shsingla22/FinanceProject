@@ -162,7 +162,7 @@ From the documents:
 - *call of 11 Sep 2026* — “You must have heard in the news yesterday also, there was a big statement from the Defense Minister regarding the huge investment that is going into the defense, and 98% purchase has to be done from the local industries in India.”
 - *call of 11 Sep 2026* — “Our customers have shown us visibility till 2035 for their orders of the thermal power sector, and we are very, very confident about the products that we're making.”
 
-**Across the industry** (Iron & Steel Products): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel Products): of the 29 other companies read, 97% have a condition working for them that is at least moderate.
 
 ## Management
 

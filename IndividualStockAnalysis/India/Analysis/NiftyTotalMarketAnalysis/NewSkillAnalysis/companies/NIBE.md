@@ -199,7 +199,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Several new companies are entering the market, and existing rivals in adjacent product categories are also increasing their offering.”
 - *filing of 16 Jun 2026* — “confirms that it meets all requirements and specifications given in Army Purchase Order for supply of Suryastra Rocket Launcher Systems”
 
-**Across the industry** (Aerospace & Defense): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Aerospace & Defense): of the 21 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

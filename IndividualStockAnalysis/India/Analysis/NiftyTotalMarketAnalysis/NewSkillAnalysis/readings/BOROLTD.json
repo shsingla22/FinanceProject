@@ -1,0 +1,624 @@
+{
+ "symbol": "BOROLTD",
+ "stamp": "a8fe8a3d60eb876df4cfa5c5966b61db",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:05:49",
+ "usage": {
+  "input": 120994,
+  "output": 11578,
+  "seconds": 95
+ },
+ "cost_usd": 0.715536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1251.0,
+   "sales_prev_ttm_cr": 1185.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 370.0,
+   "sales_growth_latest_quarter": 0.07558139534883712,
+   "opm_pct": 19.0,
+   "industry": "Houseware",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 999
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851695",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106756901",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106756253",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106646057",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533210",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839107",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-19",
+    "title": "Investor presentation",
+    "doc_id": "106749385",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Resignation — Resignation of Mr. Balesh Talapady as the Senior Management Personnel of the company w.e.f. December 02, 2025.",
+    "doc_id": "106459874",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Change in Management — change in Management - Appointment of Company Secretary and Compliance Officer (in the Interim capacity).",
+    "doc_id": "106476364",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Appointment — Appointment of Mr. Bhaunik Shah as Company Secretary & Compliance Officer of the company (in the Interim capacity) w.e.f. December 24, 2025.",
+    "doc_id": "106476367",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521410",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Borosil Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521423",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Capacity addition — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106553675",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Disruption of Operations — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106554851",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( the Listing Regulations )'.",
+    "doc_id": "106579255",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Intimation for 100-Days Campaign Saksham Niveshak '.",
+    "doc_id": "106592440",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Borosil Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630360",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — appointment of Mr Bhaunik Shah as Company Secretary & Compliance Officer of the company transitioning from his interim role with effect from May 19, 2026.",
+    "doc_id": "106630399",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106632424",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106683335",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Change in Management — change in Management - Appointment of Senior Management Personnel",
+    "doc_id": "106695527",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Senior Management Personnel",
+    "doc_id": "106719821",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719844",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Borosil Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) for the Quarter ended June 30, 2026.",
+    "doc_id": "106744759",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation — Resignation of Mr Bhaunik Shah as Company Secretary & Compliance Officer of the company w.e.f. August 14, 2026.",
+    "doc_id": "106744865",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr. Pradeep Joshi as Company Secretary & Compliance Officer of the Company w.e.f. August 15, 2026.",
+    "doc_id": "106744898",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Management — Change in Management - Appointment of Senior Management Personnel",
+    "doc_id": "106744935",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106744947",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — 16th Annual General Meeting",
+    "doc_id": "106760154",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — Business Responsibility and Sustainability Report for FY 2025-26.",
+    "doc_id": "106762365",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Web Link of the Annual Report for the FY 2025-26 to non email cases",
+    "doc_id": "106762429",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Disclosure under Regulation 30 of the Listing Regulations'.",
+    "doc_id": "106787483",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106790124",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI Listing Regulations - Final Findings of DGTR recommending imposition of anti-dumping duty on imports of Borosilicate Table and Kitchen Glassware from China PR'.",
+    "doc_id": "106794950",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Borosil Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) for the Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106834621",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Borosil Limited sells consumer kitchen, dining and storage products in India and abroad through general trade, modern trade, e-commerce, quick commerce, B2B, defence canteens (CSD/CPC) and exports, and says its products are in over 24,000 retail outlets. It reports three categories. Larah Opalware (dinnerware) had ₹411.9 crore of FY26 sales, about 35% of category sales. Glassware (borosilicate microwavable ware, lunch boxes, storage, tumblers) had ₹295.5 crore, about 25%. Non-glassware (small appliances, insulated Hydra bottles and flasks, cookware and other kitchen items) had ₹463.7 crore, about 40%. These three add up to FY26 category sales of ₹1,171.1 crore. The company makes opalware (84 TPD) and borosilicate pressware (25 TPD) in Jaipur, buys some glassware from the related company Borosil Scientific (BSL), and since June 2026 has made insulated steel bottles in its own plant.",
+  "new": [
+   {
+    "name": "In-house BIS-compliant Hydra (vacuum-insulated steel bottle) plant",
+    "kind": "capacity",
+    "what": "Through its wholly owned subsidiary Stylenest India, Borosil built a plant in Rajasthan with three double-wall lines for vacuum-insulated stainless-steel flasks, bottles and containers. Hydra products were previously traded (imported). The BIS quality-control order cut supply, and Hydra sales fell about 30% in FY26. Two lines began commercial production on 30 June 2026, and Q2 FY27 Hydra sales rose over 30% year on year. The third line has slipped from Q2 FY27 to January 2027.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from two lines began 30 June 2026; the third line is expected January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 65,
+     "target": "Gross margin increase of '10% at least' over trading, but not in the first couple of quarters. Full impact visible from end of Q4 FY27. Initial capacity ~3.6 million units a year.",
+     "market": "Insulated Steel Bottle Range ~₹2,000 crore branded market, growing 10%"
+    },
+    "numbers_note": "Growth of over 30% is Q2 FY27 Hydra sales against Q2 FY26. Hydra revenue itself is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (~3.6 million units a year) and the ₹2,000 crore market, but no Hydra revenue or realisation per unit. Its share of the ₹1,251 crore sales therefore cannot be sized from them.",
+    "earnings_effect": "Management expects manufacturing to lift gross margin by at least 10 points over traded product once stabilised. Ramp-up costs weighed on H1 FY27, and depreciation and finance costs rose partly because of the plant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Q2FY27, our Hydra sales have improved by over 30% compared to corresponding quarter last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we already utilized more than 80% of the capacity as on date for both the double wall lines."
+     },
+     {
+      "doc": "T4",
+      "quote": "But my sense is on the gross margin side, 10% at least we should get an increase."
+     }
+    ],
+    "watch": "The third line has already been delayed, and the plant must now regain shelf space lost to rivals in FY26."
+   },
+   {
+    "name": "Borosilicate pressware furnace expansion, 25 to 32 TPD",
+    "kind": "capacity",
+    "what": "The Board approved expanding the Jaipur borosilicate glassware furnace from 25 to 32 tonnes per day with a third forming line. The work is timed with the furnace rebuild due in January 2028. The current furnace runs at about 90% utilisation. The company says the expansion will remove bottlenecks and lower production cost.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval in Q4 FY26 (10 March 2026); commissioning expected by end of Q4 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "expect to commission by end of Q4FY28",
+     "market": "Glass (Borosilicate) incl. microwavable, tumblers and storage ~₹415 crore branded, growing 10.5%"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "This is my own arithmetic on stated figures, not a company estimate. Seven extra TPD is about 28% more capacity. Applied to own-made pressware of roughly two-thirds of ₹295.5 crore glassware sales, it gives about ₹55 crore, near 4% of ₹1,251 crore sales.",
+    "earnings_effect": "The company says it will improve operating efficiency and lower production cost. It gives no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Hence, the Board approved expansion with 3rd additional forming line with estimated capex of INR 50 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Project is progressing as per plan and expect to commission by end of Q4FY28."
+     }
+    ],
+    "watch": "The company still holds large borosilicate inventory and faces Chinese dumping, so the added capacity depends on demand and the pending anti-dumping duty."
+   },
+   {
+    "name": "Captive solar power with battery storage (Phases 3 and 4)",
+    "kind": "capacity",
+    "what": "The company commissioned a 20 MWp captive solar plant with battery storage in Bikaner in Q1 FY27 (Phase 3). This takes total solar capacity to 35.8 MWp, meeting about 60% of its power needs. A further 6.5 MWp (₹27.6 crore) plant for Borosil and 3.0 MWp (₹10 crore) for the Hydra subsidiary are under implementation. This lowers energy cost in its glass furnaces rather than adding sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Phases 1 and 2 in December 2023 and September 2024; Phase 3 in Q1 FY27; Phase 4 expected from Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "about INR 30 crores of annual impact at an EBITDA level after phase 3, plus INR 12 crores after phase 4, overall INR 42 crores from Q4FY27",
+     "market": null
+    },
+    "numbers_note": "₹75 crore is the Phase 3 capex. Phase 4 is a further ₹37.6 crore (₹27.6 crore plus ₹10 crore), which the CFO rounds to about ₹37 crore. About ₹16-17 crore of the savings was already in FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost saving and adds no sales. The incremental saving over FY26 is about ₹25 crore (₹13 crore plus ₹12 crore), roughly 2% of ₹1,251 crore sales as margin.",
+    "earnings_effect": "It raises EBITDA directly through lower power cost. Management cites solar as one reason it calls the 18-19% EBITDA margin sustainable.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So overall INR42 crores savings after phase 4, which will come from Q4FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Consequently, solar power now meets approximately 60% of our overall power requirements, significantly reducing our dependence on conventional energy sources and strengthening our sustainability initiatives."
+     }
+    ],
+    "watch": "Management has said part of the saving may be passed on to customers to stay competitive."
+   },
+   {
+    "name": "Domestic appliances and stainless-steel cookware growth",
+    "kind": "product",
+    "what": "Small appliances have been sold since 1991 and are not new. They and stainless-steel cookware are now the fastest-growing part of non-glassware, which grew 17% year on year in Q2 FY27 to ₹143.2 crore. The company is pushing premium hero products such as the VitaRich Slow Juicer. It is also moving sourcing to India to meet the appliance quality-control order (about 60% local, target 85%).",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Appliances added in 1991; strong growth highlighted through FY26-FY27.",
+    "numbers": {
+     "revenue_cr": 143.2,
+     "revenue_period": "Q2 FY27 (whole non-glassware category)",
+     "share_of_sales_pct": null,
+     "growth_pct": 17.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Domestic Appliances (Small) ~₹8,155 crore branded, growing 8.5%; Cookware ~₹7,922 crore, ~10%"
+    },
+    "numbers_note": "The figures are for all of non-glassware, which includes Hydra. Appliances are not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Non-glassware is already about 40% of category sales (₹463.7 crore of ₹1,171.1 crore in FY26). The appliance and cookware portion is not split out, so its own share cannot be sized.",
+    "earnings_effect": "Management says appliances and cookware benefited from premiumisation and better operating leverage in Q2 and H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In fact, the appliances category has shown stronger growth compared to the glassware section."
+     },
+     {
+      "doc": "T1",
+      "quote": "And there's a reason, for example, despite this, we have a CAGR of more than 25% in the category."
+     }
+    ],
+    "watch": "It competes in a crowded category ('51 other guys') and relies on outside suppliers under a new BIS regime."
+   },
+   {
+    "name": "Larah Thermoware insulated range",
+    "kind": "product",
+    "what": "This is a new category launch under the Larah opalware brand: insulated bottles, lunch boxes, tiffins and casseroles with PU insulation and a stainless-steel interior. It is aimed at students and new home-makers. It takes the Larah brand beyond opal glass dinnerware.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced in the Q1 FY27 call (August 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or capacity for the range.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The Thermoware range has been introduced to cater to the everyday needs of school and college students, offering convenient solutions for carrying beverages and meals from home."
+     },
+     {
+      "doc": "P1",
+      "quote": "Larah Thermoware combines PU insulation, a food-grade stainless steel interior, and a lightweight outer shell to keep your drinks hot or cold on the go."
+     }
+    ],
+    "watch": "It is unproven whether the opalware brand carries into insulated ware against established bottle brands."
+   },
+   {
+    "name": "ION-Glass technology (Aura dinnerware)",
+    "kind": "technology",
+    "what": "Borosil launched Aura glass dinnerware using its ION-Glass technology. The company says the glass is 1.5 times stronger than ordinary glassware and resistant to scratches and extreme temperatures. The aim is to expand glassware use by removing the fear of breakage.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown in the Q1 and Q2 FY27 presentations (2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales or targets are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launch of Aura Dinnerware backed up with ION-Glass technology"
+     },
+     {
+      "doc": "P1",
+      "quote": "The glass is 1.5X stronger than any ordinary glassware"
+     }
+    ],
+    "watch": "The presentation marks promotion as work in progress, and consumer uptake is unmeasured."
+   },
+   {
+    "name": "Exclusive Borosil brand stores (direct-to-consumer)",
+    "kind": "customer_class",
+    "what": "The first exclusive Borosil brand stores opened in Gurugram and Pune, with Jaipur lined up next. They show the full kitchen, dining and storage range under one roof. This is the company's first own-retail channel. No store-count target has been set.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27 (2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0.5,
+     "target": "no target in terms of the number of stores",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹40-50 lakh per store, which is ₹0.4-0.5 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Two stores at ₹0.4-0.5 crore capex each, with no target, are tiny against ₹1,251 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The company has strengthened its direct-to-consumer retail presence with the launch of its first exclusive Borosil brand stores in Pune and Gurugram."
+     },
+     {
+      "doc": "T2",
+      "quote": "typically in the range of about INR 40 lakh to INR 50 lakhs each store."
+     }
+    ],
+    "watch": "Store economics are untested, and scaling is undecided."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-22",
+    "kind": "partnership",
+    "with": "Borosil Scientific Limited (BSL), a related company",
+    "what": "Borosil dropped its own planned ₹42 crore glassware plant at Bharuch (jars, jugs, bottles; earlier due to start by December 2026). BSL will now build the facility and bear the capex, and supply Borosil under the existing cost-plus contract-manufacturing arrangement. The CEO earlier said this arrangement is roughly cost plus 5%.",
+    "opens": "Growth in jugs, jars and bottles without Borosil's own capex. These items already bring about ₹100 crore of sales sourced from BSL's Bharuch plant.",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "instead of the Company setting up and funding the new manufacturing facility directly, the facility will now be set up by Borosil Scientific Limited (“BSL”) at Bharuch, Gujarat, with the capital expenditure for the facility to be incurred by BSL, subject to the requisite approvals."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "DGTR's final findings (24 September 2026) recommend a five-year anti-dumping duty on borosilicate table and kitchen glassware from China. Borosil is the sole Indian producer. The Finance Ministry had until 24 December to notify the duty. The CFO says the benefit is volume and inventory reduction, not higher prices or margins.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "DGTR has recommended the imposition of antidumping duty for a period of five years, subject to notification by the Ministry of Finance."
+   },
+   {
+    "condition": "Chinese dumping of borosilicate glassware has slowed sales from the new furnace and built up inventory.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I would say, in the market, we are not seeing much of a difference as far as the Chinese dumping is concerned."
+   },
+   {
+    "condition": "The West Asia conflict raised LPG, gas, raw material and packaging costs, which hurt Q1 FY27. Price increases of 3-7% (opalware) and 5-7% (other categories) recovered much of this by Q2. Gas prices rose again after August.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The overall net impact of the conflict on Q1 FY27 was approximately INR 10 crores, which was partially offset through price increases implemented across multiple categories."
+   },
+   {
+    "condition": "BIS quality-control orders on steel bottles and now on electrical appliances cut supply of imported products and forced inventory build-up and local manufacturing and sourcing.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The quality control BIS order was implemented in the financial year 2025, and the resultant supply chain challenges have impacted the company's financial performance, both in terms of revenue and margins, and have significantly even impacted our share presence in this category."
+   },
+   {
+    "condition": "Indian consumers are shifting from plastic to glass for lunch boxes and food storage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "India's shift from plastic to glass is not just a material transition but a meaningful behavioral change driven by rising health awareness and evolving lifestyles."
+   }
+  ],
+  "summary": "Most of what is new at Borosil is manufacturing that replaces imported or traded products, not new businesses. The most important item is its own BIS-compliant Hydra insulated-bottle plant (₹65 crore, two lines running since June 2026, third line slipped to January 2027). It helped lift Hydra sales over 30% in Q2 FY27 and should raise gross margin by at least 10 points over trading once stabilised, but Hydra revenue is not disclosed. Captive solar (35.8 MWp, plus 9.5 MWp under way) is expected to give about ₹42 crore of annual EBITDA savings from Q4 FY27, of which about ₹25 crore is incremental to FY26, close to 2% of the ₹1,251 crore trailing sales. A ₹50 crore borosilicate furnace expansion (due end-FY28) could add a few percent of sales on capacity arithmetic. Smaller launches (Larah Thermoware, ION-Glass Aura dinnerware, two exclusive brand stores) carry no figures. On industry conditions, a recommended anti-dumping duty on Chinese borosilicate glassware could help volumes and cut inventory, though management says it will not raise prices. Cost inflation from the West Asia conflict and BIS rules have been headwinds. Q2 FY27 EBITDA margin reached 18.7%, which management calls sustainable. Hydra ramp-up economics, notification of the duty, and the large inventory are still unproven.",
+  "nothing_new_because": null
+ }
+}

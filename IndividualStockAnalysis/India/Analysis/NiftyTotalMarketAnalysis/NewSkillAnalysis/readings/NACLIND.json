@@ -1,0 +1,645 @@
+{
+ "symbol": "NACLIND",
+ "stamp": "aa6675b72c2620bd05ab12ddc5baa864",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:02",
+ "usage": {
+  "input": 102294,
+  "output": 9035,
+  "seconds": 71
+ },
+ "cost_usd": 0.589876,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1436.6999999999998,
+   "sales_prev_ttm_cr": 1374.5,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 374.21,
+   "sales_growth_latest_quarter": -0.18105221692125884,
+   "opm_pct": 3.18,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 984
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Board comments on fine levied by the Exchange",
+    "doc_id": "106458385",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Outcome of Board Meeting — NACL Industries Limited has informed the Exchange that Board of Directors at its meeting held on December 01, 2025, has decided to issue equity shares on rights basis.",
+    "doc_id": "106458411",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458413",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Cessation — Cessation of Mr Anish T Mathew as Chief Financial Officer of the company w.e.f. December 01, 2025.",
+    "doc_id": "106458414",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Rights Issue — NACL Industries Limited has informed the Exchange that Board of Directors at its meeting held on December 08, 2025, has decided to issue equity shares on rights basis in the ratio of 5 : 31, i.e 5 Equity Shares for every 31 Equity Shares held. Issue Price is Rs. 76 per share.",
+    "doc_id": "106462803",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Letter of Offer dated December 8, 2025 for Rights issue of fully paid up Equity Shares.",
+    "doc_id": "106464474",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — News Paper Publications.",
+    "doc_id": "106470532",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Intimation Under Regulation 30 Read With Regulation 31(A)(8) Of SEBI (LODR), 2015 Following Receipt Of Request For Re-Classification From The Promoter Group Category",
+    "doc_id": "106471673",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Paper Publication",
+    "doc_id": "106473137",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — the Allotment of the Rights Equity Shares",
+    "doc_id": "106484476",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — News Paper Publications",
+    "doc_id": "106486356",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — NACL Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510887",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106510902",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'The Code Of Practices And Procedures For Fair Disclosure Of Unpublished Price Sensitive Information'.",
+    "doc_id": "106510904",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Regulation 31A reclassification from promoter to public '.",
+    "doc_id": "106510915",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106510925",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Agreements — Inter Corporate Loan Agreements",
+    "doc_id": "106510932",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — investment in wholly owned subsidiary i.e. NACL Spec-chem Limited",
+    "doc_id": "106510954",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — news paper publication",
+    "doc_id": "106512772",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — change in Registered address and Corporate Officer Address of the Company.",
+    "doc_id": "106514130",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — submission of application for promoter reclassification under regulation 31A(8)(C) of SEBI (LODR) Regulations 2015'.",
+    "doc_id": "106517237",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — ' NACL Industries Limited has informed the Exchange regarding statement of Deviation/Variation along with Monitoring Agency Report'.",
+    "doc_id": "106522394",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Newspaper Publication.",
+    "doc_id": "106540310",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Regulation 30 - Corporate Announcement",
+    "doc_id": "106567235",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-19",
+    "title": "General Updates — News paper Publications",
+    "doc_id": "106593659",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Intimation Under Regulation 31(A)(8) Of SEBI (LODR), 2015'.",
+    "doc_id": "106601465",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — NACL Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608081",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106608085",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106608098",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106608100",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — New Paper Publications",
+    "doc_id": "106610029",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — News Paper publications",
+    "doc_id": "106664630",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — News Paper Publication.",
+    "doc_id": "106682341",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Price and Volume movement in Company's shares",
+    "doc_id": "106683129",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — NACL Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706371",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Sale or disposal — Sale of stake in Associate Company",
+    "doc_id": "106706379",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — News Paper Publication",
+    "doc_id": "106708162",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — update on Sale of Stake in Associate Company.",
+    "doc_id": "106734218",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — News Paper Publication",
+    "doc_id": "106752419",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106825159",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — News Paper Publication.",
+    "doc_id": "106826517",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — NACL Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849479",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106849526",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Newspaper publication",
+    "doc_id": "106852122",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — newspaper publication",
+    "doc_id": "106873364",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NACL Industries makes crop-protection chemicals. It produces technical-grade active ingredients at Srikakulam and, through its subsidiary NACL Spec-Chem, at Dahej. It turns them into branded insecticides, herbicides, fungicides and plant growth regulators at Ethakota, selling to Indian dealers and farmers, to institutional (B2B) customers and to export customers in 39 countries. In FY2025-26 consolidated revenue was ₹1,584 crore: domestic retail ₹677 crore (about 43%), domestic institutional ₹542 crore (about 34%) and exports ₹354 crore (about 22%). The annual report's product chart puts insecticides at 46% and herbicides at 21% of net revenue, with fungicides and plant growth regulators/others making up the rest. Since August 2025 the company has been a 53% subsidiary of Coromandel International (Murugappa Group). In the latest quarter (to September 2026) sales fell 18.1% year on year to ₹374 crore at a 3% operating margin.",
+  "new": [
+   {
+    "name": "Coromandel International as controlling shareholder",
+    "kind": "acquisition",
+    "what": "Coromandel International bought 53.08% of NACL on 8 August 2025 and became its promoter. It also took part in a ₹249 crore rights issue that was used mainly to repay debt. Management says the tie-up brings Coromandel's distribution network, procurement, R&D and retail synergies, and a credit upgrade to CRISIL AA. Shareholders approved material related-party transactions with Coromandel of up to ₹785 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "8 August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 785,
+     "capex_cr": null,
+     "target": "NACL has defined a strong growth agenda, anchored in the pursuit of stronger scale, better profitability and improved business quality over the medium term.",
+     "market": "The Indian agrochemical market is expected to grow at 5-6% through 2030."
+    },
+    "numbers_note": "₹785 crore is the approved ceiling for all related-party transactions with Coromandel, covering a letter of comfort, purchases, sales, inter-corporate services and the rights issue subscription. AOC-2 shows ₹611 crore. It is not sales to Coromandel.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure for revenue or cost savings from Coromandel synergies. The ₹785 crore approval mixes purchases, sales, a comfort letter and the rights subscription.",
+    "earnings_effect": "Management says synergies across sourcing, manufacturing and retail 'will accrue progressively'. Lower borrowing (debt fell from ₹396 crore to ₹301 crore) and a lower lending rate cut finance costs. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Pursuant to consummation of the Share Purchase Agreement on August 8, 2025, Coromandel International Limited acquired 10,69,07,146 equity shares (53.08%) along with control of the Company and was inducted as Promoter, consequent to which the Company became its subsidiary."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year, several synergy initiatives were taken forward across manufacturing, procurement, R&D, IT and retail."
+     }
+    ],
+    "watch": "The synergies are not yet quantified, and the September 2026 quarter showed sales down 18% at a 3% operating margin."
+   },
+   {
+    "name": "Domestic institutional (B2B) sales doubling",
+    "kind": "customer_class",
+    "what": "Sales of technicals and formulations to institutional customers in India more than doubled, from ₹261 crore to ₹542 crore in FY2025-26, and are now about a third of revenue. Management credits regained volumes, strategic partnerships with leading organisations for key products, and cross-selling. It plans new P2P products and high-value formulations for this channel in FY2026-27.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": 542.06,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 34.2,
+     "growth_pct": 108,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The planned introduction of new P2P products in FY 2026-27, together with an increased emphasis on high-value formulation products, is expected to broaden the institutional product portfolio",
+     "market": null
+    },
+    "numbers_note": "₹54,206 lakh converted to ₹542.06 crore. The 34.2% share is set against FY2025-26 consolidated revenue of ₹1,584 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At ₹542 crore the channel was already 34% of FY2025-26 revenue of ₹1,584 crore and about 38% of trailing sales of ₹1,437 crore.",
+    "earnings_effect": "Management expects new P2P and high-value formulation products to support margin improvement. No margin for the channel is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has achieved domestic institutional sales of I54,206 Lakh for the year under review against I26,121 Lakh in the previous year"
+     },
+     {
+      "doc": "R1",
+      "quote": "These initiatives enabled the Company to regain volumes and strengthen its market position across key technical products."
+     }
+    ],
+    "watch": "This is a recovery of lost volume in an existing channel, likely at competitive pricing, and the sales drop in the latest quarter puts its durability in question."
+   },
+   {
+    "name": "Dahej speciality chemicals plant (NACL Spec-Chem)",
+    "kind": "capacity",
+    "what": "NACL Spec-Chem runs a 6,000 MTPA speciality chemicals plant at Dahej. Its first phase was commissioned in FY2024-25. The plant produced 3,031 MT in FY2025-26 and its revenue rose to ₹154 crore, but it is still loss-making. The parent turned an existing inter-corporate loan into compulsorily convertible debentures and approved CCD investments of up to ₹83 crore and ₹20 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First phase commissioned in FY2024-25",
+    "numbers": {
+     "revenue_cr": 153.73,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 9.7,
+     "growth_pct": 59,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹15,373 lakh converted to ₹153.73 crore. Part of this may be sold to the parent and eliminated on consolidation: consolidated total income exceeded standalone by only about ₹72 crore. The CCDs (up to ₹83 crore and ₹20 crore) are funding to the subsidiary, not stated capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Subsidiary revenue of ₹154 crore equals about 10% of FY2025-26 revenue of ₹1,584 crore. Its net contribution to consolidated sales appears smaller, and no target is stated.",
+    "earnings_effect": "Loss-making: the subsidiary lost ₹16.17 crore after tax in FY2025-26 against ₹18.44 crore the year before.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The total revenue from operations of the Company for the year ended March 31, 2026, stood at H15,373 Lakhs as against H9,644 Lakhs in the previous year."
+     },
+     {
+      "doc": "R1",
+      "quote": "The plant has been operating effectively and producing its intended products and capacity; however, the benefits of full-scale operations are yet to be realized."
+     }
+    ],
+    "watch": "The plant is still loss-making and depends on parent funding, so reaching profitability at full scale is unproven."
+   },
+   {
+    "name": "Intermediates and contract manufacturing for multinationals",
+    "kind": "business_line",
+    "what": "The company has begun making intermediates and is pursuing contract manufacturing (CDMO) work with global innovators. It ran commercial-scale batches of intermediates for a multinational in FY2025-26, with more projects underway. Management names 'growth in intermediates and contract manufacturing' as a key driver.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a larger and more profitable export business, especially with MNC customers; growth in intermediates and contract manufacturing",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figure is given for intermediates or contract manufacturing.",
+    "earnings_effect": "Management positions this as part of moving toward 'better margins' rather than generic volume. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In the intermediates segment, commercial-scale batches of selected intermediates were successfully executed for a multinational company, with several additional projects currently underway."
+     },
+     {
+      "doc": "R1",
+      "quote": "Second, the Company is pursuing contract manufacturing opportunities and partnerships with leading innovators and global players."
+     }
+    ],
+    "watch": "There are no disclosed contracts, customers or revenue yet, so the scale is unknown."
+   },
+   {
+    "name": "New herbicide technicals: Haloxyfop and Pyroxasulfone",
+    "kind": "product",
+    "what": "Two new herbicide active ingredients were commissioned in FY2025-26. The company also received three technical indigenous manufacturing registrations, including Haloxyfop-R-methyl, and launched the Weed Sweep formulation based on Haloxyfop. This extends its own manufacturing into herbicides, which management names as a growth focus.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Domestic herbicide formulation revenue was ₹127.24 crore in FY2025-26, up 7%. No figure is given for the two new technicals themselves.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity is stated for the two new technicals.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Two new technicals — Haloxyfop (Haloxy) and Pyroxasulfone (Pyroxy), both herbicide molecules — were commissioned, while six new formulation products were launched."
+     }
+    ],
+    "watch": "These are generic molecules exposed to the price erosion management itself flags."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-08-08",
+    "kind": "acquisition",
+    "with": "Coromandel International Limited",
+    "what": "Coromandel acquired 53.08% and control of NACL, making it a subsidiary within the Murugappa Group.",
+    "opens": "Access to Coromandel's distribution network, procurement, R&D and global network, plus a stronger balance sheet and credit rating.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Pursuant to consummation of the Share Purchase Agreement on August 8, 2025, Coromandel International Limited acquired 10,69,07,146 equity shares (53.08%) along with control of the Company and was inducted as Promoter, consequent to which the Company became its subsidiary."
+   },
+   {
+    "date": "2025-11-30",
+    "kind": "partnership",
+    "with": "Coromandel International Limited",
+    "what": "Shareholders approved material related-party transactions with the holding company, covering purchases, sales, inter-corporate services, a letter of comfort and the rights subscription.",
+    "opens": "Commercial dealings with the parent in buying and selling products.",
+    "value_cr": 785,
+    "doc": "R1",
+    "quote": "Obtained approval of the shareholders through Postal Ballot dated November 30, 2025 regarding Material Related Party transactions with its Holding Company viz Coromandel International Limited for an aggregate amount not exceeding Rs. 785 crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Price erosion in generic molecules and volatile input costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Input cost volatility, regulatory risks, supply chain disruptions and pricing pressure in generic products will remain part of the operating landscape."
+   },
+   {
+    "condition": "Global crop-protection market declined for a second year, and India's agrochemical exports fell 3%",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s agrochemical exports also declined by 3% to USD 4.2 billion."
+   },
+   {
+    "condition": "Demand in South America recovered after destocking, normalising volumes of key export products",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Demand recovery in South America, supported by channel destocking, resulted in the normalization of volumes for key products such as Propiconazole and Tricyclazole after two years of subdued demand."
+   },
+   {
+    "condition": "Labour shortages in farming are raising demand for herbicides",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Growth was supported by increasing demand for efficient weed management solutions amid labour shortages and rising cost pressures in agriculture."
+   },
+   {
+    "condition": "Government has named agrochemicals one of 12 champion sectors",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The government's identification of agrochemicals as one of 12 champion sectors for India's global supply chain ambitions is a consequential structural tailwind."
+   }
+  ],
+  "summary": "The main new thing at NACL is its ownership: Coromandel International took 53% control in August 2025 and recapitalised the company, cutting debt to ₹301 crore. The documents do not yet put a number on sales or cost synergies from this. Operationally, FY2025-26 revenue rose 28% to ₹1,584 crore, driven mostly by domestic institutional sales doubling to ₹542 crore (about a third of revenue). That is a recovery of an existing channel, not a new business. Genuinely new but still unsized lines are the Dahej speciality plant (₹154 crore subsidiary revenue, still loss-making), first commercial batches of intermediates for a multinational with contract manufacturing ambitions, and two newly commissioned herbicide technicals. None has a stated target, order book or margin, so only the Dahej unit can be sized, at roughly 5-10% of sales. The momentum has not held into FY2026-27 so far: the September 2026 quarter showed sales down 18.1% at a 3% operating margin. Whether the Coromandel synergies and higher-value products can offset price erosion in generic molecules is unproven.",
+  "nothing_new_because": null
+ }
+}

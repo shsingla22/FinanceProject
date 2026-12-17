@@ -1,0 +1,360 @@
+{
+ "symbol": "KINGFA",
+ "stamp": "6991b47d43923c8d829a70f0fac9b741",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:59",
+ "usage": {
+  "input": 91313,
+  "output": 5714,
+  "seconds": 47
+ },
+ "cost_usd": 0.479532,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2479.0,
+   "sales_prev_ttm_cr": 1838.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 723.0,
+   "sales_growth_latest_quarter": 0.5515021459227467,
+   "opm_pct": 8.0,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 637
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025 on unaudited financial results for quarter and half year ended September 30, 2025",
+    "doc_id": "106439658",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Kingfa Science & Technology (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439683",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates - Board at its meeting held on 12/11/2025 approved the change in the composition of the Board Committees.",
+    "doc_id": "106439767",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Performance Update Q2-FY 2025-26'.",
+    "doc_id": "106439995",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 07, 2026.",
+    "doc_id": "106525147",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 07, 2026.",
+    "doc_id": "106525183",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Kingfa Science & Technology (India) Limited has informed the Exchange that the Board of Directors at its meeting held on February 07, 2026 has approved the Unaudited financial results for the quarter ended 31st December 2025.",
+    "doc_id": "106525217",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — 'Performance Update Q3-FY 2025-26'.",
+    "doc_id": "106525246",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106542293",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Kingfa Science & Technology (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647369",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Performance Update For The Financial Year 2025 -2026.",
+    "doc_id": "106648562",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Financial results for the Q1",
+    "doc_id": "106745708",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Management — the following changes in the Management of the Company:1. Appointment of Mr. Wang Dazhong (DIN: 11849911) as Additional Director andChairman & Managing Director in place of Mr. Bo Jingen who has resigned from theposition of Chairman & Managing Director.2. Appointment of Mr. Sethuraman Shanmugasundaram as Additional Director andWhole-time Director designated as Chief Operating Officer upon resignat",
+    "doc_id": "106745732",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Performance Update for the quarter ended June 30,2026.",
+    "doc_id": "106745832",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106746122",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — persons authorized to determine the materiality of an event or information under regulation 30(5) of SEBI (LODR) Regulation 2015 ''.",
+    "doc_id": "106748261",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Physical Letters to the Shareholders of the Company for accessing Notice of AGM & Annual Report for FY 2025-26.",
+    "doc_id": "106771773",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106771808",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Cessation — Cessation of Ms. Nilima Ramrao Shinde (DIN:07646156) as Independent Director of the company w.e.f. October 31, 2026 due to completion of second tenor.",
+    "doc_id": "106838781",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Kingfa Science & Technology (India) Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106847520",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — 'Performance Update Q2-FY 2026-27'.",
+    "doc_id": "106848846",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kingfa Science & Technology (India) makes reinforced polypropylene compounds, thermoplastic elastomers, fibre-reinforced composites and engineering plastics (ABS, HIPS, PA, PBT, PC and their alloys). It sells mainly to automotive and consumer-goods makers, and the documents name customers such as Toyoda Gosei, DENSO and Panasonic. In FY2025-26 standalone revenue from operations was ₹1,995.55 crore, of which domestic sales were ₹1,870.06 crore and exports ₹125.50 crore (about 6%). The company has no subsidiaries, and the documents give no split by product segment.",
+  "new": [
+   {
+    "name": "Long glass fibre thermoplastics (LFT/LGFT) line",
+    "kind": "product",
+    "what": "In FY2025-26 the company commissioned a long fibre thermoplastic compounding line and started commercial production of long glass fibre reinforced polypropylene. The material is aimed at replacing metal and glass-filled polyamide in parts such as front-end modules, tailgates and EV battery trays. The long fibre technology was imported in 2024-25 and is stated to be fully absorbed. It matters because it moves the company into higher-performance, semi-structural lightweighting parts for automotive and EV customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Technology imported in 2024-25; facility established and commercial production commenced during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The global LFT industry will experience continuous growth at an average compound annual growth rate of around 5 to 9% until 2030."
+    },
+    "numbers_note": "No revenue, volume or capex is given for the LFT line. Total R&D spending rose to ₹27.30 crore in FY26 from ₹15.75 crore, but that figure is not specific to LFT.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, order or target figure for LFT that could be set against the ₹2,479 crore trailing sales. The only figure is the 5-9% global market growth rate.",
+    "earnings_effect": "Not stated. The report describes LFT as a cost advantage for customers against PA6-GF and metal, but says nothing about the company's own margin on it.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, the Company achieved significant milestones with the launch of Long Glass Fiber Reinforced Thermoplastics (LGFT), a high-performance modified thermoplastic solution designed to meet the growing demand for lightweight, durable and high-strength materials."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company also established facilities for Long Glass Fibre (LGF) products and commenced commercial production during the year."
+     },
+     {
+      "doc": "R1",
+      "quote": "Kingfa Science & Technology is currently working with original equipment manufacturers to provide solutions for changing metals into plastics, especially using long glass fibre technology."
+     }
+    ],
+    "watch": "No sales from LFT are disclosed, so it is unproven whether OEM adoption turns into a meaningful share of a ₹2,000+ crore business."
+   },
+   {
+    "name": "Bhiwadi, Rajasthan plant",
+    "kind": "capacity",
+    "what": "A new manufacturing unit at RIICO Industrial Area, Bhiwadi, Rajasthan began commercial production on 22 February 2026. Management says it strengthens service to customers across India and supports future capacity expansion. The plant adds volume for existing products rather than a new product line. The company also raised ₹499.99 crore through a preferential issue, which it says is to support capacity expansion.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 22 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capacity or capex is stated for Bhiwadi. Gross block rose from ₹373.40 crore to ₹459.50 crore in FY26 for the company as a whole. The ₹500 crore preferential issue is described as a 'Strategic Fund Raise to support capacity expansion' but is not tied to Bhiwadi specifically.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for the plant. Latest-quarter sales grew 55.2% year on year, but the documents do not attribute any of that growth to Bhiwadi.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "the newly set-up unit of the Company situated at Plot No-C-583,C-583A & C-583B Bhiwadi, RIICO Industrial Area, Bhiwadi, Khairthal Tijara, Rajasthan- 301019 has commenced commercial production with effect from February 22, 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "The commissioning of our new manufacturing facility at Bhiwadi, Rajasthan further strengthens our ability to serve customers across India while supporting future capacity expansion."
+     }
+    ],
+    "watch": "Ramp-up and utilisation of the new plant are not disclosed, and depreciation from new capacity could weigh on margins until volumes build."
+   },
+   {
+    "name": "PPE products (facemasks, nitrile gloves)",
+    "kind": "business_line",
+    "what": "The directors' report says the company is diversifying into PPE products such as facemasks and nitrile gloves. The growth-story page lists an EU and BIS approval for Kingfa masks, apparently from earlier years. The documents give no sales, capacity or plan for this business.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated. The mask approval appears in the company's historical growth timeline.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure of any kind for PPE.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is also diversifying into PPE products such as facemasks and nitrile gloves, with a strong focus on innovation, sustainability and long-term stakeholder value."
+     }
+    ],
+    "watch": "This appears to be an older initiative with no disclosed revenue, so it may be dormant rather than growing."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The shift to electric vehicles is raising demand for lightweight PP-LFT parts such as battery trays, front-end carriers and underbody parts.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The shift towards electric vehicles has further spurred the adoption of PP-LFT."
+   },
+   {
+    "condition": "The global LFT market is expected to grow at 5-9% a year until 2030.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The global LFT industry will experience continuous growth at an average compound annual growth rate of around 5 to 9% until 2030."
+   },
+   {
+    "condition": "Localisation, industrialisation and growing automotive production in India are increasing demand for advanced materials.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Rapid industrialization, infrastructure development, increasing localization, expanding automotive production and the accelerating transition towards electric mobility are creating significant opportunities for advanced material solutions."
+   },
+   {
+    "condition": "Volatile commodity (polymer raw material) prices and supply-chain disruption.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "supply chain disruptions and commodity price volatility"
+   }
+  ],
+  "summary": "The newest thing at Kingfa India is its long glass fibre thermoplastic (LFT/LGFT) line. It was commissioned in FY2025-26 on technology imported in 2024-25 and targets metal and polyamide replacement in automotive and EV parts. It also opened a new plant at Bhiwadi, Rajasthan in February 2026 and raised about ₹500 crore through a preferential issue for capacity expansion. Neither the LFT line nor Bhiwadi has any disclosed revenue, capacity or target, so their likely share of trailing sales of ₹2,479 crore cannot be sized from the documents. Sales in the latest quarter grew 55.2% year on year, but the documents provided do not explain how much of this comes from the new line or the new plant. The documents say nothing about the margin effect of either. The PPE diversification (masks, nitrile gloves) is mentioned only in passing, with no figures. The documents report no large orders, order book or new partnerships. What remains unproven is whether LFT adoption by OEMs becomes material to sales.",
+  "nothing_new_because": null
+ }
+}

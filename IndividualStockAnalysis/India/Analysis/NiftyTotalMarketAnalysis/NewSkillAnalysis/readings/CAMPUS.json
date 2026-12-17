@@ -1,0 +1,674 @@
+{
+ "symbol": "CAMPUS",
+ "stamp": "5b870a33a5604bda642eede44f99b14a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:11",
+ "usage": {
+  "input": 109724,
+  "output": 15026,
+  "seconds": 121
+ },
+ "cost_usd": 0.7394160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1882.0,
+   "sales_prev_ttm_cr": 1651.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 452.0,
+   "sales_growth_latest_quarter": 0.16795865633074936,
+   "opm_pct": 13.0,
+   "industry": "Footwear",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 744
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856654",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736604",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647591",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523560",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447439",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846858",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728490",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Campus Activewear Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439033",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Revision in Code of Fair Disclosure of UPSI'.",
+    "doc_id": "106439121",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release\".",
+    "doc_id": "106439448",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Campus Activewear Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106515878",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release\".",
+    "doc_id": "106516052",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — change in Senior Managerial Personnel of Company",
+    "doc_id": "106606944",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting for declaration of Audited Financial results for the quarter and year ended March 31, 2026",
+    "doc_id": "106639004",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106639067",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press release of Company\".",
+    "doc_id": "106639390",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation — Resignation of Mr Sanjay Chhabra as Chief Financial Officer of the company w.e.f. July 07, 2026.",
+    "doc_id": "106662101",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662110",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Book Closure'. The register of members will remain closed from Thursday, 13th August, 2026 and 20th August, 2026",
+    "doc_id": "106708128",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR)'.",
+    "doc_id": "106708215",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Intimation under Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106708369",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Campus Activewear Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728342",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release of the Company\".",
+    "doc_id": "106728510",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 17, 2026.",
+    "doc_id": "106746822",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Appointment — Appointment of Mr Rakesh Thakur as Chief Financial Officer of the company w.e.f. August 17, 2026.",
+    "doc_id": "106746826",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Intimation under Reg 30(5) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106746839",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Intimation regarding Appointment of Senior General Manager Investor Relations'.",
+    "doc_id": "106784602",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Campus Activewear Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846724",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Campus Activewear Limited Q2 and H1FY27 performance Sustained Double-Digit Volume Growth with Stronger Profit Growth\".",
+    "doc_id": "106846792",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885686",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Campus Activewear sells sports and athleisure footwear under the Campus brand, mostly men's sports shoes. Women's and kids' footwear was about 22.7% of revenue in Q2 FY27. In FY26 it sold about 26 million pairs at an average selling price of ₹683, for revenue of ₹1,774 crore. In FY26, 52.1% of revenue came from trade distribution (31,000+ retailers through 250+ distributors), 36.8% from online marketplaces and its own website, and 11.0% from its own and franchise stores and large-format store counters. The North is its biggest region at 44% of H1 FY27 revenue. Shoe assembly is almost entirely in-house, at plants in Haryana, Himachal and Uttarakhand.",
+  "new": [
+   {
+    "name": "Sneaker range (premium, made in-house)",
+    "kind": "product",
+    "what": "Sneakers are fashion shoes that the company started selling in earnest about 1.5–2 years ago. They are now made largely at its own new upper plants (Haridwar II, Pant Nagar). Sneaker volumes grew about 100% in FY26 and were 12–13% of volume in Q1 FY27. Realisation is about ₹900–910 a pair, against a company average near ₹683. Shoes priced at ₹2,000 and above rose from about 9% to 13% of volume.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "A new category entered 'in the last 1, 1-1/2 years' (said in February 2026); it doubled volume through FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year we are looking at a close to 30% growth on this category",
+     "market": null
+    },
+    "numbers_note": "12–13% is a share of Q1 FY27 volume, not of sales. The 100% growth is the FY26 volume growth management cited.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At 12–13% of volume and a realisation of ₹900–910 against a company average of about ₹683, sneakers are already roughly one-sixth of sales by the documents' own figures. A targeted 30% growth against company guidance of mid-teens keeps the share in the 10–25% band.",
+    "earnings_effect": "Higher price and higher margin than the core range. The earlier CFO (Sanjay Chhabra) attributed the FY26 gross-margin expansion mainly to the sneaker mix and the online channel mix.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have grown this portfolio about a 100% year-on-year."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is about Rs. 900- 910 ASP contribution just from Sneakers."
+     },
+     {
+      "doc": "T2",
+      "quote": "since the scale is now getting bigger, this year we are looking at a close to 30% growth on this category."
+     }
+    ],
+    "watch": "Growth is slowing from about 100% to about 30% as the base grows, and the category is fashion-led, so demand depends on getting designs right."
+   },
+   {
+    "name": "Women's and kids' footwear push",
+    "kind": "customer_class",
+    "what": "The company is building out women's and kids' ranges that it previously under-served. It hired actor Kriti Sanon as the face of the women's range. School shoes were moved to the better stuck-on construction, and a kids' sub-brand (Outplay) and an Instagram handle were launched. In H1 FY27 women's grew 27% and kids' 34%. Their combined share of revenue rose to about 22.7%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "A stated growth lever through FY26. The Kriti Sanon campaign ran from Q3 FY26, and the kids' push was flagged in Q1–Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 22.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The same story that we delivered with Women segment as a business, we will be delivering with Kids going ahead",
+     "market": "Management calls both 'blue ocean markets' with 'very few organized players'"
+    },
+    "numbers_note": "22.7% is the Q2 FY27 combined share of revenue. H1 FY27 growth was 27% for women's and 34% for kids'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already 22.7% of revenue and growing at 27–34% against total growth of about 15%. It is near the top of the 10–25% band and could pass it.",
+    "earnings_effect": "No margin effect stated for the segment as a whole. School shoes have a lower average selling price, but management calls them margin-accretive compared with the old DIP construction.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Women and Kids categories grew by 27% and 34% respectively during first half FY’27, significantly outperforming the overall business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Women's and Kids shares in the revenue mix has inched up from 21.7% last year to around 22.7% this quarter."
+     }
+    ],
+    "watch": "The kids' push is at an early stage, and school-shoe volumes swing by season and lower the average selling price."
+   },
+   {
+    "name": "Elan neo-casual footwear",
+    "kind": "product",
+    "what": "Elan is a new sub-brand of neo-casual footwear launched around June 2026. It sells in about 100–110 of the company's own stores, on Amazon and Myntra, and on its own website, at ₹1,899–2,599. The launch was backed by a Jim Sarbh campaign with Amazon Prime. Management expects to sell over 100,000 units in FY27, and a second range (ELAN 2.0) reaches stores in December 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About two months old at the 6 August 2026 call, so launched around June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would sell over 100,000 units of ELAN in this financial year",
+     "market": null
+    },
+    "numbers_note": "No revenue is stated. The ₹1,899–2,599 price band is a selling price, so it may not equal the company's realisation per pair.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "100,000 units at ₹1,899–2,599 is roughly ₹19–26 crore, about 1% of the ₹1,882 crore trailing sales. Management says Elan, Apparel and Performance together are 3–5% of revenue today and will become 'a substantial part', so Elan alone reaching 2–5% in three years needs fast continued growth.",
+    "earnings_effect": "Not stated directly. Management calls the new premium categories 'accretive', and Elan sits at the top end of the price range.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we would sell over 100,000 units of ELAN in this financial year"
+     },
+     {
+      "doc": "T2",
+      "quote": "This product normally, from a selling price, sells between the Rs. 1899 to Rs. 2599 price bucket today, right?"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, there is already ELAN 2.0 coming next month in retail."
+     }
+    ],
+    "watch": "100,000 units is under 0.5% of company volume, and repeat demand for a style category new to Campus is unproven."
+   },
+   {
+    "name": "Athleisure apparel",
+    "kind": "business_line",
+    "what": "Apparel is a move beyond footwear. It started as a pilot in about 60 company stores in January 2026 and is now in 105 stores, on the company's own website, on Myntra and on Amazon. New stores are being built larger, at 800–900 sq ft, with an apparel section. About 20,000 units have been sold in 5–6 months, and a winter collection is planned.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure given is about 20,000 units in 5–6 months. No revenue is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "20,000 units in about half a year is tiny next to roughly 26 million pairs of footwear a year. Even at many times that pace it stays under 2% of ₹1,882 crore within three years, unless distribution widens beyond the company's own stores and online.",
+    "earnings_effect": "Not stated. Management says it should add revenue per square foot in its stores.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "As a natural progression of our brand, we have strategically ventured into Athleisure apparel in January 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "We’d have sold over 20,000 units of Apparel already in the last 5 to 6 months primarily through our retail ecosystem"
+     }
+    ],
+    "watch": "Apparel is a competitive category new to the company, and it is sold almost only through company stores so far."
+   },
+   {
+    "name": "Performance sports footwear (badminton/court, cricket, running, football)",
+    "kind": "product",
+    "what": "This is a range of sport-specific shoes. Court shoes for five racquet sports launched online about two months before the November 2026 call. A cricket line comes in January 2027, with running and football to follow. About 3,000 units were sold in the first 30 days from 6 products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About September 2026 (about 60 days before the 5 November 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Performance is going to be a very big bet starting with badminton, moving on to running, football, and cricket as well",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About 3,000 units a month is tiny against roughly 26 million pairs a year. Management sizes all new categories together at 3–5% of revenue today, without a figure for this one.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in the last 30 days, we would have sold maybe 3000 units only on our online platform, but we are very happy because we launched only about 6 products there."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, there is already a cricket line coming in January."
+     },
+     {
+      "doc": "P1",
+      "quote": "Court Shoes, our first sports line for 5 racquet sports, launched during the quarter"
+     }
+    ],
+    "watch": "Technical sports shoes compete with global brands, and credibility in performance footwear is untested."
+   },
+   {
+    "name": "New upper plants: Pant Nagar, Paonta Sahib, Haridwar II",
+    "kind": "capacity",
+    "what": "The company is building in-house capacity for premium and sneaker uppers, which its outside job-workers do not invest in. Paonta Sahib has stabilised. Pant Nagar, a land-and-building acquisition on a 71-year state lease, began production in January 2026 and can reach 6 lakh pairs a month after two phases. The planned three-year capex is ₹230 crore, ending with Pant Nagar adding its own shoe assembly.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Paonta started production in FY25–26; Pant Nagar began commercial production in January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 230,
+     "target": "these units are delivering an approximately 2 lakhs average monthly output, which is likely to double by end of FY27",
+     "market": null
+    },
+    "numbers_note": "₹230 crore is the CFO's three-year capex outlook for Pant Nagar, of which ₹110–115 crore is in year one including land and building. All-in land and building cost was about ₹86 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "6 lakh pairs a month is 72 lakh pairs a year, against about 26 million pairs sold in FY26. However, the plant makes uppers that feed sneaker sales already counted above, so it does not add separate sales.",
+    "earnings_effect": "Making uppers in-house costs 'slightly better' than outsourcing. In the ramp-up phase it added about ₹2.5 crore of depreciation and ₹2.5 crore of indirect costs in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The plants have been set up in a way that the capacity for Pantnagar for example after 2 phases of development can go up to 6 lakh pairs of sneakers per month and HRD2 can go up to 2 lakh pairs which it already is currently operating at."
+     },
+     {
+      "doc": "T5",
+      "quote": "So, including this land and building, we are likely to spend around INR 110 crores to INR 115 crores in Pant Nagar."
+     }
+    ],
+    "watch": "The returns depend on sneaker demand filling the new capacity. Until it does, the added fixed costs weigh on margins."
+   },
+   {
+    "name": "Quick commerce and own website (brand.com)",
+    "kind": "customer_class",
+    "what": "The company now sells through quick-commerce apps (Blinkit, Zepto) and its own website, alongside the large marketplaces. Brand.com carries store-exclusive lines and realises 8–10% more per pair than the marketplaces. Brand.com grew over 100% in Q1 FY27, and the two channels' share of online revenue doubled year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Brand.com launched about three years ago. Quick-commerce shoe listings were added about three months before the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 100% growth is brand.com in Q1 FY27. The Q2 FY27 presentation chart of these channels' share of online revenue is not legible enough to quote figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given. The documents state only that the two channels' share of online revenue (about 36% of total sales) doubled.",
+    "earnings_effect": "Brand.com realises 8–10% more per pair than the marketplaces. No margin figure is given for quick commerce.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Their combined contribution to D2C online revenue has doubled Y-o-Y during the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our brand.com grew over 100% this quarter over last year, right?"
+     }
+    ],
+    "watch": "Quick-commerce ranges are only a handful of products, and online selling is described by management as expensive and competitive."
+   },
+   {
+    "name": "Exports under the Campus brand",
+    "kind": "geography",
+    "what": "The company sells abroad under its own brand through local partners, in Sri Lanka (in malls) and Morocco. Entry into the UK, UAE and South-East Asia is listed as a growth lever. Management calls it a very small business and promised a plan later.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "In place by November 2025. UK, UAE and South-East Asia were listed in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. Management only says it is very small, and the promised plan has not appeared in the documents.",
+    "earnings_effect": "Management said it 'could be higher margin', given India's low production cost.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "we are selling in Sri Lanka, we've tied up with very high quality partner there."
+     },
+     {
+      "doc": "T5",
+      "quote": "It is a very small business at this point and let us come back to you on a bigger plan in 2 quarters from now once we have a fair bit of visibility."
+     }
+    ],
+    "watch": "No figures or roadmap have been given a year on."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "SIIDCUL Industrial Development Authority (state of Uttarakhand)",
+    "what": "Acquired the Pant Nagar land and building on a 71-year lease.",
+    "opens": "Large in-house capacity for premium and sneaker uppers, and later shoe assembly.",
+    "value_cr": 86,
+    "doc": "T5",
+    "quote": "So, our lease liabilities have increased primarily because of the Pant Nagar facility that is on a 71-year lease from SIIDCUL Industrial Development Authority."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Distribution partner in Sri Lanka (unnamed)",
+    "what": "A branded launch in Sri Lankan malls through a local partner.",
+    "opens": "Export market under the Campus brand.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "we are selling in Sri Lanka, we've tied up with very high quality partner there."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Amazon Prime",
+    "what": "A launch campaign for Elan featuring Jim Sarbh.",
+    "opens": "Visibility for the new premium Elan category.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "You would have seen the Jim Sarbh campaign that we did along with Amazon Prime during launch of that category."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Large online marketplaces (Flipkart, Amazon, Myntra)",
+    "what": "Joint business plans for long-term alignment.",
+    "opens": "Visibility and alignment for long-term growth with its biggest online partners.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have been signing off JBPs and JMPs with all these big players so that we have a long-term alignment and visibility with them."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Kriti Sanon (actor)",
+    "what": "Brand ambassador for the women's range.",
+    "opens": "A stronger pull for the women's category.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We are also thrilled to announce that actor Kriti Sanon is the new face of our women's category at Campus Activewear."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Big Cricket League",
+    "what": "Official footwear partner for Season 2.",
+    "opens": "Visibility in sport ahead of the cricket shoe launch.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Campus was the official footwear partner for the season"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Crude-linked raw material inflation (EVA, PU) squeezed gross margin to 51.4% in Q2 FY27 from 53.9%. The company raised prices about 8% from April 2026 and expects relief from January.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "our material margins remained under pressure due to significant inflation and key input costs."
+   },
+   {
+    "condition": "Statutory minimum wage increases raised labour costs, about ₹5 crore in Q1 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "absorbed a significant increase in labor costs following statutory minimum wage revisions"
+   },
+   {
+    "condition": "Smaller and unorganised rivals cut production under cost and working-capital stress, which may help share gains.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "in this quarter for sure there has been constraints at certain competitions in unorganized and organized as well."
+   },
+   {
+    "condition": "BIS quality rules have cut cheap Chinese imports of similar sneakers, leaving a gap in the market that local makers can fill.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "one is the BIS impact where a lot of the similar goods used to come from China and that is not coming anymore."
+   },
+   {
+    "condition": "GST on most of its shoes was cut from 12% to 5% in late 2025, lowering consumer prices. Demand has not picked up as much as the industry expected.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Yes, because 12% GST got revised to 5%."
+   }
+  ],
+  "summary": "Campus is still mostly a men's sports-shoe brand, but four newer lines now matter. The two that are already large are sneakers, made in its own new upper plants, and women's and kids' footwear. Sneakers are 12–13% of volume at about ₹900 a pair, versus a company average near ₹683, so by the documents' figures they are roughly one-sixth of sales; management targets about 30% growth this year. Women's and kids' footwear is 22.7% of revenue and grew 27–34% in H1 FY27. The genuinely new categories are still small: Elan neo-casual (over 100,000 units planned in FY27, roughly 1% of sales at its price band), athleisure apparel (about 20,000 units) and performance sports shoes (about 3,000 units in the first month). Management puts these together at 3–5% of revenue today and says they will become 'substantial'. These lines carry higher prices and support the company's 17% EBITDA margin target for FY27. Against them, raw material and wage inflation pushed the Q2 EBITDA margin down to 13.5%, and the new Pant Nagar plant (₹230 crore over three years) adds fixed costs until it fills. Still unproven are repeat demand for Elan, apparel and performance shoes, how fast export sales can grow, and whether input costs ease as management expects."
+ }
+}

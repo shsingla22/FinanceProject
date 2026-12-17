@@ -79,16 +79,18 @@ From the documents:
 - *call of 20 May 2026* — “The smartphone upgrade will see a bit of stress and hence, we might lag a little bit because that is a very strong indicator.”
 - *call of 12 Nov 2026* — “But I think, compared to some others, the reason we are more negative is because of very adverse weather impacts primarily in Northeast, which impacted continuity very badly in the last quarter, and we are all aware of the unfortunate weather events that happened in that area.”
 
+**Across the industry** (Telecom - Cellular & Fixed line services): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
+| 18 Dec 2025 | CFO: effective | Karthikeyan Velu takes over from Akhil Garg (group company); Chief Financial Officer and Key Managerial Personnel. moved to another role in the company or group | 25 |
 | 5 Nov 2026 | CEO: effective | Amit Wadhwa takes over from Marut Dilawari (external); Chief Executive Officer and Key Managerial Personnel. moved to another role in the company or group | 100 |
-| 18 Dec 2025 | CFO: effective | Karthikeyan Velu takes over from Akhil Garg (group company); Chief Financial Officer and Key Managerial Personnel ('KMP'). moved to another role in the company or group | 25 |
 
-From the filings: “Appointment of Amit Wadhwa as Chief Executive Officer of the Company with effect from November 06, 2026, in place of Marut Dilawari who shall cease to be a Chief Executive Officer and Key Managerial Personnel of the Company with effect from close of business hours of November 05, 2026, consequent to his movement in new role within the Group.”
+From the filings: “Further, Akhil Garg, Chief Financial Officer and KMP of the Company has tendered his resignation, owing to his organizational movement within the Bharti Group.”
 
 ## A newer company
 
@@ -108,11 +110,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 35 | 1 × 32 + 0.3 × 11 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive from outside |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **74** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **81** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **96** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **55 — B** |  |
+| **Rating** | **59 — B** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

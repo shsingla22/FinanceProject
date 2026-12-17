@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## SKFINDUS — SKF India (Industrial) Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Managing Director** | Mukund Vasudevan (moved to another role in the company or group; last day 2026-08-31) | Sujeeth Pai (internal; from 2026-09-01) | effective | 2026-08-11 |
 
-- **Why Mukund Vasudevan is leaving, in the filing's words:** “I hereby submit my resignation as the Managing Director and member of board committees of SKF India (Industrial) Limited with effect from the closure of business hours of 31st August 2026 on account of change in my role within SKF Group.” Stays on as: Non-Executive, Non-Independent Director of the Company with effect from 1st September 2026; President for the Industrial Region covering India, Southeast Asia & Middle East within the SKF Group.
+- **Why Mukund Vasudevan is leaving, in the filing's words:** “on account of change in my role within SKF Group.” Stays on as: Non-Executive, Non-Independent Director of the Company (w.e.f. 2026-09-01); President for the Industrial Region covering India, Southeast Asia & Middle East within the SKF Group.
 - In the documents: “Change in designation of Mr. Sujeeth Pai from Whole-Time Director to Managing Director of the Company in place of Mr. Mukund Vasudevan (current Managing Director) who resigned due to internal role change within SKF Group.” — [2026-08-11 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/SKFINDUS25_11082026212338_NSE.pdf) · [2026-08-11 Updates](https://nsearchives.nseindia.com/corporate/SKFINDUS25_11082026213712_NSE.pdf) · [2026-08-11 Cessation](https://nsearchives.nseindia.com/corporate/SKFINDUS25_11082026214632_NSE.pdf) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-10-15 Shareholders meeting](https://nsearchives.nseindia.com/corporate/SKFINDUS25_15102026204646_NSE.pdf) · [2026-10-15 Change in Management](https://nsearchives.nseindia.com/corporate/SKFINDUS25_15102026211945_NSE.pdf) · [2026-09-01 Cessation](https://nsearchives.nseindia.com/corporate/SKFINDUS25_01092026121640_NSE.pdf) · [2026-09-01 Appointment](https://nsearchives.nseindia.com/corporate/SKFINDUS25_01092026122810_NSE.pdf) · [2026-09-01 Change in Management](https://nsearchives.nseindia.com/corporate/SKFINDUS25_01092026123358_NSE.pdf) · [2026-08-13 Press Release](https://nsearchives.nseindia.com/corporate/SKFINDUS25_13082026200249_NSE.pdf) · +6 more
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SKFINDUS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹2,740.70 on 2026-08-10 (the close before) → ₹2,449.70 on 2026-11-26: **-10.6%**; Nifty 500 +1.4% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Mukund Vasudevan** — Managing Director, date of taking the seat not on file.
@@ -59,12 +57,12 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 **Sujeeth Pai** — Managing Director. from: internal; experience: Overall 20 years; qualifications: Mechanical Engineering degree from P.E.S.I.T, Bangalore, and an MBA from ISB, Hyderabad.
 
-The filing's own profile: “Overall 20 years of multidimensional experience in driving growth and profitability through employee, partner and customer success. He also has rich experience from building proof of concepts, providing technical support to successfully delivering double digit growth for businesses, leading P&L across the region.”
+The filing's own profile: “Overall 20 years of multidimensional experience in driving growth and profitability through employee, partner and customer success. He also has rich experience from building proof of concepts, providing technical support to successfully delivering double digit growth for businesses, leading P&L across the region. Sujeeth brings over four years of leadership experience within SKF, having held key sales and operations roles across the organization. Prior to joining SKF, he led the Sales and Service business for Danfoss Drives India and held senior positions at Tektronix and Fluke, managing diverse markets across India, Southeast Asia, Australia, and New Zealand.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Whole-Time Director | SKF India (Industrial) Limited (SKFINDUS) | — | 2026 |
-| key sales and operations roles across the organization | SKF | — | — |
+| key sales and operations roles | SKF | — | — |
 | led the Sales and Service business | Danfoss Drives India | — | — |
 | senior positions | Tektronix | — | — |
 | senior positions | Fluke | — | — |

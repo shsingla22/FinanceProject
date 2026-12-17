@@ -1,0 +1,518 @@
+{
+ "symbol": "BUILDPRO",
+ "stamp": "f205e99fdfd6a04c8b1023fde4826b65",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:13",
+ "usage": {
+  "input": 87128,
+  "output": 9296,
+  "seconds": 75
+ },
+ "cost_usd": 0.534432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7832.0,
+   "sales_prev_ttm_cr": 6014.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2280.0,
+   "sales_growth_latest_quarter": 0.42946708463949834,
+   "opm_pct": 3.4,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 1009
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857768",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736052",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643054",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538829",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847271",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728597",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Disclosure on determining materiality of an event or information '.",
+    "doc_id": "106492995",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Unaudited Financial Results for the quarter ended June 30, 2025'.",
+    "doc_id": "106493130",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511086",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Shankara Buildpro Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106511218",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Shankara Buildpro Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529839",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release-Q39M FY26\".",
+    "doc_id": "106530381",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'SHANKARA BUILDPRO SURPASSES FY26 VOLUME TARGET OF 1 MILLION TONNES, DELIVERS 32% YOY GROWTH'.",
+    "doc_id": "106579201",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Shankara Buildpro Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629322",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release-Q4 & FY26\".",
+    "doc_id": "106629431",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106643015",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106643122",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106659870",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Shankara Buildpro Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728452",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release-Q1FY27 Results\".",
+    "doc_id": "106728605",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Updates — 'Intimation of New ISIN Pursuant to Sub-division/ Split of Equity Shares of Shankara Buildpro Limited ( the Company )'.",
+    "doc_id": "106806141",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Intimation regarding Sub-Division/Split of Equity Shares'.",
+    "doc_id": "106810358",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Updates — 'Appointment of Mr. Dhananjay Mirlay Srinivas (DIN: 09108483) existing Whole-time Director, as the Managing Director of the Company with effect from 1st November, 2026'.",
+    "doc_id": "106838854",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Shankara Buildpro Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846853",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release- Q2 & H1 FY27\".",
+    "doc_id": "106846950",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106886147",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Clarification regarding typographical error in Outcome of Board Meeting'.",
+    "doc_id": "106886198",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shankara Buildpro is a building-materials marketplace. It sells steel (pipes and tubes, flats, longs and roofing) and non-steel products (fittings and sanitaryware, tiles, plumbing, electricals, lighting and paints). Its customers range from homeowners and contractors to dealers, builders, industrial companies (OEMs) and institutions. It sells through 99 stores and 35 fulfilment centres across 11 states and union territories, and calls itself India's largest distributor and retailer of steel tubes and pipes. Steel is the dominant segment: in Q2 FY27 steel revenue was ₹2,100 crore and non-steel ₹181 crore out of ₹2,280 crore total, so steel is roughly 92% of sales. Management puts the retail and non-retail split at about 50-50. The company was demerged from Shankara Building Products and listed in January 2026.",
+  "new": [
+   {
+    "name": "Expansion into Western India (Maharashtra, Gujarat, Madhya Pradesh)",
+    "kind": "geography",
+    "what": "Over the last few years the company has pushed its steel business beyond its South India base into Maharashtra, Gujarat and Madhya Pradesh. Management says the western region has grown from about 5% of the top line a few years ago to about 20% in the latest quarter. It also says the west accounts for about 20% of volumes. This is the main reason group volume growth has run well ahead of the industry.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "A few years ago; pushed aggressively from FY26 (T4 says western volumes grew about 50% while the south grew about 20%)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Stay aggressive in the western states to take more market share; 'a few more years' before becoming number one there; an analyst's 6 lakh tonne figure was answered only with 'There is potential'",
+     "market": null
+    },
+    "numbers_note": "The 20% share is of the latest quarter's top line (T1). The 50% growth is FY26 western volume growth (T4), when T4 said the west was about 17% of steel. T1 does not give a rupee figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The west is already stated at about 20% of the latest quarter's sales (roughly against the ₹2,280 crore quarter) and is growing faster than the south. Staying within 10-25% three years out is the documented range; going above 25% is not supported by any stated target.",
+    "earnings_effect": "This is currently a drag on margins. Management attributes Q2 margin pressure to competition and entering new markets, which required aggressive marketing. It also says it will keep marketing aggressively in the west, and guides steady-state EBITDA margin to about 3.5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "A few years ago, we were around the western region, contributed only around 5% of our total top line. And we are happy to say that in the last quarter, and now the contribution is up to 20%."
+     },
+     {
+      "doc": "T4",
+      "quote": "I think if we look at broadly the numbers, I think around 50% is our growth in the volume in the western region."
+     },
+     {
+      "doc": "T1",
+      "quote": "Most of the margin hit is more on marketing and all of that rather than on the product"
+     }
+    ],
+    "watch": "Growth in the west is being bought with marketing spend in competitive markets, so the region may hold back group margins for years before it matures."
+   },
+   {
+    "name": "Entry into Rajasthan",
+    "kind": "geography",
+    "what": "In Q2 FY27 the company entered its first new state in the documents' period, opening a fulfilment centre in Jaipur. Management describes it as a strategic step for its western foothold, driven by an existing manager who wanted to lead the state. Management also says it will deepen existing states rather than enter more new ones for about three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (first fulfilment centre in Jaipur)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given. This changes what was said in May 2026 (T3), when management said it was not contemplating moving out of existing geographies.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for Rajasthan.",
+    "earnings_effect": "Not stated specifically. Management says new territories need continuous marketing spend, which weighs on margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Your company is happy to announce that we have added a new state to the Shankara geography with our first fulfillment center in Jaipur, Rajasthan and a new store in Nanded, Maharashtra, strengthening our presence in Western India."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking currently to expand our holdings in the current states. Maybe after 3 years we will look at maybe newer states and different markets of the country."
+     }
+    ],
+    "watch": "The entry rests on one manager and a single fulfilment centre, with no stated economics."
+   },
+   {
+    "name": "Flat steel products portfolio",
+    "kind": "product",
+    "what": "The steel business was historically built on pipes, tubes and longs. Management says it began focusing on long and flat products 'in a big way' in FY26, and that this drove that year's volume surge. Flats are now stated at about 50% of the steel mix, against about 25% for tubes. Most recent volume growth has come from flats and longs.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "FY26 ('this year' in the February 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Diversify into multiple steel products; flats expected to grow at 'a slightly faster pace' than tubes",
+     "market": null
+    },
+    "numbers_note": "The roughly 50% figure is of the steel mix (T1). Steel is about 92% of total sales (₹2,100 crore of ₹2,280 crore in Q2 FY27). No rupee revenue for flats is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Flats are stated at about 50% of the steel mix, and steel is about 92% of total sales. Flats are therefore already far above 25% of company sales.",
+    "earnings_effect": "Management treats this as margin-supportive. It agreed with an analyst that flats and longs carry higher margins, and expects a better steel mix to help EBITDA. Steel EBITDA overall is stated at 2.5-3%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, tubes would be around 25% and then flats around 50% and the remaining is mixed between longs, CMTs and roofing."
+     },
+     {
+      "doc": "T4",
+      "quote": "See what we have done this year, we have started focusing on long and flat products in a big way. That has resulted in this kind of volume growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, that is the focus that we need to diversify into multiple steel products. Yes, it should help us overall grow the EBITDA."
+     }
+    ],
+    "watch": "Flats are a commodity sold to price-sensitive buyers, so their stated margin benefit has not yet produced a step-up in group margins."
+   },
+   {
+    "name": "E-commerce channel (Buildpro.store and third-party platforms)",
+    "kind": "platform",
+    "what": "The company sells online through its own Buildpro.store and through third-party platforms, aiming for a roughly 50:50 split. Online revenue rose from ₹5 crore in FY25 to ₹22 crore in FY26. Management presents the channel mainly as a discovery and customer-acquisition tool that drives store footfalls.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY25 (₹5 crore base)",
+    "numbers": {
+     "revenue_cr": 22,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 322,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "targeting revenues of INR 35 crore in FY27 and INR 50 crore in FY28",
+     "market": null
+    },
+    "numbers_note": "The documents do not state a share of sales. ₹22 crore against FY26 revenue of ₹6,826 crore is about 0.3%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The FY28 target of ₹50 crore is about 0.6% of the ₹7,832 crore trailing sales.",
+    "earnings_effect": "Not stated in numbers. The presentation says the own-portal half of the mix 'balances reach with margin' and calls the channel a lower-cost growth route.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our e-commerce division has witnessed substantial growth in FY26, clocking in at INR 22 crore, an increase of 322% year-on-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are optimistic on scaling up this division and are targeting revenues of INR 35 crore in FY27 and INR 50 crore in FY28."
+     }
+    ],
+    "watch": "Even if the targets are met, the channel stays immaterial to group sales."
+   },
+   {
+    "name": "Private-label brands (e.g. 'Ganga' UPVC roofing)",
+    "kind": "product",
+    "what": "The company has begun selling own-brand products. It imports UPVC roofing from China under its own 'Ganga' brand, and says it is pushing white-label products in all verticals to lift retail profitability. Management has said future cash will go partly into promoting these private labels.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Around FY26 to FY27 (stated as already started in the May 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Building on private label brands in all verticals",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for private labels.",
+    "earnings_effect": "The stated aim is higher retail profitability. In the near term it needs spending on promotion and advertisement.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have already started importing material from China, which we are branding with our own brand of Ganga."
+     },
+     {
+      "doc": "T2",
+      "quote": "Secondly, also we are focusing a lot of effort on increasing our product labels so that definitely in our retail segment we can increase profitability and push up our own white label products."
+     }
+    ],
+    "watch": "There is no disclosure of how much private labels sell, so their margin benefit cannot yet be checked."
+   },
+   {
+    "name": "Newer non-steel categories: electricals, lighting, paints, PVC/CPVC and UPVC roofing",
+    "kind": "product",
+    "what": "Within non-steel, the company is building categories beyond its core of fittings, sanitaryware and tiles. These are electricals, lighting, paints, CPVC/PVC pipes and UPVC roofing. Electricals and accessories grew about 40% in Q1 FY27, and lighting and paints grew on a small base. These categories are meant to help non-steel reach the ₹750 crore FY27 and ₹925 crore FY28 targets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 (lighting and paints described as emerging categories that grew in FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Total non-steel (all categories): INR 750 crore in FY27 and INR 925 crore in FY28; 12%-15% of revenue in 2-3 years",
+     "market": null
+    },
+    "numbers_note": "The 40% growth is for accessories and electricals in Q1 FY27 (T2). The rupee targets are for all of non-steel, not these categories alone. Total non-steel was ₹345 crore in H1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate revenue or target is given for these categories. All of non-steel is targeted at 12-15% of revenue, but the newer categories' share of that is not stated.",
+    "earnings_effect": "Non-steel carries a higher margin than steel: about 5% EBITDA versus 2.5-3% for steel (T1). In May 2026 (T3) the non-steel figure was stated as 6.5%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Accessories and electricals grew by about 40%, albeit on a smaller base."
+     },
+     {
+      "doc": "P1",
+      "quote": "Lighting and Paints, the newer categories, grew on a small base and broaden the product mix."
+     }
+    ],
+    "watch": "These categories are small and competitive, and the overall ₹750 crore non-steel target needs a faster H2 than H1's 16% growth."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Government infrastructure spending and a shift toward steel structures and steel buildings are lifting steel demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Second would be that there has been a lot of government spending in infrastructure and a lot more demand for steel structures, steel buildings."
+   },
+   {
+    "condition": "Safeguard duties on steel imports have firmed domestic steel prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The implementation of safeguard duties on steel imports has helped domestic prices settle at firmer levels, providing a more conducive operating backdrop entering FY27."
+   },
+   {
+    "condition": "The West Asia conflict and gas shortages disrupted the tile industry at Morbi, holding back non-steel. The Q2 FY27 presentation says tiles and plumbing have yet to pick up.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The West Asia crisis and subsequent energy deficit hit the tile industry the most."
+   },
+   {
+    "condition": "Competitive intensity from heavily funded players and credit-heavy small traders has eased. However, the Q2 FY27 call still cites competition as a reason for heavier marketing.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "But yes, the competitive intensity has come down in the last couple of quarters for sure."
+   },
+   {
+    "condition": "Volatile steel prices cause inventory gains and losses, for example a loss of about ₹10 crore in Q1 FY27 and a gain of about ₹15 crore in Q4 FY26.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But if you notice in Q1, because steel prices were steadily on the downturn, we did have almost a 10-pro hit on our inventory."
+   }
+  ],
+  "summary": "Little at Shankara Buildpro is new to the company. Most of what has changed is an extension of its steel distribution model into new products and regions. The two changes that already matter are the flat steel portfolio and the western-region push. Flats are about half the steel mix after a big push in FY26, and the west is now about 20% of sales, up from about 5% a few years ago. Together these explain growth well ahead of the industry: trailing sales are ₹7,832 crore against ₹6,014 crore, and Q2 FY27 sales rose 43%. Smaller new threads are the Rajasthan entry, private-label brands such as Ganga, newer non-steel categories such as electricals, lighting and paints, and e-commerce. E-commerce is targeted at only ₹50 crore by FY28, under 1% of sales. On earnings, management guides to a steady-state EBITDA margin of about 3.5%, aspiring to about 4% in two to three years. It expects that to come from steel mix, scale and higher-margin non-steel (about 5% EBITDA versus 2.5-3% for steel). However, Q2 FY27 margin was only 3.39%, because new markets and competition required heavier marketing. Still unproven are whether the west can mature into higher margins, whether private labels and the new categories become large enough to matter, and whether non-steel can reach the ₹750 crore FY27 target given weak tiles and plumbing. The founder and managing director also died in October 2026, though leadership is outside this reading.",
+  "nothing_new_because": null
+ }
+}

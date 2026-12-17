@@ -1,0 +1,860 @@
+{
+ "symbol": "INDGN",
+ "stamp": "219969adb50c058c5302f299535d6d00",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:40:38",
+ "usage": {
+  "input": 148361,
+  "output": 15355,
+  "seconds": 120
+ },
+ "cost_usd": 0.900544,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4130.0,
+   "sales_prev_ttm_cr": 3041.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1122.0,
+   "sales_growth_latest_quarter": 0.3955223880597014,
+   "opm_pct": 17.0,
+   "industry": "Healthcare Research, Analytics & Technology",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 462
+  },
+  "left_out": [
+   "the end of T1 (it runs to 156,726 characters)",
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106884932",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843000",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746698",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728139",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611705",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-07",
+    "title": "Investor presentation",
+    "doc_id": "106880299",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835275",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106436016",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472740",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106483912",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106485386",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106505300",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \" Life Sciences Leader Jill DeSimone and Private Equity Executive Neeraj Bharadwaj Join Indegene s Board \".",
+    "doc_id": "106510933",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Indegene Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511790",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \" Indegene Reports Strong Q3 FY26 Performance with 30%+ YoY Revenue Growth \".",
+    "doc_id": "106511810",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Intimation of opening of trading window.",
+    "doc_id": "106511908",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106547724",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106555840",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Agreements — Agreements",
+    "doc_id": "106577447",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106604605",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Indegene Reports 32.8% YoY Growth in Q4FY26, Crosses &#8377;1,000 Crore Quarterly Revenue and &#8377;3,500 Crore Annual Revenue Milestone\".",
+    "doc_id": "106604619",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Trading Window opening",
+    "doc_id": "106604666",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Indegene Identified as a Leader in ISG Provider Lens for Life Sciences Digital Services in Commercial Operations Digital Evolution (Service Providers) Quadrant 2026\".",
+    "doc_id": "106608431",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106610321",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026.",
+    "doc_id": "106699129",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106701305",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Letter to Shareholders in relation to Annual Report of the Company for the financial year 2025-26",
+    "doc_id": "106701976",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Indegene Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717821",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Indegene Delivers Strong Q1 FY27 Performance, Revenue Up 39.7% YoY\".",
+    "doc_id": "106717929",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106746676",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the Transcript of the 28th Annual General Meeting held on August 13, 2026",
+    "doc_id": "106746698",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106749422",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106762755",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Amalgamation/Merger — Amalgamation/Merger of Indirect Wholly Owned Subsidiaries of the Company in Germany",
+    "doc_id": "106778110",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"From Promise to Performance: Life Sciences Leaders Focus on Operationalizing AI to Deliver Enterprise Outcomes at Indegene Digital Summit 2026\".",
+    "doc_id": "106789697",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Indegene Digital Summit 2026 - National Constitution Center, Philadelphia\".",
+    "doc_id": "106808354",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation — Resignation of Mr Mark Francis Dzialga as Non- Executive Director of the company w.e.f. October 29, 2026.",
+    "doc_id": "106818444",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106818457",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Indegene Receives Frost & Sullivan s 2026 Global Enabling Technology Leadership Recognition for AI-Powered Pharma Commercialization\".",
+    "doc_id": "106824360",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106828569",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Indegene Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835200",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation — Resignation of Ms Srishti Ramesh Kaushik as Company Secretary & Compliance Officer of the company w.e.f. December 02, 2026.",
+    "doc_id": "106835245",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Indegene Delivers Strong Q2 FY27 Performance, H1 USD Revenue Growth Reaches a Four-Year High\".",
+    "doc_id": "106835268",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106835289",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"C-CAMP and Imperial College London Announce Indegene as First Industry Partner of Indo-UK Life Science Corridor\".",
+    "doc_id": "106865825",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indegene sells outsourced commercial, medical, regulatory and safety work to global life sciences companies, delivered through its own technology and GenAI platforms. Its work covers content production, omnichannel marketing to doctors, medical writing, regulatory submissions, pharmacovigilance and medico-legal review. In Q2 FY27, Enterprise Commercial Solutions made up 71.3% of revenue, Enterprise Medical Solutions 24.5% and Others (including clinical) 4.2%. By geography, North America was 74.5% and Europe 22.9%; by customer type, large biopharma was 91.8%. The company had 107 active clients and works with all of the top 20 global pharma companies.",
+  "new": [
+   {
+    "name": "BioPharm acquisition (omnichannel data and targeting, Tandem data)",
+    "kind": "acquisition",
+    "what": "BioPharm is a US omnichannel and brand-activation business with 20+ years of Tandem data on how physicians respond to promotion. Indegene bought it in October 2025, its largest acquisition to date. It doubled Indegene's physician profiles from 1.8 million to 3.6 million+. Integration finished ahead of plan, and BioPharm's data now underpins the large outcome-based omnichannel deal and other large pursuits.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "October 2025",
+    "numbers": {
+     "revenue_cr": 190,
+     "revenue_period": "FY26 (about five months after closing)",
+     "share_of_sales_pct": 5.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The second earn-out tranche needs revenue growth above 15% in calendar 2026 over 2025; management expects the payout to be close to the maximum.",
+     "market": null
+    },
+    "numbers_note": "US$21.5 million FY26 contribution converted at about 88.45 ₹/US$, the rate implied by FY26 revenue of ₹35,105 million = US$396.9 million. Share is of FY26 revenue. Acquisition cost is given as ₹882 crore in one place and ₹887 crore (US$104 million, US$19 million earn-out due in 2027) in another.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "BioPharm contributed about US$21.5 million of FY26's US$396.9 million (5.4%) for only part of the year. It is no longer reported separately.",
+    "earnings_effect": "About US$1.5 million of annual cost savings were realised and reinvested in sales. BioPharm carries higher third-party costs (20–22% of revenue versus 6–7% for Indegene). Amortisation from the deal depressed PAT and is expected to step down from Q3 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "BioPharm, acquired in October 2025 for approximately INR882 crores, this is our largest acquisition to date."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our USD397 million revenue last year, out of which approximately 21.5 came from BioPharm"
+     },
+     {
+      "doc": "T2",
+      "quote": "The second tranche of payment requires revenue growth in excess of 15% in calendar year 2026 over 2025."
+     }
+    ],
+    "watch": "Growth is no longer disclosed separately, so its standalone progress cannot be tracked after the earn-out year."
+   },
+   {
+    "name": "Outcome-based, rep-less commercial engine for a $1B+ mature-brand portfolio",
+    "kind": "order",
+    "what": "A top-5 client gave Indegene a US$10 million+ ACV contract, paid purely on outcomes. Indegene runs a US portfolio of mature brands approaching patent expiry with no sales reps, combining brand strategy, Tandem data, medical and MLR work, and operations. Revenue is recognised only when the client accepts the outcomes, so costs ran ahead of revenue and recognition is expected to peak in Q4 FY27. In T1 the portfolio is described as US$2 billion and 12 brands (earlier documents said north of US$1 billion), and management calls the model replicable.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Signed in Q3 FY26 (December 2025); live from Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 96,
+     "capex_cr": null,
+     "target": "Revenue to be recognised more meaningfully in Q4 FY27; 1% to 1.5% favourable impact on margins",
+     "market": "Around $400 billion of mature products face loss of exclusivity"
+    },
+    "numbers_note": "Order value is the lower bound of US$10 million ACV, converted at about 95.5 ₹/US$ (Q2 FY27 ₹11,223 million = US$117.5 million).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "US$10 million+ a year is about ₹96 crore, roughly 2.3% of ₹4,130 crore trailing sales. The client is discussing more brands and growth brands, but no figure is given for that.",
+    "earnings_effect": "Higher margin once recognised. Costs are already in the P&L, so most of the revenue is expected to flow to profit; management cites a 1–1.5% EBITDA margin uplift.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the large omnichannel engagement deal, this was one of our largest that we announced in our quarter 3 earnings call last year, north of $10 million in ACV is a pure outcome-based contract"
+     },
+     {
+      "doc": "T5",
+      "quote": "The mandate covers personalized GenAI targeting across a multiproduct U.S. portfolio, which is north of $1 billion, approaching patent expiry."
+     },
+     {
+      "doc": "T3",
+      "quote": "that should also see 1% to 1.5% favorable impact on margins"
+     }
+    ],
+    "watch": "Revenue depends on hitting full-year outcome thresholds, which are confirmed only around February–March, and recognition has already slipped from Q3 to Q4."
+   },
+   {
+    "name": "Tectonic (GenAI creative and content model)",
+    "kind": "product",
+    "what": "Tectonic combines GenAI with creative expertise to replace slow agency creative cycles. The largest customer contracted it for Germany at the end of FY26, then extended it to Spain and Canada in successive quarters. The scope contracted keeps growing, but uptake by local brand teams is slow, and management says it is not a standalone unit as the lines with Agentic AOR and production blur.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Start of FY26; Germany contract at end of FY26",
+    "numbers": {
+     "revenue_cr": 16,
+     "revenue_period": "Q2 FY27 quarterly run rate",
+     "share_of_sales_pct": 1.4,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Contracts have crossed more than $2 million a quarter",
+     "market": null
+    },
+    "numbers_note": "US$1.7 million a quarter converted at about 95.5 ₹/US$. Growth is from a run rate of about US$1 million a quarter. Share is against Q2 revenue of ₹1,122 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The contracted run rate above US$2 million a quarter is about ₹76 crore a year, under 2% of ₹4,130 crore trailing sales.",
+    "earnings_effect": "Investment phase. Costs of contracted Tectonic work are carried while revenue builds slowly, which weighed on margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Tectonic has grown from a run rate of about $1 million a quarter to $1.7 million this quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "While Tectonic wins continue to accumulate with the largest customer, the ramp-up in this case remains slow."
+     }
+    ],
+    "watch": "Adoption by decentralised brand teams at the largest client is lagging the signed scope."
+   },
+   {
+    "name": "Agentic AOR / Zero Agency Model (AI agency-of-record)",
+    "kind": "business_line",
+    "what": "Indegene is moving upstream into agency-of-record work: strategy, concepting and creative. It uses agents to produce concepts in days rather than months. A top-20 pharma pilot became a full-scale engagement above US$1 million. One client launched a 'Zero Agency Model' to pull agency spend into Indegene's centralised model by 2030–2032, and another client is about to move 90% of its budget to this model.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Pilot shown in Q4 FY26; full-scale engagement in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Agency spend to be pulled into a centralized model by 2030–2032 at one client; eight of the top 20 discussing a similar model",
+     "market": "The commercial TAM where we play is around $30–35 billion"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one engagement above US$1 million is sized. No revenue figures are given for the Zero Agency programme or the 90% budget shift.",
+    "earnings_effect": "Not stated separately. It is part of the investments that held back margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "our push upstream in the content value chain delivered another success this time through our GenAI-led Agentic AOR with a top 20 pharma company, where an initial pilot, which we had spoken about earlier, turned into a full-scale engagement north of $1 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "One is called the Zero Agency Model, under which agency spend will be pulled into a centralized model in our space by 2030–2032."
+     },
+     {
+      "doc": "T1",
+      "quote": "The client is on the verge of shifting 90% of the budget into this model, which will also help them integrate creative and production."
+     }
+    ],
+    "watch": "Pharma adoption is slow and measured, and management itself says change will take its own time."
+   },
+   {
+    "name": "NEXT Medical Writing platform / One-Click Submissions",
+    "kind": "technology",
+    "what": "This GenAI platform drafts regulatory, safety and medical documents on one evidence thread. On a supplemental NDA for a top-20 pharma company, it halved the time to a full first draft, with drafts 70% ready for humans to finish. Management says the next steps are NDAs and IND submissions.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilots in FY26; sNDA completed recently per the December 2026 Investor Day",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Regulatory and Medical Affairs operations spend $24 B"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given. The Medical segment it sits in was 24.5% of Q2 revenue and grew 22.8% YoY, slower than Commercial.",
+    "earnings_effect": "Not stated. Platform R&D spend is a little above 2% of revenue and is expensed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We were able to reduce the time to the first draft by 50%."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, in regulatory, the timeline from database lock to submission has typically been 26 weeks, and we have been able to bring that down to four weeks."
+     }
+    ],
+    "watch": "It is proven on a single sNDA; whether it scales into recurring revenue is not shown."
+   },
+   {
+    "name": "End-to-end commercialization hubs for mid-sized and emerging biotech/pharma",
+    "kind": "customer_class",
+    "what": "Indegene is building integrated 'commercial hubs' and digital competency centres for mid-sized and rare-disease companies. In these hubs it runs content, campaigns, analytics and patient finding together, and in some cases launches products end to end. Three hubs were set up in the last two or three quarters, and one emerging pharma company signed further work orders worth US$3 million+.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First hub around April–May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3.2,
+     "growth_pct": 47.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share and growth are for the Emerging Biotech customer category in Q2 FY27 (YoY), not for the hubs alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Emerging biotech customers were 3.2% of Q2 FY27 revenue, growing 47.7% YoY. No hub-specific figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already set up three hubs in the last two or three quarters."
+     },
+     {
+      "doc": "T5",
+      "quote": "A midsized biotech firm chose Indegene as a sole commercialization partner entrusting us with full life cycle: CRM implementation, global marketing content creation, and multichannel deployment."
+     }
+    ],
+    "watch": "Smaller biotechs carry more funding and credit risk, which management handles through special deal structures."
+   },
+   {
+    "name": "Strategy consulting practice (London)",
+    "kind": "business_line",
+    "what": "Indegene has built a consulting layer staffed from strategy firms, so it is involved when clients set strategy and not only when they execute. A change-management consulting assignment that started below US$1 million turned within a quarter into a US$3–5 million global content factory mandate.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Go-to-market investments over the last 12 to 18 months",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. Its value is described as pulling through larger operating mandates.",
+    "earnings_effect": "Part of go-to-market investments that cut EBITDA margin by about 150 bps, expected to normalise by Q4 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our consulting practice is operated out of our London office, and we have brought in top talent from leading strategy and consulting firms to build that team."
+     }
+    ],
+    "watch": "Management estimates it will take 24 to 36 months to fully realise these front-end investments."
+   },
+   {
+    "name": "Clinical business (Others segment)",
+    "kind": "business_line",
+    "what": "A relatively large clinical deal signed in the December 2025 quarter with a new customer ramped up in August 2026. This lifted the small Others segment, which includes clinical work.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Deal signed December quarter FY26; ramp-up August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4.2,
+     "growth_pct": 63.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Drug Discovery and Clinical Trial operations spend $36 B"
+    },
+    "numbers_note": "Share and growth are for the whole Others segment in Q2 FY27 (YoY).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The Others segment, which includes clinical, was 4.2% of Q2 FY27 revenue. Management expects a further uptick as the deal annualises in Q3.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we had announced a deal in December quarter, which was a relatively large deal contributing to the Clinical segment, which is part of the Others segment."
+     }
+    ],
+    "watch": "The base is small and depends on one large deal."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-29",
+    "what": "Q3 FY26 wins: two contracts above US$10 million ACV each, plus one above US$5 million ACV (US$20 million TCV).",
+    "customer": "Not named (one is a top-5 client)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Significant new marquee deal wins with 2 customer contracts exceeding $10 million ACV each across"
+   },
+   {
+    "date": "2026-07-31",
+    "what": "Pure outcome-based omnichannel contract above US$10 million ACV.",
+    "customer": "A top-5 customer",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "the large omnichannel engagement deal, this was one of our largest that we announced in our quarter 3 earnings call last year, north of $10 million in ACV is a pure outcome-based contract"
+   },
+   {
+    "date": "2026-10-30",
+    "what": "US$5 million+ mandate to migrate the content platform in geographies outside the US; the largest Q2 FY27 win.",
+    "customer": "Existing top-5 customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In the largest new deal win of this quarter, we won a mandate from our existing top 5 customer to migrate the content platform in new geographies outside the U.S."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "US$3–5 million global content factory across commercial and medical content.",
+    "customer": "A top-20 pharma company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "One quarter later, it has become a mandate to set up a global content factory across Commercial and Medical content for the company's international business."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "US$3–5 million global digital content deal, replacing a large incumbent.",
+    "customer": "A top-30 global pharma company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Finally, the last large deal win is from a top 30 global pharma company to manage their global digital content where we are replacing a large incumbent."
+   },
+   {
+    "date": "2026-07-31",
+    "what": "US$3–5 million content platform migration.",
+    "customer": "A top-5 customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In Enterprise Commercial segment, we signed 1 deal in the $3 million to $5 million range, where a top 5 customer selected us to migrate their content platform."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "US$3 million+ ACV clinical deal.",
+    "customer": "A new customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We closed 1 deal of $3 million plus ACV in our clinical business with a new customer."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Additional launch work orders totalling US$3 million+.",
+    "customer": "A US-based emerging pharma company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have now signed multiple additional work orders, aggregating $3 million plus to continue assisting them with their launch activities."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Tectonic engagement for Germany, later extended to Spain and Canada.",
+    "customer": "Largest customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We won a significant Tectonic engagement starting with Germany"
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Agentic AOR pilot converted into a full-scale engagement above US$1 million.",
+    "customer": "A top-20 pharma company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "our push upstream in the content value chain delivered another success this time through our GenAI-led Agentic AOR with a top 20 pharma company, where an initial pilot, which we had spoken about earlier, turned into a full-scale engagement north of $1 million."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-01",
+    "kind": "acquisition",
+    "with": "BioPharm",
+    "what": "Acquisition of a US omnichannel and brand-activation business with Tandem physician-response data.",
+    "opens": "Data-driven omnichannel targeting and US brand-side engagement.",
+    "value_cr": 882,
+    "doc": "T3",
+    "quote": "BioPharm, acquired in October 2025 for approximately INR882 crores, this is our largest acquisition to date."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Warn & Company and Cake Kommunikations",
+    "what": "Acquisitions of European firms bringing people and local client relationships.",
+    "opens": "Brand engagement and local credibility in key European markets such as Germany.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Alongside it, Warn & Company and Cake Kommunikations brought people with deep expertise and strong local relationships across key European markets."
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "technology_tie_up",
+    "with": "Frontier AI labs and other technology companies",
+    "what": "A dedicated partnership team in the US and India working with tech-ecosystem players.",
+    "opens": "Last-mile deployment of frontier AI models in pharma workflows.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have put a dedicated partnership team in place in the U.S. and India and are partnering with multiple players in the broader tech ecosystem."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "partnership",
+    "with": "C-CAMP and Imperial College London",
+    "what": "First industry partner of the Indo-UK Life Science Corridor.",
+    "opens": "Knowledge and talent exchange and entrepreneurship programmes; no commercial value stated.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "The Centre for Cellular and Molecular Platforms (C-CAMP), in partnership with Imperial College London, welcomed Indegene as the first industry partner of the"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI is pushing pharma to centralise commercial and medical operations under fewer, enterprise-level partners.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "AI is going to reward centralization, and we are designed for that."
+   },
+   {
+    "condition": "GenAI-led price deflation at contract renewals, which management says is no worse than in the past.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I would say that somewhere in the vicinity of 30–45% of the contracts is where we see a bit of rate deflation."
+   },
+   {
+    "condition": "A large patent cliff is forcing pharma to run mature brands more cheaply and to fund launches.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "At the same time, more than $400 billion worth of revenue faces patent expiry over the next decade."
+   },
+   {
+    "condition": "Pharma funding, M&A and drug approvals have recovered, which means more launches that need content and evidence work.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Capital is back. Approvals are at a record pace."
+   },
+   {
+    "condition": "US drug-pricing pressure (IRA, MFN). Management argues this pushes clients toward efficient partners like Indegene.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In my first earnings call after we listed, I said that we at Indegene believe drug prices will clearly be under pressure."
+   }
+  ],
+  "summary": "Indegene's newest pieces are the BioPharm acquisition, a move upstream into AI-run agency work, and outcome-priced commercial deals.\n\n- **BioPharm:** bought in October 2025 for about ₹882–887 crore. It added about US$21.5 million (about ₹190 crore, 5.4%) to FY26 revenue in part of a year and is now fully embedded.\n- **Outcome-based rep-less deal:** a US$10 million+ ACV (about ₹96 crore, roughly 2.3% of sales) contract managing a mature-brand portfolio for a top-5 client. Revenue is recognised mainly in Q4 FY27 and is expected to add 1–1.5 points of EBITDA margin, because its costs are already in the P&L.\n- **Tectonic:** runs at only about US$1.7 million a quarter, with contracts above US$2 million a quarter (under 2% of sales).\n- **Agentic AOR / Zero Agency Model:** has one engagement above US$1 million and large stated ambitions, but no revenue figures.\n- **Smaller adjacencies:** the medical writing platform, mid-size biotech commercial hubs, a London consulting practice and a clinical deal are early or small.\n\nTogether these support management's stated mid-teens dollar organic growth. Management also targets a return to 19–20% EBITDA margin by Q4 FY27 from 16.7% in Q2 FY27, as go-to-market investment is absorbed. What is still unproven: slow adoption by client brand teams, the full-year outcome thresholds on the large deal, and mid-single-digit GenAI rate deflation on renewals. The company states no order book.",
+  "nothing_new_because": null
+ }
+}

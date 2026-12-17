@@ -140,7 +140,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Delays in adapting to these changes may affect the institute's competitiveness and regulatory compliance.”
 - *annual report, year to 31 Mar 2026* — “Utilisation has been reduced to meet the onboard training slots available in SCI fleet vessels and the availability of hostel accommodation at MTI”
 
-**Across the industry** (Investment Company): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Investment Company): of the 12 other companies read, 67% have a condition working for them that is at least moderate.
 
 ## Management
 

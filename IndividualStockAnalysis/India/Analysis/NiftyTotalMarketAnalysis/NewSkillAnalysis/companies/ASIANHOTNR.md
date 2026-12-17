@@ -78,7 +78,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “The Indian hospitality sector continues to witness significant capacity additions by domestic and international hotel operators, alternate accommodation providers, and online travel platforms.”
 - *annual report, year to 31 Mar 2026* — “Foreign exchange fluctuations have also impacted the operations of the Company.”
 
-**Across the industry** (Hotels & Resorts): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Hotels & Resorts): of the 16 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

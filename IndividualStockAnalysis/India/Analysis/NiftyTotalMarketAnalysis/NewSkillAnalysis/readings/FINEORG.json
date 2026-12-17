@@ -1,0 +1,585 @@
+{
+ "symbol": "FINEORG",
+ "stamp": "67b1538570dae9cb07285f0cb9bcecdb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:36",
+ "usage": {
+  "input": 60220,
+  "output": 10693,
+  "seconds": 85
+ },
+ "cost_usd": 0.45474000000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2603.0,
+   "sales_prev_ttm_cr": 2309.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 729.0,
+   "sales_growth_latest_quarter": 0.22110552763819102,
+   "opm_pct": 25.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 437
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641957",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842983",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106733870",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Financial Results as on September 30, 2025'.",
+    "doc_id": "106458120",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — the incorporation of a wholly owned subsidiary",
+    "doc_id": "106476451",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490151",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Fine Organic Industries Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106531947",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Q3 & 9M FY26 Performance Highlights\".",
+    "doc_id": "106534098",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106602828",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Fine Organic Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629748",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Approved the Acquisition of 80% of paid up capital of Olefine Organics SDN. BHD. , Malaysia '.",
+    "doc_id": "106629893",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — Appointment of Mr. Shailendra Nadkarni as an Additional Director in the capacity of Non- Executive Independent Director",
+    "doc_id": "106629902",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — 24th Annual General Meeting to be scheduled on August 18, 2026",
+    "doc_id": "106629908",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press release on the Audited Standalone and Consolidated Financial Results of the Company for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106632407",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Cessation — Cessation of Mr Vijay Prabhu and Mr Mayukh Warawdekar as Other of the company w.e.f. July 10, 2026.",
+    "doc_id": "106693811",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Update On Full And Final Settlement Insurance Claim'.",
+    "doc_id": "106719942",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Fine Organic Industries Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106731211",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Investor release on the unaudited financial results of the Company for the quarter ended June 30, 2026.\".",
+    "doc_id": "106733868",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — updates on Acquisitions",
+    "doc_id": "106748857",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Execution of Share Transfer Agreement'.",
+    "doc_id": "106766735",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776906",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782158",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106837480",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Fine Organic Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839880",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106839898",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press release on the unaudited financial results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106842984",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850582",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106870759",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Intimation regarding change in Corporate Office Address of KFin Technologies Limited, the Registrar and Share Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106875154",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Investment in Fine Organics Americas LLC, a wholly owned subsidiary",
+    "doc_id": "106882952",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Fine Organic Industries makes oleochemical-based specialty additives: food emulsifiers and other food additives, polymer and plastic additives, feed nutrition additives, cosmetic emollients (CosPha), coating additives and other specialty additives. It sells them to domestic and multinational manufacturers in India and abroad. The documents give no split of sales by segment. They do give the split by geography: exports were about 58% of revenue and domestic sales 42% in H1 FY27. Consolidated revenue was ₹2,366 crore in FY26 and ₹729 crore in the September 2026 quarter. In May 2026 management said all plants were running at almost full capacity.",
+  "new": [
+   {
+    "name": "JNPA SEZ export plant (Fine Organic Industries (SEZ) Pvt Ltd)",
+    "kind": "capacity",
+    "what": "This is a new wholly owned subsidiary building an export-only plant in the JNPA special economic zone. Its first phase will take over products the company already exports from its existing plants, which frees capacity in those plants for domestic demand. Contractors have been onboarded and equity keeps being infused, with ₹247.5 crore invested by Q2 FY27 and a further ₹50 crore in November 2026. Management expects commercial production in the second half of FY28. Management describes the plant as the main source of growth after a period of capacity constraint.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Subsidiary incorporated October 10, 2023; investment announced in the prior year; construction spending began around May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 750,
+     "target": "commencement of commercial production sometime during FY '28; second half '28 will be possible",
+     "market": null
+    },
+    "numbers_note": "Management gave the capex as ₹700 to ₹750 crore and said the majority goes to Phase 1, with some base work for Phase 2; the field shows the upper end. Equity infused is ₹247.5 crore per P1 plus ₹50 crore per F025, which makes about ₹297.5 crore (my sum). The Board-approved investment limit was raised from ₹300 crore to ₹420 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refused to give a revenue figure: 'No idea... the prices are so volatile.' Phase 1 mainly moves existing export volumes, so the added sales depend on how fast the freed Ambernath capacity fills, and that is not quantified.",
+    "earnings_effect": "This is an investment phase. Employee costs rose about 15% in FY26 partly because of hiring for the SEZ plant, and management expects similar growth in FY27. Management guided that sales would stay flat until the plant is commissioned. The chairman said he could not say what margins would look like after the SEZ and US plants.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So as far as SEZ investment is concerned, we have already announced it last year, as we said, the investment is approximately INR 700 crores to INR 750 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "As communicated earlier, we expect the commencement of commercial production sometime during FY '28."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Board has additionally approved an equity infusion of ₹120 crores in SEZ for the ongoing project."
+     }
+    ],
+    "watch": "Construction only started recently and the timeline has already slipped from early hopes to H2 FY28, so a further delay would extend the flat-volume period."
+   },
+   {
+    "name": "US manufacturing plant (Fine Organics Americas LLC, South Carolina)",
+    "kind": "geography",
+    "what": "This is a wholly owned US subsidiary that has acquired about 160 acres in Jonesville, South Carolina, to build the company's first overseas manufacturing plant. It is planned in at least three phases, starting with a deliberately conservative Phase 1. All approvals are in place, but contractors had not been finalised as of May 2026. Further capital of US$3.5 million was contributed in December 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated May 12, 2025; land acquired by FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "once we start the construction, the plant should be commissioned within 18 to 24 months",
+     "market": null
+    },
+    "numbers_note": "Equity of US$1.12 million is stated in T1 as about ₹9.6 crore. The December 2026 contribution of US$3.5 million is about ₹29.75 crore at an assumed ₹85 per US$, because the document gives no rate. Management said the project cost would be announced 'within next quarter', but the documents give none.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, capacity or revenue figure is given. Management declined to give capacity figures but said Phase 1 sales 'will not be an issue' because customer approvals already exist.",
+    "earnings_effect": "Not stated. Management expects 'some issues, some problems' in the first one to two years of US operations. It said a 10% to 15% US import duty will affect costs but is acceptable.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have infused equity investment of approximately USD 1.12 million equivalent to approximately INR 9.6 crores and subsidiary has acquired around 160 acres of land in Jonesville, Union County in South Carolina."
+     },
+     {
+      "doc": "T1",
+      "quote": "So once we start the construction, the plant should be commissioned within 18 to 24 months."
+     },
+     {
+      "doc": "F027",
+      "quote": "on December 09, 2026, made an investment of USD 3,500,000 (United States Dollars Three Million and Five Hundred Thousand only) in Fine Organics Americas LLC"
+     }
+    ],
+    "watch": "Construction had not started as of the last call, and the project cost is undisclosed. Management itself flagged that it has no experience running a plant in the US."
+   },
+   {
+    "name": "Acquisition of 80% of Oleofine Organics Sdn Bhd, Malaysia (OFM)",
+    "kind": "acquisition",
+    "what": "The company bought 80% of OFM, a Malaysian maker of palm-based food additives that sells mainly to Asian countries. The deal completed on September 9, 2026. Of the stake, 50% came from Smoothex Chemicals, a promoter group entity. Management calls the deal strategic because it puts the company at the source of palm and palm kernel oil. It plans to expand OFM 'in a sizable way' into other specialty lines.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval May 19, 2026; completed September 9, 2026",
+    "numbers": {
+     "revenue_cr": 54,
+     "revenue_period": "turnover as of January 31, 2026 (about MYR 23.3 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 80.17,
+     "capex_cr": null,
+     "target": "We are definitely going to expand that in a sizable way.",
+     "market": null
+    },
+    "numbers_note": "Management corrected the turnover figure from ₹44 crore to ₹54 crore in the transcript. The acquisition cost was RM 34,208,000, or ₹80.17 crore, per P1.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "OFM's turnover of about ₹54 crore is about 2.1% of the ₹2,603 crore trailing consolidated sales. The planned expansion is not quantified, so the band rests on today's size.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The acquisition process was completed on September 9, 2026 at a total acquisition cost of RM 34,208,000 equivalent to ₹80.17 crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "The revenue is approximately INR 54 crores as of now, and there is a lot of scope of expansion there."
+     }
+    ],
+    "watch": "Most of the stake was bought from a promoter group entity, and the expansion is queued behind the SEZ and US projects, which share the same limited project team."
+   },
+   {
+    "name": "Thailand venture (FOIT) becomes a subsidiary",
+    "kind": "acquisition",
+    "what": "Fine Organic Industries (Thailand) was a joint venture. After the OFM deal, the company directly or indirectly controls about 53% of its voting power, so FOIT is now consolidated as a subsidiary. The company added about ₹6.17 crore of equity in FY26. The Thailand plant runs at full scale. A planned expansion is deferred until the SEZ project team is free.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Subsidiary with effect from September 9, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue for FOIT. The FY26 equity infusion was about ₹6.17 crore, or THB 22.5 million.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity figure is stated for FOIT.",
+    "earnings_effect": "Not stated separately. The consolidated share of loss from joint ventures was ₹4.4 crore in H1 FY27, but the documents do not attribute it to FOIT.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Accordingly FOIT has becomes a subsidiary of FOIL within the meaning of Section 2(87) of the Companies Act, 2013 as FOIL directly or indirectly controls ~53% of the total voting power in FOIT."
+     }
+    ],
+    "watch": "The Thailand expansion is explicitly on hold behind the SEZ and US priorities."
+   },
+   {
+    "name": "Dubai subsidiary for GCC markets (Fine Organics FZE)",
+    "kind": "geography",
+    "what": "This is a wholly owned subsidiary in Jebel Ali, Dubai, incorporated in December 2025. Its purpose is to build local presence across the GCC countries and improve supply to West Asian customers. The company has made a small equity infusion so far.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated December 24, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The equity infused is AED 2 lakh, or about ₹49.5 lakh (₹0.495 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is stated. The entity is a distribution and supply-chain presence, not a plant.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q4 FY '26, we infused equity of Dirham 2 lakh, approximately INR 49.5 lakh into the subsidiary."
+     },
+     {
+      "doc": "F002",
+      "quote": "a wholly owned subsidiary of the Company has been incorporated in Dubai, United Arab Emirates under the name Fine Organics FZE."
+     }
+    ],
+    "watch": "The West Asia conflict is currently disrupting ports and freight in this region."
+   },
+   {
+    "name": "Feed nutrition additives division",
+    "kind": "business_line",
+    "what": "Feed nutrition additives were started in 2018-2019 with one product, mainly as replacements for antibiotics in animal feed. The division now has 14 to 15 commercialised products. Management describes it as 'growing very well' but gives no figures.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2018-2019",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, share or growth figure for this division.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we started with one product now either in 14- 15 products, all getting commercialised"
+     }
+    ],
+    "watch": "Its size is undisclosed, and like the rest of the company it is limited by plants already running at full capacity."
+   },
+   {
+    "name": "Patalganga food additives plant ramp-up",
+    "kind": "capacity",
+    "what": "The Patalganga plant was commissioned for food additives. It has been ramping up steadily and is expected to run at full capacity in FY27. It is the most recent existing capacity still adding volume.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned in the 2022-2026 period",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect the plant to operate at full capacity during the next financial year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for the plant.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Patalganga facility, which was commissioned for food additives It has also seen a steady ramp-up, and we expect the plant to operate at full capacity during the next financial year."
+     }
+    ],
+    "watch": "Even with this plant full, management guided flat volumes until the SEZ plant starts."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-09",
+    "kind": "acquisition",
+    "with": "Oleofine Organics Sdn Bhd, Malaysia (bought from Smoothex Chemicals Pvt Ltd, a promoter group entity, and other shareholders)",
+    "what": "Acquired 80% of OFM, which makes palm-based food additives",
+    "opens": "Manufacturing in Malaysia close to the palm and palm kernel oil raw material, plus Asian export markets",
+    "value_cr": 80.17,
+    "doc": "P1",
+    "quote": "The acquisition process was completed on September 9, 2026 at a total acquisition cost of RM 34,208,000 equivalent to ₹80.17 crores"
+   },
+   {
+    "date": "2026-09-09",
+    "kind": "joint_venture",
+    "with": "Fine Organic Industries (Thailand) Co., Ltd.",
+    "what": "The former joint venture became a subsidiary after the OFM deal, at about 53% combined control",
+    "opens": "Control and consolidation of the Thailand manufacturing base, with an expansion planned later",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Accordingly, FOIT has also become a subsidiary of the Company with effect from September 9, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Vegetable oil raw material prices, especially palm oil, are rising because of the West Asia war, higher crude prices and biodiesel blending mandates in Indonesia and Malaysia. Management expects them to stay high through FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Raw Material prices increased substantially in the H1 FY27 as compared to H1FY26 with marginal increase in Q2FY27 compared to Q1FY27"
+   },
+   {
+    "condition": "Ocean freight has risen because of supply chain disruptions from the West Asia conflict. Many customers have accepted FOB terms and new freight rates.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Ocean freight costs increased substantially in H1 FY27 as compared to H1FY26 and continued to rise QoQ, resulting in higher overall freight and forwarding costs."
+   },
+   {
+    "condition": "Utility costs have risen with fuel prices because of the West Asia crisis.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Utility costs increased substantially in H1 FY27 as compared to H1FY26 primarily due to a rise in fuel prices resulting from the ongoing west Asia crises."
+   },
+   {
+    "condition": "A US import duty of about 10% to 15%, down from an earlier 50%, raises costs for US-bound products. Management considers it acceptable.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And now the duty factor is always there, but it is not a very big factor."
+   },
+   {
+    "condition": "Customers are shifting toward safe, green, bio-based chemistry, which suits the company's oleochemical additives.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And people now want everything based on the safe chemistry, green chemistry. And that is where we have an edge over others."
+   }
+  ],
+  "summary": "What is new at Fine Organic is mostly capacity and geography rather than new products. The ₹700 to ₹750 crore JNPA SEZ export plant is due in H2 FY28 and has about ₹297.5 crore of equity infused so far. A US plant on 160 acres in South Carolina has no disclosed cost and construction had not yet started. The company completed the 80% acquisition of Malaysia's Oleofine (about ₹54 crore turnover, bought for ₹80.17 crore partly from a promoter entity), which also made the Thailand venture a subsidiary, and it has set up a small Dubai subsidiary. Only Oleofine can be sized: about 2% of the ₹2,603 crore trailing sales. Management refused to give revenue figures for the SEZ or US plants, so their potential cannot be judged from the documents. In May 2026 management guided that sales would be 'very flat' until the SEZ plant is commissioned, with any growth coming from price. Even so, consolidated revenue rose 20% in H1 FY27 and the EBITDA margin was about 25%, well above the 18% to 20% management calls sustainable. The documents attribute this period to stable demand amid sharply higher raw material, freight and utility costs. Rising employee costs from project hiring, execution risk on the first US plant, and the timing of the SEZ plant remain unproven.",
+  "nothing_new_because": null
+ }
+}

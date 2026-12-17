@@ -1,0 +1,1276 @@
+{
+ "symbol": "ASHOKA",
+ "stamp": "32c9be0cb3b52b66af96f48c32075ab0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:50",
+ "usage": {
+  "input": 138642,
+  "output": 16666,
+  "seconds": 126
+ },
+ "cost_usd": 0.887888,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6786.0,
+   "sales_prev_ttm_cr": 8820.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1505.0,
+   "sales_growth_latest_quarter": -0.1869259859535386,
+   "opm_pct": 14.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 997
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859124",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748504",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643368",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523283",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451753",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106849105",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-22",
+    "title": "Investor presentation",
+    "doc_id": "106635183",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Awarding of order(s)/contract(s) — Ashoka Buildcon Limited has informed the Exchange disclosure under Reg. 30",
+    "doc_id": "106445066",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445572",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Outcome of the Board Meeting held on 14.11.2025 for approval of unaudited financial results for the quarter ended 30.09.2025",
+    "doc_id": "106445612",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Outcome of Board Meeting — Ashoka Buildcon Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106446367",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Press Release — a press release dated November 15, 2025, titled \"Press Release in respect of Unaudited Standalone and Consolidated Financial Results (Limited Review) for the quarter and half year ended September 30, 2025.\".",
+    "doc_id": "106446753",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106446774",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451715",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455173",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — ' Intimation under regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106456138",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — acquisition of stake in Ashoka Concessions Limited to make it wholly owned subsidiary",
+    "doc_id": "106456440",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Receipt of Work Order for additional Scope for the existing BMC Project",
+    "doc_id": "106462438",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Awarding of order(s)/contract(s) — Receipt of Letter of Acceptance for Project in Joint Venture from Brihanmumbai Municipal Corporation (BMC)",
+    "doc_id": "106465322",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Ashoka Buildcon Limited has informed the Exchange under Regulation 30 of SEBI LODR",
+    "doc_id": "106466967",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — General Updates : Receipt of Letter of Acceptance (LOA) for Brihanmumbai Municipal Corporation (BMC) Project",
+    "doc_id": "106467886",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Redemption of Commercial Papers issued by the Company",
+    "doc_id": "106475145",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — Issuance of Securities Commercial Papers",
+    "doc_id": "106475276",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Issue of Securities — issue of Securities - The Company has issued Commercial Papers ( CPs ) (ISIN: INE442H14493) of Rs.50 Crore on December 30, 2025",
+    "doc_id": "106482823",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Ratings",
+    "doc_id": "106497064",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Awarding of order(s)/contract(s) — Receipt of Letter of Acceptance (LOA) from Public Works Dept. WD - I, Daman",
+    "doc_id": "106504973",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513983",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Ashoka Buildcon Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513989",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release\".",
+    "doc_id": "106514128",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Result Update Presentation for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106514719",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Acceptance (LOA) from Diriyah Company, Kingdom of Saudi Arabia.",
+    "doc_id": "106523519",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106523817",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106535242",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Issue of Securities — issue of Commercial Papers of Rs.50 Crore on 16-02-2026",
+    "doc_id": "106537070",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106541783",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Redemption of Commercial Papers issued by the Company",
+    "doc_id": "106546659",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Receipt of Provisional Certificate (COD) for NHAI Project by its subsidiary.",
+    "doc_id": "106553901",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Ashoka Buildcon Limited has informed the Exchange that pursuant to necessary approvals, the existing Class A CCDs are varied and converted to equivalent number of Class A OCDs effective March 13, 2026 by Ashoka Concessions Limited.",
+    "doc_id": "106557009",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Redemption of Commercial Papers issued by the Company",
+    "doc_id": "106564207",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Intimation regarding allotment of shares under Rights issue to the Company by Viva Infrastructure Limited, a wholly owned subsidiary pursuant to Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106567821",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Redemption of Commercial Papers issued by the Company",
+    "doc_id": "106573966",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574166",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation regarding allotment of shares under Rights issue to the Company by Ashoka Infrastructure Limited, a wholly owned subsidiary pursuant to Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106574258",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — extension of expected date of completion of sale/disposal of stake in Subsidiaries of the Company and Ashoka Concessions Limited (ACL) up to 30-06-2026",
+    "doc_id": "106577747",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Issue of Securities — issue of Securities - Commercial Papers",
+    "doc_id": "106583748",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Intimation regarding redemption of Non-Convertible Debentures (NCDs) Series I",
+    "doc_id": "106585277",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591530",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106591729",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Intimation regarding redemption of Non-Convertible Debentures (NCDs) Series III",
+    "doc_id": "106598147",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Awarding of order(s)/contract(s) — Receipt of Letter of Contract Acceptance from Ministry of Energy and Water Republic of Angola",
+    "doc_id": "106599290",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106604472",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Receipt of Provisional Certificate (PCOD) for NHAI Project",
+    "doc_id": "106620952",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Ashoka Buildcon Limited has submitted to the Exchange, the outcome of Board meeting held on 21-05-2026",
+    "doc_id": "106635041",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — unmodified opinion of standalone and standalone financial results for the year ended March 31, 2026",
+    "doc_id": "106635106",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release in respect of Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026. \".",
+    "doc_id": "106635180",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662348",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106662693",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106676593",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Intimation regarding extension of expected date of completion of sale/disposal of stake in Subsidiaries of the Company and Ashoka Concessions Limited (ACL)",
+    "doc_id": "106681878",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Redemption of Commercial Papers issued by the Company",
+    "doc_id": "106689182",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Issue of Securities — Issuance of Securities Commercial Papers",
+    "doc_id": "106692192",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Intimation under regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106693586",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Redemption of Commercial Papers issued by the Company",
+    "doc_id": "106697083",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Intimation of Incorporation of a new Company (SPV)",
+    "doc_id": "106699898",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Issue of Securities — issuance of Securities - Commercial Papers",
+    "doc_id": "106705155",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Ashoka Buildcon Limited has given Intimation regarding extension of expected date of completion of sale/disposal of stake in Subsidiaries of the Company and Ashoka Concessions Limited (ACL)",
+    "doc_id": "106720132",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Ashoka Buildcon Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737875",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release\".",
+    "doc_id": "106737937",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Result Update Presentation for the Quarter ended June 30, 2026",
+    "doc_id": "106737942",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Awarding of order(s)/contract(s) — Intimation for Receipt of Letter of Intent (LOI) from REC Power Development and Consultancy Limited (REC)",
+    "doc_id": "106741664",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Awarding of order(s)/contract(s) — Intimation for Receipt of Letter of Acceptance (LOA) from Rail Vikas Nigam Limited (RVNL)",
+    "doc_id": "106761117",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Intimation about Book Closure dates",
+    "doc_id": "106766989",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — extension of expected date of completion of sale/disposal of stake in Subsidiaries of the Company and Ashoka Concessions Limited (ACL)",
+    "doc_id": "106781077",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — disclosure under Reg. 30 of SEBI LODR - signing of SPA and acquisition of Project SPV viz. Sakoli Transmission Power Limited",
+    "doc_id": "106789557",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Pursuant to the applicable provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby submit the Presentation made at the 33rd Annual General Meeting of the Company held on Friday, September 25, 2026 at 12:30 p.m. through Video Conferencing/Other Audio-Visual Means.The aforesaid presentation is enclosed herewith for your information and records.The same i",
+    "doc_id": "106793725",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — extension of expected date of completion of sale/disposal of stake in Subsidiary of the Company",
+    "doc_id": "106805554",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106809971",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106812785",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106812844",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Receipt of Provisional Certificate (COD) for NHAI Project",
+    "doc_id": "106813072",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106820288",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106820940",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821775",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823669",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — Receipt of Provisional Certificate (COD) for NHAI Project",
+    "doc_id": "106827336",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Bagging/Receiving of orders/contracts — Ashoka Buildcon Limited has informed the Exchange that the company is declared L1 for National Highways Authority of India (NHAI) Project",
+    "doc_id": "106848412",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Ashoka Buildcon Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848904",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — Ashoka Buildcon Limited has submitted a press release dated November 05, 2026, titled for the financial results for the quarter ended September 30, 2026",
+    "doc_id": "106849058",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of LOA for NHAI Project",
+    "doc_id": "106853721",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Acceptance (LOA) for Solar PV Power Plant in Bhutan",
+    "doc_id": "106854728",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Bagging/Receiving of orders/contracts — L1 for National Highways Authority of India (NHAI) Project",
+    "doc_id": "106864017",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Updates on the Project awarded by Diriyah Company, Kingdom of Saudi Arabia, intimated on February 06, 2026",
+    "doc_id": "106866262",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — L1 for Two Projects of Rajasthan Metro Rail Corporation Ltd.",
+    "doc_id": "106867615",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of LOA for National Highways Authority of India (NHAI) Project",
+    "doc_id": "106867741",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ashoka Buildcon is an infrastructure construction (EPC) company. It builds highways, bridges and flyovers, power transmission and distribution networks, railway electrification works and buildings, mostly for state and central government agencies in India and increasingly for governments overseas. In Q2 FY27 standalone revenue came from Road EPC (51.2%), Road HAM construction (8.6%), Power T&D (22.94%), Railways (13.57%) and buildings and others (3.69%). Consolidated results also include toll and annuity income from road concessions such as Jaora-Nayagaon toll and Chennai ORR. The company has been selling these concession SPVs: five BOT and five HAM were sold in FY26, and four more HAM sales are signed. As a result, consolidated sales fell to ₹6,786 crore over the last four quarters from ₹8,820 crore.",
+  "new": [
+   {
+    "name": "Power transmission asset ownership (first TBCB project, Sakoli substation)",
+    "kind": "business_line",
+    "what": "Ashoka won its first Tariff-Based Competitive Bidding (TBCB) transmission project: a 400/220/132 kV substation at Sakoli, Bhandara, Maharashtra. It acquired 100% of the project SPV, Sakoli Power Transmission Limited. The company will build the asset over 24 months and earn a tariff while operating it for 35 years. This takes it from being only an EPC contractor in power T&D to owning transmission assets.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LOI received 13 August 2026; SPV acquired 23 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 126.54,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹126.54 crore is the stated project value of Rs.1,265.37 million a year for 35 years, converted to crore. It is an annual tariff, not a one-time contract value. The construction cost and equity commitment are not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The annual tariff of about ₹126.5 crore is roughly 1.9% of last-four-quarter sales of ₹6,786 crore. It starts only after the 24-month build. The construction value booked during the build is not stated.",
+    "earnings_effect": "Not stated for this project. Management said the initial costs of building new verticals weighed on FY27 standalone margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is first-ever Tariff-Based Competitive Bidding, which is popularly known as TBCB project by the company, and this project is in the state of Maharashtra."
+     },
+     {
+      "doc": "P1",
+      "quote": "The project value Rs.1,265.37 Million annually for 35 years and has an execution timeline of 24 months and O & M for 35 years."
+     }
+    ],
+    "watch": "The equity to be invested and the project returns are not disclosed, and the tariff income only begins after a two-year build."
+   },
+   {
+    "name": "Railway electrification and electro-mechanical systems",
+    "kind": "business_line",
+    "what": "Railways has become management's stated focus area. The company has won traction substation and electrification upgrades from North Western Railway, a ₹602 crore E&M tunnel package from RVNL in Uttarakhand, and a ₹290 crore traction order from North Eastern Railway. Railways' share of standalone revenue rose from 6.0% in Q2 FY26 to 13.57% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Diversification into railway electrification noted from Q2 FY26 (T5); share rising through FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 13.57,
+     "growth_pct": null,
+     "order_book_cr": 1666,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Railway capex allocation of approximately INR2.93 lakh crore; seven high-speed rail corridors with investment potential of nearly INR16 lakh crores"
+    },
+    "numbers_note": "The 13.57% is a share of standalone revenue, not consolidated. The ₹1,666 crore railway backlog is from the P1 order backlog table as of 30 September 2026 and excludes the ₹246 crore NER order received afterwards.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Railways is already 13.57% of standalone revenue, and the company holds ₹1,666 crore of railway backlog against sales of ₹6,786 crore. Management calls railways its focus now.",
+    "earnings_effect": "Not stated specifically.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Railways stood at 13.57%, and other segments like building EPC and others contributed 3.69%."
+     },
+     {
+      "doc": "T5",
+      "quote": "Railway stood at 6.0% and other segments like Building EPC and Others contributed to 12.0%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Union Budget has provided a significant push to the railway sector, which is our focus now, with a record capital expenditure allocation of approximately INR2.93 lakh crore."
+     }
+    ],
+    "watch": "Individual railway orders are small (₹250–600 crore), so growth depends on a steady stream of new wins."
+   },
+   {
+    "name": "Metro rail viaducts and stations (Rajasthan Metro)",
+    "kind": "order",
+    "what": "Ashoka's JV with SAM India, with Ashoka as lead member, was declared lowest bidder for two Rajasthan Metro Rail Corporation packages. The packages cover elevated viaducts and 23 elevated stations and total ₹2,758.31 crore including GST. Management named metros as one of three promising new sectors, alongside railways and TBCB.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Declared L1 on 20 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2758.31,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value includes GST and is for the whole JV. Ashoka's share in the JV and the execution period are not stated. This is an L1 position, not yet a letter of award.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹2,758 crore value equals about 41% of one year's sales of ₹6,786 crore. Spread over a multi-year build, it would be in the low-teens percent of annual sales, but the JV share and timeline are not stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F086",
+      "quote": "Further to apprise that ABL – SAM India JV has been declared as the Lowest Bidder (L-1) for the said Projects."
+     },
+     {
+      "doc": "F086",
+      "quote": "The quoted EPC Price for the Project aggregating to Rs.2,758.31 Crore, Incl. GST."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, we are participating in railways, metros, TBCB. All these three sectors are very promising."
+     }
+    ],
+    "watch": "This is an L1 position, not yet a contract, and Ashoka's share of the JV is undisclosed."
+   },
+   {
+    "name": "International EPC expansion (Guyana, Liberia, Angola, Bhutan and others)",
+    "kind": "geography",
+    "what": "The company has built an independent international vertical. Orders include a Guyana highway, Liberia road upgradation, Angola distribution rehabilitation (US$72 million), a Guyana power order, and a 120 MWp solar plant in Bhutan. Overseas work is now 18.1% of the order book. Management works in 7 countries and plans about 10. The biggest overseas win, the Diriyah hotel in Saudi Arabia (₹846 crore), was cancelled by the client in November 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing, with major wins from February 2026 onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Today, if you say it is 90/10 is overseas and 90% is domestic. Going ahead, it could be 80/20",
+     "market": null
+    },
+    "numbers_note": "Overseas is 18.1% of the ₹15,964 crore order book (about ₹2,890 crore by arithmetic). This conflicts with the 90/10 split the MD stated on the call. The Q1 overseas revenue figure given on the T2 call is garbled and is not used.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Overseas is 18.1% of the order book, and management guides an overseas share of order book of 10–20% going ahead.",
+    "earnings_effect": "Management said margins vary by country. The Saudi office set-up costs of about ₹37 crore were impaired in standalone books.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Presently, we are working in 7 countries. We plan in going ahead to work around in 10 countries."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, if you say it is 90/10 is overseas and 90% is domestic. Going ahead, it could be 80/20, and we will see how we move ahead with our experience in various countries."
+     },
+     {
+      "doc": "F085",
+      "quote": "However, the Employer has now notified to the Joint Venture that the said Project has been cancelled due to internal reasons attributable to the Employer."
+     }
+    ],
+    "watch": "The cancelled Saudi order and earlier slow Bangladesh execution show country and client risk."
+   },
+   {
+    "name": "Industrial park development (Gems & Jewellery Park, Raipur)",
+    "kind": "business_line",
+    "what": "A JV in which Ashoka holds 51% won a PPP award from Chhattisgarh State Industrial Development Corporation to develop a Gems & Jewellery Park in Raipur. The JV pays a ₹112.4 crore premium and receives a 30-year lease extendable to 90 years. It will develop the park and sell it on long lease over five years. Management called this its entry into industrial park development.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LOA received 13 June 2026",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "per year over about 5 years (management indication)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 450,
+     "order_value_cr": 450,
+     "capex_cr": null,
+     "target": "a contract of INR450 crores to be executed in the next 5 years, where we can take almost around INR100 crores per year",
+     "market": null
+    },
+    "numbers_note": "Management separately described a total project size of around ₹1,000 crore to be spent over five years. The ₹450 crore and ₹1,000 crore figures are not reconciled in the documents.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹100 crore a year is roughly 1.5% of ₹6,786 crore of sales.",
+    "earnings_effect": "Not stated. It requires upfront spending, with recovery depending on selling the leases.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "What makes this project strategically relevant is that it represents our entry into industrial park development and therefore adds another vertical to our infrastructure portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this is, as we said, it's a contract of INR450 crores to be executed in the next 5 years, where we can take almost around INR100 crores per year."
+     },
+     {
+      "doc": "F050",
+      "quote": "The accepted amount of premium to be paid for the Project is Rs.112.40 Crore."
+     }
+    ],
+    "watch": "Returns depend on leasing demand for park plots, which is a real-estate-type risk the company has not carried before."
+   },
+   {
+    "name": "Managed services for IGR Maharashtra office modernisation (with RailTel)",
+    "kind": "customer_class",
+    "what": "Ashoka, in consortium with RailTel, received an LOI as managed service provider to modernise the offices of Maharashtra's Inspector General of Registration and Controller of Stamps. The project is expected to be worth about ₹1,136 crore over 60 months. It is executed in an SPV outside the standalone books but consolidated. This is a technology and services contract unlike its construction work.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LOI received February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1136,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The P1 SPV backlog lists 'ITMS Maharashtra 1,107' as of September 2026. It is unclear whether this is the IGR project.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹1,136 crore over 60 months is roughly ₹227 crore a year, or about 3.3% of ₹6,786 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The expected financial consideration is Rs. ~1,136 crores. Time period for the project to be completed is 60 months."
+     },
+     {
+      "doc": "T3",
+      "quote": "So Saudi Arabia INR900 crores and IGR INR1,100 crores are both outside the books of ABL. It will be part of consolidation."
+     }
+    ],
+    "watch": "This is a non-construction service contract shared with RailTel, so Ashoka's share and margins are unknown."
+   },
+   {
+    "name": "Solar PV EPC (120 MWp Wobthang plant, Bhutan)",
+    "kind": "order",
+    "what": "Ashoka received an LOA from Druk Green Power Corporation, Bhutan, to design, supply, install and commission a 120 MWp solar plant. Management had earlier said it bids for renewable EPC. This is its first disclosed solar plant order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "LOA disclosed 11 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No order value is given in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is disclosed for this order.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F083",
+      "quote": "Design, Supply, Installation, Testing & Commissioning of 120 MWp Wobthang Solar PV Power Plant"
+     },
+     {
+      "doc": "F083",
+      "quote": "for the following Project to Druk Green Power Corporation Limited, Bhutan"
+     }
+    ],
+    "watch": "The order's size and margins are undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-20",
+    "what": "Two elevated viaduct and station packages for Rajasthan Metro (L1, in JV with SAM India)",
+    "customer": "Rajasthan Metro Rail Corporation Ltd.",
+    "value_cr": 2758.31,
+    "new_segment": true,
+    "doc": "F086",
+    "quote": "The quoted EPC Price for the Project aggregating to Rs.2,758.31 Crore, Incl. GST."
+   },
+   {
+    "date": "2025-12-10",
+    "what": "Mithi River Development and Pollution Control Project Package III (Adani-Ashoka-Aakshaya JV, Ashoka 26%)",
+    "customer": "Brihanmumbai Municipal Corporation",
+    "value_cr": 1815.79,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "The accepted Bid Price for the Project is Rs.1,815.79 Crore, excl. GST."
+   },
+   {
+    "date": "2026-11-20",
+    "what": "Vadodara-Mumbai Expressway Package VIII, 8-lane EPC",
+    "customer": "National Highways Authority of India",
+    "value_cr": 1465.0,
+    "new_segment": false,
+    "doc": "F087",
+    "quote": "The accepted EPC Price for the Project is Rs.1,465.00 Crore, excl. GST."
+   },
+   {
+    "date": "2026-02-21",
+    "what": "Managed service provider for modernising IGR offices (consortium with RailTel)",
+    "customer": "Inspector General of Registration & Controller of Stamps, Maharashtra",
+    "value_cr": 1136,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "The expected financial consideration is Rs. ~1,136 crores. Time period for the project to be completed is 60 months."
+   },
+   {
+    "date": "2025-12-14",
+    "what": "J.J. Road flyover (Ashoka-Aakshaya JV, Ashoka 51%)",
+    "customer": "Brihanmumbai Municipal Corporation",
+    "value_cr": 1041.44,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "The accepted Bid Price for the Project is Rs.1,041.44 Crore, including GST."
+   },
+   {
+    "date": "2026-11-09",
+    "what": "Vadodara-Mumbai Expressway Package IX, 8-lane EPC",
+    "customer": "National Highways Authority of India",
+    "value_cr": 865.9,
+    "new_segment": false,
+    "doc": "F082",
+    "quote": "The accepted EPC Price for the Project is Rs.865.90 Crore, excl. GST."
+   },
+   {
+    "date": "2026-11-19",
+    "what": "Diriyah II One Hotel, Saudi Arabia (JV share ₹846.38 crore) — cancelled by the employer",
+    "customer": "Diriyah Company, Kingdom of Saudi Arabia",
+    "value_cr": 846.38,
+    "new_segment": true,
+    "doc": "F085",
+    "quote": "However, the Employer has now notified to the Joint Venture that the said Project has been cancelled due to internal reasons attributable to the Employer."
+   },
+   {
+    "date": "2026-04-24",
+    "what": "Rehabilitation of electricity distribution networks in Angola (US$72.36 million, about ₹690 crore per T3)",
+    "customer": "Ministry of Energy and Water, Republic of Angola",
+    "value_cr": 690,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "The accepted Bid Cost of the Project is USD 72,359,639.46 (USD Seventy-Two Millions Three Hundred Fifty- Nine Thousand Six Hundred Thirty-Nine and Forty Six Cents)."
+   },
+   {
+    "date": "2026-08-29",
+    "what": "Electro-mechanical systems for tunnels T-13 to T-16, Rishikesh–Karnprayag rail line",
+    "customer": "Rail Vikas Nigam Limited",
+    "value_cr": 602.16,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Bid Price Rs.602.16 Crore (Incl. GST)"
+   },
+   {
+    "date": "2025-12-06",
+    "what": "Additional scope on the Sion Panvel Highway flyover",
+    "customer": "Brihanmumbai Municipal Corporation",
+    "value_cr": 447.21,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "The Cost of additional scope of work awarded to the Company for the above Project is Rs.447.21 Crore, including taxes."
+   }
+  ],
+  "order_book": {
+   "value_cr": 15964,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "order book stands at INR15,964 crores, excluding orders"
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-20",
+    "kind": "joint_venture",
+    "with": "SAM India",
+    "what": "JV, with Ashoka as lead member, that won L1 on two Rajasthan Metro packages",
+    "opens": "Metro rail viaduct and station construction",
+    "value_cr": 2758.31,
+    "doc": "F086",
+    "quote": "Further to apprise that ABL – SAM India JV has been declared as the Lowest Bidder (L-1) for the said Projects."
+   },
+   {
+    "date": "2026-09-23",
+    "kind": "acquisition",
+    "with": "Sakoli Power Transmission Limited (project SPV)",
+    "what": "Acquired 100% of the TBCB project SPV",
+    "opens": "Ownership of a transmission asset with a 35-year tariff",
+    "value_cr": null,
+    "doc": "F067",
+    "quote": "has signed Share Purchase Agreement (“SPA”) and acquired 100% equity stake in Sakoli Power Transmission Limited, a Project Special Purpose Vehicle (“SPV”)."
+   },
+   {
+    "date": "2026-07-15",
+    "kind": "joint_venture",
+    "with": "RDB Real Estate Constructions Limited",
+    "what": "Incorporated an SPV, Ashoka-RDB Infrastructure & Development, with a 51% stake",
+    "opens": "Purpose not stated in the documents",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "along with RDB Real Estate Constructions Limited. The Company has 51% stake in the SPV."
+   },
+   {
+    "date": "2026-06-13",
+    "kind": "joint_venture",
+    "with": "Private JV partner (unnamed)",
+    "what": "JV, with Ashoka holding 51%, for the Gems & Jewellery Park PPP in Raipur",
+    "opens": "Industrial park development",
+    "value_cr": 112.4,
+    "doc": "F050",
+    "quote": "bid in Joint Venture, where the Company is a Lead member, with 51% stake, for the following Project to"
+   },
+   {
+    "date": "2026-06-12",
+    "kind": "partnership",
+    "with": "New investor in Ashoka Purestudy Technologies (unnamed)",
+    "what": "Ashoka's stake diluted from 59% to 39.33% to bring in a strategic partner",
+    "opens": "Execution help for projects held at Purestudy",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have diluted and we have brought in a strategic partner who will help us in execution of projects which we have taken at Purestudy level."
+   },
+   {
+    "date": "2026-02-21",
+    "kind": "partnership",
+    "with": "RailTel Corporation of India Limited",
+    "what": "Consortium for the IGR Maharashtra office modernisation project",
+    "opens": "IT and managed services for government",
+    "value_cr": 1136,
+    "doc": "F028",
+    "quote": "Corporation of India Limited, in consortium (“Consortium”) had submitted bid for the following Project to"
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "joint_venture",
+    "with": "BEC Arabia Contracting Co.",
+    "what": "JV through Ashoka's Saudi subsidiary for the Diriyah hotel project, later cancelled",
+    "opens": "Middle East building construction",
+    "value_cr": 846.38,
+    "doc": "F085",
+    "quote": "However, the Employer has now notified to the Joint Venture that the said Project has been cancelled due to internal reasons attributable to the Employer."
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "joint_venture",
+    "with": "Adani Road Transport Limited and Aakshaya Infra Projects",
+    "what": "JV with Ashoka at 26% for the Mithi River project, including 10 years of O&M",
+    "opens": "River and sewerage development works",
+    "value_cr": 1815.79,
+    "doc": "F012",
+    "quote": "wherein Adani Road Transport Limited (holds 51% being Lead Member), Ashoka Buildcon Limited (holds 26%) and Aakshaya Infra Projects Private Limited (holds 23%)"
+   },
+   {
+    "date": "2025-11-27",
+    "kind": "acquisition",
+    "with": "Macquarie SBI Infrastructure investors",
+    "what": "Bought out the investors' remaining securities in Ashoka Concessions Limited for about ₹667 crore",
+    "opens": "Full ownership and control of ACL",
+    "value_cr": 667.1,
+    "doc": "T4",
+    "quote": "This transaction consolidates our control and simplifies the ownership structure of ACL, which is now 100% subsidy of Ashoka Buildcon."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Highway project awarding is recovering sharply in FY27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "NHAI plans to award 5,200 kilometer in FY27, which is up by 66% compared to last year."
+   },
+   {
+    "condition": "Highway construction activity remains weak, which slows execution",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Cumulative construction during April-September stood at approximately 2,069 kilometer, down by 18%."
+   },
+   {
+    "condition": "Large government push in railway spending, including high-speed rail and freight corridors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The government has also announced seven new high-speed rail corridors covering around 4,000 kilometer, with an estimated investment potential of nearly INR16 lakh crores"
+   },
+   {
+    "condition": "Rising input costs and labour shortages",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Rising prices of key materials such as cement, bitumen, steel, fuel, along with labor shortages in certain regions, further impacted the execution pace across the projects."
+   },
+   {
+    "condition": "Renewed government push for BOT toll road projects",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The government is also targeting approximately INR75,000 crores of projects under the BOT toll model in FY27, reflecting a renewed push towards private capital participation in road infrastructure."
+   }
+  ],
+  "summary": "Ashoka is diversifying away from domestic road EPC, where awarding was weak and FY26 standalone revenue fell 17%. The most visible new business is railway electrification and E&M work, which rose from 6% to 13.6% of standalone revenue in a year and has about ₹1,666 crore of backlog. Since September it has also become L1 on ₹2,758 crore of Rajasthan Metro work in a JV; that is large against ₹6,786 crore of annual sales, but it is not yet awarded and Ashoka's JV share is undisclosed. Smaller genuinely new lines are its first TBCB transmission asset (about ₹126.5 crore a year of tariff for 35 years after a 24-month build), an industrial park PPP (about ₹100 crore a year), an IGR managed-services contract (about ₹1,136 crore over five years), and a first solar plant order in Bhutan. Overseas work is 18.1% of the ₹15,964 crore order book, but the ₹846 crore Saudi hotel order was cancelled. Management has said new-vertical start-up costs depressed standalone EBITDA margins to about 9.7% in H1 FY27, and it expects margins to rise to 10–10.5% as these projects ramp up. Guidance has been cut repeatedly: revenue growth went from 20% (May) to 10–15% (August) to 5–10% (November), and order-inflow guidance fell from ₹8,000–10,000 crore to a further ₹3,000–5,000 crore. Execution of the new segments is therefore still unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1144 @@
+{
+ "symbol": "KPIL",
+ "stamp": "63b5d0b0c4103ca8ba5daaec0275d4f6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:11:40",
+ "usage": {
+  "input": 66124,
+  "output": 10344,
+  "seconds": 80
+ },
+ "cost_usd": 0.471376,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 27855.0,
+   "sales_prev_ttm_cr": 25499.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7004.0,
+   "sales_growth_latest_quarter": 0.07275233573288409,
+   "opm_pct": 8.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 332
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856414",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745127",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632368",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528123",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848384",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736556",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106440089",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106444222",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106455824",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106462149",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106463315",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Intimation of ESG rating by NSE Sustainability Ratings & Analytics Limited under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106464452",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106464802",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106465417",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Intimation of ESG rating by CFC Finlease Private Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106466097",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106475180",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476340",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477280",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106483007",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106484823",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106490774",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"KPIL Completes Sale Of Equity Stake In Its Wholly Owned Subsidiary Vindhyachal Expressway Private Limited\".",
+    "doc_id": "106499498",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106499514",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106506778",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106509371",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Kalpataru Projects International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519690",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519710",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"KPIL Announces Financial Results for Quarter and Nine Months Ended 31st December 2025\".",
+    "doc_id": "106519798",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106543263",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106547101",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106551517",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106558831",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106564798",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106574252",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Intimation of ESG rating by SES ESG Research Private Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106576227",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — update on Acquisition",
+    "doc_id": "106601717",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Intimation of ESG rating by ESG Risk Assessments & Insights Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106602361",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Initial Disclosure to be made by an entity identified as a Large Corporate'.",
+    "doc_id": "106604521",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Kalpataru Projects International Limited has informed the Exchange that a meeting of the Board of Directors of the Company is scheduled to be held on Thursday, 14th May, 2026, inter-alia to consider and recommend Final Dividend, if any, on the Equity shares of the Company for the financial year ended 31st March, 2026.",
+    "doc_id": "106611916",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106618376",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Kalpataru Projects International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622886",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106622900",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"KPIL Announces Financial Results for Quarter & Full Year Ended 31st March 2026\".",
+    "doc_id": "106623009",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106650445",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106657895",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 09, 2026.",
+    "doc_id": "106658394",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Appointment — Appointment of Mr. Gautam Mehra as Non- Executive Independent Director of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106658397",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106658402",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Intimation of 45th Annual General Meeting, Record Date and other relevant information.",
+    "doc_id": "106663719",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — 'Date of payment of dividend'.",
+    "doc_id": "106663724",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Intimation of 45th Annual General Meeting, Record Date and other relevant information'.",
+    "doc_id": "106663732",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106664306",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for F.Y. 2025-26'.",
+    "doc_id": "106669491",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Letter to Members under Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106670081",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Diversification/Disinvestment — Diversification/Disinvestment",
+    "doc_id": "106674010",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680505",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106709711",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Intimation of ESG rating by Crisil ESG Ratings & Analytics Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106712332",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Intimation of ESG rating by ESG Risk Assessments & Insights Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106713668",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106714970",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106715979",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Mr. Shailendra Raj Mehta as Non- Executive Independent Director of the company w.e.f. August 02, 2026 on account of completion of his tenure.",
+    "doc_id": "106721479",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106729161",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Kalpataru Projects International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736502",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736510",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Product launch — Outcome of Board meeting pursuant to provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106736525",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"KPIL Announces Financial Results for Quarter Ended 30th June 2026\".",
+    "doc_id": "106736564",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106744104",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106744747",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Acquisition — Incorporation of a step-down subsidiary",
+    "doc_id": "106764321",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Intimation of ESG rating by NSE Sustainability Ratings & Analytics Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106766820",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Initial public offering of equity shares of Linjemontage I Grästorp AB, a (96.12%) first level step down material subsidiary of the Company ( LMG )",
+    "doc_id": "106776028",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Initial public offering of equity shares of Linjemontage I Grastorp AB, a (96.12%) first level step down material subsidiary of the Company ( LMG ) - Approval of Prospectus by the Board of LMG and Swedish Financial Supervisory Authority",
+    "doc_id": "106782005",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation of ESG rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784345",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106790364",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106791691",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Initial public offering of equity shares of Linjemontage i Grästorp AB, a first level step down material subsidiary of the Company ( LMG )",
+    "doc_id": "106792590",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026 being issued by Linjemontage I Grästorp AB, titled \"FIRST DAY OF TRADING IN LINJEMONTAGE S SHARES ON NASDAQ STOCKHOLM\".",
+    "doc_id": "106792962",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"KPIL ANNOUNCES SUCCESSFUL LISTING OF LINJEMONTAGE EQUITY SHARES ON NASDAQ STOCKHOLM\".",
+    "doc_id": "106793167",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106796342",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106800205",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106813097",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106815247",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106815902",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106822871",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — Initial public offering of equity shares of Linjemontage i Grastorp AB, a first level step down material subsidiary of the Company ( LMG ) - Exercise of over-allotment/ green shoe option and end of stabilisation period",
+    "doc_id": "106827464",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106833980",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Intimation under Regulation 30 and Regulation 31A of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of requests for reclassification from \"Promoter Group\" category to \"Public\" category",
+    "doc_id": "106842196",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106848188",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Kalpataru Projects International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848265",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106848298",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106848318",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"KPIL Announces Financial Results for Quarter & Half Year Ended 30th September 2026\".",
+    "doc_id": "106848399",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Intimation under Regulation 30 and Regulation 31A of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Submission of application with stock exchanges for reclassification",
+    "doc_id": "106850722",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106861660",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106864615",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106883786",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106883817",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106886919",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kalpataru Projects International is an engineering, procurement and construction (EPC) contractor working in more than 75 countries. It builds power transmission and distribution lines and substations (T&D), residential, commercial and industrial buildings and factories (B&F), oil and gas pipelines and plants, water supply and treatment schemes, and metro rail and railway works (Infrastructure). It also makes transmission towers and steel structures in its own plants at Raipur and Gandhinagar. Of consolidated H1 FY27 revenue of ₹13,412 crore, T&D was ₹5,993 crore (about 45%), B&F ₹3,619 crore (about 27%), Oil & Gas ₹1,577 crore (about 12%), Water ₹1,124 crore (about 8%) and Infrastructure ₹929 crore (about 7%); these shares are computed from the stated segment figures. The order book stood at ₹71,846 crore on 30 September 2026, of which T&D is 41% and B&F 30%.",
+  "new": [
+   {
+    "name": "First major gas pipeline project in the UAE (Middle East Oil & Gas expansion)",
+    "kind": "geography",
+    "what": "In September 2026 the company received a letter of award for an EPC gas pipeline project in the United Arab Emirates. The company classifies it as 'major', meaning over ₹4,000 crore, and calls it its first major project in the UAE. It extends an Oil & Gas business that was already growing through Middle East work, including a Saudi project, and the company also bought out its Saudi joint venture partner in April 2026. The order roughly doubled the Oil & Gas order book within one quarter.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of award announced 28 September 2026",
+    "numbers": {
+     "revenue_cr": 1577,
+     "revenue_period": "H1 FY27 (whole Oil & Gas segment)",
+     "share_of_sales_pct": 11.8,
+     "growth_pct": 38,
+     "order_book_cr": 8196,
+     "order_value_cr": 4000,
+     "capex_cr": null,
+     "target": null,
+     "market": "High investment focus on energy and related infrastructure across Middle East"
+    },
+    "numbers_note": "₹4,000 crore is the stated lower bound ('estimated over ₹4,000 crore'); the exact order value is not disclosed. Revenue, growth and order book figures cover the whole Oil & Gas segment, not this order alone. The segment order book rose from ₹3,985 crore (30 June 2026) to ₹8,196 crore (30 September 2026). The 11.8% share is computed as ₹1,577 crore ÷ ₹13,412 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The UAE order alone is over ₹4,000 crore. Spread over an execution period of roughly three years (the documents do not state the period), that is about ₹1,300+ crore a year, or about 5% of trailing sales of ₹27,855 crore, and less as total sales grow. The whole Oil & Gas segment is already about 12% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F074",
+      "quote": "*Order Classification: Major indicates an order value estimated over ₹4,000 crore"
+     },
+     {
+      "doc": "P1",
+      "quote": "Secured first major project in UAE for gas pipeline infrastructure project"
+     },
+     {
+      "doc": "P1",
+      "quote": "Oil & Gas revenue growth led by Middle East projects"
+     }
+    ],
+    "watch": "This is a first large job in a new country, so execution, cost control and margin on it are unproven, and the exact value and timeline are not disclosed."
+   },
+   {
+    "name": "Water treatment and supply entry in the Middle East",
+    "kind": "geography",
+    "what": "The company won its first water treatment and supply project in the Middle East, secured in a joint venture or consortium and announced in June 2026. Until now its water business has been mainly Indian piped-water schemes, where collections under the JJM programme have been slow. A Middle East foothold gives the water segment a new market.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order announced 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 344,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹344 crore is total YTD FY27 Water order inflow; the documents do not give the value of the Middle East order separately. Total Water order book is ₹6,702 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Total YTD FY27 Water order inflow of ₹344 crore, which includes this order, is about 1.2% of trailing sales of ₹27,855 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured first project in high potential middle east market for water treatment and supply"
+     },
+     {
+      "doc": "F050",
+      "quote": "Order in the Water business in Middle East (secured in joint venture /consortium)"
+     }
+    ],
+    "watch": "This is a single, small, partnered first order; it is unproven whether further Middle East water awards follow."
+   },
+   {
+    "name": "Rolling mill at Raipur plant (backward integration)",
+    "kind": "capacity",
+    "what": "In August 2026 the board approved capital spending of up to ₹150 crore to set up a rolling mill at the Raipur manufacturing plant, as backward integration. The company says it is also evaluating new segments ancillary to its EPC businesses. The aim is to strengthen cost competitiveness of the core EPC business rather than to create a separate revenue line.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 11 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹150 crore is the approved ceiling ('not exceeding Rs. 150 crores').",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, output or timeline for the mill. It is presented as internal backward integration, so its effect would be mainly on costs rather than on sales.",
+    "earnings_effect": "The company presents backward integration as enhancing execution efficiency, quality and cost competitiveness; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "F060",
+      "quote": "approved proposal of capital expenditure to set up a rolling mill as part of backward integration at the Raipur Plant, for an amount not exceeding Rs. 150 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Strategic backward integration to strengthen core EPC business; Evaluating foray into new segments ancillary to existing EPC businesses"
+     }
+    ],
+    "watch": "No completion date or cost-saving figure is given, so the benefit cannot yet be measured."
+   },
+   {
+    "name": "Data centre and AI/IT campus construction within Buildings & Factories",
+    "kind": "customer_class",
+    "what": "The B&F business has added data centres and technology campuses to its housing, commercial and industrial work. It delivered an airport and a data centre project in 2026, and it is building a software development park for a global AI and IT company in Hyderabad. The company links this to AI-driven data centre investment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Data centre project delivered in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global Data Center investments will be on a high growth trajectory due to AI adoption and demand for Cloud infrastructure"
+    },
+    "numbers_note": "The documents give no separate figures for data centres. The B&F segment as a whole had H1 FY27 revenue of ₹3,619 crore (+17%) and an order book of ₹21,659 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Data centre revenue and orders are not separated from the wider B&F segment, which is about 27% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Successfully delivered Airport and Data Center Project in 2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "Software Development Park for a Leading Global AI and IT Company, Hyderabad (India)"
+     }
+    ],
+    "watch": "There is no disclosure of how much data centre work is in the order book, so its scale is unverifiable."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-28",
+    "what": "EPC gas pipeline project in the UAE (letter of award), described as 'major', meaning over ₹4,000 crore",
+    "customer": null,
+    "value_cr": 4000,
+    "new_segment": false,
+    "doc": "F074",
+    "quote": "has received a Letter of Award (LoA) for the Engineering, Procurement and Construction (EPC) of a gas pipeline project in the United Arab Emirates."
+   },
+   {
+    "date": "2026-03-24",
+    "what": "T&D orders: a 400kV transmission line and substations in Africa, transmission lines in India, and a substation in Sweden",
+    "customer": null,
+    "value_cr": 4439,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Order for substation project in Sweden"
+   },
+   {
+    "date": "2026-08-14",
+    "what": "EPC order for an industrial plant, plus T&D and residential building orders in India",
+    "customer": null,
+    "value_cr": 3526,
+    "new_segment": false,
+    "doc": "F062",
+    "quote": "EPC Order for an industrial plant in India"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "T&D orders in India and overseas, B&F orders in India, and a Middle East water order (joint venture or consortium)",
+    "customer": null,
+    "value_cr": 2957,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "Order in the Water business in Middle East (secured in joint venture /consortium)"
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Transmission lines and substations EPC project in South America",
+    "customer": null,
+    "value_cr": 2610,
+    "new_segment": false,
+    "doc": "F089",
+    "quote": "EPC project involving power transmission lines and substations in international market"
+   },
+   {
+    "date": "2026-12-15",
+    "what": "Overseas T&D orders, including Nordic orders through Linjemontage, plus B&F orders in India",
+    "customer": null,
+    "value_cr": 2534,
+    "new_segment": false,
+    "doc": "F093",
+    "quote": "Orders in the Power Transmission & Distribution (T&D) in overseas market"
+   },
+   {
+    "date": "2026-03-17",
+    "what": "Underground metro rail project (joint venture or consortium), plus T&D and B&F orders",
+    "customer": null,
+    "value_cr": 2471,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "Order for underground metro rail project in India (secured in joint venture /consortium)"
+   },
+   {
+    "date": "2026-10-21",
+    "what": "T&D and B&F projects in India",
+    "customer": null,
+    "value_cr": 2349,
+    "new_segment": false,
+    "doc": "F079",
+    "quote": "Projects in the Power Transmission & Distribution (T&D) business in India"
+   },
+   {
+    "date": "2026-10-13",
+    "what": "T&D orders in India and international markets, including about ₹194 crore at Linjemontage, Sweden",
+    "customer": null,
+    "value_cr": 2225,
+    "new_segment": false,
+    "doc": "F077",
+    "quote": "KPIL Announces New Order Wins of ₹2,225 Crores"
+   },
+   {
+    "date": "2026-09-24",
+    "what": "T&D, B&F and Oil & Gas projects",
+    "customer": null,
+    "value_cr": 2025,
+    "new_segment": false,
+    "doc": "F069",
+    "quote": "KPIL Announces New Order Wins of ₹2,025 Crores"
+   }
+  ],
+  "order_book": {
+   "value_cr": 71846,
+   "as_of": "2026-09-30",
+   "doc": "F087",
+   "quote": "YTD FY27 Order inflows up 60% YoY to ₹23,934 crore; Order Book Hits New High of ₹71,846 crore"
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-24",
+    "kind": "acquisition",
+    "with": "BIN Omairah Contracting Company Limited (exiting joint venture partner)",
+    "what": "Bought the remaining 35% of the Saudi joint venture Kalpataru IBN Omairah Company Limited, now Kalpataru Projects Arabia Company. It became wholly owned with effect from 14 April 2026.",
+    "opens": "Full ownership of the company's Saudi Arabian operating entity, which supports its Middle East Oil & Gas and EPC work.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "Upon such acquisition,"
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "joint_venture",
+    "with": "Unnamed joint venture / consortium partner",
+    "what": "Won a Middle East water project through a joint venture or consortium.",
+    "opens": "The company's first water treatment and supply project in the Middle East.",
+    "value_cr": null,
+    "doc": "F050",
+    "quote": "Order in the Water business in Middle East (secured in joint venture /consortium)"
+   },
+   {
+    "date": "2026-03-17",
+    "kind": "joint_venture",
+    "with": "Unnamed joint venture / consortium partner",
+    "what": "Won an underground metro rail project in India through a joint venture or consortium.",
+    "opens": "More underground metro work for the Urban Infra / Infrastructure business.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "Order for underground metro rail project in India (secured in joint venture /consortium)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large planned spending on India's transmission lines and substations",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Domestic T&D Super Cycle: India, one of the largest and fastest growing T&D Market – estimated investment of ₹ 4.9 trillion from FY27 to FY32 in transmission line and substation infrastructure"
+   },
+   {
+    "condition": "Rising global investment in power transmission and distribution",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Rising Annual global investment in T&D will expand from USD 631 billion in 2024 to USD 1.1 trillion by 2050"
+   },
+   {
+    "condition": "Energy infrastructure investment in the Middle East",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "High investment focus on energy and related infrastructure across Middle East"
+   },
+   {
+    "condition": "Supply chain constraints in international T&D markets",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "T&D revenue growth led by healthy execution and robust order backlog despite supply chain constraints in international markets"
+   },
+   {
+    "condition": "Slow collections on government JJM water projects in India",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Water business execution remained slow given lower collections in JJM projects"
+   }
+  ],
+  "summary": "Kalpataru is a large, diversified EPC contractor, and most of what changed this year is more of the same: record T&D and B&F orders, a ₹71,846 crore order book, and a near debt-free balance sheet helped by asset sales and the Stockholm listing of its Swedish subsidiary Linjemontage, valued at about ₹2,300 crore. The most meaningful genuinely new item is the first major gas pipeline order in the UAE, worth over ₹4,000 crore. It lifted the Oil & Gas order book from ₹3,985 crore to ₹8,196 crore in one quarter, and Oil & Gas revenue is already about 12% of sales and growing 38%. Spread over about three years, the UAE order alone is roughly 5% of trailing sales of ₹27,855 crore. Smaller new steps are a first Middle East water project (total water inflow of ₹344 crore this year, under 2% of sales), a rolling mill at Raipur costing up to ₹150 crore aimed at lowering costs, and growing data centre and AI campus work inside B&F, which is not sized separately. None of these comes with a stated margin effect. The earnings call transcripts provided (T1–T4) contain only filing cover letters with no call content, so nothing here reflects management's spoken guidance. What remains unproven is execution and profitability on the first large UAE job, and whether the Middle East water and data centre work grows beyond first orders.",
+  "nothing_new_because": null
+ }
+}

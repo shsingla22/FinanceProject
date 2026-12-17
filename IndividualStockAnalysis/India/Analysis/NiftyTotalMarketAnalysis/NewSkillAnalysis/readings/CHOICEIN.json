@@ -1,0 +1,920 @@
+{
+ "symbol": "CHOICEIN",
+ "stamp": "95e76212bd34f9d12c9d868739398f89",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:29:53",
+ "usage": {
+  "input": 84076,
+  "output": 17269,
+  "seconds": 139
+ },
+ "cost_usd": 0.681684,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1293.0,
+   "sales_prev_ttm_cr": 971.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 373.0,
+   "sales_growth_latest_quarter": 0.36131386861313874,
+   "opm_pct": 33.0,
+   "industry": "Holding Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 414
+  },
+  "left_out": [
+   "the end of P1 (it runs to 66,925 characters)",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851054",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747310",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106603085",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530712",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840731",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735575",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Allotment of 33,33,333 Equity Shares by Securities Allotment Committee of the Company on exercise of warrants by M/s. Plutus Wealth Management LLP.",
+    "doc_id": "106439792",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — Acquisition of 100% stake in M/s. Ayoleeza Consultants Private Limited by our material subsidiary M/s. Choice Consultancy Services Private Limited.",
+    "doc_id": "106448748",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Allotment of 58,00,000 Equity Shares by the Securities Allotment Committee of the Company on exercise of Warrants.",
+    "doc_id": "106456972",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Allotment of 79,87,667 Equity Shares by Securities Allotment Committee of the Company on exercise of Warrants.",
+    "doc_id": "106461903",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "News Verification — The Exchange has sought clarification from Choice International Limited with respect to recent news item captioned Choice International Gets SEBI s Approval to Set Up MF Business. The response from the Company is awaited.",
+    "doc_id": "106481423",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "News Verification — The Exchange has sought clarification from Choice International Limited with respect to recent news item captioned Choice International Gets SEBI s Approval to Set Up MF Business. The response from the Company is attached.",
+    "doc_id": "106482395",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Contract/Award secured from India Post Payment Bank by our step down subsidiary M/s. Choice Wealth Private Limited.\".",
+    "doc_id": "106491579",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Intimation on conversion of Company's Statutory Auditor from Firm into a Limited Liability Partnership (LLP).",
+    "doc_id": "106499507",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting for approving the Un-Audited Financial Results (Standalone and Consolidated) of the Company for the Quarter and Nine Months ended December 31, 2025",
+    "doc_id": "106517811",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Investor Presentation for the Quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106517829",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — Press release on the Un-Audited Financial Results for the Quarter and Nine Months ended December 31, 2025.",
+    "doc_id": "106517836",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — The Un-audited Financial Results for the Quarter and Nine months ended December 31, 2025, originally disclosed on February 03, 2026 under the tab \"Outcome of Board Meeting\", are being re-attached solely to ensure compliance with Regulation 30 of SEBI (LODR) Regulations and do not entail any change to the results previously published.",
+    "doc_id": "106522049",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Investment in \"Fintoo Wealth Private Limited.\"",
+    "doc_id": "106530702",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Cessation — Intimation for Completion of tenure of Mrs. Sudha Bhushan as an Independent Director of the Company.",
+    "doc_id": "106531771",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Reciept of Letter of Intent from the Resolution Professional of Feedback Infra Private Limited in favour of our Material Subsidiary M/s. Choice Consultancy Services Private Limited.",
+    "doc_id": "106539084",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Acquisition of further stake in our subsidiary \"Choice Insurance\" on receipt of approval from IRDA .",
+    "doc_id": "106554118",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — Our Subsidiaries, Choice Consultancy Services Private Limited, Choice Capital Advisors Private Limited and Ayoleeza Consultants Private Limited has secured significant development projects approximately worth Rs. 55 Crores across various states of the Country.",
+    "doc_id": "106559012",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — Press release on \"Launch of Investment Products by Choice Mutual Fund\".",
+    "doc_id": "106561055",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Appointment — On the recommendation of the Nomination and Remuneration Committee, the Board has appointed Mrs. Barnali Mukherjee (DIN: 11063352) as the Additional (Non Executive) Independent Director of the Company, subject to approval of the members.",
+    "doc_id": "106572382",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Acquisition of 100% stake in Optimo Investment Adviser Private Limited by the Company.",
+    "doc_id": "106577582",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Appointment of Mr. Vimal Kumar Jain as a member of Advisory Board.",
+    "doc_id": "106580624",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting approving the Audited Financial Results (Standalone & Consolidated) of the Company for the Quarter & Financial Year Ended March 31, 2026",
+    "doc_id": "106598608",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — Press Release for the Quarter & Financial Year Ended March 31, 2026",
+    "doc_id": "106598637",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — Non-Applicability of SEBI Circular SEBI/HO/DDHS/P/CIR/2021/613 dated August 10, 2021, SEBI/HO/DDHS/DDHSRACPOD1/P/CIR/2023/172 dated October 19, 2023 Fund Raising by Issuance of Debt Securities by Large Entities.'.",
+    "doc_id": "106601219",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — NCLT Order Approving the Scheme of Amalgamation between Two Step Down Subsidiaries of the Company.",
+    "doc_id": "106619421",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Acquisition of 100% stake in \"Ellora Solutions Private Limited\" by the Company.",
+    "doc_id": "106640147",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Appointment of Dr. Nitin Kareer as a member of Advisory Board.",
+    "doc_id": "106669842",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Execution of Definitive Transaction Agreements for Strategic Investment via Issuance of CCPS to NH Investment & Securities Co., Ltd. ( Investor ) by Choice Equity Broking Pvt. Ltd. a material subsidiary of Company, and disclosure of resulting dilution",
+    "doc_id": "106691825",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Agreements — Execution of Definitive Transaction Agreements for Strategic Investment via Issuance of CCPS to NH Investment & Securities Co., Ltd. ( Investor ) by Choice Equity Broking Pvt. Ltd. a material subsidiary of Company, and disclosure of resulting dilution",
+    "doc_id": "106691831",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — Press release relating to issuance of Compulsory Convertible Preference Shares ( CCPS ) by our material subsidiary Choice Equity Broking Private Limited ( CEBPL ) to NH Investment & Securities Co., Ltd. ( Investor ), a company incorporated under the laws of the Republic of Korea.",
+    "doc_id": "106691833",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Receipt of SEBI Approval to the Company \"Choice International Limited\" to act as Sponosr and it''s subsidiary \"Choice AMC Private Limited\" to act as Investment Manager to Catogery II Alternate Investment Fund (AIF)",
+    "doc_id": "106694893",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Cessation — Intimation for the completion of tenure of Mr. Ashok Kumar Thakur as the Non-Executive Independent Director of the Company.",
+    "doc_id": "106696901",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Cessation — Cessation of Mr. Kanhaiya Lal Berwal as Non- Executive Independent Director of the company w.e.f. July 13, 2026.",
+    "doc_id": "106696909",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — Our subsidiaries, Choice Consultancy Services Private Limited and Ayoleeza Consultants Private Limited has won/awarded government mandates with an aggregate value of approximately Rs. 191.38 Crores.",
+    "doc_id": "106704613",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting approving the Un-Audited Financial Results (standalone and consolidated) of the Company for the quarter ended June 30, 2026, fixing the date of Annual General Meeting and other businesses.",
+    "doc_id": "106735547",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Aquisition of 100% stake in \"Choice Proptech Solutions Private Limited\" by the Company.",
+    "doc_id": "106735556",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — Disclosure relating to change in Chief Financial Officer (CFO) of the Company.",
+    "doc_id": "106735565",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — Press Release for the Un-audited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106735583",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Update on Acquisition of 100% stake of Choice Proptech Solutions Private Limited.",
+    "doc_id": "106751532",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Letter to Shareholders- Intimation of Annual General Meeting",
+    "doc_id": "106770372",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — Issuance and allotment of Complusory Convertible Preference Shares (CCPS) by our material subsidiary, Choice Equity Broking Private Limted to NH Investment & Securities Co., Ltd. (Investor)",
+    "doc_id": "106830484",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press release on investment by NH Investment & Securities Co., Ltd. amounting to Rs. 900 Crore in our material subsidiary, Choice Equity Broking Private Limited.\".",
+    "doc_id": "106830490",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — This is to inform that the Board of Directors of the Company at its meeting held on November 02, 2026 has considered and transacted the following buisness 1) Adoption of the Unaudited Financial Results for the Quarter and Half Year ended September 30, 2026 2) Increase in the Authorised Share Capital, subject to the approval of the shareholders of the Company 3) Approval of the Bonus issue in the r",
+    "doc_id": "106840679",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Bonus — Choice International Limited has informed the Exchange that the Board of Directors at its meeting held on November 02, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106840717",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — Press release on the unaudited Financial Results for the Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106840735",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Acquisition of \"M/s Truestock Universe Private Limited\" and \"M/s. Quanthm Bit Works Private Limited\" by the Company and sale of Investment in \"SKP Green Ventures Private Limited\" by our Material Subsidiary.",
+    "doc_id": "106845660",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Diversification/Disinvestment — Sale of stake in FLY Hi Financial Services Limited by the Company.",
+    "doc_id": "106873159",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Execution of Definitive Agreement for Acquisition of Orbis Financial Corporation Limited.",
+    "doc_id": "106875955",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Agreements — Execution of Definitive Agreement for Acquisition of Orbis Financial Corporation Limited.",
+    "doc_id": "106875960",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Choice International is a listed holding company for a group of Indian financial-services businesses, arranged in three segments. The first is broking and distribution: stock broking, margin trade funding, wealth products, mutual fund distribution and insurance broking. The second is advisory: government infrastructure consulting through Choice Consultancy and Ayoleeza, and investment banking through Choice Capital Advisors. The third is an NBFC that lends to MSMEs and finances solar installations in semi-urban and rural areas. The latest press release reports record consolidated revenue of ₹379 crore in Q2 FY27, up 33% on the year, and net profit of ₹69.47 crore, up 23%. At that date the group had 13.78 lakh demat accounts and an MTF book of ₹463 crore. The H1 FY27 segment revenue split appears in the presentation, but the scan is too garbled to read reliably. The four call transcripts supplied (T1–T4) are only cover letters with links, so they contain no management commentary.",
+  "new": [
+   {
+    "name": "Choice Mutual Fund (own asset management business)",
+    "kind": "business_line",
+    "what": "The group obtained a SEBI mutual fund licence and has started launching its own schemes. It began with Nifty 50 and Nifty Next 50 index funds, followed by a Gold ETF, an overnight fund and a large-and-mid-cap fund, its first active scheme, in H2 FY27. A Gold fund-of-funds is planned. This moves the group from distributing other houses' funds to manufacturing its own.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "The P2 timeline dates the SEBI AMC licence to 1 August 2025. The exchange sought clarification on approval news in December 2025. The index funds were announced on 19 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Mutual Fund QAAUM to grow ~16% to 18% over Fiscal 2026 to Fiscal 2030 (industry, per P2/P1)"
+    },
+    "numbers_note": "P1 shows AUM of about ₹183.49 crore across 22,524 folios. The index funds mobilised ₹30 crore and the Gold ETF ₹57 crore. The P1 text is OCR-garbled, so these figures are read from the slide. No revenue is disclosed for the AMC.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Total AUM of about ₹183 crore equals only about 14% of the group's ₹1,293 crore annual sales. Management fees on that AUM would be a small fraction of it, so the AMC needs many-fold AUM growth to matter.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "Choice Nifty 50 Index Fund and Choice Nifty Next 50 Index Fund by Choice Mutual fund."
+     },
+     {
+      "doc": "P2",
+      "quote": "SEBI Grants AMC License"
+     },
+     {
+      "doc": "P2",
+      "quote": "Highest mobilization in Gold ETF category"
+     }
+    ],
+    "watch": "AUM is still tiny, and building a profitable AMC needs scale that the documents give no plan or target for."
+   },
+   {
+    "name": "Category II Alternative Investment Fund (Wealthwave Capital Trust)",
+    "kind": "product",
+    "what": "SEBI has issued a no-objection certificate for Choice International to sponsor a Category II AIF, Wealthwave Capital Trust, with Choice AMC as its investment manager. This adds alternative-asset management next to the new mutual fund business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "SEBI approval disclosed on 11 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No fund size, commitments or fee figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Choice International Limited to act as the sponsor of Wealthwave Capital Trust, a SEBI registered Category"
+     }
+    ],
+    "watch": "Business can begin only after the conditions in the SEBI no-objection certificate are met, and no fundraising has been reported."
+   },
+   {
+    "name": "India Post Payments Bank digital mutual fund distribution",
+    "kind": "customer_class",
+    "what": "Choice Wealth won a contract to provide a mutual fund aggregator and robo-advisory platform to IPPB customers. These customers are reached through IPPB's apps and its post-office network. A soft launch took place on 1 September 2026. P1 reports a pilot that onboarded about 26,078 customers and mobilised about ₹1.12 crore of AUM. This opens a large rural and first-time-investor base the group did not reach before.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Contract announced 8 January 2026; soft launch 1 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "IPPB: ~12 Cr savings/current account customers, ~1.6L post offices, 28 states & 8 UTs"
+    },
+    "numbers_note": "The pilot figures (26,078 customers and ₹1.12 crore AUM over 38 days to 29 October 2026) are read from OCR-garbled P1 text. No contract value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The reach is very large, but the only uptake figure is ₹1.12 crore of AUM from the pilot, and no revenue terms are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Choice Wealth Private Limited has been awarded a contract by India Post Payments Bank (IPPB), a Govt-owned payments bank, to"
+     },
+     {
+      "doc": "P2",
+      "quote": "~12 Cr savings/current account customers"
+     }
+    ],
+    "watch": "Pilot uptake is small, and it is unproven that low-ticket rural investors will produce meaningful fee income."
+   },
+   {
+    "name": "₹900 crore strategic investment by NH Investment & Securities (Korea) in Choice Equity Broking",
+    "kind": "partnership",
+    "what": "NH Investment & Securities of South Korea subscribed ₹900 crore of compulsorily convertible preference shares (CCPS) in the broking subsidiary. The money arrived on 27 October 2026. The stated uses are to expand the margin trade funding (MTF) and settlement funding book, working capital, acquisitions and growth in broking and wealth. The capital is large against the ₹463 crore MTF book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreements signed 9 July 2026; allotment and funds received 27 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 900,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "42,25,350 CCPS were allotted at ₹2,130 each, totalling ₹899.99955 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the capital (₹900 crore) and the current MTF book (₹463 crore) but no target for the book or for the income from it.",
+    "earnings_effect": "Not quantified. Expanding MTF adds interest income. The filing's title notes that the CCPS issue dilutes the group's stake in the broking subsidiary, which is about 90% owned per the entity chart.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "Choice Equity Broking received ₹900 crore from South Korea’s NH Investment & Securities"
+     },
+     {
+      "doc": "P2",
+      "quote": "Expansion of MTF book and settlement funding portfolio"
+     }
+    ],
+    "watch": "Conversion will cut the group's share of broking profits, and the benefit depends on how quickly the capital is deployed."
+   },
+   {
+    "name": "Acquisition of Feedback Infra through insolvency resolution",
+    "kind": "acquisition",
+    "what": "Choice Consultancy has been declared the successful resolution applicant for Feedback Infra Private Limited under the Insolvency and Bankruptcy Code. Feedback Infra appears in Choice's own slides as a key competitor across many infrastructure consulting sectors. Implementation needs NCLT approval.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Letter of intent disclosed on 18 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Combined addressable annual consulting opportunity exceeding ₹90,000 crore (per P1)"
+    },
+    "numbers_note": "The documents disclose neither the resolution plan value nor Feedback Infra's revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or price is given for Feedback Infra.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "In this regard, CCSPL has received a Letter of Intent (LOI) from the Resolution Professional of Feedback"
+     },
+     {
+      "doc": "F015",
+      "quote": "approval of the Hon’ble National Company Law Tribunal and/or other regulatory authorities, courts or"
+     }
+    ],
+    "watch": "NCLT approval is still pending, and integrating a business that went through insolvency carries execution risk."
+   },
+   {
+    "name": "Green / solar finance loans in the NBFC",
+    "kind": "product",
+    "what": "Besides MSME business loans, the NBFC offers solar loans of up to ₹5 million at 18–24% interest. Management has set a green finance AUM target of ₹10 billion by 2030. Solar appears to be the second-largest part of the retail book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Green Finance - Target to reach AUM of ₹10 Bn by 2030 (₹1,000 crore)",
+     "market": null
+    },
+    "numbers_note": "The retail book was ₹609 crore at Q2 FY27. The mix chart shows about 20.53% for a segment that appears to be solar, against about 16.62% at Q1 FY27, which would imply roughly ₹125 crore. The labels are OCR-garbled, so this mapping is uncertain.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹1,000 crore of AUM at the stated 18–24% interest rate would earn about ₹180–240 crore a year, or 14–19% of today's ₹1,293 crore sales. However, the target is for 2030, the book today is far smaller, and group sales are growing, so about three years out the band is lower.",
+    "earnings_effect": "Not stated for solar alone. The stated interest rate (18–24%) is higher than for MSME loans (16–22%). NBFC net interest margin fell 49 bps over the year to Q2 FY27, and net NPA stood at 2.44%.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Target to reach AUM off 1O Bn by 2030"
+     }
+    ],
+    "watch": "The NBFC's asset quality (gross NPA 3.22%, provision coverage 24.73%) and its falling margin could slow the push into green lending."
+   },
+   {
+    "name": "Fintoo Wealth (digital goal-based advisory platform)",
+    "kind": "acquisition",
+    "what": "The group acquired 51% of Fintoo Wealth for about ₹10 crore. Fintoo runs a digital platform offering goal-based advice on retirement, investment, debt, tax and legacy planning. This adds fee-based digital financial advice to the wealth business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition completed and disclosed on 11 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 10.0,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The consideration of ₹9,99,96,397 has been rounded to ₹10.0 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Fintoo's turnover is cut off in the filing, and no target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "The company operates a digital advisory platform"
+     }
+    ],
+    "watch": "This is a small bolt-on with no disclosed revenue, so its contribution may stay immaterial."
+   },
+   {
+    "name": "Ayoleeza Consultants (infrastructure consulting acquisition)",
+    "kind": "acquisition",
+    "what": "Choice Consultancy bought 100% of Ayoleeza Consultants, which has a two-decade record in specialised infrastructure consulting. Ayoleeza is already named alongside Choice Consultancy in large government mandate wins, including the ₹191.38 crore batch in July 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition announced on 18 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing does not give the price or Ayoleeza's revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order wins are reported jointly with Choice Consultancy, so Ayoleeza's own share cannot be separated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "capabilities across key infrastructure sectors, leveraging Ayoleeza’s established expertise and twodecade-long track record in delivering specialised, high-value consultancy services."
+     }
+    ],
+    "watch": "Despite the acquisition, the advisory order book has fallen from ₹777 crore to ₹710 crore over the last quarter."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-21",
+    "what": "Multiple government mandates covering e-governance, digital transformation, railway infrastructure, project management consultancy, engineering supervision and financial advisory",
+    "customer": "Various state and central government bodies",
+    "value_cr": 191.38,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "aggregate contract value of approximately ₹191.38 Crores."
+   },
+   {
+    "date": "2026-03-17",
+    "what": "Development projects covering school infrastructure, agriculture, highways, municipal services, e-governance and related work, won by Choice Consultancy, Choice Capital Advisors and Ayoleeza",
+    "customer": "Various state government bodies",
+    "value_cr": 55,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "aggregate value of approximately ₹55 crores (inclusive of GST)."
+   },
+   {
+    "date": "2026-01-08",
+    "what": "Contract to run a digital mutual fund and robo-advisory platform for IPPB customers",
+    "customer": "India Post Payments Bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Choice Wealth Private Limited has been awarded a contract by India Post Payments Bank (IPPB), a Govt-owned payments bank, to"
+   }
+  ],
+  "order_book": {
+   "value_cr": 710,
+   "as_of": "2026-09-30 (Q2 FY27, advisory segment); down from ₹777 crore at Q1 FY27 per P2",
+   "doc": "P1",
+   "quote": "₹7.10 Bn"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-27",
+    "kind": "partnership",
+    "with": "NH Investment & Securities Co., Ltd. (South Korea)",
+    "what": "₹900 crore CCPS investment in Choice Equity Broking",
+    "opens": "Capital to grow MTF and settlement funding, plus links to a global brokerage group",
+    "value_cr": 900,
+    "doc": "F042",
+    "quote": "Choice International Announces closing of X900 Crore Strategic"
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "Orbis Financial Corporation Limited",
+    "what": "Agreement to buy 4.77% of Orbis for about ₹118.2 crore",
+    "opens": "A minority stake in an unlisted financial-markets services company; the filing's description of Orbis's business is cut off",
+    "value_cr": 118.22,
+    "doc": "F048",
+    "quote": "Pursuant to the aforesaid agreements, the Company proposes to acquire 60,32,422 equity shares of face value"
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "acquisition",
+    "with": "Choice Insurance Broking India Private Limited (remaining 50%)",
+    "what": "Purchase of the remaining 50% stake, making the subsidiary wholly owned",
+    "opens": "Full ownership of the insurance broking profits",
+    "value_cr": 62.5,
+    "doc": "F016",
+    "quote": "the purchase of 6,60,000 equity shares for a total consideration of ₹62,50,20,000 (Rupees Sixty-Two Crore"
+   },
+   {
+    "date": "2026-02-18",
+    "kind": "acquisition",
+    "with": "Feedback Infra Private Limited (in insolvency)",
+    "what": "Choice Consultancy declared successful resolution applicant; NCLT approval pending",
+    "opens": "A competitor's infrastructure consulting franchise",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "In this regard, CCSPL has received a Letter of Intent (LOI) from the Resolution Professional of Feedback"
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "partnership",
+    "with": "India Post Payments Bank",
+    "what": "Digital mutual fund aggregator and robo-advisory contract",
+    "opens": "Rural and first-time investors through IPPB's network",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "*Commercial Rollout from 31st August end subject to successful UAT and IPPBapprovals."
+   },
+   {
+    "date": "2026-02-11",
+    "kind": "acquisition",
+    "with": "Fintoo Wealth Private Limited",
+    "what": "51% stake bought for about ₹10 crore",
+    "opens": "Digital goal-based financial advisory",
+    "value_cr": 10.0,
+    "doc": "F013",
+    "quote": "providing comprehensive, goal-based financial"
+   },
+   {
+    "date": "2025-11-18",
+    "kind": "acquisition",
+    "with": "Ayoleeza Consultants Private Limited",
+    "what": "100% stake bought by Choice Consultancy",
+    "opens": "Specialised infrastructure consulting capability",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "capabilities across key infrastructure sectors, leveraging Ayoleeza’s established expertise and twodecade-long track record in delivering specialised, high-value consultancy services."
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "Optimo Investment Adviser Private Limited (to be renamed Choice Unified Services)",
+    "what": "100% stake acquired; the business objects are to be altered",
+    "opens": "A new entity whose intended business is not legible in the documents",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "The Company, “Choice International Limited” has entered in to an arrangement for acquisition of"
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "acquisition",
+    "with": "Truestock Universe Private Limited and Quanthm Bit Works Private Limited",
+    "what": "100% of each bought for ₹10,000 apiece",
+    "opens": "A footprint in digital and technology",
+    "value_cr": 0.0002,
+    "doc": "F046",
+    "quote": "Company’s strategy to expand its footprint in the digital and"
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "acquisition",
+    "with": "Ellora Solutions Private Limited",
+    "what": "100% stake bought for ₹11.6 lakh",
+    "opens": "Not stated",
+    "value_cr": 0.116,
+    "doc": "F026",
+    "quote": "100% equity stake in “Ellora Solutions Private Limited” (Ellora) for a total consideration of INR"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Industry mutual fund assets are projected to grow about 16–18% a year from FY26 to FY30, and folios are at a record.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Mutual Fund QAAUM* to grow ~16% to 18%"
+   },
+   {
+    "condition": "The company sizes the government, infrastructure and digital consulting market at more than ₹90,000 crore a year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "addressable annual consulting opportunity exceeding ₹90,000 crore."
+   },
+   {
+    "condition": "Listings have surged since FY24 and the IPO pipeline remains strong, which supports investment banking mandates.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Pipeline remains strong."
+   },
+   {
+    "condition": "Management says clients shifted toward service-driven brokers in FY27, which favours Choice's branch and franchise model.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "In FY27, evolving market dynamics led"
+   },
+   {
+    "condition": "NBFC credit growth outpaced banks in H1 2026.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "NBFC outpaced banks in credit growth in H1 2026"
+   }
+  ],
+  "summary": "Choice is a fast-growing financial-services group, with Q2 FY27 revenue of ₹379 crore, up 33%, and profit of ₹69.47 crore, up 23%. Most of what is new extends its existing broking, wealth and consulting franchises rather than creating separate engines. The one genuinely new business is its own mutual fund house, which has launched index funds, a Gold ETF, an overnight fund and its first active fund, plus SEBI clearance for a Category II AIF. AMC assets are only about ₹183 crore, so the contribution is well under 2% of ₹1,293 crore annual sales for now. The largest near-term lever is the ₹900 crore received from Korea's NH Investment & Securities to expand a ₹463 crore MTF book. That should lift interest income, but it dilutes the group's stake in the broking arm, and no targets are given. Other steps include the IPPB distribution contract (pilot AUM about ₹1.12 crore), a pending insolvency takeover of competitor Feedback Infra, solar lending (₹1,000 crore AUM target by 2030), and small acquisitions such as Fintoo and Ayoleeza. None of these has disclosed revenue. The advisory order book fell to ₹710 crore at Q2 FY27 from ₹777 crore at Q1 FY27. The call transcripts supplied contain no commentary, so there is no management guidance to test any of these against.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "symbol": "SUNTV",
+ "stamp": "d3dd8efbe0c13db6c9da4f9dec00b938",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:44",
+ "usage": {
+  "input": 92856,
+  "output": 5797,
+  "seconds": 47
+ },
+ "cost_usd": 0.48736399999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4143.0,
+   "sales_prev_ttm_cr": 4361.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 940.0,
+   "sales_growth_latest_quarter": -0.27692307692307694,
+   "opm_pct": 48.0,
+   "industry": "TV Broadcasting & Software Production",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 371
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Sun TV Network Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444468",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sun TV Network Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523813",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539237",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Intimation of ESG rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106541199",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — the declaration of Interim Dividend for the FY 2025-26.",
+    "doc_id": "106551438",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Sun TV Network Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633918",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Sun TV Network Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633952",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR 2015 - Issue of Bonus Shares by Wholly Owned Subsidiary of the Company",
+    "doc_id": "106706634",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Sun TV Network Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739163",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR, 2015",
+    "doc_id": "106764453",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "News Verification — The Exchange has sought clarification from Sun TV Network Limited with respect to recent news item captioned Possible Demerger of SUN TV's sports division.. The response from the Company is awaited.",
+    "doc_id": "106801924",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "News Verification — The Exchange has sought clarification from Sun TV Network Limited with respect to recent news item captioned Possible Demerger of SUN TV's sports division.. The response from the Company is attached.",
+    "doc_id": "106802173",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Sun TV Network Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836662",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — the re-appointment of Directors.",
+    "doc_id": "106836708",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877711",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sun TV Network is a television broadcaster. It runs satellite channels in seven languages: Tamil, Telugu, Kannada, Malayalam, Bangla, Marathi and Hindi. It also runs FM radio stations and the OTT platform Sun NXT, and it produces its own content and acquires the rights to it. It owns cricket franchises: SunRisers Hyderabad in the IPL, SunRisers Eastern Cape in South Africa's SA20 and, since 2025, SunRisers Leeds in the UK's The Hundred. The company reports one segment, 'Media and Entertainment', with subscription and advertising revenues named as its primary sources of income, but it gives no split of sales by line. Standalone revenue from operations was ₹4,102 crore in FY2025-26. Sales for the four quarters to September 2026 were ₹4,143 crore, against ₹4,361 crore a year earlier, and the latest quarter's sales fell 27.7% year on year to ₹940 crore.",
+  "new": [
+   {
+    "name": "SunRisers Leeds (The Hundred cricket franchise, UK)",
+    "kind": "acquisition",
+    "what": "In July 2025 the company bought 100% of Northern Superchargers Limited, a franchise in England's The Hundred cricket league, for GBP 100.5 million and renamed it SunRisers Leeds Limited. It is the company's third cricket franchise after the IPL and SA20 teams. The subsidiary's filed accounts show turnover of about ₹94.5 crore and profit after tax of about ₹16.3 crore for the period after control was obtained. Management says it is expected to contribute positively to consolidated revenue and profitability.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval July 18, 2025; control obtained July 28, 2025",
+    "numbers": {
+     "revenue_cr": 94.52,
+     "revenue_period": "July 28, 2025 (date of control) to March 31, 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1190.88,
+     "target": "is expected to contribute positively to revenue and proﬁtability",
+     "market": null
+    },
+    "numbers_note": "₹1,190.88 crore is the acquisition investment (GBP 100.5 million), not capital expenditure. Turnover (₹94.52 crore), profit before tax (₹21.20 crore), tax (₹4.87 crore) and PAT (₹16.33 crore) are read from the AOC-1 statement, whose column layout in this extraction is jumbled; 123.69 appears to be the INR/GBP exchange rate. The figures cover only part of a year.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹94.5 crore of turnover in roughly eight months is about 2.3% of the ₹4,143 crore trailing sales. A full year with some growth would likely keep it in the 2–5% band. No target is given.",
+    "earnings_effect": "Profitable from the start: about ₹16.3 crore PAT on ₹94.5 crore turnover in the first period. The ₹1,190.88 crore cash outlay, however, came from treasury funds that earn interest income.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the Company acquired SunRisers Leeds Limited (SRL) in the United Kingdom, further strengthening its international sports portfolio."
+     },
+     {
+      "doc": "R1",
+      "quote": "FY 25-26 includes investment of Rs. 1,190.88 Crores in SunRisers Leeds Limited"
+     }
+    ],
+    "watch": "Revenue rests on one short annual tournament whose economics are untested over a full year. The exchange's query about a possible demerger of the sports division (F011/F012) shows its future structure is unsettled."
+   },
+   {
+    "name": "Movie production and distribution",
+    "kind": "business_line",
+    "what": "The company describes a foray into movie production, led by Executive Director Kaviya Kalanithi Maran. Management names movie production and distribution, together with cricket, as businesses expected to grow and diversify earnings. The documents give no revenue, investment or film-slate figures for this line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Company anticipates improved growth from its cricket franchise and movie production and distribution businesses",
+     "market": null
+    },
+    "numbers_note": "Intangible assets under development rose from ₹326.94 crore to ₹856.99 crore. The documents do not say how much of this relates to films.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, slate or target is stated, so the business cannot be sized against ₹4,143 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "directly spearheading the Company's foray into the digital domain, professional sports and movie production."
+     },
+     {
+      "doc": "R1",
+      "quote": "In addition, the Company anticipates improved growth from its cricket franchise and movie production and distribution businesses, which are expected to further diversify earnings and enhance shareholder value in the coming years."
+     }
+    ],
+    "watch": "Film returns are hit-driven and undisclosed, so neither the scale nor the profitability of this line can be checked."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-07-18",
+    "kind": "acquisition",
+    "with": "Northern Superchargers Limited (now SunRisers Leeds Limited), UK",
+    "what": "100% acquisition for GBP 100.5 million, making it a wholly owned subsidiary",
+    "opens": "A franchise in England's The Hundred cricket league, the company's first sports team in the UK",
+    "value_cr": 1190.88,
+    "doc": "R1",
+    "quote": "The Board of Directors, at its meeting held on July 18, 2025, approved the acquisition of 100% equity shareholding in Northern Supercharges Limited, London, United Kingdom, for a consideration of GBP 100.5 million, resulting in the said company becoming a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Audiences and advertisers are shifting from linear television to digital platforms.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Traditional media segments, including linear television and print, continued to face structural challenges as audiences and advertisers increasingly shifted towards digital platforms."
+   },
+   {
+    "condition": "Regional-language content is a key growth driver, and the company's main markets are regional.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Regional language content remains a key growth driver."
+   },
+   {
+    "condition": "Costs of premium content, sports rights and creative talent are rising.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In addition, increasing costs associated with premium content acquisition, sports broadcasting rights and creative talent may impact proﬁtability across the industry."
+   },
+   {
+    "condition": "Competition from OTT platforms and digital-first content providers is intensifying.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Intense competition from traditional broadcasters, OTT platforms and digital-ﬁrst content providers has increased pressure on audience acquisition, content investments and advertising revenues."
+   }
+  ],
+  "summary": "Little at Sun TV is truly new. The main new item is the July 2025 purchase of the SunRisers Leeds franchise in England's The Hundred for GBP 100.5 million (₹1,190.88 crore). Its accounts show turnover of about ₹94.5 crore and profit after tax of about ₹16.3 crore for its first part-year under ownership, roughly 2% of the company's ₹4,143 crore trailing sales. Management also points to movie production and distribution as a growth line but gives no figures, so its size cannot be judged. The core linear-TV business is under pressure: management names a structural shift of viewers and advertisers to digital and rising content and sports-rights costs. Latest-quarter sales fell 27.7%, and trailing sales are below the prior year. Neither new business is large enough to offset that soon. Still unproven: the full-year economics of the Leeds franchise, how big the film business is, and what follows from the exchange's September 2026 query about a possible demerger of the sports division, whose answer is not in these documents. No call transcripts or presentations were provided, so there is no management guidance to check these items against.",
+  "nothing_new_because": null
+ }
+}

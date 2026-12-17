@@ -1,0 +1,353 @@
+{
+ "symbol": "UEL",
+ "stamp": "1b0642e03d417ae6dd5bd0732b6d71a2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:07:14",
+ "usage": {
+  "input": 95258,
+  "output": 3290,
+  "seconds": 28
+ },
+ "cost_usd": 0.446832,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17.35,
+   "sales_prev_ttm_cr": 23.45,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5.19,
+   "sales_growth_latest_quarter": 0.06790123456790131,
+   "opm_pct": 20.42,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 759
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439496",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Ujaas Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439520",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 25, 2025.",
+    "doc_id": "106453990",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Outcome of Board Meeting — Board meeting held on November 25, 2025.",
+    "doc_id": "106453993",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455203",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 27, 2025.",
+    "doc_id": "106456176",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Outcome of Board Meeting — Board meeting held on November 27, 2025.",
+    "doc_id": "106456177",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456958",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — financial results for the quarter and half year ended September 30, 2025 in machine readable format ''.",
+    "doc_id": "106462552",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Public Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106467281",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Public Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106483658",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Ujaas Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502433",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — financial results for the quarter and nine months ended on December 31, 2025''.",
+    "doc_id": "106502475",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Financial Results for the quarter and nine months ended on December 31, 2025 in Machine Readable Form'.",
+    "doc_id": "106503902",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 21, 2026.",
+    "doc_id": "106541827",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 15, 2026.",
+    "doc_id": "106590440",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Appointment — Appointment of Mrs. Geeta Mundra as Non- Executive Director of the company w.e.f. April 15, 2026.",
+    "doc_id": "106590463",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Appointment — Appointment of Mrs. Geeta Mundra as Chairman of the company w.e.f. April 15, 2026.",
+    "doc_id": "106590466",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Ujaas Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606206",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — financial results for the quarter and year ended March 31, 2026",
+    "doc_id": "106606226",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606332",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 22, 2026.",
+    "doc_id": "106669364",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106669372",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Information pursuant to Regulation 44 of the SEBI (LODR) Regulations, 2015 regarding Remote-E Voting facilities for the Annual General Meeting to be held on Tuesday 14th July 2026.",
+    "doc_id": "106669689",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — proceedings of the 27th Annual General Meeting.",
+    "doc_id": "106697344",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Ujaas Energy Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717338",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — financial results for the quarter ended on June 30, 2026.",
+    "doc_id": "106717356",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Reconstitution of Committees.",
+    "doc_id": "106717630",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Clarification on Price Movement in Equity Shares of Ujaas Energy Limited'.",
+    "doc_id": "106727087",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Ujaas Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837101",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates regarding approval of financial results for the quarter ended September 30, 2026.",
+    "doc_id": "106837115",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885680",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ujaas Energy develops, owns, operates and maintains solar power plants under the 'UJAAS' brand, makes and sells solar power systems, and sells electric scooters. It came out of insolvency under a resolution plan approved by the NCLT on 13 October 2023. In FY2025-26 revenue from operations fell to ₹16.64 crore from ₹26.94 crore, and net profit fell to ₹3.16 crore from ₹8.85 crore. Other income was ₹9.38 crore, large against operating revenue. Segment revenue was ₹17.07 crore from solar power plant operation, ₹5.73 crore from manufacturing and sale of solar power systems (₹4.03 crore a year earlier) and ₹0.28 crore from EV (₹0.96 crore a year earlier). These segment figures add to more than revenue from operations, so clean percentage shares cannot be worked out from the report. Sales for the last four quarters were ₹17 crore, against ₹23 crore in the four quarters before.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "India added record renewable capacity in FY2025-26. This is the market for the company's solar plant and solar system businesses, yet its own solar plant revenue fell during the year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "FY 2025-26 witnessed the highest-ever annual renewable energy capacity additions in India's history."
+   },
+   {
+    "condition": "The government's residential rooftop solar push could support demand for the company's manufacturing and sale of solar power systems.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Government is accelerating residential rooftop solar deployment, targeting 1 crore households by 2026–27."
+   },
+   {
+    "condition": "Electricity distribution companies remain financially stressed and pay late. This matters because the auditor could not confirm ₹28.55 crore of the company's trade receivables.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Delayed payments and financial stress among electricity distribution companies continue to impact project developers and overall sector liquidity."
+   },
+   {
+    "condition": "Lower EV subsidies under PM E-DRIVE and stricter localisation rules hurt the price competitiveness of electric two-wheelers. The company's EV segment revenue fell from ₹0.96 crore to ₹0.28 crore.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The transition from earlier incentive schemes to the PM E-DRIVE framework resulted in lower subsidies per vehicle and stricter localization requirements, affecting price competitiveness."
+   },
+   {
+    "condition": "Competition in electric two-wheelers is rising, which puts pressure on prices for small makers such as this company.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Competition among established automotive companies and new EV manufacturers has increased, leading to pricing pressure and higher investments in technology and distribution networks."
+   }
+  ],
+  "summary": "The documents show no new business line, product, geography, order or partnership. The company still runs solar power plants, sells solar systems and sells electric scooters, and the EV business is shrinking. The most material corporate step is capital. Members approved a preferential issue of 12,75,70,000 shares to non-promoters for ₹140.33 crore in cash, described as raising money 'to support future growth and expansion'. A further 24,00,00,000 shares are to go to the promoter on conversion of a ₹24 crore convertible loan. In-principle approvals from the exchanges are still pending for both issues. ₹140.33 crore is about eight times the last four quarters' sales of ₹17 crore. However, the documents name no specific project for the money, and members' approvals to borrow up to ₹1,000 crore and to alter the object clause are enabling steps only, not businesses. Against this, sales fell from ₹23 crore to ₹17 crore over the last two four-quarter periods. In December 2026 SSNNL invoked a ₹4.94 crore bank guarantee over the 10 MW canal-bank solar project, and the company disclosed a possible further ₹2.65 crore guarantee invocation and ₹2.47 crore fixed-deposit encashment. The auditor also qualified its opinion because ₹28.55 crore of trade receivables could not be confirmed and there was an ₹0.80 crore difference with Axis Bank on fixed-deposit balances.",
+  "nothing_new_because": "The documents describe only the existing solar plant, solar system and EV scooter businesses, plus capital raising and enabling resolutions with no stated new project, so nothing qualifies as a new business."
+ }
+}

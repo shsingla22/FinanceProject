@@ -1,0 +1,813 @@
+{
+ "symbol": "EMAMILTD",
+ "stamp": "d691a574729a3faee889422a06df0611",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:28:29",
+ "usage": {
+  "input": 90058,
+  "output": 14499,
+  "seconds": 113
+ },
+ "cost_usd": 0.650212,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4204.0,
+   "sales_prev_ttm_cr": 3715.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1088.0,
+   "sales_growth_latest_quarter": 0.36170212765957444,
+   "opm_pct": 20.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 409
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854342",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734041",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639448",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526575",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444197",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846902",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723754",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Emami Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434681",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106434689",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"GST Reform structurally positive; Progressive H2 Outlook amidst short term trade corrections\".",
+    "doc_id": "106434724",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106473045",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Update on change of email address of RTA '.",
+    "doc_id": "106484121",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Consideration of declaration of Interim Dividend'.",
+    "doc_id": "106490425",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106509864",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Emami Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519424",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106519432",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Emami Limited reports strong Q3FY26 performance with double-digit growth\".",
+    "doc_id": "106519480",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519585",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106568440",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106576190",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Acquisition — Update on Acquisition of Axiom Ayurveda Pvt. Ltd.",
+    "doc_id": "106577461",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Emami to acquire complete stake in Axiom Ayurveda Pvt Ltd ( Alofrut )\".",
+    "doc_id": "106578412",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Emami Limited has informed that the Company has issued corporate guarantee to the HDFC Bank Limited, Ambala, for and on behalf of its subsidiary/ step-down subsidiary companies against the Banking facilities availed by them.",
+    "doc_id": "106606939",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — Emami Limited has informed the Exchange that the Board of Directors has approved the execution of a Share Subscription and Purchase Agreement ( SSPA ) for acquiring stake in IncNut Digital Private Limited.",
+    "doc_id": "106612410",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Emami Limited Acquires Majority Stake in Vedix and SkinKraft, Strengthening Play in Personalised BPC Segment\".",
+    "doc_id": "106612414",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Acquisition — Updates on Acquisition of IncNut Digital Private Limited",
+    "doc_id": "106613082",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Emami Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633445",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — Re-appointment of Shri H. V. Agarwal, subject to approval of shareholders at the ensuing AGM.",
+    "doc_id": "106633455",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Emami Reports Q4FY26 Results; Core Domestic Portfolio Remains Resilient Amid External Headwinds\".",
+    "doc_id": "106633475",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Acquisition — Updates on Acquisition of IncNut Digital Private Limited.",
+    "doc_id": "106651560",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Acquisition — Update on Acquisition of IncNut Digital Private Limited.",
+    "doc_id": "106661921",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'BRSR for FY 2025-26'.",
+    "doc_id": "106718052",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Emami Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723724",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Emami reports resilient 15% topline growth\".",
+    "doc_id": "106723751",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Chairman's Speech delivered at the 43rd AGM",
+    "doc_id": "106756216",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106757529",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106761219",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106782880",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106785247",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from October 09, 2026",
+    "doc_id": "106813088",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106814289",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Consideration of Interim Dividend for FY 2026-27'.",
+    "doc_id": "106827434",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Emami Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846884",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Emami delivers robust Q2FY27 performance with 36% revenue growth; Domestic Business surges 49%\".",
+    "doc_id": "106846900",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Intimation For Authorization Of KMP",
+    "doc_id": "106848203",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Emami sells branded personal care and Ayurvedic healthcare products in India and in more than 70 countries. Its brands include Navratna, BoroPlus, Zandu, Kesh King, Dermicool, Smart & Handsome and 7 Oils in One, sold through general trade, modern trade, e-commerce and quick commerce. In Q2 FY27, consolidated revenue was ₹1,088 crore. Within the domestic business, Health Care was ₹284 crore (31% of domestic), the Strategic Investments portfolio was ₹239 crore (26%), Hair and Scalp Care was ₹194 crore (~22%) and Skin Care was ₹191 crore (21%). International was ₹171 crore, or 16% of consolidated revenue (14% for H1). FY26 revenue was ₹3,780 crore.",
+  "new": [
+   {
+    "name": "Strategic Investments portfolio (The Man Company, Brillare, Axiom Ayurveda/AloFrut, IncNut)",
+    "kind": "business_line",
+    "what": "This is a group of digital-first and new-age brands: The Man Company (male grooming), Brillare (hair and skin care), Axiom Ayurveda/AloFrut (aloe vera fruit drinks) and IncNut (personalised beauty through Vedix and SkinKraft). A separate team based in Gurgaon runs it under a Chief Growth Officer who joined in 2026. Like-to-like growth rose from 61% in Q1 FY27 to 73% in Q2, and the portfolio is now about a quarter of domestic sales. It is the company's main new growth engine, and management says it is looking for more acquisitions to add to it.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The Man Company and Brillare were earlier strategic investments that are now subsidiaries. Axiom became a subsidiary from 1 April 2026 and IncNut from 1 June 2026.",
+    "numbers": {
+     "revenue_cr": 239,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹398 crore)",
+     "share_of_sales_pct": 26,
+     "growth_pct": 73,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We will do INR800 plus crores this year, for sure. / Should keep it at INR800 crores-INR850 crores. (In Q1 the guidance was INR750 crores to INR800 crores.) Run rate stated as almost INR1,000 crores-INR1,100 crores. Growth aspiration of 30% plus year-on-year.",
+     "market": null
+    },
+    "numbers_note": "The 26% share is of domestic business, not consolidated sales. The 73% growth is like-to-like; reported growth was 3.9x because Axiom and IncNut were newly consolidated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Q2 sales of ₹239 crore are already about 22% of consolidated Q2 revenue of ₹1,088 crore. The FY27 guidance of ₹800-850 crore is about 19-20% of trailing sales of ₹4,204 crore, and the stated run rate of ₹1,000-1,100 crore is about 24-26%. If the stated aim of 30%+ annual growth holds, the portfolio would pass 25% of sales.",
+    "earnings_effect": "Gross margins are high: management says The Man Company is above 60% and Brillare and IncNut are above 70%. At the EBITDA level the portfolio is about breakeven in aggregate, and management targets a high-single-digit EBITDA margin in about three years. It dilutes group margins for now. Of the 520 bps gross-margin fall in Q2, about 120 bps came from the business mix, and investee companies take about 6% of sales in advertising spend.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now, coming to strategic investments portfolio. On a like-to-like basis, we grew by an impressive 73% and contributed approximately 26% of our domestic business."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will do INR800 plus crores this year, for sure."
+     },
+     {
+      "doc": "T2",
+      "quote": "At an aggregate level, I think they're about EBITDA neutral breakeven."
+     }
+    ],
+    "watch": "Management itself says 70% growth will not last. The portfolio is still near EBITDA breakeven, so it could keep diluting group margins if growth slows or marketing spend stays high."
+   },
+   {
+    "name": "Axiom Ayurveda (AloFrut) – entry into fruit juice beverages",
+    "kind": "acquisition",
+    "what": "Emami raised its stake in Axiom Ayurveda from an associate stake of about 26.5% to 100%. Axiom makes AloFrut aloe vera-based fruit drinks, so this takes Emami into beverages, a category it was not in before. Since then Axiom has expanded into More, Spencer's, Reliance, Walmart, Metro and D-Mart, entered quick commerce and launched COCOFRUT. Management says the business is already profitable and has more than doubled its sales.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Agreement on 31 March 2026. Became a subsidiary on 1 April 2026, with the remaining stake to be acquired by June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management states EBITDA of roughly ₹40-45 crore for the business. The company also gave corporate guarantees for Axiom entities of 710.00 + 15,151.68 + 1,762.00 lakh, about ₹176 crore. An analyst on the call referred to an investment of about ₹500 crore, which management said was funded internally. No separate revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no separate revenue for Axiom. It is included in the Strategic Investments figure of ₹239 crore for Q2 FY27, which more than doubled. Management said the seasonal juice business should be no more than 7-8% of that portfolio, which is ambiguous as a size measure.",
+    "earnings_effect": "Management calls it profitable, with about ₹40-45 crore of EBITDA, unlike the other start-ups. Its gross margin is described as slightly lower than the other investee businesses. Using surplus cash for the purchase lowers other income.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "has agreed to purchase ~73.5% stake of paid-up capital of Axiom Ayurveda Private Limited (‘AAPL’), an associate company, from the existing shareholders of AAPL."
+     },
+     {
+      "doc": "T3",
+      "quote": "So Axiom, we are very excited about. I think it marks our foray into the fast-growing fruit juice category."
+     },
+     {
+      "doc": "T3",
+      "quote": "We almost do INR40 crores, INR45 crores of EBITDA in this business."
+     }
+    ],
+    "watch": "Beverages are seasonal, and an analyst flagged that the drinks space has become crowded. Emami has no prior experience running a beverage business."
+   },
+   {
+    "name": "IncNut Digital (Vedix and SkinKraft) – personalised beauty",
+    "kind": "acquisition",
+    "what": "Emami bought a 60% stake in IncNut, which sells personalised hair care (Vedix) and skin care (SkinKraft), mostly through its own website. Since the purchase, the company has moved IncNut beyond its own website into marketplaces and quick commerce and entered new international markets. IncNut grew by over 50% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Agreement approved on 7 May 2026. Became a subsidiary on 1 June 2026, and the stake rose to 60% on 11 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a very high long-term aspiration for this business over the next 5 years",
+     "market": null
+    },
+    "numbers_note": "The growth figure is stated as 'over 50%' for Q2 FY27. No revenue or deal value is given in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No standalone revenue is disclosed. IncNut is one of four businesses inside the ₹239 crore Strategic Investments figure for Q2, and Dhruv Aggarwal describes the investee start-ups as being between ₹100 crore and ₹300 crore in size.",
+    "earnings_effect": "Gross margin is above 70%, with what management calls very modest EBITDA losses. It is in an investment phase focused on growth and acquiring customers.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "the Company has completed the acquisition of 2,05,767 equity shares i.e. 59.69% stake in IncNut Digital Private Limited (‘IncNut’) today i.e. 1st June, 2026, resulting in IncNut becoming a subsidiary of the Company."
+     },
+     {
+      "doc": "T3",
+      "quote": "Again, the idea is that extremely high gross margins, very modest EBITDA losses."
+     },
+     {
+      "doc": "T1",
+      "quote": "For IncNut, we are now expanding beyond D2C into marketplaces."
+     }
+    ],
+    "watch": "An analyst noted that IncNut's sales had been stagnant for several years before the acquisition. The business is still loss-making at the EBITDA level."
+   },
+   {
+    "name": "BoroPlus FromMaa baby care range",
+    "kind": "product",
+    "what": "Emami entered the baby care category for the first time with an Ayurvedic range under the BoroPlus brand. The range covers lotion, cream, shampoo, soap, oil, powder and diaper rash cream. It is being sold first on e-commerce and in modern trade, priced 25-50% below competing products and aimed at the mass market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (July–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The market size is almost INR30,000 crores-INR40,000 crores."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives only the size of the category (₹30,000-40,000 crore). It gives no sales figure or target for the range itself.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company entered the baby care category with the “FromMaa” range under the BoroPlus brand, and introduced the Kesh King Scalp First range in modern trade and e-commerce."
+     },
+     {
+      "doc": "T1",
+      "quote": "The market size is almost INR30,000 crores-INR40,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is almost 25%-50% cheaper, depending on the product range."
+     }
+    ],
+    "watch": "An analyst called Emami a late entrant facing established players, and management's own comment was 'Let us see'."
+   },
+   {
+    "name": "Kesh King Scalp First – premium scalp care",
+    "kind": "product",
+    "what": "This is a premium scalp-care range with a detoxifying scalp product and a scalp serum, priced at about ₹500-1,000. It is sold in modern trade and e-commerce. Management says it takes Kesh King beyond hair-fall products into scalp care and moves the brand toward the premium end.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is given for the range.",
+    "earnings_effect": "Management says the range commands a big premium, but it does not state the effect on margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "“Kesh King Scalp First” range launched across MT and ecom; Strategic entry into the emerging scalp-care space, beyond hairfall/hair-growth needs."
+     },
+     {
+      "doc": "T1",
+      "quote": "This time it is a premium product, pricing almost in the range of INR500-INR1,000."
+     }
+    ],
+    "watch": "The range competes with science-led premium brands, so it depends on proving efficacy that consumers believe."
+   },
+   {
+    "name": "Smart and Handsome extension into new grooming categories",
+    "kind": "product",
+    "what": "Emami turned its Fair and Handsome face cream into Smart and Handsome, a broader men's grooming brand. It has launched sunscreen, deodorants, body wash and other products, first on digital channels and later more widely. The brand was restaged in September 2026 and posted double-digit growth in Q2 FY27, after earlier quarters in which management said it was not growing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26, when 12 new products were launched in Q2 FY26. The brand was restaged in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is stated only as 'double digit' for Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the brand or its new products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This quarter, we deepened that journey by launching 12 new products across different categories."
+     },
+     {
+      "doc": "T4",
+      "quote": "The Male Grooming, particularly the Smart and Handsome range has not been growing for some time despite of the best effort"
+     },
+     {
+      "doc": "P1",
+      "quote": "Smart and Handsome posted double digit growth"
+     }
+    ],
+    "watch": "Only one quarter of growth has followed a long flat period, and demand for its original face cream is described as structurally weaker."
+   },
+   {
+    "name": "7 Oils in One hair oil becoming a fast-growing brand",
+    "kind": "product",
+    "what": "This is an existing hair oil brand that management now names as one of the fastest-growing brands in its core portfolio. Its sales nearly doubled in Q2 FY27, and management credits a strategy refresh by BCG and organised players gaining share as unorganised hair oil makers became unviable.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth picked up from H2 FY26, when it grew 34% in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Q2 FY27 growth is described only as 'nearly doubled'. The brand sits inside Hair and Scalp Care (₹194 crore in Q2 FY27), but no brand revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No brand revenue is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And I must call out 7 Oils in One, which continued its remarkable run and nearly doubled its sales this quarter."
+     }
+    ],
+    "watch": "Part of the growth may come from a low base, and the industry-wide hair oil boom may fade as costs for unorganised players normalise."
+   },
+   {
+    "name": "Shift to organised channels and quick commerce",
+    "kind": "customer_class",
+    "what": "Modern trade, e-commerce and quick commerce are taking a growing share of domestic sales. Organised channels rose from about 32% of domestic business in FY26 and Q1 FY27 to 37% in Q2 FY27. Products are being repackaged in larger packs for these channels.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ongoing over FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 37,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 37% share is of domestic business. Quick commerce is stated as about 15% of digital sales in Q2 FY27, while in Q1 it was stated as 35% of e-commerce. The documents do not reconcile the different bases.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a sales channel, not a product line, so it does not add sales of its own. Its share of domestic sales has risen from 32% to 37% within the year.",
+    "earnings_effect": "In Q3 FY26, management said general trade was more profitable than modern trade and e-commerce was the least profitable, because of promotions. By Q4 FY26 it said margins in these channels were now quite close to general trade margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Organized channels now contribute to 37% of our domestic business."
+     },
+     {
+      "doc": "T4",
+      "quote": "In our case, the GT is more compared to the modern trade. The lowest is the e-commerce."
+     }
+    ],
+    "watch": "A larger share of promotion-heavy online channels could hold back margins, and general trade distributors may see their sales stagnate."
+   },
+   {
+    "name": "SalesCode.AI and Project SETU (AI sales platform and supply-chain transformation)",
+    "kind": "technology",
+    "what": "Emami is introducing an AI-based sales platform and rebuilding its supply chain with KPMG, covering everything from forecasting to delivery. Pilots are under way in some markets. Management expects the work to finish in Q3 FY27 and the gains to show from April 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Started in FY26, when KPMG was engaged by Q3 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "April onwards, we should start seeing real gains.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency programme and does not add sales of its own.",
+    "earnings_effect": "Management says it should improve sales productivity, inventory and the effectiveness of trade spending. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are expecting that we should be able to complete this in the next quarter. April onwards, we should start seeing real gains."
+     },
+     {
+      "doc": "P1",
+      "quote": "Transformation initiatives such as Project SETU and SalesCode.AI are enhancing planning, execution and decision-making across the sales ecosystem, strengthening our operational agility and scalability."
+     }
+    ],
+    "watch": "No gains have been quantified, and the results so far come only from pilots."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "Shareholders of Axiom Ayurveda Pvt Ltd (AloFrut)",
+    "what": "Bought the remaining ~73.5% to take Axiom from an associate to a 100% owned subsidiary. The first tranche of ~36.7% closed on 1 April 2026.",
+    "opens": "Entry into the aloe vera-based fruit juice and beverage category.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "in the first tranche of this transaction, 84,30,909 equity shares i.e. ~36.7% stake in AAPL have been acquired by the Company today i.e. 1st April, 2026, resulting in AAPL becoming a subsidiary of the Company."
+   },
+   {
+    "date": "2026-06-01",
+    "kind": "acquisition",
+    "with": "IncNut Digital Pvt Ltd (Vedix, SkinKraft)",
+    "what": "Bought a 59.69% stake on 1 June 2026, raised to 60% on 11 June 2026.",
+    "opens": "Personalised beauty and personal care sold mainly direct to consumers.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "the Company has completed the acquisition of 2,05,767 equity shares i.e. 59.69% stake in IncNut Digital Private Limited (‘IncNut’) today i.e. 1st June, 2026, resulting in IncNut becoming a subsidiary of the Company."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "KPMG",
+    "what": "Advisory engagement to transform the supply chain.",
+    "opens": "A supply chain built for omnichannel operations, including forecasting and inventory planning.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have engaged KPMG to drive a future-ready supply chain transforming across omnichannel operations."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BCG",
+    "what": "Strategy refresh for the Kesh King and 7 Oils in One brands.",
+    "opens": "A turnaround in growth for its hair oil brands.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "both these brands were relooked by the BCG, and we have implemented that strategy."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp inflation in input costs, driven by crude oil and packaging, which the company is passing on through price increases of about 5.5% for the year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Arnab, almost out of 520 basis points, 400 basis point was purely RM cost, and balance was the mix."
+   },
+   {
+    "condition": "The West Asia conflict and disruption around the Strait of Hormuz, together with floods in Nepal, disrupting international supply chains. Sales to Iraq were close to zero in Q2, and OTC pain-management goods still cannot be shipped out of India.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Nepal was impacted by severe floods, and Gulf markets continued to face supply chain challenges arising from ongoing regional conflicts."
+   },
+   {
+    "condition": "GST on most of the domestic portfolio cut to 5% from September 2025, lowering consumer prices by about 8%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "For Emami, this reform is structurally positive, as nearly 88% of our core domestic portfolio benefited from the reduction in GST, from 12% or 18% to now 5%, taking our total 5% rate GST portfolio coverage to around 93%."
+   },
+   {
+    "condition": "Unorganised hair oil makers becoming unviable as costs rise, shifting demand to organised brands.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "One of the reasons what we get to understand from the market that the unorganized trade, which because of the disruptions and costs going up, they have become unviable."
+   },
+   {
+    "condition": "Below-normal rainfall in the south, the west and parts of Uttar Pradesh weakening rural demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As far as rural is concerned, some markets, particularly in south and west, where we have seen significantly less rainfall and drought-like situations, there the rural markets have not performed so well, particularly for some of our brands."
+   }
+  ],
+  "summary": "The main new thing at Emami is its Strategic Investments portfolio: The Man Company, Brillare, and the 2026 acquisitions of Axiom Ayurveda (AloFrut fruit drinks, a new category for Emami) and IncNut (personalised beauty). The portfolio sold ₹239 crore in Q2 FY27, about 26% of domestic sales and roughly 22% of consolidated revenue, and grew 73% like-to-like. Management raised its FY27 guidance from ₹750-800 crore in Q1 to ₹800-850 crore in Q2, and says its run rate is ₹1,000-1,100 crore. Set against trailing sales of ₹4,204 crore, and if the stated 30%+ growth aim holds, the portfolio could pass a quarter of company sales within about three years. The cost is to earnings: the portfolio is near EBITDA breakeven, the business mix cut about 120 bps from Q2 gross margin, and management targets only a high-single-digit EBITDA margin in about three years. Axiom is the one profitable exception, with about ₹40-45 crore of EBITDA. Smaller new launches include BoroPlus FromMaa baby care (management puts the category at ₹30,000-40,000 crore), Kesh King Scalp First and an expanded Smart and Handsome range, but none has disclosed sales. Several things are unproven: whether this growth can last (management concedes 70% will not), whether the start-ups can become profitable, how the company manages input-cost inflation that cut gross margin by 520 bps, and whether the international business recovers from West Asia supply disruptions.",
+  "nothing_new_because": null
+ }
+}

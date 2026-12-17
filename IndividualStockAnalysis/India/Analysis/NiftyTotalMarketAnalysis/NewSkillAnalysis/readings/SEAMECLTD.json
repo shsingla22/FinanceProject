@@ -1,0 +1,1493 @@
+{
+ "symbol": "SEAMECLTD",
+ "stamp": "28804c4fa06b2fbb7fe8e47ed48d0143",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:50",
+ "usage": {
+  "input": 147843,
+  "output": 13991,
+  "seconds": 111
+ },
+ "cost_usd": 0.871192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1139.0,
+   "sales_prev_ttm_cr": 657.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 198.0,
+   "sales_growth_latest_quarter": 1.0412371134020617,
+   "opm_pct": 19.0,
+   "industry": "Shipping",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 892
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 12 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854115",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746916",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641048",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521594",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447785",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842281",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106743029",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Seamec Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434830",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Institution of Legal proceedings against Asian Energy Services Limited and Hardy Exploration & Production (India) Inc.- Section 9 of the Arbitration and Conciliation Act, 1996.",
+    "doc_id": "106441960",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation on deployment of vessel Seamec Glorious'.",
+    "doc_id": "106443460",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"MV GOODMAN\"'.",
+    "doc_id": "106449818",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Intimation of onhire of Vessel \"MV GOODMAN\"'.",
+    "doc_id": "106453019",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel MV Goodman and Completion of ONGC NLM9 project'.",
+    "doc_id": "106459083",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Agreements — Execution of Contract with HAL OFFSHORE LIMITED for Charter Hire of Vessel SEAMEC AGASTYA",
+    "doc_id": "106461013",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Intimation on arrival of Vessel \"SEAMEC AGASTYA\"'.",
+    "doc_id": "106462959",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Agreements — Agreements",
+    "doc_id": "106464337",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Amendment(s) — Amendment(s)",
+    "doc_id": "106464350",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106465928",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of contracts for Charter Hire of Vessel \"SEAMEC III\" from GRIL for deploying in subsea installation and Diving works of ONGC",
+    "doc_id": "106465932",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel \"SEAMEC III\"'.",
+    "doc_id": "106469206",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — 'Clarification'.",
+    "doc_id": "106470138",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106471487",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106472445",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — General Updates on Deployment Status of Vessel \"SEAMEC III\"",
+    "doc_id": "106477230",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Update on the Deployment Status of Vessel \"SEAMEC AGASTYA\"",
+    "doc_id": "106486639",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Disposal off the petion filed by the Company under Section 9 of the Arbitration and Conciliation Act 1996'.",
+    "doc_id": "106491363",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates on Deployment Status of Vessel \"SEAMEC PALADIN\"",
+    "doc_id": "106494119",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — General Updates on Deployment Status of SEAMEC AGASTYA",
+    "doc_id": "106495739",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates on Deployment Status of Vessel SEAMEC AGASTYA",
+    "doc_id": "106499787",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-18",
+    "title": "General Updates — General Updates on SEAMEC PALADIN Sailed for undertaking Drydocking",
+    "doc_id": "106500262",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Seamec Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513195",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015' - Intimation on Deployment Status of Vessel SEAMEC II- Extension of Contract with ONGC",
+    "doc_id": "106524668",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Others — Others Arrangement with Supreme Offshore Construction & Technical Services Limited for Charter Hire of Vessel SEAMEC PRINCESS",
+    "doc_id": "106536814",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Agreements — Arrangement with Supreme Offshore Construction & Technical Services Limited for Charter Hire of Vessel \"SEAMEC PRINCESS\"",
+    "doc_id": "106536818",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106536823",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Intimation on offhire of Vessel \"SEAMEC DIAMOND\" '.",
+    "doc_id": "106538674",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC PRINCESS\"'.",
+    "doc_id": "106539919",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel SEAMEC II'.",
+    "doc_id": "106544444",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Agreements — Addendum to the Sub Contract Agreement dated 10th December 2025",
+    "doc_id": "106545467",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel SEAMEC II - sailed to field'.",
+    "doc_id": "106547735",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557008",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106570508",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Deployment Status of Vessel SAMUDRA SEVAK'.",
+    "doc_id": "106574073",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Agreements — Addendum 02 with Posh India Offshore Private Limited for Charter Hire of Vessel SEAMEC PRINCESS",
+    "doc_id": "106577086",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC AGASTYA\"'.",
+    "doc_id": "106584857",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC DIAMOND\"'.",
+    "doc_id": "106587145",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Intimation on Deployement Status of Vessel \"SEAMEC AGASTYA\" - ONHIRE'.",
+    "doc_id": "106595700",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC PRINCESS\"'.",
+    "doc_id": "106596074",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel \"SEAMEC SWORDFISH\"'.",
+    "doc_id": "106599165",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Agreements — Execution of Addendum with Larsen & Toubro Limited - Extension of Charter of Vessel SEAMEC GLORIOUS",
+    "doc_id": "106599323",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel SEAMEC SWORDFISH - Onhire'.",
+    "doc_id": "106599383",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Intimation of Execution of Contract for \"SAMUDRA SEVAK''.",
+    "doc_id": "106602801",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Intimation of completion of HOTO of Vessel SAMUDRA PRABHA'.",
+    "doc_id": "106615314",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Agreements — Intimation of Charter Party with Lamprell Energy Limited for Charter Hire of \"SEAMEC PRINCESS\"",
+    "doc_id": "106618281",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"Samudra Prabha\"'.",
+    "doc_id": "106620068",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel \"SEAMEC PRINCESS\"'.",
+    "doc_id": "106626820",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Seamec Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628103",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026.",
+    "doc_id": "106628126",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel SEAMEC DIAMOND'.",
+    "doc_id": "106634118",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Intimation on Deployment Status of Barge \"SEAMEC GLORIOUS\"'.",
+    "doc_id": "106635307",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\"'.",
+    "doc_id": "106637287",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC PRINCESS\" - Successful Completion of PRP VIII and DUDP 2nd Season'.",
+    "doc_id": "106640776",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Intimation on Deployment status of Vessel SEAMEC DAIMOND - Onhire'.",
+    "doc_id": "106643466",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Intimation on Statutory Drydocking of Barge \"SEAMEC GLORIOUS\"",
+    "doc_id": "106646629",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\" - Onhire'.",
+    "doc_id": "106647588",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel \"SAMURA PRABHA\" - onhire'.",
+    "doc_id": "106649844",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Updates — 'Intimation on Deployment of Vessel \"SAMUDRA PRABHA\" - update of onhire'.",
+    "doc_id": "106650336",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel SEAMEC III - Successful completion of Pipeline Replacement Project -Group A(VIIIA) and DSF Project of GRIL'.",
+    "doc_id": "106650363",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Intimation on execution of Contract of \"SAMUDRA PRABHA\"'.",
+    "doc_id": "106651006",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Deployment status of vessel SEAMEC AGASTYA'.",
+    "doc_id": "106663634",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC AGASTYA\" - onhire'.",
+    "doc_id": "106670521",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel SEAMEC PALADIN - arrival of vessel into India'.",
+    "doc_id": "106684845",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"Samudra Prabha\" managed by SEAMEC LIMITED'.",
+    "doc_id": "106692674",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"Samudra Prabha\" - onhire on completion of DG Shipping inspection'.",
+    "doc_id": "106694710",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 14, 2026.",
+    "doc_id": "106697527",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Agreements — execution of Charter Party Agreement with M/s. Lamprell Energy Limited for Charter of our Barge \"SEAMEC GLORIOUS\"",
+    "doc_id": "106698015",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Intimation of onhire of Vessel \"SEAMEC PALADIN\"'.",
+    "doc_id": "106698017",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Partial Modification to Outcome of Board meeting dated July 14, 2026'.",
+    "doc_id": "106698575",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SAMUDRA SEVAK\" - Off hire'.",
+    "doc_id": "106702610",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106705471",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Agreements — Memorandum of Agreement entered into with HAL OFFSHORE LIMITED",
+    "doc_id": "106705489",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Diving Agreement with M/s. HAL Offshore Limited - Availing Diving Subsea Services on SAMUDRA SEVAK managed by SEAMEC",
+    "doc_id": "106708062",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Diving Agreement with M/s. HAL Offshore Limited - Availing Diving Subsea Services on SAMUDRA PRABHA managed by SEAMEC",
+    "doc_id": "106708069",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Agreements — Diving Agreement with Ms. HAL OFFSHORE LIMITED - Availing Diving Subsea Services on Vessel SAMUDRA PRABHA managed by SEVAK - Inadvertently word Agreement striked out in Annexure, now rectified.",
+    "doc_id": "106708167",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\" - Offhire'.",
+    "doc_id": "106721697",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Seamec Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742911",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106742965",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Agreements — Execution of Consortium Agreement with Supreme Hydro Engineering Pvt Limited for availing Diving Technical Expertise support on Vessel \"SAMUDRA SEVAK\" managed by SEAMEC",
+    "doc_id": "106744255",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Agreements — execution of Consortium Agreement with Supreme Hydro Engineering Pvt. Ltd for availing Diving Technical Expertise support on Vessel \"SAMUDRA PRABHA\" managed by SEAMEC",
+    "doc_id": "106744378",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — General Updates on Completion of Statutory Drydocking of Barge \"SEAMEC GLORIOUS\"",
+    "doc_id": "106746053",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates Intimation of Extension of Contract period for Charter Hire of Vessel SEAMEC II",
+    "doc_id": "106749598",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "Updates — 'Intimation of Completion of Contract of Vessel SEAMEC II'.",
+    "doc_id": "106761798",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Agreements — Addendum (s) 1 & 2 to the Memorandum of Agreement dated 21st July 2026 with HAL OFFSHORE LIMITED for Delivery of Vessel \"SEAMEC ANANT\"",
+    "doc_id": "106762606",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting for FY 2025-26",
+    "doc_id": "106764574",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "General Updates — General Updates on Intimation of Deployment Status of Vessel \"SEAMEC SWORDFISH\"",
+    "doc_id": "106772133",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates - Intimation of Off hire of Vessel \"SEAMEC AGASTYA\"",
+    "doc_id": "106776419",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates on Completion of Dry Docking of ONGC's Vessel SAMUDRA SEVAK.",
+    "doc_id": "106776430",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates on Intimation of Onhire of Vessel SEAMEC AGASTYA",
+    "doc_id": "106777936",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates on Deployment Status of Vessel \"SEAMEC AGASTYA\" - Offhire",
+    "doc_id": "106781529",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates on Deployment Status of ONGC's Vessel Samudra Sevak managed by SEAMEC LIMITED - Onhire",
+    "doc_id": "106781703",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates on Sale of Vessel \"SEAMEC GALLANT\" owned by SEAMEC INTERNATIONAL FZE, Wholly Owned Subsidiary.",
+    "doc_id": "106783196",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — General Updates on Intimation of Deployment Status of Vessel \"SEAMEC AGASTYA\" - onhire",
+    "doc_id": "106785228",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Agreements — Execution of Bimco Charter Party with G R Infraprojects Limited for Charter hire of Vessel \"SEAMEC II\"",
+    "doc_id": "106801560",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates on Dry Docking of Vessel \"SAMUDRA PABHA\"",
+    "doc_id": "106806847",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates on Deployment status of Vessel - SEAMEC PRINCESS",
+    "doc_id": "106813147",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Intimation on Takeover of Vessel \"SEAMEC ANANT\"'.",
+    "doc_id": "106817283",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Agreements — intimation on Execution of Contract with HAL Offshore Limited for Charter Hire of Vessel \"SEAMEC ANANT\"",
+    "doc_id": "106823559",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Regulation 30 of SEBI LODR Regulations, 2015- Onhire of vessel SEAMEC ANANT'.",
+    "doc_id": "106824509",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\"'.",
+    "doc_id": "106827380",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\" - Onhire'.",
+    "doc_id": "106827877",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Intimation on Deployment Status of Barge \"SEAMEC GLORIOUS\" - Onhire'.",
+    "doc_id": "106832189",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC II\" - Onhire'.",
+    "doc_id": "106838796",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Seamec Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841913",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging Letter of Award from Larsen & Toubro Limited to the Consortium of Posh India Offshore Pvt Limited and SEAMEC LIMITED for PRP-X project of ONGC",
+    "doc_id": "106852728",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-08",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel SEAMEC PRINCESS - Commencement of Project PRPX of ONGC awarded to the Consortium of POSH & SEAMEC by L&T'.",
+    "doc_id": "106852881",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106862702",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel SEAMEC PRINCESS'.",
+    "doc_id": "106864742",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel SEAMEC AGASTYA'.",
+    "doc_id": "106864751",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts from POSH India Offshore Private Limited for undertaking subsea installation works of PRP X project of L&T",
+    "doc_id": "106864758",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Intimation on Deployment Status of Vesel \"SEAMEC ANANT\" - Offhire'.",
+    "doc_id": "106865361",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC ANANT\" - onhire'.",
+    "doc_id": "106868164",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\" - Offhire'.",
+    "doc_id": "106868412",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Agreements — Execution of Bimco Charter Party with M/s. Hindustan Hindustan Oil Exploration Company Limited for charter hire of vessel \"SEAMEC III\"",
+    "doc_id": "106870341",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC SWORDFISH\" - onhire'.",
+    "doc_id": "106870434",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Updates — 'Intimation of Deployment Status of Vessel \"SEAMEC PRINCESS\" onhire'.",
+    "doc_id": "106873413",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Awarding of order(s)/contract(s) — Letter of Award to Adsun Offshore Diving Contractors Pvt. Ltd. for providing Diving Services for Pipeline Replacement Project PRP-X",
+    "doc_id": "106873446",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-11-29",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC PRINCESS\" - Offhire'.",
+    "doc_id": "106873639",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Others — Others Execution of Addendum Between SEAMEC Limited and MCS Share Transfer Agent Limited for reappointment of RTA",
+    "doc_id": "106874182",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Intimation of Deployment Status of SEAMEC SWORDFISH - Offhire'.",
+    "doc_id": "106877425",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Onhire of Vessel SEAMEC SWORDFISH'.",
+    "doc_id": "106878854",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC PRINCESS\" - onhire'.",
+    "doc_id": "106880195",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Intimation on Deployment Status of Vessel \"SEAMEC III\" - Onhire'.",
+    "doc_id": "106880942",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Amendment - Deployment of Vessel \"SEAMEC III\"- onhire'.",
+    "doc_id": "106881262",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SEAMEC owns and operates specialised offshore vessels for the oil and gas industry. Its fleet is seven diving support vessels (SEAMEC II, III, Princess, Paladin, Swordfish, Agastya and Anant), one offshore supply vessel (Diamond), one accommodation barge (Glorious) and one bulk carrier (Asian Pearl). It also operates two ONGC-owned vessels under operation and maintenance contracts. Revenue comes from inspection, maintenance and repair (IMR) charters that run three to five years, mostly for ONGC directly or through the parent HAL Offshore, and from seasonal October–May EPC subsea projects for contractors such as L&T, G R Infra, Posh and Lamprell. ONGC is the dominant client and one vessel works for Saudi Aramco. The FY26 presentation puts domestic revenue at about 83% and overseas at about 17%, although the same slide also shows 22% overseas. The FY26 call put international revenue at 10% to 15%. No segment split of sales is given.",
+  "new": [
+   {
+    "name": "Operation & maintenance of ONGC-owned vessels Samudra Sevak and Samudra Prabha",
+    "kind": "business_line",
+    "what": "ONGC awarded SEAMEC, in a consortium with Supreme Hydro, contracts to operate and maintain its own multi-support vessels Samudra Sevak and Samudra Prabha for 2026–2028. SEAMEC earns day rates on these vessels without putting up the capital to buy them. Sevak went on hire in March 2026 and Prabha at the end of May 2026. Management credits these contracts with much of the FY27 jump in revenue and EBITDA.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Awards notified March 13 and March 27, 2026; Sevak on hire March 29, 2026; Prabha on hire May 31, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 740.66,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹740.66 crore is the two contract values added together (₹410.74 crore for 738 days and ₹329.92 crore for 698 days), both inclusive of GST. Supreme Hydro's consortium share is about 10%. SEAMEC also pays HAL Offshore for diving services on these vessels (USD 9.96 million and USD 9.42 million).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The two contracts total ₹740.66 crore including GST over about two years, or roughly ₹370 crore a year. That is about 32% of trailing sales of ₹1,139 crore before removing GST, the partner's ~10% share and subcontract costs, so the net figure lands toward the top of the 10–25% band. Both contracts end on 31 March 2028 and must be re-won.",
+    "earnings_effect": "Management says these contracts lift return on capital because no vessel capital is employed, and the company guides blended margins of 40–42%. They also carry costs: Q2 FY27 absorbed Rs 12.50 crore of repair work on Samudra Prabha.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "2 contracts of Sevak, Prabha, which were not there last year, have helped us in terms of the operating performance."
+     },
+     {
+      "doc": "T2",
+      "quote": "because here, there is no capital employed in terms of fixed cost, so these will contribute higher in terms of the return on capital employed."
+     },
+     {
+      "doc": "F034",
+      "quote": "The total value will be around Rs. 410,74,12,440 inclusive of GST."
+     }
+    ],
+    "watch": "Both contracts end on 31 March 2028 and must be re-bid, and SEAMEC bears breakdown costs, as the ₹12.5 crore Prabha repair shows."
+   },
+   {
+    "name": "Acquisition of DSV SEAMEC Anant with a long-term ONGC IMR charter",
+    "kind": "acquisition",
+    "what": "SEAMEC bought the diving support vessel Anant from its parent HAL Offshore for USD 70 million and took it over on 14 October 2026. The vessel went on hire on 21 October 2026 under an approximately 1,225-day charter worth about USD 55 million, through HAL for ONGC IMR work. This is the largest single fleet addition in the year and gives contracted revenue to about 2030.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "MOA July 21, 2026; takeover October 14, 2026; on hire October 21, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 467.5,
+     "capex_cr": 595,
+     "target": "payback period of this vessel would be roughly around 5 to 6 years",
+     "market": null
+    },
+    "numbers_note": "US dollar figures are converted at 85 per US$, as the documents give no rate: the USD 55 million charter (excluding GST) is ₹467.5 crore and the USD 70 million price is ₹595 crore. The CFO said about ₹350 crore of debt was taken for the purchase. An earlier call cited a USD 45,000 day rate.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "USD 55 million over about 1,225 days is roughly USD 16.4 million a year, or about ₹139 crore at 85 per US$. That is about 12% of trailing sales of ₹1,139 crore.",
+    "earnings_effect": "Adds revenue at a charter rate management calls a very good return. It also raises depreciation, which management expects at ₹200–220 crore for FY27, and adds interest on the roughly ₹350 crore of acquisition debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The charter is for approximately 1,225 days with a contract value of approximately USD 55 million excluding GST."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, the payback period of this vessel would be roughly around 5 to 6 years."
+     },
+     {
+      "doc": "F113",
+      "quote": "the vessel has been withdrawn from the field and off hired with effect from November 18, 2026 at 17:00 hrs."
+     }
+    ],
+    "watch": "This is a related-party purchase and charter routed through the parent HAL, and the vessel already had a technical off-hire within a month of starting."
+   },
+   {
+    "name": "DSV SEAMEC Agastya on a four-year ONGC charter",
+    "kind": "acquisition",
+    "what": "SEAMEC acquired Agastya (formerly NPP Nusantara) in August 2025 for about USD 23 million. It chartered the vessel to HAL Offshore for ONGC work at USD 25,000 per day for four years, and the vessel began working in early 2026. FY27 is its first full year of revenue.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Taken over August 2025; charter contract December 4, 2025; in operation with ONGC from early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 366.1,
+     "capex_cr": 200,
+     "target": "We expect the IRR to be upwards of 20%.",
+     "market": null
+    },
+    "numbers_note": "The charter value of USD 43.07 million includes GST and is converted at 85 per US$ to ₹366.1 crore. The ₹200 crore capex is the company's own conversion of USD 23 million.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "USD 25,000 a day for 365 days is about USD 9.1 million a year, or about ₹78 crore at 85 per US$. That is about 7% of trailing sales of ₹1,139 crore.",
+    "earnings_effect": "Management expects an IRR above 20%. The vessel added about ₹13 crore of depreciation in Q1 FY27 compared with Q1 FY26.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The Charter rate is US$ 25,000 per day for balance period of 4 years."
+     },
+     {
+      "doc": "T5",
+      "quote": "We expect the IRR to be upwards of 20%."
+     }
+    ],
+    "watch": "Agastya has been taken off hire for technical reasons repeatedly in 2026 (April, June, twice in September, and November), and every off-hire day earns nothing."
+   },
+   {
+    "name": "Saudi Aramco / Middle East work through SEAMEC Swordfish",
+    "kind": "geography",
+    "what": "Swordfish has worked in Saudi Arabia on a two-year contract with Safeen since August 2025, doing construction-role work for Saudi Aramco. It is the company's main foothold in a market management calls its key growth area. Management says the track record helps it qualify for more Middle East work, but further growth there needs new vessels.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Deployed effectively from August 2025 after visa delays",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "A USD 75,000 day rate for Swordfish was cited by an analyst on the Q3 FY26 call and not disputed. The company gives international revenue as 10–15% (May 2026 call) and ~17% overseas for FY26 (presentation).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated international revenue is 10–15% of sales. At the cited USD 75,000 a day, a full year is about USD 27 million, or about ₹233 crore at 85 per US$, which is about 20% of trailing sales.",
+    "earnings_effect": "Not stated separately. Management describes the vessel as earning high rates; it lost revenue and had crew costs to carry during breakdowns.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also maintain a good presence in Saudi Arabia for almost a year now."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is engaged in the construction role in Saudi Aramco."
+     },
+     {
+      "doc": "T1",
+      "quote": "And Swordfish will also come up for renewal next year."
+     }
+    ],
+    "watch": "Swordfish breaks down often (filings in April, May, October, November and December 2026), its contract comes up for renewal next year, and regional conflict is a stated risk."
+   },
+   {
+    "name": "Seasonal EPC vessels re-chartered at much higher rates",
+    "kind": "order",
+    "what": "For the October 2026–May 2027 season, SEAMEC moved the old SEAMEC II from IMR work to EPC work with G R Infra, at what management calls about USD 100,000 a day. It won PRP-X subsea work for SEAMEC Princess from L&T and Posh at rates management says are in line with that. Management ties this to a tight DSV market.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Charters signed September–November 2026; work began November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 475.4,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹475.4 crore adds USD 19.02 million (SEAMEC II), USD 26.14 million and USD 10.77 million (Princess PRP-X), all excluding GST and converted at 85 per US$. These are lumpsum contracts, and SEAMEC pays subcontracted diving costs out of them (Adsun awards of USD 3.7 million and USD 3.96 million).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This season's EPC orders of about ₹475 crore equal about 42% of trailing sales. They replace existing seasonal and IMR work whose earlier rates are mostly not stated (Princess earned USD 37,000 a day in early 2026), so the incremental gain cannot be sized.",
+    "earnings_effect": "Not stated. Management says EPC margins vary with raw material and fuel costs, and guides blended margins of about 40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On Seamec-II, we have already contracted with G R Infra and that notification has also been sent to stock exchanges that charter rate is around $100,000 a day."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, it will be in line with the Seamec II only."
+     },
+     {
+      "doc": "F096",
+      "quote": "The total value of the subcontract is approximately USD 19.02 million exclusive of GST."
+     }
+    ],
+    "watch": "These are one-season lumpsum jobs on 1980s-built vessels, and Princess was pulled out of the field twice in November 2026 for technical snags."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-21",
+    "what": "Charter of SEAMEC Anant for ONGC IMR jobs, about 1,225 days",
+    "customer": "HAL Offshore Limited (for ONGC)",
+    "value_cr": 467.5,
+    "new_segment": false,
+    "doc": "F100",
+    "quote": "The total contract value for the said period is about USD 55 million exclusive of GST."
+   },
+   {
+    "date": "2026-03-13",
+    "what": "O&M services for ONGC-owned MSV Samudra Sevak, 738 days, in consortium with Supreme Hydro",
+    "customer": "ONGC",
+    "value_cr": 410.74,
+    "new_segment": true,
+    "doc": "F034",
+    "quote": "The total value will be around Rs. 410,74,12,440 inclusive of GST."
+   },
+   {
+    "date": "2025-12-04",
+    "what": "Charter of SEAMEC Agastya for ONGC work for 4 years at US$25,000 a day",
+    "customer": "HAL Offshore Limited (for ONGC)",
+    "value_cr": 366.1,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "The Charter value would be around US$ 43.07 million inclusive of GST."
+   },
+   {
+    "date": "2026-03-27",
+    "what": "O&M services for ONGC-owned MSV Samudra Prabha, 698 days, in consortium with Supreme Hydro",
+    "customer": "ONGC",
+    "value_cr": 329.92,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "The total value will be around Rs. 329,92,34,688 inclusive of GST."
+   },
+   {
+    "date": "2026-11-07",
+    "what": "Subsea installation works for ONGC's PRP-X project, SEAMEC's share in a consortium with Posh, to be completed by May 2027",
+    "customer": "Larsen & Toubro Limited",
+    "value_cr": 222.2,
+    "new_segment": false,
+    "doc": "F107",
+    "quote": "The lumpsum contract value for SEAMEC’s Scope of Work is USD 26.14 million exclusive of GST."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Charter of SEAMEC II for 180 days on ONGC's PRP-8A and DSF 2 projects",
+    "customer": "G R Infraprojects Limited",
+    "value_cr": 161.7,
+    "new_segment": false,
+    "doc": "F096",
+    "quote": "The total value of the subcontract is approximately USD 19.02 million exclusive of GST."
+   },
+   {
+    "date": "2025-12-11",
+    "what": "Charter of SEAMEC III for 150 days on ONGC's PRP-VIII A and DSF II projects",
+    "customer": "G R Infraprojects Limited",
+    "value_cr": 142.1,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "The total value of the subcontract is approximately USD 16.72 million exclusive of GST."
+   },
+   {
+    "date": "2026-11-18",
+    "what": "Subsea installation of riser clamps and bow strings for ONGC's PRP-X",
+    "customer": "Posh India Offshore Private Limited",
+    "value_cr": 91.5,
+    "new_segment": false,
+    "doc": "F112",
+    "quote": "The total value for execution of the job scope is for approximately USD 10.77 million exclusive of GST."
+   },
+   {
+    "date": "2026-07-15",
+    "what": "Charter of barge SEAMEC Glorious for 180 days on ONGC offshore work",
+    "customer": "Lamprell Energy Limited",
+    "value_cr": 44.3,
+    "new_segment": false,
+    "doc": "F069",
+    "quote": "The total value of the contract is USD 5.21 million, inclusive of GST."
+   },
+   {
+    "date": "2026-11-25",
+    "what": "Charter of SEAMEC III for a 13-day firm period of SAT and air diving (a later filing says the engagement is with L&T)",
+    "customer": "Hindustan Oil Exploration Company Limited",
+    "value_cr": 18.07,
+    "new_segment": false,
+    "doc": "F116",
+    "quote": "The total value of the contract for the firm period is approximately Rs. 18.07 Crores exclusive of GST."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-21",
+    "kind": "acquisition",
+    "with": "HAL Offshore Limited (parent)",
+    "what": "Purchase of DSV SEAMEC Anant",
+    "opens": "A seventh DSV with a long-term ONGC IMR charter",
+    "value_cr": 595,
+    "doc": "F073",
+    "quote": "will be purchased by the Company from HAL, for a consideration of USD 70 million"
+   },
+   {
+    "date": "2026-03-13",
+    "kind": "partnership",
+    "with": "Supreme Hydro Pvt Ltd",
+    "what": "Consortium for ONGC O&M contracts on Samudra Sevak and Samudra Prabha, with Supreme providing technical know-how, manuals and some personnel",
+    "opens": "Operating client-owned vessels without capital outlay",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So, the share of this Supreme is around 10% into the consortium."
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "partnership",
+    "with": "HAL Offshore Limited (parent)",
+    "what": "Diving subsea services agreement for Samudra Sevak (a separate USD 9.42 million agreement covers Samudra Prabha)",
+    "opens": "Diving capability for the O&M contracts",
+    "value_cr": 84.7,
+    "doc": "F075",
+    "quote": "The total contract value is approximately USD 9.96 million exclusive of GST."
+   },
+   {
+    "date": "2026-11-07",
+    "kind": "partnership",
+    "with": "Posh India Offshore Private Limited",
+    "what": "Consortium for subsea installation works on ONGC's PRP-X project awarded by L&T",
+    "opens": "A larger EPC pipeline-replacement scope for SEAMEC Princess",
+    "value_cr": null,
+    "doc": "F107",
+    "quote": "to the Consortium of SEAMEC Limited and Posh India Offshore Private Limited."
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "mou",
+    "with": "Directorate General of Shipping",
+    "what": "Commitment to invest about ₹1,000 crore in fleet over the next few years",
+    "opens": "Fleet expansion; management now speaks of USD 200–250 million capex over 2–2.5 years",
+    "value_cr": 1000,
+    "doc": "T5",
+    "quote": "The company signed a Memorandum of Understanding with the DG Shipping to invest approximately almost INR1,000 crores in our maritime business."
+   },
+   {
+    "date": "2025-08-01",
+    "kind": "acquisition",
+    "with": "Not stated",
+    "what": "Purchase of DSV SEAMEC Agastya (formerly NPP Nusantara), taken over in Singapore in August 2025",
+    "opens": "An additional DSV on a four-year ONGC charter",
+    "value_cr": 200,
+    "doc": "T5",
+    "quote": "So, see, the acquisition cost was $23 million, which is around INR200 crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Very few new diving support vessels are being built, while 65–70 operate worldwide, so management expects a tight market as older vessels retire",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And there is just only one diving support vessel under production, which is reported as of now."
+   },
+   {
+    "condition": "Spot and EPC charter rates for DSVs have risen, and management expects better rates when contracts renew",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So if there are no DSVs available, definitely, the end client will have to look for increasing the charter rate to get the vessels."
+   },
+   {
+    "condition": "The government's Samudra Manthan offshore exploration scheme; management says the benefit to SEAMEC is 3–5 years away",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the Government of India approved the Samudra Manthan National Offshore Exploration Scheme with an outlay of INR 84,084 crores through 2030 to '31."
+   },
+   {
+    "condition": "The West Asia conflict kept SEAMEC Paladin stranded in Dubai from early 2026 until July 2026, with no revenue while costs continued",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And in Q1, there was a financial impact because while the vessel has not incurred any revenue, we had to bear the cost of it, okay?"
+   },
+   {
+    "condition": "High prices for new and second-hand DSVs make fleet growth expensive",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But if we start with a basic kind of DSV, that will cost upward of $110 million or $120 million."
+   }
+  ],
+  "summary": "The largest new element at SEAMEC is that it now operates two ONGC-owned vessels, Samudra Sevak and Samudra Prabha. Together they are worth about ₹741 crore including GST over two years, roughly a quarter or more of trailing sales of ₹1,139 crore before GST and the partner's share, and they need no vessel capital. On top of that come two vessel additions bought from or chartered through the parent HAL Offshore. Anant (USD 70 million) is on a USD 55 million, about 1,225-day charter worth about 12% of sales a year, and Agastya earns USD 25,000 a day, about 7% of sales. Swordfish's work for Saudi Aramco gives the company a newer Middle East foothold, and a tight DSV market has let it re-charter its old EPC vessels at around USD 100,000 a day for this season. Management guides about 15% annual revenue growth and 18–20% profit growth over four to five years, with margins of about 40%. The latest call trimmed earlier guidance of 15–20% revenue growth and 40–42% margins, and now says the UK subsidiary will be liquidated, where the May call said it had not been abandoned. What remains unproven: the O&M contracts and Swordfish's charter come up for renewal in 2027–28, several vessels break down often (Swordfish, Agastya, Princess, Anant), much of the new business is related-party work with the parent, and depreciation and debt are rising with further capex of USD 200–250 million planned.",
+  "nothing_new_because": null
+ }
+}

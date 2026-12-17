@@ -1,0 +1,979 @@
+{
+ "symbol": "LUMAXTECH",
+ "stamp": "bc5277998f64550e25487806b90b8d37",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:49:03",
+ "usage": {
+  "input": 137669,
+  "output": 18958,
+  "seconds": 147
+ },
+ "cost_usd": 0.9298360000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5608.0,
+   "sales_prev_ttm_cr": 4221.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1556.0,
+   "sales_growth_latest_quarter": 0.3460207612456747,
+   "opm_pct": 13.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 494
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842396",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748714",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656310",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541257",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443969",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-25",
+    "title": "Investor presentation",
+    "doc_id": "106827831",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734933",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Scheme of Arrangement — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Order reserved by the Hon'ble National Company Law Tribunal, New Delhi Bench",
+    "doc_id": "106468579",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — pronouncement of order by the Hon'ble National Company Law Tribunal, Chandigarh Bench in connection with the Scheme of Arrangement for Amalgamation between Greenfuel Energy Solutions Private Limited and Lumax Resources Private Limited",
+    "doc_id": "106498452",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — the Pronouncement of Order by the Hon'ble National Company Law Tribunal, Chandigarh Bench sanctioning the Scheme of Arrangement for Amalgamation of Greenfuel Energy Solutions Private Limited and Lumax Resources Private Limited and their respective Shareholders and Creditors",
+    "doc_id": "106513967",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Effectiveness of the Scheme of Amalgamation between Greenfuel Energy Solutions Private Limited and Lumax Resources Private Limited and their respective Shareholders and Creditors",
+    "doc_id": "106518413",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Lumax Auto Technologies Limited has submitted to the Exchange, Outcome of the Board Meeting held on Thursday, February 12, 2026",
+    "doc_id": "106531631",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — approval of the proposal by the Board of Directors for providing First Loss Deficiency Guarantee for an amount up to 20% of the limit being availed by Channel Partner(s) for the overall credit facility of Rs. 30 Crores to be provided by ICICI Bank Limited to the Channel Partners of the Company under Channel Financing Facility.",
+    "doc_id": "106531639",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled Investor Release of Financial Results for the 3rd Quarter and Nine Months ended December 31, 2025",
+    "doc_id": "106532444",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Amalgamation/Merger — the pronouncement of order by the Hon'ble National Company Law Tribunal, New Delhi Bench (Hon'ble NCLT' pertaining to the Company petition bearing No. CA (CAA)-95/ND/2025 (1st Motion) in respect of the Scheme of Amalgamation between IAC International Automotive India Private Limited (Transferor Company) and Lumax Auto Technologies Limited (Transferee Company) and their respective Shareholders and ",
+    "doc_id": "106539448",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Amalgamation/Merger — Lumax Auto Technologies Limited has informed the Exchange that the Hon'ble National Company Law Tribunal, New Delhi Bench ('Hon'ble NCLT'), has today i.e. February 18, 2026, pronounced the final Order, sanctioning the Scheme of Amalgamation between Lumax Ancillary Limited ( Transferor Company ) and Lumax Auto Technologies Limited ( Transferee Company ) and their respective Shareholders and Credito",
+    "doc_id": "106539463",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) with respect to receipt of an Order-in-Appeal dated February 18, 2026 with respect to the first appeal before the Joint Commissioner of State Tax, Appeals, Pune Division-2, Maharashtra. The first appeal filed by the Company has been pa",
+    "doc_id": "106540551",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Amalgamation/Merger — Lumax Auto Technologies Limited has informed the Exchange with reference to the intimation dated February 18, 2026, in respect of the Scheme of Arrangement of Amalgamation between Lumax Ancillary Limited ( Transferor Company ) and Lumax Auto Technologies Limited ( Transferee Company ) and their respective Shareholders and Creditors( Scheme ), in accordance with the provisions of Section 230 to 232",
+    "doc_id": "106547007",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Appointment — appointment of Ms. Pooja Minocha as the Senior Vice President & Chief Human Resource Officer (CHRO) designated as Senior Management Personnel of the Company with effect from March 05, 2026.",
+    "doc_id": "106550748",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Change in Management — Lumax Auto Technologies Limited has informed the Exchange that consequent upon the joining of Ms. Pooja Minocha, Mr. Suresh Kumar Dwivedi (Assistant Vice President - IR & Admin), who is presently nominated as Senior Management Personnel, will cease to be considered as the Senior Management Personnel with effect from March 05, 2026, however he will continue to act as Assistant Vice President - IR &",
+    "doc_id": "106550749",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106555134",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Amalgamation/Merger — the copy of order dated March 11, 2026 (received by the Company today) passed by Hon ble National Company Law Tribunal, New Delhi Bench sanctioning the Scheme of Arrangement ofAmalgamation between Lumax Ancillary Limited ( Transferor Company ) and Lumax AutoTechnologies Limited ( Transferee Company / the Company ) and their respective Shareholders and Creditors.",
+    "doc_id": "106557198",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106571162",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Acquisition — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors at their Meeting held today i.e., Friday, March 27, 2026, have, inter-alia, considered and approved the proposal for investment in Lumax Alps Alpine India Private Limited (LAAIPL), a Joint Venture Company in the form of equity for an amount upto Rs. 7 Crores.",
+    "doc_id": "106571487",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Effectiveness of the Scheme of Amalgamation between Lumax Ancillary Limited and Lumax Auto Technologies Limited and their respective Shareholders and Creditors",
+    "doc_id": "106576392",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Amalgamation/Merger — Lumax Auto Technologies Limited has informed the Exchange that in respect of the Scheme of Amalgamation between IAC International Automotive India Private Limited ( Transferor Company ) and Lumax Auto Technologies Limited ( Transferee Company ) and their respective Shareholders and Creditors, the Hon'ble National Company Law Tribunal, New Delhi Bench ('Hon'ble NCLT') has, vide its order dated Apri",
+    "doc_id": "106596962",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors at their Meeting held today i.e., Friday, May 08, 2026, have considered and approved the sale of its entire equity stake (alongwith its nominee shareholders) aggregating to 50% of the equity share capital of Lumax Jopp Allied Technologies Private Limited, to Jopp Holding GmbH, Germany, the Joint Venture Partner, ",
+    "doc_id": "106614364",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Sale of Stake in Lumax Jopp Allied Technologies Private Limited",
+    "doc_id": "106614381",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Amalgamation/Merger — Lumax Auto Technologies Limited has informed the Exchange that the Hon'ble National Company Law Tribunal, New Delhi Bench ('Hon'ble NCLT'), has vide its order pronounced on May 08, 2026, approved the Scheme of Amalgamation between IAC International Automotive India Private Limited ( Transferor Company ) and Lumax Auto Technologies Limited ( Transferee Company / the Company ) and their respective S",
+    "doc_id": "106619338",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — the Effectiveness of the Scheme of Amalgamation between IAC International Automotive India Private Limited ( Transferor Company ) and Lumax Auto Technologies Limited ( Transferee Company ) and their respective Shareholders and Creditors.",
+    "doc_id": "106627248",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Lumax Auto Technologies Limited has submitted to the Exchange the Outcome of the Board Meeting held on Friday, Mav 29, 2026",
+    "doc_id": "106647433",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — the change in designation, as recommended by the Nomination and Remuneration Committee, of Mr. Deepak Jain (DIN: 00004972) from Non-Executive Director to Vice Chairman (Non-Executive), w.e.f. Mav 29, 2026, of the Company.",
+    "doc_id": "106647501",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Acquisition — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors, at its meeting held on May 29, 2026 have considered and approved the proposal to acquire the remaining stake of 15.97% in Lumax FAE Technologies Private Limited (LFAE)from its existing shareholder i.e., Francisco Albero S.A.U (FAE) and execution of the SharePurchase Agreement and other documents. Post this acqui",
+    "doc_id": "106647561",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Acquisition — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors in its meeting held on May 29, 2026 have considered and approved the proposal to invest upto Rs. 3 (Three) Crores in Lumax Yokowo Technologies Private Limited, in the form of subscription of additional Equity Share Capital.",
+    "doc_id": "106647612",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors in its meeting held on May 29, 2026 have considered and approved the re-appointment of Grant Thornton Bharat LLP as Internal Auditors of the company for the Financial Year 2026-27.",
+    "doc_id": "106647656",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors in its meeting held on May 29, 2026 have considered and approved the proposal for Re-appointment of M/s Jitender, Navneet & Co., Cost Accountants, as Cost Auditors for the Financial Year 2026-27.",
+    "doc_id": "106647681",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors in its meeting held on May 29, 2026 have considered and approved the proposal to seek approval of the shareholders to advance any loan/give guarantee/ provide security under Section 185 of the Companies Act, 2013, for an amount not exceeding Rs. 500 Crores, as recommended by the Audit Committee.",
+    "doc_id": "106647744",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Investor Release of Financial Results for the 4th Quarter and year ended March 31, 2026\".",
+    "doc_id": "106647828",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on May 29, 2026 have considered and approved the proposal for modification in Channel Financing Facility obtained from ICICI Bank Limited relating to First Loss Deficiency Guarantee for an amount up to 20% of the program level, earlier it was 20% of the dealer limit, being availed by Channel P",
+    "doc_id": "106647875",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors of the Company in its meeting held on May 29, 2026 have considered and approved the proposal for Convening and holding the 45th Annual General Meeting (\"AGM\") of the Company on Monday, August 24, 2026 for the Financial Year ended March 31, 2026. through Video Conferencing/ other Audio-visual means.",
+    "doc_id": "106647934",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "General Updates — Intimation to Shareholders for Transfer of Unpaid/Unclaimed Dividend for the Financial Year 2018- 19 and the underlying Equity Shares to Investor Education and Protection Fund (IEPF)",
+    "doc_id": "106669002",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — completion of the acquisition of remaining Equity Stake of 15.97% in Lumax FAE Technologies Private Limited",
+    "doc_id": "106679854",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Lumax Auto Technologies Limited has informed the Exchange that the Company has completed the sale of its entire equity stake aggregating to 50% of the equity share capital of Lumax Jopp Allied Technologies Private Limited, to Jopp Holding GmbH, Germany, the Joint Venture Partner on June 29, 2026.",
+    "doc_id": "106680487",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — the change in the date of 45th Annual General Meeting for the Financial Year ended March 31, 2026",
+    "doc_id": "106700566",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Communication to Shareholders - Intimation regarding Tax Deduction at Source on Dividend",
+    "doc_id": "106702069",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Management — Lumax Auto Technologies Limited has informed the Exchange that on the basis of the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company through Circular Resolution have, today i.e. July 22, 2026, approved the proposal fordesignation of Mr. Sunil Shantaram Koparkar, CEO Intelligent Ambient Comfort (IAC) Division - as Senior Management Personnel of the C",
+    "doc_id": "106707236",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depositories providing the weblink of website and the QR code from where the Notice of the 45th AGM and the Integrated Annual Report for FY 2025-26 can be accessed.",
+    "doc_id": "106721170",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Lumax Auto Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734692",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on August 10, 2026 have considered and approved the setting up of a new manufacturing Plant of Intelligent Ambient Comfort (IAC) Division of the Company at Chakan, Maharashtra",
+    "doc_id": "106734857",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Investor Release of Financial Results for the 1st Quarter ended June 30, 2026\".",
+    "doc_id": "106734879",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Management — Lumax Auto Technologies Limited has informed the Exchange that on the basis of the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company through Circular Resolution(s) have, today i.e. September 25, 2026, approved the following changes in Senior Management Personnel of the Company:a) Superannuation of Mr. Sanjay Bhagat, Sr. Executive Vice President Afte",
+    "doc_id": "106794021",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106794040",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Lumax Auto Technologies Limited has submitted to the Exchange, Outcome of the Board Meeting held on Saturday, October 24, 2026.",
+    "doc_id": "106827588",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — Lumax Auto Technologies Limited has informed the Exchange that the Board of Directors, in its meeting held on Saturday, October 24, 2026 have considered and approved the setting up of a new Mechatronics manufacturing facility of the Company at Manesar, Haryana",
+    "doc_id": "106827660",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"Investor Release of Financial Results for the 2nd Quarter and Half Year ended September 30, 2026\".",
+    "doc_id": "106827666",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lumax Auto Technologies makes automotive components and systems, mainly for Indian vehicle makers. Its largest customers include Mahindra & Mahindra, Maruti Suzuki and Bajaj Auto, and it also sells through an aftermarket network. In Q2 FY27 its verticals were Advanced Plastics, which includes cockpits, interiors and door trims from the IAC division, 2-wheeler lamps and fenders, at 57% of revenue; Structures & Control Systems, which includes gear shifters and 2-wheeler frames, at 17%; Aftermarket at 8%; Alternate Fuels (CNG systems from Greenfuel) at 7%; and Mechatronics (switches, sensors, antennas, telematics, Body Control Modules) at 6%. By vehicle type, passenger vehicles were about 53% of H1 FY27 revenue and 2/3-wheelers about 27%. Last-twelve-month sales were ₹5,608 crore, and management now guides to about ₹6,000 crore for FY27.",
+  "new": [
+   {
+    "name": "Body Control Modules (BCM) and a new Mechatronics plant (M2) at Manesar",
+    "kind": "product",
+    "what": "The BCM is a vehicle electronic control unit, the company's first move into advanced ECUs. It went into start of production in July 2026 as standalone revenue, built to print using technology from an unnamed large Japanese component maker. The Board approved a new Manesar plant on 24 October 2026 with about ₹150 crore of capital outlay, to be commissioned in two phases from Q3 FY28. BCM programmes already have a ₹250 crore order book.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "SOP in July 2026; new plant approved October 2026, commissioning from Q3 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 250,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "peak annual turnover of around INR 500 crore post-commissioning",
+     "market": null
+    },
+    "numbers_note": "BCM revenue is reported inside the Mechatronics division, so it is not shown separately.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹250 crore order book is about 4% of ₹5,608 crore trailing sales. The ₹500 crore peak turnover would be about 8% of the ~₹6,000 crore FY27 guidance, but it depends on a plant that only starts in phases from Q3 FY28.",
+    "earnings_effect": "No BCM-specific margin is given. Management says Mechatronics margins are moving towards the company average and targets 14-15% EBITDA for the Mechatronics basket. Funding is a mix of debt and internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is expected to be commissioned in 2 phases, starting Q3 FY 28, with a peak annual turnover of around INR 500 crore post-commissioning."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of the won and the acquired program, we are already on a INR 250 crore order book with which confidence we are kicking off the new Mechatronics plant, which has been announced in the results."
+     },
+     {
+      "doc": "T1",
+      "quote": "We went into the SOP sometime in July this year."
+     }
+    ],
+    "watch": "Management itself says it faces global competition, the technology partner is unnamed, and the ₹500 crore peak depends on a plant that will not start until Q3 FY28."
+   },
+   {
+    "name": "Mechatronics vertical scale-up (switches, sensors, antennas, telematics, electronics)",
+    "kind": "business_line",
+    "what": "This is a fast-growing electronics vertical built through joint ventures with Alps Alpine, Yokowo and Ituran, the now wholly owned Lumax FAE, and in-house work at the SHIFT tech centre. Revenue grew about 150% in FY26 to ₹281 crore and a further 45% in H1 FY27 to ₹177 crore. A mega plant (M1) consolidating four JVs under one roof is due in Q3 FY27, and management says it has about 22 new sub-product categories under study.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "JVs formed 2017-2021; scaling sharply from FY26",
+    "numbers": {
+     "revenue_cr": 177,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 6,
+     "growth_pct": 45,
+     "order_book_cr": 512,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to INR 1,000 crore revenue from Mechatronics as a business vertical by 2031; around INR 400 crore in FY27",
+     "market": null
+    },
+    "numbers_note": "The 6% share is the Q2 FY27 figure from the investor presentation. The ₹1,000 crore target includes BCM.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹1,000 crore FY31 target set against the ~₹11,000 crore FY31 company goal is about 9%. FY27 guidance of about ₹400 crore against ~₹6,000 crore is about 7%.",
+    "earnings_effect": "Sub-scale JVs currently earn thin margins. Management targets 14-15% EBITDA for the basket within 12-24 months, which is in line with the group's roughly 15%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Mechatronics segment sustained its upward momentum, delivering a y-o-y growth of 45% in H1 FY 27, from INR 122 crore to INR 177 crore, with a healthy order book of INR 512 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are expecting perhaps close to INR 1,000 crore revenue from Mechatronics as a business vertical by 2031."
+     },
+     {
+      "doc": "T2",
+      "quote": "the intended path is that over the next 12-24 months, the Mechatronics basket will be operating in anywhere between 14-15% EBITDA."
+     }
+    ],
+    "watch": "Growth slowed from about 150% in FY26 to 45% in H1 FY27, electronics input costs have jumped, and some JVs are still loss-making or barely profitable at PBT level."
+   },
+   {
+    "name": "Greenfuel Energy Solutions – CNG / alternate fuel systems (acquisition)",
+    "kind": "acquisition",
+    "what": "The company acquired a 60% stake in Greenfuel in November 2024, which made CNG delivery systems a new powertrain-specific vertical. The business contributed ₹383 crore in FY26 and ₹220 crore in H1 FY27, up 30%. It has added Mahindra & Mahindra as a passenger-vehicle CNG customer.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired November 2024",
+    "numbers": {
+     "revenue_cr": 220,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7,
+     "growth_pct": 30,
+     "order_book_cr": 379,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "between 18-20% EBITDA margin to be maintained",
+     "market": "content per vehicle about INR3,200 out of INR11,500 as an opportunity (CNG car)"
+    },
+    "numbers_note": "The 7% share is Q2 FY27 from the presentation. The order book rose from ₹200 crore (Q1 FY27) to ₹379 crore (Q2 FY27).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "H1 FY27 revenue of ₹220 crore annualises to about ₹440 crore, roughly 8% of ₹5,608 crore trailing sales. The ₹379 crore order book is executed through FY29.",
+    "earnings_effect": "Margins are accretive to the group, at about 20% operating EBITDA against the group's roughly 15%, and management aims to hold 18-20%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Alternate Fuels business showed a growth of 30% y-o-y, from INR 170 crore to INR 220 crore, with an order book of INR 379 crore."
+     },
+     {
+      "doc": "T3",
+      "quote": "The Greenfuel energy business acquired in November of last financial year contributed INR 383 crore in FY 26, backed by an order book of INR 180 crore with margins expected to be accretive to the Group average over the medium term."
+     },
+     {
+      "doc": "T2",
+      "quote": "we would like to keep and maintain that so between 18-20%, that should probably be the range what we are looking at as such."
+     }
+    ],
+    "watch": "The business is 40% owned by minorities and is seasonal through school-bus safety products. Demand depends on CNG adoption and gas availability."
+   },
+   {
+    "name": "Localised ferrule-less CNG tubes & fittings and receptacles; new Nashik plant for Mahindra",
+    "kind": "product",
+    "what": "Greenfuel says it is the first Indian company to localise ferrule-less tubes and fittings, which were previously imported industry-wide. Supplies began for Maruti Suzuki's Celerio CNG in Q3 FY26. A Nashik plant started production in Q3 FY27 supplying tubes, fittings and receptacles to Mahindra, and a further Maruti plant is due in Q4 FY27. Management says this roughly doubles Greenfuel's content per vehicle.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Facility inaugurated December 2025; Celerio supply Q3 FY26; Nashik production Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 20,
+     "capex_cr": null,
+     "target": "content per vehicle from INR3,200 to almost INR6,700 per vehicle",
+     "market": "every CNG vehicle uses 3, 4 or 6 sets depending on layout"
+    },
+    "numbers_note": "The ₹20 crore is the stated annual revenue of the first awarded model only. The initial investment was about ₹8-10 crore in FY26 (T4).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated figure is about ₹20 crore a year for the first model, about 0.4% of ₹5,608 crore. The later Mahindra and Maruti wins are not given a value.",
+    "earnings_effect": "Not stated specifically. Management describes localisation as giving OEMs a price advantage and supporting better margins for the company.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Lumax Greenfuel Energy Solutions, we are pleased to report that the Nashik facility has commenced production in Q3 FY 27, the ongoing quarter, supplying ferrule-less tubes and fittings and receptacles to Mahindra & Mahindra."
+     },
+     {
+      "doc": "T4",
+      "quote": "So that will significantly ramp up our content per vehicle from INR3,200 to almost INR6,700 per vehicle with the caveat on the models we are in."
+     },
+     {
+      "doc": "T5",
+      "quote": "Specifically on the tubes and fitting, the first model, which we have been awarded, that annual revenue is close to INR20 crore."
+     }
+    ],
+    "watch": "The size of the business beyond the first model is not disclosed, and expansion to OEMs beyond Mahindra and Maruti is still only under discussion."
+   },
+   {
+    "name": "Regulation-driven telematics (TCU, RFID, V2X) for commercial vehicles",
+    "kind": "product",
+    "what": "Through Lumax Ituran, the company is launching compliance-driven RFID and telematics control units. It says it is sealing orders with the top four commercial-vehicle OEMs, with products reaching the market by the end of Q3 FY27. A second, regulation-driven telematics product with a new OEM beyond Daimler was also flagged.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced June-August 2026",
+    "numbers": {
+     "revenue_cr": 8,
+     "revenue_period": "Q1 FY27 (Lumax Ituran)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 23,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "double our Telematics revenue in the next 12 to 18 months",
+     "market": null
+    },
+    "numbers_note": "The revenue and order book are for the whole Lumax Ituran JV (P2), of which LATL holds 50%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Ituran's revenue of about ₹8 crore a quarter and order book of ₹23 crore, even if doubled, stay well below 1% of ₹5,608 crore.",
+    "earnings_effect": "Management says the new product carries a significantly higher margin, and Ituran guidance is for up to 150 bps margin improvement in FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Happy to share with you that we are now in the process of sealing the order book with all the top four OEMs in the country in the commercial vehicle space for these solutions, and you will see them coming to the market by the end of Q3."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's a regulation compliance given product that we are getting into with another OEM besides Daimler, so this will be a new OEM entry."
+     }
+    ],
+    "watch": "The orders were described as 'in the process of sealing', not won, and the products depend on regulation actually being enforced."
+   },
+   {
+    "name": "SHIFT software/electronics tech centre and ADAS/ARAS proofs of concept",
+    "kind": "technology",
+    "what": "SHIFT is a Bengaluru centre, opened in October 2025 with about 20-25 engineers, focused on software-defined vehicles and embedded electronics. It drives the software for the BCM, and the company is running proofs of concept with OEMs, including an Advanced Rider Assist System for a major OEM.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Lumax internal technology to make up 25% of Mechatronics in a 3-4 year outlook",
+     "market": null
+    },
+    "numbers_note": "The running cost is about ₹5-7 crore a year (T3).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given for SHIFT-led products on their own.",
+    "earnings_effect": "The cost is small at about ₹5-7 crore a year, and management says there is no material margin impact.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As Anmol Ji mentioned, we are in advanced stages of POC now on Advanced Rider Assist System (ARAS) for a major OEM."
+     },
+     {
+      "doc": "T3",
+      "quote": "The total expense, I mean, if we were to just put a number, would be in the region of about INR 5 crore to INR 7 crore per year, and that is a very negligible spend for this kind of a return on investment."
+     }
+    ],
+    "watch": "The proofs of concept have not yet turned into announced orders."
+   },
+   {
+    "name": "China resource centre tech arrangements: ambient lighting and premium interior parts",
+    "kind": "partnership",
+    "what": "The company opened a China representative office and signed technology arrangements with Chinese companies. These have already produced ambient lighting business with Maruti Suzuki for an upcoming programme, plus premium cupholders and mechanism parts.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "China office opened around December 2025 / January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given for these orders.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Actually, we have won ambient lighting business for Maruti Suzuki as well as some of the premium cupholders and mechanism parts, which we are developing with China assistance."
+     }
+    ],
+    "watch": "The size of these orders is undisclosed, and the business depends on Chinese technology partners."
+   },
+   {
+    "name": "Shift-by-wire gear shifters (Lumax Mannoh)",
+    "kind": "product",
+    "what": "Lumax Mannoh leads the passenger-vehicle gear-shifter market and has entered start of production on three major platforms for shift-by-wire electronic shifters. This positions it for an expected move of about half of automatic shifters to shift-by-wire within three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stated June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "AT shifters expected to split 50-50 with shift-by-wire in about 36 months"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for shift-by-wire. Lumax Mannoh's whole business runs at about ₹400 crore a year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "On shift-by-wire, your company has already made significant progress by now getting into the SOPs of 3 major platforms with customers"
+     },
+     {
+      "doc": "T3",
+      "quote": "It will turn to 50 shifters of AT 3 years down and 50 would move to shift-by-wire."
+     }
+    ],
+    "watch": "This is largely a technology transition defending an existing market share rather than adding a new revenue stream."
+   },
+   {
+    "name": "New IAC plant at Chakan (Plant IV) for Mahindra",
+    "kind": "capacity",
+    "what": "This is a new interiors plant for Mahindra & Mahindra orders, also serving as a Centre of Excellence for door trims and panels. It was approved in August 2026, is in the start-of-production phase, and product launch is expected around December 2026 to January 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 10 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The plant is part of the ~₹300 crore FY27 capex guidance; its own cost is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity figure is given for the plant itself.",
+    "earnings_effect": "Management expects efficiency gains from the centre-of-competence model but has not quantified them.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Just to discuss the point Mr. Anmol Jain said, the Chakan IV facility is in the SOP phase, but the product launch will actually happen more towards December, January."
+     }
+    ],
+    "watch": "It deepens reliance on Mahindra, which management said accounts for more than 90% of the IAC order book."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-27",
+    "what": "Body Control Module programmes won and acquired; these underpin the new Manesar Mechatronics plant",
+    "customer": null,
+    "value_cr": 250,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "In terms of the won and the acquired program, we are already on a INR 250 crore order book with which confidence we are kicking off the new Mechatronics plant, which has been announced in the results."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "First localised ferrule-less tubes & fittings model award",
+    "customer": "Maruti Suzuki (Celerio CNG, per T4)",
+    "value_cr": 20,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Specifically on the tubes and fitting, the first model, which we have been awarded, that annual revenue is close to INR20 crore."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "CNG delivery system for Mahindra's first passenger-vehicle CNG model (new Greenfuel customer)",
+    "customer": "Mahindra & Mahindra",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And the first model, we are happy to inform that we have the business of the CNG delivery system for that model."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Firm orders for ferrule-less tubes and fittings",
+    "customer": "Maruti Suzuki",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "With Maruti Suzuki also, there have been some firm order wins to supply the ferrule-less tubes and fittings."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Ambient lighting and premium interior parts won with China technology assistance",
+    "customer": "Maruti Suzuki",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Actually, we have won ambient lighting business for Maruti Suzuki as well as some of the premium cupholders and mechanism parts, which we are developing with China assistance."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "IAC interior business for upcoming Maruti Suzuki programmes",
+    "customer": "Maruti Suzuki",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So we have secured some future business for some of the upcoming programs for Maruti Suzuki."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "Regulation-driven telematics product with a new OEM",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "It's a regulation compliance given product that we are getting into with another OEM besides Daimler, so this will be a new OEM entry."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1879,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Coming to the order book, it has grown to INR 1,879 crore at the end of Q2, up from INR 1,600 crore at the end of Q1 FY 27, providing a healthy visibility for the business going forward."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-27",
+    "kind": "technology_tie_up",
+    "with": "Unnamed large Japanese auto electronics component maker",
+    "what": "Technology tie-up to manufacture Body Control Modules in India on the partner's behalf (not a joint venture)",
+    "opens": "Advanced vehicle ECUs, a product category the company was not in",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "However, it's a large Japanese auto component maker. So again, it's more of a technology tie-up, not a joint venture."
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "acquisition",
+    "with": "Francisco Albero SAU (FAE)",
+    "what": "Bought the remaining 15.97% of Lumax FAE, making it wholly owned; FAE continues to provide technical support",
+    "opens": "Full ownership of the oxygen sensor business",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "has completed the acquisition of the remaining 15.97% Equity Stake in Lumax FAE Technologies Private Limited (LFAE) from Francisco Albero SAU (FAE), today i.e., June 29, 2026."
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "joint_venture",
+    "with": "Jopp Holding GmbH, Germany",
+    "what": "Sold the entire 50% stake in the Lumax Jopp JV, an exit from a small loss-making shift-tower business",
+    "opens": "Nothing new; this is a portfolio exit",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "has completed the sale of its entire equity stake aggregating to 50% of the equity share capital of Lumax Jopp Allied Technologies Private Limited, to Jopp Holding GmbH, Germany, the Joint Venture Partner on June 29, 2026."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "acquisition",
+    "with": "IAC International Automotive India Private Limited",
+    "what": "Merger of the wholly owned IAC interiors business into the listed company became effective",
+    "opens": "Simpler structure, with IAC profits and cash sitting in the standalone company",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "the Scheme has become effective from Monday, May 18, 2026."
+   },
+   {
+    "date": "2026-03-27",
+    "kind": "joint_venture",
+    "with": "Lumax Alps Alpine India (JV with Alps Alpine, Japan)",
+    "what": "Equity investment of up to ₹7 crore in the switches and sensors JV",
+    "opens": "Funding for the scale-up of Mechatronics switches and sensors",
+    "value_cr": 7,
+    "doc": "F017",
+    "quote": "approved the proposal for investment in Lumax Alps Alpine India Private Limited (LAAIPL), a Joint Venture Company in the form of equity for an amount upto Rs. 7 Crores."
+   },
+   {
+    "date": "2026-05-29",
+    "kind": "joint_venture",
+    "with": "Lumax Yokowo Technologies (JV with Yokowo, Japan)",
+    "what": "Additional equity of up to ₹3 crore in the antenna JV",
+    "opens": "Funding for the scale-up of the antenna and connectivity business",
+    "value_cr": 3,
+    "doc": "F027",
+    "quote": "have considered and approved the proposal to invest upto Rs. 3 (Three) Crores in Lumax Yokowo Technologies Private Limited, in the form of subscription of additional Equity Share Capital."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "technology_tie_up",
+    "with": "Several unnamed Chinese companies",
+    "what": "Technology arrangements signed through the China resource centre",
+    "opens": "Ambient lighting and premium interior mechanisms for Indian OEMs",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we also have signed Technology Arrangements (TAs) with a few companies, and that has already turned into businesses."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Vehicle demand has risen sharply after the GST 2.0 rate cuts; industry production was up 19% in Q2 FY27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "the sector continued to witness a very healthy growth in Q2 FY 27, supported by improved affordability following the GST (Goods and Services Tax) 2.0, a resilient rural and urban demand"
+   },
+   {
+    "condition": "Polymer, electronics, freight and currency costs are rising. Costs are passed to OEMs with up to a quarter's lag, which dilutes margins by about 30-40 bps.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Input costs, including crude-linked polymer prices, electronic parts costs, freight and rupee depreciation, however, remain a key monitorable."
+   },
+   {
+    "condition": "Electronic component prices have jumped, which matters most for the growing Mechatronics vertical",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The other commodity which has hugely risen in the recent past is the electronics, it has gone up by even beyond 30%, 40%, 50% in some cases, or in certain particular electronic components."
+   },
+   {
+    "condition": "The Middle East conflict has raised energy prices and disrupted supply chains",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The war has pushed up energy and commodity prices, disrupted shipping routes and supply chains and increased transportation costs for businesses."
+   },
+   {
+    "condition": "Industry growth is expected to slow in H2 FY27 as the low-base effect fades",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Looking ahead, we do expect growth to moderate somewhat in H2 FY 27 as the industry moves past the lower base of H1 and the full benefit of GST rate cuts gets reflected in demand."
+   }
+  ],
+  "summary": "Most of Lumax Auto Technologies' growth still comes from its established plastics and interiors business, which is about 57% of revenue and is anchored on Mahindra. That business is growing with a strong post-GST vehicle market, and FY27 revenue guidance was raised to 20-25% growth, about ₹6,000 crore. The genuinely new pieces are in electronics and alternate fuels. Body Control Modules started production in July 2026 with a ₹250 crore order book and a new ₹150 crore Manesar plant targeting about ₹500 crore peak turnover from Q3 FY28. The wider Mechatronics vertical (₹177 crore in H1 FY27, +45%, about 6% of sales) targets about ₹1,000 crore by FY31. Greenfuel's CNG business, acquired in November 2024, is already about 7% of sales, earns roughly 20% margins against the group's ~15%, and now has a localised ferrule-less tubes product and a new Mahindra plant at Nashik. Over about three years, BCM could reach roughly 2-5% of sales and Mechatronics as a whole 5-10%, at margins management says will approach the group average of 14-15%. Smaller bets include regulation-driven telematics, SHIFT software and ADAS proofs of concept, China-sourced ambient lighting and shift-by-wire shifters; these are either unsized or below 2% of sales. Still unproven: the BCM plant's ramp-up against global competitors, conversion of telematics and ADAS pilots into orders, and the pass-through of sharply higher electronics costs.",
+  "nothing_new_because": null
+ }
+}

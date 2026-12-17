@@ -1,0 +1,609 @@
+{
+ "symbol": "STALLION",
+ "stamp": "60e33ec5f6363f5d18746cfae879461c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:39",
+ "usage": {
+  "input": 108060,
+  "output": 10661,
+  "seconds": 87
+ },
+ "cost_usd": 0.64546,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 472.12,
+   "sales_prev_ttm_cr": 452.75,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 136.03,
+   "sales_growth_latest_quarter": 0.2886510041682455,
+   "opm_pct": 2.2,
+   "industry": "Industrial Gases",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1076
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869699",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750954",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636695",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524483",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106866187",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106745521",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Machine Readable / legible copy of Financial Results for the quarter and half year ended September 30, 2025'.",
+    "doc_id": "106437295",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Press Release — a press release dated November 24, 2025, titled \"Stallion India Fluorochemicals Reaffirms FY26 Revenue Growth Guidance of 30 35%\".",
+    "doc_id": "106453138",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106480844",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501300",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \" Stallion India Fluorochemicals Strengthens Expansion Plans with RIICO Industrial Plot Allotment to Support R-32 Manufacturing Facility \".",
+    "doc_id": "106502137",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506096",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507400",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Stallion India Fluorochemicals Enters Strategic Technology Tie-up with Portugal-based SYS ADVANCE for Helium Recovery & Liquefaction Systems\".",
+    "doc_id": "106509882",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Stallion India Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511002",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — Stallion India Fluorochemicals Limited Announces Strong Q3 & 9M FY26 Results; 9M PAT Surges 72.8% YoY",
+    "doc_id": "106511298",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release (Revised) — a revised press release dated January 29, 2026, titled \"Stallion India Fluorochemicals Limited Announces Strong Q3 & 9M FY26 Results; 9M PAT Surges 72.8% YoY\".",
+    "doc_id": "106511626",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — Stallion India Fluorochemicals Limited Enters Long-Term Strategic Partnership with Sharjah Oxygen Company, Dubai for Liquid Helium Sourcing from Qatar",
+    "doc_id": "106513100",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — the In-Principal approval for Proposed Rights issue of the Company.",
+    "doc_id": "106514256",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516636",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Rights Issue — Stallion India Fluorochemicals Limited has informed the Exchange that Board of Directors at its meeting held on February 05, 2026, has decided to issue equity shares on rights basis in the ratio of 19 : 41, i.e 19 Equity Shares for every 41 Equity Shares held. Issue Price is 99 per share.",
+    "doc_id": "106522065",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — Stallion India Fluorochemicals Limited Signs MoU with Government of Rajasthan to Set Up HFO Manufacturing Plant.",
+    "doc_id": "106525140",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Stallion India Fluorochemicals Limited s R-32 Plant in Bhilwara Rajasthan to benefit from subsidy for the eligible fixed capital investment from comprehensive incentives under RIPS 2024\".",
+    "doc_id": "106529631",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026.",
+    "doc_id": "106531586",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — : Submission of Letter of Offer for Rights Issue of Fully Paid-up Equity Shares of Stallion India Fluorochemicals Limited .",
+    "doc_id": "106531643",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Stallion India Fluorochemicals Limited Receives Land Allotment Approval for Proposed HFO Manufacturing Plant in Rajasthan\".",
+    "doc_id": "106542087",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 02, 2026.",
+    "doc_id": "106548478",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106588769",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 20, 2026.",
+    "doc_id": "106594050",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106595353",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Cessation — Cessation of Shri Gautam Lath as Non- Executive Independent Director of the company w.e.f. April 20, 2026.",
+    "doc_id": "106595825",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106596475",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106596486",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Stallion India Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620259",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Strategic Preparedness & Operational Resilience Drive Strong FY26 Performance\".",
+    "doc_id": "106622416",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Stallion India Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738736",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Stallion India Fluorochemicals Reports Strong Q1 FY27 Performance; PAT Surges 79% YoY to &#8377;18.57 Crore\".",
+    "doc_id": "106745460",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations at Semiconductor & Specialty Gas debulking & blending facility at Khalapur, Maharashtra.",
+    "doc_id": "106785493",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106818923",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Stallion India Fluorochemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858531",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"STALLION INDIA FLUOROCHEMICALS LIMITED Q2 & H1 FY27 FINANCIAL RESULTS & STRATEGIC UPDATE\".",
+    "doc_id": "106861617",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release (Revised) — a revised press release dated November 13, 2026, titled \" STALLION INDIA FLUOROCHEMICALS LIMITED Q2 & H1 FY27 FINANCIAL RESULTS & STRATEGIC UPDATE .\".",
+    "doc_id": "106862760",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Stallion India Fluorochemicals processes and distributes refrigerant and industrial gases. It receives HFCs, HFC blends, HFOs and hydrocarbons in bulk ISO tanks, then debulks, blends, tests and fills them into cylinders, and it also sells non-refrigerant specialty gases and after-market accessories. Its customers include air-conditioner and refrigerator makers, auto, fire-fighting, pharma, aerosol and defence users, with a focus on after-market clients. FY26 revenue was ₹430.68 crore (₹43,067.80 lakh) and PAT was ₹43.84 crore. The documents give no split of sales by segment; until now the business has been almost entirely trading and blending, not manufacturing.",
+  "new": [
+   {
+    "name": "R-32 refrigerant manufacturing plant, Bhilwara (Rajasthan)",
+    "kind": "capacity",
+    "what": "This is a greenfield plant to make 10,000 MT a year of R-32, which would take the company from distributor to manufacturer. It holds an environmental clearance dated 28 December 2025, was funded by a ₹364 crore rights issue, and its construction is largely complete with plant and machinery now being installed. Management expects trials by March 2027 and phased production from April 2027, reaching full output by May. It is the single largest driver of management's ₹1,000 crore FY28 revenue ambition.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "EC received 28 December 2025; funding received and work started April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 364,
+     "target": "Estimated topline potential ₹500-600 crore (in FY27-28), expected PAT margin 22%; in the latest call, at 7,000 tonnes it 'would add another 350 to 400 crores'",
+     "market": "India requirement about 20,000 tonnes against about 80,000 tonnes of capacity coming up"
+    },
+    "numbers_note": "The capex figure is the rights issue size. Management adds an overrun of about ₹40 crore, mostly for ISO containers, funded internally. The earlier target of ₹250-275 crore of R-32 revenue in FY27 has been dropped: T1 says no R-32 revenue this financial year. P1's chairman letter oddly says construction is 'planned to commence in 2027', while the same deck gives Mar 2027 commissioning.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated ₹350-600 crore a year from this plant compares with trailing four-quarter sales of ₹472 crore. Management frames it as about ₹600 crore of a ₹1,200 crore turnover, or roughly half of sales.",
+    "earnings_effect": "Higher margin than the existing business: the company states a PAT margin of 22% (earlier 22-24%) against about 10% on the core trading business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect to have all trials completed by March. And from April, we should have the production as per the current plans."
+     },
+     {
+      "doc": "P1",
+      "quote": "Estimated topline potential: ₹500-600 crore (in FY27-28)"
+     },
+     {
+      "doc": "T1",
+      "quote": "In this Bhilwara project, about 40 crores is overrun, which is currently internally funded."
+     }
+    ],
+    "watch": "The start date has slipped several times (July, then August, October, December, and now March/April 2027), the government has not yet declared the R-32 quota, R-32 prices are already moving off their peak, and India faces large capacity against domestic demand."
+   },
+   {
+    "name": "High-purity helium and semiconductor/specialty gas facility, Khalapur",
+    "kind": "business_line",
+    "what": "This is a new 1,200 MT-a-year plant for handling liquid and high-purity helium and semiconductor/specialty gases, aimed at semiconductors, electronics, healthcare, aerospace and defence. Supply comes through a long-term sourcing tie-up with Sharjah Oxygen for helium from Qatar, and through a technology tie-up with SYS Advance. Commercial production was scheduled from 21 September 2026. Helium prices have risen sharply amid a supply shortage.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial operations from September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Within five years, INR 200 crore for helium and specialty gases; about 20% capacity utilisation next year; HFO blends plus helium put at about ₹200 crore at 15% PAT",
+     "market": null
+    },
+    "numbers_note": "T4 puts the helium capex, including the Mambattu helium section, at about ₹15-20 crore from internal accruals. Helium was quoted at about ₹4,000/kg. A contract with ISRO is under negotiation and has not been signed. Management said helium could be 'about 12% contribution' this year, but did not make clear what that figure refers to.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets ₹200 crore from helium and specialty gases within five years, and in T1 groups helium with HFO blends at about ₹200 crore in a ₹1,200 crore turnover (about 17%). That suggests helium alone at roughly 5-10% of sales in three years, given only 20% utilisation next year.",
+    "earnings_effect": "Higher margin than the core business: the company states about 15% PAT, possibly higher.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our Khalapur High-Purity Helium Facility commenced operations in September 2026, with an installed capacity of 1,200 MT per annum."
+     },
+     {
+      "doc": "T2",
+      "quote": "It won't be 50% it'll be 20%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our long-term target is, meaning, long term means within five years, our target is INR 200 Crores for helium."
+     }
+    ],
+    "watch": "Helium sourcing from Qatar has been disrupted by the Gulf crisis, ramp-up will be slow, and semiconductor customers take two to three years to qualify a supplier."
+   },
+   {
+    "name": "Mambattu (Andhra Pradesh) HFO/HFC blending, hydrocarbon and helium facility",
+    "kind": "geography",
+    "what": "This is a new South India site with a planned capacity of 7,200 MT a year for debulking, blending and storing HFCs, HFOs and their blends. Its scope has been expanded to include hydrocarbons and a helium/semiconductor gas section like Khalapur's. It is designed to blend the company's own R-32 into HFO blends; construction is mostly complete. Completion has slipped from August 2026 to end-2026 and now to Q1 of FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "IPO object; construction under way through 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Turnover may not jump much more than 10% at start; HFO blends and helium together about ₹200 crore at 15% PAT",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given. Management says the cost is 'almost double' the original scope, and the project is still about ₹10-15 crore short of IPO funds, to be met from internal accruals.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says the immediate turnover lift is no more than about 10%, and it groups HFO blends with helium at about ₹200 crore in a ₹1,200 crore turnover.",
+    "earnings_effect": "Profitability is expected to rise significantly because blends now imported at higher prices would be made locally with the company's own R-32; the company cites about 15% PAT.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Mambattu also would be completed in Q1."
+     },
+     {
+      "doc": "P1",
+      "quote": "Planned capacity: 7,200 MT per annum."
+     },
+     {
+      "doc": "T2",
+      "quote": "instantly your turnover may not jump much more than 10% or so."
+     }
+    ],
+    "watch": "The site has been delayed repeatedly, and its value depends on the R-32 plant starting on time."
+   },
+   {
+    "name": "HFO manufacturing plant, Bhilwara (Hurda)",
+    "kind": "capacity",
+    "what": "This is a planned plant to manufacture HFOs, the next-generation low-GWP refrigerants that the company today only distributes under its Honeywell arrangement. An MoU has been signed with the Government of Rajasthan, land has been allotted and walled, and environmental studies have begun. Construction is to start at the end of 2027, only after the R-32 plant has stabilised. Management describes a 10,000-ton plant and sees HFO prices of ₹3,000-4,000 a kilo.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU announced February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the ambition of ₹3,000 crore revenue by FY30 ('safely I will achieve 2500 crores')",
+     "market": "Current India HFO requirement about 500-600 tons, expected to move up to over 2,500 tons"
+    },
+    "numbers_note": "The MoU states a proposed investment of about ₹200 crore, which covers plant and machinery only. Management puts the total capex at ₹350-400 crore. Funding is undecided: QIP, preferential issue, debentures or debt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for the plant itself. Construction only starts at the end of 2027, so its contribution within three years cannot be sized from the documents.",
+    "earnings_effect": "Management says it will enhance revenue and PAT/EBITDA 'very significantly'; the investment phase will need fresh funding.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "Stallion India Fluorochemicals Limited Signs MoU with Government of Rajasthan to Set Up HFO Manufacturing Plant"
+     },
+     {
+      "doc": "P1",
+      "quote": "Timeline: Construction to commence in 2027 end"
+     },
+     {
+      "doc": "T2",
+      "quote": "the HFO plant, the CAPEX would be in the similar vicinity of 350 to 400 crores."
+     }
+    ],
+    "watch": "No environmental clearance has been received yet, the plant must respect Honeywell's IP, and funding (likely including equity dilution) is undecided."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-30",
+    "kind": "partnership",
+    "with": "Sharjah Oxygen Company L.L.C., Dubai",
+    "what": "Long-term strategic sourcing partnership for liquid helium originating from RAS Gas fields, Qatar",
+    "opens": "Secure helium supply, including swap arrangements, for the new high-purity helium business",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Stallion India Fluorochemicals Limited Enters Long-Term Strategic Partnership with Sharjah Oxygen Company, Dubai for Liquid Helium Sourcing from Qatar"
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "technology_tie_up",
+    "with": "SYS ADVANCE (Portugal)",
+    "what": "Technology tie-up for helium recovery and liquefaction systems",
+    "opens": "Access to helium recovery and liquefaction technology for space, defence, semiconductor and precision uses",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Stallion India Fluorochemicals Enters Strategic Technology Tie-up with Portugal-based SYS ADVANCE for Helium Recovery & Liquefaction Systems"
+   },
+   {
+    "date": "2026-02-07",
+    "kind": "mou",
+    "with": "Government of Rajasthan",
+    "what": "MoU to set up an HFO manufacturing plant at Bhilwara (Hurda), with land allotted",
+    "opens": "Entry into HFO manufacturing",
+    "value_cr": 200,
+    "doc": "F016",
+    "quote": "Stallion India Fluorochemicals Limited Signs MoU with Government of Rajasthan to Set Up HFO Manufacturing Plant"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's HFC import quotas are being fixed on 2024-26 imports, with the calculation period closing on 31 December 2026; from 2028 imports will be allowed only against quotas.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect Stallion to have more than 50% of the country quota."
+   },
+   {
+    "condition": "In the final quota-calculation year, every importer is pushing volumes to build its quota base, which squeezes selling prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now, for this reason, everyone tries to maximize their sales and maximize their import as such, leading to a heavy selling pressure."
+   },
+   {
+    "condition": "The Gulf crisis has raised material prices and freight costs, lowering gross margin in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Number one, the price impact has been as high as 10 to 20% out there."
+   },
+   {
+    "condition": "A global helium shortage has lifted helium prices to about ₹3,000-4,000/kg from about ₹800-900 earlier.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The next two three years Helium outlook is shortfall and higher pricing."
+   },
+   {
+    "condition": "Indian R-32 capacity coming up is about four times domestic demand, so most output must be exported or switched to other products.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the requirement in India is 20,000 tonnes. The installed capacities in India that are supposed to come up are 80,000 tonnes."
+   }
+  ],
+  "summary": "Stallion is moving from refrigerant trading and blending into manufacturing and specialty gases. The largest new item is a 10,000 MT R-32 plant at Bhilwara that management now expects to produce from April 2027, after repeated delays. It is guided at ₹500-600 crore of annual revenue at a 22% PAT margin, which could exceed the company's entire current trailing sales of ₹472 crore. A 1,200 MT high-purity helium and semiconductor-gas facility at Khalapur began commercial operations in September 2026 but is still small; management targets about ₹200 crore from helium and specialty gases within five years, at about 15% PAT. A South India blending and helium site at Mambattu is due in Q1 FY28, and an HFO manufacturing plant (₹350-400 crore capex) is only at the MoU and land stage, with construction from end-2027. Together, management says these lift revenue to about ₹1,000 crore in FY28 and the blended PAT margin toward 15%, against about 10% today. None of the new manufacturing has yet produced revenue. The R-32 quota is undeclared, Gulf-crisis costs and quota-year price pressure compressed Q2 FY27 operating margin to 2% after a ₹9.51 crore ESOP charge, and about ₹200 crore of further funding is expected.",
+  "nothing_new_because": null
+ }
+}

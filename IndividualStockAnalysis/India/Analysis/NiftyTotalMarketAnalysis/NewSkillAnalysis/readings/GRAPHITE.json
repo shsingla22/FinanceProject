@@ -1,0 +1,583 @@
+{
+ "symbol": "GRAPHITE",
+ "stamp": "7a4f7aa74a6d54d76a1af418a8e4425a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:43",
+ "usage": {
+  "input": 96110,
+  "output": 8463,
+  "seconds": 67
+ },
+ "cost_usd": 0.5537,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3126.0,
+   "sales_prev_ttm_cr": 2583.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 826.0,
+   "sales_growth_latest_quarter": 0.1330589849108368,
+   "opm_pct": 10.0,
+   "industry": "Electrodes & Refractories",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 429
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Graphite India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434658",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — Earning Presentation.",
+    "doc_id": "106434730",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Press Release\".",
+    "doc_id": "106464126",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 28, 2026.",
+    "doc_id": "106509319",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106509321",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Graphite India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526018",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Earning Presentation for the quarter and nine months ended 31/12/2025'.",
+    "doc_id": "106526521",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Updates — ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106541781",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'ESG Rating by CFC Finlease Private Limited'.",
+    "doc_id": "106544627",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106617588",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106636840",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation — Resignation of Mr Debanjan Mandal as Non- Executive Independent Director of the company w.e.f. May 22, 2026.",
+    "doc_id": "106636870",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Graphite India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645040",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106645043",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — ''. Earning Presentation for the Financial year 31/03/2026",
+    "doc_id": "106645595",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658374",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Intimation for appointment of Senior Management of the Company'.",
+    "doc_id": "106674418",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Intimation under Regulation 30 '.",
+    "doc_id": "106690881",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'BRSR FOR FY 2025-26'.",
+    "doc_id": "106690940",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106708230",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106714106",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Graphite India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723774",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Earning Presentation for the quarter ended 30.06.2026'.",
+    "doc_id": "106724240",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'ESG and Core ESG ratings assigned by CRISIL ESG Ratings & Analytics Limited'.",
+    "doc_id": "106745403",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — ESG rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited'.",
+    "doc_id": "106784504",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'ESG rating by SES ESG Research Private Limited'.",
+    "doc_id": "106787261",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106800382",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'ESG rating by NSE Sustainability Ratings & Analytics Limited (NSE Sustainability)'.",
+    "doc_id": "106820144",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106826446",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Graphite India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841615",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Earning Presentation for the quarter and half year ended 30th September, 2026'.",
+    "doc_id": "106842279",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Intimation under Regulation 30'.",
+    "doc_id": "106878892",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Graphite India makes graphite electrodes, which electric arc furnace steel mills use up as they melt scrap, plus miscellaneous graphite products, calcined petroleum coke, impervious graphite equipment for chemical and process industries, and high-speed steel through its Powmex division. The Graphite and Carbon segment is about 89% of revenue. By product line, standalone turnover splits into graphite electrodes and miscellaneous graphite products at 72.09%, impervious graphite equipment at 9.61%, high-speed steel at 8.91% and calcined petroleum coke at 5.19%. Exports are 41.41% of turnover, and consolidated revenue for FY2025-26 was ₹2,852 crore; sales for the four quarters to September 2026 were ₹3,126 crore, and the latest quarter was ₹826 crore at a 10% operating margin.",
+  "new": [
+   {
+    "name": "Synthetic Graphite Anode Material (SGAM) for lithium-ion batteries",
+    "kind": "business_line",
+    "what": "In January 2026 the board approved a diversification into synthetic graphite anode material, which goes into lithium-ion battery cells for electric vehicles. The approved investment is ₹4,330 crore in phases, to be funded through debt and internal accruals. That sum covers SGAM and other projects, including renewable energy. The documents show no plant built, no samples and no customers yet. The project matters because the investment is larger than the company's whole annual sales, and the AGM sought an enabling approval for up to ₹5,000 crore of debentures.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 28 January 2026 (F005); the annual report says the Company has 'recently planned' it.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4330,
+     "target": "Diversification into a new product and generating new revenue stream",
+     "market": "Synthetic Graphite Anode Materials (SGAM) used in Lithium-ion Battery Cells, a critical part of EV ecosystem"
+    },
+    "numbers_note": "The ₹4,330 crore covers 'SGAM and others (including Renewable Energy)'. The documents give no split, no capacity, no timeline and no revenue target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The investment of ₹4,330 crore is about 1.4 times trailing sales of ₹3,126 crore, so the project could be large. However, the documents give no capacity, schedule or revenue figure to size it by.",
+    "earnings_effect": "Not stated. The project is to be funded partly by debt, and borrowings and finance costs already rose in FY2025-26, from ₹85 crore to ₹254 crore and from ₹6 crore to ₹21 crore.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Rs. 4330 Crores in Phases in SGAM and others (including Renewable Energy) to be funded through Debt and Internal Accruals."
+     },
+     {
+      "doc": "R1",
+      "quote": "SGAM is used in Lithium-ion Battery Cells and is a critical part of EV ecosystem."
+     }
+    ],
+    "watch": "There is no stated timeline, technology source, capacity or customer, so execution risk on a project larger than annual sales is entirely unproven."
+   },
+   {
+    "name": "Graphite electrode capacity expansion of 25,000 tonnes",
+    "kind": "capacity",
+    "what": "The company is adding 25,000 metric tonnes of graphite electrode capacity. The first phase of 13,000 tonnes is due to be operational by the fourth quarter of FY2026-27. This is more of its core product rather than a new business, but it is large against FY2025-26 production of 92,889 tonnes of graphite electrodes and other carbon and graphite products.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under way in FY2025-26; first phase expected by Q4 FY2026-27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First phase of which of 13,000 metric ton is expected to be operational by fourth quarter of FY 2026-27.",
+     "market": "Global (excluding China) EAF production capacity increasing at approximately 3% to 4% compounded annual growth rate through 2030"
+    },
+    "numbers_note": "The documents give no capex figure specific to this expansion. Total company capex in FY2025-26 was ₹250 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "25,000 tonnes is about 27% of FY2025-26 production of 92,889 tonnes, in a segment that is about 89% of revenue. If the added volume sells at current realisations it could add a low-to-mid-teens or larger share of sales. This is a volume ratio, not a stated revenue figure.",
+    "earnings_effect": "Not stated. The segment profit rose to ₹213 crore from ₹178 crore on higher volume and lower costs despite lower realisations, but prices remain under pressure.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "First phase of which of 13,000 metric ton is expected to be operational by fourth quarter of FY 2026-27."
+     }
+    ],
+    "watch": "The extra volume comes into a market with soft demand, continued pricing pressure and US and Brazil anti-dumping investigations against Indian electrodes."
+   },
+   {
+    "name": "Carbon-carbon brake discs and carbon-silicon carbide defence and aerospace components",
+    "kind": "technology",
+    "what": "The company is developing carbon-carbon brake discs for the SARAS aircraft with DRDO labs. It has started development for the LCA MK-2. Discs developed for the LCA MK-1 are in aircraft trials. It has also licensed DRDO technology to make carbon-silicon carbide components for defence, and is working with ISRO's Vikram Sarabhai Space Centre on aerospace components. Together these take its carbon expertise into strategic, high-performance materials.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Progress reported in the FY2025-26 annual report; the CSiC licence was received during FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or investment figure. Total R&D expenditure was stated at ₹0.17 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no revenue, capacity or order for these products, so there is nothing to size them against ₹3,126 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Strengthening its strategic presence in defence technologies, the Company has acquired technology from DRDO for manufacturing Carbon-Silicon Carbide (CSiC) components intended for defence applications."
+     },
+     {
+      "doc": "R1",
+      "quote": "these brake discs are presently undergoing aircraft trials."
+     }
+    ],
+    "watch": "Aircraft trials and defence qualification can take years, and the documents show no orders."
+   },
+   {
+    "name": "Isostatic graphite and new speciality graphite products",
+    "kind": "product",
+    "what": "The company is validating an ultrafine isostatic graphite with a 10-micron particle size. It says other isostatic grades have already proved suitable for space and defence uses. It has also developed graphite specialities for energy storage systems and a new carbon brick line for the chemical industry.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for these products.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company is currently in the validation stage for ultrafine Isostatic Graphite with 10-micron particle size."
+     }
+    ],
+    "watch": "These are still at validation stage, with no stated customers or sales."
+   },
+   {
+    "name": "Exclusive partnership with Kivoro for graphene-based heat transfer additives",
+    "kind": "partnership",
+    "what": "In December 2025 the company announced an exclusive partnership with Kivoro to commercialise graphene-based heat transfer additives in India. Graphene is a material the company has been exposed to through its US subsidiary General Graphene Corporation, in which it holds 60.25%. The documents give no terms or sales figures.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "9 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "General Graphene Corporation had turnover of ₹4.97 crore and a loss of ₹31.14 crore in FY2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no value or volume for the partnership. The related graphene subsidiary's turnover of ₹4.97 crore is under 0.2% of sales.",
+    "earnings_effect": "Not stated for the partnership. The graphene subsidiary is loss-making, with a loss of ₹31.14 crore in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Graphite India Limited and Kivoro Announce Exclusive Partnership to Commercialize Graphene-Based Heat Transfer Additives in India"
+     }
+    ],
+    "watch": "Only a press release title is available, and the graphene business has so far produced losses, not sales."
+   },
+   {
+    "name": "Godi India stake in supercapacitors and advanced battery materials",
+    "kind": "acquisition",
+    "what": "The company holds 45.76% of Godi India Private Limited, which develops supercapacitors and advanced battery materials. It invested ₹68.64 crore and took up a further rights issue in October 2026. Godi has not started commercial operations. The stake is carried at fair value rather than consolidated, so it adds no sales to the company.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Investment in October 2023; associate from 8 December 2023; rights allotment on 23 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 68.64,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹68.64 crore is the carrying investment in the associate, not capex. A fair-value loss of ₹4.49 crore was recognised for FY2025-26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Godi is not consolidated and has no commercial operations, so it contributes no sales to the company's ₹3,126 crore.",
+    "earnings_effect": "Fair-value changes go through the profit and loss account; a loss of ₹4.49 crore was recognised for FY2025-26.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "GIPL is at development stage and has not yet commenced commercial operations of any product."
+     }
+    ],
+    "watch": "This is an early-stage venture with no product sales, and the stake's value has already been marked down."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-09",
+    "kind": "partnership",
+    "with": "Kivoro",
+    "what": "Exclusive partnership to commercialise graphene-based heat transfer additives in India",
+    "opens": "A graphene-based industrial additive product in India",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "Graphite India Limited and Kivoro Announce Exclusive Partnership to Commercialize Graphene-Based Heat Transfer Additives in India"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "DRDO",
+    "what": "Licence of technology to produce carbon-silicon carbide components for defence",
+    "opens": "Defence-grade CSiC components",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Received licensing (LAToT) for production of CSiC components for defence applications"
+   },
+   {
+    "date": "2026-05-11",
+    "kind": "acquisition",
+    "with": "GrafTech International Ltd. (NYSE-listed)",
+    "what": "Purchase of shares through secondary market transactions under the overseas portfolio investment route",
+    "opens": "A financial stake in a listed graphite electrode company; the documents state no strategic purpose",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "has invested in the shares of GrafTech International Ltd., a NYSE Listed Company"
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "acquisition",
+    "with": "Godi India Private Limited",
+    "what": "Allotment of equity shares on a rights basis, adding to an existing 45.76% associate stake",
+    "opens": "Exposure to supercapacitor and advanced battery materials development",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "We have received intimation from Godi India Private Limited regarding allotment of equity shares on rights basis"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak global demand for graphite electrodes and continued price pressure",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Geopolitical conflicts further disrupted global trade flows, leading to sustained softness in demand for graphite electrodes and continued pressure on pricing."
+   },
+   {
+    "condition": "US anti-dumping and countervailing duty investigations into large-diameter graphite electrodes from India",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The United States has initiated antidumping and countervailing duty investigations against imports of Large Diameter Graphite Electrodes from India and China"
+   },
+   {
+    "condition": "Brazil anti-dumping investigation on graphite electrodes",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Brazil has also initiated similar antidumping investigations."
+   },
+   {
+    "condition": "Shift to electric arc furnace steelmaking, expected to lift demand for ultra-high power electrodes",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This should translate into similar increase in demand for UHP graphite electrodes over the same period to support EAF capacity expansion"
+   },
+   {
+    "condition": "Strong expected growth in Indian steel demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "For FY 2026-27, domestic steel demand in India is expected to grow by 9% to 10%"
+   }
+  ],
+  "summary": "Graphite India remains an electrode maker: graphite and carbon products are about 89% of revenue, and most of what is new is still on paper or in development. The largest new item is a board-approved ₹4,330 crore phased investment in synthetic graphite anode material for EV batteries, plus other projects including renewables. That sum is bigger than the company's ₹3,126 crore of trailing sales, but the documents give no capacity, timeline or customers. In the core business, a 25,000-tonne electrode expansion, with 13,000 tonnes due by Q4 FY2026-27, is about 27% of last year's production and is the most concrete source of sales growth. It arrives, however, into weak demand, falling realisations and US and Brazil anti-dumping investigations. Smaller bets include defence and aerospace carbon composites (brake discs in aircraft trials and a DRDO CSiC licence), isostatic graphite, the Kivoro graphene additive partnership, and the unconsolidated Godi battery venture. None of these has stated revenue. On earnings, the anode project will be partly debt-funded, borrowings already rose to ₹254 crore, the graphene and German subsidiaries are loss-making, and the German speciality and coating units (about 4% of turnover) are being closed. No call transcripts were among the documents, so no management guidance on any of these items could be checked.",
+  "nothing_new_because": null
+ }
+}

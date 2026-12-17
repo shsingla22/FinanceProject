@@ -1,0 +1,503 @@
+{
+ "symbol": "STYRENIX",
+ "stamp": "3a8ea3c2f1d5ef940cdde7b21501bf4e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:03",
+ "usage": {
+  "input": 124256,
+  "output": 10974,
+  "seconds": 92
+ },
+ "cost_usd": 0.716504,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3700.0,
+   "sales_prev_ttm_cr": 3374.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 994.0,
+   "sales_growth_latest_quarter": 0.244055068836045,
+   "opm_pct": 7.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 949
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846356",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739626",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636444",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526453",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449957",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832069",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106725595",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Styrenix Performance Materials Limited has submitted to the Exchange, the standalone and consolidated financial results for the period ended September 30, 2025.",
+    "doc_id": "106439333",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — Report on Re-lodgement of Transfer Requests of Physical Shares.",
+    "doc_id": "106451084",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106459357",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476905",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106482929",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Styrenix Performance Materials Limited has informed the Exchange regarding Report on Re-lodgement of Transfer Requests of Physical Shares.'.",
+    "doc_id": "106498079",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Styrenix Performance Materials Limited has submitted to the Exchange, the standalone and consolidated financial results for the period ended December 31, 2025.",
+    "doc_id": "106511083",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Re-appointment of Mr. K. Ravishankar as Whole-Time Director (KMP) of the company w.e.f. April 01, 2026, subject to approval of shareholders.",
+    "doc_id": "106511169",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Deputy Commissioner of Income-tax.",
+    "doc_id": "106511181",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Assessment Unit, Income Tax Department.",
+    "doc_id": "106516009",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Assessment Unit, Income Tax Department.",
+    "doc_id": "106570273",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Styrenix Performance Materials Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626191",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — Re-appointment of Internal Auditors and Cost Auditors for the FY 2026-27.",
+    "doc_id": "106626219",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Income Tax Appellate Tribunal, Ahmedabad.",
+    "doc_id": "106661046",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Styrenix Performance Materials Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the period ended June 30, 2026 and declaration of interim dividend.",
+    "doc_id": "106723626",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Action(s) taken or orders passed — Order passed by the Assessment Unit, Income Tax Department",
+    "doc_id": "106794279",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Styrenix Performance Materials Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831596",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Action(s) taken or orders passed — order passed by the Income Tax Appellate Tribunal, Ahmedabad.",
+    "doc_id": "106858229",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — Update on Proposed Capacity Expansion of ABS and Polystyrene.",
+    "doc_id": "106870448",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — Intimation regarding change in name of Promoter Entity.",
+    "doc_id": "106881715",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Styrenix makes styrenic plastics. Its main products are ABS (sold as ABSOLAC), SAN (ABSOLAN), polystyrene in its general-purpose (GPPS) and high-impact (HIPS) forms, and newer ASA (ASALAC) and blend (STYROLOY) grades. It sells mainly to makers of cars and two-wheelers, household appliances, electronics, packaging and stationery. In India it has four plants in Gujarat: ABS at 100 KT a year, SAN at 100 KT (mostly used in-house), polystyrene at 100 KT and rubber at 27 KT. Since January 2025 it has also owned a plant in Thailand with 85 KT of ABS, 100 KT of SAN and 31 KT of rubber. The documents give no segment split of sales. They do state that about 70% of ABS goes to OEM customers and about 50% of polystyrene. For FY26, standalone (India) revenue was ₹2,640.3 crore against consolidated revenue of ₹3,438.0 crore; the gap is mostly the Thailand business.",
+  "new": [
+   {
+    "name": "ABS Phase I brownfield expansion (50 KT) in India",
+    "kind": "capacity",
+    "what": "The company is adding 50 KT a year of ABS capacity at its existing Indian sites. Rubber (Nandesari), SAN (Katol) and compounding (Moxi) are all being expanded together. Commissioning is expected between January and March of FY27, and a second 50 KT phase is planned afterwards. This raises India ABS capacity by half, at a time when management says existing ABS capacity is running full and India still imports about half of its ABS demand.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Debottlenecking and brownfield expansion announced in 2023; Phase I under implementation in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "commissioning expected in H2 FY27; a large part of that capacity would be utilized for next financial year; Phase 2 to follow as per the time line originally planned",
+     "market": "Indian ABS demand of about 350,000 to 370,000 tons, of which close to 200,000 tons were imported"
+    },
+    "numbers_note": "The capex of about ₹350 crore covers Phase I only. No revenue figure is stated for the new capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "FY26 standalone revenue was ₹2,640.3 crore on 195 KT sold, which is roughly ₹1.35 lakh per ton. At that rate, 50 KT fully sold would be about ₹680 crore, or about 18% of trailing sales of ₹3,700 crore. Phase 2 would add more.",
+    "earnings_effect": "Management tells investors to assume margins similar to the existing business, with higher volumes. It sees operating leverage as a positive and competitive pressure as a possible offset.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Brownfield expansion under implementation and progressing as per schedule; commissioning expected in H2 FY27"
+     },
+     {
+      "doc": "T4",
+      "quote": "overall capex for Phase 1 is approximately INR350 crores and which will spill over this year and next year, most of them."
+     },
+     {
+      "doc": "T2",
+      "quote": "it will make sense to assume kind of a similar margins that we have in the existing business. It's just that our volumes would increase."
+     }
+    ],
+    "watch": "The start date has already slipped from 'mid to end of next financial year' to January–March, and a third domestic ABS producer plus imports could slow the ramp-up."
+   },
+   {
+    "name": "Refrigerator-liner ABS grade made in India",
+    "kind": "product",
+    "what": "The new Indian capacity uses technology from the Thailand plant so that the company can make refrigerator-liner ABS. Management says no Indian producer has historically been able to make this grade, so the market is served by imports. Customer validation can only start once the new plant produces the grade. Management thinks approvals may take less than a year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Technology came with the January 2025 Thailand acquisition; production in India will start with the Phase I capacity in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "about 30,000 to 40,000 tons of refrigeration liner ABS imported into India a year (later restated as 30,000 tons)"
+    },
+    "numbers_note": "The grade is made within the Phase I capacity, so it does not add to that item's sales; it changes the product mix.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Even if the company captured the whole import market of about 30,000 tons, at roughly ₹1.35 lakh per ton (FY26 standalone average) that would be about ₹400 crore, or about 11% of ₹3,700 crore. A partial share is more realistic, which gives a few percent of sales.",
+    "earnings_effect": "The presentation calls it a new high-margin grade that will improve the product mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And that is the grade which historically, none of the local players in India have had the capability to produce."
+     },
+     {
+      "doc": "T1",
+      "quote": "you would have almost 30,000 to 40,000 tons of refrigeration liner ABS coming into the country."
+     },
+     {
+      "doc": "P2",
+      "quote": "Will enhance product mix by addition of new high-margin unique grade of ABS used in refrigeration liner applications"
+     }
+    ],
+    "watch": "Approvals have not started yet. The transcript is also inconsistent on competition: one answer says a local Indian producer already has an approved grade."
+   },
+   {
+    "name": "Thailand subsidiary (ex-INEOS Styrolution Thailand) and its Asian export markets",
+    "kind": "acquisition",
+    "what": "In January 2025 the company bought the Thailand plant for about US$22 million, funded by a term loan. The plant makes specialty ABS, high-heat ABS, SAN and rubber. Its sales go roughly 40–50% to China, 20–25% within Thailand, and the rest to Japan, Vietnam and other countries. The company has moved customers from the INEOS brand to its own and opened sales offices or representatives in Shanghai, Vietnam, Japan, Korea and Indonesia. The business sells about 50,000 tons a year against much larger capacity, and it loses money.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "January 2025",
+    "numbers": {
+     "revenue_cr": 256,
+     "revenue_period": "Q3 FY26 (October–December 2025), Thailand figure in the results footnote as cited by an analyst on the February 2026 call",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "progressive improvement in capacity utilization, with the objective of reaching targeted levels over the next two years; potentially three years, I think we will be running fairly full in Thailand",
+     "market": null
+    },
+    "numbers_note": "The purchase price was about US$22 million, roughly ₹187 crore at 85 per US$ (no exchange rate is stated in the documents). The ₹256 crore quarterly revenue is the analyst's reading of the footnote, against a ₹39 crore loss for that quarter.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Consolidated minus standalone revenue was ₹3,438.0 crore minus ₹2,640.3 crore in FY26, about 23% of consolidated sales, and ₹993.5 crore minus ₹779.7 crore in Q2 FY27, about 22%. Management expects flat performance for about two years before improvement.",
+    "earnings_effect": "Gross margins are higher than in India, but costs are too high and the plant is underused, so the business loses money. An analyst put the Q2 FY27 cash loss at about ₹10 crore. Management expects losses at roughly last year's level for about two years, with cost projects later making the business structurally profitable even at current volumes.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our Thailand business continues to face challenges arising from significant capacity overhang in the region and the resulting competitive pressures."
+     },
+     {
+      "doc": "T1",
+      "quote": "it would be wise to assume that kind of the performance in Thailand will remain consistent with what has been last year over the course of the next two years."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, our gross margins in Thailand, given the product mix that we have are higher than India."
+     }
+    ],
+    "watch": "The latest call pushed the turnaround out by about two years, and regional overcapacity plus slow 12–24 month customer validations could delay it further."
+   },
+   {
+    "name": "ASALAC (ASA) and STYROLOY (blends) specialty grades",
+    "kind": "product",
+    "what": "These are new weather-resistant ASA grades and blends of ABS and ASA with polycarbonate, nylon, PMMA and similar materials. They are aimed at automotive, electric-vehicle, solar and electronics uses. They have been launched and approved, and volumes are growing each quarter from a small base.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched within the last two years; first reported at a few thousand tonnes a year on the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we do see a gradual increase in those volumes in each quarter",
+     "market": null
+    },
+    "numbers_note": "Volume is given only as 'a few hundred tonnes' a month, or 'a few thousand tonnes' a year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A few thousand tonnes a year against 195 KT of India volume in FY26 is about 1–2% of volume, and only gradual growth is stated.",
+    "earnings_effect": "Not stated specifically. Management says new products push margins up, offset by competitive pressure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we launched two more grades. One is ASALAC and the other is STYROLOY."
+     },
+     {
+      "doc": "T1",
+      "quote": "Approvals have also been received for them."
+     },
+     {
+      "doc": "T2",
+      "quote": "from having zero business, we have definitely moved into, say, a few thousand tonnes on an annualized basis."
+     }
+    ],
+    "watch": "Scale is still tiny, and the company gives no revenue or margin figures for these grades."
+   },
+   {
+    "name": "Dubai subsidiary for Middle East / GCC exports",
+    "kind": "geography",
+    "what": "In September 2024 the company set up Styrenix Performance Materials FZE in Dubai. It is to act as a holding company and as a sales base for exports to the Gulf and, later, Europe and the US. Management said it had started looking at polystyrene exports to the region. In February 2026 it said exports were risk mitigation that it did not expect to need in the near future.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Subsidiary incorporated September 10, 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes, revenue or targets are given. Management says realisations in India are better than in export markets.",
+    "earnings_effect": "Management says EBITDA per ton is generally better in India than in these export markets.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "But in the case of PS, for instance, we have already started looking at exports in that region."
+     },
+     {
+      "doc": "T4",
+      "quote": "But I don't foresee actually being necessarily needing to do that in the near future."
+     }
+    ],
+    "watch": "No exports are reported, and the 2026 Middle East disruption makes the region a less likely near-term outlet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed third-party power supplier",
+    "what": "An agreement to buy hybrid power, expected to take effect around February–May 2026",
+    "opens": "Lower power costs at the Indian plants; management gives no figure for the saving",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have done with a third party where we will be taking in some kind of hybrid power and that helped us in reducing our power costs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East / Strait of Hormuz disruption pushed styrene and other monomer prices up sharply. Price gaps allowed a one-off windfall margin in Q1 FY27 (standalone EBITDA margin of 26.1%), which management says is not sustainable.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "If you look at styrene monomer before the war, it was around $1,000. It went up to almost $1,600, $1,700."
+   },
+   {
+    "condition": "Volatile prices cut demand from non-OEM and unorganised buyers. Q1 FY27 standalone volume fell 26% year on year; demand partly recovered in Q2.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "The sharp movements in raw material prices did lead to some temporary demand moderation, particularly in the non-OEM segment, as customers adjusted to the rapidly changing pricing environment."
+   },
+   {
+    "condition": "Capacity overhang and competitive pressure in Asian ABS markets are holding back the Thailand business.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Our Thailand business continues to face challenges arising from significant capacity overhang in the region and the resulting competitive pressures."
+   },
+   {
+    "condition": "India still imports about half of its ABS demand, which leaves room for import substitution even as domestic capacity rises.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So close to 200,000 tons were still being imported."
+   },
+   {
+    "condition": "Volatile styrene prices and cheap imports make GPPS sales speculative, so the company has cut GPPS volumes and delayed further polystyrene expansion (F019).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "For GPPS, that uncertainty continues, and the management call always has been not to be very speculative in buying raw materials"
+   }
+  ],
+  "summary": "The largest new element is already in the numbers. The Thailand plant, bought in January 2025, contributes roughly a fifth of consolidated revenue, but it loses money. The latest call says it will perform much as it did last year for about two more years before cost projects turn it around. The main growth step still to come is the 50 KT ABS Phase I expansion in India, costing about ₹350 crore and due between January and March of FY27. Fully sold at today's average realisation, it could add something like a sixth to a fifth of sales. Management tells investors to assume similar margins on more volume. The new capacity will also make, for the first time in India, a refrigerator-liner ABS grade using Thailand technology, aimed at an import market of about 30,000 tons a year; this is a margin and mix lever rather than a large separate business. The ASA and blend grades are launched but tiny, and Gulf exports through the Dubai subsidiary are only intent. What remains unproven is the timing and ramp-up of the Indian capacity, customer approvals for the liner grade, and whether Thailand can become profitable amid regional overcapacity. The Q1 FY27 margin spike from the Middle East disruption was a one-off.",
+  "nothing_new_because": null
+ }
+}

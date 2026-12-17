@@ -1,0 +1,1101 @@
+{
+ "symbol": "ASHIANA",
+ "stamp": "63faea223cfe8c3a05b5d97bdbb27d46",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:32",
+ "usage": {
+  "input": 158860,
+  "output": 17020,
+  "seconds": 133
+ },
+ "cost_usd": 0.97584,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1368.0,
+   "sales_prev_ttm_cr": 810.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 576.0,
+   "sales_growth_latest_quarter": 2.4698795180722892,
+   "opm_pct": 10.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 923
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856752",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747205",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654583",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540386",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451172",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846359",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106738131",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — intimation of partial redemption alongwith interest payment and redemption premium made today on 10th November 2025 w.r.t NCDs bearing ISIN: INE365D08026",
+    "doc_id": "106435788",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — intimation of partial redemption alongwith interest payment and redemption premium made on 10th November 2025 w.r.t NCDs bearing ISIN: INE365D08026",
+    "doc_id": "106435797",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — intimation of interest payment made on 10th November 2025 w.r.t NCDs bearing ISIN: INE365D08034.",
+    "doc_id": "106435802",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Ashiana Housing Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439918",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025 for approval of Unaudited Financial Results (Standalone and Consolidated) for the quarter ended 30th September 2025",
+    "doc_id": "106439930",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025 regarding submission of Security Cover Certificate for the quarter ended 30th September 2025",
+    "doc_id": "106439944",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Submission Of Nil Statement Of Deviation/Variation In Utilisation Of Funds Raised Through Shares - Reg 32(1) Of SEBI (LODR) Regulation, 2015 For Quarter Ended 30Th June 2025",
+    "doc_id": "106440037",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — interest payment about NCD's bearing ISIN INE365D07085",
+    "doc_id": "106442584",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Action(s) initiated or orders passed — submission of Intimation under Section 201(1)/201(1A) of the Income Tax Act 1961",
+    "doc_id": "106462417",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — payment made on 09th December 2025 towards Interest on Non-Convertible Debentures (NCDs) bearing ISIN : INE365D08034 listed on BSE Ltd.",
+    "doc_id": "106464257",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — payment towards partial redemption and interest payment including payment of redemption premium made on 09th December 2025 on Non-Convertible Debentures (NCDs) bearing ISIN: INE365D08026 listed on BSE Ltd.",
+    "doc_id": "106464264",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 11, 2025 where the Board of Directors considered and gave consent to issue Unsecured, Redeemable, Non-Convertible Debentures of INR 50 Crores.",
+    "doc_id": "106466008",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — commencement of conversion process of units of Ashiana Amaya project at Jamshedpur (Jharkhand)",
+    "doc_id": "106469354",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) initiated or orders passed — submission of intimation under Regulation 30 of SEBI (LODR) Regulations regarding demand under Section 73 of the CGST Act 2017",
+    "doc_id": "106472509",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Action(s) initiated or orders passed — Corporate Announcement Under Regulation 30 of the SEBI (LODR) Regulations Regarding demand under section 73 of the CGST Act 2017.",
+    "doc_id": "106481379",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) initiated or orders passed — Corporate Announcement regarding demand under section 73 of the CGST Act 2017",
+    "doc_id": "106485979",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Quarterly Performance Update for quarter ended 31st December 2025",
+    "doc_id": "106492912",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Action(s) taken or orders passed — Ashiana Housing Limited has informed the Exchange pertaining to intimation under Regulation 30 of the SEBI (LODR) Regulations Regarding Audit Observations under section 65 of the CGST Act 2017",
+    "doc_id": "106503849",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — payment towards interest made today i.e. 22nd January 2026 on Non-Convertible Debentures (NCDs) bearing ISIN: INE365D08034, listed on BSE Ltd.",
+    "doc_id": "106504955",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — re-payment of partial redemption, interest payment and payment of redemption payment on Non-Convertible Debentures (NCDs) bearing ISIN: INE365D08026",
+    "doc_id": "106504970",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — acquisition of Land in Pune (Maharashtra) under Regulation 30 of the Securities Exchange Board of India (Listing Obligation and Disclosure Requirements) Regulations, 2015 ( LODR Regulations",
+    "doc_id": "106522562",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — commencement of Conversion Process of Units in Ashiana Aaroham Phase 1 and 2 Project at Gurugram (Haryana).",
+    "doc_id": "106525797",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026 for submission of Financial Results for the quarter ended 31st December 2025.",
+    "doc_id": "106528771",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Ashiana Housing Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528866",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Vikas Choudhary (DIN: 00267030) as Non- Executive Independent Director of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528941",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — payment of interest on Non-Convertible Debentures (NCDs) made today i.e. 12th February 2026 bearing ISIN: INE365D07085, listed on BSE Ltd.",
+    "doc_id": "106531790",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — With reference to the outcome of the Board Meeting filed on 10th February 2026, announcing theRecord Date for interim dividend for the financial year 2025-26, please note that the day of therecord date was mentioned as Friday instead of Thursday. You are requested to read the day ofrecord date for interim dividend as Thursday. There is no other change in the details relating to this record date.Ki",
+    "doc_id": "106531842",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — Ashiana Housing Limited has informed the Exchange that the company has paid INR 35,00,00,000/- (Indian Rupees Thirty-Five Crores Only) to International Finance Corporation today on 06th March 2026 towards partial redemption and interest payment on Non- Convertible Debentures (NCDs) listed on BSE Ltd., details of which are mentioned in the pdf attached.",
+    "doc_id": "106551635",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release (Revised) — a revised press release dated March 30, 2026, titled \"Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 about entering into an Agreement to Sell and Agreement to Perpetual Lease pertaining to Land Parcel at Panvel (Maharashtra), and cancellation of the earlier Agreement to Perpetual Lease for which intimation filed on 05th April 2025\".",
+    "doc_id": "106574220",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — demand under section 74 of the CGST Act 2017 in compliance with Regulation 30 of SEBI (LODR), 2015",
+    "doc_id": "106577255",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — rectification order under section 74 of the CGST Act 2017, in compliance under Regulation 30 of SEBI (LODR), 2015",
+    "doc_id": "106577258",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Intimation of Payment of Interest and Redemption of Debentures for NCDs bearing ISIN: INE365D08026'.",
+    "doc_id": "106581000",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — summary of the performance of the company for the quarter ended 31st March 2026 and Financial Year 2025-26.",
+    "doc_id": "106582650",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — \"Intimation under SEBI Circular SEBI/HO/DDHS/P/CIR/2021/613 dated 10th August 2021 (updated as on 13th April 2022)- Fund Raising by Issuance of Debt Securities by Large Entities\"",
+    "doc_id": "106583189",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Submission of Revised Update on Operations for Q4-FY 26 & FY 26",
+    "doc_id": "106584102",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — the Acquisition of Land in Pune (Maharashtra)",
+    "doc_id": "106585070",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106597001",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Allotment of Non- Covertible Debentures'.",
+    "doc_id": "106599936",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — operational performance of the company for the month ended 30th April 2026.",
+    "doc_id": "106611465",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Intimation of Payment of Interest and Redemption of Debentures for NCDs bearing ISIN: INE365D08034'.",
+    "doc_id": "106617269",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Intimation of Payment of Interest and Redemption of Debentures for NCDs bearing ISIN: INE365D08075'.",
+    "doc_id": "106617277",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Ashiana Housing Limited has informed the Exchange that the company has paid INR 34,28,27,056/- (Indian Rupees Thirty-Four Crores Twenty-Eight Lakhs Twenty-Seven Thousand Fifty-Six Only) to ICICI Prudential Regular Savings Fund and ICICI Prudential Credit Risk Fund on 12th May 2026 against interest payment and partial redemption of Secured Non- Convertible Debentures (NCDs) listed on BSE Ltd, detai",
+    "doc_id": "106618982",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Cancellation of Agreement to Lease entered into with Mahindra World City (MWC) for new Project in Jaipur (Rajasthan)",
+    "doc_id": "106624063",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Ashiana Housing Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644316",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — \"Operational Performance\" of the Company for the month of May 2026.",
+    "doc_id": "106650944",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Intimation under Regulation 7(2) of SEBI (PIT) Regulations, 2018 regarding trading of shares by Designated Person - Mr. Sunil Vidyadhar Damle'.",
+    "doc_id": "106659780",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Action(s) taken or orders passed — favourable order passed by Office of the Commissioner (Appeals) under the CGST Act 2017",
+    "doc_id": "106677713",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — performance of the company for the month ended June 2026",
+    "doc_id": "106683503",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Action(s) taken or orders passed — receipt of penalty order under Section 271C and 27H of the Income Tax Act, 1961, the details of which are mentioned in the pdf attached.",
+    "doc_id": "106684759",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Corporate Announcement About Commencement of Conversion Process of Units of Ashiana Oma Project at Jaipur (Rajasthan), as per the details in the pdf attached.",
+    "doc_id": "106703642",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — partial redemption and payment of interest on Non-Convertible Debentures (NCDs) bearing ISIN: INE365D08026, Listed on BSE Ltd, as per the details in the pdf attached.",
+    "doc_id": "106712300",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Operations Performance of the company for the month of July 2026",
+    "doc_id": "106720913",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Ashiana Housing Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106737436",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — re-appointment of Independent Director in the Board Meeting held on 11th August 2026, subject to approval of members of the Company in the General Meeting.",
+    "doc_id": "106737999",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — payment of interest on 12th August 2026 i.r.o Non-Convertible Debentures bearing ISIN:INE365D07085, listed on BSE Ltd.",
+    "doc_id": "106741442",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — payment of Interest and Partial Redemption i.r.o of Non- Convertible debentures listed on BSE bearing ISIN INE365D08026",
+    "doc_id": "106754673",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — performance of the company for the month ended 31st August 2026, as per the details mentioned in the pdf attached.",
+    "doc_id": "106764372",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Order received under Section 74 of the TNGST Act, 2017",
+    "doc_id": "106767732",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — penalty imposed by Rajasthan RERA Authority for delay in submission of CC/OC on RERA Website",
+    "doc_id": "106768606",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Notice of AGM to be held on 29th September 2026 alongwith the Annual Report for FY 2025-26",
+    "doc_id": "106773787",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Intimation of trading under Regulation 7(2) of SEBI (PIT) Regulations, 2015",
+    "doc_id": "106783374",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Submission of Business Responsibility and Sustainability Report for FY 2025-26 in pdf mode. Please note that the BRSR was submitted earlier to the Exchange as part of the Annual Report for FY 2025-26 vide letter dated 07th September 2026",
+    "doc_id": "106793293",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106800765",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Intimation Of Trading Under Regulation 7(2) Of SEBI (PIT) Regulations, 2015 As Amended From Time To Time",
+    "doc_id": "106805333",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — performance of the Company for the month ended 30th September 2026, as per the details mentioned in the attached pdf",
+    "doc_id": "106805388",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Payment of Interest and Redemption of Debentures for NCDs bearing ISIN: INE365D08026",
+    "doc_id": "106832049",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities Exchange Board of India (Listing Obligation and Disclosure Requirements) Regulations, 2015 ( LODR Regulations ) about acquisition of Land in Gurugram (Haryana)",
+    "doc_id": "106834300",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — performance of the Company for the month ended 31st October 2026, as per details mentioned in attached pdf",
+    "doc_id": "106840126",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840131",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — ASHIANA: Ashiana Housing Limited has submitted to the Exchange the Outcome of the Board Meeting along-with financial results for the Quarter and Half Year ended September 30, 2026.",
+    "doc_id": "106844711",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Financial Results for the Quarter ended September 30, 2026 along with the Limited Review Report (LRR)",
+    "doc_id": "106844741",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Outcome of Board Meeting for the meeting held on 04th November 2026 as the earlier filed attachment is not opening on the NSE portal",
+    "doc_id": "106845189",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Payment of Interest on Debentures bearing ISIN: INE365D07085 listed on BSE Limited",
+    "doc_id": "106852492",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — Intimation of Trading under Regulation 7(2) of SEBI (PIT) Regulations, 2015",
+    "doc_id": "106859392",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Appointment — Appointment of Mr. Harvinder Singh Khatri as Vice President - Corporate HR of the company w.e.f. November 17, 2026.",
+    "doc_id": "106863630",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — submission of intimation under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015 pertaining to purchase of shares received from Mr. Tushar Padalkar, one of the Designated Persons of the company",
+    "doc_id": "106866084",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106868170",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Resignation — Resignation of Mr. Nitin Sharma as Company Secretary & Compliance Officer of the company w.e.f. January 16, 2027.",
+    "doc_id": "106868174",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — acquisition of land in Chennai by Kairav Developers Limited, a Joint Venture Entity of Ashiana Housing Limited, as per the details in the pdf attached.",
+    "doc_id": "106871831",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — intimation for performance of the Company for the month ended 30th November 2026",
+    "doc_id": "106875561",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 regarding entering into Development Agreement for the new Project situated at Jaipur (Rajasthan)",
+    "doc_id": "106882508",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 regarding entering into Development Agreement for new project of the Company situated at Bengaluru (Karnataka)",
+    "doc_id": "106883668",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ashiana Housing is a residential real estate developer that sells homes in North India (Gurugram, Bhiwadi, Neemrana, Jaipur, Jodhpur), Jamshedpur, Chennai and the Mumbai-Pune region, almost entirely to individual homebuyers. It also runs a maintenance services business that is consolidated into its accounts. It sells under three platforms: Senior Living, Kid-Centric Homes, and Premium & Elite Homes. The September 2026 presentation shows the ongoing portfolio by value split roughly 22% Senior Living, 43% Kid-Centric Homes and 35% Premium & Elite. The documents give no split of reported sales by segment. Revenue is booked only when homes are handed over, so quarterly sales swing with deliveries: Q2 FY27 revenue was ₹576 crore against ₹107 crore in Q1, because Gurugram handovers fell in Q2.",
+  "new": [
+   {
+    "name": "Senior Living scaled from niche into the core growth engine",
+    "kind": "business_line",
+    "what": "Ashiana has built senior-living communities for about 20 years, but management now calls scaling this business one of its two strategic priorities. It is directing most new capital and land deals to senior living. Senior-living bookings rose from ₹154 crore in FY23 to ₹570 crore in FY26, were ₹310 crore in H1 FY27, and the FY27 target is over ₹700 crore. Signed senior-living gross development value is now stated at more than ₹9,000 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Long-standing business (first project about 23 years ago); the strategic shift and scale-up date from roughly FY23–FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a target of INR1,500 crores in annual value of area booked by 2030; FY27 target of INR700 crores plus of value of area booked",
+     "market": "India's 60+ population is projected to rise from 157 million (2025) to 346 million by 2050"
+    },
+    "numbers_note": "The 55% is a CAGR of bookings (pre-sales) from FY23 to FY26, not of revenue. Bookings figures (₹570 crore FY26, ₹310 crore H1 FY27) are not reported sales. Ongoing senior-living projects carry a total value of ₹1,775.07 crore (P1). Senior-living GDV is given as ~₹8,000 crore in P1 and as more than ₹9,000 crore in the later call T1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Ongoing senior-living projects worth ₹1,775 crore are scheduled for delivery between FY27 and FY30, which is roughly ₹440 crore a year. That is about 20–30% of the ₹1,368 crore trailing sales and under a quarter of the ~₹2,000 crore FY27 revenue management indicated. Senior living is 22% of the ongoing portfolio by value.",
+    "earnings_effect": "Management says senior living earns about 5 percentage points higher gross margin than regular housing across cycles, and should be less cyclical. Project-level margins of 30–35% are expected on the newly acquired parcels.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Talking about scaling our senior living business, our senior living business value of area booked have grown at a CAGR of around 55% from INR154 crores in FY23 to INR570 crores in FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "We now aim to scale this business sustainably and profitably with a target of INR1,500 crores in annual value of area booked by 2030."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say over cycles, over let's say up cycles and down cycles, senior living should give about 5 percentage point higher margins."
+     }
+    ],
+    "watch": "Most of the new GDV is land not yet launched, revenue only arrives on delivery years later, and management itself lists over-expansion, market choice and managerial bandwidth as risks."
+   },
+   {
+    "name": "Sophisticated (higher-priced) Senior Living product",
+    "kind": "product",
+    "what": "Ashiana has created a second senior-living product, 'Sophisticated Senior Living', at higher price points than its Active Senior Living communities. Projects planned under it are:\n- Ashiana Aaranya in Chennai (launch expected Q4 FY27, about ₹1,800 crore GDV).\n- Tattvam in Panvel.\n- A higher-end project in Gurugram.\n- A new 9 lakh sq ft parcel off East Coast Road, Chennai, bought by its 50:50 joint venture Kairav (₹1,100 crore sales potential).\nA project in Bengaluru is also planned under this product.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Product defined over FY26–FY27; first new project (Aaranya) to launch Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Ashiana Aranya in Chennai, is expected to launch in Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "Aaranya GDV of about ₹1,800 crore and Tattvam sales potential of about ₹1,000 crore are from T3. The ECR parcel's ₹1,100 crore is the sales potential of a project held by a 50:50 joint venture. None of these has generated revenue yet.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management expects Aaranya and Tattvam to contribute only some revenue in FY31, and projects launched in FY28 to deliver around FY32. Little of this can be recognised as sales within three years, even though bookings may start in FY27.",
+    "earnings_effect": "Higher land, construction cost and sale prices. Margins are similar to slightly better (management says 'maybe 2 to 3 percentage points extra'), giving a larger absolute profit per acre.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have created two senior living products. One is Active Senior Living, the other is Sophisticated Senior Living."
+     },
+     {
+      "doc": "T1",
+      "quote": "The first new project, Ashiana Aranya in Chennai, is expected to launch in Q4 FY27."
+     },
+     {
+      "doc": "F079",
+      "quote": "The land is acquired for the construction and development of Sophisticated Senior Living project and has saleable area of 9 lakhs sq. ft. (approx.) with sales potential of INR 1,100 crores (approx.)."
+     }
+    ],
+    "watch": "Demand at these higher price points is untested, Aaranya still had some approvals pending, and Chennai approvals have historically taken longer than planned."
+   },
+   {
+    "name": "Mumbai-Pune (MMR) senior-living cluster",
+    "kind": "geography",
+    "what": "Ashiana has moved beyond its single Talegaon senior-living project (Amodh) into a multi-project cluster serving Mumbai and Pune buyers, at three price tiers. In FY26–FY27 it:\n- signed for land at Panvel (Tattvam).\n- bought 8.83 acres at Wavarle near Karjat.\n- bought 28.55 acres at Vadgaon, its largest-ever senior-living land deal.\nThe three deals together carry about ₹3,500 crore of GDV.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land deals signed between February and April 2026; Tattvam launch targeted Q4 FY27, Wavarle and Vadgaon in FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect to sell about 2 lakh square foot a year (Vadgaon)",
+     "market": null
+    },
+    "numbers_note": "Vadgaon's sales potential is ₹1,800 crore over about 20 lakh sq ft. The landlord took NCDs worth ₹43.25 crore and a 6% revenue share. Combined GDV of about ₹3,500 crore is from T3.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Vadgaon is planned as a roughly 10-year project selling about 2 lakh sq ft a year. Projects launched in FY28 are expected to deliver around FY32, so recognised revenue within three years is small.",
+    "earnings_effect": "Management guides to 35–40% gross margins and 30–35% project-level margins on these parcels.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we have done three transactions, right, between Panvel, Vadgaon, and Wavarle in the last, let's say, three months, and those projects put together have a Rs. 3500 crore GDV basis."
+     },
+     {
+      "doc": "F036",
+      "quote": "This is the largest ever land deal by the company for development of a Senior Living project."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, and we expect to sell about 2 lakh square foot a year."
+     }
+    ],
+    "watch": "Three simultaneous launches in one region could test absorption, and the Vadgaon project has a long payback."
+   },
+   {
+    "name": "Entry into Bengaluru (senior living)",
+    "kind": "geography",
+    "what": "In December 2026, after about two years of waiting on landowner conditions, Ashiana signed a development agreement (area-sharing basis) for a 12.475-acre senior-living project on Kanakapura Road. This is its first project in Bengaluru. Its share of GDV is about ₹1,000 crore.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU November 2024; definitive agreement after conditions precedent were fulfilled (F082, filed 2026-12-10).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Either late next financial year or H1 of FY29 (launch)",
+     "market": null
+    },
+    "numbers_note": "₹1,000 crore is the GDV attributable to Ashiana's share of the area.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Launch is expected late FY28 or H1 FY29, and deliveries usually come about three years after launch. Revenue within three years should therefore be negligible against ₹1,368 crore of sales.",
+    "earnings_effect": "Management expects first-project margins in a new market to be lower than later projects, though it aims for premium pricing.",
+    "evidence": [
+     {
+      "doc": "F082",
+      "quote": "Accordingly, the Company is entering into Bengaluru market with plans to launch a Senior Living project spread across 12.475 acres at Hosakote Village, Harohalli Taluk, Kanakpura Road, Bengaluru (Karnataka) through a Development Agreement (on Area Sharing basis)."
+     },
+     {
+      "doc": "T1",
+      "quote": "Either late next financial year or H1 of FY29."
+     },
+     {
+      "doc": "T4",
+      "quote": "That said, experience tell me the first project's margins are always much lower than the second project's in any market we have been in."
+     }
+    ],
+    "watch": "It is a new city with no local brand history, and the company itself expects cost surprises on first projects."
+   },
+   {
+    "name": "Kid-Centric Homes in Gurugram (Amarah, Aaroham)",
+    "kind": "product",
+    "what": "Kid-Centric Homes are housing projects designed around children's development. Earlier versions in Jaipur and Bhiwadi were retrofits. The first project built from scratch as Kid-Centric (Amarah Phase 1, Gurugram) was handed over in Q2 FY27. The more premium Aaroham sold ₹833 crore at launch in Q4 FY26. Kid-Centric Homes are now the largest part of the ongoing portfolio by value (about 43%, ₹3,406 crore). Together with Anmol Phase 3, they drove most of Q2 FY27 revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Concept existed earlier; first ground-up project handed over in Q2 FY27; Aaroham launched February 2026.",
+    "numbers": {
+     "revenue_cr": 532,
+     "revenue_period": "Q2 FY27 (Anmol Phase 3 and Amarah Phase 1 handovers, both Kid-Centric projects)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "T2 states the two projects totalled about ₹532 crore of revenue recognised from mid-July 2026. Ongoing Kid-Centric projects total ₹3,406.04 crore in value, of which ₹2,822.43 crore is already booked (P1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Amarah Phases 2–5 (about ₹2,185 crore of value) are scheduled for delivery FY27–FY30, and Aaroham Phases 1–2 (₹1,221 crore) in FY30–FY31. Against ₹1,368 crore of trailing sales and ~₹2,000 crore of indicated FY27 revenue, that is well over a quarter of sales.",
+    "earnings_effect": "Anmol and Amarah Phase 1 are low-margin, with gross margin blended in the mid-20s, and dragged Q2 margin down to 10%. Management says Amarah Phase 3 onwards has substantially better margins, so margins should improve in H2 FY27 and FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But those were, let's say, more retrofits to existing projects, the first actually Kid-Centric Homes from scratch just got handed over, which is Amarah phase one in Gurugram, which is the first handover, which is now."
+     },
+     {
+      "doc": "P2",
+      "quote": "Higher Booking in Q4 FY26 primarily driven by launch of Ashiana Aaroham Phase 1 & 2, Gururam (value of area sold at launch INR 833 Cr)."
+     },
+     {
+      "doc": "T1",
+      "quote": "We were able to increase prices in Ashiana Aaroham in the last seven, eight months in Gurugram, even though Gurugram market has not remained as strong in the last seven, eight months as it was before."
+     }
+    ],
+    "watch": "The business is concentrated in one city where management sees signs of oversupply and construction bans, and the concept's pricing premium is described as still a work in progress."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-09",
+    "what": "Launch bookings (homebuyer sales, not a contract) of 242 units at Ashiana Aaroham Phase 1 and 2, Gurugram",
+    "customer": null,
+    "value_cr": 767.23,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "we have converted Expression of Interest (EOI) of 242 units into booking (comprising of 5.03 Lakhs sq. ft. area, approx., with sale value of INR 767.23 crores)"
+   },
+   {
+    "date": "2026-07-20",
+    "what": "Launch bookings (homebuyer sales) of 224 units at Ashiana OMA, Jaipur",
+    "customer": null,
+    "value_cr": 372.45,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "we have converted 224 units into booking (comprising of 4.80 Lakhs sq. ft. area approx. with sale value of INR 372.45 crores)"
+   },
+   {
+    "date": "2025-12-16",
+    "what": "Launch bookings (homebuyer sales) of 92 units at Ashiana Amaya, Jamshedpur",
+    "customer": null,
+    "value_cr": 145.34,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "we have converted 92 units into booking (comprising of 1.98 Lakhs sq. ft. area, approx., with sale value of INR 145.34 crores)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 6458.32,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "From Ongoing Projects, Revenue of Rs. 7,967.99 Crores already locked in over next 3-5 years from the sale of units and unsold value of Rs. 1,509.68 Crores would contribute to revenue as and when"
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-26",
+    "kind": "joint_venture",
+    "with": "Kairav Developers Ltd (50:50 JV with Arihant Foundations & Housing)",
+    "what": "The JV bought 9.57 acres off East Coast Road, Chennai, for a Sophisticated Senior Living project",
+    "opens": "A higher-priced senior-living product in Chennai",
+    "value_cr": 1100,
+    "doc": "F079",
+    "quote": "The land is acquired for the construction and development of Sophisticated Senior Living project and has saleable area of 9 lakhs sq. ft. (approx.) with sales potential of INR 1,100 crores (approx.)."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "partnership",
+    "with": "Bengaluru-based landowners",
+    "what": "Development agreement (area sharing) for a 12.475-acre senior-living project on Kanakapura Road",
+    "opens": "Entry into the Bengaluru market",
+    "value_cr": 1000,
+    "doc": "F082",
+    "quote": "Accordingly, the Company is entering into Bengaluru market with plans to launch a Senior Living project spread across 12.475 acres at Hosakote Village, Harohalli Taluk, Kanakpura Road, Bengaluru (Karnataka) through a Development Agreement (on Area Sharing basis)."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "Landowner (not named)",
+    "what": "Joint development agreement for a 7.25 lakh sq ft senior-living project in Sector 78, Gurugram",
+    "opens": "Senior living inside Gurugram city",
+    "value_cr": 1300,
+    "doc": "F067",
+    "quote": "the Company has entered into a Joint Development Agreement for the development of a Senior Living project on a piece of land admeasuring 4.4125 acres (approx.) located at sector 78 Gurugram (Haryana)."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "partnership",
+    "with": "A Rajasthan-based LLP (landowner)",
+    "what": "Revenue-sharing development agreement for a 16 lakh sq ft group housing project in Jaipur",
+    "opens": "More inventory in its existing Jaipur housing market",
+    "value_cr": 1200,
+    "doc": "F081",
+    "quote": "This is to inform you that the Company has entered into a Development Agreement (on Revenue Sharing basis) to develop a group housing project on land admeasuring 54,715 sq. mtrs., situated at Village Narsinghpura, Tehsil Sanganer, District Jaipur, Rajasthan."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "acquisition",
+    "with": "Landowners at Vadgaon, Maval (they took NCDs and a 6% revenue share)",
+    "what": "Outright purchase of 28.55 acres for a 20 lakh sq ft senior-living project",
+    "opens": "The largest senior-living project in the Mumbai-Pune cluster",
+    "value_cr": 1800,
+    "doc": "F036",
+    "quote": "This is the largest ever land deal by the company for development of a Senior Living project."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Land parcel at Panvel (earlier lease with Caroa Properties LLP replaced)",
+    "what": "Agreement to sell for 6.02 acres plus perpetual lease for 1.03 acres, for a senior-living project (T3 gives about ₹1,000 crore sales potential)",
+    "opens": "The top-end senior-living tier in MMR",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "On the 6.02 acres land the company plans to develop a Senior Living project with an FSI potential of 7,00,000 sq. ft."
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "acquisition",
+    "with": "Various sellers at Wavarle, Raigad",
+    "what": "Outright purchase of 8.83 acres for a 4.5 lakh sq ft senior-living project (T3 gives about ₹450 crore sales potential)",
+    "opens": "The mid-tier senior-living project in MMR",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "the Company has acquired a piece of land admeasuring 8.83 acres (approx.) on outright purchase basis from various sellers at village Wavarle, Taluk Khalapur, District Raigad (Maharashtra)."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Epoch Elder Care",
+    "what": "Management-fee contract to run the Bhiwadi care home (assisted living) as a pilot; Ashiana keeps the profit-and-loss risk",
+    "opens": "A more medicalised assisted-care offering without using management bandwidth",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "This is first one is a pilot. If it goes well, we'll probably end up giving more of these facilities to Epoch to manage."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's ageing, more financially independent senior population is driving structural demand for senior living, with limited organised supply",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "aging in India and increasing financially independent seniors in India is a fact and given."
+   },
+   {
+    "condition": "Residential demand softened in early FY27 amid global uncertainty",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Residential demand across key markets softened somewhat during the quarter, weighed down by global economic uncertainties and a cautious wait-and-watch approach among some homebuyers."
+   },
+   {
+    "condition": "Signs of oversupply in Gurugram and Pune, its two largest regular-housing markets",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Signs of some oversupply in Gurugram and Pune are visible."
+   },
+   {
+    "condition": "More frequent pollution-related construction bans in NCR could delay deliveries and therefore revenue",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because I think NCR will see more ban on construction than previous, given at least the preemptive intent that we have seen in this year."
+   },
+   {
+    "condition": "Construction cost inflation of 8–10% expected for FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "I think we are expecting about 8-10% increase in construction costs in this financial year, on a year-on-year basis, as of now, given the information we have"
+   }
+  ],
+  "summary": "The main new development at Ashiana is that senior living is being turned into its core growth engine.\n\n- **Size today:** Senior-living bookings rose from ₹154 crore in FY23 to ₹570 crore in FY26, with ₹310 crore in H1 FY27, and signed GDV now exceeds ₹9,000 crore.\n- **Where it is going:** The company is opening Bengaluru, building a Mumbai-Pune cluster (about ₹3,500 crore of GDV) and adding senior living in Gurugram. It has also created a higher-priced 'Sophisticated Senior Living' product, starting with Chennai's Aaranya in Q4 FY27.\n- **Revenue so far:** Because revenue is recognised only on delivery, ongoing senior-living projects (₹1,775 crore value) could make up roughly 10–25% of sales over the next three years. Most new land only reaches revenue around FY31–FY32.\n- **Kid-Centric Homes:** This concept is already significant. It is 43% of the ongoing portfolio and drove most of the Q2 FY27 revenue jump to ₹576 crore, but it is concentrated in Gurugram.\n- **Earnings:** Management says senior living earns about 5 percentage points higher gross margin than regular housing. It expects margins to improve as low-margin Gurugram projects roll off, guiding to over ₹250 crore PAT in FY27 and about ₹500 crore in FY30.\n- **What changed:** In the latest call (T1), management said part of its earlier ₹2,000 crore cumulative PAT goal is slipping into FY31.\n- **Still unproven:** Execution of many new-city launches, first-project margins in new markets, and pricing for the higher-end product.",
+  "nothing_new_because": null
+ }
+}

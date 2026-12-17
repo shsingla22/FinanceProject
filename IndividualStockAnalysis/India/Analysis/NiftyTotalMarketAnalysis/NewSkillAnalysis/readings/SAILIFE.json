@@ -1,0 +1,724 @@
+{
+ "symbol": "SAILIFE",
+ "stamp": "a75fd25e35f766694ed90d3fdc846dd7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:27",
+ "usage": {
+  "input": 70210,
+  "output": 13595,
+  "seconds": 107
+ },
+ "cost_usd": 0.55274,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2371.0,
+   "sales_prev_ttm_cr": 2053.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 659.0,
+   "sales_growth_latest_quarter": 0.22718808193668538,
+   "opm_pct": 28.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 257
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856184",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738766",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633474",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533668",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443726",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849202",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730888",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Recruitment Drive for 200 Scientists to Support Demand for Discovery & CMC Services.\".",
+    "doc_id": "106436515",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Action(s) initiated or orders passed — an Order dated 12th November 2025 passed by the Assistant Commissioner, Central Tax, Division-II (Pimpri), Pune-I Commissionerate u/s 74 of the CGST Act, 2017.",
+    "doc_id": "106442018",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Action(s) initiated or orders passed — Intimation for receipt of an Order dated 19th November 2025 issued by the Joint Commissioner of Commercial Taxes (Appeals), Kalaburagi u/s 107 (11) of the Karnataka Goods and Services Tax Act, 2017 and the Central Goods and Services Tax Act, 2017",
+    "doc_id": "106450855",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Action(s) initiated or orders passed — An order dated 06th December 2025 has been passed by the Joint Commissioner of Commercial Taxes (Appeals), Kalaburagi under Section 107(11) of the Karnataka Goods and Services Tax Act, 2017.",
+    "doc_id": "106463141",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) initiated or orders passed — An Order dated 09th December 2025 was passed by the Deputy Commissioner of Commercial Taxes (Audit), Bidar, DGSTO Kalaburagi u/s 73(9) of the Integrated Goods and Services Tax Act, 2017.",
+    "doc_id": "106466198",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — release of Sustainability Report for FY 2024 25.\".",
+    "doc_id": "106472246",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — receipt of an Order dated 30th December, 2025, passed by the Additional Commissioner, Ranga Reddy GST Commissionerate, Hyderabad u/s 74 of the Central Goods and Services Tax Act, 2017",
+    "doc_id": "106483696",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Intimation of receipt of letter from BSE dated 06 January 2026 and NSE dated 07 January 2026",
+    "doc_id": "106490510",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Strategic Collaboration Between Mabtech and Sai Life Sciences to Advance Immunology Research with EYRA Platform at Sai Boston Site.",
+    "doc_id": "106509602",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Sai Life Sciences Limited has submitted to the Exchange, the unaudited financial results (Standalone and Consolidated) for the period ended December 31, 2025.",
+    "doc_id": "106522520",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — Press release for the Un-audited Financial Results for the quarter and nine months ended on 31 December 2025.\".",
+    "doc_id": "106522691",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Action(s) initiated or orders passed — an order dated 18th March 2026 passed by the Deputy Commissioner of Income Tax (International Taxation) Hyderabad u/s 201 (1) of the Income Tax Act, 1961.",
+    "doc_id": "106562992",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — appointment of Dr. John Pavey, Head Global PR&D as a Senior Management Personnel ( SMP ) of the Company, effective 1 April 2026 and retirement of Dr. Dean David Edney, with effect from the close of business hours on 31 March 2026.",
+    "doc_id": "106575044",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Action(s) initiated or orders passed — Intimation of an Order dated 29th April 2026 issued by the Joint Commissioner of Commercial Taxes (Appeals), Kalaburagi u/s 107 (11) of the Central Goods and Services Tax Act, 2017 and the Karnataka Goods and Services Tax Act, 2017.",
+    "doc_id": "106604944",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Achievement of 100% Renewable Power at Bidar Campus of theCompany\".",
+    "doc_id": "106616963",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Sai Life Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623720",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press release for the Financial Results for the quarter and year ended 31 March, 2026.\".",
+    "doc_id": "106623762",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Disclosure of Key Performance Indicators under SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018'.",
+    "doc_id": "106623847",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Sai Life Sciences Limited has submitted to the Exchange, the unaudited financial results (Standalone and Consolidated) for the period ended Jun 30, 2026.",
+    "doc_id": "106730014",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press release for the Un-audited Financial Results for the quarter ended on 30 June 2026\".",
+    "doc_id": "106730099",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Information relating to 27th Annual General Meeting (AGM) and Cut-off date for e-voting.'.",
+    "doc_id": "106754088",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Web Link Letters to Shareholders'.",
+    "doc_id": "106756318",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Sai Life Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849035",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106849040",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on Financial Results \".",
+    "doc_id": "106849200",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Environment Social Governance (ESG) Rating By NSE Sustainability Rating",
+    "doc_id": "106875215",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106875453",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Disclosure of material issue — Sai Life Sciences Limited has informed regarding Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+    "doc_id": "106884921",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of Order from the Deputy Commissioner of Goods and Services Tax (GST), Telangana",
+    "doc_id": "106884923",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sai Life Sciences is a contract research, development and manufacturing organisation (CRDMO). It does drug discovery research, process development and commercial manufacturing of small-molecule active ingredients for global pharmaceutical and biotech innovators. It serves 300+ clients, including 19 of the top 25 global pharma companies, from sites in Hyderabad, Bidar (700 KL of manufacturing), Boston and Manchester. In H1 FY27 the CDMO (development and manufacturing) business was 62% of revenue and the CRO (discovery) business was 38%; Q2 FY27 revenue was ₹659 crore, up 23% year-on-year, at a 28% EBITDA margin.",
+  "new": [
+   {
+    "name": "End-to-end integrated strategic engagements with large pharma",
+    "kind": "customer_class",
+    "what": "The company is moving existing large-pharma customers from buying one or two services to strategic engagements that span discovery, development and commercial manufacturing. The first such engagement grew out of a dedicated FTE (full-time-equivalent team) development contract with a top-tier pharma company and started operating in Q2 FY27; the presentation says it is expected to be fully functional in Q3. A second large-pharma relationship was converted in Q2 FY27, and talks are under way with a few more. Management says these engagements should give a more predictable long-term pipeline and spread revenue across many products within one customer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FTE model began about 15 months before August 2026; first end-to-end engagement announced on the Q1 FY27 call (August 2026); second converted in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We don't give any guidance in that count. We've never done and never will.",
+     "market": "almost every large pharma is thinking about how do you become strategic with a few, maybe one or two companies in India (management's description, no figure)"
+    },
+    "numbers_note": "No revenue, contract value or wallet-share figure is given for either engagement.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give revenue visibility or wallet share for these engagements. The documents give no figure against which to size them relative to the ₹2,371 crore trailing sales.",
+    "earnings_effect": "Not stated in margin terms. The CFO says integrated work lowers concentration per product and per service within a customer.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the last investor call, we had announced our first end-to-end integrated collaboration with a top-tier market-cap pharma company. We have since commenced operations with this customer."
+     },
+     {
+      "doc": "T1",
+      "quote": "Building on this success this quarter, we have converted another large pharma relationship into a similar strategic engagement."
+     },
+     {
+      "doc": "T2",
+      "quote": "One such collaboration with a top-tier market-cap pharma company, which began at a smaller scale, has now expanded into a sizable dedicated FTE contract."
+     }
+    ],
+    "watch": "Management said such negotiations move slowly and 'may or may not mature', and it gave no timeline for when the second engagement becomes functional."
+   },
+   {
+    "name": "Integrated discovery programmes for large pharma",
+    "kind": "customer_class",
+    "what": "Integrated discovery means chemistry delivered together with biology and DMPK (drug metabolism and pharmacokinetics) work. It already serves about 65% of discovery customers, mostly biotechs, and the company has now started taking the model to large pharma. Two large-pharma integrated discovery programmes started in Q2 FY27. This met the Q1 aim of converting at least two this year. Pharma has driven CRO growth over the last 10 to 15 months, and CRO revenue grew 28% in Q2.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27 (quarter ended September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "hope to transition at least two large pharmaceutical customers to integrated models this year",
+     "market": null
+    },
+    "numbers_note": "Management describes the programmes as 'currently small' and gives no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for these programmes. Management only says the model 'has the potential of becoming a significant lever for future growth'.",
+    "earnings_effect": "Not stated; the company has invested in automation to support it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we successfully started integrated discovery programs with two large pharma customers, building on the efforts I outlined during our last investor call."
+     },
+     {
+      "doc": "T1",
+      "quote": "These programmes are currently small but are a validation of our belief in this model, which has the potential of becoming a significant lever for future growth."
+     }
+    ],
+    "watch": "The programmes are small today, and their scale-up depends on large-pharma budgets and execution that is not yet shown in the numbers."
+   },
+   {
+    "name": "Peptide platform from discovery to commercial manufacturing",
+    "kind": "business_line",
+    "what": "The company is building a peptide business beyond GLP-1s, covering macrocyclic peptides, peptide-drug conjugates and radiochemistry. Its first dedicated peptide development lab, built for a top-tier pharma company, has been commissioned. Further development labs and a pilot GMP facility for clinical supplies are under construction. A commercial peptide manufacturing plant is planned at a new greenfield site near Hyderabad, expected to be operational in 2028. Today the company has no peptide manufacturing capacity, and the work is at discovery or early process-development scale.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First peptide development lab came online in mid-2026; commercial plant targeted for 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "commercial capacity is coming online 2028",
+     "market": null
+    },
+    "numbers_note": "₹300 crore is an upper bound: the CFO said total peptide spend by 2028 is 'probably going to be less than INR300 crores'. An analyst put new modalities as a whole at 4% to 5% of revenue, and management did not dispute it; no peptide-specific revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Up to ₹300 crore of peptide capex is stated, but no revenue target or plant capacity is given. New modalities in total are about 4% to 5% of sales today, which gives no basis to size peptides three years out.",
+    "earnings_effect": "Investment phase. Management did not state margins; it says it is targeting the 'sustainable opportunity' with newer manufacturing technology rather than current GLP-1 capacity.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In addition, we plan to break ground for a peptide manufacturing facility at our new greenfield site near Hyderabad, which is expected to be operational in 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Rahul, on the first peptide development lab has been commissioned."
+     },
+     {
+      "doc": "T2",
+      "quote": "Dhaval, it's probably going to be less than INR300 crores."
+     }
+    ],
+    "watch": "The company has no peptide manufacturing today, and the commercial plant is about two years away on a site where ground has not yet been broken."
+   },
+   {
+    "name": "ADC / XDC bioconjugation capabilities",
+    "kind": "technology",
+    "what": "The company is building an XDC Centre of Excellence for payloads, linkers and conjugation across antibodies, peptides, PROTACs and oligonucleotides. It is also upgrading to Class 6 containment so it can support antibody-drug conjugate (ADC) work end to end. The discovery labs are running, the development (CMC) labs are coming online this year, and a pilot-scale space is being built. Larger steps are still being evaluated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discovery-side ADC work already running; XDC centre described as 'close to opening' in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No ADC-specific revenue or capex is given; it sits inside the 4% to 5% new-modality revenue an analyst cited.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target is stated for ADC/XDC work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are close to opening our XDC Center of Excellence, which will support both discovery and development teams in the synthesis of payloads, linkers, and conjugation across antibodies, peptides, PROTACs, and oligonucleotides"
+     },
+     {
+      "doc": "T1",
+      "quote": "The discovery ones are already up. The CMC ones are almost coming online this year and then we are figuring out the next step with respect to taking larger steps on ADC side."
+     }
+    ],
+    "watch": "Plans for clinical conjugation and fill-finish are still only being evaluated, with no commercial-scale commitment."
+   },
+   {
+    "name": "Clinical formulation / drug product (oral solids, Phase 1-2)",
+    "kind": "business_line",
+    "what": "The company is entering early-clinical formulation: oral solid drug products for Phase 1 and Phase 2 supplies. This lets it supply both the active ingredient and the finished dose to customers it already serves. Management said in August 2026 that the unit was about six months from being operationally ready and that several large-pharma partners have shown significant interest. Commercial-scale drug product is not planned.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced on the Q1 FY27 call (August 2026); readiness expected within FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will bring a formulation capacity into operation this year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or capex figure is given, and the business is limited to clinical-phase supplies.",
+    "earnings_effect": "Not stated. An analyst noted that oral solid formulation is typically lower-margin; management replied that it only works alongside existing development relationships.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Formulation is another area we are entering. While we are still about six months away from being operationally ready, we are seeing significant interest from our pharma partners."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, we're only talking about clinical up to phase 2 supplies. We're not talking about commercial supply at this point."
+     }
+    ],
+    "watch": "The unit is not yet operational and is limited to small clinical quantities, so its revenue contribution is unproven."
+   },
+   {
+    "name": "Bidar manufacturing expansion (2 x 225 KL production blocks)",
+    "kind": "capacity",
+    "what": "The company is adding two production blocks of about 225 KL each to its 700 KL Bidar site. The first block (PB#14) began commercial operations on 1 December 2026 and is expected to add revenue in FY27. The second block has been pushed from Q4 FY27 to early Q3 FY28 because other capabilities needed by large-pharma customers were prioritised. In August the CFO had confirmed 1,150 KL by FY27, so that target has now slipped. FY27 capex guidance for the whole company is ₹1,100 to 1,300 crore, of which ₹621 crore was spent in H1.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First block commenced commercial operations on 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to be revenue accretive in the current year",
+     "market": null
+    },
+    "numbers_note": "The ₹1,100-1,300 crore FY27 capex covers all projects, not only Bidar, so no Bidar-specific capex is entered. The two blocks would lift Bidar from 700 KL to about 1,150 KL (about 64% more), but no revenue per KL is given. Q2 capacity utilisation was 67%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the reactor-volume increase (about 450 KL on 700 KL) but no revenue that the new blocks can generate. Management says the delayed block will not affect its FY28 revenue commitments.",
+    "earnings_effect": "Depreciation is rising (₹48 crore in Q2 FY27 against ₹40 crore a year earlier), and current borrowings rose from ₹75 crore in March 2026 to ₹418 crore in September 2026 as capex is funded. Management keeps its 28% to 30% EBITDA range.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "the Company has successfully commenced commercial operation of the additional production block (PB#14) at its facility in Bidar, Karnataka, India (“Unit IV Bidar Facility”) on Tuesday, 01 December 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "As a result, the commissioning of the additional capacity of 225 KL is now expected to be available by early Q3 of fiscal '28, compared with our earlier timelines."
+     }
+    ],
+    "watch": "Management says it has no complete customer commitment on any plant, so ramp-up and utilisation of the new blocks are unproven."
+   },
+   {
+    "name": "New greenfield multi-modality manufacturing site in Telangana (Choutuppal)",
+    "kind": "capacity",
+    "what": "The company has acquired land for a new greenfield site and started design work, and expects to break ground in Q4 FY27 (around January-February 2027). The site is to host several modalities, including the commercial peptide plant and capacity for early- to mid-stage development deliveries. The land parcel is larger than the Bidar site.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired (2024-present period); design work commenced by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we currently expect to break ground in Q4 of fiscal '27",
+     "market": null
+    },
+    "numbers_note": "No capacity or capex figure is given beyond the under-₹300 crore peptide spend.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it is 'very difficult to put one number' on the site's capacity, and no revenue is given.",
+    "earnings_effect": "Investment phase; management indicates a strong capex cycle for the next couple of years, funded through leverage and, if needed, raising money from the market.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also commenced the design work on our new manufacturing site in Telangana. The planning and design process is progressing, and we currently expect to break ground in Q4 of fiscal '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "The land parcel is bigger than our current site in Bidar, so it can be up even a capacity higher than what we have here, but we will have multimodalities there."
+     }
+    ],
+    "watch": "Ground has not been broken and the master plan is not final, so timing, cost and funding are all unproven."
+   },
+   {
+    "name": "New discovery R&D capacity at Genome Valley",
+    "kind": "capacity",
+    "what": "A new 100,000 sq. ft. R&D facility at Genome Valley, Hyderabad came on stream in Q1 FY27 and was sold out almost immediately. Management had expected it to take a year to a year and a half to fill. More CRO capacity is already being added. CRO revenue grew 28% year-on-year in Q2 FY27, and CRO was 38% of H1 revenue.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 38,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share and growth figures are for the whole CRO business (H1 FY27 share; Q2 FY27 growth), not for the new facility alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the new facility. Headcount was about 4,400 at end-September 2026.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "That facility has come on stream in Q1, and that facility is actually sold out at this point in time."
+     },
+     {
+      "doc": "P2",
+      "quote": "Operationalized a new 100,000 sq. ft. R&D facility at Genome Valley, Hyderabad"
+     }
+    ],
+    "watch": "Discovery demand depends on biotech funding and pharma budgets, which management describes as cyclical."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Converted a second large-pharma relationship into an end-to-end integrated strategic engagement",
+    "customer": "Unnamed large pharma company (an existing customer)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Building on this success this quarter, we have converted another large pharma relationship into a similar strategic engagement."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "A dedicated FTE contract with a top-tier pharma company expanded into an end-to-end collaboration from discovery to commercial; operations commenced in Q2 FY27",
+    "customer": "Unnamed top-tier market-cap pharma company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "One such collaboration with a top-tier market-cap pharma company, which began at a smaller scale, has now expanded into a sizable dedicated FTE contract."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "A pilot collaboration converted into a long-term, high-volume discovery chemistry partnership",
+    "customer": "Unnamed large pharmaceutical company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During the quarter, we successfully converted a pilot collaboration with a large pharmaceutical company into a long-term, high-volume discovery chemistry partnership."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Integrated discovery programmes started with two large pharma customers",
+    "customer": "Two unnamed large pharma customers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During the quarter, we successfully started integrated discovery programs with two large pharma customers, building on the efforts I outlined during our last investor call."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Commercial production started for three of the four molecules added to the pipeline in the previous year",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Production commenced for 3 of the 4 molecules added to the pipeline last year"
+   },
+   {
+    "date": "2026-11-06",
+    "what": "One molecule added to the late-phase pipeline and one moved from late-phase to commercial",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Over the quarter, we added one molecule to our late-phase pipeline, while one molecule moved from late-phase to commercial."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-28",
+    "kind": "partnership",
+    "with": "Mabtech",
+    "what": "Sai's Boston lab becomes a co-marketed US execution and demonstration hub for Mabtech's EYRA immunology assay platform",
+    "opens": "Advanced immunology assay services (multiplex cytokine and phenotyping) for biopharma clients in the US",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "this is to inform you that the Company has announced a strategic collaboration that establishes Sai’s Boston laboratory as a co-marketed US execution and demonstration hub for the Mabtech EYRA™ platform."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Pharma companies are diversifying supply chains away from China and seeking strategic partners in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Almost every company at some level is now saying we need a China independent or a broader supply chain."
+   },
+   {
+    "condition": "Proposed US rules under the COINS Act and proposed Chinese export controls on biomedicine technology",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the U.S., the proposed rules under the COINS Act seek to introduce additional restrictions on certain U.S. investments involving Chinese biotechnology companies."
+   },
+   {
+    "condition": "The Middle East situation is raising costs of certain solvents and chemicals; the company is seeking recovery from customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The ongoing situation in the Middle East is also having some impact on the cost of certain chemicals and solvents."
+   },
+   {
+    "condition": "Early signs of a revival in biotech funding and enquiries, including for peptides",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We also witnessed an uptick in enquiries from Biotech customers, that points to a revival in the biotech sector."
+   },
+   {
+    "condition": "AI in drug discovery and process development, seen by management as increasing molecule volumes rather than cutting outsourcing budgets",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I see AI as a net positive for India, and also because given the fact that the better quality tools are available for us for process optimization, process development, that could effectively makes more competitive."
+   }
+  ],
+  "summary": "The main new development is a shift in how Sai works with large pharma. One integrated discovery-to-commercial engagement is operating, a second was converted in Q2 FY27, and two large-pharma integrated discovery programmes have started, though management calls them small and gives no revenue or wallet-share figures. Alongside this, the company is building newer modalities: peptides (a development lab is running and a commercial plant is targeted for 2028 at under ₹300 crore of spend), ADC/XDC conjugation, and a new clinical oral-solid formulation unit. Together with other new modalities, these make up only about 4% to 5% of revenue today, as an analyst stated without objection from management. Capacity is the most concrete change: a roughly 225 KL block at Bidar began commercial operations on 1 December 2026 within an FY27 capex plan of ₹1,100 to 1,300 crore, but the second 225 KL block slipped from Q4 FY27 to early Q3 FY28, and the greenfield Telangana site has not yet broken ground. None of the new items can be sized against trailing sales of ₹2,371 crore from the documents. Management only reaffirms 15% to 20% long-term revenue growth and a 28% to 30% EBITDA margin; H1 FY27 grew 17% at 28%. The heavy investment phase is lifting depreciation and borrowings (current borrowings ₹418 crore at September 2026, against ₹75 crore in March), and whether the new engagements and modalities scale into revenue is still unproven.",
+  "nothing_new_because": null
+ }
+}

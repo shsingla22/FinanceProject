@@ -1,0 +1,615 @@
+{
+ "symbol": "SKFINDIA",
+ "stamp": "3048991e85f4dc8ce3de0f018ee74a72",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:09",
+ "usage": {
+  "input": 99675,
+  "output": 7816,
+  "seconds": 62
+ },
+ "cost_usd": 0.5550200000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2356.0,
+   "sales_prev_ttm_cr": 5061.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 596.0,
+   "sales_growth_latest_quarter": -0.5446906035141329,
+   "opm_pct": 10.0,
+   "industry": "Abrasives & Bearings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 675
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851523",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752161",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751087",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641763",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845342",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746573",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated November 7, 2025 we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. November 14",
+    "doc_id": "106445673",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Press Release — In compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the copy of Press Release in connection with Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half year ended 30th September 2025.",
+    "doc_id": "106446386",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Demerger — the communication for the attention of the shareholders of the Company for apportionment of cost of acquisition of equity shares of the Company and SKF India (Industrial) Limited pursuant to the Scheme.",
+    "doc_id": "106452100",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — Compliance Letter w.r.t. Observation Letter dated March 28, 2025 issued by National Stock Exchange of India Limited ( NSE ) in the matter of Scheme of Arrangement between SKF India Limited ( SKF India or Demerged Company or Company ) and SKF India (Industrial) Limited ( SKF Industrial or Resulting Company ) and their respective shareholders and creditors ( Scheme ).Please find attached the Complia",
+    "doc_id": "106457093",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475611",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates- Disclosure under Regulation 4(1) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( Insider Trading Regulations ) and paragraph 13.2 (a) of the Code of Conduct for Prevention of Insider Trading of SKF India Limited (the Code ); and (ii) Disclosure under Regulation 7(2) of the Insider Trading Regulations. - Aktiebolaget SKF (AB SKF)",
+    "doc_id": "106475614",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates- Disclosure under Regulation 4(1) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( Insider Trading Regulations ) and paragraph 13.2 (a) of the Code of Conduct for Prevention of Insider Trading of SKF India Limited (the Code ); and Disclosure under Regulation 7(2) of the Insider Trading Regulations. -SKF Interim AB",
+    "doc_id": "106475618",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — SKF India Limited has received a report from SKF Interim AB pursuant to Regulation 10(7) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 ( SEBI SAST Regulations ), in relation to the off-market inter-se transfer of 25,992,059 (Twenty Five Million Nine Hundred and Ninety Two Thousand and Fifty Nine) equity shares of the Company from ",
+    "doc_id": "106479204",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106493847",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Change in Management — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III and other applicable provisions of SEBI LODR and the SEBI Master Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024 and company s policy on Determination of materiality of events for disclosure to the stock exchang",
+    "doc_id": "106493861",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Resignation — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III and other applicable provisions of SEBI LODR and the SEBI Master Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024 and company s policy on Determination of materiality of events for disclosure to the stock exchang",
+    "doc_id": "106494869",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Resignation — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III and other applicable provisions of SEBI LODR and the SEBI Master Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024 and company s policy on Determination of materiality of events for disclosure to the stock exchang",
+    "doc_id": "106494908",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Resignation — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III and other applicable provisions of SEBI LODR and the SEBI Master Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024 and company s policy on Determination of materiality of events for disclosure to the stock exchang",
+    "doc_id": "106494932",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — SKF India Limited has informed the Exchange that one of the designated person of the company , has traded in the equity shares of the Company in the month of December and also has executed a contra-trade within the period of 6 months from the date of initial trade, thereby violating the Code of Conduct for Prevention of Insider Trading ( Code ) as adopted by SKF India Limited (the Company ) pursua",
+    "doc_id": "106498265",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR\") including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated 29th January 2026 we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. 05th Febru",
+    "doc_id": "106522423",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Pursuant to the provisions of Section 44AB of the Income Tax Act, 1961, and other applicable provisions, if any, every company is required to appoint Chartered Accountants as Tax Auditors of the Company.Based on the recommendation of the Audit Committee, the Board of Directors, at its meeting held on 05th February 2026, has appointed M/s Samdani & Co, Chartered Accountants (Firm Reg. no. 142734W) ",
+    "doc_id": "106522487",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Pursuant to the Code of Conduct for Prevention of Insider Trading ( Code ) as adopted by SKF India Limited (the Company ), the Company has informed to the exchange vide intimation letter dated 15th January 2026, that one of the Designated Person of our Company, Ms. Prajakta Kad had traded in the equity shares of the Company in the month of December and also had executed a contra-trade within the p",
+    "doc_id": "106524298",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — In compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the copy of Press Release in connection with Unaudited Financial Results (Standalone and Consolidated) for the third quarter and nine months ended 31st December 2025.",
+    "doc_id": "106524494",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Change in Management — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with clause 7 of Para A of Part A of Schedule III, we wish to inform the Exchange that the shareholders vide Postal Ballot dated 17th March 2026 have approved the appointment of Mr. Antonio Molle, Mr. Bastian Thomas and Mr. Magnus Lennart Prick as the Non-Executive, Non-Independ",
+    "doc_id": "106559618",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Intimation regarding change of name of promoter'.",
+    "doc_id": "106567517",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — We wish to inform you that pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with applicable circulars, that Mr. Alagesan Thasari, Head Automotive Business, designated as Senior Management Personnel, has resigned from the said post to pursue career opportunities outside the Company. It is further informed that there is no other material ",
+    "doc_id": "106577371",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Cessation — With reference to our intimation dated 01st April 2026 , we wish to inform you that pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with applicable circulars, Mr. Alagesan Thasari, Head Automotive Business, designated as Senior Management Personnel, has resigned from the said post to pursue career opportunities outside the Company. It ",
+    "doc_id": "106595359",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated 06th May 2026 we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. 13th May 2026 ",
+    "doc_id": "106621646",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Pursuant to Regulation 30 and other applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) read with Schedule III, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors in its meeting held on 13th May 2026 has considered and approved the appointment of Mr. Prahlada GirishK",
+    "doc_id": "106621652",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation — We wish to inform you that the Board of Directors of the Company at its meeting held today i.e. on 13th May 2026 took note of the resignation tendered by Ms. Aashi Arora as Interim Chief Financial Officer (Interim CFO) of SKF India Limited with effect from 14th May 2026, due to conclusion of her interim assignment and change in role in the organization.",
+    "doc_id": "106621654",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Pursuant to Regulation 30 and other applicable provisions of SEBI LODR read with SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated 30th January 2026 and company s policy on Determination of materiality of events for disclosure to the stock exchanges, we wish to inform you that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors in i",
+    "doc_id": "106621686",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — The Board recommend to the members a final dividend of Rs. 40/- per equity share for the financial year ended 31st March 2026 subject to the approval of the Members at the ensuing Annual General Meeting.",
+    "doc_id": "106621707",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106621741",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106623178",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation — We wish to inform you that the Board of Directors of the Company at its meeting held on13th May 2026 took note of the resignation tendered by Ms. Aashi Arora as Interim Chief FinancialOfficer (Interim CFO) of SKF India Limited with effect from 14th May 2026, due to conclusion ofher interim assignment and change in role in the organization.",
+    "doc_id": "106623238",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — In compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the copy of Press Release in connection with Unaudited Financial Results (Standalone and Consolidated) and Audited Financial Statements (Standalone and Consolidated) for the Fourth Quarter and Financial Year ended 31st March 2026.",
+    "doc_id": "106623506",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — Pursuant to Regulation 34(2)(f) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with SEBI Circular SEBI/HO/CFD/CMD-2/P/CIR/2021/562 dated 10th May 2021, we are enclosing herewith Business Responsibility and Sustainability Report (BRSR) for the Financial Year 2025-26 as Annexure-1. The said report also forms part of Annual Report 2025-26 of the Company as Annexure ",
+    "doc_id": "106700464",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated05th August 2026, we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. 12th August",
+    "doc_id": "106740255",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — In compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, please find enclosed herewith the copy of Press Release in connection withUnaudited Financial Results (Standalone and Consolidated) for the First Quarter ended 30th June2026.",
+    "doc_id": "106741050",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — We are enclosing herewith the Business Presentation made by Mr. Shailesh Kumar Sharma,Managing Director of the Company, during the 65th Annual General Meeting held on 14th August2026, marked as Annexure - A.",
+    "doc_id": "106745496",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — We are hereby submitting the video-recording link of the proceedings of 65th Annual General Meeting (AGM) convened on Friday, 14th August 2026 via Video Conferencing at 01:00 PM IST, which is available on the website of the company at below mentioned link: https://www.skf.com/in/investors/skf-india-ltd/shareholder-information",
+    "doc_id": "106746672",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — We are enclosing herewith Transcript of the 65th Annual General Meeting of the company held on 14th August 2026.",
+    "doc_id": "106751087",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated October 27, 2026, we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. November 0",
+    "doc_id": "106842753",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Capacity addition — Approved proposed capacity expansion by addition of new channels at various locations, details provided in attachment.",
+    "doc_id": "106842901",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — In compliance with Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, please find enclosed herewith the copy of Press Release in connection withUnaudited Financial Results (Standalone and Consolidated) for the Second Quarter and Half Yearended 30th September 2026.",
+    "doc_id": "106843181",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — Pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR ) including circulars issued thereunder and other applicable provisions, if any, as amended from time to time, and in continuation to our intimation dated October 27, 2026, we wish to inform you that the Board of Directors of the Company at its meeting held today i.e. November 0",
+    "doc_id": "106865832",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — This is in continuation of the Company's disclosure dated 03rd November 2026 regarding the capacity expansion at the Haridwar Plant.We hereby inform you that the capacity expansion through the installation of the first channel has been successfully completed. The facility was inaugurated, and operations commenced today i.e. on 26th November 2026.",
+    "doc_id": "106871731",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — We would like to inform you that the official website and E-mail address of the company has been changed w.e.f. 30th November 2026. Please refer attached Intimation for the details.",
+    "doc_id": "106874247",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SKF India Limited is now a pure automotive bearing company. The industrial business was demerged with effect from 1 October 2025. It makes driveline and wheel-end bearings at plants in Pune, Bangalore and Haridwar, and sells them to two-wheeler, passenger-vehicle and commercial-vehicle makers, to the vehicle aftermarket, overseas and to SKF Industrial. In Q2 FY27 (sales about ₹564 crore excluding other operating income), sales split into OEMs 66%, vehicle aftermarket 19%, exports 10% and SKF Industrial 5%. Within OEM revenue, management puts two-wheelers at roughly 45-50%, passenger vehicles at about 25-30% and commercial vehicles at 15-20%. The sharp fall shown in the headline sales figures (-54.5% year on year) reflects comparison with the pre-demerger combined entity. On the company's own like-for-like basis, Q2 sales grew 16% year on year.",
+  "new": [
+   {
+    "name": "Hybrid transmission bearings: ceramic bearings and conductive brush rings",
+    "kind": "technology",
+    "what": "A leading Indian passenger-vehicle maker introducing a hybrid transmission chose SKF to develop and supply the complete bearing set locally. The set includes ceramic-ball bearings and conductive (carbon) brush rings, which protect electric motors from current leakage. This is SKF India's entry into this bearing portfolio. It won 100% share in the deep groove ball bearings, tapered roller bearings and carbon brush rings, and 50% in ceramic-ball deep groove ball bearings. The ceramic ball is a purchased part, but the complete bearing is made in India.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Won in Q2 FY27 (July-September 2026); start of production expected around Q2 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "start of production sometime in quarter 2, 2028",
+     "market": "a niche application today, mainly premium SUVs and MPVs, expected to become more competitive as volumes pick up over the next 3 to 4 years"
+    },
+    "numbers_note": "No value is given for the order or for expected revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says volumes are 'quite modest' and production only begins around Q2 2028. Against annualised sales of roughly ₹2,250 crore (H1 FY27 ₹1,115 crore), this is unlikely to be material within three years.",
+    "earnings_effect": "Ceramic bearings carry a price premium over conventional steel-ball bearings. Management expects a marginal increase in value per EV compared with ICE vehicles. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, this particular business will get to start of production sometime in quarter 2, 2028, and we look forward to expanding this business into more wins as well."
+     },
+     {
+      "doc": "P1",
+      "quote": "SKF: Entry into the DHT bearing portfolio, including Carbon Brush and Hybrid DGBB. Secured 100% share in DGBB, TRB & Carbon Brush Rings and 50% in Ceramic ball DGBB."
+     },
+     {
+      "doc": "T1",
+      "quote": "So -- right now, the volumes are quite modest, I would say. Just entering the production in India."
+     }
+    ],
+    "watch": "Revenue does not begin until 2028 and depends on the customer's hybrid volumes and on a ceramic supply chain the company describes as niche."
+   },
+   {
+    "name": "EV bearings: traction-motor and high-speed e-drive bearings",
+    "kind": "product",
+    "what": "The company is building an electric-vehicle bearing portfolio. It includes traction-motor bearings for electric two-wheelers, a patented high-speed deep groove ball bearing rated at about 20,000 RPM, and conductive brush rings. It reports multiple EV development wins and says some EV revenue is already coming in. Much of the Haridwar capex is aimed at two-wheeler traction-motor bearings. Management claims about a 50% share of business in EV two-wheelers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EV wins called out from the Q4 FY26 call (May 2026); full ramp-up expected towards the last quarter of calendar 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "businesses that will come on stream during 2028, more precisely towards the last quarter of the calendar year, 2028",
+     "market": null
+    },
+    "numbers_note": "Management declined to give EV revenue figures. The share of the ₹500 crore capex going to EV bearings is not quantified beyond 'majorly' at Haridwar for two-wheeler traction motors.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for EV bearings. Management said it was 'not relevant' to quote numbers while the businesses are in the development phase.",
+    "earnings_effect": "Management says fewer bearing positions per EV are offset by higher-value bearings, giving a marginal increase in value per vehicle. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "These are the businesses that will come on stream during 2028, more precisely towards the last quarter of the calendar year, 2028."
+     },
+     {
+      "doc": "T2",
+      "quote": "but majorly it is for the traction motors coming for the 2-wheelers."
+     },
+     {
+      "doc": "T4",
+      "quote": "But in 2-wheeler, especially in EV, our share of business is 50% around."
+     }
+    ],
+    "watch": "Management itself says EV adoption has been slower than anticipated, and no revenue has been disclosed."
+   },
+   {
+    "name": "₹500 crore capacity expansion (new channels at Haridwar, Pune and Bangalore)",
+    "kind": "capacity",
+    "what": "Plants are running above 90% loading, so the company is spending about ₹500 crore over FY26-FY28, with close to ₹200 crore in FY27. The first new Haridwar channel began operating on 26 November 2026. Further channels follow in March 2027 and July 2027. The main aim is to replace bearings now traded from SKF Industrial with in-house production, with growth as a secondary aim.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Capex plan stated in May 2026; board approved channel additions 3 November 2026; first channel commissioned 26 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "15% kind of growth or upward of 15% would be reasonable to expect in the next year",
+     "market": null
+    },
+    "numbers_note": "₹500 crore covers FY26-FY28. About ₹200 crore is due in FY27, of which ₹140 crore was disclosed under SEBI capacity-addition rules. In May 2026 management indicated 6-8% revenue CAGR from the capex; in November 2026 it guided to 15%+ growth next year, which includes price increases.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Incremental sales from the new channels are not stated separately. Part of the output replaces existing traded volume rather than adding revenue, and the 15%+ growth guidance also includes price increases.",
+    "earnings_effect": "Positive for margin, as in-house production replaces traded goods bought from SKF Industrial at a transfer-pricing markup. Management says space now rented to SKF Industrial would be more productive used for its own channels.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "The facility was inaugurated, and operations commenced today i.e. on 26th November 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So it is primarily for reducing our dependency on industrial, where we are trading some volume, but it will also be secondary, it's for our growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "But as far as the volume you would see, yes, I think 15% kind of growth or upward of 15% would be reasonable to expect in the next year that we should see."
+     }
+    ],
+    "watch": "Ramp-up timing is still ahead, and much of the new output substitutes for traded sales rather than adding to the top line."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Complete bearing set for a new hybrid transmission, including ceramic bearings and conductive brush rings; production from around Q2 2028",
+    "customer": "Leading Indian passenger vehicle OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "SKF: Entry into the DHT bearing portfolio, including Carbon Brush and Hybrid DGBB. Secured 100% share in DGBB, TRB & Carbon Brush Rings and 50% in Ceramic ball DGBB."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Front and rear wheel-end bearing business for a localisation programme; SKF's first wheel-bearing win with this customer, starting Q4 CY2028",
+    "customer": "Large passenger vehicle manufacturer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And we got this business, which will start from Q4 CY 2028, but the nomination was important to get it now to prepare ourselves."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Demand surge in automotive after GST reforms has pushed plants to over 90% loading",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Since last couple of quarters between October to March, we have seen a very high sales growth following GST reforms."
+   },
+   {
+    "condition": "Steel price inflation and higher supplier pricing squeezed Q2 margins; recovery from customers is lagging",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there is a drop primarily because of the high cost of goods sold contributed by steel price inflation as well as price increase given to suppliers towards value addition component."
+   },
+   {
+    "condition": "CAFE III fuel-efficiency norms for passenger vehicles, then BS-VII for commercial vehicles, are driving demand for low-friction bearings",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, clearly the focus is on the passenger vehicle on the CAFE III. BS7 comes after that in our view as we see in the market."
+   },
+   {
+    "condition": "Hyper-competitive vehicle aftermarket forced discounts; aftermarket sales are declining about 7% year on year but stabilising",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "But on a net sales point of view, it is a little bit down because of the discounts we offered to remain in the market and to beat the competition."
+   },
+   {
+    "condition": "Vehicle production rising across all categories",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Automotive production has also seen an upward trend during last quarter for all the categories."
+   }
+  ],
+  "summary": "Since the October 2025 demerger, SKF India has been a focused automotive bearing maker with annualised sales of roughly ₹2,250 crore, and most of its growth still comes from its existing OEM business. The genuinely new item is a hybrid-transmission win with a leading passenger-vehicle maker. It brings the company into ceramic bearings and conductive brush rings for the first time, but production only starts around Q2 2028 and volumes are described as modest. A broader EV bearing effort, aimed mainly at two-wheeler traction motors, is in development, with ramp-up expected in late 2028 and no revenue disclosed. The ₹500 crore capacity programme (first Haridwar channel running since 26 November 2026) mainly replaces bearings traded from SKF Industrial, which management says will lift margins; it guides to 15%+ growth next year. On margins, the latest call (T1) expects a return to above 15% EBITDA once delayed price increases from customers are billed in the December quarter. The August call had called 17% the normalised level, and the May call guided an 11-12% PBT margin. None of the new items has disclosed revenue or order value, so their size remains unproven.",
+  "nothing_new_because": null
+ }
+}

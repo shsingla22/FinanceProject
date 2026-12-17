@@ -1,0 +1,763 @@
+{
+ "symbol": "KMEW",
+ "stamp": "ba40760efc822bd9debbfe64a35ef6da",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:26",
+ "usage": {
+  "input": 111359,
+  "output": 18516,
+  "seconds": 143
+ },
+ "cost_usd": 0.815756,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 344.0,
+   "sales_prev_ttm_cr": 203.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 71.0,
+   "sales_growth_latest_quarter": 0.41999999999999993,
+   "opm_pct": 40.0,
+   "industry": "Dredging",
+   "broad_industry": "Engineering Services",
+   "market_value_rank": 704
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862668",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106766662",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106661968",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106544680",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850060",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-06-01",
+    "title": "Investor presentation",
+    "doc_id": "106651003",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Knowledge Marine & Engineering Works Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445410",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106449578",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460017",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106472178",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Shifting from Corporate Tax to Tonnage Tax\".",
+    "doc_id": "106474738",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Intimation of Sell of shares by Designated Persons of the Knowledge Marine& Engineering Works Limited'.",
+    "doc_id": "106484159",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 30, 2026.",
+    "doc_id": "106513539",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531553",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Knowledge Marine & Engineering Works Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531558",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Clarification on Spurt in Volume'.",
+    "doc_id": "106601531",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Strategic Expansion through acquisition of Waterfront Land for Shipyard\".",
+    "doc_id": "106608140",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release (Revised) — a revised press release dated May 04, 2026, titled \"Strategic Expansion through acquisition of Waterfront Land for Shipyard \".",
+    "doc_id": "106608180",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Knowledge Marine & Engineering Works Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647356",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Acquisition of Shares by Designated Persons'.",
+    "doc_id": "106652219",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Acquisition of Shares by Designated Persons'.",
+    "doc_id": "106653329",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Acquisition of Shares by Designated Persons'.",
+    "doc_id": "106654616",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106668975",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Updates — 'Sale of Shares by Designated Persons'.",
+    "doc_id": "106669047",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106677739",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106734958",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Knowledge Marine & Engineering Works Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744630",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Stock split — Knowledge Marine & Engineering Works Limited has informed the Exchange that the Board of Directors at its meeting held on August 14, 2026, has considered and approved subdivision of 1 equity shares of Rs. 5 each into 126821585 equity shares of Re. 1 each.",
+    "doc_id": "106744631",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 08, 2026.",
+    "doc_id": "106774360",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Letter to Non-Email Shareholders",
+    "doc_id": "106775350",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106785575",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — request received for Re-classification from members falling under Promoter Group",
+    "doc_id": "106822142",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 21, 2026.",
+    "doc_id": "106823913",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829236",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829239",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106836007",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"KMEW completes acquisition of TSHD River Pearl 48 to support Large-Scale Maintenance Dredging Projects \".",
+    "doc_id": "106846366",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Knowledge Marine & Engineering Works Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849971",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Amalgamation/Merger — Receipt of First Motion Order in the Scheme of Amalgamation",
+    "doc_id": "106877745",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — ' Machine Readable copy of Financial Results of Q2 & H1 FY 26-27'.",
+    "doc_id": "106881816",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Knowledge Marine & Engineering Works (KMEW) is an Indian marine contractor. It sells dredging services (capital, maintenance and river dredging) mainly to port authorities, the Dredging Corporation of India and the Inland Waterways Authority of India (IWAI). It also charters port craft such as tugs, patrol boats, pilot boats and mooring boats to ports, and through its subsidiary Knowledge Shipyard it builds small vessels for IWAI and for its own fleet. In H1 FY27 revenue was ₹186.21 crore: dredging ₹123.83 crore (67%), shipbuilding ₹51.49 crore (28%) and charter & hire ₹10.73 crore (5%). In FY26 the mix was dredging 72%, shipbuilding 21% and ancillary services 7%, on revenue of ₹256 crore.",
+  "new": [
+   {
+    "name": "Commercial shipbuilding through Knowledge Shipyard",
+    "kind": "business_line",
+    "what": "In FY26 KMEW entered third-party shipbuilding through its 51%-owned subsidiary Knowledge Shipyard. It won IWAI orders for work boats, accommodation boats, cutter suction dredgers and 10 hybrid-electric ferries, and it also builds vessels for its own charter fleet. The segment produced about ₹40 crore of revenue in Q2 FY27 alone and 28% of H1 FY27 sales. Management wants it to reach about 40% of revenue in FY28–FY29.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "FY26 (entered commercial shipbuilding during FY2025-26; first IWAI order started 06-Aug-25)",
+    "numbers": {
+     "revenue_cr": 51.49,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 28,
+     "growth_pct": null,
+     "order_book_cr": 164.42,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "shipbuilding revenue to contribute towards 40% of the overall revenue in FY28 and FY29; shipbuilding revenue in FY27 a multiple of 3x to 4x of last year",
+     "market": "Shipbuilding market (CareEdge, as shown in the company's presentation) ₹8,934 crore in 2024, projected at a 33.2% CAGR to ₹38,941 crore in 2029"
+    },
+    "numbers_note": "Revenue converted from ₹5,149 lakh. FY26 shipbuilding revenue was ₹53.26 crore (21%). The order book excludes a captive (intra-group) green tug and boat book of about ₹275 crore. The ₹100 crore capex is for the shipyard, as stated in T3/T4. The CEO said Q2 shipbuilding revenue grew 3x year on year; no percentage figure is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Shipbuilding is already 28% of H1 FY27 sales of ₹186 crore, and management projects it at about 40% of revenue in FY28–FY29, against a stated ₹1,000 crore revenue target for FY29.",
+    "earnings_effect": "Management puts shipbuilding margins at 15–20% before subsidy (Aug 2026 call; the June call said 25–30%) and above 35% after the government subsidy. Shipbuilding profit pays 25% corporate tax, while dredging and charter fall under tonnage tax. For this reason management moved its effective tax rate guidance to about 15%, up from below 1% of turnover in Feb 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With regard to the shipbuilding business, we in this present quarter have generated revenue close to ₹40-odd crores from shipbuilding."
+     },
+     {
+      "doc": "T1",
+      "quote": "Going towards the future, we would project the shipbuilding revenue to contribute towards 40% of the overall revenue and the balance 60% would come from dredging and the chartering revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "Post subsidy, they will easily go beyond 35%."
+     }
+    ],
+    "watch": "The margin claim depends on government subsidy, and the yard that is meant to carry most of the volume is not yet complete."
+   },
+   {
+    "name": "Saphale shipyard (new building capacity)",
+    "kind": "capacity",
+    "what": "KMEW has acquired about 15 acres of waterfront land at Saphale, Palghar, near the upcoming Vadhavan port, and is building a shipyard there. The yard is designed for vessels up to about 120 m long. Phase 1 is targeted for February 2027, with capacity of 14 vessels a year, rising to 18 when all phases are done. The yard will build the company's own green tugs and the IWAI ferries, and is meant to pursue third-party and export orders.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land acquisition announced May 2026 (an earlier draft of the release was dated October 2025); construction under way",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "Phase 1 by February 2027, up to 14 vessels annually; a top line of between INR500 crores to INR700 crores with the facility 3 years down the line",
+     "market": null
+    },
+    "numbers_note": "Capex of about ₹100 crore for the shipyard is from the Feb and June 2026 calls. In Aug 2026 the CEO described the 'balance' of a ₹1,000 crore capex plan (about ₹300 crore after ₹450 crore for dredging and ₹250 crore for green tugs) as going to the shipyard and shipbuilding. This overlaps with the shipbuilding business line above.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management states the yard can reach ₹500–700 crore of revenue in about three years. That exceeds the company's ₹344 crore trailing sales and would be a large share of its ₹1,000 crore FY29 target.",
+    "earnings_effect": "Investment phase until commissioning after Q4 FY27. Management says building tugs in-house gives control over construction cost, and that standardisation should improve capex efficiency.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Targeting completion of Phase 1 development by February 2027, unlocking shipbuilding capacity of up to 14 vessels annually and positioning the yard for larger-scale commercial operations."
+     },
+     {
+      "doc": "T4",
+      "quote": "We believe that we can reach a top line of between INR500 crores to INR700 crores with the facility 3 years down the line."
+     },
+     {
+      "doc": "F012",
+      "quote": "today announced the acquisition of ~15 acres of prime waterfront land (with an additional 5-acre expansion option) at Saphale, Palghar, Maharashtra."
+     }
+    ],
+    "watch": "Yard construction and vessel building run in parallel, so any delay to Phase 1 would push back both the shipbuilding ramp and the green tug deliveries."
+   },
+   {
+    "name": "Green tug chartering under the Green Tug Transition Programme",
+    "kind": "business_line",
+    "what": "KMEW has won three 15-year contracts to supply and operate 60-tonne bollard pull battery-electric green tugs, from V.O. Chidambaranar, Visakhapatnam and Mumbai port authorities. The tugs are being built at its own yard. Charter starts in Dec 2027 for VOC and VPA and in Sep 2028 for Mumbai. Management aims to be India's leading green tug contractor against a stated requirement of about 98 green tugs.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First contract (VOCPA) won during FY26; second (VPA) November 2025; third (Mumbai) September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 929.52,
+     "order_value_cr": 928,
+     "capex_cr": 250,
+     "target": "Aim to lead India's green tug segment, targeting a portfolio of 5 green tugs by the end of the year",
+     "market": "identified requirement of approximately 98 green tugs across major Indian ports"
+    },
+    "numbers_note": "₹929.52 crore is the sum of the three contract values in the order book table (367.09 + 325.71 + 236.72, excluding GST). Management rounds this to about ₹928 crore. Capex of about ₹250 crore is for green tugs and green vessels, from the Aug 2026 call.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The three contracts total ₹929.52 crore over 15 years, which is roughly ₹62 crore a year once all tugs run. That is about 6% of the ₹1,000 crore FY29 revenue target, although no revenue arrives before December 2027.",
+    "earnings_effect": "Management states a 75% EBITDA margin for green tugs, on a fixed charter paid whether or not the tug is used, and income under tonnage tax. This is higher than the company's 35–40% historical guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Together, these 3 contracts have an aggregate value of approximately ₹928 crores and represents an important addition to our long-term revenue portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have EBITDA margin of 75% in the Green Tug business. And those are all long-term contracts of 15 years."
+     },
+     {
+      "doc": "T2",
+      "quote": "So as long as whether they use the tug or they don't use the tug, there is a fixed charter under the contract that we will continue to get for a period of 15 years."
+     }
+    ],
+    "watch": "Revenue depends on delivering new battery-electric tugs from a yard that is still being built, and management itself says it is subject to timely vessel delivery."
+   },
+   {
+    "name": "Large-volume maintenance dredging with TSHD River Pearl 48",
+    "kind": "capacity",
+    "what": "KMEW won its largest-ever dredging contract: ₹256.92 crore of maintenance dredging at New Mangalore Port, covering 15.9 million cubic metres over three seasons. It bought the trailing suction hopper dredger River Pearl 48 for about ₹250 crore to carry out the work. The vessel nearly quadruples its hopper capacity and moves it into a large-volume market that management says has been held by international dredgers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Contract awarded October 30, 2026; vessel acquired November 5, 2026; work from 15-Nov-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 256.92,
+     "order_value_cr": 256.92,
+     "capex_cr": 250,
+     "target": "the revenue generation with this particular vessel should be north of ₹ 150 crores per annum",
+     "market": "Maintenance dredging close to ₹2,000-odd crores annually at major and minor ports (about 150 million cubic metres a year); capital dredging around ₹3,000-odd crores annually"
+    },
+    "numbers_note": "₹256.92 crore excludes GST (₹303.17 crore including GST in F030). The annual base contract value is ₹85.6 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects more than ₹150 crore a year from this one vessel, which is about 15% of the ₹1,000 crore FY29 target and 44% of trailing sales of ₹344 crore. Only about ₹85.6 crore a year of that is contracted so far.",
+    "earnings_effect": "Management says volume dredging expands margins and now guides EBITDA margins above 45%, against its earlier 35–40% guidance. Dredging and chartering income falls under tonnage tax. Depreciation and debt cost on the ₹250 crore vessel are not quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The New Mangalore contract represents a significant progression towards sustained large volume maintenance dredging operations."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the revenue generation with this particular vessel should be north of ₹ 150 crores per annum."
+     },
+     {
+      "doc": "F031",
+      "quote": "has completed the acquisition of River Pearl 48, a Trailing Suction Hopper Dredger (TSHD), at a capital cost of approximately ₹250 crore."
+     }
+    ],
+    "watch": "The New Mangalore job uses the vessel for only about 150 days a year, so reaching ₹150 crore depends on bids that were still pending in November 2026."
+   },
+   {
+    "name": "Rock dredging capability (River Pearl 47, JNPA)",
+    "kind": "technology",
+    "what": "KMEW built River Pearl 47, which it describes as India's largest self-propelled backhoe dredger. It used the vessel to complete a ₹49.49 crore rock-dredging job at JNPA that involved underwater controlled drilling and blasting. That job drove the 64% EBITDA margin of Q1 FY27. Management sees bids at five ports for this vessel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Contract December 2025; executed Feb–May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 49.49,
+     "capex_cr": null,
+     "target": "utilization in excess of 240 days per year for River Pearl 47 in the next at least 2 to 3 years",
+     "market": "rock dredging jobs of 10,000 to 500,000 cubic metres at New Mangalore, Bombay, JNPA, Visakhapatnam and Tuticorin"
+    },
+    "numbers_note": "₹49.49 crore excludes GST (₹58.39 crore including taxes in F004).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is one completed ₹49.49 crore contract plus a utilisation target. No revenue target for this capability is stated.",
+    "earnings_effect": "High margin: management says the technically complex JNPA job contributed meaningfully to Q1 FY27 profitability, when the EBITDA margin was about 64%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are glad to inform that we have successfully executed the contract with underwater control drilling and blasting which require high expertise and knowledge."
+     },
+     {
+      "doc": "T3",
+      "quote": "We see utilization in excess of 240 days per year for River Pearl 47 in the next at least 2 to 3 years."
+     }
+    ],
+    "watch": "No follow-on rock-dredging order appears in the latest order book."
+   },
+   {
+    "name": "Shipbuilding exports",
+    "kind": "geography",
+    "what": "KMEW is marketing its new yard to European ship owners through tied-up designers and is in talks with three export clients. In June 2026 management expected export orders in Q3 or Q4 of FY27. By November 2026 negotiations were still open.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Marketing began in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "export orders will start flowing in either Q3 or Q4 of the current financial year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order or value is stated; management says the size and scale will be known only after commercial negotiations close.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So currently, we are in discussion with 3 different clients on export orders."
+     },
+     {
+      "doc": "T3",
+      "quote": "We believe the export orders will start flowing in either Q3 or Q4 of the current financial year."
+     }
+    ],
+    "watch": "Management has said it will take exports only if payment terms satisfy its finance team, and no order has been won."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-19",
+    "what": "15-year charter of one battery-electric 60T green tug (₹325.71 crore excluding GST)",
+    "customer": "Visakhapatnam Port Authority",
+    "value_cr": 384.33,
+    "new_segment": true,
+    "doc": "F002",
+    "quote": "The said order is valued at Rs. 384.33 Crores (Rupees Three Hundred Eighty Four Crores and Thirty Three Lakhs Only) including taxes to be executed over a period of 15 years."
+   },
+   {
+    "date": null,
+    "what": "15-year charter of one 60T green tug, KMEW's first green tug contract (won during FY26)",
+    "customer": "V.O. Chidambaranar Port Authority",
+    "value_cr": 367.09,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Chartering of 1 No. 60 T Bollard Pull Capacity GTTP Valued at ₹367.09 Crs awarded from V. O Chidambaranar Port Authority for 15 Years"
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Three-year maintenance dredging at New Mangalore Port, KMEW's largest dredging order (₹256.92 crore excluding GST)",
+    "customer": "New Mangalore Port Authority",
+    "value_cr": 303.17,
+    "new_segment": true,
+    "doc": "F030",
+    "quote": "The said work order is for the period of 3 years and valued at ₹ 303.17 crore (Rupees Three Hundred Three Crores Seventeen Lakhs Only) including GST."
+   },
+   {
+    "date": "2026-09-19",
+    "what": "15-year charter of one battery-electric green tug, the third green tug contract (₹236.72 crore excluding GST)",
+    "customer": "Mumbai Port Authority",
+    "value_cr": 279.33,
+    "new_segment": true,
+    "doc": "F025",
+    "quote": "The said work order is for the period of 15 years and valued at ₹279.33/- Crores including GST."
+   },
+   {
+    "date": "2026-06-20",
+    "what": "Design and construction of 10 hybrid-electric passenger ferries plus 60 months of maintenance (₹62.40 crore excluding taxes)",
+    "customer": "Inland Waterways Authority of India",
+    "value_cr": 66.11,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "The said work order is valued at ₹ ₹66.11 Crores (Rupees Sixty-Six Crores and Eleven Lakhs) consisting of ₹ 65.52 Crores including taxes for construction of ferries and ₹ 0.59 Crores including taxes for maintenance and support."
+   },
+   {
+    "date": "2025-12-19",
+    "what": "Rock dredging at the coastal berth of JNPA, 90 days (₹49.49 crore excluding GST)",
+    "customer": "Dredging Corporation of India",
+    "value_cr": 58.39,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "The said work order is valued at ₹ 58.39 Crores (Rupees Fifty-Eight Crores and Thirty-Nine Lakhs) including taxes and is to be completed within 90 days from the commencement of work."
+   },
+   {
+    "date": null,
+    "what": "Construction of 4 hybrid survey vessels (listed among FY26 wins; not shown in the Nov 2026 order book)",
+    "customer": "Synergy Shipbuilders N Dock Works Limited",
+    "value_cr": 37.56,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Construction of 4 Nos. of Hybrid Survey Vessels Valued at ₹37.56 Crs awarded from Synergy Shipbuilders N Dock Works Limited"
+   },
+   {
+    "date": "2026-08-10",
+    "what": "5-year hire of a 25-knot speed patrol-cum-chase boat (₹9.66 crore excluding GST)",
+    "customer": "Paradip Port Authority",
+    "value_cr": 11.41,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "The said work order is for the period of 5 years and valued at ₹ 11,41,01,079/- including GST (Rupees Eleven Crores Forty-One Lakh One Thousand Seventy-Nine Only)."
+   },
+   {
+    "date": "2025-12-03",
+    "what": "5-year hire of an RSV type IV security patrol boat (₹9.04 crore excluding GST)",
+    "customer": "New Mangalore Port Authority",
+    "value_cr": 10.66,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "The said contract is for a period of five years and is valued at ₹10,66,43,732/- inclusive of GST"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1732.55,
+   "as_of": "H1 FY27 (reported November 6, 2026)",
+   "doc": "T1",
+   "quote": "Our balance order book stands at approximately ₹1,732.55 crores, comprising of dredging order book of ₹ 467.75 crores, Charter and Hire order of ₹ 1,100 crores and shipbuilding order book of ₹164 crores, excluding the captive business of ₹ 275 crores in the shipbuilding."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-05",
+    "kind": "acquisition",
+    "with": "Seller not named (vessel River Pearl 48)",
+    "what": "Purchase of a trailing suction hopper dredger, the largest in the fleet",
+    "opens": "Large-volume maintenance and capital dredging at major ports, starting with New Mangalore",
+    "value_cr": 250,
+    "doc": "F031",
+    "quote": "has completed the acquisition of River Pearl 48, a Trailing Suction Hopper Dredger (TSHD), at a capital cost of approximately ₹250 crore."
+   },
+   {
+    "date": "2026-05-04",
+    "kind": "acquisition",
+    "with": "Not named (land acquired through subsidiary Knowledge Shipyard)",
+    "what": "About 15 acres of waterfront land at Saphale, Palghar, with an option on 5 more acres",
+    "opens": "Its own shipyard for green tugs, ferries and third-party and export vessels",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "today announced the acquisition of ~15 acres of prime waterfront land (with an additional 5-acre expansion option) at Saphale, Palghar, Maharashtra."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Knowledge Shipyard (previous owners not named); KMEW holds 51%, planned to rise to 75%",
+    "what": "Acquisition of a shipbuilding company, including a Taloja facility",
+    "opens": "In-house and commercial shipbuilding and repair",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Acquired Knowledge Shipyard for in House & Commercial Shipbuilding and Repairing."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "An unnamed green tug designer",
+    "what": "Design, modelling and specifications for the battery-electric green tugs, which KMEW assembles in-house",
+    "opens": "Ability to build GTTP-compliant electric tugs",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have tied up with the designer, and the designer to helps us modelling and the specifications for the green tugs."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed designers working with European ship owners",
+    "what": "Marketing tie-ups to win export building orders for the Saphale yard",
+    "opens": "Export shipbuilding customers in Europe",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we have tied up with various designers who work with the ship owners in Europe"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "KMEW was approved for the tonnage tax scheme for 10 years from AY 2026-27, so dredging and charter income is taxed on fleet tonnage rather than on profit.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F005",
+    "quote": "With the said approval, the tax liability of KMEW will significantly be reduced which will strengthen the capex driven growth trajectory of KMEW."
+   },
+   {
+    "condition": "The Green Tug Transition Programme requires ports to move to green tugs, with about 98 identified across major ports.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The Government of India's Green Tug Transition Programme represents a substantial opportunity for the maritime sector with an identified requirement of approximately 98 green tugs across major Indian ports."
+   },
+   {
+    "condition": "A government shipbuilding subsidy lifts margins on vessels built in India.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So presently, the government of India provides for a subsidy of varying between 10% to 15% on various vessel construction."
+   },
+   {
+    "condition": "Expansion of national waterways is expected to multiply river dredging demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "In terms of river dredging, the market size is going to increase from about INR1,500 crores to close to INR5,000 crores when all the 20 national waterways are made operational."
+   },
+   {
+    "condition": "Insecurity in West Asia has halted the Bahrain operation, which management will not resume until safety and insurance are in place.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Bahrain we are not looking to resume unless we are confident of the safety and security of our manpower and materials at Bahrain."
+   }
+  ],
+  "summary": "KMEW is a dredging and port-craft charter company adding three genuinely new legs. The first is commercial shipbuilding, already 28% of H1 FY27 sales at ₹51.49 crore and targeted at about 40% of revenue by FY28–FY29, backed by a new Saphale yard due by February 2027. The second is battery-electric green tug chartering, with three 15-year contracts worth about ₹928 crore, or roughly ₹62 crore a year from December 2027, at a stated 75% EBITDA margin. The third is large-volume maintenance dredging with the ₹250 crore River Pearl 48, which management expects to earn more than ₹150 crore a year, starting with the ₹256.92 crore New Mangalore contract. Management's outlook rose through the year. FY27 revenue growth guidance went from 30% (June) to 60% (August) to 80% (November), EBITDA margin guidance went from 35–40% to above 45%, and a ₹1,000 crore revenue target is set for FY29. The higher shipbuilding share raises the expected tax rate to about 15%, because yard profits pay corporate tax while dredging and charter sit under tonnage tax. Much remains unproven: the yard is still being built, the green tugs are not yet delivered, only part of River Pearl 48's year is contracted, and shipbuilding margins depend on subsidy.",
+  "nothing_new_because": null
+ }
+}

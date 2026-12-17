@@ -1,0 +1,897 @@
+{
+ "symbol": "CUB",
+ "stamp": "f409f64097d204b50ad1d298e31207c0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:13:48",
+ "usage": {
+  "input": 120657,
+  "output": 11015,
+  "seconds": 91
+ },
+ "cost_usd": 0.702928,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7689.0,
+   "sales_prev_ttm_cr": 6270.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2092.0,
+   "sales_growth_latest_quarter": 0.26557773744706603,
+   "opm_pct": 9.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 343
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839417",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720987",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608054",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525099",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832382",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713568",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Opening of two New Branches '.",
+    "doc_id": "106435355",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Opening of New Branch at Aligarh",
+    "doc_id": "106450807",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'Opening of Three New Branches'.",
+    "doc_id": "106452102",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-23",
+    "title": "General Updates — Allotment of Shares under Employee Stock Option Scheme",
+    "doc_id": "106452705",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — The Bank has converted its existing extension counter situated at Lucknow as its 897th Branch and further the Bank has opened three new Branches.",
+    "doc_id": "106453184",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Our Bank has opened a New Branch in Bengaluru - Rajarajeswari Medical College & Hospital",
+    "doc_id": "106460127",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Demand Order under TNGST Act 2017",
+    "doc_id": "106484397",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Our Bank has opened a new Branch in Jhansi Uttar Pradesh",
+    "doc_id": "106506361",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — City Union Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516078",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Q3 & 9M FY26\".",
+    "doc_id": "106516290",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Allotment of Shares under CUB ESOP Scheme '.",
+    "doc_id": "106516623",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Mr Krishnaswamy Subramanian as Independent Director of the company w.e.f. February 02, 2026.",
+    "doc_id": "106516652",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Cessation — Cessation of Shri V N Shivashankar and Dr T S Sridhar as Non- Executive Independent Director of the Bank w.e.f. February 06, 2026.",
+    "doc_id": "106524845",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Approval of RBI for appointment of Shri R Vijay Anandh (DIN: 09656376) (currently Executive Director), as the MD & CEO of the Bank w.e.f May 01, 2026 for a period of 3 years.",
+    "doc_id": "106526927",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Our Bank has opened two new Branches in Pillari Agraharam, Krishnagiri and Guntur - Gorantla on Febrruary 13, 2026",
+    "doc_id": "106533645",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Our Bank has opened a New Branch in Mohali, Punjab on February 18, 2026",
+    "doc_id": "106539095",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Our Bank has opened four new branches on February 20, 2026 and as on date the Bank has 909 branches in total",
+    "doc_id": "106540987",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — Our Bank has opened four new branches on February 25, 2026 and as on date the Bank has 913 Branches in total",
+    "doc_id": "106544648",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Our Bank has opened four new Branches on February 27, 2026 and as on date the Bank has 917 branches",
+    "doc_id": "106546571",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Grant of Stock options under CUB ESOS Scheme to MD & CEO and Executive Director",
+    "doc_id": "106546810",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Our Bank has opened a new Branch on March 05, 2026 at Gondal, Rajkot District, Gujarat and as on date the Bank has 918 branches",
+    "doc_id": "106550377",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — the Opening of Two New Branches",
+    "doc_id": "106551451",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Memorandum of Understanding/Agreements — Quadripartite Memorandum of Understanding for the establishment of Centre of Exellence in Artificial Intelligence for Banking",
+    "doc_id": "106552335",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Our Bank has opened five new Branches on March 13, 2026 and as on date the Bank has 925 Branches in total.",
+    "doc_id": "106557031",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Our Bank has opened Two new Branches on March 16, 2026 and as on date the Bank has 927 Branches in total.",
+    "doc_id": "106558242",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Memorandum of Understanding/Agreements — Signing of Mr Ravindra Jadeja as Brand Ambassador of the Bank",
+    "doc_id": "106559092",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Our Bank has opened two new Branches on March 18, 2026 and as on date the Bank has 929 branches in total.",
+    "doc_id": "106560408",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Our Bank has opened three new Branches on March 20, 2026 and as on date the Bank has 932 branches in total",
+    "doc_id": "106562477",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106564378",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Our Bank has opened 3 new Branches on March 25, 2026 and as on date the Bank has 935 Branches in total.",
+    "doc_id": "106568234",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Assessment Order from The Assessment Unit, Income Tax Department",
+    "doc_id": "106568618",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Our Bank has opened Two New Branches on March 26, 2026 and as on date the Bank has 937 Branches in total.",
+    "doc_id": "106569517",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Our Bank has opened 5 new Branches on March 27, 2026 and as on date the Bank has 942 Branches in total",
+    "doc_id": "106571988",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Our Bank has opened 7 new Branches on March 30, 2026 and as on date the Bank has 949 Branches in total",
+    "doc_id": "106574136",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management . CRO Shri Kalyanaraman M demitted the office as CRO on March 31, 2026 on account of superannuation.",
+    "doc_id": "106576231",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Our Bank has opened a New Branch on April 10 2026 at West Mambalam Chennai and as on date the Bank has 950 Branches in total.",
+    "doc_id": "106586336",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Our Bank has opened 6 new Branches on April 13, 2026 and as on date the Bank has 956 Branches in total.",
+    "doc_id": "106588342",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Our Bank has opened 3 new Branches on April 15,2026 and as on date the Bank has 959 Branches in total.",
+    "doc_id": "106590435",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — City Union Bank Limited has opened Four New Branches on April 16, 2026",
+    "doc_id": "106591915",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Our Bank has opened a New Branch on April 17, 2026 and as on date the Bank has 964 Branches in total.",
+    "doc_id": "106592590",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Our Bank has opened 7 new Branches on April 20, 2026 and as on date the Bank has 971 Branches in total.",
+    "doc_id": "106594400",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Our Bank has opened 2 new Branches on April 21, 2026 as on date the Bank has 973 Branches in total.",
+    "doc_id": "106595754",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Our Bank has opened 5 new Branches on April 22 2026 and as on date the Bank has 978 Branches in total",
+    "doc_id": "106597159",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Our Bank has opened 2 New Branches on April 23, 2026 and as on April 23, 2026 the Bank has 980 Branches in total.",
+    "doc_id": "106599472",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Our Bank has opened 7 new Branches on April 24 2026 and as on date the Bank has 987 Branches in total.",
+    "doc_id": "106599771",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — City Union Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601200",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bonus — City Union Bank Limited has informed the Exchange that the Board of Directors at its meeting held on April 27, 2026, have considered and approved bonus at the ratio of 1 : 3, i.e 1 Equity Shares for every 3 Equity Shares held.",
+    "doc_id": "106601202",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601235",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Our Bank has opened 13 new Branches on April 27 2026 and as on date the Bank has 1000 Branches in total.",
+    "doc_id": "106601593",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Standalone Audited Financial Results Q4 & FY 2026\".",
+    "doc_id": "106601846",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606395",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606828",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — RBI has accorded its approval to Kotak Mahindra Bank Limited to acquire aggregate holding of up to 9.99% of the paid up share capital or voting rights in our Bank",
+    "doc_id": "106612846",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — General Updates u/r 30 of SEBI Listing Regulations , 2015 as amended",
+    "doc_id": "106637589",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Allotment of Bonus Equity Shares",
+    "doc_id": "106663284",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Fixation of AGM date - August 14, 2026Dividend Record date - July 31, 2026",
+    "doc_id": "106671334",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Fund Raising through QIP",
+    "doc_id": "106671335",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — City Union Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713522",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, - Standalone UFR Q1 FY 2027\".",
+    "doc_id": "106713553",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Opening of New Branch",
+    "doc_id": "106754114",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Opening of New Branch",
+    "doc_id": "106793327",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Action(s) taken or orders passed — updation of Status of Tax Dispute",
+    "doc_id": "106817783",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — City Union Bank Limited has submitted to the Exchange, Standalone Un Audited financial results for the period ended September 30, 2026.",
+    "doc_id": "106831736",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, for Standalone Un Audited Financial Results for Q2 and H1 FY 2027.",
+    "doc_id": "106832371",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Approval of RBI for Appointment of Shri Sankaran G as Executive Director (Whole Time Director) of the Bank",
+    "doc_id": "106840347",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106858130",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106865414",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106873611",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "City Union Bank is a Tamil Nadu-based private sector bank that takes deposits (₹83,893 crore at September 2026) and lends mainly to small businesses, farmers and gold-loan borrowers through 1,002 branches. At September 2026 its advances of ₹72,442 crore were split roughly as follows: MSME about 39%, gold loans 30% (agri and non-agri together), agriculture including agri gold loans about 16%, and retail excluding non-agri gold loans about 9%. Revenue is mostly interest income. Interest on loans was ₹1,713 crore of the ₹2,092 crore interest income in Q2 FY27, and other income (fees, treasury, recoveries) added ₹350 crore. All of its lending is described as secured.",
+  "new": [
+   {
+    "name": "Secured retail loans (LAP, home loans, affordable housing)",
+    "kind": "business_line",
+    "what": "Management calls secured retail 'the new segment'. It covers loans against property, home loans and affordable rural housing, sourced mainly through branches rather than agents. The book grew by ₹1,134 crore in a single quarter to ₹7,802 crore, about 11% of advances. Management plans for it to be about 10% of the loan book, with MSME at 55-60% and gold loans at 31-32%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over the last few years. The FY26 call describes secured MSME and secured retail verticals created with new LOS software.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "MSME would be around 55%, 60% and the remaining would be 10%, book should be retail secured.",
+     "market": null
+    },
+    "numbers_note": "Book of ₹7,802 crore at Sep-26, up from ₹6,668 crore at Jun-26 (T1). The 17% quarter-on-quarter rise is arithmetic from these stated figures. The presentation's 'Retail (excluding Non Agri JL)' line is defined differently: ₹6,741 crore at Sep-26 against ₹6,574 crore at Sep-25.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The book is about 11% of ₹72,442 crore of advances, and management targets about 10% of the book. Interest on loans is about 82% of interest income (₹1,713 crore of ₹2,092 crore in Q2), and LAP yields of about 9.4-9.7% are below the 9.85% average. That puts the segment's share of total interest income at roughly 8-9%.",
+    "earnings_effect": "Lower yield than the gold book: LAP is about 9.4-9.7% and home loans about 8.8-9%, against a 9.85% yield on advances. Management nevertheless counts on retail income to lift ROA towards 1.6-1.65%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And the new segment, secured retail loans, increased by INR 1,134 crores, that is, from INR 6,668 crores to INR 7,802 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "MSME would be around 55%, 60% and the remaining would be 10%, book should be retail secured."
+     },
+     {
+      "doc": "T4",
+      "quote": "LAP, I think we are down by 20, 25 bps what we used to do before."
+     }
+    ],
+    "watch": "The book is young and growing fast at lower yields than the bank's core lending, so both its credit quality and its contribution to ROA are not yet proven through a cycle."
+   },
+   {
+    "name": "Rapid scaling of gold loans, especially non-agri (consumption) gold loans",
+    "kind": "product",
+    "what": "Gold loans are not new, but they have grown into 30% of advances (₹21,726 crore at Sep-26). The fastest growth is in non-agri gold loans, which went from ₹8,154 crore to ₹11,573 crore year on year. Management caps the share at 31-32% of the book. Gold NPAs are tiny: ₹9.5 crore, of which only ₹20 lakh went to auction.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Ongoing. The share rose from 28% of advances in Sep-25 to 30-31% during 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maximum 1% or 2% we are looking at. So I think we don't want to go beyond 31%, 32% for sure.",
+     "market": null
+    },
+    "numbers_note": "Total gold loans were ₹21,726 crore at Sep-26 against ₹16,330 crore at Sep-25 (P1, converted from INR mn), about 33% growth by arithmetic. Non-agri gold loans were ₹11,573 crore against ₹8,154 crore. Average yield is 10.69%. The 30% share is of advances, not of revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Gold loans are 30% of advances and yield 10.69% against a 9.85% average, and loans earn about 82% of interest income. That gives a share of interest income of roughly 25-27%. Management caps further growth at 31-32% of the book.",
+    "earnings_effect": "Higher yielding than the rest of the book. The blended rate on new loans is 10.8%, and non-agri yields are about 100 bps above agri. Management cites the fixed-rate gold book as a support for NIM.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The gold loan has also increased by INR 1,062 crores during the quarter, from INR 20,715 crores to INR 21,777 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Maximum 1% or 2% we are looking at. So I think we don't want to go beyond 31%, 32% for sure."
+     },
+     {
+      "doc": "T1",
+      "quote": "10.8% is a blended rate, sir."
+     }
+    ],
+    "watch": "Growth is capped by management, and a sharp fall in gold prices would test LTV cushions (average LTV 62%, rising to about 78% on a 20% price drop)."
+   },
+   {
+    "name": "Credit cards (co-branded CSK/SRH cards and SalarySe Level Up card)",
+    "kind": "product",
+    "what": "The bank has launched co-branded credit cards as the official credit card partner of Chennai Super Kings and banking partner of Sunrisers Hyderabad. It has also launched a SalarySe 'Level Up' card that rewards UPI and lifestyle spending. These are unsecured consumer products, unlike the bank's otherwise fully secured lending.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Shown in the Q1 and Q2 FY27 investor presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No card volumes, balances or income are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for cards and no target. Management repeatedly stresses that its lending focus stays on secured products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "City Union Bank is proud to be the Official Credit Card Partner of Chennai Super Kings (CSK) and Official Banking Partner of Sunrisers Hyderabad (SRH)"
+     },
+     {
+      "doc": "P2",
+      "quote": "The SalarySe Level Up Credit Card from City Union Bank, designed to make Salary Days, UPI payments and lifestyle spends even more rewarding."
+     }
+    ],
+    "watch": "Nothing is disclosed on scale or credit performance, and an unsecured product sits outside the bank's stated secured-only approach."
+   },
+   {
+    "name": "Expansion into North and West India",
+    "kind": "geography",
+    "what": "Between November 2025 and April 2026 the bank grew from about 890 to 1,000 branches. Many of the new branches are outside its southern base, including Delhi, Uttar Pradesh, Rajasthan, Punjab, Haryana, Gujarat, Madhya Pradesh, West Bengal and Jammu. Management says the new branches have started delivering. Gold loans are offered pan-India, but 96% of them still come from the South.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Branch openings through FY26 and April 2026; the 1,000th branch opened on April 27, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Outside-South share is stated only for gold loans (4%). Management guided opex growth of 15-18% for FY27, partly because of the branch openings.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or advances are given by region apart from the 4% of gold loans outside southern India.",
+    "earnings_effect": "Investment phase. Management says branches opened in the fourth quarter mostly come close to breakeven in their first year and some slip into the second, and it guided opex up 15-18% for FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "96% in Southern India, 4% outside Southern India."
+     },
+     {
+      "doc": "T1",
+      "quote": "The newly opened branches have started delivering quite consistently."
+     }
+    ],
+    "watch": "The new northern branches are unproven against established lenders in those markets and add cost before they add income."
+   },
+   {
+    "name": "Solar / renewable energy lending funded by IFC",
+    "kind": "product",
+    "what": "The bank received funds from IFC that are earmarked for solar lending to its customers. The former CEO described progress as slow and steady, with completion expected before the end of calendar 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed on the Q3 FY26 call (February 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our expectation is that we should be able to complete that before the completion of the calendar year 2026",
+     "market": null
+    },
+    "numbers_note": "An analyst cited a ₹500 crore renewable energy portfolio at end-Q2 FY26, but the company did not confirm that figure itself.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the analyst-cited ₹500 crore would be under 1% of ₹72,442 crore of advances, and management called progress slow and steady.",
+    "earnings_effect": "An analyst described it as slightly higher yielding than core MSME. Management stated no yield or profit effect.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I think you are linking what we got from the IFC. The purpose is kept for the solar. And many of our customers are asking and that is a slow and steady progress."
+     }
+    ],
+    "watch": "This is small and slow, and it was not mentioned in the FY27 calls."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-07",
+    "kind": "mou",
+    "with": "Centific Global Solutions Inc (AIDF), SASTRA University and nStore Retech Pvt Ltd",
+    "what": "Quadripartite agreement to establish a Centre of Excellence in Artificial Intelligence for Banking, with the bank as business partner.",
+    "opens": "AI tools for fraud detection, credit risk analytics, customer behaviour modelling and compliance automation.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "the Bank has entered into a quadripartite Agreement on March 07,2026 as a Business Partner with Centific Global Solutions Inc"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Chennai Super Kings and Sunrisers Hyderabad",
+    "what": "Official credit card partner of CSK and official banking partner of SRH, with co-branded credit cards.",
+    "opens": "A consumer credit card product and brand reach to cricket fans.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "City Union Bank is proud to be the Official Credit Card Partner of Chennai Super Kings (CSK) and Official Banking Partner of Sunrisers Hyderabad (SRH)"
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "partnership",
+    "with": "Ravindra Jadeja and Baseline Ventures (India) Private Limited",
+    "what": "Two-year agreement naming the cricketer as the bank's primary brand ambassador.",
+    "opens": "Brand building to support customer acquisition as the bank expands nationally.",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "This partnership is intended to leverage the Bank's brand association with a personality synonymous with reliability and multifaceted excellence"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IFC",
+    "what": "Funding received from IFC and earmarked for solar lending.",
+    "opens": "Renewable energy lending to existing customers.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "I think you are linking what we got from the IFC. The purpose is kept for the solar."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Policy rate changes are letting the bank lift lending rates while deposit costs stay flat, helped by ample liquidity. Management raised its NIM guidance to 3.85-3.95% for Q3 and Q4, though it expects deposit costs to rise about 10 bps next quarter.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Following the recent changes in policy rates, the bank has started passing the rates to the borrowers, and we have around 55% of the loan portfolio linked to the EBLR."
+   },
+   {
+    "condition": "System liquidity eased after government measures on FCNR deposits. The bank raised $69 million under the RBI swap window.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, contrary to our expectations, liquidity conditions eased following government measures through FCNR deposits."
+   },
+   {
+    "condition": "RBI's harmonised gold and silver lending directions took effect on April 1, 2026. They replace the uniform 75% LTV cap with tiered caps of up to 85%, and an LTV breach now leads to NPA classification on the 91st day. The bank keeps LTV at onboarding at 60-65%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This is aligned with RBI's revised lending against gold and silver collateral directions effective 1st April 2026."
+   },
+   {
+    "condition": "Competition for deposits means the CEO doubts the bank can keep deposit growth near 20% over the next two years, which could constrain loan growth.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So 20% in the next two years, I think I would be doubtful, sir."
+   },
+   {
+    "condition": "The move to expected credit loss (ECL) provisioning requires about ₹299 crore of extra provisions. This is to be adjusted against capital, with no P&L impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So 30th September '26, incremental ECL provision requirement is INR 299.42 crores."
+   }
+  ],
+  "summary": "City Union Bank is a long-established, MSME-focused southern bank whose growth has accelerated to about 26% in loans and 27% in interest income, but very little of it is genuinely new. The main newer element is secured retail lending (LAP and home loans), which management itself calls 'the new segment'. It reached ₹7,802 crore, about 11% of advances, and management targets about 10% of the book, which implies roughly 8-9% of interest income at its lower yields. The biggest driver is an existing product scaling up: gold loans are now 30% of advances and around a quarter of interest income, but management caps them at 31-32%. Credit cards, the expansion into northern branches and IFC-funded solar lending are launched but undisclosed or small, and the AI centre of excellence and brand partnerships are supporting moves rather than revenue lines. On earnings, gold loans lift yields and margins, retail is lower-yielding but expected to help ROA reach 1.6-1.65%, and the new branches are in an investment phase that pushes up opex. What remains unproven is retail credit quality through a cycle, the payoff from the northern branches, and whether deposit growth can keep up with lending.",
+  "nothing_new_because": null
+ }
+}

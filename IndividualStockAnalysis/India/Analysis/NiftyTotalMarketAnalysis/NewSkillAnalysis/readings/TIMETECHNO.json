@@ -1,0 +1,949 @@
+{
+ "symbol": "TIMETECHNO",
+ "stamp": "4e6f872e78324029723ac0e25d15234c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:14:18",
+ "usage": {
+  "input": 66159,
+  "output": 18859,
+  "seconds": 149
+ },
+ "cost_usd": 0.6418159999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6929.0,
+   "sales_prev_ttm_cr": 5721.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1994.0,
+   "sales_growth_latest_quarter": 0.31965585704831234,
+   "opm_pct": 13.0,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 620
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859114",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737537",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653787",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538086",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451001",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848820",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727537",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Outcome of the meeting of the Committee of Directors held on November 11, 2025 for closure of QIP issue and approval of Placement document'.",
+    "doc_id": "106438192",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Qualified Institutions Placement - Closure of Issue",
+    "doc_id": "106438201",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Outcome of the Meeting of the Committee of Directors held on November 11, 2025 for allotment of Equity Shares to the eligible Qualified Institutional Buyers'.",
+    "doc_id": "106438290",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Allotment of 39777247 Equity Shares to the eligible Qualified Institutional Buyers.",
+    "doc_id": "106438293",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Time Technoplast Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444052",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Strategic Partnership between Time Technoplast Ltd., Poppe + Potthoff GmbH, Germany and Imperial Auto Industries Ltd., New Delhi to develop and deploy comprehensive Hydrogen system solutions in India\".",
+    "doc_id": "106464105",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Successful Completion of Trials for Hydrogen Powered Drones with Type III Composite Hydrogen Cylinder & Hydrogen Fuel Cells",
+    "doc_id": "106473378",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106484144",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — approval received for the Manufacture of Type-3 Fully Wrapped Fibre Reinforced Composite Cylinders for Compressed Gases from PESO and TUV Rheinland (India) Pvt. Ltd.",
+    "doc_id": "106485282",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Time Technoplast Limited has informed the Exchange that Power Build Batteries Private Limited, A Subsidiary Of Time Technoplast Limited Enters Business Collaboration And Exclusive Distribution Agreement With Monbat AD, Europe",
+    "doc_id": "106518798",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Time Technoplast Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532691",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Bagging/Receiving of orders/contracts — First Trial Order of &#8377;2.30 Cr (approx.) received for Supply of Type IV Composite Hydrogen Storage Systems for a Public Sector Undertaking (PSU) through an Engineering, Procurement, and Construction (EPC) Contractor",
+    "doc_id": "106535515",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Update on Effect of Company s Current Manufacturing Operations in India and Overseas due to Ongoing War",
+    "doc_id": "106550608",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts of Rs. 115.56 crores (approx.) received for Supply of Type IV Cylinders Mobile Storage Cascades for CNG from Well-Established Public Sector Undertaking (PSU)",
+    "doc_id": "106558987",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Time Technoplast Limited has informed the Exchange that Power Build Batteries Private Limited, Subsidiary of the Company receives Central Power Research Institute (CPRI) Certification of Successful Test Completion for OPzS Stationary Batteries.",
+    "doc_id": "106563466",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Status Update on Green and Brownfield Projects Completed in Q4FY26 in India",
+    "doc_id": "106566740",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Time Technoplast Limited Has Entered A Memorandum Of Understanding (Mou) With Promoters Of Systoverse Private Limited (SPL) For Acquisition Of 76% Stake In SPL",
+    "doc_id": "106589453",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — approval received from the Petroleum and Explosives Safety Organization (PESO) for the design and manufacturing of 250-litre high-pressure Type IV composite hydrogen cylinders for onboard applications.",
+    "doc_id": "106604557",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Time Technoplast Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644466",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Mr Darshan Vora, proprietor of Darshan Vora & Co. as Cost Auditor of the company for the audit of the cost records for the financial year 2026-2027, subject to ratification of remuneration at the ensuing Annual General Meeting.",
+    "doc_id": "106644495",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106660207",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Disclosure of INTER-SE TRANSFER OF SHARES BETWEEN PROMOTERS in accordance with Regulation 10(5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106663702",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Report with respect to INTER-SE TRANSFER OF SHARES BETWEEN PROMOTER/PROMOTER GROUP under Regulation 10(6) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 '.",
+    "doc_id": "106671441",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Clarification with respect to news article published in The Economic Times dated July 15, 2026, regarding tie-up between Hindustan Petroleum Corporation Limited (\"HPCL\") and Instamart'.We wish to inform the Exchanges that the Type IV Composite LPG Cylinder featured in connection with this initiative belongs to Time Technoplast Limited (\"the Company\"). The Company has supplied Type IV Composite Cy",
+    "doc_id": "106700262",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106701135",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Time Technoplast Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727437",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Appointment of Mr. Devendra Jitendra Shah and Mrs. Hema Rajendra Gaitonde as Additional Directors, designated as Non-Executive Independent Directors of the Company for the first term of 5 years.",
+    "doc_id": "106727452",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr. Devendra Jitendra Shah as Non- Executive Independent Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106727460",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mrs. Hema Rajendra Gaitonde as Non- Executive Independent Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106727465",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Re-constitution of Audit Committee, Nomination and Remuneration Committee and Compensation Committee of the Company w.e.f. August 05, 2026.",
+    "doc_id": "106727477",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106742849",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — The Board of Directors of Time Technoplast Limited ( TTL ) at its meeting held today i.e. on August 26, 2026, inter-alia, transacted and approved the following businesses: 1. In-principle Approval for Merger of TPL Plastech Limited (Subsidiary Company) with Time Technoplast Limited (Holding Company), Subject to Further Approvals, 2. Board Decides Not to Proceed with Acquisition of Ebullient Packag",
+    "doc_id": "106758041",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — In-principle Approval for Merger of TPL Plastech Limited (Subsidiary Company) with Time Technoplast Limited (Holding Company), Subject to Further Approvals",
+    "doc_id": "106758052",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Acquisition — The Board of Directors at its meeting held today, inter-alia, approved an investment of upto Rs. 50 Crores, in one or more tranches towards subscription to Equity Shares of Time Intercontinental Limited.",
+    "doc_id": "106758091",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Bagging/Receiving of orders/contracts — securing order of Rs. 87.53 Crores for supply of Type IV Composite CNG Cylinders - Mobile Storage Cascades for CNG and CGD Network from Well-Established Public Sector Undertaking (PSU)",
+    "doc_id": "106762610",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Commencement of commercial production/operations — Completion of Greenfield Manufacturing Plant at Bhilad, Gujarat (India) and Commencement of Production",
+    "doc_id": "106783569",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Chairman s Speech delivered at the 36th Annual General Meeting of the Company held on Tuesday, 22nd September, 2026'.",
+    "doc_id": "106788241",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Grant of Stock Options under Time Technoplast Limited Employees Stock Option Plan 2017 (as amended)",
+    "doc_id": "106794794",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Cessation — Cessation of Mr. Praveen Kumar Agarwal & Ms. Triveni Makhijani as Non- Executive Independent Director of the company w.e.f. September 27, 2026.",
+    "doc_id": "106798547",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 29, 2026.",
+    "doc_id": "106801239",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Scheme of Arrangement — approval of the scheme of amalgamation (merger by absorption) of TPL Plastech Limited with Time Technoplast Limited and their respective shareholders and creditors.",
+    "doc_id": "106801242",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Time Technoplast Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and other business items.",
+    "doc_id": "106848785",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — Re-appointment of Mr. Bharat Kumar Vageria (DIN: 00183629), Promoter and Co-Founder, as Managing Director of the Company for a period of five years with effect from February 06, 2027, subject to approval of members.",
+    "doc_id": "106848796",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106852337",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of an Additional Order from one of India's leading Public-Sector Oil Marketing Company for Supply of Composite LPG Cylinders for INR 38.14 crore.",
+    "doc_id": "106855507",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Government's Approval for Resumption of New Domestic LPG Connections Exclusively through 10 kg Composite LPG Cylinders Opens Up Significant Growth Opportunities for Company'.",
+    "doc_id": "106886676",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Time Technoplast makes polymer and composite products, mainly industrial packaging such as plastic drums, jerry cans, pails and intermediate bulk containers (IBCs). It sells these business-to-business to specialty chemicals (31% of packaging sales), FMCG (29%), construction chemicals, paints, pharma and lube-oil customers. It has manufacturing in 11 countries and 20 locations in India, and India supplied 65% of H1 FY27 sales against 35% from overseas. Of H1 FY27 revenue of Rs 3,689 crore, 'established products' were 71%: industrial packaging 62%, PE pipes and energy storage 6%, and turf, bins and auto products 3%. 'Value-added products' were 29%: IBCs 13%, composite LPG/CNG/oxygen cylinders 12% and MOX film 4%.",
+  "new": [
+   {
+    "name": "Type IV composite CNG cylinder cascades",
+    "kind": "product",
+    "what": "The company makes lightweight Type IV composite (metal-free) cylinders, supplied as mobile storage 'cascades' to city gas distribution companies. It calls itself the first and only Indian maker with PESO (the Indian explosives and gas-cylinder regulator) approval for Type IV cylinders across LPG, CNG and hydrogen. In FY26 it commissioned a fully automated plant at Morai with capacity of 1,080 cascades. During the year it won two large public-sector orders (Rs 115.56 crore and Rs 87.53 crore). This is the largest and fastest-growing new-technology line in the business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The product line predates the documents; FY25 CNG composite revenue was about Rs 395 crore. The Morai plant was commissioned in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": 273.5,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7.4,
+     "growth_pct": 28.7,
+     "order_book_cr": 210,
+     "order_value_cr": 203.09,
+     "capex_cr": null,
+     "target": "Composite – LPG,CNG, Hydrogen, Fire Extinguishers, etc. volume growth 25-30%",
+     "market": "Total estimated value of business Rs 28,877 crore; estimated Type-IV business of ~Rs 2,200 crore per year (CNG cascades alone Rs 716 crore per year)"
+    },
+    "numbers_note": "Revenue is Rs 2,735 million from the H1 FY27 segment table. The share is taken of H1 total income of Rs 36,899 million. The order value adds the Rs 115.56 crore (F014) and Rs 87.53 crore (F035) orders. The Q2 presentation describes the second order as Rs 83 crore. The order book is the Rs 2,100 million 'strong order book' for CNG cascades in P1, up from Rs 1,850 million in P2.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "H1 FY27 CNG cascade revenue of Rs 273.5 crore is about 7.4% of sales. Management targets 25-30% composite volume growth against a 15% company-wide volume target, which would lift the share only modestly over three years. Management's own estimate of the yearly Type-IV market is ~Rs 2,200 crore.",
+    "earnings_effect": "These are value-added products. Value-added products earned an 18.4% EBITDA margin in H1 FY27, against 13.2% for established products. The company says new product launches will help improve margins and reduce working capital.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "This order reinforces Company's position as India's FIRST & ONLY manufacturer with PESO"
+     },
+     {
+      "doc": "P1",
+      "quote": "Morai with a capacity of 1,080 cascades (~65,000 cylinders)."
+     },
+     {
+      "doc": "F014",
+      "quote": "Order of Rs. 115.56 crores (approx.) received for Supply of Type IV Cylinders - Mobile Storage"
+     }
+    ],
+    "watch": "Revenue depends on lumpy public-sector tenders for gas distribution networks. H1 cascade volume grew 22.1%, below the 25-30% target band."
+   },
+   {
+    "name": "10 kg composite LPG cylinders and the new government LPG connection policy",
+    "kind": "product",
+    "what": "The company has made composite LPG cylinders for over a decade and has supplied state oil marketing companies since 2022. In July 2026 HPCL ordered 1,40,000 ten-kg cylinders, and the order was doubled to 2,80,000 (Rs 76.28 crore) in November. The cylinders are also used in an HPCL–Swiggy Instamart quick-delivery pilot. On 12 December 2026 the government allowed the state oil companies to resume new domestic LPG connections, exclusively through 10 kg composite cylinders, after a ten-month suspension.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "LPG cylinders made for over a decade. Supplies to government oil companies since 2022. Government policy change dated 12 December 2026.",
+    "numbers": {
+     "revenue_cr": 117.5,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 3.2,
+     "growth_pct": 8.0,
+     "order_book_cr": null,
+     "order_value_cr": 76.28,
+     "capex_cr": null,
+     "target": null,
+     "market": "India has ~32.68 Cr active LPG connections and over 50 Cr cylinders in circulation"
+    },
+    "numbers_note": "Revenue is Rs 1,175 million from the H1 FY27 segment table. H1 volume grew 6.9%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "LPG cylinders were Rs 117.5 crore, or 3.2% of H1 FY27 sales, growing 8%. The new policy channels all new connections to 10 kg composite cylinders, but the documents give no volume or revenue estimate to size the uplift.",
+    "earnings_effect": "These are value-added composite products, which carry higher margins than established products (18.4% against 13.2% EBITDA margin in H1 FY27). No separate figure is given for LPG.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "the issuanceof new domestic LPGconnectionsexclusivelythrough 10 kg composite LPGcylinders"
+     },
+     {
+      "doc": "F045",
+      "quote": "to 2,80,000 numbers. Consequently, the total order value has increased from approximately R38.14"
+     },
+     {
+      "doc": "P1",
+      "quote": "The Company has commenced supplies of lightweight Type IV composite LPG cylinders for the HPCL-Swiggy Instamart pilot in Bengaluru, highlighting their suitability for last-mile LPG"
+     }
+    ],
+    "watch": "The policy is days old, LPG revenue grew only 8% in H1, and no figure is given for how many cylinders the oil companies will buy."
+   },
+   {
+    "name": "Composite hydrogen cylinders and storage systems (mobility, rail, drones)",
+    "kind": "technology",
+    "what": "The company holds PESO approvals for Type III and Type IV hydrogen cylinders, including a 250-litre onboard cylinder for buses and trucks approved in April 2026. It has completed flight trials of a hydrogen-powered drone. It has won two trial orders: a Rs 2.30 crore hydrogen storage system for a public-sector unit, and a Rs 2.48 crore storage and fuel delivery system for NTPC's hydrogen locomotive pilot. A partnership with Poppe + Potthoff and Imperial Auto targets complete hydrogen systems.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "PESO Type-III approval in November 2024. First trial order in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 4.78,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global drone market estimated at approximately USD 30 billion"
+    },
+    "numbers_note": "The order value adds the Rs 2.30 crore (F012) and Rs 2.48 crore (F031) trial orders. The P1 presentation rounds the NTPC order to Rs 2.5 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated orders total under Rs 5 crore, about 0.07% of trailing sales of Rs 6,929 crore. No revenue target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "Type IV composite hydrogen cylinders intended for onboard applications in public transportation"
+     },
+     {
+      "doc": "F031",
+      "quote": "advanced composite products, has received a prestigious order worth q2.48 crore to supply"
+     },
+     {
+      "doc": "F007",
+      "quote": "The hydrogen-powered drone has successfully completed initial performance trials and validation"
+     }
+    ],
+    "watch": "Hydrogen mobility in India is at pilot stage, so the orders are trials and commercial scale is unproven."
+   },
+   {
+    "name": "Other composite products (air receiver tanks, fire extinguishers, Type III oxygen cylinders)",
+    "kind": "product",
+    "what": "The 'other composite products' line roughly tripled in H1 FY27. The company is supplying composite air receiver tanks to vehicle makers (OEMs) and has developed 6 kg and 9 kg composite fire extinguishers, which it is moving towards commercial sale. It initially targets the oil refining sector. The documents do not break down which items make up the line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approvals ready in FY26. The line was nil in Q1 FY26.",
+    "numbers": {
+     "revenue_cr": 38.9,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1.1,
+     "growth_pct": 198.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Fire extinguishers: oil refining sector ~800,000 units annually"
+    },
+    "numbers_note": "Revenue is Rs 389 million from the H1 FY27 segment table.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "H1 revenue of Rs 38.9 crore is about Rs 78 crore a year at that run-rate, roughly 1.1% of trailing sales. Even another doubling would stay near 2%.",
+    "earnings_effect": "Classed as value-added products, which carry higher margins. Not stated separately.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company is currently supplying Composite Air Receiver Tanks to OEMs."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Company has developed lightweight, corrosion-resistant 6 kg and 9 kg composite fire extinguishers and is progressing towards commercialization."
+     }
+    ],
+    "watch": "The base is small, and fire extinguishers are not yet commercialised."
+   },
+   {
+    "name": "Stationary batteries for data centres and the power sector (PowerBuild Batteries)",
+    "kind": "partnership",
+    "what": "PowerBuild Batteries, a subsidiary, signed a multi-year exclusive agreement to distribute Monbat AD's VRLA stationary batteries in India. It targets data centres, IT and BFSI (banking, financial services and insurance) customers. It has also received CPRI (Central Power Research Institute) certification for its own OPzS tubular stationary batteries for the power sector. This extends its existing energy-storage business into new customer classes.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Monbat agreement February 2026. CPRI certification March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for these batteries.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Under this arrangement, PowerBuild will exclusively distribute maintenance-free, advanced Valve"
+     },
+     {
+      "doc": "F015",
+      "quote": "Central Power Research Institute (CPRI)under standard is 1651:2013for its OPzs stationary"
+     }
+    ],
+    "watch": "No sales have been reported, and distribution of a third party's batteries may earn thin margins."
+   },
+   {
+    "name": "IBC capacity expansion (Silvassa, Bhuj, USA)",
+    "kind": "capacity",
+    "what": "The company completed an automated 150,000-unit-a-year IBC line at Silvassa. Phase II will double this to 300,000 by end-FY27. It added IBC capacity at Bhuj in H1 FY27 and is adding an IBC line and a drum line at its Georgia, USA plant to offset tariffs. IBCs are its largest value-added product.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Silvassa Phase I in FY26. Bhuj in H1 FY27. Georgia plant operating since May 2025.",
+    "numbers": {
+     "revenue_cr": 489.0,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 13.3,
+     "growth_pct": 30.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "capacity to 300,000 IBCs per annum by the end of FY27; packaging volume growth 11-13%",
+     "market": "IBCs: 3.5 Mn units in Asia, 18.5 Mn units globally (1 Mn in India)"
+    },
+    "numbers_note": "Revenue is Rs 4,890 million for IBCs including inner containers. H1 volume grew 14.1%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "IBCs are already 13.3% of H1 FY27 sales and are growing 30.7% in value. Planned capacity doubles to 300,000 units at Silvassa.",
+    "earnings_effect": "IBCs sit in value-added products, which earned an 18.4% EBITDA margin in H1 FY27 against 13.2% for established products.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "capacity to 300,000 IBCs per annum by the end of FY27."
+     },
+     {
+      "doc": "P1",
+      "quote": "We have established additional IBC manufacturing capacity at its Bhuj facility to"
+     }
+    ],
+    "watch": "This is an extension of an established line, so it adds growth but not a new business."
+   },
+   {
+    "name": "PE pipes expansion including the Systoverse acquisition",
+    "kind": "acquisition",
+    "what": "The company bought 76% of Systoverse Private Limited in June 2026 to strengthen its HDPE pipe business and enter Maharashtra, with total projected investment of about Rs 25 crore. It also expanded pipe capacity at Gummidipoondi and is building plants for packaging and PE pipes at Sanand, Cuttack and Chiplun for FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Acquisition completed 10 June 2026.",
+    "numbers": {
+     "revenue_cr": 172.8,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 4.7,
+     "growth_pct": 26.6,
+     "order_book_cr": 195,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "PE Pipes volume growth 20-25%",
+     "market": null
+    },
+    "numbers_note": "Revenue is Rs 1,728 million. The order book is the Rs 1,950 million in P1, down from Rs 2,350 million in P2. The capex figure is the ~Rs 25 crore projected Systoverse investment.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "PE pipes were 4.7% of H1 FY27 sales. At the targeted 20-25% volume growth, against a 15% company-wide target, the share would edge toward 5-7%.",
+    "earnings_effect": "Pipes are in established products (13.2% EBITDA margin in H1 FY27). The Systoverse effect is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Acquired a 76% stake in Systoverse Private Limited to strengthen the HDPE pipe business and expand presence in Maharashtra."
+     },
+     {
+      "doc": "F017",
+      "quote": "(HDPE)Pipe portfolio and drive inorganic growth, has entered a Memorandum of Understanding"
+     }
+    ],
+    "watch": "H1 pipe volume grew only 10.3%, well below the 20-25% target, and the order book fell."
+   },
+   {
+    "name": "Polymer recycling plants (Time Ecotech)",
+    "kind": "capacity",
+    "what": "A wholly owned subsidiary commissioned a fully automated recycling plant at Bhilad with 12,000 MT a year of capacity for captive use. It is the first of three planned recycling plants. It supplies recycled raw material and supports compliance with post-consumer recycled (PCR) content rules.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned in Q4 FY26. North and South India recycling expansion is planned for FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "first of three planned recycling plants across India",
+     "market": null
+    },
+    "numbers_note": "Capacity is 12,000 MT a year, captive.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Output is for captive consumption, and no external sales are stated.",
+    "earnings_effect": "Described as enhancing long-term cost efficiency and supporting PCR compliance.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The facility has an annual capacity of 12,000 MT for captive"
+     }
+    ],
+    "watch": "Any cost benefit is not quantified."
+   },
+   {
+    "name": "Automated pails plant at Bhilad",
+    "kind": "capacity",
+    "what": "The company built a robot-automated greenfield plant at Bhilad for conical polymer pails and injection-moulded products. It has 6,000 tonnes of annual capacity and cost about Rs 24 crore. Production was scheduled from 25 September 2026.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Production scheduled from 25 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 24,
+     "target": "turnover of approximately Rs. 100 crores at an estimated capacity utilization of 90%",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Rs 100 crore of turnover at 90% utilisation is about 1.4% of trailing sales of Rs 6,929 crore.",
+    "earnings_effect": "Automation is meant to reduce human intervention and administration costs.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "crores (approx.). At an estimated capacity utilization of 90%, the plant is expected to generate a"
+     }
+    ],
+    "watch": "This is incremental capacity in an existing product."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-17",
+    "what": "Type IV composite CNG mobile storage cascades for city gas distribution networks",
+    "customer": "A public sector undertaking (not named)",
+    "value_cr": 115.56,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Order of Rs. 115.56 crores (approx.) received for Supply of Type IV Cylinders - Mobile Storage"
+   },
+   {
+    "date": "2026-08-31",
+    "what": "Type IV composite CNG mobile storage cascades",
+    "customer": "A public sector undertaking that is a JV of two Maharatna PSUs",
+    "value_cr": 87.53,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "Cascades valued at approximately Rs. 87.53 Crores."
+   },
+   {
+    "date": "2026-11-11",
+    "what": "HPCL composite LPG order doubled from 1,40,000 to 2,80,000 ten-kg cylinders (total Rs 76.28 crore; original Rs 38.14 crore on 2026-07-17)",
+    "customer": "Hindustan Petroleum Corporation Limited (HPCL)",
+    "value_cr": 76.28,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "to 2,80,000 numbers. Consequently, the total order value has increased from approximately R38.14"
+   },
+   {
+    "date": "2025-12-31",
+    "what": "Conipack pails for HPCL, to be delivered over two years",
+    "customer": "Hindustan Petroleum Corporation Limited (HPCL)",
+    "value_cr": 51,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Company (OMC), valued at approximately %51 crore, for the supply of Rigid Packaging Products"
+   },
+   {
+    "date": "2026-11-07",
+    "what": "Exclusive annual contract for drums, jerry cans and IBCs, won by the Saudi subsidiary",
+    "customer": "Methanol Chemicals Company (CHEMANOL), Saudi Arabia",
+    "value_cr": 35,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "Sub: ReceivedOrder of Rs.35 Crores(USD3.68 Million) approx. by Wholly Owned Subsidiaryin"
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Type IV composite hydrogen storage cascade and fuel delivery system for a hydrogen locomotive pilot",
+    "customer": "NTPC Limited, through EPC partner Concorde Control Systems",
+    "value_cr": 2.48,
+    "new_segment": true,
+    "doc": "F031",
+    "quote": "advanced composite products, has received a prestigious order worth q2.48 crore to supply"
+   },
+   {
+    "date": "2026-02-14",
+    "what": "First trial order for a Type IV composite hydrogen storage system (200 kg at 250 bar)",
+    "customer": "A Navaratna energy PSU, through an EPC contractor",
+    "value_cr": 2.3,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "We are pleased to announce that we have secured our First Trial Order for a Type IV Composite"
+   }
+  ],
+  "order_book": {
+   "value_cr": 780,
+   "as_of": "Q2 FY27 presentation, 5 November 2026. This is the sum of three stated figures: confirmed packaging tenders Rs 375 crore, CNG cascades Rs 210 crore and PE pipes Rs 195 crore. The Q1 figures were Rs 390, 185 and 235 crore.",
+   "doc": "P1",
+   "quote": "Strong order book- Composite Cylinders"
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-09",
+    "kind": "partnership",
+    "with": "Poppe + Potthoff GmbH (Germany) and Imperial Auto Industries Ltd",
+    "what": "Strategic partnership to develop and deploy hydrogen system solutions in India",
+    "opens": "Complete hydrogen systems, beyond supplying cylinders alone",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Delhi, have entered into a strategic partnership to jointly develop and deploy comprehensive"
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "partnership",
+    "with": "Monbat AD, Bulgaria (through subsidiary PowerBuild Batteries)",
+    "what": "Multi-year exclusive distribution of VRLA stationary batteries in India",
+    "opens": "Data centre, IT and BFSI battery customers",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Under this arrangement, PowerBuild will exclusively distribute maintenance-free, advanced Valve"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "acquisition",
+    "with": "Systoverse Private Limited",
+    "what": "76% stake bought on a net-asset basis",
+    "opens": "HDPE pipe manufacturing presence in Maharashtra",
+    "value_cr": 25,
+    "doc": "P1",
+    "quote": "Acquired a 76% stake in Systoverse Private Limited to strengthen the HDPE pipe business and expand presence in Maharashtra."
+   },
+   {
+    "date": "2026-07-16",
+    "kind": "partnership",
+    "with": "HPCL (HPCL–Instamart quick-commerce pilot)",
+    "what": "Supplier of Type IV composite LPG cylinders for on-demand delivery",
+    "opens": "A quick-commerce distribution channel for composite LPG cylinders",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "has supplied Type IV Composite Cylinders to HPCL, pursuant to a pilot project, in its capacity as a"
+   },
+   {
+    "date": "2026-09-29",
+    "kind": "acquisition",
+    "with": "TPL Plastech Limited (listed subsidiary, about 75% owned)",
+    "what": "Board-approved merger by absorption, appointed date 1 April 2026, subject to NCLT approval",
+    "opens": "Group consolidation and rearrangement of plants and product lines; no new business",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "The Board has approved the Scheme of Merger by Absorption of TPL Plastech Limited, a subsidiary, with Time Technoplast Limited (the parent company, which holds 75% of TPL Plastech"
+   },
+   {
+    "date": "2026-08-26",
+    "kind": "acquisition",
+    "with": "Time Intercontinental Limited",
+    "what": "Board approved investment of up to Rs 50 crore in equity shares",
+    "opens": "Not stated",
+    "value_cr": 50,
+    "doc": "F034",
+    "quote": "approved an investment of upto Rs. 50 Crores, in one or more tranches towards subscription to Equity Shares of Time Intercontinental Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The government allowed state oil companies to resume new domestic LPG connections, after a ten-month suspension, exclusively through 10 kg composite cylinders.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F046",
+    "quote": "the issuanceof new domestic LPGconnectionsexclusivelythrough 10 kg composite LPGcylinders"
+   },
+   {
+    "condition": "Polymer input prices pushed revenue growth (32%) well above volume growth (14%). Costs are passed on, but EBITDA margin fell from 14.8% to 13.3%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Highlighting the company’s ability to pass on the input costs to the"
+   },
+   {
+    "condition": "Geopolitical conflict in West Asia and Russia–Ukraine; the company says it has stayed resilient.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "While geopolitical risks remain elevated due to the ongoing Russia-Ukraine conflict and intermittent"
+   },
+   {
+    "condition": "Industrial packaging is shifting from metal to polymer, and demand for IBCs is rising.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Shift from metal to polymer packaging due to technical and operational"
+   },
+   {
+    "condition": "US tariffs, which the company is countering by manufacturing locally in Georgia.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Improves customer service levels while mitigating the impact of tariffs through local"
+   }
+  ],
+  "summary": "The company is mainly an established industrial-packaging maker. Its most meaningful newer business is composite cylinders: composite products were Rs 430 crore, or 11.7% of H1 FY27 sales, of which CNG cascades were Rs 273.5 crore (7.4%), growing about 29%. Composite cylinders are backed by a Rs 210 crore cascade order book and two large public-sector orders. The freshest development is the government's 12 December 2026 decision to route all new domestic LPG connections through 10 kg composite cylinders. LPG cylinders are only 3.2% of sales today and the documents give no volume estimate, so the size of the opportunity is unproven. Hydrogen cylinders, drones, fire extinguishers and batteries for data centres are at trial or early-sale stage, with under Rs 5 crore of stated hydrogen orders, and are unlikely to pass 2% of sales soon. These value-added lines earn about 18% EBITDA margins against about 13% for established products, so mix gains could support margins. In practice, group margin fell from 14.8% to 13.3% in Q2 on higher input prices. The four call-transcript documents contain only cover letters with links, so there is no management commentary from the calls. Between the Q1 and Q2 presentations, the company dropped the planned Ebullient Packaging acquisition and the PE-pipe order book fell from Rs 235 crore to Rs 195 crore.",
+  "nothing_new_because": null
+ }
+}

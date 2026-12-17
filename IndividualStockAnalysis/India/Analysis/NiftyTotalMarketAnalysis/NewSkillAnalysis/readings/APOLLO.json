@@ -1,0 +1,1695 @@
+{
+ "symbol": "APOLLO",
+ "stamp": "b5764e4caef3c9f9ba8e64739cfe0057",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:13",
+ "usage": {
+  "input": 106903,
+  "output": 29624,
+  "seconds": 234
+ },
+ "cost_usd": 1.020092,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1184.0,
+   "sales_prev_ttm_cr": 669.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 388.0,
+   "sales_growth_latest_quarter": 0.7244444444444444,
+   "opm_pct": 29.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 483
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106831653",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735695",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733555",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634914",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531426",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-29",
+    "title": "Investor presentation",
+    "doc_id": "106799358",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106750456",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106440470",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106447487",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Press Release\".",
+    "doc_id": "106447499",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Press Release\".",
+    "doc_id": "106447505",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 19, 2025.",
+    "doc_id": "106450266",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452558",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Business Update'.",
+    "doc_id": "106453737",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"Press Release\".",
+    "doc_id": "106454335",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454689",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106455223",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 26, 2025.",
+    "doc_id": "106455224",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456179",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106458866",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459005",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 02, 2025.",
+    "doc_id": "106459327",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463761",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"AMS Press Release\".",
+    "doc_id": "106471903",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473439",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 22, 2025.",
+    "doc_id": "106474222",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474259",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476813",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106477588",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483387",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484824",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485658",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492006",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492009",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501326",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Apollo Micro Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526257",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526261",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526380",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526475",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526478",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526479",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106532160",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106549384",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560706",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560713",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Business Update'.",
+    "doc_id": "106584626",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592521",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106614096",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106619046",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Apollo Micro Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627534",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of G H Reddy cost auditor as Other of the company w.e.f. May 18, 2026.",
+    "doc_id": "106627583",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of E Sateesh Reddy Internal Auditor as Other of the company w.e.f. May 18, 2026.",
+    "doc_id": "106627584",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Press release\".",
+    "doc_id": "106628072",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106628094",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106628113",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106628819",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106630773",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106650940",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106650950",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657801",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657827",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106665909",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106671364",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 06, 2026.",
+    "doc_id": "106688318",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "News Verification — The Exchange has sought clarification from Apollo Micro Systems Limited with respect to recent news item captioned Apollo Micro Systems nears deal to buy Premier Explosives. The response from the Company is awaited.",
+    "doc_id": "106692386",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 09, 2026.",
+    "doc_id": "106692618",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Press Release\".",
+    "doc_id": "106692646",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "News Verification — The Exchange has sought clarification from Apollo Micro Systems Limited with respect to recent news item captioned Apollo Micro Systems nears deal to buy Premier Explosives. The response from the Company is attached.",
+    "doc_id": "106693228",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694602",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698435",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'business updates'.",
+    "doc_id": "106706245",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release\".",
+    "doc_id": "106706255",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Intimation of Trading Approval'.",
+    "doc_id": "106708254",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106713235",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release\".",
+    "doc_id": "106713265",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106718867",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release\".",
+    "doc_id": "106718869",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106726009",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Apollo Micro Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733107",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Press Release for the quarter ended 30th June 2026\".",
+    "doc_id": "106733124",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Investor presentation'.",
+    "doc_id": "106733179",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733193",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733195",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-16",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106746346",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746733",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753047",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753598",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 08, 2026.",
+    "doc_id": "106774999",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781135",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781729",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106788359",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106790155",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — Cumulative Capital Private Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "doc_id": "106806672",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106824471",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — Apollo Micro Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827574",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Investor presentation'.",
+    "doc_id": "106827613",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"AMS Press Release\".",
+    "doc_id": "106827627",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106827635",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106827646",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829430",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829431",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'AMS Update on Open Offer made to public shareholders of Premier Explosives Ltd'.",
+    "doc_id": "106838910",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106841856",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Clarification'.",
+    "doc_id": "106843095",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106863359",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106864803",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868463",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873352",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879822",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881334",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885516",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885849",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Apollo Micro Systems designs and makes electronic, electro-mechanical and engineering subsystems for Indian weapons: missile guidance and onboard computers, actuation systems, torpedo homing, fire control and avionics. Its customers are DRDO, defence public sector companies (BDL, BEL, HAL), the armed forces and private system integrators. Since November 2025 it also owns IDL Explosives, which sells bulk industrial explosives mainly to Coal India subsidiaries. The documents give no formal segment split. In Q1 FY27 consolidated revenue was ₹251 crore against standalone (core electronics) revenue of ₹156 crore, so subsidiaries, chiefly IDL, supplied the rest. FY26 consolidated revenue was ₹904 crore, and management said export revenue is nil.",
+  "new": [
+   {
+    "name": "IDL Explosives – bulk industrial explosives subsidiary",
+    "kind": "acquisition",
+    "what": "Through its subsidiary Apollo Defence Industries, the company bought 100% of IDL Explosives from GOCL. The deal completed in November 2025, and IDL has been consolidated from 16 November 2025. IDL makes bulk and cartridge explosives for coal mining, holds a Coal India running contract and has a new 9,000 MT silo plant near Asansol. Management calls IDL the base for its move into defence-grade explosives. IDL was loss-making and is being restructured.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed 17 November 2025; consolidated from 16 November 2025",
+    "numbers": {
+     "revenue_cr": 380,
+     "revenue_period": "IDL's last full year as stated on the May 2026 call ('little less than INR380 crores')",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 480,
+     "order_value_cr": 419.4,
+     "capex_cr": null,
+     "target": "EBITDA positive in Q4 FY26 and PAT positive in Q1 FY27; management says it is 'going to be positive, fully positive from the next financial year'. Revenue to 'continue to maintain a similar level of performance'.",
+     "market": null
+    },
+    "numbers_note": "The ₹419.40 crore is the Coal India running contract (INR 4,193.96 million, F023). The ₹480 crore order book is as of 8 August 2026; in February 2026 it was about ₹500 crore. No acquisition price is stated in these documents.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "IDL's roughly ₹380 crore a year is about 32% of trailing sales of ₹1,184 crore. Management expects IDL revenue to stay at a similar level while it guides 40–45% annual growth for the group, so IDL's share should fall over three years.",
+    "earnings_effect": "IDL lowers consolidated margins. It was loss-making, and in February 2026 management said there 'will definitely be a margin dilution'. It turned EBITDA positive in Q4 FY26 and only thinly PAT positive in Q1 FY27, in a business management calls 'shrinking margin'.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "IDL last year performance stood at around INR380 crores, little less than INR380 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "at INR1,704 crores, which includes an order book of INR480 crores at Ideal Explosives Limited,"
+     },
+     {
+      "doc": "T2",
+      "quote": "And this financial year, you know, Q1, it is PAT positive"
+     }
+    ],
+    "watch": "The turnaround of a low-margin, volume-driven Coal India business is still in progress, and the promised margin improvement depends on new plants that have not started."
+   },
+   {
+    "name": "Defence-grade explosives, warheads, rocket motors and artillery ammunition",
+    "kind": "business_line",
+    "what": "The group is building capability to make military explosives (HMX and TNT licences granted to IDL) and to fill warheads, rocket motors and artillery ammunition. It signed a ₹1,500 crore greenfield MoU with the Telangana government for this purpose, and the company received a lifetime DPIIT licence to manufacture ammunition and missiles. Filled 155 mm shells have been given to the Indian Army for testing via Premier Explosives. This would make the company a complete-ammunition maker rather than only an electronics supplier.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "HMX/TNT licence December 2025; Telangana MoU December 2025; ammunition licence April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1500,
+     "target": "In February 2026 the MD said 'another six months' time we definitely going to start producing defense-grade explosive'.",
+     "market": null
+    },
+    "numbers_note": "₹1,500 crore is the estimated investment under the Telangana MoU. The ₹300 crore (₹30,000 lakh) Hardware Park facility for Grad rockets, anti-tank mines and artillery munitions is stated to be part of that MoU.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for defence explosives or ammunition, only the planned investment.",
+    "earnings_effect": "Management says in-house explosives will improve margins compared with outsourcing them. It also says current explosive consumption is 'very minuscule'.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "The proposed project, with an estimated investment of approximately ₹1500 Crores, is aimed at"
+     },
+     {
+      "doc": "F017",
+      "quote": "IDL Explosives Limited has been granted with Industrial License (IL)"
+     },
+     {
+      "doc": "T2",
+      "quote": "Complete, filled shells provided to Indian Army."
+     }
+    ],
+    "watch": "No defence explosive or ammunition orders are stated yet, the capex is large, and the earlier six-month production timeline is not confirmed as met."
+   },
+   {
+    "name": "Acquisition of control of Premier Explosives (propellants and propulsion)",
+    "kind": "acquisition",
+    "what": "In July 2026 the company signed a deal to buy the 41.33% promoter stake in Premier Explosives for about ₹1,550 crore in cash. It also completed a 26% open offer at ₹698 a share and deposited ₹986.35 crore for it. Premier makes propulsion systems for space and weapon uses. Management says the deal gives it the whole missile and weapon value chain and lets it become a prime OEM for its own rockets and munitions. Funding comes from a large preferential issue of shares and warrants, completed on 11 December 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Share purchase agreement 9 July 2026; open offer ran 12–26 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2536.35,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Value is ₹1,550 crore for the promoter stake (T2) plus ₹986.35 crore for the open offer (F095). The documents give no Premier revenue or profit. CCI said only that its FY26 turnover is below ₹1,250 crore. The preferential issue was ₹951.14 crore of shares plus ₹2,371.09 crore of warrants as originally sized.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Premier's sales and earnings are not stated in the documents, and management declined to comment on its order book while the deal was pending.",
+    "earnings_effect": "Management says in-house explosives and propellants will improve margins compared with outsourcing. It gives no figures. The purchase is funded by substantial equity dilution.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have entered into a definitive agreement to acquire 41.33% promoter stake in Premier"
+     },
+     {
+      "doc": "T2",
+      "quote": "Explosives Limited for approximately INR1,550 crores through an all-cash transaction, marking"
+     },
+     {
+      "doc": "F097",
+      "quote": "the number of shares acquired is to be read as 1,39,77,911"
+     }
+    ],
+    "watch": "This is a very large cash deal (about ₹2,536 crore, roughly twice trailing sales) for a business whose financials are not disclosed here, funded by issuing many new shares."
+   },
+   {
+    "name": "Underwater mines as production partner (MIGM, moored mine, limpet mines)",
+    "kind": "product",
+    "what": "The company is DRDO's production partner for the Multi-Influence Ground Mine (MIGM), India's first indigenous naval mine of its class. The Ministry of Defence has accorded its Acceptance of Necessity. It has also completed blast trials of limpet mines and is to sign as production partner for the deep-water moored mine. These are complete weapons rather than subsystems, and management expects the MIGM purchase order around December 2026 or January 2027, with production from FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Production-partner status stated in FY26; MIGM AoN and handover ceremony by September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We are expecting MIGM 70% order' of a ₹3,500 crore programme, 1,000 units over about 3 years, with 20% advance. Limpet mine orders 'maybe 4th quarter onwards'. Moored mine orders 'next financial year only'.",
+     "market": "Mine variants 'in very immediate market size of something like INR4,000 crores to INR4,500 odd crores' (May 2026)."
+    },
+    "numbers_note": "70% of ₹3,500 crore is about ₹2,450 crore. In February 2026 management cited about ₹2,500 crore for the mine order; the August 2026 call is preferred. No order has been received yet.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "About ₹2,450 crore spread over three years is roughly ₹800 crore a year. That is about two-thirds of trailing sales of ₹1,184 crore, if the order comes as expected.",
+    "earnings_effect": "Management says large production orders bring a significant improvement in cost of goods, and the 20% advance helps working capital. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This is very good encouragement to our company, definitely. We are expecting MIGM 70% order we are, in fact, we are expecting from this INR3,500 crores deal."
+     },
+     {
+      "doc": "F083",
+      "quote": "The Acceptance of Necessity (AoN) for MIGM has already been accorded"
+     },
+     {
+      "doc": "T2",
+      "quote": "the this total budget is INR3,500 crores kind of thing."
+     }
+    ],
+    "watch": "The MIGM order has slipped repeatedly (in February 2026 DAC approval was expected 'this month'), and the 70% share and timing are management's expectation, not a contract."
+   },
+   {
+    "name": "Bulk production orders for missile subsystems (QRSAM, Akash-NG, Pinaka)",
+    "kind": "order",
+    "what": "Programmes where Apollo already supplies guidance, onboard computers and actuation systems are moving from development into bulk production. QRSAM and Akash-NG are each looking at about 1,000 missiles, and the Army is negotiating 2,000 Pinaka rockets. Management says this shifts its revenue from development orders to large production orders, which it expects to lift margins. Execution is expected from the next financial year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "DAC clearances cited from the February 2026 call; orders expected in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By end of FY27, 'a single order more than INR2,500 crores, INR3,000 crores, which will cumulatively bring... our order book to INR3,500 crores to INR4,000-odd crores'. Revenue growth guidance of 40% to 45%.",
+     "market": "QRSAM: more than ₹1 crore of Apollo content per missile, first phase 1,000 missiles. Akash-NG: same value, 1,000 missiles. Pinaka: ₹85 lakh per rocket, 2,000 rockets across 2–3 vendors."
+    },
+    "numbers_note": "1,000 QRSAM missiles at over ₹1 crore each implies more than ₹1,000 crore; Akash-NG is similar. Apollo's share of the Pinaka order across vendors is not stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "QRSAM and Akash-NG alone imply more than ₹2,000 crore of Apollo content, against trailing sales of ₹1,184 crore, though spread over several years.",
+    "earnings_effect": "Management says margins improve once large-scale production orders arrive: 'There's a significant improvement at a COGS level'. Until then cost of goods stays near 70% of revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, each missile INR1 crores plus component will be there."
+     },
+     {
+      "doc": "T2",
+      "quote": "INR85 lakhs for each Pinaka we are supplying."
+     },
+     {
+      "doc": "T5",
+      "quote": "There's a significant improvement at a COGS level will happen once a large-scale production"
+     }
+    ],
+    "watch": "These orders were also expected 'before March' 2026 and had not arrived by the August call, so timing is the key risk."
+   },
+   {
+    "name": "Autonomous maritime systems (SAVIOR-ASW semi-submersible, USV swarms)",
+    "kind": "technology",
+    "what": "The Indian Navy awarded a Make-II prototype sanction order to design and demonstrate SAVIOR-ASW. It is an unmanned semi-submersible vessel for anti-submarine surveillance using acoustic sensors and AI-based target classification. Management calls it the company's formal entry into autonomous maritime warfare and plans swarms of unmanned surface vessels. It is investing heavily in autonomy across land, air and sea.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Prototype sanction order announced 22 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Prototype within about 18 months, with orders possibly a year after that; the MD said the Navy expects it in the next financial year.",
+     "market": "Management says the market is 'very humongous', with each of 2–3 players able to enjoy 'few thousands of crores worth orders'."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no programme value or quantity, and production orders depend on prototype success.",
+    "earnings_effect": "This is an investment phase: management says the company 'will be heavily investing' in autonomy this year and next.",
+    "evidence": [
+     {
+      "doc": "F064",
+      "quote": "This is a prestigious and landmark order for the Company marking its formal entry into"
+     },
+     {
+      "doc": "T2",
+      "quote": "going forward, we'll also be building a swarm of autonomous USVs, actually."
+     },
+     {
+      "doc": "T2",
+      "quote": "heavily investing on the autonomy segment in land, air as well as in the sea."
+     }
+    ],
+    "watch": "Make-II prototypes carry no assured production order, and revenue is likely years away."
+   },
+   {
+    "name": "IPREK 500 kg precision-guided smart bomb kit and aerial bombs",
+    "kind": "product",
+    "what": "The Indian Air Force awarded a Make-II prototype sanction order to develop IPREK, a kit that converts existing 500 kg bombs into precision weapons. It can be released from 80–100 km and lands within 3 metres, using India's NavIC navigation. This makes the company a prime OEM in precision-guided munitions. The company has also tested nine variants of 1–25 kg aerial bombs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Prototype sanction order announced 28 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Press release cites '500+' IPREK units in the initial procurement phase after successful trials. The MD says the Air Force holds 'thousands of inventory' to convert."
+    },
+    "numbers_note": "No per-unit price is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A unit count is given but no value per unit or timeline for production orders.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F067",
+      "quote": "This empanelment marks AMS's entry into India's precision guided munition (PGM)"
+     },
+     {
+      "doc": "F067",
+      "quote": "The project pertains to the design, development, and prototype demonstration of the 500 Kg"
+     },
+     {
+      "doc": "T2",
+      "quote": "And aerial bombs we have already established, 1 kg to 25 kg, some 9 variants already testing we"
+     }
+    ],
+    "watch": "Prototype trials must succeed under Make-II before any production order."
+   },
+   {
+    "name": "Safety & Detonation Device for the Indian Navy",
+    "kind": "product",
+    "what": "The company has handed over an indigenously designed Safety & Detonation Device to the Indian Navy, replacing an imported item. Management expects production orders and follow-on programmes, including maintenance and future weapons.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Handover announced 31 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or quantity is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F069",
+      "quote": "has successfully handed over the indigenously developed Safety & Detonation Device (SDD) to the Indian"
+     },
+     {
+      "doc": "F069",
+      "quote": "The Company expects this indigenisation success to translate into a healthy pipeline of production orders"
+     }
+    ],
+    "watch": "Production orders are only expected, not received."
+   },
+   {
+    "name": "Exports",
+    "kind": "geography",
+    "what": "The company received its first export order, worth about ₹16.98 crore, in November 2025, and IDL won a ₹1.5 crore export order for cartridge explosives. Management says export revenue is still nil. It is submitting offers abroad but holding back on mass-production export work until Unit 3 is fully running. Exports need Ministry of Defence clearance product by product.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First export order November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 16.98,
+     "capex_cr": null,
+     "target": "'for next financial year for sure, there will be a sizable orders' from exports; exports are excluded from the 40–45% growth guidance.",
+     "market": null
+    },
+    "numbers_note": "USD 1,892,500 converted at the company's own stated figure of ₹16.98 crore. Share of sales is 0 per management's statement that export revenue is nil.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one ₹16.98 crore order, about 1.4% of trailing sales, is stated, and no export target is quantified.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "received an export order valued at USD 18,92,500 (equivalent to approximately INR 16.98 crores)."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, currently, the export revenue is nil."
+     },
+     {
+      "doc": "T2",
+      "quote": "but for next financial year for sure, there will be a sizable orders, which will be pulled in terms of the export"
+     }
+    ],
+    "watch": "Export orders depend on government clearance and on Unit 3 being ready."
+   },
+   {
+    "name": "Unit 3 and Hardware Park expansion (rockets, mines, munitions integration)",
+    "kind": "capacity",
+    "what": "Phase 1 of Unit 3 at Hardware Park was partly commissioned at a ₹150 crore outlay, and first-phase production has started, with full operation expected before March 2027. Land was added for a further ₹300 crore facility to make and test Grad rockets, anti-submarine rockets, anti-tank mines and artillery munitions. Management says total facility size will grow 12–13 times and that the new plant is needed for exports and mass production.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase 1 partly commissioned by October 2025; land allotment January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full production 'before March '27'.",
+     "market": null
+    },
+    "numbers_note": "Stated outlays are ₹150 crore for phase 1, a further ₹100–150 crore on adjoining land, ₹300 crore (₹30,000 lakh) for the new plots, and ₹27.59 crore for the land itself. They are listed separately because the documents do not give a single total.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue capacity figure is given for the new facilities.",
+    "earnings_effect": "Management says depreciation will rise and employee costs are increasing ahead of the expansion. It also says in-house test facilities will improve working capital over time.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "already commissioned partly in the October end, with a INR150 crores outlay"
+     },
+     {
+      "doc": "F028",
+      "quote": "estimated investment of ₹30,000 lakhs."
+     },
+     {
+      "doc": "T5",
+      "quote": "up to 12x to 13x times, the facility will increase."
+     }
+    ],
+    "watch": "The capacity build is far ahead of confirmed production orders, which raises fixed costs if orders slip."
+   },
+   {
+    "name": "Unmanned aerial systems and loitering munitions",
+    "kind": "product",
+    "what": "The company won a ₹100.25 crore order from a private company to supply unmanned aerial systems to the Ministry of Defence within four months. It holds a DPIIT licence covering UAVs. In November 2026 it signed an MoU with Redon Systems for tethered drones and multi-barrel loitering munitions.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "UAS order December 2025; Redon MoU 18 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100.25,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "INR 1,002.47 million converted to ₹100.25 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One ₹100.25 crore order equals about 8.5% of trailing sales, but it was a four-month job, and no repeat pipeline is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "has received orders amounting to INR 1,002.47 million from a private company, deliverable to"
+     },
+     {
+      "doc": "F099",
+      "quote": "Systems Private Limited, Hyderabad, for collaboration in the field of Tethered drone systems and"
+     }
+    ],
+    "watch": "The order may be a one-off, and the drone work relies on partners rather than the company's own platform."
+   },
+   {
+    "name": "Land systems entry (A-Thon Allterrain stake)",
+    "kind": "acquisition",
+    "what": "Apollo Defence Industries signed a binding expression of interest to buy up to 26% of A-Thon Allterrain, described as the group's strategic entry into land systems, and intends to raise the stake later. Management had already said land systems were historically limited for Apollo and that it is targeting fire control, tanks, infantry vehicles, artillery and vehicle-mounted counter-drone systems.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Expression of interest 17 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No deal value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or value is given for A-Thon or for land systems.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F098",
+      "quote": "17 November 2026, entered into a Binding Expression of Interest (\"EOI\") with A-Thon Allterrain"
+     },
+     {
+      "doc": "T4",
+      "quote": "land systems has historically been limited, however, this is now changing in a deliberate and"
+     }
+    ],
+    "watch": "The deal is subject to due diligence and definitive agreements."
+   },
+   {
+    "name": "Electric machines, generators and drives (IEC Group acquisition)",
+    "kind": "acquisition",
+    "what": "Apollo Defence Industries issued a binding expression of interest to buy 100% of the Bengaluru-based IEC Group (Integrated Electric Co, IE Power Technologies and Integrated Services). This would add design and manufacture of electrical rotating machines, generators and drives for electric propulsion, onboard power and actuation in defence platforms.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Expression of interest 23 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value or IEC financials appear in the visible text.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F100",
+      "quote": "The proposed acquisition marks the entry of the Apollo Micro Systems Limited group into"
+     },
+     {
+      "doc": "F100",
+      "quote": "indigenous design and manufacture of electrical rotating machines, generators and drives."
+     }
+    ],
+    "watch": "This is only an expression of interest, and the size and cost are unknown."
+   },
+   {
+    "name": "DRDO technology transfers (directed-energy weapons, laser homing, Pralay)",
+    "kind": "technology",
+    "what": "DRDO has transferred to the company technology for a 10 kW laser directed-energy weapon and its electro-optical tracking system, a semi-active laser homing system, and five technologies for Pralay and a strategic computing and navigation programme. Under these transfers the company receives design and manufacturing know-how and becomes a production agency for these systems.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Directed-energy transfers December 2025; laser homing September 2026; Pralay December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "On directed-energy weapon orders: 'It will take some more time.'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order or programme values are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "1. Transfer of Technology – Multi-Channel 10 kW Laser DEW System"
+     },
+     {
+      "doc": "F103",
+      "quote": "The Transfers of Technology comprise two technologies forming part of the Pralay project, and three technologies"
+     },
+     {
+      "doc": "T5",
+      "quote": "No, sir. It will take some more time."
+     }
+    ],
+    "watch": "A technology transfer gives the right to produce, not an order, and the timing of production orders is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-07",
+    "what": "Orders from DRDO, defence PSUs and private companies",
+    "customer": "DRDO, Defence PSUs, private companies",
+    "value_cr": 439.77,
+    "new_segment": false,
+    "doc": "F102",
+    "quote": "aggregating to INR 4,397.69 Million"
+   },
+   {
+    "date": "2025-12-31",
+    "what": "IDL running contract for bulk explosives (plus ₹1.5 crore export order for cartridge explosives)",
+    "customer": "Subsidiaries of Coal India Limited",
+    "value_cr": 419.4,
+    "new_segment": true,
+    "doc": "F023",
+    "quote": "explosives to Subsidiaries of Coal India Limited amounting to INR 4193.96 Million and an export"
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Orders from DRDO, defence PSUs and private industries",
+    "customer": "DRDO, Defence PSUs, private industries",
+    "value_cr": 213.39,
+    "new_segment": false,
+    "doc": "F071",
+    "quote": "orders worth INR 2133.91 Millions from DRDO, Defence PSUs, and Private Industries."
+   },
+   {
+    "date": "2026-01-01",
+    "what": "Contract won by subsidiary Apollo Defence Industries",
+    "customer": "A private company",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "Private Company for execution of a contract worth INR 1500 Million."
+   },
+   {
+    "date": "2026-07-15",
+    "what": "Orders from DRDO, Navy, defence PSUs, a state government and private industry",
+    "customer": "DRDO, Indian Navy, Defence PSUs, State Government, private industries",
+    "value_cr": 134.35,
+    "new_segment": false,
+    "doc": "F063",
+    "quote": "has been awarded orders worth INR 1343.45 Millions from DRDO, Indian Navy,"
+   },
+   {
+    "date": "2025-12-26",
+    "what": "Supply of unmanned aerial systems, to be executed in four months",
+    "customer": "A private company, deliverable to the Ministry of Defence",
+    "value_cr": 100.25,
+    "new_segment": true,
+    "doc": "F022",
+    "quote": "has received orders amounting to INR 1,002.47 million from a private company, deliverable to"
+   },
+   {
+    "date": "2026-08-17",
+    "what": "Orders from defence PSUs, state governments and private industries",
+    "customer": "Defence PSUs, state governments, private industries",
+    "value_cr": 80.84,
+    "new_segment": false,
+    "doc": "F078",
+    "quote": "orders worth INR 808.38 Millions by Defence PSUs, State Governments and Private"
+   },
+   {
+    "date": "2026-03-04",
+    "what": "Torpedo homing systems, fire control systems, strategic missile launchers, avionics and cyber-security systems",
+    "customer": "DRDO, a DPSU, private companies, other government departments",
+    "value_cr": 73.33,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "The cumulative value of all orders received by the Company amounts to INR 733.26 Million (Rupees"
+   },
+   {
+    "date": "2026-07-15",
+    "what": "Work awarded to IDL Explosives, executable over two years",
+    "customer": null,
+    "value_cr": 55.22,
+    "new_segment": true,
+    "doc": "F063",
+    "quote": "been awarded the work of INR 552.20 Million executables over a period of two"
+   },
+   {
+    "date": "2025-11-25",
+    "what": "Orders from DRDO and a private company",
+    "customer": "DRDO and a private company",
+    "value_cr": 27.37,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "The total orders received by the Company amounts to INR 273.69 Million."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1704,
+   "as_of": "2026-08-08",
+   "doc": "T2",
+   "quote": "at INR1,704 crores, which includes an order book of INR480 crores at Ideal Explosives Limited,"
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-09",
+    "kind": "acquisition",
+    "with": "Premier Explosives Limited",
+    "what": "Purchase of the 41.33% promoter stake plus a 26% open offer at ₹698 a share",
+    "opens": "Propellants, propulsion and explosives in-house, allowing complete missiles, rockets and ammunition",
+    "value_cr": 2536.35,
+    "doc": "T2",
+    "quote": "We have entered into a definitive agreement to acquire 41.33% promoter stake in Premier"
+   },
+   {
+    "date": "2025-11-17",
+    "kind": "acquisition",
+    "with": "IDL Explosives Limited (from GOCL Corporation)",
+    "what": "100% acquisition through subsidiary Apollo Defence Industries",
+    "opens": "Industrial explosives business and a base for defence-grade explosives",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "We announce the completion of the 100% purchase of IDL Explosives Ltd."
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "acquisition",
+    "with": "A-Thon Allterrain Private Limited",
+    "what": "Binding expression of interest for up to 26%, with intent to increase",
+    "opens": "Land systems",
+    "value_cr": null,
+    "doc": "F098",
+    "quote": "17 November 2026, entered into a Binding Expression of Interest (\"EOI\") with A-Thon Allterrain"
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "acquisition",
+    "with": "IEC Group (Integrated Electric Co, IE Power Technologies, Integrated Services)",
+    "what": "Binding expression of interest for 100%",
+    "opens": "Electric motors, generators and drives for defence platforms",
+    "value_cr": null,
+    "doc": "F100",
+    "quote": "The proposed acquisition marks the entry of the Apollo Micro Systems Limited group into"
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "mou",
+    "with": "Redon Systems Private Limited",
+    "what": "Strategic collaboration and framework agreement",
+    "opens": "Tethered drones, loitering munitions and aerial platforms",
+    "value_cr": null,
+    "doc": "F099",
+    "quote": "Systems Private Limited, Hyderabad, for collaboration in the field of Tethered drone systems and"
+   },
+   {
+    "date": "2026-08-22",
+    "kind": "joint_venture",
+    "with": "Shauryastra Defence Systems Private Limited (led by Dr. V. K. Saraswat)",
+    "what": "34% stake in a new technology and development company",
+    "opens": "Development work on futuristic problem statements of the armed forces",
+    "value_cr": 0.0034,
+    "doc": "F080",
+    "quote": "Shauryastra Defence Systems Private Limited has been incorporated as a dedicated"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "technology_tie_up",
+    "with": "DRDO",
+    "what": "Five technology transfers for Pralay and a strategic computing and navigation programme",
+    "opens": "Production-agency role in strategic missile programmes",
+    "value_cr": null,
+    "doc": "F103",
+    "quote": "The Transfers of Technology comprise two technologies forming part of the Pralay project, and three technologies"
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "technology_tie_up",
+    "with": "DRDO",
+    "what": "Transfer of technology for a semi-active laser homing system",
+    "opens": "Precision-guidance seekers for munitions",
+    "value_cr": null,
+    "doc": "F083",
+    "quote": "Apollo Micro Systems Limited has been awarded the Transfer of Technology (ToT) for the Semi"
+   },
+   {
+    "date": "2025-12-22",
+    "kind": "technology_tie_up",
+    "with": "DRDO (CHESS and IRDE labs)",
+    "what": "Transfers of technology for a 10 kW laser directed-energy weapon and its electro-optical tracking system",
+    "opens": "Directed-energy weapons",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "1. Transfer of Technology – Multi-Channel 10 kW Laser DEW System"
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "licence",
+    "with": "DPIIT, Ministry of Commerce & Industry",
+    "what": "Lifetime licence to manufacture missiles, ATGMs, torpedoes, underwater mines and ammunition",
+    "opens": "Manufacture of complete weapons and munitions",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "of Industry and Internal Trade (DPIIT), for the manufacture of ammunitions."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large defence procurement clearances by the Defence Acquisition Council are moving missile and naval programmes into bulk production",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T5",
+    "quote": "and long-range missiles if you see, all together INR2 lakhs crores"
+   },
+   {
+    "condition": "Global depletion of ammunition and explosive stocks after conflicts, with plants abroad idle",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "there's a huge depletion of stocks across the world in different various countries."
+   },
+   {
+    "condition": "Government push for indigenisation and self-reliance, including Make-II programmes that favour Indian designers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "India's defense sector is at an important inflection point."
+   },
+   {
+    "condition": "Bulk explosives supplied to Coal India are a shrinking-margin, volume business",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "we could do justice as far as this shrinking margin business is concerned in the bulk explosives."
+   },
+   {
+    "condition": "Global supply-chain and geopolitical disruptions can delay component supply and revenue recognition",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "revenue recognitions may shift by a quarter or so"
+   }
+  ],
+  "summary": "Apollo is moving from making electronics for other companies' weapons to making whole weapons and munitions. The steps so far are the acquisition of IDL Explosives (about ₹380 crore of revenue a year, low-margin, consolidated since November 2025) and the purchase of control of Premier Explosives for about ₹2,536 crore. It also holds new licences for ammunition, missiles and military explosives. IDL is already roughly a third of trailing sales of ₹1,184 crore, but it dilutes margins and is only just turning profitable. The largest potential driver is production orders the company is expecting but has not yet received. These are underwater mines (MIGM, where it expects 70% of a ₹3,500 crore programme over about three years) and bulk QRSAM, Akash-NG and Pinaka subsystem orders (over ₹1 crore of content per missile on about 1,000 units each). Each could be very large against current sales, and management says production orders improve margins. Several newer areas are still at prototype or letter-of-intent stage: autonomous naval vessels, the IPREK smart bomb, the Safety & Detonation Device, drones and loitering munitions, directed-energy weapons, land systems (A-Thon) and electric machines (IEC); none can yet be sized from the documents. The latest substantive call (August 2026) cut growth guidance to 40–45% from the 45–50% given in February 2026, after FY26 standalone growth of 36%. Key orders have slipped more than once, and the expansion is being funded with substantial new share issuance. The October 2026 transcript filing contains only a cover letter, so the August 2026 call is the latest management commentary available.",
+  "nothing_new_because": null
+ }
+}

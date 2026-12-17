@@ -1,0 +1,980 @@
+{
+ "symbol": "TRANSRAILL",
+ "stamp": "52365e9c1e21ef573d12b1d557df73e0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:46",
+ "usage": {
+  "input": 132942,
+  "output": 15249,
+  "seconds": 120
+ },
+ "cost_usd": 0.836748,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7451.0,
+   "sales_prev_ttm_cr": 6525.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2056.0,
+   "sales_growth_latest_quarter": 0.31710442024343366,
+   "opm_pct": 12.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 749
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854878",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739097",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652593",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526338",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448970",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842837",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730261",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Clarification on the news in relation to list published by the World Bank concerning ineligible firms and individuals'.",
+    "doc_id": "106435108",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Transrail Lighting Limited has submitted to the Exchange, the standalone & consolidated financial results for the period ended September 30, 2025.",
+    "doc_id": "106437862",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Cessation — Cessation of Mrs Vita Dani as Non- Executive (Nominee) Director of the company w.e.f. close of business hours on November 10, 2025.",
+    "doc_id": "106437913",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Submission of press release for Un-audited Financial Results for quarter and half year ended 30th September, 2025. \".",
+    "doc_id": "106437989",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Intimation of Press release for new order wins\".",
+    "doc_id": "106450784",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — intimation of Outcome of pending litigation under Regulation 30 of SEBI LODR, 2015",
+    "doc_id": "106460108",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Intimation of Press Release for new order wins\".",
+    "doc_id": "106463038",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Intimation of Press release for new Order Wins\".",
+    "doc_id": "106497459",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Transrail Lighting Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516528",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release for the Unaudited Financial Results for the quarter and nine months ended 31st December, 2025\".",
+    "doc_id": "106516561",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106516564",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Intimation of Press release- New Order Wins\".",
+    "doc_id": "106533091",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR), 2015 for investment in Wholly Owned Subsidiary of the company",
+    "doc_id": "106559145",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Update regarding Investment in the share capital of Wholly Owned Subsidiary of the company",
+    "doc_id": "106563615",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates regarding Search and Seizure",
+    "doc_id": "106567143",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — the conclusion of search and seizure proceedings",
+    "doc_id": "106574145",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates - Warning Letters received from Stock Exchanges",
+    "doc_id": "106578298",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Enhancement of tower manufacturing capacity",
+    "doc_id": "106595489",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Action(s) initiated or orders passed — Intimation regarding receipt of Order passed by the Deputy Commissioner Appeals, Chennai (Central)",
+    "doc_id": "106633354",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Transrail Lighting Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642290",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press release for Financial results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106642319",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release (Revised) — a revised press release dated May 26, 2026, titled Press release for Financial results for the quarter and year ended March 31, 2026",
+    "doc_id": "106642414",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Transrail Lighting Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643053",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, New Order Wins.",
+    "doc_id": "106652017",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — acquisition of 100% equity stake in Gactel Turnkey Projects Limited",
+    "doc_id": "106669933",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation — Resignation of Mr Raman Rajagopalan Dy. Managing Director of the Company w.e.f. July 31, 2026.",
+    "doc_id": "106669941",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669953",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669961",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Press Release — a press release dated Jun 26, 2026, Submission of Press Release for Order Wins.",
+    "doc_id": "106676695",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Change in Management — Transrail Lighting Limited has informed the Exchange that the Board of Directors at its Meeting convened today i.e. June 29, 2026 has considered and approved the re-appointment of Directors and noting of completion of tenure of Director.",
+    "doc_id": "106679844",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — further Investment in Wholly Owned Subsidiary of the company",
+    "doc_id": "106684521",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates - Nomination & Remuneration Committee at its meeting held today i.e. July 28, 2026, has approved Grant of Employee Stock Options under the Transrail Lighting Limited Employee Stock Option Plan 2023",
+    "doc_id": "106713083",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026, the Board has approved the raising of funds by way of Qualified Institutions Placement (QIP), up to Rs. 600 Crore",
+    "doc_id": "106713207",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Interim Dividend FY 2026-27'.",
+    "doc_id": "106713852",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Investment in the Share Capital of Transrail Trading LLC, a Wholly Owned Subsidiary in UAE",
+    "doc_id": "106720176",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Transrail Lighting Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729653",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106729672",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release for the Un-audited Financial Results for quarter ended June 30, 2026\".",
+    "doc_id": "106729809",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Copy of Newspaper Publication for Unaudited Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106734974",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Ms. Ranjana Maitra as an additional Non- Executive Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106744326",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Communication to Shareholders - Intimation of Tax Deduction on Dividend.'.",
+    "doc_id": "106766520",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Enhancement of conductor manufacturing capacity\".",
+    "doc_id": "106786486",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Submission of Press release for Order Wins\".",
+    "doc_id": "106802016",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Enhancement of tower manufacturing capacity\".",
+    "doc_id": "106803375",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Submission of Press Release for Order Wins\".",
+    "doc_id": "106807875",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — Allotment of Equity Shares upon exercising of options issued under ESOP 2023 Scheme .",
+    "doc_id": "106812395",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Submission of Press Release for Order Wins\".",
+    "doc_id": "106817018",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — The Board has approved Acquisition of 49% equity stake in NOPL Pace Green Energy Private Limited",
+    "doc_id": "106822325",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Transrail to enter renewable power generation through proposed 49% investment in 990 MW solar portfolio in Maharashtra\".",
+    "doc_id": "106822372",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 20, 2026, titled \"Submission of Press Release for Order Wins\".",
+    "doc_id": "106822870",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Transrail Lighting Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842606",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — change in Management considered in the Board Meeting held on November 3, 2026",
+    "doc_id": "106842641",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — Submission of Press release for Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106842816",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106842853",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)",
+    "doc_id": "106872956",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s)",
+    "doc_id": "106873464",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Updates — 'Allotment of Equity Shares upon exercising of options issued under ESOP 2023 Scheme'.",
+    "doc_id": "106885573",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106885845",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Transrail Lighting is an engineering, procurement and construction (EPC) contractor focused on power transmission and distribution. It builds transmission lines up to 1200 kV, including 800 kV HVDC lines, and AIS/GIS substations, for Indian utilities and private developers and for multilateral-funded projects in Africa, SAARC and the GCC. It makes its own towers, conductors, monopoles and poles. About 95% of that output goes into its own projects. Power T&D was around 90% of FY26 revenue of ₹6,880 crore, with civil, railways, poles and lighting, and solar EPC making up the rest. The ₹14,218 crore order book at 30 September 2026 was 62% domestic and 38% international.",
+  "new": [
+   {
+    "name": "Solar power generation (IPP): 49% stake in ~990 MW Maharashtra solar portfolio",
+    "kind": "business_line",
+    "what": "On 19 October 2026 the Board approved buying a 49% stake in NOPL Pace Green Energy, an SPV developing about 990 MW (AC) of solar capacity. The power is sold under a 25-year contract with MSEDCL at a fixed ₹3.10/unit, under PM-KUSUM Component C. The project costs about ₹3,900 crore, mostly funded by debt that has already been closed. Transrail must put in about ₹500 crore of equity over roughly a year. This is the company's first step into owning power generation, which would give it recurring revenue.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 19 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "about 400 MW approximately by March or so, March, April; substantially, we expect to commission by March '28, the whole project",
+     "market": null
+    },
+    "numbers_note": "₹500 crore is Transrail's stated equity commitment. Total project value is ₹3,900 crore. The documents do not say whether the SPV will be consolidated, although the presentation says Transrail gets financial and project management control and may raise its stake up to 100%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the portfolio. Management says the core will stay '85%, 90%' T&D, which caps all non-T&D activity at about 10–15% of the business. How much of this enters reported sales depends on whether the 49% stake is consolidated, and the documents do not say.",
+    "earnings_effect": "Management agreed that power-generation margins are 'broadly' around 70–80%, far above the ~11% EBITDA of the EPC business. The ₹500 crore equity and the added debt will weigh on the balance sheet during construction. Revenue starts partly from next year, with full commissioning targeted by March 2028.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the project is about INR3,900 crores, which is obviously funded substantially by debt, which has been already closed with a large financial institution."
+     },
+     {
+      "doc": "T1",
+      "quote": "Partly, it will start flowing in from next year. So we're targeting about 400-odd -- 400 megawatts approximately by March or so, March, April."
+     },
+     {
+      "doc": "F048",
+      "quote": "The Board has approved Acquisition of 49% equity stake in NOPL Pace Green Energy Private Limited"
+     }
+    ],
+    "watch": "The acquisition is still subject to approvals and conditions, the company has never run a power plant, and the ₹500 crore equity call comes alongside an enabling QIP resolution."
+   },
+   {
+    "name": "HTLS reconductoring with own-made carbon-core conductors",
+    "kind": "product",
+    "what": "Transrail now wins reconductoring jobs: it replaces conductors on existing transmission lines with high-temperature low-sag (HTLS) carbon-core conductors made in its own factory, and does the installation as EPC. Epsilon, a French partner, supplies the carbon core and is setting up a factory in South India. Five jobs worth ₹777 crore have been won, including Power Grid jobs in West Bengal and Tamil Nadu. Management calls this a product breakthrough. It lets the company combine its conductor manufacturing with EPC on grid-strengthening work that does not need new routes.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First HTLS reconductoring win in India mentioned in January 2026 (F008); larger wins September–October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 777,
+     "capex_cr": null,
+     "target": null,
+     "market": "Potential of this for the next 12 months will be more than INR10,000-odd crores"
+    },
+    "numbers_note": "₹777 crore is the presentation figure; the analyst on the call cited ₹770 crore. It likely overlaps with the ₹574 crore (30 Sep 2026) and ₹412 crore (6 Oct 2026) order releases, both described as mainly HTLS reconductoring.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹777 crore of orders is already about 10% of trailing sales of ₹7,451 crore. Against roughly ₹12,000 crore of FY29 revenue implied by the stated 20% growth plan, keeping ₹600–1,200 crore a year of such jobs would mean 5–10% of sales. Management says the market is above ₹10,000 crore over 12 months.",
+    "earnings_effect": "Management says these are quick jobs with better margins than the normal business, and calls the product 'a margin enabler and cash flow enabler'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "An important development is the order wins we've had and we have awarded -- got awarded 5 conductor jobs in India, where we will use our own manufactured carbon core HTLS conductors."
+     },
+     {
+      "doc": "T1",
+      "quote": "These are quick jobs, and I would say they are better margin jobs."
+     },
+     {
+      "doc": "P1",
+      "quote": "New orders worth Rs.777 Cr added for multiple reconductoring projects using HTLS conductors"
+     }
+    ],
+    "watch": "The supply is not exclusive: Epsilon may add one or two more Indian partners, and management could not yet give per-km costs because these are 'the first few jobs'."
+   },
+   {
+    "name": "Tower and conductor capacity more than doubled",
+    "kind": "capacity",
+    "what": "Tower capacity has grown from 84,000 to 184,400 MTPA. This came from the new Butibori (Nagpur) greenfield plant, which started commercial production in April 2026, and brownfield additions. Towers are to reach 200,000 MTPA by the end of FY27. Conductor capacity rose from 24,000 to 40,800 km/annum in September 2026 and is to reach 49,500 km. Management says this is enough for about three years of 20–22% growth, and it also supports outside product sales.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Butibori production from April 2026; conductor phase 1 completed September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 325,
+     "target": "towers 2,00,000 MTPA and conductors 49,500 km/annum by end of FY27",
+     "market": null
+    },
+    "numbers_note": "₹325 crore is the approved Phase 1 capex stated in the November 2025 call. A separate ₹203 crore approved in May 2026 is for construction equipment, not plant capacity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 95% of plant output is used in the company's own EPC projects. The capacity therefore supports overall revenue growth (20% a year guided for three years) rather than forming a separately sized sales line.",
+    "earnings_effect": "Management could not put a number on the margin effect beyond faster execution. Depreciation rose 35% year on year in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now with the 200,000 capacity by end of the year and currently, it is at 1,84,000 tons for towers per annum."
+     },
+     {
+      "doc": "F042",
+      "quote": "the total installed capacity of conductor manufacturing facility of the Company has increased from 24,000 Km/annum to 40,800 Km/annum."
+     }
+    ],
+    "watch": "The conductor expansion slipped from Q1 to Q2 FY27, and utilisation depends on order intake, which was only ₹1,638 crore in H1 FY27."
+   },
+   {
+    "name": "Product sales to developed markets (Australia monopoles, USA conductors)",
+    "kind": "geography",
+    "what": "In Q1 FY27 Transrail made its first monopole supply to Australia, taking its footprint to six continents. In Q2 it received a conductor supply order from the USA. Management calls these small seed-marketing orders and plans to grow stand-alone product sales as the new capacity comes on stream.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Australia Q1 FY27; USA order H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "stand-alone products is going to be 5% to 7%",
+     "market": "Australia: long-term, almost 10,000 circuit kilometers is required in that country"
+    },
+    "numbers_note": "The 5–7% target covers all stand-alone product sales, not only developed markets. Product sales today are put at 2–5% of revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated aim is to raise stand-alone product sales from the current 2–5% to 7% of revenue, and then consider new products.",
+    "earnings_effect": "Management says the margin profile is equivalent to current guidance (about 11% EBITDA).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No, we are from current 2% to 5%. We intend to go to 7% and then see how and what other products we can bring in."
+     },
+     {
+      "doc": "P1",
+      "quote": "Conductor supply order received from USA"
+     }
+    ],
+    "watch": "Order sizes are not disclosed and are described as 'small at this stage'."
+   },
+   {
+    "name": "Entry into the Middle East / GCC for T&D EPC",
+    "kind": "geography",
+    "what": "In FY26 Transrail entered the GCC for EPC work, starting with an ₹822 crore package in December 2025 that included a major GCC T&D contract. It followed with further MENA wins, including a substation order in October 2026 and a greenfield GIS project in Jordan. It now works in Abu Dhabi, Oman and Jordan.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26 (order win December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 775,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "this potential will be Rs. 10,000 crores to Rs. 15,000 crores, which we will try and bid"
+    },
+    "numbers_note": "Order book figure is the midpoint of the ₹750–800 crore range stated at 31 December 2025.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A ₹750–800 crore MENA backlog is about 10% of trailing sales of ₹7,451 crore and would be about 6% of roughly ₹12,000 crore FY29 sales. The addressable market is put at ₹10,000–15,000 crore.",
+    "earnings_effect": "Management hopes to maintain its T&D margin profile in the new countries.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And of course, we have just entered MENA. So, that will be in the range of Rs. 750 crores to Rs. 800 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, we believe that we are focusing internationally only on T&D, and we are hopeful that we will maintain our margin profile in T&D in the new countries we have entered."
+     }
+    ],
+    "watch": "The region is exposed to the West Asia crisis: the company recalled UAE subsidiary capital in March 2026 'due to current war like situation', and supply chains there remain disrupted."
+   },
+   {
+    "name": "Gactel Turnkey Projects acquisition (cooling tower EPC)",
+    "kind": "acquisition",
+    "what": "In June 2026 Transrail bought 100% of Gactel Turnkey Projects from Ajanma Holdings. This adds induced-draft cooling towers (IDCT) to its existing natural-draft cooling tower (NDCT) civil work. Management links it to nuclear, thermal and data-centre demand. Integration is under way.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 22 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No purchase price or revenue for Gactel is given in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given for Gactel. The whole civil segment is a small part (single-digit percent) of the order book.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also strengthened our diversified EPC platform through acquisition of Gactel turnkey projects, enhancing our capability on cooling tower EPC business."
+     }
+    ],
+    "watch": "Size, price and profitability of the acquired business are undisclosed."
+   },
+   {
+    "name": "Power-infrastructure EPC for data centres and BESS",
+    "kind": "business_line",
+    "what": "Transrail is building engineering and cost-estimation teams for EPC work on data-centre power infrastructure and battery energy storage (BESS). It is already bidding for some data-centre jobs. It has amended its objects clause and passed an enabling QIP resolution of up to ₹600 crore. Management says it will move slowly, starting with one or two jobs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Seed marketing from mid-2026; bidding stated November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are hopeful that by end of this year, the next financial year, we'll see results from it",
+     "market": "BESS around INR50,000 crores in the next 5 years under GEC-III; data center more than INR10,000 crores to INR15,000 crores per annum"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders or targets have been set. Management stresses that the market figures are 'a potential, not our order intake plan'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are building a team. We are now building engineering and costing estimation teams. We are bidding for some jobs in data center. BESS is still a little bit far away because we have to look at the complete supply chain."
+     }
+    ],
+    "watch": "No order has been won yet, and BESS is described as 'still a little bit far away'."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-13",
+    "what": "Domestic EPC orders",
+    "customer": null,
+    "value_cr": 2350,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Transrail Secures ₹2,350 Crore of Domestic EPC Orders; FY26 Inflows Cross ₹7,980 Crore"
+   },
+   {
+    "date": "2026-10-20",
+    "what": "765 kV and 400 kV domestic transmission line projects",
+    "customer": null,
+    "value_cr": 927,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "Wins anchored by 765kV & 400kV Domestic Transmission Line Projects"
+   },
+   {
+    "date": "2025-12-08",
+    "what": "New orders including a major T&D EPC contract in the GCC region",
+    "customer": null,
+    "value_cr": 822,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Transrail Bags ₹822 Crore New Orders Including Major T&D EPC contract in GCC Region."
+   },
+   {
+    "date": "2026-06-02",
+    "what": "Fresh orders, plus an L1 position of about ₹400 crore",
+    "customer": null,
+    "value_cr": 575,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "Transrail Secures fresh orders of ₹575 Crore,"
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Domestic T&D orders with a major contribution from HTLS reconductoring, plus an L1 position of ₹694 crore",
+    "customer": null,
+    "value_cr": 574,
+    "new_segment": true,
+    "doc": "F043",
+    "quote": "Transrail Lighting Secures New Orders Worth ₹574 Crore"
+   },
+   {
+    "date": "2025-11-20",
+    "what": "New orders including a new country in the MENA region",
+    "customer": null,
+    "value_cr": 548,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Transrail bags ₹548 Crore in new orders;"
+   },
+   {
+    "date": "2026-01-14",
+    "what": "Wins across MENA and Africa, plus HTLS reconductoring in India",
+    "customer": null,
+    "value_cr": 527,
+    "new_segment": true,
+    "doc": "F008",
+    "quote": "Transrail Expands Global Footprint with ₹527 Crore Wins Across MENA,"
+   },
+   {
+    "date": "2026-06-26",
+    "what": "New T&D orders",
+    "customer": null,
+    "value_cr": 459,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "Transrail Lighting Secures New Orders Worth ₹459 Crore"
+   },
+   {
+    "date": "2026-10-06",
+    "what": "Mainly reconductoring of transmission lines using HTLS conductors made by the company",
+    "customer": null,
+    "value_cr": 412,
+    "new_segment": true,
+    "doc": "F045",
+    "quote": "Orders come mainly from reconductoring of Transmission Lines using"
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Mainly a substation project in the MENA region",
+    "customer": null,
+    "value_cr": 408,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "Order mainly comprises of a substation project in MENA region"
+   }
+  ],
+  "order_book": {
+   "value_cr": 14218,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our order book stands at INR14,218 crores as of September 30."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-19",
+    "kind": "acquisition",
+    "with": "NOPL Pace Green Energy Private Limited (with Onix Renewable Limited)",
+    "what": "Proposed 49% equity stake in an SPV developing a ~990 MW solar portfolio",
+    "opens": "Entry into renewable power generation with a 25-year fixed-tariff PPA",
+    "value_cr": 500,
+    "doc": "F048",
+    "quote": "The Board has approved Acquisition of 49% equity stake in NOPL Pace Green Energy Private Limited"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Epsilon (France)",
+    "what": "Supply of carbon core for HTLS conductors made in Transrail's factory; Epsilon is setting up a plant in South India",
+    "opens": "HTLS reconductoring as combined product and EPC jobs in India and abroad",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Product manufactured in our factory on carbon core with Epsilon. And this is a French company who's supplying us carbon core."
+   },
+   {
+    "date": "2026-06-22",
+    "kind": "acquisition",
+    "with": "Gactel Turnkey Projects Limited (from Ajanma Holdings Private Limited)",
+    "what": "100% equity stake",
+    "opens": "Induced-draft cooling tower EPC alongside existing natural-draft towers",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Approved the acquisition of 100% equity stake in Gactel Turnkey Projects Limited from Ajanma Holdings Private Limited"
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "acquisition",
+    "with": "CEDEC Engineering Private Limited",
+    "what": "SPV acquired for about ₹50 lakh to house civil work",
+    "opens": "Civil bridges and hydro business",
+    "value_cr": 0.5,
+    "doc": "T5",
+    "quote": "So, principally this is a SPV. We are looking at growing our business in civil for bridges and hydro."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large planned Indian transmission spending under the National Electricity Plan to 2032",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We talked about INR9,15,000 crores of opportunity till '30, '32, and we will address at least 50% of that opportunity in India."
+   },
+   {
+    "condition": "Green Energy Corridor Phase III, including intra-state transmission and battery storage",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The program envisages an outlay of approximately INR1,86,000 crores, including INR1.36 lakh crores only for intra-state transmission and INR50,000 crores for battery storage."
+   },
+   {
+    "condition": "Supply chain and logistics disruption from the Middle East / West Asia crisis",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This robust performance is achieved despite the continued impact on supply chain and logistics due to the Middle East/west asia crisis."
+   },
+   {
+    "condition": "Cost inflation (fuel, shipping, insurance) leading to a lower FY27 margin guide of about 11%, from 11.5–12%",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Keeping due prudence and caution, we have given a guidance around 11% and if things stabilize and situation changes, we see an upside going forward."
+   },
+   {
+    "condition": "Rising competition in T&D EPC from big and smaller entrants",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Competition intensity, yes, it is there. There are big players and smaller players that are coming in."
+   }
+  ],
+  "summary": "Transrail remains a T&D EPC contractor with in-house manufacturing; about 90% of the business is T&D. Its newest and most distinctive step is a proposed 49% stake in a ~990 MW solar generation SPV. The project costs ₹3,900 crore, Transrail's equity is about ₹500 crore, and first output is targeted around March–April 2027 with full commissioning by March 2028. Management puts generation margins at about 70–80%, but gives no revenue figure and has not said whether the SPV will be consolidated. The most immediate new revenue line is HTLS reconductoring using its own carbon-core conductors, with ₹777 crore of first orders (about 10% of trailing sales) described as quicker, better-margin jobs. Other additions are entry into the GCC/MENA (about ₹750–800 crore backlog), first product supplies to Australia and the USA within a 5–7% product-sales target, the Gactel cooling-tower acquisition, and early-stage data-centre and BESS EPC. More than doubled tower and conductor capacity underpins management's guide of 20% annual growth for three years at 11%+ EBITDA margins. Against this, the FY27 margin guide was cut to about 11%, Q2 FY27 PAT grew only 12% because of a one-off tax charge, and the order book fell to ₹14,218 crore from ₹16,035 crore in June. The solar investment, the HTLS franchise and the data-centre/BESS plans are all still unproven at scale.",
+  "nothing_new_because": null
+ }
+}

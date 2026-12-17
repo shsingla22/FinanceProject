@@ -1,0 +1,893 @@
+{
+ "symbol": "CDSL",
+ "stamp": "e27e5f172c94aded3c6d38b259c47167",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:05:17",
+ "usage": {
+  "input": 85007,
+  "output": 11849,
+  "seconds": 93
+ },
+ "cost_usd": 0.577008,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1254.0,
+   "sales_prev_ttm_cr": 1080.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 394.0,
+   "sales_growth_latest_quarter": 0.23510971786833856,
+   "opm_pct": 58.0,
+   "industry": "Depositories, Clearing Houses and Other Intermediaries",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 303
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847538",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731241",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613444",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523597",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838164",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720665",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Appointment — Appointment of Mr Gurumoorthy Mahalingam as Independent Director of the company w.e.f. February 27, 2026.",
+    "doc_id": "106452489",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Cessation — Cessation of Mr Sidhartha Pradhan as Non- Executive Independent Director of the company w.e.f. November 28, 2025.",
+    "doc_id": "106457060",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Cessation — Cessation of Mr Umesh Bellur as Non- Executive Independent Director of the company w.e.f. November 28, 2025.",
+    "doc_id": "106457061",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106476887",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — Media Release - CDSL Ventures Limited Crosses 10 Crore KYC Records Milestone.",
+    "doc_id": "106492044",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106513765",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — CDSL has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106514353",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — Appointment of Mr. Sudhish Pillai, Assistant Vice President - IPF Secretariat as Senior Management Personnel of the Company w.e.f. January 31, 2026.",
+    "doc_id": "106514464",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — Media release relating to Financial Results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106514745",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Clarification to Outcome of Board Meeting held on January 31, 2026.'.",
+    "doc_id": "106519522",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Registration of CDSL Ventures Limited (CVL) as a KYC Registration Agency in International Financial Services Centre (IFSC).'",
+    "doc_id": "106521867",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524820",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106535239",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106539450",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — SEBI Approval for the proposed investment by CIRL, subsidiary of CDSL in RIX Systems & Solutions Private Limited.",
+    "doc_id": "106544516",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — update in list of Designated Officers for determining the materiality of an event/information and making disclosures to Stock Exchange.",
+    "doc_id": "106547369",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106562509",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106586220",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — CDSL has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106607317",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — Media release relating to Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106607322",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Names shortlisted for the position of Executive Directors for Vertical 1 & Vertical 2 of the Company.'.",
+    "doc_id": "106607351",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Updates — 'Allotment of equity shares to Centrico Insurance Repository Limited (CIRL), subsidiary of Central Depository Services (India) Limited (CDSL) by RIX Systems & Solutions Private Limited (RIX). '",
+    "doc_id": "106616169",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — the SEBI s approval for appointment of Shri Amit Mahajan and Smt. Nayana Ovalekar, as Executive Directors for Vertical 1 & 2, respectively, on the Governing Board of the Company.",
+    "doc_id": "106639214",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — SEBI Approval for investment in Sahamati Foundation.",
+    "doc_id": "106659933",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 11, 2026, with respect to Appointment of Executive Director-Vertical 1 of the Company.",
+    "doc_id": "106661259",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Appointment — Appointment of Mr. Amit Mahajan as Executive Director of Vertical 1 of the company w.e.f. June 11, 2026.",
+    "doc_id": "106661269",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 19, 2026, with respect to Appointment of Executive Director-Vertical 2 of the Company.",
+    "doc_id": "106668276",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Appointment — Appointment of Smt. Nayana Ovalekar as Executive Director of Vertical 2 of the company w.e.f. June 19, 2026.",
+    "doc_id": "106668293",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 25, 2026, with respect to Appointment of Non-Independent Director of the Company as well as intimation of the date of 28th AGM.",
+    "doc_id": "106674325",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Ms. Geetha Ganagadharan as Non- Independent Director on the Governing Board of the Company subject to the approval of Shareholders and thereafter approval of SEBI.",
+    "doc_id": "106674335",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — the Allotment of equity shares of Sahamati Foundation (Sahamati).",
+    "doc_id": "106683313",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Intimation of Resignation of Shri N. Rangachary, Chairperson of Centrico Insurance Repository Limited, subsidiary of CDSL.",
+    "doc_id": "106686855",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for Financial Year 2025-2026'.",
+    "doc_id": "106691113",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — SEBI Approval for investment in India International Bullion Holding IFSC Limited.",
+    "doc_id": "106691883",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
+    "doc_id": "106704185",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — SEBI Approval for Joint Venture Agreement between CIRL, subsidiary of CDSL and Shoveltech Solutions Private Limited and Disbursement of Rs. 25,00,000 for development of a Minimum Viable Product (MVP).",
+    "doc_id": "106714135",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Management — changes in the Governing Board of the Company.",
+    "doc_id": "106718078",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — the Allotment of equity shares in India International Bullion Holding IFSC Limited (IIBHL)",
+    "doc_id": "106720489",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — CDSL has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720586",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — update in list of Designated Officers for determining the materiality of an event/information and making disclosures to Stock Exchange.",
+    "doc_id": "106720593",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — Media Release relating to financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106720646",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — SEBI Approval for investment in Open Network for Digital Commerce (ONDC).",
+    "doc_id": "106742630",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026 with respect to Change in Management.",
+    "doc_id": "106758750",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Change in Management — change in Management.",
+    "doc_id": "106758753",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Appointment of Smt. Geetha Gangadharan as Non-Executive Non-Independent Director of the Company w.e.f. August 27, 2026.",
+    "doc_id": "106759227",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — the Allotment of equity shares in Open Network for Digital Commerce (ONDC).",
+    "doc_id": "106764996",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — the Allotment of equity shares in India International Bullion Holding IFSC Limited (IIBHL)",
+    "doc_id": "106777841",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106787358",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — resignation of Dr. Rakeshkumar Kakkar, Nominee Director of CDSL in CDSL Ventures Limited, material subsidiary of CDSL.",
+    "doc_id": "106787641",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Retirement — Retirement of Shri Ashish Bhatt, Senior Vice President, Operations.",
+    "doc_id": "106832707",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
+    "doc_id": "106837294",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — CDSL has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106838015",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — Media Release relating to financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106838023",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"CDSL Receives Great Place To Work® Certification\".",
+    "doc_id": "106841496",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Clarification regarding news article published in BW Businessworld '.",
+    "doc_id": "106887160",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CDSL is one of India's two securities depositories. It holds investors' shares electronically in demat accounts (about 19.34 crore accounts at end-September 2026, roughly 80% of the industry) and earns money in three main ways: annual fees from issuer companies based on folios, transaction charges, and IPO and corporate-action fees. Its wholly owned subsidiary CDSL Ventures (CVL) is India's largest KYC registration agency and earns online data (KYC) charges. CVL's H1 FY27 revenue was ₹99.91 crore, about 13% of consolidated total income of ₹757.80 crore. Smaller pieces are an insurance repository (Centrico, 54.25% owned), a commodity repository (CCRL, 52% owned), eCAS, e-voting and pledge fees. In Q2 FY27, IPO and corporate-action income was ₹102 crore out of ₹417 crore consolidated total income; the presentation's charts do not allow other line shares to be read reliably.",
+  "new": [
+   {
+    "name": "Admission of unlisted companies and ISIN issuance for them",
+    "kind": "customer_class",
+    "what": "CDSL earns admission (application processing) fees and annual issuer fees from unlisted companies that must dematerialise their shares. Management says the right to issue ISINs to unlisted companies has historically been exclusive to the competitor. CDSL expects to share it in future, but it is still in regulatory process and has not gone live. Revenue from this source has fallen through the year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing through FY26; ISIN issuance was described as 'yet to go live' in May, August and November 2026 calls",
+    "numbers": {
+     "revenue_cr": 3.07,
+     "revenue_period": "Q2 FY27 (issuer fees ₹0.87 crore + application processing ₹2.2 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management: 'There is a large, untapped demand, which is waiting to get tapped.'"
+    },
+    "numbers_note": "₹87 lakh converted to ₹0.87 crore. For comparison: Q4 FY26 was ₹3.5 crore issuer plus ₹3.0 crore processing; Q1 FY27 was ₹0.30 crore plus ₹2.32 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹3 crore a quarter (roughly ₹12 crore a year) against ₹1,254 crore trailing sales is about 1%. Even the Q4 FY26 run-rate of ₹6.5 crore a quarter is about 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So unlisted revenue in terms of issuer fees is INR87 lakhs and application processing fees is INR2.2 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, there was basically the ISIN issuance, which has been exclusively given to our competition for many years."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the first one, it is going through the regulatory supervision, and it's in that process."
+     }
+    ],
+    "watch": "ISIN issuance has no timeline, and unlisted revenue has fallen since Q4 FY26 after a regulatory definition change."
+   },
+   {
+    "name": "CVL Aadhaar-based eKYC for sub-KUAs and higher eSign volumes",
+    "kind": "product",
+    "what": "CVL has started offering Aadhaar-based eKYC as a separate service and is registering sub-KUAs (entities that use its Aadhaar access). Management says income from this service is rising. It also says more eSign transactions were done in Q2 FY27. Both services require CVL to pay UIDAI per record.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started recently, as described in the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate revenue is given; it sits inside CVL's online data charges.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is stated for this service.",
+    "earnings_effect": "Lower margin than the core business: each record carries a UIDAI charge. CVL's H1 FY27 expenditure rose 33% against 20% revenue growth.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And thirdly, we have also started doing Aadhaar-based eKYC separately. We, we have now started registering sub-KUAs for this facility, and we've seen that particular income also going up."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also need to pay UIDAI accordingly for the number of records, which we have processed on behalf of the sub-KUAs."
+     }
+    ],
+    "watch": "There is no disclosure of its size, and pass-through UIDAI costs may keep margins thin."
+   },
+   {
+    "name": "KRA Search API charge",
+    "kind": "product",
+    "what": "From April 2026, SEBI allowed KYC registration agencies to charge ₹0.25 per PAN search, a service that was previously free. This was introduced alongside the cut in KYC creation and fetch prices. Search volumes fell after intermediaries tuned their systems, and Search API revenue declined in Q2 FY27 from Q1.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2026 (Q1 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Unit price is ₹0.25 per search. Revenue is not disclosed separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the charge is small, revenue is falling quarter on quarter, and it is included in KRA income without separate disclosure.",
+    "earnings_effect": "Partly offsets the KYC price cut; no margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "SEBI allowed the KRAs to charge was on a Search API so that every time somebody searches for a particular PAN which is not created, fetched or modified during the month, there is a small charge of INR0.25 every time."
+     },
+     {
+      "doc": "T1",
+      "quote": "And on the search API, the revenue as compared to the first quarter has come down primarily because it was earlier free and now it is chargeable."
+     }
+    ],
+    "watch": "Volumes have been falling as intermediaries cut repeat searches, so the revenue may stay negligible."
+   },
+   {
+    "name": "CVL KYC registration agency at GIFT IFSC",
+    "kind": "geography",
+    "what": "CVL received a certificate of registration from the IFSC authority to act as a KYC registration agency in GIFT City. Management called it the first KRA proposed there. It is intended to serve international issuers and investors at India's international financial centre.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Registration granted, filed 2026-02-05",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, client count or target has been given for the IFSC unit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "International Financial Services Centre has granted certificate of registration to CVL as a KYC Registration Agency under Sections 12 and 13 of the International Financial Services Centres Authority Act, 2019"
+     },
+     {
+      "doc": "T3",
+      "quote": "The setting up of CDSL IFSC in GIFT City is an important step to support international issuers, investors at the India International Financial Centre."
+     }
+    ],
+    "watch": "No operations or revenue have been reported from GIFT City yet."
+   },
+   {
+    "name": "Demat 2.0 – tokenised corporate bonds pilot",
+    "kind": "technology",
+    "what": "CDSL is implementing 'Demat 2.0' as part of the SEBI–RBI pilot for tokenising corporate bonds, using distributed ledger technology and wholesale central bank digital currency. It appears for the first time in the Q2 FY27 presentation.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Listed under 2026 in the Q2 FY27 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a regulatory pilot with no stated revenue model or figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Demat 2.0 is being implemented as part of the SEBI–RBI pilot for tokenisation of corporate bonds, using DLT and wholesale CBDC"
+     }
+    ],
+    "watch": "It is still a pilot; whether it will produce fee income is not stated."
+   },
+   {
+    "name": "Bank deposits in the consolidated account statement via the account aggregator system",
+    "kind": "product",
+    "what": "RBI has allowed depositories to include investors' bank-deposit information in the consolidated account statement (eCAS) through the account aggregator system. CDSL also took a 2% stake (₹1 crore) in Sahamati Foundation, the self-regulatory body for account aggregators. eCAS itself is an existing product that earned ₹12.77 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced on the November 2026 call; Sahamati shares allotted 2026-06-30",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹1 crore is the Sahamati equity investment, not capex. The eCAS revenue of ₹12.77 crore is for the whole existing product, not the new feature.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attributed to the bank-deposit feature.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Also, additionally, a significant and important initiative, in which RBI has enabled depositories to include information on bank deposits in the consolidated account statement through the account aggregator system, is a step towards providing investors with a more comprehensive view of the financial assets in one place."
+     }
+    ],
+    "watch": "Management describes it as investor convenience; there is no indication it will be charged for."
+   },
+   {
+    "name": "Digital loan-against-securities (LAS) service",
+    "kind": "product",
+    "what": "A newly listed service lets investors borrow from participating banks and NBFCs by digitally pledging securities held in CDSL demat accounts. It appears in the Q2 FY27 presentation but not in the Q1 one. CDSL's existing margin-pledge income was ₹6.19 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First shown in the Q2 FY27 investor presentation (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹6.19 crore figure is total margin-pledge income, not LAS revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No LAS-specific revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "LAS Services enable investors to avail loans from participating Banks and NBFCs by digitally pledging eligible securities held in their CDSL demat accounts through a secure and seamless process"
+     }
+    ],
+    "watch": "Pledge income was flat quarter on quarter, and management says it is not correlated 1:1 with lending growth."
+   },
+   {
+    "name": "Insurance repository extensions (RIX investment, Shoveltech software JV)",
+    "kind": "partnership",
+    "what": "Centrico Insurance Repository (CIRL) invested in RIX Systems & Solutions (SEBI approved ₹10 crore; first tranche allotted in May 2026). It also signed a SEBI-approved software development joint venture with Shoveltech, disbursing ₹25 lakh to build a minimum viable product. The insurance business itself remains small and flat.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "SEBI approvals February and July 2026",
+    "numbers": {
+     "revenue_cr": 2,
+     "revenue_period": "H1 FY27 (insurance revenue, 'roughly')",
+     "share_of_sales_pct": null,
+     "growth_pct": 0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10.25,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Investment figure combines ₹10 crore approved for RIX and ₹0.25 crore for the Shoveltech MVP. Growth is 0% because H1 FY26 revenue was 'almost the same'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹4 crore a year against ₹1,254 crore trailing sales is about 0.3%, and revenue is flat year on year.",
+    "earnings_effect": "Investment phase; no profit effect is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, in insurance, we have earned a revenue of roughly INR2 crores in these 6 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the 1st half of previous year, it was almost the same."
+     }
+    ],
+    "watch": "The insurance repository has not grown, and nothing is disclosed about what RIX or the MVP will add."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-09",
+    "kind": "acquisition",
+    "with": "India International Bullion Holding IFSC Limited (IIBHL)",
+    "what": "CDSL bought IIBHL equity in two rights-issue tranches (₹10 crore in July and ₹9.2 crore in September 2026), holding a 20% stake.",
+    "opens": "A stake in GIFT IFSC bullion market infrastructure; no business role is stated.",
+    "value_cr": 19.2,
+    "doc": "F034",
+    "quote": "SEBI Approval for investment in India International Bullion Holding IFSC Limited."
+   },
+   {
+    "date": "2026-05-08",
+    "kind": "acquisition",
+    "with": "RIX Systems & Solutions Private Limited",
+    "what": "Equity investment by subsidiary CIRL (SEBI approved ₹10 crore; first tranche allotted).",
+    "opens": "Not stated; supports the insurance repository subsidiary.",
+    "value_cr": 10,
+    "doc": "F022",
+    "quote": "has allotted first tranche of equity shares on May 08, 2026 to CIRL, subsidiary of CDSL."
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "acquisition",
+    "with": "Open Network for Digital Commerce (ONDC)",
+    "what": "Further investment by CDSL, taking a 2.20% equity stake.",
+    "opens": "Not stated.",
+    "value_cr": 5,
+    "doc": "F046",
+    "quote": "ONDC has allotted 5,00,000 equity shares of ₹ 100"
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "Sahamati Foundation",
+    "what": "₹1 crore for a 2% stake in the self-regulatory body for the account aggregator ecosystem.",
+    "opens": "A link to the account aggregator system, which RBI now lets depositories use to show bank deposits in eCAS.",
+    "value_cr": 1,
+    "doc": "T2",
+    "quote": "CDSL had also made strategic investments in Sahamati Foundation, an RBI recognized self-regulatory organization for the account aggregator ecosystem."
+   },
+   {
+    "date": "2026-07-28",
+    "kind": "joint_venture",
+    "with": "Shoveltech Solutions Private Limited",
+    "what": "A software development partnership with subsidiary CIRL, with ₹25 lakh disbursed to build a minimum viable product.",
+    "opens": "A new software product for the insurance repository; details not stated.",
+    "value_cr": 0.25,
+    "doc": "F036",
+    "quote": "SEBI Approval for Joint Venture Agreement between CIRL, subsidiary of CDSL and Shoveltech Solutions Private Limited and Disbursement of Rs. 25,00,000 for development of a Minimum Viable Product (MVP)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record IPO activity in July–September 2026 lifted IPO and corporate-action income to ₹102 crore in the quarter; management says the rise came from the number of IPOs, not a one-off.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "IPO proceeds exceeded US$9 billion or INR86,500 crores in the July to September quarter, highest ever for this period."
+   },
+   {
+    "condition": "SEBI cut KYC registration agency prices from 1 April 2026: creation from ₹20 to ₹5 and fetch from ₹35 to ₹28. Fetch is about 80% of the mix, and management says higher volumes have largely offset the cut.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, for creation, it was reduced by 75% and for fetch, it was reduced by 20%."
+   },
+   {
+    "condition": "Demat account openings remain strong, and CDSL holds about 80% of accounts.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The industry added approximately 32.7 lakh accounts in August, the highest monthly addition in 7 months."
+   },
+   {
+    "condition": "A change in the rules for unlisted companies from 1 December 2025 is associated with lower unlisted issuer revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "And also it has also been helped by the unlisted companies addition but seeing the change in regulation that has happened 1st of December, where the definition of not so small companies have been changed?"
+   },
+   {
+    "condition": "Competition for new accounts and KYC clients: an analyst noted CDSL's share of new demat accounts slipped after March 2026, and a rival KRA claims broker wins. Management declined to comment on specifics.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "However, for our incremental demat market share, we have lost about 420 bps since close of March."
+   }
+  ],
+  "summary": "CDSL's growth still comes from its existing depository and KYC businesses, driven by a record IPO quarter and strong demat account growth, not from new lines. The new items are small. CVL now offers standalone Aadhaar eKYC to sub-KUAs and charges for Search API, CVL has a GIFT City KRA licence, and CDSL is in the SEBI–RBI tokenised corporate bond pilot (Demat 2.0). It has also launched a digital loan-against-securities service and can add bank deposits to eCAS through the account aggregator system. Where figures exist, they are tiny against ₹1,254 crore trailing sales. Unlisted company fees are about ₹3 crore a quarter and falling, and insurance repository revenue is about ₹2 crore per half-year and flat. None of these is sized by management, and none can reasonably reach even 2% of sales on the stated numbers. The eKYC and eSign services carry UIDAI pass-through costs, which pressure CVL margins. Unproven items are ISIN issuance for unlisted companies (still in regulatory process), any revenue from the GIFT IFSC or tokenisation pilots, and small strategic stakes (IIBHL ₹19.2 crore, RIX ₹10 crore, ONDC ₹5 crore) whose business purpose is not explained.",
+  "nothing_new_because": null
+ }
+}

@@ -61,7 +61,7 @@ From the documents:
 - *filing of 11 Aug 2026* — “as the Company has opted for new tax regime under the Income Tax Act, 2025 w.e.f. 1st April, 2026 and as such tax exemption under section 80-IA of the Income Tax Act is not available to the Company henceforth.”
 - *annual report, year to 31 Mar 2026* — “However, your Company has insulated itself against these possible threats as the Company has an operational iron ore mine and coal mine to take care of its iron ore and coal requirements in steel making.”
 
-**Across the industry** (Iron & Steel): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

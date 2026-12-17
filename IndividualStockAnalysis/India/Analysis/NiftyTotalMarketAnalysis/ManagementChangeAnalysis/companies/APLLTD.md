@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## APLLTD — Alembic Pharmaceuticals Ltd.
 
@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer (CEO) (former tenure designated as Chairman & CEO)** | Chirayu Amin (end of term; last day 2026-03-31) | — not named | seat vacant — no successor named | 2026-04-01 |
+| **Chief Executive Officer (CEO) (designated as Chairman & CEO)** | Chirayu Amin (end of term; last day 2026-03-31) | — not named | seat vacant — no successor named | 2026-04-01 |
 
-- **Why Chirayu Amin is leaving, in the filing's words:** “Relinquishment from the position of Chief Executive Officer (CEO) of the Company upon completion of his former tenure.” Stays on as: Executive Chairman of the Company, not liable to retire by rotation, for a period of 5 years w.e.f. 1st April, 2026.
+- **Why Chirayu Amin is leaving, in the filing's words:** “Relinquishment from the position of Chief Executive Officer (CEO) of the Company upon completion of his former tenure.” Stays on as: Executive Chairman (w.e.f. 1st April, 2026 for 5 years).
 - In the documents: “Mr. Chirayu Amin has relinquished the position of Chief Executive Officer (CEO) of the Company upon completion of his former tenure (designated as Chairman & CEO) on 31st March, 2026.” — [2026-04-01 Appointment](https://nsearchives.nseindia.com/corporate/APLLTD_01042026182524_APL_Intimation_Reg30_PCA_Signed.pdf) · [2026-04-01 Cessation](https://nsearchives.nseindia.com/corporate/APLLTD_01042026183655_APL_Intimation_Reg30_CRA_Signed.pdf) · [2026-04-01 Appointment](https://nsearchives.nseindia.com/corporate/APLLTD_01042026184131_APL_Intimation_Reg30_CRA_Signed.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-04-01 Appointment](https://nsearchives.nseindia.com/corporate/APLLTD_01042026182524_APL_Intimation_Reg30_PCA_Signed.pdf) · [2026-04-01 Cessation](https://nsearchives.nseindia.com/corporate/APLLTD_01042026183655_APL_Intimation_Reg30_CRA_Signed.pdf) · [2026-04-01 Appointment](https://nsearchives.nseindia.com/corporate/APLLTD_01042026184131_APL_Intimation_Reg30_CRA_Signed.pdf)
@@ -37,11 +37,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/APLLTD.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹663.25 on 2026-03-30 (the close before) → ₹1,018.80 on 2026-11-26: **+53.6%**; Nifty 500 +17.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Chirayu Amin** — Chief Executive Officer (CEO) (former tenure designated as Chairman & CEO), in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Chirayu Amin** — Chief Executive Officer (CEO) (designated as Chairman & CEO), in the seat since at least FY2022 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 

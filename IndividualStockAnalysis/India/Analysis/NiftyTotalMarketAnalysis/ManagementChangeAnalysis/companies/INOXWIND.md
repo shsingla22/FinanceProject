@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## INOXWIND — Inox Wind Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chief Executive Officer** | Sanjeev Agarwal (resignation; last day 2026-11-13) | — not named | seat vacant — no successor named | 2026-11-13 |
 
-- **Why Sanjeev Agarwal is leaving, in the filing's words:** “due to personal reasons with effect from the close of the business hours on 13th November, 2026” Stays on as: Advisor to the Company during the transition period up to 31 December 2026.
+- **Why Sanjeev Agarwal is leaving, in the filing's words:** “due to personal reasons with effect from the close of the business hours on 13th November, 2026” Stays on as: Advisor to the Company during the transition period up to 31st December, 2026.
 - In the documents: “Shri Sanjeev Agarwal has tendered his resignation from the position of Chief Executive Officer of the Company due to personal reasons with effect from the close of the business hours on 13th November, 2026.” — [2026-11-14 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.in/corporate/INOXWIND_ROID_104849_KMP_Doc.zip) · [2026-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/INOXWIND_13112026175212_IWL_Results_FY2026_27_LR_2.pdf) · [2026-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/INOXWIND_13112026180100_IWL_Results_FY2026_27_LR_2.pdf)
 
 *All 3 filing(s) read for the seats:* [2026-11-14 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.in/corporate/INOXWIND_ROID_104849_KMP_Doc.zip) · [2026-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/INOXWIND_13112026175212_IWL_Results_FY2026_27_LR_2.pdf) · [2026-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/INOXWIND_13112026180100_IWL_Results_FY2026_27_LR_2.pdf)
@@ -26,18 +26,16 @@
 | PAT (₹ cr) | -48.0 | 438 | 449 |
 | PAT growth (%) | 92.8 | 1,012 | 2.5 |
 | PAT margin (%) | -2.7 | 12.3 | 10.2 |
-| EPS (₹) | -0.3 | 3.2 | 2.3 |
+| EPS (₹) | -0.3 | 3.4 | 2.3 |
 | Cash from operations (₹ cr) | -366 | 138 | -598 |
 | Free cash flow (₹ cr) | -881 | -483 | -1,246 |
 | ROCE (%) | 4.0 | 12.0 | 10.0 |
-| ROE (%) | -1.7 | 8.7 | 7.0 |
-| Borrowings (₹ cr) | 2,078 | 1,500 | 1,587 |
+| ROE (%) | -1.7 | 9.9 | 7.0 |
+| Borrowings (₹ cr) | 2,078 | 1,474 | 1,587 |
 | Debt / equity (x) | 0.7 | 0.3 | 0.2 |
 | Working-capital days | 75.0 | 161 | 267 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/INOXWIND.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹65.52 on 2026-11-12 (the close before) → ₹53.00 on 2026-11-26: **-19.1%**; Nifty 500 +0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

@@ -1,0 +1,839 @@
+{
+ "symbol": "LATENTVIEW",
+ "stamp": "d92e831a0e1daa00c7fb2e9770e1bcea",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:49:32",
+ "usage": {
+  "input": 90338,
+  "output": 14452,
+  "seconds": 115
+ },
+ "cost_usd": 0.650392,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1148.0,
+   "sales_prev_ttm_cr": 954.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 294.0,
+   "sales_growth_latest_quarter": 0.13953488372093026,
+   "opm_pct": 20.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 831
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734211",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640062",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526938",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838695",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720891",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106448000",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Sustainability Report for the financial year 2024-25'.",
+    "doc_id": "106448723",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Intimation for Allotment of 3,23,860 equity shares under the Employee Stock Option Plan, 2016 of the Company",
+    "doc_id": "106457129",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106469383",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486097",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — With reference to the announcement made on November 05, 2025, regarding the resignation of Mr. Rajan Bala Venkatesan, Chief Financial Officer, we wish to inform you that, following discussions with the Board members and the Management team, Mr. Rajan Bala Venkatesan has withdrawn his resignation without a break in service via an email dated January 14, 2026.",
+    "doc_id": "106497062",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Latent View Analytics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106515321",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106515322",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release - Unaudited Financial Results for the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106515323",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (hereinafter referred to as Listing Regulations ), we wish to inform that M/s. LatentView Analytics Corporation (Incorporated in New Jersey), a Material & Wholly Owned Subsidiary of the Company has executed a Simple Agreement for Future Equity Notes (SAFE Notes) on April 01, 2026 for a strateg",
+    "doc_id": "106577753",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release - Strategic investment in an Agentic AI start-up targeting the healthcare Revenue Cycle Management (RCM) sector.\".",
+    "doc_id": "106578017",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI Listing Regulations read with SEBI Master Circular SEBI/HO/CFD/PoD2/CIR/P/0155 dated November 11, 2024, we wish to inform you that as per the Communication made by NSE Sustainability Ratings and Analytics Limited (NSE ESG) on April 02, 2026, the Company has been assigned an ESG Rating of 70 .Please note that the Company had not engaged NSE ESG for the ESG Rating. ",
+    "doc_id": "106579086",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI Listing Regulations read with SEBI Master Circular SEBI/HO/CFD/PoD2/CIR/P/0155 dated November 11, 2024, we wish to inform you that, as per the Communication made by M/s. ESG Risk Assessments and Insights Limited on April 15, 2026, the Company has been assigned an ESG Rating of 76 .Please note that the Company had not engaged M/s. ESG Risk Assessments and Insights ",
+    "doc_id": "106590732",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — In continuation to our intimation dated May 12, 2026, and pursuant to Regulation 30 and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended, we wish to inform you that the Board of Directors at its meeting held on May 16, 2026, has inter alia considered and approved:i) Audited Financial Resultsii) Reappointment of M/s. BDO India LLP as Internal Auditorsiii) Re",
+    "doc_id": "106626192",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we wish to inform you that, based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors, at their meeting held on May 16, 2026, approved the reappointment of Directors.",
+    "doc_id": "106626218",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Press Release Audited financial results for the quarter and financial year ended March31, 2026.\".",
+    "doc_id": "106626327",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106665744",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Please be informed that there is a delay in the acquisition of the remaining equity stake in the Target Company beyond the originally indicated timeline. This delay is on account of a disagreement between the parties on the computation of the consideration payable to the selling shareholders as determined in the SPA and the interpretation of certain clauses of the SPA on determining the considerat",
+    "doc_id": "106683333",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106689589",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Intimation of Book closure for the 20th Annual General Meeting ( AGM )'.",
+    "doc_id": "106689598",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — Pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has sent a letter providing the web-link of the Annual Report for the Financial Year 2025-26 to those Members who have not registered their e-mail addresses with the Company/Depositories.",
+    "doc_id": "106689613",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — 1. 1. Transition of Mr. Rajan Sethuraman from the position of Chief Executive Officer toStrategic Advisor to the Chief Executive Officer2. Appointment of Ms. Sonal Ramrakhiani as the Chief Executive Officer (SeniorManagement Personnel) of the Company",
+    "doc_id": "106699089",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106699153",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Cessation — - Transition of Mr. Rajan Sethuraman from the position of Chief Executive Officer toStrategic Advisor to the Chief Executive Officer- Appointment of Ms. Sonal Ramrakhiani as the Chief Executive Officer (SeniorManagement Personnel) of the Company",
+    "doc_id": "106699175",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Press Release Appointment of Ms. Sonal Ramrakhiani as Chief Executive Officer\".",
+    "doc_id": "106699184",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106704747",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106706231",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI Listing Regulations read with SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated 30th January 2026, we wish to inform you that as per the Communication made by Crisil ESG Ratings & Analytics Ltd ( Crisil ESG Ratings ) on July 21, 2026, the Company has been assigned an ESG Rating of 68 .Please note that the Company had not engaged Crisil ESG",
+    "doc_id": "106706262",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Cessation — Cessation of Mr Mukesh Butani as Independent Director of the company w.e.f. July 22, 2026.",
+    "doc_id": "106706918",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — In continuation of our intimation dated July 23, 2026, and pursuant to Regulation 30 and 33 ofSEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended, wewish to inform you that the Board of Directors at its meeting held on August 01, 2026, hasinter alia considered and approved:- Unaudited Financial Results for the quarter ended June 30, 2026- Reconstitution of the Corpo",
+    "doc_id": "106720800",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Appointment — Ms. Sonal Ramrakhiani was appointed as Chief Executive Officer (Senior Management Personnel) of the Company by the Board of Directors vide Circular Resolution dated July 15, 2026. Further, pursuant to Sections 203, 2(51), and other applicable provisions of the Companies Act, 2013 read with Rule 8 of Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014, and Regulation 26A an",
+    "doc_id": "106720817",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we have enclosed herewith the press release on the Unaudited financial results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106720882",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106724225",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI Listing Regulations read with SEBI Circular No. SEBI HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026, we wish to inform you that, as per the Communication made on August 17, 2026, by M/s. ESG Risk Assessments and Insights Limited assigned the Company an ESG Rating of 77 .Please note that the Company had not engaged M/s. ESG Risk Assessments and ",
+    "doc_id": "106748033",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI Listing Regulations read with SEBI Circular No. SEBI HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026, we wish to inform you that as per the Communication made by M/s. NSE Sustainability Ratings and Analytics Limited (NSE Sustainability) on September 02, 2026, the Company has been assigned an ESG Rating of 76 for FY 2026.Please note that the Comp",
+    "doc_id": "106767842",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — This is to inform that pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, the Board of Directors of the Company vide Circular Resolution approved on September 08, 2026, has allotted in aggregate 1,58,250 (One Lakh Fifty-Eight Thousand Two Hundred and Fifty) equity shares with face value of INR 1/- each, to eligible optionees pursuant ",
+    "doc_id": "106775455",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI Listing Regulations read with SEBI Circular No. SEBIHO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026, we wish to inform youthat, as per the information received by the Company on September 17, 2026, M/s. NicheNinety-Nine Capability and Certifications (OPC) Private Limited (Niche99) has assigned theCompany an ESG Rating of 76.49 .Please note that ",
+    "doc_id": "106784415",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — In continuation of our intimation dated September 28, 2026, and pursuant to Regulations 30and 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, asamended, we wish to inform you that the Board of Directors of the Company at its meetingheld today, i.e. on October 31, 2026, has inter alia considered and approved:- Unaudited Financial Results for the quarter and half year",
+    "doc_id": "106838606",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we have enclosed herewith the press release on the Unaudited financial results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106838689",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (ListingObligations and Disclosure Requirements) Regulations, 2015 as amended, we wish to informyou that, based on the recommendation of the Nomination and Remuneration Committee, theBoard of Directors of the Company, by way of resolutions passed by circulation on November05, 2026, has approved the elevation of the fo",
+    "doc_id": "106846128",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Pursuant to Regulation 30 read with Para A (3) of Part A of Schedule III of SEBI Listing Regulations read with SEBI Master Circular No. HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated July 11, 2023 (last updated on January 30, 2026), we wish to inform you that as per the Communication made by M/s. SES ESG Research Pvt. Ltd. ( SES ESG ) on November 05, 2026, the Company has been assigned an ESG score",
+    "doc_id": "106850471",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mr Ramakrishnan V as Chief Technology and AI Officer (CTAIO) of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875974",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended, we wish to inform you that, based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company, by way of resolution passed by circulation on December 11, 2026, has approved the appointment of M",
+    "doc_id": "106885165",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Latent View Analytics is an analytics, data engineering and AI services firm that works mainly for large US companies. North America gave 89% of revenue in Q2 FY27, Europe & UK 2% and the rest of the world 9%. By industry, Q2 FY27 revenue was Technology 55%, Financial Services 21%, Retail & CPG 15% (largely through the acquired Decision Point) and Industrials & others 9%. FY26 revenue crossed ₹1,000 crore (₹10,602 million, US$119.8 million) at a 23.0% adjusted EBITDA margin. Q2 FY27 revenue was ₹294 crore at a 20.7% adjusted EBITDA margin, with dollar revenue up only 4.5% year on year.",
+  "new": [
+   {
+    "name": "Primary (customer-facing) AI work: generative and agentic solutions",
+    "kind": "technology",
+    "what": "The company now builds AI solutions that clients use directly, such as agentic workflows for invoice reconciliation, fraud and counterfeit detection, campaign automation and warranty claims. This 'primary AI' work rose from 28% of FY26 revenue to about 35% of Q1 FY27 work. About 80% of all work now has some AI element. Management is moving delivery to a forward-deployed engineer model and certifying staff on Anthropic and OpenAI tools.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Tracked from FY26 (28% of revenue). It reached 35% in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 35,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects that this trend will only continue.",
+     "market": null
+    },
+    "numbers_note": "35% is the share of Q1 FY27 work classed as primary AI. It is a company-defined classification of existing services, not separately reported revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Primary AI was already about 35% of work in Q1 FY27, up from 28% in FY26, and management expects it to keep rising.",
+    "earnings_effect": "Gross margins on AI-led projects are 55–58%, against 50.8% for the company in FY26. Today, however, this work uses more onsite forward-deployed engineers, which weighs on margins. Management expects it to become margin accretive in the medium term. Under managed-services contracts, AI productivity gains mostly go to the client.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, when we did the math, we saw that about 80% of all the work that we do has an AI element, either primary or secondary."
+     },
+     {
+      "doc": "T2",
+      "quote": "When you compare this with the gross margins that we are seeing on the AI-led projects, we are seeing gross margins in the range of 55% to 58%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Karan, on the first question, I think in the medium term, the primary AI work should be margin accretive, especially as we build the foundry and the agentic platform, and we are able to do more work in a prepackaged fashion."
+     }
+    ],
+    "watch": "The label mostly reclassifies existing services, and AI productivity may shrink effort-based revenue rather than add to it."
+   },
+   {
+    "name": "Databricks partnership and data-engineering practice",
+    "kind": "partnership",
+    "what": "Latent View has built a practice around Databricks. It wins joint deals, gets Databricks funding for proofs of concept, and delivers migration and analytics use cases on the Databricks platform. Ecosystem revenue grew from about US$12 million to about US$17.5 million in FY26. Management has a US$50 million target. In the latest call, however, management said the run rate in Q1 FY27 was unchanged from last year.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ramped through FY25–FY26. It is named a three-year strategic priority.",
+    "numbers": {
+     "revenue_cr": 161,
+     "revenue_period": "FY26 (US$17.5 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": 46,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the $16 million to $17 million number ... is expected to get to the $50 million mark in a couple of years; growth of about 60% plus expected for FY27",
+     "market": null
+    },
+    "numbers_note": "Converted at ₹92/US$, the planning rate stated in T2. Growth of 46% is US$12 million to US$17.5 million (T2). T1 also cites a quarterly figure of about US$7.8 million for 'data work on the Databricks platform', which does not reconcile with the US$17.5 million annual figure. Only about US$5 million was sourced directly through Databricks.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "US$17.5 million is about 15% of FY26 revenue of US$119.8 million. The US$50 million target (about ₹460 crore) would be about 40% of today's ₹1,148 crore. However, Q1 FY27 showed a flat run rate, so a band of 10–25% is used.",
+    "earnings_effect": "Not stated separately. Management describes Databricks as a continuing investment area for leadership hires and go-to-market spending.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, on a full year basis, our revenue from the Databricks ecosystem put together is closer to about $17.5 million."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we expected that,$16 million to $17 million number, which is the overall Databricks revenue, that is the number that is expected to get to the $50 million mark in a couple of years from now."
+     },
+     {
+      "doc": "T1",
+      "quote": "But for now, the revenue continues in the same run rate as it was for the last year."
+     }
+    ],
+    "watch": "Growth guided at 60%+ in May stalled in Q1 FY27, so the US$50 million target is unproven."
+   },
+   {
+    "name": "Financial services vertical scale-up",
+    "kind": "customer_class",
+    "what": "Financial services was a small vertical and is now 21% of revenue. Growth came from asset management, payments and fintech clients, including one client won in February 2025 that reached a run rate of about US$10 million a year. The practice grew more than 80% in FY26, to about US$18 million. Management expects at least 40% growth in FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Accelerated from early 2025 with new large accounts.",
+    "numbers": {
+     "revenue_cr": 165.6,
+     "revenue_period": "FY26 (US$18 million)",
+     "share_of_sales_pct": 21,
+     "growth_pct": 80,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "they should grow at least at about 40% for the next year",
+     "market": null
+    },
+    "numbers_note": "Converted at ₹92/US$ (T2 planning rate). The 21% share is for Q2 FY27 (P1). P2 shows +110% YoY for Q1 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The vertical is already 21% of Q2 FY27 revenue and is guided to grow at least 40% against roughly 12% for the company.",
+    "earnings_effect": "Not stated, apart from a one-time volume discount of about US$400,000 to the large client in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For the last year, we're very happy to report that the BFSI practice grew in excess of about 80% compared to the year before."
+     },
+     {
+      "doc": "T2",
+      "quote": "But our sense is they should grow at least at about 40% for the next year, based on where we stand right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "But towards the end of this fiscal year, we were already at a run rate of close to about USD 10 million annually."
+     }
+    ],
+    "watch": "Growth is concentrated in one fast-ramping client that has already demanded volume discounts."
+   },
+   {
+    "name": "Healtheon AI stake: agentic revenue-cycle management in US healthcare",
+    "kind": "acquisition",
+    "what": "The company's US subsidiary invested US$3 million through SAFE notes in Healtheon AI. Healtheon is building an agentic AI framework for healthcare revenue-cycle management. Latent View gets access to Healtheon's agents to use as components and showcases in its own healthcare and other work. Healtheon has signed two charter clients.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "SAFE notes executed on April 01, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 27.6,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The investment of US$3 million is converted at ₹92/US$ (T2 planning rate). It is a minority investment, not capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or timeline for Healtheon-linked work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "for a strategic investment of USD 3,000,000 (Three Million Dollars) in M/s. Healtheon AI INC."
+     },
+     {
+      "doc": "T2",
+      "quote": "They have also signed up two charter clients with whom they are working to build out these agents."
+     }
+    ],
+    "watch": "Healtheon is still building its product, and there is no evidence yet that it brings revenue to Latent View."
+   },
+   {
+    "name": "Planned acquisition in healthcare, life sciences and data engineering",
+    "kind": "acquisition",
+    "what": "Management said it is one of the final two bidders, with a letter of intent, for a company combining healthcare, life sciences and data-engineering work. Management intends inorganic growth to fill the gap to its US$200 million revenue goal for FY28–29.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Letter of intent mentioned on the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "whatever we are able to do through organic, the gap will look to fill through inorganic opportunities (toward USD 200 million revenue)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size or price is given for the target.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One of them is very interesting because it's a mix of health care, life sciences as well as data engineering work."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are in the final two there. I mean there is a letter of intent, and discussions going on at this time."
+     }
+    ],
+    "watch": "There is no signed deal, and the earlier Decision Point acquisition is in a dispute over the price of its last 20%."
+   },
+   {
+    "name": "Industrials: auto components and AI data-centre analytics",
+    "kind": "customer_class",
+    "what": "The company is building an industrials practice. It won a substantial auto-component engagement and is starting analytics work on energy and cooling performance for a client in AI data-centre infrastructure. Management sees the data-centre work as potentially relevant to many AI infrastructure builders. Industrials & others was 9% of Q2 FY27 revenue and grew 21.4% quarter on quarter.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Auto-component win reported in February 2026. Data-centre client added in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": 21.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 9% share and 21.4% QoQ growth are for the whole 'Industrials & others' vertical in Q2 FY27 (P1), not for the data-centre work alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The vertical is 9% of sales today, but no target or value is given for the data-centre or auto-component work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The one that we are particularly excited about is the work that we are starting to do for a client in the AI data center infrastructure space, where we are going to be supporting them with analytics that helps them understand the performance of their data centers."
+     },
+     {
+      "doc": "T3",
+      "quote": "In fact, we won a substantial engagement with auto component manufacturer, and we are seeing quite a bit of traction there."
+     }
+    ],
+    "watch": "In February 2026 management itself was unsure about industrials because of long sales cycles."
+   },
+   {
+    "name": "Agent foundry and pricing for agents and outcomes",
+    "kind": "product",
+    "what": "The company plans a reusable 'agent foundry' platform with governance and guardrails. It could let the company price agents rather than only people. It is also pushing teams toward milestone and outcome-based contracts so it keeps AI productivity gains. A Chief Technology and AI Officer organization is being created to house AI products, agents, partnerships and delivery excellence. The officer was appointed from December 01, 2026.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced on the August 2026 call. The CTAIO was appointed on December 01, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Fixed-bid work is about 18–20% of revenue today (T2). Project-led work is 15–18% (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pricing or timeline is stated for the foundry or agent-based pricing.",
+    "earnings_effect": "This is an investment phase. The CTAIO and partnership functions are 'currently not captured in the P&L' and will offset any currency benefit. The longer-term aim is to keep more of the productivity margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Finally, this foundry platform that we are creating that could potentially allow us to price our agents as well, and not just price the people that we are able to deploy."
+     },
+     {
+      "doc": "T1",
+      "quote": "One big change that we'll be implementing will be the creation of a Chief Technology and AI Officer organization."
+     }
+    ],
+    "watch": "Fixed-scope contracting caused the unexpected Q1 FY27 revenue drop at Decision Point, so a shift toward it adds lumpiness."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-18",
+    "what": "AI-related deal nearing signature in the largest technology account, alongside two further deals of US$1–1.5 million",
+    "customer": "Largest technology account (not named)",
+    "value_cr": 27.6,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And one of them is almost at the point of fructifying, which will be a $3 million-plus deal in total, but the other two are also $1 million, $1.5 million in size."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Financial services client added in February 2025 that ramped to about US$10 million annual run rate; the client then received one-time volume discounts",
+    "customer": "Large financial services client (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "But towards the end of this fiscal year, we were already at a run rate of close to about USD 10 million annually."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Large engagement won with the finance function of the technology client that had insourced work",
+    "customer": "Large technology account (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And also, in one of their enablement functions, their finance function, there is a fairly strong traction, and we won a fairly large engagement, which we are now executing."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Analytics for performance of AI data centres (energy, cooling)",
+    "customer": "Client in AI data-centre infrastructure (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "The one that we are particularly excited about is the work that we are starting to do for a client in the AI data center infrastructure space, where we are going to be supporting them with analytics that helps them understand the performance of their data centers."
+   },
+   {
+    "date": "2026-10-31",
+    "what": "Data platform modernization and governed AI data foundations",
+    "customer": "Global tech manufacturing leader (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Data platform modernization, legacy pipeline migration, and governed AI data foundations for future AI capabilities for a global tech manufacturing leader."
+   },
+   {
+    "date": "2026-10-31",
+    "what": "Agentic AI content intelligence platform and product listing automation",
+    "customer": "Leading apparel manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Agentic AI-powered content intelligence platform development, product listing automation, and enhanced search discoverability for a leading apparel manufacturer."
+   },
+   {
+    "date": "2026-02-02",
+    "what": "Substantial engagement with an auto-component maker, including Databricks-based work",
+    "customer": "Auto component manufacturer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In fact, we won a substantial engagement with auto component manufacturer, and we are seeing quite a bit of traction there."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "Healtheon AI Inc.",
+    "what": "US$3 million SAFE-note strategic investment by the US subsidiary",
+    "opens": "Agentic AI for healthcare revenue-cycle management, and agents usable in the company's own solutions",
+    "value_cr": 27.6,
+    "doc": "F010",
+    "quote": "for a strategic investment of USD 3,000,000 (Three Million Dollars) in M/s. Healtheon AI INC."
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "partnership",
+    "with": "Databricks",
+    "what": "Joint go-to-market, joint wins, and Databricks-funded proofs of concept",
+    "opens": "Data-engineering and migration work and a lead pipeline from Databricks",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We had 4 joint wins along with Databricks in the quarter, right, and then the preceding months."
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "partnership",
+    "with": "Anthropic and OpenAI",
+    "what": "Recognised partner status, with more than 200 staff in Anthropic certification",
+    "opens": "Credentials for generative and agentic AI delivery",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are already a recognized partner by Anthropic as well as OpenAI, and we'll be accelerating that program, right, as we move forward."
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "acquisition",
+    "with": "Unnamed healthcare, life sciences and data-engineering firm",
+    "what": "Letter of intent; company is in the final two bidders",
+    "opens": "Healthcare and life sciences capability and more data engineering",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are in the final two there. I mean there is a letter of intent, and discussions going on at this time."
+   },
+   {
+    "date": "2026-07-01",
+    "kind": "acquisition",
+    "with": "Decision Point Private Limited (selling shareholders)",
+    "what": "Purchase of the remaining 20% is delayed by a dispute over the consideration",
+    "opens": "Full ownership of the CPG analytics unit (80% is already held)",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Please be informed that there is a delay in the acquisition of the remaining equity stake in the Target Company beyond the originally indicated timeline."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Clients are showing urgency on AI-led initiatives, generating new opportunities",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, there is enough large opportunities, there is momentum and there is urgency."
+   },
+   {
+    "condition": "Large tech clients are cutting analytics vendor spend and insourcing to fund AI and data-centre capex; this erased about US$7–8 million at one account",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There was also a cost reduction mandate that was given out, largely driven by the fact that tech companies in this particular organization, they are investing trillions, billions of dollars into data center infrastructure and AI-related infrastructure."
+   },
+   {
+    "condition": "AI productivity gains go to clients under effort-based managed-services contracts",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "At this point in time, given that much of our work is in a managed services construct, a lot of the productivity benefits and the efficiency benefits do accrue to the client."
+   },
+   {
+    "condition": "Enterprises want AI kept inside their own 'walled garden' with open models, which adds integration complexity and favours service partners",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Because the more choice that is available in each layer of the stack, and the more the interest of enterprises in retaining much of that competitive advantage within their premises, the more complexity that will be there in decision-making."
+   },
+   {
+    "condition": "AI model makers are forming their own services arms, entering enterprise delivery",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The announcements by OpenAI and Anthropic that they are going to be forming joint ventures to create services arms, and extend their capabilities not just beyond the models that they are building to directly getting into enterprises."
+   }
+  ],
+  "summary": "Most of what is new at Latent View is a shift inside its existing analytics-services business rather than a new business. Customer-facing AI work already makes up about 35% of work (up from 28% in FY26). The Databricks practice was about US$17.5 million (about ₹161 crore, roughly 15% of sales) in FY26, but its run rate was flat in Q1 FY27 despite a US$50 million target. Financial services grew more than 80% to about US$18 million and is now 21% of revenue, with at least 40% growth guided. Genuinely new-to-company steps are small: a US$3 million stake in Healtheon (agentic healthcare revenue-cycle management), a letter of intent for a healthcare, life sciences and data-engineering acquisition, a first AI data-centre analytics client, and a planned 'agent foundry' to price agents and outcomes instead of people. On earnings, AI-led projects carry 55–58% gross margins against about 51% for the company. However, the new CTAIO and partnership investments are not yet in the P&L, and Q2 FY27 adjusted EBITDA margin was 20.7%, down from 23% in FY26. Within the August 2026 call, management guided margins both as 20–21% and as 21–22%. Unproven: overall growth has slowed to 4.5% YoY in dollars against a 12% full-year guide, tech-client insourcing is a live risk, and none of the new healthcare, foundry or data-centre bets yet has stated revenue.",
+  "nothing_new_because": null
+ }
+}

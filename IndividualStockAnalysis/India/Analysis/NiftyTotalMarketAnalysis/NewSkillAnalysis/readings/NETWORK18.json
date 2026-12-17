@@ -1,0 +1,539 @@
+{
+ "symbol": "NETWORK18",
+ "stamp": "302f05aedce76db54f1f0acf736a074b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:27:19",
+ "usage": {
+  "input": 90226,
+  "output": 11390,
+  "seconds": 87
+ },
+ "cost_usd": 0.588704,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2216.0,
+   "sales_prev_ttm_cr": 2887.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 545.0,
+   "sales_growth_latest_quarter": 0.0943775100401607,
+   "opm_pct": 3.4,
+   "industry": "Media & Entertainment",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 913
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Regulation 30 & 33 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Outcome of the Board Meeting",
+    "doc_id": "106497746",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Investors Update\".",
+    "doc_id": "106497748",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106568557",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106568620",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Resignation — Resignation of Mr. Avinash Kaul as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576202",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Outcome of Board Meeting — Network18 Media & Investments Limited has submitted to the Exchange, the Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106593438",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Press Release — a press release dated April 18, 2026, titled \"Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Investors Update\".",
+    "doc_id": "106593448",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Network18 Media & Investments Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026.",
+    "doc_id": "106699004",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Investors Update\".",
+    "doc_id": "106699046",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — 31st Annual General Meeting of the Members of the Company and cut-off date for e-voting",
+    "doc_id": "106749652",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — Business Responsibility and Sustainability Report for the financial year 2025-26.",
+    "doc_id": "106752420",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Amalgamation/Merger — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly-owned subsidiary of the Company) with the Company",
+    "doc_id": "106827118",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Network18 Media & Investments Limited has submitted to the Exchange the unaudited financial results (standalone and consolidated) for the quarter and half year ended 30th September, 2026.",
+    "doc_id": "106835849",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Investors Update\".",
+    "doc_id": "106835863",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company",
+    "doc_id": "106868860",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Amalgamation/Merger — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly-owned subsidiary of the Company) with the Company ( Scheme )",
+    "doc_id": "106875366",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Network18 Media & Investments describes itself as India’s largest news network, earning advertising and subscription revenue from television and digital news. It runs 20 TV news channels: 4 business, 1 English, 1 Hindi and 14 regional. Its digital properties include Moneycontrol, News18.com, CNBCTV18.com and Firstpost, and it also has Forbes India and Overdrive, plus History TV18 through its AETN18 joint venture. It holds stakes of 13.54% in Studio18 (which owns 46.61% of JioStar), 39.29% in BookMyShow and 24.5% economic interest in Eenadu Television. FY26 consolidated operating revenue was ₹2,121 crore, but the documents give no split of sales by segment. The news business alone had ₹500 crore of operating revenue in Q3 FY26. The fall in four-quarter sales from ₹2,887 crore to ₹2,216 crore reflects Viacom18 and Indiacast ceasing to be subsidiaries in late 2024, after which prior-year figures are stated to be not comparable.",
+  "new": [
+   {
+    "name": "Moneycontrol Super Pro",
+    "kind": "product",
+    "what": "Super Pro is a premium markets subscription that sits above Moneycontrol Pro. It offers stock and trade ideas from SEBI-registered analysts, research, chart patterns and AI summaries of corporate developments. It was launched in early FY26, and management says subscriber traction has been sharp. It extends Moneycontrol Pro, which has 1 million active subscribers, so it matters as a way to grow subscription revenue that does not depend on advertising.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Early FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Industry report cited by the company: digital news subscription revenues projected to grow about 20% a year, from ₹5 billion in 2025 to ₹8 billion by 2028"
+    },
+    "numbers_note": "The market figure converts to ₹500 crore in 2025 and ₹800 crore by 2028. It covers the whole digital news subscription industry, not Network18's own revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No subscriber count or revenue is given for Super Pro. Even the whole digital news subscription market of ₹800 crore by 2028 is well below the company's ₹2,216 crore trailing sales, but Network18's own share of it is not stated.",
+    "earnings_effect": "Not stated. Management says only that these initiatives help diversify revenue streams.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Moneycontrol Super Pro is a premium, intelligence-led markets product that not only includes the power of Moneycontrol Pro but also offers structured, real-time investing guidance for investors."
+     },
+     {
+      "doc": "R1",
+      "quote": "Launched in early FY26, the platform has seen a sharp traction in subscriber numbers."
+     },
+     {
+      "doc": "R1",
+      "quote": "Together, these initiatives are not only broadening our product portfolio but also helping diversify our revenue streams, thereby strengthening the long-term resilience, relevance and competitiveness of the organization."
+     }
+    ],
+    "watch": "No subscriber or revenue numbers are disclosed, so it is unproven whether Super Pro adds meaningfully beyond moving existing Pro users to a higher tier."
+   },
+   {
+    "name": "Moneycontrol Fintech (loans, credit score, credit cards, secured lending)",
+    "kind": "business_line",
+    "what": "Moneycontrol Fintech adds a transaction layer to Moneycontrol, offering a loan marketplace with partner lenders, credit score checks and a credit card marketplace. It enabled over 90,000 loan disbursals in its first full year of operations. In FY26 it added secured lending through gold loans and loans against mutual funds. This is a distribution business in financial products, which the company was not previously in.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First full year of operations in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only operating figure given is over 90,000 loan disbursals in FY26. No revenue or loan value is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the number of disbursals but no revenue, commission or loan value, so the business cannot be sized against ₹2,216 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In its first full year of operations, the lending business has seen one of the fastest scale-ups in the cluttered market, with addition of several prominent lenders on the platform."
+     },
+     {
+      "doc": "R1",
+      "quote": "The business enabled over 90,000 loan disbursals during the year, making it one of the fastest growing players in the industry."
+     },
+     {
+      "doc": "R1",
+      "quote": "It also launched secured lending with Gold Loans and Loans Against Mutual Funds, expanding its consumer offering."
+     }
+    ],
+    "watch": "With no revenue or economics disclosed, it is unclear whether lending distribution earns enough to matter or makes money."
+   },
+   {
+    "name": "Creator18 influencer marketing platform",
+    "kind": "business_line",
+    "what": "Creator18 is an influencer marketing and talent management vertical launched within the last year. It has signed 60 exclusive creators and works with a wider pool of over 1,000 non-exclusive creators. It sells creator-led, social-first branded content to advertisers and already works with brands such as Swiggy, Samsung, Google and Amazon. This takes the company into creator-economy advertising, beyond its news channels and sites.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched within FY26; described as in its first year of operations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only creator counts and named client brands are given. No revenue is disclosed to set against ₹2,216 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In less than a year of launch, Creator18 has brought new energies into India’s content space, onboarding 60 exclusive creators on its rosters."
+     },
+     {
+      "doc": "R1",
+      "quote": "In its first year of operations, the business has built a strong roster of exclusive and non-exclusive talent and is already working with some of the biggest brands like Swiggy, Samsung, Google and Amazon."
+     }
+    ],
+    "watch": "Influencer marketing is crowded and depends on keeping talent, and there is no revenue disclosure to show traction."
+   },
+   {
+    "name": "CNBC-TV18 Prime global business news channel",
+    "kind": "product",
+    "what": "CNBC-TV18 Prime is a new business news channel focused on global markets, geopolitics and policy, aimed at the 'global Indian'. It was launched in May 2025 with signature shows and a flagship CEO forum called The Prime Circle. It extends the company's leading business news franchise into global coverage.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "May 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or viewership figure is given for the channel.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Launched in May 2025, it is designed to equip business leaders and decision-makers with critical insights to thrive in an increasingly interconnected and competitive global economy."
+     }
+    ],
+    "watch": "This is a new linear channel at a time when TV news advertising demand is falling, so whether it can win advertisers is unproven."
+   },
+   {
+    "name": "CNBC-TV18 ACCESS membership community and eLearn programmes",
+    "kind": "product",
+    "what": "ACCESS is a paid members-only community for investors and professionals. It offers curated content, events, newsroom access and global market content through a collaboration with CNBC PRO (U.S.). It was launched the year before FY26. Separately, CNBCTV18.com's eLearn vertical moved in FY26 from single masterclasses to structured paid learning programmes. Both are attempts to earn direct revenue from audiences rather than from advertising.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "ACCESS launched in the year before FY26; eLearn restructured in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No member count, enrolment or revenue figures are disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Launched last year, ACCESS has quickly evolved into a high-value, insight-driven platform designed to deepen engagement, enable meaningful connections, and provide members a front-row seat to the conversations shaping India’s economic and market landscape."
+     },
+     {
+      "doc": "R1",
+      "quote": "FY26 was also a defining year for the ‘eLearn’ vertical, which moved from individual masterclasses to a more structured learning process."
+     }
+    ],
+    "watch": "These look like niche premium products with no disclosed scale."
+   },
+   {
+    "name": "Firstpost as a global news brand with an international audience",
+    "kind": "geography",
+    "what": "Firstpost has been repositioned as a global news brand covering world news from an Indian perspective. More than half of its audience is now international, and it is described as the #4 global news channel on YouTube. Video views grew 25% to over two billion, and YouTube subscribers approached 10 million. Management admits that monetisation is still being worked out.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Repositioning described in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 25% growth figure is for video views, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only audience figures are given. No revenue is disclosed.",
+    "earnings_effect": "Not stated. The company says it is still evolving the monetisation model.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The year further strengthened Firstpost’s positioning as ‘India’s lens on the world’, with more than 50% of its audience drawn from international geographies."
+     },
+     {
+      "doc": "R1",
+      "quote": "While audience expansion accelerated rapidly, the business continued to evolve its monetization model in response to changing platform dynamics and market conditions."
+     }
+    ],
+    "watch": "Audience growth on YouTube has not yet been shown to turn into revenue, and off-platform video revenue was under pressure from algorithm changes."
+   },
+   {
+    "name": "Connected TV (CTV) distribution and monetisation",
+    "kind": "technology",
+    "what": "The company is building its presence on connected TV through partnerships with TV makers (OEMs) and OTT platforms. Its YouTube CTV consumption grew 18% in FY26. Management positions its live news brands to win premium CTV advertising as the large screen moves to internet delivery.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 18,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Industry report cited by the company: CTV advertising revenue grew 42% to ₹99 billion in 2025"
+    },
+    "numbers_note": "The 18% growth is CTV consumption on YouTube, not revenue. The ₹99 billion industry figure equals ₹9,900 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No company CTV revenue is disclosed.",
+    "earnings_effect": "Not stated. The company describes this as an investment area.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Network18 has been investing in building its presence and product capabilities across CTV platforms, recognizing that the large screen will remain the centre of household content consumption in India."
+     },
+     {
+      "doc": "R1",
+      "quote": "The network continued to expand its CTV presence through partnerships with OEMs and OTT platforms, enabling broader distribution and unlocking incremental monetization opportunities across diverse audience segments."
+     }
+    ],
+    "watch": "CTV advertising is growing for the industry, but the company has not shown its share of it."
+   },
+   {
+    "name": "News18 Delhi-NCR",
+    "kind": "geography",
+    "what": "This is a regional news offering focused on Delhi-NCR, launched on 14 April 2026. It adds one more region to an existing network of regional channels.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "14 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Unveiled at the inaugural ‘Rising Delhi’ conclave on April 14, 2026, News18 Delhi-NCR aims to deepen regional coverage and strengthen engagement with issues relevant to this vital region – the political seat of the nation."
+     }
+    ],
+    "watch": "This is an incremental regional launch in a market where TV news advertising is shrinking."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-29",
+    "kind": "acquisition",
+    "with": "Lokmat Media Private Limited",
+    "what": "Bought the joint venture partner's equity shares, preference shares and debentures in News18 Marathi, making it a wholly owned subsidiary.",
+    "opens": "Full ownership of the Marathi news channel. It does not open a new business.",
+    "value_cr": 25,
+    "doc": "R1",
+    "quote": "The Company acquired equity shares, preference shares and debentures of News18 Marathi Private Limited (formerly IBN Lokmat News Private Limited) (\"News18 Marathi\") held by Lokmat Media Private Limited, Joint Venture Partner, for aggregate consideration of ₹ 25 crores on 29th October 2025."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "acquisition",
+    "with": "News18 Marathi Private Limited (wholly owned subsidiary)",
+    "what": "News18 Marathi was merged into the company after the NCLT sanctioned the scheme on 22 October 2026.",
+    "opens": "Consolidation of the Marathi channel's operations into the listed company.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "We now inform that the Scheme has become effective from today i.e. 1 st December 2026 upon fulfilment of all the conditions precedent set forth in the Scheme."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "CNN",
+    "what": "Brand partnership with CNN renewed for a third decade during FY26.",
+    "opens": "Continuity of the CNN-News18 brand. It does not open a new business.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, we also renewed our partnership with CNN for a third decade, reaffirming our commitment to bringing credible global and domestic news to Indian audiences."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "CNBC PRO (U.S.)",
+    "what": "Strategic collaboration that gives ACCESS members global market intelligence and premium articles.",
+    "opens": "Global premium content for its paid membership product.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "ACCESS also features a strategic collaboration with CNBC PRO (U.S.), giving members exclusive access to global market intelligence, expert analysis, and premium articles with sharp, investor-focused insights, and deep dives into global market trends."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Advertising inventory demand for TV news fell about 13% year on year in the September 2026 quarter, continuing a 10% fall in TV advertising in 2025.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F014",
+    "quote": "Consolidated operating revenue grew 9.4% to Rs. 545 crores during the quarter; advertising inventory demand for the TV news industry declined by ~13% YoY"
+   },
+   {
+    "condition": "AI search summaries and AI news aggregators cut the reach of online news platforms by about 9% in 2025.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The reach of online news platforms declined by approximately 9% during the year, with industry stakeholders citing AI-powered search summaries and the proliferation of AI-driven news aggregation applications as the primary drivers."
+   },
+   {
+    "condition": "Connected TV advertising is growing fast as households shift to internet-connected large screens.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "CTV advertising revenue is reaching critical mass, growing 42% to ₹ 99 billion in 2025."
+   },
+   {
+    "condition": "Paid digital news subscriptions are projected to grow about 20% a year, which supports Moneycontrol's subscription products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "According to the Report, subscription revenues of the digital news segment are projected to grow at approximately 20% per annum, from ₹ 5 billion in 2025 to ₹ 8 billion by 2028."
+   },
+   {
+    "condition": "New Labour Codes raised employee benefit obligations, with ₹32.84 crore booked as a consolidated exceptional item in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The Government of India has implemented four new Labour Codes (\"Codes\"), including the Code on Wages, 2019, with effect from 21st November 2025."
+   }
+  ],
+  "summary": "Network18 is a news broadcaster and digital publisher, and the new things it has built are small extensions of that franchise rather than a new engine. The main ones are Moneycontrol Super Pro, launched in early FY26, and Moneycontrol Fintech, a loans and credit-card marketplace that is the only business genuinely new to the company and enabled over 90,000 loan disbursals in its first full year. Others are Creator18, which has 60 exclusive creators and major brand clients; the CNBC-TV18 Prime channel, launched in May 2025; the ACCESS membership and eLearn products; Firstpost's global audience; and connected TV distribution. None of these has a disclosed revenue figure, so none can be sized against trailing sales of ₹2,216 crore, and no target is given for any of them. Management presents them as ways to diversify revenue streams and says it is making sustained investments in digital products, but it does not state any margin effect. Meanwhile the core business works on a thin 3% operating margin while TV news advertising demand falls about 13% and AI erodes digital news traffic. It remains unproven whether these new products can earn enough to offset those pressures.",
+  "nothing_new_because": null
+ }
+}

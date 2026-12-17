@@ -1,0 +1,476 @@
+{
+ "symbol": "LCL",
+ "stamp": "33be0ae15f9bfa80464c9467803bf8b8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:09",
+ "usage": {
+  "input": 76156,
+  "output": 11484,
+  "seconds": 89
+ },
+ "cost_usd": 0.534304,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2026.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 594.0,
+   "sales_growth_latest_quarter": 0.42105263157894735,
+   "opm_pct": 19.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 750
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853348",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106758593",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846121",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-19",
+    "title": "Investor presentation",
+    "doc_id": "106750214",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Outcome of Board Meeting — Lohia Corp Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106750198",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Intimation about Reconstitution of the Audit Committee of the Company.",
+    "doc_id": "106773089",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Lohia Corp Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845777",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Cessation — Cessation of Rajendra Kumar Arya as Executive Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106845797",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106846025",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release w.r.t. financials results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106846120",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106846954",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lohia Corp makes machinery for weaving plastic (polypropylene/HDPE) fabric and sacks, known as 'raffia'. Its range covers tape extrusion lines, tape winders, circular looms, coating/lamination lines, printing presses and bag-conversion machines, plus spare parts and service. Buyers are bag and fabric makers in India and in about 100 mostly developing countries, serving cement, fertiliser, food-grain, FIBC (jumbo bag), geotextile and similar end uses. In Q2 FY27 (₹594 crore revenue), machinery was about ₹480 crore (~81%), aftermarket about ₹50 crore and other revenue about ₹59 crore. Domestic sales were about 63% and overseas about 37%. Subsidiaries Leesona (USA) and OMGM (Italy) add winding machines for high-performance fibres and monofilament extrusion lines.",
+  "new": [
+   {
+    "name": "Recycling machinery (ReclaMax series)",
+    "kind": "business_line",
+    "what": "The company sells machines that turn plastic waste back into pellets, so far mainly post-industrial and flexible polyolefin waste. In August 2026 it supplied its largest ReclaMax 120 (500 kg/hr) to an Indian customer. It now ships one to two recycling machines a month and is adding manufacturing capacity for them. This is the clearest new product line, but it is still tiny against total sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The milestone slide places the first recycling machine in the 2019–2020 period; it remains a 'fairly new segment' per the November 2026 call.",
+    "numbers": {
+     "revenue_cr": 35,
+     "revenue_period": "FY27 expected (₹30–35 crore)",
+     "share_of_sales_pct": 1.7,
+     "growth_pct": 100,
+     "order_book_cr": 35,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are very confident of doubling that revenue next year",
+     "market": "Presentation cites India's recycling market set to double between 2023 and 2032 (F&S report); no machinery market size for Lohia's segment stated"
+    },
+    "numbers_note": "Revenue and order book are management's stated ₹30–35 crore range; the upper end is used. Share is ₹35 crore against ₹2,026 crore trailing sales. Growth of 100% is the stated 'doubling' target for FY28, not an achieved figure. The ₹75 crore capex is shared with conversion machinery and maintenance, so it is not assigned here.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Doubling ₹30–35 crore gives about ₹60–70 crore in FY28. Against the ₹2,500–2,600 crore revenue management outlined for FY28, that is roughly 2.5–2.8% of sales. Today it is about 1.7% of ₹2,026 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year we expect that the total revenue from the recycling piece of machinery would be around in the range of INR30 crores to INR35 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "I mean, we are very confident of doubling that revenue next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the recycling segment, we supplied the ReclaMax 120, the largest machine in the ReclaMax series with a capacity of 500 kgs per hour, to a key customer in India on August 26th."
+     }
+    ],
+    "watch": "The recycling order book is only about ₹35 crore, so the promised doubling still has to be won in new orders."
+   },
+   {
+    "name": "Post-consumer recycling: ReclaPro D150 two-stage extruder and washing lines",
+    "kind": "product",
+    "what": "The company is extending from recycling factory waste into recycling used, contaminated consumer plastic. It is developing the ReclaPro D150 two-stage ('mother-baby') extruder and has entered washing lines. It held an open house for the post-consumer machinery this quarter. Shredders and granulators are planned. It does not do PET recycling.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development advanced in Q2 FY27 (July–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Presentation: 'Huge opportunity in post-consumer waste management as India's recycling market is set to double between 2023 – 2032'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is given for post-consumer machines separately from the ₹30–35 crore recycling total.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also advanced the development of ReclaPro D150, which is mother-baby extruder series, a two-stage solution designed to improve the quality and efficiency of recycling post-consumer and contaminated plastic waste."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, we have ventured into washing lines as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Flexible, yes, we do. Rigid, not at the moment."
+     }
+    ],
+    "watch": "This is still at development and open-house stage with no stated orders, and management called it a segment it has 'just entered'."
+   },
+   {
+    "name": "Conversion machinery, especially block-bottom bag machines",
+    "kind": "business_line",
+    "what": "The company has moved downstream from fabric-making machines into machines that convert fabric into bags. These include Blokomatic block-bottom bag machines, lamination/coating (via the Sundarlam unit) and, in Q1 FY27, automatic fabric cutting for 1- and 2-loop FIBC bags. Management says part of the 83% year-on-year domestic growth came from these segments, helped by cement bags shifting from pillow bags to block-bottom bags. It claims a 25–35% share in converting machines.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Blokomatic was launched around 2019–2020 per the milestones; the FIBC cutting machine was introduced in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Presentation: conversion and processing machines are 'a segment growing faster than woven-fabric machinery'"
+    },
+    "numbers_note": "No revenue for conversion machinery is broken out; the ₹75 crore capex is shared with recycling and maintenance.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management credits conversion with part of the 83% domestic growth and states a 25–35% market share. It gives no conversion revenue, so the share of total sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have added new segments as well in conversion machinery, and some segments where we were not strong earlier. So, some amount of growth has come from those segments, especially block bottom bag application."
+     },
+     {
+      "doc": "T1",
+      "quote": "In converting machines, sir, you can take our market share as around 25% to 35%, depending on different converting machines."
+     }
+    ],
+    "watch": "Management expects a 'little slowdown' in orders next year as industry capacity is added."
+   },
+   {
+    "name": "Monofilament, high-performance fibre and medical suture machinery (Leesona, JJ Jenkins, OMGM)",
+    "kind": "acquisition",
+    "what": "Through acquired companies in the US (Leesona, JJ Jenkins) and Italy (OMGM), the company makes monofilament extrusion lines and take-up machines for high-performance fibres. It has also entered medical technical textiles such as sutures. Management is now trying to make these technologies in India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Leesona was acquired in 2019; JJ Jenkins and OMGM in 2024 ('end of last-to-last year' per the November 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Presentation: high-performance fibre market growing at 8–10% CAGR to over US$28 bn by 2030 (this is the fibre market, not the machinery market)"
+    },
+    "numbers_note": "The August 2026 call put all 'new initiatives' (recycling and monofilament together) at 5–6% of revenue. No separate figure is given for monofilament.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "New initiatives make up 5–6% of revenue, including recycling at about ₹30–35 crore (~1.7% of ₹2,026 crore). That leaves this line at no more than roughly 3–4% today. Management names it as a contributor to its 10–15% FY28 growth.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we recently ventured into monofilament machinery and medical technical textiles like medical sutures, etc., as well. Recently we acquired -- last year we acquired these companies in Europe and Americas."
+     },
+     {
+      "doc": "T2",
+      "quote": "and the balance 5%, 6% would be coming from these new initiatives that we have taken."
+     }
+    ],
+    "watch": "No revenue or order figures are disclosed, and the plan to make these technologies in India is still aspiration."
+   },
+   {
+    "name": "Defence application: UHMWPE stretching line",
+    "kind": "customer_class",
+    "what": "The company executed a 1,000 mm specialised stretching line for an Indian customer. The line processes ultra-high molecular weight polyethylene for defence use, which management said feeds an early component of bulletproof vests. It is a first step into specialised, high-value applications outside packaging.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Executed in Q2 FY27 (July–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is disclosed; the project is under an NDA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give one executed line and no value, pipeline or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we executed 1,000-millimeter specialized stretching line for a key Indian customer to process ultra-high molecular weight polyethylene for the defense sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "It was -- end application was for bulletproof vest, etc."
+     }
+    ],
+    "watch": "This is a single confidential project with no stated repeat demand."
+   },
+   {
+    "name": "First order from South Korea",
+    "kind": "geography",
+    "what": "The company won its first order from a South Korean company. Its customers have so far been mostly in developing countries. Management presented it as a new-geography milestone, but it is a single order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one order of undisclosed value is reported.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also secured our first order from South Korea, making an important milestone in our international expansion."
+     }
+    ],
+    "watch": "One order does not establish a developed-market customer base."
+   },
+   {
+    "name": "CoEx 1600 multi-layer coating line",
+    "kind": "product",
+    "what": "Launched in Q1 FY27, this multi-layer extrusion coating and lamination line targets high-barrier flexible packaging and building membranes. It extends the coating business into higher-value specialty uses.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27 (April–June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, orders or target are disclosed for the line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "These included the multi-layer coating line, CoEx 1600, developed for demanding high-barrier applications in the flexible packaging industry,"
+     }
+    ],
+    "watch": "There is no evidence yet of orders for the new line."
+   },
+   {
+    "name": "Capacity additions for conversion and recycling, plus a planned new assembly shed",
+    "kind": "capacity",
+    "what": "Management says current capacity tops out at about ₹2,500 crore of revenue, close to the ₹2,300–2,400 crore it expects for FY27. This year's roughly ₹75 crore capex adds capacity for conversion, coating and recycling machines and covers maintenance. A new assembly shed on existing Kanpur land is planned, and vendors are expanding to support growth.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "INR2,500 crores is the maximum revenue that we can do with the current capacities",
+     "market": null
+    },
+    "numbers_note": "The ₹75 crore includes maintenance capex. The August 2026 call said each ₹500 crore of turnover beyond ₹2,500 crore needs about ₹80–100 crore of capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an enabler of the 10–15% FY28 growth guidance rather than a revenue line of its own.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, this year the figure is something like INR75-odd crores, which is to add some capacity of new introduction of machines that we have done, especially on the conversion and recycling machinery side, as well as some maintenance capex as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we feel, we believe that INR2,500 crores is the maximum revenue that we can do with the current capacities."
+     }
+    ],
+    "watch": "If the new shed is not built in time, the capacity ceiling could stretch delivery times as orders grow."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-26",
+    "what": "Supply of a ReclaMax 120 recycling machine (500 kg/hr), the largest in the series",
+    "customer": "A key customer in India (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the recycling segment, we supplied the ReclaMax 120, the largest machine in the ReclaMax series with a capacity of 500 kgs per hour, to a key customer in India on August 26th."
+   },
+   {
+    "date": null,
+    "what": "1,000 mm specialised stretching line for UHMWPE used in defence applications",
+    "customer": "A key Indian customer (not named; under NDA)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "During the quarter, we executed 1,000-millimeter specialized stretching line for a key Indian customer to process ultra-high molecular weight polyethylene for the defense sector."
+   },
+   {
+    "date": null,
+    "what": "First order from South Korea",
+    "customer": "A Korean company (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also secured our first order from South Korea, making an important milestone in our international expansion."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1993.6,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Total Order book nearly doubled YoY (+93%) to INR 19,936 Mn and grew 12% QoQ, providing strong visibility for the coming quarters."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Commodity and raw-material prices are rising, driven by geopolitics. Orders are priced at booking and delivered over 6–9 months, so cost increases are not passed on immediately. Material margin fell to 41.4% from 44.3% the previous quarter.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The moderation in the quarterly EBITDA margin primarily reflected higher commodity prices."
+   },
+   {
+    "condition": "Domestic customers are investing heavily after two to three years of low spending. Management expects this to last at least the next five to six months.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We are seeing a heavy investment happening from middle of last year and it is continuing."
+   },
+   {
+    "condition": "Cement bag makers are shifting from pillow bags to block-bottom bags, which lifts demand for the company's conversion machines.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have seen a healthy order book in the cement bag sector as well. With the shift from pillow bag to block bottom bag, as well as we are seeing a decent order book in the BOPP bag segment as well."
+   },
+   {
+    "condition": "Fabric makers' conversion rates have cooled from their peak, and new industry capacity is being added. Management expects some slowdown in orders next year.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But, of course, as capacities are added in the industry, we foresee a little slowdown in the order book."
+   },
+   {
+    "condition": "Government support for recycling is expected to drive growth in recycling machinery.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The industry segment will have a good growth, especially because of the government impetus, and self-awareness as well."
+   }
+  ],
+  "summary": "Lohia Corp's growth today comes mainly from its core woven-plastic machinery in a strong domestic capex cycle: Q2 FY27 revenue rose 42% to ₹594 crore and the order book reached about ₹1,994 crore. What is genuinely new is still small. Recycling machinery should bring about ₹30–35 crore this year (~1.7% of sales) and management is 'very confident' of doubling it next year, which would be roughly 2.5–3% of sales. Post-consumer recycling, including the two-stage ReclaPro extruder and washing lines, is only at development stage. A first defence-related stretching line and a first South Korean order are single wins with no stated value. Conversion machinery, especially block-bottom bag lines, is the adjacent business visibly adding to growth. Monofilament and medical-suture machinery from the 2019 and 2024 acquisitions sits within 'new initiatives' that make up 5–6% of revenue. None of these lines has a stated margin. Guidance changed between calls: in August management guided 20–25% growth; in November it raised FY27 to 30–35% but guided only 10–15% for FY28, with capacity capped near ₹2,500 crore of revenue.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,807 @@
+{
+ "symbol": "NAVINFLUOR",
+ "stamp": "7a166ea1f2181fdd4b4740109d048d46",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:18",
+ "usage": {
+  "input": 108290,
+  "output": 14560,
+  "seconds": 112
+ },
+ "cost_usd": 0.72436,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4066.0,
+   "sales_prev_ttm_cr": 2790.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1191.0,
+   "sales_growth_latest_quarter": 0.5712401055408971,
+   "opm_pct": 34.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 219
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850130",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736667",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608313",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533305",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855075",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836508",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Newspaper advertisement Disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106436836",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating",
+    "doc_id": "106438155",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106459111",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Newspaper advertisement Disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106476083",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Commencement of commercial production/operations — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015and further to our earlier intimation dated February 06, 2024 and September 04, 2025, we wish toinform you that post the successful validation of batches by our European partner, commercialproduction at Phase 1 of cGMP-4 plant at Dewas has commenced today.",
+    "doc_id": "106484349",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Communication to Shareholders regarding TDS Certificate on Final dividend paid for the Financial Year 2024-25Communication to Shareholders regarding TDS Certificate on Final dividend paid for the Financial Year 2024-25TDS Communication'.",
+    "doc_id": "106506592",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'TDS Communcation'.",
+    "doc_id": "106506613",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507177",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106523515",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Navin Fluorine International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526382",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526397",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Cessation — Cessation of Mr. Pankaj Loachan as Other of the company w.e.f. February 27, 2026.",
+    "doc_id": "106526456",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Cessation — Cessation of Mr. Pankaj Lochan as Other of the company w.e.f. February 27, 2026.",
+    "doc_id": "106526471",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106564096",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015'.",
+    "doc_id": "106565539",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106579107",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Communication to Shareholders regarding TDS Certificate on Interim dividend paid for the Financial Year 2025-26'.",
+    "doc_id": "106583986",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Navin Fluorine International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604233",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604247",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — Communication to Shareholders - Intimation regarding Tax Deduction on Dividend",
+    "doc_id": "106611722",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Vinod Shetty as Other of the company w.e.f. May 21, 2026.",
+    "doc_id": "106632960",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — Intimation to shareholders holding shares in physical mode for updating valid PAN, KYC and nomination details",
+    "doc_id": "106639132",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106656347",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Notice of the 28th Annual General Meeting of the Company",
+    "doc_id": "106699354",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106699355",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Letter containing web-link of Integrated Annual Report FY 2025-26",
+    "doc_id": "106699365",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015and in furtherance to our intimation dated August 05, 2025, this is to inform you that the Companyhas today i.e. on July 27, 2026, entered into the following Amendment Agreements:1) Power Supply and Offtake Amendment Agreement with Pro-Zeal Green Power Eleven PrivateLimited ( SPV ) for supply of 3.",
+    "doc_id": "106712674",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — ''.",
+    "doc_id": "106717637",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Navin Fluorine International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726464",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 05, 2026.",
+    "doc_id": "106726495",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Commencement of commercial production/operations — This refers to our earlier intimation dated October 30, 2025, inter alia informing about, approval of the Board of Directors for funding of &#8377;75 Crores for debottlenecking of Multi Purpose Plant ( MPP ) facility at Dahej site by Navin Fluorine Advanced Sciences Limited ( NFASL ), Wholly Owned Subsidiary of the Company.We wish to inform you that NFASL has successfully commissioned the debottle",
+    "doc_id": "106800103",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106800328",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106833470",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Navin Fluorine International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836338",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — Communication to Shareholders - Intimation regarding Tax Deduction on Dividend",
+    "doc_id": "106837131",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106857501",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — Communication to Shareholders regarding TDS Certificate on Final dividend paid for the Financial Year 2025-26",
+    "doc_id": "106879009",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Stock split — Navin Fluorine International Limited has informed the Exchange that the Board of Directors at its meeting held on December 11, 2026, has considered and approved subdivision of 1 equity shares of Rs. 2 each into 2 equity shares of Re. 1 each.",
+    "doc_id": "106884770",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Navin Fluorine is an Indian fluorochemicals maker with three segments. High Performance Products (HPP) covers refrigerant gases (HFCs such as R32), hydrofluoric acid and an HFO supplied under contract to Solstice (formerly Honeywell). Specialty Chemicals makes fluorinated intermediates for global agrochemical innovators in multi-purpose plants. CDMO does contract development and manufacturing for pharma innovators, led by a European CDMO partner (Fermion). In H1 FY27 consolidated sales were ₹2,236 crore: HPP ₹1,144 crore (about 51%), Specialty ₹673 crore (about 30%) and CDMO ₹419 crore (about 19%). The operating EBITDA margin was 34.2%.",
+  "new": [
+   {
+    "name": "Advanced Materials vertical (data centres, electronics, semiconductors, defence)",
+    "kind": "business_line",
+    "what": "The company is incubating a fourth vertical of niche fluorinated materials for data centres, electronics, semiconductors and defence. The Board approved ₹90 crore for 'adoption capacities' at Surat to take lab-approved products to commercial-scale qualification. Management says at least five products have already been lab-approved by customers. The vertical also takes in the Chemours liquid-cooling project, the DRDO project and possible electronic-grade HF.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Adoption capex approved at the Q1 FY27 board meeting (August 2026); completion expected by Q2 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "Advanced Materials will be roughly about 10% to 15% of the expanded pie by 2030",
+     "market": null
+    },
+    "numbers_note": "The 10-15% target is a share of a larger company in 2030 that assumes 20-25% annual growth, not a share of today's sales. The ₹90 crore covers only the adoption capacity; the Chemours project (₹120 crore) is counted separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets 10-15% of group sales by 2030, which is slightly beyond three years. The ₹90 crore adoption capex was deliberately given no asset-turn figure, so the nearer-term contribution is not sized.",
+    "earnings_effect": "Management says the vertical will be highly accretive to EBITDA margins. It is in an investment phase until the capacities are qualified.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The Board has approved a new capex of INR90 crores funded through internal accruals towards setting up adoption capacities for our advanced materials business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Advanced Materials will be roughly about 10% to 15% of the expanded pie by 2030."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now this vertical is also going to be highly accretive to our EBITDA margins."
+     }
+    ],
+    "watch": "The products are only lab-approved so far; scale-up and customer commercial qualification are unproven, and no revenue figure has been given."
+   },
+   {
+    "name": "Chemours two-phase liquid cooling project (AI data centres)",
+    "kind": "partnership",
+    "what": "The company is building initial commercial capacity to make Chemours' two-phase liquid cooling fluid for data-centre and AI computing. It is Chemours' only manufacturing site and is already supplying interim volumes. The ₹120 crore capex is 35% funded by the customer. Completion slipped from the end of June/early July 2026 to Q3 FY27, which management calls a conscious process choice. Purchase orders are in place for Q4 FY27 deliveries.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Project under way through FY26; commissioning now targeted in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "about 15 months once the project is commissioned to know what the adoption rate is in the market, what the size of that market is and hence, what the capex will be",
+     "market": "the $3 billion is the potential market size of total liquid (cooling), global"
+    },
+    "numbers_note": "Revenue is under confidentiality. The $3 billion market figure was given 'from memory' in the February 2026 call and has not been converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The presentation lists peak revenue as 'Under Confidentiality'. Any larger capex depends on market adoption over about 15 months after commissioning.",
+    "earnings_effect": "Not stated. It is a service play, with 35% of the capex funded by the customer.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Chemours project is targeted for completion by end of Q3 FY27; purchase orders are in place for delivery during Q4 FY27"
+     },
+     {
+      "doc": "T2",
+      "quote": "So we are the only supplier to Chemours."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in fact, the delay is a conscious choice rather than anything else between the partners."
+     }
+    ],
+    "watch": "Commissioning has already slipped by about two quarters, and the size of the business depends on how fast the market adopts a product the company does not sell itself."
+   },
+   {
+    "name": "DRDO project for indigenous sodium borohydride",
+    "kind": "technology",
+    "what": "DRDO's Technology Development Fund awarded the company a project to develop bulk indigenous manufacture of sodium borohydride, a critical defence material. DRDO provides grant-in-aid and technical support. Management says the molecule has dual use and it will push the pharma application ahead of slower defence qualification.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement announced 30 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "even at 50%, just the Indian market is roughly about INR400 crores in the pharma side"
+    },
+    "numbers_note": "The ₹400 crore figure is management's rough statement of the Indian pharma-side market, not a revenue target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or capex figure is given. The only number is a roughly ₹400 crore Indian pharma-side market.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "DRDO will provide grant in aid and technological support"
+     },
+     {
+      "doc": "T1",
+      "quote": "Again, you know the potential market over there, even at 50%, just the Indian market is roughly about INR400 crores in the pharma side, yes."
+     }
+    ],
+    "watch": "This is still process development, and defence qualification will take time, by management's own account."
+   },
+   {
+    "name": "New 40,000 tpa anhydrous hydrofluoric acid (AHF) plant at Dahej",
+    "kind": "capacity",
+    "what": "A ₹450 crore, 40,000 tonnes-per-annum hydrofluoric acid plant began commercial production in February 2026. It feeds the company's own downstream products (the new R32 plant and advanced materials). Merchant sales are running far above plan, including exports and high-purity HF. The plant is still ramping and not at full capacity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 6 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "between Surat and Dahej, 60,000 should be good enough for us over the next sort of four to five years",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose utilisation or the split between captive use and merchant sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or peak-revenue figure is given for AHF; management declines to state utilisation.",
+    "earnings_effect": "Management says the plant lets the company sell more and buy less. Transfer at arm's length lowered the subsidiary's margin, but group margin is described as solid.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "Sub.: Commencement of commercial production of new 40,000 tonnes per annum hydrofluoric acid"
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, we are seeing that it's actually far larger than that, that we're able to place."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it's not hit the full capacity, yes."
+     }
+    ],
+    "watch": "HF merchant pricing moves with raw material costs (sulfur, fluorspar), and the full captive downstream use is still to come."
+   },
+   {
+    "name": "Additional HFC capacity, up to 15,000 MTPA R32 equivalent",
+    "kind": "capacity",
+    "what": "A ₹236.5 crore plant at Surat that more than doubles R32 capacity (from 9,000-10,000 tonnes, adding 15,000 tonnes). It began commercial operations on 12 November 2026 and will ramp progressively, with full ramp-up expected in Q4 FY27. The company aims to contract 35-45% of capacity for five years and has already signed a couple of contracts.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial operations from 12 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 236.5,
+     "target": "~ Rs. 600-825 Crs per annum (peak revenue potential)",
+     "market": null
+    },
+    "numbers_note": "Management says the lower end of the range is a downside case presented to the Board.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Peak revenue of ₹600-825 crore set against trailing sales of ₹4,066 crore is about 15-20%.",
+    "earnings_effect": "Management expects strong operating leverage on R32 that will support EBITDA in any pricing environment, as a low-cost producer integrated with its own HF.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "we wish to inform that the plant for manufacture and supply of HFC (R32) has commenced commercial"
+     },
+     {
+      "doc": "T2",
+      "quote": "I currently have a 9,000 to 10,000 tons of capacity, and I'm adding in 15,000 tons of capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "But I think where we are now is we've already entered into a couple of contracts."
+     }
+    ],
+    "watch": "Management itself says India will be oversupplied with R32 for five years, so realisations depend on exports and contract pricing."
+   },
+   {
+    "name": "CDMO scale-up: cGMP-4 Phases 1 and 2 dedicated to the European partner, plus API-minus-1 extension",
+    "kind": "capacity",
+    "what": "Phase 1 of the cGMP-4 plant at Dewas, dedicated to the European CDMO partner (Fermion), began commercial production on 31 December 2025. Phase 2 (₹125 crore of the ₹288 crore approval) is due by end-Q4 FY27. The company is also signing an MSA to supply an additional step (API minus 1) and has received a qualification PO. CDMO sales grew 80% in H1 FY27 to ₹419 crore.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Phase 1 commercial production from 31 December 2025; Phase 2 initiated August 2026.",
+    "numbers": {
+     "revenue_cr": 419,
+     "revenue_period": "H1 FY27 (CDMO segment)",
+     "share_of_sales_pct": 18.7,
+     "growth_pct": 80,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 288,
+     "target": "USD100 million by FY27 (CDMO); cGMP-4 peak annual revenue potential about INR900 crores to INR1,000 crores by FY28, FY29",
+     "market": null
+    },
+    "numbers_note": "Share is ₹419 crore against ₹2,236 crore of H1 sales. The ₹288 crore is the total cGMP-4 approval (Phase 2 = ₹125 crore).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "cGMP-4 alone targets ₹900-1,000 crore (about 22-25% of trailing sales of ₹4,066 crore), on top of existing CDMO plants. CDMO is already about 19% of H1 FY27 sales.",
+    "earnings_effect": "Not quantified. In the February 2026 call management said gross margins improved in CDMO, and it lists CDMO mix as a driver of consolidated margin.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "inform you that post the successful validation of batches by our European partner, commercial"
+     },
+     {
+      "doc": "T1",
+      "quote": "cGMP 4 Phase 1 and Phase 2, Ankur are both dedicated plants to Fermion."
+     },
+     {
+      "doc": "T1",
+      "quote": "cGMP-4 Phase 2, when Phase 1 and Phase 2 put together, the peak annual revenue potential is close to 3x of the capital or about INR900 crores to INR1,000 crores by FY28, FY29, if I'm not mistaken."
+     }
+    ],
+    "watch": "Growth rests heavily on one customer and one molecule (darolutamide), and other pipeline molecules depend on FDA readouts, at least one of which has already disappointed."
+   },
+   {
+    "name": "Dahej multi-purpose plant debottlenecking",
+    "kind": "capacity",
+    "what": "A ₹75 crore debottlenecking of the Dahej multi-purpose plants for specialty agrochemical intermediates was commissioned on 29 September 2026. It is not yet in the numbers. It supports five new molecules, three of them patented, for which campaign orders run through the year.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 29 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "INR350 crores as a run rate (specialty business, quarterly)... it will go up",
+     "market": null
+    },
+    "numbers_note": "Management describes the plant as a '2x asset'. Applying that to ₹75 crore implies about ₹150 crore of revenue; this is arithmetic on stated figures, not a company figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A 2x asset turn on ₹75 crore implies about ₹150 crore, which is about 3.7% of trailing sales of ₹4,066 crore.",
+    "earnings_effect": "Not stated specifically. Management says specialty will not return to the old 30% EBITDA and relies on efficiency gains.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "We wish to inform you that NFASL has successfully commissioned the debottlenecking capacity for the"
+     },
+     {
+      "doc": "T2",
+      "quote": "we are investing today to extend current capacities like the MPP debottlenecking capacity coming at a 2x asset"
+     }
+    ],
+    "watch": "Agrochemical pricing pressure persists, especially in LatAm."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-29",
+    "what": "Extension of the HFO manufacture and supply contract by 4 years to December 2032, adding about $180 million of revenue potential (total about $590 million over 11 years). Management says it will guarantee larger volumes.",
+    "customer": "Solstice Advanced Materials US, Inc. (assignee of the Honeywell contract)",
+    "value_cr": 1530,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "extending the contractual tenure to December 2032. The amendment extends the tenure by 4 years"
+   },
+   {
+    "date": "2026-07-30",
+    "what": "DRDO Technology Development Fund project for indigenous bulk manufacture of sodium borohydride.",
+    "customer": "DRDO, Ministry of Defence",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F028",
+    "quote": "DRDO will provide grant in aid and technological support"
+   },
+   {
+    "date": null,
+    "what": "Purchase orders from Chemours for liquid cooling product deliveries in Q4 FY27.",
+    "customer": "Chemours",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Chemours project is targeted for completion by end of Q3 FY27; purchase orders are in place for delivery during Q4 FY27"
+   },
+   {
+    "date": null,
+    "what": "Multi-year R32 supply contracts; the company targets 35-45% of capacity under five-year contracts.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "But I think where we are now is we've already entered into a couple of contracts."
+   },
+   {
+    "date": null,
+    "what": "Qualification purchase order from the European CDMO major to expand the company's role in that customer's supply chain.",
+    "customer": "European CDMO major",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Expanding our footprint in the supply chain, qualification PO received"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "Solstice Advanced Materials US, Inc.",
+    "what": "Amendment extending the HFO supply contract to December 2032.",
+    "opens": "Secures the HFO revenue base beyond FY28 and is expected to bring larger volumes.",
+    "value_cr": 1530,
+    "doc": "F033",
+    "quote": "extending the contractual tenure to December 2032. The amendment extends the tenure by 4 years"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Chemours",
+    "what": "Co-developed manufacture of a two-phase liquid cooling fluid, with the company as Chemours' only supplier.",
+    "opens": "Entry into AI and data-centre cooling materials.",
+    "value_cr": 120,
+    "doc": "T2",
+    "quote": "So we are the only supplier to Chemours."
+   },
+   {
+    "date": "2026-07-30",
+    "kind": "technology_tie_up",
+    "with": "DRDO (Technology Development Fund)",
+    "what": "Grant-supported process development for bulk sodium borohydride.",
+    "opens": "Defence materials and a dual-use pharma application.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "DRDO will provide grant in aid and technological support"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "European CDMO partner (Fermion)",
+    "what": "MSA for an additional molecule step in the same supply chain, taking the company to API minus 1, plus an early-phase molecule for the same customer.",
+    "opens": "A deeper position in the customer's supply chain beyond the existing intermediate.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are also getting into an MSA for an extra molecule in the same supply chain."
+   },
+   {
+    "date": "2026-06-05",
+    "kind": "joint_venture",
+    "with": "Pro-Zeal Green Power Twenty Private Limited / Prozeal Green Power Private Limited",
+    "what": "A 26% investment by subsidiary NFASL in a hybrid power SPV for 5 MW at Dahej, with a 15-year offtake.",
+    "opens": "Lower power costs and renewable energy.",
+    "value_cr": 5.5,
+    "doc": "F023",
+    "quote": "1) Power Supply and Offtake Agreement with Pro-Zeal Green Power Twenty Private Limited"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "joint_venture",
+    "with": "Pro-Zeal Green Power Eleven Private Limited",
+    "what": "An additional 3.30 MW of captive hybrid power at Surat, with added investment through convertible debentures.",
+    "opens": "Lower power costs and renewable energy.",
+    "value_cr": 3.63,
+    "doc": "F027",
+    "quote": "for investment by the Company for an amount not exceeding ₹3.63"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "HFC refrigerant prices remain firm and rose quarter on quarter.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The pricing environment for HFC remains firm, with realization improved on a sequential basis."
+   },
+   {
+    "condition": "Kigali-driven quota cuts are shrinking R32 supply while demand grows over the decade.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "We all know that over a decade, the demand for 32 is going to double, while the supply -- quota-driven supply is going to sort of shrink to half."
+   },
+   {
+    "condition": "New Indian R32 capacity will leave India oversupplied for years, pushing volumes to exports.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "India is going to be oversupplied for five years, right?"
+   },
+   {
+    "condition": "Raw material inflation in sulfur, gas and fluorspar amid geopolitical disruption.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "A lot of raw materials has gone up, right? Fluorspar is also going up."
+   },
+   {
+    "condition": "Agrochemical volumes are recovering but prices remain under pressure.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "While volume growth is recovering, pricing pressure continues to remain, particularly in the LatAm market, which is already well supplied, right?"
+   }
+  ],
+  "summary": "Most of Navin Fluorine's growth comes from more capacity in businesses it already runs, all now in production. A new hydrofluoric acid plant began in February 2026. A 15,000-tonne R32 plant began in November 2026 with ₹600-825 crore of stated peak revenue, about 15-20% of trailing sales of ₹4,066 crore. A dedicated CDMO plant (cGMP-4) targets ₹900-1,000 crore by FY28-29, and CDMO is already about 19% of sales. The genuinely new piece is the Advanced Materials vertical. It comprises ₹90 crore of adoption capacity, the ₹120 crore Chemours liquid-cooling plant for AI data centres and a DRDO defence-material project. Management targets it at 10-15% of a much larger company by 2030 and calls it highly margin-accretive, but it has no revenue disclosed yet. The HFO contract with Solstice was extended to 2032, adding about $180 million and protecting that base rather than adding new business. Group EBITDA margin is guided at the H1 level of about 34% for FY27, with a long-term floor of 30%. Still unproven: Chemours adoption (the project is already delayed, revenue is confidential and sizing waits about 15 months after commissioning), commercial scale-up of the lab-approved advanced materials, R32 pricing in an oversupplied Indian market, and CDMO's reliance on one European customer and molecule.",
+  "nothing_new_because": null
+ }
+}

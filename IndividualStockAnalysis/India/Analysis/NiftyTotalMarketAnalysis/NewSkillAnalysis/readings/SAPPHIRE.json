@@ -1,0 +1,723 @@
+{
+ "symbol": "SAPPHIRE",
+ "stamp": "8c9430da0dc8120e8ad9ab9b2f9e6fd0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:26:02",
+ "usage": {
+  "input": 91762,
+  "output": 9910,
+  "seconds": 80
+ },
+ "cost_usd": 0.565248,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3385.04,
+   "sales_prev_ttm_cr": 2987.15,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 888.03,
+   "sales_growth_latest_quarter": 0.19609665427509282,
+   "opm_pct": 14.29,
+   "industry": "Restaurants",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 694
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830581",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717836",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609454",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531996",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106496451",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828198",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736342",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106449823",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — ESG Ratings by S&P Global",
+    "doc_id": "106453794",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106483924",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106485148",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106485397",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Press Release\".",
+    "doc_id": "106485405",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 01, 2026.",
+    "doc_id": "106485415",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Agreements — Agreements",
+    "doc_id": "106485419",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sapphire Foods India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523401",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Kushal Agarwal as Non- Executive Director of the company w.e.f. February 06, 2026.",
+    "doc_id": "106523413",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release\".",
+    "doc_id": "106523417",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — receipt of order from Hon ble Regional Director for shifting of registered office of the Company from State of Maharashtra to the State of Haryana .",
+    "doc_id": "106597258",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106600089",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 28, 2026.",
+    "doc_id": "106602446",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 28, 2026.",
+    "doc_id": "106602449",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — Press Release",
+    "doc_id": "106602454",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Sapphire Foods India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602458",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106603222",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — additional details on Outcome of Board Meeting dated 28th April 2026",
+    "doc_id": "106605363",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106605375",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106608727",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106642808",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106648596",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106648603",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement",
+    "doc_id": "106663736",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106668242",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106668291",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Intimation of 17th Annual General Meeting (AGM) of the Company'.",
+    "doc_id": "106677969",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106678014",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Sapphire Foods India Limited has informed Exchange regarding ESG Report for the Financial Year 2025-26",
+    "doc_id": "106678596",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Sapphire Foods India Limited has submitted to the Exchange, the financial results for the period ended 30th June 2026.",
+    "doc_id": "106709497",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — press release dated 24th July 2026",
+    "doc_id": "106709504",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106744799",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 26, 2026.",
+    "doc_id": "106757943",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106757949",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Filing of joint application with the Competition Commission of India'.",
+    "doc_id": "106778169",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106787644",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106787658",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106796022",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106796302",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106798678",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Sapphire Foods India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106824614",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release.",
+    "doc_id": "106824625",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106838552",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106856482",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Scheme of Arrangement — update on Scheme of Arrangement",
+    "doc_id": "106874710",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106875444",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Ratings by S&P Global",
+    "doc_id": "106875451",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — filing of Joint First Motion Application in relation to the proposed Scheme of Arrangement amongst Sapphire Foods India Limited and Devyani International Limited",
+    "doc_id": "106876055",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106878938",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106887250",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sapphire Foods is a Yum! Brands franchisee. It runs KFC and Pizza Hut restaurants in India, and Pizza Hut and Taco Bell in Sri Lanka and the Maldives, selling quick-service food to consumers through dine-in, takeaway and delivery. At 30 September 2026 it had 1,086 restaurants: 606 KFC, 469 Pizza Hut and 11 Taco Bell. In the first half of FY27, restaurant revenue was ₹1,229.6 crore from KFC India (about 69% of the ₹1,773.6 crore total), ₹274.3 crore from Pizza Hut India (about 15%) and ₹271.6 crore from Sri Lanka (about 15%). In Q2 FY27, delivery made up 44% of sales, dine-in 34% and takeaway 22%.",
+  "new": [
+   {
+    "name": "Merger into Devyani International",
+    "kind": "acquisition",
+    "what": "On 1 January 2026 the boards approved a scheme under which Sapphire will be absorbed into Devyani International, the other large Yum! franchisee in India. Sapphire shareholders will receive 177 Devyani shares for every 100 Sapphire shares. NSE and BSE have issued no-objection letters, the Competition Commission of India approved the deal in October 2026, and a joint first-motion application has been filed with the tribunal (NCLT). The combined company would have about ₹8,000 crore of annualised turnover, and management targets net cost savings of ₹210–225 crore a year.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 1 January 2026; competition approval announced 31 October 2026; first-motion application filed 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Synergies of INR2.1–2.25 billion, net of costs, with about 60% realised in the first year after merger approval and 100% within two years; completion expected by the end of FY27",
+     "market": "Broader food services market of more than $100 billion and QSR segment of more than $25 billion (India, per independent estimates cited)"
+    },
+    "numbers_note": "The synergy figure of INR2.1–2.25 billion equals ₹210–225 crore. A one-time fee of about ₹320 crore is payable to Yum!. The combined turnover of about ₹8,000 crore covers both companies, not Sapphire alone.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Sapphire will cease to exist as a separate company. Its shareholders will own part of a business with about ₹8,000 crore of annual turnover, roughly 2.4 times Sapphire's ₹3,385 crore of trailing sales. The stated net synergies of ₹210–225 crore equal about 6–7% of Sapphire's own sales.",
+    "earnings_effect": "Management says the synergies are net of costs and will sit on top of current profits, coming from lower overheads, extra Yum! incentives and better procurement terms. Against that, a one-time fee of about ₹320 crore is payable to Yum! and will be capitalised, and integration and new functional capabilities will add costs.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Pursuant to the Scheme, with effect from the Appointed Date (defined in the Scheme as April 1, 2026), the Transferor Company shall stand amalgamated with and absorbed into the Transferee Company."
+     },
+     {
+      "doc": "T5",
+      "quote": "The merged entity will have more than 3,000 stores globally and a turnover of approximately INR 8,000 crore on an annualised basis"
+     },
+     {
+      "doc": "T5",
+      "quote": "the synergies that we have indicated are net of costs and will come and sit on top of where we are currently."
+     }
+    ],
+    "watch": "Tribunal (NCLT) and shareholder approvals are still pending, and the synergies are a target that has not yet been demonstrated."
+   },
+   {
+    "name": "Pizza Hut India revival under a unified strategy with Yum! incentives",
+    "kind": "partnership",
+    "what": "Pizza Hut India has had negative same-store sales growth and restaurant-level losses, and has been stuck because Sapphire and Devyani operate in overlapping territories. As part of the merger deal, Yum! granted incentives and waivers for 10 years, and the merged company will take over marketing and innovation for Pizza Hut. With competition approval now received, the two franchisees can agree a common brand strategy. Pizza Hut same-store sales growth turned positive, reaching 5% in Q2 FY27, the highest in seven quarters.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Yum! terms negotiated alongside the merger announced in January 2026; competition approval announced 31 October 2026",
+    "numbers": {
+     "revenue_cr": 274.3,
+     "revenue_period": "6M FY27",
+     "share_of_sales_pct": 15.5,
+     "growth_pct": 5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Devyani's CFO: positive brand contribution margin on Pizza Hut in the first year, aiming for low double digits over time",
+     "market": null
+    },
+    "numbers_note": "The revenue figure is for the existing Pizza Hut India business, not new revenue. The share of sales is calculated from 2,743 mn of 17,736 mn restaurant sales in 6M FY27. The margin target was stated by Devyani management for the merged entity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Pizza Hut India is already about 15% of sales at ₹274 crore for the half-year. Store openings are neutral for calendar 2026, so its share depends on same-store growth rather than expansion.",
+    "earnings_effect": "Restaurant EBITDA is currently a loss of 3.2% for 6M FY27. Management targets a positive and eventually low double-digit brand contribution margin, while marketing spend for Pizza Hut is rising by 100–150 basis points this year.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "I can tell you that in the first year, we will be able to kind of get to a positive brand contribution margin on Pizza Hut."
+     },
+     {
+      "doc": "T1",
+      "quote": "once the CCI approval comes in, I think there could be a larger coordination between the 2 entities, Devyani and Sapphire, and that will help us arrive at a common strategy."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Pizza Hut SSSG of 5% is the highest that we have seen in the last 7 quarters."
+     }
+    ],
+    "watch": "The common strategy has not yet been agreed, and management itself expects a couple of quarters after approval before the brand improves."
+   },
+   {
+    "name": "KFC everyday value layer (₹99 Krisper Burger Meal, ₹149 Thalaiva meal) with recruitment advertising",
+    "kind": "product",
+    "what": "In December 2025 KFC introduced a permanent ₹99 Chicken Krisper Burger Meal, sold only for dine-in and takeaway. It is backed by advertising aimed at people who know the brand but do not buy it, and by buy-one-get-one offers on select days. A ₹149 meal is used in Tamil Nadu. The offer was rolled out from about 150 stores to all stores outside Tamil Nadu by April 2026. KFC same-store sales growth rose from 1% in Q3 FY26 to 14% in Q2 FY27, which management puts at close to 10% after adjusting for festival timing.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Second week of December 2025; network-wide (outside Tamil Nadu) from April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Continue 60–80 KFC store openings a year; management expects the momentum to continue in Q3 FY27",
+     "market": null
+    },
+    "numbers_note": "The 26% growth is total KFC revenue growth in Q2 FY27. The offer's own sales are not disclosed. KFC as a whole was ₹1,229.6 crore, about 69% of sales, in 6M FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not give sales for the value offer itself. It drives transactions across KFC, which is already about 69% of the company's sales.",
+    "earnings_effect": "Gross margin could fall by 50–70 basis points if supplier support ends, and KFC marketing spend is up 50–100 basis points. Management says transaction-led growth offsets this; KFC restaurant EBITDA rose 70 basis points to 14.5% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, it's not a promotion. I want to underline that this is not a promotion. This is a permanent value layer that we are building."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is enabling KFC to drive 14% SSSG, 26% overall SG and after factoring Navratri, close to double-digit SSSG."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's in the range of 50 to 100 basis points in case of KFC and, in case of Pizza Hut, anywhere between 100 to 150 basis points."
+     }
+    ],
+    "watch": "Higher growth is being bought with value pricing and extra marketing while costs are inflating, and management has said it will be careful about raising prices."
+   },
+   {
+    "name": "Digital ordering kiosks",
+    "kind": "technology",
+    "what": "Self-order kiosks have been installed progressively, from 70% of the estate in February 2026 to 80% by Q2 FY27. Management says kiosks lift the average bill compared with ordering at the counter, and that they collect customer data.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Coverage of 70% stated in February 2026, rising to 80% in October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Kiosks are an ordering channel, not a separate revenue line, and the documents give no figure for their sales effect.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Digital kiosks, we continue to drive implementation in store. And today, 80% of our restaurants have digital kiosks."
+     },
+     {
+      "doc": "T3",
+      "quote": "And clearly, there's an APC upside that we get from the kiosks compared to what we would get at the counter."
+     }
+    ],
+    "watch": "The size of the uplift in average bill is not quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-01",
+    "kind": "acquisition",
+    "with": "Devyani International Limited",
+    "what": "Scheme of arrangement under which Sapphire merges into Devyani; 177 Devyani shares for every 100 Sapphire shares",
+    "opens": "A single national Yum! franchisee with about ₹8,000 crore of turnover, a common Pizza Hut strategy, and targeted net synergies of ₹210–225 crore",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Pursuant to the Scheme, with effect from the Appointed Date (defined in the Scheme as April 1, 2026), the Transferor Company shall stand amalgamated with and absorbed into the Transferee Company."
+   },
+   {
+    "date": "2026-01-06",
+    "kind": "licence",
+    "with": "Yum! Brands",
+    "what": "Incentives and waivers for 10 years, and a handover of Pizza Hut marketing and innovation plus KFC and Pizza Hut technology and supply chain to the merged entity, against a one-time fee of about ₹320 crore",
+    "opens": "Control over Pizza Hut marketing and innovation, and flexibility to close and relocate stores without net-new store pressure",
+    "value_cr": 320,
+    "doc": "T5",
+    "quote": "we have incentives for a period of 10 years."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Broad cost inflation across food (poultry, cheese), wages and utilities, which management expects to peak in Q3 FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We are facing a difficult inflationary environment. That inflation is right across all our cost lines, starting with food inflation, minimum wage inflation."
+   },
+   {
+    "condition": "Higher state minimum wages, led by a 26% rise in Karnataka",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In many states, minimum wages have increased quite substantially, led by Karnataka, where minimum wages have gone up by 26%."
+   },
+   {
+    "condition": "LPG and energy supply disruption and price spikes linked to the Middle East conflict, affecting India and Sri Lanka",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, the bigger challenge right now is the LPG price where the impact could be anywhere between 25% to 40% increase in terms of the cost, which could impact the EBITDA by 30 to 50 basis point."
+   },
+   {
+    "condition": "Pressure on consumers' discretionary spending as inflation squeezes incomes",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For the consumer, it also translates into pressure on discretionary income."
+   },
+   {
+    "condition": "Delivery is no longer cheaply subsidised, which levels the field for dine-in and takeaway, where Sapphire earns higher margins",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Hence, today and increasingly, we are getting a level playing field between dine-in, takeaway and delivery."
+   }
+  ],
+  "summary": "The biggest new development is Sapphire's pending merger into Devyani International. It has cleared the stock exchanges and the Competition Commission, and a tribunal application was filed in December 2026; management expects completion by the end of FY27. The merger would place Sapphire's business inside a company with about ₹8,000 crore of turnover, against Sapphire's ₹3,385 crore. Management targets ₹210–225 crore of net annual synergies within two years, which is about 6–7% of Sapphire's own sales, though a one-time fee of about ₹320 crore is payable to Yum!. Tied to the merger, Yum! incentives and a unified strategy are meant to revive Pizza Hut India, which is about 15% of sales and still loses money at restaurant level; the target margins are Devyani's goals and are not yet proven. Within the existing business, the permanent ₹99 KFC value meal and the extra advertising behind it have lifted KFC same-store sales growth to 14% in Q2 FY27, with KFC making up about 69% of sales. That growth comes at the cost of 50–100 basis points of extra marketing spend and possible gross margin dilution, at a time of heavy cost inflation. Nothing here is a new business line; the growth drivers are corporate restructuring and a sharper value strategy for existing brands.",
+  "nothing_new_because": null
+ }
+}

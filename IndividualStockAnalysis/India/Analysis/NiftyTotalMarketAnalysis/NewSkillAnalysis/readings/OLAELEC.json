@@ -1,0 +1,1413 @@
+{
+ "symbol": "OLAELEC",
+ "stamp": "df6e3d165c416504b807caea8e05c843",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:24:49",
+ "usage": {
+  "input": 109090,
+  "output": 13400,
+  "seconds": 103
+ },
+ "cost_usd": 0.7043600000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1611.0,
+   "sales_prev_ttm_cr": 3174.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 421.0,
+   "sales_growth_latest_quarter": -0.38985507246376816,
+   "opm_pct": -52.0,
+   "industry": "2/3 Wheelers",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 396
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863523",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743309",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640522",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539619",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856807",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731419",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "Press Release — a press release dated November 16, 2025, titled \"Ola Electric Commences Test Rides of 4680 Bharat Cell-Powered Vehicles at Flagship Stores Across India\".",
+    "doc_id": "106446892",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"Ola Electric Launches PAN-India In-App Service Appointment Under its Hyperservice Initiative\".",
+    "doc_id": "106458142",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Appointment — Appointment of Mr Navalur Dattatreya Singh Shashank as Non- Executive Independent Director of the company w.e.f. December 05, 2025.",
+    "doc_id": "106462201",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Cessation — Cessation of Mr Ananth Sankaranarayanan as Non- Executive Independent Director of the company w.e.f. December 05, 2025.",
+    "doc_id": "106462215",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Press Release — a press release dated December 07, 2025, titled \"Ola Electric Commences Mass Deliveries of 4680 Bharat Cell Powered Vehicles\".",
+    "doc_id": "106462714",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Press Release — a press release dated December 13, 2025, titled \"Ola Electric Commences Hyperdelivery for its 4680 Bharat Cell Powered Vehicles\".",
+    "doc_id": "106467770",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — a Company Statement dated December 16, 2025",
+    "doc_id": "106469681",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — a Company Statement dated December 18, 2025",
+    "doc_id": "106471666",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Ola Electric Mobility Limited has informed the Exchange regrading a Company Statement dated December 22, 2025",
+    "doc_id": "106474286",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Ola Electric Expands Hyperservice, Launches Hyperservice Centres with Same-Day Service Guarantee\".",
+    "doc_id": "106474951",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — allotment of OCRPS by a material Wholly Owned Subsidiary of the Company",
+    "doc_id": "106475417",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — receipt of Sanction order for Production Linked Incentive Scheme from Ministry of Heavy Industries.",
+    "doc_id": "106477419",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Press Release — a press release dated December 25, 2025, titled \"Ola Electric Secures &#8377;366.78 Crore PLI-Auto Incentive for FY25\".",
+    "doc_id": "106477437",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Press Release — a press release dated December 28, 2025, titled \"Ola Electric scales up deliveries of 4680 Bharat Cell Powered Vehicles\".",
+    "doc_id": "106480084",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"Ola Electric Receives Government Certification for Its 4680 Bharat Cell Powered Roadster X+ Motorcycle\".",
+    "doc_id": "106482013",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Mr. Vishal Chaturvedi as Senior Management Personnel of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484553",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Press Release — a press release dated January 01, 2026, titled \"Ola Electric Signals Business Turnaround in December 25 as Service-Led Execution Drives Demand and Market Share Gains\".",
+    "doc_id": "106485140",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Shareholders Communication dated January 01, 2026 of the Company",
+    "doc_id": "106485375",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"Ola Electric Rolls Out First &#2358;&#2325;&#2381;&#2340;&#2367; From Its Gigafactory, Marking a Major Milestone Towards Scaling-up 4680 Bharat Cell Platform\".",
+    "doc_id": "106494617",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Ola Electric Brings Back Muhurat Mahotsav Ahead of &#2346;&#2381;&#2352;&#2366;&#2352;&#2306;&#2349; 2026\".",
+    "doc_id": "106496349",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Ola Electric Announces The Expansion of its 4680 Bharat Cell Into India s New Energy Platform at &#2346;&#2381;&#2352;&#2366;&#2352;&#2306;&#2349; 2026\".",
+    "doc_id": "106497160",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"Ola Electric Secures Government Certification for &#2358;&#2325;&#2381;&#2340;&#2367; 9.1kWh with 4680 Bharat Cells\".",
+    "doc_id": "106498927",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Resignation — Resignation of Mr Harish Abichandani as Chief Financial Officer of the company w.e.f. January 19, 2026.",
+    "doc_id": "106501345",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Mr. Deepak Rastogi as Chief Financial Officer of the company w.e.f. January 20, 2026.",
+    "doc_id": "106501348",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — details of authorised KMPs to determine materiality event or information and its disclosures to the Stock Exchange",
+    "doc_id": "106501366",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Press Release — a press release dated February 01, 2026, titled \"Ola Electric Commences Deliveries of &#2358;&#2325;&#2381;&#2340;&#2367; 9.1kWh; Secures Government Certification for &#2358;&#2325;&#2381;&#2340;&#2367; 5.2kWh with 4680 Bharat Cells\".",
+    "doc_id": "106515069",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533895",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106533911",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Ola Electric Delivers Record 34.3% Gross Margin in Q3 FY26; Executes Structural Reset to Lower Breakeven and Strengthen Operating Leverage\".",
+    "doc_id": "106533931",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Key Performance Indicator data book of the Company",
+    "doc_id": "106534003",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Ola Electric Mobility Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534312",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106538528",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Ola Electric launches Ola Insiders , an exclusive community program with benefits worth up to &#8377;50,000\".",
+    "doc_id": "106547716",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Ola Electric Launches Holi Mahotsav; Roadster Range Now Starts at &#8377;79,999\".",
+    "doc_id": "106548820",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"Ola Electric Launches #ChampionMahotsav with Benefits worth &#8377;10,000 Across Ola Portfolio\".",
+    "doc_id": "106552961",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Ola Electric Launches Champions Edition of S1 Pro+ and Roadster X+ to celebrate India s T20 World Cup Victory\".",
+    "doc_id": "106553931",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Press Release — a press release dated March 14, 2026, titled \"Ola Electric Launches #EndICEAge Campaign to Accelerate EV Adoption; Announces Limited-Period Benefits Worth Over &#8377;20,000\".",
+    "doc_id": "106557502",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "News Verification — The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric plans Rs 2,000 cr fundraise for battery arm. The response from the Company is awaited.",
+    "doc_id": "106558354",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "News Verification — The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric plans Rs 2,000 cr fundraise for battery arm. The response from the Company is attached.",
+    "doc_id": "106558633",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Ola Electric Mobility Limited has submitted the outcome of the Board Meeting held on March 18, 2026",
+    "doc_id": "106560576",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Ola Electric Launches Navratri Mahotsav Scales Ola Insider Upgrade Program Across India\".",
+    "doc_id": "106561196",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Ola Electric Expands Ola Insiders Upgrade Program to over 150 cities following strong initial traction\".",
+    "doc_id": "106567455",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"Ola Electric Launches #EndICEAge Campaign: EVs Now Starting at &#8377;49,999, with Service Trust Guarantee, Buyback Guarantee and Benefits up to &#8377;50,000\".",
+    "doc_id": "106569683",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Ola Electric Surges Back in March as Daily Orders Cross 1,000 Units, Registrations More Than Double\".",
+    "doc_id": "106576790",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — disclosure of Shareholders Communication dated April 1, 2026",
+    "doc_id": "106577664",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Ola Electric Cuts Roadster 9.1 Price by &#8377;60,000 as 4680 Bharat Cell Production Scales; Moves to Limited Purchase Windows Amid Strong Demand\".",
+    "doc_id": "106577998",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Press Release — a press release dated April 03, 2026, titled \"Ola Electric secures PLI Certification for Roadster X+ 4.5 kWh\".",
+    "doc_id": "106579119",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — General Updates regarding social media communication by the promoter and CMD of the Company",
+    "doc_id": "106582023",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Ola Electric Announces Readiness of Indigenous 46100 LFP Cell, Advancing Its End ICE Age Vision\".",
+    "doc_id": "106582062",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Ola Electric Launches S1 X+ 5.2 Kwh With 4680 Bharat Cells; Makes Long Range EV Scooters More Accessible For Every Indian\".",
+    "doc_id": "106588147",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates in relation to earlier intimation dated February 17, 2026",
+    "doc_id": "106588160",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Product launch — Product launch",
+    "doc_id": "106588193",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Press Release — a press release dated April 18, 2026, titled \"Ola Electric Announces Ola Sona Weekend with Benefits Worth up to &#8377;50,000 for Akshaya Tritiya\".",
+    "doc_id": "106593384",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — allotment of OCRPS by the a Material Wholly Owned Subsidiary of the Company",
+    "doc_id": "106601986",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Press Release — a press release dated May 01, 2026, titled \"Ola Electric Delivers 20% MoM Growth in April, Continues Recovery Momentum\".",
+    "doc_id": "106606811",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Ola Electric Receives Government Certification for Its 4680 Bharat Cell Powered S1 X+ 5.2 kWh Scooter\".",
+    "doc_id": "106614351",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — outcome of Board Meeting dated May 15, 2026",
+    "doc_id": "106624364",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Ola Electric Mobility Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631434",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106631445",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Ola Electric Announces Q4 and FY26 Results: Turns Operating Cash Flow Positive, Expects Q1 Orders to Double to Nearly 45,000 Units\".",
+    "doc_id": "106631479",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Submission of Key Performance Indicator Data Book for Q4 FY26 of Ola Electric Mobility Limited",
+    "doc_id": "106631513",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — shareholders communication dated May 21, 2026",
+    "doc_id": "106634267",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Ola Electric Outpaces Industry with 23% MoM Growth, Registers 15,139 Units in May 2026\".",
+    "doc_id": "106650635",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Ola Electric Mobility Limited has submitted the audited Consolidated Financial Statements for the financial year ended March 31, 2026",
+    "doc_id": "106650898",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — outcome of fund raising committee meeting held today i.e. June 1, 2026",
+    "doc_id": "106651332",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — the outcome of fund raising committee held on today i.e. June 4, 2026",
+    "doc_id": "106655229",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Ola Electric Mobility Limited has submitted the outcome of fund raising committee meeting held on today i.e. June 4, 2026 for allotment of equity shares",
+    "doc_id": "106655266",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"Ola Electric Receives BIS Certification for its Indigenous 46100 LFP Cell, Strengthening India's Battery Manufacturing Capabilities\".",
+    "doc_id": "106670800",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Ola Electric Doubles QoQ Growth in Q1 FY26; Registers 16,144 Vehicles in June 2026\".",
+    "doc_id": "106682686",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release (Revised) — a revised press release dated July 01, 2026, titled \"Ola Electric Doubles QoQ Growth in Q1 FY27; Registers 16,144 Vehicles in June 2026\".",
+    "doc_id": "106683376",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "News Verification — The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric Shares Slip 5% Amid Reports Of Two Suppliers Moving NCLT Over Dues.. The response from the Company is awaited.",
+    "doc_id": "106689426",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "News Verification — The Exchange has sought clarification from Ola Electric Mobility Limited with respect to recent news item captioned Ola Electric Shares Slip 5% Amid Reports Of Two Suppliers Moving NCLT Over Dues.. The response from the Company is attached.",
+    "doc_id": "106690084",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Ola Electric Expands into Utility-Scale Energy Storage; Signs first MoU with Axis Energy\".",
+    "doc_id": "106725546",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Ola Electric opens its sales and service network to dealer partners acrossIndia\".",
+    "doc_id": "106728104",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Ola Electric Mobility Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731380",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — shareholders letter of the Company",
+    "doc_id": "106731386",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106731430",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Ola Electric Announces Q1 FY27 Results: Outpaces Market on a Leaner Cost Base\".",
+    "doc_id": "106731489",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — the appointment of Internal Auditor",
+    "doc_id": "106731608",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Modification to the Trust Deed consequent to the change in composition of the Trustees - OEM Employees Welfare Trust.",
+    "doc_id": "106731634",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Ola Electric to Unveil Next Chapter of Ola Energy on Independence Day\".",
+    "doc_id": "106736538",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Government Revises ACC PLI Timelines for Ola Electric;Company Secures Full Five-Year Incentive WindowThrough CY2031, Unlocking Up to &#8377;7,240 Crore\".",
+    "doc_id": "106738223",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Product launch — Product launch",
+    "doc_id": "106746252",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"Ola Electric Unveils Full-Stack Energy Storage Portfolio from the Home to the Grid; Launches Shakti Rack and Mahashakti\".",
+    "doc_id": "106746670",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'General Update - Social Media Post By The Promoter And Chairman & Managing Director Of The Company'.",
+    "doc_id": "106759977",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Ola Electric Mobility Limited has informed the Exchange regarding 'General Update - Social Media Post By The Promoter And Chairman & Managing Director Of The Company'.'.",
+    "doc_id": "106760204",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Ola Electric brings indigenous Bharat Cell LFP technology to the mass market with the all-new S1Z\".",
+    "doc_id": "106760236",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Product launch — Product launch",
+    "doc_id": "106760382",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Ola Electric Secures &#8377;95.81 Crore PLI-Auto Incentive\".",
+    "doc_id": "106760831",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Resignation — Resignation of Mr. Abhishek Jain as Company Secretary & Compliance Officer of the company w.e.f. August 28, 2026.",
+    "doc_id": "106760974",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates details of authorised KMPs to determine materiality event or information and its disclosures to the Stock Exchange",
+    "doc_id": "106760982",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — a shareholders communication dated August 29, 2026",
+    "doc_id": "106761708",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"Ola Electric's First Dealer Stores are Now Open across India\".",
+    "doc_id": "106769667",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771703",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771704",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771705",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771706",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Cessation — Resignation of Mr. Hyun Shik Park designated as a Senior Management Personnel of the Company w.e.f. September 05, 2026.",
+    "doc_id": "106771715",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Appointment — Re-appointment of Mr. Manoj Kumar Kohli (DIN: 00162071) as an Independent Director of the company w.e.f. December 06, 2026.",
+    "doc_id": "106771720",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Appointment — Re-appointment of Ms. Shradha Sharma (DIN: 03557496) as an Non-Executive Independent Director of the company w.e.f. December 06, 2026.",
+    "doc_id": "106771727",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106771731",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106771755",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Resignation — Resignation of Mr. Hyun Shik Park as Chief Operations Officer designated as a Senior Management Personnel of the Company w.e.f. September 05, 2026.",
+    "doc_id": "106771770",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — dispatch of letters to members whose e-mail address is not registered with the Company/Registrar and Share Transfer Agent/Depositories Participants.",
+    "doc_id": "106775610",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates- Business Responsibility & Sustainability Reporting",
+    "doc_id": "106775631",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Company Statement'.",
+    "doc_id": "106789995",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Appointment of Company Secretary and Compliance Officer w.e.f. September 28, 2026",
+    "doc_id": "106798830",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Disclosure pursuant to Regulation 30(5) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106798856",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Ola Electric Mobility Limited has informed the Exchange that Board of Directors at its meeting held on September 28, 2026, has decided to issue equity shares on rights basis",
+    "doc_id": "106798900",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Appointment — Appointment of Ms. Deepa Bansal as Company Secretary & Compliance Officer of the company w.e.f. September 28, 2026.",
+    "doc_id": "106798916",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Issue of Securities — issue of equity shares on rights basis",
+    "doc_id": "106798922",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799237",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Updates — 'Company announcement on pledge of shares by Promoter'.",
+    "doc_id": "106806478",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Rights Issue — Ola Electric Mobility Limited has informed the Exchange that Board of Directors at its meeting held on October 07, 2026, has decided to issue equity shares on rights basis in the ratio of 2 : 25, i.e 2 Equity Shares for every 25 Equity Shares held at an Issue Price of Rs. 27 per share.",
+    "doc_id": "106810214",
+    "opened": false
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Company Statement' dated October 07, 2026.",
+    "doc_id": "106810317",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Submission of Letter of Offer for Rights Issue of partly paid-up Equity Shares of Ola Electric Mobility Limited'.",
+    "doc_id": "106810550",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Social Media Communication by Promoter and CMD'.",
+    "doc_id": "106812541",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Updates — 'Intimation as per Regulation 77B(2) of SEBI (ICDR) Regulations, 2018 regarding confirmation of application submitted by Specific Investors in respect of Rights Issue of partly paid-up equity shares of the Company'.",
+    "doc_id": "106824405",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Intimation on closure of the Issue Period of the Rights Issue'.",
+    "doc_id": "106836183",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Ola Electric Mobility Limited has submitted to the Exchange, the unaudited financial results for the quarter and half-year ended September 30, 2026.",
+    "doc_id": "106856770",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Shareholders letter for Q2 FY 27'.",
+    "doc_id": "106856821",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — Submission Of Key Performance Indicator Data Book for Q2 FY27 Of Ola Electric Mobility Limited",
+    "doc_id": "106857358",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Submission of monitoring agency report for the quarter ended September 30, 2026, in relation to the Initial Public Offer (IPO) and Qualified Institutional Placement (QIP)",
+    "doc_id": "106857847",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Submission of monitoring agency report for the quarter ended September 30, 2026, in relation to the Initial Public Offer (IPO) and Qualified Institutional Placement (QIP)'.",
+    "doc_id": "106857849",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Retirement — Planned Retirement of Mr. Shaun William Calvert, Chief Operations Officer and Senior Management Personnel of the Company w.e.f. December 31, 2026",
+    "doc_id": "106884049",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ola Electric makes and sells electric two-wheelers in India: S1 scooters and, since about a year before May 2026, Roadster electric motorcycles. It sells them to consumers, and from September 2026 it has been moving from company-owned stores to a dealer network. Almost all revenue comes from the Automotive segment (₹420 crore of ₹421 crore consolidated revenue in Q2 FY27). The Cell segment runs a 6 GWh lithium-ion cell Gigafactory and a nascent battery-storage line (Shakti, Mahashakti); it reported ₹3 crore of revenue in that quarter. Sales are shrinking: ₹1,611 crore in the last four quarters against ₹3,174 crore the year before, and the latest quarter's operating margin was -52%.",
+  "new": [
+   {
+    "name": "Own lithium-ion cell Gigafactory (4680 NMC Bharat Cell), now at 6 GWh",
+    "kind": "capacity",
+    "what": "Ola has built India's first commercial-scale cell factory. Commercial production of its 4680 NMC cell began in Q3 FY26, and capacity reached 6 GWh on 23 September 2026. Cells go first into Ola's own vehicles, with spare capacity going to Shakti storage products. NMC yields are 70-75% today, and the company targets about 90% by Q4 FY27. Own cells are meant to cut battery cost and secure supply.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial cell production began in Q3 FY26 (Oct-Dec 2025); the full 6 GWh was commissioned on 23 September 2026.",
+    "numbers": {
+     "revenue_cr": 3,
+     "revenue_period": "Q2 FY27 (Cell segment)",
+     "share_of_sales_pct": 0.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our own Auto business should consume about 2–3 GWh in FY28; NMC yields of 80-85% by end of Q3 FY27 and around 90% in Q4 FY27; PLI incentives expected from next quarter.",
+     "market": null
+    },
+    "numbers_note": "Cell segment revenue is largely sales to Ola's own Auto business, so it mostly drops out of consolidated sales. Cell borrowings rose from ₹714 crore to ₹1,482 crore. The ACC PLI is stated as worth up to ₹7,240 crore through CY2031. No separate capex figure for the cell plant is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management guides own-vehicle use of 2–3 GWh in FY28, but that output is consumed inside the group. No external cell-sales revenue target is given.",
+    "earnings_effect": "Still loss-making: Cell segment PAT was -₹84 crore in Q2 FY27. Management says own cells break even with bought-in cells at about 70% yield and save about 10–15% at 85% yield. Fixed costs break even at about 2–3 GWh, and management cites about a 20% cost advantage at the right scale. PLI incentives are expected to start from Q3 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Moving to the cell business: we achieved COD on 23 September, adding 3.5 GWh of capacity and taking the total to 6 GWh."
+     },
+     {
+      "doc": "P1",
+      "quote": "At a yield of about 70%, using our own cells breaks even with buying cells from outside. At 85% yield, we save about 10–15% over buying from outside."
+     },
+     {
+      "doc": "P1",
+      "quote": "Given the growth in our Auto business, it should consume about 2–3 GWh in FY28."
+     }
+    ],
+    "watch": "The yield targets keep moving: in August management expected above 90% within a quarter of restart, and in November yields were 70-75%. Expansion to 20 GWh has also slipped from 'FY27' to 'not in the next couple of quarters'."
+   },
+   {
+    "name": "LFP cell (46100/46160) and the S1Z mass-market scooter",
+    "kind": "technology",
+    "what": "Ola has developed a cheaper LFP-chemistry cell, which received BIS certification in June 2026. The first product to use it is the S1Z scooter, announced on 28 August 2026 at an introductory ₹79,999. LFP cells are to power about 70% of Ola's vehicles and all its storage products. This is meant to lower bill-of-materials cost and reach lower price points.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "LFP cell readiness was announced in April 2026, BIS certification came in June 2026, and the S1Z was announced on 28 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Roughly 30% of our Auto business will use our NMC cells and 70% will use our LFP cells; LFP yields around 70% by end of Q4 FY27 and around 90% in Q1 FY28.",
+     "market": null
+    },
+    "numbers_note": "The CMD's August post said S1Z deliveries would start in December. The November call and presentation moved this to Q4 FY27, possibly January to March, and S1Z bookings are only ₹500-1,000 reservations.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume target for the S1Z. LFP is a cost input across most of the vehicle range rather than a separate revenue line.",
+    "earnings_effect": "Management expects LFP integration from Q4 to structurally reduce the vehicle bill of materials.",
+    "evidence": [
+     {
+      "doc": "F088",
+      "quote": "The Company has launched the all-new S1Z scooter range, the first scooter range in India powered by its indigenously developed Bharat Cell LFP technology."
+     },
+     {
+      "doc": "P1",
+      "quote": "In Q2, we announced the S1Z, which will reach customers in Q4 FY27 at a lower price point, with an LFP cell."
+     },
+     {
+      "doc": "T1",
+      "quote": "Roughly 30% of our Auto business will use our NMC cells and 70% will use our LFP cells."
+     }
+    ],
+    "watch": "LFP production is only starting, yields must reach about 70% just to match bought-in cells, and the S1Z timing has already slipped."
+   },
+   {
+    "name": "Battery energy storage: Shakti, Shakti Rack and Mahashakti",
+    "kind": "business_line",
+    "what": "Ola is entering battery storage, from home backup (Shakti) to commercial racks and utility-scale grid storage (Mahashakti). All three were launched on 15 August 2026. Only a few hundred NMC-based Shakti units have been delivered, after which the company paused to switch to LFP. Shakti Gen 2 launches in Q4 FY27. Mahashakti has an MoU with Axis Energy for up to 20 GWh by 2032.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The first Shakti rolled out in January 2026; the portfolio launched on 15 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Shakti Gen 2 is ready and will launch in Q4 FY27, and we expect it to grow into the remaining capacity over FY28.",
+     "market": "India is expected to require more than 400 GWh of energy storage by 2032."
+    },
+    "numbers_note": "The Axis Energy MoU is stated in GWh (up to 20 GWh by 2032), not in rupees. No storage revenue has been reported.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Storage is to take the cell capacity left after Auto's 2–3 GWh out of 6 GWh. The documents give no price, revenue or firm order, so this cannot be sized against ₹1,611 crore of sales.",
+    "earnings_effect": "Management expects LFP-based Shakti gross margins to be even healthier than the Auto segment's. The NMC version had gross margins below target.",
+    "evidence": [
+     {
+      "doc": "F083",
+      "quote": "launched its Battery Energy Storage System (\"BESS\") product portfolio comprising Ola Shakti, Shakti Rack and Mahashakti."
+     },
+     {
+      "doc": "P1",
+      "quote": "Shakti Gen 2 is ready and will launch in Q4 FY27, and we expect it to grow into the remaining capacity over FY28."
+     },
+     {
+      "doc": "T2",
+      "quote": "With Shakti Gen 2 using LFP cells, we expect gross margins to be even healthier than in our Auto segment."
+     }
+    ],
+    "watch": "There is no meaningful revenue yet, and Mahashakti is described in November as 'not out there yet'. The Axis deal is an MoU, not a firm order."
+   },
+   {
+    "name": "Roadster electric motorcycles",
+    "kind": "product",
+    "what": "Ola extended from scooters into electric motorcycles, a larger two-wheeler category with very low EV penetration. Management says it holds about 50% of electric-motorcycle share. Bikes were 15% of gross orders in April 2026, and bike deliveries rose 67% quarter on quarter in Q1 FY27. Supply was held back by shortages of 4680 cells.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched about a year before May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 67,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Motorcycles are India's largest two-wheeler category and EV penetration remains very low."
+    },
+    "numbers_note": "The 67% is quarter-on-quarter growth in bike deliveries in Q1 FY27. Bikes were 15% of April 2026 gross orders, which is a share of orders, not of revenue. In August management called Roadster 'a small minority contribution'.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Bikes were already 15% of April 2026 gross orders and about 15% of volumes, and management expects the mix to shift toward motorcycles.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Ola now has 50% market share in electric motorcycles, and bikes contributed 15% of April gross orders."
+     },
+     {
+      "doc": "P2",
+      "quote": "Bike deliveries increased by 67% QoQ in Q1FY27, with the ramp strengthening through the quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Roadster is still a small minority contribution for us."
+     }
+    ],
+    "watch": "No revenue split is disclosed, and supply of the high-range version depends on 4680 cell output."
+   },
+   {
+    "name": "Paid service and parts revenue from the installed base",
+    "kind": "business_line",
+    "what": "Ola has more than one million vehicles on the road, and its Gen 1 vehicles are now out of warranty. It aims to turn post-warranty service and parts into a recurring, high-margin revenue stream. Under the dealer model, dealers will buy parts from Ola on a cash-and-carry basis.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26, when service revenue was about ₹130 crore.",
+    "numbers": {
+     "revenue_cr": 130,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 5.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "service revenue is targeted to grow from ~₹130 crore in FY26 to ₹400–500 crore by FY28",
+     "market": "installed base of more than 1 million customers"
+    },
+    "numbers_note": "The 5.8% share is ₹130 crore against FY26 consolidated revenue of ₹2,253 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A target of ₹400–500 crore by FY28 would be about 18–22% of FY26 revenue of ₹2,253 crore. It would be about 25–31% of the current ₹1,611 crore annual sales, so the share depends on vehicle sales recovering.",
+    "earnings_effect": "Higher margin than vehicles: the expected gross margin is about 65%, against about 30% for Auto.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Based on our current roadmap, service revenue is targeted to grow from ~₹130 crore in FY26 to ₹400–500 crore by FY28, with an expected gross-margin profile of approximately 65%."
+     }
+    ],
+    "watch": "The target was set before the switch to dealers, who will now earn much of the service revenue. It was not repeated in the November call."
+   },
+   {
+    "name": "Switch from company stores to a dealer network",
+    "kind": "customer_class",
+    "what": "In May 2026 Ola said it did not plan any dealerships. In August it reversed course and opened its network to dealers, so it now sells wholesale to dealers instead of directly to consumers. The first dealers opened on 4 September, and by 8 November there were 255 dealer partners running 319 stores. Company stores stopped taking orders on 1 November.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Announced 6 August 2026; first dealer stores opened 4 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We plan to reach about 450 stores by December, and 700 by March 2027.",
+     "market": null
+    },
+    "numbers_note": "The company says it has a paid-order backlog but gives no value for it.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The company says all new production now goes to dealers, so the dealer channel will carry essentially all vehicle sales. This is a channel change, not added revenue.",
+    "earnings_effect": "Gross margin will dip in Q3-Q4 because of dealer commissions. Operating expenses are expected to fall about ₹50 crore as company stores close, and management says operating margin will improve meaningfully and working capital will turn negative.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The first dealer stores opened on 4th September. In the two months since, the network has scaled to 255 partners and 319 stores as of 8th November."
+     },
+     {
+      "doc": "P1",
+      "quote": "Operating expenses have continued to reduce and will further reduce by about ₹50 crore as we shut our company store network."
+     },
+     {
+      "doc": "T3",
+      "quote": "We don't plan to have any dealerships in our auto business, we believe our strategy is correct."
+     }
+    ],
+    "watch": "Q2 FY27 revenue fell to ₹421 crore during the transition, and part of the early volume is channel fill. Sell-through is not yet proven at scale."
+   },
+   {
+    "name": "Cells for defence, drones and near-space platforms",
+    "kind": "customer_class",
+    "what": "Ola has signed MoUs to supply its cells beyond EVs and storage: to defence and UAV applications and to near-space constellation platforms. Drone customers are trialling its NMC cell.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoUs disclosed in the Q1 FY27 letter of August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values, volumes or counterparties are disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Beyond Auto and energy storage, we are leveraging new demand pools for Ola cells through MoUs across defence and UAV applications, near-space constellation platforms and IPP-led Mahashakti applications."
+     },
+     {
+      "doc": "T2",
+      "quote": "NMC will also remain relevant for niche categories such as drones, where customers have already shown significant interest in our NMC cell."
+     }
+    ],
+    "watch": "These are only MoUs and trials, and the November call did not mention them."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-05",
+    "kind": "mou",
+    "with": "Axis Energy",
+    "what": "MoU for potential deployment of up to 20 GWh of Mahashakti battery storage by 2032.",
+    "opens": "Utility-scale grid storage, a market Ola was not in.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "We recently signed an MoU with Axis Energy for the potential deployment of up to 20 GWh of battery storage by 2032."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Unnamed defence/UAV, near-space constellation and IPP counterparties",
+    "what": "MoUs for supply of Ola cells.",
+    "opens": "Defence, drone and aerospace battery applications.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Beyond Auto and energy storage, we are leveraging new demand pools for Ola cells through MoUs across defence and UAV applications, near-space constellation platforms and IPP-led Mahashakti applications."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electric two-wheeler demand is growing fast: industry volumes rose 82.7% year on year in Q2 and penetration reached 11.2%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "In Q2, E2W industry volumes were 599,317 units, up 82.7% year on year, and EV penetration of the two-wheeler market reached 11.2%."
+   },
+   {
+    "condition": "Commodity costs for electric two-wheelers rose about 11% in a quarter (copper, aluminium, lithium, plastics), squeezing gross margin.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "During the quarter, industry commodity costs increased by approximately 11%, driven by higher copper and aluminium prices, lithium supply constraints in China, and elevated plastics and polymer costs following crude oil supply disruptions."
+   },
+   {
+    "condition": "Grid-scale storage under the government scheme now requires at least 40% domestic content, creating demand for Indian-made cells.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The Government has introduced a minimum 40% domestic content requirement for grid-scale storage under its recently approved storage scheme, which turns into demand for domestic cells."
+   },
+   {
+    "condition": "The government extended Ola's cell (ACC) PLI incentive window to CY2031.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F082",
+    "quote": "Company Secures Full Five-Year Incentive Window Through CY2031, Unlocking Up to ₹7,240 Crore"
+   },
+   {
+    "condition": "Faster GST inverted-duty refunds from 1 November should release working capital.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Second, there is a 90% auto-approval, so hopefully the timeline reduces from three to four months to one to two months."
+   }
+  ],
+  "summary": "Ola is still almost entirely an electric two-wheeler seller, and its sales have halved to ₹1,611 crore over the last four quarters with deep operating losses. What is genuinely new is concentrated in batteries. Its own 6 GWh cell Gigafactory was completed in September 2026, an LFP cell and the low-priced S1Z scooter are due in Q4 FY27, and a Shakti/Mahashakti storage line launched in August with an Axis Energy MoU for up to 20 GWh by 2032. None of these yet produce meaningful revenue: the Cell segment booked ₹3 crore in Q2 FY27 and a loss of ₹84 crore, and the documents give no storage revenue target to size them by. Nearer to the existing business, Roadster motorcycles (about 15% of April orders) and paid service (targeted at ₹400–500 crore by FY28 at about 65% gross margin) could each reach 10–25% of sales. The abrupt switch to dealers should cut operating costs by about ₹50 crore a quarter but lowers gross margin. Management says own cells and LFP will lower vehicle cost and that storage will earn higher margins than vehicles. Cell yields, the storage MoUs, dealer sell-through and repeatedly shifted timelines all remain unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -227,9 +227,11 @@ From the documents:
 - *call of 15 May 2026* — “Also going forward, effective 1st June 2026, you have to use only Indian-made cell.”
 - *call of 17 Nov 2026* — “I think there has to be much better clarity from the government side in terms of allowing private participation in distribution or parallel licensing.”
 
+**Across the industry** (Integrated Power Utilities): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|

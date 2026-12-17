@@ -1,0 +1,763 @@
+{
+ "symbol": "ZOTA",
+ "stamp": "b0183cac3c8b8c28a50a5445569e4941",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:32",
+ "usage": {
+  "input": 124917,
+  "output": 10855,
+  "seconds": 86
+ },
+ "cost_usd": 0.7167680000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 679.0,
+   "sales_prev_ttm_cr": 402.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 199.0,
+   "sales_growth_latest_quarter": 0.5426356589147288,
+   "opm_pct": 1.5,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 872
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842615",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751417",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647409",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528356",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832803",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742834",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — the Qualified institutions placement",
+    "doc_id": "106468725",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Outcome of Board Meeting — Board meeting held on December 15, 2025 regarding the Qualified institutions placement.",
+    "doc_id": "106468728",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Zota Health Care Limited has informed the Exchange in relation to the QIP.",
+    "doc_id": "106470916",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — a press release dated December 24, 2025, titled \"Zota Health Care raises Rs 350 crores through QIP issue\".",
+    "doc_id": "106476923",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Davaindia Stores Update for Q3FY26",
+    "doc_id": "106485278",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Acquisition — Intimation of Wholly Owned Subsidiary of the Company to be incorporated in the name of KMHP VENTURES LIMITED",
+    "doc_id": "106486146",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Acquisition — Acquisition of 3,95,348 Equity shares of M/s Davaindia Health Mart Limited.",
+    "doc_id": "106499937",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Davaindia Reinforces Confidence in Quality-Assured Generic Medicines, Backed by Independent Drug Quality Assessment\".",
+    "doc_id": "106502472",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106513688",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Zota Health Care Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106520277",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Acquisition — Acquisition of 58,827 equity shares of M/s Davaindia Health Mart Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue.",
+    "doc_id": "106520280",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Acquisition — Acquisition of 100% stake in M/s Curexis Ventures Private Limited.",
+    "doc_id": "106520287",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Zota Health Care Limited Delivers Strong Revenue Growth of 98.2% YoY in Q3FY26\".",
+    "doc_id": "106520314",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — amending Code of Internal Procedures and Conduct for Regulating, Monitoring and Reporting of Trading by Insiders and Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information",
+    "doc_id": "106520335",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Zota Health Care Limited expands Davaindia Network to 2,502 Operational Stores\".",
+    "doc_id": "106529778",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Acquisition — further Acquisition of 21.80% stake in M/s Everyday Herbal Beauty Care Limited, Subsidiary of the Company, by way of subscription to the right issue.",
+    "doc_id": "106537053",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Press Release — a press release dated February 28, 2026, titled \"Zota Health Care Expands Its Business Portfolio with the Introduction of All Day Stores .",
+    "doc_id": "106547469",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 13, 2026.",
+    "doc_id": "106557078",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Retirement — Retirement of Senior Management Personnel",
+    "doc_id": "106575915",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Davaindia Stores Update for Q4FY26.",
+    "doc_id": "106582596",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Postal Ballot Notice Response to Proxy Advisory Firm'.",
+    "doc_id": "106588228",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a Press release dated May 19, 2026, titled \"Zota Health Care Catalyzes Brand Expansion with Mr. Akshay Kumar as the Brand Ambassador for the Company & UGO Generic\".",
+    "doc_id": "106630041",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Zota Health Care Limited has submitted to the Exchange, the Audited Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106636718",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Acquisition — Acquisition of 39,794 equity shares of M/s Davaindia Health Mart Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue.",
+    "doc_id": "106636742",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Fixing of upper cap limit for the cumulative remuneration to be payable to Directors of the Company belonging to Promoter & Promoter Group Category'.",
+    "doc_id": "106636775",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106637003",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Memorandum of Understanding/Agreements — Execution of Memorandum of Understanding for Acquisition of 80% stake in M/s Globotask IT Consultancy Services Private Limited",
+    "doc_id": "106668144",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Acquisition — Acquisition of 10,00,000 equity shares of M/s Curexis Ventures Private Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue",
+    "doc_id": "106669693",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Acquisition — Acquisition of 20,00,000 equity shares of M/s KMHP Ventures Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue",
+    "doc_id": "106669722",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Acquisition — Acquisition of 80% stake in M/s Globotask IT Consultancy Services Private Limited",
+    "doc_id": "106669760",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Davaindia Stores Update for Q1FY27.",
+    "doc_id": "106683048",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Acquisition — Intimation of Acquisition of 2,35,512 equity shares of M/s Davaindia Health Mart Limited, Wholly Owned Subsidiary of the Company, on a preferential basis for consideration other than cash.",
+    "doc_id": "106701632",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — communication to the Shareholders Compulsory transfer of unclaimed/ unpaid dividend/ shares of financial year 2018-19 to the Investor Education and Protection Fund",
+    "doc_id": "106710082",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Zota Health Care Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106742567",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Zota Health Care Limited Commences FY27 with Strong expansion adding with 264 New Store Additions\".",
+    "doc_id": "106742607",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768741",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Appointment of Mr Mahaveer Dhariwal as the Additional Director to be designated as the Non- Executive Independent Director of the company w.e.f. September 03, 2026.",
+    "doc_id": "106768749",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Cessation — Cessation of Mrs Varshabahen Gaurang Mehta as Non- Executive Independent Director of the company w.e.f. September 09, 2026, upon completion of her tenure.",
+    "doc_id": "106784729",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Annual General Meeting Notice Response to Proxy Advisory Firm'.",
+    "doc_id": "106786523",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Communication to Shareholders - Intimation w.r.t Tax Deduction on Dividend.",
+    "doc_id": "106792013",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition of 20,20,000 equity shares of M/s Curexis Ventures Private Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue.",
+    "doc_id": "106804507",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition of 21,00,000 equity shares of M/s KMHP Ventures Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue",
+    "doc_id": "106804514",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition of 39,228 equity shares of M/s Davaindia Health Mart Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue.",
+    "doc_id": "106804528",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Davaindia Stores Update for Q2FY27",
+    "doc_id": "106805360",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — Clarification regarding Increase in Volume",
+    "doc_id": "106818251",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — ZOTA: Zota Health Care Limited has submitted to the Exchange the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended on September 30, 2026",
+    "doc_id": "106832624",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"ZOTA: Zota Health Care Limited has informed the Exchange regarding a press release dated October 28, 2026, titled \"Zota Health Care Limited Reports Healthy Q2FY27 Performance, Amid Planned Moderation in Store Expansion.\"",
+    "doc_id": "106832772",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Sale or disposal — Intimation for Closure of retail chain under the brand named \"All Day Stores\" operated by M/s Everyday Herbal Beauty Care Limited, Subsidiary of the Company.",
+    "doc_id": "106873530",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Acquisition — Acquisition of 42,00,000 equity shares of M/s KMHP Ventures Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue",
+    "doc_id": "106874543",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Acquisition — Acquisition 20,19,999 equity shares of M/s Curexis Ventures Private Limited, Wholly Owned Subsidiary of the Company, by way of subscription to the right issue",
+    "doc_id": "106874605",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zota Health Care sells generic medicines and OTC, ayurvedic and cosmetic products. Most of its sales now come from Davaindia, its own chain of private-label generic pharmacies, which sells directly to consumers. At 30 September 2026 the chain had 2,840 stores: 1,859 company-owned (COCO) and 981 franchised (FOFO). In Q2FY27 Davaindia contributed about 82% of the ₹199 crore consolidated revenue, and the other 18% came from the older businesses. Those are domestic branded-generic distribution through 1,050+ distributors (₹24.6 crore), exports from its Sachin SEZ plant (₹4.7 crore) and the Everyday Herbal OTC/cosmetics subsidiary (₹8.1 crore). For FY26 the split was Davaindia about 77%, domestic about 13%, exports about 6% and Everyday Herbal about 3%.",
+  "new": [
+   {
+    "name": "Davaindia company-owned (COCO) generic pharmacy chain",
+    "kind": "business_line",
+    "what": "Davaindia began in 2017 as a franchise chain. The company-owned format is newer and has grown fast: from about 200 COCO stores to about 1,800 in two years, reaching 1,859 at 30 September 2026. The format sells only the company's private-label medicines, with a COCO gross margin of about 70%. Davaindia sales were ₹168.47 crore in Q2FY27, up 76.3% year on year, and the company plans 400-450 more stores in H2FY27 and about 800 in FY28.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Davaindia was launched in 2017. COCO stores began later and were scaled up mainly in FY25-FY26 (804 COCO stores added in FY26).",
+    "numbers": {
+     "revenue_cr": 168.47,
+     "revenue_period": "Q2FY27",
+     "share_of_sales_pct": 82,
+     "growth_pct": 76.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Open around 600-650 stores in FY27 and around 800 new stores in FY28. Long-term vision of 5,000+ Davaindia stores by FY29.",
+     "market": "India has 18-19 lakh pharmacies. Organised pharma retail is put at not even 30,000-40,000 stores."
+    },
+    "numbers_note": "Davaindia FY26 sales were ₹417.41 crore (₹41,741 lakh). H1FY27 sales were ₹311.89 crore. The 82% share is the company's own figure for Q2FY27. Davaindia's GMV for Q2FY27 was ₹187.91 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Davaindia already makes up about 82% of quarterly consolidated revenue (₹168.47 crore of ₹199.33 crore). It is growing about 76% a year while the rest of the business grows slowly.",
+    "earnings_effect": "Gross margin is high: about 70% in COCO stores and 49% in FOFO stores, against 27% in domestic distribution. However, the store build-out keeps Davaindia loss-making before Ind AS. Its pre-Ind AS operating loss was ₹11.6 crore in Q2FY27, down from about ₹28 crore in Q1. Management says Davaindia's loss will turn positive in Q4FY27. Mature stores earn a store-level EBITDA of 35-38% for the oldest 29 stores and 15-17% for the FY21-24 cohort, while the FY26 cohort is at about -5% to -7%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The growth was mainly driven by Davaindia, where sales increased by 76.3% year-on-year to ₹168.47 crore, which contributed around 82% of total consolidated revenue & rest 18% contributed by other remaining business."
+     },
+     {
+      "doc": "T1",
+      "quote": "If I talk about these 29 stores specifically, they are generating a positive store-level EBITDA of roughly 35%-38%."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the next financial year, we are targeting around 800 new store openings."
+     }
+    ],
+    "watch": "About 1,000 stores are still immature, so the Q4 profit turn depends on these stores maturing while 400-450 new loss-making stores are opened in H2FY27."
+   },
+   {
+    "name": "SKIA retail pharmacy brand (Curexis acquisition)",
+    "kind": "acquisition",
+    "what": "In early 2026 the company bought 100% of Curexis Ventures, which runs retail pharmacies under the SKIA brand. SKIA sells pharmaceutical, nutraceutical, cosmetic, ayurvedic and OTC products. Management describes it as a second retail brand alongside Davaindia, aimed at taking share from other pharmacy chains and at blocking competitors. The company keeps funding SKIA through rights issues (in June, October and November 2026), but the rollout is described as only beginning.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU signed 30 January 2026; acquisition approved 4 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2 crore investment comes from an analyst's question on the Q1FY27 call (₹2 crore each in SKIA and UGO in that quarter); management did not dispute it. No SKIA revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no SKIA revenue, store count or target, so its size against the ₹679 crore annual sales cannot be judged.",
+    "earnings_effect": "Not stated. The business is in an investment phase funded by repeated equity infusions from the parent.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the Company acquired 100% equity stake in Curexis, a retail pharmacy platform operating under the brand “SKIA.”"
+     },
+     {
+      "doc": "T2",
+      "quote": "SKIA is only at the initial stage currently, and its rollout is just beginning."
+     }
+    ],
+    "watch": "SKIA may serve the same customers in the same streets as Davaindia and cannibalise it, and the documents give no economics for it."
+   },
+   {
+    "name": "UGO Generic (B2B supply to independent pharmacies plus own stores)",
+    "kind": "customer_class",
+    "what": "UGO Generic is run by a new wholly owned subsidiary, KMHP Ventures, incorporated in January 2026. It aims to sell the company's generic medicines through its own stores (B2C) and through independent mom-and-pop pharmacies (B2B), with about 12.5 lakh retail pharmacies to be onboarded. Selling to third-party retailers is a customer class Davaindia does not serve. Akshay Kumar was signed as brand ambassador, a pilot has started, and the November 2026 filing says stores have been rolled out.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "KMHP was incorporated in January 2026; UGO Generic was announced 19 May 2026; the pilot began around Q1FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2,
+     "target": "~12.5 lakhs retail pharmacies to be onboarded under UGO Generic",
+     "market": "India has 18-19 lakh pharmacies."
+    },
+    "numbers_note": "The ₹2 crore investment is from an analyst's question on the Q1FY27 call. Further rights issues of 21,00,000 shares (October) and 42,00,000 shares (November) followed, with no rupee value stated. No revenue is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only target is a count of pharmacies to onboard. The documents give no revenue, volume or timeline to set against the ₹679 crore annual sales.",
+    "earnings_effect": "Not stated. It is in a pilot/investment phase.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "UGO Generic is B2B and B2C brand which will offer high quality generic medicines on a PAN India basis through its owned stores as well as ~12.5 lakhs retail pharmacies to be onboarded under UGO Generic."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, UGO is also in the early stages, with the pilot phase having commenced recently."
+     },
+     {
+      "doc": "F049",
+      "quote": "WOS has rolled out stores under the brand name “Ugo Generic” which operates in both Business to Business (B2B) and Business to Customer (B2C) model."
+     }
+    ],
+    "watch": "The 12.5 lakh pharmacy target is a large claim with no disclosed traction, and B2B supply to independents could conflict with Davaindia's exclusive-sale positioning."
+   },
+   {
+    "name": "Davaindia hyperlocal e-commerce / online app",
+    "kind": "product",
+    "what": "Davaindia Health Mart has set up a hyperlocal online ordering model, including a B2C portal and mobile app. COCO stores act as fulfilment centres for doorstep medicine delivery. The documents give no figures for it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; described in the FY27 investor presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or user figures for the online channel.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Davaindia Health Mart Limited has implemented a hyperlocal e-commerce model for on-demand medicine delivery, leveraging its company-operated (COCO) retail outlets as fulfilment centres to ensure fast and efficient order processing and doorstep delivery."
+     }
+    ],
+    "watch": "Nothing shows whether the channel has any meaningful volume."
+   },
+   {
+    "name": "All Day Stores (launched and then closed)",
+    "kind": "business_line",
+    "what": "In February 2026 the Everyday Herbal subsidiary launched All Day Stores, a private-label retail chain for personal care, household essentials, cosmetics, OTC and nutraceuticals. The first phase was planned at 50 outlets. The chain was shut on 28 November 2026 for operational reasons. Its fixed assets are being sold at a written-down value of ₹2.71 crore and its inventory returned to vendors.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched 28 February 2026; closure decided with effect from 28 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The first phase of the ADS expansion will include 50 outlets in key markets across India.",
+     "market": null
+    },
+    "numbers_note": "The stage field is set to launched only because the schema has no closed option. The venture has been discontinued. Fixed assets have a written-down value of ₹2.71 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The business is being closed, so it will contribute nothing to future sales.",
+    "earnings_effect": "Not stated beyond the sale of assets at written-down value. Losses from the venture are not disclosed.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "the subsidiary is launching a new national Retail chain under the brand name “All Day Stores” (ADS)."
+     },
+     {
+      "doc": "F048",
+      "quote": "has decided to close the retail chain operated by the Subsidiary under the brand name All Day Stores (“ADS”) w.e.f. November 28, 2026"
+     }
+    ],
+    "watch": "The quick closure is a caution on the success of the company's other new retail formats (SKIA, UGO)."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-04",
+    "kind": "acquisition",
+    "with": "Curexis Ventures Private Limited (SKIA brand)",
+    "what": "Acquisition of 100% stake, followed by rights-issue investments in June, October and November 2026.",
+    "opens": "A second retail pharmacy brand alongside Davaindia.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "for acquisition of 100% stake by acquiring 1,00,000 equity shares of Curexis."
+   },
+   {
+    "date": "2026-01-02",
+    "kind": "acquisition",
+    "with": "KMHP Ventures Limited (new wholly owned subsidiary)",
+    "what": "New subsidiary incorporated with ₹10 lakh paid-up capital; it now runs UGO Generic.",
+    "opens": "B2B supply of generics to independent pharmacies plus UGO-branded stores.",
+    "value_cr": 0.1,
+    "doc": "F006",
+    "quote": "approved for incorporating a Wholly Owned Subsidiary Company with the name and style of ‘KMHP Ventures Limited’ having an total paid up capital of Rs. 10,00,000/-"
+   },
+   {
+    "date": "2026-02-16",
+    "kind": "acquisition",
+    "with": "Everyday Herbal Beauty Care Limited",
+    "what": "Further 21.80% stake bought through a rights issue, taking the holding to 87.78%.",
+    "opens": "More control over the OTC/cosmetic (Khadi-branded) product supply, which the company calls backward integration.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "Consequent to the above acquisition, the Company has a shareholding of 87.78% in EHBCL."
+   },
+   {
+    "date": "2026-06-22",
+    "kind": "acquisition",
+    "with": "Globotask IT Consultancy Services Private Limited",
+    "what": "Acquisition of an 80% stake for ₹25 lakh.",
+    "opens": "An in-house IT capability, which management says reduces dependence on outside IT firms and improves data security.",
+    "value_cr": 0.25,
+    "doc": "F027",
+    "quote": "for acquisition of 80% stake by acquiring 8,000 equity shares of GITCL against the aggregate consideration of Rs. 25,00,000/- (Rupees Twenty Five lakhs Only)."
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "partnership",
+    "with": "Mr. Akshay Kumar",
+    "what": "Signed as brand ambassador for the company and UGO Generic; M.S. Dhoni and Suniel Shetty endorse Davaindia.",
+    "opens": "National brand visibility for the new UGO Generic business.",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Zota Health Care Catalyzes Brand Expansion with Mr. Akshay Kumar as the Brand Ambassador for the Company & UGO Generic"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Input costs, such as packaging and bottles, have risen because of the geopolitical situation, pressing gross margin. Gross margin fell to 60.17% in Q2FY27 from 61.96% in Q1. Management expects recovery over three to four quarters.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The pressure on gross margins is mainly due to the increase in input costs because of the ongoing geopolitical situation. This has impacted the overall industry."
+   },
+   {
+    "condition": "Law allows only one price increase per product per year, so the company cannot pass on higher costs quickly.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "However, as per the applicable laws, a price increase for a particular product can only be taken once in one year timeline."
+   },
+   {
+    "condition": "Drug price controls, currently focused on anti-cancer medicines. Management argues wider controls would help Davaindia because its prices are already far lower.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Even if similar price controls are introduced across other categories, we believe it should be beneficial for Davaindia because our prices are already significantly lower."
+   },
+   {
+    "condition": "Consumers in India are shifting from branded to generic medicines.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "because one is the country shifting from branded to generic."
+   },
+   {
+    "condition": "GST on medicines was cut from 12% to 5%, lowering MRPs and therefore reported GMV and revenue per store.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "However, because GST was reduced from 12% to 5%, there is a direct impact on GMV since MRPs came down accordingly."
+   }
+  ],
+  "summary": "The genuinely new element at Zota is the shift from a generic-drug distributor into a consumer pharmacy retailer. Davaindia, and especially its company-owned stores, now accounts for about 82% of sales: ₹168 crore in Q2FY27, growing 76% a year. The newer bets around it are small or unproven. SKIA (bought in early 2026) is at the start of its rollout, and UGO Generic, which would supply independent pharmacies, is in a pilot. Neither has disclosed revenue, so neither can yet be sized against the roughly ₹679 crore annual sales. A third new format, All Day Stores, was launched in February 2026 and shut in November 2026. On earnings, Davaindia carries high gross margins (about 70% in COCO stores) and mature stores earn 15-38% store-level EBITDA. The group still made a ₹26 crore net loss in Q2FY27, though Davaindia's pre-Ind AS operating loss narrowed to ₹11.6 crore from about ₹28 crore in Q1. In the latest call management said Davaindia will turn positive in Q4FY27; the Q1 call had pointed to cash breakeven by Q4FY27 or Q1FY28. The plan is 400-450 new stores in H2FY27 and about 800 in FY28. Still unproven are whether the roughly 1,000 immature stores ramp up as guided while new ones are added, and whether input-cost pressure eases.",
+  "nothing_new_because": null
+ }
+}

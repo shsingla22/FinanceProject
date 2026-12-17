@@ -1,0 +1,1009 @@
+{
+ "symbol": "HERITGFOOD",
+ "stamp": "f63f1b6d867517bc1b914f4467c74236",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:39",
+ "usage": {
+  "input": 130676,
+  "output": 13514,
+  "seconds": 105
+ },
+ "cost_usd": 0.7929839999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4935.0,
+   "sales_prev_ttm_cr": 4332.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1320.0,
+   "sales_growth_latest_quarter": 0.18598382749326148,
+   "opm_pct": 6.0,
+   "industry": "Dairy Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 937
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106822105",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106704676",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622714",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514462",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818812",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700266",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Disclosure under Regulation 30 - communication from regulatory, statutory, enforcement or judicial authority'.",
+    "doc_id": "106454006",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Intimation of Participation in Go India Advisors Investor Briefing Day, December 2025 '.",
+    "doc_id": "106454859",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Update on acquisition of equity share capital of Peanutbutter and Jelly Private Limited'.",
+    "doc_id": "106465284",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation of Award'.",
+    "doc_id": "106468241",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Update on acquisition of 51% equity shares of Peanutbutter and Jelly Private Limited- Execution of Share Purchase Agreement(SPA).'.",
+    "doc_id": "106482867",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Acquisition of majority stake in M/s. Peanutbutter and Jelly Private Limited'.",
+    "doc_id": "106487875",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Completion of acquisition of 51% equity share capital of M/s. Peanutbutter and Jelly Private Limited and execution of Shareholders Agreement'.",
+    "doc_id": "106493226",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — 'Intimation of Award - Mrs. N. Bhuvaneswari, Vice Chairperson & Managing Director of the Company honoured with the Outstanding Dairy Professional Award 2025 (Andhra Pradesh) '.",
+    "doc_id": "106493716",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106495058",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106503263",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Heritage Foods Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509772",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press Release Un-audited Financial Results for the Quarter and Nine months ended on December 31, 2025\".",
+    "doc_id": "106509811",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management - Resignation of Mr. Puneet Kusumbia, Vice President (Marketing) and Senior Management Personnel (SMP) of the Company",
+    "doc_id": "106523197",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106535957",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Institution of Civil Defamation Suit and its update'.",
+    "doc_id": "106540523",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Favorable order passed by the Additional Commissioner, Central Tax (Appeals), Mysuru, Karnataka'.",
+    "doc_id": "106541322",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Press release regarding the inauguration of the new Ice Cream Manufacturing Facility at Shamirpet, near Hyderabad, Telangana.\".",
+    "doc_id": "106556863",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 17, 2026.",
+    "doc_id": "106559354",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Outcome of Independent Directors Meeting held on March 17, 2026'.",
+    "doc_id": "106559356",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106563341",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Plant visit of a group of Analysts/Institutional Investors'.",
+    "doc_id": "106577378",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Disclosure under Regulation 31(4) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulation, 2011'.",
+    "doc_id": "106579254",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Commencement of Second 100-Day Campaign Saksham Niveshak '.",
+    "doc_id": "106586098",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Intimation of receipt of ISO 27001:2022 Certification for Information Security Management System '.",
+    "doc_id": "106605547",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Heritage Foods Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616854",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Board of Directors of the Company at their meeting held on May 11, 2026 recommended a final dividend @ Rs.2.50/- (50%) per equity shares of face value of Rs.5/- each for the Financial Year 2025-26 subject to approval of the Shareholders in the ensuing 34th Annual General Meeting scheduled to be held on July 23, 2026'.",
+    "doc_id": "106616894",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Outcome of Independent Directors Meeting '.",
+    "doc_id": "106616908",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Press Release Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106616915",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr Rahul Pandey as Vice President and Head of Sales and Senior Management Personnel of the company w.e.f. May 18, 2026.",
+    "doc_id": "106627858",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'The Senior Management of the Company will be participating in the \"360 ONE Capital (B&K) 16th Annual Investor Conference - Trinity India 2026\" at Mumbai in one on-one meetings and group meetings.'.",
+    "doc_id": "106627886",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Receipt of IR Excellence Food & Beverage Award'.",
+    "doc_id": "106655687",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"Receipt of IR Excellence Food & Beverage Award\".",
+    "doc_id": "106655690",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Receives Best Environmental Award '.",
+    "doc_id": "106656086",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"Heritage Foods Celebrates 35th Foundation Day and new products launch\".",
+    "doc_id": "106656091",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Interaction with Electronic Media'.",
+    "doc_id": "106663167",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Intimation of Participation in GIA Flagship Promoters' Conference 2026 '.",
+    "doc_id": "106664355",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Compliance with Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106674793",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "News Verification — The Exchange has sought clarification from Heritage Foods Limited with respect to recent news item captioned FSSAI issues notice to Heritage Foods over Fresh Paneer claims.. The response from the Company is awaited.",
+    "doc_id": "106689409",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "News Verification — The Exchange has sought clarification from Heritage Foods Limited with respect to recent news item captioned FSSAI issues notice to Heritage Foods over Fresh Paneer claims.. The response from the Company is attached.",
+    "doc_id": "106689630",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Intimation regarding recognition of Ms. Brahmani Nara, Executive Director, in Fortune India's Most Powerful Women 2026'.",
+    "doc_id": "106694660",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Heritage Foods Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700215",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Un-Audited Financial Results (Standalone & Consolidated) as per Ind-AS for the Quarter ended June 30, 2026\".",
+    "doc_id": "106700255",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on July 16, 2026",
+    "doc_id": "106700453",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Update on Acquisition of additional 20% equity share capital of M/s. Peanutbutter and Jelly Limited'.",
+    "doc_id": "106711975",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106716628",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106718804",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Heritage Foods Limited receives Best Performing Wind Farm Award for FY 2025 26'.",
+    "doc_id": "106754237",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Recognition of Ms. Brahmani Nara, Executive Director, in Fortune India s 40 Under 40, 2026'.",
+    "doc_id": "106758484",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Update on acquisition of 5.60% equity share capital of Heritage Novandie Foods Limited'.",
+    "doc_id": "106761173",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Intimation of Participation in HIC Money Purse Finserv Emerging Stars 2026 Investor Conference'.",
+    "doc_id": "106780937",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Updates — 'Update on acquisition of 5.60% equity share capital of Heritage Novandie Foods Limited'.",
+    "doc_id": "106813468",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Heritage Foods Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818589",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release - Un-audited Financial Results for the Quarter and Six months ended on September 30, 2026\".",
+    "doc_id": "106818629",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Update on Acquisition of additional 5.60% equity share capital of M/s. Heritage Novandie Foods Limited '.",
+    "doc_id": "106820362",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 23, 2026 - Amalgamation Of Its Wholly-Owned Subsidiary I.E. Heritage Novandie Foods Limited.",
+    "doc_id": "106825938",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press release with regards to the amalgamation of wholly owned subsidiary, Heritage Novandie Foods Limited with Heritage Foods Limited\".",
+    "doc_id": "106825941",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Sustainability Report for FY 2025-26'.",
+    "doc_id": "106836953",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Intimation regarding change in Corporate Office Address of KFIN Technologies Limited, Registrar and Share Transfer Agent ( RTA ) of the Company'.",
+    "doc_id": "106870127",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Resignation — Resignation of Mr Srideep Madhavan Nair Kesavan as Chief Executive Officer of the company w.e.f. December 31, 2026.",
+    "doc_id": "106873353",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106873355",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — the Receipt of order dated December 2, 2026 passed by the Hon'ble National Company Law Tribunal, Hyderabad Bench, inter alia, dispensing with the requirement of convening the meetings of Equity Shareholders and Unsecured Creditors of Heritage Novandie Foods Limited (\"Transferor Company\") and Equity Shareholders, Secured Creditors, Unsecured Creditors and Trade Creditors of Heritage Foods Limited (",
+    "doc_id": "106877445",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"inauguration of the new, fully automated Paneer Production Facility at the Gokul Plant, near Tirupati, Andhra Pradesh\".",
+    "doc_id": "106883899",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management - Ms. Nandita Dayananda Kamath has joined as Chief Marketing Officer (CMO) and Senior Management Personnel of the Company with effect from December 14, 2026",
+    "doc_id": "106886269",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106887304",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Heritage Foods is a dairy company based in South India. It buys about 17-18 lakh litres of milk a day from more than 300,000 farmers in 9 states and sells packaged milk and value-added dairy products (curd, paneer, buttermilk, lassi, ice cream, yogurt, ghee, butter) to households in 13 states, mostly through general trade. In FY26 milk was 56% of sales, value-added products 33%, fats 7% and others 4%. By Q2 FY27, value-added products including consumer ghee and butter had reached 42.5% of revenue. A wholly owned subsidiary, Heritage Nutrivet, sells cattle, fish and supplement feed and had revenue of INR853 million in Q2 FY27. Sales over the last four quarters were ₹4,935 crore, and the latest quarter's operating margin was about 5.6-6%.",
+  "new": [
+   {
+    "name": "Ice cream scale-up on the new Shamirpet plant",
+    "kind": "capacity",
+    "what": "Heritage built and opened a greenfield ice cream plant at Shamirpet, near Hyderabad, in March 2026. The plant has 31 million litres of annual capacity and makes both the Alpenvie and Get-A-Way brands. Own-brand ice cream revenue was ₹106 crore in FY26. Management says it is heading for about ₹170-180 crore in FY27, and targets ₹500 crore within 6-7 years of commissioning. This turns ice cream from a small line into one of the company's larger value-added categories.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Plant inaugurated March 13, 2026; commercial production started by Q1 FY27",
+    "numbers": {
+     "revenue_cr": 106,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 65,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our vision is in the next 6 or 7 years, we want to get to INR500 crores of revenue (excluding Get-A-Way)",
+     "market": "Ice cream: organised market share 40%, category CAGR 18-20% over the next 7 years (company presentation)"
+    },
+    "numbers_note": "Growth of 65% is year-on-year for Q1 FY27, when ice cream revenue crossed INR550 million (₹55 crore). The CEO's FY27 indication is ₹170-180 crore. Most of the roughly ₹300 crore of FY26 plant capex went into this plant, but no separate figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹500 crore target is about 10% of current four-quarter sales of ₹4,935 crore. Because the company's total sales are also growing, the target would be a little under 10% of sales when reached. The ₹170-180 crore expected this year is about 3.5%.",
+    "earnings_effect": "Management calls ice cream its most profitable value-added category. However, depreciation on the new plant is weighing on profit, and management said profitability will take a year or two to normalise. Q1 FY27 plant utilisation was about 40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "when we commissioned the ice cream factory, we said our vision is in the next 6 or 7 years, we want to get to INR500 crores of revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "This year, our own ice creams is getting close to about INR200 crores, so INR170 crores, INR180 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, it will take at least a year or 2 for the profitability to normalize."
+     }
+    ],
+    "watch": "Ice cream is seasonal and sold through freezer placement, so reaching ₹500 crore needs sustained 20-25% growth while new-plant depreciation weighs on profits."
+   },
+   {
+    "name": "Get-A-Way (Peanutbutter and Jelly) premium protein ice cream acquisition",
+    "kind": "acquisition",
+    "what": "Heritage bought 51% of Peanutbutter and Jelly in January 2026 for ₹9 crore and raised its stake to 71% in July 2026. The company owns Get-A-Way, a national, high-protein, zero-sugar ice cream brand. Heritage now manufactures for it at Shamirpet, supplying 3,272 litres a day. This gives Heritage entry into functional, health-positioned ice cream sold across India.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "51% acquisition completed January 5, 2026; 71% from July 27, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 196,
+     "order_book_cr": null,
+     "order_value_cr": 9,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹9 crore is the consideration for the first 51% only; the price of the additional 20% is not stated. Growth of 196% is year-on-year revenue growth in Q1 FY27. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for Get-A-Way. The company excludes it from the ₹500 crore ice cream target, so it cannot be sized.",
+    "earnings_effect": "Near breakeven in Q1 FY27. It also helps fill the new ice cream plant.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "the Company has completed the said acquisition by discharging the entire purchase consideration of Rs.9 Crores (Nine Crores Only) to Sky Gate Hospitality Private Limited"
+     },
+     {
+      "doc": "T2",
+      "quote": "Get-A-Way also delivered an encouraging performance with revenue growing 196% year-on-year, supported by improved product availability following capacity expansion while achieving a near breakeven bottom line."
+     }
+    ],
+    "watch": "The brand's revenue and profit are undisclosed, so its contribution cannot yet be verified."
+   },
+   {
+    "name": "Livo high-protein yogurt (Heritage Novandie Foods)",
+    "kind": "product",
+    "what": "Livo is a digital-first high-protein yogurt brand run by Heritage Novandie Foods. Heritage took the subsidiary to 100% ownership in October 2026 and approved merging it into the parent. Yogurt sold about 150 tonnes in Q1 FY27 and more than 100 tonnes in Q2 FY27. Management says Livo ranks among the top 5 yogurt brands in India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "100 tonnes in Q4 FY26; wholly owned from October 16, 2026; amalgamation approved October 23, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only volumes are given, about 100-150 tonnes a quarter. No revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give yogurt volumes but no revenue or target, so it cannot be sized against ₹4,935 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Heritage Novandie Foods, now a wholly owned subsidiary continues to strengthen our presence in the yogurt category through the LIVO brand and has established itself among the top 5 brands in India."
+     },
+     {
+      "doc": "F056",
+      "quote": "Heritage Novandie Foods operates the Company’s yogurt production under the Livo brand."
+     }
+    ],
+    "watch": "Yogurt volumes slipped from about 150 tonnes in Q1 to just over 100 tonnes in Q2, and the business has no stated revenue."
+   },
+   {
+    "name": "Nourish+ high-protein platform (paneer, milk, curd, Greek yogurt)",
+    "kind": "product",
+    "what": "Nourish+ is a high-protein range launched around Q3 FY26. It started with a 60g-protein paneer and Nourish+ milk. A 25g-protein curd and Greek yogurt packs were added in Q2 FY27. Nourish+ paneer is now more than 15% of paneer volume (16-17% per the CEO), which lifts average realisation per litre.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the quarter before January 2026 (Q3 FY26); curd and Greek yogurt added in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure given is Nourish+ paneer at more than 15% of the paneer portfolio. Paneer itself is about ₹200 crore annualised.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "If 15-17% of a ₹200 crore paneer business is Nourish+, it is roughly ₹30-35 crore, under 1% of ₹4,935 crore of sales. No target is stated.",
+    "earnings_effect": "Management says the premium variants raise revenue per litre. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "in the past quarter, we had launched Nourish+ paneer, which is 60 grams protein paneer, a high protein paneer along with Nourish+ milk as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also achieved important scale milestones with daily curd sales crossing 500 tonnes, quarterly yogurt volumes exceeding 100 tonnes and Nourish+ high-protein paneer accounting for more than 15% of our paneer portfolio."
+     }
+    ],
+    "watch": "It is a variant within existing categories, and its separate revenue and margin are not disclosed."
+   },
+   {
+    "name": "Paneer scale-up and new automated paneer plant",
+    "kind": "capacity",
+    "what": "Paneer has been growing at about 30% a year in volume (33% in Q1 FY27, 21% in Q2 FY27) and is now about ₹200 crore+ annualised. Heritage inaugurated a new, fully automated paneer facility at its Gokul plant near Tirupati in December 2026. It is part of FY27 capex of about ₹250 crore that also covers a ghee project.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "New plant inaugurated December 10, 2026",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "annualised run-rate, October 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Paneer: organised market share 4%, category CAGR 23-25% over the next 7 years (company presentation)"
+    },
+    "numbers_note": "₹250 crore is the total FY27 capex covering the paneer and ghee projects plus procurement; the paneer plant's own cost is not stated. Q1 FY27 paneer revenue was about ₹52 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹200 crore is about 4% of ₹4,935 crore of sales. At the stated ~30% growth for three years it would be roughly ₹440 crore, about 6-7% of a larger company.",
+    "earnings_effect": "Management describes paneer as highly profitable. A GST change made paneer 0% and the company cannot recover input GST, which has softened paneer gross margins a little.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Paneer on an annualized basis will be about INR200 crores plus, It's growing on a quarterly basis, if it gives you a kind of sense."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are in the process of expanding our paneer capacity, which is growing at upwards of 30% in terms of CAGR in volume terms, which means that every two years we will have to almost double our capacity."
+     },
+     {
+      "doc": "F062",
+      "quote": "Heritage Foods Limited, one of India's leading dairy companies, has inaugurated its new paneer production facility at its Gokul Plant near Tirupati, Andhra Pradesh."
+     }
+    ],
+    "watch": "Paneer volume growth slowed from 33% in Q1 to 21% in Q2 FY27, so filling the new capacity is not assured."
+   },
+   {
+    "name": "Shift from bulk fat to consumer-pack ghee and butter",
+    "kind": "product",
+    "what": "Heritage has moved its fat business from bulk commodity butter sales to branded consumer ghee and butter. In FY26 consumer fats grew 48% to nearly ₹300 crore, while bulk fat fell about 70% to ₹38 crore. Ghee is now trending at about ₹350 crore annualised, a ghee capacity project is under way, and 100% of fat sales are now consumer packs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Accelerated through FY26",
+    "numbers": {
+     "revenue_cr": 350,
+     "revenue_period": "annualised ghee run-rate, October 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": 48,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "CEO: ghee is about INR10,000 crores as a category with only 18-20% organised, and called the opportunity size INR50,000 crores"
+    },
+    "numbers_note": "Growth of 48% is FY26 consumer-fats revenue growth. The CEO's market statements are internally inconsistent (₹10,000 crore category versus ₹50,000 crore opportunity). The ghee capex is part of FY27 capex of about ₹250 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹350 crore annualised is about 7% of ₹4,935 crore of sales already. The presentation puts ghee category growth at 9-12% a year.",
+    "earnings_effect": "Loss-making. Ghee EBITDA was about minus 8.5% in Q1 FY27, improved from minus 12% a year earlier. Fats overall made about a 6% loss in FY26 because butter input costs were high.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And ghee also, I think we are currently trending at around INR350 crores annualized basis."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, consumer business has grown at 48%, the bulk business or commodity business has declined by 70%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And now that EBITDA number is about minus 8.5%."
+     }
+    ],
+    "watch": "Ghee still loses money, and ghee volume was flat in Q2 FY27, so the growth has yet to turn profitable."
+   },
+   {
+    "name": "Flavoured milk greenfield line at Tirupati",
+    "kind": "capacity",
+    "what": "Heritage commissioned a greenfield flavoured milk line at Tirupati around the end of FY26. Management says the line could generate about ₹120 crore of revenue, and aims to cross ₹100 crore within 4-5 years.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Inaugurated around Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should be crossing the INR100 crore mark with the flavored milk (in the next 4 or 5 years)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹100-120 crore potential is about 2% of today's ₹4,935 crore of sales and would be under 2% of a larger company.",
+    "earnings_effect": "Management calls it a profitable category. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Flavored milk, on the other hand, has a potential to grow up to about INR120 crores in revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "We also inaugurated a flavored milk line. That is also a Greenfield facility, this is in Tirupati."
+     }
+    ],
+    "watch": "Flavoured milk appears in the 'price up, volume down' quadrant of the Q2 chart, so demand is untested."
+   },
+   {
+    "name": "Exports to 12 countries",
+    "kind": "geography",
+    "what": "Heritage brands are now sold in 12 countries, mainly in the Middle East, West Asia, Southeast Asia and the Far East. Exports are about 0.5% of revenue.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 0.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Exports are 0.5% of revenue today, roughly ₹25 crore on ₹4,935 crore. No target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have entered 12 countries, mainly in Middle East and West Asia as well as Southeast Asia and Far East Asia."
+     },
+     {
+      "doc": "T1",
+      "quote": "Even though the revenues is just 0.5 percentage of our overall revenue, it is not a very big one."
+     }
+    ],
+    "watch": "The business is tiny, with no stated plan to scale it."
+   },
+   {
+    "name": "North India and Mumbai markets",
+    "kind": "geography",
+    "what": "Heritage has seeded markets outside the South, in Mumbai/Thane and in North Indian cities such as Chandigarh Tricity, Hisar and Ambala. Together they are under 10% of revenue and still loss-making. Management hopes at least one region gets closer to breakeven in FY27, and says it is going deeper rather than expanding geographically.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maybe this current financial year FY27 could be a year where we will see some improvement and we get closer to breakeven at least in one of the regions.",
+     "market": null
+    },
+    "numbers_note": "Stated only as less than 10% of revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The regions are already stated at under 10% of sales, and management says it is not expanding into new geographies.",
+    "earnings_effect": "Loss-making. Losses narrowed in Q1 FY27 versus the previous year.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "These regions are still not profitable for us."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is still less than 10%."
+     }
+    ],
+    "watch": "The regions have no stated timeline to profit beyond 'closer to breakeven' in one region."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-05",
+    "kind": "acquisition",
+    "with": "Sky Gate Hospitality Private Limited (seller) / Peanutbutter and Jelly Private Limited",
+    "what": "Acquisition of 51% of Peanutbutter and Jelly, owner of the Get-A-Way ice cream brand",
+    "opens": "Premium high-protein, zero-sugar ice cream sold nationally, plus volume for the new ice cream plant",
+    "value_cr": 9,
+    "doc": "F006",
+    "quote": "M/s. Peanutbutter and Jelly Private Limited has become a subsidiary of Heritage Foods Limited."
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "acquisition",
+    "with": "Existing shareholders of Peanutbutter and Jelly Limited",
+    "what": "An additional 20% stake, taking ownership to 71%",
+    "opens": "Greater control of the Get-A-Way brand",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "Accordingly, the acquisition has been completed and PBJL has become a 71% subsidiary of the Company with effect from July 27, 2026."
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "acquisition",
+    "with": "Minority holders of Heritage Novandie Foods Limited",
+    "what": "The remaining 5.6% stake, making the Livo yogurt subsidiary wholly owned",
+    "opens": "Full ownership of the Livo high-protein yogurt business",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "Accordingly, HNFL has become a wholly owned subsidiary of the Company with effect from October 16, 2026."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "acquisition",
+    "with": "Heritage Novandie Foods Limited (amalgamation)",
+    "what": "Board approved merging the yogurt subsidiary into the parent; NCLT allowed the first motion on December 2, 2026",
+    "opens": "Simplified operations for the Livo yogurt business",
+    "value_cr": null,
+    "doc": "F056",
+    "quote": "Heritage Foods Limited (BSE: 519552; NSE: HERITGFOOD) has approved the amalgamation of its wholly owned subsidiary, Heritage Novandie Foods Limited, with Heritage Foods Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw milk procurement costs keep rising (up 11% year-on-year in Q2 FY27) because of tight supply and higher feed costs, and are expected to stay high into Q3",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our average landed milk procurement cost increased 11% year-on-year to INR47.73 per liter in quarter 2, driven by sustained demand, limited improvement in milk arrivals and higher feed and fodder costs."
+   },
+   {
+    "condition": "An El Nino year with drought in parts of the South makes the coming flush season uncertain",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So entire country is preparing for facing El Nino."
+   },
+   {
+    "condition": "State cooperatives are raising consumer prices (Karnataka: INR8 per litre from November 1, after Aavin raised farm prices), giving Heritage room to raise prices",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So for us, we have sales side upside from this move because we have some sales volume in Bangalore City, it is significant enough for us."
+   },
+   {
+    "condition": "Households are switching from home-made curd to packaged curd",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And we are seeing that households previously that used to buy milk and convert part of the milk to curd, are now buying curd as well in package form, which is great news."
+   },
+   {
+    "condition": "More competition from national brands entering Heritage's core markets, which weighs on liquid milk volume",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The second reason is increasing competition."
+   }
+  ],
+  "summary": "Heritage's newness is an accelerated shift within dairy rather than a new business. The biggest pieces are its own ice cream business on a new 31-million-litre Shamirpet plant, a consumer ghee business that replaced bulk fat, and fast-growing paneer with a new automated plant. Ice cream was about ₹106 crore in FY26 and is heading for ₹170-180 crore in FY27, against a target of ₹500 crore within 6-7 years. That target is roughly 10% of today's ₹4,935 crore sales, or about 5-10% of a larger company. Ghee (~₹350 crore annualised) and paneer (~₹200 crore, growing about 30%) are each already 4-7% of sales. Smaller bets are the Get-A-Way protein ice cream acquisition (now 71% owned), the Livo yogurt business (now wholly owned and being merged in), the Nourish+ high-protein range, flavoured milk (up to ₹120 crore potential) and exports at 0.5% of revenue. Value-added products earn more than milk (8% versus 3% EBITDA in Q1 FY27) and lifted Q2 EBITDA margin back to 5.6%. Against that, ghee still loses money, new-plant depreciation is weighing on profit, and the North and Mumbai markets are loss-making. The dominant driver of earnings remains raw milk inflation, which rose 11% in Q2 FY27 and is not yet easing.",
+  "nothing_new_because": null
+ }
+}

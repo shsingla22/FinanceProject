@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## UCOBANK — UCO Bank
 
@@ -10,30 +10,28 @@
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer (MD & CEO)** | Ashwani Kumar (end of term; last day 2026-05-31) | Rajendra Kumar Saboo (interim; internal; from 2026-06-19) | effective | 2026-06-01 |
 
-- **Why Ashwani Kumar is leaving, in the filing's words:** “has ceased to be a MD & CEO upon completion of his tenure”
-- In the documents: “The additional charge has been assigned consequent upon the vacancy arising in the position of Managing Director & Chief Executive Officer of the Bank with effect from 1stJune, 2026, following completion of the term of Shri Ashwani Kumar on 31st May, 2026.” — [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · [2026-06-01 Cessation](https://nsearchives.nseindia.com/corporate/UCOBANK_01062026110236_NSEBSE01062026.pdf)
+- **Why Ashwani Kumar is leaving, in the filing's words:** “Completion of tenure”
+- In the documents: “The additional charge has been assigned consequent upon the vacancy arising in the position of Managing Director & Chief Executive Officer of the Bank with effect from 1stJune, 2026, following completion of the term of Shri Ashwani Kumar on 31st May, 2026.” — [2026-12-10 Updates](https://nsearchives.nseindia.in/corporate/UCOBANK_10122026175519_NSEBSEEXTENSIONMD10122026.pdf) · [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · +1 more
 
-*All 3 filing(s) read for the seats:* [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · [2026-06-01 Cessation](https://nsearchives.nseindia.com/corporate/UCOBANK_01062026110236_NSEBSE01062026.pdf)
+*All 4 filing(s) read for the seats:* [2026-12-10 Updates](https://nsearchives.nseindia.in/corporate/UCOBANK_10122026175519_NSEBSEEXTENSIONMD10122026.pdf) · [2026-08-25 General Updates](https://nsearchives.nseindia.com/corporate/UCOBANK_25082026195803_NSEBSEMDEXT25082026.pdf) · [2026-06-19 Appointment](https://nsearchives.nseindia.com/corporate/UCOBANK_19062026193131_MD_Appointment.pdf) · [2026-06-01 Cessation](https://nsearchives.nseindia.com/corporate/UCOBANK_01062026110236_NSEBSE01062026.pdf)
 
 ### 2. Financials — the last three years
 
-| | Mar 2023 | Mar 2024 | Mar 2025 |
+| | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Revenue (₹ cr) | 17,651 | 21,854 | 25,067 |
-| Revenue growth (%) | 17.8 | 23.8 | 14.7 |
-| Financing profit (₹ cr) | 614 | -416 | -262 |
-| Financing profit margin (%) | 3.5 | -1.9 | -1.0 |
-| PAT (₹ cr) | 1,826 | 1,672 | 2,468 |
-| PAT growth (%) | 89.2 | -8.4 | 47.6 |
-| PAT margin (%) | 10.3 | 7.7 | 9.8 |
-| EPS (₹) | 1.5 | 1.4 | 2.0 |
-| Cash from operations (₹ cr) | 2,983 | 1,002 | 1,913 |
-| Free cash flow (₹ cr) | 2,701 | 703 | 1,576 |
-| ROE (%) | 7.1 | 6.1 | 8.0 |
+| Revenue (₹ cr) | 21,854 | 25,067 | 26,281 |
+| Revenue growth (%) | 23.8 | 14.7 | 4.8 |
+| Financing profit (₹ cr) | -416 | -262 | 1,286 |
+| Financing profit margin (%) | -1.9 | -1.0 | 4.9 |
+| PAT (₹ cr) | 1,654 | 2,445 | 2,768 |
+| PAT growth (%) | -11.2 | 47.8 | 13.2 |
+| PAT margin (%) | 7.6 | 9.8 | 10.5 |
+| EPS (₹) | 1.4 | 1.9 | 2.2 |
+| Cash from operations (₹ cr) | 1,002 | 1,913 | — |
+| Free cash flow (₹ cr) | 703 | 1,576 | — |
+| ROE (%) | 6.0 | 7.9 | 8.3 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/UCOBANK.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹25.21 on 2026-05-29 (the close before) → ₹24.38 on 2026-11-26: **-3.3%**; Nifty 500 +6.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -41,13 +39,13 @@
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2023 → Mar 2025 | At the start | At the end | Change |
+| Mar 2023 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Revenue (₹ cr) | 17,651 | 25,067 | +19.2% a year over 2 years |
-| Financing profit (₹ cr) | 614 | -262 | profit to loss |
-| PAT (₹ cr) | 1,826 | 2,468 | +16.3% a year over 2 years |
-| Financing profit margin (%) | 3.5 | -1.0 | -4.5 pts |
-| ROE (%) | 7.1 | 8.0 | +0.9 pts |
+| Revenue (₹ cr) | 17,651 | 26,281 | +14.2% a year over 3 years |
+| Financing profit (₹ cr) | 614 | 1,286 | +27.9% a year over 3 years |
+| PAT (₹ cr) | 1,862 | 2,768 | +14.1% a year over 3 years |
+| Financing profit margin (%) | 3.5 | 4.9 | +1.4 pts |
+| ROE (%) | 7.2 | 8.3 | +1.1 pts |
 
 ### 4. Track record — the incoming management
 
@@ -58,18 +56,12 @@ The filing's own profile: “Shri Rajendra Kumar Saboo assumed the charge as Exe
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Executive Director | UCO Bank (UCOBANK) | 2022 | — |
-| Chief General Manager heading Strategic Management, Economic Advisory, MIS and Data Analytics | Punjab National Bank (PNB) | — | — |
+| Chief General Manager | Punjab National Bank (PNB) | — | 2022 |
 | Probationary Officer | Oriental Bank of Commerce | 1994 | — |
 
 ### 5. On the calls
 
-3 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **BSE Scrip Code:** 532505 Page | 1 FINANCIAL RESULTS – Q2 FY26 Post Earnings Call with Analysts Date 17.10.2025 Time 03:00 pm Mode Virtual (Webex) Bank’s Senior Management is represented by : 1. Mr . Ashwani Kumar, Managing Director & CEO 2. Mr . Rajendra Kumar Saboo, Executive Director 3. Mr . Vijay N Kamble, Executive Director
+2 passage(s) from 2 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Jan 2026 — about the seat
 

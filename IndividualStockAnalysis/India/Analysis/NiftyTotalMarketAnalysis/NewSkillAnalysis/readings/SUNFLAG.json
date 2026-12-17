@@ -1,0 +1,411 @@
+{
+ "symbol": "SUNFLAG",
+ "stamp": "284849c2f5ee7d38a6ff962adeeb6843",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:25:55",
+ "usage": {
+  "input": 89709,
+  "output": 11351,
+  "seconds": 90
+ },
+ "cost_usd": 0.5858559999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4144.0,
+   "sales_prev_ttm_cr": 3771.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1122.0,
+   "sales_growth_latest_quarter": 0.1531346351490237,
+   "opm_pct": 11.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 684
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Sunflag Iron And Steel Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441877",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Appointment — Appointment of Mr Dev Dyuti Sen as Chief Executive Officer of the company w.e.f. November 14, 2025.",
+    "doc_id": "106446374",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533855",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Sunflag Iron And Steel Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533875",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106624590",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Sunflag Iron And Steel Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647492",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736762",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Sunflag Iron And Steel Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736792",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Cessation — Cessation of Mr Anand Sadashiv Kapre as Independent Director of the company w.e.f. September 20, 2026.",
+    "doc_id": "106785783",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Sunflag Iron And Steel Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859110",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sunflag Iron and Steel runs one integrated special-steel plant at Warthi, Bhandara (Maharashtra). It makes alloy, spring, ball-bearing, valve and stainless steel in flat bars, round bars, bright bars and wire rods, and its main customers are in automotive, general engineering, railways, defence and construction. By product, long products were 78.2% of turnover in FY2025-26, pig iron 16.3% and sponge iron 5.5%. Exports were 2.91% of turnover. Standalone turnover for FY2025-26 was about ₹3,939 crore, and sales for the last four quarters to September 2026 were ₹4,144 crore.",
+  "new": [
+   {
+    "name": "Super alloys and aerospace / defence / nuclear special steels",
+    "kind": "business_line",
+    "what": "The company has a super alloy facility using Vacuum Induction Melting, Vacuum Arc Remelting and Electro Slag Refining. It makes high-performance grades for aircraft, defence, space, nuclear and power-plant uses. It has vendor approvals from VSSC, LPSC, HAL, BrahMos, DRDO and NPCIL, among others. The facility can now make plates and rings as well as bars and billets, and in FY26 it developed grades including Inconel 625 and AMS 6509. This matters because management says these sectors carry superior margins and reduce the company's dependence on automotive.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not dated in the documents. Plates and rings capability and new solution-annealing and electric-annealing furnaces for super alloys are described as current or ongoing in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expanding its presence in high-value sectors such as Aerospace, Defence, Nuclear Power, Thermal Power Boilers and Super Alloys",
+     "market": null
+    },
+    "numbers_note": "No revenue, volume or capex figure is given for this business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for super alloys or strategic-sector sales, so its size against roughly ₹4,144 crore of sales cannot be judged.",
+    "earnings_effect": "Management says these sectors 'offer superior margins and significant growth opportunities'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the Company is also expanding its presence in high-value sectors such as Aerospace, Defence, Nuclear Power, Thermal Power Boilers and Super Alloys, which offer superior margins and significant growth opportunities."
+     },
+     {
+      "doc": "R1",
+      "quote": "In addition to bars and billets, the facility is now capable of manufacturing plates and rings in special steel grades, further expanding its product portfolio for strategic industries."
+     },
+     {
+      "doc": "R1",
+      "quote": "has strengthened its technical capabilities and earned vendor approvals from leading organizations including VSSC, LPSC, HAL, BrahMos, DRDO, DRDL, NPCIL, Solar Industries, Paras Defence, HYT Innovatives, Adani Defence, and global OEMs."
+     }
+    ],
+    "watch": "Vendor approvals do not show volumes, and no revenue is disclosed, so it is unproven whether this becomes more than a niche next to the auto-led core."
+   },
+   {
+    "name": "New coal blocks: Tambia South (commercial mining) and Bhivkund",
+    "kind": "business_line",
+    "what": "Sunflag was declared the successful bidder for the Tambia South coal block in Madhya Pradesh in a commercial-mining auction and signed the CMDPA in May 2026. Separately, it executed the mining lease for the 802-hectare Bhivkund coal block in Maharashtra on 21 April 2026, with environmental clearance and consent to operate in hand. Its existing captive Belgaon coal mine has only about 3.5 million tonnes extractable left and is in de-pillaring, and its output fell from 1,17,820 MT to 1,03,860 MT in FY26. The new blocks therefore matter for keeping its own coal supply.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Bhivkund mining lease executed 21.04.2026. Tambia South successful-bidder declaration in May 2026 (the annual report says 07.05.2026, while the exchange filing cites a communication dated 14 May 2026). CMDPA signed 15.05.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No reserves, output target or capex are given for Tambia South or Bhivkund. Belgaon figures are from the production table and mines status table.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no production plan, reserves or capex for the new blocks. Tambia South is a commercial block, but no plan to sell coal externally is stated, so no sales contribution can be sized.",
+    "earnings_effect": "Management says self-dependency in raw materials 'will help in reduction in the cost of production and enhancing the profitability'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "for allocation of Tambia South Coal Block (Commercial Mining) in the State of Madhya Pradesh"
+     },
+     {
+      "doc": "R1",
+      "quote": "EC and CTO has been obtained and the Mining Lease executed on 21.04.2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "Underground Coal mine having estimated reserves of 8.152 million tons (MT) with extractable balance of about 3.5 MT."
+     }
+    ],
+    "watch": "Bhivkund still needs the gram panchayat NOC, land conversion and other clearances, and Tambia South is at an early compliance stage, so timing and output are unproven."
+   },
+   {
+    "name": "Iron ore blocks: Surjagad 6 and Bajna",
+    "kind": "business_line",
+    "what": "Sunflag holds a composite licence, executed 5 May 2025, for the 658-hectare Surjagad 6 iron ore block in Gadchiroli, where exploration began on 29 May 2026. It also holds the Bajna iron ore block in Madhya Pradesh, which has forest-rights clearance and was expecting environmental and Stage I forest clearances around the end of September 2026. Older iron ore and manganese leases remain stuck in court. Captive iron ore would cut the cost of a key input for its sponge iron and blast furnace operations.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Surjagad 6 composite licence executed 05.05.2025, with exploration from 29.05.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are cost-side raw material sources with no stated reserves, output or timeline to production, so they cannot be sized against sales.",
+    "earnings_effect": "Management presents raw-material self-sufficiency as lowering cost of production. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Composite License was executed on 05.05.2025."
+     },
+     {
+      "doc": "R1",
+      "quote": "the Company continues to evaluate opportunities for securing strategic raw material resources, including coal and iron ore mines, to strengthen supply security and improve long-term cost competitiveness."
+     },
+     {
+      "doc": "R1",
+      "quote": "EC and Stage I clearances are likely to be in place during the end of Sep-2026."
+     }
+    ],
+    "watch": "Surjagad 6 is only at exploration and Bajna awaits clearances, and the company's other iron ore and manganese leases have been stuck in litigation for years."
+   },
+   {
+    "name": "Surajpura phosphorite block",
+    "kind": "business_line",
+    "what": "The company received a Letter of Intent for the Surajpura phosphorite block (composite licence) in Chhatarpur, Madhya Pradesh, on 13 February 2026. It has obtained forest permissions and completed the survey fieldwork, and the report is in progress. Phosphorite is a mineral outside the company's steel raw materials.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LOI granted 13.02.2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an LOI and survey work are disclosed, with no reserves, plan or revenue, so it cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Letter of Intent (LOI) was granted by the Director, Mineral Resources Department, Bhopal, on 13.02.2026."
+     }
+    ],
+    "watch": "The documents give no stated purpose or plan for this block, and it is at survey stage only."
+   },
+   {
+    "name": "Exports",
+    "kind": "geography",
+    "what": "The company calls itself 'embarking on an export thrust' and supplies customers in South East Asia, the Americas, South Africa, the EU, Japan, Taiwan, Australia, Switzerland, the UK and Ireland. Export earnings more than doubled, to ₹114 crore in FY2025-26 from ₹48.6 crore. Exports are still small at 2.91% of turnover.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated. The export push is described in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": 114.03,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 2.91,
+     "growth_pct": 134.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Foreign exchange earnings from export of goods: ₹11,403 lakh in FY26 against ₹4,855 lakh in FY25 (standalone), converted at lakh ÷ 100.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Exports were ₹114 crore, or 2.91% of turnover, in FY26. Even if fast growth continues, the documents give no target that would take them clearly past 5% of about ₹4,144 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Contribution of Export is 2.91 % of total turnover of the Entity."
+     },
+     {
+      "doc": "R1",
+      "quote": "is also embarking on an export thrust and is regularly supplying to various customers in South East Asia, North and South American Countries, South Africa, European Union, Japan, Taiwan, Australia, Switzerland, UK and Ireland."
+     }
+    ],
+    "watch": "Growth starts from a small base, and the company itself flags rising trade protectionism abroad."
+   },
+   {
+    "name": "Tool and die steels and new import-substitution grades",
+    "kind": "product",
+    "what": "In FY26 the company developed a new market for tool and die steel used in aluminium and copper extrusion, seamless tube and forging. It also developed large-size tool and die steels, large ingot-route blocks for forging, a high-temperature valve steel and new bearing grades, as part of import substitution. It is installing forging-plant and bright-bar equipment, a third vacuum degasser and other ongoing projects to support these products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total R&D spend was only ₹1.04 crore in FY26 (₹104.13 lakh). No revenue or capex is given for these grades or projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, volumes or capacity are stated for these grades, so their share of sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "New market developed for Tool & Die Steel for Aluminum and copper extrusion, seamless tube, press forging and hammer forging."
+     },
+     {
+      "doc": "R1",
+      "quote": "is actively involved in import substitution of special steel under the Atmanirbhar scheme of Ministry of Steel, Government of India."
+     }
+    ],
+    "watch": "These look like extensions of the existing special-steel range, and there is no evidence yet that they move the sales mix."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Sunsure Energy Private Limited / Sunsure Solarpark Thirty Seven Private Limited",
+    "what": "A share subscription and shareholders' agreement under which Sunflag holds a 36.27% stake in the power producer, under the captive consumption framework.",
+    "opens": "Captive supply of solar power from an 11 MW AC / 16.5 MWp DC plant in Dhule, Maharashtra, to cut energy cost and emissions.",
+    "value_cr": 1.44,
+    "doc": "R1",
+    "quote": "Sunflag executed a Share Subscription and Shareholders' Agreement with Sunsure Energy Private Limited (Promoter of Power Producer Company) and Sunsure Solarpark Thirty Seven Private Limited (Power Producer Company)"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "3S Applied Technologies Limited (JV Ramesh Sunwire Private Limited)",
+    "what": "An additional rights-issue investment in an existing 49% JV, formed in 2016, that makes alloy steel wire for the auto sector. The JV bought ₹32.70 crore of wire rods from Sunflag in FY26.",
+    "opens": "Not a new opening. It is more capital for an existing downstream wire JV that is a captive buyer of the company's wire rods.",
+    "value_cr": 3.43,
+    "doc": "R1",
+    "quote": "During the period under review, Sunflag has invested INR 3,43,00,000 in the capital of the said JV Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising steel imports from China, South Korea and Japan are pressuring prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The domestic steel industry, however, witnessed increased imports, particularly from China, South Korea and Japan, resulting in pricing pressure in certain product categories."
+   },
+   {
+    "condition": "Government spending on infrastructure, railways and defence is driving domestic steel demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During the year, demand for steel was primarily driven by sustained Government expenditure on infrastructure, railways, roads, urban development, housing, renewable energy, defence manufacturing and capital goods."
+   },
+   {
+    "condition": "Growth in automotive, the company's main end market, has moderated temporarily.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While the automotive industry is expected to sustain demand over the medium term, there has been a temporary moderation in growth."
+   },
+   {
+    "condition": "The shift to electric vehicles needs fewer conventional steel-intensive components.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "EVs, by design, require fewer conventional steel-intensive components, potentially affecting demand patterns for traditional grades of steel."
+   },
+   {
+    "condition": "The new Labour Codes caused a one-time exceptional charge of ₹8.70 crore in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The exceptional items are pertaining to impact arising out of Government of India's notification of four Labour Codes on November 21, 2025."
+   }
+  ],
+  "summary": "Sunflag is an established, auto-led special-steel maker, and most of what is new extends that business rather than creating a separate one. The most important strategic thread is moving into aerospace, defence, nuclear and super-alloy steels. This is backed by vacuum-melting facilities, new plate and ring capability and vendor approvals from HAL, DRDO, VSSC and NPCIL, but no revenue is disclosed, so its size against roughly ₹4,144 crore of sales is unknown. The second thread is raw-material security: a commercial coal block (Tambia South) won in May 2026, the Bhivkund coal mining lease signed in April 2026, iron ore blocks at the exploration and clearance stage, and a new phosphorite LOI. These matter because the existing Belgaon coal mine is nearing depletion, but they are cost levers rather than sales, and none is producing yet. Exports more than doubled to about ₹114 crore, though they remain under 3% of turnover. Management says the strategic sectors carry superior margins and captive mining should lower costs, but neither claim is quantified. Execution on mine clearances and actual volumes in the strategic sectors is still unproven. There were no large orders or order book to report.",
+  "nothing_new_because": null
+ }
+}

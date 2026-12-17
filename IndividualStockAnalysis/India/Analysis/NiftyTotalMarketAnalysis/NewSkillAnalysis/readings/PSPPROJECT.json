@@ -1,0 +1,506 @@
+{
+ "symbol": "PSPPROJECT",
+ "stamp": "be551288852a73443e5e188ef75d59c4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:54",
+ "usage": {
+  "input": 94113,
+  "output": 11538,
+  "seconds": 94
+ },
+ "cost_usd": 0.607212,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3894.0,
+   "sales_prev_ttm_cr": 2524.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1113.0,
+   "sales_growth_latest_quarter": 0.5832147937411096,
+   "opm_pct": 6.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 994
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852045",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726063",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611340",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520937",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839536",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106459114",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106472243",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106473039",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company- Arbitration Award",
+    "doc_id": "106494952",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates-Disclosure under Regulation 30 of the SEBI (Listing Obligations andDisclosure Requirements) Regulations, 2015 ( SEBI ListingRegulations ) ESG Rating",
+    "doc_id": "106508071",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — PSP Projects Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512765",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106512769",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106541739",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — PSP Projects Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605555",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating'.",
+    "doc_id": "106694592",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — PSP Projects Limited has submitted to the Exchange, the outcome of board meeting along with financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717014",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Cessation — Cessation of Mr. Shashikant Sharma as Other of the company w.e.f. September 15, 2026.",
+    "doc_id": "106781597",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106781633",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106781636",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — PSP Projects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839515",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106872927",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Shifting of Corporate Office of Registrar and Transfer Agent (RTA) of the Company",
+    "doc_id": "106872942",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PSP Projects is a building-construction EPC contractor based in Ahmedabad. It builds industrial, residential, institutional and government buildings and offers design, MEP, interior and precast services, mainly in Gujarat (about 70% of the order book) and Maharashtra (about 25%). At 30 June 2026 the order book was 39% industrial, 37% residential, 23% government and about 1% institutional. Since Adani Infra joined the promoter group, Adani Group projects make up about 72% of the ₹12,872 crore order book and, by the CFO's rough estimate, about 45% of Q1 FY27 revenue. Sales for the four quarters to September 2026 were ₹3,894 crore, up from ₹2,524 crore a year earlier.",
+  "new": [
+   {
+    "name": "Adani Group as promoter and captive anchor customer on a cost-plus model",
+    "kind": "customer_class",
+    "what": "Adani Infra bought a 34.41% stake and joined the promoter group, and the Adani Group has since become PSP's dominant client. Adani's orders are cost-plus, with material costs passed through, interest-free mobilisation advances and fast bill payment. FY26 order inflow reached a record ₹10,925 crore, of which 85% came from Adani, and group projects are now about 72% of the order book. This one relationship is what is driving the current jump in revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Agreement in November 2024; group orders ramped up through FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 45,
+     "growth_pct": null,
+     "order_book_cr": 9229,
+     "order_value_cr": 10925,
+     "capex_cr": null,
+     "target": "Order inflow of 'INR5,000 crores plus' for FY27; order book to be kept at about 25% non-Adani and 70%-75% Adani",
+     "market": null
+    },
+    "numbers_note": "The 45% revenue share is the CFO's approximate figure for Q1 FY27 only; management said it has no separate Adani revenue split for Q2. ₹10,925 crore is total FY26 inflow, 85% of it from Adani.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Group projects are 72% of the ₹12,872 crore order book (₹9,229 crore), and management says the book will be executed in 2.5 to 3 years. That points to group work being well over a quarter of sales.",
+    "earnings_effect": "Lower margin than PSP's own projects. Management puts Adani work at about 6%-7% EBITDA under the cost-plus formula, against 8%-9% on non-group projects, so it caps the blended margin near 7%. Interest-free advances and quick payment improve working capital and cut finance cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Of the total order book within group projects account for approximately 72% (INR9,229) crores, while external projects contribute the remaining 28%."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we talk about projects which are with PSP, we always have been doing at a range of 8% to 9%. So at EBITDA level, you can consider cost-plus formula works at 7% at EBITDA."
+     },
+     {
+      "doc": "T1",
+      "quote": "with approximately 75% of our bills cleared within 7 to 10 days and the remaining 25% generally cleared within the following month."
+     }
+    ],
+    "watch": "The company depends heavily on one group at a structurally lower margin, and management has already trimmed its margin talk from 7%-8% (April and July 2026) to about 7%."
+   },
+   {
+    "name": "Mumbai entry through Dharavi rehabilitation housing",
+    "kind": "geography",
+    "what": "PSP is building two large Dharavi rehabilitation projects in Mumbai for the Adani Group: Mahim (about ₹1,300 crore) and Matunga (₹2,026 crore, its largest single order ever). Together they are about ₹3,000 crore of the order book and roughly 30,000 houses. Maharashtra has risen from 14% of the order book in December 2025 to about 25%. Both projects are still at the foundation and basement stage.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Mahim was in the order book by December 2025; Matunga was received in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 3000,
+     "order_value_cr": 2026,
+     "capex_cr": null,
+     "target": "Management says a third Dharavi project 'can be' taken up once these two are stable",
+     "market": "Total Dharavi redevelopment of 2 lakh houses over about 5-6 years, of which PSP is building about 30,000-32,000"
+    },
+    "numbers_note": "₹2,026 crore is the Matunga order. ₹1,300 crore for Mahim was stated in the January 2026 call. ₹3,000 crore is the combined Dharavi order book stated in July 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹3,000 crore executed over roughly 2.5 to 3 years is about ₹1,000-1,200 crore a year. That is near 25%-30% of the latest ₹3,894 crore of sales and lower against a sales base growing about 25% a year.",
+    "earnings_effect": "Not stated separately. These are Adani cost-plus projects, which management says work out at about 7% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So 3,000 means 30,000 houses we are presently building. The total is 2 lakh houses."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Mahim, the first two blocks foundation, the raft foundation has been done, and we are now in the first basement floor work. And in Matunga, the piling work is on."
+     },
+     {
+      "doc": "T1",
+      "quote": "Around 70% of the projects are within Gujarat only, around 25% is within Maharashtra."
+     }
+    ],
+    "watch": "Mumbai foundation work has been slow because of sheet piling, excavation limits and approvals, and further Dharavi awards are not committed."
+   },
+   {
+    "name": "Airport building works for the Adani Group",
+    "kind": "business_line",
+    "what": "PSP is building the city-side development and works inside the Ahmedabad (SVPI) airport, and has started an office building at Mumbai airport T1, all for Adani. Management says any city-side development at these airports could come to PSP.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The company dates its airport entry to 2022-23; the SVPI order was won in FY26 and the Mumbai T1 office in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No values are disclosed for the airport orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order values or revenue for the airport work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are doing some of the projects inside the airport, and we are doing CSD, city side development."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also working for the airport in Mumbai, as in Mumbai International Airport Limited office."
+     }
+    ],
+    "watch": "Further airport work depends on Adani's own plans, and management says PSP is not presently involved in the Mumbai T1 expansion itself."
+   },
+   {
+    "name": "Precast facility running at full capacity, with expansion mentioned",
+    "kind": "capacity",
+    "what": "PSP has had a precast concrete plant since December 2021. It is now running at full capacity, mostly for PSP's own and Adani projects, and it let the company finish the RCC structure of Project Ninety (3 basements, ground floor and 18 upper floors) in 121 days. The CEO said capacity is being enhanced, but the Chairman said no big capex is planned, only ₹5-10 crore of machines and moulds, because the sheds for doubling capacity already exist.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Plant commissioned December 2021; Project Ninety completed in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "per year (stated as about ₹150-200 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": "Maximum revenue of 'INR250 crores' a year from the plant",
+     "market": null
+    },
+    "numbers_note": "Revenue is management's rough annual figure; precast revenue is not reported separately. Capex is the upper end of the ₹5-10 crore stated in T1; in April 2026 management cited ₹15-20 crore for a 1.5x expansion.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated maximum of ₹250 crore a year is about 6% of the latest ₹3,894 crore of sales. If sales keep growing about 25% a year, that falls to roughly 3%.",
+    "earnings_effect": "Management says the benefit so far is faster execution and revenue recognition rather than an immediate margin gain. Shorter timelines could support better pricing with outside clients in future.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Given the demand visible across building and infrastructure projects, we are progressing with capacity enhancement at our precast facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is the key benefit we are currently seeing with Adani, rather than any immediate improvement in margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, presently we are operating at full potential."
+     }
+    ],
+    "watch": "Management gives conflicting signals on expansion, and precast is mainly a captive execution tool rather than a separate source of revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-30",
+    "what": "Record FY26 order inflow, 85% of it from the Adani Group",
+    "customer": "Adani Group (85%) and others",
+    "value_cr": 10925,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Highest ever order inflow during FY26 were INR10,925 crores with 85% order from Adani Group."
+   },
+   {
+    "date": null,
+    "what": "Matunga rehabilitation building in Mumbai (Dharavi redevelopment), the company's largest single order",
+    "customer": "Adani Group",
+    "value_cr": 2026,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Largest Single Order received of Rs. 2,026 Cr for Matunga Rehab Building"
+   },
+   {
+    "date": null,
+    "what": "Mahim rehabilitation project, part of Dharavi redevelopment in Mumbai",
+    "customer": "Adani Group",
+    "value_cr": 1300,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Mahim, we have already said Mahim is part of Dharavi project."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Ambaji Mata Temple corridor development, where PSP was lowest bidder; the order later entered the order book (₹931 crore outstanding at September 2026)",
+    "customer": "Government (Shree Ambaji Mata Temple)",
+    "value_cr": 965,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "the company has emerged as the lowest bidder for Ambaji Corridor Development Project valued at INR965 crores."
+   },
+   {
+    "date": "2026-01-30",
+    "what": "Q3 FY26 order inflow, which management said was 100% from the Adani Group",
+    "customer": "Adani Group",
+    "value_cr": 957,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Company order inflow during Q3 FY '26 amounted to INR957 crores"
+   },
+   {
+    "date": "2026-11-02",
+    "what": "H1 FY27 order inflow (₹675 crore in Q2), covering healthcare, airport infrastructure, office building, refurbishment and accommodation for Adani",
+    "customer": "Adani Group",
+    "value_cr": 1305,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During H1FY27, we secured order inflow of approximately INR1,305 crores, including INR675 crores during the second quarter."
+   },
+   {
+    "date": "2026-07-30",
+    "what": "Q1 FY27 order inflow, including the Adani healthcare project in Mumbai and the T1 Mumbai airport office",
+    "customer": "Adani Group (93%)",
+    "value_cr": 630,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "receiving order inflows of INR630 crores, with 93% order from Adani Group."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "Development work at SVPI Airport, Ahmedabad",
+    "customer": "Adani Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "development work at SVPI Airport Ahmedabad,"
+   }
+  ],
+  "order_book": {
+   "value_cr": 12872,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, outstanding order book stood at INR12,872 crores, 30% year-on-year growth, providing a healthy multiyear revenue visibility."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Adani Infra (India) Limited",
+    "what": "Adani Infra bought a 34.41% stake through a share purchase agreement and open offer and became part of the promoter group.",
+    "opens": "Access to Adani Group construction work, including Dharavi rehabilitation, airports, healthcare and Mundra housing, with first right of refusal, cost-plus terms and interest-free advances.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Adani Infra acquired a 34.41% stake in PSP Projects through the Open Offer and Share Purchase Agreement (SPA) and joined the promoter group"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Labour and execution resources are more available, lifting execution to record quarterly revenue",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This performance was supported by healthy execution across our project portfolio and improved availability of labor and other execution resources."
+   },
+   {
+    "condition": "Commonwealth Games tenders in Ahmedabad have started to be issued",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The first tender has just been announced, so we will be participating on all those projects which are coming from Commonwealth as well."
+   },
+   {
+    "condition": "War-related rises in material prices such as aluminium and copper hit fixed-price non-Adani projects; Adani work is pass-through",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So that was a little bit impact on SMC and RVNL, but I don't see much impact of cement and steel price going up, impacts to concern PSP as a whole."
+   },
+   {
+    "condition": "The new labour code caused a one-time increase of about ₹8 crore in employee cost in Q3 FY26",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "mainly due to increase in provision for gratuity and leave encashments as a result of application of new labour code notified in November 2025."
+   },
+   {
+    "condition": "Wider adoption of precast and modular construction",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "growing adoption of technology-led construction solutions such as precast and modular construction which improves productivity and margins over the medium term."
+   }
+  ],
+  "summary": "The genuinely new element at PSP Projects is its absorption into the Adani Group. Adani Infra holds 34.41% and is a promoter, and Adani work now makes up about 72% (₹9,229 crore) of the ₹12,872 crore order book, after a record ₹10,925 crore of orders in FY26. Through Adani, PSP has entered Mumbai with two Dharavi rehabilitation projects worth about ₹3,000 crore, including its largest-ever ₹2,026 crore Matunga order, and is doing airport city-side and office work. These orders are why sales grew from ₹2,524 crore to ₹3,894 crore over the past year, and Adani work could stay well over a quarter of sales. The trade-off is margin: management says the cost-plus Adani work earns about 6%-7% EBITDA against 8%-9% on its own projects. Its margin talk has slipped from 7%-8% for FY27 (April and July calls) to about 7% (November call), with 7.5%-8% only an internal aim. The November call is also inconsistent on FY27 revenue guidance: it cites 25%, then 30%-35%, with an internal target above ₹4,000 crore, versus ₹4,500 crore said earlier. The precast plant is not new, is captive and is capped at about ₹250 crore of revenue a year. Still unproven are the Dharavi projects' progress past their slow foundation stage and whether margins actually rise as projects move into finishing.",
+  "nothing_new_because": null
+ }
+}

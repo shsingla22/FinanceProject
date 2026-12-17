@@ -153,6 +153,8 @@ From the documents:
 - *call of 26 May 2026* — “Okay so Bajaj Finance is not because of any other reason, but I would say they have been, on their own invested in a company which is a competitor to us so that was a strategic reason with which this decision was taken.”
 - *call of 26 May 2026* — “And, additionally, there were a few orders, at least couple of them which got postponed from Middle East because of the war situation.”
 
+**Across the industry** (Software Products): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -183,11 +185,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 40 | 1 × 32 + 0.3 × 19 + 0.15 × 18 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **76** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **81** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **11** | 30% of the rating |
-| **Rating** | **45 — C** |  |
+| **Rating** | **48 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

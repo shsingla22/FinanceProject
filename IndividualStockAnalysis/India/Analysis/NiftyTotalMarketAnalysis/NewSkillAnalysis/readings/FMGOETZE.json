@@ -1,0 +1,369 @@
+{
+ "symbol": "FMGOETZE",
+ "stamp": "ab1b2a5d1cdb3a759e6ab0d2ec689fac",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:00",
+ "usage": {
+  "input": 91117,
+  "output": 6061,
+  "seconds": 49
+ },
+ "cost_usd": 0.485688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2074.0,
+   "sales_prev_ttm_cr": 1866.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 563.0,
+   "sales_growth_latest_quarter": 0.1489795918367347,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1063
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Schedule III ( Listing Obligations ), please be informed that the unaudited financial results of the Company for the Quarter/Half-year ended 30th September, 2025 have been approved by the Board of Directors in its meeting held today i.e., Tuesday, 11th November, 2025. A copy of the resu",
+    "doc_id": "106438139",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Resignation — Resignation of Mr Vishal Khairari as Non- Executive Director of the company w.e.f. December 29, 2025.",
+    "doc_id": "106481701",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Appointment — Appointment of Mr. Varun Dua as Non- Executive Director of the company w.e.f. January 12, 2026.",
+    "doc_id": "106491179",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Federal-Mogul Goetze (India) Limited. has informed the Exchange pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Schedule III ( Listing Obligations ), please be informed that the unaudited financial results of the Company for the Quarter ended 31st December, 2025 have been approved by the Board of Directors in its meeting held today i",
+    "doc_id": "106528935",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Federal-Mogul Goetze (India) Limited. has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528953",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Federal-Mogul Goetze (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640514",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719987",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of as Executive Director of the company w.e.f. July 31, 2026.",
+    "doc_id": "106720020",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of as Company Secretary of the company w.e.f. July 31, 2026.",
+    "doc_id": "106720021",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Federal-Mogul Goetze (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739794",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Business Responsibility and Sustainability Report",
+    "doc_id": "106767251",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106812972",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Appointment — Appointment of Mr. Sachin Duggal as Additional Director (Non- Executive Director) of the company w.e.f. October 09, 2026.",
+    "doc_id": "106812994",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation — Resignation of Mr. Jason Wesley Johnson as Non- Executive Director of the company w.e.f. closing of business hours on October 09, 2026.",
+    "doc_id": "106813006",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106813007",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106814431",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Federal-Mogul Goetze (India) Limited. has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857636",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Federal-Mogul Goetze (India) is part of the US-based Tenneco Group. It makes pistons, piston rings, pins, sintered components such as valve seats and guides, and cylinder liners for engines. It sells to Indian vehicle makers (two- and three-wheelers, cars, SUVs, tractors, light and heavy commercial vehicles), to industrial users (stationary engines, locomotives), to the aftermarket through distributors, and to export customers. It reports a single segment, automotive components. In FY2025-26 standalone finished-goods sales were ₹1,715 crore in India and ₹157 crore abroad, and exports were 8.4% of turnover. Consolidated sales were ₹1,958 crore, which includes a 51%-owned subsidiary, Federal-Mogul TPR (India), with turnover of ₹116 crore.",
+  "new": [
+   {
+    "name": "Engine valves and valvetrain manufacturing in India",
+    "kind": "product",
+    "what": "The company is adding engine valves to its product range, using Tenneco's global valve and valvetrain designs, and is setting up a valve manufacturing facility in India. It says it has letters of intent from some of its established customers. Today it already makes valve seats and guides, so this extends its reach into the cylinder head.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed in the FY2025-26 annual report (filed September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no capex, capacity, revenue target or value for the letters of intent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or order value is stated to set against trailing sales of ₹2,074 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Leveraging this, the Company is expanding its product range and setting up a manufacturing facility for valves in India."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company has already secured letters of intent for the product from some of its established customers."
+     }
+    ],
+    "watch": "Letters of intent are not firm orders, and no timeline, investment size or revenue expectation has been disclosed."
+   },
+   {
+    "name": "Capacity addition at all three plants (October 2026)",
+    "kind": "capacity",
+    "what": "On 9 October 2026 the board approved capacity additions at the Patiala, Bengaluru and Bhiwadi plants. The figures were in an annexure that is not included in the text provided. The filing does not say whether this capacity is for existing products or for the new valve line.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "2026-10-09",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex and capacity details were in 'Annexure – A' of F015, which is cut off in the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment amount, capacity figure or revenue potential is visible in the provided text.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "approved the proposal for capacity addition in the locations vis-à-vis Bahadurgarh - Patiala (Punjab), Yelahanka - Bengaluru (Karnataka) and Bhiwadi (Rajasthan)."
+     }
+    ],
+    "watch": "The size, products and timing of the expansion cannot be judged without the annexure."
+   },
+   {
+    "name": "Ethanol and flex-fuel engine components",
+    "kind": "technology",
+    "what": "The company has developed components for ethanol and flex-fuel engines, including PVD-coated rings compatible with E20 and higher blends and new sintered materials. It says these are validated and now in mass production. They are versions of its existing products, adapted to a fuel-blending shift in the industry.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Reported in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for flex-fuel parts.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Components specifically engineered for ethanol and flex-fuel applications, successfully validated through all performance and durability testing phases and now in mass production"
+     }
+    ],
+    "watch": "These are likely to replace the company's existing parts rather than add new volume."
+   },
+   {
+    "name": "Hydrogen internal-combustion engine ring packs",
+    "kind": "technology",
+    "what": "The company has developed piston ring packs for hydrogen-fuelled combustion engines. They have passed performance validation and are going through durability testing. If this succeeds, it gives the core ring business a route into alternative-fuel engines.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No customer, order or revenue figure is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Advanced H2 ICE ring pack solutions featuring upgraded alloys, profiled steel rings, and cast-iron ring technologies have successfully completed performance validation and are progressing through durability testing"
+     }
+    ],
+    "watch": "Hydrogen combustion engines have no stated customers or volumes, and adoption is uncertain."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Clean Renewable Energy KK 1C Private Limited",
+    "what": "Minority equity investment of 27,06,730 shares at ₹27.68 per share, totalling ₹7.49 crore, approved during FY2025-26.",
+    "opens": "Not stated in the documents.",
+    "value_cr": 7.49,
+    "doc": "R1",
+    "quote": "approved investment in the Equity Shares of Clean Renewable Energy KK 1C Private"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Lower GST rates on mass-market two-wheelers, small cars, three-wheelers and some commercial vehicles from September 2025 lifted demand in the second half of FY2025-26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "A decisive inflection point emerged in September with the implementation of GST 2.0."
+   },
+   {
+    "condition": "Electric vehicles and tighter emission norms are a technology shift that the company lists among the industry's challenges.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "These include rising input costs, rapid technological transitions (such as electric vehicles and emission norms), supply chain disruptions, margin pressures, and the need for continuous investment in R&D and skill development."
+   },
+   {
+    "condition": "Tighter fuel-efficiency, emission and alternate-fuel regulation is changing engine design. The company calls this an opportunity to innovate.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The automotive industry is currently undergoing significant transformation due to major regulatory interventions, including the accelerated transition to CAFÉ III norms, Stage V emission standards, adoption of alternate fuels, increased penetration of electric vehicles, enhanced safety regulations, vehicle scrappage policies, and increasingly stringent vehicle standards."
+   },
+   {
+    "condition": "The company expects only single-digit industry growth in FY2026-27 after a high base year.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the industry is expected to witness moderate, single digit growth during FY 2026–27."
+   },
+   {
+    "condition": "Volatile prices for metals and fuel are pressuring costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, the auto sector is still grappling with fluctuating raw material prices of steel, aluminum, copper, precious metals and increasing fuel prices"
+   }
+  ],
+  "summary": "Little is truly new at Federal-Mogul Goetze. Its sales still come almost entirely from pistons, rings and sintered engine parts, and trailing sales of ₹2,074 crore grew about 11% on the prior four quarters. The most meaningful new step is a move into engine valves. The company is setting up a valve plant in India and says it holds letters of intent from existing customers, but it gives no investment, capacity or revenue figure, so its eventual size cannot be judged. In October 2026 the board approved capacity additions at all three plants, but the details were in an annexure that is not available here. On technology, flex-fuel components are in mass production and hydrogen-engine ring packs are in durability testing; both adapt the core products rather than open new revenue. No call transcripts or presentations were provided, and no order wins, order book or margin guidance for any new line are stated. The effect on earnings is therefore unknown, and the valve business is the item to watch.",
+  "nothing_new_because": null
+ }
+}

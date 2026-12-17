@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## EMBDL — Embassy Developments Ltd.
 
@@ -8,12 +8,12 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **CEO & Executive Director (outgoing); Managing Director re-designated as "Managing Director & CEO" (incoming)** | Sachin Shah (resignation; last day 2026-12-31) | Aditya Virwani (promoter family; from 2027-01-01) | announced, not yet effective | 2026-10-09 |
+| **CEO & Executive Director (successor re-designated as "Managing Director & CEO")** | Sachin Shah (resignation; last day 2026-12-31) | Aditya Virwani (promoter family; from 2027-01-01) | announced, not yet effective | 2026-10-09 |
 
-- **Why Sachin Shah is leaving, in the filing's words:** “The decision is a natural progression and part of the succession plan for EDL” Stays on as: Senior Advisor to the Chairman and the Managing Director & CEO of the Company, with effect from January 1, 2027.
-- In the documents: “Resignation of Mr. Sachin Shah from the position of “CEO & Executive Director” of the Company, with effect from the close of business hours on December 31, 2026.” — [2026-10-09 Change in Management](https://nsearchives.nseindia.com/corporate/EMBDL_09102026182830_EDL_BM_Outcome_09102026_Final.pdf) · [2026-10-09 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/EMBDL_ROID_100143_KMP_Doc.zip) · [2025-08-26 Change in Director(s)](https://nsearchives.nseindia.in/corporate/IBREL_26082025182259_EDL_Outcome_of_BM.pdf)
+- **Why Sachin Shah is leaving, in the filing's words:** “The decision is a natural progression and part of the succession plan for EDL which has been planned taking in confidence Mr. Jitendra Virwani, Chairman, and Mr. Aditya Virwani, Managing Director of EDL” Stays on as: Senior Advisor to the Chairman and the Managing Director & CEO of the Company with effect from January 1, 2027.
+- In the documents: “noted the resignation of Mr. Sachin Shah from the position of ‘CEO & Executive Director’ of the Company, with effect from the close of business hours on December 31, 2026.” — [2026-10-09 Change in Management](https://nsearchives.nseindia.com/corporate/EMBDL_09102026182830_EDL_BM_Outcome_09102026_Final.pdf) · [2026-10-09 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/EMBDL_ROID_100143_KMP_Doc.zip) · [2026-08-16 Shareholders meeting](https://nsearchives.nseindia.com/corporate/EMBDL_16082026194939_EDL_AGM_Intimation.pdf) · +1 more
 
-*All 3 filing(s) read for the seats:* [2026-10-09 Change in Management](https://nsearchives.nseindia.com/corporate/EMBDL_09102026182830_EDL_BM_Outcome_09102026_Final.pdf) · [2026-10-09 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/EMBDL_ROID_100143_KMP_Doc.zip) · [2025-08-26 Change in Director(s)](https://nsearchives.nseindia.in/corporate/IBREL_26082025182259_EDL_Outcome_of_BM.pdf)
+*All 5 filing(s) read for the seats:* [2026-10-09 Change in Management](https://nsearchives.nseindia.com/corporate/EMBDL_09102026182830_EDL_BM_Outcome_09102026_Final.pdf) · [2026-10-09 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/EMBDL_ROID_100143_KMP_Doc.zip) · [2026-08-16 Shareholders meeting](https://nsearchives.nseindia.com/corporate/EMBDL_16082026194939_EDL_AGM_Intimation.pdf) · [2025-09-04 Shareholders meeting](https://nsearchives.nseindia.in/corporate/IBREL_04092025182850_EDL_AGMIntimation.pdf) · [2025-08-26 Change in Director(s)](https://nsearchives.nseindia.in/corporate/IBREL_26082025182259_EDL_Outcome_of_BM.pdf)
 
 ### 2. Financials — the last three years
 
@@ -21,8 +21,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 414 | 2,180 | 1,732 |
 | Sales growth (%) | -29.5 | 427 | -20.6 |
-| Operating profit (₹ cr) | -425 | 293 | -474 |
-| Operating profit margin (%) | -103 | 13.4 | -27.4 |
+| Operating profit (₹ cr) | -425 | 293 | -473 |
+| Operating profit margin (%) | -103 | 13.4 | -27.3 |
 | PAT (₹ cr) | -1,038 | 194 | -872 |
 | PAT growth (%) | -70.7 | 119 | -550 |
 | PAT margin (%) | -251 | 8.9 | -50.3 |
@@ -31,42 +31,38 @@
 | Free cash flow (₹ cr) | -100 | 1,407 | 44.0 |
 | ROCE (%) | -11.0 | 4.0 | -2.0 |
 | ROE (%) | -44.6 | 2.1 | -8.8 |
-| Borrowings (₹ cr) | 732 | 4,594 | 5,322 |
+| Borrowings (₹ cr) | 732 | 4,607 | 5,322 |
 | Debt / equity (x) | 0.3 | 0.5 | 0.5 |
 | Working-capital days | 2,407 | 935 | 1,526 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/EMBDL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹63.04 on 2026-08-07 (the close before) → ₹49.74 on 2026-11-26: **-21.1%**; Nifty 500 +1.6% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Sachin Shah** — CEO & Executive Director (outgoing); Managing Director re-designated as "Managing Director & CEO" (incoming), in the seat since FY2023 per the filing.
+**Sachin Shah** — CEO & Executive Director (successor re-designated as "Managing Director & CEO"), in the seat since FY2025 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2022 → Mar 2026 | At the start | At the end | Change |
+| Mar 2024 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 1,445 | 1,732 | +4.6% a year over 4 years |
-| Operating profit (₹ cr) | -1.0 | -474 | — |
-| PAT (₹ cr) | -137 | -872 | — |
-| Operating profit margin (%) | -0.1 | -27.4 | -27.3 pts |
-| ROCE (%) | 2.0 | -2.0 | -4.0 pts |
-| ROE (%) | -4.0 | -8.8 | -4.8 pts |
-| Borrowings (₹ cr) | 1,329 | 5,322 | +3,993 |
+| Sales (₹ cr) | 414 | 1,732 | +104.5% a year over 2 years |
+| Operating profit (₹ cr) | -425 | -473 | — |
+| PAT (₹ cr) | -1,038 | -872 | — |
+| Operating profit margin (%) | -103 | -27.3 | +75.4 pts |
+| ROCE (%) | -11.0 | -2.0 | +9.0 pts |
+| ROE (%) | -44.6 | -8.8 | +35.8 pts |
+| Borrowings (₹ cr) | 732 | 5,322 | +4,590 |
 
 ### 4. Track record — the incoming management
 
-**Aditya Virwani** — CEO & Executive Director (outgoing); Managing Director re-designated as "Managing Director & CEO" (incoming). from: promoter family.
+**Aditya Virwani** — CEO & Executive Director (successor re-designated as "Managing Director & CEO"). from: promoter family.
 
 The filing's own profile: “Mr. Aditya Virwani is the Managing Director of Embassy Group and of the Company, and serves on the board of the manager of Embassy Office Parks REIT. Formerly the Group’s Chief Operating Officer, he has been instrumental in steering Embassy’s evolution from a privately held real estate developer into an institutional-grade platform with a diverse portfolio spanning commercial, residential, hospitality and other asset classes. He played a key role in the successful launch of Embassy Office Parks REIT, India’s first listed REIT, marking a historic milestone in the country’s real estate sector.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Managing Director | Embassy Developments Limited (EMBDL) | — | — |
-| Managing Director | Embassy Group | — | — |
 | Chief Operating Officer | Embassy Group | — | — |
-| Board member | Manager of Embassy Office Parks REIT | — | — |
+| Managing Director | Embassy Developments Limited (EMBDL) | — | 2026 |
 
 ### 5. On the calls
 

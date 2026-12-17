@@ -1,0 +1,521 @@
+{
+ "symbol": "DHOOTTRANS",
+ "stamp": "580b7a384e206dda0eef6e09ce3fe411",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:59:08",
+ "usage": {
+  "input": 60500,
+  "output": 13330,
+  "seconds": 107
+ },
+ "cost_usd": 0.5085999999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5687.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1827.0,
+   "sales_growth_latest_quarter": 0.6068601583113455,
+   "opm_pct": 14.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 271
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854356",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106777499",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843966",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-04",
+    "title": "Investor presentation",
+    "doc_id": "106769719",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — ''.",
+    "doc_id": "106760585",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — ''.",
+    "doc_id": "106760866",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting",
+    "doc_id": "106769708",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"Dhoot Transmission Limited announces its results for Q1 FY27\".",
+    "doc_id": "106769732",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779778",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'In-principle approval for listing of 20,59,779 equity sharesproposed to be allotted under DTPL - Employee Stock Option Scheme 2025'.",
+    "doc_id": "106832489",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106838424",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Dhoot Transmission Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841749",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Dhoot Transmission Limited announces its results for Q2 FY2026-27.\".",
+    "doc_id": "106841890",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Change in the address of the Corporate Office of KFin Technologies Limited, Registrar to an Issue and Share Transfer Agent of the Company.",
+    "doc_id": "106870409",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dhoot Transmission makes wiring harnesses for two- and three-wheelers and says it is one of the top two such makers in India, with about 70% of the two-wheeler EV harness market by value. Its customers are Indian vehicle makers: in FY26 Bajaj was 32% of revenue, TVS 20% and Honda 11%. Wiring harness was 69% of Q2 FY27 revenue. The other 31% came from battery packs, sensors and controllers, switches, EV cord sets and chargers, and the newly acquired Multilink electronics business. Two-wheelers were 67% of Q1 FY27 revenue, three-wheelers 11% and other vehicles (CV, off-highway, farm) 22%; about 92% of sales are in India; EV-related products reached 31% of Q2 revenue. Sales for the four quarters to September 2026 were ₹5,687 crore, and the September quarter was ₹1,827 crore, up 60.7%.",
+  "new": [
+   {
+    "name": "Rapid scale-up of EV-related products",
+    "kind": "business_line",
+    "what": "Revenue from supplies to electric vehicles (high- and low-voltage harnesses, battery packs, chargers, electronics) more than doubled in Q2 FY27. It is now 31% of sales, up from 24% in FY26 and 16% in FY24. Management says its EV customers expect volumes to double over two to three years, and it is adding capacity across all product lines to serve that demand.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "EV cords and chargers entered in 2021; EV share was 16% in FY24, 24% in FY26, 27% in Q1 FY27 and 31% in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 570.1,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 31,
+     "growth_pct": 108,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the September 2026 call the CFO said EV could exceed 30-32% of revenue in two to three years. That level has already been reached. In November management said EV customers are 'talking of 2x volumes in the coming two, three years'.",
+     "market": "The presentation says Dhoot holds ~70% share of the two-wheeler EV wiring harness market by value, and that EV share of 2W retail rose from ~7% to ~10% (Apr–Sep)."
+    },
+    "numbers_note": "₹5,701 million is taken from the presentation, which equals ₹570.1 crore. On the call the MD gave ₹589 crore out of about ₹1,800 crore, a figure that includes wiring harness going to EV customers.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "EV is already 31% of Q2 sales and grew 108% against 60.7% for the whole company. On management's stated customer outlook of 2x volumes, its share would stay well above 25%.",
+    "earnings_effect": "Management says margins are similar for EV and ICE products. Battery assembly carries no cell cost because customers supply the cells.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "EV revenue in the same quarter grew 108% for us and with this, the overall contribution of EV revenue has now reached 31% of our total sales"
+     },
+     {
+      "doc": "T1",
+      "quote": "At this point of time, all our customers, all our EV customers are talking of 2x volumes in the coming two, three years."
+     },
+     {
+      "doc": "T2",
+      "quote": "Otherwise, the margins remain the same for ICE or EV for us."
+     }
+    ],
+    "watch": "Growth depends on a few EV customers and on EV adoption. Management itself guides only 15-20% EV growth next year to be conservative."
+   },
+   {
+    "name": "Battery pack assembly for a second, South India customer and two new battery plants",
+    "kind": "customer_class",
+    "what": "Battery pack assembly began in 2019 for a single top customer. In 2026 a second large South India two-wheeler maker started taking powertrain battery packs, with start of production in June 2026. Two new battery plants, one in Hosur and one in Pune, were added in H1 FY27 and have begun production. Existing battery capacity was described as over-utilised.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Supplies to the second customer began in the last month of Q1 FY27 (June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company does not disclose battery revenue, citing customer confidentiality. Battery and electronics together grew 98% in H1 FY27. FY27 capex for electronics and battery combined is ₹150-200 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Non-harness products were 31% of Q2 sales. Multilink contributed about ₹160 crore of the ₹1,827 crore, roughly 9%, which leaves about 22% for the rest. The CFO says battery packs are 'a major portion' of that remainder.",
+    "earnings_effect": "Management states margins are similar to the rest of the business. Revenue excludes cell cost because cells are supplied by the customer.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have started ramping up volume for the powertrain battery with our new South India-based customer."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, this business includes, as you know, battery packs, which is a major portion of this revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "We do not charge the cell cost to it."
+     }
+    ],
+    "watch": "The business rests on two customers that supply the cells. Its size and margin are undisclosed, and the company only assembles packs; it does not make BMS."
+   },
+   {
+    "name": "Multilink acquisition (sensors, relays, electronics) and Hero MotoCorp as a customer",
+    "kind": "acquisition",
+    "what": "Through its subsidiary DASPL, the company acquired the Multilink business and gained control on 11 June 2026. Multilink makes sensors, relays and other electronics. It brought in Hero MotoCorp as a new customer for EV-related parts, plus fuel level sensors and relays as new products. A new automated Multilink plant in Hosur is due to start on 1 February 2027, with full migration by 30 April 2027.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Control gained 11 June 2026; first full quarter was Q2 FY27",
+    "numbers": {
+     "revenue_cr": 161.5,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8.8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said there should be 'a decent 25%-30% growth which we should be able to do on Multilink as well' and that 'the margin should be in line with the Dhoot's margin'.",
+     "market": null
+    },
+    "numbers_note": "Revenue is ₹1,615 million (₹161.5 crore). The 8.8% share is ₹161.5 crore divided by Q2 revenue of ₹1,827 crore. H1 revenue was ₹188.5 crore. The H1 cash flow shows ₹421.2 crore paid for Multilink. An analyst cited ₹435 crore from the prospectus, and the CFO said goodwill would be about 20-25% of the price.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Multilink is about 9% of Q2 sales. Its targeted 25-30% growth is below the company's 40-45% guidance, so its share would stay in the 5-10% band.",
+    "earnings_effect": "It lowers margins for now: Multilink's EBITDA margin is 10.4% against 15.2% for the organic business, which cut Q2 margin by about 38 bps. Management expects improvement after automation and integration but would not commit to a figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Multilink acquisition contributed to about Rs. 160 crores during the quarter."
+     },
+     {
+      "doc": "P1",
+      "quote": "Multilink: revenue ₹1,615 mn, EBITDA ₹168 mn (10.4%)."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, currently it is a Multilink product, and it is not wiring harness today."
+     }
+    ],
+    "watch": "Margin catch-up to Dhoot levels is unproven. Management called it 'too premature' to give a margin figure, and integration depends on the Hosur move by April 2027."
+   },
+   {
+    "name": "Five new plants and a raised FY27 capex budget",
+    "kind": "capacity",
+    "what": "Management says all plants are at their practical peak of 75% utilisation. It raised FY27 capex guidance to about ₹750 crore, from an initial budget of about ₹500 crore. Five plants are due within 12 months: Pune and Chennai (leased, Q3 FY27), two at Jhajjar (Q4 FY27 and Q2 FY28) and Hosur (Q1 FY28). Land has also been bought for two plants at Chhatrapati Sambhajinagar and one near Indore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The plant count rose from 22 in March 2026 to 29 in September 2026. The capex increase was announced in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 750,
+     "target": "Our new CAPEX guidance for the year would be around Rs. 750 crores; FY27 revenue growth guidance raised from 30% to 40-45%.",
+     "market": null
+    },
+    "numbers_note": "H1 FY27 capex was ₹292.9 crore. In September the company said the Jhajjar and Hosur IPO-funded plants would add 15-20% to capacity this year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is added capacity for existing products, not a separate revenue stream. It underpins the raised 40-45% FY27 growth guidance.",
+    "earnings_effect": "Higher depreciation is already slowing profit growth: H1 adjusted PAT grew less than EBITDA because of higher D&A. H1 free cash flow was negative ₹252.6 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As a result, our new CAPEX guidance for the year would be around Rs. 750 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, there will be like five new plants, which we will be building over the next 12-month time period."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have revised this year's guidance from 30% to between 40% - 45% now."
+     }
+    ],
+    "watch": "Capacity is being built ahead of customer forecasts. If EV volumes disappoint, utilisation and returns would fall."
+   },
+   {
+    "name": "Ride Vision ADAS/ARAS joint venture",
+    "kind": "partnership",
+    "what": "The subsidiary DASPL has a 67:33 joint venture with Israel's Ride Vision to supply, localise and market camera-based rider assistance systems in India. These cover front and rear collision warnings and blind-spot detection, for two-wheelers, EVs, forklifts and commercial vehicles. The company reports 5+ customer engagements at proof-of-concept stage; products are imported today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JV with Ride Vision in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "~90% of ADAS/ARAS is imported today"
+    },
+    "numbers_note": "The documents describe the JV's status differently. The September call said it was 'in process of JV forming'. The Q1 presentation said DASPL 'has established' it. The Q2 presentation calls it an 'Agreement to enter in a JV'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or targets are given. Management ties uptake largely to a future government regulation.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "DASPL has established a 67%:33% JV with Ride Vision Limited (RVL”) in India for purpose of supplying, localisation, integration and marketing of advanced driver/rider assistance systems."
+     },
+     {
+      "doc": "P1",
+      "quote": "~90% of ADAS/ARAS is imported today: the JV localises it with our harness, controllers and OEM access."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect to share more updates in the next quarter on this."
+     }
+    ],
+    "watch": "Demand depends on an ADAS regulation that has not yet been issued and on OEMs choosing to fit the system."
+   },
+   {
+    "name": "EV charging products: cord sets, off-board and on-board chargers, DC-DC converters",
+    "kind": "product",
+    "what": "The company supplies EV cord sets, charging guns and on-board and off-board chargers to OEMs, and is adding DC-DC converters. Off-board chargers and DC-DC converters will be made at both Aurangabad and the new Hosur site. It says it holds a 40-45% share of the new cord-set business for the Indian market. In November management ruled out public charging infrastructure; in September it had said it would 'start the EV charging business'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "EV cords and chargers entered in 2021",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate revenue figure is given. Management says the business rises or falls with customers' EV volumes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But yes, the business for off-board chargers and the DC-DC converters would be there at both places."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, the new business of EV cord sets which are coming for next year, we almost have a 40%-45% share of business for the Indian market."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the EV charger infrastructure business, we do not have plans as of now."
+     }
+    ],
+    "watch": "The business is undisclosed in size and its scope narrowed between the two calls."
+   },
+   {
+    "name": "Passenger vehicle high-voltage harness joint venture",
+    "kind": "partnership",
+    "what": "In September management said it was at an advanced stage of a joint venture to make high-voltage harnesses for passenger vehicles, a segment it does not supply today. It promised details in the next call. The November presentation lists PV high-voltage harness 'via partners' and power distribution units for 3W/4W as a near-term pipeline, but the November call gave no update.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Mentioned in the September 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No partner, value or timetable has been disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are in an advanced stage related to a joint venture for the passenger vehicle harnesses for the HV side but we will be able to give correct information of this in our second earnings call."
+     },
+     {
+      "doc": "P1",
+      "quote": "HV harness via partners, PDUs for 3W/4W"
+     }
+    ],
+    "watch": "The promised update did not come in the Q2 call. The JV may be delayed or may not happen."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Powertrain battery pack manufacturing for a second large OEM; start of production June 2026",
+    "customer": "South India based leading OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have started with one more customer down South which is a big customer for us and the supplies have already started."
+   },
+   {
+    "date": null,
+    "what": "EV-related components supplied to Hero MotoCorp via the Multilink acquisition; Hero is a new customer",
+    "customer": "Hero MotoCorp",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So, that is how we have added a customer."
+   },
+   {
+    "date": null,
+    "what": "40-45% share of new EV cord-set business for the Indian market for next year",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In fact, the new business of EV cord sets which are coming for next year, we almost have a 40%-45% share of business for the Indian market."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-11",
+    "kind": "acquisition",
+    "with": "Multilink (partnership firm), acquired by subsidiary DASPL under a business transfer agreement",
+    "what": "Acquisition of a maker of sensors, relays and electronic products",
+    "opens": "Hero MotoCorp as a customer, fuel level sensors and relays, and cross-selling of electronics",
+    "value_cr": 421.2,
+    "doc": "P2",
+    "quote": "Control gained on 11th June 2026"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Ride Vision Limited (Israel)",
+    "what": "67:33 joint venture in India for camera-based rider assistance systems",
+    "opens": "Safety electronics for two-wheelers, EVs, forklifts and commercial vehicles, plus the aftermarket",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "DASPL has established a 67%:33% JV with Ride Vision Limited (RVL”) in India for purpose of supplying, localisation, integration and marketing of advanced driver/rider assistance systems."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Not named",
+    "what": "Proposed joint venture for high-voltage harnesses for passenger vehicles",
+    "opens": "Entry into passenger vehicles",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are in an advanced stage related to a joint venture for the passenger vehicle harnesses for the HV side but we will be able to give correct information of this in our second earnings call."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Electric two-wheeler demand roughly doubled year on year, while ICE volumes grew more slowly",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "domestic EV industry grew in excess of 100% and ICE in excess of 10%"
+   },
+   {
+    "condition": "Copper and PVC prices are rising. Increases are passed on to customers with a lag of about three months, which squeezes margins while prices climb.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Margin declined primarily due to higher copper (impact approx. 150 bps)"
+   },
+   {
+    "condition": "Two-wheeler buyers are shifting to premium bikes, which carry more harness content",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Dhoot's premium mix grew about 2x as fast as the industry's."
+   },
+   {
+    "condition": "Last year's GST cut boosted demand in H2 FY26, so growth comparisons in H2 FY27 will be tougher",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "However, we also need to keep in mind the soft comparison for the first 6 months as the GST reduction, which fueled growth was implemented last year in the second half."
+   },
+   {
+    "condition": "Management expects an ADAS safety rule for two-wheelers, which would create demand for the Ride Vision products",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "the regulations for ADAS should be coming on very soon."
+   }
+  ],
+  "summary": "What is new at Dhoot is mostly a fast extension of its core business rather than a new one. EV-related supplies more than doubled to ₹570 crore in Q2 FY27, or 31% of sales, helped by battery pack assembly for a second large South India OEM and two new battery plants. The June 2026 Multilink acquisition added sensors, relays and Hero MotoCorp as a customer; it already brings about ₹160 crore a quarter (about 9% of sales) but at a 10.4% EBITDA margin against 15.2% for the rest of the business. To meet demand, the company raised FY27 capex to about ₹750 crore for five new plants and lifted FY27 growth guidance from 30% to 40-45%; in September it had guided 25-30%. Genuinely new areas, the Ride Vision ADAS joint venture and a proposed passenger-vehicle high-voltage harness JV, have no revenue or stated value yet, and the PV JV update promised for the Q2 call did not come. On earnings, management says EV margins match the rest of the business, but Multilink, copper costs and higher depreciation are holding back profit growth: adjusted PAT rose about 30% against 61% sales growth. Still unproven are whether EV volumes double as customers suggest, whether Multilink margins rise to Dhoot's level, and whether ADAS ever needs the expected regulation to take off.",
+  "nothing_new_because": null
+ }
+}

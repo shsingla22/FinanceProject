@@ -224,14 +224,14 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 27 Mar 2026 | ownership: stake change no control change | Adani promoter group entities bought shares in the open market, lifting the promoter holding from 71.19% to 74.71% by June 2026. It then stood at 73.39% from July 2026. The same promoters still control the company. | not counted |
+| 27 Mar 2026 | ownership: stake change no control change | Adani group promoter entities bought more shares on the open market, taking the promoter group from 71.19% to 74.71% by June 2026. The holding was 73.39% by September 2026. No promoter left and none arrived; the Adani family still controls the company. | not counted |
 | 30 May 2026 | CFO: effective | Ashok Jagetiya takes over from Kunjal Mehta (group company); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
 
-From the filings: “Approved the appointment of Mr. Ashok Jagetiya as the Chief Financial Officer and Key Managerial Personnel of the Company, with effect from 31st May, 2026 , based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee of the Company.”
+From the filings: “Approved the appointment of Mr. Ashok Jagetiya as the Chief Financial Officer and Key Managerial Personnel of the Company, with effect from 31st May, 2026, based on the recommendation of the Nomination and Remuneration Committee and the Audit Committee of the Company.”
 
 ## A newer company
 

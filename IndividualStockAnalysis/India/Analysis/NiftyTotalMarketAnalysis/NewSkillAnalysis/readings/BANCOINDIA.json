@@ -1,0 +1,566 @@
+{
+ "symbol": "BANCOINDIA",
+ "stamp": "c992d59e607b57edb9e6700ba8249635",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:04",
+ "usage": {
+  "input": 91811,
+  "output": 9180,
+  "seconds": 70
+ },
+ "cost_usd": 0.550844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4337.0,
+   "sales_prev_ttm_cr": 3522.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1265.0,
+   "sales_growth_latest_quarter": 0.21868978805395,
+   "opm_pct": 21.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 631
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Banco Products (I) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442011",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Amended Code Of Practices And Procedures For Fair Disclosure Of Unpublished Price Sensitive Information'.",
+    "doc_id": "106442612",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — a specimen copy of the email communication sent to all the shareholders whose email IDs are registered with the Company / Depositories, explaining the process and documentation required for claiming exemption / withholding tax on interim dividend, as per the prescribed rates.",
+    "doc_id": "106446351",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — \"Press Release by Wholly Owned Subsidiary\"",
+    "doc_id": "106473954",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531981",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Banco Products (I) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531992",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — change of name of Statutory Auditors of the Company.",
+    "doc_id": "106534311",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106541826",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 13, 2026.",
+    "doc_id": "106556764",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — a specimen copy of the email communication sent to all the shareholders whose email IDs are registered with the Company / Depositories, explaining the process and documentation required for claiming exemption / withholding tax on second interim dividend, as per the prescribed rates.",
+    "doc_id": "106557556",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Resignation — Intimation of Resignation of Mr. Venkata Ranganath Kumar Sami (DIN: 11090878) as the Whole-time Director (Innovations) and Chief Technical Officer (CTO) of the Company.",
+    "doc_id": "106576139",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576143",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — Intimation of Resignation of Mr. Venkata Ranganath Kumar Sami (DIN: 11090878) as the Whole-time Director (Innovations) and Chief Technical Officer (CTO) of the Company.",
+    "doc_id": "106576149",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Resignation — resignation of Ms. Preeti Yadav (ICSI Membership No. ACS 71781) as Company Secretary (KMP), Compliance Officer and Nodal Officer of the Company w.e.f. 16th April, 2026 (after close of business hours).",
+    "doc_id": "106591795",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592636",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Banco Products (I) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645781",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr Mr. Sachin Dalwadi as Company Secretary & Compliance Officer of the company w.e.f. May 28, 2026.",
+    "doc_id": "106645850",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Change in Management — change in Management- Intimation of Senior Management Personnel (SMP)",
+    "doc_id": "106679772",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106724336",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Banco Products (I) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733317",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106733388",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — ''. Intimation of Record date for payment of Dividend",
+    "doc_id": "106747281",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Mr. Santosh Sawant as DGM - OEM Marketing of the company w.e.f. August 24, 2026.",
+    "doc_id": "106754465",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Change in Management — - Appointment of Senior Management Personnel",
+    "doc_id": "106780003",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — change in Management-Resignation of Senior Management Personnel",
+    "doc_id": "106798518",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106802942",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Banco Products (I) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850867",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — revised Outcome of Board Meeting held on 06.11.2026 due to one page of the standalone Limited Review Report was inadvertently omitted during the scanning process. There is no change in Financial Results.",
+    "doc_id": "106851246",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Banco Products (India) makes engine cooling, thermal management and sealing products: radiators, charge air coolers, oil coolers, cooling modules and gaskets. It sells them to OEMs and the aftermarket in automotive, agricultural, construction, industrial and power-generation markets, in India and abroad. Consolidated revenue from operations was ₹3,896.38 crore in FY2025-26. The parent company had sales of ₹1,226 crore, of which domestic was ₹882 crore (71.93%) and export ₹344 crore (28.07%), and radiator core and radiator assembly made up 93.45% of its turnover. Most of the rest of group sales comes from three wholly owned subsidiaries: NRF Holding B.V., a European aftermarket and OE thermal business; Banco Gaskets (India); and Banco New Energy Cooling Systems.",
+  "new": [
+   {
+    "name": "Banco New Energy Cooling Systems (locomotive heat exchangers)",
+    "kind": "business_line",
+    "what": "This wholly owned subsidiary was set up to serve electric and alternative-fuel vehicles. Its first commercial product is heat exchangers for locomotives, made at a new plant in Anki, Gujarat. The parent added ₹5 crore of equity during FY26, taking its total investment to ₹45 crore. It extends Banco into rail and new-energy cooling.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production began on 12 October 2023; the company was incorporated or acquired on 17.05.2021.",
+    "numbers": {
+     "revenue_cr": 30.54,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹45 crore is the parent's cumulative equity investment, not plant capex. The turnover of ₹3,054 lakh (₹30.54 crore) and profit after tax of ₹414 lakh are read from the AOC-I subsidiary table, which is garbled in the extracted text. They are assigned to this company because its share capital of ₹4,500 lakh matches the ₹45 crore investment.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹30.5 crore of FY26 turnover is roughly 0.7% of the ₹4,337 crore trailing sales. The documents give no target, capacity or order book that would point to a much larger figure.",
+    "earnings_effect": "Not stated in the text. The AOC-I table suggests it was profitable in FY26, with a profit after tax of about ₹4.1 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Commercial production of heat exchangers for locomotives at BNCL’s new plant in Anki, Gujarat commenced on 12th October 2023, marking a significant milestone in this strategic direction."
+     },
+     {
+      "doc": "R1",
+      "quote": "the Company has further invested in Equity Shares of Banco New Energy Cooling Systems Limited a Wholly Owned Subsidiary of the Company, amounting to Rs. 5 Crores aggregating to Rs. 45 Crores as on 31st March, 2026"
+     }
+    ],
+    "watch": "It is still tiny against group sales, and the documents give no order book or growth plan for it."
+   },
+   {
+    "name": "EV thermal management products (battery, inverter, power-electronics cooling)",
+    "kind": "technology",
+    "what": "The group says it is building capabilities in battery thermal management, inverter cooling, power electronics cooling, electric drivetrain cooling and integrated liquid cooling. It is working with OEMs on these products. Separately, NRF is trying to build an early brand position in EV-related aftermarket parts. No sales are disclosed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Ongoing; described in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders, capacity or target for EV thermal products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Banco remains actively engaged with OEMs in developing innovative thermal management solutions and products for next-generation electric vehicles."
+     },
+     {
+      "doc": "R1",
+      "quote": "The objective is to build brand leadership in EV-related aftermarket parts before the segment becomes crowded."
+     }
+    ],
+    "watch": "There is no evidence yet of EV customer orders or revenue."
+   },
+   {
+    "name": "NRF aftermarket range for Chinese vehicle brands ('Chinafication')",
+    "kind": "product",
+    "what": "NRF, the European subsidiary, has built complete aftermarket ranges organised by Chinese car brand, starting with BYD. It launched an Innovation range for Chinese vehicles. The aim is to win an early position as Chinese brands gain share in Europe.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for the Chinese-brand range.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Starting with BYD, we developed complete aftermarket solutions by brand and launched an Innovation range for Chinese vehicles, positioning NRF early in a fast-growing segment."
+     }
+    ],
+    "watch": "Aftermarket demand for these vehicles depends on how quickly the Chinese-brand fleet in Europe ages and needs parts."
+   },
+   {
+    "name": "NRF European OE contracts, first bus account and enlarged Gdansk factory",
+    "kind": "customer_class",
+    "what": "NRF won more original-equipment contracts in on- and off-highway applications, using Banco India's engineering and manufacturing capacity. It also secured its first European bus account. Its new Gdansk factory doubles capacity to 11,900 m², with a Marine Lab and a rail refurbishment section.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The new Gdansk site is a long-term lease, so no capex figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Contract values and OE revenue are not disclosed. Only the capacity doubling is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "secured its first European bus account with expanding manufacturing capacity in Poland to 11,900 sq mtrs would bring better efficiency and capacity"
+     },
+     {
+      "doc": "R1",
+      "quote": "Gdansk doubles factory capacity to 11,900 m², of with a Marine Lab and dedicated rail refurbishment section."
+     }
+    ],
+    "watch": "These wins came partly because competitors had supply problems, so they may not last once competitors recover."
+   },
+   {
+    "name": "NRF rail refurbishment and marine niches",
+    "kind": "business_line",
+    "what": "NRF is developing a rail aftermarket business. Gdansk is now equipped to refurbish train coolers, which completes its European service network for OE rail accounts and operators. Marine demand also grew, which NRF links to defence spending.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given for rail or marine revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With Gdansk equipped for train cooler refurbishment, the European service network is complete, enabling service to OE rail accounts and major operators."
+     },
+     {
+      "doc": "R1",
+      "quote": "Marine gained momentum through customer engagement at Sail Amsterdam 2025 and increased demand linked to defence spending."
+     }
+    ],
+    "watch": "These are niche markets and the documents do not size them."
+   },
+   {
+    "name": "NRF Latin America venture",
+    "kind": "geography",
+    "what": "NRF has taken first steps into Latin America. It exhibited for the first time at Automechanika Argentina, supported by demand from international trading groups.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a trade-show participation and early acceptance are described. There is no revenue or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Latin venture took its first steps with NRF’s first participation at Automechanika Argentina, supported by demand from international trading groups and encouraging early market acceptance."
+     }
+    ],
+    "watch": "It is not yet clear whether trade-show interest will turn into sustained sales."
+   },
+   {
+    "name": "NRF product-range expansion and regional mega-hubs",
+    "kind": "capacity",
+    "what": "NRF grew its range from 13,000 to 15,000 SKUs, with about 4,000 more new parts in progress. It aims to add 5,000 new products a year from 2026. It is also opening larger warehouses: Romania (18,613 m²) and Italy (from 2,000 m² to 11,465 m²). Product expansion is described as NRF's main growth driver.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "aims to add 5,000 new products annually from 2026 onwards",
+     "market": null
+    },
+    "numbers_note": "The warehouses are long-term leases, so no capex is stated. NRF reports only 'double-digit growth' without a figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "NRF is already the largest part of consolidated sales, but the documents do not quantify how much the range expansion will add.",
+    "earnings_effect": "NRF closed FY25/26 with double-digit growth and profitability. Working capital was deliberately kept high to protect service levels.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The range increased from 13,000 to 15,000 SKUs during the year, with around 4,000 additional new parts in progress."
+     },
+     {
+      "doc": "R1",
+      "quote": "NRF is completing its new aftermarket product strategy and aims to add 5,000 new products annually from 2026 onwards."
+     },
+     {
+      "doc": "R1",
+      "quote": "Florence, Italy will scale from 2,000 m² to 11,465 m², Romania adds 18,613 m² of regional warehousing"
+     }
+    ],
+    "watch": "Larger inventory and warehouses tie up working capital, and aftermarket demand in Eastern Europe and the Middle East was weak."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "NRF's first European bus account, alongside expanded OE contracts in on- and off-highway applications",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "secured its first European bus account with expanding manufacturing capacity in Poland to 11,900 sq mtrs would bring better efficiency and capacity"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The Middle East war raised commodity prices and disrupted supply chains.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the war in the Middle East has raised commodity prices, firmed inflation expectations, and tightened financial conditions that led to huge supply chain disruptions globally."
+   },
+   {
+    "condition": "Chinese vehicle brands are gaining share in Europe, creating a new aftermarket for NRF.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "With Chinese vehicle brands gaining share in Europe, NRF’s Chinafication strategy became increasingly relevant."
+   },
+   {
+    "condition": "Competitors' supply problems in the European automotive OE market opened contract opportunities for NRF.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In Automotive OE, market weakness created opportunities as several competitors faced supply issues."
+   },
+   {
+    "condition": "Global OEMs are outsourcing more to low-cost countries such as India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Increased outsourcing by global OEMs to low-cost manufacturing countries like India"
+   },
+   {
+    "condition": "Stricter emission norms are driving demand for more capable cooling products.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Cleaner emission norms (e.g., CPCB IV+, BS-VI, Stage V)"
+   }
+  ],
+  "summary": "Most of what is new at Banco is an extension of its existing cooling business rather than a new line. The genuinely new businesses are Banco New Energy Cooling Systems, which has made locomotive heat exchangers since October 2023 with ₹45 crore of parent equity and FY26 turnover of roughly ₹30 crore (under 1% of sales), and an EV thermal-management effort that is still in development with no disclosed revenue. At NRF, the European subsidiary, the new elements are an aftermarket range for Chinese vehicle brands, more OE contracts including a first European bus account, rail cooler refurbishment, marine demand and a first step into Latin America. These are backed by a doubled Gdansk factory and new Romanian and Italian warehouses. None of these initiatives has a stated revenue, order value or target, except NRF's aim to add 5,000 products a year, so none can be sized against the ₹4,337 crore of trailing sales. The documents do not explain the latest quarter's 21.9% sales growth or its 21% margin. The documents say nothing about margins for the new lines, and EV products and the OE wins remain unproven at scale.",
+  "nothing_new_because": null
+ }
+}

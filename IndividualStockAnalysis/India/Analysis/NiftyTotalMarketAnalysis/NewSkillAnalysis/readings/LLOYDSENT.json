@@ -1,0 +1,725 @@
+{
+ "symbol": "LLOYDSENT",
+ "stamp": "5da922fe79e27d1e44227e96b5d4384d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:02",
+ "usage": {
+  "input": 100905,
+  "output": 17329,
+  "seconds": 139
+ },
+ "cost_usd": 0.7502,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2276.0,
+   "sales_prev_ttm_cr": 1517.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 694.0,
+   "sales_growth_latest_quarter": 0.7051597051597052,
+   "opm_pct": 7.0,
+   "industry": "Trading - Metals",
+   "broad_industry": "Metals & Minerals Trading",
+   "market_value_rank": 544
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Lloyds Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436963",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106436970",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437048",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106437058",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — Board meeting held on December 08, 2025.",
+    "doc_id": "106463087",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — incorporation of step down subsidiary",
+    "doc_id": "106467330",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Board meeting held on December 22, 2025.",
+    "doc_id": "106474228",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106474229",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — Lloyds Enterprises Limited has informed the Exchange Release regarding Strategic Restructuring to unlock shareholders value in its Real Estate Business'.",
+    "doc_id": "106474238",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — Lloyds Enterprises Limited has informed the Exchange that Lloyds Engineering Works Limited has amended the Share Purchase Agreement or the acquisition of the remaining 12% equity stake in Techno Industries Private Limited",
+    "doc_id": "106479078",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Agreements — Loan Agreements",
+    "doc_id": "106479222",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106481726",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'General Announcement'.",
+    "doc_id": "106481762",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — Outcome of Meeting of Right Issue Committee held on January 08, 2026.",
+    "doc_id": "106491720",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Lloyds Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526083",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 09, 2026.",
+    "doc_id": "106526089",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526093",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106526098",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Investor Presentation for the quarter ended 31st December, 2025'.",
+    "doc_id": "106526113",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Sale of Shares of Lloyds Engineering Works Limited",
+    "doc_id": "106526900",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Lloyds Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614345",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614376",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Investor Presentation for the quarter ended 31st March, 2026",
+    "doc_id": "106614390",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622156",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Scheme of Arrangement — receipt of Observation Letter with No Adverse Observation Letter from BSE Limited and Observation Letter conveying No Objection from National Stock Exchange of India Limited in relation to Composite Scheme of Arrangement",
+    "doc_id": "106626088",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — No Objection Certificate From National Stock Exchange Of India Limited And BSE Limited To Lloyds Engineering Works Limited, A Material Subsidiary Of Company For Proposed Scheme Of Merger",
+    "doc_id": "106629798",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Book Closure'.",
+    "doc_id": "106663593",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Intimation regarding dispatch of letters to those Shareholders whose email addresses are not registered with Company/RTA/DPs.",
+    "doc_id": "106665796",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 18, 2026.",
+    "doc_id": "106666716",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106666729",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — a release on Acquisition of Equity Shares of Steel Infra Solutions Company Limited",
+    "doc_id": "106667974",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Update on Acquisition of shares by Lloyds Engineering Works Limited, a material subsidiary of Lloyds Enterprises Limited",
+    "doc_id": "106681420",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Chairman s Speech at the 40th Annual General Meeting'.",
+    "doc_id": "106692070",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Lloyds Enterprises Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736372",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Earnings Update / Investor Presentation for the Quarter ended 30th June, 2026.'.",
+    "doc_id": "106737221",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Agreements — Execution of Loan Agreement",
+    "doc_id": "106742310",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Acquisition — Update on Acquisition of Equity Shares of Steel Infra Solutions Company Limited",
+    "doc_id": "106747309",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Change in Name of Geomysore Services India Pvt Ltd, Strategic Investment Unit of Lloyds Enterprises Limited",
+    "doc_id": "106767281",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Action(s) taken or orders passed",
+    "doc_id": "106802445",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803405",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Lloyds Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846805",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026 for forfeiture of partly paid shares.",
+    "doc_id": "106846819",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Earnings Update / Investor Presentation for the quarter and half year ended 30th September, 2026.",
+    "doc_id": "106847767",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Notice of Forfeiture of Partly Paid-up Equity Shares in terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106871829",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lloyds Enterprises Ltd. trades metals on its own books: steel, allied products and, since FY26, iron ore pellets, to domestic and export buyers. That standalone trading business booked Revenue from Operations of ₹463.20 crore in FY26. It is also a group holding company. It consolidates its engineering subsidiary Lloyds Engineering Works (LEWL) and its real estate subsidiaries (LRDL and IPPL), and holds stakes in Lloyds Metals and Energy (LMEL) and in a gold mine operator. Consolidated Revenue from Operations was ₹1,756.29 crore in FY26 (total income ₹2,183.71 crore, of which other income was ₹427.42 crore). Standalone trading was therefore about 26% of consolidated operating revenue, and most of the rest came from subsidiaries such as LEWL. The documents do not give a segment split of consolidated sales.",
+  "new": [
+   {
+    "name": "Gold mining stake (Jonnagiri / Swarnagiri gold mine, GMSI)",
+    "kind": "acquisition",
+    "what": "In FY26 the company paid about ₹204 crore for about 50% of Prakar Estates and Promoters LLP. That LLP controls about 61% of Geomysore Services India (since renamed Thriveni Lloyds Swarnagiri), which operates the Jonnagiri gold mine in Andhra Pradesh. The company's effective stake is about 30.5%. Pre-production trials produced about 60 kg of gold, and commercial ramp-up is under way. This is a business the company has never been in.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY26 (year to March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 204,
+     "target": "planned output of ~600 kg per annum from FY27 and peak potential of ~1,000 kg per annum over a 15-year mine life; project-level revenue potential of ~INR 600 Crore per annum at ~75% EBITDA margins",
+     "market": null
+    },
+    "numbers_note": "₹204 crore is the investment cost, not capital spending on the mine itself. The ₹600 crore revenue and ₹142 crore attributable EBITDA figures are management's peak-production estimates.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The stake is held through an LLP and is carried at cost, so the mine's revenue does not enter the company's sales. Project revenue of ~₹600 crore would equal about 26% of the ₹2,276 crore trailing sales only if it were ever consolidated, and the documents do not say it will be.",
+    "earnings_effect": "Management estimates the company's attributable EBITDA at about ₹142 crore a year at peak production, at roughly 75% project EBITDA margins. That is large against FY26 consolidated PAT of ₹417 crore. It would reach the company only as investment value or income, not as trading margin.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In FY26, LEL made a landmark strategic investment of ~INR 204 Crore to acquire a ~50% stake in Prakar Estates and Promoters LLP which has a controlling stake of ~61% in GMSI."
+     },
+     {
+      "doc": "R1",
+      "quote": "LEL's attributable EBITDA at ~30.50% stake is estimated at ~INR 142 Crore per annum at peak production."
+     },
+     {
+      "doc": "R1",
+      "quote": "GMSI is currently carried at cost as a strategic investment in the Company's books."
+     }
+    ],
+    "watch": "Output so far is about 60 kg from trials, and the 600–1,000 kg ramp-up, the gold price and how the stake's earnings will ever be reflected in the company's accounts are all unproven."
+   },
+   {
+    "name": "Iron ore pellet trading",
+    "kind": "product",
+    "what": "In FY26 the metals trading business added iron ore pellets, sold both domestically and for export, worth ₹70 crore. This extends its participation in the steel value chain beyond steel products. The company also has shareholder approval for up to ₹500 crore of related-party transactions with LMEL, which include procurement of iron ore and other LMEL products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": 70,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹70 crore is about 3% of the ₹2,276 crore trailing sales and about 15% of FY26 standalone revenue from operations (₹463.20 crore). This is our arithmetic; the documents do not state these shares.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated ₹70 crore is about 3.1% of ₹2,276 crore trailing sales. No growth target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "the year to include iron ore pellets for both domestic"
+     },
+     {
+      "doc": "R1",
+      "quote": "for procurement of iron ore and other products of the Company, trade of such other goods and services as may be necessary and incidental"
+     }
+    ],
+    "watch": "This is low-margin trading that is largely sourced from a related party, and its continuity depends on related-party approvals and steel-chain prices."
+   },
+   {
+    "name": "LEWL's EPC-led engineering expansion and order book",
+    "kind": "business_line",
+    "what": "LEWL is the engineering subsidiary that the company consolidates. It is turning itself into an EPC (engineering, procurement and construction) platform. Steps so far include acquiring Techno Industries (now 100% owned) and MetalFab, and merging them and Lloyds Infrastructure & Construction into LEWL. It has also added technology partnerships and is roughly doubling capacity at Murbad. It reports a record order book of over ₹8,336 crore across infrastructure, engineering and electrical work.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Techno acquisition agreement of July 2024; EPC transformation during FY26",
+    "numbers": {
+     "revenue_cr": 755.78,
+     "revenue_period": "LEWL turnover FY25",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 8336,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ongoing capacity expansion at its Murbad (Thane) cluster targeting approximately 2x throughput",
+     "market": null
+    },
+    "numbers_note": "The documents disagree on the company's LEWL holding: the MD&A says 33% and 33.58%, while the related-party annexure says 49.26% and calls LEWL a subsidiary. The order book splits into Infrastructure ₹5,692 crore, Engineering ₹2,493 crore and Electrical ₹151 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "LEWL's FY25 turnover of ₹755.78 crore was already about half of FY25 consolidated revenue from operations of ₹1,488.29 crore. Its ₹8,336 crore order book is about 3.7 times the ₹2,276 crore trailing consolidated sales.",
+    "earnings_effect": "Not stated in margin terms. The documents describe LEWL as debt-light, with blue-chip repeat clients.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "a record consolidated order book of over INR 8,336"
+     },
+     {
+      "doc": "R1",
+      "quote": "LEWL remains debt-light with blue-chip, repeat clientele across steel, oil and gas, ports, and shipyards."
+     },
+     {
+      "doc": "F010",
+      "quote": "equity share capital of TIPL, thereby making TIPL a wholly owned subsidiary of LEWL. Consequently,"
+     }
+    ],
+    "watch": "The company's share of LEWL is stated inconsistently. It also sold 0.41% of LEWL in February 2026. Order execution and the margins of the EPC work are not disclosed."
+   },
+   {
+    "name": "Real estate land pipeline (warehousing, logistics and township), to be demerged",
+    "kind": "business_line",
+    "what": "LRDL, the 60.38%-owned real estate subsidiary, has signed MoUs covering over 270 acres in the Mumbai region with stated cumulative revenue potential above ₹5,000 crore. These include a non-binding MoU for about 99 acres at Taloja, which marks its entry into warehousing and logistics, and about 175 acres for a township at Khopoli. The company plans to merge LRDL and IPPL into itself and then demerge the whole real estate business into a separately listed Lloyds Realty Limited. The exchanges gave no-objection letters in May 2026.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Taloja MoU in Q2 FY26; restructuring scheme approved by the board on 22 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "cumulative revenue potential exceeding INR 5,000 Crores",
+     "market": null
+    },
+    "numbers_note": "₹5,000 crore is a multi-year cumulative potential (the documents say over 3–5 years), not annual revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If the planned demerger into Lloyds Realty Limited goes through, this business leaves the company's accounts. The pipeline also rests largely on MoUs, some of them non-binding.",
+    "earnings_effect": "The documents describe an asset-light, joint-venture-led model. No margin or profit figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Aggregate Pipeline: Total land under recent MoUs now exceeds 270 acres across MMR growth corridors, with cumulative revenue potential exceeding INR 5,000 Crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "marking LRDL's entry into the fast-growing warehousing and logistics infrastructure sector."
+     },
+     {
+      "doc": "R1",
+      "quote": "The planned demerger of the real estate business into Lloyds Realty Limited is expected to unlock meaningful value for shareholders and attract focused institutional attention to both entities."
+     }
+    ],
+    "watch": "The MoUs are partly non-binding, and the demerger still needs NCLT and shareholder approvals, after which the business would no longer sit in the company."
+   },
+   {
+    "name": "Acquisition of Steel Infra Solutions Company Limited (SISCOL)",
+    "kind": "acquisition",
+    "what": "In June 2026 the company, LEWL and Streamland Estate LLP agreed to acquire, between them, 88.12% of SISCOL. The company completed its own part, 17.98% for ₹219 crore, on 17 August 2026, funded by a ₹219 crore Tata Capital loan. The documents do not describe what SISCOL makes or sells.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement of 18 June 2026; the company's tranche completed 17 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 219,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹219 crore is the company's consideration for 17.98%. The total consideration for the full 88.12% is cut off in the filing. Calling the business adjacent rests only on its name; the documents do not describe it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, profit or business description of SISCOL is given in the documents.",
+    "earnings_effect": "Not stated. The company's stake is debt-funded with a ₹219 crore loan, which adds interest cost.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "aggregate, 3,57,80,117 equity shares of Target Company, constituting 88.12% of the total outstanding"
+     },
+     {
+      "doc": "F037",
+      "quote": "Company has completed the acquisi on of 73,00,000 equity shares of SISCOL on 17th August, 2026 for"
+     },
+     {
+      "doc": "F036",
+      "quote": "Rs.219,00,00,000 (Rupees Two Hundred and Nineteen Crores) towards the proposed acquisition of"
+     }
+    ],
+    "watch": "It is unclear what SISCOL does, whether the remaining tranches by LEWL and Streamland have closed, and whether it will be consolidated."
+   },
+   {
+    "name": "Defence subsidiary at LEWL (Lloyds Advance Defence Systems)",
+    "kind": "business_line",
+    "what": "In December 2025 LEWL incorporated Lloyds Advance Defence Systems Limited. In June 2026 it placed shares with two outside investors, which cut LEWL's stake to 85%. The documents give no products, orders or revenue for it.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "11 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or investment figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "Advance Defence Systems Limited” in India on December 11, 2025."
+     },
+     {
+      "doc": "F032",
+      "quote": "Lloyds Engineering Works Limited stake has been diluted by 15%, changing the status of LADSL from a"
+     }
+    ],
+    "watch": "No business activity has been disclosed yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 8336,
+   "as_of": "FY26, as stated in the annual report for the year to 31 March 2026. This is LEWL's order book, not the company's own trading business.",
+   "doc": "R1",
+   "quote": "a record consolidated order book of over INR 8,336"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Prakar Estates and Promoters LLP (controls ~61% of Geomysore Services India / Thriveni Lloyds Swarnagiri)",
+    "what": "About 50% of the LLP, giving an effective ~30.5% of the Jonnagiri gold mine operator",
+    "opens": "Gold mining, a new asset class for the company",
+    "value_cr": 204,
+    "doc": "R1",
+    "quote": "In FY26, LEL made a landmark strategic investment of ~INR 204 Crore to acquire a ~50% stake in Prakar Estates and Promoters LLP which has a controlling stake of ~61% in GMSI."
+   },
+   {
+    "date": "2026-08-17",
+    "kind": "acquisition",
+    "with": "Steel Infra Solutions Company Limited (with LEWL and Streamland Estate LLP)",
+    "what": "The company's 17.98% tranche of an 88.12% joint acquisition",
+    "opens": "Not described in the documents",
+    "value_cr": 219,
+    "doc": "F036",
+    "quote": "Rs.219,00,00,000 (Rupees Two Hundred and Nineteen Crores) towards the proposed acquisition of"
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "acquisition",
+    "with": "Lloyds Metals and Energy Limited",
+    "what": "Conversion of LMEL warrants, funded by loans of ₹211 crore (Tata Capital), ₹75 crore (Bajaj Finance) and ₹75 crore (Jio Credit)",
+    "opens": "A larger stake in the group's iron ore and steel associate",
+    "value_cr": 360.75,
+    "doc": "F011",
+    "quote": "of warrants of Lloyds Metals and Energy Limited held by the Company, from Tata Capital Limited of ₹211"
+   },
+   {
+    "date": "2025-12-26",
+    "kind": "acquisition",
+    "with": "Techno Industries Private Limited (by LEWL)",
+    "what": "The remaining 12% of TIPL, making it wholly owned by LEWL",
+    "opens": "Adds to LEWL's EPC capability",
+    "value_cr": 22.7,
+    "doc": "F010",
+    "quote": "value of Rs. 10/- each, for a total consideration of Rs. 22.70 Crore (Rupees Twenty-Two Crore Seventy"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "TMW, TB Global, Fincantieri, FlyFocus, CEMI (with LEWL)",
+    "what": "Technology and strategic partnerships at LEWL",
+    "opens": "Gen-4 EPS technology, marine loading arms, CPP and shafting, drones, and industrial process optimisation",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Gen-4 with TMW, marine loading arms with TB Global, expanded Fincantieri alliance to CPP and shafting), strategic partnerships with FlyFocus (drones) and CEMI"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Not named (Taloja land parcel, ~99 acres)",
+    "what": "A non-binding MoU by LRDL entered in Q2 FY26",
+    "opens": "Warehousing and logistics real estate",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "marking LRDL's entry into the fast-growing warehousing and logistics infrastructure sector."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Not named (Khopoli land, ~175 acres)",
+    "what": "MoUs by LRDL for an integrated residential plotted township",
+    "opens": "Township development in the extended Mumbai region",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Acres: MoUs signed for approximately 175 acres for"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A temporary 12% safeguard duty on some steel imports supported domestic steel prices and trading margins",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "though domestic pricing received partial support from the government's temporary 12% safeguard duty on specific steel imports introduced during the year."
+   },
+   {
+    "condition": "Global steel overcapacity, particularly from China, kept steel prices under pressure",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "year due to global overcapacity, particularly from China,"
+   },
+   {
+    "condition": "Gold prices at record levels improve the economics of the gold mine investment",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "With gold prices crossing INR 16,000/gram in FY26 levels far above those at the time of the original"
+   }
+  ],
+  "summary": "The company's own operating business is low-margin steel trading. FY26 trading revenue from operations was ₹463 crore, and that business is now a minority of consolidated sales; FY26 profit was driven mostly by ₹427 crore of other income and investment gains. What is genuinely new is a ~30.5% effective stake in the Jonnagiri gold mine, bought for about ₹204 crore. Management estimates ₹142 crore a year of attributable EBITDA at peak, but the stake is carried at cost and the mine has so far produced only about 60 kg of gold in trials. Smaller additions are iron ore pellet trading worth ₹70 crore (about 3% of trailing sales), a debt-funded ₹219 crore stake in Steel Infra Solutions whose business is not described, and a nascent defence subsidiary at LEWL. The biggest driver of consolidated sales is LEWL's EPC-led expansion, with an order book of over ₹8,336 crore, roughly 3.7 times trailing consolidated sales; the documents state the company's holding in LEWL inconsistently (33.58% versus 49.26%). The real estate pipeline of over 270 acres, with ₹5,000 crore of cumulative potential, is mostly MoUs and is slated to be demerged out of the company. The documents do not explain the 70.5% jump in the latest quarter's sales, and most of the new items add to investment value and earnings rather than to the company's own sales.",
+  "nothing_new_because": null
+ }
+}

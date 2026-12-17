@@ -1,81 +1,79 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## APLAPOLLO — APL Apollo Tubes Ltd.
 
-**New controlling owner**
+**New co-promoter beside the existing one**
 
 ### 1. What is changing
 
-**Ownership — New controlling owner.** On 23 November 2026 promoter-group entity S Gupta Holding agreed to sell its entire 26.38% stake, with control, to Tata Steel at ₹2,100 a share in three tranches. Tata Steel announced a 26% open offer. The existing promoters will be reclassified as public.
+**Ownership — New co-promoter beside the existing one.** Tata Steel agreed to buy 16.61% of APL Apollo from S Gupta Holding, a promoter-group company, and launched an open offer for 26%. A 1 December 2026 amendment keeps Sanjay Gupta's group as promoters with 9.99%, and Tata Steel joins as a promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | S Gupta Holding Private Limited | founder family | 26.60% of paid-up capital (26.38% fully diluted) | 0% |
-| Incoming | Tata Steel Limited | strategic buyer | — | 26.38% of expanded capital before open-offer acceptances; up to 52.38% if the open offer is fully tendered |
+| Outgoing | — | — | — | — |
+| Incoming | Tata Steel Limited | strategic buyer | — | 16.47% of expanded capital from the SPA; up to 42.47% if the open offer is fully accepted |
 
-**Final shareholding:** Outgoing promoter — Gupta promoter family (S Gupta Holding Private Limited; Other promoters and promoter group members): **1.58%** (was 28.18%), kept as a public shareholder on completion; New promoter — Tata Steel: **26.38%** on completion. *Basis: On completion of all three tranches, before open-offer acceptances; 52.38% if fully tendered; others' 1.58% derived.* *A figure here is worked out by the reading, not printed in the filings.*
+**Final shareholding:** New promoter — Tata Steel: **16.47%** on completion; Staying promoter — Sanjay Gupta family (S Gupta Holding Private Limited): **9.91%** (was 26.6%) on completion. *Basis: Expanded voting capital after Tranche 2 closes, before open-offer acceptances; other promoter-group holdings not stated.*
 
-**How the stake was acquired:** Block / bulk deal + Share purchase (buyout) + Open offer — Tata Steel buys 26.38% from S Gupta Holding under a share purchase agreement at ₹2,100. It takes 9.91% by block deal on 23 November 2026, 11.90% off-market at closing and 4.57% by 31 March 2028. It also offers for 26.00% at ₹2,301.40.
+**How the stake was acquired:** Block / bulk deal + Share purchase (buyout) + Open offer — Tata Steel bought 9.91% from S Gupta Holding by block deal at ₹2,100 on 23 November 2026, held in escrow. It will buy another 6.57% off-market at ₹2,100 after the open offer, subject to CCI approval. The open offer is for up to 26% at ₹2,301.40.
 
-- mode: share purchase agreement · price ₹2,100 · deal value ₹15,510.61 crore for the 26.38%; up to ₹16,755.66 crore more for the open offer · control changes
-- Open offer: price ₹2,301.40, size 26.00% of expanded voting share capital, status announced
-- Management changing with it: Tata Steel may nominate directors to the Board with effect from closing, subject to applicable law. There is no change in management or control until closing.
+- mode: share purchase agreement · price ₹2,100 (SPA); ₹2,301.40 (open offer) · deal value ₹9,685.62 crore (SPA); up to ₹16,755.66 crore (open offer) · control does not change
+- Open offer: price ₹2,301.40, size 26.00% of expanded voting capital, status announced
+- Management changing with it: Tata Steel may nominate directors from completion of the open offer. Sanjay Gupta becomes Vice Chairman (Non-Executive) for 36 months, subject to approvals.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** On 23 November 2026 promoter-group entity S Gupta Holding agreed to sell its entire 26.38% stake, with control, to Tata Steel at ₹2,100 a share in three tranches. Tata Steel announced a 26% open offer. The existing promoters will be reclassified as public.
+**What is happening:** Tata Steel agreed to buy 16.61% of APL Apollo from S Gupta Holding, a promoter-group company, and launched an open offer for 26%. A 1 December 2026 amendment keeps Sanjay Gupta's group as promoters with 9.99%, and Tata Steel joins as a promoter.
 
-- **Leaving as promoter:** Gupta promoter family (S Gupta Holding Private Limited), 26.6% → 0%; Gupta promoter family (Other promoters and promoter group members), was 1.58%
-- **Staying as promoter:** nobody
-- **Arriving as promoter:** Tata Steel, 26.38%
-- **Control:** Promoter group led by S Gupta Holding Private Limited → Tata Steel (sole), once the second tranche closes
+- **Leaving as promoter:** nobody
+- **Staying as promoter:** Sanjay Gupta family (S Gupta Holding Private Limited), 26.6% → 9.99%
+- **Arriving as promoter:** Tata Steel, 16.47%
+- **Control:** Sanjay Gupta family through S Gupta Holding → Tata Steel acquires control as promoter; Gupta family stays co-promoter
 
-**Final shareholding:** Outgoing promoter — Gupta promoter family (S Gupta Holding Private Limited; Other promoters and promoter group members): **1.58%** (was 28.18%), kept as a public shareholder on completion; New promoter — Tata Steel: **26.38%** on completion. *Basis: On completion of all three tranches, before open-offer acceptances; 52.38% if fully tendered; others' 1.58% derived.* *A figure here is worked out by the reading, not printed in the filings.*
+**Final shareholding:** New promoter — Tata Steel: **16.47%** on completion; Staying promoter — Sanjay Gupta family (S Gupta Holding Private Limited): **9.91%** (was 26.6%) on completion. *Basis: Expanded voting capital after Tranche 2 closes, before open-offer acceptances; other promoter-group holdings not stated.*
 
-**How the stake was acquired:** Block / bulk deal + Share purchase (buyout) + Open offer — Tata Steel buys 26.38% from S Gupta Holding under a share purchase agreement at ₹2,100. It takes 9.91% by block deal on 23 November 2026, 11.90% off-market at closing and 4.57% by 31 March 2028. It also offers for 26.00% at ₹2,301.40.
+**How the stake was acquired:** Block / bulk deal + Share purchase (buyout) + Open offer — Tata Steel bought 9.91% from S Gupta Holding by block deal at ₹2,100 on 23 November 2026, held in escrow. It will buy another 6.57% off-market at ₹2,100 after the open offer, subject to CCI approval. The open offer is for up to 26% at ₹2,301.40.
 
-**Share price since the announcement:** ₹1,670.00 (2026-11-23) → ₹1,587.40 on 2026-12-01: −4.9% in 1 months (under a year: not annualised); Nifty 500 +2.1% over the same days. Price only, dividends not included.
-
-**How it was structured:** Tata Steel buys S Gupta Holding's 26.38% at ₹2,100 in three tranches: a 9.91% block deal into escrow on signing, 11.90% off-market at closing, which passes control, and 4.57% by 31 March 2028. A mandatory open offer for 26% at ₹2,301.40 runs alongside. The Guptas are then reclassified as public.
+**How it was structured:** On 23 Nov 2026 Tata Steel bought 9.91% from S Gupta Holding by block deal, held in escrow, under an SPA that triggered a 26% open offer. On 1 Dec the amendment cut Tranche 2 to 6.57% and dropped Tranche 3 and the Gupta reclassification. On completion Tata holds 16.47% plus any tendered shares, and S Gupta Holding keeps 9.91%.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| share purchase agreement | S Gupta Holding | Tata Steel (all three tranches) | 73,860,062 | 26.38% | ₹2,100 | ₹15,510.61 crore | pending |
-| block or bulk deal | S Gupta Holding | Tata Steel (tranche 1, escrow) | 27,738,075 | 9.91% | ₹2,100 | — | pending |
-| off-market transfer | S Gupta Holding | Tata Steel (tranche 2) | 33,319,009 | 11.9% | ₹2,100 | — | pending |
-| off-market transfer | S Gupta Holding | Tata Steel (tranche 3) | 12,802,978 | 4.57% | ₹2,100 | — | pending |
+| block or bulk deal | S Gupta Holding | Tata Steel | 27,738,075 | 9.91% | ₹2,100 | — | completed |
+| share purchase agreement | S Gupta Holding | Tata Steel | 18,383,912 | 6.57% | ₹2,100 | ₹3,860.62 crore | pending |
 | open offer | public shareholders | Tata Steel | 72,806,387 | 26% | ₹2,301.40 | ₹16,755.66 crore | pending |
-| reclassification of promoters | Gupta promoter family | public category | — | — | — | — | pending |
+| share purchase agreement | S Gupta Holding | Tata Steel | 12,802,978 | 4.57% | ₹2,100 | — | lapsed or nil |
+| reclassification of promoters | Gupta promoter group | public category | — | — | — | — | lapsed or nil |
 
-*Still pending:* share purchase agreement (Tata Steel (all three tranches)): waits on Antitrust approvals and SPA conditions for tranches 2 and 3; block or bulk deal (Tata Steel (tranche 1, escrow)): waits on Execution not confirmed in documents; escrow release for voting; off-market transfer (Tata Steel (tranche 2)): waits on Antitrust approvals (CCI) and other SPA conditions; off-market transfer (Tata Steel (tranche 3)): waits on Tranche 2 closing; SPA conditions; due by 31 March 2028; open offer (Tata Steel): waits on Antitrust approvals, US SEC exemption, offer documents and tendering; reclassification of promoters (public category): waits on Tranche 2 closing; Regulation 31A reclassification.
+*Still pending:* share purchase agreement (Tata Steel): waits on CCI approval; within 26 weeks of offer completion; open offer (Tata Steel): waits on Detailed public statement, letter of offer, CCI approval and SEC exemption.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,686.10 | −0.6% | — | — | — | **28.3%** | *NSE shareholding register* |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 28.25%)* | — | — | ₹2,190.10 | +0.1% | +29.9% | — | — | **28.18%** | *NSE shareholding register* |
-| 2026-11-19 | Moneycontrol reported that the promoter family was exploring a stake sale worth over ₹32,000 crore including an open offer. | — | — | ₹2,147.90 | −0.6% | −1.9% | — | — | — | Company clarification, 20 Nov 2026 |
-| 2026-11-20 | The company told the exchanges it had received no communication from its promoters about a sale and called the report speculative. | — | — | ₹2,121.60 | −1.2% | −1.2% | — | — | — | Company clarification, 20 Nov 2026 |
-| 2026-11-22 | Tata Steel signed agreements to transfer its tubes business and sell Tata Steel Colors to the company. | — | — | ₹1,670.00 (next session, 2026-11-23) | −21.3% | −21.3% | 0% | — | — | Public Announcement, 23 Nov 2026 |
-| 2026-11-23 | The board approved the company becoming a party to the share purchase agreement for limited purposes. **Control: Gupta promoter group.** | — | — | ₹1,670.00 | −21.3% | −21.3% | 0% | 26.6% | — | Board Meeting Outcome, 23 Nov 2026 |
-| 2026-11-23 | S Gupta Holding, Tata Steel and the company signed the agreement to sell 73,860,062 shares with control in three tranches. **Control: Gupta promoter group.** | — | ₹2,100 | ₹1,670.00 | −21.3% | −21.3% | 0% | 26.6% | — | Board Meeting Outcome, 23 Nov 2026 |
-| 2026-11-23 | Tranche 1 was to be sold through the morning block deal window and credited to a share escrow without voting rights. **Control: Gupta promoter group.** | 27,738,075 shares (9.91%) | ₹2,100 | ₹1,670.00 | −21.3% | −21.3% | — | — | — | Public Announcement, 23 Nov 2026 |
-| 2026-11-23 | Tata Steel announced a mandatory open offer for 72,806,387 shares, 26.00% of expanded capital, from public shareholders. **Control: Gupta promoter group.** | — | ₹2,301.40 | ₹1,670.00 | −21.3% | −21.3% | — | — | — | Public Announcement, 23 Nov 2026 |
-| 2026-12-01 | This was the deadline for publishing the Detailed Public Statement; the documents do not confirm that it was published. | — | — | ₹1,587.40 | −1.0% | −5.0% | — | — | — | Public Announcement, 23 Nov 2026 |
-| 2028-03-31 | This is the last date for the off-market transfer of tranche 3, 12,802,978 shares (4.57%), to Tata Steel. **Control: Tata Steel.** | — | ₹2,100 | — | — | — | 26.38% | — | — | Public Announcement, 23 Nov 2026 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **28.3%** | *NSE shareholding register* |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 28.25%)* | — | — | — | — | — | — | — | **28.18%** | *NSE shareholding register* |
+| 2026-11-20 | APL Apollo called a 19 Nov Moneycontrol stake-sale report speculative and said its promoters had not told it of any sale. **Control: Sanjay Gupta family.** | — | — | — | — | — | — | — | — | Clarification, 20 Nov 2026 |
+| 2026-11-22 | Tata Steel signed agreements to transfer its tubes business and Tata Steel Colors to APL Apollo. **Control: Sanjay Gupta family.** | — | — | — | — | — | — | — | — | Public Announcement, 23 Nov 2026 |
+| 2026-11-23 | APL Apollo's board approved the company becoming a party to the share purchase agreement. **Control: Sanjay Gupta family.** | — | — | — | — | — | — | 26.6% | — | Board outcome, 23 Nov 2026 |
+| 2026-11-23 | S Gupta Holding agreed to sell Tata Steel 26.38% in three tranches at ₹2,100, with control passing to Tata. **Control: Sanjay Gupta family.** | — | ₹2,100 | — | — | — | — | — | — | Board outcome, 23 Nov 2026 |
+| 2026-11-23 | Tata Steel bought Tranche 1 by morning block deal, and the shares went into an escrow account without voting rights. **Control: Sanjay Gupta family.** | 27,738,075 shares (9.91%) | ₹2,100 | — | — | — | 9.99% | 16.61% | — | Board outcome, 1 Dec 2026 |
+| 2026-11-23 | Kotak, for Tata Steel, announced a mandatory open offer for 26% at ₹2,301.40 per share. **Control: Sanjay Gupta family.** | — | ₹2,301.40 | — | — | — | — | — | — | Public Announcement, 23 Nov 2026 |
+| 2026-11-27 | SEBI allowed Tata Steel to publish the detailed public statement by 8 December instead of 1 December. | — | — | ₹1,587.70 (next session, 2026-12-04) | — | — | — | — | — | Corrigendum to PA, 1 Dec 2026 |
+| 2026-11-29 | APL Apollo called a board meeting to consider stakeholder feedback on the Tata Steel transactions. | — | — | ₹1,587.70 (next session, 2026-12-04) | — | — | — | — | — | Board outcome, 1 Dec 2026 |
+| 2026-12-01 | Tata Steel ended the tubes-business and Tata Steel Colors agreements, and the contract-manufacturing MOU with SG Tech was also ended. | — | — | ₹1,587.70 (next session, 2026-12-04) | — | — | 9.99% | 16.61% | — | Board outcome, 1 Dec 2026 |
+| 2026-12-01 | The board approved the SPA amendment: Tranche 2 cut to 6.57%, Tranche 3 dropped, Guptas keep 9.99% and stay promoters. | — | ₹2,100 | ₹1,587.70 (next session, 2026-12-04) | — | — | 9.99% | 16.61% | — | Board outcome, 1 Dec 2026 |
+| 2026-12-01 | A corrigendum to the public announcement put Tata's total purchase from S Gupta Holding at 16.47%, with no reclassification of promoters to public. | — | ₹2,301.40 | ₹1,587.70 (next session, 2026-12-04) | — | — | — | — | — | Corrigendum to PA, 1 Dec 2026 |
+| 2026-12-08 | *Tata Steel Limited (not a promoter) acquired via open market, trades of 23-NOV-2026 to 23-NOV-2026* *— holds 9.99% after* | 9.99% of the capital | — | ₹1,568.20 | +0.5% | −1.2% | — | — | — | *Reg 29 disclosure* |
 
-**Share price over the change:** ₹1,696.00 on 2025-09-29, the last close before the first step → ₹1,587.40 on 2026-12-01: **−6.4%** (Nifty 500 +6.6% over the same days).
+**Before:** S Gupta Holding held 26.60% (26.38% fully diluted). Promoter group in total held 28.18% (30 Sep 2026). Tata Steel held nil. Public holding not stated.
 
-**Before:** S Gupta Holding 26.60% of paid-up capital (26.38% fully diluted); other Gupta promoters 1.58%; promoter group 28.18% at 30 September 2026; Tata Steel nil; public not stated.
+**After:** Tata Steel will hold 16.47%, up to 42.47% if the offer is fully taken up, and will become promoter with control. S Gupta Holding keeps 9.91% as co-promoter.
 
-**After:** On completion Tata Steel holds 26.38% of expanded capital with no tenders, or 52.38% if the open offer is fully tendered, as sole promoter. S Gupta Holding holds nil; Guptas become public.
+**Still to come:** Detailed public statement and draft letter of offer were due by 8 Dec 2026 (no filing provided). Then CCI approval and SEC exemption, the open offer (dates not stated), and Tranche 2 within 26 weeks of offer completion.
 
-**Still to come:** Detailed Public Statement (due by 1 December 2026), letter of offer and tendering dates not stated; antitrust approvals and US SEC exemption; tranche 2 closing and Gupta reclassification, dates not stated; tranche 3 by 31 March 2028.
-
-- In the documents: “Upon closing, Tata Steel Limited will acquire control of the Company and is expected to be classified as a promoter.”
+- In the documents: “Shri Sanjay Gupta will continue to be a promoter of the Company, and the existing promoter and promoter group of the Company will not be reclassified as 'public' shareholders;”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 28.3% (2025-09-30) → 28.27% (2025-12-31) → 28.25% (2026-03-31) → 28.25% (2026-06-30) → 28.18% (2026-09-30)
 
-*Filings read for the ownership:* [2026-11-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075045_SE_Disclosure.pdf) · [2026-11-23 Agreements](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075831_SE_Disclosure.pdf) · [2026-11-23 General Updates](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026083014_Open.pdf) · [2026-11-23 Public Announcement-Open Offer](https://nsearchives.nseindia.in/corporate/team_sandeshc_23112026125413_APL.zip) · [2026-11-20 General Updates](https://nsearchives.nseindia.in/corporate/APLAPOLLO_20112026081257_Intimation.pdf)
+*Filings read for the ownership:* [2026-12-01 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_01122026180230_APL_Apollo__2_.pdf) · [2026-12-01 General Updates](https://nsearchives.nseindia.in/corporate/APLAPOLLO_01122026182619_PA_Annoucement_receipt_intimation.pdf) · [2026-11-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075045_SE_Disclosure.pdf) · [2026-11-23 Agreements](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075831_SE_Disclosure.pdf) · [2026-11-23 General Updates](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026083014_Open.pdf) · [2026-11-23 Public Announcement-Open Offer](https://nsearchives.nseindia.in/corporate/team_sandeshc_23112026125413_APL.zip) · +1 more
 
 ### 2. Financials — the last three years
 
@@ -83,7 +81,7 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 18,119 | 20,690 | 23,079 |
 | Sales growth (%) | 12.1 | 14.2 | 11.5 |
-| Operating profit (₹ cr) | 1,193 | 1,199 | 1,802 |
+| Operating profit (₹ cr) | 1,193 | 1,199 | 1,808 |
 | Operating profit margin (%) | 6.6 | 5.8 | 7.8 |
 | PAT (₹ cr) | 732 | 757 | 1,203 |
 | PAT growth (%) | 14.0 | 3.4 | 58.9 |
@@ -99,33 +97,32 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/APLAPOLLO.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹2,121.60 on 2026-11-20 (the close before) → ₹1,481.50 on 2026-11-26: **-30.2%**; Nifty 500 -0.0% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**S Gupta Holding Private Limited** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 26.60% of paid-up capital (26.38% fully diluted) → 0%.
+No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Tata Steel Limited** (strategic buyer) — the incoming owner. Holding after: 26.38% of expanded capital before open-offer acceptances; up to 52.38% if the open offer is fully tendered.
+**Tata Steel Limited** (strategic buyer) — the incoming owner. Holding after: 16.47% of expanded capital from the SPA; up to 42.47% if the open offer is fully accepted.
 
 The incoming owner, read in full from the ownership documents:
 
-- **Control after:** Tata Steel (sole), once the second tranche closes
-- **Who they are:** Tata Steel is a listed Indian steel company headquartered at Bombay House, Mumbai, and part of the Tata Steel Group. It already makes steel tubes, pipes and cold-rolled and coated products, and supplies hot rolled coils to APL Apollo. Its standing is otherwise not stated.
-- **Who controls them:** Tata Sons Private Limited is named as the promoter of Tata Steel; its stake is not stated.
+- **Beside them, staying as promoter:** Sanjay Gupta family (S Gupta Holding Private Limited), 26.6% → 9.99%
+- **Control after:** Tata Steel acquires control as promoter; Gupta family stays co-promoter
+- **Who they are:** Tata Steel is a Mumbai-based steelmaker in the Tata Steel Group. It already supplies hot-rolled coils to APL Apollo. It makes steel tubes at Jamshedpur, Hosur and Sahibabad, and cold-rolled and coated steel at Khopoli.
+- **Who controls them:** Tata Sons Private Limited is named as Tata Steel's promoter. The documents do not state the size of its stake.
 - **Kind of owner:** strategic buyer in the same industry
-- **What else they own:** Tata Steel Colors Private Limited (formerly Tata Bluescope Steel); Tata Steel Downstream Products Limited; Tubes and pipes plants: Jamshedpur, Hosur, Sahibabad; Khopoli integrated downstream steel facility
-- **Their record:** Not stated. The documents give no history of earlier acquisitions or other listed companies it runs; they show only that it already runs tube, pipe and coated-steel operations and that its registration number indicates incorporation in 1907.
-- **Why they are buying:** No rationale is spelled out. The documents show Tata Steel wants control of APL Apollo and, through agreements signed a day earlier, will move its own tubes, pipes and coated-steel businesses into the company.
-- **What they plan for the company:** Tata Steel says it will not delist the company. It intends to continue APL Apollo's business together with its transferred tubes and pipes business and Tata Steel Colors. Merger, name, dividend and asset plans are not stated.
-- **Board and management changing with it:** Tata Steel may nominate directors from closing, but no names are given. No change of CEO, MD or CFO is stated, and management and control stay unchanged until closing.
-- **Stake and price:** 26.38% bought from the seller at ₹2,100 a share (about ₹15,511 crore), plus an open offer for 26% at ₹2,301.40 (up to ₹16,756 crore). This could take the holding to 52.38%. Premium to market is not stated.
-- **How it is paid for:** All cash. Tata Steel confirms adequate resources and firm financing arrangements, but the split between own funds and debt is not stated.
-- **Approvals:** Pending: Competition Commission of India clearance, any overseas antitrust approvals and an exemption from the US SEC for the open offer. None is stated as obtained.
-- **Concerns the documents disclose:** No litigation or penalties are stated. Tata Steel may withdraw the offer if approvals fail; first-tranche shares sit in escrow without votes; Tata Steel is also selling its own businesses to the company.
-- **What the documents do not say:** Tata Steel's revenue, profit, debt and acquisition record; the price APL Apollo pays for the transferred businesses; funding sources; named board nominees; future management.
-- **In the documents:** “The Acquirer has no intention to delist the Target Company pursuant to this Open Offer in accordance with the SEBI (SAST) Regulations and the SEBI (Delisting of Equity Shares) Regulations, 2021.”
+- **What else they own:** Tata Steel Colors Private Limited (formerly Tata Bluescope Steel); Steel tubes business at Jamshedpur, Hosur, Sahibabad; Khopoli integrated downstream steel facility
+- **Their record:** Not stated. The documents give no history of earlier acquisitions or how they went. Tata Steel's company registration number (CIN) suggests it was incorporated in 1907 and is a listed company, but the filings say nothing more.
+- **Why they are buying:** The documents say Tata Steel wants to take control of APL Apollo and become its promoter. Originally it planned to fold its own tubes business and Tata Steel Colors into APL Apollo, but it cancelled both deals on 1 December 2026.
+- **What they plan for the company:** Tata Steel will not delist APL Apollo. The plans to transfer its tubes business, sell Tata Steel Colors to APL Apollo and set up a contract-manufacturing arrangement were all cancelled after stakeholder feedback. The documents state no other plans for the business, dividends or name.
+- **Board and management changing with it:** Tata Steel may nominate directors once the open offer is complete. Sanjay Gupta stays a promoter and becomes non-executive Vice Chairman for 36 months, subject to shareholder approval. No change of CEO, MD or CFO is stated.
+- **Stake and price:** Tata Steel is buying 16.47% from S Gupta Holding at ₹2,100 a share, about ₹9,686 crore. It has offered ₹2,301.40 a share for another 26%, worth up to ₹16,756 crore. Its stake would be 16.47% to 42.47%, depending on how many shares are tendered.
+- **How it is paid for:** Payment is in cash. Tata Steel confirms it has adequate resources and firm financing arrangements but does not say whether it is using its own funds or debt.
+- **Approvals:** Still pending: Competition Commission of India approval for the second tranche, any overseas antitrust approvals, a US SEC exemption for the offer, and shareholder approval for Gupta's new role. SEBI allowed the detailed public statement to be published by 8 December 2026.
+- **Concerns the documents disclose:** No litigation or penalties against Tata Steel are disclosed. The deal was cut back within eight days after stakeholder feedback. The first 9.91% sits in escrow without voting rights. Tata Steel already sells hot-rolled coils to APL Apollo.
+- **What the documents do not say:** The documents do not give Tata Steel's revenue, profit, debt or net worth, how it is funding the deal, its record with acquisitions, why it cancelled the asset transfers, or its pricing terms for the coils it supplies to APL Apollo.
+- **In the documents:** “Tata Sons Private Limited is the promoter of the Acquirer”
 
 The incoming owner is itself in the universe (TATASTEEL) — its last three years:
 
@@ -148,11 +145,11 @@ The incoming owner is itself in the universe (TATASTEEL) — its last three year
 | Working-capital days | -59.0 | -50.0 | -56.0 |
 
 
-*Leaving:* Gupta promoter family (S Gupta Holding Private Limited), 26.6% → 0%; Gupta promoter family (Other promoters and promoter group members), was 1.58% — founder family.
+*Nobody is leaving as promoter.*
 *The company:* Mar 2026: sales ₹23,079 cr (+11.5%), operating margin 7.8%, PAT ₹1,203 cr (+58.9%), ROCE 32.0%.
-*Documents:* [2026-11-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075045_SE_Disclosure.pdf) · [2026-11-23 Agreements](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075831_SE_Disclosure.pdf) · [2026-11-23 General Updates](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026083014_Open.pdf) · +2 more · [full detail](companies/APLAPOLLO.md)
+*Documents:* [2026-12-01 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_01122026180230_APL_Apollo__2_.pdf) · [2026-12-01 General Updates](https://nsearchives.nseindia.in/corporate/APLAPOLLO_01122026182619_PA_Annoucement_receipt_intimation.pdf) · [2026-11-23 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/APLAPOLLO_23112026075045_SE_Disclosure.pdf) · +4 more · [full detail](companies/APLAPOLLO.md)
 
-What the documents say about them: “Tata Steel Limited, Bombay House, Mumbai, part of the Tata Steel Group; its promoter is Tata Sons Private Limited. It supplies hot rolled coils to the company and is not related to the company's promoters.”
+What the documents say about them: “Tata Steel Group company whose promoter is Tata Sons Private Limited. It already supplies hot rolled coils to the Company and is not related to the promoter group.”
 
 The buyer is itself in the universe (TATASTEEL); its own last three years:
 

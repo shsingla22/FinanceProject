@@ -1,0 +1,715 @@
+{
+ "symbol": "CORONA",
+ "stamp": "4f6ab0acbc1bee31e3cc2fa9c9289312",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:59",
+ "usage": {
+  "input": 118721,
+  "output": 12566,
+  "seconds": 101
+ },
+ "cost_usd": 0.726204,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1558.0,
+   "sales_prev_ttm_cr": 1300.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 441.0,
+   "sales_growth_latest_quarter": 0.2216066481994461,
+   "opm_pct": 22.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 510
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847935",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734940",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628170",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527756",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106495117",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837507",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106720013",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Appointment of Compliance Officer'.",
+    "doc_id": "106468419",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Appointment of Registrarand Transfer Agent'.",
+    "doc_id": "106468453",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation pursuant to Regulation 8(2)'.",
+    "doc_id": "106468464",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation under Regulation 30(5)'.",
+    "doc_id": "106468470",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Commencement of Commercial Production'.",
+    "doc_id": "106473848",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Intimation for Appointment of Investor Relations Agency'.",
+    "doc_id": "106475559",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Intimation for Updation of CIN of the Company'.",
+    "doc_id": "106485383",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Outcome of Board Meeting — Board meeting held on January 02, 2026.",
+    "doc_id": "106486363",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Press Release on financial results for Q2FY26 \".",
+    "doc_id": "106486409",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Outcome of Board Meeting — CORONA Remedies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106486421",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501342",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Press Release\".",
+    "doc_id": "106503563",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Intimation of violation under the Company''s Code of Conduct for Regulating, Monitoring and Reporting of Insider Trading in securities and the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106513607",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — CORONA Remedies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516367",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release on financial results for Q3FY26\".",
+    "doc_id": "106516432",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled CORONA Remedies announces strategic acquisition of Wokadine® in India .",
+    "doc_id": "106574932",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Board at its meeting held today, i.e. May 11, 2026 has, inter alia, considered and approved the following:(i) audited Standalone and Consolidated Financial Results along with Audit Reports of the Company for the fourth quarter and year ended March 31, 2026;(ii) recommended final dividend of &#8377; 10/- (100%) per equity share of face value of &#8377; 10/- each to the shareholders for their approv",
+    "doc_id": "106617067",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Press Release on Financial Results of the Company for Q4FY26 and year ended March 31, 2026\".",
+    "doc_id": "106617117",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in ManagementRe-appointment of M/s. Dhara Patel, peer reviewed Company Secretary Firm (ACS- 29198/C.P. No.-10979) as the Secretarial Auditor of the Company for a period of five consecutive years commencing from the Financial Year 2026-27",
+    "doc_id": "106617187",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in ManagementAppointment of M/s. Shah & Shah Associates, Chartered Accountants as Internal Auditor of the Company for the Financial Year 2026-27",
+    "doc_id": "106617188",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — change in ManagementRe-appointment of M/s. Manish B. Analkat, as Cost Auditor of the Company for the Financial Year 2026-27",
+    "doc_id": "106617189",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106617190",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106618622",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106633532",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release - Receipt of EU-GMP Certificate\".",
+    "doc_id": "106645227",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — Communication to Shareholders - Annual Report 2025-26",
+    "doc_id": "106663770",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Commencement of commercial production/operations — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Commencement of Commercial Production",
+    "doc_id": "106681568",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Press Release for Commencement of Commercial Production\".",
+    "doc_id": "106681580",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — CORONA Remedies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719502",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release on Unaudited financial results for Q1FY27\".",
+    "doc_id": "106719524",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Machine Readable Financial results for Q1 2026-27'.",
+    "doc_id": "106731220",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — receipt of GMP Compliance Certification from Brazilian Health Regulatory Agency, ANVISA, Brazil for OSD manufacturing facility and Hormone manufacturing facility of the Company, both located at Bhayla, Ahmedabad.",
+    "doc_id": "106824456",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press Release on GMP Compliance Certification from Brazilian Health Regulatory Agency, ANVISA, Brazil\".",
+    "doc_id": "106825288",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — CORONA Remedies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837144",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Unaudited Financial Results of the Company for second quarter and half year ended on September 30, 2026.\"",
+    "doc_id": "106837205",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106843066",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CORONA Remedies is an India-focused branded prescription drug maker. India contributed 97.1% of revenue in H1 FY27 and chronic and sub-chronic therapies about 72.1%. It sells to specialist and super-specialist doctors across four core therapies, with MAT Sep-26 domestic sales of ₹514.1 crore in Women's Healthcare, ₹456.2 crore in Cardio-Diabeto, ₹221.3 crore in Pain Management and ₹56.1 crore in Urology. Exports are a small B2B business of ₹25.3 crore in H1 FY27, and 33 'engine' brands make up about 79% of domestic sales.",
+  "new": [
+   {
+    "name": "Infertility (IVF) division and the Bayer Zydus brand portfolio",
+    "kind": "business_line",
+    "what": "In July 2025 the company bought seven brand trademarks from Bayer Zydus. These include the infertility brands Fostine R (recombinant FSH), Menodac and Ovidac, and the antiplatelet brand Noklot. It set up a dedicated IVF task force of 46 medical representatives in Q4 FY26 and relaunched the brands. This takes its women's healthcare franchise into core infertility treatment, which it previously did not supply.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Brands acquired July 2025; IVF task force formed in Q4 FY26 and selling from April 2026; Noklot launched in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": 7,
+     "revenue_period": "Q1 FY27 (Bayer Zydus portfolio)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 7,
+     "target": "First, we will focus to make this portfolio INR 50 crore to INR 100 crore",
+     "market": "About Rs. 1,500 crore of IVF market and about 800 crore of anti-platelet or anti-coagulant market"
+    },
+    "numbers_note": "The ₹7 crore revenue is the Q1 FY27 figure management gave for the Bayer Zydus portfolio. The ₹7 crore in capex_cr is the acquisition cost, not plant capex. The IVF task force productivity was stated as about ₹7 lakh per rep per month after six months, with ₹8–9 lakh expected by year-end.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's first target for the portfolio is ₹50–100 crore. That equals about 3–6% of trailing sales of ₹1,558 crore, and less once those sales grow over three years.",
+    "earnings_effect": "Not stated directly. The Bayer brands add amortisation: the acquisition cost is amortised over 10 years, and the Q4 FY26 margin dip was partly due to the cost of forming the infertility division.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As of now, we have reached about INR7 lakh PCPM in the first 6 months of time and I think so by year-end we are expecting about INR8 lakh to INR9 lakh of PCPM"
+     },
+     {
+      "doc": "T3",
+      "quote": "First, we will focus to make this portfolio INR 50 crore to INR 100 crore and then definitely this brand has a potential to become big."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have given about INR7 crores as the, you know, acquisition cost and in the quarter, we have recovered INR7 crores out of it."
+     }
+    ],
+    "watch": "The business is only six months old, no division-level revenue has been disclosed since Q1, and management said it is too early to judge the IVF ramp-up."
+   },
+   {
+    "name": "Generic semaglutide (GLP-1) brands Wyntide and Tyvenza",
+    "kind": "product",
+    "what": "The company entered the GLP-1 market when the semaglutide injectable patent expired in March 2026. It launched two brands: Wyntide for specialists and endocrinologists, and Tyvenza for tier-2 and tier-3 markets. The product is made by partner manufacturer MSM. Management says the company ranks in the top 10 in the generic semaglutide market.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched around March 2026 at patent expiry.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "top 10 position in the semaglutide market",
+     "market": "INR1,200 crores to INR1,400 crores market of semaglutide in the first year (T1)"
+    },
+    "numbers_note": "Management's first-year market estimate has fallen over time: ₹2,000–2,500 crore in May 2026 (T3), ₹1,500–1,800 crore in August (T2) and ₹1,200–1,400 crore in November (T1). No company revenue for the brands is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a market size but no company revenue or share target, so the brands cannot be sized against ₹1,558 crore of sales.",
+    "earnings_effect": "Not stated. Management said launch-related sales and distribution costs could be somewhat higher in the launch quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are today also, we are in top 10 as far as companies is concerned, as far as semaglutide is semaglutide market is, and we expect around INR1,200 crores to INR1,400 crores market of semaglutide."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, our focus is more on the existing 33 engine brands, which contribute about 80% of India business and are growing more than 22% internally."
+     }
+    ],
+    "watch": "The market estimate has been cut twice, the company depends on a third-party manufacturer, and management itself puts semaglutide behind its engine brands."
+   },
+   {
+    "name": "Biosimilar and biologic launches (denosumab, recombinant FSH)",
+    "kind": "product",
+    "what": "In FY26 the company entered biosimilars and biologics. It launched Tricium DnaB (denosumab) for osteoporosis and Fostine R (recombinant FSH) for infertility, and lists its semaglutide brands in the same group. This is a new technology class for a company that has so far sold oral and topical formulations.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market size is given for the biosimilar launches.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also have marked our enfry into the biosimilars and biologics market with the launch of three biosimilar products in FY26, that is Fostine R, Tricium DnaB, Wyntide and Tyvenza."
+     },
+     {
+      "doc": "T4",
+      "quote": "In the Quarter 4, we are eyeing on launching three biosimilars one about denosumab that is you know Tricium DnaB which strengthens our osteoporosis segment"
+     }
+    ],
+    "watch": "These products rely on in-licensing or partners, and no sales traction has been reported."
+   },
+   {
+    "name": "Wokadine acquisition (povidone iodine)",
+    "kind": "acquisition",
+    "what": "On 30 March 2026 the company bought Wokadine from Dr. Reddy's. Wokadine is ranked #2 in India's povidone iodine market, which the company did not serve before. The company is changing the brand's business model, emphasising its non-NLEM (non-price-controlled) packs, and targets 25% annual growth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "30 March 2026",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "FY26 (internal revenue under Dr. Reddy's)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 97,
+     "capex_cr": null,
+     "target": "25% CAGR for Wokadine over 3 to 4 years",
+     "market": "₹648 Cr Povidone Iodine market"
+    },
+    "numbers_note": "The ₹97 crore purchase price excludes GST. It is amortised over 10 years, about ₹10 crore a year. T3 gives the market as 630-plus crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Doubling from ₹20 crore to ₹40 crore over three years (management's stated aim) would be about 2.6% of today's ₹1,558 crore sales, and under 2% of a company growing at its guided 15%.",
+    "earnings_effect": "Amortisation of about ₹10 crore a year weighs on profit after tax. Management expects about 400 basis points of gross margin improvement in the brand in year one. Most of its SKUs are under NLEM price control.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The integration and change in business model are a little slower than expected."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are still very confident in achieving 25% CAGR for Wokadine over 3 to 4 years."
+     },
+     {
+      "doc": "T2",
+      "quote": "So yes, so Wokadine we acquired for INR97 crores plus GST."
+     }
+    ],
+    "watch": "Sales have only been held at the base level so far, and integration is running slower than planned."
+   },
+   {
+    "name": "EU-GMP women's hormone manufacturing plant at Bhayla",
+    "kind": "capacity",
+    "what": "The company commissioned a dedicated hormone plant on 30 June 2026. It has capacity for 194 million tablets and capsules and 1.5 million ointments and gels. It holds EU-GMP (May 2026) and ANVISA Brazil (October 2026) certification. Hormone products previously made at Solan are moving here, and the plant is the base for export dossiers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "first year I think so the turnover ratio will be little less than one and then moving ahead, we will go to the turnover ratio of three",
+     "market": null
+    },
+    "numbers_note": "Management says hormones are about 30% of Women's Healthcare, which is itself about 30% of domestic sales. Much of the plant's early output is therefore existing revenue moving from another plant, not new sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "An asset turn of 3x on ₹130 crore implies output of roughly ₹390 crore. However, management says the first two years will be mostly domestic products transferred from Solan, so the new revenue cannot be separated out.",
+    "earnings_effect": "Depreciation of about ₹6.5 crore a year (₹130 crore over 20 years), with under-recovery while asset turn is below 1x in FY27. Higher depreciation was cited for the lower Q2 FY27 PAT margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "from a capex standpoint, we had already invested a INR130 crores capex in our new EU GMP approved hormonal facility"
+     },
+     {
+      "doc": "T2",
+      "quote": "So INR130 crores capex divided by 20 if I just do, it comes to a INR6.5 crores a year."
+     }
+    ],
+    "watch": "Utilisation is low in year one, and the plant's value depends on export registrations that are 1–3 years away."
+   },
+   {
+    "name": "Hormone exports to regulated and semi-regulated markets",
+    "kind": "geography",
+    "what": "Using its EU-GMP, EAEU and ANVISA approvals and backward integration through La Chandra, the company is preparing 10–12 hormone dossiers. Partners will file them in Europe, Brazil, Mexico, CIS/Russia, Latin America and Asia. Exports today are a small B2B business, and the new markets are expected to contribute in about 2–3 years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EAEU GMP January 2026; dossiers in preparation through 2026",
+    "numbers": {
+     "revenue_cr": 25.3,
+     "revenue_period": "H1 FY27 (total exports)",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR60 crores to INR65 crores business as far as international is concerned this year, then about 15% growth next year; international less than 10% of total revenue after 2-3 years",
+     "market": null
+    },
+    "numbers_note": "The revenue and share figures are for the existing export business, not the new markets. T3 (May 2026) spoke of an 8–9% share in 3–4 years. T1 (November 2026) only says under 10%, with results in 2–3 years.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's ₹60–65 crore for FY27, growing about 15%, would be roughly ₹75–85 crore in two to three years. That is about 4% of today's ₹1,558 crore sales, and management caps international at under 10%.",
+    "earnings_effect": "Management says the B2B export model carries a lower gross margin but a higher EBITDA margin than the domestic business. Dossier costs are funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are trying to prepare about 10 to 12 dossiers and take them to the regulated, semi-regulated market."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, our core focus is on India business and international business; even after 2-3 years, international business would be less than 10% of total revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "In any B2B model, more or less, it's been less gross margin and more EBITDA."
+     }
+    ],
+    "watch": "International growth was soft in H1 FY27, and registrations depend on partners and on regulators' timelines."
+   },
+   {
+    "name": "Additional 400 million tablet capacity at Bhayla",
+    "kind": "capacity",
+    "what": "The company started commercial production on a new line at its Bhayla oral solid dosage facility on 22 December 2025. The line raises installed capacity by 400 million units. Before the expansion the facility was running at 93.58% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "22 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The expansion was funded through internal accruals. No capex figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is more capacity for existing products. No revenue is attached to it.",
+    "earnings_effect": "Not stated. It is funded internally and keeps in-house manufacturing at about 60–65% of volume.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "The additional production will raise the installed capacity by 400 million and available capacity by 240 million at the Facility."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we have just capitalized our 600 kg line which enhances our 40% capacity as of now."
+     }
+    ],
+    "watch": "Management says another plant will be needed by FY28–29."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Dr. Reddy's Laboratories",
+    "what": "Purchase of the Wokadine povidone iodine brand",
+    "opens": "Entry into the ₹648 crore povidone iodine market and greater reach with surgeons and ENT doctors",
+    "value_cr": 97,
+    "doc": "F016",
+    "quote": "today announced the acquisition of Wokadine® from Dr. Reddy’s Laboratories Ltd."
+   },
+   {
+    "date": "2025-07",
+    "kind": "acquisition",
+    "with": "Bayer Zydus Pharma",
+    "what": "Purchase of seven brand trademarks, including Noklot, Fostine, Menodac and Ovidac",
+    "opens": "Core infertility products and an antiplatelet franchise",
+    "value_cr": 7,
+    "doc": "T5",
+    "quote": "In the month of July 2025, CORONA had acquired seven brand trademarks from Bayer Zydus Pharma."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "MSM",
+    "what": "Contract manufacturing partner for semaglutide",
+    "opens": "Entry into the generic GLP-1 market without the company's own plant",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we arc in that market with MSM as the partner manufacturing company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Indian pharma market has accelerated to low double-digit growth, with volume growth returning.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As for PharmaTrac, the Indian pharmaceutical market registered its highest-ever monthly growth of 13.5% in September 2026."
+   },
+   {
+    "condition": "Raw material costs are rising after the geopolitical disturbance from late February 2026.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But the answer is yes, 100 basis point here and there we may get the hit and that's why we are trying to reduce other operating things"
+   },
+   {
+    "condition": "Non-price-controlled products can take price increases of up to 10% a year, and about 92% of the portfolio is outside NLEM price control.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And as far as non- NLEM is concemed, it's been always a 10% guideline."
+   },
+   {
+    "condition": "The semaglutide injectable patent expired in March 2026, opening the generic GLP-1 market.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "here if the 25th or 26th March 2026, GLP-1 off patent will come to the end, but at that time it is only for the injectable not for the oral."
+   },
+   {
+    "condition": "Price regulation: the NPPA issued a demand notice of about ₹4.88 crore under DPCO 2013, and the government may extend price controls.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F036",
+    "quote": "total demand amounting to ₹ 4,87,97,160/including interest and penalty."
+   }
+  ],
+  "summary": "Several new things are under way, but each is small against ₹1,558 crore of trailing sales. Growth of about 22% is still coming mainly from existing engine brands, and Wokadine added only about half a point of it. The most concrete new line is infertility. It is built on the Bayer Zydus brands and a 46-person IVF task force, and management's first target is ₹50–100 crore, or roughly 3–6% of current sales. The company has also entered generic semaglutide and biosimilars, but discloses no revenue, and its own estimate of the semaglutide market fell from ₹2,000–2,500 crore to ₹1,200–1,400 crore over the year. The ₹97 crore Wokadine acquisition (about ₹20 crore of sales, targeted to grow 25% a year) and the ₹130 crore EU-GMP hormone plant add amortisation and depreciation. Management blamed these charges for Q2 FY27 PAT growing only 15.3% against 22.2% revenue growth. The hormone plant supports an export push that management expects to stay under 10% of revenue, with about ₹60–65 crore of international sales this year. Still unproven: semaglutide traction, the IVF ramp-up, Wokadine's slower-than-planned integration, and export registrations that are 2–3 years away.",
+  "nothing_new_because": null
+ }
+}

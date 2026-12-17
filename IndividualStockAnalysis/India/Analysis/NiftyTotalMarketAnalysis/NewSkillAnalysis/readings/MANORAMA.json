@@ -1,0 +1,657 @@
+{
+ "symbol": "MANORAMA",
+ "stamp": "08dd090337dbec58a9985c18cadd517f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:33",
+ "usage": {
+  "input": 112248,
+  "output": 12811,
+  "seconds": 105
+ },
+ "cost_usd": 0.705212,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1605.0,
+   "sales_prev_ttm_cr": 1055.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 456.0,
+   "sales_growth_latest_quarter": 0.41176470588235303,
+   "opm_pct": 26.0,
+   "industry": "Other Food Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 545
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863787",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748791",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626386",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514522",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857670",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742785",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509633",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Manorama Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509644",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press Release on Unaudited Financial Results of Quarter and Nine months ended December 31, 2025\".",
+    "doc_id": "106509657",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106509681",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Intimation of Incorporation of Wholly Owned Subsidiary Company in Burkina Faso pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106528798",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106555906",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Manorama Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617240",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — \"Press Release on Annual Audited financial results (both standalone and consolidated) for quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106617287",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Manorama Industries Limited has submitted the Revised Annual Audited Financial Results (Standalone & Consolidated) for the Quarter and Financial Year ended March 31, 2026.",
+    "doc_id": "106617763",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release (Revised) — a revised press release dated May 11, 2026, titled \"Revised Press Release\".",
+    "doc_id": "106617765",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Audited Standalone and Consolidated Financial Statements for the Financial Year ended March 31, 2026.",
+    "doc_id": "106679073",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 29, 2026 in respect of QIP.",
+    "doc_id": "106680268",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026 in respect of closure of QIP issue",
+    "doc_id": "106684926",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026 in respect of QIP allotment.",
+    "doc_id": "106685114",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 09, 2026 in respect of incorporation of Wholly Owned Subsidiary Company in CHAD.",
+    "doc_id": "106692716",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary Company in Republic of Chad",
+    "doc_id": "106705030",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Disclosure of material issue — Manorama Industries Limited has informed regarding Disclosure of material issue.",
+    "doc_id": "106735573",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Manorama Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742489",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release for the Quarter ended June 30, 2026.\".",
+    "doc_id": "106742698",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106770499",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106770504",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 22, 2026.",
+    "doc_id": "106787494",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Manorama Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857556",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2026.",
+    "doc_id": "106857576",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation — Resignation of Mrs Vinita Ashish Saraf as Executive Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857644",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106857645",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106857646",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Mr Deep Saraf as Managing Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857647",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Mr Mudit Kumar Singh as Chairman & Executive Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857648",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Mr Mudit Kumar Singh as Chairman & Executive Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857649",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation — Resignation of Mr Ashish Ramesh Saraf as Chairman & Managing Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106857650",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release\".",
+    "doc_id": "106857661",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106857698",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106857704",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Manorama Industries makes specialty fats and butters from tree-borne seeds: sal and mango from Indian forests, and shea nuts and butter from West Africa. Its main products are cocoa butter equivalents (CBE), stearin, olein and exotic butters, sold under brands such as Milcoa to chocolate, confectionery and cosmetics makers including Ferrero, Mondelez, Mars, Hershey, Nestlé, L'Oréal and The Body Shop. CBE and stearin together are about 70-75% of sales (71.4% in FY26), and CBE alone is about 30%. Exports were 61% of H1 FY27 revenue. Sales were ₹1,605 crore over the last four quarters, and the latest quarter was ₹459 crore, up about 42% year on year, at a margin of about 26%.",
+  "new": [
+   {
+    "name": "Forward-integration complex: cocoa butter alternative / enzymatic CBE plant, third fractionation plant and new refinery",
+    "kind": "technology",
+    "what": "The company plans three linked plants in India. The first is a 75,000 TPA cocoa butter alternative (CBA) / ESOS plant, which uses enzymes to turn its own soft olein and other oils into hard fat for an 'enzymatic CBE'. The second is a 75,000 TPA solvent fractionation plant 3, and the third is a 90,000 TPA (300 TPD) refinery. Land has been bought and design and engineering are nearly finished. Some advances have been paid to equipment vendors, but most of the money is still to be spent. This is a new process technology and a different raw-material base. Its capacity would be larger than the existing 47,500 TPA of fractionation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced with the Q3 FY26 results in January 2026; land acquired; in planning and engineering stage as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 330,
+     "target": "more than 6x of asset turn on our forward integration project; commissioning targeted Q3-Q4 FY28; utilisation starting at 40%-50% and reaching 85%-90% in two to three years",
+     "market": null
+    },
+    "numbers_note": "Capex for the forward-integration part is stated as ₹330-340 crore in May 2026 and ₹300-330 crore in January 2026. It is part of the ₹460 crore programme. Across all projects, about ₹70-75 crore had been spent by November 2026, almost unchanged from August. Consolidated capital work in progress was ₹27 crore at September 2026. The November presentation no longer shows the ₹460 crore figure and marks the plan 'Subject to Board Recommended Modifications'.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A 6x asset turn on ₹330-340 crore of capex gives roughly ₹2,000 crore of sales at full use. In January 2026 management agreed that about ₹2,000 crore of top line could be added. That compares with ₹1,605 crore of sales today. Management expects only 40-50% utilisation in FY29, rising over two to three years. Even at half use, the plants would add about ₹1,000 crore, which would be more than a quarter of company sales by about FY30.",
+    "earnings_effect": "Management says the new products will not dilute margins and could do better than the current 25-27% EBITDA band once ramped up. Working capital is expected to be about 1-2 months, against 5-6 months in the existing business. Before FY29 it is an investment phase with no revenue.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Forward integration through setting up a manufacturing facility for cocoa butter alternatives with 75,000 metric tons per annum capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "that will help convert into a cocoa butter alternative segment, which will be called ECBE, enzymatic cocoa butter equivalent."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are expecting our project timelines towards financial year '28, which should be around Q3, Q4 of that particular financial year."
+     }
+    ],
+    "watch": "Spending barely moved between August and November 2026, the board may modify the plan, and the enzymatic process, product approvals and customer acceptance are all unproven at this scale."
+   },
+   {
+    "name": "Burkina Faso shea and mango kernel processing plant (backward integration)",
+    "kind": "capacity",
+    "what": "The company plans a 90,000 TPA factory in Burkina Faso to crush shea nuts and mango kernels close to where they are collected. Butter, rather than seed, would then be shipped to India for fractionation. It has signed an MoU with the Burkina Faso government and incorporated a subsidiary, Taang Kaam Industries SA, in January 2026. It has also acquired about 24 acres of land and is waiting for regulatory approvals. The plant is meant to cut freight costs, improve yield and free up Indian extraction capacity for sal and mango.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU and capex announced in FY26; subsidiary incorporated 16 January 2026; land acquired in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "payback period around 3 years once operational; commissioning targeted with the other projects around Q3-Q4 FY28",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as ₹120-130 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This plant lowers costs rather than adding outside sales. The CFO puts the benefit at about 2-3% at company level, and management cites a 3-year payback on about ₹120 crore.",
+    "earnings_effect": "Positive for margins: the CFO said 'hardly 2%-3% company level' of advantage, from lower freight and better yield.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "capex amount of around INR 120 odd crores towards our Burkina Faso project"
+     },
+     {
+      "doc": "T2",
+      "quote": "So we see a payback period, which should be around 3 years once the plant is operational in Burkina Faso."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see hardly 2%-3% company level, maybe we will get the advantage of this."
+     }
+    ],
+    "watch": "Land regulatory approvals are still pending and the project carries political and execution risk in West Africa."
+   },
+   {
+    "name": "Latin America: CBE and specialty-fat processing in Brazil with Dekel",
+    "kind": "geography",
+    "what": "Through its wholly owned subsidiary Manorama Latin America LTDA, the company has partnered with Dekel Agroindustria to process CBE and specialty fats in Brazil. It pays Dekel a processing cost per ton, with no profit sharing. The first commercial batch was made in Q3 FY26 and trial samples went to customers. The material is shipped from Indian plants. The aim is a local presence in a large consuming region.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First commercial production batch in Q3 FY26; trial production and sample shipments through FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the next few quarters, maybe in a year or so, we will see a gradual good ramp-up over the LATAM market",
+     "market": null
+    },
+    "numbers_note": "In January 2026 the CFO said 'more than 2,000 tons' for 'this year' in reply to a question about a 'Mexico plant'. It is unclear whether this refers to the Latin America operation. No revenue figure is given; consolidated revenue was only about ₹4-5 lakh above standalone in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give any revenue contribution. The volume is fed from Indian capacity that is already fully booked, so it shifts where sales are made rather than adding capacity.",
+    "earnings_effect": "Investment phase: management said Brazil is in a build-out phase, and the subsidiaries add operating costs without matching revenue for now.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "The first commercial production batch at Dekel was accomplished in Q3FY26 and trial samples were delivered to various customers."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's a processing cost which the company needs to pay them for processing of the per ton of our goods."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is happening gradually, and we believe that in the next few quarters, maybe in a year or so, we will see a gradual good ramp-up over the LATAM market as well."
+     }
+    ],
+    "watch": "Commercial volumes have stayed at trial level for about a year and depend on Indian capacity that is already fully booked."
+   },
+   {
+    "name": "CBE becoming a large part of the mix",
+    "kind": "product",
+    "what": "Cocoa butter equivalent is an existing product, but it has grown from about 10% of sales one to two years ago to about 30% now. With stearin, value-added products are about 75% of sales. Management credits this shift, together with higher plant use, for the rise in margins to the 25-27% range.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Rising over FY25-FY26; about 30% of sales since 9M FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "between 70%-80% should be the contribution from all this value-added production with existing capacity",
+     "market": null
+    },
+    "numbers_note": "FY26 CBE volume was about 7,500 tonnes and stearin about 8,000 tonnes.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "CBE is already about 30% of sales. With existing capacity, management sees value-added products holding at 70-80% of sales.",
+    "earnings_effect": "Higher margin: management credits the richer mix for the FY26 margin expansion.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "value-added product mix in terms of CBE was around 10% one, two years back. It is now 30% today."
+     },
+     {
+      "doc": "T4",
+      "quote": "CBE contribution to sales is around 30%."
+     }
+    ],
+    "watch": "Management says CBE prices are not linked to cocoa butter, but a 60% fall in cocoa prices could pressure CBE pricing at contract renewals."
+   },
+   {
+    "name": "Debottlenecking of existing fractionation plants (40,000 to 52,000 TPA)",
+    "kind": "capacity",
+    "what": "Fractionation plant 2 was raised from 25,000 to 32,500 TPA in March 2026, taking total capacity to 47,500 TPA. A further 4,500 TPA on plant 1 would take it to about 52,000 TPA, at a cost of only about ₹5-10 crore. This is the main driver of FY27 volume growth until the new plants arrive.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "7,500 TPA added in March 2026; remaining 4,500 TPA expected by end FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6,
+     "target": "85%-90% utilisation of existing capacity; remaining debottlenecking to be completed by end of this financial year",
+     "market": null
+    },
+    "numbers_note": "Cost is stated as ₹5-6 crore (August 2026) or under ₹8-10 crore for both plants (May 2026). Timing for the last 4,500 TPA slipped from 'around Q3' FY27 in August to 'by end of this financial year' in November.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The remaining 4,500 TPA is about 9.5% on top of 47,500 TPA, which is already about 85% used.",
+    "earnings_effect": "Operating leverage on existing assets at very low capex. Management keeps the 25-27% EBITDA band.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our solvent fractionation plant 2 increased installed capacity by 30% from 25,000 tons per annum to 32,500 tons per annum as part of an overall debottlenceking initiative."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect our debottleneck capacity also to be completed by end of this financial year."
+     }
+    ],
+    "watch": "After this step, growth until FY28 depends mainly on utilisation and 5-10% price increases, because capacity is close to fully booked."
+   },
+   {
+    "name": "West African sourcing subsidiaries",
+    "kind": "geography",
+    "what": "The company now has eight wholly owned subsidiaries across West and Central Africa, including one in Chad incorporated in July 2026. They buy shea nuts and butter directly. They brought shea purchasing forward this year, which pushed inventory to ₹1,000 crore.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Most incorporated in FY26; Chad on 20 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst stated that seven audited African subsidiaries lost ₹13.5 crore in FY26. Management attributed these losses to one-time set-up costs.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management describes them as procurement vehicles with no standalone revenue.",
+    "earnings_effect": "Operating costs without revenue weigh on consolidated margins for now. Management expects that drag to shrink as the entities scale.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And West African entities are mostly for cost procurement vehicles with no standalone revenue."
+     },
+     {
+      "doc": "F016",
+      "quote": "2026 pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we would like to inform you that a Wholly Owned Subsidiary (‘W0S’) of the Company has been incorporated on Monday, July 20, 2026 in Republic of Chad"
+     }
+    ],
+    "watch": "Earlier shea buying raised operating cash outflow to ₹252 crore in H1, and inventory still has to come down in H2."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "DEKEL Agroindustria (Brazil)",
+    "what": "Processing arrangement under which Dekel makes CBE and specialty fats in Brazil for Manorama Latin America LTDA, paid per ton processed",
+    "opens": "Local production presence in the Latin American market",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The company has entered into a strategic partnership with DEKEL Agroindustria (Dekel) to produce Cocoa Butter Equivalent (CBE) and specialty fats in Brazil."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of Burkina Faso",
+    "what": "MoU to set up a shea nut and mango kernel processing factory",
+    "opens": "Backward integration into seed crushing at the source of shea",
+    "value_cr": 120,
+    "doc": "P2",
+    "quote": "The Company has signed an MoU with the Government of Burkina Faso to establish a new factory for processing Shea Nuts and Mango Kernels through its proposed wholly owned subsidiary, Manorama Burkina Industries SA"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Land in Burkina Faso",
+    "what": "Purchase of about 10 hectares (24 acres) of land for the processing facility",
+    "opens": "A site for the African processing plant",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "In addition, we acquired approximately 10 hectares, 24 acres of land in Burkina Faso for a shea nut and mango nut processing facility with regulatory approvals currently in the progress."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for the company's specialty fats exceeds supply, and capacity is booked for about the next year",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "No, currently that way, no, because the product what we are manufacturing currently are short in supply only."
+   },
+   {
+    "condition": "Higher inbound freight costs from Red Sea disruption and fuel prices have cut gross margin by about 480 bps year on year",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have seen the transportation cost getting high over the last few months and few quarters."
+   },
+   {
+    "condition": "Rules in the EU and India allow up to 5% CBE in chocolate that still carries the 'chocolate' label",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "manufacturers are allowed to use up to 5% CBE in the finished chocolate product while retaining the ‘chocolate’ label"
+   },
+   {
+    "condition": "A sharp fall in cocoa prices; management says there is no direct link to its prices but admits indirect effects",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There are indirect impacts, but there are no direct kind of impact."
+   },
+   {
+    "condition": "A Customs inquiry into India-UAE CEPA duty benefits claimed on palm mid fraction imports; the company paid differential duty and is seeking recovery from the supplier",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F017",
+    "quote": "The Special Intelligence 8z Investigation Branch, Customs, Indore (\"SUB\") has initiated an inquiry under Section 108 of the Customs Act, 1962 in connection with the said imports"
+   }
+  ],
+  "summary": "Today's strong growth, about 42% year on year to ₹459 crore in the latest quarter, comes from more of the same rather than anything new. It is driven by debottlenecked fractionation capacity, now 47,500 TPA rising to about 52,000 TPA, and by CBE rising from about 10% to about 30% of sales. The largest genuinely new step is a forward-integration complex costing ₹330-340 crore. It comprises a 75,000 TPA enzymatic cocoa butter alternative plant, a 75,000 TPA fractionation plant and a 90,000 TPA refinery. At the stated 6x asset turn this could add about ₹2,000 crore of sales at full use, more than today's ₹1,605 crore, but it earns nothing before commissioning in Q3-Q4 FY28 and starts at only 40-50% utilisation in FY29. A ₹120-130 crore shea processing plant in Burkina Faso is meant to lift company margins by about 2-3% rather than add sales. The Brazil processing partnership with Dekel is still at trial volumes, and the new African and Latin American subsidiaries currently cost money without matching revenue. Management keeps EBITDA at 25-27% and says the new products should match or beat that. However, spending on the new projects has barely moved since August, the plan is now 'subject to board recommended modifications', and the enzymatic technology and land approvals are unproven. A ₹500 crore share placement completed in July 2026 means funding is not the constraint; execution is.",
+  "nothing_new_because": null
+ }
+}

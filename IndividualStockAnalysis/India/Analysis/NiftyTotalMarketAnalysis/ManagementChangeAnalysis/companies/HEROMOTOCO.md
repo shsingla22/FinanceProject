@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## HEROMOTOCO — Hero MotoCorp Ltd.
 
@@ -8,9 +8,9 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer** | Vikram Kasbekar (interim holder replaced; last day 2026-01-05) | Harshavardhan Chitale (external; from 2026-01-05) | effective | 2025-09-08 |
+| **Chief Executive Officer** | Vikram Kasbekar (interim holder replaced; last day 2026-01-04) | Harshavardhan Chitale (external; from 2026-01-05) | effective | 2025-09-08 |
 
-- **Why Vikram Kasbekar is leaving, in the filing's words:** “the office of the Acting Chief Executive Officer held by Mr. Vikram Kasbekar shall stand relinquished from the aforesaid date” Stays on as: Executive Director and Chief Technology Officer.
+- **Why Vikram Kasbekar is leaving, in the filing's words:** “Upon appointment of Mr. Harshavardhan Chitale as the Chief Executive Officer w.e.f. Monday, 5th January 2026, the office of the Acting Chief Executive Officer held by Mr. Vikram Kasbekar shall stand relinquished from the aforesaid date” Stays on as: Executive Director and Chief Technology Officer.
 - In the documents: “Pursuant to Regulation 30 of the Listing Regulations, we wish to inform that the Board of Directors at its meeting held today, viz. Monday, September 8, 2025, has appointed Mr Harshavardhan Chitale as the Chief Executive Officer of the Company w.e.f. Monday, 5th January 2026.” — [2025-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEROMOTO_13112025190842_OutcomeBM13112025.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025085018_Stkintimation.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025091820_Stkintimation08092025.pdf)
 
 *All 3 filing(s) read for the seats:* [2025-11-13 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HEROMOTO_13112025190842_OutcomeBM13112025.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025085018_Stkintimation.pdf) · [2025-09-08 Change in Management](https://nsearchives.nseindia.in/corporate/HEROMOTO_08092025091820_Stkintimation08092025.pdf)
@@ -36,8 +36,6 @@
 | Working-capital days | -17.0 | -11.0 | -31.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HEROMOTOCO.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹5,363.00 on 2025-09-05 (the close before) → ₹5,789.00 on 2026-11-26: **+7.9%**; Nifty 500 +5.5% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

@@ -1,0 +1,741 @@
+{
+ "symbol": "PARADEEP",
+ "stamp": "4a03f0fc5d7e5f9ac53b9377a226eb13",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:16",
+ "usage": {
+  "input": 38384,
+  "output": 12608,
+  "seconds": 97
+ },
+ "cost_usd": 0.405696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 23939.0,
+   "sales_prev_ttm_cr": 20560.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7364.0,
+   "sales_growth_latest_quarter": 0.07159487776484275,
+   "opm_pct": 6.0,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 426
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855285",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729225",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627740",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528345",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445523",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839781",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717378",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Allotment of Equity Shares pursuant to the composite scheme of arrangement by and amongst Mangalore Chemicals & Fertilizers Limited, Paradeep Phosphates Limited and their respective shareholdersand creditors",
+    "doc_id": "106459975",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Intimation of Listing of further issue of 22,16,23,331 Equity shares of Rs. 10/- each allotted pursuant to the Scheme of Amalgamation of Mangalore Chemicals & Fertilizers Limited with the Company'.",
+    "doc_id": "106484263",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Action(s) taken or orders passed — - Receipt of Seizure Memo from the customs Department.",
+    "doc_id": "106507481",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Paradeep Phosphates Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516461",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106516478",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Mr N Suresh Krishnan as Managing Director & CEO of the company w.e.f. February 16, 2026.",
+    "doc_id": "106516501",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Mr K K Rajeev Nambiar as Joint Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106516502",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — details of Key Managerial Personnel (KMP) of the Company for the purpose of determining materiality of an event or information",
+    "doc_id": "106516622",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Unaudited Financial Results of the Company for thequarter and nine months ended December 31, 2025\".",
+    "doc_id": "106516627",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Update on Customs Seizure - Provisional Release",
+    "doc_id": "106534820",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Paradeep Phosphates Secures Place in S&P Global SustainabilityYearbook 2026\".",
+    "doc_id": "106543317",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Intimation for Allotment of 2,01,605 number of Equity shares pursuant to exercise of options under PPL- Employee Stock Option Plan 2021 ( ESOP - 2021 ).'.",
+    "doc_id": "106546553",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Appointment of Mr Marco Philippus Ardeshir Wadia as Non- Executive Independent Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560466",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — 'Intimation regarding change of Corporate Identification Number (CIN) of the Company'.",
+    "doc_id": "106569773",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106576773",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Paradeep Phosphates Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617264",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 11, 2026. regarding re-appointment of Mrs. Rita Menon (DIN: 00064714) as as an Independent Director for second term of three (3) years w.e.f. 27.06.2026, subject to approval of the shareholders.",
+    "doc_id": "106617327",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Report from the Audit Committee and Independent Directors of the Company certifying distribution of proceeds to eligible shareholders of fractional shares pursuant to the Composite Scheme of Arrangement amongst Paradeep Phosphates Limited, Mangalore Chemicals & Fertilizers Limited and their respective shareholders and creditors'.",
+    "doc_id": "106617360",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"financial results for the quarter and year ended 31st March 2026\".",
+    "doc_id": "106617434",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106629536",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106633973",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Paradeep Phosphates Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713989",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106714044",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"financial results for the quarter ended 30th June 2026.\".",
+    "doc_id": "106714070",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106726975",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) - Update on Material Litigation",
+    "doc_id": "106733210",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106738647",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745161",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Intimation of Annual General Meeting'.",
+    "doc_id": "106747277",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026",
+    "doc_id": "106751506",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106752722",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106755519",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Appointment — Appointment of Mr Raj Kumar Agrawal as Non- Executive Independent Director of the company w.e.f. October 13, 2026.",
+    "doc_id": "106816207",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026.",
+    "doc_id": "106826412",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Paradeep Phosphates Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834886",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Unaudited Financial Results of the Company for the quarterended September 30, 2026\".",
+    "doc_id": "106839316",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Retirement — Retirement",
+    "doc_id": "106842243",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'S&P Global ESG Score (Corporate SustainabilityAssessment 2026)'.",
+    "doc_id": "106881582",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Paradeep Phosphates describes itself as India's leading private sector phosphatic fertilizer company. It has 3.7 MMTPA of capacity across three plants: Paradeep in Odisha (1.8 MMTPA of DAP/NPK), Goa (0.8 MMTPA of NPK and 0.4 MMTPA of urea) and Mangalore (0.4 MMTPA of urea and 0.3 MMTPA of NPK-20). It sells DAP, NPK grades, urea, traded MOP/TSP and small industrial chemicals under the Jai Kisaan Navratna and Mangala brands, reaching over 11 million farmers through about 100,000 retailers in 18 states. The documents give no segment shares of sales; by volume, H1 FY27 sales were 988,446 MT of NPK, 567,472 MT of DAP and 443,713 MT of urea, out of 1,999,630 MT in total. Sales for the last four quarters were ₹23,939 crore, up about 16% on the prior four quarters, but Q2 FY27 EBITDA margin fell to 5.8% from 10.1% and net profit fell 64% to about ₹122 crore.",
+  "new": [
+   {
+    "name": "Aluminium Fluoride (AlF3) plant at Paradeep",
+    "kind": "business_line",
+    "what": "In July 2026 the Board approved a 15,000 MTPA aluminium fluoride plant at Paradeep, with an investment of ₹250 crore. The plant will make the chemical from hydrofluorosilicic acid, a by-product of the company's phosphoric acid production. This is the company's first step into fluorine-based industrial chemicals, and management describes it as a way to build a non-subsidy portfolio. Only board approval is documented; no construction timeline, revenue or price figure is given.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 2026-07-28 (Q1 FY27 board meeting)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "will build and strengthen company's non subsidy portfolio in due course",
+     "market": null
+    },
+    "numbers_note": "Capacity is 15,000 MTPA. No selling price or revenue expectation is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (15,000 MTPA) and capex (₹250 crore, about 1% of the ₹23,939 crore annual sales) but no revenue or price, so its share of sales cannot be sized from the documents.",
+    "earnings_effect": "Management expects it to convert a low-value by-product into a high-value chemical and to 'improve profitability and operating margins'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "has approved setting up an Aluminium Fluoride (AlF₃) Manufacturing Plant with a capacity of 15000 MTPA at Paradeep."
+     },
+     {
+      "doc": "P2",
+      "quote": "The Board of PPL in its Q1 FY27 meeting approved the investment proposal of Rs. 250 Cr for setting up Aluminum Fluoride (AlF3) Plant at Paradeep."
+     },
+     {
+      "doc": "F023",
+      "quote": "The proposed project will enable value addition to HFSA by converting a low-value by-product into a high-value industrial chemical, diversify the Company's revenue streams into industrial chemicals, improve profitability and operating margins"
+     }
+    ],
+    "watch": "This is a new chemistry and a new set of customers for the company, and no start date, offtake or pricing has been disclosed."
+   },
+   {
+    "name": "Amalgamation of Mangalore Chemicals & Fertilizers (Mangalore urea/NPK plant)",
+    "kind": "acquisition",
+    "what": "Mangalore Chemicals & Fertilizers was merged into the company under a composite scheme of arrangement. The company issued 22,16,23,331 shares, which received trading approval in December 2025. This added the Mangalore plant (0.7 MMTPA: 0.4 MMTPA of urea and 0.3 MMTPA of NPK-20), with its own ammonia and sulphuric acid units, serving southern India. It is now part of the reported business, so it is adjacent rather than a new line.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Shares allotted 2025-12-03; trading approval 2025-12-30",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate revenue for the Mangalore unit is given. The 22,16,23,331 shares were issued as consideration under the scheme.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Mangalore is 0.7 MMTPA of the company's 3.7 MMTPA capacity, about 19% of capacity. That is used as the proxy because no revenue split is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "the Company has received the trading approval for 22,16,23,331 Equity Shares of Rs. 10/- each allotted pursuant to the Scheme of Amalgamation of Mangalore Chemicals & Fertilizers Limited with the Company"
+     },
+     {
+      "doc": "P1",
+      "quote": "Mangalore plant (0.7 MMTPA) can produce Urea (0.4 MMTPA) and NPK-20 (0.3 MMTPA)"
+     }
+    ],
+    "watch": "Urea sales volume fell 6.3% YoY in H1 FY27, and the documents show no separate profitability for the merged unit."
+   },
+   {
+    "name": "Phosphoric acid capacity expansion at Paradeep",
+    "kind": "capacity",
+    "what": "Phase 1 will expand phosphoric acid capacity at Paradeep from 500,000 MTPA to 700,000 MTPA, and a wider expansion to 1.0 MMTPA is described as underway. This is backward integration: it supplies a key input that is otherwise imported and exposed to West Asia disruption. The public hearing for environmental approval has been held, and approvals are still awaited.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Described as on track in the Q1 and Q2 FY27 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "phosphoric acid capacity expansion to 1.0 MMTPA is underway",
+     "market": null
+    },
+    "numbers_note": "No capex figure or completion date is given. Phosphoric acid production fell 18.9% YoY in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The acid is mainly an input for the company's own fertilizers, so it lowers costs rather than adding sales. No revenue effect is stated.",
+    "earnings_effect": "Management says backward integration improves cost competitiveness and supports margin expansion. No figures are given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We continue to invest in expansion projects and our key expansion project of Phos Acid expansion (Phase 1) from 500,000 MTPA to 700,000 MTPA at Paradeep is on track."
+     },
+     {
+      "doc": "P1",
+      "quote": "The public hearing for the environmental approval for the capex program at Paradeep has been completed and we are expecting to receive environmental approvals shortly"
+     }
+    ],
+    "watch": "The project depends on environmental approval that has not yet been received, and no cost or completion date is disclosed."
+   },
+   {
+    "name": "Expanded sulphuric acid capacity, including the new 300 TPD Mangalore plant",
+    "kind": "capacity",
+    "what": "The company says sulphuric acid capacity rose 45% in FY26. It commissioned a 300 TPD sulphuric acid plant at Mangalore from 31 March 2026, taking that site from 100 TPD to 400 TPD. Sulphuric acid production rose 32% YoY in Q1 FY27 and 25.2% YoY in Q2 FY27. This reduces reliance on imported acid and uses waste heat for energy.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Mangalore plant commissioned 2026-03-31; other capacity added in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The growth figure is Q2 FY27 sulphuric acid production volume (367,121 MT) YoY, not revenue. The Mangalore capex figure is cut off in the filing ('approximately Rs.24…'), so it is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The acid is used captively. It supports cost and supply security, not reported sales.",
+    "earnings_effect": "Management says it helped improve the 'quality of earnings'. No figure is given.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Company has successfully commissioned its 300 TPD Sulphuric Acid Plant at its Mangalore unit with effect from March 31,2026"
+     },
+     {
+      "doc": "P2",
+      "quote": "reflecting the strength of our backward integration in Phos Acid and Sulphuric Acid and helped us to improve our quality of earnings."
+     }
+    ],
+    "watch": "Sulphur, its raw material, faces pricing and availability problems because of the West Asia crisis, so the cost benefit may be offset."
+   },
+   {
+    "name": "Odisha MoU for ₹4,750 crore of new chemical and fertilizer facilities",
+    "kind": "capacity",
+    "what": "In October 2026 the company signed an MoU with the Government of Odisha stating an intention to invest ₹4,750 crore in new chemical and fertilizer facilities in the state 'in coming years'. The documents do not say which products, what capacity, or the timing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "MoU signed 2026-10-22",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4750,
+     "target": "intending to investment ₹4,750 crore towards the development of new chemical and fertilizer facilities in the state in coming years",
+     "market": null
+    },
+    "numbers_note": "This is a statement of intent under an MoU, not a committed capex budget.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, capacities or revenue are stated. The intended investment equals about 20% of annual sales (₹4,750 crore against ₹23,939 crore), but the sales it could generate cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "has signed a Memorandum of Understanding (MoU) with the Government of Odisha, intending to invest of Rs. 4,750 crores in New Chemical and Fertilizer Facilities in Odisha."
+     }
+    ],
+    "watch": "It is only an intent, and funding is a question: net debt/equity is already 1.31x."
+   },
+   {
+    "name": "Green ammonia supply under SECI tender",
+    "kind": "technology",
+    "what": "The Q2 FY27 presentation states that the Paradeep, Goa and Mangalore units will consume 75,000 MT, 25,000 MT and 15,000 MT of green ammonia respectively, at a fixed price for 10 years under a SECI tender. This would bring a fixed-price, low-carbon feedstock into a raw material that is currently volatile.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First disclosed in the Q2 FY27 presentation (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The volumes total 115,000 MT. No price or start date is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an input supply arrangement, not a source of sales. No financial figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Paradeep, Goa & Mangalore Units will consume 75,000 MT, 25,000 MT and 15,000 MT of Green Ammonia in Phosphatic Complex: Fixed Price for 10 Years – SECI Tender"
+     }
+    ],
+    "watch": "The price and start date are not disclosed, so whether fixed-price green ammonia will be cheaper than grey ammonia is unknown."
+   },
+   {
+    "name": "Traded MOP growth",
+    "kind": "product",
+    "what": "MOP (potash), listed among recent launches, is sold as a traded product. MOP sales volume rose 87.6% YoY in Q2 FY27 and 97.1% in H1 FY27, to 140,587 MT. Over the same period, purchases of trading goods rose 69.5% YoY in Q2.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Listed among 'Recent Launches' in the presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 97.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The growth figure is H1 FY27 sales volume YoY. No revenue is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "H1 FY27 MOP volume of 140,587 MT is about 7% of the 1,999,630 MT total sales volume. Volume share is used as the proxy because no revenue split is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "H1 FY27: 140,587 MT, 97.1% Y-o-Y"
+     }
+    ],
+    "watch": "Trading volumes are not backed by the company's own manufacturing, and their margin is undisclosed during a quarter when overall EBITDA margin fell sharply."
+   },
+   {
+    "name": "JAI KISAAN NAVRATNA CROPFIT for sugarcane",
+    "kind": "product",
+    "what": "In August 2026 the company launched a customized fertilizer formulated for sugarcane in Karnataka. It supplies major, secondary and micronutrients. This is a step toward crop-specific nutrition rather than standard grades.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2026-08-20",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume, revenue or target is given, and the launch covers one crop in one state.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "today announced the launch of JAI KISAAN NAVRATNA CROPFIT, a scientifically formulated customized fertilizer developed specifically for sugarcane cultivation in Karnataka."
+     }
+    ],
+    "watch": "Its niche scope means it is unlikely to move consolidated numbers unless it is extended to other crops and states."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-22",
+    "kind": "mou",
+    "with": "Government of Odisha",
+    "what": "MoU stating intent to invest ₹4,750 crore in new chemical and fertilizer facilities in Odisha",
+    "opens": "Possible new chemical and fertilizer capacity in Odisha; no products are specified",
+    "value_cr": 4750,
+    "doc": "F034",
+    "quote": "has signed a Memorandum of Understanding (MoU) with the Government of Odisha, intending to invest of Rs. 4,750 crores in New Chemical and Fertilizer Facilities in Odisha."
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "acquisition",
+    "with": "Mangalore Chemicals & Fertilizers Limited",
+    "what": "Amalgamation under a composite scheme, with 22,16,23,331 shares allotted",
+    "opens": "The Mangalore urea and NPK-20 plant (0.7 MMTPA) serving southern India",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "the Company has received the trading approval for 22,16,23,331 Equity Shares of Rs. 10/- each allotted pursuant to the Scheme of Amalgamation of Mangalore Chemicals & Fertilizers Limited with the Company"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "SECI (green ammonia tender)",
+    "what": "10-year fixed-price supply of 115,000 MT of green ammonia across the three plants",
+    "opens": "A fixed-price, low-carbon ammonia feedstock",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Paradeep, Goa & Mangalore Units will consume 75,000 MT, 25,000 MT and 15,000 MT of Green Ammonia in Phosphatic Complex: Fixed Price for 10 Years – SECI Tender"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia crisis is raising imported raw material costs for rock phosphate, phosphoric acid, sulphur and ammonia. Q2 FY27 EBITDA margin fell to 5.8% from 10.1% a year earlier.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Elevated raw material costs triggered by the ongoing Middle East crisis"
+   },
+   {
+    "condition": "Disruption in the Red Sea and Strait of Hormuz is raising freight and insurance costs and lengthening procurement times. This has stretched working capital: net debt rose to ₹9,366 crore and net debt/equity to 1.31x in H1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "West Asia tensions are disrupting key shipping routes, increasing freight costs and creating supply chain uncertainty"
+   },
+   {
+    "condition": "Sulphur pricing and availability are under pressure. The impact of the government's Rabi subsidy notification has not yet been reflected, and its direction is not stated.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Despite the global uncertainty, particularly sulphur pricing/ availability and impact of the Rabi notification is yet to be factored in, the company delivered the EBITDA/ton for H1 of INR 5,866 vis a vis INR 5,719 of H1 FY 26"
+   },
+   {
+    "condition": "A subdued monsoon weighed on demand. Q2 FY27 total fertilizer sales volume fell 25.1% YoY, and NPK sales fell 47.6%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "We have been able to achieve sales volume of 1 Mn in Q2 FY 27 and 2 Mn tons in H1 FY 27 despite subdued monsoon in the country."
+   },
+   {
+    "condition": "Customs seized 25,000 MT of imported technical grade urea used to make NPK. The goods were later released provisionally.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F010",
+    "quote": "Provisional release of earlier seized 25,000 MTs of Technical Grade Urea (assessable value: Rs.103.30 crores) imported by the Company for manufacturing of NPK fertilisers"
+   }
+  ],
+  "summary": "The documents show only one truly new business line: a ₹250 crore, 15,000 MTPA aluminium fluoride plant at Paradeep, approved in July 2026, which will turn a phosphoric acid by-product into an industrial chemical. No revenue or timeline is given, so it cannot be sized; its capex is about 1% of annual sales of ₹23,939 crore. Most other changes extend the existing fertilizer business. The Mangalore Chemicals merger (0.7 MMTPA, about 19% of capacity) is already in the numbers. Other steps are the new Mangalore sulphuric acid plant, a phosphoric acid expansion awaiting environmental approval, a 10-year fixed-price green ammonia supply, fast-growing traded MOP (about 7% of H1 volume) and a sugarcane-specific fertilizer. A ₹4,750 crore Odisha MoU is only a statement of intent with no products named. These moves matter less right now than the industry conditions: West Asia-driven raw material, freight and sulphur costs cut Q2 FY27 EBITDA margin to 5.8% from 10.1% and profit by 64%, and net debt/equity rose to 1.31x. The five call documents (T1–T5) are only cover letters linking to transcripts, so there is no call commentary to compare across quarters.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,656 @@
+{
+ "symbol": "CEMPRO",
+ "stamp": "7b24d3cc8e539359e4746ae7c26ea1dc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:45",
+ "usage": {
+  "input": 82999,
+  "output": 10473,
+  "seconds": 86
+ },
+ "cost_usd": 0.5414559999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10758.0,
+   "sales_prev_ttm_cr": 9573.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2749.0,
+   "sales_growth_latest_quarter": 0.25239179954441915,
+   "opm_pct": 10.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 353
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855143",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724213",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608112",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526561",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847045",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106750934",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Cemindia Projects Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522077",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 05, 2026.",
+    "doc_id": "106522087",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"a) Press Release on Unaudited Financial Results for the quarter and nine months ended 31st December, 2025.\".",
+    "doc_id": "106522153",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 27, 2026.",
+    "doc_id": "106570933",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106570949",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106577366",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Cemindia Projects Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604643",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Cemindia Projects Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604649",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Mr. Abizer Shabbir Diwanji as Non- Executive Independent Director of the company w.e.f. April 29, 2026.",
+    "doc_id": "106604670",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106604674",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"e) Press Release on Audited Financial Results for the quarter and year ended 31st March, 2026.\".",
+    "doc_id": "106604686",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates: Annual General Meeting",
+    "doc_id": "106604690",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106623323",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106633378",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106648701",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106648706",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106653594",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106653641",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106707389",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106708058",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Cemindia Projects Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713530",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended 30th June, 2026\".",
+    "doc_id": "106713535",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106719989",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106721250",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106732996",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106733012",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106733110",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776437",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106792017",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Qualified Institutional Placement",
+    "doc_id": "106817700",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement about closure of the Issue and Placement document",
+    "doc_id": "106822469",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Cemindia Projects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846988",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106847009",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106875562",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cemindia Projects (formerly ITD Cementation India, controlled by the Adani Group since 2025) is a heavy civil engineering and construction contractor that builds projects for clients. Its main areas are ports and marine structures, metros and airports, industrial structures and buildings, data centers, water, highways, foundations and hydro or tunnels. The documents give no sales split by segment. The order book split at 30 September 2026 was maritime 23%, urban infra/MRTS/airports 20%, industrial structures and buildings 19%, data centers 15%, water 10%, highways 8%, foundations 4% and hydro/tunnels/irrigation 1%. Revenue was ₹10,061 crore in FY26 and ₹10,758 crore over the four quarters to September 2026. Clients are about 64% private, 25% PSU and 11% government, and the business is almost entirely in India.",
+  "new": [
+   {
+    "name": "Data center construction (civil plus mechanical, electrical and plumbing)",
+    "kind": "business_line",
+    "what": "The company opened a new data center division and builds data centers for its Adani Group parent. Its scope covers shell and core, mechanical, electrical and plumbing work, and testing and commissioning. It is building 220 MW in Maharashtra and 100 MW in Andhra Pradesh, and has started further sites in Gujarat. The order book for this business has grown from about ₹3,000 crore in April 2026 to ₹4,905 crore, which is 15% of the total. Revenue so far has come mostly from civil work, and management expects electromechanical revenue to begin from Q4 FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Work in Navi Mumbai had been running for close to one year as of July 2026; T3 (April 2026) calls it 'something new to us'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 4905,
+     "order_value_cr": 1000,
+     "capex_cr": null,
+     "target": "By mid of January next year, we will see large chunk of revenue will come from data centers.",
+     "market": "Opportunities described as plenty, across Mumbai, Vizag and Gujarat. The company is confining itself to group data centers for now."
+    },
+    "numbers_note": "order_value_cr is the Q2 FY27 Andhra Pradesh data center order of about ₹1,000 crore. The ₹4,905 crore order book is as of 30 Sep 2026; management separately says 'close to INR5,000 crores-INR6,000 crores'. No data center revenue figure is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹4,905 crore data center order book equals about 46% of trailing sales of ₹10,758 crore. Spread over roughly three years it is about ₹1,600 crore a year, around 15% of current sales. Management expects volume to 'grow quite substantially' as more group orders come in.",
+    "earnings_effect": "Lower than the company average. Management says data center work is not specialized and 'You don't expect the margin more than 10%', against an 8–13% range for the business, with underground and marine work earning more.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Regarding data center, so far our work in hand is close to INR5,000 crores-INR6,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "By mid of January next year, we will see large chunk of revenue will come from data centers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Data center being a job which is not the specialized job, I should say that. You don't expect the margin more than 10%."
+     }
+    ],
+    "watch": "About 80% of the value is electromechanical work, which is new to the company and only starts after roughly 24 months of civil work, so revenue timing and margins are unproven."
+   },
+   {
+    "name": "Adani Group as a captive customer",
+    "kind": "customer_class",
+    "what": "Since the Adani Group acquired the company in 2025, group companies have become its largest source of orders. Group work now spans data centers, roads, irrigation, ports, energy and pumped storage. The group makes up about 53–54% of the order book and over 70% of recent order inflow, but only 35–36% of H1 FY27 revenue so far. Management says group awards still go through competitive bidding.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "2025, when the company was acquired by Renew Exim DMCC, an Adani Group entity.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 35,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About ₹50,000 crore a year of the group's roughly ₹2 lakh crore annual capex is addressable by the company."
+    },
+    "numbers_note": "The share of sales is the 35–36% management gave for H1 FY27. The group share of the order book is 53–54% of ₹32,715 crore; no absolute figure is stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The group is already 35–36% of H1 revenue and 53–54% of the order book. Management says revenue will move toward the order book mix, which points to roughly half of sales.",
+    "earnings_effect": "Not stated as different from external work. Awards are competitively bid, with no fixed price, and material is sometimes supplied free of cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Group stands at roughly at, say, 53%-54% of the total order book composition."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think it is close to 35% from the group side, 35%-36% from the group, and balance is from the non-group for this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think it will be around INR50,000 crores."
+     }
+    ],
+    "watch": "The company depends more and more on one related group's capex plans and award decisions."
+   },
+   {
+    "name": "Large-diameter tunnelling and tunnel boring machine capex, funded by a QIP",
+    "kind": "capacity",
+    "what": "The company wants to bid for large road and rail tunnel jobs of ₹10,000 crore or more. These need costly large-diameter tunnel boring machines (TBMs). It raised ₹1,400 crore through a QIP in October 2026, partly for capex. Management says capex could rise by up to ₹1,500 crore in FY28 if such a job is won. No such order has been won yet; management names the Bengaluru road tunnel and at least four other tenders as targets.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "The QIP enabling resolution was approved in July 2026 and the QIP closed in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1500,
+     "target": "There are at least four other jobs which are in pipeline, other tenders which we are working on very closely. There are very likely chances that at least one we should have.",
+     "market": "About ₹25,000 crore of road and railway tunnel jobs in the external pipeline. A single road tunnel would be about ₹10,000 crore."
+    },
+    "numbers_note": "The ₹1,500 crore capex applies only if a large TBM job is won. The QIP raised ₹1,400 crore at ₹1,108 per share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing has been won. One ₹10,000 crore road tunnel would almost equal trailing sales of ₹10,758 crore, but its timing and execution period are not stated.",
+    "earnings_effect": "Management expects ROE to dip in the short term during the investment phase. It says underground work carries better margins and that the new technology should fetch higher margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We raised INR1,400 crores through a QIP, issuing 1.26 crores equity shares at INR1,108 per share."
+     },
+     {
+      "doc": "T1",
+      "quote": "ROE may fall little bit short term, but definitely it will have major impact going forward in long term."
+     }
+    ],
+    "watch": "No large tunnel order has been won. The main candidate depends on the group first winning it, and capex ahead of orders could dilute returns."
+   },
+   {
+    "name": "Overseas marine work in the UAE",
+    "kind": "geography",
+    "what": "The company won an LNG jetty marine project in Abu Dhabi for NMDC Group, which it lists as a new geography. Management says the work is going well and it is pursuing further marine jobs in the UAE and Oman. Overseas work is still small, at about 2–3% of the order book as of July 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Secured in FY26 (T3 lists 'one overseas job at Abu Dhabi' among last year's wins).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Two marine jobs being pursued in the UAE plus jobs in Oman. These are part of about ₹15,000 crore of marine jobs in tender."
+    },
+    "numbers_note": "Management put the export share of the order book at about 2–3% in July 2026. P1 shows a 99%/1% India/overseas split.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Overseas work is about 2–3% of the order book, and further Gulf marine wins are only being pursued.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Entered Data Center and secured marine project in UAE"
+     },
+     {
+      "doc": "T1",
+      "quote": "Abu Dhabi job, main job at Abu Dhabi also going on well."
+     }
+    ],
+    "watch": "Work in the region was slowed by the war earlier in the year, and geopolitical disruption remains a stated risk."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-29",
+    "what": "Group orders in Q1 FY27, including the Munger elevated road corridor and the Morsagar irrigation canals",
+    "customer": "Adani Group companies",
+    "value_cr": 6000,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And beyond that, from the group also we have secured around Rs. 6,000 crores job and two of them are major."
+   },
+   {
+    "date": "2026-04-30",
+    "what": "A job secured in April 2026",
+    "customer": null,
+    "value_cr": 3200,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Yes, we have included INR1,600 crores and another job is secured in April, INR3,200 crores."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Dhubri project in Assam, won in October 2026",
+    "customer": "Adani Group company",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "K-RIDE at Bangalore, we have got INR660 crores, and INR1,000+ crores job we have got Assam from group company Dhubri."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Data center in Andhra Pradesh",
+    "customer": "Adani Group company",
+    "value_cr": 1000,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have got around INR1,000 crores in Andhra Pradesh."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Dhamra Port marine work",
+    "customer": null,
+    "value_cr": 800,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have got Dhamra Port around INR800 crores."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Jaipur Metro, won in October 2026",
+    "customer": null,
+    "value_cr": 781,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "October, we have got Jaipur Metro, INR781 crores."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Project Varsha outer harbour",
+    "customer": "Indian Navy",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Project Varsha for Indian Navy, outer harbor, we have got INR700 crores."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "K-RIDE rail job in Bengaluru, won in October 2026",
+    "customer": "Rail Infrastructure Development Company (Karnataka) Limited",
+    "value_cr": 660,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "K-RIDE at Bangalore, we have got INR660 crores, and INR1,000+ crores job we have got Assam from group company Dhubri."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Marine contract",
+    "customer": "JSW Group",
+    "value_cr": 235,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Then from JSW, we got a contract INR235 crores."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Pune and Delhi underground metro packages",
+    "customer": "Maharashtra Metro Rail Corporation; Delhi Metro Rail Corporation",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "About the present projects, as all of you know, mostly all of you know that we have secured two metro jobs, one in Pune, one in Delhi metro underground."
+   }
+  ],
+  "order_book": {
+   "value_cr": 32715,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Record order book of ₹32,715 Cr gives strong"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-30",
+    "kind": "joint_venture",
+    "with": "Adani Group",
+    "what": "Joint venture for the Morsagar artificial reservoir and irrigation feeder project in Rajasthan, in which the company holds a 27% stake.",
+    "opens": "Large group irrigation work. The company may also win the EPC contract for the project.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "See, Mor Sagar, first of all, it is a joint venture between us and our Group. We have 27% stake."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record government infrastructure capex: ₹12.22 lakh crore in the FY27 Union Budget, or 4.4% of GDP.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "₹12.22 Lakh Cr. allocated to Infra Capex in"
+   },
+   {
+    "condition": "Government focus is shifting from elevated to underground metro and road tunnels, which suits the company's tunnelling skills.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "See, now slowly, slowly the focus of the government is shifting from the elevator to underground because of obvious reason that space congestions and elevated does not look good."
+   },
+   {
+    "condition": "War-related inflation in crude, steel and cement that goes beyond normal contract escalation clauses.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Definitely, there will be some effect of that because that is beyond the normal escalation and that will have some effect in our margin."
+   },
+   {
+    "condition": "Construction labour is scarce as volumes rise and workers move to other jobs.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There is some issue of the labor shortage."
+   },
+   {
+    "condition": "Some government agencies have cut performance guarantees from 10% to 5%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "some government agency has reduced the performance guarantee from 10% to 5%"
+   }
+  ],
+  "summary": "The genuinely new business at Cemindia is data center construction for its Adani Group parent. This business barely existed before 2025 and now has a ₹4,905 crore order book, 15% of the total and about 46% of trailing sales. Its large electromechanical revenue is expected to start only from Q4 FY27, and management guides margins of no more than about 10%, below its best segments. The wider change is the Adani parentage: group companies now hold 53–54% of the order book and over 70% of recent inflow, against 35–36% of H1 revenue. The company has also raised ₹1,400 crore through a QIP to buy large tunnel boring machines for road tunnels, but it has not won such a job, and management warns that ROE may dip during this investment phase. Since the April call, the near-term margin guidance has eased from about 10.5% to 'around 10%'. Revenue growth guidance of 20–25% is kept even though H1 grew only 15%, which leaves a heavy H2. Management had said in April that no fundraising was planned, but it then passed a ₹5,000 crore enabling resolution and raised ₹1,400 crore. Overseas marine work in the UAE is a small new geography. What remains unproven is the execution of the electromechanical data center scope, winning a large tunnel job, and Vadhavan Port, which has only just restarted.",
+  "nothing_new_because": null
+ }
+}

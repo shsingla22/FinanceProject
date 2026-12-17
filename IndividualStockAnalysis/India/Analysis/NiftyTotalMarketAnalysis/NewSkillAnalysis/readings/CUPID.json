@@ -1,0 +1,1101 @@
+{
+ "symbol": "CUPID",
+ "stamp": "42a87cbc2d50b760d8b79e4a920c43f2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:00",
+ "usage": {
+  "input": 125899,
+  "output": 14325,
+  "seconds": 110
+ },
+ "cost_usd": 0.790096,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 557.0,
+   "sales_prev_ttm_cr": 246.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 188.0,
+   "sales_growth_latest_quarter": 1.2380952380952381,
+   "opm_pct": 29.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 249
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Cupid Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440237",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106440247",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on financial results for quarter ended 30th September, 2025.\".",
+    "doc_id": "106440313",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Promoter and Promoter Group Significantly Reduce Pledge / Encumbrance of Shares.\".",
+    "doc_id": "106475405",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Board meeting held on December 29, 2025.",
+    "doc_id": "106481285",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Setting Up of FMCG Manufacturing Facility in Saudi Arabia.\".",
+    "doc_id": "106481673",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — COMPANY STATEMENT ON UNUSUAL PRICE / VOLUME MOVEMENT.",
+    "doc_id": "106486238",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Q3FY26 Business Updates.\".",
+    "doc_id": "106486294",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "News Verification — The Exchange has sought clarification from Cupid Limited with respect to recent news item captioned Baazar Style Retail shares decline 5% on Cupid's warrant deal announcement. The response from the Company is awaited.",
+    "doc_id": "106503361",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "News Verification — The Exchange has sought clarification from Cupid Limited with respect to recent news item captioned Baazar Style Retail shares decline 5% on Cupid's warrant deal announcement. The response from the Company is attached.",
+    "doc_id": "106503469",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Board meeting held on January 21, 2026.",
+    "doc_id": "106504038",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Cupid Limited to Make Strategic Investment of Rs. 331.53 Crore in Baazar Style Retail Limited to Expand Market Reach & Accelerate FMCG Growth.\".",
+    "doc_id": "106504042",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — resignation of non executive director.",
+    "doc_id": "106508391",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Cupid Limited Receives CE (EU IVDR) Certification for HIV 1 & 2 and Hepatitis B IVD Test Kits, Expanding Global Market Access in Diagnostics.\".",
+    "doc_id": "106509709",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Cupid Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511442",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release on Q3FY2026 Financial Results.\".",
+    "doc_id": "106511617",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release on Bonus Issue of Shares.\".",
+    "doc_id": "106511624",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Q3FY2026 Investor Presentation.'.",
+    "doc_id": "106511633",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Resignation of Independent Director.",
+    "doc_id": "106518142",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates on intimation of disclosure under regulation 29(2) of SEBI (SAST) Regulations, 2011.",
+    "doc_id": "106522419",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates on Reconstitution Of Board Committees",
+    "doc_id": "106532264",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates - Cupid Limited Issues Strong Advisory Against Unauthorised Multibagger Messages.",
+    "doc_id": "106539190",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates on Appointment Of Mr. Bontha Prasada Rao As An Additional Non Executive Independent Director Of The Company.",
+    "doc_id": "106544403",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — General Updates on Intimation Of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106545745",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — resignation of Ms. Smeeta Bhatkal from the post of Independent Director of the company.",
+    "doc_id": "106551701",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — allotment of bonus equity shares.",
+    "doc_id": "106553738",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Cupid Limited Announces Strategic Branding Alignment: Made in India with Japanese Quality \".",
+    "doc_id": "106558282",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Cupid Limited Announces Development of Nitrile Female Condom, Targeting Global Monopoly Segment of Female Condom Market \".",
+    "doc_id": "106558285",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Intimation Of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106562636",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates on Intimation Of Reconstitution Of Audit Committee.",
+    "doc_id": "106574422",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Intimation Of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106574829",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Cupid Limited Set to Deliver Strongest Quarter in Its History and Surpass Annual Guidance \".",
+    "doc_id": "106576214",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — acquisition of warrants convertible in to equity shares of Baazar Style Retail Limited.",
+    "doc_id": "106578582",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Cupid Limited Deploys Rs. 82.88 crore as Strategic Investment into Baazar Style Retail Limited\".",
+    "doc_id": "106578731",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — second 100 days campaign - Saksham Niveshak.",
+    "doc_id": "106592762",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — administrative warning letter issued by SEBI.",
+    "doc_id": "106603151",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Cupid Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625308",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106625434",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release for the Audited Financial Results of the company for the quarter and financial year ended 31st March, 2026. \".",
+    "doc_id": "106625561",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106625565",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106652728",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106653806",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a Press Release dated Jun 30, 2026, titled \"Q1 FY27 Business Updates\".",
+    "doc_id": "106681780",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Press Release — a press release dated July 11, 2026, titled \"Cupid Limited Marks a Milestone with Inclusion in BSE's Group 'A' Companies\".",
+    "doc_id": "106694751",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates on IEPF Notice sent to Shareholders.",
+    "doc_id": "106713732",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Cupid Limited Strengthens Strategic Partnership with GII Healthcare Investment Limited through Additional Follow-on Investment Of USD 5 Mn\".",
+    "doc_id": "106715442",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Cupid Limited has submitted to the Exchange, that the Board of Directors of the Company at its Meeting held on August 07, 2026, inter alia, had considered and approved Un-audited Financial results (Standalone and Consolidated) of the Company for quarter ended 30th June, 2026",
+    "doc_id": "106732015",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Q1 FY27 Financial Results\".",
+    "doc_id": "106732183",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Correction of an Inadvertent Typographical Error in the Limited Review Reports forming part of the Un-Audited Consolidated & Standalone Financial Results of the Company for the quarter ended June 30, 2026",
+    "doc_id": "106736715",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106747074",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Appointment — Appointment of Mr Keral Prasad Yadaw as Non- Executive Independent Director of the company w.e.f. August 17, 2026.",
+    "doc_id": "106747112",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011.",
+    "doc_id": "106748371",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011",
+    "doc_id": "106754296",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011",
+    "doc_id": "106756445",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting ( BRSR ) for the Financial Year 2025-26",
+    "doc_id": "106756480",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011",
+    "doc_id": "106757757",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — in-principle approval for the establishment of a South African manufacturing venture with a South African partner.",
+    "doc_id": "106760509",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Cupid Limited Receives In-Principle Board Approval for South African Manufacturing Venture\".",
+    "doc_id": "106760584",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Company Has Dispatched Letter Providing The Web-Link To Those Members Whose E-Mail Addresses Are Not Registered With Company / Registrar And Share Transfer Agent / Depository Participants Of The Company.",
+    "doc_id": "106760590",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011",
+    "doc_id": "106764370",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Intimation of Disclosure Under Regulation 29(2) Of SEBI (SAST)Regulations, 2011",
+    "doc_id": "106776517",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — IEPF Notice sent to Shareholders.",
+    "doc_id": "106777767",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Disclosure Under Regulation 29(2) Of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106779102",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Disclosure Under Regulation 29(2) Of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106781100",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Disclosure Under Regulation 29(2) Of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106786208",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Disclosure Under Regulation 29(2) Of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106788101",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Cupid Limited Highlights Strong FY26 Performance & Expanding Growth Platform at 33rd AGM\".",
+    "doc_id": "106788171",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106789597",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106791787",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106794345",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Acquisition — Conversion of upto 30,00,000Warrants, in or more tranches, of Baazar Style Retail Limited ( Baazar Style ) held by the Company",
+    "doc_id": "106795863",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Disclosure Under Regulation 29(2) Of SEBI (SAST) Regulations, 2011",
+    "doc_id": "106798525",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a Press Release dated Sep 30, 2026, titled \"Q2 FY27 Business Updates\".",
+    "doc_id": "106803709",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106819135",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Cupid Limited Announces Landmark Long-Term Exclusive Retail Partnership with V2 Retail Across 425+ Stores; Targets Rs 400 Crore of Incremental Annual Revenue\".",
+    "doc_id": "106844880",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Cupid Limited has submitted to the Exchange the unaudited-financial results of the Company for quarter and half year ended September 30, 2026.",
+    "doc_id": "106855556",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Acquisition — Conversion of up to the total outstanding 56,00,000 Warrants, in one or more tranches, into an equivalent number of Equity Shares of Baazar Style Retail Limited.",
+    "doc_id": "106855576",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Press Release Q2 and H1FY27 Financial Results\".",
+    "doc_id": "106855652",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — Investor Presentation Q2 and H1 FY 27",
+    "doc_id": "106855739",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Acquisition — Conversion of 39,00,000 Warrants into equivalent number of Equity Shares of Baazar Style Retail Limited",
+    "doc_id": "106884927",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Cupid Limited Converts 39 Lakh Warrants of Baazar Style Retail Limited into Equity Shares; Total Conversion Rises to 84 Lakh Shares.\".",
+    "doc_id": "106885033",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI LODR, 2015 regarding receipt of Provisional Letter of Intent (LOI) from WBIDC, Government of West Bengal for the allotment of plot measuring 9.287 acres (Plot no. 82) in Rishi Bankim Shilpaudyan, Naihati for setting up of an Integrated Healthcare Manufacturing Unit along with Logistics Hub.",
+    "doc_id": "106885270",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cupid Limited makes male and female condoms, water-based lubricants and rapid in-vitro diagnostic (IVD) test kits. It sells them to governments, UN agencies and brand owners in more than 125 countries, and since FY2024 it has also sold a fast-growing range of Indian consumer (FMCG) products: perfumes, deodorants, face wash, hair oil, hygiene items and branded condoms. In FY2026 revenue from operations was ₹357.71 crore. Exports were ₹208.13 crore (59.3%) and FMCG revenue was ₹121.61 crore. The standalone turnover split is male condoms 53.16%, female condoms 17.27%, deodorants 21.16%, perfumes 4.88% and IVD 2.24%. Sales for the four quarters to September 2026 were ₹557 crore, against ₹246 crore a year earlier, and the latest quarter's sales of ₹188 crore were up 123.8%.",
+  "new": [
+   {
+    "name": "Indian consumer FMCG business (personal care, fragrances, wellness, hygiene)",
+    "kind": "business_line",
+    "what": "Cupid launched a branded consumer range in FY2024 under the brands Cupid, Angel, Cupi Kit, Cupi Sure, Cupi Safe, NiVi and LiVi Home. The range covers fragrances, deodorants, face wash, hair oils, cosmetics and home hygiene. The company says the products reach more than 1.5 lakh retail outlets, more than 2,900 modern-trade stores and e-commerce. It is now the company's fastest-growing business and its stated 'second engine' alongside exports.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Launched in FY2024",
+    "numbers": {
+     "revenue_cr": 121.61,
+     "revenue_period": "FY2026",
+     "share_of_sales_pct": 34.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the consumer business 'over time, to grow beyond the core export business in size'; more than 4,000 modern trade stores targeted in FY27",
+     "market": "India FMCG market of approximately US$289 billion in 2025, expected to grow to around US$643 billion by 2030 (IBEF, as cited)"
+    },
+    "numbers_note": "The 34% share is ₹121.61 crore divided by FY2026 revenue from operations of ₹357.71 crore, calculated here rather than stated. The documents give no FMCG growth rate.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "FMCG was already about 34% of FY2026 revenue (₹121.61 crore of ₹357.71 crore). Management says it expects the consumer business to grow beyond exports, which were 59.3% of revenue.",
+    "earnings_effect": "Management describes consumer revenue as higher-margin ('a rising share of high-margin consumer revenue'). It also lists as a risk that scaling a consumer business 'requires investment ahead of returns'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "₹121.61 Cr FMCG revenue in FY2026, making it the Company’s fastest-growing business."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our FMCG products are now available across more than 1.5 lakh (150,000) retail outlets nationwide"
+     }
+    ],
+    "watch": "No segment margin for FMCG is disclosed, so whether the consumer range is really higher-margin than exports remains unproven."
+   },
+   {
+    "name": "Baazar Style Retail investment (consumer retail channel)",
+    "kind": "acquisition",
+    "what": "Cupid committed ₹331.53 crore to warrants of Baazar Style Retail Limited, a retail chain, at ₹328.25 per warrant. The aim is to gain shelf access for its FMCG products. By 11 December 2026 it had converted 84 lakh of the 1.01 crore warrants into equity shares, leaving 17 lakh outstanding. Management says the tie-up gives access to more than 260 stores, expected to exceed 500 within two to three years.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Announced 21 January 2026; first payment of ₹82.88 crore in April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "add roughly ₹150 crore of revenue in FY2027 and scale towards ₹500 crore over the medium term",
+     "market": null
+    },
+    "numbers_note": "The ₹331.53 crore is an equity-investment commitment, not plant capex, so it is not entered as capex_cr.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹150 crore in FY2027 would be about 17% of the raised FY27 guidance of ₹880+ crore. ₹500 crore over the medium term would be about 26% of the FY29 guidance of ₹1,950+ crore, and it likely overlaps with the FMCG line above.",
+    "earnings_effect": "Not stated. It ties up large cash: ₹331.53 crore against cash and bank balances of ₹186.45 crore at March 2026.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We anticipate this ecosystem will add roughly ₹150 crore of revenue in FY2027 and scale towards ₹500 crore over the medium term, while sharpening our brand visibility and last-mile reach."
+     },
+     {
+      "doc": "F080",
+      "quote": "we hereby inform you that the Company has converted 39,00,000 Warrants into equivalent number of Equity Shares of Baazar Style out of total outstanding 56,00,000 Warrants at the predetermined price of ₹328.25 per Equity Share."
+     }
+    ],
+    "watch": "The revenue target is management's expectation. No sales through Baazar Style stores have been reported yet, and the investment's value depends on another listed company's performance."
+   },
+   {
+    "name": "V2 Retail exclusive retail partnership",
+    "kind": "partnership",
+    "what": "In November 2026 Cupid announced a long-term exclusive retail partnership with V2 Retail covering more than 425 stores. It targets ₹400 crore of incremental annual revenue. This is a second organised-retail channel for the consumer business after Baazar Style.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "4 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targets ₹400 Crore of Incremental Annual Revenue",
+     "market": null
+    },
+    "numbers_note": "Only the headline of the press release is in the documents. Terms and timing are not given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹400 crore a year would be about 72% of trailing sales of ₹557 crore and about 31% of the FY28 guidance of ₹1,305+ crore, if the target is met.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F075",
+      "quote": "Cupid Limited Announces Landmark Long-Term Exclusive Retail Partnership with V2 Retail Across 425+ Stores; Targets ₹400 Crore of Incremental Annual Revenue."
+     }
+    ],
+    "watch": "This is a target in a press-release headline with no stated timeline or economics, and nothing has been sold through it yet."
+   },
+   {
+    "name": "Nitrile (NBR) female condom",
+    "kind": "product",
+    "what": "Cupid has started developing a latex-free nitrile female condom. Management says this premium global market has historically been served by a single manufacturer. It will be made on dual-polymer lines at the new Palava plant, and management says nitrile typically prices 25–35% above latex.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Development commenced in FY2026 (announced 16 March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "establish our nitrile female condom platform and prepare it for regulated global markets",
+     "market": "a global market projected to exceed $1.2 billion by 2030"
+    },
+    "numbers_note": "The chairman's letter puts the market at $1.2 billion by 2030 (about ₹10,200 crore at 85 per US$). The MD&A instead gives 'approximately 770 million in 2026, growing to around 1.2 billion by 2030' without a unit, so the market size is inconsistent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target is given for nitrile specifically. The only sizing is the overall female condom market and the 125 million unit female-condom capacity at Palava, which covers both latex and nitrile.",
+    "earnings_effect": "Higher price than latex: nitrile 'typically command 25–35% higher pricing than latex'. Margins are not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Nitrile products typically command 25–35% higher pricing than latex."
+     },
+     {
+      "doc": "R1",
+      "quote": "We commenced development of a nitrile female condom a premium, latex-free product for a global market projected to exceed $1.2 billion by 2030 and, until now, served by a single manufacturer."
+     }
+    ],
+    "watch": "The product still needs regulatory approvals and buyers, and the Palava lines it depends on are not yet commissioned."
+   },
+   {
+    "name": "Palava dual-polymer plant",
+    "kind": "capacity",
+    "what": "Cupid is building a new plant at Palava, Maharashtra, with integrated lines for both latex and nitrile. At full commissioning, capacity would rise to about 1.25 billion male and 125 million female condoms a year. Commissioning is planned during FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land acquired in 2022; development accelerated in 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commission the Palava facility on schedule during FY27",
+     "market": null
+    },
+    "numbers_note": "Capex for Palava is not stated in the parts of the documents provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity rises by about 770 million male and 75 million female condoms, which more than doubles male capacity. No revenue figure is attached to the new capacity.",
+    "earnings_effect": "Management expects higher capacity utilisation and operating leverage to enhance profitability. No figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Upon full commissioning, the Palava facility will increase annual production capacity to approximately 1.25 billion male condoms and 125 million female condoms, adding around 770 million male condoms and 75 million female condoms to the Company’s existing capacity"
+     },
+     {
+      "doc": "R1",
+      "quote": "Our priorities are to commission the Palava facility on schedule during FY27"
+     }
+    ],
+    "watch": "Execution and ramp-up risk: the company itself names capacity-expansion execution as a principal risk."
+   },
+   {
+    "name": "CE (EU IVDR) certified diagnostic kits for regulated markets",
+    "kind": "geography",
+    "what": "In FY2026 Cupid received CE (EU IVDR) certification for its HIV 1&2, Hepatitis B, Syphilis and pregnancy test kits. This opens regulated markets such as Europe and strengthens eligibility for multilateral tenders.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2026 (HIV and Hepatitis B certification announced 28 January 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.24,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expand our diagnostics portfolio across regulated geographies",
+     "market": "India IVD market approximately US$5.3 billion in 2024, growing to around US$10.0 billion by 2033 (IMARC, as cited)"
+    },
+    "numbers_note": "The 2.24% is IVD sales as a share of standalone turnover for all markets (BRSR), not European sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "IVD is only 2.24% of turnover today, and no revenue target is given for regulated markets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY2026, the Company received CE (EU IVDR) certifications for several products, enhancing its presence in regulated markets."
+     }
+    ],
+    "watch": "Certification opens the door, but no European orders or sales have been reported."
+   },
+   {
+    "name": "South African condom manufacturing venture",
+    "kind": "partnership",
+    "what": "The board gave in-principle approval for a South African venture to make male condoms with a local partner. Cupid would hold up to 49% and contribute technology and know-how, while the partner funds capex and working capital. The stated reason is South Africa's push for local manufacturing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "28 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size, capacity or revenue is stated. A minority stake of up to 49% may also not be consolidated into sales.",
+    "earnings_effect": "Not stated. Capital is to be provided by the South African partner.",
+    "evidence": [
+     {
+      "doc": "F057",
+      "quote": "with Cupid Limited proposed to hold up to 49% of the equity share capital and providing its technical and manufacturing expertise, know-how, technology-transfer support, quality-control systems and training, while the required capital expenditure, working capital and operating funding are proposed to be arranged by the South African partner."
+     }
+    ],
+    "watch": "The approval is subject to definitive agreements, and the venture could partly replace Cupid's own exports to South Africa."
+   },
+   {
+    "name": "Saudi Arabia FMCG manufacturing facility",
+    "kind": "geography",
+    "what": "The board gave in-principle approval to set up an FMCG manufacturing facility in Saudi Arabia. Nothing further on it appears in the documents.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "29 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "Setting Up of FMCG Manufacturing Facility in Saudi Arabia."
+     }
+    ],
+    "watch": "No follow-up step is disclosed in the year's filings."
+   },
+   {
+    "name": "West Bengal integrated healthcare manufacturing unit and logistics hub",
+    "kind": "capacity",
+    "what": "Cupid received a provisional letter of intent from WBIDC for a 9.287-acre plot at Naihati, West Bengal, on a 99-year lease. The plot is for an integrated healthcare manufacturing unit and logistics hub.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "11 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capex, capacity or product mix is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F082",
+      "quote": "the Company has received a Provisional Letter of Intent (LOI) from the West Bengal Industrial Development Corporation Limited (WBIDC), Government of West Bengal for the allotment of plot measuring 9.287 acres (Plot no. 82) in Rishi Bankim Shilpaudyan, Naihati for setting up of an Integrated Healthcare Manufacturing Unit along with Logistics Hub."
+     }
+    ],
+    "watch": "The letter is provisional and conditional, and the project details are yet to be defined."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Long-term supply contract for the institutional export business (FY2026)",
+    "customer": "Partnership for Supply Chain Management (PFSCM)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Secured a long-term supply contract with Partnership for Supply Chain Management (PFSCM), enhancing visibility and strengthening the institutional export business."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-21",
+    "kind": "acquisition",
+    "with": "Baazar Style Retail Limited",
+    "what": "Investment in 1.01 crore warrants at ₹328.25, of which 84 lakh had been converted to equity by December 2026",
+    "opens": "Shelf access for Cupid's FMCG products in a retail chain of over 260 stores",
+    "value_cr": 331.53,
+    "doc": "F071",
+    "quote": "The Board of Directors, at its meeting held on January 21, 2026, had already approved investment in 1,01,00,000 Warrants of Baazar Style at ₹328.25/- per Warrant, out of which 15,00,000 Warrants were converted into Equity Shares on May 15, 2026."
+   },
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "V2 Retail",
+    "what": "Long-term exclusive retail partnership across 425+ stores",
+    "opens": "A second large organised-retail channel for the consumer business, targeting ₹400 crore of incremental annual revenue",
+    "value_cr": null,
+    "doc": "F075",
+    "quote": "Cupid Limited Announces Landmark Long-Term Exclusive Retail Partnership with V2 Retail Across 425+ Stores; Targets ₹400 Crore of Incremental Annual Revenue."
+   },
+   {
+    "date": "2026-08-28",
+    "kind": "joint_venture",
+    "with": "An unnamed South African partner",
+    "what": "Proposed South African male-condom manufacturing entity with Cupid holding up to 49%",
+    "opens": "Local manufacturing presence in South Africa, a key export market",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "with Cupid Limited proposed to hold up to 49% of the equity share capital and providing its technical and manufacturing expertise, know-how, technology-transfer support, quality-control systems and training, while the required capital expenditure, working capital and operating funding are proposed to be arranged by the South African partner."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "GII Healthcare Investment Limited",
+    "what": "Additional follow-on investment of USD 5 million",
+    "opens": "Described as a strategic partnership and investment; what it opens commercially is not stated",
+    "value_cr": 42.5,
+    "doc": "F046",
+    "quote": "Cupid Limited Strengthens Strategic Partnership with GII Healthcare Investment Limited through Additional Follow-on Investment Of USD 5 Mn"
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "technology_tie_up",
+    "with": "One of Asia's oldest condom manufacturers (unnamed)",
+    "what": "Collaboration behind the 'Made in India with Japanese Quality' initiative",
+    "opens": "Quality and technology positioning with consumers and OEM partners",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "And through our ‘Made in India with Japanese Quality’ initiative, supported by a collaboration with one of Asia’s oldest condom manufacturers, we are reinforcing the quality and technological excellence that both our consumers and our global partners value."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A firmer US dollar against the rupee is lifting export realisations",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F032",
+    "quote": "Favourable currency environment, with steady USD-INR tailwinds supporting export realizations"
+   },
+   {
+    "condition": "Crude-linked raw material costs are volatile; the company holds more than six months of inventory as a buffer",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Input-cost and crude-price volatility, which can affect the cost of key raw materials."
+   },
+   {
+    "condition": "GST simplification and income-tax relief are expected to support Indian consumer demand",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the rationalisation and simplification of the Goods and Services Tax (GST), together with personal income-tax relief, is expected to put more money in the hands of consumers"
+   },
+   {
+    "condition": "South Africa is pushing for local manufacturing, which threatens imports and prompted the planned joint venture",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F057",
+    "quote": "considering the increasing emphasis in the South African domestic market on domestic manufacturing, localisation and local value addition"
+   },
+   {
+    "condition": "Higher global tariffs and protectionism are weighing on external demand",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "a marked increase in tariffs and protectionist measures, and the uncertainty they created, weighed on investment and external demand in several regions."
+   }
+  ],
+  "summary": "The main new thing at Cupid is its Indian consumer FMCG business. It was launched in FY2024 and already brought in ₹121.61 crore in FY2026, about a third of revenue, which makes it a second engine beside the institutional condom export business. The company is pushing this business through retail-chain deals: ₹331.53 crore committed to Baazar Style Retail, which management expects to add about ₹150 crore of revenue in FY2027 and about ₹500 crore over the medium term, and a newly announced exclusive V2 Retail partnership targeting ₹400 crore a year. Together these targets are large against trailing sales of ₹557 crore. In the core business, the Palava plant (due during FY27) more than doubles condom capacity and adds nitrile female condoms, which the company says price 25–35% above latex. CE certification opens regulated markets for its diagnostic kits, and joint-venture or plant plans in South Africa, Saudi Arabia and West Bengal are only at the in-principle or letter-of-intent stage. Guidance rose from ₹725–750 crore revenue and ₹210–225 crore profit for FY27 (August 2026) to ₹880+ crore and ₹275+ crore (November 2026), with ₹1,950+ crore revenue targeted for FY29. Management calls consumer revenue higher-margin, but no segment margins are disclosed. The retail-partnership revenues, the nitrile product and the Palava ramp-up are all still unproven, and no call transcript was provided to check them.",
+  "nothing_new_because": null
+ }
+}

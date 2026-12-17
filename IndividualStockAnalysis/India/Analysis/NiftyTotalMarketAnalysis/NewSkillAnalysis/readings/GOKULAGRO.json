@@ -1,0 +1,474 @@
+{
+ "symbol": "GOKULAGRO",
+ "stamp": "c7e779e98e89ab5271a93b7bc2c93827",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:15",
+ "usage": {
+  "input": 45541,
+  "output": 9290,
+  "seconds": 73
+ },
+ "cost_usd": 0.36796399999999996,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 25277.0,
+   "sales_prev_ttm_cr": 22012.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7481.0,
+   "sales_growth_latest_quarter": 0.1269960831575776,
+   "opm_pct": 3.5,
+   "industry": "Edible Oil",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 739
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845245",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833977",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106751428",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439754",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Gokul Agro Resources Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439774",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Reappointment of Mr. Jayesh Kanubhai Thakkar as Managing Director of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106439830",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Update On Captive Solar Power Project",
+    "doc_id": "106484155",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Gokul Agro Resources Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521984",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521990",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Gokul Agro Resources Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624883",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Gokul Agro Resources Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624929",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr. Rajesh Tarpara & Ms. Pritha Dev as Non- Executive Independent Director of the company w.e.f. May 15, 2026.",
+    "doc_id": "106624949",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — Declaration - Unmodified Opinion for Financial Results as on March 31, 2026 ''.",
+    "doc_id": "106624985",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release\".",
+    "doc_id": "106624996",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'Outcome of Circular Resolution'.",
+    "doc_id": "106657665",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Appointment — Appointment of Mr Manharbhai Kurjibhai Jadav as Independent Director of the company w.e.f. Jun 08, 2026.",
+    "doc_id": "106657668",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Retirement — Retirement",
+    "doc_id": "106657674",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106661912",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — ''. Appointment of Mr. Manhar Jadav, Independent Director of the Company, on the Board of unlisted material step down subsidiary",
+    "doc_id": "106679939",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Gokul Agro Resources Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715599",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106715636",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release\".",
+    "doc_id": "106715704",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — ''. Letter to Shareholders",
+    "doc_id": "106759453",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Update on Investor Meeting/ Broker Conference",
+    "doc_id": "106797526",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Gokul Agro Resources Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832478",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release\".",
+    "doc_id": "106833050",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gokul Agro Resources is an import-dependent edible oil processor. It refines and crushes palm, soybean, sunflower, mustard, groundnut, cottonseed and rice bran oils and vanaspati at four port-linked plants (Gandhidham, Krishnapatnam, Haldia and Mangalore), with more than 2 million tonnes a year of installed capacity. It also makes castor oil and derivatives, specialty bakery fats, feed meals and, since FY26, biodiesel. Edible oils were about 85% of H1 FY27 volume and roughly 83% of H1 FY27 revenue. By channel, H1 FY27 revenue was about 79% B2B (institutional customers such as Parle, ITC and Britannia), 13% exports to 33 countries and 8% branded B2C retail. Sales for the last four quarters were ₹25,277 crore, and the reported Q2 FY27 EBITDA margin including other income was 3.68%.",
+  "new": [
+   {
+    "name": "Biodiesel (300 tonnes per day, Gandhidham, export-oriented)",
+    "kind": "business_line",
+    "what": "The company has built a 300 tonne-per-day biodiesel plant at Gandhidham. The plant converts residues and non-edible fractions from its oil processing into an ISCC-certified fuel, aimed mainly at EU markets. It was commissioned in Q4 FY26 and became fully operational in Q1 FY27. It produced ₹596 crore of revenue in H1 FY27 and lifted exports to 18% of Q1 FY27 revenue. It is the company's first business outside food and industrial oils.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commissioned Q4 FY26; fully operational during Q1 FY27",
+    "numbers": {
+     "revenue_cr": 596,
+     "revenue_period": "H1 FY27 (Q2 FY27: ₹237 crore)",
+     "share_of_sales_pct": 4.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management called biodiesel \"one of the newer growth pillars and that can complement our established edible oil franchise over the medium term.\"",
+     "market": "European biodiesel market of about US$22-24 billion; FAME market volume of about 12.1 million tonnes; annual structural deficit of about 2.0-2.5 million tonnes"
+    },
+    "numbers_note": "The 4.7% share is ₹596 crore divided by H1 FY27 revenue of ₹12,763 crore. Q2 revenue of ₹237 crore implies Q1 revenue of about ₹359 crore, so biodiesel revenue fell from Q1 to Q2. The P1 slide shows FY26 as the commissioning quarter (Q4 FY26), while T1 says the plant became fully operational in Q1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "H1 FY27 revenue of ₹596 crore, annualised, is about ₹1,190 crore, or roughly 4.7% of last-twelve-month sales of ₹25,277 crore. No biodiesel capacity expansion is stated, and the Q2 run-rate of ₹237 crore annualises to about ₹950 crore (under 4%).",
+    "earnings_effect": "The company describes it as giving access to a \"high margin export business\" built on by-products, but it gives no separate margin figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We commissioned a 300-tonne-per-day biodiesel facility at Gandhidham, which got fully operational during Q12027."
+     },
+     {
+      "doc": "T1",
+      "quote": "During Q22027, biodiesel generated revenue of INR237 crores, while during H1, the revenue of INR596 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Access to high margin export business, diversified revenue stream, strategic utilization of existing by-products"
+     }
+    ],
+    "watch": "Revenue dropped by about a third from Q1 to Q2, and the business depends on EU regulation and certification, so it is not yet clear that it is a steady earner rather than an opportunistic export trade."
+   },
+   {
+    "name": "Branded consumer (B2C) edible oils: Vitalife, Sun Premium, Mahek and Farm Jyoti",
+    "kind": "business_line",
+    "what": "The company is building packaged, branded edible oil sales on top of its bulk B2B base. Vitalife is being developed as a pan-India brand and Sun Premium is focused on Karnataka. The company has entered Jammu and Kashmir, modern retail and Amazon, launched audio-visual campaigns and rolled out sales-force automation. B2C rose from about 5% of FY26 revenue to 8% of H1 FY27 revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Brand building stepped up in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Marketing spend earmarked at \"less than INR25 crores mostly for the B2C segment\"; \"Successful execution can drive profitability and a meaningful opportunity over the coming 3–5 years\"",
+     "market": null
+    },
+    "numbers_note": "The CFO gives FY26 B2C share as 5% in her opening remarks and 6% in the Q&A. B2C was 10% of Q1 FY27 revenue (P2) but 8% for H1, so its share fell in Q2. No rupee revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "B2C is already about 8% of H1 FY27 revenue, up from 5-6% in FY26. Management gives no share target and budgets under ₹25 crore of marketing, which points to gradual growth rather than a step change.",
+    "earnings_effect": "Margins are \"more or less in the line\" with the consolidated level of about 3.5%. Management does not expect much margin expansion from B2C in the medium term because of branding and advertising spend.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During H1 FY27, approximately 79% of channel revenue came from B2B, 13% from exports, and 8% from B2C retail."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in the medium term, we don't expect a much higher margin expansion through B2C"
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, we have earmarked about say less than INR25 crores mostly for the B2C segment"
+     }
+    ],
+    "watch": "B2C share slipped from 10% in Q1 to 8% for H1, margins are no better than bulk B2B, and building brand preference against established packaged-oil brands is unproven."
+   },
+   {
+    "name": "Capacity expansion of 8 lakh tonnes a year across all four plants",
+    "kind": "capacity",
+    "what": "In May 2026 the board approved ₹430 crore of capex to add about 8 lakh tonnes a year across Gandhidham, Krishnapatnam, Haldia and Mangalore. Existing plants are fully utilised, and management says no volume growth is possible this year. The new capacity is the basis for guided volume growth of 10% next year and 10-15% a year after that.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 2026-05-15",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 430,
+     "target": "\"we expect volume growth of 10% in the next year and continuously year-on-year also 10% to 15% hence forth\"; EBITDA margin of 3.5% to 4%",
+     "market": "Indian edible oil market of 25.33 MMT (2025), projected at about 26.90 MMT by 2030"
+    },
+    "numbers_note": "The timing has slipped. The Q1 presentation (P2) listed the expansion as \"By Dec'26\". The Q2 presentation shows it as \"On-going\", and the CFO said on the call that it will be operational only by October 2027.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "8 lakh tonnes added to more than 2 million tonnes of installed capacity is roughly 40% more capacity. Guided volume growth of 10% and then 10-15% a year implies incremental volume worth roughly 10-25% of sales within about three years.",
+    "earnings_effect": "Management expects the EBITDA margin to stay at 3.5% to 4%, with absolute EBITDA rising alongside volume. It cites better fixed-cost absorption and lower unit costs.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "Considered and Approved CAPEX of Rs. 430 cr. for Capacity Expansion at its existing manufacturing units across all plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "The capacities which we are adding will be operational only by October 2027, sir."
+     },
+     {
+      "doc": "T1",
+      "quote": "we expect volume growth of 10% in the next year and continuously year-on-year also 10% to 15% hence forth."
+     }
+    ],
+    "watch": "Commissioning has already slipped from December 2026 to October 2027, and FY27 volume growth is effectively nil until the new capacity is ready."
+   },
+   {
+    "name": "Oil palm plantation programme (backward integration)",
+    "kind": "business_line",
+    "what": "Under the government's National Mission on Edible Oils – Oil Palm, the company has developed about 550 hectares of oil palm with farmers in Andhra Pradesh in FY25-26. Another 900 hectares is due in FY27. Oil palm takes 4-5 years to bear fruit, so any benefit is 3-4 years away. Current output is about 1,000 tonnes a year, under 1% of the company's raw material needs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "900 hectares to be completed in FY27; scale depends on how many hectares the government allots",
+     "market": "FY25 edible oil import bill of about US$18.3 billion (import substitution opportunity)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management puts current output at about 1,000 tonnes a year, \"not even 1% of my requirement\". This is a raw-material source rather than a sales line, and benefits come only after 3-4 years.",
+    "earnings_effect": "Management says it does not judge the programme on near-term returns; it is a long-duration investment with no stated margin effect.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "approximately 550 hectares were completed during FY25 and '26, with another 900 hectares under development for completion during '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "it is hardly 1,000 metric tons per annum, which is very nominal, not even 1% of my requirement."
+     }
+    ],
+    "watch": "Scale depends on government land allotment and a 4-5 year gestation, so the programme may stay immaterial for years."
+   },
+   {
+    "name": "Captive solar power across plants",
+    "kind": "technology",
+    "what": "The company commissioned a 15 MW captive solar plant in Gujarat in Q1 FY27. It is building 4 MW in Andhra Pradesh, 4 MW in Karnataka and another 10 MW in Gujarat, including a ₹12.50 crore project for the Krishnapatnam plant. The aim is to cut power costs, a key operating expense, rather than to add sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Q1 FY27 (first 15 MW plant commissioned)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 12.5,
+     "target": "Overall power cost to come down by 60% (P1); the Q1 presentation (P2) said 55%",
+     "market": null
+    },
+    "numbers_note": "The ₹12.50 crore capex covers only the Krishnapatnam solar project; spending on the other projects is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost-saving measure and adds no sales.",
+    "earnings_effect": "The company says the 15 MW plant reduces power costs by 45% and the full programme will cut overall power cost by 60%. The rupee saving is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During Q127, we commissioned a 15-megawatt captive solar plant in Gujarat."
+     },
+     {
+      "doc": "P1",
+      "quote": "Total renewable capacity across locations to ssignificantly bring down overall power cost by 60%"
+     },
+     {
+      "doc": "F010",
+      "quote": "Considered and Approved the Solar Power Project for an amount of Rs. 12.50 cr. for captive use for krishnapatnam Plant"
+     }
+    ],
+    "watch": "The savings are stated as percentages of power cost without a rupee figure, so the effect on a roughly 3.7% EBITDA margin cannot be sized."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "On 24 September 2026 the government revised import duties on key edible oils to lower landed costs. Buyers deferred purchases ahead of the change, which cut September off-take and raised quarter-end inventory.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This resulted in lower off-take during September and consequently contributed to higher inventory levels at the end of the quarter."
+   },
+   {
+    "condition": "Market prices for edible oils and other commodities rose 15-20%. Management says this, rather than volume, drove revenue growth.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the market prices for all the commodities have increased by 15% to 20%."
+   },
+   {
+    "condition": "EU blending rules (RED III, FuelEU Maritime) are pushing demand toward biodiesel made from waste feedstocks. This supports the company's new export biodiesel business.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "RED III and FuelEU Maritime blending targets accelerate the move away from food-crop feedstocks."
+   },
+   {
+    "condition": "Consumers are shifting from loose oil to packaged and branded oil, which supports the company's B2C push.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Strong industry shift from loose oils → packaged oils → branded oils"
+   }
+  ],
+  "summary": "The one genuinely new business is biodiesel. A 300 tonne-per-day export plant at Gandhidham, fully running since Q1 FY27, produced ₹596 crore of revenue in H1 FY27, about 4.7% of sales. On current capacity it looks capped at roughly 4-5% of sales, and its Q2 revenue fell to ₹237 crore from about ₹359 crore in Q1. The branded B2C push is an adjacent extension: it rose from 5-6% of sales in FY26 to 8% in H1 FY27. Management says B2C margins are no better than the bulk business, and marketing spend is capped below ₹25 crore. The largest growth lever is more of the same: ₹430 crore of capex for 8 lakh tonnes a year of extra capacity, which slipped from December 2026 to October 2027. It underpins guided volume growth of 10% and then 10-15% a year at a 3.5-4% EBITDA margin. The oil palm plantations and captive solar plants are small, long-dated backward-integration and cost measures. Current growth came mainly from 15-20% higher commodity prices rather than new businesses. Still unproven are whether the record 3.7-3.9% margins hold once prices ease, whether biodiesel stabilises, and why inventory and trade payables roughly doubled at September 2026 after the duty change.",
+  "nothing_new_because": null
+ }
+}

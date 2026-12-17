@@ -1,0 +1,862 @@
+{
+ "symbol": "PRAJIND",
+ "stamp": "1c69e9d26f9eba823b2186c4d0200ae3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:25",
+ "usage": {
+  "input": 123297,
+  "output": 14867,
+  "seconds": 114
+ },
+ "cost_usd": 0.790528,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3251.0,
+   "sales_prev_ttm_cr": 3195.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 849.0,
+   "sales_growth_latest_quarter": 0.008313539192398967,
+   "opm_pct": 6.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 776
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841293",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747760",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653219",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537988",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434870",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835667",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-12",
+    "title": "Investor presentation",
+    "doc_id": "106532719",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "General Updates — Praj Industries Limited has submitted the investor Presentation",
+    "doc_id": "106458291",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Disclosure of inter-se transfer of shares between the Promoters/ Promoter Group under Regulation 10(5) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106459275",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Management — appointment of Senior Management of the Company",
+    "doc_id": "106464007",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — disclosure under Reg 10 (6) of SEBI Takeover Regulations, 2011.",
+    "doc_id": "106465061",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — disclosure under Reg 29 (2) of SEBI Takeover Regulations, 2011.",
+    "doc_id": "106465066",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471616",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Praj Demonstrates Integrated Ethanol-to-Jet Pathway for Sustainable Avia&#1048991;on Fuelwith Axens Jetanol technology\".",
+    "doc_id": "106511385",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Intimation on conversion of Statutory Auditor s Firm into Limited Liability Partnership'.",
+    "doc_id": "106515736",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Praj Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531828",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Praj Industries Ltd. announces Q3 FY26 results\".",
+    "doc_id": "106532156",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Investors' Presentation \".",
+    "doc_id": "106547991",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Praj Matrix Launches Advanced Precision Fermentation Lab, Advancing Next-Generation Industrial Biotechnology for India s BioE3 Vision\".",
+    "doc_id": "106594189",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106602349",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106602377",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Praj Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645586",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Praj Industries Limited has informed the Exchange about",
+    "doc_id": "106645631",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645650",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 28, 2026.",
+    "doc_id": "106645659",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Details of Key Managerial Personnel (KMPs) for Determining Materiality of Events/Information under Regulation 30(5) of Listing Regulations",
+    "doc_id": "106645670",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Praj announces Quarter and year end results\".",
+    "doc_id": "106645692",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Presentation on Audited Financial Results for the quarter and year ended 31st March, 2026\".",
+    "doc_id": "106646233",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106666612",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106669808",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Praj GenX, Subsidiary of Praj Industries, Expands with Global Supply Agreement for Hyperscale Data Centers\".",
+    "doc_id": "106722239",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Praj Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741875",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release regarding Financial Results\".",
+    "doc_id": "106741943",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106741997",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Presentation on Un-audited Financial Results for the quarter ended 30th June, 2026.\".",
+    "doc_id": "106743434",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106744340",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Praj and Gevo Enter Development & Commercialization Agreement for Bio-IBA in India\".",
+    "doc_id": "106781381",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Praj Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834438",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106834482",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026.",
+    "doc_id": "106834508",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106834568",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Praj announces Q2 FY27 results\".",
+    "doc_id": "106834681",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Praj Industries' Technology Scale-up Expertise Enables Global First with SuccessfulDemonstration of Bio-based DMCO Fuel in US Navy Drone Flight\".",
+    "doc_id": "106880143",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"Praj Industries and JK India eAgriTech Limited sign MOU to develop compressed biogasplants under joint venture\".",
+    "doc_id": "106884008",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Praj Industries sells process technology, engineering and plants for bioenergy, mainly first-generation ethanol distilleries, along with compressed biogas (CBG), sustainable aviation fuel and lifecycle services. Its customers are distillers, sugar mills, oil marketing companies and industrial clients in India and overseas. It also sells critical process equipment and modules (Praj GenX), brewery plants, industrial wastewater/zero-liquid-discharge (ZLD) systems and high-purity water systems (Praj HiPurity). In Q2 FY27 bioenergy was 69% of consolidated revenue, engineering 21% and HiPurity 10%, and exports were 38%. Consolidated revenue for H1 FY27 was INR 15,648 Mn at a 5.27% EBITDA margin.",
+  "new": [
+   {
+    "name": "Praj GenX Mangaluru facility: equipment and modules for oil & gas, LNG, fertilizers and CCUS",
+    "kind": "capacity",
+    "what": "Praj GenX is a large manufacturing facility at Mangaluru for critical equipment and modular process packages. Its original target market, energy-transition projects, stalled, so Praj moved the facility towards oil & gas, LNG, fertilizers, CCUS and data centers. It is now approved by 18 international customers and has four framework agreements. The first breakthrough order, for CCUS skids from a global oil major, came in Q3 FY26. The facility is still loss-making and is a main reason consolidated margins are below FY24-25 levels.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Investment over roughly the last three years (the T1 lease note says three years completed); first GenX order received in Q3 FY26 (Feb 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"we will be able to deliver INR 500 crores kind of a number or INR 600 crores kind of a number over a period of next 12 months\" (T1, 12 months starting Q3 FY27); FY27 order booking said to be in line with the earlier-indicated INR 800-1,000 crore",
+     "market": null
+    },
+    "numbers_note": "GenX costs including interest and depreciation are put at about INR 140-150 crore for the current year (T1). Operating fixed costs are about INR 25-30 crore, or about INR 44-45 crore including interest and depreciation, as a ballpark for the H1 question (T1). The breakeven turnover estimate rose from INR 400-500 crore (T4) to INR 500-600 crore (T1). The breakeven goal moved from FY27 (T4) to an EBITDA breakeven by end of FY27 (T2) to a PBT breakeven within 12 months from Q3 FY27 (T1). GenX revenue is not disclosed separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects INR 500-600 crore of GenX turnover over the next 12 months. Against trailing sales of INR 3,251 crore, that is roughly 15-18%, although part of it is data-center work listed separately below.",
+    "earnings_effect": "Currently a drag. Management says GenX investment and under-absorbed fixed cost (about INR 10 crore a month) depress consolidated EBITDA margins. At INR 500-600 crore of revenue the unit should reach PBT breakeven, which would lift group margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On Praj GenX business, our world-class Mangaluru facility is now approved by 18 international customers. We have signed four (4) framework agreements which are operationalized."
+     },
+     {
+      "doc": "T1",
+      "quote": "If we had to achieve breakeven for covering INR 150 crores, including interest and depreciation and not at the EBITDA level, the turnover should be somewhere around INR 500 crores-INR 600 crores, depending on the jobs which we will be doing there."
+     },
+     {
+      "doc": "T4",
+      "quote": "I am happy to share that we have received our first breakthrough order for the delivery of the CCUS skids from one of the global oil majors."
+     }
+    ],
+    "watch": "The breakeven date has already slipped more than once, so the facility could stay loss-making if order conversion lags."
+   },
+   {
+    "name": "Hyperscale data-center infrastructure (server-rack frames and cooling piping)",
+    "kind": "business_line",
+    "what": "Praj GenX signed a global supply agreement with an EPC contractor for modular infrastructure for hyperscale data centers. The work covers precision-fabricated frames that hold the servers and the piping for the cooling systems. The agreement guarantees a minimum of about US$50 million over two and a half years, and orders are being released quarter by quarter. Management says revenue has started trickling in and will ramp up in H2 FY27, and it is talking to other customers.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement announced 3 August 2026 (F024); first order released in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 425,
+     "capex_cr": null,
+     "target": "minimum business volume of about US dollar 50 million over the next two and a half years, with a potential upside",
+     "market": null
+    },
+    "numbers_note": "US$50 million converted at 85 per US$ (no rate stated) gives about INR 425 crore. In T1 the CFO called it almost $52 million (about INR 442 crore), and analysts referred to it as about INR 500 crore. The order values booked so far are not disclosed because of confidentiality.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About INR 425-440 crore spread over 2.5 years is roughly INR 170-180 crore a year, which is about 5-5.5% of trailing sales of INR 3,251 crore, before any stated upside or new customers.",
+    "earnings_effect": "Helps absorb GenX fixed costs. Management says GenX revenue will help improve EBITDA margins, but it gives no margin figure for this work.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This strategic framework guarantees a minimum business volume of about US dollar 50 million over the next two and a half years, with a potential upside depending on the customer project schedules."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we had mentioned that we have an arrangement or a tie-up of almost $52 million to be delivered over a period of two and a half years, and every quarter we will keep on delivering part of those orders"
+     },
+     {
+      "doc": "T1",
+      "quote": "One, we are providing the frames that are required to host the servers that go into data centers."
+     }
+    ],
+    "watch": "The business depends on a single customer under tight confidentiality, and the value beyond the guaranteed minimum depends on that customer's project schedules."
+   },
+   {
+    "name": "Owning CBG plants through joint ventures (BPCL JV; JK India eAgriTech/UPHEMA MoU)",
+    "kind": "partnership",
+    "what": "Until now Praj has only built CBG plants for customers. It will now co-own them. The board has given in-principle approval to invest up to INR 100 crore in a 50/50 JV with BPCL, which would build 8-10 CBG plants. In December 2026 Praj also signed an MoU with JK India eAgriTech's group company UPHEMA for an SPV to develop, own and operate CBG plants of 100 tonnes per day in total. Praj would earn EPC contract revenue, and the gas-sale revenue would sit in the JV.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "BPCL JV first mentioned before Feb 2026 (T4); board in-principle approval reported Oct 2026 (T1); JK India eAgriTech MoU 10 Dec 2026 (F037).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "8-10 plants under the BPCL JV over the next two to three years; first plant in commercial production about 15 months out",
+     "market": "\"it will be in thousands of crores if we are to go by the number of CBG plants that will come up over the next 5-10 years\""
+    },
+    "numbers_note": "The INR 100 crore is Praj's approved equity ceiling for the BPCL JV, with BPCL putting in a matching amount. Total capex for a theoretical 10 plants is about INR 800-1,000 crore. Praj's share of that as EPC revenue is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If the INR 800-1,000 crore of plant capex is spent over about three years and executed by Praj as EPC, that is roughly INR 270-330 crore a year, or 8-10% of trailing sales of INR 3,251 crore. Praj's actual share of that capex is not stated, so this is an upper bound.",
+    "earnings_effect": "Praj's equity will appear as an investment, and gas sales will be recorded at JV level. Management says project economics look attractive under the GOBARdhan pricing and assured offtake. No margin for Praj's EPC work is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am happy to share that our board of directors has given us an in-principle approval to invest up to INR 100 crores via our proposed JV with BPCL for setting up new CBG plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "for a theoretical 10-plant investment, overall CAPEX required could be in the range of about INR 800 crores-INR 1,000 crores, right?"
+     },
+     {
+      "doc": "F037",
+      "quote": "The JV will set up multiple Compressed Biogas (CBG) plants with a cumulative capacity of 100 tonnes per day (TPD) in a phased manner."
+     }
+    ],
+    "watch": "The JV is not yet incorporated, an earlier IOC JV never progressed, and CBG economics depend on year-round feedstock and gas evacuation."
+   },
+   {
+    "name": "Bio-isobutanol (Bio-IBA) for blending in diesel",
+    "kind": "technology",
+    "what": "Praj developed a technology to make bio-isobutanol, which can be blended into diesel. It has won the order for India's first commercial-scale demonstration plant, which is due to be completed by end-2026. Engine and blending tests are being run in parallel by government agencies. In September 2026 Praj signed a development and commercialization agreement with Gevo for Bio-IBA in India. The market only opens if the government sets a diesel blending mandate.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Technology declared ready for commercialization in Feb 2026 (T4); demo-plant order in Q1 FY27 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scale-up to be demonstrated \"by the beginning of next year\"",
+     "market": "\"Just a 2% blending mandate for Bio-IBA in diesel has a potential to create over INR 3,000 crore project opportunity.\""
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is an INR 3,000 crore project opportunity that depends on a 2% diesel blending mandate. No mandate exists and no timing is given, so a three-year share cannot be estimated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I am pleased to share that we have received the order to set up our country's first commercial-scale demo plant for Bio-IBA or Bio-Isobutanol alcohol."
+     },
+     {
+      "doc": "T2",
+      "quote": "Just a 2% blending mandate for Bio-IBA in diesel has a potential to create over INR 3,000 crore project opportunity."
+     },
+     {
+      "doc": "T1",
+      "quote": "India's first bio-IBA plant, designed and engineered by Praj, is progressing well. The construction is expected to be completed by end of this year."
+     }
+    ],
+    "watch": "Management itself says it does not control the policy or the blending mandate, which may never come."
+   },
+   {
+    "name": "Sustainable aviation fuel (ethanol-to-jet) engineering",
+    "kind": "technology",
+    "what": "Praj runs an integrated ethanol-to-jet demonstration plant. It completed a basic engineering order and is now delivering a detailed engineering package for an ethanol-to-SAF plant for an international customer. If the customer decides to invest, expected in Q1 FY28, Praj could supply equipment and modules for the plant.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Demo plant operational by Nov 2025 (T5); detailed engineering order in Q1 FY27 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only engineering-service orders and no value for the potential plant supply.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On front of the Sustainable Aviation Fuel, SAF, the delivery of a detailed engineering package for ethanol to SAF plant for an international customer is progressing well. The final investment decision for this project is expected in Quarter 1 of FY 2028."
+     }
+    ],
+    "watch": "Everything hinges on one customer's investment decision and on SAF mandates that have been repeatedly delayed."
+   },
+   {
+    "name": "International ethanol: Brazil corn-ethanol and US low-carbon projects",
+    "kind": "geography",
+    "what": "Domestic greenfield ethanol has slowed, so Praj is leaning on overseas markets. It won an end-to-end greenfield corn-to-ethanol plant in Brazil of about 800 KLPD, which management calls a marquee reference in the region. It is also executing its first low-carbon ethanol project in the USA. Management sees an international bioenergy opportunity pipeline of about INR 1,000 crore over the next few quarters.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "US low-carbon project under execution by Nov 2025 (T5); Brazil order in Q1 FY27 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "opportunity pipeline of approximately INR 1,000 crores developing over the next few quarters"
+    },
+    "numbers_note": "Exports were already 38% of Q2 FY27 revenue and 37% of the order backlog, so this extends an existing export business rather than starting one.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A pipeline of about INR 1,000 crore (around 30% of trailing sales) is not a set of orders. The value of the Brazil order is not stated.",
+    "earnings_effect": "Management says the international mix can improve margins. Africa work has lower margins than Europe or the Americas, and Americas work is described as more profitable.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In the international market, we have received an order for setting up a greenfield grain-toethanol plant in Brazil."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see an opportunity pipeline of approximately INR 1,000 crores developing over the next few quarters."
+     },
+     {
+      "doc": "T5",
+      "quote": "Currently, we are executing our first low carbon ethanol project in the USA, which is expected to get commissioned by end of this fiscal."
+     }
+    ],
+    "watch": "Converting the pipeline depends on overseas blending mandates and trade tariffs."
+   },
+   {
+    "name": "Ultrapure water plus ZLD for semiconductors, batteries and solar (BSS)",
+    "kind": "customer_class",
+    "what": "Praj's HiPurity and ZLD businesses now offer combined ultrapure-water and zero-liquid-discharge solutions to battery, semiconductor and solar-cell makers in India. The first combined contract, from a semiconductor company, was closed in early FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First contract closed in the quarter around May 2026 (T3/T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value or target is given for this segment.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have received our first combined contract for supply of ultrapure water and ZLD solutions for a semiconductor company in India."
+     }
+    ],
+    "watch": "This depends on India's semiconductor and battery build-out actually happening."
+   },
+   {
+    "name": "Precision fermentation (BioE3 policy)",
+    "kind": "product",
+    "what": "Praj HiPurity has won its first precision-fermentation order, from Embio Limited in Dahej. It is the company's first contract under the National BioE3 Policy. Praj Matrix also launched a precision-fermentation lab in April 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order reported in Feb 2026 (T4/P2); lab launched in April 2026 (F012).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one order of undisclosed value is described.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I am happy to share that we received a key order for precision fermentation from Embio Limited in Dahej."
+     }
+    ],
+    "watch": "It is unproven whether this becomes a repeat business."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-03",
+    "what": "Global supply agreement to engineer and manufacture modular infrastructure for hyperscale data centers, with a guaranteed minimum of about US$50 million over 2.5 years",
+    "customer": "A global EPC contractor (not named)",
+    "value_cr": 425,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Our team has secured a significant global supply agreement as engineering and manufacturing partner for a critical modular infrastructure for hyperscale data centers."
+   },
+   {
+    "date": null,
+    "what": "End-to-end greenfield corn-to-ethanol plant in Brazil of about 800 KLPD",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "then this is almost 800 KLPD type of a capacity. It is a fairly large capacity. It is a corn to ethanol project that we are doing end-to-end."
+   },
+   {
+    "date": null,
+    "what": "Greenfield brewery project in India, valued at over INR 100 crore",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "On “Brewery Business,” we received a contract for a Greenfield project to set up a large brewery in India."
+   },
+   {
+    "date": null,
+    "what": "Integrated effluent treatment, water recycling and ZLD plant, valued at over INR 100 crore",
+    "customer": "A leading metal major (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Our ZLD business received a significant order from one of the leading metal majors for integrated plant, offering effluent treatment, water recycle, and ZLD solution. Both the orders individually are valued over Rs.100 crores."
+   },
+   {
+    "date": null,
+    "what": "CCUS skids, GenX's first breakthrough order under a framework agreement",
+    "customer": "A global oil major (US-based, not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "I am happy to share that we have received our first breakthrough order for the delivery of the CCUS skids from one of the global oil majors."
+   },
+   {
+    "date": null,
+    "what": "India's first commercial-scale Bio-IBA demonstration plant",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "I am pleased to share that we have received the order to set up our country's first commercial-scale demo plant for Bio-IBA or Bio-Isobutanol alcohol."
+   },
+   {
+    "date": null,
+    "what": "Detailed engineering for an ethanol-to-SAF plant",
+    "customer": "An international customer (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "On the SAF front, we have received an order to deliver detailed engineering for ethanol-to-SAF plant from an international customer."
+   },
+   {
+    "date": null,
+    "what": "First combined ultrapure-water and ZLD contract",
+    "customer": "A semiconductor company in India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have received our first combined contract for supply of ultrapure water and ZLD solutions for a semiconductor company in India."
+   },
+   {
+    "date": null,
+    "what": "First low-carbon ethanol project in the USA (the customer's total project cost is about US$30 million)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Currently, we are executing our first low carbon ethanol project in the USA, which is expected to get commissioned by end of this fiscal."
+   },
+   {
+    "date": null,
+    "what": "Precision-fermentation order, Praj's first contract under the BioE3 policy",
+    "customer": "Embio Limited, Dahej",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "I am happy to share that we received a key order for precision fermentation from Embio Limited in Dahej."
+   }
+  ],
+  "order_book": {
+   "value_cr": 4460,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "The order backlog as of September 2026 is at INR 44.6 billion, comprising of 63% of domestic orders."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-30",
+    "kind": "joint_venture",
+    "with": "BPCL",
+    "what": "50/50 JV to set up and own CBG plants; Praj's board has approved an investment of up to INR 100 crore",
+    "opens": "Ownership of CBG plants with assured offtake, plus EPC work for Praj",
+    "value_cr": 100,
+    "doc": "T1",
+    "quote": "I am happy to share that our board of directors has given us an in-principle approval to invest up to INR 100 crores via our proposed JV with BPCL for setting up new CBG plants."
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "mou",
+    "with": "JK India eAgriTech Limited (through UPHEMA Private Limited)",
+    "what": "SPV to develop, own and operate CBG plants of 100 TPD in total; Praj supplies its RenGas technology and does the EPC",
+    "opens": "A second CBG plant-ownership vehicle with feedstock access in the sugar and agri value chain",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Praj and UPHEMA will form a special purpose vehicle (SPV) for the venture, which will develop, own and operate the plants."
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "technology_tie_up",
+    "with": "Gevo",
+    "what": "Development and commercialization agreement for Bio-IBA in India",
+    "opens": "Diesel-blending biofuel technology",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "Praj and Gevo Enter Development & Commercialization Agreement for Bio-IBA in India"
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "partnership",
+    "with": "A global EPC contractor for hyperscale data centers (not named)",
+    "what": "Framework supply agreement for data-center modular infrastructure",
+    "opens": "The data-center end-market for GenX",
+    "value_cr": 425,
+    "doc": "F024",
+    "quote": "Praj GenX, Subsidiary of Praj Industries, Expands with Global Supply Agreement for Hyperscale Data Centers"
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "technology_tie_up",
+    "with": "Axens",
+    "what": "Integrated ethanol-to-jet pathway demonstrated using Axens Jetanol technology",
+    "opens": "SAF technology credentials",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "with Axens Jetanol technology"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Domestic ethanol capacity already meets the EBP20 blending target, so greenfield ethanol orders have slowed and customers' projects face funding problems that stretch execution.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "On the Greenfield project backlog execution, our customers continue to experience project funding challenges."
+   },
+   {
+    "condition": "Oil marketing companies have excluded sugarcane juice, syrup and B-heavy molasses from 2026-27 ethanol tenders, which stalls backlog projects based on those feedstocks.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the state-run Oil Marketing Companies, or OMCs, have excluded sugarcane juice, sugar syrup, and B-Heavy molasses from their recent ethanol procurement tenders for the 2026-2027 supply year."
+   },
+   {
+    "condition": "The GOBARdhan scheme gives CBG assured demand, stable pricing and capital support.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the union cabinet has approved GOBARdhan, the National Circular Bioenergy Scheme, with a total outlay of over INR 23,000 crores."
+   },
+   {
+    "condition": "E100 ethanol is now legally recognized as a fuel for flex-fuel vehicles, and higher-blend fuel standards have been notified, which could eventually require new ethanol capacity.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Earlier this week, Ministry of Road Transport and Highways has amended the Central Motor Vehicles Rules 1989 to legally recognize E100 or 100% ethanol as fuel for certified flex-fuel vehicles."
+   },
+   {
+    "condition": "Geopolitical tension is pushing up material costs, especially steel, on largely fixed-price contracts.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Yes, because of the current geopolitical scenario, there will be some kind of pressure on the material cost, but we are cautious and aware about it and dealing with it."
+   }
+  ],
+  "summary": "Praj's core domestic ethanol-plant business has stalled. Ethanol capacity already meets the 20% blending target, and customers face funding and feedstock problems, so trailing sales are flat at about INR 3,251 crore and the Q2 EBITDA margin was about 6%. The newest and best-quantified development is the GenX Mangaluru facility moving into data centers, oil & gas, LNG and CCUS modules. Its data-center agreement alone is worth a guaranteed minimum of about US$50 million (about INR 425 crore at 85/US$) over 2.5 years, roughly 5% of sales a year. Management targets INR 500-600 crore of GenX turnover in the next 12 months, about 15-18% of sales, which it says would bring the loss-making unit to PBT breakeven and lift group margins; that breakeven date has already slipped twice. Praj is also becoming an owner of CBG plants through a BPCL JV (up to INR 100 crore of equity, 8-10 plants, about INR 800-1,000 crore of total capex) and a JK India eAgriTech MoU, but neither JV is incorporated yet. Bio-isobutanol for diesel (a demo plant plus a Gevo tie-up) and SAF engineering have first orders, but both depend on government mandates or a single customer's investment decision. Wins abroad (Brazil, a US low-carbon project, an INR 1,000 crore international pipeline) and first orders in semiconductor water and precision fermentation broaden the mix but are not yet sized.",
+  "nothing_new_because": null
+ }
+}

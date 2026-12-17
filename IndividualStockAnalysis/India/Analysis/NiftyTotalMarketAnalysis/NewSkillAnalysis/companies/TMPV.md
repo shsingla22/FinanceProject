@@ -205,11 +205,11 @@ From the documents:
 - *call of 19 Nov 2026* — “The passenger vehicle industry continued its strong momentum during the quarter with volumes at 1.36 million units, growing by approximately 29% year-on-year.”
 - *call of 19 Nov 2026* — “Exports are up nearly 4 million units year-over-year, and that increase alone is circa 10% of the total global car market, if you exclude China exporting them, and the U.S., which is protected.”
 
-**Across the industry** (Passenger Cars & Utility Vehicles): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Passenger Cars & Utility Vehicles): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

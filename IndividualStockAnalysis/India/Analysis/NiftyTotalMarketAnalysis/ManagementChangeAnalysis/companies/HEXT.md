@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## HEXT — Hexaware Technologies Ltd.
 
@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | **Chief Executive Officer (CEO) and Whole-time Director** | Srikrishna Ramakarthikeyan (resignation; last day 2026-10-28) | Vivek Jetley (external; from 2026-10-28) | effective | 2026-09-02 |
 
-- **Why Srikrishna Ramakarthikeyan is leaving, in the filing's words:** “to pursue personal interests” Stays on as: Senior Advisor to the Company with effect from October 28, 2026.
+- **Why Srikrishna Ramakarthikeyan is leaving, in the filing's words:** “I am writing to tender my resignation as (i) the Chief Executive Officer of Hexaware Technologies Limited ... with effect from October 28, 2026, to pursue personal interests.” Stays on as: Senior Advisor to the Company with effect from October 28, 2026.
 - In the documents: “Basis recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company has today i.e., September 02, 2026, approved the appointment of Mr. Vivek Jetley, as the Chief Executive Officer (CEO) of the Company with effect from October 28, 2026.” — [2026-09-03 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/HEXT_ROID_97846_KMP_Doc.zip) · [2026-09-02 Resignation](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02092026183321_Intimation_of_change_in_KMP.pdf) · [2026-09-02 Appointment](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02092026184232_Intimation_of_appointment_of_CEO.pdf) · +1 more
 
-*All 6 filing(s) read for the seats:* [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_28102026220736_outcome.pdf) · [2026-09-30 Updates](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_30092026224845_Clarification_to_Proxy_advisory_firms_report.pdf) · [2026-09-03 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/HEXT_ROID_97846_KMP_Doc.zip) · [2026-09-02 Resignation](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02092026183321_Intimation_of_change_in_KMP.pdf) · [2026-09-02 Appointment](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02092026184232_Intimation_of_appointment_of_CEO.pdf) · [2026-09-02 Press Release](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02092026185602_Press_Release.pdf)
+*All 8 filing(s) read for the seats:* [2026-12-14 Change in Director(s)](https://nsearchives.nseindia.in/corporate/HEXAWARETECH_14122026230029_outcome.pdf) · [2026-12-14 Change in Management](https://nsearchives.nseindia.in/corporate/HEXAWARETECH_14122026230319_outcome.pdf) · [2026-10-28 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_28102026220736_outcome.pdf) · [2026-09-30 Updates](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_30092026224845_Clarification_to_Proxy_advisory_firms_report.pdf) · [2026-09-03 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/HEXT_ROID_97846_KMP_Doc.zip) · [2026-09-02 Resignation](https://nsearchives.nseindia.com/corporate/HEXAWARETECH_02092026183321_Intimation_of_change_in_KMP.pdf) · +2 more
 
 ### 2. Financials — the last three years
 
@@ -36,8 +36,6 @@
 | Working-capital days | 0.0 | -9.0 | -16.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/HEXT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹551.10 on 2026-09-01 (the close before) → ₹502.15 on 2026-11-26: **-8.9%**; Nifty 500 +3.2% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -63,10 +61,10 @@ The filing's own profile: “Vivek is a seasoned business leader with more than 
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| President, leading Insurance, Healthcare and Life Science businesses | EXL | — | — |
-| President of EXL analytics | EXL | — | — |
-| various leadership roles with responsibility for corporate strategy, strategic partnerships, innovation | EXL | 2006 | — |
+| President, leads Insurance, Healthcare and Life Science businesses | EXL | — | 2026 |
+| President and head of EXL analytics | EXL | — | — |
 | Partner | Inductis | — | 2006 |
+| — | Zeborg | — | — |
 | Consultant | Mitchell Madison Group | — | — |
 
 ### 5. On the calls

@@ -1,0 +1,981 @@
+{
+ "symbol": "PETRONET",
+ "stamp": "3397a4b503d9a6bce80a25f68011242e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:56",
+ "usage": {
+  "input": 94942,
+  "output": 13749,
+  "seconds": 107
+ },
+ "cost_usd": 0.654748,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 33366.0,
+   "sales_prev_ttm_cr": 47432.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7202.0,
+   "sales_growth_latest_quarter": -0.34580797529294216,
+   "opm_pct": 23.0,
+   "industry": "LPG/CNG/PNG/LNG Supplier",
+   "broad_industry": "Gas",
+   "market_value_rank": 225
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853500",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749719",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617858",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540834",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443843",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Newspaper Advertisement requesting shareholders for registration/ updation of email addresses\".",
+    "doc_id": "106443844",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Communication to shareholders regarding deduction of tax at source (TDS) onInterim dividend for the financial year 2025-26.",
+    "doc_id": "106447927",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Cessation — Cessation of Mr Mr. Muker Jeet Sharma as Non- Executive Independent Director of the company w.e.f. November 24, 2025.",
+    "doc_id": "106452957",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Change of situation of registered office of the Company within local limits of New Delhi.In terms of provisions of Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform that pursuant to approval of the Board of Directors regarding change of situation of registered office of Petronet LNG Limited from World Trade Centre, Barakhamba Lane, Babar Road, New Delhi-110001 to Fourth Floor, Towe",
+    "doc_id": "106455989",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates-Copy of Machine-Readable Financial Results for the quarter/half year ended 30.9.2025",
+    "doc_id": "106459284",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Oil and Natural Gas Corporation (ONGC) Limited and Petronet LNG Limited (PLL) execute 15-Years Ethane Unloading, Storage and Handling (USH) Services Binding Term Sheet\".",
+    "doc_id": "106460171",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Notice of change in situation of registered office of the Company in newspapers\".",
+    "doc_id": "106461733",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Notice of Postal Ballot\".",
+    "doc_id": "106464006",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Agreements — Agreements. In terms of Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, we wish to inform that Petronet LNG Limited has signed a loan agreement to borrow secured Rupee Term Loan of Rs. 6,000 crore each, aggregating to Rs. 12,000 crores, from the consortium of State Bank of India (SBI) and Bank of Baroda, with SBI leading the consortium. The loan shall be ut",
+    "doc_id": "106465247",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106466056",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106483118",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106486382",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106492071",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106499540",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"We are sending herewith copy of the Press Release with the following titles, which will be disseminated shortly:(i) Petronet LNG Limited (PLL) and Oil and Natural Gas Corporation (ONGC) Limited execute five year Master Regasification Agreement (MRA) for the receipt, storage, and regasification of Liquefied Natural Gas (LNG) at PLL s Dahej regasificat",
+    "doc_id": "106508702",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Newspaper Advertisement requesting shareholders for registration/ updation of email addresses\".",
+    "doc_id": "106509287",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Petronet LNG Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.Pursuant to the SEBI Circular No. SEBI/HO/CFD/CFD-PoD-2/CIR/P/2024/185 dated 31st December 2024 read with BSE Circular No. 20250102-1 and NSE Circular No. NSE/CML/2025/02 dated 2nd January 2025, please find attached herewith the Integrated Filing (Financials) for the quarter and nine-mo",
+    "doc_id": "106532191",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534962",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Advertisement regarding Opening of special Window for transfer and dematerialization of physical shares\".",
+    "doc_id": "106547003",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106547866",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Notice of Postal Ballot\".",
+    "doc_id": "106548897",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106549142",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106550720",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555773",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Appointment of Mr Deepak Gupta as Non- Executive Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560708",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560710",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563242",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576887",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates regarding incorporation of a Section 8, limited by guarantee, a wholly-owned subsidiary company of Petronet LNG Limited",
+    "doc_id": "106592887",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Request to Shareholders for registration/ updation of email addresses\".",
+    "doc_id": "106593933",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — General Updates - closure of trading window.Pursuant to Code for Prevention of Insider Trading in the Securities of PLL (PLL's Code) as well as Circular issued by the Stock Exchanges dated 2nd April 2019, it was informed to the Stock Exchanges, through letter dated 18th June 2025, that the Trading Window for dealing in securities of PLL would be closed, for all 'Insiders' as per PLL's Code, from 1",
+    "doc_id": "106601571",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Petronet LNG Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608230",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Petronet LNG Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608274",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Notice of Postal Ballot\".",
+    "doc_id": "106609317",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Communication to shareholders regarding Second 100 days Campaign - Saksham Niveshak :",
+    "doc_id": "106611766",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106624470",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates - Annual Secretarial Compliance Report for FY ended 31.03.2026 pursuant to Regulation 24A of SEBI LODR Regulations, 2015.",
+    "doc_id": "106641282",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641738",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 Newspaper Clippings",
+    "doc_id": "106645673",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates - Details of penalty paid against Notice for non-compliance with SEBI (LODR) Regulations, 2015",
+    "doc_id": "106659923",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Communication to shareholders regarding deduction of tax at source (TDS) on Final dividend for the financial year 2025-26.",
+    "doc_id": "106668285",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "News Verification — The Exchange has sought clarification from Petronet LNG Limited with respect to recent news item captioned Petronet LNG down nearly 4% after report of QatarEnergy extending force majeure. The response from the Company is awaited.",
+    "doc_id": "106708051",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "News Verification — The Exchange has sought clarification from Petronet LNG Limited with respect to recent news item captioned Petronet LNG down nearly 4% after report of QatarEnergy extending force majeure. The response from the Company is attached.",
+    "doc_id": "106709294",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates.This is in continuation of our letter of even no. dated 10th June 2026.As per above mentioned letters from National Stock Exchange of India Limited and BSE Limited, the Company was required to ensure that the said non-compliance which has been identified by the Exchange and subsequent action taken by the Exchange in this regard shall be placed before the Board of Directors in the n",
+    "doc_id": "106713641",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates. Pursuant to Regulation 29(2) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, this is to inform that the Meeting of the Board of Directors of the Company will be held on Wednesday, 12th August 2026, inter-alia, to consider and approve Unaudited Financial Results of the Company for the quarter ended 30th June 2026. Pursuant to Code for Prevention of Insi",
+    "doc_id": "106722328",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Petronet LNG Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740273",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Information regarding upcoming Annual General Meeting\".",
+    "doc_id": "106749680",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756482",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates - Business Responsibility and Sustainability Report for FY 2025-26.",
+    "doc_id": "106766482",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Notice of 28th Annual General Meeting\".",
+    "doc_id": "106768098",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates - regarding Details of penalty paid against Notice for non-compliance with SEBI (LODR) Regulations, 2015",
+    "doc_id": "106776132",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates - Board comments on fine levied by the Exchange",
+    "doc_id": "106783484",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates - approval of proposal for incorporation of 50:50 joint venture company between PLL and Gruner Renewable Energy Private Limited",
+    "doc_id": "106783517",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106806070",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates - Closure of trading window. Pursuant to Regulation 29(2) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, this is to inform that the Meeting of the Board of Directors of the Company will be held on Monday, 2nd November 2026, inter-alia, to consider and approve unaudited financial results of the Company for the quarter and half-year ended 30th September ",
+    "doc_id": "106817191",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Agreements — Agreements i.e. signing of binding term sheet on 22.10.2026 between PLL and Gruner Renewable Energy Private Limited for formation of JV for setting up CBG plants across various states in India",
+    "doc_id": "106825228",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106837007",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Petronet LNG Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839674",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Petronet LNG seeks early recovery of Qatar cargoes.Petronet hit with Rs. 625 cr claim over idle Qatar LNG shipsPetronet in talk with Qatar for delivery of delayed LNG cargoes\".",
+    "doc_id": "106847119",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — Communication to shareholders regarding deduction of tax at source (TDS) onInterim dividend for the financial year 2026-27.",
+    "doc_id": "106853778",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106881515",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates. Details of penalty paid against Notice for non-compliance with SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106883663",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates on force majeure.",
+    "doc_id": "106886297",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Petronet LNG imports, stores and regasifies liquefied natural gas at its Dahej terminal in Gujarat and its Kochi terminal in Kerala. Dahej's capacity was expanded from 17.5 to 22.5 million tonnes a year on 31 March 2026. It buys LNG under a long-term contract with QatarEnergy and sells the regasified gas back-to-back to its offtakers GAIL, IOCL and BPCL. It also earns regasification (tolling) fees from capacity holders who bring their own cargoes; regas service revenue was ₹1,272 crore in the September 2026 quarter, against total sales of ₹7,202 crore. The documents give no segment split of sales, but the company says 98% of its business is with its promoter companies.",
+  "new": [
+   {
+    "name": "Petrochemicals project (PDH-PP) at Dahej",
+    "kind": "business_line",
+    "what": "Petronet is building a 750 KTPA propane dehydrogenation plant and a 500 KTPA polypropylene plant at Dahej, with propane and ethane handling facilities. This would make it a petrochemicals producer, a business it is not in today. All major orders have been placed and physical progress was about 40% in August 2026. About ₹3,300 crore had been spent by 30 September 2026, against a Board-approved cost of ₹20,685 crore. A ₹12,000 crore term loan from SBI and Bank of Baroda has been signed to fund it and other capex.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Long-lead packages awarded and civil work started by November 2025; bulk of spending planned for FY27–FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20685,
+     "target": "Petchem capex of around ₹7,500 crore in FY27 within a total FY27 budget of about ₹9,000 crore; FY28 capex at a similar level; useful life 25 years",
+     "market": null
+    },
+    "numbers_note": "₹20,685 crore is the Board-approved cost, including escalation, rupee depreciation and interest during construction. Spending to 30 Sep 2026 was about ₹3,300 crore. Only ₹1,626 crore of total company capex was spent in H1 FY27, against the ₹9,000 crore FY27 target. No revenue or margin guidance is given; management declined to give opex or IRR figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (500 KTPA polypropylene) and cost (₹20,685 crore, about 62% of trailing sales of ₹33,366 crore). They give no revenue, price, commissioning date or margin, so the plant's share of sales cannot be sized from them.",
+    "earnings_effect": "Investment phase. Management says it will keep the dividend per share flat despite the capex and is borrowing ₹12,000 crore. Profitability figures (an earlier 30% equity IRR, opex per tonne) were withheld pending commercial contracts.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "The loan shall be utilised towards financing the Petrochemicals Project of 750 KTPA of Propane Dehydrogenation (PDH) and 500 KTPA of Polypropylene (PP) including propane and ethane handling facilities at Dahej, Gujarat and other capital expenditure of the Company."
+     },
+     {
+      "doc": "T4",
+      "quote": "See, total capex approved by the Board for the Petchem project is INR20,685 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Total capex on petrochemical project we have incurred around INR 3,300 crores till date, up to 30 September."
+     }
+    ],
+    "watch": "Financial progress is lagging well behind the FY27 target. Propane supply contracts are not yet signed, and the company has disclosed no economics for the plant."
+   },
+   {
+    "name": "Dahej expansion to 22.5 MMTPA",
+    "kind": "capacity",
+    "what": "The Dahej terminal's capacity rose from 17.5 to 22.5 MMTPA, about 29% more, when the expansion was commissioned on 31 March 2026. Volumes processed at Dahej have risen in absolute terms, to 216 TBTU in Q2 FY27. However, utilisation on the larger base was only 73%, because Qatari volumes are under force majeure. No long-term offtaker has yet committed to the extra 5 million tonnes.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned 31 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tie-ups 'can be done very quickly once the current environment is normalized'",
+     "market": null
+    },
+    "numbers_note": "₹390 crore was capitalised in Q4 FY26, with about ₹100 crore more to follow. The documents give no total project cost.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The capacity is 29% larger, but the extra 5 MMTPA has no committed offtake and no tariff is given for it. Its contribution to sales cannot be sized.",
+    "earnings_effect": "Not stated beyond regas tariff income. Dahej's tariff is described as the lowest in the country, at around ₹69 per mmBtu in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "facilities related to expansion of Dahej LNG terminal from 17.5 to 22.5 MMTPA has been commissioned at 23:30 hrs on 31.03.2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "So for the additional 5 million tons, we have not signed any off-taker agreement, or any commitment is there from the off-takers."
+     }
+    ],
+    "watch": "The new capacity may stay underused until offtakers sign long-term commitments."
+   },
+   {
+    "name": "Gains from 'operational and commercial efficiencies' (trading and inventory)",
+    "kind": "business_line",
+    "what": "Petronet earns gains by monetising LNG saved through operational efficiencies, and through spot trading, when spot prices are high. From Q2 FY27 it reports these as one figure. This activity has jumped from ₹41 crore in Q2 FY26 to ₹494 crore in Q1 FY27 and ₹658 crore in Q2 FY27, offsetting the lost Qatari volumes. Management calls it an established business model, so it is not new, but it is newly large.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Management describes it as a business model of the last five to six years; it became large from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 658,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹658 crore is a gain figure, not stated as revenue. It compares with Q2 FY27 PBT of ₹1,659 crore. Earlier quarters: ₹494 crore (Q1 FY27, of which ₹301 crore trading and ₹193 crore inventory) and ₹41 crore (Q2 FY26).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹658 crore against latest-quarter sales of ₹7,202 crore is about 9%. Management says the gains shrink when spot prices fall and throughput rises.",
+    "earnings_effect": "Sharply positive now. It drove the 53% year-on-year PAT growth to ₹1,235 crore in Q2 FY27. Management expects it to be offset, not repeated, once prices normalise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There will be only one figure, which is the gain from operational and commercial efficiencies, which is INR 658 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we have said is that our business model actually is such that whenever the spot prices are high, we tend to gain through our trading activities and operational efficiencies."
+     }
+    ],
+    "watch": "These gains depend on high spot prices and could fall sharply when Qatari supply returns or prices soften."
+   },
+   {
+    "name": "Ethane unloading, storage and handling for ONGC",
+    "kind": "order",
+    "what": "Petronet signed a 15-year binding term sheet with ONGC to unload, store and handle ethane, about 600 KTPA, at Dahej. This is a new kind of product handled at its facilities. It is tied to the propane and ethane handling facilities being built under the petchem project.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Binding term sheet announced 3 December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give volume (600 KTPA) and tenure (15 years) only; no value or tariff.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No tariff or revenue is stated for the ethane service.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "Oil and Natural Gas Corporation (ONGC) Limited and Petronet LNG Limited (PLL) execute 15-Years Ethane Unloading, Storage and Handling (USH) Services Binding Term Sheet"
+     },
+     {
+      "doc": "T2",
+      "quote": "I mean, couple of contracts we have already done like the 600 KTPA of ethane handling, and this one with this Deepak Phenolics."
+     }
+    ],
+    "watch": "A term sheet is not a final contract, and the handling facilities are not yet built."
+   },
+   {
+    "name": "New customers and supply contracts at Dahej (ONGC, MGL, Deepak group/Equinor, ExxonMobil)",
+    "kind": "customer_class",
+    "what": "Beyond its three promoter offtakers, Petronet added new customer arrangements. These are a five-year master regas agreement with ONGC, a one-year master agreement to sell regasified LNG to Mahanagar Gas, and a regas contract for Equinor cargoes brought by Deepak Fertilizers' Performance Chemiserve, which started in May 2026. A new ExxonMobil Asia Pacific supply contract also started in April 2026. Together the Deepak and Exxon contracts add roughly 1 million tonnes this year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "ONGC and MGL agreements January 2026; Exxon cargoes from April 2026; Deepak/Equinor cargoes from May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Roughly 1 million tonnes in FY27 from the Equinor and Exxon contracts; aim to convert ONGC into a long-term capacity holder",
+     "market": null
+    },
+    "numbers_note": "The documents give volumes only, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only volumes are given: about 1 MT this year against 22.5 MMTPA of Dahej capacity. No revenue figure is stated.",
+    "earnings_effect": "Not stated; mainly regas fee income.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Petronet LNG Limited (PLL) and Mahanagar Gas Limited execute a one year Master Agreement for sale of Regasified LNG"
+     },
+     {
+      "doc": "T3",
+      "quote": "Roughly 1 million tons in this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Two cargoes. The contract commenced in May 2026."
+     }
+    ],
+    "watch": "The ONGC and MGL deals are framework agreements with no committed volume, and early cargo counts are small."
+   },
+   {
+    "name": "Gopalpur LNG terminal (east coast)",
+    "kind": "geography",
+    "what": "Petronet plans a land-based LNG terminal at Gopalpur on India's east coast, with two storage tanks. The plan was changed from an earlier floating (FSRU) design. Land has been acquired and environmental clearance has been sought; construction was planned to start in FY27, with major spend in FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired before November 2025; environmental clearance resubmitted.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6000,
+     "target": "About three years to build once environmental clearance is obtained (stated Nov 2025); FY27 spend of ₹300–400 crore",
+     "market": null
+    },
+    "numbers_note": "The ₹6,000 crore total capex figure is from T4. No capacity figure is given in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, tariff or offtake is stated, and completion falls roughly three years out or later.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "See, Gopalpur total capex scheme was around INR6,000 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, for our Gopalpur project, we have already announced that we will be constructing two tanks and we are also planning to set up one more tank in Kochi."
+     }
+    ],
+    "watch": "Environmental clearance and offtaker tie-ups are still pending."
+   },
+   {
+    "name": "Compressed biogas (CBG) joint venture with Gruner Renewable Energy",
+    "kind": "partnership",
+    "what": "In September 2026 the Board approved a 50:50 joint venture with Gruner Renewable Energy, and a binding term sheet was signed on 22 October 2026. The joint venture would build 10 CBG plants of 18 tonnes per day each across India, at an estimated outlay of ₹1,200 crore. This would take Petronet into bioenergy, a business it is not in.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 17 Sep 2026; binding term sheet 22 Oct 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "10 CBG plants each of 18 MT/day capacity",
+     "market": null
+    },
+    "numbers_note": "₹1,200 crore is the total outlay of the 50:50 joint venture, not Petronet's share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or price is stated. The outlay of ₹1,200 crore is small against trailing sales of ₹33,366 crore, and the joint venture is 50:50.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F053",
+      "quote": "has approved the proposal for incorporation of 50:50 Joint Venture Company with Gruner Renewable Energy Private Limited as a Private Limited Company to establish 10 CBG plants each of 18MT/day capacity across the country with an estimated capital outlay of Rs. 1,200 crore."
+     }
+    ],
+    "watch": "The joint venture is not yet incorporated, and nothing has been built."
+   },
+   {
+    "name": "Kochi terminal connection to the national gas grid",
+    "kind": "geography",
+    "what": "Kochi has run at only about 20–29% utilisation because it lacks pipeline evacuation. GAIL's Kochi–Bangalore pipeline would connect it to the national grid and open new markets. The timeline has repeatedly slipped: March 2026, then June 2026, then September 2026. In November 2026 the company said it expects connection within FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pending; latest guidance is within FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Connected within this financial year (FY27)",
+     "market": null
+    },
+    "numbers_note": "Kochi tariff is around ₹98 per mmBtu (Q1 FY27); the documents give no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management expects utilisation to rise but gives no volume or revenue figure.",
+    "earnings_effect": "Not stated; higher utilisation of an existing asset.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But I think within this financial year, it should get connected with the national grid."
+     }
+    ],
+    "watch": "The pipeline is GAIL's project and has missed several deadlines."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-03",
+    "what": "15-year ethane unloading, storage and handling services binding term sheet (about 600 KTPA)",
+    "customer": "ONGC",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F006",
+    "quote": "Oil and Natural Gas Corporation (ONGC) Limited and Petronet LNG Limited (PLL) execute 15-Years Ethane Unloading, Storage and Handling (USH) Services Binding Term Sheet"
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Five-year master regasification agreement at Dahej",
+    "customer": "ONGC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Petronet LNG Limited (PLL) and Oil and Natural Gas Corporation (ONGC) Limited execute five year Master Regasification Agreement (MRA) for the receipt, storage, and regasification of Liquefied Natural Gas (LNG) at PLL’s Dahej regasification terminal"
+   },
+   {
+    "date": "2026-01-27",
+    "what": "One-year master agreement for sale of regasified LNG",
+    "customer": "Mahanagar Gas Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Petronet LNG Limited (PLL) and Mahanagar Gas Limited execute a one year Master Agreement for sale of Regasified LNG"
+   },
+   {
+    "date": null,
+    "what": "Regas of Equinor cargoes for Deepak Fertilizers group (about 0.5 MTPA), started May 2026",
+    "customer": "Performance Chemiserve (Deepak Fertilizers group)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "the contract with Equinor will also start, where in Performance Chemiserve, which is a part of Deepak Fertilizers group, will start bringing their cargo and their first cargo is scheduled for arrival on 12th of May."
+   },
+   {
+    "date": null,
+    "what": "New LNG contract with ExxonMobil, started April 2026, additional to the existing 1.42 MT contract",
+    "customer": "ExxonMobil Asia Pacific Pte Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "It's the new contract with ExxonMobil Asia Pacific Pte Ltd. It's not a Gorgon contract."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-22",
+    "kind": "joint_venture",
+    "with": "Gruner Renewable Energy Private Limited",
+    "what": "50:50 joint venture to set up 10 compressed biogas plants across India",
+    "opens": "Entry into bioenergy (compressed biogas)",
+    "value_cr": 1200,
+    "doc": "F056",
+    "quote": "a binding term sheet has been signed on 22nd October 2026 for formation of Joint Venture between Petronet LNG Limited (Company/ PLL) and Gruner Renewable Energy Private Limited for setting up CBG plants in various states across India."
+   },
+   {
+    "date": "2025-12-03",
+    "kind": "partnership",
+    "with": "ONGC",
+    "what": "15-year ethane unloading, storage and handling binding term sheet",
+    "opens": "Handling ethane, a new product, at Dahej",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Oil and Natural Gas Corporation (ONGC) Limited and Petronet LNG Limited (PLL) execute 15-Years Ethane Unloading, Storage and Handling (USH) Services Binding Term Sheet"
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "partnership",
+    "with": "ONGC",
+    "what": "Five-year master regasification agreement, a framework the company aims to convert into a long-term capacity agreement",
+    "opens": "ONGC as a new regas customer",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Petronet LNG Limited (PLL) and Oil and Natural Gas Corporation (ONGC) Limited execute five year Master Regasification Agreement (MRA) for the receipt, storage, and regasification of Liquefied Natural Gas (LNG) at PLL’s Dahej regasification terminal"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "QatarEnergy force majeure persists because of the blockage of the Strait of Hormuz. Only 6 of 28 scheduled cargoes were delivered in July–September 2026, and Petronet has passed the force majeure on to GAIL, IOCL and BPCL.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F063",
+    "quote": "Due to continuing hostilities in the region and blockage of Strait of Hormuz, the Force Majeure situation is persisting."
+   },
+   {
+    "condition": "QatarEnergy has cut the contract-year-2027 delivery programme by one-third because its production facilities were damaged.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F063",
+    "quote": "QatarEnergy has issued Annual Delivery Program for Contract year 2027 by applying 1/3rd cut on Annual Contract Quantity due to damage to their production facilities."
+   },
+   {
+    "condition": "Spot LNG prices of $20–25 per mmBtu from March to September 2026 have let Petronet book large efficiency and trading gains, while Indian demand held up.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And this is despite the fact that the prices are in the range of $20 to $25 from March till September."
+   },
+   {
+    "condition": "Gas demand from city gas distribution (CGD) is growing and has become the top consuming sector, ahead of fertilisers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In fact, CGD is probably the top consuming sector in India, very closely followed by fertilizer sector."
+   },
+   {
+    "condition": "Management expects new global LNG supply around end-2027 and early 2028 to lower spot prices, which would lift Indian demand and terminal use.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "there is going to be a decent supply of LNG in times to come, specifically end of '27, early 2028, which means that the spot prices could reduce and they should become more affordable to Indian consumers"
+   }
+  ],
+  "summary": "Petronet's core business is regasifying LNG at Dahej and Kochi. The largest genuinely new venture is a ₹20,685 crore propane dehydrogenation and polypropylene petrochemicals plant at Dahej, about 62% of trailing sales of ₹33,366 crore. Only about ₹3,300 crore had been spent by September 2026, and no revenue or margin figures have been disclosed. Smaller new steps include a 15-year ethane handling term sheet with ONGC, new regas and sales customers (ONGC, Mahanagar Gas, Deepak group, ExxonMobil), the planned ₹6,000 crore Gopalpur terminal, and a 50:50 compressed-biogas joint venture with Gruner (₹1,200 crore outlay). None of these can be sized against sales from the documents. Dahej capacity rose 29% to 22.5 MMTPA in March 2026, but the extra capacity has no committed offtake. The biggest current earnings driver is not new: it is the 'operational and commercial efficiency' gain of ₹658 crore in Q2 FY27, against ₹41 crore a year earlier, which lifted PAT 53%. Management expects these gains to fade when prices soften. The Qatar force majeure and the one-third cut to 2027 Qatari volumes are the main unresolved risks. The ₹625 crore claim over idle chartered ships and the 2028 offtaker contract renewals are also still open.",
+  "nothing_new_because": null
+ }
+}

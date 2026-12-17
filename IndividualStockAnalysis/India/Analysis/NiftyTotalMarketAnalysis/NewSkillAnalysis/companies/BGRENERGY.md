@@ -86,7 +86,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “In the backdrop of challenges in thermal power sector in India and global markets as”
 - *annual report, year to 31 Mar 2026* — “Lower order inflows in the conventional thermal power”
 
-**Across the industry** (Civil Construction): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Civil Construction): of the 37 other companies read, 95% have a condition working for them that is at least moderate.
 
 ## Management
 

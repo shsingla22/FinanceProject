@@ -1,0 +1,949 @@
+{
+ "symbol": "BIKAJI",
+ "stamp": "deb9fb95456f7beb4721545f22a37ff9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:43:27",
+ "usage": {
+  "input": 122557,
+  "output": 13758,
+  "seconds": 111
+ },
+ "cost_usd": 0.765388,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3184.0,
+   "sales_prev_ttm_cr": 2809.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 939.0,
+   "sales_growth_latest_quarter": 0.13132530120481922,
+   "opm_pct": 13.0,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 475
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856679",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739300",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641713",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515837",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448692",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847350",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727414",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437465",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Bikaji Foods International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437501",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Acquisition — Further acquisition in Petunt Food Processors Private Limited (PFPPL), consequential to which PFPPL will become Wholly Owned Subsidiary of the Company",
+    "doc_id": "106437583",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Acquisition — Additional Investment in Bikaji Foods International USA Corp, Wholly Owned Subsidiary of the Company",
+    "doc_id": "106437600",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Memorandum of Understanding/Agreements — Execution of Loan Agreement with Petunt Food Processors Private Limited, Subsidiary of the Company",
+    "doc_id": "106437615",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Memorandum of Understanding/Agreements — Execution of Loan Agreement with Dadiji Snacks Private Limited, CMU of the Company",
+    "doc_id": "106437622",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release \".",
+    "doc_id": "106437671",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Incorporation — Incorporation of Bikaji Foundation, Section 8 Company",
+    "doc_id": "106444480",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Acquisition — Additional Subscription in Bikaji Foods International USA Corp, Wholly-Owned Subsidiary",
+    "doc_id": "106459229",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Intimation of new Logo'.",
+    "doc_id": "106473909",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Bikaji Foods unveils new brand logo: A tribute to Rich Rajasthani Heritage and Modern Progress\".",
+    "doc_id": "106473929",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — intimation on conversion of Statutory Auditor s Firm into a Limited Liability Partnership (LLP).",
+    "doc_id": "106498047",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Bikaji Foods International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508428",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026 for approval of unaudited financial results for the quarter and nine months ended on December 31, 2025",
+    "doc_id": "106508453",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Acquisition — Additional Subscription in Bikaji Foods Retail Limited, Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106508490",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Agreements — Approval of Execution of Joint Venture cum Shareholders Agreement for frozen and bakery business",
+    "doc_id": "106508498",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Memorandum of Understanding/Agreements — Approval of Execution of Loan Agreement with Petunt Food Processors Private Limited, Subsidiary of the Company",
+    "doc_id": "106508502",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Memorandum of Understanding/Agreements — Approval of Execution of Loan Agreement with Dadiji Snacks Private Limited, CMU of the Company",
+    "doc_id": "106508506",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Acquisition — Approval of Investment in Jai Barbareek Dev Snacks Private Limited",
+    "doc_id": "106508513",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Press Release - Financial Results for Q3 & 9M FY26\".",
+    "doc_id": "106508553",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Reporting of Violations of PIT Regulations'.",
+    "doc_id": "106508600",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Acquisition — Update on Acquisition of Petunt Food Processors Private Limited, as a Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106551432",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Acquisition — Additional Investment in Bikaji Foods Retail Limited, Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106557499",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Acquisition — Additional Acquisition of Stake by Bikaji Foods Retail Limited (Wholly-Owned Subsidiary of the Company), in Hazelnut Factory Food Products Private Limited",
+    "doc_id": "106569297",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Non-Applicability of Annual Disclosure regarding Large Corporate for the Financial Year 2025-26'.",
+    "doc_id": "106581897",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Bikaji Foods International Limited Grieves the Loss of Chairman Shri Shiv Ratan Agarwal\".",
+    "doc_id": "106598088",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Bikaji Foods International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634627",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Convening of 31st AGM on August 20, 2026 and soft copy of Annual Report and Notice will be sent in due course'.",
+    "doc_id": "106634660",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106634695",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — Designated followings officials of the Company as Senior Management Personnel: 1. Sameer Bhadauria 2. Amrit Chaudhary 3. Simran Dhingra",
+    "doc_id": "106634702",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Acquisition — Additional Investment in Bikaji Foods International USA Corp, Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106634733",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Acquisition — Approved of the Investment in Jai Barbareek Dev Snacks Private Limited",
+    "doc_id": "106634735",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Acquisition — Approval of the Investment in Bikaji Bakes Private Limited, Wholly-Owned Subsidiary of the Company",
+    "doc_id": "106634738",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Memorandum of Understanding/Agreements — Approval of the execution of Loan Agreement with Dadiji Snacks Private Limited, CMU of the Company",
+    "doc_id": "106634741",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Release Financial Results for Q4 & FY26\".",
+    "doc_id": "106634759",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — re-appointment of Mr Deepak Agarwal as Chairman & Managing Director of the company w.e.f. February 01, 2027.",
+    "doc_id": "106634915",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Re-appointment of Mrs Shweta Agarwal as Whole-Time Director of the company w.e.f. February 01, 2027.",
+    "doc_id": "106634916",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Re-appointment of Mr Nikhil Kishorchandra Vora as Non- Executive Independent Director of the company w.e.f. December 08, 2026.",
+    "doc_id": "106634917",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Re-appointment of Mrs Richa Manoj Goyal as Non- Executive Independent Director of the company w.e.f. December 08, 2026.",
+    "doc_id": "106634918",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Re-appointment of Mr Pulkit Anilkumar Bachhawat as Non- Executive Independent Director of the company w.e.f. December 08, 2026.",
+    "doc_id": "106634919",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Re-appointment of Mr Siraj Azmat Chaudhry as Non- Executive Independent Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106634920",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Acquisition — Completion of acquisition of 74% equity share capital in Jai Barbareek Dev Snacks Private Limited",
+    "doc_id": "106684567",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Acquisition — Completion of additional acquisition of 2,90,000 shares of Common Stock in Bikaji Foods International USA Corp, Wholly - Owned Subsidiary of the Company",
+    "doc_id": "106686593",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Bikaji Foods International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727323",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Agreements — entered into Joint Venture cum Shareholders Agreement on August 05, 2026",
+    "doc_id": "106727369",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Acquisition — approval of Investment in C.G. Bikaji Private Limited, a Joint Venture Company in Nepal",
+    "doc_id": "106727372",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Acquisition — approval of Incorporation of a Wholly-Owned Subsidiary in Abu Dhabi, UAE",
+    "doc_id": "106727384",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release Financial Results for Q1 FY27\".",
+    "doc_id": "106727411",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Re-Appointment of Mr Deepak Agarwal as Chairman & Managing Director of the company w.e.f. February 01, 2027 at 31st Annual General Meeting.",
+    "doc_id": "106751464",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Re-Appointment of Mrs Shweta Agarwal as Executive Director of the company w.e.f. February 01, 2027 at 31st Annual General Meeting.",
+    "doc_id": "106751465",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Re-Appointment of Mr Nikhil Kishorchandra Vora as Non- Executive Independent Director of the company w.e.f. December 08, 2026 at 31st Annual General Meeting.",
+    "doc_id": "106751466",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Re-Appointment of Mr Pulkit Anilkumar Bachhawat as Non- Executive Independent Director of the company w.e.f. December 08, 2026 at 31st Annual General Meeting.",
+    "doc_id": "106751467",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Re-Appointment of Mrs Richa Manoj Goyal as Non- Executive Independent Director of the company w.e.f. December 08, 2026 at 31st Annual General Meeting.",
+    "doc_id": "106751468",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Re-Appointment of Mr Siraj Azmat Chaudhry as Non- Executive Independent Director of the company w.e.f. August 24, 2026 at 31st Annual General Meeting.",
+    "doc_id": "106751469",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Sale or disposal — Sale of 30 % Equity Stake in Bikaji Bakes Private Limited, a non-material Wholly -Owned Subsidiary",
+    "doc_id": "106757141",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Partnership with World-Renowned Bakery Expert Thayekunni Khaleel to Drive the Next Phase of Growth for Bikaji Bakes Private Limited\".",
+    "doc_id": "106758263",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Bikaji Foods International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847284",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Financial Results for H1 FY27 & Q2 FY27\".",
+    "doc_id": "106847323",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Bikaji Foods International Enters the Premium Bakery Segment with the Launch of Mahè under Bikaji Bakes\".",
+    "doc_id": "106870291",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bikaji Foods sells packaged Indian snacks and sweets: ethnic snacks such as bhujia and namkeen, packaged sweets and gift packs, western snacks, and papad. It sells mainly through general trade (about 3.9 lakh direct outlets as of September 2026), and also through modern trade, e-commerce and quick commerce, exports, and a growing chain of retail sweet stores. Management describes traditional snacks as 'about 70% of our business', sweets as 'about 12.5%', western snacks as about 8.5%, papad as about 6%, and e-com/q-com as about 3%. The core states (Rajasthan, Bihar, Assam and others) gave 64% of Q2 FY27 sales and about 70% of H1 FY27 sales. Sales for the four quarters to September 2026 were ₹3,184 crore. The Q2 FY27 operating margin was about 13%, below the prior year because of commodity inflation, higher advertising, and the festive sweets season shifting into Q3.",
+  "new": [
+   {
+    "name": "The Hazelnut Factory (THF) premium sweets retail",
+    "kind": "acquisition",
+    "what": "Through its subsidiary Bikaji Foods Retail, Bikaji has bought into The Hazelnut Factory, a premium sweets, gifting and café retail brand focused on Tier 2 cities in north India. Its stake reached 48.99% in March 2026. THF earned about ₹100 crore in FY26 and is guided to ₹160–170 crore in FY27. The company is testing smaller 600–800 sq ft mall formats and a flagship 'Foundré by THF' store in Gurgaon. This takes Bikaji from packaged FMCG into owned retail of fresh premium sweets.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investment started in FY25 (October 2024 letters referenced). Second tranche completed 26 March 2026.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "FY26 (THF)",
+     "share_of_sales_pct": null,
+     "growth_pct": 64,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 131,
+     "target": "This year will be INR 160 - INR 170 Crore type of thing, 60%, 70% growth in THF ... it can grow at 50%, 60% at least for year on year for next three, four years",
+     "market": null
+    },
+    "numbers_note": "The 64% growth is the H1 FY27 growth of the whole retail segment (₹81.1 crore, which includes Bikaji-branded stores), not THF alone. The ₹131 crore is the total investment committed in THF (T4), not capex. Store targets differ between calls: about 35 stores (T2) versus 31–33 at year end for THF (T1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹160–170 crore guided for FY27 is about 5% of the ₹3,184 crore trailing sales. Growing 50–60% a year for three more years would put THF at roughly ₹400–600 crore, which is about 8–10% of a company growing mid-teens.",
+    "earnings_effect": "Management says THF is profitable and not dilutive: stores earn about 25%+ store-level EBITDA, and the business could reach 15–16% EBITDA in 3–4 years. That is above the company's current 12.6–13% margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "THF, this year, like last year, we have done close to INR 100 crores in THF. This year will be INR 160 - INR 170 Crore type of thing, 60%, 70% growth in THF."
+     },
+     {
+      "doc": "T2",
+      "quote": "And, from bottom line lens also, every store gives close to 25% plus core level EBITDA."
+     },
+     {
+      "doc": "F024",
+      "quote": "Subsequent to the completion of the second tranche, the BFRL’s shareholding in THF aggregates to 48.99%."
+     }
+    ],
+    "watch": "Bikaji owns under half of THF, and the growth depends on opening stores and on new, untested small and premium formats keeping their store economics."
+   },
+   {
+    "name": "Bikaji Bakes / Mahè premium bakery JV",
+    "kind": "business_line",
+    "what": "This is a 70:30 joint venture with Middle East baker T K Khaleel (founder of Bakemart). It will make premium breads and cakes, much of it frozen. The JV has a plant in Bangalore and will sell through exports, B2B/HoReCa, quick commerce and top-end stores. As of August 2026 only trials were running. The Mahè brand was launched in November 2026. Bakery is a category Bikaji was not in.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "JV agreement approved 27 January 2026. 30% stake sold to Khaleel in August 2026. Mahè launched November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over 3 years, I mean, this has a potential to get us about INR100 crores in our top line number",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹100 crore three-year potential is about 3% of today's ₹3,184 crore sales, and less than that against a larger future base.",
+    "earnings_effect": "Not stated. Management said no big number is built into this year's plan.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have set up our plant in Bangalore. And as Rishabh said, that over 3 years, I mean, this has a potential to get us about INR100 crores in our top line number."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, currently, so it will get started. It has not started full-fledged production. Trials are going on, the R&D and everything."
+     },
+     {
+      "doc": "F059",
+      "quote": "Bikaji Foods International Enters the Premium Bakery Segment with the Launch of Mahè under Bikaji Bakes"
+     }
+    ],
+    "watch": "There is no revenue yet. This is a new category with a separate team, and the earlier statement that revenue would come 'from year 1 itself' is so far unproven."
+   },
+   {
+    "name": "Western snacks becoming a fast-growing segment",
+    "kind": "product",
+    "what": "Western snacks (chips and extruded snacks), long a small part of the portfolio, grew 44% in Q2 FY27 and 32.7% in H1 FY27. The growth came from ₹5/₹10 on-the-go packs, a Paytm cashback promotion and new launches. Management wants the segment's share of sales to rise from about 8.5% to about 11% in three years.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "An existing category. The growth spurt came in FY27 after a flat-to-negative first half of FY26.",
+    "numbers": {
+     "revenue_cr": 149.9,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 8.5,
+     "growth_pct": 32.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "currently, what it is 8.5% Western contribution should move to about 11% in the next 3 years",
+     "market": "If you look at all India level at Western snacks is 1.1% market."
+    },
+    "numbers_note": "₹1,499 million in H1 FY27 converted to ₹149.9 crore. The 1.1% figure is Bikaji's market share, not the market size.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's target is about 11% of sales in three years, up from about 8.5%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Western Snacks, a 44% growth in this quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "currently, what it is 8.5% Western contribution should move to about 11% in the next 3 years."
+     }
+    ],
+    "watch": "Growth has swung sharply: flat in Q2 FY26, 8% in Q4 FY26 and 44% now. Management itself says the category has been slow."
+   },
+   {
+    "name": "Export and overseas expansion (USA, Costco, Nepal JV, Abu Dhabi)",
+    "kind": "geography",
+    "what": "Exports passed ₹100 crore for the first time in FY26. The growth came from new large accounts, including a Costco listing in the US, and from frozen capacity at Ariba Foods. Bikaji is putting more capital into Bikaji USA. In August 2026 the board approved a Nepal joint venture for local manufacturing and a wholly-owned subsidiary in Abu Dhabi. Freight costs and US tariffs made exports roughly flat in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Export push over the last 4–5 quarters. Costco listed in Q3 FY26. Nepal JV and Abu Dhabi subsidiary approved 5 August 2026.",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 5.5,
+     "growth_pct": 5.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in 3 to 4 Years' time, you will see that this business contribution would be about close to about 5.56% to our overall business; US business should be about 3 times now in next 2 Years",
+     "market": null
+    },
+    "numbers_note": "H1 FY27 exports of ₹850 million converted to ₹85 crore. The 5.5% is the H1 FY27 market-wise mix. The transcript's '5.56%' is reproduced as spoken and probably means 5–6%. The US subsidiary received a further US$2.9 million in July 2026 (about ₹24.7 crore at an assumed ₹85 per US$).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management guides overseas sales from about 3–4% of sales today to about 5.5–6% in 3–4 years.",
+    "earnings_effect": "Not stated for exports. Ariba (frozen capacity) is underutilised and is expected to stop being EBITDA-dilutive as utilisation rises.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And from export perspective also, we have crossed INR100 crores first time this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "If you look at currently, it's about 3 to 4% business contribution, while overall business will also grow. But in 3 to 4 Years' time, you will see that this business contribution would be about close to about 5.56% to our overall business."
+     },
+     {
+      "doc": "F047",
+      "quote": "Approved the incorporation of a Wholly-Owned Subsidiary in Abu Dhabi, United Arab Emirates."
+     }
+    ],
+    "watch": "Export growth slowed from over 70% to low single digits because of freight costs that tripled and US tariff uncertainty."
+   },
+   {
+    "name": "Nepal manufacturing JV (C.G. Bikaji)",
+    "kind": "partnership",
+    "what": "This is a joint venture with C.G. Savory Corp of Nepal to make ethnic snacks locally. Bikaji already sells into Nepal from India. Each partner is investing about ₹15 crore, and the plant is under construction between Birgunj and Kathmandu. Local production should avoid import duties.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV agreement signed 5 August 2026. The plant was expected to start in 8–9 months from August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "in next 2 to 3 years, we will be top 3 players in Nepal",
+     "market": null
+    },
+    "numbers_note": "The ₹15 crore is Bikaji's approved investment in the JV.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure or target for Nepal, only a market-rank ambition and a high single-digit market share goal.",
+    "earnings_effect": "Not stated, beyond saving import duties.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Now, the plant construction is getting ready. So, both parties invest close to INR15 Crores each and by, I think in next 8 to 9 months, the plant will get started and we will get the local production from Nepal."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, in next 2 to 3 years, we will be top 3 players in Nepal."
+     }
+    ],
+    "watch": "The plant is not yet running, and the market's size relative to Bikaji's sales is not given."
+   },
+   {
+    "name": "E-commerce and quick-commerce channel",
+    "kind": "customer_class",
+    "what": "Sales through e-commerce and quick-commerce platforms (Blinkit, Zepto, Instamart) have roughly doubled each year. The channel rose from 2% to about 3% of sales in FY26. Bikaji launched 10+ products for these platforms and pilots premium and non-palm-oil items there.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built up over FY26, with growth above 100% in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "overall contribution of this Q-com to overall category is low single digit"
+    },
+    "numbers_note": "The growth figure is 'upwards of 100%' for Q1 FY27 q-com. An earlier call gave e-com growth as 'upwards of 75%'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The channel is about 3% of sales today and no target is stated. Continued near-100% growth would push it above 5%, but the documents do not guide to that.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "E-com Q-com has now became 3% of overall business, which is significant and growth has grown over close to 100%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our growth, if we look at in Quarter 1, is upwards of 100% in the q-com channel."
+     }
+    ],
+    "watch": "Platforms are launching their own private labels, such as Swiggy's Noice, and D2C brands are competing hard in this channel."
+   },
+   {
+    "name": "New sweets factory and warehouse capacity in Bikaner",
+    "kind": "capacity",
+    "what": "Packaged sweets have been capacity-constrained in the festive peak, when about 80% of sweets sales happen. The company is building a sweets factory in Bikaner and has added a large automated warehouse (mother depot) to hold more finished stock. Capex this year is about ₹100 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced May 2026. The warehouse went into trials in mid-2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "our target is to be at 11% to 12% (sweets growth)",
+     "market": null
+    },
+    "numbers_note": "The 12.5% is the sweets category's share of company sales. The ₹100 crore is total FY27 capex, covering both the factory and the warehouse.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Sweets are already about 12.5% of sales. The factory supports 11–12.5% annual sweets growth rather than creating a new line.",
+    "earnings_effect": "Sweets are described as higher gross margin. The factory's own margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, capex largely what we'll be doing, there's 2 capex, the sweet factory, which is coming in Bikaner. And so, this year, we'll be doing close to INR100 crores of capex."
+     },
+     {
+      "doc": "T3",
+      "quote": "and so we are building one sweet factory in Bikaner, which will solve this sweets production issue."
+     }
+    ],
+    "watch": "Extra capacity will sit idle outside the four festive months unless all-season sweets packs succeed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Listing at Costco in the US, an account Bikaji was not in before, with good repeat purchases reported in Q3 FY26.",
+    "customer": "Costco",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Costco is one of the largest account there where we were not there. And so, we got listed in this quarter and a very good performance in this store and very good response in terms of repeat."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-27",
+    "kind": "joint_venture",
+    "with": "Thayekunni Khaleel (founder of Bakemart)",
+    "what": "JV for frozen and bakery business in Bikaji Bakes Private Limited",
+    "opens": "Premium bakery (breads, cakes, frozen) for export, B2B and premium retail",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "for undertaking the frozen and bakery business in India, on a joint venture basis, in Bikaji Bakes Private Limited."
+   },
+   {
+    "date": "2026-08-26",
+    "kind": "joint_venture",
+    "with": "Thayekunni Khaleel",
+    "what": "Sale of 30% of Bikaji Bakes to the JV partner, completing the 70:30 structure",
+    "opens": "Brings in the partner's bakery expertise as a shareholder",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "The Company continues to hold remaining 70% equity stake in BBPL and accordingly, it will remain a Subsidiary of the Company."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "joint_venture",
+    "with": "C.G. Savory Corp Private Limited (Nepal)",
+    "what": "JV company C.G. Bikaji to manufacture snacks in Nepal",
+    "opens": "Local production in Nepal, avoiding import duties",
+    "value_cr": 15,
+    "doc": "F045",
+    "quote": "Approved the investment in C.G. Bikaji Private Limited, a Joint Venture Company in Nepal, up to an amount of ₹ 15,00,00,000."
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "acquisition",
+    "with": "Hazelnut Factory Food Products Private Limited (THF)",
+    "what": "Second tranche of 8.59%, taking the stake held through Bikaji Foods Retail to 48.99%",
+    "opens": "Premium fresh sweets and gifting retail",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Subsequent to the completion of the second tranche, the BFRL’s shareholding in THF aggregates to 48.99%."
+   },
+   {
+    "date": "2026-03-06",
+    "kind": "acquisition",
+    "with": "Petunt Food Processors Private Limited",
+    "what": "Purchase of the remaining 48.78%, making it a wholly-owned subsidiary",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Subsequent to the completion of the transaction, PFPPL has become a Wholly-Owned Subsidiary of the Company with effect from Friday, March 06, 2026."
+   },
+   {
+    "date": "2026-07-02",
+    "kind": "acquisition",
+    "with": "Jai Barbareek Dev Snacks Private Limited",
+    "what": "Acquisition of 74% of equity",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Consequently, JBDSPL has become a Subsidiary of the Company with effect from Thursday, July 02, 2026."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Paytm",
+    "what": "Cashback promotion on ₹5/₹10 packs from September to March. Paytm pays the redemptions.",
+    "opens": "Consumer trials of small packs at little cost to Bikaji",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "So, on the Paytm offer, this is a collaboration with Paytm."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rise in pulse prices after a bad crop, plus higher fuel and logistics costs. These hurt Q2 margins and Q3 is guided under pressure, with a ~3% price increase from 15 November 2026.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Overall, this year due to a bad crop, we are seeing good price increase in all pulses."
+   },
+   {
+    "condition": "Edible oil and packaging prices are softening as crude falls, which management expects to normalise margins by Q4 FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now we see we are seeing some softening of edible oil prices plus crude has came down, so some packing material prices softened."
+   },
+   {
+    "condition": "GST on namkeen and western snacks cut from 12% to 5% in September 2025, lifting demand and favouring organised players over local ones.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "We welcome this positive GST change in our core category, Ethnic Snacks to be precise, which will have a long-term impact in making this industry more organized."
+   },
+   {
+    "condition": "The PLI incentive (about ₹50 crore a year) ends after FY27, removing about 150 bps of EBITDA. Management expects to recover only part of it within 1.5–2 years.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, from PLI lens, currently this year it should be contributing close to 150 basis points in overall EBITDA."
+   },
+   {
+    "condition": "Shipping costs roughly tripled and container shortages, together with US tariff uncertainty, have deferred export shipments.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "With the freight charges, it is 3 times for what it was about 4 months back."
+   }
+  ],
+  "summary": "Bikaji is mainly an established packaged ethnic-snacks and sweets company, and most of its growth still comes from bhujia and namkeen sold through general trade. The most meaningful new business is THF, a premium sweets retail chain in which Bikaji holds 48.99%. THF earned about ₹100 crore in FY26 and is guided to ₹160–170 crore in FY27, about 5% of sales, at above-company store margins, so it could reach 8–10% of sales if 50–60% growth holds. A brand-new bakery JV, Bikaji Bakes / Mahè, launched in November 2026 with only a ₹100 crore three-year ambition, about 3% of sales. Exports, quick commerce and western snacks are adjacent lines growing faster than the company: exports are about 5.5% of sales, e-com/q-com about 3%, and western snacks about 8.5% with a target of about 11%. Nepal and Abu Dhabi are early overseas steps. For earnings, THF is said to be margin-accretive, but the company faces pulse inflation now and loses about 150 bps of PLI support after FY27, with full margin recovery guided only from Q4 FY27. Still unproven are THF's new small formats, the bakery's revenue, and export growth while freight costs stay high.",
+  "nothing_new_because": null
+ }
+}

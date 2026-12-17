@@ -1,0 +1,1008 @@
+{
+ "symbol": "SKIPPER",
+ "stamp": "a9375f48be3601af94725268b6ed0b7f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:39",
+ "usage": {
+  "input": 136889,
+  "output": 11447,
+  "seconds": 92
+ },
+ "cost_usd": 0.7764960000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5732.0,
+   "sales_prev_ttm_cr": 4939.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1384.0,
+   "sales_growth_latest_quarter": 0.09667194928684619,
+   "opm_pct": 10.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 754
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847537",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748054",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609411",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520185",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442031",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836293",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736797",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Announcement under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015'.",
+    "doc_id": "106441996",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Change in Management — Skipper Limited has informed the Exchange re-designation of SMP",
+    "doc_id": "106448706",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Notice of Forfeiture'.",
+    "doc_id": "106448769",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106458266",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Intimation under regulation 30 of SEBI(LODR),2015'.",
+    "doc_id": "106461970",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106473119",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Intimation of change of email id of RTA'.",
+    "doc_id": "106486116",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Skipper Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511110",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press release for Q3\".",
+    "doc_id": "106511464",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'updates'.",
+    "doc_id": "106513182",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Skipper Limited is submitting an update'.",
+    "doc_id": "106514491",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106517757",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562162",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Disclosure under Regulation 31(4) SEBI (SAST)'.",
+    "doc_id": "106579589",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Newspaper publication for saksham niveshak'.",
+    "doc_id": "106583534",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Newspaper Publication pertaining to the Special window for re-lodgement of transfer requests of physical shares '.",
+    "doc_id": "106583538",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Updates — 'change in credit rating of the Company'.",
+    "doc_id": "106596793",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106599392",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Skipper Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602540",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106602698",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Press Release for the Quarter ended 31st March,2026\".",
+    "doc_id": "106603116",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Intimation of ESG rating of the Company'.",
+    "doc_id": "106609766",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"intimation of press release dated 15th May,2026\".",
+    "doc_id": "106624274",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106624401",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Intimation under regulation 30 of SEBI(LODR),2015'.",
+    "doc_id": "106640908",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'intimation of kyc letter'.",
+    "doc_id": "106647495",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'intimation of letter of iepf'.",
+    "doc_id": "106647558",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Newspaper Publication'.",
+    "doc_id": "106652483",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 03, 2026.",
+    "doc_id": "106653651",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Incorporation of Wholly Owned Subsidiary in Abu Dhabi.'.",
+    "doc_id": "106654021",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Intimation of Letter of weblink'.",
+    "doc_id": "106655944",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106659997",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661073",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Newspaper Publication'.",
+    "doc_id": "106662024",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates-Intimation of Corrigendum to EGM Notice dated 3rd June,2026",
+    "doc_id": "106662065",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — 'Intimation of Newspaper Publication for Corrigendum to EGM Notice.'.",
+    "doc_id": "106662704",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Disclosure received from promoter group'.",
+    "doc_id": "106681902",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106710281",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — outcome of Board Meeting for passing of resolution by circulation dated 31st July,2026",
+    "doc_id": "106719705",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Resolution passed by circulation dated 31st July,2026'.",
+    "doc_id": "106719734",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Cancellation of Record date i.e. 17.08.2026'.",
+    "doc_id": "106730676",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Skipper Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736421",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Intimation of Record date for Dividend'.",
+    "doc_id": "106736433",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"press release\".",
+    "doc_id": "106737291",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Newspaper publication of notice of AGM'.",
+    "doc_id": "106746889",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Newspaper publication of Notice of AGM'.",
+    "doc_id": "106746890",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Newspaper Publication'.",
+    "doc_id": "106748057",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Weblink letter sent to shareholders'.",
+    "doc_id": "106753398",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Copy of TDS letter sent to shareholders'.",
+    "doc_id": "106753402",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'copy of newspaper publication'.",
+    "doc_id": "106753407",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'INTIMATION OF RECORD DATE'.",
+    "doc_id": "106753419",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Press release on receipt of order\".",
+    "doc_id": "106758554",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Intimation of participation in Investors Conference'.",
+    "doc_id": "106780686",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'ESG Risk Assessments & Insights Limited has provided ESG Rating to the Company.'.",
+    "doc_id": "106783091",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106788768",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Intimation of participation in Investor Conference'.",
+    "doc_id": "106791270",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106805140",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106806187",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106810199",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814799",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Mr. Rabindra Nath Nayak (DIN: 02658070) as Non- Executive Independent Director of the company w.e.f. October 12, 2026.",
+    "doc_id": "106814819",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Press Release on appointment of Non-Executive Independent Director of the Company.\".",
+    "doc_id": "106814932",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826911",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Skipper Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836251",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Acquisition of 100% equity stake in Sansha Fastener Private Limited. Consequent to thisacquisition, Sansha Fastener Private Limited shall become a wholly owned subsidiary of theCompany",
+    "doc_id": "106836262",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release on the financial performance of the Company for thequarter and half-year ended 30th September, 2026.\".",
+    "doc_id": "106836780",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015- Incorporation of a Wholly Owned Subsidiary Company'.",
+    "doc_id": "106836810",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Incorporation of a Wholly Owned Subsidiary Company'.",
+    "doc_id": "106847548",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Updates — 'Announcement Under Regulation 30 (LODR)- Intimation Of Participation In Investors Conference.'.",
+    "doc_id": "106854335",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.'.",
+    "doc_id": "106874332",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106877463",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106886256",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Agreements — Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreement for acquisition of Sansha Fastener Private Limited",
+    "doc_id": "106887707",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreementfor acquisition of Sansha Fastener Private Limited",
+    "doc_id": "106887718",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Skipper Ltd. makes power transmission and distribution structures, mainly lattice towers, monopoles, angles and fasteners, and sells them in India and in more than 50 export countries. It also builds transmission lines as an EPC contractor, mostly for Power Grid (PGCIL) and private transmission developers, and makes polymer (PVC/CPVC) pipes, mainly in East India. In H1 FY27 the revenue mix was Engineering Products 74%, Infrastructure Projects (EPC) 17% and Polymer 9%. FY26 revenue was ₹5,553 crore, and sales for the last four quarters to September 2026 were ₹5,732 crore.",
+  "new": [
+   {
+    "name": "Exports to developed markets (North America, Australia)",
+    "kind": "geography",
+    "what": "Skipper has historically exported mainly to the Middle East, Africa and Latin America. It is now winning tower and monopole orders from North American and Australian utilities. North America makes up about 44% of the export order book and Australia 18–19%, while the Middle East has fallen to about 18%. In Q2 FY27 export order inflow was a record ₹1,055 crore, more than the whole of FY26. The company has also set up subsidiaries in the USA (Skipper Gridtech Inc, Texas), Brazil and the UAE.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "A first large North American utility order was reported in Q4 FY26 (April 2026 call). In FY26 the U.S. was under 2% of business (November 2025 call). Developed-market inflows scaled up in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1055,
+     "target": "FY27 export order inflow guidance of ₹1,500 crore. Long-term aspiration that exports reach 50% of order inflow, with about 25% of the order book from developed countries.",
+     "market": "Global grid investment of USD 3,053 bn over CY24-29, with Asia Pacific and North America holding 70% (CareEdge, cited in P1)"
+    },
+    "numbers_note": "₹1,055 crore is total Q2 FY27 export order inflow, not developed markets alone. Total export revenue actually fell in H1 FY27, to ₹268 crore from ₹523 crore. The documents give no developed-market revenue figure. Exports are 17% of the ₹10,066 crore order book, which works out to roughly ₹1,710 crore by arithmetic, not a stated figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 60%+ of an export book of roughly ₹1,710 crore (17% of ₹10,066 crore) is about ₹1,000 crore of developed-market orders. Orders are executed over 2–2.5 years, so this is roughly ₹400–500 crore a year, or 7–9% of ₹5,732 crore sales. Further export inflow at the guided ₹1,500 crore a year could lift it.",
+    "earnings_effect": "Management says export orders carry better margins than domestic ones, and developed-market exports even better. It sees these orders speeding the move toward a 12% EBITDA margin, from about 10.5% now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So in fact, now North America makes up almost about 44% of our total export order book."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our record quarterly export order inflow of INR1,055 crores, which surpassed the entire export order inflow of FY26 is a strong validation of our growing international competitiveness and expanding global customer relationships."
+     },
+     {
+      "doc": "T1",
+      "quote": "they come with better margins and developed country exports come with even better margins."
+     }
+    ],
+    "watch": "Export revenue fell about 46% year on year in Q2 because customers deferred shipments over high freight rates, and conversion of export bids is described as slow and uncertain."
+   },
+   {
+    "name": "Phase-2 capacity expansion to 450,000 MTPA",
+    "kind": "capacity",
+    "what": "This is a brownfield addition of 75,000 MTPA of tower capacity at the existing plants, taking total capacity from 375,000 to 450,000 MTPA, a 20% increase. It was earlier due by March 2026 and then June 2026, and has slipped. In the latest call it is expected at the end of Q3 or start of Q4 FY27. Management says a similar past expansion adds about ₹1,000–1,200 crore of yearly revenue.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned since FY26; commissioning repeatedly deferred, now expected around end Q3 / early Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "Commissioning at 'the end of quarter 3 itself or latest, at the beginning part of quarter 4'; about ₹1,000–1,200 crore yearly revenue from a 75,000-ton addition",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as 'just about' the annual ₹250–300 crore. The ₹1,000–1,200 crore revenue figure was given in the April 2026 call for this expansion.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,000–1,200 crore of added yearly revenue against ₹5,732 crore of sales is about 17–21%, once the new capacity is fully utilised.",
+    "earnings_effect": "Management expects operating leverage, with incremental volume driving margin expansion. No specific figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It could possibly take place in the end of quarter 3 itself or latest, at the beginning part of quarter 4."
+     },
+     {
+      "doc": "T3",
+      "quote": "Approximately INR1,000 crores to INR1,200 crores, yes."
+     }
+    ],
+    "watch": "Existing capacity is running at only about 80% because of export shipment deferrals, and the timing is inconsistent: the October 2026 presentation says the expansion was 'successfully commissioned', while the call the same day says it is still to come."
+   },
+   {
+    "name": "Greenfield expansion toward 600,000 MTPA",
+    "kind": "capacity",
+    "what": "Beyond 450,000 MTPA, Skipper plans to reach 600,000 MTPA through a new greenfield plant. The first phase is targeted by the end of FY28 and the second by end FY29. Land is still being identified, with a target to choose a location within Q3 FY27. The company says capex intensity will stay similar apart from the cost of land.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Roadmap stated since 2025 (earlier FY28 target); now FY29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "600,000 tons by FY29, 'by end of FY28 and FY29, we should be able to fully operate the new unit'",
+     "market": "At least ₹1 lakh crore of Indian transmission bidding annually up to 2032–33"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capex figure is given for the greenfield unit. The target was pushed from FY28 to FY29, and the plant would follow the 450,000 MTPA step.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are in advanced stages of identification. And I think very soon, we should be within -- the target is that within this quarter, we identify a new location."
+     }
+    ],
+    "watch": "No land is secured yet, and the target date has already moved from FY28 to FY29."
+   },
+   {
+    "name": "Transmission EPC (Infrastructure Projects) scaling up",
+    "kind": "business_line",
+    "what": "Skipper's transmission-line EPC business started around 2020 and was small until FY24. It is now the main driver of growth. Infra revenue rose 86.5% in H1 FY27 to about ₹468 crore, 17% of sales, while Engineering Products revenue fell 2%. Management expects Infra to lead growth again in H2.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First EPC project 2020; became meaningful from FY24 (₹598 crore) and accelerated in FY27",
+    "numbers": {
+     "revenue_cr": 468.1,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 17,
+     "growth_pct": 86.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Infra expected to 'play a major lead in the revenue growth' in H2 FY27",
+     "market": null
+    },
+    "numbers_note": "Converted from ₹4,681.3 million in P1. In the August 2026 call the Infra order book was given as about ₹1,800 crore of a ₹9,200 crore book.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Infra is already 17% of H1 FY27 sales, and about 25% of order inflow is infra-related per the August 2026 call.",
+    "earnings_effect": "Lower margin than the core business: Infra segment EBITDA was 7.2% in H1 FY27 against 12.0% for Engineering. Management says group margins still rose because of better contract quality.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, overall in the year, definitely, Infra as a segment is going to be seeing a large growth this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "The infra business itself, yes, of course, is lower margins."
+     }
+    ],
+    "watch": "A shift in mix toward lower-margin EPC could cap margin expansion, and site execution is exposed to right-of-way delays."
+   },
+   {
+    "name": "Substation EPC",
+    "kind": "business_line",
+    "what": "Skipper is moving from transmission lines into substation EPC. It started with two small 132 kV and 220 kV substations and now executes about four high-voltage substations. Management describes substations as the other half of transmission capex, roughly ₹50,000 crore a year, and as a priority to widen its addressable market.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Two substations under execution as of November 2025; about four as of April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commission the first projects to become 'fully qualified to bid for the larger substation jobs'",
+     "market": "About ₹50,000 crore a year (half of an assumed ₹1 lakh crore annual transmission capex)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for substations. Management only says ramp-up 'will take time'.",
+    "earnings_effect": "Management says substation projects earn margins similar to the Engineering business on a project basis, although they are reported under the lower-margin Infra segment.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are already executing close to about 4 high-voltage substations right now."
+     },
+     {
+      "doc": "T3",
+      "quote": "The other INR50,000 crores primarily goes to substation, for which also now we are evolving as a key player."
+     }
+    ],
+    "watch": "Qualification for larger substation jobs depends on commissioning the first small projects, and no sales figures are disclosed."
+   },
+   {
+    "name": "Acquisition of Sansha Fastener Pvt Ltd",
+    "kind": "acquisition",
+    "what": "The board approved a 100% acquisition of Sansha Fastener Private Limited, a small fastener maker in Tamil Nadu, on 30 October 2026. The share purchase agreement was signed on 15 December 2026. Management called it a small deal of about ₹15–16 crore and said more such opportunities may follow.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 30 October 2026; share purchase agreement executed 15 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 15.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Value stated as ₹15–16 crore; midpoint shown. The target's FY2025-26 turnover is cut off in the filing.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A ₹15–16 crore purchase is tiny against ₹5,732 crore of sales, and management itself calls it small.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter also -- today also, we have announced the acquisition of a small manufacturing company in South India. So that's a small acquisition. It's about INR15 crores to INR16 crores."
+     },
+     {
+      "doc": "F073",
+      "quote": "the Company has entered into and executed a Share Purchase Agreement (SPA) with the existing shareholders of Sansha Fastener Private Limited for the proposed acquisition of its shares."
+     }
+    ],
+    "watch": "The deal is immaterial by itself; what matters is whether the ₹433.5 crore equity raise leads to larger acquisitions."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-27",
+    "what": "Orders for supply of towers and monopoles for North American T&D projects, plus two domestic 765 kV transmission line projects",
+    "customer": "North American customers and a reputed domestic developer",
+    "value_cr": 1305,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "Skipper Limited wins New Orders of Rs 1,305 crores"
+   },
+   {
+    "date": "2026-05-15",
+    "what": "765 kV and 400 kV line projects in India plus tower and monopole supply for Latin American T&D projects",
+    "customer": "A reputed domestic developer and LATAM customers",
+    "value_cr": 1265,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "Skipper Limited wins New Orders of Rs 1,265 crores"
+   },
+   {
+    "date": "2026-12-03",
+    "what": "Tower and monopole supply for North American T&D projects plus two domestic 765 kV transmission line projects",
+    "customer": "North American customers and a reputed domestic developer",
+    "value_cr": 1143,
+    "new_segment": false,
+    "doc": "F071",
+    "quote": "Skipper Limited wins New Orders of Rs 1,143 crores"
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Export orders for towers and monopoles in Australia plus a domestic 765 kV transmission line project",
+    "customer": "Australian customers and a reputed domestic developer",
+    "value_cr": 797,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "Skipper Limited wins New Orders of Rs 797 crores"
+   },
+   {
+    "date": "2026-04-28",
+    "what": "Large order from a North American utility, described as a milestone in developed markets",
+    "customer": "A leading North American utility",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "A key milestone during the year was securing a large multimillion dollar order from a leading North American utility, which marks a significant milestone in strengthening our position in developed markets."
+   }
+  ],
+  "order_book": {
+   "value_cr": 10066,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "our order book reached a new milestone of INR10,066 crores as of September 2026, providing strong revenue visibility."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-15",
+    "kind": "acquisition",
+    "with": "Sansha Fastener Private Limited",
+    "what": "100% acquisition of a Tamil Nadu fastener maker",
+    "opens": "A small additional fastener manufacturing base in South India",
+    "value_cr": 15.5,
+    "doc": "F073",
+    "quote": "the Company has entered into and executed a Share Purchase Agreement (SPA) with the existing shareholders of Sansha Fastener Private Limited for the proposed acquisition of its shares."
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "partnership",
+    "with": "Lubrizol",
+    "what": "CPVC raw-material supply tie-up for the polymer pipes business",
+    "opens": "Better resin pricing and quality for CPVC pipes; management calls it a raw-material tie-up only",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "This is -- obviously, we are very excited about this tie-up. It is a raw material tie-up only."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian transmission bidding is rebounding to ₹90,000 crore–₹1 lakh crore in FY27 from ₹50,000–60,000 crore in FY26, with intrastate projects also moving to competitive bidding (TBCB)",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "But this year, we expect that the number to go up from INR90,000 crores to INR1 lakh."
+   },
+   {
+    "condition": "AI data-centre-led transmission investment in the U.S.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "particularly U.S.A., where AI-led data center power transmission investments are seeing a very, very strong momentum."
+   },
+   {
+    "condition": "West Asia conflict and high ocean freight are causing export customers to defer shipments; export revenue fell about 46% in Q2 FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In many cases, customers are choosing to defer shipments because right now, the shipping rates are very high."
+   },
+   {
+    "condition": "Fuel and commodity cost inflation is limiting margin expansion",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we are facing some cost pressures due to fuel price increase and other commodity price increases."
+   },
+   {
+    "condition": "Right-of-way constraints and shortages of critical equipment (transformers, HVDC) are extending project timelines",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We are seeing, of course, look, project time lines on the ground are getting extended because of the right-of-way constraints."
+   }
+  ],
+  "summary": "Skipper is still mainly India's largest transmission tower maker. The most genuinely new thing is a shift of its export business toward developed markets: North America and Australia now account for over 60% of an export order book that has risen to 17% of the ₹10,066 crore backlog, helped by a record ₹1,055 crore export inflow in Q2 FY27. On stated figures this could be worth roughly 7–9% of sales a year once executed, at better margins than domestic work. The faster-growing piece today is the lower-margin transmission EPC business, already 17% of H1 FY27 sales and up 86.5%, with an early push into substation EPC. A 75,000-ton capacity addition (worth a stated ₹1,000–1,200 crore of yearly revenue, about 17–21% of sales) is expected around Q3–Q4 FY27, and a greenfield plant toward 600,000 tons by FY29 is still at the land-search stage. The Sansha Fastener acquisition (₹15–16 crore) is immaterial. Still unproven: export revenue actually fell sharply in H1 because of freight-driven shipment deferrals, plant utilisation is only about 80%, the capacity date has slipped repeatedly, and FY27 growth guidance of 15% now carries a possible 1–2 point shortfall.",
+  "nothing_new_because": null
+ }
+}

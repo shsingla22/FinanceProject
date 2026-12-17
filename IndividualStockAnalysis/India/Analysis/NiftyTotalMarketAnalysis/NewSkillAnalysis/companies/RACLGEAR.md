@@ -204,7 +204,7 @@ From the documents:
 - *call of 1 Sep 2026* — “So their focus will be to make motorcycles, not the loose parts.”
 - *call of 1 Sep 2026* — “KTM has already bounced back and they have already arrived almost pre-COVID levels.”
 
-**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 61 other companies read, 98% have a condition working for them that is at least moderate.
 
 ## Management
 

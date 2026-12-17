@@ -181,7 +181,7 @@ From the documents:
 - *call of 6 Nov 2026* — “Every aspect of food industry and food consumption in India is getting more and more into processed food and factory production.”
 - *call of 6 Nov 2026* — “We have seen lesser growth with the smaller clients.”
 
-**Across the industry** (Specialty Chemicals): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Specialty Chemicals): of the 36 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 

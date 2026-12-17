@@ -1,0 +1,605 @@
+{
+ "symbol": "AARTIDRUGS",
+ "stamp": "75199c450f9b657d3bdb4905ba2d58f0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:24:32",
+ "usage": {
+  "input": 108639,
+  "output": 12170,
+  "seconds": 99
+ },
+ "cost_usd": 0.677956,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2851.0,
+   "sales_prev_ttm_cr": 2478.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 826.0,
+   "sales_growth_latest_quarter": 0.2649310872894335,
+   "opm_pct": 16.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 924
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854551",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732407",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638283",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528966",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445239",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106843065",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720947",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Financial Results and Interim Dividend",
+    "doc_id": "106518240",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106518303",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release on Q3& 9M FY26 financial \".",
+    "doc_id": "106518377",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548573",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106552115",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106558554",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Second 100 days Campaign\".",
+    "doc_id": "106580422",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Aarti Drugs Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625299",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates - Re-appointment of Cost Auditor and Internal Auditor",
+    "doc_id": "106625405",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Q4&FY26 Business and Financial Performance\".",
+    "doc_id": "106626202",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106702829",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Aarti Drugs Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719965",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106720090",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Aarti Drugs Limited Announces Leadership Transition to Strengthen Governance and Ensure Long-Term Strategic Growth\".",
+    "doc_id": "106720229",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106720877",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Q1FY27 Business & Financial Performance\".",
+    "doc_id": "106720935",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106735654",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106758642",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26 '.",
+    "doc_id": "106766995",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Presentaion made to the shareholders at 41st AGM'.",
+    "doc_id": "106796128",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106796139",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106803670",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106803689",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106805460",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Crisil ESG Rating",
+    "doc_id": "106811683",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Aarti Drugs Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842637",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Q2&H1FY27 Business and Financial Performance\".",
+    "doc_id": "106843062",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Inspection by USFDA of formulation facility of subsidiary Company, Pinnacle Life Science Private Limited'.",
+    "doc_id": "106850875",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — sad demise of Promoter and Chairman Emeritus of the Company",
+    "doc_id": "106861611",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aarti Drugs makes active pharmaceutical ingredients (APIs) and sells them to formulation makers in India and in more than 100 countries. Its largest API categories are antibiotics, anti-protozoals, anti-diabetics (mainly metformin), anti-inflammatories and anti-fungals. It also makes finished dosage formulations through its subsidiary Pinnacle Life Science, and specialty chemicals and intermediates. In Q2 FY27 consolidated revenue was a record ₹829 crore. APIs made up 73.2% of revenue, formulations 15.7%, specialty chemicals 8.7% and intermediates and others 2.4%. Of standalone revenue, 68% was domestic and 32% exports.",
+  "new": [
+   {
+    "name": "Sayakha methylamines plant (backward integration and specialty chemicals)",
+    "kind": "capacity",
+    "what": "This is a greenfield plant at Sayakha, Gujarat, which makes mono-, di- and tri-methylamines and their derivatives. Its main job is to supply in-house the key intermediate for metformin, which the company used to buy from outside. Side-chain products are sold to outside customers. Utilisation rose from about 29% in the December 2025 quarter to about 72% in Q2 FY27, and captive supply of the anti-diabetic portfolio reached about 85%. The plant is the main reason the specialty chemicals segment nearly doubled.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commercial production began on September 4, 2025.",
+    "numbers": {
+     "revenue_cr": 72,
+     "revenue_period": "Q2 FY27 (whole specialty chemicals segment)",
+     "share_of_sales_pct": 8.7,
+     "growth_pct": 92,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "around 80%, 90% of the captive consumption will happen through Sayakha plant; at full scale EBITDA 'slightly upwards of INR50 crores'",
+     "market": null
+    },
+    "numbers_note": "The ₹72 crore is the whole specialty chemicals segment, which also includes older chlorosulfonation products, so it is not Sayakha alone. The ₹200 crore capex is management's rough per-project figure for each of the two greenfield projects. Much of the plant's value is captive, so it shows up in gross margin rather than in revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Specialty chemicals were ₹72 crore in Q2 FY27, about ₹290 crore a year at that run-rate, or about 10% of ₹2,851 crore trailing sales. About half of the plant's output is consumed captively and does not appear as external revenue.",
+    "earnings_effect": "Management says the plant raises margins. It expects about 1% (earlier 'a couple of percent') more gross contribution at peak, an 18–20% EBITDA margin for the project, and EBITDA of slightly over ₹50 crore at full scale. The new projects together carried an EBITDA loss of about ₹18–20 crore in FY26 during ramp-up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, the plant operated at around 72% utilization and captive consumption of our antidiabetic portfolio rose to around 85%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our specialty chemicals business continued to scale up with the support of our Saykha facility and grew 92% to Rs. 72 crores from Rs. 37 crores a year ago."
+     },
+     {
+      "doc": "T4",
+      "quote": "It's a very rough number. It run at full-scale potential, the EBITDA can be slightly upwards of INR50 crores."
+     }
+    ],
+    "watch": "Management itself expects methylamine prices to fall as new industry capacity arrives, so today's margins on external sales may not last."
+   },
+   {
+    "name": "Oncology formulations for regulated markets",
+    "kind": "business_line",
+    "what": "Pinnacle has a dedicated oncology tablet plant at Baddi with USFDA, EU-GMP and UK-MHRA approvals. Its first US oncology product was launched recently and contributed a small amount in Q2 FY27. Another ANDA is due for approval, and four to five more oncology filings are planned in the next 12 months, from a pipeline of 25–30 molecules. Most international sales go through B2B partners, with Pinnacle owning the dossiers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "The first US product (Bicalutamide) was to be commercialised in Q3–Q4 FY26. A small revenue contribution was reported in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "contribution to revenue from the oncology at FY30 level ... between late 30s to early 40s percentage (of formulation revenue)",
+     "market": "US, EU, UK, Latin America, Middle East and Asian regulated markets"
+    },
+    "numbers_note": "The ₹200 crore covers both the facility (about ₹50 crore) and product development and regulatory spend (₹50–60 crore a year for three years). The FY30 share is a share of formulation revenue, not of company sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management aims for ₹1,000 crore of formulation revenue, with oncology at late-30s to early-40s percent of it by FY30. That implies roughly ₹375–425 crore, or about 13–15% of today's ₹2,851 crore sales, if the target is met.",
+    "earnings_effect": "Management says oncology should have 'slightly higher margins' at the gross level. Some development cost is currently expensed through the P&L, and most capitalised dossier cost will be amortised over the next two years and beyond.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have a small contribution in this quarter from the US oncology product, but it is a very small amount as of now because it has just very recently been launched."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, contribution to revenue from the oncology at FY30 level. We estimate it to be between late 30s to early 40s percentage maybe."
+     },
+     {
+      "doc": "F028",
+      "quote": "On conclusion of the inspection, the company has received 3 inspectional observations in Form 483, where none of the observations are related to Data Integrity."
+     }
+    ],
+    "watch": "Revenue today is very small, the size estimate is an aspiration that depends on future approvals, and the Baddi formulation site received three USFDA Form 483 observations in November 2026."
+   },
+   {
+    "name": "Formulation export expansion into new markets, with doubled Baddi capacity",
+    "kind": "geography",
+    "what": "Pinnacle's non-oncology formulation exports are growing quickly as products registered over several years start selling in new regulated and emerging markets. Pinnacle has about 330 filings across 16 geographies, has begun operations in Latin America and parts of Africa, and set up a Chile step-down subsidiary in 2026. Formulation revenue grew 58% to ₹130 crore in Q2 FY27, with exports up 73%. A brownfield expansion at Baddi is meant to nearly double oral solid dosage capacity by mid-2027, because existing capacity was running almost full.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Export-led growth has run through FY26 (FY26 formulation revenue ₹330.5 crore, +16%) and accelerated in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 130,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 15.7,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we can achieve the Rs.1,000 crore landmark earlier than what we have published",
+     "market": null
+    },
+    "numbers_note": "The ₹1,000 crore target covers all formulations, including oncology, which is sized separately above. The order book is stated only in months (about four months of export orders), not in rupees.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Formulations are already about ₹212 crore for H1 FY27. If the ₹1,000 crore target is met, the non-oncology part (roughly 60% of it, about ₹600 crore) would be about 21% of today's ₹2,851 crore sales.",
+    "earnings_effect": "This business carries higher margins than the base. Formulation EBITDA margin was about 28% in Q2 FY27 on export orders. Management says the early 20s are sustainable if orders continue and has modelled 20% as a conservative steady state, up from 16–17% in early 2026.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But on the formulation side, this particular quarter, we made exceptional EBITDA margins of roughly around 28% due to good export orders."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, yes, that is the belief that we think that we can achieve the Rs.1,000 crore landmark earlier than what we have published."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our brownfield expansion at the Baddi facility in the adjacent land parcel is progressing as planned. Once completed, this project is expected to nearly double our oral solid dosage manufacturing capacity."
+     }
+    ],
+    "watch": "The visible order book covers only about four months, and management calls Q2 'an exceptional quarter', so it is unproven that 28% margins and this run-rate will hold."
+   },
+   {
+    "name": "Salicylic acid plant and salicylate derivatives (Tarapur)",
+    "kind": "capacity",
+    "what": "This greenfield plant was built to replace imported salicylic acid in India. It has struggled. Chinese suppliers cut prices when it started, and production was largely halted while process equipment was fixed. The company has now commissioned a multipurpose derivatives plant of about 350–400 tonnes a month and made about 85 tonnes of technical-grade methyl salicylate in the last quarter. An anti-dumping duty application against China is pending. The derivatives also give the company a route into cosmetics and flavour and fragrance markets.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "The plant started around April 2024. The derivatives plant was commissioned around mid-2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "within 12 months, probably we should try to hit that 1,000 tons per month mark (stated Feb 2026); plant EBITDA positive above about 800 tons per month",
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore is management's rough figure for each greenfield project. No revenue for the plant is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure or revenue target for salicylic acid or the salicylates. The only targets are tonnage and EBITDA breakeven.",
+    "earnings_effect": "The plant is loss-making. It was absorbing about ₹3.5 crore a quarter of losses in Q2 FY26, and the new projects together lost about ₹18–20 crore at EBITDA in FY26. Management's near-term aim is breakeven through derivatives, and it says the P&L would 'improve drastically' once the plant is fixed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the Tarapur facility, the improvements we spoke earlier are now underway and we have started producing technical grade methyl salicylate as well. We have manufactured roughly around 85 tonnes so far in the last quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "But till that point of time, I think it will be better for us that we manufacture the derivative of salicylic acid and then sell it to the market because then at least we will try to achieve breakeven for that location."
+     }
+    ],
+    "watch": "Profitability depends on an anti-dumping duty that is not yet initiated and on derivatives that are only starting, and the plant has repeatedly missed ramp-up targets."
+   },
+   {
+    "name": "New USFDA API block at Tarapur and entry into US API supply",
+    "kind": "capacity",
+    "what": "The company's Tarapur E-22 API plant regained USFDA approval after about ten years. Its four to five active products currently go mainly to Europe. Samples have been sent to US customers, but US supplies have not started. The company is building an adjacent block with three multipurpose lines that will more than double the USFDA-approved capacity and allow niche products for regulated markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "USFDA plant approval came in FY26. The expansion was announced in the Q2 FY27 call, with commercial production targeted towards the end of FY29.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue potential anywhere between Rs. 180 to 200 crores on a full-scale basis",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹180–200 crore at full scale would be about 6–7% of ₹2,851 crore. However, commercial production is due only at the end of FY29, so three years out it would be in early ramp-up, likely 2–5%.",
+    "earnings_effect": "Management says regulated-market sales should lift margins and make them more stable. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also expanding our USFDA approved block at Tarapur by building an adjacent block which will more than double its capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "It can have a revenue potential anywhere between Rs. 180 to 200 crores on a full-scale basis."
+     }
+    ],
+    "watch": "US API sales have not started even from the existing approved block, and the new block is 18–20 months from completion."
+   },
+   {
+    "name": "Metformin capacity expansion and a USFDA-compliant metformin block",
+    "kind": "capacity",
+    "what": "At Sarigam, metformin capacity is going from 1,400 to 1,700 tonnes a month, with commercialisation planned in early FY28. A dedicated 500 tonne-a-month USFDA-compliant block is planned by the end of FY28. The aim is to sell metformin to US customers and to European customers who need a supplier approved in both the US and Europe. Metformin already has European approval, and the in-house Sayakha intermediate gives the company a cost edge.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed from February 2026. Timelines were firmed up in the Q2 FY27 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "1,400 to 1,700 tonnes per month in early FY28 plus a 500 tonnes per month USFDA block by end FY28",
+     "market": null
+    },
+    "numbers_note": "The documents differ on the US filing. In August 2026 management said the US DMF had already been filed. In November 2026 it said the metformin DMF was 'under preparation'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Anti-diabetics were 18.2% of API sales in Q2 FY27, with APIs at 73% of revenue, so roughly 13% of sales. Capacity rising about 57% (1,400 to about 2,200 tonnes a month) would add roughly 5–8% of today's sales if it fills at current prices. No revenue figure is given.",
+    "earnings_effect": "Management says US-approved metformin should give 'a very good EBITDA margin' in regulated markets. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Sarigam, we are increasing our metformin capacity from 1400 tons per month to 1700 tons per month with commercialization planned in early FY28. Alongside this, we are adding a dedicated 500 tonnes per month USFDA compliant block by the end of FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "And our USFDA DMFs for metformin is under preparation."
+     }
+    ],
+    "watch": "US sales need a USFDA inspection and approval of a block that is not yet built, and the DMF status is stated inconsistently."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-04",
+   "doc": "T1",
+   "quote": "Frankly speaking, we do have a visibility of almost, means we have a pending or export pending orders for almost 4 months more, means for more than one quarter, we do have export orders."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Prozeal Green Power Pvt Ltd",
+    "what": "A share subscription and shareholders agreement to set up captive solar power plants in Gujarat and Maharashtra.",
+    "opens": "Cheaper captive renewable power. Management says the solar projects start contributing to cost savings in the December 2026 quarter.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Entered into share subscription and shareholders agreement with Prozeal Green Power Pvt Ltd. for setting up captive solar power plants in Gujarat and Maharashtra"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has pushed up raw material, solvent and API prices across the industry, and customers are placing more value on reliable supply.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Developments in West Asia kept API prices firm across the industry while customers increasingly prioritized reliable and uninterrupted supply of APIs."
+   },
+   {
+    "condition": "Because prices are high, formulation buyers are holding minimal stock, which is keeping volume growth low (3–5%) and especially hurting domestic antibiotic demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Typically, the purchasing people at the formulation side, they try to refrain overstocking the product because the prices have suddenly gone up due to geopolitical reasons."
+   },
+   {
+    "condition": "Chinese producers cut salicylic acid prices after the company's plant started, making the plant loss-making.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But then after we launched the capacity, Chinese players, they drastically dropped the pricing of salicylic acid, mainly to drive the competition out."
+   },
+   {
+    "condition": "An anti-dumping duty on Chinese salicylic acid is being sought. The authorities indicated they would initiate the case by December 2026, followed by three to six months of review.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In our initial meeting, they intimated that will initiate before the year-end, December."
+   },
+   {
+    "condition": "Ammonia-based raw material shortages caused by the war slowed the Sayakha ramp-up in early 2026 and raised costs in that product chain.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Only in March, we had some issue sourcing raw material, mainly ammonia."
+   }
+  ],
+  "summary": "Aarti Drugs is a bulk API maker whose new elements are its two recent greenfield plants, a push into regulated markets, and oncology formulations. The Sayakha methylamines plant is the most advanced. It runs at about 72% utilisation, supplies about 85% of the metformin intermediate in-house, and has helped specialty chemicals nearly double to ₹72 crore in Q2 FY27, with management guiding about ₹50 crore of EBITDA at full scale. Formulations (Pinnacle) grew 58% to ₹130 crore in the quarter at an exceptional 28% EBITDA margin. Management targets ₹1,000 crore of formulation revenue, about 35% of today's ₹2,851 crore sales, with oncology possibly 40% of that by FY30, but US oncology revenue is still tiny and the Baddi site just received three Form 483 observations. A new USFDA API block (₹180–200 crore revenue potential, end-FY29) and a metformin expansion with a USFDA block (end-FY28) are still being built. The salicylic acid plant remains loss-making and depends on an anti-dumping duty not yet initiated. Much of the record 16.6% EBITDA margin also rests on war-driven API price increases that management expects to normalise, so how much of the margin gain is structural is still unproven.",
+  "nothing_new_because": null
+ }
+}

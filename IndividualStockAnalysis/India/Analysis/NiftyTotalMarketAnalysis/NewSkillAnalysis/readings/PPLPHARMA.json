@@ -1,0 +1,833 @@
+{
+ "symbol": "PPLPHARMA",
+ "stamp": "b29ab9b22bd1ba9584508f9f4088e9f2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:48",
+ "usage": {
+  "input": 45568,
+  "output": 10162,
+  "seconds": 79
+ },
+ "cost_usd": 0.38551199999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9778.619999999999,
+   "sales_prev_ttm_cr": 8935.72,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2617.06,
+   "sales_growth_latest_quarter": 0.28053745131427,
+   "opm_pct": 13.33,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 301
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836442",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719077",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605590",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513551",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831107",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716202",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Appointment — Appointment of Mr Amit Soni as Non- Executive Independent Director of the company w.e.f. February 09, 2026.",
+    "doc_id": "106463382",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 FDA inspection",
+    "doc_id": "106466393",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition of Kenalog®, a branded commercial injectable product",
+    "doc_id": "106510525",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — Changes in Senior Management Personnel ( SMP ) and Key Managerial Personnel ( KMP ) of the Company",
+    "doc_id": "106510568",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Piramal Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510583",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Piramal Pharma Limited Announces Results for Q3 and 9M FY26\".",
+    "doc_id": "106510584",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — appointment of Ms. Pratibha Mishra as Company Secretary & Compliance Officer of the Company w.e.f. February 21, 2026.",
+    "doc_id": "106510587",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Resignation — resignation of Ms. Tanya Sanish as Company Secretary & Compliance Officer of the Company w.e.f. February 20, 2026.",
+    "doc_id": "106510588",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106520533",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Cessation — Mr. Subramanian Ramadorai cessation as an Independent Director of the Company with effect from 9th February, 2026.",
+    "doc_id": "106520945",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — Press release dated February 05, 2026, titled Press Release -Collaboration of Piramal Critical Care Inc (PCCI) and Blue-Zone Technologies Ltd (Blue-Zone) to capture, collect and recycle waste anaesthetic gases.",
+    "doc_id": "106522690",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106530534",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 FDA inspection",
+    "doc_id": "106535381",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Revocation of closure direction for Company s Dahej site",
+    "doc_id": "106535398",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Contact details of Key Managerial Personnel as required under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106543565",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Ratings",
+    "doc_id": "106562652",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Completion of acquisition of Kenalog®, a branded commercial injectable product",
+    "doc_id": "106577298",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106580945",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Successful closure of US FDA Inspection at Piramal Pharma s manufacturing facility located at Lexington, USA",
+    "doc_id": "106587815",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Piramal Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603274",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 28, 2026.",
+    "doc_id": "106603276",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Cessation — Cessation of Ms. Pratibha Mishra as Company Secretary & Compliance Officer of the company w.e.f. April 29, 2026.",
+    "doc_id": "106603280",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Piramal Pharma Limited Announces Results for Q4 and Full-year FY26\".",
+    "doc_id": "106603282",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Appointment of Mr. Maneesh Sharma as Company Secretary & Compliance Officer of the company w.e.f. April 29, 2026.",
+    "doc_id": "106603287",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106603291",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Contact details of Key Managerial Personnel as required under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106604246",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106616208",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Successful closure of US FDA Inspection at Piramal Pharma s manufacturing facility located at Digwal, Telangana, India",
+    "doc_id": "106627196",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Action(s) taken or orders passed — Permanent revocation of closure directions for Company s Dahej Site",
+    "doc_id": "106653295",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Pharma Limited with respect to recent news item captioned Piramal Pharma Share Price Spikes Over 10% - What Is Driving The Rally?. The response from the Company is awaited.",
+    "doc_id": "106670746",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Pharma Limited with respect to recent news item captioned Piramal Pharma Share Price Spikes Over 10% - What Is Driving The Rally?. The response from the Company is attached.",
+    "doc_id": "106671014",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — Business Responsibility & Sustainability Report for the financial year 2025-26",
+    "doc_id": "106685946",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Successful closure of US FDA Inspection at Piramal Pharma s manufacturing facility located at Sellersville (USA) facility",
+    "doc_id": "106691552",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — Please refer attachment.",
+    "doc_id": "106710494",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 -Grant of stock options pursuant to Piramal Pharma Limited - Employee Stock Option and Incentive Plan 2022",
+    "doc_id": "106715581",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Piramal Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716180",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Piramal Pharma Limited Announces Results for Q1 FY27\".",
+    "doc_id": "106716189",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Resumption of operations at Company s facilities located at Ahmedabad, Gujarat",
+    "doc_id": "106722304",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Exercise of call option for acquisition of additional equity stake in Yapan Bio PrivateLimited'.",
+    "doc_id": "106734993",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106748002",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — Sustainability Report of Piramal Pharma Limited ( the Company ) for thefinancial year 2025-26-26",
+    "doc_id": "106754372",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106767776",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 FDA Inspection",
+    "doc_id": "106780087",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Disclosure under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106784925",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106799561",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Pharma Limited with respect to recent news item captioned Ontario Contributes $1.7 Million Investment to Advance Life Sciences Innovation at Piramal Pharmas Aurora Facility.. The response from the Company is awaited.",
+    "doc_id": "106803052",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 Changes in Senior Management Personnel",
+    "doc_id": "106803121",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 Appointment of Senior Management Personnel",
+    "doc_id": "106803749",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "News Verification — The Exchange has sought clarification from Piramal Pharma Limited with respect to recent news item captioned Ontario Contributes $1.7 Million Investment to Advance Life Sciences Innovation at Piramal Pharmas Aurora Facility.. The response from the Company is attached.",
+    "doc_id": "106805478",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 - Expiry and Non-Renewal of CommercialArrangement with Bayer Pharmaceuticals Private Limited'.",
+    "doc_id": "106805612",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Piramal Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831101",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Piramal Pharma Limited Announces Results for Q2 and H1 FY2\".",
+    "doc_id": "106831105",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — exercise of call option to acquire the balance 26% equity stake in Yapan Bio Private Limited",
+    "doc_id": "106865055",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Capacity addition — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - API manufacturing capacity expansion at the Company s manufacturing facility located at Digwal, Telangana, India",
+    "doc_id": "106876571",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 - Successful closure of US FDA Inspection at PiramalPharma s manufacturing facility located at Morpeth (UK) facility",
+    "doc_id": "106877667",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Piramal Pharma sells three things. It runs a contract development and manufacturing (CDMO) business that develops and makes drug substances and products for pharmaceutical and biotech customers. It sells complex hospital generics (CHG) such as inhalation anaesthetics (Sevoflurane), intrathecal Baclofen and injectable pain products, mainly in the US. It also sells over-the-counter consumer healthcare (PCH) brands in India. In H1FY27, consolidated revenue from operations was ₹4,887 crore. CDMO contributed ₹2,611 crore (about 53%), CHG ₹1,592 crore (about 33%) and PCH ₹706 crore (about 14%). The company also owns 49% of an ophthalmology joint venture with AbbVie in India.",
+  "new": [
+   {
+    "name": "Kenalog® branded injectable (acquired from BMS)",
+    "kind": "acquisition",
+    "what": "Kenalog® is a branded corticosteroid injectable that BMS sells across 15 countries. The company's subsidiary Piramal Critical Care B.V. agreed to buy it in January 2026 and completed the purchase on 1 April 2026. Supplies started in Q2FY27, and the product contributed to CHG revenue in that quarter. Management calls it an important growth driver for CHG in FY27, because it adds a branded product to a business that has been built on generics.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement on 28 January 2026; acquisition completed 1 April 2026; supplies and revenue from Q2FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 297.5,
+     "target": "Kenalog® contributed to CHG revenue during Q2FY27 and is expected to be an important growth driver for the business in FY27.",
+     "market": "Currently marketed by BMS across 15 countries under multiple trademarks such as Kenalog®, Kenacort®, Trigon®, and Adcortyl®"
+    },
+    "numbers_note": "The capex figure is the upfront consideration of US$35 million, converted at 85 per US$ because the document gives no rate. A further contingent consideration of up to US$65 million (about ₹552.5 crore at 85) is payable on agreed operational and financial milestones. The documents do not state Kenalog's revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for Kenalog, either under BMS or since the acquisition. They state only that it contributed to Q2FY27 CHG revenue, when CHG grew 32% to ₹849 crore. The size of the contingent consideration (up to US$65 million against US$35 million upfront) suggests meaningful milestones, but nothing in the documents allows the product to be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "for an upfront consideration of US$ 35 million, and contingent consideration up to an amount not exceeding US$ 65 million, payable on agreed operational and financial milestones"
+     },
+     {
+      "doc": "P1",
+      "quote": "Kenalog® contributed to CHG revenue during Q2FY27 and is expected to be an important growth driver for the business in FY27."
+     }
+    ],
+    "watch": "The company has not disclosed Kenalog's revenue, and the contingent payments of up to US$65 million will raise the cost of the deal if the milestones are met."
+   },
+   {
+    "name": "Yapan Bio: biologics and vaccines CDMO (now a 74% subsidiary)",
+    "kind": "acquisition",
+    "what": "Yapan Bio is a CDMO that does process development, characterization and Phase I/II GMP manufacturing for vaccines and biologics. Piramal held a 33.33% minority stake. In August 2026 it paid about ₹76 crore in cash to raise the stake to 74%, which made Yapan a subsidiary. In November 2026 it exercised a call option to buy the remaining 26%. This gives the CDMO business a biologics modality it did not have in its own network.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Minority investment earlier; became a subsidiary in August 2026; call option for the balance 26% exercised in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 76,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹76 crore is the stated cash consideration for 40.67% (the 10 August filing said about 41%). The terms for the balance 26% are not yet finalised. Yapan's revenue figures are cut off in the filing as provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The price paid for a 40.67% stake (about ₹76 crore) is small next to the company's trailing sales of ₹9,779 crore, which points to a small business today. The documents give no revenue, target or capacity figure from which to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "Pursuant to the acquisition, the Company's shareholding in Yapan has increased from 33.33% to 74.00% of the equity share capital of Yapan."
+     },
+     {
+      "doc": "F040",
+      "quote": "is a Contract Development and Manufacturing Organization, specializing in process development, characterization and Phase I/II GMP manufacturing services for vaccines and biologics."
+     },
+     {
+      "doc": "P1",
+      "quote": "Strengthened biologics capabilities through acquisition of a controlling stake in Yapan Bio."
+     }
+    ],
+    "watch": "Yapan works only on early-phase (Phase I/II) projects and its revenue is undisclosed, so it is unproven whether biologics can become a material part of CDMO sales."
+   },
+   {
+    "name": "Integrated ADC (antibody-drug conjugate) platform and capacity build-out",
+    "kind": "capacity",
+    "what": "The company has worked on ADCs for over 20 years. It is now completing an integrated ADC offering. It opened a commercial-scale payload-linker suite at Riverview (US). It is expanding sterile fill-finish capacity at Lexington (US) as part of a US$90 million expansion, and says this is the final step of the integrated platform. It also signed a next-generation conjugation technology tie-up with Ajinomoto Bio-Pharma. ADC services revenue grew 51% year on year in H1FY27, making it one of the fastest-growing parts of CDMO.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Riverview payload-linker suite inaugurated by Q1FY27 (July 2026); Lexington expansion ongoing as of October 2026",
+    "numbers": {
+     "revenue_cr": 340,
+     "revenue_period": "H1FY27",
+     "share_of_sales_pct": 7.0,
+     "growth_pct": 51,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 765,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentation chart shows ADC services revenue of US$40 million in H1FY27 against US$26 million in H1FY26. These figures were read from flattened chart text and are consistent with the stated 51% growth. They are converted at 85 per US$ (no rate given) to about ₹340 crore, which is about 7% of H1FY27 revenue of ₹4,887 crore. The capex figure is the US$90 million expansion that Lexington is part of, also converted at 85.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "ADC services are already about ₹340 crore, or roughly 7% of H1FY27 revenue of ₹4,887 crore. They are growing at 51%, well above the company's 23%, and the US$90 million expansion adds sterile fill-finish capacity. That supports a share in the upper part of 5–10%, but the documents give no target.",
+    "earnings_effect": "Not stated for ADC specifically. The company presents ADC among its 'differentiated offerings' with limited competition, and says higher CDMO utilization and operating leverage are lifting margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "ADC Services continued to gain momentum, with revenues up 51% YoY in H1FY27."
+     },
+     {
+      "doc": "P2",
+      "quote": "Inaugurated the commercial-scale payload-linker suite at Riverview (US), while the Lexington (US) sterile injectable capacity expansion remains on track."
+     },
+     {
+      "doc": "P2",
+      "quote": "Part of the US$90M expansion; seeing strong customer interest"
+     }
+    ],
+    "watch": "The Lexington fill-finish expansion is not yet complete, and the company has not stated contracted demand or a revenue target for the added capacity."
+   },
+   {
+    "name": "Digwal API capacity expansion (243 KL)",
+    "kind": "capacity",
+    "what": "In December 2026 the board committee approved a multi-year, multi-phase expansion at the Digwal (India) API site. It costs about US$50 million and adds 243 KL of capacity, with room for a further 70+ KL. The company says the expansion responds to demand projections from key customers. It will be funded through internal accruals and debt.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approved 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 425,
+     "target": "built-in flexibility to add a further 70+ KL and support future expansion",
+     "market": null
+    },
+    "numbers_note": "US$50 million converted at 85 per US$ (no rate given in the document).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the investment (about ₹425 crore) and the added volume (243 KL). They give no revenue the capacity could generate and no share of existing capacity, so its contribution to sales cannot be sized.",
+    "earnings_effect": "Not stated. It will be part-funded by debt at a time when net debt rose from ₹4,164 crore (March 2026) to ₹4,859 crore (September 2026).",
+    "evidence": [
+     {
+      "doc": "F054",
+      "quote": "An investment of approximately $50 million will add 243 KL of API manufacturing capacity at Digwal through a multi-year, multi-phase expansion plan."
+     },
+     {
+      "doc": "F054",
+      "quote": "The aggregate investment for the expansion is approximately $50 million, to be funded through a mix of internal accruals and debt."
+     }
+    ],
+    "watch": "The capacity rests on customers' demand projections rather than stated firm orders, and it comes in phases over several years."
+   },
+   {
+    "name": "Ex-US expansion of inhalation anaesthesia (Sevoflurane)",
+    "kind": "geography",
+    "what": "The company leads the US Sevoflurane market with a 48% value share. It reports a pickup in Sevoflurane sales outside the US. Management cites ex-US inhalation anaesthesia as one reason CHG grew 24% in H1FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Traction noted from Q1FY27 (July 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No ex-US revenue or growth figure is given; ex-US sales are only cited as a driver of CHG's 24% H1FY27 growth to ₹1,592 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Maintained leadership in the US Sevoflurane market with a 48% value share, while building traction in ex-US markets."
+     }
+    ],
+    "watch": "The company does not separate ex-US sales, so their size and staying power cannot be checked."
+   },
+   {
+    "name": "Waste anaesthetic gas capture and recycling (Blue-Zone collaboration)",
+    "kind": "partnership",
+    "what": "The US subsidiary Piramal Critical Care Inc agreed with Blue-Zone Technologies to collaborate on technology that captures and recycles waste anaesthetic gases. This is a technology tie-up next to its inhalation anaesthesia franchise.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "5 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value, revenue or timeline, and the collaboration is not mentioned in either results presentation.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "announcing an agreement to collaborate on full lifecycle technology to capture and recycle waste anaesthetic gases."
+     }
+    ],
+    "watch": "No commercial step or economics have been disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-28",
+    "kind": "acquisition",
+    "with": "Bristol-Myers Squibb Company",
+    "what": "Acquisition of Kenalog® and associated brands by subsidiary Piramal Critical Care B.V.; completed 1 April 2026",
+    "opens": "A branded commercial injectable sold in 15 countries, added to the CHG portfolio",
+    "value_cr": 297.5,
+    "doc": "F003",
+    "quote": "for an upfront consideration of US$ 35 million, and contingent consideration up to an amount not exceeding US$ 65 million, payable on agreed operational and financial milestones"
+   },
+   {
+    "date": "2026-08-18",
+    "kind": "acquisition",
+    "with": "Shareholders of Yapan Bio Private Limited",
+    "what": "Purchase of an additional 40.67% stake, taking the holding from 33.33% to 74%; Yapan becomes a subsidiary",
+    "opens": "Biologics and vaccine CDMO capability (process development and Phase I/II GMP manufacturing)",
+    "value_cr": 76,
+    "doc": "F040",
+    "quote": "the Company has completed the acquisition of 1,46,400 equity shares of ₹10 each of Yapan from its existing shareholders for an aggregate cash consideration of approximately ₹76 crores."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "acquisition",
+    "with": "Shareholders of Yapan Bio Private Limited",
+    "what": "Exercise of the call option to buy the balance 26% stake; terms not yet finalised",
+    "opens": "Full ownership of the biologics CDMO",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "has approved the exercise of the Company's call option to acquire the balance 26% equity stake in Yapan Bio Private Limited"
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "technology_tie_up",
+    "with": "Ajinomoto Bio-Pharma Services",
+    "what": "Collaboration on next-generation conjugation technology under a Master Technology Agreement, with two-way referrals",
+    "opens": "Site-specific conjugation for ADCs that works on native antibodies",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Strategic Partnerships: Collaborated with Ajinomoto Bio-Pharma Services for next-gen conjugation technology."
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "partnership",
+    "with": "Blue-Zone Technologies Ltd",
+    "what": "Collaboration between Piramal Critical Care Inc and Blue-Zone on capturing and recycling waste anaesthetic gases",
+    "opens": "Recycling technology alongside its inhalation anaesthesia products",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "announcing an agreement to collaborate on full lifecycle technology to capture and recycle waste anaesthetic gases."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Biotech funding has recovered, lifting RFP activity and order inflows for CDMO",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Biotech funding remains healthy, up ~60% YoY (MAT Sep'26)."
+   },
+   {
+    "condition": "Geopolitical and trade uncertainty is pushing drug companies to diversify their supply chains toward multi-site CDMOs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Geopolitical & trade uncertainties are accelerating supply-chain diversification, driving demand for reliable multi-site CDMO partners."
+   },
+   {
+    "condition": "Customers are still taking a long time to decide on CDMO projects despite more RFPs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Improved Biopharma funding supported increase in RFPs, though customer decision-making timelines remains prolonged."
+   },
+   {
+    "condition": "Raw material cost inflation in consumer healthcare, offset by price increases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Judicious price increase and cost optimization initiatives offset raw material inflation."
+   },
+   {
+    "condition": "Supply constraints in injectable pain management products",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Injectable Pain Management: Continued collaboration with suppliers to ensure product availability."
+   }
+  ],
+  "summary": "The documents show two new things at Piramal Pharma, both in place within the last year, plus a scale-up of an existing one. The first is Kenalog®, a branded injectable bought from BMS for US$35 million upfront plus up to US$65 million in milestones; it began contributing to CHG revenue in Q2FY27, but its revenue is not disclosed. The second is Yapan Bio, a biologics and vaccine CDMO, which became a 74% subsidiary for about ₹76 crore and gives the CDMO business a modality it lacked; Yapan's revenue is not disclosed either. The scale-up is the ADC platform, already about US$40 million (roughly ₹340 crore at 85 per US$, about 7% of H1FY27 revenue) and growing 51%; with the Lexington fill-finish expansion and the Ajinomoto tie-up, it could plausibly approach or exceed 10% of sales. A US$50 million (about ₹425 crore) Digwal API expansion and early ex-US Sevoflurane traction add capacity and reach, but neither is sized. Against this, the Bayer distribution arrangement ends on 31 December 2026: it brought ₹475 crore of revenue in FY26 at a 4.5% EBITDA margin, so it removes sales but the company says it lifts margin by about 50 basis points. Management has raised FY27 revenue growth guidance to 19–20% with 'meaningfully higher profitability'. Still unproven: how much Kenalog and Yapan actually earn, whether the ADC and Digwal capacity fills, and the effect of rising net debt (₹4,859 crore). The four call transcripts provided are only cover letters, so no call commentary could be used.",
+  "nothing_new_because": null
+ }
+}

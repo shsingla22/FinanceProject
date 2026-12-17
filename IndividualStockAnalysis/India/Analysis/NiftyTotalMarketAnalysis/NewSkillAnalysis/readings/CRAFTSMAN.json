@@ -1,0 +1,1036 @@
+{
+ "symbol": "CRAFTSMAN",
+ "stamp": "b7d38d77de05fa0d6ca78f7f68c0cd55",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:04:59",
+ "usage": {
+  "input": 114702,
+  "output": 15694,
+  "seconds": 127
+ },
+ "cost_usd": 0.772688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9660.0,
+   "sales_prev_ttm_cr": 7111.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2945.0,
+   "sales_growth_latest_quarter": 0.471028971028971,
+   "opm_pct": 13.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 300
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839015",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724211",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620448",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516115",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439352",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833750",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106716877",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Resignation — Resignation of Mr Ajay Battu as Chief Technical Officer Aluminium Products and Senior Management Personnel (SMP) of the company w.e.f. November 27, 2025 due to personal reasons.",
+    "doc_id": "106455966",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — '' Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Company has made an equity investment in Viksha Green Energy Private Limited for solar power under the Group Captive Scheme as required under the provisions of the Electricity Act, 2003.",
+    "doc_id": "106467209",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — that the Shareholders of Sunbeam Lightweighting Solutions Private Limited ( Sunbeam ), a Wholly Owned Subsidiary of the Company, on recommendation of their Board of Directors has, on 19th December, 2025, approved the sale of certain identified plant and machinery and related assets in relation to aluminum piston manufacturing business to Shriram Pistons & Rings Limited ( SPRL ), on a piecemeal bas",
+    "doc_id": "106472305",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — the Acquisition of Suprash Developers Private Limited, along with its Wholly Owned Subsidiary, Srikara Technologies Private Limited by DR Axion India Private Limited",
+    "doc_id": "106472526",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Conversion of the Compulsorily Convertible Preference Shares (CCPS) and Optionally Convertible Debentures (OCDs) of Sunbeam Lightweighting Solutions Private Limited ( Sunbeam ), the Wholly owned Subsidiary, into Equity Shares of Sunbeam'.",
+    "doc_id": "106472535",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — we wish to inform you that the Company has executed a Share Subscription-cum-Shareholders Agreement ( SSSA ) and a Power Purchase Agreement ( PPA ) for making an equity investment in EG Solar Energix Private Limited ( EGSEPL ) aggregating to Rs. 2,57,12,000 (Rupees Two Crores Fifty-Seven Lakhs Twelve Thousand Only), in one or more tranches, for subscription of minimum 26% of the equity share capit",
+    "doc_id": "106472554",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — Completion of Acquisition of Suprash Developers Private Limited, along with its Wholly Owned Subsidiary, Srikara Technologies Private Limited by DR Axion India Private Limited.",
+    "doc_id": "106473028",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Updates — 'that the Company has made a further equity investment of Rs.9,230/- (ie.,923 equity shares of face value of Rs.10/- each, aggregating to 4.61% of the equity share capital) in Viksha Green Energy Private Limited (VGEPL) for solar power under the Group Captive Scheme as required under the provisions of the Electricity Act, 2003.'.",
+    "doc_id": "106477468",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that, pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015 , and in continuation of our earlier intimation dated 19th December, 2025, we wish to inform you that Sunbeam Lightweighting Solutions Private Limited, ( Sunbeam ) a Wholly Owned Subsidiary of the Company and Shriram Pistons & Rings Limited ( SPRL ) ( Buyer ) have consummated the",
+    "doc_id": "106483999",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106498412",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Craftsman Automation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509392",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 28, 2026.",
+    "doc_id": "106509399",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — ''.Pursuant to Regulation 30 read with Schedule III of the SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company at their meeting held today i.e., Wednesday, the 28th January, 2026, has inter alia, approved the proposal for setting up of the new plant/unit/factory at Ludhiana, Punjab.",
+    "doc_id": "106509417",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534281",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that the Board of Directors ( Board ) of the Company, at its meeting held on Friday, the 13th February, 2026, inter-alia, has considered and approved the initiation of the evaluation process for a potential internal restructuring/consolidation of the aluminium products business.",
+    "doc_id": "106534310",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 11th March, 2026 pursuant to Regulation 30 the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106554897",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106554899",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Principal Commissioner of Income Tax, Coimbatore",
+    "doc_id": "106563049",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — the extension of Long Stop date under the Asset Purchase Agreement entered into between Sunbeam Lightweighting Solutions Limited (\"Sunbeam\"), Wholly Owned Subsidiary, and Shriram Pistons & Rings Limited ( SPRL ) from 31st March, 2026 to 30th June, 2026 and will complete the Proposed Transaction in multiple tranches. Accordingly, Sunbeam and SPRL have entered into an Amendment agreement to the APA ",
+    "doc_id": "106572006",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — Craftsman Automation Limited has informed the Exchange that the Company has made a further equity investment of Rs.39,500/- (ie.,3950 equity shares of face value of Rs.10/- each, aggregating to 2.63% of the equity share capital) in RC Green Powers Private Limited (RCGPPL) for wind power under the Group Captive Scheme as required under the provisions of the Electricity Act, 2003.",
+    "doc_id": "106572042",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Office of the Deputy Commissioner (DC), Division-West, CGST Faridabad",
+    "doc_id": "106575995",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, and in continuation of our earlier intimations dated 24th May 2025 and 27th March 2026 with respect to equity investment in RC Green Powers Private Limited (RCGPPL) under the Group Captive Scheme, we wish to inform you that the Company has completely exited its investment in RCGPPL.",
+    "doc_id": "106587316",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Craftsman Automation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612470",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106612476",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Craftsman Automation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612536",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Book Closure'.",
+    "doc_id": "106612548",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106612579",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — the appointment of Mr. Arjun Shridhar, General Manager - Technology Development Division, Craftsman Storage Solutions, as Senior Management Personnel of the Company.",
+    "doc_id": "106612609",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Re-appointment of M/s. S.Mahadevan & Co, Practicing Cost Accountants as the Cost Auditors of the Company for the financial year 2026-27.",
+    "doc_id": "106612617",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — Craftsman Automation Limited has informed the Exchange that the 40th Annual General Meeting of the Company will be held on Thursday, the 23rd July, 2026 through Video Conference (VC) or Other Audio-Visual Means (OAVM) without a common venue'.",
+    "doc_id": "106612629",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026.",
+    "doc_id": "106626045",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Fund Raising",
+    "doc_id": "106626048",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that the Extra -Ordinary General Meeting (EGM) of the Company will be held on Saturday, 13th June, 2026 through Video Conference (VC) or Other Audio - Visual Means (OAVM) without a common venue",
+    "doc_id": "106626056",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — the Submission of Audited Consolidated Financial Statements for the Financial Year ended 31st March, 2026",
+    "doc_id": "106662957",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106663515",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — the Outcome of the FRC Committee meeting held on 15th June, 2026.",
+    "doc_id": "106663520",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106667235",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — the outcome of the FRC meeting held on 18th June, 2026",
+    "doc_id": "106667239",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106667356",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — the outcome of the fund raising committee meeting.",
+    "doc_id": "106667358",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Disclosures under Regulation 7(2) of the Securities and Exchange Board of India(Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106673779",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106673789",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26.",
+    "doc_id": "106678594",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106679048",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that in continuation of our earlier intimations dated 19th December, 2025, 31st December, 2025 and 27th March, 2026, we wish to inform you that Sunbeam Lightweighting Solutions Limited (formerly Sunbeam Lightweighting Solutions Private Limited) ( Sunbeam ), a Wholly Owned Subsidiary of the Company, and SPR Auto Technologies Limited (formerly S",
+    "doc_id": "106681854",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — dispatch of letter to the shareholder whose email addresses are not registered with the company/RTA/Depository participant, providing the weblink including the exact path where the Annual Report of the company for the Financial Year 2025-26 is available.",
+    "doc_id": "106683568",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that the Company has entered into a Shareholders Agreement, Securities Subscription Agreement and a Power Purchase Agreement with Solarcraft Power India 24 Private Limited ( Solarcraft ) for making an investment aggregating to Rs.3,36,00,000 (Rupees Three Crores and Thirty Six Lakhs only), in one or more tranches, towards subscription of Equit",
+    "doc_id": "106690778",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI (LODR) Regulations, 2015) Investment in Sterling MH Wind Private Limited'.",
+    "doc_id": "106712389",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Craftsman Automation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715032",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106715041",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the appointment of Mr. Santosh Kumar Singh, Senior Vice President - Operations, as SeniorManagement Personnel of the Company.",
+    "doc_id": "106715054",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that the Board of Directors at their meeting held today, i.e., Wednesday, the 29th July, 2026, has, inter alia, approved the setting up a new plant/unit/factory of the Company at Hosur, Tamil Nadu.",
+    "doc_id": "106715069",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI LODR Regulations\"), we wish to inform you that the Board of Directors of the Company, by way of Circular Resolution dated 21st August, 2026, has approved the proposal for incorporation of Craftsman Fronberg Precision GmbH in Germany by Craftsman Germany GmbH, a wh",
+    "doc_id": "106752812",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI (LODR) Regulations\") and with reference to our earlier intimation dated 21st August, 2026 regarding approval for incorporation of Craftsman Fronberg Precision GmbH, Germany, we wish to inform you that Craftsman Fronberg Precision ",
+    "doc_id": "106760507",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Office of the Assistant Commissioner of Goods & Service Tax and Central Excise, Division-III, Jamshedpur",
+    "doc_id": "106808339",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Craftsman Automation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831863",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and in continuation of our earlier intimations relating to the Company s manufacturing facility at Kothavadi, Coimbatore, we wish to inform you that Phase II of the Kothavadi Plant was virtually inaugurated today by the Hon ble Chief Minister of Tamil Nadu.",
+    "doc_id": "106870306",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( Listing Regulations ), we wish to inform you that the Board of the Company at its meeting held on 28th November, 2026, inter alia, have approved the enclosed agenda items.",
+    "doc_id": "106873535",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Craftsman Automation Limited Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( Listing Regulations ), we wish to inform you that the Board of the Company at its meeting held on 28th November, 2026, inter alia, have approved to make further investment in Craftsman Germany GmbH, WOS of the Company",
+    "doc_id": "106873537",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Craftsman Automation Limited Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( Listing Regulations ), we wish to inform you that the Board of the Company at its meeting held on 28th November, 2026, inter alia, have approved inter alia have (i) authorised the Company to enter into a SPA for acqui",
+    "doc_id": "106873541",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Craftsman Automation Limited has informed the Exchange that Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 and in continuation of our earlier intimations relating to the Company s manufacturing facility at Kothavadi, Coimbatore, we wish to inform you that commercial operations under ",
+    "doc_id": "106877317",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Craftsman Automation Commences Commercial Operations of Phase II at its Kothavadi Manufacturing Facility\".",
+    "doc_id": "106877320",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015 and in continuation of ourintimation dated 19th December, 2025, regarding the execution of the Share Subscription-cum-Shareholders Agreement and Power Purchase Agreement in connection with the proposed equity investment in EG Solar Energi",
+    "doc_id": "106887627",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Craftsman Automation is a diversified engineering company with three segments. Powertrain machines cast-iron engine and gearbox parts such as cylinder blocks, heads and camshafts for commercial vehicles, tractors, off-highway vehicles, SUVs and gensets. Aluminium Products makes aluminium die-castings, machined parts and alloy wheels, mostly for passenger vehicles and two-wheelers, through the parent company and its subsidiaries DR Axion and Sunbeam. Industrial & Engineering makes storage and racking systems, material handling equipment and contract-manufactured sub-assemblies. In H1 FY27, consolidated revenue was ₹5,377 crore: Aluminium Products ₹3,299 crore (61%), Powertrain ₹1,369 crore (26%) and Industrial & Engineering ₹709 crore (13%). Management says about 80% of revenue is automotive-related.",
+  "new": [
+   {
+    "name": "Large stationary-engine parts for data-centre gensets (Kothavadi foundry plus Arasur machining)",
+    "kind": "business_line",
+    "what": "The company is building a business casting and machining engine blocks and related parts for large stationary engines, mainly power generators for data centres. It owns a cast-iron foundry at Kothavadi, where Phase II for this business started commercial operations on 3 December 2026, and does the machining at Arasur. Orders worth about $100 million of annual revenue are booked with four to five large global engine makers. Pilot machining lots are already being supplied to two customers. Management says this is a market that only around eight or nine companies in the world serve, that it is very hard for a new supplier to enter, and that customers are short of capacity.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Planned in FY20. Machine-shop investment began in FY21 and foundry investment from FY23, with the major investment in 2024. Phase II commercial operations began on 3 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 950,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About $100 million of annual revenue at peak. The FY30 run rate is to be reached by Q3 or Q4 of FY30, with 30% by FY28 and 50% by FY29. A second phase beyond $100 million is under discussion.",
+     "market": "Large-engine gensets for data centres and AI, where about eight or nine companies worldwide make the engines and four hold about 70% share. Each generator costs $1 million to $1.5 million, while the company's part is worth about $20,000 to $30,000."
+    },
+    "numbers_note": "$100 million is converted at ₹95 per US$, the rate management cited in the May 2026 call (T3), giving about ₹950 crore. Timing has wobbled between calls. In T2 (July 2026), revenue was to be 'decent' from FY28. In T1 (October 2026), the opening remarks say revenues start from FY29 and peak in FY30. In the same call, management also repeated 30% by FY28 and 50% by FY29.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A run rate of $100 million (about ₹950 crore) in FY30 equals about 10% of today's trailing sales of ₹9,660 crore. Against sales that grow at the company's stated 15% CAGR, it would be roughly 6 to 7%. Any second phase would add to this.",
+    "earnings_effect": "Development costs are already being expensed through Powertrain results. Management says EBIT margins on this business may look depressed until capacity utilisation builds. It expects return ratios similar to the existing Powertrain business within a couple of years. A second phase would need little capital because the foundry and machine-shop infrastructure is already in place.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenues will start from FY'29 and go into FY'30 where we will peak at around $100 million and the next level of peak we are expecting in the enquiries and order push is quite strong."
+     },
+     {
+      "doc": "T2",
+      "quote": "With the first 4 customers itself, we have filled in the first USD 100 million sort of revenue target, which we had set up for FY '29-'30."
+     },
+     {
+      "doc": "F061",
+      "quote": "commercial operations under Phase II of the Kothavadi Plant have commenced with effect from 3rd December, 2026."
+     }
+    ],
+    "watch": "Casting validation for these parts takes about a year or more, the revenue timing has already shifted between calls, and the business depends on continued data-centre genset demand."
+   },
+   {
+    "name": "Alloy wheels (Bhiwadi and Shoolagiri/Hosur plants)",
+    "kind": "product",
+    "what": "The company has entered aluminium alloy wheels with plants at Bhiwadi and Shoolagiri/Hosur, with a combined installed capacity of 5.8 million wheels. Revenue was about ₹280 crore in FY26, and the March 2026 exit rate was about 3 million wheels a year. Management expects to reach or cross 4 million wheels in FY27, and utilisation was about 70% in recent months. A phase-2 expansion has been put on hold to watch aluminium pass-through and import competition.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Bhiwadi phase 1 ran for all of FY26. Commercial sales at Hosur/Shoolagiri started in November 2025.",
+    "numbers": {
+     "revenue_cr": 280,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 3.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Touching or crossing 4 million wheels in FY27. Capacity is 5.8 million wheels.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹280 crore against FY26 consolidated revenue of ₹8,069 crore. The ₹280 crore figure is management's approximate recollection on the call.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of about ₹280 crore was 3.5% of sales. Moving from about 3 million to 4 million or more wheels within existing capacity would keep it in the 2 to 5% range, because the phase-2 expansion is on hold.",
+    "earnings_effect": "Margins are below the company average. Management described them as single-digit at Hosur during ramp-up and high single-digit or possibly double-digit at Bhiwadi. It expected high single-digit or double-digit margins once the plants reach optimal utilisation, around Q3 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Around INR280 crores is the revenue in the last financial year for the alloy wheel."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this year, hopefully we'll be touching or crossing 4 million wheels on the current year, that is at the combined plant of Bhiwadi as well as Shoolagiri."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, we are at around 70% sort of current utilization level in the past couple of months, I would say."
+     }
+    ],
+    "watch": "Margins depend on aluminium price pass-through, and management itself flags the risk of renewed import competition."
+   },
+   {
+    "name": "Sunbeam Lightweighting acquisition and turnaround",
+    "kind": "acquisition",
+    "what": "Sunbeam is an acquired aluminium die-casting company with five plants, oriented more to two-wheelers. It is being restructured. The company is exiting loss-making legacy customers and products, sold its piston business to SPR Auto Technologies (completed June 2026) and moved its Gurgaon operations to Bhiwadi. The Gurgaon land is up for sale. Sunbeam, DR Axion and two land-owning companies are being merged into one aluminium subsidiary under a scheme of arrangement.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired during the 2021 to 2024 period listed in the company's timeline. Restructuring began after the union settlement on 31 May 2025.",
+    "numbers": {
+     "revenue_cr": 330,
+     "revenue_period": "quarterly run rate around Q2 FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Q4 FY27 exit at a mid-teens EBITDA margin. Top line may fall 10 to 20%.",
+     "market": null
+    },
+    "numbers_note": "The ₹330 crore quarterly run rate was stated by an analyst on the November 2025 call and was not contradicted. The company gives no FY27 Sunbeam revenue figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A run rate of about ₹330 crore a quarter (about ₹1,320 crore a year) is roughly 14% of trailing sales of ₹9,660 crore. Even after the stated 10 to 20% revenue reduction, it would stay above 10%.",
+    "earnings_effect": "EBITDA margin was about 6% in Q2 FY26 and about 7% for FY26. Management targets mid-teens by Q4 FY27 as negative-margin legacy business is exited. This would raise group margins even if revenue falls.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, exit rate, I'm very confident about Q4 mid-teens sort of an EBITDA margin for Sunbeam."
+     },
+     {
+      "doc": "T2",
+      "quote": "And revenue, there may be a 10%, 20% sort of reduction in the top line, but there will be an increase in the gross margin or value addition."
+     },
+     {
+      "doc": "T5",
+      "quote": "It is around 6%. This is for 2Q."
+     }
+    ],
+    "watch": "The turnaround has repeatedly been delayed by customers asking for handholding, so the mid-teens margin target is not yet shown in results."
+   },
+   {
+    "name": "DR Axion second plant at Sriperumbudur (Chennai) and move into aluminium cylinder blocks",
+    "kind": "capacity",
+    "what": "DR Axion, a subsidiary making critical aluminium castings for four-wheelers, was full at its existing plant. It bought about 50 acres near Sriperumbudur by acquiring Suprash Developers and Srikara Technologies for around ₹150 crore, and is building a second plant there. Plant-2 has started trial production. The new orders, including aluminium cylinder blocks and business from new Indian OEMs, start production in FY29 and FY30.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plant announced 29 October 2025. Land companies acquired 20 December 2025. Trial production reported in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 430,
+     "target": "Start of production for new orders in FY29 and FY30.",
+     "market": null
+    },
+    "numbers_note": "The ₹430 crore approved capex may spill into FY28. It is in addition to about ₹150 crore paid for the land.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or order value for the new plant, only the capex and the FY29/FY30 start of production.",
+    "earnings_effect": "Management expects a two-quarter hit to DR Axion's margins (about 20% EBITDA) from pre-operative costs and low utilisation, with margins normalising and then expanding over three to four years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The DR Axion Plant-2 has started at least trial production I would say and the order book is also strong there."
+     },
+     {
+      "doc": "T2",
+      "quote": "The approved plan is around INR 430 crores capex for DR."
+     },
+     {
+      "doc": "T5",
+      "quote": "within the aluminum segment we are moving into now more into cylinder blocks."
+     }
+    ],
+    "watch": "Most of the new orders only reach production in FY29 and FY30, so the plant will weigh on returns before it earns."
+   },
+   {
+    "name": "Hosur Unit 3 high-pressure die-casting plant",
+    "kind": "capacity",
+    "what": "In July 2026 the board approved a new greenfield plant at Hosur for high-pressure aluminium die-casting of automotive parts. The existing aluminium plants have run out of space and capacity, at above 80% utilisation. Capacity will be added in phases over four to six quarters as customer orders arrive.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 29 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex or revenue figure is given for this plant. Standalone capex runs at more than ₹1,000 crore a year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or order figure for Unit 3.",
+    "earnings_effect": "Management says new aluminium plants carry pre-operative costs and depress segment margins until they are filled.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So now the Hosur facility is not for alloy wheel. It is for the additional highpressure die casting and to start with high-pressure die casting only on parts which are for the automotive industry."
+     },
+     {
+      "doc": "F052",
+      "quote": "approved the proposal for setting up a new manufacturing facility at SF. No. 11 & 28, Komaranapalli Village, Denkanikottai Taluk, Krishnagiri District"
+     }
+    ],
+    "watch": "The plant is being built ahead of firm orders ('we will fill in with the customer orders as and when they come')."
+   },
+   {
+    "name": "German large-engine foundry (Craftsman Fronberg Guss) and new machine shop (Craftsman Fronberg Precision)",
+    "kind": "geography",
+    "what": "The company owns a foundry in Germany that supplies large-engine castings, mostly for power generation and data-centre engines. It also serves as the place where parts are proven before tooling moves to India. In August 2026 it incorporated Craftsman Fronberg Precision GmbH to set up a small machine shop to machine the foundry's castings in-house.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Foundry acquired during 2021 to 2024. Craftsman Fronberg Precision was incorporated on 27 August 2026.",
+    "numbers": {
+     "revenue_cr": 158,
+     "revenue_period": "H1 FY26",
+     "share_of_sales_pct": 4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹158 crore H1 FY26 revenue is from T5. The 4% share is management's figure in T1. The machine-shop capex is stated as 'maybe 20, 30 crores', so ₹30 crore is the upper end.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management puts the German business at about 4% of revenue and rules out big foreign investment, with only ₹20 to 30 crore planned for the machine shop.",
+    "earnings_effect": "Profitable. H1 FY26 EBITDA was about ₹14.87 crore on ₹158 crore of revenue, and costs are indexed to customers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "4% of our revenue is coming from our subsidiary and if you look at the gross net block of the investment also, it may be hardly 2%-3%."
+     },
+     {
+      "doc": "T5",
+      "quote": "The H1 revenue is around INR 158 crores and we had an EBITDA of around INR 14.87 crores, EBIT of around INR 11.4 crores."
+     },
+     {
+      "doc": "F054",
+      "quote": "Craftsman Fronberg Precision GmbH has been incorporated in Germany on 27th August, 2026 as a Wholly Owned Subsidiary of Craftsman Germany GmbH"
+     }
+    ],
+    "watch": "This is a small business, and its value lies mainly in supporting the India large-engine programme rather than adding sales itself."
+   },
+   {
+    "name": "Aluminium structural and EV parts",
+    "kind": "product",
+    "what": "The company says it previously avoided EV parts because designs kept changing. Now that EV platforms are maturing, it will extend its high-pressure, low-pressure, gravity and sand-casting work to EV and structural lightweighting parts. Today its EV content is negligible and limited to alloy wheels on two-wheelers.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated in the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says aluminium content per vehicle in India is about one-third of developed markets, on both ICE vehicles and EVs."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given. EV content is described as negligible today.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, we were very reluctant to take EV parts even a few quarters back, because the EV is going through an evolution."
+     },
+     {
+      "doc": "T1",
+      "quote": "Which product are we offering for the two-wheeler, for the EV? It is negligible, I would say."
+     }
+    ],
+    "watch": "No EV order is disclosed, so this remains intent."
+   },
+   {
+    "name": "Acquisition of EATA Private Limited",
+    "kind": "acquisition",
+    "what": "On 28 November 2026 the board approved, and the company signed, an agreement to buy 100% of EATA Private Limited. The company will also provide loans to repay the sellers' loans and to fund EATA's further growth. The filing excerpt does not say what EATA does or the price.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "SPA executed on 28 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The newness label is a placeholder only. EATA's business, size and consideration are not in the documents provided, so it is not known whether it is new to the company.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no size for EATA.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F059",
+      "quote": "After the conclusion of the meeting of the Board, the SPA dated 28th November, 2026 has been executed with EATA and the Sellers."
+     }
+    ],
+    "watch": "This came weeks after management said it was averse to foreign acquisitions, and its purpose and size are undisclosed in these documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-30",
+    "what": "Orders for large stationary-engine castings and machining (data-centre gensets) from four of six large customers, filling the first $100 million revenue target. A fifth customer's order was also received or about to be received.",
+    "customer": "Large global stationary-engine makers (not named)",
+    "value_cr": 950,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "With the first 4 customers itself, we have filled in the first USD 100 million sort of revenue target, which we had set up for FY '29-'30."
+   },
+   {
+    "date": "2025-11-10",
+    "what": "Alloy wheel customer orders above 6 million wheels, against planned capacity of 7 million.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "With that we are having order of the customers above 6 million and we are putting capacity of 7 million because of the seasonality of the business."
+   },
+   {
+    "date": "2026-05-08",
+    "what": "New orders for DR Axion from existing four-wheeler customers and new Indian OEMs, leading to a second plant.",
+    "customer": "Existing passenger-vehicle customers and Indian OEMs",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have received more orders with the same customer base and also more Indian OEMs also have given orders to us recently."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Orders from multinational OEMs that will export engine and gearbox aggregates from India.",
+    "customer": "Multinational OEMs (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have got orders from multinational companies who are going to do aggregate exports from India."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-20",
+    "kind": "acquisition",
+    "with": "Suprash Developers Private Limited and Srikara Technologies Private Limited",
+    "what": "DR Axion bought 100% of two companies owning about 52.83 acres near Sriperumbudur.",
+    "opens": "Land for DR Axion's second aluminium plant in the Chennai region.",
+    "value_cr": 150,
+    "doc": "F004",
+    "quote": "These SPVs collectively own 52.83 acres of land at Araneri Village, Sriperumbudur Taluk, Kancheepuram District"
+   },
+   {
+    "date": "2026-11-28",
+    "kind": "acquisition",
+    "with": "EATA Private Limited (sellers Batuk Popatlal Shah and Joy Joseph Malamel)",
+    "what": "SPA to acquire 100% of EATA, with loans to settle the sellers' loans and fund growth.",
+    "opens": "Not stated in the documents.",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "After the conclusion of the meeting of the Board, the SPA dated 28th November, 2026 has been executed with EATA and the Sellers."
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "partnership",
+    "with": "Solarcraft Power India 24 Private Limited",
+    "what": "Equity and convertible debenture investment with a power purchase agreement.",
+    "opens": "Captive solar power supply to cut energy cost.",
+    "value_cr": 3.36,
+    "doc": "F047",
+    "quote": "for procurement of solar power under the captive consumption provisions of the Electricity Act, 2003."
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "partnership",
+    "with": "Sterling MH Wind Private Limited",
+    "what": "26.66% equity stake with a power supply agreement.",
+    "opens": "Group-captive wind power for the company's Maharashtra plants, including Pune.",
+    "value_cr": 1.07,
+    "doc": "F048",
+    "quote": "the Company shall subscribe to 2,14,500 equity shares of Sterling MH for an aggregate consideration of Rs.1,07,25,000/-"
+   },
+   {
+    "date": "2025-12-12",
+    "kind": "partnership",
+    "with": "Viksha Green Energy Private Limited",
+    "what": "Equity investment (10.39% stake after a further investment) under the group-captive scheme.",
+    "opens": "Captive solar power.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "the Company has made an equity investment in Viksha Green Energy Private Limited for solar power under the Group Captive Scheme"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "partnership",
+    "with": "EG Solar Energix Private Limited",
+    "what": "The planned ₹2.57 crore investment and power purchase agreement were terminated by mutual consent.",
+    "opens": "Nothing; the investment will not be made.",
+    "value_cr": 2.57,
+    "doc": "F063",
+    "quote": "the aforesaid agreements have been terminated by mutual consent of the parties."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI and data-centre build-out is driving demand for large backup and prime-power generators, and engine makers are short of supplier capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Today AI I think is here to stay and the backup power generators or the mainstream generators required for that will continue to grow over the next 5-7 years."
+   },
+   {
+    "condition": "Aluminium prices spiked amid a raw-material shortage and the Middle East crisis, then fell sharply. This left the company with high-cost inventory and cut Aluminium segment EBIT margin to about 6.5% in Q2 FY27 while price compensation is negotiated.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We had increased our inventory because of the shortage of raw material and also the prices which were increasing dropped suddenly so we had an impact of that."
+   },
+   {
+    "condition": "Labour, energy and consumable costs are rising sharply. Management is seeking price resets of 6 to 20% on value addition for legacy products, but says manpower inflation is hard to pass on.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "What is worrying us the inflationary manpower cost, which is very difficult to pass on to customer."
+   },
+   {
+    "condition": "A global shortage of capital goods and rising capex costs make new capacity hard to build. This favours suppliers like the company that invested early.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is a huge bottleneck for supply of capital goods across the world so we are in a strong position to win more orders and also we are winning more orders as we speak."
+   },
+   {
+    "condition": "OEMs are shifting aluminium casting and machining from in-house to suppliers, and India is becoming an export hub for powertrain aggregates.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The trend in the future will increase for outsourcing."
+   }
+  ],
+  "summary": "The most genuinely new thing at Craftsman is its entry into castings and machining for large data-centre generator engines. About $100 million (roughly ₹950 crore at ₹95/$) of annual revenue is already booked with four to five global engine makers, and the Kothavadi Phase II foundry started commercial operations on 3 December 2026. That is about 10% of today's trailing sales of ₹9,660 crore, or around 6 to 7% of sales in FY30 if the company grows at its stated 15%. Revenue is guided at 30% of the target by FY28 and 50% by FY29, though the T1 opening remarks say revenues 'start from FY'29', so timing has softened. Alongside it are adjacent growth engines that are already in the numbers. Alloy wheels brought in about ₹280 crore in FY26 and are heading to 4 million or more wheels. Sunbeam, run at roughly ₹330 crore a quarter, is in a turnaround from about 6% to a targeted mid-teens EBITDA margin. DR Axion's new Chennai plant (₹430 crore capex, production from FY29/FY30) and a new Hosur die-casting plant add aluminium capacity. Near-term earnings are being held down by aluminium price swings, start-up costs at new plants and labour inflation, which management calls temporary pending price resets with OEMs. What is unproven is whether the large-engine parts pass validation on time, whether customers grant the aluminium and legacy-price compensation, and what the newly signed EATA acquisition, whose business and price these documents do not disclose, brings.",
+  "nothing_new_because": null
+ }
+}

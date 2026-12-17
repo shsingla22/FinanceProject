@@ -1,0 +1,615 @@
+{
+ "symbol": "PRSMJOHNSN",
+ "stamp": "7eaa421097a65cc6116b8beddeb0592e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:09",
+ "usage": {
+  "input": 96049,
+  "output": 10501,
+  "seconds": 83
+ },
+ "cost_usd": 0.594216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7566.0,
+   "sales_prev_ttm_cr": 7298.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1868.0,
+   "sales_growth_latest_quarter": 0.0810185185185186,
+   "opm_pct": 10.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 773
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company - Update on ongoing litigation",
+    "doc_id": "106450006",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106457255",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471146",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — Changes in Senior Management Personnel of the Company",
+    "doc_id": "106484380",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106507164",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106514007",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Prism Johnson Limited has submitted to the Exchange, the Unaudited Financial Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106523350",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates -Investor Presentation dated February 6, 2026 on the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106523378",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106533977",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Prism Chakachak Gypsum Plaster.",
+    "doc_id": "106546406",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 02, 2026 about divestment of its stake in Raheja QBE General Insurance Company Limited, a material subsidiary of the Company.",
+    "doc_id": "106547748",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Management — appointment of Mr. Sanjaykumar Shivajee Roy as an Additional Director and Whole-time Director, designated as an Executive Director & CEO (RMC) of the Company.",
+    "doc_id": "106547750",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Update - Key Managerial Personnel authorised to determine the materiality of any information or transaction or event and disclosure thereof to stock exchanges.",
+    "doc_id": "106547751",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed - Imposition of Penalty under the Central Excise Act, 1944 read with Cenvat Credit Rules, 2004.",
+    "doc_id": "106548558",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed-The Company has informed about receipt of assessment order under Section 143 (3) of Income Tax Act, 1961",
+    "doc_id": "106574722",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates - Sale of Stake in wholly owned subsidiary companies",
+    "doc_id": "106574913",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Appointment — appointment of Mr Sanjaykumar Shivajee Roy as Executive Director of the company w.e.f. March 02, 2026.",
+    "doc_id": "106594617",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed -The Company informed about the conclusion of Arbitration proceeding between the Company and M/s Doosan Power Systems India Pvt Ltd in a commercial dispute.",
+    "doc_id": "106599366",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management-Changed in Senior Management Personnel of the Company",
+    "doc_id": "106606295",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Prism Johnson Limited has submitted to the Exchange, the Audited Standalone and Consolidated Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106622302",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026 - Proposed Fund Raising.",
+    "doc_id": "106622316",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates - Investor Presentation dated May 14, 2026 on the Audited Standalone and Consolidated Financial Results of the Company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106622345",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106668976",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates-Update on sale by the Company of its shareholding in Raheja QBE General Insurance Company Limited, a material unlisted subsidiary of the Company, to QBE Holdings (AAP) Pty Limited",
+    "doc_id": "106684009",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106700020",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed - Invocation of Bank Guarantee by Maharashtra State Pollution Control Board.",
+    "doc_id": "106702577",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Purchase of equity shares of Subsidiary Company.",
+    "doc_id": "106720148",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Prism Johnson Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730603",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Investor Presentation on the Unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106730636",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts for supply of coal by subsidiaries of Coal India Limited.",
+    "doc_id": "106748656",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company - Update on ongoing litigation.",
+    "doc_id": "106773895",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company - Update on ongoing litigation",
+    "doc_id": "106773902",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — Investment in KUS Renewable Private Limited, a Special Purpose Vehicle, for setting up 49.5 MW Captive Wind Power Plant for supply of Wind Power to the Cement Plant of the Company located at Satna, Madhya Pradesh.",
+    "doc_id": "106792754",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106803431",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Prism Johnson Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106849843",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106849874",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Investor Presentation on the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106849903",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Prism Johnson is a building-materials company with three businesses. Prism Cement makes cement and clinker at Satna, Madhya Pradesh, and sells mainly in Uttar Pradesh, Madhya Pradesh and Bihar. H & R Johnson makes tiles, bathware and industrial ceramic products. Prism RMC supplies ready-mix concrete and construction chemicals. For 2025-26, consolidated revenue excluding the insurance subsidiary RQBE was ₹7,404 crore, split Cement 46%, H & R Johnson 33% and RMC 21%. Sales for the four quarters to September 2026 were ₹7,566 crore, up 3.7% on the prior four quarters. The latest quarter's sales were ₹1,868 crore, up 8.1%, at a 10% operating margin.",
+  "new": [
+   {
+    "name": "Prism Chakachak gypsum plaster",
+    "kind": "product",
+    "what": "In February 2026 the cement division launched a gypsum plaster for wall and ceiling finishing, as part of a premix walling range. It is sold through the existing cement dealer network in Central India. It is a step from cement into finishing materials. No sales, capacity or target is disclosed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Media release dated 27 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, investment or target for the product, so it cannot be sized against ₹7,566 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "introduces ‘Prism Chakachak’ Gypsum Plaster under its cement division, Prism Cement."
+     }
+    ],
+    "watch": "Nothing shows whether the product has sold in meaningful volume since launch."
+   },
+   {
+    "name": "Captive 49.5 MW wind power for the Satna cement plant",
+    "kind": "capacity",
+    "what": "In September 2026 the board approved up to ₹40 crore of equity or preference capital in KUS Renewable. KUS is a special purpose vehicle of a CESC subsidiary that will build a 49.5 MW captive wind project. The project would supply dedicated power to the Satna cement plant. Today 32.7% of the cement plant's power comes from 59.5 MW of solar and waste-heat capacity across the group, so this would add a large new source of power.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹40 crore is the maximum equity investment approved. The power purchase agreement terms are not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The project supplies the company's own plant and produces no outside sales. Any effect would come through power cost, which the documents do not quantify.",
+    "earnings_effect": "The company says it will increase renewable energy use and improve energy efficiency. No cost saving is quantified.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "KUS will set up a 49.5 MW Captive Wind Power Project to supply dedicated renewable power to the cement plant of the Company located at Satna, Madhya Pradesh"
+     }
+    ],
+    "watch": "The power purchase agreement is still 'proposed', and the build timeline and tariff are not disclosed."
+   },
+   {
+    "name": "Premium cement mix (Champion Plus, Duratech, All Weather)",
+    "kind": "product",
+    "what": "Premium cement brands rose to 54% of cement volume in 2025-26 from 42% a year earlier and 34% in 2023-24. Champion All Weather was launched in the 2020s. Over the same period cement EBITDA per tonne rose from ₹351 to ₹543, although the company attributes that rise mainly to cost management and efficiency.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Champion All Weather launched in the 2020s; the premium share rose from 34% in FY24",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "54% is a share of cement sales volume, not revenue. Premium revenue is not disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Cement is 46% of revenue and premium products are 54% of cement volume. That implies roughly a quarter of group sales already, measured by volume.",
+    "earnings_effect": "The documents do not quantify the premium margin. They state that cement EBITDA rose 72.1% to ₹402 crore, mainly on cost management and efficiencies.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The share of premium products comprising ‘Champion Plus’, ‘Champion Duratech’ and ‘Champion All Weather’ increased to 54% of total cement sales volume in 2025-26 as against 42% in the previous year."
+     }
+    ],
+    "watch": "This is a mix shift within an existing business, and its pricing premium is not disclosed."
+   },
+   {
+    "name": "Value-added ready-mix concrete products",
+    "kind": "product",
+    "what": "Specialised concrete products rose to 29% of Commercial Concrete volume in 2025-26 from 19%. Commercial Concrete is 92% of RMC revenue. The company links the shift to better prices and profit. RMC EBITDA rose 37.2% to ₹113 crore and the margin rose to 7.3% from 5.8%.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Rose during 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "RMC industry 266 mn m³ in FY26, estimated to reach 371 mn m³ by FY31 (Mordor Intelligence, as cited)"
+    },
+    "numbers_note": "29% is a share of volume. Value-added revenue is not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "RMC revenue is ₹1,551 crore, or 21% of sales. Commercial Concrete is 92% of that, and value-added products are 29% of its volume. That works out to roughly 5–6% of group sales by volume.",
+    "earnings_effect": "The company states the shift gave a richer mix, improved realisations and higher profitability.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The share of specialised products in Commercial Concrete volumes increased from 19% in 2024-25 to 29% in 2025-26, resulting in a richer product mix, improved realisations, and higher profitability."
+     }
+    ],
+    "watch": "RMC margins are still thin at 7.3%, and the gain could fade if input costs rise."
+   },
+   {
+    "name": "Bathware (Johnson Bath Division)",
+    "kind": "business_line",
+    "what": "The sanitaryware, faucets and kitchen-sink business reported ₹339 crore of revenue in 2025-26, up 11%. It was ₹276 crore in FY24. It is growing faster than the tiles business and uses both the tiles dealer network and its own bathware channels. The business dates from the 2010s.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Johnson International bathware range launched in the 2010s",
+    "numbers": {
+     "revenue_cr": 339,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 4.6,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share of sales is calculated as ₹339 crore ÷ ₹7,404 crore of FY26 consolidated revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Bathware is ₹339 crore against ₹7,566 crore of trailing sales, about 4.5%. At its stated 11% growth it would stay around 5% of sales in three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Bathware business (Johnson Bath Division) reported revenue of ₹339 Crores in 2025-26, up by 11% year-on-year."
+     }
+    ],
+    "watch": "No margin or target is disclosed for bathware."
+   },
+   {
+    "name": "ACORN AI concrete mix platform (Indo-Sweden programme)",
+    "kind": "technology",
+    "what": "Prism RMC was selected as an industry partner in the Indo-Sweden Industrial Decarbonisation Programme. It is developing ACORN, an AI platform to optimise concrete mix designs and cut embodied carbon, with Ecometrix AB and Datta Meghe College of Engineering.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "During 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "ACORN is an internal tool with no stated revenue or cost figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Prism RMC was selected as an industry partner under the Indo-Sweden Industrial Decarbonisation Programme"
+     }
+    ],
+    "watch": "This is a research project, and its commercial effect is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-18",
+    "what": "Won coal linkages for 1,28,000 tonnes a year in an auction. This is a supply contract to the company, not a sales order. Total linkage rises to 2,79,400 tonnes a year, about half of the cement division's fuel need.",
+    "customer": "Eastern Coalfields Ltd and South Eastern Coalfields Ltd (suppliers, subsidiaries of Coal India)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "Following a successful bid for an additional 1,28,000 TPA, the Company’s total coal linkage has expanded to 2,79,400 TPA, covering approximately half of Cement Division’s annual fuel requirement."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "The Mega Projects order book stood at approximately 1.4 mn cubic metres at the end of the year."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-25",
+    "kind": "partnership",
+    "with": "KUS Renewable Private Limited (SPV of Purvah Green Power, a CESC subsidiary)",
+    "what": "Equity investment in a captive wind power SPV, plus a proposed power purchase agreement",
+    "opens": "Dedicated wind power for the Satna cement plant",
+    "value_cr": 40,
+    "doc": "F033",
+    "quote": "has approved an investment not exceeding ₹ 40 Crores in the Equity and/or Redeemable Preference Shares capital of KUS Renewable Private Limited (“KUS”)."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Sentini Buildtech LLP (seller of shares in subsidiary Samini Ceramics)",
+    "what": "Bought 52,78,500 shares, raising the holding in tiles subsidiary Samini from 90% to 98.5%",
+    "opens": "Near-full ownership of an existing tiles subsidiary; nothing new",
+    "value_cr": 15.31,
+    "doc": "F027",
+    "quote": "the Company has purchased today 52,78,500 equity shares of ₹ 10 each of Samini from M/s Sentini Buildtech LLP, an existing shareholder of Samini, for a total consideration of ₹ 15,30,76,500"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Ecometrix AB and Datta Meghe College of Engineering (Indo-Sweden Industrial Decarbonisation Programme)",
+    "what": "Joint development of the ACORN AI platform for concrete mix design",
+    "opens": "AI-based low-carbon concrete mix optimisation for RMC",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Prism RMC is collaborating with Ecometrix AB and Datta Meghe College of Engineering to develop ACORN, an AI-powered platform designed to optimise concrete mix designs"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST on cement was cut from 28% to 18% during 2025-26",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Government focus on affordable housing, rural development and infrastructure, along with the reduction in GST on cement from 28% to 18% during 2025-26, is expected to improve affordability and strengthen demand."
+   },
+   {
+    "condition": "Cement demand is projected to grow 7-8% in 2026-27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The growth momentum is expected to continue in 2026-27, with cement volume projected to increase by 7-8%, supported by continued investments in infrastructure, housing and industrial development."
+   },
+   {
+    "condition": "Large cement capacity additions are intensifying competition",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Indian cement industry continues to witness significant capacity additions, with ICRA estimating 42-44 MTPA of new capacity in 2026-27, following 43–45 MTPA in 2025-26, intensifying competition."
+   },
+   {
+    "condition": "Rising global energy volatility is raising costs, and the Middle East crisis disrupted operations at Morbi",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While moderation in fuel costs supported profitability during most of the year, rising global energy volatility towards the end of 2025-26 created emerging cost pressures for the sector."
+   },
+   {
+    "condition": "China cut its ceramic tile export tax rebate to 0%",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "China's withdrawal of ceramic tile export tax rebates from 9% to 0% is expected to improve the relative competitiveness of Indian exports"
+   }
+  ],
+  "summary": "Very little at Prism Johnson is truly new. The year's main changes are portfolio moves: it sold its 51% stake in Raheja QBE General Insurance for ₹324 crore, completed in July 2026, and sold its Mumbai office premises to a related party for ₹165.91 crore. Neither opens a new line of business. The only new product is Prism Chakachak gypsum plaster, launched in February 2026 with no sales disclosed. The largest new capacity is a planned 49.5 MW captive wind plant for Satna, backed by up to ₹40 crore of equity, which may lower power costs but adds no sales. Growth comes mostly from mix improvement in existing businesses. Premium cement rose to 54% of cement volume from 42%, value-added RMC rose to 29% of Commercial Concrete volume from 19%, and bathware grew 11% to ₹339 crore, about 4.5% of sales. These shifts helped EBITDA rise 52% to ₹693 crore, although the company credits cost control as the main driver in cement. No call transcript was provided, and none of these items comes with a revenue target, so their future contribution and the benefit of the wind and coal-linkage steps remain unproven.",
+  "nothing_new_because": null
+ }
+}

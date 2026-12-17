@@ -1,0 +1,946 @@
+{
+ "symbol": "JASH",
+ "stamp": "1349ef4859ae9220834c90eaf497684d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:37",
+ "usage": {
+  "input": 116153,
+  "output": 17325,
+  "seconds": 137
+ },
+ "cost_usd": 0.811112,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 794.0,
+   "sales_prev_ttm_cr": 767.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 193.0,
+   "sales_growth_latest_quarter": 0.22151898734177222,
+   "opm_pct": 13.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 939
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857233",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747884",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651365",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540807",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450628",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845642",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737082",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106434871",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441968",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Jash Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442017",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106464930",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'execution of Share Purchase Agreement for acquisition of M/s. WesTech Process Equipment India Pvt Ltd. '",
+    "doc_id": "106467424",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Intimation about formation of Rodney Hunt Mahr Industries in Saudi Arabia ( fully owned subsidiary of Jash Engineering Ltd., India)'.",
+    "doc_id": "106494383",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Corporate Announcement '.",
+    "doc_id": "106494439",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Amendment to the Share Purchase Agreement for acquisition of M/s. WesTech Process Equipment India Pvt' Ltd.",
+    "doc_id": "106499247",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Amendment to the Share Purchase Agreement for acquisition of M/s. WesTech Process Equipment India Pvt' Ltd.'.",
+    "doc_id": "106499262",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Updates — 'Submission of JASH Engineering Quarterly Newsletter '.",
+    "doc_id": "106503302",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Clarification on business exposure to Jal Jeevan Mission projects'.",
+    "doc_id": "106505986",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Inauguration of new plant in SEZ, Pithampur Dist., Dhar (M.P.) India '.",
+    "doc_id": "106515529",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106516391",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106527773",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Jash Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533759",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Reappointment of Mr. Suresh Patel as an Executive Director of the Company'.",
+    "doc_id": "106533825",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533832",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106540227",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106554729",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Chaneg in the name of subsidiary company '.",
+    "doc_id": "106565130",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'acquisition of 100% stake in Penstocks (UK) Limited, Leicestershire, UK.'.",
+    "doc_id": "106579367",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106587623",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'TV Interview '.",
+    "doc_id": "106592795",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'TV Interview '.",
+    "doc_id": "106595617",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Company has launched its new Corporate Video at the IFAT 2026 exhibition held in Munich, Germany.'.",
+    "doc_id": "106609294",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Submission of Jash Engineering Quarterly Newsletter'.",
+    "doc_id": "106613101",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106620320",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — ' Jash Engineering Limited has informed the Exchange regarding ' TV Interview''.",
+    "doc_id": "106639590",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Jash Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642112",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Appointment of Internal Auditor'.",
+    "doc_id": "106643411",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106659629",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — ''Submission of Jash Engineering Quarterly Newsletter\"",
+    "doc_id": "106685673",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106692308",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106734200",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Jash Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736602",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'updates in respect of board meeting held on 11.8.2026'.",
+    "doc_id": "106737069",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — '' Investor FAQs'.",
+    "doc_id": "106737183",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'financial results for the period ended 30-Jun-2026 in Machine Readable Form / Legible copy'.",
+    "doc_id": "106755098",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106777498",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'AGM Presentation '.",
+    "doc_id": "106791665",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — '''Submission of Jash Engineering Quarterly Newsletter\"'.",
+    "doc_id": "106808517",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106812285",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106812481",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Jash Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844344",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — ''.'Corporate Announcement'.",
+    "doc_id": "106847365",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Corporate Announcement'.",
+    "doc_id": "106853222",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 02, 2026.",
+    "doc_id": "106877263",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — ''. Plant Visit",
+    "doc_id": "106877267",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Acquisition'.",
+    "doc_id": "106878008",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"JASH ENGINEERING TO ACQUIRE CONTROLLING STAKE IN QUEST FLOW CONTROLS, ACCELERATING DIVERSIFICATION INTO DEFENCE, MARINE AND OIL & GAS SECTORS\".",
+    "doc_id": "106878221",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'TV Interview '.",
+    "doc_id": "106881122",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — \"Corporate Announcement\".",
+    "doc_id": "106883515",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jash Engineering designs and makes flow-control and water-treatment equipment: water control gates (its largest product), screens and valves, plus smaller lines such as hydropower and pumping equipment. Its customers are municipal and industrial water and wastewater projects, mostly reached through EPC contractors. On the November 2025 call an analyst put water control gates at about 60% of sales, screens at 15% and valves at 14%, and management said the balance of products is around 8%. For FY26 the company said about 44.5% of business was in India and around 55% outside. Revenue is spread across Jash Engineering standalone (FY27 guidance ₹530 crore), Rodney Hunt in the USA (₹330 crore), Waterfront and Penstocks in the UK (₹60 crore), Mahr in Austria (₹15 crore) and Jash Process Equipment (₹40 crore), against consolidated FY27 guidance of ₹875 crore.",
+  "new": [
+   {
+    "name": "Industrial process equipment via Jash Process Equipment (ex-WesTech India)",
+    "kind": "acquisition",
+    "what": "In January 2026 Jash bought 90% of WesTech Process Equipment India for about ₹29.1 crore and renamed it Jash Process Equipment. The business sells process equipment to industries such as paper and pulp, metals, minerals and alumina, which Jash did not serve before. It lost ₹150-200 crore of orders soon after the acquisition, but in November 2026 it won a ₹63 crore order from Jindal Steel, the largest in its history, which took its order book to nearly ₹100 crore. Jash is moving some of its manufacturing, previously fully outsourced, into its own Indore plants.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Acquisition agreed December 2025, completed January 2026; renamed 23 March 2026",
+    "numbers": {
+     "revenue_cr": 21,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 6.0,
+     "growth_pct": -16,
+     "order_book_cr": 100,
+     "order_value_cr": 63,
+     "capex_cr": 29.1,
+     "target": "FY27 sales outlook of ₹40 crore; 'from next year onwards, we will see a lot of improvement in their performance in terms of revenue'",
+     "market": "Opportunity is INR300-400 crore a year (industrial process equipment, Nov 2025 call); an analyst cited ₹400 crore for industrial process equipment"
+    },
+    "numbers_note": "The share of sales is ₹21 crore against H1 FY27 total income of ₹351 crore. The growth figure compares ₹21 crore with ₹25 crore a year earlier, as management stated. The capex figure is the ₹29.1 crore acquisition price. The order book is stated as 'nearly ₹100 crores'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY27 guidance of ₹40 crore is about 5% of the ₹794 crore trailing sales. The order book has more than doubled to nearly ₹100 crore after the ₹63 crore Jindal Steel order, which points to the upper part of the 5-10% band if it converts.",
+    "earnings_effect": "Loss-making for now: PAT was minus ₹0.3 crore in H1 FY27, and management called it 'slightly negative'. Management says lower profitability came from fully outsourced manufacturing and expects in-house production at Jash to cut costs. It describes the purchase as made at a 'PAT multiple of 7'.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "has secured the largest order in its history, valued at over ₹63 crores, from Jindal Steel Limited, India."
+     },
+     {
+      "doc": "F046",
+      "quote": "With the receipt of this prestigious order, JPEPL's outstanding order book has reached nearly ₹100 crores"
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact we lost close to Rs.150-200 crore worth of orders in last three four months, which was quite shocking and that is why we are having an entire review of everything at Jash Process."
+     }
+    ],
+    "watch": "Integration is still in progress, the unit lost large orders after the acquisition and is still loss-making, and one big order does not yet prove a steady order flow."
+   },
+   {
+    "name": "Quest Flow Controls acquisition – defence, marine and oil & gas valves",
+    "kind": "acquisition",
+    "what": "On 2 December 2026 Jash signed an agreement to buy a 25.63% promoter stake in listed Quest Flow Controls for ₹23.66 crore and to take control of it. It will make a mandatory open offer for up to another 26%, and it proposes a ₹50 crore capital infusion into Quest. Quest makes specialised valves for defence, naval and marine, oil and gas and power, which takes Jash beyond water infrastructure for the first time.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Share purchase agreement executed 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23.66,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹23.66 crore buys the 25.63% promoter stake. The open-offer cost and the proposed ₹50 crore capital infusion come on top. The documents give no revenue or profit figures for Quest.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order book or target for Quest, so its size against Jash's ₹794 crore sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "25.63% (twenty five point six three percent) from its promoter shareholders for INR 23.66 Crore."
+     },
+     {
+      "doc": "F050",
+      "quote": "expanding its presence beyond the water infrastructure sector into high-potential sectors such as Defence, Naval & Marine, Oil & Gas, Power and other process industries."
+     },
+     {
+      "doc": "F050",
+      "quote": "₹50 crore proposed capital infusion into Quest to strengthen its financial position, accelerate manufacturing expansion and unlock future growth opportunities."
+     }
+    ],
+    "watch": "The deal is not yet completed and depends on the open offer. Quest's financials are not disclosed, and Jash's own record shows its acquisitions take one to two years to integrate."
+   },
+   {
+    "name": "Pressure vessels for data-centre cooling",
+    "kind": "customer_class",
+    "what": "Jash adapted the surge/air vessels it makes for water pipelines into pressure vessels for data-centre cooling, supplied to the cooling vendors of data-centre operators. It won a first order for four vessels and later another for nine. In August 2026 management said it had quoted for more than 600 vessels. By November 2026 it called the segment highly competitive, said data centres were not its primary focus, and said it would take such orders only when it has spare capacity.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First order around Q1 FY27 (mid-2026); the market was discovered about four months before the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "every year we will target 20-30 vessels. Looking into the capacities, we will still target to do about 20-25 of such vessels.",
+     "market": "we have quoted for more than 600 pressure vessels"
+    },
+    "numbers_note": "Management said one vessel is worth ₹30-50 lakh (₹0.30-0.50 crore), maybe up to ₹60 lakh (₹0.60 crore). Existing capacity is 75-80 vessels a year alongside the existing product line.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At the stated target of 20-25 vessels a year and ₹0.30-0.60 crore per vessel, sales would be about ₹6-15 crore. That is under 2% of the ₹794 crore trailing sales.",
+    "earnings_effect": "Management said margins would be the same as the existing business because of intense competition. In November 2026 it described the work as close to job work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "data-centre orders are not our primary focus because this segment is highly competitive and largely involves fabricated products."
+     },
+     {
+      "doc": "T1",
+      "quote": "In last quarter, yes, we bagged our first order for four numbers of those vessels, and we continue to bid for that."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, one vessel will be between Rs.30-50 lakh depending upon its size, maybe up to Rs.60 lakh."
+     }
+    ],
+    "watch": "Management has cooled on this segment since August, capacity is limited, and the customer controls the design, so pricing power is weak."
+   },
+   {
+    "name": "UK expansion: Waterfront plus Penstocks (UK) acquisition",
+    "kind": "geography",
+    "what": "After buying Waterfront Fluid Controls in Scotland in 2024, Jash had Waterfront acquire 100% of Penstocks (UK) in April 2026. Penstocks gives it a base in the Midlands, near its main water-utility clients, and brings a proprietary fast-build gate design. Waterfront is expected to merge with Penstocks. The team has grown from 9 to about 26-27 people. Management aims to grow combined revenue to ₹125-135 crore in 3-4 years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Waterfront acquired around May 2024; Penstocks UK agreement 2 April 2026",
+    "numbers": {
+     "revenue_cr": 23,
+     "revenue_period": "H1 FY27 (Waterfront)",
+     "share_of_sales_pct": 6.6,
+     "growth_pct": 8,
+     "order_book_cr": 31,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this company's combined revenue grows to close INR125-135 crore in 3-4 years time; FY27 outlook ₹60 crore; 'maybe three, four years down the line 10-12 million pound'",
+     "market": "there is a potential in UK market for our products which is more than 25-30 million pounds"
+    },
+    "numbers_note": "The share of sales is ₹23 crore against H1 FY27 total income of ₹351 crore. The Penstocks price was given as ₹5-6 crore on the February 2026 call. On the May 2026 call management equated GBP5.5-6 million to INR65-70 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹125-135 crore target in 3-4 years would be about 16% of the ₹794 crore trailing sales, and over 10% even if group sales pass ₹1,000 crore. The FY27 outlook of ₹60 crore is about 7.5%.",
+    "earnings_effect": "Waterfront made losses earlier and turned slightly profitable: £0.1 million PAT in H1 FY27. Management says people costs come first and margins follow, and that the UK should add to group EBITDA margin as it scales.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are putting in the right team in place at both the companies to ensure that this company's combined revenue grows to close INR125-135 crore in 3-4 years time."
+     },
+     {
+      "doc": "F021",
+      "quote": "has entered into a definitive agreement on dated 02.04.2026 for the acquisition of 100% stake in Penstocks (UK) Limited, Leicestershire, UK."
+     }
+    ],
+    "watch": "The UK order book has drifted down from ₹42 crore in June to ₹29 crore in December 2026, and management has already pushed its original four-year target out to five years."
+   },
+   {
+    "name": "Saudi Arabia manufacturing subsidiary (Rodney Hunt Mahr Industries)",
+    "kind": "geography",
+    "what": "Jash formed a wholly owned Saudi subsidiary in January 2026 and received all Saudi approvals by August 2026. It applied for industrial land in Dammam to build a plant that would serve Middle East and North Africa projects, where locally made equipment wins purchase and price preference. The plan was to start with assembly and testing and later move to full manufacturing. In November 2026 management said the plan was parked because of the Gulf war, to be revisited.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Company formed January 2026; approvals received August 2026; plan parked by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 34,
+     "target": "in the first year beginning, we don't expect more than Rs.20-25-30 crores. But slowly we are expecting Rs.100 crore revenue from that company.",
+     "market": null
+    },
+    "numbers_note": "Capex was stated as about $4 million (August 2026 call), converted at 85 per US$ because no rate was given (≈₹34 crore). Earlier calls cited $2-4 million and $3-4 million. Houston and Saudi together are said to add about ₹300 crore of capacity.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "First-year revenue of ₹20-30 crore is about 3-4% of the ₹794 crore trailing sales. The eventual ₹100 crore would be about 10%, but the project is parked, so three years out it is likely still in its early years.",
+    "earnings_effect": "not stated for Saudi specifically. Management said new plants carry high initial costs that taper as production rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have presently kept this plan parked separately for a while and we plan to revisit this decision by maybe next month when there are more clarities."
+     },
+     {
+      "doc": "T4",
+      "quote": "See, in the first year beginning, we don't expect more than Rs.20-25-30 crores. But slowly we are expecting Rs.100 crore revenue from that company."
+     }
+    ],
+    "watch": "Land is not yet allotted and the project is on hold because of the Gulf war, so the earlier July 2027 production date has already slipped."
+   },
+   {
+    "name": "New Houston (US) plant for make-in-America production",
+    "kind": "capacity",
+    "what": "Jash owns land in Houston and plans a manufacturing-only plant for Rodney Hunt. The aim is to meet US local-manufacturing demand and get around labour shortages at the existing Orange, Massachusetts plant. Costs roughly doubled and the first contractor closed, so the project has been delayed repeatedly. In November 2026 management expected to award the contract that month, take about 12 months to commission, and see full contribution from FY28-29.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned since at least 2025; land acquired; contract award expected November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 102,
+     "target": "So, in FY27-28, the plant may not contribute much, but from FY28-29 onwards, it should contribute fully.",
+     "market": "Rodney Hunt target of USD75 million in five years (May 2026 call)"
+    },
+    "numbers_note": "Capex was stated as 'around $12 million for America' on the August 2026 call, converted at 85 per US$ because no rate was given (≈₹102 crore). This may include Orange upgrades. Management said Houston and Saudi together lift capacity from ₹1,200 crore to ₹1,500 crore+.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant adds capacity for the existing Rodney Hunt business (₹330 crore FY27 outlook) rather than new sales. Its share of the stated ₹300 crore extra capacity is not split from Saudi.",
+    "earnings_effect": "Investment phase. Management says initial operating costs will be high and taper as production comes, and that US EBITDA margin should improve as the US business reaches about USD 50 million.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, in FY27-28, the plant may not contribute much, but from FY28-29 onwards, it should contribute fully."
+     },
+     {
+      "doc": "T5",
+      "quote": "But if I set up a plant, the initial cost would be high, which will then taper down as the production starts coming out."
+     }
+    ],
+    "watch": "The timeline has slipped several times, from March 2027 to around December 2027 or March 2028, and US construction costs have nearly doubled."
+   },
+   {
+    "name": "India capacity expansions (third SEZ plant, foundry and cast gate/valve lines)",
+    "kind": "capacity",
+    "what": "Jash inaugurated a 70,000 sq ft third plant at the Pithampur SEZ in February 2026 for large stainless-steel fabricated export products. In July 2026 it commissioned a foundry expansion that can raise casting output by 50% and a cast gate and valve expansion of over 30%. Management says this completes its decade-long India expansion and gives about ₹1,200 crore of revenue capacity including the US and UK plants.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "SEZ plant February–April 2026; foundry and cast gate/valve expansions July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 37,
+     "target": "INR 1200 Cr. is something that is possible within this capacity",
+     "market": null
+    },
+    "numbers_note": "₹37 crore is the FY26 plant and machinery capex. Management guided about ₹15-16 crore of India capex for FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These expansions add capacity for existing products, supporting sales up to about ₹1,200 crore against ₹794 crore today. They are not a separately sized revenue stream.",
+    "earnings_effect": "not stated. Management expects operating leverage because fixed costs grow slower than revenue.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "We have commissioned a major expansion in our foundry at Unit 1 in the end of July, 2026 due to which our casting production can increase by 50%."
+     },
+     {
+      "doc": "F012",
+      "quote": "This 70,000 sq feet facility is the last cog in our SEZ manufacturing wheel and will greatly reduce our dependence on domestic plants to meet demands of large Stainless steel fabricated products for export market."
+     }
+    ],
+    "watch": "The new capacity only pays off if order intake rises toward the ₹90-100 crore a month that management says is needed."
+   },
+   {
+    "name": "Vortex grit separator using WesTech technology",
+    "kind": "product",
+    "what": "Through the WesTech acquisition Jash gained a vortex grit separator design that it had long wanted but lacked. It now offers the separator under the Jash name for municipal wastewater plants, widening the package it sells for treatment plants. Management reported about 12 orders by August 2026 and '18-20-30' by November 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "After the WesTech acquisition in early 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No values are given, only unit counts of orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only order counts (about 12, then 18-30 units) and no values or targets.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "so now we are able to offer Vortex grit separator at Jash but using knowledge from Jash Process Equipment, and as a result of that, we have already started getting orders."
+     }
+    ],
+    "watch": "There is no disclosure of value or margin, so its contribution cannot yet be judged."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-09",
+    "what": "Largest order in Jash Process Equipment's history, for industrial process equipment",
+    "customer": "Jindal Steel Limited",
+    "value_cr": 63,
+    "new_segment": true,
+    "doc": "F046",
+    "quote": "has secured the largest order in its history, valued at over ₹63 crores, from Jindal Steel Limited, India."
+   },
+   {
+    "date": null,
+    "what": "Yuen Long Barrage project in Hong Kong, for rising-sea-level flood protection",
+    "customer": null,
+    "value_cr": 40,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We are doing Yuen Long Barrage project, which is around INR35 crore, plus other miscellaneous small gates and valves for the same project, so totalling to around INR40 crores."
+   },
+   {
+    "date": null,
+    "what": "Equipment for the Chennai desalination plant",
+    "customer": "Va Tech (VA Tech Wabag)",
+    "value_cr": 35,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "One of the most prestigious jobs, which we are currently doing, is the project in Chennai, which is a desalination plant done by Va Tech. We are supplying more than INR35 crore worth of equipment in this project."
+   },
+   {
+    "date": "2026-12-10",
+    "what": "Record monthly intake of ₹124 crore in November 2026, led by Indian industrial customers",
+    "customer": "JSW Steels, Reliance Industries, VA Tech Wabag and others",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "The significant contributors to the monthly order booking of November 2026 are JSW Steels – Bellary, Reliance Industries – Bharuch & VA Tech Wabag – Chennai from India and Fullink Technology - Hong Kong & NEORSD – USA from international market."
+   },
+   {
+    "date": "2026-10-09",
+    "what": "Monthly intake of ₹102 crore in September 2026, including a Saudi customer",
+    "customer": "SMS India, Seshasayee Paper & Boards, WETICO Company - Riyadh and others",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "The significant contributors to the monthly order booking of September 2026 are SMS India - Gurugram, Seshasayee Paper & Boards - Tamilnadu & Rajkamal Builders - Ahmedabad from India and WETICO Company - Riyadh, Chin west dam - USA & NEORSD - Easterly CEHRT - USA from international market."
+   },
+   {
+    "date": null,
+    "what": "First data-centre pressure-vessel orders: four vessels, then nine more",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And even in this part also, we have received an order for another nine numbers of similar capacity of vessels."
+   },
+   {
+    "date": null,
+    "what": "First big Mahr screen jobs taken through the UK: 2 screens for Britain and 14 for Iraq",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have got first two big jobs in UK for Mahr screens, and these screens, two screens are for the British market and 14 screens are for Iraq."
+   },
+   {
+    "date": null,
+    "what": "Rodney Hunt resumed US order-taking after the tariff pause, with two orders of over $1 million each in January 2026",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We have taken two orders of $1 million plus last month."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1030,
+   "as_of": "2026-12-01",
+   "doc": "F052",
+   "quote": "The total consolidated order book position of the company as on 1st December 2026 is Rs. 1030 Cr out of which orders worth Rs. 423 Cr are for Indian market and orders worth Rs. 607 Cr are for markets outside India."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-02",
+    "kind": "acquisition",
+    "with": "Quest Flow Controls Limited",
+    "what": "Purchase of a 25.63% promoter stake with control, a mandatory open offer for up to 26% more, and a proposed ₹50 crore capital infusion",
+    "opens": "Valves for defence, naval and marine, oil and gas and power, which are sectors outside water infrastructure",
+    "value_cr": 23.66,
+    "doc": "F049",
+    "quote": "25.63% (twenty five point six three percent) from its promoter shareholders for INR 23.66 Crore."
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "acquisition",
+    "with": "WesTech Engineering LLC and other shareholders of WesTech Process Equipment India",
+    "what": "Purchase of 90% of WesTech Process Equipment India, now renamed Jash Process Equipment",
+    "opens": "Industrial process equipment for paper and pulp, metals, minerals and alumina, plus WesTech designs such as the vortex grit separator",
+    "value_cr": 29.11,
+    "doc": "F008",
+    "quote": "acquisition value shall stand revised at Rs. 29,11,40,750/- and all references to the acquisition value/purchase consideration shall be construed accordingly."
+   },
+   {
+    "date": "2026-04-02",
+    "kind": "acquisition",
+    "with": "Penstocks (UK) Limited",
+    "what": "Purchase of 100% by Waterfront Fluid Controls UK, to be merged with Waterfront",
+    "opens": "A Midlands base near UK water-utility clients, framework-agreement standing and a proprietary fast-build gate design",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "has entered into a definitive agreement on dated 02.04.2026 for the acquisition of 100% stake in Penstocks (UK) Limited, Leicestershire, UK."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Changing US tariffs: rates moved from 25% to 50% and back, products were shifted to Section 232, and refunds are being claimed. These cut FY26 US sales and margins and slowed US order-taking.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "I would like to reinforce once again, we are not worried about the percentage of tariff, we are worried about the variation in the percentage of tariff."
+   },
+   {
+    "condition": "The Gulf war has blocked deliveries to the Middle East and disrupted shipping, which delays revenue recognition. About ₹46 crore was in transit at September 2026 closing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The Qatar material is stuck for now more than three months because of the Gulf crisis."
+   },
+   {
+    "condition": "Raw material prices are rising on fixed-price project orders",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "No but in India itself there is a 20% rise in the raw material price."
+   },
+   {
+    "condition": "Rupee depreciation against orders priced at older exchange rates has lifted gross margins on export orders",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Gross margins has improved because of foreign exchange."
+   },
+   {
+    "condition": "Indian wastewater treatment and water reuse spending is expected to rise once drinking-water supply programmes finish",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "India will also have to address, and I say, for our type of business, huge potential will unlock after 2028-29."
+   }
+  ],
+  "summary": "Jash is a water flow-control equipment maker whose core gates, screens and valves business is not new. The genuinely new things are a move into industrial process equipment and, just announced, into defence, marine and oil and gas valves. Jash Process Equipment (ex-WesTech, bought for ₹29 crore) made ₹21 crore in H1 FY27, about 6% of sales, at a small loss. Its order book jumped to nearly ₹100 crore after a ₹63 crore Jindal Steel order, which could take it to 5-10% of group sales. The December 2026 deal to take control of Quest Flow Controls (₹23.66 crore plus an open offer and a ₹50 crore infusion) opens defence and oil and gas, but the documents give no figures to size it. The UK business, enlarged by Penstocks, targets ₹125-135 crore in 3-4 years (over 10% of sales) but is only now turning slightly profitable, and its order book has slipped. Data-centre pressure vessels are small (about ₹6-15 crore a year at the stated target) and management has cooled on them. The Saudi plant is parked and the Houston plant has slipped to FY28-29, so the overseas capacity is an investment phase with start-up costs. Management's goal of EBITDA margins above 20% depends on these overseas and acquired businesses scaling, which is not yet proven.",
+  "nothing_new_because": null
+ }
+}

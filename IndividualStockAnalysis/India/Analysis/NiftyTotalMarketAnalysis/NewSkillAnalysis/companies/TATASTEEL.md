@@ -211,11 +211,11 @@ From the documents:
 - *call of 12 Nov 2026* — “Firstly, discussions continue with the Regulator and the Province of North Holland regarding the timing and sequencing of the proposed closure of Coke & Gas Plants 2 and 1.”
 - *call of 6 Aug 2026* — “So, it will be about Rs 300 crores a quarter and Rs 1,200 crores every year additional depreciation in line so that there is not a big hit in 2030.”
 
-**Across the industry** (Iron & Steel): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Iron & Steel): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

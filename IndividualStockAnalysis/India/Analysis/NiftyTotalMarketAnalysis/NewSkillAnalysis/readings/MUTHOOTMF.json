@@ -1,0 +1,873 @@
+{
+ "symbol": "MUTHOOTMF",
+ "stamp": "edd894960a24b8b8bec30f54a4644708",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:25",
+ "usage": {
+  "input": 173697,
+  "output": 10661,
+  "seconds": 87
+ },
+ "cost_usd": 0.9080079999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2635.0,
+   "sales_prev_ttm_cr": 2371.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 731.0,
+   "sales_growth_latest_quarter": 0.2690972222222223,
+   "opm_pct": 22.0,
+   "industry": "Microfinance Institutions",
+   "broad_industry": "Finance",
+   "market_value_rank": 1008
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856589",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738398",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620729",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534256",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437631",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847869",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729882",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Issue of Commercial Paper'.",
+    "doc_id": "106444164",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — ALM",
+    "doc_id": "106444303",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106456086",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Press Release — a press release dated November 28, 2025, titled \"Muthoot Microfin to Raise Rs. 450 Crores via Secured, Rated, Listed, Non-Convertible Debentures, Coupon from 9.70% to 9.95% Per Annum\".",
+    "doc_id": "106456545",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "General Updates — Asset Liability Management",
+    "doc_id": "106468707",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Muthoot Microfin Individual Loan AUM Crosses Rs. 1000 Crore, Overall AUM Surpasses Rs. 13,000 Crore\".",
+    "doc_id": "106480156",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Compliance under Regulation 6(1) and 7(1) for the quarter ended 31st December 2025'.",
+    "doc_id": "106487576",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Issuance of Commercial Paper'.",
+    "doc_id": "106490220",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106493312",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — ALM - Dec 31, 2025.",
+    "doc_id": "106497494",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Press Release - MML - Inclusive Finance India Awards \".",
+    "doc_id": "106498057",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106502640",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106513439",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Muthoot Microfin Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527008",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on the Un-audited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106527033",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — Re-appointment of the Chief Risk Officer",
+    "doc_id": "106527060",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — ALM January 2026",
+    "doc_id": "106535618",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Asset Liability Management Statement for the Month ended February 28, 2026",
+    "doc_id": "106557019",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106583650",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Compliance under Regulation 6 (1) and 7(1) of SEBI (Listing Obligation and Disclosure Requirements) Regulation -2015 for the quarter and year ended March 31, 2026.'.",
+    "doc_id": "106588113",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — the Asset Liability Management (ALM) statement.",
+    "doc_id": "106589323",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — General Updates on ESG Rating",
+    "doc_id": "106589364",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Key Business Update for Quarter and Fiscal Year Ended March 31, 2026",
+    "doc_id": "106594500",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Muthoot Microfin Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611777",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Press Release on the audited Financial Results for the quarter and full year ended March 31, 2026.\".",
+    "doc_id": "106611798",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Declaration Auditors Report issued by M/s. Suresh Surana & Associates LLP, Statutory Auditors of the Company along with the audited financial results for the year ended March 31,2026 is with unmodified opinion.'.",
+    "doc_id": "106611825",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation — Resignation of as Non- Executive Director of the company w.e.f. May 06, 2026.",
+    "doc_id": "106611856",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106611909",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106616840",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617027",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Audited Asset Liability Management Statement for month ended March 31, 2026",
+    "doc_id": "106621043",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Provisional Asset Liability Management Statement for the month ended 30th April 2026.",
+    "doc_id": "106624874",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"CRISIL Rating Upgrade to 'CRISIL AA-/Stable\".",
+    "doc_id": "106658662",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Asset Liability Management Statement for the month ended May 31, 2026",
+    "doc_id": "106663542",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 30, 2026.",
+    "doc_id": "106682280",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Ms. Hannah Muthoot as Non- Executive Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682298",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682310",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Compliance under Regulation 6 (1) and 7(1) of SEBI (Listing Obligation and Disclosure Requirements) Regulation -2015 for the quarter ended June 30,2026'.",
+    "doc_id": "106687307",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106692440",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — Asset Liability Management Certificate for the month ended June 30, 2026",
+    "doc_id": "106698614",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — l Updates on public notice",
+    "doc_id": "106714112",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — SEBI Exemption Order.",
+    "doc_id": "106724278",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Issue of Commercial Paper.",
+    "doc_id": "106726787",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Muthoot Microfin Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729505",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press release\".",
+    "doc_id": "106729558",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — update on the shareacquisition and subsequent settlement of shares of Muthoot Fincorp Limited.",
+    "doc_id": "106731629",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Retirement — Retirement of Director",
+    "doc_id": "106737113",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of as Non- Executive Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106739263",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Asset Liability Management Statement for the month of July 2026",
+    "doc_id": "106745434",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106760789",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Muthoot Microfin Secures &#8377;250 Crore Through NCDs to DriveGrowth Plans\".",
+    "doc_id": "106780149",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106780481",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Compliance under Regulation 6(1) and 7(1) of SEBI (LODR) 2015'.",
+    "doc_id": "106808608",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Key Business Update for Quarter ended September 30, 2026",
+    "doc_id": "106810555",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106818350",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Muthoot Microfin Earns Positive Outlook from CareEdge Global on Stronger Asset Quality and Operating Performance; CareEdge BB- Reaffirmed\".",
+    "doc_id": "106828013",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting Held on November 05, 2026",
+    "doc_id": "106847603",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release\".",
+    "doc_id": "106847709",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106858961",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting",
+    "doc_id": "106866077",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — change in corporate office address of RTA of the Company.",
+    "doc_id": "106875368",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Asset Liability Management Statement for the month ended November 30, 2026",
+    "doc_id": "106887572",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Muthoot Microfin is a non-banking microfinance lender, part of the Muthoot Pappachan Group. It lends mainly to rural women: 96.6% of its loan book is rural, it serves about 32.7 lakh active customers and it runs 1,675 branches across 21 states, anchored in Kerala and Tamil Nadu. At September 2026 its assets under management were ₹15,323 crore. Of that, 69% was the traditional joint-liability group (JLG) microloan and 31% was non-JLG products (individual small-enterprise loans, micro loans against property and gold loans), up from about 17% non-JLG in March 2026. Revenue is almost entirely interest income; insurance revenue is stated to be under about 5% of total revenue.",
+  "new": [
+   {
+    "name": "Muthoot Small Enterprise Loan (individual loans to graduated JLG customers)",
+    "kind": "product",
+    "what": "These are individual, unsecured, monthly-instalment business loans of ₹60,000 to ₹3 lakh. They go only to existing group-loan customers with a repayment record and a credit score of 700 or more. Repayment is fully digital through e-NACH. The book has grown from about ₹468 crore in November 2025 to ₹4,164 crore, which is 27% of AUM. Delinquency is reported as near zero, so this product is the main driver of the company's diversification.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The company's journey slide places the foray into individual loans in 2024; the product scaled through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 29.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "By 2030 about 33% of the portfolio in Muthoot Small Enterprise Loans, within a ₹30,000 crore AUM goal",
+     "market": "About 9 lakh customers in its own base with a score of 700 or more (T2); 2.7 lakh graduated so far (T1)"
+    },
+    "numbers_note": "The portfolio was ₹41,619 Mn (₹4,161.9 crore) in September 2026 against ₹32,110 Mn in June 2026 (P1, P2), which gives the 29.6% quarter-on-quarter growth figure. Q2 FY27 disbursement was ₹12,976 Mn (₹1,297.6 crore). The share given is of AUM, not of revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The book is already 27% of the ₹15,323 crore AUM and is growing about 30% a quarter. It carries an effective yield of 24.5%, roughly at or above the group-loan rate, and management targets about 33% of the portfolio by 2030. Its share of interest revenue should therefore track or exceed its AUM share.",
+    "earnings_effect": "This is higher-margin than the core book. P1 gives a product ROA of 8.1% against a company ROA of 3.0%, with digital collection lowering collection costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This portfolio has now reached Rs. 4,164 crores, accounting to 27% of our total AUM and performance has been very encouraging."
+     },
+     {
+      "doc": "T3",
+      "quote": "Ticket size start from INR60,000 to INR3 lakh, and ROI of 23% to 25%."
+     }
+    ],
+    "watch": "Most of the book is under two years old and is unsecured lending to the same rural borrowers, so its credit performance through a downturn is unproven."
+   },
+   {
+    "name": "Gold loans with parent Muthoot Fincorp (co-lending and referral)",
+    "kind": "business_line",
+    "what": "The company sources gold-loan customers and the parent's branches appraise and store the gold. Loans are either booked 60:40 under co-lending or referred to the parent for a 1.5% fee. In Q2 FY27 it disbursed about ₹453 crore of gold loans. It also bought back about ₹200 crore of referral-originated gold loans from Muthoot Fincorp. This is the company's first secured lending at scale, built without its own gold branches.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "The referral business started around late 2025; co-lending began at the end of Q1 FY27 (June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our aim is to have around INR1,200 crores of disbursement and around INR500 crores of gold portfolio. We are likely to overachieve this number for sure.",
+     "market": "INR11,000 crores of gold loan outstanding among the company's own customers with various lenders; management hopes to capture 30% to 40%"
+    },
+    "numbers_note": "Q2 FY27 gold disbursement was about ₹453 crore. The ₹200 crore figure is the portfolio purchased from Muthoot Fincorp. The CFO said secured loans are about 4.5% of the balance sheet, a figure that includes loans against property.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated ₹500 crore portfolio target is about 3% of current AUM, at an effective yield of only 12%-12.5% against roughly 23% on the core book. That points to a low single-digit share of revenue. Capturing the stated 30-40% of the ₹11,000 crore customer opportunity would make it larger.",
+    "earnings_effect": "The effective yield is lower, about 12%-12.5% including the 1.5% upfront fee. Management says fast churn on loans of about 5 months and no infrastructure investment support ROA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have disbursed around Rs. 453 crores of gold loans during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "On that, effective yield is in the range of around 12%-12.5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our aim is to have around INR1,200 crores of disbursement and around INR500 crores of gold portfolio."
+     }
+    ],
+    "watch": "The business depends entirely on the parent's branches and terms, and it earns about half the yield of the core book."
+   },
+   {
+    "name": "Micro loan against property (MSME LAP)",
+    "kind": "product",
+    "what": "These are secured loans against property of ₹1 lakh to ₹10 lakh at 18%-22%. They are sourced by existing branch staff and underwritten by the separate credit team. AUM was about ₹22 crore in December 2025 and passed ₹100 crore in October 2026, with near-zero delinquency reported.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The company forayed into micro-LAP in 2024 per the journey slide; there were about 18 months of seasoning by November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our MSME product, which is the LAP product, around 10% (of portfolio by 2030)",
+     "market": null
+    },
+    "numbers_note": "AUM was about ₹100 crore as of October 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹100 crore is under 1% of the ₹15,323 crore AUM today. The 2030 aim is 10% of the portfolio, and the yield is lower than the core book, so a 2-5% revenue share in about three years is the plausible range.",
+    "earnings_effect": "The yield is lower (18%-22%) than group loans, but loan tenure is longer and collection is fully digital; there is no separate profit figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I can update you in the month of October, we have crossed Rs. 100 crores AUM in Micro LAP portfolio as well and this portfolio is also behaving very well."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our MSME product, which is the LAP product, around 10%."
+     }
+    ],
+    "watch": "The book is small and young, and property collateral in rural areas has not been tested in a stress cycle."
+   },
+   {
+    "name": "Consumer durable loans",
+    "kind": "product",
+    "what": "The board approved a consumer durable loan product in August 2026. It would be a pilot of about ₹500 crore at a 22%-23% yield, funded with commercial paper at about 8.1%-8.2%. The product was not mentioned in the November 2026 call.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval was announced on the Q1 FY27 call on 7 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "pilot of around INR500 crores",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A ₹500 crore pilot would be about 3% of current AUM at a yield similar to the core book.",
+    "earnings_effect": "Management expects good margins from a 22%-23% yield against roughly 8.2% short-term funding.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And we are soon introducing another product in this Board meeting, we have taken an approval for consumer durable loan, which is also needed for the improvement of living standards."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the consumer durable yield would be somewhat similar around 22% to 23%. And we are starting with a pilot of around INR500 crores."
+     }
+    ],
+    "watch": "No disbursement has been reported, and the November 2026 call did not mention the product."
+   },
+   {
+    "name": "Fully digital self-service loans through the customer app (Suvidha)",
+    "kind": "technology",
+    "what": "Pre-screened customers can now apply for and receive a loan in the Mahila Mitra app without visiting a branch, with approval in under 30 minutes. Repayment is through e-NACH. About 2.2 million customers have the app. Management calls this the future of its disbursement process.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in 2026 per the journey slide in P1.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "2.2 million customers subscribed to the app"
+    },
+    "numbers_note": "T1 and P1 give ₹1.5 crore (15 Mn) disbursed through the new end-to-end flow. P2 shows a separate 'Suvidha' express-loan figure of 5,158.5 Mn since inception, which appears to cover an earlier, assisted version.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a channel rather than a separate revenue line. Only ₹1.5 crore has gone through the fully self-service flow, and no target is given.",
+    "earnings_effect": "Management expects lower operating cost and better customer retention; there is no figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have disbursed right now only Rs. 1.5 crores worth of loans through this process, but all of those loans are through E-Nach"
+     }
+    ],
+    "watch": "Uptake among rural borrowers and credit quality without any physical verification are untested."
+   },
+   {
+    "name": "New states: Assam, Andhra Pradesh/Telangana, and Jammu & Kashmir",
+    "kind": "geography",
+    "what": "The company entered Andhra Pradesh and Telangana in 2025 and Assam later, and plans to enter Jammu and Kashmir soon. Management says new states will be used mainly to acquire group-loan customers. The Assam book is under ₹100 crore.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Andhra Pradesh and Telangana in 2025, Assam in FY26; Jammu and Kashmir is announced.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Assam portfolio is below ₹100 crore; no figures are given for the other states.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Assam is under ₹100 crore, which is less than 1% of AUM, and no sizes or targets are given for the other new states.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are just about less than Rs. 100 crores portfolio there in Assam."
+     }
+    ],
+    "watch": "These are the same group-loan product in new, flood-prone or untested markets."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Muthoot Fincorp (parent)",
+    "what": "Gold loan co-lending (60:40) and a referral/business-correspondent arrangement; the parent stores and appraises the gold.",
+    "opens": "Secured gold lending to its own customers without building gold branches",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Second one is where we do a co-lending with Fincorp where we have 60% share, Fincorp has 40% share."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Muthoot Fincorp",
+    "what": "Purchase of about ₹200 crore of gold loans originated under the referral scheme",
+    "opens": "Brings referral-originated gold loans onto its own balance sheet",
+    "value_cr": 200,
+    "doc": "T1",
+    "quote": "To get that portfolio back into our books, we have purchased that portfolio."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Finarkein (account aggregator)",
+    "what": "Access to customers' bank-account data for underwriting individual and LAP loans",
+    "opens": "Cash-flow based underwriting for individual loans",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Then we have a tie-up with Finarkein for as an account aggregator, we take information of the bank account"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The microfinance industry is recovering after the FY25 stress and the FY26 recalibration.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "and now FY '27 which is a phase where the industry and most of the leaders are seeing a good momentum and good results."
+   },
+   {
+    "condition": "The company's own customers are shifting their borrowing from microfinance towards gold, business and property loans.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "The market share, or in a sense that wallet share of those customers through microfinance has come down from 54% to 38%."
+   },
+   {
+    "condition": "Banks have strong demand for priority-sector securitised loans (PTCs), which cheapens funding.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is a huge demand of priority sector portfolio among the private banks and foreign banks."
+   },
+   {
+    "condition": "Policy rates are rising, which could lift borrowing costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, definitely, we have seen the rate hike of 25 bps which has recently happened."
+   },
+   {
+    "condition": "El Nino-driven drought in Maharashtra and Karnataka, where about 3.6% of the portfolio sits, 81.7% of it covered by natural-calamity insurance.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The El Nino conditions have led to a drought-like situation in Maharashtra and Karnataka, and we have mapped our exposure to these districts where the deficit rain has been there."
+   }
+  ],
+  "summary": "What is new at Muthoot Microfin is a deliberate move away from being a single-product rural group-loan lender. The largest new piece is the individual small-enterprise loan for proven group borrowers. In about 18 months it has grown to ₹4,164 crore, 27% of AUM, with near-zero delinquency, and P1 shows it is more profitable than the core book (product ROA 8.1% against 3.0% for the company). Gold loans with parent Muthoot Fincorp (₹453 crore disbursed in Q2) and micro loans against property (about ₹100 crore of AUM) are smaller secured additions at lower yields. A ₹500 crore consumer-durable pilot has been approved but not yet started, and app-based self-service lending is at ₹1.5 crore. Non-JLG loans have risen from about 17% to 31% of AUM in six months, and management targets 47% by 2030 within a ₹30,000 crore AUM goal. Against trailing sales of ₹2,635 crore, the individual loan book alone can plausibly be over a quarter of revenue, with gold and LAP each adding low single digits. What remains unproven is how these young, largely unsecured books to the same rural borrowers behave in a credit downturn, and how dependent the gold business is on the parent.",
+  "nothing_new_because": null
+ }
+}

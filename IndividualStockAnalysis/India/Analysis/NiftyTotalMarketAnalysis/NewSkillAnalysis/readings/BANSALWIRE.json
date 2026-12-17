@@ -1,0 +1,874 @@
+{
+ "symbol": "BANSALWIRE",
+ "stamp": "cc1e20dce6c832bbc183cb043971567b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:49:31",
+ "usage": {
+  "input": 111658,
+  "output": 16580,
+  "seconds": 130
+ },
+ "cost_usd": 0.778232,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4641.0,
+   "sales_prev_ttm_cr": 3859.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1308.0,
+   "sales_growth_latest_quarter": 0.23981042654028428,
+   "opm_pct": 8.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 832
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832742",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106789353",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713968",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610059",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506275",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-22",
+    "title": "Investor presentation",
+    "doc_id": "106825335",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706767",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Action(s) taken or orders passed — Bansal Wire Industries Limited has informed to the Exchange regarding order received from GST Authority disclosed under regulation 30 , SEBI (LODR) Regulations, 2015, in furtherance to our letter dated September 30, 2025",
+    "doc_id": "106447790",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Product launch — launch of new product in the name of LRPC Wire (Low Relaxation Prestressed Concrete steel strand), pursuant to regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106458928",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Show Cause Notice received from GST Authority",
+    "doc_id": "106459204",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Action(s) taken or orders passed — order received from GST Authority under regulation 30 SEBI(LODR) Regulations, 2015, in furtherance to our letter dated November 05, 2025",
+    "doc_id": "106462442",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) taken or orders passed — order received from GST Authority under regulation 30 SEBI(LODR) Regulations, 2015, in furtherance to our letter dated December 02, 2025",
+    "doc_id": "106464070",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Show Cause Notice received from GST Authority",
+    "doc_id": "106466166",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — order received from GST Authority under regulation 30 SEBI(LODR) Regulations, 2015, in furtherance to our letter dated December 11, 2025",
+    "doc_id": "106469187",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Show Cause Notice received from GST Authority under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106473944",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Stock Exchange Release titled sales volume for Q3 FY26",
+    "doc_id": "106485204",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Press Release — a press release dated January 02, 2026, titled \"Bansal Wire Industries Records Highest-Ever Quarterly Sales Volume in Q3 FY26\".",
+    "doc_id": "106486239",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Action(s) taken or orders passed — order received from GST Authority under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated December 22, 2025",
+    "doc_id": "106492030",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — Bansal Wire Industries Limited has informed to the Exchange regarding the Un-audited Financial Results for the Quarter and nine months period ended on December 31, 2025, pursuant to Regulation 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106501107",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026 announcing the Un-audited Financial Results for Q3 FY26",
+    "doc_id": "106501173",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Action(s) taken or orders passed — order received from GST Appellate Authority under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated November 08, 2025",
+    "doc_id": "106528501",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Agreements — Memorandum of Understanding entered between BWI Steel Private Limited (Wholly Owned Subsidiary) and Ministry of Steel, Government of India under PLI scheme 1.2.",
+    "doc_id": "106528915",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Violation of Code of Conduct as per SEBI PIT Regulations'.",
+    "doc_id": "106537087",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) taken or orders passed — order received from GST Appellate Authority under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated November 17, 2025",
+    "doc_id": "106539939",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Action(s) taken or orders passed — order received from GST Appellate Authority under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated December 09, 2025",
+    "doc_id": "106539941",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Action(s) taken or orders passed — order received from GST Appellate Authority for the financial year 2022-23 under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated December 16, 2025",
+    "doc_id": "106551453",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Action(s) taken or orders passed — order received from GST Appellate Authority for the financial year 2021-22 under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated December 06, 2025",
+    "doc_id": "106553618",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Disruption of Operations — Temporary Disruption in supply of Natural Gas to our Manufacturing Facilities due to Prevailing Geopolitical Situation.",
+    "doc_id": "106573099",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Stock Exchange Release titled sales volume for Q4 FY26",
+    "doc_id": "106577375",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — outcome of Board Meeting held on April 29, 2026, for approval of Audited Financial Results (Consolidated And Standalone) of the Company for the Quarter and Financial Year ended March 31, 2026",
+    "doc_id": "106603938",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — press release announcing the audited financial result for the Q4 FY 26 dated 29 April, 2026, pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106604266",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — order received from Hon'ble High Court of Delhi quashing the Income Tax demand of Bansal Steel & Power Limited (Wholly Owned Subsidiary) of the Company",
+    "doc_id": "106606797",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Action(s) taken or orders passed — order received from GST Appellate Authority for the financial year 2023-24 under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015 in furtherance to our letter dated January 08, 2026",
+    "doc_id": "106627843",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — receipt of a trial purchase order for its product Steel Tyre Cord, pursuant to regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106662778",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Proposed Sale of certain Equity Shares of the face value of Rs. 5/- Each ('Equity Shares') of Bansal Wire Industries Limited ('Company') held by Mr. Mrinaal Mittal, Member of Promoter Group of the Company ('Seller') in the Open Market for Achieving Minimum Public Shareholding ('Sale') by the Company.'.",
+    "doc_id": "106672306",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — disclosure received from Mr. Mrinaal Mittal, member of the promoter group under regulation 7(2) of SEBI(Phohbition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106680101",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — the Un-audited Financial Results for the Quarter ended on June 30, 2026, pursuant to Regulation 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106706341",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — appointment of Cost Auditor of the Company w.e.f July 22, 2026",
+    "doc_id": "106706343",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Appointment of Internal Auditor of the Company for the financial year 2026-27",
+    "doc_id": "106706345",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a Press Release on the Un-Audited Financial Results of the Company for the Q1 FY27",
+    "doc_id": "106706574",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Action(s) taken or orders passed — order received by Bansal Steel & Power Limited, Wholly Owned Subsidiary of the Company from Joint Commissioner of State Tax (Appeals), Cum-Appellate Authority, Rohtak reducing the Interest demand to NIL.",
+    "doc_id": "106711180",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Stock split — Bansal Wire Industries Limited has informed the Exchange that the Board of Directors at its meeting held on August 12, 2026, has considered and approved subdivision of 1 equity share of Rs. 5 each into 5 equity shares of Rs. 1 each.",
+    "doc_id": "106738726",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — appointment of Shri Ramesh Kumar Choubey as Non-Executive Independent Director on the Board of the Company for a term of 5 consecutive years subject to approval of Shareholders at the ensuing AGM of the Company.",
+    "doc_id": "106738731",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — the approval of alteration of Capital Clause of Memorandum of Association on account of sub-division/split subject to approval of Shareholders at the ensuing AGM of the Company..",
+    "doc_id": "106738742",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — fixation of date of Annual General Meeting of the Company",
+    "doc_id": "106738773",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation — resignation of Smt. Sunita Bindal as Independent Director of the Company w.e.f. close of business hours on August 12, 2026",
+    "doc_id": "106738781",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106739080",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106739110",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — transcript of 41st Annual General Meeting held on September 17, 2026 at 12:00 Noon through Video Conferencing.",
+    "doc_id": "106789353",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Stock Exchange release titled \"Sales Volume for the Q2 & H1 FY27\".",
+    "doc_id": "106804625",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Intimation of credit confirmation of Shares from Depositories with regard to Sub-Division / Split of Equity Shares of the Company",
+    "doc_id": "106822290",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Bansal Wire Industries Limited has informed to the Exchange that the Un-audited Financial Results (Standalone and Consolidated) for the Quarter and Half Year ended September 30, 2026, pursuant to Regulation 33 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106824518",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a Press Release on the Un-Audited Financial Results of the Company for the Q2 & H1 FY27.",
+    "doc_id": "106824758",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — receipt of trial purchase order for its product Steel Tyre Cord from another reputed tyre manufacturer",
+    "doc_id": "106871745",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Updates — Shifting of Corporate Office of KFin Technologies Limited, Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106873488",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bansal Wire Industries makes steel wire in more than 3,500 varieties for over 5,000 customers. Its revenue was ₹4,160 crore in FY26 and ₹4,641 crore in the four quarters to September 2026. By product, management puts the mix at about 55% low-carbon (mild steel) wire, 25% high-carbon wire and 20% stainless steel wire, with specialty wires still only 3-5% of volume. By end-market in FY26, automotive was 22% of revenue, general engineering 12%, infrastructure 11%, hardware 9%, cable 9%, consumer durables 9%, agriculture and poultry 5% and miscellaneous 23%; exports were about 9.5%. Most production now comes from its large Dadri plant in Uttar Pradesh, which started in January 2024, and total installed capacity is 6.8 lakh tonnes a year.",
+  "new": [
+   {
+    "name": "Steel tyre cord",
+    "kind": "product",
+    "what": "Steel tyre cord is the reinforcing wire inside radial tyres. India mostly imports it, and the company says it is the only Indian company making it. It has built a 20,000-tonne pilot line at Dadri, shared with hose wire. It received trial orders from one large tyre maker in June 2026 and a second in November 2026, and a third customer has approved samples. Management hopes for commercial sales within FY27 and says it would expand to 2 lakh tonnes once approvals come.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Pilot line set up in 2024. A fire in the shed delayed approvals by 6-8 months. First trial order June 2026 (F027), second trial order November 2026 (F047).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our goal is definitely 2 lakh tons; at least one of three customer developments should click within the next six months; pricing about Rs. 130-Rs. 140 a kg; INR 600-800 crore EBITDA on INR 2,000-2,500 crore investment at 2 lakh tons",
+     "market": "2.5 lakh to 3 lakh tons of demand in the country, majority met by imports (P1: India imports ~2L MT)"
+    },
+    "numbers_note": "The documents give no revenue to date. Management cites ₹2,000-2,500 crore of capex for the full 2 lakh tonnes, spread over 5-7 years and not yet committed, so capex_cr is left null. The pilot is 20,000 tonnes.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If the 20,000-tonne pilot ran full at the stated ₹130-140/kg, it would bring in about ₹260-280 crore, roughly 6% of trailing sales of ₹4,641 crore. The full 2 lakh-tonne plan would be far larger, but it depends on approvals and on ₹2,000-2,500 crore of capex over 5-7 years.",
+    "earnings_effect": "Management expects margins well above the core business: ₹600-800 crore of EBITDA on 2 lakh tonnes. Hose wire and steel cord are seen at similar per-tonne EBITDA. The first two quarters after commercialisation would be a slow ramp.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Steel tyre cord, we got our first trial order last quarter, and we are expecting that we will receive another trial order within the next 10-15 days, hopefully."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, sir, in steel cord, our total capacity is about 20,000 tons, which we will, as and when required and when we get our approval, we will take to 2 lakh tons."
+     },
+     {
+      "doc": "F047",
+      "quote": "the Company has received a trial order from another reputed tyre manufacturer in the industry for its product Steel Tyre Cord following a thorough evaluation of our samples"
+     }
+    ],
+    "watch": "Every order so far is a trial with no confirmed order book, timelines have already slipped once because of the fire, and Bekaert is expanding in the same market."
+   },
+   {
+    "name": "IHT and OHT spring wires",
+    "kind": "product",
+    "what": "IHT (induction hardened and tempered) and OHT (oil hardened and tempered) wires are higher-grade wires used in automotive suspension springs, including for electric vehicles. A 9,000-tonne IHT line has been selling since the December 2025 quarter and turned EBITDA-positive in Q2 FY27. A 6,000-tonne OHT line is being installed and should take combined capacity to 15,000 tonnes by Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "IHT launched in Q3 FY26 (October-December 2025); OHT expected in Q3 or Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "combined IHT and OHT capacity from 9,000 MT to 15,000 MT by Q4 FY2027; INR 15,000-20,000 per ton kind of EBITDA",
+     "market": null
+    },
+    "numbers_note": "No revenue or price is stated for these wires. The size estimate below uses the company's blended realisation of about ₹1.0 lakh per tonne (₹1,308 crore / 1,28,867 tonnes in Q2 FY27). In July (T3) management guided INR 10-20 a kg EBITDA; in October (T1) it narrowed this to ₹15,000-20,000 a tonne.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "15,000 tonnes at roughly the blended ₹1.0 lakh per tonne would be about ₹150 crore of sales, around 3% of ₹4,641 crore.",
+    "earnings_effect": "At full use, 15,000 tonnes at ₹15,000-20,000 per tonne would give about ₹22-30 crore of EBITDA. That is roughly double the company's ₹7,000-8,000 per tonne average. EBITDA turned positive only last quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, IHT wire has been performing quite well. We have reached a positive EBITDA last quarter from IHT wires."
+     },
+     {
+      "doc": "T1",
+      "quote": "for IHT-OHT, we can take about INR 15,000-20,000 per ton kind of EBITDA number, which we already see us generating."
+     },
+     {
+      "doc": "P1",
+      "quote": "The OHT line is under installation, and the expansion will take combined IHT and OHT capacity from 9,000 MT to 15,000 MT by Q4 FY2027."
+     }
+    ],
+    "watch": "The OHT line is not yet commissioned and its timing has slipped from 'end of this year' toward Q4 FY27."
+   },
+   {
+    "name": "B2C farming, fencing and poultry wire",
+    "kind": "customer_class",
+    "what": "The company has historically sold to industrial buyers. It now sells branded wire through distribution for farm fencing, grape trellises, poultry cages and similar uses, starting from Gujarat and extending into southern and western states. B2C was about 5% of sales in Q2 FY26 and 7% in Q3 FY26. It is now about 10% of revenue and 10-12% of volume, even in a seasonally weak quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Focus began around late FY25/FY26; the segment was formally launched in 2026, with 16 new products for western and southern India.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50% of our business in low carbon should come from the B2C segment ... 25% of our total sales should come from B2C",
+     "market": "Indian agricultural fencing market forecast to grow ~7-8% CAGR 2026-31 (P1)"
+    },
+    "numbers_note": "The share is stated as about 10% of revenue (T2, T3, P1) and 10-12% of volume in Q2 FY27 (T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "B2C is already about 10% of sales. Management's ambition is half of low-carbon volume, which is 50-55% of the total, giving about 25% of total sales.",
+    "earnings_effect": "Higher margin than the core business. In October, management said B2C earns at least 50% more EBITDA per tonne than B2B; in July it had said 20-30% more. It is cited as a main reason Q2 EBITDA per tonne reached a record ₹8,150.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we did about 10% to 12% of our total volumes in B2C even in the last quarter, which is one of the lightest quarters there is for B2C."
+     },
+     {
+      "doc": "T1",
+      "quote": "because in the B2C segment, we see at least 50% higher EBITDA as compared to our general B2B segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "On a blended basis, that would mean 25% of our total sales should come from B2C."
+     }
+    ],
+    "watch": "Building a retail brand and distribution network is new for this company, and the margin premium it cites has moved between calls."
+   },
+   {
+    "name": "Dadri flagship plant ramp-up and 60,000-tonne brownfield addition",
+    "kind": "capacity",
+    "what": "Dadri is the company's largest single-location plant, with 4.2 lakh tonnes of the company's 6.8 lakh tonnes. It also houses the specialty lines. It added 1.2 lakh tonnes in FY26, and a further 60,000 tonnes is nearly built and due by Q4 FY27. Group utilisation rose from 68% in FY26 to 74% in Q2 FY27, and management credits Dadri's lower costs for record margins.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Production started January 2024; 1.2 lakh tonnes added during FY26; 60,000 tonnes expected in Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "60K MT ongoing brownfield expansion, expected completion FY2027 Q4e; capex ₹200–225 crore through internal accruals for each of next 5 years",
+     "market": null
+    },
+    "numbers_note": "Capital work in progress was ₹198 crore at H1 FY27 on the balance sheet; T1 cites ₹177 crore. Most of it is Dadri. Dadri's own revenue is not separately stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Dadri's 4.2 lakh tonnes plus 60,000 tonnes would be about 4.8 of the planned 8.3 lakh tonnes, well over half of group capacity.",
+    "earnings_effect": "Management credits economies of scale at Dadri, together with product mix, for Q2 EBITDA of about ₹8,150 per tonne, of which only about ₹200 was an inventory gain. It still guides H2 at ₹7,000-7,500 per tonne.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Flagship facility with 4.2 lakh MT capacity"
+     },
+     {
+      "doc": "T1",
+      "quote": "We will add 60,000 tons of capacity at Dadri as a brownfield expansion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our Dadri facility, honestly, is also contributing a lot."
+     }
+    ],
+    "watch": "The margin gain depends on Dadri continuing to ramp at a time when wire-rod shortages are already limiting output in some sections."
+   },
+   {
+    "name": "Sanand, Gujarat greenfield plant",
+    "kind": "geography",
+    "what": "The company is building a 90,000-tonne greenfield plant at Sanand in Gujarat for stainless steel and low-carbon wire. This is its first manufacturing presence in western India, where it already sells B2C products. Land was bought about a year ago, and part of the spending is in capital work in progress. Management plans to sell part of the surplus land, which was originally meant for a backward-integration project that has now been deferred.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land acquired in 2025; target commissioning FY2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "90K MT planned greenfield expansion, target commissioning FY2028e; total capacity to ~8.3 lakh tons by the end of next year; asset turnover 4x to 5x",
+     "market": null
+    },
+    "numbers_note": "The ₹150 crore capex excludes the land already bought.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "90,000 tonnes at roughly the blended ₹1.0 lakh per tonne would be about ₹900 crore, or about 19% of current sales, at full use. The stated 4-5x asset turnover on ₹150 crore of capex implies ₹600-750 crore. The plant is not due before FY28 and then needs to ramp.",
+    "earnings_effect": "Not stated beyond an expected asset turnover of 4-5x, funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And the second side is also the Sanand facility that we have started working on for the 90,000 tons of capacity of stainless steel as well as low carbon wires."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, we are looking at about Rs. 150 crores of CapEx there apart from land."
+     },
+     {
+      "doc": "P1",
+      "quote": "Secured land at Sanand, Gujarat to cater to demands of customers with supply chain efficiencies."
+     }
+    ],
+    "watch": "The timeline has moved over the past year, from end of FY27 to FY28, and management has said it will pace greenfield capacity to demand."
+   },
+   {
+    "name": "Tyre bead wire",
+    "kind": "product",
+    "what": "Bead wire reinforces the sides of tyres. The company has a bead-wire unit at Dadri with 30,000 tonnes of nameplate capacity, currently running at about 10,000-15,000 tonnes a year. It sells to the cycle market and non-OEM tyre makers and has not yet started approvals with tyre OEMs. Management says it has not focused on bead wire but plans to in the next one or two quarters.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production commenced (P1); start date not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "OEM approval expected within about six months of starting the process",
+     "market": null
+    },
+    "numbers_note": "No revenue is stated. The size estimate below uses the company's blended realisation of about ₹1.0 lakh per tonne.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "30,000 tonnes of nameplate capacity at roughly ₹1.0 lakh per tonne would be about ₹300 crore, around 6% of sales. Actual running capacity is 10,000-15,000 tonnes, or about ₹100-150 crore, which is 2-3% of sales.",
+    "earnings_effect": "Management cites ₹12,000-15,000 per tonne of EBITDA, above the company average.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And in bead wire, our nameplate capacity is about 30,000 tons, although some balancing equipments are still to be placed there."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of approvals, I think right now, we are supplying to cycle market and some non-OEM tyre customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "Bead wire, yes, I think generally this is a good range to consider for bead wire, Rs. 12,000 to Rs. 15.,000 is, I think, good enough."
+     }
+    ],
+    "watch": "The OEM approval process has not started and management admits it has not focused on this product."
+   },
+   {
+    "name": "Brass-coated hose wire",
+    "kind": "product",
+    "what": "Brass-coated hose wire is used to reinforce hydraulic hoses. It is made on the same 20,000-tonne specialty line as steel tyre cord and has been in commercial production since FY26. Its sales are used to cover the costs of the steel cord facility while cord approvals continue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production commenced in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 20,000 tonnes of capacity is shared with steel tyre cord, and no separate figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no separate capacity, volume or revenue for hose wire.",
+    "earnings_effect": "Management expects per-tonne EBITDA similar to steel tyre cord, above the core business.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also commenced commercial production of brass coated hose wire"
+     },
+     {
+      "doc": "T4",
+      "quote": "No, we are selling hose wire from this facility. That is where we are now trying to cover most of our main cost through selling hose wire."
+     },
+     {
+      "doc": "T1",
+      "quote": "For hose wire, we are looking at a better number because this comes in with our steel tyre cord."
+     }
+    ],
+    "watch": "Hose wire's scale is not disclosed and it shares a line with steel cord."
+   },
+   {
+    "name": "LRPC strands for infrastructure",
+    "kind": "product",
+    "what": "LRPC (low relaxation prestressed concrete) strands are used in bridges, flyovers and metro structures. They were launched at Dadri in December 2025 with 18,000 tonnes of capacity. They are now less than 1% of sales and earn little because the industry has excess capacity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched December 1, 2025 (F002).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales is stated only as less than 1%; capacity is 18,000 tonnes.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "LRPC is under 1% of sales today, and management treats it as a product that is good to have in the range rather than a growth driver.",
+    "earnings_effect": "Low margin. Management says LRPC generally earns ₹5,000-8,000 per tonne, but the company is not making much money on it now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sir, LRPC right now we are doing less than, I would say, it should be less than 1% of our total sales, LRPC."
+     },
+     {
+      "doc": "T1",
+      "quote": "Right now, LRPC is not a good product for us because there is excess capacity in the country."
+     },
+     {
+      "doc": "F002",
+      "quote": "we are pleased to inform that the Bansal Wire Industries Limited has announced the launch of new product at the Dadri plant"
+     }
+    ],
+    "watch": "Industry overcapacity may keep LRPC small and low-margin."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-13",
+    "what": "Trial purchase order for steel tyre cord",
+    "customer": "One of the largest tyre manufacturers (unnamed; T3 calls it a leading Indian tyre maker)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F027",
+    "quote": "the Company has successfully secured a trial purchase order for its product Steel tyre Cord from one of the largest tyre manufacturers in the industry."
+   },
+   {
+    "date": "2026-11-26",
+    "what": "Trial order for steel tyre cord from a second customer",
+    "customer": "Another reputed tyre manufacturer (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F047",
+    "quote": "the Company has received a trial order from another reputed tyre manufacturer in the industry for its product Steel Tyre Cord following a thorough evaluation of our samples"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-09",
+    "kind": "mou",
+    "with": "Ministry of Steel, Government of India (signed by wholly owned subsidiary BWI Steel Private Limited)",
+    "what": "MoU to take part in the Production Linked Incentive Scheme 1.2 for specialty steel",
+    "opens": "Possible government incentives for specialty steel production; the documents give no further detail on the scheme or its value.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "BWI Steel Private Limited, a Wholly Owned Subsidiary of Bansal Wire industries Limited has entered into a Memorandum of Understanding (MoU) with Ministry of Steel (Mos), Government of India, under Production Linked Incentive Scheme 1.2 for Specialty Steel on O9th February, 2026."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed equipment and technology suppliers",
+    "what": "Exclusive collaborations for steel tyre cord technology",
+    "opens": "Access to steel cord technology that management presents as a barrier to new entrants.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Technology also, we have exclusive collaborations, exclusive tie-ups with our suppliers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Wire-rod suppliers have switched output to TMT bars, causing a shortage of the company's main raw material and some lost production in October.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, in the last 1.5-2 months, a lot of our raw material suppliers have diverted their production from wire rods to TMT, creating a shortage in wire rod."
+   },
+   {
+    "condition": "Industrial gas prices stay high after the West Asia disruption. Costs are now passed on to customers, but the first 45 days of Q1 FY27 cut EBITDA to about ₹2 a kg.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Right now, it is almost 2.5x our regular price that was earlier in this situation."
+   },
+   {
+    "condition": "Rising steel prices gave a one-time inventory gain of about ₹200 per tonne in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Apart from that, this has also come from a one-time stock inventory gain because the prices of steel have shot up."
+   },
+   {
+    "condition": "Truck and bus tyres in India are moving to radial designs, which use steel cord, so demand for steel cord is growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And today, in the truck and bus segment, especially the radialization in India stands at about 60%."
+   },
+   {
+    "condition": "India has excess capacity in LRPC strands, which keeps margins thin.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Right now, LRPC is not a good product for us because there is excess capacity in the country."
+   }
+  ],
+  "summary": "Bansal Wire is still mainly a commodity steel-wire maker. The most meaningful new things are a branded B2C line of farm, fencing and poultry wire and a set of specialty wires for the tyre and auto industries. B2C is already about 10% of revenue at a higher margin (management now says at least 50% more EBITDA per tonne than B2B), and the company aims to raise it to about 25% of sales. In specialty wire, IHT spring wire turned EBITDA-positive in Q2 FY27, with OHT due by Q4 FY27; at 15,000 tonnes and ₹15,000-20,000 per tonne these could add about ₹22-30 crore of EBITDA, small against an annualised run-rate of roughly ₹420 crore. Steel tyre cord is the largest but least proven opportunity: two trial orders, a 20,000-tonne pilot worth about ₹260-280 crore of sales at full use, and a 2 lakh-tonne ambition that would need ₹2,000-2,500 crore of capex. Capacity is rising from 6.8 to about 8.3 lakh tonnes through 60,000 tonnes at Dadri and a 90,000-tonne Sanand plant in Gujarat, which is the company's first western-India plant. In the latest call, management raised B2C's margin premium, narrowed IHT/OHT EBITDA guidance to ₹15,000-20,000 per tonne, and reframed the 20% volume growth target as applying to H2 FY27 only. Still unproven: steel cord commercialisation and customer approvals, OEM approvals for bead wire, OHT commissioning, and whether wire-rod shortages hold back growth.",
+  "nothing_new_because": null
+ }
+}

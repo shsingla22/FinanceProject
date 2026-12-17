@@ -1,0 +1,747 @@
+{
+ "symbol": "IOLCP",
+ "stamp": "a09ebc6e0a9a90500990305595cad478",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:46",
+ "usage": {
+  "input": 126519,
+  "output": 13717,
+  "seconds": 109
+ },
+ "cost_usd": 0.780416,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2750.0,
+   "sales_prev_ttm_cr": 2171.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 795.0,
+   "sales_growth_latest_quarter": 0.39964788732394374,
+   "opm_pct": 14.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 765
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847864",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106783338",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751082",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645426",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539030",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838105",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739312",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — IOL Chemicals and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437123",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release Financial Results for the quarter and half year ended 30th September 2025\".",
+    "doc_id": "106437686",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461887",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — disclosure pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106508437",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — IOL Chemicals and Pharmaceuticals Limited has submitted to the Exchange, Outcome of the Board Meeting and submission of Un-Audited Financial Results for thequarter and ninemonths ended 31\"December 2025",
+    "doc_id": "106529857",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release Financial Results for the quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106530428",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106531967",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543614",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548465",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551459",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading Regulation), 2015'.",
+    "doc_id": "106560287",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading Regulation), 2015'.",
+    "doc_id": "106560307",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading Regulation), 2015'.",
+    "doc_id": "106561416",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading Regulation), 2015'.",
+    "doc_id": "106561442",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading Regulation), 2015'.",
+    "doc_id": "106562154",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577301",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106585031",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106615896",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — IOL Chemicals and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631313",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Fixed date of 39th Annual General Meeting of the Company and Book Closure of Register of Members",
+    "doc_id": "106631433",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release Financial Results for the quarter and year ended 31st March 2026\".",
+    "doc_id": "106632332",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106660062",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661037",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106697226",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — IOL Chemicals and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734319",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release Financial Results for the quarter ended 30th June 2026\".",
+    "doc_id": "106734927",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776321",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Dispatch of Reminder letter to shareholders to update KYC",
+    "doc_id": "106786307",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — EU-REACH Registration for Triacetin",
+    "doc_id": "106789345",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106793298",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — IOL Chemicals and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836998",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release Financial Results for the quarter and half year ended 30th September 2026 \".",
+    "doc_id": "106837459",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880535",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IOL Chemicals and Pharmaceuticals makes active pharmaceutical ingredients (APIs) and industrial chemicals at one integrated site at Barnala, Punjab, and sells to customers in more than 80 countries. Its main product is ibuprofen, where it holds global leadership and is backward-integrated into the key starting material isobutyl benzene. It also sells a growing range of other APIs: paracetamol, metformin, clopidogrel, pantoprazole, fenofibrate, minoxidil and others. On the chemicals side it makes ethyl acetate and acetic anhydride, plus intermediates it uses in its own APIs. In H1 FY27 pharmaceuticals were about 61% of revenue and chemicals (net of intersegment sales) about 39%. Non-ibuprofen APIs were 45% of pharmaceutical revenue in Q2 FY27, and exports were about 28% of H1 revenue.",
+  "new": [
+   {
+    "name": "Pharmaceutical formulations CDMO (contract tablet manufacturing)",
+    "kind": "business_line",
+    "what": "The company has built a contract formulation facility with capacity of 1,500 million tablets a year. It will turn its own APIs (ibuprofen, paracetamol and others) into bulk or blister-packed tablets for existing European customers, not under its own brand. The plant has EU-GMP certification and validation batches have been given to anchor customers. It is the company's first step forward from APIs into finished dosage forms.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced September 2026; facility installed in 2026 and EU-GMP certificate received in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 110,
+     "target": "around INR125 crores revenue from this CDMO business at a cost of INR110 crores; optimal utilisation in 18 to 24 months",
+     "market": null
+    },
+    "numbers_note": "Timing has slipped. The September 2026 call said commercialisation was expected in Q3 FY27. The 2 November 2026 call says commercialisation will be in FY28, with customer regulatory approval taking about a year. The Q2 presentation still shows FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management expects about ₹125 crore of revenue at full use of the ₹110 crore plant. That is about 4.5% of the ₹2,750 crore trailing sales, and a smaller share of a larger future base.",
+    "earnings_effect": "Management says CDMO margins will be better than API margins but gives no number.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have just entered this CDMO business just now. And as we projected, 1:1 asset turnover in the initial phase of this, because we incurred around INR110 crores, and we are expecting around INR125 crores revenue from this CDMO business at a cost of INR110 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Commercialization of CDMO, this is going to be commercialized in FY28. And the optimum level utilizations will happen in FY28 and '29."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, generally CDMO commands better than API. This will have better margin as compared to the API products."
+     }
+    ],
+    "watch": "Revenue depends on European customers completing their own regulatory filings, and the start date has already moved from Q3 FY27 to FY28."
+   },
+   {
+    "name": "Dedicated specialty chemical plant under long-term tolling contract",
+    "kind": "business_line",
+    "what": "The company has built a dedicated plant to make a new specialty chemical, one it has not made before, for a leading global chemical company. The work is under a long-term tolling (contract manufacturing) arrangement with cost-plus pricing, and the customer supplies the process. The plant was almost commissioned in early November 2026, with first batches expected that month. Management says it opens chemicals contract manufacturing as a new avenue.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Announced September 2026; first batches expected November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue figure is stated. The product and the customer are confidential.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The company states chemicals asset turnover of about 3x. On the ₹35 crore investment that implies roughly ₹105 crore, or about 4% of ₹2,750 crore sales. It could be less if the tolling fee is booked as a conversion charge only.",
+    "earnings_effect": "Cost-plus pricing; management says it gives visibility of realisations and profits. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Plant is almost commissioned and probably we will be starting batches maybe in the month of November."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the pricing arrangement isthe cost plus model."
+     }
+    ],
+    "watch": "It depends on a single unnamed customer, ramps up only as that customer requires, and no revenue size has been given."
+   },
+   {
+    "name": "Ibuprofen capacity expansion from 12,000 to 18,000 MTPA",
+    "kind": "capacity",
+    "what": "The company is building a fully backward-integrated 6,000 MTPA ibuprofen unit at Barnala, raising capacity by 50%. Existing ibuprofen capacity has run at 90-95% utilisation. Equipment has been ordered. Commissioning is targeted for Q3 or Q4 of FY28 (December 2027), with real benefit expected in FY29. About half the new output is meant for new API customers and half for the company's own CDMO tablets.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "Revenue is around 1.75x of the investment at peak utilization value; optimal utilisation above 80% in FY28-29",
+     "market": "Ibuprofen global growth rate is 3% to 4% every year"
+    },
+    "numbers_note": "Management describes the 1.5x-1.75x revenue-to-investment ratio as a general, non-firm rule of thumb that depends on prices.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹350 crore × 1.5-1.75 gives about ₹525-612 crore at peak, which is roughly 19-22% of ₹2,750 crore sales. Part of this volume will be consumed internally by the CDMO plant rather than sold as API.",
+    "earnings_effect": "Not stated for the project itself. Management expects about 15% ROCE for the company as a whole once all projects are implemented.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "The estimated project cost is approximately ₹350 Crore, which is proposed to be funded through internal accruals."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, some of the quantity, you can say 50-50, either 50% will go to the new customers and 50% of it will be consumed for my internal CMO supply."
+     },
+     {
+      "doc": "T2",
+      "quote": "Revenue is around 1.75x of the investment at peak utilization value, what we foresee."
+     }
+    ],
+    "watch": "A 50% capacity jump in a market growing 3-4% a year, with other suppliers also expanding, could pressure ibuprofen prices by the time the plant runs in FY29."
+   },
+   {
+    "name": "Non-ibuprofen API portfolio scaling",
+    "kind": "product",
+    "what": "APIs other than ibuprofen are growing quickly: paracetamol, clopidogrel, pantoprazole, metformin, fenofibrate, levetiracetam and minoxidil. Their share of pharma revenue rose from 18% in FY21 to 45% in Q2 FY27, with about 70% year-on-year growth in that quarter. The company now holds 22 CEPs and is pushing these products into regulated export markets.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over the past six years; accelerating in FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "non-Ibu segment will contribute around 50% to 55% of our API segment by FY29",
+     "market": null
+    },
+    "numbers_note": "45% of Q2 FY27 pharma revenue of about ₹472.8 crore is roughly ₹213 crore. That is about 27% of total Q2 sales of ₹795 crore; this figure is derived, not stated directly.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Non-ibuprofen APIs are already about 27% of company sales (45% of a pharma segment that is about 61% of sales). The target of 50-55% of the API segment would keep them above 25%.",
+    "earnings_effect": "Management expects margins equivalent to ibuprofen. It also says exports of products such as clopidogrel earn better realisations than domestic sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our non-ibuprofen portfolio maintained its growth momentum, registering approximately 70% Y-o-Y revenue growth during Q2 and contributing 45% of pharmaceutical revenue, compared with 38% in the corresponding quarter last year."
+     },
+     {
+      "doc": "T3",
+      "quote": "For FY '29 only after three to four years, we are expecting that non-Ibu segment will contribute around 50% to 55% of our API segment with good margin equivalent to the other Ibuprofen margins."
+     }
+    ],
+    "watch": "Most of these are commodity generics, so part of the recent growth rests on prices that rose after the war and have since stabilised or softened."
+   },
+   {
+    "name": "Large backward-integrated paracetamol plant (10,800 MTPA)",
+    "kind": "capacity",
+    "what": "In 2025 the company commissioned Unit-11, a fully backward-integrated and automated paracetamol plant. It raised capacity from 3,600 to 10,800 MTPA. Utilisation was about 55% in early FY27, and management expects about 70-75% by the end of FY27 and full utilisation in FY28. Paracetamol is the largest single driver of the non-ibuprofen portfolio.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Unit-11 commissioned in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 70% to 75% capacity utilization in FY 2027 itself and full capacity utilization in FY 2028",
+     "market": null
+    },
+    "numbers_note": "No paracetamol revenue figure is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither paracetamol revenue nor the price per tonne is stated, so its future share of sales cannot be sized from the documents.",
+    "earnings_effect": "Management expects higher utilisation to lower cost of production. Earlier, underused paracetamol capacity and lower prices had weighed on pharma margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And as of now we are operating at around 55% of enhanced capacity, which we expect, by the end of this financial year, will be reaching to around 70%."
+     },
+     {
+      "doc": "T4",
+      "quote": "And because we have started around three, four quarters ago, the increase in the capacity utilization will result in the lower cost of production."
+     }
+    ],
+    "watch": "Paracetamol prices have softened from their peak, and filling the remaining capacity depends on winning more domestic and export volume."
+   },
+   {
+    "name": "Triacetin (new chemical, 6,000 MTPA) with EU-REACH registration",
+    "kind": "product",
+    "what": "The company installed a 6,000 MTPA triacetin plant and began production after May 2026. In September 2026 it received EU-REACH registration, which allows exports across the European Union. Commercial export orders had not yet been placed as of November 2026; customers are still visiting the facility.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production began after May 2026; REACH registration September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around INR120 crores per year at steady state",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management puts steady-state revenue at about ₹120 crore, roughly 4.4% of ₹2,750 crore sales.",
+    "earnings_effect": "Not stated; management declines to give product-level margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Hello? Around INR120 crores per year."
+     },
+     {
+      "doc": "F029",
+      "quote": "This certification enables the Company to export Triacetin across all the countries in European Union."
+     }
+    ],
+    "watch": "No export orders yet, and the ramp-up depends on finding market penetration for a product the company has only just started making."
+   },
+   {
+    "name": "Minoxidil API",
+    "kind": "product",
+    "what": "Minoxidil was added to the API portfolio with 120 MTPA capacity in Unit-9B. It received an EDQM CEP in December 2025. The company first sold the intermediate in the merchant market and then targeted the final API for regulated international markets. A minor fire in June 2026 briefly suspended the unit for 8-10 days.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "CEP granted 4 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for minoxidil.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "the European Directorate for the Quality of Medicines & Health Care (EDQM) has granted a Certificate of Suitability for Company’s API product “MINOXIDIL” on 4th December 2025."
+     }
+    ],
+    "watch": "It is a small niche product with no disclosed sales, and the unit had a fire incident in June 2026."
+   },
+   {
+    "name": "China market access for clopidogrel",
+    "kind": "geography",
+    "what": "China's NMPA approved the company's clopidogrel bisulfate API in July 2026. This adds China to Europe, Brazil and other markets for this product; ibuprofen was approved in China earlier.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "14 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or target is given for China.",
+    "earnings_effect": "Not stated for China. Management says clopidogrel export realisations can be significantly better than domestic ones.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "the Centre for Drug Evaluation (CDE) of the National Medical Products Administration (NMPA), China, has approved the Company's API product “Clopidogrel Bisulfate”, on 14th July 2026."
+     }
+    ],
+    "watch": "An approval is not an order, and no Chinese sales have been reported."
+   },
+   {
+    "name": "Greenfield site on 101 acres (₹1,200-1,400 crore multi-year plan)",
+    "kind": "capacity",
+    "what": "The company bought 101 acres on the Chandigarh-Bathinda highway for a second integrated site, mixing APIs and chemicals on the same model as Barnala. Environmental clearance is in hand, most approvals are secured and initial base work has started. Products are not yet finalised, and spending is planned at about ₹200-250 crore a year over four to five years.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land purchased before FY26; approvals in progress through 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Broad mind set is around INR1,200 crores to INR1,400 crore",
+     "market": null
+    },
+    "numbers_note": "The planned investment is ₹1,200-1,400 crore spread over four to five years. It is separate from the ₹495 crore of projects at the existing site.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Products and timing are undefined, and most of the spending falls beyond three years, so no share of sales can be sized.",
+    "earnings_effect": "Not stated; to be funded from internal accruals.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Broad mind set is around INR1,200 crores to INR1,400 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "Most of the approvals are already secured and initial base work is also started, but the complete work will be started once we have all approvals in place."
+     }
+    ],
+    "watch": "No products have been chosen, and full construction waits on the remaining approvals."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-09",
+    "what": "Long-term tolling arrangement to make a new specialty chemical in a dedicated ₹35 crore plant, on cost-plus pricing",
+    "customer": "A leading global chemical company (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Third, we are also establishing a dedicated specialty chemical facility under a long-term tolling arrangement with a leading global chemical company."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "Validation batches supplied to anchor CDMO customers from the new formulation plant",
+    "customer": "Existing European API customers (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Already, validation batches are given to our anchor customers, and they are under -- from the new plant and made 1 quarter or 2 quarter for complete validation."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-02",
+   "doc": "T1",
+   "quote": "So, the order book means around 4 months to 6 months for every big customer and average order book size is around 4 quarters to 6 quarters."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-09",
+    "kind": "partnership",
+    "with": "A leading global chemical company (name confidential)",
+    "what": "Long-term tolling arrangement in which the customer provides and validates the process and the company manufactures in a dedicated plant",
+    "opens": "Contract manufacturing in specialty chemicals, which management says opens a route into chemicals CDMO",
+    "value_cr": 35,
+    "doc": "T1",
+    "quote": "Also, this opens us the opportunities for entering the CDMO business for the chemicals also."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Chemical prices and spreads rose after the US-Iran war in March 2026, and the ethyl acetate and acetic anhydride plants are running full",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have used 100% of appropriate capacity for both Ethyl Acetate, Acetic Anhydride, and prices are also better in this space."
+   },
+   {
+    "condition": "War-driven price spikes have since stabilised rather than kept rising",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Due to war, the prices were increased substantially in the month of March itself, but after that it is stable to some extent."
+   },
+   {
+    "condition": "Higher freight, power and fuel costs raised other expenses in Q2 FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, the other cost, logistic cost, which is due to high cost of shipping freight, which we have a capacity to pass on the customer in the coming months."
+   },
+   {
+    "condition": "Paracetamol prices have eased from their peak",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "In fact, from the prices of Paracetamol from peak during the last six months, they have softened down."
+   },
+   {
+    "condition": "API demand is shifting toward India as Western countries cut API investment, and some ibuprofen capacity has closed",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The demand is increasing, and we also expect the increase in the demand -- either maybe because of the reduced investment by the European countries for the last few years and investment is also coming in India and the demand from India is increasing."
+   }
+  ],
+  "summary": "The most meaningful new thing already in the numbers is the non-ibuprofen API portfolio. It is now 45% of pharma revenue, roughly a quarter of company sales, and grew about 70% in Q2 FY27, helped by the new 10,800 MTPA paracetamol plant that is still filling up. Two genuinely new businesses are just starting. The first is a ₹110 crore tablet CDMO plant for European customers, which management sizes at about ₹125 crore of revenue (around 4-5% of current sales) and which has slipped to FY28 commercialisation. The second is a ₹35 crore specialty chemical plant under a long-term cost-plus tolling contract with a global chemical company, with first batches in November 2026. A ₹350 crore ibuprofen expansion to 18,000 MTPA, due around December 2027, could add roughly ₹525-612 crore at peak on management's 1.5-1.75x rule of thumb. Triacetin (₹120 crore potential, REACH approved but no export orders yet) and minoxidil are smaller additions. Management says the three new projects together should add 25-30% to sales by FY29. It has raised FY27 guidance from 15-20% to 25%+ revenue growth at a 14-15% EBITDA margin and says CDMO will earn higher margins than APIs. Still unproven: CDMO customer approvals and timing, the size of the tolling business, and whether ibuprofen and paracetamol prices hold as the company and its peers add capacity.",
+  "nothing_new_because": null
+ }
+}

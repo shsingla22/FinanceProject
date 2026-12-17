@@ -1,0 +1,691 @@
+{
+ "symbol": "EDELWEISS",
+ "stamp": "57d624f5488ca7487285b13583f22507",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:50:50",
+ "usage": {
+  "input": 33127,
+  "output": 3675,
+  "seconds": 31
+ },
+ "cost_usd": 0.20600799999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10845.0,
+   "sales_prev_ttm_cr": 8285.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2199.0,
+   "sales_growth_latest_quarter": 0.18162278344975813,
+   "opm_pct": 18.0,
+   "industry": "Holding Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 511
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863610",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734874",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611305",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531747",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443626",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106436734",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106436752",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Earnings Update (in INR) of the Company for the second quarter and half year ended September 30, 2025'.",
+    "doc_id": "106436817",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Earnings Update (in US Dollars) of the Company for the second quarter and half year ended September 30, 2025.'.",
+    "doc_id": "106436826",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106439540",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Public Issue of Secured Non-convertible Debentures.",
+    "doc_id": "106456360",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Public Issue of Non-convertible Debentures\".",
+    "doc_id": "106461624",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Early Closure of the Public Issue of Secured Redeemable Non-convertible Debentures.",
+    "doc_id": "106464333",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106470721",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — EDELWEISS: Disclosure under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106502564",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Edelweiss Financial Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527864",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Edelweiss to bring in Carlyle as Strategic Majority Investor for its Housing Finance Business.",
+    "doc_id": "106527920",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Edelweiss to bring in Carlyle as Strategic Majority Investor for its Housing Finance Business. Carlyle to invest INR 2,100 Cr (approximately USD 230M) in Nido Home Finance\".",
+    "doc_id": "106527931",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Earnings Update (in INR) of the Company for the third quarter and nine months period ended December 31, 2025'.",
+    "doc_id": "106527956",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Earnings Update (in US Dollars) of the Company for the third quarter and nine months period ended December 31, 2025'.",
+    "doc_id": "106527962",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Please find attached herewith a presentation titled \"Understanding the P&L of the Company\" (in INR).'.",
+    "doc_id": "106527964",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'a presentation titled \"Understanding the P&L of the Company\" (in US Dollars).'.",
+    "doc_id": "106527969",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'a presentation titled \"Our journey, presented through numbers and charts\" (in INR)'.",
+    "doc_id": "106527975",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'a presentation titled \"Our journey, presented through numbers and charts\" (in US Dollars)'.",
+    "doc_id": "106527979",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Public issue of Non-convertible Debentures'.",
+    "doc_id": "106543007",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 2, 2026, titled \"Edelweiss Financial Services Limited announces &#8377;3,500 Million Public Issue of Secured Redeemable Non-Convertible Debentures (NCDs).\"",
+    "doc_id": "106547967",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Update on EAAA Alternatives India Limited'.",
+    "doc_id": "106552446",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Disclosure under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding IPO of EAAA India Alternatives Limited'.",
+    "doc_id": "106598915",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Edelweiss Financial Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and recommendation of dividend.",
+    "doc_id": "106605496",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Recommendation of Dividend'.",
+    "doc_id": "106605506",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106605511",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Earning Update in Rs for the quarter and year ended March 31, 2026'.",
+    "doc_id": "106605542",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Earning Update in US Dollar for the quarter and year ended March 31, 2026'.",
+    "doc_id": "106605548",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106605681",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Grant of Stock Appreciation Rights'.",
+    "doc_id": "106645810",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Public issue of Non-convertible Debentures'.",
+    "doc_id": "106651634",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — the press release tilted Edelweiss Financial Services Limited announces &#8377;3,000 million Public Issue of Secured Redeemable Non-Convertible Debentures (NCDs), issued by the Company.",
+    "doc_id": "106657210",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661194",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106680322",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106689724",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Approval of the unaudited Financial Results of the Company (both Consolidated and Standalone) for the first quarter ended June 30, 2026 and raising of funds by way of public issue of Non-convertible Debentures.",
+    "doc_id": "106728350",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Earnings update'.",
+    "doc_id": "106728407",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Earnings Update in US Dollars'.",
+    "doc_id": "106728416",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Business Update'.",
+    "doc_id": "106728420",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Business Updates in US Dollars'.",
+    "doc_id": "106728427",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106753063",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Allotment of Equity Shares under Edelweiss Employees Stock Incentive Plan, 2011",
+    "doc_id": "106767919",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — ''.",
+    "doc_id": "106768545",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015",
+    "doc_id": "106769323",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Public Issue Of Non-Convertible Debentures'.",
+    "doc_id": "106778242",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106781141",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Press Release'.",
+    "doc_id": "106785786",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation under the Securities and Exchange Board of India (Listing Obligationsand Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106794254",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation regarding transaction closure Nido Home Finance Limited'.",
+    "doc_id": "106794325",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — '31st Annual General Meeting - Presentation'.",
+    "doc_id": "106798709",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Intimation Under The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106799037",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — 'Disclosure under the Securities and Exchange Board of India (Listing Obligations andDisclosure Requirements) Regulations 2015 regarding IPO of EAAA India Alternatives Limited.'",
+    "doc_id": "106822690",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — 'Disclosure under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 in respect of price band of IPO of EAAA India Alternatives Limited.'",
+    "doc_id": "106822744",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — IPO of EAAA India Alternatives Limited",
+    "doc_id": "106834150",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Allotment of Equity Shares under Edelweiss Employees Stock Incentive Plan, 2011 and Edelweiss Employees Stock Appreciation Rights Plan, 2019",
+    "doc_id": "106835209",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — Disclosure under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations 2015 regarding IPO of EAAA India Alternatives Limited.",
+    "doc_id": "106839420",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation — Resignation of Mr Venkatchalam Ramaswamy as Non- Executive Director of the company w.e.f. November 11, 2026.",
+    "doc_id": "106856000",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Receipt of request from Mr. Venkatachalam Ramaswamy and Ms. Aparna T. C., seeking reclassification from the \"Promoter / Promoter Group\" category to the \"Public\" category '.",
+    "doc_id": "106856001",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106856182",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Edelweiss Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858555",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Earnings Update (in INR)'.",
+    "doc_id": "106858579",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Earnings Update (in USD)'.",
+    "doc_id": "106858583",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Business Update (in INR) of Zuno General Insurance Limited, a subsidiary of the Company.'",
+    "doc_id": "106858590",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Business Update (in US Dollars) of Zuno General Insurance Limited, a subsidiary of the Company.'",
+    "doc_id": "106858597",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Assignment of long-term credit rating of AA-/Stable to ECap Equities Ltd, a whollyowned subsidiary of the Company'.",
+    "doc_id": "106859587",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — Public Issue Of Non-Convertible Debentures",
+    "doc_id": "106883131",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — Acquisition of Shares by Mr. Rashesh Shah, Promoter of the Company.",
+    "doc_id": "106884464",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"Edelweiss Financial Services Limited announces &#8377;3,000 million Public Issue of Secured Redeemable Non-Convertible Debentures (NCDs).\".",
+    "doc_id": "106886177",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Edelweiss Financial Services is a listed holding company. It owns subsidiaries in financial services: EAAA India Alternatives (alternative asset management, total income of ₹963.76 crore in FY2025-26, listed through an IPO in October 2026), Edelweiss Asset Management (mutual fund), Edelweiss Life Insurance, Zuno General Insurance, ECap Equities and, until September 2026, a majority of Nido Home Finance (housing finance). The documents do not give each segment's share of consolidated sales, which were ₹10,845 crore over the four quarters to September 2026, up from ₹8,285 crore a year earlier. The company also funds itself through repeated retail issues of secured NCDs. The five call 'transcripts' provided are only cover letters linking to the company website, so there is no management commentary to draw on.",
+  "new": [
+   {
+    "name": "US subsidiary: Edelweiss Investments & Advisory Services Inc.",
+    "kind": "geography",
+    "what": "Edel Investments, a wholly owned subsidiary, incorporated a wholly owned US subsidiary on July 2, 2026. It is the only step into a new geography shown in the documents. Nothing is disclosed about its business plan, capital, clients or revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporated July 2, 2026 (disclosed July 7, 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for this entity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no capital, revenue, target or plan for the US entity, so it cannot be sized against consolidated sales of ₹10,845 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "Edel Investments Limited, a wholly owned subsidiary of the Company, has incorporated a wholly owned subsidiary, Edelweiss Investments & Advisory Services Inc., in the United States of America (USA) on July 2, 2026 (communication received on July 7, 2026)."
+     }
+    ],
+    "watch": "This is only an incorporation; there is no evidence yet of clients, assets or revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-25",
+    "kind": "partnership",
+    "with": "CA Sardo Investments (an affiliate of The Carlyle Group) and Salisbury Investments (Aditya Puri family vehicle)",
+    "what": "The group sold 45% of Nido Home Finance to the buyers, and the buyers also subscribed to new Nido equity and warrants. The agreements were signed February 10, 2026 and the deal closed September 25, 2026. After the deal the buyers hold about 73% of Nido.",
+    "opens": "A strategic majority investor and fresh capital for the housing finance business. In practice Edelweiss becomes a minority holder, so this reduces its own housing finance exposure rather than opening a new business.",
+    "value_cr": 2000,
+    "doc": "F048",
+    "quote": "The total investment by the Buyers in Nido is over Rs. 2,000 crores through a combination of primary capital infusion and secondary purchase."
+   },
+   {
+    "date": "2025-12-17",
+    "kind": "partnership",
+    "with": "WestBridge Capital (through Setu AIF Trust, Konark Trust and MMPL Trust)",
+    "what": "The company sold 15% of Edelweiss Asset Management and Edelweiss Trusteeship: 10% was transferred in December 2025 and the remaining 5% on June 29, 2026.",
+    "opens": "A financial investor in the mutual fund business. The sale value is not stated.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "the Company and Edelweiss Securities & Investments Private Limited, a wholly owned subsidiary, has on June 29, 2026, transferred the remaining 5% of the paid-up equity share capital of ETCL and EAML, respectively, to the Buyers on receipt of consideration commensurate to such stake per initial intimation."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The insurance regulator IRDAI warned Edelweiss Life Insurance for breaching expense-of-management rules in FY2024-25 and barred it from opening new places of business for six months.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F041",
+    "quote": "The IRDAI has directed ELI not to open new place of business for a period of six months from the date of the Order."
+   }
+  ],
+  "summary": "The documents show very little that is genuinely new in the operating business. The only new venture is a US subsidiary incorporated in July 2026, with no stated plan, capital or revenue. The year's main events are monetisations, not new businesses. Carlyle and the Aditya Puri family took about 73% of Nido Home Finance through a deal worth over ₹2,000 crore that closed September 25, 2026. WestBridge bought 15% of the mutual fund business. EAAA India Alternatives listed through an IPO in which a group subsidiary sold 72,07,207 shares at ₹1,665 each, about ₹1,200 crore. These deals raise cash and may shrink consolidated sales as Nido leaves the group, but the documents do not quantify that effect. Funding continues through roughly quarterly retail NCD issues, with the top effective yield at 10.25% in the December 2026 issue versus 10.00% in September. The call transcripts are only cover letters, so there is no management guidance to test.",
+  "nothing_new_because": null
+ }
+}

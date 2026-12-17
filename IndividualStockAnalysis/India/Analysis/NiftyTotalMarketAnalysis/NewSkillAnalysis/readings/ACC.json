@@ -1,0 +1,663 @@
+{
+ "symbol": "ACC",
+ "stamp": "e97ec4311ec0cdf8c7b5a531daeac095",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:16",
+ "usage": {
+  "input": 161149,
+  "output": 10252,
+  "seconds": 82
+ },
+ "cost_usd": 0.849636,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 25126.0,
+   "sales_prev_ttm_cr": 24179.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5689.0,
+   "sales_growth_latest_quarter": -0.052622814321398814,
+   "opm_pct": 7.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 336
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842208",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722829",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616173",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520428",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834173",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713534",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"\"Adani Cement and Coolbrook to deploy world s first commercial RotoDynamic Heater to advance cement decarbonization\".\".",
+    "doc_id": "106438567",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \" \" Adani Cement is the First Indian Cement Company to become a Taskforce on Nature-related Financial Disclosures (TNFD) Adopter\"\".",
+    "doc_id": "106443389",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Change in Management — the change in management (Key Managerial Personnel) of the Company.",
+    "doc_id": "106452238",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106458489",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106459180",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106459406",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Resignation — Resignation of Mr. Navin Malhotra as Chief Sales and Marketing Officer, Senior Management Personnel (SMP) of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462496",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Update on ESG Ratings by NSE Sustainability Ratings and Analytics Limited for the Financial year 2025.",
+    "doc_id": "106467331",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Amalgamation/Merger — the approval of Scheme of Amalgamation of ACC Limited (Amalgamating Company) with Ambuja Cements Limited (Amalgamated Company).",
+    "doc_id": "106474241",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106484258",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106484261",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — 'Specimen notice to the shareholders for unpaid/unclaimed dividend '.",
+    "doc_id": "106508669",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — ACC Limited has submitted to the Exchange, the Unaudited financial results for the quarter and nine months ended on December 31, 2025.",
+    "doc_id": "106509476",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"ACC delivers robust performance in Q3 FY26\".",
+    "doc_id": "106509480",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — outcome of Board Meeting held on 28th January 2026 inter-alia containing the change in Senior Management Personnel.",
+    "doc_id": "106509486",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'ESG Ratings'.",
+    "doc_id": "106566232",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "General Updates — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106587464",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Intimation Regarding Second 100 Days Campaign - ''''Saksham Niveshak'''''.",
+    "doc_id": "106598571",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — ACC Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106605958",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"ACC Delivered Sustained Q4 FY 26 Performance\".",
+    "doc_id": "106606002",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.'.",
+    "doc_id": "106649759",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Amalgamation/Merger — Receipt of Observation Letters with ''no adverse observations'' from the BSE Limited and ''No Objection'' from The National Stock Exchange of India Limited in relation to the Scheme of Amalgamation of ACC Limited (Amalgamating Company) with Ambuja Cements Limited (Amalgamated Company).",
+    "doc_id": "106655228",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation — Resignation of Ms Madhavi Isanaka as Chief Digital Officer (Senior Management Personnel) of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682243",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682308",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — ACC Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106709665",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"ACC begins FY 27 with resilient Q1 Performance .\".",
+    "doc_id": "106709672",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Acquisition — The Board of Directors of the Company at its meeting held on today i.e. 24th July 2026, inter alia considered and approved the acquisition of a 26% of stake of Amplus Andhra Private Limited.",
+    "doc_id": "106709681",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the update in respect of Scheme of Amalgamation of ACC Limited \"Amalgamating Company\" with Ambuja Cements Limited \"Amalgamated Company\".",
+    "doc_id": "106716104",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106726329",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Commissioning of Project.",
+    "doc_id": "106803652",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Appointment — Appointment of Mr Vivek Paul as Non- Executive Nominee Director of the company w.e.f. October 06, 2026.",
+    "doc_id": "106808911",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — ACC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830131",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"ACC Builds Momentum with Improved Trade Mix, Capacity Expansion and Progress on One Cement Platform\".",
+    "doc_id": "106830146",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Change in the Corporate Office Address of Registrar and Share Transfer Agent (RTA) of the Company i.e. Kfin Technologies Limited.",
+    "doc_id": "106846665",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106864767",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ACC Ltd. makes and sells grey cement, mainly through dealers and retailers ('trade'), which was 78% of its Q2 FY27 volume. It also sells to institutional buyers and runs a ready-mix concrete (RMC) business. It is a subsidiary of Ambuja Cements (Adani group), which holds 50.05%, and it buys and sells cement with Ambuja under a master supply agreement (MSA). In Q2 FY27 ACC sold 9.7 MnT of cement, with revenue of ₹5,689 crore and operating EBITDA of ₹401 crore, a 7.0% margin or ₹414 per tonne. Premium products were 47% of trade sales and blended cement was 85% of volume. The documents give no split of sales by segment. The call transcripts and presentations in this file are Ambuja Cements group documents, filed by ACC.",
+  "new": [
+   {
+    "name": "Amalgamation of ACC into Ambuja Cements ('One Cement Platform')",
+    "kind": "acquisition",
+    "what": "On 22 December 2025 the board approved a scheme under which ACC merges into its parent, Ambuja Cements, so ACC will stop existing as a separate listed company. The exchanges gave no-objection letters on 4 June 2026, shareholders approved in September 2026, and the scheme now goes to the NCLT for final sanction. This is the largest change for an ACC shareholder, because the holding will become a share of the whole Ambuja group.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 22 December 2025; shareholder approvals on 28-29 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected completion by Jan'27 (P1); 'we expect completion of the mergers within this financial year' (T1)",
+     "market": null
+    },
+    "numbers_note": "The swap ratio and valuation are not given in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This changes the corporate structure rather than adding a revenue line. Once the merger completes, ACC's sales become part of Ambuja consolidated revenue (₹9,197 crore in Q2 FY27).",
+    "earnings_effect": "Management says the merger is expected to be EPS accretive for Ambuja, partly through a more efficient tax position. No figure is given for the effect on ACC holders.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "has approved the Scheme of Amalgamation of ACC Limited (“Amalgamating Company”) with Ambuja Cements Limited (“Amalgamated Company”)"
+     },
+     {
+      "doc": "T1",
+      "quote": "Following strong shareholder support, the proposed merger of ACC and Orient Cement with Ambuja Cement will now proceed to NCLT for the final approvals."
+     }
+    ],
+    "watch": "Final NCLT and regulatory approval are still pending, and the documents state neither the exchange ratio nor how value is split between ACC and Ambuja holders."
+   },
+   {
+    "name": "New grinding capacity at Salai Banwa (UP) and Kalamboli (Maharashtra)",
+    "kind": "capacity",
+    "what": "ACC commissioned a 2.4 MTPA greenfield cement grinding unit at Salai Banwa in Uttar Pradesh. Its subsidiary Bulk Cement Corporation added 1.0 MTPA at Kalamboli near Mumbai. Together they add 3.4 MTPA, which commenced commercial production in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commissioned in Q2 FY27 (intimation filed 30 September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Salai Banwa (UP) and Kalamboli (MH) expansion will add 3.4 MTPA capacity",
+     "market": null
+    },
+    "numbers_note": "ACC's total cement capacity and the capex for these units are not stated in these documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "3.4 MTPA is about 8% of ACC's FY26 sales volume of 43.9 MnT if the units run fully. Part of ACC's volume is MSA trade with Ambuja, so the net addition to sales is uncertain.",
+    "earnings_effect": "Management says plants placed closer to markets cut freight lead and logistics cost. No margin figure is given for these units.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "Capacity Expansion: Salai Banwa (UP) and Kalamboli (MH) expansion will add 3.4 MTPA capacity in Q1FY’27."
+     },
+     {
+      "doc": "F030",
+      "quote": "Bulk Cement (Corporation) India Limited, a subsidiary of the Company Limited has successfully commissioned 3.00 Million Ton Per Annum (MTPA) Cement Blending Unit (additional Cement Capacity 1.00 MTPA) at Kalamboli, Dist. Raigad, Maharashtra."
+     }
+    ],
+    "watch": "Group utilisation was only about 61-62% in Q2, so new capacity adds sales only if demand and the trade push absorb it; a deficient monsoon and drought are risks."
+   },
+   {
+    "name": "Group 29.7 MTPA second-wave expansion programme",
+    "kind": "capacity",
+    "what": "The Ambuja group, which ACC is merging into, has awarded work on 14 projects. These add 29.7 MTPA of cement and 10.3 MTPA of clinker capacity across the West, East and North, taking group capacity from 113.5 to 149 MTPA by FY29 and 155 MTPA by FY30 with debottlenecking. Equipment has been ordered and completion is targeted between May 2027 and December 2028. This reverses the May 2026 stance (T3), when management paused new projects to fix execution and costs first.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in the Q2 FY27 call on 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 14500,
+     "target": "by FY29, 149 million metric tons and by FY '30, 155 million metric tons",
+     "market": "FY27 cement demand growth of 6-7% (P1)"
+    },
+    "numbers_note": "The ₹14,500 crore capex is for the group programme. Only the Kalyan and Amravati units are said to be fed from Maratha; which units, if any, would sit in ACC is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "At group level 29.7 MTPA is about 26% more than the current 113.5 MTPA. How much falls to ACC before the merger is not stated, and after the merger ACC is part of the whole group.",
+    "earnings_effect": "Management says it will be funded from internal cash flows and cost-efficient because most units are brownfield using existing clinker. No return figure is given beyond an earlier stated 18% project IRR hurdle (T3).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am happy to share we have 14 expansion projects to add approximately 30 million tons of cement and 10.3 million tons of clinker capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "closer to INR14,500 crores will be what we require for this 30 million tons, which has a combination of IUs and GUs."
+     }
+    ],
+    "watch": "The group has a record of project delays (Maratha clinker line, Warisaliganj), and analysts flagged that about 20 MTPA is bunched into March-May 2028."
+   },
+   {
+    "name": "Sale of surplus renewable power and fly ash",
+    "kind": "business_line",
+    "what": "The group's 973 MW of renewable capacity produces more power than its plants can draw until grid connectivity is complete. The surplus is sold and booked as other operating income. Fly ash obtained under a long-term group contract is also sold.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Power sales of about ₹70 crore in Q4 FY26; first shown separately in the Q1 FY27 presentation",
+    "numbers": {
+     "revenue_cr": 161,
+     "revenue_period": "Q2 FY27 (Ambuja consolidated: ₹136 crore green power plus ₹25 crore fly ash)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "not more than 10% will be used for selling and rest we will be actually consuming for our own requirement",
+     "market": null
+    },
+    "numbers_note": "Figures are for the Ambuja group, not ACC alone. The revenue figure is the sum of the two stated amounts.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹161 crore is about 1.8% of Ambuja's Q2 revenue of ₹9,197 crore. Management intends to consume most of this power in-house, so the sold share should shrink.",
+    "earnings_effect": "Management says operating cost on power sales is 'hardly 5%', and the two together added about ₹97 per tonne of EBITDA in Q2. In-house consumption is said to save more than selling.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenue coming from the green power sales is closer to INR136 crores for the second quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Shravan, the fly ash revenue is closer to around INR25 crores, the number what we have."
+     },
+     {
+      "doc": "T2",
+      "quote": "But the ultimate objective is to consume 100% in-house."
+     }
+    ],
+    "watch": "This is a transitional income stream that is meant to shrink as plants are connected to the grid."
+   },
+   {
+    "name": "Coolbrook RotoDynamic Heater kiln electrification",
+    "kind": "technology",
+    "what": "The group will be the first cement maker globally to deploy Coolbrook's RotoDynamic Heater commercially. The unit is at the Boyareddypalli plant in Andhra Pradesh and runs on the group's renewable power to replace fossil heat.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement announced 12 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "reduce ~60,000 tonnes of CO₂ emissions annually with a potential to increase 10x in due course",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and emissions technology, not a revenue line; no financial figure is given.",
+    "earnings_effect": "Not stated. Management says it supports higher alternative-fuel use.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "This commercial deployment is expected to directly reduce ~60,000 tonnes of CO₂ emissions annually with a potential to increase 10x in due course."
+     }
+    ],
+    "watch": "This is a first-of-its-kind commercial deployment, so cost and reliability are unproven."
+   },
+   {
+    "name": "Ready-mix concrete growth",
+    "kind": "business_line",
+    "what": "ACC's RMC business continues to grow: 1.07 Mn m³ in Q2 FY27, up 19% year on year, from about 125 plants. Management expects growth to accelerate, but margins have fallen to about 7% from 14-15% last year.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Existing business; record quarterly volume of 1.14 Mn m³ in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect the pace of growth in the ready-mix concrete business to accelerate in the coming quarters.",
+     "market": null
+    },
+    "numbers_note": "Growth is in volume. RMC revenue is not stated. Q4 FY26 RMC EBITDA was ₹102 crore (F020).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "RMC revenue is not stated, so its share of ACC's ₹25,126 crore of sales cannot be sized.",
+    "earnings_effect": "The latest RMC EBITDA margin is about 7%, roughly ACC's overall margin and down from 14-15% a year ago.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "Ready-Mix Concrete achieved quarterly volume of 1.07 Mn m³ in Q2 FY'27, registering 19% YoY growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, I think closer to 7%."
+     }
+    ],
+    "watch": "Margins halved within a year, and management gave no clear reason."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-22",
+    "kind": "acquisition",
+    "with": "Ambuja Cements Limited (parent)",
+    "what": "Scheme to amalgamate ACC into Ambuja",
+    "opens": "A single 'One Cement Platform' with simpler structure and operating synergies, as management describes it",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "has approved the Scheme of Amalgamation of ACC Limited (“Amalgamating Company”) with Ambuja Cements Limited (“Amalgamated Company”)"
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "acquisition",
+    "with": "Amplus Andhra Power Private Limited",
+    "what": "Board approved acquiring 26% of the equity",
+    "opens": "Not stated in the excerpt provided",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Acquisition of 26% Equity shares in Amplus Andhra Power Private Limited."
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "technology_tie_up",
+    "with": "Coolbrook",
+    "what": "Commercial deployment of the RotoDynamic Heater at the Boyareddypalli plant",
+    "opens": "Kiln electrification powered by renewable energy",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "This commercial deployment is expected to directly reduce ~60,000 tonnes of CO₂ emissions annually with a potential to increase 10x in due course."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Adani group thermal power plants",
+    "what": "Long-term fly ash supply agreement covering about 20 million tonnes",
+    "opens": "Low-cost fly ash for blended cement, plus surplus that can be sold",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "For right now, for example, 20 million tons of fly ash is what I have tied up with the group thermal power plants."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "West Asia conflict has raised petcoke, coal, diesel and packing costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The total cost stood at INR4,410 per metric ton. However, if I exclude the impact of geopolitical conflict, it comes to around INR4,182 per ton on a normalized basis."
+   },
+   {
+    "condition": "Deficient monsoon, with drought declared in key states",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And you are right, the states have actually declared drought. So obviously, there will be repercussion of that and maybe with some lag."
+   },
+   {
+    "condition": "Cement price increases in October 2026",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Meanwhile, we have seen a good traction this month where we already have realized INR10 per bag."
+   },
+   {
+    "condition": "GST on cement cut from 28% to 18%",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "GST: Reduced from 28% to 18% on cement, supporting affordability and demand"
+   },
+   {
+    "condition": "Rail incentive scheme for bulk (BCFC) wagon movement",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And as you know, that Government of India also has come out with a specific incentive scheme for the BCFC."
+   }
+  ],
+  "summary": "The most important new thing for an ACC shareholder is structural: ACC is being merged into its parent, Ambuja Cements. Shareholders approved in September 2026 and completion is expected by January 2027, subject to NCLT sanction. The swap ratio and value split are not in these documents. On the business side, ACC commissioned 3.4 MTPA of new grinding capacity at Salai Banwa and Kalamboli, about 8% of its FY26 volume of 43.9 MnT. The group has also announced a ₹14,500 crore, 29.7 MTPA expansion, reversing the capex pause it described in May 2026. The rest is incremental: surplus renewable power and fly ash sales of about ₹161 crore a quarter at group level, which management intends to shrink by consuming in-house; the Coolbrook kiln electrification pilot; and steady RMC volume growth at a low ~7% margin. Earnings are under pressure now. ACC's Q2 margin was 7% and sales fell 5.3% year on year, hit by fuel and diesel costs from the West Asia conflict and a weak monsoon, which outweigh the small price gains. What remains unproven is execution of the expansion on time, how fast new and acquired capacity fills, and the terms of the merger for ACC holders.",
+  "nothing_new_because": null
+ }
+}

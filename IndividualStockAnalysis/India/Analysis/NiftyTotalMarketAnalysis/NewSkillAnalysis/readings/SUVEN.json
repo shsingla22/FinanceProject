@@ -1,0 +1,534 @@
+{
+ "symbol": "SUVEN",
+ "stamp": "f0ce7b5c4c1634d8f4bb762c164b52a1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:50",
+ "usage": {
+  "input": 96640,
+  "output": 6621,
+  "seconds": 52
+ },
+ "cost_usd": 0.51898,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10.0,
+   "sales_prev_ttm_cr": 6.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1.0,
+   "sales_growth_latest_quarter": 0.0,
+   "opm_pct": -9242.0,
+   "industry": "Healthcare Research, Analytics & Technology",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 599
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Suven Life Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436664",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Suven Life Sciences achieved 100% Patient Enrolment Milestone in Phase-2b Clinical Trial of Ropanicant for Major Depressive Disorder (MDD), more than Two Months Ahead of Schedule\".",
+    "doc_id": "106465846",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Suven Life Sciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511032",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 29, 2026. Allotment of 44,77,612 Equity Shares of the Company on preferential basis upon conversion 44,77,612 fully paid warrants",
+    "doc_id": "106511049",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Resignation — Resignation of Mr. Shrenik Soni as Company Secretary & Compliance Officer of the company w.e.f. January 30, 2026.",
+    "doc_id": "106511073",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Ms. Sangeetha Laxmi Kandari (ICSI M. No. A40736) as Company Secretary & Compliance Officer of the company w.e.f. February 02, 2026.",
+    "doc_id": "106511085",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 06, 2026 on ALLOTMENT OF 3,17,68,764 EQUITY SHARES OF THE COMPANY ON PREFERENTIAL BASIS",
+    "doc_id": "106551242",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Suven Life Sciences Reaches 76% Enrollment milestone in Global Phase 3 Masupirdine (SUVN-502) Trial for Agitation in Alzheimer s Dementia\".",
+    "doc_id": "106618485",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Suven Life Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620291",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Suven Life Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620408",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Suven Life Sciences Limited has informed the Exchange rectification order for assesment year 2020-21",
+    "doc_id": "106647083",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Suven Life Sciences Reports Positive DSMB Safety Review and Interim Analysis from Ongoing Global Phase 3 Study of Masupirdine in Alzheimer's Disease Agitation at 50% study completers Study to Continue Unchanged\".",
+    "doc_id": "106654576",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"Suven Life Sciences announces three poster presentations on Samelisant (SUVN-G3031), including global Phase-3, AWAKE Narcolepsy Study at the SLEEP-2026 Annual Meeting being held at Baltimore, USA\".",
+    "doc_id": "106661818",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"Suven Life Sciences announces successful completion and topline results of First-in-Human (FIH) Phase-1 clinical study of SUVN-I6107, a Muscarinic M1 Positive Allosteric Modulator (M1-PAM) and its advancement into Phase-2 clinical development\".",
+    "doc_id": "106664026",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Suven Life Sciences announces Positive Topline results from Phase-2b clinical Proof-of-Concept trial of Ropanicant for the treatment of Major Depressive Disorder\".",
+    "doc_id": "106665448",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Press Release — a press release dated Jun 22, 2026, titled \"Suven Life Sciences to showcase its Differentiated CNS Clinical Candidates and Partnering Strategies at BIO International Convention 2026, 22-25, June 2026, San Diego, USA.\".",
+    "doc_id": "106669181",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 08, 2026.",
+    "doc_id": "106690310",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Change in Management — re-appointment of Dr. Vajja Sambasiva Rao effective from January 21, 2027 for a second term of 5 (five) years",
+    "doc_id": "106690347",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Incorporation of Wholly owned Subsidiary (WOS) In Singapore",
+    "doc_id": "106690358",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — revised outcome of Board Meeting - Incorporation of Wholly owned Subsidiary (WOS) in Singapore",
+    "doc_id": "106690720",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Suven Life Sciences to Present Five Scientific Posters, Including Global Phase-3 Masupirdine Study Updates and Usmarapride Phase-2 clinical development program at Alzheimer's Association International Conference (A Global Forum to Advance Dementia Science) AAIC-2026 during 12-15 July, 2026 in London, UK.\".",
+    "doc_id": "106693269",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Business Responsibility and Sustainability Report for F.Y 2025-26",
+    "doc_id": "106716774",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Letter to Shareholders regarding Annual Report 2025-26",
+    "doc_id": "106716824",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Suven Life Sciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728256",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Suven Life Sciences Announces Completion of Patient Enrollment in Global Phase-3 Study of Masupirdine (SUVN-502) for Agitation Associated with Alzheimer s Dementia (AAD)\".",
+    "doc_id": "106767515",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Suven Life Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846841",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Suven Life Sciences to Present Seven Scientific Posters Highlighting Its CNS Drug Discovery and Development Pipeline at Neuroscience 2026 (SfN), Washington DC, USA\".",
+    "doc_id": "106856258",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Please find enclosed News Release of our Company\".",
+    "doc_id": "106861848",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release (Revised) — a revised press release dated November 16, 2026, titled \"Please find enclosed the Revised News Release of our Company\".",
+    "doc_id": "106861978",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — Please find enclosed News Release of our Company",
+    "doc_id": "106871493",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change In Corporate Office Address Of The Company'S Registrar And Share Transfer Agent",
+    "doc_id": "106875476",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884930",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Suven Life Sciences is a clinical-stage drug developer that discovers and develops new chemical entities for central nervous system disorders: Alzheimer's agitation, narcolepsy, depression and cognitive disorders. It has no marketed product. All of its revenue, ₹7.11 crore consolidated in FY26 and about ₹10 crore in the four quarters to September 2026, comes from scientific research and technical services sold to pharmaceutical and life-sciences companies. The annual report puts these services at 100% of turnover. Its spending is dominated by clinical trials run through its US subsidiary, Suven Neurosciences Inc. Consolidated R&D expense was ₹248.19 crore and the consolidated loss was ₹276.34 crore in FY26.",
+  "new": [
+   {
+    "name": "Masupirdine (SUVN-502) global Phase 3 in Alzheimer's agitation",
+    "kind": "product",
+    "what": "Masupirdine is the company's most advanced molecule. It is in a global Phase 3 trial in the USA and Europe for agitation and aggression in Alzheimer's-type dementia. In June 2026 the data safety monitoring board's interim review at 50% of study completers left the study unchanged. Patient enrolment was completed in September 2026, and topline data is expected in Q1/Q2 2027. If the trial succeeds, it would be the company's first route to product revenue, which it has never had.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Phase 3 ongoing through FY26; enrolment completed per the press release of 3 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Anticipated Last Patient Last Visit (Jan-2027); Topline data (Q2-2027)",
+     "market": "Agitation and aggression affects an estimated 40-50% of people living with Alzheimer's disease"
+    },
+    "numbers_note": "The Board's Report dated May 2026 says enrolment had reached 76%. The later corporate overview says over 95%. The 3 September 2026 filing reports enrolment completed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, pricing or partnering figures for the molecule. Any product or licensing income would be new against about ₹10 crore of service sales, but its size cannot be judged from the documents.",
+    "earnings_effect": "Investment phase. The consolidated FY26 loss of ₹276.34 crore is attributed mainly to clinical development spending by the US subsidiary.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Suven Life Sciences Announces Completion of Patient Enrollment in Global Phase-3 Study of Masupirdine (SUVN-502)"
+     },
+     {
+      "doc": "F012",
+      "quote": "Suven Life Sciences Reports Positive DSMB Safety Review and Interim Analysis from Ongoing Global Phase 3 Study of Masupirdine in Alzheimer's Disease Agitation at 50% study completers"
+     },
+     {
+      "doc": "R1",
+      "quote": "Anticipated Last Patient Last Visit (Jan-2027)"
+     }
+    ],
+    "watch": "The outcome is binary. An earlier Phase 2 Alzheimer's trial of this molecule missed its endpoint, and the current indication rests on post hoc analysis."
+   },
+   {
+    "name": "Ropanicant (SUVN-911) positive Phase 2b in major depressive disorder",
+    "kind": "product",
+    "what": "Ropanicant is a first-in-class α4β2 nicotinic antagonist for major depressive disorder. It reported positive topline results from a US Phase 2b placebo-controlled trial in June 2026. The company plans end-of-Phase 2 meetings with regulators and is targeting Phase 3 initiation in the first half of 2027 as a global registration programme.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Phase 2b enrolment completed December 2025; positive topline results announced 17 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Phase 3 initiation targeted for H1-2027",
+     "market": "About 300 million people worldwide live with major depressive disorder"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The molecule is still pre-Phase 3, and the documents give no revenue or licensing figures by which to size it.",
+    "earnings_effect": "Investment phase. A global Phase 3 would add to R&D spending, and the documents state no margin or profit figures for the molecule.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Suven Life Sciences announces Positive Topline results from Phase-2b clinical Proof-of-Concept trial of Ropanicant for the treatment of Major Depressive Disorder"
+     },
+     {
+      "doc": "R1",
+      "quote": "Phase 3 initiation targeted for H1-2027"
+     }
+    ],
+    "watch": "Phase 2b success does not guarantee Phase 3 success, and the Phase 3 programme is still under planning."
+   },
+   {
+    "name": "Samelisant (SUVN-G3031) global Phase 3 in narcolepsy",
+    "kind": "product",
+    "what": "Samelisant is an H3 inverse agonist for excessive daytime sleepiness in narcolepsy. Its global Phase 3 AWAKE study was initiated in April 2026, and the first patient was randomized in November 2026. Data readout is expected in Q2 2028.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Phase 3 initiated April 2026; first patient randomized per the 26 November 2026 filing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected data readout (Q2-2028)",
+     "market": null
+    },
+    "numbers_note": "The annual report expected the first patient in July 2026. The first randomization was announced on 26 November 2026, which is later than that plan.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is possible before a 2028 readout and approval, and the documents give no figures to size it.",
+    "earnings_effect": "Investment phase. The trial will raise clinical spending through 2028.",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Suven Life Sciences Announces First Patient Randomized in Global Phase-3 AWAKE Study of Samelisant for Narcolepsy"
+     },
+     {
+      "doc": "R1",
+      "quote": "Expected data readout (Q2-2028)"
+     }
+    ],
+    "watch": "The first patient came in about four months later than the annual report anticipated, so the 2028 readout timing could slip."
+   },
+   {
+    "name": "Tenaclidine (SUVN-I6107) M1 PAM advancing to Phase 2",
+    "kind": "product",
+    "what": "Tenaclidine is an M1 positive allosteric modulator for cognitive disorders and schizophrenia. It completed its first-in-human Phase 1 study, and in June 2026 the company announced it is advancing to Phase 2. GLP toxicity studies to enable Phase 2 were planned for Q3 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Phase 1 completion announced 16 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "GLP toxicity studies (Q3-2026)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The molecule is at an early clinical stage with no revenue figures in the documents.",
+    "earnings_effect": "Investment phase. Not otherwise stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Suven Life Sciences announces successful completion and topline results of First-in-Human (FIH) Phase-1 clinical study of SUVN-I6107"
+     }
+    ],
+    "watch": "Efficacy is shown only in animal models so far, and Phase 1 established safety only."
+   },
+   {
+    "name": "New R&D centre in Genome Valley",
+    "kind": "capacity",
+    "what": "The company relocated its research operations to a new R&D facility in Genome Valley near Hyderabad and began operations there during FY26. The facility houses its CNS discovery work, which feeds both the pipeline and its research-services revenue.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Operations commenced during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capital R&D expenditure was ₹37.25 crore in FY25 and ₹1.50 crore in FY26. The documents do not tie these figures to the facility.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents link no revenue target to the facility.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We have relocated to our new state of the art R&D facility in Genome Valley near Hyderabad and commenced operations during the year."
+     }
+    ],
+    "watch": "The auditor flagged a missing audit trail for fixed-asset records, which the Board attributes to the lab relocation."
+   },
+   {
+    "name": "Wholly owned subsidiary in Singapore",
+    "kind": "geography",
+    "what": "In July 2026 the Board approved incorporating a wholly owned subsidiary in Singapore. The documents excerpted do not state its purpose.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 8 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No purpose, investment or revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Incorporation of Wholly owned Subsidiary (WOS) In Singapore"
+     }
+    ],
+    "watch": "What the subsidiary is for, such as partnering or commercialisation, is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The CNS therapeutics market is large and growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The global CNS therapeutics market is estimated at USD 143.32 billion in 2026"
+   },
+   {
+    "condition": "Regulators are offering expedited pathways for high-unmet-need CNS drugs.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Global regulators, led by the USFDA, are supporting innovation through breakthrough therapy designations, accelerated review pathways and orphan drug incentives."
+   },
+   {
+    "condition": "Failure rates in CNS drug development are high.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "High clinical failure rates in CNS drug development"
+   }
+  ],
+  "summary": "Suven sells only about ₹10 crore a year of research services. What is new at the company is entirely its drug pipeline, which is reaching late stage. Masupirdine's global Phase 3 in Alzheimer's agitation completed enrolment in September 2026, with topline data expected in Q2 2027. Ropanicant reported positive Phase 2b results in depression, with Phase 3 targeted for H1 2027. Samelisant randomized its first Phase 3 narcolepsy patient in November 2026, with data expected in Q2 2028. Tenaclidine finished Phase 1. None of these earns revenue today, and the documents give no figures to size their future sales or any licensing income. Their potential share of sales is therefore unclear, although any product income would dwarf the current service revenue. Earnings are in a deep investment phase: the consolidated FY26 loss was ₹276.34 crore against a ₹160.75 crore loss a year earlier. This spending is funded by the ₹857.64 crore warrant issue, of which ₹596.95 crore was unutilised at March 2026 and ₹93.32 crore was still to be received. Everything rests on binary trial outcomes, and the company has disclosed no partnership or commercialisation deal yet. There are also two tax matters: an R&D tax deduction was disallowed, and a show-cause notice was issued on withholding tax.",
+  "nothing_new_because": null
+ }
+}

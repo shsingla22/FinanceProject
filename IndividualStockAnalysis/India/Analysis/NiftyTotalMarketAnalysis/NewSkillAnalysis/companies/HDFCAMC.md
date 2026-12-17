@@ -164,11 +164,11 @@ From the documents:
 - *call of 21 Oct 2026* — “On fixed income, debt mutual funds recorded net outflows of INR607 billion, while liquid funds saw net inflows of INR457 billion.”
 - *call of 21 Oct 2026* — “No, I think that the entry of newer players only validates our thesis that industry has a huge growth potential.”
 
-**Across the industry** (Asset Management Company): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Asset Management Company): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

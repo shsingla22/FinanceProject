@@ -1,0 +1,453 @@
+{
+ "symbol": "INDIGOPNTS",
+ "stamp": "8610f6461dce507a491285213e1d65d1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:40",
+ "usage": {
+  "input": 109025,
+  "output": 8897,
+  "seconds": 72
+ },
+ "cost_usd": 0.61404,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1513.0,
+   "sales_prev_ttm_cr": 1352.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 359.0,
+   "sales_growth_latest_quarter": 0.15064102564102555,
+   "opm_pct": 9.0,
+   "industry": "Paints",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 809
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849736",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106768578",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647686",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542043",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437255",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837180",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742677",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — 'Order passed by the Assistant Commissioner of State Tax, Pune'.",
+    "doc_id": "106452497",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464298",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Order passed by the Commissioner of Central Goods & Service Tax, Ahmedabad, Gujarat.'.",
+    "doc_id": "106471534",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511006",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Indigo Paints Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534344",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106534596",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106534603",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Indigo Paints Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106637037",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106637054",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106637059",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106637071",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106637097",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Indigo Paints Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742095",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106742459",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Indigo Paints Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836921",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates - ESG Rating",
+    "doc_id": "106848081",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Buyback — Buyback",
+    "doc_id": "106878599",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2026.",
+    "doc_id": "106878602",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880712",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indigo Paints makes and sells decorative paints in India through a network of 19,730 active dealers, 12,718 tinting machines, 56 depots and six plants. It reports four product categories: emulsions (the largest), enamels and wood coatings, putty and cement paints, and primers, distempers and others. The documents give no sales share for each category. Its own 'differentiated' products, such as floor coats, metallic emulsions, tile coats and PU enamels, are about 29% of revenue, and retail waterproofing products are close to 7% of the top line. A 51%-owned subsidiary, Apple Chemie, sells construction chemicals to infrastructure contractors. Consolidated revenue was ₹1,405 crore in FY26 and ₹728.4 crore in H1 FY27.",
+  "new": [
+   {
+    "name": "Retail waterproofing range (Indigo Protect Plus)",
+    "kind": "product",
+    "what": "After acquiring Apple Chemie, Indigo gained the know-how to make waterproofing and construction chemicals. It now makes them in its own factories and sells them under the Indigo brand through its paint dealers. Two to three years ago this line was zero; it is now about 7% of the top line and among the fastest-growing parts of the business. In the latest call (T1), management said it is pushing this line on purpose.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Started after the Apple Chemie acquisition about 2.5 years before Nov 2025; the T4 call (Feb 2026) says it was zero about 2 years earlier.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said in Nov 2025 it would not be surprised if the segment's contribution to the top line reached double digits in the next year.",
+     "market": null
+    },
+    "numbers_note": "The share is management's approximation ('close to 7%' and 'about 7%') as of Feb 2026. No rupee revenue figure is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The line is already about 7% of sales, grows faster than the rest of the portfolio, and management has said it could reach double digits of the top line. That points to 10% or more of sales within about three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our waterproofing products continue to grow at a phenomenal rate and now account for close to 7% of our top line."
+     },
+     {
+      "doc": "T4",
+      "quote": "the waterproofing, which was zero for us 2 years ago, is now accounting for about 7% of our top line."
+     },
+     {
+      "doc": "T1",
+      "quote": "And I mean, we are growing disproportionately in waterproofing, for example."
+     }
+    ],
+    "watch": "No separate revenue or margin is disclosed, so the growth claims cannot be checked against reported numbers."
+   },
+   {
+    "name": "Apple Chemie: B2B construction chemicals for infrastructure",
+    "kind": "business_line",
+    "what": "Apple Chemie is a 51%-owned subsidiary. It supplies construction chemicals, admixtures and sealants to infrastructure contractors such as L&T and Afcons. It is expanding from Maharashtra into MP, South India, Assam and Bihar, has started a small export business, and opened a new sealant plant at Nagpur. Its revenue is growing at 35–38%, but raw material costs squeezed its margins in H1 FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "51% stake acquired in April 2023 (per F014's reference to the letter dated April 3, 2023).",
+    "numbers": {
+     "revenue_cr": 38.1,
+     "revenue_period": "H1 FY27 (FY26 full year: ₹75.1 crore)",
+     "share_of_sales_pct": 5.2,
+     "growth_pct": 37.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'ambitiously targeting a 30% plus growth rate for Apple Chemie in FY '27'. In Nov 2025 management said it would be very happy if the company reached ₹200–300 crore in 3 years.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is H1 FY27 Apple Chemie revenue (38.1) divided by H1 FY27 consolidated revenue (728.4).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Apple Chemie is about 5% of consolidated sales today (₹75.1 crore of ₹1,405 crore in FY26). Its 30%+ growth target keeps it in the high single digits over three years. The ₹200–300 crore aspiration would equal 13–20% of today's ₹1,513 crore, but management framed it as a hope, not guidance.",
+    "earnings_effect": "Lower-margin than the paint business. Gross margin is about 40%, against roughly 47% for Indigo in FY26. Management called Apple Chemie 'marginally dilutive to our margin' in Q1 FY27, and its margins were squeezed by raw material costs in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Their Q2 FY27 revenue was 18.4% -- INR18.4 crores, I'm sorry, up 35.3% Y-o-Y, and their H1 revenue was at INR38.1 crores, up by 37.8%."
+     },
+     {
+      "doc": "T3",
+      "quote": "we are ambitiously targeting a 30% plus growth rate for Apple Chemie in FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Margins here were constrained by the same elevated raw material costs, along with slightly higher promotional spends."
+     }
+    ],
+    "watch": "The business depends on payments from government-funded infrastructure projects, which held up growth in early FY26, and it has limited ability to pass on raw material cost increases."
+   },
+   {
+    "name": "Two-pack polyurethane (PU) wood coatings range",
+    "kind": "product",
+    "what": "Indigo has developed premium two-pack PU wood coatings in-house. It has hired a specialised sales team for the large wood-coating markets, targeting a segment where it previously sold only entry-level products. The launch was planned in phases during September–October 2026. The latest call (T1) did not give an update.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in the Aug 2026 call; launch planned for Sep–Oct 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "upwards of ₹9,000 crore approximately, by the company's estimate"
+    },
+    "numbers_note": "No launch confirmation or sales figures are given in the Nov 2026 call or presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company states a market size of over ₹9,000 crore but says it has no meaningful presence today and gives no target. There is nothing to size its share of Indigo's ₹1,513 crore sales.",
+    "earnings_effect": "Management expects it to raise margins: wood coatings is 'a reasonably profitable segment' and 'hopefully, it will be accretive as far as margins are also concerned.'",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "the segment in which we are going to be launching whole range of new products is in the area of wood coatings."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's upwards of INR9,000 crores approximately by our estimates, and we are nowhere there in picture in terms of our current turnover."
+     },
+     {
+      "doc": "T2",
+      "quote": "And we expect to launch these products in the market during September and October in a phased manner."
+     }
+    ],
+    "watch": "Management itself said these are not differentiated products, and success depends on winning architects and contractors in a market led by others."
+   },
+   {
+    "name": "New Jodhpur plants (water-based 90,000 KLPA, solvent-based 12,000 KLPA, doubled putty plant)",
+    "kind": "capacity",
+    "what": "Indigo has built a highly automated new complex at Jodhpur. The solvent-based plant started production in February 2026, and putty capacity was doubled for about ₹15 crore. The 90,000 KLPA water-based plant began trial production in September 2026, with full production expected from December 2026. The water-based plant replaces an old manual plant but has more capacity and serves North, East and Central India faster. Management says this ends major capex for two to three years.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Solvent plant Feb 2026; water-based plant trial production Sep 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 275,
+     "target": "full production from December 2026; no major capex until about FY29",
+     "market": null
+    },
+    "numbers_note": "The ₹275 crore is the CMD's approximate figure for the whole major capex ('almost INR275 crores or thereabouts'). The putty expansion was ~₹15 crore per F006.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says capacity and sales are not directly linked. Average utilisation of the expanded capacity is about 60%, so the plants add headroom rather than a new revenue stream.",
+    "earnings_effect": "Management says no direct effect on operating margins. Added depreciation will weigh on PAT, and free cash flow should improve now that capex is over.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our water-based plant at Jodhpur, the new one with an annual capacity of 90,000 kiloliters per annum commenced trial production in September '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "But this one was a major one, almost INR275 crores or thereabouts."
+     },
+     {
+      "doc": "T4",
+      "quote": "So you are right, that once this plant comes on stream, there is a slightly added depreciation load, which definitely starts affecting PAT in some way."
+     }
+    ],
+    "watch": "The plant was repeatedly delayed by a slow civil contractor, and automation debugging is still going on."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-13",
+    "kind": "acquisition",
+    "with": "Existing shareholders of Apple Chemie India Private Limited",
+    "what": "The board approved exploring the purchase of a further 11% of Apple Chemie, which would take Indigo's holding from 51% to 62%, under the terms of the original agreement.",
+    "opens": "A larger share of the construction-chemicals subsidiary's profits; no new market.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "has approved to explore the potential acquisition of additional 11% equity shares in ACIPL from the existing shareholders subject to execution of definitive agreements and compliance with all applicable laws."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material prices spiked after the Iran war began in March 2026, fell in May–June, then rose again in July–August. High-cost inventory cut the Q2 FY27 gross margin to 38.5% from 45.1% a year earlier.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During March and April, prices of many key raw materials almost doubled and I'm not exaggerating, due to the start of the Iran war."
+   },
+   {
+    "condition": "Industry-wide price increases: about 10–11% in Q1 and about 5% more in Q3 FY27. Management expects these to more or less cover the higher costs, and volumes have not been hurt so far.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So suddenly, this year, we have had a 10%, 11% price hike in Q1. And now in Q3, we are going through another 5%."
+   },
+   {
+    "condition": "Paint demand has recovered since November 2025 after about two years of slowdown. October 2026 was a record sales month for the company.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Having said that, once the demand started recovering post Diwali of last year, I think it is from November of last year that we started seeing an uptick in the demand, which has only accelerated with every subsequent quarter."
+   },
+   {
+    "condition": "In periods of steep price increases, dealers stock up on the market leader's products first. This helps the leader win back share and narrowed Indigo's growth lead in H1 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "You are right that when prices go up, the industry leader tends to gain a little disproportionately."
+   }
+  ],
+  "summary": "Three things are new at Indigo Paints, all adjacent to its core decorative-paint business. First, the retail waterproofing range grew from nothing about two years ago to roughly 7% of sales, and management expects it to reach double digits. Second, the Apple Chemie construction-chemicals subsidiary is about 5% of consolidated sales (₹75.1 crore in FY26), grew about 38% in H1 FY27, and targets 30%+ growth in FY27. The company also plans to raise its stake from 51% to 62%. Third, a premium two-pack PU wood-coatings range was due to launch in Sep–Oct 2026, aimed at a market the company puts above ₹9,000 crore, but no sales or launch confirmation are given. The roughly ₹275 crore Jodhpur plant complex adds headroom and modernisation rather than a new business. It is expected to reach full production in December 2026 and ends major capex until about FY29. Apple Chemie earns lower margins (about 40% gross margin), the wood coatings are expected to raise margins, and the waterproofing margin is not stated. Unproven points are whether the wood coatings sell, whether Apple Chemie reaches its targets, and whether the group's margins recover after the raw-material shock cut Q2 FY27 EBITDA margin to 8.9%. Separately, the board approved a share buyback by tender offer on 4 December 2026 (F017–F019); its size is not given in the documents.",
+  "nothing_new_because": null
+ }
+}

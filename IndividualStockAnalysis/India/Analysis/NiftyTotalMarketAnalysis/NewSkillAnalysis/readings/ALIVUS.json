@@ -1,0 +1,661 @@
+{
+ "symbol": "ALIVUS",
+ "stamp": "5b28a11d70f6d0c9d5819b975f61cb59",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:28:48",
+ "usage": {
+  "input": 103318,
+  "output": 13992,
+  "seconds": 110
+ },
+ "cost_usd": 0.693112,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2684.0,
+   "sales_prev_ttm_cr": 2482.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 682.0,
+   "sales_growth_latest_quarter": 0.15986394557823136,
+   "opm_pct": 39.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 412
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850389",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730619",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633614",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513712",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441150",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835187",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717861",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Alivus Life Sciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504697",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release on Unaudited Financial Results of the Company for the Third Quarter and Nine Months ended December 31, 2025.\".",
+    "doc_id": "106504742",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513481",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106536511",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI LODR '.",
+    "doc_id": "106544804",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106563013",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Alivus Life Sciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623307",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release of the Company for the fourth quarter and year ended March 31, 2026.\".",
+    "doc_id": "106623404",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Alivus Life Sciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717792",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release of the Company for the First Quarter ended June 30, 2026.\".",
+    "doc_id": "106717852",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Allotment of Equity Shares under \"Employee Stock Option Scheme, 2021\"'.",
+    "doc_id": "106717927",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for FY 2025-26'.",
+    "doc_id": "106737224",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Outcome of Board Meeting — Enclosed please find herewith intimation pursuant to Regulation 30 of SEBI (LODR), 2015 with respect to acquisition.",
+    "doc_id": "106748496",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Alivus Life Sciences announces acquisition of majority stake in IQGenX.\".",
+    "doc_id": "106748516",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Alivus Life Sciences Limited has informed the Exchange that the Company has incorporated a wholly owned subsidiary company in Brazil.",
+    "doc_id": "106781701",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — announcement under Regulation 30 of SEBI (LODR), 2015 - Acquisition.",
+    "doc_id": "106809996",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106812610",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Alivus Life Sciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835152",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release of the Company for the Second Quarter and Half Year ended September 30, 2026.\".",
+    "doc_id": "106835178",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (LODR), 2015",
+    "doc_id": "106855337",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — update on acquisition",
+    "doc_id": "106855555",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates on Acquisition",
+    "doc_id": "106873090",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Alivus Life Sciences, formerly Glenmark Life Sciences, makes active pharmaceutical ingredients (APIs), mainly for chronic therapies. It sells them to generic drug makers in regulated markets (85% of Q2 FY27 revenue) and in emerging markets, and also does contract development and manufacturing (CDMO) for other drug companies. In Q2 FY27, generic APIs were 92% of revenue and CDMO 8%. Sales to its former parent Glenmark Pharmaceuticals (GPL) were 21% of revenue and all other customers (non-GPL) 79%. Chronic therapies were 67% of revenue, and cardiovascular (CVS) and central nervous system (CNS) drugs together were 50%.",
+  "new": [
+   {
+    "name": "CDMO (contract development and manufacturing) ramp-up",
+    "kind": "business_line",
+    "what": "Alivus makes APIs under contract for innovator and specialty drug companies, mainly for life-cycle management and specialty projects. Revenue currently comes from 5 projects. Projects 4 and 5 began to scale from H2 FY26, and Q2 FY27 CDMO revenue rose to about ₹50 crore, up nearly 80% year on year. Management targets doubling the business in 3-4 years, and says the Solapur plant will let it take on larger intermediate and API contracts it previously turned down for lack of capacity.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "CDMO existed earlier with 3 projects; projects 4 and 5 drove a recovery from Q3 FY26 (T3, T4)",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8,
+     "growth_pct": 79.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will double the business from where it is today in next 3 to 4 years' time, which would effectively contribute to about between 12% to 15% of the overall revenues",
+     "market": null
+    },
+    "numbers_note": "₹500 million in the Q2 FY27 presentation equals ₹50 crore. Management gives per-project ticket sizes of 5-7 million, written as 'INR5-7 million' in T1 with no clear currency; no rupee value is assumed here. CDMO was 7% of revenue in FY26 (T3).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "CDMO was 8% of revenue in Q2 FY27. The CFO's stated aim is to double it in 3-4 years to 12%-15% of overall revenue.",
+    "earnings_effect": "Higher margin than generic APIs. Management says the CDMO margin profile is 'certainly better' and more stable once projects are locked in, so a larger CDMO share should lift group margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our CDMO business delivered a robust performance during the quarter, with revenue climbing to INR50 crores, up 32.3% quarter-on-quarter and nearly 80% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Except the fact that on CDMO, we have been guiding that we will double the business from where it is today in next 3 to 4 years' time, which would effectively contribute to about between 12% to 15% of the overall revenues"
+     },
+     {
+      "doc": "T4",
+      "quote": "And the margin profile is certainly better on CDMO."
+     }
+    ],
+    "watch": "The business is lumpy and still rests on 5 projects; new project closures were promised for early H2 FY27 and are still 'in discussions', and management says it has not added new projects."
+   },
+   {
+    "name": "High-potency (oncology) API portfolio",
+    "kind": "product",
+    "what": "Alivus has built a high-potency API portfolio, mostly oncology, of 30 products, up from 26 a year earlier. Of these, 14 are validated, 7 are in advanced development and 9 are in lab development. Today it earns only from exhibit-batch sales, because the reference drugs' patents expire from late FY28 to around FY33-34. Management also sees early-entry chances in rest-of-world markets where patents were never filed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Started about 4 years ago (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect from late FY28 to around FY '33-FY '34, we should see that commercialization",
+     "market": "Total addressable market of ~$86 billion (IQVIA, MAT Jun'26) for the 30 products"
+    },
+    "numbers_note": "The TAM is the market for the finished drugs, not the API revenue available to Alivus. No revenue figure is given; current revenue is described as 'Not very significant'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given. Commercial sales start only from late FY28, so within three years at most the first launches will contribute.",
+    "earnings_effect": "Management says these molecules 'typically' attract better margins but that this 'has to play out'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our high potent API portfolio continues to advance with 30 new products in the active grid, representing a total addressable market of $86 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to the high potent portfolio, Nitin, most of our portfolio essentially starts coming off from late FY28 to around FY '33-FY '34."
+     },
+     {
+      "doc": "T3",
+      "quote": "So see, the only contribution that we get is from the sale of exhibit batch quantities because like I explained, the patent expiries are not going to happen until early 2028."
+     }
+    ],
+    "watch": "Revenue depends on patent expiries and customers' launches years away, and management notes many Indian peers are also targeting high-potency oncology."
+   },
+   {
+    "name": "Iron complexes portfolio",
+    "kind": "product",
+    "what": "Alivus is developing complex iron compound APIs (such as iron sucrose). Four products are in development. Regulatory filing is done for one, two are validated and another is in advanced development. These are positioned as high-value complex products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shown as a development platform in FY27 presentations; first filing completed by Q1 FY27 (P2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "TAM of ~$2.9 bn (IQVIA, MAT Jun'26)"
+    },
+    "numbers_note": "The TAM is the finished-drug market, not Alivus's revenue potential.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, timing or target is given; only a ~$2.9 bn finished-drug TAM.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Regulatory filing has been completed for one iron compound, with two products validated and another progressing through advanced development."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we've already got 4 products that we are developing in various stages of development."
+     }
+    ],
+    "watch": "Approval timing and commercial launch dates are not stated."
+   },
+   {
+    "name": "IQGenX formulation development platform (and possible own oral-solids plant)",
+    "kind": "acquisition",
+    "what": "Alivus bought 76% of IQGenX Pharma, a custom research organisation that develops formulations (oral solids, injectables, ophthalmics), for ₹9.12 crore; closing was completed in November 2026. It plans to develop 25-30 formulation dossiers over 3 years and then file 10-12 a year, out-licensing them on a B2B basis. It will also offer formulation development to CDMO customers. Management says it will very likely decide soon to build its own oral-solids formulation plant, taking 18-24 months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition announced 2026-08-18; subsidiary from 2026-11-11; 76% stake complete 2026-11-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 9.12,
+     "capex_cr": null,
+     "target": "we've already identified a portfolio of around 25-30 dossiers that would be developed in the next 3 years ... we expect to start seeing that portfolio sort of coming in about 3 to 4 years' time",
+     "market": null
+    },
+    "numbers_note": "The consideration of INR 91.2 million equals ₹9.12 crore. No revenue figure is given for IQGenX.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The deal cost ₹9.12 crore against ₹2,684 crore of trailing sales. Management expects the dossier portfolio to contribute only in 3-4 years, so within about three years revenue should stay small.",
+    "earnings_effect": "Investment phase. R&D spending to develop dossiers, and possibly a new plant, comes before any revenue. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "today announced the acquisition of 76% stake in IQGenX Pharma Private Limited for a consideration of INR 91.2 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we will be building -- we've already identified a portfolio of around 25-30 dossiers that would be developed in the next 3 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the momentum with that will continue at the rate of around 10 to 12 filings every year."
+     }
+    ],
+    "watch": "Formulations are a new field for an API maker; returns depend on dossier approvals 3-4 years out and on a plant not yet committed."
+   },
+   {
+    "name": "Pellets (pre-formulated API products)",
+    "kind": "product",
+    "what": "Alivus has developed 15 pellet products from its API portfolio, aimed at customers such as OTC companies that want a ready-to-encapsulate product. These can be registered with a drug master file (DMF) rather than a full dossier. Management expects filing, approval and first sales about a year from now, initially through a manufacturing partner.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Development began about a year before the Q2 FY27 call (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the filing element and then the approval and then be able to sell, that should be about a year from now",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or market size is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's both. It's a value add to the API, and we open up to other customers as well who would not typically buy API."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the filing element and then the approval and then be able to sell, that should be about a year from now."
+     }
+    ],
+    "watch": "The company first needs a manufacturing partner, and its own plant would take 18-24 months."
+   },
+   {
+    "name": "Flow chemistry manufacturing",
+    "kind": "technology",
+    "what": "Alivus has commercialised one existing product using continuous flow chemistry and cut its production cost to less than half of the batch process. Five more projects are to be run commercially in flow within 18-24 months. The approach is aimed at higher-volume APIs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First commercial flow product described in the Q4 FY26 call (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we have 5 projects right now that we should execute commercially in flow in about 18 to 24 months",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost technology applied to existing products, not a separate revenue line, and no revenue is attributed to it.",
+    "earnings_effect": "Margin-accretive. Management says production cost on the first product fell to less than half (to 40% of the batch cost, per T4).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Flow chemistry, we have already commercialized one project and it's amazing how we've been able to knock down the COGS to less than half of what we had."
+     },
+     {
+      "doc": "T1",
+      "quote": "So flow is definitely going to play a big role going forward because we have 5 projects right now that we should execute commercially in flow in about 18 to 24 months."
+     }
+    ],
+    "watch": "Not every process suits flow, and the five further projects are still to be commercialised."
+   },
+   {
+    "name": "Solapur greenfield plant plus Ankleshwar/Dahej brownfield expansion",
+    "kind": "capacity",
+    "what": "Alivus is building a greenfield site at Solapur. Phase 1 (~340 KL, intermediates and backward integration) is due in Q3 FY27, Phase 2 (~125 KL API block) in Q4 FY27, and Phase 3 (~535 KL) in FY29. Brownfield additions of ~160 KL at Dahej (Q3 FY27) and ~100 KL at Ankleshwar (Q4 FY27) are also under way. Total reactor capacity is planned to rise from 1,424 KL in FY26 to 2,150 KL in FY27 and 2,690 KL in FY29. Solapur will first make intermediates for in-house use and serve rest-of-world markets, and will supply regulated markets only after a regulatory inspection.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction through FY26; Solapur start slipped from April/July 2026 to Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 540,
+     "target": "We are looking at Solapur, in the 2- to 3-year time frame as a pretty big growth driver.",
+     "market": null
+    },
+    "numbers_note": "₹540 crore is the company's total planned FY27 capex, not Solapur alone. H1 FY27 capex was ₹190 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given. The ~370 KL backward-integration block will not add front-end sales, and management says Solapur's 120 KL API block can only serve rest-of-world markets until inspected. Ankleshwar (950 KL) gives ~65% of revenue, as a scale reference.",
+    "earnings_effect": "Lower asset turns and some under-absorption in the short term; management says it 'will have an impact on margins'. Backward integration of key intermediates is expected to help margins over time.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to our expansion plans, the Solapur facility continues to progress as planned and Phase 1 is expected to become operational in Q3 of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's going to be a big contributor in 2 to 3 years' time because it's a large facility, we have a good runway for bringing in newer products that will be coming in."
+     }
+    ],
+    "watch": "Solapur has slipped several times, and its value for regulated markets depends on a US FDA or EU inspection that has not yet been triggered."
+   },
+   {
+    "name": "New generic API launches driving non-GPL growth",
+    "kind": "product",
+    "what": "Recently launched generic APIs, sold in markets as patents expire, have driven non-GPL revenue up 20.8% year on year in Q2 FY27 and 26.5% in Q1 FY27. They also lifted gross margin to 64.4%. Non-GPL is now 79% of revenue. About 60 US DMFs are still to come off patent over 3-5 years.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Launches across FY26 and FY27; 11 new products added in FY26 (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we reiterate our FY27 revenue growth guidance of 10% to 12%. We are confident of delivering EBITDA margins in the 35% to 36% range in FY27.",
+     "market": null
+    },
+    "numbers_note": "The growth figure is for the whole non-GPL business in Q2 FY27, not for new launches alone. In May 2026 the CFO said new launches were not yet a very significant contributor to top-line growth.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not separate revenue from new launches. The non-GPL business they feed is already 79% of sales.",
+    "earnings_effect": "Higher margin. Management raised FY27 EBITDA margin guidance from 30-32% (July 2026) to 35-36% (October 2026). It says launch margins last about 18-24 months before normalising, and gives a 30-32% floor for FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our non-GPL business grew 20.8% year-on-year and now contributes 79% of our overall revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "The margins on newly launched products have a sort of shelf life, should I say, right, of maybe 18 to 24 months, and then it starts normalizing."
+     }
+    ],
+    "watch": "Launch margins erode after 18-24 months, so margins hold only if the launch flow continues; Q2 FY27 also included a one-off gain, and adjusted EBITDA margin was about 39.5%."
+   },
+   {
+    "name": "Japan market",
+    "kind": "geography",
+    "what": "Japan is the company's newest geography. Commercial products there rose from 4 to 8-9, with 23 DMF filings. Management expects about 4 new commercial products a year in Japan for the next 2-3 years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Entered in the last 4 to 5 years (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Yes, we are good for 4 every year.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Japan revenue is disclosed; management describes it as relatively small compared with other geographies.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Japan, as you recall, I had said about a year back, has only 4 commercial products, okay? And we are building the pipeline."
+     },
+     {
+      "doc": "T3",
+      "quote": "The newest geography for us that has come in, in the last 4 to 5 years is Japan."
+     }
+    ],
+    "watch": "No revenue figure is given, so it cannot be tracked in the numbers."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-18",
+    "kind": "acquisition",
+    "with": "IQGenX Pharma Private Limited",
+    "what": "Acquisition of a 76% stake in a formulation-development custom research organisation; completed in two tranches by 2026-11-27, with a shareholders' agreement signed 2026-11-11.",
+    "opens": "Formulation development (oral solids, injectables, ophthalmics), its own dossier portfolio, and an integrated API-plus-formulation offering for CDMO customers.",
+    "value_cr": 9.12,
+    "doc": "F014",
+    "quote": "today announced the acquisition of 76% stake in IQGenX Pharma Private Limited for a consideration of INR 91.2 million."
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "partnership",
+    "with": "Torrent Urja 19 Private Limited (subsidiary of Torrent Green Energy)",
+    "what": "Acquisition of a 9.21% stake in a renewable-energy special-purpose vehicle, under a share purchase agreement and a power supply agreement signed in April 2025.",
+    "opens": "A captive solar/renewable power supply arrangement.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "In this regard, we write to inform that the Company has acquired a 9.21% stake in the said SPV, according to the terms and conditions of the above referenced Share Purchase cum Subscription Shareholders’ Agreement."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East conflict has raised crude-linked solvent prices; solvents are 7%-8% of cost of goods. The company has managed so far with inventory buying.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Where there are headwinds is on the prices of solvents that are driven by crude."
+   },
+   {
+    "condition": "Raw material costs have risen, but the company says it has largely passed them on to customers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes. Nitin, we have had a price inflation on our raw materials. But largely speaking, we've been able to pass it on to the customers."
+   },
+   {
+    "condition": "Generic API price erosion was lower in H1 FY27. Management credits this with about 2.5 percentage points of the margin expansion.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I must say that the erosion has been a little less this first half."
+   },
+   {
+    "condition": "Indian CDMO providers are seeing more demand, especially from US customers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Indian companies are in a sweet spot. We are seeing that quite nicely, especially from the U.S., okay?"
+   },
+   {
+    "condition": "Rupee depreciation benefits Alivus as a net exporter; it added about 7 percentage points to Q1 FY27 non-GPL growth.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Exchange is favoring us today because of the rupee depreciation to a great extent because we are net exporters."
+   }
+  ],
+  "summary": "Alivus is a profitable, debt-free API maker whose margin step-up comes mainly from new generic API launches in its non-GPL business, now 79% of sales. As a result, management raised FY27 EBITDA margin guidance from 30-32% to 35-36% (Q2 FY27 reported 41.8%, about 39.5% excluding a one-off gain). The clearest new growth line is CDMO: about ₹50 crore in Q2 FY27 (8% of revenue), with a stated aim to double it in 3-4 years to 12%-15% of revenue at better-than-average margins. That target still depends on closing new projects, and none has been announced. Further out are a 30-product high-potency oncology API pipeline (commercial only from late FY28 to FY33-34) and an iron-complexes pipeline, sized only by finished-drug TAMs. There are also two small adjacencies: a ₹9.12 crore acquisition of IQGenX (formulation dossiers expected in 3-4 years, plus a possible own oral-solids plant) and 15 pellet products targeted for sale in about a year. Flow chemistry has already halved production cost on one product, with five more projects due in 18-24 months. Solapur and the brownfield expansions raise reactor capacity from 1,424 KL to 2,150 KL in FY27, with Solapur expected to be a big contributor in 2-3 years. Short term, it will dilute asset turns and margins, and its use for regulated markets awaits an inspection. The main unproven points are how long launch margins hold, given an 18-24 month shelf life and a 30-32% FY28 floor, the pace of CDMO wins, and crude-linked solvent costs.",
+  "nothing_new_because": null
+ }
+}

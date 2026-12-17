@@ -1,0 +1,860 @@
+{
+ "symbol": "KAYNES",
+ "stamp": "73fb67795cb3767a676d554d3fd966fb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:47",
+ "usage": {
+  "input": 130426,
+  "output": 16628,
+  "seconds": 127
+ },
+ "cost_usd": 0.8542639999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3946.0,
+   "sales_prev_ttm_cr": 3230.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 953.0,
+   "sales_growth_latest_quarter": 0.04495614035087714,
+   "opm_pct": 13.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 322
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867393",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739252",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629730",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532760",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106467214",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106861597",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732428",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Resignation — Resignation of Mr Anup Kumar Bhat as Non- Executive Independent Director of the company w.e.f. November 10, 2025.",
+    "doc_id": "106435086",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Clarification on summary of report published by Kotak Institutional Equities dated 03rd December 2025'.",
+    "doc_id": "106461495",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "News Verification — The Exchange has sought clarification from Kaynes Technology India Limited with respect to recent news item captioned Kaynes Tech to change auditor as it admits to reporting lapse, clarifies goodwill and receivables. The response from the Company is awaited.",
+    "doc_id": "106463343",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "News Verification — The Exchange has sought clarification from Kaynes Technology India Limited with respect to recent news item captioned Kaynes Tech to change auditor as it admits to reporting lapse, clarifies goodwill and receivables. The response from the Company is attached.",
+    "doc_id": "106464008",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \" Kaynes Semicon Announces Strategic Partnerships with Mitsui & Co. and AOI Electronics to Strengthen India s Semiconductor Ecosystem. \".",
+    "doc_id": "106469659",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516162",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106522313",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Kaynes Technology India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522324",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"\"Revenues achieved - Rs 23,837 for the 9-month period ended December 2025 with 55% YoY EBITDA Growth and 54% YoY PAT Growth\"\".",
+    "doc_id": "106522434",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553812",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — Disclosure under regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106572810",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Inauguration of the Plant of Kaynes Semicon Private Limited the wholly owned subsidiary of the company by the honorable Prime Minister Shri Narendra Modi'.",
+    "doc_id": "106576178",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106581011",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Kaynes Technology India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620767",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — change in Management - appointment/ re-appointment of Directors and Cost Auditor.",
+    "doc_id": "106620919",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release\".",
+    "doc_id": "106621615",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Revised outcome",
+    "doc_id": "106621655",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106626869",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation — Resignation of Mr Heinz Franz Moitzi as Non- Executive Independent Director of the company w.e.f. May 31, 2026.",
+    "doc_id": "106647428",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106647468",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106647477",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting - Appointment of Internal Auditor for the FY 2026-27.",
+    "doc_id": "106684449",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Change in Management — Appointment of Internal Auditor for the FY 2026-27.",
+    "doc_id": "106684481",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Kaynes Technology India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732027",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"3-month period ended June 2026 Achieved revenues of Rs 9,460 mn with a 40% YoY growth and Rs 1,476 mn in EBITDA with a 31% YoY growth\".",
+    "doc_id": "106732386",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Corrigendum to the consolidated financial results for the year ended 31, March 2026'.",
+    "doc_id": "106732432",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Press Release — a press release dated August 22, 2026, titled \"BOSGAME enters India with Kaynes Technology; companies sign strategic MoU to build a strong computing presence in India\".",
+    "doc_id": "106753580",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Acquisition — Incorporation of wholly owned subsidiary",
+    "doc_id": "106840638",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — execution of binding term sheet amongst the Company, Kaynes Semicon Private Limited, the wholly owned subsidiary of the Company, Vishay Intertechnology, Inc. and Ecomal Nederland B.V.",
+    "doc_id": "106857511",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Kaynes Technology India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861437",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Agreements — Joint Venture Agreements",
+    "doc_id": "106861449",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Press Release — a press release dated November 15, 2026, titled \"Kaynes Delivers H1 FY27: Rs 18,987 million Revenue with 18% YoY growth and Order book crosses INR 100,000+ million\".",
+    "doc_id": "106861598",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kaynes Technology is an Indian electronics manufacturing services (EMS) company. It builds printed-circuit-board assemblies, box builds and its own designed (ODM) products for automotive and EV, industrial, railway, aerospace and defence, medical and IT/consumer customers, from 21 facilities in India, the US and Canada. In Q2 FY27 core EMS revenue was ₹799 crore, against ₹54 crore from its smart-meter business (GridCrest, formerly Iskraemeco), out of total revenue of ₹952.5 crore. By segment, management said OEM turnkey box build rose to about 60% of first-half FY27 sales and PCB assembly fell to about 25%, after smart-meter sales were deliberately cut. It is now adding semiconductor assembly and test (OSAT) and bare-PCB manufacturing through new subsidiaries.",
+  "new": [
+   {
+    "name": "Kaynes Semicon – semiconductor assembly and test (OSAT)",
+    "kind": "business_line",
+    "what": "This is a semiconductor assembly, test and packaging plant at Sanand, Gujarat, which the Prime Minister inaugurated on 31 March 2026. Unit 2 is now operational and multiple products are receiving customer approvals. Named anchor customers are Alpha & Omega Semiconductor, Infineon and L&T Semiconductor, and Vishay has now been added. It moves Kaynes from assembling boards into packaging chips, a business it was not in before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant inaugurated March 2026; Unit 2 operational by Q2 FY27 (call of November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "FY27: OSAT 'around INR250 crores to INR300 crores' (May 2026); OSAT and PCB together 'INR450 to INR500 crores' (August 2026); 'revenue visibility of over INR25,000 million over the next 5 years'; earlier FY28 aim of INR1,500 crores from OSAT (February 2026)",
+     "market": "pipeline 'in excess of 2.0 bn components' with global semiconductor companies"
+    },
+    "numbers_note": "Capex of about ₹700 crore spent to date is from August 2026 (T2). The total project cost in the detailed project report is ₹3,200 crore (T4). ₹25,000 million of 5-year visibility equals ₹2,500 crore. No OSAT revenue figure has been reported yet.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹2,500 crore of visibility over five years is about ₹500 crore a year, roughly 13% of trailing sales of ₹3,946 crore. The earlier FY28 aim of ₹1,500 crore would be about 38%, but management has since said targets are delayed by a couple of quarters.",
+    "earnings_effect": "The business is still in its investment phase. Management said Q2 margins absorbed 'the initial ramp-up of OSAT and PCB', and depreciation and finance costs have risen sharply. Capital subsidies of 50% from the central government and 20% from the state apply to allowable capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am happy to share that the unit two of both OSAT and PCB is now operational, and multiple products are receiving customer approvals as we speak."
+     },
+     {
+      "doc": "T3",
+      "quote": "In OSAT, the order outlook for both the current year and the medium term remains strong with revenue visibility of over INR25,000 million over the next 5 years."
+     },
+     {
+      "doc": "T3",
+      "quote": "I'm sure and certain we will do a good number of PCB of around INR300 crores to INR400 crores, and OSAT of around INR250 crores to INR300 crores."
+     }
+    ],
+    "watch": "Validation at end customers takes 12 to 14 months, and management itself says it is 'keeping our fingers crossed' on it, so revenue could keep slipping."
+   },
+   {
+    "name": "Vishay joint venture in Kaynes Semicon",
+    "kind": "partnership",
+    "what": "Kaynes has signed a binding term sheet under which Vishay Intertechnology will take a 49% stake in Kaynes Semicon. Vishay will run a captive line there and take about 75–90% of OSAT capacity. Management says this speeds up the ramp, gives access to global markets outside China, and brings in cash that repays the parent company's loan to the subsidiary.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Binding term sheet dated 12 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Vishay to take '75%-90% of the capacity'; definitive agreement expected in 'next two to three months'",
+     "market": null
+    },
+    "numbers_note": "No investment amount is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value or revenue is given. Its effect works through the OSAT business above, and Kaynes would keep 51% of it.",
+    "earnings_effect": "Management says it will bring cash to the parent and ease debt. Kaynes will own only 51% of OSAT profits once the deal closes.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "Under the Term Sheet, Vishay will invest in KSPL for a 49% stake."
+     },
+     {
+      "doc": "T1",
+      "quote": "Most importantly, as our strategic partner, Vishay will take up about 75%-90% of the capacity, which gives us a direct access to the global market other than China."
+     },
+     {
+      "doc": "T1",
+      "quote": "this was a loan given by the parent company, it will go back into the parent company."
+     }
+    ],
+    "watch": "This is only a term sheet. The structure, valuation and approvals are still open, and earlier customers' committed capacity has been cut back to 10–25%."
+   },
+   {
+    "name": "Kaynes Circuits – bare PCB manufacturing",
+    "kind": "capacity",
+    "what": "This is a new plant in Chennai to make high-end multilayer and HDI bare PCBs, a component Kaynes previously bought from others. Trial production began on 1 October 2026 and revenue is expected from Q3 FY27. Management says one large global player has asked for the entire capacity and has given Kaynes a vendor code.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Trial production started 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "FY27: 'around INR300 crores to INR400 crores' (May 2026); earlier 'about INR1,000 crores from PC Board business' (February 2026)",
+     "market": "Management estimated '₹15,000 crores' of group business potential from these customers (₹1,500 crore PCB plus ₹13,500 crore EMS)"
+    },
+    "numbers_note": "About ₹500 crore spent to date (T2). Total project cost of ₹1,400 crore (T4).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹300–400 crore is about 8–10% of trailing sales of ₹3,946 crore. The earlier ₹1,000 crore aim would be about 25%, but timelines have slipped.",
+    "earnings_effect": "The business is in an investment and ramp-up phase. No margin has been stated, and management called it 'too early' to discuss PCB margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Trial Productions started 1-Oct-2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "On PCB Unit 1, we will start generating revenue from Q3 FY27 itself."
+     },
+     {
+      "doc": "T2",
+      "quote": "as far as PCB is concerned, our entire capacity is been requested by one large player, a global player."
+     }
+    ],
+    "watch": "There is no reported revenue yet, and the global customer deal was still described only as 'very close to closing'."
+   },
+   {
+    "name": "Smart metering (GridCrest, formerly Iskraemeco)",
+    "kind": "acquisition",
+    "what": "This is an acquired smart-meter business that makes, installs and maintains meters, mainly under a PGCIL contract. It reached ₹971 crore of revenue in FY26, about a quarter of sales. Because receivables ballooned, Kaynes deliberately cut supplies, and revenue fell 80% in Q2 FY27. It now plans to hive off installation and O&M to a partner and keep only meter manufacturing.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired in FY25; renamed GridCrest in February 2026",
+    "numbers": {
+     "revenue_cr": 270,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 14,
+     "growth_pct": -80,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Receivables to be brought 'less than INR750 crores' before more sales; partner deal plan by the February call",
+     "market": null
+    },
+    "numbers_note": "The share is ₹270 crore of H1 FY27 revenue of ₹1,898.7 crore. The −80% figure is Q2 FY27 year on year (₹228 crore to ₹54 crore). FY26 revenue was ₹971 crore. Receivables were ₹1,091 crore at September 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says metering is 'less than 10%' of revenue this year. Future sales depend on collections and the planned partner model.",
+    "earnings_effect": "Higher margin than EMS: about 22% EBITDA against about 10.5% for EMS in FY26. Shrinking it pulls group margins down. The restatement raised FY26 metering revenue by ₹41.8 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Smart Meter revenue declined by about 12% in Q1, and of course, 80% in Q2 FY27, because balance sheet is priority for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "Last year, with about 15.8% of EBITDA, if you see, the EMS business stood at around 10.5% and metering business around 22%."
+     },
+     {
+      "doc": "T1",
+      "quote": "What we are planning to hive off at this point of time is keeping the manufacturing with you, because we are a product company"
+     }
+    ],
+    "watch": "About ₹1,091 crore of receivables still depend on slow government installations, and the partner deal is not yet signed."
+   },
+   {
+    "name": "North America via August Electronics",
+    "kind": "geography",
+    "what": "August Electronics in Canada, acquired in July 2025, gives Kaynes an EMS base serving North American customers. Overseas entities' revenue rose from ₹24 crore to ₹102 crore in Q1 FY27. Management wants exports to rise from about 10% of revenue to more than 25% by 2030.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Acquired July 2025",
+    "numbers": {
+     "revenue_cr": 102,
+     "revenue_period": "Q1 FY27 (overseas entities)",
+     "share_of_sales_pct": 11,
+     "growth_pct": 327,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "export revenue 'from about current 10% to about 25% plus by 2030'",
+     "market": "North America is 18% of the global EMS market (P1)"
+    },
+    "numbers_note": "The share is ₹102 crore of ₹946 crore Q1 FY27 revenue. The growth figure is inflated because the acquisition was not in the prior-year quarter.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Overseas units are already about 11% of quarterly sales, and the stated aim is exports above 25% by 2030.",
+    "earnings_effect": "Management describes it as 'a good EBITDA margin business'. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "My overseas entities if you take, from INR24 crores last year to INR102 crores, which has grown at 327%, there is a new acquisition that happened."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are committed to increasing our export revenue from about current 10% to about 25% plus by 2030, as communicated to you as part of the Mission 30."
+     }
+    ],
+    "watch": "Management says growth 'could have been higher' because of global conflicts."
+   },
+   {
+    "name": "Railways (Kavach, Sensonic) and aerospace push",
+    "kind": "product",
+    "what": "Kaynes has developed its own Kavach train-protection product. One product is approved and eligible for commercial production, and trial orders have been received. It also owns Sensonic, an Austrian business with trackside detection systems. Aerospace grew more than 70% and railways more than 50%, and management calls these higher-margin segments.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Kavach initial approval by May 2026; product approval reported November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rail business 'to grow by around 20%, 25%' this year with margins 'north of current 30% plus' (May 2026)",
+     "market": null
+    },
+    "numbers_note": "The growth figure is the 'more than 50%' stated for aerospace and railways together (T1). No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is given for Kavach or for these segments.",
+    "earnings_effect": "Management calls these higher-margin segments, with rail margins 'north of current 30% plus'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Aerospace and railways are the two segments which we are seeing a strong traction, and we have grown more than 50% in these two segments"
+     },
+     {
+      "doc": "T1",
+      "quote": "One, Kavach, one product has received approval, and we are now eligible for commercial production."
+     },
+     {
+      "doc": "T3",
+      "quote": "So rail business, I'm expecting this year to grow by around 20%, 25% because of these coming in. And the margins are going to be north of current 30% plus."
+     }
+    ],
+    "watch": "Kavach was deferred for a redesign in FY26, and large orders have not yet been quantified."
+   },
+   {
+    "name": "Shift to own products / box build ('Mission 30')",
+    "kind": "product",
+    "what": "Management aims to raise the share of its own designed products within EMS from about 8% to about 32%. The intent is to replace the high-margin smart-meter mix with products such as EV, railway and aerospace box builds.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated as part of Mission 30, reiterated November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'from 8% of product to about 32% of product' within EMS",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated target is about 32% of EMS revenue, and EMS is about 90% of sales.",
+    "earnings_effect": "Management says product sales carry higher margins. It estimates group EBITDA would be about 17.5–18% with the old product mix, against 14.1% in H1.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the team at Kaynes is working to make sure that our products in EMS business moves away from 8% of product to about 32% of product."
+     }
+    ],
+    "watch": "This is an aspiration with no timeline or product-revenue figure disclosed."
+   },
+   {
+    "name": "Toyokawa joint venture – TFT display modules",
+    "kind": "partnership",
+    "what": "The board approved a joint venture with Toyokawa Techno to make, assemble, test and supply thin-film transistor display modules in India. Management says it extends Kaynes's existing automotive-display PCB assembly into display modules, raising its content per vehicle.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 14 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "An important step in this direction this quarter is our acquisition of Toyokawa joint venture. This gives us an entry into the thin-film transistor display modules market"
+     },
+     {
+      "doc": "F031",
+      "quote": "The proposal to enter into a Joint Venture Agreement with Toyokawa Techno Private Limited for establishing a joint venture (JV) in India to undertake the business of manufacturing, assembling, testing and supplying Thin-Film Transistor Display (TFT) Modules and related products has been approved."
+     }
+    ],
+    "watch": "There are no disclosed terms, stake or timeline."
+   },
+   {
+    "name": "Space technology – satellite and titanium gas bottles",
+    "kind": "business_line",
+    "what": "Kaynes is building its first 3U satellite, now at prototype stage, and awaits a launch date from ISRO. Its subsidiary Crio Precision is entering titanium gas-bottle manufacturing for ISRO, and DRDO has a similar requirement.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Disclosed August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "satellite 'ready to launch in middle of next year'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our first 3U satellite is currently in the prototype development phase, and we expect it to be ready to launch in middle of next year, once the required regulatory testing is complete."
+     },
+     {
+      "doc": "T2",
+      "quote": "our subsidiary Crio Precision and Aerotech Technologies are entering into titanium gas bottle manufacturing to support their flight program"
+     }
+    ],
+    "watch": "This is at prototype stage, with regulatory testing still pending."
+   },
+   {
+    "name": "Kaynes Arabia Electronics Company",
+    "kind": "geography",
+    "what": "Kaynes has incorporated a wholly owned subsidiary in Saudi Arabia. No operating plans or figures are disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Incorporated 2 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "Kaynes Technology India Limited (‘the Company’) has incorporated a Wholly Owned Subsidiary Company (“WOS”) named ‘KAYNES ARABIA ELECTRONICS COMPANY’ (“KAEC”)."
+     }
+    ],
+    "watch": "There is no stated business plan."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "Vishay to take 75–90% of OSAT capacity under the planned joint venture",
+    "customer": "Vishay Intertechnology",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Most importantly, as our strategic partner, Vishay will take up about 75%-90% of the capacity, which gives us a direct access to the global market other than China."
+   },
+   {
+    "date": "2026-08-08",
+    "what": "Entire PCB plant capacity requested by one global customer, who has issued a vendor code",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "as far as PCB is concerned, our entire capacity is been requested by one large player, a global player."
+   },
+   {
+    "date": "2025-12-08",
+    "what": "Three anchor OSAT customers",
+    "customer": "Alpha Omega Semiconductor, Infineon, L&T Semiconductor",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "So these are Alpha Omega Semiconductor, Infineon, and the Larsen and Toubro's business takeover of one portion of Fujitsu General’s Semiconductor business."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Smart-meter order of 35 lakh meters being executed",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Yes, 35 lakh meters is what we have taken, which is the order that is being executed and all."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Kavach trial orders after initial approval",
+    "customer": "Indian Railways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Our Kavach product has received the initial approval, and we have got the trial orders."
+   },
+   {
+    "date": "2026-08-08",
+    "what": "New EV two-wheeler customer in serial supply",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We added one of the India's second largest two-wheeler electric vehicle manufacturer to our existing EV portfolio."
+   }
+  ],
+  "order_book": {
+   "value_cr": 10563.5,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "kindly note that it should read INR 105,635 million as a factual figure, reported in financials, investor presentation & other filings."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "joint_venture",
+    "with": "Vishay Intertechnology, Inc. and Ecomal Nederland B.V.",
+    "what": "Vishay to invest in Kaynes Semicon for a 49% stake and run a captive OSAT line",
+    "opens": "Faster OSAT ramp-up and global market access outside China",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Under the Term Sheet, Vishay will invest in KSPL for a 49% stake."
+   },
+   {
+    "date": "2026-11-14",
+    "kind": "joint_venture",
+    "with": "Toyokawa Techno Private Limited",
+    "what": "Joint venture to make and supply TFT display modules in India",
+    "opens": "Entry into automotive display modules",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "The proposal to enter into a Joint Venture Agreement with Toyokawa Techno Private Limited for establishing a joint venture (JV) in India to undertake the business of manufacturing, assembling, testing and supplying Thin-Film Transistor Display (TFT) Modules and related products has been approved."
+   },
+   {
+    "date": "2025-12-16",
+    "kind": "technology_tie_up",
+    "with": "AOI Electronics Co., Ltd. and Mitsui & Co., Ltd. (Japan)",
+    "what": "Technology collaboration and strategic partnership for Kaynes Semicon",
+    "opens": "Advanced packaging know-how and access to the Japanese market",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "Kaynes Semicon Private Limited, a wholly owned subsidiary of Kaynes Technology India Limited, is pleased to announce two landmark strategic partnerships with global technology leaders – AOI Electronics Co., Ltd. (Japan) and Mitsui & Co., Ltd. (Japan)"
+   },
+   {
+    "date": "2026-08-22",
+    "kind": "mou",
+    "with": "BOSGAME",
+    "what": "Strategic MoU on computing products in India",
+    "opens": "Possible entry into computing-product manufacturing",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "BOSGAME enters India with Kaynes Technology; companies sign strategic MoU to build a strong computing presence in India"
+   },
+   {
+    "date": "2026-11-02",
+    "kind": "acquisition",
+    "with": "Kaynes Arabia Electronics Company (new wholly owned subsidiary)",
+    "what": "Incorporation of a Saudi subsidiary",
+    "opens": "Middle East presence",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Kaynes Technology India Limited (‘the Company’) has incorporated a Wholly Owned Subsidiary Company (“WOS”) named ‘KAYNES ARABIA ELECTRONICS COMPANY’ (“KAEC”)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global bare-PCB shortage with 6–8 month lead times and advance payments demanded, just as Kaynes starts its own PCB plant",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "PCB is a component which is a global shortage today, with lead times of six to eight months and supplier asking for advance payments."
+   },
+   {
+    "condition": "Commodity, component and crude-linked cost inflation squeezing margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "All of these have led to cost escalation across the supply chain, which has an impact on margins in the short term."
+   },
+   {
+    "condition": "Component rationing and long lead times forcing strategic inventory build-up",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Allocation, not open market: Suppliers ration scarce inputs to strategic accounts"
+   },
+   {
+    "condition": "Rupee weakened to about ₹95–96 per US$, which helps exports but raises imported component costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Rupee (~₹95–96, down ~11%): lifts INR value of export and USD-linked revenue, but raises imported component costs."
+   },
+   {
+    "condition": "RBI rate hike raising borrowing costs at a time of rising debt",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Repo hiked to 5.50%: RBI hiked repo 25 bps to 5.50% on 7 Oct"
+   }
+  ],
+  "summary": "Kaynes is moving from contract electronics assembly into semiconductor assembly and test (OSAT) and bare-PCB manufacturing. It has spent about ₹1,200 crore on the two. OSAT Unit 2 is operational with customer approvals under way, and PCB trial production began on 1 October 2026; neither has reported revenue yet. Management's FY27 aim is about ₹450–500 crore from the two together, roughly 12% of trailing sales of ₹3,946 crore. The earlier FY28 targets of ₹1,500 crore for OSAT and ₹1,000 crore for PCB would be much larger, but the latest call (T1) says targets are delayed by a couple of quarters. In the same call, Vishay agreed to take a 49% stake in Kaynes Semicon and 75–90% of its capacity, which should speed up volume but dilutes Kaynes's ownership. Meanwhile the acquired smart-meter business, about 25% of FY26 sales at roughly 22% EBITDA margin, is being shrunk because of receivables, and Q2 FY27 revenue grew only 4.4% with net margin down to 4.2%. Other additions are August Electronics in North America, now about 11% of sales, Kavach and aerospace growth, a TFT display joint venture with Toyokawa, and a nascent space effort. Still unproven: end-customer validation and revenue from OSAT and PCB, the Vishay definitive agreement, the smart-meter partner deal, and a margin recovery, after FY26 figures were restated by the new auditor.",
+  "nothing_new_because": null
+ }
+}

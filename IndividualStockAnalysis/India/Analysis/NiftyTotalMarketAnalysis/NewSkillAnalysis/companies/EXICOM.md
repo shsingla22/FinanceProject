@@ -233,7 +233,7 @@ From the documents:
 - *call of 16 Nov 2026* — “And this time, usually companies deal with margin compression, especially when it's not the easiest thing to pass the cost increase straight away to your customers.”
 - *presentation of 10 Aug 2026* — “Three notifications move charging from incentive to obligation. AC charger demand now has a building-code floor, not just a subsidy.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

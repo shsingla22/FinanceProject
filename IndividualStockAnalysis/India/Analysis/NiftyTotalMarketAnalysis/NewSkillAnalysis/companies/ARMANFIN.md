@@ -129,7 +129,7 @@ From the documents:
 - *call of 13 Nov 2026* — “In particular, both Maharashtra and Karnataka have declared droughts in a very large number of talukas. These two states together account for 7.6% of our consolidated AUM.”
 - *call of 13 Nov 2026* — “I do not know if we will manage pushing it to the customer because as far as the notification received, you are not allowed to pass it on to the customers.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 26 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 

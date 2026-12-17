@@ -1,0 +1,330 @@
+{
+ "symbol": "SINDHUTRAD",
+ "stamp": "fd1d55d69a6853ebab6798624c70487b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:42",
+ "usage": {
+  "input": 93855,
+  "output": 5612,
+  "seconds": 47
+ },
+ "cost_usd": 0.48766,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 505.12,
+   "sales_prev_ttm_cr": 1097.89,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 141.5,
+   "sales_growth_latest_quarter": 0.13810021716399912,
+   "opm_pct": 5.38,
+   "industry": "Coal",
+   "broad_industry": "Consumable Fuels",
+   "market_value_rank": 946
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Sindhu Trade Links Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444689",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Cessation — Cessation of Mr Alok Gupta as Chief Executive Officer of the company w.e.f. January 31, 2026.",
+    "doc_id": "106515577",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Sindhu Trade Links Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534210",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534255",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599653",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106636457",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Sindhu Trade Links Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649553",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — ''.This in reference to the Notice of the Extraordinary General Meeting ( EGM )dispatched on 25th May, 2026 and its subsequent Corrigendum dated 9th June, 2026(collectively referred to as EGM Notice ), the EGM was held on Thursday, June 18th,2026, at 03:00 P.M through video conference and other audio-visual means.The Company had filed applications with stock exchanges for seeking in-principleappro",
+    "doc_id": "106712044",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106720685",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Sindhu Trade Links Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742298",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation — Resignation of Mr Ajmer Singh as Non- Executive Independent Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106742466",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106742479",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106742530",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106742537",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106742615",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106742626",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Pursuant to Regulation 30 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\"), we wish to inform you that National Stock Exchange of India Limited vide letter reference no. NSE/LIST/57067 dated 17th September, 2026 and BSE Limited vide letter reference no. LOD/PREF/RB/FIP/791/2026-27 d",
+    "doc_id": "106784096",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106795816",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Cessation — Cessation of Mr RAMESH SHAH as Non- Executive Independent Director of the company w.e.f. September 26, 2026.",
+    "doc_id": "106795824",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106804279",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Sindhu Trade Links Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.Intimation under Regulation 33 & 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015/ Outcome of the Board Meeting.Sir,In compliance with regulation 30 & 33 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, it is hereby info",
+    "doc_id": "106860463",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Cessation — Cessation of Mr RAMESH SHAH as Non- Executive Independent Director of the company w.e.f. September 26, 2026.",
+    "doc_id": "106874218",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sindhu Trade Links is mainly a coal logistics contractor in Chhattisgarh. It runs a fleet of more than 200 tippers and 100 loaders (more than 600 including leased and attached vehicles) that load and carry raw and washed coal. It also runs an IOCL petrol pump with fuel tankers, holds a lending book inherited from a merger, and earns rent on land and buildings. Its subsidiaries trade auto and earth-moving spares (Indus Automotives), run a biomass power plant (Sudha Bio Power, FY26 turnover ₹53.44 crore) and hold Indonesian coal-mining interests (Param Mitra Resources, held since FY 2011-12). The documents give no segment split. Related parties dominate the customer base: in FY26, standalone receipts from ACB (India) Limited alone were ₹174.78 crore for transportation, ₹30.67 crore for loading and ₹23.60 crore for equipment hire, against standalone total revenue of ₹443.87 crore. Consolidated total revenue fell to ₹579.65 crore in FY26 from ₹2,292.70 crore in FY25, and the documents do not explain the fall.",
+  "new": [
+   {
+    "name": "Acquisition of 78.26% of Advent Coal Resources Pte. Ltd. (Singapore coal mining)",
+    "kind": "acquisition",
+    "what": "After the year closed, the Board approved buying 78.26% of Advent Coal Resources, a Singapore company in the coal-mining sector. The company is paying for it entirely in its own shares rather than cash. Shareholders approved the deal on 18 June 2026 and the exchanges gave in-principle approval on 31 July 2026. The company allotted 30,04,55,030 equity shares on 13 August 2026, and these began trading from 1 October 2026. The deal adds a second overseas coal-mining interest alongside the existing Indonesian subsidiary Param Mitra Resources.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approvals on 24 April 2026 and 22 May 2026; shares allotted 13 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, profit, reserves or valuation for Advent, and no issue price for the swap shares. The 30.05 crore new shares raise the share count from 154.19 crore to 184.24 crore, so the new shares are about 16% of the enlarged equity.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents say nothing about Advent's sales or output, so its contribution cannot be set against the trailing sales of ₹505 crore. The valuation reports are cited only as being on the company's website.",
+    "earnings_effect": "not stated; the deal is paid for entirely in new equity, so existing shareholders are diluted by about 16%",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "approved the Acquisition of 78.26% Equity stake in Advent Coal Resources Pte. Ltd., a Company incorporated in Singapore, engaged in the coal mining sector."
+     },
+     {
+      "doc": "R1",
+      "quote": "The entire purchase consideration for the said acquisition is being discharged through issuance of Equity shares of the Company to the existing stake holders."
+     },
+     {
+      "doc": "F020",
+      "quote": "have granted the Trading Approval, for 30,04,55,030 Equity Shares of Rs. 1/- each bearing distinctive numbers from 1,54,19,28,781 to 1,84,23,83,810, from 01st October, 2026."
+     }
+    ],
+    "watch": "Nothing in the documents shows what Advent earns or produces, so whether the share dilution buys real sales and profit is unproven."
+   },
+   {
+    "name": "Acquisition of 50.10% of Sainik Mining and Allied Services Limited (domestic coal mining, related party)",
+    "kind": "acquisition",
+    "what": "After the year closed, the Board approved buying 50.10% of Sainik Mining and Allied Services, an Indian coal-mining and allied-services company. Sainik is a promoter-group related party and already a customer of the company. The company is paying for it entirely with 9,71,76,757 compulsorily convertible preference shares (CCPS). Shareholders approved the deal on 18 June 2026, the exchanges gave in-principle approval on 31 July 2026, and the preference shares were issued on 13 August 2026. The deal would move the company from serving coal miners to owning a domestic coal miner.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved by members 18 June 2026; preference shares issued 13 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no figures for Sainik's revenue, profit or valuation, and no conversion terms for the CCPS. FY26 standalone receipts from Sainik were small: loading ₹0.24 crore and support services ₹0.48 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state Sainik's sales, so its size cannot be set against the trailing sales of ₹505 crore.",
+    "earnings_effect": "not stated; further dilution will follow when the CCPS convert, on terms the documents do not give",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "approved the acquisition of 50.10% Equity stake in Sainik Mining and Allied Services Limited, a Company incorporated in India, engaged in Coal mining and allied activities and a Related party of the Company."
+     },
+     {
+      "doc": "R1",
+      "quote": "The entire purchase consideration for of the said Acquisition is being discharged through issuance of Compulsorily Convertible Preference Shares (CCPS) of the Company to the respective sellers."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company has issued the 30,04,55,030 Equity Shares and 9,71,76,757 Preference Shares on Preferential Basis on 13th August, 2026."
+     }
+    ],
+    "watch": "This is a related-party purchase from the promoter group, with valuation and earnings not shown in these documents, so whether minority shareholders get fair value is the key open question."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-13",
+    "kind": "acquisition",
+    "with": "Advent Coal Resources Pte. Ltd. (Singapore)",
+    "what": "78.26% equity stake bought through a share swap of 30,04,55,030 new equity shares",
+    "opens": "A further overseas coal-mining interest beyond the existing Indonesian subsidiary Param Mitra Resources",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "approved the Acquisition of 78.26% Equity stake in Advent Coal Resources Pte. Ltd., a Company incorporated in Singapore, engaged in the coal mining sector."
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "acquisition",
+    "with": "Sainik Mining and Allied Services Limited (related party)",
+    "what": "50.10% equity stake bought for 9,71,76,757 compulsorily convertible preference shares",
+    "opens": "Ownership of a domestic coal-mining and allied-services company, where the company today mainly provides loading and transport",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "issue and allotment of 9,71,76,757 Compulsorily Convertible Preference Shares of Rs. 1/- each on a preferential basis."
+   }
+  ],
+  "industry": [],
+  "summary": "The only genuinely new developments are two share-swap acquisitions completed in August 2026. The first is 78.26% of Advent Coal Resources, a Singapore coal miner, paid for with 30.05 crore new shares that have traded since 1 October 2026. The second is 50.10% of Sainik Mining and Allied Services, a promoter-group Indian coal miner, paid for with 9.72 crore convertible preference shares. Together they push the company from coal logistics further into owning coal mines. The documents give no revenue, profit or valuation for either business, so their possible size against trailing sales of ₹505 crore cannot be judged. Their effect on earnings is also unknown, beyond about 16% equity dilution now and more when the preference shares convert. The existing business is shrinking and leans heavily on related parties: consolidated revenue fell from ₹2,292.70 crore in FY25 to ₹579.65 crore in FY26, ACB (India) is the dominant customer, and the latest quarter's operating margin is 5%. The AGM notice also seeks shareholder approval for related-party dealings of about ₹350 crore with ACB in FY2027-28 and about ₹100 crore each with three other group companies in FY2026-27. These are approval limits, not order wins. Everything about the new mining interests remains unproven, including the fairness of a related-party purchase from the promoter family.",
+  "nothing_new_because": null
+ }
+}

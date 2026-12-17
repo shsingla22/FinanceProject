@@ -199,6 +199,8 @@ From the documents:
 - *call of 13 Nov 2026* — “relatively muted growth, we expect momentum to improve during the second half of the year.”
 - *call of 13 Nov 2026* — “Despite inflationary pressure impacting margins in the food services business”
 
+**Across the industry** (Diversified Commercial Services): of the 15 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

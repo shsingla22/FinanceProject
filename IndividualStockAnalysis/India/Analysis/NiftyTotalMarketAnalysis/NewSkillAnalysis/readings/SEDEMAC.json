@@ -1,0 +1,692 @@
+{
+ "symbol": "SEDEMAC",
+ "stamp": "625f4c804e1940d2c08f9c5714885a3e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:47",
+ "usage": {
+  "input": 73329,
+  "output": 13602,
+  "seconds": 106
+ },
+ "cost_usd": 0.565356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1266.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 401.0,
+   "sales_growth_latest_quarter": 0.4020979020979021,
+   "opm_pct": 19.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 450
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855408",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636261",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842046",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106714487",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — appointment of Mr. Prasad Rajendra Chavan as Company Secretary and Compliance Officer from 14th May, 2025. He continues to be the Compliance Officer of the Company under regulation 6(1) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106556251",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — details of Key Managerial Personnel authorised to determine the materiality of an event or information.",
+    "doc_id": "106556259",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — details of Key Managerial Personnel authorised to determine the materiality of an event or information.",
+    "doc_id": "106557613",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) initiated or orders passed — the order received from the Income Tax Department",
+    "doc_id": "106567878",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Sales update for FY 2025-26\".",
+    "doc_id": "106578791",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Risk Assessment Survey 2026\".",
+    "doc_id": "106616233",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — SEDEMAC Mechatronics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627744",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106637029",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — the Annual Secretarial Compliance Report for FY 2025-26.",
+    "doc_id": "106650132",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Intimation of In-principle approval for listing of equity shares under SEDEMAC Employee Stock Option Plan 2014",
+    "doc_id": "106660769",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Quarterly Volume Update and Milestone.\".",
+    "doc_id": "106684563",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — SEDEMAC Mechatronics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106714453",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates - Communication to Proxy Advisor",
+    "doc_id": "106732706",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — the 19th Annual General Meeting of the members of the Company will be held on Wednesday, 9th September, 2026 at 10:30 A.M. (IST) through Video Conferencing / Other Audio Visual Means",
+    "doc_id": "106740326",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Milestones\".",
+    "doc_id": "106763734",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106774507",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106776604",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106779667",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106794118",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Press Release — a press release dated October 03, 2026, titled \"Quarterly Volume Update and Milestone\".",
+    "doc_id": "106806180",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Intimation of In-Principle approval for listing of equity shares under SEDEMAC Mechatronics Employee Stock Option Scheme - 2025",
+    "doc_id": "106809597",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — SEDEMAC Mechatronics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842012",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Milestone\".",
+    "doc_id": "106843010",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Intimation of In-Principle approval for listing of equity shares under SEDEMAC Employee Stock Option Plan 2014",
+    "doc_id": "106859509",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SEDEMAC designs and makes critical, control-intensive electronic control units (ECUs) in-house and sells them to vehicle and industrial equipment makers in India, the US and Europe. Its main products are integrated starter generator (ISG) ECUs, combined ISG+EFI ECUs and motor control units (MCUs) for engine-powered and electric two- and three-wheelers, plus EFI ECUs and genset controllers for backup power generators. The company says 85-90% of revenue comes from control-intensive ECUs. Trailing-twelve-month revenue to Q2FY27 was ₹1,265 crore. The presentation splits this into Mobility and Industrial, and the chart figures appear to be about ₹1,135 crore and ₹130 crore respectively. EV products made up 11.4% of 2/3-wheeler revenue in H1FY27. Exports in FY26 were about US$10 million, all in gensets.",
+  "new": [
+   {
+    "name": "ISG+EFI combined ECU",
+    "kind": "product",
+    "what": "This single electronic unit combines the ISG motor controller with the engine fuel-injection ECU, a part traditionally supplied by large global tier-one suppliers. It started production in October 2024. More than 1 million units have been shipped, close to 500,000 of them in the last eight months. Management sees it as key to wider ISG adoption because it removes much of the cost gap for the vehicle maker. One top-10 motorcycle model is expected to move to ISG+EFI in FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Start of production in October 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This is going to be a key product for us going ahead",
+     "market": "All domestic vehicles use EFI ECUs, so ISG+EFI is applicable for all of them"
+    },
+    "numbers_note": "Management declines to give product-level revenue or its share of ISG volumes. Only unit milestones are disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 500,000 units shipped in eight months against 4.6 million control-intensive ECUs sold over the trailing twelve months. No revenue per unit or product revenue is stated, so its share of sales cannot be sized.",
+    "earnings_effect": "Not stated by product. Management says long-term margins depend on competitive advantage and will not give product-line margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our ISG+EFI ECUs are also seeing a solid ramp up. Within 2 years of the first introduction, we have shipped more than 1 million in quantity."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have told you that in the last eight months we have shipped close to 500K."
+     }
+    ],
+    "watch": "Vehicle makers may keep their existing global EFI suppliers to avoid depending on one company for both units."
+   },
+   {
+    "name": "Electric 2/3-wheeler motor control units (EV MCUs)",
+    "kind": "product",
+    "what": "These are MCUs for electric three-wheelers, launched in Q4FY25, and electric two-wheelers, started in Q3FY26. Both are now fully ramped up. EV products rose from 0.3% of 2/3-wheeler revenue in FY24 to 7.4% in FY26 and 11.4% in H1FY27. Management says electrification raises revenue per vehicle for SEDEMAC.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "e3W MCU launched Q4FY25; e2W MCU production started Q3FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "EV share in line with E2/3-wheeler penetration"
+    },
+    "numbers_note": "The 11.4% figure is EV products as a share of 2/3-wheeler revenue in H1FY27, not of total company sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "EV products are already 11.4% of 2/3-wheeler revenue, and 2/3 wheelers make up the large majority of company sales. That share has risen from 7.4% in FY26. Management expects it to track EV penetration, which it says will further increase.",
+    "earnings_effect": "Not stated by product. Management says electrification raises per-unit revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "as you can see, it has grown in H1 to about 11.4%, which is broadly in keeping with the penetration of electric vehicles in the 2/3-wheeler market."
+     },
+     {
+      "doc": "T1",
+      "quote": "You know, electrification is also good for us because it increases the per unit revenue."
+     }
+    ],
+    "watch": "The current MCUs use standard sensors, not SEDEMAC's patented sensorless technology, so the company's competitive edge here is not yet proven."
+   },
+   {
+    "name": "Sensorless control (SLC) technology in EV motor controllers",
+    "kind": "technology",
+    "what": "SEDEMAC wants to bring its patented sensorless motor-control technology, already used in ISG ECUs, into EV motor controllers. The aim is to remove the position sensors that fail in electric two-wheelers. Management says it is engaged with all relevant customers and is confident this will happen, but no introduction date is given.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Engagements ongoing as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pakka hoga is our confidence.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, timeline or revenue is stated. It would mainly strengthen the EV MCU business rather than add a separate revenue line.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We do have engagements going on for sensor less introduction in EVMCUs, we think that it will happen at some point of time, and whenever it happens, we'll of course share with you."
+     }
+    ],
+    "watch": "Vehicle makers can keep using standard hall sensors, so adoption depends on their timing."
+   },
+   {
+    "name": "ISG on top-10 motorcycle models (wet magneto)",
+    "kind": "customer_class",
+    "what": "SEDEMAC's sensorless ISG is being introduced on variants of three popular top-10 motorcycle models from three of the top four Indian two-wheeler makers. Its technology is needed for this wet-magneto layout. Two launches have happened and are fully ramped up. The third is expected in Q4FY27. One of these models is expected to move to ISG+EFI in FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Two launches in Q1-Q2 FY27; third expected Q4FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Third launch expected in Q4FY27",
+     "market": "India produced about 27 million two/three-wheelers; 8.4 million were produced with ISG in FY26"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given per model. Management says there is no single inflection point and that adoption will keep spreading.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We had mentioned at the start of the year that we are expecting the introduction of our ISG on 3 top 10 motorcycle models, and two of them have already happened and are also fully ramped up."
+     }
+    ],
+    "watch": "The third launch and further motorcycle adoption depend on vehicle-maker decisions that management says it cannot predict."
+   },
+   {
+    "name": "ISG ECU for export ICE three-wheelers",
+    "kind": "geography",
+    "what": "This extends the company's ISG ECU, already widespread in domestic engine-powered three-wheelers, to export models built by Indian makers. Production started in Q4FY26 and is now fully ramped up.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Start of production Q4FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "A September 2026 press release says cumulative three-wheeler motor controller sales passed 1 million units in Q2FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for export three-wheelers.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the mobility side, our ISG ECU for export ICE 3 wheelers have fully ramped up."
+     }
+    ],
+    "watch": "Now that it is fully ramped up, further growth from this line is limited."
+   },
+   {
+    "name": "Electric machines / magneto kits",
+    "kind": "business_line",
+    "what": "SEDEMAC will make the electric machine (motor) that pairs with its ISG ECU, so it can sell the complete ISG system instead of only the controller. A dedicated 9,000 sq ft plant, MF4, is expected to start shipping in Q3FY27. The company has won business with Indian vehicle makers and with a European 2/3-wheeler maker, where production is likely in H1FY28. It is also testing rare-earth-free motor designs.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Business wins announced in FY27; shipments expected from Q3FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected start of shipments of Electric Machines from Q3FY27",
+     "market": null
+    },
+    "numbers_note": "Management says it will not give volume numbers until the business gains momentum.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order values, capacity or revenue targets are stated for electric machines.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also had a business win for the ISG ECU and the Electric Motor, that is the Magneto Kit from a European 2/3-wheeler OEM."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are going to be in supplies for magnetos with multiple people, not just one OEM."
+     }
+    ],
+    "watch": "Vehicle makers already buy these motors from established suppliers, and management says it remains to be seen how much they will buy from SEDEMAC."
+   },
+   {
+    "name": "Commercial vehicle controllers (ACU, EFI ECU, EV MCU)",
+    "kind": "business_line",
+    "what": "The company is entering commercial vehicles with three products: an after-treatment controller (ACU) and an EFI ECU for medium and heavy commercial vehicles, and an MCU for electric light commercial vehicles. It has won the first business, helped by its flexible custom-ECU model. The ACU start of production has moved from H2FY27 (May guidance) to H1FY28. The EFI ECU is likely over H1FY28 and the MCU in H2FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Business win before May 2026; first production now expected H2FY27-H1FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ACU: SOP pushed to H1FY28",
+     "market": null
+    },
+    "numbers_note": "Management declined to give potential volumes or revenue, and declined to confirm an analyst's suggested price range.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, volume or revenue guidance is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "ACU: SOP pushed to H1FY28 ➔ First SOP for CV market"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, our after-treatment controller, EFI ECUs and MCUs should get into production in the coming few quarters."
+     }
+    ],
+    "watch": "The market is dominated by large global tier-one suppliers, and the ACU timeline has already slipped once."
+   },
+   {
+    "name": "Power tool motor controllers with sensorless control",
+    "kind": "business_line",
+    "what": "SEDEMAC won its first business with a small but established power tool maker, for a motor controller with sensorless control on a concrete grinder. Production is likely in H1FY28. Management describes the first order as low volume but an entry into a market of more than 300 million tools a year, with controller prices comparable to or a little below two-wheeler controllers. It says it is getting attention from the biggest players but does not know whether it will succeed.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First business win disclosed May 2026; production likely H1FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "SOP for MCU with SLC likely in H1FY28",
+     "market": "more than 300 million power-tools are sold every year"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The first order is described as not high volume, and no revenue is stated. Management says it does not know whether, or how far, it will succeed.",
+    "earnings_effect": "Not stated. Management says larger sourcing scale from power tools could improve supplier terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This particular opportunity is not a very high volume one, but it is an entry into a massive market."
+     },
+     {
+      "doc": "T2",
+      "quote": "more than 300 million power-tools are sold every year."
+     }
+    ],
+    "watch": "This is a Western market with incumbent controller suppliers, and toolmakers' own plans could block wider adoption."
+   },
+   {
+    "name": "EFI ECU for North American home-standby gensets",
+    "kind": "customer_class",
+    "what": "In FY26 the dominant maker of North American home-standby generators adopted SEDEMAC's EFI ECU as the default on some key models. Management says this drove industrial revenue from 94 to 146 in FY26. A weak 2025 hurricane season later cut demand, though some recovery is now being seen.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Market launch and ramp-up in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management cites industrial revenue going '94 to 146' (FY25 to FY26), presumably ₹ crore. That is the whole industrial segment, not this product alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No product revenue is stated. Demand depends on US hurricane-season severity.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "dominant market leader adopted our EFI ECU as default in some of their key models."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, because of this, there has been a reduced demand for EFI ECUs."
+     }
+    ],
+    "watch": "Demand swings with US weather, and recovery is only described as early signs."
+   },
+   {
+    "name": "New plants MF3 (Chakan) and MF5 (Shoolagiri)",
+    "kind": "capacity",
+    "what": "MF3, at 120,000 sq ft, is three times the size of the current main plant MF1, which runs at 90% or more utilisation. MF3 began limited commercial production on 25 September 2026, and most production should shift there by the end of FY27. At current revenue, MF3 would run at about 65-70% utilisation. A still larger plant, MF5, is planned on land bought in Shoolagiri, Tamil Nadu, over the next one or two years.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "MF3 limited commercial production from 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 117,
+     "target": "We expect by the end of this financial year, you know, substantially our production, we expect to have shifted to MF3",
+     "market": null
+    },
+    "numbers_note": "The ₹117 crore is the rise in cumulative tangible investment from ₹333 crore (March 2026) to ₹450 crore (September 2026), mainly MF3 with some MF5 work. Management guides that about ₹20 crore of plant capex supports about ₹100 crore of additional revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capacity for existing products, not a separate revenue line. MF3 gives about 3x the floor space of MF1.",
+    "earnings_effect": "Return on capital employed dipped (34% TTM, -4% YoY) because the plants are not yet operational. Capex in H2FY27 is expected to be lower than in H1.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "the Company has commenced limited commercial production at its new manufacturing facility"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are building a plant right now, which is 3x the size of our current plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "Out of the 333 to 450, so that is about 117 plus another 135 to 258."
+     }
+    ],
+    "watch": "The added capacity pays off only if demand keeps growing, and the move from MF1 to MF3 must happen without supply disruption."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Business win for ISG ECU plus electric motor (magneto kit); production likely in H1FY28",
+    "customer": "A European 2/3-wheeler OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have also had a business win for the ISG ECU and the Electric Motor, that is the Magneto Kit from a European 2/3-wheeler OEM."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "ISG introduction on variants of top-10 motorcycle models of three of the top-4 two-wheeler makers; two launched",
+    "customer": "Three of the top four Indian two-wheeler OEMs (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We had mentioned at the start of the year that we are expecting the introduction of our ISG on 3 top 10 motorcycle models, and two of them have already happened and are also fully ramped up."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "First business win for a power-tool motor controller with sensorless control",
+    "customer": "A small but established power tool maker (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Importantly, on the power tool side, we have had the first BizWin done with a small but established power tool maker for the motor controller with the sensorless control technology."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Commercial vehicle business win for an after-treatment controller and EFI ECU for medium and heavy CVs",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Coming to what has led to the win, one of the factors has been our flexibility."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "EFI ECU adopted as default on key models for the North American genset market",
+    "customer": "Dominant North American genset market leader (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "dominant market leader adopted our EFI ECU as default in some of their key models."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T2",
+   "quote": "This order book idea is, I think, I think not relevant here."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Commodity inflation and semiconductor supply tightening are raising raw-material costs and lowered EBITDA margin in H1FY27. Longer semiconductor lead times forced advance purchases, which raised working capital.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we would all know, we are in the middle of a, you know, sort of a high inflation of pretty much all commodities."
+   },
+   {
+    "condition": "A sharp rise in printed circuit board costs. Management still expects H2FY27 EBITDA margin to hold at the H1 level, helped by price negotiations and a newer-generation ISG controller.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "You might be aware that there is currently a significant increase in the PCB costs, especially over the last year two or three months."
+   },
+   {
+    "condition": "A weak 2025 Atlantic hurricane season reduced demand for US home-standby generators and SEDEMAC's industrial EFI ECUs. Early signs of recovery are now being seen.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, because of this, there has been a reduced demand for EFI ECUs."
+   },
+   {
+    "condition": "The OBD 2B emission norm change from April 2025 drove a ramp-up of SEDEMAC's ISG in three-wheelers and of ISG+EFI ECUs.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "This happened along with the OBD 2B norm change that came into effect from 1st April."
+   },
+   {
+    "condition": "ISG technology is being adopted more widely in Indian two- and three-wheelers. SEDEMAC accounts for more than 80% of FY26 volume growth, and management believes all ICE two-wheelers will eventually have ISG.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "it was 8.4 million in FY26 compared to if you look at three years back, it was 5.1 million."
+   }
+  ],
+  "summary": "SEDEMAC is growing quickly: revenue rose about 40% year on year in Q2FY27, driven mostly by products launched in the last two years. The new products that are already in the numbers are the ISG+EFI combined ECU (more than 1 million units shipped, about 500,000 in the last eight months), EV motor controllers (11.4% of 2/3-wheeler revenue in H1FY27, up from 7.4% in FY26), ISG on top-10 motorcycles, and export three-wheeler ISG. Genuinely new businesses are at first-order stage: motors/magneto kits from a new plant (shipments from Q3FY27, including a European customer win), commercial vehicle controllers (first production H2FY27-H1FY28, after the ACU slipped from H2FY27), and power-tool controllers using its sensorless technology (production H1FY28, in a market of more than 300 million tools a year). The documents give no revenue, order value or targets for any of these, so only EV MCUs can be sized, at roughly a tenth or more of sales and rising. On earnings, management gives no product-level margins. EBITDA margin dipped to about 19% because of raw-material and PCB inflation and is guided to hold in H2. Return on capital employed is lower while the 3x-larger MF3 plant ramps up. The new businesses remain unproven: commercial vehicles and power tools face entrenched global suppliers, and management itself says it does not know how far power tools will succeed.",
+  "nothing_new_because": null
+ }
+}

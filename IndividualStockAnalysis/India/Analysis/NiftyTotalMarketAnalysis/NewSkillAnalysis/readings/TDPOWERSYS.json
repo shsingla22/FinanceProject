@@ -1,0 +1,742 @@
+{
+ "symbol": "TDPOWERSYS",
+ "stamp": "e8eeec75e32c2d858a200c1010a35a4e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:22",
+ "usage": {
+  "input": 93119,
+  "output": 13408,
+  "seconds": 107
+ },
+ "cost_usd": 0.640636,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2513.0,
+   "sales_prev_ttm_cr": 1522.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 841.0,
+   "sales_growth_latest_quarter": 0.8606194690265487,
+   "opm_pct": 21.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 333
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866361",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748132",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629531",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519964",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857185",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737193",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106450716",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106471734",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — TD Power Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511419",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 29, 2026.",
+    "doc_id": "106511465",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106511548",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Resubmission of Financial Results for the period ended December 31 2025",
+    "doc_id": "106512026",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106547612",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106557037",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Appointment — Appointment of Mr. Deepak Kumar Sinha as Chief Executive Officer of the company w.e.f. April 03, 2026.",
+    "doc_id": "106578195",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — TD Power Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623115",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Stock split — TD Power Systems Limited has informed the Exchange that the Board of Directors at its meeting held on May 14, 2026, has considered and approved subdivision of 1 equity shares of Rs. 2 each into 2 equity shares of Re. 1 each.",
+    "doc_id": "106623174",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106623189",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026 - Re - appointment of Cost Auditor",
+    "doc_id": "106623216",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Cessation — Mr. Swapnil Kaushik, Director-Business Development, shall superannuate from the services of the Company with effect from May 31, 2026 and consequently cease to be a Senior Management Personnel of the Company under the SEBI Listing Regulations.",
+    "doc_id": "106649138",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Change in Management — Appointment of Senior Management - Head -IT",
+    "doc_id": "106665286",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — BRSR Report for FY 2025-26",
+    "doc_id": "106701790",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — dispatch of Letters to Shareholders whose Email ID are not Registered with Company/RTA",
+    "doc_id": "106701796",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Communication to Shareholders regarding TDS.",
+    "doc_id": "106701811",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — TD Power Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736954",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736965",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Internal Auditor of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736972",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026. -Fund Raising",
+    "doc_id": "106745149",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — - Fund Raising",
+    "doc_id": "106745186",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Build-to-Print Manufacturing Framework Agreement with Siemens Energy, Inc.",
+    "doc_id": "106745234",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — receipt of In-principle approval for the issue of 12,50,000 equity shares to Promoters on a preferential basis",
+    "doc_id": "106779709",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106804468",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Updates — 'Receipt of listing approval for 12,50,000 equity shares allotted on preferential basis'.",
+    "doc_id": "106806010",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Receipt of Trading Approval For 12,50,000 Equity Shares Allotted On Preferential Basis'.",
+    "doc_id": "106809390",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Outcome of the meeting of the Fund Raising Committee of the Company",
+    "doc_id": "106810220",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Qualified Institutional Placement",
+    "doc_id": "106814996",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106815016",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106815069",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — TD Power Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856953",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — Communication To Shareholders Regarding TDS",
+    "doc_id": "106862461",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — announcement under Regulation 30 - Bhoomi Pooja",
+    "doc_id": "106866000",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TD Power Systems makes electrical generators, mainly for steam turbines, gas turbines, gas engines and hydro turbines up to 250 MVA. It also makes some motors and railway traction parts. Most of its customers are global turbine and engine makers (OEMs), and most output is exported, much of it to the United States for data-centre, grid-stabilisation and industrial power. Of the ₹2,319 crore order book at 30 September 2026, exports including deemed exports were 74.2% and domestic orders 15.8%; railway, spares and the Turkey unit made up the rest. Steam-turbine generators were about 25% of revenue as of May 2026, and the company does not split out gas engine or gas turbine sales.",
+  "new": [
+   {
+    "name": "Large 2-pole gas-turbine generators built for Siemens Energy",
+    "kind": "partnership",
+    "what": "On 13 August 2026 the company signed a framework agreement with Siemens Energy, Inc. to make 2-pole generators to Siemens Energy's own designs (build-to-print). This takes TDPS above its usual sub-100 MW range into large gas-turbine generators; a May 2026 call (T1) refers to units of about 125–325 MW for this plant. The MD confirmed in November 2026 that orders have started to be booked. The Bhoomi Pooja (groundbreaking ceremony) for a new two-pole plant at Unit 3 was held on 19 November 2026, and most major equipment has been ordered.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement dated August 13, 2026; first orders confirmed on the November 13, 2026 call; plant groundbreaking November 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Plant ready in calendar Q1 2028 (June 2028 'absolute outer limit'); production ramps in FY28/FY29; 'By FY30, we should be around 70%-80% utilization.'",
+     "market": "'It's a very large segment... dominated by very large players' (T2); no figure given."
+    },
+    "numbers_note": "No order value, capex or revenue target is disclosed, and the MD declined to quantify. Two fund raises were completed in 2026: 12,50,000 promoter shares at ₹600 (about ₹75 crore) and a qualified institutions placement (QIP) of 77,41,935 shares at ₹775 (about ₹600 crore). These amounts are computed from the filings. An analyst said part of the money goes to this project, but the documents do not split the use of funds.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity value is given for the Siemens business. The only sizing signals are the MD's statement that a 'billion-dollar top line' (about ₹8,500 crore at 85 per US$) is possible with no timeline, against trailing sales of ₹2,513 crore, and 70–80% plant utilisation by FY30 of an unstated capacity.",
+    "earnings_effect": "There is an investment phase first. The MD said costs of the new plant will come before revenue, so margins hold at about 19–20% for the next few quarters, then may dip slightly, then recover past 20% once the plant reaches 50–60% utilisation.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "TDPS will manufacture and supply 2-pole Generators in accordance with Siemens Energy's designs, drawings and specifications."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is the absolute outer limit. We are gunning to be ready in calendar Q1 of 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "By FY30, we should be around 70%-80% utilization."
+     }
+    ],
+    "watch": "Revenue only starts after a new plant is built and a large generator takes 18–20 months to make, so the ramp depends on Siemens' forecasts holding through 2028–2030."
+   },
+   {
+    "name": "TDPS's own-design 2-pole generators (up to about 100 MW)",
+    "kind": "product",
+    "what": "Separately from the Siemens work, TDPS is developing its own design of 2-pole generators of up to about 100 MW and building capacity to make them. On 1 October 2026 its US subsidiary won an order of about ₹192 crore from a multinational for TDPS-design 2-pole generators for US gas-turbine applications, with deliveries from August 2027 to January 2028. The company called it a significant foray into the global 2-pole generator market with its own design. In January 2026 the company said it was delivering the first unit of its larger generators.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First larger-generator unit delivered January 2026 (T4); first large own-design order October 1, 2026 (F026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 192,
+     "capex_cr": null,
+     "target": "'That's where we see a big growth for the company taking place.'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The single ₹192 crore order equals about 7.6% of trailing sales of ₹2,513 crore. It is about 5.6% of the FY28 initial guidance of ₹3,400–3,500 crore, the year in which it is scheduled to deliver. No further target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "The order is for the supply of TDPS design 2-Pole generators, for gas turbine applications and to be installed in the United States of America, with deliveries scheduled between August 2027 and January 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "Then we are investing quite a lot of money in our own design for two-pole generators and the manufacturing capacity to manufacture these two-pole generators of 100 megawatt."
+     }
+    ],
+    "watch": "Only one large order is disclosed, and the new design has to prove itself on delivery before repeat business follows."
+   },
+   {
+    "name": "Gas engine and gas turbine generators for US data centres and grid power",
+    "kind": "customer_class",
+    "what": "Generators for gas engines and gas turbines, sold through global OEMs, have become the company's fastest-growing business. Large volumes now go to US data centres, distributed power and grid stabilisation. This demand drove 92% of first-half FY27 order inflow from exports and lifted quarterly sales to ₹841 crore, up 86% on the year before. Management says customer forecasts show demand to about 2030 and beyond.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Gas-engine supply agreement with INNIO dates from 2016 (P1 timeline); data-centre surge visible through FY26–FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 guidance ₹2,900–3,000 crore and FY28 initial guidance ₹3,400–3,500 crore for the whole company; 20%-25% growth 'Conservatively'.",
+     "market": "US data-centre power need 'projected to be somewhere around 100 gigawatts' over 5 to 7 years (T3)."
+    },
+    "numbers_note": "The company does not disclose the gas engine, gas turbine or data-centre share of revenue or orders.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Exports including deemed exports are 74.2% of the ₹2,319 crore order book and 92% of H1 inflow. Steam turbines are only about 25% of revenue. Management describes gas engines and turbines as the strongest segment, but the exact share is not stated.",
+    "earnings_effect": "The MD says margins are 'approximately the same' across products. Price variation clauses pass raw-material changes through to customers, and he guides a sustainable EBITDA margin of around 19%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured large-volume serial-production orders from leading global OEMs for data-centre applications & distributed power applications, 13.8 kV."
+     },
+     {
+      "doc": "T1",
+      "quote": "Order inflow from direct and deemed exports is INR14.06 billion compared to INR6.95 billion in the previous year, 92% of our H1 order inflows exports, 8% is domestic."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see clear visibility on real projects and real demand up to around 2030, and we also see that there is no slowing down for production slots and bookings beyond 2030."
+     }
+    ],
+    "watch": "The business is heavily tied to US data-centre spending; analysts raised SoftBank's cancelled turbine reservations and US political shifts as risks to it."
+   },
+   {
+    "name": "Second major global gas-turbine OEM as a customer",
+    "kind": "customer_class",
+    "what": "In January 2026 the company said it was close to acquiring a big new US gas-turbine customer, then at the engineering-order stage. By Q2 FY27 it reported orders from a second major global gas-turbine OEM across multiple ratings, on a multi-project basis. This widens its customer base beyond one major gas-turbine OEM.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Engineering order flagged January 2026 (T4); multi-project orders reported in Q2 FY27 (P1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The customer is not named and no values are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or forecast is disclosed for this customer.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured orders from a second major global OEM across multiple ratings on a multi-project basis."
+     },
+     {
+      "doc": "T4",
+      "quote": "We can't name the customer, but we are very close to acquiring a big new customer in the U.S. market."
+     }
+    ],
+    "watch": "It is unclear how big or lasting this customer's orders will be."
+   },
+   {
+    "name": "Larger hydro generators and hydro refurbishment",
+    "kind": "business_line",
+    "what": "The company has won the largest hydro orders in its history, including vertical hydro generators for projects in Nepal and Africa. It has also entered hydro refurbishment in India, regardless of who built the original equipment. Management says Nepal and Vietnam are the two major hydro markets and that a large enquiry pipeline exists.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Refurbishment focus mentioned January 2026 (T4); first refurbishment orders in Q1 FY27 (T2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'This segment is the one, definitely it is a growing segment for us.'",
+     "market": null
+    },
+    "numbers_note": "The company declined to give hydro's share of the order book.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No hydro revenue, order or target figures are disclosed.",
+    "earnings_effect": "Margin is 'approximately the same' as the gas generator business, per the MD.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured the segment’s largest order — vertical hydro generators — for a hydropower project in Nepal."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have won a few hydro refurbishment orders."
+     }
+    ],
+    "watch": "Hydro projects are long-gestation, so orders can be lumpy."
+   },
+   {
+    "name": "Third plant (Unit 3) and debottlenecking capacity",
+    "kind": "capacity",
+    "what": "Unit 3 at Tumakuru began commercial operations on 18 December 2025. It has let sales rise from about ₹450 crore a quarter to ₹841 crore in Q2 FY27. About ₹50 crore of debottlenecking capex in FY27 is meant to take capacity to roughly ₹3,200 crore for FY28. Management is studying a further step towards more than ₹4,000 crore of capacity for FY29–30.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "December 18, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Capacity of about ₹3,200 crore for FY28; a move to ₹4,000 crore-plus for FY29–30 under study",
+     "market": null
+    },
+    "numbers_note": "The ₹50 crore is FY27 debottlenecking capex per T2. Unit 3 build cost is not given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The expanded base already carries the whole company's sales of ₹2,513 crore trailing, with about ₹3,200 crore of capacity for FY28.",
+    "earnings_effect": "Operating leverage from in-house automation, per the Q2 call; Q2 FY27 EBITDA margin was 20.6%.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "the Company’s Unit - 3 Factory has been established and has now commenced commercial operations."
+     },
+     {
+      "doc": "T2",
+      "quote": "we expect we are building our capacity with some debottlenecking for INR32 billion next year."
+     }
+    ],
+    "watch": "The FY28 guidance of ₹3,400–3,500 crore already exceeds the stated ₹3,200 crore capacity, so execution with high factory utilisation is a risk."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-01",
+    "what": "TDPS-design 2-pole generators for gas turbines in the USA, deliveries August 2027 to January 2028",
+    "customer": "A leading multinational corporation (via TDPS USA)",
+    "value_cr": 192,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "The Company is pleased to announce receipt of a prestigious order, valued at approximately ₹192 crores, pursuant to order secured by its subsidiary, TDPS USA, from a leading Multinational Corporation."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "First build-to-print 2-pole generator orders from Siemens Energy's gas turbine group",
+    "customer": "Siemens Energy",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "All from gas turbines. We are working with the gas turbine group."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Significant volume orders for gas-turbine generators for Americas programmes",
+    "customer": "A major global gas-turbine OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured significant volume orders from a major global gas-turbine OEM for programs in the Americas, 13.8 kV."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Large-volume serial-production gas engine generator orders for data-centre and distributed power",
+    "customer": "Leading global OEMs",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured large-volume serial-production orders from leading global OEMs for data-centre applications & distributed power applications, 13.8 kV."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Largest-ever vertical hydro generator order for a Nepal hydropower project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured the segment’s largest order — vertical hydro generators — for a hydropower project in Nepal."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Biggest 4-pole steam turbine generator order, 60 MW, for an iron and steel project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won the biggest 4-pole order of the segment — 1 × 60 MW, 11 kV — for an iron & steel project."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Generators for a barge-mounted powership plant",
+    "customer": "A leading turbine OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured a 4 × 16 MW, 15 kV, 60 Hz order for a barge-mounted (powership) power plant via a leading turbine OEM."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Multi-project orders from a second major global gas-turbine OEM",
+    "customer": "A second major global OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured orders from a second major global OEM across multiple ratings on a multi-project basis."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "4 × 16 MW vertical hydro generators for an African hydropower project",
+    "customer": "A domestic hydro OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "for 4 × 16 MW vertical hydro generators for a major hydropower project in Africa."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "About 6 MW gas engine generator for an Indian LNG terminal",
+    "customer": "A domestic OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "~6 MW machine for India's largest LNG terminal."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2319,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Order booking for the manufacturing segment is INR23.19 billion, out of which INR20.88 billion is the generator business"
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-13",
+    "kind": "partnership",
+    "with": "Siemens Energy, Inc.",
+    "what": "Build-to-Print Manufacturing Framework Agreement to make and supply 2-pole generators to Siemens Energy's designs",
+    "opens": "Large gas-turbine generators, above the company's existing sub-100 MW range, supported by a dedicated new plant",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "TDPS will manufacture and supply 2-pole Generators in accordance with Siemens Energy's designs, drawings and specifications."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "INNIO",
+    "what": "Forecast and capacity commitment agreement for gas engine generators running to 2030",
+    "opens": "Committed volumes as INNIO expands its own engine capacity",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have a very specific forecast and a capacity agreement signed with INNIO, where it goes up to 2030."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Severe global shortage of power-generation equipment, including gas turbines, gas engines and generators",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "the ground reality is that there is a tremendous shortage of power generation equipment, specifically in gas turbines, gas engines, transformers and generators."
+   },
+   {
+    "condition": "Data centres moving to their own captive power instead of relying on the grid",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "There's an increasing trend for all data centres to use only captive power and not be grid dependent."
+   },
+   {
+    "condition": "Turbine and engine OEM customers roughly doubling their capacity by 2030",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "But you can say everyone is doubling capacity by 2030 and bring it in doing new steps."
+   },
+   {
+    "condition": "Sharp rise in copper and other commodity prices, largely passed on through price variation clauses after a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "But there is no doubt that commodity prices are like -- say, copper at $14,000 is high."
+   },
+   {
+    "condition": "Rupee depreciation against the dollar and euro, which lifts export realisations",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "And the dollar also has moved to INR 91, INR 92, that also really benefits -- it helps us in the bottom line."
+   }
+  ],
+  "summary": "The company's core business is exporting sub-100 MW generators to global gas-engine and gas-turbine makers. This business is already scaling fast on US data-centre and grid demand: quarterly sales reached ₹841 crore, up 86%, and FY27 guidance was raised four times in a year to ₹2,900–3,000 crore, with an initial FY28 guidance of ₹3,400–3,500 crore. The most important new step is entering large 2-pole gas-turbine generators. This comes through a build-to-print agreement with Siemens Energy, signed in August 2026, with first orders booked and a new plant broken ground in November 2026, and through the company's own 2-pole design, which won a ₹192 crore US order in October 2026. That single order equals about 7.6% of trailing sales, but the Siemens business carries no disclosed value. The new plant is only targeted to be ready by calendar Q1 2028 and to reach 70–80% utilisation by FY30. Management guides margins of about 19–20%, a small dip while the new plant carries costs before revenue, and a move past 20% once it is half used. The MD also says a 'billion-dollar top line' is possible, with no timeline. Still unproven are the size of the Siemens volumes, how lasting US data-centre demand will be, and whether the company can execute while running its factories near full capacity.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,795 @@
+{
+ "symbol": "CARTRADE",
+ "stamp": "b9031f8a9ca4e959986cf7eb0e8d6740",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:42:54",
+ "usage": {
+  "input": 95628,
+  "output": 14206,
+  "seconds": 112
+ },
+ "cost_usd": 0.666632,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 827.0,
+   "sales_prev_ttm_cr": 712.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 213.0,
+   "sales_growth_latest_quarter": 0.10362694300518127,
+   "opm_pct": 36.0,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 471
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844152",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106623358",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613388",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518230",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106835874",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-24",
+    "title": "Investor presentation",
+    "doc_id": "106790430",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106436297",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455497",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirement) Regulations, 2015 Intimation of Show Cause cum Demand Notice '.",
+    "doc_id": "106464158",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Allotment of 49,175 equity shares under ESOP 2011, ESOP 2015 and ESOP 2021(I) of CarTrade Tech Limited '.",
+    "doc_id": "106466081",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483806",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"TWO GIANTS, ONE MISSION: OLX India & CarWale Launch SUPER SERIES for Dealers\".",
+    "doc_id": "106488691",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 201 - ESG Rating'.",
+    "doc_id": "106496131",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Cartrade Tech Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509260",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"CarTrade Tech Hits Record Q3 Revenue of 228 crores and EBITDA zooms by 56% to 78 croresEBITDA Margins reach 37% \".",
+    "doc_id": "106509265",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Intimation of Grant of Stock Options under the Employee Stock Option Plan 2021 (I) [ ESOP 2021 (I) ] of CarTrade Tech Limited ( the Company )'.",
+    "doc_id": "106509275",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Press Release — a press release dated February 15, 2026, titled \"CarTrade Tech Unveils Multi-Agent AI Ecosystem\".",
+    "doc_id": "106536212",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"CarTrade Tech Launches AI-Powered Transaction Tool: SuperDost\".",
+    "doc_id": "106549332",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Allotment of 35,100 equity shares under ESOP 2010, ESOP 2011 and ESOP 2021(I) of CarTrade Tech Limited ( the Company )'.",
+    "doc_id": "106557088",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"OLX India Appoints Varun Sanghi as Non-Executive Chairman\".",
+    "doc_id": "106582068",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Updates — 'Allotment of 50,000 equity shares under ESOP 2011 of CarTrade Tech Limited '.",
+    "doc_id": "106585400",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Cartrade Tech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612420",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"CarTrade Tech Delivers Record FY26 performance: PAT Grows 68% to 244 crores Q4FY26 PAT Surges 54% to 71crores\".",
+    "doc_id": "106612422",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Intimation of Grant of Stock Options under the Employee Stock Option Plan 2021 (I) [ ESOP 2021 (I) ] of CarTrade Tech Limited '.",
+    "doc_id": "106612424",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"CarTrade Tech Delivers 50%+ YoY EBITDA Growth in Each of the Last 12 Consecutive Quarters\".",
+    "doc_id": "106617453",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"OLX India s Elite Buyer Sign-ups Cross 80,000 in May 2026\".",
+    "doc_id": "106655626",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Allotment of 95,000 equity shares under ESOP 2010, ESOP 2011 and ESOP 2014 of CarTrade Tech Limited '.",
+    "doc_id": "106660862",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"CarTrade Tech Launches CarTrade Used Auto\".",
+    "doc_id": "106662954",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Press Release — a press release dated Jun 28, 2026, titled \"OLX India and IDFC FIRST Bank Partner to launch Used-Car Loans\".",
+    "doc_id": "106678771",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Allotment of 3,03,500 equity shares under ESOP 2011, ESOP 2014, ESOP 2015 and ESOP 2021(I) of CarTrade Tech Limited'.",
+    "doc_id": "106708008",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"CarTrade Tech and Spinny Partner to Transform Used Car Buying and Selling\".",
+    "doc_id": "106714635",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Cartrade Tech Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106714823",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"CarTrade Tech Records All-Time High Income of &#8377;230 Crore; EBITDA Surges 45% OLX India Income zooms 29%; EBITDA Jumps 76% \".",
+    "doc_id": "106714826",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Allotment of 1,85,500 equity shares under ESOP 2015 and ESOP 2021(I) of CarTrade Tech Limited'.",
+    "doc_id": "106732190",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Cessation — Cessation of Mr Banwari Lal Sharma as Chief Executive Officer Consumer Business of the company w.e.f. August 25, 2026.",
+    "doc_id": "106755775",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Regulation 36 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) read with Regulation 30.",
+    "doc_id": "106768935",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Press Release\".",
+    "doc_id": "106780234",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Allotment of share under ESOP'.",
+    "doc_id": "106783134",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Landmark Cars and OLX India Partner to Build India's Leading Phygital Pre-Owned Car Platform\".",
+    "doc_id": "106790358",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Cartrade Tech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106831615",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release on Q2FY27\".",
+    "doc_id": "106831622",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Allotment of 1,000 equity shares under ESOP 2021(I) of CarTrade Tech Limited'.",
+    "doc_id": "106831652",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Corrigendum to the intimation filed for Allotment of 1,000 equity shares under ESOP 2021(I) of CarTrade Tech Limited ( the Company ) dated October 28, 2026'.",
+    "doc_id": "106834839",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'llotment of 43,000 equity shares under ESOP 2015 and ESOP 2021(I) of CarTrade Tech Limited'.",
+    "doc_id": "106876575",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CarTrade Tech runs three online vehicle and used-goods platforms in India. The Consumer Group (CarWale, BikeWale) earns mainly lead and transaction fees from car and bike makers and dealers; about 74% of its revenue comes from makers, and new vehicles are about 85% of it against 15% for used. Remarketing (Shriram Automall) runs online and physical vehicle auctions, of which repossessed vehicles are about 49%, retail about 40% and corporates the rest. OLX India is a used-goods classifieds platform across 12 categories, charging dealers and repeat sellers and now buyers too. Consolidated revenue was ₹201 crore in Q1 FY27 and ₹213 crore in Q2 FY27. The Consumer Group's H1 FY27 revenue of ₹157.6 crore is about 38% of the roughly ₹414 crore half-year total, and OLX's operating revenue of ₹58 crore in Q3 FY26 was about a quarter of that quarter's ₹228 crore.",
+  "new": [
+   {
+    "name": "OLX Elite Buyer (paid buyer programme, incl. Elite Buyer for Businesses)",
+    "kind": "product",
+    "what": "Elite Buyer is a paid programme for serious buyers on OLX, which until now earned almost all its revenue from sellers. It was commercially launched in Q3 FY26. Sign-ups crossed 80,000 in May 2026 and 100,000 in July, and were adding more than 5,000 a day by September, when a version for dealers and resellers was launched. Management calls it the first buyer-side monetisation model on a platform that has six times as many buyers as sellers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercially launched in Q3 FY26 (October–December 2025); Elite Buyer for Businesses launched September 14, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said the new buyer/seller programmes could be 30–40% of OLX revenue in three years, 'It could be more than that'; OLX growth 'will be higher than 26% anyway'",
+     "market": "Six times as many buyers as sellers on OLX; OLX engages about 20 million used-car buyers and 3 million used-car sellers"
+    },
+    "numbers_note": "No rupee revenue is given. In May 2026 Elite products were 'probably less than 5%' of OLX revenue in FY26. In October 2026 all new OLX products together were said to be below 10–15% of OLX revenue. OLX revenue as a whole grew 26% in Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "OLX was about a quarter of group revenue (₹58 crore of ₹228 crore in Q3 FY26). If the new programmes reach management's 30–40% of OLX revenue in three years, they would be roughly 7–10% of group sales, assuming OLX keeps its share of the group.",
+    "earnings_effect": "Management says costs are largely fixed and added revenue mostly flows to profit. OLX EBITDA margin rose to 32% with EBITDA up 36% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "Elite Buyer sign-ups crossed 80,000 in May 2026, subsequently crossed 100,000 buyers in July and now reaching a new high of more than 5,000 new buyer additions every day."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is the first buyer-initiated monetization model. Of course, we see this becoming one of the largest parts of OLX's business going forward."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, I would say, It could be more than that. because just remember one thing that I think one data point which is very important is that there are six times buyers to sellers on the platform which is obvious."
+     }
+    ],
+    "watch": "No revenue figure has been disclosed, and management declined to update the sign-up count in October, so how many sign-ups turn into paying users is unproven."
+   },
+   {
+    "name": "OLX Elite Seller and Verification",
+    "kind": "product",
+    "what": "Two new paid seller-side and trust products on OLX. Verification flags trusted users and was launched around March 2026, about 45 days later than planned. Elite Seller is a premium product for business and consumer sellers. Management says Elite Seller is now live in a large part of the business and is becoming a significant part of seller revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Verification launched in the last weeks of Q4 FY26 (around March 2026); Elite Seller live by Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate figures are given. These products are included in the 'little lower than' 10–15% of OLX revenue attributed to all new products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for these products separately from Elite Buyer.",
+    "earnings_effect": "Not stated separately. Management says growth comes from volume rather than price increases, on a largely fixed cost base.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Elite Seller has been a massive success in OLX. That is one of our new products for sellers, for businesses and consumers, and it is now becoming a significant part of the seller revenue model."
+     },
+     {
+      "doc": "T2",
+      "quote": "Verification was launched in the last few weeks of the quarter and Elite Buyer has been around for a few months."
+     }
+    ],
+    "watch": "Management says much of OLX's growth still comes from older products, so how much these add is not separately visible."
+   },
+   {
+    "name": "OLX commerce: Buy Now with escrow and logistics",
+    "kind": "business_line",
+    "what": "OLX is building a transaction layer so buyers can pay through escrow and have items delivered, rather than only finding listings. It will start with non-auto goods such as mobile phones and white goods, then cars. Management says partnerships and technology have been acquired and the product is in development. This would move OLX from classifieds toward e-commerce.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In product development as of Q2 FY27; shown as 'Building 2.0: Escrow and Logistics' in the September 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Will go live 'in the coming quarters, it is not far away'",
+     "market": "25% of India's mobile phones sold are sold on OLX (company statement)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, take rate or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are moving more to a commerce model where you will be able to find it and buy now with escrow and logistics facilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "I do not want to give a date, but in the coming quarters, it is not far away, where these will go live for non-auto products like mobiles and others."
+     }
+    ],
+    "watch": "There is no launch date, and escrow and logistics are operationally new for an asset-light classifieds company."
+   },
+   {
+    "name": "CarTrade Used Auto: partner-run curated used-car buying and selling (Landmark, Spinny)",
+    "kind": "business_line",
+    "what": "In June 2026 the company launched CarTrade Used Auto, combining CarWale and OLX into one used-car transaction platform covering buy, sell, exchange and finance. Physical work such as procurement, inspection, refurbishment and delivery is left to partners: Spinny (July 2026) and Landmark Cars (September 2026). The company keeps the technology, brand and customer. Management is still deciding whether to put in some working capital in exchange for a larger share of the margin.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "CarTrade Used Auto launched June 15, 2026; Spinny partnership July 29, 2026; Landmark partnership September 24, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "3.4 million+ cars listed and 23 million+ car buyers every year (company presentation); 65% of all cars sold in India are listed on CarWale/OLX"
+    },
+    "numbers_note": "No revenue or investment figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target.",
+    "earnings_effect": "The model is meant to stay asset-light. Margin sharing, and whether to invest working capital with Landmark, are still being worked out.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "CarTrade Used Auto brings together the strengths of CarWale and OLX India to create a unified, technology-led and asset-light platform for India’s used-car ecosystem."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think with Landmark, we are working out whether from a margin structure, whether we should invest some part of the working capital or not, and that is based on how much margin we want to share."
+     }
+    ],
+    "watch": "Commercial terms are unsettled, and any working-capital investment would change the asset-light model."
+   },
+   {
+    "name": "Used-car and used-goods loans via banks (fintech marketplace)",
+    "kind": "business_line",
+    "what": "OLX has partnered with IDFC FIRST Bank to offer used-car loans to its users. Integrations with other banks have started. A finance agent for new-car buyers is shown in the October 2026 presentation, and financing for auction dealers has been discussed as an idea. The company says it will act only as a marketplace and take no lending risk.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "IDFC FIRST Bank partnership announced June 28, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'it could be very significant to the company 12 months from now'",
+     "market": "OLX engages about 3 million used-car sellers and 20 million used-car buyers; auction transaction turnover of ₹4,000–5,000 crore"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives only a qualitative 'very significant' with no figure.",
+    "earnings_effect": "Fee-based marketplace income with no balance-sheet or lending risk, as stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On loans, especially used products and used cars, integrations have started with banks. We are looking at more banks. Early days yet, but it could be very significant to the company 12 months from now."
+     },
+     {
+      "doc": "T4",
+      "quote": "We're not likely to take any risk, balance sheet risk or lending risk ever."
+     }
+    ],
+    "watch": "This is still early integration work, with no revenue disclosed."
+   },
+   {
+    "name": "VAYA Live (intelligence platform for carmakers/dealers) and VAYA for Consumers (AI buying agent)",
+    "kind": "technology",
+    "what": "VAYA Live is a data and analytics platform for carmakers and dealers. It covers live market indices, cross-shopping, competitive intelligence and hyperlocal targeting. VAYA for Consumers is an AI assistant that prices a trade-in from photos, compares cars, arranges finance and guides a buyer through purchase. Both are in testing and were expected to roll out in Q3 FY27. They would open a new enterprise software-style revenue line.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Demoed to analysts before Q2 FY27; rollout expected in the October–December 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'one of the flagship automotive products in the country' over the next one to three quarters",
+     "market": null
+    },
+    "numbers_note": "Management says the investment to date is 'not material'; no figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pricing or customer numbers are given.",
+    "earnings_effect": "Technology costs are described as largely fixed, and VAYA is said not to change them materially.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But we are very hopeful that somewhere in this quarter, it will roll out for both OEMs and consumers, and it will become one of our leading flagship products for cars and bikes across new and used, across buyers and sellers in the coming years."
+     },
+     {
+      "doc": "T1",
+      "quote": "The cost is not material. It is not material, that is what I am saying."
+     }
+    ],
+    "watch": "It is not yet launched, and whether carmakers will pay separately for it is unproven."
+   },
+   {
+    "name": "AI agents: SuperDost matchmaking, pricing and condition agents; new-car trade-in and finance agents",
+    "kind": "technology",
+    "what": "In March 2026 the company launched SuperDost, a paid AI agent, first on WhatsApp for dealers. It matches a car photo with nearby buyers. It sits within a wider set of agents built on proprietary data, covering matchmaking, pricing, condition, negotiation, trade-in and loans. These agents are being rolled out across OLX, CarWale and BikeWale.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Multi-agent AI ecosystem announced February 15, 2026; SuperDost launched March 4, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Over 85 million unique monthly visitors across OLX India and CarWale"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate revenue is stated. The agents are mainly sold as part of other products such as Elite Buyer.",
+    "earnings_effect": "Presented as accelerating margin expansion. Token and compute costs are said to be kept low by using proprietary data.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "SuperDost is a live AI Agent which operationalizes the ‘Matchmaker’ strategy by leveraging the combined scale and proprietary data of over 85 million unique monthly visitors across OLX India and CarWale"
+     },
+     {
+      "doc": "T2",
+      "quote": "It's not a free product."
+     }
+    ],
+    "watch": "The revenue contribution cannot be separated from existing products."
+   },
+   {
+    "name": "Super Series combined OLX + CarWale dealer subscription",
+    "kind": "product",
+    "what": "Launched in January 2026, this is a single subscription for used-car dealers that bundles OLX and CarWale. It aims to widen the paying dealer base for both platforms.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "January 6, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "today announced the launch of SUPER SERIES, a first-of-its-kind integrated solution for used car dealer partners that bring together the combined power of OLX India and CarWale on a single platform."
+     }
+    ],
+    "watch": "This is a bundling of existing dealer products and may add little incremental revenue."
+   },
+   {
+    "name": "Shriram Automall new supply sources: commercial-vehicle trade-ins with an OEM and farm equipment",
+    "kind": "customer_class",
+    "what": "The auction business is building a product with one commercial-vehicle maker, so that trade-in vehicles come to Shriram Automall for auction. It is also targeting farm equipment, beyond repossessed and retail vehicles.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So if you want to buy a new commercial vehicle and you want to trade in your old one, we're building a partnership and a product with one OEM right now where the vehicles can come back to Shriram Automall for auction."
+     }
+    ],
+    "watch": "The OEM is unnamed, and there was no update on this in the October call."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "Landmark Cars Limited",
+    "what": "Integration of Landmark's 140+ retail and service touchpoints with OLX India to create a phygital pre-owned car platform.",
+    "opens": "Curated, physically assured used-car buying and selling without the company holding inventory itself.",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "Under the terms of the partnership, Landmark will integrate its network of over 140 vehicle retail and service touchpoints across 12 states, having served over 500,000 customers since inception with OLX India’s online automotive platform, which has more than 23 million consumers buying or selling used cars annually."
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "partnership",
+    "with": "Spinny",
+    "what": "Spinny sells quality-assured used cars on CarWale and OLX, and gives sellers a differentiated selling experience.",
+    "opens": "A full-stack used-car partner for transactions on the company's platforms.",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Spinny will sell quality-assured used-car on CarWale and OLX India."
+   },
+   {
+    "date": "2026-06-28",
+    "kind": "partnership",
+    "with": "IDFC FIRST Bank",
+    "what": "A used-car loan offering for OLX India users.",
+    "opens": "Fee-based lending distribution (fintech) for used cars.",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "OLX India, one of India’s leading online classifieds marketplaces and part of CarTrade Tech Limited, announced its partnership with IDFC FIRST Bank to launch a used-car loan offering for OLX India users."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed commercial-vehicle OEM",
+    "what": "Trade-in vehicles to be auctioned through Shriram Automall.",
+    "opens": "A new supply source for the auction business.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So if you want to buy a new commercial vehicle and you want to trade in your old one, we're building a partnership and a product with one OEM right now where the vehicles can come back to Shriram Automall for auction."
+   },
+   {
+    "date": "2025-11-27",
+    "kind": "acquisition",
+    "with": "Girnar Software (CarDekho, BikeDekho)",
+    "what": "Discussions on consolidating the automotive classifieds businesses were dropped.",
+    "opens": "Nothing; the transaction is not being pursued.",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "We wish to inform you that the parties have mutually decided not to proceed with the proposed transaction at this stage."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The September 2025 GST cut on cars and bikes lifted vehicle demand and the company's new-auto business.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "The car industry growth rate has changed from the GST cut. So that is clear."
+   },
+   {
+    "condition": "After the post-GST jump, industry growth has been flat, creating a high base. Consumer Group growth slowed to 4% in Q2 FY27, against 37% a year earlier.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you look at the automotive industry from last September to this year, it has barely grown after 22nd of September."
+   },
+   {
+    "condition": "Carmakers continue to shift advertising from offline to digital platforms. Platforms like the company's take about 18–20% of total spend.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In fact, there is a trend over the last few years where digital spends are going up for OEMs and offline spends are, of course, being more measured."
+   },
+   {
+    "condition": "Used-car prices are resetting lower after the new-car price cut, which management expects to lift used-vehicle demand with a lag.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So you'll see a massive growth in the used product industry in the next 12 to 15 months, which follows typically the new product price decreases."
+   },
+   {
+    "condition": "AI answer engines may divert traffic. Monthly unique traffic fell 18% year on year in Q2 FY27; management attributes this to the GST base and festival timing and says it sees no AI impact.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The question I want to hear is that traffic is down 18% YoY and 9% Q-on-Q. Is there any particular reason that you can highlight why there is a meaningful slowdown over here? Is that related to AI now taking prominence?"
+   }
+  ],
+  "summary": "What is new at CarTrade Tech is mainly OLX monetisation. Elite Buyer, Elite Seller and Verification charge buyers and sellers for premium services. Elite Buyer passed 100,000 sign-ups in July 2026 and was adding over 5,000 a day by September. OLX revenue grew 26% in Q2 FY27, and management now guides to above 26% and possibly 30–35%, up from about 16–18% in FY26. The new products are still below 10–15% of OLX revenue, which itself is about a quarter of group sales. Management's three-year view that they could reach 30–40% or more of OLX would make them roughly 7–10% of group sales. Behind this sits a pipeline still at the developing stage: OLX escrow and logistics commerce, partner-run used-car sales with Landmark and Spinny, bank-partnered used-car loans, and the VAYA AI platforms for carmakers and consumers. None of these has a disclosed revenue figure. Management says costs are largely fixed and VAYA's cost is not material, so added revenue should mostly flow to margin; the stated goal is a 40% group EBITDA margin and about ₹1,000 crore profit in four to five years. Still unproven are the paid conversion of Elite Buyer sign-ups, the commercial terms of the used-car partnerships (including whether to invest working capital), carmaker willingness to pay for VAYA, and the 18% fall in traffic, which management blames on a high base rather than AI.",
+  "nothing_new_because": null
+ }
+}

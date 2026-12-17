@@ -1,0 +1,681 @@
+{
+ "symbol": "VSSL",
+ "stamp": "0c8f51654d2102a907ee9f156a621083",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:27:28",
+ "usage": {
+  "input": 107771,
+  "output": 15406,
+  "seconds": 128
+ },
+ "cost_usd": 0.739204,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1975.0,
+   "sales_prev_ttm_cr": 1721.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 600.0,
+   "sales_growth_latest_quarter": 0.38888888888888884,
+   "opm_pct": 12.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 917
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839480",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714770",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608216",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106507224",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830663",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707051",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Resignation — Resignation of Mr. Dinesh Singh, Head - Research & Development Department, designated as Senior Management Personnel of the Company w.e.f. close of business hours on November 25, 2025.",
+    "doc_id": "106454097",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Demat Report for the month ended November, 2025.'.",
+    "doc_id": "106462425",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Outcome of Postal Ballot ended on 10.12.2025.",
+    "doc_id": "106465242",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106473113",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 22, 2025.",
+    "doc_id": "106473711",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Media Release on Setting-up a Steel Forging Manufacturing Facility in the State of Punjab.\".",
+    "doc_id": "106474857",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Demat Report for the month ended December, 2025.'.",
+    "doc_id": "106491900",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Vardhman Special Steels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502032",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a Media Release dated January 20, 2026, titled \"Media Release on financial results of the Company for the quarter/ nine months ended 31st December, 2025.\".",
+    "doc_id": "106502361",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Demat Report for the month ended January, 2026'.",
+    "doc_id": "106521180",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Demat Report for the month ended February 2026.'.",
+    "doc_id": "106552669",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Demat Report for the month ended March, 2026.",
+    "doc_id": "106583627",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Change in Management — appointment of Senior Management Personnel.",
+    "doc_id": "106588470",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Vardhman Special Steels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602362",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Media Release- Q4 & FY26.\".",
+    "doc_id": "106602595",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Demat Report for the month ended April, 2026.'.",
+    "doc_id": "106607399",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Demat Report for the month ended May, 2026.'.",
+    "doc_id": "106656786",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Demat Report for the month ended June, 2026.'.",
+    "doc_id": "106689212",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — update on investment in Sone Solar Private Limited.",
+    "doc_id": "106690513",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Vardhman Special Steels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706380",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a media release dated July 22, 2026, titled \"Media Release - Q1 FY27 Results\".",
+    "doc_id": "106706675",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Media Release on the foundation stone laying ceremony of the Forging Unit of the Company\".",
+    "doc_id": "106712111",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Demat Report for the month ended July, 2026.'.",
+    "doc_id": "106727953",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'BRSR for the FY 2025-26'.",
+    "doc_id": "106756035",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — dispatch of letter to the Members of the Company.",
+    "doc_id": "106757137",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Demat Report for the month ended August, 2026'.",
+    "doc_id": "106775995",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Mr. Koichiro Hayashida as Non- Executive Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106803011",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr Koichiro Hayashida as Senior Management Personnel of the Company, designated as the President (Forging Division) w.e.f. October 01, 2026.",
+    "doc_id": "106803060",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106803085",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Demat Report for the month ended September, 2026'.",
+    "doc_id": "106807191",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Vardhman Special Steels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106829927",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106829954",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a media release dated October 27, 2026, titled \"Media Release - Q2 FY27 Results\".",
+    "doc_id": "106830641",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Demat Report for the month ended October, 2026.'.",
+    "doc_id": "106852114",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Demat Report for the month ended November, 2026.'.",
+    "doc_id": "106881386",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — grant of Environmental Clearance for Capacity Expansion by the Ministry of Environment, Forest and Climate Change (Impact Assessment Division), Government of India.",
+    "doc_id": "106883497",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vardhman Special Steels makes special and alloy steel bars at one plant in Ludhiana: hot-rolled bars and bright bars sold mainly to car, two-wheeler and auto-component makers. The plant has 3,00,000 tonnes a year of billet capacity, 2,70,000 tonnes of rolled-bar capacity and 48,000 tonnes of bright-bar capacity. Revenue today is about 100% automotive. Exports, direct and through Aichi's trading arm, were 8% of FY26 sales. Sales for the last four quarters were ₹1,975 crore, and Q2 FY27 revenue was ₹600 crore on 70,440 tonnes of rolled sales. Japan's Aichi Steel, a Toyota Group company, owns 24.9% of the company.",
+  "new": [
+   {
+    "name": "Forging and machining unit for ring gears with Aichi Steel",
+    "kind": "business_line",
+    "what": "The company is integrating forward from steel bars into forged and machined automotive parts, starting with ring gears. It is building one highly automated forging line in Ludhiana using Aichi Steel's know-how. A technical assistance agreement has been signed, the foundation stone was laid in July 2026, and an Aichi executive now heads the forging division. Management says a big global Tier 1 supplier has already given an approval and orders. This lets the company sell finished components to vehicle makers, not only steel.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approved the investment in December 2025; foundation stone laid July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 475,
+     "target": "Commissioning around March 2028 (Q3 FY28 in the presentation); about 15,000 tonnes of steel a year at full capacity; ~₹300 Cr revenue potential per line at steady state; 15–20% EBITDA margin guided range; 4–5 lines by FY35",
+     "market": "Ring gears: each car uses one ring gear, across car production in India and exports"
+    },
+    "numbers_note": "The ₹475 crore is the budgeted capex. Management says actual cost will be lower, by more than 10% as of July 2026. The October 2026 presentation timeline separately refers to a '₹1,116 crore Forging unit', which the documents do not reconcile with the ₹475 crore figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ~₹300 crore steady-state revenue per line would be about 15% of the current ₹1,975 crore annual sales. However, management says the ramp-up will be gradual and revenue starts around end-FY29/FY30. That makes a share below the steady-state level more likely about three years out.",
+    "earnings_effect": "The guided 15–20% EBITDA margin for forging is above the steel business's 12% operating margin in the latest quarter. Management calls a single line 'suboptimal' and will not give return figures until 2–3 lines are running, so early years are an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The forging plant is expected to come up by March of '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "Initially, it will absorb about 15,000 tons annually at full capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "so already, we have got approval and orders from one of the big global Tier 1s."
+     }
+    ],
+    "watch": "This is a business the company has never run, and customers such as Maruti want to see the plant operating before they validate parts, so the ramp-up and margins are unproven."
+   },
+   {
+    "name": "Non-automotive special steels via ingot casting (tool & die, railways, oil & gas, bearings)",
+    "kind": "business_line",
+    "what": "The company is adding ingot casting, its route to higher-alloy and larger-diameter steels, to start selling outside the auto sector. Target sectors are tool and die steels, oil and gas, railways and bearings. Ingot casting starts at end-November 2026, followed by a couple of months of stabilisation and customer trials. Management calls this 'seeding' the segments: real volumes need the new greenfield plant.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Strategy announced April 2026; ingot casting starting end-November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 70% automotive and 25–30% non-automotive revenue by ~FY35; regular die-steel production in FY27-28",
+     "market": "India imports about ₹1,000 crore of tool and die steels a year; ~1M tonnes of specialty steel imports against ~6M tonnes domestic demand"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue figure is given. Management says near-term volumes are 'very limited' because the plant is running at full licensed capacity, and that value-added grades will be 'a very small chunk'. The 25–30% target is for about FY35, after the new plant.",
+    "earnings_effect": "Die steels sell for about ₹2.5 lakh a tonne against the company's average of about ₹85,000. Management says margins are higher but costs are also higher, so profit does not rise in proportion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we are starting with ingot casting, which is the route to make specialized steels."
+     },
+     {
+      "doc": "T1",
+      "quote": "Tool and die steels is one, oil and gas is another, railways is a third, then bearings later."
+     },
+     {
+      "doc": "T2",
+      "quote": "Die steels are about INR2.5 lakh a ton, non-ESR."
+     }
+    ],
+    "watch": "These are approval-driven markets that the company has never supplied, and meaningful volume depends on a new plant that is still years away."
+   },
+   {
+    "name": "Greenfield special steel plant of 5–7 lakh tonnes",
+    "kind": "capacity",
+    "what": "The company is building a new steel plant of at least 500,000 tonnes, with scope to reach 700,000 tonnes in a second phase. That would more than double its steelmaking capacity. The plant will also add larger bar sizes (90 mm and above) for crankshafts, commercial vehicles and off-highway vehicles, plus capability for non-auto steels. Equipment is finalised and land for the melting shop is acquired. Environmental-clearance filing is due by December 2026, and land for rolling is due by January 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved April 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2000,
+     "target": "Complete by September 2029, stabilise by March 2030; capacity beyond 500,000 tonnes to at least 700,000 tonnes in phase two",
+     "market": null
+    },
+    "numbers_note": "₹2,000 crore is the originally envisaged cost. In the latest call (T1) management says the cost will be higher, because of costlier land, rupee depreciation, metals and freight, and equipment pulled forward from phase two. A revised figure will come by March–April 2027. Funding has also changed: debt-equity may now go to 1:1 (earlier a 0.5:1 comfort level and a 0.75:1 ceiling), with a rights issue in the second half of 2027.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says revenue starts in FY30-31, after commissioning in September 2029 and stabilisation by March 2030. Budgets assume 5–6 years to reach full utilisation, so the contribution about three years out is minimal even though the long-term capacity is about double today's.",
+    "earnings_effect": "Debt and equity will both rise during construction, and the board will consider suspending the dividend for 3–4 years in April 2027. Management expects the new plant's costs to be lower than the existing plant's, but the product mix will dip at first as it chases volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The land acquisition for melting part is completed."
+     },
+     {
+      "doc": "T2",
+      "quote": "stabilize the plant and '30, '31, we'll start getting revenues from that."
+     },
+     {
+      "doc": "T3",
+      "quote": "And for all our budgeting, we have taken 5 to 6 years to reach full capacity"
+     }
+    ],
+    "watch": "Management itself names project implementation as the biggest risk, and the final cost and funding mix are not yet fixed."
+   },
+   {
+    "name": "Brownfield expansion of the Ludhiana plant to 3.6 lakh tonnes",
+    "kind": "capacity",
+    "what": "On 9 December 2026 the environment ministry granted clearance to raise billet capacity from 3,00,000 to 3,60,000 tonnes a year. Rolled products rise from 2,80,000 to 3,26,001 tonnes. This removes the licence cap that management says has held the plant at full capacity. The work needs about ₹100–115 crore of capex and a 15-day shutdown in a lean period.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Applied mid-2026; environmental clearance granted 9 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 115,
+     "target": "With approval, the FY28 sales target rises from 270,000 tonnes to about 290,000 tonnes without capex, and to 330,000–340,000 tonnes in FY29 after capex (July 2026 call)",
+     "market": null
+    },
+    "numbers_note": "Capex stated as ₹100–115 crore; the upper end is shown. Timing is about a year from approval, or December 2027, whichever is later.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Going from about 270,000 tonnes to 330,000–340,000 tonnes adds 60,000–70,000 tonnes, roughly 18–21% of the larger volume, of the same products.",
+    "earnings_effect": "Management names higher volume spreading fixed costs as one of the main drivers of a higher EBITDA per tonne.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "steel billets/blooms from 3,00,000 tonnes per annum (TPA) to 3,60,000 TPA and of rolled"
+     },
+     {
+      "doc": "T1",
+      "quote": "It's not substantial, but about INR100 crores, INR115 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will take about a year or December next year, whichever is later."
+     }
+    ],
+    "watch": "The clearance comes with conditions, and the added volume needs capex, a shutdown and demand that holds."
+   },
+   {
+    "name": "Approval from a European carmaker",
+    "kind": "customer_class",
+    "what": "After sampling during 2026, the company has received approval from a European vehicle maker that is new to India, and mass manufacturing for it has started. This is the company's first named European OEM win. Management links it to its low-carbon green steel position for European supply chains.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Samples sent by July 2026; approval and mass manufacturing by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management does not disclose volumes for individual customers.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or value is given. Because the plant runs full, management says added volumes would replace lower-paying customers rather than add tonnes.",
+    "earnings_effect": "Not stated for this customer. Management says it would cut lower-paying customers to serve it, which implies a better mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have finally received the approval from the European OE."
+     },
+     {
+      "doc": "T1",
+      "quote": "We don't disclose volumes of each customer like this."
+     }
+    ],
+    "watch": "Pricing terms are still being worked out between the Indian and European pricing systems, and volumes are undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-28",
+    "what": "Approval and orders for the forging unit's products",
+    "customer": "A big global Tier 1 supplier (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "so already, we have got approval and orders from one of the big global Tier 1s."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Approval for a high-end import-substitution steel grade at a large domestic carmaker, with mass manufacturing started and sales from January 2027",
+    "customer": "A major domestic carmaker (the July 2026 call refers to import substitution for Maruti)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have successfully got approval and mass manufacturing for that too has started."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Supply approval from a European OEM, with mass manufacturing started",
+    "customer": "A European OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we have finally received the approval from the European OE."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T2",
+   "quote": "We are completely booked out and we are refusing orders."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Aichi Steel Corporation, Japan",
+    "what": "Technical assistance agreement for the new forging unit, signed in Q1 FY27; an Aichi executive has been appointed President of the forging division",
+    "opens": "Know-how to enter ring-gear forging and faster customer approvals through Aichi's network",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Assistance Agreement for the forging unit with Aichi Steel, Japan."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Aichi Steel Corporation, Japan",
+    "what": "Renewal of the third technical assistance agreement for steelmaking for three years",
+    "opens": "Continued technology support and approvals, for example global Toyota approval",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "agreement with Aichi for the next 3 years as well as we have announced our forging project."
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "partnership",
+    "with": "Sone Solar Private Limited",
+    "what": "Final tranche of investment in convertible debentures and equity, taking the total to ₹15.10 crore for a 26% stake",
+    "opens": "Captive solar power supply that lowers energy cost",
+    "value_cr": 15.1,
+    "doc": "F019",
+    "quote": "of Sone Solar Private Limited will remain the same at 26%."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Maruti Suzuki",
+    "what": "Closed-loop scrap tie-up, operational since September 2025",
+    "opens": "Assured high-quality scrap supply and deeper integration with a key customer",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Circular Economy – Closed-loop scrap tie-up with Maruti Suzuki operational since Sep’25"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel makers have won price increases from vehicle makers over the last two quarters, up to about ₹8,000 a tonne for some OEMs, and further rises are being sought for Q3",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "we got good price increases in the last 2 quarters which has led to good profits."
+   },
+   {
+    "condition": "Supply of automotive special steel is tight, after demand from non-auto users rose and a large competitor had unscheduled shutdowns",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That led to also a slight shortage in the market, and therefore the pull."
+   },
+   {
+    "condition": "Vehicle demand is strong, helped by last year's GST cuts on two-wheelers and small cars; management hears tractor demand slowing a bit",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And partly demand has been strong because of the GST cuts, which"
+   },
+   {
+    "condition": "Rupee depreciation, higher metal prices and higher sea freight after the Iran war are raising the greenfield project's cost",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The rupee has depreciated after the Iran war substantially."
+   },
+   {
+    "condition": "Customers increasingly want low-carbon green steel, linked to EU CBAM and possible Indian green-steel norms; this is winning the company share of business but no price premium yet",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The business is strong, and there is the tailwind of green steel."
+   }
+  ],
+  "summary": "The company is still a single-plant automotive steel-bar maker. Its new step is a ring-gear forging unit with Aichi Steel, due around March 2028, which management sizes at about ₹300 crore of steady-state revenue per line, roughly 15% of today's ₹1,975 crore sales, at a guided 15–20% EBITDA margin. Ramp-up will be gradual, with revenue from about FY29-30. Ingot casting starts end-November 2026 to seed non-auto steels such as tool and die, railways and oil and gas, but volumes will stay very small until the new plant arrives. The nearest real addition to sales is the 9 December 2026 environmental clearance to expand the existing plant from 3.0 to 3.6 lakh tonnes for about ₹100–115 crore, which could lift volume by roughly a fifth from FY28-29. The greenfield plant of 5–7 lakh tonnes is now due by September 2029 at a cost above the original ₹2,000 crore. The latest call (T1) also brought changes: funding may now go to 1:1 debt-equity with a rights issue in the second half of 2027, the board will consider suspending dividends, and EBITDA guidance is now ₹9,000–12,000 a tonne, up from ₹8,000–11,000 earlier in 2026. Current profits are boosted by industry price increases, tight supply and some inventory gains that management calls unsustainable. Forging, non-auto steels and the greenfield plant are all unproven.",
+  "nothing_new_because": null
+ }
+}

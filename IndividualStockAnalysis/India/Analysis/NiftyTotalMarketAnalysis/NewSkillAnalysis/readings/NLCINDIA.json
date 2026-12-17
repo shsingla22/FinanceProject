@@ -1,0 +1,1581 @@
+{
+ "symbol": "NLCINDIA",
+ "stamp": "a9c281aa9f3a806ce22c856dbeadd287",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:58",
+ "usage": {
+  "input": 105806,
+  "output": 23456,
+  "seconds": 182
+ },
+ "cost_usd": 0.892344,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 18934.0,
+   "sales_prev_ttm_cr": 16251.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4732.0,
+   "sales_growth_latest_quarter": 0.1325993298228818,
+   "opm_pct": 29.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 248
+  },
+  "left_out": [
+   "the end of P2 (it runs to 60,427 characters)",
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106870293",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652556",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537103",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-12-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106459248",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-20",
+    "title": "Investor presentation",
+    "doc_id": "106867389",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-27",
+    "title": "Investor presentation",
+    "doc_id": "106643207",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457009",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Cessation — Cessation of Mr Ashok Dattatraya Keote as Other of the company w.e.f. November 29, 2025.",
+    "doc_id": "106457582",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Appointment — Appointment of Mr Rajesh Pratap Singh Sisodia as Executive Director of the company w.e.f. December 02, 2025.",
+    "doc_id": "106459158",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"SHRI RAJESH PRATAP SINGH SISODIA ASSUMES CHARGE AS DIRECTOR (P & P) OF NLC INDIA LIMITED\".",
+    "doc_id": "106459309",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Appointment — Appointment of Shri Ramachandra R Parashar as Executive Director (Senior Management) of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462703",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Appointment — Appointment of Shri Durai Kumar S as Executive Director (Senior Management) of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462704",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Appointment — Appointment of Shri Devendra Pratap Singh as Executive Director (Senior Management) of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462705",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Appointment — Appointment of Shri Anandaramanujam K as Executive Director (Senior Management) of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462706",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Appointment — Appointment of Shri Vanchinathan T as Executive Director (Senior Management) of the company w.e.f. December 06, 2025.",
+    "doc_id": "106462707",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463883",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"NUPPL POWERS AHEAD: Unit-2 (660 MW) of Ghatampur Thermal Power Project Commercial Operation declared\".",
+    "doc_id": "106464277",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"NIRL AND PTC INDIA LTD JOIN HANDS TO ESTABLISH A GREEN ENERGY JOINT VENTURE\".",
+    "doc_id": "106467342",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467892",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"NLC INDIA RENEWABLES LIMITED SIGNS POWER PURCHASE AGREEMENT WITH SJVN LIMITED FOR 200 MW WIND POWER PROJECT\".",
+    "doc_id": "106469686",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Commencement Of Initial Operations Of Pachwara South Open Cast Project Mining On 19Th December 2025.",
+    "doc_id": "106472735",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483799",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — the transferring of RE Assets",
+    "doc_id": "106485393",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 12, 2026.",
+    "doc_id": "106495033",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"NLC INDIA LIMITED SIGNS MoU WITH GOVERNMENT OF GUJARAT FOR DEVELOPMENT OF LARGE-SCALE ·RENEWABLE ENERGY PROJECTS.\".",
+    "doc_id": "106496510",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Appointment — Appointment of Mr Mangat Ram Sharma as Other of the company w.e.f. January 16, 2026.",
+    "doc_id": "106499515",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507398",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106518293",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524682",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — NLC India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528074",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528080",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"NLCIL GROUP REGISTERS ALL TIME HIGHEST EVER REVENUE FROM OPERATIONS ANO PROFIT AFTER TAX FOR NINE MONTHS IN FY 2025-26\".",
+    "doc_id": "106528256",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106535695",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Board Comments on fine levied by the Stock Exchanges'.",
+    "doc_id": "106536988",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541224",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547449",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Cessation — Cessation of Mr Vanchinathan T as Executive Director of the company w.e.f. February 28, 2026.",
+    "doc_id": "106547475",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Appointment — Appointment of Mr Ashok Kumar as Other of the company w.e.f. March 01, 2026.",
+    "doc_id": "106547540",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Cessation — Cessation of Mr M. T. Ramesh as Non- Executive Independent Director of the company w.e.f. March 27, 2026 on completion of his term.",
+    "doc_id": "106572136",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Cessation — Cessation of Mr Vasant Ashok Patil as Non- Executive Independent Director of the company w.e.f. March 27, 2026, on completion of his term.",
+    "doc_id": "106572137",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Cessation — Cessation of Mr Pradeep Kumar Saraogi as Non- Executive Independent Director of the company w.e.f. March 27, 2026, on completion of his term.",
+    "doc_id": "106572138",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573417",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr Hemant Kumar as Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576236",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Mr Pankaj Kumar as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577481",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600541",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Cessation — Cessation of Mr Anandaramanujam K as Other of the company w.e.f. April 30, 2026.",
+    "doc_id": "106606310",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Appointment — Appointment of Mr Kalaga Venkata Ramachandra Subbarao as Other of the company w.e.f. May 01, 2026.",
+    "doc_id": "106607425",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Furnishing of Board Comments on Fines levied by Stock Exchanges'.",
+    "doc_id": "106608612",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — NLC India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621296",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Outcome of Board Meeting'.",
+    "doc_id": "106621329",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"NLCIL Records Historic Financial and Physical Performance during FY2025-26\".",
+    "doc_id": "106621403",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Submission of the Standalone & Consolidated Audited Financial Resultsof the Company for the quarter and year ended 31st March 2026 inMachine Readable Form / Legible copy.'.",
+    "doc_id": "106625198",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release: NLC India Limited Signs Mo U with NPCIL for Development of Nuclear Power Projects through a JV Company\".",
+    "doc_id": "106640123",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"NLC India Limited Signs MoU with IIT(ISM) TEXMiN, Dhanbad for Critical and Strategic Mineral Exploration and Research\".",
+    "doc_id": "106642212",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645145",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645211",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Retirement — Retirement of Shri M Venkatachalam as Director Power of the Company on 31.05.2026 upon attaining the age of superannuation.",
+    "doc_id": "106650376",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Appointment — Appointment of Mr AnilMeshram as Other of the company w.e.f. Jun 03, 2026.",
+    "doc_id": "106654053",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Cessation — Cessation of Mr MR Sharma as Other of the company w.e.f. Jun 03, 2026.",
+    "doc_id": "106654054",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 2,77,32,732 Equity shares of face value of INR 10/- each of NLC India Limited. Date and time of the opening of the offer for Non-Retail Investors: June 09, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: June 09, 2026 at 3:30 p.m.; Date and time of the opening of the",
+    "doc_id": "106657880",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Offer for sale — its intention to exercise over-subscription option for 1,38,66,366 equity shares.",
+    "doc_id": "106658798",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — a press release dated Jun 11, 2026, titled \"NLC INDIA LIMITED SIGNS MoU WITH CSIR-CECRI, KARAIKUDI FOR COLLABORATIONIN CRITICAL AND STRATEGIC MINERAL BENEFICIATION AND EXTRACTIONTECHNOLOGIES\".",
+    "doc_id": "106660948",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Intimation pursuant to Regulation 7(2)(b) of the Securities and ExchangeBoard of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106661337",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661857",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662672",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662791",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"NLC India Limited Signs MoU with Indian Oil Corporation Limited forDevelopment of large scale Renewable Energy (RE) projects including Solar,Wind, Hybrid Power.\".",
+    "doc_id": "106670922",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"NLC India Renewables limited Signs Joint Venture Agreement with OREDALtd. for development of Green Energy Projects in the State of Odisha.\".",
+    "doc_id": "106673316",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106676180",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106680202",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Mr Prasanna Kumar Motupalli as Chairman & Managing Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682311",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106683771",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'NLC India Limited has informed the Exchange regarding 'Furnishing of Board Comments on Fines levied by Stock Exchanges'.'.",
+    "doc_id": "106683790",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"NLC India Limited and NALCO Sign Joint Venture Agreement for 1,080 MWCaptive Thermal Power Project at Angul, Odisha\".",
+    "doc_id": "106690837",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Agreements — NLC India Limited hassigned a Joint Venture Agreement with National Aluminium Company Limited to incorporate a Joint Venture Company (JVC) for development of a 4×270 MW (1,080 MW) Coal based Thermal Captive Power Plant at Angul, Odisha to meet the captivepower requirement of NALCO's 0.5 MTPA Aluminium Smelter Expansion Project.",
+    "doc_id": "106691160",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Appointment — Appointment of Shri Gopal Singh as Non- Executive Director of the company w.e.f. July 10, 2026.",
+    "doc_id": "106694386",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Appointment — Appointment of Mr Poonam Chandrakar as Non- Executive Independent Director of the company w.e.f. July 16, 2026.",
+    "doc_id": "106702096",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106704913",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106716929",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — NLC India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731348",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"FINANCIAL RESULTS OF NLCIL FOR THE QUARTER ENDED 30.06.2026\".",
+    "doc_id": "106732116",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106735319",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757808",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (LODR).",
+    "doc_id": "106761640",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763175",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763215",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106768920",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106770597",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771647",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — ''. Book Closure",
+    "doc_id": "106771684",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — BRSR Report for FY 2025-26",
+    "doc_id": "106773971",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Regulation 36(1)(b) of the SEBI (Listing Obligationsand Disclosure Requirements) Regulations, 2015, a copy of the lettercontaining the web-link, including the exact path, where details of the Annual Report ofthe Company for the FY 2025-26 is available, which is being sent to those shareholderswhose email addresses are not registered with the Company/ its Registrar and ShareTransfer Agent (RTA) / ",
+    "doc_id": "106775068",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106775078",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106783339",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Appointment — Appointment of Dr Prasanna Kumar Acharya as Chairman & Managing Director of the company w.e.f. September 17, 2026.",
+    "doc_id": "106783439",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Cessation — Cessation of Mr Sanoj Kumar Jha as Chairman & Managing Director of the company w.e.f. September 17, 2026.",
+    "doc_id": "106783675",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106788229",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106788774",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798772",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 29, 2026. Incorporation of a Joint Venture Company with National Aluminium Company Limited(NALCO) with equity participation of the Company and NALCO in the ratio of 50:50for development of 1080 MW (4 X 270 MW) Thermal Captive Power Plant in phasesto meet the captive power requirements of NALCO and exploring options of longterm PPA for the renewable energy",
+    "doc_id": "106800456",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106800790",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — a press release dated September 29, 2026, titled \"NLCIL aims to build an energy enterprise that is resilient, diversified and capable of contributing to India s evolving energy needs. says NLCIL CMD at the70t Annual General Meeting Of Company\".",
+    "doc_id": "106801275",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803684",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Appointment — Appointment of Mr P L S S Chaitanya Prakash as Executive Director of the company w.e.f. October 05, 2026.",
+    "doc_id": "106807467",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'NLC India Limited has informed the Exchange regarding 'Furnishing of Board Comments on Fines levied by Stock Exchanges'.'.",
+    "doc_id": "106808489",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814789",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817577",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106822694",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106825204",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"NLCIL Signs MoU with IPICOL for Establishment of a 3200 MW (4x800 MW)Ultra Super Critical coal-based thermal power plant and Exploration of CoalGasification-Based Fertilizer Production and Beach Sand Mineral ProcessingFacility in Odisha\".",
+    "doc_id": "106825446",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106832065",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — NLC India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844013",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Offer for Sale (OFS) of up to 10,00,00,000 (Ten Crore) equity shares of face value ofRs.10 each held by the Company in NLC India Renewables Limited (NIRL), WhollyNLC India Limited( Navratna - Government of India Enterprise)Registered Office: No.135, EVR Periyar High Road, Kilpauk, Chennai-600 010.Corporate Office: Block-1, Neyveli-607 801, Cuddalore District, Tamil Nadu.CIN : L93090TN1956GOI00350",
+    "doc_id": "106844072",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"FINANCIAL RESULTS OF NLCIL FOR THE QUARTER & HALF YEARENDED 30.09.2026\".",
+    "doc_id": "106846698",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106848813",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106865355",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — NLC India Renewables Limited (NIRL), a whollyowned subsidiary Company of NLC India Limited, has filed the Draft Red Herring Prospectus(DRHP) with SEBI, BSE Limited (BSE) and National Stock Exchange of India Limited (NSE)on 19.11.2026.",
+    "doc_id": "106866177",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — about Incorporation of NLC NALCO Power Private Limited",
+    "doc_id": "106869312",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873400",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884000",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885286",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NLC India is a government-owned (Navratna) lignite and coal miner and power generator. It sells power mainly to state electricity utilities from its own thermal stations and joint-venture stations (NTPL, NUPPL), and it mines lignite and coal both for its own plants and for sale. In H1 FY27 consolidated revenue from operations was ₹9,449 crore. Segment revenue, including inter-segment sales, was thermal power ₹7,571 crore (about 60%), mining ₹4,632 crore (about 36%) and renewable power ₹462 crore (about 4%). It has 6,620 MW of thermal capacity, 50 MTPA of mining capacity and 1,784 MW of operating solar and wind capacity.",
+  "new": [
+   {
+    "name": "Renewable build-out through NLC India Renewables Ltd (NIRL), including a planned IPO",
+    "kind": "business_line",
+    "what": "The company has moved its solar and wind assets into a wholly owned subsidiary, NIRL. In the past year NIRL won a series of tenders, and the presentation shows 5,420 MW of renewable capacity plus 3,580 MWh of storage contracted or awarded, against 1,784 MW operating today. A further 1,000 MW solar plus 2,640 MWh storage award followed in December 2026. NIRL filed a draft prospectus on 19 November 2026 for an IPO with a fresh issue of ₹3,300 crore and an offer for sale of up to 10 crore shares by the parent. The target has been raised from 10 GW by 2030 (May 2026 deck) to 16 GW by 2032 (November 2026 deck).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "NIRL incorporated 14 June 2023; seven RE assets transferred on 1 January 2026; most awards between December 2025 and December 2026",
+    "numbers": {
+     "revenue_cr": 462,
+     "revenue_period": "H1 FY27 (segment revenue including inter-segment)",
+     "share_of_sales_pct": 4.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 78041,
+     "target": "drives our build-out toward 16 GW of renewable capacity by 2032",
+     "market": "India's 500 GW non-fossil capacity target by 2030; MNRE bidding trajectory of 50 GW of RE bids per annum"
+    },
+    "numbers_note": "The 4.9% share is ₹462 crore divided by H1 FY27 revenue from operations of ₹9,449 crore. The ₹78,041 crore is tentative green-energy capex planned until 2032. Renewables revenue was ₹726 crore in FY26. The IPO fresh issue of Rs 33,000 million equals ₹3,300 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹924 crore of annualised renewables revenue comes from 1,784 MW today. Contracted capacity of 5,420 MW is about three times that, which would scale to roughly ₹2,800 crore, about 15% of trailing sales of ₹18,934 crore. Several projects have stated dates in 2028, so only part may be running within three years, and the share would be lower against the company's own projected sales growth.",
+    "earnings_effect": "Not stated for the segment. The group projects its EBITDA margin rising from 40.5% in FY26 to 60.7% in FY32 as the portfolio shifts. The IPO would bring in equity but reduce the parent's stake.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "NIRL secured 3.4 GW RE Projects + 3,580 MWh BESS across, NHPC, GUVNL, SECI, NCRTC, TNGECL and NTPC"
+     },
+     {
+      "doc": "F111",
+      "quote": "comprising a Fresh Issue of Equity shares aggregating up to Rs. 33,000 Million and an Offer for Sale (OFS) up to 10,00,00,000 equity shares having a face value of Rs. 10/- each, held by NLC India Limited."
+     },
+     {
+      "doc": "F114",
+      "quote": "emerged as a successful bidder for the development of Solar Power Projects with an aggregate capacity of 1,000 MW integrated with 660 MW / 2,640 MWh Battery Energy Storage Systems (BESS)."
+     }
+    ],
+    "watch": "Execution of a roughly threefold capacity build on time matters, because the company itself lists penal exposure from delays in commissioning renewable projects and land acquisition delays as risks."
+   },
+   {
+    "name": "Battery energy storage systems (BESS)",
+    "kind": "business_line",
+    "what": "NIRL has won standalone battery storage tenders in Tamil Nadu (500 MWh), West Bengal (200 MWh), Haryana (530 MWh) and Gujarat (550 MWh). It has also won storage-linked solar awards from SECI (1,800 MWh) and Rajasthan (2,640 MWh). Storage purchase agreements have been signed for the Gujarat and Haryana projects; the Haryana contract pays a fixed capacity charge for 12 years. The company had no storage business before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "TNGECL award in FY26; most other awards between September and December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1715,
+     "target": "3,580 MWH Storage Capacity Contracted & Awarded; 4,658 MWH Storage Capacity under Pipeline",
+     "market": null
+    },
+    "numbers_note": "₹1,715 crore is the capex the November 2026 presentation shows for 1,780 MWh of BESS under construction. Storage inside FDRE projects is counted in the renewables item.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The Haryana tariff of ₹2,35,000 per MW per month on 265 MW works out to about ₹75 crore a year. About 840 MW of standalone BESS at a similar charge would be about ₹240 crore, roughly 1.3% of ₹18,934 crore trailing sales.",
+    "earnings_effect": "Not stated. The fixed capacity-charge contracts suggest annuity-like income, but no margin is given.",
+    "evidence": [
+     {
+      "doc": "F097",
+      "quote": "NIRL emerged as the successful bidder for a capacity of 265 MW/530 MWh at a final capacity charge of INR 2,35,000 per MW per month."
+     },
+     {
+      "doc": "F115",
+      "quote": "shall be procured by SJVN Limited acting as an Intermediary Procurer, for a period of 12 years."
+     }
+    ],
+    "watch": "This is a new technology for the company and is bid at competitive tariffs, so construction cost and battery performance are unproven."
+   },
+   {
+    "name": "Ghatampur thermal plant (NUPPL) fully commissioned",
+    "kind": "capacity",
+    "what": "The 3×660 MW Ghatampur plant in Uttar Pradesh, a 51:49 joint venture with UPRVUNL, declared Unit-2 commercial in December 2025 and Unit-3 in June 2026. This completes the 1,980 MW station and lifts group installed capacity to 8,405 MW. The plant's own Pachwara South coal mine started coal production in March 2026.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Unit-1 COD December 2024; Unit-2 9 December 2025; Unit-3 13 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 21781,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 19% growth is group thermal generation in H1 FY27 (14.62 BU), not plant revenue. ₹21,781 crore is the project cost for all three units, from the May 2026 deck.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Units 2 and 3 add 1,320 MW, about 20% of the 6,620 MW thermal base. Thermal is about 60% of segment revenue, so these units point to roughly 10–15% of sales once they run a full year. Part of this is already in the trailing ₹18,934 crore.",
+    "earnings_effect": "Not stated for the plant. Group H1 FY27 depreciation rose 28% and finance cost rose 39%, and EBITDA margin fell to 35% from 40%.",
+    "evidence": [
+     {
+      "doc": "F059",
+      "quote": "Unit-3 (660 MW) of the Ghatampur Thermal Power Project has successfully achieved Commercial Operation Declaration (COD) effective from 00:00 hours on June 13, 2026."
+     },
+     {
+      "doc": "F059",
+      "quote": "With this, NLCIL group over all installed capacity increased from 7745 MW to 8405 MW."
+     }
+    ],
+    "watch": "Returns depend on regulated tariff approval and on the new Pachwara coal supply ramping up."
+   },
+   {
+    "name": "New coal mines: Pachwara South and commercial coal blocks",
+    "kind": "capacity",
+    "what": "Pachwara South (9 MTPA, a captive mine for Ghatampur) began coal production on 29 March 2026. The company signed a mine-developer-operator contract for North Dhadu (3 MTPA), its first commercial coal mine won at a Ministry of Coal auction, with coal expected in FY2029–30. Machhakata (30 MT) and New Patrapara (12 MT) are planned for FY2030–32, taking mining capacity from 50 to 122 MTPA.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "North Dhadu agreement 30 December 2025; Pachwara coal production March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11164,
+     "target": "Mining capacity of 122 MTPA by 2032",
+     "market": null
+    },
+    "numbers_note": "₹11,164 crore is total tentative mining capex until 2032. Most of the added coal is captive or due after FY2029.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, sale price or captive versus merchant split is stated for the new mines. The big blocks are due only in FY2030–32.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "the Pachwara South Open Cast Project has successfully commenced coal production on 29th March, 2026."
+     },
+     {
+      "doc": "F016",
+      "quote": "This is the first commercial coal mine won by NLCIL in the auction conducted by Ministry of Coal (MoC)."
+     }
+    ],
+    "watch": "Statutory clearances (EC, FC) for North Dhadu were still in progress, and the large blocks are years away."
+   },
+   {
+    "name": "Odisha thermal build-out and NALCO captive-power joint venture",
+    "kind": "capacity",
+    "what": "The company plans a 2,400 MW pithead thermal plant in Odisha (Phase I, LoA issued), an 800 MW Phase II and a 2,400 MW Machhakata plant. With NALCO it has incorporated a 50:50 joint venture, NLC NALCO Power, to build a 1,080 MW captive plant for NALCO's aluminium smelter. Supplying an industrial captive user is a customer type it has not served before. The November deck brought Phase I's first unit forward to March 2029 from February 2030, and it no longer repeats the May deck's statement of 'no new conventional fossil-fuel assets beyond 2030'.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "NALCO JV agreement 8 July 2026; JV incorporated 12 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 65378,
+     "target": "Thermal capacity of ~14,900 MW by 2032",
+     "market": null
+    },
+    "numbers_note": "₹65,378 crore is total tentative upcoming thermal capex until 2032. The May deck put Odisha Phase I at ₹27,213 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The first Odisha unit is due March 2029 and the NALCO plant December 2031, so little revenue can arrive within about three years.",
+    "earnings_effect": "Not stated. This is a heavy investment phase; group finance costs are already rising.",
+    "evidence": [
+     {
+      "doc": "F069",
+      "quote": "Formation of a Joint Venture Company (JVC) with NALCO on 50:50 equity basis for development of 4×270 MW (1,080 MW) Coal based Thermal Captive Power Plant at Angul, Odisha"
+     },
+     {
+      "doc": "P2",
+      "quote": "LOA Issued: U-1: Feb 30 | U-2: Aug 30 | U-3: Feb 31"
+     }
+    ],
+    "watch": "Very large capex on new coal plants carries cost and time overrun risk, which the company lists among its key risks."
+   },
+   {
+    "name": "Critical minerals",
+    "kind": "business_line",
+    "what": "The company won phosphorite-limestone blocks in Chhattisgarh and received composite licences in April 2026. It became preferred bidder for two vanadium-titanium blocks in Telangana and received a Letter of Intent in August 2026. It is also piloting rare-earth extraction from fly ash with BARC and signed research MoUs with IIT(ISM) and CSIR-CECRI.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Chhattisgarh blocks won May 2025; composite licence 24 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 998,
+     "target": "Critical Minerals 8 MT, PAN India, FY 2031–32",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only exploration has begun; there is no revenue, grade or price guidance, and stated capacity is due in FY2031–32.",
+    "earnings_effect": "Not stated; currently an exploration-cost phase.",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "a composite licence has been granted for Semhardih Phosphorite & Limestone Block and Raipura Phosphorite & Limestone Block"
+     },
+     {
+      "doc": "F079",
+      "quote": "NLCIL received the Letter of Intent (LoI) for grant of Composite Licence (CL) from the Government of Telangana on 31.08.2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "Completed pre-exploration activities in the Chhattisgarh blocks."
+     }
+    ],
+    "watch": "Exploration may not prove economic deposits, and the company has no mineral-processing track record."
+   },
+   {
+    "name": "Manufactured sand and silica sand from mine overburden",
+    "kind": "product",
+    "what": "The company built plants that turn mine overburden into M-sand (1 MTPA at Mine-I and 0.4 MTPA at Mine-IA) and a washed silica sand plant. It has started commercial sales and signed an MoU with TAMIN to sell M-sand.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Silica sand plant commissioned February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Total capacity is 1.4 MTPA of a low-value construction material; no revenue is stated, and the May 2026 capex table showed only ₹3 crore for OB to sand.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Established two Overburden (OB) to M-Sand Plants at Mine-I (1 MTPA) & Mine-IA (0.4 MTPA) and commenced the sale of M-sand."
+     },
+     {
+      "doc": "P2",
+      "quote": "Mine-I washed silica sand plant (1.0 MTPA) commissioned in February 2026, with commercial sale commenced."
+     }
+    ],
+    "watch": "Sales terms with TAMIN were still being finalised."
+   },
+   {
+    "name": "Green hydrogen pilot",
+    "kind": "technology",
+    "what": "A 4 MW solar-powered PEM electrolyser plant at Neyveli is under construction. The contract is signed and the owner's engineer appointed, and the project is being moved into NIRL.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Implementation underway as of May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a pilot sized at about 99,000 kg of hydrogen a year.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "4 MW Green Hydrogen Project at Neyveli: LoA issued, contract signed and Owner’s Engineering Consultant appointed."
+     }
+    ],
+    "watch": "This is a demonstration project with no stated commercial path."
+   },
+   {
+    "name": "Nuclear power joint venture with NPCIL",
+    "kind": "partnership",
+    "what": "The company signed an MoU with NPCIL to form a joint venture for 700 MW PHWR nuclear projects and possible investment in NPCIL's projects. This would be an entirely new generation technology for the company.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU signed 25 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India has set an ambitious target of achieving 100 GW Nuclear Power Capacity by 2047"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only an MoU exists, and no nuclear capacity can be built within three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "for development of 700 MW Indigenous Pressurised Heavy Water Reactor (PHWR) based Nuclear Power Projects"
+     }
+    ],
+    "watch": "No joint venture has been incorporated, and no capacity or investment has been stated."
+   },
+   {
+    "name": "Beach sand minerals and coal gasification (Odisha MoUs)",
+    "kind": "business_line",
+    "what": "The company signed MoUs with IPICOL for a beach sand mineral processing facility and for coal gasification linked to fertiliser production in Odisha. Gasification is at pre-feasibility at Barsingsar, Pachwara and Machhakata. An earlier lignite-to-methanol plan stalled on cost.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "IPICOL MoUs 22 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The beach sand investment is stated as 2000 Cr in F104 but Rs. 200 Crore in P1; the figures conflict.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity economics are stated, and both projects are at MoU or feasibility stage.",
+    "earnings_effect": "Not stated. The May deck said the methanol project had adverse IRR projections.",
+    "evidence": [
+     {
+      "doc": "F104",
+      "quote": "Establishment of a Beach Sand mineral processing facility with a tentative investment of 2000 Cr and expected to generate potential employment of 500 numbers"
+     },
+     {
+      "doc": "P2",
+      "quote": "Revised DFR for the 1200 TPD Lignite-to-Methanol project is under review following significant increase in project cost and adverse IRR projections."
+     }
+    ],
+    "watch": "Project economics are unproven, and gasification has already met cost overruns."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-10",
+    "what": "1,000 MW solar with 660 MW / 2,640 MWh battery storage at Pugal Solar Park, Rajasthan",
+    "customer": "Rajasthan Solar Park Development Company Ltd",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F114",
+    "quote": "emerged as a successful bidder for the development of Solar Power Projects with an aggregate capacity of 1,000 MW integrated with 660 MW / 2,640 MWh Battery Energy Storage Systems (BESS)."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "600 MW solar coupled with 300 MW / 1,800 MWh energy storage",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F022",
+    "quote": "for setting up of 600MW coupled with 300 MW / 1800 MWh out of 1200 MW coupled with 600 MW / 3600 MWh Energy Storage Systems (ESS) in India under Tariff-based Competitive Bidding"
+   },
+   {
+    "date": "2026-07-30",
+    "what": "900 MW solar power project",
+    "customer": "Gujarat Urja Vikas Nigam Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F073",
+    "quote": "Letter of Intent (LoI) from Gujarat Urja Vikas Nigam Limited (GUVNL) for setting up a 900 MW Solar Power Project."
+   },
+   {
+    "date": "2026-07-01",
+    "what": "2×300 MW solar at Jalaun Solar Park, Uttar Pradesh",
+    "customer": "Bundelkhand Saur Urja Ltd (NHPC–UPNEDA JV)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F066",
+    "quote": "for Setting up Solar Power Projects (2x300 MW) at Jalaun Solar Power Park (1200MW) in District Jalaun, Uttar Pradesh, through Tariff based Competitive Bidding."
+   },
+   {
+    "date": "2026-10-28",
+    "what": "300 MW wind power projects including greenshoe",
+    "customer": "Gujarat Urja Vikas Nigam Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F105",
+    "quote": "In this regard, NIRL has received the Letter of Intent (LoI) from GUVNL for the development of the aforesaid 300 MW Wind Power Projects."
+   },
+   {
+    "date": "2026-11-18",
+    "what": "275 MW / 550 MWh standalone BESS, with storage purchase agreement signed",
+    "customer": "Gujarat Urja Vikas Nigam Ltd",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F110",
+    "quote": "The Battery Energy Storage Purchase Agreement (BESPA) for the 275 MW / 550 MWh Standalone BESS Project has been executed between NLC India Renewables Limited (NIRL) and Gujarat Urja Vikas Nigam Limited (GUVNL)."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "265 MW / 530 MWh standalone BESS in Haryana at ₹2,35,000 per MW per month",
+    "customer": "SJVN Ltd",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F097",
+    "quote": "NIRL emerged as the successful bidder for a capacity of 265 MW/530 MWh at a final capacity charge of INR 2,35,000 per MW per month."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "200 MW ISTS wind power",
+    "customer": "SJVN Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F087",
+    "quote": "emerged as a successful bidder for development of aforesaid project with a contracted capacity of 200 MW."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "200 MW wind power project in Koppal, Karnataka",
+    "customer": "Solar Energy Corporation of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F076",
+    "quote": "for setting up of 200 MW Wind Power Project in Koppal, Karnataka"
+   },
+   {
+    "date": "2026-10-14",
+    "what": "50 MW / 200 MWh standalone BESS in West Bengal",
+    "customer": "West Bengal State Electricity Distribution Company Ltd",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F101",
+    "quote": "setting up of 50 MW/200 MWh Standalone Battery Energy Storage Systems at Arambag, Hooghly, West Bengal"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-08",
+    "kind": "joint_venture",
+    "with": "National Aluminium Company (NALCO)",
+    "what": "50:50 joint venture, NLC NALCO Power Pvt Ltd, for a 1,080 MW captive coal plant at Angul",
+    "opens": "Captive power supply to an industrial customer",
+    "value_cr": null,
+    "doc": "F069",
+    "quote": "Formation of a Joint Venture Company (JVC) with NALCO on 50:50 equity basis for development of 4×270 MW (1,080 MW) Coal based Thermal Captive Power Plant at Angul, Odisha"
+   },
+   {
+    "date": "2026-10-22",
+    "kind": "mou",
+    "with": "IPICOL (Odisha)",
+    "what": "MoUs for a 3,200 MW ultra-supercritical plant, coal gasification for fertiliser, and beach sand processing",
+    "opens": "Large new thermal capacity in Odisha, plus gasification and mineral sands",
+    "value_cr": 35000,
+    "doc": "F104",
+    "quote": "Development of 3200 MW (4x 800 MW) Ultra super-critical coal-based thermal power plant in Odisha. Involving a potential investment of Rs.35,000 crore."
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "mou",
+    "with": "Nuclear Power Corporation of India (NPCIL)",
+    "what": "MoU to form a joint venture for nuclear power projects",
+    "opens": "Nuclear generation",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "for development of 700 MW Indigenous Pressurised Heavy Water Reactor (PHWR) based Nuclear Power Projects"
+   },
+   {
+    "date": "2026-06-23",
+    "kind": "joint_venture",
+    "with": "OREDA (Odisha)",
+    "what": "Joint venture (51:49) for 1,000 MW of green energy in Odisha in a first phase",
+    "opens": "State-backed renewable pipeline in Odisha",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "with OREDA Ltd. for Establishment, Operation & maintenance of 1000 MW Green Energy in the first phase"
+   },
+   {
+    "date": "2026-09-16",
+    "kind": "joint_venture",
+    "with": "PTC India",
+    "what": "NIRL PTC Renewables Ltd, a 74:26 joint venture",
+    "opens": "Green energy projects across India, up to 2,000 MW envisaged",
+    "value_cr": null,
+    "doc": "F088",
+    "quote": "under the name of “NIRL PTC RENEWABLES LIMITED” for setting up of Green Energy Projects across India, with Equity Participation of 74:26."
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "joint_venture",
+    "with": "National Capital Region Transport Corporation (NCRTC)",
+    "what": "NIRL NCRTC Renewables Ltd, a 74:26 joint venture for a 110 MW captive solar project",
+    "opens": "Captive solar supply to a transport utility",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "for setting up of Grid Connected Solar PV Power Projects with Equity Participation of 74:26."
+   },
+   {
+    "date": "2026-06-22",
+    "kind": "mou",
+    "with": "Indian Oil Corporation",
+    "what": "MoU for a renewable energy joint venture in Tamil Nadu",
+    "opens": "Renewable power supply to third parties",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "for formation of a Joint Venture (JV) for establishment of Renewable Energy Power Projects in the State of Tamil Nadu."
+   },
+   {
+    "date": "2026-05-26",
+    "kind": "mou",
+    "with": "IIT(ISM) Dhanbad – TEXMiN",
+    "what": "Research MoU on critical mineral exploration",
+    "opens": "Technical support for the critical minerals business",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "NLC India Limited Signs MoU with IIT(ISM) TEXMiN, Dhanbad for Critical and Strategic Mineral Exploration and Research"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "technology_tie_up",
+    "with": "CSIR-CECRI, Karaikudi",
+    "what": "Collaboration on mineral beneficiation and extraction technologies",
+    "opens": "Processing know-how for critical minerals",
+    "value_cr": null,
+    "doc": "F056",
+    "quote": "to foster collaboration in the field of critical and strategic minerals beneficiation and extraction technologies."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government push for renewables through a steady stream of tenders",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "MNRE Bidding Trajectory: 50 GW of RE bids per annum (incl. ≥10 GW wind) from FY24 to FY28"
+   },
+   {
+    "condition": "Renewed awarding of coal-based thermal capacity for base load",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Coal capacity awarded in FY26: 13.32 GW of new coal-based thermal capacity awarded in FY 2025-26"
+   },
+   {
+    "condition": "Curtailment of solar and wind output on the grid",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Solar + wind curtailed in Q4 FY26; thermal absorbs the variability"
+   },
+   {
+    "condition": "Moderate thermal utilisation, with plants required to run more flexibly",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Thermal plant utilisation: All-India PLF at 65% with flexibility being raised to integrate variable RE"
+   },
+   {
+    "condition": "Penalties for late commissioning of renewable projects",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "on account of delays in commissioning of renewable energy projects"
+   }
+  ],
+  "summary": "The four 'transcripts' (T1–T4) are only cover letters with web links, so this reading rests on the May and November 2026 presentations and the year's exchange filings. The biggest new thing is the renewables and storage build-out in subsidiary NIRL. It has 5,420 MW and 3,580 MWh contracted against 1,784 MW operating, it entered battery storage for the first time, and it filed for an IPO with a ₹3,300 crore fresh issue. Renewables earned only ₹462 crore in H1 FY27, about 5% of revenue, but the contracted pipeline could lift it to roughly 10–15% of today's ₹18,934 crore sales within three years if built on time. In thermal, Ghatampur's last two units (1,320 MW) are now commercial and are adding to sales. A large new Odisha coal-power programme and a 1,080 MW NALCO captive joint venture have been started; the November deck dropped May's pledge of no new fossil assets after 2030. Critical minerals, M-sand, green hydrogen, nuclear (MoU only), beach sand and gasification are early and small. Earnings are in a heavy investment phase: H1 FY27 EBITDA margin fell to 35% from 40%, PBT fell 26%, and the company now projects FY27 revenue of ₹19,578 crore and PAT of ₹2,440 crore, below FY26's ₹3,769 crore and below the May deck's ₹25,329 crore FY27 revenue projection. Whether it executes about ₹1.6 lakh crore of planned capex on time is the key unproven element.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "symbol": "STEAMHOUSE",
+ "stamp": "e2f9fb8c9e37f4fbc29d4cd2d4b89d48",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:37",
+ "usage": {
+  "input": 77127,
+  "output": 18827,
+  "seconds": 149
+ },
+ "cost_usd": 0.685048,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 520.02,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 128.0,
+   "sales_growth_latest_quarter": 0.024491756042900548,
+   "opm_pct": 19.29,
+   "industry": "Industrial Gases",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 1011
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841787",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106813573",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-24",
+    "title": "Investor presentation",
+    "doc_id": "106869896",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835057",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106792472",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Outcome of Board Meeting — Steamhouse India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106807006",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Press release on the financial performance of the Company for the quarter ended 30th June2026\".",
+    "doc_id": "106807284",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Press Release regarding signing of a Memorandum of Understanding with Haryana Enterprises Promotion Centre (HEPC), Government of Haryana\".",
+    "doc_id": "106830839",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Steamhouse India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834483",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press release on the financial performance of the Company for the quarter ended 30th September 2026.\".",
+    "doc_id": "106834732",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Acquisition — AcquisitionPursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we wish to inform you that Steamhouse India Limited has incorporated a Wholly-Owned Subsidiary company named \"STEAMHOUSE (PANOLI WTS) INDIA PRIVATE LIMITED\" on November 06, 2026.",
+    "doc_id": "106850086",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Acquisition — AcquisitionPursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we wish to inform you that Steamhouse India Limited has incorporated a Wholly-Owned Subsidiary company named \"STEAMHOUSE (GABHENI) INDIA PRIVATE LIMITED\" on November 18th, 2026.",
+    "doc_id": "106865091",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contractsPursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI LODR Regulations\") read with Part A of Schedule III thereto and the SEBI Master Circular dated 30 January 2026, we wish to inform you that Steamhouse India Limited (\"the Company\") has received an Acceptance Letter dated 01 December 2026 from Gujarat ",
+    "doc_id": "106875680",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106878432",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 05, 2026.",
+    "doc_id": "106879499",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Steamhouse India runs 'community boilers': central coal, agro-waste and waste-fired boilers in Gujarat industrial estates (Vapi, Ankleshwar, Sarigam, Nandesari, Panoli). They supply steam through its own overhead pipelines (62.06 km) to chemical, pharmaceutical and other factories. It has 345 TPH of installed capacity. It also buys surplus steam from other plants and distributes it (Sachin, Dahej), and sells a small amount of pipeline nitrogen at Ankleshwar. In H1 FY27, core steam generation was 74.73% of revenue, purchased-steam distribution was 21.10%, and others including nitrogen were 4.17%; the low-margin coal-trading business has been exited. Revenue for the last four quarters was ₹520 crore, and 99.48% of H1 FY27 revenue came from repeat customers.",
+  "new": [
+   {
+    "name": "Government bulk-drug-park steam plants: EPC plus long-term O&M (Una, Himachal Pradesh, and Jambusar, Gujarat)",
+    "kind": "business_line",
+    "what": "Steamhouse has won its first contracts to build steam plants that the government funds and owns, and then to run them. Una covers a 300 TPH common steam plant with about 30 MW of co-generation power at the Bulk Drug Park, worth about ₹311 crore including GST. GIDC has accepted its tender for a 210 TPH / 28 MW plant at the Jambusar Bulk Drug Park; no value is stated. This is a new, asset-light model for the company, adds power generation and EPC revenue, and takes it outside Gujarat.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Una awarded 24 September 2026; Jambusar acceptance letter dated 1 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 311,
+     "capex_cr": null,
+     "target": "O&M: 'We should be getting around 8% to 10% clear-cut margin' (Q1 call); by the Q2 call, pricing and markup are 'still under negotiation'",
+     "market": "The Q1 call says the government announced three Bulk Drug Parks and seven PM MITRA Parks, and a Gujarat Bulk Drug Park tender was live at the time"
+    },
+    "numbers_note": "The ₹311 crore is for Una only and includes GST. The EPC completion period is 24 months per F001, which is truncated. The Jambusar value is not given in the filing text on file. Steamhouse shares 9% of Una revenue with the park authority, recovered from end customers.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Una's ₹311 crore (incl. GST) spread over a 24-month build is about ₹155 crore a year, roughly 30% of the ₹520 crore trailing sales, while construction runs. After completion, revenue becomes O&M steam sales with no stated offtake. Jambusar adds an unstated amount.",
+    "earnings_effect": "There is no capex, so there is no depreciation. The Q1 call guided an 8-10% margin. The Q2 call says EBITDA will be 'not as good as' the current business but roughly in line on a PBT basis. Pricing is not yet finalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The project involves a 300 tons per hour community boiler facility with an EPC mandate of approximately INR311 crores inclusive of GST along with the long-term operations and maintenance responsibilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "So maybe on PBT basis we fall in, in line with our current business model."
+     },
+     {
+      "doc": "F009",
+      "quote": "Common Steam Plant – Turbine Power Generation and Steam Distribution Network having a capacity of 210 TPH and 28 MW at Bulk Drug Park Industrial Estate, Jambusar, Bharuch, Gujarat."
+     }
+    ],
+    "watch": "Steam demand at Una depends on drug makers setting up in the park, and management says there is no government offtake commitment yet; the Una margin is also still being negotiated."
+   },
+   {
+    "name": "Waste-to-steam (green) boilers",
+    "kind": "technology",
+    "what": "Steamhouse is shifting new capacity to boilers fired by municipal and industrial waste. It started with a 15 TPH waste plant at Vapi in 2025 and is adding Nandesari Phase 2, Vapi Phase 3 (30 TPH each, CY2026) and the Ahmedabad Municipal Corporation's Pirana plant (30 TPH, CY2027). Waste replaces coal as fuel, cutting operating cost by about half. Management credits these plants with the jump in EBITDA per ton.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First waste plant at Vapi in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Green capacity to rise from 15 TPH in FY26 to 105 TPH in FY27. Next full year's EBITDA per ton guided at INR1,100 to INR1,200.",
+     "market": null
+    },
+    "numbers_note": "The ₹500 million (₹50 crore) capex is the P2 footnote for the 90 TPH of green boilers. The Q1 call gave about ₹60 crore to finish all four under-construction projects. The Pirana timing differs between documents (CY2026 in some statements, CY2027 in the P2 table).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Green capacity is planned at 105 TPH out of 465 TPH in FY27 (about 23%) and 105 out of 525 TPH in FY28 (20%), per P2. Revenue by fuel type is not stated.",
+    "earnings_effect": "Capex is 1.5-1.75x that of coal plants, but opex is 50-55% lower, payback is 2.5-3.5 years and EBITDA per ton is 'significantly high' versus the INR800-1,000 earned on coal plants. This drives the guided rise to INR1,100-1,200 EBITDA per ton next year.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Green boiler capacity to increase 7x from 15 TPH in FY26 to 105 TPH in FY27, reinforcing Steamhouse's commitment"
+     },
+     {
+      "doc": "T1",
+      "quote": "On the waste-to-steam front, sir, capex is, almost 1.5x, to 1.75x of our coal-fired projects if we compare apple to apple in terms of capacity."
+     },
+     {
+      "doc": "T1",
+      "quote": "And hence we are guiding see that the next full year's EBITDA per ton should be between INR1,100 to INR1,200 per ton."
+     }
+    ],
+    "watch": "Management calls waste quantity and quality 'the only limiting factor', and the new plants have yet to commission and stabilise."
+   },
+   {
+    "name": "Industrial gases: pipeline nitrogen and possibly oxygen and other gases",
+    "kind": "business_line",
+    "what": "Steamhouse began supplying nitrogen by pipeline at Ankleshwar in 2025 from a 350 Nm³/hr PSA plant. It calls itself the only company in India doing this. A further 750 Nm³/hr PSA plant is due by the end of CY2026. The company is evaluating air separation units, oxygen and hydrogen, or buying gases and redistributing them, using its existing pipe racks and customer base.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025 (first nitrogen plant at Ankleshwar)",
+    "numbers": {
+     "revenue_cr": 10.7,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 4.17,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue is the 'Others' line (₹107 million), which includes nitrogen and 'other reported items'. It is not nitrogen alone.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "'Others' including nitrogen was 4.17% of H1 FY27 revenue. Nitrogen capacity roughly triples from 350 to 1,100 Nm³/hr, but no revenue target is given, and management says steam remains the core business.",
+    "earnings_effect": "Not stated. Management says new pipes cost only 10-20% of the existing infrastructure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At our existing Ankleshwar facility, an additional 750 nm3 per hour PSA plant is planned, with commissioning expected by the end of calendar year 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, steam will remain our core business and we will approach these additional opportunities with the same emphasis on commercial viability, operational execution and capital discipline."
+     }
+    ],
+    "watch": "The business is small, its margins are undisclosed, and the move into oxygen or high-purity gases is still being evaluated."
+   },
+   {
+    "name": "First sites outside Gujarat: Tarapur, Haldia and Haryana",
+    "kind": "geography",
+    "what": "Besides Una, Steamhouse is building a 60 TPH coal plant at Tarapur in Maharashtra. It has signed a five-year steam purchase agreement to distribute purchased steam at Haldia in West Bengal, with operations expected in H1 FY28. It has also signed an MoU in Haryana to explore a proposed ₹500 crore of industrial infrastructure. Until now, all its plants have been in Gujarat.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Haldia agreement April 2026; Tarapur under construction by the Q2 call; Haryana MoU October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tarapur 60 TPH to go live in Q4 FY2028 (Q1 call); CY2027 per P2. Haldia operations expected in H1 FY28.",
+     "market": null
+    },
+    "numbers_note": "The ₹170 crore capex stated on the Q1 call covers Tarapur together with the three IPO-funded plants, so Tarapur's own share is not stated. The Haryana ₹500 crore is a proposed investment, not revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Tarapur's 60 TPH is about 8.5% of the planned 705 TPH capacity. Haldia volumes and any Haryana project are not quantified.",
+    "earnings_effect": "Management says purchased-steam distribution such as Haldia earns a significantly higher return on capital than own generation, because only pipeline is needed. Margin is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Tarapur and Pirana are currently under construction, while steam purchase and distribution operations at Dahej SEZ and Haldia are also being planned."
+     },
+     {
+      "doc": "P2",
+      "quote": "Five-year Steam Purchase Agreement signed in April 2026; operations expected in H1 FY28"
+     }
+    ],
+    "watch": "Steamhouse has no operating track record outside Gujarat, and the Tarapur timing differs between documents."
+   },
+   {
+    "name": "Capacity doubling from 345 TPH to about 705 TPH, including new clusters (Jhagadia, Pirana)",
+    "kind": "capacity",
+    "what": "Four projects (Jhagadia, Nandesari, Vapi, Pirana) are close to commissioning. Jhagadia was due to start selling steam in November 2026 with 14.8 of its 30 TPH already contracted. Tarapur and three IPO-funded 60 TPH coal plants (Ankleshwar, Panoli, Dahej GIDC) follow in CY2027-28. Management guides 25% volume growth in FY27 and more than 35% in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction through FY27; IPO in September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 230,
+     "target": "FY27 volume about 13,25,000 tons (+25%); FY28 volume growth 'upwards of 35%'",
+     "market": "P2 cites a 186,000 TPH total process-steam demand and a ₹36,62,500 million addressable market for FY2026"
+    },
+    "numbers_note": "The ₹230 crore capex is the Q1 call's ₹60 crore to finish the four under-construction projects plus ₹170 crore for Tarapur and the IPO-funded plants over 15-18 months.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The new plants add about 360 TPH to 345 TPH, so roughly half of the future 705 TPH capacity. Management guides 25% and 35%+ volume growth for FY27 and FY28.",
+    "earnings_effect": "Operating leverage as utilisation rises. Management targets 30-35% EBITDA CAGR over three years, with new plants expected to start at around 50% utilisation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "These initiatives expected to increase our steam distribution capacity from 345 tons per hour currently to approximately 705 tons per hour capacity"
+     },
+     {
+      "doc": "T1",
+      "quote": "So the volume for next financial year, it should be upwards of 35% for next financial year."
+     }
+    ],
+    "watch": "Existing plants run at only about 42% utilisation, and H2 FY27 needs roughly 35% volume growth to meet the full-year guidance."
+   },
+   {
+    "name": "New customer industries: textiles at Pirana, food processing, adhesives",
+    "kind": "customer_class",
+    "what": "The customer base has been mainly chemical, agrochemical and pharmaceutical units. Steamhouse has signed agreements with a food-processing customer, including one at Haldia, and an adhesive unit. The waste-fired Pirana plant in Ahmedabad targets the large Narol textile cluster, where price-sensitive textile processors on coal were previously hard to win.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Agreements signed by the Q1 and Q2 FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes or revenue are given for these customers. Pirana itself is 30 TPH, about 4% of the planned 705 TPH.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And over and above this, the Pirana project is basically predominantly targeted on the textile cluster."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, food processing is one thing which will be there in the portfolio very soon. We have already signed agreement for that."
+     }
+    ],
+    "watch": "Management itself said coal-fired steam is 'not so beneficial' to large textile process houses, so winning them depends on cheaper waste-based steam."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-24",
+    "what": "EPC, commissioning and O&M of a 300 TPH common steam plant and about 30 MW co-generation power plant at the Bulk Drug Park, Una",
+    "customer": "Himachal Pradesh Bulk Drug Park Infrastructure Limited",
+    "value_cr": 311,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "The project involves a 300 tons per hour community boiler facility with an EPC mandate of approximately INR311 crores inclusive of GST along with the long-term operations and maintenance responsibilities."
+   },
+   {
+    "date": "2026-12-01",
+    "what": "Accepted tender for EPC and O&M&R of a 210 TPH steam plant with 28 MW turbine power at the Jambusar Bulk Drug Park",
+    "customer": "Gujarat Industrial Development Corporation (GIDC)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F009",
+    "quote": "Common Steam Plant – Turbine Power Generation and Steam Distribution Network having a capacity of 210 TPH and 28 MW at Bulk Drug Park Industrial Estate, Jambusar, Bharuch, Gujarat."
+   },
+   {
+    "date": null,
+    "what": "Five-year steam purchase agreements, signed April 2026, for steam distribution at Dahej SEZ and Haldia, West Bengal",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Five-year Steam Purchase Agreement signed in April 2026; operations expected in H1 FY28"
+   },
+   {
+    "date": null,
+    "what": "14.8 TPH of the 30 TPH Jhagadia plant contracted to customers before commissioning",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Our Jhagadia facility is progressing towards commissioning with approximately 14.8 tons per hour of capacity already contracted out of the planned 30 tons per hour."
+   },
+   {
+    "date": null,
+    "what": "Steam supply agreement with a food-processing customer at Haldia",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "signed an agreement with a food processing industry in Haldia."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-27",
+    "kind": "mou",
+    "with": "Haryana Enterprises Promotion Centre (HEPC), Government of Haryana",
+    "what": "A cooperation framework to explore industrial infrastructure, including common boilers for industrial clusters, in Haryana",
+    "opens": "A possible entry into Haryana with government facilitation. Any project depends on feasibility and approvals.",
+    "value_cr": 500,
+    "doc": "F004",
+    "quote": "to explore industrial infrastructure opportunities involving a proposed investment of 500 crore in the State of Haryana."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "STEAMHOUSE (PANOLI WTS) INDIA PRIVATE LIMITED (newly incorporated)",
+    "what": "Incorporation of a wholly-owned subsidiary with ₹1 lakh paid-up capital, filed under 'Acquisition'",
+    "opens": "The documents do not state its purpose",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Steamhouse India Limited has incorporated a Wholly-Owned Subsidiary company named \"STEAMHOUSE (PANOLI WTS) INDIA PRIVATE LIMITED\" on November 06, 2026."
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "acquisition",
+    "with": "STEAMHOUSE (GABHENI) INDIA PRIVATE LIMITED (newly incorporated)",
+    "what": "Incorporation of a wholly-owned subsidiary with ₹1 lakh paid-up capital, filed under 'Acquisition'",
+    "opens": "The documents do not state its purpose",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Steamhouse India Limited has incorporated a Wholly-Owned Subsidiary company named \"STEAMHOUSE (GABHENI) INDIA PRIVATE LIMITED\""
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The pollution regulator's March 2024 guideline asks small and medium industries to move to common boilers, which the government treats as an air-pollution measure similar to common effluent plants",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, one, in March 2024, the Central Pollution Control Board, rolled out a guideline saying that all the SMEs of India should shift to the umbrella of common boilers."
+   },
+   {
+    "condition": "Government-sponsored Bulk Drug Parks and PM MITRA textile parks want plug-and-play common steam, generating tenders such as Una and Jambusar",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "when the government announced three Bulk Drug Parks and seven PM MITRA Parks to be set up with some investments coming from the central government and remaining from the winning state government."
+   },
+   {
+    "condition": "Demand recovery among chemical and pharmaceutical customers after weak years in 2024-26",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, one, the chemical and pharma industries have come back on track gradually. They have been receiving more orders."
+   },
+   {
+    "condition": "Higher imported Indonesian coal prices. These are largely passed through to customers with about a 15-day lag, but they inflate revenue and working capital.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, 4,200 GCV coal was around INR9,000 to INR10,000 per ton, which temporarily increased to around INR10,500 to INR11,000 per ton by the end of September."
+   },
+   {
+    "condition": "Heavy monsoon and flooding in Gujarat industrial estates wet the coal, raise pipeline losses and shut customers, cutting Q2 margins every year",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Q2 FY27 witnessed a marginal moderation in margins, primarily due to heavy monsoon conditions that impacted operational efficiencies across certain facilities."
+   }
+  ],
+  "summary": "The most genuinely new development is that Steamhouse has started winning government contracts to build and operate steam and power plants it does not own. These are Una in Himachal Pradesh (about ₹311 crore including GST) and Jambusar in Gujarat (value not stated). Una alone, spread over its roughly two-year build, is worth about 30% of the company's ₹520 crore annual sales while construction lasts. On margins, the Q1 call guided 8-10%, but by the Q2 call pricing was still being negotiated: EBITDA will be lower than the core business and PBT roughly similar, because there is no capex. Inside the core business, the shift to waste-fired boilers (green capacity from 15 to 105 TPH in FY27) is the main earnings lever, with next year's EBITDA per ton guided at ₹1,100-1,200 versus ₹818 in Q2 and ₹916 in H1. This comes alongside a plan to roughly double capacity from 345 to about 705 TPH and guided volume growth of 25% in FY27 and over 35% in FY28. Smaller new threads are pipeline nitrogen (part of 'others' at 4.17% of H1 sales, with capacity roughly tripling by end-2026), first sites outside Gujarat (Tarapur, Haldia, a ₹500 crore Haryana MoU) and new customer industries such as textiles and food processing. Still unproven: offtake at the Una park, Una pricing, the commissioning and fuel supply of the waste plants, and the steep 35% H2 volume ramp. Existing plants run at only about 42% utilisation.",
+  "nothing_new_because": null
+ }
+}

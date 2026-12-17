@@ -1,0 +1,841 @@
+{
+ "symbol": "GESHIP",
+ "stamp": "a51a1d57df2be8cf2a53ac82022bf1b5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:16:10",
+ "usage": {
+  "input": 173981,
+  "output": 8014,
+  "seconds": 67
+ },
+ "cost_usd": 0.856204,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6794.0,
+   "sales_prev_ttm_cr": 4903.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1824.0,
+   "sales_growth_latest_quarter": 0.4685990338164252,
+   "opm_pct": 63.0,
+   "industry": "Shipping",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 357
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106861849",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736149",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630903",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519398",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444400",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-09",
+    "title": "Investor presentation",
+    "doc_id": "106853432",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724283",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"G E Shipping delivers its 2005 built Medium Range Product Tanker Jag Pooja \".",
+    "doc_id": "106450918",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"G E Shipping contracts to sell its 2011 built Kamsarmax Dry Bulk Carrier Jag Aarati \".",
+    "doc_id": "106471154",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"We wish to inform you that the Company has contracted to buy a secondhand Very Large Gas Carrier of about 84,048 cbm on December 19, 2025. The 2015 South Korean built vessel is expected to join the Company s fleet in Q4 FY26.\".",
+    "doc_id": "106472619",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473920",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Further to our letter dated September 15, 2025, we wish to inform you that the Company has delivered its 2005 built Suezmax Crude Tanker Jag Lok to the buyers. The vessel was contracted for sale in September 2025.\".",
+    "doc_id": "106474913",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Press Release — a press release dated December 26, 2025, titled \"We wish to inform you that the Company has contracted to sell its 2002 built Very Large Gas Carrier, Jag Vishnu of about 77,922 cbm on December 26, 2025 to an unaffiliated third party. The vessel will be delivered to the new buyer in Q4 FY26.\".",
+    "doc_id": "106478650",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Press Release — a press release dated December 31, 2025, titled \"G E Shipping contracts to buy a secondhand Medium Range Tanker \".",
+    "doc_id": "106484095",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"GE Shipping takes delivery of 2015 built Very Large Gas Carrier Jag Vijay \".",
+    "doc_id": "106499304",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"GE Shipping delivers its 2011 built Kamsarmax Dry Bulk Carrier Jag Aarati \".",
+    "doc_id": "106505992",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"GE Shipping takes delivery of 2019 built Ultramax Dry Bulk Carrier Jag Riddhi \".",
+    "doc_id": "106509323",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — The Great Eastern Shipping Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511965",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — designation of Lead Independent Director",
+    "doc_id": "106511984",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Designation of Mr. Ranjit Pandit as Lead Independent Director of the Company'.",
+    "doc_id": "106511986",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106512022",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106540902",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"GE Shipping takes delivery of 2013 built Medium Range Tanker Jag Pranesh \".",
+    "doc_id": "106543476",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"G E Shipping contracts to buy a Kamsarmax Dry Bulk Carrier\".",
+    "doc_id": "106549514",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 16, 2026.",
+    "doc_id": "106558280",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Resignation — Resignation of Mr Ankit Dahanukar as Head (Internal Audit) of the company w.e.f. March 17, 2026.",
+    "doc_id": "106560378",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"GE Shipping delivers its 2002 built Very Large Gas Carrier Jag Vishnu \".",
+    "doc_id": "106573639",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573640",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Press Release\".",
+    "doc_id": "106577158",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"We wish to inform you that the Company has contracted to sell its 2007 built Medium Range Tanker, Jag Prakash of about 47,848 dwt on April 06, 2026, to an unaffiliated third party. The vessel will be delivered to the new buyer in Q1 FY27.\".",
+    "doc_id": "106580072",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"GE Shipping contracts to sell its 2003 built Medium Range Tanker Jag Pankhi \".",
+    "doc_id": "106582006",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation — Resignation of Mr Berjis Desai as Non- Executive Director of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599541",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106599562",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"GE Shipping takes delivery of 2014 built Kamsarmax Dry Bulk Carrier Jag Abhishek \".",
+    "doc_id": "106605118",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606335",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"GE Shipping delivers its 2007 built Medium Range Tanker Jag Prakash \".",
+    "doc_id": "106620074",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — The Great Eastern Shipping Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623290",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Further to our letter dated April 07, 2026, we wish to inform you that the Company has delivered its 2003 built Medium Range Tanker Jag Pankhi to the buyers. The vessel was contracted for sale in Q1 FY27.\".",
+    "doc_id": "106623395",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106623502",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation — Resignation of Mr Ankit Dahanukar as Head (internal Audit) of the company from close of business hours on May 15, 2026.",
+    "doc_id": "106624503",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Annual Secretarial Compliance Report for the year ended March 31, 2026.",
+    "doc_id": "106639031",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"GE Shipping contracts to buy a secondhand Long Range 2 Tanker\".",
+    "doc_id": "106664463",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"GE Shipping takes delivery of 2014 built Medium Range Tanker Jag Prabhu \".",
+    "doc_id": "106665463",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"GE Shipping contracts to sell its 2009 built Long Range 2 Tanker Jag Lokesh \".",
+    "doc_id": "106688615",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Business Responsibility and Sustainability Report of the Company for the year ended March 31, 2026.",
+    "doc_id": "106691597",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — closure of Register of members and Share Transfer books from July 29, 2026 to August 04, 2026 (both days inclusive) for the AGM",
+    "doc_id": "106691605",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — letter to be sent to members for accessing weblink for Annual report and AGM notice",
+    "doc_id": "106691656",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"GE Shipping takes delivery of 2015 built Long Range 2 Tanker Jag Laxman \".",
+    "doc_id": "106692551",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"GE Shipping delivers its 2009 built LR2 Tanker Jag Lokesh \".",
+    "doc_id": "106704645",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Letter sent to the shareholders holding shares in physical form for furnishing the KYC details to the Registrar and Transfer Agent of the Company (RTA) i.e. KFin Technologies Limited.'.",
+    "doc_id": "106720556",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — The Great Eastern Shipping Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722175",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106722259",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — Chairman s Speech at the 78th Annual General Meeting of the Company",
+    "doc_id": "106726295",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"GE Shipping contracts to buy a Kamsarmax Dry Bulk Carrier\".",
+    "doc_id": "106731389",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106740836",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106759186",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106762745",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Buyback — Board Resolution pertaining to Buyback",
+    "doc_id": "106762753",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — that the Company has, on September 01, 2026, sent an intimation through electronic mode regarding the open market buyback offer to all its shareholders as on the date of making the Public Announcement",
+    "doc_id": "106766031",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Buyback — Commencement of Buyback on September 04, 2026",
+    "doc_id": "106767918",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"We wish to inform you that the Company has contracted to buy a secondhand Kamsarmax Dry Bulk carrier of about 81,609 dwt on September 08, 2026. The 2019 built vessel is expected to join the Company s fleet in Q3 FY27.\".",
+    "doc_id": "106774962",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Ratings of the Company.",
+    "doc_id": "106784095",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"GE Shipping contracts to buy a new-building Suezmax Tanker\".",
+    "doc_id": "106798580",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure of events / information under Regulations 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106799835",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Change in Management — changes in Senior Management Personnel of the Company",
+    "doc_id": "106806480",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — ESG ratings",
+    "doc_id": "106818714",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"GE Shipping contracts to buy a secondhand Very Large Gas Carrier\".",
+    "doc_id": "106827095",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"GE Shipping takes delivery of 2015 built Kamsarmax Dry Bulk Carrier Jag Amit \".",
+    "doc_id": "106844439",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — The Great Eastern Shipping Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850746",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850959",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Further to our letter dated October 23, 2026, we wish to inform you that the Company took delivery of 2015 built secondhand Very Large Gas Carrier Jag Vikrant of about 82,000 cbm. The Company had contracted to buy the vessel in Q3 FY27.\".",
+    "doc_id": "106851245",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Intimation regarding the change in the address of the Corporate Office of the Registrar and Transfer Agent (RTA)'.",
+    "doc_id": "106868735",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"GE Shipping takes delivery of 2019 built Kamsarmax Dry Bulk Carrier Jag Apurva \".",
+    "doc_id": "106874039",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Closure of Buy Back — Closure of Buy Back with effect from December 11, 2026",
+    "doc_id": "106885035",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106886145",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates regarding Buyback",
+    "doc_id": "106886316",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Great Eastern Shipping owns and runs ships that carry crude oil, refined products, LPG and dry bulk cargo for oil companies, refiners and commodity traders. Most of its ships trade on the spot market rather than on fixed charters. After deliveries up to 30 November 2026 it owns 43 ships of 3.46 mn dwt: 5 crude tankers, 16 product tankers, 5 LPG carriers and 17 dry bulk carriers. Through its subsidiary Greatship (India) Ltd it also runs an offshore oilfield services business with 4 jack-up rigs and 19 offshore support vessels, mostly working in India. The documents do not give segment shares directly. In Q2 FY27 the standalone (shipping) company reported revenue of ₹1,702 crore against consolidated revenue of ₹2,234 crore, both including other income.",
+  "new": [
+   {
+    "name": "First newbuilding order: a Suezmax crude tanker",
+    "kind": "capacity",
+    "what": "On 28 September 2026 the company contracted a new-building Suezmax tanker of about 157,000 dwt from a Far East yard, for delivery in the second half of FY2028-29. Its usual practice is to buy second-hand ships in weak markets, so this order is a departure. Management calls it 'a little bit of insurance' in case it cannot deploy more than $1 billion into cheap second-hand ships, and part of building a core of modern ships. The company's press release states the purpose as fleet expansion.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Contract signed 28 September 2026; delivery scheduled H2 FY2028-29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It will come close to it, not strictly so possibly (in answer to whether it meets the company's IRR hurdle)",
+     "market": null
+    },
+    "numbers_note": "The contract price is not disclosed. In November 2025 management said a Suezmax 'costs about $80 million to build', but that is not the price of this order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is one ship added to a 43-ship owned fleet, and it will not earn anything until FY29. The documents give no revenue or price for it.",
+    "earnings_effect": "Management says it may not strictly meet the IRR hurdle but gives 'a vessel with a reasonable break-even' and optionality to lock in charters. It does not affect earnings until delivery.",
+    "evidence": [
+     {
+      "doc": "F056",
+      "quote": "The Great Eastern Shipping Company Limited (GE Shipping) has entered into a contract for acquisition of a new-building Suezmax Tanker of about 157,000 dwt on 28th September 2026, to be constructed in the Far East by one of the world’s leading shipbuilders."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are just doing this as a little bit of insurance in case we are not able to buy those cheap ships."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will come close to it, not strictly so possibly, but it will form that base where you have much more optionality, where you can lock in charters and things like that because it is such a modern ship."
+     }
+    ],
+    "watch": "The ship is ordered near a cycle peak for delivery in FY29, when the crude tanker order book (28% of fleet) will mostly be delivering."
+   },
+   {
+    "name": "Net fleet additions (Kamsarmaxes and a VLGC)",
+    "kind": "capacity",
+    "what": "Besides one-for-one switch deals, the company added ships without selling others. It took delivery of the Kamsarmax Jag Amit (2015-built), the VLGC Jag Vikrant (2015-built, with a fixed charter to about September 2029) and the Kamsarmax Jag Apurva (2019-built). This took the owned fleet from 40 ships and 3.24 mn dwt to 43 ships and 3.46 mn dwt. Management describes these additions as too small to change the P&L meaningfully.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Contracts from August to October 2026; deliveries in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Purchase prices are not disclosed. The deadweight figures come from the press releases. The ~7% capacity increase is our own arithmetic.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Owned deadweight rose from 3.24 mn dwt (F047) to 3.46 mn dwt (F066), about 7%. This is a rough guide to added capacity, not to revenue.",
+    "earnings_effect": "Management says there is no significant P&L change. The VLGC's earnings are fixed under its existing charter.",
+    "evidence": [
+     {
+      "doc": "F066",
+      "quote": "After this transaction, the company’s current owned fleet stands at 43 vessels, comprising 26 Tankers (5 Crude Tankers, 16 Product Tankers, 5 LPG Carriers) and 17 Dry Bulk Carriers (2 Capesize, 12 Kamsarmax, 1 Ultramax, 2 Supramax) aggregating 3.46 mn dwt."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have purchased a couple of ships extra, but it is not enough to change anything significant in the P&L."
+     }
+    ],
+    "watch": "The ships were bought at elevated asset prices, so values could fall if freight rates normalise."
+   },
+   {
+    "name": "Spot-linked (profit-share) charter in LPG",
+    "kind": "product",
+    "what": "The LPG fleet has always been on fixed-rate time charters. One VLGC has now gone onto a charter with a base rate plus a share of spot-market upside, which management describes as a small step towards running more LPG on spot.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started around May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would like to run more on spot",
+     "market": null
+    },
+    "numbers_note": "In August 2026 management said that, at spot rates then, this ship earned maybe 25-30% more than its previous fixed charter rate. No rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It covers one LPG ship out of five. No revenue is stated.",
+    "earnings_effect": "There is upside when LPG spot rates are high. The base rate is about the same as the old charter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yes, we would like to run more on spot. We have made a small step in that direction with a floating -- with a floating rate -- part floating rate charter on one of our vessels."
+     },
+     {
+      "doc": "T2",
+      "quote": "So one of those was a ship that has gone on charter. I mentioned this when I was in the presentation, which has a base rate plus profit and upside sharing based on the spot market."
+     }
+    ],
+    "watch": "The upside depends on LPG spot rates that management ties to the Hormuz disruption."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-11",
+    "what": "Two 3-year drilling contracts in India for two jack-up rigs, running to FY30. One was renewed at a day rate about $25,000-30,000 lower than before. The turnarounds involve 60-90 days of downtime each.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have got two contracts in India, 3-year contracts for two of our rigs."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "The VLGC Jag Vikrant was acquired with a fixed-rate charter to an international oil company for almost 3 years, to around September 2029.",
+    "customer": "International oil company (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "The Jag Vikrant comes with a charter attached, so she's on a fixed rate contract for almost 3 years. This goes up to around September 2029."
+   },
+   {
+    "date": null,
+    "what": "Two Suezmaxes (one owned, one in-chartered) fixed on 1-year time charters to about August-September 2027. This is unusual for a fleet normally run on spot.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the last quarter, we have tied up two of our Suezmaxes on 1-year charters each."
+   },
+   {
+    "date": null,
+    "what": "A VLGC time charter repriced about 25-30% higher than its previous charter rate.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "The second is a time charter, which is coming off now and where we've already got the repricing done, which is at about 25% to 30% higher than the previous charter rate."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The Iran war and the disrupted Strait of Hormuz have forced ship-to-ship shuttle operations and longer voyages. This cut fleet efficiency and drove tanker and LPG spot rates to record levels.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This shuttle process, because you have to load twice, you have to discharge twice, the ship is loading inside, coming outside, then offloading to another ship, and that adds eight to nine days on average to the voyage time, which is an 18%, 20% reduction in efficiency."
+   },
+   {
+    "condition": "Crude tanker spot rates fell sharply in late October and November 2026 as Hormuz traffic resumed, although they remain far above a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Suezmaxes, the rates that we are talking about, $350,000$400,000 at the peak month ago, are currently at about $130,000-$150,000 a day."
+   },
+   {
+    "condition": "Order books have built up heavily: crude tankers 28%, product tankers 22% and LPG almost 40% of the fleet. Management notes these deliveries come mostly in 2028-2030.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As I said, crude tankers, 28%, product tankers, 22%, and dry bulk also starting to pick up."
+   },
+   {
+    "condition": "Ship prices have risen steeply, with Suezmaxes up 50-55% in the quarter. This lifts NAV but keeps the company from expanding capacity at its target prices.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It will come when ship prices come down to our levels. The tanker prices are not at our levels, so we are not investing currently."
+   },
+   {
+    "condition": "Importers and oil producers are shifting from 'just in time' to 'just in case', building inventories and buying their own ships to secure supply chains.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But this is sort of the direction in which we are heading, where everybody is looking more to protect their supply chains rather than just finding the most cost-efficient way of doing things."
+   }
+  ],
+  "summary": "Little at Great Eastern Shipping is new as a business: it remains a spot-oriented tanker, LPG and dry bulk owner with an offshore rig and vessel arm. The big change is in industry conditions. The Iran war and Hormuz disruption lifted its crude tanker earnings to $73,322 a day in Q2 FY27 from $29,974 a year earlier. That took four-quarter sales to ₹6,794 crore from ₹4,903 crore and Q2 consolidated net profit to ₹1,269 crore. The genuinely new steps are small next to these sales. They are a first newbuilding (one Suezmax, due H2 FY29), about 7% more owned deadweight from net purchases, and a first spot-linked LPG charter. Management itself says the extra ships will not change the P&L significantly. The main risk is that the earnings boost is tied to a geopolitical disruption that is already easing: Suezmax spot rates fell from $350,000-400,000 to $130,000-150,000 a day within a month. Large order books are also due to deliver from 2028. Other points cut against earnings: one rig was repriced about $25,000-30,000 a day lower, and the rig turnarounds will weigh on offshore profit for the next couple of quarters. Separately, the company ran an open-market buyback of up to ₹900 crore at a maximum of ₹1,530 a share, which closed on 11 December 2026.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1022 @@
+{
+ "symbol": "DELHIVERY",
+ "stamp": "b22617638573fd3254b561ecdb0b6964",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:12",
+ "usage": {
+  "input": 173334,
+  "output": 13937,
+  "seconds": 111
+ },
+ "cost_usd": 0.9720759999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11652.0,
+   "sales_prev_ttm_cr": 9423.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3066.0,
+   "sales_growth_latest_quarter": 0.1981242672919108,
+   "opm_pct": 7.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 277
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846757",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743359",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635673",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522039",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106438252",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836645",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733173",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Press Release — a press release dated December 07, 2025, titled \"Press Release: Delhivery Completes Successful Testing of its Autonomous Logistics Drone in Deoria; Paves Way for High-Speed Rural Connectivity in India\".",
+    "doc_id": "106462711",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Product launch — launch of Delhivery International for Indian MSMEs",
+    "doc_id": "106463988",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"Delhivery launches On-demand Intracity offering in Mumbai and Hyderabad via the Delhivery Direct App\".",
+    "doc_id": "106468413",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — order passed under GST",
+    "doc_id": "106484550",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) taken or orders passed — orders passed by Income Tax",
+    "doc_id": "106489070",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106498276",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498936",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Incorporation — Incorporation of Wholly Owned Subsidiary Company",
+    "doc_id": "106499195",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"TransportOne by Delhivery Launches Autonomous TMS to Automate Logistics Via AI Agents\".",
+    "doc_id": "106502589",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Delhivery Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106514606",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026 regarding \"Unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106514616",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Letter to Shareholders on unaudited financial results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106514625",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Resignation — Resignation of Mr. Deepak Kapoor as Chairman and Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106514671",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Resignation — Resignation of Mr. Saugata Gupta as Independent Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106514672",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Delhivery Announces Board Transition\".",
+    "doc_id": "106514682",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a press release dated February 16, 2026, titled \"Delhivery Accelerates Last-Mile Electrification with Strategic EV Deployment Across India\".",
+    "doc_id": "106536817",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Delhivery Builds AI-Powered Location Intelligence for Bharat with NVIDIA\".",
+    "doc_id": "106539935",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Investors Facility Visit on April 08, 2026'.",
+    "doc_id": "106555779",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Action(s) initiated or orders passed — Ecom Express Limited, subsidiary of Delhivery Limited has received an order under the Central Goods and Services Tax Act, 2017 / the Uttar Pradesh Goods and Services Tax Act, 2017",
+    "doc_id": "106559340",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"Delhivery International Launches Economy Air Shipping to UK, Canada, and Australia\".",
+    "doc_id": "106560365",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Appointment — Appointment of Ms. Neelam Dhawan as Non-Executive Independent Director of the company w.e.f. March 20, 2026.",
+    "doc_id": "106561777",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Delhivery Announces Appointment of Ms. Neelam Dhawan as Independent Director and Board Chairperson\".",
+    "doc_id": "106561846",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Amalgamation/Merger — Delhivery Limited has informed about the NCLT order approving the Scheme of Amalgamation",
+    "doc_id": "106562959",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — Shareholders Facility Visit on May 25, 2026",
+    "doc_id": "106597132",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Delhivery Limited has submitted to the Exchange, the Audited Standalone and Consolidated financial results for the quarter and year ended March 31, 2026",
+    "doc_id": "106626369",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Audited Standalone and Consolidated Financial Results for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106626377",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Letter to Shareholders on financial results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106626390",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation — Resignation of Mr Romesh Sobti as Non- Executive Independent Director of the company with effect from end of day on June 30, 2026.",
+    "doc_id": "106626458",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Appointment — Appointment of Mr. Kabir Ahmed Shakir (DIN: 03584898) as an Additional Director under the category of Non-Executive Independent Director of the Company with effect from May 16, 2026,",
+    "doc_id": "106626465",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Delhivery Announces Board Changes; Kabir Ahmed Shakir Appointed as Independent Director\".",
+    "doc_id": "106626486",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106626543",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106626573",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106626588",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — Changes in Key Managerial Personnel",
+    "doc_id": "106626632",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Delhivery Elevates Six Leaders to C-Suite, Strengthening Executive Leadership for the Next Phase of Growth\".",
+    "doc_id": "106626700",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — 'Board Comments on fine levied by the National Stock Exchange of India Limited (NSE)'.",
+    "doc_id": "106626729",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Acquisition — the incorporation of a Wholly Owned Subsidiary of the Company in the name of Delhivery Fintech Distribution Private Limited on June 2, 2026.",
+    "doc_id": "106652531",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Press Release - Delhivery Launches Delhivery Maps - India's first AI-native Mapping Suite built on Commercial Logistics Telemetry'.",
+    "doc_id": "106667827",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Press Release - Delhivery and Bajaj Auto Partner to Electrify Last-Mile Fleet, Boosting Rider Earnings and Safety'.",
+    "doc_id": "106670808",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106685002",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106693199",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Approval of application for grant of Certificate of Registration as a Type II-NBFC-ND by the Reserve Bank of India to Delhivery Financial Services Private Limited, Wholly Subsidiary Company",
+    "doc_id": "106697196",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106705653",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106723811",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106732085",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Delhivery Limited has submitted to the Exchange, the unaudited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106733126",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, on \"Unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106733148",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Letter to Shareholders on financial results for the quarter ended June 30, 2026",
+    "doc_id": "106733197",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Appointment — reappointment of Mr. Sahil Barua as Managing Director & CEO of the Company w.e.f. October 13, 2026.",
+    "doc_id": "106733265",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Appointment — reappointment of Mr. Kapil Bharati as Whole-time Director (Executive Director and Chief Technology Officer) of the Company w.e.f. October 13, 2026.",
+    "doc_id": "106733266",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Acquisition — investment in wholly owned subsidiary of the Company",
+    "doc_id": "106733273",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Appointment — Appointment of Ms. Vani Venkatesh as Deputy CEO of the Company w.e.f. August 08, 2026.",
+    "doc_id": "106733321",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation — Resignation of Mr. Ajith Pai as Chief Operating Officer (KMP) of the Company effective end of business hours on September 15, 2026.",
+    "doc_id": "106733336",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Delhivery Elevates Vani Venkatesh\".",
+    "doc_id": "106733359",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106733466",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Letter to Shareholders providing web-link and exact path to the Notice of 15th Annual General Meeting and Annual Report for the Financial Year 2025-26",
+    "doc_id": "106759561",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Press Release - Delhivery Wins Golden Peacock Award for Excellence in Corporate Governance 2026'.",
+    "doc_id": "106814253",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Action(s) taken or orders passed — Ecom Express Limited, wholly owned subsidiary of Delhivery Limited has received an order under the Uttar Pradesh Goods and Services Tax Act, 2017",
+    "doc_id": "106834835",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Delhivery Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106836625",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106836637",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Letter to Shareholders on financial results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106836660",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Acquisition — Investment in Wholly Owned Subsidiary",
+    "doc_id": "106836676",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the filing of notice of arbitration.",
+    "doc_id": "106873143",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Agreements — Execution of Business Transfer Agreement with wholly owned subsidiary",
+    "doc_id": "106886458",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Delhivery is a logistics company. It mainly moves e-commerce and other parcels (Express Parcel) and part-truckload freight (PTL) across about 18,800 Indian pin codes, for marketplaces, direct-to-consumer brands, small businesses and enterprises. It also runs supply chain services (warehousing and fulfilment), full truckload and cross-border shipping, plus a set of new initiatives. In Q2FY27, revenue from services was ₹3,066 crore. Express Parcel was ₹1,961 crore (about 64%), PTL ₹672 crore (about 22%), Supply Chain Services ₹191 crore (about 6%), Others (full truckload and cross-border) ₹193 crore (about 6%) and New Initiatives (Local, Rapid, Financial services) ₹49 crore (about 1.6%).",
+  "new": [
+   {
+    "name": "Delhivery Local (in-city on-demand vehicle hire)",
+    "kind": "business_line",
+    "what": "This is an app-based service that rents small commercial vehicles (LCVs) on demand for point-to-point moves within a city, much like Porter. It runs in eight cities and has passed a ₹200 crore annual revenue run rate, ahead of the original plan. Management now says contribution-margin breakeven could come as early as Q4FY27. It takes the largest share of the company's spending on new initiatives.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched in Ahmedabad, Bangalore and NCR around FY26; Mumbai and Hyderabad were added in December 2025, and it was in eight cities by October 2026.",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "annualised run rate as of the Q2FY27 call (October 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rs. 240-250 Cr ARR by exit of FY27; 'potentially a Rs.270-280 Cr run rate'",
+     "market": "'a very large, you know, sort of single, if not low double digit billion-dollar market'"
+    },
+    "numbers_note": "The ₹200 crore is an annualised run rate, not reported revenue. The whole New Initiatives segment (Local, Rapid and Financial services) reported ₹49 crore of revenue in Q2FY27. The run rate was about ₹150 crore in July 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹270-280 crore run-rate hope is about 2.4% of trailing sales of ₹11,652 crore. Continued growth from new cities could lift it within the 2-5% band, but no multi-year target is given.",
+    "earnings_effect": "It is in an investment phase. New Initiatives lost ₹35 crore at adjusted EBITDA in Q2FY27, and FY27 losses on new initiatives are guided at ₹130-160 crore, now trending to the lower end. Contribution-margin breakeven is possible in Q4FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our aim was to really get to maybe Rs. 240-250 Cr ARR by exit of this financial year. As things stand, we've already crossed Rs. 200 Cr and are growing faster than we originally expected."
+     },
+     {
+      "doc": "T1",
+      "quote": "But as things stand, it's looking more like CM breakeven could happen as early as Q4 of this financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "But suffice to say, it's a very large, you know, sort of single, if not low double digit billion-dollar market."
+     }
+    ],
+    "watch": "Breakeven differs by city, with Delhi and Bangalore expected later, and the business faces established rivals such as Porter. The December 2026 transfer of the last-mile business to subsidiary Delhivery InCity Services (F064) is a restructuring whose effect is not explained."
+   },
+   {
+    "name": "Delhivery International economy (Saver) cross-border shipping",
+    "kind": "product",
+    "what": "This is Delhivery's own low-cost air export product for Indian MSMEs. It became possible once the exclusive FedEx arrangement was renegotiated. It launched in December 2025 and extended to the UK, Canada and Australia in March 2026. Revenue run rate is about ₹140-150 crore, it grew 55% quarter on quarter, and it has already broken even at service EBITDA.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched December 2025 (F002); extended to the UK, Canada and Australia in March 2026 (F020).",
+    "numbers": {
+     "revenue_cr": 140,
+     "revenue_period": "annualised run rate as of the Q2FY27 call",
+     "share_of_sales_pct": null,
+     "growth_pct": 55,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "economy plus express shipping 'could end up being a low four digit crores ... a Rs. 900-1,000 Cr kind of opportunity' over three or four years",
+     "market": "'Addressable market for economy, international shipping is pretty large.'"
+    },
+    "numbers_note": "Growth is quarter on quarter (Q1FY27 to Q2FY27). The CEO also put Delhivery International at 'close to Rs. 150 Cr' later in the same call. The ₹900-1,000 crore target includes the existing express (FedEx/Aramex) cross-border business.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹900-1,000 crore is about 8% of today's ₹11,652 crore. On a sales base that grows, it would likely land around 5-8% in three to four years. Part of it is the existing express cross-border business.",
+    "earnings_effect": "Described as profitable from day one, needing no capital, and at service-EBITDA breakeven; management calls the opportunity 'a profitable one'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's actually grown 55% QoQ between Q1FY27 and Q2FY27 and has also broken even at a service EBITDA level."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our estimation is that over the next three or four year period, the economy plus express shipping revenues for Delhivery could end up being a low four digit crores."
+     },
+     {
+      "doc": "F020",
+      "quote": "Delhivery International Launches Economy Air Shipping to UK, Canada, and Australia"
+     }
+    ],
+    "watch": "It depends on air freight rates, partner carriers and volatile trade conditions, and the ₹900-1,000 crore figure mixes the new economy product with the older express business."
+   },
+   {
+    "name": "Delhivery Direct consumer/SME intercity shipping app",
+    "kind": "product",
+    "what": "Delhivery Direct is an app that lets consumers and very small businesses book intercity parcels directly on the Delhivery network. It runs at close to ₹100 crore of revenue after about 15 months of focused effort.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Focused investment began a little over a year before the Q2FY27 call.",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "approximate run rate as of the Q2FY27 call",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "This revenue is reported inside the Express vertical, not separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹100 crore against ₹11,652 crore of sales is under 1%. No target is given.",
+    "earnings_effect": "Management describes the intercity service as margin accretive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Delhivery Direct for consumers today, for example, is probably running at close to nearly Rs. 100 Cr, in maybe about 15 months of focused effort on the business."
+     },
+     {
+      "doc": "T3",
+      "quote": "The intercity service, of course, is really no different from our parcel service, except it's targeted at very small businesses and consumers and is margin accretive."
+     }
+    ],
+    "watch": "It is small, and no separate disclosure exists to track its growth."
+   },
+   {
+    "name": "Same-day/next-day delivery with integrated fulfilment (Rapid folded in)",
+    "kind": "product",
+    "what": "The company formalised same-day and next-day delivery programmes linked to its fulfilment centres in about the top 15 cities. It closed the separate dark-store 'Rapid' format and folded two-hour delivery into the larger fulfilment centres. Management sizes the combined business at ₹300-500 crore if split out. E-commerce fulfilment starts within supply chain services are up 50%+ year on year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Structured SDD/NDD programmes began in the months before August 2026; Rapid dark stores were piloted in FY26 and folded back in by October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said the business is 'easily north of a couple of hundred crores' and could look like a ₹300-500 crore business if split out. These are informal sizes, not reported figures.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹300-500 crore is about 2.6-4.3% of ₹11,652 crore of trailing sales.",
+    "earnings_effect": "Not stated separately. It runs on the existing network, and management says expanding its reach is a variable cost that needs no new fixed infrastructure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But, let me just say, were we to split it out, this business would probably look like a Rs. 300, 400, 500 Cr business, all things put together."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's been folded back into this and the service continues to persist exactly as it did."
+     },
+     {
+      "doc": "T2",
+      "quote": "We launched our SDD and our NDD programmes in a more structured fashion."
+     }
+    ],
+    "watch": "The figures are undisclosed and informal, and the dark-store pivot shows the format is still being worked out."
+   },
+   {
+    "name": "Non-e-commerce enterprise and SME express shipping",
+    "kind": "customer_class",
+    "what": "Delhivery is pushing express parcels to India's non-e-commerce enterprises, a segment where it says it has been a marginal player. The space is served mainly by small unorganised couriers. Management estimates it could add 60-70 million packages a year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed in the Q2FY27 call (October 2026); no start date is given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'60-70 million packages a year, which adds 6-7% growth to our existing volumes'",
+     "market": "'India has 128,000 enterprises who have revenues which are north of Rs. 5 Cr.'"
+    },
+    "numbers_note": "The target is in volume, not rupees.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Adding 6-7% to express volumes, with express at about 64% of sales, implies roughly 4% of company sales at similar yields. This is an inference from stated volumes only.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Delhivery has been historically a relatively marginal player in that space."
+     },
+     {
+      "doc": "T1",
+      "quote": "That itself over a period of time is going to add up to 60-70 million packages a year, which adds 6-7% growth to our existing volumes in any case."
+     }
+    ],
+    "watch": "The 100-packs-a-month-per-customer assumption is untested, and no revenue figures are given."
+   },
+   {
+    "name": "Delhivery Financial Services (NBFC) and fintech distribution",
+    "kind": "business_line",
+    "what": "This is a wholly owned NBFC that received RBI registration in August 2026, plus a fintech distribution subsidiary into which the board approved up to ₹36 crore of investment. The plan is to arrange, through partners, vehicle loans and insurance for the fleet owners who supply the network, and to add FASTag and fuel services. Delhivery does not intend to lend heavily from its own balance sheet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The subsidiary was incorporated in January 2026; RBI CoR was issued on 3 August 2026; the fintech distribution subsidiary was incorporated in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 36,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹36 crore is the board-approved ceiling for investment in Delhivery Fintech Distribution Private Limited (F062), not capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says monetisation is very early and gives no revenue figures or targets.",
+    "earnings_effect": "Its losses sit within the New Initiatives segment (₹35 crore adjusted EBITDA loss in Q2FY27, shared with Local and Rapid). The intended benefit is a more stable and cheaper supply of vehicles.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "the Reserve Bank of India (RBI) has issued the Certificate of Registration (CoR) as a Type IINBFC-ND to Delhivery Financial Services Private Limited"
+     },
+     {
+      "doc": "T1",
+      "quote": "Monetization has begun, but at this stage, it's at a very, very, very early stage."
+     }
+    ],
+    "watch": "Lending to small fleet owners carries credit risk, and the partner-led, asset-light model is not yet proven."
+   },
+   {
+    "name": "Ecom Express acquisition and express industry consolidation",
+    "kind": "acquisition",
+    "what": "Delhivery bought rival Ecom Express, completing the deal on 18 July 2025 for about ₹1,369 crore. It absorbed the customers and shut most of Ecom's network. Express volumes grew 55% year on year in Q1FY27 and 32% in Q2FY27. Integration costs came in at about ₹164 crore against a ₹300 crore budget.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Completed 18 July 2025; integration costs ran to Q1FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 32.1,
+     "order_book_cr": null,
+     "order_value_cr": 1369,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is total Express shipment growth in Q2FY27, which includes organic growth. Integration costs were ₹90, ₹35, ₹22 and ₹17 crore across four quarters. Revenue retained from Ecom is not separately stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management stopped separating organic and acquired volume. It estimated Ecom at about 90 million orders a quarter with retention 'north of 45-50%', but gave no revenue figure.",
+    "earnings_effect": "It shifted the express mix to smaller parcels, which lowers yield. Management says pricing pressure is lower with fewer competitors, and express service EBITDA is held at about 17% for FY27.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "As you know, acquisition was completed on July 18, 2025."
+     },
+     {
+      "doc": "T4",
+      "quote": "So net net looks like it'll end up at that sort of 150, 160 kind of range, which is significantly lower than we'd originally forecast."
+     }
+    ],
+    "watch": "Acquired marketplace volume could drift back to customers' in-house logistics."
+   },
+   {
+    "name": "Automation, robotics and AI (AGVs, Delhivery Maps, TransportOne)",
+    "kind": "technology",
+    "what": "Delhivery is building its own autonomous guided vehicles for its mega gateways and piloting robotics in mid-mile operations. It is also deploying AI for claims, billing and sales bids. It launched Delhivery Maps, which already saves about US$1 million a year against Google APIs and is meant to be sold externally, and TransportOne, an autonomous transport management system.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Delhivery Labs started about a year before May 2026; TransportOne launched January 2026; Delhivery Maps launched June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "paybacks to 'easily match' those of tractor trailers and sorters; capex to fall to about 4% of revenue",
+     "market": null
+    },
+    "numbers_note": "The US$1 million a year saving is about ₹8.5 crore at the assumed rate of 85 per US$; the documents give no rupee figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is mainly a cost lever. No external revenue is stated for Maps or TransportOne.",
+    "earnings_effect": "It raised technology overheads in FY27, but management expects cost and service gains and says it will not lift capex intensity.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And we've gone from prototype to now being ready to scale up our AGV pilots."
+     },
+     {
+      "doc": "T1",
+      "quote": "The other one, has been Delhivery Maps , which over the last two quarters, the sophistication it has reached is already saving us a million dollars a year, compared to using Google APIs."
+     }
+    ],
+    "watch": "The payback is asserted, not shown, and technology costs have kept corporate overheads near 9% of revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-31",
+    "what": "Supply chain services mandates: a pan-India redesign for a large engineering company and a supply chain redesign for a luxury home and lifestyle brand",
+    "customer": "One of India's largest engineering companies; a flagship luxury home and lifestyle brand (names not disclosed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We are starting off with one of India's largest engineering companies and a flagship luxury home and lifestyle brand in SCS."
+   },
+   {
+    "date": "2026-08-08",
+    "what": "Two large new supply chain services contracts ramping up in Q1FY27, which held back margins during start-up",
+    "customer": "An industrials player and a consumer durables player (names not disclosed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And that is the overhang that you see on Q1, where we've been scaling up both with an industrials player and a consumer durables player."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-07-18",
+    "kind": "acquisition",
+    "with": "Ecom Express Limited",
+    "what": "Acquisition of a competing express parcel network",
+    "opens": "Market share and scale in express parcels, with fewer competitors",
+    "value_cr": 1369,
+    "doc": "T5",
+    "quote": "We paid a final purchase consideration of about Rs. 1369 crores."
+   },
+   {
+    "date": "2025-11-05",
+    "kind": "partnership",
+    "with": "FedEx",
+    "what": "Renegotiation of the exclusive cross-border arrangement to a non-exclusive one",
+    "opens": "Freedom to launch Delhivery's own economy international product",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We were not able to launch this while we had an exclusive partnership with FedEx, but now we can."
+   },
+   {
+    "date": "2026-01-31",
+    "kind": "partnership",
+    "with": "Air India and overseas delivery partners",
+    "what": "A stitched carrier network for economy international shipping",
+    "opens": "Cross-border economy shipping without capital investment",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So for example, we fly Air India."
+   },
+   {
+    "date": "2026-02-19",
+    "kind": "technology_tie_up",
+    "with": "NVIDIA",
+    "what": "AI-powered location intelligence",
+    "opens": "Mapping and addressing capability behind Delhivery Maps",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "Delhivery Builds AI-Powered Location Intelligence for Bharat with NVIDIA"
+   },
+   {
+    "date": "2026-06-23",
+    "kind": "partnership",
+    "with": "Bajaj Auto",
+    "what": "Electrification of the last-mile delivery fleet",
+    "opens": "Electric two-wheelers for riders",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Delhivery and Bajaj Auto Partner to Electrify Last-Mile Fleet, Boosting Rider Earnings and Safety"
+   },
+   {
+    "date": "2026-08-08",
+    "kind": "partnership",
+    "with": "Lending partners (unnamed)",
+    "what": "Partner-funded vehicle loans and insurance for fleet owners through the NBFC",
+    "opens": "Financial services without heavy balance-sheet lending",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have a number of high quality lending partners who we intend to work with and with whom discussions are already underway"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Express parcel consolidation after the Ecom Express exit, which has reduced irrational pricing",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "And the third is in any case, as the number of players in the market has come down, the need to respond to anyone's irrational pricing has also reduced quite significantly."
+   },
+   {
+    "condition": "Share shift from marketplaces' in-house logistics toward third-party carriers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We've seen both improvements overall in our share relative to other 3PLs, but also an improvement in share from customers who have in-house logistics."
+   },
+   {
+    "condition": "Fuel and input-cost inflation from geopolitical tension, passed through with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "There was also the overhang of geopolitical uncertainty leading to inflation and input costs and fuel and changes to the statutory labour codes."
+   },
+   {
+    "condition": "New labour codes, minimum wage revisions and gig-worker rules raising labour costs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The second issue is regulation for the workforce has changed quite a lot."
+   },
+   {
+    "condition": "Falling cost of automation making robotics viable against tighter labour",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The other advantage, of course, is the price of automation is coming down."
+   }
+  ],
+  "summary": "Delhivery's core is still express parcels and part-truckload freight, which together make up about 86% of sales. Its largest recent change was buying rival Ecom Express in July 2025, which consolidated the industry and lifted express volumes 32-55% year on year. Several new businesses are growing quickly from a small base. Delhivery Local (in-city vehicle hire) has a run rate above ₹200 crore and may break even on contribution margin in Q4FY27. Delhivery International's economy product is at about ₹140-150 crore, already breakeven, with a stated ₹900-1,000 crore opportunity over three to four years. The Delhivery Direct consumer app is near ₹100 crore, and same-day/next-day delivery with fulfilment could be ₹300-500 crore if split out. Together these are roughly ₹450 crore of run rate today, or about 4% of ₹11,652 crore of trailing sales; on management's own figures they could reach perhaps 10-15% of sales in three years, with International the largest piece. A licensed NBFC for fleet financing and a push into non-e-commerce enterprise express are earlier-stage. New initiatives are still loss-making (₹35 crore adjusted EBITDA loss in Q2FY27, with ₹130-160 crore guided for FY27), while International is already profitable. The unproven parts are Local's city-by-city economics, the financial services model, and how much of the targets rest on informal management sizing rather than reported figures.",
+  "nothing_new_because": null
+ }
+}

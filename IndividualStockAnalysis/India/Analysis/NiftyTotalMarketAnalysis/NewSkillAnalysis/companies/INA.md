@@ -200,7 +200,7 @@ From the documents:
 - *call of 19 Nov 2026* — “Maybe new orders and new supplies are affected by this, and maybe the machine suppliers are not taking new orders, but our everything is already done.”
 - *call of 19 Nov 2026* — “India energy demand is increasing year-on-year, sir.”
 
-**Across the industry** (Power Generation): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Power Generation): of the 19 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,0 +1,817 @@
+{
+ "symbol": "EIEL",
+ "stamp": "e9cad4b6915126ee8f8dbd4855bc34d3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:32",
+ "usage": {
+  "input": 126008,
+  "output": 13727,
+  "seconds": 109
+ },
+ "cost_usd": 0.778572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1400.0,
+   "sales_prev_ttm_cr": 1108.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 364.0,
+   "sales_growth_latest_quarter": 0.6035242290748899,
+   "opm_pct": 21.0,
+   "industry": "Water Supply & Management",
+   "broad_industry": "Other Utilities",
+   "market_value_rank": 964
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856453",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746627",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654747",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533512",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848736",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737878",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 25, 2025.",
+    "doc_id": "106454262",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Key Performance Indicators (KPI) '.",
+    "doc_id": "106454710",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 12, 2025.",
+    "doc_id": "106467191",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472618",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473658",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106478234",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Mr Mukul Jain as Non- Executive Independent Director of the company w.e.f. October 04, 2025.",
+    "doc_id": "106486402",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486411",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Enviro Infra Engineers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526118",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526142",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release\".",
+    "doc_id": "106526666",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526761",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — in-principle approval for ESOP",
+    "doc_id": "106543834",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106555452",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Enviro Infra Engineers Limited (EIEL) Receives Order under AMRUT 2.0 for EPC of Aurangabad Sewerage Network and STP Scheme\".",
+    "doc_id": "106555491",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573195",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573929",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Press Release\".",
+    "doc_id": "106577859",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106587519",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Press Release\".",
+    "doc_id": "106591024",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106596926",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106603169",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press release\".",
+    "doc_id": "106603758",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106603803",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106607034",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106610910",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106644117",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Enviro Infra Engineers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645291",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Enviro Infra delivers stable Q4 & FY26 Performance\".",
+    "doc_id": "106646183",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106665541",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106685889",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106685907",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Press Release\".",
+    "doc_id": "106687226",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Enviro Infra Engineers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737449",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press release\".",
+    "doc_id": "106737894",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106749631",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 21, 2026.",
+    "doc_id": "106752554",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates - Letter to Shareholders who have not registered their email-ids",
+    "doc_id": "106754482",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106774741",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Press Release\".",
+    "doc_id": "106776708",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106817424",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release\".",
+    "doc_id": "106818695",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Resignation of Statutory Auditor of Material Subsidiary",
+    "doc_id": "106847698",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Enviro Infra Engineers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847917",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106848210",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release\".",
+    "doc_id": "106848698",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106878699",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106881593",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106882693",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Enviro Infra Engineers designs, builds, operates and maintains sewage treatment plants, sewerage networks, common effluent treatment plants and water supply schemes. Its customers are mostly central and state government bodies, under schemes such as Namami Gange, AMRUT and Swachh Bharat Mission. Projects are done on EPC, hybrid annuity (HAM) and O&M terms. Since FY26 it has also built a renewable energy business covering solar, battery energy storage (BESS) and wind EPC, plus solar and BESS power projects it owns (IPP). In H1 FY27 the split of ₹723 crore consolidated revenue was: water EPC/HAM 66%, O&M 3%, annuity 2% and renewables 29% (about ₹204 crore).",
+  "new": [
+   {
+    "name": "Battery energy storage (BESS) EPC for NTPC",
+    "kind": "business_line",
+    "what": "In March 2026 the company won four NTPC EPC contracts for battery storage systems at thermal power stations in Uttar Pradesh, Assam, Karnataka and Telangana. Together they total 930 MWh and about ₹1,070 crore. This was its entry into BESS. Work started on balance-of-system items first, and lithium-ion cell purchases were deferred because prices rose. Management says the BESS EPC scale-up from Q3 FY27 is the main driver of its H2 revenue and profit improvement.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LoAs dated 28 and 30 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1100,
+     "order_value_cr": 1070,
+     "capex_cr": null,
+     "target": "a major chunk of these project is expected to be completed by June",
+     "market": "India's battery storage pipeline has crossed 92 GWh; 208 GWh BESS pipeline by 2030 (P1)"
+    },
+    "numbers_note": "The order book is ₹1,100 crore per T1 and ₹1,099.6 crore (10,996 Mn) per P1. P1 lists the NTPC project at ₹963.1 crore (9,631 Mn), while T3 and the press release give about ₹1,070 crore. BESS revenue to date is not disclosed separately.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹1,100 crore BESS order book is about 79% of trailing-twelve-month sales of ₹1,400 crore, and most of it is due by June 2027. It will therefore be a large share of sales in FY27–FY28. Its share three years out depends on new wins, which management says it will pursue only 'if a good project is available'.",
+    "earnings_effect": "Margins are lower than in the water business. Management guides about 10% PAT for BESS EPC, renewables EBITDA of 15–18% against 21% for water, and a blended consolidated margin of 19–20%. Higher lithium-ion cell prices are a stated pressure.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We secured 4 BESS projects from NTPC. These are EPC projects having a combined capacity of 930 megawatt-hour, and the value is approximately INR1,070 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "To our understanding, a major chunk of these project is expected to be completed by June."
+     },
+     {
+      "doc": "T3",
+      "quote": "In the BESS business, which is EPC, we will expect PAT margin somewhere in the range of 10%."
+     }
+    ],
+    "watch": "Revenue is back-loaded on cell procurement, so execution, cell prices and payment timing will decide whether the H2 FY27 ramp arrives, and there is no stated follow-on BESS order yet."
+   },
+   {
+    "name": "Wind EPC via the Suyog Urja acquisition",
+    "kind": "acquisition",
+    "what": "In April 2026 the company's subsidiary EIE Renewables agreed to buy 100% of Suyog Urja, a wind EPC contractor, for ₹311 crore in three tranches. The first tranche was ₹111 crore for 51%. Suyog contributed about ₹80 crore of revenue in Q1 FY27. It has since won wind EPC orders from Tata Power Renewable (about ₹190 crore) and ARIE Energy (₹228 crore), plus a ₹207.5 crore hybrid land and balance-of-plant contract. Its customers are private developers, described as A to AAA rated, which lowers reliance on government clients.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Share purchase agreement dated 28 April 2026",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 22.3,
+     "growth_pct": null,
+     "order_book_cr": 1054,
+     "order_value_cr": 418,
+     "capex_cr": 311,
+     "target": "Our expectation is in the range of INR400 crores to INR450 crores what we will do as revenue from Suyog Urja Limited.",
+     "market": "100 GW wind installed by 2030 target (P1)"
+    },
+    "numbers_note": "The 22.3% share is ₹80 crore of ₹359 crore Q1 FY27 revenue, as stated in T2. The ₹311 crore in capex_cr is the acquisition consideration, not capex. The remaining ₹200 crore is due over the next two years and is linked to KPIs. The ₹418 crore order value is the two wind LOIs, excluding GST.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Guided FY27 Suyog revenue of ₹400–450 crore is 20–22.5% of the ₹2,000 crore FY27 company revenue guidance. The ₹1,054 crore wind order book covers FY27 and early FY28.",
+    "earnings_effect": "Margins are lower than in water: 15–16% EBITDA and 12%+ PAT for wind. Interest on the deferred acquisition payments is being expensed, which reduced consolidated margins in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our expectation is in the range of INR400 crores to INR450 crores what we will do as revenue from Suyog Urja Limited."
+     },
+     {
+      "doc": "T2",
+      "quote": "If I talk about EBITDA margin that these are in the range of 15% to 16%. At PAT level I will say it is 12% plus which we can do."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the renewable energy side, our execution order book comprises approximately INR111 crores in solar, INR1,100 crores in BESS, and INR1,054 crores in wind projects."
+     }
+    ],
+    "watch": "Suyog's statutory auditor resigned in November 2026. The remaining tranches are KPI-linked and debt-funded, and deferred-payment interest is weighing on reported margins."
+   },
+   {
+    "name": "Solar and BESS independent power projects (IPP)",
+    "kind": "business_line",
+    "what": "The renewables subsidiary has acquired solar assets: 29 MW at Nagpur and 40 MW in Odisha. It also took a 49% stake in PRA Bihar BESS, a 150 MWh BESS IPP, with the rest to be bought after commercial operation. These assets earn power income over 15–25 years. IPP revenue is still small, at about ₹9 crore in H1 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Solar assets acquired in FY26; PRA Bihar BESS agreement 21 April 2026",
+    "numbers": {
+     "revenue_cr": 9.1,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": 956,
+     "order_value_cr": 145,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹956 crore is IPP income expected over 15–25 years, not near-term revenue. The ₹145 crore (1,450 Mn) is the value of the Bihar BESS IPP project as listed in P1. The FY27 renewables term loans are not separately quantified in T1.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹956 crore spread over 15–25 years works out to roughly ₹38–64 crore a year. That is about 2–3% of the ₹2,000 crore FY27 revenue guidance.",
+    "earnings_effect": "In the investment phase, profits from the group's own EPC on these assets are reversed on consolidation. The assets also raise depreciation and finance costs. Management says profit shows up only once the assets run and earn IPP income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The income generation from IPP projects, which is over a period of 15-25 years, is INR956 crores, along with INR109 in maintenance contracts of the optional renewable order book."
+     },
+     {
+      "doc": "T1",
+      "quote": "Profitability doesn't come during the execution, it will come when the projects get executed and IPP income starts getting generated."
+     }
+    ],
+    "watch": "This is capital-intensive while borrowings rose from ₹422 crore to ₹704 crore in six months, and returns are unproven until commissioning."
+   },
+   {
+    "name": "ZLD, treated-water reuse and desalination",
+    "kind": "technology",
+    "what": "The company is executing a CETP upgrade with zero liquid discharge (ZLD) for a textile complex at Ichalkaranji/Kolhapur for MIDC. This project is listed at about ₹396 crore. The UF/RO work gives it pre-qualification it intends to use to bid for desalination projects, possibly through joint ventures. Management names reuse of sewage-plant water as a key focus. It says it is not yet in ultra-pure water.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "ZLD order won in FY26 (around August 2025 per T3); desalination still at bidding intent",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 395.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹395.5 crore is the total project value of 'Upgradation of CETP Kolhapur with ZLD' (3,955 Mn) in P1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One ZLD order is in hand. No desalination or reuse order, target or pipeline figure is given.",
+    "earnings_effect": "Not stated, except that higher recurring O&M on ZLD systems could lift the O&M share of revenue.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So with this, we will earn a decent qualification in terms of entering into Desalination projects as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "We would like to focus on the desalination projects as well."
+     }
+    ],
+    "watch": "Desalination has no order and depends on finding JV partners, and the ZLD project was one of those delayed in the design stage in FY26."
+   },
+   {
+    "name": "Overseas water projects",
+    "kind": "geography",
+    "what": "The company has submitted bids for overseas water and wastewater projects. It expects one or two to enter the order book. So far it has worked only within India, across 17 states.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Bids discussed from the Q1 FY27 call (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We look forward to at least one or two projects from overseas which should get accrued in our order book.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No bid values or targets are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Apart from this, there are some overseas projects for which we have submitted our bids."
+     }
+    ],
+    "watch": "Nothing has been won yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-30",
+    "what": "Four BESS EPC projects totalling 930 MWh at NTPC thermal stations (Kudgi, Ramagundam, Tanda, Bongaigaon)",
+    "customer": "NTPC Limited",
+    "value_cr": 1070,
+    "new_segment": true,
+    "doc": "F018",
+    "quote": "₹ 1070 Cr order in BESS Segment"
+   },
+   {
+    "date": "2026-04-10",
+    "what": "Two Swachh Bharat Mission sanitation projects (STPs and sewer networks) in Pune and Nashik regions",
+    "customer": "Swachh Maharashtra Mission Directorate",
+    "value_cr": 824,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "2 sanitation projects in Pune and Nashik, which are worth INR824 crores. It is a Swachh Bharat Mission project."
+   },
+   {
+    "date": "2026-03-11",
+    "what": "Aurangabad (Bihar) sewerage network and 20 MLD STP under AMRUT 2.0, with 5 years O&M",
+    "customer": "Bihar Urban Infrastructure Development Corporation Limited",
+    "value_cr": 411.08,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Value of Order: ₹ 411.08 Crores (including GST)"
+   },
+   {
+    "date": "2026-07-01",
+    "what": "Two HAM sewage treatment plants (45 MLD and 60 MLD) in Varanasi under Namami Gange, with 15 years O&M",
+    "customer": "Uttar Pradesh Jal Nigam (Rural)",
+    "value_cr": 256.92,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "The combined order value stands at ₹256.92 crore."
+   },
+   {
+    "date": null,
+    "what": "60 MLD STP and sewer network at Bhopal under AMRUT 2, with O&M",
+    "customer": "Bhopal Municipal Corporation",
+    "value_cr": 248,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "INR248 crores."
+   },
+   {
+    "date": "2026-10-14",
+    "what": "EPC turnkey works for 100 MW Ajani wind power project, Latur (through Suyog Urja)",
+    "customer": "ARIE Energy LLP",
+    "value_cr": 228,
+    "new_segment": true,
+    "doc": "F042",
+    "quote": "Receives ₹228 Crore LOI from ARIE Energy LLP for Wind EPC Project"
+   },
+   {
+    "date": "2026-05-27",
+    "what": "Land aggregation and balance-of-plant works for a hybrid wind-solar project (through Suyog Urja)",
+    "customer": "CGE 30 Hybrid Energy Private Limited",
+    "value_cr": 207.5,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "we have secured a renewable energy contract worth INR207.5 crores for land aggregation and balance of plant works for a hybrid wind and solar project."
+   },
+   {
+    "date": "2026-09-07",
+    "what": "EPC turnkey works for 180 MW NTPC wind project at Parli, Maharashtra (through Suyog Urja), due by March 2027",
+    "customer": "Tata Power Renewable Energy Limited",
+    "value_cr": 190,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "The project is valued at approximately INR190 crores, excluding GST, and includes wind turbine foundation, balance of plant infrastructure, and associated transmission work."
+   },
+   {
+    "date": "2026-04-29",
+    "what": "EPC of lift irrigation scheme for 11 villages, Patan, with 10 years O&M",
+    "customer": "Sardar Sarovar Narmada Nigam Limited",
+    "value_cr": 113.51,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "₹ 113.51 Crore (excluding GST)"
+   }
+  ],
+  "order_book": {
+   "value_cr": 6778,
+   "as_of": "2026-11-06",
+   "doc": "T1",
+   "quote": "As on date, our diversified order book stands at approximately INR6,778 crores, comprising INR3,439 crores from water and wastewater infrastructure and INR3,340 crores from renewable energy."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-28",
+    "kind": "acquisition",
+    "with": "Suyog Urja Limited",
+    "what": "Acquisition of 100% of a wind EPC company in phases: 51% now, the remaining 49% within 27 months",
+    "opens": "Wind EPC and balance-of-plant work for private renewable developers, with an existing team and order book",
+    "value_cr": 311,
+    "doc": "F023",
+    "quote": "Deal valued at ₹ 311 Cr payable in 3 tranches, with 1 st Tranche at ₹ 111 Crores for 51%"
+   },
+   {
+    "date": "2026-04-21",
+    "kind": "acquisition",
+    "with": "PRA Bihar BESS Private Limited",
+    "what": "49% stake in a 150 MWh BESS IPP project company, with the remaining 51% to be bought within 60 days of commercial operation",
+    "opens": "Ownership of a grid-scale BESS asset earning long-term IPP income",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "EIE Renewables has acquired 49% of the equity share of the Target Company and the remaining 51% equity stake shall be acquired within 60 days"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Solar IPP assets (29 MW Nagpur, MSEDCL; 40 MW Odisha, SECI)",
+    "what": "Acquired operating or under-development solar power assets in the renewables subsidiary",
+    "opens": "Solar IPP electricity sales",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We do have some solar assets with us, which we acquired."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Input costs have risen because of the West Asia war, so the company cut its water EBITDA margin guidance from 22–24% to about 21%. Price-variation clauses only partly offset the increase.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It was on account of the war which is continuing in West Asia and this Middle East, and because of which the input pricing has increased substantially."
+   },
+   {
+    "condition": "AMRUT fund releases are uneven across states, which stretches working capital. Namami Gange payments are smooth.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In some states, the funds are getting released smoothly. In some states, there are some of the issues."
+   },
+   {
+    "condition": "Government spending on water, wastewater and clean energy, under Namami Gange, AMRUT and the Urban Challenge Fund, keeps a large bid pipeline open.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India continues to witness significant investment in water management, wastewater treatment, and clean energy infrastructure."
+   },
+   {
+    "condition": "India's grid-scale battery storage pipeline is growing, supported by government viability gap funding.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "India's battery storage pipeline has crossed 92 GWh,"
+   },
+   {
+    "condition": "Competition in water and wastewater bidding has increased. The company says it will not cut margins, so order wins have slowed: only ₹250 crore of a ₹2,500 crore FY27 water inflow target had been won by November.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "basically, there has been some increase in the competition."
+   }
+  ],
+  "summary": "What is new at Enviro Infra is a renewable energy business. It barely existed before FY26 and made up 29% of revenue, about ₹204 crore, in H1 FY27. It has three parts: NTPC battery storage EPC (₹1,100 crore order book, mostly due by June 2027), wind EPC through the ₹311 crore Suyog Urja acquisition (₹1,054 crore order book, guided at ₹400–450 crore revenue in FY27), and small owned solar and BESS power assets (₹956 crore of income over 15–25 years). Together, renewables make up ₹3,340 crore of the ₹6,778 crore order book. That is enough for renewables to plausibly reach a quarter to a third of sales against a ₹2,000 crore FY27 revenue guidance, which was reiterated in November. The trade-off is lower margins: renewables are guided at 15–18% EBITDA against 21% for water. Consolidated EBITDA margin fell from 28.6% to 20.6% year on year in Q2 FY27, and Q2 PAT fell 20% even as revenue rose 60%. Management has steadily lowered its FY27 PAT guidance, from ₹270–280 crore in May to ₹260–270 crore in August and ₹240–250 crore in November, and it now needs about ₹1,277 crore of revenue in H2. Borrowings rose to ₹704 crore and operating cash flow is not expected to turn positive before Q4. Unproven so far are the H2 BESS and wind ramp, wind margins after the Suyog auditor's resignation, and new water order wins. Overseas and desalination are still only bids and intent.",
+  "nothing_new_because": null
+ }
+}

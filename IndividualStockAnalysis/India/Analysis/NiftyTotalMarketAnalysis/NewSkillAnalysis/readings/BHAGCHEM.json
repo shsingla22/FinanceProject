@@ -1,0 +1,483 @@
+{
+ "symbol": "BHAGCHEM",
+ "stamp": "5bf983efac9cc8c63925e995d3f093cb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:26",
+ "usage": {
+  "input": 97855,
+  "output": 9055,
+  "seconds": 71
+ },
+ "cost_usd": 0.57252,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 637.01,
+   "sales_prev_ttm_cr": 489.23,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 169.92,
+   "sales_growth_latest_quarter": 0.21284796573875808,
+   "opm_pct": 13.37,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 995
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Bhagiradha Chemicals & Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434979",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Investors Presentation on the Financial Highlights for the quarter and half year ended September 30, 2025'.",
+    "doc_id": "106437822",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — ' Report On Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106459115",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Report On Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106488724",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Report on Re-Lodgement of Transfer Requests of Physical shares'.",
+    "doc_id": "106519455",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Bhagiradha Chemicals & Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528159",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 10, 2026.",
+    "doc_id": "106528167",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106528196",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Retirement of Chief Financial Officer of the company'.",
+    "doc_id": "106528260",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Investors Presentation on the Financial Highlights for the quarter ended December 31, 2025'.",
+    "doc_id": "106531776",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Retirement And Appointment Of CFO In Wholly Owned Subsidiary'.",
+    "doc_id": "106543314",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Disclosure under Regulation 31(4) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106580409",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Bhagiradha Chemicals & Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629613",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'The Board at its meeting held today i.e. May 19, 2026, recommended final dividend of Rs.0.15 per equity share of face value of Re.1/- each (i.e.15%) for the financial year ended March 31, 2026'.",
+    "doc_id": "106629775",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Investors Presentation on the Financial Highlights for the Quarter and Financial Year ended March 31, 2026'.",
+    "doc_id": "106636134",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Extending of Corporate Guarantee on behalf of Wholly Owned Subsidiary '.",
+    "doc_id": "106654154",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106690479",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Copy of letter sent to those shareholders who have not registered their e-mail addresses with the Company/Registrar & Share Transfer Agent/Depositories, providing a web-link including the exact path, where complete details of the Annual Report for the FY 2025-26, are available, pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106690577",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Bhagiradha Chemicals & Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721808",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 03, 2026.",
+    "doc_id": "106721812",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Investors Presentation on the Financial Highlights for the quarter ended June 30, 2026'.",
+    "doc_id": "106729371",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Bhagiradha Chemicals & Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841727",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026.",
+    "doc_id": "106841731",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Investors Presentation on the Financial Highlights for the quarter ended September 30, 2026.'.",
+    "doc_id": "106844426",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Corporate guarantee'.",
+    "doc_id": "106873282",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bhagiradha Chemicals & Industries makes technical-grade agrochemical active ingredients (insecticides, herbicides and fungicides) and their intermediates. It sells them to Indian agrochemical companies and to multinational customers in regulated export markets such as the USA, Brazil, Australia and the EU, and it had 149 active customers in FY26. Until FY25 it ran a single 3,250 MT-per-annum plant at Ongole, Andhra Pradesh. Its wholly owned subsidiary Bheema Fine Chemicals then began production at Kadechur, Karnataka. FY26 consolidated revenue from operations was ₹535.94 crore, of which Bheema contributed ₹81.34 crore. The top five products made up 81% of revenue, and the company says it holds a 27% domestic market share in Fipronil; the documents give no legible share of sales by segment.",
+  "new": [
+   {
+    "name": "Bheema Fine Chemicals – Kadechur plant, Phase I",
+    "kind": "capacity",
+    "what": "This is a second manufacturing complex at Kadechur, Karnataka, built by a wholly owned subsidiary at a Phase I cost of about ₹450 crore. Commercial production began on 27 March 2024, and the plant was running at about 35% utilisation at the end of FY26. It takes the company from one plant to two. The full programme is planned at 9,002 MT per annum, against 3,250 MT at Ongole. In FY26 the plant earned ₹81.34 crore of revenue and ₹7.86 crore of EBITDA, but it still made a net loss of ₹6.04 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercial production commenced on 27 March 2024",
+    "numbers": {
+     "revenue_cr": 81.34,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 15.2,
+     "growth_pct": 362,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "The company targets to achieve approximately 3.5 times growth in consolidated revenue over the next four to five years.",
+     "market": null
+    },
+    "numbers_note": "The 15.2% share is ₹81.34 crore divided by FY26 consolidated revenue of ₹535.94 crore. The 362% growth is Bheema's total income, ₹8,133.48 lakh against ₹1,759.21 lakh in FY25; it is not revenue from operations. The 9,002 MT capacity applies on completion of the overall programme of over ₹850 crore, which includes Phase II.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Bheema was already about 15% of FY26 consolidated revenue while running at about 35% utilisation. Its planned capacity of 9,002 MT is nearly three times Ongole's 3,250 MT, and management expects utilisation to rise steadily through FY27 and FY28.",
+    "earnings_effect": "It is still in the investment phase: positive EBITDA of ₹7.86 crore but a net loss of ₹6.04 crore after depreciation and finance costs. Consolidated depreciation rose from ₹13.86 crore to ₹20.93 crore and interest from ₹7.11 crore to ₹17.46 crore. Management expects operating leverage as utilisation rises, and the unit qualifies for the concessional corporate tax regime.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As of the close of FY2025–26, the facility was operating at approximately 35% capacity utilisation, consistent with the planned stabilisation and commissioning phase for a project of this scale."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year, the subsidiary recorded revenue from operations of I81.34 crore, reflecting the initial contribution from its newly commissioned manufacturing facility."
+     },
+     {
+      "doc": "R1",
+      "quote": "Upon completion of the overall expansion programme, involving investments of over D850 crore, Bheema Fine Chemicals will have an installed manufacturing capacity of 9,002 MT per annum."
+     }
+    ],
+    "watch": "The ramp-up from 35% utilisation depends on customer approvals and on commercialising new products, and the subsidiary is still loss-making while the parent guarantees its bank debt."
+   },
+   {
+    "name": "Kadechur Phase II expansion",
+    "kind": "capacity",
+    "what": "This is a second phase at the Kadechur site, with an estimated investment of about ₹400 crore and completion targeted in Q2 FY2027–28. Management says it will substantially increase manufacturing capacity and support a significantly larger revenue base. The company has initiated plans for it. Since June 2026 the company has also extended further corporate guarantees of ₹30 crore and ₹20 crore for the subsidiary's credit lines.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Plans initiated in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "with completion targeted during Q2 FY2027–28",
+     "market": null
+    },
+    "numbers_note": "No separate capacity or revenue figure is given for Phase II alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the ₹400 crore investment and the completion date. They give no revenue or capacity figure specific to Phase II.",
+    "earnings_effect": "Not stated. It adds a further investment phase with more borrowing and depreciation before any revenue arrives.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Executing Phase II of the expansion project, involving an estimated investment of approximately D400 crore, with completion targeted during Q2 FY2027–28."
+     }
+    ],
+    "watch": "This is a second large capital outlay begun before Phase I has reached full utilisation or profit."
+   },
+   {
+    "name": "New agrochemical molecules (3 in FY26, 6–10 more planned at Bheema)",
+    "kind": "product",
+    "what": "Three new molecules were commercialised in FY26, taking the portfolio to 35 products, and Trifloxystrobin was introduced in 2025. The company plans 6 to 10 additional agrochemical actives at Bheema over the next three years. The broader portfolio has already cut the top-five-product share of revenue from 95% in FY23 to 81% in FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Trifloxystrobin in 2025; three molecules in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "introduces an additional 6 to 10 agrochemical actives over next 3 years",
+     "market": null
+    },
+    "numbers_note": "No revenue is given for the new molecules.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a count of molecules but no revenue for them. The only sizing hint is that products outside the top five rose from 5% to 19% of revenue between FY23 and FY26.",
+    "earnings_effect": "Management says commercialising new molecules at Bheema will improve value addition and enhance operating margins; no figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Three new molecules were commercialised during the year, expanding our portfolio to 35 products."
+     },
+     {
+      "doc": "R1",
+      "quote": "The contribution of the top five products to revenue moderated to 81% in FY2025–26, compared with 85% in FY2024–25 and 95% in FY2022–23, reflecting a broader and more balanced revenue mix."
+     },
+     {
+      "doc": "R1",
+      "quote": "As Bheema Fine Chemicals progressively ramps up production and introduces an additional 6 to 10 agrochemical actives over next 3 years, the Company will be well positioned to significantly expand its addressable market"
+     }
+    ],
+    "watch": "No product-level revenue is disclosed, so the pace and margin of the new molecules cannot be checked."
+   },
+   {
+    "name": "Contract manufacturing / CDMO with innovator companies",
+    "kind": "business_line",
+    "what": "The company is building contract manufacturing and CDMO work through collaborative R&D with innovator companies in Japan, the US, Israel and Europe. Management names it as one of the four drivers of its 3.5x revenue target. It has done some contract manufacturing for a US multinational since 2005, so this is an expansion of an existing activity rather than a start from nothing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Contract manufacturing since 2005; collaborative R&D engagements ongoing in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or customer name is given for this business.",
+    "earnings_effect": "Management calls it an 'emerging high-value revenue stream' but gives no margin figures.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Expanding the Contract Manufacturing and CDMO business, supported by collaborative research and development programmes with leading innovator companies in Japan, Europe and the United States, thereby creating a differentiated, technology-led growth engine."
+     },
+     {
+      "doc": "R1",
+      "quote": "collaborative R&D engagements with innovators in Japan, the United States, and Israel continued to progress steadily during the year."
+     }
+    ],
+    "watch": "No signed contract or revenue has been disclosed, so this remains an intention rather than a proven revenue stream."
+   },
+   {
+    "name": "Deeper backward integration (Azoxystrobin to N-9)",
+    "kind": "technology",
+    "what": "The company says it has integrated Azoxystrobin back to the N-7 stage, which it describes as the deepest of any Indian maker, and it is working to reach N-9. It says deep integration in Fipronil supports a 27% domestic market share. The aim is to rely less on imported, largely Chinese, intermediates and to widen gross margins.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "N-7 reached around 2020; N-9 work ongoing",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ongoing efforts to extend this capability further to the N-9 stage",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and margin lever for existing products, not a separate revenue line.",
+    "earnings_effect": "Management says it will optimise manufacturing costs and expand gross margins; no figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A clear demonstration of this strategy is our backward integration of Azoxystrobin to the N-7 stage—the deepest level of integration achieved by any Indian manufacturer—and our ongoing efforts to extend this capability further to the N-9 stage."
+     },
+     {
+      "doc": "R1",
+      "quote": "In Fipronil, deep integration has supported a 27% domestic market share"
+     }
+    ],
+    "watch": "The N-9 stage is not yet achieved, and its benefit to margins is not quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed innovator companies in Japan, the United States and Israel",
+    "what": "Collaborative R&D engagements tied to contract manufacturing and CDMO work",
+    "opens": "Contract manufacturing and CDMO business with global innovators",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "collaborative R&D engagements with innovators in Japan, the United States, and Israel continued to progress steadily during the year."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Supply from China is creating excess global inventory and pressure on prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Excess inventory across international markets, subdued export demand, pricing pressure arising from increased supplies from China, and uneven monsoon patterns affected industry sentiment and profitability."
+   },
+   {
+    "condition": "Earlier rises in input costs have not been fully passed on in selling prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "On the raw material front, the sharp increase in input costs witnessed in previous periods has not yet been fully offset through corresponding price increases in finished products."
+   },
+   {
+    "condition": "The West Asia / Iran conflict is affecting freight, energy costs and supply chains",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While the overall outlook remains encouraging, developments in West Asia and their potential impact on global supply chains, freight costs, energy prices, and demand conditions remain key monitorable factors for the industry and the Company."
+   },
+   {
+    "condition": "China's export policy is shifting in a way that leaves room for Indian technical manufacturers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Shifts in China's export policy are creating additional room for Indian technical manufacturers"
+   },
+   {
+    "condition": "Global channel inventories are normalising, which may help exports recover",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Globally, inventory levels are gradually normalizing, creating opportunities for export recovery and improved market sentiment."
+   }
+  ],
+  "summary": "The main new thing at Bhagiradha is its second plant, Bheema Fine Chemicals at Kadechur. Phase I cost about ₹450 crore and has run commercially since March 2024. In FY26 it delivered ₹81.34 crore of revenue, about 15% of consolidated sales, at only about 35% utilisation, and it still made a ₹6.04 crore net loss. The full programme of over ₹850 crore, including a ₹400 crore Phase II due in Q2 FY28, takes Bheema to 9,002 MT, nearly three times the original Ongole plant. On that basis Bheema could exceed a quarter of sales, and management targets about 3.5 times consolidated revenue in four to five years. The other drivers are 6 to 10 new molecules planned at Bheema, deeper backward integration and a still-unquantified CDMO push with innovator companies; none of these has disclosed revenue. Reported figures show momentum: trailing four-quarter sales of ₹637 crore against ₹489 crore a year earlier (+30%), and a latest-quarter operating margin of 13%, up from an FY26 EBITDA margin of about 11%. However, the quarterly filings provided here do not split this growth by plant. The expansion has also lifted interest and depreciation sharply, so standalone FY26 profit fell. What remains unproven is how fast utilisation rises, whether Bheema turns profitable, and whether margins hold against Chinese price pressure and the cost effects of the West Asia conflict.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,1201 @@
+{
+ "symbol": "HFCL",
+ "stamp": "cb26512b95dd2ed1732d78e6251ca5e0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:20",
+ "usage": {
+  "input": 170488,
+  "output": 16108,
+  "seconds": 127
+ },
+ "cost_usd": 1.0041120000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7492.0,
+   "sales_prev_ttm_cr": 3727.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2542.0,
+   "sales_growth_latest_quarter": 1.4372003835091083,
+   "opm_pct": 25.0,
+   "industry": "Telecom - Infrastructure",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 267
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 6 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106829169",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715856",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615236",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529000",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-09",
+    "title": "Investor presentation",
+    "doc_id": "106882838",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106821861",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106462445",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Sustainability Report for the financial year 2024-25'.",
+    "doc_id": "106466209",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Update on Sale of 2,17,594 equity shares i.e. entire stake, held in Nivetti Systems Private Limited'.",
+    "doc_id": "106468648",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Outcome of the Meeting of Fund Raising Committee of Directors held today i.e. December 22, 2025'.",
+    "doc_id": "106473541",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Outcome of Fund Raising Committee Meeting of Directors held on today i.e. December 22, 2025'.",
+    "doc_id": "106474243",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Outcome of FRC Committee of Directors dated 24.12.2025'.",
+    "doc_id": "106475915",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Allotment of Securities",
+    "doc_id": "106476181",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Certificate under Regulation 74(5) of the SEBI (Depository and Participants) Regulations, 2018, for the Quarter ended 31st December, 2025 '.",
+    "doc_id": "106489379",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106496048",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106502497",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Reconstitution of various Committees of the Board of Directors'.",
+    "doc_id": "106502511",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Resignation — Resignation of Mr Manish Gangey as Executive President- Product Management of the company w.e.f. January 23, 2026.",
+    "doc_id": "106506319",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — HFCL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517421",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release on Un-audited Financial Results of HFCL Limited for the 3rd Quarter and Nine Months ended December 31, 2025, of the Financial Year 2025-26, both on Standalone and Consolidated basis\".",
+    "doc_id": "106517826",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Intimation of ESG Score by S&P Global (Received on February 10, 2026 at 6:01 p.m.)",
+    "doc_id": "106530082",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Bagging/Receiving of orders/contracts — securing Export Order worth approx. USD 4.67 million (equivalent to approx. INR 42.34 crore) for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106536189",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Bagging/Receiving of orders/contracts — securing of Purchase Orders worth INR 60.95 crore approx. for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106537120",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Issuance of Corporate Guarantee(s) on behalf of HTL Limited, a subsidiary of the Company ( HTL ).",
+    "doc_id": "106538298",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"HFCL Joins Consortium Led by IIT Delhi on Development of Hollow-Core Fiber Technology\".",
+    "doc_id": "106542448",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542680",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Typographical error in earlier intimation dated January 23, 2026'.",
+    "doc_id": "106544852",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Bagging/Receiving of orders/contracts — HFCL entering into a long term supply agreement with a customer for supply of Optical Fiber Cables (OFC), worth USD 1.10 billion approx. (approximately USD One Billion One Hundred Million) equivalent to Rs. 10,159 crores approx. (approximately INR Ten Thousand One Hundred Fifty Nine Crore)",
+    "doc_id": "106556451",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Update on Sale of 2,17,594 equity shares i.e. entire stake, held in Nivetti Systems Private Limited",
+    "doc_id": "106558580",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106568076",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026 - Establishment of Preform Manufacturing Facility",
+    "doc_id": "106568105",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Outcome of the Meeting of the Board of Directors of the Company - Strategic Expansion and Consolidation of Defence, Aeronautics and Aerostructure Business",
+    "doc_id": "106568218",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Capacity addition — Capacity addition - Establishment of Preform Manufacturing Facility The Board of Directors at its meeting held today, has, inter-alia, approved the setting up of a Preform Manufacturing Facility through the Company s wholly owned subsidiary, HFCL Technologies Private Limited ( HTPL ). This initiatives forms part of HFCL s strategy to achieve higher level of backward integration within its Optical ",
+    "doc_id": "106568235",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — General Updates - Issuance of Corporate Guarantee on behalf of HTL Limited, a subsidiary of the Company ( HTL )",
+    "doc_id": "106573272",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Intimation of ESG rating by ESG Risk Assessments and Insights Limited",
+    "doc_id": "106577139",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — : Intimation of ESG rating by NSE Sustainability Ratings & Analytics Ltd",
+    "doc_id": "106579464",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Certificate under Regulation 74(5) of the SEBI (Depository and Participants) Regulations, 2018, for the Quarter ended 31st March, 2026 '.",
+    "doc_id": "106582642",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Bagging/Receiving of orders/contracts — HTL Limited, a material subsidiary of the Company secures Orders of Rs.1366 crore for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106582878",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — HFCL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605393",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"We hereby also submit a copy of the Press Release on the Audited Financial Results of the Company for the 4th Quarter and Financial Year ended March 31, 2026, both on Standalone and Consolidated basis.\".",
+    "doc_id": "106605444",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Constitution of a Committee of the Board/Executives, to be known as the Strategic Restructuring Committee ( Restructuring Committee ).'.",
+    "doc_id": "106605456",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Clarifications relating to Notice of Extra-Ordinary General Meeting",
+    "doc_id": "106606976",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of Purchase orders of Rs.84.23 crore approx. for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106608050",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Bagging/Receiving of orders/contracts — securing Export Orders worth USD 19.32 million approx. (equivalent to INR 183.95 crore approx.) for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106617170",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026 - Establishment of Defence Manufacturing Facility",
+    "doc_id": "106621959",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106621964",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Bagging/Receiving of orders/contracts — HFCL securing Export Order of USD 11.07 million approx. (equivalent to INR 106.19 crore approx.) for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106626787",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates - Issuance of Corporate Guarantee on behalf of HTL Limited, a subsidiary of the Company ( HTL ) to the extent of Rs.265 Crores in substitution of earlier Corporate Guarantee of Rs.295 Crores",
+    "doc_id": "106630057",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106643050",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 03, 2026.",
+    "doc_id": "106654139",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Agreements — the Shareholders Agreement",
+    "doc_id": "106654142",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Agreements — the Business Transfer Agreement",
+    "doc_id": "106654146",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Sale of up to 80% of the paid-up share capital of Raddef Private Limited to HFCL Advance Systems Private Limited",
+    "doc_id": "106654151",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Sale of HFCL Limited s Thermal Weapon Sights ( TWS ) business to HFCL Advance Systems Private Limited",
+    "doc_id": "106654153",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — the following acquisitions:1. Investment in HFCL Advance Systems Private Limited ( HASPL ), presently a non-material wholly owned subsidiary of HFCL, by way of subscription to equity shares of HASPL, for consideration of &#8377;89.25 Crore (Indian Rupees Eighty-Nine Crore and Twenty Five Lakh only), in two tranches, pursuant to a share subscription agreement, executed by and amongst HFCL, Mr. Anan",
+    "doc_id": "106654164",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of Contract of INR 2666.09 Crores approx. from Rail Vikas Nigam Limited (RVNL)",
+    "doc_id": "106665878",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106682363",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"HFCL Introduces the OptiQ AI Brand for its End-to-End Optical Connectivity Portfolio\".",
+    "doc_id": "106690570",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — securing Export Order of USD 51.98 million approx. (equivalent to INR 495.80 crore approx.) for supply of Optical Fiber Cable based Data Centre Connectivity Solutions",
+    "doc_id": "106692930",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — 'Certificate under Regulation 74(5) of the SEBI (Depository and Participants) Regulations, 2018, for the Quarter ended 30th June, 2026'.",
+    "doc_id": "106694644",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Intimation of Order of the Regional Director for shifting of Registered Office of the Company",
+    "doc_id": "106697570",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Intimation to Shareholders on Tax Deduction on Dividend'.",
+    "doc_id": "106700912",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — HFCL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706319",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106706321",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release on Un-audited Financial Results of HFCL Limited for the 1st Quarter ended June 30, 2026, of the Financial Year 2026-27, both on Standalone and Consolidated basis.\".",
+    "doc_id": "106706377",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Intimation to Shareholders regarding Transfer of Equity Shares to the Investor Education and Protection Fund (IEPF) Authority.",
+    "doc_id": "106716015",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Bagging/Receiving of orders/contracts — bagging an export order of USD 46.13 million approx. (equivalent to INR 441.53 crore approx.) for supply of Optical Fiber Cables (OFC)",
+    "doc_id": "106716521",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Update on change in the Registered Office and consequent alteration of Memorandum of Association of HFCL Limited (the Company )",
+    "doc_id": "106720400",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106721280",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106724507",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106750150",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Bagging/Receiving of orders/contracts — HFCL Limited has informed the Exchange Intimation for entering into a long term supply agreement with a customer for supply of Optical Fiber Cables (OFC), worth USD 244 million approx. equivalent to Rs.2329 Crore approx. (approximately INR Two Thousand Three Hundred Twenty Nine Crore)",
+    "doc_id": "106763497",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report (BRSR) for the financial year 2025-26'.",
+    "doc_id": "106771410",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Dispatch of Letter to Shareholders providing Web-Link to Annual Report",
+    "doc_id": "106771902",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106780109",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Press Release on approval of Additional Investment of Approximately &#8377;820 crore for expansion of Optical Fiber, Optical Fiber Cable and Preform manufacturing capacities \".",
+    "doc_id": "106780116",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates on Intimation to Shareholders holding Shares in Physical Mode for furnishing PAN and KYC Details",
+    "doc_id": "106781013",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation of ESG rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
+    "doc_id": "106784485",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Intimation of ESG rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106789994",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Update on Sale of 2,17,594 equity shares i.e. entire stake, held in Nivetti Systems Private Limited",
+    "doc_id": "106805608",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Certificate under Regulation 74(5) of the SEBI (Depository and Participants) Regulations, 2018, for the Quarter ended 30th September, 2026'.",
+    "doc_id": "106816416",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — Intimation of ESG rating by ESG Risk Assessments and Insights Limited",
+    "doc_id": "106820958",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — HFCL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821721",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Press Release on Un-audited Financial Results of the Company for the 2nd Quarter and Half Year ended September 30, 2026, of the Financial Year 2026-27, both on Standalone and Consolidated basis\".",
+    "doc_id": "106821724",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Acquisition — Incorporation of HFCL Connectivity Systems Limited, as a Wholly-Owned Subsidiary Company of HFCL Limited ( HFCL / Company )",
+    "doc_id": "106825479",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Bagging/Receiving of orders/contracts — \"HFCL secures Export Orders worth INR 834.36 crore approx. (equivalent to USD 88.94 million approx.) for supply of Optical Fiber Cables (OFC)\"",
+    "doc_id": "106856005",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Intimation of ESG rating by SES ESG Research Private Limited",
+    "doc_id": "106859339",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Demerger — Demerger",
+    "doc_id": "106882793",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"HFCL Board Approves Demerger of EPC and System Integration Business into HFCL Connectivity Systems Limited, Creating Two Focused, Independently Managed Listed Entities\".",
+    "doc_id": "106882804",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 09, 2026 on Scheme of Arrangement between HFCL Limited and HFCL Connectivity Systems Limited, a wholly owned subsidiary of the Company and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013",
+    "doc_id": "106882847",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106887092",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received from MNV Alliances Private Limited, a promoter group entity, in respect of its acquisition of 15,00,000 equity shares of the Company'.",
+    "doc_id": "106887854",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HFCL makes optical fibre, optical fibre cables and passive data-centre connectivity products, telecom equipment (routers, unlicensed-band radios, Wi-Fi) and defence equipment, and it also builds and maintains telecom networks under EPC contracts. In H1 FY27 consolidated revenue was ₹4,457 crore. Products made up about 91% and the EPC business ₹416 crore, about 9%. Exports were about 63% and private customers about 92%. The company says most of its fibre cable now goes to hyperscale data centres, with data centres at 65–75% of telecom revenue and telcos at 25–35%. On 9 December 2026 the board approved demerging the EPC business into a separately listed company, HFCL Connectivity Systems Limited, which it expects to complete by Q4 FY28.",
+  "new": [
+   {
+    "name": "High-fibre-count cables for hyperscale / AI data centres (exports)",
+    "kind": "customer_class",
+    "what": "HFCL has moved from selling standard cable to Indian telcos to selling high-fibre-count IBR cables (3,456 to about 7,000 fibres, with 14,000 in development) mainly to US hyperscalers. It signed its first multi-year supply agreements with these customers: about US$1.10 billion over five years and US$244 million over three years. This shift drove exports from 41% of FY26 revenue to about 63% of H1 FY27 revenue, and it is the main reason revenue grew 144% year on year in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ramped through FY26; the first long-term hyperscaler agreement was signed in March 2026 and deliveries began around the end of Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 63,
+     "growth_pct": 493,
+     "order_book_cr": 18500,
+     "order_value_cr": 10159,
+     "capex_cr": null,
+     "target": "Revenue growth of at least 80% in FY27; revenue >₹10,000 Cr and EBITDA margin 25–27% by FY28 (P1)",
+     "market": "AI/data-centre demand adding an estimated 100 to 150 million fibre km globally over telecom needs (T3)"
+    },
+    "numbers_note": "The 63% is the export share of H1 FY27 revenue and the 493% is the year-on-year export growth stated on the Q2 FY27 call. Neither is a figure for data-centre cable alone. The ₹18,500 crore is the OFC and data-centre-interconnect order book cited from the presentation on the T1 call. The ₹10,159 crore is the US$1.10 billion five-year agreement.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Data centres are 65–75% of telecom revenue, and telecom products are most of the roughly 91% product share. The ₹18,500 crore OFC/DCI order book is about 2.5 times trailing sales of ₹7,492 crore. This business is therefore already well over a quarter of sales.",
+    "earnings_effect": "Higher margin than the old telco business. Management says data-centre fibre prices are about US$25 against about US$15 for telco fibre, that margins will 'get better only', and that the telecom segment earns about 30% or more.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "out of INR18,500 crores, a large portion would be from hyperscalers only, a large portion."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would generally say anywhere between data center would be 65% to 75%, telcos would be between 25% to 35%."
+     },
+     {
+      "doc": "T1",
+      "quote": "On an overall basis, I would say margin profile is going to get better only."
+     }
+    ],
+    "watch": "Demand is concentrated in a few US hyperscalers that are not named. The higher prices rest partly on a preform and fibre shortage that management itself expects to ease as global capacity is added."
+   },
+   {
+    "name": "Data-centre connectivity solutions (MPO/MMC assemblies, OptiQ AI)",
+    "kind": "product",
+    "what": "Pre-connectorised cable assemblies, MPO and miniature multi-fibre (MMC) products, cassettes and panels used inside data centres, now sold under the OptiQ AI brand. Management calls FY27 the first year of this business. It is expanding capacity about fivefold, including at subsidiary HTL, and the board approved ₹215 crore of capex for it in July 2026. A ₹495.80 crore export order for these products was won in July 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Production started in FY27 (the T4 call in February 2026 said MPO production had commenced).",
+    "numbers": {
+     "revenue_cr": 300,
+     "revenue_period": "Q2 FY27 (approximate)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 495.8,
+     "capex_cr": 215,
+     "target": "INR800 crores this year, INR2,000 crores next year",
+     "market": "management says it will be almost as big as the higher-length cable market"
+    },
+    "numbers_note": "The documents disagree on Q1 FY27. T2 said about ₹100 crore; T1 said 'Quarter 1 was nil'. The FY27 target has risen from ₹400 crore (T3, April 2026) to ₹800 crore (T2 and T1).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹2,000 crore targeted for FY28 against the company's aspiration of more than ₹10,000 crore revenue by FY28 is roughly 20% of sales.",
+    "earnings_effect": "Management says margins here are 'a little better' than in cable because of the higher value added, and it expects this to offset any rise in raw-material costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I've already told that three times in this call that we expect INR800 crores this year, INR2,000 crores next year."
+     },
+     {
+      "doc": "T2",
+      "quote": "I am increasing my capacity for connectivity products by 5x."
+     }
+    ],
+    "watch": "This is a first-year business, and management's own Q1 revenue figures do not match. Each new customer needs separate qualification."
+   },
+   {
+    "name": "Defence and aerospace platform (aerostructure acquisition plus own radars, sights and fuzes)",
+    "kind": "acquisition",
+    "what": "HFCL is consolidating its defence business in its subsidiary HFCL Advance Systems (HASPL). It is acquiring an aerostructure business that has a confirmed export order book of about ₹1,600 crore, and it is moving its thermal weapon sights business into HASPL. Its own products include thermal weapon sights (deliveries for the AK-203 have begun), surveillance, foliage-penetration and drone-detection radars, and electronic fuzes that are still being retested.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The board approved the defence and aerostructure initiative on 25 March 2026. Agreements were signed on 3 June 2026, and completion was expected in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "H1 FY27 (figure stated by an analyst on the T1 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1850,
+     "order_value_cr": null,
+     "capex_cr": 89.25,
+     "target": "₹500–600 crore in FY27; 'at least INR2,000 crores' next year; aspiration of INR5,000 crores in 3 years (T1). The P1 presentation states 'defence ₹1000-1500 Cr in FY28'.",
+     "market": "India alone requires about 0.5 million fuzes a year (T4)"
+    },
+    "numbers_note": "The ₹89.25 crore is HFCL's equity subscription in HASPL, not a capex budget for the plant. Defence capex was put at ₹100 crore for FY27 and ₹175 crore for FY28 (T2). The order book of about ₹1,850 crore includes about ₹1,600 crore at the entity still being acquired.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,000–2,000 crore in FY28 (P1 against T1) against more than ₹10,000 crore of revenue is 10–20%. The ₹5,000 crore three-year aspiration would be larger still.",
+    "earnings_effect": "Management expected defence margins to be a couple of percentage points above the company average, about 20–25% EBITDA (T3).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Next year, we look at least INR2,000 crores. And aspiration is to take it in 3 years' time frame to INR5,000 crores."
+     },
+     {
+      "doc": "P2",
+      "quote": "~₹1850 Cr total Defence order book ( ~INR 1600 crs through an entity proposed to be acquired)"
+     },
+     {
+      "doc": "P1",
+      "quote": "defence ₹1000-1500 Cr in FY28"
+     }
+    ],
+    "watch": "H1 defence revenue of about ₹80 crore is far below the ₹500 crore FY27 target, the acquisition was not yet closed at the last call, fuze approvals have slipped repeatedly, and the company's own FY28 targets differ (₹2,000 crore against ₹1,000–1,500 crore)."
+   },
+   {
+    "name": "Ammunition manufacturing complex in Andhra Pradesh (multi-mode hand grenades)",
+    "kind": "capacity",
+    "what": "HFCL is building an ammunition complex on 1,000 acres allotted in Andhra Pradesh. It will first make multi-mode hand grenades under DRDO technology, with fuzes and 155 mm shells planned later. Phase 1 capex is about ₹230 crore. The foundation stone was laid in May 2026, and the company has bid in a tender for 800,000 grenades.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 14 May 2026; groundbreaking on 15 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 230,
+     "target": "should also start giving us revenue in about 2 years' time",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure or capacity for the complex, only ₹230 crore of phase-1 capex and an 800,000-grenade tender bid.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "approved the establishment of a Defence Manufacturing Facility for manufacture of Multi-Mode Hand Grenade (MMHG) and similar other products"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already participated in a tender for 800,000 multi-mode hand grenades, which would also be manufactured at this site only."
+     }
+    ],
+    "watch": "There is no order yet, construction had not started by October 2026, and revenue is about two years away."
+   },
+   {
+    "name": "Preform manufacturing (backward integration)",
+    "kind": "capacity",
+    "what": "HFCL will make its own preform, the main raw material for optical fibre, which it now imports mostly from Japan. The plan was raised from 300 MT a year (₹580 crore) to 600 MT a year (₹1,250 crore), with completion targeted for October 2028. That would meet about half the company's needs. Management also mentions an undisclosed 'midterm' cost-reducing solution starting in early calendar 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 25 March 2026; additional 300 MT approved on 14 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1250,
+     "target": "October 2028 commissioning",
+     "market": null
+    },
+    "numbers_note": "The cost saving is stated differently in two calls: 15–20% on preform (T3) and at least 30% cheaper than buying (T2). T2 also said this works out to about 10–12% of raw-material cost.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The preform is for the company's own use, so it adds to margin rather than to sales. The documents give no external sales figure.",
+    "earnings_effect": "Should lower cost. Management says making preform is at least 30% cheaper than buying it and will 'significantly increase our margin profile'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Make is at least, I would say, 30% cheaper, at least 30% cheaper as of today."
+     },
+     {
+      "doc": "T1",
+      "quote": "And our own preform would be roughly about half of the capacity."
+     }
+    ],
+    "watch": "The plant is two years away, germanium supply is not yet contracted, and the saving could shrink if market preform prices fall from today's levels, as management expects."
+   },
+   {
+    "name": "Optical fibre and cable capacity expansion",
+    "kind": "capacity",
+    "what": "Cable capacity is being raised from 39 to about 62–63 million fibre km a year, and fibre capacity from 28 to about 43 million fibre km, by July 2028. Total planned investment across fibre, cable and preform is about ₹1,800 crore. Management says current fibre capacity is fully used.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Expansion has been ongoing; further rounds were approved on 4 August 2026 (₹400 crore) and 14 September 2026 (₹820 crore).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1800,
+     "target": "OFC capacity to ~62 mn fkm and OF to ~43.1 mn fkm by July 2028",
+     "market": null
+    },
+    "numbers_note": "The ₹1,800 crore includes the preform capex.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "This expands the optical fibre cable business, which is already the majority of sales. Cable capacity rises by about 60%.",
+    "earnings_effect": "Management expects higher volumes and some margin gain from scale.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Cable is going to about from 39 million fiber kilometers to 56 million and 56 million to 63 million fiber kilometers."
+     }
+    ],
+    "watch": "Global competitors are adding similar capacity, which could weaken pricing by the time the new lines run."
+   },
+   {
+    "name": "Hollow-core fibre development",
+    "kind": "technology",
+    "what": "HFCL has joined an IIT Delhi-led consortium funded by the Department of Telecommunications to develop hollow-core fibre, a lower-latency fibre for future AI, 6G and quantum networks.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management says hollow-core fibre currently costs thousands of dollars per km and is not yet commercial.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "HFCL Limited has joined the consortium of a Department of Telecommunications (DoT)-funded research project led by the Indian Institute of Technology, Delhi (IIT Delhi)"
+     },
+     {
+      "doc": "T2",
+      "quote": "We are already in development phase with IIT Delhi for hollow-core fiber"
+     }
+    ],
+    "watch": "This is a research-stage technology with no timeline to commercial sales."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-13",
+    "what": "Five-year supply agreement for high-fibre-count optical fibre cables, about US$1.10 billion",
+    "customer": "Unnamed customer (hyperscaler per calls)",
+    "value_cr": 10159,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "the Company has entered into a five year supply agreement with a customer for the supply of high-quality, high-fibre-count Optical Fiber Cables (OFC), through its overseas wholly owned subsidiary."
+   },
+   {
+    "date": "2026-06-17",
+    "what": "BharatNet Phase-III network build plus 10-year maintenance, Uttar Pradesh (West)",
+    "customer": "Rail Vikas Nigam Limited",
+    "value_cr": 2666.09,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "This contract pertains to the BharatNet Phase-III project in the Uttar Pradesh (West) Telecom Circle."
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Three-year supply agreement for high-fibre-count optical fibre cables, about US$244 million",
+    "customer": "Unnamed customer",
+    "value_cr": 2329,
+    "new_segment": false,
+    "doc": "F066",
+    "quote": "the Company has entered into a three-year supply agreement with a customer for the supply of high-quality, high-fibre-count Optical Fiber Cables (OFC), through its overseas wholly owned subsidiary."
+   },
+   {
+    "date": "2026-04-08",
+    "what": "Optical fibre cable orders won by subsidiary HTL Limited",
+    "customer": "Domestic Tier-1 customer",
+    "value_cr": 1366,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "HTL Limited, a material subsidiary of the Company has secured orders worth ~₹1366 crore , from a renowned Tier-1 customer for the supply of optical fiber cables."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Export optical fibre cable orders, about US$88.94 million",
+    "customer": "International customer",
+    "value_cr": 834.36,
+    "new_segment": false,
+    "doc": "F080",
+    "quote": "the Company has secured export orders worth ~INR 834.36 crore (equivalent to ~USD 88.94 million), for the supply of optical fiber cables, through its overseas wholly owned subsidiary from a renowned international customer."
+   },
+   {
+    "date": "2025-12-06",
+    "what": "Export optical fibre cable orders, about US$72.96 million",
+    "customer": "International customer",
+    "value_cr": 656.1,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "the Company has secured export orders worth ~USD 72.96 million (equivalent to ~INR 656.10 crore), for the supply of optical fiber cables, through its overseas wholly owned subsidiary, from a renowned international customer."
+   },
+   {
+    "date": "2026-08-02",
+    "what": "Export optical fibre cable orders, about US$54.81 million",
+    "customer": "International customers",
+    "value_cr": 522.73,
+    "new_segment": false,
+    "doc": "F063",
+    "quote": "the Company has secured export orders worth ~USD 54.81 million (equivalent to ~INR 522.73 crore), for the supply of optical fiber cables from renowned international customers."
+   },
+   {
+    "date": "2026-07-10",
+    "what": "Export order for optical fibre cable based data-centre connectivity solutions, about US$51.98 million",
+    "customer": "International customer",
+    "value_cr": 495.8,
+    "new_segment": true,
+    "doc": "F053",
+    "quote": "the Company has secured export order worth ~USD 51.98 million (equivalent to ~INR 495.80 crore), for the supply of optical fiber cable based data centre connectivity solutions, through its overseas wholly owned material subsidiary, from a renowned international customer."
+   },
+   {
+    "date": "2026-07-30",
+    "what": "Export optical fibre cable order, about US$46.13 million",
+    "customer": "International customer",
+    "value_cr": 441.53,
+    "new_segment": false,
+    "doc": "F061",
+    "quote": "the Company has secured export order worth ~USD 46.13 million (equivalent to ~INR 441.53 crore), for the supply of optical fiber cables, through its overseas wholly owned subsidiary, from a renowned international customer."
+   },
+   {
+    "date": "2026-05-11",
+    "what": "Export optical fibre cable orders, about US$19.32 million",
+    "customer": "International customers",
+    "value_cr": 183.95,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "the Company has secured export orders worth ~USD 19.32 million (equivalent to ~INR 183.95 crore), for the supply of optical fiber cables from renowned international customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": 28911,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "₹28,911 crore total order book"
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-25",
+    "kind": "acquisition",
+    "with": "Aerostructure business (Spiral EHL Engineering / Defsys Solutions, via HASPL)",
+    "what": "Acquisition of an aerostructure business that already has qualifications and an export order book",
+    "opens": "Aerospace components, a segment HFCL was not in",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The aerospace business being acquired operates in a high-entry-barrier segment, characterised by stringent qualification requirements, high precision, long approval cycles and a limited global supplier ecosystem."
+   },
+   {
+    "date": "2026-06-03",
+    "kind": "acquisition",
+    "with": "HFCL Advance Systems Private Limited and co-investors",
+    "what": "HFCL equity subscription in its defence subsidiary HASPL, alongside Mr. Anant Nahata and other investors",
+    "opens": "A consolidated defence and aerospace platform",
+    "value_cr": 89.25,
+    "doc": "F045",
+    "quote": "by way of subscription to equity shares of HASPL, for consideration of ₹89.25 Crore (Indian Rupees Eighty-Nine Crore and Twenty Five Lakh only), in two tranches"
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "technology_tie_up",
+    "with": "IIT Delhi-led consortium (DoT funded)",
+    "what": "Joint research on hollow-core fibre",
+    "opens": "Next-generation low-latency fibre technology",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "HFCL Limited has joined the consortium of a Department of Telecommunications (DoT)-funded research project led by the Indian Institute of Technology, Delhi (IIT Delhi)"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "DRDO",
+    "what": "Technology transfer for multi-mode hand grenades",
+    "opens": "Ammunition manufacturing",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So, for example, we already have taken technology for multimode hand grenade from DRDO, which has been successfully manufactured and tried by a technology provider, DRDO."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI and hyperscale data-centre build-out is driving demand for high-fibre-count cable",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Demand continues to accelerate across AI infrastructure, hyperscale data centres and telecom networks."
+   },
+   {
+    "condition": "Optical fibre prices have risen sharply and management says they now look like stabilising",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Prices in Q2 have really gone up. And I now see more or less stabilizing."
+   },
+   {
+    "condition": "Spot preform is scarce and very expensive. HFCL is covered by contracts for now, but prices will reset when those contracts expire.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you try to buy from market, they are insane prices, insane and that has to come down."
+   },
+   {
+    "condition": "The US duty on Chinese fibre, and US reluctance to buy from China, favours Indian suppliers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Today, there is a 35% duty on Chinese fiber, anything you import from China and U.S."
+   },
+   {
+    "condition": "Higher interest rates could slow debt-funded data-centre builders",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So I don't foresee any big risk out of this interest rate change, except there may be some closures, some less expansion in heavily debt-reliant companies"
+   }
+  ],
+  "summary": "What is genuinely new at HFCL is its shift from supplying fibre cable to Indian telcos to supplying high-fibre-count cable to US hyperscale and AI data centres under multi-year contracts, and this is already the bulk of the business. Exports reached about 63% of H1 FY27 revenue, trailing sales nearly doubled to ₹7,492 crore, and the Q2 EBITDA margin reached about 26%. Management raised its FY27 growth guidance from 20% to 40% and then to at least 80%, which would put FY27 revenue at roughly ₹8,900 crore on FY26's ₹4,949 crore; it expects to pass ₹10,000 crore well before FY29. Two newer lines could each reach 10–25% of sales. Data-centre connectivity products are targeted at ₹800 crore in FY27 and ₹2,000 crore in FY28, at somewhat higher margins. Defence and aerospace, built around an aerostructure acquisition with a ₹1,600 crore export order book, is targeted at ₹1,000–2,000 crore in FY28; the company's own documents disagree on that figure. Preform backward integration (₹1,250 crore, due October 2028) should lift margins rather than sales, and an ammunition complex and hollow-core fibre are still early. The biggest unproven points are that defence revenue was only about ₹80 crore in H1 against a ₹500 crore FY27 target, that today's fibre prices rest partly on a shortage the company expects to ease, and that demand is concentrated in a few unnamed hyperscalers.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,860 @@
+{
+ "symbol": "NIITMTS",
+ "stamp": "c622e72f8b41ae4cf5de85fb9590d04c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:46",
+ "usage": {
+  "input": 113866,
+  "output": 11064,
+  "seconds": 85
+ },
+ "cost_usd": 0.676744,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2119.0,
+   "sales_prev_ttm_cr": 1776.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 529.0,
+   "sales_growth_latest_quarter": 0.1113445378151261,
+   "opm_pct": 15.0,
+   "industry": "Education",
+   "broad_industry": "Other Consumer Services",
+   "market_value_rank": 1026
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845842",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717829",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627305",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518412",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439395",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834452",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-11",
+    "title": "Investor presentation",
+    "doc_id": "106778537",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — Press release dated November 11, 2025.",
+    "doc_id": "106437112",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — Press release dated November 12, 2025.",
+    "doc_id": "106439388",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Other Restructuring — MST Holding GmbH, Germany a step down wholly owned subsidiary (''WoS'') of the Company has filed an application for striking off and dissolution of its WoS MST UK Limited, which has been an inoperative entity.",
+    "doc_id": "106464133",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — Press release dated December 10, 2025.",
+    "doc_id": "106465108",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — Please find intimation for acquisition by NIIT (USA) Inc., a wholly owned subsidiary of the Company by way of acquisition of 100% equity stake in SweetRush Inc.",
+    "doc_id": "106493645",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Outcome of Board Meeting — Please find intimation for acquisition by NIIT (USA) Inc., a wholly owned subsidiary of the Company by way of acquisition of 100% equity stake in SweetRush Inc.",
+    "doc_id": "106493646",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"NIIT Learning Systems Limited (NIIT MTS) acquires SweetRush, Inc. to add award-winning strategic learning interventions and expand near-shore delivery capability in the Americas\".",
+    "doc_id": "106493647",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Update of the decision by NIIT USA Inc., a wholly owned subsidiary of the Company in respect of its wholly owned subsidiary - NIIT Brazil LTDA.",
+    "doc_id": "106507054",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509400",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Niit Learning Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509403",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Unaudited Financial Results of the Company for the quarter ended December 31, 2025\".",
+    "doc_id": "106509411",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509412",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"NIIT MTS and Abodoo Announce Partnership to Deliver Next-generation Skills Intelligence and Workforce Development Solutions to Global Enterprises\".",
+    "doc_id": "106519476",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Other Restructuring — Update of the decision by MST Holding GmbH, Germany, a step down wholly owned subsidiary ( WoS ) of the Company for the voluntary dissolution and winding up of its WoS - MST South Carolina, Inc.",
+    "doc_id": "106532812",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"NIIT MTS and St. Charles Consulting Group Announce the 2026 Global Learning Transformation Benchmark Survey Results\".",
+    "doc_id": "106533081",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"NIIT MTS Named as the 2026 EMEA Partner of the Year by Visier\".",
+    "doc_id": "106543400",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"NIIT MTS Ranked Among Training Industry s Top 20 Leadership Training Companies, 2026\".",
+    "doc_id": "106544451",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Other Restructuring — Update of the MST Holding GmbH Germany, a step down wholly owned subsidiary (''WoS'') of the Company for the strike off and dissolution of its WoS - MST Switzerland GmbH.",
+    "doc_id": "106545017",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Please find update on Corporate Guarantee issued by the Company as part of term loan documentation between NIIT (USA) Inc. and ICICI Bank, New York Branch.",
+    "doc_id": "106546949",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Other Restructuring — Update on dissolution of MST UK Limited, a wholly owned step down subsidiary of the Company w.e.f. Mar 3, 2026.",
+    "doc_id": "106548871",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"NIIT MTS Ranked Among Training Industry s Top 20 Custom Content Development Companies, 2026\".",
+    "doc_id": "106562204",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"NIIT MTS Named a Strategic Leader in the Fosway 9-Grid for Digital Learning, 2026\".",
+    "doc_id": "106569458",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Action(s) taken or orders passed — We would like to inform you that Assessment Unit of Income Tax Department, under the faceless assessment proceedings, has passed an order under section 143(3) and issued a notice of demand order under section 156 of the Income-tax Act, 1961 for the assessment year 2023-24, as per details given in the letter.",
+    "doc_id": "106571765",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"NIIT MTS Ranked Among Training Industry s Top 20 Staffing and Temporary Resources Companies, 2026\".",
+    "doc_id": "106592667",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Action(s) taken or orders passed — Update on the Company s intimation dated March 27, 2026, pursuant to Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106598716",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Niit Learning Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618363",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release for Audited Financial Results for the financial year ended March 31, 2026\".",
+    "doc_id": "106618379",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — Please find press release dated May 19, 2026.",
+    "doc_id": "106629352",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — Press release dated June 3, 2026.",
+    "doc_id": "106653558",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Other Restructuring — Update of NIIT Learning Solutions (Canada) Limited a step down wholly owned subsidiary of the Company - Capital Restructuring",
+    "doc_id": "106656739",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — NIIT Learning Systems Limited Named Global Authorized Training Partner of the Year by Databricks, 2026",
+    "doc_id": "106664779",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — Please find press release dated June 23, 2026.",
+    "doc_id": "106670728",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — Please find press release dated July 1, 2026.",
+    "doc_id": "106683258",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — Press release dated July 13, 2026.",
+    "doc_id": "106695685",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Amalgamation/Merger — NIIT (USA) Inc. (''NIIT USA''), has informed the Company on July 17, 2026 at 6:53 PM IST regarding the approval by the Board of Directors of NIIT USA, on merger of Stackroute Learning Inc., with and into NIIT USA on July 17, 2026.",
+    "doc_id": "106702129",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — NIIT Learning Systems Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708105",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — Press Release for Unaudited Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106708120",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — Press release dated July 29, 2026.",
+    "doc_id": "106715138",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Action(s) taken or orders passed — We would like to inform that NIIT (USA) Inc., a wholly owned subsidiary has received the Audit Report and Notice of Balance Due for tax adjustments, both dated July 30, 2026 (received on July 31, 2026).",
+    "doc_id": "106720245",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — Press release dated August 19, 2026.",
+    "doc_id": "106749650",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Other Restructuring — Update of the MST Holding GmbH Germany, a step down wholly owned subsidiary (\"WoS\") of the Company for the voluntary dissolution and winding up of its Wos - MST Shanghai Co. Limited.",
+    "doc_id": "106763366",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — Press release dated September 23, 2026.",
+    "doc_id": "106789513",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Unaudited financial results for the quarter & half year ended on September 30, 2026.",
+    "doc_id": "106834393",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Press release for Unaudited Financial Results for the quarter ended on September 30, 2026.",
+    "doc_id": "106834426",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Intimation about investment by NIIT (USA), Inc., a wholly owned overseas subsidiary of the Company, by way of acquisition of 100% membership interest in Bluewater Learning, LLC, a Texas based company.",
+    "doc_id": "106834519",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Acquisition — Intimation about investment by NIIT (USA), Inc., a wholly owned overseas subsidiary of the Company, by way of acquisition of 100% membership interest in Bluewater Learning, LLC, a Texas based company.",
+    "doc_id": "106834539",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Press release dated October 29, 2026; acquisition of Bluewater Learning, LLP.",
+    "doc_id": "106834577",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release (Revised) — Press release (with date) for Unaudited Financial Results for the quarter ended on September 30, 2026",
+    "doc_id": "106834608",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — Please find a copy of press release titled \"NIIT Learning Systems Limited Wins the Quality Champions Finalist Award at the Airbus Global Supplier Conference 2026\".",
+    "doc_id": "106849885",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — Please find Press Release dated November 25, 2026.",
+    "doc_id": "106870330",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Please find intimation of change in Corporate Office Address of the Company's Registrar and Share Transfer Agent - KFin Technologies Limited.",
+    "doc_id": "106872495",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"NIIT Learning Systems Limited Ranked Among Training Industry s Top 20 IT and Technical Training Companies, 2026\".",
+    "doc_id": "106880169",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — Please find press release dated December 9, 2026.",
+    "doc_id": "106882602",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Buyback — The Board approved buyback of up to 82,50,000 fully paid-up equity shares of the Company of face value Rs. 2 each, being approximately 5.99% of the total number of equity shares in the issued and paid up equity share capital of the Company as per the audited financial statements as at and for the period ended March 31, 2026, at a price of Rs. 220/- per Equity Share payable in cash for an aggregate",
+    "doc_id": "106885212",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Outcome of Board Meeting — The Board approved buyback of up to 82,50,000 fully paid-up equity shares of the Company of face value Rs. 2 each, being approximately 5.99% of the total number of equity shares in the issued and paid up equity share capital of the Company as per the audited financial statements as at and for the period ended March 31, 2026, at a price of Rs. 220/- per Equity Share payable in cash for an aggregate",
+    "doc_id": "106885217",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NIIT Learning Systems is a managed training services company: it runs outsourced corporate learning functions for large global enterprises under multi-year annuity contracts. The work covers content creation, learning delivery, administration, learning technology, strategic sourcing and consulting. It had 116 annuity clients at September 2026, and its top 5 clients gave 35% of revenue. By sector in Q1 FY27, management said technology and telecom was about 23% of revenue, industrials about 20%, life sciences and healthcare 15%, BFSI 12%, and management consulting and professional services 9%. Sales over the last four quarters were ₹2,119 crore, but EBITDA margin fell to 16.5% in Q2 FY27 from 20.3% a year earlier.",
+  "new": [
+   {
+    "name": "AI-enabled learning platform and services (AI Coach, Simulation Manager, Signal Engine)",
+    "kind": "technology",
+    "what": "NIIT has built a three-part AI learning platform: an AI coach, a simulation manager and a sensing or signal engine. It sells AI-embedded solutions, some on a subscription basis that management likens to SaaS. The AI-enabled share of revenue rose from about 10% in Q2 FY26 to 11%, then 13%, and then 17% in Q2 FY27. It is the company's main growth thesis and underpins its Vision 2032 revenue target.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First disclosed as a metric in Q2 FY26 (November 2025), at about 10% of revenue",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 17,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Vision 2032: Revenue: $600 Mn, EBITDA margin +20% (company-wide, not specific to AI); management expects the AI share 'will grow over time'",
+     "market": "USD 400 Bn global corporate training annual spend, with only about $10-11 billion outsourced"
+    },
+    "numbers_note": "The 17% share is for Q2 FY27 and the 22% is quarter-on-quarter growth. The definition is broad: it includes revenue where AI is embedded in the offering and revenue where the company's AI studio tools contribute to delivery.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already 17% of quarterly revenue of ₹528.6 crore and has risen about 4 percentage points a quarter recently. The documents give no stated target for the share itself.",
+    "earnings_effect": "Management says AI revenue carries a better margin than the company average. Ongoing AI investment is one reason group EBITDA margin fell to 16.5% in Q2 FY27, against the guided 18-20% for FY27.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "AI-enabled learning services contributed to 17% of revenue, up 22% QoQ"
+     },
+     {
+      "doc": "T2",
+      "quote": "What I can state is that the margin profile is better than the average margin profile for our business."
+     },
+     {
+      "doc": "T3",
+      "quote": "Commercially, we are using a component level pricing model with natural expansion economics built in."
+     }
+    ],
+    "watch": "The metric is self-defined and broad, and the AI investment is currently pulling group margins below the long-run 20% level."
+   },
+   {
+    "name": "SweetRush acquisition (strategic learning interventions, extended-enterprise clients)",
+    "kind": "acquisition",
+    "what": "NIIT acquired San Francisco-based SweetRush in January 2026. SweetRush is a project-based provider of human-centered AI-enabled learning experiences, XR immersive training and certifications. It brings clients that train their extended enterprise, such as hospitality franchisees and professional associations, which is a customer class new to NIIT. The plan is to convert SweetRush's project clients into annuity contracts, and one global hospitality group has already converted.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquisition completed January 9, 2026",
+    "numbers": {
+     "revenue_cr": 43.1,
+     "revenue_period": "Q1 FY27 (April-June 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 221,
+     "capex_cr": null,
+     "target": "Margins will build progressively over approximately 6 quarters ... EPS accretion expected from FY '27",
+     "market": null
+    },
+    "numbers_note": "Revenue of INR431 million is converted at 1 crore = 10 million. The purchase price of up to US$26 million, including earn-outs, and the stated annualised revenue of about $22 million (about ₹187 crore) are converted at 85 per US$; the documents give no rate.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "SweetRush contributed ₹43.1 crore in Q1 FY27, about 7.6% of that quarter's ₹565.1 crore revenue. Its stated annualised revenue of about $22 million (roughly ₹187 crore) is about 9% of trailing sales of ₹2,119 crore.",
+    "earnings_effect": "SweetRush has a double-digit margin, below NIIT's roughly 20%, so it dilutes margins at first. Management expects it to become margin-accretive in six to eight quarters and EPS-accretive from FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "SweetRush contributed approximately INR431 million to the Q1 revenue."
+     },
+     {
+      "doc": "T4",
+      "quote": "The Company has annualized revenue of approximately $22 million with double-digit margin."
+     },
+     {
+      "doc": "T4",
+      "quote": "We think that the Company will become marginaccretive over the next six to eight quarters."
+     }
+    ],
+    "watch": "SweetRush's revenue fell about 10% in calendar 2024, it is highly seasonal, and management declined to give its prior-year figures."
+   },
+   {
+    "name": "MST Group acquisition (Germany / DACH, automotive, energy and industrials)",
+    "kind": "geography",
+    "what": "NIIT acquired MST Group of Munich in July 2025. MST is a managed learning services provider in the German-speaking DACH region, with automotive, industrial and energy clients. It gave NIIT its first real presence in Germany and brought seven annuity clients. It has since added a European automotive OEM's battery gigafactory as an annuity client.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "July 2025",
+    "numbers": {
+     "revenue_cr": 23.1,
+     "revenue_period": "Q1 FY27 (April-June 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We see a very significant opportunity to convert a number of automotive clients of MST in the DACH region into long-term annuity clients",
+     "market": null
+    },
+    "numbers_note": "INR231 million is converted to ₹23.1 crore. The purchase price is not stated in these documents.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "MST contributed ₹23.1 crore in Q1 FY27, about 4% of that quarter's ₹565.1 crore revenue. In November 2025 management said MST would add 2.5-3% to FY26 growth.",
+    "earnings_effect": "Management said MST would be EBITDA-accretive in FY26 itself, its first year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "MST contributed approximately INR231 million to our quarter 1 revenue."
+     },
+     {
+      "doc": "T5",
+      "quote": "It will be EBITDA accretive in FY 2026 itself."
+     }
+    ],
+    "watch": "MST depends on German automotive and industrial employers, where employment is falling, and its July-September quarter is seasonally weak."
+   },
+   {
+    "name": "Bluewater Learning acquisition (HCM learning technology consulting)",
+    "kind": "acquisition",
+    "what": "In October 2026, NIIT's US subsidiary acquired Bluewater Learning, a Texas firm founded in 2003. Bluewater specialises in consulting, implementation and managed services for Human Capital Management (HCM) learning technology. It adds a learning-technology implementation capability that NIIT did not have at this depth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Deal value and Bluewater's turnover are not visible in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, deal value or target for Bluewater.",
+    "earnings_effect": "Not stated. Q2 FY27 included ₹3.4 crore of exceptional legal and professional costs for inorganic investments.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Acquired Bluewater Learning in USA to strengthen capability in HCM Learning Technology market"
+     },
+     {
+      "doc": "F046",
+      "quote": "Founded in 2003 and headquartered in Texas, USA, Bluewater Learning is a specialist firm focused on Human Capital Management (HCM) learning technology."
+     }
+    ],
+    "watch": "The size and profitability of Bluewater are undisclosed, so its contribution cannot be judged."
+   },
+   {
+    "name": "'Transform & Operate' mandates and AI-Ready L&D Enterprise portfolio",
+    "kind": "product",
+    "what": "In June 2026 NIIT launched a four-part AI-Ready L&D Enterprise portfolio. It is also taking consulting assignments to transform clients' learning functions, positioning them as a route into larger 'Transform & Operate' contracts. Management says these deals are larger and bring in business leaders as new buyers. It cites one global systems integrator engagement as an example.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Portfolio launched June 23, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Opportunities such as this will significantly expand the TAM multifold as it expands the buyer set to include business leaders",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given separately for these mandates. Their revenue is likely counted inside the AI-enabled share.",
+    "earnings_effect": "Management says transform-and-operate deals are larger, priced partly like SaaS, and that the IP-based parts are inherently more profitable. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "today announced the launch of a comprehensive set of AI solutions designed to help enterprises build the AI-ready L&D organization."
+     },
+     {
+      "doc": "P1",
+      "quote": "Engaged in consulting assignments for L&D Transformation with multiple global corporations, helping them build AI-enabled learning enterprises."
+     }
+    ],
+    "watch": "The consulting assignments are described only as 'potential entry points', and none has been shown to convert into a large operating contract."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "Large multi-year annuity contract signed in Q2 FY27; revenue visibility rose to USD 510 million",
+    "customer": "A global enterprise software company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Added 4 new Annuity clients in Q2 including a large Annuity contract with a global enterprise software company."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Expansion of an existing client from the top 20 into the top 5",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The increase reflects strong new bookings during the quarter, which include expansion of an existing top 20 client into a top 5 client."
+   },
+   {
+    "date": "2026-03-31",
+    "what": "Five new annuity clients in Q4 FY26",
+    "customer": "Data-centre leader, two financial institutions, an EV battery maker, a Fortune 50 technology company, a PC/infrastructure provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "New clients for the quarter included a global leader in data centers and digital infrastructure, 2 of the world's leading financial institutions, a major EV battery manufacturer building gigafactories across North America and Europe, a Fortune 50 global technology company"
+   },
+   {
+    "date": "2026-03-31",
+    "what": "A battery gigafactory became an MST client and a long-term annuity client",
+    "customer": "A leading European automotive OEM",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Previous quarter, a leading European automotive OEM and their battery gigafactory became a new client for MST and long-term annuity client overall."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "A SweetRush project client converted to a long-term managed services engagement",
+    "customer": "A major global hospitality group",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "This quarter, one of SweetRush's long-standing clients, a major global hospitality group has since converted into a long-term managed services engagement"
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Outsourced customer education to NIIT",
+    "customer": "A leading quantum computing technology company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "New clients for the quarter included a leading quantum computing technology company, which has outsourced their customer education to us"
+   }
+  ],
+  "order_book": {
+   "value_cr": 4335,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "116 Annuity clients; Revenue Visibility at USD 510 million vs USD 462 million LQ and USD 409 million LY"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-29",
+    "kind": "acquisition",
+    "with": "Bluewater Learning, LLC (Texas, USA)",
+    "what": "Acquisition of 100% membership interest by NIIT (USA)",
+    "opens": "HCM learning technology consulting and implementation",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Acquired Bluewater Learning in USA to strengthen capability in HCM Learning Technology market"
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "acquisition",
+    "with": "SweetRush, Inc. (San Francisco)",
+    "what": "Acquisition of 100% for up to US$26 million including five-year earn-outs (about ₹221 crore at 85 per US$, an assumed rate)",
+    "opens": "Strategic learning interventions, XR training, and extended-enterprise clients such as hospitality franchisors and professional associations",
+    "value_cr": 221,
+    "doc": "T4",
+    "quote": "the purchase price for this acquisition was up to US$26 million, including EBITDA-based earn-outs over a five-year period"
+   },
+   {
+    "date": "2026-05-19",
+    "kind": "partnership",
+    "with": "Visier",
+    "what": "Strategic partnership in workforce intelligence",
+    "opens": "Visier implementation, consulting and outsourced administration work, starting in the UK and Europe",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "The two companies will collaborate in the areas of implementation, business consulting, technical and content consulting, and outsourced administration."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "partnership",
+    "with": "Abodoo",
+    "what": "Strategic partnership with a skills intelligence platform",
+    "opens": "Skills intelligence and workforce development solutions",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "has announced a strategic partnership with Abodoo, a skills intelligence and orchestration company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI is shifting corporate training from delivering courses to building measurable capability.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "AI is transforming L&D from purveyor of courses to builder of capability."
+   },
+   {
+    "condition": "Macro uncertainty has led clients to cut discretionary L&D budgets and lengthen decision cycles; two large clients pulled back sharply in Q4 FY26.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "A couple of large clients made transient but material reductions to their year-end L&D budgets as they recalibrated in response to increased macro uncertainty."
+   },
+   {
+    "condition": "Pressure on client headcount pushes companies toward outsourced managed learning.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Headcount pressure favours managed services; 73% of L&D leaders are rethinking their operating model (ATD)."
+   },
+   {
+    "condition": "Ontario deregulated real estate education, ending NIIT's North American real estate training contract in 2025. This was about 6% of the prior year's revenue and depressed year-on-year growth.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The real estate business that we were pursuing by the act of the government of the province of Ontario became deregulated and the education became deregulated and the regulator stopped offering that education."
+   },
+   {
+    "condition": "German automotive employment is shrinking, which affects MST's core market.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "DACH: German auto jobs down 5.8% YoY to 691K, lowest since 2005."
+   }
+  ],
+  "summary": "What is new is a shift from running clients' training operations toward AI-enabled learning, together with three acquisitions that widen the company's reach. AI-enabled offerings rose from about 10% of revenue a year earlier to 17% in Q2 FY27; management says they earn above-average margins, and they underpin a Vision 2032 target of $600 million revenue at 20%+ EBITDA margin. The acquisitions are MST (Germany, industrials; about ₹23 crore of revenue in Q1 FY27), SweetRush (extended-enterprise and immersive learning; about ₹43 crore in Q1 FY27 and about $22 million annualised) and Bluewater (HCM learning technology; size undisclosed). Together MST and SweetRush were about 12% of Q1 FY27 revenue and explain most of the gap between 25% reported growth and 11% organic growth that quarter. Revenue visibility rose 25% to USD 510 million, helped by a large contract with a global enterprise software company. Earnings are under pressure for now: EBITDA margin fell to 16.5% in Q2 FY27 as AI investment, SweetRush's lower margins and acquisition costs weighed. FY27 guidance is only high single-digit revenue growth with 18-20% margins. Still unproven are whether AI revenue lifts margins as claimed, whether SweetRush and MST project clients convert to annuities at scale, and whether client budgets recover. The latest call transcript (T1) contains only the cover letter, so Q2 FY27 commentary comes from the presentation and press release. In December 2026 the board also approved a buyback of up to 82,50,000 shares at ₹220 each.",
+  "nothing_new_because": null
+ }
+}

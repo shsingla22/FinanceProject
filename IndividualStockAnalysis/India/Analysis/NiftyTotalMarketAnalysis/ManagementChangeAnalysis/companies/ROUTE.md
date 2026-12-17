@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## ROUTE — Route Mobile Ltd.
 
@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Key Managerial Personnel of the Company** | Rajdipkumar Gupta (moved to another role in the company or group; last day 2026-02-09) | Tushar Agnihotri (internal; from 2026-02-09) | effective | 2026-02-09 |
+| **Chief Executive Officer and Key Managerial Personnel of the Company** | Rajdipkumar Gupta (moved to another role in the company or group) | Tushar Agnihotri (internal; from 2026-02-09) | effective | 2026-02-09 |
 
-- **Why Rajdipkumar Gupta is leaving, in the filing's words:** “upon his ceding the role of Chief Executive Officer” Stays on as: Managing Director of the Company; Advisor to Mr. Seckin Arikan, CEO of Proximus Global and Chairman of the Route Mobile Group Board.
-- In the documents: “Further, the Company announced that its Board of Directors has elevated Mr. Tushar Agnihotri to the role of Chief Executive Officer and KMP, effective February 9, 2026.” — [2026-02-09 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ROUTE_09022026222525_Upload.pdf) · [2026-02-09 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ROUTE_09022026222714_Upload.pdf) · [2026-02-09 Appointment](https://nsearchives.nseindia.com/corporate/ROUTE_09022026223558_Upload.pdf) · +1 more
+- **Why Rajdipkumar Gupta is leaving, in the filing's words:** “re-designation of Mr. Rajdipkumar Gupta as Managing Director of the Company, upon his ceding the role of Chief Executive Officer, with effect from February 9, 2026.” Stays on as: Managing Director (Whole-time KMP) and Advisor to Mr. Seckin Arikan, CEO of Proximus Global and Chairman of the Route Mobile Group Board.
+- In the documents: “The Board based on recommendation of Nomination and Remuneration Committee, has approved appointment of Mr. Tushar Agnihotri as Chief Executive Officer and Key Managerial Personnel of the Company (erstwhile, Executive Vice President – India & APAC) of the Company, with effect from February 9, 2026, who will be responsible for overseeing the overall operations of the Company and for driving strategic initiatives to accelerate the growth and profitability.” — [2026-02-09 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ROUTE_09022026222525_Upload.pdf) · [2026-02-09 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ROUTE_09022026222714_Upload.pdf) · [2026-02-09 Appointment](https://nsearchives.nseindia.com/corporate/ROUTE_09022026223558_Upload.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-09-01 Appointment](https://nsearchives.nseindia.com/corporate/ROUTE_01092026193832_Upload.pdf) · [2026-09-01 Press Release](https://nsearchives.nseindia.com/corporate/ROUTE_01092026194539_Upload.pdf) · [2026-07-01 Resignation](https://nsearchives.nseindia.com/corporate/ROUTE_01072026181753_SEIntimationResignation01072026signed.pdf) · [2026-07-01 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/ROUTE_ROID_90943_KMP_Doc.zip) · [2026-02-09 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ROUTE_09022026222525_Upload.pdf) · [2026-02-09 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/ROUTE_09022026222714_Upload.pdf) · +5 more
 
@@ -21,8 +21,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 4,023 | 4,576 | 4,408 |
 | Sales growth (%) | 12.7 | 13.7 | -3.7 |
-| Operating profit (₹ cr) | 514 | 529 | 537 |
-| Operating profit margin (%) | 12.8 | 11.6 | 12.2 |
+| Operating profit (₹ cr) | 514 | 529 | 542 |
+| Operating profit margin (%) | 12.8 | 11.6 | 12.3 |
 | PAT (₹ cr) | 389 | 334 | 257 |
 | PAT growth (%) | 16.8 | -14.1 | -23.1 |
 | PAT margin (%) | 9.7 | 7.3 | 5.8 |
@@ -36,8 +36,6 @@
 | Working-capital days | 29.0 | 7.0 | 41.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ROUTE.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹574.45 on 2026-02-06 (the close before) → ₹413.10 on 2026-11-26: **-28.1%**; Nifty 500 +2.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

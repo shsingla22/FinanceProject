@@ -1,0 +1,655 @@
+{
+ "symbol": "CRIZAC",
+ "stamp": "ec65b4617803a9d633bfbed8c18b1cd6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:32",
+ "usage": {
+  "input": 116830,
+  "output": 13156,
+  "seconds": 102
+ },
+ "cost_usd": 0.73044,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 975.0,
+   "sales_prev_ttm_cr": 931.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 103.0,
+   "sales_growth_latest_quarter": -0.3641975308641975,
+   "opm_pct": 35.0,
+   "industry": "Internet & Catalogue Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 993
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847801",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731973",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643225",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514387",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837291",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723430",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Acquisition — Acquisition of 51.04% of the Equity share capital of Global Tree Careers Private Limited (GTCPL). The said acquisition is subject to fulfilment of customary conditions precedent, including such other conditions as mutually agreed between the parties. Consequent to the completion of the aforesaid acquisition, GTCPL will become a subsidiary of the Company",
+    "doc_id": "106490770",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106509302",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Crizac Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509308",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — payment of interim Dividend",
+    "doc_id": "106509366",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Communication sent to the Shareholders of the Company regarding the Tax Deduction at Source on Dividend Payout'.",
+    "doc_id": "106513168",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Press Release — a press release dated March 28, 2026, titled \"Strategic in-house development of AI-based Education Technology Platform\".",
+    "doc_id": "106572852",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Intimation of Appointment of Investor Relations Advisors'.",
+    "doc_id": "106590289",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Resignation — Resignation of Ms Ghoshal & Co as Internal Auditor of the company w.e.f. May 21, 2026.",
+    "doc_id": "106633590",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Crizac Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638920",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press release in respect of Audited Financial Results (Consolidated) of the Company for the quarter and financial year ended 31st March, 2026\".",
+    "doc_id": "106638933",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Acquisition — Acquisition of Compulsory Convertible Preference Shares ( CCPS ) and Compulsorily Convertible Debentures ( CCD ) from the existing investors, in one or more tranches, subject to terms and conditions contained in the definitive agreements",
+    "doc_id": "106663317",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — a press release dated Jun 15, 2026, titled \"Please find attached a copy of the press release, being issued by the Company titled Crizac Accelerates vision for End-to-End Student Mobility with ForeignAdmits Partnership\".",
+    "doc_id": "106663494",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Please find attached a copy of the press release, being issued by the Company titled ETS India and Crizac Partner to Expand Access to Authorised TOEFL® and GRE® Preparation for More Than One Lakh Study Abroad Aspirants\".",
+    "doc_id": "106695227",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106711759",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Please find attached a copy of Press Release, being issued by the Company titles Crizac Strengthens Its Position in Mexico and Expands into the Netherlands with Acquisition of Inova Education\".",
+    "doc_id": "106713572",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Crizac Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721777",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Cessation — Cessation of Mr. Christropher Flood Nagle as Chief Executive Officer of the material subsidiary of the company , Crizac Ltd (UK)w.e.f. August 02, 2026.",
+    "doc_id": "106721817",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106721843",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 15th Annual General Meeting (AGM) of the Company and cut-off date for the AGM scheduled to be held on September 11, 2026 for the financial year ended March 31, 2026",
+    "doc_id": "106722387",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106722461",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Change in terms and conditions of Mr. Manish Agarwal, Whole time Director of the Company",
+    "doc_id": "106722545",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release Q1 FY 27 Results\".",
+    "doc_id": "106722600",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Crizac Limited Informs the exchange about the update with regard to disclosure dated June 15, 2026 on proposed Acquisition of Compulsory Convertible Preference Shares and Compulsory Convertible Debentures of Edument Consultancy Private Limited.",
+    "doc_id": "106736637",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106779277",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — regard to disclosure dated June 15, 2026 on proposed Acquisition of Compulsory Convertible Preference Shares and Compulsory Convertible Debentures of Edument Consultancy Private Limited.",
+    "doc_id": "106783106",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled Crizac Launches Partner Growth Program to Help Counselling Partners Grow .",
+    "doc_id": "106816959",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Crizac Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836707",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — Crizac Limited has informed the press release for the quarter and half year ended September 30, 2026",
+    "doc_id": "106836966",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — payment of interim Dividend",
+    "doc_id": "106837014",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — the TDS Tax Deduction at sources.",
+    "doc_id": "106842016",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Crizac is a B2B student-recruitment platform. Its proprietary technology connects more than 18,500 counselling partners (agents), of whom 4,942 were active in H1 FY27, with over 600 universities. Universities pay Crizac when a student enrols, and Crizac passes most of that to the agents: cost of services was 67.5% of revenue in FY26 and 59.1% in H1 FY27. Revenue is overwhelmingly from UK universities (98.6% of H1 FY27 revenue, ₹303.9 crore). Students come from India (55.3%), Asia excluding India (25.5%) and Africa (18.7%), and the top 10 universities supply about 67% of revenue. FY26 operating income was ₹1,042 crore, but trailing sales fell to ₹975 crore after Q2 FY27 revenue dropped 36.7% to ₹102.7 crore. Management blames student deferrals and guides FY27 revenue and profit flat on FY26.",
+  "new": [
+   {
+    "name": "Destinations outside the UK (New Zealand, Netherlands, Ireland, USA)",
+    "kind": "geography",
+    "what": "Crizac is trying to place students outside the UK, mainly through acquisitions. Medway gave it New Zealand in April 2026, Inova gave it the Netherlands in July 2026, and Raj Consultants added 250+ USA university contracts in 2024. Non-UK destinations made up 9.5% of applications in H1 FY27, up from 4.7% a year earlier, but only 1.4% of revenue. This matters because the business depends almost entirely on UK visa policy.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "USA contracts from May 2024; New Zealand team onboarded April 2026; Netherlands from July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we believe 30% of our revenue will come from outside UK as a destination country by FY '30",
+     "market": null
+    },
+    "numbers_note": "The latest call (T1) moved the target. The May and August 2026 calls aimed to get UK below 60% of revenue within about 2–3 years; T1 now speaks of 30% from outside the UK by FY30. In T1's Q&A the MD also mis-stated the 1.4% as the H1 FY26 application share.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated aim is 30% of revenue outside the UK by FY30, which is beyond three years, against 1.4% today. Earlier targets of UK below 60% have already been pushed back, so a band below the target is used.",
+    "earnings_effect": "Earlier management said margins in new geographies would be lower at first and would reach existing levels only with scale; T1 does not quantify this.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In H1, destination outside UK accounted for approximately 9.5% of total applications, which is more than double the 4.7% in the first half of FY '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue, however, is yet to follow, with these destinations contributing only 1.4% of the total as of today."
+     },
+     {
+      "doc": "T1",
+      "quote": "But based on our market research and forecast, we believe 30% of our revenue will come from outside UK as a destination country by FY '30."
+     }
+    ],
+    "watch": "The US is blocked by visa policy and Australia and Canada contracts are still few, so non-UK revenue may stay small even as applications grow."
+   },
+   {
+    "name": "Ancillary services: student loans, accommodation, visa (ForeignAdmits)",
+    "kind": "business_line",
+    "what": "Crizac now refers its students to third-party lenders and accommodation providers, acting only as a distributor (a direct selling agent, or DSA). It earns 0.8%–2% of the loan amount and £100–£300 per accommodation booking. Both services went live in FY26. In June 2026 it invested in ForeignAdmits, extending into education financing and visa preparation, and insurance and forex services are described as commencing soon.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Accommodation launched Jan 2026 and loans in FY26; ForeignAdmits investment June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1.24,
+     "target": "Across 1% to 1.5% of revenue; the EBITDA would go up between 2% to 5%",
+     "market": null
+    },
+    "numbers_note": "The ₹1.24 crore is the disclosed investment in Edument Consultancy Private Limited (revised to ₹1.237 crore, about 36.8% stake). It was filed the same day as the ForeignAdmits press release, but the documents do not explicitly say the two are the same entity.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management stated these services would be 1% to 1.5% of revenue. T1 says it will take 2 to 3 years for them to become meaningful.",
+    "earnings_effect": "Higher margin and capital-light. Management said these services would lift EBITDA by 2% to 5%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Yes. We believe because of these value-added services, the EBITDA would go up between 2% to 5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes. Just a moment. Across 1% to 1.5% of revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "For it to become meaningful, it will take roughly 2 to 3 years to see as a major impact which you are seeing."
+     }
+    ],
+    "watch": "Revenue so far is described as negligible, and the services depend on third-party lenders and accommodation providers."
+   },
+   {
+    "name": "Global Tree Careers (B2C counselling and immigration)",
+    "kind": "acquisition",
+    "what": "In January 2026 Crizac bought 51.04% of Global Tree Careers, a business that counsels students directly (B2C) and provides immigration and training services. This adds a direct-to-student model next to Crizac's agent-based platform. It also brought a few Australian contracts and expansion into US destinations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The CFO said all acquired companies together earned about ₹6 crore of revenue in Q1 FY27. Global Tree's own revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No standalone revenue is given. All acquired businesses together earned about ₹6 crore in Q1 FY27, against ₹201 crore operating income that quarter.",
+    "earnings_effect": "The CFO expected Global Tree's margin to be around 50%, higher than Crizac's B2B margins.",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "Acquisition of 51.04% of the Equity share capital of Global Tree Careers Private Limited (GTCPL)."
+     },
+     {
+      "doc": "T3",
+      "quote": "In January 2026, we acquired a 51% stake in Global Tree Careers Private Limited, a wellestablished B2C counseling and immigration service."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, in terms of margin of Global Tree, we expect it to be around 50%."
+     }
+    ],
+    "watch": "Its revenue is not disclosed, and the B2C model may compete with Crizac's own agent partners."
+   },
+   {
+    "name": "New source regions: Latin America (Studies Planet) and Mexico (Inova)",
+    "kind": "geography",
+    "what": "Studies Planet, 51% owned and acquired in October 2025, opened Colombia, Peru, Brazil, Argentina and Chile as places to recruit students. Inova (July 2026) added Mexico. These widen the pool of students Crizac sends to UK and other universities.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2025 (Studies Planet); July 2026 (Inova)",
+    "numbers": {
+     "revenue_cr": 1.87,
+     "revenue_period": "Q3 FY26 (Studies Planet)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Studies Planet had an enterprise value of about ₹8 crore, of which Crizac invested about ₹4 crore; its PAT was ₹1.19 crore in Q3 FY26. Inova cost less than ₹7 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Studies Planet earned ₹1.87 crore in one quarter, a small fraction of ₹975 crore trailing sales. Management said these acquisitions were never meant to add revenue directly.",
+    "earnings_effect": "Not stated, beyond Studies Planet's ₹1.19 crore quarterly PAT on ₹1.87 crore revenue.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This acquisition opened up LATAM Corridor as a new source region for us, diversifying our originating base beyond Asia and Africa."
+     },
+     {
+      "doc": "T4",
+      "quote": "Studies Planet is a B2C company. For quarter three, the revenue was INR1.87 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "it's a very small acquisition of less than INR7 crores."
+     }
+    ],
+    "watch": "The benefit is meant to be indirect, through more diverse students and better university deals, and that is hard to verify."
+   },
+   {
+    "name": "EduMentor AI matching platform",
+    "kind": "technology",
+    "what": "Crizac committed US$2.5 million over a five-year roadmap to build EduMentor in-house. It is an AI platform for matching students to universities and for mentorship, led by the Chief Innovation Officer. Management says it makes the platform AI-ready and should improve conversion rates.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 21.25,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$2.5 million converted at 85 per US$, since the documents give no rate, and spread over five years.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal tool, not a revenue line. The documents give no figure for the revenue it could bring.",
+    "earnings_effect": "Investment phase. Management cites AI, tech and manpower spending as raising costs and holding FY27 profit flat.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In March 2026, we have committed $2.5 million USD to the in-house development of EduMentor, our AI-led platform, our student university matching and mentorship"
+     },
+     {
+      "doc": "T1",
+      "quote": "But as said, we are heavily investing on AI, tech, adding manpower to our team, which also will lead to increase in cost."
+     }
+    ],
+    "watch": "No measurable conversion or revenue benefit has been shown yet."
+   },
+   {
+    "name": "ETS partnership for TOEFL/GRE preparation",
+    "kind": "partnership",
+    "what": "In July 2026 Crizac partnered with ETS to provide official TOEFL and GRE preparation to more than one lakh study-abroad aspirants in India. The partnership also covers counselling support and test-centre infrastructure, which adds a service earlier in the student's journey.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or economics are stated for this partnership.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "ETS Strategic Tie-Up (July 2026): Collaboration with ETS to provide official TOEFL® & GRE® test preparation, strengthen counseling support, and expand test center infrastructure"
+     }
+    ],
+    "watch": "It is unclear whether this earns revenue or only supports student acquisition."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-07",
+    "kind": "acquisition",
+    "with": "Global Tree Careers Private Limited",
+    "what": "51.04% stake in a B2C counselling and immigration firm",
+    "opens": "Direct-to-student (B2C) counselling and immigration services, plus some Australian contracts",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Acquisition of 51.04% of the Equity share capital of Global Tree Careers Private Limited (GTCPL)."
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "acquisition",
+    "with": "Medway Educational Consultant",
+    "what": "Onboarded the entire Medway team in New Zealand",
+    "opens": "New Zealand as a destination market",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In April 2026, we operationalized our new New Zealand business at scale through onboarding of the entire Medway Educational Consultant Team, bringing dedicated on-ground leadership and admission capabilities to one of our new destination markets."
+   },
+   {
+    "date": "2026-06-15",
+    "kind": "acquisition",
+    "with": "Edument Consultancy Private Limited (ForeignAdmits investment filed the same day)",
+    "what": "Purchase of CCPS and CCDs for about ₹1.24 crore, revised to ₹1.237 crore, for about a 36.8% stake",
+    "opens": "Education financing and visa preparation",
+    "value_cr": 1.24,
+    "doc": "F011",
+    "quote": "Acquisition of Compulsory Convertible Preference Shares ( CCPS ) and Compulsorily Convertible Debentures ( CCD ) from the existing investors, in one or more tranches, subject to terms and conditions contained in the definitive agreements"
+   },
+   {
+    "date": "2026-06-15",
+    "kind": "partnership",
+    "with": "ForeignAdmits",
+    "what": "Strategic investment; its founder joined as Chief Product & Marketing Officer",
+    "opens": "Education financing and visa preparation services",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "In June 2026, we made a strategic investment in ForeignAdmits, an AI-led student mobility platform, extending our reach into education financing and visa preparation"
+   },
+   {
+    "date": "2026-07-13",
+    "kind": "partnership",
+    "with": "ETS India",
+    "what": "Official TOEFL/GRE preparation for study-abroad aspirants",
+    "opens": "Test-preparation services earlier in the student journey",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "ETS Strategic Tie-Up (July 2026): Collaboration with ETS to provide official TOEFL® & GRE® test preparation, strengthen counseling support, and expand test center infrastructure"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "acquisition",
+    "with": "Inova Consultancy Limited",
+    "what": "100% acquisition through the UK subsidiary, for less than ₹7 crore",
+    "opens": "Mexico as a source market and the Netherlands as a destination",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Subsequently, in quarter end in July 2026, we acquired 100% of Innova Consultancy Limited through our wholly owned UK subsidiary."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict disrupted flights from February to June 2026, and currency moves made studying abroad costlier, so students deferred their plans",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you all are aware, the conflict in West Asia between February and June disrupted international travel and led to widespread flight cancellations, while a sharp currency movement in the key source market made overseas education costlier."
+   },
+   {
+    "condition": "UK study visas are falling. Crizac's share rose, but its core market is shrinking",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Between FY '24 and '26, UK-sponsored study visa fell 20%, while Crizac students grew 53%, taking our share from 3.5% to 6% globally."
+   },
+   {
+    "condition": "The UK proposed keeping a 2-year graduate visa for students of high-compliance universities, instead of 18 months for all",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In this budget on 28th October, the UK government proposed to set graduate visa at 2 years for graduates of high compliance university with strong labor market outcome, rather than 18 months that would otherwise apply to all the students from January 27."
+   },
+   {
+    "condition": "The UK Agent Quality Framework and stricter compliance rules favour large, compliant recruiters",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "That is why the Agent Quality Framework and stricter compliance standards for sponsoring students are raising the bar for recruitment partners."
+   },
+   {
+    "condition": "US visa restrictions are blocking Crizac's US expansion",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So it is policy limitations which are preventing us from growing in those geographies."
+   }
+  ],
+  "summary": "What is new at Crizac is mostly a push beyond its UK-dependent core business. It is adding non-UK destinations (New Zealand via Medway, the Netherlands via Inova, the USA via Raj Consultants), new source regions (Latin America and Mexico), a B2C arm (51% of Global Tree), ancillary services (loans, accommodation, visa) and an in-house AI platform (EduMentor). All are small today. Non-UK destinations were 9.5% of applications but only 1.4% of H1 FY27 revenue, and all acquired businesses together earned about ₹6 crore in Q1 FY27, against trailing sales of ₹975 crore. Management targets 30% of revenue from outside the UK by FY30, a goal that has slipped from an earlier aim of UK below 60% within 2–3 years. It sees ancillary services reaching only 1–1.5% of revenue but adding 2–5% to EBITDA. For now the AI, tech and staff spending is a cost that management says keeps FY27 profit flat despite the end of a ₹57 crore one-off termination fee. Still unproven: whether non-UK contracts turn into revenue while the US stays closed, whether the deferred students actually arrive in Q3/Q4, and whether the cross-selling pays off.",
+  "nothing_new_because": null
+ }
+}

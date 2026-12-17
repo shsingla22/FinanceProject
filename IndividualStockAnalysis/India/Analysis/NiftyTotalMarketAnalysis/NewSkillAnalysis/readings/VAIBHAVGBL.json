@@ -1,0 +1,709 @@
+{
+ "symbol": "VAIBHAVGBL",
+ "stamp": "5ed4197a6ae74d6805434c99eca67979",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:55",
+ "usage": {
+  "input": 109357,
+  "output": 14990,
+  "seconds": 118
+ },
+ "cost_usd": 0.737228,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3856.0,
+   "sales_prev_ttm_cr": 3518.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 938.0,
+   "sales_growth_latest_quarter": 0.06955530216647654,
+   "opm_pct": 7.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 970
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841526",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736707",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645705",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515597",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833519",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725401",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — - Shop LC (US) Conferred With the 'Entrepreneurial Vision Award' at Greater Austin Business Awards 2025.",
+    "doc_id": "106455861",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'VGL Group Launches Community Relief Drive in Sri Lanka, Reaching Hardest-Hit Flood Zones'.",
+    "doc_id": "106471329",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106485862",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Vaibhav Global Limited has informed the Exchange that SHOPLC Global Inc., USA, a step-down subsidiary of the Company has received a grant amounting to US$ 2.76 million (net of expenses) under the Employee Retention Credit (ERC) Scheme.",
+    "doc_id": "106504575",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Vaibhav Global Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508979",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 27, 2026.",
+    "doc_id": "106508981",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Vaibhav Global Limited Q3 FY26 Financial Results\".",
+    "doc_id": "106508983",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"ICRA Upgrades Vaibhav Global's ESG Rating\".",
+    "doc_id": "106550637",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Shop LC Named Among USA TODAY s Most Trusted Brands of 2026\".",
+    "doc_id": "106562164",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Vaibhav Global Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635184",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106635186",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Q4 FY26 Financial Results\".",
+    "doc_id": "106635188",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641140",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106696015",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Environmental, Social and Governance (ESG) Report for the FY 2025-26'.",
+    "doc_id": "106696058",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — 'Letter to Shareholders for web-link of Annual Report and Notice of AGM for FY 2025-26'.",
+    "doc_id": "106696137",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"VGL Publishes 5th Integrated cum 37th Annual Report & 5th Annual ESG Report\".",
+    "doc_id": "106696148",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Vaibhav Global Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725306",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 04, 2026.",
+    "doc_id": "106725308",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Q1 FY27 Financial Results\".",
+    "doc_id": "106725455",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"VGL Honored with India Risk Management Award\".",
+    "doc_id": "106748502",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"ICRA Upgrades Vaibhav Global s ESG Rating\".",
+    "doc_id": "106752727",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation — Resignation of Mr. Sanjeev Agrawal as Non- Executive Director of the company w.e.f. September 15, 2026.",
+    "doc_id": "106782374",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Vaibhav Global Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106833476",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 28, 2026.",
+    "doc_id": "106833478",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"H1 & Q2 FY27 Financial Results\".",
+    "doc_id": "106833521",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Change in Corporate Office address of Registrar to an Issue and Share Transfer Agent'.",
+    "doc_id": "106868953",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vaibhav Global is a vertically integrated retailer of fashion jewellery, gemstones and lifestyle products. It makes much of its jewellery in Jaipur and sells mainly to women aged 40 and over in the US (Shop LC), the UK (TJC, Ideal World, Rachel Galley) and Germany (Shop LC Germany), through its own TV shopping channels, websites, apps, OTT and social platforms. In Q2 FY27, revenue of ₹938 crore split into retail of ₹867.5 crore and B2B of ₹70.9 crore. B2C revenue came 58% from the US, 29% from the UK and 13% from Europe. By product it was 60% jewellery and 40% lifestyle, and by channel 58% TV and 42% digital. Own brands made up 57% of B2C revenue.",
+  "new": [
+   {
+    "name": "Lab-grown diamond jewellery",
+    "kind": "product",
+    "what": "Lab-grown diamond jewellery was almost nothing about two years ago. It is now about 12% of retail revenue, sold on both TV and digital channels at an average selling price of around US$250. It has largely replaced natural diamonds in the mix and is lifting average ticket sizes.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Became a real category about 18 months before May 2026 (T3), so around late 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management will not guide. In August it said share 'maybe it will grow 14%, 15%, 16% in the coming years'; in October it said 'I would be unable to give guidance on where the lab grown can go'.",
+     "market": "Presentation cites a global lab-grown diamond market of US$34 billion in 2026 rising to US$92 billion by 2034 (Fortune Business Insights)."
+    },
+    "numbers_note": "The 12% is a share of retail revenue for Q2 FY27, up from about 10% a year earlier and 13% in Q1 FY27. No rupee revenue is stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The category is already 12% of retail revenue (Q2 FY27). Management's August remark points to 14–16% in coming years, which keeps it in the 10–25% band.",
+    "earnings_effect": "Management says margins are slightly better than on natural gemstone, gold or silver jewellery. It also supports gross margin expansion and higher selling prices.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In-house brands contributed 57% of B2C revenue and the lab-grown diamond share rose to 12% of total retail revenue from about 10% a year back, strengthening our differentiation and pricing."
+     },
+     {
+      "doc": "T3",
+      "quote": "So lab-grown category picked almost around 18 months back. And that category was pretty much nil for us in lab-grown diamond."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the margin is slightly better on lab-grown than compared to the natural gemstone or gold jewelry or plain silver jewelry."
+     }
+    ],
+    "watch": "Share slipped from 13% in Q1 to 12% in Q2, and management sees signs of natural diamonds coming back, so the trend may be peaking."
+   },
+   {
+    "name": "Shopify Enterprise digital-first platform (with AI tools)",
+    "kind": "technology",
+    "what": "In Q1–Q2 FY27 the company moved all six retail brands' websites from Salesforce Commerce Cloud to Shopify Enterprise. It also put AI tools into production for content, product scheduling and forecasting. Management calls this the base for becoming a 'digital-first' company rather than a TV retailer. The stabilisation phase hurt traffic and conversion in Q2.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Migration done during Q1 FY27 (April–June 2026); stabilisation completed in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 367.5,
+     "revenue_period": "Q2 FY27 (digital revenue, all channels)",
+     "share_of_sales_pct": 42,
+     "growth_pct": 9.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we continue to work towards our target of digital share at 50% of B2C revenue by Q4 FY27'; return to 9% to 11% revenue growth in FY28.",
+     "market": "Presentation cites immediate addressable markets of about US$14–15 billion (US video/live commerce), US$2–2.5 billion (UK) and about US$3 billion (Germany)."
+    },
+    "numbers_note": "The 42% is digital's share of B2C revenue in Q2 FY27, down from 45% in Q1. Growth is 9.1% per the presentation (P1); the call (T1) says 5.6% in rupee terms. The migration cost about US$2.8 million of revenue in Q2.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Digital revenue was ₹367.5 crore of ₹938 crore in Q2 FY27, about 39% of total sales. The stated target is 50% of B2C revenue.",
+    "earnings_effect": "Negative in the near term: about 100 bps of Q2 EBITDA margin was lost to the Shopify and UK warehouse migrations. Management expects lower long-term technology cost. It says native digital gross margin is higher than TV, but this needs more paid marketing spend.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Based on our internal assessment, the revenue impact in the quarter was approximately USD2.8 million or around 2.8 percentage point of growth."
+     },
+     {
+      "doc": "P1",
+      "quote": "Recent AI-assisted Shopify migration completed in ~6 months at roughly one-third of the earlier website re-platforming cost"
+     }
+    ],
+    "watch": "Digital share fell in Q2 and FY27 guidance was cut, so the promised acceleration in digital growth is not yet proven."
+   },
+   {
+    "name": "Shop LC Germany (European geography)",
+    "kind": "geography",
+    "what": "The company re-entered Germany in 2021 with TV and digital shopping. The business reached EBITDA breakeven for the first time in FY26 and is expected to start adding to group profit in FY27. The Europe segment, which also includes Mindful Souls, is the fastest-growing region.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Re-entered the German market in 2021.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 13,
+     "growth_pct": 5.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Expected to contribute towards profitability from FY27'",
+     "market": "'Immediate TAM: ~$3bn (incl. Austria)'"
+    },
+    "numbers_note": "The Europe segment (Germany plus Mindful Souls) had Q2 FY27 revenue of ₹110 crore, up 18.3% in rupees and 8% in constant currency, and FY26 revenue of ₹404 crore. Germany alone had H1 FY27 revenue of €12.7 million and FY26 revenue of about €27 million; no rupee conversion is given. The 13% is Europe's share of B2C revenue, and 5.8% is Shop LC Germany's Q2 growth.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Europe is 13% of B2C revenue. Germany accounts for €12.7 million of Europe's €19.4 million H1 revenue, which puts Germany alone at roughly 8–9% of B2C.",
+    "earnings_effect": "Losses are narrowing: the H1 FY27 Europe loss was ₹0.7 crore against ₹6.6 crore a year earlier. Q2 Europe EBITDA was ₹(2) crore. Management says it is on track to add to group profit in FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Europe, excluding U.K., delivered the strongest underlying growth. Revenue rose 18.3% to INR110 crores and 8% in constant currency terms, led by 11.5% in units growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "The first half loss narrowed to INR0.7 crores from INR6.6 crores of a year back."
+     },
+     {
+      "doc": "P1",
+      "quote": "Re-entered German market in 2021, expanding international reach"
+     }
+    ],
+    "watch": "Europe was still EBITDA-negative in Q2 FY27, so FY27 profit contribution depends on the seasonal second half."
+   },
+   {
+    "name": "Ideal World (UK acquisition)",
+    "kind": "acquisition",
+    "what": "Ideal World is an acquired UK TV and digital shopping business that now sits alongside TJC. It grew double digits through FY26 and reached EBITDA margins similar to TJC. In Q2 FY27 it was caught up in the Shopify and UK headquarters transitions.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired in the 2023–2026 period, per the presentation timeline.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "H1 FY27 revenue was £12.1 million against UK H1 revenue of £39.6 million; no rupee conversion is given. The 15% growth is for Q4 FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Ideal World is about 31% of UK revenue (£12.1 million of £39.6 million in H1). The UK is 29% of B2C revenue, so Ideal World is roughly 9% of B2C.",
+    "earnings_effect": "Described as having sustained strong EBITDA margins, about the same EBITDA margin as TJC.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "However, underlying performance improved meaningfully, especially Ideal World continued to be strong momentum with a healthy double-digit growth of 15%, while TJC declined by 7%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So as I mentioned, Ideal also was a part of transition of the Shopify as well as the headquarter transition."
+     }
+    ],
+    "watch": "UK revenue fell 7% in constant currency in Q2 FY27, and a shareholder on the call described Ideal World as declining."
+   },
+   {
+    "name": "Mindful Souls (digital-first acquisition)",
+    "kind": "acquisition",
+    "what": "Mindful Souls is an acquired digital-only, high-gross-margin lifestyle brand, sitting in the Europe segment. It was meant to bring digital marketing know-how to the group. Revenue stagnated after the acquisition and a ₹25 crore impairment was taken in FY26. Growth returned in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired in the 2023–2026 period; described in January 2026 as acquired after a run-rate of about US$4 million per quarter.",
+    "numbers": {
+     "revenue_cr": 65,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 12.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In January 2026: single-digit growth from Q1 FY27, then 'get into double-digit growth a few quarters down the road'.",
+     "market": null
+    },
+    "numbers_note": "H1 FY27 revenue of about US$7.7 million converted at 85 per US$, since the documents state no rate. Growth of 12.7% is for Q2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹65 crore in H1 FY27 is roughly 3.5% of the ₹1,855 crore group H1 revenue.",
+    "earnings_effect": "Gross margin is about 77% and FY26 PBT margin was 8.2%. A ₹25 crore impairment was taken in FY26 after the payback estimate stretched from 5 to 7 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Shop LC Germany grew 5.8% and Mindful grew 12.7% year-over-year."
+     },
+     {
+      "doc": "T3",
+      "quote": "So initially, we forecasted that the business will be recover all the invested money within 5 years. Now it is increased to 7 years."
+     },
+     {
+      "doc": "P1",
+      "quote": "Both acquisitions delivered profitably in FY26 (8.2% PBT margin and completed turnaround respectively), now growth contributors"
+     }
+    ],
+    "watch": "The presentation flags lower recurring subscription revenue because of reduced customer acquisition."
+   },
+   {
+    "name": "In-house brands scale-up",
+    "kind": "product",
+    "what": "Own brands have risen from 26% of B2C revenue in FY24 to 57% in Q2 FY27, after the brand list was streamlined from 33 to 16. Management says brand ownership captures margin a licensor used to take and gives it pricing control. It wants eventually to sell its own brands through third-party retailers, but is 'not there yet'.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Crossed 50% of B2C sales during FY26, about a year ahead of target.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 57,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Brands Targeting 60%+ of B2C revenue by FY27 (from 48.8%)'",
+     "market": null
+    },
+    "numbers_note": "The 57% is a share of B2C revenue for Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Own brands are already 57% of B2C revenue, with a stated target of 60%+ by FY27.",
+    "earnings_effect": "Management says a higher own-brand share lifts gross margin and is margin accretive.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Higher in-house brand contribution strengthens customer engagement, improves sourcing efficiencies, supports pricing discipline and lifts gross margins."
+     },
+     {
+      "doc": "P1",
+      "quote": "Brands Targeting 60%+ of B2C revenue by FY27 (from 48.8%);"
+     }
+    ],
+    "watch": "Third-party distribution of the brands depends on customer pull that management admits it does not yet have."
+   },
+   {
+    "name": "US jewellery casting line (tariff workaround)",
+    "kind": "capacity",
+    "what": "In Q3 FY26 the company started casting jewellery in the US, finishing it in India and shipping it back. A customs ruling lets it pay the 5.5% tariff only on the value added, not on the casting. This protects US gross margins against tariffs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Operationalised in Q3 FY26 (October–December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and tariff measure, not a revenue line, and no size is stated.",
+    "earnings_effect": "Mitigates tariff cost on US jewellery and supports margins. In Q3 FY26 overall product costs still rose 489 bps from tariffs on other products.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So in this case, we are paying 5.5% tariff only on the value addition, not on the casting component."
+     }
+    ],
+    "watch": "The benefit depends on a specific customs ruling and on US tariff policy, which management calls uncertain."
+   },
+   {
+    "name": "UK single-site headquarters and warehouse",
+    "kind": "capacity",
+    "what": "In Q2 FY27 the UK consolidated four warehouses and two studios into one large leased site, costing about ₹36 crore of capex. Management expects efficiency and order-clubbing benefits. In the near term, inventory went temporarily offline and sales were hurt.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Lease signed around February 2026; move done in Q2 FY27, with the transition 'still continuing'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 36,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an efficiency project, not a revenue line.",
+    "earnings_effect": "A drag on Q2 FY27, part of the 100 bps migration hit to EBITDA margin. Management expects operational cost savings later.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the same time, in the U.K., we consolidated 4 warehouses and 2 studios into a single site."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that we have invested around INR36 crores over there."
+     }
+    ],
+    "watch": "Management said the UK move is 'not fully there', so the disruption may extend into the peak season."
+   },
+   {
+    "name": "Live streaming on social platforms and OTT apps",
+    "kind": "product",
+    "what": "The company is taking its 24/7 live TV selling format onto TikTok, YouTube and Instagram in the US. It also runs apps on OTT platforms such as Roku and Fire TV. Management names these as the second and third growth drivers after digital.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as recently launched in August 2026.",
+    "numbers": {
+     "revenue_cr": 17,
+     "revenue_period": "Annual run-rate stated in August 2026 (live streaming only)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "'Global livestream e-commerce is growing at a ~41% CAGR industry-wide'"
+    },
+    "numbers_note": "About US$2 million converted at 85 per US$, since no rate is stated. No OTT revenue figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At about ₹17 crore against ₹3,856 crore of trailing sales, live streaming is under 0.5%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "That we have launched on TikTok, on YouTube, on Instagram in U.S. and then we are getting customer engagement with that."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's still small. It's still just about $2 million business for us. But we see that as a growth driver for future for us."
+     }
+    ],
+    "watch": "It is very small today and management gives no path to scale."
+   },
+   {
+    "name": "Wellness and supplements category",
+    "kind": "product",
+    "what": "The company has started selling wellness and supplement products to its US audience, tied to demand around weight-management drugs. These are currently sourced from third parties. Management has also named beauty and supplements as possible acquisition areas.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown as a new engagement format in the 2026 presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Wellness & supplements — riding rising US demand around popular weightmanagement drug categories; currently third-party sourced, own-label potential once the category scales"
+     }
+    ],
+    "watch": "Third-party sourcing means none of the group's vertical-integration margin advantage applies yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-05",
+    "kind": "technology_tie_up",
+    "with": "Shopify (Shopify Enterprise)",
+    "what": "Move of all group e-commerce sites from Salesforce to Shopify Enterprise.",
+    "opens": "A single platform across six brands, a unified customer view, native AI and marketing integrations, and faster launches of brands and geographies.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the quarter, we have successfully migrated all our key e-commerce platforms from Salesforce to Shopify Enterprise e-com platform."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Consumers in key markets are trading down to lower price points.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Unit rose 4.8%, while the average selling price was 8.4% lower as consumer moved to lower price point."
+   },
+   {
+    "condition": "UK consumer demand is weakening sharply.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And in October, consumer confidence recorded its sharpest monthly fall since 2020."
+   },
+   {
+    "condition": "Viewers are leaving linear TV for digital platforms.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For television, there is some attrition in the television homes."
+   },
+   {
+    "condition": "India–UK and India–EU free trade agreements lower duties on jewellery exports from India.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Over time, the India, U.K. FTA offer further upside through lower duties, sourcing flexibility and margin improvement."
+   },
+   {
+    "condition": "A weaker rupee inflates reported revenue. Management expects less of this benefit in the second half.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Currency was significant tailwind."
+   }
+  ],
+  "summary": "Vaibhav Global's new elements are mostly extensions of its TV-and-digital jewellery retail model rather than new businesses. The biggest is lab-grown diamond jewellery, which went from almost nothing about two years ago to about 12% of retail revenue, at slightly better margins. Own brands have also risen to 57% of B2C revenue. The company completed a Shopify-based re-platforming to become 'digital-first', but it cost about US$2.8 million of revenue and roughly 100 bps of EBITDA margin in Q2 FY27, and digital share fell to 42%. Germany, together with the acquired Mindful Souls and Ideal World, adds growth, and Germany is close to contributing profit, but Europe was still EBITDA-negative in Q2. Smaller bets include live streaming (about US$2 million), supplements and a US casting line that works around tariffs. Compared with earlier calls, the latest call (T1) cut FY27 revenue growth guidance from 9–11% to 7–9% and dropped the planned 50–100 bps margin expansion; FY28 is still guided at 9–11%. Still unproven: whether the new platform actually lifts digital growth, whether lab-grown share keeps rising, and whether the UK recovers.",
+  "nothing_new_because": null
+ }
+}

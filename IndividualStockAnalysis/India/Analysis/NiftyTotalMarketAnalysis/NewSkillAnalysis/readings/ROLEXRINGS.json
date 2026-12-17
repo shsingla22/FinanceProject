@@ -1,0 +1,589 @@
+{
+ "symbol": "ROLEXRINGS",
+ "stamp": "4c8760648d74ebfd6cff0e2dff74ec07",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:12",
+ "usage": {
+  "input": 129349,
+  "output": 10971,
+  "seconds": 87
+ },
+ "cost_usd": 0.7368159999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1274.0,
+   "sales_prev_ttm_cr": 1107.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 389.0,
+   "sales_growth_latest_quarter": 0.43542435424354253,
+   "opm_pct": 24.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 811
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851417",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739059",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634243",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534512",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447603",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845304",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727329",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Rolex Rings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435005",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435011",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Update with regard to modification in Reclassification of Promoter requests received by addition of name of Mr. Sanjay Bhagwanji Bole. There is no change in the outcome filed yesterday other than the one mentioned here'.",
+    "doc_id": "106436774",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106436778",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Application to Stock Exchanges for Reclassification of Promoters under Regulation 31A of the SEBI LODR Regulations.",
+    "doc_id": "106444310",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'SAST DISCLOSURE FOR CREATION OF PLEDGE'.",
+    "doc_id": "106486863",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Update on Right of Recompense Matter",
+    "doc_id": "106493371",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106503789",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Rolex Rings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526476",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Disclosure of material issue — Rolex Rings Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106550252",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551580",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Final Settlement for Right of Recompense",
+    "doc_id": "106576457",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.",
+    "doc_id": "106598599",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Rolex Rings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626180",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106654593",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Copy of Certified True copy of resolution passed by Board of Directors and Shareholders Resolution passed for Approval of Buyback of Equity shares of the Company'.",
+    "doc_id": "106655075",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Buyback — Letter of Offer along with Tender Forms and Share Transfer Form for the Buyback",
+    "doc_id": "106686977",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106710080",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Buyback — Extinguishment of Equity shares pursuant to Buyback",
+    "doc_id": "106719576",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Rolex Rings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726028",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Update regarding Investor Conference to be attended by Management of the company'.",
+    "doc_id": "106728650",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Letter to shareholders who have not registered their email address with RTA or Depositories",
+    "doc_id": "106767145",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Updates — Updates on Conference to be attended by officials of Company.",
+    "doc_id": "106779623",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Updates on Group Meeting with Investors",
+    "doc_id": "106791341",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Resignation — Resignation of Hardik Dhimantbhai Gandhi as Company Secretary & Compliance Officer of the company w.e.f. October 07, 2026.",
+    "doc_id": "106809514",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Rolex Rings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843941",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Mentioning Meeting Commencement time in Covering Letter as per Stock Exchange Requirement'.",
+    "doc_id": "106846958",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rolex Rings makes hot-forged and machined bearing rings and automotive components such as gear blanks, ring gears, wheel hubs and shafts at three plants in Rajkot, Gujarat. It sells to global and Indian bearing makers and to automotive Tier-1 suppliers and OEMs. In Q2 FY27, component sales were ₹330 crore: auto components ₹177 crore (54%) and bearing rings ₹153 crore (46%). Exports were 51% of component sales. FY26 revenue from operations was ₹1,143.5 crore, and the company runs at about 65% of its 165,000 MTPA forging capacity.",
+  "new": [
+   {
+    "name": "Auto component exports to new plants of existing European customers in the US, Mexico and Europe",
+    "kind": "customer_class",
+    "what": "Last fiscal the company won programmes to supply plants of existing customers that it did not supply before, mainly European customer groups with plants in the US, Mexico, Canada and Europe. These programmes are now ramping up. Further new customer plants start supply in Q3 and early Q4 FY27. Together with US customers returning after the tariff pause, this drove auto component exports up 89% to ₹129 crore in Q2 FY27, and auto components are now the larger segment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Orders won in FY26; ramp-up from Q1 FY27; more plants start in Q3-Q4 FY27",
+    "numbers": {
+     "revenue_cr": 129,
+     "revenue_period": "Q2 FY27 (auto component exports, all customers)",
+     "share_of_sales_pct": null,
+     "growth_pct": 89,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 auto components overall business above INR550 crores (later INR575-600 crores); at least 20%-22% yearly growth in auto components; INR160-165 crores revenue from new and pending programmes to be added in FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹129 crore covers all auto component exports, not only the new plants. The documents do not separate revenue from the new programmes. The FY27 auto component target moved within the same call (T1) from ₹550 crore to ₹600-625 crore and then to ₹575-600 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management (T3) expects ₹160-165 crore of revenue from new and pending programmes in FY27. That is about 13% of the ₹1,274 crore trailing sales, with peak ramp-up stated for FY28-FY29.",
+    "earnings_effect": "Higher margin than the existing mix. The CFO puts auto component EBITDA at 20-25%, against 18-22% for traditional bearing rings, and expects FY28 EBITDA margin about 50-75 bps above FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "With few of the European customers, we have not present in their U.S. and Mexico-based plant, which we got the program -- which we got the orders in the previous fiscal."
+     },
+     {
+      "doc": "T1",
+      "quote": "Within auto components, exports grew by 89% to INR129 crores, while domestic auto components grew by 29% to INR48 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "INR160 crores, INR165 crores revenue would be added apart from my existing business."
+     }
+    ],
+    "watch": "Growth depends on a few European and US customer groups, a couple of US programmes are still on hold, and freight costs are not passed through to customers."
+   },
+   {
+    "name": "Defence and aerospace forgings",
+    "kind": "business_line",
+    "what": "The company has obtained registrations and initial approvals in defence and aerospace. It is working with a senior consultant and targeting round and hot-forged parts, including certain engine and transmission parts, that suit its existing lines. This would be a new end-market for the company.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Registrations initiated around mid-2026; consultant engaged about 1.5 months before the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect revenue from this segment over the next 12-18 months",
+     "market": null
+    },
+    "numbers_note": "The November 2026 presentation (P1) says revenue is expected over the next 12 months. The latest call (T1) says 12-18 months, and the CFO said a significant number is unlikely within 12 months.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or market figure for this segment.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also building a new growth avenue for the medium term, and we have received some registrations, initial approvals in the sectors of defense and aerospace, and we expect revenue from this segment over the next 12-18 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "As I told you, that it, we are very much in a primary stage. It would be difficult to have a significant number or a considerable number at least in next 12 months."
+     }
+    ],
+    "watch": "There are no orders yet, management will not name the applications, and the timeline has already been stretched from 12 to 12-18 months."
+   },
+   {
+    "name": "Larger bearing rings for wind and industrial bearings from localising Indian bearing makers",
+    "kind": "product",
+    "what": "Domestic bearing makers are adding capacity for bigger and industrial bearings that they used to import. The company is receiving enquiries for larger rings used in wind and industrial equipment. One customer's Gujarat plant has given it 3-4 industrial components, and another domestic customer that diversified into industrial bearings has received samples. Management expects good numbers only from FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Enquiries and component uploads from late 2025; revenue expected in FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in fiscal 2028, we are expecting some good numbers for these kind of components",
+     "market": "Domestic addressable hot-forged bearing ring market about INR1,600-1,800 crores, of which the company holds about 30% (T3)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is given for larger rings. Only the overall domestic addressable market is stated.",
+    "earnings_effect": "Management says these rings carry better margins than its traditional bearing rings, similar to auto components.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeing inquiries for larger bearing rings used in wind and industrial equipment, which carry better margins than our traditional rings."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in the coming quarters, not there in this fiscal, but in fiscal 2028, we are expecting some good numbers for these kind of components, which are mainly there into bearing ring segment and other industrial segments."
+     },
+     {
+      "doc": "T5",
+      "quote": "So, they have already uploaded 3 to 4 components to us and it would be an industrial application."
+     }
+    ],
+    "watch": "Development and testing take a long time, and management says availability of raw material is the constraint for larger rings."
+   },
+   {
+    "name": "Joint venture or acquisition to add value-added processes in India",
+    "kind": "partnership",
+    "what": "The company is looking for an overseas partner with value-added processing expertise and ready OEM customers. The aim is to bring those processes to its Indian facilities, raising utilisation and giving direct access to OEMs it does not now supply. A global agency has been appointed to evaluate partners.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agency appointed by August 2026; still early stage in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe down the line, in 6 to 9 months, we will be having a something positive turnaround on that front (August 2026)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No partner, deal size or revenue figure is stated.",
+    "earnings_effect": "Management says it will need a good amount of investment. The effect on margins is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we continue to explore inorganically to add value-added processes in India, which is remain at an early stages of now, but we have appointed a global agency to help us to evaluate partners."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have already appointed one global agency to explore this thing, and maybe down the line, in 6 to 9 months, we will be having a something positive turnaround on that front."
+     }
+    ],
+    "watch": "No counterparty has been identified, and the step taken so far is only appointing an adviser."
+   },
+   {
+    "name": "New commercial vehicle and off-highway customers, including Dana through a customer's acquisition",
+    "kind": "customer_class",
+    "what": "An existing major auto customer acquired a commercial and heavy vehicle division (Dana). The company has held senior meetings to supply larger, higher-volume parts to it. The company is also in talks with Tier-1 suppliers in Europe and a new US customer for commercial vehicle and industrial products. FY27 guidance excludes the Dana opportunity.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Initial dialogues around mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will take maybe from now, maybe 12 to 18 months minimum (August 2026)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or revenue estimate is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But on the revenue front, or rather coming to the same on paper, it will take maybe from now, maybe 12 to 18 months minimum."
+     },
+     {
+      "doc": "T2",
+      "quote": "One customer is already almost on the verge of finalization in Europe, and another one in the US also, we are talking with."
+     }
+    ],
+    "watch": "Validating a new customer takes 15-18 months or more, and nothing has been awarded yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-13",
+    "what": "New nomination for about ₹60 crore of annualised business, with commercial supply from February 2026",
+    "customer": null,
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "Even best recently we already got one nomination of 60 crore annualized business only that before 10-15 days."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "New order for a key auto customer's new plants, plus incremental orders on existing programmes",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And for the other customer, where we got a new order for the new plants, an incremental order for the existing programs also"
+   },
+   {
+    "date": "2026-02-10",
+    "what": "New customers added in Mexico and the USA, starting mid-FY27, and one more starting Q3 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We have also added one customer from Mexico and one in from USA that would be starting somewhere about mid of fiscal 27 and one customer in quarter three of fiscal 27."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-05; stated only as a monthly run-rate of ₹120-125 crore for H2 FY27, not as a total backlog",
+   "doc": "T1",
+   "quote": "On our order book, for the coming H2 FY27, our order book remains strong in the range of INR120 crores-INR125 crores per month."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Unnamed global agency, appointed to find JV or acquisition partners",
+    "what": "Search for an overseas partner to bring value-added processes to India",
+    "opens": "Value-added processing and direct OEM access",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have already appointed one global agency to explore this thing, and maybe down the line, in 6 to 9 months, we will be having a something positive turnaround on that front."
+   },
+   {
+    "date": "2026-11-05",
+    "kind": "partnership",
+    "with": "Unnamed senior defence and aerospace consultant",
+    "what": "Advisory work to enter defence and aerospace forgings",
+    "opens": "Defence and aerospace end-market",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are working with one of the very senior consultants in this area, and our focus is on round and hot forge components that suit our existing facilities."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US Section 232 duty of 25% on the company's products, which customers have accepted; earlier IEEPA tariff refunds gave a one-time ₹18 crore revenue benefit in Q2 FY27",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "So, in our product, it is 25% as of now, which my customers have also accepted."
+   },
+   {
+    "condition": "Ocean freight about 3x normal and higher fuel costs after the West Asia conflict; freight is not passed through to customers, though rates started easing in October 2026",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our customer contracts pass through raw material and foreign exchange movements, but not freight, so a spike of these kind of sets with us in the first instance."
+   },
+   {
+    "condition": "Indian bearing makers localising bigger bearings they used to import",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "They are also expanding into different range, bigger size of rings, and they are expanding their capacity for producing more bearings domestically, which earlier they might have imported from their principals or from China."
+   },
+   {
+    "condition": "India-EU trade deal prompting European customers to source more from India",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "they have already indicated that they would like to source more from India"
+   },
+   {
+    "condition": "Weak industrial bearing demand in Europe",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "bearing ring exports were broadly flat at INR38 crores, as industrial demand in Europe remains soft."
+   }
+  ],
+  "summary": "The one new thing already visible in the numbers is auto component exports to plants of existing European customer groups in the US, Mexico and Europe that the company did not supply before. Helped by US customers returning, auto component exports rose 89% to ₹129 crore in Q2 FY27. Management expects ₹160-165 crore from new and pending programmes in FY27, about 13% of trailing sales of ₹1,274 crore, and at least 20-22% yearly growth in auto components. These parts carry higher margins than traditional bearing rings, and management guides FY28 EBITDA margin about 50-75 bps above FY27. Everything else is early: defence and aerospace has only registrations and approvals; larger wind and industrial rings are at enquiry and sample stage with revenue expected only in FY28; and the joint venture or acquisition search and the Dana opportunity have no counterparty, order or value yet. Q2 FY27 also included a one-time ₹18 crore tariff refund, and the ocean freight spike is a cost the company currently absorbs.",
+  "nothing_new_because": null
+ }
+}

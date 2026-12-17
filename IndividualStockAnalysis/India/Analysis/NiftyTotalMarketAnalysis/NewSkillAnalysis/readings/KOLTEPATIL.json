@@ -1,0 +1,692 @@
+{
+ "symbol": "KOLTEPATIL",
+ "stamp": "090ebd6d1729ccb5dd232061369d8116",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:50",
+ "usage": {
+  "input": 36632,
+  "output": 8817,
+  "seconds": 72
+ },
+ "cost_usd": 0.322868,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1767.85,
+   "sales_prev_ttm_cr": 1289.36,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 334.37,
+   "sales_growth_latest_quarter": 1.4114380499062458,
+   "opm_pct": -0.09,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 930
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-24",
+    "title": "Investor presentation",
+    "doc_id": "106869609",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735657",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Kolte - Patil Developers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437410",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 11, 2025.",
+    "doc_id": "106437935",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Board and Leadership changes to Unlock Next Phase of Growth\".",
+    "doc_id": "106438018",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Q2 & H1 FY26 Financial Results Presentation \".",
+    "doc_id": "106438105",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Q2 & H1 FY26 Financial Results Presentation",
+    "doc_id": "106438106",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106438137",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Resignation — Resignation of Atul Bohra as Chief Executive Officer of the company w.e.f. November 11, 2025.",
+    "doc_id": "106438138",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Update on the Post-Results Conference Call'.",
+    "doc_id": "106438186",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106454150",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates for Outcome of Debenture Allotment Committee allotment of Non-Convertible Debentures",
+    "doc_id": "106461736",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106481388",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated January 14, 2026, titled \"Kolte-Patil signs a 5 acres joint development project in Bhugaon, Pune.\".",
+    "doc_id": "106497189",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Operational Update for Q3 & 9M FY26'.",
+    "doc_id": "106497644",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Financial Results for the quarter and nine months ended on 31 December 2025",
+    "doc_id": "106521904",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Q3FY26 Financial Results\".",
+    "doc_id": "106522038",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Update on the Post-Results Conference Call'.",
+    "doc_id": "106522198",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106522369",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Kolte - Patil Developers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522389",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Disclosure under Regulation 30'.",
+    "doc_id": "106581084",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Operational Update for Q4 & FY26\".",
+    "doc_id": "106592008",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Kolte - Patil Developers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and other items of outcome of board meeting",
+    "doc_id": "106636599",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Audited financials results for the quarter and year ended 31 March 2026'.",
+    "doc_id": "106636700",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Utilisation of Funds — Utilisation of Funds",
+    "doc_id": "106636751",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Q4 & FY26 Financial Results\".",
+    "doc_id": "106636815",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates - Results presentation",
+    "doc_id": "106636816",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106636886",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106636887",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Update on the Post-Results Conference Call",
+    "doc_id": "106637177",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Secretarial Compliance Report under Regulation 24A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the year ended 31 March 2026'.",
+    "doc_id": "106643726",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — ''.",
+    "doc_id": "106654977",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Updates — 'Update on earlier disclosure given on 04 June 2026 with respect to GST intimation'.",
+    "doc_id": "106668710",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Intimation of early and full redemption of Non-convertible Debentures (secured and unlisted)",
+    "doc_id": "106681558",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Communication to Shareholders regarding the web link of Annual report for FY 2025-26 '.",
+    "doc_id": "106689502",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Operational Update for Q1 FY27\".",
+    "doc_id": "106702124",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Appointment — Appointment of Mr Girish Vanvari as Independent Director of the company w.e.f. July 29, 2026.",
+    "doc_id": "106712700",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates - appointment of cost auditor for FY2026-27",
+    "doc_id": "106712701",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Kolte-Patil Developers announces a landmark Mumbai expansion with the signing of six projects totalling Rs. 6000 crore in GDV, marking a defining milestone in the Company's growth journey\".",
+    "doc_id": "106727817",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — -Outcome of the Meeting of the Board of Directors of the Company held on 10 August 2026",
+    "doc_id": "106734748",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Kolte - Patil Developers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734784",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Utilisation of Funds — Submission of Statement under Regulation 32 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106734814",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Q1 FY27 Financial Results\".",
+    "doc_id": "106735656",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Update on the Post-Result Conference Call'.",
+    "doc_id": "106735692",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Appointment — Appointment of Mr Hrishikesh Parandekar as Chief Executive Officer of the company w.e.f. August 24, 2026.",
+    "doc_id": "106749715",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Press Release - Kolte-Patil Appoints Mr. Hrishikesh Parandekar as Chief Executive Officer to Drive its Next Phase of Growth\".",
+    "doc_id": "106749767",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Grant of Stock Options '.",
+    "doc_id": "106754318",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Kolte-Patil Developers Marks its Strongest-ever Launch Performance with Sales of over Rs. 600 crore in 60 hours at Vyana at The Reserve , Pune\".",
+    "doc_id": "106777223",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Operational Update for Q2 & H1 FY27'.",
+    "doc_id": "106815245",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Kolte - Patil Developers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842844",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — submission of Unaudited Standalone and Consolidated Financial Results for the quarter and six months ended 30 September 2026 along with Limited Review Report",
+    "doc_id": "106842893",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press release on Q2 & H1 FY27 Financial Results\".",
+    "doc_id": "106842939",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Update on Post-Results Conference Call'.",
+    "doc_id": "106842994",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kolte-Patil Developers is a residential real estate developer. It builds and sells homes, mainly in Pune, with a smaller and growing presence in Mumbai and a very small one in Bengaluru. It sells under two brands: 'Kolte-Patil' for mid-premium and premium homes, and '24K' for premium luxury homes. Its largest single asset is the 400+ acre Life Republic township near Hinjewadi, Pune. In Q1 FY27 pre-sales were Rs 617 crore, split as follows: Life Republic Rs 212 crore, the rest of Pune Rs 220 crore, Mumbai Rs 183 crore (about 30%) and Bengaluru Rs 2 crore. Revenue is booked on project completion, so reported sales swing widely: Rs 937 crore total income in Q1 FY27 against Rs 334 crore of sales in Q2. The documents give no regional split of reported revenue.",
+  "new": [
+   {
+    "name": "Scaled-up Mumbai society redevelopment platform (six new projects, ~Rs 6,000 crore GDV)",
+    "kind": "geography",
+    "what": "In August 2026 the company added six society redevelopment projects in Mumbai's western and central suburbs and in Navi Mumbai. Together they have an estimated gross development value (GDV) of about Rs 6,000 crore and about 2 million sq ft of saleable area. The company has worked in Mumbai since 2013, but this deal multiplies its Mumbai pipeline; before it, Mumbai GDV in the project portfolio stood at Rs 8,900 crore. Mumbai already contributed about 30% of Q1 FY27 pre-sales at roughly Rs 19,123 per sq ft, more than twice the Pune average, and the company now calls the region a priority market.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "August 2026 (Mumbai entry in 2013)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 6000,
+     "capex_cr": null,
+     "target": "Mumbai – Re-development & portfolio expansion",
+     "market": null
+    },
+    "numbers_note": "Rs 6,000 crore is estimated GDV, meaning the expected sale value over the life of the projects, not revenue. It is 'based on current estimates' and on current FSI norms. Mumbai pre-sales in Q1 FY27 were Rs 183 crore out of Rs 617 crore. The GDV by project is: Santacruz ~1,930, Andheri Lokhandwala ~1,420, Oshiwara ~800, Versova ~750, Ghatkopar ~600 and Vashi ~500 (Rs crore).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The six projects' ~Rs 6,000 crore GDV is about 3.4 times trailing four-quarter sales of Rs 1,768 crore. Even spread over several years, they could form a double-digit share of sales. Revenue is recognised only on completion, and no launch or completion timing is given, so the band is a judgement rather than a computed figure.",
+    "earnings_effect": "Not stated for these projects. The company describes Mumbai society redevelopment as having 'lower capital intensity', and Mumbai realisations are much higher per sq ft. Margins for the projects are not given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Landmark addition of 6 redevelopment projects in Mumbai (GDV - ~Rs.6,000 Cr)"
+     },
+     {
+      "doc": "P2",
+      "quote": "Mumbai accounted for approximately ~30% of sales value, underscoring its growing importance within the portfolio."
+     },
+     {
+      "doc": "P1",
+      "quote": "Scaled re-entry in Mumbai with ~Rs 6,000 Cr GDV across 6 projects"
+     }
+    ],
+    "watch": "Society redevelopment needs approvals and tenant consent before launch, and no launch dates are given, so the conversion of this GDV into sales and recognised revenue is unproven and could take years."
+   },
+   {
+    "name": "Premium and luxury product push (24K brand, 'Vyana at The Reserve' launch)",
+    "kind": "product",
+    "what": "The company is shifting its mix toward premium and luxury homes in its core markets and is unlocking premium legacy land parcels. In September 2026 its 'Vyana at The Reserve' launch in Pune sold over Rs 600 crore in 60 hours, which it calls its strongest-ever launch. Average realisation rose 29% year on year in Q1 FY27, and H1 FY27 pre-sales were a record, up 27%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26–FY27 (24K brand existed earlier; Vyana launched September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 29,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch premium/luxury projects",
+     "market": "Share of sales of homes priced above Rs 1 crore rose from 30% in H1 CY23 to 54% in H1 CY26"
+    },
+    "numbers_note": "The 29% growth is average realisation per sq ft in Q1 FY27 against Q1 FY26 (Rs 9,442 vs Rs 7,337), not revenue growth. The 'over Rs 600 crore' for Vyana is pre-sales (bookings), not recognised revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Vyana launch alone booked over Rs 600 crore, about a third of trailing sales of Rs 1,768 crore. That revenue will be recognised only on completion, on a timeline not stated, so a 10–25% contribution in any one year is a judgement.",
+    "earnings_effect": "The company attributes higher realisations to price revisions and premium mix. Project margins for the premium launches are not stated.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Strongest-ever Launch Performance with Sales of over Rs. 600 crore in 60 hours"
+     },
+     {
+      "doc": "P2",
+      "quote": "Average realization rose 29% YoY, driven by strategic price revision across projects and a higher contribution from Mumbai projects"
+     },
+     {
+      "doc": "P1",
+      "quote": "Movement towards premium and luxury in core markets"
+     }
+    ],
+    "watch": "Strong launch bookings must still convert into collections and completed, recognised revenue, and premium demand may not hold across future launches."
+   },
+   {
+    "name": "Blackstone as 40% shareholder and institutional platform",
+    "kind": "partnership",
+    "what": "In FY26 Blackstone acquired a 40% stake in two steps: a preferential allotment of new shares and a secondary purchase from the existing promoters. Since then the board has been reconstituted, the executive team rebuilt and an institutional growth strategy set out. The company presents Blackstone's capital, deal-making ability and governance as what lets it scale faster, including through acquisitions.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Aim to be top tier capital allocator in the industry through relentless focus on capital efficiency",
+     "market": null
+    },
+    "numbers_note": "The stake is 40%. The transaction value is not given in these documents. The FY26 cash flow shows Rs 397 crore of equity subscription. The company reports a net cash position of Rs 466 crore in P1 and Rs 417 crore at Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a shareholder and capital partnership, not a revenue line. The documents give no revenue attributable to it.",
+    "earnings_effect": "Not stated directly. The management guardrails for acquisitions are '~25%+ pre-tax IRR & ~20%+ EBITDA margin'.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "In FY26, the Company entered into a strategic partnership with global investment firm Blackstone with the latter acquiring a 40% stake in the Company"
+     },
+     {
+      "doc": "P1",
+      "quote": "Access to capital paired with revamped executive team and governance"
+     }
+    ],
+    "watch": "The transition has run through a CEO exit, a new CEO from August 2026, and four straight quarters with no results conference call, so execution under the new set-up is still unproven."
+   },
+   {
+    "name": "Inorganic growth and entry into new markets via developer partnerships",
+    "kind": "business_line",
+    "what": "Management lists 'Inorganic Growth' as a third growth vector. It covers opportunistic acquisitions and expanding into new markets through strategic partnerships with other developers. No such acquisition or new-market partnership is disclosed in the documents yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "November 2026 investor presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Attractive returns (~25%+ pre-tax IRR & ~20%+ EBITDA margin)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No deal, value or target market is stated, so there is nothing to size it by.",
+    "earnings_effect": "Management's guardrails target ~20%+ EBITDA margin and ~25%+ pre-tax IRR on such deals.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expand into new markets through strategic partnerships with other developers"
+     },
+     {
+      "doc": "P1",
+      "quote": "Attractive returns (~25%+ pre-tax IRR & ~20%+ EBITDA margin)"
+     }
+    ],
+    "watch": "This is a stated intent with no step taken; deals may not materialise or meet the guardrails."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-06",
+    "what": "Signing of six society redevelopment projects in Mumbai and Navi Mumbai, ~2 mn sq ft saleable",
+    "customer": null,
+    "value_cr": 6000,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "Kolte-Patil Developers announces a landmark Mumbai expansion with the signing of six projects totalling Rs. 6000 crore in GDV, marking a defining milestone in the Company's growth journey"
+   },
+   {
+    "date": "2026-01-14",
+    "what": "Joint development agreement for a ~5 acre project in Bhugaon, Pune, later launched as 'The Winds' (0.47 mn sq ft, GDV Rs 330 crore)",
+    "customer": null,
+    "value_cr": 330,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Kolte-Patil signs a ~5 acres joint development project in Bhugaon, Pune."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Blackstone (BREP Asia III India Holding Co VII Pte. Ltd.)",
+    "what": "Acquired a 40% stake through a preferential allotment and a secondary purchase from the promoters",
+    "opens": "Deeper capital, institutional governance and acquisition capability to scale faster",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "In FY26, the Company entered into a strategic partnership with global investment firm Blackstone with the latter acquiring a 40% stake in the Company"
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Six Mumbai housing societies (redevelopment)",
+    "what": "Redevelopment rights for six society projects in Santacruz, Andheri Lokhandwala, Oshiwara, Versova, Ghatkopar and Vashi",
+    "opens": "A much larger Mumbai and Navi Mumbai pipeline",
+    "value_cr": 6000,
+    "doc": "P2",
+    "quote": "Added six redevelopment projects across Mumbai's Western and Central suburbs and Navi Mumbai"
+   },
+   {
+    "date": "2026-01-14",
+    "kind": "joint_venture",
+    "with": "Landowner in Bhugaon, Pune (not named)",
+    "what": "~5 acre joint development project",
+    "opens": "A new Pune micro-market project, launched as 'The Winds'",
+    "value_cr": 330,
+    "doc": "F012",
+    "quote": "Kolte-Patil signs a ~5 acres joint development project in Bhugaon, Pune."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Consolidation toward Grade-A developers, whose share of supply in the top 7 cities rose from 28% (CY21) to 45% (CY25)",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The Market is Consolidating and Shifting to Quality"
+   },
+   {
+    "condition": "Premiumisation: homes priced above Rs 1 crore rose from 30% to 54% of sales (H1 CY23 to H1 CY26)",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Demand shifting to quality product and organised players"
+   },
+   {
+    "condition": "Long-term housing demand drivers: urban population growth, a rising share of people aged 30-59 and low mortgage-to-GDP",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Structural Tailwinds underpin Long-term Housing Demand"
+   }
+  ],
+  "summary": "The genuinely new thing is a Blackstone-led reset. Blackstone took a 40% stake in FY26, after which the board and management were rebuilt and the company set out an institutional growth strategy. Its first visible results are a step-up in Mumbai, where six society redevelopment projects worth about Rs 6,000 crore of GDV were added in August 2026, about 3.4 times trailing sales of Rs 1,768 crore, and a premium and luxury push. That push includes the Vyana launch, which booked over Rs 600 crore in 60 hours, and a 29% rise in Q1 FY27 average realisation. Today these show up in bookings: Mumbai was about 30% of Q1 FY27 pre-sales, and H1 FY27 pre-sales were a record, up 27%. Recognised revenue, booked on completion, is still lumpy: Rs 937 crore of total income with a 22% adjusted EBITDA margin in Q1 FY27, then Rs 334 crore of sales at a 0% operating margin in Q2. If executed, the Mumbai pipeline and premium launches could each become a double-digit share of sales within about three years. The company has stated acquisition guardrails of ~20%+ EBITDA margin, but gives no project-level margins. Still unproven: the timing of Mumbai redevelopment approvals and completions, whether premium demand holds, any acquisition or new-market partnership (still only an intent), and pending GST demand and show-cause notices in Mumbai (F019, F030, F031). No results conference call has been held for four quarters, and no call transcript is available among these documents.",
+  "nothing_new_because": null
+ }
+}

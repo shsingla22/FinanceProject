@@ -1,0 +1,554 @@
+{
+ "symbol": "LXCHEM",
+ "stamp": "efb4d4dae01d843defc888b55836a325",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:43",
+ "usage": {
+  "input": 71396,
+  "output": 11926,
+  "seconds": 96
+ },
+ "cost_usd": 0.524104,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3505.0,
+   "sales_prev_ttm_cr": 2889.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1083.0,
+   "sales_growth_latest_quarter": 0.5471428571428572,
+   "opm_pct": 10.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 833
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865956",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106723462",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647026",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519758",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848878",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716218",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Submission of financial results for the period ended 30-Sep-2025 in Machine Readable Form / Legible copy. '.",
+    "doc_id": "106466821",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Press Release — a press release dated December 26, 2025, titled \"Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )\".",
+    "doc_id": "106479124",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Disclosure regarding fulfilment of payment obligations relating to Commercial Paper issued dated September 30, 2025 .'.",
+    "doc_id": "106481323",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on January 29, 2026,",
+    "doc_id": "106512011",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — Re-Appointment of Dr. Rajiv Banavali (DIN: 09128266) as an Independent Director of the Company for a second term of two years from May 18, 2026, till May 17, 2028.",
+    "doc_id": "106512016",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Laxmi Organic Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512036",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Machine Readable Financial Results for the period ended 31-Dec-2025 '.",
+    "doc_id": "106521137",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Laxmi Organic Industries Limited has submitted a Disclosure relating to litigation update.",
+    "doc_id": "106552824",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Laxmi Organic Industries Limited has submitted Disclosure for Allotment of 63,694 Equity shares of Rs. 2 each, issued and allotted pursuant to the exercise of options under Laxmi- Employee Stock Option Plan 2020 (\"ESOP 2020\")",
+    "doc_id": "106579248",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Change in Management — Laxmi Organic Industries Limited has Submitted the Disclosure pursuant to Resignation of Chief Financial Officer (CFO) - Mr. Mahadeo Karnik with effect from April 13, 2026, and Appointment of Mr. Harshvardhan Goenka as Interim Chief Financial Officer (CFO) with effect from April 14, 2026.",
+    "doc_id": "106586898",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Laxmi Organic Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634858",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Announcement Under Regulation 30 Regarding Clarification/Correction In The Consolidated Financial Results For The Quarter And Year Ended March 31, 2026.",
+    "doc_id": "106635134",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Laxmi Organic Industries Limited has Submitted Disclosure with regards to Commissioning of Ethyl Acetate Plant at \"Lote\" pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements), 2015",
+    "doc_id": "106636088",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Laxmi Organic Industries Limited has informed the Exchange regarding 'NSE circular no. : NSE/CML/2018/02 dated January 16, 2018 wherein NSE has directed all listed companies to submit all the corporate announcements to the Exchange in a machine-readable and searchable form. '.",
+    "doc_id": "106666499",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'General Update under Reg 36(1)(b)",
+    "doc_id": "106697582",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Laxmi Organic Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716204",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Allotment of Shares under Employee Stock Options as per Laxmi Employee Stock Option Plan 2020 ( ESOP-2020 )'.",
+    "doc_id": "106741204",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Change in Management — Resignation of Senior Management Personnels named 1. Mr. Keshav Ruthia - Chief Procurement Officer2. Mr. Salil Mukundan - Chief Technology Officerwith effect from October 31, 2026.",
+    "doc_id": "106748471",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106748508",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106748512",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 08, 2026.",
+    "doc_id": "106775030",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106775096",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Reconciliation of Share Capital Report for the quarter ended September 30, 2026, underRegulation 76 of the SEBI (Depositories and Participants) Regulations, 2018.'.",
+    "doc_id": "106818911",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Laxmi Organic Industries Limited has submitted to the Exchange, the un-audited standalone and consolidated financial results for the period ended September 30, 2026.",
+    "doc_id": "106848727",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr Rajesh Keshav Naik as Whole-time Director designated as Executive Director (Operations) of the company w.e.f. November 06, 2026.",
+    "doc_id": "106848836",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Laxmi Organic makes acetyl-based chemicals in two business units. Essentials covers commodity-scale products such as ethyl acetate, other acetates, acetic anhydride and acetaldehyde, and it is mostly sold in India. Specialties covers ketene/diketene derivatives and a newer fluorination platform. Both units serve pharma, agrochemical, pigments, packaging and inks, paints/coatings and other industrial customers. In H1 FY27 Essentials revenue was ₹1,560.6 crore and Specialties ₹490.4 crore, out of total revenue of ₹2,051.1 crore, so Essentials was about 76% of sales. In Q2 FY27 Essentials grew 61% year-on-year to ₹834.1 crore and Specialties grew 36% to ₹248.6 crore.",
+  "new": [
+   {
+    "name": "Dahej Phase II diketene/ketene derivatives complex",
+    "kind": "capacity",
+    "what": "This is the company's largest capex, a ₹710 crore site at Dahej. About 65% of it is dedicated to diketene and diketene derivatives, and it also includes an anhydride product. Management says it doubles the company's diketene derivatives capability and would make Laxmi the world's number 3 producer. Phase II was commissioned around the end of Q2 FY27 and is being stabilised and qualified with customers in Q3, with ramp-up from Q4 FY27. It matters because the old Mahad specialty site was fully utilised, and the Specialties business there reached close to ₹950 crore in FY25.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Phase II construction began in 2024. Phase I started supplying customers in FY26. Phase II was commissioned around the end of Q2 FY27 (September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 710,
+     "target": "FY28 is really the first year where you will see a full set of revenue coming out of this asset; business plan assumes a three-year to full scale",
+     "market": null
+    },
+    "numbers_note": "The ₹710 crore capex covers Phase I and Phase II. T4 puts the Specialties share at about 65%, while T2 says 60% Specialties and 40% Essentials. No revenue target for the asset has been given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Specialties business reached about ₹950 crore in FY25 from a fully utilised Mahad site, and Dahej is stated to double diketene derivatives capability. Even a partial ramp over the three-year plan would be several hundred crore against trailing sales of ₹3,505 crore. Management has not given a revenue figure, so this band is a judgment rather than guidance.",
+    "earnings_effect": "It lowers margins for now. Dahej fixed costs are dragging Specialties EBITDA margin to about 12% in H1 FY27. Management expects higher volumes to lift Specialties back to mid-to-high-teens margins (T1). Earlier, in T2, it had cited the 20–25% achieved in the past.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As far as specifically the Dahej is concerned, we are on track where the plant has been commissioned. We are stabilizing within Q3, and the ramp-up will start in Q4 after all the customer qualifications are complete."
+     },
+     {
+      "doc": "T1",
+      "quote": "FY28 is really the first year where you will see a full set of revenue coming out of this asset."
+     },
+     {
+      "doc": "T4",
+      "quote": "So Nitesh, as we have shared in the past, of the INR 710 crores for the Dahej capex, close to 65% is dedicated to the Specialties, which in this case, in the diketene and diketene derivatives."
+     }
+    ],
+    "watch": "Customer qualification and ramp-up still have to happen. The CFO said only part of Phase II was commissioned, with the rest due in Q3. The timeline has already slipped from the earlier talk (T3) of revenue in H2 FY27 to full revenue in FY28."
+   },
+   {
+    "name": "World-scale ethyl acetate plant at Lote",
+    "kind": "capacity",
+    "what": "This is a new large ethyl acetate plant at the Lote site. It was commissioned in May 2026 with commercial dispatches started, and it was stabilised in Q2 FY27. It is a main driver of the 18–20% year-on-year Essentials volume growth in Q2 FY27, because the existing Essentials assets were already fully utilised.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned and first dispatches announced on 22 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate revenue or capacity figure is confirmed by management. An analyst referred to a 70,000 ton capacity in T4, but management did not confirm it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue or utilisation figure for the plant alone. Its effect is only visible inside Essentials, which grew revenue 61% in Q2 FY27 on 18–20% volume growth.",
+    "earnings_effect": "Management says it adds scale and cost position. However, it describes Essentials margins as cyclical: 11–12% EBITDA in Q1 FY27, but about mid-single digit over the cycle.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "the Company has successfully commissioned the Ethyl Acetate Plant at Manufacturing Site-III"
+     },
+     {
+      "doc": "P1",
+      "quote": "Ethyl Acetate capacity at Lote stabilized; new Diketene capacity at Dahej commissioned"
+     },
+     {
+      "doc": "T1",
+      "quote": "Coming to the second on volume, this quarter itself, on a year-on-year basis, we have delivered almost 18%-20% volume growth."
+     }
+    ],
+    "watch": "Volume added in a commodity whose spreads swing sharply could earn far less once the West Asia-driven spike fades."
+   },
+   {
+    "name": "Fluorination / electrochemical fluorination platform at Lote",
+    "kind": "technology",
+    "what": "This is a new fluorination and perfluorination technology platform at Lote, linked to Specialties. It started commercial production in FY25 and earned its first revenue in FY26. Management says it is qualified with multiple customers in several countries, in applications where Laxmi did not play before, and that it runs at high utilisation. Management confirmed that revenue of about ₹150–160 crore is in line with what it will achieve in FY27.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commercial production at Lote in FY25. Revenue began in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR150-160 crores for FY27 (analyst's figure, which management said is in line with what the company will achieve)",
+     "market": null
+    },
+    "numbers_note": "FY26 revenue was targeted at about ₹70–80 crore (T4), and T3 says FY26 achieved 40–45% of peak revenue. The FY27 figure of ₹150–160 crore was put forward by an analyst and confirmed by management, not stated by management on its own.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹150–160 crore against trailing sales of ₹3,505 crore is about 4–5%. Management describes this as close to the platform's peak revenue at current capacity.",
+    "earnings_effect": "Not stated. Lote's costs were cited in FY26 as one of the factors weighing on Specialties margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We achieved 40% to 45% of the peak revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are qualified in multiple countries across multiple customers in a new set of applications where Laxmi did not play earlier."
+     },
+     {
+      "doc": "T1",
+      "quote": "the revenues that you mentioned are in line with what the company will achieve in FY27."
+     }
+    ],
+    "watch": "The Lote site faced media reports on environmental compliance, which the company rebutted. Growth beyond the current capacity depends on new plants such as Project Vaayu."
+   },
+   {
+    "name": "Project Vaayu with Hitachi",
+    "kind": "partnership",
+    "what": "This is a new plant for a product where Hitachi is the anchor customer. Laxmi owns the IP and know-how, the relationship is not exclusive, and it is backed by a multiyear contract. Commissioning is on track for Q3 FY27, followed by sampling and customer qualification, with revenue largely from FY28. Management says the product has a long runway and several customers worldwide.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Execution was under way by January 2026. Commissioning is targeted for Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenues will really kick in largely in FY28",
+     "market": null
+    },
+    "numbers_note": "No capex, contract value or revenue figure is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capex, capacity, contract value or revenue target to size it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Further, I am pleased to inform you that Project Vaayu, the investment we are undertaking as a part of our partnership with Hitachi, remains on track for commissioning in Q3, with volume ramp up expected over the following quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "Hitachi is one of the customers for this product. This product has a long runway ahead and several customers across the world."
+     },
+     {
+      "doc": "T4",
+      "quote": "Basically, Hitachi becomes our lead partner. The IP and know-how is owned by Laxmi, and that is the way to view this."
+     }
+    ],
+    "watch": "The product is not named and there is no size given. Revenue depends on qualification with customers, which management calls a longer process."
+   },
+   {
+    "name": "Replacement Specialties product for the phased-out agro intermediate",
+    "kind": "product",
+    "what": "An agrochemical intermediate that made up just under 10% of FY25 Specialties revenue of about ₹950 crore was phased out in FY26. The company qualified an alternative product made at Mahad. That product had first sales in Q4 FY26, with more expected in FY27, but management says it is not a one-to-one substitute in volume or profit.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First sales in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. It only partly replaces a product worth just under 10% of FY25 Specialties revenue of about ₹950 crore.",
+    "earnings_effect": "Management says it is not a one-to-one substitute in profitability.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And that product basically is in the qualification phase, and we will see sales from that manifesting in quarter 4."
+     },
+     {
+      "doc": "T3",
+      "quote": "We saw some revenues from that creeping into quarter 4, but it is more in FY '27 where you will see manifestation from that."
+     }
+    ],
+    "watch": "It is unproven how much of the lost revenue and margin it recovers."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "A multiyear take-or-pay contract with a large global MNC that backs the Dahej Phase I product. The customer has set up its own downstream plant at Dahej, and Laxmi is already qualified and supplying.",
+    "customer": "Unnamed large global MNC",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "the entire capex is on the base of a clear contractual take-or-pay analysis that has been established in close collaboration with our customers."
+   },
+   {
+    "date": null,
+    "what": "A multiyear contract with Hitachi for the Project Vaayu product.",
+    "customer": "Hitachi",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The Hitachi project, that will manifest in quarter 3, and then we will have a steady qualification and ramp-up happening into FY '27, and we have a multiyear contract with them."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hitachi",
+    "what": "Hitachi is the anchor or lead customer for a new plant (Project Vaayu). Laxmi owns the IP and know-how, the arrangement is not a joint venture and it is not exclusive.",
+    "opens": "A new product with several potential customers worldwide, on top of the fluorination/specialty portfolio.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Basically, Hitachi becomes our lead partner. The IP and know-how is owned by Laxmi, and that is the way to view this."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict pushed up raw material and energy costs. Laxmi passed these through to Essentials customers quickly, which lifted realisations and margins. Ethyl acetate spreads peaked at about $250 in April 2026 and had eased to about $150–160 by late May.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "higher price realization resulting from the timely passthrough of increased raw material, energy, and freight costs."
+   },
+   {
+    "condition": "Specialties sales contracts of six to twelve months could not absorb higher raw material and shipping costs, which squeezed Specialties margins until the contracts reset.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "some of the longer-term contracts that we had in place could not take on the higher prices of raw materials and shipping, which will be corrected in due course of time."
+   },
+   {
+    "condition": "Logistics costs doubled and surcharges were added after the Middle East conflict began, with ongoing problems in vessel availability.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But broadly, it would be fair to say what we are experiencing is that the logistic costs have doubled since this conflict has started plus a host of other surcharges."
+   },
+   {
+    "condition": "Customers are cautious and buying only what they need now, and the agro and pharma segments are mixed.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "customers have moved back to buying on a just-for-now strategy, where we are just about surviving for today and not really taking long-term bets."
+   },
+   {
+    "condition": "Chemical capacity is being restructured and shut down in Europe, Japan and Korea.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There is, I would say, almost monthly callout of capacity restructuring, realignment, shutdowns, primarily in the geographies of Europe, Japan and Korea."
+   }
+  ],
+  "summary": "Most of what is new at Laxmi Organic is capacity in its existing chemistry. The new Lote ethyl acetate plant is already lifting Essentials volumes by 18–20%. The ₹710 crore Dahej Phase II complex doubles diketene derivatives capability, but it is still being stabilised and qualified, with ramp-up from Q4 FY27 and FY28 as the first full year. The fluorination platform at Lote is the one genuinely new technology. It is heading for about ₹150–160 crore of revenue in FY27, which is roughly 4–5% of trailing sales of ₹3,505 crore. Project Vaayu, with Hitachi as anchor customer, is due to be commissioned in Q3 FY27, with revenue mainly in FY28, but no size is given. The recent jump in profit (Q2 FY27 revenue up 55% and EBITDA up 191%) owes much to West Asia-driven feedstock and price conditions that management itself calls cyclical. Meanwhile, Specialties margins are about 12% because of Dahej fixed costs and contracts that lag cost increases. Compared with earlier calls, the Dahej revenue timing has moved from H2 FY27 to FY28, and the Specialties margin ambition has been lowered from the past 20–25% to mid-to-high teens. Neither Dahej's revenue potential nor Vaayu's has been quantified, and both depend on customer qualification.",
+  "nothing_new_because": null
+ }
+}

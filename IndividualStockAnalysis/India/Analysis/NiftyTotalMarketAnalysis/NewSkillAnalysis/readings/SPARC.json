@@ -1,0 +1,517 @@
+{
+ "symbol": "SPARC",
+ "stamp": "29043eb4b49558fa6ccd6eff45df7a7a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:48",
+ "usage": {
+  "input": 31637,
+  "output": 9731,
+  "seconds": 78
+ },
+ "cost_usd": 0.321168,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1931.0,
+   "sales_prev_ttm_cr": 60.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 30.0,
+   "sales_growth_latest_quarter": 2.75,
+   "opm_pct": -152.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 718
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-01-13",
+    "title": "Investor presentation",
+    "doc_id": "106496062",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Sun Pharma Advanced Research Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435894",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'SPARC announces consolidation of R&D laboratories and facilities'.",
+    "doc_id": "106442139",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"SPARC announces Complete Response Letter Resubmission for PDP-716 NDA by Ocuvex\".",
+    "doc_id": "106450899",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Press Release about U.S. District Court Grants Summary Judgement in Favour of SPARC for Sezaby PRV\".",
+    "doc_id": "106459079",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Press Release — a press release dated December 31, 2025, titled \"SPARC Announces Upcoming R&D Day to Share Strategic Updates on Key Programs and R&D Pipeline\".",
+    "doc_id": "106484327",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on January 14, 2026.",
+    "doc_id": "106497656",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"SPARC Announces Receipt of Priority Review Voucher associated with Sezaby® Approval\".",
+    "doc_id": "106516934",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526037",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Sun Pharma Advanced Research Company Limited has submitted to the Exchange, the unaudited financial results for the period ended December 31, 2025.",
+    "doc_id": "106526477",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Addendum to the Valuation Report issued on January 14, 2026",
+    "doc_id": "106543427",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Management — Change in Management",
+    "doc_id": "106572176",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Resignation — Resignation of Ms. Shravanti Bhowmick as Head of Operations Management of the Company w.e.f. April 01, 2026.",
+    "doc_id": "106579105",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"SPARC Announces Sale of Priority Review Voucher for US $195 million\".",
+    "doc_id": "106604946",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Sun Pharma Advanced Research Company Limited has submitted to the Exchange, the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106628336",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — PDP-716 NDA Update",
+    "doc_id": "106630009",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Statutory Auditor's Certificate in terms of Regulation 169(5) of SEBI ICDR Regulations'.",
+    "doc_id": "106640197",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Rescission/termination(s) — Termination of License Agreement with CMS Bridging DMCC",
+    "doc_id": "106675599",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106677778",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Intimation of the 21st Annual General Meeting of the Company'.",
+    "doc_id": "106687339",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106695819",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — Receipt of requests for reclassification of shareholder category",
+    "doc_id": "106712281",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Sun Pharma Advanced Research Company Limited has submitted to the Exchange, the Unaudited Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106734233",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734282",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Filing of Application for Reclassification with Stock Exchanges",
+    "doc_id": "106741901",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on Litigation.",
+    "doc_id": "106806444",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Sun Pharma Advanced Research Company Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840555",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Receipt of No-objection letters from the Stock Exchanges for Reclassification of Promoter Group",
+    "doc_id": "106857058",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sun Pharma Advanced Research Company (SPARC) is a drug research and development company, not a seller of medicines at scale. It is now focused on oncology and on certain pockets of immunology, mainly skin autoimmune disorders, after exiting neurodegeneration almost completely. It earns income by licensing or monetising its assets, such as the PDP-716 eye-drop licence to Ocuvex and the Sezaby priority review voucher. The documents give no segment split of sales. Reported sales were ₹1,931 crore for the four quarters to September 2026 against ₹60 crore the year before. The latest quarter had sales of only ₹30 crore and an operating margin of -152%. That points to a one-off item in the year rather than recurring sales, although the documents do not say how the voucher sale was booked.",
+  "new": [
+   {
+    "name": "Sale of the Sezaby priority review voucher",
+    "kind": "order",
+    "what": "A US court ruled that the FDA's refusal to grant SPARC a rare pediatric disease priority review voucher (PRV) for Sezaby was contrary to law. The FDA then granted the voucher in February 2026. SPARC sold it in April 2026 for US$195 million and said it would use the voucher to accelerate its pipeline. This is a one-time cash event, not a recurring business, but it is very large against SPARC's normal revenue and spending.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Court judgment December 2025; voucher received February 2026; sale announced April 30, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1657.5,
+     "capex_cr": null,
+     "target": "SPARC intends to utilize the voucher to further accelerate its pipeline",
+     "market": "Transaction values for PRVs going north of $100 million, as stated by management"
+    },
+    "numbers_note": "US$195 million converted at 85 per US$, a rate the documents do not give. The documents do not say whether the sale was booked as revenue. The jump in trailing sales from ₹60 crore to ₹1,931 crore is consistent with that, but it is not confirmed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The US$195 million sale (about ₹1,657.5 crore at 85 per US$) would be most of the ₹1,931 crore trailing sales if it was booked as revenue. It is a single sale, and the documents mention no further vouchers, so it gives no basis for recurring sales three years out.",
+    "earnings_effect": "Management calls a positive PRV outcome 'transformational'. It says the outcome gives room to pursue the pipeline more aggressively and funds R&D. The documents state no profit figure for it.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "SPARC Announces Sale of Priority Review Voucher for US $195 million"
+     },
+     {
+      "doc": "F007",
+      "quote": "SPARC intends to utilize the voucher to further accelerate its pipeline"
+     },
+     {
+      "doc": "P1",
+      "quote": "The demand remained robust while the supply situation is beginning to shrink, resulting in transaction values going north of $100 million."
+     }
+    ],
+    "watch": "The sale cannot be repeated, so revenue is likely to fall back toward the ₹30-crore-a-quarter level while R&D spending continues."
+   },
+   {
+    "name": "SBO-154 MUC1-targeted antibody drug conjugate (ADC)",
+    "kind": "product",
+    "what": "SBO-154 is an antibody drug conjugate that targets the MUC1 protein and delivers the toxin MMAE to solid tumours. SPARC filed applications to start human trials (INDs) in the US, Australia and India and got approval in all three. A Phase 1 dose-escalation study is enrolling at 11 sites. If the MUC1 targeting works, SPARC says it can plug other payloads, such as a TOPO1 payload, onto the same antibody.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase 1 started July-August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maximum tolerated dose identified by end Q3 2026, cohort expansion by end of calendar 2026, potential early clinical proof of concept by second half of 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an early clinical asset with no revenue, licensing value or market size stated. Early proof of concept is only expected in the second half of 2027.",
+    "earnings_effect": "Investment phase. It adds to clinical spending, and management says it has prioritised resources for this programme.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The study is actively enrolling at 11 sites across multiple geographies."
+     },
+     {
+      "doc": "P1",
+      "quote": "allowing us to proceed with cohort expansion by the end of the calendar year, and a potential early clinical proof of concept by the second half of 2027."
+     }
+    ],
+    "watch": "The MUC1 targeting idea is not yet proven in patients, and dosing was still approaching pharmacologically relevant levels at the January 2026 call."
+   },
+   {
+    "name": "SCD-153 topical itaconate for alopecia areata (and possibly vitiligo)",
+    "kind": "product",
+    "what": "SCD-153 is a first-in-class topical drug, licensed from Johns Hopkins University (JHU) and IOCB, that is being developed as a safer alternative to JAK inhibitor drugs in skin autoimmune disease. Healthy-volunteer Phase 1 found it well tolerated. A 70-patient Phase 1b trial in alopecia areata (an autoimmune hair-loss condition) is running in India. A vitiligo animal study is under way.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase 1b started in India around late 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Top line results expected in Q4 2026; global Phase 2 to start in Q2 calendar 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an early clinical asset with no stated revenue, licensing value or market size.",
+    "earnings_effect": "Investment phase. Running early trials in India is described as low cost.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Top line results are expected in Q4, and we plan to initiate a global Phase 2 clinical study in the quarter 2 of the calendar year 2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "This study will enroll a total of 70 patients, 15 at each dose level."
+     }
+    ],
+    "watch": "Efficacy in patients is unproven. The Q4 2026 readout was due around the date of this review and is not reported in the documents."
+   },
+   {
+    "name": "SCO-155 PSMA small-molecule drug conjugate via Tiller Therapeutics NewCo",
+    "kind": "partnership",
+    "what": "SCO-155 is a small-molecule drug conjugate aimed at prostate cancer. SPARC and the University of California, San Francisco (UCSF) signed a binding letter of intent with Tiller Therapeutics, a company formed by SPARC's UCSF collaborators. Tiller takes exclusive global rights, and SPARC is eligible for significant equity in Tiller. Tiller has completed a pre-IND consultation with the FDA and is raising seed capital. SPARC says this new-company (NewCo) structure moves clinical risk and cost off its own books and could be used for other assets.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Binding letter of intent signed in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Tiller making progress with SCO-155 to an IND, hopefully in the short term",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "SPARC's return is an equity stake of unstated size, not sales. No value is given.",
+    "earnings_effect": "This reduces SPARC's own clinical spending because Tiller raises outside capital. No gain is stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Earlier this year, SPARC and UCSF signed a binding Letter of Intent with Tiller Therapeutics, a company formed by our scientific collaborators at UCSF."
+     },
+     {
+      "doc": "P1",
+      "quote": "As part of this process, Tiller obtains exclusive global rights, and SPARC, in return, is eligible for significant equity of Tiller."
+     }
+    ],
+    "watch": "The value depends on Tiller raising seed capital and reaching an IND, and SPARC's equity share is not stated."
+   },
+   {
+    "name": "Preclinical oncology platforms (STING ADC, albumin-fusion T-cell engager, synthetic lethality)",
+    "kind": "technology",
+    "what": "SPARC has rebuilt its early pipeline around three themes. The first is targeted delivery to tumours, including an immune-stimulating ADC with a STING payload and an albumin-fusion T-cell engager. The second is synthetic lethality, including a brain-penetrant agent that makes tumours more sensitive to radiation and chemotherapy, and a first-in-class drug against a chromatin remodeller. The third is topical treatment of skin autoimmune disease. Management cites mouse data and plans for clinic or IND-enabling steps within about a year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Built over roughly the last two years, as stated in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Radio/chemo-sensitizer to clinic before the turn of the next financial year; T-cell engager IND-enabling studies next financial year; chromatin remodeller nomination by mid-next year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are preclinical programmes with no revenue or market sizing given.",
+    "earnings_effect": "Investment phase. Management says significant additional funding is needed.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We have at least six platform concepts, which can all expand into multiproduct baskets."
+     },
+     {
+      "doc": "P1",
+      "quote": "We are in the process of finishing the preclinical efficacy trials and looking forward to transitioning the lead compound to clinic before the turn of the next financial year."
+     }
+    ],
+    "watch": "All of this rests on animal data, and management itself says key assets lack even early clinical proof of concept."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-30",
+    "what": "Sale of the Sezaby rare pediatric disease priority review voucher",
+    "customer": null,
+    "value_cr": 1657.5,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "SPARC Announces Sale of Priority Review Voucher for US $195 million"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025",
+    "kind": "licence",
+    "with": "Tiller Therapeutics and UCSF",
+    "what": "A binding letter of intent under which Tiller takes exclusive global rights to SCO-155 and SPARC becomes eligible for equity in Tiller",
+    "opens": "An outside-funded route (NewCo) to take a late preclinical asset into the clinic, which may also be used for vodobatinib",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "As part of this process, Tiller obtains exclusive global rights, and SPARC, in return, is eligible for significant equity of Tiller."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Ocuvex Therapeutics (acquirer of Visiox Pharma)",
+    "what": "Ocuvex now holds the commercial rights to PDP-716, a once-daily brimonidine eye drop. It resubmitted the US marketing application (NDA) in November 2025 and received another FDA rejection letter (CRL) in May 2026 because of inspection findings at the finished-product manufacturing site.",
+    "opens": "A possible route to the US market for PDP-716 once manufacturing compliance is resolved",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Visiox was recently bought out by Ocuvex Therapeutics, and Ocuvex now holds the rights to this product."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fewer rare pediatric disease vouchers are coming to market while demand stays robust, which has pushed voucher prices above US$100 million",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "The demand remained robust while the supply situation is beginning to shrink, resulting in transaction values going north of $100 million."
+   },
+   {
+    "condition": "Large pharmaceutical companies show limited interest in licensing CML drugs such as SPARC's vodobatinib because they see the market as small",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "At the same time, the licensing interest from large pharmaceutical companies has been limited, largely on account of perceived market-size limitations"
+   },
+   {
+    "condition": "India's clinical research environment has improved, allowing cheaper early-stage trials",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The local clinical research environment has improved quite a bit in the recent past and we believe India provides an excellent opportunity to conduct early signal-seeking studies at a very low cost of failure."
+   },
+   {
+    "condition": "The FDA has not yet resolved SPARC's citizen petition to enforce Sezaby's orphan-drug market exclusivity against older (DESI) phenobarbital formulations",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Our Citizen Petition is still under review, and the agency indicated that they need more time for resolving the CP, given the complexity of the matter."
+   },
+   {
+    "condition": "Strong momentum for ADCs in oncology",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Products like Enhertu and Trodelvy helped rediscover the ADC field, which is turning out to be one of the richest pipeline segments in oncology."
+   }
+  ],
+  "summary": "The biggest new thing at SPARC is a one-off: it won a court case, received the Sezaby priority review voucher and sold it for US$195 million (about ₹1,657.5 crore at 85 per US$). That likely explains the jump in trailing sales to ₹1,931 crore, though the documents do not say how the sale was booked. Behind that, the business is an early-stage pipeline narrowed to oncology and skin immunology. The two lead clinical programmes are the SBO-154 MUC1 ADC in Phase 1 and the topical SCD-153 in a Phase 1b trial for alopecia areata. A new NewCo structure, Tiller Therapeutics, takes SCO-155 forward with outside capital in exchange for equity for SPARC. None of these assets has revenue or a stated market size, so their potential share of sales cannot be sized from the documents. The latest quarter had ₹30 crore of sales and a -152% operating margin, so recurring income remains small against spending. The PDP-716 eye drop received a second FDA rejection letter in May 2026 over finished-product manufacturing. Management says key assets lack even early clinical proof of concept and that significant additional funding is needed, with readouts due from late 2026 into 2027.",
+  "nothing_new_because": null
+ }
+}

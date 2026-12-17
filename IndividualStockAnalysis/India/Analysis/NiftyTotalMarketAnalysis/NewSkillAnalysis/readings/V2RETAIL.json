@@ -1,0 +1,575 @@
+{
+ "symbol": "V2RETAIL",
+ "stamp": "8025a7c3a74006ebe97d2b260e4fa9a0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:01",
+ "usage": {
+  "input": 97878,
+  "output": 7496,
+  "seconds": 60
+ },
+ "cost_usd": 0.541432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3629.0,
+   "sales_prev_ttm_cr": 2431.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 906.0,
+   "sales_growth_latest_quarter": 0.2778561354019746,
+   "opm_pct": 13.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 662
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850249",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746989",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652018",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525617",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449644",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445648",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — V2 Retail Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445678",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release on Un-Audited Standalone & Consolidated Financial Results for the 2nd quarter/half year ended on September 30, 2025\".",
+    "doc_id": "106445747",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Investor Presentation for Q2 H1 FY 2025-26'.",
+    "doc_id": "106445750",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Updates — 'Business Update for Q3 FY26'.",
+    "doc_id": "106486624",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498658",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — V2 Retail Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518033",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Stock split — V2 Retail Limited has informed the Exchange that the Board of Directors at its meeting held on February 03, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 10 equity shares of Re. 1 each.",
+    "doc_id": "106518299",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Investor Presentation for Q3 9M FY 2025-26'.",
+    "doc_id": "106518388",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Results Release Q3 & 9MFY26\".",
+    "doc_id": "106518396",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Intimation of resignation of Senior Managerial Personnel ( SMP )'.",
+    "doc_id": "106526393",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Business Update for Q4 FY26 & FY26 - Growth Delivered, Strategy Reinforced'.",
+    "doc_id": "106577677",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — V2 Retail Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645706",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr Ram Chandra Agarwal as Chairman & Managing Director of the company w.e.f. November 22, 2026.",
+    "doc_id": "106645814",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — V2 Retail Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645918",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Investor Presentation for Q4 FY 2025-26'.",
+    "doc_id": "106645994",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Results Release Q4 & FY26\".",
+    "doc_id": "106646005",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Q1 FY27 Business Update: A Strong Foundation for Another Year of Growth.'.",
+    "doc_id": "106683381",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Business Responsibility & Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106690706",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Milestone Announcement of Opening of 400th Store.",
+    "doc_id": "106736027",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — V2 Retail Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741430",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Manu Agarwal as President Buying and Merchandising and SMP of the company w.e.f. August 13, 2026.",
+    "doc_id": "106741490",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Dinesh Malpani as President Operations and SMP of the company w.e.f. August 13, 2026.",
+    "doc_id": "106741491",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr M/s SMAM & Co. as Internal Auditor for the FY 2026-27 of the company w.e.f. August 13, 2026.",
+    "doc_id": "106741492",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Manu Agarwal as President Buying and Mechandising and SMP of the company w.e.f. August 13, 2026.",
+    "doc_id": "106741515",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr Dinesh Malpani as President Operations and SMP of the company w.e.f. August 13, 2026.",
+    "doc_id": "106741527",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of M/s SMAM & Co. as the Internal Auditor of the company for the Financial Year 2026-27 w.e.f. August 13, 2026.",
+    "doc_id": "106741542",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741554",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release on Un-Audited Standalone & Consolidated Financial Results for the 1st quarter ended on June 30, 2026\".",
+    "doc_id": "106741561",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — General Updates regarding Q2 FY27 Business UpdateNetwork Expansion Continues Ahead of the Festive Quarter",
+    "doc_id": "106806011",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — V2 Retail Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842553",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Investor Presentation for Q2 H1 FY 2026-27",
+    "doc_id": "106842622",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release for Unaudited Standalone & Consolidated Financial Results for 2nd Quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106842640",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"V2 Retail announces exclusive retail partnership with Cupid Limited\".",
+    "doc_id": "106845709",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "V2 Retail is a value fashion retailer serving neo-middle-class and middle-class shoppers, mainly in Tier 2 and Tier 3 towns. It sells low-priced apparel and lifestyle goods at MRP through its own large standalone stores. As of 30 September 2026 it ran 427 stores in 27 states and more than 340 cities, covering about 4.6 million square feet. Sales are about 40% menswear, 29% ladies, 22% kids and 9% lifestyle. Q2 FY27 consolidated revenue was ₹905.6 crore, up 28%, with all of the growth coming from volume. The company has left in-house manufacturing to focus only on retail. Growth so far has come almost entirely from opening more stores of the same format.",
+  "new": [
+   {
+    "name": "V2Kart omnichannel / e-commerce channel",
+    "kind": "product",
+    "what": "V2Kart is an online channel that fulfils orders from store inventory, which management describes as using stores as a 'dark warehouse' within a small radius. A pilot is running in two states. Management says picking one or two pieces out of about 35,000 in a store is causing operational problems, so it will fix fulfilment, possibly by listing only high-depth core articles, before adding more states. It matters because it adds a sales channel with almost no added fixed cost.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "In the Q2 FY26 call (November 2025) management said it expected a launch in FY27. The November 2026 call says a pilot in 2 states is still going on.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "even when it matures, the sale from the channel should be around 5%",
+     "market": null
+    },
+    "numbers_note": "No revenue has been disclosed for the pilot.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's own ceiling is about 5% of sales when the channel matures (February 2026 call). It is still a two-state pilot with fulfilment problems, so within three years the share is more likely at or below that ceiling.",
+    "earnings_effect": "Management says there is no additional fixed cost or capex, only variable cost, and that technology cost is negligible. It does not quantify the margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we did the pilot in 2 states. It's still going on. Again, it's a new, I would say, vertical."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, correct, because it has no additional fixed cost for us. We are using our existing inventory at the stores."
+     },
+     {
+      "doc": "T4",
+      "quote": "And I think even when it matures, the sale from the channel should be around 5%."
+     }
+    ],
+    "watch": "Fulfilling single-piece orders from crowded store stock is still unsolved, and the rollout beyond two states has no date."
+   },
+   {
+    "name": "Exclusive retail partnership with Cupid Limited (personal care, wellness, consumer products)",
+    "kind": "partnership",
+    "what": "On 4 November 2026 V2 Retail announced a long-term exclusive retail partnership with Cupid Limited covering its 425+ stores and future stores. The stated aim is to strengthen personal care, wellness and consumer product offerings. This extends the store range into categories beyond the apparel-led mix, where lifestyle is currently about 9% of sales.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "4 November 2026 press release.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing gives no value, term or revenue expectation. Lifestyle as a whole is about 9% of sales (T1), but the documents do not give the part that is personal care.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing gives no figures for the partnership and the November 2026 call does not mention it, so there is nothing to size it against ₹3,629 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "Please find enclosed herewith press release on long term exclusive retail partnership with Cupid Limited across 425+ stores and future stores to strengthen personal care, wellness and consumer product offerings."
+     }
+    ],
+    "watch": "The economics, the term and whether the products sell in an apparel-led value store are all undisclosed."
+   },
+   {
+    "name": "Expansion into new states outside the core East/North belt",
+    "kind": "geography",
+    "what": "The company has moved from a regional chain centred on UP, Bihar, MP, Odisha and Assam toward a national footprint. It has entered Karnataka, Goa, Andhra Pradesh, Telangana, Maharashtra, Gujarat, Rajasthan, Punjab, Haryana, Chhattisgarh and West Bengal, and is in 27 states as of September 2026. Management says new stores in new regions perform close to new stores in core markets. In H1 FY27 about 40% of new stores were outside the core states.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Over roughly the last two to three years. The FY26 calls mention about 7 to 9 new states entered.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are looking to open 30% to 40% new stores in the newer regions that we have entered",
+     "market": "Management states the store capacity of V2 in India is 2,500 stores."
+    },
+    "numbers_note": "No revenue split by region is disclosed. Store-opening plans were cut in November 2026: 60–70 stores in H2 FY27, and possibly only 100 stores in FY28 if weak sales continue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the store-mix target is given: 30–40% of new stores in newer regions and 60% of H1 FY27 openings in core states. No regional sales figures are given to set against ₹3,629 crore.",
+    "earnings_effect": "New stores, wherever they are, start at about 65–70% of mature-store sales per square foot. Management says this holds back company-level EBITDA margin expansion while area grows 50%+ a year. It also says new-region stores sell only about 2% less per square foot than new stores in core regions.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we are looking to open 30% to 40% new stores in the newer regions that we have entered."
+     },
+     {
+      "doc": "T5",
+      "quote": "So even in the newer geographies where we have entered, whether it's Maharashtra, whether it's Gujarat, whether it's Rajasthan, whether it's Punjab, all the new stores are already performing at the level of our new stores in the core markets."
+     },
+     {
+      "doc": "T1",
+      "quote": "60% of these new stores are in core states, UP, Bihar, MP, Odisha and Assam, where our brand recall is very strong."
+     }
+    ],
+    "watch": "Management now says new-store maturity has stretched from 2–3 years to 2.5–3.5 years, and expansion may be slowed after Q3 FY27."
+   },
+   {
+    "name": "AI-driven merchandising, AI CCTV monitoring and hub-and-spoke replenishment",
+    "kind": "technology",
+    "what": "The company has gone live with a hub-and-spoke supply chain that refills stores daily or every two days instead of weekly. It has moved its auto-replenishment (ARS) system onto in-house AI tools that analyse which product attributes sell in which store. It has also tied up with a firm that adds AI to store CCTV to flag long billing queues. These are operating improvements to the existing business, not a new revenue line.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "During FY26–FY27. Hub-and-spoke is described as fully live in the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In November 2025 management estimated regional warehousing for 150 stores at ₹25–30 crore. The documents give no capex specifically for the AI tools.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and efficiency lever, not a revenue line, and the documents give no figure tied to it.",
+    "earnings_effect": "Management expects it to 'start giving us rewards and returns from next year onwards'. It says faster replenishment has cut inventory risk by sending 2–3 days of cover instead of 10–12.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we have completely moved our complete ARS system onto that as well. So this will keep evolving, and I think it will start giving us rewards and returns from next year onwards."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we completely went on live with hub and spoke."
+     },
+     {
+      "doc": "T2",
+      "quote": "So what we did is now we have already tied up with a company that has put a layer of AI on our CCTV cameras."
+     }
+    ],
+    "watch": "No measurable benefit has been shown yet, and sales per square foot and same-store sales weakened in H1 FY27 despite these tools."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "Cupid Limited",
+    "what": "Long-term exclusive retail partnership across 425+ existing and future stores.",
+    "opens": "Personal care, wellness and consumer product offerings in V2 stores.",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "Please find enclosed herewith press release on long term exclusive retail partnership with Cupid Limited across 425+ stores and future stores to strengthen personal care, wellness and consumer product offerings."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "RK Retail",
+    "what": "Acquisition completed around the end of June 2026. Its impact was expected to show from Q2 FY27.",
+    "opens": "Not described in the documents.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "I think it happened around the end of June. So you'll see that impact more in -- from quarter 2."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed AI/CCTV technology company",
+    "what": "AI layer on store CCTV that alerts managers when billing queues pass a set length.",
+    "opens": "Automated monitoring of store service levels.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So what we did is now we have already tied up with a company that has put a layer of AI on our CCTV cameras."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material costs have risen 3–7%, and the company is raising MRPs 5–10% to hold its gross margin.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think the hike in cost was around 3% to 7%. So to maintain gross margin, we will have to increase the MRPs by 5% to 10%."
+   },
+   {
+    "condition": "Consumer demand slowed in the September quarter. Festival-normalised same-store sales growth was only +0.5%, and footfall fell about 3%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But in the last 3 months, definitely we saw some sort of a demand slowdown."
+   },
+   {
+    "condition": "Value fashion demand is shifting from unorganised to organised retail.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The demand for value fashion in Bharat is huge. The market is shifting from unorganized to organized."
+   },
+   {
+    "condition": "Geopolitical tension led the company to hold extra safety stock, raising inventory and borrowings.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Lastly, due to geopolitical tension, we have increased our safety stock in the warehouse for seamless availability of stock, which has resulted in higher inventory levels."
+   },
+   {
+    "condition": "Competition is crowded: most V2 stores have several organised value retailers nearby.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Even today, I would say 80% of our stores already have at least 3 to 4 other value fashion retailers operating in exactly the same space."
+   }
+  ],
+  "summary": "Very little at V2 Retail is truly new. Its growth still comes from opening more large value-fashion stores, increasingly in states outside its core UP/Bihar/Odisha/Assam/MP base. Management targets 30–40% of new stores in newer regions and says they perform close to core-market new stores. The genuinely new items are small and early. V2Kart, an online channel served from store inventory, is a two-state pilot with fulfilment problems, and management caps its mature share at about 5% of sales. The exclusive Cupid Limited partnership in personal care and wellness was announced on 4 November 2026 with no value or revenue disclosed. The RK Retail acquisition and AI/hub-and-spoke systems are mentioned without numbers. None of these is yet visible in sales against ₹3,629 crore of trailing revenue. Management says the online channel adds no fixed cost, and that the AI tools should pay off from next year. What changed in the latest call is the tone: same-store sales growth, sales per square foot and demand weakened in H1 FY27, borrowings rose to ₹528 crore, and H2 openings were cut to 60–70 stores. FY28 openings may fall to about 100 stores, with growth of about 35–40% instead of 50%, if Q3 disappoints. Note one inconsistency: the November 2026 call says Q2 same-store sales growth was minus 14.9%, while the October business update (F030) prints it as 14.9%.",
+  "nothing_new_because": null
+ }
+}

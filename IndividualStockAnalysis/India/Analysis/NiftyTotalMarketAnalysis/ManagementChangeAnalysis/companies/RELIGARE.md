@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## RELIGARE — Religare Enterprises Ltd.
 
@@ -11,18 +11,18 @@
 | **Managing Director** | — (new seat) | Arjun Lamba (internal; from 2026-08-12) | effective | 2026-08-12 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
-- In the documents: “Upon recommendation of the Nomination & Remuneration Committee, approved redesignation of Mr. Arjun Lamba (DIN: 00124804), as Managing Director (earlier designated as Executive Director, in the capacity of Whole-time Director) on the same terms and conditions effective from August 12, 2026; subject to shareholders approvals.” — [2026-09-25 Change in Management](https://nsearchives.nseindia.com/corporate/RELIGARE_25092026170226_REL25092026.pdf) · [2026-08-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026201628_RELOUTCOME120820260.pdf) · [2026-08-12 Appointment](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202225_RELOUTCOME120820260.pdf) · +1 more
+- In the documents: “Upon recommendation of the Nomination & Remuneration Committee, approved re-designation of Mr. Arjun Lamba (DIN: 00124804), as Managing Director (earlier designated as Executive Director, in the capacity of Whole-time Director) on the same terms and conditions effective from August 12, 2026; subject to shareholders approvals.” — [2026-09-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_02092026215706_RELIGAREINTIMATIONNOTICEAR.pdf) · [2026-08-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026201628_RELOUTCOME120820260.pdf) · [2026-08-12 Appointment](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202225_RELOUTCOME120820260.pdf) · +1 more
 
-*All 18 filing(s) read for the seats:* [2026-09-25 Change in Management](https://nsearchives.nseindia.com/corporate/RELIGARE_25092026170226_REL25092026.pdf) · [2026-08-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026201628_RELOUTCOME120820260.pdf) · [2026-08-12 Appointment](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202225_RELOUTCOME120820260.pdf) · [2026-08-12 Press Release](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202459_RELOUTCOME120820260.pdf) · [2026-06-30 Updates](https://nsearchives.nseindia.com/corporate/RELIGARE_30062026182502_RELCESSATION30062026.pdf) · [2026-06-25 Updates](https://nsearchives.nseindia.com/corporate/RELIGARE_25062026184936_RELUPDATE25062026.pdf) · +12 more
+*All 15 filing(s) read for the seats:* [2026-09-25 Change in Management](https://nsearchives.nseindia.com/corporate/RELIGARE_25092026170226_REL25092026.pdf) · [2026-09-02 Shareholders meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_02092026215706_RELIGAREINTIMATIONNOTICEAR.pdf) · [2026-08-12 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026201628_RELOUTCOME120820260.pdf) · [2026-08-12 Appointment](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202225_RELOUTCOME120820260.pdf) · [2026-08-12 Press Release](https://nsearchives.nseindia.com/corporate/RELIGARE_12082026202459_RELOUTCOME120820260.pdf) · [2026-06-30 Updates](https://nsearchives.nseindia.com/corporate/RELIGARE_30062026182502_RELCESSATION30062026.pdf) · +9 more
 
 ### 2. Financials — the last three years
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 6,266 | 7,385 | 8,459 |
-| Sales growth (%) | 33.9 | 17.9 | 14.5 |
-| Operating profit (₹ cr) | 368 | 356 | 136 |
-| Operating profit margin (%) | 5.9 | 4.8 | 1.6 |
+| Sales (₹ cr) | 6,266 | 7,394 | 8,462 |
+| Sales growth (%) | 33.9 | 18.0 | 14.4 |
+| Operating profit (₹ cr) | 368 | 356 | 156 |
+| Operating profit margin (%) | 5.9 | 4.8 | 1.8 |
 | PAT (₹ cr) | 347 | 183 | 73.0 |
 | PAT growth (%) | -89.1 | -47.3 | -60.1 |
 | PAT margin (%) | 5.5 | 2.5 | 0.9 |
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RELIGARE.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹222.42 on 2026-03-19 (the close before) → ₹227.27 on 2026-11-26: **+2.2%**; Nifty 500 +13.5% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 No outgoing person or owner is named (a new seat, or the documents do not say).
@@ -47,12 +45,12 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 **Arjun Lamba** — Managing Director. from: internal.
 
-The filing's own profile: “he represents the promoter family. And as I mentioned earlier, he is now the Executive Director.”
+The filing's own profile: “Since, Mr. Lamba is engaged in day-to-day affairs and management of the Company, NRC at its meeting held on August 12, 2026, recommended to Board, the re-designation of Mr. Arjun Lamba as Managing Director of the Company. ... The proposed re-designation is being made in view of the proposed assignment of overall responsibility for the management and affairs of the Company to Mr. Arjun Lamba in his capacity as Managing Director. The management believes that the proposed re-designation of Mr. Lamba will further strengthen the Board considering his vast and diversified experience.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director, in the capacity of Whole-time Director | Religare Enterprises Limited (RELIGARE) | — | 2026 |
-| Non-Executive Director | Religare Enterprises Limited (RELIGARE) | — | — |
+| Non-Executive & Non-Independent Director | Religare Enterprises Limited (RELIGARE) | 2025 | 2026 |
+| Whole-time Director (designated as Executive Director) | Religare Enterprises Limited (RELIGARE) | 2026 | 2026 |
 
 ### 5. On the calls
 

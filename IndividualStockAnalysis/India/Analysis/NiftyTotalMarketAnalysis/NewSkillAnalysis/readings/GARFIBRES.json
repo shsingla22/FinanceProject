@@ -1,0 +1,511 @@
+{
+ "symbol": "GARFIBRES",
+ "stamp": "035bff9773a54a0bd87d229e7a770dff",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:33",
+ "usage": {
+  "input": 27179,
+  "output": 5670,
+  "seconds": 47
+ },
+ "cost_usd": 0.22211599999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1758.0,
+   "sales_prev_ttm_cr": 1499.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 463.0,
+   "sales_growth_latest_quarter": 0.33045977011494254,
+   "opm_pct": 17.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 666
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-24",
+    "title": "Investor presentation",
+    "doc_id": "106638362",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-03-08",
+    "title": "Investor presentation",
+    "doc_id": "106552360",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Communication to Shareholders - Deduction of tax at source (\"TDS\") on payment of Dividend",
+    "doc_id": "106435342",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Pursuant to Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers)Regulations, 2011, please find enclosed a copy of disclosure received from White Oak CapitalManagement Consultants LLP.",
+    "doc_id": "106443872",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Appointment — Appointment of Ms Kirti Dharmesh Mangwani as Non- Executive Independent Director of the company w.e.f. November 25, 2025.",
+    "doc_id": "106454194",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — imposition of fine for non compliance of Regulation 17(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106457475",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Dissemination of Cautionary Letter.",
+    "doc_id": "106484140",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Garware Technical Fibres Limited has submitted to the Exchange, the Outcome of Board Meeting held on 11th February, 2026 - Unaudited Standalone & Consolidated Financial Results for the quarter and nine months ended 31st December, 2025",
+    "doc_id": "106530055",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on February 11, 2026.",
+    "doc_id": "106530068",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Board comments on fine Levied by the Exchange.'.",
+    "doc_id": "106530119",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026.",
+    "doc_id": "106530317",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Continuous Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding receipt of approval for Waiver of Fine from National Stock Exchange of India Limited.",
+    "doc_id": "106537873",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — imposition of fine for non compliance of Regulation 17(1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106547460",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Intimation for Second \"100 Days Campaign Saksham Niveshak\".'.",
+    "doc_id": "106586268",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106614481",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Buyback — Board of Directors at their meeting held on May 08, 2026 approved the Buyback of up to 1,617,500 fully paid up equity shares of the Company at a price of INR 680 per equity shares for an aggregate amount not exceeding INR 110 Crores.",
+    "doc_id": "106614501",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Submission of Notice published in Newspaper for intimation of special window for transfer and dematerialisation of physical securities.",
+    "doc_id": "106614674",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Certified True copy of the Resolution passed by the Board of Directors of the Company at its meeting held on May 08, 2026, approving the buyback.",
+    "doc_id": "106617078",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106618274",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Cessation — Cessation of Mr Sanjay Charati as Other of the company w.e.f. May 15, 2026.",
+    "doc_id": "106624134",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Garware Technical Fibres Limited has submitted to the Exchange, Outcome of Board Meeting held on 20th May, 2026 including the Audited Standalone and Consolidated Financial Results for the quarter & year ended 315t March, 2026.",
+    "doc_id": "106631731",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — The re-appointment of Mr. V. R. Garware as Managing Director to be designated as Chairman and Managing Director of the Company, for further period of five years, effective from 1 st December 2026, subject to approval of the Members at the ensuing Annual General Meeting of the Company.",
+    "doc_id": "106631857",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — The re-appointment of Dr. Shridhar Shrikrishna Rajpathak DIN: 00040387, a non-executive Independent Director of the Company to hold office for a second term of five consecutive years effective from 12th November, 2026 subject to approval of the Members of the Company.",
+    "doc_id": "106631858",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mrs Poonam Gupta, in the designation of Chief Human Resource Officer as Senior Management Personnel of the Company with effect from 20th May, 2026.",
+    "doc_id": "106631859",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release\".",
+    "doc_id": "106632031",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Submission of letter of offer dated May 22, 2026 (\"Letter of Offer) in relation to the buyback of not exceeding 16,17,500 (Sixteen Lakhs Seventeen Thousand Thousand Five Hundred) fully paid-up equity shares of face value of INR 10/- (Rupees Ten only) each (the \"Equity Shares\") of Garware Technical Fibres Limited (the \"Company\") at a price of INR 680/- (Rupees Six Hundred and Eighty Only) per Equi",
+    "doc_id": "106636104",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106660813",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Closure of Buy Back — completion of extinguishment of 16,17,500 (Sixteen Lakh Seventeen Thousand Five Hundred only) fully paid-up equity shares of face value of INR 10/- (Rupees Ten only) each (the \"Equity Shares\") of Garware Technical Fibres Limited (the \"Company\") at a price of INR 680/- (Indian Rupees Six Hundred Only) per equity share through the tender offer process, pursuant to the provisions of the Securities an",
+    "doc_id": "106664797",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Intimation of sending the Notice to the Equity Shareholders of the Company for Transfer of Equity Shares of the Company to the Investor Education and Protection Fund (IEPF) Disclosure pursuant to Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 (`SEBI Listing Regulations')",
+    "doc_id": "106669673",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Communication to Shareholders - Deduction of tax at source (\"TDS\") on payment of Dividend",
+    "doc_id": "106692221",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Notice to Shareholders holding Shares in Physical Mode - Disclosure pursuant to Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015 ('SEBI Listing Regulations')",
+    "doc_id": "106723928",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Garware Technical Fibres Limited has submitted to the Exchange, Outcome of Board Meeting held on 05th August, 2026 including the Unaudited Standalone &Consolidated Financial Results for the quarter ended 301h June, 2026.",
+    "doc_id": "106726446",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026.",
+    "doc_id": "106726482",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Intimation of 49th Annual General Meeting ('AGM') of the Company will be held on Tuesday, 08th September, 2026 at 10:30 a.m. (1ST), through Video Conferencing (\"VC\") or Other Audio Visual Means (\"OAVM\").'.",
+    "doc_id": "106728789",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'the Company shall provide its Members the facility to exercise their right to votes by electronic means (remote e-Voting) and e-Voting during the 49th AGM (\"e-Voting at AGM\") (collectively referred to as \"e-Voting\") scheduled to be held on Tuesday, 08th September, 2026 at 10:30 a.m. (1ST), through Video Conferencing (\"VC\") or Other Audio Visual Means (\"OAVM\"). The Company has engaged the services",
+    "doc_id": "106728807",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Pursuant to Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed the Business Responsibility and Sustainability Report (\"BRSR\") for the financial year 2025-26 which forms an integral part of the Annual Report of the Company for the financial year 2025-26.",
+    "doc_id": "106746699",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the copy of the letter that is being dispatched to all those Members who have not registered their email IDs in accordance with the Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, containing the web-link for accessing the Notice of the Annual General Meeting along with the Annual Report of the Company for the financial year 2025-26.",
+    "doc_id": "106746703",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Certified true copy of the proceedings of AGM pursuant to Regulation 30 read with Part A of Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106775242",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Appointment — Re-appointment of Dr. Shridhar Shrikrishna Rajpathak (DIN 00040387), as a Non-Executive Independent Director of the Company for a second term of five (05) consecutive years effective from 12th November, 2026 upto 11th November, 2031 and who shall not be liable to retire by rotation.",
+    "doc_id": "106775305",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Appointment — Re-appointment of Mr. Vayu Ramesh Garware (DIN 00092201), as Managing Director to be designated as \"Chairman and Managing Director\" of the Company, for a period of five years, effective from 1st December 2026.",
+    "doc_id": "106775306",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Garware Technical Fibres Limited has submitted to the Exchange, Outcome of the Board Meeting dated 29th October 2026 along with the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended on September 30, 2026.",
+    "doc_id": "106834404",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026.",
+    "doc_id": "106834422",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Garware Technical Fibres makes technical textiles for Indian and overseas customers in more than 75 countries. Its products include aquaculture cage nets, fishing nets, sports nets, safety nets, agricultural nets, coated fabrics, polymer ropes and geosynthetics. It reports a Synthetic Cordage segment, which covers salmon aquaculture nets, sports nets and value-added ropes, and a Geosynthetics segment for infrastructure such as slope and rockfall protection, landfill lining, roads and railways. The documents do not state each segment's share of sales. Consolidated sales were ₹1,758 crore for the four quarters to September 2026, against ₹1,499 crore a year earlier. The latest quarter was ₹463 crore, up 33.0% on a year earlier, at a 17% operating margin.",
+  "new": [
+   {
+    "name": "OTS acquisition in Value Added Ropes",
+    "kind": "acquisition",
+    "what": "The company acquired OTS, a rope business, to strengthen its Value Added Ropes (VAR) line. That line sells UHMWPE ropes, fabricated slings and high-strength polyolefin ropes for mooring, towing, offshore, transmission and defence uses. Management says OTS delivered its planned financial performance in 2025 and added to both return on capital and earnings per share. The company is now beginning technical and operational integration. The acquisition matters because it widens the company's brand and reach among ship managers, tug operators and transmission companies.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The acquisition date is not stated. Both presentations say OTS 'Delivered Planned financial performance in 2025'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Overall VAR segment moving forward as Targeted",
+     "market": null
+    },
+    "numbers_note": "No revenue, price paid or profit figure for OTS or the VAR business is given in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, acquisition value or target for OTS or the VAR business, so its share of the company's ₹1,758 crore of trailing sales cannot be sized.",
+    "earnings_effect": "Management says OTS is 'ROCE & EPS positive for GTFL'. It gives no margin comparison.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "OTS has been strong addition to our portfolio"
+     },
+     {
+      "doc": "P1",
+      "quote": "ROCE & EPS positive for GTFL"
+     },
+     {
+      "doc": "P1",
+      "quote": "Embarking on journey for technical and operational integration with OTS"
+     }
+    ],
+    "watch": "The size of OTS is not disclosed, and the integration has only just begun, so its real contribution to group sales and earnings is unproven."
+   },
+   {
+    "name": "Geosynthetics push into landfill and ash-pond lining, rockfall protection and exports",
+    "kind": "business_line",
+    "what": "The Geosynthetics division is growing through slope and rockfall protection, landfill and lining work, and international sales. It completed Phase 1 of what it calls a first-of-its-kind large-scale ash pond lining job, now partly in operation for a 600 MW power plant. It also installed 17,000 sqm of its boulder net system on a mountain protection project. Management points to Indian Railways and road spending, and to stricter landfill rules, as the next growth drivers. It says a strong order book gives visibility for the next year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing. Growth is described as continuing in FY2026, and Phase 1 of the ash pond lining project was completed by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "FY27 Indian Railways capex of ₹2.8 lakh crore; ₹3.9 lakh crore MoRTH capex; Bharatmala's 34,800 km plan"
+    },
+    "numbers_note": "The market figures are government capital spending totals as quoted by the company, not the company's own addressable market. ₹2.8 lakh crore equals ₹280,000 crore and ₹3.9 lakh crore equals ₹390,000 crore. No segment revenue or order book figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state 'strong' growth and a 'strong order book' but give no segment revenue, order book value or target, so its share of the ₹1,758 crore of trailing sales cannot be sized.",
+    "earnings_effect": "Management says topline and profit growth continued in FY2026. No margin comparison with the rest of the business is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Completed the Phase-1 of first of its Kind Ash Pond Lining Work on a Large scale"
+     },
+     {
+      "doc": "P1",
+      "quote": "Strong order book provides strengthened visibility for next year"
+     },
+     {
+      "doc": "P1",
+      "quote": "Strong Topline and profit growth continues in FY 2026 as well."
+     }
+    ],
+    "watch": "The Railways and roads opportunities are framed as government spending that 'opens opportunities', with no stated wins, and segment size and margins are not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "OTS",
+    "what": "Acquisition of a rope business, now being integrated technically and operationally into the Value Added Ropes line.",
+    "opens": "A stronger brand and presence in mooring, towing, offshore, transmission and defence ropes.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "OTS has been strong addition to our portfolio"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Salmon demand is growing faster than supply. Demand has compounded at 8% a year over the past decade against 3% supply growth, demand grew 10% in 2025, and low supply growth is expected in 2026. This supports demand for aquaculture cage nets.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Demand Grew by 10% in 2025"
+   },
+   {
+    "condition": "A new regulation on fish escapes in salmon farming raises the importance of stronger, longer-lasting cage nets, which the company targets with its HDPE netting.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Fish Escapes - New Regulation"
+   },
+   {
+    "condition": "US tariff disruptions to the sports nets business have been resolved. Business is back to normal in FY27, and Q1FY27 growth was partly credited to this.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F031",
+    "quote": "Salmon Aquaculture business, and a return to normal in the USA post tariff disruptions."
+   },
+   {
+    "condition": "Stricter hazardous waste and landfill compliance norms are expected to raise demand for geosynthetic liners and containment products.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Stricter hazardous waste and landfill compliance norms are expected to expand demand for high-performance geosynthetic liners and containment solutions, directly aligning with GTFL’s engineered product portfolio."
+   },
+   {
+    "condition": "Large government infrastructure budgets for railways and roads create potential geosynthetics demand. The documents describe this as opportunity, not as won business.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Railways: FY27 Indian Railways capex of ₹2.8 lakh crore opens opportunities for GTFL geosynthetics in track bed reinforcement and ballast reduction."
+   }
+  ],
+  "summary": "Little at this company is genuinely new; the recent surge comes mostly from its existing businesses recovering and growing. Sales rose 31.4% in Q1FY27 and 33.0% in Q2FY27. Management credits the Synthetic Cordage segment, healthy domestic demand, salmon aquaculture and the US sports-net business returning to normal after tariff disruptions. The two newer elements are the OTS rope acquisition and the Geosynthetics push into large lining projects such as a first-of-its-kind ash pond lining for a 600 MW power plant, plus landfill and rockfall work. Neither is sized in the documents, so their share of the ₹1,758 crore of trailing sales and their growth potential cannot be measured. On earnings, management says only that OTS adds to return on capital and earnings per share and that Geosynthetics profit grew in FY2026; no margins are given. Several things remain unproven: the OTS integration has only begun, and the Railways and roads opportunities are not yet backed by any stated order. The company also states no order book figure.",
+  "nothing_new_because": null
+ }
+}

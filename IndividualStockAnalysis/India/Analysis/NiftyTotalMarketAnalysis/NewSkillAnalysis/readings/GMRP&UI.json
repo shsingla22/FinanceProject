@@ -1,0 +1,500 @@
+{
+ "symbol": "GMRP&UI",
+ "stamp": "767eb7bc1bedfc27caa5572614fa775d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:18",
+ "usage": {
+  "input": 365538,
+  "output": 11865,
+  "seconds": 97
+ },
+ "cost_usd": 1.699452,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": null,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "",
+   "sales_latest_quarter_cr": null,
+   "sales_growth_latest_quarter": -0.15635359116022096,
+   "opm_pct": 23.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 650
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Gmr Power And Urban Infra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445172",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr BVN Rao as Executive Director of the company w.e.f. November 15, 2025.",
+    "doc_id": "106445243",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "Updates — 'Investor Presentation on the Un-audited Financial Results for the Quarter and Half year ended September 30, 2025'.",
+    "doc_id": "106446491",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Acquisition — GMR Power And Urban Infra Limited has informed the Exchange that GMR Energy Limited, a wholly owned subsidiary of the Company has incorporated GMR Kalinga Solar Power Limited, a wholly owned subsidiary Company.",
+    "doc_id": "106453229",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 17, 2025.",
+    "doc_id": "106470484",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Preferential issue — Preferential issue of Equity shares and warrants.",
+    "doc_id": "106470496",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 17, 2025.",
+    "doc_id": "106470603",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Preferential issue — Preferential issue of Equity shares and warrants",
+    "doc_id": "106470620",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — successful completion of refinancing of existing debt of Rs. 2700 crore at lower borrowing cost by GMR Kamalanaga Energy Limited, a step down subsidiary of the Company",
+    "doc_id": "106474441",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Acquisition — Incorporation of a subsidiary by GMR Energy Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106484393",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — allotment of equity shares and warrants on preferential basis",
+    "doc_id": "106509261",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Gmr Power And Urban Infra Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524434",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-08",
+    "title": "General Updates — Investor presentation on the Unaudited financial results of the Company for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106525524",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Acquisition — incorporation of a subsidiary in the name of GMR Karnataka Renewable Energy-I Limited by GMR Energy Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106547733",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Incorporation — Incorporation of a step down subsidiary.",
+    "doc_id": "106561848",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition of additional equity stake in GMR Kamalanga Energy Limited from IDFC by GMR Energy Limited",
+    "doc_id": "106575056",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Gmr Power And Urban Infra Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634352",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Investor presentation for the quarter and year ended March 31, 2026",
+    "doc_id": "106635191",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Sale or disposal — divestment of entire stake of 26% held by the Company in Portus Ventures Private Limited, a Joint Venture of the Company.",
+    "doc_id": "106657930",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Intimation regarding change of website address of the Company'.",
+    "doc_id": "106689225",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Change in the status of Kalinga Solar Power Limited as a step down subsidiary of the Company",
+    "doc_id": "106692711",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Gmr Power And Urban Infra Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745240",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745480",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106788208",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — Voluntary winding up of GMR Coal Resources Pte Ltd, a step down wholly owned subsidiary of the Company",
+    "doc_id": "106820939",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Gmr Power And Urban Infra Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837189",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Investor Presentation on the Financial result for the quarter and half year ended September 30, 2026",
+    "doc_id": "106837254",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — Incorporation of Step down subsidiary of the Company",
+    "doc_id": "106847499",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — Intimation regarding shifting of Corporate Office of Registrar to an Issue and Share Transfer Agent of the Company",
+    "doc_id": "106875673",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Dissolution of step down wholly owned subsidiary of the Company.",
+    "doc_id": "106886682",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GMR Power and Urban Infra is a GMR Group infrastructure company. Its main business is coal-fired power, through GMR Kamalanga Energy (1,050 MW in Odisha) and GMR Warora Energy (600 MW in Maharashtra), together with coal and power trading. It also installs and operates smart electricity meters in Uttar Pradesh, runs three road projects (about 888 lane-km), and has railway EPC work and industrial land at Krishnagiri, Tamil Nadu. In FY2025-26 revenue from operations was ₹7,331.9 crore. Energy was ₹5,407.0 crore (about 73.8%), smart metering ₹1,417.8 crore (about 19.3%), highways ₹218.4 crore (about 3.0%) and other businesses ₹288.7 crore (about 3.9%).",
+  "new": [
+   {
+    "name": "Smart metering in Uttar Pradesh (AMISP)",
+    "kind": "business_line",
+    "what": "The company supplies, installs, integrates and maintains smart electricity meters across 22 districts of Uttar Pradesh, with about 7.57 million meters under contract. It had installed 37.2 lakh meters by March 31, 2026 and 39 lakh by April 30, 2026. The state has given an additional variation order for 1.02 million meters. Revenue was first recognised in December 2024, and the business is now the second-largest segment and the fastest-growing one.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Revenue recognition commenced in December 2024 (FY2024-25); FY2025-26 was the first full year.",
+    "numbers": {
+     "revenue_cr": 1417.8,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 19.3,
+     "growth_pct": 342,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Immediate priority is completing the ongoing Uttar Pradesh projects and progressing the additional 1.02 million meter variation order; new smart metering opportunities across India will be pursued.",
+     "market": "The national RDSS smart metering installation timeline has been extended to March 2028."
+    },
+    "numbers_note": "Growth is computed from segment operating revenue of ₹1,417.8 crore in FY26 against ₹320.5 crore in FY25. The share of sales is the company's own revenue breakup. The contract value is not stated in the readable text.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Smart metering was already ₹1,417.8 crore of ₹7,331.9 crore revenue in FY26 (19.3%). About 39 lakh of roughly 75.7 lakh contracted meters were installed by April 2026, a further 1.02 million meters were added by variation order, and O&M is part of the contract. That supports a share in the 10-25% band, but installation revenue may taper once the rollout ends.",
+    "earnings_effect": "Not stated; the documents give no segment margin for smart metering.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Smart leterinī emerīed as our fastestȒīroƱinī ćusiness vertical"
+     },
+     {
+      "doc": "R1",
+      "quote": "Ée installed 3ǤȀ2 daŊh smart meters ćƷ larch 31ǹ 2026ǹ increasinī to 3Ǧ daŊh ćƷ pril 30ǹ 2026"
+     },
+     {
+      "doc": "R1",
+      "quote": "variation order for 1Ȁ02 lillion meters has also ćeen received from the State"
+     }
+    ],
+    "watch": "Revenue is tied to a single state's rollout, and installation revenue could fall once the contracted meters are installed unless new contracts are won."
+   },
+   {
+    "name": "Renewable energy platform (hybrid/FDRE for C&I customers, captive solar)",
+    "kind": "business_line",
+    "what": "The company is building a renewable portfolio through new subsidiaries. GMR Karnataka Renewable Energy-I is developing a 300 MW hybrid project and has received a 125.8 MW Government of Karnataka order. GMR Andhra Pradesh Renewable Energy-I is pursuing a 300 MW project and has applied for ISTS connectivity, and a second Andhra Pradesh entity was incorporated in November 2026. In addition, a ~10 MW captive solar plant at Kamalanga is being built with Grasim, and a ~5 MW solar project at Bhogapuram Airport was commissioned in May 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiaries incorporated from November 2025 to November 2026; the Bhogapuram solar plant was commissioned in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Renewable energy platforms in Karnataka and Andhra Pradesh will support the development of Hybrid/Firm and Dispatchable Renewable Energy (FDRE) solutions for commercial and industrial customers.",
+     "market": null
+    },
+    "numbers_note": "The company already had 34.4 MW of renewable capacity at March 31, 2026. No revenue or capex figures are given for the new projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give project sizes (300 MW, 300 MW, ~10 MW, ~5 MW) and a 125.8 MW state order, but no revenue, tariff or capex figures to set against ₹7,331.9 crore of sales.",
+    "earnings_effect": "Not stated; the chairman calls these initiatives early stage.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "is developinī a 300 lÉ hƷćrid reneƱaćle enerīƷ proŇect and has received a 125Ȁ8 lÉ Government of barnataŊa order"
+     },
+     {
+      "doc": "F021",
+      "quote": "for development of ~ 10 MW captive solar power generating plant on a design, build, finance, operate basis in Kamalanga, Odisha."
+     },
+     {
+      "doc": "F028",
+      "quote": "Company has incorporated GMR Andhra Pradesh Renewable Energy-II Limited"
+     }
+    ],
+    "watch": "Apart from small solar plants, the projects are still at the land, approval and connectivity stage, so timing and returns are unproven."
+   },
+   {
+    "name": "Kamalanga Unit 4 – 350 MW brownfield thermal expansion",
+    "kind": "capacity",
+    "what": "The company plans a fourth 350 MW unit at its 1,050 MW Kamalanga coal plant in Odisha. It will use foundations for major equipment and common facilities built in the earlier phase. Long-term PPAs have been secured for 187.5 MW, and the company is working to tie up the remaining capacity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Described as in progress in the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pursuing the 350 MW brownfield expansion at GKEL; long-term PPAs secured for 187.5 MW.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The unit would add one-third to Kamalanga's 1,050 MW, but the documents give no Kamalanga revenue, tariff or capex figure to size it against company sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "proīressinī Ʊith plans for an addition of 350 lÉ ®nit 4"
+     },
+     {
+      "doc": "R1",
+      "quote": "and has secured lonīȒterm s for 18ǤȀ5 lÉ"
+     }
+    ],
+    "watch": "Only about half the capacity has PPAs, and no cost, financing or completion date is given."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Additional variation order for 1.02 million smart meters in Uttar Pradesh.",
+    "customer": "State of Uttar Pradesh",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "variation order for 1Ȁ02 lillion meters has also ćeen received from the State"
+   },
+   {
+    "date": null,
+    "what": "Government of Karnataka order for 125.8 MW for the 300 MW hybrid renewable project.",
+    "customer": "Government of Karnataka",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "is developinī a 300 lÉ hƷćrid reneƱaćle enerīƷ proŇect and has received a 125Ȁ8 lÉ Government of barnataŊa order"
+   },
+   {
+    "date": null,
+    "what": "Long-term PPAs for 187.5 MW of the planned Kamalanga Unit 4.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "and has secured lonīȒterm s for 18ǤȀ5 lÉ"
+   },
+   {
+    "date": "2026-07-09",
+    "what": "Long-term power supply agreement for the ~10 MW captive solar plant at Kamalanga.",
+    "customer": "Grasim Industries Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F021",
+    "quote": "We further wish to inform that GKSPL had entered into a long term agreement with Grasim"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-09",
+    "kind": "joint_venture",
+    "with": "Grasim Industries Limited",
+    "what": "Grasim holds 29% equity in GMR Kalinga Solar Power, which will build a ~10 MW captive solar plant and supply power to Grasim.",
+    "opens": "Captive renewable supply to industrial (C&I) customers.",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "in the project with GEL in the ratio of 71:29, with GEL holding 71% equity."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "IDFC First Bank Limited",
+    "what": "GMR Energy bought a 2.37% stake in GMR Kamalanga Energy, taking its holding close to 100%.",
+    "opens": "Full control of the Kamalanga plant, including the Unit 4 expansion.",
+    "value_cr": 60,
+    "doc": "F016",
+    "quote": "at a negotiated consideration amount of Rs. 60 Crore"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Bosch Global Software Technologies",
+    "what": "A 10% equity partnership that supports technology integration, software services, IoT architecture and cloud-linked IT for the smart meter projects.",
+    "opens": "Technology capability for the smart metering business.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "wur 10Ɋ ežuitƷ partnership Ʊith osch Gloćal SoftƱare Technoloīies also continued to strenīthen technoloīƷ inteīration"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The national RDSS smart metering installation deadline has been extended, which sustains demand for smart meters.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Ʊith the national installation timeline extended to larch 2028"
+   },
+   {
+    "condition": "The nationwide annual toll pass cut traffic on the Ambala-Chandigarh road project, partly offset by weekly compensation from NHAI.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "TraǓic on the mćalaȒ!handiīarh proŇect declined 16Ɋ ÏoÏ durinī FÏ 2025Ȓ26"
+   },
+   {
+    "condition": "Coal-based generation remains needed for grid stability and baseload demand even as renewables grow.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "conventional īeneration continues to remain critical in ensurinī īrid staćilitƷ and meetinī ćaseload režuirements"
+   }
+  ],
+  "summary": "The genuinely new business at GMR Power and Urban Infra is smart metering in Uttar Pradesh. It started recognising revenue in December 2024 and already earned ₹1,417.8 crore in FY2025-26, about 19% of ₹7,331.9 crore revenue, up from ₹320.5 crore a year earlier. About 39 lakh of roughly 75.7 lakh contracted meters were installed by April 2026, with a further 1.02 million meters on a variation order and the national RDSS deadline extended to March 2028. Its future share depends on winning new contracts once installation ends, and the documents give no margin for it. Second, the company is building a renewable platform for industrial customers: a 300 MW Karnataka hybrid project with a 125.8 MW state order, Andhra Pradesh projects, a 10 MW captive solar plant with Grasim and a commissioned 5 MW airport solar plant. These are early and cannot be sized from the documents. Third, a 350 MW Unit 4 at Kamalanga has PPAs for 187.5 MW but no stated cost or timeline. Separately, a ₹2,700 crore refinancing at Kamalanga is expected to save about ₹72-75 crore of interest in its first full year, which helps earnings but is not a new business. The latest quarter's sales were 15.6% lower than a year earlier, and the documents do not explain why.",
+  "nothing_new_because": null
+ }
+}

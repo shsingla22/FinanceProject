@@ -1,0 +1,719 @@
+{
+ "symbol": "SHOPERSTOP",
+ "stamp": "327f855f003c24a8e89d018a2df55783",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:40",
+ "usage": {
+  "input": 126004,
+  "output": 9826,
+  "seconds": 81
+ },
+ "cost_usd": 0.700536,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5283.29,
+   "sales_prev_ttm_cr": 4861.17,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1366.27,
+   "sales_growth_latest_quarter": 0.08725788225557451,
+   "opm_pct": 14.37,
+   "industry": "Diversified Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 870
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823652",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713721",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617197",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508386",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-09",
+    "title": "Investor presentation",
+    "doc_id": "106882609",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820044",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Agreements — Agreements",
+    "doc_id": "106453071",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106454107",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106454108",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472996",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106499477",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Disclosure under Regulation 30 read with Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) - Receipt of request seeking re-classification from Promoter Group category to Public Shareholder category of Shoppers Stop Limited ( the Company )'.",
+    "doc_id": "106499478",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Shoppers Stop Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502413",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 20, 2026.",
+    "doc_id": "106502414",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'outcome of Board Meeting: Re-classification from Promoter and Promoter Group Category to Public category pursuant to Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106502415",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on January 20, 2026.",
+    "doc_id": "106502423",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Shoppers Stop Reports Stable Q3FY26 Performance;Premiumization and Beauty Continue to Gain Share\".",
+    "doc_id": "106502467",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Press Release and Investor Presentation for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106502469",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506468",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Intimation of submission of application for Re-classification from Promoter and Promoter Group Category to Public category pursuant to Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106506469",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mr. Karunakaran Mohanasundaram as Chief Financial Officer of the company w.e.f. February 17, 2026.",
+    "doc_id": "106528560",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr. Pankaj Chaturvedi as Chief Financial Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106528561",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106528562",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Shoppers Stop Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609751",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609770",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609771",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609772",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106609803",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Mr Arun Sirdeshmukh as Non- Executive Independent Director of the company w.e.f. October 20, 2026.",
+    "doc_id": "106609804",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106609805",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106609807",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609808",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Change in Key Managerial Personnel Authorised to Determine Material Events'.",
+    "doc_id": "106609809",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Shoppers Stop Ltd. delivered a resilient performance\".",
+    "doc_id": "106609874",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106609875",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Disclosure under Regulation 30 read with Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) - Receipt of request seeking re-classification from Promoter Group category to Public Shareholder category of Shoppers Stop Limited ( the Company )'.",
+    "doc_id": "106617137",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106632169",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632170",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR)- Annual Report FY 2025-26'.",
+    "doc_id": "106674282",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Intimation under Regulation 30 and 36(1)(b) of Securities and Exchange Board of India (Listing Obligationsand Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ),'.",
+    "doc_id": "106674331",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106691703",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694074",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Intimation of submission of application for Re-classification from Promoter and Promoter Group Category to Public category pursuant to Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106694075",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106702394",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Shoppers Stop Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706731",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Turnaround in profitability powered by double digit growth\".",
+    "doc_id": "106706732",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706733",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106718971",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Press / Media Release: \" Shoppers Stop and RBL Bank launch three-tier co-branded credit cards '.",
+    "doc_id": "106752377",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Press / Media Release: \"Shoppers Stop and Peter England Come Together to Introduce STOP × Peter England - ANew Chapter in Contemporary Menswear\"",
+    "doc_id": "106757223",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'General Updates - Media Release'.",
+    "doc_id": "106788049",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Application made under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for re-classification of certain entities from Promoter and Promoter Group Category to Public category'.",
+    "doc_id": "106811559",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Shoppers Stop Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820027",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Profitability Turnaround Continues; EBITDA momentum accelerates\".",
+    "doc_id": "106820042",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820043",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106828866",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106828867",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation for Change in correspondence address of the Registrar to an Issue and Share Transfer Agent of the Company'.",
+    "doc_id": "106844146",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shoppers Stop runs premium department stores (119 stores) that sell national and international fashion brands, its own private brands, beauty products, watches, handbags, footwear and sunglasses to urban 'aspirational young Indian families'. It also runs 73 beauty stores and boutiques, 82 INTUNE value-fashion stores, an online store (SS.com), and a beauty-brand distribution subsidiary, Global SS Beauty Brands (GSSBB). In Q2 FY27, non-GAAP consolidated sales were Rs 1,618 crore. Of this, the core business was Rs 1,403 crore (the department format alone Rs 1,302 crore), GSSBB was Rs 168 crore and new ventures (INTUNE) were Rs 72 crore. Beauty, including GSSBB, was Rs 367 crore, a 23% beauty mix. Within the department format in H1 FY27, apparel was 58% of sales and non-apparel 42%, of which watches were 13% and beauty 11%.",
+  "new": [
+   {
+    "name": "Global SS Beauty Brands (beauty brand distribution)",
+    "kind": "business_line",
+    "what": "GSSBB is a wholly owned subsidiary that holds distribution rights for global prestige beauty and fragrance brands in India. It sells them to other retailers, including rival chains and e-commerce sites, through 614 points of sale at 31 retailers. It also runs 11 luxury brand boutiques: Armani, NARS, Prada, Shiseido and Creed. The business is about 3.5 years old and has become the company's fastest-growing unit. The parent keeps putting equity into it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About 3.5 years before the October 2026 call ('in the last 3.5 years, we have been able to grow quite strongly').",
+    "numbers": {
+     "revenue_cr": 297,
+     "revenue_period": "H1 FY27 (Apr-Sep 2026), non-GAAP; FY26 was Rs 426 crore; Q2 FY27 was Rs 168 crore",
+     "share_of_sales_pct": 9.4,
+     "growth_pct": 56,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "'we look to have high double-digit growth' (no specific multi-year target given)",
+     "market": null
+    },
+    "numbers_note": "The share is H1 GSSBB sales of Rs 297 crore against H1 non-GAAP consolidated sales of Rs 3,154 crore. The capex figure is the parent's equity infusion so far in FY27: Rs 20 crore on 2026-05-20 and Rs 10 crore on 2026-10-26, out of Rs 40 crore approved. The Q2 GMV of Rs 270 crore is higher than reported revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "H1 FY27 revenue of Rs 297 crore annualises to about Rs 600 crore. That is already about 11% of trailing sales of Rs 5,283 crore. Management states growth of 50-59% a year and expects 'high double-digit growth', so the share would rise further but is unlikely to pass 25% within three years.",
+    "earnings_effect": "The margin is higher than the core business. Q2 FY27 EBITDA was Rs 9 crore on Rs 168 crore of sales (about 5%), against Rs 49 crore on Rs 1,403 crore (about 3.5%) for the core business. Management cites ROCE of 16-17% and says new contracts are 'at the same or higher margins'. The business is working-capital heavy and needs continuing equity from the parent.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our Beauty distribution business continued its strong growth trajectory, generating revenue of Rs168 crores, which is equivalent to Rs 270 crores of GMV with a stellar 59% growth year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "We also have plans to invest around RS 40 crores in this year. And currently, we have healthy ROCEs of about 16% to 17%."
+     },
+     {
+      "doc": "T1",
+      "quote": "All the new contracts that we are entering into, they are either at the same or higher margins."
+     }
+    ],
+    "watch": "Brand contracts last only 2-5 years, and rivals such as Nykaa and Reliance also bid for the same brands, so renewals and margins are not assured."
+   },
+   {
+    "name": "INTUNE value-fashion format",
+    "kind": "business_line",
+    "what": "INTUNE is a chain of value-priced family fashion stores, separate from the premium department stores. It has 82 stores in 35 cities. The company describes it as a roughly two-year-old business. After inventory problems and store closures in FY26, management froze expansion to fix freshness, sourcing and unit economics. It has tested higher price points of Rs 1,299 and Rs 1,499. Expansion plans are promised on the Q3 FY27 call.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched about two years before May 2026 ('it's a 2-year-old business').",
+    "numbers": {
+     "revenue_cr": 154,
+     "revenue_period": "H1 FY27; FY26 was Rs 282 crore; Q2 FY27 was Rs 72 crore",
+     "share_of_sales_pct": 4.9,
+     "growth_pct": 12,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We are looking at breakeven at business level in INTUNE in FY '28.'",
+     "market": "'the value fashion market itself is large and still underpenetrated'"
+    },
+    "numbers_note": "The P2 press release says 'Rs 22 Cr' for Q2 INTUNE sales, but the call (T1) and the slides give Rs 72 crore. The share is H1 against non-GAAP consolidated sales of Rs 3,154 crore. New Ventures H1 EBITDA was a loss of Rs 26 crore; the FY26 comparison includes SSBeauty.in.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 revenue of Rs 282 crore is about 5.3% of trailing sales of Rs 5,283 crore. Like-for-like growth is only about 6-7%, and the size of any store expansion has not been stated, so the share is likely to stay in the low single digits to 10% range.",
+    "earnings_effect": "The business is loss-making. New Ventures EBITDA was a loss of Rs 26 crore in H1 FY27, against a loss of Rs 38 crore a year earlier. Management targets business-level breakeven in FY28. In January 2026 it guided an FY27 loss of Rs 20-25 crore; in May it guided at least halving the FY26 loss.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We recorded a revenue of Rs 72 crores in INTUNE with a festive adjusted like-for-like growth of 6%."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are looking at breakeven at business level in INTUNE in FY '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also believe that we'll be able to share our expansion plans for INTUNE in our Q3 earnings call, something which has often been asked to us."
+     }
+    ],
+    "watch": "High-street stores still underperform and some have been closed, and the format faces well-established value-fashion rivals, so profitability and the case for expansion are unproven."
+   },
+   {
+    "name": "Rebuilt online / omni-channel platform (SS.com with SSBeauty.in merged)",
+    "kind": "platform",
+    "what": "The company rebuilt its website front end (UI/UX) and back end, and folded the separate SSBeauty.in site into SS.com to cut costs. Online sales are growing fast from a small base and are about 4% of the business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investment made over FY26; integration of SSBeauty.in completed by Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": 52,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we expect the online part of that omni business to be in the next couple of years to move up to around 8% to 9% of the business'",
+     "market": null
+    },
+    "numbers_note": "No rupee revenue is stated. Growth was 52% in Q2 FY27 and 58% in Q1 FY27. The 8-9% target was stated in the context of beauty omni-channel sales, so it may not refer to the whole company.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Online is about 4% of the business today. Management expects the online share to reach about 8-9% within a couple of years.",
+    "earnings_effect": "The investment phase is ending. SSBeauty.in was about a quarter of new-business losses in Q3 FY26, and integrating it into SS.com helped reduce new-venture losses by Rs 8 crore in Q2.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So around 4% is what we what's our e-commerce business."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we expect the online part of that omni business to be in the next couple of years to move up to around 8% to 9% of the business"
+     },
+     {
+      "doc": "T1",
+      "quote": "Led by improvement in INTUNE productivity and integration of SSBeauty.in into SS.com, we could reduce the EBITDA losses in new businesses by Rs 8 crores in Q2 and Rs12 crores in H1."
+     }
+    ],
+    "watch": "No online revenue or profit figure is disclosed, so the growth claims cannot be sized."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-26",
+    "kind": "partnership",
+    "with": "Aditya Birla Lifestyle Brands (Peter England)",
+    "what": "An exclusive co-branded menswear line, STOP × Peter England, now in 53 stores.",
+    "opens": "A refreshed premium menswear private-brand offer in a category where the company had cut back its own brands.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We had also announced a partnership with Aditya Birla Lifestyle Brands on the STOP X Peter England Collab."
+   },
+   {
+    "date": "2026-08-21",
+    "kind": "partnership",
+    "with": "RBL Bank",
+    "what": "A three-tier co-branded credit card.",
+    "opens": "A loyalty and financial-services link for First Citizen customers.",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Shoppers Stop × RBL bank - Co Branded Credit card launched, offering differentiated rewards & privileges"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "HYBE",
+    "what": "The company is the retail partner for HYBE's India girl band and will sell BTS albums.",
+    "opens": "Access to younger customers.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So we just tied up with HYBE, which is the group which actually created amazing brands like BTS, which is a South Korean band."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Two Swiss watch brands (not named)",
+    "what": "Exclusive India launch of watches priced at Rs 1-1.5 lakh, planned for Q2 FY27.",
+    "opens": "Bridge-to-luxury watches, which extends its fastest-growing power category.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "these would be exclusive in India. They are entering India for the first time."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Euroitalia brands (via GSSBB)",
+    "what": "Distribution rights for Euroitalia fragrance brands, launched in September 2025.",
+    "opens": "More fragrance brands for the distribution business.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The launch of “Euroitalia brands” in September have been encouraging with healthy sell-through so far, reinforcing our confidence in the long-term potential of the distribution business."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Consumer demand has been strong since Q1 FY27, and the festive season shows mid-teens like-for-like growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The current operating and consumption environment, which started kicking in Q1 sustained the momentum through Q2. And I'm happy to share that the demand continues to remain strong."
+   },
+   {
+    "condition": "Customers are shifting toward premium merchandise, now including apparel as well as non-apparel.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think we are seeing a broad demand in premium merchandise across the entire portfolio."
+   },
+   {
+    "condition": "The supply-chain disruption feared for FY27 turned out milder than expected.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "When we spoke last time, we had anticipated a more significant supply chain disruption in Q3. However, I'm happy to share that it looks better than what we had initially thought."
+   },
+   {
+    "condition": "Metro mall space is constrained and rentals are elevated. Management says this has not yet affected its own new leases.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Tier II cities to drive incremental expansion, while metros remain key growth markets despite space constraints and elevated rentals"
+   },
+   {
+    "condition": "Competition for beauty distribution rights is intensifying.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Having said that, we are quite cognizant of the competitive landscape."
+   }
+  ],
+  "summary": "The genuinely new parts of Shoppers Stop are a beauty-brand distribution subsidiary (GSSBB), a value-fashion chain (INTUNE) and a rebuilt online platform. The core remains premium department stores growing at mid-single-digit like-for-like rates. GSSBB is the meaningful one: Rs 297 crore of sales in H1 FY27, up 56%, about 9% of non-GAAP sales. It earns a higher EBITDA margin than the core business, so at its stated growth rate it could become 10-25% of sales and a disproportionate share of profit, though it needs continuing equity from the parent. INTUNE has about Rs 280-310 crore of annual sales (about 5%) and is still loss-making. Breakeven is targeted for FY28, and expansion plans have been deferred to the Q3 FY27 call; earlier guidance was a Rs 20-25 crore loss for FY27. Online is about 4% of sales, growing above 50%, and management aims for about 8-9%. Partnerships with Peter England, RBL Bank, HYBE and two Swiss watch brands support premiumisation but cannot be sized. What remains unproven is whether GSSBB keeps its brand contracts against competing bidders, and whether INTUNE can reach profitability and justify new stores.",
+  "nothing_new_because": null
+ }
+}

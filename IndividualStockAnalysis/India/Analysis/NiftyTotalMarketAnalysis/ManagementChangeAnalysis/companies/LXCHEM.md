@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## LXCHEM — Laxmi Organic Industries Ltd.
 
@@ -37,33 +37,31 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/LXCHEM.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹124.16 on 2026-04-09 (the close before) → ₹151.20 on 2026-11-26: **+21.8%**; Nifty 500 +9.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Rajan Venkatesh** — Managing Director & Chief Executive Officer (“MD & CEO”), in the seat since FY2024 per the filing.
+**Rajan Venkatesh** — Managing Director & Chief Executive Officer (“MD & CEO”), in the seat since FY2023 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2023 → Mar 2026 | At the start | At the end | Change |
+| Mar 2022 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Sales (₹ cr) | 2,797 | 2,847 | +0.6% a year over 3 years |
-| Operating profit (₹ cr) | 248 | 172 | -11.5% a year over 3 years |
-| PAT (₹ cr) | 125 | 79.0 | -14.2% a year over 3 years |
-| Operating profit margin (%) | 8.9 | 6.0 | -2.9 pts |
-| ROCE (%) | 9.0 | — | — |
-| ROE (%) | 8.9 | 4.0 | -4.9 pts |
-| Borrowings (₹ cr) | 406 | 543 | +137 |
+| Sales (₹ cr) | 3,084 | 2,847 | -2.0% a year over 4 years |
+| Operating profit (₹ cr) | 371 | 172 | -17.5% a year over 4 years |
+| PAT (₹ cr) | 256 | 79.0 | -25.5% a year over 4 years |
+| Operating profit margin (%) | 12.0 | 6.0 | -6.0 pts |
+| ROCE (%) | 11.0 | — | — |
+| ROE (%) | 19.7 | 4.0 | -15.7 pts |
+| Borrowings (₹ cr) | 139 | 543 | +404 |
 
 ### 4. Track record — the incoming management
 
-**Harshvardhan Goenka** — Managing Director & Chief Executive Officer (“MD & CEO”). from: promoter family; experience: over 13 years of experience in the chemicals industry; qualifications: Bachelor’s degree in Economics and Business Management from Babson College, USA; pursuing Executive Education at Harvard Business School.
+**Harshvardhan Goenka** — Managing Director & Chief Executive Officer (“MD & CEO”). from: promoter family; experience: over 13 years of experience in the chemicals industry; qualifications: Bachelor’s degree in Economics and Business Management from Babson College, USA, and is pursuing Executive Education at Harvard Business School.
 
 The filing's own profile: “Mr. Harshvardhan Goenka has been associated with Laxmi Organic Industries Limited since 2011 and has served on its Board since November 2020. He has played a key role in shaping the Company’s strategic priorities, including capital allocation, mergers and acquisitions, business diversification and sustainable growth. He holds a Bachelor’s degree in Economics and Business Management from Babson College, USA, and is pursuing Executive Education at Harvard Business School. He is also associated with the Indian Chemical Council, Assocham and FICCI.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Executive Director (associated with the Company since 2011; on its Board since November 2020) | Laxmi Organic Industries Limited (LXCHEM) | 2020 | 2026 |
+| Executive Director | Laxmi Organic Industries Limited (LXCHEM) | 2020 | 2026 |
 | Interim Chief Financial Officer | Laxmi Organic Industries Limited (LXCHEM) | 2026 | 2026 |
 
 ### 5. On the calls

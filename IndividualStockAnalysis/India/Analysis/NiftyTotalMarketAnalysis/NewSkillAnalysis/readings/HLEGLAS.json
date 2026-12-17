@@ -1,0 +1,646 @@
+{
+ "symbol": "HLEGLAS",
+ "stamp": "1b04e2dff26715b76f70145f93c0a1f1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:03:13",
+ "usage": {
+  "input": 98318,
+  "output": 14637,
+  "seconds": 117
+ },
+ "cost_usd": 0.6860120000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1367.0,
+   "sales_prev_ttm_cr": 1200.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 347.0,
+   "sales_growth_latest_quarter": -0.01139601139601143,
+   "opm_pct": 11.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 1010
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853527",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651040",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450015",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840907",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-20",
+    "title": "Investor presentation",
+    "doc_id": "106631453",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 10, 2025.",
+    "doc_id": "106434995",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — HLE Glascoat Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435076",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press / Investor Release for the H1 FY 2025-26\".",
+    "doc_id": "106438023",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates - Listing of shares allotted pursuant to the Scheme of Amalgamation",
+    "doc_id": "106463499",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528402",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — HLE Glascoat Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528466",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Incorporation — incorporation of and investment in a Wholly Owned Subsidiary of the Company by the name of HLE International S.à.r.l. in Luxemburg.",
+    "doc_id": "106528563",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Investor Release for the performance of the Company for the quarter and period ended 31st December, 2025.\".",
+    "doc_id": "106529489",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates - Report from the Audit Committee and Independent Directors of the Company certifying distribution of proceeds to eligible shareholders of fractional shares pursuant to the Scheme of Amalgamation of Kinam Enterprise Private Limited (Transferor Company) and HLE Glascoat Limited (Transferee Company) and their respective shareholders and creditors ( Scheme )",
+    "doc_id": "106549015",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Incorporation — Incorporation and investment in a Wholly Owned Subsidiary named HLE International S.à.r.l. in Luxemburg",
+    "doc_id": "106549027",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106557232",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — HLE Glascoat Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628017",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management - Re-appointment of Internal Auditors and Cost Auditors.",
+    "doc_id": "106628105",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Investor Release for Q4 FY 2025-26\".",
+    "doc_id": "106629287",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr. Darshak Chandarana as Vice President - Operations, Maroli Unit, of the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106677418",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Resignation — Resignation of Mr. Naveen Kandpal as Chief Financial Officer of the company w.e.f. July 03, 2026 after close of business hours.",
+    "doc_id": "106686661",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106686666",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106686671",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — HLE Glascoat Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734943",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Press Release Q1 FY 2026-27.\".",
+    "doc_id": "106735875",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Updates on further investment of Euro 100,000 towards the Share Capital of a Wholly Owned Subsidiary, HLE International S. a. r. l. in Luxembourg",
+    "doc_id": "106748305",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Bagging/Receiving of orders/contracts — receipt of order / contract",
+    "doc_id": "106773997",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — At the Board Meeting of HLE Glascoat Limited held today i.e. on Friday, September 25, 2026, theBoard of Directors of the Company, have inter-alia, approved appointment of Mr. Amit Kalra as Chief Financial Officer of the Company with effect from September 25, 2026. For more details, please see the intimation.",
+    "doc_id": "106793847",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — Appointment of Mr. Amit Kalra as Chief Financial Officer of the company w.e.f. September 25, 2026.",
+    "doc_id": "106793910",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Acquisition — update on the Acquisition - as per attached letter.",
+    "doc_id": "106807539",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — HLE Glascoat Limited has submitted to the Exchange, the outcome of the Board Meeting, inter-alia, approving the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839722",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Investor Release on the performance for the period ended September 30, 2026\".",
+    "doc_id": "106840400",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts by the Company's Subsidiary, Kinam Engineering Industries Private Limited",
+    "doc_id": "106854074",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Resignation — Resignation of Mr. Amit Kalra as Chief Finan of the company w.e.f. November 30, 2026.",
+    "doc_id": "106875242",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106875548",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 01, 2026.",
+    "doc_id": "106875630",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mr Vikas Jain as Chief Financial Officer of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875648",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HLE Glascoat makes process equipment, mainly for the chemical and pharmaceutical industries. Its products are agitated nutsche filter-dryers and other filtration and drying equipment, glass-lined reactors (in India and through Thaletec in Germany), heat exchangers (through its 70%-owned Kinam), and, since August 2025, glass-fused-to-steel tanks and panels (through Omeras in Germany). In FY26 consolidated sales were ₹1,353 crore. Glass Lined Products, which includes India, Thaletec and Omeras, contributed ₹676.4 crore (about 50%). Filtration, Drying and Other Equipment contributed ₹474.3 crore (about 35%) and Heat Transfer Equipment ₹200.3 crore (about 15%). In Q2 FY27 the split was ₹195.4 crore, ₹102 crore and ₹48.8 crore of ₹346.7 crore.",
+  "new": [
+   {
+    "name": "Omeras: glass-fused-to-steel tanks, silos and architectural/tunnel panels (Germany)",
+    "kind": "acquisition",
+    "what": "In August 2025, through HLE Surface Technologies GmbH, the company acquired the business of Omeras GmbH and 100% of OmeraStore GmbH. This took it into enamelled tanks and silos for water, wastewater and biogas, and into cladding panels for building facades, metro stations and tunnels. These are markets it was not in before. The business lost money in its first months, reached EBITDA breakeven in H1 FY27, and in September 2026 won a roughly €20.56 million cladding order for the Fehmarnbelt tunnel between Germany and Denmark.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Consolidated from 13 August 2025 (business acquired 28 July / 13 August 2025)",
+    "numbers": {
+     "revenue_cr": 89.5,
+     "revenue_period": "13 Aug 2025 to 31 Mar 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 78,
+     "order_value_cr": 210,
+     "capex_cr": null,
+     "target": "May 2026: 'the aim is to get way above INR200 crores' for FY27. Nov 2026: past €20 million a year it 'should get back to serious profitability', and at €25-30 million it could reach double-digit EBITDA margins.",
+     "market": "Management calls it 'quite large', with applications in infrastructure projects and architectural projects in developed markets; no figure given."
+    },
+    "numbers_note": "The ₹78 crore order book is as of May 2026, before the tunnel order. H1 FY27 revenue was stated only as 'a little in excess of about EUR8.5 million'. The tunnel order is €20.56 million, which management put at ₹210-220 crore, to be delivered over about 3-3.5 years. FY26 EBITDA loss was ₹15.3 crore and PAT loss ₹15.6 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's FY27 aim of well over ₹200 crore would be about 15% of trailing sales of ₹1,367 crore, or about 10% of the ₹2,000 crore FY28 group target. The tunnel order alone adds roughly ₹60-70 crore a year (₹210-220 crore over 3-3.5 years).",
+    "earnings_effect": "It has been a drag so far: an FY26 EBITDA loss of ₹15.3 crore and a segment EBIT loss of ₹17.4 crore. It was at EBITDA breakeven in H1 FY27, with PBT still marginally negative because of interest and depreciation. Gross margins of about 50% mean profit should rise quickly once revenue passes about €20 million a year, with double-digit EBITDA margins possible at €25-30 million.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Omeras has achieved a turnover in a little excess of about EUR8.5 million and has touched EBITDA breakeven during the first half."
+     },
+     {
+      "doc": "T1",
+      "quote": "We think that once we cross the EUR20 million revenue per annum, the company should get back to serious profitability and maybe between EUR25 million and EUR30 million, we could even be as high as double-digit EBITDA margins."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think the aim is to get way above INR200 crores."
+     }
+    ],
+    "watch": "The H1 FY27 run-rate of about €8.5 million is well short of the 'way above ₹200 crore' FY27 aim. Management has also moved its double-digit-margin timing from 'next financial year' (May 2026) to a revenue threshold of €25-30 million (November 2026)."
+   },
+   {
+    "name": "Kinam heat exchangers for the energy sector (oil & gas, and a North American energy-storage order)",
+    "kind": "customer_class",
+    "what": "Kinam has traditionally sold heat exchangers to chemical, paint and API makers. It is now entering energy-sector customers. After a first oil and gas order of about ₹60 crore, executed between Q4 FY25 and Q2 FY26, it won in November 2026 an order worth US$42-48 million. That order is for shell-and-tube heat exchangers and process equipment for a large energy-storage project in North America, to be executed progressively through November 2028. This single order is larger than Kinam's whole FY26 segment revenue of ₹200.3 crore.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First oil and gas order executed Q4 FY25 to Q2 FY26; energy-storage order announced 10 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 357,
+     "capex_cr": null,
+     "target": "Heat transfer business expected to grow 15-20% a year for the next couple of years; energy work to be 'lumpy in the initial period' and to become a continuing business in about 12-18 months.",
+     "market": null
+    },
+    "numbers_note": "The order is US$42-48 million. At 85 per US$, which is an assumed rate because the filing gives none, that is about ₹357-408 crore; the low end is shown. The order postdates the ₹1,087.3 crore September 2026 order book and was not discussed on the November 3 call.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹357-408 crore executed over roughly two years to November 2028 is about ₹180-200 crore a year. That is roughly 13-15% of trailing sales of ₹1,367 crore while it runs. Beyond 2028 the share depends on repeat orders, which the documents do not yet show.",
+    "earnings_effect": "No margin is stated for the energy-storage order. In November 2025 management said Kinam's stable EBIT margin should be 20-22%, with oil and gas margins 'slightly lower', at about 18%.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "has secured an order from a leading international entity operating in the Energy Storage Sector for the design, engineering, manufacturing, testing and supply of Specialized Shell and Tube Heat Exchangers and associated Process Equipment for a large-scale energy storage project in North America."
+     },
+     {
+      "doc": "F028",
+      "quote": "The aggregate value of the order is approximately in the range of USD 42 to 48 Million, and the order is expected to be executed progressively through November 2028, in accordance with the terms of the contract."
+     },
+     {
+      "doc": "T1",
+      "quote": "Last year, we had one large order was also a breakthrough order for us to get into the oil and gas segment."
+     }
+    ],
+    "watch": "This is one undisclosed customer in a new sector and a new geography for Kinam, and execution of a single very large order at its Ambernath plant, with no stated margin, is unproven."
+   },
+   {
+    "name": "Heavy engineering plant at Adas, near Anand",
+    "kind": "capacity",
+    "what": "The board has approved ₹42-45 crore of capex for a new plant at Adas, Gujarat, to make heavy equipment for energy, oil and gas, petrochemicals and renewables. The equipment will exceed 100-150 tonnes, with diameters of 4.5-5 metres and lengths of 15-20 metres. Current Kinam equipment is listed up to about 100 tonnes. The plant builds on Kinam's oil and gas track record and aims to make the group a Tier-1 vendor to these industries.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex announced with Q2 FY27 results, November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 42,
+     "target": "After FY28, 'heavy engineering can add maybe another 5% or 7%' of growth on top of ordinary growth of 15-18%.",
+     "market": "Management says there is 'really no ceiling' and cites companies with well in excess of ₹1,500-2,000 crore of revenue from this business alone."
+    },
+    "numbers_note": "Capex is stated as ₹42-45 crore; the low end is shown.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management expects revenue mainly after FY28. Adding 5-7 percentage points of growth to a base of about ₹2,000 crore (the FY28 target) implies roughly ₹100-140 crore a year, which is about 5-7% of sales in the first year after FY28.",
+    "earnings_effect": "Management guides EBITDA margins of 15-18% initially and close to 22% at maturity, above the current group margin of about 11%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company to undertake capital expenditure of Rs. 42-45 crores to manufacture heavy engineering and other allied products at Adas (near Anand), Gujarat."
+     },
+     {
+      "doc": "T1",
+      "quote": "ordinary growth can give you about 15%, 17%, 18%, and then heavy engineering can add maybe another 5% or 7% on top of that."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the initial periods, the margins could be in the range of between 15% to 18%. Going forward, on a more mature basis, this business should deliver EBITDA margins of close to about 22%."
+     }
+    ],
+    "watch": "The plant is not yet built, revenue is not expected until after FY28, and the company admits it is a relatively new entrant against established energy-sector fabricators."
+   },
+   {
+    "name": "Omeras India: glass-fused tanks and silos made at Silvassa",
+    "kind": "capacity",
+    "what": "The company is investing up to ₹25 crore at its Silvassa campus to make Omeras-type glass-fused tanks and silos in India. These would serve wastewater, biogas digesters, purified water for semiconductors and similar uses, with the Middle East to follow. India architectural panels are set aside for now. Management expects the plant to be commercially operational by the end of FY27, with revenue showing in FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 10 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "Commercially operational by end of FY27; tanks only for the first 3 years or so.",
+     "market": "India biogas, water and wastewater, and purified water for semiconductor and solar; no figure given."
+    },
+    "numbers_note": "Capex is stated as 'upto Rs. 25 crores'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target or capacity figure is given for the India operation; it is cited only as one of several drivers of the ₹2,000 crore FY28 target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The Company to undertake capital expenditure of upto Rs. 25 crores to manufacture Glass-fused Tanks, Silos and other allied products at its existing Silvassa manufacturing campus."
+     },
+     {
+      "doc": "T2",
+      "quote": "We expect to be commercially operational by the end of this financial year."
+     },
+     {
+      "doc": "T2",
+      "quote": "in the beginning 3 years or so, we will be focusing on tanks for different applications."
+     }
+    ],
+    "watch": "The company says it is still 'in the process of understanding the market' for India tanks, so demand and pricing are untested."
+   },
+   {
+    "name": "THALETEC premium glass-lined products sold in India",
+    "kind": "product",
+    "what": "German Thaletec glass-lining technology is being sold in India as a premium range. Its share of the India glass-lined business rose from about 20% in FY26 to about 22% in Q2 FY27. Management relies on it to lift realisations, which have fallen even though volumes are 30-40% higher, and to return India glass-lined margins to the mid-to-high teens.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced in India over the past few years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "India glass-lined revenue of ₹260-280 crore expected in FY27; at about ₹300 crore it 'could still be between 16% and 18% kind of EBITDA levels'.",
+     "market": null
+    },
+    "numbers_note": "The documents state only its share (about 22%) of the India glass-lined business. India glass-lined revenue was about ₹110 crore in H1 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "22% of the expected ₹260-280 crore India glass-lined revenue is about ₹57-62 crore, or about 4% of trailing sales of ₹1,367 crore. Even a rising share would keep it near this band.",
+    "earnings_effect": "Higher realisations and margins than the commoditised range; management says this 'will reflect in the coming quarters'. India glass-lined EBITDA is currently 'high single-digits'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are now seeing this transition gaining momentum with THALETEC products contributing approximately 22% of our overall glass lined product businesses in India during the current quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this year, Thaletec products have contributed close to about 20% of the overall Glass Lined India products."
+     }
+    ],
+    "watch": "Adoption has been slow by management's own account, and India glass-lined revenue has been roughly flat at ₹200-250 crore since FY22."
+   },
+   {
+    "name": "Thaletec expansion into the US market",
+    "kind": "geography",
+    "what": "Thaletec, the German glass-lined subsidiary, has added sales and service staff in the US and has won orders there consistently for about two years. Management calls the US a major growth driver and says US demand is 'quite high' while Europe is softer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Renewed US effort over the last 2-2.5 years (as of November 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Thaletec Germany's total H1 FY27 revenue was about ₹192 crore at an EBITDA margin a little over 11.5%. The US portion is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No US revenue, order or target figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, we have appointed more people there and we have gotten orders of -- consistently orders from the U.S. for the last 2 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the revenue for the first half from THALETEC Germany is about INR192 crores."
+     }
+    ],
+    "watch": "Management notes that only a few of the large US pharma capex announcements are 'really going off the paper'."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-10",
+    "what": "Specialised shell-and-tube heat exchangers and process equipment for a large-scale energy-storage project in North America, worth US$42-48 million (about ₹357-408 crore at an assumed 85 per US$; low end shown), executed through November 2028",
+    "customer": "Undisclosed North American developer of long-duration energy storage",
+    "value_cr": 357,
+    "new_segment": true,
+    "doc": "F028",
+    "quote": "The aggregate value of the order is approximately in the range of USD 42 to 48 Million, and the order is expected to be executed progressively through November 2028, in accordance with the terms of the contract."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Vitreous enamel cladding panels for the Fehmarnbelt tunnel between Germany and Denmark, worth about €20.56 million (₹210-220 crore per management), delivered over about 3-3.5 years",
+    "customer": "FLC Portals Group I/S, Denmark",
+    "value_cr": 210,
+    "new_segment": true,
+    "doc": "F022",
+    "quote": "The total size of the contract/ order awarded to HST is valued at approx. Euro 20.56 million."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1087.3,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of September 30, 2026, the consolidated order book stood at INR1,087.3 crores, registering a growth of 51% year-on-year and 64% quarter-on-quarter compared to INR662 crores as of June 30, 2026."
+  },
+  "partnerships": [
+   {
+    "date": "2025-08-13",
+    "kind": "acquisition",
+    "with": "Omeras GmbH (business and assets) and OmeraStore GmbH",
+    "what": "Acquisition, through HLE Surface Technologies GmbH, funded from internal accruals",
+    "opens": "Glass-fused-to-steel tanks and silos, biogas digesters, and architectural and tunnel cladding panels in Europe, with a planned India plant",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The quarter marked an important milestone for HLE Glascoat as we completed the acquisition of the Omeras Global business through our wholly owned step-down subsidiary, HLE Surface Technologies GmbH, along with the shares of Omeras Store GmbH."
+   },
+   {
+    "date": "2026-03-13",
+    "kind": "partnership",
+    "with": "Clean Max Anchorage Private Limited (26% stake acquired in 2024)",
+    "what": "Captive solar (2.31 MWp) and wind (3.30 MW) power facility in Gujarat, commissioned 13 March 2026",
+    "opens": "Lower and more sustainable power costs; no material financial impact stated",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "the Company has successfully set up a following captive power generation facility, for the Company, through Clean Max Anchorage Private Limited, in the state of Gujarat:"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Pharma and API capex is driving strong inquiries and orders, and deferred projects are being finalised",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Customer inquiries across the pharmaceutical and specialty chemical industries have improved, while several previously deferred projects are now again progressing towards finalization."
+   },
+   {
+    "condition": "Competitive intensity in India glass-lined and filtration equipment has eased as demand recovers, allowing better order pricing",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So with the market demand picking up, I think obviously, that competitive intensity has gone down."
+   },
+   {
+    "condition": "Rising energy and employee costs in Europe weigh on the Thaletec and Omeras plants",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So as you rightly said, Europe is facing a lot of cost pressures."
+   },
+   {
+    "condition": "Higher gas prices for glass-lining furnaces after the Iran conflict, largely passed on to customers so far",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, the gas prices have definitely increased."
+   },
+   {
+    "condition": "Agrochemical capex remains subdued",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Agrochemicals demand continued to remain relatively subdued, although inquiry activity has improved selectively during recent quarters."
+   }
+  ],
+  "summary": "The genuinely new parts of HLE Glascoat are Omeras and Kinam's move into energy-sector equipment. Omeras, acquired in August 2025, takes the group into glass-fused-to-steel tanks and tunnel and facade panels. It made ₹89.5 crore of revenue at an EBITDA loss of ₹15.3 crore in FY26, reached EBITDA breakeven on about €8.5 million in H1 FY27, and won a roughly ₹210-220 crore Fehmarnbelt tunnel order. Kinam's energy-sector move is sharpened by a November 2026 order of US$42-48 million (about ₹357-408 crore at an assumed 85 per US$) for a North American energy-storage project. That order alone could add roughly 13-15% to annual sales while it executes through 2028. Further out, a ₹42-45 crore heavy engineering plant at Adas is guided to add 5-7 percentage points of growth after FY28 at 15-22% EBITDA margins, and a ₹25 crore Omeras tank plant in India is due by end FY27. Smaller adjacent drivers are THALETEC premium reactors, now about 22% of India glass-lined sales, and Thaletec's US push. Management keeps its ₹2,000 crore revenue and 15% EBITDA targets for FY28. That compares with trailing sales of ₹1,367 crore, an H1 FY27 EBITDA margin of 9.5%, and a record ₹1,087.3 crore order book that excludes the energy-storage order. What is unproven: Omeras still runs well below its stated revenue aim, the energy orders are lumpy and come from a single undisclosed customer, the Adas plant is not built, and the CFO post has changed hands three times in 2026.",
+  "nothing_new_because": null
+ }
+}

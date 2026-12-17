@@ -1,0 +1,1134 @@
+{
+ "symbol": "AXISCADES",
+ "stamp": "682c9036830970525d37314ccf9423b9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:50",
+ "usage": {
+  "input": 155062,
+  "output": 19618,
+  "seconds": 152
+ },
+ "cost_usd": 1.012608,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 831.0,
+   "sales_prev_ttm_cr": 787.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 196.0,
+   "sales_growth_latest_quarter": 0.30666666666666664,
+   "opm_pct": 3.2,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 647
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867372",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106751145",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106667170",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655250",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535240",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859430",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741960",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — AXISCADES Technologies Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106440514",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 12, 2025.",
+    "doc_id": "106440521",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"AXISCADES Technologies Ltd. Q2FY26: Driving Operational Excellence and Strategic Alliances for Sustained Growth\".",
+    "doc_id": "106440560",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106448571",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Disclosure of material issue — AXISCADES Technologies Limited has informed regarding Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Ongoing Litigation",
+    "doc_id": "106491875",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106500305",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"AXISCADES secures &#8377;100 Cr Defence Radar Subsystem Contract, bolstering high-margin Embedded Systems Growth\".",
+    "doc_id": "106500306",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106502310",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106505639",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"AXISCADES Announces Strategic Hyperscaler win by its ESAI Division\".",
+    "doc_id": "106505640",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"AXISCADES Signs Strategic Partnership with OGMA of Portugal (Embraer Company) to Scale Global Aerospace and Defence MRO\".",
+    "doc_id": "106507619",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"AXISCADES Announces Significant Wins from its US customers post the Indo-US trade deal\".",
+    "doc_id": "106518800",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106518835",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106525618",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"AXISCADES wins large production order for supplying avionics hardware for LCA Mk1A Program scaling up the indigenisation\".",
+    "doc_id": "106525641",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 09, 2026",
+    "doc_id": "106526907",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"AXISCADES Technologies Ltd. Q3FY26 & 9MFY26: Strong Execution and Strategic Focus Position AXISCADES for Growth.\".",
+    "doc_id": "106526972",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542037",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"AXISCADES continues to win more production order for supplying Avionics hardware for LCA Mk1A Program\".",
+    "doc_id": "106542038",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026",
+    "doc_id": "106544098",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106558538",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106558550",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Appointment — Appointment of Mr Giridhar Aramane as Non- Executive Independent Director of the company w.e.f. March 26, 2026.",
+    "doc_id": "106570458",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"AXISCADES Technologies Ltd. Announces Appointment of Giridhar Aramane as Independent Director\".",
+    "doc_id": "106570580",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106579085",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Sale or disposal — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106640625",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"AXISCADES Announces implementation of Strategic Plan; Transfers Engineering Services practice \".",
+    "doc_id": "106640630",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106642734",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"AXISCADES Wins Order from DRDO s R & DE (Engineers) for Mobile Mast System\".",
+    "doc_id": "106642737",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — AXISCADES Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644420",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"AXISCADES reports FY26 revenue of Rs. 1,159 crore, up 12.4%; EBITDA up 24.6% with margin expansion \".",
+    "doc_id": "106644483",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106662011",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106662012",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Press Release — a press release dated Jun 12, 2026, titled \"AXISCADES Announces Strategic Engineering Services Divestment Program for Aerospace Engineering Services Business\".",
+    "doc_id": "106662017",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr Abhay Maheshwari as Non- Executive Director of the company w.e.f. Jun 29, 2026.",
+    "doc_id": "106679302",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges'.",
+    "doc_id": "106679304",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106681932",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Agreements — Completion of Acquisition of the land from Telangana State Industrial Infrastructure Corporation (TSIIC)",
+    "doc_id": "106709335",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Ms Ashmita Sethi as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737785",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation — Resignation of Mrs Mariam Mathew as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106737786",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106739899",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — AXISCADES Technologies Limited has submitted to the Exchange, the unaudited financial results for the period ended June 30, 2026.",
+    "doc_id": "106741675",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"AXISCADES reports record Rs. 346.7 crore revenue from operations for Q1 FY27, including discontinued operations, up 42.2% YoY\".",
+    "doc_id": "106742685",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106760778",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "Press Release — a press release dated August 30, 2026, titled \"AXISCADES Technologies to Acquire Cloud Wave Technologies, Accelerating Entry into Aerospace Manufacturing\".",
+    "doc_id": "106761727",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771046",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants.",
+    "doc_id": "106776901",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Acquisition — Execution of Transaction Documents and completion of the acquisition of 90% of the share capital of Cloud Wave Technologies Private Limited by AXISCADES Technologies Limited.",
+    "doc_id": "106778628",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Acquisition — Incorporation of a Subsidiary Company.",
+    "doc_id": "106788339",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Sale or disposal — Update on Restructuring.",
+    "doc_id": "106805626",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806426",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"AXISCADES Initiates Voluntary Solvent Liquidation of German Subsidiary add-solution GmbH\".",
+    "doc_id": "106806604",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Incorporation of a Subsidiary Company",
+    "doc_id": "106808227",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106817965",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106818031",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"AXISCADES XIDA to acquire Silicon Valley-based ITSJ business a ready-made US base inside the AI hardware supply chain\".",
+    "doc_id": "106818072",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Appointment — Appointment of Mr Uttam Kumar Bhageria as Chief Financial Officer (CFO) - Designate of the Company w.e.f. October 21, 2026.",
+    "doc_id": "106820497",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Acquisition — Incorporation of a wholly-owned subsidiary",
+    "doc_id": "106820934",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Acquisition — Incorporation of a Subsidiary.",
+    "doc_id": "106838624",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — AXISCADES Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859394",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106864052",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Acquisition — Incorporation of a Subsidiary.",
+    "doc_id": "106869467",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106869580",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106872761",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106875236",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"AXISCADES and Stahlkontor sign MoU on strategic cooperation in aerospace\".",
+    "doc_id": "106886063",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "AXISCADES Technologies is moving from engineering services to defence electronics, electronics/AI hardware and aerospace manufacturing. Its engineering-services businesses are being sold to Akkodis: Phase 1 closed on 30 September 2026 and Phase 2 is expected to close by February 2027. In Q2 FY27 the retained business had revenue of ₹195.6 crore. Defence made up about 65% of that (₹127.7 crore, split into DRDO/PSU ₹75.0 crore and MoD/OEM ₹52.7 crore). XIDA, the former ESAI electronics/semiconductor/AI unit, made up about 25% (₹48.4 crore). Aerospace manufacturing, mostly the newly acquired Cloud Wave, made up about 9% (₹16.5 crore plus ₹0.5 crore organic). Space has no revenue yet. Customers include DRDO, defence PSUs such as BEL and HAL, the Ministry of Defence, foreign defence OEMs, US semiconductor-equipment makers and hyperscalers.",
+  "new": [
+   {
+    "name": "Aerospace manufacturing via the Cloud Wave acquisition",
+    "kind": "acquisition",
+    "what": "After selling its aerospace engineering-services business, the company bought 90% of Cloud Wave Technologies, a Bengaluru precision-engineering and manufacturing company, and consolidated it from 10 September 2026. Cloud Wave is the base of a new aerospace manufacturing platform. That platform is meant to move into a 240,000 sq ft Center for Advanced Manufacturing (CAM) at Devanahalli. It replaces a services business with a manufacturing one.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquisition approved 28 August 2026 and completed 10 September 2026; consolidated from Q2 FY27",
+    "numbers": {
+     "revenue_cr": 16.5,
+     "revenue_period": "Q2 FY27 (Cloud Wave, part quarter); aerospace H1 FY27 total ₹23.1 crore",
+     "share_of_sales_pct": 8.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "T1: 'aerospace, 51 crores this quarter and 75 next quarter'. Earlier, in T2: an annualised run rate of ₹375 crore revenue and ₹84 crore EBITDA by Q4 FY27, and towards ₹1,000 crore by FY29.",
+     "market": null
+    },
+    "numbers_note": "The share is computed as 17.0/195.6 (Cloud Wave ₹16.5 crore plus organic ₹0.5 crore) of Q2 retained revenue. The cash consideration was about ₹234 crore at an enterprise value of about ₹260 crore (F044). Pro forma, with Cloud Wave for the full half, H1 aerospace revenue would have been ₹81.9 crore at ₹17.8 crore EBITDA (21.7%).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The latest plan (T1) is ₹75 crore of aerospace revenue in Q4 FY27, against a planned total of ₹375–405 crore for that quarter, which is about 19–20%. The earlier ₹1,000 crore by FY29 aspiration in T2 would be over 25%, but it was not repeated in the latest call.",
+    "earnings_effect": "Higher margin than the group. Cloud Wave earned a 42% gross margin and a 20.3% EBITDA margin in its first quarter. Organic aerospace and the parent's costs show an EBITDA loss of ₹26.3 crore in Q2.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Cloud Wave profitable from its first quarter: ₹16.5 Cr revenue in Q2 at 42% gross margin and 20.3% EBITDA margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "And aerospace, 51 crores this quarter and 75 next quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are targeting an annualized run rate worth of 375 crores in revenue and 84 crores in EBITDA by Q4 FY27."
+     }
+    ],
+    "watch": "Only one part-quarter is consolidated, the ₹375 crore run-rate target depended on a second acquisition that has not been announced, and the CAM campus is not expected to be ready until Q4 FY28."
+   },
+   {
+    "name": "XIDA – US-headquartered electronics, semiconductor-equipment and AI hardware platform",
+    "kind": "business_line",
+    "what": "The former ESAI electronics business has been rebuilt as XIDA, run from the US with an India engineering arm (XIDA DeepTech India, about 300 engineers). It supplies embedded and AI boards, test rigs and sub-systems. Through a business transfer and the ITSJ asset purchase it added the world's largest semiconductor-equipment maker and a hyperscaler as customers. It is now the fastest-growing and highest-margin unit.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Xida Inc. announced May 2026; business transfer and new customers in Q1 FY27; restructuring completes Q3 FY27",
+    "numbers": {
+     "revenue_cr": 97.9,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 24.7,
+     "growth_pct": 55.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "T1: FY26 ESAI revenue was about ₹125 crore and 'we would more than double that' with no acquisitions; triple-digit growth in Q3; about ₹75–81 crore in Q3 and ₹90–105 crore in Q4.",
+     "market": null
+    },
+    "numbers_note": "The share is Q2 FY27 XIDA revenue of ₹48.4 crore over retained revenue of ₹195.6 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Q4 FY27 plan of ₹90–105 crore against a planned total of ₹375–405 crore is about 24–26%, close to its current share of about 25%. It could exceed a quarter if the further acquisitions management mentions happen.",
+    "earnings_effect": "Higher margin than the group: H1 FY27 EBITDA margin of 27.6% (Q2 22.3%). DRDO/PSU and XIDA together are the main profit contributors at a 23.3% Q2 margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "H1 revenue ₹97.9 Cr, up from ₹63 Cr."
+     },
+     {
+      "doc": "T1",
+      "quote": "We would, as of today, with no acquisitions planned, also, we would more than double that."
+     },
+     {
+      "doc": "T1",
+      "quote": "XiDA will do exceedingly well this..this quarter, and definitely register a triple-digit growth."
+     }
+    ],
+    "watch": "Management itself warns that component and PCB lead times of 12–18 months could hold back XIDA deliveries."
+   },
+   {
+    "name": "XIDA new end-markets: data-centre chillers (via ITSJ) and physical AI / humanoids",
+    "kind": "product",
+    "what": "XIDA is adding two pillars. The first is thermal management and chillers for data centres, brought in by the ITSJ asset purchase in San Jose, which also brought Google and Applied Materials as customers. The second is 'physical AI' boards for humanoids and robots, where it received a first order from a US company, Humanoid Inc.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "ITSJ acquisition approved 14 October 2026; Humanoid Inc. order received around October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ITSJ consideration is up to US$7.0 million (≈ ₹67 crore as stated in F056), of which US$2.5 million is cash at completion.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for these pillars on their own.",
+    "earnings_effect": "Not stated separately.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the data center piece, we are doing the chillers for data centers. ITSJ comes very handy to this."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have already through ITSJ got Google as our customer, and we are starting off."
+     },
+     {
+      "doc": "T1",
+      "quote": "we just received an order in the last month from a US-based company. It’s called Humanoid Inc."
+     }
+    ],
+    "watch": "Both pillars are at the first-order stage with no disclosed revenue, and the ITSJ deal is an asset purchase still subject to conditions."
+   },
+   {
+    "name": "Defence production scale-up (DRDO/PSU and MoD/OEM)",
+    "kind": "business_line",
+    "what": "Defence is an existing business that is shifting from design work to production orders. It now makes up about two-thirds of retained revenue. Assured forecast visibility, meaning programmes where the company holds sole- or limited-source status, rose from about ₹3,400 crore in February 2026 to close to ₹5,000 crore in November 2026. Sixteen new orders worth ₹80.3 crore were booked after the Q1 results.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Ongoing; production orders accelerated in FY26–FY27",
+    "numbers": {
+     "revenue_cr": 252.7,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 65.3,
+     "growth_pct": 46.1,
+     "order_book_cr": 5000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "T1: about ₹270 crore from DRDO in H2 (₹120 crore in Q3, ₹150 crore in Q4) and about ₹45 crore and ₹60 crore of MoD business in Q3 and Q4. Earlier, in T2: 75% year-on-year growth.",
+     "market": null
+    },
+    "numbers_note": "The order_book figure is the stated assured forecast visibility ('close to 5,000 crore'), to be executed over 3–4 years; it is not a firm order book. T2 cites a pipeline exceeding about ₹24,000 crore. The share is Q2 defence revenue of ₹127.7 crore over ₹195.6 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already about 65% of retained sales, and the Q4 plan (₹150 crore DRDO plus ₹60 crore MoD) is about half of the planned ₹375–405 crore quarter.",
+    "earnings_effect": "Q2 EBITDA margin was 17.6%. DRDO/PSU earned 23.9%, while MoD/OEM (ACAT) earned 8.7% because of a tank-trailer mix carrying 77% cost of goods sold.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "H1 revenue ₹252.7 Cr, up from ₹173 Cr."
+     },
+     {
+      "doc": "T1",
+      "quote": "but now we are close to 5,000 crore assured forecast visibility we have in defence."
+     },
+     {
+      "doc": "T1",
+      "quote": "Based on the current order book, we are aiming to do about 270 crores in DRDO."
+     }
+    ],
+    "watch": "Q2 defence revenue grew only 12% year on year, and supply-chain delays already deferred ₹142 crore of FY26 revenue."
+   },
+   {
+    "name": "Missile subsystems, seekers and the Missile Atmanirbhar Complex (MAC), Hyderabad",
+    "kind": "capacity",
+    "what": "The company is executing development orders for missile electronics, mechanical subsystems and integration, including work related to BrahMos and an anti-tank missile. It is developing RF seekers. It has bought about 8 acres in Hyderabad for a dedicated missile complex (MAC), with interim work done in Bangalore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Missile work began about two years ago; MAC land acquisition completed July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "T2: seeker business expected 'Next financial year onwards'; T1: MAC may take a year to a year and a half to be functional, plus up to 6 months for certification.",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the stated MAC estimate in T3. About ₹40 crore was paid for the land.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is given for missile work separately from defence.",
+    "earnings_effect": "Investment phase; not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "currently we are executing several development orders for missile electronics, missile electrical, as well as missile mechanical and system integration."
+     },
+     {
+      "doc": "T1",
+      "quote": "MAC, as we envisaged, is going to be a specialized complex for missiles and missile subsystems."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are in the advanced stage of realizing a prototype seeker for BrahMos NG, and we have received the acknowledgement and endorsement from the customer on that."
+     }
+    ],
+    "watch": "MAC depends on OEM joint ventures and government approvals that have not been signed, and its construction timeline has moved."
+   },
+   {
+    "name": "30 kW laser directed-energy weapon (technology transfer)",
+    "kind": "technology",
+    "what": "The company was technically selected for a transfer of technology for a 30 kW laser directed-energy weapon. It is setting up facilities and running a proof of concept ahead of certification.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Q1 FY27 (April–June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for this programme.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So we have been, uh, technically selected and approved for the transfer of technology for 30kilowatt laser directed energy weapon."
+     },
+     {
+      "doc": "P2",
+      "quote": "30 KW Laser DEW — technical selection (ToT)"
+     }
+    ],
+    "watch": "It still needs certification, and no production order is disclosed."
+   },
+   {
+    "name": "Space division (satellite MAIT, space situational awareness, on-board computing)",
+    "kind": "business_line",
+    "what": "The company has set up a Space division and a subsidiary, Xponential Space, incorporated October 2026. It has partnerships with U-Space of Toulouse for satellite buses and with Aldoria for space situational awareness. A satellite manufacturing, assembly, integration and test (MAIT) facility is being prepared at DAC.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Aldoria agreement February 2026; division set up in FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue expected to build from Q2 FY28, EBITDA positive thereafter.",
+     "market": null
+    },
+    "numbers_note": "Running cost is about ₹2 crore per quarter, booked within corporate overheads (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target or order value is stated.",
+    "earnings_effect": "Investment phase costing about ₹2 crore a quarter; expected to turn EBITDA positive after revenue starts in FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect space to be revenue generating in FY28, and EBITDA positive thereafter."
+     },
+     {
+      "doc": "P1",
+      "quote": "Status: the space facility at DAC is being prepared and the partnerships are in place. Revenue is expected to build from Q2 FY28."
+     }
+    ],
+    "watch": "The division has no revenue or orders yet and depends on partnerships that are still being built into programmes."
+   },
+   {
+    "name": "Devanahalli Atmanirbhar Complex (DAC) and Center for Advanced Manufacturing (CAM)",
+    "kind": "capacity",
+    "what": "The company is building a large manufacturing complex at Devanahalli (DAC) for radar integration and maintenance, defence units, the XIDA expansion and satellite MAIT. It plans a separate 240,000 sq ft quad-use CAM campus for aerospace manufacturing. These sites would let it take on serial production instead of design work alone.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "DAL commissioned in FY26; DAC Phase 1 under construction; CAM land allocation in process",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "DAC Phase 1 completed by Q2 FY28; CAM ready by Q4 FY28.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,200 crore figure is the stated DAC estimate in T3. Total facilities capex was put at about ₹1,550–1,600 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is not tied to a stated revenue figure.",
+    "earnings_effect": "Investment phase. Depreciation and finance costs are already rising (H1 retained depreciation up 103%, finance costs up 66%).",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "At DAC, Phase 1, which houses our defence units and the XIDA expansion, will be completed by Q2 FY28."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, DAC is about 1200 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "The facility is expected to be ready by Q4 FY28, when aerospace manufacturing is intended to consolidate there."
+     }
+    ],
+    "watch": "Funding depends on Akkodis Phase 2 proceeds, which slipped from November to February, and net debt is already about ₹556 crore."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-19",
+    "what": "Defence radar subsystem contract: signal and data processing units with spares, over two years",
+    "customer": "Bharat Electronics Ltd (BEL)",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "AXISCADES secures ₹100 Cr Defence Radar Subsystem Contract, bolstering high-margin Embedded Systems Growth"
+   },
+   {
+    "date": "2026-11-13",
+    "what": "16 new defence orders booked since the Q1 results, with about ₹730 crore of production potential",
+    "customer": null,
+    "value_cr": 80.3,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "16 new orders, ₹80.3 Cr, since the Q1 results."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Supply of mission computer and smart display unit across multiple years (LCA Mk1A avionics)",
+    "customer": null,
+    "value_cr": 80,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Around Rs. 80 Crores"
+   },
+   {
+    "date": "2026-05-30",
+    "what": "Order from Qualcomm for the ESAI/XIDA business (US$3.5 million; converted at ₹85/US$ as no rate is stated)",
+    "customer": "Qualcomm",
+    "value_cr": 29.75,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we got a $3.5 million order from Qualcomm."
+   },
+   {
+    "date": "2026-02-23",
+    "what": "Supply of single board computers across multiple years",
+    "customer": "Hindustan Aeronautics Limited",
+    "value_cr": 25,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "Around Rs. 25 Crores"
+   },
+   {
+    "date": "2026-01-23",
+    "what": "Contract for testing audio products in the new Acoustic Lab at Aeroland (about US$1 million; converted at ₹85/US$)",
+    "customer": null,
+    "value_cr": 8.5,
+    "new_segment": true,
+    "doc": "F009",
+    "quote": "received contract for testing of audio products in the newly established Acoustic Lab in Aeroland facility"
+   },
+   {
+    "date": "2026-05-27",
+    "what": "Development and production of a mobile mast system, to be completed by November 2027",
+    "customer": "Office of DG (ACE), Ministry of Defence / DRDO R&DE (Engineers)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "has secured order for Manufacturing & Supply of Mobile Mast System (MMS) from the Office of DG (ACE), Ministry of Defence."
+   },
+   {
+    "date": "2026-02-04",
+    "what": "Design, development and production contracts from US customers",
+    "customer": "Axon Enterprise Inc; Stratacache Inc",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "has received contracts for design, development and production."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "First physical-AI order for humanoid robotics boards",
+    "customer": "Humanoid Inc.",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "we just received an order in the last month from a US-based company. It’s called Humanoid Inc."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1000,
+   "as_of": "2026-11-16",
+   "doc": "T1",
+   "quote": "our total executable orders as of today, including what is executed, stands around, roughly around 1,000 crores"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-30",
+    "kind": "joint_venture",
+    "with": "Akkodis",
+    "what": "Sale of the engineering-services businesses for US$237 million (₹2,275 crore gross, of which ₹1,686 crore is guaranteed). After the Phase 2 close, the aerospace engineering business sits in a NewCo held 51% by Akkodis and 49% by AXISCADES.",
+    "opens": "Cash to cut debt and fund manufacturing, plus a retained minority stake in aerospace engineering services",
+    "value_cr": 2275,
+    "doc": "T1",
+    "quote": "when we become part of the new company with, you know, 51% being held by Akkodis and 49% by us"
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "acquisition",
+    "with": "Cloud Wave Technologies",
+    "what": "Purchase of a 90% stake in a Bengaluru precision-engineering and manufacturing company",
+    "opens": "Aerospace manufacturing capability",
+    "value_cr": 234,
+    "doc": "F044",
+    "quote": "for cash consideration of approximately INR 234 Crores at an enterprise valuation of approximately INR 260 crores"
+   },
+   {
+    "date": "2026-10-14",
+    "kind": "acquisition",
+    "with": "ITSJ Group, Inc. (San Jose)",
+    "what": "Asset purchase by XIDA Inc.",
+    "opens": "A US manufacturing base, data-centre thermal work, and semiconductor-equipment and hyperscaler customers",
+    "value_cr": 67,
+    "doc": "F056",
+    "quote": "consideration of up to US$ 7.0 million (≈ ₹67 crore), of which only US$ 2.5 million is cash at completion."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "partnership",
+    "with": "U-Space (Toulouse)",
+    "what": "Partnership for nano- and micro-satellite buses",
+    "opens": "Satellite manufacturing, assembly, integration and test in India",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Partnerships in place with U-Space (satellite buses) and Aldoria (space situational awareness); programmes being built with both."
+   },
+   {
+    "date": "2026-02-25",
+    "kind": "partnership",
+    "with": "Aldoria",
+    "what": "Agreement signed at the French Embassy on space situational awareness",
+    "opens": "Space situational awareness services",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "for enhancing India’s capability in Space Situational Awareness."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "mou",
+    "with": "Stahlkontor GmbH & Co. KG",
+    "what": "MoU to jointly pursue aerostructures work for a European aerospace OEM",
+    "opens": "Aerostructures manufacturing for European OEMs",
+    "value_cr": null,
+    "doc": "F066",
+    "quote": "to jointly evaluate and pursue aerostructures manufacturing opportunities with a leading European aerospace original equipment manufacturer (OEM)."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "partnership",
+    "with": "OGMA (Embraer company), Portugal",
+    "what": "Strategic partnership in aerospace and defence MRO",
+    "opens": "Global aerospace and defence maintenance, repair and overhaul (MRO)",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "AXISCADES Signs Strategic Partnership with OGMA of Portugal (Embraer Company) to Scale Global Aerospace and Defence MRO"
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "mou",
+    "with": "Indra",
+    "what": "Preferred-partner MoU for Indra's India programmes, starting with TACAN development together with Centum",
+    "opens": "Defence electronics programmes with a Spanish OEM",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "we signed an MOU in Indra to be the preferred partner in India programs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Shortages of electronic components and PCBs, with 12–18 month lead times, are delaying deliveries",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Deliveries are, components, PCBs, and rare thing, everything, components especially, are getting delayed beyond, like, 18 months, 12 months lead time."
+   },
+   {
+    "condition": "The government now requires most missiles to be made in India",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Now they are mandating effective from 2025, '26, post Operation Sindoor the missiles have to be made in India, most of the missiles."
+   },
+   {
+    "condition": "Defence offsets have been abolished, forcing OEM partnership proposals to be reworked",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "like, last 12 months, offset is abolished."
+   },
+   {
+    "condition": "Global spending on data centres, generative AI and physical AI",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "This golden triangle, data centers, generative AI, and physical AI, is what the whole world is investing into."
+   },
+   {
+    "condition": "US regulatory reviews (ITAR, CFIUS) are slowing acquisitions",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "especially for the US-based, we had to go through ITAR and CFIUS, and so many regulations are there."
+   }
+  ],
+  "summary": "AXISCADES is close to a different company. It is selling its engineering-services businesses to Akkodis for US$237 million and keeping a retained business of ₹831 crore trailing sales: roughly 65% defence, 25% XIDA electronics/AI and 9% aerospace manufacturing. The most new things are Cloud Wave, an acquired aerospace manufacturer (₹16.5 crore in its first part-quarter at a 20.3% EBITDA margin), and XIDA's new semiconductor-equipment, hyperscaler, data-centre-chiller and humanoid customers (H1 revenue ₹97.9 crore, up 55%, at a 27.6% margin). Further out are the space division (revenue expected from Q2 FY28), missile subsystems and seekers with the Hyderabad missile complex, and a 30 kW laser weapon technology transfer, none of which has disclosed revenue. On management's latest plan, aerospace and XIDA could each be roughly a fifth to a quarter of sales by Q4 FY27, with defence still about half. Group targets have shifted between calls: the earlier ₹1,377 crore pro forma FY27 guidance has been replaced by about ₹1,150 crore that depends on acquisitions, and Phase 2 of the divestment slipped from November to February. Management targets a 15–16% EBITDA margin in Q3 and about 20% in Q4, against 3.2% reported in Q2 (9.3% retained before the ESOP charge). Still unproven: whether these margins and the 30%-per-quarter growth plan are reached, the impact of component shortages, and the funding of large capex while net debt stands at about ₹556 crore.",
+  "nothing_new_because": null
+ }
+}

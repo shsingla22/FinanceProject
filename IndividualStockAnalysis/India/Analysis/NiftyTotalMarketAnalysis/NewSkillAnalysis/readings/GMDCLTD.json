@@ -1,0 +1,663 @@
+{
+ "symbol": "GMDCLTD",
+ "stamp": "adff0dc986d46120dd4542b80846ceeb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:27:33",
+ "usage": {
+  "input": 95341,
+  "output": 13230,
+  "seconds": 102
+ },
+ "cost_usd": 0.645964,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3203.0,
+   "sales_prev_ttm_cr": 2700.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 903.0,
+   "sales_growth_latest_quarter": 0.7102272727272727,
+   "opm_pct": 21.0,
+   "industry": "Industrial Minerals",
+   "broad_industry": "Minerals & Mining",
+   "market_value_rank": 407
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Gujarat Mineral Development Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443912",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release - GMDC Reports Strong Q2FY26 Profitability with Focused Cost Discipline and Operational resilience\".",
+    "doc_id": "106445682",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Press Release\".",
+    "doc_id": "106466280",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Cessation — Cessation of Ms. Arti Kanwar, IAS as Non- Executive Director of the company w.e.f. December 29, 2025.",
+    "doc_id": "106482709",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Cessation — Cessation of Prof Shailesh Gandhi Independent Director as Independent Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106486341",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Gujarat Mineral Development Corporation Limited Receives Provisional ESG Rating from CareEdge ESG Ratings Ltd.\".",
+    "doc_id": "106492045",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Press Release for Provisional ESG Rating\".",
+    "doc_id": "106492087",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"GMDC Accelerates its Rare Earths Push with Indigenous Processing Technology from BARC\".",
+    "doc_id": "106501146",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106508467",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Gujarat Mineral Development Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534494",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Newspaper Advertisement for unaudited Results for quarter ended on December 31, 2025'.",
+    "doc_id": "106537101",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — ESG Rating received from CFC Finlease Private Limited",
+    "doc_id": "106543755",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"GMDC and NTPC Sign MoU to Explore Advanced Gasification of Coal and Lignite Resources\".",
+    "doc_id": "106545817",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"GMDC signs MoU with NTPC to Explore Coal Supply for Power Generation\".",
+    "doc_id": "106545835",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release (Revised) — a revised press release dated February 26, 2026, titled \"Revised Press Release : GMDC and NTPC Sign MoU to Explore Advanced Gasification of Coal and Lignite Resources\".",
+    "doc_id": "106545849",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"GMDC Secures Environmental Clearance for Lakhpat-Punrajpur Lignite & Limestone Mine in Kutch, Strengthening Long Term Production Visibility\".",
+    "doc_id": "106546541",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"GMDC Signs MoU with NMDC Limited to Explore StrategicCollaboration in the Rare Earth Elements (REE) Sector\".",
+    "doc_id": "106558258",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106580475",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106584008",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Gujarat Mineral Development Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623213",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — a press release dated Jun 02, 2026, titled \"GMDC Partners with University of Cambridge to Establish India s First AI-Powered Rare Earth Supply Chain Observatory\".",
+    "doc_id": "106652214",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698545",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Gujarat Mineral Development Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718888",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation of 63rd Meeting of the Company",
+    "doc_id": "106768814",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — probable data breach incident",
+    "doc_id": "106769242",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784390",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Appointment — Appointment of Mr Ajay Bhadoo IAS as Managing Director of the company w.e.f. September 29, 2026.",
+    "doc_id": "106801090",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Intimation of ESG Rating'.",
+    "doc_id": "106822140",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"GMDC Presents &#8377;223.55 Crore Dividend to Government of Gujarat\".",
+    "doc_id": "106823854",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Appointment — Appointment of Mr Prof. Amit Karna as Non- Executive Independent Director of the company w.e.f. October 21, 2026.",
+    "doc_id": "106824659",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Gujarat Mineral Development Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836046",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Mineral Development Corporation is a Government of Gujarat mining company. Its main business is selling lignite from its Gujarat mines to industries and MSMEs, and it calls itself 'India's No. 1 Merchant Seller of Lignite'. In FY 2025-26 lignite sales were 7.88 MT worth ₹2,382 crore, about 77% of the ₹3,077 crore revenue the report highlights. Smaller lines are bauxite (₹124 crore, 0.46 MT), a 205.9 MW wind and solar portfolio (₹130.4 crore) and a 250 MW lignite power station at Lakhpat (formerly Akrimota) that sells power to GUVNL. The report's ten-year table shows ₹2,653.38 crore as revenue from operations for 2025-26, so the ₹3,077 crore highlight figure appears to be measured on a different basis. Sales in the latest quarter rose 71% year on year to ₹903 crore. The documents provided do not explain that jump.",
+  "new": [
+   {
+    "name": "Odisha commercial coal mines (Baitarni West, Burapahar, Kudanali Lubri)",
+    "kind": "business_line",
+    "what": "The company has been allocated three commercial coal blocks in Odisha holding about 2 billion tonnes of geological resources. Baitarni West has 468 MT of mineable reserves and a planned peak capacity of 15 MTPA. Burapahar has about 380 MT of mineable reserves and a rated 6 MTPA, while Kudanali Lubri is still being explored. At Baitarni West the company has obtained key environmental and forest clearances and appointed a mine developer, but no coal has yet been sold. The planned capacity is roughly twice the company's current lignite volumes, which makes this the largest potential change in the business.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Block allocation shown in FY 23-24; Mining Partner onboarded and key clearances announced December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Baitarni West planned peak production capacity of 15 MTPA; Burapahar rated capacity of 6 MPTA",
+     "market": null
+    },
+    "numbers_note": "No coal price, revenue, capex or start date is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The two named mines have a combined planned capacity of 21 MTPA, against 7.88 MT of lignite sold in FY 2025-26. However, no realisation, ramp-up schedule or production start date is stated, so the size of this business in three years cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With the allocation of Baitarani West, Burapahar and Kudanali Lubri in Odisha, the Company has entered one of India's richest coal-bearing regions."
+     },
+     {
+      "doc": "R1",
+      "quote": "With 1.097 billion tonnes of geological resources, 468 million tonnes of mineable reserves and a planned peak production capacity of 15 MTPA, Baitarani West is not only poised to become GMDC's largest mining asset"
+     },
+     {
+      "doc": "F003",
+      "quote": "GMDC takes a giant leap towards operationalizing the Baitarni-West Coal mine by onboarding Mining Partner and obtaining key statutory clearances"
+     }
+    ],
+    "watch": "Land acquisition, rehabilitation and the remaining clearances still have to be completed before production starts, and the documents give no first-coal date."
+   },
+   {
+    "name": "Revival of the 250 MW Lakhpat Thermal Power Station (LTPS)",
+    "kind": "capacity",
+    "what": "The 2 x 125 MW lignite power station at Akrimota went through a turnaround programme approved by the Board in February 2023 and was renamed LTPS. Both units are back on the grid, Unit 2 from September 2025 and Unit 1 from January 2026, and the station sells power under a PPA with GUVNL. Unit 1 is still stabilising. The company is preparing a petition asking GERC to approve the additional capital spent on the turnaround.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Revival approved February 2023; Unit 2 synchronised 5 September 2025; Unit 1 synchronised 9 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No power revenue, tariff or turnaround cost is stated. The documents do not link the station's restart to the 71% rise in latest-quarter sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The installed capacity of 250 MW is stated, but no tariff, plant load factor or revenue is given to set against ₹3,203 crore of trailing sales.",
+    "earnings_effect": "Not stated. Recovery of the turnaround spending depends on GERC approving the additional capital expenditure.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Unit 1 was synchronised on 9 January 2026, following boiler light-up on 1 January 2026. Unit 1 is currently under stabilisation, with generation continuing to improve."
+     },
+     {
+      "doc": "R1",
+      "quote": "GMDC is also preparing a petition for submission to the Gujarat Electricity Regulatory Commission (GERC) seeking approval for the additional capital expenditure incurred during the turnaround."
+     }
+    ],
+    "watch": "Whether the regulator allows the turnaround capital into the tariff, and whether Unit 1 stabilises and runs reliably."
+   },
+   {
+    "name": "Lakhpat Punhrajpur mine and lignite capacity expansion to 10 MTPA",
+    "kind": "capacity",
+    "what": "Lakhpat Punhrajpur is a new integrated lignite and limestone mine in Kutch. It was commissioned in 2026, holds 100 MT of mineable lignite reserves and has a peak rated capacity of 29.81 MTPA. It received environmental clearance in February 2026. Together with five further lignite projects at various approval stages, it underpins a planned rise in lignite capacity from 8 MTPA to 10 MTPA.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Environmental clearance February 2026; commissioned 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "increase our production capacity from 8 MTPA to 10 MTPA",
+     "market": null
+    },
+    "numbers_note": "The 29.81 MTPA peak capacity covers both lignite and limestone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Lignite earned ₹2,382 crore on 7.88 MT in FY 2025-26. At that stated realisation, the extra 2 MTPA of capacity would correspond to roughly 19% of ₹3,203 crore of trailing sales if sold in full. No timeline is given for this.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Most recently, Lakhpat Punhrajpur was commissioned in 2026, marking the next step in this steadily expanding journey."
+     },
+     {
+      "doc": "R1",
+      "quote": "As we increase our production capacity from 8 MTPA to 10 MTPA, we are reinforcing the state's industrial ecosystem while strengthening India's long-term energy security."
+     },
+     {
+      "doc": "F016",
+      "quote": "GMDC Secures Environmental Clearance for Lakhpat–Punrajpur Lignite & Limestone Mine in Kutch, Strengthening Long-Term Production Visibility"
+     }
+    ],
+    "watch": "Lignite demand softened in Q2 FY26, so the extra capacity may not translate into extra sales."
+   },
+   {
+    "name": "Limestone supply to cement makers (Limestone Waves I-III)",
+    "kind": "customer_class",
+    "what": "Under Limestone Wave I, the company put about 800 million tonnes of limestone reserves up for competitive bidding. This led to a 40-year supply agreement with JK Cement and City Gold Pipes for a new greenfield integrated cement plant in Western Kutch. Waves II (Panandhro Extension) and III (Bharkandam) are planned next. The agreements make cement companies a long-term customer class for the company's limestone.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY 2025-26 (Limestone Wave I agreement)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "29.81 MTPA Planned Peak Production Capacity (Lakhpat Punhrajpur, lignite and limestone)",
+     "market": "2.5+ Billion Tonnes Cement-grade Limestone Resources"
+    },
+    "numbers_note": "No contract value, price or volume schedule is stated. Supply depends on the customers' cement plant being built.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No price, volume or revenue figure for limestone supply is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "culminating in a 40-year Limestone Supply Agreement with JK Cement Ltd. and City Gold Pipes Pvt. Ltd."
+     },
+     {
+      "doc": "R1",
+      "quote": "Lakhpat Punhrajpur Integrated Lignite and Limestone Project, which is now operation-ready, with a peak rated capacity of 29.81 MTPA."
+     }
+    ],
+    "watch": "Revenue depends on the counterparties building the greenfield cement plant, and no timing for that is stated."
+   },
+   {
+    "name": "Ambaji copper-lead-zinc project",
+    "kind": "business_line",
+    "what": "This is an underground polymetallic mine with a beneficiation plant at Ambaji, designed to produce copper, lead and zinc concentrates. It has an estimated 10.21 MT mineral resource, a planned 0.5 MTPA production capacity and a planned investment of ₹800 crore. The Indian Bureau of Mines approved the mining plan in July 2025 and the wildlife plan was approved in January 2026. An amendment to the environmental clearance is still in process, and selection of the mine developer and operator is expected to start in early 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mining Plan approved July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": "selection and mobilisation of the Mine Developer and Operator is expected to commence in early 2027",
+     "market": null
+    },
+    "numbers_note": "The MD's letter calls it a 'USD 2.5 billion Copper Project' (about ₹21,250 crore at 85 per US$). That is close to the stated ₹22,000 crore 'estimated asset value', not the ₹800 crore capital investment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "With operator selection only starting in early 2027 and no revenue guidance, the project is unlikely to be producing at scale within three years. The documents give no revenue figure to size it.",
+    "earnings_effect": "Investment phase, with planned capital investment of ₹800 crore and no stated revenue yet.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "estimated asset value of approximately ₹22,000 crore and planned capital investment of ₹800 crore"
+     },
+     {
+      "doc": "R1",
+      "quote": "Subject to completion of ongoing studies, statutory approvals and preparatory activities, the selection and mobilisation of the Mine Developer and Operator is expected to commence in early 2027."
+     }
+    ],
+    "watch": "The environmental clearance amendment and the beneficiation pre-feasibility study are still pending."
+   },
+   {
+    "name": "Ambadungar rare earths and REE processing hub",
+    "kind": "business_line",
+    "what": "The company aims to build a mine-to-magnet rare earth chain. Upstream would be a mine and concentration plant at Ambadungar, where about 1.29 MT of in-situ rare earth oxides are estimated, with a planned 1.6 MTPA ore capacity. Downstream would be a proposed separation hub at PCPIR, Bharuch. So far the steps taken are partnerships: processing technology from BARC, an MoU with NMDC and a supply-chain observatory with the University of Cambridge.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "BARC technology announced January 2026; NMDC MoU March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "planned ore production capacity of 1.6 MTPA",
+     "market": null
+    },
+    "numbers_note": "No capex, revenue or timeline is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only resource and planned ore capacity figures are given. There is no price, product or timing to size it against ₹3,203 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With a planned ore production capacity of 1.6 MTPA, the project is envisioned as an integrated value chain encompassing extraction,"
+     },
+     {
+      "doc": "F008",
+      "quote": "GMDC Accelerates its Rare Earths Push with Indigenous Processing Technology from BARC"
+     }
+    ],
+    "watch": "The report itself says that processing hard-rock rare earths depends on unproven technology and know-how, and no project timeline is given."
+   },
+   {
+    "name": "Underground Coal Gasification (UCG)",
+    "kind": "technology",
+    "what": "The company plans to gasify deep lignite and coal underground into syngas, which could feed methanol, ammonia, fertiliser and power. It has three candidate sites: EFG Valia and Ghala in Gujarat and Burapahar in Odisha. All three are at pre-feasibility, moving towards pilots. The company has also signed an MoU with NTPC to explore advanced gasification.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Pre-feasibility stage; NTPC gasification MoU February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All three projects are only at pre-feasibility, heading towards pilots, and the report says the technology still needs pilot validation. Nothing commercial is likely within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Valia and Ghala are proposed to move from pre-feasibility towards lignite UCG pilots, while Burapahar is proposed to progress from pre-feasibility towards a coal UCG pilot."
+     },
+     {
+      "doc": "F013",
+      "quote": "GMDC and NTPC Sign MoU to Explore Advanced Gasification of Coal and Lignite Resources"
+     }
+    ],
+    "watch": "The technology is unproven at these sites, and groundwater, geology and economics may rule it out."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "40-year Limestone Supply Agreement under Limestone Wave I, supplying a greenfield integrated cement plant in Western Kutch",
+    "customer": "JK Cement Ltd. and City Gold Pipes Pvt. Ltd.",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "culminating in a 40-year Limestone Supply Agreement with JK Cement Ltd. and City Gold Pipes Pvt. Ltd."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-11",
+    "kind": "partnership",
+    "with": "Mining Partner (Mine Developer and Operator) for Baitarni West",
+    "what": "Appointment of a mining partner to develop and operate the Baitarni West coal mine",
+    "opens": "Execution of the company's first commercial coal mine in Odisha",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "GMDC takes a giant leap towards operationalizing the Baitarni-West Coal mine by onboarding Mining Partner and obtaining key statutory clearances"
+   },
+   {
+    "date": "2026-01-19",
+    "kind": "technology_tie_up",
+    "with": "BARC",
+    "what": "Indigenous rare earth processing technology",
+    "opens": "Processing capability for the Ambadungar rare earth deposit",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "GMDC Accelerates its Rare Earths Push with Indigenous Processing Technology from BARC"
+   },
+   {
+    "date": "2026-02-26",
+    "kind": "mou",
+    "with": "NTPC",
+    "what": "MoU to explore advanced gasification of coal and lignite",
+    "opens": "A potential partner for the underground coal gasification programme",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "GMDC and NTPC Sign MoU to Explore Advanced Gasification of Coal and Lignite Resources"
+   },
+   {
+    "date": "2026-02-26",
+    "kind": "mou",
+    "with": "NTPC",
+    "what": "MoU to explore supplying coal for power generation",
+    "opens": "A potential large buyer for the Odisha coal output",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "GMDC signs MoU with NTPC to Explore Coal Supply for Power Generation"
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "mou",
+    "with": "NMDC Limited",
+    "what": "MoU to explore collaboration on an integrated rare earth value chain around the Ambadungar deposit",
+    "opens": "Rare earth mining, beneficiation and processing with a central PSU partner",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "Gujarat Mineral Development Corporation Ltd. (GMDC), a Government of Gujarat enterprise has entered into a Memorandum of Understanding (MoU) with NMDC Limited, a Government of India Navratna PSU, to explore opportunities for collaboration in the Rare Earth Elements (REE) sector."
+   },
+   {
+    "date": "2026-06-02",
+    "kind": "partnership",
+    "with": "University of Cambridge",
+    "what": "An AI-powered Rare Earth Supply Chain Observatory at the company's mining excellence centre (iCEM)",
+    "opens": "Market and supply-chain intelligence for its rare earth push; not a revenue line",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "Gujarat Mineral Development Corporation Ltd (GMDC) has entered into a strategic collaboration with the University of Cambridge to establish a dedicated Rare Earth Observatory at GMDC’s International Centre of Excellence in Mining."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising electricity demand in India, which supports demand for lignite, coal and the power station",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "electricity demand is projected to grow at an average 6.4% annually through 2030"
+   },
+   {
+    "condition": "Softer lignite demand and lower offtake in Q2 FY26",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F002",
+    "quote": "Despite a softer lignite demand environment and moderated volumes during the quarter"
+   },
+   {
+    "condition": "National Critical Mineral Mission backing domestic critical minerals such as copper and rare earths",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Recognising this shift, the Government of India has launched the National Critical Mineral Mission (NCMM) to strengthen the entire value chain"
+   },
+   {
+    "condition": "Large coal imports and deep coal resources, which support domestic coal and gasification",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Around 43% of India's coal resources lie too deep for conventional mining, even as the country imports approximately USD 21 billion worth of coal every year."
+   },
+   {
+    "condition": "Strong cement demand, which supports the limestone supply business",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "As the world's second-largest cement producer, India continues to witness unprecedented demand for cement"
+   }
+  ],
+  "summary": "The company is still essentially a Gujarat lignite seller, with lignite about 77% of revenue. However, it has several genuinely new businesses in progress. The biggest is three commercial coal blocks in Odisha: Baitarni West alone is planned at 15 MTPA, roughly twice current lignite volumes, and it now has a mine developer and key clearances. No production date or price is given, so its size cannot be judged from the documents. Nearer term, the 250 MW Lakhpat power station is back online and the new Lakhpat Punhrajpur mine supports a lignite capacity rise from 8 to 10 MTPA. At FY26 realisations, that extra capacity could add roughly a fifth of current sales if fully sold, and it adds limestone supply to cement makers under a 40-year contract. The copper project at Ambaji (₹800 crore planned investment, operator selection from early 2027), rare earths at Ambadungar and underground coal gasification are early-stage, with no revenue or timeline. None of these businesses has a stated revenue, margin or earnings guidance, and the 71% rise in latest-quarter sales is not explained in the documents. The main open questions are execution of the coal and metals projects and regulatory approval of the power station turnaround costs.",
+  "nothing_new_because": null
+ }
+}

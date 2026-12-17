@@ -1,0 +1,527 @@
+{
+ "symbol": "TURTLEMINT",
+ "stamp": "0e0cc32bf2f5f231f823226609bd5059",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:17",
+ "usage": {
+  "input": 109107,
+  "output": 9542,
+  "seconds": 78
+ },
+ "cost_usd": 0.6272679999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1272.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 342.0,
+   "sales_growth_latest_quarter": 0.3517786561264822,
+   "opm_pct": -8.0,
+   "industry": "Financial Technology (Fintech)",
+   "broad_industry": "Financial Technology (Fintech)",
+   "market_value_rank": 1081
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865352",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750710",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106707018",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857169",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744787",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Intimation under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Authority for Determining Materiality of Events or Information",
+    "doc_id": "106683222",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Pursuant to the provisions of Regulations 30 and 33 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we would like to inform you that the Board of Directors of the Company at their meeting held today i.e., Friday, July 17, 2026, which commenced at 3.30 P.M. (IST) and concluded at 4",
+    "doc_id": "106701911",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Press Release on Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106701957",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Change in Management — the Appointment of M/s. PKF Sridhar & Santhanam LLP, Chartered Accountants (Firm Registration Number: 003990S/S200018), as the Internal Auditors of the Company for the financial year 2026-27",
+    "doc_id": "106701965",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — With reference to Company s code of conduct to regulate, monitor and report trading by designated persons and their immediate relatives ( Insider Trading Code ) read with SEBI (Prohibition of Insider Trading) Regulations, 2015, please find enclosed herewith the report related to the violation of Company s Insider Trading Code by certain designated persons in the format prescribed by SEBI vide its ",
+    "doc_id": "106731385",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Turtlemint Fintech Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744591",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026.",
+    "doc_id": "106744829",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — With reference to Company s code of conduct to regulate, monitor and report trading by designated persons and their immediate relatives ( Insider Trading Code ) read with SEBI (Prohibition of Insider Trading) Regulations, 2015, please find enclosed herewith the report related to the violation of Company s Insider Trading Code by certain designated persons in the format prescribed by SEBI vide its ",
+    "doc_id": "106747367",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Pursuant to the provisions of Regulations 30 read with Para A and B of Part A of Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we would like to inform you that the Board of Directors of the Company at their meeting held today i.e., Monday, August 31, 2026, which commenced at 4:15 P.M. (IS",
+    "doc_id": "106763025",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Turtlemint launches 'Naye India Ka Naya Digital Partner', celebrating the Digital Partners driving Insurance for All\".",
+    "doc_id": "106764295",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Dispatch of letter to Shareholders whose e-mail addresses are not registered with the Company/ RTA/ Depository Participants'.",
+    "doc_id": "106767137",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Appointment — Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations), we wish to inform you that Mrs. Monica Anshul Mishra, Chief Human Resource Officer of the Company has been designated as Senior Management Personnel effective from September 09, 2026",
+    "doc_id": "106776319",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Turtlemint appoints Monica Anshul Mishra as Chief Human Resources Officer\".",
+    "doc_id": "106777650",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Acquisition — Investment in Turtlemint Insurance Broking Services Private Limited, Wholly Owned Subsidiary of the Company, by way of subscription to Rights Issue",
+    "doc_id": "106817695",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Pursuant to the provisions of Regulations 30 and 33 read with Schedule III of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ), we would like to inform you that the Board of Directors of the Company at their meeting held today i.e., Thursday, November 12, 2026, which commenced at 3:00 P.M. (IST) and conclude",
+    "doc_id": "106857107",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter and half year ended September 30, 2026\"",
+    "doc_id": "106857283",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Action(s) initiated or orders passed — Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations ), we hereby inform you that the officers of the Goods and Services Tax Department, Maharashtra, have initiated inspection, search and seizure proceedings under Section 67 of the Maharashtra Goods and Services Tax Act, 2017, on",
+    "doc_id": "106869604",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 read with Para A of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations ), and in continuation of our earlier disclosure dated November 24, 2026 regarding the inspection, search and seizure proceedings initiated by the Goods and Services Tax Department, Maharashtra on November 23, 2026 at the premi",
+    "doc_id": "106873586",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in Corporate Office Address of RTA'.",
+    "doc_id": "106875863",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — With reference to Company's code of conduct to regulate, monitor and report trading by designated persons and their immediate relatives ( Insider Trading Code ) read with SEBI (Prohibition of Insider Trading) Regulations, 2015, please find enclosed herewith the report related to the violation of Company's Insider Trading Code by Designated Person in the format prescribed by SEBI vide its Circular ",
+    "doc_id": "106877795",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026 considered and approved in the Board Meeting held on November 12, 2026.",
+    "doc_id": "106881768",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Turtlemint runs a technology platform that lets about 7.28 lakh registered 'digital partners' (mostly point-of-sale persons, or PoSPs, many of them first-time sellers in smaller towns) sell insurance from 46 insurers. It earns commissions through its broking subsidiary, Turtlemint Insurance Broking. About 76% of premium comes from beyond the top 30 cities. General insurance is over 90% of revenue, with life insurance the rest. In FY26, 97% of revenue came from the broking subsidiary and the remaining 3% from non-insurance businesses: the Turtlefin enterprise platform, mutual funds and loans. H1 FY27 revenue was ₹637 crore (+38%) on platform premium of ₹2,419 crore, and renewal commissions were ₹136 crore of that revenue.",
+  "new": [
+   {
+    "name": "Non-insurance financial products: loans, mutual funds and fixed deposits",
+    "kind": "business_line",
+    "what": "The company now sells mutual funds, loans and, most recently, fixed deposits through the same digital partners and customer base that buy insurance. Loans started about 18 months ago and are disbursing at an annualised run rate of about ₹300 crore. Mutual fund assets are about ₹1,400 crore. Management says the proposed regulation would let partners earn income beyond insurance, and that it now intends to 'push the pedal' on these products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mutual funds earlier; loans about 18 months before November 2026; fixed deposits recently launched (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 3% is FY26 non-insurance revenue as a whole, which also includes Turtlefin. The ₹1,400 crore mutual fund assets and ₹300 crore annualised loan disbursement are volumes, not revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "All non-insurance revenue was 3% of FY26 revenue, including Turtlefin. No target is given, so a band near today's level is the most the documents support.",
+    "earnings_effect": "Management says the extra revenue mostly drops straight into service EBITDA and EBITDA, because it runs on the existing network. It also calls it early in the journey.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The loan, especially, has been a recent addition. Maybe about 18 months back, we had started."
+     },
+     {
+      "doc": "T3",
+      "quote": "The other products are mutual fund, where mutual fund AUM would be close to about INR 1,400 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "The incremental revenue that comes in mostly sort of drops in directly into the service EBITDA and into the EBITDA."
+     }
+    ],
+    "watch": "No revenue figure is disclosed for these products, so their contribution cannot yet be checked."
+   },
+   {
+    "name": "SME, life and higher-cover health insurance if PoSP product caps are removed",
+    "kind": "business_line",
+    "what": "The regulator's draft distribution reform proposes removing the product caps that limit what PoSPs may sell in health, life and SME insurance. Management sees SME covers (transit, contractors' plant and machinery, small group health, workmen's compensation) and full-cover term and health policies as a large new opportunity. Life insurance has so far been only about 5% of new business. The investor presentation already lists an SME insurance offering on its evolution timeline.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Draft regulation out about a month before the 12 November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "SME single transit, CPM, small group health add up to more than INR 50,000 crores of opportunity"
+    },
+    "numbers_note": "The ₹50,000 crore is an industry premium opportunity, not company revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or timeline is given. The opportunity depends on the final regulation.",
+    "earnings_effect": "Not stated directly. Management says cross-sell will take a few quarters to build and is not the source of near-term profitability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The paper also suggests a few positives. Number one, the product cap for POSPs has been removed in health, life, and SME."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, if you look at SME alone, so SME single transit, CPM, small group health, less than 50 and less than 500 lives, add up to more than INR 50,000 crores of opportunity."
+     }
+    ],
+    "watch": "The regulation is only a draft, and PoSPs who mostly sell motor insurance may not move easily into complex SME and life products."
+   },
+   {
+    "name": "Direct (B2C) servicing of customers left by departing PoSPs",
+    "kind": "customer_class",
+    "what": "Management expects the commission changes to push out single-product, low-volume PoSPs. The company would keep servicing and renewing those PoSPs' customers directly, under its contract-maintenance policy. That business would become direct to the company, without a partner payout. It also plans to cross-sell to its base of more than 2 crore past policyholders, but without aggressive online marketing.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated on the 12 November 2026 call in response to the draft regulation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "service EBITDA on an absolute value basis... we are expecting a similar number of what was originally the plan next year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no size and says it is not giving numbers until the final regulation is out.",
+    "earnings_effect": "Management expects the service EBITDA margin to rise as part of the business becomes direct, while absolute service EBITDA holds near the original FY28 plan.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, to an extent, we anticipate that business to become a B2C business or a direct business for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, service EBITDA on an absolute value basis, service EBITDA margin, we expect it to go up because of some portion of the business becoming B2C."
+     }
+    ],
+    "watch": "This rests on management's assumptions that churned PoSPs' customers keep renewing directly and that revenue lost to lower commissions is offset."
+   },
+   {
+    "name": "Turtlefin enterprise insurance platform (SaaS)",
+    "kind": "platform",
+    "what": "Turtlefin licenses Turtlemint's insurance technology to banks, NBFCs and fintechs in white-label form, for a technology fee. It generates about 20% of platform premium, but at a low take rate. A new platform with a new partner went live in Q1 FY27, and further accounts were added to go live during the year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Embedded insurance platform shown on the timeline around 2024; new partner launched in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We should start to see growth in our enterprise premiums also at a faster pace than what we saw in the last year.",
+     "market": null
+    },
+    "numbers_note": "About 20% is a share of platform premium, not revenue. Turtlefin's revenue sits within the 3% non-insurance revenue for FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Turtlefin's revenue is only part of the 3% of FY26 revenue that came from non-insurance businesses, and its take rate is described as low.",
+    "earnings_effect": "Described as high-margin, with no direct variable cost.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The premium growth there, I mean, roughly about 20% of our premiums come from there."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's actually a high-margin business because tech is already built up, and we are licensing our technology to these partners."
+     }
+    ],
+    "watch": "Revenue is not disclosed separately, and growth depends on enterprise clients' own digitisation."
+   },
+   {
+    "name": "AI tutor, Ninja AI assistant and voice-AI renewal calling",
+    "kind": "technology",
+    "what": "The company launched an AI tutor that trains partners in their own language and reports 2x higher learning-to-action conversion. It also launched Ninja AI, an assistant for partners and staff, with a target of 3x productivity. Voice-AI renewal calls show renewal rates 500 basis points higher. AI also handles 55% of support tickets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "AI renewal calling and AI support from FY26; AI tutor and Ninja AI launched in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "target being 3x higher productivity",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and productivity tool, not a revenue line.",
+    "earnings_effect": "Management expects AI to keep employee cost flat while revenue grows, and to lift renewals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, we launched our AI assistants for agents called Ninja AI."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are seeing real productivity gains from AI, which should enable us to keep our employee cost flat going forward while we grow and diversify our revenue streams."
+     },
+     {
+      "doc": "T2",
+      "quote": "These AI-called customers show a renewal rate that is higher by 500 basis points, primarily due to stronger follow ups and use of local language by the AI."
+     }
+    ],
+    "watch": "The 3x productivity figure is a target, not a result."
+   },
+   {
+    "name": "Reinsurance licence",
+    "kind": "business_line",
+    "what": "The company's evolution timeline in its investor presentation lists 'Reinsurance License Received'. None of the calls or filings say anything more about it.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Shown on the timeline near FY27; exact date not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures or plans are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Reinsurance License Received"
+     }
+    ],
+    "watch": "There is no stated plan, so it is unclear what business, if any, will follow from the licence."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed new Turtlefin enterprise partner",
+    "what": "A new white-label platform launched on Turtlefin in Q1 FY27",
+    "opens": "More enterprise-sourced premium",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we also launched on Turtlefin one new platform with one new partner, and so that has also helped us in our growth."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed new Turtlefin enterprise accounts",
+    "what": "New enterprise accounts added in FY26, to go live in FY27",
+    "opens": "Faster growth in enterprise premiums",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "You know, in this last year, we've also added a good number of new accounts, and these will go live in the coming year."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The regulator's draft distribution reform would cut commissions and create an income gap between PoSPs and individual agents. Management estimates the gap at about ₹1,000 a month for a PoSP doing similar volume. Single-product PoSPs may leave.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The income from, as a percentage, is going to be reduced for both for the agent and the POSP."
+   },
+   {
+    "condition": "The same draft removes PoSP product caps in health, life and SME and allows distribution beyond insurance.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Also, the document proposes multiple products could be distributed, and we can generate income beyond insurance."
+   },
+   {
+    "condition": "Management expects distributors without technology platforms to exit, and reports early signs of market-share gains.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There will be a going away of lot of non-tech distributors."
+   },
+   {
+    "condition": "The Supreme Court's motor third-party judgment and possible enforcement could raise demand for third-party cover, though the industry impact is not yet clear.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "But from the seriousness of getting all the vehicles insured point of view, it is definitely sort of a very important point because, like, we all know more than 55% of the vehicles are uninsured even for TP"
+   },
+   {
+    "condition": "The Maharashtra GST department began inspection, search and seizure proceedings at company premises in November 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F017",
+    "quote": "we hereby inform you that the officers of the Goods and Services Tax Department, Maharashtra, have initiated inspection, search and seizure proceedings under Section 67 of the Maharashtra Goods and Services Tax Act, 2017"
+   }
+  ],
+  "summary": "Turtlemint's core PoSP insurance-broking business is growing about 35–40% a year (Q2 FY27 revenue ₹342 crore). The biggest new factor is the regulator's draft distribution reform. It threatens commission levels, which is a headwind, but would also remove PoSP caps in health, life and SME, a market management puts at more than ₹50,000 crore for SME alone. Genuinely new revenue lines are still small: loans (₹300 crore annualised disbursement), mutual funds (₹1,400 crore assets), recently launched fixed deposits and the Turtlefin SaaS platform. Together with Turtlefin, non-insurance businesses made up only 3% of FY26 revenue, against trailing sales of ₹1,272 crore. Turtlefin, though, sources about 20% of platform premium. Management describes these lines as high-margin, because the extra revenue drops into service EBITDA. Under the draft rules it expects some business to become direct, lifting the service EBITDA margin while holding absolute service EBITDA near plan. AI tools (Ninja AI, the AI tutor, voice renewal calling) are meant to keep employee costs flat. A reinsurance licence appears on the timeline but has no stated plans. The FY27 aim of full-year adjusted EBITDA breakeven (stated in T2), the size of the commission hit and the new product lines are all unproven until the final regulation is issued.",
+  "nothing_new_because": null
+ }
+}

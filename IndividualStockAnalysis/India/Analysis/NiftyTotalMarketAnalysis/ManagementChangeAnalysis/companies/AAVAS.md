@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## AAVAS — Aavas Financiers Ltd.
 
@@ -10,30 +10,28 @@
 |---|---|---|---|---|
 | **Managing Director & Chief Executive Officer** | Sachinderpalsingh Jitendrasingh Bhinder (resignation; last day 2026-04-20) | Manu Yeshpal Singh (external; from 2026-04-21) | effective | 2026-04-20 |
 
-- **Why Sachinderpalsingh Jitendrasingh Bhinder is leaving, in the filing's words:** “After consideration of my personal and professional commitments, I, Mr. Sachinderpalsingh Jitendrasingh Bhinder, would like to transition from my current role as the Managing Director & Chief Executive Officer” Stays on as: senior advisor to the Company.
+- **Why Sachinderpalsingh Jitendrasingh Bhinder is leaving, in the filing's words:** “After consideration of my personal and professional commitments, I, Mr. Sachinderpalsingh Jitendrasingh Bhinder. would like to transition from my current role as the Managing Director & Chief Executive Officer of Aavas Financiers Limited” Stays on as: senior advisor to the Company.
 - In the documents: “Taken note of, and accepted, the resignation of Mr. Sachinderpalsingh Jitendrasingh Bhinder (DIN:08697657) from the position of Managing Director & Chief Executive Officer of the Company, with effect from close of business hours on April 20, 2026.” — [2026-04-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_20042026084639_Finaloutcome.pdf) · [2026-04-20 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AAVAS_20042026085253_Finaloutcome.pdf) · [2026-04-20 Press Release](https://nsearchives.nseindia.com/corporate/AAVAS_20042026100944_Release.pdf) · +1 more
 
 *All 23 filing(s) read for the seats:* [2026-11-01 General Updates](https://nsearchives.nseindia.com/corporate/AAVAS_01112026173913_SignedPR.pdf) · [2026-10-26 Change in Director(s)](https://nsearchives.nseindia.com/corporate/AAVAS_26102026182114_OutcomeotherFR.pdf) · [2026-10-26 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_26102026182525_OutcomeotherFR.pdf) · [2026-10-26 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AAVAS_ROID_101730_KMP_Doc.zip) · [2026-09-19 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/AAVAS_ROID_98628_KMP_Doc.zip) · [2026-09-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/AAVAS_18092026185744_Outcome.pdf) · +17 more
 
 ### 2. Financials — the last three years
 
-| | Mar 2022 | Mar 2023 | Mar 2024 |
+| | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Revenue (₹ cr) | 1,304 | 1,609 | 2,018 |
-| Revenue growth (%) | 18.2 | 23.4 | 25.4 |
-| Financing profit (₹ cr) | 475 | 575 | 655 |
-| Financing profit margin (%) | 36.4 | 35.7 | 32.5 |
-| PAT (₹ cr) | 355 | 430 | 491 |
-| PAT growth (%) | 22.8 | 21.1 | 14.2 |
-| PAT margin (%) | 27.2 | 26.7 | 24.3 |
-| EPS (₹) | 45.0 | 54.4 | 62.0 |
-| Cash from operations (₹ cr) | -1,135 | -1,914 | -1,987 |
-| Free cash flow (₹ cr) | -1,150 | -1,953 | -2,018 |
-| ROE (%) | 12.6 | 13.1 | 13.0 |
+| Revenue (₹ cr) | 2,018 | 2,355 | 2,683 |
+| Revenue growth (%) | 25.5 | 16.7 | 13.9 |
+| Financing profit (₹ cr) | 654 | 765 | 882 |
+| Financing profit margin (%) | 32.4 | 32.5 | 32.9 |
+| PAT (₹ cr) | 491 | 574 | 655 |
+| PAT growth (%) | 14.2 | 16.9 | 14.1 |
+| PAT margin (%) | 24.3 | 24.4 | 24.4 |
+| EPS (₹) | 62.0 | 72.5 | 82.6 |
+| Cash from operations (₹ cr) | -1,987 | — | — |
+| Free cash flow (₹ cr) | -2,018 | — | — |
+| ROE (%) | 13.0 | 13.2 | 13.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/AAVAS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹1,347.90 on 2026-04-17 (the close before) → ₹1,099.50 on 2026-11-26: **-18.4%**; Nifty 500 +5.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -41,13 +39,13 @@
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
-| Mar 2022 → Mar 2024 | At the start | At the end | Change |
+| Mar 2022 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
-| Revenue (₹ cr) | 1,304 | 2,018 | +24.4% a year over 2 years |
-| Financing profit (₹ cr) | 475 | 655 | +17.4% a year over 2 years |
-| PAT (₹ cr) | 355 | 491 | +17.6% a year over 2 years |
-| Financing profit margin (%) | 36.4 | 32.5 | -3.9 pts |
-| ROE (%) | 12.6 | 13.0 | +0.4 pts |
+| Revenue (₹ cr) | 1,304 | 2,683 | +19.8% a year over 4 years |
+| Financing profit (₹ cr) | 477 | 882 | +16.6% a year over 4 years |
+| PAT (₹ cr) | 357 | 655 | +16.4% a year over 4 years |
+| Financing profit margin (%) | 36.6 | 32.9 | -3.7 pts |
+| ROE (%) | 12.7 | 13.0 | +0.3 pts |
 
 ### 4. Track record — the incoming management
 
@@ -59,7 +57,7 @@ The filing's own profile: “Mr. Manu Yeshpal Singh is an accomplished business 
 |---|---|---|---|
 | President & Business Head for Housing Finance | Kotak Mahindra Bank (KOTAKBANK) | — | — |
 | Business Head for Salaried Personal Loans | Kotak Mahindra Bank (KOTAKBANK) | — | — |
-| built and led large retail portfolios across vehicle loans, business loans, and mortgages; last mandate managing an ~ 8,000 crore Personal Loans and Business Loans book | Tata Capital (TATACAP) | — | — |
+| led retail portfolios; last mandate managing an ~ 8,000 crore Personal Loans and Business Loans book | Tata Capital (TATACAP) | — | — |
 | AGM, managing product and inventory funding for two-wheeler loans | ICICI Bank (ICICIBANK) | — | — |
 | — | Tata Motors (TMCV) | — | — |
 

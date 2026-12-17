@@ -1,0 +1,567 @@
+{
+ "symbol": "MILKYMIST",
+ "stamp": "94445479d7f04e4c2ea0e354d6b13ca5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:08:20",
+ "usage": {
+  "input": 70580,
+  "output": 14408,
+  "seconds": 112
+ },
+ "cost_usd": 0.5704800000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3681.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1089.0,
+   "sales_growth_latest_quarter": 0.4161248374512354,
+   "opm_pct": 14.0,
+   "industry": "Dairy Products",
+   "broad_industry": "Food Products",
+   "market_value_rank": 317
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847297",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106773055",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881632",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834579",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — ' Milky Mist Dairy Food Limited has informed the Exchange regarding 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106748766",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Appointment of Company Secretary and Compliance Officer''.",
+    "doc_id": "106748774",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015''.",
+    "doc_id": "106748779",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India(Prohibition of Insider Trading) Regulations, 2015''.",
+    "doc_id": "106748781",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Milky Mist Dairy Food Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106762542",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Press Release Un-audited Financial Results for the Quarter ended on June 30, 2026\".",
+    "doc_id": "106762576",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106778053",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Press Release '.",
+    "doc_id": "106778137",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Intimation regarding Commissioning of 10 MW Solar Power Plant'.",
+    "doc_id": "106802461",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Intimation regarding the change of Corporate Identification Number (CIN) of Milky Mist Dairy Food Limited'.",
+    "doc_id": "106808640",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Updates — 'Voluntary clarification regarding media reports concerning the Company's Paneer products '.",
+    "doc_id": "106813451",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Product launch — Product launch",
+    "doc_id": "106818356",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Product launch — Product launch",
+    "doc_id": "106818976",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Milky Mist Dairy Food Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834475",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106834542",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106883925",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106883988",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Milky Mist Dairy Food makes value-added dairy and packaged foods from a single integrated plant at Perundurai, Tamil Nadu, and sells no pouch milk. It sells mainly through general trade (about 28-30% of sales), modern trade (about 22%), e-commerce and quick commerce (21%), HoReCa (14-15%), B2B whey powder (about 8%) and exports (about 4%). In Q2 FY27, revenue from operations was ₹1,089.40 crore. Paneer contributed ₹303.92 crore (about 28%), cheese ₹150.22 crore (about 14%), curd ₹115.76 crore (about 11%), yogurt ₹103.11 crore (about 9.5%) and ice cream ₹55.66 crore (about 5%). South India supplied about 70% of H1 FY27 revenue, with Tamil Nadu at about 26% and Karnataka at about 23%.",
+  "new": [
+   {
+    "name": "High-protein product portfolio",
+    "kind": "product",
+    "what": "The company has built a high-protein range from its existing ultrafiltration technology: high-protein paneer (including cubes launched in Q1 FY27), high-protein cheddar cheese, Skyr and Greek yogurt, and, since October 2026, high-protein lactose-free milk. The range rose from about 7% of sales last year to about 12% now. Management says it is the fastest-growing part of the business and the fastest-moving category on quick-commerce platforms.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Plant set up after COVID; range built out over FY26-FY27 (high-protein paneer cubes in Q1 FY27, high-protein milk in October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the top line contribution would move from 12%, at least we expect that, to the level of 18% to 20% going forward",
+     "market": "Protein market in India valued at INR31,000 crores, growing at 18% CAGR"
+    },
+    "numbers_note": "Share rose from 7% (last year) to 11-12% (this year), as stated on the call; no rupee revenue is given for the range.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The range is already about 12% of sales, and management targets 18-20% of the top line within two to three years.",
+    "earnings_effect": "Higher margin than the base business: management says gross margins on the protein range are 50% plus, against about 34% for the company overall.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today the revenue from these four products, this high protein category, is at 12% of the top line."
+     },
+     {
+      "doc": "T1",
+      "quote": "It was 7% last year, have gone up to 11% to 12% this year, and we expect this category growing up to 20% at least in next couple of years."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the margins are 50% plus."
+     }
+    ],
+    "watch": "Large players are entering high-protein dairy, and management itself says it is too early to tell whether 50%-plus margins will hold under competition."
+   },
+   {
+    "name": "New Skyr and Greek yogurt plant (yogurt scale-up)",
+    "kind": "capacity",
+    "what": "On 10 September 2026 the company commissioned an ultrafiltration Skyr and Greek yogurt plant at Perundurai for about ₹40 crore. It lifts capacity from 20 tonnes per day, which was running at 100% utilisation, to up to 150 tonnes per day. Yogurt is the fastest-growing category, with Q2 revenue up 168% year on year, and the company has added 4-pack formats.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Plant commissioned September 10, 2026; yogurt growth visible through FY26-FY27",
+    "numbers": {
+     "revenue_cr": 103.11,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 9.5,
+     "growth_pct": 168,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": null,
+     "market": "Plain, flavoured & frozen yogurt organized market FY26 INR 15.2 B (1Lattice, in presentation)"
+    },
+    "numbers_note": "Revenue of ₹103.11 crore (versus ₹38.51 crore a year earlier) is read from the presentation's category chart. The share of sales is calculated against Q2 revenue of ₹1,089.40 crore. Yogurt overlaps with the high-protein range above.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Yogurt is already about 9.5% of Q2 sales and grew 161-168%. Output is only 35-40 tonnes per day against the new 150 tonnes per day of capacity, so there is room to cross 10% of sales.",
+    "earnings_effect": "Higher margin than the base business: management describes yogurt as its highest-margin category, with more than 50% gross margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Built with an investment of INR40 crores, the facility uses latest ultrafiltration technology, increasing the current capacity from 20 tons per day up to 150 tons per day."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yogurt category has been the fastest growing category in Q2 FY27 with a revenue growth of 168% on a year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have a high-margin category products contribution like the fastest-growing yogurt category, as Mr. Biswajit rightly said, with more than 50% gross margins and ice creams and paneer."
+     }
+    ],
+    "watch": "Demand has to keep pace for the new 150 tonnes per day to be filled, since current output is only about a quarter of capacity."
+   },
+   {
+    "name": "High Protein lactose-free milk (250 ml, 6-month shelf life)",
+    "kind": "product",
+    "what": "Launched on 15 October 2026, this ultrafiltered, lactose-free milk carries 25 g of protein per 250 ml pack and is priced at ₹99. It has a 6-month shelf life, which management contrasts with competitors' short-life chilled products. It is aimed at quick commerce, modern trade and A-class outlets, and flavoured variants are planned.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 15, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "more than 60% of the Indian population is lactose intolerant (management); protein market INR31,000 crores"
+    },
+    "numbers_note": "The product is made on existing manufacturing facilities, so no capex is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for this product alone. It sits inside the protein range targeted at 18-20% of sales.",
+    "earnings_effect": "Management says the company is much better off on margins in this category than competitors; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "To augment the protein category, recently we launched a high-protein lactose-free milk in October 2026. The 250 ml pack contains 25 grams of protein."
+     },
+     {
+      "doc": "T1",
+      "quote": "And this milk which has got the longer distribution ability and with the 6 months shelf life."
+     },
+     {
+      "doc": "T1",
+      "quote": "our price, we have priced at INR99 for 250 ml pack, as compared to others."
+     }
+    ],
+    "watch": "Consumer awareness of lactose intolerance in India is low, so demand depends on brand-building that has not yet been proven."
+   },
+   {
+    "name": "Natural cheddar cheese plant",
+    "kind": "capacity",
+    "what": "A new natural cheddar cheese plant was commissioned in Q1 FY27. Cheddar is the input for the company's processed cheese. The plant also lets the company store surplus milk as ripening cheese instead of selling it as powder. Utilisation is about 20%, and a cheddar-based snack variant is under development.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27",
+    "numbers": {
+     "revenue_cr": 150.22,
+     "revenue_period": "Q2 FY27 (whole cheese category)",
+     "share_of_sales_pct": 13.8,
+     "growth_pct": 31,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we see the utilization going up by 50% in the next 2 to 3 years' time",
+     "market": "Cheese organized market FY26 INR 99.1 B, 18.0% CAGR FY26-31P (1Lattice, in presentation)"
+    },
+    "numbers_note": "Capacity is stated as 120 metric tonnes per day in the Q1 call (T2) but 100 tons per day in the Q2 call (T1); the later figure is preferred. Revenue and share are for the whole cheese category, not the new plant alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Cheese is already about 14% of Q2 sales and growing 31-34%. The plant adds supply headroom at 20% utilisation rather than a separately sized revenue stream.",
+    "earnings_effect": "Not stated for the plant itself. Low utilisation implies under-absorbed fixed cost for now; management says utilisation and product mix will support margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we commissioned our new cheddar cheese plant into operation in Q1 FY’27, with an installed capacity to produce 120 metric tons of natural cheddar cheese per day."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we have a capacity of 100 tons per day. The current utilization is 20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "current utilization is 20%, and we see the utilization going up by 50% in the next 2 to 3 years' time."
+     }
+    ],
+    "watch": "Utilisation is only 20%, and management says it is not happy with cheese growth, so the payback on this plant is unproven."
+   },
+   {
+    "name": "Whey Protein Concentrate and Lactose plants",
+    "kind": "business_line",
+    "what": "The company now sells cheese and paneer whey only as commodity whey powder to B2B buyers. It plans to extract whey protein concentrate for its own use and for B2B and B2C sale, and to make lactose. Orders have been placed, an IPO-funded project is under way, and on 10 December 2026 the board gave in-principle approval to buy about 30 acres next to Perundurai to house these plants, with revised capacities.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned in the IPO prospectus; orders placed by September 2026; land approval December 10, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the plant is expected to be up and running in minimum -15 to 18 months from now (said September 2026)",
+     "market": "whey powder imports into India of about 22,000 metric tons a year (management); Whey and whey products FY26 INR 95.1 B (1Lattice)"
+    },
+    "numbers_note": "The prospectus capex of about ₹650-700 crore covers several projects; no separate figure is given for whey protein concentrate or lactose. The F017 investment figure is truncated in the filing as supplied.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target figure is given for whey protein concentrate. The company generates about 1 million litres of cheese whey a day, but this cannot be converted into sales from the documents.",
+    "earnings_effect": "Management expects it to give a very strong further expansion in margins and bottom-line contribution; it is an investment phase until the plant starts.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "one of the project is to extract protein from this cheese whey, and market it both for the internal consumption, as well as for the B2B and B2C aspects."
+     },
+     {
+      "doc": "T2",
+      "quote": "And that would give us a very strong further expansion in margins, as well as bottom-line contribution."
+     },
+     {
+      "doc": "F017",
+      "quote": "facility, with revised proposed capacities for Whey Protein Concentrate and Lactose"
+     }
+    ],
+    "watch": "The plant is at least 15-18 months away, and its scale has just been revised, so both timing and capacity are uncertain."
+   },
+   {
+    "name": "Baramati, Maharashtra greenfield plant and milk procurement",
+    "kind": "geography",
+    "what": "To grow in western and central India beyond its South base, the company has bought 50 acres at Baramati. It is designing a second plant due in about three years and already collects 65,000-70,000 litres of milk a day in Maharashtra through 25 bulk milk chillers. The milk is chilled, concentrated and trucked to Perundurai. The board gave in-principle approval for the greenfield project on 10 December 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Procurement started about 6-7 months before September 2026; board in-principle approval December 10, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a facility which will be operationalized in 3 years from now; 1 lakh litres a day procurement by year end, 2-3 lakh litres before commissioning",
+     "market": null
+    },
+    "numbers_note": "In October the CFO described Maharashtra cash capex as single-digit crore for now, funded from internal accruals. The December board approval's investment figure is truncated in F017.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No plant capacity or revenue figure is given; management said plant configuration was at a nascent, drawing-board stage.",
+    "earnings_effect": "Not stated, beyond the aim of 40% utilisation from day one, which management says gives break-even.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have acquired 50 acres of land in Baramati, Maharashtra and we are in the process of designing, development and approval stage to set up a facility which will be operationalized in 3 years from now."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already set up 25 bulk milk chillers in 25 villages, and by end of this year we would be doing about 70 bulk milk chillers together."
+     }
+    ],
+    "watch": "No capacity or budget has been firmed, and Maharashtra is one of the regions management named as having milk deficits."
+   },
+   {
+    "name": "Quick commerce / online channel",
+    "kind": "customer_class",
+    "what": "Online and quick-commerce platforms doubled their share of revenue from 11% in H1 FY26 to 21% in H1 FY27. This is taking share from modern trade. Some platforms have asked for exclusive product arrangements, and high-protein products are the fastest movers there.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Grew over FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 21,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share is of H1 FY27 revenue of ₹2,062.85 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The channel is already 21% of H1 FY27 revenue, up from 11% a year earlier; no target is stated.",
+    "earnings_effect": "Management says it is expanding the channel in a margin-building way and that channel margins vary only slightly around the overall 34% gross margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our online channels contributed 21% of revenue in H1 FY27 compared with 11% in H1 FY26, reflecting the growing contribution of digital platforms to our overall business model."
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, there is a slight degrowth as far as the modern trade is concerned because Quick Comms has taken up."
+     }
+    ],
+    "watch": "Regulators' surprise checks have found cold-chain lapses at dark stores, which could damage a chilled-food brand."
+   },
+   {
+    "name": "Additional 200 tpd paneer capacity at Perundurai",
+    "kind": "capacity",
+    "what": "Paneer, the largest product, runs at about 100 of 150 tonnes per day and grows about 28% by volume. Management expects capacity to run out in 24-30 months. It is designing a further 200 tonnes per day plant, taking capacity to 350 tonnes per day, which it says covers growth to 2035. The December board approval of adjoining land includes further paneer expansion.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Design under way as of October 2026; land approval December 10, 2026",
+    "numbers": {
+     "revenue_cr": 303.92,
+     "revenue_period": "Q2 FY27 (whole paneer category)",
+     "share_of_sales_pct": 27.9,
+     "growth_pct": 44,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "together with the additional 200 tons, the manufacturing capacity will be 350 tons, which will take care of the further growth until 2035",
+     "market": "Paneer FY26 total market INR 974.2 B, organized share 5.0% (1Lattice)"
+    },
+    "numbers_note": "Revenue and share are for the whole existing paneer category, not for the new capacity.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Paneer is already about 28% of Q2 sales; the new capacity extends an existing line rather than creating a new one.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are exploring the possibilities of putting another 200 tons per day paneer manufacturing facility at our Perundurai plant."
+     }
+    ],
+    "watch": "Paneer demand rests partly on bans of analogue paneer holding, and in October 2026 the company had to clarify media reports about FSSAI and its paneer."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Briyas and Asal Food Products",
+    "what": "Acquisitions that brought ready-to-eat and ready-to-cook foods into the portfolio",
+    "opens": "RTE/RTC food categories outside dairy",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Acquired Briyas and Asal Food Products, adding RTE/RTC to the portfolio"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "MilkLane (Indian arm of private-equity-owned Innoterra)",
+    "what": "Five-year exclusive contract to take over MilkLane's direct-from-farmer milk procurement in Tamil Nadu; it supplies about 10-12% of the company's milk",
+    "opens": "High-quality milk for yogurts and UHT milk without building its own collection network in those areas",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we will go ahead with a long-term contract with them and on an exclusive basis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Regulators are cracking down on analogue (non-milk) paneer, and states are banning it, which pushes buyers toward branded paneer",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The category witnessed greater regulatory scrutiny, especially on the analogue products and increased emphasis on product identification and food safety matters. Milky Mist was a clear beneficiary of this situation."
+   },
+   {
+    "condition": "Consumers are shifting toward protein-rich foods",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We have been witnessing growing demand and interest in protein-rich foods as consumers become more and more conscious of their nutritional needs."
+   },
+   {
+    "condition": "GST on paneer was cut to zero, which narrows the price gap with unorganised sellers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the GST on paneer has become zero in September last year."
+   },
+   {
+    "condition": "Milk and cattle-feed costs are inflating (El Nino, extended summer). The company says it offset an 11% input-cost rise with price increases of similar size",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Cattle feed costs were reported to be 15% to 20% higher year-on-year in September, while the milk prices in some markets were around 30% higher than the earlier year."
+   },
+   {
+    "condition": "FMCG demand is softer under food inflation",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Industry commentary also pointed to a slower-than-the-expected recovery in festive demand and the possibility of more moderate FMCG growth in H1 FY27."
+   }
+  ],
+  "summary": "Milky Mist, listed in August 2026, is a value-added dairy company growing about 42% a year, and its newest growth comes from adjacent extensions rather than an entirely new business. The biggest is the high-protein range (Skyr, Greek yogurt, high-protein paneer and cheddar, and since October 2026 a 6-month-shelf-life high-protein milk). That range is already about 12% of sales, up from 7%, and management targets 18-20% within two to three years at gross margins it puts at 50%-plus, against about 34% overall. A new ₹40 crore yogurt plant (20 to 150 tonnes per day) and a new cheddar plant (at about 20% utilisation) provide the capacity, and yogurt alone is already about 9.5% of Q2 sales after growing 168%. Quick commerce has doubled to 21% of revenue. Further out, whey protein concentrate and lactose plants, a 200 tonnes per day paneer expansion and a greenfield Baramati plant (with Maharashtra milk procurement already started) are still in design or approval, with no revenue or capacity figures to size them. Industry conditions help through analogue-paneer bans and protein demand, while milk inflation is being passed on through price rises of about 10-11%. What remains unproven is whether protein margins hold as large competitors enter, how fast the new cheddar and yogurt capacity fills, and whether the paneer regulatory tailwind lasts.",
+  "nothing_new_because": null
+ }
+}

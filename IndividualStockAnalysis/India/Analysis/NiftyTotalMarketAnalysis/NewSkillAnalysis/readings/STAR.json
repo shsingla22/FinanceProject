@@ -1,0 +1,773 @@
+{
+ "symbol": "STAR",
+ "stamp": "f807cca5a475ca1c8b2ac0457c7fb8ca",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:32",
+ "usage": {
+  "input": 90072,
+  "output": 12405,
+  "seconds": 97
+ },
+ "cost_usd": 0.6083879999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5213.0,
+   "sales_prev_ttm_cr": 4685.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1430.0,
+   "sales_growth_latest_quarter": 0.1711711711711712,
+   "opm_pct": 18.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 558
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839821",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722283",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633438",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517854",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Change in Management — change in Management - Resignation of Group CHRO",
+    "doc_id": "106459886",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106476879",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Strides Pharma Science Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512791",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Strides Continues to Deliver Exceptional Performance With Highest Ever Quarterly EBITDA of &#8377;2,359m in Q3FY26\".",
+    "doc_id": "106512800",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Earnings Presentation for Q3 & 9 Months FY26",
+    "doc_id": "106512810",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Strides Pharma Inc receives USFDA closure report (EIR) for its formulations facility at Chestnut Ridge, New YorkInspection included Drug Device Combinations covering our recent filling in Nasal Sprays domain\".",
+    "doc_id": "106520789",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release (Revised) — a revised press release dated February 05, 2026, titled \"Strides Pharma Inc receives USFDA closure report (EIR) for its formulations facility at Chestnut Ridge, New YorkInspection included Drug Device Combinations covering our recent filing in Nasal Sprays domain\".",
+    "doc_id": "106520790",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — acquisition of Neviton Softech Private Limited by Arco Lab Private Limited a wholly owned subsidiary of the Company",
+    "doc_id": "106537982",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"Strides Strengthens its Africa Business with the Acquisition of Multiple Generic Brands from Sandoz\".",
+    "doc_id": "106559515",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — This has reference to the press release issued by the Company today titled Strides Strengthens its Africa Business with the Acquisition of Multiple Generic Brands from Sandoz .In this regard, please find enclosed herewith disclosure under Regulation 30 of SEBI Listing Regulations.",
+    "doc_id": "106559516",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — update to Earnings Call Intimation dated May 11, 2026 - Correction in the US Time",
+    "doc_id": "106626979",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Strides Pharma Science Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627434",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Strides Delivers Strong Performance with FY26 EBITDA at &#8377;9,253m, Operational PAT at &#8377;5,181m, 50% YoY Growth\".",
+    "doc_id": "106627440",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Strides Pharma Science Limited has informed about the Earnings Presentation for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106627443",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026.",
+    "doc_id": "106627448",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026.",
+    "doc_id": "106627449",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106627457",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106627461",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106627735",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Strides Pharma Science Limited has informed about Pronouncement of Order by the Hon ble NCLT, Bengaluru Bench regarding Scheme of Arrangement for Demerger of Demerged Undertaking of Arco Lab Private Limited, a wholly owned subsidiary of Strides Pharma Science Limited.",
+    "doc_id": "106631225",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Update with regard to our intimations dated May 18, 2026",
+    "doc_id": "106631476",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106631507",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Completion of US-FDA Inspection at the Company s flagship facility in Bangalore",
+    "doc_id": "106632548",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — STAR: Strides Pharma Science Limited has informed Effective Date for the Scheme of Demerger involving Arco Lab Private Limited ( Arco Lab ) and Pivot Path Private Limited ( Pivot Path ).",
+    "doc_id": "106651283",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 pertaining to reminder to Shareholders regarding Unclaimed Dividends and Transfer to IEPF",
+    "doc_id": "106651651",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Press Release — a press release dated Jun 27, 2026, titled \"Strides Partners with Ascent Capital to Unlock Value in Pivot Path\".",
+    "doc_id": "106678468",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Sale or disposal — Strides Partners with Ascent Capital to Unlock Value in Pivot Path",
+    "doc_id": "106678470",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Sale or disposal — Update on completion of transaction relating to Pivot Path.",
+    "doc_id": "106686013",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2026",
+    "doc_id": "106704972",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Strides Pharma Science Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718781",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Strides Delivers Steady Performance with Q1FY27; Revenue at &#8377;12,654m, Grew 13% YoY; Ex-US Markets Grew 17% YoY\".",
+    "doc_id": "106718782",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Investor Presentation for Earnings call on Q1 FY 2027",
+    "doc_id": "106718790",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Strides receives USFDA Establishment Inspection Report (EIR) for flagship facility in Bengaluru\".",
+    "doc_id": "106750144",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — completion of USFDA Inspection at the Company s Formulations Facility at Alathur",
+    "doc_id": "106779400",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Sustainability Report for FY26.",
+    "doc_id": "106789431",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Strides Pharma Science Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835036",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Strides Delivers Strong Performance with Q2FY27 Revenue at &#8377;14,297m, Grew 17% YoYEx-US Markets Up 31% YoY; EBITDA Up 8% YoY to &#8377;2,509m, Crossing &#8377;2,500m in a Quarter for the First Time\".",
+    "doc_id": "106835051",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Earnings Presentation for the quarter and half year ended September 30, 2026",
+    "doc_id": "106835088",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Biren Gabhawala as Non- Executive Independent Director of the company w.e.f. November 01, 2026.",
+    "doc_id": "106835105",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — 'Receipt of ECOWAS Antitrust Approval for the Proposed Transaction with Sandoz.'",
+    "doc_id": "106875741",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Strides receives USFDA Establishment Inspection Report (EIR) on continued cGMP status for its Formulations Facility at Alathur, Chennai\".",
+    "doc_id": "106882369",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Strides Pharma Science makes and sells generic medicines, mainly oral solid tablets. It sells to wholesalers, pharmacies, B2B partners and branded-prescription channels. In Q2 FY27 revenue was ₹1,430 crore. The US was ₹685.5 crore (about 48%), and Ex-US markets were ₹696.3 crore (about 49%). Ex-US covers the UK, Europe, the Nordics, Australia, South Africa and Francophone Africa. In the US the company has 75 commercialised products and holds a top-three market position in 38 of them, which together give about 70% of US revenue. For the first time, Ex-US revenue was larger than US revenue in Q2 FY27.",
+  "new": [
+   {
+    "name": "Ex-US business overtaking the US (Europe, UK, Nordics, Australia, Africa)",
+    "kind": "geography",
+    "what": "These markets are not new. What is new is the pace: Ex-US revenue grew 31% year-on-year in Q2 FY27 and now exceeds US revenue. Management had set that goal for FY28. Growth comes from new launches, new partners, new countries and a private-label OTC business in Germany. Management now says Ex-US revenue should exceed US$375 million in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Built over several years. Ex-US was 41% of sales in FY24 and 46% in FY26, and crossed the US in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 696.3,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹1,283.8 crore, up 24%)",
+     "share_of_sales_pct": 49,
+     "growth_pct": 31,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Ex-US revenue 'should be upwards of' US$375 million in FY28; Ex-US to keep growing faster than the company average",
+     "market": null
+    },
+    "numbers_note": "₹6,963 million converted to ₹696.3 crore. Q2 US revenue of ₹6,855 million was stated as $73 million, so the documents use roughly ₹94 per US$. No rupee figure is given for the FY28 target.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Ex-US is already about 49% of quarterly sales (₹696.3 crore of ₹1,430 crore in Q2 FY27). Management expects it to keep growing faster than the company average.",
+    "earnings_effect": "Management says Ex-US EBITDA margin 'should be slightly higher than the company average', and expects margins in this business to keep expanding with scale. Ex-US carries a longer working-capital cycle.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Ex-US revenue for Q2 reached ₹6,963 million, an outstanding 31% growth year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Ex-US now contributes about 49% of our revenues, up from 43% in Q2 last year, a clear sign that our diversification strategy is delivering."
+     },
+     {
+      "doc": "T1",
+      "quote": "With the latest trends that is coming in the non-U.S. markets, it should be upwards of that."
+     }
+    ],
+    "watch": "Q1 FY27 showed Ex-US revenue can dip when shipments slip, and higher inventory has lengthened the cash cycle to 137 days."
+   },
+   {
+    "name": "Sandoz branded generics portfolio in Sub-Saharan Africa",
+    "kind": "acquisition",
+    "what": "A Strides subsidiary agreed in March 2026 to acquire and in-license several Sandoz branded generic products across Sub-Saharan Africa. The company says the deal more than doubles its presence in the region and should make it one of the top five pharma players there. Both required antitrust approvals, from Nigeria and ECOWAS, have now been received, and the parties are moving to complete the deal. None of this revenue is in the reported numbers yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement announced 17 March 2026. ECOWAS approval granted 30 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to 'contribute meaningfully' the year after closing. The branded portfolio will 'more than 1.5x' with this deal.",
+     "market": null
+    },
+    "numbers_note": "The documents give no deal value and no revenue for the acquired portfolio.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The deal is said to more than double Strides' Sub-Saharan Africa presence, but the documents state no size for the African business or for the Sandoz portfolio.",
+    "earnings_effect": "Management expects it to add meaningfully to margins because branded products earn higher margins than generics.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "The transaction more than doubles Strides' presence in the region"
+     },
+     {
+      "doc": "F040",
+      "quote": "With receipt of the above approval, both requisite antitrust approvals for the Transaction, namely from Nigeria and ECOWAS, have now been obtained."
+     },
+     {
+      "doc": "T3",
+      "quote": "And we think this will add very meaningfully to the margins because as you know the brands have higher margins compared to generics."
+     }
+    ],
+    "watch": "Closing has slipped from Q2 to Q3 FY27, and no revenue or price has been disclosed to judge the deal by."
+   },
+   {
+    "name": "Controlled Substances in the US",
+    "kind": "product",
+    "what": "The company has five commercialised controlled-substance products, all oral tablets made at its Chestnut Ridge, New York plant. It also has more than 10 more in the pipeline, in nasal sprays, patches and films. Growth is limited by DEA quota allocations, which are reviewed twice a year. Quotas have improved progressively and have come mainly from market-share gains. The newer formats need little API quota, so management says they can grow even within current allocations.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First sales in the second half of FY25. FY26 was the first full year.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Around $750 million served today, rising to around $4.5 billion with the pipeline (about six times larger)"
+    },
+    "numbers_note": "The documents state this business is about 6% of US revenue (up from about 5% for FY26). With the US at about 48% of sales, that is roughly 3% of total sales. No rupee figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Today it is about 6% of US revenue, roughly 3% of total sales. The pipeline would multiply the addressable market about six times, but no revenue target is given and growth depends on quotas.",
+    "earnings_effect": "Management says profitability is roughly similar to the existing US business and will not change dramatically because of controlled substances.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, our five commercialised CS products, all oral solid tablets, contribute about 6% of our US revenue and address a market of around $750 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have more than 10 CS products in our pipeline across multiple domains, including nasal sprays, patches and films, which will expand our addressable market to around $4.5 billion, about six times the market we serve today."
+     },
+     {
+      "doc": "T3",
+      "quote": "I don't think so the profitability is going to change dramatically because of controlled substances."
+     }
+    ],
+    "watch": "Quota allocations have repeatedly come in slower than management expected, and that is the main limit on growth."
+   },
+   {
+    "name": "US nasal spray platform",
+    "kind": "technology",
+    "what": "The company is building nasal spray capability at Chestnut Ridge and has filed three nasal sprays with the US FDA. The third, filed in September 2026, is also a controlled substance. The first has an FDA (GDUFA) goal date in H2 FY27, and management expects approval in Q4 FY27. About 5 to 6 nasal programs are planned, some of them with third-party partners.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First filing in 2025. Second filed May 2026. Third filed September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Meaningful contribution from differentiated products in 'FY '28, '29'",
+     "market": null
+    },
+    "numbers_note": "FY26 tangible capex of ₹236 crore included nasal spray capability, but the nasal share is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target or market size is given for nasal sprays. Management said it has no specific number yet.",
+    "earnings_effect": "Management describes these as differentiated, margin-accretive products. For now the business is in an investment phase, with R&D of $20–25 million a year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our first nasal spray has a GDUFA goal date in H2 FY27, and we expect approval in Q4."
+     },
+     {
+      "doc": "T1",
+      "quote": "we filed our third nasal spray, also a controlled substance, in September 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "The nasal spray will be about 5 to 6 programs."
+     }
+    ],
+    "watch": "No nasal spray has been approved yet, and FDA timing can slip month to month."
+   },
+   {
+    "name": "Transdermal patches and thin films (US)",
+    "kind": "technology",
+    "what": "Patches and thin films are the other two differentiated platforms being built around Chestnut Ridge. The first product is a controlled-substance patch from ANDAs (US generic approvals) acquired from Endo, which the company expects to relaunch in Q3 FY27. More filings are planned over 12 to 18 months. These sit within the more than 40 value-accretive US pipeline products to be commercialised through FY30.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "R&D under way through FY26. First patch relaunch expected Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full-year benefit of the patch relaunch to flow into FY28; portfolio to 'start to play out from FY '29'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, market size or target is given for patches or films.",
+    "earnings_effect": "Management calls these margin-accretive differentiated products, still in an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Transdermal Patches, we expect to relaunch a controlled-substance patch in Q3."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have more than 40 value-accretive products in our active pipeline, with filings and approvals planned in a phased manner and commercialisation through FY30."
+     }
+    ],
+    "watch": "These are early-stage platforms, and management has already pushed the US revenue aspiration beyond FY28."
+   },
+   {
+    "name": "Branded prescription business in the Nordics",
+    "kind": "product",
+    "what": "The company now sells its own branded prescription products in the Nordics. Some are positioned as first-line treatment in several Danish regions, and more regions are expected to follow. Management expects the branded portfolio to drive Nordic growth in H2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Early in-market uptake reported in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the Nordics or for the branded line.",
+    "earnings_effect": "Not stated for the Nordics specifically.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our branded prescription business is showing very encouraging early signs of in-market uptake, with some of our branded products now positioned as first-line treatment across several regions in Denmark, and more regions expected to follow."
+     }
+    ],
+    "watch": "It is at an early stage and its size is not disclosed."
+   },
+   {
+    "name": "Entry into LatAm, MENA and APAC",
+    "kind": "geography",
+    "what": "The company is filing for regulatory approvals in Latin America, the Middle East and North Africa, and Asia-Pacific. Management does not expect meaningful contribution before about FY29-30.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Regulatory filings under way as of FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says these markets will not contribute meaningfully until about FY29-30, which is at the edge of a three-year view.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I don't think so it will contribute meaningfully to any growth until about FY'29- '30 may be the first year."
+     }
+    ],
+    "watch": "Management itself noted strong established competitors in Latin America."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-30",
+    "what": "New B2B partner business wins in the US, covering a partnered product, recent launches and other key molecules",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Our B2B partner business saw a strong order book, and we secured meaningful new business wins during the quarter, from a partnered product, our recent launches and other key molecules in our portfolio."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "New products and new business with a leading South African retail pharmacy chain",
+    "customer": "A leading retail pharmacy chain in South Africa (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In South Africa, we saw strong momentum in the independent pharmacy channel and added new products and new business with a leading retail pharmacy chain."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "New projects agreed with key partners in Australia",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Australia, supply output improved meaningfully, and we have agreed on new projects with our key partners, which are now at various stages of implementation."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-17",
+    "kind": "acquisition",
+    "with": "Sandoz AG and group entities",
+    "what": "Acquisition and in-licensing of branded generic products across Sub-Saharan Africa",
+    "opens": "A much larger branded generics presence in Africa",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "The transaction more than doubles Strides' presence in the region"
+   },
+   {
+    "date": "2026-06-27",
+    "kind": "partnership",
+    "with": "Ascent Capital and Vintage Classic",
+    "what": "Sale of a majority stake in Pivot Path, the company's captive global capability centre; Strides keeps about 20%",
+    "opens": "Cash from a non-core unit (₹75 crore received, ₹25 crore due in a year); Pivot Path becomes an associate",
+    "value_cr": 100,
+    "doc": "F028",
+    "quote": "Pursuant to completion of the transaction, the Company has received ₹750 million, with the balance consideration of ₹250 million being payable on the first anniversary of the closing date"
+   },
+   {
+    "date": "2026-02-17",
+    "kind": "acquisition",
+    "with": "Neviton Softech Private Limited",
+    "what": "Subsidiary Arco Lab bought the remaining 50% of an IT and IoT services firm",
+    "opens": "Full ownership of an IT/engineering services business; small relative to the group",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Pursuant to the current transaction, Arco Lab has acquired the remaining 50% equity interest, thereby resulting in Neviton becoming a wholly owned subsidiary of Arco Lab with effect from February 16, 2026."
+   },
+   {
+    "date": "2026-10-30",
+    "kind": "licence",
+    "with": "Customers in Europe (not named)",
+    "what": "Several new out-licensing deals signed in H1 FY27",
+    "opens": "More partnered business in Europe",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "the multiple new out-licensing deals we signed in the first half will further strengthen our momentum."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "licence",
+    "with": "Various IP sellers and R&D partners (not named)",
+    "what": "Product IP purchases and partnered R&D programmes over 24 months",
+    "opens": "Differentiated US and Ex-US products expected from H2 FY27, including the acquired patch",
+    "value_cr": 250,
+    "doc": "T3",
+    "quote": "We have spent INR2,500 million (~$30 million) over the last 24 months towards IP purchase and partnered R&D programs focused on medium and long-term growth."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East conflict raising input, freight and logistics costs and lengthening transit times",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Gross margin stood at 56.0%, compared with 57.8% in Q2 last year and 60.9% in Q1, reflecting higher input costs linked to the geopolitical situation."
+   },
+   {
+    "condition": "US drug shortages in oral solids have largely normalised, reducing high-margin opportunities",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "First, the drug-shortage opportunities in oral solids, which lifted the industry at that time, have largely normalised."
+   },
+   {
+    "condition": "DEA quota allocations limit controlled-substance growth",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And third, growth in Controlled Substances is constrained by quota allocations, which we expect to improve progressively."
+   },
+   {
+    "condition": "Donor funding cuts reducing orders in access (institutional) markets",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "In addition, the overall growth was impacted by access markets, which are currently facing donor funding challenges and remains tactical in the nature."
+   },
+   {
+    "condition": "Proposed US tariffs on generic drugs from August 2028; the company points to its US plant, which supplies about one-third of US revenue",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "particularly around the proposed tariffs on generic pharmaceutical products starting August 2028."
+   }
+  ],
+  "summary": "The biggest change at Strides is a shift in mix rather than a new business. Ex-US markets grew 31% in Q2 FY27 to ₹696 crore and are now about 49% of sales, overtaking the US. Management expects Ex-US revenue above US$375 million in FY28, with EBITDA margins slightly above the company average. The Sandoz Africa branded portfolio has received its antitrust approvals but is not yet in the numbers. It is said to more than double the African presence and to lift margins, though no value or revenue has been disclosed. In the US, the new pieces are controlled substances, at about 6% of US revenue or roughly 3% of total sales, plus nasal sprays, patches and films. The first nasal spray approval is expected in Q4 FY27 and the first patch relaunch in Q3. Management says these will matter from FY28-29 and gives no revenue targets. Since the August call, the company has moved its US$375 million US revenue aspiration to 'a little beyond FY28', blaming normalised shortages, higher costs and quota limits. Nothing in the US pipeline is yet proven at scale.",
+  "nothing_new_because": null
+ }
+}

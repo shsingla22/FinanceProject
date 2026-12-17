@@ -1,0 +1,564 @@
+{
+ "symbol": "TIIL",
+ "stamp": "c6db45200131d931cb4f77bf1c74fac8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:16",
+ "usage": {
+  "input": 106559,
+  "output": 11136,
+  "seconds": 91
+ },
+ "cost_usd": 0.648956,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3092.0,
+   "sales_prev_ttm_cr": 2704.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 935.0,
+   "sales_growth_latest_quarter": 0.289655172413793,
+   "opm_pct": 19.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 717
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866089",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749571",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653324",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537615",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447639",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858963",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741854",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Technocraft Industries (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442277",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442311",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — ESG Score By CFC Finlease Private Limited",
+    "doc_id": "106499144",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Technocraft Industries (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530485",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'E-mail to shareholders intimating about deduction of tax at source (TDS) on Interim Dividend .'.",
+    "doc_id": "106641137",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Technocraft Industries (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645365",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — closure of fabric division located at Murbad",
+    "doc_id": "106703475",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — acquisition of newly incorporated subsidiary in Japan",
+    "doc_id": "106703497",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Technocraft Industries (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741761",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Letter sent to Shareholders providing the weblink to access the notice of 34th AGM and Annual Report for the F.Y 2025-26'.",
+    "doc_id": "106770899",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Management — changes in Senior Management Personnel of the Company",
+    "doc_id": "106799604",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — updates on acquisition- Technosoft Integrated Solutions K.K.",
+    "doc_id": "106802454",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Technocraft Industries (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106858887",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — the receipt of NSEL one time settlement payout",
+    "doc_id": "106869661",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Technocraft Industries makes steel and plastic drum closures for drum makers, almost all of them exported. It also makes steel scaffolding (sold mainly in the US from its own warehouses) and Mach One aluminium formwork (sold mainly to Indian real-estate developers). It also sells cotton yarn and garments and offers engineering and design services to mostly US industrial clients. In the September 2026 quarter, segment revenue was about ₹503 crore for scaffolding and formwork (about 54% of the ₹935 crore total), ₹204 crore for drum closures (about 22%), ₹151 crore for textiles (about 16%) and ₹79 crore for engineering services (about 8%). Management split the scaffolding and formwork segment into roughly ₹260-270 crore of scaffolding and ₹240 crore of formwork.",
+  "new": [
+   {
+    "name": "Mach One aluminium formwork with in-house aluminium extrusion",
+    "kind": "business_line",
+    "what": "Technocraft makes aluminium formwork (Mach One) for building construction, mainly for Indian developers, with some exports to South America. Since 2024 it has made the aluminium profiles itself in a new extrusion plant at Aurangabad. The extrusion plant runs at full capacity, and management says it is the only formwork maker in the world with captive extrusion. Formwork is now about a quarter of company sales, so it is already a significant business rather than an early-stage one.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Mach One unit set up in 2019; extrusion and formwork plants at Aurangabad set up in 2024",
+    "numbers": {
+     "revenue_cr": 240,
+     "revenue_period": "quarter to September 2026",
+     "share_of_sales_pct": 25.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "Mach One 'well poised to do maybe INR900-plus crores of revenue this fiscal year'; aspiration of 3x last year's revenue over the next 3-4 years, which management says it still stands by",
+     "market": null
+    },
+    "numbers_note": "The ₹240 crore is management's approximate split of the ₹502 crore segment revenue. Mach One volume fell from 164,297 sq m in the September 2025 quarter to 140,994 sq m in the September 2026 quarter. The ₹120 crore capex is for the planned phase 2 of extrusion; earlier calls put it at about ₹150 crore. Share of sales is ₹240 crore against ₹935 crore of quarterly sales.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated ₹900+ crore for this fiscal year is about 29% of the ₹3,092 crore trailing sales. The stated aim of tripling last year's revenue over 3-4 years would keep it above a quarter of sales even if the rest of the company also grows.",
+    "earnings_effect": "Management said aluminium formwork earns about 10-15% versus 15-20% for scaffolding, so it carries a lower margin. The extrusion plant has added to segment EBIT, especially when aluminium prices rose.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So out of the INR 502 crores of total segment revenue I think scaffoldings would be more like INR 270 crores, INR 260 crores to INR 270 crores and the balance INR 240 crores would be from work."
+     },
+     {
+      "doc": "T1",
+      "quote": "just the Mach One segment is sort of well poised to do maybe INR900-plus crores of"
+     },
+     {
+      "doc": "T4",
+      "quote": "the scaffolding segment operates at anywhere from 15% to 20%, whereas the aluminium formwork operates from 10% to 15%."
+     }
+    ],
+    "watch": "Volumes are below capacity and falling year on year because of customer and site readiness. Cheaper domestic and Chinese rivals are adding capacity, and the stated order book has dropped to about 50,000 sq m from more than 4.5 lakh sq m in May 2026."
+   },
+   {
+    "name": "Phase 2 extrusion and formwork capacity at Aurangabad",
+    "kind": "capacity",
+    "what": "Management plans a second phase of aluminium extrusion capacity, with matching formwork capacity, at the Aurangabad site, where land is already available. Earlier calls described it as doubling extrusion capacity. Work is expected to start in the latter part of FY28 (2027-28); nothing has been built yet.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Discussed since the November 2025 call; timing has moved from FY27 to FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "existing plants 'well poised for INR 2,500 crores of revenue' with minimal added capacity",
+     "market": null
+    },
+    "numbers_note": "The capex estimate was about ₹150 crore in T5 and T3; T1 gives about ₹120 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is attached to phase 2 itself. It would add to the Mach One business above rather than create a separate line.",
+    "earnings_effect": "Not stated, beyond backward-integrating the extra formwork capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So that would involve with capex of about INR 120 crores odd."
+     }
+    ],
+    "watch": "The timing has already slipped once, and the existing Mach One fabrication capacity is not fully used."
+   },
+   {
+    "name": "Defence products (JT Coolers, missile canisters) via Techno Defence",
+    "kind": "business_line",
+    "what": "A 70%-owned subsidiary, Techno Defence, has developed a miniature Joule-Thomson cryocooler (JT Cooler) used in infrared missile seekers. The product is approved by DRDO and by an Israeli sensor maker. The subsidiary also makes missile canisters and other fabrication for defence. Export orders from Israel began in 2026, and repeat canister orders have been received.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Company formed in 2014; first JT Cooler orders from Israel by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 30,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says the size is 'very difficult to even estimate'"
+    },
+    "numbers_note": "The order book was about ₹20-21 crore in August 2026 (of which about ₹10 crore canisters) and about ₹30 crore in November 2026, to be executed over 2-3 quarters. In May 2026, management declined to confirm an earlier 5-10% of sales hope.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹30 crore of orders over 2-3 quarters is about 1% of the ₹3,092 crore trailing sales. Management gives no larger target.",
+    "earnings_effect": "Management indicated a margin of around 15% for the JT Cooler, which is below the drum closure business and similar to scaffolding.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have orders of around INR30 crores in hand."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, we have already started receiving orders from Israel."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, could be around 15% or so."
+     }
+    ],
+    "watch": "Management repeatedly says defence orders come slowly and at the government's pace, and it gives no size for the market."
+   },
+   {
+    "name": "Plastic drum closures",
+    "kind": "product",
+    "what": "Alongside steel closures, the company sells specialised non-standard plastic drum closures and is sampling new models with customers. Sales are growing but are still small next to the roughly ₹800 crore-a-year drum closure segment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Already selling in FY26 (about ₹35 crore for that year)",
+    "numbers": {
+     "revenue_cr": 25,
+     "revenue_period": "half year to September 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'On annualized it can be around INR50 crores to INR60 crores'",
+     "market": null
+    },
+    "numbers_note": "Sales were ₹35 crore in FY26 and ₹14.5 crore in the June 2026 quarter. In August the CFO said plastic margins were better than steel; in November the CEO called them almost similar.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹50-60 crore a year is under 2% of the ₹3,092 crore trailing sales, and management says no new capacity is needed.",
+    "earnings_effect": "Margins similar to or above steel drum closures (about 39-43% EBIT recently), so it does not dilute segment margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The turnover of plastic for the first 6 was a INR25 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The margins in plastic drum closures are almost similar to steel drum closures."
+     }
+    ],
+    "watch": "Growth depends on customers accepting new specialised models that are still at the sampling stage."
+   },
+   {
+    "name": "Scaffolding sales in Europe after certification",
+    "kind": "geography",
+    "what": "After getting a Polish 'B' certificate, the company began selling scaffolding in Europe, where its sales had previously been zero. Sales remain very small because European construction is weak. Management now reports early signs of demand in Central Europe, especially Poland.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Certification received more than a year before November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Europe was about 1.5% of FY26 scaffolding revenue; no rupee figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At about 1.5% of scaffolding revenue, which is itself about half of a roughly ₹1,342 crore segment in FY26, Europe is well under 1% of company sales. No target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Last year, it was about 1.5% of total scaffolding revenue, which is again very, very small."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are already seeing some good signs in Central Europe, particularly in Poland, where we are seeing an increase in the offtake."
+     }
+    ],
+    "watch": "European construction demand is still muted, and there is no timeline for a ramp-up."
+   },
+   {
+    "name": "Formwork exports to South America",
+    "kind": "geography",
+    "what": "Mach One formwork is being exported to Brazil, Mexico, Colombia and Uruguay, with a Brazilian subsidiary in place. Management says margins there are higher than in India and order inflows are rising. A comparable effort in Saudi Arabia has disappointed.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Orders received by November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'it will never be more than 10%' of formwork volume",
+     "market": null
+    },
+    "numbers_note": "About 3% of FY26 formwork volume; no rupee figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even at the stated ceiling of 10% of a formwork business targeted at about ₹900 crore, this would be about ₹90 crore, or under 3% of trailing sales. Today it is about 3% of formwork volume, which is under 1% of company sales.",
+    "earnings_effect": "Management said South American margins are 'much higher' than in India.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In FY26, the contribution of that in our formwork business is about 3% of the total formwork volume, which is quite small."
+     },
+     {
+      "doc": "T4",
+      "quote": "There, we are seeing much higher margins actually."
+     }
+    ],
+    "watch": "Management itself caps this at a small share of formwork."
+   },
+   {
+    "name": "AI, automation and digital-transformation engineering services",
+    "kind": "technology",
+    "what": "The engineering services arm is moving away from manpower-based design and CAD work toward newer AI-led services. These include AI vision systems, embedded systems, industrial and manufacturing automation, digital twins, prototyping and some product building. The team grew from 800+ to 1,000+ engineers between the August and November 2026 presentations. Segment revenue grew 17% year on year in the September 2026 quarter.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment discussed from the May 2026 call onward",
+    "numbers": {
+     "revenue_cr": 79,
+     "revenue_period": "quarter to September 2026 (whole segment)",
+     "share_of_sales_pct": 8.4,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 15% sustainable margin; earlier 'growth of 25% year-on-year that we expect'",
+     "market": null
+    },
+    "numbers_note": "The figures are for the whole engineering services segment; the documents do not separate out the new AI-based services.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the new services. The whole segment is about 8% of sales, and management expected about 25% annual growth (T4, February 2026).",
+    "earnings_effect": "Investment phase: management says heavy investment will have a short-term impact on margins. Segment EBIT margin is about 14% against a 14-15% target.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The company is seeing some challenges and disruptions due to massive AI adoption in US markets and company is also embracing this by investing heavily in these technologies which will have some short-term impact on margins."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have continuously upgraded our services, moving into more high-tech technology enabled, even deep-tech services like AI based vision systems, embedded systems, industrial automation and manufacturing automation."
+     }
+    ],
+    "watch": "AI could shrink the traditional billable-hours work faster than the new services can replace it."
+   },
+   {
+    "name": "New construction-safety and access products (perimeter safety screens, self-climbing screens)",
+    "kind": "product",
+    "what": "The company has added products such as self-climbing screen systems, suspended scaffold access systems and perimeter safety screens that are sold alongside formwork. Management says more products that fit with scaffolding and formwork are under development but gave no details.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Perimeter safety screens being sold by November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to give guidance on these products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given for these products.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "New Products - Self Climbing Screen system, Suspended scaffold access system, Heavy Duty Post, Heavy Duty frames for Retaining wall."
+     },
+     {
+      "doc": "T5",
+      "quote": "It goes along with aluminum formwork, and we are selling it, and we are seeing good increase in sales."
+     }
+    ],
+    "watch": "These products are unsized, and the further pipeline has not been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "Defence order book (JT Coolers, canisters and other products) to be executed over 2-3 quarters",
+    "customer": null,
+    "value_cr": 30,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have orders of around INR30 crores in hand."
+   },
+   {
+    "date": "2026-08-17",
+    "what": "JT Cooler export orders from Israel",
+    "customer": "Israeli sensor-making company",
+    "value_cr": 20,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Yes, it is a small order, not much, to the tune of around Rs. 20 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-16",
+   "doc": "T1",
+   "quote": "The order book stands at about 50,000-odd square meters."
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-20",
+    "kind": "acquisition",
+    "with": "Technosoft Integrated Solutions K.K. (Japan, newly incorporated)",
+    "what": "The engineering subsidiary agreed to take a 100% stake in a newly formed Japanese company. On 30 September 2026 the company dropped the plan.",
+    "opens": "It would have given the company an engineering services entity in Japan; this is now terminated.",
+    "value_cr": 0.003,
+    "doc": "F012",
+    "quote": "The parties have agreed to terminate the discussions"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US construction demand driven by data centres, chip plants and energy projects is lifting scaffolding volumes. Management sees a 15-18 month demand window from projects already launched.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Again, U.S. is our biggest market and the construction industry there has been growing driven by investments in data centres, chip manufacturing plants as well as energy plants."
+   },
+   {
+    "condition": "US Section 232 tariffs of 50% on scaffolding apply to all countries, while China pays an extra 25%. This leaves Technocraft at an advantage over Chinese suppliers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, 75% is the tariff on China and 50% on all other countries."
+   },
+   {
+    "condition": "Rupee depreciation lifted export margins, especially in drum closures, but the rupee has started to appreciate and the gain is expected to fade.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Probably the rupee depreciation gain will steady out because has now started appreciating."
+   },
+   {
+    "condition": "New aluminium formwork suppliers in India are pricing 10-15% below Technocraft.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there are a lot more suppliers also coming up, and there are companies out there who are able to offer a 10%, 15% lower price point than us."
+   },
+   {
+    "condition": "European construction remains weak, which limits the new scaffolding market there.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Europe market is still reeling from the impact of Russia-Ukraine war and Germany is under slowdown."
+   }
+  ],
+  "summary": "The most important new element at Technocraft is the Mach One aluminium formwork business, now backed by an in-house extrusion plant opened in 2024. It brought in about ₹240 crore in the September 2026 quarter, roughly a quarter of company sales. Management says it is poised for ₹900+ crore this fiscal year and could triple over 3-4 years, with a roughly ₹120 crore phase-2 extrusion expansion planned for FY28. That would keep it above 25% of sales, but at a lower 10-15% margin than scaffolding, and volumes are currently soft and the order book has shrunk. Everything else that is new is small. Defence (JT Coolers, canisters) has about ₹30 crore of orders, roughly 1% of sales, at around a 15% margin. Plastic drum closures run at ₹50-60 crore a year at steel-like margins. European scaffolding and South American formwork exports are each under 1% of sales. The engineering arm is investing in AI and automation services, which management says will weigh on margins in the short term. The recent jump in profits comes mostly from existing businesses: strong US scaffolding demand tied to data centres and chip plants, record drum closure volumes and a weak rupee, which is now reversing.",
+  "nothing_new_because": null
+ }
+}

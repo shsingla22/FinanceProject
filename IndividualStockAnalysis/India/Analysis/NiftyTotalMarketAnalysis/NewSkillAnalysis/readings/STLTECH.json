@@ -1,0 +1,939 @@
+{
+ "symbol": "STLTECH",
+ "stamp": "2b8951c6f52f37ee22f3b9e5e1ac7f31",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:43",
+ "usage": {
+  "input": 108540,
+  "output": 15761,
+  "seconds": 121
+ },
+ "cost_usd": 0.7493799999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7137.0,
+   "sales_prev_ttm_cr": 4103.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2529.0,
+   "sales_growth_latest_quarter": 1.4458413926499034,
+   "opm_pct": 32.0,
+   "industry": "Telecom -  Equipment & Accessories",
+   "broad_industry": "Telecom -  Equipment & Accessories",
+   "market_value_rank": 224
+  },
+  "left_out": [
+   "1 older transcripts of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830373",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106772523",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714160",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610085",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511604",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-19",
+    "title": "Investor presentation",
+    "doc_id": "106629929",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106461947",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106477518",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485413",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Board meeting held on January 14, 2026.",
+    "doc_id": "106497369",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106497397",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr. B J Arun as Non- Executive Independent Director of the company w.e.f. January 20, 2026.",
+    "doc_id": "106497398",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — appointment of Mr. Sathia Jeeva Krishnan Chidambara as Non- Executive Independent Director of the Company for a period of 2 consecutive years effective from January 14, 2026 to January 13, 2028, subject to approval of Shareholders of the Company.",
+    "doc_id": "106497399",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Cessation — Cessation of Mr. S. Madhavan as Non- Executive Independent Director of the company w.e.f. January 19, 2026.",
+    "doc_id": "106497400",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release STL announces collaboration with Colt Technology Services for the Multi-Core Fibre trials executed across Colt s London metro optical network in London, UK\".",
+    "doc_id": "106505176",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Sterlite Technologies Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106506194",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 23, 2026.",
+    "doc_id": "106506205",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506478",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 07, 2026.",
+    "doc_id": "106524834",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106524839",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Preferential issue — EGM scheduled on March 04, 2026 for approval of Preferential issue",
+    "doc_id": "106527109",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — issue of Addendum to Notice of EGM scheduled to be held on March 04, 2026 through VC.",
+    "doc_id": "106545777",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Opening of Special Window for Transfer and Dematerialisation of physical securities pursuant to SEBI Circular dated January 30, 2026",
+    "doc_id": "106559236",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"STL Digital Limited Launches Securennov , a Next-Gen Cybersecurity Suite\".",
+    "doc_id": "106561083",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"STL redefines Optical Connectivity with India s first Hollow Core fibre cable for Data Centre networks\".",
+    "doc_id": "106566693",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Press Release launch of Neuralis in the US: A high-performance Data Center portfolio engineered for the AI era\".",
+    "doc_id": "106594191",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — board meeting outcome-financial results March 2026",
+    "doc_id": "106603971",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Sterlite Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603975",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Mr Ankit Agarwal as Managing Director of the company w.e.f. October 08, 2026.",
+    "doc_id": "106603978",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Ms Anshu Mordia as Senior Managerial Personnel-Other of the company w.e.f. April 29, 2026.",
+    "doc_id": "106603979",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Action(s) taken or orders passed — litigation update.",
+    "doc_id": "106621171",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106636079",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — - Audited Standalone and Consolidated Financial Statements for the Financial Year ended March 31, 2026",
+    "doc_id": "106667207",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Qualified Institutional Placement — qualified institutions placement of equity shares of the face value of &#8377;2 each of SterliteTechnologies Limited (the Issuer ) under the provisions of Chapter VI of the Securities andExchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018, asamended ( SEBI ICDR Regulations ) and Section 42 of the Companies Act, 2013",
+    "doc_id": "106673538",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — - qualified institutions placement of equity shares of the face value of &#8377;2 each of SterliteTechnologies Limited (the Issuer ) under the provisions of Chapter VI of the Securities andExchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018, asamended ( SEBI ICDR Regulations ) and Section 42 of the Companies Act, 2013",
+    "doc_id": "106673539",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement - Issue Close",
+    "doc_id": "106682474",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 30, 2026.",
+    "doc_id": "106682475",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"The Company raises INR 1500 Cr through Qualified Institutions Placement\".",
+    "doc_id": "106684863",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Action(s) taken or orders passed — litigation update",
+    "doc_id": "106686217",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"STL decisively wins Patent Dispute in Europe; reaffirms commitment to defending its Innovation and Intellectual Property.\".",
+    "doc_id": "106693881",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"STL expands its optical connectivity portfolio in the US with theCONCAT solution\".",
+    "doc_id": "106701749",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates - Intimation of 27th Annual General Meeting and cut-off date for e-voting.",
+    "doc_id": "106705603",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — STLTECH: Sterlite Technologies Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106709656",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106721168",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106727279",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106746244",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106752163",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Press Release Sterlite Technologies Limited ( STL ) takes a major leap towards Decarbonisation; enabling Eco-friendly product portfolio by transitioning to 100% Green power .\"",
+    "doc_id": "106759079",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106761659",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Clarification regarding Stock Exchange intimation filed on August 29, 2026",
+    "doc_id": "106762782",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — ESG Ratings",
+    "doc_id": "106764934",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768296",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106768310",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — Press Release - Sterlite Technologies Limited launches Plenum-rated Fiber Trunk Assemblies for AI Data Center Connectivity.",
+    "doc_id": "106777801",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Ms. Lakshmi Iyer as Senior Management Personnel of the company w.e.f. September 23, 2026.",
+    "doc_id": "106788123",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Press Release - Sterlite Technologies strengthens its Neuralis portfolio with Pre-Terminated Fiber Trunk Assemblies to power hyperscale data centers.\".",
+    "doc_id": "106791549",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106804407",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Sterlite Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826123",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — Press Release - Sterlite Technologies Limited (''STL'') launches ''Take Strides'' - positioning STL as the partner of choice for the next decade of AI-led infrastructure build.",
+    "doc_id": "106882244",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sterlite Technologies (STL) makes optical fibre, from glass preform through fibre to cable, along with optical connectivity products such as pre-terminated assemblies and accessories. It sells to telecom operators, data-centre and cloud companies, citizen and rural networks, and large enterprises, and it also has a small IT-services subsidiary, STL Digital (₹284 crore of revenue in FY26). In H1 FY27 the Data Center segment contributed 33% of revenue and Telecom & Citizen Networks contributed the rest. By geography, North America was 61%, Europe 21% and rest of world 18%. The company says it holds about 9% of the global optical fibre cable market outside China.",
+  "new": [
+   {
+    "name": "Data centre / AI data centre business (Neuralis portfolio)",
+    "kind": "business_line",
+    "what": "STL is turning from a mainly telecom fibre supplier into a supplier of high-density cable and connectivity for hyperscale and AI data centres. Its Neuralis portfolio was launched in the US in April 2026 and adds pre-terminated trunks, MMC assemblies and Celesta ribbon cables. The Data Center segment went from 21% of revenue in Q1 FY27 to 33% of H1 FY27 revenue. Management targets 50% of revenue in FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Neuralis launched in the US in April 2026. The data-centre share rose sharply from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 33,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scaling this segment to 50% of revenues in the current fiscal; DC share by design in the 50% to 60% range",
+     "market": "Global data center capacity expected to grow from about 82 gigawatts to about 219 gigawatts by 2030; CRU sees 2026 data-centre optical cable demand up 89% year-on-year"
+    },
+    "numbers_note": "The Q1 FY27 call said the segment was 1% of revenue in FY26, but the Q4 FY26 call put 'Enterprise and Data Center' at 19% of FY26. The two definitions differ. No rupee revenue for the segment is stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment is already 33% of H1 FY27 sales, and management targets 50% of revenue this fiscal and 50-60% over time, against a FY29 revenue goal of ₹20,000 crore.",
+    "earnings_effect": "Management says data-centre business is more profitable than telecom. It credits the mix shift for operational EBITDA reaching 27.1% in Q2 FY27 and for raising the FY29 margin target from 27% to about 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the segment side, while Telecom and Citizen Networks continue to be a core pillar, our Data Center segment saw a strong momentum, contributing 33% in H1 FY '27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Keeping us firmly on track towards scaling this segment to 50% of revenues in the current fiscal."
+     },
+     {
+      "doc": "T1",
+      "quote": "A lot of revenue is coming from the Data Center segment, which is profitable than our normal Telco business."
+     }
+    ],
+    "watch": "Growth depends on a few hyperscalers continuing heavy AI capex, and management itself cites interest rates, hyperscaler balance sheets and local land, power and water hurdles as risks."
+   },
+   {
+    "name": "Multi-year hyperscaler supply agreements (US$1.11 bn and US$1.2 bn connectivity deals, plus a 2027-29 cable contract)",
+    "kind": "customer_class",
+    "what": "In FY27 STL's subsidiaries signed two multi-year supply agreements with hyperscalers for optical connectivity products. The first, from May 2026, has a potential value of about US$1.11 billion. The second, from October 2026, is a 5-year agreement worth about US$1.2 billion. A third long-term contract covers high-density optical fibre cable for CY2027-2029. These deals took the open order book from ₹7,687 crore to ₹35,274 crore and shifted revenue toward scheduled backlog rather than spot sales.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "May 2026 (PAL), August 2026 (cable LTSA), October 2026 (US$1.2 bn LTSA)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 35274,
+     "order_value_cr": 19635,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$1.11 bn + US$1.2 bn = US$2.31 bn, converted at 85 per US$ because the documents give no rate: about ₹9,435 crore + ₹10,200 crore = ₹19,635 crore. These are 'potential' values based on prevailing selling prices, with periodic purchase orders and capped risk-sharing. The value of the 2027-29 cable contract is not stated in the excerpt.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹19,635 crore of potential value spread over roughly CY26-CY30 implies about ₹4,000-5,000 crore a year. That is roughly 20-25% of the ₹20,000 crore FY29 revenue target, though it is far larger against trailing sales of ₹7,137 crore.",
+    "earnings_effect": "Management says these deals give more predictable revenue, better capacity planning and more stable realisation. Data-centre connectivity carries higher margins than telecom.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "The total potential value of the contract over its tenure is estimated at ~USD 1.11 billion (approximately USD One Billion, One Hundred and Ten Million) based on prevailing selling prices of connectivity products being supplied."
+     },
+     {
+      "doc": "T1",
+      "quote": "The largest win this quarter is a new 5-year agreement with a potential value of $1.2 billion. It is with another global hyperscaler for AI-ready optical solutions."
+     },
+     {
+      "doc": "F043",
+      "quote": "has signed a long term contract with a Leading hyperscaler."
+     }
+    ],
+    "watch": "The values are potential amounts that depend on purchase orders actually being released, and they leave STL dependent on a handful of hyperscaler customers."
+   },
+   {
+    "name": "Higher optical connectivity attach rate (integrated solutions)",
+    "kind": "product",
+    "what": "STL is pushing to sell connectivity products alongside its cable as integrated solutions rather than standalone products. The attach rate, meaning optical connectivity revenue as a share of OFC revenue, fell to 15% in FY26 and then reached an all-time high of 24% in H1 FY27. A greenfield pre-terminated solutions facility is being built to support this push.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Recovery began in Q1 FY27 (16%) and reached 24% in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "driving this 25% and beyond for the current financial year",
+     "market": null
+    },
+    "numbers_note": "The attach rate is measured against OFC revenue, not total sales. T1 puts the H1 FY26 attach rate at 20%, while T4 and P1 give 15% for full FY26.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At a 24-25%+ attach rate on OFC revenue, connectivity would be roughly a fifth of combined cable plus connectivity sales. The documents give no rupee figure.",
+    "earnings_effect": "Management cites a higher share of optical connectivity as a driver of the margin expansion and of the upgraded FY29 margin target of about 30%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'm pleased to report that our attach rate has reached an all-time high of 24% in H1 FY '27, up from 20% in H1 FY '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "We remain fully focused on driving this 25% and beyond for the current financial year."
+     }
+    ],
+    "watch": "Management notes that global peers are far ahead on attach rates and that progress requires lengthy co-development, so further gains may come slowly."
+   },
+   {
+    "name": "Lakshya capacity expansion and greenfield pre-terminated solutions plant",
+    "kind": "capacity",
+    "what": "In September 2026 the board approved capacity additions. Under the Lakshya plan STL will expand preform, fibre and cable capacity by 50% and build a greenfield optical connectivity (pre-terminated) facility in India. The plan is backed by about ₹1,000 crore of capex a year through FY29, double the ₹500 crore a year flagged in July 2026.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on September 3, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "INR20,000 crores in revenue in FY29 with about 30% EBITDA margin",
+     "market": null
+    },
+    "numbers_note": "₹1,000 crore is per year for FY27-FY29. Existing capacity is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The capacity underpins the ₹20,000 crore FY29 target, more than 4x FY26 revenue of ₹4,750 crore. Because capacities are not disclosed, the share attributable to the new plants cannot be sized.",
+    "earnings_effect": "Management expects operating leverage and higher margins from the expansion, but depreciation and capex rise in the build phase.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Over the next 3 financial years, we plan to invest approximately 1,000 crores annually, expanding our preform fiber and cable capacities by 50%, allowing us to scale with demand visibility."
+     },
+     {
+      "doc": "F047",
+      "quote": "has, inter alia, considered and approved the Capex/ capacity addition in the existing manufacturing facility of the Company in view of the demand for Optical Fiber Cables and connectivity business globally."
+     }
+    ],
+    "watch": "Raw-material limits on germanium and helium and execution timing could hold back how fast the new capacity is utilised."
+   },
+   {
+    "name": "Next-generation fibres: Hollow Core, Multi-Core and G.654.E",
+    "kind": "technology",
+    "what": "STL launched India's first Hollow Core Fibre cable in March 2026, and it has now moved into a first commercial pilot. Multi-Core fibre has been trialled with Colt in London and deployed in India with C-DOT and IIT Madras. G.654.E fibre, which has 30% lower signal loss, is fully commercialised after a first order.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "G.654.E first order and HCF launch in Q4 FY26; HCF commercial pilot in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scale of these starts improving in another 1.5 to 2 years",
+     "market": "For G.654.E, less than 5% of the world market is with this fiber right now"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figures are given for these fibres.",
+    "earnings_effect": "Management says G.654.E realisations are better than standard fibre. No margin figure is given for the others, and R&D is set at about 2% of revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Secondly, Hollow Core Fiber, our HCF cable that offers between 30% to 47% lower latency has transitioned into the first commercial pilot phase."
+     },
+     {
+      "doc": "T1",
+      "quote": "Firstly, our G.654.E fiber is now fully commercialized and delivers 30% lower signal loss."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we definitely are bullish about the growth of these technologies, but I would say that probably it will be in the time frame of another 1.5 to 2 years where the scale of these starts improving."
+     }
+    ],
+    "watch": "Management flags high manufacturing cost, slow process speeds, the absence of industry standards for hollow core, and installation challenges."
+   },
+   {
+    "name": "CONCAT spliceless FTTH solution in the US",
+    "kind": "product",
+    "what": "CONCAT is a plug-and-play, spliceless fibre-to-the-home connectivity system. It was launched in July 2026 by STL's US subsidiary after field trials with a large US telecom operator. Management says it cuts installation labour cost by up to 71% and is meant to lift connectivity attach rates with US telecom customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "In the U.S. alone, more than 140 million new homes will be connected with fiber by 2030"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figure is given for CONCAT.",
+    "earnings_effect": "Management says scaling CONCAT deepens the margin profile with key US customers.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Strategically scaling CONCAT allows us to drive higher attach rates for optical connectivity with our fiber cables expanding our revenue and deepening our margin profile with key U.S. customers."
+     }
+    ],
+    "watch": "Adoption beyond the initial field-trial operator is not yet shown."
+   },
+   {
+    "name": "US connectivity manufacturing facility",
+    "kind": "capacity",
+    "what": "STL announced a US$100 million investment over five years in a US connectivity facility serving both telecom and data-centre customers onshore. It already makes cable and Neuralis products in South Carolina, which helps it serve customers locally and work around tariffs.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 850,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$100 million converted at 85 per US$, because the documents give no rate, is about ₹850 crore over 5 years.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says the facility does not translate into a capacity figure, and the scale had not been finalised as of July 2026.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So what we announced was a $100 million investment over a 5-year period."
+     }
+    ],
+    "watch": "The scale and phasing were still to be finalised, pending customer requirements."
+   },
+   {
+    "name": "Co-packaged and near-packaged optics development",
+    "kind": "technology",
+    "what": "STL has started in-house development of co-packaged and near-packaged optics, which bring optical connectivity down to the chip level. This is a new technology area for the company, beyond fibre and cable.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Disclosed in September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, product or timeline is given.",
+    "earnings_effect": "Investment phase, funded within the R&D budget of about 2% of revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "At the same time, we have initiated in-house development of copackaged optics and near-packaged optics as optical connectivity moves progressively from closer to the compute to the chip level."
+     }
+    ],
+    "watch": "This is early-stage work with no stated product, customer or timeline."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-01",
+    "what": "Long-term supply agreement for optical connectivity products, CY26 to CY30",
+    "customer": "A hyperscale partner",
+    "value_cr": 10200,
+    "new_segment": true,
+    "doc": "F051",
+    "quote": "The total potential value of the contract over its tenure is estimated at ~USD 1.2 billion (approximately One Billion and Two Hundred Million US dollars) based on prevailing selling prices of connectivity products being supplied."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Product Award Letter for multi-year supply of optical connectivity products through FY29",
+    "customer": "A hyperscale partner",
+    "value_cr": 9435,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "The total potential value of the contract over its tenure is estimated at ~USD 1.11 billion (approximately USD One Billion, One Hundred and Ten Million) based on prevailing selling prices of connectivity products being supplied."
+   },
+   {
+    "date": "2026-08-29",
+    "what": "Long-term contract for high-density optical fibre cable, CY2027 to 2029, executed by a wholly owned subsidiary (value not stated in excerpt)",
+    "customer": "Leading hyperscaler",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "has signed a long term contract with a Leading hyperscaler."
+   },
+   {
+    "date": null,
+    "what": "Multiple hyperscaler orders of about US$100 million each for high fibre count IBR cable in Q1 FY27 (individual values not stated in rupees)",
+    "customer": "Hyperscalers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Furthermore, we secured multiple $100 million hyperscaler orders for our high fiber count IBR cable solutions."
+   },
+   {
+    "date": "2026-08-01",
+    "what": "Optical cable supply order in India (value not stated in excerpt)",
+    "customer": "Domestic Telecom Operator",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "has received an order from Domestic Telecom Operator."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Order from a telecom infrastructure company (value not stated in excerpt)",
+    "customer": "Leading telecom infrastructure company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "has received an order from Leading telecom"
+   },
+   {
+    "date": null,
+    "what": "Total order intake in H1 FY27",
+    "customer": null,
+    "value_cr": 32000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the first half of FY '27, we secured orders worth INR32,000 crores. This is roughly 4x the orders we won in the whole of FY '26."
+   }
+  ],
+  "order_book": {
+   "value_cr": 35274,
+   "as_of": "2026-09-30 (end of Q2 FY27)",
+   "doc": "T1",
+   "quote": "Our open order book stands at record INR35,274 crores, up 4.6x from INR7,687 crores at the start of this financial year."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-22",
+    "kind": "technology_tie_up",
+    "with": "Colt Technology Services",
+    "what": "Multi-Core Fibre trials across Colt's London metro optical network",
+    "opens": "Real-world validation of multi-core fibre with a European operator",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "STL completes successful trial of Multi-Core Fibre (MCF) with Colt in the UK, powering next-gen optical connectivity"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "QNu Labs",
+    "what": "MoU with a deep-tech cybersecurity firm on quantum-secure communications",
+    "opens": "Quantum-secure communication applications over STL fibre",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Our MOU with QNu Labs, a deep tech cybersecurity firm position us with quantum secure communications, while successful multi-core trials with Colt, a premier digital infrastructure company in London in the United Kingdom, validated our readiness for real-world deployment."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "C-DOT and IIT Madras",
+    "what": "Multi-core fibre deployments and testbed in India",
+    "opens": "Validation of multi-core fibre in Indian networks",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "With successful realworld deployment of multi-core already underway in India and the U.K. alongside partners like C-DOT, IIT Madras and Colt."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hygenco",
+    "what": "Green hydrogen and oxygen plant supplying STL's fibre manufacturing",
+    "opens": "Lower-carbon fibre (about 80% lower footprint for its core fibre)",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Over 32% of our procurement is local and our partnership with Hygenco for advanced green hydrogen and oxygen plant has been commissioned and successfully start supply."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "An AI data-centre build-out is sharply raising fibre demand, with CRU upgrading its 2026 data-centre cable demand growth forecast to 89%",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "CRU recently upgraded its 2026 demand projections for this segment to 89% year-on-year, up sharply from 63% last quarter."
+   },
+   {
+    "condition": "Copper reaching its limits at higher GPU interconnect speeds, shifting connections to optical fibre",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As speed transitions from 400 gig to 800 gig and almost to 1.6 terabit, copper hits its physical performance limits and making non -- making optical fiber simply non-negotiable."
+   },
+   {
+    "condition": "Demand outpacing supply in North America, with tight lead times",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Importantly, demand now consistently outpacing domestic supply in North America and on the lead times that are continuously getting tight."
+   },
+   {
+    "condition": "Germanium and helium shortages and war-driven input cost inflation. Procurement was improving as of Q2 FY27, but supplier payment terms have tightened.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, Tej, on the gross margin, yes, there is some sort of pressure which is coming from the input cost broadly with all the war situation, the prices of the key raw material getting increased to significant multiples."
+   },
+   {
+    "condition": "US tariffs on Indian exports. These cut reported margins by about 760 bps in Q3 FY26, were later reduced, and produced a one-time refund in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Note that reported EBITDA for Q2 FY '27 was INR846 crores, which includes a onetime net gain of INR161 crores from a U.S. tariff refund."
+   }
+  ],
+  "summary": "The main new thing at STL is its rapid shift from telecom fibre into data-centre and AI-infrastructure cable and connectivity, built around the Neuralis portfolio and multi-year hyperscaler contracts. The Data Center segment is already 33% of H1 FY27 sales, against a stated target of 50% this fiscal. Two hyperscaler connectivity agreements with a combined potential value of about US$2.31 billion (about ₹19,635 crore at 85 per US$) lifted the open order book to ₹35,274 crore, nearly five times FY26 sales of ₹4,745 crore. Sales over the last four quarters rose to ₹7,137 crore from ₹4,103 crore. Q2 FY27 operational EBITDA margin reached 27.1%; the 32% operating margin shown includes a one-time ₹161 crore US tariff refund. Management targets ₹20,000 crore revenue and about 30% EBITDA margin in FY29, backed by ₹1,000 crore a year of capex for 50% more preform, fibre and cable capacity and a new pre-terminated solutions plant. Hollow-core and multi-core fibre, CONCAT and co-packaged optics are earlier-stage and are not sized in the documents. What remains unproven: the contract values are potential amounts that depend on purchase orders, revenue is concentrated in a few hyperscalers and in North America (61%), and germanium and helium supply and AI capex cycles remain risks.",
+  "nothing_new_because": null
+ }
+}

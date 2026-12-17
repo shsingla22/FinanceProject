@@ -1,0 +1,597 @@
+{
+ "symbol": "MMFL",
+ "stamp": "2518a04e1f7051606c5ae9417bd418b5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:16",
+ "usage": {
+  "input": 95292,
+  "output": 10973,
+  "seconds": 89
+ },
+ "cost_usd": 0.6006279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1812.0,
+   "sales_prev_ttm_cr": 1491.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 548.0,
+   "sales_growth_latest_quarter": 0.42708333333333326,
+   "opm_pct": 19.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1018
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862041",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752713",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-03-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106552617",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540164",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451818",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859604",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445328",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — MM Forgings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445341",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — the investors presentation for Q2FY26 results",
+    "doc_id": "106445778",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534133",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — MM Forgings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534165",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Investor Presentation for nine month ended 31 December 2025",
+    "doc_id": "106534325",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106566889",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — MM Forgings Limited has informed about the approval of Board of Directors for raising of funds through QIP or any other permissible mode, subject to the approval of shareholders",
+    "doc_id": "106566913",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 01, 2026 for appointment and resignation of CFO",
+    "doc_id": "106577271",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Mr R. Raghunathan as Chief Financial Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577282",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Cessation — Cessation of Mr. R. Venkatakrishnan as Chief Financial Officer of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577287",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "General Updates — Update on Board Meeting",
+    "doc_id": "106638363",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — MM Forgings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644311",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Investor Presentation for Q4FY26 and FY26",
+    "doc_id": "106644756",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106681079",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Amalgamation/Merger — the receipt of Certified true copy of the order of Amalgamation of DVS Industries Private Limited, wholly owned subsidiary of the Company with M M Forgings Limited and intimation of Effective date of the Amalgamation",
+    "doc_id": "106692850",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — MM Forgings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745451",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106745548",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106746304",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106748505",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — MM Forgings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848770",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106853285",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106853295",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MM Forgings makes steel forgings, most of them now also machined, for vehicle makers and their Tier-1 suppliers. Its five biggest product families are axle arms or knuckles, front axle beams, crankshafts, connecting rods and spindles, which together make up more than 55% of revenue. Automotive is about 85% of sales: commercial vehicles about 70%, passenger vehicles about 14%, and off-highway and tractor about 14%. Domestic sales were 66% and exports 34% in H1 FY27, with the US at about 16.5% and Europe at about 13%. Q2 FY27 sales were ₹551 crore, and management guides for more than ₹2,000 crore in FY27.",
+  "new": [
+   {
+    "name": "16,500-ton heavy forging press",
+    "kind": "capacity",
+    "what": "The company is installing a 16,500-ton press, which it says will be the world's largest hot-forging mechanical press. It will make heavier crankshafts and front axle beams that its 8,000-ton press cannot make, as well as heavier non-auto parts. Commissioning has slipped by 6 to 8 months: the November 2025 call expected production around April 2026, and the latest call says commissioning in Q4 FY27 with start of production by Q1 FY28. The press is described as the growth driver beyond ₹2,400 crore of sales, but its capacity remains largely unsold.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction for several years. Commissioning is now expected in Q4 FY27 and start of production by Q1 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 240,
+     "target": "₹50–100 crore annualised run-rate to start, ultimately moving to around ₹250–400 crore (raised from about ₹300 crore in earlier calls)",
+     "market": "Heavier truck parts for truck OEMs worldwide, plus heavier non-auto parts that auto parts do not cover"
+    },
+    "numbers_note": "The ₹240 crore is the stated cost of the press line. More machining investment will be needed to reach the full revenue potential.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹250–400 crore at maturity is about 10–17% of the ₹2,400–2,500 crore guided for FY28, or 14–22% of trailing sales of ₹1,812 crore. However, management said in February 2026 that filling the press would take 2 to 3 years (FY29).",
+    "earnings_effect": "Management expects price per part and per kilo to be 10–20% higher than on existing products. Incremental margins on exported crankshafts and beams were agreed to be higher. Until the press is filled, interest and depreciation weigh on returns.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The heavy press, as I have been saying in most of the calls, remains largely unsold."
+     },
+     {
+      "doc": "T1",
+      "quote": "We would be able to use about INR50 crore-INR100 crores out of that at a run rate on an annualized basis to start with and ultimately move it to around INR250 croreINR400 crores range"
+     },
+     {
+      "doc": "T5",
+      "quote": "Therefore, the price per part and price per kilo, I would expect will be 10% to 20% higher."
+     }
+    ],
+    "watch": "No orders are tied to the press yet, OEM qualification can take six months to two years, and commissioning has already slipped by 6 to 8 months."
+   },
+   {
+    "name": "Abhinava Rizel electric-vehicle motors",
+    "kind": "business_line",
+    "what": "Abhinava Rizel is a subsidiary that designs and makes electric traction motors from 3 kW to 300 kW, starting with three-wheelers. It developed motors that work around the Chinese rare-earth magnet disruption. It won its first customer and began selling 300–400 motors a month from July 2026. The company has invested close to ₹70 crore, and the subsidiary burned about ₹1 crore a month in early 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First commercial sales began in July 2026. The first customer was acquired around May 2025, and samples were delivered in late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "Grow to about 3,000–4,000 motors a month over the next few years; first tangible goal of 2,000–4,000 motors a month with existing technology",
+     "market": "Electric three-wheelers now; four-wheeler and passenger-car systems (3-in-1, 5-in-1, 7-in-1) if a partnership is secured"
+    },
+    "numbers_note": "The capex figure is the stated ₹15–20 crore at most needed to reach 2,000–4,000 motors a month, entered at its upper end. Cumulative investment is about ₹70 crore. The first customer was said to hold ₹20–30 crore of annual potential.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated revenue figure is ₹20–30 crore a year from the first customer, about 1% of guided FY28 sales of ₹2,400–2,500 crore. Talk of 'hundreds of crores' depends on a partnership that does not yet exist.",
+    "earnings_effect": "The business has been loss-making, burning about ₹1 crore a month. Management guessed at an eventual EBITDA margin in the low double digits, perhaps around 15%, with no commitment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We started selling 300, 400 motors a month from July onwards."
+     },
+     {
+      "doc": "T1",
+      "quote": "This we expect to grow to about 3,000- 4,000 motors over the next few years on a monthly basis"
+     },
+     {
+      "doc": "T3",
+      "quote": "We have invested close to 70 crores, and our burn rate is about 1 crore a month."
+     }
+    ],
+    "watch": "Volumes are tiny, large OEMs are wary of start-ups, and the jump to multi-in-one passenger-car systems depends on an international tie-up that is not yet signed."
+   },
+   {
+    "name": "Heavy-forging exports to global truck OEMs",
+    "kind": "geography",
+    "what": "Almost none of the output of the company's Heavy Forgings division is exported today; 99% goes to the domestic market. Management is engaging multinational OEMs to sell heavy parts abroad, especially once the new press opens up larger parts. It expects export revenue to roughly double from about ₹600 crore annualised, and wants exports to be the main growth source from FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussions with multinational OEMs are ongoing as of the November 2026 call. Growth is expected from FY28.",
+    "numbers": {
+     "revenue_cr": 600,
+     "revenue_period": "annualised total exports, November 2026",
+     "share_of_sales_pct": 34,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹1,200–1,500 crore of exports by the end of the decade or sooner",
+     "market": "Truck OEMs all over the world"
+    },
+    "numbers_note": "The ₹600 crore and 34% are total exports, not heavy-forging exports alone. The documents give no figure for the heavy-forging export slice.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Lifting exports from about ₹600 crore to ₹1,200–1,500 crore adds ₹600–900 crore, roughly a quarter or more of guided FY28 sales of ₹2,400–2,500 crore. The target is set for the end of the decade, so the band is set conservatively.",
+    "earnings_effect": "Management says exports and higher value-added machining are needed to lift EBITDA because domestic pricing is tight. Incremental margins on exported crankshafts and beams were agreed to be higher.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Most of it is, 99% of it is domestic market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Roughly, we are headed for about INR600 crores of exports on an annualized basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say there is a by the end of the decade or less, we should be looking at INR1,200 croreINR1,500 crores of exports."
+     }
+    ],
+    "watch": "Exports were flat between FY22 and FY26, and the US truck market is cyclical."
+   },
+   {
+    "name": "Non-auto heavy parts (hyperscaler power gensets)",
+    "kind": "customer_class",
+    "what": "Management says demand from companies serving hyperscaler data centres is reaching the domestic forging market, and that MM Forgings is moving into this business. An analyst referred to a high-horsepower genset order mentioned in an earlier call, and management said the heavy press is one factor in it. The heavy press opens a new class of non-auto parts that are heavier than auto parts.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Discussed from August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Non-auto sales are about 15% of total, but the documents give no figure for this new slice.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is given for hyperscaler or genset parts.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are definitely moving into businesses that support hyperscalers, no doubt, we see that right in front of us and a lot of business is coming our way."
+     },
+     {
+      "doc": "T1",
+      "quote": "Would it be correct to understand that heavy presses opens up a new non-auto segment for us?"
+     }
+    ],
+    "watch": "No order value is disclosed, and management says non-auto volumes are not comparable to auto volumes."
+   },
+   {
+    "name": "Passenger-vehicle crankshafts for a domestic OEM",
+    "kind": "product",
+    "what": "The company has started supplying crankshafts to an Indian passenger-vehicle customer, which management did not name. The project came about a year late and went into production from December 2025, with what management called reasonable volumes. It is part of a push to raise the passenger-vehicle share of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management aims for passenger vehicles to reach about 15% of the mix over time",
+     "market": null
+    },
+    "numbers_note": "Passenger vehicles as a whole are about 14% of sales. The crankshaft programme alone is not sized.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for this programme.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have looked at, we are getting crankshafts for a PV customer in India."
+     }
+    ],
+    "watch": "Management cites a passenger-vehicle customer as an example of projects shifted out by the customer, so ramp timing is uncertain."
+   },
+   {
+    "name": "Shift to machined products",
+    "kind": "product",
+    "what": "After about ₹1,100 crore of cumulative machining investment, machined parts rose to about 65–67% of sales in FY27 from about 53–56%. This raised realisation to ₹2.15 lakh per ton. Management says almost all new orders are for machined parts.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Built up over years; the mix jumped from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 65,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1100,
+     "target": "Machining mix to hover in the 65%–68% range",
+     "market": null
+    },
+    "numbers_note": "The ₹1,100 crore is cumulative machining investment, of which about ₹625 crore was spent in the last 5 years.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Machined products are already about 65% of sales.",
+    "earnings_effect": "Higher value added and realisation. However, management notes EBITDA margins stayed in a similar band over a decade because of tight domestic pricing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our machining mix has gone up significantly to 65% from 56 odd percent."
+     }
+    ],
+    "watch": "Machining capacity and utilisation are still not quantified, and domestic price pressure can offset the mix gains."
+   },
+   {
+    "name": "4,000-ton press at Viralimalai",
+    "kind": "capacity",
+    "what": "A 4,000-ton forging line went into production around August 2026. It lifted forging capacity from 120,000 to 130,000 tons, against FY27 sales of 90,000–95,000 tons.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Current capacity good enough to take the company to about 120,000 tons",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The line adds about 10,000 tons of capacity, but no revenue is attributed to it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "From 120 lakh, we have added a 4,000-ton press at our Viralimalai plant, so our capacity has gone up from 120,000- 130,000 tons."
+     }
+    ],
+    "watch": "The line is ordinary capacity of the same kind; utilisation is the real test."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-17",
+    "what": "First customer for Abhinava Rizel's EV motors, with an annual potential of ₹20–30 crore",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "Overall, this customer holds about INR20 crores to INR30 crores of potential and has committed that they would like to work very closely with us."
+   },
+   {
+    "date": "2026-02-17",
+    "what": "Crankshaft supply to an Indian passenger-vehicle customer, in production from December 2025",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We have looked at, we are getting crankshafts for a PV customer in India."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "High-horsepower genset order alluded to in an earlier call, linked partly to heavy-press capability",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "In one of the old con calls, we had alluded to a HHP genset order which we might be receiving."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-13",
+   "doc": "T1",
+   "quote": "But upto this INR2,500 crores projection, the orders are available with the company."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-13",
+    "kind": "technology_tie_up",
+    "with": "International players, including Chinese electronics sources (not named)",
+    "what": "Abhinava Rizel is in discussions to bring in bought-out technology for multi-in-one electric drive systems. Nothing has been signed.",
+    "opens": "Three-in-one, five-in-one and seven-in-one EV systems, mainly for the passenger-car market",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The next jump for AR would come, we are looking actively at some international partnership, discussing with quite a few players."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The US Class 8 truck market is strong because of pent-up replacement demand and pre-buying ahead of emission-norm changes. Management says the pre-buy fades by Q1 FY28 and the market is cyclical.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The pre-buy will disappear by Q1 of next fiscal, and thereafter, the base load demand will be there."
+   },
+   {
+    "condition": "US tariffs on the company's parts fell from April 2026. Customers bear the duty.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Somehow that coincided with a drop in the customs duty, the tariffs in the U.S. from April onwards."
+   },
+   {
+    "condition": "Multi-axle trucks are returning in India, which raises the number of front axles per vehicle at OEMs. This reverses the earlier shift to tractor-trailers that had hurt demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The front axle numbers to vehicles at most OEs has gone up."
+   },
+   {
+    "condition": "Steel and other manufacturing costs rose sharply in H1 FY27, absorbing management attention and supply effort.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Even then, in Q1 and Q2, we have been driven hither and thither by huge increase in input costs, steel, no doubt, also our other manufacturing costs have gone up."
+   },
+   {
+    "condition": "Export freight costs rose because shipping is being routed around the Strait of Hormuz.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "That is largely due to freights going around the Strait of Hormuz for obvious reasons."
+   }
+  ],
+  "summary": "MM Forgings is a commercial-vehicle-heavy forging and machining company. The biggest new item is the ₹240 crore, 16,500-ton heavy press. It is due to be commissioned in Q4 FY27 after a 6–8 month slip, with production from Q1 FY28. Management sees it starting at a ₹50–100 crore annual run-rate and eventually reaching ₹250–400 crore, about 10–17% of the ₹2,400–2,500 crore guided for FY28, at prices per kilo it expects to be 10–20% higher. Its capacity is still largely unsold, and OEM qualification can take up to two years. Linked to the press are a push to export heavy forgings, which today are 99% domestic, toward ₹1,200–1,500 crore of total exports by the end of the decade, and entry into heavier non-auto parts such as hyperscaler gensets; neither is sized. The EV-motor subsidiary Abhinava Rizel is genuinely new to the company but tiny: it sells 300–400 motors a month, has absorbed about ₹70 crore, and was burning about ₹1 crore a month. Near-term growth comes mostly from existing products: more machined parts and a strong but cyclical US truck pre-buy that management says ends by Q1 FY28.",
+  "nothing_new_because": null
+ }
+}

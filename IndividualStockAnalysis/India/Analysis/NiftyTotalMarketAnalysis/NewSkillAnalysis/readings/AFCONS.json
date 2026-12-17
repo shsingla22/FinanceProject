@@ -1,0 +1,934 @@
+{
+ "symbol": "AFCONS",
+ "stamp": "18dc19b207ed68e99ac58373c6fedec7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:54",
+ "usage": {
+  "input": 156257,
+  "output": 8811,
+  "seconds": 69
+ },
+ "cost_usd": 0.801248,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10896.0,
+   "sales_prev_ttm_cr": 12792.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2635.0,
+   "sales_growth_latest_quarter": -0.11813922356091033,
+   "opm_pct": 3.5,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 603
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851138",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741157",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635551",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536760",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447485",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845662",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731720",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — redemption of Commercial Papers of Rs. 25 crores.",
+    "doc_id": "106439435",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Certificate Under Chapter XVII Of SEBI Master Circular No.SEBI/HO/DDHS/Pod1/P/CIR/2024/54 Dated May 22, 2024 (As Amended)'.",
+    "doc_id": "106439438",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Afcons Infrastructure Limited has submitted to the Exchange, about the Board Meeting held on November 12, 2025, approving the Unaudited Financial Results (Standalone & Consolidated) for the Quarter & Half year ended September 30, 2025, along with Limited Review Reports of the Statutory Auditors thereon.",
+    "doc_id": "106439807",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025 approving the Unaudited Financial Results (Standalone & Consolidated) for the Quarter & Half year ended September 30, 2025, along with Limited Review Reports of the Statutory Auditors thereon.",
+    "doc_id": "106439821",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press release on the financial Result for the Quarter and Half Year Ended September 2025\".",
+    "doc_id": "106439967",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Issue of Securities — issue of commercial paper",
+    "doc_id": "106444813",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Bagging/Receiving of orders/contracts — the press release with respect to new order of Rs. 884 secured by the Company. The order mentioned in the enclosed press release have been received in the normal course of business.",
+    "doc_id": "106458288",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — the Receipt of Arbitration of Award",
+    "doc_id": "106467050",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Intimation of grant of employee stock options under Afcons Infrastructure Limited - Employee Stock Option Plan 2025",
+    "doc_id": "106467141",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Press Release — a press release dated December 19, 2025, titled \" Afcons adjudged India s `Most Innovative Company for 2025\".",
+    "doc_id": "106473111",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Breakthrough achieved today in CIDCO water tunnel project, Afcons offers to complete the project six months ahead of schedule\".",
+    "doc_id": "106481343",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106495158",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Issue of Securities — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 with respect to issuance of commercial paper.",
+    "doc_id": "106496116",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Utilisation of Funds — commercial paper proceeds utilisation certificate for the quarter ended December 31, 2025",
+    "doc_id": "106501074",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — receipt of Arbitration Award.",
+    "doc_id": "106513781",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Disclosure of material issue — Afcons Infrastructure Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106514639",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Afcons secures over 100 million infrastructure project in Africa\".",
+    "doc_id": "106514673",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Intimation of grant of employee stock options under Afcons Infrastructure Limited - Employee Stock Option Plan 2025",
+    "doc_id": "106519180",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Intimation of receipt of request for reclassification from Promoter Group Shareholder to Public Shareholder under Regulation 31A of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106519201",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — Change in Senior Management Personnel (SMP).",
+    "doc_id": "106523320",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Afcons Infrastructure Limited has submitted to the Exchange, about outcome of the Board Meeting- approved unaudited financial results for the quarter and nine months ended December 31, 2025 and other matters",
+    "doc_id": "106528600",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Unaudited Financial Results for Quarter and Nine Months Ended December 31, 2025",
+    "doc_id": "106528649",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Unaudited Financial Result for the Quarter and Nine Months ended December 2025\".",
+    "doc_id": "106528742",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Intimation of submission of application for reclassification of person forming part of the Promoter / Promoter Group from Promoter Group Category to Public Category shareholder of the Company pursuant to Regulation 31A of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106531248",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Disclosure of material issue — Afcons Infrastructure Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106543591",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Intimation of record date for maturity of Commercial Paper'.",
+    "doc_id": "106555979",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — intimation with respect to redemption of Commercial Paper",
+    "doc_id": "106558221",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Certificate Under Chapter XVII Of SEBI Master Circular No. SEBI/HO/DDHS/DDHS-Pod/P/CIR/2025/0000000137 Dated October 15, 2025 (As Amended)'.",
+    "doc_id": "106558223",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106559485",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — ' intimation of record date for maturity of Commercial paper'.",
+    "doc_id": "106560319",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106563136",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — intimation with respect to redemption of Commercial Paper",
+    "doc_id": "106567553",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — ''Certificate Under Chapter XVII Of SEBI Master Circular No. SEBI/HO/DDHS/DDHS-Pod/P/CIR/2025/0000000137 Dated October 15, 2025 (As Amended)'.",
+    "doc_id": "106567565",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Utilisation of Funds — commercial paper proceeds utilisation certificate for the quarter ended March 31, 2026",
+    "doc_id": "106594188",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106608441",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"\"Afcons forays in Europe\"\".",
+    "doc_id": "106616833",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Disclosure of material issue — Afcons Infrastructure Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106626197",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Disclosure of material issue — Afcons Infrastructure Limited has informed regarding Clarification w.r.t. recent intimations dated May 11, 2026 and May 16, 2026 on Croatia Projects",
+    "doc_id": "106626988",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Afcons Infrastructure Limited has submitted to the Exchange, about outcome of the Board Meeting for the Audited financial results for the Year ended March 31, 2026.",
+    "doc_id": "106628167",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Audited Financial Results of the Company for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106628274",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106628318",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Ms M/s. Kishore Bhatia & Associates Cost Accountants as Other of the company w.e.f. May 18, 2026.",
+    "doc_id": "106628353",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Issue of Securities — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 with respect to issuance of commercial paper.",
+    "doc_id": "106654894",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts. Afcons awarded landmark Breakwater Project for Vadhvan Port. The project award value is Rs 5301 crores",
+    "doc_id": "106658828",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Intimation of 50th Annual General Meeting, Record Date and other relevant information.",
+    "doc_id": "106679730",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Date of payment of dividend",
+    "doc_id": "106679755",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106681227",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106687424",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — the Business Responsibility and Sustainability Report (BRSR) for the financial year 2025-26.",
+    "doc_id": "106690616",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — intimation of letter sent to Members under Regulation 36(1)(b) of SEBI LODR regulation, 2015",
+    "doc_id": "106690646",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — the intimation on Tax Deduction at Source (TDS)/withholding tax, sent to shareholder",
+    "doc_id": "106696840",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Utilisation of Funds — Commercial Paper Proceeds Utilisation Certificate for the quarter ended June 30, 2026",
+    "doc_id": "106704883",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Please find enclosed intimation of record date for maturity of commercial paper'.",
+    "doc_id": "106713172",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Management — change in Management dated 30.07.2026",
+    "doc_id": "106718070",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Bagging/Receiving of orders/contracts — the press release with respect to new order of Rs. 900 cr secured by the Company. The order mentioned in the enclosed press release have been received in the normal course of business.",
+    "doc_id": "106720151",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — intimation w.r.t. redemption of commercial paper of Rs. 50 crores",
+    "doc_id": "106726594",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'certificate under Chapter XVII of SEBI Master Circular dated October 15, 2025 with respect to redemption of commercial paper'.",
+    "doc_id": "106726605",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts in the form of Press Release titled Afcons receives LoA for &#8377;1,918-cr desalinated water tunnel project in Mumbai\"",
+    "doc_id": "106728491",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Afcons Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731635",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \" Unaudited Financial Results for the Quarter ended June 30, 2026.\".",
+    "doc_id": "106731699",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the receipt of Arbitration Award in favour of the Company.",
+    "doc_id": "106754423",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Updates — 'Intimation Of Record Date For Maturity Of Commercial Paper'.",
+    "doc_id": "106797864",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — intimation w.r.t. redemption of commercial paper of Rs. 100 crores",
+    "doc_id": "106808576",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'certificate under Chapter XVII of SEBI Master Circular dated October 15, 2025 with respect to redemption of commercial paper'.",
+    "doc_id": "106808578",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed (GST Authority)",
+    "doc_id": "106812672",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Issue of Securities — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 with respect to issuance of commercial paper.",
+    "doc_id": "106816387",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106818942",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Utilisation of Funds — Commercial Paper Proceeds Utilisation Certificate for the quarter ended September 30, 2026",
+    "doc_id": "106825057",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Bagging/Receiving of orders/contracts — copy of Press Release titled Afcons to build connecting Expressway for Jewar Airport & Underground Lucknow Metro Secures EPC orders worth &#8377;3,469 crores",
+    "doc_id": "106835037",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Afcons Infrastructure Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106845506",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on Unaudited Financial Results for the Quarter and Half Year Ended September 30, 2026\".",
+    "doc_id": "106845648",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates about Record Date for maturity of Commercial Paper",
+    "doc_id": "106873024",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — redemption of commercial paper of Rs. 25 crores.",
+    "doc_id": "106877780",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'certificate under Chapter XVII of SEBI Master Circular dated October 15, 2025 with respect to redemption of commercial paper'.'.",
+    "doc_id": "106877792",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — receipt of No-objection letter for reclassification of Promoter(s) / Promoter Group(s) under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106885047",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Afcons Infrastructure is an engineering, procurement and construction (EPC) contractor of the Shapoorji Pallonji Group. It builds complex civil infrastructure for governments, multilateral-funded clients and private customers in India and in about 32 countries across South Asia, Africa, the Middle East and now Europe. Its September 2026 order book of ₹43,837 crore splits by segment as follows: urban infrastructure (metros, bridges, elevated corridors) 39.6%, surface transport 23.2%, marine & industrial 21.2%, hydro & underground 15.6% and oil & gas 0.4%. Overseas work is 25% of the order book and was about 30% of FY26 revenue, but only 16% of revenue in Q1 FY27. Sales over the last four quarters were ₹10,896 crore, down from ₹12,792 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Entry into Europe: Croatia railway project",
+    "kind": "geography",
+    "what": "Afcons was selected as the most suitable bidder for rebuilding and doubling the Dugo Selo–Novska railway line in Croatia. This is its first entry into Europe and the largest single order in its history, at about ₹7,544 crore. Management also says it is lowest bidder (L1) on two more European projects worth about ₹4,200 crore, which it expects to convert in FY28. Two Croatian road tenders on which it was L1 were cancelled for budget reasons.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "L1 declared July 2025; selected as most suitable bidder in May 2026; booked in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 7544,
+     "capex_cr": null,
+     "target": "Revenue will start in FY '28; further European L1 orders of about INR 4,200 crore expected to convert in FY '28",
+     "market": null
+    },
+    "numbers_note": "₹7,544 crore is from the Q4 FY26 call. The Q2 FY27 call rounds it to ₹7,500 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The order is ₹7,544 crore, about 69% of trailing sales of ₹10,896 crore. Management states an average execution period of 2.5 years, so once revenue starts in FY28 it could run at well over 10% of annual sales. The ₹4,200 crore of European L1 orders would add to this if converted.",
+    "earnings_effect": "Management says overseas projects earn 200–300 basis points more margin than domestic ones. Cost escalation beyond 10% is compensable on this contract, and the first 10% has already been provided for. Overseas advances are interest-free, which management says will lower finance cost.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The Croatia railway project represents the largest single order ever secured by Afcons, while the Vadhvan Port project provides us with the opportunity to construct the world's second largest breakwater."
+     },
+     {
+      "doc": "T1",
+      "quote": "On this project, typically international projects don't have a pass-through mechanism. But fortunately in this project, beyond 10%, the escalation is compensable. And the 10% we have already taken appropriate provisions. So, we don't foresee any issue on profitability. Revenue will start in FY '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "There are a couple of orders in Europe aggregating to around INR 4,000 crores."
+     }
+    ],
+    "watch": "No revenue has been booked yet, this is the company's first European execution, and the cancellation of the two Croatian road tenders shows European conversion is not certain."
+   },
+   {
+    "name": "Vadhvan Port offshore breakwater",
+    "kind": "order",
+    "what": "Afcons won a ₹5,301 crore contract to build a 10.14 km breakwater at Vadhvan Port. Management calls it the world's second-largest breakwater. The work fits the company's existing marine business but is very large against current sales. For now, work is limited to geotechnical investigation and design because the approach roads and reclamation have not been handed over.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Letter of award received June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5301,
+     "capex_cr": null,
+     "target": "current year, it will only be a geotechnical investigation and related design-related work and initial installations",
+     "market": "Overall Vadhvan EPC opportunity estimated at around INR 15,000 crores (Feb 2026 call)"
+    },
+    "numbers_note": "Award value excludes GST.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹5,301 crore order is about 49% of trailing sales of ₹10,896 crore. Management says turnover is minuscule this year and could stay low until alternative work methods are agreed, so the annual share once running is put at the lower band.",
+    "earnings_effect": "Not stated, beyond management saying extension of time is not an issue.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "The project award value is Rs 5301 crores. This, when completed, will be the second longest breakwater in the world."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the issue would remain without the approach being handed over to us, which is contractually to be handed over to us, there is going to be a challenge for a full-scale working."
+     }
+    ],
+    "watch": "Full-scale work depends on the client handing over approach access, and the documents mention local agitation, so the revenue ramp is uncertain."
+   },
+   {
+    "name": "Re-entry into the Middle East",
+    "kind": "geography",
+    "what": "Afcons had largely withdrawn from the Middle East. It says it is re-engaging after some clients agreed to change contract conditions, and it expects to win projects there. Management also points to post-war reconstruction opportunities but has not included them in its plans. No order has been won yet.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Re-engagement described in November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "sooner than later, we will start bagging projects in the Middle East",
+     "market": "Abu Dhabi has expressed $55 billion (as stated on the May 2026 call)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, bid value or target is given for the Middle East, so its size cannot be judged.",
+    "earnings_effect": "Not stated. In Q2 FY27 the company made a provision against receivables in a Middle East subsidiary after negative feedback from customers and banks.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "But having got some of the clients agree to some change in the contract conditions and other things, we are reengaging in the Middle Eastern segment, where we do expect some good traction going forward."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are definitely at it, and sooner than later, we will start bagging projects in the Middle East."
+     }
+    ],
+    "watch": "Existing Middle East receivables have already needed provisioning, and regional conflict is disrupting logistics."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-11",
+    "what": "Rebuilding and second track of the Dugo Selo–Novska railway line, Croatia",
+    "customer": "HŽ Infrastruktura d.o.o.",
+    "value_cr": 7544,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "INR 373 crores of DMRC and INR 7,544 of Croatia are the orders in that INR 8,000."
+   },
+   {
+    "date": "2026-06-09",
+    "what": "10.14 km offshore breakwater at Vadhvan Port",
+    "customer": "Vadhvan Port Project Limited",
+    "value_cr": 5301,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "The Project Award Value is Rs 5,301 Crores (Excluding GST)"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Jewar Link Expressway and an underground section of Lucknow Metro Phase-1B (combined value about ₹3,469 crore)",
+    "customer": null,
+    "value_cr": 3469,
+    "new_segment": false,
+    "doc": "F069",
+    "quote": "The projects comprise the development of the Jewar Link Expressway and a key underground section of the Lucknow Metro Phase-1B."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Desalinated water conveyance tunnel from Manori to Mahavir Nagar, Mumbai",
+    "customer": "Brihanmumbai Municipal Corporation",
+    "value_cr": 1918,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "The project is valued at ₹1,918 crores, including GST and O&M."
+   },
+   {
+    "date": null,
+    "what": "Two strategic marine contracts in India (Q3 FY26)",
+    "customer": null,
+    "value_cr": 1400,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In the domestic market, we secured two marine contracts worth about INR1,400 crores during the quarter."
+   },
+   {
+    "date": "2026-07-31",
+    "what": "Two urban infrastructure project wins in July 2026",
+    "customer": null,
+    "value_cr": 900,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "Afcons Infrastructure Limited has further strengthened its presence in India’s urban infrastructure sector with two project wins, together valued at nearly Rs 900 crore."
+   },
+   {
+    "date": "2025-12-01",
+    "what": "Marine & industrial EPC orders in November 2025",
+    "customer": null,
+    "value_cr": 884,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Afcons Infrastructure Limited has secured orders valued at Rs 884 crore for civil infrastructure works, under its Marine and Industrial Business Unit (BU)."
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Underground metro TBM tunnelling order",
+    "customer": "DMRC",
+    "value_cr": 373,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "Afcons Infrastructure Limited has secured order valued at Rs 373 crore for civil infrastructure works, under its Urban Infrastructure and Metro Business Unit (BU)."
+   },
+   {
+    "date": "2026-01-31",
+    "what": "Road project in Uganda funded by a multilateral agency (over €100 million; no ₹ value stated)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "Afcons Infrastructure Limited has secured a strategic road infrastructure project in Uganda, Africa, valued at over € 100 million, marking a significant milestone in its continued expansion across Africa."
+   }
+  ],
+  "order_book": {
+   "value_cr": 43836,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "During H1, we secured orders worth close to INR 16,000 crore, taking our total order book to INR 43,836 crore."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Government clients are stretching payments and collections are slow, which has led the company to limit execution on some projects.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Liquidity and collection remain challenging, and execution on the Jal Jeevan Mission project in U.P. continues to remain gradual."
+   },
+   {
+    "condition": "Conflict in West Asia is raising input costs and disrupting logistics and energy supply at overseas sites.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Internationally, geopolitical tensions in West Asia continue to affect logistics and the cost of certain inputs on some of our projects."
+   },
+   {
+    "condition": "Project awards in India are uneven and bidding competition is intense in some segments.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Turning briefly to the business environment, the infrastructure opportunity in India remains healthy, although the pace of project awards remains uneven and competition is intense in certain segments."
+   },
+   {
+    "condition": "Some Indian tenders now use quality-and-cost-based selection (QCBS), which gives weight to technical capability rather than lowest price alone.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "First of the jobs had come in India with 60% technical, 40% commercial. First time it has come under QCBS now."
+   },
+   {
+    "condition": "Post-war reconstruction in the Middle East could create new contract opportunities.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Already Abu Dhabi has expressed $55 billion and similarly other opportunities could come up."
+   }
+  ],
+  "summary": "The only genuinely new business at Afcons is its entry into Europe. It has booked the Croatia railway project, its largest-ever order at about ₹7,544 crore, and is L1 on roughly ₹4,200 crore more in Europe. The second large step is the ₹5,301 crore Vadhvan breakwater, which sits in the existing marine business. Together these two orders equal more than all of last year's ₹10,896 crore of sales, yet neither produces meaningful revenue today: Croatia starts in FY28, and Vadhvan is held up by approach and land issues. Management expects 20–25% revenue growth in FY28 over the FY26 base and says overseas work earns 200–300 basis points more margin with interest-free advances. Current earnings, however, are under pressure from falling revenue, receivable provisions and slow payments. Whether the European execution and the Vadhvan ramp-up happen on time is still unproven.",
+  "nothing_new_because": null
+ }
+}

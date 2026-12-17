@@ -1,0 +1,743 @@
+{
+ "symbol": "KIRLOSBROS",
+ "stamp": "dc89bf17791caa6cc518c47a34369a08",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:28",
+ "usage": {
+  "input": 145945,
+  "output": 13891,
+  "seconds": 112
+ },
+ "cost_usd": 0.8615999999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4913.0,
+   "sales_prev_ttm_cr": 4432.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1277.0,
+   "sales_growth_latest_quarter": 0.24221789883268485,
+   "opm_pct": 10.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 486
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843619",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734165",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631653",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530327",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437663",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831608",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722788",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450021",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451839",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Disclosure of material issue — Kirloskar Brothers Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106462064",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106469262",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106486440",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Disclosure of material issue — Kirloskar Brothers Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106497247",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Kirloskar Brothers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521708",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106521806",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — General Update pertaining to ESG Rating",
+    "doc_id": "106540351",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106546364",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — general update pertaining to ESG Rating",
+    "doc_id": "106602905",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Second 100 days campaign by IEPF - Saksham Niveshak'.",
+    "doc_id": "106606088",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Kirloskar Brothers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620289",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026 pertaining to change in Directors / Auditors.",
+    "doc_id": "106620295",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates pertaining to 106th Annual General Meeting of the Company to be held on July 31, 2026.",
+    "doc_id": "106620301",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — re-appointment of Joint Managing Director.",
+    "doc_id": "106620323",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106638405",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Publication pertaining to transfer of shares and unpaid dividend to IEPF'.",
+    "doc_id": "106656205",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — general update regarding newspaper publication dated June 29, 2026.",
+    "doc_id": "106679820",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — newspaper publication pertaining to 106th Annual General Meeting of the shareholders of the Company.",
+    "doc_id": "106690961",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106697113",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Kirloskar Brothers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718938",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Update regarding ESG Rating",
+    "doc_id": "106745132",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates regarding ESG Rating",
+    "doc_id": "106748262",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Order of Hon'ble Supreme Court of India dated August 11, 2026",
+    "doc_id": "106754888",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — Appointment of Ms. Madhuri Kanitkar as Independent Women Director of the company w.e.f. September 15, 2026.",
+    "doc_id": "106773657",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates pertaining to ESG rating.",
+    "doc_id": "106820594",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Updates — 'Intimation on conversion of Statutory Auditor's Firm into Limited Liability Partnership (LLP)'.",
+    "doc_id": "106822798",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Kirloskar Brothers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830253",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Noting of Fines as per SEBI Master Circular No. HO/49/14(7)2025-CFD-POD2/l/3762/2026 dated January 30, 2026 (Chapter VII (A)- Penal Action for Non-Compliance).'.",
+    "doc_id": "106830786",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106833912",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — Media Release - Kirloskar Brothers Limited and its JV company, Kirloskar Ebara Pumps Limited, secures landmark order for Africa s Largest Refinery, Dangote Petroleum Refinery & Petrochemicals'.",
+    "doc_id": "106867367",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Appointment — Appointment of Mr Sanjay C. Kirloskar as Chairman & Managing Director of the company w.e.f. March 22, 2027.",
+    "doc_id": "106883021",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Please find enclosed herewith a copy of publication pertaining to transfer of shares and unpaid interim dividend to IEPF'.",
+    "doc_id": "106883738",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Noting of fine as per the Notice for non-compliance with SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 ( Listing Regulations )'.",
+    "doc_id": "106887811",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kirloskar Brothers is a pump maker. It sells small pumps for homes and farms, engineered pumps for water supply, irrigation, power, oil and gas, marine and defence, and buildings, along with valves, hydro turbines and pump services. Consolidated FY26 revenue was Rs 4,538 crore. Of that, the Indian standalone business (KBL) was Rs 2,828 crore, the international arm KBIBV was Rs 1,628 crore (SPP UK Rs 785 crore and SPP USA Rs 540 crore), and the domestic subsidiary KPML was Rs 687 crore, before inter-company eliminations. Management says small, made-to-stock pumps are about 45% to 50% of the standalone business, and the rest is order-driven capital equipment.",
+  "new": [
+   {
+    "name": "Modular pump systems for US data centers",
+    "kind": "customer_class",
+    "what": "SPP USA, which includes SyncroFlo, sells containerised plug-and-play pump houses to hyperscale data centers. These cover fire protection, chiller cooling loops and booster packages. Data centers are now a quarter of the US business. Management says it is finalising a framework agreement with a large data-center operator that would make it the primary supplier for that operator's data centers worldwide, and it is now pursuing data-center work in Europe and India as well.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Grew out of the US fire-pump business; called a big growth area since at least the Q2 FY26 call (Nov 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 4,000 operating US data centers plus about 2,000 with planning permission; a hyperscale package excluding intake water is USD 7.5 million to USD 10 million"
+    },
+    "numbers_note": "Data centers are stated as 25% of the US business. SPP USA FY26 revenue was Rs 540 crore, which puts data-center revenue at roughly Rs 135 crore. This is my arithmetic, not a stated figure. A USD 7.5–10 million package is about Rs 64–85 crore at 85 per US$; the document gives no exchange rate.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About Rs 135 crore today (25% of Rs 540 crore of US revenue) is roughly 2.7% of trailing sales of Rs 4,913 crore. SPP USA H1 FY27 revenue grew 28% (Rs 332 crore vs Rs 260 crore). A signed operator framework could push the share toward the top of the band.",
+    "earnings_effect": "Management calls data centers 'great margin'. SPP USA's H1 FY27 EBITDA margin was 13.8%, against 5.2% for the international group as a whole.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So that's the reason why suddenly this product got traction in the data center market and now 25% of our US business comes from data centers."
+     },
+     {
+      "doc": "T3",
+      "quote": "Data centers is great margin, but they are not as close to service."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. We are signing the framework for that. So once we sign, maybe I can disclose who it is."
+     }
+    ],
+    "watch": "The operator framework has been described as 'in the last steps' since August 2026 but is still unsigned, and management will not give a timeline."
+   },
+   {
+    "name": "Petro Turbo pumps for fuel retail outlets",
+    "kind": "product",
+    "what": "Petro Turbo is a canned-motor submersible pump used at petrol stations, a market that two American companies supplied until now. KBL won its first large order from IOC in late 2025. By the end of Q1 FY27 it had booked about Rs 217 crore and is qualified with all the large oil-marketing PSUs. It is a new product line for the company and is lifting standalone oil and gas sales.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First large order from IOC around October 2025",
+    "numbers": {
+     "revenue_cr": 74,
+     "revenue_period": "Dispatches as stated on the Q1 FY27 call (period wording ambiguous)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 217,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Around 25,000 to 30,000 pumps ordered a year by PSUs"
+    },
+    "numbers_note": "Rs 217 crore is cumulative bookings to the end of Q1 FY27, not just the open order book. The Rs 74 crore dispatch figure is stated loosely ('from this entire quarter').",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Cumulative bookings of Rs 217 crore equal about 4.4% of trailing sales of Rs 4,913 crore. Repeat yearly demand of 25,000–30,000 pumps from PSUs could sustain a few percent of sales, but the business is tender-based and needs the lowest bid (L1).",
+    "earnings_effect": "Not stated. Management declines to give pricing or margin because it is tender-based and the company must be L1.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So we were able to break through there in the market. So we will be now an indigenous player in this market."
+     },
+     {
+      "doc": "T2",
+      "quote": "Now as of the end of Q1, we have around the booking of approximately Rs.217 crores in this business."
+     },
+     {
+      "doc": "T4",
+      "quote": "I've mentioned this many times is that generally around 30,000 such quantities are ordered every year from various PSUs."
+     }
+    ],
+    "watch": "Revenue depends on winning tenders as the lowest bidder and on customers accepting deliveries, and management itself is taking a cautious approach while the product is new."
+   },
+   {
+    "name": "Primary-side nuclear pumps (primary coolant pumps for the PHWR fleet)",
+    "kind": "technology",
+    "what": "KBL has long supplied secondary-side nuclear pumps. Using its own R&D money, it has now developed primary-circuit pumps, including the primary coolant (heat transport) pump for India's PHWR fleet programme. It received primary-circuit orders of about Rs 70 crore in Q1 FY27 and a further Rs 60–70 crore of safety-package and canned-motor pump orders in Q2. Management says the material requirements are now proven, so it can bid in the tender for 32 primary coolant pumps.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Prototype under development since at least FY26; first primary-circuit orders in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 70,
+     "capex_cr": null,
+     "target": null,
+     "market": "Government target of 100 GW of nuclear power; tender for 32 primary coolant pumps"
+    },
+    "numbers_note": "Rs 70 crore is the Q1 FY27 primary-circuit order. Q2 added roughly Rs 60–70 crore (stated as approximate), and about Rs 40 crore of secondary-circuit orders came in Q1. The standalone power order book was Rs 703 crore at September 2026, and management says a 'large portion' of the power book is nuclear.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Orders of about Rs 130–140 crore over two quarters are under 3% of trailing sales. The value of the 32-pump tender and KBL's likely share are not stated, and management says no single company will win all the orders.",
+    "earnings_effect": "Not stated. The CMD expects competitive pricing and 'can't say' what margins will be.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As you are aware, we have also received orders for primary circuit pumps already close to about Rs.70 crores in the first quarter"
+     },
+     {
+      "doc": "T1",
+      "quote": "I'm happy to say that we've been able to also prove out that we meet all the material requirements."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think there was a statement also something came in the press that now some 32 pumps, primary coolant pumps, are going to be ordered by NPCIL."
+     }
+    ],
+    "watch": "The company has not yet won a fleet primary-coolant-pump order, and the first pump the customer received has not yet been tested."
+   },
+   {
+    "name": "UK and Europe service contracts shifting to water utilities and power",
+    "kind": "customer_class",
+    "what": "SPP UK's high-margin service work for chemical, steel and petrochemical plants has collapsed because UK power prices have shut many of those plants. In response, SPP has won framework service contracts with water utilities such as United Utilities, has power-plant contracts, and has signed a service agreement in Benelux. Management says this work started in the latest quarter, and it targets services at about 40% of the international business within three years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "United Utilities framework won around early 2026; work started in Q2/Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Over a 3-year cycle, we are expecting that for KBI BV level we should get up to about 40% of our total business",
+     "market": "AMP8, a five-year UK water investment programme"
+    },
+    "numbers_note": "Services are about 35% of SPP UK today, as management states. KBIBV was Rs 1,628 crore of FY26 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This mainly replaces lost industrial service work rather than adding new revenue. Moving from about 35% to a 40% services target within an international business that is about a third of group sales does not translate into a stated incremental figure.",
+    "earnings_effect": "Services carry higher margins than products. SPP UK's H1 FY27 EBITDA margin was 0.1%, and recovery depends on this mix shift; management expects H2 to be 'noticeably' better.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Over a 3-year cycle, we are expecting that for KBI BV level we should get up to about 40% of our total business and that's our target."
+     },
+     {
+      "doc": "T1",
+      "quote": "So that's why I mentioned that it's taking a little longer for it to start, but it has started in this quarter onwards."
+     }
+    ],
+    "watch": "Margin recovery at SPP UK has been promised for several quarters and has kept slipping, and management now says percentage margins may not recover next year."
+   },
+   {
+    "name": "Fish-friendly pumps for canal and river retrofits",
+    "kind": "product",
+    "what": "The Dutch subsidiaries make pumps that meet new European and UK fish-friendly regulations for canals and rivers. They have operational references in the Netherlands. Management says over 300 UK pump stations are being evaluated for retrofit.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "References in the Netherlands; UK rule adoption mentioned in calls from November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Over 300 UK pump stations being evaluated for retrofit"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is given. The Dutch group as a whole had only Rs 22 crore of H1 FY27 revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And I understand that almost -- actually over 300 pump stations are being evaluated just in the U.K. for retrofits to fish-friendly pumps."
+     },
+     {
+      "doc": "T4",
+      "quote": "As you know, we already have sold a few in the Netherlands."
+     }
+    ],
+    "watch": "Management says orders are not yet at the level expected and the projects take time to come through."
+   },
+   {
+    "name": "KirloSmart IoT remote monitoring",
+    "kind": "technology",
+    "what": "KirloSmart is an IoT device for remote pump monitoring, now in a second, cheaper version that can monitor several pumps per device. It is being asked for in municipal water and irrigation tenders and supports the aftermarket business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "KirloSmart 2.0/2.1 versions described in 2026 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The installed base is stated as only 'in hundreds' of units, and no revenue is given.",
+    "earnings_effect": "Not stated; management says it helps the aftermarket business.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It's in hundreds at the moment."
+     }
+    ],
+    "watch": "There is no evidence yet that this produces meaningful subscription revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-03",
+    "what": "Cumulative bookings for Petro Turbo fuel-dispensing pumps to the end of Q1 FY27",
+    "customer": "Oil-marketing PSUs (first order from IOC)",
+    "value_cr": 217,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Now as of the end of Q1, we have around the booking of approximately Rs.217 crores in this business."
+   },
+   {
+    "date": "2026-07-14",
+    "what": "Vertical pumps and spares for an offshore project, worth GBP 11.7 million, won by SPP UK",
+    "customer": "Saipem Offshore Construction SPA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "for supply of Vertical Pumps and Spares, aggregating to GBP 11.7 Million."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Primary-circuit nuclear pump orders received in Q1 FY27",
+    "customer": null,
+    "value_cr": 70,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "As you are aware, we have also received orders for primary circuit pumps already close to about Rs.70 crores in the first quarter"
+   },
+   {
+    "date": "2026-10-28",
+    "what": "Nuclear orders in Q2 FY27 for 10 primary-circuit safety packages and 57 canned-motor pumps, about Rs 60–70 crore",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "I think the value for both the packages would be around Rs.60 crores or Rs.70 crores."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Secondary-circuit nuclear pump orders",
+    "customer": null,
+    "value_cr": 40,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "in the secondary circuit also, we received almost Rs.40 crores worth of orders for nuclear power plants."
+   },
+   {
+    "date": "2026-11-20",
+    "what": "Multiple pump orders for a refinery in Africa, won jointly with the KEPL joint venture; KBL's share is below the disclosure threshold",
+    "customer": "Dangote Petroleum Refinery & Petrochemicals",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "Please note that the Company i.e. Kirloskar Brothers Limited (KBL) along with its joint venture company, Kirloskar Ebara Pumps Limited (KEPL), have jointly secured multiple orders."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Thermal power plant pump orders for the first few stations",
+    "customer": "Adani Power",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "I think we have also told you a little earlier that on the thermal side, we have been working with Adani Power. We have been favored with orders for the first few stations."
+   }
+  ],
+  "order_book": {
+   "value_cr": 4628,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Robust Orderbook Implying Strong Revenue Visibility"
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-03",
+    "kind": "partnership",
+    "with": "A large US data-center operator (name not disclosed)",
+    "what": "Multinational framework agreement for pumps and modular systems, under negotiation",
+    "opens": "Would make SPP the primary supplier for this operator's data centers worldwide",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are under NDA, but we are looking to sign in the last steps of signing a further framework, a multinational framework contract with a major U.S. operator of data centers."
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "partnership",
+    "with": "United Utilities (UK water utility)",
+    "what": "Framework service contract",
+    "opens": "Shifts SPP UK's service business toward water utilities and away from shut industrial plants",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "And recently, we have won the United Utilities framework contract, which is also a very large framework contract with a water utility."
+   },
+   {
+    "date": "2026-10-28",
+    "kind": "partnership",
+    "with": "A Benelux water group",
+    "what": "Service agreement",
+    "opens": "A UK-style service relationship with water companies in the Benelux region",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "And we've even signed a service agreement with Britain."
+   },
+   {
+    "date": "2026-05-15",
+    "kind": "partnership",
+    "with": "UK Export Finance",
+    "what": "Export-credit financing for data-center projects with private-equity owners such as Brookfield",
+    "opens": "Access to data-center developers through long-tenor, concessional export-credit financing for UK-made equipment",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "But UK Export Finance is also working with us now with people like Brookfield and others to approach them for financing, which is ECA financing, export credit agency financing for these kinds of data centers"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Capital-goods demand in oil and gas, fertilizer and power is strong because of geopolitical uncertainty",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Capital goods is mostly doing well because of all the geopolitical uncertainties happening."
+   },
+   {
+    "condition": "Higher prices for copper, gunmetal and steel cut gross margin by about 440 basis points year on year in Q2 FY27",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Specially the price of copper, gun metal, steel, which are used in our products."
+   },
+   {
+    "condition": "Competitors face supply problems (foundry closures, LPG shortage, wage-code change), which management says is helping KBL gain small-pump market share",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we do notice that other players in the market are having issues with supply due to various issues that happened earlier: foundries were shutting down, the LPG shortage, change in wage code."
+   },
+   {
+    "condition": "Very high UK power prices are deindustrialising the UK and gutting SPP UK's industrial service work",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Domestic growth is finished because at electricity price at Rs.30 a unit, the domestic market is completely finished."
+   },
+   {
+    "condition": "Drought conditions in several Indian states may lift demand for retail pumps",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And maybe with droughtlike conditions, the requirement for retail pumps would be good."
+   }
+  ],
+  "summary": "Kirloskar Brothers is an old pump company. Most of its recent growth comes from existing segments (power, oil and gas, buildings, small pumps), helped by a record Q2 FY27 order intake of Rs 2,047 crore and a consolidated order book of about Rs 4,628 crore. Three things are genuinely new. First, modular pump systems for US data centers, now about 25% of SPP USA, or very roughly Rs 135 crore (about 3% of sales), with a large operator framework agreement pending. Second, Petro Turbo fuel-dispensing pumps, where KBL broke into a market held by two US suppliers and booked about Rs 217 crore (about 4% of sales). Third, primary-side nuclear pumps, with first orders of about Rs 130–140 crore over two quarters and eligibility for a 32-pump primary coolant pump tender of undisclosed value. Each of these is likely to stay in the 2–5% of sales range or is not yet sizeable, so none is clearly big enough on its own to transform a company with about Rs 4,900 crore of sales. On earnings, data centers carry high margins, but the international business is being dragged down by lower-margin oil and gas work and lost UK services, while raw-material inflation has compressed group margins to 11.2%. Still unproven: signing the data-center framework, winning the fleet coolant-pump tender, sustaining Petro Turbo against tender pricing, and the long-promised margin recovery at SPP UK.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "symbol": "LICHSGFIN",
+ "stamp": "9378b746ea70faaba989171db3e95154",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:59:57",
+ "usage": {
+  "input": 37255,
+  "output": 4124,
+  "seconds": 34
+ },
+ "cost_usd": 0.2315,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 28577.0,
+   "sales_prev_ttm_cr": 28738.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7194.0,
+   "sales_growth_latest_quarter": 0.0020894274968659143,
+   "opm_pct": 27.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 281
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850745",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106768444",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106725749",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632975",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520032",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839876",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837578",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — 'Pursuant to regulation 30 of the Listing Regulations, it is to inform that the LIC Housing Finance Limited ( the Company ) has received communication / demand for Goods & Service Tax and Penalty for Jharkhand State. The order is appealable before the Commissioner (Appeals), Ranchi, Jharkhand.'.",
+    "doc_id": "106481434",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — LIC Housing Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513966",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Re-Appointment of Ms Jagennath Jayanthi as an Independent Director of the company w.e.f. February 05, 2026.",
+    "doc_id": "106513988",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release Q3\".",
+    "doc_id": "106514126",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526571",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 25, 2026.",
+    "doc_id": "106568644",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Re Appointment of Mr Mr. J. Sangameswar as Other of the company w.e.f. May 09, 2026.",
+    "doc_id": "106568648",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Mr Jimit Narendra Shah as Other of the company w.e.f. April 10, 2026.",
+    "doc_id": "106568650",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Cessation — Cessation of Mr Ganesh Kinkar Jena as General Manager of the company w.e.f. April 07, 2026.",
+    "doc_id": "106583235",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Appointment — Appointment of Mr Sanjay Dayal as Chief Operating Officer of the company w.e.f. April 10, 2026.",
+    "doc_id": "106586976",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Mr Debakanta Padhi as General Manager of the company w.e.f. April 16, 2026.",
+    "doc_id": "106591655",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Cessation — Cessation of Mr Paritosh Chaturvedi as Chief Information Security Officer (CISO)of the company w.e.f. April 20, 2026 due to Cessation pursuant to internal transfer posting.",
+    "doc_id": "106594512",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Ms Taruna Malick as General Manager (Marketing- Retail, Lead Management and PR & Publicity) of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599191",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr Vikas Chaturvedi as General Manager of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599192",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr Sudipto Sil as General Manager of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599193",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Ms Aruna H Doke as Joint General Manager (Audit) of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599194",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — LIC Housing Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621442",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — LIC Housing Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621458",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Mr Sandeep Kumar as Chief Operating Officer of the company w.e.f. May 13, 2026.",
+    "doc_id": "106621501",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release pertaining to the fourth Quarter and year ended March 31, 2026\".",
+    "doc_id": "106621616",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 06, 2026.",
+    "doc_id": "106688012",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — LIC Housing Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718067",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release for Q1 FY 2026-27\".",
+    "doc_id": "106718135",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Appointment of Ms. Varsha Hardasani as Company Secretary of LICHFL Care Homes Limited (additional charge'.",
+    "doc_id": "106719563",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'submitting Machine Readable / legible copy of Financial Results '.",
+    "doc_id": "106727908",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Clarification of date of submission of documents for Tax on Dividend (TDS) for final Dividend FY 2025-26'.",
+    "doc_id": "106752720",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Disclosure of material issue — LIC Housing Finance Limited has informed regarding Clarification with respect to Media Reports concerning NCLT Order in the Personal Insolvency Proceedings of Dr. Subhash Chandra",
+    "doc_id": "106759231",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 28, 2026.",
+    "doc_id": "106760844",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Cessation — Cessation of Mr T Adhikari as Managing Director and Chief Executive Officer of the company w.e.f. August 28, 2026.",
+    "doc_id": "106760855",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Appointment — Appointment of Mr Sandeep Kumar as Managing Director & CEO of the company w.e.f. August 29, 2026.",
+    "doc_id": "106760860",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Senior Management-Cessation of I Sreedhar",
+    "doc_id": "106763319",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — LIC Housing Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837504",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release for financial result Q2\".",
+    "doc_id": "106837580",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Retirement — Retirement",
+    "doc_id": "106874426",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates Intimatfon of ESG rating pursuant to Regulation 30 of SEBI (Listing Obligations andDisclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")",
+    "doc_id": "106876900",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "LIC Housing Finance is a housing finance company. It lends home loans mainly to individuals and, on a much smaller scale, lends to property developers through project loans. At 30 September 2026 its outstanding loan book was ₹326,173 crore: retail loans were 97.0% and project loans 3.0%. Revenue from operations was ₹7,175 crore in Q2 FY27, against ₹7,074 crore a year earlier, and is almost entirely interest income on these loans. Life Insurance Corporation of India holds 45.24% of the company, and the company sources business through LIC's home loan agents, direct sales agents, its own marketing staff and 303 marketing offices.",
+  "new": [
+   {
+    "name": "Faster growth in project (developer) finance",
+    "kind": "business_line",
+    "what": "Project finance means loans to real-estate developers. It is an existing, small line, and it is now growing faster than the retail book. Project disbursements rose 49% in Q2 FY27 and 169% in H1 FY27. The project loan portfolio grew 12% to ₹9,740 crore, while the total book grew 5%. Its share of the loan book rose from 2.8% to 3.0% in a year. This is more of an existing business, not a new one, and it remains a very small part of the company.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Already part of the loan book at 30.09.2025 (2.8% share); growth accelerated in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 12,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 12% growth is for the outstanding project loan portfolio, ₹9,740 crore at 30.09.2026 against ₹8,732 crore a year earlier. The documents give no revenue figure for project loans. The 3.0% figure is a share of the loan book, not of sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Project loans are 3.0% of a ₹326,173 crore book and are growing 12% a year, against 5% for the whole book. At those rates they would be roughly 3.5% of the book in three years. Revenue share is not stated but should be of a similar order.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "➢Project Finance Disbursement Rs. 564 Cr as against Rs. 378 cr, up by 49%."
+     },
+     {
+      "doc": "P2",
+      "quote": "➢Project Loan Portfolio up by 12% to Rs. 9740 Cr"
+     }
+    ],
+    "watch": "Developer loans carry more concentrated credit risk than retail home loans. The documents give no separate asset-quality or yield data for this book."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Banks with lower funding costs are competing aggressively for home loans. This keeps the company from raising lending rates, and its spread fell to 1.75% in H1 FY27 from 1.98% in H1 FY26.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "since we are competing with banks very often to sort of manage the competition or maintain the competition, we are hard pressed to increase our lending rates or our rates of interest."
+   },
+   {
+    "condition": "Banks have become very aggressive lenders in housing finance.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "we also have banks. Now which are very, very aggressive nowadays in granting housing rooms."
+   },
+   {
+    "condition": "Housing demand is described as strong and growing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "India’s housing segment continued to witness a strong and growing demand."
+   },
+   {
+    "condition": "The government's PMAY 2.0 interest-subsidy scheme for affordable housing, launched last year, is generating loan demand that the company is meeting.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "we are getting a lot of demand in the PMAY two also and we are meeting those demands"
+   },
+   {
+    "condition": "Funding costs are falling. The incremental cost of funds was 6.91% in Q2 FY27, against a weighted average cost of 7.29%.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "During Q2 FY27, Incremental Cost of Funds was 6.91%"
+   }
+  ],
+  "summary": "Little is genuinely new at LIC Housing Finance. It remains a very large home-loan lender, with 97% of its ₹326,173 crore book in retail loans. Its loan book grows about 5% a year and revenue is flat: Q2 FY27 revenue was ₹7,175 crore, up 1%. The only visible change is faster growth in project (developer) loans, which rose 12% to ₹9,740 crore with H1 disbursements up 169%. That line is still only 3% of the book and could plausibly reach about 3.5% in three years, too small to change the company's sales. At the August 2026 AGM, management said it was only 'trying to see whether' it can enter loans against property (LAP) and lease rental discounting (LRD) for better margins. No step has been reported, so this is not counted as new. The main forces on the business are industry conditions: competition from banks is squeezing spreads, while lower funding costs and PMAY 2.0 demand help. The latest call document (T1) is only a cover letter, so it adds nothing beyond the presentation and the AGM transcript. Note also that the latest-quarter sales figure supplied (₹7,194 crore) matches the Q4 FY26 standalone revenue in F020, not the Q2 FY27 figure of ₹7,175 crore in the presentation.",
+  "nothing_new_because": null
+ }
+}

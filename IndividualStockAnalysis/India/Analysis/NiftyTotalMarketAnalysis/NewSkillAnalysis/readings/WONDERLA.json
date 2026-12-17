@@ -1,0 +1,420 @@
+{
+ "symbol": "WONDERLA",
+ "stamp": "13d44f2908579bc1e875429e963ae99f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:50",
+ "usage": {
+  "input": 101680,
+  "output": 7263,
+  "seconds": 59
+ },
+ "cost_usd": 0.55198,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 629.5799999999999,
+   "sales_prev_ttm_cr": 466.68,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 116.57,
+   "sales_growth_latest_quarter": 0.4543980037429818,
+   "opm_pct": 18.01,
+   "industry": "Amusement Parks/ Other Recreation",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 989
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852755",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737115",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624013",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530285",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441030",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841288",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106725642",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"Wonderla Chennai to Open on December 2: A New Era of Entertainment for Tamil Nadu\".",
+    "doc_id": "106448645",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Certificate under Reg. 74 (5) of SEBI (DP) Regulations'.",
+    "doc_id": "106486178",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Wonderla Holidays Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519359",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release\".",
+    "doc_id": "106519523",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605479",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Wonderla Holidays Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612673",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 07, 2026.",
+    "doc_id": "106612700",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Wonderla delivers best-ever Q4 and FY26 revenue, driven by strong performance from newly launched Chennai Park\".",
+    "doc_id": "106612855",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Appointment of SMP'.",
+    "doc_id": "106631293",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Updates — 'Allotment of Equity shares under ESOP'.",
+    "doc_id": "106661157",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Resignation — Resignation of Mahesh M B as Other of the company w.e.f. July 31, 2026.",
+    "doc_id": "106717120",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Wonderla Holidays Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723756",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Allotment of shares'.",
+    "doc_id": "106723770",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"https://www.wonderla.com/investor-relations/shareholder-information?subSection=outcome-of-meetings\".",
+    "doc_id": "106723968",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation — Resignation of Gaurav Sondhi as Other of the company w.e.f. August 07, 2026.",
+    "doc_id": "106729021",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106729125",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — 'Show Cause Notice received from GST Authority'.",
+    "doc_id": "106753290",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Wonderla Holidays Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839413",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press release\".",
+    "doc_id": "106839513",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Appointment — Appointment of Mr Loluck Baby as Other of the company w.e.f. November 17, 2026.",
+    "doc_id": "106863592",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Wonderla Holidays runs large amusement and water parks for families, school and college groups and corporate guests in five cities: Kochi, Bengaluru, Hyderabad, Bhubaneswar and Chennai. It also runs resorts next to its Bengaluru park. About 70% of revenue comes from tickets and 30% from non-ticket spending such as food, retail and resorts. Resorts brought in Rs 19.1 crore of the Rs 359.2 crore H1 FY27 operating revenue, or about 5%. Sales for the last four quarters were Rs 630 crore.",
+  "new": [
+   {
+    "name": "Chennai Park (fifth park, largest in the portfolio)",
+    "kind": "geography",
+    "what": "Chennai is a large park on Old Mahabalipuram Road with 43 rides. It opened on 2 December 2025 after an investment of about Rs 611 crore. It takes the company into the Tamil Nadu market. It is already the main driver of growth: it accounted for about 73% of the Q2 FY27 increase in EBITDA and 58% of the H1 increase.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Opened to the public on 2 December 2025",
+    "numbers": {
+     "revenue_cr": 72.79,
+     "revenue_period": "H1 FY27 (Apr-Sep 2026)",
+     "share_of_sales_pct": 20.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 611,
+     "target": "Bangalore-level footfall 'should take about 3 years'; 'by the fourth year, it should be able to reach the potential of one of our larger parks like Bangalore'; optimal utilisation and sustainable profitability in '2 to 3 years'",
+     "market": null
+    },
+    "numbers_note": "Rs 7,279 lakh H1 FY27 revenue (P1) is divided by Rs 35,919.9 lakh operating revenue. Quarterly revenue was Rs 11.92 crore (Q3 FY26), Rs 29.50 crore (Q4 FY26), Rs 44.99 crore (Q1 FY27) and Rs 27.79 crore (Q2 FY27).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Chennai's four quarters add up to about Rs 114 crore, which is about 18% of last-four-quarter sales of Rs 630 crore. Its H1 FY27 revenue of Rs 73 crore already compares with Rs 104 crore at Bengaluru. Management targets Bengaluru-level footfall in 3-4 years, which would keep its share in the 10-25% band.",
+    "earnings_effect": "Chennai is in an investment phase. It added Rs 21.86 crore of EBITDA in Q1 FY27 and Rs 10.37 crore in Q2 FY27. However, depreciation of about Rs 45-50 crore a year flattened PAT in Q2. Management expects margins to settle at the 40-45% level of its established parks after 2-3 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "First, Chennai Park, Q2 welcomed 1.90 lakh visitors, contributed approximately INR28 crores in revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "And Chennai Park contributed about INR10.37 crores, accounting for about 73% of the EBITDA increase."
+     },
+     {
+      "doc": "T4",
+      "quote": "Importantly, we have been able to execute this project in about 21 months and with a total investment of roughly 600 crores, 611 crores."
+     }
+    ],
+    "watch": "Chennai is going through its first northeast monsoon, and Q2 ticket prices fell to Rs 948 because more visitors came in discounted groups. A full year of seasonality is still unproven."
+   },
+   {
+    "name": "Resorts business (THE ISLE and Terrea at Bengaluru)",
+    "kind": "business_line",
+    "what": "THE ISLE is a premium waterside resort that opened in 2025 next to the Bengaluru park. The older resort has been refurbished and is now marketed as Terrea, giving 123 keys in total. Resort revenue grew 92% in Q1 FY27 and 57% in Q2 FY27. Management says it will decide whether to add resorts at other parks after THE ISLE completes a full year, and it is also considering stand-alone resorts such as one in Goa.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "THE ISLE launched in 2025 (operations from May/June 2025)",
+    "numbers": {
+     "revenue_cr": 19.1,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 5.3,
+     "growth_pct": 72,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We are waiting for 1 full year of the new resort to complete, then we will take a call on where to expand it.'",
+     "market": null
+    },
+    "numbers_note": "Rs 1,910 lakh (P1) is converted to crore. The 5.3% share is set against H1 FY27 operating revenue. P2 notes 39 new ISLE key additions in Q1 FY27, while T4 already cited 123 keys in total.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The business is already about 5% of H1 FY27 revenue (Rs 19.1 crore of Rs 359 crore). Management has said it will not add keys in Bengaluru in the mid-term, so further growth depends on resorts at other parks that have not yet been decided.",
+    "earnings_effect": "Management calls the business 'very profitable' but does not disclose its EBITDA. It added Rs 4.71 crore of EBITDA growth in H1 FY27 and Rs 3.19 crore in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Resort business delivered strong revenue growth of 57% YoY to Rs. 882 lakhs in Q2 FY27"
+     },
+     {
+      "doc": "T2",
+      "quote": "But it's very profitable for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are waiting for 1 full year of the new resort to complete, then we will take a call on where to expand it."
+     }
+    ],
+    "watch": "Expansion beyond Bengaluru has not been decided, and Bengaluru capacity is capped in the mid-term."
+   },
+   {
+    "name": "Bhubaneswar small-format Tier-2 park",
+    "kind": "geography",
+    "what": "Bhubaneswar opened in 2024 on land leased from the government. It is the company's first small-format park in a Tier-2 city, and management calls it an experiment in building a category where no amusement parks existed. Footfall and revenue have been flat to down, and weather was blamed for the 20% fall in Q2 FY27 footfall.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commenced operations in 2024",
+    "numbers": {
+     "revenue_cr": 15.73,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 4.4,
+     "growth_pct": -3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 190,
+     "target": "'our first milestone is can we get to around 2.5 lakhs footfall in the coming financial year'; structural limit about 5 lakh visitors",
+     "market": null
+    },
+    "numbers_note": "Rs 1,573 lakh H1 FY27 revenue (P1). The capex of about Rs 190 crore was stated in T2.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue is Rs 15.7 crore in H1, about 4% of sales. Annual footfall is around 2 lakh, against a stated capacity of about 5 lakh and a medium-term goal of 3-3.2 lakh, so its share stays small.",
+    "earnings_effect": "In Q1 FY27 management said the park is already EBITDA positive. In Q3 FY26 the company said it had not yet broken even.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "See, Bhubaneswar for us, as far as we are concerned, it's like an experiment."
+     },
+     {
+      "doc": "T2",
+      "quote": "It's already EBITDA positive, so we're not really worried about it."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the Bhubaneswar park, it was completely weather-led."
+     }
+    ],
+    "watch": "Footfall and ticket prices are falling (Q2 FY27 footfall -20%, H1 ticket price -10%), and the Tier-2 model is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Heavy rain and cyclones on the east coast are disrupting footfall at Bhubaneswar, Hyderabad and Chennai.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There was a 900% growth in rains with about 20 out of 30 districts affected with extreme cyclones."
+   },
+   {
+    "condition": "Land acquisition and state-government approvals are delaying new parks; no new park has been announced since Chennai.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think partly it's bit from the government side, then partly because land acquisition is also very tricky. So both the things are constraints."
+   },
+   {
+    "condition": "Adoption of the new labour code produced a one-time charge of about Rs 8 crore in Q3 FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "The resultant one-time financial impact of Rs. 8 crore has been recognised and disclosed under exceptional item in line with the accounting standards."
+   },
+   {
+    "condition": "A GST show cause notice demands about Rs 15.73 crore; the company will contest it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F017",
+    "quote": "whereby a tax demand of Rs. 15,72,58,674/- (Rupees Fifteen Crore Seventy Two Lakhs Fifty Eight Thousand Six Hundred and Seventy Four only) has been raised by the GST Authority."
+   },
+   {
+    "condition": "Conflict in the Gulf is adding inflation to food and beverage costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There was a lot of inflationary pressure on our F&B."
+   }
+  ],
+  "summary": "The main new element is the Chennai park, which opened in December 2025 at a cost of about Rs 611 crore. It earned Rs 73 crore in H1 FY27, about 20% of revenue, and drove most of the 41-45% growth. Management expects it to reach Bengaluru-level footfall in about 3-4 years, which would keep it at 10-25% of sales. In the near term it depresses profit because it adds about Rs 45-50 crore a year of depreciation; Q2 FY27 PAT was only Rs 5 lakh despite 90% EBITDA growth. The Bengaluru resorts, led by THE ISLE, are a smaller adjacent line at about 5% of revenue, growing 57-92% and described as very profitable, but expansion to other parks is still undecided. The 2024 Bhubaneswar small-format park is about 4% of sales and is an unproven experiment, with footfall falling. Management says it is in talks with 3-4 state governments about further parks and expects to announce something before March 2027, but no new site has been signed. There are no orders, partnerships or acquisitions.",
+  "nothing_new_because": null
+ }
+}

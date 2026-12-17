@@ -189,17 +189,17 @@ From the documents:
 - *call of 4 Nov 2026* — “the material cost increase was almost 1.9%, and we have increased selling prices by 1.6%.”
 - *call of 4 Nov 2026* — “I think it's about 1.3%, 1.4% of the turnover.”
 
-**Across the industry** (2/3 Wheelers): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (2/3 Wheelers): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 28 Aug 2026 | CEO: announced, not yet effective | Peyman Kargar takes over from K N Radhakrishnan (internal); Director & Chief Executive Officer (D & CEO) in the rank of Whole Time Director and Key Managerial Personnel. moved to another role in the company or group | 80 |
 
-From the filings: “Peyman Kargar, who has more than three decades of international automotive leadership experience, has been appointed Director and Chief Executive Officer of TVS Motor Company, effective January 27, 2027.”
+From the filings: “TVS Motor Company, part of TVS VENU and a leading global manufacturer of two and three- wheelers, today announced the appointment of Peyman Kargar as Director and Chief Executive Officer, effective January 27, 2027.”
 
 ## A newer company
 

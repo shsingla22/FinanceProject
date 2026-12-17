@@ -116,7 +116,7 @@ From the documents:
 - *call of 11 Nov 2026* — “A secondary market in India that is nascent and, therefore, an opportunity for us to be a first.”
 - *call of 17 Sep 2026* — “In last quarter of previous financial year, which is March 2026, the financial markets were at quite low, and there was a multiple re-ratings happening in the markets, which kind of impacted the Q4 March 2026 performance from the performance income perspective.”
 
-**Across the industry** (Asset Management Company): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Asset Management Company): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

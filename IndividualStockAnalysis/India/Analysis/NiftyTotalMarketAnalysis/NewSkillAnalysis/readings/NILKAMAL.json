@@ -1,0 +1,638 @@
+{
+ "symbol": "NILKAMAL",
+ "stamp": "817f5b6781bc78db94af67d70481af63",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:53",
+ "usage": {
+  "input": 94025,
+  "output": 10411,
+  "seconds": 80
+ },
+ "cost_usd": 0.58432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3873.0,
+   "sales_prev_ttm_cr": 3599.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1126.0,
+   "sales_growth_latest_quarter": 0.16322314049586772,
+   "opm_pct": 12.0,
+   "industry": "Plastic Products - Consumer",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1040
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106451012",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 31st December, 2025'.",
+    "doc_id": "106489066",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106505128",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Nilkamal Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521379",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".",
+    "doc_id": "106521384",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577264",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Newspaper advertisement regarding Special Window for Re-lodgement of Transfer Requests of Physical Shares.",
+    "doc_id": "106579188",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Nilkamal Limited has informed the Exchange Newspaper advertisement regarding Second 100 Days Campaign Saksham Niveshak .",
+    "doc_id": "106579593",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended March 31, 2026.'.",
+    "doc_id": "106580430",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Cessation — Cessation of Mr Murtaza Taherbhai Manglorwala as Associate Vice President - Category Management, Furniture Division of the company w.e.f. Jun 15, 2026.",
+    "doc_id": "106620434",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Nilkamal Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622397",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release on FY26 Results\".",
+    "doc_id": "106622411",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Record date for the payment of Final dividend for the Financial Year 2025-26.",
+    "doc_id": "106624946",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Newspaper advertisement regarding Special Window for Re-lodgement of Transfer Requests of Physical Shares",
+    "doc_id": "106660716",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Newspaper Advertisement for 40th Annual General Meeting to be held on July 17, 2026.",
+    "doc_id": "106667826",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Newspaper Advertisement for 40th Annual General Meeting to be held on July 17, 2026.",
+    "doc_id": "106670796",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Intimation of Closure of Trading Window.",
+    "doc_id": "106676808",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended June 30, 2026.",
+    "doc_id": "106692286",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Summary of Proceeding and Voting Results of the 40th Annual General Meeting of the Company.",
+    "doc_id": "106701711",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Chairman Statement made at the 40th Annual General Meeting of the Company, held on Friday, July 17, 2026.",
+    "doc_id": "106701747",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Nilkamal Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720616",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \" Press Release on Q1 FY26 Results\".",
+    "doc_id": "106720619",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106777822",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — Nilkamal Limited has sumitted Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 30th September, 2026.",
+    "doc_id": "106808335",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Resignation of Senior Management Personnel.",
+    "doc_id": "106832730",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Resignation of Senior Management Personnel.",
+    "doc_id": "106833042",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106833058",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Nilkamal Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834057",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026,",
+    "doc_id": "106834063",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106877798",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106882571",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nilkamal makes and sells plastic material-handling products: crates, bins, pallets, racking, insulated boxes, waste-management and road-safety products. It also sells moulded plastic furniture, wood and metal furniture for homes, offices, schools and hospitals (EDGE), mattresses and polyurethane foam (Nilkamal Sleep), rigid plastic packaging and BubbleGUARD protective packaging, and runs a furniture retail chain (Nilkamal Homes) and e-commerce. Consolidated revenue from operations for FY2025-26 was about ₹3,778 crore, 14% above the previous year. Material Handling is described as the largest established business. The documents give no rupee split by segment, but they state that non-plastic home furniture, mattress and foam together now contribute more to sales than plastic furniture. Sales in the latest quarter (to September 2026) were ₹1,126 crore, up 16.3% on the same quarter a year earlier, at a 12% operating margin.",
+  "new": [
+   {
+    "name": "Polyurethane (PUF) slab-stock foam business",
+    "kind": "business_line",
+    "what": "Nilkamal commissioned an in-house polyurethane foam plant at Hosur. The foam goes into its own mattresses, sofas and chairs, and is also sold to outside buyers through distributors and furniture or mattress makers in South India. Revenue roughly tripled in FY26 and new grades were launched. Management calls FY26 a scale-up year and FY27 a year of consolidation and margin discipline.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Foam plant described as newly commissioned; FY2025-26 was its scale-up year",
+    "numbers": {
+     "revenue_cr": 38,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 1.0,
+     "growth_pct": 198,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY 26-27 will be a consolidation and margin discipline year under volatile input conditions",
+     "market": "India slab stock foam market growing at 8-10% CAGR, with South India contributing a 30% share"
+    },
+    "numbers_note": "The share of sales is ₹38 crore against consolidated FY26 revenue of about ₹3,778 crore. No capex figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue is ₹38 crore, about 1% of FY26 sales and about 1% of trailing sales of ₹3,873 crore. Sales are confined to South India, and management guides to consolidation rather than expansion in FY27.",
+    "earnings_effect": "Management warns that margins may face short-term pressure from TDI/polyol price swings and competition from unorganised players. Captive foam is expected to improve yields and costs in furniture and mattresses.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our revenue in FY2025-26 was Rs. 38 crores with 198 % growth YoY."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our newly commissioned foam manufacturing facility ramped up strongly, reaching production of nearly 4,000 tonnes"
+     },
+     {
+      "doc": "R1",
+      "quote": "Overall FY 25-26 was a scale up year; FY 26-27 will be a consolidation and margin discipline year under volatile input conditions."
+     }
+    ],
+    "watch": "It is a commodity business exposed to petrochemical input prices and regional price competition, and it is still South-India only."
+   },
+   {
+    "name": "Rigid plastic packaging (containers, bottles, jars)",
+    "kind": "business_line",
+    "what": "Nilkamal has diversified into primary rigid plastic packaging using new all-electric injection-moulding machines at Puducherry, with in-mould labelling. Capacity utilisation there has passed 60%, several products were co-developed with customers, and production has also started at the Noida unit. Management says the business is positioned to scale from FY2026-27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Puducherry plant ramping during FY2025-26; Noida production commenced during the year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The business is well-positioned to scale from FY 2026-27.",
+     "market": "Expanding packaged food demand; PLI schemes for food processing and pharmaceuticals"
+    },
+    "numbers_note": "No revenue, capacity or capex figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only a utilisation figure (over 60% at Puducherry), with no revenue or capacity in rupees to size the business against ₹3,873 crore of sales.",
+    "earnings_effect": "Not stated, beyond energy savings from the all-electric machines.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Nilkamal has diversified into primary rigid plastic packaging, offering containers, bottles, jars, and custom-moulded solutions."
+     },
+     {
+      "doc": "R1",
+      "quote": "Operations are gradually scaling up at Puducherry with capacity utilization surpassing 60%."
+     },
+     {
+      "doc": "R1",
+      "quote": "The business is well-positioned to scale from FY 2026-27."
+     }
+    ],
+    "watch": "There is no disclosed revenue yet, and packaging is a competitive, polymer-price-sensitive market where customer approvals take time."
+   },
+   {
+    "name": "Nilkamal Sleep mattresses",
+    "kind": "product",
+    "what": "Nilkamal sells mattresses under several brands, including Luxuria, Couple Pro, Health Pro, Deep Sleep and Comfort, and launched new lines such as Comfi Spine and Ortho Rest. The mattress trade division grew 53% in FY26 and added more than 820 channel partners. Capacity is being expanded at all four mattress plants. Together with non-plastic furniture and foam, mattresses now outsell plastic furniture.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older business, now scaling; FY2025-26 described as a defining phase",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 53,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our ambition is clear to scale aggressively while building a sustainable and leadership-driven mattress business",
+     "market": null
+    },
+    "numbers_note": "The 53% growth refers to the mattress Trade Division only. No rupee revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only that non-plastic home furniture, mattress and foam together now exceed plastic furniture in sales. There is no separate mattress revenue to size it against ₹3,873 crore.",
+    "earnings_effect": "Not stated. The market is described as competitive and price-sensitive.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With the addition of 820+ new channel partners, expansion to 2000+ direct partners, and a presence across 3500+ retail counters, we have built a robust and future-ready distribution ecosystem."
+     },
+     {
+      "doc": "R1",
+      "quote": "For the first time, non-plastic home furniture, mattress and foam products, have surpassed plastic furniture in their contribution to overall sales."
+     }
+    ],
+    "watch": "Growth is being bought through a crowded, price-competitive market, and profitability is not disclosed."
+   },
+   {
+    "name": "Automated ready-to-assemble furniture line (backward integration)",
+    "kind": "capacity",
+    "what": "Nilkamal set up a highly automated ready-to-assemble furniture line as part of backward integration in furniture. It processed over 360,000 boards in FY26, 20% more than the year before. Management expects better yields, quality, throughput and cost efficiency from it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Investments made over the past two years, now in production",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 20% growth is in boards processed (volume), not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a volume figure (360,000 boards) is stated, with no revenue attached.",
+    "earnings_effect": "Expected to drive improved material yields, higher throughput, optimised inventory and overall cost efficiencies.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In the Furniture segment, we have undertaken meaningful backward integration, including the establishment of a highly automated ready-to-assemble furniture line, as well as in-house polyurethane foam manufacturing for mattresses, sofas, and chairs."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year, we processed over 360,000 boards in our ready furniture segment, delivering 20% growth."
+     }
+    ],
+    "watch": "The cost benefits are stated as expectations, not yet shown in margins."
+   },
+   {
+    "name": "EDGE healthcare furniture (via acquired startup)",
+    "kind": "acquisition",
+    "what": "Nilkamal's B2B furniture brand EDGE bought a healthcare furniture startup at the start of FY26 to serve hospital chains, clinics and day-care centres. In its first year the business installed over 2,500 beds and won multi-year rate contracts. EDGE as a whole grew 14% and says its order book is expanding.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Start of FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "EDGE is well positioned to deliver sustained and profitable growth over the medium term.",
+     "market": null
+    },
+    "numbers_note": "No acquisition price or revenue is given. The 14% growth refers to EDGE as a whole.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order-book figures are given for healthcare or for EDGE.",
+    "earnings_effect": "Not stated for healthcare. A shift toward private institutions is expected to improve working-capital cycles.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "At the start of FY 2025-26, EDGE expanded its presence in the healthcare segment through the acquisition of a healthcare furniture startup."
+     },
+     {
+      "doc": "R1",
+      "quote": "In its first year of operations, the business successfully executed multiple projects, delivering and installing over 2,500 beds, while also onboarding several prestigious clients and securing multi-year rate contracts."
+     }
+    ],
+    "watch": "This is project business with no disclosed size; the acquired startup's scale and margins are unknown."
+   },
+   {
+    "name": "Defence products (plastic ammunition boxes, precision plastic components)",
+    "kind": "customer_class",
+    "what": "Nilkamal worked with the Defence Department to develop plastic replacements for wooden ammunition boxes and military storage containers. EDGE's recent investments are said to support precision-engineered plastic components for defence uses. No sales are reported.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Development only; no orders or revenue are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company collaborated with the Defence Department to develop plastic alternatives for conventional wooden ammunition boxes and military storage containers."
+     }
+    ],
+    "watch": "There are no disclosed orders, and defence procurement is slow and lumpy."
+   },
+   {
+    "name": "Nilkamal Homes retail brand and customisable furniture",
+    "kind": "business_line",
+    "what": "Nilkamal Homes is the company's furniture and décor retail brand and has just completed its first full year. It operates 101 stores, added 8 franchise (FOFO) stores and plans 23 more. It introduced customisable furniture, which the company calls an industry first in India, and reports strong same-store growth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26 was its first full year of operations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "plans to further strengthen its presence with 23 new stores in the coming year across a mix of COCO and FOFO formats",
+     "market": null
+    },
+    "numbers_note": "No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only store counts are given (101 stores, 23 planned), with no revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Nilkamal Homes, the Company’s furniture and décor retail brand, completed its first full year of operations, marking an important milestone in its growth journey."
+     },
+     {
+      "doc": "R1",
+      "quote": "Presently operating through 101 Stores."
+     }
+    ],
+    "watch": "Retail economics are undisclosed, and changing BIS norms for imports affect sourcing of products."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Supply and installation of over 2,500 hospital beds, plus multi-year rate contracts, by the newly acquired EDGE healthcare business",
+    "customer": "Hospital chains, clinics and day-care centres (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "In its first year of operations, the business successfully executed multiple projects, delivering and installing over 2,500 beds, while also onboarding several prestigious clients and securing multi-year rate contracts."
+   },
+   {
+    "date": null,
+    "what": "Supply and installation of over 9,000 seats at two stadiums in Assam; EDGE says it is now focusing on large sporting and infrastructure projects",
+    "customer": "Two major stadiums in Assam (not named)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "The business also strengthened its presence in large-scale institutional projects, having successfully supplied and installed over 9,000 seats across two major stadiums in Assam."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "An unnamed healthcare furniture startup",
+    "what": "Acquired by the EDGE division at the start of FY2025-26",
+    "opens": "Hospital and clinic furniture, including beds, for healthcare customers",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "At the start of FY 2025-26, EDGE expanded its presence in the healthcare segment through the acquisition of a healthcare furniture startup."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Defence Department",
+    "what": "Joint development of plastic alternatives to wooden ammunition boxes and military storage containers",
+    "opens": "Defence as a customer class for engineered plastic products",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company collaborated with the Defence Department to develop plastic alternatives for conventional wooden ammunition boxes and military storage containers."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Microsoft",
+    "what": "Conversational commerce for the e-commerce business",
+    "opens": "AI and chat-based selling, including WhatsApp product discovery",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company further leveraged technology to establish clear business differentiators, notably by enabling conversational commerce in collaboration with Microsoft and launching WhatsApp-based product discovery."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Strait of Hormuz blockade from 28 February 2026 pushed polypropylene and polyethylene prices up by as much as 45% within three weeks. This forced price increases and temporarily hurt demand.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "A notable inflection point was the blockade of the Strait of Hormuz on 28th February 2026, which led to a sharp escalation in raw material prices."
+   },
+   {
+    "condition": "The new Wage Code is expected to raise cost structures across industries.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Additionally, the recent introduction of the Wage Code is expected to further elevate cost structures across industries."
+   },
+   {
+    "condition": "Growth in Grade A warehousing, PLI-driven factory capacity and quick-commerce dark stores is lifting demand for material-handling products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Rapid expansion of quick-commerce dark-store networks"
+   },
+   {
+    "condition": "Changing BIS norms on imported furniture create supply constraints that domestic manufacturers can exploit.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "While in-house manufacturing provides a competitive advantage, evolving BIS norms for imports present both challenges and opportunities."
+   },
+   {
+    "condition": "Price competition from regional and unorganised foam makers is rising.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Price competition from regional/unorganised players also increasing day by day."
+   }
+  ],
+  "summary": "Nilkamal is moving beyond its plastic roots into foam, rigid packaging, mattresses, factory-made furniture, healthcare furniture and retail. The company says non-plastic home furniture, mattress and foam together now outsell plastic furniture. The only new line with a stated revenue is polyurethane foam, at ₹38 crore in FY26 (up 198%, about 1% of sales), and management guides FY27 to consolidation, so it is unlikely to exceed 2% of sales soon. Rigid packaging is running above 60% utilisation at Puducherry and has started at Noida, but no revenue is disclosed. Mattresses (trade division up 53%) and the automated ready-to-assemble furniture line are scaling, also without disclosed revenue, so their future share of the ₹3,873 crore sales base cannot be sized. The healthcare furniture acquisition (2,500 beds installed) and defence product development are early. On earnings, management expects backward integration to cut costs, but the 45% jump in polymer prices after the Hormuz blockade and the Wage Code are near-term headwinds, and foam margins may be squeezed. There are inconsistencies and gaps: the management commentary claims 18% revenue growth while the Board's Report gives 14%, and the FY27 quarterly results are filed only as headlines, so the profitability of the new lines remains unproven.",
+  "nothing_new_because": null
+ }
+}

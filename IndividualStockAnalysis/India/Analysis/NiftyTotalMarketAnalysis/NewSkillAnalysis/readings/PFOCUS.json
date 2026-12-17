@@ -1,0 +1,1098 @@
+{
+ "symbol": "PFOCUS",
+ "stamp": "61c02a860efb2b8f2afcec96962b8e7c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:08:37",
+ "usage": {
+  "input": 74830,
+  "output": 10013,
+  "seconds": 78
+ },
+ "cost_usd": 0.49957999999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5287.0,
+   "sales_prev_ttm_cr": 3972.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1429.0,
+   "sales_growth_latest_quarter": 0.34684260131950984,
+   "opm_pct": 27.0,
+   "industry": "Media & Entertainment",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 320
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-02",
+    "title": "Investor presentation",
+    "doc_id": "106877077",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-29",
+    "title": "Investor presentation",
+    "doc_id": "106799323",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on November 12, 2025.",
+    "doc_id": "106440590",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Prime Focus Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440598",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Ms Shalini Govil Pai as an Additional Non- Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106440747",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Resignation — Resignation of Merzin Darayus Tavaria as Non- Executive Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106440748",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Resignation — Resignation of Nishant Avinash Fadia as Chief Financial Officer of the company w.e.f. November 12, 2025.",
+    "doc_id": "106440749",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Vikas Rathee as Chief Financial Officer of the company w.e.f. November 13, 2025.",
+    "doc_id": "106440750",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of Nishant Avinash Fadia as Additonal Non- Executive Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106440751",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled Prime Focus Limited Expands Board and Appoints New CFO \".",
+    "doc_id": "106440754",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Intimation of receipt of the Trading Approval from the Stock Exchanges pursuant to Regulation 30 of the SEBI (LODR) for trading of 46,26,68,572 fully paid up Equity Shares of Re.1/- each, allotted to a preferential basis",
+    "doc_id": "106450260",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "News Verification — The Exchange has sought clarification from Prime Focus Limited with respect to recent news item captioned ELP advises Prime Focus on &#8377;5,552 crore strategic acquisition and hybrid preferential issue. The response from the Company is awaited.",
+    "doc_id": "106465037",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "News Verification — The Exchange has sought clarification from Prime Focus Limited with respect to recent news item captioned ELP advises Prime Focus on &#8377;5,552 crore strategic acquisition and hybrid preferential issue. The response from the Company is attached.",
+    "doc_id": "106465126",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Diversification/Disinvestment — Update on divestment of equity shareholding of Brahma AI India Technologies Private Limited, subsidiary of the Company to DNEG S.a.r.l., a material subsidiary of the company.",
+    "doc_id": "106465370",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Diversification/Disinvestment — Update on divestment of equity shareholding of Prime Focus Studios Private Limited, Subsidiary of the Company to DNEG S.a.r.l., a material subsidiary of the company.",
+    "doc_id": "106468683",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Incorporation — Incorporation of a Subsidiary (indirect).",
+    "doc_id": "106481645",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Mr Björgólfur Thor Björgólfsson as Non- Executive Director of the company w.e.f. January 02, 2026.",
+    "doc_id": "106486113",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 as amended, in respect of conversion of Statutory Auditor's Firm into a LLP",
+    "doc_id": "106497696",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on January 27, 2026.",
+    "doc_id": "106508844",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Prime Focus Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508859",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — 'Details of Key Managerial Personnel authorised to determine the materiality of an event or information.'",
+    "doc_id": "106508862",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Investor Presentation Q3 FY26",
+    "doc_id": "106510510",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Ms Shalini Govil Pai as Non- Executive Independent Director of the company w.e.f. November 12, 2025.",
+    "doc_id": "106524512",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Nishant Avinash Fadia as Non- Executive Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106524513",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr Bjorgolfur Thor Bjorgolfsson as Non- Executive Director of the company w.e.f. January 02, 2026.",
+    "doc_id": "106524514",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Prime Focus BRAHMA AI To Collaborate With Google Cloud To Scale High-Fidelity, Interactive Digital Humans for Global Enterprises \".",
+    "doc_id": "106554417",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release (Revised) — a revised press release dated March 11, 2026, titled \"Prime Focus BRAHMA AI To Collaborate With Google Cloud To Scale High-Fidelity, Interactive Digital Humans for Global Enterprises \".",
+    "doc_id": "106554444",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106573666",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106573667",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573672",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106577602",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106577603",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Intimation regarding oral pronouncement by NCLT, Mumbai Bench filed under Section 7 of the Insolvency and Bankruptcy Code, 2016",
+    "doc_id": "106612940",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Update on CIRP proceedings Appellate proceedings before the Hon ble National Company Law Appellate Tribunal ( NCLAT ) in Comp. App. (AT) (Ins.) 850 of 2026",
+    "doc_id": "106614590",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — updates on orders of NCLT and NCLAT.",
+    "doc_id": "106615408",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — Update on appellate proceedings before the Hon ble NCLAT in Comp. App. (AT) (Ins.) No. 850 of 2026",
+    "doc_id": "106617326",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Stay of NCLT order for CIRP - Update on appellate proceedings before the Hon ble NCLAT in Comp. App. (AT) (Ins.) No. 850 of 2026",
+    "doc_id": "106619395",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — update on appellate proceedings before the Hon ble NCLAT in Comp. App. (AT) (Ins.) No. 850 of 2026-compliance with deposit direction.",
+    "doc_id": "106630708",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Update on Supreme Court order dated May 25, 2026 in Civil Appeal No. 7946 of 2026 and NCLAT proceedings in relation to Comp. App. (AT) (Ins.) No. 850 of 2026",
+    "doc_id": "106643755",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Prime Focus Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646308",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Investor Presentation Q4 & FY 2026",
+    "doc_id": "106646342",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Acquisition — Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended in respect of acquisition of shares",
+    "doc_id": "106678630",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Closure of Corporate Insolvency Resolution Process (\"CIRP\") and discharge of the Interim Resolution Professional (\"IRP\") pursuant to the oral pronouncement of the Hon'ble NCLAT dated July 10, 2026, in Comp. App. (AT) (Ins.) No. 850 of 2026",
+    "doc_id": "106694877",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Update on written orders dated July 9, 2026 and July 10, 2026 passed by the Hon ble NCLAT in Comp. App. (AT) (Ins.) No. 850 of 2026 in relation to closure of corporate insolvency resolution process ( CIRP ) of the Company",
+    "doc_id": "106697928",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Sale or disposal — voluntary liquidation of a subsidiary company.",
+    "doc_id": "106706823",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Disposal of the Suit filed against Reliance Alpha Services Private Limited and others Commercial Suit No. 104 of 2025",
+    "doc_id": "106726360",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Prime Focus Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730053",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106730086",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026.",
+    "doc_id": "106730087",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106730094",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106730095",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Appointment — change in designation of Mr . Namit Malhotra as Whole Time Director and Key Managerial Personnel of the company w.e.f. August 07, 2026.",
+    "doc_id": "106730096",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — 'Details of Key Managerial Personnel authorised to determine the materiality of an event or information.'",
+    "doc_id": "106730104",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Investor Presentation Q1 FY 2027",
+    "doc_id": "106730165",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Acquisition — Incorporation of a Subsidiary (indirect).",
+    "doc_id": "106757959",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106770500",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026.",
+    "doc_id": "106770501",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Business Responsibility and Sustainability Report ( BRSR ) for the Financial Year 2025-26.'.",
+    "doc_id": "106773611",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Intimation regarding dispatch of physical letter(s) to the members whose email address(es) are not registered.",
+    "doc_id": "106776659",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106788573",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106788574",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106788575",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"PRIME FOCUS-BACKED BRAHMA AI RAISES $150 MILLION AT $2 BILLION VALUATION\".",
+    "doc_id": "106788576",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"BRAHMA RAISES AI $150 MILLION ROUND LED BY MULTIPLES\".",
+    "doc_id": "106788577",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr Namit Malhotra as Executive Director of the company w.e.f. August 07, 2026.",
+    "doc_id": "106803759",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Increase in Authorised Capital — increase in Authorised Capital",
+    "doc_id": "106803760",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106803761",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106803762",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Others — Others",
+    "doc_id": "106803763",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "News Verification — The Exchange has sought clarification from Prime Focus Limited with respect to recent news item captioned Prime Focus shares tank 8% after Income Tax raids at Mumbai offices: Exclusive. The response from the Company is awaited.",
+    "doc_id": "106809347",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "News Verification — The Exchange has sought clarification from Prime Focus Limited with respect to recent news item captioned Prime Focus shares tank 8% after Income Tax raids at Mumbai offices: Exclusive. The response from the Company is attached.",
+    "doc_id": "106809749",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on search and seizure proceedings by the Income Tax Department",
+    "doc_id": "106816669",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106819340",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended in respect of acquisition of shares",
+    "doc_id": "106848615",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Prime Focus Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860105",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — Investor Presentation Q2 & H1 FY 2027",
+    "doc_id": "106861620",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Prime Focus Company DNEG Announces Technology Partnership With Meta To Deliver 3D Movie Titles for Meta VR Glasses\".",
+    "doc_id": "106864167",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Resignation — resignation of Mr. Bjorgolfur Thor Bjorgolfsson as Non-Executive Director of the company w.e.f. December 09, 2026.",
+    "doc_id": "106884005",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106884006",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106884056",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Sale or disposal — Update under Regulation 30 - Multiples transaction and amendments to share purchase agreements for the transfer of shares .",
+    "doc_id": "106885735",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Acquisition — Update under Regulation 30 -Multiples transaction and amendments to share purchase agreements for the transfer of shares .",
+    "doc_id": "106885736",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Bonus — Outcome of Board Meeting held on Saturday, December 12, 2026 pursuant toRegulation 30 of Securities and Exchange Board of India (Listing Obligations andDisclosure Requirements) Regulations, 2015 (SEBI LODR Regulations)",
+    "doc_id": "106885746",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106885748",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106885749",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106885800",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Cessation — Cessation of Mr S Devarajan as Independent Director of the company w.e.f. December 13, 2026. He has completed his second consecutive term as an Independent Director of the Company with effect from closure of business hours on Sunday, December 13, 2026,",
+    "doc_id": "106885801",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106887795",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106887796",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Prime Focus is a global provider of visual effects (VFX), animation, stereo 3D conversion and related creative services to Hollywood studios, streaming platforms and broadcasters, delivered mainly through its subsidiary DNEG. It also co-invests in and produces films through Prime Focus Studios, and it has built an AI content platform, BRAHMA AI. BRAHMA AI stopped being a subsidiary on 11 December 2026 and is now held as an associate. About 94% of revenue is earned outside India, and about 76% of its 10,500+ employees are based in India. The documents give total revenue (FY26 ₹4,676 crore, H1 FY27 ₹2,696 crore) but no split of sales by segment.",
+  "new": [
+   {
+    "name": "BRAHMA AI enterprise content platform (now deconsolidated)",
+    "kind": "technology",
+    "what": "BRAHMA AI is an AI-native platform for enterprise audiovisual content. It covers AI media asset management (CORE), AI content creation (STUDIO, including ATMAN digital humans and VAANI voice AI) and production R&D (LABS). It has 19 patents (14 granted, 5 pending), customers in sports, broadcasting, healthcare and advertising, and a Google Cloud partnership. In September 2026 it raised $150M at a $2B post-money valuation. On 11 December 2026 it ceased to be a step-down subsidiary. PFL keeps a 65.67% economic interest but only 24.99% of the votes.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "PFL backed its inception in 2024; Metaphysic was acquired in 2024; the fundraise was announced on 23 September 2026; deconsolidation took effect on 11 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1275,
+     "capex_cr": null,
+     "target": "Capital to be used to grow the business multifold: scale, expand into sports, healthcare and advertising, globalise",
+     "market": "Addressable market for AI-led content management and creation platforms of $175-200B (content management) and $55-60B (content creation), per Redseer"
+    },
+    "numbers_note": "order_value_cr is the $150M fundraise into BRAHMA AI, not revenue. It is converted at an assumed ₹85 per US$, giving about ₹1,275 crore; the documents state no rate. The $2B post-money valuation is about ₹17,000 crore at the same rate. The documents give no BRAHMA revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no BRAHMA revenue. Since 11 December 2026 it is an associate, so its sales should no longer appear in PFL's consolidated sales; only a share of its profit or loss would.",
+    "earnings_effect": "This has been an investment phase. D&A rose because of amortisation of R&D capitalised for BRAHMA AI. After deconsolidation, BRAHMA's results move to the share of associate profit or loss.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "BRAHMA AI raises $150M at a $2B post-money valuation"
+     },
+     {
+      "doc": "F079",
+      "quote": "As a result, DNEG Holdings’ voting rights in BHL are capped at 24.99% of BHL’s total voting capital and accordingly, BHL has ceased to be a step-down subsidiary of the Company with effect from that date."
+     },
+     {
+      "doc": "P1",
+      "quote": "Increase in D&A driven by amortization of higher R&D capitalization on account of BRAHMA AI"
+     }
+    ],
+    "watch": "BRAHMA's revenue scale and profitability are undisclosed, and deconsolidation removes it from reported sales, so its value to PFL shareholders depends on an unlisted valuation."
+   },
+   {
+    "name": "Prime Focus Studios content investment and production (Ramayana franchise)",
+    "kind": "business_line",
+    "what": "Prime Focus Studios takes minority equity stakes in films and in return wins the related VFX or animation services work. The model started with The Garfield Movie, where a $21.5M investment earned an ROI of 50%+. The largest project is Ramayana, which has grossed ₹1,855 crore+ at the worldwide box office (as of 30 November 2026), with Part Two in production. A slate of co-productions follows, including Angry Birds 3, CocoMelon and Talking Tom.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2023 (first investment, The Garfield Movie, US release May 2024)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Services contract size is typically 2-3x the investment quantum",
+     "market": null
+    },
+    "numbers_note": "Content investments were ₹555 crore on the balance sheet as of September 2026. The ₹1,855 crore+ figure is the film's box office gross, not PFL revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not separate Studios revenue or investment returns. They state only that services contracts typically run 2-3x the investment, and that content investments stood at ₹555 crore against TTM sales of ₹5,287 crore.",
+    "earnings_effect": "The company describes these investments as risk-hedged and cash accretive. However, working capital rose sharply (net working capital of ₹3,361 crore), partly because of Ramayana-related investment.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Services contract size is typically 2-3x the investment quantum"
+     },
+     {
+      "doc": "P1",
+      "quote": "Two-part cinematic franchise as the foundation, with Part Two confirmed and in production"
+     },
+     {
+      "doc": "P1",
+      "quote": "NWC elevated in recent years due to working capital tied up in receivables and investment associated with Ramayana"
+     }
+    ],
+    "watch": "Box office results are uncertain and the cash is tied up until release, which has already pushed working capital and net debt higher."
+   },
+   {
+    "name": "DNEG Games (game development)",
+    "kind": "business_line",
+    "what": "DNEG Games is a new game development studio. Its first project, 'Ramayana: The Path of Dharma', is produced by Prime Focus Studios as part of the Ramayana transmedia universe. It opens a market adjacent to the company's VFX and animation skills.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Shown as a new growth vector in the December 2026 presentation; no start date is given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global gaming market revenue of $200-210B growing at a 4.0-5.0% CAGR over CY2025-30P, per Redseer"
+    },
+    "numbers_note": "The gaming market figure is read from a chart and labelled with some uncertainty.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, budget or launch date for the game.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "DNEG Games is a games development studio that brings together visual storytelling with technology to create gaming experiences"
+     },
+     {
+      "doc": "P1",
+      "quote": "Its first project, ‘Ramayana: The Path of Dharma’, will form part of the expansive transmedia universe around the film series"
+     }
+    ],
+    "watch": "It has a single unreleased title and no stated revenue model."
+   },
+   {
+    "name": "DNEG IXP immersive experiences",
+    "kind": "business_line",
+    "what": "DNEG IXP creates media for theme-park rides, virtual concerts and installations. Its work on 'Harry Potter and the Battle at the Ministry' contributed to a 2026 THEA Award. It is currently working on two full-length digital concerts.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Presented as a new growth vector in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global VFX spend in immersive experiences of $200-250M (current market), per Redseer"
+    },
+    "numbers_note": "The market is stated in $M and is small against company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue. The whole current immersive VFX market is stated at $200-250M.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Currently working on two full-length digital concerts including with a leading Swedish entertainment company for a famed rock band"
+     }
+    ],
+    "watch": "The addressable market is small and the documents give no project values."
+   },
+   {
+    "name": "Ánima Kitchent (Spanish animation studio) and SETT co-production plan",
+    "kind": "acquisition",
+    "what": "In June 2026, Double Negative Films acquired a stake in Ánima Kitchent Canarias, a Spanish animation studio, and raised it by a further 2.41% in November 2026. Alongside this, PFL partnered with Spain's SETT fund to produce at least three animated features, and PFL's animation arm is to receive a multi-year services contract for the movies.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2026",
+    "numbers": {
+     "revenue_cr": 92,
+     "revenue_period": "target's turnover per acquisition filing",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 850,
+     "capex_cr": null,
+     "target": "initial plan to produce at least three animated feature films representing $100M+ of production volume",
+     "market": null
+    },
+    "numbers_note": "The $100M+ production volume is converted at an assumed ₹85 per US$, giving about ₹850 crore; this is production volume, not PFL revenue. The H1 FY27 share of profit of ₹2 crore 'on account of Anima Kitchent' indicates it is accounted as a JV or associate, not consolidated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Ánima's turnover of ₹92 crore is about 1.7% of TTM sales of ₹5,287 crore, and it appears to be equity-accounted. The services contract value is not stated.",
+    "earnings_effect": "Ánima reported a PAT of ₹11 crore. Its share of profit in H1 FY27 was ₹2 crore.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "b) Turnover: Rs. 92 crore"
+     },
+     {
+      "doc": "P1",
+      "quote": "PFL also announced a partnership with Spain’s SETT fund with an initial plan to produce at least three animated feature films representing $100M+ of production volume"
+     },
+     {
+      "doc": "P2",
+      "quote": "Prime Focus’ animation arm to also enter into a multi-year services contract for the movies"
+     }
+    ],
+    "watch": "The value of the services contract to PFL and the timing of the films are not stated."
+   },
+   {
+    "name": "Meta technology partnership for 3D titles on VR glasses",
+    "kind": "partnership",
+    "what": "DNEG announced a technology partnership with Meta to deliver 3D movie titles for Meta VR glasses. This extends its stereo 3D conversion skills to a new device platform and customer.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "17 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the press release title is available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no value or volume.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F075",
+      "quote": "Prime Focus Company DNEG Announces Technology Partnership With Meta To Deliver 3D Movie Titles for Meta VR Glasses"
+     }
+    ],
+    "watch": "The terms and the revenue model are unknown."
+   },
+   {
+    "name": "New delivery geographies: Australia and Abu Dhabi",
+    "kind": "geography",
+    "what": "Capex in FY26 and H1 FY27 went in part to expanding into Australia (a Sydney location) and other locations. In August 2026, DNEG incorporated DNEG Middle East FZ LLC in Abu Dhabi. The company says this footprint lets it use tax incentives in production hubs.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY26 to August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total capex was ₹532 crore in FY26, not split by location.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capex specific to these sites.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "FY26 and H1’FY27 investments focused on R&D and building out the tech platform for BRAHMA AI, upgrading the tech infrastructure and facilities for creative services, and expanding into Australia and other locations"
+     }
+    ],
+    "watch": "These are more sites of the same service, so they mainly add capacity rather than a new market."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Exclusive animation provider on the sequel 'The Garfield Movie 2'",
+    "customer": "Alcon Entertainment (co-producer)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "The sequel - ‘The Garfield Movie 2’ - is already in development and PFL will be the exclusive Animation provider"
+   },
+   {
+    "date": "2026-06-27",
+    "what": "Multi-year animation services contract for the films of the Ánima Kitchent / SETT slate",
+    "customer": "Ánima Kitchent / SETT co-productions",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Prime Focus’ animation arm to also enter into a multi-year services contract for the movies"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5797,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "contracted and confirmed work of c.$682M"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-23",
+    "kind": "partnership",
+    "with": "Multiples Alternate Asset Management and other investors",
+    "what": "$150M investment in BRAHMA AI for 7.5% at a $2B valuation; PFL's voting interest falls to 24.99%",
+    "opens": "External capital and an independent growth path for BRAHMA AI; deconsolidation into an associate",
+    "value_cr": 1275,
+    "doc": "P1",
+    "quote": "BRAHMA AI raises $150M at a $2B post-money valuation"
+   },
+   {
+    "date": "2026-03-11",
+    "kind": "technology_tie_up",
+    "with": "Google Cloud",
+    "what": "Multi-year strategic partnership for BRAHMA AI",
+    "opens": "Scaling interactive digital humans for global enterprises",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Prime Focus BRAHMA AI To Collaborate With Google Cloud To Scale High-Fidelity, Interactive Digital Humans for Global Enterprises"
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "technology_tie_up",
+    "with": "Meta",
+    "what": "DNEG to deliver 3D movie titles for Meta VR glasses",
+    "opens": "3D content for VR devices",
+    "value_cr": null,
+    "doc": "F075",
+    "quote": "Prime Focus Company DNEG Announces Technology Partnership With Meta To Deliver 3D Movie Titles for Meta VR Glasses"
+   },
+   {
+    "date": "2026-06-27",
+    "kind": "acquisition",
+    "with": "Ánima Kitchent Canarias, S.L. and Spain's SETT fund",
+    "what": "Stake in a Spanish animation studio plus a plan for 3+ animated features",
+    "opens": "European animation production and the related services work",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "In June 2026, PFL made an investment in Ánima Kitchent Canarias, S.L., a Spanish animation studio"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Studios increasingly outsource premium VFX to external providers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Significant share of premium VFX work is delivered by external providers, whose share is projected to increase from c.72% in CY2025 to c.82% by CY2030P"
+   },
+   {
+    "condition": "VFX and animation spend is growing faster than overall production spend",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Faster growth in VFX and animation spend supported by growing audience demand for visually rich content and increasing creative ambition in film and episodic production"
+   },
+   {
+    "condition": "Recovery after the Hollywood strikes",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "FY24 and FY25 performance impacted due to Hollywood writers’ and actors’ strikes which was a one-off event"
+   },
+   {
+    "condition": "AI content creation becoming cheaper and faster than conventional production",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "AI-led content creation can be materially cheaper and faster than conventional production for suitable use cases"
+   },
+   {
+    "condition": "Country tax incentives for VFX work",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "allowing the company to take advantage of attractive tax incentive structures in different countries"
+   }
+  ],
+  "summary": "Prime Focus's core business is VFX and animation services. Revenue is growing about 30% a year, and the contracted order book is c.$682M (about ₹5,800 crore at an assumed ₹85/$), up from $600M+ in June 2026. The largest new element is BRAHMA AI, an enterprise AI content platform. It raised $150M at a $2B valuation, but on 11 December 2026 it became an associate (65.67% economic interest, 24.99% of votes), so its unstated revenue leaves consolidated sales. Its main past effect on earnings was higher amortisation of capitalised R&D. Prime Focus Studios' co-investment model (Garfield, Ramayana with a ₹1,855 crore+ box office, and a slate of animated films) ties equity stakes to services contracts typically 2-3x the investment. It has also raised working capital to ₹3,361 crore and net debt to ₹5,001 crore. Smaller new vectors are DNEG Games (first title in development), DNEG IXP immersive work, the Ánima Kitchent stake (turnover ₹92 crore, under 2% of sales) and a Meta VR 3D partnership; none has stated revenue, so their potential cannot be sized. There is no call transcript. Compared with the September presentation, the December deck raised the order book and headcount and made BRAHMA's deconsolidation concrete.",
+  "nothing_new_because": null
+ }
+}

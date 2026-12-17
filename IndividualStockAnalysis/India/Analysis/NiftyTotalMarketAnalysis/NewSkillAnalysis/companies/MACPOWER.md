@@ -221,7 +221,7 @@ From the documents:
 - *filing of 21 Jul 2026* — “Capital Subsidy: Up to 25% on Plant & Machinery and Building.”
 - *call of 30 Oct 2026* — “The hurdle is there is no policy.”
 
-**Across the industry** (Industrial Products): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Industrial Products): of the 35 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

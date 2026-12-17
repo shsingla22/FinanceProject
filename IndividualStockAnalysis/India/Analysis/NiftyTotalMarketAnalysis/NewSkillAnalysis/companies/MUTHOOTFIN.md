@@ -120,18 +120,18 @@ From the documents:
 - *call of 20 May 2026* — “So, the stage 3 increase has happened primarily because RBI has advised us to do a borrower wise classification.”
 - *call of 20 May 2026* — “The competition is there. New and newer people are coming.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 26 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 1 Aug 2026 | MD: effective | Alexander George takes over from George Alexander Muthoot (promoter family); Managing Director. moved to another role in the company or group | 80 |
 | 1 Aug 2026 | CEO: effective | K R Bijimon takes over (internal); Chief Executive Officer (CEO). | 80 |
 
-From the filings: “Recommended, for approval of the shareholders in the upcoming Annual General Meeting, the appointment of Mr. Alexander George (DIN: 00938073) as the Managing Director of the Company with effect from October 01, 2026;”
+From the filings: “The Board of Directors of Muthoot Finance Limited has recommended the appointment of Mr. Alexander George as the Managing Director of the Company, effective October 1, 2026.”
 
 ## A newer company
 

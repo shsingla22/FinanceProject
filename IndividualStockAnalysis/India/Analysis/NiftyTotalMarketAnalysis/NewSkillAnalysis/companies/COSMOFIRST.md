@@ -205,7 +205,7 @@ From the documents:
 - *call of 28 May 2026* — “Now, there is an anti-dumping duty on neighboring countries for BOPET film imports.”
 - *call of 10 Nov 2026* — “Conditions improved last quarter, but we have again encountered certain port-related challenges during the current quarter.”
 
-**Across the industry** (Packaging): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Packaging): of the 10 other companies read, 90% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -155,15 +155,15 @@ From the documents:
 - *call of 26 Oct 2026* — “last year, our number was nearer to about INR 2.1, and this year, because of the better listing, our merchant rates have come to INR 2.4.”
 - *call of 26 Oct 2026* — “72% of our project loans are all fixed rate for a medium term to long term.”
 
-**Across the industry** (Power Generation): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Power Generation): of the 19 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 14 Aug 2026 | ownership: same owner different vehicle | Promoter entity Ardour Investment Holdings Ltd sold 2.34% of the capital on the open market and promoter entity Adani Infra (India) Ltd bought the same 2.34%. The promoter-and-group holding stayed at 62.43% throughout, so the Adani family's ownership is unchanged. | not counted |
+| 14 Aug 2026 | ownership: same owner different vehicle | On 2026-08-14, Ardour Investment Holdings Ltd moved 2.34% of the company to Adani Infra (India) Ltd through an open-market deal. Both are Adani promoter-group entities. The promoter group's total holding stayed at 62.43% in every quarter, so the Adani family still controls the company. | not counted |
 
 ## A newer company
 

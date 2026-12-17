@@ -1,0 +1,1004 @@
+{
+ "symbol": "ZEEL",
+ "stamp": "88da75dc1c74af40ceda1627424c4adf",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:27:51",
+ "usage": {
+  "input": 83971,
+  "output": 13615,
+  "seconds": 108
+ },
+ "cost_usd": 0.6081840000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8437.0,
+   "sales_prev_ttm_cr": 7957.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2225.0,
+   "sales_growth_latest_quarter": 0.1300152361604876,
+   "opm_pct": 3.9,
+   "industry": "TV Broadcasting & Software Production",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 687
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847321",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744206",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641526",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513084",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-19",
+    "title": "Investor presentation",
+    "doc_id": "106629759",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-01-22",
+    "title": "Investor presentation",
+    "doc_id": "106505226",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \" Z marks significant jump in ESG performance, ranks amongst top 5% in media, movies & entertainment globally\".",
+    "doc_id": "106442728",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee announces more layoffs as business takes a hit after failed Sony merger. The response from the Company is awaited.",
+    "doc_id": "106459239",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee announces more layoffs as business takes a hit after failed Sony merger. The response from the Company is attached.",
+    "doc_id": "106460065",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106484278",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Certificate under Regulation 74(5) of Securities and Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended December 31, 2025'.",
+    "doc_id": "106494911",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Zee Entertainment Enterprises Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504700",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Resubmitting the readable financial results'.",
+    "doc_id": "106506465",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106506480",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Attached financial results in machine readable form'.",
+    "doc_id": "106509288",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Appointment of Senior Management Personnel and Press Release thereto",
+    "doc_id": "106515562",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106530197",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )",
+    "doc_id": "106570399",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Changes in Senior Management Personnel",
+    "doc_id": "106575854",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — Certificate under Regulation 74(5) of Securities and Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended March 31, 2026",
+    "doc_id": "106586573",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations )- Investment in Phantom Digital Effects Limited",
+    "doc_id": "106592972",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106613244",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended Resignation of Senior Management Personnel",
+    "doc_id": "106625858",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106625906",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Zee Entertainment Enterprises Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629737",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- additional investment in the Optionally Convertible Debentures ( OCDs ) of ZBullet Enterprises Limited",
+    "doc_id": "106629792",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Newspaper Publication",
+    "doc_id": "106631525",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release titled \" Z to enhance its presence across sports broadcasting with the launch of Unite8 Sports channels\".",
+    "doc_id": "106642175",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the financial year ended March 31, 2026'.",
+    "doc_id": "106645731",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Press Release dated June 1, 2026\".",
+    "doc_id": "106650972",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106651558",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 10, 2026.",
+    "doc_id": "106660008",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee Entertainment shares jump 6% after Rs 418 crore FDI approval.. The response from the Company is awaited.",
+    "doc_id": "106682980",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee Entertainment shares jump 6% after Rs 418 crore FDI approval.. The response from the Company is attached.",
+    "doc_id": "106683742",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 01, 2026.",
+    "doc_id": "106683815",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — issue of fully convertible warrants and approval of ESOP 2026.",
+    "doc_id": "106683818",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015- Redemption and Cancellation of FCCBs",
+    "doc_id": "106696211",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Certificate under Regulation 74(5) of Securities and Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended June 30, 2026'.",
+    "doc_id": "106699263",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Redemption of FCCBs",
+    "doc_id": "106702812",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \" Z shareholders approve the Company s fund-raising and ESOPallotment resolutions with requisite majority\".",
+    "doc_id": "106720142",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, as amended",
+    "doc_id": "106721225",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Zee Entertainment Enterprises Limited has submitted to the Exchange, the outcome of the Board Meeting held on August 10, 2026",
+    "doc_id": "106734700",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Annual General Meeting of the Company scheduled to be held on Thursday, September 17, 2026",
+    "doc_id": "106734750",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Re-appointment of Cost Auditor for the FY 2026-27",
+    "doc_id": "106734776",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Re-appointment of Internal Auditor for the FY 2026-27",
+    "doc_id": "106734795",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Announcement under Regulation 30 (LODR)-Reappointment of ID",
+    "doc_id": "106734815",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee Entertainment shares rise up to 7% as SAT grants conditional relief in SEBI case. The response from the Company is awaited.",
+    "doc_id": "106743859",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned Zee Entertainment shares rise up to 7% as SAT grants conditional relief in SEBI case. The response from the Company is attached.",
+    "doc_id": "106744158",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, as amended",
+    "doc_id": "106745183",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Appointment — Appointment of Mr. Ashish Mishra as Senior Management Personnel of the company w.e.f. August 17, 2026.",
+    "doc_id": "106746569",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Submission of Certificate obtained from Statutory Auditors in terms of Regulation 169(5) of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations,2018 ( ICDR Regulations )",
+    "doc_id": "106754797",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report' for year ended March 31, 2026",
+    "doc_id": "106756418",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended",
+    "doc_id": "106759639",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Submission of Certificate obtained from Statutory Auditors in terms of Regulation 169(5) of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 ( ICDR Regulations )",
+    "doc_id": "106762060",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'General update'.",
+    "doc_id": "106762725",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned ZEE Entertainment shares fell 6% today; here's why. The response from the Company is awaited.",
+    "doc_id": "106772658",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "News Verification — The Exchange has sought clarification from Zee Entertainment Enterprises Limited with respect to recent news item captioned ZEE Entertainment shares fell 6% today; here's why. The response from the Company is attached.",
+    "doc_id": "106773107",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, as amended",
+    "doc_id": "106808307",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — Certificate under Regulation 74(5) of Securities and Exchange Board of India (Depositories and Participants) Regulations, 2018 for the quarter ended September 30, 2026.",
+    "doc_id": "106817735",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015, as amended Appointment of Senior Management Personnel",
+    "doc_id": "106823165",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Zee Entertainment Enterprises Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836456",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106837552",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2026.",
+    "doc_id": "106856823",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Buyback — buy back of equity shares of the Company and matters incidental thereto.",
+    "doc_id": "106856873",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Board Resolution for Buy-Back'.",
+    "doc_id": "106858475",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Public Announcement - Buyback of Shares — Submission of Public Announcement for Buyback of equity shares",
+    "doc_id": "106862442",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Submission of Letter of Offer for Buy Back of Equity Shares",
+    "doc_id": "106873097",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Submission of Letter of Offer along with Tender form for Buy Back of Equity Shares",
+    "doc_id": "106873119",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Clarification in respect of the Letter of Offer dated November 27, 2026 pertaining to the buyback of Equity Shares",
+    "doc_id": "106874240",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — appointment of Senior Management Personnel.",
+    "doc_id": "106880003",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106882999",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Outcome of Board Meeting — Acquisition of 51% stake in Whitefox Z Experiences Limited.",
+    "doc_id": "106887444",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement for Buyback of Equity Shares",
+    "doc_id": "106887463",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zee Entertainment is India's number 2 TV entertainment network. It runs Hindi and regional-language channels, the ZEE5 streaming platform, the Zee Music Company label and Zee Studios (films and syndication). It earns from advertisers, from subscription fees paid by distributors and viewers, and from film and content sales. In FY26 operating revenue was ₹8,099 crore: subscription ₹4,080 crore (about 50%), advertising ₹3,224 crore (about 40%) and other sales and services ₹795 crore (about 10%). ZEE5 and other digital businesses brought in ₹1,489 crore (about 18%). Linear network share reached about 20% by week 24 of 2026, after which TV ratings stopped being published.",
+  "new": [
+   {
+    "name": "Sports broadcasting (Unite8 Sports channels, FIFA, Bundesliga, Serie A)",
+    "kind": "business_line",
+    "what": "Zee has gone back into sports, a business it left 10 to 12 years ago. It launched four Unite8 Sports channels in June 2026. It won rights to 39 FIFA competitions in India from 2026 to 2034 and added Bundesliga and Serie A for five years. The FIFA World Cup 2026 reached over 400 million people across Zee's platforms, and management says sports was the main driver of the 13% revenue growth in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Unite8 channels launched June 2026; FIFA rights awarded June 1, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will ensure that eventually this business will be profitable on a sustained basis for us",
+     "market": null
+    },
+    "numbers_note": "Management declined to disclose FIFA revenue or the cost of the rights. It said payments are staggered over 8 years, with a higher amount tied to the 2030 World Cup.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for sports or for FIFA. Management said only that FIFA revenue was 'quite healthy' and sits mostly in subscription revenue, which grew 30% year on year in Q2 FY27.",
+    "earnings_effect": "It is currently dragging on margins. Q2 FY27 EBITDA was ₹70.8 crore, a 3.2% margin, 'impacted by higher programming costs and advertising costs on account of FIFA'. Management said margins excluding new-initiative spending would have been mid- to high single digits. No date has been given for sports to become profitable.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "the Company has been awarded the rights to broadcast, stream and distribute a wide portfolio of 39 FIFA competitions in India from 2026 to 2034, including the FIFA World Cup 2026™, the FIFA Women’s World Cup 2027™ and the FIFA World Cup 2030™."
+     },
+     {
+      "doc": "T1",
+      "quote": "the full tournament reach has grown by approximately 41% versus the previous FIFA World Cup with around 83% of the overall FIFA viewership being live on ZEE5 and a total reach exceeded 400 million across all the platforms."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA for the quarter stood at INR708 million, impacted by higher programming costs and advertising costs on account of FIFA."
+     }
+    ],
+    "watch": "The men's World Cup comes only every four years, so it is unproven whether Bundesliga, Serie A and smaller events can keep viewers and advertisers, and the larger FIFA payments fall around 2030."
+   },
+   {
+    "name": "ZEE5 digital platform scaling",
+    "kind": "platform",
+    "what": "ZEE5 is Zee's streaming platform. Its reported figures include Zee's other digital businesses. It turned EBITDA-positive for the first time in Q3 FY26 and has since grown sharply, helped by seven language packs, a revised telco pricing deal, syndication and FIFA. In Q2 FY27 its revenue more than doubled year on year to ₹630 crore, its highest quarter so far.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Platform existed earlier; first positive EBITDA in Q3 FY26 (quarter to December 2025)",
+    "numbers": {
+     "revenue_cr": 630,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect the digital growth momentum to continue in H2 as well",
+     "market": null
+    },
+    "numbers_note": "₹6.3 billion is ₹630 crore. Growth was described as 'more than doubled' year on year and 37% quarter on quarter. Q2 FY27 digital EBITDA was ₹41.6 crore, up from ₹4.4 crore in Q1 FY27. FY26 revenue was ₹1,488.8 crore, up 53%. Q2 FY27 is boosted by FIFA.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Q2 FY27 digital revenue of ₹630 crore is about 28% of that quarter's ₹2,225 crore sales, against about 18% in FY26 (₹1,489 crore of ₹8,099 crore). Management expects the growth to continue, so the share can stay above 25% if growth holds after FIFA.",
+    "earnings_effect": "It has moved from losses of ₹548 crore in FY25 to positive EBITDA. Q2 FY27 digital EBITDA was ₹41.6 crore after heavy marketing and sports spending. Management says the unit economics remain strong.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenues more than doubled Y-o-Y in Q2 FY'27 and grew 37% Q-o-Q to INR6.3 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "After factoring the above-mentioned investments, the digital business delivered EBITDA of INR416 million during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "This marks the first quarter in which our digital business has delivered a positive EBITDA."
+     }
+    ],
+    "watch": "Growth has been helped by one-offs: a telco catch-up payment in Q3 FY26 and FIFA in Q1–Q2 FY27, and only 35–40% of FIFA subscribers renewed."
+   },
+   {
+    "name": "Bullet micro-drama app and Trinetra AI",
+    "kind": "product",
+    "what": "Bullet is a short-form micro-drama app that gamifies viewing. Inside Bullet, Zee has built Trinetra AI, an end-to-end AI filmmaking and content-intelligence platform. The board approved up to ₹100 crore of additional investment in the subsidiary ZBullet Enterprises, and marketing spending behind it was raised in FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched during FY26; ₹100 crore further investment approved May 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": null,
+     "market": "Micro-drama / short-form content market of about ₹3,000 to ₹3,500 crore"
+    },
+    "numbers_note": "The ₹100 crore is an approved investment in optionally convertible debentures of the subsidiary, not plant capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed. Management said 'The potential of that we are still studying and evaluating', against a stated market of ₹3,000–3,500 crore.",
+    "earnings_effect": "It is in an investment phase. Higher marketing spending on new initiatives, including Bullet, held down EBITDA in Q1 and Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "approved additional investment up to Rs. 100 Crores in the Optionally Convertible Debentures (‘OCDs’) of ZBullet Enterprises Limited, subsidiary of the Company."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Bullet, we have developed a new capability as Trinetra AI, an end-to-end AI filmmaking and content intelligence platform aimed at empowering creators, studios, brands and entertainment businesses across the content value chain for the rapidly growing micro drama segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "already the Micro-Drama market or short-form content market has reached almost, correct me, Mukund if I'm wrong, INR3,000 to INR3,500 crores."
+     }
+    ],
+    "watch": "There is no revenue disclosed and no stated path to profit for a crowded short-form market."
+   },
+   {
+    "name": "Live events / experiences (CORE investment, 51% of Whitefox Z Experiences)",
+    "kind": "business_line",
+    "what": "Zee is entering live entertainment events. The board approved a ₹20 crore investment in Culture of Real Experiences (CORE). On December 15, 2026 the board approved acquiring 51% of Whitefox Z Experiences Limited. Management sizes the organised live-events market at about ₹50,000 crore and sees it as a way to market Zee talent and content to its advertisers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "CORE investment approved in Q4 FY26; Whitefox stake approved December 15, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": null,
+     "market": "Organised live events business close to ₹50,000 crore in India (management estimate)"
+    },
+    "numbers_note": "₹20 crore is the CORE investment. No value is given in the documents for the Whitefox 51% stake.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, deal value or target is stated for live events. Only the ₹50,000 crore market estimate and the ₹20 crore CORE investment are given.",
+    "earnings_effect": "Not stated, beyond management saying new businesses are 'in the investment phase'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In live events business on an organized manner, in our estimate is close to INR50,000 crores in this country."
+     },
+     {
+      "doc": "F066",
+      "quote": "Acquisition of 51% stake in Whitefox Z Experiences Limited."
+     }
+    ],
+    "watch": "The Whitefox deal terms and the economics of the events business are undisclosed."
+   },
+   {
+    "name": "VFX / animation capability via Phantom Digital Effects",
+    "kind": "acquisition",
+    "what": "The board approved investing up to ₹116 crore in compulsorily convertible debentures of Phantom Digital Effects, a listed visual-effects company. The aim is to build in-house capability in animation, visual effects, gaming and comics (AVGC). Management says owning this is more cost-effective than outsourcing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved April 17, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 116,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹116 crore is a maximum investment in convertible debentures, payable in one or more tranches.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue contribution is stated. It is presented mainly as a capability and cost play.",
+    "earnings_effect": "Management says it is more cost-effective than outsourcing; no figure is given.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "has approved the investment up to Rs. 116 crores (One Hundred and Sixteen Crores Only) in the Compulsorily Convertible Debentures (“CCDs”) of Phantom Digital Effects Limited (“Phantom”) on preferential allotment basis, in one of more tranches."
+     }
+    ],
+    "watch": "It is unproven whether the stake produces revenue or cost savings visible in Zee's numbers."
+   },
+   {
+    "name": "Content syndication vertical (moved to ZI-IPR)",
+    "kind": "business_line",
+    "what": "Zee is building a business licensing its content library across platforms and borders. In March 2026 it moved this business into the wholly owned subsidiary ZI-IPR Enterprises. Syndication lifted digital revenue and 'other sales' in FY26. A large deal in the year-earlier quarter meant other sales and services fell 36% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Focus began during FY26; slump sale to ZI-IPR approved March 26, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Syndication revenue is not separately disclosed. It sits within other sales and services (₹795 crore in FY26) and digital revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "The sale and transfer of the Company’s business1 of syndicating / licensing content together with all assets, liabilities, and all commercial and other rights forming part of the Business to its wholly owned subsidiary, ZI-IPR Enterprises Limited (“ZI-IPR”), by way of slump sale on a going concern basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "As a result, our other sales and services declined by 36% year-on-year since we had a higher syndication deal in the base year."
+     }
+    ],
+    "watch": "Revenue is lumpy and deal-driven, as the Q2 FY27 decline shows."
+   },
+   {
+    "name": "KidZ kids entertainment",
+    "kind": "product",
+    "what": "KidZ is a kids' entertainment offering for children aged 6–16. It runs as a standalone app and inside ZEE5, with animated shows, movies and educational content.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the last week of December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "It is in an investment phase; it is listed among the growth initiatives that raised marketing spending.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In order to further tap into the younger consumer base, the company entered the Kids Entertainment segment during the quarter with the launch of KidZ on ZEE5."
+     }
+    ],
+    "watch": "There is no disclosure of users or revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-01",
+    "what": "Rights to broadcast, stream and distribute 39 FIFA competitions in India, 2026–2034",
+    "customer": "FIFA (rights owner)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F025",
+    "quote": "the Company has been awarded the rights to broadcast, stream and distribute a wide portfolio of 39 FIFA competitions in India from 2026 to 2034, including the FIFA World Cup 2026™, the FIFA Women’s World Cup 2027™ and the FIFA World Cup 2030™."
+   },
+   {
+    "date": null,
+    "what": "Rights to Bundesliga and Serie A football for India",
+    "customer": "Bundesliga and Serie A (rights owners)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "we also acquired the rights to premium global football properties like Bundesliga and Serie A, offering a comprehensive and quality sports content experience to the fans across our platforms."
+   },
+   {
+    "date": null,
+    "what": "Theatrical and satellite rights for Kantara Chapter 1 and Akhanda 2",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We also acquired theatrical and satellite rights for Kantara Chapter 1 and Akhanda 2 during this quarter, which has contributed to a strong growth in our other sales and services."
+   },
+   {
+    "date": null,
+    "what": "International distribution rights for Drishyam 3",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also acquired the international distribution rights of “Drishyam 3-The Conclusion”, and this movie was released in Q3."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-01",
+    "kind": "licence",
+    "with": "FIFA",
+    "what": "Rights to 39 FIFA competitions in India until 2034",
+    "opens": "Re-entry into sports broadcasting on the Unite8 channels and ZEE5",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "the Company has been awarded the rights to broadcast, stream and distribute a wide portfolio of 39 FIFA competitions in India from 2026 to 2034, including the FIFA World Cup 2026™, the FIFA Women’s World Cup 2027™ and the FIFA World Cup 2030™."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Bundesliga and Serie A",
+    "what": "Football league rights for the next five years in India",
+    "opens": "A year-round football calendar beyond FIFA",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we also acquired the rights to premium global football properties like Bundesliga and Serie A, offering a comprehensive and quality sports content experience to the fans across our platforms."
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "acquisition",
+    "with": "Phantom Digital Effects Limited",
+    "what": "Investment of up to ₹116 crore in convertible debentures",
+    "opens": "In-house animation, VFX, gaming and comics capability",
+    "value_cr": 116,
+    "doc": "F015",
+    "quote": "has approved the investment up to Rs. 116 crores (One Hundred and Sixteen Crores Only) in the Compulsorily Convertible Debentures (“CCDs”) of Phantom Digital Effects Limited (“Phantom”) on preferential allotment basis, in one of more tranches."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "CORE (Culture of Real Experiences) Private Limited",
+    "what": "₹20 crore investment",
+    "opens": "Live entertainment events",
+    "value_cr": 20,
+    "doc": "T3",
+    "quote": "an investment of INR20 crores was approved in respect of CORE Private Limited, CORE stands for Culture of Real Experiences."
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "acquisition",
+    "with": "Whitefox Z Experiences Limited",
+    "what": "Acquisition of a 51% stake",
+    "opens": "The documents give no detail; the company's name points to live experiences",
+    "value_cr": null,
+    "doc": "F066",
+    "quote": "Acquisition of 51% stake in Whitefox Z Experiences Limited."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A telecom operator (unnamed)",
+    "what": "Revised pricing agreement for ZEE5 distribution",
+    "opens": "Higher B2B digital revenue, including a catch-up payment in Q3 FY26",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "The revenue growth was aided by syndication revenues and revised pricing agreement with a telco player during this quarter, along with improved advertising revenues."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Advertising demand hit by the Middle East conflict, high inflation and a weak monsoon. Zee's ad revenue fell 11% in Q1 FY27, then was flat year on year in Q2 and up 20% quarter on quarter.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing positive indicators of consumer demand despite the subdued macroeconomic sentiment due to key aspects like high inflation, weaker monsoon season and other external factors."
+   },
+   {
+    "condition": "TV ratings measurement suspended after week 24, so Zee's record network share cannot be shown in published ratings",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As of week 24, like Punit mentioned, our linear network share stood at 20%, making it our highest market share in the last seven years. And since then, the industry is waiting for the measurement system to restart."
+   },
+   {
+    "condition": "Linear TV subscription prices are set through regulated NTO cycles; the next cycle is expected around February, when Zee plans price hikes",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "In terms of price hikes on the linear side, as you know, that we are regulated by NTO and as and when the next NTO cycle happens, which is, I think, February next year, we would be looking at price hikes there as well."
+   },
+   {
+    "condition": "A sizeable and growing micro-drama / short-form content market",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "already the Micro-Drama market or short-form content market has reached almost, correct me, Mukund if I'm wrong, INR3,000 to INR3,500 crores."
+   }
+  ],
+  "summary": "Zee's most important new move is its return to sports. It launched the Unite8 channels and holds FIFA rights to 2034 plus Bundesliga and Serie A, and sports drove 13% revenue growth in Q2 FY27, but no sports revenue is disclosed and FIFA costs cut the quarter's EBITDA margin to 3.2%. The larger and better-proven change is ZEE5. It turned EBITDA-positive in Q3 FY26 and doubled revenue to ₹630 crore in Q2 FY27, about 28% of quarterly sales against about 18% in FY26, with ₹41.6 crore of EBITDA. The T1 call is more positive than T2 on advertising (flat year on year versus down 11%) and on subscription (up 30% versus up 16%). Smaller bets are in an investment phase with no disclosed revenue: the Bullet micro-drama app with Trinetra AI (₹100 crore approved), live events via CORE (₹20 crore) and a 51% stake in Whitefox Z Experiences, VFX through Phantom (up to ₹116 crore), KidZ and content syndication. What is unproven: how much of the FIFA-driven gains last, given 35–40% subscriber retention; when sports turns profitable, for which management gives no date; and whether the small new ventures will ever be material. The SEBI order and the MCA investigation also remain open.",
+  "nothing_new_because": null
+ }
+}

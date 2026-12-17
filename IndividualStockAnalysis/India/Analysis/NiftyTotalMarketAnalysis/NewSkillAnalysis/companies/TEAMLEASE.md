@@ -139,6 +139,8 @@ From the documents:
 - *call of 10 Nov 2026* — “As companies move from trying out AI to actually using it at scale, they will need more specialized AI-ready talent.”
 - *call of 10 Nov 2026* — “Both raise statutory employer cost, which is contractually recoverable from our clients under existing agreements.”
 
+**Across the industry** (Diversified Commercial Services): of the 15 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -166,11 +168,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 58 | 1 × 50 + 0.3 × 19 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **84** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **88** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **36** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **51 — C** |  |
+| **Rating** | **54 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

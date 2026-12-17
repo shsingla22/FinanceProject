@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## SYRMA — Syrma SGS Technology Ltd.
 
@@ -21,7 +21,7 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 3,154 | 3,787 | 4,819 |
 | Sales growth (%) | 54.0 | 20.1 | 27.3 |
-| Operating profit (₹ cr) | 203 | 323 | 545 |
+| Operating profit (₹ cr) | 203 | 323 | 546 |
 | Operating profit margin (%) | 6.4 | 8.5 | 11.3 |
 | PAT (₹ cr) | 124 | 184 | 346 |
 | PAT growth (%) | 0.8 | 48.4 | 88.0 |
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SYRMA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,440.50 on 2026-06-25 (the close before) → ₹1,479.00 on 2026-11-26: **+2.7%**; Nifty 500 +4.2% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Satendra Singh** — Chief Executive Officer, in the seat since FY2025 per the annual reports on file.
@@ -48,7 +46,7 @@ The company's results while they held the seat (the year before they took it, to
 | Mar 2024 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 3,154 | 4,819 | +23.6% a year over 2 years |
-| Operating profit (₹ cr) | 203 | 545 | +63.9% a year over 2 years |
+| Operating profit (₹ cr) | 203 | 546 | +64.0% a year over 2 years |
 | PAT (₹ cr) | 124 | 346 | +67.0% a year over 2 years |
 | Operating profit margin (%) | 6.4 | 11.3 | +4.9 pts |
 | ROCE (%) | 12.0 | — | — |
@@ -64,8 +62,6 @@ The filing's own profile: “Mr. Jaidit is an MBA from IIM Calcutta and Ex-Senio
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Senior Partner | McKinsey & Company | — | — |
-| Independent Director (stated as current) | Exide Industries (EXIDEIND) | — | — |
-| Independent Director (stated as current) | Tenneco Clean Air (TENNIND) | — | — |
 
 ### 5. On the calls
 

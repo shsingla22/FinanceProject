@@ -1,0 +1,951 @@
+{
+ "symbol": "SKYGOLD",
+ "stamp": "51f80dd1456c73777bb5f53b35b0311e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:57:42",
+ "usage": {
+  "input": 146083,
+  "output": 17082,
+  "seconds": 131
+ },
+ "cost_usd": 0.925972,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8084.0,
+   "sales_prev_ttm_cr": 4671.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2391.0,
+   "sales_growth_latest_quarter": 0.6111859838274933,
+   "opm_pct": 8.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 536
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847052",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742804",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654088",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536719",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451078",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106831896",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-09",
+    "title": "Investor presentation",
+    "doc_id": "106733637",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('SEBI LODR') and subject to the provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, we wish to inform you that the Nomination and Remuneration Committee of the Company, at its meeting held today i.e., on Thursday, 13th November 2025, has approved grant o",
+    "doc_id": "106441141",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — In continuation of our prior intimation dated 5th November 2025 and pursuant to Regulation 30, Regulation 33 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations ), we wish to inform you that the Board of Directors of the Company at its meeting held today i.e., on Thursday, 13th Nov",
+    "doc_id": "106441405",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — Please find attached a press release by the Company, titled Sky Gold and Diamonds Sustains Growth Momentum in Q2 FY26; Strategic Drivers Fuel Global Expansion Plan",
+    "doc_id": "106441850",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we would like to inform you that M/s Starmangalsutra Private Limited, a wholly owned subsidiary of the Company has executed a Partnership Agreement today i.e., on Thursday, 11th December, 2025 with M/s Shri Rishabh Gold for acquisition of 51% of partnership interest in the said firm.",
+    "doc_id": "106466360",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — Disclosure Pursuant To Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('The SEBI Listing Regulations') - Change In Designation Of Director.",
+    "doc_id": "106467855",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — In continuation of our prior intimation dated 4th February 2026, and pursuant to Regulation 33 and other applicable provisions thereof of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we have attached the Unaudited Financial Results (Consolidated and Standalone) for the quarter and nine months ended December 31, 2025, along with Lim",
+    "doc_id": "106525909",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — Please find attached a press release by the Company, titled Sky Gold and Diamonds Maintains Strong Q3 FY26 Momentum, Revenue up 77% Y-o-Y to Rs 1,768 crores .",
+    "doc_id": "106526586",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — Please find enclosed the Press Release titled \"Strategic Shift in Capacity Expansion Plan under Sky Gold 3.0 vision\" dated 27th February 2026",
+    "doc_id": "106546575",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('SEBI LODR') and subject to the provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021, we wish to inform you that the Nomination and Remuneration Committee of the Company, at its meeting held on 05th May 2026, has approved grant of 38,839 Stock Options to e",
+    "doc_id": "106610093",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company at its meeting held today i.e., 09th May, 2026 has considered and approved the appointment of M/s. M S K A & Associates LLP (Formerly known as M S K A & Associates), Chartered Accountants as the Statutory Auditors of the Company to hold office from the date of appointment until the conclusion of the ensuing Annual General Meeting of ",
+    "doc_id": "106615920",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Press Release - Sky Gold and Diamonds Appoints M S K A & Associates LLP, Chartered Accountants as Statutory Auditors\".",
+    "doc_id": "106615953",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Pursuant to the applicable provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith a Investor Note titled NO IMPACT on Sky Gold and Diamonds Limited; operations continue in line with the guidance shared previously and there is no change in the Companys outlook.",
+    "doc_id": "106623708",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — In continuation of our prior intimation dated 15th May 2026, and pursuant to Regulation 30 and other applicable regulations of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors ( Board ) of the Company has, at its meeting held today, i.e., Wednesday, 27th May 2026, inter alia considered ",
+    "doc_id": "106643067",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — We wish to inform you that the Board of Directors of the Company at their held today i.e., on 27th May 2026 has considered and appointted Ms. Aasna Shah as the Internal Auditor for the FY 2026-27, as recommended by Audit Committee.",
+    "doc_id": "106643091",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — We wish to inform you that the Nomination and Remuneration Committee of the Company, at its meeting held on 27th May 2026, has approved grant of Options to eligible employees of the Company under the SKY GOLD ESOP 2024 .",
+    "doc_id": "106643129",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Sky Gold and Diamonds Delivers Robust FY26 Performance; Revenue Rises 77% YoY to &#8377;6,295 Cr\".",
+    "doc_id": "106643211",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ('Listing Regulations'), we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., on Tuesday, 9th June 2026 has inter alia, considered and approved the following matters: i. Appointment of Chief Executive Officer ii. Constitution of Those C",
+    "doc_id": "106658412",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Appointment — Appointment of Mr. Akash Talesara as Chief Executive Officer of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106658443",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — We wish to inform you that the Board of Directors of the Company at their meeting held today i.e., on Tuesday, 9th June, 2026 have considered and approved the Constitution of Those Charged With Governance (TCWG).",
+    "doc_id": "106658476",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — This is to inform you that Starmangalsutra Private Limited, a subsidiary of the company has suffered a Financial Loss arising from a Fraud Incident.",
+    "doc_id": "106700179",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company has, at its meeting held today, i.e., 9th August, 2026, inter alia considered and approved the Unaudited Standalone and Consolidated Financial Results for the quarter ended 30th June 2026 along with Limited Review thereon.",
+    "doc_id": "106733618",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "General Updates — The Nomination Remuneration Committee of the company at its meeting held on 9th August 2026 has considered and approved the Grant of Options to the eligible employee of the Company.",
+    "doc_id": "106733628",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Press Release — Please find enclosed herewith the Press Release titled \"Sky Gold and Diamonds begins FY27 on a strong note; Revenue Rises 78% YoY to Rs. 2,012.08 crore, PAT Grows 2.4x to Rs. 104.9 crore; Operations Turn Cash Flow Positive\".",
+    "doc_id": "106733632",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — Please find enclosed herewith the Press Release titled Sky Gold & Diamonds Enters MSCI India Domestic Small Cap Index, Marks Key Milestone in Growth Journey for your information and records.",
+    "doc_id": "106746567",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — The Board at its meeting held today i.e., Saturday, 5th September 2026, inter alia, considered and approved the following: A. \"Annual General Meeting\" of the Members of the CompanyB. Cut-off DateC. Appointment of Statutory Auditor",
+    "doc_id": "106770917",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Please find enclosed letter to shareholders.",
+    "doc_id": "106771257",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at their meeting held today, i.e. Friday, 18th September, 2026 at the Registered office of the Company inter-alia has considered and approved the acquisition of Purvi Gems & Jewellery (India) Private Limited (\"Target Company\").",
+    "doc_id": "106783903",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — The Board at its meeting held today i.e. on 18th September 2026 has considered and approved the acquisition of Purvi Gems & Jewellery (India) Private Limited.",
+    "doc_id": "106783905",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — The members of the Company at its 18th AGM held on Wednesday, 30th September 2026 has re-appointted M/s M S K A & Associates LLP (Formerly known as M S K A & Associates) as a Statutory Auditor for a term of first five years, commencing from FY 2026-27 to FY 2030-31.",
+    "doc_id": "106803563",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — We hereby enclose herewith the Press Release titled Sky Gold & Diamonds to Acquire Purvi Gems in Strategic Move to Drive Growth, Achieve Scale and Product Diversification",
+    "doc_id": "106809563",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Acquisition — We wish to inform you that the company has completed 100% acquisition of M/s. Purvi Gems & Jewellery (India) Private Limited on 7th October 2026.",
+    "doc_id": "106810132",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 and other applicable regulations of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors ( Board ) of the Company has, at its meeting held today, i.e., Friday, 16th October 2026, inter alia considered and approved: a) Cessation of Ms. Aasna Shah as Internal Auditor",
+    "doc_id": "106820367",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Management — Pursuant to the provisions of Regulation 30 of SEBI (LODR) Regulations, 2015, we would like to inform you that the Board of directors at its meeting held today i.e., on Friday, 16th October, 2026 has considered and approved the cessation of Ms. Aasna Shah as Internal Auditor w.e.f. 16th October 2026 and appointted M/s Doshi Jain & Co., Chartered Accountant as the Internal Auditor of the Company w.",
+    "doc_id": "106820385",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company ( Board ) in its meeting held today, i.e. Tuesday, 27th October 2026 has inter alia considered and approved the following:01. Raising of funds not exceeding Rs. 1,800 crores by way of issuance of equity shares ( QIP )02. Unaudited Standalone and Consolidated Financial Results for the quarter and half-year ended 30th September 2026 an",
+    "doc_id": "106829955",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company ( Board ) in its meeting held today, i.e. Tuesday, 27th October 2026 has inter alia considered and approved the following:01. Raising of funds not exceeding Rs. 1,800 crores by way of issuance of equity shares ( QIP )02. Unaudited Standalone and Consolidated Financial Results for the quarter and half-year ended 30th September 2026 an",
+    "doc_id": "106829956",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — We wish to inform you that the Nomination and Remuneration Committee as its meeting held today i.e., on Tuesday, 27th October, 2026 has considered and approved the grant of 3,480 stock option to the eglibile employee of the Company under the SKY GOLD - ESOP 2024.",
+    "doc_id": "106830036",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — Please see attached Copy of Press Release titled \"Sky Gold and Diamonds Limited announces Q2 and H1 FY27 Financial Results; Revenue at Rs. 4,403.45 Crore, PAT up 111.9%.\"",
+    "doc_id": "106831085",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — This is to inform you that Raising of funds for an aggregate amount of up to and not exceeding Rs. 1,800 crores through one or more public or private offering including a Qualified Institutions Placement ('QIP') of Equity Shares or other eligible securities to eligible investors is approved.",
+    "doc_id": "106865095",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Outcome of the meeting of the QIP Committee of the Company",
+    "doc_id": "106878033",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Please see attached herewith the Outocme of the QIP Committee meeting.",
+    "doc_id": "106881813",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Please find attached herewith the Intimation of Allotment of Equity Shares.",
+    "doc_id": "106881934",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Please find herewith the enclosed outcome of the Nomination and Remuneration Committee (NRC) Meeting.",
+    "doc_id": "106884877",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Investment in Wholly-Owned Subsidiary Companies by way of subscription to Right Issue\"",
+    "doc_id": "106885032",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — We wish to inform you that the Management Committee of the Board of Directors of the Company in its meeting held today, i.e. Friday, 11th December 2026 has inter alia considered and approved the following: A. Investment in Sky Souk Jewellery Trading L.L.C., Wholly Owned Subsidiary B. Subscription to the Rights Issue of its wholly owned subsidiaries.",
+    "doc_id": "106885346",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — We hereby inform you that the Management Committee of the Board of Directors of the Company, at its meeting held today, i.e., 15th December 2026, has considered and approved an investment in the equity shares of its wholly-owned subsidiary, namely, M/s Prithvi Gems And Jewellery Private Limited (formerly known as Purvi Gems & Jewellery (India) Private Limited) for an amount not exceeding Rs. 153 C",
+    "doc_id": "106887482",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — We refer to our letter dated 15th December 2026 regarding the proposed investment by the Company in the equity shares of M/s Prithvi Gems And Jewellery Private Limited (formerly known as Purvi Gems & Jewellery (India) Private Limited) ( Prithvi ), wholly owned subsidiary of the Company, for an amount not exceeding Rs. 153 Crores by way of subscription to the Rights Issue of 8,50,000 equity shares.",
+    "doc_id": "106887849",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sky Gold and Diamonds is a business-to-business manufacturer of lightweight gold jewellery, mostly cast 22-karat pieces, plus a growing range of lower-karat and diamond-studded jewellery. It sells to large organised jewellery retailers in India such as Kalyan, Malabar, Joyalukkas, Senco, PN Gadgil, CaratLane and Titan's subsidiaries, to distributors, and increasingly to Gulf and Southeast Asian retailers through its Dubai office. Exports are about 18% of the business, around ₹435 crore in Q2 FY27. Advance Gold job work, where the customer supplies the gold, was 16% of volume in Q2 FY27. Natural and lab-grown diamond jewellery was about 2.6% of revenue in Q2 FY27, and management says value-added products are now over half of revenue. Sales in the last four quarters were ₹8,084 crore, with an operating margin of about 8% in the latest quarter.",
+  "new": [
+   {
+    "name": "Export business through the Dubai office (Sky Souk)",
+    "kind": "geography",
+    "what": "Exports were about ₹35 crore in the whole of FY23. They reached ₹435 crore in Q2 FY27 alone, about 18% of the business, after the company opened a Dubai sales office (Sky Souk Jewellery Trading LLC) in September–October 2025. From Dubai it serves GCC, Singapore and Malaysia retailers, including Arab-market chains such as Damas, for which it built a 21-karat line. Exports also have shorter receivable cycles, which helps working capital.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Exports began after COVID; the Dubai office opened in September/October 2025 (official opening 7-8 November 2025)",
+    "numbers": {
+     "revenue_cr": 435,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹811 crore)",
+     "share_of_sales_pct": 18,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the export should be close to 20% of the overall sales",
+     "market": null
+    },
+    "numbers_note": "The annualised figure of about ₹1,600 crore is management's own. On 11 December 2026 the company approved investing up to AED 69,038,307.31 in Sky Souk. The documents give no rupee conversion, so it is not converted here.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports are already about 18% of the business (₹435 crore of ₹2,391 crore in Q2 FY27). Management's stated target is about 20% of sales.",
+    "earnings_effect": "Management says exports improve return on capital and working capital because receivable days are shorter. It gives no separate export margin. Exports are on the outright model, not Advance Gold.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In FY23, our annual exports were only about INR35 crores. In Q2 FY27, we have reached exports of INR435 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, exports are roughly 18% of our business, around INR1,600 crores plus on annualized basis."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, at this point of time, the exports is close to 12%. We are expecting that this -- the export should be close to 20% of the overall sales is what we are expecting."
+     }
+    ],
+    "watch": "The business depends on Gulf demand, which the company said had been disrupted by a Middle East war in the past year."
+   },
+   {
+    "name": "Entry into UK/Europe and Japan",
+    "kind": "geography",
+    "what": "The company exhibited for the first time at the Asiana UK–India Jewellery Expo in London. It built a prospective UK/Europe order pipeline of ₹30–45 crore and won a first 30 kg order from a new UK client. It has also begun working with a Japanese customer whose distribution reaches Hong Kong and the US. The CEO has been given a target of 3–5% of sales from the UK market, which is mainly studded and lab-grown jewellery.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "London expo in Q1 FY27 (mid-2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 45,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "have given him a target of 3% to 5% from the U.K. market",
+     "market": null
+    },
+    "numbers_note": "The order book figure is the upper end of a stated ₹30–45 crore prospective pipeline, not confirmed orders.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's stated target is 3–5% of sales from the UK/Europe. The current pipeline of ₹30–45 crore is under 1% of ₹8,084 crore of annual sales.",
+    "earnings_effect": "Management describes the UK as mostly studded jewellery and 'more of a margin-based business'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "United Kingdom, our first show there gave us a good response. One new client started with an initial order of 30 kg."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we have now tell him to focus on diversifying our export business, and have given him a target of 3% to 5% from the U.K. market."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have also begun working with the customer in Japan whose distribution reaches Hong Kong and the US."
+     }
+    ],
+    "watch": "The pipeline was described as being 'at different stages of conversion', and Western designs are new territory for a company built on Asian designs."
+   },
+   {
+    "name": "Advance Gold (customer-supplied metal) job-work model",
+    "kind": "customer_class",
+    "what": "Under this model the customer supplies the gold and Sky Gold bills only making charges. It needs almost no working capital. Its share of volume rose from 5.7% in FY25 to 11.5% in FY26 and 16% in Q2 FY27, mainly from large corporates such as Titan/Tanishq. The acquired units Speed Bangle and Shri Rishab Gold run largely on this basis.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Grew from FY24 (about 6%) and accelerated through FY26–FY27",
+    "numbers": {
+     "revenue_cr": 11,
+     "revenue_period": "Q3 FY26 (making charges)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In 2030, we will achieve 30% of the Advance Gold business",
+     "market": null
+    },
+    "numbers_note": "The 16% is a share of volume, not of revenue. Because only making charges are booked, management says its revenue is less than 1% of sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states that Advance Gold revenue is 'less than 1% of the sales' because only job charges are booked. Even a 30%-of-volume target would leave the revenue share small, while the profit contribution is larger.",
+    "earnings_effect": "Management says Advance Gold adds about 110 basis points to gross margin in Q2 FY27 and is profit-accretive with an 'infinite ROCE'. It also says like-for-like gross margin is 70–125 basis points lower than outright sales, which is more than offset by saved interest.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "First, advance gold was 16% of our business in Q2 '27, ahead of our '27 target of 15%. Because we billed only making charges, it adds 110 basis points to gross margin while needing almost no working capital."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is less than 1% of the sales in terms of the absolute number."
+     }
+    ],
+    "watch": "Its share depends on a few large corporate clients and has moved around (about 20% exit in Q4 FY26, 17% in Q1, 16% in Q2 FY27)."
+   },
+   {
+    "name": "Natural and lab-grown diamond-studded jewellery",
+    "kind": "product",
+    "what": "The diamond business started about two years ago. It now covers lightweight daily wear, bridal and temple jewellery in diamond, with 30–40 themed collections a quarter and co-created collections with De Beers. It was about 2.6% of revenue in Q2 FY27, up from about 1.5% a year earlier. Suppliers fund it through 90–120-day diamond credit of about ₹225 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About two years ago (FY25)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Natural diamonds currently account for ~ 2%, providing significant headroom for growth with the objective to double this contribution in the coming years",
+     "market": null
+    },
+    "numbers_note": "The share figures differ between documents: the Q2 FY27 presentation says about 2.3%, the call says about 2.6%, and the CFO gave 3% for the 'studded mix'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It is about 2.3–2.6% of revenue today. Management's stated objective is to double the natural-diamond contribution, which implies roughly 4–5% of sales.",
+    "earnings_effect": "Management says diamond carries a higher margin than the company average, but it needs relatively more working capital, partly funded by diamond-supplier credit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Diamond carries a higher margin than the company average, and sequentially we have doubled its contribution."
+     },
+     {
+      "doc": "P1",
+      "quote": "Current mix of natural and lab-grown diamond jewellery is ~2.3%, due to premiumisation and margin improvement steps taken by the company"
+     }
+    ],
+    "watch": "Growth raises inventory days (39 days in September 2026 against 37 in March 2026) and relies on supplier credit that management would not call sustainable."
+   },
+   {
+    "name": "Lower-karat (18kt, 14kt, 9kt) jewellery",
+    "kind": "product",
+    "what": "The company was historically almost entirely 22-karat. Over the last two years it has launched 18kt, 14kt and 9kt lines, with and without diamonds, as high gold prices push buyers to lower karats. Non-22kt jewellery rose from 10.5% of volume in Q4 FY26 to 14% in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched over roughly the last two years (FY25–FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 14,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 14% is a share of volume in Q1 FY27, not of revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 14% of volume, and management says the shift from 22kt is happening every quarter.",
+    "earnings_effect": "The CFO says lower-karat products contribute about 1.4–1.5 percentage points of gross margin, and making charges are higher than on plain 22kt, which has a 5–5.5% gross margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "First, the share of non-22 KT jewelry has increased from 10.5%in Q4FY26 to 14% in Q1 FY27 due to structural shift in customer preference towards lower Karatage jewelry."
+     },
+     {
+      "doc": "T2",
+      "quote": "They now contribute close to 14% of volume and has gross margin contribution of close to 1.4% to 1.5%."
+     }
+    ],
+    "watch": "The shift is driven by high gold prices and could slow if gold corrects."
+   },
+   {
+    "name": "Mangalsutra through Shri Rishab Gold (51% acquisition)",
+    "kind": "acquisition",
+    "what": "In December 2025 the subsidiary Starmangalsutra acquired 51% of Shri Rishab Gold, a mangalsutra maker whose clients include a large jewellery conglomerate, for under ₹10 crore. Management says its monthly volume grew from about 20–25 kg to about 150 kg. One conglomerate now takes 70–80 kg a month, and the relationship is opening other categories.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "December 2025",
+    "numbers": {
+     "revenue_cr": 175,
+     "revenue_period": "turnover stated 'as on 31st March 2026' (vs ₹49 crore in FY25)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Its revenue is mainly job work. PAT is stated at ₹18.8 crore. The deal value is stated as 'less than ₹10 crore'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹175 crore is about 2.2% of ₹8,084 crore of trailing sales.",
+    "earnings_effect": "Stated PAT of ₹18.8 crore on ₹175 crore of revenue is a high margin because revenue is mostly job work. That PAT is about 7% of FY26 consolidated PAT of ₹281.8 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Shri. Rishabh Gold (Mangalsutra) acquired at less than INR10 crores. Monthly volumes have grown from about 20 kg to 25 kg to around 150 kg and revenue from INR49 crores to INR175 crores, with the profit from INR1.6 crores to INR18.8 crores."
+     }
+    ],
+    "watch": "It depends heavily on a single large conglomerate customer, and the subsidiary Starmangalsutra suffered a ₹10.7 crore fraud in July 2026."
+   },
+   {
+    "name": "Lightweight bangles through Speed Bangle (ex-Ganna N Gold)",
+    "kind": "acquisition",
+    "what": "The company completed the acquisition of Speed Bangle in August 2025, entering specialised lightweight bangle making on a 100% Advance Gold basis. In December 2026 the company approved putting up to ₹99 crore more into it through a rights issue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "August 2025",
+    "numbers": {
+     "revenue_cr": 42,
+     "revenue_period": "turnover as on 31 March 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 99,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹99 crore is an approved equity infusion ('not exceeding'), not stated capex. PAT is stated at ₹16.6 crore for FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue of ₹42 crore is about 0.5% of sales because only making charges are booked.",
+    "earnings_effect": "It has a tax incentive under Section 115BAB that management says improves PAT margins. Stated PAT is ₹16.6 crore on ₹42 crore of revenue.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This business will adopt 100% advanced gold business which is expected to strengthen the working capital cycle."
+     },
+     {
+      "doc": "T5",
+      "quote": "Also this company has tax incentive benefits under Section 115BAB, resulting in improved PAT margins."
+     }
+    ],
+    "watch": "The purpose of the new ₹99 crore injection is not explained in the documents."
+   },
+   {
+    "name": "Uncut diamond jewellery through Purvi Gems (now Prithvi Gems)",
+    "kind": "acquisition",
+    "what": "In October 2026 the company bought 100% of Purvi Gems & Jewellery, a maker of uncut and polki-type jewellery, for ₹9 crore against a book value of ₹6 crore. It then invested up to ₹153 crore in it through a rights issue on 15 December 2026. Management describes uncut jewellery as high-margin and in strong demand, with few capable manufacturers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition completed 7 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 9,
+     "capex_cr": 153,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹9 crore is the purchase price. ₹153 crore is an equity infusion into the subsidiary, not stated capex. No revenue figure is given for Purvi.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for Purvi. The ₹153 crore infusion is large against the ₹9 crore price but has no stated sales objective.",
+    "earnings_effect": "Management says uncut diamond jewellery 'carries high margins'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Acquired 100% stake in Purvi Gems for ₹9 crore, expanding presence in lightweight uncut and precia jewellery."
+     },
+     {
+      "doc": "T1",
+      "quote": "Purvi Gems: Uncut diamonds, uncut diamond jewelry is in strong demand and carries high margins."
+     }
+    ],
+    "watch": "Heavy jewellery is a segment management earlier said it avoided, and no revenue from Purvi is disclosed yet."
+   },
+   {
+    "name": "₹1,701 crore QIP and capital injections into subsidiaries",
+    "kind": "capacity",
+    "what": "In December 2026 the company raised ₹1,701 crore by issuing 2.01 crore shares at ₹846 each to institutions. This is larger than its September 2026 total equity of ₹1,422 crore. It then approved investing up to ₹180 crore in Sparkling Chains, ₹99 crore in Speed Bangle, AED 69 million in Sky Souk Dubai and ₹153 crore in Prithvi (Purvi). Management said it could not disclose the use of proceeds and would revisit its guidance after the raise.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approved 27 October 2026; allotted 8 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we can come back to the street with the updated set of guidance on conclusion of this fund raise",
+     "market": null
+    },
+    "numbers_note": "The QIP proceeds are ₹1,701 crore. The subsidiary investments are 'not exceeding' amounts.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target tied to the raise. The CFO said the business historically turns capital about six times, but declined to give guidance.",
+    "earnings_effect": "Not stated. The raise dilutes equity, and management earlier said growth would be funded entirely by internal cash.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "approved the issue and allotment of 2,01,06,382 Equity Shares to eligible qualified institutional buyers at an issue price of ₹ 846 per Equity Share"
+     },
+     {
+      "doc": "T1",
+      "quote": "I know that some investors are questioning INR1,800 crores capital raise, as we have mentioned in the past about internally funded growth."
+     }
+    ],
+    "watch": "This reverses the February 2026 statement that no dilution was planned, and the use of the money is undisclosed."
+   },
+   {
+    "name": "New-age (Gen Z) jewellery brands as customers",
+    "kind": "customer_class",
+    "what": "Besides the mass jewellery chains, the company now supplies digital and Gen Z brands such as CaratLane and Candere. It recently added GIVA, which is growing in lab-grown diamond jewellery. Management says sales to these brands have picked up sharply over the last two years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About the last two years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In November 2025 management said CaratLane took 10–12 kg a month.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or share is given for this customer group.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have added recently GIVA also, which is growing in lab-grown diamond jewelry."
+     }
+    ],
+    "watch": "There are no figures to show this is more than a small add-on."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-10",
+    "what": "Prospective order pipeline of ₹30–45 crore from UK and European buyers after the London expo",
+    "customer": "UK and European buyers",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Generated strong order interest with initial order book of INR 30-45 Cr from buyers across the UK and Europe, showing positive future export signs"
+   },
+   {
+    "date": "2026-10-31",
+    "what": "Mangalsutra supply of 70–80 kg to one large conglomerate through Shri Rishab Gold",
+    "customer": "One of the trusted conglomerates (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "One of the trusted conglomerates alone now takes 70 kg to 80 kg of mangalsutra"
+   },
+   {
+    "date": "2026-02-10",
+    "what": "Advance Gold business of about 50 kg a month from Titan/Tanishq through the Starmangalsutra subsidiary",
+    "customer": "Titan (Tanishq)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So already, we have onboarded in our subsidiary, Starmangalsutra, and we are getting 50 kg on an average advanced gold business from Titan, expecting good business in subsidiary from that."
+   },
+   {
+    "date": "2026-02-10",
+    "what": "Onboarding of Damas, a large GCC retail chain, with a special 21-karat product range",
+    "customer": "Damas",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "One of the major achievement was onboarding Damas, which is one of the biggest retail chain in the GCC in just 3 months."
+   },
+   {
+    "date": "2026-10-31",
+    "what": "First UK client with an initial 30 kg order",
+    "customer": "Unnamed UK client",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "United Kingdom, our first show there gave us a good response. One new client started with an initial order of 30 kg."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-07",
+    "kind": "acquisition",
+    "with": "Purvi Gems & Jewellery (India) Pvt Ltd (renamed Prithvi Gems And Jewellery)",
+    "what": "Purchase of 100% of the company for up to ₹9 crore in cash, followed by a rights-issue infusion of up to ₹153 crore",
+    "opens": "Uncut and polki-type diamond jewellery, a category the company was not in",
+    "value_cr": 9,
+    "doc": "F028",
+    "quote": "for an aggregate cash consideration of upto Rs. 9,00,00,000 (Rupees Nine Crores)."
+   },
+   {
+    "date": "2025-12-11",
+    "kind": "acquisition",
+    "with": "Shri Rishab Gold",
+    "what": "Purchase of a 51% partnership interest through the subsidiary Starmangalsutra",
+    "opens": "A larger mangalsutra business and access to a large jewellery conglomerate as a customer",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "executed a Partnership Agreement with M/s. Shri Rishab Gold, a partnership firm engaged in the business of jewellery manufacturing, for the acquisition of 51% partnership interest in the said firm."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "acquisition",
+    "with": "Speed Bangle Pvt Ltd (formerly Ganna N Gold)",
+    "what": "Completed acquisition of a lightweight bangle maker",
+    "opens": "Lightweight bangles on a 100% Advance Gold basis, with a tax incentive",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "This quarter we have successfully completed the final transaction for Speed Bangle Private Limited (formerly Ganna N Gold)."
+   },
+   {
+    "date": "2026-10-31",
+    "kind": "partnership",
+    "with": "De Beers",
+    "what": "Co-created diamond collections and showcase space at De Beers exhibitions",
+    "opens": "Credibility and visibility in diamond jewellery",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "With De Beers, we have co-created collections and are giving dedicated space to showcase our products at their exhibitions."
+   },
+   {
+    "date": "2026-10-31",
+    "kind": "partnership",
+    "with": "World Gold Council",
+    "what": "Company products selected for World Gold Council campaigns",
+    "opens": "Referrals from retailers asking the Council for certain product lines",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The World Gold Council selected many of our products for its campaigns, including last year's major push on 24-karat jewelry."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "High gold prices are pushing buyers from 22-karat to 18, 14 and 9-karat and to lighter pieces, which suits the company's lightweight and lower-karat strengths",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Every quarter, we are seeing that there's a drastic change in the karatage shift from 22-karat shifting to 18-karat, 18-karat shifting to 14-karat and 9-karat."
+   },
+   {
+    "condition": "Retailers are consolidating suppliers toward large organised manufacturers as the B2B jewellery market moves from unorganised to organised",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Importantly, our customers are working to consolidate their supplier base."
+   },
+   {
+    "condition": "Higher customs duty and the government's call to curb gold imports caused temporary demand softness across the sector",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "While the wider sector is experiencing a temporary phase of demand softness as a result of this tightening conditions, Sky Gold business model is explicitly built to thrive in such an environment."
+   },
+   {
+    "condition": "Rising US interest rates are pushing up gold metal loan costs; the company currently uses no gold metal loans",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the upward pressure on the US interest rates will also have an impact on the lending rates as well, and specifically on the GML borrowing rates."
+   },
+   {
+    "condition": "War in the Middle East disrupted Gulf export demand earlier in the year",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So again, internationally, we are at a run rate of 7% - 8% right now. We were at the rate of 11% and Dubai and UAE is going back to normal."
+   }
+  ],
+  "summary": "Sky Gold remains a B2B maker of lightweight gold jewellery for Indian chains. The biggest genuinely new element is the export business built around the Dubai office opened in late 2025: it has grown from ₹35 crore a year in FY23 to ₹435 crore in Q2 FY27, about 18% of the business, against a stated target of about 20%. A first step into the UK/Europe has followed, with a 30 kg first order and a ₹30–45 crore pipeline against a 3–5% target. The mix is shifting toward higher-margin lines: lower-karat jewellery (about 14% of volume), diamond-studded jewellery (about 2.3–2.6% of revenue, with a target to double it) and Advance Gold job work (16% of volume but under 1% of revenue). Management credits these shifts with lifting gross margin to 9.6% and PAT margin to 5.4%. Acquisitions add mangalsutra (Shri Rishab Gold, ₹175 crore revenue), lightweight bangles (Speed Bangle, ₹42 crore) and uncut diamond jewellery (Purvi, bought for ₹9 crore and then given up to ₹153 crore). The largest open question is the ₹1,701 crore QIP raised in December 2026, more than the company's existing equity, whose use is undisclosed and which reverses the earlier promise to fund growth internally. Diamond and studded growth also adds working capital, and Gulf demand and gold-price-driven demand shifts remain risks.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,837 @@
+{
+ "symbol": "DEEPAKNTR",
+ "stamp": "7b35838a21e6c7995fb780e17258f309",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:16:12",
+ "usage": {
+  "input": 134933,
+  "output": 14355,
+  "seconds": 117
+ },
+ "cost_usd": 0.826832,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9749.0,
+   "sales_prev_ttm_cr": 7875.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3076.0,
+   "sales_growth_latest_quarter": 0.6172450052576235,
+   "opm_pct": 20.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 352
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106843597",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736672",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635316",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539103",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450633",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106441823",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Report on Special Window for re-lodgement of transfer requests of physical sharesfor the month of October, 2025'.",
+    "doc_id": "106438711",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440015",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106440055",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456957",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461186",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — ' Report on Special Window for re-lodgement of transfer requests of physical shares '.",
+    "doc_id": "106463308",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472484",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106490463",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492829",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501153",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510998",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106526890",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532594",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedure for Fair Disclosure of UPSI'.",
+    "doc_id": "106532649",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Limited Review Report on Un-audited Financial Results for the quarter and nine months period ended December 31, 2025 with UDIN'.",
+    "doc_id": "106532897",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'DNL-Q3FY26ResultsPresentation'.",
+    "doc_id": "106532903",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106542777",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106546554",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568481",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570249",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106576848",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106579435",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605984",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Press Release '.",
+    "doc_id": "106605987",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106615697",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates - Schedule Q4 & FY2O26 Earnings Conference Call",
+    "doc_id": "106620292",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625307",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106625349",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates - Q4 & FY2026 Results Presentation",
+    "doc_id": "106625527",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended 31st March, 2026'.",
+    "doc_id": "106644896",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106649143",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Intimation of AGM and Record Date'.",
+    "doc_id": "106687232",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693802",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106714163",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724611",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106724625",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106724632",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates -Q1 FY 2027 Investor Presentation",
+    "doc_id": "106725328",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729495",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Cessation — Cessation of Dileep Choksi as Non- Executive Independent Director of the company w.e.f. August 07, 2026.",
+    "doc_id": "106731420",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106731495",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106752809",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106752830",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106752849",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106752851",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106756036",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757785",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799900",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates-Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106800899",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820785",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106835025",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates- Q2 & H1 FY2027 Results Presentation",
+    "doc_id": "106835437",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106867478",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877085",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates - Investor Presentation",
+    "doc_id": "106877088",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates - Disclosure under Regulation 30 of SEBI LODR Regulations, 2015",
+    "doc_id": "106878921",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Deepak Nitrite makes chemical intermediates in two segments. Phenolics (phenol, acetone, isopropyl alcohol and now downstream solvents) is sold almost entirely in India. Advanced Intermediates (sodium nitrite, nitroaromatics, amines and agrochemical, dye and specialty intermediates) is sold roughly half in India and half abroad. In Q2 FY27 Phenolics revenue was ₹2,291 crore and Advanced Intermediates ₹811 crore, out of consolidated revenue of ₹3,091 crore, so Phenolics is roughly three-quarters of sales. The domestic-to-export mix was 85:15 in Q1 FY27. Recent record results (₹9,749 crore of sales in the last four quarters, up from ₹7,875 crore) came mainly from Phenolics, helped by supply disruption in imports, not from new businesses.",
+  "new": [
+   {
+    "name": "Integrated propylene-to-polycarbonate complex (phenol, BPA, PC resin)",
+    "kind": "business_line",
+    "what": "Subsidiary Deepak Chem Tech is building India's first integrated chain from propylene to polycarbonate resin at Dahej. The resin plant uses Trinseo technology and assets dismantled at Stade, Germany. It includes a new phenol plant fed by propylene from Petronet's PDH plant and a Bisphenol A plant of up to 240 KTA. The company would enter advanced materials, where India is fully import dependent, and could also sell 80-100 KTPA of extra phenol on the merchant market.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project under way since FY26: dismantling contractors appointed in Q1 FY26, BPA project cleared August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11700,
+     "target": "PC resin plant 'in line with our FY29 number'; integrated propylene-to-polycarbonate asset in FY30; 'in FY31, you already have seen a fully optimized utilization of polycarbonate'",
+     "market": "Polycarbonate resin imports into India 'in excess of about 2 lakh tonnes' (T1); 'in excess of 300,000 tonnes' (T4). Resin capacity 165,000 MT/yr (P1)."
+    },
+    "numbers_note": "Stated total cost rose from ₹8,500 crore (P1, Nov 2025) to about ₹9,000 crore (T5), ₹11,000 crore (T3), ₹11,500 crore (T2) and ₹11,700 crore (T1), apparently as BPA (₹2,500 crore, F037) was added. The timeline moved from December 2027 (T4) to June 2028 (T3) to FY29 for resin and FY30 for the integrated chain (T1). No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (165,000 MT/yr of resin, up to 240 KTA of BPA, 80-100 KTPA merchant phenol) but no revenue or price figures. Resin starts only in FY29 and full utilisation is expected around FY31, so its share of sales about three years out cannot be sized from the documents.",
+    "earnings_effect": "This is an investment phase. Capex is about ₹2,200-2,400 crore next year and ₹2,500 crore the year after, funded 60:40 debt to equity, with peak debt of about ₹8,000-8,500 crore. Management says it 'has a formidable IRR' but will not comment on margin. Until upstream integration is complete, resin will run on bought-out BPA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we continue to remain in line with our FY29 number."
+     },
+     {
+      "doc": "T1",
+      "quote": "INR 2,200 crore-INR 2,400 crore next year, INR 2,500 crore in the second year"
+     },
+     {
+      "doc": "F037",
+      "quote": "a project for the manufacture of Bisphenol A with a capacity of upto 240 KTA"
+     }
+    ],
+    "watch": "The timeline has already slipped by more than a year and the cost has risen by about ₹3,200 crore, while borrowing of up to ₹8,500 crore depends on relocating a German plant on schedule."
+   },
+   {
+    "name": "Polycarbonate compounds (pilot compounding facility)",
+    "kind": "product",
+    "what": "A pilot polymer compounding facility at Savli makes polycarbonate compound blends. These are being qualified with customers ahead of the resin plant, because compound approvals take up to 12-18 months. The company says it is approved in electronics, mobility and defence applications and names Mahindra, Panasonic, Goldmedal and Tata AutoComp. The compounding capacity is to be expanded in line with approvals.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Pilot facility set up at Savli by FY26; approvals reported through 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'our priority focus remains electronics, mobility, defence, and we'll see how to expand that beyond'",
+     "market": null
+    },
+    "numbers_note": "No revenue, volume or capex is stated; management declined to give tonnages.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the number of application approvals and named customers, no volumes or revenue. Size depends on the resin plant, due from FY29.",
+    "earnings_effect": "Management says compounds 'fetch obviously a higher price' than resin; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So right now, we are approved with electronic grade applications. We are approved with some degree of mobility, a key one, but this is defence as an application."
+     },
+     {
+      "doc": "T2",
+      "quote": "If I have to give you names of companies, I can give you names of companies like Mahindra, Panasonic, Goldmedal and Tata AutoComp, these are examples of names."
+     }
+    ],
+    "watch": "The facility is still a pilot asset and approvals have not yet been shown to turn into commercial volumes."
+   },
+   {
+    "name": "New Advanced Intermediates plants: fluorination, chlorination, photochlorination, specialty chemicals and multipurpose agro plant",
+    "kind": "capacity",
+    "what": "Deepak Chem Tech commissioned chlorination and specialty chemical plants at Dahej on 29 September 2026 for about ₹300 crore. These come in addition to the fluorination, photohalogenation and multipurpose agrochemical intermediate assets. The plants target agrochemical customers, often under contract or CDMO arrangements, and electronic chemicals, which is a new end-market. They are 'up-engineered' to run several chemistries, and trial volumes are being supplied.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Fluorination commissioned earlier; chlorination and specialty chemical plant commissioned 29 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Advanced Intermediates EBIT of about ₹240 crore this year and 'roughly in the range of about INR 400 crore, INR 420 crore' next year, with 14%-15% EBIT margin at steady state",
+     "market": null
+    },
+    "numbers_note": "₹300 crore is for the chlorination and specialty chemical plant only (F049). The EBIT guidance covers the whole Advanced Intermediates segment including legacy products, not the new plants alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives segment EBIT guidance (₹400-420 crore next year, 14-15% margin) but no revenue for the new plants. Their share of company sales cannot be separated from the legacy business.",
+    "earnings_effect": "These plants are expected to lift Advanced Intermediates EBIT margin from about 6-8% to 14-15% next year. Contracts carry 'formula-linked and cost pass-through clauses', which management says will reduce volatility.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And if I was to look at next year, it would be roughly in the range of about INR 400 crore, INR 420 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "In many cases, we have already started supplying the trial volumes from our commercial assets."
+     },
+     {
+      "doc": "T1",
+      "quote": "In a couple of applications, for example, the chlorination and fluorination, they are targeted at agrochemical customers."
+     }
+    ],
+    "watch": "Contracts are still being negotiated, and earlier guidance on these assets (fluorination, the BTC quality issue) slipped by several quarters."
+   },
+   {
+    "name": "Ammonia-to-amines backward integration (nitric acid, nitration, hydrogenation)",
+    "kind": "capacity",
+    "what": "The group now makes its own nitric acid (commissioned December 2025 at Nandesari for about ₹515 crore) and runs new nitration and second hydrogenation plants at Dahej. This covers the chain from ammonia to amines. The step is captive: it secures and lowers the cost of inputs for the existing nitration business rather than adding sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Nitric acid plant started 4 December 2025; nitration and second hydrogenation commissioned January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Upstream assets 'in excess of 100% capacity utilization' from September 2026",
+     "market": null
+    },
+    "numbers_note": "₹600 crore = ₹515 crore nitric acid (F005) + ₹85 crore nitration and second hydrogenation (F010). A separate ₹118 crore hydrogenation asset is mentioned in T5.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states no revenue is expected from nitric acid because it is consumed internally; the benefit shows up in margin, not sales.",
+    "earnings_effect": "Margin positive: it replaces spot-bought nitric acid. Buying at spot rates hurt Q3 FY26, and the nitric acid plant ran at only about 45% in Q4 FY26 because of technical issues.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This gives me the opportunity to say that we're no longer a nitration company that buys nitric acid. We're now a nitrogen company that nitrates."
+     },
+     {
+      "doc": "T4",
+      "quote": "which was into things like nitric acid production, we don't anticipate any revenue."
+     }
+    ],
+    "watch": "The nitric acid plant has already had technical breakdowns, and the margin gain has not yet shown in Advanced Intermediates EBIT, which fell to 6% in Q2 FY27."
+   },
+   {
+    "name": "MIBK, MIBC and acetophenone downstream solvents",
+    "kind": "product",
+    "what": "New plants at Dahej convert in-house acetone into MIBK and MIBC, using a divided-wall-column process. Acetophenone is made from the existing phenol asset. These products are sold to markets such as mining (frothing agents), where India has been import dependent. The plants were commissioned in August 2026 after about two years of delay, are running at about 60%, and have received EU REACH registration for exports.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned 6 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 735,
+     "target": "Optimal utilisation in FY28; 'confident about being able to reach 100% and exceeding that at short notice'",
+     "market": "India 'entirely import dependent' for MIBK (T4); Europe a large consumer for frothing and mining chemicals"
+    },
+    "numbers_note": "₹735 crore includes offsite utilities and infrastructure (F039). No revenue or capacity figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, price or revenue figure is given, so the share of sales cannot be sized. Run-rate depends on acetone-versus-MIBK economics.",
+    "earnings_effect": "Management expects 'a material uplift in terms of profitability' from shared site infrastructure. Output is decided on integrated profitability against selling acetone directly.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've started ramping up. I think right now, we're at about 60%."
+     },
+     {
+      "doc": "T1",
+      "quote": "As Sanjay has also mentioned, we recently were able to also get REACH registrations for both MIBK as well as MIBC."
+     }
+    ],
+    "watch": "There is Chinese overcapacity in MIBK, and the plant runs only when it beats selling acetone, so volumes may stay below capacity."
+   },
+   {
+    "name": "New specialty molecules, CDMO and R&D-led products (personal care, electronics, flow chemistry)",
+    "kind": "product",
+    "what": "A ₹100 crore R&D centre at Savli opened in October 2025 and supports a pipeline of about 15 new products. These are for mining chemicals, flame retardants, personal care, flavours and fragrances, polymers and electronics. Seven new products started production in Q2 FY26. Management says CDMO work in personal care and agchem is already being executed, and flow chemistry is due to contribute from next financial year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Seven products started in Q2 FY26; R&D centre inaugurated 1 October 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹100 crore is the R&D centre investment; management declined to quantify revenue from new products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management refused to give revenue or margin for these products, so they cannot be sized.",
+    "earnings_effect": "Stated as margin accretive: 'All of them have good margin profiles' (T5); 'either in line or better than the average margin profile that Advanced Intermediates has' (T2).",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "At the moment, we have a pipeline of about 15 products at various stages between R&D, piloting and awaiting customer feedback with regards to samples."
+     },
+     {
+      "doc": "T1",
+      "quote": "Rishabh, this is not in planning. This is already in execution. So for example, personal care, this is all CDMO opportunities."
+     }
+    ],
+    "watch": "Customer validation cycles of 3 to 24 months mean contribution has repeatedly been pushed to later quarters."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-30",
+    "kind": "partnership",
+    "with": "Praxair India (a Linde company)",
+    "what": "Build-own-operate on-site HyCO plant at Dahej supplying key feedstocks for the polycarbonate project",
+    "opens": "Secure feedstock supply for polycarbonate with lower upfront capex",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Under this ‘Build-Own-Operate’ model, Praxair India will manage the dedicated on-site infrastructure"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Trinseo",
+    "what": "Technology and plant assets for polycarbonate resin, relocated from Stade, Germany; the technology and equipment supplier will also be an anchor customer",
+    "opens": "Entry into polycarbonate resin manufacture",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "As you're aware, we've already signed an agreement with Trinseo for the technology and assets to make polycarbonate resins."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Not named",
+    "what": "Licensing and basic engineering package for the new phenol plant",
+    "opens": "Second phenol plant feeding polycarbonate and the merchant market",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "We've already signed an agreement for licensing and basic package for the phenol plant."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Petronet LNG",
+    "what": "Long-term propylene feedstock supply from its PDH plant",
+    "opens": "Own propylene supply for the new phenol and polycarbonate chain",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Supported by long-term feedstock agreements with Petronet LNG"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East war and supply-chain disruption raised the landed cost of phenol and acetone imports while domestic demand stayed firm.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Disruptions to international supply chains, higher landed cost of imports and firm domestic demand created a favorable market environment."
+   },
+   {
+    "condition": "The Indian government removed the import duty on phenol in Q1 FY27 and reinstated it in Q2.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, the Government had also removed the duty on imports of phenol and appreciate their support in reinstating it in Q2."
+   },
+   {
+    "condition": "A propylene shortage forced purchases from non-traditional sources at up to double the usual price.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In many cases, we've actually paid double the price that we would have paid and possibly close to double the index simply because that is how hard we had to work to proactively move propylene over to us given the geopolitical circumstances."
+   },
+   {
+    "condition": "China's anti-involution campaign and crackdown on hazardous chemistries are reviving demand for Indian nitroaromatics.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we are seeing that there is a resurgence in certain chemistries such as nitroaromatics, where we are seeing buoyant domestic as well as Western demand."
+   },
+   {
+    "condition": "The US removed its anti-dumping duty on Deepak's sodium nitrite and cut reciprocal tariffs on India.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "A boost to this strategy comes from a favourable shift in the U.S. India tariff policy, along with a complete removal of anti-dumping duty (ADD) by the U.S. on Deepak's sodium nitrite exports."
+   }
+  ],
+  "summary": "The record jump in sales and profit (last-four-quarter sales of ₹9,749 crore against ₹7,875 crore; H1 FY27 Phenolics EBIT of ₹933 crore) comes mainly from a new industry condition, not a new business. Disrupted phenol and acetone imports and the reinstated import duty let the existing Phenolics plant earn record spreads, although management says this is not a super cycle. The truly new business is the integrated propylene-to-polycarbonate complex, now costed at ₹11,700 crore including a 240 KTA BPA plant. It will not produce resin before FY29 or reach full utilisation before about FY31, and the documents give no revenue figure, so its size against today's sales is unclear; meanwhile it brings peak debt of about ₹8,000-8,500 crore. Nearer term, newly commissioned Advanced Intermediates plants (nitric acid, chlorination, fluorination, specialty chemicals) and MIBK/MIBC solvents are ramping up. For these, management guides segment EBIT rising from about ₹240 crore this year to ₹400-420 crore next year at a 14-15% margin, which would add roughly ₹160-180 crore of EBIT. Polycarbonate compounds and a pipeline of about 15 specialty and CDMO molecules are at the approval stage. Unproven: whether Advanced Intermediates margins actually rise after Q2 FY27's 6%, whether the polycarbonate timeline holds after repeated slippage, and how much of the Phenolics profit survives once import disruption eases.",
+  "nothing_new_because": null
+ }
+}

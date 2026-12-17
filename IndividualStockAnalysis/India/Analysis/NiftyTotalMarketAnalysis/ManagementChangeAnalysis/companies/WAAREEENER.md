@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## WAAREEENER — Waaree Energies Ltd.
 
@@ -8,10 +8,10 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Whole-Time Director and Chief Executive Officer** | Amit Ashok Paithankar (resignation; last day 2026-03-20) | Jignesh Devchandbhai Rathod (internal; from 2026-03-21) | effective | 2025-12-29 |
+| **Whole – Time Director and Chief Executive Officer** | Amit Ashok Paithankar (resignation; last day 2026-03-20) | Jignesh Devchandbhai Rathod (internal; from 2026-03-21) | effective | 2025-12-29 |
 
-- **Why Amit Ashok Paithankar is leaving, in the filing's words:** “I will be joining Saarv Solutions Private  Limited as a cofounder.”
-- In the documents: “Based on the recommendation of the Nomination and Remuneration Committee, approved the appointment of Mr. Jignesh Devchandbhai Rathod (presently CEO – Designate) as Whole -Time Director and Chief Executive Officer of the Company w.e.f. Saturday, March 21, 2026, subject to the approval of the shareholders.” — [2025-12-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/WAAREE_29122025200932_OutcomeofBoardMeeting_signed.pdf) · [2025-12-29 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_29122025201548_OutcomeofBoardMeeting_signed.pdf) · [2025-12-29 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_29122025202008_OutcomeofBoardMeeting_signed.pdf) · +1 more
+- **Why Amit Ashok Paithankar is leaving, in the filing's words:** “I will be joining Saarv Solutions Private Limited as a cofounder.”
+- In the documents: “The Board further approved appointment of Mr. Jignesh Rathod as Chief Executive Officer and Key Managerial Personnel w.e.f 16.05.2026 or such earlier date as may be notified, consequent upon earlier relieving of Mr. Amit Paithankar as WTD & CEO.” — [2025-12-29 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/WAAREE_29122025200932_OutcomeofBoardMeeting_signed.pdf) · [2025-12-29 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_29122025201548_OutcomeofBoardMeeting_signed.pdf) · [2025-12-29 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_29122025202008_OutcomeofBoardMeeting_signed.pdf) · +1 more
 
 *All 11 filing(s) read for the seats:* [2026-03-20 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/WAAREE_20032026202628_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_20032026203248_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Appointment](https://nsearchives.nseindia.com/corporate/WAAREE_20032026203721_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Resignation](https://nsearchives.nseindia.com/corporate/WAAREE_20032026204437_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Appointment](https://nsearchives.nseindia.com/corporate/WAAREE_20032026204932_OutcomeofBoardMeeting_signed.pdf) · [2026-03-20 Change in Management](https://nsearchives.nseindia.com/corporate/WAAREE_20032026205216_OutcomeofBoardMeeting_signed.pdf) · +5 more
 
@@ -26,7 +26,7 @@
 | PAT (₹ cr) | 1,274 | 1,928 | 3,884 |
 | PAT growth (%) | 155 | 51.3 | 102 |
 | PAT margin (%) | 11.2 | 13.3 | 14.6 |
-| EPS (₹) | 62.8 | 65.0 | 129 |
+| EPS (₹) | 47.0 | 65.0 | 129 |
 | Cash from operations (₹ cr) | 2,305 | 3,158 | 1,627 |
 | Free cash flow (₹ cr) | 968 | -114 | -3,209 |
 | ROCE (%) | 35.0 | 39.0 | — |
@@ -37,11 +37,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/WAAREEENER.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹3,046.70 on 2025-12-26 (the close before) → ₹2,385.20 on 2026-11-26: **-21.7%**; Nifty 500 +1.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Amit Ashok Paithankar** — Whole-Time Director and Chief Executive Officer, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
+**Amit Ashok Paithankar** — Whole – Time Director and Chief Executive Officer, in the seat since at least FY2025 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
 
 The company's results over the part of the tenure the reports on file cover:
 
@@ -57,9 +55,9 @@ The company's results over the part of the tenure the reports on file cover:
 
 ### 4. Track record — the incoming management
 
-**Jignesh Devchandbhai Rathod** — Whole-Time Director and Chief Executive Officer. from: internal; experience: over 18 years; qualifications: bachelor's degree of engineering from the Gujarat University, a master's degree business administration for working executives from SVKM's NMIMS and also holds a Doctorate (Ph.D.) in Business Administration from the Xavier Institute of Business Management Studies (XIBMS).
+**Jignesh Devchandbhai Rathod** — Whole – Time Director and Chief Executive Officer. from: internal; experience: over 18 years; qualifications: Bachelor’s degree in Engineering from Gujarat University, a Master’s degree in Business Administration for Working Executives from NMIMS, Mumbai, and a Doctorate in Business Administration from XIBMS.
 
-The filing's own profile: “He has been associated with the Company since November 28, 2007, and brings over 18 years of extensive experience across manufacturing operations, capacity expansion, process optimisation, technology integration, and large-scale execution. Currently responsible for overseeing the end-to-end operations across the Company's manufacturing facilities, Mr. Rathod has played a pivotal role in scaling production capacities, driving operational efficiencies, strengthening quality systems, and supporting the Company's expansion and modernization initiatives.”
+The filing's own profile: “Mr. Jignesh Rathod is a seasoned leader with deep institutional knowledge and a proven execution track record. He holds a Bachelor’s degree in Engineering from Gujarat University, a Master’s degree in Business Administration for Working Executives from NMIMS, Mumbai, and a Doctorate in Business Administration from XIBMS. He has been associated with the Company since November 28, 2007, and brings over 18 years of extensive experience across manufacturing operations, capacity expansion, process optimisation, technology integration, and large-scale execution.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
@@ -68,13 +66,7 @@ The filing's own profile: “He has been associated with the Company since Novem
 
 ### 5. On the calls
 
-9 passage(s) from 4 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **Trading Symbol:** WAAREEENER Sub: Transcript of the Analysts/Institutional Investors Meeting / Call on Unaudited Financial Results for the quarter and half year ended September 30, 2025 Dear Sir/ Madam, Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed the transcript of the conference call on Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025 held on Friday, October 17, 2025 at 12:30 p.m. (IST). The above information is also available on the website of the Company i.e. www.waaree.com . Kindly take the information on record. Thanking you, Yours faithfully, For Waaree Energies Limited Rajesh Ghanshyam Gaur Company Secretary & Compliance Officer M.No. A34629 “Waaree Energies Limited Q2 FY '26 Earnings Conference Call ” October 17, 202 5 MANAGEMENT : MR. AMIT PAITHANKAR – WHOLE TIME DIRECTOR AND CHIEF EXECUTIVE OFFICER – WAAREE ENERGIES LIMITED MS. SONAL SHRIVASTAVA – CHIEF FINANCIAL OFFICER – WAAREE ENERGIES LIMITED MR. ABHISHEK PAREEK – GROUP HEAD FINANC E – WAAREE ENERGIES LIMITED MR. NEERAJ VINAYAK – VICE PRESIDENT – INVESTOR RELATIONS –WAAREE ENERGIES LIMITED MR. ROHIT WADE – GENERAL MANAGER - INVESTOR RELATIONS – WAAREE ENERGIES LIMITED
+8 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Jan 2026 — about the seat
 

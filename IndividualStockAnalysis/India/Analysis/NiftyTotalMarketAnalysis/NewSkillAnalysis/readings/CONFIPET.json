@@ -1,0 +1,432 @@
+{
+ "symbol": "CONFIPET",
+ "stamp": "3520ae4e3c3fc05dc2a459bf679d4d89",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:47",
+ "usage": {
+  "input": 40135,
+  "output": 8024,
+  "seconds": 63
+ },
+ "cost_usd": 0.32101999999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7254.0,
+   "sales_prev_ttm_cr": 3717.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2235.0,
+   "sales_growth_latest_quarter": 1.2736520854526958,
+   "opm_pct": 7.0,
+   "industry": "LPG/CNG/PNG/LNG Supplier",
+   "broad_industry": "Gas",
+   "market_value_rank": 1025
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106870805",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867317",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106865098",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-27",
+    "title": "Investor presentation",
+    "doc_id": "106758791",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445927",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Confidence Petroleum India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106446078",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Statement of deviation(s) or variation(s)",
+    "doc_id": "106446081",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Outcome of Board Meeting — Board meeting held on December 08, 2025.",
+    "doc_id": "106463518",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — General Updates-Resignation of Statutory Auditor (Joint)",
+    "doc_id": "106482913",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106520249",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Confidence Petroleum India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535835",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Intimation for acquisition of Subsidiary",
+    "doc_id": "106583769",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 10, 2026.",
+    "doc_id": "106586423",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Confidence Petroleum India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106650101",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates- Confirmation of Divestment of Investment by BW LPG Shipping FZCO",
+    "doc_id": "106654663",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106654785",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates- Announcement under Regulation 30 of SEBI (LODR) Regulations,2015- Re-constitution of Committees.",
+    "doc_id": "106655230",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — -Newspaper advertisement for transfer of equity shares and Unclaimed Dividend to IEPF.",
+    "doc_id": "106662692",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — General Updates- Investor Presentation",
+    "doc_id": "106671553",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Confidence Petroleum India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736459",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates-Earning Conference Call (Q1FY27) scheduled on 21st August, 2026 at 03:30 PM",
+    "doc_id": "106748896",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — General Updates-Corporate Presentation",
+    "doc_id": "106752146",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Outcome of Board meeting held on September 8, 2026'.",
+    "doc_id": "106774302",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Confidence Petroleum India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859931",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — General Updates- 1. Appointment of Joint CFO",
+    "doc_id": "106870767",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Confidence Petroleum is a private-sector LPG company. It imports LPG, bottles it at more than 68 plants and sells it in three ways: in bulk to about 300 industrial customers, in cylinders under its GoGas brand to dealers and HoReCa (hotel, restaurant and catering) accounts, and through more than 315 Auto LPG dispensing stations. It also runs about 56 CNG retail stations in Bengaluru and makes LPG and high-pressure cylinders at its own plants. The company does not give a revenue split by segment. It says packed LPG sells about 18,000 to 20,000 metric tons a month, private marketers hold about 6% of India's LPG market, and the company holds 33% of that private segment.",
+  "new": [
+   {
+    "name": "Industrial and commercial customers won from PSU suppliers during the West Asia LPG disruption",
+    "kind": "customer_class",
+    "what": "When the Middle East supply disruption forced PSU (public-sector) suppliers to cut supplies to commercial and industrial users, the company used its inventory and switched sourcing to the US, Africa and other regions to keep delivering. It signed 2–3 year supply agreements with new customers, with prices linked to international prices and a commitment to stay price competitive. Management names Patanjali, Parle and Pizza Hut among the new customers. This is the main driver of the near-doubling of volumes: quarterly sales rose 127% year on year to ₹2,235 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "During the West Asia disruption, from about Q1 FY27 (quarter to June 2026), per the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will increase our revenue and PAT by, say, quarter-on-quarter 10% to 15% (August 2026); in November 2026: 'on the bottom line, we are on the track', with revenue depending on LPG prices",
+     "market": "India's LPG market about 35.04 million metric tons, projected at 40 to 42 million metric tons by FY2030; OMCs hold about 94% of sales"
+    },
+    "numbers_note": "The documents do not separate revenue from the new customers. Company-level figures: Q2 FY27 revenue ₹2,235 crore against ₹983 crore a year earlier; H1 FY27 revenue ₹4,644 crore against ₹2,095 crore. Management says volumes roughly doubled year on year and that part of the revenue growth came from higher LPG prices. The August call gives Q1 PAT as about ₹62.60 crore in one place and 'exceeding INR66 crores' in another.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Company sales roughly doubled, from ₹3,717 crore to ₹7,254 crore over the last four quarters. However, the documents do not say how much of this comes from the new long-term customers rather than from higher prices or existing customers.",
+    "earnings_effect": "Q2 FY27 EBITDA rose 93% to ₹161 crore at a 7.2% margin, and PAT rose to ₹69 crore from ₹20 crore. Management says per-unit margins are 'intact' even though percentage margins look diluted by high LPG prices. Longer US procurement cycles and supplier advances have pushed net debt to about ₹820 crore, funded with short-term borrowing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also entered into new long-term supply arrangements with industrial customers, with new and old customers, commitment to remain price competitive, ensuring sustained customer relationship and supply continuity."
+     },
+     {
+      "doc": "P2",
+      "quote": "Several marquee customers who initially engaged with Confidence during this challenging period have subsequently entered into longerterm procurement arrangements with us."
+     },
+     {
+      "doc": "P2",
+      "quote": "if I compare year-on-year, almost the volumes are doubled."
+     }
+    ],
+    "watch": "The contracts give the company only a first right of refusal at competitive prices, so customers can return to PSU suppliers once Middle East supply normalises if those suppliers offer lower prices."
+   },
+   {
+    "name": "Type 4 high-pressure (CNG) cylinder plant at Butibori, Nagpur",
+    "kind": "technology",
+    "what": "The company has finished the capex for a plant at Butibori, near Nagpur, that makes Type 4 high-pressure cylinders for CNG. The intended customers are city gas distribution companies, fleet owners and car makers, who would use these cylinders in place of older Type 1 and Type 2 cylinders. In August 2026 management said orders had started and deliveries would begin in one to two months. The November call lists high-pressure cylinder manufacturing as a five-year growth area but gives no update on production.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Capex completed by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, order value or revenue target for the plant.",
+    "earnings_effect": "Not stated. Management said it would assess margins only after the first deliveries.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "So, the capex is already completed for Type 4 cylinder manufacturing unit, which is coming up in Butibori."
+     },
+     {
+      "doc": "P2",
+      "quote": "The customer base for these Type 4 cylinders will be the CGD players, as well as the car fleet owners, OEMs, which will install these, replacing the older kind of Type 1 or Type 2 cylinders."
+     },
+     {
+      "doc": "P2",
+      "quote": "As of now, the orders are started, so we start going to deliver in 1 to 2 months."
+     }
+    ],
+    "watch": "Production was tied to an order book that was still being finalised, and the November call does not confirm that deliveries have begun."
+   },
+   {
+    "name": "CNG retail network in Bengaluru",
+    "kind": "business_line",
+    "what": "The company runs CNG retail stations in Bengaluru. An analyst described this as a joint venture with GAIL targeting 100 stations. Capex has been done on 56 stations, another 10 are in the pipeline, and management now aims to reach 100 by next Diwali. Daily sales have grown from 500–800 kg at the start to about 3 lakh kg, or roughly 6,000–6,200 kg per station. The company is also in talks with gas distributors in Mumbai, Hyderabad and Indore, but nothing is finalised.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "More than four years ago, per an analyst's question on the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our next three to four quarters, we will complete this target. … We are focusing by next Diwali; it will be over. (target of 100 stations)",
+     "market": null
+    },
+    "numbers_note": "Volume is about 3 lakh kg per day. The documents give no CNG price or revenue, so no rupee figure can be derived.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only station counts and a daily volume of about 3 lakh kg are given. There is no revenue figure to compare with total sales of ₹7,254 crore.",
+    "earnings_effect": "Management says that once stations are connected to the pipeline network ('online'), logistics costs fall and margins rise. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, basically, we have already done capex on 56 stations."
+     },
+     {
+      "doc": "T1",
+      "quote": "Because 56 is already over, and another 10 are under pipeline. So, it'll be 66. We are focusing by next Diwali; it will be over."
+     },
+     {
+      "doc": "P2",
+      "quote": "Per day, we were selling around 500 to 800 kg. Now we reach around 3 lakh kg per day, which is a very quantum for a such short period of time."
+     }
+    ],
+    "watch": "The 100-station target has slipped repeatedly over four years, and expansion depends on getting existing stations connected first."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "New long-term LPG supply customers won during the supply disruption",
+    "customer": "Parle, Pizza Hut and others",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Today, Parle is associated with us. Pizza Hut is there, and many other companies have become new customers, and they have good faith in the company, and we are supplying that."
+   },
+   {
+    "date": null,
+    "what": "LPG supply to Patanjali locations",
+    "customer": "Patanjali",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "I am proud to say that Patanjali’s Ramdev Baba called me and said, \"Deliver LPG everywhere in my Patanjali.\""
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-08",
+    "kind": "acquisition",
+    "with": "BW LPG Infrastructure DMCC (seller)",
+    "what": "Bought the remaining 50% of BW Confidence Enterprise Private Limited (25,00,000 shares), making it a wholly owned subsidiary",
+    "opens": "Full ownership of the former joint venture. The filing does not say what the entity does.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Consequently, upon completion of the aforesaid acquisition, BW Confidence Enterprise Private Limited has become a wholly owned subsidiary of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East geopolitical disruption to LPG supply, causing price and availability volatility",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During the quarter, the LPG industry continued to face challenges arising from the ongoing geopolitical developments and supply uncertainties in the Middle East, which resulted in volatility in international LPG prices and availability also."
+   },
+   {
+    "condition": "PSU suppliers cut supplies to commercial and industrial customers, letting the company step in",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "So, at the beginning of the quarter, we had adequate LPG inventory in hand, while PSU faced supply constraint and had to temporary reduced supplies to commercial and industrial customer."
+   },
+   {
+    "condition": "Shift to US imports lengthens the procurement cycle and raises working capital and short-term debt",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The increase in LPG imports from the USA, in response to supply disruptions in the Middle East, has lengthened our procurement cycle and raised our working capital requirement."
+   },
+   {
+    "condition": "Higher LPG prices temporarily cut Auto LPG demand",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "During the quarter, our Auto LPG business witnessed a temporary slowdown due to higher LPG prices, which impacted demand across the industry."
+   },
+   {
+    "condition": "India's LPG consumption projected to keep growing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "India's LPG market, currently estimated at around 35.04 million metric tons, is projected to reach approximately 40 million to 42 million metric tons by FY 2030, potentially positioning India as the world's largest LPG consumer by 2030."
+   }
+  ],
+  "summary": "The main new thing is a change in industry conditions. The West Asia LPG disruption caused PSU suppliers to cut supplies to commercial and industrial users, and the company kept delivering by importing from the US and elsewhere. It then signed 2–3 year, price-linked contracts with new industrial and commercial customers such as Patanjali, Parle and Pizza Hut. Volumes roughly doubled and quarterly sales rose 127% to ₹2,235 crore, but the documents do not say how much of total sales the new customers account for. Earnings rose sharply: Q2 FY27 PAT was ₹69 crore against ₹20 crore a year earlier, at a 7.2% EBITDA margin. The cost has been heavier working capital, with net debt of about ₹820 crore funded by short-term borrowing. Two smaller, adjacent businesses are the Type 4 CNG cylinder plant (capex done, first orders reported in August) and the Bengaluru CNG network (56 stations, about 3 lakh kg a day, aiming for 100 by next Diwali); neither has stated revenue. What remains unproven is whether the new customers stay once Middle East supply and PSU pricing normalise, and whether management's guidance of 10–15% quarter-on-quarter growth in profit holds. In November management reaffirmed that guidance for profit but said revenue depends on LPG prices.",
+  "nothing_new_because": null
+ }
+}

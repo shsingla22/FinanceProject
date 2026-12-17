@@ -115,15 +115,17 @@ From the documents:
 - *call of 20 May 2026* — “During FY26 alone, India added around 55 GW of non-fossil fuel capacity, and this is the highest increase in any year.”
 - *call of 20 May 2026* — “for the first time at an all-India level, DISCOMs have reported positive profit after tax of approximately INR 2700 crore.”
 
+**Across the industry** (Financial Institution): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 1 Apr 2026 | CFO: effective | Rajesh Kumar Agarwal takes over from Sandeep Kumar (internal); Director (Finance) on the Board and Chief Financial Officer (CFO). retirement | 25 |
 
-From the filings: “the Board of Directors in its meeting held today i.e. 30.04.2026 has appointed Shri Rajesh Kumar Agarwal, as Director (Finance) on the Board of Power Finance Corporation Limited w.e.f. 23.04.2026.”
+From the filings: “it is to further inform that pursuant to said MoP order, the Board of Directors in its meeting held today i.e. 30.04.2026 has appointed Shri Rajesh Kumar Agarwal, as Director (Finance) on the Board of Power Finance Corporation Limited w.e.f. 23.04.2026.”
 
 ## A newer company
 
@@ -145,11 +147,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 26 | 1 × 19 + 0.3 × 19 + 0.15 × 11 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **32** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **47** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **8** | 30% of the rating |
-| **Rating** | **20 — E** |  |
+| **Rating** | **28 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

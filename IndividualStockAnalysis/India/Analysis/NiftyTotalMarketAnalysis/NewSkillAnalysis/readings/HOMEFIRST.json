@@ -1,0 +1,673 @@
+{
+ "symbol": "HOMEFIRST",
+ "stamp": "25b8957fe34a734eef0c491135f55da3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:45",
+ "usage": {
+  "input": 163829,
+  "output": 7325,
+  "seconds": 61
+ },
+ "cost_usd": 0.801816,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2088.0,
+   "sales_prev_ttm_cr": 1752.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 567.0,
+   "sales_growth_latest_quarter": 0.18867924528301883,
+   "opm_pct": 40.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 548
+  },
+  "left_out": [
+   "the end of P1 (it runs to 66,126 characters)",
+   "the end of P2 (it runs to 62,994 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841598",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724397",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106619473",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514119",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830664",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712220",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Resignation — Resignation of Ms Vilasini Subramaniam as Head Strategic Alliances of the company w.e.f. November 14, 2025.",
+    "doc_id": "106445665",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — CSA score assigned by S&P Global",
+    "doc_id": "106450940",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company'.",
+    "doc_id": "106454477",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company.",
+    "doc_id": "106471311",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — ESG score by ESG Risk Assessments & Insights Limited ( ESG Risk AI )",
+    "doc_id": "106489387",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company",
+    "doc_id": "106502446",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Home First Finance Company India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106504912",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter ended December 31, 2025\".",
+    "doc_id": "106504927",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Change in Management — Reappointment of Ms. Kavita Semwal as Chief Compliance Officer of the Company",
+    "doc_id": "106504936",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release (Revised) — a revised press release dated January 22, 2026, titled \"Revision in Investor Press Release on the Financial and Operational Performance of the Company for the quarter ended December 31, 2025\".",
+    "doc_id": "106505043",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Intimation of allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company.",
+    "doc_id": "106539831",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — allotment of Equity shares against exercise of vested Employee Stock Options under ESOPSchemes of the Company",
+    "doc_id": "106559523",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Grant of 8,60,000 Stock Options under the Home First Finance Company India Limited - Employee Stock Option Scheme 2024",
+    "doc_id": "106578921",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — ESG score by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106580832",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company",
+    "doc_id": "106608743",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Home First Finance Company India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106611466",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106611533",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106611659",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Applicability of Disclosure to be made by entities identified a Large Corporate pursuant to SEBI Circular no. SEBI/HO/DDHS/DDHSPOD1/P/CIR/2023/172 dated October 19, 2023'.",
+    "doc_id": "106636342",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Record Date and Date of payment of Final Dividend for FY26",
+    "doc_id": "106636367",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting (BRSR) for FY26'.",
+    "doc_id": "106647834",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Communication to Shareholders regarding Intimation of Tax Deduction on Dividend",
+    "doc_id": "106651684",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — letter sent to the members providing weblink of the Integrated Annual Report for FY26 and the Notice convening the 17th AGM, to those Members whose e-mail addresses are not registered with the Company/Registrar & Transfer Agent/ Depositories",
+    "doc_id": "106651686",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company.",
+    "doc_id": "106665147",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — the ESG Score assigned by ESG Risk Assessments and Insights Limited.",
+    "doc_id": "106668692",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Presentation by the Managing Director and CEO at the 17th Annual General Meeting of the Members of Home First Finance Company India Limited (the Company ) held on Wednesday, June 24, 2026.'.",
+    "doc_id": "106673368",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106673965",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation — Resignation of Ms Nutan Gaba Patwari as Chief Financial Officer of the company w.e.f. close of business hours on August 31, 2026.",
+    "doc_id": "106674928",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106675393",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Grant of 3,10,000 Stock Options under the Home First Finance Company India Limited Employee Stock Option Scheme 2021",
+    "doc_id": "106684510",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — ESG Rating by CRISIL ESG Ratings & Analytics Limited",
+    "doc_id": "106684515",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — ESG Rating by SES ESG Research Private Limited",
+    "doc_id": "106699577",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Intimation of allotment of Equity shares against exercise of vested Employee Stock Options under ESOP Schemes of the Company.",
+    "doc_id": "106709438",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Home First Finance Company India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712179",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106712229",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Prior Intimation under Regulation 29 and 50 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 to consider the issuance of Non Convertible Debentures",
+    "doc_id": "106748723",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106752261",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation — Resignation of Ms Nutan Gaba Patwari as Chief Financial Officer of the company w.e.f. August 31, 2026.",
+    "doc_id": "106763017",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106763022",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — ESG score by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106766994",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Appointment — Appointment of Mr Vineet Taneja as an Additional Non-Executive Independent Director of the Company of the company w.e.f. October 24, 2026.",
+    "doc_id": "106827628",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Home First Finance Company India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and other matters.",
+    "doc_id": "106830649",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106830682",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Appointment — Appointment of Ms Rinkoo Somani as Chief Financial Officer of the company w.e.f. October 27, 2026.",
+    "doc_id": "106830696",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — General Updates - Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106830701",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Retirement — vacation of office by Independent Director upon completion of tenure",
+    "doc_id": "106839878",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Change in the Corporate Office Address of Registrar and Share Transfer Agent of the Company",
+    "doc_id": "106848094",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Appointment — Appointment of Mr Saurav Sinha as an Additional Non- Executive Independent Director of the company w.e.f. December 03, 2026.",
+    "doc_id": "106877873",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Disclosure under Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 CSA score assigned by S&P Global",
+    "doc_id": "106880682",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — the ESG Rating by CFC Finlease Private Limited",
+    "doc_id": "106884974",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Renewal of Certificate of Registration by the Insurance Regulatory and Development Authority of India ( IRDAI ) to act as Corporate Agent (Composite)",
+    "doc_id": "106886538",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Home First Finance is an affordable housing finance company. It lends mainly to first-time home buyers with monthly family incomes under ₹50,000, many of them informally employed, across 13 states and union territories through 181 branches. Assets under management were ₹18,010 crore at September 2026. By product, housing loans are 84% of AUM, loan against property 15% and shop loans 1%. Salaried borrowers are 68% and self-employed 32%. Income is almost entirely interest on loans plus gains on assigned loans: total income was ₹567 crore in the September 2026 quarter and ₹2,088 crore over the last four quarters. Gujarat (28.6%), Maharashtra (15.4%), Madhya Pradesh (11.2%) and Tamil Nadu (10.0%) are the largest states by loan assets.",
+  "new": [
+   {
+    "name": "Co-lending with banks",
+    "kind": "partnership",
+    "what": "Home First originates loans of ₹20–40 lakh, mostly to customers with more formal incomes, and books them jointly with partner banks (Central Bank of India, Axis Bank and Union Bank of India) at rates of 8–10%. Disbursements doubled in FY26. In FY27 the channel stalled while the company and its partners adopted new RBI co-lending guidelines: only ₹1.8 crore was disbursed in Q2 FY27, against ₹46 crore in Q1. Management uses it to offer a wider range of products to its connectors without taking the full loan on its own balance sheet.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Before FY25; disbursements were ₹153 crore in FY25 and ₹307 crore in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We aim to take co-lending contribution to 10% of AUM as we scale.",
+     "market": null
+    },
+    "numbers_note": "The 100% growth is FY26 disbursement against FY25 (₹307 crore against ₹153 crore). The co-lending book was ₹593 crore (3.3% of AUM) at September 2026, against ₹617 crore (3.6%) at June 2026 and ₹593 crore (3.7%) at March 2026, so it has shrunk as a share of AUM. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The book is 3.3% of AUM and the stated aim is 10% of AUM. The documents give no revenue from co-lending, and the loans carry 8–10% rates against roughly 13% on the core book, so its share of sales cannot be sized from what is stated.",
+    "earnings_effect": "Management describes co-lending as yield agnostic, earning an effective spread of about 5%, similar to the core business. They present it mainly as a capital-efficient productivity tool, not as a margin driver.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Co-lending disbursements stood at Rs. 1.8 crore during the quarter, taking the co-lending portfolio to Rs. 593 crore or 3.3% of the AUM."
+     },
+     {
+      "doc": "T4",
+      "quote": "We aim to take co-lending contribution to 10% of AUM as we scale."
+     },
+     {
+      "doc": "T3",
+      "quote": "In co-lending, disbursement for FY26 doubled, rising from INR153 crores in FY25 to INR307 crores in FY26."
+     }
+    ],
+    "watch": "Management has promised a revival repeatedly, first by June 2026 and now in Q3 FY27, and it has not yet arrived, so it is unproven that the channel can reach 10% of AUM."
+   },
+   {
+    "name": "In-house AI underwriting and customer platform",
+    "kind": "technology",
+    "what": "Four in-house AI tools are now live: Cue (customer communications, handling 95% of calls), ClariFi (a case summary for underwriters on every loan file), BankLens (bank statement analysis in about a minute) and DocIQ (reading and extracting data from documents). Over the next 18 months the company plans to merge them into one shared data and decision platform and extend AI into sourcing, collections and servicing, with a virtual underwriter planned for October 2027 to March 2028. It does not sell these tools; their value is lower costs and faster turnaround.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phase 1 foundation runs from October 2025 to March 2027; Cue was operational by Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "On opex, our commitment is to reduce by 10 basis points every year.",
+     "market": null
+    },
+    "numbers_note": "No spending or savings are quantified. Opex to assets was 2.6% in Q2 FY27 against 2.8% in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal cost and productivity tool, not a revenue line, so it has no share of sales.",
+    "earnings_effect": "Management targets a 10 basis point yearly reduction in opex to assets and says AI could deliver more than that if it works well. It is cautious on any effect on loan origination.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Four in-house developed capabilities are live today."
+     },
+     {
+      "doc": "T1",
+      "quote": "Together, they are shortening turnaround times and lowering document handling costs, while every credit decision stays with our underwriters."
+     },
+     {
+      "doc": "T1",
+      "quote": "On opex, our commitment is to reduce by 10 basis points every year."
+     }
+    ],
+    "watch": "The cost savings are not yet separately measured, and management itself said it is too early to attribute improvements to AI."
+   },
+   {
+    "name": "Developer-led apartment lending in Mumbai and Pune",
+    "kind": "customer_class",
+    "what": "Home First is sourcing informally employed buyers from developer projects in Mumbai and Pune, for example in the deep suburbs of Kalyan, Ambernath and Badlapur, in markets traditionally served by banks. Management says the strategy began about 24 months ago and has become much larger. It is part of a wider shift toward bigger loans: loans above ₹25 lakh have risen to about 18% of the portfolio from 12–14%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About 24 months before May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Mumbai and Pune are not reported separately. Maharashtra was 15.4% of gross loan assets at September 2026, against 14.5% a year earlier. Apartments (including rowhouses) were about 30% of the portfolio in T1, against 16% in T4, but the two definitions may differ.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No city-level or segment revenue is stated; only the Maharashtra state share (15.4% of loans) is given.",
+    "earnings_effect": "Management says yields on larger loans are only marginally lower, with some compression expected over time that it plans to offset through lower operating costs.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we started this transformation about 24 months ago and entering these developers, entering into the developer segment and sourcing customers from there."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we have really turned around and created a huge success in some of these markets."
+     },
+     {
+      "doc": "T2",
+      "quote": "But over time, there would be marginal compression because these are customers who are buying larger properties."
+     }
+    ],
+    "watch": "Loans with loan-to-value above 80% are rising with this business, and these better-profile borrowers may be more easily refinanced away by cheaper lenders."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Co-lending partner banks (Central Bank of India, Axis Bank, Union Bank of India)",
+    "what": "Joint origination of higher-ticket home loans under RBI's new co-lending framework",
+    "opens": "Lending to more formal, higher-ticket customers without holding the full loan on its own balance sheet",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Along with partners, we are strengthening the infrastructure and operational capabilities to unlock the full potential of the co-lending channel, enabling wider customer reach, capital-efficient growth and enhanced operating productivity."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A draft insurance regulator circular on insurance distribution fees would cut return on assets by about 35 basis points. Management hopes about 10 basis points comes back as a concession and plans to make up the rest through more loan against property, more loan assignment and pricing or fee changes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The final impact on our ROA is about ~35 basis points."
+   },
+   {
+    "condition": "Interest rates are rising after an RBI repo rate hike, and RBI has issued draft guidelines on how lenders set and reprice loan rates. The loan book is fully floating, so higher borrowing costs are to be passed on to customers, but only after a lag.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Right now, we have not taken any PLR increase because our borrowing cost has also not moved up post the repo rate change."
+   },
+   {
+    "condition": "New RBI co-lending guidelines stalled co-lending disbursements for two quarters while partners adopted them.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we are working through a set of new guidelines, which RBI had issued and we are working with our partners to get that implemented."
+   },
+   {
+    "condition": "Banks are moving up to larger loans, leaving ₹25–50 lakh borrowers with weak documentation to lenders like Home First.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Banks have also raised their threshold for lending to customers."
+   },
+   {
+    "condition": "Housing demand is healthy across the company's markets, and the tariff-related stress in Gujarat and Tamil Nadu has eased.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Demand is good across the board."
+   }
+  ],
+  "summary": "Little at Home First is truly new: it remains an affordable home lender growing AUM about 25% a year by adding branches, with UP and the southern states as growth targets. The new elements are adjacent. Co-lending with banks is the main one: the book is ₹593 crore (3.3% of AUM) against a stated aim of 10% of AUM, but disbursements stalled at ₹1.8 crore in Q2 FY27 because of new RBI rules, and the documents give no revenue figure to size it against ₹2,088 crore of annual sales. Four in-house AI tools are now live, and management ties them to a 10 basis point yearly cut in operating costs to assets, which helps earnings but adds no revenue. Developer-led apartment lending in Mumbai and Pune is scaling, but it is not reported separately. In the industry, a draft insurance-fee rule threatens about 35 basis points of return on assets, which management plans to offset, while rising rates are a mild headwind on a fully floating book. Still unproven: the co-lending revival, the measured AI savings and the credit quality of larger, higher loan-to-value apartment loans.",
+  "nothing_new_because": null
+ }
+}

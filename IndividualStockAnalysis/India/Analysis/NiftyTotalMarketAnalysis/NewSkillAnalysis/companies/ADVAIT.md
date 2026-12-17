@@ -235,6 +235,8 @@ From the documents:
 - *call of 5 Nov 2026* — “So it's a gradual transition which is happening and we believe that it will take about 1 to 3 years as to have the unit economics to be more meaningful and direct to impact our industry.”
 - *call of 6 Jun 2026* — “Looking at the margin, madam, in this year we have seen very high growth in the prices of the metals, also the fuel, and lot of ingredients.”
 
+**Across the industry** (Other Electrical Equipment): of the 17 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

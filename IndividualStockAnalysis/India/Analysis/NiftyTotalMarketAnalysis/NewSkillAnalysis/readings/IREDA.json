@@ -1,0 +1,813 @@
+{
+ "symbol": "IREDA",
+ "stamp": "73f4cb848073684bfebc2ff6b83a3f39",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:59:22",
+ "usage": {
+  "input": 105733,
+  "output": 11589,
+  "seconds": 89
+ },
+ "cost_usd": 0.654712,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8900.0,
+   "sales_prev_ttm_cr": 7608.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2346.0,
+   "sales_growth_latest_quarter": 0.14049586776859502,
+   "opm_pct": 30.0,
+   "industry": "Financial Institution",
+   "broad_industry": "Finance",
+   "market_value_rank": 275
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106435963",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106435967",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Intimation of Cancellation of the Scheduled Meeting with Analyst/ Institutional Investors in London",
+    "doc_id": "106437141",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Change in Management — Changes in the Senior Management Personnel of the Company",
+    "doc_id": "106464272",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106483083",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — IREDA - Business Performance upto December 31, 2025 (Provisional)",
+    "doc_id": "106484557",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"IREDA Secures Excellent Rating for Fifth Consecutive Year in MoU Performance\".",
+    "doc_id": "106491851",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 09.01.2026",
+    "doc_id": "106493358",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 09.01.2026",
+    "doc_id": "106493359",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Indian Renewable Energy Development Agency Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106493400",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Investor Presentation for period ended 3112025'.",
+    "doc_id": "106493401",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Audited Standalone Financial Statements for the period ended 3112025'.",
+    "doc_id": "106493405",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Audited Consolidated Financials for the period ended 31122025'.",
+    "doc_id": "106493407",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — a press release dated January 16, 2026, titled \"IREDA Global Green Energy Finance IFSC Limited Sanctions Its First International Green Energy Loan\".",
+    "doc_id": "106499559",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of Board of Directors of the Company held on February 06 , 2026",
+    "doc_id": "106524173",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Outcome of the meeting of Board of Directors of the Company held on February 06, 2026",
+    "doc_id": "106524186",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Change in Management — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106548223",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106551416",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561612",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106561630",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106572771",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Agreements — Intimation under Regulation 30 of the SEBI LODR Regulations, 2015",
+    "doc_id": "106574392",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirement) Regulations, 2015\".",
+    "doc_id": "106576275",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — IREDA - Business Performance for the year ended March 31, 2026 (Provisional)",
+    "doc_id": "106576530",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — ' Disclosure under Regulation 31(4) of SEBI (SAST) Regulations, 2011 as of March 31, 2026. '.",
+    "doc_id": "106577306",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Indian Renewable Energy Development Agency Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648391",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Board Comments on fine levied by the Exchanges",
+    "doc_id": "106648408",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — 1. Cessation of Shri Pradip Kumar Das, as Chairman & Managing Director of IREDA 2. Entrustment of Additional Charge of Chairman & Managing Director, IREDA to Dr Bijay Kumar Mohanty, Director (Finance)",
+    "doc_id": "106683099",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106694262",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106708313",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106709904",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on 03.08.2026",
+    "doc_id": "106722779",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — ''.Investor Presentation for the quarter ended 30.06.2026",
+    "doc_id": "106722840",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Comments of C&AG on Audited Financial Statements(Standalone & Consolidated) For FY 2025-26'.",
+    "doc_id": "106740995",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106748892",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Changes in the Senior Management Personnel of the Company",
+    "doc_id": "106753400",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Intimation regarding imposition of fines by Stock Exchanges.",
+    "doc_id": "106758851",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Board Comments on fine levied by the Exchanges",
+    "doc_id": "106765075",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Intimation of convening of 39th Annual General Meeting of the Company through Video Conferencing / Other Audio Visual Means and Newspaper publication thereof.",
+    "doc_id": "106765954",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Submission of 39th Business Responsibility and Sustainability Report for the Financial Year2025-26'.",
+    "doc_id": "106766091",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Extension of Additional Charge of post of the Chairman & Managing Director, IREDA to Dr. Bijay Kumar Mohanty, Director (Finance)",
+    "doc_id": "106805689",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — IREDA signs Performance MoU with MNRE for FY 2026-27",
+    "doc_id": "106807548",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on 19.10.2026",
+    "doc_id": "106822361",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — ''.Investor presentation for the period ended 30.09.2026",
+    "doc_id": "106822371",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Standalone Financial Statements for HY 30092026'.",
+    "doc_id": "106822377",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Consolidated Financial Statements for 30092026'.",
+    "doc_id": "106822385",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106837545",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — General Update",
+    "doc_id": "106838182",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106850860",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Intimation regarding imposition of fines by Stock Exchanges.",
+    "doc_id": "106873416",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Agreements — Disclosure under Regulation 30 of the SEBI LODR Regulations, 20115 - IREDA Secures USD 100 Million ECB Facility from SBI",
+    "doc_id": "106878117",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 04.12.2026.",
+    "doc_id": "106878781",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — Board Comments on fine levied by the Exchanges",
+    "doc_id": "106878783",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Disclosure under Regulation 30(5) of the SEBI LODR Regulations, 2015",
+    "doc_id": "106884520",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IREDA is a government-owned (71.76% Government of India) non-banking finance company that lends to renewable-energy and energy-efficiency projects and to makers of renewable equipment, mainly through project term loans, top-up loans and refinancing. Its gross loan book was ₹93,069 crore at 31 March 2026, 73% to private borrowers and 27% to public borrowers. FY26 revenue from operations was ₹8,309 crore standalone and ₹8,310 crore consolidated. Of FY26 sanctions of ₹51,883 crore, 44.11% went to power generation (solar alone 30.72%), 24.78% to manufacturing, 24.00% to government utilities, and smaller shares to ethanol, battery storage and other areas.",
+  "new": [
+   {
+    "name": "Overseas lending through the GIFT City subsidiary (first loan in Zambia)",
+    "kind": "geography",
+    "what": "IREDA's wholly owned IFSC subsidiary at GIFT City started operations in FY26. In January 2026 it sanctioned its first overseas loan, USD 22.5 million for a 100 MW solar plant in Zambia, and it raised USD 30 million in foreign-currency borrowing. The first disbursement was made after year-end. This is IREDA's first lending outside India and its first lending in foreign currency.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Subsidiary incorporated May 7, 2024; IFSCA approval February 18, 2025; first loan sanctioned January 16, 2026",
+    "numbers": {
+     "revenue_cr": 1.41,
+     "revenue_period": "FY26 (subsidiary total income)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 191,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not give a rupee value for the USD 22.5 million loan. ₹191 crore uses an assumed rate of ₹85 per US$. Subsidiary net worth was ₹30.06 crore and profit after tax ₹0.67 crore in FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated loan is about ₹191 crore of principal, against a ₹93,069 crore loan book and about ₹8,900 crore of yearly sales. The subsidiary's FY26 income was ₹1.41 crore.",
+    "earnings_effect": "not stated; the subsidiary earned a profit after tax of ₹0.67 crore in FY26",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "IREDA Global Green Energy Finance IFSC Limited, the wholly owned subsidiary of Indian Renewable Energy Development Agency Limited has sanctioned its first loan of USD 22.5 million to M/s Swarna Solar Limited (SSL) for developing a 100 MW Photovoltaic Solar Power Plant in the Serenje District of the Central Province of Zambia."
+     },
+     {
+      "doc": "R1",
+      "quote": "Subsequent to the year-end, the first disbursement under this facility was made, marking your Company’s transition from a domestic financier to an institution with meaningful international reach and enabling it to channel green capital into the Global South."
+     }
+    ],
+    "watch": "There is only one overseas loan so far, and cross-border credit and currency risk in a new market are untested."
+   },
+   {
+    "name": "Lending to renewable-equipment manufacturing",
+    "kind": "business_line",
+    "what": "Manufacturing loans took 24.78% of FY26 sanctions (₹12,857 crore) and 20.47% of disbursements (₹7,154 crore). Sanctions covered 24,100 MWp of manufacturing capacity, including a 4,000 MWp module plant. Management says it 'meaningfully deepened' this exposure. It is now one of the largest parts of new lending.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "not stated; described as deepened during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Solar module manufacturing capacity of about 172 GW as on March 31, 2026"
+    },
+    "numbers_note": "The figures above are FY26 sanctions (₹12,857.33 crore) and disbursements (₹7,153.53 crore). The documents give no outstanding loan book or revenue for this segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Manufacturing was 24.78% of FY26 sanctions and 20.47% of disbursements. If the loan book shifts in that direction, interest income from this segment would plausibly reach 10–25% of the total.",
+    "earnings_effect": "not stated; management flags caution where there is over-capacity",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "With this perspective, your Company meaningfully deepened its exposure to renewable energy manufacturing and the ethanol value chain - segments central to India’s self-reliance agenda."
+     },
+     {
+      "doc": "R1",
+      "quote": "IREDA funded 4,000 MWp Solar PV module manufacturing facility set-up by Emmvee Energy Pvt. Ltd. in Karnataka"
+     },
+     {
+      "doc": "R1",
+      "quote": "Complementing this, your Company exercised deliberate caution in segments where market over-capacity concerns warranted tighter exposure discipline."
+     }
+    ],
+    "watch": "Over-capacity in solar manufacturing could raise credit stress in this fast-growing part of the book."
+   },
+   {
+    "name": "Loans for PM-KUSUM decentralized solar",
+    "kind": "business_line",
+    "what": "In FY26 IREDA sanctioned ₹9,165 crore and disbursed ₹2,452 crore under the PM-KUSUM farm-solar scheme, taking cumulative sanctions under the scheme above ₹12,000 crore. Most of this exposure was therefore built in a single year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Mostly FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "7,672.35 MW added under PM-KUSUM in FY 26; cumulative 13,111.87 MW"
+    },
+    "numbers_note": "FY26 sanctions were ₹9,165 crore and disbursements ₹2,452 crore. No revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 disbursements of ₹2,452 crore are about 2.6% of the ₹93,069 crore loan book. Full disbursement of the ₹9,165 crore sanctioned would be about 10% of the current book.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Under the PM KUSUM scheme, your Company has sanctioned loans amounting to `9,165 Crore during FY 26, with disbursements of `2,452 Crore."
+     }
+    ],
+    "watch": "Disbursements trail sanctions by a wide margin, and many small, scheme-dependent borrowers may carry different credit risk."
+   },
+   {
+    "name": "Battery energy storage (BESS) financing",
+    "kind": "business_line",
+    "what": "IREDA sanctioned ₹2,064 crore and disbursed ₹611 crore to battery storage in FY26. This includes its first merchant-based BESS project, 300 MW / 601.9 MWh at Pokhran. Government subsidy (viability gap funding) schemes for storage support the pipeline.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "VGF support of `9,160 Crore for 43.8 GWh of BESS"
+    },
+    "numbers_note": "FY26 sanctions were ₹2,064.49 crore (3.98% of sanctions) and disbursements ₹610.58 crore (1.75%).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 sanctions of ₹2,064 crore equal about 2.2% of the ₹93,069 crore loan book, and storage was about 4% of FY26 sanctions.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "IREDA funded 300 MW / 601.9 MWh Battery Energy Storage System (BESS) at Pokhran, Jaisalmer, Rajasthan- IREDA’s first merchant-based BESS project"
+     }
+    ],
+    "watch": "Merchant storage projects carry revenue risk that has not yet been tested in IREDA's book."
+   },
+   {
+    "name": "Emerging-technology loans: smart meters, green hydrogen, EVs",
+    "kind": "business_line",
+    "what": "In FY26 IREDA disbursed ₹741.50 crore to smart meters, ₹48 crore to green hydrogen and ₹51.80 crore to electric vehicles. These came from earlier sanctions; there were no new sanctions in these areas in FY26. Management names these as strategic priority sectors.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figures above are FY26 disbursements. FY26 sanctions in all three categories were zero.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Combined FY26 disbursements of about ₹841 crore are about 0.9% of the loan book, and there were no new FY26 sanctions.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company’s strategic priorities are oriented towards emerging sectors central to India’s clean energy future, including Energy Storage Systems, Green Hydrogen and its Derivatives, Smart Metering Infrastructure, among others."
+     }
+    ],
+    "watch": "With no new sanctions in FY26, momentum in these areas is unproven; the Gensol EV-leasing borrower has also been declared a fraud."
+   },
+   {
+    "name": "Wider mandate: nuclear, carbon capture, data centres, green buildings",
+    "kind": "business_line",
+    "what": "The Board approved amending the Object Clause of the Memorandum of Association so that IREDA can explore carbon capture, civil nuclear power infrastructure, green buildings and data centres, among other areas. The change is still subject to further approvals.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "FY26 (Board approval)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no lending figures or targets for these areas.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Accordingly, the Board accorded approval for amendment of the Object Clause of the Memorandum of Association, subject to requisite approvals, to enable your Company to explore new business opportunities across green and clean energy, Carbon Capture Utilization and Storage (CCUS), energy transition and climate impact mitigation, Civil Nuclear Power Infrastructure for electricity generation, green building infrastructure and data centres"
+     }
+    ],
+    "watch": "The change still needs approvals, and no loan in these areas is reported."
+   },
+   {
+    "name": "Proposed retail renewable-finance subsidiary",
+    "kind": "business_line",
+    "what": "A proposal to set up a subsidiary to finance retail-segment renewable projects is referenced in the financial-statement notes. Those notes are not in the excerpt provided.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Details are in Note 38(11), which falls in the omitted part of the annual report.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are available in the documents provided.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The details regarding the proposal for setting up of a subsidiary company for financing Renewable Energy (RE) projects in the retail segment and the proposed equity investments in M/s GMR Upper Karnali Hydro Power Ltd, Nepal and M/s Karnali Transmission Company Pvt. Ltd. are provided under Note No. 38(11) of the Financial Statements."
+     }
+    ],
+    "watch": "This is a proposal only, and its status is not described in the documents read."
+   },
+   {
+    "name": "Proposed equity investments in Nepal hydro and transmission",
+    "kind": "geography",
+    "what": "IREDA has proposed equity investments in GMR Upper Karnali Hydro Power Ltd (Nepal) and Karnali Transmission Company. This would be a move from lending into taking equity stakes abroad. Details sit in the omitted notes.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Details are in Note 38(11), which falls in the omitted part of the annual report.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment amount is given in the documents provided.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The details regarding the proposal for setting up of a subsidiary company for financing Renewable Energy (RE) projects in the retail segment and the proposed equity investments in M/s GMR Upper Karnali Hydro Power Ltd, Nepal and M/s Karnali Transmission Company Pvt. Ltd. are provided under Note No. 38(11) of the Financial Statements."
+     }
+    ],
+    "watch": "These are proposed investments only, with no amount or timing stated."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-16",
+    "what": "First international loan sanction by the GIFT City subsidiary: USD 22.5 million for a 100 MW solar plant in Zambia (about ₹191 crore at an assumed ₹85 per US$).",
+    "customer": "Swarna Solar Limited",
+    "value_cr": 191,
+    "new_segment": true,
+    "doc": "F014",
+    "quote": "IREDA Global Green Energy Finance IFSC Limited, the wholly owned subsidiary of Indian Renewable Energy Development Agency Limited has sanctioned its first loan of USD 22.5 million to M/s Swarna Solar Limited (SSL) for developing a 100 MW Photovoltaic Solar Power Plant in the Serenje District of the Central Province of Zambia."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "partnership",
+    "with": "Sumitomo Mitsui Banking Corporation (SMBC)",
+    "what": "External commercial borrowing facility of JPY 28 billion, including a JPY 12 billion green-shoe option. No rupee value is stated.",
+    "opens": "Lower-cost, five-year bullet foreign funding that broadens the company's sources of money",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "has signed a Facility Agreement today i.e., March 30, 2026 for raising External Commercial Borrowing (“ECB”) from Sumitomo Mitsui Banking Corporation (“SMBC”) for JPY28 billion, including a Green Shoe Option of JPY 12 billion."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "partnership",
+    "with": "State Bank of India, IFSC Banking Unit, GIFT City",
+    "what": "External commercial borrowing facility of USD 100 million (about ₹850 crore at an assumed ₹85 per US$).",
+    "opens": "More foreign-currency funding",
+    "value_cr": 850,
+    "doc": "F051",
+    "quote": "has signed a Facility Agreement today with State Bank of India (SBI), IFSC Banking Unit, GIFT City to raise USD 100 million through an External Commercial Borrowing (ECB) facility."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record renewable capacity additions in India during FY26, which drive loan demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "During FY 26, India added a record 54.59 GW of renewable energy capacity, while total non-fossil capacity addition stood at 55.29 GW, representing the highest annual increase recorded to date and reflecting strong policy momentum, accelerated project execution, and growing investor confidence."
+   },
+   {
+    "condition": "Domestic-content rule requiring approved-list (ALMM) cells and modules from June 2026, which supports manufacturing lending",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The new domestic content requirement, mandating ALMM-listed solar PV cells and modules for clean energy projects commissioned from June 2026 onwards, reinforces India’s push for self-reliance and is expected to deepen domestic value addition across the clean energy value chain."
+   },
+   {
+    "condition": "Viability-gap funding support for battery storage",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "In June 2025, the Ministry of Power approved an additional VGF Scheme for 30 GWh of BESS capacity, funded through `5,400 Crore from the Power System Development Fund (PSDF) and targeting about `33,000 Crore in investment."
+   },
+   {
+    "condition": "Over-capacity concerns in some segments, which led IREDA to tighten exposure",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Complementing this, your Company exercised deliberate caution in segments where market over-capacity concerns warranted tighter exposure discipline."
+   },
+   {
+    "condition": "IREDA bonds made eligible for the Section 54EC capital-gains tax exemption, which opens a new investor base for its bonds",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Consequently, eligible IREDA bonds issued on or after July 9, 2025, with a minimum redemption period of 05 (Five) years, qualify for capital gains tax exemption benefits under the said provision."
+   }
+  ],
+  "summary": "IREDA is a large green-energy lender whose newness lies mainly in where it lends, not in a new kind of business. The biggest shift already showing in the numbers is lending to renewable-equipment manufacturing, about a quarter of FY26 sanctions, followed by a fast build-up of PM-KUSUM farm-solar loans (₹9,165 crore sanctioned in FY26). These could make up roughly 10–25% and 5–10% of income respectively within about three years. Battery storage (₹2,064 crore sanctioned) is smaller, and smart meters, green hydrogen and EVs had no new sanctions in FY26. The first overseas loan through the GIFT City subsidiary (USD 22.5 million, Zambia) is a genuinely new geography but is tiny against about ₹8,900 crore of yearly sales. The planned moves into nuclear, carbon capture, data centres, a retail-finance subsidiary and Nepal equity stakes are only approvals or proposals. The documents give no margin or profit figures for any of these. The main risks are credit quality, since gross NPA rose to 3.49% after the Gensol frauds and management flags over-capacity in manufacturing. No call transcripts were provided, so nothing here reflects later management commentary.",
+  "nothing_new_because": null
+ }
+}

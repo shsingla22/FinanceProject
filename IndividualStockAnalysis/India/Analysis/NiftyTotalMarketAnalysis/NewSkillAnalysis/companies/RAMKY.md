@@ -130,7 +130,7 @@ From the documents:
 - *call of 25 Nov 2025* — “We are in consultation with the many states, Maharashtra, Bihar, Telangana, Himachal, where we are in advanced discussion in Maharashtra for a pretty large life sciences park.”
 - *call of 25 Nov 2025* — “Quite a number of them are HAM models and there are EPC as well.”
 
-**Across the industry** (Civil Construction): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
+**Across the industry** (Civil Construction): of the 37 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 

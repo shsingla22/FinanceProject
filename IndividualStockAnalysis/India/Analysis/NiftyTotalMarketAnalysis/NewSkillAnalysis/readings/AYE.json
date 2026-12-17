@@ -1,0 +1,616 @@
+{
+ "symbol": "AYE",
+ "stamp": "997b907a5b335d8a943e28d2ba837663",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:59",
+ "usage": {
+  "input": 126166,
+  "output": 6866,
+  "seconds": 56
+ },
+ "cost_usd": 0.641984,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1949.0,
+   "sales_prev_ttm_cr": 1612.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 514.0,
+   "sales_growth_latest_quarter": 0.17620137299771166,
+   "opm_pct": 21.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 911
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835098",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717300",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611275",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106556803",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706450",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-04-27",
+    "title": "Investor presentation",
+    "doc_id": "106601028",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106536816",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation under Regulation 6(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106536820",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation under Regulation 7(1) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106536827",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015-Code of Practices and Procedures for fair disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106536840",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Aye Finance pilots Generative AI model for image-based underwriting of trading businesses\".",
+    "doc_id": "106548969",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Outcome of Board Meeting — Aye Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106551353",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"Aye Finance Announces Strong Q3 FY26 Results: FY26 outperforms FY25PAT Grows by 87% and AUM Surges by 23.5% YoY\".",
+    "doc_id": "106551361",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557662",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106563966",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — 'Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106567046",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-05",
+    "title": "General Updates — Business update for the quarter & year ended March 31, 2026",
+    "doc_id": "106579806",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Aye Finance Delivers Strong FY26 Performance\".",
+    "doc_id": "106580112",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Aye Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106600905",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Aye Finance delivers a stellar Q4: INR 86 Crores profit up by 110% YoY, with 16% quarterly ROE on enlarged post IPO networth\".",
+    "doc_id": "106600909",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106601020",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106602822",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Aye Finance appoints Gaurav Seth as Chief Financial Officer\".",
+    "doc_id": "106610678",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation regarding change of Corporate Identification Number (CIN)'.",
+    "doc_id": "106620387",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Outcome of Board Meeting — Outcome of WALCO held on Jun 08, 2026.",
+    "doc_id": "106657492",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Resignation — Resignation of Mr. Vipul Sharma as Company Secretary & Compliance Officer of the company w.e.f. Jun 12, 2026.",
+    "doc_id": "106661012",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106663461",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"Aye Finance announce rating upgrade to IND A+ (Stable Outlook) from India Rating & Research\".",
+    "doc_id": "106671891",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Business Update for the quarter ended June 30, 2026'.",
+    "doc_id": "106687420",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — ' Intimation of Business & Strategy Overview Vision & FAQs'.",
+    "doc_id": "106704623",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Corrigendum to prior intimation dated July 20, 2026 under Regulations 29 & 50 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106705410",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Aye Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706214",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Aye Finance Announces Q1FY27 Results Profit Surges 144% YoY to &#8377;74.5 Cr on Lower Credit Costs, Stronger Operating Leverage\".",
+    "doc_id": "106706226",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106706334",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 23, 2026.",
+    "doc_id": "106708493",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Aye Finance Strengthens Leadership Team \".",
+    "doc_id": "106733945",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Pursuant to Regulations 36(1)(b) and 58(1)(b) of SEBI Listing Regulations, the Company has completed the dispatch of letters providing web link and QR Code for accessing the Annual Report for FY 2025-26 to the Shareholders and other person so entitled whose e-mail Ids are not registered",
+    "doc_id": "106748769",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Appointment — Appointment of Mr. Anuj Jain as Company Secretary & Compliance Officer of the company w.e.f. August 26, 2026.",
+    "doc_id": "106757500",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015'.",
+    "doc_id": "106757534",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'transfer of equity shares from Trust to eligible grantees upon exercise of options granted.'.",
+    "doc_id": "106760546",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106782445",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Aye Finance Strengthens Leadership Team with Appointment of Nishit Shrivastava as Chief Technology Officer\".",
+    "doc_id": "106782455",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Business Update for the quarter ended September 30, 2026'.",
+    "doc_id": "106811081",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Aye Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106823089",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated October 21, 2026, titled \"Aye Finance reports highest-ever quarterly profit of INR 87 Crore in Q2FY27, up 151% YoY and 16% QoQ\".",
+    "doc_id": "106823136",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'transfer of equity shares from Trust to eligible grantees upon exercise of options granted'.",
+    "doc_id": "106833118",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'change in corporate office address of KFin Technologies Limited (RTA)'.",
+    "doc_id": "106842473",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"ICRA upgrades Aye Finance to [ICRA]A+ (Stable Outlook) from [ICRA]A\".",
+    "doc_id": "106855049",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Transfer of equity shares from Trust to eligible grantees upon exercise of options granted'.",
+    "doc_id": "106862843",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 18, 2026.",
+    "doc_id": "106865334",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Transfer Of Equity Shares From Trust To Eligible Grantee'.",
+    "doc_id": "106866573",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Transfer of Equity Shares from Trust to Eligible Grantees'.",
+    "doc_id": "106873165",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aye Finance is an RBI-registered NBFC that lends to unorganised micro-enterprises in Tier 2 and Tier 3 towns: traders, small manufacturers, service businesses and dairy owners. These businesses usually have no formal financial records. It had 6.9 lakh active borrowers, 571 branches across 18 states and 3 union territories, and assets under management of ₹7,597 crore in September 2026. By June 2026 the book was 76.7% hypothecation loans (average ticket ₹1.5 lakh, secured on working assets), 21.8% loans against property and 1.5% 'Saral' property loans. By industry it was about 51% trading and 25% livestock rearing. Sales over the last four quarters were ₹1,949 crore, up from ₹1,612 crore.",
+  "new": [
+   {
+    "name": "Mortgage / loans against property (Micro LAP)",
+    "kind": "business_line",
+    "what": "Starting after the COVID pandemic, the company built a mortgage lending line to lengthen loan tenor and slow the fast run-off of its short hypothecation loans. It deployed 1,020 dedicated staff in a 'Primary ML Channel' across 180 branches, plus an upsell team that sells mortgage loans to existing hypothecation customers. Mortgage rose from 12% of the portfolio in FY24 to about 22-23% by FY26, and management wants 30-35% within two to three years. It is already a meaningful part of the book.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Started a little over three years ago, after the COVID pandemic (T4); 12% of the portfolio in FY24 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the mortgage piece will probably grow up to about 30% to 35% and we're talking of the next two to three years",
+     "market": null
+    },
+    "numbers_note": "The documents give mortgage size only as a share of AUM, not of revenue. LAP was 21.8% and Saral property loans 1.5% of ₹7,324 crore AUM in June 2026. Management put the mortgage book at about ₹1,500-1,600 crore in April 2026, and the ML book was ₹1,350 crore in December 2025. Mortgage disbursements were ₹125 crore in Q1 FY27 against ₹258 crore in Q4 FY26.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At the targeted 30% of AUM, mortgage would earn about 23.5% against 27.5-28% on hypothecation loans. That works out to roughly 26-27% of interest income, which puts it just over 25% of sales. The figure would be lower if the share stalls near today's 22%.",
+    "earnings_effect": "Lower yield than the core product (about 23.5% against 27.5-28%). Management says this is offset by lower credit cost, longer tenor and falling borrowing cost, and expects about 50 bps lower blended credit cost once mortgage reaches about 30%. The 1,400-plus staff build-up weighed on FY26 profits and opex.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our mortgage loans now comprise 23% of our portfolio as compared to 12% in FY24, two years back."
+     },
+     {
+      "doc": "T2",
+      "quote": "typically mortgage has a portfolio ROI of about 23.5%. Hypothecation loan that we do ranges between 27.5% to about 28 odd percentage."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, on the mortgage front, we have seen that PAR X has jumped by about 1% in the last one quarter, but still the PAR X levels of mortgage today are trending at about 6%"
+     }
+    ],
+    "watch": "Several things are unproven: mortgage delinquency rose about 1% in Q2 FY27 in parts of Madhya Pradesh and Gujarat, disbursements have been tightened, foreclosures are rising, and the company admits there is real competition in micro-LAP."
+   },
+   {
+    "name": "Gold loans (and other secured products such as solar loans)",
+    "kind": "product",
+    "what": "The company is evaluating gold loans for its existing micro-enterprise customers. About 20% of its customers already take gold loans elsewhere, and so do many of the applicants it declines. It plans separate new branch setups for gold in the same cities as its existing branches, starting in the North, and its opex budget can absorb a couple of pilot branches this year. Management says secured products other than its two core loans could be about 10% of the portfolio in three years.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First named as a product idea in April 2026 (T3), under market survey in July 2026 (T2), and described as at pilot stage in October 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "gold loan or any other secured product, it could be a solar loan also, would probably be only 10% in the next three years",
+     "market": "almost 20% of existing micro-enterprise customers have some gold loan; North India has lower gold-loan penetration"
+    },
+    "numbers_note": "The 10% target is a share of the portfolio (AUM) and covers all new secured products together, not gold alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management caps gold and other new secured products at about 10% of the portfolio in three years. That makes 10% of sales an upper bound, and the gold share alone would be smaller.",
+    "earnings_effect": "Not stated, beyond a statement that the opex plan has enough buffer to absorb a couple of pilot branches this year and that gold needs new branch infrastructure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "and as part of this, we are also evaluating gold loans and other secured products for our customers and will update you on these plans as they take shape."
+     },
+     {
+      "doc": "T1",
+      "quote": "And here, we are going to set up new branch setups, but in the same cities where the existing branches are. So, infrastructure will be new."
+     },
+     {
+      "doc": "T2",
+      "quote": "and gold loan or any other secured product, it could be a solar loan also, would probably be only 10% in the next three years."
+     }
+    ],
+    "watch": "No launch has been confirmed: management still says 'if we decide and launch'. Gold lending is a crowded, lower-yield business that is new to this team."
+   },
+   {
+    "name": "Generative-AI image-based underwriting",
+    "kind": "technology",
+    "what": "The company piloted a multimodal large-language-model tool, combined with its in-house machine-learning models, that estimates the monthly sales of trading businesses such as garment and grocery stores from store images. It adds to the company's cluster-based and AI/ML underwriting, which already covers 32% of underwriting. The aim is faster, more consistent credit decisions for customers who have no documents.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilot announced in March 2026 (F005).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal efficiency and underwriting tool and produces no separate revenue. The documents give nothing to size its effect.",
+    "earnings_effect": "Not stated specifically. Management links AI/ML tools in general to better loan-officer productivity and lower opex.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Aye Finance pilots Generative AI model for image-based underwriting of trading businesses"
+     },
+     {
+      "doc": "T3",
+      "quote": "The generative AI tool translates unstructured inputs such as store images into actionable financial assessment for underwriting trading businesses in Tier 2 and beyond cities."
+     }
+    ],
+    "watch": "The tool is only a pilot. No later document reports that it has been rolled out or what it has done to credit outcomes."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Proposed caps on insurance commissions (draft regulation) would cut the company's cross-sell income. Management says lower opex, credit cost and borrowing cost can absorb the hit.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are mindful of the prospective insurance commission recommendations, and we shall work on levers to compensate for this impact."
+   },
+   {
+    "condition": "Droughts declared in parts of Maharashtra, Karnataka and Madhya Pradesh, about 18% of AUM. The company has slowed disbursements in some of these districts.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Droughts have finally been declared in some parts of Maharashtra, Karnataka, and Madhya Pradesh, so that's not a surprise."
+   },
+   {
+    "condition": "Rising policy interest rates. The company says incremental borrowing is still cheaper than its blended cost, so the impact on ROA is small.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The rising interest rate environment is already factored into our NIM guidance, as I mentioned."
+   },
+   {
+    "condition": "Steady demand from micro-MSMEs, supported by government formalisation initiatives.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The grassroot micro-MSME segment in India is showing a steady momentum supported by government initiatives for increasing formalization"
+   },
+   {
+    "condition": "Credit rating upgrades to A+ from both India Ratings (June 2026) and ICRA (November 2026) lower the cost of new borrowing.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F042",
+    "quote": "ICRA upgrades Aye Finance to [ICRA]A+ (Stable Outlook) from [ICRA]A"
+   }
+  ],
+  "summary": "Aye Finance is a micro-enterprise lender, and most of its growth comes from deepening its existing hypothecation loan franchise rather than from anything new. The one genuinely new business that is already large is mortgage (micro-LAP) lending, built over the last three years. It has grown from 12% to about 22-23% of AUM, roughly ₹1,600 crore, with a target of 30-35% in two to three years. At that target, and given its lower yield, it could be about a quarter of revenue. Mortgage lowers yield but is meant to cut credit cost and lengthen tenor; it recently showed rising delinquency in Madhya Pradesh and Gujarat. Gold loans, possibly followed by solar loans, are at evaluation and pilot stage with new branch infrastructure planned. Management caps all such new secured products at about 10% of the portfolio in three years, and no launch is confirmed. A generative-AI underwriting pilot may help efficiency but cannot be sized. The main industry changes are rating upgrades lowering funding cost, against a possible cap on insurance commissions, rising rates and droughts covering about 18% of AUM.",
+  "nothing_new_because": null
+ }
+}

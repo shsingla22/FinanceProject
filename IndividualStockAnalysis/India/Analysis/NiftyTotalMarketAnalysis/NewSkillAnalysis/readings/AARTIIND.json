@@ -1,0 +1,823 @@
+{
+ "symbol": "AARTIIND",
+ "stamp": "d234a2113caa9fe372e588a12d5d453c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:41",
+ "usage": {
+  "input": 126063,
+  "output": 16432,
+  "seconds": 128
+ },
+ "cost_usd": 0.832892,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10579.0,
+   "sales_prev_ttm_cr": 7567.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3669.0,
+   "sales_growth_latest_quarter": 0.7471428571428571,
+   "opm_pct": 11.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 398
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850967",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731833",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617201",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527697",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444478",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-25",
+    "title": "Investor presentation",
+    "doc_id": "106870220",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106718340",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106462122",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Press Release — a press release dated December 18, 2025, titled \"Aarti Industries Secures Methanol and Toluene Feedstock Supply Through MultipleLong-Term Contracts\".",
+    "doc_id": "106471882",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Aarti Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516399",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Aarti Industries Limited has informed the Exchange regarding a press release dated February 02, 2026 on Unaudited Financial Results for the Quarter and Nine months ended December 31, 2025\".\".",
+    "doc_id": "106516630",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'ESG Ratings'.",
+    "doc_id": "106539213",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Press Release\".",
+    "doc_id": "106550024",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Regulation 30 of the SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106550034",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Aarti Industries Limited Secures USD 150 Million Medium-TermSupply Contract with Global Agrochemical Major\".",
+    "doc_id": "106555604",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106555891",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Intimation Regarding Second 100-Day Campaign - 'Saksham Niveshak''.",
+    "doc_id": "106583243",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Aarti Industries Limited has submitted to the Exchange, the financial results for the Quarter and year ended March 31, 2026.",
+    "doc_id": "106608476",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026 on the Audited Financial Results of the Company for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106608567",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Re-appointment of Cost Auditor'.",
+    "doc_id": "106608635",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'Submission of application for re-classification from Promoter / Promoter Group Category to Public Category of the Company'.",
+    "doc_id": "106653701",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Aarti Industries Achieves EcoVadis Platinum Rating 2026, Ranking Among the Top 1% of Companies Globally\".",
+    "doc_id": "106655023",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — 'Cessation of Step down Subsidiary'.",
+    "doc_id": "106672286",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Aarti Industries Limited has submitted to the Exchange, the unaudited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106717810",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106717854",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026 regarding Unaudited Financial Results Q1 FY 2027\".",
+    "doc_id": "106717878",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Incorporation of Subsidiary in China",
+    "doc_id": "106717896",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — Press Release titled \"Aarti Industries announces leadership transition to further strengthen governance and long term growth\".",
+    "doc_id": "106717924",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Re-classification from Promoter / Promoter Group category to Public category of the Company",
+    "doc_id": "106717955",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — updates on Risk Management Committee.",
+    "doc_id": "106719657",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Submission of Reclassification Application to Stock Exchanges'.",
+    "doc_id": "106722904",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106759505",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"Aarti Industries Commissions Phase I of Zone IV, Unlocking New High-Value Manufacturing Opportunities\".",
+    "doc_id": "106773255",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Investor Presentation made at 43rd Annual General Meeting.'.",
+    "doc_id": "106786577",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 01, 2026 - Fund Raising (Enabling Approval).",
+    "doc_id": "106805040",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'No-Objection For Reclassification From The 'Promoter Group' Category To The 'Public' Category'.",
+    "doc_id": "106810260",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Aarti Industries enters into a 10+ year strategic and dedicated manufacturing & Supply Agreement with a Global Speciality Chemical Company\".",
+    "doc_id": "106815772",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Agreement with a Global Speciality Chemical Company.",
+    "doc_id": "106815792",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Aarti Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837253",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Aarti Industries Sustains Growth Momentum in Q2 FY27, Led by Higher Volumes \".",
+    "doc_id": "106837345",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "General Updates — the sad demise of Promoter and Chairman Emeritus of the Company.",
+    "doc_id": "106861614",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — NSE ESG Rating",
+    "doc_id": "106878006",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aarti Industries makes chemicals derived from benzene, toluene and sulphuric acid. Its main products are nitrochlorobenzenes, dichlorobenzenes, phenylenediamines and nitrotoluene, plus fuel additives led by mono methyl aniline (MMA), an octane booster for gasoline. It sells to more than 1,100 customers in over 40 countries, and exports were 59% of revenue in Q1 FY27. By end use in H1 FY27, Energy (fuel additives and calcium chloride) was 47% of revenue, Agrochemicals 14%, Pharma 12%, Dyes & Pigments 11%, Polymers & Additives 11% and others about 5%. Last-four-quarter sales were ₹10,579 crore. Much of the 74.7% year-on-year jump in the latest quarter came from passing higher raw-material prices through to customers, with roughly ₹500 crore of trading in H1. The call quotes Q2 revenue as ₹3,887 crore, against the ₹3,669 crore sales figure given above.",
+  "new": [
+   {
+    "name": "Fuel additives / Energy portfolio scale-up (MMA, calcium chloride, new additives)",
+    "kind": "business_line",
+    "what": "MMA is not new, but it has become the company's largest business: Energy was 47% of H1 FY27 revenue. Fuel-additive capacity was raised from 290 KTPA to 360 KTPA and ran near full in Q2. The company is adding Europe as a market, developing 3 to 5 further fuel-additive products, and exploring integration of the energy value chain (for example aniline supply) to make earnings steadier.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Capacity expansion to 360 KTPA completed in Q1 FY27 (July 2026); MMA was already a major product in FY26",
+    "numbers": {
+     "revenue_cr": 1900,
+     "revenue_period": "Q2 FY27 (analyst's figure on the call, roughly double the ₹1,000 crore of Q1)",
+     "share_of_sales_pct": 47,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect the energy to settle somewhere between 30% to 40% kind of a range of our overall portfolio",
+     "market": "the overall fuel additive market is in millions of tons"
+    },
+    "numbers_note": "The ₹1,900 crore quarterly Energy revenue comes from an analyst's question on the call; management agreed growth was largely price-led. The 47% share is for H1 FY27 (presentation P1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Energy is already 47% of H1 FY27 revenue. Management expects it to settle at 30 to 40% of the portfolio as Zone IV ramps up and prices correct.",
+    "earnings_effect": "Management says it held its absolute spreads in energy but did not expand them. Percentage margins are diluted because raw-material pass-through is on an absolute basis and part of revenue is trading. The business is sensitive to gasoline-naphtha cracks and to winter seasonality.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Fuel Additives, the capacity utilization remained strong in Q2 following our expansion from 290 KTPA to 360 KTPA in the first quarter of 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "So I think the spreads, we have been able to maintain. I would not say there was an expansion of spread for us in the energy portfolio in the second quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the energy to settle somewhere between 30% to 40% kind of a range of our overall portfolio"
+     }
+    ],
+    "watch": "Demand depends on gasoline-naphtha cracks and crude prices, competitors have added capacity, and a crude price fall could cause inventory losses."
+   },
+   {
+    "name": "Zone IV, Jhagadia: multipurpose plant, PEDA and calcium chloride (Phase I), with five chemistry blocks to follow",
+    "kind": "capacity",
+    "what": "Zone IV is a new site of flexible chemistry blocks built on in-house technology. It can make chlorotoluene-chain products, toluene side-chain chlorination products and custom specialty products for agrochemicals, pharma, coatings and polymers. Phase I was commissioned on 7 September 2026: the calcium chloride unit, the PEDA plant and part of the multipurpose plant. The remaining blocks are due within FY27, and the project runs 2 quarters behind plan because of labour shortages.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phase I commissioned 7 September 2026; the rest is due by March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1800,
+     "target": "in the first 18 months, our target is to achieve INR250 crore to INR350-odd crore of bottom line from Zone IV",
+     "market": null
+    },
+    "numbers_note": "Capex shown is the roughly ₹1,800-1,900 crore of capital work in progress, mostly Zone IV, to be capitalised by 31 March 2027. Earlier calls gave total Zone IV capex as ₹1,600-1,800 crore. Management declines to give a revenue figure. The product target was lowered from 25-30 products by FY28 (Q1 call) to 20-25 (Q2 call).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives only a profit target: ₹250-350 crore of bottom line in the first 18 months, within a capex-led EBITDA bucket of ₹300-450 crore. It gives no revenue figure to set against ₹10,579 crore of sales.",
+    "earnings_effect": "Fixed costs will enter the P&L around Q4 FY27, before revenue ramps up. Management's aspiration is for Zone IV to add to EBITDA in FY28. The 2-quarter delay is offsetting the NCB margin upside in its planning.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Phase I of Zone IV was officially commissioned on September 7, 2026. The Calcium Chloride unit, the PEDA (2-Phenyl Ethyl Diethyl Aniline) plant, and a section of the Multipurpose Plant (MPP) are now operational and are undergoing stabilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Zone-IV, we plan to introduce 5 to 10 products in FY27, expanding to 20 to 25 products across 5 different chemistry blocks by FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "From a margin standpoint, in the first 18 months, our target is to achieve INR250 crore to INR350-odd crore of bottom line from Zone IV"
+     }
+    ],
+    "watch": "Four chemistry blocks are not yet commissioned and products still need commercial batch qualification with customers, so ramp-up and further delay remain open questions."
+   },
+   {
+    "name": "10+ year dedicated manufacturing contract with a global specialty chemical company",
+    "kind": "order",
+    "what": "In October 2026 the company signed a 10+ year agreement with the domestic subsidiary of an international specialty chemical company. Aarti will build and run a dedicated plant using the customer's proprietary technology, which management calls a first for the company. Revenue potential is about ₹1,500 crore. Commercial operations are targeted for FY29.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Signed 13 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1500,
+     "capex_cr": null,
+     "target": "commercial operations targeted for FY29",
+     "market": null
+    },
+    "numbers_note": "₹1,500 crore is revenue potential over 10+ years. Capex is stated only as 'structured CAPEX financing under US$ 25 million' and is not converted here.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹1,500 crore spread over 10+ years is about ₹150 crore a year, roughly 1.4% of the ₹10,579 crore of current sales, and only from FY29.",
+    "earnings_effect": "The contract guarantees a minimum conversion margin. Management says long-term contracts of this kind cover fixed costs, including inflation clauses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On October 13, 2026, we also entered into a dedicated 10+ year manufacturing and supply agreement with a global specialty chemical major, representing a revenue potential of ~Rs. 1,500 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will build and operate a dedicated facility using proprietary technology with structured CAPEX financing under US$ 25 million, with commercial operations targeted for FY29."
+     },
+     {
+      "doc": "T1",
+      "quote": "The technology on which we are working as part of this is something that is the first time that we are doing"
+     }
+    ],
+    "watch": "No revenue arrives before FY29, and the plant must still be built on technology the company has not run before."
+   },
+   {
+    "name": "Augene Chemicals JV with Superform (amine derivatives for coatings and dyes)",
+    "kind": "partnership",
+    "what": "This 50:50 joint venture makes downstream amine derivatives, with Aarti supplying the raw material. It targets mainly the Indian coatings market and replaces imports from China and Europe, giving Aarti exposure to an end market it has not served before. The facility is ready, trial production is under way and the order book is building.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Commissioning was expected in Q1 FY27, then Q2 FY27; trial production was under way at the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "steady-state revenue projected at Rs. 300-400 crore",
+     "market": null
+    },
+    "numbers_note": "The JV is 50:50 and will not consolidate into Aarti's revenue or EBITDA. It will show at the profit level, plus Aarti's raw-material sales to it.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Steady-state JV revenue of ₹300-400 crore equals about 3-4% of ₹10,579 crore. Because it is equity-accounted, little of this will appear in reported sales.",
+    "earnings_effect": "Management expects a higher margin than the existing portfolio. The ₹1,800 crore EBITDA guidance included Augene's EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the Augene Chemicals JV (Partnership with Superform), the facility is ready with the trial production which is underway, while the order book is gaining traction."
+     },
+     {
+      "doc": "T2",
+      "quote": "And yes, the profitability expectation is that it will typically deliver higher margin profile compared to our existing product portfolio."
+     },
+     {
+      "doc": "T3",
+      "quote": "But from a consolidation point of view, given it is a 50-50 JV, it will not consolidate into AIL."
+     }
+    ],
+    "watch": "Commercial production has slipped by more than a quarter and has not yet started."
+   },
+   {
+    "name": "Aarti Circularity / Re Aarti: chemical recycling of plastics JV with Re Sustainability",
+    "kind": "business_line",
+    "what": "This joint venture will chemically recycle hard-to-recycle plastic waste into pyrolysis oil, a business the company was not in. Critical equipment has been delivered and on-ground construction is under way. Talks with potential pyrolysis oil customers continue.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Construction began in late 2025; commissioning moved from CY26/H2 FY27 to CY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targeting to commission in CY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capacity figure. Management says the JV may not contribute meaningfully at first because it is a first-of-its-kind plant.",
+    "earnings_effect": "Not stated, beyond management saying it will not contribute meaningfully at first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Project execution for Aarti Circularity (Plastic Recycling JV) remains on track."
+     },
+     {
+      "doc": "P1",
+      "quote": "Targeting to commission in CY27"
+     },
+     {
+      "doc": "T3",
+      "quote": "I think it may not contribute meaningfully in terms of numbers as of now, given it is a first of its kind plant"
+     }
+    ],
+    "watch": "The technology is unproven at scale and the commissioning date has already slipped from CY26 to CY27."
+   },
+   {
+    "name": "Backward integration under existing contract with a global chemical company",
+    "kind": "order",
+    "what": "In March 2026 the company amended an existing exclusive long-term supply agreement. It will invest about ₹200-250 crore to backward-integrate and supply end to end for the remaining 15 years of the contract. Civil and building work was under way at the Q1 FY27 call.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Amendment signed 5 March 2026; commissioning expected September-October 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 250,
+     "target": "The commissioning of that project is expected around September to October 2027 time frame.",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as a range of ₹200-250 crore; the upper end is shown.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure, only the capex and an added fixed margin.",
+    "earnings_effect": "Adds a fixed margin for the remaining 15-year contract period.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "First one being a backward integration initiative with a leading global chemical company, transitioning the relationship into a more integrated end-to-end manufacturing model with a capex of about INR200-250 crore to cater to the requirement over the residual 15-year contract period."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is an additional fixed margin that we will get for the remaining period of 15 years."
+     }
+    ],
+    "watch": "Benefits start only after commissioning in late 2027."
+   },
+   {
+    "name": "US$150 million agrochemical intermediate supply contract",
+    "kind": "order",
+    "what": "This is a multiyear supply agreement with a global agrochemical innovator for a crop-protection intermediate, running to 31 March 2030. It will be met from existing capacity with no incremental capex, which helps utilisation of the ethylation chain.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Announced 12 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1275,
+     "capex_cr": 0,
+     "target": "extending through March 31, 2030",
+     "market": null
+    },
+    "numbers_note": "US$150 million converted at ₹85 per US$, because the document states no rate for this contract.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹1,275 crore over roughly four years is about ₹320 crore a year, roughly 3% of ₹10,579 crore of sales.",
+    "earnings_effect": "Not stated. It needs no capex. Agrochemical margins overall are described as under pressure, with price pass-through lagging by a quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And the second one is a $150 million multiyear supply agreement with a global agrochemical innovator for a critical agrochemical intermediate used in crop protection formulations, extending through March 31, 2030. This contract will be met without any incremental capex."
+     }
+    ],
+    "watch": "Agrochemical margins remain under pressure and part of this volume may replace existing business."
+   },
+   {
+    "name": "Long-term partnerships in new end markets (personal care, flavours & fragrances, batteries, defence)",
+    "kind": "business_line",
+    "what": "Management reports more inbound enquiries from Western and Japanese customers for India-based long-term manufacturing partnerships. It names customer-backed projects under study in personal care, flavours and fragrances, batteries and defence. Apart from the October 2026 contract, none is signed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed on the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; everything beyond the signed contract is still in conversation.",
+    "earnings_effect": "Management says such contracts typically give long-term offtake and assurance on capital recovery and margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Right now, as we speak, we are looking at strategic projects backed up by customers' demand in areas like personal care, for example, flavors and fragrances, batteries, in defense."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, whatever has got confirmed and signed is what we have communicated to the market and rest of them remains in the conversation stage."
+     }
+    ],
+    "watch": "These are conversations only, and none may convert into a contract."
+   },
+   {
+    "name": "Wholly owned subsidiary in China",
+    "kind": "geography",
+    "what": "In July 2026 the board approved setting up a wholly owned subsidiary in China. Its purpose is to sell into the large Chinese chemicals market and to improve sourcing of key raw materials.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 30 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "one of the large global Chemicals' markets, accounting for more than 45% of the global market"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With an endeavour to expand our global footprints and be a step closer to the potential markets, we have planned to set up a subsidiary in China."
+     }
+    ],
+    "watch": "Incorporation was not reported complete in the documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-13",
+    "what": "10+ year dedicated manufacturing and supply agreement for a specialty chemical used in high-performance applications, made on the customer's proprietary process",
+    "customer": "Global specialty chemical company (domestic subsidiary of an international entity)",
+    "value_cr": 1500,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "On October 13, 2026, we also entered into a dedicated 10+ year manufacturing and supply agreement with a global specialty chemical major, representing a revenue potential of ~Rs. 1,500 crore."
+   },
+   {
+    "date": "2026-03-12",
+    "what": "US$150 million multiyear supply of an agrochemical intermediate through 31 March 2030 (about ₹1,275 crore at ₹85 per US$)",
+    "customer": "Global agrochemical innovator",
+    "value_cr": 1275,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "And the second one is a $150 million multiyear supply agreement with a global agrochemical innovator for a critical agrochemical intermediate used in crop protection formulations, extending through March 31, 2030."
+   },
+   {
+    "date": "2026-03-05",
+    "what": "Amendment to an existing exclusive long-term supply agreement adding backward integration (capex ₹200-250 crore) for the remaining 15 years",
+    "customer": "Leading global chemical company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "First one being a backward integration initiative with a leading global chemical company, transitioning the relationship into a more integrated end-to-end manufacturing model with a capex of about INR200-250 crore to cater to the requirement over the residual 15-year contract period."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-13",
+    "kind": "partnership",
+    "with": "Global specialty chemical company",
+    "what": "Dedicated manufacturing partnership that also covers process-technology improvement",
+    "opens": "A new client and process technology the company has not run before",
+    "value_cr": 1500,
+    "doc": "T1",
+    "quote": "But the nature of the partnership is actually much broader, including supporting them on improvement in process technology as we expand the relationship."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Superform Chemistries (Augene Chemicals)",
+    "what": "50:50 JV for downstream amine derivatives",
+    "opens": "Coatings and dyes end markets in India, through import substitution",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Our JV with Superform for downstream amine derivatives exemplifies this approach"
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Re Sustainability (Aarti Circularity / Re Aarti)",
+    "what": "Chemical recycling of plastic waste into pyrolysis oil",
+    "opens": "Circularity and sustainability business",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "our plastic recycling initiative with Re Sustainability through Aarti Circularity, that is slated for commissioning in the second half of FY27"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Actylis",
+    "what": "Exclusive distribution arrangement for PCBTF",
+    "opens": "The coatings sector, mainly in the US",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "with Actylis, we announced an exclusive distribution arrangement for a PCBTF."
+   },
+   {
+    "date": "2025-12-18",
+    "kind": "partnership",
+    "with": "Feedstock suppliers (not named)",
+    "what": "Multiple long-term contracts for methanol and toluene supply",
+    "opens": "Secured feedstock for MMA and the toluene chain",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "Methanol and Toluene Feedstock Supply Through Multiple Long-Term Contracts"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "China's anti-involution policy, including removal of the export VAT rebate on NCB-chain products, has lifted prices and spreads in the NCB chain (pharma and dyes)",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The biggest lever for there was China's anti-involution strategy, which impacted NCB chain"
+   },
+   {
+    "condition": "Middle East conflict caused a surge in raw-material prices (sulphur up 5-6x) and in freight, stretching working capital and pushing net debt above ₹4,650 crore",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Almost all of our raw materials saw significant price increase, while RMs such as Sulphur saw prices surge by over 5-6x"
+   },
+   {
+    "condition": "Elevated crude prices and strong gasoline-naphtha cracks support fuel-additive demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Blending dynamics remain favourable on the back of elevated crude oil prices and strong gasoline-naphtha cracks."
+   },
+   {
+    "condition": "Chinese overcapacity and dumping in the PDA chain are depressing utilisation and margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "No, we see huge overcapacity and dumping by some of the Chinese players for this particular product in the global market."
+   },
+   {
+    "condition": "Trade realignment (Indian FTAs, Western pushback on Chinese imports) is bringing more enquiries for India-based long-term manufacturing partnerships",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have seen very good traction when it comes to inbound inquiries to do long-term partnerships for specialty chemical manufacturing in India to serve markets in Europe, in Japan, in U.S."
+   }
+  ],
+  "summary": "The biggest change at Aarti is scale and mix. Fuel additives (MMA) now make up 47% of H1 FY27 revenue after capacity rose to 360 KTPA, though much of the recent sales jump is raw-material price pass-through and trading rather than new business. The genuinely new capacity is Zone IV, whose Phase I (calcium chloride, PEDA, part of the multipurpose plant) was commissioned in September 2026. Management targets ₹250-350 crore of bottom line from Zone IV in its first 18 months but gives no revenue figure, and the project is two quarters late with four chemistry blocks still to come. The new contracts are modest against ₹10,579 crore of sales: a ₹1,500 crore, 10+ year dedicated manufacturing contract starting FY29 (about 1.4% of sales a year), a US$150 million agrochemical contract (about 3% a year), and a ₹200-250 crore backward-integration project due in late 2027. The Augene JV (₹300-400 crore steady-state revenue, higher margin, not consolidated) is in trial production, and the plastic-recycling JV and new end markets such as batteries and defence are still at the building or conversation stage. China's VAT-rebate removal is lifting NCB-chain margins, while raw-material inflation and higher debt (net debt above ₹4,650 crore, with a ₹1,000 crore fund raise approved) are the main offsets. What remains unproven is whether Zone IV ramps up on time and whether energy margins hold if crude prices and cracks fall.",
+  "nothing_new_because": null
+ }
+}

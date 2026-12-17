@@ -1,0 +1,1426 @@
+{
+ "symbol": "CROMPTON",
+ "stamp": "6abf3b2fdfa382a056512917bcb1c798",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:10",
+ "usage": {
+  "input": 148598,
+  "output": 13090,
+  "seconds": 102
+ },
+ "cost_usd": 0.8561920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8679.0,
+   "sales_prev_ttm_cr": 7744.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2263.0,
+   "sales_growth_latest_quarter": 0.18110647181628403,
+   "opm_pct": 9.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 485
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106827654",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741487",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630619",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530681",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439942",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820079",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-31",
+    "title": "Investor presentation",
+    "doc_id": "106762518",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106441152",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451659",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106458329",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106459095",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106462414",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106464055",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466348",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106467094",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106470394",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106473163",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106474216",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106476032",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477523",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106478600",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Product Launch'.",
+    "doc_id": "106482568",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Cessation — Cessation of Shantanu Khosla as Non- Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484033",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106484044",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Product Launch'.",
+    "doc_id": "106492904",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 List of Officials'.",
+    "doc_id": "106492907",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106497355",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Product Launch'.",
+    "doc_id": "106497546",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498279",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Product launch — Product launch",
+    "doc_id": "106502118",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Product launch — Product launch",
+    "doc_id": "106502119",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Product launch — Product launch",
+    "doc_id": "106506550",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Product launch — Product launch",
+    "doc_id": "106513483",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Crompton Greaves Consumer Electricals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523625",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523629",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Product launch — Product launch",
+    "doc_id": "106523641",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Announcement of results for Q3 FY26\".",
+    "doc_id": "106523712",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Mr P R Ramesh as Non- Executive Independent Director of the company w.e.f. May 21, 2026.",
+    "doc_id": "106523760",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Product launch — Product launch",
+    "doc_id": "106538178",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Product launch — Product launch",
+    "doc_id": "106539061",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106560725",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Product launch — Product launch",
+    "doc_id": "106562516",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — 'Intimation of receipt of ISO 9001:2015 Certification for the Secretarial Function'.",
+    "doc_id": "106563931",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106564216",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106572423",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106572444",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575751",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575764",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577227",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577232",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577237",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106578503",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106586482",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106592552",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106593115",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Cessation — Cessation of Ms Rashmi Khandelwal as Company Secretary & Compliance Officer of the company w.e.f. April 23, 2026.",
+    "doc_id": "106597294",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106597320",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106612631",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Product launch — Product launch",
+    "doc_id": "106618956",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Crompton Greaves Consumer Electricals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620567",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation — Resignation of Ms Aarushi Agarwal as Other of the company w.e.f. July 27, 2026.",
+    "doc_id": "106621020",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106621098",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Crompton Greaves Consumer Electricals Ltd.announces its results for Q4 FY26\".",
+    "doc_id": "106621284",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106621299",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106625437",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106626113",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Product launch — Product launch",
+    "doc_id": "106632331",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106638378",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106661759",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106664874",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106673107",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106677982",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Appointment of Mr Sachin Phartiyal as Other of the company w.e.f. July 02, 2026.",
+    "doc_id": "106683777",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Cessation — Cessation of Mr Ketan Chaudhari as Other of the company w.e.f. July 02, 2026.",
+    "doc_id": "106683778",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106684358",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106690516",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Letter to shareholders whose email address are not registered for downloading the Annual Report '.",
+    "doc_id": "106693499",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106698918",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Appointment — Appointment of Mr Anuj Lall as Other of the company w.e.f. July 21, 2026.",
+    "doc_id": "106704651",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Appointment — Appointment of Ms Yesha Gandani as Other of the company w.e.f. July 21, 2026.",
+    "doc_id": "106704652",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106708465",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Crompton Greaves Consumer Electricals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728798",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Crompton Greaves Consumer Electricals Ltd. announces its results for Q1 FY27\".",
+    "doc_id": "106729758",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"Unveiling of New Master Brand Identity \".",
+    "doc_id": "106749597",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Sustainability Report 2026'.",
+    "doc_id": "106750638",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106779091",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Press Release — a press release dated September 12, 2026, titled \"Crompton Brings Style and Durability Outdoors with its New WallSmile Outdoor Deco Wall Light Range\".",
+    "doc_id": "106779823",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Crompton Introduces Galaxy Festive Lights Range to Brighten Homes This Festive Season\".",
+    "doc_id": "106790966",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106804351",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — ' Receipt of the \" Golden Peacock Award for ESG (GPAESG) for the year 2026 by the Institute of Directors, India '.",
+    "doc_id": "106811330",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Please find enclosed the press release titled below:1. Crompton Launches InstaNourish Pro Multi-Purpose Kettle, Bringing Greater Flexibility toEveryday Cooking 2. Crompton Pumps Unveils AI-Powered Durga Puja Film Celebrating Smart Water ManagementAcross Festive Preparations3. Crompton Simplifies Household Water Management with INTELLISENSE SmartPro \"",
+    "doc_id": "106814774",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Crompton Pumps Unveils AI-Powered Durga Puja Film Celebrating Smart Water Management Across Festive Preparations\".",
+    "doc_id": "106814775",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"Crompton Simplifies Household Water Management with INTELLISENSE SmartPro \".",
+    "doc_id": "106814776",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106818223",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Cessation — Cessation of Mr Mr. Nikhil Thakkar as Other of the company w.e.f. October 15, 2026.",
+    "doc_id": "106819114",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Cessation — Cessation of Ms Yesha Gandani as Other of the company w.e.f. October 16, 2026.",
+    "doc_id": "106820010",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Crompton Greaves Consumer Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820034",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106820035",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820085",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106820096",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Crompton greaves consumer electricals Limited announces its results for Q2 FY 27\".",
+    "doc_id": "106820175",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015 List of Officials'.",
+    "doc_id": "106825944",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Crompton Launches Ameo Chop N Peel, Bringing Peeling, Chopping and Whisking into One Appliance\".",
+    "doc_id": "106826974",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106826982",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Crompton Strengthens Water Heating Portfolio with its Rangeof 5.9L Instant Water Heaters\".",
+    "doc_id": "106832849",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106837883",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106867775",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106868213",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106868214",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106868215",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106868216",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106868217",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106872849",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106875854",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Crompton s New Super Premium Fans Bring Design and Smart Comfort Together\".",
+    "doc_id": "106875870",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"Crompton Strengthens Its Lighting Portfolio with Star Aura Pro COB and Star Nova Pro COB, Featuring Advanced COB Technology\".",
+    "doc_id": "106875871",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Cessation — Cessation of Mr Kaleeswaran as Chief Financial Officer of the company w.e.f. December 13, 2026.",
+    "doc_id": "106877098",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106877103",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879644",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106879670",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Crompton Introduces Solarium Blaze Dark Edition, Combines Distinctive Design for Everyday Functionality\".",
+    "doc_id": "106882452",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"\"Crompton Greaves Consumer Electrical Limited makes a strategic foray into the Industrial Motor Segment under its Energion brand\" and \"Crompton Launches New Water Heaters Campaign, Bringing Technology That Cares to Consumers\"\".",
+    "doc_id": "106884792",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106885230",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Crompton Greaves Consumer Electricals sells fans, pumps, lighting, water heaters, air coolers and small kitchen appliances in India, mostly through general trade. It also sells kitchen appliances through its subsidiary Butterfly Gandhimathi. It reports three segments. In Q2 FY27 consolidated sales were ₹2,263 crore. Electrical Consumer Durables (ECD) was ₹1,634 crore (about 72%), Butterfly ₹331 crore (about 15%) and Lighting ₹298 crore (about 13%). Management says general trade is 80% of the business. New businesses (solar pumps, solar rooftops, wires) were about 10% of Q2 FY27 revenue.",
+  "new": [
+   {
+    "name": "Solar rooftop systems",
+    "kind": "business_line",
+    "what": "Crompton entered residential solar rooftops in late 2025. It won about ₹500 crore of state-intermediated orders, mainly about 38,000 homes in Andhra Pradesh under PM Surya Ghar, and installs them through a partner agency. By Q2 FY27 about 20,000 Andhra Pradesh units had been installed. Direct sales to consumers and to commercial and industrial buyers have begun in several states. A further ₹53.2 crore Andhra Pradesh order for 5,000 units came in December 2026.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Entry announced a few months before November 2025; first revenue in Q3 FY26",
+    "numbers": {
+     "revenue_cr": 19,
+     "revenue_period": "Q3 FY26 (first quarter of revenue)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 500,
+     "order_value_cr": 53.2,
+     "capex_cr": null,
+     "target": "Solar (pumps plus rooftop) 'scaling up to about Rs. 2,000 Cr. in the next 18 months - 24 months' (Nov 2025); CEO later said 'I said Rs. 2,000 Cr.'",
+     "market": "Rs. 26,000 crore (T1); >₹30k crore in presentation"
+    },
+    "numbers_note": "The ₹19 crore is the CEO's 'about Rs.18-19 crores' booked in Q3 FY26. The ₹500 crore order book combines the ₹445 crore and ₹52 crore orders. The ₹53.2 crore order of December 2026 is additional. Later quarterly revenue for the business is not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹500 crore order book plus the new ₹53.2 crore order is about 6% of trailing sales of ₹8,679 crore. The combined solar target of ₹2,000 crore would be about 23% of today's sales, so rooftop alone plausibly sits in the 5-10% band if consumer sales replace the government orders.",
+    "earnings_effect": "Gross margin is lower, but management says EBITDA margin is similar to the company average because installation cost sits with the partner. They describe the business as high ROCE, with advance payments on retail orders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "in Andhra Pradesh, we have an order for 38,000 units, out of which 20,000 units have been installed by Crompton."
+     },
+     {
+      "doc": "T5",
+      "quote": "Combined as we look at it from a B2C perspective, which is the way that we are approaching this, we see this scaling up to about Rs. 2,000 Cr. in the next 18 months - 24 months."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is similar to the company EBITDA margin."
+     }
+    ],
+    "watch": "The order book is mostly one state government programme that should be largely executed by Q3–Q4 FY27, and consumer and commercial sales are still at an early stage."
+   },
+   {
+    "name": "Solar water pumps",
+    "kind": "business_line",
+    "what": "Crompton entered solar pumps about three years ago, selling into state tenders under PM-KUSUM in Maharashtra, Rajasthan, Haryana and Madhya Pradesh. Revenue went from about ₹20 crore to ₹200 crore, and management said it roughly doubled again in FY26. It keeps winning Maharashtra (MSEDCL) rate contracts. Growth slowed in Q2 FY27 as KUSUM 1 tapered, and management expects KUSUM 2.0 to revive it.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About three years before May 2026",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "FY25 (management: roughly doubled in FY26, figure not given)",
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": 255,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of combined solar ambition of 'Rs. 2,000 Cr.'",
+     "market": "~₹7k crore (presentation)"
+    },
+    "numbers_note": "The ₹255 crore is the unexecuted solar pump order pipeline stated in November 2025. No later pump order book is given. The FY26 revenue figure is not disclosed.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹200 crore that roughly doubled is in the low single digits as a share of ₹8,679 crore trailing sales. Recent MSEDCL orders are ₹29–72 crore each. Growth now depends on KUSUM 2.0 tenders.",
+    "earnings_effect": "Management says margins at EBIT level are similar to the company's, with good ROCE. Unlike the core business, these sales do not run on negative working capital.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Solar pumps, if you recall, we started with a Rs. 20 Cr revenue 3 years ago, then it doubled to Rs. 200 Cr."
+     },
+     {
+      "doc": "T1",
+      "quote": "Solar pumps witnessed a slowdown as order inflow from Kusum 1.1, which is nearing completion, tapered."
+     }
+    ],
+    "watch": "The business depends on government subsidy schemes and payment timing, and the KUSUM 1 to 2.0 transition has already slowed it."
+   },
+   {
+    "name": "Residential wires (Crompton Armor)",
+    "kind": "business_line",
+    "what": "Crompton announced residential wires in February 2026 and began selling, from outsourced supply, around March–April 2026 in Tamil Nadu and Karnataka. It has since extended to Punjab, Delhi NCR and Gujarat. Management sizes the market at about ₹36,000–37,000 crore and plans to include wires in the planned greenfield plant.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Announced February 2026; launched end of March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'over a period, I would expect us to get a fair share, if not a leadership share, in the near to medium term'",
+     "market": "about Rs.36,000-37,000 crores"
+    },
+    "numbers_note": "Management declines to give revenue and called the business 'still very small' by Crompton's size.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. New businesses as a whole are guided to rise from ~10% to ~14-15% of sales by FY29, but wires' share of that is not stated.",
+    "earnings_effect": "Not stated. Management says it uses the existing sales team and outsourced supply, which limits upfront cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We launched our wires business in South India in Q1FY27 and based on positive early traction, we have now extended it to Punjab, Delhi NCR and Gujarat in the previous quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "But we do expect that this is a very large business, about Rs.36,000 -37,000 crores, where we have a right to win."
+     }
+    ],
+    "watch": "This is a crowded category with entrenched leaders, and there is no revenue disclosure to show traction."
+   },
+   {
+    "name": "Export / international business",
+    "kind": "geography",
+    "what": "Crompton strengthened its export team in late 2025 and now sells mostly Crompton-branded fans, plus some pumps and appliances, in Africa, the Middle East and South Asia. Exports grew more than 70% in Q2 FY27, to the highest quarterly level ever. Management calls international a significant opportunity over the next couple of years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Export team strengthened in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'hopefully this will be this rate of growth will sustain over the next couple of years'",
+     "market": null
+    },
+    "numbers_note": "Growth is 'more than 70%' YoY in Q2 FY27. The absolute size is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export revenue figure is disclosed, so the business cannot be sized against ₹8,679 crore of sales.",
+    "earnings_effect": "Management says the margin is a little lower than domestic, offset by cash terms with no credit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Exports grew at more than 70% this quarter and recorded the highest ever quarterly revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "the margin profile is similar to the one that we have in our domestic sales, actually a little lower, but compensated by the fact that we don't give credit in the export business."
+     }
+    ],
+    "watch": "The base is undisclosed and probably small, so 70% growth may not move total sales."
+   },
+   {
+    "name": "BLDC (energy-efficient) fans",
+    "kind": "product",
+    "what": "Crompton's BLDC fan range, built on its in-house Nucleus platform, grew about 30% in FY26, ~44–45% in Q1 FY27 and 40% in Q2 FY27. Several new models were launched during the period. BEE efficiency rules favour these fans.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Nucleus platform launched FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Fans: '1.5x-1.7x the category growth'; FY31 premium 30% of fan sales",
+     "market": "Fans ₹18,200 crore (whole category)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "BLDC revenue is not disclosed.",
+    "earnings_effect": "Not stated specifically. Management treats premiumisation as margin-accretive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our BLDC fans continued the strong momentum, especially in general trade, with the growth of 40% aided by focused portfolio interventions and improved reach."
+     }
+    ],
+    "watch": "This is a shift within an existing category, and competitors are also pushing BLDC."
+   },
+   {
+    "name": "Crompton Rhion super-premium brand and LKA restructuring",
+    "kind": "product",
+    "what": "In May 2026 Crompton launched a super-premium brand, Crompton Rhion, to sell its most advanced designs. It folded the loss-making large kitchen appliance (LKA) line into it. Both now run on Butterfly's organisation to cut costs.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "LKA EBITDA loss was stated at ₹16–25 crore at various points.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or targets are given.",
+    "earnings_effect": "Management expects the restructuring to materially reduce cost. An EBITDA loss of ₹16–25 crore is in play.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As a part of the restructuring, going forward, both LKA and Rhion are being led by Shweta Sagar, the Chief Business Officer of Butterfly."
+     },
+     {
+      "doc": "T1",
+      "quote": "the EBITDA loss that that business was making. was between Rs. 16 – Rs 25 Crores."
+     }
+    ],
+    "watch": "It is unproven whether a super-premium line can scale and whether the LKA losses actually close."
+   },
+   {
+    "name": "Industrial motors (Energion)",
+    "kind": "business_line",
+    "what": "In December 2026 Crompton filed a press release announcing entry into industrial motors under its Energion brand. The documents give no further detail.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only the press release title is available.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F115",
+      "quote": "Crompton Greaves Consumer Electrical Limited makes a strategic foray into the Industrial Motor Segment under its Energion brand"
+     }
+    ],
+    "watch": "The documents give no scale, investment or timeline."
+   },
+   {
+    "name": "Greenfield manufacturing plant",
+    "kind": "capacity",
+    "what": "Crompton plans a next-generation greenfield plant with a large warehouse, costing about ₹350 crore. It is meant to raise in-house capability in fans, appliances and wires. Evaluation is in advanced stages.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced earlier; reported 'progressing' February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 350,
+     "target": "implement 'over the next two-three years'",
+     "market": null
+    },
+    "numbers_note": "₹350 crore as stated in T2. T4 referred to it as '3.5 billion' rupees, which is the same amount.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "that manufacturing plant will also include a large warehousing unit, and will spend about Rs. 350 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Evaluation of Greenfield manufacturing plant is in advanced stages. With this, we expect to raise our manufacturing capabilities in fans, appliances, and wires."
+     }
+    ],
+    "watch": "The plant is still being evaluated, and management says there are no supply constraints today."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Solar rooftop installations in Andhra Pradesh (about 38,699 units)",
+    "customer": "APSPDCL / Andhra Pradesh government",
+    "value_cr": 445,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "Now, that was followed by a landmark order of Rs. 445 Cr."
+   },
+   {
+    "date": "2026-04-17",
+    "what": "Off-grid DC solar water pumping systems under PM-KUSUM-B (3,540 units)",
+    "customer": "Maharashtra State Electricity Distribution Company Limited (MSEDCL)",
+    "value_cr": 71.75,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "with total order value of Rs. 71.75 Crores approximately (Rupees Seventy One Crores and Seventy Five Lakhs Only approximately) (excluding GST)."
+   },
+   {
+    "date": "2026-07-08",
+    "what": "Additional allocation of off-grid DC solar pumps under PM-KUSUM-B",
+    "customer": "MSEDCL",
+    "value_cr": 64.99,
+    "new_segment": false,
+    "doc": "F069",
+    "quote": "with total order value of ₹ 64.99 Crores approximately (Rupees Sixty Four Crores and Ninety Nine Lakhs approximately) (excluding GST)."
+   },
+   {
+    "date": "2026-12-11",
+    "what": "5,000 additional solar rooftop units in Andhra Pradesh under PM Surya Ghar",
+    "customer": "NREDCAP / APEPDCL",
+    "value_cr": 53.2,
+    "new_segment": true,
+    "doc": "F116",
+    "quote": "The total value of this order is Rs. 53.2 Crore (excluding GST)."
+   },
+   {
+    "date": "2025-12-24",
+    "what": "Solar photovoltaic water pumping systems under PM-KUSUM",
+    "customer": "MSEDCL",
+    "value_cr": 46.2,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Maharashtra with total order value of INR 46,20,48,229.00 Only (excluding GST)."
+   },
+   {
+    "date": "2026-12-05",
+    "what": "Off-grid DC solar pumps (1,710 units) under PM-KUSUM-B",
+    "customer": "MSEDCL",
+    "value_cr": 36.78,
+    "new_segment": false,
+    "doc": "F113",
+    "quote": "with total order value of ₹ 36.78 Crores approximately"
+   },
+   {
+    "date": "2026-07-02",
+    "what": "Off-grid DC solar pumps (1,397 units) under PM-KUSUM-B",
+    "customer": "MSEDCL",
+    "value_cr": 29.77,
+    "new_segment": false,
+    "doc": "F068",
+    "quote": "with total order value of ₹ 29.77 Crores approximately"
+   },
+   {
+    "date": "2025-12-11",
+    "what": "Solar water pumping systems (1,214 units) under PM-KUSUM",
+    "customer": "MSEDCL",
+    "value_cr": 28.72,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "with total order value of Rs. 28,71,82,154/-"
+   }
+  ],
+  "order_book": {
+   "value_cr": 500,
+   "as_of": "2026-08-06 (solar rooftop only; about half executed by Q2 FY27 per T1)",
+   "doc": "T2",
+   "quote": "Frankly, as you are aware, out of that Rs. 500 crores, Rs. 450 crores is an order book that we expect to execute over the 6 to 8 months."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed installation agency / project partner",
+    "what": "A partner agency installs Crompton's solar rooftop and solar pump systems and is paid a share of government receipts.",
+    "opens": "Lets Crompton carry out large government solar installation orders without its own installation workforce.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have an agency with whom we have gotten into partnership with. And that agency undertakes the job of installing the product."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp commodity cost inflation linked to geopolitical events. The company has raised prices about 11–16% over six months and says it has passed on about 80% of the cost increase.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The industry is currently facing commodity cost pressures and unpredictable geopolitical developments."
+   },
+   {
+    "condition": "Raw material availability shortages in Q1 FY27 cost about ₹200 crore of primary sales. Management says these have since been resolved.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "I would say that, because of supply disruptions, we did lose some sales, order of magnitude ~ Rs. 200 crores, maybe a little bit more."
+   },
+   {
+    "condition": "BEE energy-efficiency norms for fans (BEE 2.0 from January 2026) raise costs for smaller players. Management expects consolidation in the entry segment.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We see Crompton is positively poised to consolidate the industry at the entry segment and gain market share, considering that it may not be competitively possible for people to absorb the incremental cost and pass back."
+   },
+   {
+    "condition": "Government solar programmes: KUSUM 1 is winding down and KUSUM 2.0 has been announced for solar pumps.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are aware that this will pick up in the next quarter with GOI having announced Kusum 2.0."
+   },
+   {
+    "condition": "Solar panel prices are falling, which helps margins in the solar businesses.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "The pricing trajectory of panels has actually been coming down."
+   }
+  ],
+  "summary": "Crompton's genuinely new businesses are solar rooftops, solar pumps and residential wires, plus a fast-growing export push. Management puts these new businesses at about 10% of revenue in Q2 FY27 and targets about 14-15% by FY29. Solar rooftops went from nothing to a ₹500 crore government order book in Andhra Pradesh, now about half installed, and won another ₹53.2 crore order in December 2026. Solar pumps grew from about ₹20 crore to ₹200 crore and roughly doubled again, but slowed as KUSUM 1 ended. Management's combined solar ambition of ₹2,000 crore would be about a quarter of today's ₹8,679 crore trailing sales. Management says solar earns company-average EBITDA margins on lower gross margins, so it adds profit roughly in proportion to sales rather than lifting margins. Wires, exports (+70%), the Rhion premium brand and the industrial-motor foray have no disclosed revenue and cannot yet be sized. The biggest unknowns are whether solar can replace one-off government tenders with consumer demand, and whether wires gains share against established leaders. Meanwhile commodity inflation is the main headwind to the core business.",
+  "nothing_new_because": null
+ }
+}

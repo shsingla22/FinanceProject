@@ -1,0 +1,843 @@
+{
+ "symbol": "RAYMOND",
+ "stamp": "c7cd6fb7101d99b397b06edea1dd48da",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:45",
+ "usage": {
+  "input": 107654,
+  "output": 13891,
+  "seconds": 111
+ },
+ "cost_usd": 0.7084360000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2421.0,
+   "sales_prev_ttm_cr": 2075.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 655.0,
+   "sales_growth_latest_quarter": 0.24053030303030298,
+   "opm_pct": 11.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 654
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844483",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744337",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618989",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516433",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830714",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106731436",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106459437",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Cessation — Cessation of Mr Amit Agarwal as Chief Financial Officer of the company w.e.f. December 02, 2025.",
+    "doc_id": "106459440",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Appointment — Appointment of Mr Rakesh Tiwary as Chief Financial Officer of the company w.e.f. December 03, 2025.",
+    "doc_id": "106459443",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Raymond appoints Rakesh Tiwary as Group CFO\".",
+    "doc_id": "106460137",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106480782",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr Tikka Singh as Non- Executive Independent Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106480785",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Appointment — Appointment of Mr Ajoy Mehta as Non- Executive Independent Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106480790",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Pursuant to Regulation 30 read with Schedule III of Listing Regulations, this is to inform that consequent upon amalgamation of engineering business of JK Files and Engineering Limited and amalgamation of Ring Plus Aqua Limited with JK Maini Precision Technology Limited under a composite scheme of arrangement, the Credit Rating(s) assigned for various credit facilities availed by the said subsidi",
+    "doc_id": "106483136",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Pursuant to Regulation 30 read with Schedule III of Listing Regulations, this is to inform that CARE Ratings Limited has issued Credit Rating letter(s) dated December 31, 2025 for various credit facilities availed by JK Maini Precision Technology Limited and JK Maini Global Aerospace Limited, subsidiaries of the Company. '.",
+    "doc_id": "106484538",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106494979",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Raymond Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106507943",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106507956",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Raymond Limited reports a robust quarterly performance\".",
+    "doc_id": "106507958",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 27, 2026.",
+    "doc_id": "106507960",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106540906",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544510",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Raymond Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609432",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Raymond Limited reports a resilient FY26 performance\".",
+    "doc_id": "106609440",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609456",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 25, 2026.",
+    "doc_id": "106639576",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — approval of Preferential Issue of Securities on a Private Placement Basis",
+    "doc_id": "106666953",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "News Verification — The Exchange has sought clarification from Raymond Limited with respect to recent news item captioned Raymond in talks to buy German engineering firm Deharde. The response from the Company is awaited.",
+    "doc_id": "106672482",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Dispatch of Letter to Shareholders of the Company",
+    "doc_id": "106673218",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "News Verification — The Exchange has sought clarification from Raymond Limited with respect to recent news item captioned Raymond in talks to buy German engineering firm Deharde. The response from the Company is attached.",
+    "doc_id": "106673998",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684238",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Appointment — Appointment of Mr Bhanu Prakash Srivastava as CEO - Defense Business of the company w.e.f. July 06, 2026.",
+    "doc_id": "106687159",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Raymond Limited Appoints Former BEL CMD Bhanu Prakash Srivastava as CEO Defence to Lead Next Phase of Strategic Growth\".",
+    "doc_id": "106687160",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106689211",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Appointment of Mr. Deepal Shah as President - Strategy & Special Projects of the company w.e.f. July 31, 2026.",
+    "doc_id": "106718771",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Raymond Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731423",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Raymond Limited reports a healthy Q1 FY27 performance\".",
+    "doc_id": "106731483",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 08, 2026.",
+    "doc_id": "106774765",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Fund raising through Preferential Issue of Share Warrants",
+    "doc_id": "106774814",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Raymond Limited s Aerospace Subsidiary Wins Multi-ProgrammeAerospace Orders from a Leading Indian Aerospace and Defence Major\".",
+    "doc_id": "106779124",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Press Release — a press release dated September 23, 2026, titled \"Raymond Expands Its Aerospace Capabilities with Entry into Aircraft Structures\".",
+    "doc_id": "106789039",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — Approval Of Preferential Issue By Shareholders",
+    "doc_id": "106806386",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Raymond Limited Accelerates Andhra Pradesh Expansion to Support Growth Momentum\".",
+    "doc_id": "106814052",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106824974",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106827788",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Name Change — Raymond Limited has informed the Exchange that the name has been changed from Raymond Limited to Raymond Aerospace, Defence & Engineering Limited",
+    "doc_id": "106827790",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Raymond Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830266",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Raymond Limited reports a stellar Q2 FY27 performance\".",
+    "doc_id": "106830403",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106840927",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Update on Preferential Issue of Securities on a Private Placement basis",
+    "doc_id": "106851256",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Scheme of Arrangement — Order passed by Hon'ble NCLT",
+    "doc_id": "106867759",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"Raymond s Aerospace Business Secures Critical Quality Authorisation from Leading American Aerospace Manufacturer\".",
+    "doc_id": "106874034",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106875564",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Press Release — a press release dated December 07, 2026, titled \"Raymond Limited s Automotive Aftermarket Business Scales to 1,650 SKUs, Targets &#8377;300 Crore in next few Years\".",
+    "doc_id": "106880010",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Raymond Limited (renamed by its Board to Raymond Aerospace, Defence & Engineering Limited, pending approvals) is now a pure engineering company. It makes precision auto components (ring gears, flex plates, drivetrain and hybrid-transmission parts) and tools and hardware (JK Files) through JK Maini Precision Technology, and critical aero-engine, structural and defence parts through JK Maini Global Aerospace. Most of these products go to global OEMs and Tier-1 suppliers, and over 60% of auto output and over 80% of aerospace output is exported. In Q2 FY27, total income was ₹683 crore. Precision Technology & Auto Components contributed ₹471 crore (about 69%), Aerospace & Defence ₹139 crore (about 20%) and 'Others' ₹73 crore.",
+  "new": [
+   {
+    "name": "Aerospace engine-components business scaling fast",
+    "kind": "business_line",
+    "what": "The aerospace subsidiary makes critical engine parts, including 350+ LEAP engine parts and nozzle guide vanes, plus structural, landing-gear and hydraulic parts for 25+ global customers. The business has existed for 22 years. It is now the fastest-growing part of the company: Q2 FY27 revenue rose 72% to an all-time high. The existing Bangalore plant's capacity was raised to about ₹700–750 crore of revenue, and nozzle-guide-vane capacity is being doubled from 8,000 to 16,000 units a year.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "In aerospace for 22 years; growth accelerated to 49% in Q3 FY26, 40% in Q1 FY27 and 72% in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 139,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 20,
+     "growth_pct": 72,
+     "order_book_cr": 5960,
+     "order_value_cr": null,
+     "capex_cr": 510,
+     "target": "Growth 'moderated to mid-20s'; current Bangalore facility 'somewhere between INR700 crores and 750 crores'; mature EBITDA margin aim 'somewhere around 25%'",
+     "market": "Company is '0.1% to 0.3%' of engine value; OEMs have 'order backlogs of excess of 12 years'"
+    },
+    "numbers_note": "The 20% share is ₹139 crore of Q2 FY27 total income of ₹683 crore. The order book of ₹5,960+ crore is a 10-year figure stated in August 2026. In Q2 FY27 the company did not restate it and only said it is 'incrementally higher'. FY26 segment revenue was ₹392 crore. Aerospace capex is ~₹510 crore over 5 years per P2 (₹500 crore in T3).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated capacity of the current plant alone is ₹700–750 crore, which is about 29–31% of trailing sales of ₹2,421 crore. Guided growth in the mid-20s from FY26's ₹392 crore, with Andhra Pradesh adding capacity from FY28, points to roughly a quarter to a third of a growing total.",
+    "earnings_effect": "Higher margin than the group. Segment EBITDA margin is 21% against 13% in auto, with a 25% mature target. Fast growth temporarily dilutes margin because all R&D for new parts (about 4% of revenue) is written off as incurred.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue for Q2 FY27 stood at INR139 crores, up 72% year-on-year, while EBITDA reached INR29 crores, delivering an EBITDA margin of 21%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are currently looking at a number of closer to INR700 crores, and we're still working hard to see if that can go to INR750 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will be moderated to mid-20s, I would say, is what we are committing."
+     }
+    ],
+    "watch": "Growth depends on Airbus/Boeing build rates and LEAP volumes. The top 3 customers are about 40–45% of the business, and 100% of aero raw material is imported."
+   },
+   {
+    "name": "Automotive aftermarket (B2C) business",
+    "kind": "business_line",
+    "what": "The precision-tech subsidiary entered the automotive aftermarket in August 2026. It sells OEM-grade and white-label parts through the JK Files tools-and-hardware brand and dealer network. Within months the business had grown to over 1,650 SKUs across 10+ categories, starting with water pump assemblies. It has signed a strategic contract with an Italian auto-parts maker.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Entered the market in August 2026 (Q2 FY27).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Targets ₹300 Crore in next few Years",
+     "market": null
+    },
+    "numbers_note": "Aftermarket revenue is not disclosed separately. The whole B2C segment (tools & hardware plus aftermarket) did roughly ₹120 crore in Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹300 crore target equals about 12% of today's trailing sales of ₹2,421 crore. Against a total that is still growing three years out, it would most likely fall in the 5–10% band, and only if the target is met.",
+    "earnings_effect": "Management says the aftermarket earns a better margin than the OE business in many cases. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've obviously entered the market in August."
+     },
+     {
+      "doc": "T1",
+      "quote": "For sure, also the aftermarket brings a better margin than the OE business in many cases."
+     },
+     {
+      "doc": "F048",
+      "quote": "Raymond Limited’s Automotive Aftermarket Business Scales to 1,650 SKUs, Targets ₹300 Crore in next few Years"
+     }
+    ],
+    "watch": "There is no revenue figure yet. Management itself says the market needs time to absorb the range, and 'in next few years' is not a firm date."
+   },
+   {
+    "name": "Andhra Pradesh greenfield and interim brownfield plants",
+    "kind": "capacity",
+    "what": "The company is building a mega greenfield site at Gudipalli, Andhra Pradesh, near Bangalore airport, with about 45 acres for aerospace and 32 acres for auto. Total commitment is about ₹1,000 crore over five years. Commercial output is targeted for Q3 FY28 (December 2027). An interim brownfield facility nearby has 30+ machines commissioned, mainly for auto orders and training, with production expected this financial year. The new site adds vertical integration (heat treatment, surface treatment, assemblies) that the current plants lack.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plan disclosed by January 2026; ground-breaking done; brownfield announced 12 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Aerospace growth from Andhra in FY29 'some number between INR150 crores to INR200 crores'; output 'by the third quarter of financial year '28'",
+     "market": null
+    },
+    "numbers_note": "The split given is ~₹510 crore aerospace and ₹430 crore auto (₹500 crore aerospace in T3). About ₹400 crore is to be spent by the time the factory starts. Stated asset turns are 1.8–2.2 for aerospace and 2–2.5 for auto.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated FY29 aerospace increment from Andhra of ₹150–200 crore is about 6–8% of trailing sales of ₹2,421 crore. The auto side adds to this but is unquantified, so full use of ~₹940 crore of assets lies beyond three years.",
+    "earnings_effect": "Management expects some pre-operative expenses but says these are 'not going to change the profitability trajectory'. It hopes for lower working capital and larger, higher-value packages.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Construction and setup milestones remain well on schedule to achieve output by the third quarter of financial year '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "By the time that factory starts, roughly INR400 crores will be the investment. Our total commitment remains INR1,000 crores between aero and auto, spread over a period of 5 years."
+     },
+     {
+      "doc": "T3",
+      "quote": "It will be some number between INR150 crores to INR200 crores, whatever that number is."
+     }
+    ],
+    "watch": "Customer approvals for a new site take 3–6 months in aerospace and up to 8–9 months in auto, so ramp-up could lag the December 2027 start."
+   },
+   {
+    "name": "Defence components and build-to-spec design work",
+    "kind": "business_line",
+    "what": "The company has started mass production of precision components for a leading defence OEM. It has won its first build-to-spec order, for a product it designed itself, from a leading defence aerospace OEM. It has also obtained audit approval from a key Indian defence and aerospace OEM, and it now has a defence CEO. This moves the company from build-to-print parts toward its own designs and defence subassemblies.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Build-to-spec order disclosed May 2026; defence mass production reported in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Defence revenue and order values are not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for defence. Management says the strategy is still 'being worked out'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Successfully commenced mass production of precision components for a leading defence OEM."
+     },
+     {
+      "doc": "P2",
+      "quote": "Maiden build-to-spec order from a leading defence aerospace OEM"
+     },
+     {
+      "doc": "T1",
+      "quote": "we have got an order where we're going to make at a component level and at a subassembly level, we're going to make parts for defense."
+     }
+    ],
+    "watch": "Size is undisclosed, and management describes build-to-spec as a 'slower process' that will take years to establish."
+   },
+   {
+    "name": "Domestic aerospace customers and aircraft structures",
+    "kind": "customer_class",
+    "what": "In Q2 FY27 the aerospace subsidiary won multi-programme orders from a leading Indian aerospace and defence major. The orders cover 300+ part numbers across machining, castings, structures and assemblies. It has also secured 135 part awards on a flagship aircraft localisation program and announced entry into aircraft structures. Structures were already 16% of the aero portfolio, so this widens an existing line rather than starting one.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Localisation awards reported August 2026; multi-programme award announced 11 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 33,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹33 crore is the stated annual business potential at expected production rates, not a contract value.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹33 crore annual potential is about 1.4% of trailing sales of ₹2,421 crore. The other localisation awards are not valued.",
+    "earnings_effect": "Management says structures can carry lower margins than engine parts and that it chooses business by ROCE (target 20–25%). No figures are given.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "Programmes span precision machining, aerospace castings, structural components and complex assemblies, with an annual business potential of approximately ₹33 crore"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as you see, we've been always doing aerostructure side by side."
+     }
+    ],
+    "watch": "The value is small and depends on production rates that the customer sets."
+   },
+   {
+    "name": "Hybrid and EV transmission components",
+    "kind": "product",
+    "what": "The auto business makes critical parts and complete gearbox assemblies for hybrid transmissions. These are exported from India to Europe and other markets. Management says it has captured a major market share in hybrids, and that rising volumes are offsetting weakness elsewhere.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated; management says hybrid demand grew over the last two years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume for hybrid or EV parts.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We also do some very critical components that fit into the hybrid transmissions globally in Europe, and those also get exported to all over the world."
+     },
+     {
+      "doc": "T3",
+      "quote": "In fact, the volumes are increasing, and it's helping offset some of the other issues that are there with markets."
+     }
+    ],
+    "watch": "Management notes that European EV timelines have slipped by 4–5 years, so demand depends on powertrain policy."
+   },
+   {
+    "name": "Medical components",
+    "kind": "business_line",
+    "what": "The company received certification to make medical components in August 2026, using the same titanium and stainless-steel machining skills it uses in aerospace. It is now making samples for European customers. Management says it will share plans in about six months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Certification received 7 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no numbers. Management calls the business 'nascent' and declines to give figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "just today, we got our certification for making medical components because medical components also, need the same titanium and stainless steel"
+     },
+     {
+      "doc": "T1",
+      "quote": "in medical, we're still doing samples for certain European customers"
+     }
+    ],
+    "watch": "This is only at the sample stage, with no customer orders yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-11",
+    "what": "Multi-programme aerospace award covering 300+ part numbers (machined, cast and structural parts, and assemblies), with annual volumes above 37,000 components",
+    "customer": "A leading Indian aerospace and defence major (unnamed)",
+    "value_cr": 33,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "Programmes span precision machining, aerospace castings, structural components and complex assemblies, with an annual business potential of approximately ₹33 crore"
+   },
+   {
+    "date": "2026-10-27",
+    "what": "135 part awards on a flagship aircraft localisation program, of which 100 are in serial production",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Reached critical manufacturing milestones on a flagship aircraft localization program, securing 135 total part awards—with 100 parts in active serial production and 35 parts advancing through final First Article Inspection (FAI)."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "First build-to-spec order, for a product designed by the company",
+    "customer": "A leading defence aerospace OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Maiden build-to-spec order from a leading defence aerospace OEM"
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Mass production of precision defence components begun",
+    "customer": "A leading defence OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "On strategic initiatives, we have commenced mass production of precision defence components."
+   },
+   {
+    "date": "2026-05-05",
+    "what": "Nozzle guide vane orders doubled, leading capacity to be doubled from 8,000 to 16,000 units a year",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So, the vanes we have enough capacity in the current plant and we've just doubled our orders."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5960,
+   "as_of": "Q1 FY27 (stated 2026-08-07); a 10-year aerospace order book. In Q2 FY27 it was only described as 'incrementally higher', with no new figure.",
+   "doc": "T2",
+   "quote": "We currently have a robust 10-year order book of INR5,960-plus crores and an active RFQ pipeline of INR1,632 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-07",
+    "kind": "partnership",
+    "with": "A leading Italian automotive parts manufacturer (unnamed)",
+    "what": "Strategic partner contract for the automotive aftermarket business",
+    "opens": "A wider passenger-vehicle aftermarket range",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "Strengthens its presence in the passenger vehicle segment, and has officially signed a contract with a leading Italian automotive parts manufacturer, as its strategic partner."
+   },
+   {
+    "date": "2026-06-24",
+    "kind": "acquisition",
+    "with": "Deharde (German engineering firm), as reported in the news",
+    "what": "The exchange sought clarification on a news report of acquisition talks. The company's response is not reproduced in the documents. Separately, warrants of about ₹214.71 crore were issued to Minerva Ventures Fund, and management calls the proceeds a war chest for inorganic growth.",
+    "opens": "Unconfirmed; no deal has been announced",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "The Exchange has sought clarification from Raymond Limited with respect to recent news item captioned Raymond in talks to buy German engineering firm Deharde."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global aircraft build rates are rising while the supply chain stays constrained, and OEMs are shifting sourcing to India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As global Tier 1 OEMs and Tier suppliers continue to derisk cross-border supply chains and consolidate their vendor base, India remains a primary beneficiary."
+   },
+   {
+    "condition": "Tool, commodity and freight costs are elevated and Middle East shipping is disrupted; raw materials are passed through but freight must be negotiated",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Key commodity and raw material prices, including tool costs, have remained firm at elevated levels, alongside persistent freight and logistics volatility, driven by global geopolitical tensions."
+   },
+   {
+    "condition": "The India-UK trade agreement removes tariffs on auto components and machinery",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "By eliminating tariffs, which previously reached up to 18% on categories like machinery, auto components, and metalwork, the agreement grants India-based precision suppliers immediate cost competitiveness in the U.K. market."
+   },
+   {
+    "condition": "US tariff measures were rolled back, restoring export clarity for auto components",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Following the recalibration and subsequent rollbacks of punitive U.S. tariff measures earlier this year, trade clarity has returned to the North American corridor."
+   },
+   {
+    "condition": "Hybrid powertrains are growing faster than pure EVs, where the company holds a strong share",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We did see that the hybrid market grew in the last 2 years compared to the EV global market."
+   }
+  ],
+  "summary": "Raymond is now a pure engineering company. Its main change is the rapid scale-up of its aerospace engine-parts business: up 72% to ₹139 crore in Q2 FY27, about a fifth of sales, at a 21% EBITDA margin, backed by a ₹5,960+ crore 10-year order book and a current-plant capacity of ₹700–750 crore. Aerospace could reach roughly a quarter to a third of sales, which would lift group margins. Genuinely new lines are an automotive aftermarket business launched in August 2026 with a ₹300 crore target 'in next few years' (about 12% of today's sales, likely 5–10% of a larger future total, at margins management calls better than OE), first defence and build-to-spec orders, and an early-stage medical components effort. A ~₹1,000 crore Andhra Pradesh greenfield plant, due to produce from December 2027, is meant to add vertical integration and about ₹150–200 crore of aerospace revenue in FY29. Unproven so far are aftermarket revenue (not disclosed), the size of defence and medical (no figures), customer approvals at the new plant, and a reported German acquisition that has not been confirmed. Cost inflation in tools and freight is the main stated headwind.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "symbol": "AETHER",
+ "stamp": "d1fe496a54e8d106b03abf2a91384599",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:50",
+ "usage": {
+  "input": 121425,
+  "output": 16121,
+  "seconds": 127
+ },
+ "cost_usd": 0.80812,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1298.0,
+   "sales_prev_ttm_cr": 997.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 347.0,
+   "sales_growth_latest_quarter": 0.23928571428571432,
+   "opm_pct": 32.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 335
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845171",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106730377",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634258",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527782",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448862",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836005",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718754",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441442",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Aether Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441636",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith inform that the Nomination and Remuneration Committee of the Company on November 20, 2025, has approved the issue and allotment of 22,577 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 321/- each pursuant to Aether Industries Limited Employee Stock Optio",
+    "doc_id": "106450697",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Intimation for allotment of Equity Shares under Aether Industries Limited Employee Stock Option Scheme 2021",
+    "doc_id": "106485255",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and DisclosureRequirements) Regulations, 2015, we herewith inform that the Nomination and RemunerationCommittee of the Company on January 17, 2026, has approved the issue and allotment of31,025 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 400/- eachpursuant to Aether Industries Limited Employee Stock Option Sch",
+    "doc_id": "106499809",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results for the Q3 and 9M ended on December 31, 2025",
+    "doc_id": "106517437",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith inform that the Nomination and Remuneration Committee of the Company on February 10, 2026, has approved the issue and allotment of 2,136 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 400/- each and 3,115 Equity Shares of Face Value of Rs. 10 each at exe",
+    "doc_id": "106527781",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith inform that the Nomination and Remuneration Committee of the Company on February 18, 2026, has approved the issue and allotment of 11,778 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 885/- each pursuant to Aether Industries Limited Employee Stock Optio",
+    "doc_id": "106538880",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and DisclosureRequirements) Regulations, 2015, we herewith intimate that M/s. NSE Sustainability Ratings& Analytics Limited has issued the following rating on the ESG aspects of the Company, as annexed.",
+    "doc_id": "106541247",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended, we are pleased to announce herewith that the commercial operation at the Manufacturing Site 3++ (Plot No. 8202/2/A-B) has been commenced, with effect from February 22, 2026, as annexed.",
+    "doc_id": "106542147",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended from time to time, we herewith inform that a fire was reported at the external warehouse of the Company viz. Plot No. 24/9, and partially at 24/10, Hojiwala Industrial Estate, Sachin, Surat-394230, as annexed.",
+    "doc_id": "106555155",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith inform that the Nomination and Remuneration Committee of the Company on March 27, 2026, has approved the issue and allotment of 5,454 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 885/- each pursuant to Aether Industries Limited Employee Stock Option Sc",
+    "doc_id": "106570751",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended from time to time, we herewith inform about receipt of a Demand and Show Cause Notice from the Additional Commissioner (AE), CGST & Central Excise Commissionerate, Surat worth Rs. 4,26,16,311/- (Rupees Four Crores Twenty-six Lakhs Sixteen Thousand Three Hundred Eleven only), ",
+    "doc_id": "106599581",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — In accordance with Regulation 30 and Regulation 33 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended, this is to inform you that the Board of Directors of the Company at their Meeting held today i.e. Friday, May 15, 2026, commenced from 14:22 Hrs. and concluded at 15:13 Hrs., inter-alia, considered and approved, as annexed.",
+    "doc_id": "106624712",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — In accordance with Regulation 30 and Regulation 33 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended, this is to inform you that the Board of Directors of the Company at their Meeting held today i.e. Friday, May 15, 2026, commenced from 14:22 Hrs. and concluded at 15:13 Hrs., inter-alia, considered and approved, as annexed.",
+    "doc_id": "106624802",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106629444",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended, and further to our previous intimations dated November 29, 2023, December 1, 2023, December 4, 2023, January 8, 2024, January 11, 2024, May 23, 2024, August 14, 2024 and January 9, 2025, we herewith inform that the Company has received the final insurance claim settlement am",
+    "doc_id": "106656914",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith inform that the Nomination and Remuneration Committee of the Company on June 15, 2026, has approved the issue and allotment of 3,677 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 885/- each pursuant to Aether Industries Limited Employee Stock Option Sch",
+    "doc_id": "106663348",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended, we are pleased to announce herewith that the commercial operations at the Manufacturing Site 5 (Plot No. 14+15, GIDC Panoli) in the two blocks of the first phase have commenced, with effect from June 26, 2026, as annexed.",
+    "doc_id": "106676278",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, the Nomination and Remuneration Committee of the Company on July 8, 2026, has approved the grant of 1,77,996 Stock Options at Rs. 1,200/- each, having Face Value of Rs. 10/- each under Aether Industries Limited Employee Stock Option Scheme 2021 (herein referred as AIL ESOS 2021) to elig",
+    "doc_id": "106690421",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Outcome of the Board Meeting held on July 31, 2026, in line with Reg. 30 and 33 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106718716",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the Press Release titled Aether Industries and Dow Chemical International Private Limited Collaborate on Research Program to Advance Silicone Manufacturing Technology Development in India , as annexed.",
+    "doc_id": "106718762",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release (Revised) — Revised Press Release.",
+    "doc_id": "106718800",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of BM",
+    "doc_id": "106718957",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Aether Industries Limited has informed that the Nomination and Remuneration Committee of the Company on August 11, 2026, has approved the issue and allotment of 15,269 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 885/- each pursuant to Aether Industries Limited Employee Stock Option Scheme 2021 (herein referred as AIL ESOS 2021) to eligible employees upon exercise of Options",
+    "doc_id": "106736434",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for the FY 2025-26 is annexed herewith.",
+    "doc_id": "106750003",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — ESG Rating issued by M/s. Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106799526",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — This correspondence is in accordance to Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, as amended from time to time, and further to our previous correspondence on April 24, 2026, having the Reference No.: AIL/SE/3/2026-27, on receipt of the Demand and Show Cause Notice from the Additional Commissioner (AE), CGST & Central Excise Commissionerate, Surat",
+    "doc_id": "106805940",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on October 30, 2026",
+    "doc_id": "106835986",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — ESG Rating issued by M/s. Niche Ninety Nine Capability and Certifications (OPC) Private Limited ( Niche99 ESG Ratings ) on the ESG aspects of the Company as annexed.",
+    "doc_id": "106839228",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Aether Industries Limited has informed that the Nomination and Remuneration Committee of the Company on November 04, 2026, has approved the issue and allotment of 7,979 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 885/- each pursuant to Aether Industries Limited Employee Stock Option Scheme 2021 (herein referred as AIL ESOS 2021) to eligible employees upon exercise of Option",
+    "doc_id": "106843624",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with the applicable SEBI circulars, we wish to inform you that Aether Industries Limited has today entered into a Facility Development and Supply Agreement with Baker Petrolite LLC, a Baker Hughes Company, as attached.",
+    "doc_id": "106863406",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Aether Industries Limited has informed that the Nomination and Remuneration Committee of the Company on November 20, 2026, has approved the issue and allotment of 25,381 Equity Shares of Face Value of Rs. 10 each at exercise price of Rs. 321/- each pursuant to Aether Industries Limited Employee Stock Option Scheme 2021 (herein referred as AIL ESOS 2021) to eligible employees upon exercise of Optio",
+    "doc_id": "106867279",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith intimate that M/s. NSE Sustainability Ratings and Analytics Limited has issued the following rating on the ESG aspects of the Company, as annexed.",
+    "doc_id": "106876391",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with the applicable SEBI circulars, we hereby inform you that Aether Industries Limited has entered into a Joint Venture Agreement with BASF Nederland B.V. (a wholly owned subsidiary of BASF SE, Germany), today on December 4, 2026, at Ludwigshafen, Germany, as annexed.",
+    "doc_id": "106879150",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — In accordance with Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, we herewith intimate about the ESG Rating of the Company, as annexed.",
+    "doc_id": "106879160",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aether Industries is a Surat-based specialty chemicals maker that works in three ways. It does contract research for global chemical companies (CRAMS). It makes molecules exclusively for named customers such as Baker Hughes and Milliken (CEM). It also makes and sells its own intermediates at scale (LSM). In Q2 FY27, CEM and CRAMS together were 65.97% of revenue and LSM was 33.35%. By end-market, oil and gas was 33.42% of sales, pharmaceuticals 26.58%, material science 17.93% and agrochemicals 7.86%. Sales over the last four quarters were ₹1,298 crore, and the operating margin in the latest quarter was 32%.",
+  "new": [
+   {
+    "name": "Semiconductor / electronic materials (low-dielectric specialty monomers)",
+    "kind": "business_line",
+    "what": "Aether has entered advanced electronic materials. It makes a specialty monomer that is a building block for silane coupling agents and PPE-type resins used in copper-clad laminates for high-speed circuit boards in 5G and AI hardware. First commercial shipments to customers in Japan began from existing facilities and the pilot plant, from October 2026. A dedicated block at the Magnum site is being equipped. Management says no one in India makes these products.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Validation batches were dispatched by Q3 FY26 (Feb 2026 call). Commercial sales from the pilot plant began in October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at maturity, we are looking at INR300 crores to INR400 crores of top line from semiconductor (in next 2 to 2.5 years, 2029)",
+     "market": null
+    },
+    "numbers_note": "The documents disagree on size. The stated rupee target is ₹300–400 crore by about FY29. Separately, management cites 300–400 tons by FY29 at US$45–50/kg. At 85 per US$, that works out to roughly ₹115–170 crore, well below the rupee target. The July call spoke of 400 tons capacity and 45 tons/month at Magnum going online in end-September; the October call moved Magnum commercial production to Q4 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated ₹300–400 crore target equals about 23–31% of current trailing sales of ₹1,298 crore. Against a larger company in three years, or using the tons-times-price figure (about ₹115–170 crore, 9–13%), it falls nearer 10–25%.",
+    "earnings_effect": "Not stated specifically. Management calls it a low-volume, high-value, very expensive product, and does not give segment margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am pleased to share that we have started our first commercial shipments to semiconductor customers from our existing production facilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "Tough to project. This year around, but at maturity, we are looking at INR300 crores to INR400 crores of top line from semiconductor."
+     }
+    ],
+    "watch": "Three risks are unproven: whether the stated rupee target is consistent with the stated volumes and prices, whether the Magnum block (already pushed from September to Q4 FY27) starts on time, and whether volumes scale beyond modest month-on-month growth."
+   },
+   {
+    "name": "Baker Hughes oilfield chemicals partnership (Strata site), including a new product set and a new facility agreement",
+    "kind": "customer_class",
+    "what": "Aether makes oilfield chemicals exclusively for Baker Hughes at its dedicated Strata (Site 4) plant. This has made oil and gas the company's largest end-market, at 33.42% of sales. In Q2 FY27 it commercialised a second set of oilfield industrial chemicals, replacing Baker Hughes supply from Singapore. On 17 November 2026 it signed a Facility Development and Supply Agreement with Baker Petrolite LLC; the terms are not given in the excerpt.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Supply began around Q1 FY26, starting at about ₹45 crore a quarter. The new product set shipped in Q2 FY27. The new agreement was signed 17 November 2026.",
+    "numbers": {
+     "revenue_cr": 87,
+     "revenue_period": "Q2 FY27 (₹72 crore from Strata plus ₹15 crore from the pilot plant)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our target is to have more than USD100 million of business with Baker Hughes in the very near future (INR1,000 crores); total Baker opportunity around INR750 crores to INR800 crores",
+     "market": "New products: USD2 billion to USD2.5 billion market; pour point depressants: INR400 crores market"
+    },
+    "numbers_note": "₹720 million + ₹150 million = ₹87 crore. Against Q2 sales of ₹347 crore, that is about 25% of the quarter. Strata ran at 61% utilisation. The company states ₹1,000 crore as equal to USD100 million.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Baker Hughes is already about 25% of quarterly sales (₹87 crore of ₹347 crore). The stated ₹750–800 crore opportunity would be about 58–62% of current trailing sales of ₹1,298 crore. Management also says all of this is covered by the original Strata capex, at 3–3.5x asset turns.",
+    "earnings_effect": "Management says the oil and gas segment, which is mostly CEM contracts, runs in line with company margins. It puts CEM margins at 27–30% EBITDA.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Revenue from the Baker Hughes contract at the Strata site stood at ₹720 million and an additional ₹150 million from the commercial sale of new products from the pilot plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the total Baker opportunity does become good around INR750 crores to INR800 crores as we speak today."
+     },
+     {
+      "doc": "F032",
+      "quote": "we wish to inform you that Aether Industries Limited has today entered into a Facility Development and Supply Agreement with Baker Petrolite LLC, a Baker Hughes Company."
+     }
+    ],
+    "watch": "The business depends heavily on a single customer, and the new products are mature, volume-driven products tied to oilfield drilling activity."
+   },
+   {
+    "name": "Magnum multi-block site (Site 5, Panoli)",
+    "kind": "capacity",
+    "what": "This is a 16-production-block mega site at Panoli, with total planned investment of ₹2,200–2,300 crore phased through FY30. The first two blocks began commercial operations on 26 June 2026, making a new pharma LSM intermediate. The next two blocks, for semiconductors and an agrochemical CEM contract, are due in Q4 FY27. Management says it has line of sight on 14 of the 16 blocks.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial operations began 26 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "once fully operational, we expect asset turn of 1.5 to 1.75; 12 blocks earmarked for CEM contracts expected to commercialise over the next 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "Total capex is stated as ₹2,200–2,300 crore. Earlier blocks were stated at about ₹160 crore each including utilities. FY27 company capex is guided at ₹300–370 crore, and about ₹400 crore of CWIP is expected to be capitalised this year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹2,200–2,300 crore of capex at the stated 1.5–1.75x asset turn implies about ₹3,300–4,000 crore of revenue at full build-out by around FY30. Even the first phases would be a large share of ₹1,298 crore of current sales.",
+    "earnings_effect": "This is an investment phase. Management expects PAT margins to stay around 19–20% because of rising depreciation and debt-funded capex. Term loans rose to ₹208.5 crore by September 2026, and inventory days rose to 172 partly from raw material bought for Magnum.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "the commercial operations at the Manufacturing Site 5 (Plot No. 14+15, GIDC Panoli) in the two blocks of the first phase have commenced, with effect from June 26, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "Phase 1 has become online and once fully operational, we expect asset turn of 1.5 to 1.75. The total investment is in the order of INR2,200 crores to INR2,300 crores."
+     }
+    ],
+    "watch": "Most blocks rest on contracts still being negotiated, which management itself calls a best-case scenario. Ramp-up is slow, utilisation was guided at only 35–40% in the first year, and the build is debt-funded."
+   },
+   {
+    "name": "Agrochemical new chemical entity exclusive manufacturing contract",
+    "kind": "order",
+    "what": "Aether signed an exclusive manufacturing contract with a leading global agrochemical innovator. The product is an advanced intermediate for a recently launched, patented active ingredient. Customer qualification took 12–16 months. Production will run in the fourth Magnum block from Q4 FY27. It is Aether's first conversion of an agrochemical research programme into an exclusive commercial supply contract.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Signed in Q2 FY27 and disclosed on the 30 October 2026 call. Supply is to start January–February 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "start at 200 to 250 tons per year in Q4 FY 2027 with a projected path of around 600 tons per year over time",
+     "market": null
+    },
+    "numbers_note": "Pricing is confidential. Later in the same call management said it would target 50 tons to start, contradicting the 200–250 tons stated earlier.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Volumes are stated (up to about 600 tpa) but no price or value is given, so the contract cannot be sized against ₹1,298 crore of sales.",
+    "earnings_effect": "Not stated for this contract. CEM is described as earning 27–30% EBITDA margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This quarter, we have also signed a new CEM contract, contract exclusive manufacturing contract with a leading global agrochemical innovator."
+     },
+     {
+      "doc": "T1",
+      "quote": "Pricing is confidential, needless to say, but we plan to start at 200 to 250 tons per year in Q4 FY 2027 with a projected path of around 600 tons per year over time."
+     }
+    ],
+    "watch": "Value depends on the end product becoming the blockbuster management expects, and the starting volume figures given on the same call conflict."
+   },
+   {
+    "name": "Milliken dedicated plant (Site 3++ / Ascend)",
+    "kind": "capacity",
+    "what": "This plant is dedicated to a multiyear supply agreement with Milliken for a single strategic pipeline molecule. It began commercial operation on 22 February 2026 and started booking revenue in Q1 FY27. It shares the Ascend site with a European exclusive manufacturing contract, and the site ran at 70% utilisation in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercial operation from 22 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 260,
+     "target": "Site 3++ expected at approximately 45% to 50% capacity utilization in FY27",
+     "market": null
+    },
+    "numbers_note": "Capex of about ₹260 crore was stated on the February 2026 call. Milliken revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value is stated for Milliken. It is only noted as a driver of material science, which is 17.93% of sales.",
+    "earnings_effect": "Not stated specifically. Inventory build for the Milliken project, with raw materials imported from the US and the Far East, has lengthened working capital.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "the commercial operation at the Manufacturing Site 3++ (Plot No. 8202/2/A-B) has been commenced, with effect from February 22, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "Site 3++, commissioned at the end of February, is ramping quite well and contributing at healthy utilization."
+     }
+    ],
+    "watch": "Revenue rests on one molecule for one customer and is not disclosed, so its scale cannot be checked."
+   },
+   {
+    "name": "European material science multinational: exclusive manufacturing contract and planned expansion",
+    "kind": "customer_class",
+    "what": "Aether began a small exclusive manufacturing contract at Site 3/Ascend for one of the largest European chemical companies, in material science. It plans to expand to 5–6 products in a 1,000 ton-per-year plant at Magnum. A further collaboration under discussion could take two more blocks plus two in reserve, up to 5 of the 16 Magnum blocks in a best case.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Contract disclosed on the February 2026 call and commercialised at Ascend in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "you're looking at 5 entire plant blocks out of 16 at Site Magnum being occupied by this particular partner (realistic best case)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value is stated. Only block counts are given (1,000 tpa now, up to 5 blocks in a best case).",
+    "earnings_effect": "Not stated specifically. CEM margins are described as 27–30% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this is a material science contract with the European multinational that is at Site 3 right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "And in a realistic best case scenario, you're looking at 5 entire plant blocks out of 16 at Site Magnum being occupied by this particular partner."
+     }
+    ],
+    "watch": "The larger collaboration is not yet signed, and management itself calls the five-block outcome a best case."
+   },
+   {
+    "name": "BASF joint venture for hindered amine light stabilizers",
+    "kind": "partnership",
+    "what": "Aether signed a joint venture agreement with BASF Nederland B.V. on 4 December 2026. The two will form an Indian joint venture company with a new plant at the Magnum site to make light stabilizers, starting with hindered amine light stabilizers. This is a product family the company has not made before.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Agreement signed 4 December 2026. JV formation is targeted for Q1 2027 and commercial operations for 2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commercial operations expected to start in 2028",
+     "market": null
+    },
+    "numbers_note": "The excerpt gives no ownership split, capex or revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, capacity or ownership share is stated in the documents.",
+    "earnings_effect": "Not stated. Accounting will depend on the undisclosed ownership structure.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "to manufacture light stabilizers with an initial focus on hindered amine light stabilizers."
+     },
+     {
+      "doc": "F035",
+      "quote": "The formation of the joint venture company is targeted for Q1 2027; with construction of plant to commence in 2027 and commercial operations expected to start in 2028, in each case subject to receipt of required approvals."
+     }
+    ],
+    "watch": "The JV is subject to approvals, has no stated economics, and no revenue is expected before 2028."
+   },
+   {
+    "name": "Dow silicones manufacturing technology research program",
+    "kind": "technology",
+    "what": "Aether has an exclusive multiyear research program with Dow India to develop new manufacturing technology for foundational silicones, which India currently imports. Work started after the 31 July 2026 announcement, and the immediate goal is a pilot unit. The agreement sets a framework for possible commercial-scale manufacturing later.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 31 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the almost $1 billion silicones market in India, which is projected to grow at a CAGR of 7% to 10%"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says it cannot put a revenue date on the program. Commercial manufacturing is years away, so within three years it is limited to research service income inside CRAMS.",
+    "earnings_effect": "Investment phase. The research investment is described as significant but not quantified. CRAMS earns 60–65% EBITDA margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I'll start with our multiyear research program with Dow to develop advanced Silicones manufacturing technology in India."
+     },
+     {
+      "doc": "T2",
+      "quote": "And it's a significant program in itself with the potential of tapping into the almost $1 billion silicones market in India, which is projected to grow at a CAGR of 7% to 10%, I believe."
+     }
+    ],
+    "watch": "This is a first-of-its-kind process at extreme temperature and pressure, and pilot success and any commercial agreement with Dow are both unproven."
+   },
+   {
+    "name": "Converge polyol (with Saudi Aramco)",
+    "kind": "product",
+    "what": "Converge is a polyol developed jointly with Saudi Aramco, sold into the coatings, adhesives, sealants and elastomers industry. After a slow start it is gaining customer sampling and off-take. Current capacity is 500 tonnes, with a 2,000-tonne plant planned once that is reached.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched before the period; sales rising through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on track to achieve sales of ₹650–750 million in the current financial year (₹65–75 crore)",
+     "market": "addressable market on case industry is 850 KTA"
+    },
+    "numbers_note": "₹650–750 million = ₹65–75 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated FY27 target of ₹65–75 crore is about 5–6% of trailing sales of ₹1,298 crore. Capacity is capped at 500 tonnes until a 2 KTA plant is triggered, and the overall company is growing faster.",
+    "earnings_effect": "Earlier described as an innovative, high-margin product; no figure given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Converge Polyol, developed jointly with Saudi Aramco, saw good off-take during the quarter"
+     }
+    ],
+    "watch": "Adoption has lagged before, and management says it is slightly behind its target for filling the 500-tonne capacity."
+   },
+   {
+    "name": "New first-in-India LSM products from Magnum (pharma intermediate)",
+    "kind": "product",
+    "what": "The first Magnum blocks make new large-scale products the company sells on its own account, priced at US$30–40/kg. The first is a pharmaceutical intermediate for cholesterol-lowering drugs, which management says is made in India for the first time and replaces imports. Production is ramping in Q3–Q4 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial sales began in Q1 FY27; revenue contribution from Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Priced at US$30–40/kg as stated; volumes not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes or revenue are stated for these products.",
+    "earnings_effect": "LSM earns 21–23% EBITDA margins, lower than the company average. LSM prices are currently up 27.45% year on year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This is the first set of three new LSM products across pharmaceutical, agrochemicals, and material science sector, priced roughly at $30 to $40 per kilo range."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have launched a new molecule intermediate in Magnum site with 2 production blocks."
+     }
+    ],
+    "watch": "These products compete with Chinese and Japanese producers, and the ramp-up is deliberately slow."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-17",
+    "what": "Facility Development and Supply Agreement with Baker Petrolite LLC",
+    "customer": "Baker Petrolite LLC, a Baker Hughes company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "we wish to inform you that Aether Industries Limited has today entered into a Facility Development and Supply Agreement with Baker Petrolite LLC, a Baker Hughes Company."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Second set of oilfield industrial chemicals commercialised and shipped for Baker Hughes; management sizes the new products at another ₹400 crore opportunity",
+    "customer": "Baker Hughes",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have commercialized an entire new set of oilfield industrial chemicals for Baker Hughes, which have been shipped in quarter 2 of financial year 2027, which is the current quarter under review."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Exclusive manufacturing contract for an advanced intermediate of a patented agrochemical active; 200–250 tpa rising to about 600 tpa",
+    "customer": "A leading global agrochemical innovator (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "This quarter, we have also signed a new CEM contract, contract exclusive manufacturing contract with a leading global agrochemical innovator."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "Exclusive manufacturing contract in material science with a large European chemical company, housed at Site 3/Ascend",
+    "customer": "One of the largest European chemical companies (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "but we have also entered into a CEM contract with a European, one of the largest chemical companies in Europe targeting the material science sector."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-04",
+    "kind": "joint_venture",
+    "with": "BASF Nederland B.V. (subsidiary of BASF SE)",
+    "what": "An Indian joint venture company with a new plant at the Magnum site making light stabilizers.",
+    "opens": "Hindered amine light stabilizers, a product family the company does not make today.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "to manufacture light stabilizers with an initial focus on hindered amine light stabilizers."
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "partnership",
+    "with": "Baker Petrolite LLC, a Baker Hughes company",
+    "what": "A Facility Development and Supply Agreement.",
+    "opens": "A deeper and broader supply relationship in oilfield chemicals; terms not given in the excerpt.",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "we wish to inform you that Aether Industries Limited has today entered into a Facility Development and Supply Agreement with Baker Petrolite LLC, a Baker Hughes Company."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "technology_tie_up",
+    "with": "Dow Chemical International Pvt. Ltd. (Dow India)",
+    "what": "An exclusive multiyear research program on silicones manufacturing technology, with a framework for possible commercialisation.",
+    "opens": "A silicones platform and India's roughly $1 billion import-dependent silicones market.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "I'll start with our multiyear research program with Dow to develop advanced Silicones manufacturing technology in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Price increases in LSM products after the Middle East conflict, sustained into FY27",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "with LSM product prices increasing 27.45% year-on-year and 3.39% quarter-on-quarter."
+   },
+   {
+    "condition": "European chemical plant closures pushing innovators to outsource manufacturing to India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "As a result, in the current environment, a number of plants are being shutting down in the Europe, increasingly so."
+   },
+   {
+    "condition": "Energy security driving oil and gas investment, which supports oilfield chemical demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect oil and gas to attract significant investments over the coming years, and Aether is well placed to benefit."
+   },
+   {
+    "condition": "Logistics costs up nearly threefold amid geopolitical volatility",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "expansion was achieved despite a challenging macroeconomic environment and a nearly threefold increase in logistics costs"
+   },
+   {
+    "condition": "Aggressive Chinese pricing that halted the company's lithium-battery electrolyte additive project",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "After this time last year, the pricing in China became extremely aggressive and tanked to almost half of what it was."
+   }
+  ],
+  "summary": "The biggest change already visible in the numbers is the Baker Hughes oilfield-chemicals partnership. It brought in ₹87 crore in Q2 FY27, about a quarter of quarterly sales, and made oil and gas the largest end-market at 33%. Management sizes the total Baker opportunity at ₹750–800 crore and signed a new facility agreement in November 2026. Genuinely new businesses are semiconductor materials and the BASF light-stabilizer joint venture. Semiconductor materials have first commercial shipments since October 2026 and a stated ₹300–400 crore target by about FY29, roughly a quarter of today's ₹1,298 crore sales, but the volume-and-price figures management gave imply only about ₹115–170 crore. The BASF JV, signed in December 2026, has no stated economics and no revenue before 2028. The ₹2,200–2,300 crore Magnum site is the capacity behind most of this: at the stated 1.5–1.75x asset turns it could eventually exceed today's entire sales, and new exclusive contracts with an agrochemical innovator and a European material-science major are lined up for it. The Dow silicones research program is a long-dated option with no near-term revenue. For earnings, the shift toward exclusive manufacturing (27–30% EBITDA) and contract research (60–65%) has lifted EBITDA margins to about 31–32%. However, management expects heavy Magnum depreciation, rising debt and inventory build to hold PAT margins near 19–20%. Still unproven are whether Magnum blocks fill as hoped (management calls its view a best case), the delayed semiconductor block, and heavy reliance on Baker Hughes.",
+  "nothing_new_because": null
+ }
+}

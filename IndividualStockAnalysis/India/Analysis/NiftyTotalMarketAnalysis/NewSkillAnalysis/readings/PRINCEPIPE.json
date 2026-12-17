@@ -1,0 +1,517 @@
+{
+ "symbol": "PRINCEPIPE",
+ "stamp": "c0d847af56ada4dc82a5d9d4d225db82",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:25",
+ "usage": {
+  "input": 119048,
+  "output": 8863,
+  "seconds": 71
+ },
+ "cost_usd": 0.6534519999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2853.0,
+   "sales_prev_ttm_cr": 2473.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 821.0,
+   "sales_growth_latest_quarter": 0.3798319327731092,
+   "opm_pct": 12.0,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1028
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850823",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736153",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641255",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538122",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443997",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841536",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723943",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106456803",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Prince Pipes And Fittings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528257",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Prince Pipes and Fittings Ltd. declares Q3 & 9M FY26 results\".",
+    "doc_id": "106528446",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release for UFR for the Quarter and nine months ended 31.12.25\".",
+    "doc_id": "106528604",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Resignation — Resignation of Shailesh Bhaskar as Company Secretary & Compliance Officer of the company w.e.f. February 24, 2026.",
+    "doc_id": "106543276",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106577241",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Prince Pipes Completes Acquisition of Manufacturing facility at Bhuj, Gujarat\".",
+    "doc_id": "106582215",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Prince Pipes And Fittings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629619",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Mrs Jyoti Sancheti as Company Secretary & Compliance Officer of the company w.e.f. May 19, 2026.",
+    "doc_id": "106629859",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Recommendation of Final Dividend'.",
+    "doc_id": "106629868",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Prince Pipes and Fittings Ltd. reports stellar Q4 & FY26 performance\".",
+    "doc_id": "106629910",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Prince Pipes And Fittings Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723773",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Prince Pipes and Fittings Limited reports Q1 FY27 performance\".",
+    "doc_id": "106723858",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106751241",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106751308",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106754584",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Communication in respect of TDS on Final Dividend for FY 2025-26'.",
+    "doc_id": "106769902",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Appointment — Appointment of Mr Jayant Shamji Chheda as Chairman & Managing Director of the company w.e.f. August 21, 2026.",
+    "doc_id": "106784369",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Appointment — Appointment of Mr Parag Jayant Chheda as Executive Director of the company w.e.f. August 21, 2026.",
+    "doc_id": "106784391",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Appointment — Appointment of Mr Vipul Jayant Chheda as Executive Director of the company w.e.f. August 21, 2026.",
+    "doc_id": "106784392",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106802817",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106802829",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Prince Pipes and Fittings Ltd. reports strong Q2 & H1 FY27 performance\".",
+    "doc_id": "106841527",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Prince Pipes And Fittings Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841544",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106841559",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Appointment — Appointment of Mr Bipul Sharma as Other of the company w.e.f. November 19, 2026.",
+    "doc_id": "106866249",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Prince Pipes and Fittings makes plastic pipes, fittings and water tanks in PVC, CPVC, PPR, HDPE and now polypropylene. It sells them under the Prince and Trubore brands for plumbing, drainage/sewerage and agriculture through more than 1,500 channel partners, and it has a small bathware business under the Aquel brand. Management says plumbing and drainage are about two-thirds of the portfolio and agriculture is about 30% to 35% on an annual basis. The value-added polymers CPVC and PPR together are now 'around 30% plus' of revenue, and project (builder) sales are about 25% to 30%, with the rest going through retail distribution. Sales for the four quarters to September 2026 were ₹2,853 crore, and the latest quarter's operating margin was 12%.",
+  "new": [
+   {
+    "name": "SmartFit Plus own-brand CPVC with in-house compounding",
+    "kind": "technology",
+    "what": "In the December 2025 quarter the company left its CPVC compound tie-up with Lubrizol (FlowGuard Plus). It moved to its own in-house CPVC compounding, launched its own CPVC brand, SmartFit Plus, and now sources CPVC resin from several domestic and import suppliers. Management says this cut costs by about 6% to 7%, and that most of the saving was passed to the channel to win CPVC market share. CPVC is described as the company's fastest-growing polymer, and CPVC plus PPR is now over 30% of revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Brand launched in the December 2025 quarter (Q3 FY26); the in-house compounding move was signalled in November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Value-added share 'this has to move towards 27% to 28% next year' (stated May 2026); by November 2026 CPVC and PPR together were already 'around 30% plus'.",
+     "market": null
+    },
+    "numbers_note": "The 30% share is for CPVC and PPR combined, as stated in T1. No separate CPVC revenue or volume figure is disclosed; management only says CPVC growth was 'high double digit' in Q3 FY26 and 'higher than the industry' in Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "CPVC and PPR together are already 'around 30% plus' of revenue (T1), up from about 23% to 24% in FY26 (T3). Management targets rising value-added contribution.",
+    "earnings_effect": "Costs fell by about 6% to 7%. Most of the saving was passed to the channel, but management says some was retained and helps margins. Value-added products are cited as a key driver of gross margin within the 11% to 13% EBITDA guidance.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Yes. We have -- in CPVC, we have moved on to our own in-house compounding. And we have launched our brand SmartFit Plus in the December quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "I think it would be kind of a 6% to 7% cost benefit, which we have passed on."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of contribution, now CPVC and PPR put together is around 30% plus, which traditionally used to be closer to 25%."
+     }
+    ],
+    "watch": "CPVC raw material costs rose by 7% to 8% or more after the September 2026 quarter, and the price cuts that won share could limit how much of the cost saving ever reaches profit."
+   },
+   {
+    "name": "DECILO low-noise polypropylene drainage pipe system",
+    "kind": "product",
+    "what": "DECILO is a mineral-filled polypropylene, low-noise drainage pipe and fittings system, made fully in-house. It was launched in the March 2026 quarter and is produced at Haridwar. It has been installed in residential, hospital and hotel projects in several states, and the company plans to add DECILO manufacturing at Silvassa by the end of the March 2027 quarter. Management describes it as its entry into PP as a third value-added polymer, with higher realisation than the company average.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in Q4 FY26 (January to March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand manufacturing footprint of polypropylene DECILO systems in the Silvassa facilities by the end of March quarter.",
+     "market": null
+    },
+    "numbers_note": "No revenue, volume or capex figure is given for DECILO.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no DECILO revenue, capacity or target to size it against the ₹2,853 crore of sales. It is only described as part of the value-added mix.",
+    "earnings_effect": "Management says DECILO has higher realisation than the company average and will help gross margins improve over the long term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "DECILO is currently manufactured in the Haridwar facility. And now we plan to expand our manufacturing footprint of polypropylene DECILO systems in the Silvassa facilities by the end of March quarter"
+     },
+     {
+      "doc": "T1",
+      "quote": "I'm glad to state that DECILO pipes and fittings have been installed in residential and hospitality projects across multiple states in the past quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "So from this year onwards, revenue contribution from DECILO also would start, which will help improve product mix and as a result, help gross margins also improve in the long-term."
+     }
+    ],
+    "watch": "No sales figure has been disclosed, so it is unproven whether builders adopt the product at a scale that moves company numbers."
+   },
+   {
+    "name": "Aquel bathware business with its own Bhuj plant",
+    "kind": "business_line",
+    "what": "In 2024 the company bought the Aquel bathware brand and identified assets for ₹55 crore, entering faucets, sanitaryware, showers and cisterns. In April 2026 it completed the second phase, taking over the land, buildings and machinery of a manufacturing unit at Bhuj, Gujarat. Sales came first from North and West India; teams and channels have now been set up in South and East. Revenue was ₹19 crore in Q2 FY27, with an EBITDA loss of ₹4 crore.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Brand acquired in 2024; Bhuj plant acquisition completed in April 2026.",
+    "numbers": {
+     "revenue_cr": 19,
+     "revenue_period": "Q2 FY27 (July to September 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 55,
+     "target": "So we need to do INR24 crores, INR25 crores per quarter... definitely by fourth quarter, it will break even.",
+     "market": null
+    },
+    "numbers_note": "The ₹55 crore is the 2024 deal value for the brand and identified assets. The CFO said the Bhuj second tranche accounted for about ₹40 crore to ₹42 crore of Q1 FY27 capex. Earlier quarterly revenue: ₹12 crore (Q2 FY26), ₹13 crore (Q3 FY26), ₹16 crore (Q4 FY26), ₹13 crore (Q1 FY27).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹19 crore a quarter is about ₹76 crore a year, roughly 2.7% of ₹2,853 crore of sales. The stated break-even run-rate of ₹24 crore to ₹25 crore a quarter (about ₹100 crore a year) would be about 3.5%.",
+    "earnings_effect": "Loss-making in an investment phase: EBITDA was minus ₹5 crore in Q1 FY27 and minus ₹4 crore in Q2 FY27. Management says the 11% to 13% EBITDA guidance already factors in these expenses, and that bathware has a superior margin profile over the long term.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So Bathware revenue is INR19 crores and EBITDA is minus INR4 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think in the third quarter, we will be very close to breakeven. But definitely, in fourth quarter, we will be breaking even."
+     },
+     {
+      "doc": "F007",
+      "quote": "We wish to inform you that the Company has completed the second phase of the said Asset Purchase Agreement, relating to the acquisition of land parcel, buildings, machinery and manufacturing equipment, office furniture and fixtures located at Bhuj, Gujarat."
+     }
+    ],
+    "watch": "The break-even date has slipped repeatedly: from four quarters out (Q2 FY27, said in November 2025), to September or December 2026, and now to Q4 FY27. Q2 FY27 revenue of ₹19 crore missed the ₹25 crore that had been hoped for."
+   },
+   {
+    "name": "Begusarai (Bihar) plant for East India",
+    "kind": "capacity",
+    "what": "The company built a new pipe plant at Begusarai, Bihar, to serve East India from close by. Phase 2 was commissioned in September 2025 after about ₹240 crore of investment. Management says Bihar utilisation reached about 60% and ramped up better than planned. The freight savings from making goods nearer the market have so far been passed to the channel to drive volume.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Plant commissioned in 2025; Phase 2 completed in the first week of September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 240,
+     "target": null,
+     "market": "East is a very large market in which we are one of the leaders."
+    },
+    "numbers_note": "The ₹240 crore is the CFO's 'INR240-odd crores' invested. The Q2 FY27 presentation lists Begusarai at 71,337 MTPA out of 4,35,222 MTPA total installed capacity. No sales figure for the plant is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Begusarai is about 16% of installed capacity (71,337 of 4,35,222 MTPA), but no plant-level sales are disclosed. Part of its output replaces supply from other plants rather than adding new sales.",
+    "earnings_effect": "Adds depreciation; the CFO guided company depreciation of ₹30 crore to ₹32 crore a quarter after commissioning. Operating-leverage and freight benefits have so far been passed to the channel, so the plant is not yet a margin driver.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "A significant milestone this quarter was the successful commissioning of Phase 2 operations at our Bihar manufacturing unit."
+     },
+     {
+      "doc": "T5",
+      "quote": "Around INR240-odd crores has been invested over there."
+     },
+     {
+      "doc": "T1",
+      "quote": "And our latest plant in east, which is in Bihar, Begusarai, we have seen very strong capacity utilization."
+     }
+    ],
+    "watch": "Company-wide utilisation was only about 52% to 53%, so the plant's return depends on keeping volume growth in double digits."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-07",
+    "kind": "acquisition",
+    "with": "Klaus Waren Fixtures Private Limited and Mr. Narshi Mulji Shah",
+    "what": "Completion of the second phase of the Aquel asset purchase agreement: the land, buildings, machinery and equipment of the bathware plant at Bhuj, Gujarat.",
+    "opens": "A dedicated in-house manufacturing base for the Aquel bathware business.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Further strengthens Prince Pipes’ strategic diversification in the Bathware se"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A government minimum import price on PVC resin has put a floor under PVC prices. This removed the fear of falling prices that had kept distributors from holding stock, and so supported restocking.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The government's implementation of minimum import price on PVC resin has also further supported the domestic market environment."
+   },
+   {
+    "condition": "The trade authority (DGTR) has recommended a countervailing duty on Chinese PVC, which would support prices after the six-month minimum import price expires.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So as you're aware, there is a provisional duty recommendation of CVD, which is a countervailing duty on Chinese PVC which is being dumped into India."
+   },
+   {
+    "condition": "Smaller pipe makers are losing share amid raw-material volatility, and the industry is consolidating towards large branded players.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So over the past many quarters now, smaller players have been losing market share, and we are seeing consolidation."
+   },
+   {
+    "condition": "CPVC raw material costs have risen by 7% to 8% or more, which the company says it will pass through to the channel.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes, cost increase has happened in CPVC raw materials, which now we will be passing through to the channel."
+   },
+   {
+    "condition": "A temporary suspension of PVC import duty until June 2026 caused a sharp price fall and channel destocking. This contributed to the 7% volume decline in Q1 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "prices saw a sharp correction from early April following the temporary suspension of import duty on PVC resin till June '26, which introduced fresh uncertainty into the market and resulted in destocking across channel partners across the industry."
+   }
+  ],
+  "summary": "The newest things at Prince Pipes are extensions of its pipe business rather than a new industry. The largest is its own-brand CPVC, SmartFit Plus, made from in-house compound since it left the Lubrizol tie-up in late 2025. CPVC together with PPR is now 'around 30% plus' of revenue, up from about 23% to 24% in FY26, though most of the 6% to 7% cost saving was given to the channel to win share. DECILO, a low-noise polypropylene drainage system launched in early 2026, is installed in projects and is being added at Silvassa by March 2027; management says it carries higher realisation and gross margin, but no sales figure is disclosed. The Aquel bathware business, now with its own Bhuj plant, sold ₹19 crore in Q2 FY27 at an EBITDA loss of ₹4 crore. At its break-even run-rate of ₹24 crore to ₹25 crore a quarter it would be only about 3% to 4% of sales, and its break-even date has slipped several times. Industry conditions helped most recently: a minimum import price on PVC and a proposed countervailing duty on Chinese PVC drove restocking and 22% volume growth in Q2 FY27, while management holds its EBITDA guidance at 11% to 13%. The company has also set up a new R&D function to launch more first-mover pipe products, but no specific products are named yet.",
+  "nothing_new_because": null
+ }
+}

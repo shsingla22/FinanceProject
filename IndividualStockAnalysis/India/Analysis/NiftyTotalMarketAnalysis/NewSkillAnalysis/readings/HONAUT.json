@@ -1,0 +1,340 @@
+{
+ "symbol": "HONAUT",
+ "stamp": "bd4af3cf96eb4cb2e4ac2541e38dce4e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:01",
+ "usage": {
+  "input": 88813,
+  "output": 5424,
+  "seconds": 44
+ },
+ "cost_usd": 0.46373200000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4778.0,
+   "sales_prev_ttm_cr": 4537.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1224.0,
+   "sales_growth_latest_quarter": 0.06527415143603132,
+   "opm_pct": 13.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 289
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106483030",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Honeywell Automation India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516389",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106516403",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594820",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Cessation — Cessation of Mr. Pulkit Goyal, Chief Financial Officer as Chief Financial Officer of the company w.e.f. May 21, 2026.",
+    "doc_id": "106594823",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594855",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Honeywell Automation India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631733",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106631788",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Change in Honeywell Branding'.",
+    "doc_id": "106682405",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'BRSR Report for FY 2025-26'.",
+    "doc_id": "106689223",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Letter to shareholders whose email address is not registered with the Company/RTA/DP'.",
+    "doc_id": "106689599",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Honeywell Automation India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715172",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Presentation made by the Managing Director at the 42nd Annual General Meeting of Honeywell Automation India Limited held on Wednesday July 29, 2026",
+    "doc_id": "106716039",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Revision in the Notice of 42 AGM'.",
+    "doc_id": "106716515",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Newspaper Publication for Loss of Share Certificate'.",
+    "doc_id": "106750182",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Honeywell Automation India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830262",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106830270",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106876639",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Honeywell Automation India sells automation and control products, systems and services in India, and has one reported segment, 'Automation and Control Systems'. Its businesses are process automation for refineries, oil and gas, chemicals, metals and pharma (Honeywell Process Solutions); building systems integration and airport lighting and docking systems (Honeywell Building Solutions); building automation products (Building Management Systems); and sensors and switches (Honeywell Sensing Solutions). It also exports engineering services and contract manufacturing to Honeywell affiliates. In FY2025-26 revenue was ₹4,681.9 crore, up 11.8%. Domestic sales were ₹3,130.6 crore, about 67% of revenue, and up 15.4%. Exports were ₹1,551.3 crore, about 33% of revenue, and up 5.1%. The parent, Honeywell International, owns 75% and is also a major buyer from and supplier to the company.",
+  "new": [
+   {
+    "name": "Sensors for defence and military programmes",
+    "kind": "customer_class",
+    "what": "The sensing business has widened its defence and military product range to compete for new government military programmes. This extends an existing sensor and switch business that already serves defence and aerospace among its end markets. The documents give no revenue, orders or target for it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26, as described in the annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for defence sensors, so its size cannot be set against the company's trailing sales of ₹4,778 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HSS also enhanced its defense & military product portfolio to get into new military programs of government customers."
+     }
+    ],
+    "watch": "No military programme win or revenue has been disclosed, so it is unproven whether the wider portfolio turns into business."
+   },
+   {
+    "name": "Building and process automation for data centres, semiconductor, battery, solar and renewable-energy customers",
+    "kind": "business_line",
+    "what": "The building solutions business is targeting new emerging-industry customers: data centres, semiconductor plants, lithium-ion battery factories and solar panel production. The process business is widening its reach into the renewable energy market. These are new end-markets served with the company's existing automation and integration offerings. The documents name no orders or revenue from them.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The MD&A says data centre investments announced are 'worth more than $100 billion' (an India-wide figure, not the company's market)"
+    },
+    "numbers_note": "The $100 billion is an India-wide investment figure quoted in the MD&A, not a market sized for the company; it is not converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or orders are given for these end-markets. The only sizing signals are the overall external order book, up 14.1% to ₹3,514.4 crore, and 15.4% domestic growth, neither of which is broken down by end-market.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "rising private investments in emerging industries—including data centers, semiconductor facilities, Li-ion battery manufacturing, and solar panel production—present significant opportunities for HBS to demonstrate its expertise."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company is also enhancing its reach and coverage to serve the renewable energy market with new and innovative solutions."
+     }
+    ],
+    "watch": "These are stated opportunities; no named customer, order or revenue in these segments is disclosed."
+   },
+   {
+    "name": "Connected offerings and Connected Buildings (recurring software and service revenue)",
+    "kind": "product",
+    "what": "Management wants to earn more from the company's installed base by selling connected, software-led offerings aimed at asset efficiency and energy efficiency. It describes this as a pivot toward annual recurring revenue. The building management business names a 'Connected Buildings' initiative alongside upcoming product launches.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no recurring-revenue figure, target or uptake data for connected offerings.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "As a System integrator of the parent, the company is poised to benefit from the automation focus in Industrial and Buildings segment and monetizing its install base in deploying connected offerings driving outcomes of asset efficiency, sustainability and energy efficiency."
+     },
+     {
+      "doc": "R1",
+      "quote": "We are fostering this expansion through exciting new initiatives, including Connected Buildings and upcoming product launches, alongside a strategic enhancement of our market reach."
+     }
+    ],
+    "watch": "No figures show how much recurring revenue exists today or how fast it is growing."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 3514.4,
+   "as_of": "2026-03-31",
+   "doc": "R1",
+   "quote": "The external order book is increased by 14.1% to `35,144 million from `30,808 million in previous year."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The government is pushing energy security and clean energy, including a Nuclear Energy Mission and continued renewables investment. These are end-markets for the company's process automation business.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Substantial fund allocation is expected to continue for clean energy expansion, including the Nuclear Energy Mission, which aims to achieve 100 GW by 2047 with an outlay of"
+   },
+   {
+    "condition": "Manufacturing demand is softening: the manufacturing PMI fell to its lowest level since June 2022, citing the Middle East conflict, higher costs and supply shocks.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, manufacturing PMI has dropped to 53.9 in March 2026 which is the lowest since June 2022, driven by uncertainty from Middle East conflict, higher cost, supply chain shocks, and moderating demand."
+   },
+   {
+    "condition": "Pricing pressure is rising in both domestic and export markets from local startups and global competitors.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Company faces a highly competitive environment in India, with escalating pricing pressures on goods and services in both domestic and export markets."
+   },
+   {
+    "condition": "Mumbai Customs has ordered the company to pay basic customs duty with interest and penalty. The company says there is no material impact and that it will appeal.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F018",
+    "quote": "Order received from the Authority for payment of Basic Custom Duty along with applicable interest and penalty levied thereon."
+   },
+   {
+    "condition": "The parent has separated its aerospace and advanced materials businesses and is now a pure-play automation group. Management expects the company to gain from that focus as the parent's system integrator.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "While the portfolio separation of Aerospace and Advanced materials did not have any significant impact on the companies’ operations, the company will benefit with the focused attention and synergies of the pure play automation behemoth."
+   }
+  ],
+  "summary": "Very little at Honeywell Automation India is genuinely new; it is a mature automation integrator and a captive exporter to its parent. The documents point to three adjacent moves. First, sensors aimed at new military programmes. Second, new end-markets for building and process automation: data centres, semiconductor, battery, solar and renewable energy. Third, a push to turn the installed base into recurring revenue through connected offerings and Connected Buildings. None of these comes with a revenue, order or target figure, so none can be sized against trailing sales of about ₹4,778 crore. Growth is moderate: FY2025-26 revenue rose 11.8%, trailing sales are up about 5% year on year, and the latest quarter grew 6.5%. The external order book stood at ₹3,514.4 crore at March 2026, about nine months of sales. Margins are under pressure: net margin fell to 11.2% from 12.5%. Management cites competition, pricing pressure and input costs, and the latest quarter's operating margin is 13%. The new initiatives are unproven, and export volumes depend on Honeywell's global sourcing decisions.",
+  "nothing_new_because": null
+ }
+}

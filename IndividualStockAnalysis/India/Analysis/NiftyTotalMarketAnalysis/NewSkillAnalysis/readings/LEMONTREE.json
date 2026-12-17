@@ -1,0 +1,1619 @@
+{
+ "symbol": "LEMONTREE",
+ "stamp": "98283c30bb5cd4a3f85cf3199a893739",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:50",
+ "usage": {
+  "input": 224728,
+  "output": 19461,
+  "seconds": 152
+ },
+ "cost_usd": 1.288132,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1528.0,
+   "sales_prev_ttm_cr": 1356.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 361.0,
+   "sales_growth_latest_quarter": 0.1797385620915033,
+   "opm_pct": 44.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 638
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864179",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745524",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654067",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537118",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106504147",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848986",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732560",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Lemon Tree Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440575",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"The Company has signed a License Agreement viz. Keys Select by Lemon Tree Hotels, Mahoba, Uttar Pradesh.\".",
+    "doc_id": "106445895",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"Signing of License Agreement viz Keys Select by Lemon Tree Hotels, Bhopal\".",
+    "doc_id": "106452244",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Surat Airport and a Franchise Agreement viz. Keys Prima by Lemon Tree Hotels, Haridwar\".",
+    "doc_id": "106456204",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106457785",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel , Pacific Mall, Jaipur.\".",
+    "doc_id": "106460400",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — the cancellation of Analyst / Institutional Investor Meeting scheduled on December 05, 2025 under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106461383",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Lemon Tree Hotels Limited has informed the Exchange that the management of the Company shall have virtual meetings with some of the institutional investors participating in the Investor Conference organized by Ambit.",
+    "doc_id": "106461578",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"The Company has signed two License Agreements viz. Lemon Tree Resort, Bapatla, Andhra Pradesh and Lemon Tree Hotel, Bhilai, Chhattisgarh.\".",
+    "doc_id": "106465401",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"The Company has signed a Franchise Agreement viz. Keys Lite by Lemon Tree Hotels, Kartarpur, Punjab\".",
+    "doc_id": "106467433",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"opening of Lemon Tree Suites, Gurugram\".",
+    "doc_id": "106467434",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Press Release — a press release dated December 15, 2025, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Bandipur, Nepal.\".",
+    "doc_id": "106468642",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Execution of a Hotel Operating Agreement by Carnation Hotels Private Limited, a wholly owned subsidiary of Lemon Tree Hotels Limited\".",
+    "doc_id": "106481954",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Delay/default in the payment of fines/penalties/dues etc. to authority — Delay/default in the payment of fines/penalties/dues etc. to authority",
+    "doc_id": "106484520",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "News Verification — The Exchange has sought clarification from Lemon Tree Hotels Limited with respect to recent news item captioned Warburg Pincus may acquire stake in Lemon Tree Hotels, reports CNBC-TV18; shares up 5%. The response from the Company is awaited.",
+    "doc_id": "106490359",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "News Verification — The Exchange has sought clarification from Lemon Tree Hotels Limited with respect to recent news item captioned Warburg Pincus may acquire stake in Lemon Tree Hotels, reports CNBC-TV18; shares up 5%. The response from the Company is attached.",
+    "doc_id": "106491044",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106493640",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Press Release \".",
+    "doc_id": "106493641",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Memorandum of Understanding/Agreements — Agreements",
+    "doc_id": "106493644",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106493652",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'The Company has received the Certificate of Registration of Regional Director order for Change of State and accordingly, the Corporate Identification Number (CIN) of the Company has been changed from L74899DL1992PLC049022 to L74899HR1992PLC140546'.",
+    "doc_id": "106497702",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Corrigendum for the announcement of outcome of Conference Call with Analysts/Institutional Investors'.",
+    "doc_id": "106499541",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Company has signed a License Agreement viz. Keys Select by Lemon Tree Hotels, Khurpatal, Uttarakhand.\".",
+    "doc_id": "106501092",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Company has signed a License Agreement viz. Keys Select by Lemon Tree Hotels, Chitrakoot, Uttar Pradesh.\"",
+    "doc_id": "106502489",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Premier, Omkareshwar, Madhya Pradesh\".",
+    "doc_id": "106503959",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of Mr. Vivek Jhawar as Senior Vice President Business Development and Senior Management Personnel of the Company w.e.f. January 23, 2026.",
+    "doc_id": "106506795",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Fleur Hotels Limited (material subsidiary of the Company) has signed a License Deed for a Heritage Hotel at Varanasi for a term of 28 years\".",
+    "doc_id": "106513549",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Lemon Tree Hotels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524589",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Grant of Stock Appreciation Rights Units",
+    "doc_id": "106524613",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106541443",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Najibabad, Uttar Pradesh\".",
+    "doc_id": "106543758",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"The Company has signed a License Agreement viz. Keys Prima by Lemon Tree Hotels, Akola, Maharashtra.\".",
+    "doc_id": "106546895",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Rajendranagar, Hyderabad\".",
+    "doc_id": "106549131",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Barog, Himachal Pradesh\".",
+    "doc_id": "106550744",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a press release dated March 09, 2026, titled \"The Company has signed a License Agreement viz. Lemon TreeHotel, Gorakhpur, Uttar Pradesh\".",
+    "doc_id": "106553063",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Resort, Lonavala, Maharashtra\".",
+    "doc_id": "106561632",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Resignation — Resignation of Mrs. Freyan Jamshed Desai as Non- Executive Independent Director of the Company w.e.f. March 20, 2026.",
+    "doc_id": "106562660",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106568664",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Opening of Keys Select by Lemon Tree Hotels, Vadodara\".",
+    "doc_id": "106568666",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 - Cessation of Mr. Vilas Pawar due to superannuation.",
+    "doc_id": "106576305",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Rebranding of \"Keys Select by Lemon Tree Hotels, Whitefield, Bengaluru\", a property owned by Berggruen Hotels Private Limited to \"Keys Prima by Lemon Tree Hotels, Whitefield, Bengaluru\"\".",
+    "doc_id": "106576789",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"The Company has signed a License Agreement viz. Keys Prima by Lemon Tree Hotels, Srinagar.\".",
+    "doc_id": "106577741",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Simara, Nepal\".",
+    "doc_id": "106578798",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Approval of Competition Commission of India for the acquisition of certain equity shares of Fleur Hotels Limited by Coastal Cedar Investments BV and the internal restructuring of the Company group through amalgamation and demerger'.",
+    "doc_id": "106582661",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Termination of Hotel Operating Agreement and License Agreement- Lemon Tree Hotel, Agartala, Tripura'.",
+    "doc_id": "106584119",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"Lemon Tree Hotels Sustains Growth Momentum with 56 Signings and 20 Openings in FY 2025 26.\"",
+    "doc_id": "106588784",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106588796",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106591951",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Company has signed a License Agreement viz. Lemon Tree Hotel, Garudeshwar, Gujarat\".",
+    "doc_id": "106593053",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Press Release — a press release dated April 22, 2026, titled \"The Company has signed two License Agreements viz. Lemon Tree Premier, Raipur and Lemon Tree Hotel, Jalandhar.\".",
+    "doc_id": "106597359",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Termination of Hotel Operating Agreement and License -Lemon Tree Hotel, Tarudhan Valley, Manesar'.",
+    "doc_id": "106606477",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Opening of Lemon Tree Premier, Biratnagar in Nepal\".",
+    "doc_id": "106606495",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Ahilyanagar\".",
+    "doc_id": "106610324",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Termination of Master Service Agreement by Berggruen Hotels Private Limited (material subsidiary of the Company)'.",
+    "doc_id": "106611882",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Opening of Keys Select by Lemon Tree Hotels, Amritsar\".",
+    "doc_id": "106614624",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Opening of Lemon Tree Hotel, Bhubaneswar\".",
+    "doc_id": "106623569",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Opening of Keys Select by Lemon Tree Hotels, Chirang.\".",
+    "doc_id": "106625801",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Satya Nagar, Bhubaneswar\".",
+    "doc_id": "106625844",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"The Company has signed a Franchise Agreement viz. Keys Prima by Lemon Tree Hotels, Karnal\".",
+    "doc_id": "106628295",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Transfer of Equity Shares of Material Subsidiary Company Pursuant to Share Purchase Agreement (SPA) dated January 9, 2026.",
+    "doc_id": "106637129",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — the approval of Competition Commission of India",
+    "doc_id": "106637678",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Kumbakonam in Tamil Nadu\".",
+    "doc_id": "106640214",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Lemon Tree Hotels Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646196",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — the appointment of M/s R. Khattar & Associates, Chartered Accountants and re-appointment of M/s Felix Advisory Private Limited as Internal Auditors of the Company for the Financial Year 2026-27",
+    "doc_id": "106646223",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Termination of Franchisee Agreement'.",
+    "doc_id": "106651636",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106654165",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — a press release dated Jun 08, 2026, titled \"The Company has signed a Franchise Agreement viz. Keys Prima by Lemon Tree Hotels, Jaipur, Rajasthan\".",
+    "doc_id": "106657755",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Appointment — Appointment of Mr. Kartikeya Kumar Singh as Chief Digital and Transformation Officer & Senior Management Personnel ( SMP ) of the Company w.e.f. Jun 08, 2026.",
+    "doc_id": "106657888",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Opening of Lemon Tree Hotel, Sri Ganganagar\".",
+    "doc_id": "106665963",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"The Company has signed two License Agreements viz. Lemon Tree Resort, Tadgaon and Lemon Tree Resort, Igatpuri, both located in the State of Maharashtra\".",
+    "doc_id": "106667237",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Press Release — a press release dated Jun 22, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Janakpur in Nepal\".",
+    "doc_id": "106670077",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Opening of Keys Lite by Lemon Tree Hotels, Ajmer\".",
+    "doc_id": "106682399",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Termination of Hotel Operating Agreement and License Agreement- Lemon Tree Hotel, Hubli'.",
+    "doc_id": "106693691",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Termination of Hotel Operating Agreement and License Agreement -Lemon Tree Wildlife Resorts, Kanha'.",
+    "doc_id": "106697694",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Jorhat in Assam\".",
+    "doc_id": "106697734",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Termination of Hotel Operating Agreement and License Agreement- Lemon Tree Hotel, Erode, Tamil Nadu'.",
+    "doc_id": "106700821",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)- Extension of validity of Letter of Award received by Fleur Hotels Limited (Material Subsidiary) from Delhi Development Authority (\"DDA\") for Development and Operations of -Aurika, Nehru Place.",
+    "doc_id": "106710492",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"The Company has signed a License Agreement viz. Keys Select by Lemon Tree Hotels, Panthpiplai, Ujjain\".",
+    "doc_id": "106714088",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"The Company has signed two License Agreements viz. Lemon Tree Hotel, Siddharthanagar in Nepal and Keys Select by Lemon Tree Hotels, Vijayawada\".",
+    "doc_id": "106716248",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Opening of Keys Prima by Lemon Tree Hotels, Kempty Road, Mussoorie\".",
+    "doc_id": "106717974",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"The Company has signed a Franchise Agreement viz. Keys Lite by Lemon Tree Hotels, Manali\".",
+    "doc_id": "106727097",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Termination of Lease Deed by Fleur Hotels Limited for Lemon Tree Premier, Leisure Valley 2, Gurugram'.",
+    "doc_id": "106729905",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Lemon Tree Hotels Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732445",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Outcome of the Board meeting '.",
+    "doc_id": "106732460",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106732495",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"The Company has signed two License Agreements viz. Lemon Tree Premier, Madurai and Keys Select by Lemon Tree Hotels, Mcleodganj.\".",
+    "doc_id": "106735682",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Premier, Visakhapatnam\".",
+    "doc_id": "106742285",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"Opening of Lemon Tree Hotel, Bharuch\".",
+    "doc_id": "106751119",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"Opening of Lemon Tree Premier, Vadodara.\"",
+    "doc_id": "106758051",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Letter Dispatched to the Members of the Company - Web-Link of Notice of 34th Annual General Meeting and Integrated Annual Report for FY 2025-26'.",
+    "doc_id": "106758555",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"The Company has signed two License Agreements viz. Lemon Tree Hotel, Bodhgaya and Keys Select by Lemon Tree Hotels, Bodhgaya\".",
+    "doc_id": "106770246",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106775465",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Agreements — Joint Venture Agreement has been executed between Carnation Hotels Private Limited, a wholly owned subsidiary of the Company and RJ Corp Limited with respect to Arum Hotels Private Limited, the Special Purpose Vehicle and step-down wholly owned subsidiary of the Company, for the development and execution of the Aurika Shillong project.",
+    "doc_id": "106780114",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Sale or disposal of subsidiary. Pursuant to the execution of the Joint Venture Agreement (JVA), RJ Corp Limited shall acquire 49% stake by subscribing to fresh issuance of equity shares of Arum Hotels Private Limited (Arum). As contemplated under the JVA, Carnation Hotels Private Limited shall hold 51% of the equity share capital in Arum. Upon completion of the aforesaid transactions, Arum shall c",
+    "doc_id": "106780123",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"Opening of Keys Lite by Lemon Tree Hotels, Moga\".",
+    "doc_id": "106781062",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release — a press release dated September 17, 2026, titled Opening of Lemon Tree Premier, Jabalpur\".",
+    "doc_id": "106783501",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Outcome of Board Meeting of Fleur Hotels Limited, a material subsidiary",
+    "doc_id": "106785023",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106786719",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Opening of Keys Prima by Lemon Tree Hotels, Nashik\".",
+    "doc_id": "106788311",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Scheme of Arrangement — Lemon Tree Hotels Limited has informed that the Company has received the Observation Letters with no objection from the NSE and no adverse observations from the BSE on September 22, 2026.",
+    "doc_id": "106788361",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"the Company has signed a License Agreement viz. Lemon Tree Hotel, Patancheru in Telangana.\".",
+    "doc_id": "106792307",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation — Resignation of Mr. Pawan Kumar Kumawat as Company Secretary & Compliance Officer of the company w.e.f. November 23, 2026.",
+    "doc_id": "106792322",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106792328",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Agreements — completion of acquisition of land parcel in Bandra (East), Mumbai by Fleur Hotels Limited, a material subsidiary of the Company",
+    "doc_id": "106792342",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"LEMON TREE HOTELS EXPANDS MUMBAI FOOTPRINT; ACQUIRES LAND TO DEVELOP LEMON TREE PREMIER IN BANDRA (EAST), ADJOINING BANDRA KURLA COMPLEX, MUMBAI\".",
+    "doc_id": "106792346",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"Opening of Lemon Tree Resort, Nashik\".",
+    "doc_id": "106794638",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Opening of Keys Prima by Lemon Tree Hotels, Darjeeling.\".",
+    "doc_id": "106803782",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106811746",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — modification in Trust Deed of Krizm Hotels Pvt. Ltd. Employees Welfare Trust under Regulation 3 (3) of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021.",
+    "doc_id": "106812958",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"The Company has signed a Franchise Agreement viz. Keys Select by Lemon Tree Hotels, Bareilly\".",
+    "doc_id": "106816431",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"The Company and its wholly owned subsidiary, Carnation Hotels Private Limited, has signed a Memorandum of Understanding with Omaxe Limited to operate 4,000 keys in multiple key destinations in India. \".",
+    "doc_id": "106820053",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106820723",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"The Company has signed a License Agreement viz. Keys Lite by Lemon Tree Hotels, Bhilwara\".",
+    "doc_id": "106827119",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Sirhind\".",
+    "doc_id": "106831109",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"LEMON TREE HOTELS ELEVATES ITS BRAND PORTFOLIO IN BENGALURU AND HYDERABAD\".",
+    "doc_id": "106838782",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Opening of Lemon Tree Resort, Pavagadh\".",
+    "doc_id": "106844747",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Lemon Tree Hotels Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848840",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"The Company has signed a License Agreement viz. Keys Select by Lemon Tree Hotels, Mathura\".",
+    "doc_id": "106850311",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"The Company has signed a Franchise Agreement viz. Keys Lite by Lemon Tree Hotels, Banga\".",
+    "doc_id": "106862576",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"Opening of Lemon Tree Resort, Chittorgarh\".",
+    "doc_id": "106865395",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"The Company has signed a License Agreement viz. Lemon Tree Hotel, Kompally\".",
+    "doc_id": "106869938",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Opening of Keys Select by Lemon Tree Hotels, Pali in Maharashtra\".",
+    "doc_id": "106872080",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"Signing of License Agreement for Lemon Tree Hotel, Mundra in Gujarat\".",
+    "doc_id": "106874693",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"Opening of Lemon Tree Hotel, Ayodhya Dham in Uttar Pradesh.\"",
+    "doc_id": "106878202",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Press Release — a press release dated December 05, 2026, titled \"Opening of Aurika Naldehra, Shimla\".",
+    "doc_id": "106879702",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Signing of License Agreement for Lemon Tree Hotel, Chandrapur in Maharashtra.\"",
+    "doc_id": "106887952",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lemon Tree Hotels runs a chain of mid-market to upper-upscale hotels in India. Its brands are Aurika, Lemon Tree Premier, Lemon Tree Hotels, Red Fox and Keys, and it has a small presence in Nepal and Bhutan. As of 30 September 2026 it operated 138 hotels with 12,131 rooms. Of these, 5,679 rooms are owned or leased, mostly through its subsidiary Fleur Hotels, and 6,452 are managed or franchised for third-party owners. The owned hotels produce nearly all consolidated sales: ₹337 crore of Q2 FY27 total revenue of ₹363.8 crore. Fees from third-party hotels were ₹18.7 crore in the quarter. FY26 total revenue was ₹1,452.7 crore and trailing-twelve-month sales to September 2026 were ₹1,528 crore.",
+  "new": [
+   {
+    "name": "Split into an asset-light Lemon Tree and an asset-owning Fleur Hotels",
+    "kind": "business_line",
+    "what": "Under a composite scheme approved in January 2026, Lemon Tree will transfer its owned hotels, debt and development capability to Fleur Hotels, and Fleur will list separately. Lemon Tree will remain as a debt-free company earning fees for management, brands, loyalty, distribution and digital services. The CCI, stock exchange and SEBI approvals are in hand, the scheme has been filed with the NCLT, and listing is targeted within CY27. This changes what the listed Lemon Tree is: on a pro forma basis it becomes a fee business with about ₹247 crore of FY26 revenue, against ₹1,453 crore consolidated today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 9 January 2026; NCLT filing in October 2026",
+    "numbers": {
+     "revenue_cr": 247,
+     "revenue_period": "FY26 pro forma Lemon Tree",
+     "share_of_sales_pct": null,
+     "growth_pct": 12.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "steady state flow-through of 70% plus; long-term EBITDA margin around 75%-80%",
+     "market": null
+    },
+    "numbers_note": "Pro forma FY26 figures are from the P1/P2 slides: Lemon Tree revenue ₹247 crore and EBITDA ₹149 crore; Fleur revenue ₹1,333 crore and EBITDA ₹554 crore. H1 FY27 pro forma Lemon Tree revenue was ₹130.0 crore, up 26%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a restructuring, not new sales. After the demerger the listed Lemon Tree's revenue would fall to roughly the ₹247 crore pro forma fee base, so a share of today's consolidated sales is not meaningful.",
+    "earnings_effect": "Pro forma Lemon Tree net EBITDA margin was 59.4% in H1 FY27 before the stock appreciation rights provision. Management targets 70%-80% as fee income grows, with no debt and little capital need.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Lemon Tree Hotels as a pure-play, asset-light company focused on offering hotel management, brand loyalty distribution and digital services."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect, as we discussed earlier, that within next calendar year, which is CY27, we list Fleur Hotels on the stock exchanges."
+     }
+    ],
+    "watch": "The timing depends on NCLT, shareholder and creditor approvals; management itself has called it a late second half of CY27 event."
+   },
+   {
+    "name": "Third-party managed and franchised fee business",
+    "kind": "business_line",
+    "what": "Lemon Tree earns fees for running or franchising hotels owned by others. It signed about 4,912 rooms in FY26 and has a pipeline of 11,930 rooms, larger than its whole operating base. Fees from third-party hotels grew 23% in FY26 to ₹73.9 crore, 42% in Q1 FY27 and 30% in Q2 FY27. Management expects openings to step up as rooms signed two to three years ago come on stream: about 2,000 gross in FY27 and 2,500 or more from FY28.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing for about 10 years; signings accelerated from 2024",
+    "numbers": {
+     "revenue_cr": 73.9,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 5.1,
+     "growth_pct": 36,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 2,000 rooms opened gross in FY27; 2,500 keys a year from FY28; around 5,000 rooms opening in FY29",
+     "market": "~2.3 Mn unbranded hospitality rooms in India"
+    },
+    "numbers_note": "The share of sales is ₹73.9 crore divided by FY26 revenue of ₹1,452.7 crore. The growth figure is H1 FY27 third-party fees of ₹41.5 crore against ₹30.4 crore a year earlier. Fees from Fleur, ₹95.8 crore in FY26, are intra-group and excluded here.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Third-party fees are about ₹83 crore annualised from H1 FY27, roughly 5.4% of ₹1,528 crore TTM sales. Fees are growing 30%-40% a year and openings are set to rise from about 1,500 to 2,000-5,000 rooms a year. That supports a share in the 5%-10% band of today's consolidated sales base within about three years.",
+    "earnings_effect": "Higher margin than the hotel business: incremental fees flow through at a stated 75%-80%, against a consolidated net EBITDA margin of 44.6%. Fees from newly opened hotels are low for the first 12-18 months.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Fees from management and franchised contracts for third-party owned hotels stood at Rs. 73.9 crore in FY26, an increase of 23% YoY."
+     },
+     {
+      "doc": "T1",
+      "quote": "Fees from management and franchise contracts for third-party owned hotels increased 30% YoY."
+     },
+     {
+      "doc": "T2",
+      "quote": "We signed 5,000 rooms last year in FY26. And FY29, we will open all going well around 5,000 rooms in Lemon Tree's portfolio of managed hotels."
+     }
+    ],
+    "watch": "About 530 rooms were de-flagged in H1 FY27 over compliance issues, and openings depend on third-party owners funding and finishing their buildings."
+   },
+   {
+    "name": "Fleur Hotels growth platform funded by Warburg Pincus (~2,500 rooms targeted)",
+    "kind": "acquisition",
+    "what": "Warburg Pincus bought APG's 41.09% stake in Fleur in May 2026 and committed ₹960 crore of primary equity. Fleur will use this to buy or develop about 2,500 rooms in deep-demand metros, leisure markets and nearby international destinations. Management puts possible capital spending at about ₹3,000 crore over 3.5 years. So far the visible step is the Bandra land purchase. A Maldives acquisition is on hold.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "January 2026 announcement; Warburg deal closed 22 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "Fleur will increase by over 50% in rooms by FY30 approximate; EBITDA of Rs. 1,000 crore by FY28",
+     "market": null
+    },
+    "numbers_note": "The ₹3,000 crore is management's estimate of total spending over 3.5 years if planned acquisitions and new properties happen. The ₹960 crore Warburg primary investment is a committed line, not yet drawn.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 2,500 rooms against 5,679 owned or leased rooms is roughly a 44% addition. Part of it is operating assets that would add revenue immediately and part is greenfield opening later. If even part closes within three years, the additions would be 10%-25% of current sales.",
+    "earnings_effect": "Operating assets are to be bought at 6-16x EBITDA. Debt-to-EBITDA may briefly rise above 2x. Developments earn nothing until they open.",
+    "evidence": [
+     {
+      "doc": "F060",
+      "quote": "the Investor has completed the acquisition of 41.09% of the equity share capital of FHL on May 22, 2026 in accordance with the terms of the SPA."
+     },
+     {
+      "doc": "T5",
+      "quote": "the primary capital commitment of about Rs. 960 crores by Warburg significantly strengthens Fleur's balance sheet and provides flexibility to pursue growth at scale."
+     },
+     {
+      "doc": "T1",
+      "quote": "then we reckon that it will total to about Rs. 3,000 crore over the next 3.5 years."
+     }
+    ],
+    "watch": "Apart from Bandra, no acquisition of the targeted 2,500 rooms has been announced. Management has said since January 2026 that announcements would come within months."
+   },
+   {
+    "name": "New Aurika upper-upscale hotels (Shimla, Shillong, Varanasi)",
+    "kind": "capacity",
+    "what": "Aurika is the group's highest-rate brand. It operates in Udaipur and Mumbai and showed RevPAR growth of 17% in Q2 FY27. Aurika Naldehra in Shimla, an owned 90-room hotel, opened 63 rooms on 5 December 2026 after about ₹122 crore of spending. Aurika Shillong, a leased 165-room hotel now a joint venture with RJ Corp, is due in FY28. Aurika Varanasi, a leased 47-room heritage hotel, is due in FY29.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shimla opened December 2026; Varanasi licence January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 122,
+     "target": "Shillong FY28; Varanasi FY29; Shillong total investment about Rs. 200 crore",
+     "market": null
+    },
+    "numbers_note": "Capex shown is Shimla's deployed capital as of 30 September 2026. Shillong had ~₹47 crore deployed, with ~₹200 crore expected in total per T4. The growth figure is Aurika's Q2 FY27 RevPAR growth.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "302 new Aurika rooms is about 5% of the 5,679 owned or leased rooms. Aurika's average daily rate of ₹9,589 is well above the portfolio's ₹6,751, so this capacity could add low single-digit percent of sales once stable.",
+    "earnings_effect": "Aurika earned a 59% hotel EBITDAR margin in Q2 FY27, the highest in the portfolio. New hotels need time to stabilise.",
+    "evidence": [
+     {
+      "doc": "F125",
+      "quote": "We are pleased to announce the opening of Aurika Naldehra, Shimla. This is the third owned property under Aurika Hotels & Resorts."
+     },
+     {
+      "doc": "T1",
+      "quote": "Aurika Shillong, our 165-room leased hotel, is progressing well and is expected to open in FY28."
+     }
+    ],
+    "watch": "Shimla opened in phases and later than the Q2 FY26 target given earlier; Aurika Mumbai took years to stabilise rates."
+   },
+   {
+    "name": "Aurika Nehru Place, Delhi (610 rooms)",
+    "kind": "capacity",
+    "what": "Fleur won DDA land at Nehru Place to build North India's largest hotel. The plan has grown from 572 to about 610 rooms, but approvals from the Ridge Management Board and for tree felling are still pending. DDA has extended the letter of award to August 2027. Expected opening has moved from FY30 to CY31.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Letter of award August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "open in CY31",
+     "market": null
+    },
+    "numbers_note": "₹700 crore is management's best guess of the required investment (T3). The capital to be deployed has not been formally announced.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The opening is set for CY31, beyond the three-year window, so it adds nothing to sales within three years.",
+    "earnings_effect": "Investment phase. Most cash goes out in the last 18 months of construction.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "for Aurika Nehru Place, DDA has extended the letter of award till August 2027, which gives us ample time to secure all approvals and we expect to open the hotel in CY31."
+     },
+     {
+      "doc": "T3",
+      "quote": "Nehru Place will, best guess, require Rs. 700 crore."
+     }
+    ],
+    "watch": "Approvals are outside the company's control and the timeline has already slipped by over a year."
+   },
+   {
+    "name": "Lemon Tree Premier, Bandra (East), Mumbai",
+    "kind": "capacity",
+    "what": "In September 2026 Fleur bought land next to Bandra Kurla Complex for about ₹120 crore, with ~₹129 crore deployed in total. It will build an owned, upscale 172-room hotel, its seventh in Mumbai. Excavation was due to start within weeks of the November call. Opening is targeted for FY30 at a starting rate of about ₹12,000.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Conveyance registered 24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 129,
+     "target": "open in FY30; ARR around Rs. 12,000 to start; investment roughly Rs. 2 crore a key",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "172 rooms opening in FY30 falls at or beyond the three-year window, and is about 3% of owned rooms.",
+    "earnings_effect": "Management expects 12%-13% ROCE immediately on opening. Investment phase until then.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This quarter, we acquired land in Bandra (East), Mumbai, adjoining BKC, for ₹120 crores to develop Lemon Tree Premier, Bandra, an owned 172-room hotel."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are looking at around Rs. 12,000 approx as an ARR to start with and then we build it up from there."
+     }
+    ],
+    "watch": "Mumbai approvals and the monsoon could delay construction; management said not to hold it to FY30."
+   },
+   {
+    "name": "Omaxe township and bus-station hotels MoU (~4,000 keys)",
+    "kind": "partnership",
+    "what": "In October 2026 Lemon Tree signed an MoU with developer Omaxe to manage about 4,000 rooms in 10 properties. The hotels sit in Omaxe townships and in PPP bus-station redevelopments in cities such as Lucknow, Ghaziabad and Greater Noida. Nine of the ten are greenfield, all under the Lemon Tree brand, and Lemon Tree makes no investment. The deal is as large as a third of today's operating rooms, but it is still an MoU.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "16 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Greater Noida hotel in 12 to 18 months; others 3+ years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says fee income will not come for about four years except from one Greater Noida hotel. Within three years the contribution is negligible.",
+    "earnings_effect": "Pure fee income with no capital. Management says large single-site inventory gives better cost leverage.",
+    "evidence": [
+     {
+      "doc": "F111",
+      "quote": "has signed a Memorandum of Understanding with Omaxe Limited to operate ~ 4,000 keys in multiple key destinations in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "The fee income will not come for four years. Let us assume that."
+     }
+    ],
+    "watch": "An MoU is not a signed operating agreement, and large greenfield township hotels can be delayed."
+   },
+   {
+    "name": "Keys portfolio turnaround after renovation",
+    "kind": "product",
+    "what": "Keys is a 936-room portfolio acquired in 2019 that was run down. It is being renovated, about 80% done, and parts are being rebranded to Keys Prima. Keys RevPAR rose 29% in Q2 FY27 and its EBITDA margin rose to 40% from 30%. Management targets ₹115-120 crore of revenue and ₹60 crore of EBITDA.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Renovation started about two years ago",
+    "numbers": {
+     "revenue_cr": 30.8,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8.5,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue of about Rs. 115 - Rs. 120 crore from Keys and a Rs. 60 crore EBITDA",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹30.8 crore of ₹363.8 crore Q2 FY27 total revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹115-120 crore revenue target is about 7.5%-7.9% of ₹1,528 crore TTM sales.",
+    "earnings_effect": "Keys EBITDA margin went from 30.2% to 40.0% in Q2 FY27. The target implies about 50%, which lifts group margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Keys RevPAR in Q2 FY27 was up 29% YoY to Rs. 3,109 on the back of a 976 basis points improvement in occupancy to 69.7% and 11% growth in ARR to Rs. 4,460."
+     },
+     {
+      "doc": "T2",
+      "quote": "We want a revenue of about Rs. 115 - Rs. 120 crore from Keys and a Rs. 60 crore EBITDA."
+     }
+    ],
+    "watch": "Growth comes off a depressed base, and some benefit is a one-time catch-up as renovated rooms reopen."
+   },
+   {
+    "name": "International expansion (Nepal, Bhutan; Maldives on hold)",
+    "kind": "geography",
+    "what": "Lemon Tree is following Indian travellers abroad. It opened its third Nepal hotel at Biratnagar in 2026 and signed hotels at Simara, Janakpur, Siddharthanagar and Bandipur. Fleur approved a Maldives subsidiary to buy an operating resort, but that is in cold storage after a Maldivian currency rule. The managed Dubai hotel was de-flagged in July 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Nepal openings over the past two years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "30 million Indians travelled outside India last year"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "These are mostly small managed hotels earning fees, and no revenue figure is given. Fee income from them is a fraction of the ₹73.9 crore third-party fee total.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F052",
+      "quote": "This marks the Company’s 3rd operational hotel in Nepal."
+     },
+     {
+      "doc": "F075",
+      "quote": "Lemon Tree Hotel, Dubai (112 rooms managed hotel) has been de-flagged by the Company"
+     },
+     {
+      "doc": "T1",
+      "quote": "It is right now in cold storage, but we are very interested in Maldives and if this government policy changes, which may happen, then we will evaluate this again."
+     }
+    ],
+    "watch": "The only Gulf hotel has left the system and the Maldives plan has stalled."
+   },
+   {
+    "name": "Technology platform to be offered to third-party hotels",
+    "kind": "technology",
+    "what": "Lemon Tree has spent about two and a half years building a data lake, revenue management, Salesforce sales tools and a loyalty program with over 2 million members. It is rolling these out across owned hotels first and plans to offer them to managed hotels later. It hired a Chief Digital and Transformation Officer in June 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given; the company says it will give returns on the investment once the services reach third-party hotels.",
+    "earnings_effect": "Cost now: technology spend is projected at 0.9% of revenue in FY27, mostly expensed.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our intention is once we have rolled it out to our satisfaction within our existing portfolio, then we will look at the managed portfolio and offer them these services."
+     }
+    ],
+    "watch": "Monetisation is untested and depends on third-party owners paying for it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-16",
+    "what": "MoU to operate about 4,000 keys in Omaxe townships and bus-station developments",
+    "customer": "Omaxe Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F111",
+    "quote": "has signed a Memorandum of Understanding with Omaxe Limited to operate ~ 4,000 keys in multiple key destinations in India."
+   },
+   {
+    "date": "2025-12-29",
+    "what": "Hotel operating agreement for 228-room Lemon Tree Suites, Tirupati",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "This hotel will feature 228 well-appointed rooms and suites, a restaurant, a banquet, a meeting room, a swimming pool and a spa."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "Licence for 120-room Lemon Tree Hotel, Siddharthanagar, Nepal",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F079",
+    "quote": "Lemon Tree Hotel, Siddharthanagar in Nepal will feature 120 well-appointed rooms"
+   },
+   {
+    "date": "2026-01-19",
+    "what": "Licence for 120-room Keys Select, Khurpatal",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "This hotel will feature 120 well-appointed rooms, a restaurant, a banquet hall, a meeting room"
+   },
+   {
+    "date": "2025-11-27",
+    "what": "Licence for 110-room Lemon Tree Hotel, Surat Airport",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Lemon Tree Hotel, Surat Airport will feature 110 well-appointed rooms"
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Licence for 110-room Lemon Tree Premier, Visakhapatnam",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F087",
+    "quote": "The Hotel will feature 110 well-appointed rooms, a restaurant, banquet hall,"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-22",
+    "kind": "acquisition",
+    "with": "Warburg Pincus (Coastal Cedar Investments B.V.)",
+    "what": "Bought APG's 41.09% of Fleur Hotels and committed ₹960 crore of primary equity",
+    "opens": "Growth capital for Fleur's acquisitions and development, and the path to a separate listing",
+    "value_cr": 960,
+    "doc": "F060",
+    "quote": "the Investor has completed the acquisition of 41.09% of the equity share capital of FHL on May 22, 2026 in accordance with the terms of the SPA."
+   },
+   {
+    "date": "2026-10-16",
+    "kind": "mou",
+    "with": "Omaxe Limited",
+    "what": "MoU to manage about 4,000 keys across 10 properties",
+    "opens": "Large managed inventory in township and bus-station sites in Tier 2 and Tier 3 cities",
+    "value_cr": null,
+    "doc": "F111",
+    "quote": "has signed a Memorandum of Understanding with Omaxe Limited to operate ~ 4,000 keys in multiple key destinations in India."
+   },
+   {
+    "date": "2026-09-14",
+    "kind": "joint_venture",
+    "with": "RJ Corp Limited",
+    "what": "RJ Corp takes 49% of Arum Hotels, the company building Aurika Shillong",
+    "opens": "Shares the funding of the 165-room Aurika Shillong",
+    "value_cr": null,
+    "doc": "F093",
+    "quote": "RJ Corp shall acquire 49% stake by subscribing to fresh issuance of equity shares of Arum."
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "acquisition",
+    "with": "Asara Co-Operative Housing Society Limited, Nine Dimensions Housing LLP and others",
+    "what": "Land at Bandra (East), Mumbai for a 172-room Lemon Tree Premier",
+    "opens": "First hotel in Bandra, next to BKC",
+    "value_cr": 120,
+    "doc": "F104",
+    "quote": "has completed the registration of Deed of Conveyance and other related documents for the acquisition of the aforesaid land on September 24, 2026."
+   },
+   {
+    "date": "2026-01-30",
+    "kind": "licence",
+    "with": "Owner of a heritage property in Varanasi (not named)",
+    "what": "28-year licence for a 47-room heritage Aurika",
+    "opens": "High-rate leisure and pilgrimage market",
+    "value_cr": null,
+    "doc": "F027",
+    "quote": "Fleur Hotels Limited (material subsidiary of the Company) has signed a License Deed for a Heritage Hotel at Varanasi for a term of 28 years."
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "licence",
+    "with": "Delhi Development Authority",
+    "what": "Letter of award for Aurika Nehru Place extended by one year",
+    "opens": "Keeps the 610-room Delhi project alive while approvals are pending",
+    "value_cr": null,
+    "doc": "F077",
+    "quote": "shall now remain valid up to August 14, 2027."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST change removing input tax credit on room rates below ₹7,500",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "the GST-related change that came into effect during the year, which only had a half year impact in FY26 and will have a full year impact going forward."
+   },
+   {
+    "condition": "Weak corporate travel demand because of the West Asia war, oil prices and inflation",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "All this uncertainty is leading to a drop in discretionary demand in the corporate side."
+   },
+   {
+    "condition": "Little new supply in the deep-demand metro markets where the owned hotels are",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I know supply is growing in India, but it is not growing in these high-demand markets."
+   },
+   {
+    "condition": "A structural rise in demand for branded hotels",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "I really feel we are seeing early signs of a structural change in demand and a whole bunch of new customers"
+   },
+   {
+    "condition": "About 2,000 new rooms near Mumbai airport still being absorbed",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Also, there is still the lag effect of the 2,000 new rooms that have opened in the micro market of Mumbai near the airport in the last 2 years, and that supply is still being absorbed."
+   }
+  ],
+  "summary": "The biggest change at Lemon Tree is structural. The company is splitting into a debt-free fee business (Lemon Tree) and a hotel-owning company (Fleur Hotels), funded by Warburg Pincus, which bought APG's 41% of Fleur and committed ₹960 crore of new equity; listing of Fleur is targeted for CY27. The fastest-growing existing line is third-party management and franchise fees. These were ₹73.9 crore in FY26, about 5% of sales, and grew 30%-42% in recent quarters; a pipeline of 11,930 rooms and signings of about 5,000 rooms a year could take them toward 5%-10% of today's sales at margins of 75%-80%. On the owned side, Aurika Shimla has just opened and Shillong and Varanasi follow in FY28-FY29, together adding about 5% to room capacity at the group's highest margins. The renovated Keys portfolio, about 8.5% of sales, is growing RevPAR near 30% toward a ₹60 crore EBITDA target. Larger bets are not yet proven: about 2,500 acquisition rooms (up to ₹3,000 crore of spending), the Omaxe MoU for 4,000 keys, the Bandra hotel (FY30) and the 610-room Nehru Place hotel (CY31). None of these adds revenue within about three years, and no Fleur acquisition beyond the Bandra land has been announced yet. Near-term earnings face a GST cost of about 2% of revenue and soft corporate demand. Management expects margins to recover as renovation spending falls back to normal levels.",
+  "nothing_new_because": null
+ }
+}

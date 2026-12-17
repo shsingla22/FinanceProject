@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## COCHINSHIP — Cochin Shipyard Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chairman and Managing Director** | Madhu Sankunny Nair (retirement; last day 2026-01-31) | Jose V J (interim; internal; from 2026-02-01) | effective | 2026-01-31 |
 
-- **Why Madhu Sankunny Nair is leaving, in the filing's words:** “has retired on superannuation from the services of the Company on January 31, 2026”
+- **Why Madhu Sankunny Nair is leaving, in the filing's words:** “Shri Madhu Sankunny Nair, Chairman and Managing Director, Cochin Shipyard Limited has retired on superannuation from the services of the Company on January 31, 2026.”
 - In the documents: “Further, pursuant to letter no. SY-11011/1/2009-CSL dated January 28, 2026, issued by the Ministry of Ports, Shipping and Waterways, Government of India, Shri Jose V J, Director (Finance), shall hold the additional charge of the post of Chairman and Managing Director of the Company for a period of 3 months w.e.f February 01, 2026 or until further orders, whichever is earlier.” — [2026-06-01 Updates](https://nsearchives.nseindia.com/corporate/Aswi4739_01062026171523_SE_Intimation_SD.pdf) · [2026-01-31 Change in Director(s)](https://nsearchives.nseindia.com/corporate/Aswi4739_31012026171446_SE_Intimation_sd.pdf) · [2026-01-31 General Updates](https://nsearchives.nseindia.com/corporate/Aswi4739_31012026173231_SE_Intimation_sd.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-07-29 Updates](https://nsearchives.nseindia.com/corporate/Aswi4739_29072026162452_SE_Intimation_sd.pdf) · [2026-06-01 Updates](https://nsearchives.nseindia.com/corporate/Aswi4739_01062026171523_SE_Intimation_SD.pdf) · [2026-01-31 Change in Director(s)](https://nsearchives.nseindia.com/corporate/Aswi4739_31012026171446_SE_Intimation_sd.pdf) · [2026-01-31 General Updates](https://nsearchives.nseindia.com/corporate/Aswi4739_31012026173231_SE_Intimation_sd.pdf) · [2025-12-30 Change in Director(s)](https://nsearchives.nseindia.com/corporate/Aswi4739_30122025180447_SE.pdf) · [2025-08-27 Change in Director(s)](https://nsearchives.nseindia.in/corporate/Aswi4739_27082025184416_SE_Intimation_D_O__and_D_T_Appointment_sd.pdf)
@@ -21,8 +21,8 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 3,830 | 4,820 | 5,022 |
 | Sales growth (%) | 61.9 | 25.8 | 4.2 |
-| Operating profit (₹ cr) | 882 | 895 | 811 |
-| Operating profit margin (%) | 23.0 | 18.6 | 16.1 |
+| Operating profit (₹ cr) | 882 | 895 | 831 |
+| Operating profit margin (%) | 23.0 | 18.6 | 16.5 |
 | PAT (₹ cr) | 783 | 827 | 717 |
 | PAT growth (%) | 157 | 5.6 | -13.3 |
 | PAT margin (%) | 20.4 | 17.2 | 14.3 |
@@ -36,8 +36,6 @@
 | Working-capital days | -168 | -55.0 | 17.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/COCHINSHIP.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹1,659.90 on 2026-01-30 (the close before) → ₹1,103.00 on 2026-11-26: **-33.6%**; Nifty 500 +4.4% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -59,9 +57,7 @@ The company's results while they held the seat (the year before they took it, to
 
 **Jose V J** — Chairman and Managing Director (interim). from: internal.
 
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Director (Finance) | Cochin Shipyard Limited (COCHINSHIP) | — | — |
+*The filings on file give no profile of this person, and the annual reports on file do not show them in an earlier seat.*
 
 ### 5. On the calls
 

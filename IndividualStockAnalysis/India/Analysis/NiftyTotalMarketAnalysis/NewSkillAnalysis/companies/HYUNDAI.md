@@ -149,17 +149,17 @@ From the documents:
 - *filing of 19 Aug 2026* — “operational expenses and continuing geopolitical and macroeconomic uncertainties, among other”
 - *filing of 1 Jun 2026* — “This incident will result in temporary disruption to Company's production.”
 
-**Across the industry** (Passenger Cars & Utility Vehicles): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Passenger Cars & Utility Vehicles): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 15 Oct 2025 | MD & CEO: effective | Tarun Garg takes over from Unsoo Kim (internal); Managing Director & Chief Executive Officer. moved to another role in the company or group | 80 |
+| 15 Oct 2025 | MD & CEO: effective | Tarun Garg takes over from Unsoo Kim (internal); Managing Director & Chief Executive Officer (CEO). moved to another role in the company or group | 80 |
 
-From the filings: “Hyundai Motor India Limited (HMIL) today announced that Mr. Tarun Garg has officially assumed charge as the Managing Director & Chief Executive Officer (MD & CEO), effective January 01, 2026.”
+From the filings: “Mr. Tarun Garg, presently serving as Whole-time Director of the Company will succeed Mr. Unsoo Kim as the Managing Director & Chief Executive Officer (CEO) of the Company with effect from January 01, 2026, subject to approval of the Shareholders and in the intervening period will be MD & CEO designate.”
 
 ## A newer company
 

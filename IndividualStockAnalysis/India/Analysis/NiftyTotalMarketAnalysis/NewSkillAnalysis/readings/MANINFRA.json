@@ -1,0 +1,791 @@
+{
+ "symbol": "MANINFRA",
+ "stamp": "60f4c4d33efc69a9461b081bf0f6a851",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:02",
+ "usage": {
+  "input": 58984,
+  "output": 15052,
+  "seconds": 120
+ },
+ "cost_usd": 0.536976,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 783.0,
+   "sales_prev_ttm_cr": 868.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 266.0,
+   "sales_growth_latest_quarter": 0.7852348993288591,
+   "opm_pct": 30.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 814
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106757570",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627619",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-05",
+    "title": "Investor presentation",
+    "doc_id": "106656415",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Man Infraconstruction Limited has submitted to the Exchange, the Un-Audited financial results (Consolidated and Standalone) for the period ended September 30, 2025.",
+    "doc_id": "106439633",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates - Board Fixed the Date of Payment of Second Interim Dividend as December 02, 2025 for F.Y 2025-26.",
+    "doc_id": "106439719",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release on the Un-audited Financial Results for the quarter and half year ended September 30, 2025. \".",
+    "doc_id": "106440146",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Man Infraconstruction Limited has informed the Exchange on Investor Presentation Q2 & H1 FY26 .",
+    "doc_id": "106440182",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Intimation of violation under the Company s Code of Conduct (Code of Internal Procedures and Conduct for Regulating, Monitoring and Reporting of Trading by Insiders) and the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015, as amended ( SEBI PIT Regulations )'.",
+    "doc_id": "106459865",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — General Updates - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Dilution of Membership Interest",
+    "doc_id": "106502191",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Man Infraconstruction Limited has submitted to the Exchange, the Un-Audited Financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106529707",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release on the Un-audited Financial Results for the quarter and nine months ended December 31, 2025. \".",
+    "doc_id": "106529716",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — - Investor Presentation Q3 & 9M FY26 .",
+    "doc_id": "106529723",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release titled MICL HONOURED WITH ICONIC DEVELOPMENT OF THE YEAR AWARD AND BAGS THREE OTHER PRESTIGIOUS AWARDS\" \".",
+    "doc_id": "106533530",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, MICL Group Announces Further Update on its Ultra-luxurious Pali Hill Project with Receipt of Intimation of Disapproval (IOD) \".",
+    "doc_id": "106543403",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"MICL GROUP S ASSOCIATE ENTITY ATMOSPHERE REALTY PVT. LTD. RECEIVED IOD FOR ITS BOUTIQUE COMMERCIAL DEVELOPMENT - O2 HIGHSTREET \".",
+    "doc_id": "106545465",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates w.r.t. changes in partnership interest of Man Aaradhya Infraconstruction LLP, a subsidiary of Man Infraconstruction Limited.",
+    "doc_id": "106577448",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release titled MICL GROUP S ENTITY MAN AARADHYA INFRACONSTRUCTION LLP ACQUIRES PROJECT IN SOUTH MUMBAI WITH SALES POTENTIAL OF Rs. 2,000 + CRORES \".",
+    "doc_id": "106603686",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates MICL CONTINUES TO DOMINATE ITS PRESENCE IN SOUTH MUMBAI WITH A MARQUEE PORTFOLIO THAT IS SET TO SHAPE INDIA S EVOLVING SKYLINE, WITH AN ESTIMATED GDV OF OVER Rs. 8,000 CRORE\"",
+    "doc_id": "106603893",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Man Infraconstruction Limited has submitted to the Exchange, the Audited financial results for the Quarter and year ended March 31, 2026.",
+    "doc_id": "106620551",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Investor Presentation Q4 & FY26 .",
+    "doc_id": "106620594",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release on the Audited Financial Results for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106620606",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — The Board of Directors Dseclared Interim Dividend of Rs. 0.72 per equity share for the Financial Year 2026-27. Pursuant to Regulation 42 of SEBI Listing Regulations, the Record Date for the purpose of determining the entitlement of shareholders for the said Interim Dividend has been fixed as Tuesday, May 19, 2026 and the said dividend shall be paid on Friday, June 05, 2026.",
+    "doc_id": "106620644",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled MICL GROUP ACQUIRES ULTRA-LUXURY SEA-VIEW RESIDENTIAL DEVELOPMENT OFF BANDSTAND, BANDRA WEST, MUMBAI WITH &#8377; 1,000 + CR GDV\"\".",
+    "doc_id": "106627097",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"MICL GROUP MARKS ITS 20TH ON-TIME DELIVERY WITH AARADHYA PARKWOOD (TOWERS C & D) \".",
+    "doc_id": "106653503",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled MICL Group secures IOA for Tardeo 2.0, Marking Key Development Milestone for Rs. 2,000+ Crore GDV Project \".",
+    "doc_id": "106672212",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Appointment — Appointment of Mr. Rajiv N. Sheth as Non- Executive Independent Director of the company w.e.f. July 03, 2026.",
+    "doc_id": "106685918",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Intimation of Equity Investment.",
+    "doc_id": "106690629",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Manan Shah, MD - MICL Group Secures 'Realty Personality Of The Year' And His Leadership Led To 'Builder Of The Year' Recognition at India's Premier Real Estate Awards 2026\".",
+    "doc_id": "106697103",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates - Intimation under Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106701035",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Intimation under Regulation 34 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) - Business Responsibility and Sustainability Reporting'.",
+    "doc_id": "106701041",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled MICL group secures IOA for ultra-luxury sea-view development with &#8377; 1,000+ crore GDV off Bandstand, Bandra West, Mumbai.\"",
+    "doc_id": "106734145",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled MICL group launches Marina Vista at Pali Hill, Bandra (West), Mumbai, achieves 30% Pre-Sales commitment at launch.\"",
+    "doc_id": "106734153",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Man Infraconstruction Limited has submitted to the Exchange, the Un-Audited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738778",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr. Vatsal P. Shah (DIN: 08125055) as Non- Executive Director of the company w.e.f. August 12, 2026.",
+    "doc_id": "106738807",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr. Sivaramakrishnan S. Iyer (DIN: 00503487) as Non- Executive Independent Director of the company w.e.f. August 12, 2026.",
+    "doc_id": "106738808",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Redesignation and appointment of Mr. Parag K. Shah (DIN: 00063058), Non-Executive Director as Chairman of the company w.e.f. August 12, 2026.",
+    "doc_id": "106738809",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Investor Presentation for Q1 FY27.",
+    "doc_id": "106739129",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release on the Un-Audited Financial Results for the quarter ended June 30, 2026. \".",
+    "doc_id": "106739160",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Retirement — retirement by rotation of Mr. Berjis Desai, Non Executive Non Independent Director, who did not seek re-appointment upon expiry of his term. Pursuant to his retirement by rotation, he ceased to be the Chairman of the Company",
+    "doc_id": "106740160",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates - Acquisition of Partnership Interest in MICL Properties LLP",
+    "doc_id": "106747204",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 01, 2026.",
+    "doc_id": "106763907",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Buyback — Board Resolution pertaining to Buyback of Equity Share of the Company.",
+    "doc_id": "106765964",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares along with Undertaking and Board Resolution",
+    "doc_id": "106767461",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates - the Company has, on September 04, 2026, has sent an intimation through electronic mode regarding the open market buyback offer to all its shareholders as on the date of making the Public Announcement",
+    "doc_id": "106769818",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"MICL unlocks &#8377;6,000+ Crores overall revenue potential from Marine Lines Project and Recoups &#8377;300+ Crores Investment through Landmark Collaboration with Godrej Properties Group \".",
+    "doc_id": "106796335",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — ''.Extinguishment of 69,25,000 (Sixty-Nine Lakh Twenty-Five Thousand) fully paid-up Equity Shares of the face value of &#8377;2/- each (Rupees Two only) of Man Infraconstruction Limited ( Company ) consequent to the ongoing buyback from the open market route through the Stock Exchanges.",
+    "doc_id": "106811624",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Man Infraconstruction Limited has submitted to the Exchange, the Un-audited financial results for the period ended September 30, 2026.",
+    "doc_id": "106834076",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release on the Un-Audited Financial Results for the quarter and half year ended September 30, 2026. \".",
+    "doc_id": "106834084",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates - Investor Presentation Q2 & H1 FY27 .",
+    "doc_id": "106834097",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Voluntary Strike Off of an associate LLP'.",
+    "doc_id": "106834737",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"MICL GROUP SECURES TWO EPC WORK ORDERS WORTH &#8377;583 CRORE; EPC PORTFOLIO STRENGTHENS TO &#8377;858 CRORE \".",
+    "doc_id": "106841141",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — extinguishment of 34,92,000 fully paid-up Equity Shares of the face value of &#8377;2/- each of Man Infraconstruction Limited bought back during the period from October 01, 2026 to October 31, 2026.''",
+    "doc_id": "106845068",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Extinguishment of 10,37,231 Equity Shares of the Company bought back during the period from November 01, 2026 to November 30, 2026, consequent to the ongoing buy back from open market route through stock exchanges.'",
+    "doc_id": "106878940",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Man Infraconstruction (MICL) is a Mumbai real estate developer that also runs an engineering, procurement and construction (EPC) business with a long history in port construction. On the real estate side it sells residential projects, from gated communities to ultra-luxury towers, plus some commercial space, across Mumbai's western, central and eastern suburbs and South Mumbai. Many projects are held with partners or run as development-management (DM) projects, where revenue is not booked by MICL. The documents do not give each segment's share of sales; consolidated revenue was about ₹630 crore in FY26, ₹218 crore in Q1 FY27 and ₹783 crore over the four quarters to September 2026.",
+  "new": [
+   {
+    "name": "MS Collection ultra-luxury residences in Bandra (Pali Hill, Mount Mary/Bandstand, BKC)",
+    "kind": "product",
+    "what": "In FY26 MICL created a separate ultra-luxury brand, MS Collection, for boutique sea-view residences, apart from its community-focused Aaradhya brand. Marina Vista at Pali Hill launched in June 2026 and sold 30% of a roughly ₹500 crore potential within two months. Berkeley House off Bandstand, with over ₹1,000 crore of GDV (gross development value), was acquired in May 2026 and has received its approval (IOA). The earlier Artek Park in BKC has sold more than 25%. This moves the company from mid-market and luxury housing into much higher ticket sizes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Artek Park in BKC launched in early 2026; the MS Collection brand was announced in May 2026; Marina Vista launched in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the intention is to have better margins in these ultra-luxury projects",
+     "market": null
+    },
+    "numbers_note": "Marina Vista has about ₹500 crore of potential. In the Q&A the MD confirmed MICL's sales share as 35% of ₹500 crore, or ₹175 crore, although the analyst first said a 30% stake. Berkeley House has over ₹1,000 crore of GDV, and MICL's share of it is not stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "MICL's ₹175 crore share of Marina Vista would be recognised over a stated two-and-a-half to three years, about ₹60-70 crore a year, or roughly 8% of the ₹783 crore annual sales. Berkeley House (₹1,000+ crore GDV, about three years to complete) could add more, but MICL's share of it is not given.",
+    "earnings_effect": "Management says margins per square foot are much higher than in its mid-market projects. However, it says bottom-line margin as a percentage stays 'nearly similar' because it builds in-house and does not borrow.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Another important strategic initiative for MICL Group is that we shall now introduce MS Collection Residences, a distinct ultra-luxury vertical focused on boutique sea view residences, blending neoclassical architectural design with modern luxury and curated living experiences."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in just two months’ time, we have received 30% bookings and the total potential of this project is approximately around ₹500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So ultra luxury portfolio definitely has better margins."
+     }
+    ],
+    "watch": "Revenue is recognised only as construction progresses, and sales of high-ticket homes could slow if buyer sentiment weakens."
+   },
+   {
+    "name": "Tardeo 2.0 ultra-luxury skyscraper in South Mumbai",
+    "kind": "acquisition",
+    "what": "In April 2026 group entity Man Aaradhya Infraconstruction LLP acquired a second South Mumbai project at Tardeo, with more than ₹2,000 crore of sales potential. It received the IOA in June 2026, and residents have started vacating. Management now aims to launch it within FY27, ahead of an earlier target of Q1 FY28. It adds to the Aaradhya Avaan tower at Tardeo and takes MICL's South Mumbai portfolio to over ₹8,000 crore of GDV.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Acquired in April 2026; IOA received in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would be launching this project within this financial year itself only",
+     "market": null
+    },
+    "numbers_note": "The ₹2,000+ crore figure is the project's GDV, not MICL's revenue. Management lists Tardeo as a DM project, so its revenue will not appear in MICL's books.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says Tardeo, Vile Parle and Marine Lines are DM projects whose revenue will not come into MICL's books; only profit will. So the ₹2,000+ crore GDV cannot be set against reported sales.",
+    "earnings_effect": "Management says DM projects return about 2.5 to 3 times the money invested, and that it invests less than 10% of GDV in a DM project.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this is also going to be one of our exclusive Ultra luxury skyscrapers of our portfolio where the potential is more than ₹2000 crores of GDV and we are happy to announce that we have also received the IOA for this project."
+     },
+     {
+      "doc": "T1",
+      "quote": "Like Tardeo, Vile Parle, Marine Lines; these three projects are part of DM."
+     }
+    ],
+    "watch": "The launch depends on vacating and demolishing the existing building and on approvals, and the earnings benefit will show only as DM profit, not as sales."
+   },
+   {
+    "name": "Marine Lines project collaboration with Godrej Properties Group",
+    "kind": "partnership",
+    "what": "Marine Lines is a planned super-tall South Mumbai project. Management called it ₹3,000+ crore of GDV in August and said it would be launched by March 2027. Earlier, in May, the target had been Diwali 2026; plot additions and policy changes delayed it. In September 2026 MICL announced a collaboration with Godrej Properties Group. The announcement says it unlocks ₹6,000+ crore of overall revenue potential and lets MICL recoup ₹300+ crore of its investment.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Collaboration announced on 28 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 300,
+     "capex_cr": null,
+     "target": "So, by this March, yes, we are definitely targeting to launch Marine Lines.",
+     "market": null
+    },
+    "numbers_note": "₹300+ crore is the investment MICL recoups, as stated in the filing headline. The filing puts overall revenue potential at ₹6,000+ crore, versus ₹3,000+ crore GDV in the August call. The terms and MICL's share after the Godrej deal are not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management lists Marine Lines as a DM project whose revenue does not come into MICL's books, and the split with Godrej is not stated.",
+    "earnings_effect": "Not stated beyond the recovery of ₹300+ crore of invested capital.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "Landmark Collaboration with Godrej Properties Group"
+     },
+     {
+      "doc": "F042",
+      "quote": "overall revenue potential from Marine Lines Project and Recoups"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in the first quarter, I have not yet launched my Marine Lines project, which is a ₹3000 plus crore of GDV."
+     }
+    ],
+    "watch": "The launch has already slipped from Diwali 2026 to a March 2027 target, and MICL's economic share after the Godrej collaboration is undisclosed."
+   },
+   {
+    "name": "US (Miami, Florida) luxury residential development through MICL Global",
+    "kind": "geography",
+    "what": "MICL Global, a wholly owned subsidiary, has stakes in Florida luxury projects. These include Ritz-Carlton Residences at Fort Lauderdale, Tigertail Villa, a minority stake in 1250 West Avenue (over US$1 billion GDV) and a recent oceanfront investment. One villa has been sold, a second is kept as a show house, and a third is for sale at about US$15 million. Ritz-Carlton presales are about US$25 million.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "US operations began about a year and a half before the August 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 332.5,
+     "target": "by 2031, we shall have 100% principal accrued back with some significant profit as well",
+     "market": "MICL Global portfolio with estimated aggregate GDV of approximately US$1.4 billion"
+    },
+    "numbers_note": "Capex is the roughly US$35 million transferred so far, converted at ₹95 per US$, the rate the MD cites. On the same basis, Ritz-Carlton presales of about US$25 million are about ₹237.5 crore and the third villa's US$15 million is about ₹142.5 crore. Several stakes are minority or associate holdings; for example, the Tigertail stake was diluted to 25%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The holdings are largely minority or associate stakes with local JV partners, and the documents do not say how much US revenue consolidates into MICL's sales.",
+    "earnings_effect": "Management says US margins are equal to or sometimes higher than Indian projects, with added gains from rupee depreciation of about 5-6% a year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As of today, MICL Global has a portfolio with estimated aggregate GDV of approximately US$1.4 billion across ongoing and one completed development."
+     },
+     {
+      "doc": "T1",
+      "quote": "Regarding the Ritz-Carlton property, we’ve done nearly presales of around $25 million up till now for that project, and the momentum is strong."
+     },
+     {
+      "doc": "T1",
+      "quote": "Regarding margins of the project, the margin is equivalent and sometimes even more than the Indian projects."
+     }
+    ],
+    "watch": "Ritz-Carlton construction depends on reaching enough presales, completion is expected only by December 2030, and capital recovery is not expected until about 2031."
+   },
+   {
+    "name": "Paradip port terminal BOT equity (Yogayatan Paradip SQB Terminal)",
+    "kind": "business_line",
+    "what": "In July 2026 MICL subscribed to 26% of a newly formed company. That company is set up to design, finance, build, own and operate a multipurpose berth terminal at Paradip Port, Odisha, on a build-operate-transfer basis. This moves MICL from building ports for others to holding equity in a port terminal.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Equity subscribed in July 2026 (filing dated 8 July 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing gives a 26% stake; the share count is garbled in the text, and no project cost is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No project cost, revenue, EPC contract value or timeline is stated, and as a 26% holding it may not consolidate.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "The main object of the Company is to design, engineer, finance, procure, construct, develop, commission, own, operate, manage, maintain, repair, transfer and otherwise deal with a multipurpose berth terminal (SQB Terminal) at Paradip Port, Odisha, on Build-Operate-Transfer (BOT) basis"
+     }
+    ],
+    "watch": "Management has said its focus is on luxury residential rather than ports, and none of the calls discuss this venture."
+   },
+   {
+    "name": "Two EPC work orders worth ₹583 crore",
+    "kind": "order",
+    "what": "In November 2026 MICL won two EPC work orders worth ₹583 crore, lifting the EPC portfolio to ₹858 crore. That compares with ₹392 crore stated in May 2026. The wins follow the August call, where the MD said a significantly large EPC order was in final negotiation.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Announced on 3 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 858,
+     "order_value_cr": 583,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Customers and execution period are not given in the filing extract.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "In May 2026 management said EPC orders are executed over 3 to 4 years. On that basis the ₹583 crore would add roughly ₹145-195 crore a year, about 19-25% of the ₹783 crore annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "MICL GROUP SECURES TWO EPC WORK ORDERS WORTH &#8377;583 CRORE; EPC PORTFOLIO STRENGTHENS TO &#8377;858 CRORE"
+     }
+    ],
+    "watch": "The customers, margins and execution timeline are undisclosed, and part of the work may be for group projects."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Two EPC work orders, lifting the EPC portfolio to ₹858 crore",
+    "customer": null,
+    "value_cr": 583,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "MICL GROUP SECURES TWO EPC WORK ORDERS WORTH &#8377;583 CRORE; EPC PORTFOLIO STRENGTHENS TO &#8377;858 CRORE"
+   }
+  ],
+  "order_book": {
+   "value_cr": 858,
+   "as_of": "2026-11-03",
+   "doc": "F048",
+   "quote": "MICL GROUP SECURES TWO EPC WORK ORDERS WORTH &#8377;583 CRORE; EPC PORTFOLIO STRENGTHENS TO &#8377;858 CRORE"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-28",
+    "kind": "partnership",
+    "with": "Godrej Properties Group",
+    "what": "Collaboration on the Marine Lines project in South Mumbai",
+    "opens": "Recovery of ₹300+ crore of invested capital and a stated ₹6,000+ crore overall revenue potential for Marine Lines",
+    "value_cr": 300,
+    "doc": "F042",
+    "quote": "Landmark Collaboration with Godrej Properties Group"
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "joint_venture",
+    "with": "Yogayatan Paradip SQB Terminal Private Limited (26% stake)",
+    "what": "Equity in a new company that will build and operate a multipurpose berth terminal at Paradip Port on a BOT basis",
+    "opens": "Ownership and operation of port infrastructure, beyond EPC contracting",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "the Company has subscribed to i3,00,000 Equity shares (26%) of newly incorporated entity viz. 'Yogayatan Paradip SQB Terminal Private Limited'."
+   },
+   {
+    "date": "2026-05-18",
+    "kind": "acquisition",
+    "with": "Society off Bandstand, Bandra West (Berkeley House)",
+    "what": "Ultra-luxury sea-view redevelopment with over ₹1,000 crore GDV",
+    "opens": "A third Bandra ultra-luxury project for the MS Collection",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "MICL GROUP ACQUIRES ULTRA-LUXURY SEA-VIEW RESIDENTIAL DEVELOPMENT OFF BANDSTAND, BANDRA WEST, MUMBAI"
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "acquisition",
+    "with": "Project at Tardeo, South Mumbai (Tardeo 2.0), through Man Aaradhya Infraconstruction LLP",
+    "what": "South Mumbai project with ₹2,000+ crore sales potential",
+    "opens": "A second Tardeo tower, taking the South Mumbai portfolio to over ₹8,000 crore of GDV",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "MAN AARADHYA INFRACONSTRUCTION LLP ACQUIRES PROJECT IN SOUTH MUMBAI WITH SALES POTENTIAL OF Rs. 2,000 + CRORES"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "1250 West Avenue, Miami Beach (minority stake)",
+    "what": "Minority stake in a waterfront luxury residential project of over 100 units",
+    "opens": "A larger US luxury residential presence",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the year, we acquired a minority stake in a luxury residential property situated at West Avenue with an estimated GDV of over US$1 billion."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Oceanfront residential property, Miami (counterparty not named)",
+    "what": "Investment of about US$5 million (about ₹47.5 crore at the ₹95/US$ rate the MD cites)",
+    "opens": "Another US oceanfront residential project",
+    "value_cr": 47.5,
+    "doc": "T1",
+    "quote": "We’ve just invested around $5 million in one of the oceanfront properties as well."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Redevelopment policies and higher FSI (permitted floor-space ratio) are making Mumbai society redevelopments more viable. The MD calls this the 'golden years of redevelopment'.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So if you see the policies the way they've been drafted, better benefits have been given by the government, which the industry is definitely thankful for."
+   },
+   {
+    "condition": "Input costs are rising because of the war: marble, tile and steel prices are up 13-15%. In May management called Mumbai prices stagnant; in August it said costs would push prices up.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Every single raw material is going up by 13 to 15%."
+   },
+   {
+    "condition": "Since COVID, buyers want larger homes, with 3-bedroom units rising toward 1,500 sq ft, which supports demand for premium and luxury units.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Now again, we see 3 BHKs in Mumbai going almost up to 1,500 square feet."
+   },
+   {
+    "condition": "The global conflict involving Iran is making some homebuyers hesitate, and the company held back the Marine Lines launch because of it.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But right now, we see consumers at times rethinking."
+   },
+   {
+    "condition": "The rupee has depreciated from 75 to 95 per US dollar, raising the rupee value of MICL's US investments.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Today, the dollar is 95 rupees."
+   }
+  ],
+  "summary": "Most of what is new at MICL is an upgrade of its existing Mumbai real estate business rather than a new business. It launched a separate ultra-luxury brand, MS Collection, and built a project pipeline in Bandra and South Mumbai: Marina Vista at Pali Hill (about ₹500 crore, 30% sold), Berkeley House (₹1,000+ crore GDV), Tardeo 2.0 (₹2,000+ crore GDV) and Marine Lines, where a Godrej Properties collaboration lets MICL recover ₹300+ crore. Several of these are DM projects whose revenue will never appear in MICL's sales; only their profit will, which management puts at 2.5-3 times the money invested. Ultra-luxury is said to earn more per square foot but a similar percentage margin. Two things are genuinely new to the company: a 26% equity stake in a Paradip port terminal on a BOT basis, and its Florida luxury housing stakes (about US$35 million invested, US$1.4 billion of portfolio GDV). Neither can yet be sized against sales. The clearest near-term sales addition is ₹583 crore of new EPC orders, which lift the EPC book to ₹858 crore, about 1.1 times annual sales. Still unproven: the timing of the big launches (Marine Lines has already slipped), the ₹5,000 crore two-year presales target after only ₹290 crore in Q1, and how much of the US and DM activity will ever show in reported sales.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,729 @@
+{
+ "symbol": "SUPREMEIND",
+ "stamp": "bd52da5c11a78fb9e6e3aa06b6f80b3f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:08",
+ "usage": {
+  "input": 83473,
+  "output": 14682,
+  "seconds": 115
+ },
+ "cost_usd": 0.627532,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12294.0,
+   "sales_prev_ttm_cr": 10540.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3361.0,
+   "sales_growth_latest_quarter": 0.40392648287385136,
+   "opm_pct": 13.0,
+   "industry": "Plastic Products - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 216
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106838227",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722544",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608505",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509840",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828290",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Action(s) initiated or orders passed — Intimation under Regulation 30 of LODR",
+    "doc_id": "106450690",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Bagging/Receiving of orders/contracts — Letter of Acceptance (LOA) received from Bharat Petroleum Corporation Ltd (BPCL) for Repeat Order for supply of 10 KG Composite LPG Cylinders",
+    "doc_id": "106476599",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Conference Call for Analyst and Investors on Wednesday 21st January, 2026'.",
+    "doc_id": "106500002",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Agreements — Intimation Regarding Execution of Share Subscription and Shareholders Agreement.",
+    "doc_id": "106500006",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Q3 Results",
+    "doc_id": "106503317",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Q3 Investor Presentation",
+    "doc_id": "106503338",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Q3 Press Release \".",
+    "doc_id": "106503342",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Transcript of the earnings conference call held on Wednesday, the 21st January, 2026.",
+    "doc_id": "106509840",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Outcome of Board Meeting — Election of Chairman of the Board and Company",
+    "doc_id": "106537745",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Change in Management — Election of Chairman of the Board and Company",
+    "doc_id": "106537749",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Intimation under Regulation 52(4) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106545557",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Newspaper Publication of Special Window for Transfer and Dematerialisation of Physical Securities'.",
+    "doc_id": "106551330",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Supreme Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and Final Dividend .",
+    "doc_id": "106600962",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Press Release FY 26\".",
+    "doc_id": "106600965",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — '84th AGM on Friday 3rd July, 2026'.",
+    "doc_id": "106601000",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Investor Presentation March 26'.",
+    "doc_id": "106601008",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — The Board of Directors, recommended subject to members approval at the ensuing Annual General Meeting, appointment of M S K A & Associates LLP, Chartered Accountants, as Statutory Auditors, for a period of five year s.",
+    "doc_id": "106601018",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — Business Responsibility and Sustainability Report (BRSR)- FY 26",
+    "doc_id": "106655810",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Chairman Statement made at 84th Annual General Meeting of the Company held on Friday, 3rd July, 2026.",
+    "doc_id": "106686066",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Sustainability Report FY 2026",
+    "doc_id": "106701620",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Supreme Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713366",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Q1 Press Release \".",
+    "doc_id": "106713375",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — Q1 Investor Presentation",
+    "doc_id": "106713391",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Disclosure under Regulation 10 (6) of SEBI (Substantial Acquisition of Share andTakeover) Regulation, 2011",
+    "doc_id": "106769874",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Q2 Results and Interim Dividend",
+    "doc_id": "106828254",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Q2 Press Release \".",
+    "doc_id": "106828280",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Q2 Investor Presentation '.",
+    "doc_id": "106828285",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Supreme Industries is a plastics processor that makes plastic piping systems, industrial products, packaging products and consumer furniture. Piping covers PVC, CPVC, polyethylene, gas pipe and fittings, and bath fittings. Industrial products are appliance and auto components, crates and pallets, and composite LPG cylinders. Packaging covers specialty, protective and cross-laminated films. It sells through more than 7,000 distributors and also supplies OEMs and the oil marketing companies. In FY26 it sold 753,907 MT and reported standalone revenue of ₹11,218 crore. Piping is the largest business: the H1 FY27 segment chart appears to show about ₹4,065 crore of piping revenue out of ₹6,079 crore, roughly two-thirds. Packaging, industrial and consumer products make up the rest.",
+  "new": [
+   {
+    "name": "uPVC windows and doors",
+    "kind": "business_line",
+    "what": "This is a new division at Kanpur Dehat in Uttar Pradesh that makes and sells finished uPVC windows and doors. It went into production on 1 March 2026 after an investment of about ₹220 crore and sells only in UP and NCR so far. In Q2 FY27 it is reported inside the 'Others' segment, and management says the dealer network is expanding.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production began 1 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 220,
+     "target": "revenue generation of about INR300 crores, INR350 crores once it is normal utilization",
+     "market": "Window business is around 1,50,000 ton in the whole country"
+    },
+    "numbers_note": "Management's revenue potential for the plant has varied between calls: in excess of ₹300 crore (Jan 2026), ₹200–250 crore (Apr 2026) and ₹300–350 crore (Jul 2026). Capacity is 5,000 tonnes a year, or about 10,000 windows a month.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At full use, ₹300–350 crore against trailing sales of ₹12,294 crore is about 2.4–2.8%. Against the FY27 revenue guidance of ₹13,500–14,000 crore it is about 2.2–2.6%. Management plans to expand at the same site once the capacity is sold.",
+    "earnings_effect": "The CFO said the business should earn better margins than the existing business because the windows are customised. It is still ramping up.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Company is happy to announce that its new product segment in Windows & Doors division at Kanpur Dehat in U.P. has gone into production effective 1 st March’2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So revenue generation of about INR300 crores, INR350 crores once it is normal utilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our uPVC Windows & Doors business is seeing encouraging market acceptance and expanding its dealer network."
+     }
+    ],
+    "watch": "It is a small, regional plant in a consumer-facing installed product the company has never sold before, so the pace of filling capacity is unproven."
+   },
+   {
+    "name": "Gas piping systems (PE pipe plus electrofusion fittings for piped natural gas)",
+    "kind": "product",
+    "what": "The company supplies pipes and electrofusion fittings for piped natural gas networks and has received orders from three or four gas companies. It says it can now supply gas pipe fittings from five locations covering every region. Management sized the business at around ₹600 crore for FY27, based on enquiries and plans of gas companies.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders received during FY26; supplies made by mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we build a gas piping business including pipe and fitting may be around INR600 crores this year",
+     "market": null
+    },
+    "numbers_note": "The ₹600 crore figure was given in the July 2026 call for FY27. The October 2026 call did not repeat it.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹600 crore against trailing sales of ₹12,294 crore is about 4.9%. Against the FY27 revenue guidance of ₹13,500–14,000 crore it is about 4.3–4.4%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As on today based on the inquiry and planned by so many gas companies, we build a gas piping business including pipe and fitting may be around INR600 crores this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "We got order from 3, 4 gas companies and more orders are under negotiation."
+     },
+     {
+      "doc": "T1",
+      "quote": "Gas pipe fittings, are very well accepted and now we are in a position to supply from five locations."
+     }
+    ],
+    "watch": "The ₹600 crore figure rests on enquiries rather than a stated order book, and no actual revenue for the business has been disclosed."
+   },
+   {
+    "name": "Composite LPG cylinders scaling with all three oil marketing companies",
+    "kind": "customer_class",
+    "what": "The company makes composite LPG cylinders on capacity of about 9–10 lakh cylinders a year. Utilisation was 25–35% in mid-2026. It has had repeat BPCL orders of 2 lakh cylinders (about ₹54 crore each) and an HPCL letter of intent for 60,000 pieces. Management now says procurement has begun at all three oil marketing companies, which widens the customer base beyond BPCL.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "BPCL orders executed in FY26; HPCL letter of intent July 2026; all three OMCs buying by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 54,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹54 crore is the value of one BPCL order for 2 lakh cylinders. The HPCL letter of intent has no stated value.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At the BPCL order rate of ₹54 crore per 2 lakh cylinders, the full 10 lakh capacity would equal about ₹270 crore. That is about 2.2% of trailing sales of ₹12,294 crore and under 2% of FY27 guidance of ₹13,500–14,000 crore.",
+    "earnings_effect": "not stated; management says lost production time cannot be recovered because cylinders are made to order.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Capacity utilization in Composite Cylinders is improving gradually as procurement has begun at all three Oil Marketing Companies."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think HPCL has just completed one tender of 2 lakh pieces. We have got the LOI for 60,000 pieces."
+     },
+     {
+      "doc": "T2",
+      "quote": "Current capacity is about 9 lakh or 10 lakh depending upon the product mix per annum."
+     }
+    ],
+    "watch": "Volumes depend entirely on lumpy, tender-based orders from state oil companies."
+   },
+   {
+    "name": "Wavin piping business acquisition",
+    "kind": "acquisition",
+    "what": "The company took over Wavin's Indian piping units in August 2025. That added about 70,000 MT of piping capacity, more than 180 customers and some products not previously in its range. The three units were refurbished and ran normally from February 2026. Management expects about 48,000–50,000 MT from them in FY27.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Taken over in August 2025; normal production from February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we anticipate we may get 48,000 tons to 50,000 tons this year",
+     "market": null
+    },
+    "numbers_note": "No revenue figure for Wavin is given. The FY26 capex outflow of ₹1,031 crore for nine months includes the acquisition but does not split it out.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "48,000–50,000 MT set against FY26 company volume of 753,907 MT is about 6–7% of tonnage. The product mix is stated to be the same as the company's own.",
+    "earnings_effect": "Management says Wavin earns margins in the 'same range' as the rest of the company.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Three units acquired through Wavin Business acquisition are fully integrated and realigned and shall be available for their full potential from February onwards."
+     },
+     {
+      "doc": "T3",
+      "quote": "Wavin capacity annually it is 70,000 tons and we anticipate that overall we will be achieving 70% of our capacity."
+     },
+     {
+      "doc": "T2",
+      "quote": "Same range. Nothing very different range."
+     }
+    ],
+    "watch": "Wavin's contribution is not reported separately, so its actual volumes and returns cannot be checked."
+   },
+   {
+    "name": "PP silent pipe system (tie-up with Poloplast, Austria)",
+    "kind": "technology",
+    "what": "This is a premium polypropylene soil and waste pipe system, launched in technical collaboration with Poloplast GmbH of Austria. Its raw material is imported. Capacity is 3,000 tonnes a year, and it is one of the higher-priced products lifting piping realisation.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is 3,000 tonnes a year. No revenue is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "3,000 tonnes of capacity is about 0.4% of FY26 volume of 753,907 MT. Even at a premium price it would remain under 2% of sales unless capacity is expanded.",
+    "earnings_effect": "Management calls it a premium product, but no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Newly launched PP silent pipe system in technical collaboration with M/s. Poloplast Gmbh of Austria has been well received in the market."
+     },
+     {
+      "doc": "T4",
+      "quote": "Capacity is 3,000 tons per annum."
+     }
+    ],
+    "watch": "The capacity is very small and no growth plan or figures have been given."
+   },
+   {
+    "name": "O-PVC pipes",
+    "kind": "product",
+    "what": "These are oriented-PVC pressure pipes for water supply. Capacity is about 8,000 tonnes a year, which was under-used because central government buying was slow. Management now says the business is picking up, new varieties are coming, and another machine is being added for Eastern India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Capacity in place by FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We anticipate good growth for the full year in OPVC.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "8,000 tonnes of capacity is about 1% of FY26 volume of 753,907 MT.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I can say O-PVC business picking up now."
+     },
+     {
+      "doc": "T4",
+      "quote": "Currently we have got already capacity to produce around 8,000 tons annually."
+     }
+    ],
+    "watch": "Demand depends on government water-supply spending, which management itself describes as weak."
+   },
+   {
+    "name": "MOHO premium bath fittings",
+    "kind": "product",
+    "what": "MOHO is a new premium bath-fittings brand within the piping business. It is sold offline and, newly, online, where it has started receiving orders.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY27 (shown in the H1 FY27 presentation)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for MOHO.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company has launched MOHO – Premium Bath Fittings, Expanding product portfolio with stylish, quality-driven bath fittings designed to enhance modern bathroom experiences and create new growth opportunities."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have entered a new range of MOHO bath fittings, which apart from offline, we started selling online and we started getting orders online also of our MOHO bath fitting."
+     }
+    ],
+    "watch": "This is a branded consumer category where the company has no track record and has disclosed no numbers."
+   },
+   {
+    "name": "Export push into free-trade-agreement markets",
+    "kind": "geography",
+    "what": "Management has set a six-to-seven-year plan to lift exports from US$26 million to US$150 million. It is prioritising countries where India has signed free trade agreements, such as the UK, where import duty on plastic pipes has fallen to zero. The plan includes exhibitions, market staff, product certification and a packaging plant near JNPT aimed at exports.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plan stated in the July 2026 call",
+    "numbers": {
+     "revenue_cr": 221,
+     "revenue_period": "FY26 (US$26 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are aiming to reach USD150 millions in six to seven year from USD26 million.",
+     "market": "Overall, the world import trade of plastic granules alone -- just one item -- was $41 billion last year."
+    },
+    "numbers_note": "Converted at ₹85 per US$ because the documents give no conversion rate: US$26 million is about ₹221 crore and US$150 million about ₹1,275 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Today's ₹221 crore is about 1.8% of trailing sales of ₹12,294 crore. The ₹1,275 crore target would be about 10% of today's sales, but it runs six to seven years, so roughly three years out a 2–5% share is more consistent with the stated plan.",
+    "earnings_effect": "not stated; management says it will invest in exhibitions, people and certifications.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Last year our export was USD26 million overall. We are aiming to reach USD150 millions in six to seven year from USD26 million."
+     },
+     {
+      "doc": "T2",
+      "quote": "The UK is a country that entered into an FTA. The import duty on plastic pipes has now become zero."
+     }
+    ],
+    "watch": "Exports slowed in FY26 because of geopolitics and tariffs, and plastic pipes are bulky and expensive to ship."
+   },
+   {
+    "name": "Greenfield plants and capacity expansion (Bihar, Jammu, Erode, Puducherry, Malanpur)",
+    "kind": "capacity",
+    "what": "The company planned to commit about ₹1,000 crore of capex in FY27 to add about 1.10 lakh MT of annual capacity, taking total capacity to about 1.35 million MT. About 1 lakh MT of that is in piping and 10,000 MT in material handling. New units at Bihar, Jammu, Erode, Puducherry and Malanpur will be built in stages over about two years. Bihar and Jammu together are expected to exceed 50,000 MT.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced January–April 2026; work under way by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "So hopefully in after two year it may be more than 50,000 ton in both the plant together.",
+     "market": null
+    },
+    "numbers_note": "₹1,000 crore is the planned commitment, including carry-forward. The FY27 cash outflow guided in October 2026 is ₹700–750 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "1.10 lakh MT of new capacity is about 8% of the planned 1.35 million MT total. The company typically runs plants at about 70% utilisation.",
+    "earnings_effect": "Funded from internal accruals. New units raised employee costs, and management targets returns above 25% on capital employed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Work on new units at Bihar, Jammu, Erode, Puducherry and Malanpur, along with brownfield expansion at various sites is progressing as planned."
+     },
+     {
+      "doc": "T3",
+      "quote": "It'll be added by FY27 for sure. And out of the budget we're talking, 100,000 will be in piping sector only."
+     },
+     {
+      "doc": "T1",
+      "quote": "Outflow should not be more than INR700 crores to INR750 crores."
+     }
+    ],
+    "watch": "This mostly adds more of the same products while the piping industry's volume fell 10% in H1 FY27, so filling the new capacity depends on continued market-share gains."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-24",
+    "what": "Repeat Letter of Acceptance for about 2,00,000 10-kg composite LPG cylinders, valued at about ₹54 crore",
+    "customer": "Bharat Petroleum Corporation Ltd (BPCL)",
+    "value_cr": 54,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "We wish to inform that the Company has received Letter of Acceptance (LOA)"
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Letter of intent for 60,000 composite cylinders out of a 2 lakh-piece HPCL tender; value not stated",
+    "customer": "Hindustan Petroleum Corporation Ltd (HPCL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "I think HPCL has just completed one tender of 2 lakh pieces. We have got the LOI for 60,000 pieces."
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Orders for gas pipes and electrofusion fittings from three or four city gas companies; value not stated",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "We got order from 3, 4 gas companies and more orders are under negotiation."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-17",
+    "kind": "partnership",
+    "with": "Vashishtha Research Private Limited and its promoters",
+    "what": "Share subscription and shareholders agreement for a ₹5 crore investment for 25% of post-issue capital",
+    "opens": "Not stated in the documents",
+    "value_cr": 5,
+    "doc": "F004",
+    "quote": "Supreme shall invest an amount of INR 5"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Poloplast GmbH, Austria",
+    "what": "Technical collaboration for a polypropylene silent pipe system",
+    "opens": "A premium soil and waste piping system the company did not make before",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Newly launched PP silent pipe system in technical collaboration with M/s. Poloplast Gmbh of Austria has been well received in the market."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Wavin (Indian piping units)",
+    "what": "Acquisition of three piping plants with about 70,000 MT of capacity, integrated by February 2026",
+    "opens": "Additional piping capacity, more than 180 customers and some products not previously in the range",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We took over in a month of August, then we were revamping, so we get normal production only from February."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A minimum import price on suspension-grade PVC resin and the withdrawal of the customs duty exemption have put a floor under PVC prices and reduced volatility after the steep April 2026 price fall",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the Minimum Import Price on suspension-grade PVC resin and withdrawal of the customs duty exemption have helped reduce volatility."
+   },
+   {
+    "condition": "West Asia disruption pushed polyethylene prices up sharply, squeezing packaging margins because increases could not be passed on quickly",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The increase were too steep in the polythene price, because it is directly linked to crude price, then cheap supply was not able to come from Middle East."
+   },
+   {
+    "condition": "Polypropylene supply was tight because local producers diverted capacity to LPG, hurting the furniture and consumer products business",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The local supply also was affected due to less availability of polypropylene."
+   },
+   {
+    "condition": "Plastic piping industry volume fell about 10% in H1 FY27 according to raw material producers, while the company says it gained market share",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This year, first half, as per the raw material producer, it is 10% de-growth."
+   },
+   {
+    "condition": "Government Nal Se Jal (Jal Jeevan) water-supply spending remains stalled because states are not matching central funds",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We are not very optimistic of any big volume business in Nal Se Jal this year also."
+   }
+  ],
+  "summary": "Supreme is mainly a large, established piping company, and most of what is new is adjacent to that business. The new lines are gas piping systems, uPVC windows and doors, premium PP silent pipes, O-PVC, MOHO bath fittings and a wider composite-cylinder customer base, plus the integrated Wavin plants and new greenfield capacity. Gas piping is the largest new line: management sized it at around ₹600 crore for FY27, about 4–5% of trailing sales of ₹12,294 crore, though the October call did not repeat that figure and no actual revenue has been disclosed. Windows and doors is the only business truly new to the company. It is a ₹220 crore plant with ₹300–350 crore revenue potential at full use, about 2–3% of sales, and management expects better-than-average margins. Composite cylinders are under 2% of sales on capacity, and the export target of US$150 million is six to seven years out. Wavin adds about 6–7% to tonnage at similar margins. Each new item is small against a ₹13,500–14,000 crore company, which echoes the task's warning that new products in a large company may not move results much. The latest call also cut piping volume growth guidance from 15–17% to 13% and overall volume growth to about 10%, while keeping the 14–14.5% operating margin guidance. Q2 margin was only about 13% because of polymer price spikes from West Asia, and the actual revenue from every new line remains undisclosed.",
+  "nothing_new_because": null
+ }
+}

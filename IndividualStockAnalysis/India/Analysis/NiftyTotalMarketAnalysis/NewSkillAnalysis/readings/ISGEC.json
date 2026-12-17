@@ -1,0 +1,861 @@
+{
+ "symbol": "ISGEC",
+ "stamp": "11ab8e6018e1bc11f993551680ced2b9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:06",
+ "usage": {
+  "input": 102406,
+  "output": 14626,
+  "seconds": 115
+ },
+ "cost_usd": 0.702144,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7617.0,
+   "sales_prev_ttm_cr": 6286.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1850.0,
+   "sales_growth_latest_quarter": 0.09402720283855714,
+   "opm_pct": 8.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 737
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856910",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106807289",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748429",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654143",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536809",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846586",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738608",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Isgec Heavy Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442583",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on November 13, 2025.",
+    "doc_id": "106442598",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Incorporation — proposed Incorporation of a wholly-owned subsidiary company in Eswatini",
+    "doc_id": "106442658",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106442679",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — Report on Special Window for Re-lodgement of transfer request(s) of Physical Shares.",
+    "doc_id": "106444023",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461124",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — change in Management - Appointment of Mr. Manzar Abbas as Chief Information Officer (Senior Management Personnel).",
+    "doc_id": "106463353",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) taken or orders passed — Imposition of Penalty - Regulation 30",
+    "doc_id": "106464329",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106465083",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed - Imposition of Penalty - Regulation 30",
+    "doc_id": "106469177",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Acquisition — Update on Completion of Acquisition of 26% Equity of FPEL HR1 Energy Private Limited",
+    "doc_id": "106470881",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106480880",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Intimation of Imposition of Penalty",
+    "doc_id": "106484157",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Imposition of Penalty",
+    "doc_id": "106484304",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Intimation of Imposition of Penalty",
+    "doc_id": "106484371",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Intimation of Imposition of Penalty",
+    "doc_id": "106485181",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Intimation of Imposition of Penalty",
+    "doc_id": "106485182",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Capacity addition — Additional Disclosure on our earlier intimation dated November 13, 2025, for Capacity Addition- Outcome of the Board Meeting.",
+    "doc_id": "106486100",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Intimation of Imposition of Penalty",
+    "doc_id": "106490443",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on February 09, 2026.",
+    "doc_id": "106526480",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Isgec Heavy Engineering Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106526489",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526557",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526558",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526559",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106526560",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Capacity Additions",
+    "doc_id": "106526627",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Change in Management — change in Senior Management - Anup Bhargava, Chief Strategy Officer - Superannuation",
+    "doc_id": "106536512",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Update - Issuance of Standby Letter of Credit",
+    "doc_id": "106558938",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — ESG rating by CFC Finlease Private Limited",
+    "doc_id": "106561516",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Intimation of receipt of Income Tax Order under Section 143(3) of Income-tax Act",
+    "doc_id": "106571638",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106573080",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Action(s) taken or orders passed — Update on Action(s) taken or orders passed",
+    "doc_id": "106586951",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — execution of Memorandum of Understanding with The National Sugar Development Council, Federal Republic of Nigeria",
+    "doc_id": "106591749",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 01, 2026.",
+    "doc_id": "106606802",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Sale or disposal — Sale of Equity Shares in Joint Venture company resulting in change in subsidiary status.",
+    "doc_id": "106614621",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Imposition of Penalty",
+    "doc_id": "106625441",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Imposition of Penalty",
+    "doc_id": "106633452",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Isgec Heavy Engineering Limited has submitted to the Exchange about the outcome of the Board Meeting held on May 27, 2026.",
+    "doc_id": "106643585",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Isgec Heavy Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643869",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106643910",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Sale or disposal — Isgec Heavy Engineering Limited has informed the Exchange on update on sale of Equity Shares in Joint Venture Company - Transaction Completed",
+    "doc_id": "106675551",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Mr Gaurav Sharma as Senior Management Personnel w.e.f. August 03, 2026.",
+    "doc_id": "106722314",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Isgec Heavy Engineering Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106736625",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — letter sent to the shareholders holding shares in physical form regarding mandatory furnishing of PAN, KYC (including Bank Account details) and Nomination details",
+    "doc_id": "106764513",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — Change in Senior Management-Appointment",
+    "doc_id": "106780649",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation — Resignation of Ms. Radhika Arora as Chief Human Resources Officer of the company w.e.f. September 21, 2026.",
+    "doc_id": "106786409",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106786421",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — ESG rating by Crisil ESG Ratings and Analytics Limited",
+    "doc_id": "106802266",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Appointment — Appointment of Ms. Mahua Chakrabarty as Chief Human Resources Officer (Senior Management Personnel) of the Company w.e.f. October 01, 2026.",
+    "doc_id": "106804880",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Isgec Heavy Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844286",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Revision in Policy for Determination of Materiality of Events",
+    "doc_id": "106844309",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106871932",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Newspapers Publication/Advertisement",
+    "doc_id": "106877734",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Isgec Heavy Engineering is a diversified capital-goods company. Its largest segment is Industrial Projects, which builds boilers, power plants, sugar plants and distilleries, air-pollution control, material handling and similar projects and made 50% of FY26 consolidated revenue. Manufacturing of Machinery & Equipment made 38%; it covers presses, pressure vessels and heat exchangers, boiler pressure parts, castings, skids and modules, and contract manufacturing, partly through the 51% Isgec Hitachi Zosen joint venture and Eagle Press in Canada. Sugar & Ethanol made 12%, mainly through the Saraswati Sugar Mills subsidiary, with a 90%-owned 130 KLPD ethanol plant in the Philippines reported separately. Customers are mostly private-sector industrial companies in India and, increasingly, abroad; international revenue was 23% of FY26 consolidated revenue.",
+  "new": [
+   {
+    "name": "₹502 crore manufacturing capacity expansion (presses/machine building, skids and modules, castings machining, tubes and piping)",
+    "kind": "capacity",
+    "what": "The company is adding capacity across most of its manufacturing product lines. The work includes a new machine-building (presses and industrial machinery) plant at Bhartauli in Haryana, a dedicated skids-and-modules facility in the Dahej SEZ, machining facilities at its casting plants, and expansion at Rattangarh and Bawal. The first presses phase was due to start small production around September 2026. The larger phases complete between March 2027 and early 2028. Management says the programme can add about ₹1,200 crore of yearly revenue, mostly from FY28 to FY29, and is self-funded.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approvals from November 2025 (skids and modules) and February 2026 (second machine-building phase and castings machining); first machine-building phase completing September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 502,
+     "target": "about ₹1,200 crore of additional annual revenue when fully complete, 'FY29, it will be there'; less than ₹100 crore of it in FY27; manufacturing EBIT margin to be maintained at 12% to 13%; Machine Building Division revenue from about ₹400 crore to about ₹1,000 crore a year",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹502 crore is the Board-approved manufacturing total. Cumulative spend was ₹199 crore by September 2026. The machine-building phases are ₹70–73 crore and ₹218 crore, and the Dahej skids facility was revised from ₹87 crore to ₹110 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states about ₹1,200 crore of extra annual revenue by FY29. Against trailing consolidated sales of ₹7,617 crore that is about 16%.",
+    "earnings_effect": "Management expects the new revenue to earn the existing manufacturing EBIT margin of 12% to 13%, above the 5–6% project margin. Depreciation will rise as assets are commissioned, and billing from new press capacity lags 8–10 months as work in progress.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "That number certainly holds, because this INR 500 crore expansion that is ongoing, we expect it to lead to INR 1,200 crores of additional revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "Only some of that revenue will start coming into this year, very small amount, less than INR 100 crores, but the major part will start coming in from next year and the following year."
+     },
+     {
+      "doc": "T5",
+      "quote": "With both these investments, we hope to increase the revenue for the Machine Building Division from the present INR400 crores per year to about INR1,000 crores per year."
+     }
+    ],
+    "watch": "Most of the revenue depends on phases finishing in 2027–28 on schedule and on demand, about 70% of it from the automobile sector for presses, staying strong enough to fill the new shops."
+   },
+   {
+    "name": "Export push into Africa, Latin America and Southeast Asia",
+    "kind": "geography",
+    "what": "The company has made exports a central focus. It is winning project orders, such as sugar refineries, boilers and small power plants, in African and Latin American countries, and press orders in Vietnam, Thailand and Indonesia. It set up a wholly owned subsidiary in Eswatini for erection and commissioning, and it signed an MoU with Nigeria's sugar council. Standalone export revenue more than doubled in FY26, and international orders now make up 28% of the consolidated order book.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Push intensified after COVID; export revenue jumped in FY26",
+    "numbers": {
+     "revenue_cr": 1169,
+     "revenue_period": "FY26 (standalone)",
+     "share_of_sales_pct": 22,
+     "growth_pct": 120,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "management expects 'this increased level of exports to continue'",
+     "market": null
+    },
+    "numbers_note": "Growth of about 120% is computed from the stated ₹532 crore (FY25) and ₹1,169 crore (FY26). H1 FY27 standalone export revenue was ₹557 crore, up 31%, or about 18% of total income. Consolidated international revenue in FY26 was ₹1,595 crore (Rs 15,952 Mn), or 23%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports are already about 22–23% of revenue, and international orders are 28% of the ₹10,273 crore consolidated order book. The share could approach or pass 25%, but quarterly shares swing with shipping timing.",
+    "earnings_effect": "Management says international orders are a little more profitable and have better payment terms, often backed by confirmed letters of credit with forex hedged.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Export revenue during FY26 has increased to INR1,169 crores, which is about 22% of the total revenue, up from INR532 crores in the previous year."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have orders from Latin American countries, from African countries and from Southeast Asian countries."
+     },
+     {
+      "doc": "T5",
+      "quote": "Most cases, many of the cases, we are able to get LCs and therefore, international orders are a little more profitable."
+     }
+    ],
+    "watch": "Export execution faces higher freight, fewer ships and longer transit times, and competitiveness partly rests on a weak rupee."
+   },
+   {
+    "name": "Global Industrial Services and Solutions division",
+    "kind": "business_line",
+    "what": "A new division inside Industrial Projects that separates out operations and maintenance, retrofit and modernisation, services, spares and digitisation. The company did this work before, but it was overshadowed by large boiler orders. The aim is to grow a higher-margin, smaller-ticket service base.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced in the Q1 FY27 call, August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in 2 years' time, to double the existing O&M base",
+     "market": null
+    },
+    "numbers_note": "No revenue base disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give absolute figures and only aims to double the current O&M base in two years, so the division cannot be sized against ₹7,617 crore of sales.",
+    "earnings_effect": "Described as slightly higher margin than the core business.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "To give more thrust to high-potential services business, a new division has been created within the Industrial Projects business named the Global Industrial Services and Solutions division."
+     },
+     {
+      "doc": "T3",
+      "quote": "This is a relatively smaller orders, but slightly higher margin business."
+     }
+    ],
+    "watch": "No size has been given, so it is unproven whether the division becomes material."
+   },
+   {
+    "name": "Contract manufacturing for defence, nuclear, hydro and steel; nuclear-sector bids",
+    "kind": "customer_class",
+    "what": "The company is growing contract manufacturing for defence, nuclear, hydro and steel customers. It plans to use the new machine-building shops for some defence and nuclear items. It has bid for nuclear-sector products and expects orders soon. Management frames this partly as a hedge against the automobile-dependent press business.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Ongoing; highlighted in the February and August 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figures for this business.",
+    "earnings_effect": "Management says it is profitable on its own; no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Besides defense and nuclear, we are also doing some work in hydro."
+     },
+     {
+      "doc": "T5",
+      "quote": "But yes, we have bid for it and we do see some orders coming from the nuclear sector soon."
+     }
+    ],
+    "watch": "No nuclear order had been disclosed by the latest call."
+   },
+   {
+    "name": "Cavite Biofuel ethanol plant, Philippines (130 KLPD)",
+    "kind": "business_line",
+    "what": "This is the company's first overseas manufacturing operation, an ethanol distillery that began commercial production on 17 December 2025. It ran on sugarcane until April 2026 and on molasses since then, at about 65–70% capacity. A planned sale failed because the buyer could not pay, so the plant was moved back into continuing operations. Management is still looking for buyers. About ₹1,100 crore of the group's money has gone into it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned 2024; commercial production from 17 December 2025",
+    "numbers": {
+     "revenue_cr": 56,
+     "revenue_period": "Q2 FY27 (Q1 FY27: 69)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "90% kind of capacity utilization in January to March quarter; hope for 'some small amounts of positive EBITDA'",
+     "market": null
+    },
+    "numbers_note": "The ₹56 crore and ₹69 crore quarterly sales figures were stated by an analyst on the T1 call and were not contradicted by management. The segment lost ₹164 crore in H1 FY27 including interest, of which ₹41 crore was forex in Q2. Depreciation is now about ₹8–9 crore a quarter.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Quarterly sales of ₹56–69 crore, as stated on the call, are about 3–4% of quarterly consolidated sales (₹1,850 crore in the latest quarter).",
+    "earnings_effect": "Heavily loss-making: ₹164 crore loss in H1 FY27, mostly interest, depreciation and forex, plus an EBITDA loss. Management hopes for small positive EBITDA and says break-even at EBITDA level requires 80–90% utilisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the six months, the segment incurred a loss of INR 164 crores including interest."
+     },
+     {
+      "doc": "T1",
+      "quote": "The plant has been running at about 65-70% capacity, and ethanol sales are going smoothly."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we are even now looking for buyers."
+     }
+    ],
+    "watch": "Losses depend on cane availability, forex moves and reaching 90% utilisation, and a sale remains uncertain."
+   },
+   {
+    "name": "Equipment for new energy technologies (coal gasification, polysilicon/solar)",
+    "kind": "product",
+    "what": "Management says the company plays in parts of the value chain for new technologies such as coal gasification and polysilicon-to-wafer solar manufacturing. It has already received orders for equipment used in these processes.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned in the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order values or revenue figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have got orders for equipment which are used in these processes or these new technologies."
+     }
+    ],
+    "watch": "This is a single, unquantified remark and was not repeated in later calls."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-30",
+    "what": "Standalone order booking for H1 FY27 (aggregate, not a single order)",
+    "customer": null,
+    "value_cr": 4844,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Order booking for the six months is excellent at INR 4,844 crores, and standalone orders in hand as on September 30, 2026 are at an all-time high of INR 8,757 crores."
+   },
+   {
+    "date": "2025-12-31",
+    "what": "Standalone orders booked in the December 2025 quarter (aggregate)",
+    "customer": null,
+    "value_cr": 1426,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "The stand-alone orders booked during the December 2025 quarter are INR1,426 crores compared to INR1,290 crores in the quarter ending December 2024."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Export orders booked in Q1 FY27, including sugar refinery orders (aggregate)",
+    "customer": null,
+    "value_cr": 750,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "This quarter, for example, we booked more than INR 750 crores of orders from export markets."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Isgec Hitachi Zosen orders booked in H1 FY27, mostly export (aggregate)",
+    "customer": null,
+    "value_cr": 678,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During these six months, orders of INR 678 crores total."
+   }
+  ],
+  "order_book": {
+   "value_cr": 10273,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Consolidated orders in hand as on September 30, 2026 is INR 10,273 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-16",
+    "kind": "mou",
+    "with": "National Sugar Development Council, Federal Republic of Nigeria",
+    "what": "MoU to provide technical support for developing sugar plants in Nigeria",
+    "opens": "A possible route to sugar-plant project work in Nigeria, part of the Africa export push",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "entered into a Memorandum of Understanding with the National Sugar Development Council, Federal Republic of Nigeria, for providing technical support in relation to the development of sugar plants in Nigeria"
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "acquisition",
+    "with": "Isgec Eswatini (Proprietary) Limited (new wholly owned subsidiary)",
+    "what": "Incorporation of a subsidiary to carry out erection and commissioning of a plant in Eswatini",
+    "opens": "A local presence for executing an African project",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "received an intimation confirming the successful incorporation of its wholly owned subsidiary, lsgec Eswatini (Proprietary) Limited."
+   },
+   {
+    "date": "2025-12-04",
+    "kind": "acquisition",
+    "with": "FPEL HR1 Energy Private Limited",
+    "what": "Acquisition of 26% equity alongside a solar power purchase agreement (completed 17 December 2025)",
+    "opens": "Solar power supply for the company's own use; not a new business line",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "regarding execution of the Solar Power Purchase Agreement and the Share Subscription and Shareholders' Agreement for acquisition of 26% equity share capital of FPEL HR1 Energy Private Limited."
+   },
+   {
+    "date": "2026-06-25",
+    "kind": "joint_venture",
+    "with": "Sumitomo SHI FW Energia Oy",
+    "what": "Sale of 25% of the boiler-engineering JV to the partner, cutting the company's stake from 51% to 26%; the JV becomes an associate",
+    "opens": "Nothing new; it reduces the company's holding while the JV continues",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "Consequently, the Company's shareholding in the JV Company stands reduced from 51% to 26%."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong domestic demand across product lines plus healthy export enquiries",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The domestic market is strong across all our product lines, and we also have a healthy level of export inquiries from customers in Latin America and Africa."
+   },
+   {
+    "condition": "Weaker Indian rupee improves export competitiveness",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The weaker Indian rupee is supporting our competitiveness in export markets."
+   },
+   {
+    "condition": "Higher input costs (steel, copper, aluminium, nickel) from Middle East conflicts, on mostly fixed-price orders",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "However, the cost of some materials has risen because of the ongoing conflicts in the Middle East, and this is having a small adverse effect on profitability."
+   },
+   {
+    "condition": "Shipping disruption: delays, fewer ships and containers, higher freight",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Shipping and logistics for exports and imports have seen delays, reduced availability of ships and containers, and sharply higher freight rates and surcharges."
+   },
+   {
+    "condition": "Firm sugar prices benefit the Saraswati Sugar Mills subsidiary, though low cane availability limits volumes",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "except in the case of sugar, sugar prices have gone up substantially."
+   }
+  ],
+  "summary": "The main new thing at Isgec is a self-funded ₹502 crore manufacturing capacity expansion, centred on a new presses and machine-building plant and a dedicated skids-and-modules facility. Management says it can add about ₹1,200 crore of yearly revenue by FY29, roughly 16% of today's ₹7,617 crore trailing sales, at the 12–13% manufacturing EBIT margin. Less than ₹100 crore of that arrives in FY27. The second is a sharp export push into Africa, Latin America and Southeast Asia: export revenue more than doubled to ₹1,169 crore in FY26 (about 22% of revenue), and international orders are 28% of a record ₹10,273 crore order book; management calls these orders a little more profitable. Smaller additions include a new services division (O&M, retrofits, spares, digitisation), contract manufacturing for defence, nuclear and hydro, and equipment for new energy technologies; none of these is sized. Against these, the Philippines ethanol plant is a drag: it lost ₹164 crore in H1 FY27, it is still for sale, and its recovery depends on reaching 90% utilisation. Helped by the order book, management raised its FY27 standalone revenue growth guidance from 10–12% to 15–17%. Still unproven are the timely completion of the 2027–28 phases, demand to fill the new capacity, and how input-cost and freight pressure affects fixed-price orders.",
+  "nothing_new_because": null
+ }
+}

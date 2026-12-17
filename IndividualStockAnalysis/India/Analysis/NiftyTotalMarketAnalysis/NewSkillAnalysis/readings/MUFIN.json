@@ -1,0 +1,595 @@
+{
+ "symbol": "MUFIN",
+ "stamp": "54b39a9e95be3751e041654797b173a0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:45",
+ "usage": {
+  "input": 52953,
+  "output": 11087,
+  "seconds": 87
+ },
+ "cost_usd": 0.433552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 282.0,
+   "sales_prev_ttm_cr": 201.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 87.0,
+   "sales_growth_latest_quarter": 0.6415094339622642,
+   "opm_pct": 20.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 1074
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863993",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106757936",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655113",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106849162",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737899",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Mufin Green Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444562",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444568",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Outcome of Board Meeting — Board meeting held on November 20, 2025.",
+    "doc_id": "106450871",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Board meeting held on December 16, 2025.",
+    "doc_id": "106469675",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Agreements — Agreements",
+    "doc_id": "106499186",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106509442",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Committee meeting held on February 03, 2026.",
+    "doc_id": "106517853",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106528181",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534154",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Mufin Green Finance Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534173",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539195",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Press Release — a press release dated March 01, 2026, titled \"Mufin Green Finance Limited Empanelled with Government of Assam to Offer Instant Loans\".",
+    "doc_id": "106547720",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — Clarification of Press Release dated March 1, 2026",
+    "doc_id": "106549148",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Mufin Green Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633943",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Release for Financial Results\".",
+    "doc_id": "106634181",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106668417",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Mufin Green Finance Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736966",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766772",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Mr Sumit Garg as Head of Strategy designated as Senior Management Personnel and Mr. Prakash L Pogaku as Chief Compliance Officer of the company w.e.f. September 02, 2026.",
+    "doc_id": "106766796",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — intimation of business responsibility and sustainability report for FY2026",
+    "doc_id": "106771738",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Clarification regarding meeting timing in the disclosure dated September 11, 2026",
+    "doc_id": "106779991",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — listing of Foreign currency denominated bonds on India International Exchange (IFSC) Limited",
+    "doc_id": "106787808",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Mufin Green Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847963",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Grant of Authorised Dealer Category II License by Reserve Bank of India, Foreign Exchange Department",
+    "doc_id": "106859177",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mufin Green Finance is an RBI-registered NBFC that started as a lender for electric vehicles and solar. It is moving to digital lending with recovery built into the loan. At September 30, 2026 its loan book (AUM) was ₹1,766.07 crore, split by AUM rather than by sales: Mediclaim (health-insurance premium) financing 38.9%, Salary Saathi payroll-linked loans to Rajasthan and Assam government employees 5.1%, MSME, corporate and other loans 36.9%, and climate (EV and solar) financing 19.1%. Climate financing is being deliberately run down. Its income is mainly interest: ₹86.18 crore in Q2 FY27 and about ₹282 crore of sales over the last four quarters.",
+  "new": [
+   {
+    "name": "Mediclaim (health insurance premium) financing, branded BimaPay",
+    "kind": "business_line",
+    "what": "The company pays the full health-insurance premium to the insurer at checkout, and the customer repays in monthly instalments. If the customer defaults, the policy can be cancelled and the refund set off against the loan. It is integrated with more than 10 insurers and disbursed 45,178 such loans in Q2 FY27. It is already the largest segment and the main reason for the pivot away from climate lending.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Went live in FY2025-26. T1 says there was 'not a single rupee of disbursement' when it started.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 56.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In May 2026 (T3): 'we are targeting ₹1,000 crore in that segment alone in FY2026-27', with 50 to 60% of total AUM and ₹1,500 crore of FY27 disbursements. T1 does not restate this target.",
+     "market": "T1 cites 31% YoY growth in retail health premiums and expects the premium financing market to grow 20 to 25% a year. T3 says the general insurance market is more than ₹3 lakh crore."
+    },
+    "numbers_note": "AUM was ₹686.90 crore (38.9% of AUM) at Sep-26. This is a share of the loan book, not of revenue. Growth of 56.2% is Q1 FY27 disbursement (₹247.08 crore) against Q1 FY26. The segment's share of AUM fell from 42.3% in Jun-26 to 38.9% in Sep-26, which is behind the 50 to 60% target set in T3.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "It is already 38.9% of AUM (₹686.90 crore of ₹1,766.07 crore), with an 18 to 24% yield. On that basis it is very likely well above a quarter of interest income. Management targets ₹1,000 crore of AUM in this segment against a ₹2,500 crore total AUM target for FY27.",
+    "earnings_effect": "Higher margin than the legacy book. Management puts return on assets above 7 to 8%, against 2 to 2.5% for EV and solar, with near-zero NPAs. Company ROA rose to about 4% from about 1.5% in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our digital lending business comprises Mediclaim Financing, with an AUM of ₹686.90 crores, and Salary Saathi, with an AUM of ₹90.61 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Looking at Return on Assets by product: EV and Solar generate approximately 2 to 2.5%; Salary Saathi, 4 to 5%; and Mediclaim Financing, more than 7 to 8%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, around 50 players are replicating that product."
+     }
+    ],
+    "watch": "Competition is now 'a pricing war', with about 50 players copying the product, and the segment's AUM share slipped last quarter, so yields and growth may not hold."
+   },
+   {
+    "name": "Salary Saathi – payroll-linked loans to state government employees",
+    "kind": "customer_class",
+    "what": "These are personal loans to Rajasthan and Assam government employees. Customers apply through the state HRMS portal, and EMIs are deducted from the state treasury before salary is paid. AUM grew from ₹26.40 crore in Mar-26 to ₹90.61 crore in Sep-26. Q2 FY27 disbursements were ₹65.79 crore. More states are in discussion.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched February 2026. Assam went live in March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 72.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In T3, management said it expects the segment 'to scale multifold in FY2026-27'. No figure was given.",
+     "market": "T3: 'approximately 18 lakh government employees' in the two integrated states."
+    },
+    "numbers_note": "Growth of 72.2% is QoQ disbursement growth in Q2 FY27 (₹38.20 crore to ₹65.79 crore). AUM grew 1.7× in the quarter. The 5.1% figure is a share of AUM, not of revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is 5.1% of AUM today and grew 1.7× in one quarter. Further states (Maharashtra, Chhattisgarh, Meghalaya, Goa) are in discussion, but its 12 to 20% yield is below Mediclaim's. No AUM or revenue target is stated, so a mid-single to high-single digit share of sales is the reasonable reading.",
+    "earnings_effect": "Management states ROA of 4 to 5%. That is above the EV book (2 to 2.5%) but below Mediclaim, with near-zero NPA expected because of deduction at source.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This product was launched only in February 2026 and has already reached 5.1% of our total AUM."
+     },
+     {
+      "doc": "T3",
+      "quote": "Importantly, EMI deductions happen directly from the state treasury before the salary is credited to the employee."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are in ongoing discussions with Maharashtra, Chhattisgarh, Meghalaya, and Goa for further expansion."
+     }
+    ],
+    "watch": "Growth depends on new state MoUs and technical integrations; the Assam arrangement began only as a provisional LoI through partner InstaPe."
+   },
+   {
+    "name": "Arthum channel – earned-wage loans to contract workers",
+    "kind": "business_line",
+    "what": "The company has taken a 20% stake in Arthum, a workforce ERP platform that sits between contractors and their workers. It will lend about one-month advances against wages already earned. Repayment is taken from a wallet before the balance of salary reaches the worker. Management says the product is now launching, and the presentation calls it the new channel for FY28.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Described as 'now launching' in November 2026. P1 labels it 'NEW CHANNEL FOR FY28'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Speaking of Arthum-type short-tenure products, management said: 'Monthly disbursements could reach ₹1,200 to 1,500 crores.' Pricing will be about 3 to 5% per month.",
+     "market": "T1: 'approximately ₹20,000 to 30,000 crores paid out every month' to contract workers."
+    },
+    "numbers_note": "No disbursement or revenue figures yet. The cost of the 20% stake in Arthum is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives an aspirational disbursement figure and a market size but no AUM, revenue or timeline. With 3 to 5% monthly pricing, the effect on sales could be large or small, and the documents do not allow sizing.",
+    "earnings_effect": "Not stated directly. Management says short-tenure products need 'continuous fund flow rather than a large book' and that profitability will rise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Another product is through Arthum, a workforce platform in which we have taken a 20% stake."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will offer pricing of approximately 3 to 5% per month."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is a very large industry, with approximately ₹20,000 to 30,000 crores paid out every month."
+     }
+    ],
+    "watch": "There is no lending track record yet in a segment where, management concedes, other lenders have tried at high rates, and it relies on a third-party PPI wallet and contractor adoption."
+   },
+   {
+    "name": "Life insurance premium financing",
+    "kind": "product",
+    "what": "This extends the premium-financing model from health insurance to life insurance. Management says there are some hurdles but plans to go live in about a month, and claims it would be the only player in that ecosystem.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced on the November 10, 2026 call, with go-live expected in about a month.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size, target or market figure is given for life-insurance financing.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We began with health insurance, and we are now entering life insurance."
+     },
+     {
+      "doc": "T1",
+      "quote": "There are some hurdles, but we plan to go live in about a month."
+     }
+    ],
+    "watch": "It is not yet live, and management itself cites unspecified hurdles."
+   },
+   {
+    "name": "Authorised Dealer Category-II (forex) licence",
+    "kind": "partnership",
+    "what": "The RBI's Foreign Exchange Department granted the company an AD-II licence to undertake permissible foreign exchange activities. The company applied directly rather than through the usual FFMC route. It plans to build lending-related products around the licence but has not described any yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "RBI approval around Dhanteras, early November 2026. Disclosed to exchanges on 2026-11-13.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Our vision is to build lending-related products and innovative solutions around this licence.'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No products, revenue or targets are stated for the licence.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "Foreign Exchange Department, has granted, Authorised Dealer Category-II (AD-II) Licence to Mufin Green Finance Limited"
+     },
+     {
+      "doc": "T1",
+      "quote": "Our vision is to build lending-related products and innovative solutions around this licence."
+     }
+    ],
+    "watch": "A licence with no stated product or business plan may add little to sales for some time."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-30",
+    "kind": "partnership",
+    "with": "Union Bank of India and Wint Wealth",
+    "what": "New lenders: a ₹25 crore term loan and a ₹100 crore NCD facility.",
+    "opens": "PSU bank funding and wider retail NCD access at a lower cost of funds.",
+    "value_cr": 125.0,
+    "doc": "P2",
+    "quote": "Union Bank and Wint Wealth added as new lenders (Jun-26) with a ₹25.00 Cr Term Loan and ₹100.00 Cr NCD facility."
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "partnership",
+    "with": "Finnish Fund for Industrial Cooperation Ltd (FinFund)",
+    "what": "A finance agreement for a loan facility of up to US$12 million. This is about ₹102 crore at an assumed ₹85 per US$, since the filing gives no rate.",
+    "opens": "Long-term DFI funding, tied to climate lending.",
+    "value_cr": 102.0,
+    "doc": "F005",
+    "quote": "for the financial facility up to the sum of USD 12,000,000 (United States Dollars Twelve Million)."
+   },
+   {
+    "date": "2026-09-11",
+    "kind": "partnership",
+    "with": "Investors in USD bonds listed on India INX (ECB framework)",
+    "what": "Allotment of up to US$6 million of senior, rated, listed USD bonds under the ECB framework. This is about ₹51 crore at an assumed ₹85 per US$.",
+    "opens": "A new offshore bond funding channel.",
+    "value_cr": 51.0,
+    "doc": "F021",
+    "quote": "aggregating up to USD 6,000,000/- (United States Dollar Six Million only)"
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "partnership",
+    "with": "IDBI Bank and South Indian Bank",
+    "what": "New term loans of ₹24.55 crore and ₹9.79 crore.",
+    "opens": "More bank lenders, which supports the target of a cost of borrowing below 10.5%.",
+    "value_cr": 34.34,
+    "doc": "P1",
+    "quote": "IDBI Bank ₹24.55 Cr and South Indian Bank ₹9.79 Cr term loans (Sep-26)."
+   },
+   {
+    "date": "2026-11-10",
+    "kind": "acquisition",
+    "with": "Arthum (workforce ERP platform)",
+    "what": "A 20% equity stake.",
+    "opens": "Earned-wage lending to contract workers through Arthum's ERP and a PPI wallet.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Another product is through Arthum, a workforce platform in which we have taken a 20% stake."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "licence",
+    "with": "Reserve Bank of India, Foreign Exchange Department",
+    "what": "Grant of an Authorised Dealer Category-II licence.",
+    "opens": "Permissible foreign-exchange activities and planned lending-related products around them.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Foreign Exchange Department, has granted, Authorised Dealer Category-II (AD-II) Licence to Mufin Green Finance Limited"
+   },
+   {
+    "date": "2026-03-03",
+    "kind": "mou",
+    "with": "Government of Assam (via partner InstaPe Synergies Pvt Ltd)",
+    "what": "A Letter of Intent for provisional empanelment to offer salary-linked credit to Assam government employees. The MoU follows once integration is complete.",
+    "opens": "A second state for Salary Saathi.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "has issued a Letter of Intent (LoI) to the Company’s partner InstaPe Synergies Pvt Ltd"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "More than 10 insurance companies",
+    "what": "Checkout integrations for Mediclaim premium financing.",
+    "opens": "Point-of-sale distribution of premium-financing loans without branches.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In Mediclaim financing, we are integrated with more than 10 insurance partners."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Credit Saison",
+    "what": "A direct-assignment (DA) sale of Mediclaim loans. CRISIL assessed a 1% ± 0.25% loss given default.",
+    "opens": "Off-balance-sheet funding of the Mediclaim book.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "for the DA transaction we recently completed with Credit Saison"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Retail health insurance premiums are growing fast, and many first-time buyers prefer to pay monthly.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "industry data indicates year-on-year growth of 31% in retail health insurance premiums, and 40 to 45% of first-time buyers opt for monthly payments."
+   },
+   {
+    "condition": "GST on health insurance has been cut to zero, widening the buyer base for premium financing.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Another growth driver is that GST on health insurance has now been reduced to zero."
+   },
+   {
+    "condition": "Many lenders have copied premium financing, turning it into price competition.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It becomes a pricing war, not a product war."
+   },
+   {
+    "condition": "Heightened cyber attacks on digital lenders are forcing costly security spending.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Digital lenders are being targeted by hackers, and data is being compromised."
+   },
+   {
+    "condition": "Easier interest rates are lowering the company's borrowing cost.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "As rates have improved, our cost of borrowing has reduced to 11.17%."
+   }
+  ],
+  "summary": "Mufin is remaking itself from an EV and solar lender into a digital lender, and most of what matters is new. Mediclaim premium financing, launched in FY26, is already ₹686.90 crore, or 38.9% of the ₹1,766 crore loan book. Salary Saathi payroll loans, launched February 2026, are ₹90.61 crore, or 5.1%, and grew 1.7× in Q2 FY27. Together these two products, with ROAs management puts at 7 to 8% and 4 to 5% against 2 to 2.5% on EV loans, have lifted company ROA to about 4% and H1 FY27 PAT to ₹29.07 crore, up 185.8%. Further out sit the Arthum earned-wage channel for contract workers (a 20% stake, pricing of 3 to 5% a month, targeted for FY28), life-insurance premium financing (expected to go live within about a month), and a newly granted RBI AD-II forex licence. None of these three has revenue figures, so they cannot be sized against the ₹282 crore of trailing sales. The latest call does not repeat the May guidance of ₹80 to 90 crore FY27 PAT, and Mediclaim's AUM share fell to 38.9% rather than moving toward the 50 to 60% target. Still unproven: Mediclaim yields under 'a pricing war' with about 50 copycats, the pace of new state integrations, the remaining legacy EV losses (about ₹25 crore of 'pain'), and the untested contract-worker lending.",
+  "nothing_new_because": null
+ }
+}

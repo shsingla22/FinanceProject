@@ -1,0 +1,571 @@
+{
+ "symbol": "JAYNECOIND",
+ "stamp": "c0ca60e48e42671d441d91c8edd74998",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:11",
+ "usage": {
+  "input": 96263,
+  "output": 11376,
+  "seconds": 88
+ },
+ "cost_usd": 0.612572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8002.0,
+   "sales_prev_ttm_cr": 6762.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2194.0,
+   "sales_growth_latest_quarter": 0.23189219539584505,
+   "opm_pct": 20.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 629
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Board meeting held on December 05, 2025.",
+    "doc_id": "106461799",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — : This is in continuation to our letter dated 5th December, 2025 and pursuant to the provisions of Regulations 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), we wish to inform you that the duly authorized Committee of Directors at its meeting held today i.e., Saturday, 6th December, 2025, has inter-alia cons",
+    "doc_id": "106462427",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Board meeting held on January 17, 2026.",
+    "doc_id": "106499910",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Press Release — a press release dated January 17, 2026, titled \"Press Release- Financial Results for the quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106499948",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Board meeting held on January 17, 2026.",
+    "doc_id": "106499991",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Signing of Memorandum of Understanding (MOU) with the Government of Maharashtra'.",
+    "doc_id": "106507381",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Agreements — Memorandum of Understanding with Ministry of Steel, GoI",
+    "doc_id": "106527625",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Jayaswal Neco Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529471",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Jayaswal Neco Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599648",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 24, 2026.",
+    "doc_id": "106599651",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Press Release on Financial Results for the FY ended 31 March 2026\".",
+    "doc_id": "106599711",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — Convening an extra-ordinary general meeting of the Company on 21st May 2026 through video conferencing/ other audio visual means.",
+    "doc_id": "106599731",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106600507",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600511",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106627879",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Change in Management — change in Management_Senior Management Personnel",
+    "doc_id": "106691966",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106692115",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Jayaswal Neco Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701517",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Press Release — a press release dated July 17, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended 30th June,2026\".",
+    "doc_id": "106701556",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates : Intimation of convening of Annual General Meeting on Saturday, 12 th September 2026",
+    "doc_id": "106701577",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106750613",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Press Release — a press release dated September 04, 2026, titled \"Press Release on \"Clarification regarding Media Reports concerning DATASEL S.R.L., Italy.\".",
+    "doc_id": "106770120",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106771631",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — General Updates: Reply to NSE letter dated 4 September 2026 on Spurt in volume.",
+    "doc_id": "106771663",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates on earlier intimation dated 25th April, 2026",
+    "doc_id": "106804917",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Appointment — Appointment of Rana Das as Senior Management Personnel of the company w.e.f. October 01, 2026.",
+    "doc_id": "106804970",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Jayaswal Neco Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820067",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Financial Results for the quarter and half year ended 30th September 2026\".",
+    "doc_id": "106820075",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Newspaper Clipping- Special Window for Transfer and Dematerialisation ('Demat\") ofPhysical Shares pursuant to Regulation 30 of SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015 and SEBI Circular No. HO/38/13/11(2)2026-MIRSDPOD/I/3750/2026 dated 30 January, 2026.\".",
+    "doc_id": "106831888",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106862712",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jayaswal Neco Industries is an integrated alloy steel maker based at Siltara, Raipur, with captive iron ore mines in Chhattisgarh and a foundry business. The Steel Plant Division sells pellets, sponge iron, pig iron, billets, alloy steel bars, wire rods and bright bars, mainly to automotive and engineering customers. It earned ₹6,611 crore in FY 2025-26, about 93% of the ₹7,132 crore revenue from operations. The Castings Division sells pipes, manhole covers and automotive, engineering and construction castings and earned ₹520 crore, about 7%. Its mines supply 100% of its iron ore needs.",
+  "new": [
+   {
+    "name": "New 1.5 MnTPA straight-grate pellet plant for outside sale",
+    "kind": "capacity",
+    "what": "The Board approved a second 1.50 MnTPA pellet plant at Siltara, with a 2.0 MnTPA iron ore wet grinding system and a new raw material handling system. Its output is meant mainly for sale to other steelmakers, not for the company's own use. The plant would turn the surplus captive iron ore fines from the expanded Chhotedongar mine into a product it can sell. Financial closure and approval from all existing lenders were announced in October 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 24 April 2026; financial closure announced 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "24 Months of Construction Period commencing from the date of first drawdown of the Term Debt",
+     "market": "Indian iron ore pellets market projected to reach US$ 10,080.2 million by 2030, growing at a CAGR of 7.1% during 2024–2030"
+    },
+    "numbers_note": "The investment amount is cut off in the filings available, so capex is null. At 85 per US$, the stated pellet market is about ₹85,700 crore by 2030. As of October 2026 the first drawdown of term debt had not yet happened.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant adds 1.5 MnTPA of capacity. That roughly doubles the existing pellet plant, which produced 13,69,506 MT in FY 2025-26 at about 90% utilisation. No selling price or revenue target is stated, and construction runs 24 months from a drawdown that had not yet happened in October 2026, so the plant could contribute for at most part of the next three years.",
+    "earnings_effect": "Management says captive feedstock will support improved margins and create an additional revenue stream. It also says that industry-wide pellet underutilisation and competition are weighing on margins.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Principally the production is meant for Outside Sale."
+     },
+     {
+      "doc": "R1",
+      "quote": "represents a key growth initiative to maximise value from surplus captive iron ore, improve resource utilisation and create an additional revenue stream."
+     },
+     {
+      "doc": "F025",
+      "quote": "we hereby inform you that the Company has achieved financial closure and has received approval from all the existing lenders for the said project."
+     }
+    ],
+    "watch": "This would be a new merchant-sale business: construction has not started, and margins could be squeezed by industry pellet overcapacity."
+   },
+   {
+    "name": "Blast furnace, DRI and Chhotedongar mine capacity expansions",
+    "kind": "capacity",
+    "what": "Three capacities were raised in FY 2025-26. Blast furnace capacity went from 0.75 to 1.00 MnTPA, DRI from 0.27 to 0.35 MnTPA, and the Chhotedongar iron ore mine from 2.95 to 6.00 MnTPA. This came after the blast furnace capital repair in FY 2024-25. Record steel sales of 7,23,744 MT followed, and revenue rose 19% to ₹7,132 crore.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "FY 2025-26",
+    "numbers": {
+     "revenue_cr": 7132,
+     "revenue_period": "FY 2025-26 (whole company)",
+     "share_of_sales_pct": null,
+     "growth_pct": 19,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The revenue and growth figures are for the whole company. The documents do not separate how much of the growth came from the added capacity.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "These expansions are the core steel business, which earned ₹6,611 crore, about 93% of FY 2025-26 revenue. Trailing four-quarter sales rose to ₹8,002 crore from ₹6,762 crore.",
+    "earnings_effect": "Management attributes the 41% rise in EBITDA to ₹1,341 crore to higher volumes, efficiencies and a better product mix. The EBITDA margin was about 19%.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Blast Furnace production capacity enhanced from 0.75 MnTPA to 1.00 MnTPA."
+     },
+     {
+      "doc": "R1",
+      "quote": "steel sales reached an all-time high of 7,23,744 MT, representing a growth of 28% over the previous best."
+     }
+    ],
+    "watch": "Part of the FY 2025-26 growth was a recovery from the 84-day blast furnace shutdown in FY 2024-25, so growth from here depends on new capacity."
+   },
+   {
+    "name": "PLI Scheme 1.2 specialty steel capacity augmentation",
+    "kind": "capacity",
+    "what": "The company signed an MoU with the Ministry of Steel to take part in the Production Linked Incentive scheme for specialty steel. It commits ₹45.08 crore of investment in its existing steelmaking facilities. In return it must raise alloy steel rolled-long product output step by step, reaching 80,000 TPA by FY 2029-30, and it can claim annual incentives.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "MoU signed 9 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45.08,
+     "target": "Committed Enhancement in the Annual Production of 18,000 TPA, 30,000 TPA, 55,000 TPA & 80,000 TPA respectively in the Financial Years 26-27, 27-28, 28-29 and 29-30",
+     "market": null
+    },
+    "numbers_note": "The incentive amount is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "55,000 TPA committed for FY 2028-29 is about 8% of FY 2025-26 rolled product sales of 7,17,583 MT. Rolled products are only part of total sales, so the share of total sales would be lower than that.",
+    "earnings_effect": "The incentive income is not quantified. The capex is small at ₹45.08 crore.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "committing investments in its existing Steel making facilities for Rs. 45.08 Crores with Committed Enhancement in the Annual Production of 18,000 TPA, 30,000 TPA, 55,000 TPA & 80,000 TPA respectively in the Financial Years 26-27, 27-28, 28-29 and 29-30."
+     }
+    ],
+    "watch": "The incentive depends on meeting the committed volumes each year and on claims being approved."
+   },
+   {
+    "name": "Proposed 2.0 MnTPA integrated steel plant at Gadchiroli",
+    "kind": "capacity",
+    "what": "The company signed an MoU with the Government of Maharashtra to set up a 2.0 MnTPA integrated steel plant in Gadchiroli district. That would be twice its existing 1 MnTPA Raipur plant. No investment amount, timeline or financing is stated.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "MoU signed January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "If built, the plant would be large against the 1 MnTPA existing plant. No cost, schedule or step beyond the MoU is given, so it cannot be sized within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Signed an MoU with the Government of Maharashtra to establish a 2.0 MnTPA integrated steel plant in Gadchiroli district, reinforcing JNIL's commitment to capacity expansion, technological advancement and sustainable long-term value creation."
+     }
+    ],
+    "watch": "This is only an MoU: a project of this size would need very large funding against net worth of ₹2,841 crore."
+   },
+   {
+    "name": "Defence products and ammunition licence",
+    "kind": "business_line",
+    "what": "The annual report lists industrial and defence products, including ferrous valves and defence equipment, among the Group's four sectors. It mentions an ammunition manufacturing licence, and the company showcased defence products at Advantage Vidarbha 2026. The documents do not say whether this business sits in the listed company or in group company NSSL, which a non-executive director runs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The text refers to 'the Group', so this may not belong to the listed company.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order, capex or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Manufacturing ferrous valves and defence equipment while expanding capabilities through the securing of Crucial Ammunition Manufacturing Licence for regulated ammunition production in accordance with national security and quality standards."
+     }
+    ],
+    "watch": "It is unclear whether this belongs to JNIL or to promoter group entities."
+   },
+   {
+    "name": "104 MW group-captive solar power",
+    "kind": "partnership",
+    "what": "The company signed a non-binding term sheet to invest about ₹40.97 crore of equity in Waaree Group solar SPVs. The SPVs would supply 104 MWAC of solar power to the Steel Plant Division and the Chhotedongar mine. Its Automotive Castings Division already buys 5.36 MW of group-captive solar power. This lowers power costs rather than adding sales.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Term sheet April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40.97,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹40.97 crore is an equity investment in the SPVs, not plant capex by the company.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost item that generates no sales.",
+    "earnings_effect": "Management says it will reduce grid dependence and manage power tariff volatility. The castings solar supply has already resulted in cost savings. No amount is stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company has executed Non-binding Term Sheet with Waaree Group entity for investing in equity of around Rs. 40.97 Crores in one or more tranches in its proposed Special Purpose Vehicle(s) for setting up solar power project(s) for supplying to Steel Plant Division & Chhotedongar Iron Ore Mines of the Company."
+     }
+    ],
+    "watch": "The term sheet is non-binding and the savings are not quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-09",
+    "kind": "mou",
+    "with": "Ministry of Steel, Government of India",
+    "what": "Participation in PLI Scheme 1.2 for specialty steel under the capacity augmentation option",
+    "opens": "Production-linked incentives on added alloy steel rolled-long output up to 80,000 TPA by FY 2029-30",
+    "value_cr": 45.08,
+    "doc": "F007",
+    "quote": "the Company has entered into a Memorandum of Understanding (MOU) on 9th February, 2026 at New Delhi with the MoS, GOI for participating in the PLI Scheme 1 .2 for Specialty Steel."
+   },
+   {
+    "date": "2026-01-24",
+    "kind": "mou",
+    "with": "Government of Maharashtra",
+    "what": "MoU to establish a 2.0 MnTPA integrated steel plant in Gadchiroli",
+    "opens": "A possible second integrated steel site that would double capacity",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Signed an MoU with the Government of Maharashtra to establish a 2.0 MnTPA integrated steel plant in Gadchiroli district, reinforcing JNIL's commitment to capacity expansion, technological advancement and sustainable long-term value creation."
+   },
+   {
+    "date": "2026-04-25",
+    "kind": "partnership",
+    "with": "Waaree Group entity",
+    "what": "Non-binding term sheet for an equity investment in solar SPVs under the group captive structure",
+    "opens": "104 MWAC of captive solar power for the steel plant and the Chhotedongar mine",
+    "value_cr": 40.97,
+    "doc": "F014",
+    "quote": "the Company has executed Non-binding Term Sheet with Waaree Group entity for investing in equity of around Rs. 40.97 Crores in one or more tranches in its proposed Special Purpose Vehicle(s) for setting up solar power project(s) for supplying to Steel Plant Division & Chhotedongar Iron Ore Mines of the Company."
+   },
+   {
+    "date": "2025-11-01",
+    "kind": "partnership",
+    "with": "AMPYR Renewable Energy Resources 12A Pvt. Ltd.",
+    "what": "5.36 MW group-captive solar supply to the Automotive Castings Division",
+    "opens": "Lower power cost at the Butibori foundry",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Automotive Castings Division, Butibori, Nagpur has been procuring 5.36 MW solar power since November 2025 from ‘AMPYR Renewable Energy Resources 12A Pvt. Ltd.’ under Group Captive Multi-consumer approach."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Safeguard duties were reintroduced and domestic steel prices recovered from January 2026",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Prices declined sharply during the latter part of 2025 due to excess supply conditions before recovering from January 2026, supported by the reintroduction of safeguard duties and higher coking coal costs."
+   },
+   {
+    "condition": "Indian steel demand growth is projected at 9-10% in FY 2026-27 on government infrastructure spending",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Looking ahead, demand growth is projected to strengthen to 9–10% in FY 2026–27, driven by a significant increase in government budgetary allocations towards steel-intensive sectors such as roads, railways and infrastructure."
+   },
+   {
+    "condition": "Elevated coking coal costs are pressuring input costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Looking ahead, margins are expected to improve modestly in FY 2026–27, supported by safeguard duties that provide price support, although elevated coking coal costs are likely to continue exerting pressure on input costs."
+   },
+   {
+    "condition": "Pellet industry underutilisation and competition are weighing on margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Capacity additions supported higher production, although underutilisation in several regions and increased competition continued to weigh on margins."
+   },
+   {
+    "condition": "The West Asia conflict has raised energy prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The prices of Brent crude oil and LNG have increased by 55% and 90%, respectively, since the beginning of the conflict."
+   }
+  ],
+  "summary": "Most of Jayaswal Neco's recent growth comes from doing more of the same: larger blast furnace, DRI and mine capacities after the blast furnace repair. Those expansions lifted FY 2025-26 revenue 19% to ₹7,132 crore and EBITDA 41% to ₹1,341 crore. Trailing four-quarter sales reached ₹8,002 crore, and the latest quarter was up 23.2% at a 20% margin. The one genuinely new revenue line is a second 1.5 MnTPA pellet plant meant mainly for outside sale, using surplus captive ore. It reached financial closure in October 2026, but construction takes 24 months from a term-debt drawdown that had not yet happened, and no revenue, price or capex figure is available to size it. Smaller steps are the PLI specialty steel commitment (₹45.08 crore for up to 80,000 TPA more output by FY 2029-30) and group-captive solar power, which cuts costs rather than adding sales. A 2.0 MnTPA Gadchiroli plant exists only as an MoU, and a defence and ammunition licence is mentioned at group level without figures. On earnings, refinancing cut borrowing costs from 17.5% to 12.5% on the new NCDs. Safeguard duties and strong domestic demand help, while coking coal costs and pellet overcapacity are the main risks.",
+  "nothing_new_because": null
+ }
+}

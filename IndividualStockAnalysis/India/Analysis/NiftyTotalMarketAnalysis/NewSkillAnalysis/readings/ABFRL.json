@@ -1,0 +1,815 @@
+{
+ "symbol": "ABFRL",
+ "stamp": "dd9d91061eea65766b44402c9d32a37f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:06:30",
+ "usage": {
+  "input": 124909,
+  "output": 11653,
+  "seconds": 91
+ },
+ "cost_usd": 0.732696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8420.0,
+   "sales_prev_ttm_cr": 7733.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2030.0,
+   "sales_growth_latest_quarter": 0.024217961654894093,
+   "opm_pct": 0.3,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 764
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856536",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742143",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645232",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528026",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437505",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847949",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733256",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106463201",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — Penalty Imposition.",
+    "doc_id": "106465997",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471438",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106473968",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106484246",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106484335",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106503487",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Transaction comprising further capital investments in Wrogn Private Limited (\"Wrogn\") through a combination of primary infusion and secondary transaction by Aditya Birla Digital Fashion Ventures limited (\"ABDFVL\"), a wholly owned subsidiary of the Company.",
+    "doc_id": "106510047",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — Change in senior management personnel of the Company",
+    "doc_id": "106511046",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Resignation — Resignation of Senior Management Personnel of the company w.e.f. April 30, 2026.",
+    "doc_id": "106511054",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Aditya Birla Fashion and Retail Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106522043",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026, for the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106522062",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026.",
+    "doc_id": "106522108",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Appointment of Mr Arun Kumar Adhikari as Independent Director of the company w.e.f. May 19, 2026.",
+    "doc_id": "106522191",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Reappointment of Ms Preeti Vyas as Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106522192",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Reappointment of Mr Yogesh Chaudhary as Independent Director of the company w.e.f. March 17, 2026.",
+    "doc_id": "106522193",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation of two Wholly Owned Subsidiaries.",
+    "doc_id": "106522273",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'General Updated'.",
+    "doc_id": "106527926",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting - Changes in Key Managerial Personnel / Senior Managerial Personnel",
+    "doc_id": "106565245",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Appointment — Appointment of Mr Suraj Bahirwani as CEO (Designate) - Pantaloons of the company w.e.f. April 01, 2026.",
+    "doc_id": "106565271",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Appointment — Appointment of Mr Marco Agnolin as CEO - OWND! and SMP of the company w.e.f. April 06, 2026.",
+    "doc_id": "106565272",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Appointment — Appointment of Mr Nikhil Modha as Chief Financial Officer (Designate) & SMP of the company w.e.f. April 01, 2026.",
+    "doc_id": "106565273",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Retirement — Retirement",
+    "doc_id": "106565274",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Resignation — Resignation of Mr. Pankaj Sood as Non- Executive Director - Nominee Director of the company w.e.f. April 02, 2026.",
+    "doc_id": "106578473",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — acquisition of additional shares in Indivinity Clothing Retail Private Limited.",
+    "doc_id": "106632968",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Newspaper advertisement for Special Window for re-lodgment of transfer requests of physicalshares.",
+    "doc_id": "106633661",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Aditya Birla Fashion and Retail Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639421",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release for Q4 & FY26.",
+    "doc_id": "106639562",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Aditya Birla Digital Fashion Ventures Limited, a wholly owned subsidiary of the Company, has increased its stake in its subsidiary, Bewakoof Brands Private Limited, by 10.02% through a secondary share purchase.",
+    "doc_id": "106657758",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106663394",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Pronouncement of Order by Hon ble National Company Law Tribunal, Mumbai Bench, regarding the Scheme of Amalgamation amongst Jaypore E-Commerce Private Limited, TG Apparel & Decor Private Limited and Aditya Birla Fashion and Retail Limited and their respective Shareholders and Creditors.",
+    "doc_id": "106684787",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — Certified copy of order passed by Hon'ble NCLT regarding Scheme of Amalgamation amongst Jaypore E-Commerce Private Limited, TG Apparel & Decor Private Limited and Aditya Birla Fashion and Retail Limited and their respective Shareholders and Creditors",
+    "doc_id": "106694021",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106711051",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — Letter to the Shareholders - Integrated Annual Report for the Financial Year 2025-26.",
+    "doc_id": "106720969",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Aditya Birla Fashion and Retail Limited has submitted to the Exchange Unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106733122",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Outcome of the Board Meeting",
+    "doc_id": "106733206",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — Press Release for the quarter ended June 30, 2026",
+    "doc_id": "106733268",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Shareholding increase in step-down subsidiary - Pratyaya E-Commerce Private Limited",
+    "doc_id": "106745685",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — the Chairman's Speech at the 19th Annual General Meeting of the Company.",
+    "doc_id": "106756083",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — incorporation of a step-down subsidiary.",
+    "doc_id": "106783056",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Aditya Birla Digital Fashion Ventures Limited ( ABDFVL ), a wholly owned subsidiary of the Company, has increased its stake in its subsidiary, Imperial Online Services Private Limited, thereby making it a wholly owned subsidiary of ABDFVL.",
+    "doc_id": "106783730",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Aditya Birla Fashion and Retail Limited has submitted to the Exchange about the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106847795",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106847891",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106854479",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Retirement — completion of the second term of Mr. Sunirmal Talukdar as an Independent Director of the Company",
+    "doc_id": "106854482",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015'.",
+    "doc_id": "106867672",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — grant of Employee Stock Options",
+    "doc_id": "106885429",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aditya Birla Fashion and Retail sells apparel and accessories to Indian consumers through 1,268 stores (about 7.8 million sq. ft.) and online. Its segments in H1 FY27 (consolidated revenue ₹4,056 crore) were: the Pantaloons segment (the Pantaloons masstige/value department store format plus the OWND! value format), ₹2,344 crore or about 58% of sales; Ethnic Businesses (designer-led brands such as Sabyasachi, Tarun Tahiliani and Masaba, and premium ethnic brands TCNS, Tasva and Jaypore), ₹970 crore or about 24%; TMRW, a portfolio of acquired digital-first brands, ₹464 crore or about 11%; and Others, mainly luxury retail (The Collective, mono-brand stores and Galeries Lafayette), ₹316 crore or about 8%. In the latest quarter the business was loss-making: Q2 FY27 revenue was ₹2,030 crore, EBITDA ₹67 crore and PAT a loss of ₹376 crore.",
+  "new": [
+   {
+    "name": "TMRW digital-first brands portfolio",
+    "kind": "business_line",
+    "what": "TMRW is a portfolio of acquired online-first fashion brands, including Bewakoof, Nobero, TIGC and an associate stake in WROGN. ABFRL has been buying out minority holders and is building a store network of more than 150 stores including WROGN. It is now about 11% of sales and still loss-making. Management plans a large separate fundraise for it.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Incubated and scaled over the last 4 to 5 years, per the Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": 464,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 11.4,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "20% plus revenue growth; FY29-30 is when the portfolio is expected to become profitable; capital raise 'close to INR1,000 crores' / '$100 million to $150 million' in the next 12 months",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹464 crore of ₹4,056 crore in H1 FY27. Management also cited a run rate of ₹1,500 crore, which appears to include WROGN. In May 2026 (T3) management said TMRW was 'adequately funded' with ₹800 crore of cash; by November (T1) it said TMRW needs to raise about ₹1,000 crore (US$100-150 million, about ₹850-1,275 crore at 85 per US$).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "H1 FY27 annualises to about ₹930 crore, about 11% of the ₹8,420 crore trailing sales. Compounding at the guided 20%+ for three years gives roughly ₹1,600 crore, which would stay in the 10-25% band.",
+    "earnings_effect": "The segment is loss-making, with Q2 FY27 EBITDA of -16.8% (versus -27.9% a year earlier), and losses are narrowing. Management does not expect profitability until FY29-30, and the business consumes cash.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We will need to raise capital there close to INR1,000 crores or probably little more, little less."
+     },
+     {
+      "doc": "T2",
+      "quote": "We expect TMRW to continue to be on 20% plus revenue growth rate for the year."
+     },
+     {
+      "doc": "T2",
+      "quote": "We've said several times, FY29 is the year where we expect TMRW to sort of come."
+     }
+    ],
+    "watch": "Growth slowed to 10-11% in FY27 against the guided 20%+, and the business depends on an external capital raise that is not yet done."
+   },
+   {
+    "name": "OWND! value-fashion format",
+    "kind": "product",
+    "what": "OWND! is a low-price, Gen Z-focused value fashion store format. It was rebranded from Style Up in 2025 and given a separate management team. It has grown to 90 stores and its revenue is rising 55-58% a year. It sits inside the Pantaloons segment and lowers that segment's margin.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Rebranded and launched as OWND! in Q2 FY26; the earlier format had run for about 2 to 2.5 years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year, we are looking at 20 to 30 or at best 30, 35 stores",
+     "market": "a market where there are multiple players between 300 to 1,000 stores"
+    },
+    "numbers_note": "Revenue is not disclosed. In Q1 FY27 OWND contributed about 2-2.5 points of the Pantaloons segment's 10% growth on a ₹1,094 crore base.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "From the stated figures, about ₹25 crore of incremental quarterly revenue at 55% growth implies roughly ₹70 crore a quarter now, about 3% of sales. Sustained 50%+ growth for three years would take it toward 5-10%.",
+    "earnings_effect": "It is in an investment phase and stores are only about breaking even, which is pulling the Pantaloons segment margin down. Management said the format will probably not be profitable until at least FY29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Turning to OWND, the business delivered a strong 58% Y-o-Y revenue growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the best reflection would be store profitability, where we're just about breaking even."
+     }
+    ],
+    "watch": "Format economics are unproven in a highly competitive value segment, and management says it is not yet 'pressing the pedal'."
+   },
+   {
+    "name": "Galeries Lafayette luxury department store",
+    "kind": "partnership",
+    "what": "ABFRL opened India's first Galeries Lafayette, a 90,000 sq. ft. luxury department store in Mumbai, in partnership with the French retailer. It carries about 250 brands, of which 70% are new to India. A Delhi store is targeted within 2-3 years.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commenced operations in November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "this business may start with INR150 crores, INR200 crores over a period of time will grow; about 20% store profitability",
+     "market": null
+    },
+    "numbers_note": "Store capex was stated as about ₹125-130 crore, and total capital employed as ₹150-200 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated starting revenue of ₹150-200 crore is about 2% of ₹8,420 crore. Growth of that store plus a possible Delhi store could take it toward 2-5%.",
+    "earnings_effect": "It is currently loss-making and has dragged the Others segment's margin to 7.6% in Q2 FY27 from 24.7% a year earlier. Combined with The Collective it is expected to break even in H2 FY27, with a steady-state target of 15-20% store margin.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So this business may start with INR150 crores, INR200 crores over a period of time will grow."
+     },
+     {
+      "doc": "T4",
+      "quote": "In steady-state model, we expect the store to make between close to 15% to 20% in first 2, 3 years on the revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "What I would say is between our The Collective business and Galeries Lafayette, we expect to break even, if not in the -- at least in the second half of this year at a total level, which is a combined level."
+     }
+    ],
+    "watch": "Management has declined to give a revenue run rate, and profitability depends on a single-store ramp-up."
+   },
+   {
+    "name": "Tasva men's occasion wear",
+    "kind": "product",
+    "what": "Tasva is a premium men's wedding and occasion-wear brand. It had about ₹200 crore of revenue in FY26 and is growing 30-35% with double-digit like-for-like growth across 92 stores. ABFRL put ₹175 crore into it through a rights issue. A womenswear extension is being considered.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Positive like-for-like growth for eight consecutive quarters as of Q1 FY27",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 2.4,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "add 25, 30 stores this year; profitability at 'between INR400 crores to INR500 crores' of revenue, expected in FY28",
+     "market": null
+    },
+    "numbers_note": "The 2.4% share is ₹200 crore set against FY26 sales of ₹8,177 crore. The ₹175 crore rights issue in May 2026 is an equity infusion, not capex.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹200 crore growing 30-35% a year reaches about ₹440-500 crore in three years, roughly 4-5% of sales, which matches management's ₹400-500 crore breakeven scale.",
+    "earnings_effect": "Loss-making today and in an investment phase. Cash breakeven is expected in FY28, and intrinsic gross margins are described as very good.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We're still at about 200-odd crores last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think double of where we are, between INR400 crores to INR500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "With a network of 92 stores, Tasva remains focused on gaining market share in men's occasion wear, supported by its growing brand visibility and improving consumer acceptance."
+     }
+    ],
+    "watch": "Breakeven needs revenue to roughly double, in an ethnic market hit by subdued wedding seasons."
+   },
+   {
+    "name": "Sabyasachi corporatization and UAE subsidiary",
+    "kind": "geography",
+    "what": "Sabyasachi Calcutta LLP was corporatized into Sabyasachi India Limited, with ABFRL taking about 51% for about ₹5.10 crore. Sabyasachi India Limited then set up a UAE retail subsidiary, which gives the designer brand a vehicle for an international store. The brand already delivers more than ₹100 crore a quarter.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Corporatization approved August 8, 2026; UAE subsidiary incorporated September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹5.10 crore is the equity infusion for about 51%. No international revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figure for international revenue or store plans.",
+    "earnings_effect": "Not stated. The designer-led portfolio is described as 'very profitable'.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "approved its capitalization through infusion of ~ Rs. 5.10 crore for ~51% of the equity share capital of Sabyasachi India Limited."
+     },
+     {
+      "doc": "F040",
+      "quote": "has incorporated a wholly owned subsidiary ‘Sabyasachi Retail FZ-LLC’ in Ras Al Khaimah, United Arab Emirates."
+     }
+    ],
+    "watch": "No international revenue or store opening has yet been reported."
+   },
+   {
+    "name": "Quick commerce channel for TMRW brands",
+    "kind": "technology",
+    "what": "ABFRL is building central quick-commerce capability for TMRW brands and is testing it in some cities. It also sells through third-party quick-commerce platforms.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under testing as of the Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures.",
+    "earnings_effect": "Not stated. Management says unit economics and inventory distribution are still being evaluated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We're testing in some of the cities to figure out does the quick commerce also drives demand in that category, and we're finding some positive traction."
+     }
+    ],
+    "watch": "Management says it will not rush into this, and the unit economics are unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-05",
+    "kind": "partnership",
+    "with": "Galeries Lafayette",
+    "what": "Partnership to run a 90,000 sq. ft. luxury department store in Mumbai",
+    "opens": "Luxury department-store retail in India",
+    "value_cr": 130,
+    "doc": "T5",
+    "quote": "Additionally, in partnership with Galeries Lafayette, ABFRL unveiled its first India store in Kala Ghoda, Mumbai, spanning 90,000 square feet."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "acquisition",
+    "with": "Wrogn Private Limited",
+    "what": "Additional 2.53% stake for about ₹6.57 crore plus about ₹35.81 crore of preference shares (OCRPS), through TMRW",
+    "opens": "A larger stake in the WROGN brand within the TMRW portfolio",
+    "value_cr": 42.38,
+    "doc": "F008",
+    "quote": "This comprises of acquisition of additional stake of 2.53% in Wrogn (on fully diluted basis) against an aggregate amount of ~INR 6.57 Cr."
+   },
+   {
+    "date": "2026-05-20",
+    "kind": "acquisition",
+    "with": "Indivinity Clothing Retail Private Limited (Tasva)",
+    "what": "Rights issue subscription raising the holding from 85.54% to 89.29%",
+    "opens": "Growth funding for Tasva",
+    "value_cr": 175,
+    "doc": "F025",
+    "quote": "has allotted 3,65,19,197 equity shares by way of rights issue for a total consideration aggregating to ~₹ 175 crore to the Company on Wednesday, May 20, 2026."
+   },
+   {
+    "date": "2026-06-08",
+    "kind": "acquisition",
+    "with": "Bewakoof Brands Private Limited",
+    "what": "TMRW bought an additional 10.02%, taking its holding to 99.03%",
+    "opens": "Near-full ownership of Bewakoof",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "TMRW has acquired an additional 10.02% equity shareholding in Bewakoof on June 08, 2026."
+   },
+   {
+    "date": "2026-08-08",
+    "kind": "acquisition",
+    "with": "Sabyasachi India Limited",
+    "what": "Corporatization of Sabyasachi Calcutta LLP, with ABFRL taking about 51% for about ₹5.10 crore",
+    "opens": "A corporate vehicle for the Sabyasachi brand, including international expansion",
+    "value_cr": 5.1,
+    "doc": "F036",
+    "quote": "approved its capitalization through infusion of ~ Rs. 5.10 crore for ~51% of the equity share capital of Sabyasachi India Limited."
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "acquisition",
+    "with": "Pratyaya E-Commerce Private Limited",
+    "what": "TMRW bought an additional 6.21%, taking its holding to 93.79%",
+    "opens": "Higher ownership of a TMRW brand",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "purchased an additional 6.21% equity shares of its subsidiary Pratyaya E-Commerce Private Limited"
+   },
+   {
+    "date": "2026-09-17",
+    "kind": "acquisition",
+    "with": "Imperial Online Services Private Limited",
+    "what": "TMRW bought an additional 15.62%, making it wholly owned",
+    "opens": "Full ownership of a TMRW brand",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "acquired an additional 15.62% equity stake in its subsidiary, Imperial Online Services Private Limited"
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "acquisition",
+    "with": "Jaypore E-Commerce Private Limited and TG Apparel & Decor Private Limited",
+    "what": "Amalgamation of two wholly owned subsidiaries into ABFRL, sanctioned by the NCLT in July 2026",
+    "opens": "Internal consolidation of the premium ethnic portfolio",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "The Scheme provides for the merger of Amalgamating Company 1 and Amalgamating Company 2 with the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material cost inflation of 4-5%, only partly passed on to customers, with about a 100 basis point gross margin hit for Pantaloons",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But overall, if I were to look at, it's been about 4%-5% kind of cost inflation that the businesses experience."
+   },
+   {
+    "condition": "Festive calendar shift into Q3 and a subdued wedding season",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the Y-o-Y performance was influenced by the shift in festive calendar, including Pujo into Q3 this year, along with a subdued wedding season."
+   },
+   {
+    "condition": "Intense competition in value retail, which is the segment OWND! competes in",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Value retail continues to experience high competitive intensity"
+   },
+   {
+    "condition": "Structural rise in rental and manpower costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Rental and manpower costs face structural pressures"
+   },
+   {
+    "condition": "GST raised from 12% to 18% on higher-end ethnic wear",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "On the higher end of ethnic wear, the GST, as you know, has increased from 12% to 18%."
+   }
+  ],
+  "summary": "ABFRL's new businesses are largely those it has built or bought over the last 4-5 years: the TMRW digital-brands portfolio, the OWND! value format, Galeries Lafayette, Tasva, and an expanding designer-led ethnic platform. TMRW is already significant at about 11% of sales and could reach 10-25% on its guided 20%+ growth. It is still loss-making, at -16.8% EBITDA in Q2 FY27, with profitability not expected before FY29-30. In the latest call (T1) management said TMRW needs to raise about ₹1,000 crore, a change from May (T3), when it called TMRW adequately funded with ₹800 crore. OWND! is growing 58% across 90 stores but is only about at store breakeven. Galeries Lafayette is expected to start at ₹150-200 crore of revenue, about 2% of sales, and Tasva (about ₹200 crore) needs ₹400-500 crore of revenue to turn profitable by FY28. Together these businesses are the main source of growth but also the main drag on earnings: consolidated EBITDA fell to ₹67 crore in Q2 FY27, and standalone net cash has turned into ₹318 crore of net debt. Whether they reach their profitability targets, and whether the TMRW fundraise happens, is still unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -102,7 +102,7 @@ From the documents:
 - *call of 4 Nov 2026* — “But as explained that drought condition in Maharashtra, high inflation due to West Asian countries struggle and fight, there is some pressure on the sales.”
 - *call of 4 Nov 2026* — “So, we don't have a direct threat of that lab-grown diamond for our business, except that 4%, 5%.”
 
-**Across the industry** (Gems, Jewellery And Watches): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Gems, Jewellery And Watches): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

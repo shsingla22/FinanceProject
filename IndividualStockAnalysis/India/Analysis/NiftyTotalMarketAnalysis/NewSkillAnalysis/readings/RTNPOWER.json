@@ -1,0 +1,268 @@
+{
+ "symbol": "RTNPOWER",
+ "stamp": "4f0c6417d2bba45268471647eff314b7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:20:15",
+ "usage": {
+  "input": 88080,
+  "output": 4004,
+  "seconds": 33
+ },
+ "cost_usd": 0.4324,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3018.0,
+   "sales_prev_ttm_cr": 3145.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 703.0,
+   "sales_growth_latest_quarter": 0.07492354740061158,
+   "opm_pct": 14.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 938
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Updates — 'Disclosures under Regulation 7(1)(b) of Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106453239",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — RattanIndia Power Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512801",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Earnings Update for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106512816",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Submission of Unaudited financial results (standalone and consolidated) of RattanIndia Power Limited ( Company ) for the quarter and nine months ended December 31, 2025 along with Limited Review Report of the Statutory Auditor, thereon, in machine readable format.",
+    "doc_id": "106518139",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106571872",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015.'.",
+    "doc_id": "106571909",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — disclosures received from the Trusts as per SEBI Exemption order dated September 12, 2025",
+    "doc_id": "106608394",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — RattanIndia Power Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612769",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — the earning updates.",
+    "doc_id": "106612795",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — RattanIndia Power Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709654",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Earning Updates",
+    "doc_id": "106709662",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — release of Non Disposal Undertaking (NDU) on the shares of the Company.",
+    "doc_id": "106711447",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 26, 2026.",
+    "doc_id": "106757460",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Change in Management — appointment of Statutory Auditors of the Company at the 19th Annual General Meeting.",
+    "doc_id": "106792330",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106806301",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — RattanIndia Power Limited has submitted to the Exchange, the financial results (standalone and consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106836226",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Earnings Update for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106836236",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RattanIndia Power owns and runs a single coal-fired plant: the 1,350 MW Amravati Thermal Power Plant in Maharashtra. Power generation and supply make up 100% of its turnover. 1,200 MW of the plant's output is sold under a 25-year long-term power purchase agreement with the Maharashtra state distribution company MSEDCL, and a surplus 28 MW is sold on the Indian Energy Exchange. In FY 2025-26 consolidated revenue from operations was ₹2,991 crore, down from ₹3,284 crore, and net profit was ₹52.44 crore. Sales over the four quarters to September 2026 were ₹3,018 crore, against ₹3,145 crore in the four quarters before.",
+  "new": [
+   {
+    "name": "Merchant sale of surplus power on the Indian Energy Exchange",
+    "kind": "customer_class",
+    "what": "Since January 2024 the company has sold the 28 MW of Amravati capacity that is not contracted to MSEDCL on the Indian Energy Exchange on a short-term basis. In FY 2025-26 it exported 22.19 million units this way and earned ₹16.38 crore, on top of its revenue under the long-term contract. It is the company's only sale outside the MSEDCL contract, but it is capped by the small uncontracted capacity.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "January 2024",
+    "numbers": {
+     "revenue_cr": 16.38,
+     "revenue_period": "FY 2025-26",
+     "share_of_sales_pct": 0.55,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share of sales is our own division of ₹16.38 crore by FY 2025-26 revenue from operations of ₹2,991 crore; the documents do not state it.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹16.38 crore is about 0.5% of trailing sales of ₹3,018 crore. The volume sold is tied to 28 MW of uncontracted capacity, about 2% of the plant's 1,350 MW, so even full use of that capacity keeps this small.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has, since January 2024, also been selling its surplus uncontracted capacity of 28 MW on the Indian Energy Exchange on a short-term basis, and exported 22.19 MU of power through the Exchange during FY 2025-26."
+     },
+     {
+      "doc": "R1",
+      "quote": "Sold 22.19 Million Units (MUs) of electricity through the power exchange, generating additional revenue of 16.38 crore, over and above the revenue earned under the long-term PPA."
+     }
+    ],
+    "watch": "Exchange prices and the availability of extra coal beyond the fuel supply agreement decide whether this sale is worthwhile, and the volume cannot grow past the 28 MW of uncontracted capacity."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Lower power tariff reduced revenue in FY 2025-26 even though generation rose.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The year-on-year decline was largely on account of lower power tariff"
+   },
+   {
+    "condition": "The national thermal plant load factor fell to about 65% from 70% as demand growth slowed and renewable capacity grew quickly.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s average thermal Plant Load Factor moderated to around 65% in FY 2025-26, from 70% a year earlier, reflecting softer demand growth alongside the rapid pace of renewable capacity addition."
+   },
+   {
+    "condition": "Peak power demand reached new all-time highs in April and May 2026.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "new all-time highs of 256.1 GW and then 270.82 GW were recorded in April and May 2026 respectively, in the opening months of FY 2026-27, met without any shortfall"
+   },
+   {
+    "condition": "The Revised SHAKTI Policy, 2025 lets holders of existing fuel supply agreements draw coal beyond their contracted quantity.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Separately, the Revised SHAKTI Policy, 2025 now allows existing Fuel Supply Agreement holders — including your Company — to draw additional coal beyond their normal Annual Contracted Quantity, a further avenue for securing supply."
+   },
+   {
+    "condition": "The finances of state distribution companies are improving, which should mean more reliable payments to generators.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "this improvement in DISCOM liquidity and payment discipline should, over time, translate into steadier receivables and fewer payment defaults."
+   }
+  ],
+  "summary": "Almost nothing at RattanIndia Power is genuinely new. It is still a single 1,350 MW coal plant at Amravati that sells nearly all its power to MSEDCL under a long-term contract. The only extension of the business is the sale of 28 MW of uncontracted capacity on the Indian Energy Exchange, which began in January 2024. That sale earned ₹16.38 crore in FY 2025-26, about 0.5% of sales, and capacity limits it to a few percent of sales at most. The company says it is evaluating acquisitions, distressed-asset resolutions and partnerships, but no step toward any of them is recorded, so they are not counted here. Industry conditions are mixed: lower tariffs and a weaker national thermal load factor hurt revenue, which fell from ₹3,284 crore to ₹2,991 crore, while record peak demand and extra coal access under the SHAKTI policy help. The largest open item is not a new business but the regulatory Change in Law claims against MSEDCL: ₹876.84 crore has been received, the balance is still being processed, and MSEDCL has appealed the related APTEL order to the Supreme Court.",
+  "nothing_new_because": null
+ }
+}

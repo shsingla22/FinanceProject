@@ -1,0 +1,263 @@
+{
+ "symbol": "LALITHAA",
+ "stamp": "0cc20706716e0fef77df01843464ec38",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:36",
+ "usage": {
+  "input": 19628,
+  "output": 4900,
+  "seconds": 41
+ },
+ "cost_usd": 0.176512,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 26081.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 7020.0,
+   "sales_growth_latest_quarter": 0.07503828483920372,
+   "opm_pct": 6.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 366
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-14",
+    "title": "Investor presentation",
+    "doc_id": "106779959",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Sub: Disclosure under Regulation 30(5) of Securities andExchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106758481",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — Disclosure under regulation 8(2) of SEBI PIT",
+    "doc_id": "106760463",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'opening of new store'.",
+    "doc_id": "106768070",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Lalithaa Jewellery Mart Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106779145",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Press Release - Unaudited Financial Results for the Quarter ended June 30, 2026\".",
+    "doc_id": "106779955",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'Lalithaa Jewellery Mart Limited inaugurates 66th showroom in Mayiladuthurai, Tamilnadu and management commentary on unaudited Q1 FY2027 financial results.'.",
+    "doc_id": "106780885",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Lalithaa Jewellery Mart Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855746",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Updates — 'Inaguration of new show rooms'.",
+    "doc_id": "106879129",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Updates — 'Inaguration of newshowrooms'.",
+    "doc_id": "106879800",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Updates — 'Inaguration of 71st Showroom at Kumbakonam, Tamilnadu'.",
+    "doc_id": "106885808",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Amalgamation/Merger — Amalgamation/Merger. Scheme of amalgamation with wholly owned subsidiary companies namely Centigrade Apparels Private Limited and Asita Jewellery Manufacturing Private Limited with Lalithaa Jewellery Mart Limited",
+    "doc_id": "106886210",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Inauguration of 72nd Showroom of the Company at Hosur, Tamilnadu'.",
+    "doc_id": "106886300",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lalithaa Jewellery Mart is a jewellery retailer based in Chennai. It sells gold, silver and diamond jewellery to mass-market and value-conscious buyers across Tamil Nadu, Andhra Pradesh, Telangana, Karnataka and Puducherry. In FY26 gold jewellery made up 92% of revenue, silver jewellery 7%, and others (silverware and diamond jewellery) 1%. FY26 revenue was about ₹25,024 crore. Tier II and III cities gave 62% of revenue in Q1 FY27, and large plus medium format stores give 89% of revenue. The store count has grown from 65 at the September 2026 presentation to 72 by 14 December 2026, and most products are made by its own karigars (craftsmen).",
+  "new": [
+   {
+    "name": "Expansion of studded gold (diamond-studded) jewellery",
+    "kind": "product",
+    "what": "Management lists expanding the studded gold jewellery business as a key strategy going forward. Diamond jewellery today sits inside an 'Others' bucket that was only 1% of FY26 revenue. The documents describe no specific step taken so far, such as capacity, a target or a launch.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated as a forward strategy in the September 2026 investor presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no separate figure for studded jewellery. Diamond jewellery is grouped with silverware in an 'Others' category that was 1% of FY26 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing point is that diamond jewellery plus silverware was 1% of FY26 revenue (about ₹25,024 crore). No target, capacity or investment is stated, so there is nothing to size the expansion by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expansion of studded gold jewellery business"
+     },
+     {
+      "doc": "P1",
+      "quote": "Others (Includes silverware and diamond jewellery)"
+     }
+    ],
+    "watch": "This is only a stated intent with no investment, product launch or numbers disclosed, and it starts from a 1% base."
+   },
+   {
+    "name": "Silverware and lower-value product ranges to offset high gold prices",
+    "kind": "product",
+    "what": "The company says it will expand silverware and other product ranges so it can offer lower-value products as gold prices rise. Silver jewellery is already sold and made up about 7% of FY26 revenue. Silverware sits in the 1% 'Others' bucket. The documents describe the move as a response to gold-price inflation rather than as an entirely new business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Silver is an existing category; the expansion is stated as a forward strategy in the September 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand in silverware and other product ranges to provide lower value products to mitigate hike in gold prices",
+     "market": null
+    },
+    "numbers_note": "The 7% share is for silver jewellery in FY26, read from the revenue-mix chart (92% gold / 7% silver / 1% others). Silverware specifically falls within the 1% 'Others' category. No rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Silver jewellery is already about 7% of FY26 revenue and silverware is part of a 1% bucket. The documents give no target or growth rate for the expanded range.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expand in silverware and other product ranges to provide lower value products to mitigate hike in gold prices"
+     },
+     {
+      "doc": "P1",
+      "quote": "Others (Includes silverware and diamond jewellery)"
+     }
+    ],
+    "watch": "Lower-value products may not offset weaker gold-jewellery volumes, and the documents do not show whether silver is growing faster than gold."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-14",
+    "kind": "acquisition",
+    "with": "Centigrade Apparels Private Limited and Asita Jewellery Manufacturing Private Limited (wholly owned subsidiaries)",
+    "what": "The Board approved, on 11 November 2026, a scheme to merge two wholly owned subsidiaries into the listed company. Asita Jewellery Manufacturing was acquired in 2024, the same year a new manufacturing facility opened in Kancheepuram district.",
+    "opens": "This is an internal restructuring that folds subsidiaries, including the 2024-acquired jewellery manufacturer Asita, into the parent. It does not open a new business; the documents do not describe Centigrade Apparels' activities.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Scheme of amalgamation with wholly owned subsidiary companies namely Centigrade Apparels Private Limited and Asita Jewellery Manufacturing Private Limited with Lalithaa Jewellery Mart Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Regulation (GST, BIS hallmarking and HUID) is shifting jewellery demand from unorganised jewellers to organised chains.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Regulatory measures such as GST, hallmarking and HUID are accelerating the shift towards organised players"
+   },
+   {
+    "condition": "Organised retail chains are expected to keep gaining market share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Organised retail chains are expected to continue gaining share over the next few years"
+   },
+   {
+    "condition": "The South India jewellery market is put at ₹5,026 bn in FY26 and ₹6,200–6,600 bn by FY30E per Crisil, with opportunity in Tier II and III cities where the company is concentrated.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Large, growing and under penetrated market with strong opportunities across South Indian states, especially in Tier II and Tier III cities"
+   },
+   {
+    "condition": "Rising gold prices make jewellery less affordable. The company is responding with lower-value products. It says customer advances and creditors naturally hedge about 54.6% of its ₹10,407 crore gold inventory.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Expand in silverware and other product ranges to provide lower value products to mitigate hike in gold prices"
+   }
+  ],
+  "summary": "Very little at Lalithaa Jewellery Mart is genuinely new. It is a South Indian gold-jewellery retailer, with 92% of FY26 revenue from gold, and it is growing mainly by opening more stores of the same kind: from 65 stores in September 2026 to 72 by mid-December 2026, including two in Karnataka, a state where it already operated. The only new directions are two stated strategies. The first is expanding studded (diamond) gold jewellery, which today sits in a 1% 'Others' bucket. The second is pushing silverware and other lower-value ranges to cope with high gold prices; silver jewellery is already about 7% of sales. Neither comes with a target, investment figure or revenue disclosure, so their potential share of the roughly ₹25,000–26,000 crore sales base cannot be sized from the documents. The December 2026 amalgamation of two wholly owned subsidiaries, including the 2024-acquired manufacturer Asita, is internal restructuring rather than a new business. The more important near-term issue is profitability: Q1 FY27 revenue rose 26% year-on-year, but EBITDA margin fell to 6.2% from 9.2% and profit after tax fell 22%. Neither the presentation nor the press release excerpts give a reason for the fall.",
+  "nothing_new_because": null
+ }
+}

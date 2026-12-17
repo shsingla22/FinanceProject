@@ -1,0 +1,496 @@
+{
+ "symbol": "INDIASHLTR",
+ "stamp": "64f58dd6de246764f80e482f7f81b5a1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:33",
+ "usage": {
+  "input": 138620,
+  "output": 7205,
+  "seconds": 61
+ },
+ "cost_usd": 0.69858,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1683.0,
+   "sales_prev_ttm_cr": 1361.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 450.0,
+   "sales_growth_latest_quarter": 0.2195121951219512,
+   "opm_pct": 42.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 698
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855168",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743681",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613157",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532178",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437548",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847836",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728706",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106451730",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates- Receipt of request for reclassification from Promoter and Promoter Group category to Public category",
+    "doc_id": "106469461",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106492715",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates- Receipt of request for reclassification from Promoter Group category to Public category",
+    "doc_id": "106513950",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — India Shelter Finance Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524955",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 07, 2026.Other Agendas1. Approval of issuance of Non-Convertible Debenture (NCD s)2. Approval for Re-classification of Promoter/Promoter Group to Public category",
+    "doc_id": "106524958",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Press release on financial and operational performance of the company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106525056",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — approval of Raising of funds through issuance of NCDs",
+    "doc_id": "106525074",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Submission of application to the stock exchanges seeking approval for the Reclassification of Promoter/Promoter Group from Promoter/Promoter Group category to \"Public category",
+    "doc_id": "106528294",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — intimation of withdrawal of request for reclassification of certain entities from \"Promoter Group\" category to \"Public\" category",
+    "doc_id": "106551444",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Intimation of Details of compliance officer and RTA'.",
+    "doc_id": "106583830",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Outcome of Board Meeting — India Shelter Finance Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607268",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Press Release — a press release dated May 02, 2026, titled \"Press release for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106607308",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106634000",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — fixation of record date for the purpose of final dividend",
+    "doc_id": "106662233",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106669711",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — dispatch of physical letters to shareholders under Regulation 36(1)(b) of SEBI(LODR) Regulations, 2015.",
+    "doc_id": "106669797",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Communication for Tax Deduction at Source (TDS) on dividend to shareholders '.",
+    "doc_id": "106671447",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Reclassification of certain individuals/entities from promoter/promoter group to public category",
+    "doc_id": "106675664",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Details of compliance officer and RTA under Regulation 6(1) and 7(1) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106685828",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Issue of Securities — issue of NCDs",
+    "doc_id": "106703852",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — India Shelter Finance Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728552",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106728683",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Details of Compliance Officer and RTA of the Company'.",
+    "doc_id": "106808208",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — appointment of Mr. Surendra Kumar Sihag as Chief - Strategy & Customer Excellence, Senior Management Personnel of the company.",
+    "doc_id": "106840056",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — corrigendum for the appointment of Mr. Surendra Kumar Sihag as President & Chief - Strategy & Customer Excellence of the company w.e.f. November 02, 2026.",
+    "doc_id": "106840772",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — India Shelter Finance Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847472",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Investor Press Release on the Financial and Operational Performance of the Company for the quarter and half-year ended September 30, 2026 \".",
+    "doc_id": "106847720",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — renewal of Certificate of Registration by the Insurance Regulatory and Development Authority of India ( IRDAI ) to act as Corporate Agent for Insurance Business (Composite)",
+    "doc_id": "106881648",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Appointment — Appointment of an Additional Director in the capacity of Non- Executive Independent Director",
+    "doc_id": "106883888",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "India Shelter Finance is a housing finance company that lends home loans and loans against property (LAP) to low- and middle-income, mostly self-employed (78%) borrowers in Tier 2 and Tier 3 towns. It operates through 312 branches in 15 states. Gross AUM was ₹11,997 crore at September 2026: home loans were 57% and LAP 43%, average ticket size was about ₹11 lakh, and Rajasthan was the largest state at 31%. In Q2FY27, total income of ₹450.5 crore came from interest income of ₹369.9 crore, net gain on direct assignment of ₹39.8 crore and other non-interest income of ₹40.7 crore.",
+  "new": [
+   {
+    "name": "In-house digital loan sourcing channel",
+    "kind": "technology",
+    "what": "The company built an in-house digital team at head office. The team generates loan leads through social media and other online channels, alongside the existing branch sourcing. The channel's share of disbursements rose from 4% in Q2FY26 to 7% in Q2FY27, and management plans to reach about 10%. It matters mainly as a way to lower acquisition cost and improve field productivity in an opex-heavy model; it is not a new product.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started roughly in 2025: the May 2026 call says 'we started with our digital journey, say, a year back', and the February 2026 call says the activity began 'few quarters back'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our plan is to reach to 10% of disbursement",
+     "market": null
+    },
+    "numbers_note": "The 4% and 7% figures are shares of disbursements, not of revenue. The May 2026 call says 'we are disbursing some Rs. 20 crores to Rs. 30 crores on the digital side' but does not give the period. No revenue is stated for the channel.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Digitally sourced loans are 7% of current disbursements against a 10% target. Disbursements are a fraction of the book each year, so these loans could build to only a low-to-mid single-digit share of the loan book, and so of income, in three years. This is an inference; the documents give no revenue figure.",
+    "earnings_effect": "Management expects it to lower the opex-to-AUM ratio and lift employee productivity. The loans carry the same product economics as the existing book.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As I mentioned on previous calls, we have embarked on our digital sourcing journey, and I'm happy to share that the disbursement through digital sourcing have grown from 4% in Q2FY26 to 7% in Q2FY27."
+     },
+     {
+      "doc": "T4",
+      "quote": "Currently, around 4% to 5% of disbursements are coming from this digital channel. And going forward, our plan is to reach to 10% of disbursement."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, this will further help us to bring down the overall OPEX."
+     }
+    ],
+    "watch": "Credit quality of digitally sourced self-employed borrowers is unproven, and the channel has already missed the 9-10% level management expected 'in a couple of quarters' in February 2026."
+   },
+   {
+    "name": "AI and engineering build-out across operations",
+    "kind": "technology",
+    "what": "The company is deploying AI tools across business, credit, collections, operations, compliance and marketing. These include AI-assisted collection calls and vernacular voice bots and chatbots. It has recently hired senior engineering and AI staff from technology companies. The aim is productivity and lower cost, not new revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described from the Q1FY27 call (August 2026) onward; investment stepped up over the two quarters to September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will see Opex to Gross AUM improving by about 15 basis points this year as well year-on-year basis",
+     "market": null
+    },
+    "numbers_note": "No spend or savings figure is given. The opex target covers all initiatives, not AI alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and productivity initiative with no revenue attached, so there is nothing to size against sales.",
+    "earnings_effect": "It is in an investment phase: H1FY27 opex grew 27% against total income growth of 21%. Management expects the benefit to show with a lag and opex-to-AUM to improve by about 15 bps for the year.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "AI is being institutionalized and embedded across business, credit, collections, operations, compliance, and marketing."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, over the last 2 quarters, we have been investing on digital solutions, tech initiatives and collections."
+     },
+     {
+      "doc": "T1",
+      "quote": "As always, investment comes first and the benefit starts appearing with a lag."
+     }
+    ],
+    "watch": "The opex-to-AUM improvement now rests on a sharp pull-back in H2FY27, which management itself acknowledged."
+   },
+   {
+    "name": "Larger-ticket loans above ₹25 lakh",
+    "kind": "customer_class",
+    "what": "The company has started testing loans above ₹25 lakh, a size it did not lend at before. It reports that the test is working decently well. These loans are about 2% of loans by number at September 2026. Average ticket size has edged up from about ₹10 lakh to about ₹11 lakh, partly because tighter credit norms have reduced very small loans.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY26, per the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, what you are seeing 10 today, that may be 10.5 in, say, 2, 3, 4 quarters beyond.",
+     "market": null
+    },
+    "numbers_note": "The 2% figure is the share of loans by number in the September 2026 presentation, not the share of AUM or income.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is 2% of loans by count, and management calls the volume 'a handful of cases'. No AUM or income share or target is given.",
+    "earnings_effect": "Not stated. Management notes that smaller tickets earn higher yields, so a mix shift upward would likely mean lower yield but possibly better asset quality; the documents do not quantify this.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, we were not doing at all earlier, these above 25 lakhs and all. We tried to test these markets and that is working decently well."
+     },
+     {
+      "doc": "T3",
+      "quote": "But if you see on these particular ticket size, we have done the handful of cases particularly."
+     }
+    ],
+    "watch": "This segment competes with prime housing lenders on price and may dilute spreads without adding meaningful volume."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Rising interest rates are lifting funding costs. About 50% of borrowings are MCLR-linked and 25-30% are repo or T-bill-linked, and the company expects 35-40% of any repo increase to pass through to its cost of funds. Its offsets are an expected rating upgrade, repricing of new loans, and 53% of the book being variable or semi-variable rate.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, 35% to 40% impact will come in our medium term as the repo rate will go."
+   },
+   {
+    "condition": "Draft IRDAI regulations on insurance distribution would cut the company's fee income from insurance. Management says it has levers to offset this and expects little effect on profitability.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the IRDA side, we have got the draft regulations from the IRDA at this point of time. There will be some impact on the overall non-interest income, if the circular get implemented as such."
+   },
+   {
+    "condition": "Self-employed borrowers with loans under ₹8 lakh are under stress. 30+ DPD reached 5.2% and gross Stage 3 1.5%, collection efficiency dipped to 97% in Q1FY27, and the company has tightened underwriting in about 700-750 pin codes. The login-to-sanction ratio stays near 50%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, less than Rs. 8 lakhs definitely have a stress that we mentioned during the last call also."
+   },
+   {
+    "condition": "Government support through PMAY 2.0 and urbanisation is supporting affordable housing demand. More than 2,000 company customers had received the PMAY subsidy by December 2025.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Lastly, on the overall sectoral outlook, affordable housing in India continues to gain momentum, supported by urbanization, rising incomes and government programs like Pradhan Mantri Awas Yojana."
+   },
+   {
+    "condition": "RBI's requirement for the CLM-1 co-lending model and GST on the co-lending excess interest have made co-lending unattractive. The company has stopped new co-lending disbursals; co-lending is about 5% of its funding mix.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So taking these together, we have the overall proposition of CLM is not a lucrative, and we are not very keen as of now."
+   }
+  ],
+  "summary": "Little at India Shelter is genuinely new. It remains a branch-led affordable home loan and LAP lender growing its existing business, with AUM up 23% reported and 26-27% normalised, against guidance of 25-30% and a ₹30,000 crore AUM goal by FY30. The clearest new element is an in-house digital sourcing channel, which rose from 4% to 7% of disbursements in a year against a 10% target. It is a lower-cost way to originate the same loans rather than a new revenue line, and could plausibly become a low-to-mid single-digit share of the book within three years. The company is also investing in AI and engineering talent, which is currently raising opex (H1FY27 opex +27%) with benefits promised later. It is testing loans above ₹25 lakh, but these are only about 2% of loans by number. No orders, acquisitions or new partnerships were disclosed, and co-lending has been effectively paused. The bigger drivers of earnings are industry conditions: rising rates, stress among small-ticket self-employed borrowers, and draft insurance-fee rules are headwinds, while PMAY-backed demand is a tailwind. Whether the digital and AI investments actually lower costs and keep credit quality intact is still unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,976 @@
+{
+ "symbol": "GABRIEL",
+ "stamp": "55347ae3ed56b9d07bbaf6a5857f7754",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:16",
+ "usage": {
+  "input": 47346,
+  "output": 20280,
+  "seconds": 160
+ },
+ "cost_usd": 0.594984,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5594.0,
+   "sales_prev_ttm_cr": 4632.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1608.0,
+   "sales_growth_latest_quarter": 0.22935779816513757,
+   "opm_pct": 9.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 318
+  },
+  "left_out": [
+   "2 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850470",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715313",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654136",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526504",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518622",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838699",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705819",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Gabriel India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439666",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Agreements — the following:1) Initialization of revised Joint Venture Agreement2) Amended and restated Technical Collaboration and Alliance Agreement (TCAA)3) Addendum to the Corporate Service Agreement (CSA)4) Brand License Agreement (BLA) 5) Investment Agreement (IA)",
+    "doc_id": "106439668",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Scheme of Arrangement — receipt of Observation Letter with No Objection from National Stock Exchange Limited (NSE).",
+    "doc_id": "106448659",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Scheme of Arrangement — receipt of Observation Letter with \"No Adverse Observation\" from BSE Limited",
+    "doc_id": "106449335",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "Updates — 'Update On Joint Venture Agreement With SK Enmove Co., Ltd.'.",
+    "doc_id": "106457784",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Update On Joint Venture Agreement With SK Enmove Co., Ltd.",
+    "doc_id": "106471880",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484125",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — Update on Joint Venture Agreement With Jinos Co., Ltd.",
+    "doc_id": "106484131",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Retirement — Retirement of Mr. Prashant Shah as the Chief Purchase Officer (CPO) of the Company with effect from the close of Business Hours today i.e. January 31, 2026",
+    "doc_id": "106514747",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on February 03, 2026.",
+    "doc_id": "106517419",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Alteration/revision(s) — Revision of Share Subscription Agreement (SSA) entered between Gabriel India Limited and Jinos Co., Ltd",
+    "doc_id": "106517428",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Gabriel India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518084",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Letters sent regarding the Notice of the NCLT Convened Meeting of the Equity Shareholders",
+    "doc_id": "106527860",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547076",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — fulfillment of Conditions Precedent in the matter of Joint Venture between Gabriel India Limited and Jinos Co., Ltd and allotment of equity shares by Jinhap Gabriel Auto India Private Limited to Gabriel India Limited and Jinos Co., Ltd. in the ratio of 51:49 respectively.",
+    "doc_id": "106547078",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617464",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — receipt of the certified copy of the NCLT order pursuant to the Composite Scheme of Arrangement",
+    "doc_id": "106630076",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Scheme of Arrangement — effective date of the Composite Scheme of Arrangement",
+    "doc_id": "106636452",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Management — Appointment & Re-designation of the Senior Management",
+    "doc_id": "106643857",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Gabriel India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644217",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — allotment of shares pursuant to approval of the Composite Scheme of Arrangement",
+    "doc_id": "106659276",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106705542",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Acquisition of shares in HL Klemove India Private Limited.",
+    "doc_id": "106705562",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting",
+    "doc_id": "106705602",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106705610",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Acquisition of 4,81,34,427 equity shares of HL MANDO ANAND India Private Limited (formerly known as Mando Automotive India Private Limited)",
+    "doc_id": "106705619",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Business Update Presentation as on July 21, 2026.",
+    "doc_id": "106705820",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Book Closure for The Purpose of the 64th Annual General Meeting to be held on August 19, 2026 at 02:30 P.M IST",
+    "doc_id": "106714260",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation — Resignation of Mr. Nilesh Jain as Company Secretary & Compliance Officer of the company w.e.f. August 21, 2026 (closure of business hours).",
+    "doc_id": "106727984",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106728013",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106728018",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — update in the Notice of the 64th Annual General Meeting of the Company.",
+    "doc_id": "106730691",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Announcement under Regulation 30 (LODR) regarding update on date of Cessation of Mr. Nilesh Jain, Company Secretary & Compliance Officer (KMP).",
+    "doc_id": "106751106",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Acquisition — update on acquisition of stake in HL Klemove India Private Limited",
+    "doc_id": "106752398",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held at 10:00 A.M. today i.e. August 24, 2026, and concluded at 10:42 A.M.",
+    "doc_id": "106753864",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"Gabriel India Limited partners with South Korea s HL Klemove for Autonomous Driving including ADAS and Automotive Electronics as it accelerates its transformation into a diversified mobility solution conglomerate.\".",
+    "doc_id": "106757024",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — clarification in respect of the valuation undertaken in connection with the proposed acquisition of equity shares of HL Mando Anand India Private Limited and the related preferential issue of equity shares of the Company.",
+    "doc_id": "106764306",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — allotment of 1,44,04,204 equity shares to Asia Investments private Limited, Promoter on preferential basis",
+    "doc_id": "106779413",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 06, 2026 at 08:30 P.M and concluded at 09:05 P.M.",
+    "doc_id": "106808930",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Execution of the Joint Venture Agreement ( JVA ) between Faurecia Automotive Seating India Private Limited and Gabriel India Limited\".",
+    "doc_id": "106808940",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR) - Update On Joint Venture Agreement With Faurecia Automotive Seating India Private Limited",
+    "doc_id": "106822369",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026 to approve The Unaudited (Standalone & Consolidated) Financial Results Of The Company For The Quarter And Half Year Ended September 30, 2026 and declaration of Interim Dividend for FY 2026-27",
+    "doc_id": "106837503",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Gabriel India Limited has submitted to the Exchange, the Standalone and Consolidated Financial Results for the period ended September 30, 2026.",
+    "doc_id": "106843661",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 20, 2026 at 10:35 AM and concluded at 10:40 AM",
+    "doc_id": "106867114",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-29",
+    "title": "General Updates — Announcement under Regulation 30 (LODR) regarding change in the address of the Corporate Office of the Registrar to an Issue and Share Transfer Agent of the Company w.e.f. December 01, 2026",
+    "doc_id": "106873638",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Disruption of Operations — Gabriel India Limited has informed the Stock Exchanges regarding a fire incident at its plant situated at Sanand, Gujarat, resulting in disruption of operations.",
+    "doc_id": "106886489",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gabriel India makes shock absorbers, struts and other suspension (ride-control) parts. It sells them mainly to vehicle makers and also to the replacement aftermarket. In H1 FY27 two-wheelers and three-wheelers were 66% of suspension sales, passenger vehicles 21%, and commercial vehicles including railways 12%. Since the Anchemco scheme took effect in May 2026, its standalone accounts also include a fluids business (diesel exhaust fluid, coolants and brake fluids). Its consolidated group adds a sunroof maker (IGSS), a synchronizer-ring and aluminium-forging maker (ACYM, 76.1%) and a fasteners maker (Jinhap Gabriel, 51%). It also holds minority stakes in drivetrain (Dana Anand), body-in-white (Henkel Anand), lubricants (SK Enmove), steering, brakes and suspension (HL Mando Anand), ADAS (HL Klemove) and seating (with Forvia) companies. Consolidated revenue was ₹1,608 crore in Q2 FY27, up 22.9% year on year, at a 9.2% EBITDA margin.",
+  "new": [
+   {
+    "name": "28.99% stake in HL Mando Anand (steering, brakes, suspension)",
+    "kind": "acquisition",
+    "what": "Gabriel bought 28.99% of HL Mando Anand India from its promoter, Asia Investments. It paid partly with 1,44,04,204 new Gabriel shares allotted on 11 September 2026 and the rest in cash. HL Mando Anand makes steering systems, brakes and suspension, mainly for passenger vehicles. Its revenue is about the same size as Gabriel's own sales, so this is the largest of the new moves.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Approved by the board on 21 July 2026; preferential shares allotted 11 September 2026",
+    "numbers": {
+     "revenue_cr": 5886,
+     "revenue_period": "2026 column of the presentation (slide labels the sales mix FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The aggregate consideration of ₹18,81,03,05,962 equals about ₹1,881 crore. The prior year's revenue was ₹5,425 crore. PAT was ₹358 crore (6.1% margin) against ₹388 crore. EBITDA margin was 10.5%, or 10.9% adjusted for one-offs. Gabriel holds a minority stake, so the revenue figure is the investee's, not Gabriel's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "HL Mando Anand's ₹5,886 crore revenue is about 105% of Gabriel's ₹5,594 crore trailing sales. However, Gabriel holds only 28.99%, and the presentation lists it under strategic partnerships rather than majority-owned units, so its sales would not obviously add to Gabriel's reported sales. By arithmetic, 28.99% of its ₹358 crore PAT is about ₹104 crore of attributable profit. That compares with Gabriel's FY26 consolidated PBT of ₹538 crore.",
+    "earnings_effect": "Mainly a share of profit from a business whose EBITDA margin (10.5%, adjusted 10.9%) is above Gabriel's consolidated ~9.2–9.6%. Its PAT fell year on year because of warranty, labour-code and customs one-offs. Against this, Gabriel issued new shares and raised ₹1,000 crore of 8.15% NCDs in the same quarter, which adds interest cost.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "proposed acquisition of 4,81,34,427 equity shares, constituting 28.99% of the paid-up equity share capital, of HL Mando Anand India Private Limited (“HMAI”) from Asia Investments Private Limited (“AIPL”), the Promoter of the Company"
+     },
+     {
+      "doc": "F038",
+      "quote": "from AIPL, for an aggregate consideration of ₹18,81,03,05,962"
+     },
+     {
+      "doc": "P1",
+      "quote": "Leading manufacturer of high performance steering systems, suspensions and brakes for Indian and global automobile manufacturers."
+     }
+    ],
+    "watch": "It is a related-party purchase from the promoter, paid partly in dilutive shares and partly with debt, and the investee's own profit fell in the latest year."
+   },
+   {
+    "name": "29.99% stake in HL Klemove India (ADAS radars, cameras, auto electronics)",
+    "kind": "acquisition",
+    "what": "Gabriel bought just under 30% of HL Klemove India. The SPA and JVA were signed on 21 August 2026, with completion set for 24 August 2026. HL Klemove India makes ADAS radars, ADAS smart cameras and acoustic vehicle alert systems near Chennai. This takes Gabriel into driver-assistance electronics, a technology it did not have.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Announced 21 July 2026; agreements executed 21 August 2026",
+    "numbers": {
+     "revenue_cr": 1049,
+     "revenue_period": "2026 column of the presentation (slide labels the sales mix FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Revenue rose from ₹800 crore in 2025. PAT was ₹11 crore (1.0% margin) against ₹13.5 crore. EBITDA margin was 7.7%, or 12.3% adjusted for a ~₹54 crore foreign exchange loss. The purchase price is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing says the company becomes an associate of Gabriel, so its ₹1,049 crore revenue (about 19% of Gabriel's ₹5,594 crore trailing sales) does not add to Gabriel's reported sales. Gabriel's 29.99% of its ₹11 crore PAT is about ₹3 crore by arithmetic.",
+    "earnings_effect": "Small profit contribution today: PAT margin was 1.0% in 2026 and RoE 5.9%. Adjusted EBITDA margin was 12.3% before a foreign exchange loss.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "Consequently, upon completion of the transaction, the Target Company shall become an Associate Company of Gabriel India Limited."
+     },
+     {
+      "doc": "P1",
+      "quote": "Entry into ADAS and automotive electronics – the fast growing segment in global automotive"
+     },
+     {
+      "doc": "P1",
+      "quote": "India’s first localized ADAS radar production line & ADAS smart camera production line"
+     }
+    ],
+    "watch": "Profit is thin and was hit by a large foreign exchange loss, and Gabriel is a minority holder."
+   },
+   {
+    "name": "Seating joint venture with Forvia (Faurecia Anand Seating India)",
+    "kind": "partnership",
+    "what": "Gabriel and Forvia signed a JV agreement on 6 October 2026 to make passenger-vehicle seat structures and complete seats in India. The JV company was incorporated on 19 October 2026, with Gabriel holding 50% less one share. Its scope covers complete seat assembly and subsystems, but not mechanisms, which Forvia India will supply. Seating is a product area Gabriel has not been in.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JVA signed 6 October 2026; JV incorporated 19 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The initial aggregate investment is ₹20 crore, of which Gabriel subscribed ₹9,99,99,990 (about ₹10 crore). Forvia's global seating revenue of EUR 8.2 billion is the partner's figure, not the JV's.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity, customer or target is stated for the JV. Gabriel holds just under 50%, so the JV's sales may not be consolidated.",
+    "earnings_effect": "not stated; investment phase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "JV between Gabriel India Ltd. (GIL) and Forvia to enter the business of manufacturing PV seat structures and complete seats in India"
+     },
+     {
+      "doc": "P1",
+      "quote": "Diversify into a growing segment with increasing content per vehicle (increase in features, safety and higher SUV mix)"
+     },
+     {
+      "doc": "F041",
+      "quote": "the JVA contemplates an initial aggregate investment of INR 20,00,00,000 (Rupees Twenty Crores only) in the JV Co."
+     }
+    ],
+    "watch": "The JV is newly incorporated with no stated customers or plant, and Forvia holds control with 50% plus one share."
+   },
+   {
+    "name": "Lubricants and functional fluids JV with SK Enmove / SK On (49%)",
+    "kind": "partnership",
+    "what": "Gabriel formed SK Enmove Gabriel India with SK Enmove (now merged into SK On) to sell lubricants and functional fluids. Equity was allotted 51:49 to SK On and Gabriel on 27 February 2026, after delays to the long-stop date. A technology licence from SK On to the JV was also executed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "JVA executed October 2025; first tranche closed 27 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, investment or target for this JV, and Gabriel holds a minority 49%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "equity shares have been allotted today by SK Enmove Gabriel India Private Limited (“JV Co.”) to SK On Co., Ltd (due to merger of SKEN in SK On Co., Ltd) and Gabriel India Limited in the ratio 51:49, respectively."
+     }
+    ],
+    "watch": "No operating figures are disclosed, and the long-stop date slipped twice before closing."
+   },
+   {
+    "name": "Automotive fasteners via Jinhap Gabriel Auto India (51% subsidiary)",
+    "kind": "acquisition",
+    "what": "Gabriel subscribed to shares of Jinhap Automotive India, a fasteners company, with Korea's Jinos Co. Jinhap Gabriel became a 51% subsidiary from 27 February 2026, after the subscription amount was revised and the closing date was extended twice. This adds automotive fasteners and precision forged products to the group.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Proposed July 2025; subsidiary from 27 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Neither the subscription amount nor the company's revenue is stated in these documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a consolidated subsidiary, but no revenue figure is given for it, so its size against ₹5,594 crore of sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "Hence, effective February 27, 2026 (closing date), Jinhap Gabriel Auto India Private Limited has become subsidiary company of Gabriel India Limited."
+     },
+     {
+      "doc": "F015",
+      "quote": "to undertake the business of engineering, designing, developing, manufacturing, import, export, assembly, marketing, sales and distribution of fasteners for automotive and industrial applications"
+     }
+    ],
+    "watch": "Its size and profitability are undisclosed."
+   },
+   {
+    "name": "Sunroofs (Inalfa Gabriel Sunroof Systems)",
+    "kind": "business_line",
+    "what": "IGSS was set up in 2023 with Dutch sunroof maker Inalfa and makes sunroofs. Gabriel currently owns 100% of it. The partners agreed in November 2025 to move to 65% Gabriel and 35% Inalfa, subject to PN3 approval, after the government rejected an earlier 51% Inalfa structure in August 2024. Its sales were ₹199 crore in H1 FY27, down 12.7%.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Established 2023",
+    "numbers": {
+     "revenue_cr": 199.1,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 6.6,
+     "growth_pct": -12.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs 1,991 Mn = ₹199.1 crore (H1 FY27, against Rs 2,281 Mn in H1 FY26). Q2 FY27 revenue was Rs 1,215 Mn (₹121.5 crore, +6.4% YoY, +56.7% QoQ). The share of sales is computed against consolidated H1 FY27 revenue of Rs 30,337 Mn. Figures are read from a garbled chart.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹199 crore of half-year sales is about 6.6% of consolidated H1 FY27 revenue of ₹3,034 crore. No target is stated, and H1 sales fell year on year, so there is no stated basis for a higher band.",
+    "earnings_effect": "Not stated directly. The chart labels are garbled but show H1 PAT falling year on year.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Established in 2023 as a JV with Dutch based Inalfa Roof Systems . It is involved in manufacturing sunroofs."
+     },
+     {
+      "doc": "F002",
+      "quote": "The application for PN3 approval, filed by Inalfa, was rejected by the Ministry of Heavy Industries, Government of India on August 14, 2024."
+     }
+    ],
+    "watch": "H1 sales declined 12.7%, and the ownership structure still awaits PN3 approval."
+   },
+   {
+    "name": "Fluids business from the Anchemco demerger (DEF, coolants, brake fluids)",
+    "kind": "acquisition",
+    "what": "Under a composite scheme sanctioned by the NCLT on 11 May 2026 and effective 22 May 2026, the promoter's automotive undertaking was demerged into Gabriel. That undertaking includes the former Anchemco India, which makes diesel exhaust fluids, coolants and brake fluids. Gabriel issued 3,35,86,081 shares for it and restated its accounts retrospectively by pooling of interests. Its standalone revenue mix is now shown \"including fluid business\".",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Scheme effective 22 May 2026, applied retrospectively for FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The fluids revenue is not shown separately. The Anchemco debt transferred to Gabriel stood at Rs 844 Mn (₹84.4 crore) as of June 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents fold fluids into restated standalone figures without stating its own revenue, so its share of ₹5,594 crore cannot be set out.",
+    "earnings_effect": "not stated separately; it brought ₹84.4 crore of debt.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "Accordingly, in terms of the Scheme, the Scheme has become operative effective from May 22, 2026 (“Effective Date”)."
+     },
+     {
+      "doc": "P2",
+      "quote": "Debt of Anchemco India Pvt Ltd’s business has been transferred to the Company pursuant to the Scheme and as on June, 2026, it stands at Rs. 844 Mn"
+     }
+    ],
+    "watch": "Because restated figures include it retrospectively, reported growth does not show how much the fluids business itself adds."
+   },
+   {
+    "name": "Electric two- and three-wheeler suspension",
+    "kind": "customer_class",
+    "what": "Gabriel supplies suspension to electric two-wheeler makers and states a 61% share of the electric two-wheeler market in H1 FY27, up from 57% in Q1 FY27. Electric 2W/3W made up 11% of its 2W/3W segment revenue in H1 FY27, against 10% in Q1. New programs include SOPs and LOIs from electric players such as River Mobility and Ultraviolette.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "11% is the share of 2W/3W segment revenue, not of total sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Electric is 11% of 2W/3W suspension revenue, and 2W/3W is 66% of total suspension sales. By arithmetic that is roughly 7% of suspension sales today.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "GIL E2W market share at 61%"
+     },
+     {
+      "doc": "P2",
+      "quote": "GIL E2W market share at 57% in Q1 FY27"
+     }
+    ],
+    "watch": "No separate revenue or margin is given for electric programs."
+   },
+   {
+    "name": "Solar dampers and e-bike forks",
+    "kind": "product",
+    "what": "The July 2026 presentation says manufacturing of solar dampers and e-bike forks was expected from FY27, as part of the export strategy. The company also cites an innovation award at Eurobike 2026. These are products outside vehicle suspension.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Manufacturing expected from FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or capacity are stated. Total exports are only about 3% of standalone revenue (about ₹30–38 crore a quarter).",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Manufacturing of solar dampers and e-bike forks expected from FY27"
+     },
+     {
+      "doc": "P2",
+      "quote": "Innovation Award by Eurobike 2026"
+     }
+    ],
+    "watch": "The October 2026 presentation does not repeat the plan, so it is unclear whether production started."
+   },
+   {
+    "name": "Wiper blades for the aftermarket",
+    "kind": "product",
+    "what": "Gabriel launched a new aftermarket product line of wiper blades for passenger cars and three-wheelers in H1 FY27. It sits within an aftermarket business of ₹239 crore in H1 FY27, where 'allied' products (anything other than shocks and struts) are 13%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Aftermarket sales of Rs 2,391 Mn = ₹239 crore for H1 FY27, of which allied products are 13%. Wiper sales are not given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All allied aftermarket products together are 13% of about ₹239 crore of half-year aftermarket sales, roughly ₹31 crore. That is about 1% of consolidated H1 revenue of ₹3,034 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Launched new product line- Wiper Blades for PC & 3W"
+     }
+    ],
+    "watch": "This is a small line in a crowded aftermarket category."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-31",
+    "what": "Start of production for two/three-wheeler suspension programs",
+    "customer": "Classic Legends and Piaggio",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "SOP-Classic Legends & Piaggio"
+   },
+   {
+    "date": "2026-10-31",
+    "what": "Letters of intent for two/three-wheeler suspension, including electric two-wheeler makers",
+    "customer": "River Mobility, Ultraviolette, Piaggio",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "LOI from River Mobility, Ultraviolette, Piaggio"
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Start of supplies of FSD suspension for an electric SUV",
+    "customer": "Sierra EV",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "SOP commenced for FSD supplies Sierra EV"
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Start of production on multiple commercial-vehicle suspension programs",
+    "customer": "Ashok Leyland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "SOP commenced for multiple suspension programs of AL"
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Letters of intent for two-wheeler suspension",
+    "customer": "TVS Motor, Suzuki, Honda Motorcycle and Scooter India, M&M 2W",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "LOI from TVSM, Suzuki, HMSI & M&M 2W"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-11",
+    "kind": "acquisition",
+    "with": "Asia Investments Private Limited (promoter), for HL Mando Anand India",
+    "what": "Purchase of 28.99% of HL Mando Anand, paid with 1,44,04,204 Gabriel shares plus cash",
+    "opens": "Steering systems, brakes and an expanded passenger-vehicle suspension presence",
+    "value_cr": 1881.03,
+    "doc": "F038",
+    "quote": "from AIPL, for an aggregate consideration of ₹18,81,03,05,962"
+   },
+   {
+    "date": "2026-08-21",
+    "kind": "acquisition",
+    "with": "HL Klemove Corporation, Korea",
+    "what": "Purchase of 30% less one share of HL Klemove India, plus a joint venture agreement",
+    "opens": "ADAS radars, smart cameras and automotive electronics",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "acquisition by Gabriel India Limited (\"the Company\") of 30% less one (1) share of the total paid-up share capital of HL Klemove India Private Limited (\"Target Company\")"
+   },
+   {
+    "date": "2026-10-19",
+    "kind": "joint_venture",
+    "with": "Faurecia Automotive Seating India (Forvia)",
+    "what": "Faurecia Anand Seating India incorporated, with Gabriel holding 50% less one share",
+    "opens": "Passenger-vehicle seat structures and complete seats",
+    "value_cr": 10,
+    "doc": "F041",
+    "quote": "Gabriel India has subscribed to 99,99,999 (Ninety-Nine Lakhs Ninety-Nine Thousand Nine Hundred and Ninety-Nine) equity shares having face value Rs. 10 each aggregating to INR 9,99,99,990"
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "joint_venture",
+    "with": "SK Enmove / SK On Co., Ltd, Korea",
+    "what": "SK Enmove Gabriel India JV closed, 51:49 in SK On's favour, with a technology licence from SK On",
+    "opens": "Lubricants and functional fluids",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "equity shares have been allotted today by SK Enmove Gabriel India Private Limited (“JV Co.”) to SK On Co., Ltd (due to merger of SKEN in SK On Co., Ltd) and Gabriel India Limited in the ratio 51:49, respectively."
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "joint_venture",
+    "with": "Jinos Co., Ltd, Korea",
+    "what": "Gabriel subscribed to 51% of Jinhap Gabriel Auto India, which became a subsidiary",
+    "opens": "Automotive fasteners and precision forged products",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Hence, effective February 27, 2026 (closing date), Jinhap Gabriel Auto India Private Limited has become subsidiary company of Gabriel India Limited."
+   },
+   {
+    "date": "2026-06-09",
+    "kind": "acquisition",
+    "with": "Asia Investments Private Limited (promoter)",
+    "what": "Demerger of the promoter's automotive undertaking, including the former Anchemco, into Gabriel for 3,35,86,081 new shares",
+    "opens": "Diesel exhaust fluids, coolants and brake fluids",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "has issued and allotted 3,35,86,081 (Three Crore Thirty-Five Lakhs Eighty-Six Thousand and Eighty-One) fully paid-up equity shares of face value Re. 1/- (one) each to the equity shareholders of Asia Investments Private Limited"
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "joint_venture",
+    "with": "Inalfa Roof Systems Group B.V., Netherlands",
+    "what": "Revised sunroof JV structure of 65% Gabriel and 35% Inalfa, subject to PN3 approval",
+    "opens": "Keeps Gabriel's control of the sunroof business with Inalfa's technology",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "both parties agreed to revise the proposed shareholding to 35% by Inalfa and 65% by Gabriel India, subject to PN3 approval."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong two-wheeler and three-wheeler production growth in H1 FY27, which is Gabriel's largest segment at 66% of suspension sales",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "2W Industry: 19.5% YoY growth in production"
+   },
+   {
+    "condition": "Commercial vehicle production grew 24.7% in H1 FY27; Gabriel states an 88% share of that segment",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "CV Industry: 24.7% YoY growth"
+   },
+   {
+    "condition": "Passenger-vehicle industry grew 21%, led by utility vehicles, but Gabriel's PV sales grew only 7.3% and its stated share was 20% against 23% in Q1",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "PV Industry: 21% YoY growth"
+   },
+   {
+    "condition": "The shift to electric two-wheelers, where Gabriel states a 61% market share",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "GIL E2W market share at 61%"
+   },
+   {
+    "condition": "PN3 rules on investment from bordering countries blocked the original sunroof JV structure, and the revised one still needs approval",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F002",
+    "quote": "The application for PN3 approval, filed by Inalfa, was rejected by the Ministry of Heavy Industries, Government of India on August 14, 2024."
+   }
+  ],
+  "summary": "Gabriel is turning from a suspension maker into a group of auto-component businesses, mostly through deals done in the past year. The biggest is a 28.99% stake in HL Mando Anand (steering, brakes, suspension) bought from the promoter for about ₹1,881 crore. Its ₹5,886 crore revenue matches Gabriel's own ₹5,594 crore trailing sales, but as a minority stake it adds mainly a share of profit, roughly ₹104 crore by arithmetic on its ₹358 crore PAT. The other moves are new to the company but small or unsized so far. They are a 29.99% associate stake in ADAS maker HL Klemove (₹1,049 crore revenue, ₹11 crore PAT), a just-formed seating JV with Forvia (₹10 crore initial investment by Gabriel), a lubricants JV with SK On, a 51% fasteners subsidiary with Jinos, and the fluids business merged in from Anchemco. Among businesses already in the numbers, sunroofs are about 6.6% of consolidated H1 FY27 sales but fell 12.7%. Electric two/three-wheelers are 11% of the 2W/3W segment, with a stated 61% share of electric two-wheelers. The deals were funded with new shares to the promoter and ₹1,000 crore of 8.15% NCDs, so dilution and interest cost offset part of the added profit. Still unproven: the seating, lubricants and fasteners ventures have no disclosed revenue, the sunroof structure awaits PN3 approval, and a fire disrupted operations at the Sanand plant on 14 December 2026. The call transcripts provided contain only cover letters, so no management commentary or guidance was available.",
+  "nothing_new_because": null
+ }
+}

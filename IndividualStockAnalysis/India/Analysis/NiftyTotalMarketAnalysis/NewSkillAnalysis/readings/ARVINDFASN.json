@@ -1,0 +1,681 @@
+{
+ "symbol": "ARVINDFASN",
+ "stamp": "e40748f13f960d6422ee21011e5d39ee",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:19",
+ "usage": {
+  "input": 119046,
+  "output": 10632,
+  "seconds": 86
+ },
+ "cost_usd": 0.688824,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5579.0,
+   "sales_prev_ttm_cr": 4917.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1559.0,
+   "sales_growth_latest_quarter": 0.09943582510578275,
+   "opm_pct": 14.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 790
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853539",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715593",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620840",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519308",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435498",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840278",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106704732",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Change in Management — change in Management - (i) Resignation of Senior Management Personnel (ii) Change in designation of Senior Management Personnel.",
+    "doc_id": "106463391",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Nitesh Kanchan to lead Arrow as Chief Executive Officer\".",
+    "doc_id": "106463420",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 29, 2025.",
+    "doc_id": "106480116",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106480118",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"Arvind Fashions to Acquire the Stake of Flipkart in Arvind Youth Brands\".",
+    "doc_id": "106480280",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Arvind Fashions Limited has submitted to the Exchange, the unaudited financial results for the period ended December 31, 2025.",
+    "doc_id": "106509342",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Arvind Fashions continues to deliver strong growth performance with 14.5% revenue growth and 18% EBITDA growth\".",
+    "doc_id": "106509372",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Submission of Trust Deed'.",
+    "doc_id": "106560148",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106575588",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation — resignation of Senior Management Personnel.",
+    "doc_id": "106601451",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation — Resignation of Senior Management Personnel.",
+    "doc_id": "106606431",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Arvind Fashions Limited has submitted to the Exchange, the audited financial results for the Q4 and year ended March 31, 2026.",
+    "doc_id": "106610840",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"Arvind Fashions delivers on FY26 objectives & ends FY26 on strong note with 14% sales growth, 13.4% EBITDA% (40 bps increase) & 62% growth in PAT# to 124 Crores\".",
+    "doc_id": "106610862",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Appointment — re-appointment of Deloitte Haskins & Sells as Statutory Auditor of the company for second term of 5 consecutive years.",
+    "doc_id": "106611047",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Appointment — re-appointment of Mahajan & Aibara Chartered Accountants LLP as Internal Auditor of the company.",
+    "doc_id": "106611055",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Appointment — Appointment of Ms. Lakshmi Krishnan as Chief Human Resource Officer of the company.",
+    "doc_id": "106639512",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Arvind Fashions Limited Appoints Lakshmi Krishnan as Chief Human Resources Officer\".",
+    "doc_id": "106639548",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — Communication to the Shareholders holding shares in physical mode to update their KYC details'",
+    "doc_id": "106655124",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655148",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106689371",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Arvind Fashions Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704714",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Arvind Fashions delivers strong revenue growth of 15.5%, EBITDA% of 12.5% (44 bps increase Y-o-Y)\".",
+    "doc_id": "106704726",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'BUSINESS RESPONSIBILITY & SUSTAINABILITY REPORTING'.",
+    "doc_id": "106710551",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — letter sent to Shareholders.",
+    "doc_id": "106711183",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Resignation — resignation of Senior Management Personnel.",
+    "doc_id": "106724074",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106724100",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — re-appointment of Statutory Auditor of Material Subsidiary of the company.",
+    "doc_id": "106750002",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — ESG Ratings received from Crisil.",
+    "doc_id": "106774732",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Investment by its Wholly Owned Subsidiary",
+    "doc_id": "106805335",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Arvind Fashions Limited has submitted to the Exchange, the un-audited financial results for the period ended September 30, 2026.",
+    "doc_id": "106840157",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Arvind Fashions Ltd. announces highest ever revenue as well as EBITDA, delivers revenue growth of 10.0%, EBITDA growth of 15.5%\".",
+    "doc_id": "106840263",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106840375",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — Outcome of the Board Meeting for formulation, adoption and implementation of Arvind Fashions Limited Performance-linked Stock Units Scheme 2026 ( AFL PSU Scheme 2026 or the Scheme 2026 )",
+    "doc_id": "106840419",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106847368",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"U.S. Polo Assn. Sets Sights on &#8377;4,000 Crore in Consumer Sales in India in FY27\".",
+    "doc_id": "106865991",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Acquisition — Completion of Acquisition",
+    "doc_id": "106874394",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106881645",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Arvind Fashions sells branded apparel and accessories, mainly menswear, under five brands: U.S. Polo Assn., Arrow, Flying Machine, Tommy Hilfiger and Calvin Klein. Tommy Hilfiger and Calvin Klein are run with PVH and carry a minority interest. It sells to consumers through about 1,044 exclusive brand stores and online, and through multi-brand outlets, department stores and online marketplaces. In Q2 FY27 direct channels were 53% of sales (retail about 40% and online direct-to-consumer 13%). Wholesale and online B2B made up the rest. Adjacent categories such as footwear, innerwear, kids and womenswear are about 24-25% of the business. Latest-quarter sales were ₹1,559 crore and last-twelve-month sales ₹5,579 crore.",
+  "new": [
+   {
+    "name": "Own shirt factory in Madhya Pradesh",
+    "kind": "capacity",
+    "what": "The company has historically used outside small manufacturers. It is now building its own automated shirt factory in Madhya Pradesh. The aims are to cut dependence on imports from Bangladesh, which has had shipment delays, to offset rupee depreciation, and to make products closer to market with shorter cycles. Part of the roughly ₹100 crore of H1 FY27 capex went into this factory. Management calls it a proof of concept and says it will not add other categories next year.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mentioned on the Q1 FY27 call (July 2026) as part of strengthening India-based sourcing; announced on the Q2 FY27 call (November 2026), with capex spent in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At steady state 3 lakh units a month, meeting 25-30% of total shirt requirements, with a payback of 3-3.5 years.",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore of H1 capex covers the factory, a new corporate office and store expansion together. The factory's own capex is not stated separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The factory supplies the company's own shirts and does not create new external sales. It is sized only by output: 3 lakh units a month, or 25-30% of shirt needs.",
+    "earnings_effect": "Meant to protect gross margin against import delays and rupee losses. Management says it lost 10-12% on dollar-denominated Bangladesh purchases over two years. Payback is expected in 3-3.5 years. Management says this will not be very capital intensive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At a steady state, the factory will produce 3L units month & will meet 25-30% of total shirt requirements. We expect a payback of 3-3.5 yrs on this investment."
+     },
+     {
+      "doc": "T1",
+      "quote": "Number two, the rupee keeps depreciating and Bangladesh purchases being dollar-denominated, over the last 2 years itself, we have lost almost 10% to 12% on that point alone."
+     }
+    ],
+    "watch": "This is the company's first owned manufacturing in a business it has always outsourced, so ramp-up, cost efficiency and the promised payback are all unproven."
+   },
+   {
+    "name": "Brand websites and apps, and the online direct-to-consumer channel",
+    "kind": "product",
+    "what": "The company is moving its online sales away from wholesale to marketplaces and towards selling directly to consumers. It is now launching its own brand websites and apps. The Tommy Hilfiger website and app went live in September 2026, a Flying Machine site is planned for H2 FY27, and every brand is meant to have its own site and app this fiscal year. Online direct sales grew 28% in Q2 FY27, or 45% adjusted for festive and event timing.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The shift away from online B2B has run for about four years. The first brand website and app (Tommy Hilfiger) launched in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 13,
+     "growth_pct": 28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Online B2C 'should continue to be at 20% plus' growth over the years; direct channels (retail plus online B2C) to reach about 65% of sales.",
+     "market": null
+    },
+    "numbers_note": "The 13% share and 28% growth are for Q2 FY27. In Q1 FY27 the share was 18%, against 15% a year earlier. In January 2026 management spoke of a 75% direct-channel aim; the latest calls say 65%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Online B2C is already 13-18% of quarterly sales. If it keeps growing at the stated 20%+ against company growth of 12-15%, it stays within or above that range.",
+    "earnings_effect": "The CFO says a shift towards retail and online B2C yields a higher gross margin. The vice chairman says online contribution margin is very similar to offline direct contribution, so the effect on EBITDA is limited. The shift also adds inventory to the balance sheet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also launched the Tommy Hilfiger website and app in September, and the remaining brands will follow in quick succession."
+     },
+     {
+      "doc": "T1",
+      "quote": "Online B2C grew by 28% in Q2, taking its share from 12% to 13%."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect each brand to have its own dotcom and app live this fiscal year, which will be the foundation for great brand experience and commerce."
+     }
+    ],
+    "watch": "Brand-owned websites are just starting. Their traffic and profitability against marketplaces are not yet shown, and inventory days have risen as direct sales grow."
+   },
+   {
+    "name": "Flying Machine full ownership and repositioning as a unisex Gen Z denim brand",
+    "kind": "acquisition",
+    "what": "The company bought Flipkart's 31.25% stake in Arvind Youth Brands, which owns Flying Machine, for ₹135 crore. A wholly owned subsidiary later put a further about ₹50 crore of equity into that company. The brand is being repositioned as a men's and women's denim brand for Gen Z and is now sold across all marketplaces. Direct channel contribution is up more than 3 percentage points, and a dedicated website is planned for H2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreement on 29 December 2025; repositioning work over FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 135,
+     "capex_cr": null,
+     "target": "CFO (January 2026): 'end of next year, probably we'll see some EBITDA profitability in that brand'.",
+     "market": null
+    },
+    "numbers_note": "₹135 crore is the stake price; ₹49.99 crore is the later subsidiary investment. An analyst on the January 2026 call said the brand was at about ₹400 crore for 4-5 years; the company did not confirm this. The brand grew double digits in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company does not disclose brand revenue, so the brand's future share of sales cannot be sized from company figures.",
+    "earnings_effect": "Loss-making or near breakeven. Management targets breakeven to EBITDA profitability and says the brand is well positioned to improve financial performance through growth and operating leverage.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "today announced its decision to acquire Flipkart Group’s stake for Rs 135 crores, in Arvind Youth Brands Pvt. Ltd. (AYBPL), making it a wholly owned subsidiary."
+     },
+     {
+      "doc": "T1",
+      "quote": "Flying Machine is being built as him and her brand anchored in denim on trend and targeted towards the Gen Z and younger audience."
+     }
+    ],
+    "watch": "Earlier turnaround attempts did not lift the brand, and profitability is still only a target."
+   },
+   {
+    "name": "Adjacent categories (footwear, innerwear, kids, womenswear)",
+    "kind": "business_line",
+    "what": "Beyond men's apparel, the brands now sell footwear, innerwear, kids wear and womenswear, mostly under U.S. Polo Assn. and the PVH brands. Together these are about a quarter of sales. Growth was 25%+ in Q1 FY27 but 13% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over several years; described as a growth driver throughout FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 25,
+     "growth_pct": 13,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 objective: 'acceleration in adjacent categories growth'.",
+     "market": null
+    },
+    "numbers_note": "The share was 24% for FY26 and is 'already contributing to 25%' per the Q2 FY27 call. The 13% growth is for Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The segment is already about 25% of sales. It sits at or just above the 25% line if it keeps growing faster than the company.",
+    "earnings_effect": "Not stated specifically for this segment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the same time, we are doubling down on adjacencies like footwear and innerwear, which are already contributing to 25% of our business."
+     },
+     {
+      "doc": "P1",
+      "quote": "Adjacent categories growth of 13%"
+     }
+    ],
+    "watch": "Growth slowed from 25%+ in Q1 to 13% in Q2 FY27."
+   },
+   {
+    "name": "Footwear (U.S. Polo Assn. footwear and Stride stores)",
+    "kind": "business_line",
+    "what": "Footwear is sold through U.S. Polo Assn. footwear, the Stride store format (19 stores) and online. It is not sold through multi-brand outlets. Growth returned to the high 20s once disruption from Indian standards (BIS) rules ended. Management hopes to double the business in about three years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Recovered from BIS disruption in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'We would actually expect to hope to double the size of the company of footwear in the next 3 years or so.'",
+     "market": null
+    },
+    "numbers_note": "The 25% growth is for Q2 FY26. An analyst put the annual run rate at about ₹350 crore; management did not confirm it.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If the analyst's ₹350 crore run rate doubles to about ₹700 crore, it would be roughly 8% of company sales three years out, assuming the company grows 12-15% a year. The starting figure is unconfirmed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We would actually expect to hope to double the size of the company of footwear in the next 3 years or so."
+     },
+     {
+      "doc": "T3",
+      "quote": "We currently have 19 stores of Stride."
+     }
+    ],
+    "watch": "The doubling target is a hope, and the company gives no confirmed revenue figure for footwear."
+   },
+   {
+    "name": "Womenswear",
+    "kind": "product",
+    "what": "Womenswear is the newest adjacency the company has launched. It grew more than 50% in Q3 FY26 from a small base and is part of the unisex Flying Machine plan.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in November 2025 as the last adjacency to be launched.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'Over a period of time, we will also start scaling womenswear as well.'",
+     "market": null
+    },
+    "numbers_note": "'About 50% plus growth' is for Q3 FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company gives no revenue or target size for womenswear.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "One of the interesting new adjacencies, which is a big focus area going forward is also going to be women's wear. It is the last adjacency in a sense to be launched."
+     },
+     {
+      "doc": "T4",
+      "quote": "Women's apparel has clocked about 50% plus growth."
+     }
+    ],
+    "watch": "Management itself calls it very early days, and its scale is undisclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-29",
+    "kind": "acquisition",
+    "with": "Flipkart India Private Limited",
+    "what": "Purchase of Flipkart's 31.25% stake in Arvind Youth Brands (Flying Machine)",
+    "opens": "Full control of Flying Machine, allowing distribution across all marketplaces and its own direct-to-consumer site.",
+    "value_cr": 135,
+    "doc": "F005",
+    "quote": "today announced its decision to acquire Flipkart Group’s stake for Rs 135 crores, in Arvind Youth Brands Pvt. Ltd. (AYBPL), making it a wholly owned subsidiary."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "Arvind Youth Brands Private Limited (group subsidiary)",
+    "what": "The wholly owned subsidiary Arvind Lifestyle Brands subscribed to new equity in Arvind Youth Brands",
+    "opens": "Funding for the Flying Machine business.",
+    "value_cr": 50,
+    "doc": "F029",
+    "quote": "has made an investment of ₹49,99,99,990.60 in Arvind Youth Brands Private Limited (“AYBPL”), by way of subscription to equity shares issued by AYBPL on a preferential basis."
+   },
+   {
+    "date": "2026-11-30",
+    "kind": "acquisition",
+    "with": "Arvind Global Capability Center Private Limited",
+    "what": "Acquisition of a 25% stake in a newly formed global capability centre company",
+    "opens": "Not stated in the filing; it fits the stated data, analytics and AI push.",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "the Company has completed today i.e. 30th November, 2026, the acquisition of 2,500 equity shares of face value ₹10/- each of Arvind Global Capability Center Private Limited (“GCC”) constituting 25% of its paid-up equity share capital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material and sourcing costs are rising after the West Asia conflict. Management expects new-season products to cost about 5% more and plans to offset this with MRP increases of 1.5-2%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we speak, I think our cost increase will be about 5%and we are confident of mitigating that through MRP increases."
+   },
+   {
+    "condition": "Rupee depreciation is raising the cost of dollar-denominated imports from Bangladesh, which have also faced geopolitical delays.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Number two, the rupee keeps depreciating and Bangladesh purchases being dollar-denominated, over the last 2 years itself, we have lost almost 10% to 12% on that point alone."
+   },
+   {
+    "condition": "GST on apparel priced below ₹2,500 was cut from 12% to 5%, leaving consumers more disposable income.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "During the quarter, government reduced GST on articles priced less than INR2,500 to 5% from an earlier 12% rate."
+   },
+   {
+    "condition": "GST on premium apparel rose from 12% to 18%, which hurt the PVH brands for a few months. The latest call says this is behind them.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "PVH brands are gaining momentum and have recovered from their GST setback."
+   },
+   {
+    "condition": "Demand is shifting towards strong brands that sell direct to consumers, and towards premium products. Management says it is gaining market share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Strong brands with direct-to-consumer focus continue to drive higher market share"
+   }
+  ],
+  "summary": "Most of what is new at Arvind Fashions builds on its existing branded menswear business rather than a new line of business. The one step that is genuinely new to the company is its first owned shirt factory in Madhya Pradesh. At steady state it should make 3 lakh units a month and cover 25-30% of shirt needs. It is meant to protect margins against Bangladesh import delays and the weak rupee, with a payback of 3-3.5 years, but it adds no external sales. Online direct-to-consumer sales are already 13-18% of quarterly sales and growing 28% or more, with brand websites now launching, starting with Tommy Hilfiger in September 2026. Adjacent categories, led by footwear, are about 25% of sales; management hopes to double footwear in three years, though growth slowed to 13% in Q2 FY27. After buying out Flipkart's stake, the company fully owns Flying Machine and is repositioning it as a unisex Gen Z denim brand that is still not profitable. Compared with earlier calls, the latest call adds the factory, cuts the long-term direct-channel aim from 75% to 65%, and reports slower Q2 growth of 10% (about 15% adjusted for festive timing), against guidance of 12-15%. Still unproven are the factory economics, the profitability of the new brand websites, the Flying Machine turnaround, and whether a 5% rise in input costs can be fully passed on to consumers.",
+  "nothing_new_because": null
+ }
+}

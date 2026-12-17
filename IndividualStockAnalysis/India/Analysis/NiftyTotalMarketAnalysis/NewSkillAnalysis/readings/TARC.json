@@ -1,0 +1,551 @@
+{
+ "symbol": "TARC",
+ "stamp": "f2f0bda54de820a58e936e43db99123d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:29",
+ "usage": {
+  "input": 33322,
+  "output": 9289,
+  "seconds": 75
+ },
+ "cost_usd": 0.319068,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 593.02,
+   "sales_prev_ttm_cr": 103.93,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 128.81,
+   "sales_growth_latest_quarter": 17.749636098981078,
+   "opm_pct": -1.91,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 933
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857766",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737883",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — TARC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437883",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation under Regulation 8(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106438133",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — regulatory approval",
+    "doc_id": "106459446",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"TARC Limited secures Occupancy Certificate for TARC Tripundra\".",
+    "doc_id": "106459450",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of licenses/ regulatory approvals",
+    "doc_id": "106495101",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"TARC Limited advances into the next chapter of Luxury Living on the back of execution and vision for future developments\".",
+    "doc_id": "106495165",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — TARC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525126",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Financial Results for Q3FY26\".",
+    "doc_id": "106525294",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"TARC Unveils Ishvara at TARC Ishva\".",
+    "doc_id": "106561375",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — intimation of payment of interest on NCDs.",
+    "doc_id": "106572816",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"TARC Limited builds momentum with Delivery Milestones and expansion of Luxury Pipeline\".",
+    "doc_id": "106590577",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106605401",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — TARC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647466",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 29, 2026.",
+    "doc_id": "106647469",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — re-appointment of Internal Auditor and Cost Auditor.",
+    "doc_id": "106647621",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Financial Results for FY2026\".",
+    "doc_id": "106648177",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"TARC Limited reports Presales and Collections Growth in Q1 FY27\".",
+    "doc_id": "106688595",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of Mr Mridul Srivastava as Chief Human Resources Officer of the company w.e.f. July 09, 2026.",
+    "doc_id": "106691894",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of Mr Ankush Kaul as Chief Business Officer of the company w.e.f. July 09, 2026.",
+    "doc_id": "106691895",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of Mr Ajay Gupta as Chief Development Officer of the company w.e.f. July 16, 2026.",
+    "doc_id": "106691896",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — TARC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737250",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737295",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106737387",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Others — Others",
+    "doc_id": "106737398",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106737454",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'AGM Intimation'.",
+    "doc_id": "106737465",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Financial Results for Q1FY2027\".",
+    "doc_id": "106737821",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Resignation — Resignation of Doogar & Associates as the statutory auditors of TARC Projects Limited, a material subsidiary of the Company, vide its letter dated August 12, 2026.",
+    "doc_id": "106741601",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — letters to shareholders providing web link to access the Annual Report and Notice of AGM.",
+    "doc_id": "106761474",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778910",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106851141",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — reconstitution of Committees of the Board.",
+    "doc_id": "106851174",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — TARC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857379",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Financial Results for Q2 & H1 FY2027\".",
+    "doc_id": "106857695",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106881378",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Resignation — Resignation of Mr Ankush Kaul as Chief Business Officer of the company w.e.f. December 09, 2026.",
+    "doc_id": "106883661",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106883666",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TARC Ltd. develops luxury and ultra-luxury residential projects in New Delhi and Gurugram. It sells apartments mainly to end-users, HNIs and NRIs through experience centres and channel partners. Its three current residential developments have a stated gross development value (GDV) of ₹9,000 crore. They are TARC Tripundra in Delhi (₹1,000 crore GDV, 187 units, occupancy certificate received December 2025, now being handed over), TARC Kailasa in Delhi (₹4,400 crore GDV) and TARC Ishva in Sector 63A, Gurugram (₹3,600 crore GDV). In H1 FY27 the company reported pre-sales of ₹955 crore, collections of ₹462 crore and revenue of ₹345.94 crore, which it attributes to revenue recognition from Tripundra; no segment split of sales is given.",
+  "new": [
+   {
+    "name": "TARC Tripundra completion and revenue recognition",
+    "kind": "product",
+    "what": "Tripundra is a boutique luxury project in New Delhi. The documents say it was launched in FY2023. It received its Completion cum Occupancy Certificate on 2 December 2025 and handovers to customers have begun. Because the company books revenue as projects are handed over, Tripundra has lifted reported sales from ₹104 crore to ₹593 crore over the last four quarters. This is the company's existing business finally reaching the income statement, not a new line of business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Occupancy certificate granted 2 December 2025; revenue recognition through Q4 FY26, Q1 FY27 and Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue Recognition of TARC Tripundra of over ~₹1,000 crore (milestone placed in FY 2026-27)",
+     "market": null
+    },
+    "numbers_note": "The documents do not give revenue by project. GDV is ₹1,000 crore; H1 FY27 pre-sales were ₹33 crore and collections ₹83 crore. Q2 FY27 consolidated revenue was ₹128.81 crore against ₹6.87 crore a year earlier. The Q2 presentation shows two different PAT figures: ₹4.05 crore on the highlights slide and ₹4.39 crore in the table.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The company places the roughly ₹1,000 crore of Tripundra revenue recognition in FY2026-27. After that, its milestones move recognition to Kailasa and Ishva (FY2029-30), so Tripundra should contribute little to sales three years out, although it dominates sales today.",
+    "earnings_effect": "Not stated for the project itself. Consolidated EBITDA margin was 12.63% in H1 FY27 against 27.54% in H1 FY26, and 2.09% in Q2 FY27. Q2 FY27 PBT was a loss of ₹13.06 crore; the reported profit came from a tax credit.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "With TARC Tripundra progressing through the revenue recognition phase, the Company is increasingly realising the financial value of its development portfolio, strengthening its earnings profile and demonstrating the contribution of project execution to financial performance."
+     },
+     {
+      "doc": "P2",
+      "quote": "Total Income for Q1FY2027 stood at ₹218.71 crore, reflecting continued revenue recognition"
+     }
+    ],
+    "watch": "Sales will be lumpy once Tripundra is fully recognised, and margins have been thin, with Q2 FY27 EBITDA margin at 2.09% and a pre-tax loss."
+   },
+   {
+    "name": "Pipeline of three ultra-luxury developments in Delhi",
+    "kind": "product",
+    "what": "The company plans three new luxury and ultra-luxury developments in Delhi, of about 1.0, 0.5 and 1.0 million sq ft (about 7, 3 and 7 acres). For each it says approvals are in place and design finalisation is in progress. It says it is working with internationally acclaimed architects and designers. Its 5-year cash-flow projection of about ₹10,000 crore includes these upcoming developments.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shown in the Q1 FY27 (August 2026) and Q2 FY27 (November 2026) presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company projects to generate ~₹10,000 crores of cashflows over next 5 years (includes existing and upcoming developments); Additional Revenue Recognition for Upcoming Developments in FY2031 & 32",
+     "market": "Delhi ultra-luxury segment described as supply constrained and significantly underserved"
+    },
+    "numbers_note": "No GDV is given for these projects; only area (about 2.5 million sq ft in total) is stated. The FY30 cash-flow bar was raised from ₹2,800-3,000 crore in the August presentation to about ₹4,000 crore in the November presentation.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The company's own milestones place revenue recognition for the upcoming developments in FY2031-32, beyond a three-year horizon. Pre-sales and cash flow could still be large before then, but no GDV is stated to size them.",
+    "earnings_effect": "The company says ultra-luxury offers strong realisations and healthy margins, and that luxury-led developments carry structurally higher margins. No project margin figure is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We are advancing towards the introduction of our next generation of Luxury and ultra-Luxury residential developments, supported by collaborations with internationally acclaimed architects, designers and consultants."
+     },
+     {
+      "doc": "P1",
+      "quote": "~1.0 mn sqft | ~7 acre | Approvals in Place - Design Finalization in Progress"
+     },
+     {
+      "doc": "P1",
+      "quote": "Company projects to generate ~₹10,000 crores of cashflows over next 5 years*"
+     }
+    ],
+    "watch": "None of the three has been launched or priced yet, so timing of launches, demand at ultra-luxury price points and the cash-flow projection are all unproven."
+   },
+   {
+    "name": "Selection as prime developer for ~98 acres at Greater Aligarh, Uttar Pradesh",
+    "kind": "geography",
+    "what": "On 8 December 2026 TARC disclosed that the Aligarh Development Authority selected it as prime developer for allotment and development of about 98 acres at Greater Aligarh, Uttar Pradesh. This is outside the company's stated Delhi and Gurugram focus, and far larger in land area than its current projects. The selection is subject to a development agreement still to be executed with the authority.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2026-12-08",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value, product type or timeline is stated; only the land area of about 98 acres.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The filing gives only land area and no development value, product mix or schedule, so it cannot be set against ₹593 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "development of approxirnately 98 acres of land at Greater Aligarh. Uttar Pradesh."
+     }
+    ],
+    "watch": "The development agreement has not been executed, and it is unclear how a project in a non-metro market fits the company's luxury Delhi/Gurugram model."
+   },
+   {
+    "name": "Expansion of TARC Ishva, Gurugram",
+    "kind": "capacity",
+    "what": "TARC Ishva's RERA registration was amended to raise the development area from 6.95 acres to 9.1405 acres. A second phase was planned for Q4 FY26, with 'Ishvara' unveiled in March 2026. Total sales potential was raised to about ₹3,600 crore. Ishva had ₹494 crore of pre-sales and ₹211 crore of collections in H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "RERA addendum January 2026; second phase planned within Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3600,
+     "capex_cr": null,
+     "target": "Revenue Recognition begins for Kailasa & Ishva of ~₹8,000 crore (FY2029 & 30)",
+     "market": null
+    },
+    "numbers_note": "₹3,600 crore is Ishva's total GDV / sales potential, not an order. H1 FY27 pre-sales were ₹494 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Ishva's ₹3,600 crore GDV, with recognition guided to begin in FY2029-30, is about six times trailing sales of ₹593 crore. It would be a large share of sales once handovers start.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "situated at Sector 63A, Gurugram, making the total development area to 9.1405 acres from earlier 6.95"
+     },
+     {
+      "doc": "F008",
+      "quote": "TARC lshva second phase launch is planned within Q4FY26."
+     }
+    ],
+    "watch": "Revenue depends on construction and completion around FY2029-30, so delays would push recognition out."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-08",
+    "what": "Selected as prime developer for allotment and development of about 98 acres of land at Greater Aligarh",
+    "customer": "Aligarh Development Authority",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "development of approxirnately 98 acres of land at Greater Aligarh. Uttar Pradesh."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Andy Fisher Workshop, Singapore",
+    "what": "Architecture for TARC Kailasa",
+    "opens": "Internationally benchmarked design for the company's ultra-luxury product. It is a design collaboration, not a new business.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Private lift lobbies, large-format rooms, and architecture by Andy Fisher Workshop, Singapore"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Delhi's urban core has very little developable land, limiting new supply and supporting prices",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Delhi’s urban core has near-zero developable land."
+   },
+   {
+    "condition": "Ultra-luxury housing in Delhi is described as underserved despite rising demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The ultra-luxury segment in Delhi remains significantly underserved despite rising demand for large-format, amenity-rich and professionally managed residences."
+   },
+   {
+    "condition": "Demand from HNIs, business families and NRIs for premium homes in the capital",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Delhi continues to attract strong demand from HNIs, business families, senior professionals and NRIs seeking premium lifestyle offerings and long-term asset security in the Capital."
+   },
+   {
+    "condition": "Metro and road upgrades across Delhi and Gurugram improving connectivity",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Metro expansion, road upgrades and urban redevelopment initiatives across Delhi and Gurugram continue to enhance connectivity and strengthen premium residential demand."
+   }
+  ],
+  "summary": "TARC remains a luxury residential developer in Delhi and Gurugram. The jump in sales, from ₹104 crore to ₹593 crore over the last four quarters, comes from completing and handing over TARC Tripundra, an existing project now recognised as revenue, rather than from a new business. The company guides about ₹1,000 crore of Tripundra recognition in FY2026-27, then about ₹8,000 crore from Kailasa and Ishva starting FY2029-30, so sales should stay lumpy in between. What is genuinely new is a pipeline of three ultra-luxury Delhi projects of about 2.5 million sq ft (approvals in place, designs being finalised, revenue guided for FY2031-32) and the December 2026 selection by the Aligarh Development Authority for about 98 acres in Uttar Pradesh. The Aligarh project is a new geography but has no stated value and no signed development agreement. The company raised its FY30 cash-flow projection to about ₹4,000 crore from ₹2,800-3,000 crore and claims higher margins for ultra-luxury. Recent margins have been weak, however: Q2 FY27 EBITDA margin was 2.09% with a pre-tax loss, and H1 EBITDA margin was 12.63% against 27.54% a year earlier. No call transcript was provided, so all of this rests on presentations and filings.",
+  "nothing_new_because": null
+ }
+}

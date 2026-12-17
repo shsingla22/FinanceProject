@@ -1,0 +1,257 @@
+{
+ "symbol": "TATAINVEST",
+ "stamp": "97975434bc38d474c8ae9cb3b3121a5a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:49",
+ "usage": {
+  "input": 92744,
+  "output": 2660,
+  "seconds": 22
+ },
+ "cost_usd": 0.424176,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 372.0,
+   "sales_prev_ttm_cr": 319.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 122.0,
+   "sales_growth_latest_quarter": -0.20779220779220775,
+   "opm_pct": 90.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 262
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Tata Investment Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513545",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — The Board of Directors at its Meeting held today, based on the recommendations of the Nomination and Remuneration Committee, has designated Mr. Bahram N. Vakil, Independent Director (DIN: 00283980) as Vice Chairman of the Company with effect from March 20, 2026.",
+    "doc_id": "106561621",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Tata Investment Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106596025",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Change in Management — re-appointment of Mr. Jamshed Patel as Chief Compliance Officer of the Company.",
+    "doc_id": "106596031",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Date of Annual General Meeting of the Company and Intimation of Record Date pursuant to Regulation 42 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015''.",
+    "doc_id": "106614715",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Date of Payment of Final Dividend'.",
+    "doc_id": "106614747",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Communication To Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106618928",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Intimation to the holders of physical securities to furnish KYC Details and to claim shares from Suspense andEscrow Demat Account (SEDA)",
+    "doc_id": "106641777",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106654956",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has sent a letter to the shareholders providing weblink and QR code of the Annual Report 2025-26'.",
+    "doc_id": "106655003",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — ESG Rating Update.",
+    "doc_id": "106688970",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Tata Investment Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724790",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Tata Investment Corporation Limited with respect to recent news item captioned Why are Tata group stocks falling today? TTML, Tata Chem, TMPV dip up to 5%. The response from the Company is awaited.",
+    "doc_id": "106800481",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "News Verification — The Exchange has sought clarification from Tata Investment Corporation Limited with respect to recent news item captioned Why are Tata group stocks falling today? TTML, Tata Chem, TMPV dip up to 5%. The response from the Company is attached.",
+    "doc_id": "106801675",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Tata Investment Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840497",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Retirement — Retirement of Mr. Noel N Tata as the Chairman",
+    "doc_id": "106855675",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Appointment — Appointment of Mr. Abizer Shabbir Diwanji as Non- Executive Independent Director of the company w.e.f. November 12, 2026.",
+    "doc_id": "106855678",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106855686",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "News Verification — The Exchange has sought clarification from Tata Investment Corporation Limited with respect to recent news item captioned Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms. The response from the Company is awaited.",
+    "doc_id": "106863357",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "News Verification — The Exchange has sought clarification from Tata Investment Corporation Limited with respect to recent news item captioned Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms. The response from the Company is attached.",
+    "doc_id": "106863519",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Investment Corporation is a Middle-Layer, non-deposit-taking NBFC registered with the Reserve Bank of India. It holds long-term investments in quoted and unquoted securities, mostly Tata Group companies, and has no customers in the usual sense. Its income comes from dividends, interest, derivatives, rent and fair-value gains: standalone total income was ₹426.34 crore in FY2025-26, against ₹369.48 crore a year earlier, and quoted and unquoted holdings were valued at ₹32,085.34 crore on March 31, 2026. Its consolidated results also include a wholly owned trading subsidiary, Simto Investment, and three associates: Tata Asset Management (32.09%), Tata Trustee Company (50%) and Amalgamated Plantations (24.61%). The documents do not split income by segment.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Foreign institutional investors sold Indian equities heavily in FY2026. This weighs on the market value of the company's quoted portfolio, which fell from ₹34,342.94 crore to ₹32,085.34 crore over the year.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Foreign Institutional Investors (FIIs) remained large net sellers in FY 2026, divesting approximately ₹1.80 lac crore worth of equities, as per SEBI data."
+   },
+   {
+    "condition": "The US–Iran / West Asia conflict has raised energy prices and the risk of supply disruption. This could hurt the earnings, and therefore the dividends and valuations, of the Indian companies it invests in.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The West Asia conflict poses unprecedented supply chain disruption risk; elevated energy prices and constrained supply and may adversely affect domestic production in 2026-27."
+   },
+   {
+    "condition": "Consensus forecasts expect Nifty 50 earnings to rebound by about 15% in 2026-27. If that happens, it would support portfolio values and dividend income.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "On a positive note, the consensus Bloomberg Analyst earnings forecast for Nifty 50 for the year 2026-27 is upwards 15%."
+   },
+   {
+    "condition": "Rising SIP inflows are expanding domestic mutual fund assets. This supports the market generally and is relevant to the 32.09%-owned associate Tata Asset Management, whose AUM was ₹203,175 crore.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The rising SIP inflows resulting in expanding domestic mutual fund AUMs which have largely acted as support in these uncertain markets, could record a substantial appreciation if earnings growth is achieved as estimated."
+   },
+   {
+    "condition": "A news report linked an RBI push on listing norms to a possible Tata Sons IPO, and the stock rallied. The Exchange sought clarification and the company's reply was attached, but its content is not shown. The report concerns the regulator and the group, not anything the company stated.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F019",
+    "quote": "Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms."
+   }
+  ],
+  "summary": "Nothing in these documents is new for this company in the sense of a new product, business line, market, order, partnership or capacity. The Board's report states there was no change in the nature of business, and it remains a long-term investment company with 22 employees. Its 'sales' are dividends, interest and fair-value gains, which move with markets and with investee payouts rather than with anything the company launches. That explains the 20.8% fall in the latest quarter against a year earlier. Gains realised on selling equity investments (₹345.00 crore post-tax in FY2025-26) go to retained earnings through other comprehensive income, not to reported income. The year's events were a 1:10 share split, a ₹3.40 dividend, board changes, and exchange queries on news about Tata group stocks, including one on a possible Tata Sons IPO. None of these is a new business, and the company's reply on the IPO report is not shown. The outlook depends on industry conditions: FII selling and the West Asia conflict are headwinds, while an expected earnings rebound and rising SIP inflows (relevant to its associate Tata Asset Management) are modest tailwinds.",
+  "nothing_new_because": "The company is a passive holding company for long-term investments, and the documents report no new business, product, market, order, partnership or capacity; the Board states there was no change in the nature of business."
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## KTKBANK — Karnataka Bank Ltd.
 
@@ -8,15 +8,15 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & CEO of the Bank on an interim basis** | Raghavendra Srinivas Bhat (end of term; last day 2026-11-15) | Biji Sreekrishnavilas Sankaranarayanan (interim; internal; from 2026-11-16) | effective | 2026-11-15 |
-| **Whole Time Director in the category of Managing Director & Chief Executive Officer (MD & CEO) and Key Managerial Personnel (KMP) of the Bank** | Biji Sreekrishnavilas Sankaranarayanan (interim holder replaced) | Udaya Kumar Hebbar (external) | announced, not yet effective | 2026-11-18 |
+| **Managing Director & CEO** | Raghavendra Srinivas Bhat (end of term; last day 2026-11-15) | Biji Sreekrishnavilas Sankaranarayanan (interim; internal; from 2026-11-16) | effective | 2026-11-15 |
+| **Managing Director & CEO** | Biji Sreekrishnavilas Sankaranarayanan (interim holder replaced; last day 2026-12-04) | Udaya Kumar Hebbar (external; from 2026-12-04) | effective | 2026-11-18 |
 
-- **Why Raghavendra Srinivas Bhat is leaving, in the filing's words:** “consequent to completion of his tenure”
-- In the documents: “Leading south Indian private bank -Karnataka Bank, is pleased to announce the appointment of Mrs. Biji Sreekrishnavilas Sankaranarayanan as the new Managing Director & CEO of the Bank on interim basis.” — [2026-11-16 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_16112026184718_PressRelease.pdf) · [2026-11-15 Cessation](https://nsearchives.nseindia.in/corporate/KTKBANK_15112026222440_MDCESSATIONSigned.pdf) · [2026-11-15 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_15112026223847_INTERIMMDSigned.pdf) · +1 more
-- **Why Biji Sreekrishnavilas Sankaranarayanan is leaving, in the filing's words:** “on interim basis for a period of two months with effect from November 16, 2026 or up to the date on which the full time / regular MD & CEO assumes charge, whichever is earlier” Stays on as: not stated (she was Executive Director when given interim charge).
-- In the documents: “Karnataka Bank, a leading private sector bank with a legacy of over a century, is pleased to announce the appointment of Mr. Udaya Kumar Hebbar as its new Managing Director & Chief Executive Officer (MD & CEO).” — [2026-11-18 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026112025_MDAPPOINTMENTSEFiling18112026Signed.pdf) · [2026-11-18 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026190937_MDPRSD.pdf) · [2026-11-16 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_16112026184718_PressRelease.pdf) · +1 more
+- **Why Raghavendra Srinivas Bhat is leaving, in the filing's words:** “Cessation as MD & CEO of the Bank, consequent to completion of tenure.”
+- In the documents: “Mr. Raghavendra Srinivas Bhat (DIN: 11165725) has ceased to be the Managing Director & CEO of the Bank with effect from the close of business hours of today, i.e., November 15, 2026, consequent to completion of his tenure.” — [2026-12-04 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_04122026103215_MDASSUMING_CHARGESEF.pdf) · [2026-11-16 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_16112026184718_PressRelease.pdf) · [2026-11-15 Cessation](https://nsearchives.nseindia.in/corporate/KTKBANK_15112026222440_MDCESSATIONSigned.pdf) · +1 more
+- **Why Biji Sreekrishnavilas Sankaranarayanan is leaving, in the filing's words:** “Change in designation due to completion of tenure of holding charge as Managing Director & CEO on interim basis.” Stays on as: Executive Director, in the category of Whole Time Director of the Bank.
+- In the documents: “we inform that Mr. Udaya Kumar Hebbar (DIN: 07235226) has assumed charge today, i.e., on December 04, 2026, as the Managing Director & CEO of the Bank.” — [2026-11-18 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026112025_MDAPPOINTMENTSEFiling18112026Signed.pdf) · [2026-11-18 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026190937_MDPRSD.pdf) · [2026-11-16 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_16112026184718_PressRelease.pdf) · +1 more
 
-*All 19 filing(s) read for the seats:* [2026-11-18 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026112025_MDAPPOINTMENTSEFiling18112026Signed.pdf) · [2026-11-18 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026190937_MDPRSD.pdf) · [2026-11-16 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_16112026184718_PressRelease.pdf) · [2026-11-15 Cessation](https://nsearchives.nseindia.in/corporate/KTKBANK_15112026222440_MDCESSATIONSigned.pdf) · [2026-11-15 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_15112026223847_INTERIMMDSigned.pdf) · [2026-10-19 Change in Management](https://nsearchives.nseindia.com/corporate/KTKBANK_19102026204144_COO_Resignation_SE_Filing_19102026SD.pdf) · +13 more
+*All 22 filing(s) read for the seats:* [2026-12-04 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_04122026103215_MDASSUMING_CHARGESEF.pdf) · [2026-12-04 General Updates](https://nsearchives.nseindia.in/corporate/KTKBANK_04122026103750_MDASSUMING_CHARGESEF.pdf) · [2026-12-04 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_04122026161836_FPRPSD.pdf) · [2026-11-18 Appointment](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026112025_MDAPPOINTMENTSEFiling18112026Signed.pdf) · [2026-11-18 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_18112026190937_MDPRSD.pdf) · [2026-11-16 Press Release](https://nsearchives.nseindia.in/corporate/KTKBANK_16112026184718_PressRelease.pdf) · +16 more
 
 ### 2. Financials — the last three years
 
@@ -24,8 +24,8 @@
 |---|---:|---:|---:|
 | Revenue (₹ cr) | 8,299 | 9,014 | 8,918 |
 | Revenue growth (%) | 14.9 | 8.6 | -1.1 |
-| Financing profit (₹ cr) | 316 | 457 | 255 |
-| Financing profit margin (%) | 3.8 | 5.1 | 2.9 |
+| Financing profit (₹ cr) | 316 | 457 | 362 |
+| Financing profit margin (%) | 3.8 | 5.1 | 4.1 |
 | PAT (₹ cr) | 1,307 | 1,273 | 1,311 |
 | PAT growth (%) | 10.8 | -2.6 | 3.0 |
 | PAT margin (%) | 15.7 | 14.1 | 14.7 |
@@ -36,49 +36,48 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/KTKBANK.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹361.95 on 2026-11-13 (the close before) → ₹339.70 on 2026-11-26: **-6.1%**; Nifty 500 +1.5% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Raghavendra Srinivas Bhat** — Managing Director & CEO of the Bank on an interim basis, in the seat since FY2026 per the filing.
+**Raghavendra Srinivas Bhat** — Managing Director & CEO, in the seat since FY2026 per the filing.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
 | Mar 2025 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Revenue (₹ cr) | 9,014 | 8,918 | -1.1% a year over 1 year |
-| Financing profit (₹ cr) | 457 | 255 | -44.2% a year over 1 year |
+| Financing profit (₹ cr) | 457 | 362 | -20.8% a year over 1 year |
 | PAT (₹ cr) | 1,273 | 1,311 | +3.0% a year over 1 year |
-| Financing profit margin (%) | 5.1 | 2.9 | -2.2 pts |
+| Financing profit margin (%) | 5.1 | 4.1 | -1.0 pts |
 | ROE (%) | 10.5 | 9.9 | -0.6 pts |
 
-**Biji Sreekrishnavilas Sankaranarayanan** — Whole Time Director in the category of Managing Director & Chief Executive Officer (MD & CEO) and Key Managerial Personnel (KMP) of the Bank, in the seat since FY2027 per the filing.
+**Biji Sreekrishnavilas Sankaranarayanan** — Managing Director & CEO, in the seat since FY2027 per the filing.
 
 *No tenure record: the tenure is shorter than one full fiscal year on file.*
 
 ### 4. Track record — the incoming management
 
-**Biji Sreekrishnavilas Sankaranarayanan** — Managing Director & CEO of the Bank on an interim basis (interim). from: internal; experience: 31 years; qualifications: Postgraduate in Mathematics, MBA in HR and has a Professional Certification in Management of Social Initiatives (IIMK).
+**Biji Sreekrishnavilas Sankaranarayanan** — Managing Director & CEO (interim). from: internal; experience: 31 years; qualifications: Postgraduate in Mathematics, MBA in HR and has a Professional Certification in Management of Social Initiatives (IIMK).
 
-The filing's own profile: “Mrs Biji S S who is presently working as Executive Director of Karnataka Bank is a Strategic Banking Leader with 31 years of end-to-end experience in South Indian bank across corporate banking, retail & branch banking, liabilities, secured assets, transformation and digital modernization.”
-
-| Earlier role | Company | From | To |
-|---|---|---|---|
-| Executive Director | The Karnataka Bank Limited (KTKBANK) | 2026 | 2026 |
-
-**Udaya Kumar Hebbar** — Whole Time Director in the category of Managing Director & Chief Executive Officer (MD & CEO) and Key Managerial Personnel (KMP) of the Bank. from: external; experience: 40+ years.
-
-The filing's own profile: “Mr. Udaya Kumar Hebbar brings with him over four decades of experience in Banks and NBFCs, with expertise spanning banking operations, commercial banking, rural and agricultural finance, micro-banking, corporate governance, risk management. Prior to joining Kamataka Bank, he served as the Chief Executive Officer of CreditAccess Grameen Limited from September 2010 to June 2015 and subsequently as its Managing Director & CEO from June 2015 to June 2025.”
+The filing's own profile: “Mrs. Biji S S who is presently working as Executive Director of The Karnataka Bank Limited with effect from July 15, 2026 is a Strategic Banking Leader with 31 years of end-to-end experience across corporate banking, retail and branch banking, liabilities, secured assets, transformation and digital modernization. Proven track-record in the organisation where she worked earlier, in steering nationwide banking networks (950) as independent profit centres, scaling corporate banking verticals, strengthening risk frameworks, improving asset quality, enhancing customer acquisition models and architecting digital / operational turnaround journeys.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Non-Executive (Nominee) Director | CreditAccess Life Insurance Limited | 2026 | — |
-| Deputy Chairman, Supervisory Board | CreditAccess India, BV, Amsterdam | 2025 | — |
-| Non-Executive (Nominee) Director | CreditAccess Grameen Limited (CREDITACC) | 2025 | — |
-| Non-Executive Director | Ametra Investment Managers Pvt. Ltd. (formerly Elever Investment Advisers Pvt. Ltd.) | 2025 | — |
-| Non-Executive Director | CreditAccess India Foundation | 2025 | — |
+| Executive Director | The Karnataka Bank Limited (KTKBANK) | 2026 | — |
+| — | South Indian bank (SOUTHBANK) | — | — |
+
+**Udaya Kumar Hebbar** — Managing Director & CEO. from: external; experience: 40+ years.
+
+The filing's own profile: “Commercial banking and financial-services leader with 40+ years of experience spanning banking operations, commercial banking, rural and agricultural finance, micro-banking, governance, risk and regulated financial institutions. Mr. Udaya Kumar Hebbar started his banking career with Corporation Bank and passed through leadership roles in Banking in ICICI Bank Limited. He worked as Head of Commercial Banking & Payment Operations in Barclays Bank PLC, Mumbai.”
+
+| Earlier role | Company | From | To |
+|---|---|---|---|
 | Managing Director & Chief Executive Officer | CreditAccess Grameen Limited (CREDITACC) | 2015 | 2025 |
 | Chief Executive Officer | CreditAccess Grameen Limited (CREDITACC) | 2010 | 2015 |
+| Non-Executive (Nominee) Director | CreditAccess Grameen Limited (CREDITACC) | 2025 | — |
+| Non-Executive (Nominee) Director | CreditAccess Life Insurance Limited | 2026 | — |
+| Deputy Chairman, Supervisory Board | CreditAccess India, BV, Amsterdam | 2025 | — |
+| Non-Executive Director | Ametra Investment Managers Pvt. Ltd. (formerly Elever Investment Advisers Pvt. Ltd.) | 2025 | — |
+| Non-Executive Director | CreditAccess India Foundation | 2025 | — |
 | Head of Commercial Banking & Payment Operations | Barclays Bank PLC, Mumbai | — | — |
 | Leadership Roles in Banking | ICICI Bank Limited (ICICIBANK) | — | — |
 | Banking Operations roles | Corporation Bank | — | — |

@@ -1,0 +1,513 @@
+{
+ "symbol": "PAGEIND",
+ "stamp": "398a4751a75f87d7d6725e00832be9af",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:39",
+ "usage": {
+  "input": 92270,
+  "output": 9343,
+  "seconds": 75
+ },
+ "cost_usd": 0.5559400000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5500.0,
+   "sales_prev_ttm_cr": 5019.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1440.0,
+   "sales_growth_latest_quarter": 0.1154144074360961,
+   "opm_pct": 21.0,
+   "industry": "Garments & Apparels",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 228
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866533",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749344",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647606",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528787",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450929",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Page Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025 and 2nd Interim Dividend 2025-26.",
+    "doc_id": "106441568",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release and Investor Presentation\".",
+    "doc_id": "106441584",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Re-constitution of Audit Committee",
+    "doc_id": "106517838",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Page Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521457",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release & Investor Presentation\".",
+    "doc_id": "106521471",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Page Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633447",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — Press Release and Investor Presentation",
+    "doc_id": "106633449",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Page Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741480",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release and Investor Presentation\".",
+    "doc_id": "106741489",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Declaration under Regulation 34(1)(b)'.",
+    "doc_id": "106742511",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Resignation — Resignation of Murugesh C as Company Secretary & Compliance Officer of the company w.e.f. August 26, 2026.",
+    "doc_id": "106758374",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106758421",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 Pendency of Litigation",
+    "doc_id": "106766346",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI LODR Regulations 2015 Update on litigation",
+    "doc_id": "106786257",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Appointment — Appointment of Arjun Sunil Makhecha as Company Secretary & Compliance Officer of the company w.e.f. October 14, 2026.",
+    "doc_id": "106817210",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106828811",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Page Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856606",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release and Investor Presentation\".",
+    "doc_id": "106856612",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Clarification on Media Reports regarding FEMA Non-Compliance in Q2-FY27 Results",
+    "doc_id": "106859921",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Page Industries makes and sells Jockey-branded innerwear for men and women, plus athleisure and outerwear, in India and parts of the Middle East. It also sells Speedo swimwear. It sells mainly to distributors who supply about 115,426 multi-brand outlets, through 1,662 exclusive brand stores and 921 large-format stores, and online through marketplaces, quick commerce and its own jockey.in site. In May 2026 it said e-commerce was 15% of its sales. It does not give category shares, but says men's innerwear is its largest base. Sales for the four quarters to September 2026 were ₹5,500 crore, 9.6% above the prior four quarters. The latest quarter's operating margin was 21%.",
+  "new": [
+   {
+    "name": "JKY Groove street-fashion collection",
+    "kind": "product",
+    "what": "JKY Groove is a youth street-fashion line inside the athleisure range. It was piloted in Q1 FY26 in about 50 exclusive stores, widened to 150 stores in Q3 FY26, and its third season (Groove 3) launched in June 2026 in close to 500 exclusive stores plus selected multi-brand stores and all of e-commerce. Management calls it a collection rather than a brand, and says it could one day become a sub-brand. It matters because it moves the company towards fashion-led, younger buyers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY26 (summer 2025), with a pilot in about 50 exclusive brand stores",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "quarter after quarter we will be expanding the reach",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for Groove.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales figure or target for Groove. They give only the store reach: 50, then 150, then about 500 exclusive stores out of 1,662.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The first launch in Q1, we had reached about 50 EBOs and of course on jockey.in and it was selectively available on Myntra. In Q3, that has expanded to 150 EBOs."
+     },
+     {
+      "doc": "T2",
+      "quote": "This year, the collection was taken to close to 500 exclusive brand stores across the country and has been received very, very well and our sell-through numbers look very good."
+     }
+    ],
+    "watch": "It is still sold in a limited set of stores, and management itself calls it early days with an unproven business model."
+   },
+   {
+    "name": "Bonded-technology premium innerwear and bras",
+    "kind": "product",
+    "what": "In September 2025 the company launched men's innerwear and bras made with bonded technology. These are its highest-priced products so far. Management credits the range with much of the rise in average selling price and premiumisation, backed an all-India outdoor campaign in May 2026, and plans to take the range to the whole network wherever stores can sell such price points.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The plan is to take it to the entire network.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the range. Its effect shows only in the gap between value and volume growth: Q2 FY27 value grew 11.5% against 5.5% volume growth, and that gap also includes a 2.5% price increase.",
+    "earnings_effect": "Management says premium ranges such as Bonded lift average selling prices. It does not state the margin effect, and notes some of the bonded material is imported.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Continuing our focus on innovation, we launched men's innerwear and bras with bonded tech in September."
+     },
+     {
+      "doc": "T3",
+      "quote": "In terms of the Bonded line, I think a lot of our numbers in terms of ASP increase and premiumization is thanks to the Bonded collection, both in men's innerwear wear as well as bras, very, very well accepted all through quarter 3 and quarter 4."
+     }
+    ],
+    "watch": "Management says the technology can be copied, and the range depends on a few imported suppliers whose lead times were stretched by Middle East disruption."
+   },
+   {
+    "name": "Disney and Marvel licensed character merchandise",
+    "kind": "partnership",
+    "what": "The company has a collaboration with Disney and Marvel to sell character merchandise under Jockey. It went to market at the end of June 2026, with most revenue expected from Q2 FY27, and the November 2026 call called the response very encouraging. Management says it could lead to tie-ups with other character licences.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "End of June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size for the licensed range.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Another big piece is the collaboration with Disney and Marvel to bring in character merchandise."
+     },
+     {
+      "doc": "T1",
+      "quote": "The response to our newly launched Disney and Marvel range has also been very encouraging."
+     },
+     {
+      "doc": "T2",
+      "quote": "This also opens up a window for us to collaborate with other licenses in the character merchandise space going forward."
+     }
+    ],
+    "watch": "Management itself calls this a crowded category, with many brands already selling character merchandise."
+   },
+   {
+    "name": "Jockey licence for the whole GCC (Saudi Arabia, Kuwait, Bahrain)",
+    "kind": "geography",
+    "what": "The company was already present in UAE, Oman and Qatar, and has now gained the Jockey licence for Saudi Arabia, Kuwait and Bahrain, giving it the whole GCC. It said groundwork had been done over a year and it expected to launch soon. No launch is reported in the later calls. At the same time, a dispute with a former UAE distributor (Yellow Flower Trading) is under appeal.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Disclosed in the February 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect to be launching there soon",
+     "market": "a large market, much larger than our current presence in UAE, Oman and Qatar"
+    },
+    "numbers_note": "The YFT claim is AED 113,548,160.81 plus interest. The filings state no rupee conversion, so none is given here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or investment figure for the GCC.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So the whole of GCC now is a license page for Jockey which we see as a large market, much larger than our current presence in UAE, Oman and Qatar."
+     },
+     {
+      "doc": "T4",
+      "quote": "A lot of groundwork has happened in understanding that market over the last one year and we expect to be launching there soon."
+     },
+     {
+      "doc": "F016",
+      "quote": "The Company has filed an appeal on the issue of jurisdiction, while YFT has challenged the dismissal of the case."
+     }
+    ],
+    "watch": "No GCC launch is confirmed in the later calls, and the distributor litigation in Dubai is still open on appeal."
+   },
+   {
+    "name": "New Odisha and K.R. Pete phase-2 plants",
+    "kind": "capacity",
+    "what": "Two new garment plants, in Odisha and at K.R. Pete (phase 2), are ramping up. In November 2026 they were at about 40% of what they can reach, with peak utilisation expected by the end of FY28. Odisha state subsidies are expected to start in FY27. Management links the plants to supply shortfalls: order fulfilment fell to 96-97%, causing a 3-4% primary order loss in two categories.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Ramp-up during FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 140,
+     "target": "reach our peak capacity by end of next financial year",
+     "market": null
+    },
+    "numbers_note": "₹140 crore is the planned FY26 company capex, mostly for completing Odisha and K.R. Pet Part 2. Odisha subsidies of ₹40-50 crore are expected in FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plants make existing products, and their output is not sized in the documents. The ₹40-50 crore subsidy is about 3.5-4.3% of FY26 EBITDA of ₹1,152.9 crore.",
+    "earnings_effect": "Plant efficiency is below optimum during the ramp-up, and headcount and manpower cost will rise in H2 FY27. Management expects margin gains once the plants mature, plus state subsidies.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As of now, we are operating at about 40% of where we want to be, or not where we want to be, where we can get to as far as these two plants are concerned."
+     },
+     {
+      "doc": "T3",
+      "quote": "So over the year, I think we are expecting we should be getting around INR40 crores to INR50 crores of subsidy and that will happen."
+     }
+    ],
+    "watch": "A slow ramp-up has already cost orders. Wage subsidies depend on hiring, so they can vary."
+   },
+   {
+    "name": "Quick commerce channel",
+    "kind": "customer_class",
+    "what": "Quick-commerce platforms have become a fast-growing new channel. Management says Jockey ranks number 1 in underwear on all the key quick-commerce players. These platforms buy outright, which has shifted e-commerce towards outright sales and away from the marketplace model.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The last couple of years, as of November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only total e-commerce is sized, at 15% of sales (May 2026). Quick commerce alone is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Quick commerce is not split out. It sits inside e-commerce, which was 15% of sales.",
+    "earnings_effect": "Outright sales lower the commission costs booked in selling expenses. The overall margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And today, within the underwear category, we'll be number 1 in all the key quick commerce players as well."
+     },
+     {
+      "doc": "T3",
+      "quote": "As we stand today, 15% of our top line is contributed by the ecommerce business."
+     }
+    ],
+    "watch": "Outright sales to platforms could weaken the company's control over pricing, which it says it manages through strategic partnerships."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Disney and Marvel",
+    "what": "Collaboration to sell character merchandise under Jockey, launched at the end of June 2026",
+    "opens": "Licensed character apparel, and possibly further character licences",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Another big piece is the collaboration with Disney and Marvel to bring in character merchandise."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Jockey International (licence for Saudi Arabia, Kuwait and Bahrain)",
+    "what": "Jockey licence extended to the whole GCC",
+    "opens": "Three new Gulf markets beyond UAE, Oman and Qatar",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We now have the license for Saudi. We have the license for Kuwait and Bahrain."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw-material costs (cotton and crude-linked inputs) are about 6.5-7% higher than a year earlier and still elevated in October 2026. The 2.5% price increase only partly offsets this, and another price increase may follow.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As we stand today, the inflated input costs persist. Similar to the range of what it was in quarter one, which is about 6.5%, 7% higher than what it was last year."
+   },
+   {
+    "condition": "Competitive intensity is lower, with smaller brands exiting or shrinking offline distribution and cutting spending.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But as far as overall presence of competition, both online, offline, it's been subdued when compared to what we've experienced in the last three years."
+   },
+   {
+    "condition": "FDI rules restrict online retail of imported goods. The company found a past non-compliance involving about ₹48 crore over roughly 12 years, now seeks post-facto approval from DPIIT, and has moved direct Speedo sales to third-party franchising. Management's expected penalty is about 0.75% of the amount.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Largely the issue of FDI is it has the restriction on selling imported goods in online space."
+   },
+   {
+    "condition": "Consumers are shifting from offline neighbourhood stores to online channels, which put pressure on general trade but help online, where the company realises full price.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "We have seen consumer behavior from offline to online."
+   },
+   {
+    "condition": "Wage regulation is rising: Karnataka raised minimum wages for garmenting in April 2026, a further notification for support staff is under challenge, and the new labour codes needed a one-time ₹35 crore provision in Q3 FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Accordingly, additional provision of Rs. 350 million for gratuity and earned leave has been made in the current quarter."
+   }
+  ],
+  "summary": "Page remains essentially a Jockey innerwear and athleisure licensee, and what is new is modest relative to ₹5,500 crore of sales. The new pieces are: the JKY Groove street-fashion collection (now in about 500 exclusive stores), premium bonded-technology innerwear and bras, Disney and Marvel character merchandise launched in June 2026, and an extended Jockey licence covering the whole GCC, which had not yet launched. The documents give no revenue figures for any of them, so none can be sized against total sales. Their visible effect is a higher average selling price: Q2 FY27 value grew 11.5% against 5.5% volume growth, though this also includes a 2.5% price increase. The new Odisha and K.R. Pete plants are only at about 40% of attainable output, with peak expected by end FY28, and Odisha subsidies of ₹40-50 crore are expected in FY27. On earnings, input-cost inflation of 6.5-7% has pushed the EBITDA margin down to 20.8% from 21.7%, within the 19-21% guided range, while weaker competition is a help. Still unproven: whether H2 FY27 delivers the roughly 14% volume growth needed for the double-digit full-year guidance, whether the GCC launch happens amid the distributor litigation, and how the FEMA matter is settled.",
+  "nothing_new_because": null
+ }
+}

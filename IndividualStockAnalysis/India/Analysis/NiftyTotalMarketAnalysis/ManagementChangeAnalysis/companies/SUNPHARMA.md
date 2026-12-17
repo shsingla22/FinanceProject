@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## SUNPHARMA — Sun Pharmaceutical Industries Ltd.
 
@@ -6,65 +6,62 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** Three Valia family members holding 1.80% were reclassified from Promoter Group to Public under Regulation 31A. Shareholders approved it on 26 September 2026. Promoter group holding fell from 54.48% to 52.68%. No shares were sold and control did not change.
+**Ownership — A promoter leaves; no new one arrives.** Three Valia family members of the promoter group, Sudhir Valia, Raksha Valia and Krishna Valia, were reclassified from promoter group to public. Together they hold 1.80%. Shareholders approved this on 26 September 2026. The promoter group's holding fell from 54.48% to 52.68%. Nobody became a new promoter.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Sudhir Vrundavandas Valia | founder family | 0.60% | 0.60% (as public) |
+| Outgoing | Sudhir, Raksha and Krishna Valia | founder family | 1.80% | 1.80% (now public) |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Valia family (Sudhir Vrundavandas Valia; Raksha Sudhir Valia and others): **1.8%**, kept as a public shareholder; Staying promoter — Continuing Promoter and Promoter Group: **52.68%**. *Basis: After shareholder approval on 26 September 2026; shown in the 30 September 2026 shareholding pattern.*
+**Final shareholding:** Outgoing promoter — Valia family (Sudhir, Raksha and Krishna Valia): **1.8%**, kept as a public shareholder; Staying promoter — Continuing Promoter and Promoter Group: **52.68%**. *Basis: after shareholder approval on 26 September 2026; reflected in the 30 September 2026 pattern.*
 
-**How the promoter left:** Reclassification — Nobody arrived. The three Valia family members asked on 14 May 2026 to be reclassified as public. The board, both stock exchanges and the shareholders approved. They keep their 1.80% as public shareholders; no shares were sold.
+**How the promoter left:** Reclassification — Nobody arrived. The three Valia family members asked to be reclassified. The Board approved, both stock exchanges gave no-objection letters and shareholders passed an ordinary resolution by postal ballot. They kept their 1.80% as public shareholders.
 
 - mode: reclassification of promoters · control does not change
-- Why the seller is selling, in their words: “Not involved in the management, control, affairs or decision-making of the company; promoter group classification no longer reflects their position.”
-- Management changing with it: No change in control, management or Board composition. Sudhir Valia had already retired from the Board on 31 July 2025 as a Non-Executive Non-Independent Director.
+- Why the seller is selling, in their words: “They are not involved in the company's management, control or decision-making, and hold no special rights, Board seats or KMP positions.”
+- Management changing with it: There is no change in control, management or Board composition. None of the three is a director or KMP. Sudhir Valia retired from the Board on 31 July 2025.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** Three Valia family members holding 1.80% were reclassified from Promoter Group to Public under Regulation 31A. Shareholders approved it on 26 September 2026. Promoter group holding fell from 54.48% to 52.68%. No shares were sold and control did not change.
+**What is happening:** Three Valia family members of the promoter group, Sudhir Valia, Raksha Valia and Krishna Valia, were reclassified from promoter group to public. Together they hold 1.80%. Shareholders approved this on 26 September 2026. The promoter group's holding fell from 54.48% to 52.68%. Nobody became a new promoter.
 
-- **Leaving as promoter:** Valia family (Sudhir Vrundavandas Valia), 0.6% → 0.6% (kept, now as a public shareholder); Valia family (Raksha Sudhir Valia), 1.2% → 1.2% (kept, now as a public shareholder); Valia family (Krishna Vrundavandas Valia), 0% → 0%
+- **Leaving as promoter:** Valia family (Sudhir, Raksha and Krishna Valia), 1.8% → 1.8% (kept, now as a public shareholder)
 - **Staying as promoter:** Continuing Promoter and Promoter Group, 52.68% → 52.68%
 - **Arriving as promoter:** nobody
-- **Control:** The continuing Promoter and Promoter Group (54.48% including the Valias) → The continuing Promoter and Promoter Group (52.68%); no change in control
+- **Control:** the Promoter and Promoter Group (54.48%) → the continuing Promoter and Promoter Group (52.68%); control unchanged
 
-**Final shareholding:** Outgoing promoter — Valia family (Sudhir Vrundavandas Valia; Raksha Sudhir Valia and others): **1.8%**, kept as a public shareholder; Staying promoter — Continuing Promoter and Promoter Group: **52.68%**. *Basis: After shareholder approval on 26 September 2026; shown in the 30 September 2026 shareholding pattern.*
+**Final shareholding:** Outgoing promoter — Valia family (Sudhir, Raksha and Krishna Valia): **1.8%**, kept as a public shareholder; Staying promoter — Continuing Promoter and Promoter Group: **52.68%**. *Basis: after shareholder approval on 26 September 2026; reflected in the 30 September 2026 pattern.*
 
-**How the promoter left:** Reclassification — Nobody arrived. The three Valia family members asked on 14 May 2026 to be reclassified as public. The board, both stock exchanges and the shareholders approved. They keep their 1.80% as public shareholders; no shares were sold.
+**How the promoter left:** Reclassification — Nobody arrived. The three Valia family members asked to be reclassified. The Board approved, both stock exchanges gave no-objection letters and shareholders passed an ordinary resolution by postal ballot. They kept their 1.80% as public shareholders.
 
-**Share price since the announcement:** ₹1,863.20 (2026-05-14) → ₹1,913.40 on 2026-12-01: +2.7% in 7 months (under a year: not annualised); Nifty 500 +7.2% over the same days. Price only, dividends not included.
+> **Small holding.** The promoter who left held only 1.8% of the company; the promoter who stays — Continuing Promoter and Promoter Group, 52.68% → 52.68% — is unchanged. Control after: the continuing Promoter and Promoter Group (52.68%); control unchanged.
 
-> **Small holding.** The promoter who left held only 1.8% of the company; the promoter who stays — Continuing Promoter and Promoter Group, 52.68% → 52.68% — is unchanged. Control after: The continuing Promoter and Promoter Group (52.68%); no change in control.
-
-**How it was structured:** A single leg: reclassification under Regulation 31A, with no sale, transfer or issue of shares. Three Valia family members asked to move from Promoter Group to Public; the board, both stock exchanges and then shareholders approved. Their 1.80% is now counted as public, so promoter group holding falls from 54.48% to 52.68%. Control is unchanged.
+**How it was structured:** There was only one leg: a reclassification under Regulation 31A. No shares changed hands, no new shares were issued and there was no open offer. Sudhir, Raksha and Krishna Valia moved from the promoter group to the public category with 43,175,371 shares (1.80%). The promoter group fell from 54.48% to 52.68% and the public rose from 45.52% to 47.32%. Control did not change.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Valia family (Promoter Group) | Valia family (Public category) | 43,175,371 | 1.8% | — | — | completed |
+| reclassification of promoters | Valia family (promoter group) | public shareholders | 43,175,371 | 1.8% | — | — | completed |
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2025-07-31 | Sudhir Valia retired from the board as a Non-Executive Non-Independent Director. | — | — | ₹1,706.70 | −1.6% | — | — | — | — | Postal Ballot Notice, 25 Aug 2026 |
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹1,594.30 | +0.3% | −6.6% | — | — | **54.48%** | *NSE shareholding register* |
-| 2026-05-14 | The company received a written request from the three Valia family members to be reclassified from Promoter Group to Public. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,863.20 | +2.1% | +16.9% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-05-22 | The board approved the reclassification requests, subject to the approvals required under Regulation 31A. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,844.60 | −2.5% | −1.0% | — | — | 54.48% | Board Meeting Outcome, 22 May 2026 |
-| 2026-05-26 | The company submitted the reclassification application, with the board's views, to BSE and NSE. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,840.80 | +0.0% | −0.2% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-06 | BSE and NSE issued no-objection letters for the reclassification. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,951.00 | +0.6% | +6.0% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-21 | Cut-off date fixing which shareholders were eligible to vote in the postal ballot. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,902.40 | −0.1% | −2.5% | — | — | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-25 | Postal ballot notice issued seeking an ordinary resolution to reclassify the Valias, who held 43,175,371 shares (1.80%). **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,922.00 | +0.6% | +1.0% | — | 1.8% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-08-28 | Remote e-voting on the reclassification resolution opened at 9:00 a.m. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,920.00 | +0.3% | −0.1% | — | 1.8% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-09-26 | E-voting closed and shareholders approved reclassifying the three Valias from Promoter Group to Public. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,838.00 (next session, 2026-09-28) | −0.8% | −4.3% | — | 1.8% | 52.68% | Shareholder approval intimation, 26 Sep 2026 |
-| 2026-09-29 | Last date set for announcing the voting results; the approval had already been intimated on 26 September. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,865.00 | +1.5% | +1.5% | — | 1.8% | 52.68% | Postal Ballot Notice, 25 Aug 2026 |
-| 2026-09-30 | The quarter-end shareholding register showed promoter and promoter group holding at 52.68%, reflecting the reclassification. **Control: Continuing Promoter and Promoter Group.** | — | — | ₹1,816.60 | −2.6% | −2.6% | — | — | 52.68% | NSE shareholding register, 30 Sep 2026 |
-| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 54.48%)* | — | — | ₹1,816.60 | −2.6% | −2.6% | — | — | **52.68%** | *NSE shareholding register* |
+| 2025-07-31 | Sudhir Valia retired from the Board as a Non-Executive Non-Independent Director. | — | — | — | — | — | — | — | — | Postal Ballot Notice, 25 Aug 2026 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **54.48%** | *NSE shareholding register* |
+| 2026-05-14 | The company received a written request from Sudhir, Raksha and Krishna Valia to be reclassified from promoter group to public. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-05-22 | The Board approved the reclassification requests, subject to the approvals required under Regulation 31A. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Board Meeting Outcome, 22 May 2026 |
+| 2026-05-26 | The company applied to BSE and NSE for reclassification and sent them the Board's views. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-06 | The company received no-objection letters from both BSE and NSE for the reclassification. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-21 | This was the cut-off date that decided which shareholders could vote in the postal ballot. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-25 | The postal ballot notice went out, seeking an ordinary resolution to approve the reclassification. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-08-28 | Remote e-voting on the reclassification resolution opened at 9:00 AM. **Control: Promoter and Promoter Group.** | — | — | — | — | — | — | 54.48% | 54.48% | Postal Ballot Notice, 25 Aug 2026 |
+| 2026-09-26 | E-voting closed and shareholders approved moving the three Valia family members from promoter group to public. **Control: continuing Promoter and Promoter Group.** | 43,175,371 shares (1.8%) | — | — | — | — | — | 52.68% | 52.68% | Exchange intimation, 26 Sep 2026 |
+| 2026-09-30 | The quarterly shareholding register shows the promoter group at 52.68% after the reclassification. **Control: continuing Promoter and Promoter Group.** | — | — | — | — | — | — | 52.68% | 52.68% | NSE shareholding register, Q2 FY27 |
+| 2026-09-30 | *Promoter-and-group holding at the quarter end (was 54.48%)* | — | — | — | — | — | — | — | **52.68%** | *NSE shareholding register* |
 
-**Share price over the change:** ₹1,733.80 on 2025-07-30, the last close before the first step → ₹1,913.40 on 2026-12-01: **+10.4%** (Nifty 500 +5.3% over the same days).
+*Share price: the exchange's price files on hand do not cover these dates.*
 
-**Before:** Promoter and Promoter Group 54.48% (1,307,119,535 shares), including Sudhir Valia 0.60%, Raksha Valia 1.20% and Krishna Valia nil; public 45.52%.
+**Before:** Promoter and Promoter Group held 54.48%, including Sudhir Valia 0.60%, Raksha Valia 1.20% and Krishna Valia nil. Public held 45.52%.
 
-**After:** Continuing Promoter and Promoter Group 52.68% (1,263,944,164 shares); public 47.32%, including the Valias' 1.80% (Sudhir 0.60%, Raksha 1.20%, Krishna nil).
+**After:** The continuing Promoter and Promoter Group holds 52.68%. The public holds 47.32%, which includes the Valia family's 1.80% (Sudhir 0.60%, Raksha 1.20%). Control is unchanged.
 
 - In the documents: “On 14 May 2026, the Company received a written request from Mr. Sudhir Vrundavandas Valia, Mrs. Raksha Sudhir Valia and Mrs. Krishna Vrundavandas Valia (collectively, the “Applicants”) seeking reclassification from the ‘Promoter Group’ category to the ‘Public’ category.”
 
@@ -94,11 +91,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SUNPHARMA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,824.80 on 2026-05-13 (the close before) → ₹1,915.70 on 2026-11-26: **+5.0%**; Nifty 500 +7.6% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Sudhir Vrundavandas Valia** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 0.60% → 0.60% (as public).
+**Sudhir, Raksha and Krishna Valia** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 1.80% → 1.80% (now public).
 
 ### 4. Track record — the incoming management
 

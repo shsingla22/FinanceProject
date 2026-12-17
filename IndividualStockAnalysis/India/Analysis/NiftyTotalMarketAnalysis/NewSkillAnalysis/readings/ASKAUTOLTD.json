@@ -1,0 +1,736 @@
+{
+ "symbol": "ASKAUTOLTD",
+ "stamp": "e02489f2491d70f3a90ee152e1b976b2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:35",
+ "usage": {
+  "input": 80104,
+  "output": 14700,
+  "seconds": 113
+ },
+ "cost_usd": 0.614416,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5144.0,
+   "sales_prev_ttm_cr": 3710.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1555.0,
+   "sales_growth_latest_quarter": 0.47533206831119545,
+   "opm_pct": 11.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 522
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853774",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734228",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639027",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517948",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841957",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724719",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Proposed Sale By Promoter And Promoter Group To Achieve Minimum Public Shareholding",
+    "doc_id": "106453103",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — Intimation for sale of equity shares of ASK Automotive Limited by Mr. Kuldip Singh Rathee, Promoter of the Company for achieving Minimum Public Shareholding",
+    "doc_id": "106454205",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — Pursuant to Regulation 7(2)(b) of SEBI (Prohibition of Insider Trading) Regulation, 2015 (PIT Regulations), we are enclosing herewith the disclosures received by the Company under Regulation 7(2)(a) of PIT Regulations, from the Promoter of the Company, in Form C in respect to sale of Equity Shares of the Company.",
+    "doc_id": "106454947",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Please find enclosed Outcome of Board Meeting held on January 28, 2026",
+    "doc_id": "106509960",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Please find enclosed financial results of the Company for the quarter and nine months ended on December 31, 2025",
+    "doc_id": "106509971",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Capacity Addition for Advanced Braking Systems (Brake Shoes and Disc Brake Pads)",
+    "doc_id": "106510018",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106510041",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Please find enclosed Press Release for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106510086",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — ASK Automotive Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629889",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106629987",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Please note that the Board of Directors has approved to convene the 38th Annual General Meeting of the Company on Friday, August 7, 2026.",
+    "doc_id": "106630000",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — Please find enclosed Press Release for the quarter ended March 31, 2026\".",
+    "doc_id": "106630008",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Mr. Kumaresh Chandra Misra, Independent Director (DIN:00388546) of the Company hasbeen appointed as an Independent Director on the Board of ASK Automobiles Private Limited, Unlisted Material Subsidiary",
+    "doc_id": "106636423",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Retirement — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015 ( SEBI Listing Regulations ) Retirement of Mr. Rajender Dharna, President Operation (ALPS) of the Company.",
+    "doc_id": "106682715",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Please find enclosed intimation for dispatch of letter to the shareholders of the Company in compliance of Regulation 36(1)(b) of SEBI(LODR)",
+    "doc_id": "106694637",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015",
+    "doc_id": "106700308",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Please find enclosed intimation of Commencement of commercial production of High Pressure Die Casted Alloy Wheels for Two-Wheeler (2W)",
+    "doc_id": "106724577",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Please find enclosed Outcome of Board Meeting held on August 04, 2026 and the Financial Results for the quarter ended on June 30, 2026",
+    "doc_id": "106724641",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — Please find enclosed intimation of appointment of Internal Auditor of the Company",
+    "doc_id": "106724688",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — Please find enclosed Press Release for the quarter ended June 30, 2026",
+    "doc_id": "106724863",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Commencement of Commercial Production and Supply - ASK GTD Control Cable Private Limited, Joint Venture of the Company'.",
+    "doc_id": "106771501",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Please find enclosed intimation on ESG Rating",
+    "doc_id": "106778564",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Agreements — Please find enclosed intimation of Inter-Corporate Loan to M/s. ASK Automobiles Private Limited, Wholly Owned Subsidiary Company",
+    "doc_id": "106786374",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Retirement — Retirement of Mr. Harveer Singh, President Advanced Breaking Systemsand Senior Management Personnel of the Company",
+    "doc_id": "106803290",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Action(s) initiated or orders passed — Intimation of Inspection/search by the GST department at the manufacturing unit of the Company under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106810098",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Appointment of Mr. Krishan Swaroop Malik, President Operations - Aluminium Lightweighting Precision Solutions and Senior Management Personnel of the Company.",
+    "doc_id": "106814216",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — ASK Automotive Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841869",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — Please find enclosed Press Release for the quarter and half year ended on September 30, 2026\".",
+    "doc_id": "106841910",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Please find enclosed ESG rating assigned by CFC Finlease Private Limited.",
+    "doc_id": "106883530",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — Please find enclosed intimation of appointment of Mr. Umesh Arora as Chief of Staff to the office of Chairman and Managing Director of the Company.",
+    "doc_id": "106884786",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ASK Automotive makes safety and lightweighting parts, mainly for two-wheelers: brake shoes and disc brake pads (Advanced Braking Systems), aluminium die-cast parts such as engine covers, crank cases and now alloy wheels (Aluminium Lightweighting Precision Solutions, ALPS), and control cables. In H1 FY27, ALPS was 57.9% of revenue, braking 36.1%, safety control cables 3.1% and others 2.9%. The earlier wheel assembly business has been nil since 1 April 2026. By channel, two-wheeler ICE makers took 72.9%, two-wheeler EV makers 5.9%, the independent aftermarket 8.7%, passenger vehicles 3.7% and exports 3.7%. The company claims about 50% share of India's two-wheeler braking market, and Honda alone is about 35% of revenue.",
+  "new": [
+   {
+    "name": "HPDC two-wheeler alloy wheels (Kyushu Yanagawa technology)",
+    "kind": "product",
+    "what": "Using technology licensed from Kyushu Yanagawa Seiki of Japan, the company makes high-pressure die-cast alloy wheels for two-wheelers at its Karoli, Rajasthan plant. It says these are the first HPDC alloy wheels used in two-wheelers in India. Regular supply to a leading Japanese two-wheeler customer began in August 2026. This is the largest new product line with stated numbers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Technical collaboration signed in 2025. First product made around February 2026. Regular supply from 3 August 2026 (T1); the commercial production filing is dated 4 August 2026 (F017).",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "FY27 expected (management statement)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 240,
+     "capex_cr": null,
+     "target": "about INR80 crores on the alloy wheels this year, and next year orders up to the tune of INR240 crores with one customer",
+     "market": null
+    },
+    "numbers_note": "Guidance has moved across calls. May 2026: FY27 Rs 90-100 cr and FY28 Rs 220 cr. August 2026: FY27 Rs 70-90 cr and FY28 Rs 250 cr. November 2026: FY27 Rs 80 cr and FY28 Rs 240 cr. The ₹240 cr is orders from one Japanese customer only.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY28 orders of ₹240 cr are about 4.7% of last-four-quarter sales of ₹5,144 cr. Those sales are inflated by pass-through aluminium prices, so the share could be somewhat higher on net revenue. Approval by Indian OEMs could add more, but no figure is given for that.",
+    "earnings_effect": "Management says EBITDA margins on alloy wheels will be in line with the company's overall margin, so the line adds profit roughly in proportion to its sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Regular supply of high pressure diecasted HPDC alloy wheel commenced on 3rd August 2026 to our leading Japanese customer under technical collaboration with Kyushu Yanagawa, Japan."
+     },
+     {
+      "doc": "T1",
+      "quote": "this year, we will be able to supply as I had mentioned earlier about INR80 crores on the alloy wheels, and next year, the orders are up to the tune of INR240 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So EBITDA margins will remain in sync with the company's EBITDA margins."
+     }
+    ],
+    "watch": "All current orders come from one customer, and the FY27/FY28 figures have been revised at each call."
+   },
+   {
+    "name": "Alloy wheels for Indian OEMs (Lioho, Taiwan collaboration)",
+    "kind": "technology",
+    "what": "Under a 2024 technical collaboration with Lioho of Taiwan, the company is developing alloy wheels for Indian two-wheeler makers. The product has been in customer testing for several quarters. Management said in January 2026 it hoped for supply in H2 FY27, but now expects any supply only in the next financial year (FY28).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Collaboration signed in 2024. Product in final-stage customer testing through 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "additional supplies will come only in the next financial year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figure is given for Indian OEM alloy wheels.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And once that breakthrough comes, so that additional supplies will come only in the next financial year."
+     },
+     {
+      "doc": "T2",
+      "quote": "That is under testing. As I told in the last many calls that it's in the final stages of testing."
+     }
+    ],
+    "watch": "Customer approval of this safety part has slipped repeatedly, and there is no stated order yet."
+   },
+   {
+    "name": "Sunroof operating cables for passenger vehicles (ASK GTD joint venture)",
+    "kind": "business_line",
+    "what": "A joint venture with T D Holding GmbH, the technical licence company of GEMO, makes sunroof operating cables for passenger cars at Karoli, Rajasthan. The JV began commercial production and supply on 5 September 2026. Management calls it the first such Atmanirbhar (made-in-India) project in the country and says it has received good orders.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "JV incorporated in September 2025. Commercial production and supply from 5 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Initial supplies will start from H2, but next year, you will see substantial growth there.",
+     "market": "Addressable revenue of about Rs. 100 Cr"
+    },
+    "numbers_note": "This is a joint venture, so its revenue may show only as a share of JV profit rather than in consolidated sales. The documents do not say.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The addressable revenue of about ₹100 cr is about 1.9% of ₹5,144 cr of sales, and the company's own share would be smaller.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "this is to inform you that the JV Co. has commenced its Commercial Production and Supply today i.e. September 05, 2026, at its Manufacturing Facility in Karoli, Rajasthan."
+     },
+     {
+      "doc": "T4",
+      "quote": "Addressable revenue side is not too big. Addressable revenue side is about Rs. 100 Cr."
+     }
+    ],
+    "watch": "The market is small, and it is unclear how much of the JV's revenue reaches the company's own accounts."
+   },
+   {
+    "name": "Two-wheeler EV components",
+    "kind": "customer_class",
+    "what": "The company supplies EV makers including Ola, Ather, TVS, Bajaj and Hero. Its parts content per EV is about ₹1,250-1,300 against about ₹950 per ICE vehicle. EV revenue grew 98% year-on-year in Q2 FY27, and its share of revenue rose from 4.8% in H1 FY26 to 5.9% in H1 FY27. This is happening even though Ola, once a major customer, is doing poorly.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing for some years; growth accelerated in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5.9,
+     "growth_pct": 98,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think EV in the next 2 years, it should enjoy 20% of the total market.",
+     "market": null
+    },
+    "numbers_note": "The 5.9% share is for H1 FY27 (6.1% in Q2). The 98% growth is for Q2 FY27 year-on-year.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "EV is 5.9% of sales today and grew 98% in Q2. Management expects industry EV penetration to move from about 10% to about 20% in two years, and EV content per vehicle is about 1.3x ICE.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have grown in EV by 98% YoY in Q2 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, in ICE, our kit value is about INR950. EV is about INR1,250 or INR1,300."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, the kit value is higher in EV rather than ICE. But at the moment, our EV revenue is 5.9% because we are growing in the other segments."
+     }
+    ],
+    "watch": "Growth depends on EV makers other than Ola, and on how fast EV adoption actually happens."
+   },
+   {
+    "name": "Exports including the Ford order",
+    "kind": "geography",
+    "what": "Exports fell to ₹141 cr in FY26 because of tariffs and trade disruption. They rebounded to ₹109 cr in H1 FY27, up 74%, and Q2 exports rose 133% to ₹70 cr. Supplies to Ford Motors, hit earlier by US and Mexico duties, are expected at ₹40-45 cr in FY27 and about ₹60 cr in FY28. Management expects full-year FY27 exports to cross ₹180 cr.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ford supplies started around FY26. The export rebound came in FY27.",
+    "numbers": {
+     "revenue_cr": 109,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 3.7,
+     "growth_pct": 74,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "from INR145 crores, we will touch INR180 crores and we are very confident will be crossing that",
+     "market": null
+    },
+    "numbers_note": "The share and growth figures are for H1 FY27. Ford figures are Rs 40-45 cr in FY27 and Rs 60 cr in FY28, per the August 2026 call.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹180 cr-plus FY27 export target is about 3.5% of ₹5,144 cr of sales. Management also says exports will grow at more than 25% a year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Export revenue rose by 133.3% year-on-year to INR70 crores compared with INR30 crores in the corresponding period last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "As regards your second question of Ford Motors, we will be doing exports of about Rs. 40 to Rs. 45 crore this year, and next year, it is likely to go up to Rs. 60 crore."
+     }
+    ],
+    "watch": "Exports missed target in FY26 because of tariffs and geopolitics, and could do so again."
+   },
+   {
+    "name": "Passenger vehicle segment",
+    "kind": "customer_class",
+    "what": "Sales to passenger vehicle makers are a small but fast-growing part of the business. They grew 79% in Q2 FY27 and 67% in H1 FY27, and reached 3.7% of revenue in H1 FY27. Diversifying into PV and CV is a stated growth strategy, supported by the AISIN tie-up and the sunroof cable JV.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Existing; growth accelerated in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3.7,
+     "growth_pct": 67,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The share and growth figures are for H1 FY27 (3.8% of revenue in Q2 FY27).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "PV is 3.7% of sales today. No target or order figure is given to size it further.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, in passenger vehicle, we have grown by 79% in this quarter, you know."
+     },
+     {
+      "doc": "T1",
+      "quote": "And overall, also we have grown in the half year also, we have grown by 67%."
+     }
+    ],
+    "watch": "The segment is still small, and no orders or targets are stated."
+   },
+   {
+    "name": "AISIN joint venture for passenger-car aftermarket",
+    "kind": "partnership",
+    "what": "A 2024 joint venture with AISIN of Japan sells passenger-car parts, mainly through trading, in the aftermarket. It is adding products and was still loss-making in 2026. Management expects only small profitability, with guidance on revenue to come later.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year, there is not much significant revenue we are expecting",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says FY27 revenue will not be significant and that the business is mainly trading.",
+    "earnings_effect": "Loss-making in its investment phase. The share of JV results was a loss of ₹1.3 cr in Q2 FY27 across all JVs. Any future profit is expected to be small.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "AISIN JV is ramping up and we are introducing more products into the pipeline."
+     },
+     {
+      "doc": "T2",
+      "quote": "However, it will not be significant because it's mainly trading."
+     }
+    ],
+    "watch": "The breakeven target has slipped from Q1 FY27 to later in the year."
+   },
+   {
+    "name": "New braking and Bangalore plants (19th and 20th plants)",
+    "kind": "capacity",
+    "what": "The board approved adding 6 crore pieces a year of brake shoe and pad capacity in Rajasthan, on top of 26 crore pieces running at about 90% utilisation. The 19th plant has been commissioned. A 20th plant, the fourth in Bangalore, is due in January 2027 because of new orders from southern customers. FY27 capex was raised from about ₹400 cr to ₹700 cr, with ₹500 cr planned for FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Brake expansion approved 28 January 2026. Bangalore plant decided around July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "20th plant likely on 14th January or 15th January 2027",
+     "market": null
+    },
+    "numbers_note": "₹700 cr is total FY27 capex across all projects, not only these plants.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is tied to the new capacity. It expands existing products.",
+    "earnings_effect": "Adds depreciation and debt. Management targets debt to equity of about 0.5x and debt to EBITDA of about one year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And the 20th plant will be the fourth plant of Bangalore. Because there are so many orders that are coming from the south customers"
+     },
+     {
+      "doc": "T1",
+      "quote": "This year we have already budgeted INR700 crores but, of course, if the machines come on say 7th April, this number may flow on next year, but it will be around this number on a complete expansion path and even next year we'll be putting in INR500 crores."
+     }
+    ],
+    "watch": "Higher capex and rising working capital debt could weigh on return on capital if demand slows."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Alloy wheel orders for FY28 from the leading Japanese two-wheeler customer",
+    "customer": "Unnamed leading Japanese two-wheeler OEM",
+    "value_cr": 240,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "this year, we will be able to supply as I had mentioned earlier about INR80 crores on the alloy wheels, and next year, the orders are up to the tune of INR240 crores."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Ford export supplies of Rs 40-45 cr in FY27, rising to about Rs 60 cr in FY28",
+    "customer": "Ford Motors",
+    "value_cr": 60,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "As regards your second question of Ford Motors, we will be doing exports of about Rs. 40 to Rs. 45 crore this year, and next year, it is likely to go up to Rs. 60 crore."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "New orders from an existing customer large enough to need a new plant in South India",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Yes, we are getting new orders in the existing with one of the customers, which I would not like to name, and then happy to share that, though it was not in our plans, but we'll have to set up a new plant immediately in South."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Orders for sunroof operating cables",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "That is also going as per plan, and in fact, we have received very good orders in that, and next year, it will be shaping up very well."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-05",
+    "kind": "technology_tie_up",
+    "with": "Kyushu Yanagawa Seiki Co., Ltd., Japan",
+    "what": "Technology for high-pressure die-cast two-wheeler alloy wheels, implemented at the Karoli plant",
+    "opens": "Two-wheeler alloy wheels, with supply to a Japanese OEM",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are happy to share that the technical collaboration with Kyushu Yanagawa Japan has been successfully implemented at our Karoli plant, and first supply of high-pressure die cast alloy wheel has started to our esteemed Japanese customer."
+   },
+   {
+    "date": "2026-09-05",
+    "kind": "joint_venture",
+    "with": "T D Holding GmbH (technical licence holding company of GEMO)",
+    "what": "ASK GTD Control Cable JV making sunroof operating cables in Karoli",
+    "opens": "Passenger-car sunroof cables, a product the company did not make before",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "this is to inform you that the JV Co. has commenced its Commercial Production and Supply today i.e. September 05, 2026, at its Manufacturing Facility in Karoli, Rajasthan."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Lioho, Taiwan",
+    "what": "Alloy wheel technology aimed at Indian OEMs, still in testing",
+    "opens": "Alloy wheel supply to Indian two-wheeler OEMs",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "That is under testing. As I told in the last many calls that it's in the final stages of testing."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "AISIN, Japan",
+    "what": "Passenger-car aftermarket JV, mainly trading",
+    "opens": "Passenger-car aftermarket parts",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "AISIN JV is ramping up and we are introducing more products into the pipeline."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Aluminium alloy prices have spiked since the West Asia conflict. The cost is passed through to customers, which inflates reported revenue, lowers the EBITDA margin percentage and raises working capital and debt.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "As you are aware, after 28th February 2026, the geopolitical conflict in West Asia had created undue volatility in energy, commodity, and currency markets, and had led to a sharp, phenomenal increase in aluminum alloy prices, which affected our industry."
+   },
+   {
+    "condition": "The GST cut from 28% to 18% has lifted two-wheeler demand and helps the company take aftermarket share from grey-market sellers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Since all our products were under the category of 28% GST, hence the reduction of GST rate from 28% to 18% is helping us to outgrow in the Indian aftermarket and capture more market share from grey market operators and duplicators."
+   },
+   {
+    "condition": "Two-wheeler production is growing strongly, up 19.5% in H1 FY27, though management notes a higher base in H2.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The two-wheeler segment, which is most relevant to us, recorded domestic production of 153.7 lakh units in H1 FY27, up 19.5% from 128.6 lakh units in H1 FY26."
+   },
+   {
+    "condition": "Sharp minimum-wage increases in Haryana and other states are raising contract labour costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The major part of the other expenses is contractual labour charges that was increased due to heavy increase in minimum wages in Haryana and other states."
+   },
+   {
+    "condition": "EV adoption in two-wheelers is rising, and EVs carry higher parts content per vehicle for the company.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think EV in the next 2 years, it should enjoy 20% of the total market."
+   }
+  ],
+  "summary": "The clearest new thing at ASK Automotive is HPDC two-wheeler alloy wheels, made under Kyushu Yanagawa technology. Regular supply to a Japanese OEM began in August 2026, with about ₹80 cr expected in FY27 and ₹240 cr of orders for FY28, roughly 4-5% of current sales, at margins management says match the company's. A second alloy wheel route for Indian OEMs (Lioho, Taiwan) is still in testing and not expected before FY28. The sunroof cable JV started supply in September 2026 but addresses only about ₹100 cr, and the AISIN aftermarket JV is small and loss-making. Faster-growing existing channels are also notable: EV customers (5.9% of sales, up 98% in Q2), passenger vehicles (3.7%, up 67% in H1) and exports (₹109 cr in H1, with an FY27 target above ₹180 cr). Reported growth of about 50% is heavily inflated by pass-through aluminium prices; net growth is about 28-30%. The company is spending ₹700 cr in FY27 and ₹500 cr in FY28 on new plants. Still unproven: alloy wheel orders come from a single customer, Indian OEM approval keeps slipping, and the high aluminium prices plus heavy capex are pushing up working capital and debt.",
+  "nothing_new_because": null
+ }
+}

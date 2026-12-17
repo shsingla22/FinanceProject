@@ -236,17 +236,19 @@ From the documents:
 - *call of 4 Nov 2026* — “But in both the segments, we are looking at broadly price correction for next year”
 - *call of 4 Nov 2026* — “industry will consolidate, look at consolidation over the next 2-3 years”
 
+**Across the industry** (Other Electrical Equipment): of the 17 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 9 Jul 2026 | ownership: within promoter family | Chimanlal Tribhuvandas Doshi gifted 44.14% of Waaree Energies to the C.T. Doshi Family Trust on 16 July 2026. On 6 August 2026 he also gifted it 99.9995% of Waaree Sustainable Finance, which holds 18.34%. Hitesh Chimanlal Doshi is the managing trustee. | 60 |
-| 29 Dec 2025 | CEO: effective | Jignesh Devchandbhai Rathod takes over from Amit Ashok Paithankar (internal); Whole-Time Director and Chief Executive Officer. resignation | 80 |
-| 20 Mar 2026 | CFO: effective | Abhishek Pareek takes over from Sonal Shrivastava (internal); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
+| 9 Jul 2026 | ownership: within promoter family | Chimanlal Tribhuvandas Doshi gave 44.14% of Waaree Energies to the C.T. Doshi Family Trust as a gift. He also gifted it his 99.9995% of Waaree Sustainable Finance, which holds 18.34%. The stated aim was succession planning. Control stays with the Doshi family. | 60 |
+| 29 Dec 2025 | CEO: effective | Jignesh Devchandbhai Rathod takes over from Amit Ashok Paithankar (internal); Whole – Time Director and Chief Executive Officer. resignation | 80 |
+| 20 Mar 2026 | CFO: effective | Abhishek Pareek takes over from Sonal Shrivastava (internal); Chief Financial Officer. resignation | 25 |
 
-From the filings: “The said transfer intends to streamline succession and smooth intergenerational transfer of wealth and further promote the welfare of the family and does not affect the interests of the public shareholders of the Target Company.”
+From the filings: “We, C.T. Doshi Family Trust (the “Acquirer Trust”) , a member of the Promoter Group of the Target Company , have acquired 12,69,82,903 equity shares, constituting 44.14% of the total equity share capital of the Target Company, by way of gift through an inter se transfer from Mr. Chimanlal Tribhuvandas Doshi.”
 
 ## A newer company
 
@@ -268,11 +270,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 100 | 1 × 90 + 0.3 × 90 + 0.15 × 68 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 80 | a new chief executive from inside |
-| 1c. New industry conditions | 60 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **89** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 76 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **91** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **99** | 15% of the rating |
 | **3. New high off a proper base** | **9** | 30% of the rating |
-| **Rating** | **67 — B+** |  |
+| **Rating** | **68 — B+** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

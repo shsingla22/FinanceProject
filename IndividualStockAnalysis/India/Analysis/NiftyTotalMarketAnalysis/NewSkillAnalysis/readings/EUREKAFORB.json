@@ -1,0 +1,613 @@
+{
+ "symbol": "EUREKAFORB",
+ "stamp": "1def9227ab05a76eb6228075dcbeafed",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:25:13",
+ "usage": {
+  "input": 119662,
+  "output": 8608,
+  "seconds": 69
+ },
+ "cost_usd": 0.650808,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2917.0,
+   "sales_prev_ttm_cr": 2591.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 888.0,
+   "sales_growth_latest_quarter": 0.15025906735751304,
+   "opm_pct": 13.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 697
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853246",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749813",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639883",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530723",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451033",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106839430",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738905",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Intimationn for Earnings call for Quarter and Half year ended September 30, 2025'.",
+    "doc_id": "106435573",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Eureka Forbes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441456",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press release for quarter ended September 30, 2025\".",
+    "doc_id": "106441487",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company - Update",
+    "doc_id": "106492066",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Intimation for Earnings Call for Quarter and Nine months ended December 31, 2025'.",
+    "doc_id": "106513637",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Eureka Forbes Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519174",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Press Release for Quarter and Nine months ended December 31, 2025\".",
+    "doc_id": "106519212",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — 'Intimation for Earnings Call for Quarter and Financial Year ended March 31, 2026'.",
+    "doc_id": "106620095",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Eureka Forbes Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629101",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106629112",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release\".",
+    "doc_id": "106629148",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Revised Audited Standalone & Consolidated Financial Statements and Results for the Quarter and Year ended March 31, 2026'.",
+    "doc_id": "106639808",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Intimation of 17th Annual General Meeting",
+    "doc_id": "106703298",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — Intimation of Letter sent to Shareholders",
+    "doc_id": "106711062",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Eureka Forbes Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738887",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release\".",
+    "doc_id": "106738899",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Investor Meet'.",
+    "doc_id": "106754770",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Investor Meet'.",
+    "doc_id": "106772786",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106776666",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106779282",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of Show Cause Notiice",
+    "doc_id": "106798458",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on receipt of Show Cause Notice from Uttar Pradesh GST Authorities",
+    "doc_id": "106805557",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Earnings Call'.",
+    "doc_id": "106833086",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Eureka Forbes Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839401",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 02, 2026.",
+    "doc_id": "106839406",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106839411",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press Release\".",
+    "doc_id": "106839426",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Investor Meet'.",
+    "doc_id": "106854869",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the Update on Karnataka High Court GST Matter",
+    "doc_id": "106871984",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the update on Tamil Nadu GST Commissioner (Appeals) matter",
+    "doc_id": "106885273",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Eureka Forbes sells household health-and-hygiene appliances in India: water purifiers under the Aquaguard brand, vacuum cleaners (now mostly robotic), water softeners and air purifiers. It also earns recurring service revenue from annual maintenance contracts (AMCs) and replacement filters across a network covering more than 19,500 pin codes. It sells through direct sales, general trade, modern trade and e-commerce; management says revenue is spread roughly evenly across these four channels, 'give or take, 300 to 400 basis points'. FY26 revenue was ₹2,710 crore. Water purifiers are the anchor category, but the documents do not give a numeric split between products and services or between categories.",
+  "new": [
+   {
+    "name": "Robotic vacuum cleaners",
+    "kind": "product",
+    "what": "Robotic vacuum cleaners were described as 'a nonexistent business 3 years back'. They now make up about two-thirds of the company's vacuum cleaner sales. The company has built a range from economy to premium, including a fully automatic cleaning station, through ODM partners. It has moved the category from online into modern and general trade, backed it with a celebrity campaign, and plans to shift assembly to Dixon. Management calls it one of its biggest growth engines.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management said it spotted the opportunity 'more than 3 years back' and rolled out the range over the last 2 to 3 years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "by FY30, this will be INR1,000 crores business for us",
+     "market": "Vacuum cleaners: ₹509 crore in FY23 rising to an estimated ₹3,000 crore by FY30 (29% CAGR, 2% penetration)"
+    },
+    "numbers_note": "Robotics is stated as more than 65-66% of the vacuum cleaner category, but no revenue figure for robotics or for vacuum cleaners is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY30 target is ₹1,000 crore. The company also targets 2x FY25 revenue by FY30, which is roughly ₹4,900 crore (FY25 is about ₹2,435 crore, derived from FY26 revenue of ₹2,710 crore and 11.3% growth). On that base, robotics would be about 20% of sales; against today's trailing sales of ₹2,917 crore it would be about 34%.",
+    "earnings_effect": "Management says premium robotic models 'come at higher gross margins and which are, therefore, more P&L accretive'. It adds that cleaning margins are healthy and 'not going to be dilutive'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Robotics now contributes to more than 65-66% of the overall vacuum cleaner category."
+     },
+     {
+      "doc": "T2",
+      "quote": "So all of these put together give us, we believe, a strong right to win in this category and which is exactly why we said that by FY30, this will be INR1,000 crores business for us going forward."
+     },
+     {
+      "doc": "T1",
+      "quote": "Robotic vacuum cleaners continued to grow strongly, driven by premiumization and increasing adoption of fully automated cleaning solutions."
+     }
+    ],
+    "watch": "Products are imported or assembled through ODMs in a fast-innovating category open to low-cost online entrants. The company has not disclosed robotics revenue, so progress toward ₹1,000 crore cannot be checked."
+   },
+   {
+    "name": "Air purifiers (Aeroguard)",
+    "kind": "product",
+    "what": "The company began investing meaningfully in air purifiers only in FY26. Revenue grew 2.7x that year from a low base, and the company ran out of stock in Q3 FY26. In Q2 FY27 it launched six new Aeroguard SKUs ahead of the winter season. It also uses quick commerce and campaigns aimed at its existing customer base to cross-sell the product.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26, which management called 'the first time in the last 3-4 years' it meaningfully participated in air purifiers.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 170,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Air purifiers: ₹230 crore in FY23 rising to an estimated ₹1,100 crore by FY30 (25% CAGR, 1% penetration)"
+    },
+    "numbers_note": "The growth figure is FY26 revenue of 2.7x the prior year, i.e. +170%, from a low base. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No company revenue or target is stated. The whole Indian market is estimated at only ₹1,100 crore by FY30, so the category is capped well below the company's ₹2,917 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Air purifiers grew 2.7x in FY26, albeit on a low base, and we see this as a significant future growth opportunity."
+     },
+     {
+      "doc": "T1",
+      "quote": "We launched 6 new SKUs under the Aeroguard brand, materially strengthening our portfolio and positioning us well for the opportunity in the second half."
+     }
+    ],
+    "watch": "Demand is seasonal and concentrated in North India, and the business is still small."
+   },
+   {
+    "name": "Water softeners",
+    "kind": "product",
+    "what": "Water softeners are being built as a category through a full product range, including IoT models. The company launched a category-creation campaign, 'Life Hard Nahi, Aapka Pani Hard Hai'. Growth has been strong double-digit, led by volume, for about three years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Management cites strong growth 'for the last 3 years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Water softeners: ₹1,000 crore in FY23 rising to an estimated ₹3,000 crore by FY30 (17% CAGR, under 1% penetration); management calls it 'a very large market but highly fragmented'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No company revenue, share or target for softeners is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Water softeners delivered healthy double-digit growth, led by strong volume momentum and increasing category adoption."
+     },
+     {
+      "doc": "T3",
+      "quote": "Softeners again, a very large market but highly fragmented. 90% of India has a hard water problem, and we are investing in growing this category."
+     }
+    ],
+    "watch": "The category depends on consumer education in a fragmented market, and the company discloses no figures."
+   },
+   {
+    "name": "Aftermarket filters (non-AMC filter sales)",
+    "kind": "business_line",
+    "what": "The company has historically served its installed base almost entirely through AMCs. It is now selling genuine Aquaguard replacement filters to customers outside its contracts, who usually buy filters in the open market. To do this it cut its filter range from about 65 to five universal filters, built a distribution system for independent distributors and technicians, set up a dedicated team, and runs awareness campaigns. Management says the 'step-up to a double-digit growth in service lies in unlocking this filter opportunity'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched toward the end of FY26 (Q3 and Q4 FY26). Management said it was building the playbook only 'the last 1 year' as of November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect filter growth to clock-in ahead of AMC growth",
+     "market": "Water purifier service: ₹3,660 crore in FY23 rising to an estimated ₹9,000 crore by FY30 (penetration under 25%)"
+    },
+    "numbers_note": "Filter revenue is not disclosed separately from service revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No filter revenue, share or target in rupees is given. Management only says filters will grow faster than AMCs.",
+    "earnings_effect": "Management says filters carry a gross margin 'slightly lower than AMC, but not very off', and that filters are 'a relatively high gross margin business'. The company is investing in A&SP to build awareness.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We had gone down from 65-odd filters to five universal filter which are there in the market."
+     },
+     {
+      "doc": "T2",
+      "quote": "From a gross margin perspective, it is slightly lower than AMC, but not very off. A filter is also a relatively high gross margin business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Encouragingly, growth in our Filter business accelerated during the quarter, supported by stronger customer engagement and awareness."
+     }
+    ],
+    "watch": "Management itself says the business requires changing 'years, if not decades' of channel and consumer behaviour. Overall service growth has remained flat-ish since the AMC price increase."
+   },
+   {
+    "name": "2-year and 4-year filter-life water purifiers",
+    "kind": "product",
+    "what": "In 2025 the company launched water purifiers with a 2-year filter life, and that range now spans price points. Around Q2 FY27 it launched what it calls an industry-first 4-year range, which carries an unconditional warranty on parts and filters. The first models, Glow 4X and Ritz Pro 4X, are priced at about ₹22,000 and ₹25,000 and sold through e-commerce and modern trade. The aim is to lower the lifetime cost of owning a purifier and to bring in first-time buyers.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "2-year range launched over the 15 months to November 2026; 4-year range launched about mid-2026 (Q2 FY27).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Water purifier products: ₹4,350 crore in FY23 rising to an estimated ₹10,200 crore by FY30 (7% penetration)"
+    },
+    "numbers_note": "Management says the 2-year range contributes 'a large share' of revenues but gives no figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says these products are a large share of revenue, but gives no number to size them by.",
+    "earnings_effect": "These products lower the customer's cost of ownership. Management argues they raise the company's lifetime value per customer because there is no grey market for long-life filters. An analyst raised a possible near-term drag on AMC growth, which management disputed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Water Purifiers, we launched the industry-first 4-year product range designed to reduce lifetime cost and to make purifier ownership convenient for consumers."
+     },
+     {
+      "doc": "T1",
+      "quote": "These products have done very well for us. And then now they contribute to a large share of our overall revenues and overall mix and growing healthily as well."
+     },
+     {
+      "doc": "T2",
+      "quote": "As we said earlier, about 70% of customers who entered into this portfolio are first-time category entrants."
+     }
+    ],
+    "watch": "Longer filter life may reduce AMC and filter-replacement occasions. Management concedes a grey market for long-life filters 'would be developed' eventually, and competitors followed with their own launches."
+   },
+   {
+    "name": "D2C platform and cross-selling to installed base",
+    "kind": "technology",
+    "what": "The company is building a direct-to-consumer engine on top of its app and its first-party data on about 15 million customers. The goal is to cross-sell robotics, air purifiers and other products and to speed up purifier upgrades. Multi-category ownership among its customers is under 1% today.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Digital platform built over the last three years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Monthly active users were stated as 1.5 million (November 2025), nearly 2.5 million (August 2026) and more than 3 million (November 2026).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No D2C revenue figure or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our multiple category ownership is less than 1% right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "a strong D2C engine in more than 3 million monthly active users"
+     }
+    ],
+    "watch": "This is a channel rather than a product, and the company discloses no revenue from it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Dixon",
+    "what": "Assembly of robotic vacuum cleaners from semi-knocked-down (SKD) kits, replacing imports of finished goods, ahead of the BIS quality control order",
+    "opens": "Local assembly and progressive localisation of the imported robotics range",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "For the moment, however, we are moving from importing FG to assembling from SKDs using our Dixon partnership."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity and input-cost inflation, worsening in places, is squeezing gross margins. The company expects a temporary margin hit in Q3 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Gross margins were impacted by commodity inflation and declined by 138 basis points year-on-year to 55.1%, and they remained broadly within our expectations."
+   },
+   {
+    "condition": "Price increases across the category: about 6-7% in April 2026, which competitors followed, and a further 3-4% planned after Diwali.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we look at the pricing in November, we are looking at a price increase range of between 3% to 4% to be rolled out post Diwali."
+   },
+   {
+    "condition": "BIS norms are being implemented. The company built inventory ahead of the transition, which added to first-half working capital.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we proactively increased inventory levels ahead of the implementation of BIS norms to ensure supply continuity and uninterrupted product availability during the transition period"
+   },
+   {
+    "condition": "New-age, start-up and legacy competitors are entering water purifiers, raising competitive intensity.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we have delivered a significant market share gain even as competitive intensity has increased across different segments."
+   },
+   {
+    "condition": "Consumers are becoming more aware of the risks of untreated water and of poor air quality, supporting demand in under-penetrated categories.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Consumer awareness around the risks of untreated water is rising, and we will continue investing behind category growth by addressing the barriers of awareness, relevance, affordability and availability."
+   }
+  ],
+  "summary": "Eureka Forbes is moving from being a water-purifier and AMC company to a multi-category household health-and-hygiene business. The clearest new engine is robotic vacuum cleaners, now about two-thirds of its vacuum cleaner sales. Management targets ₹1,000 crore from robotics by FY30, which would be roughly a fifth of its own FY30 revenue goal and about a third of today's ₹2,917 crore trailing sales. Air purifiers (2.7x growth in FY26 from a low base) and water softeners are growing fast, but they are small and undisclosed. The air purifier market itself is estimated at only ₹1,100 crore by FY30. On the service side, a new aftermarket filter business and 2-year and 4-year filter-life purifiers aim to widen the customer base and raise lifetime value; management says filters carry near-AMC gross margins. None of these lines has disclosed revenue, so their current size and margin contribution cannot be measured from the documents. Service growth has stalled since the AMC price increase, and commodity inflation is the main near-term pressure on earnings. Management aims for flat full-year margins in FY27, with Q3 weaker before price increases take effect in Q4.",
+  "nothing_new_because": null
+ }
+}

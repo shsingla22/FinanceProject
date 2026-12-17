@@ -1,0 +1,765 @@
+{
+ "symbol": "BANDHANBNK",
+ "stamp": "8b940550460762c61fddc24816db5fa4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:27",
+ "usage": {
+  "input": 149438,
+  "output": 8820,
+  "seconds": 73
+ },
+ "cost_usd": 0.774152,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 22244.0,
+   "sales_prev_ttm_cr": 21743.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5754.0,
+   "sales_growth_latest_quarter": 0.0747104968248038,
+   "opm_pct": 2.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 287
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842774",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712561",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106609215",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510169",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832284",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705063",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Change in Management — Change in Senior Management.",
+    "doc_id": "106454143",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Outcome of Board Meeting — Sale of identified NPA and Written-off Portfolios of the Bank.",
+    "doc_id": "106456178",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106468630",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the SEBI LODR.",
+    "doc_id": "106479042",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Approval of the RBI for re-appointment of Executive Director.",
+    "doc_id": "106479104",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — conclusion of sale of identified unsecured NPA and Written-off Portfolios of the Bank.",
+    "doc_id": "106481715",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "General Updates — Unaudited Financial Figures for the Quarter ended December 31, 2025.",
+    "doc_id": "106487040",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — Change in Senior Management.",
+    "doc_id": "106497561",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Bandhan Bank Limited has informed the Exchange, that pursuant to the provisions of Regulation 33 and other applicable provisions of the SEBI LODR, please be informed that the Board of Directors of Bandhan Bank Limited, at its meeting held today, i.e., Thursday, January 22, 2026, has, inter alia, considered and approved the Unaudited Financial Results of the Bank, for the quarter (Q3) and nine mont",
+    "doc_id": "106504827",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Re-appointment of Executive Director and Postal Ballot.",
+    "doc_id": "106505075",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Approval granted by the RBI to ICICI Prudential Asset Management Company Limited, along with group entities of ICICI Bank Limited, to acquire aggregate holding of up to 9.95% of the paid-up share capital or voting rights in Bandhan Bank.",
+    "doc_id": "106530733",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Update on Analysts / Institutional Investors Meets held on February 11, 2026.",
+    "doc_id": "106530744",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Appointments of Independent Director and Chief of Internal Vigilance (Interim).",
+    "doc_id": "106532151",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating.",
+    "doc_id": "106539075",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Approval granted by the RBI to SBI Mutual Fund to acquire aggregate holding of up to 9.99% of the paid-up share capital or voting rights in Bandhan Bank.",
+    "doc_id": "106545397",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank May Be Put On The Block As MFI Cycle Improves: Sources. The response from the Company is awaited.",
+    "doc_id": "106552778",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank May Be Put On The Block As MFI Cycle Improves: Sources. The response from the Company is attached.",
+    "doc_id": "106552863",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106554770",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank stock falls 10% to hit lower circuit, as promoter explores stake sale, IPO to facilitate investor exits. The response from the Company is awaited.",
+    "doc_id": "106558177",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank stock falls 10% to hit lower circuit, as promoter explores stake sale, IPO to facilitate investor exits. The response from the Company is attached.",
+    "doc_id": "106558222",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106568615",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — Change in Senior Management.",
+    "doc_id": "106577377",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — Unaudited Financial Figures for the Quarter/ Year ended March 31, 2026.",
+    "doc_id": "106579553",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — the RBI prior approval for appointment of Part-time Chairman",
+    "doc_id": "106597259",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106599931",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026 - Change in Senior Management.",
+    "doc_id": "106601012",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Bandhan Bank Limited has submitted to the Exchange, the Annual Audited Financial Results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106602626",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Sale of identified NPA Portfolio of the Bank.",
+    "doc_id": "106663613",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106668125",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — BANDHANBNK: Outcome of Board Meeting held on June 25, 2026 - Appointment of Non-Executive Chairman and Review of Capital Plan.",
+    "doc_id": "106675765",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Change in Management — Resignation of CFO.",
+    "doc_id": "106679818",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106680000",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Conclusion of Sale of identified NPA Portfolio of the Bank.",
+    "doc_id": "106682335",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Unaudited Financial Figures for the Quarter ended June 30, 2026.",
+    "doc_id": "106686266",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Bandhan Bank Limited has submitted to the Exchange, the Outcome of Board Meeting, including Unaudited Financial Results, for the quarter ended June 30, 2026, and other matters.",
+    "doc_id": "106705040",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — Change in Senior Management.",
+    "doc_id": "106735560",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106735600",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106763181",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 05, 2026.",
+    "doc_id": "106771768",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106773102",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank shares rise up to 4% as lender unveils four new credit cards. The response from the Company is awaited.",
+    "doc_id": "106774552",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank shares rise up to 4% as lender unveils four new credit cards. The response from the Company is attached.",
+    "doc_id": "106774785",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — update on authority under Regulation 30(5) of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106794943",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — Unaudited Financial Figures for the Quarter ended September 30, 2026.",
+    "doc_id": "106806404",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank stock jumps 7% on reports of Abu Dhabi's IHC exploring promoter stake acquisition. The response from the Company is awaited.",
+    "doc_id": "106815517",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "News Verification — The Exchange has sought clarification from Bandhan Bank Limited with respect to recent news item captioned Bandhan Bank stock jumps 7% on reports of Abu Dhabi's IHC exploring promoter stake acquisition. The response from the Company is attached.",
+    "doc_id": "106815696",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106829966",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Bandhan Bank Limited has submitted to the Exchange, the Unaudited Financial Results for the quarter and half-year ended September 30, 2026, along with Press Release.",
+    "doc_id": "106832245",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI LODR.",
+    "doc_id": "106866625",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Amended Code of Practices and Procedures for Fair Disclosure of UPSI.",
+    "doc_id": "106870902",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106875383",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Change in Management — Change in Senior Management.",
+    "doc_id": "106885163",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106885196",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bandhan Bank is a listed Indian private-sector bank. It began as a microfinance lender and is turning itself into a universal bank. As of September 2026 gross advances were about ₹1.58 lakh crore and deposits about ₹1.73 lakh crore, and its 'sales' are mainly interest income (₹5,754 crore in the September 2026 quarter). The documents split the loan book by segment rather than revenue: Emerging Entrepreneurs Business (EEB, microfinance group loans plus small business and agri loans) is about 33%, wholesale banking 34%, housing finance 22% and retail and other loans 11%. Secured loans are 57.3% of the book and retail deposits are 72.7% of deposits.",
+  "new": [
+   {
+    "name": "Credit card business",
+    "kind": "product",
+    "what": "In the September 2026 quarter the bank launched its first credit cards, in four variants (Sparks, Ignite, Flare and Lumina). They target customer groups from Gen Z and emerging affluent customers to frequent travellers and premium consumers. Management expects the cards to add to fee income, attract corporate salary accounts and support savings-account growth through cross-sell. For a bank that grew out of microfinance, this is a product line it did not have before.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in Q2 FY27 (July–September 2026); the exchange was asked about news of the launch on 2026-09-08.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says credit cards 'will contribute to other income' and will 'attract corporate salary customers'; no numerical target is given.",
+     "market": null
+    },
+    "numbers_note": "The documents give no card count, spend, balances or income for the card business.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer or balance figure is stated, so there is nothing to size it against the ₹22,244 crore annual sales.",
+    "earnings_effect": "Management presents it as a new source of other income and a way to deepen relationships. No margin or loss figure is stated, and it sits inside a period of higher technology spending.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we achieved another important milestone in our universal banking journey with the launch of our credit card business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our four variants, Sparks, Ignite, Flare and Lumina have been designed to address the needs of different customer segments from Gen Z and emerging affluent customers to frequent travelers and premium lifestyle consumers."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have added credit cards, which will contribute to other income."
+     }
+    ],
+    "watch": "This is an unsecured product launched in its first quarter, so its uptake, credit losses and cost of acquisition are entirely unproven."
+   },
+   {
+    "name": "Retail assets (vehicle, construction-equipment and gold loans)",
+    "kind": "business_line",
+    "what": "Two years ago the bank started secured retail lending: commercial vehicles, construction equipment, car and two-wheeler loans, gold loans and personal loans. The book reached ₹17,630 crore (₹176.3 bn) in September 2026, about 11% of advances, up 41.9% year on year. Management says it is not yet profitable at the ROA level but is moving toward break-even. The bank is shifting sourcing from DSAs (direct selling agents) to its own branches.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started about two years before the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 41.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'In another two or three quarters, we may be able to bring retail into positive ROA territory, with improvement thereafter.'",
+     "market": null
+    },
+    "numbers_note": "The growth figure is year-on-year loan-book growth, not revenue growth. The book is ₹176.3 bn, which is ₹17,630 crore and about 11% of advances. In April 2026 the vehicle book was given as about ₹3,000 crore commercial vehicles, ₹1,700 crore construction equipment, ₹1,800 crore cars and ₹900 crore two-wheelers.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The book is about 11% of advances and grows about 42% a year against about 13% for the whole bank, so its loan share should keep rising. Secured yields are around 10% against a bank yield of about 12.4%, so its share of interest income is somewhat below its loan share. On those figures its income share today is roughly 8% of ₹22,244 crore and could pass 10% within three years if growth continues.",
+    "earnings_effect": "Lower-yield secured lending that is currently ROA-negative (an investment phase). Losses are narrowing, and management expects positive ROA in two to three quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Retail assets grew 41.9% YoY, led by commercial vehicles, construction equipment, auto and gold loans."
+     },
+     {
+      "doc": "T1",
+      "quote": "We started these retail businesses only two years ago, and they are not yet ROA-positive."
+     },
+     {
+      "doc": "T1",
+      "quote": "In another two or three quarters, we may be able to bring retail into positive ROA territory, with improvement thereafter."
+     }
+    ],
+    "watch": "Profitability depends on reaching scale and cutting DSA costs through branch sourcing. Gold-loan sourcing was already disrupted once by a regulatory change."
+   },
+   {
+    "name": "Wholesale banking build-out",
+    "kind": "customer_class",
+    "what": "The bank has built a corporate, mid-market and business-banking loan book. It reached ₹53,740 crore (₹537.4 bn), 34% of advances, up 31.6% year on year, and is now larger than the microfinance book. About 85% of corporate credits are rated A or above. Wholesale lending is new to a bank that was 80%+ microfinance at its listing, but it is now an established and significant part of the book.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over the last three to four years; it was 29.2% of advances in September 2025 and 33.9% in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 31.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management targets a broad one-third EEB, one-third wholesale and one-third retail-plus-housing mix and 'would like to maintain it'.",
+     "market": null
+    },
+    "numbers_note": "The growth figure is year-on-year loan-book growth. The book is ₹537.4 bn, which is ₹53,740 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The book is 34% of advances, and management intends to hold it near one-third. Its gross yield is 'just a shade below 9%' against a bank yield of about 12.4%, so its share of interest income is below its one-third loan share, probably in the 20–25% range.",
+    "earnings_effect": "Margin-dilutive: management admits the pressure is on net interest income from low lending rates to highly rated corporates. Management says wholesale ROA is improving and will lift further with fee income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Wholesale Banking grew 31.6% YoY, supported by continued business momentum and continuing deepening of our client relationships."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, I think for our wholesale banking book, it's just a shade below 9% as the gross yields."
+     }
+    ],
+    "watch": "Thin lending margins have to be offset by fee income that is still being built."
+   },
+   {
+    "name": "Forex, trade finance and transaction-banking fee products",
+    "kind": "product",
+    "what": "The bank entered the foreign-exchange business in early 2026. It is adding cash management, trade finance and other wholesale products so it can earn fees from corporate clients instead of only interest on plain loans. Management expects these fee streams to offset a possible fall in insurance-distribution commissions.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Forex was entered in the quarter before the July 2026 call (around Q4 FY26); new forex products were launched by October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says these products 'should help compensate for a substantial part of any reduction in third-party distribution income if the circular is implemented'.",
+     "market": null
+    },
+    "numbers_note": "No separate figure is given. Total other income was ₹705 crore in Q2 FY27, up 29% year on year; forex income is not shown separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for forex or trade products. For scale, all non-interest income (₹705 crore in the quarter) is about 12% of the quarter's ₹5,754 crore interest income, and these products are only a small part of it.",
+    "earnings_effect": "Fee income needs no lending capital and is meant to lift wholesale ROA. It depends on continued technology spending.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Only in the last quarter, we have entered into the forex business."
+     },
+     {
+      "doc": "T1",
+      "quote": "New forex products have been launched, and new wholesale products are being introduced."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see opportunities in mutual funds, cards, foreign exchange and trade finance, which should help compensate for a substantial part of any reduction in third-party distribution income if the circular is implemented."
+     }
+    ],
+    "watch": "Whether corporate clients give the bank fee business (wallet share) on top of low-priced loans is not yet shown in the numbers."
+   },
+   {
+    "name": "Merchant acquiring and payment-aggregator services",
+    "kind": "product",
+    "what": "The bank is building merchant acquiring and payment services. It onboarded Razorpay as a payment-gateway partner, linked its point-of-sale terminals to customers' ERP systems, launched app-based collection and added static QR codes on its terminals. Its presentations report fast quarter-on-quarter growth in payment-aggregator transaction value.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The scale-up was described in Q3 FY26 (October–December 2025) and continued through 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The presentations report quarter-on-quarter growth in payment-aggregator transaction value (233% in Q1 FY27, 13% in Q2 FY27) but give no revenue or value figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue is stated. It is a fee line inside other income, which is itself about 12% of interest income, so it is very unlikely to reach a material share of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In Merchant Acquiring and Payments, we continued to scale our capabilities."
+     },
+     {
+      "doc": "T4",
+      "quote": "We onboarded Razorpay as a payment gateway partner, supporting key sectors such as Government, utilities, and education."
+     }
+    ],
+    "watch": "Transaction growth is given only as percentages from a small base, with no income attached."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-22",
+    "kind": "partnership",
+    "with": "Razorpay",
+    "what": "Onboarded as a payment-gateway partner for the bank's merchant acquiring business.",
+    "opens": "Payment acceptance for government, utilities and education clients.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We onboarded Razorpay as a payment gateway partner, supporting key sectors such as Government, utilities, and education."
+   },
+   {
+    "date": "2026-01-22",
+    "kind": "partnership",
+    "with": "BillDesk and Cashfree",
+    "what": "Corporate internet banking was made accessible through these payment partners.",
+    "opens": "Wider reach for the bank's corporate banking platform.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We enhanced the Bandhan Corporate Internet Banking platform with a better user experience, stronger security, and access through partners like BillDesk and Cashfree."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Expected-credit-loss (ECL) provisioning rules: the transition impact is estimated at about ₹2,200 crore, charged to capital over five years. There is also a flow impact of about 15–20 bps per quarter on capital adequacy.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we currently estimate the transition impact at around INR 2,200 crore. It will go through capital and will not affect the P&L."
+   },
+   {
+    "condition": "Draft regulation capping bancassurance commissions, which threatens third-party distribution income. That income grew 26% year on year in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On bancassurance, the proposed changes will create headwinds across the industry, and Bandhan Bank cannot be insulated."
+   },
+   {
+    "condition": "A repo-rate increase will reprice the roughly 49% of loans linked to repo from January 2027, supporting margins in Q4 FY27.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "There are tailwinds in Q4, but Q3 will remain largely unaffected by the repo-rate change."
+   },
+   {
+    "condition": "The West Asia war and energy crisis hit microfinance borrowers and raised technology costs. As a result, management cut its Q4 FY27 exit ROA guidance from 1.6–1.8% to 1.2–1.4% in July 2026.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And the greatest impact is the energy crisis and which the sector which gets most affected through this energy crisis is definitely the microfin sector for the day."
+   },
+   {
+    "condition": "Deposit competition in which peers used FCNR(B) leverage that Bandhan did not have. Bandhan's own savings balances fell after it cut savings rates.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Industry comparisons are difficult this quarter because other banks benefited from FCNR (B) leverage, which we did not have."
+   }
+  ],
+  "summary": "Bandhan Bank's main change is a move away from microfinance toward a diversified universal bank. Microfinance (EEB) is down to about a third of loans, while wholesale banking (34%, growing 32%) and a two-year-old secured retail book (₹17,630 crore, 11%, growing 42%) have grown fast. The retail book can plausibly reach above 10% of interest income within three years. It is still ROA-negative, though management expects positive ROA in two to three quarters. Wholesale lending is margin-dilutive, and the bank is trying to make up for that with new fee products: forex (entered in early 2026), trade finance, cash management and merchant payments. The newest product, credit cards, launched in Q2 FY27 with four variants, but none of these fee lines or the cards have any stated revenue, so their size cannot be judged. Profit recovered sharply to ₹622 crore in Q2 FY27 (ROA 1.2%), but that comes mainly from lower credit costs in the existing book rather than from the new lines. The new businesses remain unproven on fee income and on the credit quality of unsecured cards. Industry pressures to watch are the proposed bancassurance commission cap, the ₹2,200 crore ECL transition and energy-crisis stress on microfinance borrowers.",
+  "nothing_new_because": null
+ }
+}

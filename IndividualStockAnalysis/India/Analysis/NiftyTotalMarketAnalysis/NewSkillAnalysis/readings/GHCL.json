@@ -1,0 +1,481 @@
+{
+ "symbol": "GHCL",
+ "stamp": "fe4ee2ed107748a4776c95f931c5da32",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:23:22",
+ "usage": {
+  "input": 89952,
+  "output": 10507,
+  "seconds": 86
+ },
+ "cost_usd": 0.569948,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3130.0,
+   "sales_prev_ttm_cr": 3077.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 808.0,
+   "sales_growth_latest_quarter": 0.12066574202496527,
+   "opm_pct": 23.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 928
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852001",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728912",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616365",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517299",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838740",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720706",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Submission of Letter of Offer pertaining to buyback of up to 41,37,931 fully paid-up equity shares having a face value of INR 10/- each ( Equity Shares ) of GHCL Limited ( Company ), on a proportionate basis through tender offer route ( Buyback ), pursuant to the provisions of Regulation 7 of the Securities and Exchange Board of India (Buy-Back of Securities) Regulations, 2018, as amended ( SEBI ",
+    "doc_id": "106447678",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511105",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — GHCL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511115",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release - GHCL Limited announces Q3FY26\".",
+    "doc_id": "106512505",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Intimation for reminder letter sent to shareholders for claiming unclaimed dividend'.",
+    "doc_id": "106531261",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — ' Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 '.",
+    "doc_id": "106541118",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (LODR) Regulations 2015'.",
+    "doc_id": "106589359",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — GHCL Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609557",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106609586",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Outcome of 217th Board Meeting of GHCL Limited and filing of Audited Results along with Auditor s Report for the financial year ended on March 31, 2026'.",
+    "doc_id": "106609590",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press Release - GHCL Limited announces Q4FY26\".",
+    "doc_id": "106609907",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Filing of Business Responsibility and Sustainability Report (BRSR) of the Company for the financial year 2025-26 '.",
+    "doc_id": "106651166",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Intimation under Regulation 30 read with Regulation 36 of the SEBI Listing Regulations 2015- Dispatch of letter to shareholders, whose email-id not registered with Company/RTA'.",
+    "doc_id": "106652589",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (LODR) Regulations 2015 '.",
+    "doc_id": "106703059",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — GHCL Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720627",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Press Release - GHCL Limited announces Q1FY27\".",
+    "doc_id": "106720708",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106753405",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Product launch — Product launch",
+    "doc_id": "106762286",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106789482",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106814287",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — GHCL Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838033",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press Release - GHCL Limited announces Q2FY27 \".",
+    "doc_id": "106838193",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'This refers to your email dated December 8, 2026, in which you observed that the financial results submitted by the Company for the quarter ended September 30, 2026, were not in a machine-readable and searchable format. Accordingly, we are resubmitting the same for your reference and record.'.",
+    "doc_id": "106883687",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GHCL is mainly a soda ash maker. It has 12 lakh MT a year of capacity at one site in Gujarat and says it holds about 26% of the Indian market. Its customers are chiefly the glass and detergent industries. It also makes sodium bicarbonate (1.2 lakh MT capacity) and sells edible and industrial salt and jujube honey under the I-Flo brand. The documents do not give each segment's share of sales; soda ash is clearly the core. Reported revenue was ₹3,144 crore in FY26 and ₹821 crore in Q2 FY27, at an EBITDA margin of 24.7%. The company says it holds net cash of about ₹1,072 crore.",
+  "new": [
+   {
+    "name": "Vacuum salt",
+    "kind": "product",
+    "what": "GHCL has built a 1.7 lakh MT a year vacuum salt plant at its existing soda ash site. The plant runs on surplus heat from soda ash production and turns solar salt into high-purity salt for food, pharma and chemical users. Commercial production began on 31 August 2026. Utilisation was only about 5% in Q2 FY27, and management expects the plant to reach intended capacity by the end of FY27. It is GHCL's first move into a higher-value salt grade and is meant to diversify earnings away from the soda ash cycle.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 31 August 2026 (F018); capitalised in September 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 195,
+     "target": "Utilisation of 50-60% in Q3 FY27 and about 80% in Q4 FY27, reaching intended capacity by end of FY27. Combined peak revenue with bromine of 'Around INR168 crores to INR170 crores' at a '40% plus' EBITDA margin.",
+     "market": "India vacuum salt market of ~INR 5,000 crore, growing at ~6% CAGR (management estimate)"
+    },
+    "numbers_note": "Revenue guidance is given only for vacuum salt and bromine together, never separately. Earlier guidance: ₹150-170 crore combined at full run-rate (T2, T3), and about ₹120 crore in FY27 (T3, May 2026). The ₹120 crore FY27 figure predates the slip in commissioning and was not repeated in T1. P2 put combined capex for both projects at about ₹330 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Vacuum salt and bromine together are guided at ₹168-170 crore of peak revenue, about 5.4% of trailing sales of ₹3,130 crore. The split between the two products is not given, so vacuum salt's own share cannot be sized beyond being part of that roughly 5%.",
+    "earnings_effect": "Management guides a 40-45% EBITDA margin for the two new products combined, against about 25% for the existing business, and a pre-tax ROCE above 20%. The two projects add an estimated ₹15-17 crore a year of depreciation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect the vacuum salt plant to operate at its intended capacity level by the end of FY27, while bromine plant will reach its intended capacity by the next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "in the quarter 2, the vacuum salt has just started, which is hardly 5% of the capacity utilization. Hopefully, in the next quarter, it should be in the range of around 50% to 60%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Roughly it will be around INR150 crores, INR160 crores of revenue and the margin will be in the range of around 40% to 45% kind of EBITDA margin."
+     }
+    ],
+    "watch": "The plant was running at only about 5% utilisation at the end of Q2, after several commissioning delays, so both the ramp-up and the margin guidance are still unproven."
+   },
+   {
+    "name": "Bromine",
+    "kind": "product",
+    "what": "GHCL has built a liquid bromine plant at its existing salt works. It extracts bromine from the sea brine that already flows through the works to make salt. Commercial production began on 12 October 2026. This is a product and chemistry new to GHCL; customers in India are mainly agro and pharma makers. Management expects 40-50% utilisation in Q3 FY27, 70-75% in Q4, and full utilisation in FY28.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production from 12 October 2026 (F020).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "Utilisation of 40-50% in Q3 FY27 and 70-75% in Q4 FY27, with intended capacity reached next financial year. Margin 'around 40% plus'. A later phase of 10,000-12,000 tons at the Zara Zumara salt field 'will take at least 4 years from now' (T4).",
+     "market": "Indian bromine market of ~INR 1,100 crore, growing ~5%, with demand above 50 kt in 2025 (management estimate)"
+    },
+    "numbers_note": "The capacity is stated as 2,800 MT in the exchange filing (F020) and in P2, but as 2,400 MT in the Q2 FY27 presentation (P1). Revenue is guided only together with vacuum salt, at ₹168-170 crore at peak.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Bromine's revenue is not given separately. Combined with vacuum salt it is guided at ₹168-170 crore at peak, about 5.4% of trailing sales of ₹3,130 crore, so bromine alone is a fraction of that.",
+    "earnings_effect": "Management guides a margin above 40%, well above soda ash at about 25%. The reason given is that the plant uses brine already pumped for salt production, so its costs are mainly power and operating costs.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "It is important to note that annual capacity of Bromine is 2800 MT."
+     },
+     {
+      "doc": "T1",
+      "quote": "This will be slightly higher than the -- this margin on the bromine will be in around 40% plus kind of a number."
+     },
+     {
+      "doc": "T4",
+      "quote": "So basically, Ansh, this new Bromine project which we have added is added into the Salt field which we are already operating and therefore for us, the cost will be only some power cost and some operating cost."
+     }
+    ],
+    "watch": "This is GHCL's first bromine business, and it still has to establish product quality and win customer approvals. Output is also seasonally lower during the monsoon."
+   },
+   {
+    "name": "Salt works expansion, Zara Zumara salt field and rail siding",
+    "kind": "capacity",
+    "what": "GHCL is raising capacity at its existing salt works from 6.0 to 8.5 lakh MTPA, with capex of ₹105 crore. It is also developing a new 17 lakh MT salt works at Zara Zumara in Kutch, in phases, with capex of ₹350 crore. Separately, the Board has approved ₹88 crore for the company's own railway siding. Together these deepen backward integration into salt, a key raw material for soda ash.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The existing salt works expansion has been under way for about two years (T1). The rail siding was approved by the Board around the Q2 FY27 results.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 543,
+     "target": "Zara Zumara 'will take 2 to 3 years of time to kind of completely optimize'. Own salt is to cover roughly 40% of the ~20 lakh tonne requirement once the existing works reach 8.5 lakh tonnes.",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹543 crore is the sum of ₹105 crore (salt expansion), ₹350 crore (Zara Zumara) and ₹88 crore (rail siding), all from P1. T1 gives about ₹450 crore for the two salt projects together.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The salt is for captive use in soda ash production, so these projects are about cost and supply security rather than new external sales. No revenue is stated.",
+    "earnings_effect": "The documents describe lower raw material and logistics costs and better supply reliability, but give no figure for the saving.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Both these projects will entail an investment of around INR450 crores and will significantly strengthen our raw material availability."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our Board has approved a capex of INR88 crores for developing the infrastructure of our own railway siding."
+     }
+    ],
+    "watch": "Salt fields take years to build and are exposed to unseasonal rain and weather."
+   },
+   {
+    "name": "Greenfield soda ash project in Kutch",
+    "kind": "capacity",
+    "what": "GHCL plans a 1.1 million tonne greenfield soda ash plant in Kutch, Gujarat. Total cost is ₹6,800-7,000 crore, of which Phase 1 is 0.5 million tonnes at about ₹4,200 crore. Environmental and forest clearances are in place, and the National Green Tribunal dismissed appeals against them in August 2026. Land acquisition and related government approvals are still pending, and no construction start ('zero date') has been fixed.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned for several years. NGT appeals dismissed on 21 August 2026 (F017). Zero date not yet set.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6800,
+     "target": "About 3-3.5 years to build from the zero date, then about a year to stabilise. In January 2026 management still hoped to commission by 2030 (T4).",
+     "market": "Indian soda ash demand is about 4.5 million tonnes, growing by about 2.5-3 lakh tonnes a year"
+    },
+    "numbers_note": "Capex shown is the low end of the ₹6,800-7,000 crore estimate for the full 1.1 MMT. Phase 1 (0.5 MMT) is about ₹4,200 crore. Management says the figure may be revisited once the zero date is fixed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Production comes 3-3.5 years after a zero date that has not yet been set, so it cannot add sales within about three years. Phase 1 alone would add about 42% to the existing 12 lakh MT capacity in the longer term.",
+    "earnings_effect": "Spending is back-ended, mostly in the final two years of construction. It will be funded by internal accruals plus debt, with debt-equity kept below one. No return figure is given.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "has pronounced an order dated August 21, 2026 in open court in favour of the Company dismissing all the three appeals filed by appellants challenging Environmental Clerance as well as Forest Clearance"
+     },
+     {
+      "doc": "T1",
+      "quote": "At this point of time, I would not say that there is significant improvement has happened in that."
+     },
+     {
+      "doc": "T1",
+      "quote": "overall, the project which we want to implement there is 1.1 million tonnes, which will cost me INR6,800 crores to INR7,000 crores."
+     }
+    ],
+    "watch": "The project has been delayed repeatedly by land acquisition, and has no start date."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-22",
+    "kind": "licence",
+    "with": "Commissioner of Geology and Mining, Government of Gujarat",
+    "what": "GHCL was declared Preferred Bidder in an e-auction for a composite licence for the Kadaya limestone block in Junagadh district.",
+    "opens": "Captive limestone supply, a key raw material for soda ash, which deepens backward integration.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "the Company was declared as the \"Preferred Bidder\" in the e-auction conducted by the Commissioner of Geology and Mining, Government of Gujarat for the allocation of a Composite License for limestone mines of the Kadaya Block."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global soda ash oversupply, led by new Chinese capacity, keeps realisations soft. Management expects this to last the next few quarters.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Globally, the soda ash market remains oversupplied and inventory levels are elevated in certain regions."
+   },
+   {
+    "condition": "Imports of about 4 lakh tonnes per half-year continue to press Indian prices. There is no anti-dumping duty, and a safeguard on quantities is still pending with DGTR.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Import pressure continues to keep realizations soft."
+   },
+   {
+    "condition": "Solar glass capacity in India is expected to rise from about 15 GW to 35 GW. Management says this alone could add 4-5% to soda ash demand growth next year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The solar glass capacities under implementation will create a sustained and visible demand opportunity for soda ash."
+   },
+   {
+    "condition": "India has imposed a one-year minimum import price on clear float glass, which should support glass makers' demand for domestic soda ash.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On a positive move, the government of India has imposed a minimum import price on clear float glass for a period of 1 year to safeguard domestic manufacturers."
+   },
+   {
+    "condition": "The Middle East conflict is raising energy, limestone and freight costs, and the oversupply limits how much can be passed on to customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The conflict in the Middle East continues to disrupt established materials flow while adding cost pressure."
+   }
+  ],
+  "summary": "GHCL's genuinely new businesses are vacuum salt (1.7 lakh MT, live since 31 August 2026) and bromine (2,800 MT, live since 12 October 2026), built for about ₹315 crore. Both are only just starting: vacuum salt ran at about 5% utilisation in Q2 FY27, and bromine is guided to 40-50% in Q3. Management guides combined peak revenue of about ₹168-170 crore, roughly 5% of trailing sales of ₹3,130 crore, at a 40%+ EBITDA margin against about 25% for soda ash. That would add meaningfully to profit, but the product mix remains overwhelmingly soda ash. The other projects, an expanded and new salt works (about ₹455 crore), a rail siding (₹88 crore) and a won limestone block, are backward integration that should lower costs rather than add sales. The ₹6,800-7,000 crore greenfield soda ash plant has cleared its environmental appeals but is still stuck on land acquisition, so it cannot add sales within three years. Commissioning of the two new plants slipped from Q4 FY26 to Q1 FY27 and then to Aug-Oct 2026, so the pace of ramp-up and the bromine margins are still unproven. Meanwhile, the core business faces a global oversupply and import pressure, with solar glass demand as the main domestic tailwind.",
+  "nothing_new_because": null
+ }
+}

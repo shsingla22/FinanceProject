@@ -1,0 +1,710 @@
+{
+ "symbol": "LOTUSDEV",
+ "stamp": "581f6d0c6c6fd459c4ad6fb1b0165e9f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:03:05",
+ "usage": {
+  "input": 111232,
+  "output": 12817,
+  "seconds": 101
+ },
+ "cost_usd": 0.701268,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 933.0,
+   "sales_prev_ttm_cr": 543.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 269.0,
+   "sales_growth_latest_quarter": 0.5284090909090908,
+   "opm_pct": 40.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 566
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106822363",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733140",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629271",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533505",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441559",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106819336",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722422",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Sri Lotus Developers and Realty Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106435644",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release - Un-Audited Financial Results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106435662",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — initial subscription to ordinary shares in Wholly Owned Subsidiaries of the Company",
+    "doc_id": "106446760",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Intimation under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106448853",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Sri Lotus Developers and Realty Limited has informed the Exchange that the Company has been appointed as the developer of a prestigious re-development project situated in Lokhandwala, Andheri (W), Mumbai.",
+    "doc_id": "106487392",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"PRESS RELEASE\".",
+    "doc_id": "106490271",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Sri Lotus Developers and Realty Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106525938",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 09, 2026.",
+    "doc_id": "106525945",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Extension of timeline for Utilization of Unutilized Initial Public Offer ( IPO ) Proceeds'.",
+    "doc_id": "106525960",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on the unaudited financial results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106525977",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106529584",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — 'Intimation of incorporation of Wholly Owned Subsidiary Company'.",
+    "doc_id": "106556118",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — Incorporation of Wholly Owned Subsidiary(ies)",
+    "doc_id": "106556796",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — incorporation of Wholly Owned Subsidiary Company.",
+    "doc_id": "106559319",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — incorporation of Wholly Owned Subsidiary Company.",
+    "doc_id": "106560320",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — Initial subscription to ordinary shares in Wholly Owned Subsidiaries of the Company.",
+    "doc_id": "106582356",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Sri Lotus Developers unveils one of its kind Brand Campaign Luxury Coastline Collection showcasing its Vision of Luxury Living across Mumbai s coastline\".",
+    "doc_id": "106584403",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106603304",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Sri Lotus Developers and Realty Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619403",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Audited Financial Results for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106619412",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Key Performance Highlights for the Quarter and Year Ended March 31, 2026",
+    "doc_id": "106619611",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Intimation under Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106666977",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106686248",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Acquisition — Completion of Acquisition in its Wholly Owned Subsidiaries via Right Issue",
+    "doc_id": "106686706",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Sri Lotus Developers and Realty Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106721465",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106721480",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106723305",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release as enclosed\".",
+    "doc_id": "106723313",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106744055",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745758",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Sri Lotus Developers Appointed as the Developer for Residential Redevelopment at Shivaji Park Beach Front, Dadar\".",
+    "doc_id": "106745792",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Revised Intimation Correction in Intimation dated August 14, 2026 under Regulation 30 of SEBI(Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106747141",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 01, 2026.",
+    "doc_id": "106763710",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765018",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Sri Lotus Developers and Realty Limited has informed the Exchange that pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, the Company has sent a letter to those shareholders whose e-mail addresses are not registered with Company/ Depository Participants / KFin Technologies Limited - Registrar and Transfer Agent, providing the web link inc",
+    "doc_id": "106772649",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774404",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Intimation regarding proposed sale of equity shares of face value of &#8377;1 each ( Equity Shares ) of Sri Lotus Developers and Realty Limited ( Company ) by one of its promoters Mr. Anand Kamalnayan Pandit, in the open market for complying with minimum public shareholding requirement",
+    "doc_id": "106774645",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Intimation to Shareholders regarding TDS on Dividend.",
+    "doc_id": "106776680",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — sale of equity shares of face value of Re. 1 each ( Equity Shares ) of Sri Lotus Developers and Realty Limited ( Company ) by one of its promoters Mr. Anand Kamalnayan Pandit, in the open market for complying with minimum public shareholding requirement",
+    "doc_id": "106777426",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Communication to Shareholders- Intimation on Tax Deduction on Final Dividend'.",
+    "doc_id": "106800745",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106804804",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805379",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Sri Lotus Developers and Realty Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106819180",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release - Un-Audited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106819196",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Offer for sale — an announcement with respect to offer for sale through Stock Exchange Mechanism for sale upto 2,37,95,818 Equity shares of face value of INR 1/- each of Sri Lotus Developers and Realty Limited. Date and time of the opening of the offer for Non-Retail Investors: November 03, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: November 03, 2026 at 3:30 p.m.; Date a",
+    "doc_id": "106839911",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Offer for sale — his intention to exercise over-subscription option for 27,04,182 equity shares.",
+    "doc_id": "106842114",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Share Transfer Agent.'.",
+    "doc_id": "106869557",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Intimation under Regulation 30 of Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106881387",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sri Lotus Developers and Realty builds luxury and ultra-luxury homes and offices in Mumbai. It sells to high-income buyers, and most of its projects come through redevelopment of old housing societies rather than buying land. Revenue is booked as construction progresses. Revenue for the last four quarters was ₹933 crore, with a 40% operating margin in the latest quarter. The company does not give a revenue split by segment. Of Q2 FY27 pre-sales of ₹470 crore, about 38% came from one commercial project (Lotus Trident) and about 60% from residential projects. The pipeline is 24 projects with an estimated gross development value (GDV) of about ₹20,000 crore, of which 19 are redevelopments.",
+  "new": [
+   {
+    "name": "Luxury commercial offices (Lotus Trident and a growing commercial pipeline)",
+    "kind": "business_line",
+    "what": "The company has completed two commercial buildings in the past (Signature and Arc One). It is now making luxury commercial space a large, repeat part of sales. Lotus Trident, a greenfield office project in Andheri West with an estimated GDV of ₹550 crore, launched at the end of June 2026 and became its biggest seller in Q2 FY27. Lotus Sky Plaza in Oshiwara (about ₹1,500 crore GDV) launches in H2 FY27. In August 2026 the company also won Lotus Supremus, a Juhu commercial-and-retail redevelopment with a GDV of about ₹1,600 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Trident launched at the end of June 2026; earlier commercial projects Signature and Arc One received occupancy certificates in 2023 and 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 550,
+     "capex_cr": null,
+     "target": "Lotus Sky Plaza launch planned in H2 FY27 (GDV around INR1,500 crores per T2)",
+     "market": "Andheri West: one of Mumbai's key business districts with 4.32 million sq. ft. of office space (P1)"
+    },
+    "numbers_note": "The ₹550 crore figure is Trident's estimated GDV, not revenue. Trident's Q2 FY27 pre-sales (bookings) were ₹178 crore, about 38% of the quarter's pre-sales. No commercial revenue figure is stated. Upcoming commercial GDV is about ₹6,600-6,800 crore, which includes the GIFT City mixed-use project of about ₹2,000-2,200 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Excluding GIFT City, upcoming commercial GDV is about ₹4,400-4,800 crore. Adding Trident's ₹550 crore gives roughly ₹5,000-5,350 crore, about a quarter of the ~₹20,000 crore pipeline. Trident alone was 38% of Q2 pre-sales. Revenue is booked as construction progresses, and Sky Plaza completes only in FY31 while Supremus and Nexus start in FY28, so about three years out the commercial share of revenue is more likely in the 10-25% band.",
+    "earnings_effect": "The CFO said Trident's margin will be in line with the guided EBITDA of 33-35%. The chairman, however, guides company EBITDA at 35-40%. So commercial is presented as roughly margin-neutral rather than margin-accretive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Lotus Trident in Andheri West, our luxury commercial offering, has been a standout performer, contributing pre-sales of INR178 crores in its first full quarter since its launch at the end of June."
+     },
+     {
+      "doc": "P1",
+      "quote": "Lotus Trident, our premium commercial launch in Andheri West, led with INR 178 Crs (~38% of pre-sales) in its first full quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "it will be like our guided margin of EBITDA 33% to 35%, it will remain the same."
+     }
+    ],
+    "watch": "Several dates have already slipped since the August presentation: Sky Plaza moved from Q2 to Q3 FY27 and Nexus from Q3 FY27 to Q3 FY28, and the large Juhu redevelopments depend on plan approvals."
+   },
+   {
+    "name": "Expansion into new Mumbai micro-markets (Bandra, Prabhadevi, Nepean Sea Road, Shivaji Park)",
+    "kind": "geography",
+    "what": "The company historically built only in Juhu and Andheri West. It is now selling in new micro-markets: Varun in Bandra (launched November 2025, 72% sold) and Lotus Aquaria in Prabhadevi (launched June 2026, GDV ₹800 crore). It also has upcoming projects in Bandra (Odyssey, Imperial, Upper Crest), Nepean Sea Road (Aurelia) and Shivaji Park, Dadar (Empressa, GDV ₹550 crore). For the first time it has begun paid marketing, including the 'Luxury Coastline Collection' campaign, to build visibility in these areas.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Varun (Bandra) launched November 2025; Aquaria (Prabhadevi) launched end June 2026; Shivaji Park appointment August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch Lotus Aurelia (Nepean Sea Road) and Lotus Odyssey (Bandstand) in H2 FY27",
+     "market": null
+    },
+    "numbers_note": "Varun's Q2 FY27 pre-sales were ₹88 crore; Aquaria had none in Q2 and is 4% sold. Stated GDVs: Varun ₹430-450 crore (T4), Aquaria ₹800 crore (P2), Odyssey ₹1,000 crore and Aurelia ₹600-700 crore (T2), Empressa ₹550 crore (F031). No GDV is stated for Imperial or Upper Crest.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated GDVs of the new-market projects add up to about ₹3,380-3,500 crore, roughly 17% of the ~₹20,000 crore pipeline, before counting Imperial and Upper Crest. Varun was about 19% of Q2 pre-sales (₹88 crore of ₹470 crore).",
+    "earnings_effect": "The company says it gets 10-25% price premiums over competitors in its micro-markets. The new marketing spend is put at about 1% of revenue, which management expects to recover through lower brokerage. No project-specific margin is given.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The residential portfolio added INR 280 Crs (~60%), led by Varun, Bandra (INR 88 Crs) and Lotus Celestia, Versova (INR 100 Crs)."
+     },
+     {
+      "doc": "T1",
+      "quote": "Prabhadevi, we have gone for the new micromarket."
+     },
+     {
+      "doc": "T1",
+      "quote": "and extend our footprint to Shivaji Park, one of Central Mumbai’s most established residential neighborhoods."
+     }
+    ],
+    "watch": "Aquaria, priced at a premium in a new micro-market, has sold only 4% and booked no Q2 sales, so brand acceptance outside Juhu and Andheri is not yet proven everywhere."
+   },
+   {
+    "name": "GIFT City, Gujarat mixed-use project (first project outside Mumbai)",
+    "kind": "geography",
+    "what": "In January 2026 the company signed a development agreement with Abhishek Bachchan for a 5.5-acre freehold land parcel on the Sabarmati river in the GIFT City area. The plan is a mixed-use project of retail, Grade-A offices and luxury homes, with about 1 million sq. ft. of carpet area. It is the company's first project outside Mumbai. It is waiting for the town planning scheme before mixed-use approval can be granted.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development agreement signed January 2026; expected commencement Q1 FY28, completion FY31",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2100,
+     "capex_cr": null,
+     "target": "Expected Commencement: Q1 FY28; Completion Timeline: FY31",
+     "market": "Strong demand from financial institutions, fintech firms, and allied sectors for Grade-A commercial spaces (P1)"
+    },
+    "numbers_note": "₹2,100 crore is the midpoint of the stated estimated GDV of ₹2,000-2,200 crore; it is not revenue. P1 describes a 'profit sharing arrangement' in one place and a '50% revenue share with JDA Partner' in a footnote, so the company's own share is unclear.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "GDV of ₹2,000-2,200 crore is about 10-11% of the ~₹20,000 crore pipeline. It would be built from FY28 to FY31, and possibly half the revenue goes to the partner, so about three years out it is likely in the 5-10% band.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "registered a development agreement with Shri Abhishek Bachchan for development of a land parcel"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are expecting that as soon as town planning scheme is declared, we'll get approval for mixed use."
+     },
+     {
+      "doc": "P1",
+      "quote": "Estimated GDV: INR 2,000-2,200 Crs"
+     }
+    ],
+    "watch": "Approvals have slipped: in August management expected all approvals by the end of 2026, but in October it was still waiting for the town planning scheme, and the company has no track record outside Mumbai."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-04",
+    "what": "Appointed developer (through a subsidiary) for the commercial-and-retail redevelopment of a Juhu shopping complex (Lotus Supremus)",
+    "customer": "Existing shopping centre and commercial office owners in Juhu",
+    "value_cr": 1600,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We were also recently appointed developer for a very, very prestigious commercial redevelopment project with an estimated GDV of INR1,600 crores in Juhu."
+   },
+   {
+    "date": "2026-08-14",
+    "what": "Appointed preferred developer for a residential redevelopment on the Shivaji Park beach front, Dadar (Lotus Empressa)",
+    "customer": "A housing society",
+    "value_cr": 550,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Estimated GDV of INR 550 Crs. for the redevelopment project at Shivaji Park"
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Appointed developer for a residential redevelopment at Model Town, Versova (Lotus Stellar); GDV not stated separately but part of Q2 additions of ₹2,700-2,800 crore",
+    "customer": "A housing society",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "development project located at Model Town, Versova, Andheri (W), Mumbai."
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Appointed developer for a residential redevelopment at Lokhandwala back road, Andheri (W); the presentation describes this as additional area secured for Lotus Insignia",
+    "customer": "A housing society",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "development project located at Lokhandwala back road, Andheri (W), Mumbai - 400053."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Appointed developer for a mixed-use residential and commercial redevelopment in Lokhandwala, Andheri (W)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "appointed as the developer for a prestigious mixed use re-development project located in"
+   },
+   {
+    "date": "2026-01-05",
+    "what": "Signed a redevelopment project in Lokhandwala, Andheri (W)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "prestigious re-development project located in Lokhandwala, Andheri (W)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-07",
+    "kind": "partnership",
+    "with": "Abhishek Bachchan (landowner)",
+    "what": "A registered joint development agreement, signed through the subsidiary Rise Root Projects, for a freehold land parcel in the GIFT City area of Gandhinagar. The project's estimated GDV is ₹2,000-2,200 crore.",
+    "opens": "The company's first project outside Mumbai, and its first in Gujarat",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "registered a development agreement with Shri Abhishek Bachchan for development of a land parcel"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record luxury home sales in Mumbai and rising prime residential prices",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In the first half of the calendar year, sales of homes priced above INR10 crores reached a record of over INR18,500 crores, while prime residential prices rose 6.2% year-on-year, more than twice the global average."
+   },
+   {
+    "condition": "Scarce land in prime micro-markets makes redevelopment the main source of new supply",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "scarce land in prime micromarkets makes redevelopment the principal route to new supply, precisely where Lotus has built its capability."
+   },
+   {
+    "condition": "RBI raised the repo rate, its first increase since 2023; management says luxury buyers rely little on home loans",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Earlier this month, RBI raised the repo rate by 25 basis points to 5.5%, its first increase since early 2023."
+   },
+   {
+    "condition": "Higher input and labour costs; management estimates about 1% on total project cost",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Input costs have risen by approximately 7%, while labor costs have increased by around 5%."
+   },
+   {
+    "condition": "New Mumbai infrastructure improving connectivity across the city",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "With major infrastructure, the Coastal Road, Metro Line 3, and the Trans Harbour Link transforming connectivity across the city"
+   }
+  ],
+  "summary": "The company is a Mumbai luxury redevelopment developer that is broadening its base in three ways. First, it is making luxury commercial space a regular, large line. Trident in Andheri West sold ₹178 crore, about 38% of Q2 FY27 pre-sales, in its first full quarter, and roughly ₹4,400-4,800 crore of further commercial GDV is lined up, including the ₹1,600 crore Juhu Supremus win. Second, it is moving out of Juhu and Andheri into Bandra, Prabhadevi, Nepean Sea Road and Shivaji Park; Varun in Bandra is already 72% sold, while Aquaria in Prabhadevi has sold just 4%. Third, it is taking its first step outside Mumbai with a ₹2,000-2,200 crore GDV mixed-use project in GIFT City with Abhishek Bachchan, still awaiting approvals. Against trailing sales of ₹933 crore, commercial and the new micro-markets could each plausibly reach 10-25% of revenue in about three years, and GIFT City perhaps 5-10%. None of these is described as higher-margin: the CFO guides commercial at 33-35% EBITDA, versus company guidance of 35-40%. The main unproven points are execution timing and approvals, since several upcoming projects slipped by up to a year between August and October. Collections are also weak: ₹209 crore against ₹879 crore of H1 pre-sales, with operating cash flow of minus ₹201 crore.",
+  "nothing_new_because": null
+ }
+}

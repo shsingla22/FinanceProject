@@ -1,0 +1,873 @@
+{
+ "symbol": "PNGJL",
+ "stamp": "376775df696038a58c4ebc37cefea6ed",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:29",
+ "usage": {
+  "input": 148727,
+  "output": 10532,
+  "seconds": 86
+ },
+ "cost_usd": 0.8055479999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11926.0,
+   "sales_prev_ttm_cr": 7917.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2666.0,
+   "sales_growth_latest_quarter": 0.22405876951331494,
+   "opm_pct": 8.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 622
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847286",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724303",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636817",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536561",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449212",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106835205",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712721",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — P N Gadgil Jewellers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439286",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"P N Gadgil Jewellers reported EBITDA of Rs. 1429.4 Mn, reflecting a 117% Y-o-Y increase, and PAT of Rs. 793.1 Mn, registering a 127% Y-o-Y growth.\".",
+    "doc_id": "106439374",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Updates — 'Store opening in Patna, Bihar'.",
+    "doc_id": "106462733",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Resignation — Resignation of Kiran Prakash Firodiya as Whole-time Director and Chief Financial Officer of the company w.e.f. January 23, 2026.",
+    "doc_id": "106471414",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106473313",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"PNG Jewellers Sharpens Its Next Phase of Growth with Litestyle by PNG, Appoints Sara Tendulkar as Brand Ambassador\".",
+    "doc_id": "106480592",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-04",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106487065",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Quarterly Update - Q3 FY26",
+    "doc_id": "106491288",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Ranbir Kapoor Joins PNG Jewellers as the new Ambassador, Ushering in a New Chapter of Legacy and Modernity\".",
+    "doc_id": "106504738",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026.",
+    "doc_id": "106506106",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of Deepak Kumar Vijay as Chief Financial Officer of the company w.e.f. January 24, 2026.",
+    "doc_id": "106506119",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Appointment — Appointment of Mr Aditya Saurabh Gadgil as Non- Executive Director of the company w.e.f. January 23, 2026.",
+    "doc_id": "106506126",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Disclosure under Reg 30(5) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106506158",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — P N Gadgil Jewellers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526154",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"P N Gadgil Jewellers Delivers Robust 9M FY26 Performance with Revenue of &#8377; 71,948 Mn, EBITDA Up 105.3% and PAT Growth of 104.5%YoY\".",
+    "doc_id": "106526190",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"P N Gadgil Jewellers Records &#8377;365 Crore sales during the 3 Day foundation day celebrations.\".",
+    "doc_id": "106529730",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Intimation of store opening'.",
+    "doc_id": "106547484",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Intimation of Store Opening'.",
+    "doc_id": "106552323",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106557205",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"PNG Jewellers Expands Presence in Navi Mumbai with New Store Launch in Uran\".",
+    "doc_id": "106557215",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106557755",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Updates — 'Store Opening'.",
+    "doc_id": "106557841",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106559631",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"P N Gadgil Jewellers Celebrates Another Milestone, Surpassing Rs. 10,000 Crore Revenue; Gudi Padwa Sales Rise 38% YoY\".",
+    "doc_id": "106562155",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106563348",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106572309",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"PNG Jewellers intensifies retail strength in Central India with launch of its New Store in Varanasi\".",
+    "doc_id": "106572368",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Updates — 'Store opening'.",
+    "doc_id": "106573440",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106576373",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Quarterly Update - Q4 FY 26'.",
+    "doc_id": "106583130",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Akshaya Tritiya Revenue Update for FY 2026-27'.",
+    "doc_id": "106594089",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Annual Disclosure for Large Corporate for FY 25-26'.",
+    "doc_id": "106617250",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — P N Gadgil Jewellers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622751",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"P N Gadgil Jewellers Reports Record FY26 Revenue of 1,07,391 Million; Revenue Surges 39.6% YoY and PAT Grows 87.8%\".",
+    "doc_id": "106622877",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Appointment of Internal Auditor'.",
+    "doc_id": "106622922",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Management Commentary on Gross Margins for Q4 FY26'.",
+    "doc_id": "106623869",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Quarterly Update - Q1 FY27'.",
+    "doc_id": "106688820",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — P N Gadgil Jewellers Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106711802",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"P N Gadgil Jewellers Delivers Record Q1 FY27 Revenue of 24,130 Mn; with 41% Revenue Growth, 57% EBITDA Growth & 52% PAT Growth; YoY\".",
+    "doc_id": "106711821",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Qualified Institutional Placement",
+    "doc_id": "106718128",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — QIP",
+    "doc_id": "106723089",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Allotment",
+    "doc_id": "106723360",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Store Opening in Pune, Maharashtra'.",
+    "doc_id": "106733531",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"PNG launches YOOU, a lightweight diamond jewellery brand reflecting the evolving identities of modern women\".",
+    "doc_id": "106733533",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"PNG launches the flagship store of YOOU, a brand around evolving identities of modern women\".",
+    "doc_id": "106733568",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Updates — 'Store opening in Gurugram, Haryana'.",
+    "doc_id": "106746276",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Press Release — a press release dated August 15, 2026, titled \"PNG Jewellers Enters NCR with New Store in Gurugram\".",
+    "doc_id": "106746282",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 20, 2026.",
+    "doc_id": "106750944",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106750957",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Outcome of Board Meeting — Revised Outcome of Board Meeting held on August 20, 2026.",
+    "doc_id": "106751584",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106751585",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106771342",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Letter to Shareholders - Weblink of the Annual Report for the Financial Year 2025-26'.",
+    "doc_id": "106771899",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 19, 2026.",
+    "doc_id": "106785388",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106785425",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106785431",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106805179",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Quarterly Update - Q2 FY27'.",
+    "doc_id": "106811639",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Updates — 'Store Opening in Ayodhya, Uttar Pradesh'.",
+    "doc_id": "106813776",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Press Release — a press release dated October 11, 2026, titled \"PNG Jewellers Brings Its 194-Year Legacy to Ayodhya\".",
+    "doc_id": "106813777",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — P N Gadgil Jewellers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834277",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"P N Gadgil Jewellers Delivers Q2 FY27 Revenue of 26,663.8 Mn; with 22.4% Revenue Growth, 57.1% EBITDA Growth & 52.7% PAT Growth; YoY\".",
+    "doc_id": "106834335",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Store Opening in Prayagraj, Uttar Pradesh'.",
+    "doc_id": "106845482",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Diwali Sales Update - FY 26-27'.",
+    "doc_id": "106858237",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 16, 2026.",
+    "doc_id": "106862554",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"PNG Jewellers to Incorporate New Subsidiary, Strengthening its Supply Chain and Entering Diamond Jewellery Manufacturing\".",
+    "doc_id": "106862829",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — update on additional investment in PNG Jewelers INC , Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106871945",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Q3 FY 2026-27 Retail Store Expansion Plan'.",
+    "doc_id": "106881127",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Updates — 'Intimation of Store Opening in Deoria, Uttar Pradesh'.",
+    "doc_id": "106885795",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "P N Gadgil Jewellers is a Pune-based jewellery retailer that sells gold jewellery, diamond and studded jewellery, silver and platinum, and gold bars and coins. It sells through 80 stores at end-September 2026 (59 company-owned and 21 franchise-owned), one of which is in the US; the count reached 83 by 13 December 2026. In Q2 FY27, consolidated revenue was ₹2,666 crore. Retail stores contributed about 77% (₹2,061 crore). Franchisee sales, which are recorded as B2B sales to franchise partners, contributed about 17%. E-commerce was small after an 84% fall, as the company deliberately cut low-margin coin sales. Maharashtra provides about 91% of sales. Gold bars and coins were 15.8% of retail revenue, and the retail stud (studded jewellery) ratio was 11.9%.",
+  "new": [
+   {
+    "name": "YOOU by PNG (formerly LiteStyle) lightweight diamond jewellery brand",
+    "kind": "product",
+    "what": "YOOU is a separate sub-brand of lightweight, design-led diamond and gold jewellery in 9 to 22 karat, aimed at younger buyers. It has its own stores of about 1,200 sq ft and shop-in-shops inside PNG stores. It was launched as LiteStyle in June 2025 and rebranded as YOOU in August 2026. As of June 2026 it had 13 full-format stores and 14 shop-in-shops, and its stud ratio rose to 53.1% in Q2 FY27. It matters because it carries much higher gross margins than the core gold business, but its revenue is still tiny.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2025 as LiteStyle by PNG; rebranded YOOU in August 2026",
+    "numbers": {
+     "revenue_cr": 11.77,
+     "revenue_period": "Q1 FY27 (quarter to June 2026)",
+     "share_of_sales_pct": 0.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 64 litestyle stores by March 2029 out of 177, and later 'to reach the 100 store mark for litestyle'; Feb 2026: 'we'll be happy if we can reach a target of 10% with Litestyle'",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 revenue of ₹117.7 Mn is taken from P2 and converted to ₹11.77 crore. The 0.5% share is that figure divided by Q1 FY27 consolidated revenue of ₹2,413 crore. In February 2026 (T4) management called it 5-6% of sales, but in May 2026 (T3) it said about ₹70 crore, or 0.7% of turnover. The later and reported figures support the smaller number.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management plans about 64 YOOU stores by March 2029. In P1, YOOU's investment per store is about ₹4 crore and its stock turn is 0.8x today; management targets a mature stock turn of 1.8-2x (T1). That implies a single-digit crore of sales per store, set against a group aspiring to ₹17,000-21,000 crore by FY29. Management's earlier 10% aspiration looks out of reach on these figures.",
+    "earnings_effect": "This is a higher-margin line. Current gross margin is 18-20% against about 12-13% for the group, and management targets 30-35% once studded inventory reaches about 80%. Stock turns are much slower, though (0.8x against 3.7x for the legacy stores).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We rebranded LiteStyle as YOOU by PNG, which is a lightweight diamond jewellery brand for younger style-conscious consumers and the response has been very encouraging with YOOU stud ratio rising to 53.1% from 32.9% last quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, the LiteStyle business is like around a INR70 crores business. So it's only a 0.7% of the entire turnover."
+     },
+     {
+      "doc": "T2",
+      "quote": "The current gross margin in litestyle in the would be in range around 18% to 20%."
+     }
+    ],
+    "watch": "Productivity per store is low (₹6.1 Mn average retail revenue per store in Q2 FY27, with 0.8x stock turn), and the brand was renamed within about 14 months of launch."
+   },
+   {
+    "name": "Silvostyle acquisition (fashion silver jewellery)",
+    "kind": "acquisition",
+    "what": "On 1 October 2026 PNG completed the 100% acquisition of Silvostyle Jewellers Limited, a 925 sterling silver fashion jewellery brand. The total consideration was ₹27.96 crore, paid mostly as a fresh equity subscription. Silvostyle has 18 stores (3 company-owned, 15 franchise) and about 68 shop-in-shops in PNG and YOOU stores. It gives PNG a low-ticket silver fashion category for first-time and younger buyers, which it did not have as a brand before.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval 20 August 2026; completed 1 October 2026",
+    "numbers": {
+     "revenue_cr": 72.8,
+     "revenue_period": "FY26 (Silvostyle standalone, before acquisition)",
+     "share_of_sales_pct": 0.6,
+     "growth_pct": 64,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Silvostyle's FY26 PAT was ₹6.1 crore, an 8.4% margin, per P1. The 64% growth figure is the FY24-FY26 revenue CAGR. The acquisition consideration was ₹27.96 crore (F051). The 0.6% share is ₹72.8 crore against FY26 group revenue of ₹10,739 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FY26 revenue was ₹72.8 crore against trailing group sales of ₹11,926 crore. Even if the stated 64% CAGR continued for three years, it would stay below 2% of a group targeting ₹17,000 crore or more by FY29.",
+    "earnings_effect": "Silvostyle is profitable. Its 8.4% PAT margin in FY26 is above the group's roughly 4% PAT margin, so it is slightly margin-accretive, but it is immaterial in rupee terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On 1st October, we completed the 100% acquisition of Silvostyle, a fast-growing silver fashion jewellery brand that grew revenue at 64% CAGR and PAT at 99% CAGR between FY24 and FY26 and already operates 18 stores and around 68 Shop-in-shops"
+     },
+     {
+      "doc": "F051",
+      "quote": "Accordingly, the total consideration for the aforesaid acquisition is Rs. 27.96 Crores"
+     }
+    ],
+    "watch": "It comes from a very small base, and integration plus the sustainability of past growth under PNG ownership are unproven."
+   },
+   {
+    "name": "Expansion into North and Central India (UP, MP, Bihar, Haryana)",
+    "kind": "geography",
+    "what": "PNG has historically sold almost entirely in Maharashtra and Goa. In 2025 it began opening company-owned stores in Indore, Lucknow, Kanpur, Patna, Gorakhpur and Varanasi, then Gurugram in August 2026. It is now adding franchise stores in Ayodhya, Prayagraj and Deoria. These markets buy more studded jewellery (17.4% stud ratio against 11.9% for the company), and management says the first stores already exceed their year-one targets. This is the company's largest stated growth lever.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY26 (September 2025 quarter), with the first stores in Indore, Lucknow and Kanpur",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 2.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the newer geographies will be around about 30% to 35% by FY '30; 8 to 10 stores in UP by end of FY27; mature store about INR200 crores",
+     "market": null
+    },
+    "numbers_note": "The 2.7% is a share of retail revenue, not total revenue (up from 0.7% in Q2 FY26). In May 2026 (T3) management said non-Maharashtra stores contributed 10% of the business. In T1 the CFO said Maharashtra is about 91% of total sales. Management currently quotes each new store at ₹50-60 crore of annual revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's own target is 30-35% of sales from newer geographies by FY30, from 2.7% of retail and about 9% outside Maharashtra today. The band is set below that target because the jump is very large and depends on the store rollout plus each store maturing from about ₹60 crore to about ₹200 crore.",
+    "earnings_effect": "Management expects margin expansion from the higher stud ratio in these regions once they reach 30-35% of sales. The entry was costly, however: about ₹40-50 crore of one-time launch and endorsement spend went into UP in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Right now, the share of the Northern and Central region, as I have already said in my commentary, around about 2.7% of retail."
+     },
+     {
+      "doc": "T1",
+      "quote": "That will change to around about -- the newer geographies will be around about 30% to 35% by FY '30."
+     },
+     {
+      "doc": "T2",
+      "quote": "Round about INR40 crores to INR50 crores have gone into UP and the new celebrity endorsements which has gone there."
+     }
+    ],
+    "watch": "The stores are only about a year old, at about 1.1x stock turn, and the 30-35% target needs roughly a tenfold rise in the regions' share."
+   },
+   {
+    "name": "New subsidiary for diamond and gold jewellery manufacturing",
+    "kind": "business_line",
+    "what": "On 16 November 2026 PNG announced plans to incorporate a subsidiary that will manufacture diamond and gold jewellery as backward integration into its supply chain. PNG will hold 76% and operational partners 24%. The initial investment is up to ₹10 crore, funded from internal accruals, mainly to acquire business assets and inventory. Until now the company has sourced from about 100 karigar and 180 vendor associations.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced 16 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹10 crore is stated as an initial investment of 'upto ₹10 crore'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for the subsidiary. It appears aimed mainly at supplying PNG itself, so its effect would show in margins rather than external sales.",
+    "earnings_effect": "Not stated in numbers. It is presented as strengthening the supply chain for studded jewellery.",
+    "evidence": [
+     {
+      "doc": "F066",
+      "quote": "The initial investment towards the project is estimated upto ₹10 crore, which will primarily be utilized for acquiring the relevant business assets and inventory."
+     },
+     {
+      "doc": "F066",
+      "quote": "The new entity will be incorporated with PNG Jewellers holding a 76% equity stake and the operational partners holding the remaining 24%."
+     }
+    ],
+    "watch": "The entity is not yet incorporated, and the company has no manufacturing track record."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "Silvostyle Jewellers Limited",
+    "what": "Acquisition of 100% of the equity through a fresh share subscription plus a purchase from existing shareholders",
+    "opens": "A branded 925 sterling silver fashion jewellery line, with 18 stores and about 68 shop-in-shops",
+    "value_cr": 27.96,
+    "doc": "F051",
+    "quote": "Accordingly, the total consideration for the aforesaid acquisition is Rs. 27.96 Crores"
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "joint_venture",
+    "with": "Unnamed operational partners (24% holding)",
+    "what": "A 76:24 subsidiary to be incorporated for jewellery manufacturing",
+    "opens": "In-house manufacturing of diamond and gold jewellery (backward integration)",
+    "value_cr": 10,
+    "doc": "F066",
+    "quote": "The new entity will be incorporated with PNG Jewellers holding a 76% equity stake and the operational partners holding the remaining 24%."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "acquisition",
+    "with": "PNG Jewelers INC (existing wholly owned US subsidiary)",
+    "what": "An additional USD 1 million equity investment",
+    "opens": "Funding for the US business; management earlier spoke of adding about one North American store a year",
+    "value_cr": 9.26,
+    "doc": "F067",
+    "quote": "The Company has today, i.e., on Thursday, November 26, 2026, invested USD 1,000,000 (USD One Million Only) (INR ~9.26 crore) in PNG Jewelers INC, its Wholly Owned Subsidiary"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Elevated gold prices are pushing buyers towards lightweight and studded designs and towards old-gold exchange.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With gold prices continuing to remain elevated, customers increasingly graduated towards lightweight designs, studded jewellery and old gold exchange."
+   },
+   {
+    "condition": "A gold import duty hike in May 2026 is expected to cut low-margin investment buying of bars and coins and shift spending to jewellery. Bars and coins fell to 15.8% of retail revenue in Q2 FY27.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Also, the import duty hike will have a natural impact on gold investment demand, going down."
+   },
+   {
+    "condition": "An investment-demand surge in Q4 FY26 lifted thin-margin bars and coins to 40% of the revenue mix and cut gross margin. It has since normalised.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The share of gold bars and coin sales in the overall revenue mix rose 28% in Q4 FY25 to 40% in Q4 FY26."
+   },
+   {
+    "condition": "Mandatory BIS hallmarking is helping organised jewellers take share from the unorganised trade.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Mandatory BIS hallmarking gives competitive edge to organized retailers"
+   },
+   {
+    "condition": "Softer gold prices in the current festive season are drawing buyers back and supporting volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Prices have remained soft, and that has been also tempting of people to enter the market."
+   }
+  ],
+  "summary": "PNG is still overwhelmingly a Maharashtra gold-jewellery retailer, and its new initiatives are small today. The biggest is geographic. Stores in UP, MP, Bihar and Haryana opened from late 2025, are only 2.7% of retail revenue, but show higher stud ratios, and management targets 30-35% of sales from new regions by FY30, a very large jump from today. YOOU (the renamed LiteStyle) is a higher-margin lightweight diamond brand with an 18-20% gross margin, but it was only about ₹12 crore of revenue in Q1 FY27, and even 64 stores by FY29 would likely leave it in low single digits of sales. Silvostyle, the silver fashion brand bought for ₹28 crore in October 2026, had ₹72.8 crore of FY26 revenue and stays under 2% of sales. A 76%-owned jewellery manufacturing subsidiary costing up to ₹10 crore is only announced. Industry conditions currently help the mix: higher gold prices and the import duty push buyers from bars and coins toward studded and lightweight jewellery. The latest call trimmed FY27 guidance to ₹13,000 crore or more (from ₹13,500 crore) and 23 new stores (from 25), and the new-region and YOOU store economics are still unproven.",
+  "nothing_new_because": null
+ }
+}

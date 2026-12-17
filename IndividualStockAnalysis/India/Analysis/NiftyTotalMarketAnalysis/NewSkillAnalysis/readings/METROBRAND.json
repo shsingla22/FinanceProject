@@ -1,0 +1,543 @@
+{
+ "symbol": "METROBRAND",
+ "stamp": "8c1be80fab57903997f1213094f01bcb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:54",
+ "usage": {
+  "input": 119988,
+  "output": 10331,
+  "seconds": 84
+ },
+ "cost_usd": 0.686572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3034.0,
+   "sales_prev_ttm_cr": 2625.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 730.0,
+   "sales_growth_latest_quarter": 0.12135176651305679,
+   "opm_pct": 27.0,
+   "industry": "Footwear",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 329
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826737",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106789405",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734103",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641555",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519005",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818953",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724936",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Metro Brands Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508517",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Metro Brands Limited Posts 15% Revenue Growth in Q3 FY26.\".",
+    "doc_id": "106508541",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106508545",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541142",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106542616",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Cessation — Cessation of Mr. Srikanth Velamakanni as Independent Director of the company w.e.f. March 24, 2026, due to completion of his term of appointment.",
+    "doc_id": "106565974",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — that ESG ResearchPvt. Ltd. ( SES ESG ) has voluntarily assigned the Company, an overall ESG rating of 67.7 for FY 2024-25.",
+    "doc_id": "106574042",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Mr. Uttam Kumar as Chief Product Officer and Senior Management Personnel of the company w.e.f. May 04, 2026.",
+    "doc_id": "106608403",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Metro Brands Limited Reports Strong Q4 FY26 Performance with 20% YoY Growth; EBITDA Up 20%.\".",
+    "doc_id": "106632277",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Metro Brands Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632333",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Metro Brands Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632352",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Management — Mr. Atul Sinha as President - Core Business and Senior Management Personnel of the Company w.e.f. June 22, 2026.",
+    "doc_id": "106669367",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Change in Management — Appointment of Mr. Manoj Juneja as Chief Business Officer - Sports Division & Senior Management Personnel of the Company w.e.f. June 23, 2026.",
+    "doc_id": "106670539",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Metro Brands Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724805",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 04, 2026.",
+    "doc_id": "106724840",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Metro Brands Limited Reports Q1 FY27 Results; Revenue Grows 14.7% YoY to &#8377;720 Crores, EBITDA up by 10.4%\".",
+    "doc_id": "106724881",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106724904",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Convening 49th Annual General Meeting of the Company on Wednesday, September 16, 2026, at 3:00 P.M. through Video Conferencing / Other Audio-Visual Means in accordance with the relevant circulars issued by Ministry of Corporate Affairs and Securities and Exchange Board of India, along with the draft Notice.",
+    "doc_id": "106725016",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Letter To the Shareholders - Annual Report for the FY 2025-26.'.",
+    "doc_id": "106756186",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778038",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Appointment — Appointment of Mr Appointment of Mr. Sonny Iqbal as Non- Executive Independent Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106782240",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106782256",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — a Cybersecurity incident ''.",
+    "doc_id": "106818452",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Metro Brands Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818932",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled Metro Brands Limited Reports Q2 FY27 Results; Revenue Grows 12.2% YoY to &#8377;730 Crores, EBITDA Rises 15.8% YoY.",
+    "doc_id": "106818946",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875466",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Metro Brands is a footwear and accessories retailer with 1,053 stores in 223 cities as of September 2026. Most stores are company owned and operated, and it also sells online. Its main formats by store count are Metro (379), Mochi (291), Crocs (239) and the value format Walkway (108), with smaller Fitflop, Fila, Foot Locker, New Era and MetroActiv networks. Own brands make up about 70% of store product sales at Metro, Mochi and Walkway. E-commerce including omnichannel was 13.6% of H1 FY27 revenue. Products priced above ₹3,000 were 56% of H1 FY27 store product sales, and women's footwear was 42%, men's 33%, unisex 11%, accessories 11% and kids 3%.",
+  "new": [
+   {
+    "name": "Clarks exclusive partnership and upcoming Clarks stores",
+    "kind": "partnership",
+    "what": "Metro Brands has a long-term exclusive distribution agreement for Clarks comfort footwear across all channels. It now sells the Clarks women's range in more than 400 of its Metro and Mochi multi-brand stores and a limited men's range in more than 100. It plans exclusive Clarks stores once it has the full product range and the supply chain has stabilised. Management sees room for 100 to 150 Clarks stores.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Partnership dated 2025 in the presentation timeline; the women's range launched in multi-brand stores in late calendar 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Clarks EBOs expected to be launched in later half of FY27; runway of about 100 to 150 stores in the foreseeable future",
+     "market": "Clarks' past peak sales in India were about ₹225-250 crore, largely distribution sales (about ₹300-500 crore at MRP); Clarks once had about 80 EBOs in India"
+    },
+    "numbers_note": "The ₹225-250 crore figure is the brand's historical peak in India under earlier arrangements, as recalled by the CFO. It is not a Metro Brands revenue figure or target.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "If Clarks returned to its stated past peak of ₹225-250 crore, that would equal about 7-8% of the ₹3,034 crore trailing sales. Metro Brands reports no Clarks revenue today and has not set a revenue target.",
+    "earnings_effect": "Management says Clarks will not dilute margins or profitability. Investment in the Clarks team and its inventory is current, and cost absorption is expected from next financial year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For Clarks, we now offer the women's range in more than 400 multi-brand outlets with a limited men's range in more than 100."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the good news is Clarks is going to be not dilutive to our margins and our profitability."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think the runway for Clarks in India is probably somewhere in the 100 store to 150 store range in the near -- in the foreseeable future."
+     }
+    ],
+    "watch": "The store launch has slipped from 'Q3 FY27' (August) to 'second half of fiscal 2027, subject to stabilization of the supply chain and assortment' (October), and no Clarks store economics have been shown yet."
+   },
+   {
+    "name": "Foot Locker stores in India",
+    "kind": "partnership",
+    "what": "Metro Brands holds a multi-decade exclusive licence to own and run Foot Locker sneaker stores in India. Its first store opened in 2024, and there are seven stores of about 6,000 sq ft as of September 2026. Expansion has been slowed because the BIS quality-certification regime restricts supply of imported high-end athletic product.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First Foot Locker store launched in 2024 (presentation timeline).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Together with FILA EBOs and MetroActiv, a runway of 300 to 500 stores in the 5- to 7-year future (stated as a North Star, not a prediction)",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed. The CFO said the contribution from Foot Locker, MetroActiv and FILA is not significant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or per-store sales for Foot Locker. Only a combined 300-500 store aspiration with FILA and MetroActiv is stated, so the size cannot be worked out.",
+    "earnings_effect": "Gross margin is lower than the company average because about 90% of revenue comes from third-party brands. The stores are in an investment phase, are dilutive to EBITDA for now, and have large-store lease (IndAS) costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For Foot Locker and MetroActiv, BIS implementation challenges affecting selected external brands have constrained supply readiness and the pace of expansion."
+     },
+     {
+      "doc": "T5",
+      "quote": "They're just doing about 20%, 25% less than we would have anticipated, had we had the right product in these stores."
+     },
+     {
+      "doc": "T5",
+      "quote": "since we are largely dependent on third-party brands, almost like 90% of our revenue would come through third-party brands."
+     }
+    ],
+    "watch": "Growth depends on erratic BIS licence renewals for foreign factories, which management says it cannot predict."
+   },
+   {
+    "name": "MetroActiv sports-performance store format",
+    "kind": "business_line",
+    "what": "MetroActiv is the company's own multi-brand store format for athletic performance buyers. It carries brands such as Nike, New Balance, ASICS and FILA along with workout apparel. Three stores were opened in Tier 1 and Tier 2 cities to refine the concept: two have done well and one has not. BIS-related supply constraints affect it, though less than Foot Locker.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launch of MetroActiv MBO and website dated 2025 in the timeline; three stores announced on the January 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of a combined 300 to 500 store runway with FILA EBOs and Foot Locker over 5-7 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "With three stores and no stated revenue or per-store sales, the documents give no basis to size it.",
+    "earnings_effect": "Gross margin is lower because the format relies mostly on third-party brands. It is a new format in its gestation phase with heavy marketing, and management expects EBITDA to improve as it matures.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Additionally, we are excited to announce the launch of 3 new MetroActiv stores."
+     },
+     {
+      "doc": "T3",
+      "quote": "MetroActiv, to take that question on, we've opened 3 stores. A couple of them have done well. One of them hasn't."
+     }
+    ],
+    "watch": "The format formula is still being tested, and management says it may try a different expansion strategy before scaling."
+   },
+   {
+    "name": "FILA brand rebuild with local manufacturing",
+    "kind": "product",
+    "what": "Metro Brands holds the FILA licence in India, acquired with Cravatex. It is repositioning the brand with a sharper merchandise and pricing strategy. Because BIS made imports unreliable, it has begun local manufacturing of FILA footwear in India and built its own design capability. It runs four FILA stores.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Brand acquired about four years ago (2022); local manufacturing begun by 2026; first new FILA stores opened in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Transformation over the next 12 to 18 months; store expansion to pick up from FY28 (call) or FY29 (presentation); medium-term aspiration of store counts 'north of a few hundreds' in 2-3 years",
+     "market": null
+    },
+    "numbers_note": "The October call says FILA store expansion picks up 'from FY '28 onwards', while the same quarter's presentation says 'from FY29 onwards'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No FILA revenue, per-store sales or revenue target is given, only store aspirations, so its share of sales cannot be sized.",
+    "earnings_effect": "Once stabilised, FILA is expected to have gross margins at least equal to, if not better than, the 55-58% company range. The repositioning, design build-out and marketing are an investment drag for now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For FILA, we have begun local manufacturing of footwear in India in response to BIS-related concerns."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect this transformation to take shape over the next 12 to 18 months with store expansion expected to pick up from FY '28 onwards."
+     },
+     {
+      "doc": "P1",
+      "quote": "Store expansion is expected to pick-up pace from FY29 onwards."
+     }
+    ],
+    "watch": "After four years FILA is still being rebuilt, management admits athletic product design is 'not our DNA', and its own documents disagree on when expansion starts."
+   },
+   {
+    "name": "New Era move from kiosks to stores",
+    "kind": "product",
+    "what": "Metro Brands is the exclusive India distributor for New Era caps. It is moving the brand from small kiosks to full exclusive stores, opening two stores and closing four kiosks in Q2 FY27. As of September 2026 there are 6 stores and 2 kiosks.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Exclusive tie-up and first kiosk in 2024; shift to EBOs during Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "New Era global revenue of about $1 billion (not an Indian market figure)"
+    },
+    "numbers_note": "The $1 billion is the brand's global revenue as stated in the presentation, not an addressable market for Metro Brands.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No New Era revenue or target is disclosed. With 8 small outlets of about 200 sq ft, the documents give nothing to size it by.",
+    "earnings_effect": "Not stated specifically. Management groups it among newer brands it hopes will help sustain or improve gross margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "We are shifting New Era's expansion strategy from kiosks to EBO-led model. During the quarter, we opened two EBOs and closed four kiosks."
+     }
+    ],
+    "watch": "There is no disclosure of how the stores perform, and the kiosk model it replaces was evidently not working."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "C. & J. Clark International Limited (Clarks)",
+    "what": "Long-term exclusive distribution agreement for Clarks footwear in India across all channels",
+    "opens": "Clarks sales in Metro and Mochi multi-brand stores, the clarks.in website and planned exclusive Clarks stores",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "We have entered into a longterm exclusive distribution agreement across all channels of trade."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Erratic BIS quality-certification licensing and renewals for foreign footwear factories restrict imports of high-end athletic product",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It's a very erratic supply chain, and it's very hard for us to build a business based on that."
+   },
+   {
+    "condition": "Raw material costs up about 10-15%, partly offset by price increases of about 2-5% and inventory bought ahead",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So broadly, in terms of raw material, hike could be somewhere in that range of around 10% to 15%."
+   },
+   {
+    "condition": "Shortage of good retail real estate pushes up rents and slows profitable store openings",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And it's all because it is in short supply relative to the demand."
+   },
+   {
+    "condition": "Minimum wage revisions raise frontline staff costs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "PAT margins were impacted by continued investments in talent and brand-building, higher front end staff costs following minimum wage revisions"
+   },
+   {
+    "condition": "GST rate cut on lower-priced footwear lowered consumer prices on part of the range",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "The GST benefits continue to help specific parts of our business"
+   }
+  ],
+  "summary": "Metro Brands is an established footwear retailer growing mainly by opening more of the same stores. What is new is a set of partner-brand and sports formats: Clarks (sold in more than 400 multi-brand stores, with exclusive stores planned for H2 FY27), Foot Locker (7 stores), its own MetroActiv sports format (3 stores), a rebuilt FILA (4 stores, now locally manufactured) and New Era stores replacing kiosks. None of these has disclosed revenue, and the CFO calls the contribution from Foot Locker, MetroActiv and FILA 'not significant'. Clarks has the clearest sizing: management sees 100-150 stores and says the brand's past peak in India was ₹225-250 crore, about 7-8% of the ₹3,034 crore trailing sales, and that it will not dilute margins. The sports formats carry a 300-500 store aspiration over 5-7 years but lower gross margins because they mostly sell third-party brands, and they are currently in an investment phase that, along with marketing, wage and rent costs, has cut the PAT margin (11.9% in H1 FY27 against 13.1% a year earlier). The biggest unproven points are BIS-driven supply for imported athletic product, a Clarks store launch that has already slipped, and FILA's timeline, which the latest call puts at FY28 while the same quarter's presentation says FY29.",
+  "nothing_new_because": null
+ }
+}

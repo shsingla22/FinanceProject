@@ -1,0 +1,924 @@
+{
+ "symbol": "AURIONPRO",
+ "stamp": "2f37431f5cc0bc9f4b931e6a39bcabaf",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:20:09",
+ "usage": {
+  "input": 115033,
+  "output": 16025,
+  "seconds": 125
+ },
+ "cost_usd": 0.780632,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1490.0,
+   "sales_prev_ttm_cr": 1328.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 415.0,
+   "sales_growth_latest_quarter": 0.15921787709497215,
+   "opm_pct": 17.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 944
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847196",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721740",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624783",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527778",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838784",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713632",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Aurionpro Solutions Limited has informed the Exchange regarding a press release dated November 12, 2025, titled Lexsi Labs unveils Orion-MSP, a new state-of-the-art Tabular Foundation Model transforming how Enterpises harness AI for Structured Data.",
+    "doc_id": "106438673",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452504",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Aurionpro unveils AurionAI: A unified platform for banking intelligence\".",
+    "doc_id": "106465687",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Resubmission of machine readable financial results for the quarter ended September 30, 2025 vide exchange email dated 15-12-2025'.",
+    "doc_id": "106468290",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"Aurionpro cements its leadership position in Transaction Banking with another landmark win with a Leading Public Sector Bank in India\".",
+    "doc_id": "106470106",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"Aurionpro s Integro Platform to Power Global Lending Modernization for a Top Singaporean Bank\".",
+    "doc_id": "106474529",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"Aurionpro Reinforces Smart Mobility Leadership with Another Major Win; Expands Footprint across India s Metro Rail Network.\".",
+    "doc_id": "106494353",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Aurionpro wins major CSB bank mandate, expands presence in India's banking sector.\".",
+    "doc_id": "106500375",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release (Revised) — a revised press release dated January 19, 2026, titled \"Aurionpro wins major CSB bank mandate, expands presence in India's banking sector.\".",
+    "doc_id": "106500674",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Vitreous Alliance Chooses Aurionpro to Launch Secure Omnichannel Payments at Scale.\".",
+    "doc_id": "106505806",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Aurionpro Expands Smart Transit Portfolio with Intelligent Platform Screen Door Systems; Secures Mumbai Metro Order from Titagarh Rail Systems.\".",
+    "doc_id": "106507932",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Aurionpro Wins Strategic Data Center Deal with IDBI Bank.\".",
+    "doc_id": "106515739",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Aurionpro Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520214",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Aurionpro Sustains Growth Momentum with 26% YoY Revenue Surge; Adds 23 New Logos, Strengthening Order Book.\".",
+    "doc_id": "106520270",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523314",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Aurionpro expands its multi-country transaction banking engagement with Diamond Trust Bank (DTB).\".",
+    "doc_id": "106527601",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"Aurionpro Clinches Major Data Centre Project from Leading Global Developer.\".",
+    "doc_id": "106538827",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"CBC Sri Lanka and Aurionpro go-live with modern cash management platform for corporate banking growth.\".",
+    "doc_id": "106540716",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Press Release — a press release dated March 13, 2026, titled \"Aurionpro Wins its Largest Data Centre Order from a Leading Hyperscale Data Centre Operator.\".",
+    "doc_id": "106556606",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Aurionpro Launches Fintra: First AI Native Platform and Operating Layer for Trade Finance.\".",
+    "doc_id": "106592454",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Intimation of Credit Rating by CRISIL Ratings \".",
+    "doc_id": "106595534",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Aurionpro Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617397",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — outcome of Board Meeting held on 11 May, 2026",
+    "doc_id": "106617497",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — recommendation of Final Dividend at Rs 2 per share.",
+    "doc_id": "106617509",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Aurionpro announces one of its largest US markets wins with USD 33 million fintech engagement\".",
+    "doc_id": "106632915",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106657889",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Investor Presentation.",
+    "doc_id": "106659930",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — outcome of Investor Day held on 10th June, 2026",
+    "doc_id": "106661022",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Aurionpro Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712683",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Press release relating to announcement of Unaudited Financial Results of the Company for the quarter ended 30th June, 2026.\".",
+    "doc_id": "106712710",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Aurionpro secures additional MMRDA order, further expanding engagement for Automated Fare Collection Solution deployment on Mumbai Metro Line 5.\".",
+    "doc_id": "106716731",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Aurionpro secures another significant win from a Global Hyperscale Data Centre Operator\".",
+    "doc_id": "106740759",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — a press release dated August 28, 2026, titled \"Aurionpro s Integro Lending Suite named Category Leader Across Five Lending Technology Quadrants in Chartis 2026 Report.\".",
+    "doc_id": "106760501",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Letter to Shareholder",
+    "doc_id": "106770964",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Aurionpro Strengthens Data Centre Growth Momentum with &#8377;150 Crore Follow-on Order from Global Hyperscaler.\".",
+    "doc_id": "106806592",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Matkahuolto selects Aurionpro to advance seamless, sustainable public transport payments across Finland.\".",
+    "doc_id": "106816851",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Aurionpro and Mastercard partner to bring contactless payments to public transportation in North America.\".",
+    "doc_id": "106824549",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Aurionpro Solutions Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106838568",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Amalgamation/Merger — Scheme of Amalgamation of Three Wholly Owned Subsidiaries with Aurionpro Solutions Limited.",
+    "doc_id": "106838572",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press release relating to announcement of unaudited financial results of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106838580",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Aurionpro secures additional order of nearly &#8377;100 crore from global hyperscaler, expands AI-ready data centre engagement in Southern India.\".",
+    "doc_id": "106865775",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106866005",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Aurionpro Named Among Forbes Asia s Best Under A Billion Companies for 2026.\".",
+    "doc_id": "106871245",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Aurionpro Bags Landmark &#8377;150 Crore Nagpur Metro Order, Further Cementing its Leadership in India's Metro AFC Solutions Market.\".",
+    "doc_id": "106882250",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Bagging/Receiving of orders/contracts — bagging of Landmark order of Rs. 150 Crore from Nagpur Metro.",
+    "doc_id": "106882977",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — a press release dated December 14, 2026, titled \"Aurionpro Secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corporate Banking Platform.\".",
+    "doc_id": "106885844",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Bagging/Receiving of orders/contracts — Aurionpro Secures US$ 7 Million Order from a Leading Southeast Asian Bank",
+    "doc_id": "106886280",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aurionpro Solutions sells banking software (transaction banking such as iCashpro, lending such as Integro, trade finance such as Fintra, digital banking portals, Arya.AI enterprise AI and Auropay payments) to banks and financial institutions. Its Technology Innovation Group (TIG) sells smart-transit fare collection and related systems to metro operators, and also designs and builds data centres for hyperscalers, developers and banks. In FY26 revenue was ₹1,411 crore, split Banking & Fintech 53% and TIG 47%. In Q2 FY27 revenue was ₹415 crore, split Banking & Fintech ₹201 crore (48%) and TIG ₹214 crore (52%). In H1 FY27, India was 67% of revenue, APAC outside India 16%, USA & Europe 14%, and MEA and others 2%.",
+  "new": [
+   {
+    "name": "Hyperscale / AI-ready data centre design-and-build business",
+    "kind": "business_line",
+    "what": "Inside TIG, Aurionpro designs data centres, does integrated engineering and MEP execution, and manages the build for hyperscalers, global developers and banks. It won its largest-ever data centre order (about ₹350 crore) in March 2026, followed by follow-on hyperscaler orders of about ₹100 crore, ₹150 crore and ₹100 crore. Management says this unit is growing much faster than the rest of the company and is changing the business mix.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The company entered data centres about four years before the February 2026 call. The step-up to hyperscale AI orders came in FY26, with the largest order announced on 13 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 500,
+     "order_value_cr": 350,
+     "capex_cr": null,
+     "target": "Data centre 'will probably grow 70%-80%, if not more, this year' and be 'between 40% and 50%' of the TIG business (T1). In July (T2) management had said growth 'would probably be anywhere between 50-100%'.",
+     "market": "SAM of $9 billion for India DC infrastructure, engineering and O&M services (2025-2030). SOM of $0.5 billion as the serviceable opportunity by FY30, cumulative through 2030 (P1)."
+    },
+    "numbers_note": "The P1 slide states a data centre order book of 'Rs. 500 Cr+'. In T1 the CEO says data centre is 'north of 30%' of the roughly ₹2,050 crore order book. The documents give no separate revenue figure, because data centre revenue is not disclosed as a segment.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Data centre was one third of TIG in FY26, when TIG was ₹660 crore of ₹1,411 crore, or roughly 16% of sales. It is expected to be 40-50% of TIG in FY27, with TIG at about 48-52% of sales, which is roughly 19-26% of sales. If it grows 70-80% against company growth of about 12%, it would exceed a quarter of sales within three years.",
+    "earnings_effect": "Lower margin than the rest of the company: management says it runs 'four or five points below the enterprise margin' (T2). Costs currently run ahead of revenue. The unit also drove a rise in working capital and borrowings in H1 FY27: current borrowings rose to ₹151 crore from ₹50 crore, and cash fell to ₹83 crore from ₹132 crore. Management says it holds the enterprise margin at about 17-18% because of this mix shift. Margins could improve over several years as the company adds its own manufactured products to these contracts.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think data center business was a third of the TIG business last year. This year, it would probably be something between, I do not know, 40% and 50% thereabouts this year, right?"
+     },
+     {
+      "doc": "T1",
+      "quote": "because data center will probably grow 70%-80%, if not more, this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "it remains four or five points below the enterprise margin."
+     }
+    ],
+    "watch": "Execution and cash are the risks: the CEO admits 'a bit of struggle in terms of controlling the cash and unbilled side' and 'contractual issues in terms of being able to bill' on the large orders, and the business depends on a few hyperscaler customers."
+   },
+   {
+    "name": "AI-native banking software stack (Banking Software 2.0, starting with Fintra)",
+    "kind": "product",
+    "what": "Aurionpro is rebuilding every banking product as an AI-native version built from scratch, with agents running workflows and humans governing them. The first launch was Fintra, an AI-native trade finance platform, in April 2026. More launches are planned (Verdict for onboarding, InfinityOS, Aurioncredit, Integro Retail). Management says it will ship new AI-native software every quarter and expects to announce wins against this stack soon.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The build began around Q1-Q2 FY26. Fintra launched on 17 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we will ship brand-new AI-native software every single quarter this year, sometimes more than once in a quarter' (T1)",
+     "market": null
+    },
+    "numbers_note": "In May 2026 (T3) the CEO estimated development spend at 'somewhere between 150 and 200 crores over the next four quarters'. Other intangible assets rose to ₹217 crore at Sep-26 from ₹137 crore at Mar-26, while intangibles under development fell to ₹18 crore from ₹76 crore. These figures cover all development work, not only this stack.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is given for the new stack itself. It replaces or upgrades the existing Banking & Fintech products, which were about 48-53% of sales.",
+    "earnings_effect": "It is still in an investment phase. R&D was about 10.5-11% of revenue against the historical 8-10%, and development cost was capitalised. Management says R&D intensity 'peaked in H1 and will moderate'. Freed engineering capacity is being moved to revenue projects, which should help banking margins in H2.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We believe the incremental intensity of this R&D ramp that we went through, it peaked in H1 and will moderate going forward."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will announce wins against that stack, I think, very, very soon"
+     },
+     {
+      "doc": "T1",
+      "quote": "Our H1 performance reflects this planned R&D front-loading and related development cost capitalization to launch platforms like Verdict for onboarding, Infinity OS, Lexsi Labs offerings, etc"
+     }
+    ],
+    "watch": "The documents cite no customer win yet that is attributed specifically to the AI-native stack, so commercial uptake is unproven."
+   },
+   {
+    "name": "Enterprise AI platform and research (AurionAI, Arya.AI, Lexsi Labs)",
+    "kind": "technology",
+    "what": "AurionAI is a domain-led enterprise AI platform for regulated financial institutions, launched in December 2025. Alongside it, Lexsi Labs does research on tabular foundation models (Orion-MSP, launched November 2025) and on AI explainability. Management positions this as a way to address bank operations spend, not only IT spend.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Orion-MSP was unveiled in November 2025 and AurionAI in December 2025. Arya.AI was acquired a couple of years earlier.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The CEO argues the addressable market moves from about $350-400 billion of bank IT spend toward about $2.5-3 trillion of operations spend (T4)."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figure for the AI business is given.",
+    "earnings_effect": "Heavy research investment, partly capitalised. Management says returns are long-term.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We introduced AurionAi, our domain-led enterprise AI platform tailored for banking and financial services sector, supporting secure production-ready AI adoption for regulated institutions."
+     },
+     {
+      "doc": "T4",
+      "quote": "The ROI would be long-term. I would not promise results tomorrow."
+     }
+    ],
+    "watch": "Research spend could keep rising ('AI is a bit of a moving goalpost'), and revenue from it is not visible."
+   },
+   {
+    "name": "Backward integration into manufacturing data centre and transit components",
+    "kind": "capacity",
+    "what": "Building on its transit hardware manufacturing, Aurionpro is starting to make critical components for data centres. Its first deployment of skid-based modular systems was in the October 2026 hyperscaler order. The aim is to put its own products into data centre contracts and lift margins, as it did in transit.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First mentioned in the October 2026 order and the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue is stated for this activity.",
+    "earnings_effect": "Management expects it to raise data centre margins over time: 'Every product meaningfully pushes that margin up'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Building on our proven transit manufacturing footprint, we are integrating backward to manufacture critical components for both next-generation data centers and mass transit networks."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is several quarters to several years as we slowly, progressively build out our strengths in the area."
+     }
+    ],
+    "watch": "This is a multi-year effort with no stated investment size or timeline for margin benefit."
+   },
+   {
+    "name": "Smart transit going international (Finland, North America)",
+    "kind": "geography",
+    "what": "The transit business, a fare-collection leader in India, won its first Nordic customer, Matkahuolto in Finland, in October 2026. It also extended its partnership with Mastercard to pursue contactless transit payments in North America. Management says it will increasingly go after European and US markets.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is disclosed for the Finland order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given for the international transit wins or pipeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Having proven our full-stack execution at scale across domestic markets and selective global markets, we are taking this blueprint to international markets to capture the fast-growing global smart mobility opportunity."
+     },
+     {
+      "doc": "T1",
+      "quote": "You would have seen the win in Finland."
+     }
+    ],
+    "watch": "There is only one disclosed international transit win so far, with no value given."
+   },
+   {
+    "name": "Platform screen doors (PSD) for metros",
+    "kind": "product",
+    "what": "Aurionpro entered safety-critical platform screen door systems with an order from Titagarh Rail Systems for Mumbai Metro Line 5. This adds a physical-integration product to its fare-collection stack.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 100,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore figure is the CEO's description of the Titagarh order in T4.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is a single order of about ₹100 crore with no stated execution period or pipeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "This marks our entry into the highly complex and safety-critical PSD solutions."
+     }
+    ],
+    "watch": "This is a first order in a safety-critical product, so execution is untested."
+   },
+   {
+    "name": "US market expansion (largest-ever US order)",
+    "kind": "geography",
+    "what": "Through its US subsidiary, Aurionpro signed a three-year engagement worth more than $33 million with a US digital insurance payments platform, expanding an existing relationship. The work covers platform enhancement, cloud/DevOps, and AI and data engineering services. Management names the US as a target market for both banking and transit.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 14,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 280.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "$33 million is converted at 85 per US$, which gives about ₹280 crore. The 14% share is for USA & Europe combined in H1 FY27, as given in P1.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹280 crore over three years is roughly ₹93 crore a year, about 6% of trailing sales of ₹1,490 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Signed a strategic three-year agreement with a leading US-based digital insurance payments platform"
+     }
+    ],
+    "watch": "Most of the value comes from one client and is services-heavy, so its margin and repeatability are unproven."
+   },
+   {
+    "name": "Payments business (Auropay) becoming material",
+    "kind": "business_line",
+    "what": "Aurionpro built a regulated payments platform and obtained Indian online and offline payment licences. Management says payments is now becoming a meaningful revenue driver.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The build-out took place over recent years. The licences were mentioned in February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for payments.",
+    "earnings_effect": "Capitalised build-out with a long return cycle, which the CEO describes as 'the return cycle is fairly long'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yes, fourth is the payment side, right? Where again, we have become, it's now becoming a meaningful driver of revenue"
+     }
+    ],
+    "watch": "No numbers are disclosed, and returns in this regulated business are long-dated."
+   },
+   {
+    "name": "Cybersecurity practice",
+    "kind": "business_line",
+    "what": "Aurionpro set up a cybersecurity practice about four quarters before the November 2026 call, growing out of its cloud services business. It is building capabilities over the next four quarters.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "About late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declines to give any revenue contribution.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We set up the cybersecurity practice now four quarters back."
+     }
+    ],
+    "watch": "The CEO calls it 'still a very fledgling practice'."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-13",
+    "what": "Largest-ever data centre order: design, engineering and MEP execution for an AI-ready green data centre in India",
+    "customer": "Leading hyperscale data centre operator (unnamed)",
+    "value_cr": 350,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "Valued at close to INR 350 crore, the engagement covers comprehensive design,"
+   },
+   {
+    "date": "2026-05-21",
+    "what": "Three-year fintech engagement (platform enhancement, cloud, AI and data engineering); value converted at 85 per US$",
+    "customer": "Leading US digital insurance payments platform (unnamed)",
+    "value_cr": 280.5,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "Aurionpro announces one of its largest US markets wins with USD 33 million fintech engagement"
+   },
+   {
+    "date": null,
+    "what": "Automated fare collection and back-office software for Mumbai Metro",
+    "customer": "MMRDA",
+    "value_cr": 250,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we signed Rs.250 crore with MMRDA, then we signed Rs.150 crore with Delhi Metro, then we signed another Rs.100 crore with Titagarh."
+   },
+   {
+    "date": "2026-12-09",
+    "what": "Open-loop EMV NCMC card and QR-based automated fare collection system, to be executed over four years",
+    "customer": "Maharashtra Metro Rail Corporation (Nagpur Metro)",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "bagging of Landmark order of Rs. 150 Crore from Nagpur Metro."
+   },
+   {
+    "date": "2026-10-05",
+    "what": "Supply, installation, testing and commissioning of an AI-ready data centre in Navi Mumbai over nine months",
+    "customer": "Global hyperscaler (unnamed)",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "with the Company securing a new order valued at ₹150 crore for the"
+   },
+   {
+    "date": "2026-01-12",
+    "what": "Automated fare collection for the Bhopal and Indore metro projects",
+    "customer": "Delhi Metro",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we signed Rs.250 crore with MMRDA, then we signed Rs.150 crore with Delhi Metro, then we signed another Rs.100 crore with Titagarh."
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Platform screen door systems for Mumbai Metro Line 5",
+    "customer": "Titagarh Rail Systems",
+    "value_cr": 100,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "This marks our entry into the highly complex and safety-critical PSD solutions."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Building and project-managing digital infrastructure for an AI-ready data centre in Navi Mumbai (close to ₹100 crore)",
+    "customer": "Global hyperscale data centre operator (unnamed)",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "Aurionpro secures another significant win from a Global Hyperscale Data Centre Operator"
+   },
+   {
+    "date": "2026-11-19",
+    "what": "Follow-on order for an AI-ready data centre in Southern India over nine months, taking total value with this customer past ₹400 crore",
+    "customer": "Global hyperscaler (unnamed)",
+    "value_cr": 100,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "order worth close to ₹100 crore from a global hyperscaler for the development of"
+   },
+   {
+    "date": "2026-12-14",
+    "what": "Five-year iCashpro transaction banking licence, implementation and maintenance; value converted at 85 per US$",
+    "customer": "Leading regional Southeast Asian bank (unnamed)",
+    "value_cr": 59.5,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "Aurionpro Secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corporate Banking Platform."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2050,
+   "as_of": "2026-09-30",
+   "doc": "F040",
+   "quote": "Robust ₹ 2,050 Cr order book and H1 wins across geographies underpin strong growth"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-22",
+    "kind": "partnership",
+    "with": "Mastercard",
+    "what": "Aurionpro Transit and Mastercard will jointly help North American transit agencies adopt contactless payments.",
+    "opens": "A route into North American public transport payments.",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Aurionpro and Mastercard partner to bring contactless payments to public transportation in North America."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "InfraRisk (Australia)",
+    "what": "Acquired a lending software business with clients including Judo Bank and Toyota in Australia and Europe.",
+    "opens": "Commercial and auto lending products, plus an Australian client base.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We wanted to build a little bit around commercial, around auto especially."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI workloads are driving a surge in demand for high-density data centre capacity in India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In data centers, rapid AI workload growth is creating extraordinary demand for high-density compute, and we are deepening our footprint through new mandates with leading hyperscalers."
+   },
+   {
+    "condition": "Banks are moving from legacy software to agentic, AI-native systems. This favours Aurionpro's rebuilt stack but forced heavy R&D spending.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Global banking, as we all know, is in the middle of a fundamental transition from legacy processdriven software towards agentic AI-native systems."
+   },
+   {
+    "condition": "The Middle East war stalled bank deal closures and project go-lives. By November 2026 management says the drag is largely behind it.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "last year, we got to double digit percentage of the revenue from Middle East and we are expecting at least on the banking side, a much more significant contribution to growth that actually came down to zero."
+   },
+   {
+    "condition": "AI coding tools are raising developer productivity, letting the company grow without adding development headcount.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we are not really adding to the development capacity inside Aurionpro for the last several quarters, because we are beginning to see the productivity gains from the usage of new tools."
+   },
+   {
+    "condition": "Input cost and supply chain pressures weighed on margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "even as we absorbed input cost pressures"
+   }
+  ],
+  "summary": "The biggest new thing at Aurionpro is the hyperscale, AI-ready data centre business inside TIG. It has won about ₹700 crore of hyperscaler orders since March 2026, and the company puts its data centre order book above ₹500 crore. Management expects this business to grow 70-80% this year and reach 40-50% of TIG, which means roughly a fifth to a quarter of total sales, and it could pass a quarter of sales within three years. It earns margins four to five points below the company average and has pushed up working capital and borrowings, so management now guides an enterprise EBITDA margin of about 17-18%, down from the 20-22% band of FY26. The second strand is the rebuild of the banking software into AI-native products: Fintra is launched, AurionAI and Lexsi Labs are in development, and R&D intensity is said to have peaked in H1 FY27, though no wins on the new stack are disclosed yet. Smaller new threads are transit going abroad (Finland, Mastercard in North America), platform screen doors, a large US fintech contract, payments, cybersecurity and in-house component manufacturing for data centres. Unproven are the cash conversion and billing of the large data centre contracts, the commercial uptake of the AI-native stack, and the margin gain from backward integration.",
+  "nothing_new_because": null
+ }
+}

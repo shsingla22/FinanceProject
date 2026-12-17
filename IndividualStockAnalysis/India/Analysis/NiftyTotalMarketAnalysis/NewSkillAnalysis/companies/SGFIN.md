@@ -190,7 +190,7 @@ From the documents:
 - *call of 18 Jul 2026* — “Factoring, personally I believe, the factoring is going to grow at a very, very massive pace and success of TReDS should help the banks and NBFC to gain the confidence and do bilateral factoring also besides the TReDS.”
 - *call of 21 Oct 2026* — “Today, our wallet share, on an average across the 60 brands, is less than 5% when I look at the kind of supply chain financing has been arranged by them across all the banks and NBFCs.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 26 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 

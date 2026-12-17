@@ -1,0 +1,595 @@
+{
+ "symbol": "ELECON",
+ "stamp": "76123c931f05efb262f973b1c638d9e3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:34",
+ "usage": {
+  "input": 111094,
+  "output": 12125,
+  "seconds": 96
+ },
+ "cost_usd": 0.686876,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2458.0,
+   "sales_prev_ttm_cr": 2396.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 639.0,
+   "sales_growth_latest_quarter": 0.10553633217993075,
+   "opm_pct": 23.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 573
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106824888",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106702583",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106596828",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499983",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817136",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-10",
+    "title": "Investor presentation",
+    "doc_id": "106693532",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106491180",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — Elecon Engineering Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106491860",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Resignation — Resignation of Mr Narasimhan Raghunathan as Chief Financial Officer of the company w.e.f. January 31, 2026.",
+    "doc_id": "106491890",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Press Release of Board Meeting held on Thursday, 8th January, 2026\".",
+    "doc_id": "106491910",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106570171",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106576052",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting attached.",
+    "doc_id": "106590154",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Appointment — Appointment of Mr Chintan Shah as Chief Financial Officer of the company w.e.f. April 15, 2026.",
+    "doc_id": "106590175",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106590176",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106590178",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Press Release attached\".",
+    "doc_id": "106590187",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'Intimation to the shareholders relating to Transfer of Equity Shares to the IEPF'.",
+    "doc_id": "106617031",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Intimation of 66th Annual General Meeting (AGM) scheduled to be held on Thursday, 25th June, 2026 through Video Conference (VC) / Other Audio Visual Means (OAVM) and Book Closure, Record & Cut Off Dates'.",
+    "doc_id": "106632039",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Communication to Shareholders Final Dividend for FY 2025-26 - Intimation on Tax Deduction at Source (TDS) / withholding tax on Dividend'.",
+    "doc_id": "106632344",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR) of the Company for the Financial Year 2025-26'.",
+    "doc_id": "106652866",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Update relating to incorporation of Grupo Radicon SA de CV, Step-down Subsidiary of the Company '.",
+    "doc_id": "106661986",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 22, 2026.",
+    "doc_id": "106669793",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106669799",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — Elecon Engineering Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106693203",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled \"Press Release of Board Meeting held on Friday, 10th July, 2026 \".",
+    "doc_id": "106693233",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Elecon Engineering Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106817095",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Press release of board meeting held on 14th October, 2026\".",
+    "doc_id": "106817131",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Communication to Shareholders Interim Dividend for FY 2026-27 - Intimation on Tax Deduction at Source (TDS) / withholding tax on Interim Dividend '.",
+    "doc_id": "106818734",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Elecon Engineering makes industrial gearboxes and material handling equipment (MHE) from one large plant at Vallabh Vidyanagar, Gujarat, and has assembly and repair centres in the UK, Sweden, the Netherlands and the USA. Its customers are mainly in power, steel, cement, sugar, mining, ports, fertilisers and the Indian Navy. In Q2 FY27 the Gear division brought in about 76% of consolidated revenue (₹488 crore) and MHE about 24% (₹151 crore). Gear sales split roughly 53% catalogue products and 47% engineered products. Overseas business, made up of exports and overseas subsidiaries, was 27% of H1 FY27 revenue at ₹309 crore.",
+  "new": [
+   {
+    "name": "MHE division entering overseas markets",
+    "kind": "geography",
+    "what": "The MHE division has historically sold almost entirely in India. In FY27 it won its first meaningful export orders. It took an overseas port order of about ₹21 crore in Q1 and overseas orders of ₹68 crore in Q2, about USD9 million in the first half. Management says this shows its engineering can compete globally, and it reports large overseas enquiries.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (quarter to June 2026), when the first overseas port order of about ₹21 crore was secured",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 89,
+     "capex_cr": null,
+     "target": "MHE also has got great prospects for exports now. We are seeing that this is just the beginning.",
+     "market": null
+    },
+    "numbers_note": "₹89 crore is the sum of the two stated figures: ₹21 crore in Q1 FY27 and ₹68 crore in Q2 FY27. Management separately calls the first-half orders about USD9 million, which is about ₹77 crore at 85 per US$ (no rate is given in the documents). Revenue from these orders is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "First-half overseas MHE orders of about ₹89 crore equal about 3.6% of trailing four-quarter sales of ₹2,458 crore. No revenue target is given for MHE exports.",
+    "earnings_effect": "Management says overseas MHE business carries slightly higher margins than domestic MHE business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our MHE division is now establishing a meaningful international presence, securing orders worth approximately USD9 million during the first half."
+     },
+     {
+      "doc": "P1",
+      "quote": "Encouragingly, MHE order intake grew 32.5% Y-o-Y to ₹253 crores, including overseas orders of ₹68 crores, while the open order book increased 27.3% to ₹579 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "And of course, for overseas business, yes, slightly higher margins than what we are getting in domestic business."
+     }
+    ],
+    "watch": "These are early project orders with no revenue booked yet, and MHE is project-based and less able to lock raw-material prices, so execution and margins abroad are unproven."
+   },
+   {
+    "name": "Customised gearboxes for data centres and oil and gas overseas",
+    "kind": "customer_class",
+    "what": "The Gear division says overseas demand is moving from standard gearboxes to application-engineered and condition-monitoring solutions. It names data-centre cooling-tower applications and oil and gas as new sources of orders. It has won a data-centre order and is pursuing high-speed gearboxes for overseas oil and gas. These products were developed at its R&D centre.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described for the first time in the Q2 FY27 call (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for data-centre or oil-and-gas orders or revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for these orders. They fall within total overseas order intake of ₹230 crore in Q2 FY27 and an overseas order book of ₹326 crore, but the data-centre and oil-and-gas share is not stated.",
+    "earnings_effect": "Not stated specifically. Management says export orders and engineered products generally carry higher margins than catalogue products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we are having a very good traction from the database centers, cooling tower application for the database."
+     },
+     {
+      "doc": "T1",
+      "quote": "Even the data centres are giving us good business. We've got a good order from -- healthy order in that area also, which we believe should open up large doors for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, we are getting good orders from the oil and gas based applications."
+     }
+    ],
+    "watch": "No values are disclosed, so it is unclear whether the data-centre work is a one-off order or a repeatable line."
+   },
+   {
+    "name": "Indian Navy marine gearboxes (P-17 Bravo and aircraft-carrier follow-ons)",
+    "kind": "business_line",
+    "what": "Elecon has executed a first, smaller, indigenously developed gearbox order for the Indian Navy, which carried learning costs. It is waiting on large follow-on programmes. For P-17 Bravo, management says it will be the single bidder as follow-on to P17 Alpha, with orders now expected in Q1 FY29 and execution over two to three years. The expected timing has slipped repeatedly across the year's calls.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The first naval order was executed during FY26; follow-on RFPs are pending",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "And beginning of the financial year '29, Q1, we are expecting the orders to be awarded.",
+     "market": null
+    },
+    "numbers_note": "Management gives no order value. An analyst in the January 2026 call referred to an 'INR200 crores aircraft carrier order', but management did not confirm a figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management states no order value. Award is expected in Q1 FY29 with execution over two to three years, so little revenue is likely before FY29.",
+    "earnings_effect": "The first order cut gear margins by about 0.5% to 2% because of learning costs. Management says repeat project orders carry slightly higher margins, enough to absorb the higher working capital they need.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No, it's the follow-on orders of the P17 Alpha. So we will be the single bidder. So that order goes to the Elecon only."
+     },
+     {
+      "doc": "T1",
+      "quote": "And beginning of the financial year '29, Q1, we are expecting the orders to be awarded."
+     },
+     {
+      "doc": "T2",
+      "quote": "But at the same time with the margins slightly higher in those kind of orders, we'll be able to absorb the cost of the working capital interest for that particular business."
+     }
+    ],
+    "watch": "Timing has moved from Q4 FY27 expectations to FY29, and no value has been disclosed, so both size and timing remain uncertain."
+   },
+   {
+    "name": "Mexico step-down subsidiary (Grupo Radicon SA de CV)",
+    "kind": "geography",
+    "what": "Elecon Singapore, a wholly owned subsidiary, incorporated Grupo Radicon SA de CV in Mexico. The tax ID was received in March 2026 and the certificate of incorporation in June 2026. Management says the entity is meant to serve Latin America, where the 50% US tariff on Indian goods does not apply. No capex has been committed yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Incorporation dated 8 January 2026; disclosed 26 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or target is given for the Mexico entity.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Elecon Singapore Pte. Ltd., Singapore, a Wholly Owned Subsidiary of Elecon Engineering Company Limited (“the Company”) has incorporated its wholly owned subsidiary Company namely “Grupo Radicon SA de CV” in Mexico."
+     },
+     {
+      "doc": "T3",
+      "quote": "with the establishment of this Mexico we will have the Latin America and that tariff is not applicable there."
+     },
+     {
+      "doc": "T3",
+      "quote": "Not much right now. We just established. We will come back to you after some time."
+     }
+    ],
+    "watch": "This is a newly formed entity with no stated plan, investment or sales, so its contribution is entirely unproven."
+   },
+   {
+    "name": "Overseas business push (target 50% of turnover by FY30)",
+    "kind": "geography",
+    "what": "Overseas revenue, from exports and subsidiaries in the UK, Europe, the USA, the Middle East and Singapore, has started growing quickly again. It rose 30.6% to ₹159 crore in Q2 FY27 and is now 27% of H1 revenue. Overseas order intake rose to ₹230 crore in Q2, and the overseas order book is ₹326 crore. Management targets 50% of a ₹5,000 crore top line from overseas by FY30, partly through possible acquisitions. The business itself is old; only the growth rate is new.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The overseas subsidiaries date from the 2010 Benzlers/Radicon acquisition; renewed growth began in Q1 FY27",
+    "numbers": {
+     "revenue_cr": 309,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 27,
+     "growth_pct": 26.2,
+     "order_book_cr": 326,
+     "order_value_cr": 230,
+     "capex_cr": null,
+     "target": "we are confident that by FY '30, we will reach 50% of our turnover from overseas markets",
+     "market": null
+    },
+    "numbers_note": "The ₹230 crore figure is overseas order intake for Q2 FY27 alone. The ₹326 crore overseas order book is the latest stated figure from the Q2 FY27 call.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Overseas is already 27% of H1 FY27 sales (₹309 crore of ₹1,160 crore). Management targets 50% of turnover by FY30 against a ₹5,000 crore top-line aspiration.",
+    "earnings_effect": "Management says export orders carry slightly higher margins, and these helped lift Gear EBIT margin to 22.1% in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our overseas business, comprising exports and overseas subsidiaries, continued to gain momentum, with revenue reaching ₹159 crores during Q2 FY27, and registering 30.6% Y-o-Y growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "Basically, we are confident that by FY '30, we will reach 50% of our turnover from overseas markets."
+     }
+    ],
+    "watch": "Reaching 50% means roughly quadrupling overseas sales, partly relying on acquisitions not yet identified, while the US tariff and Middle East conflict remain risks."
+   },
+   {
+    "name": "₹400 crore capacity expansion (FY26–FY28)",
+    "kind": "capacity",
+    "what": "Elecon is spending about ₹400 crore over FY26 to FY28, about 80% on Gear and the rest on MHE. About ₹95 crore was spent in FY26. The spending includes debottlenecking machines where capacity is constrained, and MHE machinery of about ₹35 to 40 crore. Overall utilisation is around 56% to 60%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced for FY26–FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "The capex program remains on track.",
+     "market": null
+    },
+    "numbers_note": "About ₹95 crore of the ₹400 crore was spent in FY26, per the Q4 FY26 call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents link no revenue figure to the capex. Management says utilisation is about 60%, so the spending is mainly debottlenecking rather than new products.",
+    "earnings_effect": "Depreciation rose from ₹61 crore in FY25 to ₹104 crore in FY26. Management says returns fell because cash built up faster than capex was deployed.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We also remain committed to our previously announced capital expenditure program of approximately INR400 crores over FY '26 to FY '28."
+     }
+    ],
+    "watch": "It adds capacity to existing products at a time of 60% utilisation, so the return depends on demand actually picking up."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-13",
+    "what": "The single largest order Elecon says it has ever received in industrial gears, from the power sector. It was about 27% of Q1 FY27 gear order intake of ₹570 crore; no value was disclosed.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Specifically, the power sector has contributed approximately 27% in total order intake in the form of a large single order"
+   },
+   {
+    "date": "2026-10-14",
+    "what": "Overseas MHE orders won in Q2 FY27",
+    "customer": null,
+    "value_cr": 68,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Encouragingly, MHE order intake grew 32.5% Y-o-Y to ₹253 crores, including overseas orders of ₹68 crores, while the open order book increased 27.3% to ₹579 crores."
+   },
+   {
+    "date": "2026-07-13",
+    "what": "Overseas MHE order in the port industry",
+    "customer": null,
+    "value_cr": 21,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We are pleased to share that the MHE division has secured a overseas order worth approximately INR21 crores in port industry, reflecting the growing acceptance of our capability in international market."
+   },
+   {
+    "date": "2026-01-09",
+    "what": "Gear orders from power-sector contractors, to be executed mainly in FY27",
+    "customer": "L&T, MHI and others",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So, we also received very good orders from the L&T, MHI, and QLR and all."
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Gearbox order for overseas data-centre application; no value disclosed",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Even the data centres are giving us good business. We've got a good order from -- healthy order in that area also, which we believe should open up large doors for us."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1635,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "The consolidated open order book stood at ₹1,635 crores as of 30th September 2026, up approximately 33% Y-o-Y, with healthy contributions from both divisions."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-09",
+    "kind": "partnership",
+    "with": "About 18 overseas OEMs",
+    "what": "Supply tie-ups with overseas OEMs as part of the export strategy",
+    "opens": "Repeat export business with OEM customers; about ₹31 crore of revenue in 9M FY26",
+    "value_cr": 31,
+    "doc": "T4",
+    "quote": "Yes, it is around 18 OEMs where we are tied up with. Having tied up with the 18 OEMs, the revenue what we got during this nine months is around INR31 crores"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel and raw-material price volatility in 2026. Bill-of-materials cost rose about 5%. Management says prices stabilised in Q2 and that price increases were passed on in Gear but not fully in MHE.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "First of all, I would like to say that there was a lot of volatility in the pricing of steel in the last 6 months, which would affect our margins."
+   },
+   {
+    "condition": "Capacity creation in power, steel and cement in India, supported by public capex",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Demand from cement and power, together with the anticipated threefold expansion in the steel production capacity, presents a substantial opportunity for the capital goods sector."
+   },
+   {
+    "condition": "Indian heavy-duty industrial gearbox market expected to grow about 8% a year to FY30",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Considering the industry research estimates, the Indian heavy-duty industrial gearbox market will grow at approximately 8% CAGR through FY '30."
+   },
+   {
+    "condition": "50% US tariff on goods shipped from India to US customers and subsidiaries",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, right now in the USA, we have the 50% tariff."
+   },
+   {
+    "condition": "A weak monsoon slowed domestic project execution and sugar-sector demand in H1 FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The second aspect was that there was a bit of slowness because the monsoon, as we all know, has not gone in the way that was expected."
+   }
+  ],
+  "summary": "Elecon is a mature gear and material-handling maker. Most of what is new is extension into new markets rather than new businesses. The clearest new item is the MHE division winning its first export orders, about ₹89 crore in H1 FY27 (about USD9 million by management's count, roughly 3.6% of annual sales in orders). Management says these orders carry slightly higher margins than domestic work. The Gear division is also finding new overseas customers in data-centre cooling towers and oil and gas, with no values disclosed. A Mexico subsidiary has been set up to serve Latin America around the US tariff, with nothing invested yet. Naval gearbox follow-ons such as P-17 Bravo, where Elecon expects to be the single bidder, have slipped to an expected award in Q1 FY29 and have no stated value. The wider overseas business is already 27% of sales and growing about 26%, against a target of 50% of turnover by FY30. Management raised guidance from low double-digit growth in July to about 15% revenue growth for H2 FY27. It also shifted from 'not actively looking' at European acquisitions in July to openly seeking US and European targets in October, though no step has been taken.",
+  "nothing_new_because": null
+ }
+}

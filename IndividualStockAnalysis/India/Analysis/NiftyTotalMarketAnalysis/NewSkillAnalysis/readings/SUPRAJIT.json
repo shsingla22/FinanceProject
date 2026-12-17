@@ -1,0 +1,870 @@
+{
+ "symbol": "SUPRAJIT",
+ "stamp": "4680a06aa29c2d27cf5419af2c892451",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:52",
+ "usage": {
+  "input": 130564,
+  "output": 15656,
+  "seconds": 120
+ },
+ "cost_usd": 0.8353760000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4226.0,
+   "sales_prev_ttm_cr": 3513.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1135.0,
+   "sales_growth_latest_quarter": 0.20616365568544093,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 726
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863819",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742154",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651029",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106535707",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448395",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-18",
+    "title": "Investor presentation",
+    "doc_id": "106865281",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Suprajit Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434654",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press Release and Investors Presentation dated November 10, 2025\".",
+    "doc_id": "106434869",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Suprajit Announces For Investment In Blubrake S.P.A..'.",
+    "doc_id": "106449187",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — ' Intimation Under Regulation 7(2) Of SEBI PIT Regulations and Regulation 29 Under SEBI SAST Regulations.",
+    "doc_id": "106471393",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Intimation Under Regulation 7(2) Of SEBI PIT Regulations And Regulation 29 Under SEBI SAST Regulations.'.",
+    "doc_id": "106473610",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Mid-Year Review along with half-year financial highlights and recent business updates of the Company'.",
+    "doc_id": "106476036",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release dated February 9, 2026\".",
+    "doc_id": "106526174",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Investors Presentation dated February 9, 2026'.",
+    "doc_id": "106526178",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — ' Intimation Under Regulation 7(2) Of SEBI PIT Regulations And Regulation 29 Under SEBI SAST Regulations.'.",
+    "doc_id": "106536657",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Outcome of Board Meeting — As per advice of NSE resubmitting the financial results for the period ended December 31, 2025 under the Financials Results category.",
+    "doc_id": "106537775",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Intimation Under Regulation 7(2) Of SEBI PIT Regulations And Regulation 29 Under SEBI SAST Regulations.'.",
+    "doc_id": "106543326",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Intimation under Regulation 7(2) of SEBI (Prohibition and Insider Trading) Regulations 2015 and Regulation 29 of SEBI (Substantial acquisition of shares and takeover) Regulations 2015'.",
+    "doc_id": "106543340",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Intimation Under Regulation 7(2) of SEBI (Prohibition and Insider Trading) Regulations 2015 and Regulation 29 of SEBI SAST Regulations 2015.'.",
+    "doc_id": "106558097",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Intimation Under Regulation 7(2) Of SEBI (Prohibition And Insider Trading) Regulations 2015 And Regulation 29 Of SEBI SAST Regulations 2015.'.",
+    "doc_id": "106565610",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Compliance Certificate for The Year Ended March 31, 2026 in Respect of Supriyajith Family Trust.'.",
+    "doc_id": "106586503",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Suprajit Engineering Limited has submitted to the Exchange, the financial Statements / results for the period ended March 31, 2026.",
+    "doc_id": "106639574",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Please find enclosed Press Release and Investors Presentation dated May 25, 2026.\".",
+    "doc_id": "106639813",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Investors Presentation dated May 25, 2026'.",
+    "doc_id": "106639888",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Updates — 'Financial Results for the quarter and Year ended March 31, 2026'.",
+    "doc_id": "106640096",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Business Update'.",
+    "doc_id": "106650589",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Podcast Featuring our Chairman - Mr. K. Ajith Kumar Rai'.",
+    "doc_id": "106667899",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Investors' Presentation'.",
+    "doc_id": "106691106",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Suprajit Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729057",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release and Investors Presentation dated August 6, 2026\".",
+    "doc_id": "106729114",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Press Release and Investors Presentation dated August 6, 2026'.",
+    "doc_id": "106729202",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release (Revised) — a revised press release dated August 06, 2026, titled \"Corrigendum to Press Release and Investor Presentation dated August 6, 2026.\".",
+    "doc_id": "106730963",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the FY2025-26'.",
+    "doc_id": "106751672",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — ' Intimation Regarding Solar Power Purchase Agreement'.",
+    "doc_id": "106819089",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Grant Of Stock Appreciation Rights ('Sars') Under SEL Employee Stock Appreciation Rights Plan 2017'.",
+    "doc_id": "106839381",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Suprajit Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852527",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Appointment — Appointment of Mr Steffen Berns as Non- Executive Independent Director of the company w.e.f. January 01, 2027.",
+    "doc_id": "106852573",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"Press Release and Investors Presentation dated November 7, 2026.\".",
+    "doc_id": "106852632",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Press Release and Investors Presentation dated November 7, 2026'.",
+    "doc_id": "106852635",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Suprajit Engineering makes mechanical control cables for cars, two-wheelers and off-highway vehicles, and halogen lamps, for vehicle makers and aftermarkets in India and abroad. It is increasingly adding electronics, braking and actuation products. Of first-half FY27 consolidated revenue of ₹2,205 crore, the four divisions contributed as follows: Global Cables & Mechatronics (GCM, customers outside India, including the acquired SCS business) 53.5% at an 11.4% EBITDA margin; India Cables & Mechatronics (ICM) 32.6% at 14.2%; Phoenix Lighting & Electricals (PLE) 9.0% at 10.8%; and Sensors, Electronics & Displays (SED) 4.9% at 8.8%. Sales for the four quarters to September 2026 were ₹4,226 crore, up from ₹3,513 crore a year earlier.",
+  "new": [
+   {
+    "name": "Sensors, Electronics & Displays (digital clusters, electronic throttles)",
+    "kind": "business_line",
+    "what": "SED is the electronics division. It sells TFT and LCD digital instrument clusters, throttle position sensors, electronic throttles and switch cubes, mainly to Indian two-wheeler makers, both EV and petrol. Q2 FY27 revenue grew 50.4% year on year. In Q2 it launched a complex TFT cluster co-developed with Ultraviolette, and it is also supplying clusters to off-highway customers. Because the current plant was sized for about ₹250 crore of business, the company is moving production to a rented site temporarily and rebuilding a much larger facility.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The company describes the electronics division as launched about three years ago. Its timeline dates in-house digital clusters to 2021 and TFT clusters to 2025.",
+    "numbers": {
+     "revenue_cr": 107,
+     "revenue_period": "H1 FY27 (Apr–Sep 2026)",
+     "share_of_sales_pct": 4.9,
+     "growth_pct": 49.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it does not know whether 50% growth can be sustained, calling that 'quite ambitious', but expects 'definitely there will be a strong growth going into next year'. It expects margins to return to double digits once price increases are agreed with customers.",
+     "market": "The documents put the weighted content of displays and clusters at ₹500 per two-wheeler, off-highway or three-wheeler vehicle, and up to ₹2,500 per vehicle. They give no total market size."
+    },
+    "numbers_note": "Q2 FY27 revenue was ₹618 million (₹61.8 crore). Management gives the new building's cost as about ₹30–40 crore spread over two years, so no single capex figure is entered.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "First-half revenue of ₹107 crore annualises to about ₹214 crore, roughly 5% of trailing sales of ₹4,226 crore. Growth of about 50%, a pipeline management calls strong, and a new plant replacing one sized for about ₹250 crore point to roughly 5–10% of group sales in three years if growth stays strong.",
+    "earnings_effect": "This division currently dilutes group margins: 8.8% EBITDA in H1 and 8.4% in Q2, against about 12% for the group. Imported electronic component costs have risen and have not yet been fully passed on to customers. Management expects margins to return to double digits once prices are revised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It had a very strong growth, probably far higher than we had expected at 50.4% in this quarter year-on-year. It was led by a strong growth in digital clusters and Electronic Throttle Controls."
+     },
+     {
+      "doc": "T2",
+      "quote": "this place is okay for some, say, let's say, INR250 crores of business, but now we are seeing much higher traction."
+     },
+     {
+      "doc": "P1",
+      "quote": "Input-cost pressure on margin; clusters and e-throttles; facility rebuilt for pipeline"
+     }
+    ],
+    "watch": "Margins depend on passing component cost increases to customers through negotiation, and demand depends on EV two-wheeler volumes, which management says can swing either way."
+   },
+   {
+    "name": "Braking systems (CBS, drum brakes, parking brakes, hydraulic brakes and ABS)",
+    "kind": "product",
+    "what": "Suprajit is moving from brake cables to complete two-wheeler braking systems. It already sells levers, combi-brake systems (CBS), brake shoes and pads. This quarter it began production of its first drum brake system for an EV two-wheeler and its first export of a disc parking brake. Hydraulic brakes and an ABS developed with partner Blubrake are still in testing. Management's stated aim is full system responsibility for braking.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Levers and CBS began supplying in about FY26. Brakes appear as a 2025 entry on the company's product roadmap.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management calls the brake business 'a long gestation product' and hopes for 'positive news' on hydraulic brakes next year.",
+     "market": "The documents put the weighted content of braking systems at ₹400 per two-wheeler, three-wheeler or off-highway vehicle, and up to ₹2,000 per vehicle."
+    },
+    "numbers_note": "No revenue is disclosed. In Q1 FY27, CBS revenue grew 110% and brake shoe and pad revenue grew about 80%, both from a small base.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says braking is a very small part of ICM and gives no revenue, order book or target. The business cannot be sized from the documents.",
+    "earnings_effect": "Not stated. The business is in an investment phase: R&D, an inertia dynamometer and new production lines.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "this quarter actually we are going into production for our first drum brake system for a key EV two-wheeler in Bengaluru. We are also supplying our first export market for a parking brake, a disc parking brake that we designed and developed."
+     },
+     {
+      "doc": "T1",
+      "quote": "braking is a very small segment for us right now. It is not a large part of ICM as a percentage."
+     },
+     {
+      "doc": "T2",
+      "quote": "The CBS revenues went up by 110%, brake shoes and brake pads went up by around 80%."
+     }
+    ],
+    "watch": "Hydraulic brakes and ABS still need validation by vehicle makers for a safety-critical product, which management describes as a long-gestation business."
+   },
+   {
+    "name": "Electro-mechanical actuators (seating and two-wheeler)",
+    "kind": "technology",
+    "what": "Suprajit inherited seat-folding actuators from its Kongsberg LDC acquisition. Its technology centre (STC) has since built quieter actuator platforms at different force levels. It has won a second seat row from a seating supplier to a U.S. pickup maker and supplies smaller actuators for Indian two-wheelers, including seat locks and charging-gun locks. Talks with Indian car makers and a seating Tier-1 are under way, and management says new-generation actuator wins will take one to two years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Seat actuators came with Kongsberg LDC (2022). Scooter actuators were added in 2024, and new STC platforms are being developed in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects new actuator technologies to be adopted and delivered to customers over the next one to two years.",
+     "market": "The documents put the weighted content of actuators at ₹1,500 per passenger or commercial vehicle and ₹500 per two-wheeler, three-wheeler or off-highway vehicle."
+    },
+    "numbers_note": "Management treats actuators as part of the cable business and does not report them separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target is given.",
+    "earnings_effect": "Not stated. Management describes actuators as 'a kind of a premiumization of our cable business'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we recently won an order from one of the marquee seating manufacturers who again supply to a U.S. OEM."
+     },
+     {
+      "doc": "T3",
+      "quote": "we would expect at least one or two years before those actuators become real business for the cables division, both globally and in India."
+     }
+    ],
+    "watch": "Powered seating is barely present in Indian cars, so adoption depends on Indian car makers bringing in this technology."
+   },
+   {
+    "name": "Supply to the leading Chinese EV maker",
+    "kind": "customer_class",
+    "what": "Suprajit's China operation (Lone Star) has won about 20–22 cable projects, such as door lock and latch cables, from the world's largest EV maker. Eight to nine projects are in commercial production, and another 10–12 will start over the next year. The company plans to follow this customer to its plants in Europe and Mexico.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Supply began in about late 2025 or early 2026. The company first pitched to this customer about 1.5 years before August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says that if it does not reach about 20% of this customer's cable business within two to three years, it would not consider itself very successful.",
+     "market": null
+    },
+    "numbers_note": "Management says its two China plants together 'do about maybe 25 million a year' without naming the currency. This covers all China business, not only this customer, so it is not converted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for this customer. The only figure, for all of China, has no stated currency.",
+    "earnings_effect": "Management describes the margin as 'reasonable', not great, because of Chinese price competition.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, their ramp-up with the EV OEM, I think we are nearly 20, 22 projects that have been awarded. I think about eight to nine projects are now started into, got into commercial production."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think between the two plants, we do about maybe 25 million a year. It is still pretty small, but their growth is pretty strong."
+     }
+    ],
+    "watch": "Pricing in China is fiercely competitive, and following this customer to its plants outside China is still only an aim."
+   },
+   {
+    "name": "PLE: largest U.S. retailer channel",
+    "kind": "customer_class",
+    "what": "Phoenix Lighting & Electricals began supplying lamps to the largest U.S. retailer as a pilot. The retailer then awarded significant additional business, and deliveries are ramping up. Management expects the number of stores carrying the products to triple or quadruple next year. Together with the insolvency of a major halogen maker, this underpins the 'last man standing' strategy for halogen lamps.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First orders were executed in FY26 and are ramping up in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects the store count to 'triple or go 4x next year'.",
+     "market": null
+    },
+    "numbers_note": "PLE as a whole had H1 FY27 revenue of ₹199 crore (9.0% of group revenue). Revenue from this retailer is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for this channel. Even PLE as a whole is only about 9% of group sales.",
+    "earnings_effect": "Management describes margins on this business as 'fairly decent'. It helped lift PLE's Q2 margin to 14.4%, which management says is not sustainable; it guides the full-year PLE margin to low double digits.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Trifa remains soft, but our ramp-up with the largest U.S. retailer is going well."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think that number of stores will probably triple or go 4x next year."
+     }
+    ],
+    "watch": "Halogen is in long-term decline as LED lamps take over, and revenue from this channel has not been quantified."
+   },
+   {
+    "name": "Shifter cables and gear shifters (Chuhatsu JV and Japanese tie-up)",
+    "kind": "partnership",
+    "what": "Through a joint venture with Chuhatsu, part of the Toyota group, Suprajit has developed automotive shifter cables, which it had never made before. It has received requests for quotation (RFQs) from Japanese car makers in India and for export. In Q2 FY27 it also signed a technology tie-up with a Japanese company for gear shifters, so it can offer a complete shifter system.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The JV dates from about 2024–25. The gear-shifter tie-up was signed in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects commercial business in about a year or more, possibly not before FY28.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The business is still at RFQ stage, and management asks investors not to pencil in any number.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also signed a technology tie-up with a Japanese company for gear shifters. This pairs well with our ongoing shifter cable partnership."
+     },
+     {
+      "doc": "T4",
+      "quote": "but I would suggest that don't pencil in any number for this for the next year."
+     }
+    ],
+    "watch": "The Japanese car makers already have multiple suppliers, and no business has been awarded yet."
+   },
+   {
+    "name": "Telematics and connected clusters",
+    "kind": "product",
+    "what": "In Q1 FY27 Suprajit won three projects in telematics, connected clusters and PCUs. Management expects them to launch in the coming year and sees them as a platform to offer to its other vehicle-maker customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The wins came in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the projects 'should launch in the coming year'.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "this quarter, actually, we won three projects in telematics and connected clusters and PCUs."
+     }
+    ],
+    "watch": "These are early project wins with no disclosed size or launch date."
+   },
+   {
+    "name": "Sunroof (flocked) cables",
+    "kind": "product",
+    "what": "Suprajit has installed machines to make flocked sunroof cables in India and says it will be first in India to do so. The product is being tested with multiple Indian and global customers, with a German partner involved.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Machines arrived in late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So we will be literally first off the starting block to start manufacturing flocked cables in India."
+     },
+     {
+      "doc": "T3",
+      "quote": "And we are also progressing well with the Sunroof Cable launch, which is now under testing with multiple Indian and global customers."
+     }
+    ],
+    "watch": "No customer launch has been confirmed."
+   },
+   {
+    "name": "PLE electricals: horns and LED drop-in lamps",
+    "kind": "product",
+    "what": "PLE has launched internally manufactured horns and Phoenix-brand LED drop-in bulbs, so that it depends less on halogen lamps. Management says more electrical products will follow.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "LED drop-in lamps date from 2022 on the roadmap. Horns were launched by FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management says LED retrofit revenue is not large enough to disclose.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls LED retrofit revenue not significant enough to disclose, and PLE as a whole is about 9% of group sales.",
+    "earnings_effect": "Management says the LED retrofit business is profitable.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As a first step, as you probably may be knowing that we launched our horns as a part of our internally manufactured product into the market, it is a first step."
+     }
+    ],
+    "watch": "These products are small and unquantified."
+   },
+   {
+    "name": "SAL greenfield cable plant in Chennai",
+    "kind": "capacity",
+    "what": "Suprajit Automotive (SAL), the export arm, is building a second cable plant in Chennai because it is running out of capacity to serve export wins.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced in May 2026 and under construction in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The plant is part of total FY27 capex of about ₹200 crore.",
+     "market": null
+    },
+    "numbers_note": "The plant's own capex is not separately stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Very important as we grow our exports, our SAL, or Suprajit Automotive Private Limited, the export wing, is setting up a greenfield cable plant in Chennai as a part of our expansion."
+     }
+    ],
+    "watch": "The plant adds capacity for existing products rather than a new capability."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-01",
+    "what": "New GCM contracts won in May 2026 worth about US$12 million a year, with an estimated lifetime value of US$75 million (about ₹637.5 crore at 85 rupees per US$).",
+    "customer": "Several global vehicle makers",
+    "value_cr": 637.5,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "In the month of May 2026 alone, GCM division secured material new contracts worth approximately USD 12 million /year with an estimated lifetime value of USD 75 million."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "The company's largest-ever EV cable contract, for its Matamoros plant in Mexico: US$5.25 million a year, US$37 million over the life of the contract (about ₹314.5 crore at 85 rupees per US$).",
+    "customer": "North American auto major",
+    "value_cr": 314.5,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "Largest-ever EV cable contract — North American auto major, USD 5.25 million / year, lifetime USD 37 million, for Matamoros Mexico plant."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "US$2 million a year, US$12 million over the contract's life (about ₹102 crore at 85 rupees per US$).",
+    "customer": "European luxury OEM",
+    "value_cr": 102,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "European luxury OEM — USD 2 million /year, lifetime USD 12 million"
+   },
+   {
+    "date": "2026-06-01",
+    "what": "US$1.2 million a year, US$6 million over the contract's life (about ₹51 crore at 85 rupees per US$). The investor presentation says Suprajit has been absent from Japanese car makers.",
+    "customer": "Japanese OEM",
+    "value_cr": 51,
+    "new_segment": true,
+    "doc": "F020",
+    "quote": "Japanese OEM — USD 1.2 million /year, lifetime USD 6 million"
+   },
+   {
+    "date": "2026-11-12",
+    "what": "About 20–22 cable projects awarded by the leading Chinese EV maker, 8–9 of them in production.",
+    "customer": "Leading Chinese EV maker",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Yes, their ramp-up with the EV OEM, I think we are nearly 20, 22 projects that have been awarded."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Order to supply seat actuation for a second seat row in a U.S. pickup, through a seating supplier.",
+    "customer": "Seating Tier-1 supplying a U.S. OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we recently won an order from one of the marquee seating manufacturers who again supply to a U.S. OEM."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Three telematics, connected cluster and PCU projects.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "this quarter, actually, we won three projects in telematics and connected clusters and PCUs."
+   },
+   {
+    "date": "2026-02-10",
+    "what": "U.S. seat and door cable business that requires a non-Chinese supply chain. Management sized it loosely as 'INR50 crores a month, INR50 crores a year', so no value is entered.",
+    "customer": "One U.S. customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "I'm just talking about one customer, placing an order of, let's say, INR50 crores a month, INR50 crores a year kind of a thing."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T1",
+   "quote": "firstly, on order book, we do not disclose any specific order book"
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-18",
+    "kind": "acquisition",
+    "with": "Blubrake S.p.A. (Italy)",
+    "what": "A €1 million minority investment with a board observer seat, adding to an earlier technology licensing agreement.",
+    "opens": "A localised ABS product for two-wheelers, positioned for India's draft ABS mandate.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "The investment of 1 Million Euros is broadly on the same terms and valuation as Blubrake’s recent successful fund raise round."
+   },
+   {
+    "date": "2026-05-26",
+    "kind": "technology_tie_up",
+    "with": "A global brake system supplier",
+    "what": "A technical collaboration agreement to design a two-wheeler brake caliper.",
+    "opens": "Hydraulic disc brake calipers for Indian scooters and motorcycles.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we signed a Technical Collaboration Agreement, or a TCA, with a global brake system supplier for designing and developing a two-wheeler brake caliper for some of our customers."
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "technology_tie_up",
+    "with": "A Japanese gear shifter company",
+    "what": "A technology tie-up for gear shifters.",
+    "opens": "Selling a complete shifter system alongside shifter cables.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have also signed a technology tie-up with a Japanese company for gear shifters."
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "partnership",
+    "with": "Ultraviolette, with support from Qualcomm and Quectel",
+    "what": "Joint development of an advanced TFT cluster for an electric motorcycle.",
+    "opens": "High-value, premium connected clusters.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are very happy to develop this jointly with Ultraviolette and also with the support of Qualcomm and Quectel."
+   },
+   {
+    "date": "2026-11-12",
+    "kind": "partnership",
+    "with": "A seating Tier-1 supplier",
+    "what": "Jointly showing actuation technology to Indian car makers.",
+    "opens": "Seat actuation business in Indian passenger cars.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "This, again, we are doing along with the tier 1, who is again a very strong seating supplier."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "Amplus Green Power / Amplus Energy Solutions",
+    "what": "A captive solar power purchase agreement and an equity investment of ₹38.4 lakh.",
+    "opens": "Lower electricity costs at its Uttar Pradesh plants.",
+    "value_cr": 0.384,
+    "doc": "F028",
+    "quote": "The arrangement is expected to reduce the cost of electricity consumed at the Company’s manufacturing facilities in Uttar Pradesh and increase the share of renewable energy in its power consumption, thereby supporting its sustainability objectives."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Lower GST rates lifted Indian vehicle demand by more than 20%, although management expects a higher base to slow growth in the second half.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you all know, the sector grew at 20%+, thanks to the lower GST regime as compared to last year same period."
+   },
+   {
+    "condition": "Commodity and interest-rate inflation linked to the Middle East conflict is raising costs for GCM.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "GCM continues to face inflationary pressures, with commodity prices going up, rates still being high."
+   },
+   {
+    "condition": "Electronic component prices have risen sharply, squeezing SED margins until customers agree to price increases.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This is primarily because of significant component cost increases."
+   },
+   {
+    "condition": "A major halogen lamp maker has gone insolvent, sending its customers to Suprajit.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now with a major halogen supplier going insolvent, I think our last man standing strategy is playing out well."
+   },
+   {
+    "condition": "China's curbs on rare-earth magnet exports pushed vehicle makers to Suprajit's rare-earth-free throttle.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "This is all because of the rare earth curbs that were put on India, and we had developed a rare earth-free throttle."
+   }
+  ],
+  "summary": "Suprajit remains mainly a cable maker: global and India cables are about 86% of H1 FY27 sales. Its clearest new growth engine is the SED electronics division (digital clusters and electronic throttles), which grew about 50% to ₹107 crore in H1 FY27, about 4.9% of sales, and is getting a much larger factory. On current trends SED could plausibly reach 5–10% of group sales in three years, but its margin of about 8–9% is below the group's 12% until component cost increases are passed on. Braking systems (CBS, a first EV drum brake, exported parking brakes, with hydraulic brakes and ABS in testing), quieter actuators, shifter systems with Japanese partners, telematics and sunroof cables are all real steps but are small or undisclosed, so they cannot be sized. Commercially, the business is being driven by new customers rather than new products: the leading Chinese EV maker (20–22 projects), the largest U.S. retailer for lamps, and May 2026 GCM contract wins worth about US$12 million a year (US$75 million over their life, about ₹637 crore at 85 rupees per US$). Still unproven are whether SED margins recover, whether hydraulic brakes and ABS win vehicle-maker approvals, and whether actuator and shifter work turns into sizeable revenue.",
+  "nothing_new_because": null
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## VOLTAS — Voltas Ltd.
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Managing Director** | Mukundan Menon C.P. (retirement; last day 2027-05-24) | Jayant Balan (internal; from 2027-05-25) | announced, not yet effective | 2026-11-06 |
 
-- **Why Mukundan Menon C.P. is leaving, in the filing's words:** “will complete his tenure as Managing Director on 24th May, 2027 and retire from the services of the Company on that date in line with the Tata Group's retirement policy for Executive Directors”
-- In the documents: “As part of a planned succession process, the Board, based on the recommendation of the Nomination and Remuneration Committee, has approved the appointment of Mr. Jayant Balan (DIN: 03480708), currently Head - Room Air Conditioner Business, as an Additional Director and Managing Director of the Company for a term of five years commencing from 25th May, 2027, subject to the approval of the shareholders.” — [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026165554_02SE_Directorssigned.pdf) · [2026-11-06 Retirement](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171132_02SE_Directorssigned.pdf) · [2026-11-06 Retirement](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171317_02SE_Directorssigned.pdf) · +1 more
+- **Why Mukundan Menon C.P. is leaving, in the filing's words:** “will complete his tenure as Managing Director on 24th May, 2027 and retire from the services of the Company on that date in line with the Tata Group’s retirement policy for Executive Directors”
+- In the documents: “Mr. Mukundan Menon C.P. (DIN: 09177076), Managing Director of the Company, will complete his tenure as Managing Director on 24th May, 2027 and retire from the services of the Company on that date in line with the Tata Group’s retirement policy for Executive Directors.” — [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026165554_02SE_Directorssigned.pdf) · [2026-11-06 Retirement](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171132_02SE_Directorssigned.pdf) · [2026-11-06 Retirement](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171317_02SE_Directorssigned.pdf) · +1 more
 
 *All 6 filing(s) read for the seats:* [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026165554_02SE_Directorssigned.pdf) · [2026-11-06 Retirement](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171132_02SE_Directorssigned.pdf) · [2026-11-06 Retirement](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171317_02SE_Directorssigned.pdf) · [2026-11-06 Appointment](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171534_02SE_Directorssigned.pdf) · [2026-11-06 Appointment](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026171832_02SE_Directorssigned.pdf) · [2026-11-06 Appointment](https://nsearchives.nseindia.com/corporate/VOLTAS_RB_06112026172057_02SE_Directorssigned.pdf)
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/VOLTAS.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,115.40 on 2026-11-05 (the close before) → ₹1,215.50 on 2026-11-26: **+9.0%**; Nifty 500 +3.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Mukundan Menon C.P.** — Managing Director, date of taking the seat not on file.
@@ -63,11 +61,11 @@ The filing's own profile: “Mr. Jayant Balan is a Mechanical Engineer and PGDM 
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Head – Room Air Conditioner Business and Managing Director Designate | Voltas Limited (VOLTAS) | 2026 | 2027 |
-| Head – Room Air Conditioner Business | Voltas Limited (VOLTAS) | 2026 | 2026 |
-| CEO | Voltbek Home Appliances Private Limited | 2019 | 2026 |
+| Tata Administrative Service | Tata Group (Tata Administrative Service) | 1999 | 2001 |
 | leadership roles across manufacturing, supply chain, strategy, international operations, and consumer durables | Voltas Limited (VOLTAS) | 2001 | — |
-| Tata Administrative Service | Tata Group | 1999 | 2001 |
+| CEO | Voltbek Home Appliances Private Limited | 2019 | 2026 |
+| Head – Room Air Conditioner Business | Voltas Limited (VOLTAS) | 2026 | — |
+| Head – Room Air Conditioner Business and Managing Director Designate | Voltas Limited (VOLTAS) | 2026 | 2027 |
 
 ### 5. On the calls
 

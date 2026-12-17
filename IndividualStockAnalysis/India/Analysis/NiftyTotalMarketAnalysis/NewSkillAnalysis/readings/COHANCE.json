@@ -1,0 +1,822 @@
+{
+ "symbol": "COHANCE",
+ "stamp": "5cf55ff6c91b7c1a70f49047220fb768",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:34",
+ "usage": {
+  "input": 117239,
+  "output": 14453,
+  "seconds": 112
+ },
+ "cost_usd": 0.758016,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2062.58,
+   "sales_prev_ttm_cr": 2621.5299999999997,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 476.65,
+   "sales_growth_latest_quarter": -0.14205230664002744,
+   "opm_pct": 7.42,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 401
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855450",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736938",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625701",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536890",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447951",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-07",
+    "title": "Investor presentation",
+    "doc_id": "106852553",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727024",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Cohance Lifesciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440074",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459459",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Management — appointment of Senior Management Personnel",
+    "doc_id": "106462091",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Updates — 'Intimation of change in website address of the Company'.",
+    "doc_id": "106467732",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — ''Machine Readable Form of Financial Results\".",
+    "doc_id": "106468519",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Mr. Sunil Kumar Singh, Chief Quality officer as Senior Management Personnel of the company w.e.f. January 19, 2026.",
+    "doc_id": "106501477",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Resignation — resignation of Mr Kundan Kumar Jha as Company Secretary & Compliance Officer of the Company w.e.f. close of business hours on February 04, 2026.",
+    "doc_id": "106516605",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — USFDA announcement.",
+    "doc_id": "106519020",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — additional information on USFDA announcement",
+    "doc_id": "106524406",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Cohance Lifesciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532061",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — Appointment of Mr Sisir K. Mishra as Company Secretary & Compliance Officer of the company w.e.f. April 09, 2026.",
+    "doc_id": "106575034",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026.",
+    "doc_id": "106600652",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Press Release\".",
+    "doc_id": "106600656",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Brief profile of Mr. Umang Vohra, Chairman and Group CEO",
+    "doc_id": "106601055",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106601651",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Cohance Lifesciences Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618904",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Resignation — Resignation of Himanshu Agarwal as Executive Director and Chief Financial Officer of the company w.e.f. September 13, 2026.",
+    "doc_id": "106666056",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106667025",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — allotment of Equity Shares pursuant to exercise of Stock Options and grant of Stock Options to certain eligible employees of the Company",
+    "doc_id": "106708778",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Cohance Lifesciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726905",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release\".",
+    "doc_id": "106727008",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Completion of USFDA Inspection",
+    "doc_id": "106727155",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Integrated Annual Report 2026",
+    "doc_id": "106757974",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — submission of BRSR",
+    "doc_id": "106757975",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Press Release \".",
+    "doc_id": "106768811",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Completion of USFDA Inspection",
+    "doc_id": "106770841",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784808",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Completion of USFDA Inspection'.",
+    "doc_id": "106785840",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — ESG Rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106808352",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Appointment — Appointment of Mr Abhimanyu Ojha as Chief Financial Officer of the company w.e.f. October 12, 2026.",
+    "doc_id": "106813111",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — grant of Stock Options to certain eligible employees of the Company",
+    "doc_id": "106813315",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106814999",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106849230",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Grant of Stock Options to Certain Eligible Employees of the Company and Allotment of Equity Shares Pursuant to Exercise of Stock Options",
+    "doc_id": "106849900",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Cohance Lifesciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106851084",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press Release\".",
+    "doc_id": "106851172",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — update on USFDA Inspection for Company s Pashamylaram Manufacturing Facility",
+    "doc_id": "106852034",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868079",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — Change in Corporate office address of the Company's Registrar and Share Transfer Agent.",
+    "doc_id": "106874266",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — ESG Ratings by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106875556",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Revocation of TGPCB closure directions for the Company s manufacturing site at Suryapet",
+    "doc_id": "106881842",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Cohance Lifesciences (formerly Suven Pharmaceuticals) makes chemistry for global drug innovators, generic drug makers and agrochemical and materials companies. It reports three segments. API+ covers niche generic active ingredients, controlled substances, pellets and formulations, and made 56% of Q2 FY27 revenue and 59% of H1 FY27. Pharma CDMO is contract development and manufacturing of small-molecule intermediates and starting materials, ADC payload-linkers and bioconjugation through NJ Bio in the US, and oligonucleotide building blocks through Sapala; it made 35% of Q2 revenue and 33% of H1. Specialty Chemicals covers agrochemical CDMO and performance materials such as photochromic coatings and OLED intermediates, and made 9% of Q2 revenue and 8% of H1. Sales are falling: ₹2,063 crore in the last four quarters against ₹2,622 crore in the four before, and Q2 FY27 revenue of ₹477 crore was down 14.2% year on year. Q2 adjusted EBITDA margin was 9.6%, against 23.2% a year earlier.",
+  "new": [
+   {
+    "name": "Integrated nucleic-acid (oligonucleotide building block) business around Sapala",
+    "kind": "business_line",
+    "what": "Sapala makes specialised nucleosides, amidites and other building blocks for oligonucleotide and mRNA drugs. Cohance bought 67.5% of it in July 2024 and has now agreed a path to full ownership by FY30, with Sapala's founder leading one combined nucleic-acid business. A new cGMP amidites facility at Nacharam is complete and product qualification has started. It is the fastest-growing part of the group and management calls it highly profitable.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Acquired a 67.5% stake in July 2024; integration into one nucleic-acid business announced in August 2026",
+    "numbers": {
+     "revenue_cr": 27.4,
+     "revenue_period": "Q1 FY27 (quarter to June 2026)",
+     "share_of_sales_pct": 6.5,
+     "growth_pct": 33.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Executive Chairman (Aug 2026): this business has \"a solid chance, in 3to 4years of almost doubling\"; this was explicitly not a strategic-plan target",
+     "market": "Merchant amidite market ~US$1 bn (2025) to ~US$2 bn (2030–31E); therapeutic oligo CDMO market ~US$3 bn growing ~20% a year"
+    },
+    "numbers_note": "Revenue is INR 274 million = ₹27.4 crore for Q1 FY27. The 6.5% share is 274/4,223 of Q1 consolidated revenue. Growth of 33.6% is Q2 FY27 year on year (83% in H1; 2.5x in Q1). Sapala's Q2 revenue in rupees is not stated. The original 2024 stake cost ₹258 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Sapala was about 6.5% of Q1 FY27 revenue (₹27.4 crore of ₹422 crore). Management says it could almost double in 3–4 years. That would take it towards 10% or more if the rest of the group stayed flat, but less if the group recovers as guided.",
+    "earnings_effect": "Higher margin than the group. Management calls it a fast-growing and highly profitable business that maintained a strong EBITDA margin, and it partly offset gross-margin pressure in Q2.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Sapala added revenue of INR274 million, a growth of 2.5x year-on-year, while maintaining a strong EBITDA margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sapala, on the oligo, maintained strong momentum, growing 33.6% year-on-year in Q2 and 83% in H1."
+     },
+     {
+      "doc": "T2",
+      "quote": "I actually see that in 3years or so that this business and whatever we have has a solid chance, in 3to 4years of almost doubling and growing significantly faster than this, right?"
+     }
+    ],
+    "watch": "Growth depends on a small number of customer programmes, including phase-III supplies that did not contribute in Q2. The cost and timing of buying the rest of Sapala are not stated."
+   },
+   {
+    "name": "Integrated ADC platform: payload-linkers in India plus NJ Bio bioconjugation in the US",
+    "kind": "technology",
+    "what": "Cohance supplies payloads and payload-linkers for antibody-drug conjugates from India and has added MMAE and exatecan-based payloads. Through NJ Bio in Princeton it offers bioconjugation and development services. It has put US$10 million into NJ Bio, partly for a cGMP bioconjugation expansion due for commercial availability by early FY28. NJ Bio delivered two ADC GMP campaigns in Q2 but is loss-making, and it has been reorganised with the aim of reaching breakeven.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "NJ Bio investment in December 2024; US$10 million CCPS funding approved December 2025 and remitted September 2026",
+    "numbers": {
+     "revenue_cr": 35.0,
+     "revenue_period": "NJ Bio, Q1 FY27",
+     "share_of_sales_pct": 8.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 85.0,
+     "target": "\"a clear objective of moving the business to breakeven\"; bioconjugation capacity \"on track for commercial availability by early FY2028\"",
+     "market": "ADC market US$18.6 bn (2025) to US$68.0 bn (2034E), 14.8%+ CAGR"
+    },
+    "numbers_note": "NJ Bio Q1 FY27 revenue is INR 350 million = ₹35.0 crore, which is 8.3% of Q1 consolidated revenue (350/4,223); its adjusted EBITDA loss was ₹32.8 crore. Capex is US$10 million converted at 85 per US$ (no rate given), and covers NJ Bio growth initiatives including capex. Niche technologies (ADC plus oligo) were 13.7% of Q2 revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "NJ Bio alone was about 8.3% of Q1 FY27 revenue, and ADC plus oligo together were 13.7% of Q2 revenue. No revenue target is stated, so the band assumes the ADC side stays around its current share while new capacity arrives in early FY28.",
+    "earnings_effect": "Currently a heavy drag. NJ Bio lost ₹32.8 crore at EBITDA in Q1 FY27, and management says it weighs significantly on consolidated profitability until revenue conversion improves. Management also says subsidiary restructuring costs were limited in Q2 and are not expected in H2.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "NJ Bio, by comparison, reported revenue of INR350 million, lower than the corresponding period last year and below our internal expectations. It recorded an adjusted EBITDA loss of INR328 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our bioconjugation capacity expansion remains on track for commercial availability by early FY2028, further strengthening our end-to-end ADC offering."
+     },
+     {
+      "doc": "T2",
+      "quote": "The recent products added to our portfolio, namely MMAE and Exatecan, are receiving good traction from a market welcoming alternative to Chinese suppliers."
+     }
+    ],
+    "watch": "NJ Bio depends on biotech funding and contract renewals, and customer destocking in two commercial ADC programmes hurt H1. It is unproven that it can reach breakeven."
+   },
+   {
+    "name": "Aruka – proprietary ADC drug-development platform",
+    "kind": "acquisition",
+    "what": "Cohance agreed a US$5 million equity investment to take Aruka, previously linked to NJ Bio, as a direct subsidiary: 65% owned directly by Cohance and 25% by NJ Bio. Aruka has its own ADC platform and drug pipeline. The stated aim is to pursue co-development, licensing and other collaborations. This moves Cohance towards owning drug intellectual property rather than only providing services.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced 3 September 2026; completion expected by end of September 2026, subject to agreements and approvals",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 42.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$5 million converted at 85 per US$ (no rate given). The amount funds the buyout of other shareholders and noteholders plus working capital. The documents do not confirm that completion has happened.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, pipeline value or licensing terms are given, so nothing can be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Aruka will become Cohance’s direct subsidiary. The investment consolidates control of Aruka’s proprietary ADC platform, positioning it to pursue co-development, licensing and other collaborations with pharmaceutical and biotechnology partners as its pipeline progresses."
+     },
+     {
+      "doc": "F025",
+      "quote": "Following completion and Dr. Jain’s upfront equity grant, Aruka will be owned 65% directly by Cohance, 25% by NJ Bio and 10% by Dr. Jain."
+     }
+    ],
+    "watch": "Early-stage drug development may produce no revenue for years, and no deal or partner is named."
+   },
+   {
+    "name": "API lifecycle-management supply to European innovators",
+    "kind": "customer_class",
+    "what": "The API+ business is moving beyond generic APIs to supply big-pharma innovators with APIs for products that are off-patent or about to go off-patent. The first validation quantity has been shipped to one European big pharma, with commercial supply in FY28. A dedicated block has been approved for another innovator. Two more of three European innovators have reached sampling stage.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Validation shipment in Q3 FY26 (reported February 2026); sampling with two of three innovators reported November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"the commercial for this product will get materialized in FY '28\"; monetisation typically 18–36 months after sampling",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume figures are given for these programmes.",
+    "earnings_effect": "Management says innovator pricing is a slight premium to generics, with a better margin profile and more predictability.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last quarter, we highlighted progress with three innovator pharma companies on the life cycle management solutions. We have now advanced to sampling stage with two of them."
+     },
+     {
+      "doc": "T4",
+      "quote": "Happy to share that we shipped the first validation quantity in the last quarter to the customer and the commercial for this product will get materialized in FY '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is the reason for going after in a dedicated manner towards these kind of opportunities because these provide a better margin profile, at the same time, a higher degree of predictability."
+     }
+    ],
+    "watch": "Each programme must still pass validation, customer filings and approvals, so revenue is 18–36 months away and unquantified."
+   },
+   {
+    "name": "Innovator-led agrochemical programmes with new Japanese customers and a new active ingredient",
+    "kind": "customer_class",
+    "what": "Specialty Chemicals is shifting from a few mature generic-pressured crop-protection molecules towards innovator programmes. Commercial manufacture and first dispatches have begun for a crop-protection programme with two new Japanese innovators. A new active ingredient with an existing innovator is in registration, with launch expected from H2 CY2028.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Japanese customer onboarded by February 2026; initial dispatches reported November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"two new product launch qualification per annum\"; from FY28 \"a sustained trajectory of double-digit growth\" for the portfolio",
+     "market": null
+    },
+    "numbers_note": "The whole Specialty Chemicals segment was ₹41.7 crore in Q2 FY27, down 40.6% year on year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for the new programmes. The whole segment is only 8–9% of sales and is expected to decline in FY27.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Commercial manufacture and initial dispatches have begun for a crop protection program with two new Japanese innovators. Registration progress for new AI with an existing innovator is progressing according to plan, and we are expecting commercial launch from H2CY2028."
+     },
+     {
+      "doc": "T2",
+      "quote": "From FY28 onwards, we believe this portfolio can support a sustained trajectory of double-digit growth, subject to customer qualification and regulatory timelines."
+     }
+    ],
+    "watch": "Management says the new programmes will not offset legacy agrochemical declines in the near term, and the guidance was already cut from flat to a decline for FY27."
+   },
+   {
+    "name": "Electronic, semiconductor and deuterated OLED chemistries",
+    "kind": "product",
+    "what": "Performance Chemicals is applying its chemistry to materials used in semiconductor processing and other electronic applications. A first deuterated-material programme with a global OLED customer has started. Semiconductor work is at early-discussion stage.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Semiconductor work mentioned from February 2026; deuterated programme commenced by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continue to develop opportunities in OLED and electronic-related chemistries, including early discussion around semiconductor applications."
+     },
+     {
+      "doc": "P2",
+      "quote": "The first deuterated-material programme with a global OLED customer has commenced."
+     }
+    ],
+    "watch": "These are early-stage evaluations that management says will take time to scale."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Three significant lateral programmes: two commercial patent-protected small molecules (registered starting materials) and one phase III programme, with first deliveries in Q4 FY27 or Q1 FY28",
+    "customer": "Large global pharmaceutical customers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "During Q2, we also secured three significant lateral programmes from large global pharmaceutical customers, two commercial programs, and one phase III program."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Restocking order for a commercial molecule hit by destocking in FY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "For one commercial molecule that faced destocking last year, we have now received the restocking order, providing meaningful delivery visibility for Q4 FY27 and FY28."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Multiple reload orders across existing commercial programmes",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have received multiple reload orders across existing commercial programs, providing better visibility into Q3 and Q4, as well as next year."
+   },
+   {
+    "date": "2026-05-12",
+    "what": "Four commercial orders for key starting materials for a newly approved drug, for delivery in Q2–Q3 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "we have received four commercial orders for four key starting materials with regard to one of the commercial drugs, right?"
+   },
+   {
+    "date": "2026-02-12",
+    "what": "Commercial KSM opportunity with a Western CDMO, with supplies from H2 FY27",
+    "customer": "A Western CDMO",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "we have secured a commercial KSM opportunity with a Western CDMO, with commercial supplies expected to commence from the second half of FY '27."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Crop-protection programme with two new Japanese innovators in commercial manufacture",
+    "customer": "Two Japanese agrochemical innovators",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Commercial manufacture and initial dispatches have begun for a crop protection program with two new Japanese innovators."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Customised ADC payload programme in scale-up",
+    "customer": "A large pharmaceutical customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We are also progressing a customized payload program for a large pharmaceutical customer through scale-up, which could generate higher potential in the coming fiscal year."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Significant nucleic-acid building block order executed by Sapala",
+    "customer": "A European clinical-stage biotechnology company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "A significant order has been executed for a European clinical-stage biotechnology company."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Biotech customer moved Cohance from KSM to API supply in a phase 2 programme",
+    "customer": "An existing biotech customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During the quarter, we made further progress in moving up the value chain with an existing biotech customer expanding our participation in a Phase 2 program from the supply of a KSM to an API order."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Formulations supply agreement for selected Middle Eastern markets",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We finalized a supply agreement covering selected Middle Eastern markets."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-03",
+    "kind": "acquisition",
+    "with": "Aruka (ADC platform company linked to NJ Bio; founder Dr. Naresh Jain)",
+    "what": "A US$5 million equity investment (about ₹42.5 crore at 85 per US$, no rate given) to make Aruka a 65%-owned direct subsidiary",
+    "opens": "A proprietary ADC drug-development platform with scope for co-development and licensing",
+    "value_cr": 42.5,
+    "doc": "F025",
+    "quote": "Cohance’s USD 5 million equity investment will fund the buyout of other existing shareholders and convertible noteholders along with working capital."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "acquisition",
+    "with": "Sapala Organics (Dr. P.Y. Reddy)",
+    "what": "Agreed path to full ownership of the 67.5%-owned oligonucleotide building-block subsidiary by FY30",
+    "opens": "Full control of an integrated nucleic-acid business covering chemistry, development, manufacturing and commercial supply",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Alongside this, we have also agreed to a clear path to ownership of Sapala, fast-growing and highly profitable business by FY30."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "Three European innovator pharma companies (two new, one existing)",
+    "what": "API lifecycle-management supply programmes, two now at sampling stage",
+    "opens": "Premium-priced, more predictable innovator API supply",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Last quarter, we highlighted progress with three innovator pharma companies on the life cycle management solutions. We have now advanced to sampling stage with two of them."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "An existing agrochemical innovator",
+    "what": "Registration of a new active ingredient with commercial launch expected from H2 CY2028",
+    "opens": "Supply of a patented active ingredient rather than mature generic molecules",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Registration progress for new AI with an existing innovator is progressing according to plan, and we are expecting commercial launch from H2CY2028."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Innovators are diversifying supply away from China, which is lifting late-stage RFQs to Indian CDMOs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The first one is the geopolitical situation where we see large pharmaceutical companies and also biotech trying to diversify their supply, and that are coming more to India to shop for R&D support and manufacturing support."
+   },
+   {
+    "condition": "Chinese generic pressure on mature agrochemical products",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Given the performance of legacy Agrochemical products and the continuing generic pressure, we now expect Specialty Chemical revenue to decline year-on-year in FY27."
+   },
+   {
+    "condition": "Higher raw-material and logistics costs linked to the Middle East situation",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On profitability, higher raw material prices affected select API products during the quarter."
+   },
+   {
+    "condition": "Patent expiry of two mature commercial small molecules the company supplies",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "which means that two of our small molecule KSM are essentially becoming generics in the next one to two years?"
+   },
+   {
+    "condition": "Biotech funding environment improving after a slowdown that hurt NJ Bio",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "With the broader funding environment improving, alongside better momentum in the development pipeline and order activity, our focus is on improving utilization and operating performance at NJ Bio, with a clear objective of moving the business to breakeven."
+   }
+  ],
+  "summary": "The genuinely new parts of Cohance are its niche-technology businesses: oligonucleotide building blocks through Sapala and an integrated ADC payload-to-bioconjugation offering through NJ Bio. Together these made 13.7% of Q2 FY27 revenue. Sapala (₹27.4 crore in Q1 FY27, about 6.5% of sales) is scaling fast and is profitable. Management says it could almost double in 3–4 years, which would make it a 5–10% (possibly higher) contributor. The ADC side (NJ Bio ₹35 crore in Q1, about 8% of sales) is loss-making, with an EBITDA loss of ₹32.8 crore in Q1. It is being restructured towards breakeven, with new US bioconjugation capacity due by early FY28 and a newly consolidated ADC drug-platform company, Aruka, whose value is not sized. Smaller adjacent efforts are unquantified: API lifecycle supply to European innovators (commercial from FY28), new Japanese agrochemical customers and a new active ingredient (launch H2 CY2028), and early semiconductor and deuterated OLED chemistries. Against this, the core is shrinking: sales fell from ₹2,622 crore to ₹2,063 crore, and Q2 EBITDA margin was about 10% against 23% a year earlier. Management guides only to year-on-year growth in H2 FY27 and gives no revenue targets. What remains unproven is whether NJ Bio can stop losing money, how quickly the new small-molecule and innovator wins convert to revenue, and whether there are setbacks such as the Suryapet closure (revoked for three months on 8 December 2026) or pending FDA classification at Jaggayyapeta.",
+  "nothing_new_because": null
+ }
+}

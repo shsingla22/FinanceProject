@@ -1,0 +1,937 @@
+{
+ "symbol": "SWSOLAR",
+ "stamp": "3db6d3a3dbdeada49178beab4a79c521",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:27:46",
+ "usage": {
+  "input": 109078,
+  "output": 14166,
+  "seconds": 113
+ },
+ "cost_usd": 0.719632,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7156.0,
+   "sales_prev_ttm_cr": 7867.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1528.0,
+   "sales_growth_latest_quarter": -0.12635791881074898,
+   "opm_pct": 3.7,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 912
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826083",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709443",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605997",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506200",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106819264",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700356",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"SWREL Wins Second South African Project This Fiscal Valued At approx. INR 1,313 crore\".",
+    "doc_id": "106455496",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106457460",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Updates — 'Update on the Indemnity Agreement entered into between Sterling and Wilson Renewable Energy Limited, Shapoorji Pallonji and Company Private Limited, Khurshed Yazdi Daruvala and Reliance New Energy Limited'.",
+    "doc_id": "106457685",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"SWREL announces marquee orders worth approx. INR 1,381 cr from Adani Green Energy\".",
+    "doc_id": "106457796",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — incorporation of Step-down Subsidiary Company",
+    "doc_id": "106460364",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106461176",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106465267",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106466256",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106468418",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106472992",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on ongoing material litigation(s) or dispute(s)",
+    "doc_id": "106473244",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Assistant Commissioner of CGST Jaipur towards shortfall of tax",
+    "doc_id": "106476521",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Assistant Commissioner, CGST, Jaipur, Rajasthan towards mismatch of input tax",
+    "doc_id": "106476528",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed by Deputy Commissioner of State Taxes Audit V Mumbai",
+    "doc_id": "106484562",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — orders passed by Deputy Commissioner SGST Gautambuddha Nagar Noida Uttar Pradesh",
+    "doc_id": "106484564",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106486353",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Sterling and Wilson Renewable Energy Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498058",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Appointment — Appointment of Mr Rajesh Mittal as Other of the company w.e.f. January 20, 2026.",
+    "doc_id": "106498072",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Press Release on the Unaudited Consolidated and Standalone Financial Results of Sterling and Wilson Renewable Energy Limited for the quarter and nine months ended December 31,2025\".",
+    "doc_id": "106498192",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Action(s) initiated or orders passed — order has been issued by Assistant Commissioner, CGST, Bhuj Gujarat to recover the excess payment of refund of Rs. 1.85 Crore plus interest and equivalent amount of penalty",
+    "doc_id": "106513996",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Update on the Indemnity claim dues from Shapoorji Pallonji and Company PrivateLimited'.",
+    "doc_id": "106514892",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) and subject to the provisions of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 (collectively referred to as SEBI Regulations ) and in accordance with Sterling and Wilson Renewable Energy Limited - Employee Stock Option Plan introduced in 20",
+    "doc_id": "106538278",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) initiated or orders passed — order has been issued by The Assistant Commissioner of State Tax, Mumbai, Maharashtra by disallowing input tax credit on certain transactions for the financial year April 2019 to March 2020 and demanded tax ,interest and penalty aggregating to INR 62.93 Lakhs",
+    "doc_id": "106546717",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — Sterling and Wilson Renewable Energy Limited has informed the Exchange that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors of the Company on February 27, 2026 have approved the appointment of Mr. Mohammed Tariq, Senior Vice President- EPC (Domestic- Execution) as a Senior Management Personnel ( SMP ) of the Company.",
+    "doc_id": "106546754",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551716",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Sterling and Wilson Renewable Energy Limited has informed the Exchange that the Office of the Commissioner of State Tax, Maharashtra, has initiated a search under the Maharashtra Goods and Services Tax, 2017 at the corporate office of the Company in Mumbai on March 09, 2026. The Company is cooperating with the officials and is responding to all the clarifications and details sought by them. This h",
+    "doc_id": "106553702",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — officials of the Commissioner of State Tax, Maharashtra concluded their visit on March 13, 2026",
+    "doc_id": "106557112",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — orders passed by Assistant Commissioner of CGST department Navi Mumbai disallowing input tax credit on certain transactions with a vendor for the period of April 2019 to March 2020 and April 2020 to March 2021 and demanded tax and penalty aggregating approx INR 53.40 Lakhs",
+    "doc_id": "106575962",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — Sterling and Wilson Renewable Energy Limited has informed the Exchange the order has been issued by Superintendent, CGST, Vidhyadhar Nagar, Jaipur, Rajasthan by disallowing input tax credit for the period April 2019 to March 2020 and demanded tax and penalty aggregating to INR 26.38 Lakhs",
+    "doc_id": "106577236",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Sterling and Wilson Renewable Energy Limited has informed the Exchange that In continuation to our disclosures dated September 22, 2025 and November 29, 2025 and pursuant to Regulation 30 read with Para B of Part A of Schedule III of the SEBI Listing Regulations, we would like to inform that the Sterling and Wilson Solar Solutions Inc., (wholly owned step-down subsidiary of the Company) made all t",
+    "doc_id": "106579487",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"SWREL receives New Domestic Orders worth approx INR 3,550 Crore\".",
+    "doc_id": "106593770",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106596445",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Sterling and Wilson Renewable Energy Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598032",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Appointment — Appointment of Mr. Ajit D Nair as Internal Auditor of the company w.e.f. April 23, 2026 Until his association as an employee with the Company",
+    "doc_id": "106598038",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Press Release on the Audited Consolidated and Standalone Audited Financial Results of Sterling and Wilson Renewable Energy Limited for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106598042",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr Vikas Gulati as Senior Management Personnel of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106641938",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — letter sent to shareholders",
+    "doc_id": "106659267",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106659344",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Cessation — Cessation of Mr. Sunil Kumaran as SMP of the company w.e.f. Jun 19, 2026.",
+    "doc_id": "106668162",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Action(s) initiated or orders passed — Sterling and Wilson Renewable Energy Limited has informed the Exchange that Assistant Commissioner, CGST, Vijayawada, Andhra Pradesh, vide its order dated June 18, 2026 (received by the Company on June 26, 2026) has revised the demand pertaining to the shortfall in tax payment and mismatch of input tax credit for the period from April 2018 to March 2023. The revised demand aggregates to INR 2.97 c",
+    "doc_id": "106678638",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"SWREL JV secures a Landmark Project in Egypt\".",
+    "doc_id": "106679425",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106698467",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Sterling and Wilson Renewable Energy Limited has submitted to the Exchange, the Unaudited Consolidated and Standalone Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106699972",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Press Release on the Unaudited Consolidated and Standalone Financial Results of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106699995",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation — Resignation of Sandeep Mathew as Other of the company w.e.f. July 31, 2026.",
+    "doc_id": "106720070",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106720080",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on material litigation(s) or dispute(s) or the outcome impacting the Company",
+    "doc_id": "106778097",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Sterling and Wilson Renewable Energy secures prestigious domestic and international orders totaling over approx. INR 985 crore\".",
+    "doc_id": "106786963",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) initiated or orders passed — order issued by Additional Commissioner, CGST, Jaipur, Rajasthan",
+    "doc_id": "106787322",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Sterling and Wilson Renewable Energy Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818912",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Press Release on the Unaudited Consolidated and Standalone Financial Results of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106819031",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company.",
+    "doc_id": "106822442",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106823994",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106849565",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106856330",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106863784",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"SWREL bagged three domestic orders including L1 position for a marquee project with a combined value of more than INR 2050 crore \".",
+    "doc_id": "106868599",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Update on the Indemnity Agreement entered into between Sterling and Wilson Renewable Energy Limited ( Company ), Shapoorji Pallonji and Company Private Limited, Khurshed Yazdi Daruvala and Reliance New Energy Limited '.",
+    "doc_id": "106874757",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106876924",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — Submission of Notice sent to Equity Shareholders of the Company regarding transfer of Equity Shares to the Investor Education and Protection Fund.",
+    "doc_id": "106886537",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sterling and Wilson Renewable Energy designs, builds and commissions utility-scale solar power plants for developers in India and abroad. It does this either as full turnkey projects that include modules, or as balance-of-system work without modules. It also builds battery storage and floating solar projects, and runs an operations and maintenance (O&M) business for solar plants. Of FY26 revenue of INR 7,548 crore, domestic EPC was INR 5,836 crore (about 77%), international EPC INR 1,444 crore (about 19%) and O&M INR 268 crore (about 4%). In Q2 FY27 revenue was INR 1,527 crore: domestic EPC INR 1,366 crore, international EPC INR 62 crore and O&M INR 99 crore.",
+  "new": [
+   {
+    "name": "Battery energy storage (BESS) EPC",
+    "kind": "business_line",
+    "what": "The company is building a battery storage construction business next to its solar EPC work. It has won a 790 MWh standalone BESS project from Serentica (about INR 170 crore, with the batteries supplied by the client) and two 308 MWh turnkey BESS projects in South Africa. It is also building 600 MWh of storage inside the Egypt project. Management says storage will be part of most large solar tenders going forward, so this matters for future order intake.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The presentation says the company expanded into hybrid energy and energy storage in 2021. The larger BESS orders came in FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 300,
+     "order_value_cr": 170,
+     "capex_cr": null,
+     "target": "I'm expecting 20% order to come from the battery, rest will be from the solar.",
+     "market": "CRISIL expects 45 to 50 gigawatt hours to be commissioned in financial year 2027 and financial year 2028 alone"
+    },
+    "numbers_note": "The INR 300 crore battery order book is 'close to INR300 crores' as stated in April 2026 (T3). INR 170 crore is the Serentica order only. The value of the South Africa BESS order is not split out of the combined ~INR 985 crore September 2026 announcement.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "In April 2026 management expected about 20% of new orders to come from batteries. Against FY26 order inflow of INR 10,062 crore, that would be roughly INR 2,000 crore a year. However, the stated battery order book was only about INR 300 crore, about 4% of the INR 7,156 crore trailing sales. By October 2026 management also said it is being selective in BESS bids. A mid-single-digit share is the more grounded band.",
+    "earnings_effect": "Management says BESS margins are the same as solar: about 10% when the company does balance of system only, and about 8% when it also supplies the batteries. It also says battery-supply margins can be turbulent.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We won a 616-megawatt project in South Africa. It constitutes 2 battery storage projects of 308 megawatts each, on a turnkey basis from a leading Middle East based developer and repeat customer."
+     },
+     {
+      "doc": "T3",
+      "quote": "So on the conservative number, you can say that, let's say, in our new orders books, I'm expecting 20% order to come from the battery, rest will be from the solar."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are actively monitoring the BESS opportunities and are selective in bidding new BESS projects."
+     }
+    ],
+    "watch": "Battery prices rose in 2026, the domestic battery supply chain is immature, and customers want long performance warranties, so turnkey BESS work could squeeze margins."
+   },
+   {
+    "name": "Egypt entry via 50:50 JV with Hassan Allam (West Minya solar + storage)",
+    "kind": "geography",
+    "what": "In June 2026 the company's 50:50 joint venture with Hassan Allam Construction won the West Minya project in Egypt. The project is a 1,000 MW AC solar plant with 600 MWh of battery storage, worth about USD 560 million in total. The company's share is about INR 2,641 crore, roughly a third of a year's sales. Together with South African projects it forms an international order book of INR 5,538 crore, while international revenue was only INR 165 crore in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "June 2026 (contract signed). Notice to proceed has been received and work has started, according to the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 5538,
+     "order_value_cr": 2641,
+     "capex_cr": null,
+     "target": "We expect it to start contributing to revenue this year.",
+     "market": null
+    },
+    "numbers_note": "INR 2,641 crore is the company's stated share (~USD 280 million) of the USD 560 million project. INR 5,538 crore is the whole international order book (Egypt and South Africa) as of September 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The INR 2,641 crore share is to be executed over about 14 months, ending Q1-Q2 FY28. That is roughly 30-37% of the INR 7,156 crore trailing sales while it runs. Three years out, the international book (INR 5,538 crore, against FY26 international revenue of INR 1,444 crore) points to a 10-25% share if new wins replace it.",
+    "earnings_effect": "Management says the Minya margin on the overall turnkey wrap is more than 8%. It describes international margins as healthier than domestic ones; FY26 international EPC gross margin was 13.2% versus 8% in FY25.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is a 1,000-megawatt AC solar plant with 600-megawatt hours of storage worth about USD 560 million, which will execute through our 50-50 joint ventures with Hassan Allam Construction."
+     },
+     {
+      "doc": "P2",
+      "quote": "SWREL share of the project value is ~USD 280 mn (~INR 2,641 crore)"
+     },
+     {
+      "doc": "T1",
+      "quote": "Margin is a pretty good margin. So, we are around -- on the overall turnkey wrap, it is more than 8%."
+     }
+    ],
+    "watch": "International revenue fell from INR 929 crore to INR 165 crore in H1 FY27 because start dates slipped. The company has a history of losses and litigation on older overseas projects."
+   },
+   {
+    "name": "O&M business scaling, including third-party and overseas contracts",
+    "kind": "business_line",
+    "what": "The solar O&M portfolio has grown to 18.9 GW from 13.5 GW in March 2026. The growth comes from the company's own completed EPC projects plus third-party contracts, including a 900 MW Serentica order and a third-party contract in Saudi Arabia. Revenue is growing about 50% a year. It is a steady annuity stream with very low overheads.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Third-party O&M started in 2017 according to the presentation. Growth has accelerated since FY26.",
+    "numbers": {
+     "revenue_cr": 183,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 5,
+     "growth_pct": 48,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "O&M revenue, we expect in the current year should be more than INR400 crores.",
+     "market": null
+    },
+    "numbers_note": "The share of sales of about 5% is management's statement. Q2 FY27 O&M revenue was INR 99 crore of INR 1,527 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Guidance of more than INR 400 crore in FY27 is about 5.6% of the INR 7,156 crore trailing sales. The CFO says O&M may rise to up to 10% of revenue, with portfolio growth of 10-15% a year.",
+    "earnings_effect": "Gross margin is about 20%, against 8-10% for EPC. Overheads are minimal, so gross margin converts to EBITDA almost fully, making this mix-accretive to margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our portfolio has reached a record 18.9 gigawatts, up from 13.5 gigawatts in March. O&M revenue grew about 55% to INR99 crores in Q2 and 48% to INR183 crores in the first half."
+     },
+     {
+      "doc": "T1",
+      "quote": "I was telling in terms of revenue mix, as of now, it's around 5% of our overall revenue. Going forward, it may increase to up to 10%."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have got one third-party O&M business in Saudi Arabia last year."
+     }
+    ],
+    "watch": "O&M contracts carry availability and performance penalties; an Australian panel failure cut the O&M margin to about 18% in Q3 FY26."
+   },
+   {
+    "name": "Five-year framework agreement with Adani Green (Khavda)",
+    "kind": "customer_class",
+    "what": "In Q3 FY26 the company signed a multiyear strategic framework agreement with Adani Green Energy. Alongside it came a gigawatt-scale balance-of-system order at Khavda worth about INR 1,381 crore. The second-year request for quotation, for another 1.2 GW, arrived in October 2026. This gives a repeat, framework-based flow of large domestic orders.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26 (order announced 1 December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1381,
+     "capex_cr": null,
+     "target": "Minimum. 1 Gigawatt and more, right?",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "If about 1.2 GW worth roughly INR 1,381 crore comes each year, as management expects, it equals about 19% of the INR 7,156 crore trailing sales.",
+    "earnings_effect": "Management puts the margin at about INR 10 lakh per MW, around 10%, with no module price, land or transmission risk.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also took a meaningful step towards deepening our engagements by entering into a multiyear strategic partnership framework agreement with Adani Green Energy Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "So first year was around 1.2 gigawatts and the RFQ for the next 1.2 gigawatt has already come to us day before yesterday."
+     }
+    ],
+    "watch": "Further orders depend on performance on the first project and on Adani's annual awards; volumes are not contractually fixed in what the documents state."
+   },
+   {
+    "name": "Reliance (promoter) Kutch integrated solar-plus-storage hub",
+    "kind": "customer_class",
+    "what": "Reliance, which owns 40% of the company, is building a very large solar-plus-battery hub in Kutch, Gujarat. The company says it is working with Reliance on technical design and execution readiness, and expects to be the preferred EPC partner. No order has been received, and the timing has slipped repeatedly: it was expected by Q4 FY26, then in FY27, and is now said to be 'this quarter'.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Discussions referenced since at least January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Things will happen now this quarter for sure.",
+     "market": null
+    },
+    "numbers_note": "No value or scope is stated. Revenue guidance excludes Reliance.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no order value, volume or margin. It says only that it expects a 'large chunk' and that terms will be at arm's length.",
+    "earnings_effect": "Not stated. Management says Reliance orders would add mainly site costs, not head-office overheads.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are working closely with Reliance on technical design and execution readiness."
+     },
+     {
+      "doc": "T1",
+      "quote": "For sure. For sure, yes, ex Reliance."
+     }
+    ],
+    "watch": "Repeated timing slippage; scope, value and pricing are undisclosed, and Reliance may supply most materials itself."
+   },
+   {
+    "name": "Wind EPC",
+    "kind": "business_line",
+    "what": "The company moved into wind power EPC in 2025 and is executing one wind project for a client. Management expects a few more wind orders. Wind is included in the revenue guidance.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "2025, as the presentation's timeline states.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, revenue or target is given for wind.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Ventured into Wind EPC"
+     },
+     {
+      "doc": "T3",
+      "quote": "So we are doing one project for one of our clients and the project is on track."
+     }
+    ],
+    "watch": "Only one project is in hand and wind was not mentioned in the latest call."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-20",
+    "what": "New domestic orders",
+    "customer": null,
+    "value_cr": 3550,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Press Release – SWREL receives New Domestic Orders worth ~INR 3,550 Crore"
+   },
+   {
+    "date": "2026-06-29",
+    "what": "West Minya 1,000 MW AC solar + 600 MWh BESS in Egypt via 50:50 JV (company share)",
+    "customer": null,
+    "value_cr": 2641,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "SWREL share of the project value is ~USD 280 mn (~INR 2,641 crore)"
+   },
+   {
+    "date": "2026-11-23",
+    "what": "Three domestic orders including an L1 position for a marquee project",
+    "customer": null,
+    "value_cr": 2050,
+    "new_segment": false,
+    "doc": "F057",
+    "quote": "SWREL bagged three domestic orders including L1 position for a marquee project with a combined value of more than INR 2050 crore"
+   },
+   {
+    "date": "2025-12-01",
+    "what": "Balance-of-system package for three solar projects at Khavda",
+    "customer": "Adani Green Energy",
+    "value_cr": 1381,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "SWREL announces marquee orders worth ~INR 1,381 cr from Adani Green Energy"
+   },
+   {
+    "date": "2025-11-27",
+    "what": "Second South African solar project of FY26 (240 MW turnkey)",
+    "customer": null,
+    "value_cr": 1313,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "SWREL Wins Second South African Project This Fiscal Valued At ~INR 1,313 crore"
+   },
+   {
+    "date": "2026-09-22",
+    "what": "534 MW balance-of-system order in Rajasthan and 2 x 308 MWh turnkey BESS in South Africa",
+    "customer": null,
+    "value_cr": 985,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "Sterling and Wilson Renewable Energy secures prestigious domestic and international orders totaling over ~INR 985 crore"
+   },
+   {
+    "date": "2026-04-24",
+    "what": "1.2 GW DC turnkey solar project in Rajasthan (declared L1; awaiting notice to proceed)",
+    "customer": "Coal India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "During the fourth quarter, we bagged a prestigious new order from Coal India when we were declared L1 for 1.2 gigawatt DC turnkey project in Rajasthan."
+   },
+   {
+    "date": null,
+    "what": "790 MWh standalone battery storage project (battery supplied by client)",
+    "customer": "Serentica",
+    "value_cr": 170,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So this value is around INR170 crores."
+   },
+   {
+    "date": null,
+    "what": "900 MW third-party O&M contract",
+    "customer": "Serentica",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "bagged one order from the large IPP company, Serentica, for about 900-megawatt O&M order."
+   }
+  ],
+  "order_book": {
+   "value_cr": 12481,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our order book stood at INR12,481 crores, about 34% higher than a year ago and up from INR11,813 crores in March 2026."
+  },
+  "partnerships": [
+   {
+    "date": "2026-06",
+    "kind": "joint_venture",
+    "with": "Hassan Allam Construction",
+    "what": "50:50 JV executing the West Minya solar-plus-storage project in Egypt",
+    "opens": "Entry into Egypt and gigawatt-scale solar-plus-storage EPC in MENA",
+    "value_cr": 2641,
+    "doc": "T1",
+    "quote": "This is a 1,000-megawatt AC solar plant with 600-megawatt hours of storage worth about USD 560 million, which will execute through our 50-50 joint ventures with Hassan Allam Construction."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Adani Green Energy Limited",
+    "what": "Five-year strategic framework agreement for utility-scale EPC at Khavda",
+    "opens": "A recurring, framework-based flow of about 1 GW or more of domestic orders a year",
+    "value_cr": 1381,
+    "doc": "T4",
+    "quote": "We also took a meaningful step towards deepening our engagements by entering into a multiyear strategic partnership framework agreement with Adani Green Energy Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "ALMM-II requires modules made with Indian cells. Domestic cell capacity is only about 35 GW, so compliant modules are scarce and could raise project costs by 15-17%, and developers are delaying EPC awards.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Since June 2026, projects must use modules made with Indian cells as per ALMM-II."
+   },
+   {
+    "condition": "About 40-50 GW of awarded renewable capacity is waiting for signed power purchase agreements, and transmission limits in Rajasthan and Gujarat are delaying projects. This has held back notice to proceed on the Coal India and NTPC orders.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "About 40 to 50 gigawatts of awarded renewables capacity is still waiting for signed power purchase agreements."
+   },
+   {
+    "condition": "Low entry barriers and aggressive bidding by new players in reverse auctions have cut the company's domestic order wins and pressured margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Entry barriers in reverse auctions are low and some new players have bid at the prices we believe are tough to maintain margins and may not be sustainable."
+   },
+   {
+    "condition": "Battery storage is moving to large-scale deployment, and storage is planned to become mandatory with new solar and wind projects.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The government also plans to require storage at new solar and wind projects from July 2027."
+   },
+   {
+    "condition": "Green Energy Corridor Phase-III and new landowner compensation rules aim to ease transmission bottlenecks. Management notes these will take time to have an effect.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On 30th September 2026, the cabinet approved Green Energy Corridor Phase-III with an outlay of around INR1.86 lakh crores."
+   }
+  ],
+  "summary": "The company remains mainly a solar EPC contractor. What is new is a shift in the mix toward international turnkey work, battery storage, recurring O&M and framework-based customers. The biggest near-term item is the Egypt West Minya solar-plus-storage project through a 50:50 JV, with a company share of about INR 2,641 crore. Together with South African projects, it makes up an international order book of INR 5,538 crore, against H1 FY27 international revenue of just INR 165 crore. O&M is the clearest growth story already visible in the numbers: an 18.9 GW portfolio, H1 revenue up 48% to INR 183 crore, more than INR 400 crore guided for FY27 (about 5-6% of sales), possibly rising to 10%, at about 20% margins that convert almost fully to EBITDA. Battery storage EPC is at the first-orders stage, with only about INR 300 crore stated in the order book. The Adani framework could supply roughly INR 1,400 crore of orders a year, while the Reliance Kutch hub is still only talk, with no order or value disclosed. Execution has disappointed: trailing sales fell from INR 7,867 crore to INR 7,156 crore, and revenue-growth guidance was cut from 15% (April) to 10-15% (July) to around 10% (October). The guidance now rests on a heavy H2 that depends on delayed project starts, domestic power purchase agreement and transmission bottlenecks, and margin-squeezing competition.",
+  "nothing_new_because": null
+ }
+}

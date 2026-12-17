@@ -1,0 +1,765 @@
+{
+ "symbol": "NEWGEN",
+ "stamp": "a4d1469257186b59705a5c74f596bdcb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:32",
+ "usage": {
+  "input": 110886,
+  "output": 12932,
+  "seconds": 103
+ },
+ "cost_usd": 0.702184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1632.0,
+   "sales_prev_ttm_cr": 1533.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 422.0,
+   "sales_growth_latest_quarter": 0.052369077306733125,
+   "opm_pct": 26.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 712
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835314",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705061",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106610907",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106507478",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826271",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Technologies (UK) Limited, a wholly owned subsidiary of the Newgen Software Technologies Limited ( the Company ) incorporated in the UK, has executed a Master Service Agreement with a customer for Newgen Software licenses, AWS Managed Cloud Services and Implementation services for the Customer.",
+    "doc_id": "106448344",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Appointment — Appointment of Ms Shubhi Nigam as Non- Executive Director of the company w.e.f. November 26, 2025.",
+    "doc_id": "106454933",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106456190",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460179",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Bagging/Receiving of orders/contracts — This is with reference to our earlier disclosure dated 30th September 2025 regarding acceptance of a Letter of Award (LOA) for implementation of a Business Process Management Platform, received from an overseas entity situated in Kuwait, having a commercial value of KWD 1,736,052/- (Kuwaiti Dinars One Million Seven Hundred Thirty-Six Thousand Fifty-Two Only).This is to inform you that the entity h",
+    "doc_id": "106462118",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106468329",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Technologies Limited ( the Company ) has received and accepted a purchase order from a Customer for Supply, Installation, Customization and Maintenance of Digital Lending Platform. The aggregate commercial value of the aforesaid order is &#8377; 16.53 Cr (Rupees Sixteen Crore and Fifty-Three Lakh).",
+    "doc_id": "106468468",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Vivek Mani Tripathi designated as Senior Management Personnel of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484373",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Newgen Software Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502028",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Financial Results for the quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106502060",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Action(s) initiated or orders passed — Newgen Software Technologies Limited has informed the Exchange an update on previous disclosure dated 30th September 2025 regarding that Company received an adverse Judgement passed by Investment and trade Court in Qatar.",
+    "doc_id": "106508575",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Technologies L.L.C, a wholly owned subsidiary of the Newgen Software Technologies Limited ( the Company ) incorporated in the Dubai, has executed an Agreement with a customer for Newgen Software licenses, Implementation and support services. The aggregate value of the aforesaid Agreement is AED 5,309,103 (Five Million Three Hundred Nine Thousand One Hundred and Three UAE Dirhams On",
+    "doc_id": "106519548",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106546927",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106549158",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Technologies L.L.C, a wholly owned subsidiary of Newgen Software Technologies Limited ( the Company ) incorporated in Dubai, has executed an Agreement with the Customer for software license, implementation and product software support. The aggregate value of the aforesaid Order is USD 2.22 Million (US Dollars Two Million Two Hundred Twenty Thousand Only).",
+    "doc_id": "106557849",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576415",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106577088",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Ms.Kashish Daya Kapoor as Vice President Human Resource Department w.e.f. April 01, 2026.",
+    "doc_id": "106577539",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Action(s) initiated or orders passed — update on our disclosures dated 30th September 2025 and 27th January 2026 in relation to the adverse Judgement passed by Investment and trade Court in Qatar",
+    "doc_id": "106582641",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Newgen Software Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605276",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of Re-appointment of Internal Auditors as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106605331",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Re-appointed M/s Walker Chandiok & Co LLP, Chartered Accountants (Firm Registration No. 001076N/N500013) as Statutory Auditors of the Company for the second term of 5 (five) years",
+    "doc_id": "106605346",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release on Financial Results for the 4th quarter and year ended 31st March 2026\".",
+    "doc_id": "106605419",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the financial year ended 31st March 2026.",
+    "doc_id": "106609918",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Bagging/Receiving of orders/contracts — receiving of Material Order of Rs. 14.47 Cr.",
+    "doc_id": "106611968",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Resignation — Resignation of Mr Virender Jeet as Chief Executive Officer of the company w.e.f. August 31, 2026.",
+    "doc_id": "106658901",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106659423",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — about Business Responsibility and Sustainability Reporting (BRSR) for the Financial Year 2025-26",
+    "doc_id": "106679618",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — letter sent to Members providing web link of Annual Report for the financial year 2025-26.",
+    "doc_id": "106680112",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680243",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Indisposition and Unavailability of the Chairman & Managing Director",
+    "doc_id": "106680831",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106682269",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106682444",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 02, 2026.",
+    "doc_id": "106684416",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Appointment — Appointment of Mr. Tarun Nandwani as Chief Executive Officer and Key Managerial Personnel (KMP) of the Company for a period of 18 (eighteen) months, with effect from 01st August 2026 to 31st January 2028.",
+    "doc_id": "106684418",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — Newgen Software Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106699925",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Authorization Of Key Managerial Personnel To Determine Materiality Of Events Or Information",
+    "doc_id": "106699927",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Financial Results for the quarter ended 30th June 2026\".",
+    "doc_id": "106700027",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Bagging/Receiving of orders/contracts — an agreement entered with a customer situated in Qatar for Newgen Platform License, implementation, maintenance and support",
+    "doc_id": "106786678",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Inc. (NSI), incorporated in the USA, a material Subsidiary of the Newgen Software Technologies Limited ( the Company ), has executed an Agreement with a health insurance Company situated in USA for supply, installation, implementation and cloud hosting of the NewgenONE CAG Solution. The aggregate value of the Agreement is US Dollars 5,475,020 (Five Million Four Hundred Seventy-Five",
+    "doc_id": "106799187",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Retirement — Retirement",
+    "doc_id": "106815021",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Technologies (UK) Limited, a wholly owned subsidiary of the Newgen Software Technologies Limited ( the Company ) incorporated in the UK, has executed an agreement with a customer for providing a document management system, including implementation services, software licenses, cloud hosting, maintenance and support services. The aggregate value of the aforesaid Agreement is GBP £1.6",
+    "doc_id": "106819935",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Newgen Software Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826197",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Amalgamation/Merger — Approval of the Scheme of Arrangement for Amalgamation of Newgen Computers Technologies Limited ( Transferor Company ) with and into Newgen Software Technologies Limited ( Transferee Company / the Company ) and their respective shareholders and creditors ( Scheme / Scheme of Arrangement )",
+    "doc_id": "106826200",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Financial Results for the quarter and half year ended 30th September 2026\".",
+    "doc_id": "106826277",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Update regarding indisposition and continuing unavailability of Chairman & Managing Director",
+    "doc_id": "106826394",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Bagging/Receiving of orders/contracts — the Company has received and accepted a Letter of Award received from a customer located at Ghana, West Africa, for implementation of the automation credit management solutions on the Newgen Platform and related support services",
+    "doc_id": "106863510",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Bagging/Receiving of orders/contracts — Newgen Software Technologies Limited, has received and accepted a Purchase Order from a customer for providing Loan Origination Solution, which includes, License, implementation services, cloud hosting, and related support services. The aggregate value of the aforesaid Purchase Order is &#8377;17,46,00,000",
+    "doc_id": "106867274",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Intimation regarding change in Corporate Office address of Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106868819",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Newgen Software sells its NewgenONE low-code platform, which covers content management (ECM), process automation (BPM) and customer communication (CCM). It also sells vertical solutions built on that platform, such as lending, trade finance, insurance policy administration and government records management, to regulated enterprises in about 79 countries. In FY26 revenue was ₹1,574 crore. Recurring annuity streams (ATS/AMC, cloud/subscription licence and support) made up 62% of it, one-time product licences 16% and implementation services 22%. By vertical, banking and financial services was 68%, insurance and healthcare 16%, government 8% and others 9%. By region, EMEA was 31%, India 29%, USA 23% and APAC 17%.",
+  "new": [
+   {
+    "name": "Subscription and SaaS delivery in mature markets",
+    "kind": "business_line",
+    "what": "Newgen has historically earned money from one-time perpetual licences, mainly in India and the Middle East. It is now shifting toward cloud and subscription contracts, led by the US, UK and Australia. SaaS grew 36.4% year on year in Q2 FY27 to about ₹63 crore, around 15% of the quarter's revenue. For the first time, subscription revenue exceeded licence revenue. This matters because it makes revenue more predictable, but the revenue is recognised over time rather than upfront.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last few years; SaaS grew 36% in FY26 and was about 12% of FY26 revenue.",
+    "numbers": {
+     "revenue_cr": 63,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 15,
+     "growth_pct": 36.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Annuities 'can reach all the way up to 75%, 80% of the annual revenues' (T3, then-CEO)",
+     "market": null
+    },
+    "numbers_note": "The ₹63 crore Q2 SaaS figure comes from the Q2 press release (F045). The 15% share is the Q2 FY27 segment split in P1. SaaS was about 12% of FY26 revenue (T3).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "SaaS is already 12% of FY26 revenue and 15% of Q2 FY27 revenue. It is growing at about 36% a year, against company growth of about 5-8%, so it stays within the 10-25% band unless growth stalls.",
+    "earnings_effect": "Management describes subscription and licence streams as high gross margin and not tied to direct cost. Revenue is deferred, though, and implementation ramps up only with a lag.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, the subscription revenue surpassed the license revenue, enhancing the predictability of our business."
+     },
+     {
+      "doc": "T1",
+      "quote": "SaaS revenue grew by 36.4%, support by 10.3% and ATS by"
+     },
+     {
+      "doc": "T3",
+      "quote": "out of the overall 62%, about 12% is SaaS, 21% is ADS AMC, and about"
+     }
+    ],
+    "watch": "Subscription deals recognise little revenue upfront, and the company does not disclose RPO. Booked growth may therefore not show in reported sales for several quarters."
+   },
+   {
+    "name": "AI agent platform and AI-led vertical solutions (NewgenONE AI Studio)",
+    "kind": "product",
+    "what": "Newgen has built AI agents into its platform and vertical solutions. These cover banking (lending, trade finance through AURA AI, onboarding), insurance personas, government records and tender management, and US healthcare appeals. In September 2026 it made Agent Studio 1.0 and Agent Flow 2.0.2 generally available. It booked 10 AI-led deals in H1 FY27: 7 in banking and financial services and 3 in government, across EMEA, the US, APAC and India. Management says AI components raise deal sizes by 20-40% and are driving refreshes of old ECM platforms toward knowledge-management systems.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "AI products introduced during FY26. Agent Studio 1.0 GA in September 2026. First half-year of 10 AI deal bookings in H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Deal sizes 'will grow depending on the AI components in the offering from 20%, 40%'",
+     "market": null
+    },
+    "numbers_note": "The company does not yet separate AI revenue. Its IR head says it is 'too early'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No AI revenue, booking value or target is stated. The only sizing is a 20-40% uplift in deal size where AI is included, plus 10 deals in H1 FY27.",
+    "earnings_effect": "Token and model costs are borne by customers, not bundled into Newgen's price. Implementation time falls 15-20%. Management keeps a 20-22% net margin guideline while it invests in vertical AI.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we released our AI component, NewgenONE AI Studio of Agent Studio 1.0 and Agent Flow 2.0.2."
+     },
+     {
+      "doc": "T1",
+      "quote": "The deal size has grown by 20% to 40% on the AI which have AI components in it."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, I think it's too early. We internally are working on the AI revenues being identified within the organization and being incorporated."
+     }
+    ],
+    "watch": "AI revenue is not disclosed and pricing is still 'work in progress'. Earlier calls also blamed AI uncertainty for customers deferring large deals."
+   },
+   {
+    "name": "Insurance and US healthcare solutions",
+    "kind": "business_line",
+    "what": "Beyond its banking core, Newgen has built insurance policy administration and policy-binding systems and US healthcare products. The healthcare products cover complaints, appeals and grievances, provider lifecycle and contract management. Insurance and healthcare revenue was about ₹79 crore in Q1 FY27, up 58%. In Q2 the company won a USD 5.5 million, three-year cloud deal with a US health insurer and a KWD 875,000 core insurance platform deal in Kuwait.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last 2-3 years in the US and mature markets.",
+    "numbers": {
+     "revenue_cr": 79,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 22,
+     "growth_pct": 58,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share was 22% of Q1 FY27 revenue, 18% of Q2 FY27 and 16% of FY26 (P2, P1). No Q2 growth rate is given for the vertical.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The vertical is already 16% of FY26 sales and 18-22% of recent quarters. It grew 58% in Q1 FY27, against single-digit growth for the company.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Insurance and health care also continue to be an important growth area, contributing approximately INR79 crores and growing at 58%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, the healthcare line of business and product lines, provider lifecycle, contract management, complaints and grievances have seen good traction in the US market."
+     }
+    ],
+    "watch": "Its share fell from 22% in Q1 to 18% in Q2, so growth may be lumpy and depend on a few large deals."
+   },
+   {
+    "name": "Newly opened UK and Australia markets",
+    "kind": "geography",
+    "what": "Newgen has opened the UK and Australia as subscription-led markets. Recent UK contracts include agreements worth GBP 1.47 million, GBP 1.13 million (₹14.47 crore) and GBP 1.63 million, the last with Just Retirement Management Services. Australia was described as a self-sustaining territory close to USD 5-10 million.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Opened in recent years and described as new markets in FY26 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Australia: 'initial target was to build it to $5 million to $10 million territory'; 'the potential to cross $10 million next year is quite high'",
+     "market": null
+    },
+    "numbers_note": "USD 10 million at 85 per US$ is about ₹85 crore. The rate is assumed; the documents state none. No UK revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Australia's stated USD 10 million potential (about ₹85 crore) is about 5% of the last-four-quarter sales of ₹1,632 crore. The UK adds unsized revenue on top.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have also opened markets in Australia and U.K., where more deals have come in there."
+     },
+     {
+      "doc": "F042",
+      "quote": "has executed an agreement with a customer for providing a document management system, including implementation services, software licenses, cloud hosting, maintenance and support services."
+     }
+    ],
+    "watch": "Revenue in these regions is not disclosed separately, and subscription contracts take time to show in reported sales."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-28",
+    "what": "Supply, installation, implementation and cloud hosting of the NewgenONE Complaints, Appeals and Grievances solution over 3 years, USD 5,475,020",
+    "customer": "A US health insurance company",
+    "value_cr": 46.5,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "has executed an Agreement with a health insurance Company situated in USA for supply, installation, implementation and cloud hosting of the NewgenONE CAG Solution."
+   },
+   {
+    "date": "2025-12-15",
+    "what": "Design and development of a loan origination system (perpetual licence, implementation, support), SAR 15,982,125",
+    "customer": "A public sector bank in Saudi Arabia",
+    "value_cr": 38.6,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "An order from a public sector bank in Saudi Arabia for designing and developing a loan origination system with an order value of INR38.6 crores over the next 2 years."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Core insurance system (policy administration) replacement with licences, implementation and five years of support, KWD 875,000",
+    "customer": "An insurance customer in Kuwait",
+    "value_cr": 26.7,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "A Core Insurance Platform (Policy Administration System) transformation project for a customer in Kuwait, valued at KWD 875,000 (approximately ₹26.7 crore)."
+   },
+   {
+    "date": "2026-11-17",
+    "what": "Automation credit management solution on the Newgen platform with support, USD 2,345,208 including tax (₹ value at an assumed 85 per US$)",
+    "customer": "A customer in Ghana, West Africa",
+    "value_cr": 19.9,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "the Company has received and accepted a Letter of Award received from a customer located at Ghana, West Africa, for implementation of the automation credit management solutions on the Newgen Platform and related support services"
+   },
+   {
+    "date": "2026-03-15",
+    "what": "Islamic corporate and retail finance origination plus CCM, USD 2.22 million (₹ value at an assumed 85 per US$)",
+    "customer": "A leading bank in Kuwait",
+    "value_cr": 18.9,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "The aggregate value of the aforesaid Order is USD 2.22 Million (US Dollars Two Million Two Hundred Twenty Thousand Only)."
+   },
+   {
+    "date": "2026-11-20",
+    "what": "Loan origination solution with licence, implementation, cloud hosting and support",
+    "customer": "CreditAccess Grameen Ltd",
+    "value_cr": 17.46,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "Newgen Software Technologies Limited, has received and accepted a Purchase Order from a customer for providing Loan Origination Solution, which includes, License, implementation services, cloud hosting, and related support services."
+   },
+   {
+    "date": "2025-12-15",
+    "what": "Supply, installation, customisation and maintenance of a digital lending platform",
+    "customer": "A leading bank in India",
+    "value_cr": 16.53,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Newgen Software Technologies Limited ( the Company ) has received and accepted a purchase order from a Customer for Supply, Installation, Customization and Maintenance of Digital Lending Platform."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "Retail loan origination solution, USD 1.71 million",
+    "customer": "An organisation in the Philippines",
+    "value_cr": 16.2,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "A Retail Loan Origination Solution deployment for an organization in the Philippines, valued at USD 1.71 million (approximately ₹16.2 crore)."
+   },
+   {
+    "date": "2026-06-29",
+    "what": "AI-enabled loan origination and collections system (perpetual licence, implementation, support)",
+    "customer": "Annapurna Finance Private Limited",
+    "value_cr": 15.6,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "An order from Annapurna Finance Private Limited in India for the implementation and maintenance of AI-enabled Loan Origination and Collections System, valued at ₹15.6 crore."
+   },
+   {
+    "date": "2026-09-21",
+    "what": "International regulatory reporting and compliance platform with licence, implementation and three years of support, USD 1,791,140 (₹ value at an assumed 85 per US$)",
+    "customer": "A government body in Qatar",
+    "value_cr": 15.2,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "an agreement entered with a customer situated in Qatar for Newgen Platform License, implementation, maintenance and support"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "31 March 2026 (only growth stated, no value)",
+   "doc": "T3",
+   "quote": "See, our overall order book at the end of the year compared to last year has grown by around 13%."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Enterprises in regulated industries are moving AI from experimentation into production. They are demanding governed, auditable orchestration, and RFPs now include AI.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Customers are increasingly moving from AI experimentation to production, and they are asking for explainability, traceability, and control."
+   },
+   {
+    "condition": "Large licence deals in India and the Middle East keep getting deferred, partly because of uncertainty over AI. India revenue fell 12.6% in Q2 FY27, and several large RFPs were reissued.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So we are seeing slightly more deferment in large deals, decision-making."
+   },
+   {
+    "condition": "Geopolitical disruption in the Middle East is delaying collections, which pushed debtor days to about 145.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, I think one reason which is obviously making an impact is basically Middle East, where we have delay as far as the collections are concerned"
+   },
+   {
+    "condition": "Central banks are issuing AI regulations and compliance requirements, which favour auditable AI embedded in workflows.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "most of the central banks in most of the countries have come up with some kind of AI regulations or regulatory compliance needs."
+   },
+   {
+    "condition": "AI-driven productivity creates price pressure on people-led implementation and support streams, which are about 40% of revenue.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "But as of now, we are not estimating more than 2%, 3% impact on these two revenue streams for this year in that area."
+   }
+  ],
+  "summary": "Newgen sells a mature platform to regulated industries, so most of what is 'new' is a shift in mix rather than an entirely new business. First, subscription and SaaS sales in the US, UK and Australia are growing about 36% a year. They are about ₹63 crore a quarter, or 15% of revenue, and now exceed licence revenue. Second, the insurance and US healthcare solutions are already 16-22% of sales and grew 58% in Q1 FY27. Third, AI agent products (Agent Studio GA in September 2026) produced 10 AI-led deals in H1 FY27, but the company gives no AI revenue figure and says it is too early to separate one. Orders are mid-sized, with the largest being about ₹47 crore (US healthcare) and ₹38.6 crore (Saudi bank), each under 3% of annual sales. One Kuwait award of KWD 1.74 million was withdrawn by the customer in December 2025. Growth is still slow: Q2 revenue rose 5.4% and H1 about 8%, with India down 12.6%. In the latest call (T1), management repeated its double-digit FY27 growth target, which needs a stronger H2, and a 20-22% net margin guideline, helped by flat headcount and AI-driven efficiency. What remains unproven is whether AI lifts revenue rather than only margins, whether deferred large deals in India and the Middle East close, and whether receivables fall from 145 days.",
+  "nothing_new_because": null
+ }
+}

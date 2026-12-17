@@ -1,0 +1,743 @@
+{
+ "symbol": "SYMPHONY",
+ "stamp": "c500ae54e4863561afc48d45eea53117",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:27:18",
+ "usage": {
+  "input": 81808,
+  "output": 12409,
+  "seconds": 100
+ },
+ "cost_usd": 0.575412,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1224.0,
+   "sales_prev_ttm_cr": 1191.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 275.0,
+   "sales_growth_latest_quarter": 0.30952380952380953,
+   "opm_pct": 13.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 914
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841806",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736821",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635952",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519380",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437721",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847588",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834187",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-15",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106446577",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106451168",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Change in Senior Management",
+    "doc_id": "106460295",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Mandatory Electronic Payment of Dividend",
+    "doc_id": "106460313",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "General Updates — Reason for resignation of Mr. Nitendra Patel from the post of Chief Human Resource Officer",
+    "doc_id": "106461128",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106462413",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Financial Result for the Quarter ended December 31, 2025",
+    "doc_id": "106509824",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — Declaration of 3rd Interim Dividend for the FY 2025-26 at the rate of Rs. 2/- per share",
+    "doc_id": "106509873",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Board comments on fine levied by the National Stock Exchange of India Limited (NSE)",
+    "doc_id": "106509894",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106509925",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — Media Release",
+    "doc_id": "106509952",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — Communication of Tax Deduction at Source (TDS) on Dividend Distribution",
+    "doc_id": "106509967",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — Interaction with Electronic Media",
+    "doc_id": "106510189",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106545195",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Updates — Disclosure under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106555703",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106572354",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Resignation — Resignation of Mr Amit Kumar as Executive Director of the company w.e.f. March 27, 2026.",
+    "doc_id": "106572367",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106586542",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — Disclosure of Non Applicability of Large Corporate (LC) Entity",
+    "doc_id": "106597942",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Disclosure under Regulation 30",
+    "doc_id": "106598051",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Symphony Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106625221",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Management — Reappointment of Mr. Nrupesh Shah as a Managing Director Corporate Affairs",
+    "doc_id": "106625340",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Outcome of Board Meeting - Australia Balance Sheet Reset, IP Consolidation, Acquisition of Bonaire USA LLC, and No Further Capital Allocation in Australian Subsidiaries",
+    "doc_id": "106625427",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Media Release\".",
+    "doc_id": "106625974",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — Interaction with Electronic Media",
+    "doc_id": "106626387",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Update on transfer of Bonaire USA LLC and IPRs from CTPL",
+    "doc_id": "106654788",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — Interaction with Electronic Media",
+    "doc_id": "106661720",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106663184",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Intimation of 39th Annual General Meeting (AGM)",
+    "doc_id": "106687824",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Communication of Tax Deduction at Source (TDS) on Dividend distribution",
+    "doc_id": "106694763",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106723456",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Symphony Limited Reports Second-Highest June QuarterRevenue and EBITDA\".",
+    "doc_id": "106723979",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — Communication on Tax Deduction at Source (TDS) on Dividend Distribution",
+    "doc_id": "106723994",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Outcome of 39th AGM of the Company",
+    "doc_id": "106724079",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106724144",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106738452",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Product launch — Product launch",
+    "doc_id": "106772932",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Gifting of Symphony Limited Shares by Founder Promoter to Employees",
+    "doc_id": "106773749",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106775971",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106776203",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106776809",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106780224",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106834038",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Communication on Tax Deduction at Source (TDS) on Dividend distribution",
+    "doc_id": "106834811",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — Media Release",
+    "doc_id": "106834876",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Interaction with Electronic Media",
+    "doc_id": "106835779",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Regulation 30 disclosure",
+    "doc_id": "106837630",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Symphony sells evaporative air coolers. It is India's market leader in household air coolers, a category management sizes at about ₹5,000 crore, and it also sells coolers abroad through subsidiaries: IMPCO in Mexico, GSK in China, Bonaire in the USA, Climate Technologies in Australia, and a trading arm in Brazil. Consolidated sales were ₹1,224 crore in the four quarters to September 2026, up from ₹1,191 crore the year before; the latest quarter was ₹275 crore, up 31%, at a 13% operating margin. Management groups everything that does not depend on the Indian summer as 'Beyond India Summer Products' (BISP): about ₹625 crore of trailing consolidated sales, or 51%. BISP includes large-space ventilated coolers, tabletop fans, water heaters, exports from India and overseas subsidiary sales. In India, sales run through general trade (60–65%) and modern trade including e-commerce and D2C (over one-third). The Australian business was fully impaired in FY26 (₹348 crore of equity written off), and the board has said no further capital will go to it.",
+  "new": [
+   {
+    "name": "Room air conditioners (re-entry, outsourced)",
+    "kind": "business_line",
+    "what": "Symphony announced in September 2026 a phased entry into room air conditioners in India, to be introduced from the December 2026 quarter. The units will be made by outsourced manufacturers with zero capex, priced in the mid-premium segment, and sold first through general trade in one market before a pan-India rollout. It also uses channel finance to limit working capital. Management says the company was in air conditioners before and is now entering again. It already sells air conditioners in Australia, sourced from China.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 7 September 2026; launch from the December 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0,
+     "target": "We do not think that we will really be amongst the top players in the country... At this moment, we really do not have a specific number that we can share.",
+     "market": "Room AC market which is currently ₹50,000 crores and expected to be like ₹100,000–120,000 crore (management's words)"
+    },
+    "numbers_note": "Capex of zero is management's statement for air conditioners and BLDC fans. No revenue target or sales figure has been given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management describes a ₹50,000 crore market and hopes for 'a small sliver' of it. It refuses to give any number and says it does not aim to be a top-three player, so there is nothing to size the business against ₹1,224 crore of sales.",
+    "earnings_effect": "Lower gross margins than air coolers because industry margins are lower. Management says there will be no extra opex or advertising in the launch quarter, only measured brand spend from summer 2027. It expects the business to stay EBITDA-accretive because the cost model is fully variable.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "Products are proposed to be introduced selectively across ranges, markets and channels commencing from the December 2026 quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "There will be outsourced business model, and as far as air conditioners and BLDC ceiling fans are concerned, there will be zero CAPEX."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the air conditioner category and fans, the margins would be lower because the industry margins are lower."
+     }
+    ],
+    "watch": "The analyst on the call pointed out that even large players are struggling for margins in room ACs. A late, sub-scale, outsourced entrant may find it hard to grow without heavier brand spending."
+   },
+   {
+    "name": "BLDC ceiling fans and air purifiers",
+    "kind": "product",
+    "what": "These two categories are launching alongside the room ACs. BLDC ceiling fans come in about 7 models from an outsourcing partner management says is already finalised; air purifiers start with 2 models. Management pitches all three as completing the 'cooling pyramid' (fan, cooler, AC). The aim is to give dealers products to sell year-round and to use the existing sales team, service network and D2C traffic.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 7 September 2026; launch from the December 2026 quarter",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex is zero for BLDC fans. For air purifiers, management says 'down the line, there may be a small amount of CAPEX', with no figure given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market size is given for either category. Management only says the new products will 'add to BISP category substantially'.",
+    "earnings_effect": "Fan margins will be lower than air coolers. Air purifier margins should fall between coolers and ACs. There is no dedicated opex at launch.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, these are images of room air conditioner, and similarly BLDC ceiling fan in all about 7 models, and air purifier to start with 2 models."
+     },
+     {
+      "doc": "T1",
+      "quote": "As far as the purifiers are concerned, they should be somewhat in between air coolers and air conditioners."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are taking baby steps in these segments. As explained, we really have no delusions of grandeur."
+     }
+    ],
+    "watch": "Both are crowded categories, and with no ad spend at launch it is unproven whether the Symphony brand will carry over from coolers."
+   },
+   {
+    "name": "Year-round product portfolio in India (large-space ventilated cooling, tabletop fans, exports)",
+    "kind": "product",
+    "what": "Over the last three years Symphony launched large-space ventilated (LSV) cooling, tabletop and kitchen fans, and water heaters, and it also exports from India. Together this standalone 'BISP' set made ₹192 crore in the trailing 12 months, 24% of standalone sales, at about 10% EBITDA. LSV is said to already earn a higher EBITDA margin than household coolers. These products reduce dependence on the Indian summer.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Launched over roughly the last three years (LSV first, then geysers in 2024, then tabletop fans)",
+    "numbers": {
+     "revenue_cr": 192,
+     "revenue_period": "Trailing 12 months to September 2026 (standalone)",
+     "share_of_sales_pct": 24,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "has a great potential to be in line with our air cooler category (on margins)",
+     "market": null
+    },
+    "numbers_note": "The 24% is of standalone sales, not consolidated. The ₹192 crore includes exports from India, some of which go to subsidiaries and are eliminated on consolidation. Standalone BISP was ₹192 crore in FY26, ₹179 crore TTM at June 2026 and ₹192 crore TTM at September 2026, so it is broadly flat over the past year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹192 crore is about 16% of ₹1,224 crore consolidated sales today, though this overstates it because intercompany exports are eliminated on consolidation. Management gives no growth target, and the figure has been flat for a year.",
+    "earnings_effect": "EBITDA is about 10% on a standalone basis, below household coolers (17.5% standalone EBITDA margin in Q2 FY27), after heavy launch advertising. Management says margins can rise toward the cooler level, and LSV is already above it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And on a standalone basis, BISP products have contributed in all ₹192 crores of top line in trailing 12 months, that is 24% and BISP as a whole, EBITDA is around 10%"
+     },
+     {
+      "doc": "T1",
+      "quote": "One is a tabletop fan, second is geyser, and before that, LSV."
+     },
+     {
+      "doc": "T3",
+      "quote": "And in some of the categories, in fact, it has already reached, say, for example, large space ventilated cooling, EBITDA margin percentage now stands even higher than residential air cooler category."
+     }
+    ],
+    "watch": "Exports are under strain from Middle East and shipping disruptions, and the segment's revenue has not grown over the past year."
+   },
+   {
+    "name": "Water heaters (geysers)",
+    "kind": "product",
+    "what": "Symphony entered water heaters in 2024. It launched first in Karnataka, Andhra Pradesh and Telangana through organised retail, then expanded to select northern markets and general trade, covering about 8 states, and sells through D2C and e-commerce. The range includes a 'hair fall control' geyser that management calls unique, plus value models. Heavy launch advertising has been charged to the P&L.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over the next two years, I expect that we would roll this out in more markets and stabilize the business from where we are to a higher trajectory",
+     "market": null
+    },
+    "numbers_note": "Revenue is not disclosed and is included within the standalone BISP figure. Over 90% of the ₹11 crore A&P spend in the December 2025 quarter went to water heaters.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given. Management said FY26 revenue 'wasn't anything to write home about'.",
+    "earnings_effect": "An investment phase with high advertising. Management says each BISP category, geysers included, is now EBITDA positive.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "This year, we have expanded this portfolio to select markets in the North, overall covering about 8 states at this point in time."
+     },
+     {
+      "doc": "T4",
+      "quote": "In fact, more than 90% of the advertisement and sales promotion expenses of ₹11 crores incurred during December '25 quarter pertains to water heater in addition to whatever we spent earlier."
+     },
+     {
+      "doc": "T3",
+      "quote": "So it was a launch year. So the revenue wasn't anything to write home about."
+     }
+    ],
+    "watch": "Water heaters are a mature, competitive category, and scale has not been disclosed after two years."
+   },
+   {
+    "name": "Bonaire USA, now held directly and scaling",
+    "kind": "geography",
+    "what": "The US cooler business sells mostly Indian-made air coolers, some made in Mexico, to Home Depot and Lowe's under the Bonaire brand. In June 2026 Symphony India bought it out of the Australian subsidiary for about ₹30 crore and bought the Bonaire brand IPRs for about ₹22 crore, to ring-fence it from the impaired Australian business. June-quarter revenue grew 35% to ₹36 crore on new cooler models and a hot summer.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Part of the group since the 2018 Australia acquisition; direct subsidiary of Symphony India since June 2026",
+    "numbers": {
+     "revenue_cr": 36,
+     "revenue_period": "Quarter to June 2026 (vs ₹27 crore a year earlier)",
+     "share_of_sales_pct": null,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In other words, the potential is at least ₹140 crores i.e. the kind of the sales we achieved.",
+     "market": null
+    },
+    "numbers_note": "FY26 US sales were about ₹45 crore. June-quarter 2026 EBITDA was ₹18 crore and PAT ₹17 crore. For the September quarter, Australia and the USA together made about ₹46 crore against ₹35 crore a year earlier.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated potential of at least ₹140 crore, the past peak, would be about 11% of today's ₹1,224 crore sales. FY26 was about ₹45 crore, or roughly 4%.",
+    "earnings_effect": "Management says EBITDA margin is broadly in line with the Indian business. The June 2026 quarter showed ₹18 crore EBITDA on ₹36 crore revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Bonaire USA is now back to track and revenue grew by 35% with a robust profitability mainly on account of successful scale-up of new models of aircooler."
+     },
+     {
+      "doc": "T3",
+      "quote": "In other words, the potential is at least ₹140 crores i.e. the kind of the sales we achieved."
+     },
+     {
+      "doc": "F026",
+      "quote": "1. AUD 4.3 million (~₹30 crore) towards transfer of 100% stake in BUSA; and"
+     }
+    ],
+    "watch": "The business depends on two retail customers and on hot US summers, and its sales have swung between ₹30 crore and ₹140 crore over five years."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-04",
+    "kind": "acquisition",
+    "with": "Climate Technologies Pty Ltd, Australia (own subsidiary)",
+    "what": "Symphony India bought 100% of Bonaire USA LLC from its Australian subsidiary.",
+    "opens": "Direct ownership of the growing US business, ring-fenced from the impaired Australian operation.",
+    "value_cr": 30,
+    "doc": "F026",
+    "quote": "1. AUD 4.3 million (~₹30 crore) towards transfer of 100% stake in BUSA; and"
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "acquisition",
+    "with": "Climate Technologies Pty Ltd, Australia (own subsidiary)",
+    "what": "Symphony India bought the intellectual property rights, including the Bonaire brand, held by the Australian subsidiary.",
+    "opens": "Ownership of the Bonaire brand for the US and other markets.",
+    "value_cr": 22,
+    "doc": "F026",
+    "quote": "2. AUD 3.3 million (~₹22 crore) towards transfer of the IPRs."
+   },
+   {
+    "date": "2026-10-29",
+    "kind": "partnership",
+    "with": "Unnamed outsourced manufacturers",
+    "what": "Contract manufacturing of room ACs and BLDC ceiling fans for Symphony's brand.",
+    "opens": "Entry into ACs and fans without capex.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "There will be outsourced business model, and as far as air conditioners and BLDC ceiling fans are concerned, there will be zero CAPEX."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Input costs such as plastics are elevated because of the war. Price hikes of 7–10% have been taken outside household coolers, and consolidated gross margin fell about 4 points in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, as of now, the costs are still fairly elevated. So at least in the short term, we expect there to be margin pressure"
+   },
+   {
+    "condition": "Dealer inventory left over from the poor 2025 summer has been cleared, so the channel is restocking with fresh goods for summer 2027.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we sit today, because the channel is completely clean from the previous year, even modest demand should see substantial sales, is what we all believe."
+   },
+   {
+    "condition": "Middle East conflict and higher freight costs are blocking or slowing export shipments.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "For example, current Middle East situation was a big deterrent in growth this year, wherein we had customers who wanted to buy coolers and there are cases where we have got the money in advance, but we are unable to ship."
+   },
+   {
+    "condition": "New entrants in air coolers are using their multi-product presence to win shelf space with dealers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It is at the trade level where some of these new entrants in air coolers are able to force their entry because of their muscle of different products that they are in."
+   },
+   {
+    "condition": "Air coolers face no tariff into the US from Mexico, while Chinese competitors face higher tariffs.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "And even between Mexico and United States, as far as air cooler is concerned, there is no tariff, and there seems to be a very strong traction, especially from both the markets."
+   }
+  ],
+  "summary": "The genuinely new step is Symphony's phased entry into room air conditioners, BLDC ceiling fans and air purifiers in India. It was announced in September 2026, is due to roll out from the December 2026 quarter, and uses an outsourced, zero-capex model with no extra opex or advertising at launch. No revenue has been reported yet, and management declines to give any target beyond hoping for 'a small sliver' of a room-AC market it puts at ₹50,000 crore. These categories will carry lower margins than coolers, though management expects them to remain EBITDA-accretive. Newer year-round products launched over the past three years (large-space coolers, tabletop fans, water heaters, plus exports) already make about ₹192 crore a year standalone, 24% of standalone sales, at roughly 10% EBITDA, but this figure has been flat over the past year. The US business, now held directly after a ₹52 crore intra-group buyout of the company and brand, grew 35% in the June quarter, and management sees potential of at least ₹140 crore, about 11% of current sales. What remains unproven is whether a late, asset-light AC entrant can win share and margin, whether brand spillover lifts cooler sales as management claims, and whether exports recover from Middle East disruptions.",
+  "nothing_new_because": null
+ }
+}

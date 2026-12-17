@@ -1,0 +1,1009 @@
+{
+ "symbol": "SHRIPISTON",
+ "stamp": "2bc43d4f67f6ade62260706b2597e12b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:39",
+ "usage": {
+  "input": 175128,
+  "output": 13412,
+  "seconds": 107
+ },
+ "cost_usd": 0.9687520000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5601.0,
+   "sales_prev_ttm_cr": 3815.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1648.0,
+   "sales_growth_latest_quarter": 0.6220472440944882,
+   "opm_pct": 17.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 350
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "the end of P1 (it runs to 63,993 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849991",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734836",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624859",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525002",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106467848",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838085",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725270",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437127",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106461494",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Press Release on Update on Acquisition of Grupo Antolin Companies (India) '.",
+    "doc_id": "106462119",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Clarification on Volume Movement email/letter received from BSE Limited",
+    "doc_id": "106463147",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation regarding report received from Registrar and Share Transfer Agent on Re-lodgement of Transfer Requests of physical shares",
+    "doc_id": "106468373",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Agreements — Agreements: Agreement to Purchase Identified Assets",
+    "doc_id": "106472298",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — Intimation regarding Issuance, Allotment and Listing of Commercial Paper amount to Rs. 10,000 Million",
+    "doc_id": "106476885",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Agreements — Agreements",
+    "doc_id": "106484293",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106492089",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Intimation regarding report received from Registrar and Share Transfer Agent on Re-lodgement of Transfer Requests of physical Shares",
+    "doc_id": "106494565",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — Certificate with regard to Commercial Paper - 'Certificate pursuant to SEBI Master Circular no. SEBI/HO/DDHS/PoD1/P/CIR/2024/54 dated May 22, 2024'.",
+    "doc_id": "106497060",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Shriram Pistons & Rings Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025, Declaration of Interim Dividend, Issuance of NCDs",
+    "doc_id": "106516294",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Issue of Securities — 3. Issuance of 100,000 secured, rated, listed and redeemable, non-convertible debentures (NCDs) having face value of Rs. 1,00,000/- each aggregating up to Rs. 10,000 Million in one or more tranches or series ( NCDs ), on a private placement basis, to certain eligible investors permitted to invest in the NCDs under applicable laws on the agreed terms and conditions",
+    "doc_id": "106516347",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release on Un-Audited Financial Results for the quarter and nine months ended on December 31, 2025\".",
+    "doc_id": "106516637",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Name Change — Shriram Pistons & Rings Limited has informed the Exchange that Board of Directors of the Company, at its meeting held today i.e. Monday, February 2, 2026, have approved the change of name of the Company from Shriram Pistons & Rings Limited to SPR Auto Technologies Limited , subject to receipt of approval from Ministry of Corporate Affairs on name availability, subject to the approval of shareholde",
+    "doc_id": "106516738",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — Record Date intimation for Commercial Paper",
+    "doc_id": "106538351",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Redemption of Commercial Papers '.",
+    "doc_id": "106543693",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Amendment(s) — Amendment to Agreement to Purchase Identified Assets",
+    "doc_id": "106571725",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — Certificate of payment of Interest to Non-Convertible Debenture holders pursuant to Regulation 57 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106575710",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Name Change — Shriram Pistons & Rings Limited has informed the Exchange that the name has been changed from Shriram Pistons & Rings Limited to SPR Auto Technologies Limited and consequential alteration in Memorandum and Articles of Association of the Company",
+    "doc_id": "106579172",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106579489",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Agreements — Agreements",
+    "doc_id": "106579491",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Shriram Pistons & Rings Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617499",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 11, 2026.",
+    "doc_id": "106617516",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Statement under Regulation 52(7) and 52(7A) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106635170",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation — Resignation of Mr Pankaj Gupta as Company Secretary & Compliance Officer of the company w.e.f. Jun 15, 2026.",
+    "doc_id": "106663837",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106663841",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106663849",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Update on one-on-one meetings with the Investors",
+    "doc_id": "106667050",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Communication to Shareholders regarding Tax Deduction at Source (TDS)/withholding tax on Dividend",
+    "doc_id": "106671568",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Update on virtual one-on-one meetings with the Investors",
+    "doc_id": "106673039",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Name Change — SHRIPISTON: Members of the Exchange are hereby informed that the name of Shriram Pistons & Rings Limited shall be changed to SPR Auto Technologies Limited w.e.f. July 01, 2026.",
+    "doc_id": "106673174",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Update on one-on-one meetings with the Investors",
+    "doc_id": "106680192",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Certificate of payment of Interest to Non-Convertible Debenture holders pursuant to Regulation 57 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106681956",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Agreements — Update on Agreement to Purchase Identified Assets",
+    "doc_id": "106681993",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Update on one-on-one meetings with the Investors'.",
+    "doc_id": "106682220",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — Business Responsibility and Sustainability Report (BRSR) for the Financial Year 2025-26",
+    "doc_id": "106685666",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — Notice of the 62nd Annual General Meeting (AGM) and Annual Report for FY 2025-26",
+    "doc_id": "106685669",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Letter to Shareholders/ Debenture holders of the Company providing the web-link and QR code where the Annual Report",
+    "doc_id": "106686215",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Intimation to the holders of physical securities to furnish PAN, KYC details and Bank account details as per SEBI Circular'.",
+    "doc_id": "106697978",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Retirement — Retirement of Mr. Sandeep Agrawal, Executive Director and Chief Marketing Officer (Senior Management Personnel) of the Company, with effect from the close of business hours on July 31, 2026. Consequently, he has ceased to be a Senior Management Personnel of the Company.",
+    "doc_id": "106720053",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — SPR Auto Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724701",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Mr Arun Kumar Shukla as Executive Director of the company w.e.f. August 04, 2026.",
+    "doc_id": "106724896",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Ms Nidhi Kandwal as Compliance Officer (KMP) of the company w.e.f. August 04, 2026.",
+    "doc_id": "106724915",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Comments of the Board of Directors on the fine levied by the Stock Exchanges'.",
+    "doc_id": "106724962",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release on Unaudited Financial Results for the quarter ended on June 30, 2026\".",
+    "doc_id": "106725312",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Update on virtual one-on-one meetings with the Investors",
+    "doc_id": "106732670",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — Update on physical one-on-one meetings with the Investors",
+    "doc_id": "106735394",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Update on virtual/ physical one-on-one/group meetings with investors",
+    "doc_id": "106737619",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106747427",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement that Finance and Investment Committee approved the items as per the enclosed attachment.",
+    "doc_id": "106751575",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement Finance and Investment Committee approved allotment of equity shares pursuant to QIP",
+    "doc_id": "106751671",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Agreements — Investment by way of Subscription to Equity Shares",
+    "doc_id": "106756678",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Acquisition — Acquisition - Investment by way of Subscription to Equity Shares",
+    "doc_id": "106756682",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 04, 2026 regarding the appointment of Company Secretary & Compliance Officer (KMP)",
+    "doc_id": "106769707",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Appointment — Appointment of Mr Nilesh Jain as Company Secretary & Compliance Officer of the company w.e.f. September 05, 2026.",
+    "doc_id": "106769713",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Resignation — Resignation of Ms Nidhi Kandwal as Compliance Officer of the company w.e.f. September 04, 2026.",
+    "doc_id": "106769741",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106769758",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106769808",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106769812",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Intimation of Record Date for payment of Interest on Listed Non-convertible Debentures",
+    "doc_id": "106772502",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Certificate of payment of Interest to Non-Convertible Debenture holders pursuant to Regulation 57 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106800262",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — ''Statement containing details of the ISINs of the Company s Non-Convertible Debentures issued on a private placement basis and outstanding as at September 30, 2026",
+    "doc_id": "106817027",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — SPR Auto Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837075",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and half year ended on September 30, 2026\".",
+    "doc_id": "106838691",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — specimen of the reminder letter sent to those shareholders whose Interim dividend for the Financial Year 2019-20 remains unpaid/unclaimed and whose shares are liable to be transferred to the Investor Education and Protection Fund Authority under Section 124(6) of the Companies Act, 2013.",
+    "doc_id": "106872557",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Outcome of Analysts/Investors Meeting held on November 27, 2026",
+    "doc_id": "106872657",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Acquisition — Acquisition-Update on Investment by way of Subscription to Equity Shares for group captive solar power project",
+    "doc_id": "106876037",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Intimation of Record Date - NCDs'.",
+    "doc_id": "106881165",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SPR Auto Technologies, formerly Shriram Pistons & Rings, makes pistons, piston pins, piston rings and engine valves for car, two-wheeler, commercial vehicle, tractor, genset and other engine makers. It sells to these engine makers directly, to the aftermarket and into export markets in 30+ countries. Through subsidiaries it also makes high-precision injection-moulded plastic parts (SPR Takahata, SPR TGPEL), EV motors and controllers (SPR EMFi), and automotive interiors and lighting (the three former Antolin India companies, acquired in January 2026). Management says products that do not depend on the type of powertrain now make up 'more than 35%' of consolidated revenue. In Q2 FY27 the standalone legacy business had total income of ₹1,050 crore out of a consolidated ₹1,675 crore. In FY26 standalone exports were ₹401 crore against domestic revenue of ₹3,031 crore.",
+  "new": [
+   {
+    "name": "Automotive interiors and lighting (Antolin India acquisition)",
+    "kind": "acquisition",
+    "what": "The company bought 100% of Antolin Lighting India, Grupo Antolin India and Grupo Antolin Chakan for an enterprise value of about ₹1,670 crore, completed on 8 January 2026. The businesses make headliners, sunvisors, door panels, floor consoles, ambient lighting and touch panels for passenger-vehicle makers such as Tata, Mahindra, Hyundai, Toyota and Volkswagen. This purchase is the main reason consolidated total income grew 61% in Q2 FY27 while the standalone business grew 17%. Management says ambient lighting is the fastest-growing part of the interiors business and was about 20% of interiors revenue at the time of purchase.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Agreement 5 December 2025; acquisition completed 8 January 2026",
+    "numbers": {
+     "revenue_cr": 1179,
+     "revenue_period": "FY25 (before the acquisition)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I expect all my businesses to be performing if not better, but at least close to our margins that we perform in the stand-alone company.",
+     "market": "Per an industry report quoted in P2: India auto interior solutions market of Rs 53.4 billion (₹5,340 crore) in FY26, projected at Rs 81-85 billion (₹8,100-8,500 crore) by FY31, a CAGR of 8.7%-9.7%"
+    },
+    "numbers_note": "₹1,179 crore is the FY25 revenue before the acquisition. The enterprise value was EUR 159 million, or about ₹1,670 crore. Management cites a past five-year CAGR of over 10%. No post-acquisition revenue figure for this business is disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY25 revenue of ₹1,179 crore alone is about 21% of the company's trailing sales of ₹5,601 crore. With growth near 10% a year it would likely stay in the 10-25% band as the rest of the group also grows.",
+    "earnings_effect": "This business has lower margins than the core. It earned about 9-10% EBITDA at acquisition and management says it is now in the 'early mid-teens', against about 20% for the standalone business. The debt raised to buy it added ₹234 crore... correction: ₹23.4 crore (Rs 234 million) of finance cost in Q2 FY27, which management expects to fall as the debt is repaid.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The transaction was completed in the first week of January 2026 at an enterprise value of EUR159 million or INR16,700 million approximately on a debt-free cash-free basis."
+     },
+     {
+      "doc": "T5",
+      "quote": "they have done a turnover of almost close to INR11,791 million, roughly around INR1,179 crores, and they have been operating at a level of around 9% - 10% EBITDA."
+     },
+     {
+      "doc": "T2",
+      "quote": "As of now I can say that we have crossed the double-digit figure and we are in the early mid-teens, I should say."
+     }
+    ],
+    "watch": "Margins are still well below the group's, and the rest of the improvement depends on synergies and customer approvals that management will not put a timeline on."
+   },
+   {
+    "name": "New interior technologies (speakerless acoustic headliners, HMI) from the Antolin licence",
+    "kind": "technology",
+    "what": "Through the Antolin technology licence, the company is offering Antolin's global technologies to Indian car makers, including the Imersa acoustic headliner and HMI cockpit solutions. It has given proofs of concept to 2-3 customers and has been nominated for future programmes, including electric vehicles. Management says these products earn more per vehicle than conventional headliners.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Work described from the Q1 FY27 call (August 2026); proofs of concept by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management says realisation per vehicle is 15-18% higher in small cars and up to 30-40% higher in bigger vehicles. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or adoption figure. They state only the uplift in realisation per vehicle and that proofs of concept are with 2-3 customers.",
+    "earnings_effect": "Higher realisation per vehicle; the margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "presently, we are working with at least 2 or 3 customers with whom we have already given proof of concepts and various discussions are going on."
+     },
+     {
+      "doc": "T1",
+      "quote": "In a small car, it could be ranging from somewhere around 15% to 18% improved realization."
+     }
+    ],
+    "watch": "These products are still at the proof-of-concept stage, with no firm order value or launch date disclosed."
+   },
+   {
+    "name": "EV motors and controllers (SPR EMFi, Coimbatore plant)",
+    "kind": "business_line",
+    "what": "SPR EMFi, acquired in 2023, designs and makes motors (2 kW to 250 kW, and a recently won 300 kW platform) and controllers for electric two-wheelers, cars, trucks and buses. A new plant in Coimbatore started production in November 2025. Management says sales doubled last year, guided to growth of 5x to 7x, and says the unit is now EBITDA positive.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Acquired January 2023; Coimbatore plant inaugurated November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think from last year to this year, we would grow almost like 5x to 7x.",
+     "market": null
+    },
+    "numbers_note": "Management refuses to give revenue or capacity figures. 'Doubled' refers to FY26 growth.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue base is disclosed, so the 5x-7x growth guidance cannot be set against the ₹5,601 crore of trailing sales.",
+    "earnings_effect": "Described as a start-up that has turned EBITDA positive; margins are not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It was only because of new investments that we have done in Coimbatore that we have been able to double the sales last year."
+     },
+     {
+      "doc": "T4",
+      "quote": "I think from last year to this year, we would grow almost like 5x to 7x."
+     },
+     {
+      "doc": "T3",
+      "quote": "But even then, that organization stand-alone has been now EBITDA positive and is really growing very well."
+     }
+    ],
+    "watch": "The size of this unit is undisclosed and it depends on how fast electric vehicles are adopted and on Chinese technology partners."
+   },
+   {
+    "name": "Precision plastic parts for two-wheeler ABS (new Neemrana plant)",
+    "kind": "capacity",
+    "what": "New rules require anti-lock braking (ABS) on two-wheelers, and the plastics subsidiaries have won business for precision-moulded parts that go into these braking systems. To make them, SPR Takahata is building a new plant next to its existing one at Neemrana. Supplies are expected to start by April 2027.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders first mentioned on the May 2026 call; supplies expected from April 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "An analyst on the May 2026 call cited a ₹3,500 crore addressable market for the automotive precision-plastics business; management said 'It's not that the market is going to remain static at INR3,500.'"
+    },
+    "numbers_note": "Group capex was about ₹200 crore in FY26 and is guided at a similar level per year. No capex figure is given for this plant alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, capacity or revenue figure for the ABS parts is stated.",
+    "earnings_effect": "Not stated for this product. Management says it wants plastics to stay a niche business that keeps its margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We already won the businesses from the customers. We are already putting up facilities to ensure that we are able to start the supply. We expect that the supplies will start by April."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, this again is a new business that we have won, and it has really helped us to put in our new investment that we are planning to put in Takahata."
+     }
+    ],
+    "watch": "The plant must be ready and parts approved in time for customers' April deadline."
+   },
+   {
+    "name": "Sunbeam piston lines (added piston capacity)",
+    "kind": "capacity",
+    "what": "The company bought piston manufacturing lines from Sunbeam Lightweighting, a Craftsman Automation subsidiary, for ₹28 crore. The purchase was done in tranches between December 2025 and June 2026. Management says the lines add capacity and also bring some products and business it did not have before.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Agreement 19 December 2025; last tranche completed 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 28,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹28 crore is the purchase consideration (INR 280 million).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or revenue figure is given for the acquired lines.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "to acquire piston manufacturing lines and related machinery and assets for a total consideration of INR280 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "supported by new program wins across alternative applications and additional piston capacity from the Sunbeam assets."
+     }
+    ],
+    "watch": "The contribution of these lines is undisclosed."
+   },
+   {
+    "name": "Hybrid, flex-fuel and CAFE-norm engine components",
+    "kind": "technology",
+    "what": "In the legacy business the company is winning programmes for hybrid and flex-fuel engines. It has products tested up to E85 ethanol blends and has submitted products for the new CAFE fuel-efficiency norms. These products need new coatings, and management says they fetch higher prices.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Programme wins described through calls in 2026; some programmes to start around 2029-30",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; these products replace existing piston and ring sales rather than add a new line.",
+    "earnings_effect": "Higher realisation per part, according to management; the margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I am happy to state that we are continuing to win new programs for hybrid and flex-fuel applications from all our customers in the legacy business."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, to some extent, yes. Because with all the newer technologies, the cost is also more, the realization is also more."
+     }
+    ],
+    "watch": "Timing depends on carmakers' powertrain choices and on government fuel policy."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "New business won across all group businesses, expected to add over ₹1,000 crore of annual revenue at maturity, on top of a base business of about ₹6,000 crore",
+    "customer": null,
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "from a mature year win standpoint, it should be over INR 1,000 crores easily between all our businesses."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "Interiors business nominated for customers' future programmes, including electric vehicles",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "we have got nominated by many of our customers for some of their future programs, including all the electric vehicles."
+   },
+   {
+    "date": "2026-11-02",
+    "what": "Precision plastic parts for two-wheeler ABS, with supply from April 2027",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We already won the businesses from the customers. We are already putting up facilities to ensure that we are able to start the supply."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "EV motor business won a 300 kW platform",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "And we are also now venturing to another 300-kilowatt platform that we have recently won."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "New export business won in North America",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In fact, in North America, we have won some very good businesses, new businesses that we have won recently."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-08",
+    "kind": "acquisition",
+    "with": "Grupo Antolin (three Indian entities)",
+    "what": "100% acquisition of Antolin's Indian interiors and lighting businesses",
+    "opens": "Automotive interiors and lighting for passenger-vehicle makers",
+    "value_cr": 1670,
+    "doc": "T4",
+    "quote": "The transaction was completed in the first week of January 2026 at an enterprise value of EUR159 million or INR16,700 million approximately on a debt-free cash-free basis."
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "licence",
+    "with": "Antolin (Spain)",
+    "what": "Long-term technology licensing agreement, paid through a royalty",
+    "opens": "Access to Antolin's global interior technologies for India",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "SPRL will establish a long-term technology licensing agreement with Antolin, the global parent company headquartered in Spain."
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "acquisition",
+    "with": "Sunbeam Lightweighting Solutions (Craftsman Automation)",
+    "what": "Purchase of piston manufacturing lines",
+    "opens": "More piston capacity and some new products",
+    "value_cr": 28,
+    "doc": "T4",
+    "quote": "to acquire piston manufacturing lines and related machinery and assets for a total consideration of INR280 million."
+   },
+   {
+    "date": "2026-04-03",
+    "kind": "technology_tie_up",
+    "with": "Fuji Oozx (Japan)",
+    "what": "Engine valve know-how agreement extended by five years",
+    "opens": "Continued engine valve technology; nothing new",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "has executed a revised Technical Collaboration Agreement with Fuji OOZX INC."
+   },
+   {
+    "date": "2026-08-25",
+    "kind": "partnership",
+    "with": "Sunsure Solarpark / Sunsure Energy",
+    "what": "Equity investment of ₹6 crore in a group captive solar project, plus a power purchase agreement",
+    "opens": "Cheaper renewable power for its plants",
+    "value_cr": 6,
+    "doc": "T1",
+    "quote": "We are also increasing the use of renewable power, including the new power purchase agreement with Sunsure for our Pathredi and Neemrana facilities, which is expected to support further optimization of energy costs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record vehicle demand after the GST 2.0 tax cuts, with weighted industry production up about 17%",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The weighted average industry production grew by almost 17%."
+   },
+   {
+    "condition": "War-related increases in oil, tool and direct-material costs; aluminium cost rises are passed on to customers with a lag of one quarter",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But however, the prices of oil, the prices of direct materials, prices of tools, dyes continues to go up because of the situation of the war."
+   },
+   {
+    "condition": "ABS braking made mandatory on two-wheelers, creating demand for new precision plastic parts",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there has been a regulatory change of introducing the ABS system."
+   },
+   {
+    "condition": "Higher minimum wages and labour code costs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "These are basically new rules that have come up as per the Minimum Wages Act, where there are big change in minimum wages in Haryana and then the consequent effect across Rajasthan and UP and other places."
+   },
+   {
+    "condition": "EV penetration expected to rise from about 9-10% to 15-16% by 2030; management still expects more ICE engines in absolute terms",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we expect that by 2030, the penetration levels, which are at around 9%, 10% now, we expect it to go to between 15% to 16% across all segments of the market"
+   }
+  ],
+  "summary": "The main new thing is the Antolin India interiors and lighting business, bought in January 2026 for about ₹1,670 crore. It had ₹1,179 crore of revenue in FY25, roughly a fifth of the company's ₹5,601 crore of trailing sales, and it drives most of the jump in consolidated sales growth to 61%. It carries lower margins than the core: about 9-10% EBITDA at purchase, now 'early mid-teens', against about 20% for the legacy business. Together with acquisition interest costs, it pulled consolidated EBITDA margin down to 17.9% and made PAT growth lag sales growth. Two smaller new lines are growing fast but are not sized in the documents: EV motors and controllers, guided to 5x-7x growth and now EBITDA positive, and precision plastic parts for two-wheeler ABS, with supply starting April 2027 from a new Neemrana plant. Management also says new wins across the group should add over ₹1,000 crore of annual revenue at maturity, and it raised ₹1,000 crore through a QIP for more acquisitions not yet named. Still unproven: lifting Antolin's margins toward group levels, the real scale of the EV and ABS businesses, and the Antolin-licensed interior technologies, which are only at proof-of-concept stage.",
+  "nothing_new_because": null
+ }
+}

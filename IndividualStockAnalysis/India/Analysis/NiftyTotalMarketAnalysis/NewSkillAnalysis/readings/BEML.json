@@ -1,0 +1,1172 @@
+{
+ "symbol": "BEML",
+ "stamp": "2a57c5b467aa3d90c97b0985d7891d75",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:27",
+ "usage": {
+  "input": 62419,
+  "output": 27041,
+  "seconds": 209
+ },
+ "cost_usd": 0.790496,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4889.0,
+   "sales_prev_ttm_cr": 4002.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1192.0,
+   "sales_growth_latest_quarter": 0.42073897497020263,
+   "opm_pct": 7.0,
+   "industry": "Construction Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 411
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-12-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106885084",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749404",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542427",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-12-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106472238",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-04",
+    "title": "Investor presentation",
+    "doc_id": "106878336",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-06-10",
+    "title": "Investor presentation",
+    "doc_id": "106659424",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — the quadripartite Memorandum of Understanding (MoU)",
+    "doc_id": "106445299",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106459983",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460918",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461797",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461804",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106469334",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106508146",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — BEML Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025 and declared an interim dividend.",
+    "doc_id": "106523438",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523464",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524827",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Cessation — Cessation of Mr Bipin kumar Gupta as Independent of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528164",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — the first ever overseas order of metro rolling stock",
+    "doc_id": "106560276",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"BEML Limited and M/s Delhi Metro Rail Corporation Limited, New Delhi, have agreed to jointly bid for identifying, pursuing, and executing opportunities under a strategic partnership for Rail and Metro Projects in India and abroad. To conceptualize the same, a Memorandum of Understanding has been signed on 08.04.2026.\".",
+    "doc_id": "106585001",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106588196",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Cessation — Cessation of Shri Siva MakutamShri Vikas Kakatkar as Non- Executive Independent Director of the company w.e.f. April 16, 2026.",
+    "doc_id": "106591810",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106595568",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Cessation — Cessation of RANVIR SINGH CHOPRA as ED (Offg) of the company w.e.f. April 30, 2026.",
+    "doc_id": "106606824",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Shobha Sivasankaran as Chief General Manager (Finance) of the company w.e.f. May 14, 2026.",
+    "doc_id": "106624527",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — outcome of Board meeting",
+    "doc_id": "106646842",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Information for Investors '.",
+    "doc_id": "106646992",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Cessation — Cessation of Sasi Kumar K as Other of the company w.e.f. May 31, 2026.",
+    "doc_id": "106652334",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Appointment — Appointment of Mr Dinesh Mahur as Non- Executive Director of the company w.e.f. Jun 05, 2026.",
+    "doc_id": "106656122",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Cessation — Cessation of Mrs Meera Mohanty as Non- Executive Director of the company w.e.f. Jun 05, 2026.",
+    "doc_id": "106656123",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106676376",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106681414",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106701489",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Mr Sekar V as ED (OSD) - Palakkad of the company w.e.f. July 31, 2026.",
+    "doc_id": "106719936",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — BEML Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106730674",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106730816",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Update in details of KMPs authorized for determining/disclosing materiality of event/information under Reg 30 of SEBI (LODR), Reg, 2015.",
+    "doc_id": "106736675",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106737560",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106745803",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — BEML Limited has informed the Exchange that Pursuant to Article 95 and 97(1) & (2) of the Articles of Association of the Company, vide letter dated 18.08.2026, the President of India has appointed the following persons as Independent Directors (IDs) (Non-Official Directors) on the Board of Company:1. Smt. Promila Kundara 2. Shri Shankar Lal Agrawal 3. Shri Karunakaran Nambiar K Detail as required ",
+    "doc_id": "106748622",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Appointment — Appointment of Independent Directors on the Board of M/s. BEML Limited.",
+    "doc_id": "106752240",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Cessation — Cessation of Mr Shri Anil Jerath as Executive Director of the company w.e.f. August 31, 2026.",
+    "doc_id": "106762751",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Cessation — Cessation of Mr Shivakumar HG, ED(Offg.)- FPIIC of the company w.e.f. August 31, 2026.",
+    "doc_id": "106762783",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106765439",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106783907",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Mr Sanjay Som as Director (Mining & Construction Business) of the company w.e.f. September 30, 2026.",
+    "doc_id": "106802890",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Cessation — Cessation of Brigadier T Srinivasa Rao (Retd) as Chief General Manager- SBU Head - Armoured Business of the company w.e.f. September 30, 2026.",
+    "doc_id": "106802923",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release titled \"BEML Unveils India s First Indigenous 60-Ton Electric Dump Truck, Advancing Sustainable Mining\".",
+    "doc_id": "106804307",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106811952",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Cessation — Cessation of executives from the company consequent to their superannuation.",
+    "doc_id": "106838692",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — BEML Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846907",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106846917",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106873882",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) taken or orders passed — Imposition Of Fine By Stock Exchange For Quarter ended 30.09.2026.",
+    "doc_id": "106874233",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106877692",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878849",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "News Verification — The Exchange has sought clarification from BEML Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is awaited.",
+    "doc_id": "106881107",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "News Verification — The Exchange has sought clarification from BEML Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is attached.",
+    "doc_id": "106881371",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Appointment — Appointment of Shri Akhilesh Kumar- Director (Finance) and Shri Sundaresan S- Director (Mining & Construction Business)",
+    "doc_id": "106882979",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Appointment — Appointment of Sundaresan S as Director (Mining & Construction Business) of the company w.e.f. December 09, 2026.",
+    "doc_id": "106883004",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Appointment — Appointment of Mr Akhilesh Kumar as Director (Finance) of the company.",
+    "doc_id": "106883731",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Appointment — Appointment of Shri Prashant Bajpai Chief General Manager (Gr IX) Head Armoured Business & Shri Pradip Kumar Mandal Chief General Manager (Gr IX) Human Resources.",
+    "doc_id": "106887877",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "BEML is a government-controlled engineering company (Schedule 'A' PSU under the Ministry of Defence, 54.03% held by the Government of India). It has three verticals. Rail & Metro makes metro cars, rail coaches, Vande Bharat Sleeper trains, track machines and now high-speed trains for metro corporations, Indian Railways units and NHSRCL. Defence & Aerospace makes high-mobility vehicles, armoured recovery vehicles, mine and bridging systems and aerostructures for the Ministry of Defence and HAL. Mining & Construction makes dump trucks, rope shovels, dozers, excavators and motor graders, mainly for Coal India and other miners. The mix is shifting fast: in FY26 (sales ₹4,351 crore) Mining & Construction was 41%, Defence & Aerospace 35% and Rail & Metro 24%; in H1 FY27 (₹2,011 crore) Rail & Metro rose to 45%, Defence & Aerospace was 29% and Mining & Construction 26%.",
+  "new": [
+   {
+    "name": "High-speed (bullet) trainsets for the Mumbai–Ahmedabad corridor",
+    "kind": "business_line",
+    "what": "BEML is building India's own 280 kmph high-speed train with its own design and IP, with no technology partner. It has a dedicated new facility, Aditya, that can make one train a month. After the prototype, it won NHSRCL's order to supply and maintain 16 trains, its largest ever single order. Management expects the prototype to be dispatched by February, deliveries of 3-4 trains in FY28, peak revenue in FY29 and spill-over into FY30.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Prototype development under way through 2025-26; 16-train order received September 2026 (F038)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5432,
+     "capex_cr": null,
+     "target": "the revenue will start coming from the next financial year itself, 27-28 partly, and 28-29 will see the maximum high-speed train revenue",
+     "market": "More than 45 trains for the Mumbai–Ahmedabad corridor; over 10 years some 600 trains for all corridors put together"
+    },
+    "numbers_note": "₹5,432 crore is the value in P1; F038 says 'over ₹5,400 crore'. The order includes about 8 years of maintenance at roughly 4% a year, so the supply portion is smaller. An analyst, not the company, referred to an earlier ₹800 crore development order. Revenue is booked on dispatch, not by percentage of completion.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The order equals about 111% of trailing sales of ₹4,889 crore. Even spread evenly over FY28–FY30 it is about ₹1,800 crore a year, or about 37% of current sales, and management says FY29 will be the peak year.",
+    "earnings_effect": "Not stated. The CMD declined to give a margin until the prototype completes trials and is taken over for commercial service.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Highest ever single order from M/s. NHSRCL for Supply & Maintenance of 16 High Speed Trains worth Rs. 5432 Crores"
+     },
+     {
+      "doc": "T1",
+      "quote": "So the revenue will start coming from the next financial year itself, 27-28 partly, and 28-29 will see the maximum high-speed train revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "it is too early for me to say what is the margin because let the proto complete the testing trials, then we will be able to ascertain what will be the margin"
+     }
+    ],
+    "watch": "The prototype has not yet finished trials, the margin on a first-of-its-kind train is unknown, and capacity of one train a month leaves little room for delays."
+   },
+   {
+    "name": "Defence systems: Self-Propelled Mine Burier, Trawl assemblies and LRSAM base vehicles",
+    "kind": "product",
+    "what": "BEML is moving from supplying high-mobility vehicles to supplying complete defence systems. It won ₹767.54 crore for the Self-Propelled Mine Burier, which it will make in India for the first time, and ₹590 crore for tank trawl assemblies. It is developing 12x12 base vehicles for the long-range surface-to-air missile programme and expects to supply them by January. Management also expects another defence order in Q4 for which capex and manpower are already in place.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Trawl order April 2026; SPMB order December 2026; Strategic Systems SBU created earlier",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1357.54,
+     "capex_cr": null,
+     "target": "We are expecting an order of good value, and we are expecting it in Q4 of this year.",
+     "market": null
+    },
+    "numbers_note": "₹1,357.54 crore is the SPMB order (₹767.54 crore) plus the Trawl order (₹590 crore). No value is given for the LRSAM vehicle orders.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The two orders equal about 28% of trailing sales of ₹4,889 crore. Executed over several years, they would be roughly 5-10% of yearly sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "BEML Limited has secured a significant order valued at approximately ₹767.54 crore from the Ministry of Defence for the indigenous production of the Self-Propelled Mine Burier (SPMB)."
+     },
+     {
+      "doc": "T4",
+      "quote": "Basically, we have made a distinct shift from being only a high-mobility vehicle supplier to the complete system."
+     },
+     {
+      "doc": "T1",
+      "quote": "12x12 is indigenously getting developed by BEML, and we have received the orders, and it is expected by January we will be supplying this vehicle for defence."
+     }
+    ],
+    "watch": "Defence programmes take years from trials to bulk production, and the expected Q4 order is not yet won."
+   },
+   {
+    "name": "First overseas metro rolling stock order (Africa)",
+    "kind": "geography",
+    "what": "BEML won its first ever export order for metro trains: stainless-steel standard-gauge rolling stock for an African customer, worth about USD 60 million. It is obtaining the IRIS international rail certification to support rail exports. It lists further pursuits, including Tel Aviv Metro (USD 400 million indicative) and UAE (USD 90 million), beyond 2026-27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Letter of Intent March 2026 (F012)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 507,
+     "order_value_cr": 510,
+     "capex_cr": null,
+     "target": null,
+     "market": "Indicative potential: Tel Aviv Metro USD 400 million, UAE metro rolling stock USD 90 million (P1)"
+    },
+    "numbers_note": "Converted at ₹85 per US$, since the documents give no rate: USD 60 million is about ₹510 crore, and the USD 59.7 million still in the export order book is about ₹507 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹510 crore is roughly 10% of trailing sales. Spread over a multi-year metro delivery, it is about 2-5% of yearly sales unless the large pursuits such as Tel Aviv are won.",
+    "earnings_effect": "Management says margins rise as exports rise.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "This is the first ever overseas order secured by BEML for supply of metro rolling stock."
+     },
+     {
+      "doc": "T1",
+      "quote": "Number three is exports: as the export number goes up, the margin improves."
+     }
+    ],
+    "watch": "This is a first overseas metro contract, so execution risk and currency exposure are untested, and the larger pursuits are only prospects."
+   },
+   {
+    "name": "Export push in mining & construction and defence equipment",
+    "kind": "geography",
+    "what": "BEML has built its highest ever export order book, USD 115.1 million as of 30 September 2026. This includes 78 bulldozers for West Asia (USD 41.7 million), 100 excavators for Africa and an HMV export order to Southeast Asia (₹75.58 crore). In the H1 FY27 export order book, mining & construction accounts for USD 54.4 million and rail & metro for USD 60.7 million. A further USD 8.5 million was added in October–November 2026. The first West Asia lot has been dispatched. In December 2025 management saw mining as flat; by December 2026 the incoming mining director calls exports the next big opportunity.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Export orders booked from April 2026 (F014, F024, F042)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 978,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, the export market is going to boom now, especially for mining and construction.",
+     "market": "2026-27 pipeline: West Asia USD 46.8 million, North Africa USD 24 million, CIS USD 10 million (M&C); West Asia and Southeast Asia HMVs USD 9.5 million (D&A)"
+    },
+    "numbers_note": "The whole export book of USD 115.1 million is about ₹978 crore at ₹85 per US$; T1 calls it more than ₹1,000 crore. It includes the Africa metro order listed separately.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The mining & construction export book of about USD 54.4 million (roughly ₹460 crore at ₹85) is due to be largely delivered within about a year, close to 9% of trailing sales, and a pipeline of about USD 90 million follows.",
+    "earnings_effect": "Management says margins improve as exports rise.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Highest ever Export Order book of $115.1 M"
+     },
+     {
+      "doc": "T1",
+      "quote": "On the present export order, the first lot for West Asia has already been dispatched and by next quarter we are going to complete the order."
+     }
+    ],
+    "watch": "The book rests on a few West Asian and African customers, and repeat orders are not yet won."
+   },
+   {
+    "name": "Electric mining equipment (21 cu m electric rope shovel, 35T/60T electric dump trucks, 100T planned)",
+    "kind": "technology",
+    "what": "BEML has developed India's first indigenous electric mining machines. The 21 cubic metre electric rope shovel is in commercial use with Northern Coalfields at 86% availability. A 60-tonne electric dump truck was unveiled in September 2026 and a 100-tonne version is being developed. Management expects a WCL tender for the 60-tonne truck and says the government is discussing mandating an EV share in mining fleets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Rope shovel commercial from 29 April (2025); 60T EV truck unveiled 30 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order value, revenue or market size for the electric machines.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The 60 tonne electric dump truck was a requirement in this country for quite a long time, and we have launched the first one. We are now expecting commercial orders for this dump truck; WCL is coming out with a tender very soon."
+     },
+     {
+      "doc": "T1",
+      "quote": "last year we launched the 21 cubic metre electric rope shovel, which is running at 86% availability."
+     },
+     {
+      "doc": "T1",
+      "quote": "there is a discussion going on in the Government of India ministries that it will be made mandatory to have some percentage of the fleet operating on EV."
+     }
+    ],
+    "watch": "No commercial order for the electric trucks is reported yet, and the EV mandate is only under discussion."
+   },
+   {
+    "name": "190-tonne dump truck family won in open competition, plus 8-tonne tyre handler",
+    "kind": "product",
+    "what": "After supplying eight development units, BEML won a competitive Coal India tender for 190-tonne dumpers against Caterpillar and Tata Hitachi. The award is ₹270.54 crore for 7 trucks in P1, or about ₹320 crore including maintenance in F046. BEML now offers the full large-mine family, including the 21 cu m shovel, 550 HP grader, 850 HP dozer and a newly developed 8-tonne tyre handler. Execution is to start this financial year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of Award November 2026 (F046)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 320,
+     "capex_cr": null,
+     "target": "we intend to start executing from the current financial year itself",
+     "market": null
+    },
+    "numbers_note": "P1 gives ₹270.54 crore for the Notice of Award of 7 dumpers; F046 gives about ₹320 crore including maintenance.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹320 crore is roughly 6.5% of trailing sales and will be executed over more than one year, so about 2-5% a year unless more such tenders are won.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "BEML Limited has received a Letter of Award valued around Rs. 320 Crs. from Coal India Limited for supply of 190 T Mining Dumpers along with maintenance."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we, along with Caterpillar and Tata Hitachi— the three of us, were the main competitors, we got this under competition."
+     },
+     {
+      "doc": "T1",
+      "quote": "That was missing in our product portfolio. It has now been developed and we will shortly supply it to Coal India."
+     }
+    ],
+    "watch": "Winning on price against global makers may squeeze margins, and mining orders depend on Coal India's shift to the MDO buying model."
+   },
+   {
+    "name": "Aerostructures: LCH fuselage for HAL and the AMCA bid",
+    "kind": "product",
+    "what": "BEML won a ₹184.25 crore order from HAL to make Light Combat Helicopter fuselage aerostructures, which management calls a step towards AMCA. It has bid for the AMCA fighter programme in a consortium with Bharat Forge and Data Patterns, one of three cleared consortiums. In December 2026 the exchange queried a news report of an AMCA win; the company's response is attached to F051 but its content is not in these documents.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "LCH fuselage order August 2026 (F031)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 184.25,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹15,000 crore AMCA figure appears only in a news caption cited by the exchange, not in a company statement.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹184.25 crore is about 3.8% of trailing sales in total and will be spread over several years. AMCA is undecided and, per T4, a long programme.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "BEML Limited has secured a significant order worth Rs. 184.25 crore from Hindustan Aeronautics Limited (HAL) for the manufacture and supply of Light Combat Helicopter (LCH) Fuselage Aerostructures."
+     },
+     {
+      "doc": "T1",
+      "quote": "On AMCA, I am sure you are all aware that only three consortiums have been cleared. We have submitted the bid, and maybe in the current or the next financial year the winner will be decided."
+     }
+    ],
+    "watch": "The AMCA outcome is not confirmed in the company's own documents, and the programme is long-dated."
+   },
+   {
+    "name": "Vande Bharat Sleeper trains",
+    "kind": "product",
+    "what": "BEML designed and developed the Vande Bharat Sleeper, which was dedicated to the nation in January 2026. The trains have run about 6 lakh km with no major snags. Six trains have been handed over, a seventh supplied, and ICF added a ₹180.60 crore variation order. Management expects more commuter-rail orders on the back of its success.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Dedicated to the nation 17 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 180.6,
+     "capex_cr": null,
+     "target": "I also expect some orders from commuter rail, riding on the success of the Vande Bharat Sleeper",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given for this product; it sits within Rail & Metro (45% of H1 FY27 sales).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹180.60 crore variation order is quantified, and follow-on orders are not sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the Vande Bharat Sleeper that is so much talked about, six trains have already been given, the seventh has been supplied, and the eighth will start service trials any day."
+     },
+     {
+      "doc": "F037",
+      "quote": "BEML Limited has secured an additional order for manufacturing & supply of Vande Bharat (Sleeper) trainsets valued at about Rs. 180.60 crores from Integral Coach Factory."
+     }
+    ],
+    "watch": "The current order is small, and repeat volume depends on new railway tenders."
+   },
+   {
+    "name": "New rolling-stock capacity: BRAHMA plant at Bhopal and Aditya facility",
+    "kind": "capacity",
+    "what": "The board approved about ₹1,500 crore, funded by long-term debt, for a greenfield rail plant (BRAHMA) near Bhopal. Phase 1 (about ₹900 crore) is to add at least 300 cars a year to current capacity of 200-250, and Phase 2 is to take the plant to 800 cars a year. The Aditya facility for high-speed trains is already operating. Management plans ₹1,700-1,800 crore of capex over the next two to three years and says current capacity caps sales at about ₹5,000 crore, close to today's ₹4,889 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval February 2026 (F010); BRAHMA inaugurated by the Railway Minister (P2)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1500,
+     "target": "we will be able to enhance our current capacity of rolling stock by at least 300 cars per annum",
+     "market": "overall rolling stock requirement in the coming 10 years will be around 13,000 to 14,000 coaches"
+    },
+    "numbers_note": "₹1,500 crore includes GST. Group capex is planned at ₹1,700-1,800 crore over two to three years, with peak debt of ₹1,000-1,100 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity in cars is stated, but no revenue per car or ramp-up schedule is given.",
+    "earnings_effect": "The plant is debt-funded. Management expects ROCE of about 13-14%, with returns on capex starting this year and more from next year.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "has approved an estimated investment of approximately ₹1,500 crores for ‘Greenfield Rail Manufacturing facility – BRAHMA- at Umariya, near Bhopal, Madhya Pradesh."
+     },
+     {
+      "doc": "T3",
+      "quote": "The first phase itself will make the plant fully operational, and we will be able to enhance our current capacity of rolling stock by at least 300 cars per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say Rs 5,000 crores is definitely the peak capacity."
+     }
+    ],
+    "watch": "Sales are already near the stated ₹5,000 crore ceiling, so growth depends on Phase 1 being finished on time (18-24 months from February 2026)."
+   },
+   {
+    "name": "Maritime and port cranes",
+    "kind": "business_line",
+    "what": "BEML plans to make ship-to-shore, rubber-tyred and rail-mounted gantry cranes for ports and Goliath cranes for shipbuilding, a product with no Indian maker today. It signed an MoU with HD Korea Shipbuilding and HD Hyundai Samho and a financing MoU with Sagarmala Finance, and set up a Maritime SBU. It needs a waterfront site of 100-150 acres; in February 2026 the detailed project report was still being prepared.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoUs December 2025 (F004, F005)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it should give us a revenue of INR5,000 crores, maybe five years from now",
+     "market": "at least 70 to 80 ship-to-shore cranes per annum based on the current estimates"
+    },
+    "numbers_note": "In December 2025 (T4) management put the opportunity at ₹4,000-5,000 crore from about 50 ship-to-shore cranes a year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says revenue starts three to three-and-a-half years from February 2026, so little or none falls within a three-year window, even though the five-year target equals today's whole sales.",
+    "earnings_effect": "Not stated. It needs a new greenfield waterfront plant whose cost is not given.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "BEML Limited, HD Korea Shipbuilding & Offshore Engineering and HD Hyundai Samho Heavy Industries have signed a tripartite MoU to jointly design, develop, manufacture, and support nextgeneration conventional & autonomous maritime and port cranes in India"
+     },
+     {
+      "doc": "T3",
+      "quote": "So it will start giving us revenue maybe three years to three and a half years from now. And the total revenue that I mentioned, it should give us a revenue of INR5,000 crores, maybe five years from now."
+     },
+     {
+      "doc": "T1",
+      "quote": "for the tunnel boring machine and the cranes we have to start work from scratch."
+     }
+    ],
+    "watch": "No site, plant cost or order exists yet, and BEML has no record in this product."
+   },
+   {
+    "name": "Tunnel boring machines",
+    "kind": "business_line",
+    "what": "BEML plans its own clean-sheet 6.5-metre tunnel boring machine for metro projects, starting with a pilot of four machines. It says first delivery takes at least 22 months from day zero plus six months to commission. Management cites a $5 billion Indian requirement over 10 years and names Herrenknecht as the entrenched leader.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Announced February 2026 (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "in India itself, the next 10 years, the requirement is around $5 billion"
+    },
+    "numbers_note": "$5 billion is about ₹42,500 crore at ₹85 per US$.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "With 28-30 months to the first commissioned machine and no order yet, little revenue falls within three years. In T3 the CMD said he did not expect any revenue as such.",
+    "earnings_effect": "Not stated; this is a development phase.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We'll be starting a pilot project very soon where we'll be building four such Tunnel Boring Machines."
+     },
+     {
+      "doc": "T1",
+      "quote": "From day zero, it will take us a minimum of 22 months to deliver to site, and another six months for us to commission the equipment at site."
+     }
+    ],
+    "watch": "No development order or partner is confirmed, and it would compete with an entrenched global leader."
+   },
+   {
+    "name": "Surface and continuous miners (Tesmec partnership)",
+    "kind": "partnership",
+    "what": "To reduce dependence on Coal India's open-cast equipment buying, BEML partnered with Tesmec of Italy for surface miners and was seeking a partner for continuous miners for underground coal. Management expects underground mining output to grow 4 to 8 times in 5-6 years. The latest call (T1) gives no update.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Agreement with Tesmec around December 2025 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "underground mining from the current 25 million ton per annum production, it is envisaged 4 to 8 times jump in the next 5-6 years to 200 million ton"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, revenue or investment are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "foraying into underground mining by way of continuous miners and surface miners, for which we have just entered into a partnership with Tesmec Italy."
+     },
+     {
+      "doc": "T4",
+      "quote": "Next is the continuous miner, because the underground mining from the current 25 million ton per annum production, it is envisaged 4 to 8 times jump in the next 5-6 years to 200 million ton."
+     }
+    ],
+    "watch": "No tender win or continuous-miner partner has been reported."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-18",
+    "what": "Supply and maintenance of 16 high-speed trains and allied works for the Mumbai–Ahmedabad High Speed Rail corridor",
+    "customer": "National High Speed Rail Corporation Limited (NHSRCL)",
+    "value_cr": 5432,
+    "new_segment": true,
+    "doc": "F038",
+    "quote": "BEML Limited has secured an order valued at over ₹ 5,400/Crores from M/s. National High Speed Rail Corporation Limited (NHSRCL), for the supply and maintenance of High Speed Rolling Stock and allied works for the Mumbai Ahmedabad High Speed Rail (MAHSR) Corridor."
+   },
+   {
+    "date": "2026-12-03",
+    "what": "Indigenous production of the Self-Propelled Mine Burier",
+    "customer": "Ministry of Defence",
+    "value_cr": 767.54,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "BEML Limited has secured a significant order valued at approximately ₹767.54 crore from the Ministry of Defence for the indigenous production of the Self-Propelled Mine Burier (SPMB)."
+   },
+   {
+    "date": "2026-04-21",
+    "what": "Trawl assemblies for T-72 and T-90 tanks",
+    "customer": "Ministry of Defence",
+    "value_cr": 590,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "BEML Limited has secured an order from the Ministry of Defence for supply of Trawl Assemblies with a contract value of Rs. 590 crores approximately."
+   },
+   {
+    "date": "2026-03-18",
+    "what": "First overseas metro rolling stock order, standard gauge, for the African region (about ₹510 crore at ₹85 per US$)",
+    "customer": null,
+    "value_cr": 510,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "The order comprises of stainless-steel standard gauge metro rolling stock valuing of approximately USD 60 million."
+   },
+   {
+    "date": "2025-12-03",
+    "what": "Additional trainsets for Bangalore Metro Phase II",
+    "customer": "Bangalore Metro Rail Corporation Limited (BMRCL)",
+    "value_cr": 414,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "BEML Limited has secured an additional order from Bangalore Metro Rail Corporation Limited (BMRCL) for the supply of additional trainsets for the Bangalore Metro Rail Project, Phase II, valued at Rs. 414 Crores."
+   },
+   {
+    "date": "2026-11-30",
+    "what": "190-tonne mining dumpers with maintenance, won in competition",
+    "customer": "Coal India Limited",
+    "value_cr": 320,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "BEML Limited has received a Letter of Award valued around Rs. 320 Crs. from Coal India Limited for supply of 190 T Mining Dumpers along with maintenance."
+   },
+   {
+    "date": "2026-04-13",
+    "what": "Export of heavy earth-moving equipment to the Middle East (USD 36.38 million, about ₹309 crore at ₹85 per US$; raised to USD 41.73 million in June 2026)",
+    "customer": null,
+    "value_cr": 309,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "BEML Limited has secured an export order of USD 36.38 million from Middle East region for the supply of heavy Earth Moving Equipment for infrastructure development applications."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Light Combat Helicopter fuselage aerostructures",
+    "customer": "Hindustan Aeronautics Limited (HAL)",
+    "value_cr": 184.25,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "BEML Limited has secured a significant order worth Rs. 184.25 crore from Hindustan Aeronautics Limited (HAL) for the manufacture and supply of Light Combat Helicopter (LCH) Fuselage Aerostructures."
+   },
+   {
+    "date": "2026-09-02",
+    "what": "Additional Vande Bharat Sleeper trainsets",
+    "customer": "Integral Coach Factory",
+    "value_cr": 180.6,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "BEML Limited has secured an additional order for manufacturing & supply of Vande Bharat (Sleeper) trainsets valued at about Rs. 180.60 crores from Integral Coach Factory."
+   },
+   {
+    "date": "2025-12-04",
+    "what": "Switch rail grinding machines for Indian Railways track maintenance",
+    "customer": "Loram Rail Maintenance India Private Limited",
+    "value_cr": 157,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "BEML Limited has secured an order for manufacturing of Switch Rail Grinding Machines valued at Rs. 157 Crores from M/s Loram Rail Maintenance India Private Limited."
+   }
+  ],
+  "order_book": {
+   "value_cr": 22000,
+   "as_of": "2026-12-04",
+   "doc": "T1",
+   "quote": "Now this order book was Rs 21,380 crore, plus Rs 767 crore received yesterday, so we have now crossed Rs 22,000 crore."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-05",
+    "kind": "mou",
+    "with": "HD Korea Shipbuilding & Offshore Engineering and HD Hyundai Samho Heavy Industries",
+    "what": "Tripartite MoU to jointly design, develop, make and support conventional and autonomous maritime and port cranes in India",
+    "opens": "Entry into port and shipbuilding cranes, a product BEML has never made",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "BEML Limited, HD Korea Shipbuilding & Offshore Engineering and HD Hyundai Samho Heavy Industries have signed a tripartite MoU to jointly design, develop, manufacture, and support nextgeneration conventional & autonomous maritime and port cranes in India"
+   },
+   {
+    "date": "2025-12-05",
+    "kind": "mou",
+    "with": "Sagarmala Finance Corporation Limited (SMFCL)",
+    "what": "Strategic MoU for financial support to domestic maritime manufacturing",
+    "opens": "Funding access for the planned maritime crane business",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "BEML Limited has signed a strategic MoU with Sagarmala Finance Corporation Limited (SMFCL) to unlock dedicated financial support for India’s domestic maritime manufacturing ecosystem."
+   },
+   {
+    "date": "2026-04-08",
+    "kind": "mou",
+    "with": "Delhi Metro Rail Corporation (DMRC)",
+    "what": "Joint bidding for rail and metro projects in India and abroad",
+    "opens": "Overseas metro bids, including Tel Aviv Metro prequalification per P2",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "BEML Limited and M/s Delhi Metro Rail Corporation Limited, New Delhi, have agreed to jointly bid for identifying, pursuing, and executing opportunities under a strategic partnership for Rail and Metro Projects in India and abroad."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Tesmec (Italy)",
+    "what": "Partnership for surface miners and underground mining equipment",
+    "opens": "Surface-miner and underground mechanised mining segments",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "foraying into underground mining by way of continuous miners and surface miners, for which we have just entered into a partnership with Tesmec Italy."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Bharat Forge and Data Patterns",
+    "what": "Consortium bid for the AMCA fighter aircraft programme",
+    "opens": "A role in aerostructures for a fighter programme",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have participated with Bharat Forge and Data Patterns."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "mou",
+    "with": "Andhra Pradesh Maritime Board, DMRC and Umeandus Technologies India",
+    "what": "Execution partner for a pilot real-time automatic cargo evacuation system at Machilipatnam Port",
+    "opens": "Port freight transport systems, at pilot scale",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "The MoU parties have formed an alliance covering the areas of Real Time Automatic Cargo Evacuation System (e-FTS, Enhance Freight Transport System) wherein APMB is the client and DMRC (Lead member), BEML & UTIPL are execution partners"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "SMH Rail (Malaysia)",
+    "what": "MoU to jointly explore rail and metro opportunities",
+    "opens": "Rail and metro export opportunities in Malaysia, Southeast Asia and Africa",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "SMH Rail (Malaysia): MoU In place to jointly explore Rail & Metro"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large rolling-stock demand over the next decade from metros, high-speed corridors and commuter rail",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We have done an analysis, and the overall rolling stock requirement in the coming 10 years will be around 13,000 to 14,000 coaches, which is huge."
+   },
+   {
+    "condition": "New PLI scheme covering construction equipment, tunnel boring machines and cranes",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The recent PLI announcement is a game changer and a very, very positive impact for the manufacturing industry."
+   },
+   {
+    "condition": "Possible mandate for a share of mining fleets to be electric",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "there is a discussion going on in the Government of India ministries that it will be made mandatory to have some percentage of the fleet operating on EV."
+   },
+   {
+    "condition": "Coal India moving from buying equipment itself to mine developer-operators, who prefer leasing, lower-end or second-hand machines",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The challenge in mining is the changing acquisition model of Coal India."
+   },
+   {
+    "condition": "Higher metal prices, inflation, crude, currency and interest rates",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "in spite of major headwinds on all fronts, you know—the metal indices, inflation, then the crude price increase, the forex, and the repo rate increase"
+   }
+  ],
+  "summary": "The biggest new thing at BEML is high-speed trains. A ₹5,432 crore NHSRCL order for 16 trainsets, larger than a full year's sales of ₹4,889 crore, should bring revenue partly in FY28 and mostly in FY29-FY30, but its margin is undisclosed until the prototype clears trials. Alongside it, BEML is moving into complete defence systems (₹1,358 crore of mine-burier and trawl orders), has its first overseas metro order (about USD 60 million) and a record USD 115 million export book. It has also won a competitive 190-tonne dumper tender against Caterpillar and launched electric mining machines. Together these lifted the order book past ₹22,000 crore and pushed Rail & Metro to 45% of H1 FY27 sales. Tunnel boring machines and port cranes are announced only, and management itself does not expect crane revenue for three or more years. Earnings are the weak point: H1 FY27 EBITDA margin was 4.41% and PAT ₹6 crore. Management only aims to get back to about 12% EBITDA, says existing capacity caps sales near ₹5,000 crore, and plans ₹1,700-1,800 crore of mostly debt-funded capex. Execution of the new plants and of first-of-kind products is therefore the key unproven point.",
+  "nothing_new_because": null
+ }
+}

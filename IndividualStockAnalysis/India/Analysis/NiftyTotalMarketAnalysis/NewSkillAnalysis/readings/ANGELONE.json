@@ -1,0 +1,870 @@
+{
+ "symbol": "ANGELONE",
+ "stamp": "68d80963dcad91d85f3cc3e2cc58a294",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:27",
+ "usage": {
+  "input": 158859,
+  "output": 12496,
+  "seconds": 99
+ },
+ "cost_usd": 0.885356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5651.0,
+   "sales_prev_ttm_cr": 4661.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1427.0,
+   "sales_growth_latest_quarter": 0.18718801996672219,
+   "opm_pct": 45.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 307
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106823195",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106705154",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106665979",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106596865",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106503998",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818939",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-15",
+    "title": "Investor presentation",
+    "doc_id": "106699118",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Action(s) taken or orders passed — adjudication order passed by SEBI",
+    "doc_id": "106439443",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106447541",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106459686",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "News Verification — The Exchange has sought clarification from Angel One Limited with respect to recent news item captioned Cloudflare down: Brief outage hits trading platforms like Zerodha, Groww and others. The response from the Company is awaited.",
+    "doc_id": "106461987",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "News Verification — The Exchange has sought clarification from Angel One Limited with respect to recent news item captioned Cloudflare down: Brief outage hits trading platforms like Zerodha, Groww and others. The response from the Company is attached.",
+    "doc_id": "106462169",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Clarification on recent media publication appearing on www.moneycontrol.com dated December 05, 2025 captioned Cloudflare down: Outage hits trading platforms like Zerodha, Groww and others '.",
+    "doc_id": "106462171",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — ' AngelOne Limited has been awarded ISO 22301:2019 Certification for its Business ContinuityManagement System (BCMS) by Intertek Certification Limited on December 22, 2025'.",
+    "doc_id": "106474777",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — change in Management-appointment of Mr. Ajit Sinha as General Counsel of the Company with effect from January 05, 2026",
+    "doc_id": "106487268",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"Press Release - Ajit Sinha joins Angel One as General Counsel\".",
+    "doc_id": "106488019",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December 2025 and Q3 FY 26",
+    "doc_id": "106491045",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Board meeting held on January 15, 2026.",
+    "doc_id": "106498347",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Outcome of Board Meeting — Angel One Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106498361",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Stock split — Angel One Limited has informed the Exchange that the Board of Directors at its meeting held on January 15, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 10 equity shares of Re. 1 each.",
+    "doc_id": "106498362",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Stock split — Angel One Limited has informed the Exchange that the Board of Directors at its meeting held on January 15, 2026, has considered and approved subdivision of 1 equity shares of 10 each into 10 equity shares of 1 each.",
+    "doc_id": "106498374",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"Press Release- Q3 FY26 Business Performance Highlights\".",
+    "doc_id": "106498394",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Financial Results for quarter ended December 31,2025'.",
+    "doc_id": "106499020",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Intimation under Regulation 30 and 47 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Newspaper Advertisements for Postal Ballot Notice (through Remote E-voting).",
+    "doc_id": "106501967",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026. Outcome of Loan, Investment and Borrowings Committee Meeting Issuance of Senior, Rated, Secured, Listed, Redeemable Non-Convertible Debentures ( NCDs )",
+    "doc_id": "106517547",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106517564",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106518792",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106550991",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — Board of Directors will consider declaration of the 2nd interim dividend, for the financial year 2025-26, by circular resolution on Friday, March 20, 2026",
+    "doc_id": "106558562",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106561665",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026 Q4 26 and FY 26",
+    "doc_id": "106582876",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Angel One Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106591932",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Q4 FY26 Business Performance Highlights\".",
+    "doc_id": "106591937",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting",
+    "doc_id": "106591947",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106591958",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106610530",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614589",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106615167",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106642273",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106654405",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Appointment — Appointment of Mr AjitNarayan as ChIef Technology officer of the company w.e.f. Jun 08, 2026.",
+    "doc_id": "106654666",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Ajit Narayanan Joins Angel One as Chief Technology Officer\".",
+    "doc_id": "106654687",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106663746",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — transcript of 30th AGM",
+    "doc_id": "106665979",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106685193",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Angel One Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106698917",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"Q1 FY27 Business Performance Highlights\".",
+    "doc_id": "106698953",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Ms Deloitte Haskins & Sells LLP as Other of the company w.e.f. April 01, 2027.",
+    "doc_id": "106698978",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106725514",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106769136",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106807750",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Angel One Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106818844",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"Q2 FY27 Business Performance Highlights\"",
+    "doc_id": "106818951",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106843313",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Resignation — Resignation of Mr. Arief Mohamad as Other of the company w.e.f. December 31, 2026.",
+    "doc_id": "106870126",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106871457",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106871459",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106871462",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106879815",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Angel One is a retail stockbroker and fintech platform with about 40 million users, most acquired digitally and about 90% from Tier 2, Tier 3 and smaller towns. It earns money from brokerage on equity cash, futures and options, and commodities, from interest on its client funding (margin trading) book and exchange deposits, and from depository fees. It also distributes mutual funds, personal loans, IPOs and insurance, and runs a wealth manager (Ionic Wealth) and a passive asset management company. In Q2 FY27 (₹14.3 billion gross income), gross broking was about 55% of revenue (F&O 39%, cash 9%, commodity 7%), interest income 36%, distribution about 5%, depository about 4% and other 1%. A year earlier broking was close to 60%.",
+  "new": [
+   {
+    "name": "Client funding (margin trade funding) book",
+    "kind": "business_line",
+    "what": "Angel One lends to its broking clients against their shares and earns interest at 14.99%. The book has grown roughly tenfold since FY20. The average book reached ₹74.5 billion in Q2 FY27, up more than 40% year on year, and the period-end book was ₹82.1 billion across 437,000 clients. Together with interest on exchange deposits, it has made interest income about 36% of gross revenue and is the main reason revenue is less dependent on F&O.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Scaled up since FY21 after a fund raise (the presentation timeline states 'scaled-up MTF book'); record highs every quarter in FY26–FY27",
+    "numbers": {
+     "revenue_cr": 510,
+     "revenue_period": "Q2 FY27 interest income, including interest on FDs with exchanges",
+     "share_of_sales_pct": 36,
+     "growth_pct": 34,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No number given; 'technically, we can grow this book substantially from where we are given the leverage that we have'",
+     "market": null
+    },
+    "numbers_note": "₹5.1 billion = ₹510 crore. Interest income also includes interest on fixed deposits placed with clearing corporations, so the funding book's own share is below 36%. Average book ₹74.5 billion = ₹7,450 crore; closing book ₹82.1 billion = ₹8,210 crore. The November 2026 monthly update (F052) shows the average book falling to ₹70.73 billion.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Interest income is already ₹510 crore a quarter, about 36% of gross revenue, and grew 34% year on year against 18.9% for total revenue.",
+    "earnings_effect": "Interest spread business funded by borrowings of about ₹75.5 billion. The CFO said cost of borrowing rose marginally with the RBI benchmark rate but 'the NIMs haven't really gotten impacted'. Management describes delinquencies as negligible.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Interest income grew 34% year-on-year and 9% sequentially to ₹ 5.1 billion, supported by the continued expansion of our client funding book."
+     },
+     {
+      "doc": "T1",
+      "quote": "The average client funding book increased over 40% year-on-year to ₹ 74.5 billion, while the closing book reached a record ₹ 82.1 billion."
+     }
+    ],
+    "watch": "The business depends on market sentiment and on borrowing costs and bank funding rules, and the November 2026 average book fell 9.4% month on month."
+   },
+   {
+    "name": "Credit distribution (personal loans via partner lenders), within a broader distribution push",
+    "kind": "business_line",
+    "what": "Angel One originates personal loans for 7 partner banks and NBFCs through deep API integrations. It takes no credit risk and offers no first-loss guarantee (FLDG). Disbursals were ₹6.9 billion in Q2 FY27, up 51.8% year on year, and September 2026 hit a record ₹2.8 billion, an annualised run rate of ₹33 billion. Lifetime distribution is ₹39.4 billion to 179,000 borrowers. Together with mutual funds, IPOs and insurance, distribution is now about 5% of revenue, up from 3% the prior quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Expanded product suite into credit in FY25 per the company timeline; disbursals grew steadily through FY26 and dipped in Q4 FY26–Q1 FY27 before recovering",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": 51.8,
+     "order_book_cr": null,
+     "order_value_cr": 690,
+     "capex_cr": null,
+     "target": "'over the next 2, 3 years, we should expect again same guidance, low double digit in terms of revenue and it will start contributing and accretive to our PAT'",
+     "market": "Users take over ₹1,000 billion (₹1 lakh crore) of personal loans a year from the broader market (FY26)"
+    },
+    "numbers_note": "The 5% share is for all distribution income (credit, MF, IPO, insurance); the company does not break it out. The ₹690 crore is the value of loans distributed in Q2 FY27 (₹6.9 billion), not revenue. Growth of 51.8% is year-on-year growth in loans distributed. An analyst cited distribution income of about ₹71 crore for the quarter; the company did not confirm a breakdown.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management guides distribution to 'low double digit' of revenue in 2–3 years, from about 5% now. That puts it at the bottom of the 10–25% band, with credit the largest driver.",
+    "earnings_effect": "Management says the line will be 'accretive to our PAT'. It carries no balance-sheet credit risk ('no FLDG whatsoever'), and take rates are described as 'generally best in kind in the industry'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In September, we delivered our highest ever credit distribution, taking our annualized run rate to ₹ 33 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "But over the next 2, 3 years, we should expect again same guidance, low double digit in terms of revenue and it will start contributing and accretive to our PAT."
+     },
+     {
+      "doc": "T1",
+      "quote": "As you rightly said, it's about 5% in this quarter."
+     }
+    ],
+    "watch": "Volumes depend on lenders' risk appetite and pricing. Disbursals fell from ₹7.1 billion in Q3 FY26 to ₹5.3 billion in Q1 FY27 before recovering, and the partner list changed during the year."
+   },
+   {
+    "name": "Own NBFC lending: loan against securities",
+    "kind": "business_line",
+    "what": "Angel One is starting balance-sheet lending through its own NBFC. The first product is loans against securities held in clients' demat accounts. The company proposed a capital infusion of up to ₹1.5 billion into the NBFC, ran a small pilot in July 2026, and launched an early beta in Q2 FY27. This is the first time it takes credit on its own book beyond margin funding.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Capital infusion proposed in April 2026; small pilot by July 2026; early beta launched Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "'in next two or three quarters, you should see that business becoming big' (July 2026)",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the proposed capital infusion of up to ₹1.5 billion (₹150 crore), not plant capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No book size, revenue or target figure is given beyond the ₹150 crore capital infusion.",
+    "earnings_effect": "Not stated; it is an investment-phase business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We upgraded our probability of default model and launched the early beta of our loan against securities offering."
+     },
+     {
+      "doc": "T4",
+      "quote": "the company has proposed a capital infusion of up to ₹1.5 billion each into our wealth management business and our NBFC platform"
+     },
+     {
+      "doc": "T2",
+      "quote": "As and when we get more experience from the customers, we'll open up the entire base, and in next two or three quarters, you should see that business becoming big."
+     }
+    ],
+    "watch": "The business is still in beta, and own-book lending brings credit and funding risk the distribution model avoids."
+   },
+   {
+    "name": "Ionic Wealth (wealth management for UHNI, HNI and affluent clients)",
+    "kind": "business_line",
+    "what": "Ionic Wealth is a wealth management subsidiary built by experienced industry hires. It serves ultra-HNI families through relationship managers and the ₹1–50 crore net-worth segment through an omnichannel 'wealth tech' model. AUM reached ₹160 billion in Q2 FY27, up 19.1% quarter on quarter, from about ₹82 billion in December 2025. About 86% of AUM is recurring-revenue (ARR) assets, across more than 2,975 clients. Revenue is not disclosed.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Started about 5–6 quarters before July 2026 (FY25)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 19.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Breakeven visibility in about 3 to 4 years; margins 'in line with the industry standards'",
+     "market": "India wealth management industry US$1.1 trillion, expected 25–30% CAGR over 10 years"
+    },
+    "numbers_note": "AUM ₹160 billion = ₹16,000 crore; growth of 19.1% is quarter-on-quarter AUM growth. The capex figure is the proposed capital infusion of up to ₹1.5 billion (₹150 crore). Revenue is not disclosed. Management put industry yields in this segment near 0.5% of AUM.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At the roughly 0.5% yield management cited, ₹16,000 crore of AUM implies about ₹80 crore a year, around 1.4% of trailing sales of ₹5,651 crore. Reaching 2–5% would need AUM to roughly double or more at that yield, which recent growth makes possible but no target confirms.",
+    "earnings_effect": "Loss-making investment phase. Wealth and AMC together reduce consolidated operating margin by about 3.5–4%, up from the 2.5–3% guided in April 2026. Breakeven is guided in about 3–4 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our wealth business is gaining depth as well with Ionic Wealth AUM at ₹ 160 billion, up 19.1% over Q1 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "The margins overall at an industry level are more closer to that 0.5% kind of"
+     },
+     {
+      "doc": "T2",
+      "quote": "We've always maintained that we have a plan that we are working with, which gives us about 3 to 4 years in terms of having a more potential breakeven visibility."
+     }
+    ],
+    "watch": "Revenue lags AUM and is undisclosed, the burn is rising, and UHNI assets can be lumpy and tied to individual relationship managers."
+   },
+   {
+    "name": "Angel One Asset Management (passive mutual funds)",
+    "kind": "business_line",
+    "what": "Angel One runs a passive-only AMC with 11 index fund, ETF and fund-of-fund schemes. AUM was ₹5.7 billion at September 2026, down 8.7% quarter on quarter, across 259,000 folios. The CEO resigned in May 2026, an interim CEO is in place, and management says it is evaluating a 'comprehensive play' including a new leader.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Started about 15 months before July 2026 (around April 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": -8.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No target stated; 'we'll share more in future quarters'",
+     "market": "India mutual fund industry AUM ₹82.6 trillion (September 2026)"
+    },
+    "numbers_note": "AUM ₹5.7 billion = ₹570 crore; the -8.7% is quarter-on-quarter AUM change.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹570 crore of passive AUM earns very little against ₹5,651 crore of sales, and no target or expansion plan has been quantified.",
+    "earnings_effect": "Investment phase; included in the 3.5–4% margin drag from new businesses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Asset Management, our AUM stands at nearly ₹ 6 billion, and we are evaluating a comprehensive play in this business, including bringing a new leader to build, scale, build and scale."
+     },
+     {
+      "doc": "F032",
+      "quote": "The Company hereby informs that Mr. Hemen Bhatia has tendered his resignation from the position of Chief Executive Officer of Angel One’s Asset Management Business on May 26, 2026, effective from the close of business hours on June 18, 2026."
+     }
+    ],
+    "watch": "AUM is small and falling, the strategy is unsettled, and the business has no permanent head."
+   },
+   {
+    "name": "U.S. stock investing via GIFT City (Global Access Provider)",
+    "kind": "geography",
+    "what": "Angel One received authorisation to operate as a Global Access Provider in IFSC (GIFT City). It is piloting U.S. stock trading with a U.S. brokerage partner, and orders are already flowing from a set of live customers. Investment is limited by the RBI's Liberalised Remittance Scheme (US$250,000 a year per person).",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "GIFT City licence noted in July 2026; live pilot in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, revenue or pricing figures for this offering.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "First, we have received authorization to operate as a Global Access Provider in the IFSC. With that, we are piloting U.S. stocks on our platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "As AK mentioned, we are operating through GIFT City and we were tied up with a U.S. brokerage firm kind of partners with us, right?"
+     }
+    ],
+    "watch": "The product is a pilot, depends on a third-party partner, and is capped by LRS limits."
+   },
+   {
+    "name": "Life insurance joint venture with LivWell Holdings",
+    "kind": "partnership",
+    "what": "In 2026 Angel One announced a joint venture with LivWell Holdings to build a tech-led life insurance business. The venture will also distribute other manufacturers' insurance products. Management believes IRDAI's proposed commission reset favours digital platforms like its own.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2026 (JV announced)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, revenue or timeline figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "JV with LivWell Holdings - techled, curated life insurance products, while also distributing insurance products for other manufacturers"
+     }
+    ],
+    "watch": "Only announced so far; any insurance manufacturing licence and the capital need are not described."
+   },
+   {
+    "name": "Commodity broking",
+    "kind": "product",
+    "what": "Commodity trading on MCX is growing fast for Angel One. Its commodity turnover more than doubled year on year, and commodity ADTO was ₹3,473 billion in November 2026, up 109% year on year. Commodity brokerage is about 7% of gross revenue, up from about 4% two years earlier. Angel One's share of retail turnover fell to 44% as new participants entered and the market expanded.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Growth through FY26–FY27; record order and turnover levels in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 7% share is commodity brokerage as a share of Q2 FY27 gross income, from the investor presentation.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Commodity brokerage is already about 7% of gross revenue (6.1% in Q3 FY26 per the CFO), but market share is falling as competitors enter.",
+    "earnings_effect": "Not stated separately. Management said commodities helped realisations in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In commodities, our turnover more than doubled over last year. Our share came down to 44% because of market expansion owing to more participants entering the market, which is a sign of how fast the segment is growing."
+     }
+    ],
+    "watch": "Share fell from 65% to 44% in a year, and volumes swing with gold, silver and crude volatility."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "LivWell Holdings",
+    "what": "Joint venture to build a tech-led life insurance business",
+    "opens": "Insurance manufacturing and wider insurance distribution",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "JV with LivWell Holdings - techled, curated life insurance products, while also distributing insurance products for other manufacturers"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A U.S. brokerage firm (not named)",
+    "what": "Partner for executing U.S. stock trades through GIFT City",
+    "opens": "Access to U.S. equities for Indian clients",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "As AK mentioned, we are operating through GIFT City and we were tied up with a U.S. brokerage firm kind of partners with us, right?"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "7 lenders: Credit Saison, Aditya Birla Capital, SMFG India, IDFC First, Poonawala Fincorp, Finnable, Fibe (Fibe replaced KreditBee between the Q1 and Q2 FY27 presentations)",
+    "what": "API-integrated personal loan distribution partnerships",
+    "opens": "Credit distribution revenue without balance-sheet risk",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "On the PL side, we work with 7 lenders right now, and over time, some of the lenders come in and they scale with us and some of the lenders who don't scale with us, we sort of offload them."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "F&O and other market regulations have cut trading volumes, with orders down 9.8% quarter on quarter in Q2 FY27",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you know, there have been some regulatory changes that have impacted the market volumes."
+   },
+   {
+    "condition": "SEBI's October 2026 circular updating the closing auction session (CAS) gives traders clarity; October industry options ADTO was up about 39% month to date",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The road ahead is also getting clearer with SEBI circular yesterday evening on updates to closing auction session, CAS. This will bring greater clarity to traders, and we expect that to create some tailwind for us."
+   },
+   {
+    "condition": "Rising RBI benchmark rate raises funding cost for the client funding book",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And the cost of borrowing has marginally gone up because of the increase in the benchmark rate by RBI, but it's within our toleration limit."
+   },
+   {
+    "condition": "New SEBI portfolio manager regulations widen the product shelf for wealth platforms",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The regulatory backdrop is also turning positive supportive with SEBI's Board approving new portfolio manager regulations."
+   },
+   {
+    "condition": "IRDAI's proposed reset of insurance commissions, still a proposal, seen by management as favouring digital distributors",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "IRDAI's September consultation paper proposes a reset of insurance commissions with the aim to lower insurance costs, thus bringing the product within reach of many more Indians."
+   }
+  ],
+  "summary": "Angel One is still mainly a retail broker, with about 55% of revenue from brokerage, but it is changing quickly. Its client funding book (average ₹7,450 crore, up more than 40% year on year) has helped lift interest income to about 36% of revenue. Credit distribution through 7 partner lenders is running at about ₹3,300 crore of loans a year, and management guides distribution to grow from about 5% to 'low double digit' of revenue within 2–3 years, accretive to profit. Ionic Wealth has reached ₹16,000 crore of AUM; at the roughly 0.5% industry yield management cited, that is worth about ₹80 crore a year, or under 2% of sales today. Wealth and the small passive AMC (₹570 crore AUM, leaderless and under strategic review) together cut consolidated operating margin by 3.5–4%, a drag that rose from the 2.5–3% guided in April, with breakeven only in 3–4 years. Earlier-stage bets include loans against securities through the company's own NBFC (₹150 crore capital proposed, in beta), a U.S. stocks pilot via GIFT City, and a life insurance JV with LivWell Holdings, none yet sized. Still unproven are whether credit volumes stay stable given lender recalibration, whether the wealth business turns profitable, and whether own-book lending can scale without credit losses. Broking volumes also remain exposed to regulation.",
+  "nothing_new_because": null
+ }
+}

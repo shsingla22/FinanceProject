@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## TRIDENT — Trident Ltd.
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Group Chief Executive Officer (Key Managerial Personnel & Senior Management Personnel)** | Samir Prabodhchandra Joshipura (resignation; last day 2026-09-30) | — not named | seat vacant — no successor named | 2026-09-28 |
 
-- **Why Samir Prabodhchandra Joshipura is leaving, in the filing's words:** “due to personal reasons, I would like to resign from the post of Group CEO of Trident Limited. As I need to keep attending certain personal priorities, 30-Sep-2026 shall be my last date.”
-- In the documents: “Mr. Samir Prabodhchandra Joshipura, Group Chief Executive Officer (Key Managerial Personnel & Senior Management Personnel) has resigned from his position due to reasons stated in resignation letter attached herewith.” — [2026-09-28 Resignation](https://nsearchives.nseindia.com/corporate/TRIDENT_28092026202421_Intimation_Letter_STX.pdf) · [2026-09-28 Change in Management](https://nsearchives.nseindia.com/corporate/TRIDENT_28092026202853_Intimation_Letter_STX.pdf) · [2026-09-28 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/TRIDENT_ROID_99216_KMP_Doc.zip) · +1 more
+- **Why Samir Prabodhchandra Joshipura is leaving, in the filing's words:** “As discussed in detail, due to personal reasons, I would like to resign from the post of Group CEO of Trident Limited. As I need to keep attending certain personal priorities, 30-Sep-2026 shall be my last date.”
+- In the documents: “In terms of Regulation 30 read with Schedule III and other applicable provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby inform you that Mr. Samir Prabodhchandra Joshipura, Group Chief Executive Officer (Key Managerial Personnel & Senior Management Personnel) has tendered resignation from his position due to reasons as stated in resignation letter dated September 28, 2026, which is attached herewith.” — [2026-09-28 Resignation](https://nsearchives.nseindia.com/corporate/TRIDENT_28092026202421_Intimation_Letter_STX.pdf) · [2026-09-28 Change in Management](https://nsearchives.nseindia.com/corporate/TRIDENT_28092026202853_Intimation_Letter_STX.pdf) · [2026-09-28 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/TRIDENT_ROID_99216_KMP_Doc.zip) · +1 more
 
 *All 12 filing(s) read for the seats:* [2026-09-28 Resignation](https://nsearchives.nseindia.com/corporate/TRIDENT_28092026202421_Intimation_Letter_STX.pdf) · [2026-09-28 Change in Management](https://nsearchives.nseindia.com/corporate/TRIDENT_28092026202853_Intimation_Letter_STX.pdf) · [2026-09-28 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/TRIDENT_ROID_99216_KMP_Doc.zip) · [2026-08-27 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/TRIDENT_27082026140603_Intimation_.pdf) · [2026-08-27 Appointment](https://nsearchives.nseindia.com/corporate/TRIDENT_27082026140916_Intimation_.pdf) · [2026-08-27 Updates](https://nsearchives.nseindia.com/corporate/TRIDENT_27082026141220_Intimation_.pdf) · +6 more
 
@@ -36,8 +36,6 @@
 | Working-capital days | 25.0 | 30.0 | 16.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TRIDENT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹24.40 on 2026-05-22 (the close before) → ₹22.76 on 2026-11-26: **-6.7%**; Nifty 500 +6.3% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

@@ -190,16 +190,19 @@ From the documents:
 - *filing of 25 Jul 2026* — “In line with this vision, the Government has opened nearly one million square kilometres of previously restricted offshore areas, creating new exploration opportunities through forthcoming OALP rounds.”
 - *filing of 25 May 2026* — “While ONGC continues to unlock new hydrocarbon resources through greenfield projects, enhancing recovery from mature fields remains equally important to raising domestic production.”
 
+**Across the industry** (Oil Exploration & Production): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 25 Apr 2026 | CFO: effective | Yogish Nayak S. takes over from Vivek Chandrakant Tongaonkar (internal); Chief Financial Officer (CFO), Key Managerial Personnel. retirement | 25 |
-| 30 Apr 2026 | CFO: effective | Manish Patil takes over from Vivek Chandrakant Tongaonkar (internal); Additional Charge of the post of Director (Finance). retirement | 25 |
-| 3 Jun 2026 | CFO: effective | Anupam Agarwal takes over from Manish Patil (group company); Director (Finance). interim holder replaced | 25 |
+| 30 Apr 2026 | CFO: effective | Manish Patil takes over from Vivek Chandrakant Tongaonkar (internal); Director (Finance) (additional charge). retirement | 25 |
+| 3 Jun 2026 | CFO: effective | Anupam Agarwal takes over from Manish Patil (government appointee); Director (Finance). interim holder replaced | 25 |
 | 25 Jun 2026 | CFO: effective | Anupam Agarwal takes over from Yogish Nayak S. (internal); Chief Financial Officer (CFO), Key Managerial Personnel. | 25 |
+| 7 Dec 2026 | CEO: seat vacant — no successor named | no successor named from Arun Kumar Singh; Chairman & Chief Executive Officer (CEO). end of term | not counted |
 
 From the filings: “The Board of Directors of the Company has approved the appointment of Shri Yogish Nayak S. as Chief Financial Officer (CFO), Key Managerial Personnel of the Company with effect from 01.05.2026.”
 

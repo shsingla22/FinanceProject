@@ -1,0 +1,1038 @@
+{
+ "symbol": "ZENTEC",
+ "stamp": "e0f4013541528a6ba506ed1bce52c4bf",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:41:36",
+ "usage": {
+  "input": 195421,
+  "output": 19582,
+  "seconds": 275
+ },
+ "cost_usd": 1.464524,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 843.0,
+   "sales_prev_ttm_cr": 809.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 345.0,
+   "sales_growth_latest_quarter": 0.9827586206896552,
+   "opm_pct": 38.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 453
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847625",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720387",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106615286",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524271",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838838",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-26",
+    "title": "Investor presentation",
+    "doc_id": "106711307",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452342",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106453774",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"Zen Technologies Secures &#8377;108 Crore MoD Order Decade of Indigenous Tank Simulator Innovation Comes Full Circle\".",
+    "doc_id": "106454214",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106457964",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106461041",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Zen Technologies Wins &#8377;120 Cr MoD Contract, to Set Up India s First Combat Training Node (CTN) at Infantry School, Mhow, MP.\".",
+    "doc_id": "106462104",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Press Release — a press release dated December 22, 2025, titled \"Zen Technologies Secures Indian Patent for 60 mm Mortar Simulator\".",
+    "doc_id": "106474444",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106498409",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Zen Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514666",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Zen Technologies, India s leading anti-drone technology and defence training solutions provider announced its financial results for Q3 & 9MFY26\".",
+    "doc_id": "106514878",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514881",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106516415",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Zen Technologies Limited Achieves Highest Dun & Bradstreet Rating of 5A1\".",
+    "doc_id": "106540327",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Zen Technologies receives Arms Manufacturing Licence from Government of India for 12.7mm, 23mm, 30mm and 40mm Cannons\".",
+    "doc_id": "106592658",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Zen Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607080",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Zen Technologies Limited has informed the Exchange that the Board of Directors at its meeting held on May 01, 2026, decided to hold the 33rd Annual General Meeting of the Company on Saturday, August 29, 2026.",
+    "doc_id": "106607089",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Appointment — Appointment of Dr. Sreenivas Rao Yellamanchali as Other of the company w.e.f. May 06, 2026.",
+    "doc_id": "106607092",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Outcome of Board Meeting — Zen Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106607102",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-03",
+    "title": "Press Release — a press release dated May 03, 2026, titled \"Zen Technologies, India s leading anti-drone technology and defense training solutions provider announced its financial results for Q4FY26\".",
+    "doc_id": "106607632",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"On Operation Sindoor's Anniversary, Zen Technologies Unveils India's First AI-Powered Fully Integrated Anti-Drone System\".",
+    "doc_id": "106610482",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612174",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Zen Technologies Unveils India's First Integrated Smart Border Suite (ISBS), Following India s Push for an Impenetrable Smart Border \".",
+    "doc_id": "106642841",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Intimation to shareholders holding shares in physical form for furnishing KYC details'.",
+    "doc_id": "106684713",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Vector Technics Emerges as India's Largest Fully Integrated Drone Propulsion Manufacturer, Expands Manufacturing Capacity to 300,000 Units Annually\".",
+    "doc_id": "106688031",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106704865",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Zen Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711102",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106711113",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106711252",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Press Release — a press release dated July 26, 2026, titled \"Zen Technologies, India s leading anti-drone technology and defense training solutions provider announced its financial results for Q1FY27\".",
+    "doc_id": "106711305",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106725395",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Compliance with Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106732738",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106732822",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106735511",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782866",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106821337",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-18",
+    "title": "Press Release — a press release dated October 18, 2026, titled \"Zen Technologies to acquire majority stake in Cogknit Semantics, an indigenous developer of Battlefield Management Systems.\".",
+    "doc_id": "106821400",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821484",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — 'Intimation regarding Business Today s Most Powerful Women in Business (MPW) Award received by Ms. Shilpa Choudari, Whole-time Director'.",
+    "doc_id": "106827533",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Zen Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838219",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Press Release — a press release dated November 01, 2026, titled \"Zen Technologies, India s leading anti-drone technology and defense training solutions provider announced its financial results for Q2 & H1FY27\".",
+    "doc_id": "106838837",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 18, 2026.",
+    "doc_id": "106865229",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106866738",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026, titled \"Zen Technologies Unveils VYOMRAK, India's First Fully Autonomous Drone Interceptor, at Raksha Expo 2026\".",
+    "doc_id": "106881607",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885758",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zen Technologies designs and makes military training simulators and anti-drone (counter-drone) systems, sold mainly to India's Ministry of Defence, along with annual maintenance contracts on equipment it has already supplied. Sales were ₹687.7 crore in FY2026 and ₹843 crore over the four quarters to September 2026. Subsidiaries contributed about ₹260 crore of FY2026 sales, mostly ARI (marine and naval simulators, ₹131 crore) and UTS (electronic warfare and anti-drone). In January 2026 the order book was split about 50/50 between anti-drone systems and simulators, and about 93% domestic and 7% export. At 30 September 2026 the order book was ₹1,375.7 crore, of which ₹91.86 crore was export.",
+  "new": [
+   {
+    "name": "Interceptor drones (HyperStrike, VYOMRAK)",
+    "kind": "product",
+    "what": "HyperStrike is a fast interceptor drone priced at about $10,000, meant to destroy Shahed-class attack drones. It was launched in 2026 and is in internal trials. The company is building capacity of 15,000 units a month on three shifts, about 180,000 a year, and will start at about 600 units a month. A fully autonomous interceptor, VYOMRAK, was unveiled in December 2026. Management has said the interceptor could become its biggest product.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "HyperStrike was launched in May 2026 at the North Tech Symposium; VYOMRAK was unveiled on 8 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 0,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue from hyper strike to come from starting FY2028; majority of the orders coming through in FY2029",
+     "market": "capacity of close to a billion, billion-and-a-half dollars worth at an assumed average price of around $10,000 per unit"
+    },
+    "numbers_note": "The company states capacity value only in US dollars. At 85 per US$, US$1–1.5 billion is about ₹8,500–12,750 crore. The initial run rate of 600 units a month at $10,000 is about US$72 million a year (about ₹612 crore). These are capacity figures, not orders.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "On paper the capacity is very large: 180,000 units at about $10,000, or US$1–1.5 billion, against ₹843 crore of current sales. However, the order book holds nothing for it, and revenue is guided only from FY2028, with most orders expected in FY2029.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On hyper strike, currently there is nothing in order book we discussed in the question for one of the earlier participants we expect the revenue from hyper strike to come from starting FY2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "The initial plan is to start off with around 600 units per month and then ramp up to the full capacity."
+     },
+     {
+      "doc": "F043",
+      "quote": "Zen Technologies Unveils VYOMRAK, India's First Fully Autonomous Drone Interceptor, at Raksha Expo 2026"
+     }
+    ],
+    "watch": "There is no order yet, the product is still in trials, and the capacity figures depend entirely on orders that have not been placed."
+   },
+   {
+    "name": "Naval and marine simulation (ARI and Anawave)",
+    "kind": "acquisition",
+    "what": "Through its wholly owned subsidiary ARI (acquired at the end of FY2025) and 76%-owned Anawave (acquired in November 2025), Zen entered naval and marine simulation. The range includes submarine, tactical trainer, bridge and engine-room simulators. ARI already contributes meaningful revenue. The two are now pitching full naval combat training centres to navies worldwide.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "ARI was acquired at the end of FY2025; the Anawave acquisition was completed on 21 November 2025",
+    "numbers": {
+     "revenue_cr": 131,
+     "revenue_period": "FY2026 (ARI)",
+     "share_of_sales_pct": 19,
+     "growth_pct": null,
+     "order_book_cr": 75,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "UTS and ARI together around Rs.365 Crores of revenue in FY2027; ARI and Anawave together: Rs.500 Crores will be a very conservative estimate in three years",
+     "market": "army and navy simulator markets upwards of about Rs.25,000 Crores (T2)"
+    },
+    "numbers_note": "The 19% share is ₹131 crore divided by FY2026 consolidated sales of ₹687.7 crore. The ₹75 crore order book is ARI's alone, as of 31 March 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management calls ₹500 crore in three years 'very conservative' for ARI plus Anawave. That is about 59% of current trailing sales of ₹843 crore, and about 40% of the ₹1,200–1,300 crore guided for FY2027.",
+    "earnings_effect": "ARI's PAT margin was about 30.3% in FY2026, and ARI is guided at 27–30%. In January 2026 the CFO said ARI was then at about 25% PAT and was expected to move toward Zen's long-term average once integrated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "ARI has contributed around Rs.131 Crores to the topline and the PAT margin of ARI is around 30.3%."
+     },
+     {
+      "doc": "T4",
+      "quote": "But I think Rs.500 Crores will be a very conservative estimate in three years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So naval CTCs we call them. So this is a big, big ticket item that we have started talking to various navies in the world. Again, order is yet to come"
+     }
+    ],
+    "watch": "The large naval combat training centre orders have not come yet. In December 2026 the maritime regulator (DGMA) debarred ARI from one Maritime Training Ecosystem engagement."
+   },
+   {
+    "name": "Arms and smart ammunition manufacturing",
+    "kind": "business_line",
+    "what": "In April 2026 Zen received a government licence to manufacture 12.7mm, 23mm, 30mm and 40mm cannons, and it also holds an ammunition licence. It is developing remote-controlled weapon stations and smart airburst 30mm ammunition for shooting down drones, with certification testing under way.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Arms manufacturing licence announced 17 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Next year we should have started manufacturing and supplying it (30mm ammunition)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given. Management said arms sales would not contribute meaningfully to the ₹4,000 crore two-year target in the first two years, and would contribute 'very significantly' only from the third year.",
+    "earnings_effect": "Management says it will pursue smart ammunition rather than 'dumb' ammunition because it is 'addicted to margins', implying an aim for high margins. Working capital spending on arms is expected from next year at the earliest.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "Zen Technologies receives Arms Manufacturing Licence from Government of India for 12.7mm, 23mm, 30mm and 40mm Cannons"
+     },
+     {
+      "doc": "T3",
+      "quote": "It might include part of the sales of the arms licenses that we are expecting, but it will not be very significant to really contribute meaningfully to these figures in the first two years"
+     },
+     {
+      "doc": "T3",
+      "quote": "So yes, the weapon systems will be launched during this year."
+     }
+    ],
+    "watch": "Ammunition certification is described as complex, and the weapon systems have no stated orders."
+   },
+   {
+    "name": "Cogknit Semantics: battlefield management and command-and-control",
+    "kind": "acquisition",
+    "what": "In October 2026 the board approved buying a 51.98% stake in Cogknit Semantics, an Indian developer of battlefield management systems, for up to ₹135.15 crore in cash. The business gives tanks and units situational awareness through sensor fusion, which management sees as a 'Pareto technology' that can also feed its simulators.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval and agreements signed on 17 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 135.15,
+     "capex_cr": null,
+     "target": "at least five years from now this would be a significant contributor of revenues",
+     "market": null
+    },
+    "numbers_note": "₹135.15 crore is the maximum cash consideration for the stake. It is not a revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given. Management places a significant contribution at least five years away, beyond the three-year horizon.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "has, inter alia, approved the acquisition by the Company of a 51.98% stake, on a fully diluted basis, in Cogknit Semantics Private Limited"
+     },
+     {
+      "doc": "T1",
+      "quote": "we think that as we go ahead at least five years from now this would be a significant contributor of revenues to our portfolio."
+     }
+    ],
+    "watch": "Completion of the deal and any orders for battlefield management systems are not yet shown."
+   },
+   {
+    "name": "Exports, Europe and the US",
+    "kind": "geography",
+    "what": "Zen sells some exports today (₹91.86 crore of the September 2026 order book). It is pursuing the Middle East, CIS countries and Southeast Asia, and is newly targeting Europe and the US. In the US it is working on compliance clearances and on subcontracting through large defence prime contractors.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Europe and US push discussed from the February 2026 call onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 91.86,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "anywhere between 20% to 30% of our total turnover, especially for FY2028 (T4); US: even if we touch $100 million in the third year (T2)",
+     "market": "US simulator market for Zen's products about $10 billion (T2)"
+    },
+    "numbers_note": "At 85 per US$, the US$100 million US ambition is about ₹850 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "In February 2026 management spoke of exports reaching 20–30% of turnover in FY2028. In the latest call (T1) it declined to give a number and said the Iran-Israel war had held back deals, so the lower half of the range is used.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I do not want to put a number, but I think it may be anywhere between 20% to 30% of our total turnover. So especially for FY2028, I would say."
+     },
+     {
+      "doc": "T1",
+      "quote": "but the Iran-Israel war has caused some gaps there, but I think overall we do expect some orders to come through in the next few months in exports area"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have very modest ambition that, even if we touch $100 million in the third year, we should be very happy with that result"
+     }
+    ],
+    "watch": "The guidance has softened since February 2026, Middle East talks have produced no advanced deals, and Europe's SAFE local-content rule constrains direct sales."
+   },
+   {
+    "name": "Vector Technics drone propulsion",
+    "kind": "capacity",
+    "what": "Vector Technics, a 51%-owned company, makes drone motors and propulsion systems for any drone maker, in India and abroad, as well as for Zen's own interceptor. In July 2026 it expanded capacity to 300,000 units a year. Its turnover so far is described as very small.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Capacity expansion announced 6 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if the order come at even at Rs.10,000 that is almost like I think Rs.300 Crores",
+     "market": null
+    },
+    "numbers_note": "₹300 crore is management's arithmetic for full capacity at ₹10,000 per unit. It is not an order book.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹300 crore at full capacity would be about 36% of trailing sales of ₹843 crore, but only about 24% of guided FY2027 sales of ₹1,200–1,300 crore, and it depends on orders that the drone sector is not yet placing.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "Vector Technics Emerges as India's Largest Fully Integrated Drone Propulsion Manufacturer, Expands Manufacturing Capacity to 300,000 Units Annually"
+     },
+     {
+      "doc": "T2",
+      "quote": "I mean to say if the order come at even at Rs.10,000 that is almost like I think Rs.300 Crores of them."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think what I hear from Vector is that the drone segment itself has slowed down."
+     }
+    ],
+    "watch": "Filling the capacity depends on Indian drone makers winning armed-forces orders, and management says that segment has slowed."
+   },
+   {
+    "name": "Hard-kill counter-drone weapons (with AI Turing)",
+    "kind": "product",
+    "what": "Zen added 'hard-kill' options to its anti-drone system, meaning weapons that physically destroy drones rather than jam them. These include remote-controlled weapon stations, integration with L70 and ZU-23 air-defence guns, and a gun-missile close-in weapon system developed with its associate company AI Turing. It has received its first hard-kill orders.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Hard-kill orders cited in the February and May 2026 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 40,
+     "capex_cr": null,
+     "target": "by the next FY2027, you will see they will make a meaningful contribution to our overall revenues and profits (AI Turing)",
+     "market": null
+    },
+    "numbers_note": "₹40 crore is the approximate value of hard-kill orders received, as stated in May 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only about ₹40 crore of orders are stated, around 5% of trailing sales. No forward size is given.",
+    "earnings_effect": "Management has said anti-drone margins have historically been lower than simulator margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The Hard Kill orders we already received, we have started receiving them. We have got about Rs.40 Crores worth."
+     },
+     {
+      "doc": "T4",
+      "quote": "So by the next FY2027, you will see they will make a meaningful contribution to our overall revenues and profits."
+     }
+    ],
+    "watch": "Counter-drone tenders under Fast Track Procurement have not been floated yet, so further orders are unproven."
+   },
+   {
+    "name": "Combat Training Node / Combat Training Centre",
+    "kind": "product",
+    "what": "This is an integrated training system that links many simulators so different arms of the army can train together. Zen marketed it for about a decade before winning its first order, worth ₹120 crore, in December 2025. A naval version is being offered.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First order received 4 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 120,
+     "capex_cr": null,
+     "target": "they will sell in tens if not in hundreds",
+     "market": null
+    },
+    "numbers_note": "The order value includes GST.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One order of ₹120 crore, about 14% of trailing sales, is stated. Repeat orders are hoped for but not quantified.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "supply of Comprehensive Training Node (CTN) comprising of a suite of various training simulators and equipment"
+     },
+     {
+      "doc": "T4",
+      "quote": "And this will become a showcase not only for India but worldwide. And we personally think they will sell in tens if not in hundreds."
+     }
+    ],
+    "watch": "No second order is reported."
+   },
+   {
+    "name": "Air Force simulators",
+    "kind": "customer_class",
+    "what": "Zen has developed its first Air Force product, a C-295 aircraft simulator, and is negotiating partnerships with aircraft makers (OEMs) to enter flight simulation, a service branch it has not supplied before.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "R&D completion reported in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, tenders or targets are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Negotiations with OEMs are at an advanced stage, and we are positive that we would be able to formalise partnerships with the OEMs during the course of the year, marking our entry into the air simulator domain."
+     },
+     {
+      "doc": "T2",
+      "quote": "but we have yet to get some orders or any indication of participation tenders in that regard."
+     }
+    ],
+    "watch": "No partnership with an aircraft maker or any order has been announced."
+   },
+   {
+    "name": "Robotics: Vrishabh unmanned ground vehicle",
+    "kind": "product",
+    "what": "Vrishabh is an unmanned ground vehicle for combat, logistics and casualty evacuation, with a 150 kg payload and integrated weapons. Internal trials are done, and customer trials and a commercial launch are planned for FY2027. Robotics and autonomous vehicles are described as investments for the future.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Unveiled in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commercially we are planning to launch it in this financial year, FY2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given. Management says these products need at least two to three years to mature.",
+    "earnings_effect": "Described as heavy investment for the future, with benefits expected in about two years at least.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Indigenous content is more than 85% and commercially we are planning to launch it in this financial year, FY2027"
+     },
+     {
+      "doc": "T2",
+      "quote": "Most probably it will take at least two to three years for these products to mature"
+     }
+    ],
+    "watch": "Customer trials have not yet taken place."
+   },
+   {
+    "name": "Integrated Smart Border Suite",
+    "kind": "product",
+    "what": "This system fuses sensors and intelligence from different security forces at the border, such as the army, the BSF border force and state police, into one common operating picture. It was launched in May 2026 and is being demonstrated to security forces.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Unveiled 27 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management expects several suppliers to share the market.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Zen Technologies Unveils India's First Integrated Smart Border Suite (ISBS), Following India’s Push for an ‘Impenetrable Smart Border’."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think there will be multiple players, I think, in this game because it cannot be serviced by one Company"
+     }
+    ],
+    "watch": "No tender or order has been reported."
+   },
+   {
+    "name": "Zen Suraksha cybersecurity suite and Zen Bijli laser weapon",
+    "kind": "product",
+    "what": "Both products were unveiled in May 2026. Zen Suraksha is a physical cybersecurity suite for command centres, ships and aircraft, and Zen Bijli is a laser directed-energy weapon being offered for counter-drone use. Both are new technologies for Zen.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Unveiled at North Tech Symposium, May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "Zen Bijli – Directed Energy Weapon (Laser System)"
+     },
+     {
+      "doc": "T3",
+      "quote": "So this is actually a physical suite that is integrated, which can be integrated at control and command centre."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have a laser solution that we are offering to the armed forces"
+     }
+    ],
+    "watch": "There are no orders and no stated customers for either product."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-15",
+    "what": "Anti-drone systems (₹332 crore) and training simulators (₹72 crore)",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 404,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "the Company has received orders aggregating to ₹ 404 crores (including GST) from the Ministry of Defence, Government of India."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "Supply of simulators",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 295,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "the Company has received an order amounting to ₹ 295 crores (including GST), for supply of Simulators from Ministry of Defence, Government of India."
+   },
+   {
+    "date": "2026-07-21",
+    "what": "Upgradation and integration of tank and crew gunnery simulators",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 177.5,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "the Company has received an order amounting to ₹ 177.5 crores (including GST), for upgradation and integration of Tank and Crew Gunnery Simulators from Ministry of Defence, Government of India."
+   },
+   {
+    "date": "2025-12-04",
+    "what": "First Comprehensive Training Node (integrated simulator suite)",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 120,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "supply of Comprehensive Training Node (CTN) comprising of a suite of various training simulators and equipment"
+   },
+   {
+    "date": "2025-11-25",
+    "what": "Supply of simulators (tank simulators)",
+    "customer": "Ministry of Defence, Government of India",
+    "value_cr": 108,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "at approximately Rs. 108 crores (including GST) for supply of Simulators."
+   },
+   {
+    "date": null,
+    "what": "Hard-kill anti-drone orders",
+    "customer": null,
+    "value_cr": 40,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "The Hard Kill orders we already received, we have started receiving them. We have got about Rs.40 Crores worth."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1375.7,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order inflow during the quarter was ₹481.81 crore, taking the consolidated order book to ₹1,375.70 crore as at 30 September 2026."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-17",
+    "kind": "acquisition",
+    "with": "Cogknit Semantics Private Limited",
+    "what": "Purchase of a 51.98% stake on a fully diluted basis",
+    "opens": "Battlefield management and command-and-control software",
+    "value_cr": 135.15,
+    "doc": "F035",
+    "quote": "has, inter alia, approved the acquisition by the Company of a 51.98% stake, on a fully diluted basis, in Cogknit Semantics Private Limited"
+   },
+   {
+    "date": "2025-11-21",
+    "kind": "acquisition",
+    "with": "Anawave Systems & Solutions Private Limited",
+    "what": "Completed purchase of a 76% stake",
+    "opens": "Submarine and tactical-trainer naval simulators",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "Company has completed the acquisition of 76% of the total equity share capital of Anawave Systems & Solutions Private Limited (‘ASSPL’)."
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "licence",
+    "with": "Government of India",
+    "what": "Arms manufacturing licence for cannons",
+    "opens": "Making 12.7mm, 23mm, 30mm and 40mm cannons, and related ammunition",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Zen Technologies receives Arms Manufacturing Licence from Government of India for 12.7mm, 23mm, 30mm and 40mm Cannons"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "AI Turing (associate company)",
+    "what": "Joint development of 30mm smart ammunition and a gun-missile close-in weapon system",
+    "opens": "Hard-kill weapons and ammunition",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Another product that has been launched in collaboration with AI-Turing is our associate company is that this is a unique 30-mm ammunition."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "joint_venture",
+    "with": "Government of India (Directorate General of Training) and Government of Telangana",
+    "what": "Shareholders' agreement to form a not-for-profit SPV under the PM-SETU skilling scheme for upgraded ITIs",
+    "opens": "Vocational-training engagement with government; not-for-profit, so no profit stated",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "It records the terms on which the parties will incorporate and govern a Special Purpose Vehicle"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "US defence prime contractors (unnamed)",
+    "what": "Talks to work as a subcontractor",
+    "opens": "Access to the US defence market",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "but as we speak we are talking to a couple of big primes and we expect something to happen probably next year in this regard."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fast Track Procurement approvals for counter-drone systems have been given, with tenders expected within weeks or months and a 31 March 2027 deadline that has historically slipped by no more than a quarter or two",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you have seen that FTP approvals have happened now and we expect maybe a month, two months the tenders, the RFPs will be floated and responses will be given."
+   },
+   {
+    "condition": "Counter-drone tenders have not yet been floated, so no new counter-drone orders have been placed, and the ₹4,000 crore two-year revenue target depends on that timing",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "but yes, you are right the C-UAS tenders have not come so there are no orders been placed."
+   },
+   {
+    "condition": "Defence Acquisition Council approvals with about 82% earmarked for domestic industry, plus an emphasis on indigenously designed and developed equipment",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "of which around 82% is earmarked for sourcing from the domestic defence industry, including categories in which Zen has fielded products."
+   },
+   {
+    "condition": "Recent wars and drone attacks have raised demand for counter-drone systems",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As you have correctly guessed, there is a huge requirement for this counter drone systems and Zen has proven systems, including well proven in Operation Sindoor"
+   },
+   {
+    "condition": "Europe's SAFE procurement programme requires 65% local content",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "there is a procurement called SAFE that is happening and the requirement is 65% of the procurement should be local"
+   }
+  ],
+  "summary": "Zen is still mainly a simulator and anti-drone company selling to India's defence ministry, but it has been adding new lines through products and acquisitions. The one new line already significant is naval and marine simulation through ARI and Anawave: ARI earned ₹131 crore (about 19% of FY2026 sales) at about a 30% PAT margin, and management calls ₹500 crore in three years conservative. That is over half of trailing sales of ₹843 crore, though the large naval combat training centre orders have not arrived and ARI was debarred from one maritime regulator engagement in December 2026. The most talked-about bet is the HyperStrike and VYOMRAK interceptor drones: capacity of 180,000 units a year at about $10,000 each implies US$1–1.5 billion, but there are no orders and revenue is guided only from FY2028. Smaller or earlier-stage additions are the arms and smart-ammunition licence, Vector Technics drone motors (about ₹300 crore at full capacity), hard-kill weapons (about ₹40 crore of orders), the first Combat Training Node order (₹120 crore), Air Force simulators, robotics, the border suite, cybersecurity, a laser weapon and the Cogknit battlefield-management acquisition; most of these have no stated revenue. Management keeps a long-term operating (EBITDA) margin guide of about 35% and says simulators carry higher margins than anti-drone work. The near-term risk is government ordering: counter-drone tenders are still pending, and in the latest call management stepped back from firm FY2028 and order-book targets while guiding ₹1,200–1,300 crore or more of sales for FY2027.",
+  "nothing_new_because": null
+ }
+}

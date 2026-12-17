@@ -1,0 +1,825 @@
+{
+ "symbol": "VENTIVE",
+ "stamp": "32304c26bdaf2dba5c0b3cbcaaa5def0",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:24",
+ "usage": {
+  "input": 112460,
+  "output": 20896,
+  "seconds": 161
+ },
+ "cost_usd": 0.8677600000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2559.0,
+   "sales_prev_ttm_cr": 2228.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 551.0,
+   "sales_growth_latest_quarter": 0.12678936605316982,
+   "opm_pct": 38.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 504
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850878",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738622",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630982",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524937",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452139",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-24",
+    "title": "Investor presentation",
+    "doc_id": "106869564",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725223",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Ventive Hospitality Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442987",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Change in Management — change in Management (Appointment and Resignation of Director)",
+    "doc_id": "106443010",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Revised Outcome of the Board meeting held on 13 November 2025'.",
+    "doc_id": "106443081",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106449196",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 23, 2025.",
+    "doc_id": "106474733",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106495906",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Ventive Hospitality Limited has submitted to the Exchange, the outcome of Board Meeting held on 2nd February 2026.",
+    "doc_id": "106516701",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"for quarter ended 31st December 2025\".",
+    "doc_id": "106516715",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — the Disclosure of Key Performance Indicators (KPIs) Under the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018",
+    "doc_id": "106516734",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Closure of operations — the cessation of operations of Aloft Whitefield Hotel of Urbanedge Hotels Private Limited a Wholly owned subsidiary of Ventive Hospitality Limited ( the Company ).",
+    "doc_id": "106516735",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106517463",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Acquisition — Completion of Acquisition of Shares by Material Unlisted Subsidiary of the Company.",
+    "doc_id": "106538359",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106557250",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106574805",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — update on tax matter reported on March 13, 2026.",
+    "doc_id": "106603009",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Intimation under Reg 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 submission of application for seeking re-classification from the \"Promoter and Promoter group\" category to \"Public\" Category.",
+    "doc_id": "106615223",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Ventive Hospitality Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619444",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Internal Auditor and appointment of Senior Management Personnel",
+    "doc_id": "106619457",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — approval of board of directors for reclassification of promoters under regulation 31A",
+    "doc_id": "106619460",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Subscription to Optionally Convertible Debentures (OCDs) of Soham Leisure Ventures Private Limited",
+    "doc_id": "106619464",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Disclosure of Key Performance Indicators (KPIs) under the SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018.",
+    "doc_id": "106620650",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106653922",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Update on Appointment of Senior Management Personnel'.",
+    "doc_id": "106682152",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106688018",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106691072",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Update on appointment of Senior Management Personnel'.",
+    "doc_id": "106722570",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Ventive Hospitality Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106725174",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Ventive Hospitality Limited has informed the Exchange that its Board of Directors has considered and approved the Captive Solar Investment of upto Rs. 60 crores with battery backup for hotel assets of the Company and its subsidiaries.",
+    "doc_id": "106725187",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Amalgamation/Merger — Intimation of Merger of Sun Leisure (India) Private Limited into Soham Leisure Ventures Private Limited under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106725221",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — 'Intimation under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Submission of application for seeking re-classification from the Promoter and Promoter Group category to Public category'.",
+    "doc_id": "106750700",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Amalgamation/Merger — Order of the National Company Law Tribunal in relation to the Scheme of Amalgamation.",
+    "doc_id": "106791904",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Amalgamation/Merger — VENTIVE: Scheme of Amalgamation Intimation regarding proposed appeal",
+    "doc_id": "106814948",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Ventive Hospitality Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840673",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Intimation of receipt of No-objection letter for reclassification of Promoter(s) / Promoter Group(s) under Regulation 31A of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106841405",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106871705",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ventive Hospitality owns luxury and upper-upscale hotels in India, mainly Pune and Bengaluru, plus Goa and a Soho House joint venture in Mumbai. It also owns three resorts in the Maldives (Conrad, Anantara and Raaya) and an 'annuity' business of about 3.4 million sq ft of leased offices and retail in Pune. The hotels are run by global operators such as Marriott, Hilton, Minor/Anantara and Atmosphere. In the latest quarter (Q2 FY27) operating revenue was about ₹551 crore: India hotels ₹207 crore (about 38%), Maldives resorts ₹213 crore (about 39%) and annuity rent ₹131 crore (about 24%). The presentation says 46% of revenue is earned in US dollars.",
+  "new": [
+   {
+    "name": "Ritz-Carlton Reserve, Sahyadri Hills (luxury wellness resort, acquired via Kelzai Eco Reserves)",
+    "kind": "acquisition",
+    "what": "In July 2026 Ventive bought 100% of Kelzai Eco Reserves. The company owns a 420+ acre estate 2–3 hours from Mumbai and Pune. The 80-key resort structure is already complete with an occupancy certificate, and 33 branded villas are planned for sale. It will be branded India's first Ritz-Carlton Reserve and positioned as a wellness and longevity resort. This takes Ventive into luxury wellness, a segment it was not in before.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Acquisition approved 8 July 2026 and completed in July 2026; Phase 1 opening targeted for FY29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹50 Cr stabilised EBITDA for Phase 1 (80 keys), FY29 opening; target yield-on-cost above 12%",
+     "market": "Wellness tourism of US$1.4 tn by 2027, growing 17% a year (P1)"
+    },
+    "numbers_note": "Equity consideration about ₹281 crore and enterprise value about ₹466 crore (T2). Construction capex for this project alone is not stated. Management expects 15–20% state capital subsidies.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue is not stated. The stated stabilised EBITDA of ₹50 crore is about 4.6% of FY26 operating EBITDA of ₹1,094 crore. Because the resort only opens in FY29, its share of sales about three years out is likely at or below the low end of this band.",
+    "earnings_effect": "Management targets a yield-on-cost above 12% at maturity. Until FY29 it is an investment phase funded by internal accruals and debt, and net debt/EBITDA rose to 1.6x from 1.2x after the acquisition.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have acquired it 100% at an equity consideration of around INR281 crores and enterprise value of around INR466 crores, targeting a yield-on-cost above 12%."
+     },
+     {
+      "doc": "T1",
+      "quote": "At Sahyadri Hills, India's first Ritz-Carlton Reserve, we are finalizing the master plan with the vision of making India's best leisure and wellness resort along with branded residence."
+     },
+     {
+      "doc": "T1",
+      "quote": "The FY29 launch timeline remains firmly in place."
+     }
+    ],
+    "watch": "The master plan is still being finalised and the opening is more than two years away, so cost, timing and wellness-resort demand are all unproven."
+   },
+   {
+    "name": "Hilton Goa Resort and Sol de Goa (entry into Goa leisure)",
+    "kind": "acquisition",
+    "what": "In October 2025 Ventive bought 76% of the company owning the 104-key Hilton Goa Resort, together with a 4-acre land parcel in Batim. In 2026 it added the 21-key Sol de Goa boutique hotel. It plans to add about 50 keys, refurbish and possibly rebrand within the Hilton system. This is the company's first pure-leisure hotel market in India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Hilton Goa acquired October 2025, consolidated from Q3 FY26; Sol de Goa acquisition approved 30 March 2026",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "FY25 (before acquisition)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "this hotel will generate annual EBITDA of around ₹40 crore for us, post renovation, repositioning, rebranding in a stabilized year",
+     "market": null
+    },
+    "numbers_note": "FY25 EBITDA was ₹18 crore. Enterprise value was ₹320 crore with an initial cash outflow of ₹120 crore (T5). Ventive has also subscribed to OCDs of Soham Leisure worth ₹110.5 crore, ₹25 crore, ₹50 crore and ₹9 crore. The ₹100 crore capex is the phased refurbishment and expansion plan.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY25 revenue of ₹50 crore is about 2% of trailing sales of ₹2,559 crore. Management expects EBITDA to roughly double, from ₹18 crore to about ₹40 crore, after 50 more keys and a rebrand. That points to roughly 2–4% of sales.",
+    "earnings_effect": "Management called the deal EBITDA accretive from day one. It targets EBITDA per key rising from about ₹17 lakh to about ₹25 lakh. Refurbishment is temporarily reducing current earnings.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "With the Hilton Goa Resort, we have acquired 76% in a running hotel with an enterprise value of ₹ 320 crores, FY25 revenue of ₹50 crore and EBITDA of ₹18 crore, with a minimal initial cash outflow of only ₹120 crore."
+     },
+     {
+      "doc": "T4",
+      "quote": "this hotel will generate annual EBITDA of around ₹40 crore for us, post renovation, repositioning, rebranding in a stabilized year."
+     }
+    ],
+    "watch": "The 50-key expansion timeline is shown as 'TBD' in the latest presentation, and the rebrand is not yet announced."
+   },
+   {
+    "name": "Branded residences / villa sales (Sahyadri Hills and Batim, Goa)",
+    "kind": "business_line",
+    "what": "Ventive plans to build and sell luxury villas alongside its resorts. These include 33 Ritz-Carlton-serviced villas at Sahyadri Hills and about 10 villas on the 4-acre Batim land acquired with Hilton Goa. Sale proceeds are meant to release capital early and lower the net cost of the acquisitions. Selling residences is a new kind of revenue for a company that so far earns from hotel operations and rent.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Batim plan disclosed November 2025; Sahyadri villas disclosed August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Batim: around 10 villas with revenue potential north of ₹100 crore and EBITDA of around ₹60 crore",
+     "market": "32% price premium for branded homes in India (P1)"
+    },
+    "numbers_note": "No value is stated for the 33 Sahyadri villas. Batim is described as being at design stage (T3).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The Batim villas' revenue potential of over ₹100 crore equals about 4% of trailing sales of ₹2,559 crore if recognised in one year. These sales would be one-off and lumpy rather than recurring.",
+    "earnings_effect": "Stated as high margin: about ₹60 crore EBITDA on over ₹100 crore of revenue for Batim. Management says the villa sales reduce the net acquisition cost and raise yield-on-cost.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We have plans to construct around 10 villas on this land parcel with revenue potential north of ₹100 crore, and we expect EBITDA of around ₹60 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "The 80-key structure will be on 72 acres, to answer your question, and balance 33 villas will be for sale."
+     },
+     {
+      "doc": "T2",
+      "quote": "The branded residence sales are designed to release capital early and help us fund the build."
+     }
+    ],
+    "watch": "No villa has been built or sold yet, and the timing of sales and revenue recognition is not stated."
+   },
+   {
+    "name": "Soho House India (membership-led lifestyle hospitality)",
+    "kind": "acquisition",
+    "what": "Ventive's subsidiary PCPPL acquired Finest-VN Business Park. Through its subsidiaries, Finest-VN holds the exclusive rights to expand Soho House in India and operates Soho House Mumbai (Juhu, 38 keys). A 24-key Soho House Delhi is under construction. This is the company's entry into membership-based lifestyle hospitality.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Announced November 2025; acquisition completed 17 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Soho House Delhi, 24 keys, opening FY29 (P1; earlier shown as FY30 in P2)",
+     "market": "18% CAGR to 2027 for India's private members' club market (P1)"
+    },
+    "numbers_note": "T5 stated a planned investment of about ₹60 crore for a 51% stake. The completion filing (F012) describes a 100% stake in Finest-VN. The presentation says Ventive holds a 12.25% economic interest in the entity owning Soho House Mumbai, which is treated as a joint venture and not consolidated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Mumbai is not consolidated into sales, and Delhi adds only 24 keys against a 2,199-key portfolio, so the reported contribution stays small.",
+    "earnings_effect": "Not stated, beyond management's description of premium pricing and about 85% occupancy at Soho Mumbai.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This acquisition marks Ventive's strategic entry into the membership-led lifestyle hospitality segment in India, positioning the company to win discerning, high-spending clientele, while diversifying our portfolio into a segment that commands premium pricing and sustained loyalty."
+     },
+     {
+      "doc": "F012",
+      "quote": "Panchshil Corporate Park Private Limited a Material Unlisted Subsidiary of the Company has completed the acquisition of 100% stake in Finest-VN Business Park Private Limited which through its subsidiaries holds the exclusive rights for Soho House expansion in India and operates Soho House Mumbai (Juhu)."
+     },
+     {
+      "doc": "P2",
+      "quote": "Ventive owns 12.25% economic interest in the entity owning Soho House Mumbai."
+     }
+    ],
+    "watch": "The ownership share and consolidation treatment are unclear across documents, and Delhi's opening has moved between FY29 and FY30."
+   },
+   {
+    "name": "Raaya by Atmosphere (all-inclusive Maldives resort)",
+    "kind": "product",
+    "what": "Raaya is a 167-key premium all-inclusive resort that opened in 2024. It gives Ventive a price point in the Maldives below its ultra-luxury Conrad and Anantara resorts. In FY26 it moved from ramp-up to stabilisation, reaching 84% occupancy and a 40% EBITDA margin in Q3 FY26. It was a major driver of Maldives revenue growth of 31% in FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Opened 2024; described as stabilised in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Raaya will be moving to about 80% of solar by April 2027",
+     "market": null
+    },
+    "numbers_note": "Raaya's revenue is not reported separately and it is excluded from ADR and RevPAR metrics.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no separate revenue for Raaya. The whole Maldives segment earned ₹1,133 crore in FY26, but Raaya's portion is not stated.",
+    "earnings_effect": "A 40% EBITDA margin in Q3 FY26, which management said was slightly above its more established peer resorts.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Raaya hit full stride during this quarter, achieving an occupancy of 84%, driving up overall occupancy to 71%."
+     },
+     {
+      "doc": "T4",
+      "quote": "Q3 was the first quarter in which Raaya's differentiated all-inclusive concept demonstrated its true profit potential, hitting an EBITDA margin of 40%, slightly higher than its more-storied peers."
+     }
+    ],
+    "watch": "It is diesel-dependent until the solar build-out is finished, and its revenue is not disclosed separately, so its trend cannot be tracked."
+   },
+   {
+    "name": "Varanasi Marriott (spiritual-tourism market)",
+    "kind": "geography",
+    "what": "Ventive is building a 161-key Marriott in Varanasi, a market it has not been in. Management describes it as a spiritual-tourism and domestic-leisure market with very limited branded premium supply. Room fit-out is underway, financial closure has been attained, and opening is targeted for Q3 FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In the pipeline since at least November 2025; opening now targeted for Q3 FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Opening Q3 FY28",
+     "market": "147 mn+ annual visitors to Varanasi (2025) (P1)"
+    },
+    "numbers_note": "Capex is not given for Varanasi alone. T4 put the unspent capex on Sri Lanka, Varanasi and AC by Marriott at ₹800–900 crore over about two years. P1 puts the whole owned pipeline at ₹1,400 crore of incremental capex for about ₹250 crore of stabilised EBITDA.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or EBITDA is given for this hotel alone. It is 161 of the 421 owned pipeline keys, which together target about ₹250 crore of stabilised EBITDA.",
+    "earnings_effect": "Not stated for this hotel. Management says it is funded mostly from cash surpluses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AC by Marriott Whitefield and Varanasi Marriott are progressing towards Q1 FY28 and Q3 FY28 opening."
+     },
+     {
+      "doc": "T3",
+      "quote": "Varanasi also has very limited branded premium hotel supply."
+     }
+    ],
+    "watch": "It is a new market for the company with no operating history, and the hotel will need a ramp-up period after opening."
+   },
+   {
+    "name": "Ritz-Carlton Reserve, Pottuvil, Sri Lanka",
+    "kind": "geography",
+    "what": "Ventive plans a 73-villa Ritz-Carlton Reserve at Arugam Bay. This would be its first asset in Sri Lanka. The project is held up by environmental permissions because of its 1.5 km shoreline next to Yala National Park.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In the pipeline since at least November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Opening FY30–31 (P1)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is 73 keys and is not expected to open until FY30–31, so it will contribute little or nothing within about three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "The Ritz Carlton Reserve is also in FY28 and the AC by Marriott is in FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "Once they are done, I think the targeted timeline is around FY30."
+     }
+    ],
+    "watch": "The timeline has already slipped from FY28 to FY30–31 because of pending approvals."
+   },
+   {
+    "name": "ROFO pipeline: JW Marriott Navi Mumbai and three Moxy hotels",
+    "kind": "capacity",
+    "what": "The promoter group is developing 1,114 keys that Ventive has a right of first offer to take on warm-shell lease. These are a 450-key JW Marriott in Navi Mumbai and three Moxy hotels (664 keys), which the company aims at Gen Z guests. They would add a new city (Navi Mumbai) and a new lifestyle brand tier.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Disclosed in 2025; transfer to Ventive targeted around FY31",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "ROFO keys count towards 4,000+ keys by FY31 but are excluded from the FY31 EBITDA target",
+     "market": null
+    },
+    "numbers_note": "The ₹1,000 crore is Ventive's capex once it receives the warm-shell lease (T5). The projects are in planning and design at the promoter level.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management excludes these keys from its FY31 EBITDA target and says they contribute from FY32, so they add nothing about three years out.",
+    "earnings_effect": "Not stated. The lease structure is meant to avoid near-term capital strain.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Alongside these, our promoter group ROFO pipeline of 1,114 keys spanning JW Marriott, Navi Mumbai and 3 Moxy hotels gives us long-term visibility towards our ambition of 4,000-plus keys without near-term capital strain"
+     },
+     {
+      "doc": "P1",
+      "quote": "ROFO keys count towards 4,000+ keys by FY31 but are excluded from the FY31 EBITDA target."
+     }
+    ],
+    "watch": "These are planned buildings on the promoter's balance sheet, with related-party lease terms not yet set."
+   },
+   {
+    "name": "Solar and battery programme (Maldives resorts and Pune hotels)",
+    "kind": "technology",
+    "what": "After the diesel cost shock in Q1 FY27, Ventive is adding about 4.1 MW of solar with batteries across its three Maldives resorts. Raaya is to run generator-free for about 17 hours a day. The board has also approved up to ₹60 crore of captive solar with battery storage for its Pune hotels, to be commissioned in Q4 FY27. This is a cost technology, not a new source of sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Maldives programme commenced in 2025; Pune captive solar approved 4 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "Pune energy bill down close to 45% with a 5% to 6% positive impact on India EBITDA; Maldives savings of about US$1.5 million a year, roughly 2.5% of Maldives EBITDA",
+     "market": null
+    },
+    "numbers_note": "US$1.5 million is about ₹14 crore at the ₹94.7/US$ rate used in P2. P2 gives a range of US$1.5–2 million of annual savings from FY28–29. Management says the Maldives solar involves no upfront capex.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It produces no revenue; its effect is on costs and margins only.",
+    "earnings_effect": "Positive for margins. Management expects +5–6% on India EBITDA with a roughly 3-year payback, about 2.5% on Maldives EBITDA, and less exposure to diesel price spikes.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We expect this to reduce our Pune energy bill by close to 45%, a positive impact of 5% to 6% on India EBITDA with a payback of roughly 3 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Raaya will be able to run generator-free for around 17 hours a day, the first resort in Maldives to do so."
+     }
+    ],
+    "watch": "The savings depend on commissioning on time, from January to April 2027 in the Maldives and Q4 FY27 in Pune, and on diesel and power prices."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-08",
+    "kind": "acquisition",
+    "with": "Kelzai Eco Reserves Private Limited",
+    "what": "Acquisition of 100% of the equity and preference share capital of the company owning the Sahyadri Hills estate.",
+    "opens": "Luxury wellness resort and branded residences under the Ritz-Carlton Reserve brand",
+    "value_cr": 281,
+    "doc": "F025",
+    "quote": "approved the acquisition of 100% Equity Share Capital and 100% Preference Share Capital of Kelzai Eco Reserves Private Limited."
+   },
+   {
+    "date": "2026-02-17",
+    "kind": "acquisition",
+    "with": "Finest-VN Business Park Private Limited (Soho House India)",
+    "what": "Acquisition of 100% of Finest-VN, which holds the exclusive Soho House expansion rights in India and operates Soho House Mumbai.",
+    "opens": "Membership-led lifestyle hospitality across India",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Panchshil Corporate Park Private Limited a Material Unlisted Subsidiary of the Company has completed the acquisition of 100% stake in Finest-VN Business Park Private Limited which through its subsidiaries holds the exclusive rights for Soho House expansion in India and operates Soho House Mumbai (Juhu)."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Sun Leisure (India) Private Limited (Sol de Goa)",
+    "what": "100% acquisition of the 21-key Sol de Goa boutique hotel through the Hilton Goa owning company.",
+    "opens": "A larger Goa leisure cluster run alongside Hilton Goa",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "100.00% stake in Sun Leisure (India) Private Limited - SOL DE GOA through its subsidiary company Soham Leisure Ventures Private Limited."
+   },
+   {
+    "date": "2026-03-30",
+    "kind": "acquisition",
+    "with": "Narmada Estates Private Limited",
+    "what": "50.02% stake in a land parcel in East Pune intended for annuity (office/retail) development.",
+    "opens": "More annuity rental assets in Pune (an extension of the existing business)",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "50.02% stake in Narmada Estates Private Limited through its Material subsidiary company Panchshil Corporate Park Private Limited"
+   },
+   {
+    "date": "2025-11-18",
+    "kind": "acquisition",
+    "with": "Soham Leisure Ventures Private Limited (Hilton Goa Resort)",
+    "what": "Investment of ₹110.5 crore in optionally convertible debentures of the 76%-owned Hilton Goa company, part of the October 2025 acquisition.",
+    "opens": "Goa leisure market",
+    "value_cr": 110.5,
+    "doc": "F004",
+    "quote": "The Company has invested ₹1,10,50,00,000 (Rupees One Hundred Ten Crores and Fifty Lakhs only) towards subscription of 1,10,50,000 Optionally Convertible Debentures (OCDs) of face value ₹100 each, for cash at par."
+   },
+   {
+    "date": "2026-06-03",
+    "kind": "acquisition",
+    "with": "Soham Leisure Ventures Private Limited (Hilton Goa Resort)",
+    "what": "Further OCD investment of ₹50 crore. Additional tranches were ₹25 crore in January 2026 and ₹9 crore in November 2026.",
+    "opens": "Funding for the refurbishment and expansion of Hilton Goa",
+    "value_cr": 50,
+    "doc": "F022",
+    "quote": "The Company has invested ₹50,00,00,000/- (Rupees Fifty Crores only) towards subscription of 50,00,000 Optionally Convertible Debentures (OCDs) of face value ₹100 each, for cash at par."
+   },
+   {
+    "date": "2026-02-03",
+    "kind": "partnership",
+    "with": "Hilton",
+    "what": "Talks to reposition Hilton Goa under a higher brand within the Hilton system.",
+    "opens": "A higher-rate brand positioning in Goa",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We are also in deep and conclusive talks with Hilton for a higher brand within the Hilton system."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "licence",
+    "with": "The Ritz-Carlton Reserve brand",
+    "what": "The Sahyadri Hills estate will be branded as a Ritz-Carlton Reserve.",
+    "opens": "An ultra-luxury brand tier in India",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we're going to brand it with the Ritz-Carlton Reserve, so that itself brings value to the project."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia war pushed Maldives diesel to about 2x pre-war levels in April–May 2026. Prices have since eased about 31% from the peak but remain about 1.5x last year's level.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Diesel prices have come down by about 31% from the April-May peak, but they're still 1.5x of last year's levels."
+   },
+   {
+    "condition": "Global capability centres (GCCs) are the main driver of new Grade-A office leasing in Pune, and this feeds demand for Ventive's hotels.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "GCCs are now the dominant incremental leasing driver"
+   },
+   {
+    "condition": "No new luxury hotel supply is announced in Pune, where Ventive holds about 65% of luxury inventory.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "there is no new supply announced in Pune, and we have a very clear runway at least 4 to 5 years."
+   },
+   {
+    "condition": "Maldives tourist arrivals fell year-on-year (P1 shows −13% for March–July 2026), with elevated airfares in the off-season.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We grew occupancy in an off-season affected by elevated airfares and lower tourist arrivals"
+   },
+   {
+    "condition": "India's new Wage Code has raised employee costs across the group.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Employee expense increased due to implementation of the new Wage Code across the group."
+   }
+  ],
+  "summary": "Ventive is still mainly a Pune/Bengaluru luxury hotel owner, a Maldives resort owner and a Pune office landlord. Over the past year it has bought its way into several new areas: luxury wellness (the Sahyadri Hills Ritz-Carlton Reserve), Goa leisure (Hilton Goa and Sol de Goa), membership lifestyle hospitality (Soho House India) and, as a new type of revenue, branded villa sales. Today only Hilton Goa contributes meaningfully, at about ₹50 crore of revenue a year before acquisition, or about 2% of trailing sales of ₹2,559 crore. The largest stated figures are Hilton Goa's target EBITDA of about ₹40 crore, Sahyadri's ₹50 crore stabilised EBITDA from FY29, and Batim villa sales of over ₹100 crore revenue with about ₹60 crore EBITDA. Each of these is roughly 2–5% of current sales or EBITDA. The whole owned pipeline targets about ₹250 crore of stabilised EBITDA on ₹1,400 crore of capex, inside a 'Vision 2031' to double operating EBITDA to ₹2,000–2,200 crore. Solar programmes in the Maldives and Pune add no sales but are expected to lift India EBITDA by 5–6% and Maldives EBITDA by about 2.5%. Compared with earlier calls, the latest documents show slippage: Sri Lanka moved from FY28 to FY30–31, AC by Marriott Whitefield from FY27 to Q1 FY28, the pipeline is now described as 1,500+ rather than 1,700+ keys, and the Mundra project is on hold. Most of the new businesses have not yet opened, so their demand, costs and timing remain unproven.",
+  "nothing_new_because": null
+ }
+}

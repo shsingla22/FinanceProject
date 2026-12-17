@@ -154,16 +154,18 @@ From the documents:
 - *call of 21 May 2026* — “So yes, it's a crowded place.”
 - *filing of 11 Dec 2026* — “IRFC Conferred Maharatna Status - Becomes the FirstMaharatna CPSE under the Ministry of Railways”
 
+**Across the industry** (Financial Institution): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 29 Jun 2026 | CFO: effective | Ranjay Choudhary takes over from Randhir Sahay (government appointee); Director (Finance). interim holder replaced | 25 |
 | 30 Jun 2026 | CFO: effective | Deepa Kotnis takes over from Randhir Sahay (internal); Chief Financial Officer (CFO) and Key Managerial Personnel (KMP). interim holder replaced | 25 |
 
-From the filings: “Accordingly, upon the assumption of charge by Shri Ranjay Choudhary as Director (Finance)/IRFC, Shri Randhir Sahay shall cease to hold the additional charge of the post of Director (Finance) and the office of Chief Financial Officer (CFO) of the Company with effect from 30th June, 2026.”
+From the filings: “Appointment of Shri Ranjay Choudhary, CGM, Power Finance Corporation Ltd. (PFC) to the post of Director (Finance), Indian Railway Finance Corporation Ltd. (IRFC), in the scale of pay of Rs.1,80,000 -3,40,000/ - (IDA) for a period of five years w.e.f. the date of assumption of charge or until further orders whichever is earlier”
 
 ## A newer company
 

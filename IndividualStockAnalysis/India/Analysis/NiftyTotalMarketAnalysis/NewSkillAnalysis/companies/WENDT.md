@@ -116,6 +116,8 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “During the year, the Company also undertook calibrated pricing measures in certain markets to sustain volumes and support channel partners, which had an impact on margins.”
 - *annual report, year to 31 Mar 2026* — “Established global players with strong brands continue to invest significantly in research and development to drive innovation and technological advancement.”
 
+**Across the industry** (Abrasives & Bearings): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -142,11 +144,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 34 | 1 × 27 + 0.3 × 16 + 0.15 × 15 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 100 | a new chief executive |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **74** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **80** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **41 — C** |  |
+| **Rating** | **44 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

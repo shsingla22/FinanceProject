@@ -1,0 +1,153 @@
+{
+ "symbol": "MAHSCOOTER",
+ "stamp": "bfd7ca628989414407a40ffa698ee781",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:15",
+ "usage": {
+  "input": 8037,
+  "output": 1652,
+  "seconds": 15
+ },
+ "cost_usd": 0.065188,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 314.0,
+   "sales_prev_ttm_cr": 313.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 297.0,
+   "sales_growth_latest_quarter": 0.09594095940959413,
+   "opm_pct": 100.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 458
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Board meeting held on 12 January 2026 for consideration of Unaudited Financial results for the quarter and nine months ended 31 December 2025.",
+    "doc_id": "106494610",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Board meeting held on 12 January 2026 for consideration of Unaudited Financial results for the quarter and nine months ended 31 December 2025.",
+    "doc_id": "106494619",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — Acquisition of shares in ordinary course of business.",
+    "doc_id": "106568965",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Acquisition of shares in ordinary course of business.",
+    "doc_id": "106572293",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Maharashtra Scooters Limited has submitted to the Exchange, the financial results for the period ended 31 March 2026",
+    "doc_id": "106596574",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — ''Communication sent to shareholders regarding Tax Deduction at Source (TDS) on final dividend and updation of bank account details''.",
+    "doc_id": "106659633",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Maharashtra Scooters Limited has submitted to the Exchange, the un-audited financial results for the period ended 30 June 2026.",
+    "doc_id": "106714798",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — amendment to the Object Clause of the Memorandum of Association ( MOA ) of the Company and Change in Name of the Company subject to the approval of Members of the Company, statutory and regulatory authorities as may be required.",
+    "doc_id": "106714809",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — ''Communication sent to shareholders regarding Tax Deduction at Source (TDS) on interim dividend and updation of bank account details''.'.",
+    "doc_id": "106784068",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Name Change — This is to inform you that, pursuant to fresh certificate of incorporation received from Ministry of Corporate Affairs, name of Maharashtra Scooters Limited has been changed to Bajaj Nivesh Limited",
+    "doc_id": "106820316",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Bajaj Nivesh Limited (formerly known as Maharashtra Scooters Limited) has submitted to the Exchange, the unaudited financial results for the quarter and half year ended 30 September 2026",
+    "doc_id": "106824458",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Name and Symbol Change — MAHSCOOTER: Members of the Exchange are hereby informed that the name of Maharashtra Scooters Limited will be changed to Bajaj Nivesh Limited and symbol will be changed from MAHSCOOTER to BAJAJNIV w.e.f. December 08, 2026.",
+    "doc_id": "106876904",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Maharashtra Scooters, renamed Bajaj Nivesh Limited, is an investment holding company. It states it is an Unregistered Core Investment Company under the RBI Act, 1934 and holds not less than 90% of its net assets as investments in Bajaj group companies. It stopped making geared scooters in 2006 and closed its tool room in FY2025, so it no longer has an operating business. Its reported sales of ₹314 crore over the last four quarters, at a 100% operating margin, are investment income. ₹297 crore of that came in the latest quarter, so the income is very lumpy and the documents give no segment split.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-25",
+    "kind": "acquisition",
+    "with": "Bajaj Finance Ltd",
+    "what": "The company bought more shares of group company Bajaj Finance for ₹21.58 crore on 25 March 2026, bringing its cumulative cost of acquisition to ₹71.65 crore. A further share acquisition was disclosed on 27 March 2026 with no figures legible.",
+    "opens": "Nothing new. The filing calls it an acquisition in the ordinary course of business, which adds to the existing group-company investment portfolio.",
+    "value_cr": 21.58,
+    "doc": "F003",
+    "quote": "Acquisition of shares in ordinary course of business."
+   }
+  ],
+  "industry": [],
+  "summary": "Nothing in the year's filings is a new business, product, market or order for this company. The main events confirm what it already is: a holding company for Bajaj group investments. In July 2026 the board proposed deleting the scooter-manufacturing clauses from its Memorandum of Association to stay an Unregistered Core Investment Company. It changed its name to Bajaj Nivesh Limited in October 2026, and its trading symbol changes to BAJAJNIV from 8 December 2026. It also kept buying Bajaj Finance shares in the ordinary course, ₹21.58 crore on one day and ₹71.65 crore cumulatively, which is small next to its ₹314 crore of trailing investment income. Earnings will keep depending on dividends and other income from group holdings, which arrive unevenly: ₹297 crore of the ₹314 crore came in the latest quarter. No call transcript, presentation or annual report is on file, so the documents give no guidance on future income.",
+  "nothing_new_because": "The company is a pure investment holding company whose filings show only a name change, the removal of old manufacturing object clauses and routine purchases of group-company shares, none of which is a new source of sales or earnings."
+ }
+}

@@ -204,11 +204,11 @@ From the documents:
 - *call of 6 Nov 2026* — “First, it was from the horizontals, then it was from the Indian large conglomerates who had gone into the space, and now it's about quick commerce.”
 - *call of 26 May 2026* — “high oil prices and depreciating currency and its impact on inflation and through that consumption makes us cautious for the next year.”
 
-**Across the industry** (E-Retail/ E-Commerce): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (E-Retail/ E-Commerce): of the 9 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

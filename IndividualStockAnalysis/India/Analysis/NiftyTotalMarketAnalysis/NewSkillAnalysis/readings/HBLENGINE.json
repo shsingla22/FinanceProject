@@ -1,0 +1,637 @@
+{
+ "symbol": "HBLENGINE",
+ "stamp": "185df2fd8bd0b0afe457ed28c7e4da9b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:11",
+ "usage": {
+  "input": 91667,
+  "output": 14395,
+  "seconds": 109
+ },
+ "cost_usd": 0.654568,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2988.0,
+   "sales_prev_ttm_cr": 2752.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 872.0,
+   "sales_growth_latest_quarter": -0.28699918233851185,
+   "opm_pct": 26.0,
+   "industry": "Other Industrial Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 345
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471290",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498217",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510375",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Bagging/Receiving of orders/contracts — acceptance of an order worth Rs.575 Crs (inclusive of 18% GST) from Integral Coach Factory, Chennai for supply, testing and commissioning of On-Board Kavach equipment (Ver 4.0). Disclosure as per listng regulations is appended.",
+    "doc_id": "106514352",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — HBL Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025 and declared an interim dividend of 200% on the equity share capital.",
+    "doc_id": "106525280",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s) from from Banaras Locomotive Works (BLW) has issued Letter of Acceptance to HBL for Supply, testing and commissioning of On-board KAVACH equipment (Ver.4.0) worth Rs.800.36 Crores (Inclusive of 18% GST).",
+    "doc_id": "106529294",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — execution of the JV agreement with Cochin Shipyard Limited.",
+    "doc_id": "106567774",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Awarding of order(s)/contract(s) — acceptance of an order worth Rs.83.81 (Inclusive of 18% GST) from Patiala Loco Works (PLW), Punjab for Supply, testing and commissioning of On-board KAVACH equipment (Ver.4.0).",
+    "doc_id": "106584411",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Awarding of order(s)/contract(s) — acceptance of an order worth Rs.83.81 Crores (Inclusive of 18% GST) from Patiala Loco Works (PLW), Punjab for Supply, testing and commissioning of On-board KAVACH equipment (Ver.4.0).",
+    "doc_id": "106584495",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — The Board of Directors in its meeting held on May 23, 2026 have approved the audited financial results for the year ending March 31, 2026",
+    "doc_id": "106637950",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "General Updates — HBL Engineering Limited has informed the shareholders on interpretation of results published on May 23, 2026.",
+    "doc_id": "106638314",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106645716",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 01, 2026.",
+    "doc_id": "106683392",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106721339",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — HBL Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733163",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — HBL Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852248",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HBL Engineering is an engineering-led manufacturer that develops its own technology to replace imported products in India. It has three segments. Industrial Electronics covers Kavach train-collision-avoidance, TMS/CTC train control and electric drive trains. Industrial Batteries covers lead, nickel-cadmium and lithium batteries for telecom, railways, UPS, data centres and DG sets. Defence covers aircraft, missile, torpedo and submarine batteries, electronic fuzes and communication systems. Kavach sold to Indian Railways was almost 50% of FY26 sales; the company expected about ₹1,880 crore from it against standalone FY26 revenue of ₹3,251.80 crore. Sales over the last four quarters to Sep 2026 were ₹2,988 crore, and the latest quarter fell 28.7% year on year to ₹872 crore.",
+  "new": [
+   {
+    "name": "Kavach train collision-avoidance (loco and station)",
+    "kind": "business_line",
+    "what": "HBL pioneered Kavach with RDSO, and it became the main driver of FY26, when revenue grew 67%. During the year HBL won large loco Kavach orders from CLW, BLW, ICF and PLW. It lost one 6,300-unit CLW tender on price. For FY27 it guided to at least ₹1,000 crore from loco units plus ₹900 crore from station orders already in hand.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "HBL developed Kavach with RDSO; it became about half of sales in FY26.",
+    "numbers": {
+     "revenue_cr": 1880,
+     "revenue_period": "FY2026 (expected, per Jan 2026 filing)",
+     "share_of_sales_pct": 50,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1714,
+     "capex_cr": null,
+     "target": "HBL expected sales for all Kavach business in FY 2027 is estimated as, at least, Rs.1,000 crs (loco) and Rs.900 crs (stations); a further Rs.400 Crores of station orders is planned for FY 2028",
+     "market": "Visible loco demand was revised from 18,429 units to 12,129 units"
+    },
+    "numbers_note": "₹1,880 crore was an estimate made in January 2026. The annual report says Kavach was 'almost 50%' of FY26 sales. The ₹1,714 crore figure is the largest single order (CLW, excluding GST).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "FY27 guidance of at least ₹1,900 crore (₹1,000 crore loco plus ₹900 crore station) is about 64% of trailing sales of ₹2,988 crore. Management says the Kavach share should stay about 50% in FY27, but sales and PBT could decline from FY29.",
+    "earnings_effect": "Profitability varies by contract and competitive bidding. Q4 FY26 sales rose, but profitability was lower because of Kavach contract mix and maintenance provisions. Management expects quarter-to-quarter swings in margin.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Kavach has contributed almost 50% of sales in FY 26, and this % should be about the same even in FY 27, although HBL expects some growth in sales over FY 26."
+     },
+     {
+      "doc": "F002",
+      "quote": "For background, in FY 2026, HBL expects total sales of Kavach to be Rs.1,880 Crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "In subsequent years, the competition would increase; both sales and PBT could decline from FY 29 onwards."
+     }
+    ],
+    "watch": "Price competition already cost HBL one CLW tender, the latest quarter's sales fell 28.7%, and management itself expects Kavach to decline from FY29."
+   },
+   {
+    "name": "Electric drive trains for 55-tonne heavy trucks",
+    "kind": "business_line",
+    "what": "HBL has developed in-house a complete electric drive-train kit (motors, batteries, BMS and electronics) for 55 T GVW trucks. Only the battery cells are imported. Test trucks have completed about 40,000 km of internal road trials. Homologation is expected by March 2027 and pilot sales from July 2027, with off-highway customers targeted first.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Development began around 2016; the truck focus was chosen around 2019.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approval for 55 T trucks would be received by March 2027, and pilot sales begin in July 2027",
+     "market": null
+    },
+    "numbers_note": "The company names this as one of the four units expected to contribute most to sales over the next four years. No figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no revenue, order or market figure. Management only includes it among the four largest contributors to the targeted FY2030 sales of more than ₹5,000 crore.",
+    "earnings_effect": "Not stated. It is still in the investment phase with no sales.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Our current expectation is that approval for 55 T trucks would be received by March 2027, and pilot sales begin in July 2027."
+     },
+     {
+      "doc": "R1",
+      "quote": "The supply chain hurdles for permanent magnets needed for EV motors, necessitated design of “magnet less” motors. This caused a nine-month delay."
+     },
+     {
+      "doc": "R1",
+      "quote": "Of the nine business units, the four units that contributes most to sales in the next four years are Kavach, Industrial Nickel Cadmium batteries, electronic fuzes and electric drive trains for trucks."
+     }
+    ],
+    "watch": "The launch has already slipped nine months, homologation is still pending, and no truck customer has been named."
+   },
+   {
+    "name": "Maritime electric propulsion (Green Maritime Propulsion JV with Cochin Shipyard)",
+    "kind": "partnership",
+    "what": "HBL is adapting its drive trains to marine standards for electric ferries and tugs. It formed a 60:40 joint venture with Cochin Shipyard, incorporated on 11 June 2026 with ₹9 crore of capital. The JV has already ordered batteries from HBL for two electric tugs. Management says marine certification will take a year, so sales will be limited until September 2027.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The JV agreement was signed on 25 March 2026; the JV was incorporated on 11 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 9,
+     "target": "sales will be limited until end of September 2027",
+     "market": "Govt of India schemes for electrically propelled vessels through the Ministry of Shipping, Ports and Waterways"
+    },
+    "numbers_note": "₹9 crore is the authorised and subscribed capital of the JV, not HBL's own capex. HBL holds 60%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or market size is given. The only order disclosed is for batteries for two tugs, with no value.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The JV has already placed an order on HBL for batteries for two electric tugs."
+     },
+     {
+      "doc": "R1",
+      "quote": "This will take a year and sales will be limited until end of September 2027."
+     }
+    ],
+    "watch": "Marine-standard products are not yet certified and there is no stated order pipeline beyond two tugs."
+   },
+   {
+    "name": "Electronic fuzes for ammunition",
+    "kind": "product",
+    "what": "HBL has developed all fuze components in-house since 2006, with no imported proprietary items. It says no other Indian company has this capability. Grenade fuzes are approved by the Ministry of Home Affairs and selling. Army approval and approval for 155mm artillery-shell fuzes are expected in 2027, and a licensed manufacturing facility has been set up in Telangana.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Development began in 2006; sales of grenade fuzes have now started.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approval from the Indian Army is expected during 2027; approval for the fuzes used in artillery shells fired from 155MM Guns, during 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management names fuzes among the four units contributing most to sales over the next four years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HBL’s Electronic Fuzes for grenades have been approved by Ministry of Home Affairs and sales have started; the approval from the Indian Army is expected during 2027."
+     },
+     {
+      "doc": "R1",
+      "quote": "A licensed facility for the manufacturing of fuzes has been established in Telangana."
+     }
+    ],
+    "watch": "Approvals depend on weapon and test-range availability, so the timing of the larger Army and 155mm approvals is uncertain."
+   },
+   {
+    "name": "Lithium-ion batteries for rail (Vande Bharat, Siemens)",
+    "kind": "product",
+    "what": "HBL designs and assembles lithium-ion batteries from imported cells for trains. It has received significant volume orders for Vande Bharat trains. Siemens Germany has chosen HBL as one of two suppliers developing LIB for its trains. HBL avoids telecom Li-ion packs because of low margins.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Production of these trains is still small but will scale rapidly; Siemens policy is that all future trains they make will have LIB only"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or revenue is stated for the Vande Bharat orders or the Siemens programme.",
+    "earnings_effect": "HBL says it focuses on low-volume, customised, higher-margin lithium battery markets.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HBL has received significant volume orders for LIB for Vande Bharat trains."
+     },
+     {
+      "doc": "R1",
+      "quote": "Siemens Germany has chosen HBL as one of its two suppliers (the other in Germany) for developing LIB."
+     }
+    ],
+    "watch": "The Siemens work is still at the development stage, and Vande Bharat volumes depend on how fast the railway ramps up train production."
+   },
+   {
+    "name": "Indigenous lithium-ion cells for defence",
+    "kind": "technology",
+    "what": "HBL has invested about ₹200 crore in R&D and a production plant to make lithium-ion cells in India for defence uses, with technology licensed from NSTL of DRDO. It is the only area where HBL makes cells itself rather than importing them, which it justifies by Defence's purchase preference for Made in India.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹200 crore covers both R&D and the plant ('about Rs 200 crores').",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the investment is stated; there are no sales or orders to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HBL has invested about Rs 200 crores for R&D and a modern production plant adequate for foreseeable demand."
+     },
+     {
+      "doc": "R1",
+      "quote": "There is no foreign collaboration involved; technology was licensed from NSTL of DRDO."
+     }
+    ],
+    "watch": "No sales from the cell plant are disclosed, and defence demand is unpredictable year to year."
+   },
+   {
+    "name": "PLT lead batteries for data centres",
+    "kind": "customer_class",
+    "what": "HBL is India's only maker of Pure Lead Thin (PLT) batteries. It has positioned them as backup power for data centres and won orders from STT, NTT, Colt, CapitaLand, Digital Edge, Reliance and CtrlS. Data-centre sales doubled in FY26 and PLT capacity is being doubled.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26, after years of groundwork.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "PLT production capacity is being doubled",
+     "market": null
+    },
+    "numbers_note": "Growth of 100% is for FY26 over FY25 in the data-centre business; the base is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Growth and the capacity doubling are stated, but no revenue base is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HBL achieved 100% growth in sales in our Data Center businessover the previous year. PLT production capacity is being doubled."
+     }
+    ],
+    "watch": "The size of the business is undisclosed, and data centres are also shifting towards lithium-ion."
+   },
+   {
+    "name": "TMS/CTC centralised train control",
+    "kind": "product",
+    "what": "HBL has developed in-house software for traffic management (TMS) and centralised traffic control (CTC), which replace manual control of train operations. It is proven in four installations. Less than 2% of the rail network is covered today.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; four installations completed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Less than 2% of the Railway network is now covered by TMS"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Less than 2% of the Railway network is now covered by TMS. And the network is increasing rapidly."
+     },
+     {
+      "doc": "R1",
+      "quote": "HBL has significant advantage over foreign competitors because the software has been developed inhouse, and has been proved to be satisfactory in four installations."
+     }
+    ],
+    "watch": "There is no disclosed order pipeline or timeline for railway roll-out."
+   },
+   {
+    "name": "Underwater electronics / sonar for defence",
+    "kind": "technology",
+    "what": "HBL has taken up R&D on currently imported underwater electronics products built around sonar technology. It has a 41% associate, Naval Systems and Technologies, for naval electronics.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated; sales are possible from FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Sales may occur from FY 28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the R&D stage and a possible FY28 start are stated.",
+    "earnings_effect": "Not stated; it is in the R&D phase.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "HBL has taken up R&D in many products which are now imported, in the domain of underwater electronics, focused around Sonar technology. Sales may occur from FY 28 but, as always in such developments, they will grow over time."
+     }
+    ],
+    "watch": "The products are still in R&D and defence qualification can take years."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-28",
+    "what": "Supply, installation, testing and commissioning of on-board Kavach loco equipment (Ver.4.0)",
+    "customer": "Chittaranjan Locomotive Works (CLW)",
+    "value_cr": 1714,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "Chittaranjan Locomotive Works (CLW) has issued Letter of Acceptance to HBL for Supply, installation, testing and commissioning of On-board KAVACH Loco equipment (Ver.4.0) worth Rs.1,714 Crores (Excluding 18% GST)."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Supply, testing and commissioning of on-board Kavach equipment (Ver.4.0); value includes 18% GST",
+    "customer": "Banaras Locomotive Works (BLW)",
+    "value_cr": 800.36,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "Banaras Locomotive Works (BLW) has issued Letter of Acceptance to HBL for Supply, testing and commissioning of On-board KAVACH equipment (Ver.4.0) worth Rs.800.36 Crores (Inclusive of 18% GST)."
+   },
+   {
+    "date": "2026-01-31",
+    "what": "Supply, testing and commissioning of on-board Kavach equipment (Ver 4.0); value includes 18% GST",
+    "customer": "Integral Coach Factory, Chennai",
+    "value_cr": 575,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "acceptance of an order worth Rs.575 Crs (inclusive of 18% GST) from Integral Coach Factory, Chennai for supply, testing and commissioning of On-board Kavach equipment (Ver 4.0)."
+   },
+   {
+    "date": "2026-04-09",
+    "what": "Supply, testing and commissioning of on-board Kavach equipment (Ver.4.0); value includes 18% GST",
+    "customer": "Patiala Loco Works (PLW), Punjab",
+    "value_cr": 83.81,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "acceptance of an order worth Rs.83.81 Crores (Inclusive of 18% GST) from Patiala Loco Works (PLW), Punjab for Supply, testing and commissioning of On-board KAVACH equipment (Ver.4.0)."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Supply, installation, testing and commissioning of on-board Kavach loco equipment (Ver.4.0)",
+    "customer": "Integral Coach Factory (ICF), Chennai",
+    "value_cr": 31.49,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "HBL has accepted an order worth Rs. 31.49 Crores (excluding 18% GST) from Integral Coach Factory (ICF), Chennai for Supply, installation, testing and commissioning of On-board KAVACH Loco equipment (Ver.4.0)."
+   },
+   {
+    "date": null,
+    "what": "Lithium-ion batteries for Vande Bharat trains",
+    "customer": "Indian Railways (Vande Bharat)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "HBL has received significant volume orders for LIB for Vande Bharat trains."
+   },
+   {
+    "date": null,
+    "what": "Batteries for two electric tugs",
+    "customer": "Green Maritime Propulsion Pvt Ltd (JV with Cochin Shipyard)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "The JV has already placed an order on HBL for batteries for two electric tugs."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-25",
+    "kind": "joint_venture",
+    "with": "Cochin Shipyard Limited",
+    "what": "JV Green Maritime Propulsion Pvt Ltd, 60% held by HBL, incorporated 11 June 2026 with ₹9 crore authorised and subscribed capital",
+    "opens": "Electric propulsion and energy storage for vessels such as ferries and tugs, for domestic and global markets",
+    "value_cr": 9,
+    "doc": "F007",
+    "quote": "HBL Engineering Limited (HBL) has, on March 25, 2026, executed a Joint Venture Agreement with Cochin Shipyard Limited (CSL) in this regard."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Siemens Germany",
+    "what": "HBL chosen as one of two suppliers to develop lithium-ion batteries for Siemens trains",
+    "opens": "Export rolling-stock lithium-ion batteries to a global train maker",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Siemens Germany has chosen HBL as one of its two suppliers (the other in Germany) for developing LIB."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "NSTL of DRDO",
+    "what": "Technology licence for making lithium-ion cells for defence",
+    "opens": "Indigenous lithium-ion cell production for defence uses",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "There is no foreign collaboration involved; technology was licensed from NSTL of DRDO."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Tonbo Imaging India Ltd",
+    "what": "Investee/associate company, described as a financial investment plus manufacturing",
+    "opens": "A stake in a related technology company and manufacturing work; the company says it invested in one startup in FY2026 and is likely to make a second investment in FY2027",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Financial investment plus manufacturing"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Railways are buying large volumes of loco Kavach. Visible demand was revised from 18,429 units to 12,129 units after HBL lost the 6,300-unit CLW tender on price.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "F001",
+    "quote": "The total expected demand, already visible for the next year, is thus 7,000 + 11,429= 18429,"
+   },
+   {
+    "condition": "Price competition in Kavach tenders: HBL lost a large tender on price, and management expects competition to grow and sales and PBT to decline from FY29.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F002",
+    "quote": "HBL did not get any order, because other bidder's prices were lower."
+   },
+   {
+    "condition": "Telecom operators moving to lithium-ion have left excess 2V-VRLA lead battery capacity and price pressure across applications.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This has resulted in excess Industry capacity for 2V-VRLA batteries, leading to heightened competition and pricing pressure extending even to remaining application sectors."
+   },
+   {
+    "condition": "A shortage of permanent magnets forced a redesign of EV motors and delayed the truck drive-train launch by nine months.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The supply chain hurdles for permanent magnets needed for EV motors, necessitated design of “magnet less” motors. This caused a nine-month delay."
+   },
+   {
+    "condition": "Government schemes are promoting electrically propelled vessels.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Govt of India has floated many schemes through the Ministry of Shipping, Ports and Waterways, for electrically propelled vessels."
+   }
+  ],
+  "summary": "The biggest change at HBL is Kavach. Built with RDSO, it became almost half of FY26 sales (an expected ₹1,880 crore) and drove standalone revenue up 67% to ₹3,251.80 crore. Large loco orders followed: ₹1,714 crore from CLW, ₹800 crore from BLW and ₹575 crore from ICF, and management guided to at least ₹1,900 crore of Kavach sales in FY27. The risks are visible already: HBL lost one tender on price, management warns of declining Kavach sales and profit from FY29, and the latest quarter's sales fell 28.7% with the operating margin at 26% against an FY26 EBITDA margin of 35.7%. Behind Kavach sit several businesses that are genuinely new but not yet sized in the documents. These are electric drive trains for 55-tonne trucks (pilot sales from July 2027 after a nine-month delay), marine electric propulsion through a 60%-owned JV with Cochin Shipyard (first order for two tug batteries), electronic fuzes (grenade sales started, Army and 155mm approvals expected in 2027), and lithium-ion batteries for Vande Bharat trains and Siemens. Further out are defence lithium-ion cells (about ₹200 crore invested) and sonar electronics (sales possible from FY28). PLT batteries for data centres doubled in FY26. Management targets more than ₹5,000 crore of sales in FY2030 from existing businesses, but gives no revenue or margin figures for any of the new lines, so how much each can add to earnings is unproven.",
+  "nothing_new_because": null
+ }
+}

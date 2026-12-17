@@ -1,0 +1,607 @@
+{
+ "symbol": "PIIND",
+ "stamp": "40e2c1570bc92a769ff7e19ab350f41d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:53:10",
+ "usage": {
+  "input": 130257,
+  "output": 11319,
+  "seconds": 91
+ },
+ "cost_usd": 0.7474080000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6345.0,
+   "sales_prev_ttm_cr": 7460.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1702.0,
+   "sales_growth_latest_quarter": -0.09081196581196582,
+   "opm_pct": 14.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 247
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856148",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748869",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641026",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541349",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449822",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845920",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737876",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — PI Industries Limited has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106437142",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release on the performance of the Company for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106438222",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Resignation — Resignation of Senior Management Personnel.",
+    "doc_id": "106449184",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Appointment — Appointment of Senior Management Personnel",
+    "doc_id": "106449190",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed-regarding order issued by the Office of Excise and Taxation Officer-cum-State Tax Officer, jurisdiction-Bhatinda",
+    "doc_id": "106489450",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Change in Management — Appointment of Senior Management Personnel",
+    "doc_id": "106500940",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Cessation — Cessation of Senior Management Personnel of the Company.",
+    "doc_id": "106500958",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — change in logo of the Company.",
+    "doc_id": "106501105",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release on change in Corporate Logo\".",
+    "doc_id": "106511866",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — PI Industries Limited has submitted to the Exchange, the financial results for the quarter and nine months December 31, 2025.",
+    "doc_id": "106532489",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Communication in respect of deduction of tax at source on Interim Dividend",
+    "doc_id": "106532753",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — PI Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630374",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106630404",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — change in Management of the Company as per the letter attached.",
+    "doc_id": "106630405",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106630424",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106630452",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Acquisition — exercise of conversion option for unlisted, unsecured Optionally Fully Convertible Debentures issued by PI Health Sciences Limited, wholly owned subsidiary, into Equity Shares",
+    "doc_id": "106671499",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — the 79th Annual General Meeting scheduled to be held on August 14, 2026",
+    "doc_id": "106700607",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates regarding Letter to Shareholders under Regulation 36 (1)(b) providing the web-link and exact path of the Company's website for accessing the 79th Annual General Meeting Notice and Integrated Annual report for FY 2025-26",
+    "doc_id": "106705289",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — PI Industries Limited has submitted to the Exchange, the Unaudited Financial Results for the period ended June 30, 2026.",
+    "doc_id": "106737594",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Acquisition — proposed incorporation of a company under Section 8 of the Companies Act, 2013.",
+    "doc_id": "106737666",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Product launch — Product launch",
+    "doc_id": "106786560",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Acquisition — Update on Incorporation of a Wholly Owned Subsidiary of the Company namely PI Foundation under section 8 of the Companies Act, 2013.",
+    "doc_id": "106822295",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Unveiling of Pioxaniliprole, India's first indigenously discovered insecticide molecule.\".",
+    "doc_id": "106834987",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — PI Industries Limited has submitted to the Exchange, the Outcome of Board Meeting held on November 04, 2026 for approval of Unaudited Standalone and Consolidated Financial Results for the quarter and half year September 30, 2026.",
+    "doc_id": "106845601",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Change in the Corporate Office address of Registrar to an Issue and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106875824",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "PI Industries mainly makes agrochemicals under contract for global innovator crop-protection companies and exports them (custom synthesis and manufacturing, or CSM). It also sells branded crop-protection and biological products to Indian farmers through about 15,000 distributors. In the September 2026 quarter, consolidated revenue was ₹1,701.8 crore. Exports were ₹1,227.7 crore (about 72%) and domestic sales were ₹474.1 crore (about 28%). Exports include a small pharma CRDMO business (about ₹75 crore) and global biologicals (about ₹60 crore). Agchem exports fell 18% in the quarter, mostly on price, after the company's largest molecule went generic, while domestic sales grew 19%.",
+  "new": [
+   {
+    "name": "Pioxaniliprole (Pioxazon), the company's first in-house discovered molecule",
+    "kind": "product",
+    "what": "Pioxaniliprole is an insecticide the company discovered itself over about 12 years. It was registered in India in September 2026 and launched as Pioxazon for rice, maize and Bengal gram. It moves PI from making other companies' molecules to owning one. Regulatory filings abroad are under way, and management says two to three more chemical and biological molecules are in advanced stages.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Indian registration granted 21 September 2026; unveiled 29 October 2026; launched in Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management declined to give a number. It will size the product after the first season, by the end of the year.",
+     "market": null
+    },
+    "numbers_note": "Launch costs were cited as 1% of the overhead increase in Q2 FY27. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management would only say it 'should be a good contribution to the top line for the domestic business to start with'. It gave no revenue, market size or target, so the product cannot be sized.",
+    "earnings_effect": "Launch and development spending is depressing profit now. R&D of 3-4% of revenue is fully charged to the P&L. A proprietary product should carry innovator margins, but the documents do not quantify this.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Pioxaniliprole branded as Pioxazon, our first new chemical entity has received a registration in India and has been launched as Pioxazon"
+     },
+     {
+      "doc": "T3",
+      "quote": "The numbers significance for the revenue, it should be a good contribution to the top line for the domestic business to start with."
+     },
+     {
+      "doc": "T1",
+      "quote": "At that point, we are in a better position to answer what numbers and scales are we looking to achieve here."
+     }
+    ],
+    "watch": "Adoption by farmers in a weak, dry season and timing of approvals outside India are unproven, and management has given no sales figure."
+   },
+   {
+    "name": "Global biologicals (Plant Health Care peptide platform)",
+    "kind": "business_line",
+    "what": "Through the acquired Plant Health Care business and its peptide technology, PI sells biological crop products in Brazil, Mexico, the US, Spain and the UK. Products include a nematicide that can be sprayed on leaves, which the company calls the first of its kind. Revenue grew more than 250% in Q2 FY27 to about ₹60 crore, and distribution in those markets has roughly tripled. The business is loss-making because of heavy spending on field trials and market building.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Plant Health Care was acquired about 1.5 years before February 2026; scaling in FY27",
+    "numbers": {
+     "revenue_cr": 60,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": 250,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"in the next 2-3 years, we should be well in the inflection point\", defined as EBITDA positive with stable growth",
+     "market": "Global biologicals about USD 10 billion; Brazil nematicide market about USD 750 million"
+    },
+    "numbers_note": "FY26 revenue was stated as USD 12-13 million, about ₹102-110 crore at 85 per US$ (no rate given in the documents). The expected FY27 loss is USD 10+ million, about ₹85 crore at 85 per US$. H1 FY27 growth was +96%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹60 crore in Q2 is about 3.5% of that quarter's ₹1,702 crore. FY26 revenue of about ₹105 crore was under 2% of annual sales. Continued fast growth could take it to 2-5% of trailing sales of ₹6,345 crore.",
+    "earnings_effect": "Loss-making in an investment phase, with a USD 10+ million loss expected for the full year. Management aims to flatten losses in 2-3 years before turning positive.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The revenue grew by 250%+ year-on-year, supported by registrations, commercial expansion and extensive field activities efforts across key geographies."
+     },
+     {
+      "doc": "T1",
+      "quote": "The global biologicals number is part of the export revenue is around Rs. 60 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is about $10 plus million that we have lost there."
+     }
+    ],
+    "watch": "The business depends on changing farmer habits abroad, and its losses could last beyond the 2-3 years management has guided."
+   },
+   {
+    "name": "Domestic biologicals scale-up",
+    "kind": "product",
+    "what": "PI has sold biologicals in India for about two decades. They are now growing fast: up 45% in Q2 FY27 and 55%+ in H1, and they make up 18% of domestic agri sales. A new peptide product, Harpin αβ, was approved in India.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Long-standing; accelerated growth in FY27 after the FY26 regulatory disruption was resolved",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 45,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 18% figure is a share of domestic agri sales, not of total sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "18% of Q2 domestic revenue of ₹474 crore is about ₹85 crore, roughly 5% of the quarter's total sales. At 45-55% growth it could reach 5-10% of total sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our focused approach on biologicals delivered healthy growth of 45%, which accounts for 18% of the Agri domestic portfolio."
+     }
+    ],
+    "watch": "Indian biological regulation disrupted sales in FY26 and could do so again."
+   },
+   {
+    "name": "Pharma CRDMO (PI Health Sciences)",
+    "kind": "business_line",
+    "what": "PI is building a contract research, development and manufacturing business for pharma and biotech companies, with sites in Lodi (Italy), Hyderabad and Jaipur. Q2 FY27 revenue was ₹75.9 crore, up 20%, but H1 revenue fell 4% and the business lost ₹63.3 crore before tax in the quarter. It began commercial GMP manufacture of an API (Galidesivir) and is working on two strategic products for long-term contracts.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired about 4-5 years ago; still in an investment phase",
+    "numbers": {
+     "revenue_cr": 75.9,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 4.5,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23.3,
+     "target": "Reach ₹500-600 crore of revenue and EBITDA breakeven over the next 2-3 years (reconfirmed in the November 2026 call)",
+     "market": null
+    },
+    "numbers_note": "Q2 revenue was ₹759 Mn and PBT a loss of ₹633 Mn (P1). Capex of ₹23.3 crore is the Q1 FY27 figure (P2). In June 2026 PI converted ₹1,000 crore of debentures in this subsidiary into equity (F017). That transaction involved no cash.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹500-600 crore against trailing sales of ₹6,345 crore is about 8-9%. Today the business is about ₹260 crore annualised from H1 revenue of ₹130 crore.",
+    "earnings_effect": "Loss-making: H1 FY27 PBT was a loss of ₹125 crore. Breakeven is targeted only at ₹500-600 crore of revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our pharma business grew 20% year-on-year supported by deepening engagement with customers showing early shoots and building development & manufacturing capabilities."
+     },
+     {
+      "doc": "T3",
+      "quote": "As we have seen these things move and as we have stated earlier, achieving a INR 500 crore – INR 600 crore top line is when you would see these things move into a positive phase."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, that is our target. We still continue to work on that."
+     }
+    ],
+    "watch": "The target has slipped repeatedly: an FY26 75% growth goal was walked back and H1 FY27 revenue fell. Contracts move from quarter to quarter and biotech funding is weak."
+   },
+   {
+    "name": "Electronic and specialty chemicals",
+    "kind": "business_line",
+    "what": "PI is applying its process chemistry to high-purity chemicals for semiconductors and electronics, for customers in Japan and Europe. Three specialty or electronic chemical molecules have been commercialised. A dedicated kilo lab at Udaipur is due by end-2026, and a multipurpose plant is being built. Revenue is not yet significant.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "First entered around 2011 as a small effort; the current push started 3-4 years ago",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"in the period of 3-4 years ... we try to target a $100 million business in this segment\"",
+     "market": null
+    },
+    "numbers_note": "USD 100 million is about ₹850 crore at 85 per US$ (no rate given in the documents). One T1 answer says 'USD 100 billion', which looks like a transcription error. In May 2026 the horizon was '4 to 5 years' and '$80-100 million' in 'five-six years'. In November it was tightened to 3-4 years.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹850 crore against trailing sales of ₹6,345 crore is about 13%, if the USD 100 million target is met in 3-4 years. Current revenue is undisclosed and described as not significant.",
+    "earnings_effect": "Not stated. Early-stage assets have low asset turns, according to management.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And in the period of 3-4 years, as we said, we try to target a $100 million business in this segment, the niche area."
+     },
+     {
+      "doc": "T3",
+      "quote": "The electronic chemicals, they are not a significant portion of the company’s top line."
+     }
+    ],
+    "watch": "The company has talked about this segment for years without material revenue, and the target timing has already shifted."
+   },
+   {
+    "name": "New CSM molecules (non-flagship export portfolio)",
+    "kind": "product",
+    "what": "PI has commercialised 20+ new molecules for global innovators over the last 3-5 years. These include three new CSM molecules in Q2 FY27, with 5+ planned for FY27. Together they make up 16-18% of agchem exports and are meant to offset the genericised flagship molecule. Their share has not risen because demand and pricing are weak.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Commercialised over the last 3-5 years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Possible peak of USD 300-400 million 'in 3-5 years', but management said 'I would not hold myself to that number'",
+     "market": null
+    },
+    "numbers_note": "The 16-18% figure is a share of agchem exports, not of total sales. USD 300-400 million is about ₹2,550-3,400 crore at 85 per US$ and is explicitly not guidance.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "16-18% of H1 exports of ₹2,582 crore is about ₹410-465 crore, roughly 12-14% of H1 sales of ₹3,404 crore. The share should stay in the 10-25% band, higher only if the unguided peak is reached.",
+    "earnings_effect": "Management says the new molecules carry 'innovator margins' and contribute incrementally to the margin profile.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "All the new molecules which we have been commercializing, account for 16% to 18% of our Ag Chem exports business"
+     },
+     {
+      "doc": "T1",
+      "quote": "I would not hold myself to that number, as I said it is difficult to put that down."
+     }
+    ],
+    "watch": "The share of new molecules has stayed flat for two years, so ramp-up depends on an agchem cycle recovery that has repeatedly been pushed out."
+   },
+   {
+    "name": "Large flow-chemistry plant",
+    "kind": "capacity",
+    "what": "PI commissioned what it calls one of the world's largest flow-chemistry plants, aimed at safer and lower-cost production. Management hints it helps cost competitiveness on its largest, now generic, molecule. Three more multipurpose plants are under construction.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "FY26 total capex was about ₹1,100 crore, but the flow plant's share is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity figure is given for the plant.",
+    "earnings_effect": "Described as 'value adding to the cost efficiency of the production'; not quantified.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We commissioned one of world’s largest flow plants"
+     }
+    ],
+    "watch": "Management says agchem capacity is already enough for 2-3 years, so new capacity may sit underused."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 10625,
+   "as_of": "2026-09-30 (stated on the 5 Nov 2026 call)",
+   "doc": "T1",
+   "quote": "Order book position is around USD 1.25 billion."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed biotech company",
+    "what": "PI was signed up as exclusive partner for integrated drug discovery.",
+    "opens": "Front-end discovery work that could lead to development and manufacturing contracts for the pharma CRDMO business",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we have signed up as an exclusive partner for integrated drug discovery with a biotech."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Genericisation of key agchem molecules, including PI's largest, with price cuts across the portfolio",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "genericization arriving faster than the industry expected and pricing pressures across the board."
+   },
+   {
+    "condition": "Input cost inflation that PI is not passing on to customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Turning to a margin profile, the moderation in gross margins was primarily driven by higher input costs by 5% and pricing pressure due to El Nino and genericization."
+   },
+   {
+    "condition": "Weakest Indian monsoon in over a decade and a cautious rabi season",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In India, the season was defined by the weakest monsoon in over a decade with prolonged dry spells, delayed sowing and, as a result, lower pest pressure."
+   },
+   {
+    "condition": "Firming crop commodity prices and normal channel stocks",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the brighter side, prices of major commodities have firmed up from their lows, which, if sustained, points to better farm economics in the next season."
+   },
+   {
+    "condition": "Biologicals growing faster than chemical crop protection",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "Last 5 years, biologicals have been growing at double-digit, while chemicals have been growing at 2%- 3%."
+   }
+  ],
+  "summary": "PI is trying to move beyond its CSM agchem export base, which is shrinking: exports fell 18% in Q2 FY27 as its largest molecule went generic. The new businesses are all small today. Global biologicals bring in about ₹60 crore a quarter, growing 250% but losing USD 10+ million a year. Pharma CRDMO brings in about ₹76 crore a quarter with a ₹63 crore quarterly pre-tax loss. Electronic chemicals and the newly launched Pioxazon, India's first home-discovered insecticide, have no revenue figure disclosed. On management's own targets, these could add materially within about three years. Pharma's ₹500-600 crore goal is about 8-9% of current sales, the USD 100 million electronics goal about 13%, and global biologicals perhaps 2-5%. Domestic biologicals (about 5% of sales) and the 20+ new CSM molecules (about 12-14% of sales) are the most established. Earnings are being hurt now: these businesses are in an investment phase, Q2 EBITDA margin fell to 14%, and the gross-margin guide was cut from 50-52% to about 48-49%. FY27 revenue guidance was cut from low-single-digit growth in August to 'flattish' in November. None of the new targets is proven: pharma and electronics timelines have slipped before, and Pioxazon will not be sized until after its first season.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,954 @@
+{
+ "symbol": "JAYKAY",
+ "stamp": "4bf626a18f8dd0904f50f0fbca008ac8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:06",
+ "usage": {
+  "input": 107643,
+  "output": 19241,
+  "seconds": 146
+ },
+ "cost_usd": 0.8153920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 289.03,
+   "sales_prev_ttm_cr": 151.21,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 93.33,
+   "sales_growth_latest_quarter": 0.47978436657681933,
+   "opm_pct": -5.21,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 1070
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"Jaykay Enterprises Limited announces its listing on National Stock Exchange of India Limited\".",
+    "doc_id": "106459888",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — disclosure under Regulation 30(5) of the SEBI Listing Regulations, 2015",
+    "doc_id": "106459895",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Acquisition — Acquisition of additional share capital in JK Defence & Aerospace Limited, Wholly owned subsidiary of the Company",
+    "doc_id": "106464144",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order/Letter of Acceptance from Ircon International Limited by J K Phillips LLP, a 50:50 Joint Venture between Jaykay Enterprises Limited and Phillips Machine Tools India Private Limited, a subsidiary of Phillips Corporation, USA",
+    "doc_id": "106469349",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Jaykay Enterprises Limited has submitted to the Exchange, the financial results for the for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106534617",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Announcement under Regulation 30 of SEBI Listing Regulations - Press Release\".",
+    "doc_id": "106535003",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 13, 2026.",
+    "doc_id": "106588106",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Acquisition — acquisition of the Business Undertaking of Patange Industries Private Limited by way of slump sale.",
+    "doc_id": "106588112",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Agreements — Execution of Slump Sale Agreement for acquisition of Business Undertaking of Patange Industries Private Limited",
+    "doc_id": "106588533",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026",
+    "doc_id": "106588543",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "General Updates — receipt of ISO 13485:2016 and ISO 9001:2015 Certifications by JK Digital & Advance Systems Private Limited, WOS of Jaykay Enterprises Limited",
+    "doc_id": "106600635",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106606778",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Agreements — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106610010",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106626158",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Agreements — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106641633",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Jaykay Enterprises Limited has submitted to the Exchange the financial results for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106643837",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026.",
+    "doc_id": "106644380",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Corrigendum to the Audited Standalone and Consolidated Financial Results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106645711",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — receipt of ISO 14001:2015 and ISO 45001:2018 Certifications by JK Digital & Advance Systems Private Limited, WOS of Jaykay Enterprises Limited",
+    "doc_id": "106658608",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Acquisition — Acquisition of additional share capital in JK Digital & Advance Systems Private Limited, Wholly owned Subsidiary of the Company",
+    "doc_id": "106658872",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Rights Issue — Jaykay Enterprises Limited has informed the Exchange that the Board of Directors at its meeting held on July 13, 2026, has considered and approved the Rights Issue of Partly paid-up Equity Shares of the Company.",
+    "doc_id": "106695802",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Prior intimation of Meeting of the Rights Issue Committee of Jaykay Enterprises Limited '.",
+    "doc_id": "106697471",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Draft Letter of Offer for the Rights Issue of Jaykay Enterprises Limited'.",
+    "doc_id": "106697774",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Update on the meeting of the Rights Issue Committee of Jaykay Enterprises Limited'.",
+    "doc_id": "106701748",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — receipt of AS9100:D and ISO 9001:2015 Certifications by Allen Reinforced Plastics Limited, step-down subsidiary of Jaykay Enterprises Limited",
+    "doc_id": "106736621",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Jaykay Enterprises Limited has submitted to the Exchange, the unaudited financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106745378",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106745399",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026",
+    "doc_id": "106745536",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation of Rights Issue Committee Meeting for deciding Issue Price and other terms of the Rights Issue '.",
+    "doc_id": "106748195",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — 'Outcome of the meeting of the Rights Issue Committee of the Board of Directors of the Company'.",
+    "doc_id": "106751248",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Intimation of receipt of New ISINs for Partly Paid-up Equity Shares having paid-up value of Re. 0.50/- per share and Rights Entitlement of Jaykay Enterprises Limited in connection with the Rights Issue'.",
+    "doc_id": "106755624",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — ' Letter Of Offer for the proposed Rights Issue of Partly Paid-up Equity Shares of Jaykay Enterprises Limited'.",
+    "doc_id": "106756377",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order from BrahMos Aerospace Private Limited by Allen Reinforced Plastics Limited, step-down subsidiary of Jaykay Enterprises Limited",
+    "doc_id": "106756389",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Letter to Shareholders pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106773212",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations, 2015 for receipt of AS9100D and ISO 9001:2015 Certifications by Jaykay Enterprises Limited",
+    "doc_id": "106784341",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Update on the ongoing Rights Issue'.",
+    "doc_id": "106789214",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Acquisition — acquisition of additional share capital in JK Digital & Advance Systems Private Limited, Wholly owned Subsidiary of the Company",
+    "doc_id": "106807116",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Acquisition — acquisition of additional share capital in JK Defence & Aerospace Limited, Wholly owned Subsidiary of the Company",
+    "doc_id": "106807122",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Agreements — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015",
+    "doc_id": "106811742",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — receipt of Licence to Manufacture for Sale or for Distribution of Class C or Class D Medical Devices by JK Digital & Advance Systems Private Limited, WOS of the Company",
+    "doc_id": "106824436",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Jaykay Enterprises Limited has submitted to the Exchange the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106859657",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026",
+    "doc_id": "106859684",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — Intimation regarding receipt of request for reclassification from Promoter and Promoter Group category to Public category.",
+    "doc_id": "106876842",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Acquisition — acquisition of additional share capital in JK Digital & Advance Systems Private Limited, Wholly owned Subsidiary of the Company",
+    "doc_id": "106878969",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — Transfer of Technology for Radome for Type-L Missile to Allen Reinforced Plastics Limited, a step-down subsidiary of Jaykay Enterprises Limited",
+    "doc_id": "106880324",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Agreements — 'Intimation regarding launch of NeoboneTM range of Advanced Titanium Orthopaedic Implants and receipt of additional Transfer of Technology by JK Digital & Advance Systems Private Limited, wholly owned subsidiary of Jaykay Enterprises Limited'",
+    "doc_id": "106882385",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Acquisition — acquisition of additional share capital in JK Defence & Aerospace Limited, Wholly owned Subsidiary of the Company",
+    "doc_id": "106887480",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jaykay Enterprises, part of the J K Organisation, now earns almost all of its revenue through subsidiaries in three segments. Defence & Aerospace makes missile composite parts, launcher tubes, underwater systems and precision-machined parts, mainly through Allen Reinforced Plastics, for BrahMos, BDL, HAL, BEL and other defence bodies. Digital Manufacturing & Advanced Systems covers additive manufacturing, 3D scanning and medical implants through JK Digital. Digital Services is IT, data and Gen-AI work for clients in the US and Europe through J K Technosoft. Consolidated revenue from operations was ₹239.65 crore in FY2025-26 against ₹80.64 crore a year earlier, while the parent's own revenue was only ₹6.05 crore. The documents do not give each segment's share of sales; J K Technosoft alone reported standalone turnover of ₹162.90 crore for FY2025-26.",
+  "new": [
+   {
+    "name": "J K Technosoft consolidation (Digital Services / Gen-AI IT services)",
+    "kind": "acquisition",
+    "what": "The company holds 99.07% of J K Technosoft, a Gen-AI-focused IT and data services firm serving insurance, financial services, retail and consumer-goods clients. During FY2025-26 it bought 1,24,07,276 more partly paid shares through a share swap worth ₹112.43 crore, lifting its stake from 97.48% to 99.07%. Management says the acquisition of J K Technosoft was the main reason consolidated revenue roughly tripled. This makes IT services the largest part of the group.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Reflected in FY2025-26 consolidated results; stake raised to 99.07% during FY2025-26",
+    "numbers": {
+     "revenue_cr": 162.9,
+     "revenue_period": "FY2025-26 (J K Technosoft standalone turnover)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 112.43,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹162.90 crore is J K Technosoft's standalone turnover; how much of it falls into JKE's consolidated revenue is not stated. ₹112.43 crore is the purchase consideration for the additional partly paid shares, paid in JKE shares.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "J K Technosoft's standalone turnover of ₹162.90 crore is more than half of the group's ₹289 crore trailing four-quarter sales.",
+    "earnings_effect": "J K Technosoft reported profit after tax of ₹29.40 crore on ₹162.90 crore turnover in FY2025-26, a profitable business inside a group whose latest quarter showed a -5% operating margin.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Revenue from Operations increased significantly to Rs. 23,965 lakh from Rs. 8,064 lakh in the previous financial year, primarily driven by the acquisition of J K Technosoft Limited, along with strong growth in the Defence & Digital manufacturing business."
+     },
+     {
+      "doc": "R1",
+      "quote": "J K Technosoft Limited (“JKTL”), a material subsidiary of JKE, is a Gen AI-focused data services organization delivering digital transformation solutions through a range of services with a specialized focus on the Insurance & Financial Services and Retail & CPG sectors."
+     }
+    ],
+    "watch": "The jump in group sales is largely bought rather than organic, and the documents do not show how fast the IT business itself is growing."
+   },
+   {
+    "name": "JIVA AI orchestration platform",
+    "kind": "product",
+    "what": "JIVA is J K Technosoft's enterprise Gen-AI orchestration platform. It links data, AI agents and industry context to run automated workflows. In FY2025-26 it was deployed for large enterprise customers in the US and Europe, and the company is exploring defence uses.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Deployed during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Digital Services likely to see deepen customer focus around our AI orchestration platform JIVA.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer count or target is given for JIVA separately from J K Technosoft.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, the Company successfully deployed JIVA, its AI orchestration platform, for large enterprise customers across the United States and Europe, delivering strong business outcomes and gaining encouraging customer traction across multiple use cases."
+     }
+    ],
+    "watch": "Its revenue contribution is undisclosed, and the company itself lists rapid AI change as a risk."
+   },
+   {
+    "name": "Orthopaedic and patient-specific medical implants (JK Digital)",
+    "kind": "business_line",
+    "what": "JK Digital completed an orthopaedic implant plant at Peenya, Bengaluru, and obtained a CDSCO MD13 certification and ISO 13485 certification. It began commercial deliveries of patient-specific implants. It holds a 7-year technology transfer from CSIR-CSIO for 3D-printed lattice hip and spine implants. In October 2026 it received a CDSCO licence to manufacture Class C/D devices, and in December 2026 it launched the Neobone titanium implant range. This is a new end-market (healthcare) for the group.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Plant completed and patient-specific implant deliveries began in FY2025-26; CDSCO manufacturing licence 21 October 2026; Neobone launched 8 December 2026",
+    "numbers": {
+     "revenue_cr": 0.48,
+     "revenue_period": "FY2025-26 (JK Digital standalone turnover)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Medical Implants continues to further spread its distribution and market reach.",
+     "market": null
+    },
+    "numbers_note": "₹0.48 crore is all of JK Digital's FY2025-26 turnover, not implants alone. JK Digital made a ₹0.60 crore loss. The parent agreed a loan of up to ₹25 crore to JK Digital and bought ₹3.75 crore of its preference shares from June to December 2026. Plant capex is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue today is tiny (₹0.48 crore against ₹289 crore group sales), and no target, capacity or order figure is given to size it.",
+    "earnings_effect": "Investment phase: JK Digital reported a loss of ₹0.60 crore in FY2025-26.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Commercial production and deliveries of Patient Specific Implants (PSI) commenced during the year, enabling the Company to enter the high-value customized medical implant segment and strengthen its presence in precision healthcare manufacturing."
+     },
+     {
+      "doc": "F040",
+      "quote": "has received a Licence to Manufacture for Sale or for Distribution of Class C or Class D Medical Devices, bearing Licence No. MFG/MD/2026/000784 dated 21 October 2026, issued by the Central Drugs Standard Control Organisation (CDSCO)"
+     },
+     {
+      "doc": "F046",
+      "quote": "formally launched its NeoboneTM range of Advanced Titanium Orthopaedic Implants."
+     }
+    ],
+    "watch": "It is unproven whether surgeons and hospitals adopt the implants at a scale that matters to group sales."
+   },
+   {
+    "name": "Devanahalli precision and additive manufacturing complex",
+    "kind": "capacity",
+    "what": "JK Defence is building a 400,000 sq ft complex at Devanahalli, North Bengaluru. Of that, 200,000 sq ft is for precision manufacturing and 100,000 sq ft is an additive manufacturing centre for 80–100 industrial 3D metal printers. A rights issue of up to ₹154.29 crore is primarily meant to fund it. The parent has also agreed a loan of up to ₹100 crore to JK Defence and invested ₹27.76 crore in its preference shares in October and December 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction; civil works expected by December 2026 and project completion in Q4 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect the Civil Construction completion likely by December 2026 and Project Completion – Q4, 2027.",
+     "market": "The sector is projected to reach USD 70 billion by 2030"
+    },
+    "numbers_note": "Total project cost is not stated. The rights issue is up to ₹15,428.73 lakh (₹154.29 crore), partly paid, and is described as primarily funding this project, which also covers repaying interim loans. The loan line to JK Defence is up to ₹100 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target or capacity-to-sales figure is given for the complex.",
+    "earnings_effect": "Investment phase. No revenue until completion, expected in Q4 2027.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "This would be an Ultra Modern 400,000 SQ. FT. advanced manufacturing complex in Devanahalli (North Bengaluru) designed to position JKE as a leading player in aerospace-grade precision engineering and additive manufacturing."
+     },
+     {
+      "doc": "R1",
+      "quote": "A Rights Issue is currently underway to primarily fund this development."
+     },
+     {
+      "doc": "F039",
+      "quote": "for granting a loan of up to Rs. 100,00,00,000/- (Rupees Hundred Crores Only) to JK Defence in one or more tranches."
+     }
+    ],
+    "watch": "This is a large build against a small revenue base, with no stated orders or revenue plan for the new capacity."
+   },
+   {
+    "name": "Patange Industries defence undertaking (warheads, bulkheads, shells)",
+    "kind": "acquisition",
+    "what": "In April 2026 the company bought the business undertaking of Patange Industries, Pune, through a slump sale for a net ₹5 crore. Patange makes critical defence parts, including warhead systems, for BrahMos and BDL, who are already JKE customers. The deal adds warheads, bulkheads and shells to the defence product range.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 5.0,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹5 crore is the net purchase consideration. Patange's revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure for the acquired business is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The Company has entered into a Slump Sale Agreement (“SSA”) to acquire the business undertaking of Patange Industries Private Limited, Pune, at a net consideration of Rs. 5,00,00,000 (Rupees Five Crores only)."
+     },
+     {
+      "doc": "F010",
+      "quote": "Patange Industries Private Limited is engaged in the manufacturing of critical defence components, including warhead systems, and serves prestigious clients such as BrahMos Aerospace and Bharat Dynamics Limited - both of whom are also key customers of JKE."
+     }
+    ],
+    "watch": "The size and profitability of the acquired business are not disclosed."
+   },
+   {
+    "name": "J K Phillips LLP turnkey machine-tool contracts for Ircon",
+    "kind": "order",
+    "what": "J K Phillips LLP is a 50:50 joint venture with Phillips Machine Tools India, a subsidiary of Phillips Corporation, USA. It won two turnkey packages from Ircon International to supply, install and commission CNC machines and other plant for MSME training centres, worth ₹162.25 crore and ₹139.48 crore including GST. Package 1 was to be completed within 240 days of 16 December 2025. The parent has agreed a loan of up to ₹10 crore to the JV. This is a new customer class for the group: government skilling and turnkey equipment supply.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "16 December 2025 (first Letter of Acceptance)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 301.73,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹301.73 crore is the sum of the two packages (₹162.25 crore + ₹139.48 crore), both including GST. The JV is 50:50, and the documents do not say how its revenue is accounted for in JKE's consolidated sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The combined contract value of ₹301.73 crore exceeds the group's ₹289 crore trailing sales. However, it belongs to a 50:50 JV whose accounting treatment is not stated, and the contracts are one-off turnkey jobs.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "has received an Order/Letter of Acceptance (“LOA”) from Ircon International Limited (a Navratna Company and a Govt. of India Undertaking) for a contract value of Rs. 162.25 Crores (including GST)."
+     }
+    ],
+    "watch": "These are one-off government turnkey contracts in a JV, and it is unclear how much flows into JKE's own sales or profit."
+   },
+   {
+    "name": "Missile radome technology transfer from DRDO (Allen)",
+    "kind": "technology",
+    "what": "In December 2026 Allen Reinforced Plastics received a transfer of technology for the radome of the Type-L missile. The radome was developed by DRDO's Advanced Systems Laboratory together with Allen. It adds a higher-technology missile part to Allen's composite business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "7 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order or revenue figure is given for radomes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "has been granted the Transfer of Technology (“ToT”) for Radome for Type-L Missile by the Hon’ble Defence Minister at Research Centre Imarat, Hyderabad."
+     }
+    ],
+    "watch": "Revenue depends on production orders for the missile programme, which are not yet stated."
+   },
+   {
+    "name": "Cherlapally expansion for large composites and underwater systems",
+    "kind": "capacity",
+    "what": "The Cherlapally facility in Hyderabad was expanded during FY2025-26. The company says this significantly increases its ability to make large composite structures and advanced underwater systems for strategic defence uses.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Completed during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The upgraded facility significantly enhances the Company’s capabilities in manufacturing large composite structures and advanced underwater systems for strategic defence applications."
+     }
+    ],
+    "watch": "The added output is not quantified."
+   },
+   {
+    "name": "Additive-manufactured defence products",
+    "kind": "product",
+    "what": "The company is developing defence products made by additive manufacturing. These products are in the final stages of qualification and approval for strategic uses.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "These products are currently undergoing final stages of qualification and approval for strategic applications."
+     }
+    ],
+    "watch": "Qualification may fail or be delayed, and no customers are named."
+   },
+   {
+    "name": "Lucknow defence corridor land",
+    "kind": "capacity",
+    "what": "JK Defence received final allotment of 4.9 hectares of industrial land in the Lucknow node of the Uttar Pradesh Defence Industrial Corridor to set up defence production. No construction plan or investment is stated.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a land allotment is disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "JK Defence received the final allotment letter from the UPEIDA, Lucknow, for an industrial land parcel measuring 4.9 hectares (49,000 square meters), for the purpose of establishing Defence Production Industry under Defence Industrial Corridor Project, Lucknow Node."
+     }
+    ],
+    "watch": "There is no stated timeline or funding for building on the land."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-16",
+    "what": "Turnkey supply, installation and commissioning of CNC machines for MSME training centres (GE-Package-1), won by the 50:50 JV J K Phillips LLP",
+    "customer": "Ircon International Limited",
+    "value_cr": 162.25,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "has received an Order/Letter of Acceptance (“LOA”) from Ircon International Limited (a Navratna Company and a Govt. of India Undertaking) for a contract value of Rs. 162.25 Crores (including GST)."
+   },
+   {
+    "date": null,
+    "what": "Turnkey plant and machinery for MSME training centres (GE-Package-2), won by J K Phillips LLP",
+    "customer": "Ircon International Limited",
+    "value_cr": 139.48,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "GE-Package-2 : Design, Supply, Installation, Commissioning & Training of various types of plant & machineries for MSME Training Centres located at various locations in India on turnkey basis, for a contract value of Rs. 139.48 Crores (inclusive of GST)."
+   },
+   {
+    "date": null,
+    "what": "Composite parts, ordered from Allen Reinforced Plastics during FY2025-26",
+    "customer": "BrahMos Aerospace Private Limited",
+    "value_cr": 94.45,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "BrahMos Aerospace Private Limited - aggregating approximately Rs. 94.45 Crores (inclusive of GST) for the manufacture of Composite Parts; and"
+   },
+   {
+    "date": "2026-08-25",
+    "what": "Order to Allen Reinforced Plastics",
+    "customer": "BrahMos Aerospace Private Limited",
+    "value_cr": 60.01,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "has received an Order from BrahMos Aerospace Private Limited, valued at approx. Rs. 60.01 Crore (inclusive of GST)."
+   },
+   {
+    "date": null,
+    "what": "Launcher tubes and packing boxes, ordered from Allen Reinforced Plastics",
+    "customer": "Bharat Dynamics Limited",
+    "value_cr": 15.9,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Bharat Dynamics Limited - aggregating approximately Rs. 15.90 Crores (inclusive of GST) for the manufacture of Launcher Tubes & Packing Boxes."
+   },
+   {
+    "date": "2026-05-16",
+    "what": "PCB warhead casing assembly, ordered from the parent company",
+    "customer": "BrahMos Aerospace Private Limited",
+    "value_cr": 4.46,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "Jaykay Enterprises Limited has received an Order from Brahmos Aerospace Private Limited, valued at approx. Rs. 4.46 Crores (including GST)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-13",
+    "kind": "acquisition",
+    "with": "Patange Industries Private Limited",
+    "what": "Slump-sale purchase of its defence precision manufacturing undertaking",
+    "opens": "Warheads, bulkheads, shells and deeper work with BrahMos and BDL",
+    "value_cr": 5.0,
+    "doc": "F010",
+    "quote": "The Company has entered into a Slump Sale Agreement (“SSA”) to acquire the business undertaking of Patange Industries Private Limited, Pune, at a net consideration of Rs. 5,00,00,000 (Rupees Five Crores only)."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "J K Technosoft Limited (shareholders)",
+    "what": "Share-swap purchase of 1,24,07,276 partly paid shares, raising the stake to 99.07%",
+    "opens": "Near-full ownership of the Gen-AI and IT services business",
+    "value_cr": 112.43,
+    "doc": "R1",
+    "quote": "the Company approved and completed the acquisition of 1,24,07,276 partly paid-up equity shares of face value of Rs. 10/- (Paid up Rs. 2.50/-) each of JKTL, for a total purchase consideration of Rs. 112.43 crore."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Allen Reinforced Plastics Limited",
+    "what": "Payment of call money on rights shares, raising JK Defence's stake",
+    "opens": "Stronger control of the missile composites business",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Consequent upon payment of the call monies, JK Defence’s shareholding in Allen increased from 76.41% to 92.92%, thereby strengthening the Group’s controlling stake in Allen."
+   },
+   {
+    "date": "2025-12-16",
+    "kind": "joint_venture",
+    "with": "Phillips Machine Tools India Private Limited (Phillips Corporation, USA)",
+    "what": "The 50:50 JV J K Phillips LLP won Ircon turnkey contracts; the parent agreed a loan of up to ₹10 crore to the JV",
+    "opens": "Turnkey machine-tool and plant supply to government skilling programmes",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "J K Phillips LLP, a 50:50 Joint Venture between Jaykay Enterprises Limited and Phillips Machine Tools India Private Limited (a subsidiary of Phillips Corporation, USA), has received an Order/Letter of Acceptance"
+   },
+   {
+    "date": "2026-12-07",
+    "kind": "technology_tie_up",
+    "with": "DRDO (Advanced Systems Laboratory)",
+    "what": "Transfer of technology for the Type-L missile radome to Allen",
+    "opens": "Radome manufacturing for missiles",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "has been granted the Transfer of Technology (“ToT”) for Radome for Type-L Missile by the Hon’ble Defence Minister at Research Centre Imarat, Hyderabad."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "CSIR-Central Scientific Instruments Organisation",
+    "what": "7-year transfer of technology for 3D-printed lattice orthopaedic implants",
+    "opens": "Indigenous manufacture of hip and spine implants",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "This ToT Agreement covers seven state-of-the-art orthopedic implant technologies, primarily for Spinal and Hip surgeries, including TLIF, PLIF, Buttress & Shim Augments, Shell & Wedge Augments, Lattice Cones, Cage Constructs, and Lattice Acetabular Cups."
+   },
+   {
+    "date": "2026-12-08",
+    "kind": "technology_tie_up",
+    "with": "CSIR-CSIO",
+    "what": "Launch of the Neobone titanium implant range, made under a technology transfer, plus receipt of an additional technology transfer",
+    "opens": "A branded orthopaedic implant range",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "formally launched its NeoboneTM range of Advanced Titanium Orthopaedic Implants."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "CSIR-CSIO",
+    "what": "Research collaboration on metal implants made by additive manufacturing",
+    "opens": "Implant research and development pipeline",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "JK Digital entered into a Memorandum of Understanding, with CSIR-CSIO to collaborate on the research and development of metal implants by using additive manufacturing technology."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Neuro-Engineering Lab, AIIMS New Delhi",
+    "what": "Manufacture of neurosurgical instruments by metal 3D printing to AIIMS designs",
+    "opens": "Surgical instruments",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "JK Digital will undertake the manufacturing of neurosurgical instruments through the use of metal 3D printing and high-precision machining as per the designs and technical requirements provided by NEL-AIIMS."
+   },
+   {
+    "date": "2026-10-21",
+    "kind": "licence",
+    "with": "Central Drugs Standard Control Organisation",
+    "what": "Licence to manufacture Class C/D medical devices covering eight implant categories",
+    "opens": "Regulatory clearance to sell the higher-risk implant classes",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "has received a Licence to Manufacture for Sale or for Distribution of Class C or Class D Medical Devices, bearing Licence No. MFG/MD/2026/000784 dated 21 October 2026, issued by the Central Drugs Standard Control Organisation (CDSCO)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record Indian defence production",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s defence production reached an all-time high of approximately Rs. 1.78 lakh crore, registering growth of 15.6% over the previous financial year."
+   },
+   {
+    "condition": "Government indigenisation drive and planned defence procurement",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Integrated Capability Development Plan (ICDP) envisages defence procurement of ~ ₹ 11 Lakh Cr over the next 5-6years, i.e. ~ ₹ 1.84 Lakh Cr per year."
+   },
+   {
+    "condition": "Enterprise adoption of Generative and Agentic AI",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Increasing adoption of Generative AI, Agentic AI, cloud platforms, data engineering, automation and enterprise digital transformation is reshaping technology spending and service delivery models."
+   },
+   {
+    "condition": "National push for additive manufacturing",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In India, while the sector remains at an evolving stage, it is gaining momentum, supported by increasing adoption across industries and Government initiatives, including the National Strategy for Additive Manufacturing, which aims to promote India as a global hub for Additive Manufacturing and 3D Printing."
+   },
+   {
+    "condition": "Shortage of skilled technical workers",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Production-related challenges, particularly in the availability and retention of skilled technical workforce."
+   }
+  ],
+  "summary": "Almost everything about Jaykay is new. A former share-registry company, it rebuilt itself from 2020 into a defence, additive manufacturing and IT services group. FY2025-26 consolidated revenue rose to ₹239.65 crore from ₹80.64 crore, mainly because J K Technosoft was consolidated; that Gen-AI IT subsidiary alone has ₹162.90 crore of standalone turnover and is already more than half of the group's ₹289 crore trailing sales. The growth options are still small or unbuilt. The medical implant business (JK Digital) has a plant, a CDSCO licence and the Neobone launch, but JK Digital's FY2025-26 turnover was ₹0.48 crore at a loss. The 400,000 sq ft Devanahalli precision and additive complex will not be complete until Q4 2027 and is being funded by a rights issue of up to ₹154.29 crore and loans to the subsidiary. In defence, Allen won BrahMos and BDL orders worth about ₹170 crore including GST over the year, received a DRDO missile-radome technology transfer, and the group bought Patange's warhead business for ₹5 crore. A 50:50 JV won ₹301.73 crore of Ircon turnkey contracts, but the documents do not say how much reaches JKE's own accounts. On earnings, FY2025-26 profit was dominated by ₹177.36 crore of exceptional fair-value gains, and the latest quarter ran at a -5% operating margin while the company is investing heavily. No order book is disclosed, and revenue from the implant, radome, additive and Devanahalli projects is unproven.",
+  "nothing_new_because": null
+ }
+}

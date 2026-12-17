@@ -1,0 +1,765 @@
+{
+ "symbol": "MEDANTA",
+ "stamp": "c81a8a52ee2c23c48c6db61754111a1c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:39",
+ "usage": {
+  "input": 140315,
+  "output": 14447,
+  "seconds": 115
+ },
+ "cost_usd": 0.8502,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5053.0,
+   "sales_prev_ttm_cr": 4004.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1469.0,
+   "sales_growth_latest_quarter": 0.33666969972702465,
+   "opm_pct": 25.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 233
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853993",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726658",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630823",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526744",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442332",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106860400",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717747",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Inauguration of 550-Bed Super Speciality Hospital in Noida by Hon ble UP Chief Minister Yogi Adityanath ji\".",
+    "doc_id": "106455932",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) ESG Rating assigned by SES ESG Research Private Limited.",
+    "doc_id": "106490529",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Global Health Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519550",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106519650",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106519661",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"\"Press release for the third quarter & nine months ended December 31, 2025 Results.\".\".",
+    "doc_id": "106520119",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited.",
+    "doc_id": "106540992",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106567628",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106567631",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Medanta to set up a 400-bed hospital in the centre of Varanasi, further strengthening its Uttar Pradesh footprint\".",
+    "doc_id": "106567652",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 27, 2026.",
+    "doc_id": "106601056",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106601059",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled Medanta Expands Indore Presence with Takeover of 80 Bed Cancer Hospital\".",
+    "doc_id": "106601085",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Global Health Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622670",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106622672",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106622691",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \" press release for the fourth quarter and year ended March 31, 2026 Results\".",
+    "doc_id": "106623119",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates on establishment of medical college.",
+    "doc_id": "106661954",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Global Health Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717216",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 30, 2026.",
+    "doc_id": "106717227",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106717281",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Global Health Limited has informed the exchage about date for payment of Dividend'.",
+    "doc_id": "106717298",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press release for the Results of First Quater ended June 30, 2026\".",
+    "doc_id": "106717736",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Business Responsibilty and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106752785",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Letter to Shareholders' providing the weblink of annual report for the financial year 2025-26'.",
+    "doc_id": "106752877",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates.",
+    "doc_id": "106797130",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — a press release dated September 29, 2026, titled \"Medanta to expand Healthcare Footprint in Uttar Pradesh with the Acquisition of 10,560 Sq. Metre Land Parcel in Ghaziabad.\".",
+    "doc_id": "106799696",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (Listing Obligation & Disclosure Requirements) Regulation2015- ESG rating assign by Crisil ESG Ratings & Analytics Limited.",
+    "doc_id": "106806883",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Cessation — Cessation of Dr. Pankaj Dhamija, Hospital Director, Gurugram Unit and also designated as one of the Senior Management Personnel of the Company w.e.f. October 30, 2026.",
+    "doc_id": "106838224",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106838303",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106839992",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840029",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Global Health Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841905",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106841983",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press release for the Results of Second Quarter & Half Year ended September 30, 2026.\"",
+    "doc_id": "106842211",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875654",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Global Health Ltd runs the Medanta chain of large multi-specialty tertiary and quaternary hospitals. It has six hospitals in Gurugram, Indore, Ranchi, Lucknow, Patna and Noida, with 3,811 installed beds at 30 September 2026, and serves cash, insurance (TPA), CGHS/ECHS/railways, PSU/corporate and international patients. In Q2 FY27, Cluster 1 (Gurugram, Indore, Ranchi) had revenue from operations of ₹822.9 crore, about 56% of the ₹1,469 crore consolidated figure. Cluster 2 (Lucknow, Patna, Noida) had ₹579 crore, about 39%. OPD pharmacy (hospital and retail) had ₹69.9 crore, about 5%. International patient revenue was ₹99.3 crore, about 7%. By specialty in Q2 FY27, heart was 19.8% of revenue and cancer 14.3%, and inpatients were 82% of revenue.",
+  "new": [
+   {
+    "name": "Medanta Noida hospital (550 beds)",
+    "kind": "capacity",
+    "what": "Noida is the sixth hospital and was formally inaugurated in November 2025. It now has 482 operational beds, 98 ICU beds and 14 operating theatres. Revenue rose from ₹3.7 crore in Q2 FY26 to ₹105.9 crore in Q2 FY27, and the hospital reached EBITDA breakeven in Q2 FY27. That is earlier than the 'second half' timing management gave in May 2026 (T3). It is the largest new contributor to the company's growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Began operations in September 2025; formally inaugurated November 2025",
+    "numbers": {
+     "revenue_cr": 105.9,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 7.2,
+     "growth_pct": 23.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Total capacity of 550 beds; management states 'Our focus remains on establishing Medanta Noida as another flagship institution'",
+     "market": "Local Noida, patients flowing from Delhi NCR, and Western Uttar Pradesh, which management calls underserved"
+    },
+    "numbers_note": "₹1,059 million = ₹105.9 crore. Share is of Q2 FY27 revenue from operations of ₹1,469 crore. Growth is quarter-on-quarter against ₹85.5 crore in Q1 FY27 (P1 chart). Year-on-year growth is not meaningful because the hospital had only just opened in Q2 FY26 (₹3.7 crore). Operating EBITDA was ₹8.6 crore in Q2 FY27, against a loss of ₹19.9 crore in Q2 FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Noida already makes up 7.2% of quarterly revenue (₹105.9 crore of ₹1,469 crore) with 482 of 550 planned beds. Management expects its ARPOB to be close to Gurugram's, so its share should hold in the 5–10% range while the rest of the network also grows.",
+    "earnings_effect": "Noida lost ₹78.3 crore at EBITDA in FY26 and is now positive at ₹8.6 crore for the quarter. Management says operating leverage as it matures should help margins, but higher depreciation and finance costs tied to Noida weigh on profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we had indicated previously, we are pleased to inform you that Medanta Noida achieved EBITDA breakeven in Q2 FY27, posting revenue from operations of INR 1,059 million and operating EBITDA of INR 86 million for the quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "From a financial standpoint, Noida has delivered revenue of INR 906 million and an EBITDA loss of INR 783 million during FY2026."
+     }
+    ],
+    "watch": "EBITDA is only just above breakeven, and it is unproven whether margins can approach the 30%+ level of Lucknow and Patna as the CGHS mix and the remaining specialties are added."
+   },
+   {
+    "name": "Ghaziabad 500-bed hospital",
+    "kind": "capacity",
+    "what": "In September 2026 the company won a 2.61-acre freehold land parcel in Ghaziabad at an e-auction for about ₹166 crore. In November 2026 the board approved a 500-bed hospital with a ₹997 crore budget, including land. The project was first described as 350+ beds (F026) and was raised to 500 beds. Approvals are only now being applied for.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Land allotted September 2026; project approved 3 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 997,
+     "target": "500-bed multi-specialty hospital",
+     "market": "Ghaziabad's growing population plus Eastern Delhi, Meerut, Saharanpur, Hapur, Bulandshahr and Western UP"
+    },
+    "numbers_note": "Capex of ₹997 crore includes the land cost of ₹165.82 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Approvals are only being applied for now, and management says hospitals of this scale take about three to four years to build. The hospital is therefore unlikely to have revenue within three years.",
+    "earnings_effect": "Not stated for this project. Noida's history shows new hospitals run EBITDA losses in their first year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yesterday, our Board has approved a 500-bed hospital project with a total capex of approximately INR 1,000 crores."
+     },
+     {
+      "doc": "F034",
+      "quote": "The Project Budget of Rs. 997 Crores (including the cost of land) for construction of a 500 bedded hospital on the land parcel admeasuring 10560.36 sq. meters allotted by UP Housing & Development Board (UPAVP)"
+     }
+    ],
+    "watch": "Approvals have not yet been sought, and the hospital will sit close to the company's own Noida hospital, which is still ramping up."
+   },
+   {
+    "name": "Guwahati 650-bed hospital (Northeast entry)",
+    "kind": "geography",
+    "what": "A super-specialty hospital in Guwahati to serve the whole Northeast, a region where the company has no hospital. It was expanded from 400 to 650 beds after the 2026 National Building Code revision. All approvals are in place, contracts have been awarded and construction is starting.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land acquired October 2025; scale-up to 650 beds announced July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 970,
+     "target": "650-bed super specialty hospital",
+     "market": "Patients across the Northeast, where management says significant demand currently travels outside the region"
+    },
+    "numbers_note": "Project cost of INR 9,700 million = ₹970 crore (T2).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management agreed that South Delhi, Mumbai and Guwahati should be completed 'around' FY30. At most, the hospital would be in its first months of operation three years out.",
+    "earnings_effect": "Not stated. Management notes the cash outflow on greenfield projects is back-ended.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Following the revised building bylaws and National Building Code 2026, the project has now been expanded to a 650bed super specialty hospital with an estimated project cost of approximately INR9,700 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "Guwahati, we have all approvals and contracts have been awarded and construction work is starting."
+     }
+    ],
+    "watch": "This is the company's first hospital in a new region, and talent availability there could slow the ramp-up, as the CFO cautioned for smaller cities."
+   },
+   {
+    "name": "Mumbai (Oshiwara) 750-bed hospital (Western India entry)",
+    "kind": "geography",
+    "what": "The company's first hospital in Western India. Additional FSI raised the planned size from 500 to 750 beds. Environmental clearance and Consent to Establish have been received, and piling works have begun.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land acquired October 2024; 750-bed plan approved November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1530,
+     "target": "~750 beds super speciality hospital",
+     "market": null
+    },
+    "numbers_note": "Project cost of INR 15,300 million = ₹1,530 crore, as stated in November 2025 (T5). It includes land, additional FSI and ₹85 crore of staff apartments. The later presentations do not restate it clearly.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management expects completion around FY30, so the hospital would at most have just opened three years out.",
+    "earnings_effect": "Not stated. Management notes Mumbai ARPOBs are typically higher than Delhi's.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Mumbai, we have most of the approvals. So the piling and digging activities will start and that will now proceed on full speed."
+     },
+     {
+      "doc": "T5",
+      "quote": "The Board has approved a new project cost of INR 15,300 million to cater to the increased bed count of 750 beds."
+     }
+    ],
+    "watch": "This is the costliest single project and is in a market where the company has no brand presence yet."
+   },
+   {
+    "name": "Delhi city hospitals: South Delhi (400 beds, with DLF) and Pitampura (~750 beds, O&M)",
+    "kind": "partnership",
+    "what": "Two hospitals inside Delhi city. South Delhi (GK) is a 400-bed project in partnership with DLF and is under construction. Pitampura is an operate-and-manage agreement for a ~750-bed hospital. Pitampura is the one project running behind schedule, because building plans are being revised.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced before the period covered; construction at South Delhi underway since late 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "~1,150 bed addition in Delhi",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "South Delhi is expected around FY30, and Pitampura is delayed pending revised approvals.",
+    "earnings_effect": "Not stated. The construction slowdown from pollution-linked norms may affect the next one to two months.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "South Delhi: Announced 400 bed in partnership with DLF. Construction is in progress on site 1."
+     },
+     {
+      "doc": "P1",
+      "quote": "Pitampura, New Delhi: O&M Agreement to jointly build and operate & manage a ~750 bed hospital."
+     }
+    ],
+    "watch": "Pitampura's approvals are being redone, and construction in Delhi can be halted by pollution rules."
+   },
+   {
+    "name": "Varanasi 400-bed hospital (build-to-suit lease)",
+    "kind": "capacity",
+    "what": "A 400-bed hospital in Varanasi approved in March 2026 under a build-to-suit lease with a developer partner. The company's capex covers only MEP, interior fit-out and medical equipment. It extends the company's Uttar Pradesh footprint into Eastern UP. Building plans have been submitted for approval.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 25 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "400-bed multi-specialty hospital",
+     "market": "Eastern Uttar Pradesh"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Building plans are still awaiting approval, and the company says construction takes about three years, so little or no revenue is likely within three years.",
+    "earnings_effect": "Lower upfront capex because the building is leased. The earnings effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In March of 2026, the Board approved a 400-bed hospital project in the heart of Varanasi under a build-to-suit lease arrangement with a partner."
+     }
+    ],
+    "watch": "This is the first hospital on a leased build-to-suit model, so lease costs and the partner's construction pace are untested."
+   },
+   {
+    "name": "Indore 80-bed cancer hospital acquisition",
+    "kind": "acquisition",
+    "what": "The company is taking over a 79/80-bed cancer care hospital about 500 metres from its existing Indore hospital through a business transfer agreement. This fills the missing oncology service in Indore. It is to be operationalized in Q3 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 27 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "To be operationalized in Q3 FY27",
+     "market": null
+    },
+    "numbers_note": "Transaction value not stated in the documents provided.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "80 beds is about 2% of the network's 3,811 installed beds, and management says Indore and Ranchi are very small relative to the whole.",
+    "earnings_effect": "Not stated. Management says Indore and Ranchi have significantly lower margins than Gurugram.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "has inter alia, approved execution of a Business Transfer Agreement (BTA) for a 79 bedded Cancer Care Hospital in Indore, assignment of lease deed as part of the transaction"
+     }
+    ],
+    "watch": "Operationalization has already slipped from Q2 to Q3 FY27."
+   },
+   {
+    "name": "Medical college at Gurugram (150 MBBS seats)",
+    "kind": "business_line",
+    "what": "The company received a Letter of Intent from the Government of Haryana to set up a medical college with 150 MBBS seats at its Gurugram Medicity. Changed National Medical Commission rules allow the listed company itself, rather than only a non-profit, to run it. The stated aim is a steady supply of trained clinical talent.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "LOI dated 11 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Medical College with 150 MBBS seats",
+     "market": null
+    },
+    "numbers_note": "The capex chart includes a 'Medical School' line, but the figure cannot be reliably matched to it from the extracted text.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, fee or capex figure is stated for the college.",
+    "earnings_effect": "Not stated; positioned as a source of clinical talent rather than profit.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "the Company has received a Letter of Intent (‘LOI’) dated June 11, 2026 from the Medical Education & Research Department, Government of Haryana for establishment of a Medical College with 150 MBBS seats at Medanta – The Medicity, Sector-38, Gurugram, Haryana."
+     }
+    ],
+    "watch": "An LOI is an early step, and final approvals, cost and timing are not disclosed."
+   },
+   {
+    "name": "OPD and retail pharmacy network",
+    "kind": "business_line",
+    "what": "A subsidiary runs hospital outpatient pharmacies plus a growing chain of retail pharmacies outside hospitals and retail labs. Management presents this as continuity of care around its hospitals. The network grew to 28 outlets in Q2 FY27, including 17 retail pharmacies, up from 13 retail pharmacies a quarter earlier. Revenue is growing about 50% a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Retail expansion since FY25; Gurugram OPD pharmacy moved into the subsidiary in Q2 FY26",
+    "numbers": {
+     "revenue_cr": 69.9,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 4.8,
+     "growth_pct": 52.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So if we were adding 10 pharmacies a quarter, maybe it will become 15 or 20.",
+     "market": "Management describes it as 'vastly unorganized' and, in many cases, below the highest quality standard"
+    },
+    "numbers_note": "₹699 million = ₹69.9 crore, including hospital OPD pharmacies, not only retail. FY26 OPD pharmacy revenue was ₹182.6 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The business is already 4.8% of quarterly revenue (₹69.9 crore of ₹1,469 crore) and is growing 53%, against 34% for the company.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our OPD pharmacy business continues to witness strong growth trajectory, with revenue increasing 53% year-on-year to INR 699 million, supported by both hospital pharmacies and our expanding retail pharmacy network."
+     }
+    ],
+    "watch": "Management limits it to its hospital catchments and rules out exponential growth, and the margin is not disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-25",
+    "kind": "partnership",
+    "with": "Shripal Hospitality",
+    "what": "Definitive agreement for a build-to-suit lease of a 400-bed hospital in Varanasi",
+    "opens": "A hospital in Varanasi and Eastern UP with capex limited to fit-out and equipment",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Approved signing of definitive agreement with a Shripal Hospitality LL"
+   },
+   {
+    "date": "2026-04-27",
+    "kind": "acquisition",
+    "with": "Not named (79-bed cancer care hospital, Indore)",
+    "what": "Business transfer agreement to take over a cancer hospital next to the Indore facility",
+    "opens": "Oncology services in Indore",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has inter alia, approved execution of a Business Transfer Agreement (BTA) for a 79 bedded Cancer Care Hospital in Indore, assignment of lease deed as part of the transaction"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "DLF",
+    "what": "400-bed hospital in South Delhi",
+    "opens": "A presence inside Delhi city",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "South Delhi: Announced 400 bed in partnership with DLF. Construction is in progress on site 1."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Not named (Pitampura, New Delhi)",
+    "what": "O&M agreement to jointly build and operate a ~750-bed hospital",
+    "opens": "A second large hospital in Delhi city",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Pitampura, New Delhi: O&M Agreement to jointly build and operate & manage a ~750 bed hospital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government capping of trade margins on oncology drugs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "What would be the impact specifically this quarter, next quarter, one, maybe less important and, two, I think it's still up in the air, so too early to evaluate."
+   },
+   {
+    "condition": "CGHS rate revision after many years; CGHS is about 10–12% of revenue",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So it's a long overdue hike. So there has been some positive impacts of it, but I think on the larger overall P&L of the company or overall revenue of the company, I don't think that this is moving it by several hundred basis points or anything like that."
+   },
+   {
+    "condition": "Shortage of senior clinicians and competition for talent as new hospitals open",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "there is always a shortage of high-quality talent, and therefore, we will see some amount of a war for talent in the clinical side at least."
+   },
+   {
+    "condition": "Patients shifting to quality private care in North and Central India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "We have seen a significant continued tailwind on demand with respect to the flight to quality care."
+   },
+   {
+    "condition": "Revised National Building Code 2026 and bylaws allowing more floor space on the same land",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So what's happened is that with the change in rules, we have been able to get additional FSI at no cost, additional ground coverage and so on and so forth."
+   }
+  ],
+  "summary": "The one new thing already visible in the numbers is the 550-bed Noida hospital. It earned ₹105.9 crore in Q2 FY27, about 7% of revenue, and reached EBITDA breakeven within a year, earlier than management had guided. That turnaround from an FY26 EBITDA loss of ₹78.3 crore helped operating EBITDA grow 60% in the quarter. The second faster-growing piece is the OPD and retail pharmacy business, at about 5% of sales and growing 53%. Everything else is a large greenfield pipeline of about 3,450 beds and over ₹6,000 crore of planned capex, roughly doubling capacity. It includes first-ever hospitals in the Northeast (Guwahati) and Western India (Mumbai), two Delhi city projects, Varanasi and a newly approved 500-bed Ghaziabad hospital costing ₹997 crore. Management expects most of these hospitals around FY30, so they add little revenue within three years and will bring start-up losses and higher depreciation when they open. A medical college Letter of Intent and an 80-bed Indore cancer acquisition are smaller additions. Still unproven are whether Noida can reach the margins of the older hospitals, whether the new regions can attract enough clinicians, and how the oncology drug margin cap will affect cancer revenue.",
+  "nothing_new_because": null
+ }
+}

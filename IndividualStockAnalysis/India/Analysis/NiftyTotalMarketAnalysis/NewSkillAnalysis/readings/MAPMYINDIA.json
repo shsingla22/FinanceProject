@@ -1,0 +1,974 @@
+{
+ "symbol": "MAPMYINDIA",
+ "stamp": "7fbf4f70723aae1c3b0fa2d2b7c13bb4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:44:40",
+ "usage": {
+  "input": 101262,
+  "output": 19354,
+  "seconds": 148
+ },
+ "cost_usd": 0.7921279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 511.0,
+   "sales_prev_ttm_cr": 495.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 132.0,
+   "sales_growth_latest_quarter": 0.1578947368421053,
+   "opm_pct": 32.0,
+   "industry": "Software Products",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 853
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852063",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733015",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106639682",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540148",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444715",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844280",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723999",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435757",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106435768",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"ress Release for Q2 & H1FY2026 Results\".",
+    "doc_id": "106435806",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — C.E. Info Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437355",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Press Release pertaining to MapmyIndia Mappls Partnering with Zoho CRM for location intelligence.\".",
+    "doc_id": "106454631",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Disclosure of material issue — C.E. Info Systems Limited has informed regarding Disclosure of demand order received from Central Goods and Service Tax Department",
+    "doc_id": "106472513",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Press Release — a press release dated December 30, 2025, titled \"press release issued by C.E. Info Systems Limited (MapmyIndia), informing about the expansion of capabilities of the Mappls App with multimodal public transport (metro, rail & bus) route.\".",
+    "doc_id": "106482318",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Outcome of Board Meeting — Board meeting held on January 12, 2026.",
+    "doc_id": "106494592",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — acquisition of 3500 CCPS in IWAYPLUS Private Limited",
+    "doc_id": "106494597",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Update on acquisition of stake in Iwayplus Private Limited",
+    "doc_id": "106498358",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534642",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — C.E. Info Systems Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534652",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106534672",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"PR for Q3FY26 Results\".",
+    "doc_id": "106534797",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Investor Presentation for Q3FY26 Results",
+    "doc_id": "106534804",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Board Comments on SOP fine'.",
+    "doc_id": "106541064",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Press Release — a press release dated February 28, 2026, titled \"Multi-party data and hyperlocal playbooks as key market differentiators , published by ClarityX and Mastercard, co-powered by MapmyIndia data\".",
+    "doc_id": "106547361",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Update on Capital Contribution in Prashanth Advanced Survey LLP'.",
+    "doc_id": "106547953",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 06, 2026.",
+    "doc_id": "106581039",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — C.E. Info Systems Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630300",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"PR Q4FY26 Results\".",
+    "doc_id": "106630340",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 30, 2026.",
+    "doc_id": "106681165",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Rohan Verma as Joint Managing Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106681167",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Press Release in respect of appointment of Mr. Rohan Verma as Joint Managing Director of the Company\".",
+    "doc_id": "106681421",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates on Book Closure of the Company for the purpose of AGM and Dividend",
+    "doc_id": "106687864",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — C.E. Info Systems Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723964",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release for Q1FY27 Results\".",
+    "doc_id": "106724005",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — confirmation of the appointment of Mr. Rakesh Kumar Verma, Group Chairman & Managing Director of the Company, as a Non-Executive Director on the Board of Mappls DT Private Limited, Material Subsidiary in the Annual General Meeting held on 3rd August, 2026.",
+    "doc_id": "106724548",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"MapmyIndia Mappls partners with ClarityX to launch Geo-FI India s First Comprehensive Geo-Intelligence Stack for Lending\".",
+    "doc_id": "106762057",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"press release issued by C.E. Info Systems Limited announcing MathWorks and MapmyIndia Mappls collaboration to Accelerate ADAS Validation for Indian Roads Using High-Definition Maps\".",
+    "doc_id": "106806769",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Mumbai Metro Rail Corporation Limited (MMRCL) partnering with MapmyIndia Mappls to enable access to accurate & real-time metro data Through the Mappls App\".",
+    "doc_id": "106816833",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — C.E. Info Systems Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844199",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in SMP",
+    "doc_id": "106844241",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"PR Q2FY27 Results\".",
+    "doc_id": "106844253",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"C.E. Info Systems Limited announcing integration of MapmyIndia Mappls with Arattai to enable its users to seamlessly navigate to chat-shared locations\".",
+    "doc_id": "106863464",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release (Revised) — a revised press release dated November 17, 2026, titled \"Submission of revised Press Release\".",
+    "doc_id": "106863478",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "C.E. Info Systems (MapmyIndia / Mappls) sells digital map data, navigation, geospatial (GIS and digital twin) software, location APIs and IoT telematics hardware with SaaS. Its customers are automotive OEMs, private enterprises and government bodies. In H1 FY27 Automotive was 48% of revenue, Enterprise 36% and Government 16%, out of ₹271.5 crore. By product, Map-led revenue was ₹175.3 crore (about 65%) at a 47.1% EBITDA margin, and IoT-led revenue was ₹96.2 crore (about 35%) at a 19.2% margin.",
+  "new": [
+   {
+    "name": "IoT-led business (telematics hardware plus SaaS) across auto, enterprise and government",
+    "kind": "business_line",
+    "what": "The company has built an IoT business that sells GPS telematics, dash cameras and other devices, followed by recurring SaaS. Delivery runs largely through its subsidiary Gtropy, and the sales effort now spans all three market verticals. It is now about a third of sales and its margin is rising. H1 FY27 hardware sales jumped because of a line-fit programme with a new OEM entrant.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Management said in Nov 2025 that it decided to invest in and grow IoT '2-3 years back'.",
+    "numbers": {
+     "revenue_cr": 96.2,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 35.4,
+     "growth_pct": 29.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are hoping to increase that 16% in this year (IoT-led EBITDA margin, said May 2026)",
+     "market": "IoT has a huge TAM"
+    },
+    "numbers_note": "Share of sales is ₹96.2 crore divided by ₹271.5 crore H1 FY27 revenue. Within the ₹96.2 crore, hardware was ₹56.1 crore and services ₹40.0 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "IoT-led revenue is already ₹96.2 crore of ₹271.5 crore in H1 FY27 (about 35%). It grew 29.1% against 15.3% for the company as a whole.",
+    "earnings_effect": "Margins are lower than Map-led (19.2% vs 47.1% in H1 FY27) but improving fast: H1 IoT EBITDA rose to ₹18.5 crore from ₹7.9 crore and the Q2 margin reached 23.8%. Management cites operating leverage and a better SaaS mix. Opex-model hardware is capitalised and depreciated over three years.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "IoT-led revenue grew an encouraging 29.1% to ₹96.2 crore, while EBITDA increased to ₹18.5 crore from ₹7.9 crore last year, reflecting higher margin solutions and operating leverage."
+     },
+     {
+      "doc": "P1",
+      "quote": "Higher hardware revenue in H1FY27 primarily reflects capex-based sale as part of a line-fit programme with a new OEM entrant."
+     },
+     {
+      "doc": "T1",
+      "quote": "One is, of course, there's a built-in operating leverage in this business."
+     }
+    ],
+    "watch": "Growth is hardware-first and lumpy. IoT services revenue fell year on year in H1 FY27, and rising memory-chip prices could squeeze hardware margins."
+   },
+   {
+    "name": "IOCL LPG fleet tracking and safety contract (government oil & gas IoT)",
+    "kind": "order",
+    "what": "In October 2025 the company signed a ₹110 crore, five-year contract with Indian Oil. It covers centralised tracking, geofencing and journey-risk management for about 23,000 LPG trucks across 150 supply locations, using its IoT stack and a command centre. The contract went live in Q2 FY27, and subscriptions have started to flow. Management calls it replicable across other large fleets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Contract concluded October 2025; went live by Q2 FY27 (Nov 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 110.0,
+     "capex_cr": null,
+     "target": "The next year, if you ask me, it will be around close to INR20 crores.",
+     "market": null
+    },
+    "numbers_note": "The ₹110 crore runs over 5 years. Management said hardware would be about ₹10-15 crore of it. The ~₹20 crore is management's expectation for the next fiscal (FY27), not reported revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹110 crore over 5 years is about ₹22 crore a year, and management guided about ₹20 crore for the next fiscal. Against trailing sales of ₹511 crore, that is roughly 4%.",
+    "earnings_effect": "Described as largely software and services with a small hardware component. Management says PSU business means secure collections. No margin stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We should all be happy with the INR110 crores contract over a period of 5 years and think about the revenue generation over every year."
+     },
+     {
+      "doc": "T1",
+      "quote": "we've mentioned it that we've gone live with one of our large oil and gas IoT, government IoT subscription customers, large contract that we won last year. It has now gone live."
+     },
+     {
+      "doc": "T4",
+      "quote": "The next year, if you ask me, it will be around close to INR20 crores."
+     }
+    ],
+    "watch": "Revenue depends on the full rollout across the fleet. Replication to other fleets is so far only an intention."
+   },
+   {
+    "name": "Survey of India national geospatial platform (mGIS)",
+    "kind": "order",
+    "what": "The company won a contract to build Survey of India's Integrated Geoportal on its own mGIS platform. The geoportal is a national platform to catalogue and share government geospatial data. Management likens it to digital public infrastructure such as UPI and Aadhaar, and sees it as an anchor for similar platforms at other government bodies.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Contract achieved October 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will be to the tune of around INR7 crores to INR8 crores (for the entire next fiscal, from the order in hand)",
+     "market": null
+    },
+    "numbers_note": "The contract value was not disclosed because Survey of India has not disclosed it. ₹7-8 crore is management's expected revenue for the next fiscal from the order in hand.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated revenue of ₹7-8 crore for a year is about 1.5% of ₹511 crore trailing sales. Add-on business is mentioned but not sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In the space of geospatial, we worked very hard in Q2 and in October, we achieved it in terms of a contract of a good-sized value with Survey of India."
+     },
+     {
+      "doc": "T4",
+      "quote": "A major win that we have announced this year is for Survey of India Integrated Geoportal, which is an anchor project and is going to scale in multiplicity."
+     }
+    ],
+    "watch": "Indigenising components delayed execution, and the claimed multiplier to other agencies is not yet visible."
+   },
+   {
+    "name": "Road safety, emergency response and disaster response (government IoT vertical)",
+    "kind": "business_line",
+    "what": "The company has invested in a large project for golden-hour accident response and road safety for the road transport and health ministries. The project combines IoT, maps and workflow software. In Q2 FY27 it also won its first national disaster response order. A state emergency-response order was delayed by the government. In H1 FY27 a large government IoT project moved from upfront technical services revenue to recurring subscriptions.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Investment flagged in Q2 FY26 (Nov 2025); first disaster response win in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "a potential few hundred crores opportunity just from this vertical of IoT and government (over the next 3, 5, 7 years)"
+    },
+    "numbers_note": "A one-off technical services outsourcing expense of about ₹10-15 crore in Q2 FY26 was charged to opex, not capex.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management sizes the opportunity only as 'a few hundred crores' over 3-7 years, with no annual revenue or order value. That is too loose to set against the ₹511 crore annual sales base.",
+    "earnings_effect": "Investment phase. It cut Q2 FY26 EBITDA margin to 24.7% via the ₹10-15 crore expense. Management later said the project 'was initially capex driven, now on opex, giving a better margin'.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "but suffice to say, over the next 3, 5, 7 years, we see a potential few hundred crores opportunity just from this vertical of IoT and government because it can be replicated at center, state and even city level."
+     },
+     {
+      "doc": "T1",
+      "quote": "as well as in the national disaster response segment, our first win there, which itself can become a very large vertical going forward"
+     },
+     {
+      "doc": "P1",
+      "quote": "The YoY reduction in H1 FY27 IoT services revenue primarily reflects the transition of a large government IoT project, which had generated upfront technical services revenue, to a recurring subscription model."
+     }
+    ],
+    "watch": "Government projects here have been delayed, re-tendered and slow to pay. Government receivables are about ₹100 crore."
+   },
+   {
+    "name": "Defence and security AI platforms",
+    "kind": "customer_class",
+    "what": "The company is pushing into defence. In Q1 FY27 it won an AI-enabled sovereign battlefield situational-awareness and command-support platform. It also builds AI tools for security and intelligence agencies, which management said make up about 10% of its government order-book mix. Management lists defence among its 'sunrise sectors'.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Defence wins mentioned during FY26; battlefield platform won in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 10% is a share of the government order-book mix as described in Feb 2026, not of revenue. The government open order book was described only as 'significantly more than INR200 crores'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or revenue is stated for defence. The only figure is a 10% share of the government order-book mix, against a government book above ₹200 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Defence: Won an AI-enabled, sovereign battlefield situational awareness and command support platform that fuses geospatial intelligence, sensor feeds, and operational workflows to enable faster, more informed military decision-making"
+     },
+     {
+      "doc": "T4",
+      "quote": "And remaining 10% is a very different AI kind of tools that we are developing for some, I will say, security and intelligence agencies."
+     }
+    ],
+    "watch": "No values are disclosed, and defence procurement timing is uncertain."
+   },
+   {
+    "name": "Southeast Asia maps JV with Hyundai Autoever (PT Terra Link Technologies) and other international efforts",
+    "kind": "geography",
+    "what": "The company has a joint venture in Indonesia, PT Terra Link Technologies, with Hyundai Autoever as majority partner. It is building TLT Maps for OEMs and enterprises in Southeast Asia. The company is also making smaller investments in the Middle East. The JV has some revenue but runs at a loss, and international business is not material to sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "About a year old as of Nov 2025, per management.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it might take a couple more years to bring it to the first breakeven",
+     "market": "it's another India-like opportunity"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says international revenue is not material and gives no revenue or order figures, only a 3-7 year ambition.",
+    "earnings_effect": "Loss-making: PAT is hit by 'a couple of crores' of JV losses each quarter, though management said in Aug 2026 that the share of loss has reduced.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "But yes, I mean, if you notice our PAT, it is impacted every quarter by a couple of crores of operating expense related losses."
+     },
+     {
+      "doc": "T2",
+      "quote": "So it's still developing. We have to be patient, especially in Southeast Asia."
+     }
+    ],
+    "watch": "Breakeven is years away and the company continues to make course corrections."
+   },
+   {
+    "name": "Export map programmes for automotive OEMs in non-India markets",
+    "kind": "geography",
+    "what": "Separately from the JV, Indian-based automotive customers are using the company's maps abroad. In Q1 FY27 an existing passenger vehicle OEM awarded a new export maps programme for non-India markets. In Q2 FY26 a leading EV OEM chose it for a vehicle programme in neighbouring Southeast Asian countries.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q2 FY26 (EV OEM) and Q1 FY27 (export maps programme).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values are given for these programmes.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Won a new export maps program from an existing passenger vehicle OEM for non-India markets."
+     },
+     {
+      "doc": "T5",
+      "quote": "There have been some nice new OEM wins with a leading EV OEM in their new vehicle program for neighbouring countries in Southeast Asia."
+     }
+    ],
+    "watch": "Revenue depends on the OEMs' overseas vehicle volumes, which are not disclosed."
+   },
+   {
+    "name": "Commercial vehicle navigation",
+    "kind": "product",
+    "what": "In Q2 FY27 the company entered the commercial vehicle market. Its navigation product has been localised for Indian truck and bus drivers. This adds a new vehicle class to its automotive business, which until now has centred on cars and two-wheelers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer or volume figures are given for commercial vehicles.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Entered the CV market with our navigation solution localised for use on Indian roads by Indian truck and bus drivers."
+     }
+    ],
+    "watch": "It is unproven whether commercial vehicle OEMs will adopt it at volume."
+   },
+   {
+    "name": "Geo-FI and Geo-Verify geo-intelligence for lending (BFSI)",
+    "kind": "product",
+    "what": "In August 2026 the company launched Geo-FI with ClarityX, described as a geo-intelligence stack for lending that brings location insight into credit decisions. A leading NBFC has adopted Geo-FI for underwriting, and a large bank went live with Geo-Verify for AI-led customer verification.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Launched 31 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract values are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "MapmyIndia Mappls, India’s leading advanced digital maps and deep-tech products and platforms company in partnership with ClarityX, an AI-driven data analytics and decision intelligence company today announced the launch of Geo-FI, India’s First Comprehensive Geo-Intelligence Stack for Lending."
+     },
+     {
+      "doc": "P1",
+      "quote": "A leading NBFC adopted our Geo-Fi platform for underwriting, while a large bank went live with Geo-Verify for AI-led customer verification."
+     }
+    ],
+    "watch": "These are early customer adoptions with no disclosed revenue."
+   },
+   {
+    "name": "HD maps for ADAS and advanced vehicles",
+    "kind": "technology",
+    "what": "The company is building high-definition maps for driver-assistance systems and L2++ vehicles. It took a 20% stake in an HD mapping and survey firm for ₹2 crore. MathWorks integrated its HD maps into ADAS simulation and validation workflows.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "HD maps readiness noted Nov 2025; Prashant Advanced Survey investment Feb-Mar 2026; MathWorks tie-up Oct 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2.0,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹2 crore is the capital contribution for a 20% stake in Prashant Advanced Survey LLP.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for HD maps. Management describes the work as readiness for future vehicles.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "for becoming partner of 20% in M/s. Prashant Advanced Survey LLP, which is an HD (High Definition) Mapping & Surveying company."
+     },
+     {
+      "doc": "F030",
+      "quote": "MapmyIndia HD maps integrate with MATLAB®, Simulink®, and RoadRunner™ workflows, enabling automotive engineers to simulate and validate ADAS solutions for Indian driving conditions"
+     }
+    ],
+    "watch": "Revenue depends on when OEMs adopt advanced driver-assistance features in India, which is not yet visible."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-11",
+    "what": "Five-year centralised vehicle tracking and safety system for about 23,000 LPG trucks",
+    "customer": "Indian Oil Corporation (IOCL)",
+    "value_cr": 110.0,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "We should all be happy with the INR110 crores contract over a period of 5 years and think about the revenue generation over every year."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "National geospatial platform (Integrated Geoportal) built on the company's mGIS",
+    "customer": "Survey of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "In the space of geospatial, we worked very hard in Q2 and in October, we achieved it in terms of a contract of a good-sized value with Survey of India."
+   },
+   {
+    "date": "2026-08-04",
+    "what": "AI-enabled sovereign battlefield situational awareness and command support platform",
+    "customer": "Defence customer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Defence: Won an AI-enabled, sovereign battlefield situational awareness and command support platform that fuses geospatial intelligence, sensor feeds, and operational workflows to enable faster, more informed military decision-making"
+   },
+   {
+    "date": "2026-11-04",
+    "what": "GIS-based asset information management, covering overground and underground survey and mapping",
+    "customer": "Oil & gas upstream customer (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won a GIS-based Asset Information Management System order from Oil & Gas Upstream customer covering overground and underground survey and mapping."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "GPS telematics for disaster response, the company's first win in this segment",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Won a GPS Telematics order for Disaster Response"
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Highway infrastructure logistics planning based on real-time traffic data",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won a Highway Infrastructure Logistics Planning and Management order based on real-time traffic data"
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Integrated GIS-enabled enterprise digital operations platform",
+    "customer": "State public sector undertaking (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "State Public Sector Undertaking: Won an integrated GIS-enabled enterprise digital operations platform covering asset management,"
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Project with a large parcel management company; an existing quick-commerce customer also scaled volumes 5x",
+    "customer": "One of India's largest parcel management companies (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Mobility & Logistics: Won a project with one of India’s largest parcel management companies."
+   },
+   {
+    "date": "2026-08-04",
+    "what": "Export maps programme for non-India markets",
+    "customer": "Existing passenger vehicle OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Won a new export maps program from an existing passenger vehicle OEM for non-India markets."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Contract renewal",
+    "customer": "Leading 2-wheeler OEM (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Secured a contract renewal from a leading 2-wheeler OEM;"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1750.0,
+   "as_of": "2026-03-31",
+   "doc": "T2",
+   "quote": "Amar, what we had disclosed at end of Q4 or FY26 was an open order book of INR1,750 crores, which had grown, I think, from INR1,500 crores the previous year end."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Hyundai Autoever (PT Terra Link Technologies, Indonesia)",
+    "what": "Map JV building TLT Maps for Southeast Asia",
+    "opens": "Southeast Asian automotive, enterprise and government map markets",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Of course, Hyundai, Kia is one of them because it's the parent company for the majority partner in the JV for Hyundai Autoever."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "acquisition",
+    "with": "Prashant Advanced Survey LLP",
+    "what": "20% capital contribution in an HD mapping and surveying firm",
+    "opens": "HD mapping and survey capability",
+    "value_cr": 2.0,
+    "doc": "F013",
+    "quote": "for becoming partner of 20% in M/s. Prashant Advanced Survey LLP, which is an HD (High Definition) Mapping & Surveying company."
+   },
+   {
+    "date": "2026-01-12",
+    "kind": "acquisition",
+    "with": "Iwayplus Private Limited",
+    "what": "6.06% stake via compulsorily convertible preference shares",
+    "opens": "Indoor navigation technology",
+    "value_cr": 2.0,
+    "doc": "F009",
+    "quote": "to acquire 6.06% stake on fully diluted basis in M/s. Iwayplus Private Limited which is an indoor navigation start-up."
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "technology_tie_up",
+    "with": "MathWorks",
+    "what": "HD maps integrated into MATLAB, Simulink and RoadRunner workflows",
+    "opens": "ADAS simulation and validation use of its HD maps",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "MapmyIndia HD maps integrate with MATLAB®, Simulink®, and RoadRunner™ workflows, enabling automotive engineers to simulate and validate ADAS solutions for Indian driving conditions"
+   },
+   {
+    "date": "2026-08-31",
+    "kind": "partnership",
+    "with": "ClarityX",
+    "what": "Launch of the Geo-FI geo-intelligence stack for lending",
+    "opens": "BFSI lending and underwriting use cases",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "MapmyIndia Mappls, India’s leading advanced digital maps and deep-tech products and platforms company in partnership with ClarityX, an AI-driven data analytics and decision intelligence company today announced the launch of Geo-FI, India’s First Comprehensive Geo-Intelligence Stack for Lending."
+   },
+   {
+    "date": "2025-11-26",
+    "kind": "partnership",
+    "with": "Zoho (Zoho CRM)",
+    "what": "Address Capture and Nearby Lead Finder integrated into Zoho CRM",
+    "opens": "Distribution of location features to CRM users",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "have announced a landmark collaboration to integrate MapmyIndia’s Address Capture and Nearby Lead Finder features directly within Zoho CRM."
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "partnership",
+    "with": "Zoho (Arattai messaging app)",
+    "what": "Locations shared in Arattai chats open in the Mappls App for navigation",
+    "opens": "Consumer reach for the Mappls App",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Arattai users can now open locations shared in their chats and groups directly in the Mappls App and get turn-by-turn directions to their destination"
+   },
+   {
+    "date": "2026-10-14",
+    "kind": "mou",
+    "with": "Mumbai Metro Rail Corporation Limited (MMRCL)",
+    "what": "Real-time Mumbai Metro data in the Mappls App",
+    "opens": "Public-transport data in its consumer app",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "Mumbai Metro Rail Corporation Limited (MMRCL) today signed a Memorandum of Understanding (MoU) with MapmyIndia Mappls"
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "mou",
+    "with": "Delhi Metro Rail Corporation (DMRC)",
+    "what": "Data sharing plus scope for commercial work, described as a first step toward a railways MoU",
+    "opens": "Railways and metro as a government vertical",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "The first step of that has happened where DMRC, Delhi Metro Rail Corporation, has already signed an MoU, which is not only just the data sharing between Metro and MapmyIndia, but also gives full scope to the commercial expansion and doing things for DMRC."
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "acquisition",
+    "with": "Founders of Gtropy Systems",
+    "what": "Purchase of the original founders' stakes in the IoT subsidiary",
+    "opens": "Fuller ownership of the IoT delivery arm",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "In spite of the fact that we have made some organic investment in terms of buying stakes of the original founders of Gtropy, that's what has happened."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising cost of IoT hardware as memory-chip prices increase",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Well, yes, you are not wrong by saying that prices of the hardware is going up, the cost of purchase or acquisition is going up."
+   },
+   {
+    "condition": "Slow government payments keep receivables high (about ₹186 crore, roughly ₹100 crore of it government, at 30 Sep 2026)",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The only thing that happens is the delayed payments in the government."
+   },
+   {
+    "condition": "Delayed central fiscal grants and state elections stalled government projects in FY26",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "the fiscal grant to the state for the national flagship projects that we are involved in got delayed this time."
+   },
+   {
+    "condition": "Government push for indigenous, sovereign geospatial and mapping technology",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "And 100% India has to be Atmanirbhar in all sorts of areas, especially in geostrategic technologies."
+   },
+   {
+    "condition": "Customers rethinking AI components delayed some private-sector billing",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "That 30% wanted to be sure of the AI components that we are going to be deploying."
+   }
+  ],
+  "summary": "The clearest new thing is the IoT-led business: telematics hardware plus SaaS, now about 35% of sales (₹96.2 crore in H1 FY27, up 29.1%), with its EBITDA margin rising to 19.2% in H1 and 23.8% in Q2. It still earns far less than the 47% Map-led maps business. The second theme is a push into government platforms and IoT. This includes the ₹110 crore five-year IOCL fleet contract, now live and guided at about ₹20 crore of revenue for the next fiscal (roughly 4% of the ₹511 crore trailing sales), and the Survey of India geoportal at about ₹7-8 crore a year. It also includes defence AI platforms and a road-safety and disaster-response vertical that management sizes only as 'a few hundred crores' over 3-7 years. Smaller new lines include commercial vehicle navigation, export map programmes, Geo-FI lending analytics and HD maps for ADAS, none of which have stated revenue. The Southeast Asia JV with Hyundai Autoever still costs a couple of crores a quarter in losses. The open order book was ₹1,750 crore (including GST) at March 2026. In the latest call (T1) management again declined to give revenue guidance, kept its 35%-plus EBITDA margin aim, and pointed to the order book and a good H2. Unproven are whether government wins turn into timely revenue and cash, given ₹100 crore-plus of government receivables, and whether IoT margins hold as chip costs rise.",
+  "nothing_new_because": null
+ }
+}

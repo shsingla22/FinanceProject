@@ -1,0 +1,1501 @@
+{
+ "symbol": "CGCL",
+ "stamp": "140c4541f37f86054ad24f670ff86c48",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:29",
+ "usage": {
+  "input": 168957,
+  "output": 13386,
+  "seconds": 108
+ },
+ "cost_usd": 0.943548,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5970.0,
+   "sales_prev_ttm_cr": 3904.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1786.0,
+   "sales_growth_latest_quarter": 0.5918003565062389,
+   "opm_pct": 33.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 323
+  },
+  "left_out": [
+   "the end of P2 (it runs to 70,525 characters)",
+   "2 older presentations of the year",
+   "the letters of 25 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842864",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724207",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614411",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523983",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-08",
+    "title": "Investor presentation",
+    "doc_id": "106881900",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849876",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — Intimation under Regulation 30 of Securities and Exchange Board of India (LODR) Regulations, 2015 - Proposed Incorporation of One (1) Wholly Owned Subsidiary Company of Capri Global Capital Limited (the Company ) / the new activity / business line",
+    "doc_id": "106450079",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"Capri Global Achieves Significant S&P Global ESG Score of 71, highest amongst peer NBFCs\".",
+    "doc_id": "106454191",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates - ESG Rating by S&P Global",
+    "doc_id": "106454228",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates on Incorporation of Wholly Owned Subsidiary Company of Capri Global Capital Limited",
+    "doc_id": "106459174",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Resignation — Resignation of Mr Chirag Shah as Head of Internal Audit and Internal Auditor of the company w.e.f. December 16, 2025.",
+    "doc_id": "106469590",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 17, 2025 - Approved Re-appointment of Mr. Dogra as Independent Director, subject to approval by shareholders and appointment of Mr. Zoheb Sheikh as Head Internal Audit & Internal Auditor of the Company.",
+    "doc_id": "106470494",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Appointment — Appointment of Mr Zoheb Sheikh as the Head of Internal Audit & Internal Auditor of the company w.e.f. December 17, 2025.",
+    "doc_id": "106470526",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106470534",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates - Change Of Name Of M/S. MSKA & Associates, Statutory Auditor Of The Company - Upon Conversion Of Firm Into LLP",
+    "doc_id": "106497680",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates - ESG Risk Rating by Morningstar Sustainanalytics",
+    "doc_id": "106499081",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Resignation — Resignation of Mr Monu Ratra as Chief Executive Officer (KMP) of the Company effective January 19, 2026.",
+    "doc_id": "106500872",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on January 29, 2026.",
+    "doc_id": "106512126",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Capri Global Capital Limited has submitted to the Exchange, Standalone and Consolidated the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512129",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates on further investments in the equity shares of Capri Global Housing Finance Limited (CGHFL), a wholly owned subsidiary of the Company by way of subscription to Right Issue.",
+    "doc_id": "106512132",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — change in Management - Mr. Hardik Doshi who was previously designated as SMP of the Company, will no longer be classified as SMP due to change in internal reporting structure.",
+    "doc_id": "106512179",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Financial Result Q3 FY 2025-26\".",
+    "doc_id": "106512232",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Cessation — Cessation of Mr Desh Raj Dogra as Independent Director of the company w.e.f. January 31, 2026.",
+    "doc_id": "106514737",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Stronger Governance, Sharper ESG Outcomes: Capri Global Steps Up Sustainability Focus\".",
+    "doc_id": "106521074",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Capri Loans Launches Zaroorat Mein Aapke Saath Campaign Featuring Pankaj Tripathi\".",
+    "doc_id": "106526675",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates - Withdrawal of the Postal Ballot Notice dated January 13, 2026",
+    "doc_id": "106530398",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — General Updates on ESG Ratings",
+    "doc_id": "106541397",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Press Release - Capri Global Capital Limited ( Capri Loans ) joins the Partnership for Carbon Accounting Financials (PCAF)\".",
+    "doc_id": "106548370",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026. - raising of funds through the issuance of Redeemable, Rated, Secured, Listed Non-Convertible Debentures ( Debentures ), in one or more tranches",
+    "doc_id": "106554146",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Issue of Securities — issue of Securities - raising of funds through the issuance of Redeemable, Rated, Secured, Listed Non-Convertible Debentures ( Debentures ), in one or more tranches",
+    "doc_id": "106554147",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Capri Global secures Moody s Ba3 Ratings and Fitch BB- ; Signals Strong Credit Strength and Growth Momentum\".",
+    "doc_id": "106564314",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates on Allotment of shares to the Company by Capri Global Housing Finance Limited ( CGHFL ), a wholly-owned subsidiary of the Company pursuant to its Rights Issue of Equity Shares",
+    "doc_id": "106564360",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates - ESG Rating by ESG Risk Assessments and Insights Limited ( ESGRisk.ai )",
+    "doc_id": "106564444",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 as amended ( SEBI Listing Regulations ) in relation to the public issue of non-convertible debentures. (Draft Shelf Prospectus)'.",
+    "doc_id": "106564727",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates - Approved the establishment of GMTN Programme",
+    "doc_id": "106567772",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Intimation under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements)Regulations, 2015 as amended ( SEBI Listing Regulations ) in relation to the public issue of non-convertible debentures ofCapri Global Capital Limited having face value of &#8377;1,000 ( NCDs or Debentures ) for an amount of &#8377;1,000 million ( BaseIssue Size ) with an option to retain ",
+    "doc_id": "106575194",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Capri Global Capital Limited Announces Tranche I Public Issue of Secured, Rated, Listed, Redeemable Non-Convertible Debentures (NCDs) for an amount of &#8377;500 Crore.\".",
+    "doc_id": "106584835",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Capri Global Capital Limited ( Capri Global ) secures Good ESG Rating from Sustainable Fitch, positioned at the upper end of the Rating Spectrum.\".",
+    "doc_id": "106589991",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Capri Global Capital Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606388",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Capri Global Capital Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606389",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106606403",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates - Recommendation of Final Dividend",
+    "doc_id": "106606406",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates - Increase in aggregate borrowing limits from Rs. 25,000 crore to Rs. 35,000 crore under Section 180(1)(a) and Section 180(1)(c) of the Companies Act 2013",
+    "doc_id": "106606411",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 30, 2026.",
+    "doc_id": "106606418",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates - Increase in aggregate borrowing limits from Rs. 25,000 crore to Rs. 35,000 crore under Section 180(1)(a) and Section 180(1)(c) of the Companies Act 2013.",
+    "doc_id": "106606436",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Audited Standalone and Consolidated financial results of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106606667",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Secured, Redeemable Non-Convertible Debentures (NCDs) Tranche I Issue Oversubscribed and Successfully Closed\".",
+    "doc_id": "106613427",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Capri Global Capital Limited ( Capri Loans ) crosses 1,000 Gold Loan Branches across India\".",
+    "doc_id": "106622479",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Intimation under Regulations 30 and 51 read with Schedule III and other applicable provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Establishment of the Company s USD 1 Billion Global Medium Term Note Programme ( GMTN Programme ).",
+    "doc_id": "106630419",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — receipt of an approval Letter from NSE IFSC Limited in relation to the establishment of the Company s USD 1 Billion Global Medium Term Note Programme.",
+    "doc_id": "106636741",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 16, 2026 wherein the below mentioned was considered and approved:1. Re-appointment of 2 Independent Directors - subject to approval of shareholders in ensuing AGM 2. Re-appointment of Mr. Rajesh Sharma -liable to Retire by rotation - subject to approval of shareholders in ensuing AGM 3. Reappointment of CRO - SMP",
+    "doc_id": "106664881",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106664884",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Management — change in Management - Reappointment of CRO - SMP",
+    "doc_id": "106664885",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Change in Management — change in Management - Reappointment of 2 Independent Directors, Re-appointment of Mr. Rajesh Sharma - Director Liable to retire by rotation - subject to the approval by the shareholders in the ensuing AGM.",
+    "doc_id": "106664887",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Appointment — Appointment of Mr Ignatius Kaitha as Chief Human Resource Officer of the company w.e.f. July 08, 2026.",
+    "doc_id": "106691018",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Appointment — Appointment of Mr Ateet Parikh as Chief Collection Officer of the company w.e.f. July 08, 2026.",
+    "doc_id": "106691026",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Capri Loans Strengthens its South India Presence; Welcomes Nayanthara as Brand Ambassador\".",
+    "doc_id": "106705316",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Capri Global Capital Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106712486",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 27, 2026.",
+    "doc_id": "106712499",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Unaudited Standalone and Consolidated financial results of the Company for the quarter ended June 30, 2026 \"",
+    "doc_id": "106712697",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Capri Loans Collaborates with OpenAI to Bring Enterprise-Grade AI to Lending Operations \".",
+    "doc_id": "106715431",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Capri Loans Unveils Integrated Brand Campaign Featuring Nayanthara; Launches New Gold Loan Film Reinforcing Trust and Financial Empowerment \".",
+    "doc_id": "106726377",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757512",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — intimation under regulation 36(1)(b) and 58(1)(b) of SEBI (Listing Obligations and Disclosures Requirements) Regulations 2015 - letter sent to members and debenture holders.",
+    "doc_id": "106761520",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates - uploaded preliminary supplemental offering circular on India INX and NSE IFSC - GMTN Programme",
+    "doc_id": "106763895",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates - Outcome of Committee Meeting held on September 01, 2026 - Approved the Pricing, tenure and other terms, and drafts of certain documents in relation to the GMTN Programme and submission of the pricing supplement with the India INX and NSE IFSC",
+    "doc_id": "106765345",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"Capri Global Capital Raises US$ 300 Million via Maiden US Dollar Bond Issuance\".",
+    "doc_id": "106765440",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates - the Company has uploaded the final supplemental offering circular dated 09 September, 2026 and pricing supplement dated 09 September, 2026 on the websites of India International Exchange (IFSC) Limited ( India INX ) and NSE IFSC Limited ( NSE IFSC ).",
+    "doc_id": "106777163",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates - Allotment and settlement of the U.S.$ 300,000,000 7.55% senior secured notes due December 2029 ( Notes )",
+    "doc_id": "106777165",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Others — Others - Allotment and settlement of the U.S.$ 300,000,000 7.55% senior secured notes due December 2029 ( Notes )",
+    "doc_id": "106777170",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'ALM Reporting - August 2026'.",
+    "doc_id": "106781134",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Capri Gold Loans launches Vyapar Mahotsav across India, offers Gold Loans at interest rates starting 11% p.a.\".",
+    "doc_id": "106781705",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release (Revised) — a revised press release dated September 16, 2026, titled \"Capri Gold Loans launches Vyapar Mahotsav across India, offers Gold Loans at interest rates starting 11% p.a.\".",
+    "doc_id": "106781727",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — Redemption of Commercial Paper vide ISIN - INE180C14706, listed on BSE.",
+    "doc_id": "106783147",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Intimation of Record date of Commercial paper'.",
+    "doc_id": "106787442",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Re-appointment of Ms Nupur Mukherjee as an Independent Director of the company w.e.f. January 27, 2027.",
+    "doc_id": "106788370",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Re-appointment of Mr Shishir Priyadarshi as an Independent Director of the company w.e.f. January 27, 2027.",
+    "doc_id": "106788371",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates on amendment in the Employee Stock Option Plan Scheme of the Company",
+    "doc_id": "106788400",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Certificate for Payment of Interest' for NCD Listed on BSE",
+    "doc_id": "106790954",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Intimation of Payment of Interest of NCD - listed on BSE'.",
+    "doc_id": "106800820",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Intimation of payment of Interest of NCD'.",
+    "doc_id": "106802233",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Redemption of Commercial Paper' - Listed on BSE",
+    "doc_id": "106804556",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating by ESG Risk Assessments and Insights Limited ( ESGRisk.ai )",
+    "doc_id": "106804856",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Undertaking pursuant to Chapter XVII of the Master Circular Listing of Commercial Paper'",
+    "doc_id": "106805108",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Compliance under Regulation 6 (1) and 7 (1) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Details of Compliance Officer and Registrar and Share Transfer Agent for the securities issued by the Company'.",
+    "doc_id": "106805121",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Statement of Debt Securities for the half year ended September 30, 2026'.",
+    "doc_id": "106805464",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Redemption of Commercial Paper - Listed on BSE'.",
+    "doc_id": "106806844",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Certificate of Interest Payment of NCD - Listed on BSE.'",
+    "doc_id": "106811132",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Quarterly Compliance Report on Corporate governance - within 21 days from the end of the quarter — Capri Global Capital Limited has informed regarding Submission of the Compliance Report on Corporate Governance for the quarter ended September 30, 2026.",
+    "doc_id": "106811507",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company'.",
+    "doc_id": "106812174",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — Redemption of Commercial Paper - Listed on BSE.",
+    "doc_id": "106814523",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Capri Gold Loan launches Navratri Special Offer, announces 50% waiver on processing fees\".",
+    "doc_id": "106815515",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates pertaining to ESG Rating and Core ESG Rating by Crisil ESG Ratings & Analytics Ltd",
+    "doc_id": "106815917",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Intimation under Regulation 57 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Redemption of BSE Listed Commercial Paper'.",
+    "doc_id": "106815958",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Certificate Certificate for Payment of Interest of NCD - Listed on BSE '.",
+    "doc_id": "106816086",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 14, 2026.",
+    "doc_id": "106817743",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates - The Board of Directors of the Company at its meeting held today, i.e., October 14, 2026, has considered and approved the Raising of funds up to Rs. 4,000 crore.",
+    "doc_id": "106817753",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'ALM Reporting - September 2026'.",
+    "doc_id": "106819532",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Intimation of the Record Dates for FY 2027 for the Interest payment of the Non-Convertible Debentures (BSE Listed)'.",
+    "doc_id": "106820065",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates - Finalisation of terms and conditions for issuance of bonds and Appointment of RTA for the same.",
+    "doc_id": "106821766",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — 'Intimation of redemption of Commercial Paper listed on BSE'.",
+    "doc_id": "106821940",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Updates — 'Redemption of Commercial Paper (BSE Listed)'.",
+    "doc_id": "106823226",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company (BSE Listed)'.",
+    "doc_id": "106826003",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106826245",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company (BSE Listed)'.",
+    "doc_id": "106828185",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Capri Global Capital Limited has submitted the outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106831086",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106831089",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Statement of deviations or variations under Regulation 52 of SEBI (LODR) Regulations, 2015.' - No Deviations or Variations for Debt listed on BSE.",
+    "doc_id": "106831100",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — Security Cover Certificate as at September 30, 2026 for Debt Listed on BSE.",
+    "doc_id": "106831116",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Regulation 23 And Other Applicable Regulations Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - RPT Disclosure.'.",
+    "doc_id": "106831140",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release Unaudited Standalone and Consolidated financial results of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106832500",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106832621",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106835326",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates on Execution of Bipartite Agreement with India International Depository IFSC Limited to act as Registrar and Transfer Agent only for particular Bond Issuance",
+    "doc_id": "106836672",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Redemption of Commercial Paper (BSE Listed)'.",
+    "doc_id": "106839601",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Revised ALM Reporting - September 2026 for Debt Listed on BSE.'",
+    "doc_id": "106842201",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106850792",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — General Updates - Intimation Under Regulations 30 And 51 - Received In-Principal Approval from NSE IFSC Limited for the Proposed Issuance and Allotment of Up To 3,000 Senior, Secured, Rated, Listed, Redeemable, United States Dollar-Denominated Non-Convertible Bonds",
+    "doc_id": "106852606",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Redemption of Commercial Paper (BSE Listed)'.",
+    "doc_id": "106853231",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106853361",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Redemption of Commercial Paper (BSE Listed)'.",
+    "doc_id": "106856661",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Redemption of Commercial Paper - Listed on BSE'.",
+    "doc_id": "106858621",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Interest Payment Certificate of NCD - Listed on BSE'.",
+    "doc_id": "106858979",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'ALM Reporting - Debt listed on BSE'.",
+    "doc_id": "106860170",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Redemption of Commercial Paper - Listed on BSE'.",
+    "doc_id": "106862319",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Issue of Securities — The Members of the Company considered and approved raising of funds up to Rs. 4,000 Crore through Postal Ballot - Intimation under Regulation 30 and 51 read with Schedule III and other applicable regulations of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106862490",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates on Allotment of ECB Bonds - USD 30 Million",
+    "doc_id": "106866670",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — General Updates on revised intimation of Allotment of ECB Bonds - USD 30 Million",
+    "doc_id": "106867358",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106869215",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Capri Global Raises USD 30 Million from the BlueOrchard Microfinance Fund in Its First-Ever Impact Fundraise\".",
+    "doc_id": "106870362",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106873131",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 28, 2026 - approved the proposal for making a further investment of &#8377;200 Crore in the equity share capital of CGHFL, WOS, by subscribing to the equity shares offered by CGHFL on a Rights basis.",
+    "doc_id": "106873453",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates - Approved the proposal for making a further investment of &#8377;200 Crore in the equity share capital of CGHFL, WOS, by subscribing to the equity shares offered by CGHFL on a Rights basis.",
+    "doc_id": "106873455",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Outcome of Board Meeting — the revised outcome of the Board Meeting held on November 28, 2026, wherein the Board approved the proposal for making a further investment of &#8377;200 crore in the equity share capital of Capri Global Housing Finance Limited ( CGHFL ), a wholly-owned subsidiary of the Company, by subscribing to the equity shares offered by CGHFL on a rights basis. In this regard, it is clarified that, in the or",
+    "doc_id": "106873579",
+    "opened": false
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — the revised outcome of the Board Meeting held on November 28, 2026, wherein the Board approved the proposal for making a further investment of &#8377;200 crore in the equity share capital of Capri Global Housing Finance Limited ( CGHFL ), a wholly-owned subsidiary of the Company, by subscribing to the equity shares offered by CGHFL on a rights basis. In this regard, it is clarified that, in the or",
+    "doc_id": "106873580",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015 ESG Rating",
+    "doc_id": "106875385",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106875543",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Redemption of Commercial Paper - Listed on BSE'.",
+    "doc_id": "106876826",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Intimation of Record Date for redemption of Commercial Paper (CP) issued by the Company (BSE Listed)'.",
+    "doc_id": "106880383",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106881425",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Certificate for Payment of Interest (BSE Listed)'.",
+    "doc_id": "106884796",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Updates — 'Intimation Of Special Purpose Unaudited Condensed Interim Financial Statements (Standalone & Consolidated) For The Half Year Ended September 30, 2026 and September 30, 2025'.",
+    "doc_id": "106885983",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Qualified Institutional Placement — Issuance of Qualified Institutional Placement.",
+    "doc_id": "106886522",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — general updates - Qualified Institutional Placement",
+    "doc_id": "106886523",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'ALM Statement of the Company as on November 30, 2026 (BSE Listed)'.",
+    "doc_id": "106887843",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Capri Global Capital is a retail lender (NBFC) that makes secured loans across four segments. By AUM at September 2026 these are gold loans at 47.9%, affordable housing at 19.0% (through its wholly owned housing finance subsidiary), retail construction finance to small and mid-sized developers at 17.1%, and MSME and Micro-LAP loans at 16.0%. Consolidated AUM is ₹43,878 crore, up 62% year on year, served through 1,609 branches to more than 8 lakh customers. It also earns fees from insurance distribution, car-loan origination for 13 partner banks, and co-lending and direct-assignment arrangements, which made up 25% of net total income in Q2 FY27. The documents give segment shares only by AUM, not by sales.",
+  "new": [
+   {
+    "name": "Gold loans",
+    "kind": "business_line",
+    "what": "Capri entered gold lending in August 2022. Gold loans are now its largest segment, with AUM of about ₹21,000 crore and 1,154 dedicated branches. The book grew 102% year on year in Q2 FY27, and management plans about 500 more gold branches this year. This is the main engine of the company's growth and of the rise in its profits.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Gold Loan business started in Aug-22 (P2); branch roll-out accelerated through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 102,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the medium term, gold loan in the overall AUM mix should be about 55%",
+     "market": "Gold loans market ₹16 tn (FY2026) per P2"
+    },
+    "numbers_note": "The 102% growth figure is for AUM, not revenue. AUM of ₹21,000 crore includes about ₹6,305 crore of co-lending and direct-assignment loans held off the balance sheet. No revenue figure for the segment is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Gold loans are already 47.9% of AUM, and management expects about 55% in the medium term. The portfolio yield of 19.1% is above the company's blended 17.5%, so the segment's share of interest income should be at least its AUM share.",
+    "earnings_effect": "Gold loans carry a higher yield than the rest of the book, and management says branches break even at about ₹5 crore of AUM. New branches dilute AUM per branch at first: it fell from ₹19.2 crore to ₹18.2 crore. Provision coverage on gold NPAs is only about 19%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AUM saw robust growth to Rs. 21,000 crores, a sequential increase of 10% quarter-on-quarter, led by steady customer demand and productivity gains."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, I think in the medium term, gold loan in the overall AUM mix should be about 55%."
+     },
+     {
+      "doc": "T3",
+      "quote": "So currently our AuM per branch is about INR17 crores, and we break-even at about INR5 crores."
+     }
+    ],
+    "watch": "Gold Stage-2 loans jumped by ₹1,266 crore and gold gross NPA rose to 1.2% in Q2 FY27, which management calls temporary but has not yet shown to be so, and the book is exposed to swings in the gold price."
+   },
+   {
+    "name": "Expansion into South and East India",
+    "kind": "geography",
+    "what": "Capri is opening gold-loan branches in Telangana, Andhra Pradesh, Karnataka and Odisha. It has also opened housing-finance branches in the South and made its first construction-finance entry into Tamil Nadu. It signed actor Nayanthara as brand ambassador to support the push. These are markets where it previously had little or no presence.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Gold branches entered Odisha, Andhra Pradesh, Telangana and Karnataka in Q3 FY26; southern housing branches opened in Q4 FY26 and Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In Q1 FY27 the southern housing branches were disbursing about ₹65 crore a month (T2). No AUM or revenue total is given for the southern region.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no regional AUM or revenue figure for the South that would allow sizing.",
+    "earnings_effect": "Not stated. An analyst noted that gold-loan yields at peers with southern networks have fallen. Management says it will defend yields by focusing on loans below ₹3 lakh.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the quarter, we further expanded our presence in high potential Southern and Eastern regions of India with the net addition of 89 new branches, mainly 36 in Telangana, 18 in Andhra Pradesh, 8 in Karnataka and 20 in Odisha to support the next phase of growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our expansion into high potential Southern India states such as Andhra Pradesh, Telangana and Karnataka with 30-plus branches in the last quarter is showing good traction with disbursement volume scaling up to INR65 crores per month."
+     }
+    ],
+    "watch": "The South is the most competitive gold-loan market, so yields and branch productivity there are unproven."
+   },
+   {
+    "name": "Micro-LAP (small-ticket loans against property)",
+    "kind": "product",
+    "what": "Micro-LAP is a small-ticket loan against property for emerging self-employed borrowers. It is run within the MSME segment from about 151 branches. AUM rose from ₹650 crore in December 2025 to ₹929 crore in September 2026, at yields of 23-24%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Listed among businesses launched in the last 5.5 years (P1). AUM was ₹650 crore at December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we intend to achieve INR3,000 crores of AUM in about another 2.5 years from now",
+     "market": null
+    },
+    "numbers_note": "AUM rose about 43% in nine months, from ₹650 crore (December 2025) to ₹929 crore (September 2026). No year-on-year growth figure is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹3,000 crore AUM target would be about 4.6% of the ₹65,000 crore FY28 AUM target. Its 23-24% yield, well above the blended 17.5%, makes its share of revenue somewhat higher than its AUM share.",
+    "earnings_effect": "Higher yield than the rest of the book. Management says that even 2-2.5% GNPA would be reasonable at these yields.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Within MSME, our Micro-LAP business continued to gain traction, with AUM rising to Rs. 929 crores as at end of Q2 FY '27."
+     },
+     {
+      "doc": "T4",
+      "quote": "Micro LAP average ticket size is about INR5 lakhs. It is collateralized by security. The yield is in the range of about 23% to 24%."
+     }
+    ],
+    "watch": "The company has tightened sourcing filters and is moving to higher-ticket borrowers, which suggests credit quality in this segment still needs proving."
+   },
+   {
+    "name": "Insurance distribution (Capri Care)",
+    "kind": "business_line",
+    "what": "Capri sells life, general and health insurance from 23 insurers to its loan customers and the open market through the Capri Care digital platform. The platform was upgraded in Q3 FY26 and now supports real-time policy issuance. Net fee income was ₹51 crore in Q2 FY27, up 82% year on year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Insurance income first appears in FY24 in the RoAA tree (P2). The upgraded Capri Care platform launched in Q3 FY26.",
+    "numbers": {
+     "revenue_cr": 50.6,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 2.8,
+     "growth_pct": 82,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Insurance income will grow in the line with our AUM growth of 25% to 30%.",
+     "market": null
+    },
+    "numbers_note": "Figures are from the P2 income statement (₹506 million against ₹278 million a year earlier). The 2.8% share is ₹50.6 crore against the ₹1,786 crore quarterly sales figure given above. FY26 net fee income was ₹153 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It is already about 2.8% of quarterly sales, and management guides growth in line with AUM at 25-30%. That keeps it in the same 2-5% band rather than gaining share.",
+    "earnings_effect": "This is fee income with no capital use. The draft IRDAI rules could cut return on equity by about 1 percentage point in FY28 and FY29.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In our insurance distribution business, we generated net fee income of Rs. 51 crores during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "FY '27 may not likely see much impact, we expect return on average equity for FY '28 and '29 to decline by about 1% at consolidated level."
+     }
+    ],
+    "watch": "The IRDAI consultation paper on distributor governance and remuneration could cap this fee stream."
+   },
+   {
+    "name": "Fixed-income / bond markets vertical",
+    "kind": "business_line",
+    "what": "Capri is building a vertical that holds and sells down bonds from its treasury and helps issuers raise money through public bond issues. It aims to earn fees and reduce the negative carry on its liquid funds. A licence was under application as of May 2026, and an Executive Director for Fixed Income Markets is now listed in the management team.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced on the Q4 FY26 call (May 2026), with the licence expected around end-June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "net fee income target is in the range of about INR40 crores to INR50 crores at gross level; at net level about INR20 crores to INR25 crores",
+     "market": null
+    },
+    "numbers_note": "Treasury income was ₹21 crore in Q2 FY27, up 361% year on year (P2). The documents do not say how much of this comes from the new vertical.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A gross target of ₹40-50 crore a year is under 1% of trailing sales of ₹5,970 crore.",
+    "earnings_effect": "Management expects roughly ₹25 crore of indirect benefit from cutting negative carry on a ₹600-800 crore book, plus ₹20-25 crore of net fees.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, it will contribute to the fee income as well as also to reducing our negative carry in our treasury income."
+     },
+     {
+      "doc": "T3",
+      "quote": "But our income target, net fee income target is in the range of about INR40 crores to INR50 crores at gross level."
+     }
+    ],
+    "watch": "No later document confirms that the licence was received or that fees have started."
+   },
+   {
+    "name": "AI operating platform and OpenAI collaboration",
+    "kind": "technology",
+    "what": "Capri has built most of its lending technology in-house (88.4% of the stack), including its own domain-trained small language model used in collections. In July 2026 it began working with OpenAI to adopt enterprise generative AI across its branches. It credits technology for part of the fall in its cost-to-income ratio.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The OpenAI collaboration was announced on 29 July 2026; the in-house small language model was described in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and productivity tool, not a revenue line, so no sales figure applies.",
+    "earnings_effect": "Cost-to-income fell to 41% in Q2 FY27 from 49% a year earlier. Management attributes this partly to technology investment.",
+    "evidence": [
+     {
+      "doc": "F055",
+      "quote": "today announced that it is working with OpenAI to adopt enterprise grade generative AI across key business functions."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yet the cost-to-income ratio improved to 41% in Q2 FY '27 from 44% in Q1 FY '27 and 49% in Q2 FY '26, reflecting our continued focus on operating efficiency."
+     }
+    ],
+    "watch": "The OpenAI project is still in progress, and the documents do not separate the cost benefit of technology from ordinary operating leverage."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-29",
+    "kind": "technology_tie_up",
+    "with": "OpenAI",
+    "what": "Adoption of enterprise generative AI across business functions",
+    "opens": "AI-led customer service, knowledge management and productivity gains across more than 1,400 branches",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "today announced that it is working with OpenAI to adopt enterprise grade generative AI across key business functions."
+   },
+   {
+    "date": "2026-07-21",
+    "kind": "partnership",
+    "with": "Nayanthara (brand ambassador)",
+    "what": "Brand ambassador for southern expansion",
+    "opens": "Brand recognition in South India gold-loan markets",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "has announced acclaimed actor and entrepreneur Ms. Nayanthara as its Brand Ambassador to strengthen the company's expansion into South India."
+   },
+   {
+    "date": "2026-11-25",
+    "kind": "partnership",
+    "with": "BlueOrchard Microfinance Fund",
+    "what": "US$30 million impact fundraise through US-dollar bonds",
+    "opens": "Impact-investor funding for MSME lending",
+    "value_cr": 279.96,
+    "doc": "F124",
+    "quote": "Capri Global Capital Limited, also known by the brand name ‘Capri Loans’, one of the leading nonbanking financial companies, has raised USD 30 million from the BlueOrchard Microfinance Fund, managed by BlueOrchard Finance Ltd, an impact investment firm."
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "partnership",
+    "with": "Partnership for Carbon Accounting Financials (PCAF)",
+    "what": "Signatory to the PCAF methodology",
+    "opens": "Measurement and disclosure of financed emissions, supporting ESG-linked funding",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "Capri Loans announces its signing of Partnership for Carbon Accounting Financials (PCAF), reinforcing its commitment to advancing climate transparency and strengthening its sustainable finance framework."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI's revised gold-loan rules from April 2026 require accrued interest to count within the LTV ceiling for bullet loans. This pushed lenders toward shorter-tenure products and caused a spike in technical delinquencies.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Following the RBI's revised gold loan guideline with effect from April 2026, which required accrued interest to be factored into LTV ceiling for bullet loans, most major gold loan lenders moved towards shorter tenure products."
+   },
+   {
+    "condition": "New co-lending guidelines, effective 1 January 2026, end the upfront booking of co-lending income. Income is now spread over the life of the loan.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, as per new guidelines, income will now get recognized over the lifetime of the contract instead of upfront in the revised co-lending guideline."
+   },
+   {
+    "condition": "Rising interest rates, including a 25 bp RBI repo rate hike, will raise funding costs as bank MCLR loans reset. Cost of borrowings rose to 9.2% in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "successfully navigating challenging macros marked by rising funding costs, global monetary tightening, and a 25 basis RBI repo rate hike."
+   },
+   {
+    "condition": "An IRDAI consultation paper on insurance distribution would tighten governance, disclosure and remuneration rules for distributors.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "On the IRDAI consultation paper, based on our review of the consultation paper, we expect the primary impact to be in the areas of distributor governance, sales monitoring, customer disclosure, audit trails, policy tagging, reporting, and compliance oversight rather than any fundamental change in the insurance distribution model."
+   },
+   {
+    "condition": "RBI no longer requires prior permission to open gold-loan branches, which lets Capri expand its network faster.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And now as you rightly said, we don't require any permission."
+   }
+  ],
+  "summary": "The genuinely new element at Capri Global is gold lending, which started in August 2022 and is now its largest business. Gold loans are 47.9% of a ₹43,878 crore AUM, the book grew 102% in the past year, and management sees the gold share rising to about 55%, so this already drives well over a quarter of the business. Around it, the company is opening newer southern and eastern markets for gold and housing loans, scaling Micro-LAP (₹929 crore AUM, aiming for ₹3,000 crore in about 2.5 years at 23-24% yields), and growing insurance distribution fees (₹51 crore in Q2, about 3% of sales, up 82%). A fixed-income/bond vertical targeting ₹40-50 crore of gross fees and an AI programme including an OpenAI collaboration are earlier-stage and small against ₹5,970 crore of trailing sales. These businesses lift margins through higher yields, fee income and a falling cost-to-income ratio (41% from 49%), and management targets ₹65,000 crore AUM with 19-21% RoAE by FY28. Still unproven are how quickly the ₹1,266 crore jump in gold Stage-2 loans reverses, whether yields hold in the competitive South, and how the new co-lending, gold-loan and IRDAI rules and rising funding costs affect earnings. On the funding side, the company has raised US$300 million of dollar bonds and US$30 million from BlueOrchard, and opened a QIP on 14 December 2026.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,800 @@
+{
+ "symbol": "NAVA",
+ "stamp": "cbcdd67f1883cb13e41da9b8aa00891d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:37",
+ "usage": {
+  "input": 68884,
+  "output": 14381,
+  "seconds": 113
+ },
+ "cost_usd": 0.563156,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4598.0,
+   "sales_prev_ttm_cr": 4017.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1252.0,
+   "sales_growth_latest_quarter": 0.29875518672199175,
+   "opm_pct": 38.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 436
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864873",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749852",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631780",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529472",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442200",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106454706",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Outcome of Board Meeting — Board meeting held on January 05, 2026.",
+    "doc_id": "106487548",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — the disclosure under regulation 30 of SEBI (LODR) Regulations.",
+    "doc_id": "106487559",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — NAVA LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521148",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Appointment of Mr B. Srinivasa Rao as Chief Financial Officer of the company w.e.f. March 04, 2026.",
+    "doc_id": "106521156",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Resignation — Resignation of Mr KVS Vithal as Chief Financial Officer of the company w.e.f. March 03, 2026.",
+    "doc_id": "106521161",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 05, 2026.",
+    "doc_id": "106521178",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Grant Of Restricted Stock Units'.",
+    "doc_id": "106521195",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release Unaudited Financial Results February 05, 2026\".",
+    "doc_id": "106521212",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521278",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Presentation'.",
+    "doc_id": "106521298",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 10, 2026.",
+    "doc_id": "106553740",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106574329",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Grant of RSUs",
+    "doc_id": "106623270",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — NAVA LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624385",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Re-appointment of Mr GRK Prasad as Executive Director of the company w.e.f. Jun 28, 2026.",
+    "doc_id": "106624416",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106624420",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Press Release\".",
+    "doc_id": "106624427",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106624441",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — the \"Presentation for the Quarter and financial year ended 31st March 2026",
+    "doc_id": "106624463",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — publication of financial results in newspaper",
+    "doc_id": "106626015",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — allotment of 2,53,820 Equity Shares pursuant to exercise of RSUs",
+    "doc_id": "106665593",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106669831",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106702140",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — intimation of date of 54th AGM, e-voting, book closure and record date",
+    "doc_id": "106704064",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Annual Report for FY 2025-26'.",
+    "doc_id": "106704067",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — BRSR",
+    "doc_id": "106704071",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — resumption of operations of the Ferro Alloy Plant Furnaces at Odisha",
+    "doc_id": "106719278",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Intimation on tax deducted at source on dividend'.",
+    "doc_id": "106731407",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — NAVA LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743898",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — \"Presentation for the quarter ended June 30, 2026\"",
+    "doc_id": "106743979",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press release\".",
+    "doc_id": "106744826",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Grant of RSUs",
+    "doc_id": "106745348",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — \"Allotment of Equity Shares upon exercise of RSUs\"",
+    "doc_id": "106749789",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — \"Temporary Shutdown of 60 MW Power Plant at Odisha to carry out routine maintenance / overhauling\"",
+    "doc_id": "106769866",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Press Release Nava Limited announces Commissioning of 100MW Solar Project in Zambia, begins Power Evacuation\".",
+    "doc_id": "106790946",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — allotment of equity shares pursuant to exercise of RSUs",
+    "doc_id": "106820396",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — - temporary shutdown of 150 MW Power Plant situated at Paloncha",
+    "doc_id": "106839369",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — NAVA LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856341",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press release\".",
+    "doc_id": "106856356",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — \"Presentation for the quarter ended 30.09.2026\"",
+    "doc_id": "106856367",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — \"resumption of operations of the 60 MW Power Plant at Odisha\"",
+    "doc_id": "106860279",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — \"Resumption of operations of 150MW power plant at Paloncha\"",
+    "doc_id": "106873745",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — grant of RSUs",
+    "doc_id": "106875615",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — Intimation regarding change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company",
+    "doc_id": "106881319",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nava Ltd makes silico manganese (ferro alloys) in India for steel makers, including Japanese mills on yearly contracts and Indian private steel producers on quarterly contracts. It sells power in India from a 150 MW plant at Paloncha in Telangana, run by its subsidiary Nava Bharat Energy India Limited (FY26 revenue ₹442 crore), and from 150 MW in Odisha (two 60 MW independent power units and one 30 MW captive unit). Through Nava Global, which it owns fully, it holds 65% of Maamba Energy in Zambia. Maamba runs a 300 MW coal-fired power plant fed by its own coal mine and also sells coal. The company is also building an agri business in Zambia (avocado and sugar). The documents do not give each segment's share of consolidated sales; the latest quarter's sales were a record ₹1,252 crore.",
+  "new": [
+   {
+    "name": "Maamba Phase II – 300 MW thermal expansion in Zambia",
+    "kind": "capacity",
+    "what": "A second 300 MW coal-fired plant at Maamba, which doubles the company's Zambian thermal capacity. Total project cost is US$400 million, funded with US$300 million of debt and US$100 million of equity. About US$190 million had been spent by December 2025. Full commissioning has slipped from early 2027 to July 2027 because of shipping delays linked to the global conflict.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction through FY26; full commissioning now targeted for July 2027 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3400,
+     "target": "Full-year revenue of $180 million to $200 million; EBITDA similar to Phase I; commissioning targeted for July 2027; return on equity about 15%",
+     "market": null
+    },
+    "numbers_note": "US$ converted at 85 per US$ because the documents give no rate. Capex of US$400 million is about ₹3,400 crore. Expected revenue of US$180–200 million is about ₹1,530–1,700 crore. The T2 transcript prints these sums as 'INR200 million' and 'INR400 million', but T4 and T5 state them in US dollars.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹1,530–1,700 crore of full-year revenue is 33–37% of the trailing ₹4,598 crore sales. Even on a sales base enlarged by this and the other projects, it is still about a quarter of the total.",
+    "earnings_effect": "Management says EBITDA will be similar to Phase I and targets about 15% return on equity. Phase II has no tax holiday yet; one is being pursued. Interest during construction is capitalised. Phase I units will be shut one by one for about two months each from around May 2027 for overhaul, which will offset some of the gain.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our 300 megawatt Phase II power expansion at MEL continues to advance, with commissioning targeted for July 2027."
+     },
+     {
+      "doc": "T4",
+      "quote": "On the 300-megawatt thermal power plant in case of full year operations, the expected revenue is $180 million to $200 million"
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of the 300 megawatt power plant, the EBITDA will be similar to Phase I."
+     }
+    ],
+    "watch": "The schedule has already slipped from early 2027 to July 2027. Phase I overhauls, the missing tax holiday and the single Zambian utility buyer could all dilute the earnings step-up."
+   },
+   {
+    "name": "100 MW solar plant in Zambia (Maamba Solar Energy)",
+    "kind": "technology",
+    "what": "The company's first renewable power asset. Before it, the company was 'only in thermal'. The plant was commissioned in phases from late September 2026: 88 MW was flowing by the November call, with the full 100 MW expected by month-end. It sells power to the Zambian utility under a PPA at 7.8 cents per unit and is receiving an emergency tariff of US$0.09 for the first year.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commissioning announced 24 September 2026 (F036)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 765,
+     "target": "Top line $20–22 million and bottom line $6–7 million (T3); payback 10 to 12 years (T4)",
+     "market": null
+    },
+    "numbers_note": "Converted at 85 per US$ (no rate given). Capex of US$90 million is about ₹765 crore. The T3 revenue of US$20–22 million is about ₹170–187 crore, and the bottom line of US$6–7 million is about ₹51–60 crore. In February 2026 (T4) the expected revenue was US$15–16 million; the higher May 2026 figure is used here.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹170–187 crore is about 3.7–4.1% of the trailing ₹4,598 crore sales, and less on the larger future sales base.",
+    "earnings_effect": "The stated bottom line is US$6–7 million (about ₹51–60 crore) a year. The first-year emergency tariff of US$0.09 is above the PPA rate of 7.8 cents. In T1 management declined to give an EBITDA figure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Zambia, we achieved a significant milestone with the commissioning of our 100 megawatt solar power project in September, marking an important step in expanding our renewable energy portfolio."
+     },
+     {
+      "doc": "T3",
+      "quote": "The top line expected is $20 million to $22 million, and then bottom line expected is $6 million to $7 million."
+     },
+     {
+      "doc": "T4",
+      "quote": "So right now, we are only in thermal."
+     }
+    ],
+    "watch": "The emergency tariff lasts only one year, and the revenue guidance has moved between calls (US$15–16 million versus US$20–22 million)."
+   },
+   {
+    "name": "Kawambwa integrated sugar complex, Zambia",
+    "kind": "business_line",
+    "what": "A new integrated sugar project at Kawambwa in Zambia, which takes the company into a new agri business. Cultivation, equipment deliveries and infrastructure work are under way. Commissioning is targeted for March 2028. The project is financed 50:50 with Nava's equity and local project-level debt.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under execution through FY26; about US$8 million spent in the nine months to December 2025 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1700,
+     "target": "Commissioning targeted in March 2028; revenue of 55 to 60 million per annum (T2)",
+     "market": null
+    },
+    "numbers_note": "Project cost of US$200 million (T1) is about ₹1,700 crore at 85 per US$. Earlier, T4 described a US$100 million commitment, which appears to be Nava's 50% equity share. T2 prints the revenue as 'INR55 to INR60 million', but the transcript shows other dollar sums as INR, so it is read here as US$55–60 million, about ₹468–510 crore at 85 per US$. Treat this reading with caution.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹468–510 crore a year is 10–11% of the trailing ₹4,598 crore sales. Against the larger sales base after Phase II, and with commissioning only in March 2028, it is nearer 7–8% about three years out.",
+    "earnings_effect": "Not stated. The project is in its investment phase and will carry local debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Meanwhile, development of the integrated sugar complex at Kawambwa is progressing, with cultivation, equipment deliveries, and infrastructure development towards the targeted commissioning in March 2028."
+     },
+     {
+      "doc": "T1",
+      "quote": "The integrated sugar project is estimated to cost around USD200 million. That is getting financed as a 50/50 debt-equity ratio."
+     },
+     {
+      "doc": "T2",
+      "quote": "INR55 to INR60 million per annum."
+     }
+    ],
+    "watch": "This is a greenfield agri project in a business new to the company, with no margin guidance and a revenue figure whose currency is ambiguous in the transcript."
+   },
+   {
+    "name": "Avocado plantations, Zambia (Nava Avocado)",
+    "kind": "business_line",
+    "what": "Commercial avocado farming on four divisions of 275 hectares each. Fruit sales began in small volumes, with a first harvest of about 140–150 tonnes. The company expects about 1,000 tonnes next season, with volumes roughly doubling each year until peak after 2032. Total commitment is about US$55 million.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First pilot or commercial harvest in FY26 (T3, T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 468,
+     "target": "Peak expected revenue $22 million, peak post 2032",
+     "market": null
+    },
+    "numbers_note": "Converted at 85 per US$: the US$55 million commitment is about ₹468 crore and the US$22 million peak revenue is about ₹187 crore. T1 says the operations are 'preparing for its first commercial harvest and sales', while T3 had already described a first commercial harvest.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even at peak, ₹187 crore would be about 4% of current sales, and peak comes only after 2032. About three years out, revenue should be well below that.",
+    "earnings_effect": "Not stated. The business is still in its investment phase, and management declined to discuss margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "With regard to avocado, when it is in peak, the expected revenue is $22 million."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, I think the peak we can look at post 2032."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the agribusiness front, our avocado operations in Zambia are preparing for its first commercial harvest and sales."
+     }
+    ],
+    "watch": "The ramp depends on tree yields, and the sales channel (distributors or direct) was still undecided."
+   },
+   {
+    "name": "Odisha 60 MW units converted to an independent power plant with a Tamil Nadu PPA",
+    "kind": "customer_class",
+    "what": "The Odisha captive power units were converted into an independent power plant from November 2025, so power that used to feed the ferro alloy furnaces is now sold to outside buyers. The company signed a 5-year PPA with the state of Tamil Nadu for 50 MW, starting in February 2026. This gives the Indian power business a long-term contracted buyer instead of relying on the exchange.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "IPP from November 2025; PPA running from February 2026 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The tariff is given as a delivered rate of ₹5.95 in T5 and as ₹5.2 per kWh in T4. The difference may be delivered versus ex-bus pricing, but the documents do not say. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the contracted capacity (50 MW) and the tariff, but no revenue figure for the contract.",
+    "earnings_effect": "Not stated. Management presents long-term contracts as protection against exchange-price volatility.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "One of the key milestones this quarter was the successful transition of our Odisha captive power plant into an independent power plant, a move that strengthens our growth trajectory in the energy sector."
+     },
+     {
+      "doc": "T5",
+      "quote": "This PPA is for 50 megawatt out of the 60 x 2 IPP in Odisha."
+     },
+     {
+      "doc": "T4",
+      "quote": "This is at INR5.2 per kilowatt hour, the long-term Tamil Nadu contract."
+     }
+    ],
+    "watch": "Its size is small against group sales, and the stated tariff differs between calls."
+   },
+   {
+    "name": "Manganese mine in Côte d'Ivoire",
+    "kind": "geography",
+    "what": "A 360 sq km manganese exploration concession in Côte d'Ivoire. Detailed exploration of 2 sq km gave encouraging results, and the company is converting the exploration licence into an exploitation (mining) permit. The ore is meant to supply the Indian ferro alloy operations, which now buy manganese mostly from outside India. Separately, a JV for a government-controlled mine is under approval and could support an alloy plant in Côte d'Ivoire.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Exploration under way since at least FY26; exploitation permit expected within about a year of May 2026 (T3)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "hopefully in the next one year we should be able to achieve that (exploitation permit, T3)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No reserve, volume or revenue figures are given. The mine is meant as captive supply for Indian operations rather than for outside sales.",
+    "earnings_effect": "Not stated. It could lower raw-material costs for ferro alloys if mined.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have done detailed exploration in a small area, which is of 2 square kilometer, and the results of which were encouraging."
+     },
+     {
+      "doc": "T2",
+      "quote": "But this particular mine that we have worked on is exclusively targeting the Indian operations."
+     }
+    ],
+    "watch": "Only 2 of 360 sq km has been explored, and the exploitation permit has not yet been granted."
+   },
+   {
+    "name": "Lithium exploration in Zambia",
+    "kind": "business_line",
+    "what": "Lithium exploration in the Mapatizya area of Zambia, close to the Maamba thermal plant. A competing tin-licence claim stalled the work, but the company says the land dispute is now resolved. Drilling of about a year comes next, after which the company will decide on production.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Exploration under way since at least FY26; hurdle resolved by November 2026 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Drilling activities will take close to a year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No reserves, capex or revenue are stated; the project is still at the exploration-drilling stage.",
+    "earnings_effect": "Not stated; exploration spending only for now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of the lithium mine, like I said, there was a hurdle, a certain land dispute that has been resolved. So now we will undertake drilling activities."
+     }
+    ],
+    "watch": "No reserves have been established yet, and any production is at least a year or more away."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-07",
+    "what": "Five-year PPA to supply 50 MW from the Odisha independent power units",
+    "customer": "State of Tamil Nadu",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "And the PPA commences from Feb, 2026 and is on until 5 years thereafter."
+   },
+   {
+    "date": "2025-11-07",
+    "what": "Power purchase agreement for the 100 MW Zambian solar plant at 7.8 cents per kWh",
+    "customer": "Zambian utility",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "So, the solar project, the tariff at the power purchase agreement that we've signed with the utility is at 7.8 cents per kilowatt hour."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Emergency tariff of US$0.09 for the first year of solar output",
+    "customer": "Zambian utility",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "All I can say is for the first year, we are receiving an emergency tariff of USD0.09, which has commenced from September onwards."
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Bilateral contracts covering most surplus power from the 150 MW Telangana plant until May",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Moreover, I think we have concluded, through bilateral contracts up until May, most of the available surplus."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-05",
+    "kind": "joint_venture",
+    "with": "ZCCM-IH",
+    "what": "Partner in Maamba, contributing 35% of the equity while Nava contributes 65%",
+    "opens": "Funding partnership for the Zambian power projects, including Phase II",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So we contribute on the equity side, we contribute 65% and ZCCM-IH, our partner contributes 35%."
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "joint_venture",
+    "with": "Government of Côte d'Ivoire (government-controlled manganese mine)",
+    "what": "Proposed JV for a government-controlled mine; still under approval",
+    "opens": "Could allow a manganese alloy plant in Côte d'Ivoire",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "In order to set up a factory in Ivory Coast, there is another mine, which is right now controlled by the government, for which we are looking to be JV partners."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Singareni Collieries cut coal prices in September 2025. This lowers fuel cost for the Telangana plant and lets it win contracts and run at higher PLF all year.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Over the course of the last year, sometime in September of 2025, they have decreased their coal prices to be more in line with the international market"
+   },
+   {
+    "condition": "Indian power exchange prices rebounded about 40% year on year. Earlier calls had described drops of 12–13%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the power sector in India has shown a strong rebound compared to the last year, where the IEX rates itself grew at a percentage of 40% over the corresponding year last year."
+   },
+   {
+    "condition": "EU safeguard duties and the Middle East situation have pushed Indian manganese alloy exports back into the domestic market, depressing prices. Nava's exposure to spot prices is limited to about 10–15% of output.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, over the course of the last year, the European Union has imposed safeguard duties against Indian imports into the country."
+   },
+   {
+    "condition": "Zambia is diversifying away from hydropower, which supports demand for Maamba's thermal and solar power.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So I think they are eagerly diversifying away from hydropower."
+   },
+   {
+    "condition": "The global conflict delayed shipments of critical equipment, pushing Phase II commissioning to around July 2027.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "due to the current conflict that is going on in the world, we had experienced certain logistical delays with shipment of some critical material and equipment."
+   }
+  ],
+  "summary": "Most of what is new at Nava is in Zambia. The largest item is the 300 MW Phase II thermal expansion: management expects US$180–200 million of full-year revenue (about ₹1,530–1,700 crore, or a third of today's ₹4,598 crore sales) with EBITDA similar to Phase I, but commissioning has slipped to July 2027. The company's first renewable asset, a 100 MW solar plant, was commissioned in September 2026 and is guided at US$20–22 million of revenue and US$6–7 million of bottom line, roughly 4% of sales. Two agri businesses are new to the company: avocados, now selling small volumes with a US$22 million peak after 2032, and a US$200 million sugar complex due in March 2028, possibly worth about US$55–60 million a year (a reading of a transcript figure printed in INR). In India, the Odisha power units became an independent power plant with a 5-year Tamil Nadu PPA, and power prices and coal costs have turned favourable. Manganese mining in Côte d'Ivoire and lithium in Zambia are still exploration stories with no figures. Still unproven: Phase II timing and its tax holiday, Phase I overhaul downtime in 2027, the end of the solar emergency tariff after one year, and how the agri projects execute.",
+  "nothing_new_because": null
+ }
+}

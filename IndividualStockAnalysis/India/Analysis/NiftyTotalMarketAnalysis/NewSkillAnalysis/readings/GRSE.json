@@ -1,0 +1,905 @@
+{
+ "symbol": "GRSE",
+ "stamp": "40cece9a2a777a635e37249eadbe9c62",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:35",
+ "usage": {
+  "input": 113095,
+  "output": 16419,
+  "seconds": 125
+ },
+ "cost_usd": 0.78076,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7657.0,
+   "sales_prev_ttm_cr": 5900.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1827.0,
+   "sales_growth_latest_quarter": 0.0894454382826475,
+   "opm_pct": 11.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 306
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869650",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736767",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628974",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538168",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444553",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Garden Reach Shipbuilders & Engineers Limited has informed the Exchange that GRSE has entered a MoU with Andhra Pradesh Martime Board, Govt. of Andhra Pradesh for the Mutual Cooperation to facilitate the project (setting up of a Green Field Shipyard) in the state of Andhra Pradesh on 14 Nov 2025.",
+    "doc_id": "106444876",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Management — Garden Reach Shipbuilders & Engineers Limited has informed the Exchange that the Company has approved the promotion of Smt. Aparajita Ghosh from General Manager (Finance) to Chief General Manager (Finance), and consequent change in the Senior Management of the Company w.e.f. 18 Nov 2025. This promotion order was issued by the Competent Authority of the Company on 22 Nov 2025 (FN).The brief Profile",
+    "doc_id": "106452802",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — the Imposition of Fines by NSE and BSE for the Non-Compliance of the Reg 17(1), 18(1) and 19(1)/19(2) of the SEBI (LODR) 2015. The detailed disclosure in this regard is enclosed.",
+    "doc_id": "106457433",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Change in Management — GRSE: In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015,as amended (the SEBI Listing Regulations ), we wish to inform you that the Board of Directors has approved promotion of the officers to the grade of Executive Director, Chief General Manager and General Manager.The detaile",
+    "doc_id": "106494364",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Garden Reach Shipbuilders & Engineers Limited has submitted Unaudited Financial Results for the Quarter and Nine Months Ended 31st December, 2025 and declaration of 2nd Interim dividend for the Financial Year 2025-26",
+    "doc_id": "106509972",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — This has reference to our letter No. SECY/GRSE/BD-69/Q3/25-26 dated 28 Jan 2026 on the subject matter of Unaudited Financial Results for the Quarter and Nine Months Ended 31st December, 2025 and declaration of 2nd Interim dividend for the Financial Year 2025-26.We are enclosing herewith a copy of the press release titled GRSE Q3 Results: Consistent Performance & Strong Numbers.",
+    "doc_id": "106510092",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has entered into a Memorandum of Understanding (MoU) with M/s K2 Cranes & Components Pvt Ltd on 28 Jan 2026. This MoU was signed for the design, development, and manufacture of marine, def",
+    "doc_id": "106510135",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release (Revised) — This has reference to our letter No. SECY/GRSE/BD-69/Q3/25-26 dated 28 Jan 2026 on the subject matter of Unaudited Financial Results for the Quarter and Nine Months Ended 31st December, 2025 and declaration of 2nd Interim dividend for the Financial Year 2025-26. We are enclosing herewith a copy of the revised press release titled GRSE Q3 Results: Consistent Performance & Strong Numbers .",
+    "doc_id": "106510704",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Bagging/Receiving of orders/contracts — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has signed Contract with Ministry of External Affairs (MEA), Government of India for the 2nd refit of Seychelles Coast Guard Ship PS Zoroaster at a total value of approx. Rs. 33 Crore (exc",
+    "doc_id": "106525162",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — GRSE: In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has entered into a Memorandum of Understanding (MoU) with Hindustan Shipyard Limited (HSL) on 09 Feb 2026. This MoU was signed in order to form a Consortium for submitting a bid in a",
+    "doc_id": "106526373",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby submit the disclosure regarding order imposing penalty passed against the Company.The details of the order is enclosed.",
+    "doc_id": "106534167",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations), we wish to inform you that Shri Dilip Kumar Jagattar Singh, General Manager (DEP Ranchi Unit) is superannuating on 28 Feb 2026, and accordingly, he will cease to hold office in the Com",
+    "doc_id": "106547293",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has entered into a Memorandum of Understanding (MoU) with Kalyani Strategic Systems Limited on 05 Mar 2026. This MoU was signed to jointly develop and promote indigenous solutions for adva",
+    "doc_id": "106550545",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations), we wish to inform you that the Cmde Indrajit Dasgupta, IN (Retd.) has been appointed as the Executive Director (ED), GRSE w.e.f. 23 Mar 2026.Further, it is informed that pursuant to hi",
+    "doc_id": "106564977",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Management — This has reference to the earlier intimation SECY/GRSE/BD-69/CA/59/25-26 dated 24 Mar 2026, it is informed that the effective date of assumption of charge for the Appointment of Executive Director (ED) was inadvertently mentioned as 23 Mar 2026.Further, we wish to inform you that the Cmde Indrajit Dasgupta, IN (Retd.) has been appointed as the Executive Director (ED), GRSE w.e.f. 25 Mar 2026.All o",
+    "doc_id": "106567861",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we inform changes in the Senior Management of the Company.The detailed disclosure in this regard is enclosed.",
+    "doc_id": "106575787",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — In terms of Regulation 30 of the SEBI (LODR) Regulations, 2015, we are enclosing herewith a copy of the press release titled GRSE Hits New High in Turnover, Declares Interim Dividend of 129% .This is for your information and record.",
+    "doc_id": "106575829",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Garden Reach Shipbuilders & Engineers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106603123",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106605452",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606096",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we inform you that Cdr Harish Kumar, General Manager (RO Delhi) is superannuating on 30 Apr 2026, and accordingly, he will cease to hold office in the Company w.e.f. 01 May 2026.This ",
+    "doc_id": "106606158",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we wish to inform you that the Cmde A Vinith, IN (Retd.) has been appointed as the Executive Director (ED), GRSE w.e.f. 26 May 2026.The detailed disclosure and brief profile is enclos",
+    "doc_id": "106641677",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we wish to inform you that the Cmde Sreekumar Srinivasan, IN (Retd.) has been appointed as the Chief General Manager (Technical), GRSE w.e.f. 27 May 2026.The detailed disclosure and b",
+    "doc_id": "106643318",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR), Reg 2015 - Imposition of Fine by BSE",
+    "doc_id": "106647448",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656133",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106658799",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015, we are pleased to inform that the Department of Public Enterprises, Ministry of Finance, Government of India, has approved Navratna Status to Garden Reach Shipbuilders & Engineers Limited vide its Office Memorandum PD-26/0003/2025-PD-(14508) dated 19 Jun 2026.This is a significant milestone for G",
+    "doc_id": "106668663",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we wish to inform you that GRSE participated in the tender for supply of 15 TON Electric Bollard Pull Tug issued by Shyama Prasad Mukherjee Port, Kolkata (SMPK).SMPK Opened the bid on",
+    "doc_id": "106671003",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we wish to inform you that the Competent Authority has approved promotion of the following officers to the grade of Chief General Manager and General Manager.The detailed list of the ",
+    "doc_id": "106681771",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the SEBI Listing Regulations ), we wish to inform you that the Shri Sanjay Sarkar has been appointed as the General Manager, GRSE w.e.f. 01 Jul 2026.The detailed disclosure has been enclosed.",
+    "doc_id": "106681792",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — This has reference to our letter No. SECY/GRSE/BD-69/CA/16/26-27 dated 16th July 2026 on the subject matter of Intimation of Date of Board Meeting to, inter alia, consider and approve, Unaudited Financial Results for the quarter ended 30th June, 2026.In terms of Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith the followin",
+    "doc_id": "106715143",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release Performance Review of Q1 FY27 \".",
+    "doc_id": "106715481",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Awarding of order(s)/contract(s) — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has received the Notification of Award on 30 Jul 2026 for Construction of Four (4) Platform Supply Vessels for Oil and Natural Gas Corporation Limited (ONGC) at a total value of Rs. 1032.0",
+    "doc_id": "106717212",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has received the Letter of Intent (LOI) for construction of One 15 T Bollard Pull Electric Battery Propulsion Tug including installation of shore charging infrastructure for KDS, SMPA from",
+    "doc_id": "106723409",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we wish to inform you that the Company is undertaking capacity expansion initiatives at Raichak, Timber Pond facility -Shalimar and Damodar facility Khidderpore Docks to strengthen its indigenous shipbuilding capabi",
+    "doc_id": "106753852",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Bagging/Receiving of orders/contracts — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has received order from West Bengal Tourism Development Corporation Limited (WBTDCL) on 24 Aug 2026 for Procurement of two (02) nos. 100Pax Electric Ferry at a contract price of Rs.45.02 c",
+    "doc_id": "106754091",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — 1. In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that, the Company has entered into the following Memorandum of Understandings (MoUs): (a) Memorandum of Understanding (MoU) with DNV (Det Norske Veritas), a globally recognized Maritime organization to ",
+    "doc_id": "106767401",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — This disclosure is in continuation to the disclosure filed by the Company on 24 Aug 2026 regarding Capacity Expansion through three new facilities including Raichak.In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we wish to inform that the Board of Directors of t",
+    "doc_id": "106786507",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — Pursuant to Regulation 30 of SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015, we hereby informed that the Comptroller & Auditor General of India vide its letter No./CA. V/ COY/CENTRAL GOVERNMENT,GRSE(1)/ 627 dated 08 Sep 2026 has appointed M/s. S K Agrawal and Co., Chartered Accountants LLP, Kolkata as Statutory Auditor for the Company, u/s 139(5) of the Companies Act, 2013, ",
+    "doc_id": "106793300",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106808409",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106820224",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106839559",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — In continuance of our earlier letter no. GRSE/BD-69/CA/14/25-26 dated 22 May 2025 on the subject matter GRSE become L1 to NGC Project and in terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, we wish to inform you that the Company has signed a contract with the Indian ",
+    "doc_id": "106839809",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Bagging/Receiving of orders/contracts — In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Company has signed a contract on 02 Nov 2026 for Construction of Five (5) Next Generation Corvettes (NGCs) with the Indian Navy in New Delhi at a total value of Rs.32,000 Crore.The details of the ",
+    "doc_id": "106839973",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — Garden Reach Shipbuilders & Engineers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855090",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"Press Release Performance Review of Q2 & H1 FY27 - GRSE Strengthens Financial Performance, Registers Impressive Growth in Q2 & H1 FY27\".",
+    "doc_id": "106855415",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR), Reg 2015 - Imposition of Fines by NSE and BSE",
+    "doc_id": "106873372",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Garden Reach Shipbuilders & Engineers (GRSE) is a government-owned Navratna shipyard in Kolkata. It builds warships for the Indian Navy and Coast Guard: frigates, anti-submarine shallow water craft, offshore patrol vessels and now corvettes. It also builds research vessels, ferries and commercial ships for domestic and export customers. Smaller engineering verticals make portable steel (Bailey) bridges, deck machinery, diesel engines and 30mm naval guns, and it does ship repair. The documents give no revenue split by segment. They give an order book split: as of 30 Sep 2026 shipbuilding was about 96% of the order book, with defence about 70% and non-defence about 29%. Revenue from operations was ₹7,002 crore in FY26 and ₹7,657 crore over the last four quarters.",
+  "new": [
+   {
+    "name": "Next Generation Corvette (NGC) contract",
+    "kind": "order",
+    "what": "GRSE signed a contract with the Indian Navy on 2 Nov 2026 to build five Next Generation Corvettes. The contract is worth about ₹32,000 crore and runs about nine years. It is more than four times trailing sales and lifted the order book from about ₹12,978 crore to about ₹44,846 crore. Pre-production work (design and procurement) has started. About 7.5% of project cost is expected to be booked as revenue from FY28, and revenue is to pick up substantially by FY29.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "L1 declared in 2025 (filing dated 22 May 2025 referenced); contract signed 2 Nov 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 32308,
+     "order_value_cr": 32000,
+     "capex_cr": null,
+     "target": "revenue recognition, of course, in a moderate way, would commence from financial year '28; about 7.5% of project cost in the pre-production phase; by FY29 the revenue contribution from the NGC would pick up substantially",
+     "market": null
+    },
+    "numbers_note": "Contract value is stated as ₹32,000 crore (F044) and 'plus ₹32,000 crores' (T1). The outstanding NGC order book is given as ₹32,308 crore in T1. Earlier calls cited about ₹33,000 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management guides about 7.5% of the ₹32,000 crore value, roughly ₹2,400 crore, in FY28, which is already about 31% of trailing sales of ₹7,657 crore. The contract also averages roughly ₹3,400–3,500 crore a year over its roughly nine-year life.",
+    "earnings_effect": "Management says the margins are adequate and similar to the profitable anti-submarine craft project, even though the contract was won in competitive bidding. In the early design phase, revenue is modest while fixed costs continue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In addition, the much-awaited order for the Next Generation Corvettes (NGC) was received and the contract was signed on 2nd of November and the order value of this particular contract is to the tune of plus ₹32,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, revenue recognition, of course, in a moderate way, would commence from financial year '28."
+     },
+     {
+      "doc": "T1",
+      "quote": "all I can say is that the margins are adequate and akin to the Anti-Submarine Shallow Water Craft project, which is a profitable project."
+     }
+    ],
+    "watch": "Management itself expects a revenue trough after the peak years FY26–27, before NGC construction revenue builds, and the NGC timing has already slipped several times."
+   },
+   {
+    "name": "Domestic commercial shipbuilding for state-owned companies (ONGC platform supply vessels)",
+    "kind": "customer_class",
+    "what": "The government has pooled the ship demand of state-owned companies such as ONGC. GRSE won the first order placed through that process: four platform supply vessels for ONGC worth ₹1,032 crore, to be delivered within 48 months. Management expects more tenders for container ships and platform supply vessels. It also bids for larger ships such as MR tankers and VLGCs through partner shipyards.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Notification of Award received 30 Jul 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 984,
+     "order_value_cr": 1032.07,
+     "capex_cr": null,
+     "target": "container ships and PSVs is what we expect in the second half",
+     "market": "aggregated demand of about 437 vessels per T1 (earlier cited as 207 platforms, valued very conservatively at plus ₹1 lakh crore, in T4)"
+    },
+    "numbers_note": "The ₹1,032.07 crore value includes GST. The order book figure of ₹984 crore is from T1.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,032 crore spread over 48 months is about ₹260 crore a year, roughly 3% of trailing sales of ₹7,657 crore. Further wins against the 437-vessel aggregated demand are not sized in the documents.",
+    "earnings_effect": "Not stated for this order. Management says it will no longer take commercial orders at low margins, although some earlier entry orders were taken at thin or subsidised margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have won the first order through the segregation initiative of Government. That was the platform supply vessel where we won an order from ONGC for four PSVs."
+     },
+     {
+      "doc": "F033",
+      "quote": "the Company has received the Notification of Award (NOA) on 30 Jul 2026 for ‘Construction of Four (4) Platform Supply Vessels’ for Oil and Natural Gas Corporation Limited (ONGC) at a total value of ₹1032.07 Crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Ministry of Port, Shipping and Waterways have aggregated these demands and they come to a staggering figure of about 437 as of now."
+     }
+    ],
+    "watch": "Competition in commercial shipbuilding is wider than in defence, and GRSE cannot yet build large commercial hulls in its own yard."
+   },
+   {
+    "name": "Electric and green small craft (electric tug, electric ferries, water metros)",
+    "kind": "product",
+    "what": "GRSE is building 13 hybrid ferries for the West Bengal transport department. In August 2026 it won two 100-passenger electric ferries for West Bengal Tourism (₹45 crore) and a battery-electric tug for Syama Prasad Mookerjee Port (about ₹38 crore). It is pitching to several states for water metro fleets, which management sizes at about ₹1,500 crore across five states.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Hybrid ferry project under way since FY26; tug and tourism ferry orders received in Aug 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 250,
+     "order_value_cr": 82.96,
+     "capex_cr": null,
+     "target": null,
+     "market": "around ₹200 to 300 crore per water metro; about ₹1,500 crore if five states proceed"
+    },
+    "numbers_note": "The order value is the sum of the tourism ferries (₹45.02 crore) and the tug (₹37.94 crore including GST). The order book adds T1's ₹170 crore for the old ferry order and ₹80 crore for the tug and tourism ferries. T1 refers to '200 passenger electric ferries', but the filing (F036) says two 100-passenger ferries.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the full ₹1,500 crore water-metro market spread over several years would be a small fraction of ₹7,657 crore of annual sales. Current orders total under ₹300 crore.",
+    "earnings_effect": "The first electric ferry project was taken at a subsidised margin to gain entry. No margin is stated for the new orders.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "If for five states, let us say, going for this, the order value could be to the tune of around ₹1,500 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "Because our ferry that we have provided to the government of West Bengal is the largest and the fastest fully electric ferry in the country."
+     }
+    ],
+    "watch": "These are small, low-value platforms whose margins have historically been thin."
+   },
+   {
+    "name": "Commercial export ships for a European client (12 multipurpose vessels)",
+    "kind": "geography",
+    "what": "GRSE is building 12 multipurpose vessels for a German client. The order was expanded from four to eight and then to twelve ships, with deliveries running into FY29. Management says other European shipowners are approaching Indian yards. It is, however, not taking new export orders for now because domestic demand is large.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial shipbuilding started about four years before Nov 2025; the order reached 12 ships by Nov 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1253,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "FY26 export revenue was over ₹270 crore (T3), but that figure includes other exports such as the bridges.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,253 crore remaining, executed through FY29, is roughly ₹400–500 crore a year, about 5–6% of sales now and lower as the project winds down. Management is not taking new export orders for now.",
+    "earnings_effect": "Management said the first conventional commercial ships were taken on thin margins to gain entry.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Multi-purpose vessel project, ₹1,253 crores."
+     },
+     {
+      "doc": "T5",
+      "quote": "So, for the first projects for conventional ships, we're doing with thin margins."
+     },
+     {
+      "doc": "T2",
+      "quote": "but right now, we are not taking any export order considering that there are huge opportunities available within India."
+     }
+    ],
+    "watch": "The order is low-margin, and the stated pause on new export orders limits any follow-on."
+   },
+   {
+    "name": "New shipyard capacity (Raichak greenfield, Timber Pond and Howrah brownfield, west coast facility)",
+    "kind": "capacity",
+    "what": "Existing capacity rises from 28 to 32 concurrent platforms by end-2026. Beyond its current site, GRSE is redeveloping two leased Kolkata port facilities: Timber Pond, with a 130m dry dock, for about ₹100 crore, and a Howrah facility for about ₹70 crore. It is also building a greenfield yard at Raichak with a 200m dry dock able to build commercial ships of about 60,000 DWT. A west coast 'total ship solution' facility is planned. The large yards take 3.5–4 years and would let GRSE build large commercial vessels it cannot build today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Foundation laid for the brownfield projects Aug 2026; board approvals by Sep–Nov 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3070,
+     "target": "Both the major projects that is the Raichak project and the plant what we have in the west coast are expected to take about 3.5 to 4 years for completion.",
+     "market": null
+    },
+    "numbers_note": "₹3,070 crore follows T1: Raichak ₹2,900 crore plus ₹100 crore plus ₹70 crore. The August filing (F035) gave Raichak as ₹2,500 crore, for a total of ₹2,670 crore. The west coast facility was cited at about ₹2,000 crore in T2 and is excluded.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or output target for the new yards. They will not be complete within about three years.",
+    "earnings_effect": "This is an investment phase. Government schemes offer up to 50% subsidy for cluster greenfield yards, but management says these projects are not part of the clusters.",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "with capital expenditure cost of ₹2500 crore, ₹100 crore and ₹70 crore, respectively, aggregating to ₹2670 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "This facility would cater for a 200-meter dry dock with associated slipways and ship launch pads, and would be able to cater for commercial ships to the tune of about 60,000 DWT."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, on the western seaboard, we are setting up a full-fledged total ship solution facility."
+     }
+    ],
+    "watch": "The Raichak cost estimate has risen from ₹2,200 crore to ₹2,500 crore to ₹2,900 crore across documents, and a greenfield yard takes 3–5 years."
+   },
+   {
+    "name": "30mm Naval Surface Gun (weapons)",
+    "kind": "product",
+    "what": "GRSE developed a 30mm naval surface gun with a foreign collaborator, and about 10 Indian firms make components. This is the gun's first induction into the Navy. It holds orders for 17 guns from the Indian Navy, to be completed by mid-2027, and is in talks with the Coast Guard for 49 more. It has rights to export the gun.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "About a year and a half before Feb 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 219,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect the contract to be concluded by mid of this year (49 Coast Guard guns)",
+     "market": "10 plus 7 plus 49 guns in the basket"
+    },
+    "numbers_note": "The ₹219 crore order book figure is from T2 (August 2026).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The stated order book is ₹219 crore against ₹7,657 crore of sales. The 49-gun Coast Guard opportunity carries no stated value.",
+    "earnings_effect": "Management describes the margins as healthy.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Here the margins are good. Margins are, let us say, healthy margins are there. Currently we got order for 17 guns and all from the Indian Navy."
+     },
+     {
+      "doc": "T2",
+      "quote": "the naval vessel gun ₹219 crore the bailey bridge is ₹158 crore"
+     }
+    ],
+    "watch": "The 49-gun Coast Guard contract expected by mid-2026 is not reported as signed in later documents."
+   },
+   {
+    "name": "Ship repair, including foreign refits",
+    "kind": "business_line",
+    "what": "GRSE has been testing ship repair and now plans to take larger repair orders to raise margins. Examples include a ₹33 crore refit of a Seychelles Coast Guard ship for the Ministry of External Affairs and an export repair for Mauritius.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started as testing over a couple of years before Feb 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 96,
+     "order_value_cr": 33,
+     "capex_cr": null,
+     "target": "We will take on ship repair orders also in a bigger way than what we are currently doing to push up our margins and revenue.",
+     "market": null
+    },
+    "numbers_note": "The ₹96 crore order book is from T2 (August 2026).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A repair order book of ₹96 crore is about 1% of annual sales, and the documents give no growth target.",
+    "earnings_effect": "Management says ship repair margins are high.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We will take on ship repair orders also in a bigger way than what we are currently doing to push up our margins and revenue."
+     }
+    ],
+    "watch": "It remains about 1% of the order book with no stated plan to scale it."
+   },
+   {
+    "name": "Unmanned and autonomous vessels",
+    "kind": "technology",
+    "what": "GRSE has developed prototype unmanned surface and underwater vessels and supplied one to a DRDO laboratory. It is taking part in Navy autonomous-platform projects. It signed an MoU with Kalyani Strategic Systems for unmanned platforms and advanced naval systems.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Started about three and a half years before May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the next three to five years, we see the gathering for the momentum",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, orders or market size for this.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have successfully developed both the subsurface and the surface versions, and just to inform you that one of our products has been supplied to, provided to one of the DRDO organizations."
+     },
+     {
+      "doc": "F013",
+      "quote": "This MoU was signed to jointly develop and promote indigenous solutions for advanced naval systems, unmanned platforms, and other strategic maritime capabilities for domestic and global markets."
+     }
+    ],
+    "watch": "There are only prototypes so far and no production order."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "Construction of five Next Generation Corvettes, to be completed within 9 years 4 months",
+    "customer": "Indian Navy",
+    "value_cr": 32000,
+    "new_segment": false,
+    "doc": "F044",
+    "quote": "the Company has signed a contract on 02 Nov 2026 for ‘Construction of Five (5) Next Generation Corvettes (NGCs)’ with the Indian Navy in New Delhi at a total value of ₹32,000 Crore."
+   },
+   {
+    "date": "2026-07-30",
+    "what": "Construction of four platform supply vessels within 48 months; the first order won through the government's pooled demand from state-owned companies",
+    "customer": "Oil and Natural Gas Corporation Limited (ONGC)",
+    "value_cr": 1032.07,
+    "new_segment": true,
+    "doc": "F033",
+    "quote": "the Company has received the Notification of Award (NOA) on 30 Jul 2026 for ‘Construction of Four (4) Platform Supply Vessels’ for Oil and Natural Gas Corporation Limited (ONGC) at a total value of ₹1032.07 Crore."
+   },
+   {
+    "date": "2026-08-24",
+    "what": "Two 100-passenger electric ferries",
+    "customer": "West Bengal Tourism Development Corporation Limited",
+    "value_cr": 45.02,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "the Company has received order from West Bengal Tourism Development Corporation Limited (WBTDCL) on 24 Aug 2026 for ‘Procurement of two (02) nos. 100Pax Electric Ferry’ at a contract price of ₹45.02 crore."
+   },
+   {
+    "date": "2026-08-03",
+    "what": "Letter of intent for a 15-tonne bollard pull battery-electric tug with shore charging infrastructure",
+    "customer": "Syama Prasad Mookerjee Port, Kolkata",
+    "value_cr": 37.94,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "the Company has received the Letter of Intent (LOI) for construction of ‘One 15 T Bollard Pull Electric Battery Propulsion Tug including installation of shore charging infrastructure for KDS, SMPA’ from Syama Prasad Mookerjee Port at a total value of ₹37,94,48,131/- (including GST and Taxes) on 03 Aug 2026."
+   },
+   {
+    "date": "2026-02-07",
+    "what": "Second refit of the Seychelles Coast Guard ship PS Zoroaster",
+    "customer": "Ministry of External Affairs, Government of India",
+    "value_cr": 33,
+    "new_segment": false,
+    "doc": "F009",
+    "quote": "the Company has signed Contract with Ministry of External Affairs (MEA), Government of India for the 2nd refit of Seychelles Coast Guard Ship PS Zoroaster at a total value of approx. ₹ 33 Crore (excl. GST)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 44846,
+   "as_of": "2026-11-19 (₹12,977.93 crore as of 30 Sep 2026 plus the NGC contract)",
+   "doc": "T1",
+   "quote": "as on 30th September, our order book stood at ₹12,977.93 crores and with the Next Generation Corvette contract, the current order book value is about ₹44,846 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-09",
+    "kind": "mou",
+    "with": "Hindustan Shipyard Limited (HSL)",
+    "what": "Consortium to bid in a Shipping Corporation of India tender; management also cites it as a route to bid for the Landing Platform Dock project",
+    "opens": "Access to a dock large enough for ships GRSE cannot build in Kolkata",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "This MoU was signed in order to form a Consortium for submitting a bid in accordance with the terms and conditions of the tender issued by the Shipping Corporation of India Limited (SCI)."
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "technology_tie_up",
+    "with": "Damen Technical Cooperation B.V., Netherlands",
+    "what": "Technical and business collaboration on dredgers",
+    "opens": "Design and construction of trailing suction hopper and water injection dredgers for Indian customers",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "MoU with Damen Technical Cooperation B.V., Netherlands, for establishing a technical and business collaboration framework to explore the design and construction of dredgers for Indian customers."
+   },
+   {
+    "date": "2026-09-03",
+    "kind": "mou",
+    "with": "DNV (Det Norske Veritas)",
+    "what": "Cooperation on classification, certification and technical assurance",
+    "opens": "Expertise in warship design, shipbuilding and marine engineering",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "Memorandum of Understanding (MoU) with DNV (Det Norske Veritas), a globally recognized Maritime organization to establish expertise in warship design, shipbuilding and marine engineering"
+   },
+   {
+    "date": "2026-03-05",
+    "kind": "mou",
+    "with": "Kalyani Strategic Systems Limited",
+    "what": "Joint development of naval systems and unmanned platforms",
+    "opens": "Unmanned platforms and advanced naval systems for domestic and global markets",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "This MoU was signed to jointly develop and promote indigenous solutions for advanced naval systems, unmanned platforms, and other strategic maritime capabilities for domestic and global markets."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "mou",
+    "with": "K2 Cranes & Components Pvt Ltd",
+    "what": "Design, development and manufacture of cranes",
+    "opens": "Marine, defence and shipyard cranes as a new engineering product line",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "This MoU was signed for the design, development, and manufacture of marine, defence and shipyard cranes and associated equipment."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Swan Defence",
+    "what": "Live MoU to bid for and execute large platforms",
+    "opens": "Commercial vessels over 250m that GRSE cannot build in its own yards",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Having said that, yes, we have live MOU with Swan Defence. The intent of this MOU was for bidding and executing large platforms, the platforms which we cannot handle at our premises."
+   },
+   {
+    "date": "2025-11-14",
+    "kind": "mou",
+    "with": "Andhra Pradesh Maritime Board",
+    "what": "Non-binding MoU for a greenfield shipyard in Andhra Pradesh; management later said it backtracked after choosing other locations",
+    "opens": "Was meant to open a greenfield yard site; no longer pursued per T4",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "GRSE has entered a MoU with Andhra Pradesh Martime Board, Govt. of Andhra Pradesh for the Mutual Cooperation to facilitate the project (setting up of a Green Field Shipyard) in the state of Andhra Pradesh on 14 Nov 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Large naval and Coast Guard tender pipeline: bids already closed for about ₹25,000 crore, plus live tenders for P-17 Bravo frigates, Landing Platform Docks and mine countermeasure vessels",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "on the warship building segment, which itself the orders, the RFPs currently closed and live put together alone comes to about ₹1,72,000 crores approximately."
+   },
+   {
+    "condition": "Government pooling of commercial ship demand from state-owned companies",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Ministry of Port, Shipping and Waterways have aggregated these demands and they come to a staggering figure of about 437 as of now."
+   },
+   {
+    "condition": "Government shipbuilding support schemes worth about ₹69,000 crore: financial assistance, credit notes, interest incentives and shipbuilding clusters",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And these expansion plans are also based on the various schemes initiated and promulgated by the Government of India by way of the Shipbuilding Revitalization Plan, which as you are aware is to the tune of about ₹69,000 crores."
+   },
+   {
+    "condition": "All orders are now won in competition, against a widening field of public and private yards",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Now every order, every, I repeat, every order is on competition, except what we work and get from the foreign clients."
+   },
+   {
+    "condition": "Higher commodity costs and minor delays in inputs such as steel and industrial gas; management says existing fixed-price contracts limit the impact",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Yes, there is a deviation or the escalation with respect to the cost of commodities there has been an impact."
+   }
+  ],
+  "summary": "The biggest new development is the ₹32,000 crore Next Generation Corvette contract signed in November 2026. It is over four times trailing sales of ₹7,657 crore and lifted the order book to about ₹44,846 crore. Management guides moderate revenue from it from FY28, about 7.5% of value or roughly ₹2,400 crore, and substantial revenue from FY29, at margins similar to its profitable anti-submarine craft project. Beyond defence, GRSE is moving into domestic commercial shipbuilding: its first pooled-demand order, four ONGC platform supply vessels worth ₹1,032 crore, is worth roughly 3% of sales a year. Smaller electric ferry and tug orders, an export multipurpose-vessel project, 30mm naval guns and ship repair each stay well under 5% of sales. It is spending roughly ₹3,070 crore on new and redeveloped yards, including a Raichak yard for ships up to about 60,000 DWT, to make large commercial ships it cannot build today, but these take 3.5–4 years. Growth has slowed to 9% in Q2 FY27, and management expects a revenue trough after peak years FY26–27 as legacy frigate and anti-submarine projects finish before NGC construction ramps. Further growth depends on winning competitively bid tenders such as P-17 Bravo, whose contract is expected only around Q4 FY28.",
+  "nothing_new_because": null
+ }
+}

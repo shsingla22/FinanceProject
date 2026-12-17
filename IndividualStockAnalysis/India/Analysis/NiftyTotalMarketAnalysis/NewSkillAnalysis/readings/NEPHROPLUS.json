@@ -1,0 +1,753 @@
+{
+ "symbol": "NEPHROPLUS",
+ "stamp": "2f39f944f39d19705e87eb71b8402487",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:31",
+ "usage": {
+  "input": 149655,
+  "output": 14896,
+  "seconds": 116
+ },
+ "cost_usd": 0.89654,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1111.0,
+   "sales_prev_ttm_cr": 890.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 303.0,
+   "sales_growth_latest_quarter": 0.23170731707317072,
+   "opm_pct": 21.0,
+   "industry": "Healthcare Service Provider",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 705
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856916",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749781",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643605",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539292",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842488",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737214",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474171",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106474183",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106487992",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'we would like to inform that pursuant to the listing of equity shares of the Company on the recognized Stock Exchanges namely BSE Limited and National Stock Exchange of India Limited, the CIN of the Company has been changed from U85100TG2009PLC066359 to L85100TG2009PLC066359 by the Ministry of Corporate Affairs.'.",
+    "doc_id": "106498425",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106508737",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Nephrocare Health Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528982",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106528997",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Please find attached herewith Press Release of the Financial Results for the quarter ended 31st December 2025.\".",
+    "doc_id": "106529003",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Nephrocare Health Services Limited has informed the Exchange and attached herewith presentation being made to Investor/ Analyst on the financial results for the quarter and nine months ended 31st December, 2025.",
+    "doc_id": "106529008",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Agreements — Agreements",
+    "doc_id": "106531555",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — New Tax Litigation(s) filed by the Company",
+    "doc_id": "106578504",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Appointment — Nephrocare Health Services Limited has informed the Exchange of Designation of Mr. Prashant Vinodkumar Goenka, Chief Financial Officer as the Chief Risk Officer of the company w.e.f. April, 03, 2026 in addition to his existing responsibilities as per SEBI Listing Regulations.",
+    "doc_id": "106579092",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Agreements — Agreements",
+    "doc_id": "106619015",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Nephrocare Health Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629836",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Please find attached herewith Press Release for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106629990",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of M/s. BDO India LLP as Internal Auditor of the company.",
+    "doc_id": "106630131",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Agreements — Agreements",
+    "doc_id": "106642200",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Disclosure of material issue — Nephrocare Health Services Limited has informed that Nephrocare Health Services International Pte. Ltd, overseas wholly owned subsidiary of the Company has incorporated a new overseas wholly owned subsidiary as per the disclosure enclosed herewith",
+    "doc_id": "106642442",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Agreements — Agreements",
+    "doc_id": "106655017",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106659565",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — With reference to our letter dated May 26, 2026, please note that the Company's participation in the Analyst / Institutional Investor Meetings (HSBC Singapore Conference) scheduled on June 18 and 19, 2026 stands cancelled due to unavoidable circumstances.",
+    "doc_id": "106665996",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106670902",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Agreements — Agreements",
+    "doc_id": "106674441",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700501",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Nephrocare Health Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737081",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release for unaudited financial results for quarter ended June 30, 2026.\".",
+    "doc_id": "106737338",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Disclosure of material issue — Nephrocare Health Services Limited has informed regarding Disclosure of material issue regarding Clarification to disclosure under Reg 30 dated May 26, 2026 regarding incorporation of Nephrocare Services Kazakhstan LLP.",
+    "doc_id": "106740118",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Agreements — Agreements",
+    "doc_id": "106740929",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Agreements — Agreements",
+    "doc_id": "106746772",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Tax demand pursuant to tax audit.",
+    "doc_id": "106762989",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Agreements — Acquisition of 100% participatory interest in Dialysis Center Almaty LLP, Kazakhstan",
+    "doc_id": "106765315",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Agreements — Agreements",
+    "doc_id": "106780045",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Other Restructuring — Other Restructuring - Rationalisation and Consolidation of Company''s Step-down Subsidiaries in the Philippines as per the disclosure annexed herewith.",
+    "doc_id": "106784528",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Agreements — Agreements",
+    "doc_id": "106830998",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106840764",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Nephrocare Health Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842348",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Nephrocare Health Services Limited, Asia s largest dialysisnetwork under the brand NephroPlus announced its Financial Results for second quarterand half year ended 30th September 2026.\".",
+    "doc_id": "106842388",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106874775",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106883463",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nephrocare Health Services (brand NephroPlus) runs dialysis clinics. It describes itself as India's and Asia's largest dialysis network, with 570 clinics as of September 2026: 500 in India across 314 cities and 70 abroad in the Philippines, Uzbekistan, Kazakhstan, Saudi Arabia and Nepal. In India it works through three formats: captive units inside private hospitals on revenue share (291 clinics network-wide), public-private partnership (PPP) clinics in government hospitals (199) and standalone clinics (80). Payers are mostly government schemes and insurers, and 80% of patients use public insurance. In Q2 FY27, international operations made up about 47% of revenue: Philippines 34.5%, Uzbekistan 11% and others 1.5%. India was the remaining 53%. Sales for the last four quarters were ₹1,111 crore, with an adjusted EBITDA margin of about 23% in H1 FY27.",
+  "new": [
+   {
+    "name": "Kazakhstan entry (Almaty acquisition)",
+    "kind": "geography",
+    "what": "The company entered Kazakhstan, its sixth country, by buying 100% of 'Dialysis Center Almaty' LLP. This gave it 2 standalone clinics in Almaty with 34 machines and more than 1,200 monthly sessions. The plan is to integrate these clinics and then grow, including through further acquisitions. The August call had called the market 'too early to comment'; the November call reports it as entered.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Subsidiary incorporated May 26, 2026; purchase agreement signed September 1, 2026; entry reported in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 11.6,
+     "target": "Our focus is now to integrate the Almaty clinics and grow from there, including through acquisitions that meet our thresholds.",
+     "market": "Around 12,000 dialysis patients across 150 clinics, with universal coverage and prices of roughly $75 to $80 per treatment; two large players control about 60%-65% of the market"
+    },
+    "numbers_note": "The capex figure is the stated acquisition consideration of KZT 561.66 million (approx. ₹116.35 million = ₹11.6 crore), subject to downward adjustment.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Stated figures: about 1,200 sessions a month (about 14,400 a year) at $75-80 per treatment. At 85 per US$ that is roughly ₹9-10 crore a year, under 1% of ₹1,111 crore in sales. Growth beyond this depends on acquisitions the company has not yet announced.",
+    "earnings_effect": "Lower margins at first. Management says new geographies bring 'initial couple of years of suboptimal margins' and expects 'about a year to reach a steady state margins'. Spending on new country teams is part of why other expenses rose to 20% of revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kazakhstan is our newest market, entered this quarter through the acquisition of two clinics in Almaty. The country has around 12,000 dialysis patients across 150 clinics, with universal coverage and prices of roughly $75 to $80 per treatment."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect about a year to reach a steady state margins."
+     },
+     {
+      "doc": "F031",
+      "quote": "The aggregate consideration payable for the acquisition is KZT 561.66 million (Kazakhstani Tenge Five Hundred Sixty-One Million Six Hundred Sixty-Three Thousand Five Hundred Ten only) (Approx. ₹116.35 million)"
+     }
+    ],
+    "watch": "Two entrenched players hold about 60-65% of the market and there is no PPP route, so scaling depends on finding acquisitions that meet return thresholds."
+   },
+   {
+    "name": "Saudi Arabia JV and Ministry of Health dialysis tender",
+    "kind": "geography",
+    "what": "The company owns 51% of a Saudi joint venture with Tibbiyah, formed about two years ago. Its first clinic, at Riyadh Hospital, became operational in July 2026, and home dialysis has started in Riyadh and Jeddah with about 20 patients. The real prize is the Ministry of Health tender covering about 11,720 patients across four clusters. The company is one of 12 bidders that have technically qualified, and bids are due in February 2027. Earlier calls described the tender at the EOI/RFI stage; it has now been issued.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "JV formed about two years ago (2024); first clinic operational July 2026; tender bids due February 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "If we are able to secure a cluster, then we will grow further in the Saudi. Till the time the results of this tender is not out, we will stay in the investment phase in Saudi.",
+     "market": "MoH tender covering about 11,720 patients across four clusters; KSA dialysis market US$1,435mn (FY24) to US$3,214mn (FY29) at US$300 per treatment (F&S, per P1)"
+    },
+    "numbers_note": "Share of JV loss was ₹7.5 crore in H1 FY27, shown below EBITDA. The JV is equity-accounted, so its revenue does not appear in consolidated sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The outcome is binary: the company either wins a cluster or does not, and it cannot put a probability on winning. Even a win would show up as a single share-of-profit line rather than in consolidated sales unless the consolidation treatment changes.",
+    "earnings_effect": "Investment phase with losses (₹7.5 crore share of JV loss in H1 FY27). A win would need additional capex in FY28. Management says a win would 'more than recoup all the historical losses' and that Saudi is considerably more capex-heavy than India.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Saudi Arabia, our first clinic in Riyadh is now operational, and home dialysis has started in both Riyadh and Jeddah. The Ministry of Health tender has been issued, covering about 11,720 patients across four clusters."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have 51% share in the JV, and whatever contribution comes from this geography does not go through a line-by-line consolidation."
+     },
+     {
+      "doc": "T1",
+      "quote": "While we are doing everything we can to improve the chances of winning this tender, of winning a region, by no means we can assure you that we will be one of the winners in this process."
+     }
+    ],
+    "watch": "Twelve bidders, including the large global networks and Saudi hospital groups, are competing; a loss would mean exiting the market ('pack the bags and leave')."
+   },
+   {
+    "name": "Philippines roll-up network",
+    "kind": "geography",
+    "what": "The company entered the Philippines in 2020 and grows there mainly by buying single- or two-clinic operators in a fragmented market of about 900 clinics. It added 11 clinics this year, including 10 acquisitions in H1 FY27, to reach 55, and calls itself the second-largest network there. Greenfield openings are planned for the short to medium term. Filings show a steady flow of clinic purchases through December 2026.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Entered 2020; bulk of expansion in the last three years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 34.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We aspire to add about 40, 50 clinics in India every year and 10, 15 clinics in Philippines every year.",
+     "market": "Around 900 clinics with a long tail of 500-plus owned by individuals; market US$492mn (FY24) to US$1,361mn (FY29) per F&S in P1; price about US$111 per treatment"
+    },
+    "numbers_note": "The 34.5% share of Q2 FY27 revenue comes from the revenue split chart in P1. Capex per bed is stated as ₹40-45 lakh, with a 1-1.5 year payback (T3).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The Philippines is already 34.5% of revenue, and the company targets 10-15 more clinics a year in a market with a 500-plus clinic long tail.",
+    "earnings_effect": "Higher price point (about $111 per treatment against $22 in India), a 1-1.5 year payback per bed, and margin support from the India procurement platform. Acquisitions add goodwill amortisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Philippines, we crossed 55 clinics, adding 11 this year, including 10 acquisitions in the first half."
+     },
+     {
+      "doc": "T1",
+      "quote": "The market has around 900 clinics, with a long tail of 500-plus clinics owned by individuals running one or two clinics. That fragmentation gives us multi-year visibility for roll-ups, complemented by a greenfield strategy."
+     }
+    ],
+    "watch": "No further PhilHealth price increase is expected after the 58% rise in 2024, and competition from international and local players is growing."
+   },
+   {
+    "name": "GFR chronic kidney disease (CKD) care platform",
+    "kind": "business_line",
+    "what": "GFR is a platform to manage kidney disease patients earlier, before they need dialysis. It is in pilot, with select patients being onboarded for trials. In May 2026 the CEO had said no adjacencies were being explored, though the chairman then said he wanted to build a CKD prevention platform. It is now a stated focus.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pilot reported in the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "CKD affects close to 12.4 crore people in India; only about 7% are diagnosed (T3)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue model, target or investment figure for GFR.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "GFR, our CKD care platform, is in the pilot stage. We have begun on boarding select patients for trials."
+     }
+    ],
+    "watch": "The business model and monetisation are undisclosed; it may mainly act as a patient funnel for dialysis clinics rather than a revenue line."
+   },
+   {
+    "name": "Home and peritoneal dialysis push",
+    "kind": "product",
+    "what": "The company is piloting peritoneal dialysis in Punjab with nearly 50 patients and has started home haemodialysis in Saudi Arabia (about 10 home patients). The Saudi tender asks for 10-15% of volume to move to home care. Home dialysis existed before in India but was not a meaningful line.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "PD pilot and Saudi home dialysis reported in H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Saudi tender talks of 10% to 15% of volume moving to home care"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only patient counts are given (about 50 PD guests in Punjab and about 10 home patients in Saudi); there are no revenue figures.",
+    "earnings_effect": "Management says home services have a slightly higher operating margin than clinics but higher capex per patient, so returns are similar.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Clinically, we are piloting Peritoneal Dialysis in Punjab, with nearly 50 guests onboarded."
+     },
+     {
+      "doc": "T1",
+      "quote": "So hence the margin is higher. But when you net off from the return profile, the return profile is in the similar range for both of them."
+     }
+    ],
+    "watch": "The scale is tiny, and the Saudi home opportunity depends on winning the tender."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "New PPP contract for six dialysis clinics in Haryana",
+    "customer": "Haryana state government",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also secured a contract for six clinics in Haryana."
+   },
+   {
+    "date": null,
+    "what": "New PPP contract in Tamil Nadu, signed in Q1 FY27 and now being rolled out",
+    "customer": "Tamil Nadu state government",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "On public-private partnership, we deepened our footprints in Bihar this quarter and signed a new contract in Tamil Nadu."
+   },
+   {
+    "date": null,
+    "what": "Expansion of the Bihar PPP with new government centres, a major share of the India clinic additions in H1",
+    "customer": "Bihar state government",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In public-private partnership, Bihar continues to scale, and we are rolling out our Tamil Nadu contract as well."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-24",
+    "kind": "acquisition",
+    "with": "Curis Dialysis and Kidney Care Center",
+    "what": "Asset purchase of a dialysis center at Orion, Bataan, Philippines for PhP 151.6 million (about ₹23.1 crore at the 1.5248 INR/PHP rate in F032)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 23.1,
+    "doc": "F023",
+    "quote": "for a total consideration of PhP 151,600,000 (One Hundred Fifty-One Million Six Hundred Thousand Pesos Only)"
+   },
+   {
+    "date": "2026-05-12",
+    "kind": "acquisition",
+    "with": "Orani Hemodialysis Center Inc.",
+    "what": "Asset purchase of a dialysis center at Orani, Bataan, Philippines for PHP 89.6 million (about ₹13.7 crore at 1.5248)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 13.7,
+    "doc": "F013",
+    "quote": "PHP 89,600,000.00 (Eighty-Nine Million Six Hundred Thousand Pesos Only)"
+   },
+   {
+    "date": "2026-06-22",
+    "kind": "acquisition",
+    "with": "Pag-Asa Dialysis And Diagnostic Center",
+    "what": "Asset purchase of a dialysis center at Ipil, Zamboanga Sibugay, Philippines for PhP 80.64 million (about ₹12.3 crore at 1.5248)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 12.3,
+    "doc": "F022",
+    "quote": "for a total consideration of PhP 80,640,000 (Eighty Million Six Hundred Forty Thousand Pesos only)"
+   },
+   {
+    "date": "2026-09-01",
+    "kind": "acquisition",
+    "with": "Ms. Aizhan Slambekovna Zhambulova (seller of Dialysis Center Almaty LLP)",
+    "what": "Purchase of 100% of Dialysis Center Almaty LLP, Kazakhstan, for KZT 561.66 million (approx. ₹116.35 million)",
+    "opens": "Entry into Kazakhstan, a new country",
+    "value_cr": 11.6,
+    "doc": "F031",
+    "quote": "The aggregate consideration payable for the acquisition is KZT 561.66 million (Kazakhstani Tenge Five Hundred Sixty-One Million Six Hundred Sixty-Three Thousand Five Hundred Ten only) (Approx. ₹116.35 million)"
+   },
+   {
+    "date": "2026-08-17",
+    "kind": "acquisition",
+    "with": "Assumption Dialysis Center",
+    "what": "Asset purchase of a dialysis center at Abuyog, Leyte, Philippines for PhP 75 million (about ₹11.4 crore at 1.5248)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 11.4,
+    "doc": "F029",
+    "quote": "PhP 75,000,000 (Philippine Pesos Seventy-Five Million Only)"
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "acquisition",
+    "with": "Juan Nephro Dialysis Center",
+    "what": "Asset purchase of a dialysis center in Davao City, Philippines for PhP 71.8 million (about ₹10.9 crore at 1.5248)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 10.9,
+    "doc": "F028",
+    "quote": "with Juan Nephro Dialysis Center for the acquisition of identified assets relating to a dialysis center located in Davao City"
+   },
+   {
+    "date": "2026-09-14",
+    "kind": "acquisition",
+    "with": "Renal One Dialysis Corp.",
+    "what": "Asset purchase of a dialysis center at Plaridel, Bulacan, Philippines for PhP 67.2 million",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 10.25,
+    "doc": "F032",
+    "quote": "equivalent to approximately INR 10.25 crores, based on an exchange rate of 1 PHP = INR 1.5248"
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "acquisition",
+    "with": "Laurel Kidney Care Dialysis Centre Inc.",
+    "what": "Asset purchase of a dialysis center at Laurel, Batangas, Philippines for PHP 49.4 million (about ₹7.5 crore at 1.5248)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 7.5,
+    "doc": "F010",
+    "quote": "PHP 49,400,000 (Forty-Nine Million Four Hundred Thousand Pesos Only)"
+   },
+   {
+    "date": "2026-01-26",
+    "kind": "acquisition",
+    "with": "Dialysis Center of Cauayan Inc.",
+    "what": "Asset purchase of a dialysis center at Cauayan, Philippines for PHP 37.7 million (about ₹5.8 crore at 1.5248)",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 5.8,
+    "doc": "F005",
+    "quote": "a dialysis center located at Cauayan, Philippines, for a total consideration of PHP 37,721,600"
+   },
+   {
+    "date": "2026-05-26",
+    "kind": "acquisition",
+    "with": "Northern Mindanao Dialysis Clinic Inc.",
+    "what": "Asset purchase of a dialysis center at Cagayan De Oro City, Philippines for PHP 27.4 million",
+    "opens": "More clinics in the existing Philippines network",
+    "value_cr": 4.25,
+    "doc": "F017",
+    "quote": "a total consideration of PHP 27,400,000.00 (Philippine Pesos Twenty-Seven Million Four Hundred Thousand Only) (approximately INR 4.25 Crores)"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "More Indian state dialysis tenders are moving from lowest-price bidding to quality-and-cost-based selection (QCBS), following an NHSRC recommendation",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "tenders are now coming based on QCBS model, where NephroPlus probability of winning increases significantly."
+   },
+   {
+    "condition": "Indian dialysis is slowly shifting from hospital-run units to organised pure-play networks",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "In India, today, only 21% of the dialysis services market is served by Pure play dialysis networks."
+   },
+   {
+    "condition": "New domestic dialyzer manufacturing is keeping consumable prices stable or slightly lower",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Otherwise, I think it is a demand-supply case, and with India manufacturing increasing, the pricing should stabilize or have a little reduction."
+   },
+   {
+    "condition": "No further PhilHealth price increase is expected after the 2024 hike, so price-driven growth in revenue per treatment fades",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Harsh, we do not expect any price increase to be coming in there because this price also increased probably close to a decade, after close to a decade."
+   },
+   {
+    "condition": "Caps on trade margins for pharmaceuticals sold in Indian healthcare facilities; management sees little exposure",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "pharmacy products account for less than 1% of our overall revenue, and we do not make much margins on that small base."
+   }
+  ],
+  "summary": "NephroPlus is a dialysis network whose growth comes from adding clinics. What is genuinely new this year is geographic. It entered Kazakhstan by buying 2 Almaty clinics for about ₹11.6 crore; at the stated 1,200 sessions a month and $75-80 per treatment, that is under 1% of the ₹1,111 crore sales base. It also has a Saudi Arabia joint venture that now runs one clinic and home dialysis while bidding in a Ministry of Health tender for about 11,720 patients. That tender is binary, with 12 qualified bidders and bids due February 2027, and because the venture is equity-accounted it would not flow into consolidated sales. Smaller new initiatives, the GFR CKD-care pilot and a peritoneal dialysis pilot with about 50 patients, have no stated revenue or targets. The biggest growth engine is not new: the Philippines roll-up, already 34.5% of revenue, keeps adding clinics through acquisitions disclosed almost monthly. For earnings, the new markets are in an investment phase: other expenses rose to 20% of revenue, the Saudi joint venture lost ₹7.5 crore in H1, and adjusted EBITDA margin dipped to 23.0% from 23.8% in FY26. Management guides only to 15-20% revenue growth over 3-4 years, with margins 'in a healthy range'. Unproven are the Saudi tender outcome, the pace of scaling in Kazakhstan, and whether GFR becomes a business at all.",
+  "nothing_new_because": null
+ }
+}

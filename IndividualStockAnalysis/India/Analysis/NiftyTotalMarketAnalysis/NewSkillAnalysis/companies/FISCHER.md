@@ -208,6 +208,8 @@ From the documents:
 - *call of 13 Nov 2025* — “The delay and you know, the fast growth expansion internationally is a little slow, because we are still waiting for regulatory where we have applied for, and we are waiting for individual country regulatory to come across.”
 - *call of 13 Nov 2025* — “The diagnostic imaging and medical technology landscape is becoming increasingly competitive with global majors, continuing to dominate the high-end segment through the legacy systems”
 
+**Across the industry** (Medical Equipment & Supplies): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

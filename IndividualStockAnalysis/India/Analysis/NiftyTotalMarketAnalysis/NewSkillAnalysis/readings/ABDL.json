@@ -1,0 +1,1367 @@
+{
+ "symbol": "ABDL",
+ "stamp": "f3399904765afa96399a380c551fb668",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:20:03",
+ "usage": {
+  "input": 184123,
+  "output": 15358,
+  "seconds": 120
+ },
+ "cost_usd": 1.043652,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4137.0,
+   "sales_prev_ttm_cr": 3808.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1148.0,
+   "sales_growth_latest_quarter": 0.1595959595959595,
+   "opm_pct": 12.0,
+   "industry": "Breweries & Distilleries",
+   "broad_industry": "Beverages",
+   "market_value_rank": 372
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844792",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719164",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634513",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520288",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106436772",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831072",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708740",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release Powerhouse Ranveer Singh unveils RANGEELA Vodka\".",
+    "doc_id": "106436302",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"ABD Expands India s FIRST WINTER WHISKY to New Territories.\".",
+    "doc_id": "106441118",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Writ Petition",
+    "doc_id": "106449583",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Press Release — a press release dated November 28, 2025, titled \"ABD Maestro Expands Presence at Ospree Duty Free, Mumbai with its Super-Premium Portfolio\".",
+    "doc_id": "106456470",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Press Release — a press release dated December 01, 2025, titled \"ABD Maestro unveils YELLO Designer Whisky, a bold new fusion of Scotch and Indian Malts.\".",
+    "doc_id": "106457844",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"ABD Maestro launches AODH IRISH Whiskey, entering one of the fastest growing segments in India\".",
+    "doc_id": "106480712",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Press Release - Scotch Whisky Veteran Martin Leonard Appointed to Advise Allied Blenders and Distillers on Single Malt Foray\".",
+    "doc_id": "106491329",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Acquisition of Assets relating to a Distillery cum Bottling Facility.",
+    "doc_id": "106498941",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates- Grant of Options under the ABD Employee Stock Option Scheme.",
+    "doc_id": "106506348",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Allied Blenders and Distillers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511809",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release Q3 FY 2025-26 Results\".",
+    "doc_id": "106511838",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Change of Chief Financial Officer of the Company",
+    "doc_id": "106511899",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Resignation — Relinquishment of Jayant Manmadkar as Chief Financial Officer of the company w.e.f. February 01, 2026.",
+    "doc_id": "106511900",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Mr. Ramakrishnan Ramaswamy as Chief Financial Officer of the company w.e.f. February 02, 2026.",
+    "doc_id": "106511901",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Management — Change of Chief Financial Officer of the Company",
+    "doc_id": "106511902",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — Allied Blenders and Distillers Strengthens Financial Leadership to Accelerate Growth and Capital Excellence",
+    "doc_id": "106511903",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Acquisition — Additional Capital Contribution/Financial Assistance",
+    "doc_id": "106511943",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Tax Litigation",
+    "doc_id": "106514749",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"ABD Maestro makes an exceptional Luxury debut with The Collective Limited Edition 34-Year-Old Single Malt.\".",
+    "doc_id": "106520858",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\") Update on Suit",
+    "doc_id": "106522400",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106548271",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Appointment — Appointment of Mr Uday Rao - Marketing Director and SMP of the Company w.e.f. March 04, 2026.",
+    "doc_id": "106549631",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Resignation — Resignation of Ms Roshni Chatterjee - Marketing Director and SMP of the Company w.e.f. March 13, 2026.",
+    "doc_id": "106549632",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"ICONiQ White Whisky Makes History: World s Fastest Growing MillionaireSpirits Brand Crosses 10 Million Cases Milestone.\".",
+    "doc_id": "106563550",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Appointment — Appointment of Mr Amar Sinha as Managing Director Designate and Senior Management Personnel of the company w.e.f. April 02, 2026.",
+    "doc_id": "106578528",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Management — Appointment of Mr. Amar Sinha as Managing Director Designate and Senior Management Personnel",
+    "doc_id": "106578536",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Allied Blenders & Distillers Onboards Industry Stalwart Amar Sinha\".",
+    "doc_id": "106578577",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"ABD Maestro Continues to Expand Its Premium Gin Portfolio with the Launch of ZOYA PINK Mix Berries Gin.\".",
+    "doc_id": "106584481",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Appointment — Appointment of Dr. Pradipta Basu as Chief Marketing Officer and designated as Senior Management Personnel ( SMP ) of the Company w.e.f. April 15, 2026.",
+    "doc_id": "106590498",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Cessation — Cessation of Mr. Uday Rao as Senior Management Personnel of the Company w.e.f. April 15, 2026.",
+    "doc_id": "106590499",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Cessation — Cessation of Mr. Arvind Mohta as Senior Management Personnel of the Company w.e.f. April 15, 2026.",
+    "doc_id": "106590500",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"ABD Maestro Wins Distiller of the Year at the 15th Icons of Whisky India Awards 2026\".",
+    "doc_id": "106591149",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Action(s) taken or orders passed — Update on Tax Litigation",
+    "doc_id": "106592611",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Action(s) taken or orders passed — Update on Tax Litigation",
+    "doc_id": "106598046",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Action(s) taken or orders passed — Update on Tax Litigation",
+    "doc_id": "106598084",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release\".",
+    "doc_id": "106603621",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"ABD s Integrated Manufacturing Facility at Rangapur bags the Best Factory Award.\".",
+    "doc_id": "106609426",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — LOI- Andhra Pradesh",
+    "doc_id": "106611166",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Grant of options under ABD Employee Stock Option Scheme",
+    "doc_id": "106619417",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Allied Blenders and Distillers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623800",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106623802",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — convening of 18th Annual General Meeting on July 6, 2026",
+    "doc_id": "106623854",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release on Q4 -FY 26\".",
+    "doc_id": "106623862",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — 'RPT Disclosure for H2 FY26 in terms of Regulation 23(9) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106623864",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Annual Secretarial Compliance Report for the Year ended March 31, 2026",
+    "doc_id": "106634371",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106634443",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Cessation — Mr Alok Gupta -Managing Director of the company will step down as the Managing Director & KMP of the Company w.e.f. end of Business Hours on May 31, 2026.",
+    "doc_id": "106634444",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Appointment — Appointment of Mr. Amar Sinha (DIN: 01488890) as an Additional Director and Managing Director & KMP of the Company.",
+    "doc_id": "106634445",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — Change in the Managing Director and Key Managerial Personnel (KMP)",
+    "doc_id": "106634446",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Change in the Managing Director and Key Managerial Personnel (KMP)",
+    "doc_id": "106634447",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Incorporation of an Overseas Wholly owned Subsidiary",
+    "doc_id": "106634479",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Acquisition — Incorporation of an Overseas Wholly owned Subsidiary",
+    "doc_id": "106634480",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Management — Stepping down letter of Mr. Alok Gupta",
+    "doc_id": "106656311",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Resignation — Stepping down letter of Mr. Alok Gupta",
+    "doc_id": "106656312",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656313",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Dispute(s) impacting the Company",
+    "doc_id": "106657015",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Allied Blenders and Distillers Limited has informed the shareholders by giving Public Notice intimating that 18th Annual General Meeting of the Company will be held on Monday, July 06, 2026",
+    "doc_id": "106658663",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — Communication to Shareholders - Intimation of Tax Deduction on Dividend.",
+    "doc_id": "106658692",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Press Release — Press Release - ICONiQ White & Officer's Choice Shine in Millionaires' Club Rankings",
+    "doc_id": "106660655",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106662449",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — Company has dispatched letter providing the web-link, including the exact path, where completedetails of the Notice of the 18th AGM of the Company, Annual Report including BRSR for the Financial Year 2025-26",
+    "doc_id": "106663756",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Outcome of Board Meeting — Change in Key Managerial Personnel - Chief Revenue Officer",
+    "doc_id": "106667089",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Resignation — Change in Key Managerial Personnel - Chief Revenue Officer",
+    "doc_id": "106667090",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Appointment — Appointment of Mr. Monish Bhasin as the CRO and KMP as well as SMP of the Company,effective from July 1, 2026.",
+    "doc_id": "106667091",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Change in Management — Change in Key Managerial Personnel - Chief Revenue Officer",
+    "doc_id": "106667092",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106667124",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Litigation",
+    "doc_id": "106702479",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Allied Blenders and Distillers Limited has submitted to the Exchange, the Unaudited (Standalone & Consolidated) Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106708629",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Change in Management — change in SMP",
+    "doc_id": "106708643",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Appointment — Appointment of Mr Bikram Basu as the Group Chief Marketing and Innovation Officer and SMP of the Company w.e.f. August 01, 2026.",
+    "doc_id": "106708644",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Cessation — Cessation of Mr Pradipta Basu, Chief Marketing Officer as SMP of the Company w.e.f. July 31, 2026.",
+    "doc_id": "106708645",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"ABD Reports Steady Q1FY27 Performance as Premiumisation and Growth Investments Continue\".",
+    "doc_id": "106708728",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Management — Clarification regarding status of Senior Management Personnel",
+    "doc_id": "106712690",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Amalgamation/Merger — Update on Scheme of Amalgamation (merger by absorption) of Deccan Star Distilleries India Private Limited ( Transferor Company 1 ) and Sarthak Blenders & Bottlers Private Limited( Transferor Company 2 ) with and into Allied Blenders and Distillers Limited ( TransfereeCompany ) and their respective Shareholders",
+    "doc_id": "106722773",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Capacity addition — Capacity Expansion - Moradabad, Uttar Pradesh",
+    "doc_id": "106729493",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — ESG Rating by SES ESG Research Private Limited",
+    "doc_id": "106747060",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — India Ratings & Research upgrades ABD s rating by two notches to IND AA- with Stable Outlook",
+    "doc_id": "106749513",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"ABD Advances Global Ambition with Local Production Launch in Malaysia\".",
+    "doc_id": "106754019",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Grant of Options under the ABD Employee Stock Option Scheme.",
+    "doc_id": "106756201",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Press Release - Officer's Choice Blue reinvents with premium packaging, gets sharper with Badal Ke Toh Dekho \".",
+    "doc_id": "106763612",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ABDL -Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )- ESG Rating by NSE Sustainability Ratings and Analytics Ltd",
+    "doc_id": "106767771",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Product launch — Product Launch The Indian Edit",
+    "doc_id": "106778741",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — Product Launch The Indian Edit",
+    "doc_id": "106778744",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Capacity addition — Capacity Expansion",
+    "doc_id": "106779041",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Grant of licence",
+    "doc_id": "106780982",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — ESG Rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited",
+    "doc_id": "106786606",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Proposed Sale of Equity Shares by a Promoter in Open Market to achieve Minimum Public Shareholding",
+    "doc_id": "106787541",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Disclosure under Regulation 7(2)(b) of the Securities and Exchange Board of India (Prohibitionof Insider Trading) Regulations, 2015 as amended (\"SEBI Insider Trading Regulations\") -Continual Disclosure.",
+    "doc_id": "106791826",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Disclosure under Regulation 29(2) of the SEBI SAST Regulations",
+    "doc_id": "106791827",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106804815",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — Press Release - ABD Maestro Named Company of the Year 2026 at Spiritz Conclave & Achievers Awards 2026",
+    "doc_id": "106818078",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — Press Release - ABD commences Commercial Operations at Moradabad Bottling Facility",
+    "doc_id": "106821518",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — Press Release - ABD Commences Commercial Operations at Malt Distillery in Telangana.",
+    "doc_id": "106824363",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106825232",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Allied Blenders and Distillers Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106830986",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106831054",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Allied Blenders and Distillers Limited has approved inter alia, approving the re-appointment of Balaji Vishwanathan Swaminathan as an Independent Director for a second term of five consecutive years and the continuation of the directorship of Mr. Nasser M. Munjee as an Independent Director beyond the age of 75 years, subject to Members approval and has approved the Notice of Postal Ballot for seek",
+    "doc_id": "106831055",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"ABD Delivers Strong Topline Growth in Q2FY27\".",
+    "doc_id": "106831071",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — Press Release - ABD Maestro brings India s favourite street flavours",
+    "doc_id": "106841201",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106842511",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — ABD Records Highest Ever Monthly Sales in Festive Season.",
+    "doc_id": "106843545",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Intimation of Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106865267",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Arbitration Proceedings.",
+    "doc_id": "106866525",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — 'Reply to clarification sought on increase in the volume of the Company s security across the Stock Exchanges.'.",
+    "doc_id": "106872648",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Acquisition — Incorporation of a Wholly Owned Subsidiary Company",
+    "doc_id": "106879260",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Press Release — ABD Maestro s AODH Irish Whiskey and WOODBURNS Contemporary Indian Whisky Win Gold at Global Drinks Intel Awards 2027.",
+    "doc_id": "106886095",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Allied Blenders and Distillers (ABD) makes and sells Indian spirits, mainly whisky, plus brandy, rum, vodka and gin. It sells through state government corporations, wholesale and open retail markets, the defence canteen channel and exports to 42 countries. Sales fall into two segments. Prestige & Above (P&A) made up 56.4% of Q2 FY27 sales and 57.8% of H1 FY27 sales, led by ICONiQ White, Officer's Choice Blue and Sterling Reserve B7. Mass Premium & Others made up 43.6% of Q2 FY27 sales and is led by Officer's Choice whisky, which sold 16.9 million cases in FY26 with a stated 40%+ share of its segment. A small super-premium and luxury subsidiary, ABD Maestro, sits within the P&A business. Consolidated income from operations was ₹3,949 crore in FY26.",
+  "new": [
+   {
+    "name": "ICONiQ White whisky",
+    "kind": "product",
+    "what": "ICONiQ White is a prestige whisky launched in 2022. It grew from 5.7 million cases in FY25 to 10.7 million cases in FY26 and sold 6.2 million cases in H1 FY27, up 26.8%. It is now the main driver of the P&A segment and is sold in India, in the defence channel and in 10 export markets.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Launched in September 2022; crossed 10 million cases in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 26.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to 14 million cases in FY27; aspire to reach 20 million cases in the next 2 years",
+     "market": "Prestige whisky segment of about 120 million cases"
+    },
+    "numbers_note": "Growth is the H1 FY27 volume growth. The documents give no rupee revenue for the brand. In May 2026 the FY27 target was 'close to 15 million cases'; the October call cut it to 'close to 14 million'.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "ICONiQ's 6.2 million cases in H1 FY27 are about 32% of the company's 19.1 million cases. At the brand's ₹1,339 P&A realisation per case it is likely already above a quarter of sales, and management targets 20 million cases within two years.",
+    "earnings_effect": "Management says its gross margin is in the same range as Sterling Reserve B7, perhaps 150-200 basis points lower. It lifts mix as part of P&A.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Overall, in H1 FY27, ICONiQ White has grown by 26.8% on a year-on-year basis to 6.2 Mn cases."
+     },
+     {
+      "doc": "T1",
+      "quote": "The plan for ICONiQ during the current year is to reach a level of close to 14 million cases, which is in excess of 25% growth by the year-end."
+     },
+     {
+      "doc": "T1",
+      "quote": "We will achieve from 14 million cases this year that I plan to do, we aspire to reach 20 million cases in the next 2 years."
+     }
+    ],
+    "watch": "Sequential growth was flat at 3.1 to 3.2 million cases in Q1-Q2, the full-year target already slipped once, and analysts flag cannibalisation of the company's other P&A brands."
+   },
+   {
+    "name": "ABD Maestro super-premium and luxury portfolio",
+    "kind": "business_line",
+    "what": "ABD Maestro is an 80%-owned subsidiary with actor Ranveer Singh as co-founder. It sells about ten super-premium to luxury brands, including Zoya gin, Arthaus blended malt Scotch, Woodburns, Rangeela vodka, Yello, AODH Irish whiskey and The Collective. It is present in about 80% of its addressable markets, about 6,000 premium touchpoints, 5 travel retail locations and 7 countries. The company had no presence in this segment before FY26.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First brand (Zoya gin) launched January 2024; FY26 was its first full year of operations",
+    "numbers": {
+     "revenue_cr": 40,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about ₹80 crore in FY27; three-year plan to move from EBITDA negative to CM2 neutral to EBITDA neutral by year 3",
+     "market": "Super-Premium to Luxury segment of ~12 Mn cases"
+    },
+    "numbers_note": "In the May 2026 call the then-MD hoped to cross ₹100 crore 'soon', and in January 2026 he spoke of doubling the run rate each year. The October 2026 call guides only about ₹80 crore for FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY27 revenue of about ₹80 crore is roughly 2% of ₹4,137 crore trailing sales. Even the earlier stated path of ₹160-200 crore would be roughly 4-5% of today's sales.",
+    "earnings_effect": "Currently loss-making and in an investment phase. Management planned EBITDA negative in year 1 and EBITDA neutral in year 3, and its spending is cited as one reason EBITDA margin fell 66 basis points year on year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last year was launch and placement. We had sales turnover of about ₹40 crores. This year, we are expecting about ₹80 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "And in year 3, it will become a CM3 or EBITDA neutral company."
+     }
+    ],
+    "watch": "The revenue guide has already been lowered from about ₹100 crore to ₹80 crore, and profitability is still unproven."
+   },
+   {
+    "name": "Officer's Choice Brandy entry in Andhra Pradesh",
+    "kind": "geography",
+    "what": "After approvals came in Q4 FY26, ABD entered Andhra Pradesh's mass-premium brandy market, where it previously had no presence. It reports near double-digit market share there. Officer's Choice Brandy reached millionaire-brand status by November 2026, and this entry drove the 15.5% volume growth in Mass Premium in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Approvals in Q4 FY26; rollout from early FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "earlier: 'another about 2 million cases' at a 15-20% market share",
+     "market": "roughly 12 million cases (Andhra Pradesh mass premium brandy)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "One to two million cases at the Mass Premium realisation of about ₹848 per case would be roughly ₹85-170 crore, or about 2-4% of ₹4,137 crore sales.",
+    "earnings_effect": "Not stated specifically. The Mass Premium segment carries lower realisation per case than P&A.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Post receipt of relevant approvals in Q4 FY26, we have aggressively rolled out the brand in Andhra Pradesh, which is one of the largest brandy markets in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "With strong consumer response, we have been able to achieve near double digit market share in the state in the Mass Premium category."
+     },
+     {
+      "doc": "F101",
+      "quote": "Officer's Choice Brandy and Sumo Whisky achieve millionaire brand status, bringing ABD’s tally to 6 millionaire brands"
+     }
+    ],
+    "watch": "This is a low-price segment in a single state, so it depends on Andhra Pradesh policy and adds little to margin mix."
+   },
+   {
+    "name": "The Indian Edit premium whisky",
+    "kind": "product",
+    "what": "The Indian Edit is a premium whisky blending Indian malt and grain spirits with Scotch malts, priced at ₹1,550 in Maharashtra. It launched in September 2026 in 7 states. It moves ABD into the premium whisky band above its existing prestige brands.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Premium segment (~33 Mn Cases); MD earlier called it 'more than ~20 million cases'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue target is given for the brand.",
+    "earnings_effect": "Management says the brand delivers high contribution, which should help the premium mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In September 2026, we launched The Indian Edit to strengthen our premium whisky portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "The brand delivers high contribution. It's been in 7 states now."
+     }
+    ],
+    "watch": "It competes against well-established premium whiskies at the same price, and the only evidence of success so far is early trade feedback."
+   },
+   {
+    "name": "Export expansion and first overseas co-bottling (Malaysia)",
+    "kind": "geography",
+    "what": "ABD widened its export reach from 36 countries at FY26 to 42 in Q2 FY27. In August 2026 it set up its first overseas local production, an asset-light co-bottling deal in Malaysia for Officer's Choice Blue. It also incorporated a Scottish subsidiary in December 2026.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Expansion from 14 countries in FY24; Malaysia co-bottling announced August 2026",
+    "numbers": {
+     "revenue_cr": 235,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": 14.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "50-plus countries over the next 12 months; Africa ~1 Mn cases by FY28",
+     "market": null
+    },
+    "numbers_note": "₹235 crore is about 6% of FY26 income from operations. The 12-15% international share target dates from the November 2025 call under the previous MD.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports were ₹235 crore against ₹3,949 crore FY26 sales, about 6%, growing at 14%. The earlier management aspiration was 12-15% of value.",
+    "earnings_effect": "The company states exports earn about 1.3x domestic profitability and need about a third of the working capital. Malaysia surplus will be booked in other income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In August 2026, we announced our first overseas local production arrangement, for Officer’s Choice Blue in Malaysia, through an asset-light co-bottling model with an established local partner."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are sending our raw material and packaging material from India, and we will get back our business surplus, which will reflect in other income."
+     },
+     {
+      "doc": "T3",
+      "quote": "Export revenue grew by 14.1% year-on-year to ₹235 crores"
+     }
+    ],
+    "watch": "Exports were hit by West Asia war disruption in Q4 FY26, and the new countries are mostly small."
+   },
+   {
+    "name": "Defence (CSD and paramilitary) channel",
+    "kind": "customer_class",
+    "what": "In FY26 ABD won Canteen Stores Department approval for ICONiQ, Sterling Reserve B7, Kyron and Jolly Roger, and billing has begun. It has since listed 3-4 more products. Defence demand is cited as a driver of P&A volume growth in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "CSD approvals during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "estimated industry size of 12 million cases annually"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No channel revenue or share target is stated. The 12-million-case channel is small relative to ABD's roughly 36 million cases.",
+    "earnings_effect": "Management calls it one of the industry's most profitable channels.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This strengthens our presence in one of the industry's most profitable channel with an estimated industry size of 12 million cases annually."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have listed 3 to 4 new products recently, and they are expected to give us good returns."
+     }
+    ],
+    "watch": "The documents give no revenue disclosure for this channel."
+   },
+   {
+    "name": "Prestige/deluxe vodka launch",
+    "kind": "product",
+    "what": "ABD plans to enter the prestige vodka segment, a white space for the company, before the end of FY27. The launch was earlier targeted for Q1 FY27 and has slipped.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Planned since FY26; now targeted before FY27 year-end",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "vodka market of 15 million to 18 million cases"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue target is given.",
+    "earnings_effect": "Management describes it as a high contribution segment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Plus, I must tell you that the white space to make the P&A look more attractive is the launch of a vodka, which will happen before the year-end."
+     },
+     {
+      "doc": "T2",
+      "quote": "There is a vodka market of 15 million to 18 million cases, where there is a brand leader which is unchallenged."
+     }
+    ],
+    "watch": "Nothing has launched yet, the timeline has already slipped, and the segment has an entrenched leader."
+   },
+   {
+    "name": "Backward integration: PET bottles, own bottling and new ENA distilleries",
+    "kind": "capacity",
+    "what": "ABD is running a capex programme of about ₹1,600 crore. It includes a PET bottle plant in Telangana (₹115 crore, commissioned September 2025) and a 6-million-case bottling unit at Moradabad, UP, which started commercially in October 2026 and is to be expanded to 13 million cases. It also includes a 66 million bulk litre dual-mode distillery in UP (₹293.5 crore), ENA expansion at Aurangabad to 61 MLPA and a 66 MLPA distillery in Andhra Pradesh through the Kion acquisition. The aim is to cover 100% of ENA (neutral spirit) needs in-house and cut costs, not to sell new products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "PET plant September 2025; UP bottling October 2026; distilleries due H1 FY28 to H1 FY29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1600,
+     "target": "EBITDA margin benefit of approximately 300 basis points by FY28 and a further 150 basis points in FY29",
+     "market": null
+    },
+    "numbers_note": "₹1,600 crore is the whole programme, of which 25% was spent by FY26. The FY29 increment was 100 bps in July 2026 and was raised to 150 bps in the October call.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are mainly captive cost projects. The documents do not size any external sales from them.",
+    "earnings_effect": "Margin-accretive. The PET plant adds about ₹30 crore to gross margin, and UP bottling saves a franchise fee of about ₹27 per case. Meanwhile it has pushed net debt to ₹1,273 crore (2.2x EBITDA), above the company's own stated limit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "including an expected margin benefit of approximately 300 basis points by FY28 and a further 150 basis points in FY29."
+     },
+     {
+      "doc": "T5",
+      "quote": "this investment will add roughly Rs. 30 crores plus to our gross margins, translating to about 75 basis points, let's say, on current year volume."
+     },
+     {
+      "doc": "T1",
+      "quote": "In October 2026, we commenced commercial operations at our bottling facility, with an initial capacity of 6 million cases per annum."
+     }
+    ],
+    "watch": "Most of the spend is still ahead, leverage is above the stated framework, and the margin benefits depend on the projects finishing on time."
+   },
+   {
+    "name": "Captive malt distillery and future single malt",
+    "kind": "technology",
+    "what": "ABD commissioned a 4.0 million bulk litre malt distillery at Rangapur, Telangana, in October 2026 for about ₹75 crore. It replaces bought-in malt for blending and lays down stock for a planned own single malt targeted for 2029. A second malt distillery with a maturation warehouse (about 3 million bulk litres, up to ₹115 crore) was approved for Aurangabad.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Commercial operations October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 75,
+     "target": "single malt targeted for 2029",
+     "market": null
+    },
+    "numbers_note": "Capex shown is for Rangapur only; Aurangabad malt is a further up to ₹115 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The output is captive for now. No sales figure is given for a future single malt.",
+    "earnings_effect": "Management describes it as margin accretive through in-house malt, with benefits seen within 12-15 months for fresh malt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In October 2026, we commissioned our captive malt distillery at Rangapur with an investment of about ₹75 crore and an annual capacity of about 4.0 million bulk litres."
+     },
+     {
+      "doc": "T5",
+      "quote": "That is when we are targeting our single malt to come out."
+     }
+    ],
+    "watch": "Matured malt is three years away, and a single malt is an unproven brand play for the company."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-16",
+    "kind": "acquisition",
+    "with": "National Industrial Corporation Private Limited (NICOL)",
+    "what": "Bought a non-operational distillery-cum-bottling facility at Moradabad, UP, for up to ₹70 crore plus up to ₹40 crore of upgrades",
+    "opens": "Own bottling in UP, which saves the franchise fee, and a site for a new UP distillery",
+    "value_cr": 70,
+    "doc": "F008",
+    "quote": "acquisition of Assets relating to a Non-operational Distillery cum Bottling Facility in Uttar Pradesh"
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "acquisition",
+    "with": "Kion Blenders Industries Private Limited",
+    "what": "Acquiring up to 50% of Kion, which becomes a subsidiary, to set up a 66 MLPA dual-mode distillery in Andhra Pradesh; the project costs ₹300 crore, with ABD's equity at ₹45 crore",
+    "opens": "Captive ENA supply in Andhra Pradesh",
+    "value_cr": 300,
+    "doc": "F021",
+    "quote": "to acquire upto 50% of paid-up Share Capital of KION from its existing Shareholder."
+   },
+   {
+    "date": "2026-05-06",
+    "kind": "licence",
+    "with": "Government of Andhra Pradesh",
+    "what": "Letter of Intent revived to set up a greenfield IMFL bottling plant",
+    "opens": "Own bottling of about 4.65 million cases a year in Andhra Pradesh",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "This approval would enable the Company to set-up a greenfield IMFL bottling plant in Andhra Pradesh with the annual capacity of approx. 46.5 lakhs cases."
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "partnership",
+    "with": "Established local partner in Malaysia (unnamed)",
+    "what": "Asset-light co-bottling of Officer's Choice Blue in Malaysia",
+    "opens": "First overseas local production and an entry route into Southeast Asia",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "The initiative marks ABD’s first overseas local production arrangement"
+   },
+   {
+    "date": "2026-09-15",
+    "kind": "licence",
+    "with": "Commissioner of Prohibition and Excise, Telangana",
+    "what": "Licence to manufacture about 4.4 million bulk litres a year of malt spirit at Rangapur",
+    "opens": "In-house malt production and a future single malt",
+    "value_cr": null,
+    "doc": "F085",
+    "quote": "granting Licence for manufacture of Malt Spirits for Potable Purposes"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "West Asia war-related global supply chain disruption raising input costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Global supply chain disruptions continued to have an impact during H1 FY27, with an estimated impact of ₹53 crore"
+   },
+   {
+    "condition": "India-UK Free Trade Agreement lowering duty on bulk Scotch, now clouded by a dispute over HSN codes",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, recently, some uncertainties have been raised by Government authorities on the import duty of bulk scotch under the applicable HSN codes."
+   },
+   {
+    "condition": "Expected IMFL price increase in Telangana, a large market for the company",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The latest on the cards that should happen is Telangana, where the dialogue is on, the whole industry is under pressure."
+   },
+   {
+    "condition": "Tamil Nadu liquor market opening up to new brands",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We anticipate the market to open up, which it has already started. New brands are getting registered."
+   },
+   {
+    "condition": "Structural premiumisation of Indian spirits demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Premiumisation remains a structural trend in the Indian spirits market, supported by evolving consumer preferences and increasing acceptance of higher-quality products across categories."
+   }
+  ],
+  "summary": "ABD is mainly a mass-premium and prestige whisky maker, and its biggest change is ICONiQ White. Launched in 2022, the brand now sells about a third of the company's cases (6.2 of 19.1 million in H1 FY27) and targets 14 million cases in FY27 and 20 million within two years. Truly new businesses are still small. The ABD Maestro luxury portfolio expects about ₹80 crore in FY27, roughly 2% of ₹4,137 crore sales, and is loss-making by design for about three years. Newer extensions include Andhra Pradesh brandy (now a millionaire brand), The Indian Edit premium whisky, defence-channel listings, a planned vodka and wider exports (₹235 crore, 42 countries, first co-bottling in Malaysia). The largest earnings lever is not a new product but a roughly ₹1,600 crore backward-integration programme: PET bottles, own UP bottling, a malt distillery and new ENA distilleries. Management says it will add about 300 basis points of EBITDA margin by FY28 and 150 more in FY29, while it has already pushed net debt above the stated 2x EBITDA limit. What is unproven: whether ICONiQ keeps growing off a large base, whether luxury reaches breakeven (its revenue guide was already cut from about ₹100 crore to ₹80 crore), whether UK FTA duty savings and a Telangana price rise arrive, and how long West Asia cost pressure, worth ₹53 crore in H1, lasts.",
+  "nothing_new_because": null
+ }
+}

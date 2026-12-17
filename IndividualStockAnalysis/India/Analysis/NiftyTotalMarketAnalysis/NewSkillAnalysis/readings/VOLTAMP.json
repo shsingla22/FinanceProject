@@ -1,0 +1,321 @@
+{
+ "symbol": "VOLTAMP",
+ "stamp": "71fe885b59700eb7e169d28994257e40",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:01:03",
+ "usage": {
+  "input": 92929,
+  "output": 5980,
+  "seconds": 48
+ },
+ "cost_usd": 0.491316,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2475.0,
+   "sales_prev_ttm_cr": 2016.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 684.0,
+   "sales_growth_latest_quarter": 0.4161490683229814,
+   "opm_pct": 15.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 561
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of orders from Gujarat Energy Transmission Corporation Limited, for &#8377;85.05 Crore Appx. (inclusive of GST) for supply of various ratings of Power Transformers.",
+    "doc_id": "106456019",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Voltamp Transformers Limited has submitted to the Exchange, Unaudited Financial Results of the Company for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106521294",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521305",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release in connection with the financial results for the quarter and nine months ended December 31, 2025. \".",
+    "doc_id": "106521314",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Audited Financial Results of the Company for the quarter and year ended March 31, 2026 along with the Statutory Auditors Report thereon.",
+    "doc_id": "106609387",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609406",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press Release issued by the Company in connection with the financial results for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106609459",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Voltamp Transformers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718902",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release in connection with the financial results for the quarter ended June 30, 2026,\".",
+    "doc_id": "106718928",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106718933",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106810021",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Voltamp Transformers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834008",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Press Release issued in connection with the financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106834040",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Voltamp Transformers makes and supplies electrical transformers, which are 100% of its turnover. Its range covers oil-filled power and distribution transformers, cast resin and resin-impregnated dry-type transformers, unitised substations, induction furnace transformers, lighting transformers and ring main units, plus after-sales service. Most customers are industrial, spread across steel, utilities, infrastructure, solar, data centres, refineries, chemicals and cement, and exports were 3.24% of turnover in FY26. FY26 revenue was ₹2,153.68 crore on 16,514 MVA, the company has no subsidiaries and no debt, and the documents give no segment split of sales.",
+  "new": [
+   {
+    "name": "Unit-III greenfield EHV power transformer plant near Jarod, Vadodara",
+    "kind": "capacity",
+    "what": "This is a new plant for power transformers up to 250 MVA and 220 kV, with installed capacity of 6,000 MVA a year in its first phase and capex of up to ₹200 crore. Commercial production began on October 7, 2026. That was later than the July 2026 start the annual report expected. It matters because the company says its capacity utilisation went above 100% for a second year running, so this plant is its main route to more volume and to higher transformer ratings.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production started October 7, 2026. The project continues an intimation dated July 29, 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "The new capacity for power transformers is expected to be operational from July 2026 and will be partly utilized during the year.",
+     "market": "National Electricity Plan 2022-32 transmission expansion plan of ₹9.16 lakh crore"
+    },
+    "numbers_note": "₹200 crore is the stated ceiling ('up to') for the whole project. Capex actually spent was ₹95.52 crore in FY26 and ₹43 crore in FY25. The documents give no revenue attributed to the plant.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "6,000 MVA is about 36% of FY26 volume of 16,514 MVA. At the order book's implied value of about ₹0.12 crore per MVA (₹1,510 crore for 12,377 MVA), full use would be roughly ₹700 crore, or about 28% of the latest four-quarter sales of ₹2,475 crore. The band is held at 10-25% because the company says the plant will be only partly utilised at first and it has just begun production.",
+    "earnings_effect": "The documents do not state a margin for the new plant. Management expects margins to normalise because of capacity additions across the industry. Q4 FY26 EBITDA margin fell to 13.17% from 18.63% a year earlier, and the latest quarter's operating margin was 15%.",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "the Company has commenced commercial production at its new state ofthe-art facility for manufacturing of Power Transformers (Unit-III) located near Jarod, Vadodara,"
+     },
+     {
+      "doc": "R1",
+      "quote": "To set up a new state-of-the-art facility for manufacturing power transformers up to 250 MVA and 220 KV rating, entailing a capital expenditure up to INR 200 crores with installed capacity of 6000 MVA p.a., in first phase."
+     },
+     {
+      "doc": "R1",
+      "quote": "The new capacity for power transformers is expected to be operational from July 2026 and will be partly utilized during the year."
+     }
+    ],
+    "watch": "The ramp-up pace and pricing are unproven while the whole industry adds capacity, and the plant started about three months later than planned."
+   },
+   {
+    "name": "Aluminium foil winding technology for dry-type transformers (PROCOM, Germany licence)",
+    "kind": "technology",
+    "what": "The company signed a technical licence agreement with PROCOM of Germany for aluminium foil winding technology in dry-type transformers. It says inverter duty transformers using this technology have been implemented. This is an extension of its existing dry-type product line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Within the last three years. The document gives no exact date.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for these products.",
+    "earnings_effect": "Not stated. The company says only that its technology initiatives brought cost reductions in general terms.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has executed technical license agreement with PROCOM, Germany for getting Aluminium Foil Winding Technology in dry type transformers."
+     },
+     {
+      "doc": "R1",
+      "quote": "Inverter duty transformers with Aluminum foil winding technology is implemented."
+     }
+    ],
+    "watch": "Customer uptake and scale for these products are not disclosed."
+   },
+   {
+    "name": "Data centre end-market for power transformers",
+    "kind": "customer_class",
+    "what": "The company developed a 200 kV oil-to-oil cable box for HV connections in power transformers used in data centres. It lists data centres among its customer industries and as a growth driver. This is an extension of products it already makes toward a fast-growing customer group.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26, the year the product development was reported.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales or order figure for data centre customers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Developed 200kv oil to oil cable box for HV connections in data centre application of power transformers."
+     },
+     {
+      "doc": "R1",
+      "quote": "Domestically, India offers a favourable environment, supported by strong infrastructure investment, rapid digitalization, expanding manufacturing capacity, and rising demand from green energy projects and data centres."
+     }
+    ],
+    "watch": "The documents give no data on how much business data centres actually bring."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-27",
+    "what": "Letter of Intent for the design, manufacture, testing and supply of various ratings of power transformers",
+    "customer": "Gujarat Energy Transmission Corporation Limited",
+    "value_cr": 85.05,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "the Company has received Letter of Intent from Gujarat Energy Transmission"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1510,
+   "as_of": "2026-05-05",
+   "doc": "R1",
+   "quote": "As of today, the Company holds an order book of ` 1,510 crores (equivalent to 12377 MVA)."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "PROCOM, Germany",
+    "what": "Technical licence agreement for aluminium foil winding technology",
+    "opens": "Aluminium foil winding in dry-type transformers, including inverter duty transformers",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Company has executed technical license agreement with PROCOM, Germany for getting Aluminium Foil Winding Technology in dry type transformers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Grid expansion, modernisation and electrification are raising transformer demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The ongoing grid expansion initiatives by utilities — driven by system upgrades, modernization efforts, and increased electrification — are expected to further propel transformer demand in medium term."
+   },
+   {
+    "condition": "Capacity additions across the industry and more competition are expected to pull margins down",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "With the planned capacity additions across the industry and increasing competition, margins are expected to get normalized going forward."
+   },
+   {
+    "condition": "The West Asia conflict has caused shortages and cost increases in imported transformer oil",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Ongoing conflicts in West Asia have triggered supply shortages and cost escalations in critical raw material such transformer oil which remain import dependent."
+   },
+   {
+    "condition": "A weaker rupee is raising the landed cost of imported inputs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The strengthening of the US dollar against the Indian rupee remains an area of concern, as it leads to higher landed costs for import-origin raw materials and components, potentially impacting margins."
+   }
+  ],
+  "summary": "The main new thing at Voltamp is its Unit-III greenfield plant near Vadodara, which began commercial production on October 7, 2026. It adds 6,000 MVA a year of capacity for power transformers up to 250 MVA and 220 kV, at a capex of up to ₹200 crore, against FY26 volume of 16,514 MVA. At full use the plant could add roughly a fifth to a quarter of current sales, but the company says it will be only partly utilised at first, and it started about three months after the planned July 2026 date. Smaller extensions are a PROCOM (Germany) licence for aluminium foil winding in dry-type transformers and a 200 kV cable box developed for data centre power transformers; neither has any figure disclosed. Demand conditions are strong, and the latest quarter's sales rose 41.6% to ₹684 crore against an order book of ₹1,510 crore stated in May 2026. However, management itself expects margins to normalise as rivals add capacity, and costs face pressure from imported transformer oil shortages and a weaker rupee. Q4 FY26 EBITDA margin fell to 13.17% from 18.63%, and the latest quarter's operating margin was 15%. What remains unproven is how fast the new plant fills and at what margin.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,701 @@
+{
+ "symbol": "ECLERX",
+ "stamp": "076185ddffed12f9d23d5ca7fb4a84eb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:24:51",
+ "usage": {
+  "input": 105738,
+  "output": 13567,
+  "seconds": 109
+ },
+ "cost_usd": 0.6942919999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4518.0,
+   "sales_prev_ttm_cr": 3692.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1189.0,
+   "sales_growth_latest_quarter": 0.18308457711442783,
+   "opm_pct": 24.0,
+   "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 395
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841929",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737349",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629184",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519306",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106833005",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-01",
+    "title": "Investor presentation",
+    "doc_id": "106765292",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Update on Buyback",
+    "doc_id": "106461795",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106462395",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Update On Buy Back Of Equity Shares",
+    "doc_id": "106469578",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Letter of Offer for Buy Back of Equity shares",
+    "doc_id": "106471735",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Post Buyback Public Announcement — post Buyback Public Announcement",
+    "doc_id": "106487470",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Board meeting held on January 28, 2026.",
+    "doc_id": "106510083",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — eClerx Services Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510107",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Earnings Presentation and Press release w.r.t Consolidated and Standalone Un-audited Financial Results for the quarter ended December 31, 2025\".",
+    "doc_id": "106510127",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Bonus — eClerx Services Limited has informed the Exchange that the Board of Directors at its meeting held on January 28, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106510134",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Bonus — eClerx Services Limited has informed the Exchange that the Board of Directors at its meeting held on January 28, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106510140",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Amendment to the Code of Conduct for Prohibition of Insider Trading and Code of Fair Disclosure'.",
+    "doc_id": "106510149",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Allotment of Bonus Shares'.",
+    "doc_id": "106558024",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Intimation of Vesting of Employee Stock Options under Company s Employee Stock Option Scheme 2022'.",
+    "doc_id": "106577423",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — eClerx Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621057",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press release w.r.t Consolidated and Standalone Audited Financial Results for the quarter/year ended March 31, 2026\".",
+    "doc_id": "106621178",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106621185",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106697615",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — eClerx Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726977",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press release w.r.t Consolidated and Standalone Un-Audited Financial Results for the quarter/period ended June 30, 2026\".",
+    "doc_id": "106727014",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — date of 26th Annual General Meeting of the Company and record date for payment of Final Dividend",
+    "doc_id": "106727045",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Shareholders Communication - Deduction of Tax at Source on Dividend'.",
+    "doc_id": "106729473",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Please find enclosed the Business Responsibility and Sustainability Report (BRSR) for the financial year 2025-26.'.",
+    "doc_id": "106747238",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749823",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — eClerx Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832964",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"eClerx s Q2 FY27 revenue at INR 1,212.6 crore, up by 17.1% YoY\".",
+    "doc_id": "106833004",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Grant of options under ESOP 2022 Scheme/Plan",
+    "doc_id": "106833082",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Scheme of Arrangement — Acquisition of equity shareholding in Personiv Eclipse Inc., USA, step down subsidiary of the Company",
+    "doc_id": "106833093",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106856156",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"eClerx announces acquisition of RegEdge\".",
+    "doc_id": "106856474",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106872562",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.'.",
+    "doc_id": "106875292",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "eClerx sells data, analytics, automation and business process management services, delivered largely from India and newer nearshore centres. Its clients are large enterprises, mostly in North America (76% of revenue) and Europe (16%), and the business is concentrated, with its top 10 clients giving 60% of revenue. In Q2 FY27 operating revenue was USD 127.7 million (INR 1,188.7 crore) and the operating EBITDA margin was 23.9%. By industry, Q2 FY27 revenue was 38.1% BFSI, 25.8% Communication, Media and Telecom, 16.0% Hi-tech and Manufacturing & Distribution, 7.5% Fashion, Luxury and Retail, and 12.6% Emerging businesses (mainly finance and accounting). Analytics and Automation is a cross-cutting technology book of about 20% of revenue.",
+  "new": [
+   {
+    "name": "Analytics, automation and AI technology services",
+    "kind": "business_line",
+    "what": "This is the company's technology-led book: analytics, automation, GenAI technology services and productized platforms, run by a 2,300-person technology team. It is growing more than twice as fast as the company and now accounts for about one-fifth of revenue. A senior leader has been moved to head AI across the whole enterprise, and the company is placing AI engineers in the US and Europe closer to clients. Management says it wants to shift the company's mix toward this business.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "It is an older book but is only now scaling. It was USD 62 million in FY23 and USD 89.5 million in FY26, and crossed a USD 100 million run rate in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 1015,
+     "revenue_period": "annual revenue run rate as of Q2 FY27 (about USD 109 million)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "if we are able to get 30% to 40% of our revenue coming in from tech analytics, despite the competitive pressure, we should be able to hold the margins in this range",
+     "market": null
+    },
+    "numbers_note": "USD 109 million was converted at the Q2 FY27 implied rate of INR 93.1 per dollar given in T1. The growth figure is year-on-year for Q2 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The book is already about 20% of revenue and grew 27% year-on-year, against 12.8% for the company in H1 in USD. Management's stated aspiration is for tech and analytics to reach 30–40% of revenue, so it can exceed a quarter of sales within about three years if the growth gap holds.",
+    "earnings_effect": "This is an investment phase. AI deals may carry better or worse margins because the company is investing ahead of the curve. Management expects the business to help hold the 24–28% EBITDA band even under competitive pressure.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Analytics and automation grew 5% sequentially and 27% year-on-year, more than twice the company's growth rate. The business now has an annual revenue run rate of about USD 109 million and accounts for approximately 20% of revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "if we are able to get 30% to 40% of our revenue coming in from tech analytics, despite the competitive pressure, we should be able to hold the margins in this range."
+     }
+    ],
+    "watch": "Clients are starting AI work with small pilots and taking longer to decide, so the high growth rate depends on pilots turning into larger programmes."
+   },
+   {
+    "name": "Emerging businesses led by finance and accounting (FinOps / Personiv)",
+    "kind": "business_line",
+    "what": "The Emerging segment covers industries outside the four main verticals, such as advertising, logistics and shipping. Its growth comes mainly from finance and accounting outsourcing, built on the earlier Personiv acquisition and a FinOps offering. The company served small businesses first and is now moving into mid-market clients. The segment's share of revenue has roughly doubled in a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growth accelerated through FY26. The segment was 5.9% of revenue in Q1 FY26 and 12.6% in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Global F&A BPO market growing from $70.2B (2025) to $142.7B by 2033"
+    },
+    "numbers_note": "The share of revenue is taken from the industry revenue table in P1. No rupee revenue figure is given for the segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already 12.6% of revenue, up from 5.9% five quarters earlier. Continued growth keeps it within 10–25% of sales unless it accelerates sharply.",
+    "earnings_effect": "Not stated for the segment itself. The CFO says nearshore delivery, which an analyst linked to this growth, earns lower margins than India and drags on the revenue mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Emerging business: this segment now accounts for 12.6% of revenue, up from 11.7%. Our FinOps offering spans the full finance cycle, and we continue to see opportunities for growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "Emerging business, led by Finance and Accounting (F&A), has delivered strong growth for the fourth consecutive quarter."
+     }
+    ],
+    "watch": "Management itself says this small segment's growth is volatile from quarter to quarter, and the move from small to mid-market clients is still early."
+   },
+   {
+    "name": "Agentic AI products and outcome-priced deals",
+    "kind": "technology",
+    "what": "The company is building agentic AI into its own platforms: Compliance Manager, EDOS, DocIntel, the AI Toolkit, QA360 and FLUiiD4. It is also pitching outcome-priced managed services, especially in financial crime compliance. It won its first large-scale agentic AI deal in Q4 FY26 and deployed QA360 at a large telecom client. Management says the revenue is still small and that deals start as small pilots.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The first large-scale agentic AI win came in Q4 FY26, with deployments from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or deal values are disclosed for these AI products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says AI revenue is 'still small' and does not separate it out, so there is nothing to size it by.",
+    "earnings_effect": "The company is investing upfront and is willing to cannibalize its own people-based revenue. Management expects these products to improve margins over the medium to long term.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We secured our first largescale Agentic AI win in Q4, with deployments planned for Q1 FY '27 and thereafter."
+     },
+     {
+      "doc": "T1",
+      "quote": "clients are starting with smaller deal value as opposed to starting with larger ones to test the waters, test the AI, the efficacy of the technology and then go for the larger programs."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, that's what I'm saying short term, yes, we would invest upfront if we believe that medium to long term, we are going to make money and it's going to help us improve our margin."
+     }
+    ],
+    "watch": "AI may shrink the existing people-based work, as is already happening in financial crime compliance, faster than new AI revenue arrives."
+   },
+   {
+    "name": "Nearshore delivery centres in Cairo, Lima, Manila and Fayetteville",
+    "kind": "geography",
+    "what": "The company opened delivery centres in Cairo and Lima, doubled its headcount in Manila, and grew Fayetteville in the US. These centres serve customer operations clients who want delivery spread across several countries. It also added Coimbatore in India. These locations are growing well but earn lower margins than India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Cairo and Lima were set up about 12–15 months before August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Geographic expansion investment is stated as about 1.5% of revenues (P2). No revenue is given for these locations.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed for the new locations, so there is nothing to size them by.",
+    "earnings_effect": "Lower margin than India. The FY26 first-year margin at these centres was 'very low, even negative'. Each centre's margin is improving, but the shift in revenue mix drags on the overall margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "As you are aware, we have set up operations in Cairo and Lima 12 to 15 months back, and we are very pleased to see the growth in these new locations."
+     },
+     {
+      "doc": "T1",
+      "quote": "On margins, you are right, nearshore locations do have lesser margin than India. India BPO has the highest margins and then Philippines, Egypt, et cetera, are lower than India."
+     }
+    ],
+    "watch": "Faster growth from these lower-margin centres could keep the group margin near the bottom of the 24–28% band."
+   },
+   {
+    "name": "BFSI adjacencies: mortgage servicing, payments KYC/AML, and customer service for banks",
+    "kind": "customer_class",
+    "what": "To offset weakness in its core US financial crime compliance work, the company is moving into adjacent banking areas. It has won mortgage servicing work in the US, an area where it had limited presence, and begun AML/KYC services for a payments company. It also won an engagement to set up a contact centre for a bank, its first cross-sell of customer service work into BFSI.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The mortgage and banking contact-centre wins were reported for Q1 FY27; the payments client was reported for Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "BFSI is the largest CXM pool and where we are least penetrated (P2); capital markets BPM market $4bn (P2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only two initial mortgage engagements and single client wins are described, with no values given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We won an engagement to set up a contact center for a banking client in our Fayetteville center in the U.S., one of our first examples of cross-selling CX services into BFSI."
+     },
+     {
+      "doc": "T2",
+      "quote": "We also won work in the mortgage area, an area where we have had limited presence so far."
+     },
+     {
+      "doc": "T1",
+      "quote": "We continue to see traction with new clients, including a payments company where we have begun providing AML and KYC services."
+     }
+    ],
+    "watch": "The expected BFSI recovery has already slipped from H2 to Q4 FY27, and these adjacencies are too small so far to offset lower compliance refresh volumes."
+   },
+   {
+    "name": "Acquisition of RegEdge LLC",
+    "kind": "acquisition",
+    "what": "Through its US subsidiary eClerx LLC, the company agreed to buy RegEdge LLC, a Delaware company, for up to USD 12 million. The deal completed on November 26, 2026. The filing excerpts provided do not describe RegEdge's business or revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The agreement was signed on November 12, 2026 and completed on November 26, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 102,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The USD 12 million consideration was converted at INR 85 per dollar because the filing gives no rate. The 'adjacent' label is a judgment; the documents do not say what RegEdge does.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for the target. The consideration of up to about ₹102 crore is small against sales of ₹4,518 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "eClerx LLC will pay an aggregate consideration of up to USD 12 million (United States Dollars Twelve Million), subject to customary closing adjustments and closing conditions"
+     },
+     {
+      "doc": "F030",
+      "quote": "the said acquisition is now completed and eClerx LLC holds 100% membership interest in RegEdge w.e.f November 26, 2026."
+     }
+    ],
+    "watch": "What RegEdge does, what it earns and how it fits the business are not disclosed in these documents."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-14",
+    "what": "Total new deal ACV of USD 46 million won in Q4 FY26 (about ₹391 crore at INR 85 per dollar, since no rate is stated).",
+    "customer": null,
+    "value_cr": 391,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "New deal wins for Q4 were USD 46 million, reflecting steady momentum and a strong signal of client confidence in our capabilities going into FY '27."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Total new deal ACV of USD 41 million won in Q1 FY27 (about ₹375 crore at the stated INR 91.5 per dollar).",
+    "customer": null,
+    "value_cr": 375,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "New deal wins were USD 41 million, up 25% year-on-year, reflecting the momentum built over recent quarters."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Total new deal ACV of USD 31 million won in Q2 FY27 (about ₹289 crore at INR 93.1 per dollar). H1 FY27 ACV was USD 72 million against USD 78 million a year earlier; the transcript once mislabels this as 'INR 72 million'.",
+    "customer": null,
+    "value_cr": 289,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "New deal wins were USD 31 million compared with USD 41 million last quarter."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "The company's first large-scale agentic AI deployment deal, won in Hi-tech in Q4 FY26.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We secured our first largescale Agentic AI win in Q4, with deployments planned for Q1 FY '27 and thereafter."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Signed a European bank for client lifecycle work, now ramping up.",
+    "customer": "A European bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have signed and are ramping up a European bank on client life cycle work"
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Won an engagement to set up a contact centre for a banking client in Fayetteville, US.",
+    "customer": "A banking client",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We won an engagement to set up a contact center for a banking client in our Fayetteville center in the U.S., one of our first examples of cross-selling CX services into BFSI."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Won US mortgage servicing work.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We also won work in the mortgage area, an area where we have had limited presence so far."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Began AML and KYC services for a payments company.",
+    "customer": "A payments company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We continue to see traction with new clients, including a payments company where we have begun providing AML and KYC services."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Deployed the QA360 quality-audit platform at a large Communication, Media and Telecom client.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Cairo and Manila continued to grow, and we deployed QA 360 at a large client."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "acquisition",
+    "with": "RegEdge LLC (Delaware, US)",
+    "what": "Acquired 100% of RegEdge through wholly owned subsidiary eClerx LLC; completed November 26, 2026.",
+    "opens": "Not described in the documents provided.",
+    "value_cr": 102,
+    "doc": "F028",
+    "quote": "eClerx LLC will pay an aggregate consideration of up to USD 12 million (United States Dollars Twelve Million), subject to customary closing adjustments and closing conditions"
+   },
+   {
+    "date": "2026-01-29",
+    "kind": "partnership",
+    "with": "Adobe",
+    "what": "Elevated to Gold status in the Adobe Solution Partner Program for the Americas.",
+    "opens": "Marketing-technology work across banking, retail and manufacturing clients.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "In the last quarter, we were elevated to Gold status in the Adobe Solution Partner Program for the Americas region."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Easing US financial crime compliance regulation means fewer KYC refreshes at the company's largest BFSI clients.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Easing financial crime compliance regulation in the U.S. has reduced refresh volumes at existing clients."
+   },
+   {
+    "condition": "Client budgets are shifting to AI, causing longer decision cycles and smaller first deals; H1 deal wins fell about 8% year-on-year.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Clients remain selective, with tighter budgets and longer decision cycles as spending shifts towards AI-related investments."
+   },
+   {
+    "condition": "Clients' AI adoption creates demand for data preparation and AI enablement work, where the company's domain knowledge helps.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We see strong demand for data preparation and exploratory data analysis, which is the foundation for implementing AI."
+   },
+   {
+    "condition": "The rupee's depreciation lifted the Q2 FY27 margin. Hedges at about INR 89–93 per dollar for FY27 limit the upside.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, the 90 bps that you see is almost entirely because of FX."
+   },
+   {
+    "condition": "India raised the statutory PF wage ceiling, increasing employee costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the government has revised the statutory PF wage ceiling from INR 15,000 per month to INR 25,000 per month effective September 17, 2026. This will have a 20 bps impact on margin."
+   }
+  ],
+  "summary": "eClerx's newest growth is mostly built on its existing businesses rather than a brand-new one. The biggest piece is the analytics, automation and AI technology book: about USD 109 million a year (roughly ₹1,015 crore, about 20% of revenue), growing 27% year-on-year, with management aspiring to 30–40% of revenue. The second is the finance-and-accounting-led Emerging segment, which rose from 5.9% to 12.6% of revenue in five quarters. Smaller new steps include nearshore centres in Cairo, Lima and Manila, which earn lower margins, and first wins in mortgage servicing, payments KYC/AML and bank contact centres. Agentic AI products have produced their first large deal, but management says AI revenue is still small, and it completed a small acquisition of RegEdge for up to USD 12 million, a business the documents do not describe. On earnings, the company is investing ahead in AI, new locations and seats: capex of about ₹90 crore each half, above the earlier ₹130–150 crore full-year estimate. Its H1 operating EBITDA margin was 23.5%, about 190 bps lower year-on-year, and the latest call (T1) is more cautious than earlier ones: the BFSI recovery has moved from H2 to Q4, and beating last year's USD 170 million of deal wins is now called 'absolutely' difficult. The unproven parts are whether small AI pilots grow into large programmes before AI and lighter US regulation shrink the core compliance work.",
+  "nothing_new_because": null
+ }
+}

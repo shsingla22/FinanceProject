@@ -1,0 +1,691 @@
+{
+ "symbol": "CSBBANK",
+ "stamp": "2b208592997e27ebf8635b5ba654e02b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:02:31",
+ "usage": {
+  "input": 127162,
+  "output": 11010,
+  "seconds": 86
+ },
+ "cost_usd": 0.7288479999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4981.0,
+   "sales_prev_ttm_cr": 4050.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1339.0,
+   "sales_growth_latest_quarter": 0.20739404869251588,
+   "opm_pct": -2.0,
+   "industry": "Private Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 779
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836934",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106716143",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617106",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518072",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441867",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826208",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706300",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'Grant of Stock options under CSB Employee Stock Option Scheme 2019'.",
+    "doc_id": "106466782",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106481532",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Business Updates for the quarter ended December 31, 2025'.",
+    "doc_id": "106486208",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — CSB Bank Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509428",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press Release - Unaudited Financial Results for the quarter ended December 31, 2025\".",
+    "doc_id": "106509493",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — Annual Review and Amendments in Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information of the Bank",
+    "doc_id": "106509704",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106534700",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Business Updates for the financial year ended March 31, 2026'.",
+    "doc_id": "106578425",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — CSB Bank Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608076",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Press Release - Audited Financial Results for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106608095",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 11, 2026.",
+    "doc_id": "106616699",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — outcome of Board Meeting held on Monday, May 11, 2026 - Appointment of Senior Management Personnel",
+    "doc_id": "106616707",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Grant of Stock Options under CSB Employee Stock Option Scheme 2019'.",
+    "doc_id": "106627034",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Appointment of Joint Statutory Auditors of CSB Bank Limited for the financial year 2026-27 - Receipt of Approval of Reserve Bank of India",
+    "doc_id": "106641896",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Intimation under Regulation 3(3) of the Securities and Exchange Board of India (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 Amendment to the Trust Deed of the CSB ESOS Trust'.",
+    "doc_id": "106655654",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — outcome of Board Meeting held on Thursday, June 25, 2026 Approval of CSB Bank Employee Stock Option Scheme 2026",
+    "doc_id": "106674425",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Business Updates for the quarter ended June 30, 2026'.",
+    "doc_id": "106684598",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Grant of Stock Options under CSB Employee Stock Option Scheme 2019'.",
+    "doc_id": "106705959",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — CSB Bank Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706293",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release - Unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106706304",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Intimation of Hundred and Fifth (105th) Annual General Meeting ( AGM ) and Book Closure for AGM",
+    "doc_id": "106706467",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106713269",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Reconstitution of Committees of the Board'.",
+    "doc_id": "106754434",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106766769",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — disclosure of ESG Rating Assigned to the Bank by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106771427",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "News Verification — The Exchange has sought clarification from CSB Bank Limited with respect to recent news item captioned Fairfax plans IIFL Finance exit to fund IDBI Bank bid. The response from the Company is awaited.",
+    "doc_id": "106775163",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — approval granted by Reserve Bank of India to ICICI Prudential Asset Management Company Limited to acquire aggregate holding of up to 9.95% of the paid-up share capital or voting rights in CSB Bank Limited",
+    "doc_id": "106775537",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "News Verification — The Exchange has sought clarification from CSB Bank Limited with respect to recent news item captioned Fairfax plans IIFL Finance exit to fund IDBI Bank bid. The response from the Company is attached.",
+    "doc_id": "106775985",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 25, 2026.",
+    "doc_id": "106793355",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Appointment — appointment of Mr. Anish Thurthi (DIN: 08713000) as an Additional Director (Non-Executive Non-Independent) of the Bank.",
+    "doc_id": "106793380",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Business Updates for the quarter ended September 30, 2026'.",
+    "doc_id": "106805744",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "News Verification — The Exchange has sought clarification from CSB Bank Limited with respect to recent news item captioned CSB Bank merger with IDBI Bank likely after Fairfax deal. The response from the Company is awaited.",
+    "doc_id": "106818549",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "News Verification — The Exchange has sought clarification from CSB Bank Limited with respect to recent news item captioned CSB Bank merger with IDBI Bank likely after Fairfax deal. The response from the Company is attached.",
+    "doc_id": "106818745",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — CSB Bank Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826199",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Press Release - Unaudited Financial Results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106826210",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CSB Bank is a Kerala-based private sector bank, promoted by FIH Mauritius (Fairfax), with 872 branches. It earns mainly interest income: about ₹4,981 crore over the four quarters to September 2026, with ₹1,339 crore in the September 2026 quarter, up 21% on a year earlier. At September 2026 its gross advances were ₹42,383 crore, split by internal classification as follows: gold loans ₹22,303 crore (53%), wholesale or corporate banking ₹11,751 crore (28%), SME/Business Lending Group ₹4,563 crore (11%) and other retail ₹3,766 crore (8%). These loans are funded by deposits of ₹46,889 crore with a CASA ratio of 18.96%, plus borrowings and certificates of deposit; fee income (core fees, PSLC and treasury) is about 17% of total income.",
+  "new": [
+   {
+    "name": "Corporate and mid-market wholesale banking build-out",
+    "kind": "business_line",
+    "what": "The bank has rebuilt its wholesale book away from a mainly NBFC and financial-institution book (FIPS). It now has three roughly equal parts: large corporates, mid-market or commercial banking, and financial institutions. A relationship team of 80-plus has been hired under a new head of wholesale. This is now the fastest-growing loan segment and the main driver of diversification away from gold.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over FY2025–FY2026; management says the team grew from 'barely double-digit' to 80-plus relationship managers during FY2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 44,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Right now, wholesale business is somewhere around 26% or so of the book. We want to take it to around 32% by FY2030",
+     "market": null
+    },
+    "numbers_note": "The wholesale book was ₹11,751 crore in Q2 FY27, 28% of gross advances (P1), with a portfolio yield of 8.83% against 10.92% for the whole bank. The 28% is a share of loans, not of income; no wholesale revenue figure is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Wholesale is already 28% of loans, and management targets about 32% by FY2030. Its yield of 8.83% is below the bank's 10.92% average, so its share of interest income is smaller than its share of loans, most likely in the 10–25% band.",
+    "earnings_effect": "Management says the bank accepts a compressed NIM on wholesale for some time while transaction banking and liabilities are built up. It will demand stand-alone ROA from the segment once the gold mix falls below about 45%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the asset side, we achieved healthy momentum across gold and corporate segments with Y-o-Y growth of 36% and 44% respectively."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, wholesale business is somewhere around 26% or so of the book. We want to take it to around 32% by FY2030"
+     },
+     {
+      "doc": "T2",
+      "quote": "In wholesale, we have to make investment in terms of little compressed NIM for that franchise for some time, as long as they are able to deliver ROA in the long term."
+     }
+    ],
+    "watch": "The segment is lower-yielding and funded partly by costly bulk deposits, and chunky corporate exposures can swing results on a small balance sheet."
+   },
+   {
+    "name": "Transaction banking platform (cash management, supply chain finance, trade)",
+    "kind": "technology",
+    "what": "The bank is putting in place transaction banking systems it did not have before. These cover supply chain finance via Vayana, cash management via Aurionpro, Oracle trade finance (OBTFPM), corporate net banking (OBDX) and corporate loan origination. The aim is to earn fees and current-account balances from wholesale and SME clients, beyond the loan itself. Some modules are live and others are due during FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in May 2026 for implementation over the following three to four months; OBTFPM is targeted for Q3 FY27 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, fee or investment figures are given for transaction banking.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no fee, revenue or balance figures for this business. They only say it should raise core fees and current-account balances.",
+    "earnings_effect": "This is an investment phase, with higher technology and staff costs. Management expects it to lift wholesale ROA and RAROC and to help keep fee income at 17–18% of total income.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are also planning to implement the entire transaction banking systems in the next three to four months in the form of Vayana in supply chain finance, Aurion pro in CMS and trade products on the core itself from the Oracle."
+     },
+     {
+      "doc": "T1",
+      "quote": "With transaction banking now playing a large role with all the systems and solutions falling in place, we see a large play in corporate banking, also leading to mainstreaming in SME and other businesses as well."
+     }
+    ],
+    "watch": "No fee or deposit numbers have yet been shown from these systems, and delivery of some modules is still pending."
+   },
+   {
+    "name": "Retail liability franchise: new current and savings account products",
+    "kind": "product",
+    "what": "On the new Oracle core banking system, the bank has started launching retail deposit products. These include Smart Save Current, Smart Save Savings, Smart Save NRO and Freedom Current accounts. They are supported by a virtual relationship team and a mandate to launch 3–4 liability products each quarter. The aim is to replace costly bulk deposits, which are about 52% of term deposits, and to build a customer base for later cross-selling of retail loans.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Products launched in the March–June 2026 quarter (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this is the last year in which CASA will grow slower than the term deposits. From FY2028 onwards, CASA will grow faster than TD",
+     "market": null
+    },
+    "numbers_note": "The 6% growth is overall CASA growth (₹8,889 crore at September 2026 against ₹8,394 crore a year earlier, F031). The CASA ratio fell to 18.96% from 21.17%. The new products' own balances are not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are funding products, so they produce cost savings and fees rather than interest income, and no balances are disclosed.",
+    "earnings_effect": "Management targets cutting the cost of funds from 6.55% to about 6% next year, a 50 basis point lift, though some of this will be absorbed by business mix change. Customer acquisition costs keep the cost-to-income ratio at 60–65% through FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As we are talking, we launched Smart Save Current account, Smart Save Savings account, Smart Save NRO account - with very good features and it has already started doing well."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say that we would aim to bring down the cost of funds to somewhere around 6% next financial year, which will give us a 50-basis points lift."
+     }
+    ],
+    "watch": "The CASA ratio is still falling, and management itself says a liability franchise takes two to three years to build."
+   },
+   {
+    "name": "Gold-backed working-capital and income-generating loans",
+    "kind": "product",
+    "what": "This is a new gold loan product aimed at small businesses that pledge gold for working capital rather than for consumption, with larger ticket sizes. Management describes it as a 'pseudo-SME' business. It is part of the plan to cut plain gold loans from 53% to about 25–30% of the book by 2030, with this segment adding about 5% on top.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed from November 2025; described as 'just launched' in July 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least 5% of that 30% will be working capital loan",
+     "market": null
+    },
+    "numbers_note": "The book size of this product is not stated separately from total gold loans of ₹22,303 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management targets this segment at about 5% of the loan portfolio by 2030. Three years out it is likely below that, so roughly 2–5% of income.",
+    "earnings_effect": "Management said 'The yields may be slightly lower, but that is a good business to be in' (T5).",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Out of that, at least 5% of that 30% will be working capital loan and we are launching a product, which is targeted towards working capital SME backed by gold as a collateral."
+     },
+     {
+      "doc": "T2",
+      "quote": "Further, we have just launched a product - income generating product, which is more targeted towards people who are going to take loans and use it for earning, which is like a kind of a pseudo-SME kind of a business."
+     }
+    ],
+    "watch": "It is not disclosed separately, so its growth cannot be tracked, and it depends on gold prices and end-use monitoring rules."
+   },
+   {
+    "name": "New retail loan products: school fee financing and loans against mutual funds",
+    "kind": "product",
+    "what": "The bank launched school fee financing and loans against mutual fund units. Loans against shares and insurance policies are planned. These replace the repledge gold-backed loans against security that regulation forced it to run down from over ₹2,000 crore to almost nil. Broader unsecured retail lending is deferred to FY2028.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mentioned as launched in May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No size is given. The whole retail book, excluding gold loans, is ₹3,766 crore, or 8% of advances.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given for these products; total retail lending is only 8% of advances.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "One is the School Fee Financing, which is a very good product and the second one is, again, it is called LAS, Loan Against Security, but the security is now mutual funds."
+     }
+    ],
+    "watch": "Retail loan growth depends on first building the deposit customer base, which management says will take until FY2028."
+   },
+   {
+    "name": "NRI business vertical and planned Dubai representative office",
+    "kind": "geography",
+    "what": "The bank created a dedicated vertical for NRI deposits, applied for a representative office in Dubai and appointed its chief representative officer. Opening was delayed by the West Asia crisis.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated in May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the long run, at least 20% of our deposits/liability must come from NRI",
+     "market": null
+    },
+    "numbers_note": "NRI deposits are about 13% of total deposits (T3).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a deposit-side initiative with no income figures; it lowers funding cost rather than adding sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have applied for our representative office in Dubai which would have been operational, but because of the West Asia crisis we have asked for an extension."
+     },
+     {
+      "doc": "T3",
+      "quote": "In the long run, at least 20% of our deposits/liability must come from NRI and we have created a separate vertical structure for this."
+     }
+    ],
+    "watch": "The office's opening depends on the West Asia situation, and NRI deposit flows were disrupted in the short term."
+   },
+   {
+    "name": "TASC (trusts, associations, societies, clubs) deposit vertical",
+    "kind": "customer_class",
+    "what": "The bank set up a separate vertical headed by a senior executive to win deposits from trusts, associations, societies and clubs. New liquidity coverage (LCR) rules make these deposits cheaper to hold in regulatory terms.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mentioned in January and May 2026 (T4, T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a funding initiative with no figures disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In the new LCR guidelines, one of the guidelines which will favour us is the guidelines on TASC (Trust, Association, Societies and Clubs) - where the runoff rate is now 40%, making TASCs LCR friendly."
+     }
+    ],
+    "watch": "No deposit numbers from this segment have been disclosed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Oracle",
+    "what": "Core banking migration to Oracle Flexcube with OBDX, OFSAA and trade finance modules, plus 50-plus surround systems.",
+    "opens": "The ability to launch new retail and corporate products and transaction banking, which the old Maarvel system could not support.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "For example, when doing the tech transformation, we asked them that IDBI is Infosys, so should we take Infosys or Oracle? Finally, we took Oracle."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Vayana and Aurionpro",
+    "what": "Supply chain finance platform (Vayana) and cash management system (Aurionpro).",
+    "opens": "Transaction banking for corporate and SME clients.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We are also planning to implement the entire transaction banking systems in the next three to four months in the form of Vayana in supply chain finance, Aurion pro in CMS and trade products on the core itself from the Oracle."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "ServiceNow",
+    "what": "In-house capabilities built on the ServiceNow platform.",
+    "opens": "Lower incremental technology cost for new capabilities.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Thirdly, we are building lot of capabilities on the back of our ServiceNow platform through the in-house teams , which is helping us in taking lesser incremental costs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Gold loan regulation: the ban on repledge lending, end-use monitoring rules and the end of close-and-rebook renewals have reduced gold loan disbursements and processing fees.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As a result of price dip and regulatory changes, you are seeing disbursements are naturally coming down quite a bit, although we are still growing the gold loan portfolio by around 36%."
+   },
+   {
+    "condition": "High bond yields and lower PSLC premiums have cut non-core fee income (treasury gains and PSLC sales).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Core fee grew by around 27% Y-o-Y, while non-core fee lines like PSLC and treasury etc- which is primarily market linked, have de-grown."
+   },
+   {
+    "condition": "IRDAI draft rules on insurance distribution by corporate agents could reduce the bank's insurance fee income.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I do not think this will impact much, at best half a percent or 1% here and there in terms of overall fee income to total income."
+   },
+   {
+    "condition": "The expected credit loss (ECL) provisioning framework takes effect from 1 April 2027; management says the impact is not significant because of excess provisions it already holds.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "As per the guidelines, the transition impact on account of ECL guidelines will have to be taken as on April 1, 2027, whereas the transitional adjustment for ECL impact on regulatory capital is phased over four years."
+   },
+   {
+    "condition": "FCNR deposit inflows under the RBI swap window lifted banking-system growth, which other players leveraged more than CSB, so CSB grew no faster than the system this quarter.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We know that we did not do that this quarter, as the system grew much faster because of factors like FCNR inflows."
+   }
+  ],
+  "summary": "CSB Bank is still mainly a gold loan bank: gold is 53% of its ₹42,383 crore loan book, and it earns about ₹4,981 crore of interest income a year. What is new is the 'scale phase' built on a new Oracle core banking system. The largest change is a fast-growing corporate and mid-market wholesale book, now 28% of loans and up 44% year on year, which could form 10–25% of income within three years, although at lower yields. Alongside it are a transaction banking platform (Vayana, Aurionpro, Oracle trade finance), new current and savings account products, an NRI vertical with a planned Dubai office, a TASC deposit vertical, gold-backed working-capital loans and small new retail loan products. None of these other initiatives has disclosed revenue or balances. Most of them aim to lower the cost of funds, which management targets cutting from 6.55% to about 6% next year, rather than to add sales. They also keep costs high, with the cost-to-income ratio guided at 60–65% through FY27. Management guides ROA above 1.5% in FY28. The CASA ratio is still falling, retail lending growth is deferred to FY2028, and gold loan regulation and market-linked fee income remain headwinds. Fairfax's IDBI Bank transaction also leaves the bank's future structure uncertain.",
+  "nothing_new_because": null
+ }
+}

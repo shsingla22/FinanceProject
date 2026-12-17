@@ -224,14 +224,15 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 1 Apr 2026 | CMD: effective | Burra Vamsi Rama Mohan takes over from Ravindra Kumar Tyagi (internal); Chairman & Managing Director (CMD). retirement | 80 |
 | 10 Jun 2026 | CFO: effective | Venkata Subrahamanayam Vallurie takes over from Ravisankar Ganesan (internal); Chief Financial Officer (CFO). retirement | 25 |
-| 1 Jul 2026 | CFO: effective | Yatindra Dwivedi takes over from Ravisankar Ganesan (internal); additional charge of the post of Director (Finance). retirement | 25 |
-| 12 Aug 2026 | CFO: effective | Amol Babulal Taori takes over from Venkata Subrahamanayam Vallurie (external); Director (Finance) & CFO. interim holder replaced | 25 |
+| 1 Jul 2026 | CFO: effective | Yatindra Dwivedi takes over from Ravisankar Ganesan (internal); Director (Finance). retirement | 25 |
+| 12 Aug 2026 | CFO: effective | Amol Babulal Taori takes over from Yatindra Dwivedi (government appointee); Director (Finance). interim holder replaced | 25 |
+| 20 Aug 2026 | CFO: effective | Amol Babulal Taori takes over from Venkata Subrahamanayam Vallurie (government appointee); Chief Financial Officer (CFO). | 25 |
 
 From the filings: “Shri Vamsi has assumed the charge of the post of CMD of Power Grid Corporation of India Limited with effect from 01st April, 2026.”
 

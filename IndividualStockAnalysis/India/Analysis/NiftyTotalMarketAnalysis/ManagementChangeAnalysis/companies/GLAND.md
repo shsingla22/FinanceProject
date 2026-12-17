@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## GLAND — Gland Pharma Ltd.
 
@@ -8,7 +8,7 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer (CEO) of the Company** | Shyamakant Giri (resignation; last day 2026-04-30) | Deepak Sapra (external; from 2026-11-16) | effective | 2026-03-03 |
+| **Chief Executive Officer** | Shyamakant Giri (resignation; last day 2026-04-30) | Deepak Sapra (external; from 2026-11-16) | effective | 2026-03-03 |
 
 - **Why Shyamakant Giri is leaving, in the filing's words:** “This decision has not come easily, but after careful consideration, I believe it is the right time for me to pursue new opportunities.”
 - In the documents: “Accordingly, Mr. Shyamakant Giri ceases to be the Chief Executive Officer and Key Management Personnel of the Company from close of business hours from April 30, 2026.” — [2026-08-14 Appointment](https://nsearchives.nseindia.com/corporate/GLAND_14082026084203_CEO_Final_Disclosure.pdf) · [2026-03-03 Resignation](https://nsearchives.nseindia.com/corporate/GLAND_03032026190932_CEO_Resignation.pdf)
@@ -37,11 +37,9 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GLAND.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,794.80 on 2026-03-02 (the close before) → ₹3,370.80 on 2026-11-26: **+87.8%**; Nifty 500 +5.5% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Shyamakant Giri** — Chief Executive Officer (CEO) of the Company, in the seat since FY2026 per the annual reports on file.
+**Shyamakant Giri** — Chief Executive Officer, in the seat since FY2026 per the annual reports on file.
 
 The company's results while they held the seat (the year before they took it, to the last full year they held it):
 
@@ -57,13 +55,13 @@ The company's results while they held the seat (the year before they took it, to
 
 ### 4. Track record — the incoming management
 
-**Deepak Sapra** — Chief Executive Officer (CEO) of the Company. from: external; experience: 27 years of executive experience, including over 23 years in the pharmaceutical industry; qualifications: Bachelor's degree in Mechanical Engineering from the Indian Railways Institute of Mechanical and Electrical Engineering, Jamalpur, and a Master's degree in Management from the Indian Institute of Management, Bangalore; recipient of the Chevening Scholarship at the University of Bradford, UK, and a Fulbright Fellow at Carnegie Mellon University, Pittsburgh, USA.
+**Deepak Sapra** — Chief Executive Officer. from: external; experience: 27 years of executive experience, including over 23 years in the pharmaceutical industry; qualifications: Bachelor's degree in Mechanical Engineering from the Indian Railways Institute of Mechanical and Electrical Engineering, Jamalpur, and a Master's degree in Management from the Indian Institute of Management, Bangalore. He was also a recipient of the Chevening Scholarship at the University of Bradford, UK, and a Fulbright Fellow at Carnegie Mellon University, Pittsburgh, USA..
 
-The filing's own profile: “Mr. Deepak Sapra is a seasoned business leader with 27 years of executive experience, including over 23 years in the pharmaceutical industry. He currently serves as the Chief Executive Officer – API and Services at Dr. Reddy's Laboratories Limited (DRL) and as a Board Member of Aurigene Pharma Services.”
+The filing's own profile: “Mr. Deepak Sapra is a seasoned business leader with 27 years of executive experience, including over 23 years in the pharmaceutical industry. He currently serves as the Chief Executive Officer – API and Services at Dr. Reddy’s Laboratories Limited (DRL) and as a Board Member of Aurigene Pharma Services.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
-| Chief Executive Officer – API and Services | Dr. Reddy's Laboratories Limited (DRL) | — | — |
+| Chief Executive Officer – API and Services | Dr. Reddy's Laboratories Limited (DRREDDY) | — | — |
 | Board Member | Aurigene Pharma Services | — | — |
 
 ### 5. On the calls

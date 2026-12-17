@@ -1,0 +1,1091 @@
+{
+ "symbol": "DEEDEV",
+ "stamp": "07630cfc19e107d0f428395b10aca7f5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:49:27",
+ "usage": {
+  "input": 143044,
+  "output": 18133,
+  "seconds": 143
+ },
+ "cost_usd": 0.934836,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1236.0,
+   "sales_prev_ttm_cr": 942.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 293.0,
+   "sales_growth_latest_quarter": 0.08518518518518525,
+   "opm_pct": 20.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 834
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106871555",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867752",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738128",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643862",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528067",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106861599",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106726210",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Updates On Order Book Of The Company For The Month Of November 2025'.",
+    "doc_id": "106462814",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 06, 2026.",
+    "doc_id": "106489383",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Resignation — Resignation of Mr. Sameer Agarwal as Chief Financial Officer of the Company w.e.f. January 05, 2026.",
+    "doc_id": "106489389",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Appointment — Appointment of Mr. Brham Prakash Yadav as Chief Financial Officer of the Company w.e.f. January 07, 2026.",
+    "doc_id": "106489390",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a press release dated January 07, 2026, titled \"Press Release DEE Development Engineers Limited Appoints Brham Prakash Yadav as Chief Financial Officer\".",
+    "doc_id": "106489732",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'Updates On Order Book Of The Company For The Month Of December 2025'.",
+    "doc_id": "106490799",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — DEE Development Engineers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517430",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release for Unaudited Financial Results for Quarter Ended on 31st December 2025\".",
+    "doc_id": "106518222",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106523394",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release (Revised) — a revised press release dated February 03, 2026, titled \"Rectification of Inadvertent error in Press Release for Un-audited Financial Results for the Quarter Ended on 31st December 2025\".",
+    "doc_id": "106523574",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — 'Updates On Order Book Of The Company For The Month Of January 2026'.",
+    "doc_id": "106525616",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — DEEDEV: DEE Development Engineers Limited has submitted to the Exchange that the consolidated financial results for the period ended on December 31, 2025 was uploaded with UDIN on Auditor's Review Report on consolidated financials, however, the UDIN on Auditor's Review Report for standalone financials was inadvertently missed, hence this revision. There is no other change/rectification/revision in",
+    "doc_id": "106529826",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106540959",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106542036",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Awarding of order(s)/contract(s) — DEE Development Engineers Limited has informed the Exchange it is revising the earlier filing where Annexure IV detailing a domestic order of INR 20 Crores was missing inadvertently and there is no change in the aggregate contract value of INR 173 Crores",
+    "doc_id": "106542204",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106546162",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"DEE Development Engineers Secures &#8377;58 Crore Seamless Pipe Manufacturing Contract from Leading Industrial Customer\".",
+    "doc_id": "106546567",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Bagging/Receiving of orders/contracts — DEE Development Engineers Limited has informed its Material Subsidiary M/s DEE Piping Systems (Thailand) Co. Ltd. has received an Order amounting to Euro 1.9 Million equivalent to INR 20 Crores.",
+    "doc_id": "106550351",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Updates On Order Book Of The Company For The Month Of February2026'.",
+    "doc_id": "106552442",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates on Impact of Ongoing Geopolitical Situation and consequent Government Directives on Export Orders and Domestic Customer Supply",
+    "doc_id": "106559486",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560223",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations of its Seamless Pipe Manufacturing plant situated in Anjar, Gujarat",
+    "doc_id": "106561057",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the outcome of order of Hon'ble PSERC revising the Tariff for supply of electricity by its Wholly Owned Subsidiary M/s Malwa Power Private Limited from Rs. 3.50 per kWh to Rs. 5.227 per kWh with an annual escalation of 5% on variable Tariff.",
+    "doc_id": "106576763",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026 about the outcome of order of Hon'ble PSERC revising the Tariff of supply of electricity by its Wholly Owned Subsidiary M/s Malwa Power Private Limited from Rs. 3.50 per kWh to Rs. 5.227 per kWh with an annual escalation of 5% on variable tariff.\".",
+    "doc_id": "106576770",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Order Books of the Company for the month of March 2026'.",
+    "doc_id": "106583045",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Order Book of the Company for the month of April 2026'.",
+    "doc_id": "106614365",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — DEE Development Engineers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633181",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Disclosure of material issue — DEE Development Engineers Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106633415",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — Press Release about the outcome of Financial results for Quarter & Financial Year ended 31st March 2026.",
+    "doc_id": "106633541",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106635315",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging of orders of INR 386.86 Crores (including GST) from Bharat Petroleum Corporation Ltd",
+    "doc_id": "106649349",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of Letter of Intent of INR 206.55 Crores (Excluding GST)",
+    "doc_id": "106651989",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 03, 2026",
+    "doc_id": "106653226",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106654408",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — 'UPDATES ON THE MONTHLY EXECUTION AND ORDER POSITION OF THE COMPANY'.",
+    "doc_id": "106657060",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Outcome of the Fund-Raising Committee meeting approving the corrigendum of EGM Notice and issue thereof.",
+    "doc_id": "106666764",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Bagging/Receiving of orders/contracts — DEE Development Engineers Limited has informed its Wholly Owned Subsidiary M/s DEE Fabricom India Private Limited has received an Order for supply of Windmill towers of Rs. 64 Crores (Inclusive of GST) which is of substantial value in the that WOS.",
+    "doc_id": "106670326",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — approval of Preferential Issue of Securities on a Private Placement Basis",
+    "doc_id": "106678671",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Update on Preferential Issue of equity shares",
+    "doc_id": "106679072",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — receipt of In-Principle approval for listing of specified securities from stock exchange(s)",
+    "doc_id": "106683931",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Intimation of updates on the monthly execution and order position of the company'.",
+    "doc_id": "106691361",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the Listing approval for 5976096 equity shares allotted on a preferential basis",
+    "doc_id": "106710051",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, in relation to the Trading approval for 5976096 equity shares allotted on a preferential basis",
+    "doc_id": "106714787",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — DEE Development Engineers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723371",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106723394",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Announcement under Regulation 30 (LODR) - Press Release\".",
+    "doc_id": "106723838",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Intimation of updates on the monthly execution and order position of the company'.",
+    "doc_id": "106733856",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Disclosure Under Regulation 29 (2) Of Securities And Exchange Board Of India (Substantial Acquisition Of Shares And Takeovers) Regulations, 2011'.",
+    "doc_id": "106738111",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106738120",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106750890",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Corporate Action - Book closure from September 17, 2026 to September 23, 2026 (Both days inclusive)'.",
+    "doc_id": "106752092",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — Compliance Of Regulation 36(1)(B) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106759379",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Annual report along with the Notice of Annual General Meeting",
+    "doc_id": "106759425",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — Business Responsibility and Sustainability Reporting (BRSR) of Financial Year 2025-26",
+    "doc_id": "106759512",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Updates On The Monthly Execution And Order Position Of The Company",
+    "doc_id": "106776134",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Revised updates on the monthly execution and Order Position of the company'.",
+    "doc_id": "106777221",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106792110",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — DEE Development Engineers Limited has informed that its WOS, M/s DEE Fabricom India Private Limited, has received orders/contracts of approximately Rs. 55 Crores (exclusive of GST).",
+    "doc_id": "106810893",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — Monthly Execution & Order Position of the Company.",
+    "doc_id": "106812133",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106818354",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Agreements — Framework Agreement for Supply of pipping solutions to the Nuclear Power Sector.",
+    "doc_id": "106819775",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106858671",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — DEE Development Engineers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860335",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 14, 2026.",
+    "doc_id": "106860350",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-15",
+    "title": "Press Release — a press release dated November 15, 2026, titled \"DEE Development Engineers limited has informed the Exchange a press release dated November 14, 2026 \".",
+    "doc_id": "106861596",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts for supply of Heat Recovery Steam Generator (HRSG) piping worth aggregating USD 3,330,000 (approx. INR 30 Crores)",
+    "doc_id": "106873876",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts by its Wholly Owned Subsidiary DEE Fabricom India Private Limited its second highest Order in this financial year",
+    "doc_id": "106877665",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — '' the execution and Order position of the Company as on 30th November 2026.",
+    "doc_id": "106880974",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "DEE Development Engineers designs and makes process piping for power plants, oil and gas, refining and process industries in India and abroad, with exports historically over half of sales. Its products are pipe spools, fittings and induction bends, modular skids, heavy fabrication such as wind towers and stacks, and, since March 2026, seamless pipes. It sells to EPC contractors and OEMs such as BHEL, L&T, BPCL, Reliance, GE, Siemens and Nooter Eriksen. In Q2 FY27 the core business was 96% of revenue (₹280.1 crore of ₹293.0 crore), and within it process piping was 94% and heavy fabrication 6%. The non-core biomass power and pellet business was 4% (₹12.9 crore).",
+  "new": [
+   {
+    "name": "Seamless pipe plant at Anjar (backward integration)",
+    "kind": "capacity",
+    "what": "The company built a 7,000 MTPA plant at Anjar that makes thick-walled alloy seamless pipes, mainly for large coal-fired boilers; India previously imported all of this product. Commercial production began in March 2026. The plant won its first outside contract (₹58 crore) and an independent L&T pipe order, and management now calls it fully operational. Its output will be split between the company's own projects and direct sales.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production commenced March 2026 (F022); first contract February 2026 (F017).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 58,
+     "capex_cr": 90,
+     "target": "FY28 revenue around Rs. 300 crores, of which ₹150-200 crores direct sales and ₹150-200 crores internal consumption; peak annual revenue around Rs. 450 crore at optimal utilisation",
+     "market": "High-wall-thickness pipes described as currently a 100% import-dependent item in India"
+    },
+    "numbers_note": "The ₹300 crore FY28 figure includes captive use, which does not add to consolidated sales. The ₹58 crore first order and ₹90 crore capex are from F017 and T5. The stated split has varied: 50-50 in T3 and T4, versus ₹150-200 crore each way in T1.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Direct external sales of ₹150-200 crore in FY28 against the FY28 revenue guidance of ₹1,800 crore is about 8-11%. Against the ₹1,236 crore trailing sales it is 12-16%. The captive half only lowers costs.",
+    "earnings_effect": "Management expects at least about 20% EBITDA on seamless pipes. Captive use saves 10-15% on the pipes the company would otherwise buy, though it says the net impact 'will not be very large' because capacity is limited.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "At optimal utilization we expect this plant to generate peak annual revenue of around Rs. 450 crore with an IRR of approximately 30% to 35%"
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, the de facto margin or the de facto revenue may be around about Rs. 300 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "And we do expect that we should be earning at least around 20% EBIDTA of it on this seamless pipe manufacturing also which will help us in our bottom line."
+     }
+    ],
+    "watch": "External seamless sales depend on two tenders (over 8,000 tons) not yet opened and on customer approvals, and actual plant revenue has not yet been disclosed."
+   },
+   {
+    "name": "Nuclear power piping (dedicated plant, EPC framework, planned global JV)",
+    "kind": "business_line",
+    "what": "The company is entering piping for nuclear power plants. It has signed a framework agreement with a domestic EPC contractor covering PHWR, light-water and small modular reactor projects, with its scope limited to shop-made piping. It is negotiating a nuclear piping JV with a global partner and has started building a dedicated nuclear piping plant at Anjar, where machines are arriving. Management itself calls the plan a 'drawing board' blueprint dependent on formal approvals.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Framework agreement signed 16 October 2026 (F061); plant under construction as of Q2 FY27 (T1, P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maybe ₹50-60 crores in FY28 and ₹200 crores at the most in FY29 ('it's just a projection')",
+     "market": "Nuclear capacity of about 8 GW rising to 100 GW by FY47"
+    },
+    "numbers_note": "The company's FY30 revenue ambition of ₹2,500 crore does not include nuclear.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's FY29 ceiling of ₹200 crore is about 16% of trailing sales of ₹1,236 crore, but only about 8-10% of the ₹1,800-2,500 crore sales the company targets for FY28-FY30.",
+    "earnings_effect": "Higher margin than the existing business. Asked whether margins exceed 25%, management said 'Maybe even more', but revenue conversion is 'very, very slow'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Talks with a global partner on a nuclear piping JV are at an advanced stage with closure expected by end of FY27 and our dedicated nuclear piping plant is already under construction."
+     },
+     {
+      "doc": "T1",
+      "quote": "In FY29, it may be ₹200 crores at the most."
+     },
+     {
+      "doc": "T1",
+      "quote": "it's right now, sir, it's just a drawing board sort of a blueprint only."
+     }
+    ],
+    "watch": "The JV has slipped: in August (T3) management targeted closing it in Q2, and now says end of FY27. No nuclear order has been won yet."
+   },
+   {
+    "name": "HRSG and gas-turbine piping for global gas turbine OEMs (Thailand capacity reservation, Siemens, GE)",
+    "kind": "customer_class",
+    "what": "The company is building a business supplying heat-recovery steam generator (HRSG) and gas-turbine piping to global OEMs serving overseas gas power demand. A global player has reserved 60% of the Thailand plant's capacity, and management says the plant is effectively booked for three years. Siemens has placed two orders and a GT-piping understanding is in place. GE gives regular GT piping orders, but its HRSG letter of intent (about US$40 million, counted in the order book) has not become a purchase order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "GE HRSG LOI in FY26; Thailand reservation agreement May 2026 (F028); Siemens orders in the two to three months before November 2026 (T1).",
+    "numbers": {
+     "revenue_cr": 130,
+     "revenue_period": "FY26, Thailand unit (approximately)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 600,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Thailand to reach Rs. 170-200 crores; Siemens 'minimum that 25 to 30 million Euros worth of business' in FY28, mostly GT",
+     "market": null
+    },
+    "numbers_note": "The order book figure is T3's statement of HRSG business of about ₹400 crore in India plus about ₹200 crore from Thailand. The Thailand minimum of US$15.3 million a year is about ₹130 crore at 85 per US$ (assumed rate). €25-30 million is roughly ₹265-315 crore at the ~₹105/€ implied in F018 (€1.9 million = ₹20 crore); this is not a rate the document states for this figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The Thailand target of ₹170-200 crore plus Siemens business of roughly ₹265-315 crore comes to about ₹435-515 crore. That is roughly 24-29% of the ₹1,800 crore FY28 guidance and less of later-year sales. Thailand's ~₹130 crore is already in sales, so the band is set at 10-25%.",
+    "earnings_effect": "Higher margin than the existing business. GT piping is 'comparatively a much higher margin business', and management agreed Thailand job-work EBITDA would be 'much higher than 20%'.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "DEE Thailand: 60% HRSG capacity reserved by a global player; min. US$15.3 Mn p.a. (2027–29)"
+     },
+     {
+      "doc": "T1",
+      "quote": "Nothing will happen in Q3, Q4, because still we do not have any order from them officially."
+     },
+     {
+      "doc": "T3",
+      "quote": "it's a comparatively a much higher margin business and the efforts required are also comparatively lesser."
+     }
+    ],
+    "watch": "The GE HRSG LOI has not turned into a purchase order since February, and execution, if any, has been pushed to FY28."
+   },
+   {
+    "name": "Biomass pellet manufacturing",
+    "kind": "business_line",
+    "what": "The company commissioned a 72,000 MTPA plant at Muktsar, next to its Malwa biomass power plant, that turns paddy straw into pellets for co-firing in thermal power plants. It is also working on pellets for industrial furnaces. The move is meant to stop the cash losses of the non-core power business. Q2 FY27 was the first near-full quarter of operation, and management expects to run both plants fully in H2.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commenced operations midway through Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 29.0,
+     "revenue_period": "H1 FY27, whole non-core segment (power plus pellets)",
+     "share_of_sales_pct": 4,
+     "growth_pct": 14.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around Rs. 80 crore of non-core revenue this year (power plus pellets)",
+     "market": null
+    },
+    "numbers_note": "Pellet revenue is not disclosed separately. An April filing projected FY27 non-core revenue of ₹47.71 crore including ₹23.4 crore from pellets; the target was later raised to about ₹80 crore combined. The 4% share is Q2 FY27 non-core revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹80 crore combined non-core target is about 6% of trailing sales of ₹1,236 crore, but the pellet portion alone was projected at ₹23.4 crore (about 2%).",
+    "earnings_effect": "The pellets are expected to offset the FY26 non-core loss of about ₹36 crore and make the segment EBITDA-neutral, 'there may not be any gain also' (T5). The presentation calls the pellets high-margin.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It converts paddy straw and other Agri residuals into pellets that are supplied to thermal power plants for co-firing with coal."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect to run both plants fully in H2 and we remain on track for around Rs. 80 crore of non-core revenue this year."
+     },
+     {
+      "doc": "F026",
+      "quote": "the projected revenue for FY 27 shall be ~ Rs. 47.71 crores which includes Rs. 23.4 crores from the pallet plant."
+     }
+    ],
+    "watch": "Moisture in the rainy season limits production, offtake has been weak, and the structure for additional capacity is unclear: the presentation says it will sit under an InvIT, while the MD said 'It is part of the company'."
+   },
+   {
+    "name": "Wind tower fabrication (DEE Fabricom)",
+    "kind": "product",
+    "what": "The heavy fabrication subsidiary has moved into tubular steel windmill towers for renewable energy projects. In the last year it received its highest-ever order (about ₹90 crore), followed by ₹64 crore, ₹55 crore and a further December order for a 155 MW project. Heavy fabrication revenue is rising on wind tower execution.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First large wind tower order February 2026 (F009, P2).",
+    "numbers": {
+     "revenue_cr": 17.9,
+     "revenue_period": "Q2 FY27, whole heavy fabrication segment",
+     "share_of_sales_pct": 6,
+     "growth_pct": 23.3,
+     "order_book_cr": null,
+     "order_value_cr": 209,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹209 crore is the sum of the ₹90 crore (P2), ₹64 crore including GST (F037) and ₹55 crore excluding GST (F058) orders; the December 2026 order's value is not given. The 6% is heavy fabrication's share of core revenue in Q2 FY27. Heavy fabrication capacity is stated as 32,400 MTPA in P2 but 22,800 MTPA in P1.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Heavy fabrication ran at about ₹72 crore a year in Q2 FY27 (6% of core revenue), and wind tower orders of over ₹200 crore in the year point to a segment of roughly 5-10% of sales.",
+    "earnings_effect": "Management said heavy fabrication margins would be 'almost to the same tune' as the group's ~19% EBITDA, with more with-material jobs lowering the percentage but raising absolute profit.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "~₹90 Cr windmill tower order establishes entry into renewable energy fabrication."
+     },
+     {
+      "doc": "P1",
+      "quote": "Heavy Fabrications: Q2 FY27 revenue stood at ₹17.9crore in comparison to ₹14.6 crore in Q2 FY26 , up 23.3% YoY, led by ramp-up in windmill tower execution and structural fabrication."
+     },
+     {
+      "doc": "T4",
+      "quote": "you can very well consider that in heavy fabrication also, it will be almost to the same tune"
+     }
+    ],
+    "watch": "Several of the orders are emailed intents rather than firm purchase orders, and the December order carries delay penalties of up to 5% of the supply price."
+   },
+   {
+    "name": "Anjar 30,000 MTPA pipe fabrication facility ramp-up",
+    "kind": "capacity",
+    "what": "The company expanded Anjar pipe fabrication capacity from 6,000 to 30,000 MTPA by September 2025. The facility sits near Kandla and Mundra ports, is dedicated to oil and gas, and frees the Palwal plant for power-sector work. It ran at about 50% utilisation in Q1 FY27, and management targets 70-75% next year and close to 100% by end of FY28.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Capacity reached 30,000 MTPA by September 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around Rs. 1,500 crores from Anjar facility only by '28-29",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A stated ₹1,500 crore from Anjar alone by FY28-29 would be well over a quarter of the ₹1,800-2,500 crore group sales targeted for FY28-FY30.",
+    "earnings_effect": "Management cites operating leverage on a largely fixed cost base, lower logistics costs near the ports, and automation as drivers of higher margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, our plan is around Rs. 1,500 crores from Anjar facility only and by ‘28-29, we should be able to do it."
+     },
+     {
+      "doc": "T3",
+      "quote": "As I said, presently we are using our Anjar facility to around 50% or something like that."
+     }
+    ],
+    "watch": "Reaching the ₹1,500 crore Anjar target requires roughly doubling utilisation in about two years."
+   },
+   {
+    "name": "Data centre piping",
+    "kind": "business_line",
+    "what": "The company is exploring metallic piping for data centres. It received a small trial order from a German data centre player, now on hold after that customer's merger. It has also held talks with a large US player on a possible back-to-back partnership. Management says it has not been able to focus on this segment because existing customers keep it busy.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Trial order mentioned in the call before T1; US discussion in the month before November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "~₹25 Cr piping per 25MW of data centre capacity (P1)"
+    },
+    "numbers_note": "The trial order was ₹30-40 lakh (₹0.3-0.4 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only order is ₹0.3-0.4 crore, is on hold, and no target is given.",
+    "earnings_effect": "Management said value addition 'may be less than what we are doing at present' (T3).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It's not that it's going to make any difference, it’s hardly ₹30-40 lakhs of orders only, but it was just a trial order."
+     },
+     {
+      "doc": "T1",
+      "quote": "we had a very good meeting with one of the very big US player who is trying to do a lot of automation in data center piping."
+     }
+    ],
+    "watch": "No firm arrangement exists, and management bandwidth is committed to the core business."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-30",
+    "what": "Purchase order for manufacturing and supply of piping",
+    "customer": "Bharat Petroleum Corporation Ltd",
+    "value_cr": 386.86,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "we wish to inform that the Company and its material subsidiary have secured contracts aggregating INR 386.86 Croes (Including GST)."
+   },
+   {
+    "date": "2026-06-02",
+    "what": "Letter of intent for critical piping (main steam and hot reheat) for power",
+    "customer": "A Maharatna public sector power-sector EPC (name not disclosed)",
+    "value_cr": 206.55,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "we wish to inform that the Company has secured contracts aggregating INR 206.55 Croes (Excluding GST)."
+   },
+   {
+    "date": "2026-02-23",
+    "what": "Contracts including a BHEL letter of intent for critical piping (headers and vessels) and Thailand job-work and with-material orders",
+    "customer": "BHEL and others",
+    "value_cr": 173,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "the Company and its material subsidiary have secured contracts aggregating INR 173 Croes (approximately)"
+   },
+   {
+    "date": "2026-05-21",
+    "what": "Reservation of 60% of Thailand capacity for HRSG pipe spool fabrication, with a minimum of US$15.3 million a year over 2027-29 (about ₹130 crore a year at 85 per US$, assumed rate)",
+    "customer": "An international EPC company (name not disclosed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "DEE piping System (Thailand) Co. Limited, a material subsidiary of the Company, entered into Reservation Agreement with an International EPC Company and received a significant order/contract;"
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Wind tower order, the highest in the subsidiary's history",
+    "customer": "Not disclosed",
+    "value_cr": 90,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "~₹90 Cr windmill tower order establishes entry into renewable energy fabrication."
+   },
+   {
+    "date": "2026-06-23",
+    "what": "Supply of windmill towers",
+    "customer": "Ganeko Solar Private Limited",
+    "value_cr": 64,
+    "new_segment": true,
+    "doc": "F037",
+    "quote": "M/s DEE Fabricom India Private Limited has received an Order for supply of Windmill towers of Rs. 64 Crores (Inclusive of GST)"
+   },
+   {
+    "date": "2026-02-27",
+    "what": "First contract for alloy steel seamless pipes from the new Anjar plant",
+    "customer": "A joint venture of an Indian and foreign conglomerate in the power sector",
+    "value_cr": 58,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "Contract value: ₹58 crore (first mandate in seamless pipe category)"
+   },
+   {
+    "date": "2026-10-08",
+    "what": "Emailed intent for supply of windmill towers",
+    "customer": "Not disclosed",
+    "value_cr": 55,
+    "new_segment": true,
+    "doc": "F058",
+    "quote": "its WOS, M/s DEE Fabricom India Private Limited, has received orders/contracts of approximately Rs. 55 Crores (exclusive of GST)."
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Modules and off-skid piping fabrication, delivery by July 2027",
+    "customer": "A US-based EPC company",
+    "value_cr": 46,
+    "new_segment": false,
+    "doc": "F060",
+    "quote": "we wish to inform that the Company has a secured contracts aggregating INR 46 Croes;"
+   },
+   {
+    "date": "2026-08-20",
+    "what": "Pipe shop fabrication work on a job-work basis",
+    "customer": "Reliance Industries Ltd.",
+    "value_cr": 36,
+    "new_segment": false,
+    "doc": "F050",
+    "quote": "has secured contracts aggregating INR 36 Croes (Including GST) on job work basis."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2586.43,
+   "as_of": "2026-10-31",
+   "doc": "T1",
+   "quote": "The momentum continued into October with an order flow of Rs. 148 crores taking the order book to Rs. 2,586 crores as of 31st October"
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-16",
+    "kind": "partnership",
+    "with": "A domestic EPC contractor (name not disclosed)",
+    "what": "Framework agreement to jointly pursue nuclear power projects, with the company acting as piping partner",
+    "opens": "Entry into nuclear piping across PHWR, light-water and small modular reactor projects in India",
+    "value_cr": null,
+    "doc": "F061",
+    "quote": "we wish to inform that the Company has entered into a Framework Agreement with a domestic EPC contractor, for jointly pursuing business opportunities in the nuclear power sector."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "A global partner (name not disclosed)",
+    "what": "Planned nuclear piping JV, in advanced talks",
+    "opens": "The pre-qualifications needed for export nuclear piping jobs",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Talks with a global partner on a nuclear piping JV are at an advanced stage with closure expected by end of FY27 and our dedicated nuclear piping plant is already under construction."
+   },
+   {
+    "date": "2026-05-21",
+    "kind": "partnership",
+    "with": "An international EPC company (name not disclosed)",
+    "what": "Reservation of 60% of the Thailand plant's capacity for HRSG pipe spools",
+    "opens": "Multi-year assured HRSG work, with a stated minimum of US$15.3 million a year over 2027-29",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "DEE piping System (Thailand) Co. Limited, a material subsidiary of the Company, entered into Reservation Agreement with an International EPC Company and received a significant order/contract;"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Siemens",
+    "what": "Understanding (minutes of meeting) for continuous gas-turbine piping business",
+    "opens": "A second major global gas turbine OEM, starting at about 10 units a year at about €1-1.5 million each",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "We have already signed a sort of understanding or an MOM with them that from next year onwards, we shall be getting continuous business with them for GT piping."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Not disclosed",
+    "what": "Green hydrogen clean-tech partnership",
+    "opens": "Optional entry into the hydrogen segment; no further detail is given",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Green Hydrogen clean-tech partnership signed entry into new energy segment"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Capital spending is building across Indian thermal power, refining and process industries, and overseas markets are picking up.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India's CAPEX cycle continues to build momentum across thermal power, refining and process industries and we are seeing a clear pick-up in our overseas markets as well."
+   },
+   {
+    "condition": "Specialised HRSG and gas-turbine piping suppliers are scarce globally, and Indian competition is limited.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "I can only say that there is a huge traction. People, suppliers or vendors for this particular product are not available."
+   },
+   {
+    "condition": "BHEL and L&T are slow to release domestic power piping orders.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the bigger orders are not coming as should have been there because the process at BHEL is extremely slow."
+   },
+   {
+    "condition": "Private power producers such as JSW and Adani are building thermal plants, giving the company very large potential customers outside the public sector.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "with JSW and with Adani, we are in a very, very advanced stage of finalization."
+   },
+   {
+    "condition": "The regulator raised the Malwa biomass power tariff, reducing losses in the non-core segment; an APTEL appeal for a further increase is pending.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Malwa Power tariff raised 49% to ₹5.224/kWh; APTEL appeal filed"
+   }
+  ],
+  "summary": "DEE is mainly a large process-piping fabricator, and most of its growth still comes from more of the same work: power and oil-and-gas piping, helped by the new 30,000 MTPA Anjar plant and a record order book of about ₹2,586 crore at end-October 2026. Genuinely new businesses are a seamless pipe plant (commercial since March 2026), a nuclear piping push (framework agreement signed, plant under construction, global JV in talks), wind tower fabrication, biomass pellets and an early data-centre trial. The seamless plant is the most advanced new business. Management sees about ₹300 crore of plant revenue in FY28, of which ₹150-200 crore would be outside sales, or roughly 8-11% of the ₹1,800 crore FY28 guidance, at about 20% EBITDA. Nuclear could reach ₹50-60 crore in FY28 and at most ₹200 crore in FY29, at margins management puts at 25% or more, but it is at the blueprint and approval stage and the JV has slipped from Q2 to end-FY27. Global gas-turbine OEM work, through the Thailand capacity reservation and new Siemens business, could be 10-25% of sales at higher margins, but GE's HRSG letter of intent has still not become a purchase order. Pellets mainly aim to remove the roughly ₹36 crore FY26 loss of the power business rather than add profit. Against trailing sales of ₹1,236 crore and a ₹1,500 crore FY27 target that needs about ₹913 crore in H2, the new businesses are still small today, and their earnings contribution remains largely unproven.",
+  "nothing_new_because": null
+ }
+}

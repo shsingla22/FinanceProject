@@ -1,0 +1,587 @@
+{
+ "symbol": "MARKSANS",
+ "stamp": "5bc5a2e98a37795719d75c8a9b4902c1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:45",
+ "usage": {
+  "input": 135116,
+  "output": 13929,
+  "seconds": 115
+ },
+ "cost_usd": 0.8190440000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3391.0,
+   "sales_prev_ttm_cr": 2730.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 940.0,
+   "sales_growth_latest_quarter": 0.3055555555555556,
+   "opm_pct": 23.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 449
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858587",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750632",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653560",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531876",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451735",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843949",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738624",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \" US FDA cGMP inspection at Company s 2nd manufacturing facility located at Plot No. A-1, Phase 1-A, Verna Industrial Estate, Verna, Goa, India concluded with zero Form 483 observation.\".",
+    "doc_id": "106434402",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Observance of Vigilance Awareness Week 2025' and appealed to all shareholders and other stakeholders to take e-pledge.",
+    "doc_id": "106434763",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Marksans Pharma Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106442823",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Marksans Pharma Limited Press Release regarding unaudited financial results for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106442857",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Press Release — a press release dated November 17, 2025, titled \"Marksans Pharma Limited's wholly owned subsidiary Relonchem Limited receives Marketing Authorisation for its Products from UK MHRA.\".",
+    "doc_id": "106447215",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Marksans Pharma Limited s wholly owned subsidiary Marksans Pharma Inc. receives USFDA approval for Loperamide Hydrochloride Tablets USP, 2 mg (OTC)\".",
+    "doc_id": "106449699",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Marksans Pharma Limited's wholly owned subsidiary Relonchem Limited receives Marketing Authorisation for its product Cetirizine Dihydrochloride 1 mg/ml oral solution\".",
+    "doc_id": "106450840",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — incorporation of two new wholly owned subsidiary companies",
+    "doc_id": "106508044",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — approval of Unaudited financial results for the quarter and nine months ended 31 December, 2025",
+    "doc_id": "106521275",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"unaudited financial results for Q3 FY26\".",
+    "doc_id": "106521372",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — its Official's participation in Investec India Promoter & Founder conference 2026",
+    "doc_id": "106553898",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — opening of Special Window for Re-lodgment of Transfer Requests of Physical Shares",
+    "doc_id": "106554892",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"USFDA approval for Benzonatate Capsules USP, 100 mg & 200 mg (Rx)\".",
+    "doc_id": "106577022",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Marksans Pharma Limited has submitted to the Exchange, the Audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106641029",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Marksans Pharma Marksans Pharma Hits Historic Triple: Highest Revenue, EBITDA & PAT &#8377;3,000 Cr Net Income Guidance Delivered\".",
+    "doc_id": "106641060",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Marksans Pharma to Acquire 100% of Netherlands-based QliniQ B.V., Strengthening Presence in European Markets\".",
+    "doc_id": "106650475",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Second 100 DAY CAMPAIGN - \"SAKSHAM NIVESHAK\"'.",
+    "doc_id": "106652298",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Update on acquisition of QliniQ B.V.",
+    "doc_id": "106664418",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Second 100 DAY CAMPAIGN - \"SAKSHAM NIVESHAK\"'.",
+    "doc_id": "106671013",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Machine Readable Form / Legible copy of Financial Results'.",
+    "doc_id": "106676829",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 03, 2026.",
+    "doc_id": "106685479",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates regarding Annual General Meeting scheduled to be held on 27 August 2026.",
+    "doc_id": "106685523",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates regarding Record Date 20 August 2026 for payment of dividend.",
+    "doc_id": "106685529",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"Marksans Pharma signed a definitive agreement to acquire 100 percent share capital of a German based Company namely ABCnow GmbH\".",
+    "doc_id": "106690064",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Second 100 DAY CAMPAIGN - \"SAKSHAM NIVESHAK\" Phase IV",
+    "doc_id": "106701475",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — acquisition of 100 percent share capital of ABCnow GmbH.",
+    "doc_id": "106703637",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106723444",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Marksans Pharma Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106738614",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release dated 12 August 2026 on the unaudited financial results of the Company for the quarter ended 30 June 2026\".",
+    "doc_id": "106738626",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Intimation Under Regulation 30 The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ESG score by Crisil ESG Ratings & Analytics Ltd",
+    "doc_id": "106757469",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — opening of Special Window for Re-lodgment of Transfer Requests of Physical Shares",
+    "doc_id": "106783068",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Marksans Pharma Limited has submitted to the Exchange, unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106843938",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press release dated 4 November 2026 regarding unaudited financial results for the quarter and half year ended 30 September 2026.\".",
+    "doc_id": "106843967",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — USFDA inspection at Company s manufacturing facility in Verna, Goa, India",
+    "doc_id": "106868420",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Marksans Pharma makes generic medicines, mostly over-the-counter (OTC) products, in its own plants in Goa (two units), the US and the UK. It sells them mainly as store brands and private labels to large retailers, and also sells generic prescription (Rx) products. In FY26 OTC was 80.0% of sales and Rx 20.0%. In Q2 FY27 revenue was ₹940 crore: US & North America ₹421 crore (44.8%), UK & Europe ₹405 crore (43.0%), Australia & New Zealand ₹101 crore (10.7%) and Rest of World ₹14 crore (1.5%). Sales for the last four quarters were ₹3,391 crore.",
+  "new": [
+   {
+    "name": "Own front-end business in continental Europe (QliniQ Netherlands, ABCnow and Marksans GmbH Germany, Marksans Pharma Europe Ireland)",
+    "kind": "geography",
+    "what": "Until FY26 the company's European sales came from the UK. In 2026 it bought QliniQ B.V. in the Netherlands (consolidated from Q1 FY27) and ABCnow GmbH in Germany (consolidated from Q2 FY27). It also set up its own subsidiaries in Germany and Ireland, where filings and licensing are under way. This gives it owned sales and distribution channels in continental Europe, which management describes as mostly an Rx market (about 80–85% Rx), and management plans more European acquisitions within the next 12 months.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "QliniQ acquisition agreed 1 June 2026 and completed June 2026 (effective 1 April 2026); ABCnow agreed 8 July 2026 and completed 20 July 2026; Ireland and Germany subsidiaries set up in FY26",
+    "numbers": {
+     "revenue_cr": 84,
+     "revenue_period": "H1 FY27 (QliniQ; ₹44 cr in Q1, ~₹40 cr in Q2)",
+     "share_of_sales_pct": 4.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "QliniQ 'around INR150 crores to INR175 crores' revenue for FY27; Europe 'about INR1,000-odd crores' more or less within five years (reconfirmed on the Q2 FY27 call)",
+     "market": null
+    },
+    "numbers_note": "The 4.7% share is ₹84 cr out of H1 FY27 revenue of ₹1,781 cr. ABCnow's revenue is not stated separately. About ₹95 cr was spent on acquisitions in H1 FY27, but no price is given for either deal. Management also said in Q1 that Europe could be about ₹180 cr in FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "QliniQ's FY27 guidance of ₹150–175 cr is about 4.4–5.2% of trailing sales of ₹3,391 cr. The ₹1,000 cr Europe target is set for about five years out, when it would be roughly 17% of the ₹6,000 cr goal. Three years out it would sit in between, against the stated ₹5,000 cr company target.",
+    "earnings_effect": "From Q2 FY27 the company amortises acquired intangibles over 10 years, which raised depreciation and amortisation from ₹24.9 cr to ₹32.1 cr quarter on quarter. Germany carried start-up costs of 'a couple of crores'. Management says European margins are 'relatively better' than in the competitive US market.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "QliniQ in the Netherlands contributed approximately INR84 crores for the first half, while ABCnow and Marksans GmbH are strengthening our platform in Germany."
+     },
+     {
+      "doc": "T2",
+      "quote": "We expect QliniQ will do around INR150 crores to INR175 crores in terms of the revenue overall for the year."
+     },
+     {
+      "doc": "T2",
+      "quote": "In the next three to five years, let’s say, more or less within five years, we are hoping that that geography can do about INR1,000-odd crores."
+     }
+    ],
+    "watch": "Most of the planned growth depends on further acquisitions at sensible prices and on licences in Ireland and Germany, none of which is yet in place."
+   },
+   {
+    "name": "Branded prescription (Rx) division in Australia & New Zealand under Nova Pharma",
+    "kind": "business_line",
+    "what": "Nova, the company's 60%-owned Australian subsidiary, had sold OTC products for about two decades. In FY26 it entered branded prescription generics and launched 11 Rx brands, for example Vymaze nasal spray and Rinidate (methylphenidate). The Vymaze nasal sprays are outsourced for now and are to be brought in-house. Q2 FY27 ANZ revenue grew 64% to ₹100.6 cr, and the company credits the Rx portfolio for that growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26 (Rx division established with 11 product launches)",
+    "numbers": {
+     "revenue_cr": 100.6,
+     "revenue_period": "Q2 FY27 (whole ANZ segment; the Rx portion is not stated)",
+     "share_of_sales_pct": 10.7,
+     "growth_pct": 64.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"We see Australia growing over the next three years to a $100 million subsidiary.\"",
+     "market": null
+    },
+    "numbers_note": "All figures are for the whole ANZ segment; no Rx split is given. If the target is in US$, $100 million is about ₹850 cr at an assumed 85 per US$. An analyst on the Q4 FY26 call called it AUD100 million. Marksans owns 60% of Nova.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The whole ANZ business is aimed at about $100 million (about ₹850 cr, roughly 17% of the ₹5,000 cr three-year company target), up from 10.7% of sales today. How much of that would come from Rx is not stated.",
+    "earnings_effect": "Not stated. Profit attributable to shareholders is shared with the 40% minority owner of Nova.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "More importantly, through Nova Pharma, we have entered the prescription segment for the first time and launched 11 branded generic products."
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenue up 64.0% YoY to ₹100.6 cr, driven by strong traction in the branded prescription (Rx) portfolio under Nova Pharmaceuticals."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see Australia growing over the next three years to a $100 million subsidiary."
+     }
+    ],
+    "watch": "Rx revenue is never broken out, so the division's actual size and profitability cannot yet be checked."
+   },
+   {
+    "name": "Goa Unit 2 (plant acquired from Teva) ramping up",
+    "kind": "capacity",
+    "what": "The company bought a large plant in Verna, Goa from Teva Pharma India. Its capacity can scale to 8 bn units a year, and the plan is to make tablets, ointments, liquids and creams there. The plant passed a US FDA inspection with zero observations in November 2025. It is now an important source of the company's growth and operating leverage, while running at only about half of capacity.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The acquisition appears in the company's key-events list for 2023–2024; US FDA clearance came in November 2025",
+    "numbers": {
+     "revenue_cr": 560,
+     "revenue_period": "run rate stated in February 2026 (₹560–600 cr)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"Our objective was to hit about INR 800 crores odd.\"",
+     "market": null
+    },
+    "numbers_note": "The Q1 FY27 transcript gives 'INR50-plus crores' against an 'INR80 crores' objective, which conflicts with the ₹560–600 cr and ₹800 cr figures given in February 2026. Utilisation was said to be close to 50% in May 2026.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A run rate of ₹560–600 cr is about 17% of trailing sales of ₹3,391 cr. The stated ₹800 cr objective would be about 16–20% of the ₹4,000–5,000 cr revenue targets.",
+    "earnings_effect": "Management says the plant adds 'tremendous value on operating leverage'. Hiring at the plant raised employee costs and weighed on FY26 margins until utilisation rose.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We are trending around INR 560 crores to INR 600 crores odd from the Teva facility. Our objective was to hit about INR 800 crores odd."
+     },
+     {
+      "doc": "F001",
+      "quote": "US FDA cGMP inspection at Company s 2nd manufacturing facility located at Plot No. A-1, Phase 1-A, Verna Industrial Estate, Verna, Goa, India concluded with zero Form 483 observation."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we are at very close to 50% of our capacity today, maybe shying away from the 50% but very close to that."
+     }
+    ],
+    "watch": "New dosage forms at the plant still need capex and approvals. A further block or a plant acquisition is only at the dialogue stage, and the company's other Verna facility (L-82/L-83) received a Form 483 with 6 procedural observations in November 2026."
+   },
+   {
+    "name": "Entry into Canada",
+    "kind": "geography",
+    "what": "The company incorporated Marksans (Canada) Inc. in January 2026 and filed 14 products in FY26. It has received initial approvals. It plans a US-style mix of about 80% OTC and 20% Rx, with commercial revenue expected in the coming quarters.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls Canada smaller than any of its existing geographies. The smallest of those, Rest of World, was ₹14 cr or 1.5% of sales in Q2 FY27.",
+    "earnings_effect": "Not stated. An organic set-up is to be built once approvals arrive.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "New entity incorporated; product filings underway and initial approvals received. Commercial revenue expected in the coming quarters."
+     },
+     {
+      "doc": "T3",
+      "quote": "One has to understand that Canada is relatively a smaller market than any of our countries, any of the geographies we are into."
+     }
+    ],
+    "watch": "No revenue has been reported yet, and the expected timing has already slipped from 'towards the end of the financial year' to 'coming quarters'."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 1912.5,
+   "as_of": "2026-11-05",
+   "doc": "T1",
+   "quote": "Within the next three years, I do believe our order book will increase from $225 million to $300 million."
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-16",
+    "kind": "acquisition",
+    "with": "QliniQ B.V. (Netherlands)",
+    "what": "Acquisition of 100% of a profitable Netherlands-based generics company with an Rx tilt",
+    "opens": "An owned front-end sales channel in the Netherlands and a first base in continental Europe",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "the Company has completed the process of acquiring 100% share capital of QliniQ B.V. based in the Netherlands."
+   },
+   {
+    "date": "2026-07-20",
+    "kind": "acquisition",
+    "with": "ABCnow GmbH (Germany)",
+    "what": "Acquisition of 100% of a German company with Rx and OTC products and its own sales, marketing and distribution",
+    "opens": "Owned market access in Germany, which management calls a big market",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Marksans Pharma Limited has entered into a definitive agreement to acquire 100% of the share capital of ABCnow GmbH, a Germany based pharmaceutical company with frontend sales, marketing, and distribution capabilities across German healthcare market."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material and API costs are rising with crude oil and the war, and are now coming through in inventory costs after Q1 used up cheaper stock",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, we are now seeing an increase in inventory costs, resulting in gross margin moving to 58.5% from 59.1% in the previous quarter."
+   },
+   {
+    "condition": "Freight costs have nearly doubled",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Notably, freight costs have nearly doubled in the current environment. Higher freight contributed approximately INR20 crores to the sequential increase in other expenses."
+   },
+   {
+    "condition": "US consumers are squeezed by inflation and fuel prices, which softens demand for medicines",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Obviously, with costs going up, I think medicines are literally the last priority on everyone's mind."
+   },
+   {
+    "condition": "West Asia conflict is disrupting shipments to the Middle East and Rest of World markets",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Revenue declined 47.0% YoY and 29.6% QoQ, amidst the West Asia crisis."
+   },
+   {
+    "condition": "Some large competitors in US OTC are struggling",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "We do see some of the big players are struggling a bit, but that is always good news for us."
+   }
+  ],
+  "summary": "Marksans is still mainly a US and UK store-brand OTC and generic manufacturer, but four things are new.\n\n1. **Continental Europe:** It has built an owned front-end there through the QliniQ (Netherlands) and ABCnow (Germany) acquisitions plus new German and Irish subsidiaries. QliniQ alone added about ₹84 cr in H1 FY27 (about 5% of sales) and is guided at ₹150–175 cr for FY27. Management targets about ₹1,000 cr from Europe within five years and plans more acquisitions, but the new amortisation on acquired intangibles is already pulling down profit.\n2. **Branded Rx in Australia:** Nova launched 11 branded Rx products in FY26 and helped ANZ grow 64% to 10.7% of sales, with a $100 million three-year target for the whole subsidiary. The Rx portion is not disclosed.\n3. **Goa Unit 2:** The plant bought from Teva runs at about ₹560–600 cr a year at around half capacity and drives operating leverage.\n4. **Canada:** Still pre-revenue and small.\n\nOn the latest call (T1), management raised its EBITDA margin view from 20–21% to 21–22% and said ₹4,000 cr of revenue is expected next year rather than within two years. It also cautioned that higher input and freight costs will keep the gross margin nearer 55–56%.\n\nThe US order book stated is $225 million, about ₹1,912 cr at an assumed 85 per US$. This is an order book for the US only, not a company-wide backlog.\n\nStill unproven: further European deals, Irish and German licensing, Canadian revenue, and the Rx economics in Australia.",
+  "nothing_new_because": null
+ }
+}

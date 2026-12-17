@@ -1,0 +1,467 @@
+{
+ "symbol": "KSL",
+ "stamp": "8d8b0e9945405d0694a1765a13ec4f3f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:29:40",
+ "usage": {
+  "input": 99113,
+  "output": 5492,
+  "seconds": 46
+ },
+ "cost_usd": 0.5062920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1905.0,
+   "sales_prev_ttm_cr": 1927.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 494.0,
+   "sales_growth_latest_quarter": 0.08333333333333326,
+   "opm_pct": 22.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 902
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Regulation 30 of SEBI LODR-Cessation",
+    "doc_id": "106434192",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — Disclosure U/R 30 of SEBI LODR-Update regarding Subsidiary",
+    "doc_id": "106457697",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "General Updates — Intimation U/R 30 of SEBI LODR - Intimation of proposed equity share acquisition",
+    "doc_id": "106477404",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Regulation 30 of SEBI LODR - Update Acquisition of Equity Shares",
+    "doc_id": "106482670",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Regulation 30 of SEBI LODR-Update regarding acquisition of Subsidiary Shares",
+    "doc_id": "106496109",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR-Updates on Re-appointment of Managing Director",
+    "doc_id": "106498957",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Kalyani Steels Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517408",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Disclosure U/R 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106517863",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106542704",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR - Intimation of proposed equity share acquisition",
+    "doc_id": "106572009",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Announcement U/R 30 of SEBI (LODR) Regulations, 2015 - Update on Acquisition of Equity Shares",
+    "doc_id": "106575722",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Resignation — Resignation of Mr Maheshwari as Chief Finan of the company w.e.f. May 09, 2026.",
+    "doc_id": "106591633",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Kalyani Steels Limited has submitted to the Exchange regarding Audited Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026",
+    "doc_id": "106614569",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr.Shishir Joshipura as Independent Director of the company w.e.f. May 08, 2026.",
+    "doc_id": "106614583",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Appointment — Appointment of Mr.Bantu Upendra Kumar Patro as Chief Financial Officer of the company w.e.f. May 09, 2026.",
+    "doc_id": "106614584",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Determination of Materiality KMP Contact Details",
+    "doc_id": "106615061",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR-Cessation due to completion of second ID Term",
+    "doc_id": "106627024",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR-Letters to Investors-IEPF Transfer",
+    "doc_id": "106668030",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR - Proceedings of Postal Ballot",
+    "doc_id": "106669623",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Appointment — Appointment of Mrs. Vartika Shukla as Non- Executive Additional Independent Director of the company w.e.f. Jun 24, 2026.",
+    "doc_id": "106672743",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR-Cessation due to ID Term Completion",
+    "doc_id": "106676329",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Action(s) taken or orders passed — Announcement U/R 30 of SEBI LODR",
+    "doc_id": "106696205",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR - Resumption of Manufacturing Operations",
+    "doc_id": "106701438",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — Kalyani Steels Limited Communication to Shareholders for Tax Deduction at Source (TDS) on Dividend for FY 2025-26.",
+    "doc_id": "106707852",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Proceedings of Postal Ballot",
+    "doc_id": "106721901",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Kalyani Steels Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106730860",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106757737",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Re-Appointment of Mr.B.N. Kalyani as Non- Executive Director of the company w.e.f. August 27, 2026.",
+    "doc_id": "106759526",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Appointment — Re-Appointment of Mr.M.U. Takale as Non- Executive Director of the company w.e.f. August 27, 2026.",
+    "doc_id": "106759527",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — Appointment of Mr Ajay Kirtane as Additional Non- Executive Independent Director of the company w.e.f. September 07, 2026.",
+    "doc_id": "106772883",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Announcement U/R 30 of SEBI LODR- Proceedings of Postal Ballot",
+    "doc_id": "106821923",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Kalyani Steels Limited has submitted to the Exchange, Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026",
+    "doc_id": "106831973",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Resignation of Mr.B.N. Kalyani as the Chairman and Non-Executive Non-Independent Director",
+    "doc_id": "106831974",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Appointment of Mr.B.N. Kalyani, as the Chairman Emeritus",
+    "doc_id": "106831975",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Appointment of Mr.Amit B. Kalyani as the Chairman of the Board of Directors",
+    "doc_id": "106831976",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Appointment of Senior Management Personnel Ms.Geeta Shamrao Jadhav as Chief Human Resource Officer (CHRO)",
+    "doc_id": "106831983",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release of the Company\".",
+    "doc_id": "106832007",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106832504",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )",
+    "doc_id": "106873410",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kalyani Steels makes forging and engineering quality carbon and alloy steel through the blast furnace route. It runs one integrated plant at Ginigera, Karnataka, with 250,000 MT of annual capacity and sold 243,388 tons in FY 2026. It sells mainly to forgers and to makers of automotive, bearing, seamless tube, energy, oil and gas and engineering components. Of FY 2026 revenue from operations of ₹1,845.6 crore: rolled products were ₹1,565.7 crore (about 85%), as-cast blooms ₹118.9 crore, foundry and blast-furnace coke ₹66.3 crore, and trading ₹62.3 crore. Two promoter-group companies are large customers: steel sales to Bharat Forge were ₹473.2 crore (about 26% of revenue from operations) and to Kalyani Technoforge ₹405.9 crore (about 22%).",
+  "new": [
+   {
+    "name": "Group-captive renewable power (solar and wind PPA with equity in Hero Rooftop SPVs)",
+    "kind": "partnership",
+    "what": "The company signed a long-term power purchase agreement for 13.5 MW DC of solar and 5 MW of wind power under the group-captive scheme. To qualify, it bought minority equity in two special purpose vehicles of Hero Rooftop Energy: 8.64% of Clean Renewable Energy KK 1A (completed December 2025) and 4.85% of KK 1B (completed March 2026). This is an input-cost and emissions measure for its steel plant, not a new source of sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "SSSHA with Clean Renewable KK 1A disclosed 2025-12-25; KK 1B disclosed 2026-03-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The equity outlays follow from the stated share counts and prices: 1,857,223 shares at ₹27.94 is about ₹5.2 crore, and 1,034,453 shares at ₹28.37 is about ₹2.9 crore. The documents give no power-cost saving.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This produces no revenue. It supplies power to the existing plant, and the equity invested is about ₹8 crore against trailing sales of ₹1,905 crore.",
+    "earnings_effect": "not stated (it is presented as a step to lower the environmental footprint; no cost saving is quantified)",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "we entered into a long-term Power Purchase Agreement (PPA) for the procurement of renewable energy, consisting of 13.5 MW DC Solar capacity and 5 MW Wind Power capacity."
+     },
+     {
+      "doc": "F003",
+      "quote": "for sourcing power through captive renewable energy sources under the group captive scheme as per the Electricity Act, 2003."
+     }
+    ],
+    "watch": "The documents give no commissioning date, tariff or saving, so any effect on power cost or margins is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-30",
+    "kind": "acquisition",
+    "with": "Clean Renewable Energy KK 1A Private Limited (SPV of Hero Rooftop Energy)",
+    "what": "Bought 8.64% of the equity to qualify for group-captive renewable power",
+    "opens": "Captive solar and wind power supply under the PPA",
+    "value_cr": 5.2,
+    "doc": "F003",
+    "quote": "for sourcing power through captive renewable energy sources under the group captive scheme as per the Electricity Act, 2003."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "Clean Renewable Energy KK 1B Private Limited (SPV of Hero Rooftop Energy)",
+    "what": "Bought 4.85% of the equity to qualify for group-captive renewable power",
+    "opens": "Further captive renewable power supply under the PPA",
+    "value_cr": 2.9,
+    "doc": "F011",
+    "quote": "Acquisition of 1,034,453 equity shares of"
+   },
+   {
+    "date": "2026-01-13",
+    "kind": "acquisition",
+    "with": "DGM Realties Private Limited (from KSMS Technologies Solutions)",
+    "what": "Bought the last 10,000 shares at ₹172 each (₹0.17 crore), making DGM a wholly owned subsidiary after earlier debenture conversions",
+    "opens": "Nothing new; it completes ownership of an existing small subsidiary (FY 2025 turnover ₹3.6 crore)",
+    "value_cr": 0.17,
+    "doc": "F005",
+    "quote": "made DGM its wholly owned subsidiary."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Central Pollution Control Board ordered the plant closed in July 2026, then conditionally revoked the order, with compliance conditions still being met",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F023",
+    "quote": "CPCB vide its letter dated July 16, 2026 has conditionally revoked the said closure Directions and the Company is allowed to resume its manufacturing operations."
+   },
+   {
+    "condition": "Coking coal prices turned up at the end of CY 2025 and the rise is continuing into CY 2026",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "towards the end of the year, prices increased and the momentum is seen to be continuing in CY 2026."
+   },
+   {
+    "condition": "Vehicle sales of all types reached record or above pre-pandemic levels in FY 2026, supporting demand for forging-grade steel",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Effectively, all types of vehicles have crossed the pre-pandemic levels in FY 2026."
+   },
+   {
+    "condition": "Indian steel demand is forecast to grow 7.4% in CY 2026",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "India is expected to be a significant driver of global steel demand, with an anticipated 7.4% growth in CY 2026."
+   }
+  ],
+  "summary": "Kalyani Steels remains a single-plant maker of forging-grade alloy and carbon steel, selling largely to automotive forgers. About half of its sales go to promoter-group companies Bharat Forge and Kalyani Technoforge. There are no earnings-call transcripts or presentations among these documents, so the picture rests on the FY 2026 annual report and the exchange filings. The only genuinely new step in the year is a group-captive renewable power arrangement: a 13.5 MW DC solar plus 5 MW wind PPA, backed by about ₹8 crore of minority equity in two Hero Rooftop SPVs. This lowers input cost and emissions rather than adding sales, and the documents quantify no saving. The company says it is running close to 100% capacity utilization. Capacity expansion appears only as a strategic priority with no project announced, so volume growth beyond the FY 2026 level of 243,388 tons has no stated basis. Shareholder approvals sought for FY 2027-28 related-party steel sales of up to ₹650 crore to Bharat Forge and ₹700 crore to Kalyani Technoforge are ceilings, not orders. On the negative side, the year brought a brief CPCB-ordered plant closure in July 2026, exchange fines for board-composition non-compliance, a SEBI settlement over related-party approvals, and a non-compete in ferrous castings that binds the company under a Bharat Forge agreement.",
+  "nothing_new_because": null
+ }
+}

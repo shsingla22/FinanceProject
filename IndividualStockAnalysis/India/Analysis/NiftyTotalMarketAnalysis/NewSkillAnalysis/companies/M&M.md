@@ -218,11 +218,11 @@ From the documents:
 - *call of 11 Nov 2026* — “So, Kapil, firstly, GST drop was a big enabler for the whole industry.”
 - *call of 11 Nov 2026* — “So, the e-rickshaw has been really governed by regulation.”
 
-**Across the industry** (Passenger Cars & Utility Vehicles): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Passenger Cars & Utility Vehicles): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

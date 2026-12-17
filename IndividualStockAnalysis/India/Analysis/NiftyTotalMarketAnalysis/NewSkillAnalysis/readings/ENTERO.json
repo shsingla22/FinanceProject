@@ -1,0 +1,677 @@
+{
+ "symbol": "ENTERO",
+ "stamp": "3c8e570e98f60a3fc06cd7c423ec8172",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:21",
+ "usage": {
+  "input": 130491,
+  "output": 9232,
+  "seconds": 74
+ },
+ "cost_usd": 0.706604,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7644.0,
+   "sales_prev_ttm_cr": 5673.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2087.0,
+   "sales_growth_latest_quarter": 0.328453214513049,
+   "opm_pct": 5.0,
+   "industry": "Pharmacy Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 656
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857414",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746771",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652396",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540976",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451050",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845877",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732218",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106440117",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Entero Healthcare Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440176",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Management — change in Designation of Mr. Abhitesh Kumar from President Retail Business & New Initiatives of theCompany to Chief Growth Officer of the Company.",
+    "doc_id": "106440234",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106440257",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498008",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — temporary suspension of drug licenses of Atreja Healthcare Solutions Private Limited, a wholly Owned Subsidiary of the Company, for a period of three days from 30.01.2026 to 01.02.2026.",
+    "doc_id": "106508629",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "General Updates — Update on Acquisition",
+    "doc_id": "106525306",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Acquisition Update: Entero Healthcare acquires 51.5% stake in Anand Chemiceutics A leading diagnostic and MedTech solutions provider\".",
+    "doc_id": "106525947",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106532562",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 12, 2026",
+    "doc_id": "106532605",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Entero Healthcare Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532703",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Unaudited Financial Results of the Company for the quarter and nine months ended December 31, 2025 with UDIN",
+    "doc_id": "106534425",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Resignation — Resignation of Mr. Sambit Mohanty as Senior Management Personnel of the company w.e.f. March 31, 2026.",
+    "doc_id": "106555160",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106611726",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Entero Healthcare Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640251",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Appointment — Appointment of Mr Sujesh Vasudevan as Non- Executive Independent Director of the company w.e.f. August 25, 2026.",
+    "doc_id": "106640281",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Appointment — Appointment of Ms Sandhya Gadkari Sharma as Non- Executive Independent Director of the company w.e.f. August 25, 2026.",
+    "doc_id": "106640282",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Appointment — Appointment of Mr Rajesh Shashikant Dalal as Non- Executive Independent Director of the company w.e.f. August 25, 2026.",
+    "doc_id": "106640283",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106640292",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 25, 2026.",
+    "doc_id": "106640310",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — Clarification on Investor Queries relating to profit attributable to owners of the Company and minority interest for the Quarter ended 31st March 2026.",
+    "doc_id": "106646275",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 11, 2026.",
+    "doc_id": "106661173",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation — Resignation of Mr KEVIN ROHITBHAI DAFTARY as Non- Executive Nominee Director of the company w.e.f. Jun 12, 2026.",
+    "doc_id": "106662312",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662326",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106676892",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 26, 2026.",
+    "doc_id": "106676899",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Mr Rajesh Shashikant Dalal as Non- Executive Independent Director of the company w.e.f. August 25, 2026.",
+    "doc_id": "106676938",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Appointment — Appointment of Ms Sandhya Gadkari Sharma as Non- Executive Independent Director of the company w.e.f. August 25, 2026.",
+    "doc_id": "106676939",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Cessation — Cessation of Mr Rajesh Shashikant Dalal as Non- Executive Independent Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106695960",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106712709",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712711",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Entero Healthcare Solutions Limited has informed the Exchange Annual Report for the financial year 2025-26 along with the Notice convening the 8th Annual General Meeting",
+    "doc_id": "106712726",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Updated Annual Report of the Company for the financial year 2025-26'.",
+    "doc_id": "106718081",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Acquisition — Incorporation of step-down subsidiary, Qurovia Lifesciences Private Limited",
+    "doc_id": "106719884",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Revised intimation of the Earnings Call on the Unaudited Financial Results of the Company for the Quarter Ended June 30, 2026",
+    "doc_id": "106726835",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Entero Healthcare Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731745",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Management — Completion of tenure of Mr. Rajesh Shashikant Dalal",
+    "doc_id": "106754776",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779791",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Entero Healthcare Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845699",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106845892",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 11, 2026.",
+    "doc_id": "106885288",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Acquisition — Strategic Investment in GenWorks Health Private Limited",
+    "doc_id": "106885293",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Entero Healthcare Solutions Announces Collaboration with Wipro GE Healthcare and GenWorks to Expand Access to Medical Technologies Across India\"",
+    "doc_id": "106885301",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Entero Healthcare is a pan-India distributor of healthcare products. It supplies medicines, over-the-counter products, nutraceuticals, surgical consumables and medical devices to more than 92,200 retail pharmacies and more than 2,900 hospitals. It sources from more than 3,200 manufacturers through 148 warehouses across about 500 districts. Pharmaceutical distribution, mostly demand fulfilment, is the core of the business. MedTech distribution (diagnostics/IVD, cardiology, orthopaedics, consumables) is 'in a range of 15%+' of revenue, and government business is about 2–3%. Revenue for the last four quarters was ₹7,644 crore. The latest quarter was ₹2,087 crore, up about 33%, at a 5.3% EBITDA margin.",
+  "new": [
+   {
+    "name": "MedTech distribution (diagnostics, cardiology, orthopaedic devices)",
+    "kind": "business_line",
+    "what": "Entero built a MedTech distribution vertical mainly through acquisitions in FY26: Anand Chemiceutics (51.5%), Ace Cardiopathy, Bioaide Technologies (80%) and the earlier Peerless Biotech. In this business it often plays a commercial, demand-generation role rather than only fulfilling orders. MedTech revenue was about ₹600 crore in H1 FY27, about 15%+ of sales. Management says it will exceed ₹1,000 crore in FY27 and is adding new categories such as imaging. It is a main driver of the gross-margin rise from 10.1% to 11.5%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Peerless Biotech acquisition in FY25. Main MedTech acquisitions closed between July 2025 and February 2026.",
+    "numbers": {
+     "revenue_cr": 600,
+     "revenue_period": "H1 FY27 (April–September 2026)",
+     "share_of_sales_pct": 15,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More than ₹1,000 crore in FY27. Share 'can go up to 20%' of revenue in 2–3 years. About 20% growth targeted over 3–5 years without further acquisitions.",
+     "market": "Indian MedTech market of US$13–13.5 billion in FY25E, rising to US$45–50 billion by FY35E (P1)."
+    },
+    "numbers_note": "The ₹600 crore figure is management confirming an analyst's 15% × ~₹4,000 crore calculation on the T1 call. The share is stated as '15%+'. At 85 per US$, the market is about ₹1.1 lakh crore in FY25E; P1 gives the figure only in US$.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MedTech is already about 15% of sales: roughly ₹600 crore of ₹4,028 crore in H1 FY27. Management expects more than ₹1,000 crore for FY27 against ₹7,644 crore trailing sales, and says the share can rise to 20% in 2–3 years.",
+    "earnings_effect": "MedTech carries higher gross and EBITDA margins than pharma distribution. Management guided a pro-forma gain of 70–90 bps on group gross margin and 50–75 bps on EBITDA margin. Two offsets: operating costs are higher because of sales and marketing staff, and part of the profit goes to minority holders in partly owned subsidiaries such as Anand Chemiceutics (51.5%).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "MedTech, as we have guided before, it is in a range of 15%+ of our total revenues."
+     },
+     {
+      "doc": "T2",
+      "quote": "MedTech revenue is on track to cross INR1,000 crores in FY27 on an organic basis, and continues to carry higher gross and EBITDA margins than our core pharmaceutical"
+     },
+     {
+      "doc": "T3",
+      "quote": "It can go up to 20%."
+     }
+    ],
+    "watch": "Growth so far is mostly acquired and calendarised. Rising minority interest (about 25% of profit) and higher operating costs could dilute what reaches owners until call options are exercised."
+   },
+   {
+    "name": "Collaboration with Wipro GE Healthcare and investment in GenWorks (medical equipment and imaging)",
+    "kind": "partnership",
+    "what": "In December 2026 the board approved a ₹20 crore investment in compulsorily convertible preference shares of GenWorks Health. GenWorks is an authorised distributor of Wipro GE Healthcare's ultrasound and other equipment. Entero announced a collaboration to carry Wipro GE medical technologies through its network. This extends Entero from consumables and diagnostics into capital medical equipment, a category management had named (imaging) as a MedTech expansion area.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "December 11, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹20 crore is an equity (CCPS) investment, subject to closing conditions, not capex. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the collaboration. Only the ₹20 crore investment is stated, which cannot be sized against ₹7,644 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "Collaboration combines Entero's healthcare distribution network with GenWorks' expertise in delivering Wipro GE Healthcare’s medical technologies, to strengthen last-mile access to medical equipment and diagnostic solutions."
+     },
+     {
+      "doc": "F042",
+      "quote": "the strategic investment of Rs. 20,00,00,000/- (Rupees Twenty Crore), in the form of Compulsorily Convertible Preference Shares"
+     },
+     {
+      "doc": "T3",
+      "quote": "In MedTech space, we are tying up with a lot many new companies, whether it's in Imaging segment, whether it's in Neuropsychiatry, whether it's Orthopedics, Cardiology"
+     }
+    ],
+    "watch": "Nothing has been sold yet, and the deal is subject to closing conditions. Its economic scale is undisclosed."
+   },
+   {
+    "name": "GLP-1 / semaglutide distribution",
+    "kind": "product",
+    "what": "Entero distributes GLP-1 weight-loss and diabetes drugs. Management says its share of this cold-chain category is above its overall market share. It expected a disproportionate share as generic semaglutide launched in 2026. It was selling about ₹10–12 crore a month as of May 2026.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "FY26, when innovator products were launched. Generic semaglutide entry was expected around March–April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Disproportionate share of GLP-1 distribution, 'built into our growth guidance'.",
+     "market": null
+    },
+    "numbers_note": "The stated figure is ₹10–12 crore per month (T3, May 2026). Market-share statements differ: about 10% of GLP drugs (T4, February 2026) versus about 5% of industry value (T3, May 2026).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹10–12 crore a month is about ₹120–144 crore a year, roughly 1.6–1.9% of ₹7,644 crore trailing sales. No growth target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we are doing approximately INR10 crores to INR12 crores of GLP sales per month, okay, which is approximately, I would say, let's say, 5% of all GLP value"
+     },
+     {
+      "doc": "T3",
+      "quote": "So we would get a disproportionate share of GLP-1 distribution for sure. It's built into our growth guidance."
+     }
+    ],
+    "watch": "Management itself says GLP-1 is too small against its base to change its growth profile. Generic entry may cut prices per unit."
+   },
+   {
+    "name": "Full commercial / demand-generation (agency) role for manufacturers",
+    "kind": "product",
+    "what": "In this model Entero markets and promotes products for manufacturers, often as exclusive all-India distributor, in addition to warehousing and delivery. Management says the model earns at least double normal distribution margins. It began with Roche in 2020 and has grown, largely through MedTech, to 10–15% of sales.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "June 2020 (Roche engagement). Growing over the last 3–4 years.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Contribution 'should increase going forward'.",
+     "market": null
+    },
+    "numbers_note": "The share is stated as a range of 10–15% of sales; 12.5 is the midpoint. This overlaps heavily with the MedTech line.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management states the model is already 'more than 10% to 15%' of sales and that this share should increase.",
+    "earnings_effect": "Gross margins are 'at least double of normal distribution margin', partly offset by sales and marketing costs.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So I would say in more than 10% to 15% of our sales is coming from where we are playing a full commercial role."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's no uniform number I can give you, but it could be at least double of normal distribution margin."
+     }
+    ],
+    "watch": "Agency contracts depend on individual manufacturer relationships and can be lost or renegotiated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-11",
+    "kind": "partnership",
+    "with": "Wipro GE Healthcare and GenWorks Health",
+    "what": "Collaboration plus a ₹20 crore CCPS investment in GenWorks.",
+    "opens": "Distribution of medical equipment and diagnostic technology (ultrasound and other equipment).",
+    "value_cr": 20,
+    "doc": "F042",
+    "quote": "the strategic investment of Rs. 20,00,00,000/- (Rupees Twenty Crore), in the form of Compulsorily Convertible Preference Shares"
+   },
+   {
+    "date": "2026-02-07",
+    "kind": "acquisition",
+    "with": "Anand Chemiceutics Private Limited",
+    "what": "Acquisition of a 51.51% stake in a diagnostics and MedTech distributor.",
+    "opens": "Scale in IVD diagnostics reagents and equipment.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "the Company has completed acquisition of majority equity stake (51.51%) in Anand Chemiceutics Private Limited."
+   },
+   {
+    "date": "2025-11-12",
+    "kind": "acquisition",
+    "with": "Bioaide Technologies Private Limited",
+    "what": "Definitive agreements to acquire an 80% stake.",
+    "opens": "MedTech devices and consumables.",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "The execution of definitive agreements for acquiring 80 % stake in Bioaide Technologies Private Limited directly."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Ace Cardiopathy, Bioaide Technologies, Anand Chemiceutics, Anand Medilink",
+    "what": "Acquisitions closed during FY26.",
+    "opens": "Cardiology, IVD, point-of-care testing and lab consumables, plus a large presence in Pune.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We closed acquisitions of Anand Medilink in Pune, Ace Cardiopathy, Bioaide Technologies and Anand Chemiceutics in MedTech segment."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Sai Pharma (business transfer, Andhra Pradesh)",
+    "what": "Small acquisition of a surgical consumables business.",
+    "opens": "Surgical consumables in Andhra Pradesh.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "It's an acquisition that we have done in the state of Andhra Pradesh to build on the surgical consumable business profile."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian pharma market growth has accelerated to about 14–15%, driven by volume.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Most of this growth has come from volume growth rather than pricing or new product introduction."
+   },
+   {
+    "condition": "Expected consolidation of fragmented distribution towards large national distributors.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Market Consolidation is expected in India with share of large / national distributors expected to rise to 20-30% by"
+   },
+   {
+    "condition": "NPPA trade-margin caps and MRP cuts on oncology and hospital molecules; affected molecules are about 2% of Entero's sales.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But when I look at my sales, these 137 molecules that has been as of now notified by NPPA, that those molecules total sales in our portfolio is only 2% as of now."
+   },
+   {
+    "condition": "Delayed government payments (Maharashtra drought fund reallocation) pushed H1 operating cash flow negative; about ₹55 crore was later collected in November.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This was on account of funds being reallocated due to drought situation in Maharashtra."
+   }
+  ],
+  "summary": "The main new thing at Entero is MedTech distribution. It was built mostly by FY26 acquisitions and is already about 15% of sales, roughly ₹600 crore in H1 FY27. Management expects more than ₹1,000 crore in FY27 and up to 20% of sales in 2–3 years. MedTech and the related demand-generation (agency) model carry higher margins and are a main reason EBITDA margin rose from about 4% to 5.3%. Two things dilute the benefit to owners: higher operating costs, and minority interest of about 25% of profit. The newest step is the December 2026 ₹20 crore investment and collaboration with GenWorks and Wipro GE Healthcare, which extends Entero into medical equipment; it has no stated revenue yet. GLP-1 distribution is a growing product but under 2% of sales. Management's stance has also shifted: in August it said there would be no major acquisitions in FY27, but on the November call it said it is evaluating large deals (₹100 crore+ revenue) that could close this year. Still unproven are organic MedTech growth beyond acquired revenue, and the economics of the GenWorks tie-up.",
+  "nothing_new_because": null
+ }
+}

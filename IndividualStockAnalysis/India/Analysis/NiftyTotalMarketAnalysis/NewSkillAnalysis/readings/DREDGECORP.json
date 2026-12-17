@@ -1,0 +1,722 @@
+{
+ "symbol": "DREDGECORP",
+ "stamp": "8abf69117cc5946fcc7f533a6127b280",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:52:45",
+ "usage": {
+  "input": 105435,
+  "output": 10156,
+  "seconds": 78
+ },
+ "cost_usd": 0.62486,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1321.02,
+   "sales_prev_ttm_cr": 1240.88,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 211.28,
+   "sales_growth_latest_quarter": -0.0024080457056517846,
+   "opm_pct": 19.48,
+   "industry": "Dredging",
+   "broad_industry": "Engineering Services",
+   "market_value_rank": 1053
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Dredging Corporation of India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439302",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Appointment — Appointment of M/s. Grandhy & Co, as Statutory Auditors of the Company w.e.f. April 01, 2025.",
+    "doc_id": "106439326",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Appointment — Appointment of M/s K FIn Technologies Limited, Hyderabad as R & TA of the company w.e.f. January 01, 2026.",
+    "doc_id": "106458182",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Cessation — Cessation of Smt. Nutan Guha Biswas as Non- Executive Independent Director of the company w.e.f. December 22, 2025.",
+    "doc_id": "106473648",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — General Updates - Rating Issued By M/s Care Edge - reg",
+    "doc_id": "106496343",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates - Voting Results - Appointment of Shri Gaurav Dayal, IAS as Director of the Company w.e.f 07.11.2025-reg",
+    "doc_id": "106517776",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Dredging Corporation of India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521424",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates- reg",
+    "doc_id": "106521454",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Cessation — Cessation of Mr Mr. Lov Verma, IAS (Retd.) as Non- Executive Independent Director of the company w.e.f. February 28, 2026.",
+    "doc_id": "106547281",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Appointment — Appointment of Smt. Krishna Das as Non- Executive Independent Director of the company",
+    "doc_id": "106548882",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Smt. Krishna Das as Non- Executive Independent Director of the company w.e.f. March 09, 2026.",
+    "doc_id": "106552844",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Appointment — Appointment of Shri DEVENDRA KUMAR PATHAK, IPS (RETD) as Non- Executive Independent Director of the company w.e.f. March 16, 2026.",
+    "doc_id": "106558342",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Appointment — Appointment of Mr DEVENDRA KUMAR PATHAK,IPS(RETD.) as Non- Executive Independent Director of the company w.e.f. March 18, 2026.",
+    "doc_id": "106560353",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — Appointment of Mr S.DIVAKAR as Managing Director & CEO of the company w.e.f. March 23, 2026.",
+    "doc_id": "106564335",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Capt.S.Divakar as Managing Director & CEO of the company w.e.f. March 25, 2026.",
+    "doc_id": "106567472",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — extension of charge of Dr. Madhaiyaan Angamuthu, IAS as Chairman (Additional Charge), Visakhapatnam Port Authority",
+    "doc_id": "106568142",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Press release - DCIL Marks 50 Years with Ambitious Expansion Roadmap, Modernisation Push, and &#8377;3,000 Crore Growth Target.- Reg.\".",
+    "doc_id": "106572047",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"India Sri Lanka Maritime Boost - DCIL & Colombo Dockyard Forge Strategic Alliance for Next-Gen Ship Repair and Shipbuilding\".",
+    "doc_id": "106582331",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"PRESS RELEASE-Amid energy sector disruptions,dredging corporation of India signs Rs.2,157 crores.\".",
+    "doc_id": "106592969",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Resignation — Resignation of Smt Uma Gandhi as Chief Financial Officer of the company .",
+    "doc_id": "106593029",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594043",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Press release DCIL Goes Green: 150 kW Solar Plant Commissioned, Cuts Costs and Carbon Footprint Significantly\".",
+    "doc_id": "106612899",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — General Updates -Intimation of withdrawl for resignation submitted by Smt. P Uma Gandhi to the post of General Manager (Finance) of the Company",
+    "doc_id": "106618814",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Dredging Corporation of India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629952",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Dredging Corporation of India Scripts History with Highest Ever Annual Turnover in FY 2025 26, Creating a New Benchmark & Marking a Record-Breaking Performance in its Five-Decade Journey.\".",
+    "doc_id": "106629999",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — - Appointment of Shri Jasmeet Singh Bindra, IRTS as Chairman of Visakhapatnam Port Authority",
+    "doc_id": "106637725",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Appointment — Appointment of Shri Jasmeet Singh Bindra, IRTS as Chairman of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106658766",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106722641",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Dredging Corporation of India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724673",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"DCIL delivers remarkable Q1 turnover with 46.73% growth in operational income and return to profitability - Reg.\".",
+    "doc_id": "106725759",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106764335",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765104",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765105",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Appointment — Appointment of SUSANTA KUMAR PUROHIT, IRSEE as Non- Executive and Non- Independent Director of the company w.e.f. September 04, 2026.",
+    "doc_id": "106769695",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Cessation — Cessation of Mr P L HARANADH as Non- Executive and Non- Independent Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106769696",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778825",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Mr. Susanta Kumar Purohit as Non- Executive Director of the company w.e.f. September 14, 2026.",
+    "doc_id": "106780374",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"50th AGM Press release\".",
+    "doc_id": "106794023",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Appointment — Appointment of Grandhy&co as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106828716",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Dredging Corporation of India Limited has submitted to the Exchange, the financial results for the quarter / period ended September 30, 2026.",
+    "doc_id": "106854451",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Appointment — Appointment of M/s. Grandhy & Co. as Statutory Auditor of the Company for the FY 2026-27.",
+    "doc_id": "106854452",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Appointment — Appointment of M/s. Grandhy & Co. as Statutory Auditor of the company for the FY 2026-27.",
+    "doc_id": "106854456",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"DCIL Delivers Remarkable Strong Q2 Profitability Turnaround; EBITDA Rises 58.58% Year-on-Year\".",
+    "doc_id": "106854472",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Dredging Corporation of India earns all of its turnover from dredging. It does maintenance and capital dredging, land reclamation, beach nourishment, inland and shallow-water dredging, and project management consultancy. Its customers are mainly major and non-major ports, the Indian Navy, shipyards and fishing harbours. Four promoter ports (Visakhapatnam, Jawaharlal Nehru, Paradip and Deendayal) hold 73.47% of the equity, and the company says it undertakes nearly 80% of India's maintenance dredging. Revenue from operations was ₹1,208.33 crore in FY2025-26, a record, and the company returned to a small profit of ₹4.75 crore. The fleet is 10 trailer suction hopper dredgers, one cutter suction dredger, one backhoe dredger and one inland cutter suction dredger, and much of it is old: the oldest was built in 1977. Subcontracted work is a large part of the business, with sub-contract expenses of ₹382 crore in FY26. In Q2 FY27, income from its own dredgers rose 23.08% to ₹198.66 crore, while total revenue was flat at ₹211.83 crore.",
+  "new": [
+   {
+    "name": "First 12,000 m³ trailer suction hopper dredger (DCI Dredge Godavari)",
+    "kind": "capacity",
+    "what": "This is a high-capacity hopper dredger being built at Cochin Shipyard with technical collaboration from Royal IHC. It was launched in October 2025 and its first phase of sea trials was finished in FY26. It will be the largest vessel in the fleet; the biggest existing hopper dredgers hold 7,400 m³. Management says it will let the company take on larger and more demanding work, including capital dredging. An order for a second unit is promised in FY2026-27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement with Cochin Shipyard signed 17/03/2022; vessel launched 18 October 2025; delivery protocols targeted by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expected to join our fleet during FY 2026–27; Yard is expediting to complete the Sea Trails and initiate the Protocols of delivery by October 2026",
+     "market": null
+    },
+    "numbers_note": "Cost is stated as 104.59 million euros. The documents give no exchange rate, so no rupee figure is given here. Cochin Shipyard also subscribed ₹111.48 crore of the company's non-convertible debentures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or utilisation figure for the vessel. It adds one large dredger to a fleet of 10 hopper dredgers whose largest unit is 7,400 m³, but no sales contribution is stated.",
+    "earnings_effect": "Not stated. Owning the vessel would add depreciation and interest; finance costs already rose to ₹88.96 crore in FY26 from ₹38.09 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A key milestone is DCI Dredge Godavari, a 12,000 m³ Trailer Suction Hopper Dredger being constructed at Cochin Shipyard Limited under the Atmanirbhar Bharat initiative, with technical collaboration from Royal IHC."
+     },
+     {
+      "doc": "R1",
+      "quote": "Launched in October 2025, the vessel is expected to join our fleet during FY 2026–27."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Cost of the dredger is 104.59 million EUROs."
+     }
+    ],
+    "watch": "Delivery was targeted by October 2026 and no filing up to December 2026 confirms it has been delivered or deployed."
+   },
+   {
+    "name": "Programme to acquire 11 new dredgers (₹3,560 crore)",
+    "kind": "capacity",
+    "what": "Management has started a programme to add 11 dredgers over five years. They would cover port and inland-waterway uses, including cutter suction, inland cutter and water injection dredgers. The government announced ₹4,000 crore for the company's modernisation, and the company is considering a rights issue of about ₹1,000 crore. Apart from the first 12,000 m³ dredger, the vessels are not yet ordered.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced during FY2025-26, around India Maritime Week (October 2025) and the Golden Jubilee (March 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3560,
+     "target": "acquire 11 new dredgers over the next five years",
+     "market": null
+    },
+    "numbers_note": "₹3,560 crore is called an indicative investment. The government-announced ₹4,000 crore is a separate figure covering modernisation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The investment of ₹3,560 crore is about 2.7 times trailing sales of ₹1,321 crore. However, the documents state no revenue that the new vessels would earn.",
+    "earnings_effect": "Not stated. It is to be funded by equity and debt, which implies dilution from the planned rights issue and higher interest in the investment phase.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We have initiated a programme to acquire 11 new dredgers over the next five years, covering different vessel types and capacities for port and inland-waterway applications."
+     },
+     {
+      "doc": "R1",
+      "quote": "We are also deliberating a rights issue of approximately ₹1,000 crore to support capacity expansion and the acquisition of high-capacity vessels."
+     }
+    ],
+    "watch": "Only the first dredger is under construction; the rest depend on financing and on securing the longer contracts needed to justify them."
+   },
+   {
+    "name": "Inland waterways dredging",
+    "kind": "business_line",
+    "what": "The company is building an inland-waterway business. It has a three-year contract to develop and maintain a 32-metre fairway in North-Eastern waters and a three-year contract at the Haldia multi-modal inland water transport terminal. Inland dredgers are part of the new fleet programme. It already owned one inland cutter suction dredger (built 2016), so this extends existing activity rather than starting from nothing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "NER fairway contract covers 2024-25 to 2026-27; Haldia first year ran 12.08.2025 to 20.03.2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or contract value for the inland work is given in the documents.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In the North Eastern Region, we completed the first year of our three-year contract to develop and maintain a 32-metre fairway."
+     },
+     {
+      "doc": "R1",
+      "quote": "We also undertook dredging at the approach channel of the Multi Modal IWT Terminal at Haldia."
+     }
+    ],
+    "watch": "There is no figure showing whether inland work is material to sales or profitable."
+   },
+   {
+    "name": "Capital dredging push",
+    "kind": "business_line",
+    "what": "The company says its new high-capacity dredgers will let it take on capital dredging. Capital dredging creates or deepens channels and port areas, whereas most of its work today is maintenance dredging. In FY26 it did capital grab dredging in Paradip's dock areas.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Capital grab dredging at Paradip ran from 07.09.2025 to 02.12.2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value for capital dredging is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, we carried out capital grab dredging works at various locations within the port dock areas of Paradip Port Authority."
+     },
+     {
+      "doc": "R1",
+      "quote": "Designed for Indian maritime conditions, it will add higher-capacity dredging capability and enable us to undertake larger and more demanding assignments including Capital Dredging."
+     }
+    ],
+    "watch": "Winning capital dredging depends on the new large dredgers arriving and performing."
+   },
+   {
+    "name": "Ship repair and dry-docking alliances",
+    "kind": "partnership",
+    "what": "The company has signed an alliance with Colombo Dockyard for ship repair and shipbuilding. It is also exploring dry-docking and ship-repair facilities with Indian shipyards and greenfield ports, including talks with Hindustan Shipyard and Mazagon Dock. The stated aim is mainly to cut turnaround time for its own ageing fleet; dry-docking is the main reason utilisation was low.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Colombo Dockyard alliance press release, 7 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, revenue or capacity is stated for these arrangements.",
+    "earnings_effect": "Not stated. It could lift utilisation, which was 83.49% of targeted operational days in FY26, if turnaround times fall.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "India Sri Lanka Maritime Boost - DCIL & Colombo Dockyard Forge Strategic Alliance for Next-Gen Ship Repair and Shipbuilding"
+     },
+     {
+      "doc": "R1",
+      "quote": "We are exploring dry-docking and ship-repair facilities with shipyards and greenfield ports to reduce turnaround time."
+     }
+    ],
+    "watch": "These are alliances and talks with no stated investment or contract terms."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Five-year maintenance dredging contract for the Mumbai Harbour channel and the JN Port channel, 2025-26 to 2029-30",
+    "customer": "Jawaharlal Nehru Port Authority / Mumbai Port",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Maintenance dredging of Mumbai harbour channel and JN Port channel for 5 years from 2025-25 to 2029-30."
+   },
+   {
+    "date": null,
+    "what": "Three-year annual maintenance dredging at the New Sand Trap and other areas of Visakhapatnam Port, 2025-26 to 2027-28",
+    "customer": "Visakhapatnam Port Authority",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Annual Maintenance dredging at New Sand Trap (NST), its Approaches and other areas of VPA"
+   },
+   {
+    "date": null,
+    "what": "Three-year dredging at the approach channel of the multi-modal IWT terminal at Haldia; first year completed",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "We also undertook dredging at the approach channel of the Multi Modal IWT Terminal at Haldia."
+   },
+   {
+    "date": null,
+    "what": "Maintenance dredging of channels and basins at Cochin Port for 2025-26",
+    "customer": "Cochin Port",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Dredging for maintenance of channels and basins at Cochin Port for the year 2025-26."
+   },
+   {
+    "date": null,
+    "what": "Berth dredging at WQ-1 to WQ-3 in Visakhapatnam inner harbour",
+    "customer": "Visakhapatnam Port Authority",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Dredging in front of existing WQ-1, WQ-2, WQ-3 Berths in the Northern Arm of Inner Harbour"
+   },
+   {
+    "date": null,
+    "what": "Backhoe dredger work removing spillage and loose material at VOC Port",
+    "customer": "VOC Port",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Removal of spillage and loose materials / disturbed seabed in the Inner Harbour basin & approach channel at VOC Port by engaging Backhoe Dredger through M/s.DCI Ltd."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-27",
+    "kind": "mou",
+    "with": "16 organisations, including major ports, shipyards and technology centres (India Maritime Week 2025)",
+    "what": "22 MoUs covering dredging services, fleet modernisation, dredger construction and repair, indigenous equipment manufacturing and technical collaboration",
+    "opens": "A potential work pipeline and support for building dredgers in India",
+    "value_cr": 17645,
+    "doc": "R1",
+    "quote": "During India Maritime Week 2025, we signed 22 MoUs with 16 organisations, including major ports, shipyards and technology centres."
+   },
+   {
+    "date": "2026-04-16",
+    "kind": "mou",
+    "with": "Indian Oil Corporation Limited",
+    "what": "Five-year fuel supply MoU for the dredging fleet",
+    "opens": "Secured fuel supply, a cost input, amid energy disruptions; it does not add revenue",
+    "value_cr": 2157.07,
+    "doc": "F019",
+    "quote": "The agreement, valued at �2, 157.07 crores, is set for a period of five years and will ensure a steady and reliable fuel supply for DCl's operations across the country."
+   },
+   {
+    "date": "2026-04-07",
+    "kind": "partnership",
+    "with": "Colombo Dockyard",
+    "what": "Strategic alliance for ship repair and shipbuilding",
+    "opens": "Repair and dry-docking capacity for the fleet",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "India Sri Lanka Maritime Boost - DCIL & Colombo Dockyard Forge Strategic Alliance for Next-Gen Ship Repair and Shipbuilding"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Cochin Shipyard Limited and Royal IHC",
+    "what": "Construction of the 12,000 m³ hopper dredger with Royal IHC's technical collaboration",
+    "opens": "High-capacity, domestically built dredgers",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "A key milestone is DCI Dredge Godavari, a 12,000 m³ Trailer Suction Hopper Dredger being constructed at Cochin Shipyard Limited under the Atmanirbhar Bharat initiative, with technical collaboration from Royal IHC."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hindustan Shipyard Limited and Mazagon Dock Shipbuilders Limited",
+    "what": "Discussions on potential collaboration",
+    "opens": "Dry-docking and ship-repair support",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Discussions with Hindustan Shipyard Limited and Mazagon Dock Shipbuilders Limited are also underway to explore potential collaboration."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Ministry is pushing for 5 to 10 year dredging contracts, which would give longer revenue visibility to support fleet investment",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Ministry’s direction to examine 5–10 year dredging contracts is an important step in this regard."
+   },
+   {
+    "condition": "Deeper channels and larger ships are raising the dredging capacity and draft the market needs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "At the same time, deeper channels and larger vessels are raising the bar for dredging capacity and deeper-draft capability."
+   },
+   {
+    "condition": "The government announced ₹4,000 crore for the company's modernisation",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Government also announced a ₹4,000 crore investment for the modernisation of DCI"
+   },
+   {
+    "condition": "Maintenance dredging is crowded, with fierce price competition",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Competition is extremely fierce, and the ensuing price wars are likely to result in eventual losers."
+   },
+   {
+    "condition": "An ageing fleet and dry-docking hold down utilisation",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The lower capacity utilization is mainly because of dry-docking and ageing of dredgers."
+   }
+  ],
+  "summary": "This company is still almost entirely a maintenance dredger for Indian ports, and little about it is truly new. The main changes are a fleet renewal and a push into larger work. The first 12,000 m³ hopper dredger was launched in October 2025 and was due for delivery by October 2026; a second is to be ordered in FY27. A wider plan for 11 dredgers worth ₹3,560 crore is only announced, to be funded with debt and a possible ₹1,000 crore rights issue. Inland waterways (the North-East fairway and Haldia) and capital dredging are adjacent lines with first contracts but no revenue figures. The 22 MoUs, with a potential value of ₹17,645 crore, are a pipeline rather than orders. No figure in the documents allows these lines to be sized against trailing sales of ₹1,321 crore, and no order book is stated. Profit is thin (₹4.75 crore in FY26; ₹18.54 crore in H1 FY27) and finance costs have more than doubled, so new capacity will raise depreciation and interest before it earns. Delivery, utilisation and pricing of the new vessels are all unproven. No earnings-call transcript was provided; the picture comes from the annual report and exchange filings.",
+  "nothing_new_because": null
+ }
+}

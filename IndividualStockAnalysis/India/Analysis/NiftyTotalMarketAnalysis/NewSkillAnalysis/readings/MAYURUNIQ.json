@@ -1,0 +1,644 @@
+{
+ "symbol": "MAYURUNIQ",
+ "stamp": "4d6a4197b09f9113027d8977b033d9a2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:05:52",
+ "usage": {
+  "input": 77040,
+  "output": 11017,
+  "seconds": 89
+ },
+ "cost_usd": 0.5285,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1062.0,
+   "sales_prev_ttm_cr": 915.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 283.0,
+   "sales_growth_latest_quarter": 0.1791666666666667,
+   "opm_pct": 28.0,
+   "industry": "Leather And Leather Products",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 998
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852383",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734360",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106637705",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520521",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446223",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Mayur Uniquoters Ltd has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437560",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — financial Results for the Quarter ended September 30, 2025",
+    "doc_id": "106437706",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Mr. Navneet Jain, Mr. Nitin Aswal, Mr. Vikrant Mathur as Senior Management Personnel of the company w.e.f. November 11, 2025.",
+    "doc_id": "106437927",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Resignation — Resignation of Mr. Babu Pathanjali as Other of the company w.e.f. December 06, 2025.",
+    "doc_id": "106463259",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Mayur Uniquoters Ltd has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513473",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Financial Results for the Quarter and nine months ended 31.12.2025.",
+    "doc_id": "106513622",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — Appointment of Mr. Samdar Singh as Senior General Manager- HR and Administration, designated as Senior Management Personnel ( SMP ) of the company w.e.f. January 30, 2026.",
+    "doc_id": "106513835",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 02, 2026.",
+    "doc_id": "106547961",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — Appointment of Mrs Puja Poddar as President-HR and Administration and Senior Management Personnel ( SMP ) of the company w.e.f. March 02, 2026.",
+    "doc_id": "106547970",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106616183",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106618305",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Mayur Uniquoters Ltd has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630028",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Ms Pavan Gupta & Associates, Cost Accountants as Cost Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106630149",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Appointment — Appointment of Ms S. Bhandari & Company LLP as Internal Auditor of the company for Financial Year 2026-27.",
+    "doc_id": "106630235",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Financial Results for the Quarter and Financial year ended March 31, 2026",
+    "doc_id": "106630410",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Resignation — Resignation of Mr. Navneet Jain as Senior Management Personnel (\"SMP\") of the company w.e.f. July 14, 2026.",
+    "doc_id": "106697521",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Mayur Uniquoters Ltd has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726848",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Financial Results for the Quarter ended June 30,2026.",
+    "doc_id": "106727044",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106727210",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Cessation — Cessation of Mr Ratan Kumar Roongta as Non- Executive Independent Director of the company w.e.f. September 27, 2026 on completion of his Second tenure.",
+    "doc_id": "106727245",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr Vinod Kumar Haritwal as Non- Executive Independent Director of the company w.e.f. August 06, 2026.",
+    "doc_id": "106727277",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Intimation of 33rd Annual General Meeting (AGM) of the Company is scheduled to be held on Friday, September 18, 2026 at 11:00 A.M though Video Conferencing (VC)/ Other Audio Visual Means (OAVM).",
+    "doc_id": "106727455",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting (BRSR) for the FY 2025-26.'.",
+    "doc_id": "106749980",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Weblink letter that has been sent to the Shareholders under Regulation 36(1)(b) of the SEBI Listing Regulations, 2015",
+    "doc_id": "106751607",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Retirement — Superannuation of Senior Managment Personnel.",
+    "doc_id": "106767846",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106786899",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106797226",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — ESG rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106800305",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation — Resignation of Mr Ashutosh Pandey as Senior Management Personnel (\"SMP\") of the company w.e.f. October 09, 2026.",
+    "doc_id": "106813181",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106813305",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Mayur Uniquoters Ltd has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845370",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Financial Results for the Quarter and Half year ended September 30, 2026",
+    "doc_id": "106845587",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Approval of the Investment upto the amount of Rs. 191.40 lakhs (Rupees One Ninety-One Lakhs and Forty Thousand Only) in one or more tranches by way of subscribing to the 26% Equity Share of Bhadla Mini Grid Solar 6 Pvt. Ltd, Associate Company",
+    "doc_id": "106845637",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation — Resignation of Mr Vikrant Mathur as Assistant General Manager - Export OEM (Designated as Senior Management personnel) of the company w.e.f November 06,2026.",
+    "doc_id": "106851712",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation — Resignation of Mr Rakesh Kumar Saxena as Assistant General Manager- Project (Civil) (Designated as Senior Management personnel) of the company w.e.f November 06,2026.",
+    "doc_id": "106851713",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106851759",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Disruption of Operations — Disruption of Operations due to Fire Incident occurred at Line No.3 of Jaitpura Plant of the Company.",
+    "doc_id": "106857217",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — Update on the Fire Incident occurred on November 12, 2026.",
+    "doc_id": "106885693",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mayur Uniquoters makes synthetic (PVC-coated) leather. It sells to car makers in India and abroad, to the automotive replacement market, to footwear makers and to furnishing customers, and runs a small PU leather plant through a subsidiary. In Q2 FY27 standalone sales were ₹252.99 crore. Of this, exports were ₹90.46 crore (about 36%: export OEM ₹57.46 crore and export general ₹33 crore), domestic auto OEM ₹62.80 crore (about 25%), replacement ₹45.02 crore (about 18%), footwear ₹45.34 crore (about 18%), furnishing ₹7.19 crore and others ₹2.18 crore. Consolidated sales were ₹282.95 crore because of sales from the US warehouse. Management put exports at about 42.5% of sales for FY26 (T3).",
+  "new": [
+   {
+    "name": "Export auto OEM ramp-up in the US (Ford, Chrysler/Stellantis) alongside South Africa (BMW, Mercedes-Benz)",
+    "kind": "customer_class",
+    "what": "The company supplies synthetic leather for car interiors to US automakers, mainly Ford and Chrysler, through a warehouse near the Mexico-US border. It also supplies BMW and Mercedes-Benz in South Africa. Existing US customers have widened their orders from 2 models to 5, and Ford platforms have been added. Consolidated auto exports rose from ₹194 crore in FY25 to about ₹280-290 crore in FY26, which makes this the main source of the company's growth and margin expansion.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "US OEM orders were already contributing before FY26. Ford platforms and new models were added during FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": 280,
+     "revenue_period": "FY26, consolidated auto exports (US and South Africa)",
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Last year, it was INR260 crores. And this year, we are expecting INR300 crores. Beyond that: it will further improve, 10% to 15%. (T1). In T2: if not double at least 60%, 70% US business increase over three years.",
+     "market": null
+    },
+    "numbers_note": "The FY26 figure was given inconsistently. T3 says ₹290 crore. In T1 the CFO first said ₹200 crore, then ₹260 crore, then agreed 'nearly INR280 crores' on a consolidated basis. Growth of about 50% is from T3 (₹194 crore to ₹290 crore). Standalone export OEM fell to ₹57.46 crore in Q2 FY27 from ₹73.56 crore in Q1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "About ₹280 crore against trailing sales of ₹1,062 crore is already about 26%. Management expects ₹300 crore this year and 10-15% growth after that, which keeps it above a quarter of sales.",
+    "earnings_effect": "Higher margin than the domestic business. Management says export automotive is the main driver of the improvement in overall margin, and dollar-fixed pricing gives a gain when the rupee weakens.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the U.S. We have received the very good amount of orders or quantity, mainly Ford and Chrysler."
+     },
+     {
+      "doc": "T1",
+      "quote": "So suppose, earlier, we were supplying materials for 2 models. Now they have given us orders for 5 models."
+     },
+     {
+      "doc": "T3",
+      "quote": "Auto exports for the current year INR 290 Cr., and last year it was INR 194 Cr."
+     }
+    ],
+    "watch": "US car demand has been weak for two quarters, and India-dispatched export OEM sales fell to ₹57 crore in Q2. Recovery depends on customer projections and on tariffs, and the stated base figure is itself uncertain."
+   },
+   {
+    "name": "European subsidiary and retail business for general exports (furnishing, marine)",
+    "kind": "geography",
+    "what": "The company has formed a subsidiary in Estonia. It ships stock from India to Europe and sells to non-auto customers there, copying its US aftermarket office model for furnishing, contract and marine material. Management says the European retail company has started doing well and is helping export general sales grow.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Formed around FY26 (T4, February 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "further, we are expecting it will continue to improve in double digit (export general, T1)",
+     "market": null
+    },
+    "numbers_note": "No Europe-specific figure is given. Total standalone export general was ₹33 crore in Q2 FY27 and ₹30.24 crore in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for Europe alone. Only total export general is stated, at about ₹33 crore a quarter.",
+    "earnings_effect": "Margin is lower than export OEM but described as good, comparable to or better than domestic.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So we have now formed a new company in Europe, and we are exporting from India to Europe, getting stock over there and tackle customers over there also."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we have also started some retail company in Europe. So that has also started doing well."
+     },
+     {
+      "doc": "T1",
+      "quote": "And further, we are expecting it will continue to improve in double digit."
+     }
+    ],
+    "watch": "Europe's contribution is not disclosed, so its scale and profitability cannot be verified."
+   },
+   {
+    "name": "Additional PVC coating line at the existing Jaitpura facility",
+    "kind": "capacity",
+    "what": "The company ordered one more coating line and is installing it in its existing premises instead of building a South India plant. It adds about 5 lakh metres a month to PVC capacity of 3.5-3.7 million metres a month, which is running at 75-78% utilisation. Machinery is expected in November-December 2026, installation in the March quarter, and production in Q1 FY28. This is later than the February-March 2027 start given in T2.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Line ordered by May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "around INR150 crores more per year annually (T2); revenue will increase by INR 120 Cr. – INR 150 Cr. (T3)",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as 'within INR 50 Cr'. Revenue potential is management's estimate at ₹300 per metre and varies with product mix.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated incremental revenue of ₹120-150 crore a year against trailing sales of ₹1,062 crore is about 11-14%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The machinery and equipment part is expected in November end and December and we'll try to start installation in March quarter. And hopefully, it will start in Q1."
+     },
+     {
+      "doc": "T2",
+      "quote": "so if you just add 5 lakh meters into INR300 linear meter average price, so it will just give you the -- it's around INR150 crores more per year annually"
+     },
+     {
+      "doc": "T3",
+      "quote": "But because we are doing it in an existing facility, it will be within INR 50 Cr."
+     }
+    ],
+    "watch": "The start has already slipped by about a quarter, a fire hit Line No. 3 at the same plant in November 2026, and the full revenue needs demand to fill the line."
+   },
+   {
+    "name": "PU synthetic leather plant (subsidiary)",
+    "kind": "business_line",
+    "what": "The company runs a polyurethane leather plant through a subsidiary, started three to four years ago and aimed at footwear brands. It has sent samples to large shoe brands and was approved as a vendor after one customer's audit, but no commercial orders have been settled. The plant runs at about 25% utilisation against a 40% breakeven, and Chinese imports make it hard to compete.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started about three to four years ago (T5).",
+    "numbers": {
+     "revenue_cr": 27.08,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "PU revenue was ₹6.28 crore in Q2 FY27. The Q1 FY26 loss was ₹5.8 crore, which management attributed to depreciation rather than cash loss (T5).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of ₹27.08 crore is about 2.5% of trailing sales of ₹1,062 crore. No orders are confirmed to lift it much beyond that.",
+    "earnings_effect": "Loss-making below 40% utilisation. Management says it is managed with tax benefits and has no cash loss.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But still we are operating at 25% capacity utilization. And to get the breakeven, we need to operate at 40%."
+     },
+     {
+      "doc": "T3",
+      "quote": "It was around INR 27.08 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Obviously, I've told in the past also that we are talking to top brands, but sampling is also been done, but no business has been confirmed so far."
+     }
+    ],
+    "watch": "No brand orders have come after years of sampling, and Chinese competition keeps the plant below breakeven."
+   },
+   {
+    "name": "Leather accessories makers in the Kolkata and Kanpur belt",
+    "kind": "customer_class",
+    "what": "The company is supplying samples and small quantities to leather accessories makers in the Kolkata and Kanpur region, and dispatches are gradually rising. This is a customer group outside its core auto, footwear and furnishing customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Discussions began two to three quarters before T1.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volumes or values for this business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So that is doing -- gradually, they're improving the dispatch quantity."
+     }
+    ],
+    "watch": "Whether the company becomes an approved vendor is unconfirmed; the CFO answered only 'Possibilities.'"
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "Larger requirements from existing US auto customers, extended from 2 models to 5",
+    "customer": "Ford and Chrysler",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In the U.S. We have received the very good amount of orders or quantity, mainly Ford and Chrysler."
+   },
+   {
+    "date": "2026-05-20",
+    "what": "More Ford platforms added to export auto business",
+    "customer": "Ford",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So, we have added more platforms on Ford business."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "acquisition",
+    "with": "Bhadla Mini Grid Solar 6 Pvt. Ltd",
+    "what": "Investment of up to ₹1.914 crore for a 26% equity stake in an associate solar power company",
+    "opens": "Captive solar power for the company's operations; management states a payback of at most 2 years",
+    "value_cr": 1.914,
+    "doc": "F033",
+    "quote": "Approval of the Investment upto the amount of Rs. 191.40 lakhs (Rupees One Ninety-One Lakhs and Forty Thousand Only) in one or more tranches by way of subscribing to the 26% Equity Share of Bhadla Mini Grid Solar 6 Pvt. Ltd, Associate Company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material prices (PVC and other petroleum-based inputs) rose sharply from March 2026 with the West Asia war and have stayed volatile. Price increases for US export OEM customers have been requested but not pushed.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So obviously, there was an increase in the raw material prices, which started happening in the month of March."
+   },
+   {
+    "condition": "Freight costs reached COVID-era peaks (described as 4x in Q1 FY27) and are now easing.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But now it has gone to a very peak level, which we have seen during COVID. But now it is getting down."
+   },
+   {
+    "condition": "Weak US new-car demand has led automakers to revise projections, cutting India dispatches in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Basically, market is not responding well in U.S. for last 2 quarters. And the customers are not going for buying the new cars."
+   },
+   {
+    "condition": "Rupee depreciation lifts realisations on dollar-priced export auto contracts and produced forex gains of about ₹30 crore in FY26.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Definitely, the question you asked, I told you from the automotive point of view, its price is fixed on dollar basis, so we do get an advantage."
+   },
+   {
+    "condition": "The India-EU free trade agreement is expected to make Indian products more cost-competitive in Europe, mainly helping non-automotive exports.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "I think so it's a very positive move for India. Definitely, we will be more effective in terms of cost."
+   }
+  ],
+  "summary": "The genuinely meaningful new driver is export auto OEM supply, led by expanded US business with Ford and Chrysler. This has grown to roughly ₹280-290 crore a year, about a quarter of trailing sales, and is the main reason consolidated operating margin reached 28%. Management expects about ₹300 crore this year and 10-15% growth after that. However, US car demand has been weak and India dispatches of export OEM fell to ₹57 crore in Q2 FY27. A new coating line at the existing plant (capex within ₹50 crore) could add ₹120-150 crore of yearly sales, about 11-14% of current sales, from around Q1 FY28; the start has slipped and a November 2026 fire briefly hit another line at the same plant. Smaller and less certain are a European subsidiary selling non-auto material, the loss-making PU plant at about 25% utilisation (₹27 crore of FY26 sales), and sampling with leather accessory makers. Overseas (Mexico/US) and South India plants of ₹250-300 crore remain undecided plans. Margins depend on the export mix, raw material and freight costs, and the rupee, and management guides only 10-15% overall growth.",
+  "nothing_new_because": null
+ }
+}

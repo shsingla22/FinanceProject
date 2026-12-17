@@ -1,0 +1,793 @@
+{
+ "symbol": "JSWCEMENT",
+ "stamp": "842b06ebf6e77822f6af2d7ad2460bc6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:07",
+ "usage": {
+  "input": 98427,
+  "output": 12047,
+  "seconds": 94
+ },
+ "cost_usd": 0.634648,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7324.0,
+   "sales_prev_ttm_cr": 6138.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1912.0,
+   "sales_growth_latest_quarter": 0.33147632311977726,
+   "opm_pct": 15.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 434
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839753",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750176",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106642154",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526457",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442319",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106855464",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831042",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — This is further to the intimation done by the Company on 7th November, 2025, regarding approval of the Board for entering into a Power Purchase Agreement with JSW Green Energy Fifteen Limited for purchase of solar power from captive solar energy power plant and for subscribing to 26% equity stake in JSW Green Energy Fifteen Limited. We hereby inform that the Company has today i.e. on 11th November",
+    "doc_id": "106437738",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — This is in furtherance to the intimation done by the Company on 7th November, 2025. This is to inform you that the Company has today signed a Securities Purchase Agreement amongst Nuvoco Vistas Corporation Limited (\"Purchaser\"), JSW Cement Limited (the Company - Seller 1 therein) and Alpha Alternatives Holdings Private Limited (Seller 2 therein) (together, the \"Sellers\") and Algebra Endeavour Priv",
+    "doc_id": "106448164",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — the Update on Securities Purchase Agreement under Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106518436",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Board meeting held on February 04, 2026.",
+    "doc_id": "106520409",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — JSW Cement Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025, to inter-alia consider and approve the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended 31st December, 2025",
+    "doc_id": "106520417",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106520427",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026 approving the Incorporation of Wholly Owned Subsidiary/Subsidiary Company of JSW Cement Limited in Fujairah, UAE.",
+    "doc_id": "106520434",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026 approving the Issuance of Corporate Guarantee",
+    "doc_id": "106520444",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — We enclose herewith a copy of the Press Release in connection with the Unaudited Financial Results for the quarter ended 31st December, 2025.\".",
+    "doc_id": "106520532",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Newspaper Publication - Announcement Under Regulation 30 Of SEBI (LODR), 2015Pursuant to applicable provisions of SEBI (LODR) Regulation, 2015, please find enclosed herewith copies of newspaper advertisement pertaining to Postal Ballot Notice.",
+    "doc_id": "106546699",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended - Declaration as Preferred Bidder in the e-Auction for Sikilangso Limestone Block (Part A & Part B), Assam.",
+    "doc_id": "106548509",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Intimation Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Commissioning Of Integrated Cement Plant",
+    "doc_id": "106561660",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — In compliance with Regulation 30 of the Securities Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed a press release dated 19th March 2026, titled as JSW CEMENT EXPANDS ITS FOOTPRINT WITH FORAY INTO NORTH INDIA .",
+    "doc_id": "106561823",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary- JSW Cement Middleeast LLC-SPC",
+    "doc_id": "106568417",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106572459",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Resignation — Resignation of Mr Sudhir Maheshwari as Non- Executive Director of the company w.e.f. April 14, 2026.",
+    "doc_id": "106589287",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106596917",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Please find enclosed intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015.",
+    "doc_id": "106625736",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — Please find attached the Intimation about adjournment of Board Meeting of the Company",
+    "doc_id": "106628462",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106629378",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Please find attached.",
+    "doc_id": "106633182",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — please find attached",
+    "doc_id": "106633192",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Capacity addition — please find attached",
+    "doc_id": "106633200",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Re-appointment of Cost Auditor & Internal Auditor",
+    "doc_id": "106633209",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — Please find attached the Press Release.",
+    "doc_id": "106633337",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — Newspaper Publication - Announcement Under Regulation 30 Of SEBI (LODR), 2015 Pursuant to applicable provisions of SEBI (LODR) Regulation, 2015, please find enclosed herewith copies of newspaper advertisement pertaining to Postal Ballot Notice.",
+    "doc_id": "106662263",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Intimation of the date of the 20th Annual General Meeting of the Company in accordance with Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106683337",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106692324",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — Letter to members providing Web-link and QR Code of the Integrated Annual Report for the Financial Year 2025-26 , whose e-mail addresses are not registered with the Depositories / Company.",
+    "doc_id": "106692589",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Please find enclosed herewith intimation under Regulation 30 of the Securities Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106702070",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — This is to inform you that Board of Directors of JSW Cement Limited has, in its meeting held today i.e. on Thursday, 13th August, 2026, inter alia considered and approved Unaudited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th June, 2026",
+    "doc_id": "106742707",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — This is to inform you that Board of Directors of JSW Cement Limited has, in its meeting heldtoday i.e. on Thursday, 13th August, 2026, inter alia considered and approved Raising of Funds",
+    "doc_id": "106742739",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disclosure of material issue — The Board has approved participation in the Company in the proposed initial public offering of JSW One Platforms Limited as a Promoter Selling Shareholder by offering for sale.",
+    "doc_id": "106742852",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release\".",
+    "doc_id": "106743027",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Please find attached intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106749711",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Please find attached disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106752433",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Please find attached the disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106757956",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Please find attached disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106761565",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106791919",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106792548",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 29, 2026.",
+    "doc_id": "106801040",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Scheme of Arrangement — JSW Cement Limited (the \"Company\") at its meeting held on September 29, 2026, has ,inter alia, subject to approval of the shareholders of the Company, considered and approved the Scheme of Arrangement between Shiva Cement Limited ( SCL or the Transferor Company ) and JSW Cement Limited ( the Transferee Company or JCL or the Company ).",
+    "doc_id": "106801054",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — In continuation of our disclosure dated September 29, 2026, we submit herewith a Press Release on the Outcome of the Board Meeting of JSW Cement held on September 29, 2026 Approving Scheme of Arrangement.",
+    "doc_id": "106801256",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015, -Commissioning Of Additional 1 MTPA Grinding Unit At Nagaur.",
+    "doc_id": "106808520",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — We hereby enclose the Press Release titled JSW Cement Strengthens its Regional Capacity in North India Commissioning of Additional 1.00 MTPA Grinding Unit at Nagaur, Rajasthan takes the Company s total Installed grinding capacity to 25.10 MTPA regarding the successful commissioning of an additional 1.00 MTPA cement grinding unit at Nagaur, Rajasthan.",
+    "doc_id": "106808645",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106821316",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Please find attached the outcome of the Board of Directors of JSW Cement Limited in its meeting held today i.e. Tuesday, 27th October, 2026.",
+    "doc_id": "106830810",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Capacity addition — This is to inform you that the Board of Directors of JSW Cement Limited has, in its meetingheld today i.e. Tuesday, 27th October, 2026 approved Capacity Addition of 2.0 MTPA GGBS grinding system at Vijayanagar (Karnataka) and 2.0 MTPA GU at Dolvi (Maharashtra)",
+    "doc_id": "106830834",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Please find attached Press Release dated 27th October, 2026.\".",
+    "doc_id": "106831019",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) taken or orders passed — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106867798",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Action(s) taken or orders passed — Please find attached the disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), 2015",
+    "doc_id": "106869139",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), read with Schedule III Part A, we wish to inform the change in Senior Management Personnel.",
+    "doc_id": "106877061",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106882928",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JSW Cement makes and sells grey cement, GGBS (ground granulated blast furnace slag, a cement substitute made from steel-plant slag) and clinker. It also runs a ready-mix concrete (RMC) business. In FY26 volumes were 55% cement, 41% GGBS and 3% clinker, and the company estimates it holds about 84% of the all-India GGBS market. Cement is sold through more than 9,800 dealers (trade share 51–52%) and to institutional buyers, while GGBS goes mainly to RMC producers and infrastructure projects. FY26 revenue was ₹6,512 crore and sales for the last four quarters were ₹7,324 crore, with grinding capacity of 25.1 MTPA across South, West, East and, since March 2026, North India.",
+  "new": [
+   {
+    "name": "Entry into North India: Nagaur (Rajasthan) integrated plant",
+    "kind": "geography",
+    "what": "The company's first plant in North India (3.3 MTPA clinker, 2.5 MTPA grinding) started commercial operations in March 2026. A further 1 MTPA of grinding was added on 6 October 2026, and the board has approved another 2.5 MTPA, which would take Nagaur to 6.0 MTPA. Utilisation rose from 55% in Q1 FY27 to 75% in Q2 FY27, and the region reached EBITDA breakeven in Q2. Waste-heat recovery (WHRS), an overland belt conveyor for limestone (OLBC) and alternative-fuel systems were commissioned to cut costs.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commercial operations from 30 March 2026; first full quarter Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3500,
+     "target": "Clinker cost to fall by ₹550–600 a ton; North EBITDA of about ₹650–700 per ton in Q4 FY27; additional 2.5 MTPA grinding ready in Q4 FY28; trade share to rise to close to 60% by year end",
+     "market": null
+    },
+    "numbers_note": "Capex of about ₹3,500 crore covers the 3.5 MTPA (management confirmed this in T2). A further ₹430 crore is for the 2.5 MTPA addition. Q2 FY27 North volume was about 0.58 million tons including clinker, against 3.93 million tons for the company. A Rajasthan incentive (₹650 crore over 10 years per T1) is not yet recognised because the entitlement certificate is still awaited.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "In Q2 FY27 North sold about 0.58 million tons out of the company's 3.93 million tons, roughly 15% of volume. Nagaur grinding capacity is growing from 2.5 to 3.5 and then 6.0 MTPA, out of a company total of 25.1 MTPA, so its share should hold or rise.",
+    "earnings_effect": "Q1 FY27 carried an operating loss of about ₹40 crore, including ₹33 crore of launch marketing. Q2 FY27 reached a slightly positive EBITDA of ₹3 crore. Management guides about ₹700 per ton in Q4 FY27, below the ₹821 per ton the rest of the company earned in Q2. State incentives, once recognised, would add on top.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Happy to announce that at Nagaur, we have achieved EBITDA breakeven in quarter 2."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, it should be hitting about probably INR650 to INR700 in Q4."
+     },
+     {
+      "doc": "F012",
+      "quote": "Company has successfully commissioned its greenfield integrated cement plant located in Nagaur Rajasthan, with a cement grinding capacity of 2.5 MTPA and clinkerisation capacity of 3.3 MTPA."
+     }
+    ],
+    "watch": "Margins depend on the cost savings from WHRS and OLBC actually arriving, on the incentive certificate being issued, and on filling a clinker line that currently has surplus. The Punjab (Mansa) grinding unit is delayed by its environmental clearance."
+   },
+   {
+    "name": "Ready-mix concrete (RMC) business",
+    "kind": "business_line",
+    "what": "The company runs RMC plants that use its own cement and GGBS. These plants serve commercial customers, dedicated projects and JSW group (captive) projects. It had 15 plants, including two in the North, and plans to add 35 more. RMC revenue was ₹574 crore in FY26 and about ₹170–184 crore a quarter since then.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not stated; revenue reported from FY26",
+    "numbers": {
+     "revenue_cr": 170,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue we are targeting North of INR1,000 crores including this year, including the captive",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹170 crore divided by Q2 revenue of ₹1,912 crore. FY26 RMC revenue was ₹574 crore (8.8% of ₹6,512 crore). Quarterly RMC revenue has eased from ₹184 crore (Q4 FY26) to ₹180 crore (Q1 FY27) to ₹170 crore (Q2 FY27). Management declined to give a full-year FY27 figure in T1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated target of over ₹1,000 crore is about 14% of the last four quarters' sales of ₹7,324 crore. Current revenue is already about 9% of sales.",
+    "earnings_effect": "Lower margin than the core business. Management says margins are 'very minimal' while plants are set up, and that new RMC plants make hardly any money in their first 12 months. Q2 FY27 raw material costs rose partly because of RMC.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For quarter 2, it was around INR170 crores was the RMC revenues."
+     },
+     {
+      "doc": "T1",
+      "quote": "because we are just setting up the unit, our margins are very minimal."
+     },
+     {
+      "doc": "T2",
+      "quote": "currently we've got 15, we are adding 35 more."
+     }
+    ],
+    "watch": "Revenue has slipped quarter on quarter, management withdrew from giving full-year guidance, and profitability is unproven."
+   },
+   {
+    "name": "New GGBS grinding capacity at Vijayanagar and Dolvi",
+    "kind": "capacity",
+    "what": "On 27 October 2026 the board approved a 2.0 MTPA GGBS grinding system at Vijayanagar and a 2.0 MTPA grinding unit at Dolvi. Both are timed to catch extra slag from JSW Steel blast-furnace expansions. Vijayanagar work starts December 2026, with about 1.5 years to commissioning. Dolvi takes 20–21 months from January 2027. A second 2 MTPA at Dolvi waits on land and on the first unit reaching 65–70% utilisation.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval 27 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 6.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "GGBS growth of high single digits in FY27 and FY28, rising once additional slag arrives at Dolvi and Vijayanagar",
+     "market": "GGBS demand expected to grow 14%–15% CAGR over FY25–30 (Crisil, in the presentation)"
+    },
+    "numbers_note": "The growth figure is Q2 FY27 GGBS volume growth year on year. An analyst cited about ₹550 crore for the Dolvi 2 MTPA, but management did not state a figure, so capex is left null.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GGBS is an existing business at 41% of volume. The documents give no revenue estimate for the added 4 MTPA, and new slag supply arrives only from calendar 2028.",
+    "earnings_effect": "The presentation describes GGBS as 'Stable Pricing | Strong Margins | High Returns'. No margin figure is stated for the new capacity.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "approved Capacity Addition of 2.0 MTPA GGBS grinding system at Vijayanagar (Karnataka) and 2.0 MTPA GU at Dolvi (Maharashtra)"
+     },
+     {
+      "doc": "T1",
+      "quote": "However, Vijayanagar, we are starting again because Vijayanagar steel plant is ramping up from 18 million to 24 million, and we want to be ready to catch that slag."
+     }
+    ],
+    "watch": "GGBS growth has slowed from mid-teens to high single digits, and the new capacity depends on JSW Steel's expansions arriving on time."
+   },
+   {
+    "name": "Cement grinding unit in Fujairah, UAE (wholly owned subsidiary)",
+    "kind": "geography",
+    "what": "The company set up a wholly owned subsidiary, JSW Cement Middleeast LLC-SPC, and is building a 1.65 MTPA cement grinding unit in Fujairah. It will use clinker from the existing JSW Cement FZC joint venture. Until now the company's UAE presence was the clinker JV, which is not consolidated; the new unit's sales will be consolidated.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiary incorporated March 2026; groundbreaking around July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commissioning in Q1 FY28, around May–June 2027",
+     "market": null
+    },
+    "numbers_note": "The JV produces about 2.6 million tons of clinker a year. Management says 1–1.5 million tons of this would go to the new grinding unit.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (1.65 MTPA) but no revenue or price figures for UAE cement, so its share of sales cannot be sized from them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And when it is about the subsidiary, this grinding unit, the entire number gets consolidated into the parent."
+     },
+     {
+      "doc": "T1",
+      "quote": "It should be around May and June next year."
+     },
+     {
+      "doc": "F014",
+      "quote": "the Company has incorporated a wholly-owned subsidiary in the name and style of JSW CEMENT MIDDLEEAST L.L.C – SPC under the law of Fujairah, UAE"
+     }
+    ],
+    "watch": "The timeline already slipped because of the West Asia war, and UAE cement pricing and margins are not disclosed."
+   },
+   {
+    "name": "Future regions: North East (Assam) and Central India",
+    "kind": "geography",
+    "what": "The company was declared preferred bidder for the Sikilangso limestone blocks in Assam. It lists the North East and Central India (Madhya Pradesh and Uttar Pradesh) among growth options beyond its approved 43.3 MTPA plan. Management says Central is on the priority list but has not yet sequenced or approved these projects.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Assam preferred-bidder declaration 2 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Long-term capacity of 68.3 MTPA, with the balance 25 MTPA after completing 43 MTPA",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No project has been approved or costed. Management says the balance 25 MTPA comes after the 43 MTPA is completed, over a further three to four years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "Company has been declared as the ‘Preferred Bidder’ for the Mining lease of the Sikilangso Limestone Block (Part A & Part B) located in Umrangso, Dima Hasao District, Assam."
+     },
+     {
+      "doc": "T2",
+      "quote": "Central also is on our on our priority list."
+     }
+    ],
+    "watch": "These are options only. Leverage of about 3.3x net debt to EBITDA against a board ceiling of 3x limits how fast they can proceed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-11",
+    "kind": "joint_venture",
+    "with": "JSW Green Energy Fifteen Limited",
+    "what": "Power purchase agreement for captive solar power, plus a 26% equity stake",
+    "opens": "Cheaper renewable power, supporting the push to raise green power from 41% to above 50%",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "signed a Power Purchase Agreement with JSW Green Energy Fifteen Limited for purchase of solar power from captive solar energy power plant and for subscribing to 26% equity stake in JSW Green Energy Fifteen Limited."
+   },
+   {
+    "date": "2026-09-29",
+    "kind": "acquisition",
+    "with": "Shiva Cement Limited (listed subsidiary)",
+    "what": "Scheme of arrangement to merge Shiva Cement into JSW Cement",
+    "opens": "A single unified cement platform, with Shiva Cement's clinker facility fully inside the parent",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "The Boards of Directors of JSW Cement Limited (“JSW Cement”) and its listed subsidiary, Shiva Cement Limited (“Shiva Cement”), have approved a scheme of arrangement involving, inter-alia, amalgamation of Shiva Cement with and into JSW Cement"
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "joint_venture",
+    "with": "JSW One Platforms Limited",
+    "what": "Board approved selling shares as a promoter selling shareholder in the planned IPO of JSW One, a JV and B2B commerce platform",
+    "opens": "A partial cash exit from the JV stake. A ₹55 crore share of net worth was recognised in other income in Q1 FY27.",
+    "value_cr": 123,
+    "doc": "F033",
+    "quote": "offering for sale, such number of equity shares of face value of Rs. 10 each of JOPL aggregating up to Rs. 123.00 Crores"
+   },
+   {
+    "date": "2026-02-03",
+    "kind": "acquisition",
+    "with": "Nuvoco Vistas Corporation Limited (buyer)",
+    "what": "Sale of 100% of Algebra Endeavour Private Limited, holding company of Vadraj Energy (Gujarat), to Nuvoco",
+    "opens": "A divestment; it opens nothing new for the company",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "the Sellers have today completed the transaction under the Securities Purchase Agreement and thereby transferred 100% of the securities of Algebra to the Purchaser."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fuel costs are sharply higher. Pet coke spot is ₹3.08–3.17 per Mcal, and the company's blended cost rises from ₹1.84 to about ₹2.10 per Mcal in Q3, roughly ₹90 a ton on cement.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As all of you are aware, pet coke prices are at very high levels, and this will create more cost pressure in the coming quarter."
+   },
+   {
+    "condition": "Cement price increases from late September and October 2026, mainly in non-trade. Trade prices so far have risen only in the East (₹10–15 a bag).",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the East, we're seeing INR25 to INR30 a bag increase, and INR10 in West and around INR20 per bag in the North."
+   },
+   {
+    "condition": "Government capital spending and infrastructure activity are supporting cement and GGBS demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the underlying fundamentals of the Indian economy remain resilient, supported by healthy GDP growth, sustained government capital expenditure and infrastructure activity continuing to support cement demand."
+   },
+   {
+    "condition": "Rising interest rates and rupee weakness are lifting finance costs. The repo rate was raised 25bps in October 2026, MCLRs are going up, and unhedged foreign debt produced FX losses.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "we all know that there has been a reset in the repo. MCLRs have been going up."
+   },
+   {
+    "condition": "The West Asia crisis and a weaker monsoon are clouding the operating environment. Management says drought has not hit its own catchment areas.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "marked by geopolitical uncertainties arising from the ongoing West Asia crisis and weaker monsoon, which has impacted the broader operating environment."
+   }
+  ],
+  "summary": "The biggest new thing at JSW Cement is its entry into North India through the Nagaur integrated plant. The plant began selling in March 2026, reached 75% utilisation in Q2 FY27, and already accounts for roughly 15% of volume (about 0.58 million of 3.93 million tons). Its grinding capacity is going from 3.5 to 6.0 MTPA. North has only just reached EBITDA breakeven (₹3 crore in Q2), and management guides about ₹700 per ton by Q4 FY27, which is below the ₹821 per ton the rest of the business earns. A pending Rajasthan incentive and cost savings from WHRS and the limestone conveyor are the swing factors. The ready-mix concrete business is already about 9% of sales (₹170 crore in Q2), with a target above ₹1,000 crore (about 14% of current sales), but its margins are described as very minimal and quarterly revenue has been edging down. Other new steps are still at the building stage: 4 MTPA of GGBS and grinding capacity at Vijayanagar and Dolvi tied to JSW Steel's slag expansions, a consolidated 1.65 MTPA grinding unit in the UAE due around mid-2027, and early options in Assam and Central India. These plans run alongside rising net debt (3.26x EBITDA against a board ceiling of 3x), higher fuel costs, and GGBS growth that has slowed to high single digits, so the earnings payoff remains unproven.",
+  "nothing_new_because": null
+ }
+}

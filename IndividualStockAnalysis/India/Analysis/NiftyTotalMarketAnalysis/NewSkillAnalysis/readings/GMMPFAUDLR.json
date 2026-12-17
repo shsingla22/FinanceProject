@@ -1,0 +1,790 @@
+{
+ "symbol": "GMMPFAUDLR",
+ "stamp": "726b00cbc007847496bccbc3da8fd9ee",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:46",
+ "usage": {
+  "input": 126867,
+  "output": 14477,
+  "seconds": 115
+ },
+ "cost_usd": 0.797008,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3818.0,
+   "sales_prev_ttm_cr": 3305.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1065.0,
+   "sales_growth_latest_quarter": 0.1807095343680709,
+   "opm_pct": 10.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 720
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859393",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742439",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645904",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534586",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441976",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845301",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727283",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Sale or disposal — execution of Agreement to Sell-Hyderabad property",
+    "doc_id": "106469454",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — GMM Pfaudler Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106523666",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106523676",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Quarterly & Nine Months Earnings Release- Q3/9M FY26\".",
+    "doc_id": "106523700",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Action(s) taken or orders passed — an order passed by the Directorate General of Foreign Trade (\"DGFT\").",
+    "doc_id": "106539259",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Completion of Sale of Hyderabad Property'.",
+    "doc_id": "106546670",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Updates — reconstitution of Board Committees effective April 1, 2026.",
+    "doc_id": "106570421",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — GMM Pfaudler Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633774",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106633791",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Quarterly & Annual Earnings Release\".",
+    "doc_id": "106633797",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Revised list of Key Managerial Personnel of the Company, who are authorized to determine the materiality of an event or information'.",
+    "doc_id": "106633950",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106634825",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — GMM Pfaudler Limited has submitted to the Exchange, the quarterly financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106726668",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — SES ESG Rating for FY26",
+    "doc_id": "106726894",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Quarterly Earnings Releases, Q1 FY 27\".",
+    "doc_id": "106727267",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Enclosed please find intimation regarding ESG rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106745084",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — the repayment of Debt",
+    "doc_id": "106761822",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Retirement — cessation of Senior Management Personnel due to retirement",
+    "doc_id": "106763496",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 15, 2026.",
+    "doc_id": "106780713",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation — Resignation of Mr Alexander Poempner as Group Chief Financial Officer of the company",
+    "doc_id": "106780740",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Mr Ankit Nayyar as Chief Financial Officer of the company w.e.f. November 04, 2026.",
+    "doc_id": "106780771",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106780783",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106780787",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — GMM Pfaudler Limited has submitted to the Exchange, outcome of the Board meeting held on November 4, 2026.",
+    "doc_id": "106844688",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106844699",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"GMM Pfaudler Limited has informed the Exchange regarding a press release dated November 4, 2026, titled \"Quarterly Earnings Releases, Q2 & H1 FY 27\".",
+    "doc_id": "106844746",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — appointment of Mr. Ankit Nayyar as Group CFO & KMP effective November 4, 2026.",
+    "doc_id": "106844844",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Mr Ankit Nayyar as Group Chief Financial Officer of the company w.e.f. November 04, 2026.",
+    "doc_id": "106844872",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Cessation — Cessation of Mr Alexander Poempner as Group Chief Financial Officer of the company w.e.f. November 03, 2026.",
+    "doc_id": "106844881",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Revised list of KMP of the Company, who are authorised to determine the materiality of an event or information'.",
+    "doc_id": "106845045",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106845197",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106845279",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Outcome of Board Meeting — revised Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106867262",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "GMM Pfaudler makes process equipment and systems: glass-lined and fluoropolymer-lined reactors, mixing, filtration, drying and sealing equipment, heavy engineered pressure vessels and heat exchangers, and integrated process systems. Its customers have traditionally been chemical and pharmaceutical companies, and it now also sells to petrochemical, defence, nuclear, power, metals and minerals, and semiconductor customers in India and abroad. From Q1 FY27 it reports four global divisions. Of H1 FY27 revenue of ₹1,989 crore, Corrosion Resistant Technologies (CRT) was ₹966 crore (about 49%), Process Performance Technologies (PPT) ₹586 crore (about 29%), Process System Technologies (PST) ₹273 crore (about 14%) and Heavy Engineering Technologies (HET) ₹165 crore (about 8%). Non-traditional industries supplied 44% of H1 FY27 order intake, against 31% in FY24.",
+  "new": [
+   {
+    "name": "Peptide / GLP-1 process equipment and systems",
+    "kind": "product",
+    "what": "The company supplies reactors, filtration equipment and complete systems to pharmaceutical companies building peptide (GLP-1) capacity, mainly in Hyderabad, using technology from its Swiss subsidiary MAVAG. Management says it has received close to ₹150 crore of peptide orders from Indian customers in about six months. It is chasing further projects in India and abroad. This is a new, fast-growing use of its existing pharma customer base.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "A large peptide contract was being executed by November 2025. Two large Hyderabad system orders were cited in August 2026, and about ₹150 crore of orders in the six months to November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 150,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management calls it 'a once-in-a-generation drug' and says there is probably a capacity shortage; no market size is given"
+    },
+    "numbers_note": "₹150 crore is management's approximate figure for peptide orders from Indian customers over roughly six months. It is order intake, not revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹150 crore of orders in six months is roughly 4% of trailing sales of ₹3,818 crore. The share stays in this band unless the order rate keeps rising, for which the documents give no target.",
+    "earnings_effect": "Not stated specifically. Management says the newer backlog, built in better pharma demand, is 'more profitable'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have received already from Indian customers in maybe the last six months or so, maybe close to INR 150 crores worth of orders from just peptides."
+     },
+     {
+      "doc": "T5",
+      "quote": "We are currently executing a very large contract for a peptide manufacturer in the south of India."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have also received two large orders from Hyderabad for complete systems around built around peptides"
+     }
+    ],
+    "watch": "Peptide orders come from a small number of Indian CDMOs and could fall away if that investment wave slows or competitors match the technology."
+   },
+   {
+    "name": "Nuclear and thermal power equipment (HET)",
+    "kind": "business_line",
+    "what": "Through the heavy engineering business, which carries qualifications from its earlier HDO acquisition, the company now supplies heat exchangers, pressure vessels and columns for nuclear power plants to NPCIL and EPC contractors such as Megha Engineering. It cites a nuclear order of about ₹130 crore. In Q2 FY27 it won its first LP and HP heater orders for thermal power, which management calls a breakthrough because few Indian makers qualify. India's new reactor programme gives it an end-market it was not in before.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The company entered the nuclear segment in FY26. Its first thermal power heater orders came in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 130,
+     "capex_cr": null,
+     "target": "Management says it is 'quite bullish on nuclear' and wants 'to continue growing our market share in this area'",
+     "market": "Five new nuclear reactors planned in India, with private participation to follow (as stated by management)"
+    },
+    "numbers_note": "T4 describes the nuclear order as 'close to about $15 million', about ₹128 crore at 85 per US$. This is consistent with the ₹130 crore stated in T3.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The single stated ₹130 crore nuclear order is about 3.4% of trailing sales of ₹3,818 crore. The whole HET division, which also serves oil and gas and fertilizer, was ₹165 crore in H1 FY27, so nuclear and thermal power together are likely to stay a few percent of sales.",
+    "earnings_effect": "Not stated for nuclear specifically. Management says the HET business differs in 'processes, margins profile' from the core business.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, to get an order of INR 130 crores from nuclear or getting a USD 30 million order for some acid recovery are not normal."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have received orders now for LP heaters and HP heaters, again, both critical to thermal power. Not many people in India qualify for these equipment’s, and we finally made a breakthrough."
+     },
+     {
+      "doc": "T2",
+      "quote": "Last year we broke into the nuclear segment and obviously nuclear, power, fertilizer, all segments that we're going to grow."
+     }
+    ],
+    "watch": "Nuclear orders depend on the timing of government reactor programmes. Large fixed-price projects carry execution risk."
+   },
+   {
+    "name": "Heavy engineering scale-up and exports to Middle East and Africa",
+    "kind": "geography",
+    "what": "HET, an India-based business making engineered-to-order critical equipment, took ₹201 crore of orders in Q2 FY27, up 254% year on year, helped by a large order from Africa covering oil and gas, petrochemicals and fertilizer. Exports to the Middle East and Africa are now adding to the backlog, where earlier the business was almost all domestic. The plant is booked out until Q2 of next year. Management says the existing facility could reach ₹700–800 crore of revenue with small further investment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Export orders began building in FY26–FY27. Earlier the business was mostly domestic, with FY26 revenue of 'INR 300 plus-ish crores'.",
+    "numbers": {
+     "revenue_cr": 165,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 8.3,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around INR 700 Crores to INR 800 Crores can be targeted from that facility with some more investment, small investment",
+     "market": null
+    },
+    "numbers_note": "The share is H1 FY27 HET revenue of ₹165 crore over consolidated H1 revenue of ₹1,989 crore. Growth is H1 year on year. Q2 revenue grew 38% year on year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's ₹700–800 crore capacity target equals about 18–21% of trailing sales of ₹3,818 crore. Today HET is about 8% of sales.",
+    "earnings_effect": "Management describes a different margin profile from the core business. Product-mix shifts toward HET have weighed on India margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There was a large order from Africa that we received, which was basically spread over two industries, oil and gas, petrochemicals, and fertilizer as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the Middle East and Africa, like I said, is now adding to the backlog as well."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think around INR 700 Crores to INR 800 Crores can be targeted from that facility with some more investment, small investment."
+     }
+    ],
+    "watch": "Growth beyond ₹700–800 crore needs a new facility. Lumpy large orders can weigh on margins."
+   },
+   {
+    "name": "Defence acid recovery systems for European rearmament",
+    "kind": "business_line",
+    "what": "The PST division builds nitric and sulphuric acid recovery and concentration plants used in TNT and nitrocellulose production. It won a roughly US$30 million NATO-sponsored order from Bulgaria and is in talks with other European companies. Management expects this technology to bring in US$20–30 million of order intake a year over the next few years, in Europe and possibly India and the US. Defence is a customer class the company did not previously serve at this scale.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The large order was won in Q1 FY26 (June 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 355,
+     "capex_cr": null,
+     "target": "we believe that that should actually generate USD 20 to 30 million of order intake per year over the next few years",
+     "market": "Management states that Europe has not built a TNT plant since the 1980s"
+    },
+    "numbers_note": "The presentations put the Q1 FY26 large order at ₹355 crore. T4 cites ₹330 crore (EUR 33 million) and T1 'close to $30 million'. The whole PST division had H1 FY27 revenue of ₹273 crore (+51%), but PST also covers other systems.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "US$20–30 million a year of order intake is about ₹170–255 crore at 85 per US$, or 4.5–6.7% of trailing sales of ₹3,818 crore. Revenue converts over two to three years, so it is placed at the lower band.",
+    "earnings_effect": "Management says systems business, where it gives process technology, carries better margins than standalone equipment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, the large order that we got from Bulgaria, close to $30 million, that is really a lot of technology, a lot of kind of know-how that goes into it."
+     },
+     {
+      "doc": "T3",
+      "quote": "We currently have open opportunities, and we believe that that should actually generate USD 20 to 30 million of order intake per year over the next few years."
+     },
+     {
+      "doc": "T4",
+      "quote": "Once we move up the value chain and we give process technology like we do in our systems business, you will see margins improving there."
+     }
+    ],
+    "watch": "PST order intake fell 69% year on year in H1 FY27, so follow-on defence orders have not yet appeared."
+   },
+   {
+    "name": "Edlon high-purity systems for semiconductors (and nuclear glove boxes)",
+    "kind": "business_line",
+    "what": "Edlon, the US fluoropolymer-lining unit, supplies high-purity tanks and systems to chip makers such as Micron and Intel, and lined glove boxes to the nuclear industry. It was once put up for sale as a US$8–10 million business and has since grown to about US$25 million, which management calls high margin. The company has opened a new US facility for it and hired a dedicated head with 26 years of experience.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The semiconductor-driven growth followed the decision, a few years ago, to keep Edlon instead of selling it. The new US facility was opened by FY27.",
+    "numbers": {
+     "revenue_cr": 212,
+     "revenue_period": "annual, as stated May 2026 (US$25 million)",
+     "share_of_sales_pct": 5.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management asks 'Can it double, triple? Can it go global?' No figure is committed.",
+     "market": null
+    },
+    "numbers_note": "US$25 million is converted at 85 per US$ to about ₹212 crore. The share is set against trailing sales of ₹3,818 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At about ₹212 crore, Edlon is already about 5.6% of sales. Management has built new US capacity for growth, but gives no numeric target.",
+    "earnings_effect": "Higher margin than the group average; described as a 'high margin business' and 'quite profitable'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "It is now a USD 25 million business, high margin business, and good growth as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have opened up a new facility there in the U.S. to cater towards the existing demand, but also future demand that we believe will be coming over the coming quarters and years."
+     }
+    ],
+    "watch": "Growth depends on the US semiconductor investment cycle and on the new facility filling up."
+   },
+   {
+    "name": "SEMCO (Brazil) acquisition: mixing for mining, metals and minerals",
+    "kind": "acquisition",
+    "what": "The company bought SEMCO in Brazil for US$18.5 million (₹162 crore), part-funded with a EUR 10 million loan. SEMCO makes agitators and mixers for mining, metals and minerals, and water treatment in South America. It came with a US$20 million backlog and later won a US$12–13 million agitator order. Together with MixPro in Canada, it gives the PPT division a new geography and customer class tied to metals, minerals and rare-earth investment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquisition completed and first consolidated in Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 170,
+     "order_value_cr": null,
+     "capex_cr": 162,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The backlog of US$20 million at acquisition is converted at 85 per US$ to about ₹170 crore. ₹162 crore is the stated purchase price. SEMCO's revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no SEMCO revenue. The only sizing figures are a US$20 million backlog and a US$12–13 million single order, about 4.5% and 2.7% of trailing sales.",
+    "earnings_effect": "Management says the mixing businesses trade at 'significantly above average margin' and that MixPro is highly profitable.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We acquired SEMCO for a total purchase price of USD18.5 million, which corresponds to INR 162 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "This quarter, they got another large USD12-13 million order for agitators as well."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is already trading at significantly above average margin that we have."
+     }
+    ],
+    "watch": "Its size inside the group is undisclosed, and it depends on the South American mining capital cycle."
+   },
+   {
+    "name": "Poland low-cost manufacturing hub (GMM Inox JV, 51%)",
+    "kind": "capacity",
+    "what": "The company bought 51% of GMM Inox in Poland for about ₹25 crore. It is using the plant as a low-cost fabrication base for its Swiss, French and German units, moving manufacturing there from high-cost Western Europe. The plant is full, and an expansion is due around the end of FY27 or start of FY28. It is central to cutting the losses in Europe, which cost about ₹43 crore of EBITDA in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started production about three to four months before February 2026. Consolidated from Q2 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "Expansion expected to come into the business at the end of this fiscal year, start of next fiscal year",
+     "market": null
+    },
+    "numbers_note": "The investment was 11 million Polish zloty, stated as roughly ₹25 crore. This is a cost base for other units, not a separate sales line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Poland mainly serves other group sites, so its effect is on costs rather than on additional sales. No revenue figure is given.",
+    "earnings_effect": "Positive through lower costs. Management guides FY27 reported EBITDA margin of 10–11%, and 14–15% excluding the loss-making European entities, with fuller benefits from FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are expanding the facility at the moment. We expect that expansion to really come into the business at the end of this fiscal year, start of next fiscal year, where we can start to really benefit from that extra capacity in Poland."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is full. It is completely full. We need to build another two sheds as soon as possible."
+     }
+    ],
+    "watch": "Moving work out of Germany and Switzerland must be done without losing quality or customers, and the European losses must actually shrink."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-06-30",
+    "what": "Defence acid recovery plant for a NATO-sponsored project in Bulgaria (₹355 crore per the presentation; close to US$30 million per management). Won just over a year ago and included for scale.",
+    "customer": "Bulgaria (NATO-sponsored)",
+    "value_cr": 355,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "For example, the large order that we got from Bulgaria, close to $30 million, that is really a lot of technology, a lot of kind of know-how that goes into it."
+   },
+   {
+    "date": null,
+    "what": "Peptide equipment and system orders from Indian pharma customers over about six months",
+    "customer": "Indian pharma / CDMO companies",
+    "value_cr": 150,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have received already from Indian customers in maybe the last six months or so, maybe close to INR 150 crores worth of orders from just peptides."
+   },
+   {
+    "date": null,
+    "what": "Nuclear power plant equipment order, cited in the FY26 review",
+    "customer": null,
+    "value_cr": 130,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "So, to get an order of INR 130 crores from nuclear or getting a USD 30 million order for some acid recovery are not normal."
+   },
+   {
+    "date": null,
+    "what": "Large agitator order won by SEMCO in Brazil, US$12–13 million (about ₹102–111 crore at 85 per US$)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "This quarter, they got another large USD12-13 million order for agitators as well."
+   },
+   {
+    "date": null,
+    "what": "Edlon order of US$8–9 million (about ₹68–77 crore at 85 per US$)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Again, this quarter, we have seen a nice order coming in for Edlon in the tune of USD 8-9 million."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Large glass-lined order in Italy, about US$5 million (about ₹42.5 crore at 85 per US$)",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We recently won another large glass-lined order just yesterday in Italy in the tune of USD 5 million."
+   },
+   {
+    "date": null,
+    "what": "Large heavy engineering order from Africa covering oil and gas, petrochemicals and fertilizer",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "There was a large order from Africa that we received, which was basically spread over two industries, oil and gas, petrochemicals, and fertilizer as well."
+   },
+   {
+    "date": null,
+    "what": "First LP and HP heater orders for thermal power plants",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have received orders now for LP heaters and HP heaters, again, both critical to thermal power."
+   },
+   {
+    "date": null,
+    "what": "Two large orders for complete peptide systems from Hyderabad customers",
+    "customer": "Hyderabad pharma companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we have also received two large orders from Hyderabad for complete systems around built around peptides"
+   },
+   {
+    "date": null,
+    "what": "Large glass-lined orders from US pharma customers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "so we have received some large orders from the US recently."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2446,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our consolidated order backlog stands at a record high of INR 2,446 crores, up 14% year-on-year, providing good visibility for the second half of FY 2027."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "SEMCO Tecnologia em Processos Ltda., Brazil",
+    "what": "100% acquisition of a Brazilian mixing and agitator maker, completed and consolidated in Q2 FY26",
+    "opens": "South American mining, metals and minerals, and water treatment customers for the mixing platform",
+    "value_cr": 162,
+    "doc": "T5",
+    "quote": "We acquired SEMCO for a total purchase price of USD18.5 million, which corresponds to INR 162 crores."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "GMM Inox, Poland (local partner holds the rest)",
+    "what": "51% stake in a Polish fabrication facility, incorporated in FY26",
+    "opens": "A low-cost manufacturing base for European operations",
+    "value_cr": 25,
+    "doc": "T3",
+    "quote": "Currently, this acquisition we invested, yes, more or less it was a cash investment to get the 51%."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "NCL and a UK firm (with other chemical companies in a consortium)",
+    "what": "Joint work on flow chemistry technologies, with a trial set-up at the Karamsad facility",
+    "opens": "Possible continuous-flow process equipment. Management says this 'has not taken up in a big way'.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "And this is something we are working along with NCL and a UK firm as well to see what are the kind of new technologies we can develop."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong pharma investment in CDMO and peptides in India, the US, China and South America is driving CRT and PPT orders",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, pharma, CDMO, peptides is a massive investment that is happening, and we are trying to piggyback on most of that, not only in India, but across the world."
+   },
+   {
+    "condition": "Chemical industry capital spending remains weak, keeping CRT flat year on year",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, on the CRT front, again, chemicals still remain subdued."
+   },
+   {
+    "condition": "Structural reset of Europe's chemical industry is causing losses at European units",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Europe's chemical industry is going through a major reset with multiple plant closures and low investment in new large-scale capacity."
+   },
+   {
+    "condition": "European rearmament is driving demand for acid recovery plants",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I spoke about Europe being tough, but there is one sector in Europe that is doing quite well, and that is defence."
+   },
+   {
+    "condition": "Glass-lined equipment prices are improving in India",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We already see an improvement here in India in glass-lined prices."
+   }
+  ],
+  "summary": "What is new at GMM Pfaudler is a shift away from glass-lined equipment for chemicals toward several faster-growing niches. These are peptide (GLP-1) equipment for pharma, nuclear and thermal power equipment from the heavy engineering business, defence acid recovery plants in Europe, semiconductor-grade systems from Edlon in the US, and mining mixers through the SEMCO acquisition in Brazil. Non-traditional industries were 44% of H1 FY27 order intake. Each new line is still small against trailing sales of ₹3,818 crore: about ₹150 crore of peptide orders in six months, a ₹130 crore nuclear order, Edlon at about US$25 million a year, and defence systems at a hoped-for US$20–30 million of orders a year. The largest stated growth room is in heavy engineering, where management says the current plant can reach ₹700–800 crore of revenue, or about a fifth of today's sales; it is about 8% now. On earnings, management says Edlon, mixing and systems carry above-average margins. The bigger near-term lever is cost: a Poland low-cost hub and European restructuring aimed at removing the ₹43 crore H1 EBITDA loss in Europe, with FY27 guidance of 10–11% reported EBITDA margin and 14–15% excluding those units. Still unproven are whether peptide and defence orders repeat, since PST order intake fell 69% in H1, and whether the European losses actually shrink from FY28 as promised.",
+  "nothing_new_because": null
+ }
+}

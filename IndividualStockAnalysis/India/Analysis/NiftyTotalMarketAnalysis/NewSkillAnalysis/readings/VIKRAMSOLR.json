@@ -1,0 +1,841 @@
+{
+ "symbol": "VIKRAMSOLR",
+ "stamp": "53cebce936c9ceace6106fc48ea3e947",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:57",
+ "usage": {
+  "input": 108499,
+  "output": 18610,
+  "seconds": 145
+ },
+ "cost_usd": 0.806196,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5199.28,
+   "sales_prev_ttm_cr": 4463.0599999999995,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1077.42,
+   "sales_growth_latest_quarter": -0.029272643727869863,
+   "opm_pct": 9.4,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 775
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867586",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106742230",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620922",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510345",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106861546",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730178",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Vikram Solar s New 5 GW Vallam Plant Introduces One of India s MostAdvanced Automated Manufacturing Facility\".",
+    "doc_id": "106454688",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459796",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 16, 2025.",
+    "doc_id": "106469688",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Intimation of grant of Stock Options under Vikram Solar Employee Stock Option Plan 2021",
+    "doc_id": "106469691",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106495742",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498709",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Vikram Solar Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502198",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Press Release on the unaudited results Q3FY26\".",
+    "doc_id": "106502217",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Appointment — Appointment of Ms. Neha Agrawal as Executive Director of the company w.e.f. March 22, 2026.",
+    "doc_id": "106502250",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530932",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106541772",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Change in Management — change in Management consequent to approval of members vide postal ballot",
+    "doc_id": "106543465",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Change in Management — appointment/reappointment of Directors subsequent to approval of members through Postal ballot",
+    "doc_id": "106543560",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"Vikram Solar Secures Major 378.75 MW Order in its First INGEL Solar Project Partnership\".",
+    "doc_id": "106544236",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 11, 2026.",
+    "doc_id": "106555149",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — General Updates under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106555683",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 20, 2026.",
+    "doc_id": "106562538",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106562545",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Vikram Solar Appoints Sameer Nagpal as Chief Executive Officer to Lead Next Phase of Strategic Growth\".",
+    "doc_id": "106562556",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106568699",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Vikram Solar Limited has submitted to the Exchange, the Outcome of Board Meeting held on 07th May 2026",
+    "doc_id": "106613715",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — Change in Management and Auditors",
+    "doc_id": "106613728",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106619099",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process",
+    "doc_id": "106668110",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Corporate Insolvency Resolution Process — copy of the order passed by Hon'ble National Company Law Tribunal, Kolkata Bench",
+    "doc_id": "106668232",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Corporate Insolvency Resolution Process — Public Announcement on Corporate Insolvency Resolution Process",
+    "doc_id": "106669849",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Corporate Insolvency Resolution Process — the updates on theproceedings before the Hon ble NCLAT",
+    "doc_id": "106673318",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Corporate Insolvency Resolution Process — the submission of Order copy of the NCLAT in the Corporate Insolvency Resolution Process",
+    "doc_id": "106674227",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Corporate Insolvency Resolution Process — update on Corporate Insolvency Resolution Process",
+    "doc_id": "106679764",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Corporate Insolvency Resolution Process — NCLAT order dated June 29, 2026 for setting aside NCLT order dated June 12, 2026",
+    "doc_id": "106681733",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Press Release for successful roll out of the First Module from the New Manufacturing Mega Facility in Tamil Nadu\".",
+    "doc_id": "106687098",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — 21st Annual General Meeting ( AGM ) and cut-off date for the AGM scheduled to be held on August 04, 2026 for the Financial Year ended March 31, 2026",
+    "doc_id": "106687871",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "General Updates — entering a Solar Cell Supply Agreement with Evervolt Solar Technology India Private Limited",
+    "doc_id": "106692264",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Management — change in Management approved by the Members of the Company at the 21st Annual General Meeting held on Tuesday, 04th August 2026",
+    "doc_id": "106727539",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Vikram Solar Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729874",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106758023",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Vikram Solar Secures 124 MW Module Supply Order for a Solar Project in Andhra Pradesh\".",
+    "doc_id": "106778739",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, which is self explanatory..",
+    "doc_id": "106781090",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts for 400 MW of high efficiency solar modules",
+    "doc_id": "106797585",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106800814",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, which is self explanatory.",
+    "doc_id": "106818569",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, which is self explanatory",
+    "doc_id": "106825776",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Vikram Solar Secures Major 289.87 MWp Order for Grid-Scale Solar in Rajasthan from NLC India Limited\".",
+    "doc_id": "106830060",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Vikram Solar Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861261",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Vikram Solar Reports Q2 & H1 FY27 results, EBITDA per watt improves by 37% QoQ, Strengthens Business Mix and Order Inflow, 9 GW Cell Facility on Track to Produce First Cell in December 2026.\"",
+    "doc_id": "106861291",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vikram Solar makes solar photovoltaic modules, now N-type TOPCon, in four Indian plants with 15.5 GW of capacity: Falta 3.2 GW, Oragadam 1.3 GW, Vallam 5 GW and Gangaikondan 6 GW. It sells them to independent power producers (IPPs), commercial and industrial (C&I) users, EPC contractors, government buyers and a network of distributors and dealers. In Q2 FY27 it sold 591 MW for revenue of ₹1,077 crore. The distribution channel took 44% of volume and IPPs only 1% of revenue mix, because IPP customers deferred offtake. Domestic-content (DCR) modules were 22% of volume, against 78% non-DCR. The order book is 8.2 GW and mostly non-DCR, with C&I at 16% of it.",
+  "new": [
+   {
+    "name": "9 GW TOPCon Plus solar cell plant at Gangaikondan",
+    "kind": "capacity",
+    "what": "The company is building its first solar cell factory, 9 GW of TOPCon Plus cells, on the same site as its newest module plant. Today it buys all of its cells. First cell output is expected in December 2026, with the lines commissioned one after another to March 2027 and fully ramped about four to six months later. Own cells would let it supply domestic-content (DCR) modules to C&I and IPP customers, and keep the cell margin it now pays to outside suppliers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Planned through FY26. Civil works began in 2026, and the October 23, 2026 filing confirmed first cells in December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4500,
+     "target": "first cell out in December, after which the lines will be commissioned in a sequential manner over the following three months, with project COD in March 2027",
+     "market": null
+    },
+    "numbers_note": "The ₹4,500 crore is the stated cost for the 9 GW cell plant. The combined Gangaikondan project (6 GW modules plus 9 GW cells) is put at ₹5,800 crore; about ₹1,700 crore has been spent and about ₹3,800 crore is planned for H2. An earlier call (T3) gave ₹5,400 crore for a 12 GW cell plan. The plan is now 9 GW, with 3 GW of a newer technology deferred.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The cells are mainly for the company's own modules, not for sale. Their effect shows up through the DCR module item rather than as separate sales. The documents give no external cell sales target. In August the company targeted 40-50% utilisation of the plant in FY28.",
+    "earnings_effect": "Management says that with captive cells, DCR margins will almost double from today's margins on bought-in cells. It also expects backward integration to structurally improve margins in FY28. Depreciation and interest on the new assets will start once the plant is commissioned.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our 9 GW TOPCon Plus cell facility remains on schedule. We expect first cell out in December, after which the lines will be commissioned in a sequential manner over the following three months, with project COD in March 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "But yes, with our own captive cells coming in, margins will almost double from the present DCR margins of the procured cells."
+     },
+     {
+      "doc": "T1",
+      "quote": "The 9 GW cell would require a project cost of about INR4,500 crores"
+     }
+    ],
+    "watch": "This is the company's first cell plant and depends on Chinese equipment and Chinese engineers, so ramp-up speed, yields and ALMM List-II listing (expected Q4 FY27) are unproven."
+   },
+   {
+    "name": "DCR (domestic-content) modules sold through distribution into PM Surya Ghar residential rooftop and KUSUM",
+    "kind": "product",
+    "what": "Until FY26 the company sold almost no DCR modules. It now buys domestic cells under supply agreements with Jupiter, Evervolt and Avaada, and sells DCR modules mainly through its distribution network. That network is being extended from small C&I buyers to residential rooftop under PM Surya Ghar. DCR volume grew from 76 MW in Q1 FY27 to 130 MW in Q2 FY27, which took DCR from 7.5% to 22% of volume. DCR modules fetch a much higher price than non-DCR modules.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First meaningful volumes in Q1 FY27 (76 MW), after the ALMM List-II cell mandate took effect on June 1, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 71,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect our DCR business to grow 2 to 2.5x every quarter (Q1 FY27 call)",
+     "market": "Company estimate of India's FY27 DCR consumption: about 17 GW, cut from an earlier 20-25 GW (Q1 FY27 call)"
+    },
+    "numbers_note": "The 22% share and the 71% growth refer to volume (MW), not revenue. No DCR revenue figure is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "DCR was already 22% of Q2 FY27 volume. DCR modules fetched about ₹22/Wp against a ₹15/Wp blended average in Q1 FY27, so the revenue share is above the volume share. Management also expects a significant share of FY28 volume to move to DCR once its own cells arrive.",
+    "earnings_effect": "The company describes DCR and distribution as its higher-margin business, and this mix drove the 37% rise in EBITDA per Wp to ₹1.71. Margins are expected to rise further once its own cells replace bought-in ones.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It has historically served smaller C&I customers, and we are now extending it to residential rooftop. Our distribution volume rose about 80% from 145 MW to 259 MW, backed by DCR growth, and we expect this momentum to continue over the next few quarters."
+     },
+     {
+      "doc": "T2",
+      "quote": "the realization of INR15 per watt peak for the quarter is a blend of DCR and non-DCR both, wherein DCR, as we know, has fetched about INR22 plus."
+     },
+     {
+      "doc": "T2",
+      "quote": "And I would like to add that we expect our DCR business to grow 2 to 2.5x every quarter."
+     }
+    ],
+    "watch": "Q2 DCR growth of 71% fell short of the 2-2.5x quarterly pace management had guided, supply depends on bought-in cells, and DCR demand depends on policy timelines."
+   },
+   {
+    "name": "Mid-market customer segment (mid-sized EPCs and C&I clients)",
+    "kind": "customer_class",
+    "what": "The company has historically been a large-accounts supplier. In FY27 it set up a mid-market sales segment and doubled its sales team to serve mid-sized EPC contractors and C&I clients. This segment booked 400 MW of the 1.7 GW of orders taken in Q2 FY27. Smaller orders carry better prices and payment terms and have shorter execution cycles.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Set up about two quarters before November 2026, i.e. around Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The mid-market order book was 0.8 GW of a 7.9 GW total at June 30, 2026 (P2). No rupee values are given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The mid-market order book of 0.8 GW was about 10% of the 7.9 GW total at June 2026. In Q2 the segment added 400 MW of 1.7 GW in new orders.",
+    "earnings_effect": "Management expects roughly ₹0.50/Wp higher price realisation than from large accounts, and says smaller orders typically carry better payment terms.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our key accounts business brought in 1.3 GW, and our mid-market segment, which was set up two quarters ago, added 400 MW."
+     },
+     {
+      "doc": "T2",
+      "quote": "It carries margin benefit, too. We expect a roughly INR0.50 per watt peak higher price realization from this customer base."
+     }
+    ],
+    "watch": "Much of the mid-market C&I demand was tied to the December 2026 non-DCR exemption, so order flow could slow once that window closes."
+   },
+   {
+    "name": "Battery energy storage (BESS) through subsidiary VSL PowerHive",
+    "kind": "business_line",
+    "what": "A wholly owned subsidiary, VSL PowerHive, plans 15 GWh of integrated battery cell and BESS capacity in two phases. Phase 1 is a 7.5 GWh BESS container assembly plant in Chennai. Its equipment is due on site in Q3 FY27, with commercial operations planned in Q1 FY28. A 7.5 GWh LFP cell plant is targeted for 2029-30. The PowerHive brand has been launched for C&I and utility-scale storage, and a first 20 MWh utility-scale order has been executed.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "CEO appointed December 2025. Plan laid out in FY26. Equipment ordered around May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3600,
+     "target": "In quarter one of the next fiscal year, we plan to start our commercial operations for the 7.5 GWh of BESS assembly; 15 GWh by FY30",
+     "market": "Central Electricity Authority estimate of 321 GWh grid-scale BESS requirement by 2035-36 (P1)"
+    },
+    "numbers_note": "₹3,600 crore is the latest estimate for the 7.5 GWh phase (T1). Earlier figures differed: ₹4,300 crore for the overall BESS plan (T4), and about ₹150 crore for a 5 GWh assembly line (T3). The assembly start has also moved, from March 2027 (T2, T3) to Q1 FY28 (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (7.5 GWh, then 15 GWh) and capex. They give no revenue, pricing or order book for BESS, so the sales contribution cannot be sized from them.",
+    "earnings_effect": "The chairman called storage margin-accretive. It is in an investment phase, and spending is being paced to keep capital focused on the cell plant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In quarter one of the next fiscal year, we plan to start our commercial operations for the 7.5 GWh of BESS assembly."
+     },
+     {
+      "doc": "T1",
+      "quote": "7.5 GWh, we have made an estimate for about INR3,600 crores to spend over the commissioning dates, which Sameer-ji and Arun-ji explained to us."
+     },
+     {
+      "doc": "T3",
+      "quote": "Battery energy storage is policy-anchored, margin-accretive, and the piece that converts intermittent solar into dispatchable power."
+     }
+    ],
+    "watch": "The timeline has already slipped by a quarter, the only stated order is 20 MWh, and the business has no revenue yet."
+   },
+   {
+    "name": "VION low-voltage lithium battery brand (home backup and e-rickshaw)",
+    "kind": "product",
+    "what": "VSL PowerHive launched the VION brand of lithium-ion batteries in March 2026. The range covers home UPS and residential storage batteries and e-rickshaw battery packs, sold through a separate distribution network. P1 cites 500+ distributors, 3,000+ retail touchpoints and 15 SKUs.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Brand launch announced March 12, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The distributor count differs between documents: more than 300 in T1 and 500+ in P1.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is stated for VION.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the last nine months, we have been able to set up more than 300 distributors who are selling our low voltage products under the brand name VION for both residential storage and L3, which is the e-rickshaw mobility market."
+     },
+     {
+      "doc": "P1",
+      "quote": "Energy storage products in market today through an established distribution network"
+     }
+    ],
+    "watch": "Management itself describes this as a business that will grow over time, and its scale and profitability are undisclosed."
+   },
+   {
+    "name": "9 GW ingot-wafer plant",
+    "kind": "capacity",
+    "what": "The board approved a wafer and ingot plant at Gangaikondan, enlarged in August 2026 from 6 GW to 9 GW within an overall 12 GW plan. Groundbreaking (Bhoomi Puja) took place in August 2026. The plant is to be commissioned in mid-FY29 to meet the ALMM List-III wafer mandate, which would give the company an ingot-to-module chain on one site.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Approved in May 2026 at 6 GW. Raised to 9 GW in August 2026. Bhoomi Puja in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5600,
+     "target": "We intend to commission the wafer ingot mid of FY29, matching it to the ALMM List-III date",
+     "market": null
+    },
+    "numbers_note": "In May 2026 (T3) the first 6 GW phase was put at about ₹3,700 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The wafers are for captive use in the company's own cells and modules. No external sales are stated.",
+    "earnings_effect": "Management says moving into wafers and ingots will let it capture value across more of the chain. It is a capex-heavy investment phase, with serious spending to start in FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Bhoomi Puja for the wafer ingot facility was completed in August on the same site as the cell fab, and we are now working on Phase 1 of the infrastructure plan."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the wafer and ingot, the present estimate for the 9 GW stands at about INR5,600 crores, within about INR620 crores per GW."
+     }
+    ],
+    "watch": "Possible Chinese export curbs on wafer-ingot equipment are being monitored, and management has no costed alternative yet."
+   },
+   {
+    "name": "6 GW Gangaikondan module plant (capacity to 15.5 GW)",
+    "kind": "capacity",
+    "what": "A new 6 GW module plant at Gangaikondan rolled out its first module on June 29, 2026. It took total module capacity from 9.5 GW to 15.5 GW, and like Vallam it runs on more automated lines with about 40% less manpower.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First module rolled out June 29, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "In August 2026 the CFO said the 15.5 GW nameplate can effectively deliver 9 to 9.5 GW a year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The plant is 6 GW of 15.5 GW total module capacity, about 39%, in the company's core product. Actual use is low: Q2 FY27 sales were only 591 MW.",
+    "earnings_effect": "Management expects a structurally lower conversion cost per watt at full utilisation. For now, depreciation nearly doubled year on year and low utilisation weighs on margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On June 29, the first module rolled out from our Gangaikondan facility, on the date we had promised it would happen."
+     }
+    ],
+    "watch": "Capacity far exceeds current sales, so utilisation depends on the 8.2 GW order book actually converting."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-28",
+    "what": "400 MW of N-Type TOPCon G12R modules",
+    "customer": "A leading EPC company in India (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "we are enclosing herewith the Press Release on major order win of 400 MW of high-efficiency N-Type TOPCon G12R modules from a renowned customer which is a leading EPC Company in India."
+   },
+   {
+    "date": "2026-02-25",
+    "what": "378.75 MW of N-TOPCon modules",
+    "customer": "Indian Oil NTPC Green Energy Private Limited (INGEL)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "we are enclosing herewith the Press Release on major order win of 378.75 MW of advanced N-TOPCon solar modules from Indian Oil NTPC Green Energy Private Limited (INGEL), a joint venture between Indian Oil Corporation Limited and NTPC Green Energy Limited."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "289.87 MWp of N-Type TOPCon G12R modules for grid-scale solar in Rajasthan",
+    "customer": "NLC India Limited (for NLC India Renewables Limited)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "we are enclosing herewith the Press Release on major order win of 289.87 MWp of high-efficiency N-Type TOPCon G12R modules from M/s. NLC India Limited, a Navratna Company – Government of India Enterprise,"
+   },
+   {
+    "date": "2026-10-15",
+    "what": "187 MW of N-Type TOPCon G12R modules",
+    "customer": "A leading renewable energy developer in India (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "we are enclosing herewith the Press Release on major order win of 187 MW of high-efficiency N-Type TOPCon G12R modules from a renowned customer which is a leading renewable energy developer in India."
+   },
+   {
+    "date": "2026-09-11",
+    "what": "124 MW of G12R TOPCon modules for a project in Anantapur, Andhra Pradesh",
+    "customer": "Capital Energy Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "we are enclosing herewith the Press Release on major order win of 124 MW high-efficiency G12R TOPCon modules for supply order for a solar project in Anantapur, Andhra Pradesh."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "We have removed these orders, and our closing order book stands at 8.2 GW."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-15",
+    "kind": "partnership",
+    "with": "Avaada Electro Limited",
+    "what": "Domestic supply agreement for 1 GW of N-Type G12R TOPCon ALMM-compliant solar cells",
+    "opens": "Secured domestic cells to make DCR modules before its own cell plant runs",
+    "value_cr": 1250,
+    "doc": "F038",
+    "quote": "Domestic Solar Cell Supply Agreement with Avaada Electro Limited to procure high efficiency N-Type G12R TopCon ALMM-compliant Solar Cells aggregating to 1GW."
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "partnership",
+    "with": "Jupiter International Limited",
+    "what": "Procurement agreement for 2 GW of ALMM-compliant TOPCon and mono PERC cells",
+    "opens": "First access to domestic cells for DCR module sales in FY27",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "entered into a strategic domestic cell procurement agreement with Jupiter International Limited to procure high efficiency TopCon Solar Cells and high efficiency mono PERC Solar Cells"
+   },
+   {
+    "date": "2026-07-08",
+    "kind": "partnership",
+    "with": "Evervolt Solar Technology India Private Limited",
+    "what": "Supply agreement for 130 MW of Mono-PERC DCR-compliant cells, July 2026 to March 2027",
+    "opens": "Additional DCR cell supply",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "entered into a Solar Cell Supply Agreement with Evervolt Solar Technology India Private Limited"
+   },
+   {
+    "date": "2026-08-26",
+    "kind": "acquisition",
+    "with": "Vikram Solar Australia Pty Ltd",
+    "what": "Acquired the entire shareholding, making it a wholly owned subsidiary",
+    "opens": "A company-owned entity in Australia, a market management named among its export targets",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "the Company has completed the acquisition of the entire shareholding of “Vikram Solar Australia Pty Ltd” (a Company incorporated in Australia)"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed technology and manufacturing partner",
+    "what": "Partner chosen to help set up the 7.5 GWh LFP battery cell plant",
+    "opens": "Battery cell manufacturing technology the company does not have",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have also finalized the technology and manufacturing partner who will help us in setting up this 7.5 GWh LFP cell manufacturing plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large build-up of module capacity and a shrinking non-DCR module market have caused price competition that has cut margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "FY27 has seen a large buildup of module manufacturing capacity, while the module-only non-DCR market is narrowing ahead of the transition of ALMM List-II. The resulting price competition has weighed on margins across the industry."
+   },
+   {
+    "condition": "US Section 232 minimum import prices plus an additional 15% duty made 1 GW of US export orders unviable, and they were removed from the order book.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As a result, 1 GW of U.S. export orders, which we were carrying in our order book, is no longer viable."
+   },
+   {
+    "condition": "Rapid growth of residential rooftop solar under PM Surya Ghar, the main outlet for the company's DCR distribution sales.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "PM Surya Ghar added 23.5 lakh systems, roughly 7 GW, in the first half of this financial year, compared with 16.5 lakh in the whole of last financial year, FY26."
+   },
+   {
+    "condition": "The ALMM List-II cell mandate: C&I buyers are exempt for non-DCR modules only until December 2026, after which C&I demand shifts to DCR, in time for the company's own cells.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Also, C&I was exempt till December, and if there is no change in that regulation, we expect that DCR demand from the C&I segment will significantly ramp up next quarter."
+   },
+   {
+    "condition": "Green Energy Corridor Phase-III approved, addressing the transmission constraints that made IPP customers defer offtake in Q2.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On 30th September, the Union Cabinet approved INR1.86 lakh crores Green Energy Corridor Phase-III, which will evacuate up to 135 GW of renewable energy."
+   }
+  ],
+  "summary": "Vikram Solar is still a module maker that buys in its cells, and FY27 has been hard. Q2 volume fell 41% quarter on quarter, H1 EBITDA dropped to ₹227 crore from ₹477 crore, and the May 2026 guidance of ₹1,500-1,600 crore FY27 EBITDA was put on hold in August. What is genuinely new is a move into domestic-content (DCR) modules sold through distribution into PM Surya Ghar rooftops; this has already reached 22% of Q2 volume at much higher realisations and lifted EBITDA per Wp 37% to ₹1.71. The second new thing is a 9 GW TOPCon Plus cell plant (about ₹4,500 crore) due for first cells in December 2026 and full ramp by about Q2 FY28; management says this could almost double DCR margins. Further out are a 9 GW ingot-wafer plant (about ₹5,600 crore, mid-FY29) and a battery business through VSL PowerHive: a 7.5 GWh BESS assembly plant starting Q1 FY28 (about ₹3,600 crore), a VION retail battery brand, and an LFP cell plant by 2029-30. A new mid-market customer segment is also adding orders at better prices. DCR modules can plausibly exceed a quarter of sales on the stated volume shares, but the cell, wafer and BESS projects have no stated revenue targets. All of these depend on heavy debt-funded capex, a first-time cell ramp-up using Chinese equipment, and policy timelines. Compared with earlier calls, the BESS start slipped from March 2027 to Q1 FY28 and 1 GW of US export orders was dropped.",
+  "nothing_new_because": null
+ }
+}

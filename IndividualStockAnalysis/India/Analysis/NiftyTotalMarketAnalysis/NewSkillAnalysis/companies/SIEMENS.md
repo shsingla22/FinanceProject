@@ -188,17 +188,17 @@ From the documents:
 - *call of 30 Nov 2026* — “we do not see a slowing down of the data center market.”
 - *call of 30 Nov 2026* — “while this has a limited direct impact on our business, it will, however, create an expanded market for us”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 9 Dec 2025 | ownership: promoter exit | The Siemens Energy promoter entities transferred their 6.00% of Siemens Ltd. to fellow promoter Siemens International Holding B.V. through inter-se transfers. Holding nil shares, they asked on 7 September 2026 to be reclassified as public. Total promoter holding stayed at 75.0%. | 50 |
+| 9 Dec 2025 | ownership: promoter exit | Siemens Energy group entities sold their Siemens Limited shares to Siemens International Holding B.V., a Siemens AG entity, in exempt inter-se transfers. In September 2026 two Siemens Energy entities, now holding nil, asked to be reclassified as public. Siemens AG keeps control. | 50 |
 
-From the filings: “Siemens International Holding B.V.("Acquirer")proposes to acquire3,561,203equity shares of the Target Company (representing 1.oo% of the equity share capital of the Target Company)from Siemens Energy Holding B.V.("Seller").”
+From the filings: “The transaction is being undertaken as a part of an inter-se transfer of shareholding among the promoters of the Target Company.”
 
 ## A newer company
 

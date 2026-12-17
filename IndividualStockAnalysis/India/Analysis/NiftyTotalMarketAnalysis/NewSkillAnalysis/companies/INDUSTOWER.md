@@ -131,11 +131,11 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 22 May 2026 | CFO: effective | Abhishek Maheshwari takes over from Vikas Poddar (group company); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
+| 22 May 2026 | CFO: effective | Abhishek Maheshwari takes over from Vikas Poddar (external); Chief Financial Officer and Key Managerial Personnel. resignation | 25 |
 
 From the filings: “Pursuant to Regulation 30 read with Schedule III of the Listing Regulations, this is to inform you that Mr. Vikas Poddar, Chief Financial Officer and Key Managerial Personnel of the Company, has tendered his resignation on May 21, 2026, to pursue opportunities outside the Company.”
 

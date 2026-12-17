@@ -1,0 +1,401 @@
+{
+ "symbol": "SSRETAIL",
+ "stamp": "ffdf5d7d3915801806d2393bc97a56eb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:33",
+ "usage": {
+  "input": 39465,
+  "output": 9812,
+  "seconds": 79
+ },
+ "cost_usd": 0.35409999999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2897.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 940.0,
+   "sales_growth_latest_quarter": 0.8687872763419484,
+   "opm_pct": 6.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 805
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867856",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106861505",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806105",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — SS Retail Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106816454",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"TV Interview by the Chairman and Managing Director\".",
+    "doc_id": "106816667",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — SS Retail Limited has submitted to the Exchange, the unaudited Standalone and Consolidated financial results and Limited Review Report for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106859919",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Media Release\" having unaudited standalone and consolidated financial details as on September 30, 2026.",
+    "doc_id": "106860052",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — the Pursuant to Regulation 7 (2)(b) of SEBI (Prohibition of Insider Trading) Regulations, 2015, we are enclosing herewith the disclosure received to the Company under Regulation 7(2)(a) of Prohibition of Insider Trading Regulation from Mr. Ginvant Shah , Ms. Minal Shah & Ms. Pallavi Jivani , the members of the Promoter Grourp.",
+    "doc_id": "106872002",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106875377",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — ''. Disclosure under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( SEBI PIT Regulations ).",
+    "doc_id": "106880204",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( SEBI PIT Regulations )'.",
+    "doc_id": "106883882",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( SEBI PIT Regulations ).'.",
+    "doc_id": "106887715",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SS Retail is a mobile phone retailer headquartered in Kolhapur that calls itself West India's largest mobile retailer. It sells to retail consumers through 574 stores in 228 cities across five states, and about 70% of those stores are in Tier II/III and smaller towns. In Q2 FY27, new mobile phones were 86% of revenue, pre-owned devices 7.3%, accessories and protection 5%, and TVs and laptops 1.7%. Maharashtra provided 92% of H1 FY27 sales. Most revenue comes through franchise-led formats: the CFO said the COFO model gave 73% of Q2 revenue, with the remainder from FOFO and COCO stores. The CFO's split of that remainder differs from the presentation's figures.",
+  "new": [
+   {
+    "name": "Mobile Exchange Wala (pre-owned smartphones)",
+    "kind": "business_line",
+    "what": "Mobile Exchange Wala is a shop-in-shop format inside existing SS Mobile stores. It buys back and trades in used phones, grades them with proprietary quality-check software, and resells them with a 6-12 month warranty. It runs in 108 stores, up from 71 in FY26, which is under 20% of the network, and management targets about 30% of stores by FY29. Because it uses existing stores, it adds revenue without extra rent, and every trade-in supplies stock for the next sale.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The presentation's timeline shows 'Mobile Exchange Wala' launched in about FY23-FY24.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are targeting approximately 30% network penetration by FY29.",
+     "market": "Pre-owned smartphones in India shown growing at a 14.4% CAGR, from about US$1.8 bn (2025) to US$5.9 bn (2032P), per the presentation chart"
+    },
+    "numbers_note": "The 7.3% share is for Q2 FY27. The chairman compared it with 6.5% in Q1, while the CFO compared it with 6.5% in Q2 FY26. A presentation chart appears to show FY26 revenue of about ₹169 crore, but the chart is not legible enough to rely on, so revenue is left null. The market size is in US$ as presented and is not converted.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Pre-owned is already 7.3% of revenue with presence in under 20% of stores. Management targets about 30% store penetration by FY29, which implies roughly 1.5x the store coverage. Store-level revenue is not given, so this points to the upper part of the 5-10% band rather than a stated figure.",
+    "earnings_effect": "Management describes it as higher-margin and says it needs no extra rent. Its inventory runs at about 40 days, which management says is 8-10 days less than new phones.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Pre-owned devices contributed to 7.3% of our revenue in Q2 FY27, compared with 6.5% in the last quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "The business is currently operational across 108 stores, representing less than 20% of our overall network, leveraging considerable headroom for expansion."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are targeting approximately 30% network penetration by FY29."
+     }
+    ],
+    "watch": "No separate margin or revenue figure is disclosed, and growth depends on a steady supply of good-quality trade-ins and on pricing risk in used-phone inventory."
+   },
+   {
+    "name": "Entry into states beyond Maharashtra (Karnataka, Madhya Pradesh, Gujarat, Goa, Chhattisgarh)",
+    "kind": "geography",
+    "what": "The company has moved beyond its home state of Maharashtra. It entered Karnataka and Madhya Pradesh in FY25, Gujarat in FY27, and started Chhattisgarh operations in Q3 FY27. Management plans for about half of the 250 stores to be added by FY28 to be outside Maharashtra, and 80-90% of a further 250 stores in FY29-FY30. Each new state has its own leadership team.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Goa was entered in FY19, Karnataka and Madhya Pradesh in FY25, Gujarat in FY27, and Chhattisgarh in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 8,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maharashtra share 'will further go down below 90% coming forward in next year'; about 50% of the 250 stores planned for FY27-FY28 to be outside Maharashtra; one new state a year (Rajasthan, Uttar Pradesh and Haryana are named)",
+     "market": null
+    },
+    "numbers_note": "The 8% share is outside-Maharashtra revenue in Q2 FY27, up from 6% in Q2 FY26. An analyst read Q1 as 12%, and the chairman said that reading was wrong and Q1 was also 8%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says Maharashtra's share fell from 94% to 92%, should fall below 90% next year, and should drop 2-3 points a year, with a 'significant change post FY28'. That puts non-Maharashtra revenue at roughly 10-15% of sales in about three years.",
+    "earnings_effect": "Management says new stores earn around 4% EBITDA against above 5% for mature stores, and reach EBITDA positive in about four to six months. It says the new states are performing similarly to Maharashtra.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue contribution from market outside Maharashtra increased to 8% in Q2 FY27 from 6% in the corresponding quarter last year, reflecting the gradual shift of geographical footprint."
+     },
+     {
+      "doc": "T1",
+      "quote": "We could expect Maharashtra, which was 94% last year, it has come down to 92%, which will further go down below 90% coming forward in next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Q3, I think recently we have already started our Chhattisgarh operations also, which we will be announcing in next quarter."
+     }
+    ],
+    "watch": "The cluster model's success outside Maharashtra rests on management's word, not disclosed state-level numbers, and new stores dilute margins until they mature."
+   },
+   {
+    "name": "Accessories, device protection and consumer electronics (incl. Gizmore acquisition)",
+    "kind": "product",
+    "what": "Beyond phones, the company is building accessories, device protection, TVs, laptops and tablets. In FY26 it acquired Gizmore, a company engaged in the sale of accessories. These categories are part of management's second growth pillar of 'higher-margin categories'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Gizmore was acquired in FY26. The category mix shows TVs, laptops and tablets appearing from about FY25.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 6.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Mobile accessories in India shown growing at a 13% CAGR, with the presentation chart showing about ₹968 bn by FY30P"
+    },
+    "numbers_note": "The 6.7% share is the sum of accessories and protection (5%) and TVs and laptops (1.7%) in Q2 FY27. The share of these categories was 5% and 1.7% in H1 FY26 as well, so it has not risen. The market figure is read from the presentation chart and is in ₹ billion.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "These categories are already about 6.7% of revenue but held flat year on year, and no target is stated.",
+    "earnings_effect": "Management calls them 'complementary and high-margin offerings' that improve the product mix. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of product mix, mobile phone contributes 86% of Q2 revenue, followed by pre-owned devices at 7.3%, accessories and protection at 5%, and TVs and laptops at 1.7%."
+     },
+     {
+      "doc": "T1",
+      "quote": "These complementary and high-margin offerings provide opportunity to enhance customer wallet share, improve product mix, and strengthen overall store economics."
+     },
+     {
+      "doc": "P1",
+      "quote": "Acquired Gizmore engaged in sale of accessories"
+     }
+    ],
+    "watch": "The mix share has not grown, so the shift to higher-margin categories is not yet visible in the numbers."
+   },
+   {
+    "name": "Olineo and Nexora subsidiaries (FOFO medium/small-format stores)",
+    "kind": "acquisition",
+    "what": "In FY26 the company acquired a majority stake in Olineo, which brought 34 stores into the network and runs a FOFO (franchise-owned, franchise-operated) model. Together with Nexora, it contributed about ₹40 crore of the ₹940 crore Q2 revenue, up from about ₹28 crore in Q1. It extends the franchise-led format but is mostly more of the same mobile retail.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY26; management called it 'hardly a six months old story'",
+    "numbers": {
+     "revenue_cr": 40,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management stated the share as 'roughly 6%', but ₹40 crore of ₹940 crore is about 4.3%. The Q1 figure was 'close to around INR28 crores'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is about 4-6% of revenue today, and no target is given for these subsidiaries.",
+    "earnings_effect": "Margins are lower than SS Retail's. Management says EBITDA there is 'neutral or maybe very less', and that Olineo's expenses are booked as commission, which raised partner commission costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the INR940 crores of revenue that came in Q2, around INR900 crores is from SS Retail, and the balance INR40 crores came from Olineo and Nexora."
+     },
+     {
+      "doc": "T1",
+      "quote": "The EBITDA margin contribution there is less because they are new companies."
+     },
+     {
+      "doc": "P1",
+      "quote": "H1FY27 and FY26 No of Stores Includes 34 stores acquired pursuant to acquisition of majority shareholding of Olineo in FY26."
+     }
+    ],
+    "watch": "These units currently dilute margins, and there is no disclosed timeline for them to reach group-level profitability."
+   },
+   {
+    "name": "Direct sourcing from phone makers (OEMs)",
+    "kind": "partnership",
+    "what": "Management plans to buy directly from smartphone makers instead of through distributors, which it calls a 12-24 month process. It says discussions are under way and a phased move should start within 12-18 months. It expects this to lift gross margin from 12.7% to 13% or more.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussions are under way as of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gross margin 'somewhere in line of 13% and above'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a margin lever, not a source of new sales, and no volume of direct-sourced purchases is stated.",
+    "earnings_effect": "Management expects gross margin to expand in the next 18-24 months, from 12.7% today to 13% or more.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are already in discussions, and I think within next 12- 18 months, we will start moving phaseby-phase manner."
+     },
+     {
+      "doc": "T1",
+      "quote": "We should expect it somewhere in line of 13% and above."
+     }
+    ],
+    "watch": "No agreements with phone makers have been disclosed, and the margin gain depends on terms that are still under negotiation."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Olineo",
+    "what": "Acquisition of a majority shareholding in FY26, bringing 34 stores",
+    "opens": "A FOFO medium/small-format store network",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "H1FY27 and FY26 No of Stores Includes 34 stores acquired pursuant to acquisition of majority shareholding of Olineo in FY26."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Gizmore",
+    "what": "Acquired in FY26",
+    "opens": "Accessories sales",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Acquired Gizmore engaged in sale of accessories"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Smartphone OEMs (not named)",
+    "what": "Discussions on direct purchase relationships, to be phased in over 12-18 months",
+    "opens": "Direct sourcing and higher gross margin",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are already in discussions, and I think within next 12- 18 months, we will start moving phaseby-phase manner."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Phone prices have risen about 20% (memory costs were raised by an analyst as a cause) and buyers are moving to premium models. The company's average selling price rose about 33-35%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "What has recently happened is the prices of mobile have increased by roughly 20% and further a premiumization."
+   },
+   {
+    "condition": "Industry unit volumes fell about 15%, all in phones below ₹15,000. Management expects average selling price growth to slow to about 10-15% next year.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This has resulted into roughly a 15% drop in volume. Whatever volume have been dropped, all dropped below the 15,000 category."
+   },
+   {
+    "condition": "Buyers are moving from e-commerce to physical stores for high-ticket phones, which management credits for much of this year's growth.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There has been a sharp decline in e-commerce contribution this year."
+   },
+   {
+    "condition": "Consumer financing has risen to about 70% of sales. This helps demand but has raised charges payable to finance partners (DBD charges) by about 20 basis points.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As you can see, compared to last year, our finance contribution from a 55%, 57% is moved to 70% in finance."
+   },
+   {
+    "condition": "Supply of pre-owned smartphones is growing as consumers upgrade to higher-value devices.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As consumers increasingly upgrade to higher-value devices, the availability of quality pre-owned smartphones and more accessibility price point is increasing completely and rapidly expanding."
+   }
+  ],
+  "summary": "Most of SS Retail's growth is more of the same: more mobile phone stores plus a sharp rise in phone prices. Revenue rose 87% in Q2 FY27 to ₹940 crore, with same-store sales up 46%. The most genuinely new parts are its pre-owned phone business, Mobile Exchange Wala, and its entry into states beyond Maharashtra. Pre-owned is already 7.3% of revenue from fewer than 20% of stores, and the plan to reach about 30% of stores by FY29 could keep it in the high single digits of sales at a higher margin. States outside Maharashtra are 8% of revenue today, and management guidance implies roughly 10-15% within about three years, although new stores earn lower EBITDA (around 4% against above 5% for mature stores) until they mature. Accessories and electronics (about 6.7%, including the Gizmore acquisition) and the Olineo/Nexora subsidiaries (about ₹40 crore a quarter, near breakeven at the EBITDA level) are adjacent and not yet lifting margins. Direct sourcing from phone makers could raise gross margin to 13% or more but is still at the discussion stage. Unproven items include margins on pre-owned phones, performance outside Maharashtra, and whether premiumization-driven price growth fades as management itself expects.",
+  "nothing_new_because": null
+ }
+}

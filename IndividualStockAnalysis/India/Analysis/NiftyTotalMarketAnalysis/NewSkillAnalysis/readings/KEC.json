@@ -1,0 +1,909 @@
+{
+ "symbol": "KEC",
+ "stamp": "2344db22ad4c9503fad2f407c4042521",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:02:57",
+ "usage": {
+  "input": 36813,
+  "output": 9758,
+  "seconds": 75
+ },
+ "cost_usd": 0.342412,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 22883.0,
+   "sales_prev_ttm_cr": 23336.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5468.0,
+   "sales_growth_latest_quarter": -0.10242941562705188,
+   "opm_pct": 5.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 569
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850492",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744256",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633784",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516288",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447354",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840704",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106735200",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — The Unaudited Financial results for the quarter and half year ended September 30, 2025, along with the Limited Review Reports of the Statutory Auditors are enclosed.",
+    "doc_id": "106435890",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \" Financial Performance for quarter and half year ended 30 September 2025.\".",
+    "doc_id": "106435908",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,016 crores.",
+    "doc_id": "106447391",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106449205",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Clarification on PGCIL Letter No Material Impact on KEC \".",
+    "doc_id": "106449838",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating'.",
+    "doc_id": "106466409",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Change in Management — resignation of Senior Management Personnel",
+    "doc_id": "106467384",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,150 crores",
+    "doc_id": "106467426",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 '.",
+    "doc_id": "106473093",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106475395",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — 'Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106479787",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Retirement — Retirement of Senior Management Personnel.",
+    "doc_id": "106484133",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106484532",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,050 crores",
+    "doc_id": "106485090",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Change in Management — appointment of Senior Management Personnel",
+    "doc_id": "106498250",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — The Unaudited Financial Results for the quarter and nine months ended December 31, 2025, along with the Limited Review Reports of the Statutory Auditors are enclosed.",
+    "doc_id": "106513350",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Financial Performance for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106513360",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 is enclosed.",
+    "doc_id": "106513677",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,020 crores",
+    "doc_id": "106516933",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106541367",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,002 crores",
+    "doc_id": "106543365",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New T&D Orders of Rs. 1,476 crores",
+    "doc_id": "106555045",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106562210",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106567922",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — Intimation on ESG rating upgrade by MSCI ESG Ratings is enclosed.",
+    "doc_id": "106571718",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 2,518 crores",
+    "doc_id": "106583971",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106585556",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106585574",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106601022",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,002 crores",
+    "doc_id": "106609909",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — The Audited Financial Results for the quarter and year ended March 31, 2026, along with the Auditor Reports of the Statutory Auditors are enclosed.",
+    "doc_id": "106626746",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Appointment — appointment of M/s. Deloitte Haskins & Sells Chartered Accountants LLP as Statutory Auditors of the Company for a term of 5 consecutive years, commencing from the conclusion of the 22nd Annual General Meeting (to be held in the year 2027).",
+    "doc_id": "106626752",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Amalgamation/Merger — The Board of Directors of the Company approved a Scheme of Merger by Absorption of KEC Spur Infrastructure Private Limited, a wholly owned subsidiary, with the Company, subject to requisite approvals.",
+    "doc_id": "106626766",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Financial Performance of the Company for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106626769",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — 'Amendment to Code of Fair Disclosure, Internal Procedures and Conduct for Regulating, Monitoring and Reporting of Trading by Designated Persons and Immediate Relatives of Designated Persons, and Legitimate purpose Policy'.",
+    "doc_id": "106626775",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,303 crores",
+    "doc_id": "106642399",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106678064",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,754 crores",
+    "doc_id": "106680274",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Intimation to shareholders holding shares in physical mode regarding furnishing of KYC and related details",
+    "doc_id": "106686016",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,180 crores",
+    "doc_id": "106697741",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Retirement — Superannuation of Senior Management Personnel.",
+    "doc_id": "106698726",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — letter sent to shareholders pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106716176",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,063 crores",
+    "doc_id": "106722927",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - ESG Rating",
+    "doc_id": "106732891",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — The Unaudited Financial Results for the quarter ended June 30, 2026, along with the Limited Review Reports of the Statutory Auditors are enclosed.",
+    "doc_id": "106735117",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release on the Unaudited Financial Results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106735158",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Action(s) taken or orders passed — Pursuant to regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and SEBI Master Circular dated January 30, 2026, details of the order received from Assistant Commissioner (ST), Salem, Tamil Nadu are enclosed.",
+    "doc_id": "106742503",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,303 crores",
+    "doc_id": "106779893",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) taken or orders passed — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and SEBI Circular dated January 30, 2026, details of the Order received from Directorate of Large Enterprise, Mali are enclosed.",
+    "doc_id": "106801362",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,030 crores",
+    "doc_id": "106811733",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Bagging/Receiving of orders/contracts — KEC Secures New T&D Orders of Rs. 1,014 crores in India",
+    "doc_id": "106813514",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ESG Rating",
+    "doc_id": "106820157",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,006 crores",
+    "doc_id": "106826109",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Bagging/Receiving of orders/contracts — KEC wins Substantial Orders of Rs. 2,872 crores from PGCIL",
+    "doc_id": "106827318",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — The Unaudited Financial Results for the quarter and half year ended September 30, 2026, along with the Limited Review Reports of the Statutory Auditors are enclosed.",
+    "doc_id": "106840691",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Appointment — The Board of Directors of the Company at its meeting held today i.e. November 02, 2026, inter alia, approved the appointment of Mr. Anant Vardhan Goenka as an Additional Director (Non-Executive, Non-Independent) effective November 02, 2026.",
+    "doc_id": "106840695",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — Please find enclosed herewith a copy of the Press Release on the Unaudited Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840699",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Bagging/Receiving of orders/contracts — KEC International wins New Orders of Rs. 1,407 crores",
+    "doc_id": "106873329",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KEC International is an engineering, procurement and construction (EPC) company in the RPG Group. It builds power transmission and distribution (T&D) lines and substations, civil works (buildings, factories, water, data centres), railway and metro systems, renewable plants, and oil and gas pipelines, and it makes cables and conductors. It serves government utilities such as PGCIL, railways and metro corporations, and private developers, in India and in more than 110 countries. In Q2 FY27 T&D was 67% of consolidated revenue (₹3,686 crore of ₹5,468 crore, including ₹493 crore from its SAE Towers subsidiary). The rest came from Civil (₹957 crore), Cables & Conductors (₹613 crore), Transportation (₹224 crore), Oil & Gas Pipelines (₹92 crore) and Renewables (₹13 crore).",
+  "new": [
+   {
+    "name": "Elastomeric (rubber) cables and E-Beam cable facility",
+    "kind": "capacity",
+    "what": "The Cables & Conductors business is commissioning a facility for elastomeric (rubber) cables and an electron-beam (E-Beam) plant at Vadodara, Gujarat. In August 2026 the company said elastomeric production would start in Q2 FY27 and the E-Beam plant would be commissioned in Q3 FY27. By November 2026 only part of the facility was commissioned, and production is now due to start in Q3 FY27, so the schedule has slipped by about a quarter. It extends the cable range of a segment that is already growing quickly.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Production was slated for Q2 FY27 in the August 2026 presentation and is now expected in Q3 FY27 (P1, November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "production to commence in Q3 FY27",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, capex or capacity for the new facility. The whole Cables & Conductors segment had revenue of ₹613 crore in Q2 FY27 (up 17%) and ₹1,214 crore in H1 FY27 (up 34%), about 11-12% of consolidated revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, revenue target or capex is stated for the elastomeric or E-Beam lines. The only figure is for the whole Cables & Conductors segment, ₹1,214 crore in H1 FY27 against ₹10,491 crore of consolidated H1 revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Elastomeric cables and E-Beam - Part of the facility commissioned, production to commence in Q3 FY27"
+     },
+     {
+      "doc": "P2",
+      "quote": "Elastomeric cables are slated to commence production in Q2 FY27, followed by the commissioning of the E-Beam plant in Q3 FY27"
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenues of Rs. 613 Cr, growth of 17%"
+     }
+    ],
+    "watch": "The start date has already slipped by a quarter, and there is no stated size or margin for the new lines."
+   },
+   {
+    "name": "Aluminium conductor capacity expansion, Phase II",
+    "kind": "capacity",
+    "what": "The company says a second phase of capacity expansion for aluminium conductors is underway. This adds more volume to a product it already makes rather than a new capability.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Underway as of the Q2 FY27 presentation (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capacity or capex figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, capex or revenue figure for the expansion.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Aluminium Conductor capacity expansion Phase II underway"
+     }
+    ],
+    "watch": "The size of the expansion and when it will be complete are not disclosed."
+   },
+   {
+    "name": "Transmission lines and civil works for data centres",
+    "kind": "customer_class",
+    "what": "In Q1 FY27 KEC won its first transmission line order to carry power to a data centre, from a private developer. Management lists the AI and data centre boom as a source of opportunities in both T&D and Civil, and 'Data Centre' now appears among its offerings. This is a new customer class for its core T&D skills.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First data-centre transmission order secured in Q1 FY27 (April to June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "AI-led Data Centre expansion driving a strong opportunity pipeline across T&D and Civil (P2); no value given"
+    },
+    "numbers_note": "The value of the first order is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one order is disclosed, with no value, and no pipeline figure is given for data centres.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Secured first transmission line order for evacuation of power to a Data Centre from a private developer"
+     },
+     {
+      "doc": "P1",
+      "quote": "AI/Data Centre boom driving opportunities across T&D & Civil"
+     }
+    ],
+    "watch": "A single order of undisclosed size does not show whether data centres will become a meaningful revenue stream."
+   },
+   {
+    "name": "Rigid Overhead Catenary System (ROCS) for metros",
+    "kind": "product",
+    "what": "In Q2 FY27 the Transportation business entered the rigid overhead catenary (ROCS) segment, the overhead power line used in metro tunnels, with an order from Jaipur Metro Rail Corporation. It extends KEC's railway electrification work into metro systems. However, Transportation revenue is shrinking as the company focuses on finishing ongoing projects.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First order secured in Q2 FY27 (July to September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is not stated. The whole Transportation segment had revenue of ₹224 crore in Q2 FY27, down 47% on the same quarter a year earlier.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or pipeline is given for ROCS, and the parent Transportation segment is about 4% of quarterly revenue and shrinking.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Entered the ROCS (Rigid Overhead Catenary System) segment by securing a new order for Jaipur Metro Rail Corporation"
+     },
+     {
+      "doc": "P1",
+      "quote": "Revenues of Rs. 224 Cr; focus on completion of ongoing projects"
+     }
+    ],
+    "watch": "Transportation faces prolonged disputes and claims on metro projects, and the ROCS order is unsized."
+   },
+   {
+    "name": "Return to PGCIL tenders and its largest-ever PGCIL order",
+    "kind": "order",
+    "what": "PGCIL, India's state transmission utility, had excluded KEC from its tenders for nine months from 18 November 2025. PGCIL revoked that exclusion on 26 June 2026. In Q2 FY27 KEC then won orders or L1 (lowest-bidder) positions from PGCIL of over ₹3,000 crore, including a ₹2,872 crore award that it calls its largest-ever India T&D order from PGCIL. This restores a major existing customer rather than opening a new business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Exclusion revoked on 26 June 2026; the ₹2,872 crore order was announced on 24 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2872,
+     "capex_cr": null,
+     "target": null,
+     "market": "Large pipeline from PGCIL/ private-sector players (P1); no value given"
+    },
+    "numbers_note": "₹2,872 crore is about 12.6% of the trailing four-quarter sales of ₹22,883 crore. The execution period is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order is ₹2,872 crore against ₹22,883 crore of trailing sales, but it will be executed over an unstated number of years within the existing T&D business, which is already 67% of revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "revoked the aforesaid exclusion order with effect from 26th June, 2026"
+     },
+     {
+      "doc": "P1",
+      "quote": "Substantial orders/ L1 from PGCIL of over Rs. 3,000 Cr including largest-ever order in India T&D from PGCIL"
+     },
+     {
+      "doc": "F054",
+      "quote": "KEC wins Substantial Orders of Rs. 2,872 crores from PGCIL"
+     }
+    ],
+    "watch": "India T&D execution is being held back by right-of-way and land acquisition problems."
+   },
+   {
+    "name": "Civil push into hospitals, B&F, automobile and residential buildings",
+    "kind": "customer_class",
+    "what": "The Civil business says it widened its presence in the hospital and B&F segments in Q2 FY27, and in automobile and residential buildings in Q1 FY27, with orders from new clients. These are extensions of its existing buildings and factories work, not new businesses.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Q1 and Q2 FY27 (April to September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given for these sub-segments. Civil as a whole had Q2 FY27 revenue of ₹957 crore (down 1%) and an order book plus L1 of over ₹10,000 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no breakdown of Civil revenue or orders by these sub-segments.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Widened presence in the B&F and Hospital segments by securing prestigious orders"
+     },
+     {
+      "doc": "P2",
+      "quote": "Widened presence in the automobile and Residential building segments by securing prestigious orders from new clients"
+     }
+    ],
+    "watch": "Civil execution is constrained by a persistent labour shortage and slow water projects."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-24",
+    "what": "New T&D orders described as substantial, including the largest-ever India T&D order from PGCIL",
+    "customer": "Power Grid Corporation of India Limited (PGCIL)",
+    "value_cr": 2872,
+    "new_segment": false,
+    "doc": "F054",
+    "quote": "KEC wins Substantial Orders of Rs. 2,872 crores from PGCIL"
+   },
+   {
+    "date": "2026-04-08",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 2518,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "KEC International wins New Orders of Rs. 2,518 crores"
+   },
+   {
+    "date": "2026-06-29",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1754,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "KEC International wins New Orders of Rs. 1,754 crores"
+   },
+   {
+    "date": "2026-03-11",
+    "what": "New T&D orders",
+    "customer": null,
+    "value_cr": 1476,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "KEC International wins New T&D Orders of Rs. 1,476 crores"
+   },
+   {
+    "date": "2026-11-28",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1407,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "KEC International wins New Orders of Rs. 1,407 crores"
+   },
+   {
+    "date": "2026-05-26",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1303,
+    "new_segment": false,
+    "doc": "F036",
+    "quote": "KEC International wins New Orders of Rs. 1,303 crores"
+   },
+   {
+    "date": "2026-09-14",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1303,
+    "new_segment": false,
+    "doc": "F048",
+    "quote": "KEC International wins New Orders of Rs. 1,303 crores"
+   },
+   {
+    "date": "2026-07-14",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1180,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "KEC International wins New Orders of Rs. 1,180 crores"
+   },
+   {
+    "date": "2026-08-03",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1063,
+    "new_segment": false,
+    "doc": "F043",
+    "quote": "KEC International wins New Orders of Rs. 1,063 crores"
+   },
+   {
+    "date": "2026-01-01",
+    "what": "New orders (details not given in the filing)",
+    "customer": null,
+    "value_cr": 1050,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "KEC International wins New Orders of Rs. 1,050 crores"
+   }
+  ],
+  "order_book": {
+   "value_cr": 39946,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Highest ever order book of ~Rs. 40,000 Cr; Order Book + L1 position of ~Rs. 43,500 Cr"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Geopolitical and supply-chain disruption in the Middle East is causing logistics problems, higher costs, longer lead times and delays in project awards.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Geopolitical and supply-chain uncertainties in the Middle East continues"
+   },
+   {
+    "condition": "India's transmission build-out is strong, driven by renewable power evacuation, HVDC corridors, Green Energy Corridor Phase III and grid modernisation.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Robust momentum in India T&D led by Renewable evacuation, HVDC corridors, - GEC Phase-III and grid modernisation – Large pipeline from PGCIL/ private-sector players"
+   },
+   {
+    "condition": "A high global cost environment has led the company to slow supplies on some projects, while right-of-way and land acquisition problems slow India T&D work.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Performance impacted due to supply chain disruptions in the Middle East, RoW & land acquisition related challenges in India T&D and calibrated supplies amidst the elevated global cost environment"
+   },
+   {
+    "condition": "Labour shortage is persisting. In August 2026 management said labour availability was improving; the November 2026 presentation calls the shortage persistent.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Revenues of Rs. 957 Cr, slower execution of water projects & persistent labour shortage"
+   },
+   {
+    "condition": "Delayed payments on water projects are slowing work and adding to working capital and debt.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Delay in payments in Water projects leading to slower progress and impacting working capital/ profitability"
+   }
+  ],
+  "summary": "KEC is an established EPC contractor, and very little about it is genuinely new. Its business is still about two-thirds power transmission and distribution, and its growth comes from a record order book of ₹39,946 crore (about ₹43,500 crore including L1 positions) against trailing sales of ₹22,883 crore. The new items are small and mostly unsized: an elastomeric cable and E-Beam facility whose start has slipped from Q2 to Q3 FY27, a Phase II aluminium conductor expansion, a first transmission order for a data centre, and entry into rigid overhead catenary for metros through a Jaipur Metro order. None of these has a disclosed revenue, capex or target, so none can be shown from the documents to become a meaningful share of sales. The largest positive change is the return to PGCIL tenders after the exclusion was revoked in June 2026, followed by a ₹2,872 crore PGCIL order, but that is more of its existing business. Earnings are under pressure now: Q2 FY27 EBITDA margin fell to 5.0% from 7.1%, PAT fell 81% to ₹30 crore, and net debt including acceptances rose to ₹7,793 crore, which management expects to fall to about ₹6,000 crore of net debt by year end. The provided call transcripts contain only cover letters, so this reading rests on the presentations and exchange filings.",
+  "nothing_new_because": null
+ }
+}

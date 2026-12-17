@@ -1,0 +1,704 @@
+{
+ "symbol": "ACE",
+ "stamp": "62a6bc8d3fc38f82456e78a99f0e33a9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:41:35",
+ "usage": {
+  "input": 135216,
+  "output": 13961,
+  "seconds": 112
+ },
+ "cost_usd": 0.820084,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3556.0,
+   "sales_prev_ttm_cr": 3232.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 886.0,
+   "sales_growth_latest_quarter": 0.1908602150537635,
+   "opm_pct": 15.0,
+   "industry": "Construction Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 465
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863620",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106709791",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641203",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526268",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441786",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106447563",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 10, 2025, titled \"Press Release- ACE & Sanghvi Movers Limited Sign Strategic MOU of Indigenously Manufactured Heavy Cranes\".",
+    "doc_id": "106465851",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Certificate under regulation 74(5) of SEBI (Depositories and Participants) Regulations 2018 for the quarter ended on December 31, 2025.",
+    "doc_id": "106496092",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106517756",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Action Construction Equipment Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517780",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Earnings presentation-Q3/9M-FY26",
+    "doc_id": "106518428",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates SEBI Circular dated 30th January 2026 on Ease of Doing Investment-Special Window for Transfer and Dematerialisation of Physical Securities.",
+    "doc_id": "106521782",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106531957",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534229",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Approval for establishment of Joint Venture.",
+    "doc_id": "106534240",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Intimation about execution of Investment & Shareholder Agreement (JVAgreement) between ACE & KATO",
+    "doc_id": "106556199",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — Certificate under regulation 74(5) of SEBI (Depositories and Participants) Regulations 2018 for the quarter ended on March 31, 2026.",
+    "doc_id": "106592620",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Intimation of approval for execution of Business Transfer Agreement (BTA) with ACE KATO PRIVATE LIMITED (a 50:50 Joint Venture Company as per Investment and Shareholders Agreement (ISA)",
+    "doc_id": "106605881",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Intimation of approval for execution of Business Transfer Agreement (BTA) with ACE KATO PRIVATE LIMITED (a 50:50 Joint Venture Company as per Investment and Shareholders Agreement (ISA)",
+    "doc_id": "106605884",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Action Construction Equipment Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632104",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates Earnings presentation-Q4/FY 2025-26",
+    "doc_id": "106632428",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — the re-appointment of M/s Vandana Bansal & Associates, Cost Accountant, as the Cost Auditors of the Company",
+    "doc_id": "106633401",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates - Grant of Options under Action Construction Equipment Limited Employees Stock Option Scheme 2021.",
+    "doc_id": "106633753",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Certificate under regulation 74(5) of SEBI (Depositories and Participants) Regulations 2018 for the quarter ended on June 30, 2026.",
+    "doc_id": "106694625",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Action Construction Equipment Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703617",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Earnings presentation-Q1/-FY27",
+    "doc_id": "106703748",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Intimation of date of 32nd Annual General Meeting (AGM),",
+    "doc_id": "106751043",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — (3) Closure of Register of Members & Share Transfer Books",
+    "doc_id": "106751060",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Cut-off date for e-voting",
+    "doc_id": "106751067",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106754513",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Dispatch of letter to shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depositories.",
+    "doc_id": "106780743",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Chairman's Speech at the 32nd Annual General Meeting",
+    "doc_id": "106784534",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Further Intimation SEBI Circular dated January 30, 2026 on Ease of Doing Investment Special Window for Transfer and Dematerialisation of Physical Securities",
+    "doc_id": "106802126",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — order of ACE Backhoe Loaders for Ministry of Defence",
+    "doc_id": "106802141",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Certificate under regulation 74(5) of SEBI (Depositories and Participants) Regulations 2018 for the quarter ended on September 30, 2026.",
+    "doc_id": "106823646",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Action Construction Equipment Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857157",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Action Construction Equipment Limited has informed the Earning Presentation",
+    "doc_id": "106857617",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Action Construction Equipment (ACE) makes cranes, construction equipment and material-handling machines. Its products include pick-and-carry cranes, where it calls itself the world's largest maker, plus tower cranes, backhoe loaders, forklifts and telehandlers. It also makes tractors and harvesters. Buyers are rental fleets, contractors, manufacturers and logistics firms, the defence ministry and export customers; about half of sales go to rental players. In Q2 FY27 (quarter to September 2026) total revenue was ₹932 crore. Cranes, material handling and construction equipment made up 89% of revenue (₹788 crore), agri equipment about 6% (₹47.49 crore), and an 'others' segment, mostly exports, made up the rest.",
+  "new": [
+   {
+    "name": "ACE KATO heavy-crane joint venture",
+    "kind": "partnership",
+    "what": "ACE has formed a 50:50 joint venture with KATO Works of Japan for truck cranes, crawler cranes and rough-terrain cranes, and moved its own heavy-crane business into it by slump sale. The JV began operating in Q1 FY27. It is upgrading ACE's existing models with Japanese technology, which ACE will sell in India under the ACE KATO name from early FY28. Export-only KATO-design models are planned from FY29–FY30, which KATO will sell worldwide. This is a segment where ACE has so far been small because Chinese imports dominate it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 13 February 2026, JV agreement 11 March 2026, operations from about end-July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Medium-term (2.5–3 years) revenue of INR300–400 crores; at least INR150 crores in FY2028; export models could add INR200–500 crores from FY2029–FY2030, of which ACE consolidates 50%",
+     "market": "Heavy cranes of 40 tons and above, about 1,300–1,400 imported a year, of which 800–900 are in ACE's range (T5)"
+    },
+    "numbers_note": "The ₹200 crore is the total JV investment envisaged: KATO puts in ₹100 crore in cash and ACE ₹100 crore in kind (T2). ACE currently earns about ₹50–60 crore a year from bigger cranes. Q2 FY27 included a ₹50 crore one-time exceptional gain from the slump sale to the JV.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's ₹300–400 crore medium-term domestic revenue target, which ACE books in full, equals roughly 8–11% of trailing sales of ₹3,556 crore. Against a larger future sales base this is likely nearer 5–10%. Export sales are consolidated at only 50% and start later.",
+    "earnings_effect": "Management targets about 15% operating EBITDA, roughly the company's current level. It expects 10–12% in the first year (FY28), around 15% from the second year, and possibly more after that. Exports are expected to earn better margins. KATO earns a 3% royalty on export-model sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our strategic joint venture with KATO Works Limited commenced operations in the previous quarter, marking a significant milestone in ACE's long-term growth journey."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. I think the medium-term possibility is of a revenue of INR300 crores-INR400 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our target is to attain similar, around a 15% EBITDA on operating level."
+     }
+    ],
+    "watch": "The targets assume no anti-dumping duty, and Chinese competitors with cheap pricing and long credit terms dominate the segment, so winning share is unproven."
+   },
+   {
+    "name": "Defence business (telehandlers, rough-terrain forklifts, heavy recovery vehicles)",
+    "kind": "customer_class",
+    "what": "ACE is building sales to the defence ministry, anchored by its largest-ever order: 1,121 rough-terrain forklifts (telehandlers) worth ₹420 crore. Deliveries of rough-terrain cranes, telehandlers and heavy recovery cranes began in Q2 FY27, and a Border Roads Organisation backhoe order is due in Q4. Defence was about 2–3% of revenue in FY26 and is expected to reach 5–6% in FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Large rough-terrain forklift order received in Q4 FY25; execution began in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5,
+     "growth_pct": null,
+     "order_book_cr": 500,
+     "order_value_cr": 420,
+     "capex_cr": 45,
+     "target": "This year, defense will go to 5% to 6% of our revenue",
+     "market": null
+    },
+    "numbers_note": "The 5% share is for Q1 FY27 (T2). The order book of 'a little over ₹500 crore' is to be executed over 1.5–2 years (T1). The capex is the ₹40–50 crore new plant 9, shown here at its midpoint and shared with new products.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management guides 5–6% of revenue for FY27, more than ₹200 crore (T2), and holds about ₹500 crore of defence orders to execute over 1.5–2 years. It hopes to keep defence at 5–6% going forward.",
+    "earnings_effect": "Prices are fixed for the life of each defence order, so cost inflation squeezes margins. Management says it builds some inflation into its quotes: 'Not much of a pressure, but yes, pressure.' Large inspection batches have also raised inventory by about ₹100 crore, which management expects to normalise by March.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our defense business continues to make steady progress with deliveries of rough terrain cranes, telehandlers, and heavy recovery cranes having commenced during the last quarter, further strengthening our presence in this segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "Defense should be close to over a little INR500 crores to be executed over the next one and a half years, two years."
+     },
+     {
+      "doc": "P1",
+      "quote": "We received our single largest order from Ministry of Defence for 1,121 no.s of Rough Terrain Forklifts (Telehandlers) amounting to Rs. 420 Crores."
+     }
+    ],
+    "watch": "Execution has slipped before because of procedural delays (an NOC was needed), and fixed-price contracts are exposed to steel inflation."
+   },
+   {
+    "name": "Exports push",
+    "kind": "geography",
+    "what": "ACE already exports to about 37 countries in the Middle East, Africa, Asia and Latin America. It is now pushing exports harder with export-specific tractors, backhoe loaders and telehandlers, helped by its engines meeting the CEV V emission norms. Exports were about 4% of revenue in FY25 and are expected to be about 6% in FY27, though Middle East shipments were held up early in the year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Export drive stepped up over the last 3–4 years; export-specific products launched recently",
+    "numbers": {
+     "revenue_cr": 48,
+     "revenue_period": "Q2 FY27, 'others' segment (mostly exports)",
+     "share_of_sales_pct": 6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe a 10% contribution coming from export on an increased base",
+     "market": null
+    },
+    "numbers_note": "The ₹48 crore figure was cited by an analyst, and management agreed that about ₹40–45 crore of it was exports. The 6% share is management's FY27 expectation. The export order book is about ₹50–100 crore (T1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management expects about 6% of revenue in FY27 and targets about 10% over the longer term (T4).",
+    "earnings_effect": "Not stated for ACE's own exports. Export models from the KATO JV are expected to carry better margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year, defense will go to 5% to 6% of our revenue, and so will exports. That will also be close to 6%."
+     },
+     {
+      "doc": "T4",
+      "quote": "See, both of them combined together, we feel that we can easily do a 15% type of revenue, defense as well as export business put together, maybe a 10% contribution coming from export on an increased base as well and a 4%, 5% coming from defense."
+     }
+    ],
+    "watch": "Shipping disruption from the West Asia conflict already held back Middle East orders, and export growth has repeatedly fallen short of target."
+   },
+   {
+    "name": "Aerial work platforms",
+    "kind": "product",
+    "what": "ACE recently began making self-propelled aerial work platforms (access platforms), a product category new to it. Management sees each such new line reaching at least ₹150–200 crore of revenue within two to three years of starting.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recently started; India's first self-propelled aerial work platforms developed in 2020–23 (P1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a potential of at least about INR150 crores-INR200 crores of revenue in two to three years of starting operations",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹150–200 crore against trailing sales of ₹3,556 crore is about 4–6%, and less against a growing sales base.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Like recently, we had started aerial work platform, access platform, and shortly we will also be starting some container reach stackers and maybe some piling rigs over the next one to two years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, in each of these lines, we see a potential of at least about INR150 crores-INR200 crores of revenue in two to three years of starting operations."
+     }
+    ],
+    "watch": "No current revenue is disclosed, so the ₹150–200 crore figure is an aspiration."
+   },
+   {
+    "name": "Container reach stackers and piling rigs (own manufacture)",
+    "kind": "product",
+    "what": "ACE plans to start making container reach stackers and piling rigs over the next one to two years. Until now it has only traded piling rigs, through a tie-up with Sunward. These products may qualify for the government's construction and infrastructure equipment incentive scheme.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Stated in the November 2026 call as planned over the next 1–2 years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Each has a potential of at least INR150 crores-INR200 crores, which we feel we should be able to attain in two to three years of start",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Each line is targeted at ₹150–200 crore within 2–3 years of starting, about 4–6% of current sales each. Because production starts 1–2 years from now, only a part of that would arrive within three years.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Till date, we have not done any piling rigs or any reach stackers, but yes, we want to enter that line."
+     }
+    ],
+    "watch": "Nothing has been built yet, and the timing depends on product development and on the incentive scheme."
+   },
+   {
+    "name": "Backhoe loader push",
+    "kind": "product",
+    "what": "Backhoe loaders are an existing ACE product where it holds only about 2.5% of the market, against the leader JCB. ACE has piloted a financing initiative in a few regional pockets. Volumes rose to about 190–200 units in Q2 FY27 from about 150–160 a quarter, and ACE won a 74-unit defence order from the Border Roads Organisation. Management calls it potentially its fastest-growing segment.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Upgraded backhoe launched 3–4 years ago; financing initiative piloted during 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 20,
+     "capex_cr": null,
+     "target": "It can easily be at least 3x to 4x of what it is now, I would say 3x (over 5 years, from 800–900 units a year)",
+     "market": "Addressable market size of INR 8,000 – 9,000 Crs (P1)"
+    },
+    "numbers_note": "The order value is management's ₹20–25 crore estimate for the 74-unit Border Roads Organisation order. P1 gives an average selling price of ₹22–24 lakh per unit.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At 800–900 units and ₹22–24 lakh each, backhoe sales are roughly ₹180–215 crore today. Tripling that over five years would give about ₹550–650 crore, so a three-year figure plausibly falls within 5–10% of sales.",
+    "earnings_effect": "Margins are slightly below cranes for now. Management expects them to match crane margins once volumes exceed 1,300–1,400 units a year (T4).",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "It can easily be at least 3x to 4x of what it is now, I would say 3x."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are expecting even a stronger Q3 currently with respect to backhoe and construction equipment, yes."
+     }
+    ],
+    "watch": "Financiers' preference for JCB has kept ACE's share near 2.5% for years, and the financing initiative is still only a pilot."
+   },
+   {
+    "name": "New plant 9 and tower-crane capacity expansion",
+    "kind": "capacity",
+    "what": "ACE is building plant 9 inside its existing complex for ₹40–50 crore. It will make defence machines and new products and has about ₹500 crore of turnover capacity; it is due around January–February 2027. A separate tower-crane plant of at least ₹400 crore is planned on land already bought for about ₹50 crore. That decision has been deferred because of geopolitical uncertainty.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Plant 9 under construction during 2026; tower-crane plant decision expected around November–December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "Plant 9 turnover capacity of close to INR500 crores",
+     "market": null
+    },
+    "numbers_note": "Capex combines ₹40–50 crore for plant 9 and at least ₹400 crore for the tower-crane plant. A further ₹130 crore may go into land this year. Overall utilisation was about 55% at end-Q2 and 70–75% currently.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capacity, not a revenue stream. Plant 9 can support about ₹500 crore of turnover (about 14% of current sales) but will mainly serve the defence and new-product lines above.",
+    "earnings_effect": "Management says it will time the capex so that return on capital employed stays above about 30% (T3).",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So this facility will be dedicated for defense manufacturing, the special machines."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think another at least about INR400 crores will go there to increase our capacity for tower crane."
+     }
+    ],
+    "watch": "The tower-crane expansion has been deferred more than once and depends on demand."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "1,121 rough-terrain forklifts (telehandlers), the company's single largest order, now in execution",
+    "customer": "Ministry of Defence",
+    "value_cr": 420,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "We received our single largest order from Ministry of Defence for 1,121 no.s of Rough Terrain Forklifts (Telehandlers) amounting to Rs. 420 Crores."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "74 4x4 backhoe loaders for delivery in Q4 FY27; value about ₹20–25 crore per management",
+    "customer": "Border Roads Organisation, Ministry of Defence",
+    "value_cr": 20,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "has been awarded with a prestigious order for supply of 74 numbers of 4X4 Backhoe Loaders from Border Road"
+   },
+   {
+    "date": null,
+    "what": "Heavy recovery vehicle (HRV) order, an emergency procurement now in execution",
+    "customer": "Government / defence",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "But apart from that, these bigger orders which we have received from government with respect to one product called RTFLT and the other product called HRV."
+   },
+   {
+    "date": null,
+    "what": "Prototype orders for material-handling equipment in the QRSAM missile programme, for two integration companies",
+    "customer": "Defence integrators",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have got a couple of orders for -- this is called QRSAM, quick response surface to air missile."
+   }
+  ],
+  "order_book": {
+   "value_cr": 800,
+   "as_of": "2026-11-13 (stated range ₹800–1,000 crore, including about ₹500 crore of defence orders)",
+   "doc": "T1",
+   "quote": "Maybe anywhere between INR800 crores to INR1,000 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-11",
+    "kind": "joint_venture",
+    "with": "KATO Works Co., Ltd., Japan",
+    "what": "A 50:50 joint venture for truck cranes, crawler cranes and rough-terrain cranes",
+    "opens": "Japanese heavy-crane technology, higher-tonnage models and export models that KATO will sell globally",
+    "value_cr": 200,
+    "doc": "T2",
+    "quote": "Yes. Total investment envisaged is about INR200 crores."
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "joint_venture",
+    "with": "ACE KATO Private Limited",
+    "what": "Transfer of ACE's heavy-crane business to the JV by slump sale, paid for in JV shares",
+    "opens": "Puts the heavy-crane business inside the KATO JV; produced a ₹50 crore exceptional gain in Q2 FY27",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "to the ACE KATO Private Limited (JV Company) on a slump sale basis as a going concern together"
+   },
+   {
+    "date": "2025-12-10",
+    "kind": "mou",
+    "with": "Sanghvi Movers Limited",
+    "what": "A strategic MoU on Indian-made heavy cranes",
+    "opens": "A large crane-rental customer for ACE's heavy cranes",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "ACE & Sanghvi Movers Limited Sign Strategic MOU of"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Ashok Leyland",
+    "what": "A joint tie-up to supply heavy recovery vehicles to defence",
+    "opens": "Defence heavy-recovery-vehicle orders of about 150 machines at roughly ₹1 crore each, as expected in February 2026",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Joint tie-up with Ashok Leyland, HRV."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel and other commodity prices are sharply higher. Steel reached multi-year highs in October 2026 after rising about 20% earlier in the year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Steel went up to INR63, INR64 a kg from about INR48, INR50 a kg in this year, then cooled off to a less than INR60, but now it has gone back again to INR66, INR67 in October."
+   },
+   {
+    "condition": "ACE has passed on industry-wide price increases of 7–8%, with another increase likely in January 2027. This lifts revenue but has met customer resistance.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we have been able to increase by end of September close to about 7%-8% with respect to our price realizations across product categories."
+   },
+   {
+    "condition": "Demand has been strong since September, helped by recovering hydra crane demand after the emission-norm transition.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The demand has been robust post-September, even in September."
+   },
+   {
+    "condition": "Anti-dumping duties on Chinese heavy cranes were recommended by the trade-remedies authority (DGTR) but not notified by the Finance Ministry. Court rulings in other cases leave some hope.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "in about seven, eight cases in the last six, seven months, various high courts in India have directed the ministry to apply provisional duties on the DGTR orders or assessments which were passed."
+   },
+   {
+    "condition": "Domestic agricultural equipment demand has moderated, and passing on price increases there is difficult.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As you see that the agricultural equipment industry has been witnessing some moderation in demand in the current financial year, specifically the domestic industry."
+   }
+  ],
+  "summary": "ACE remains mainly a crane and construction-equipment maker, but several new strands are growing. The most important is defence: management expects it to reach 5–6% of FY27 revenue from about 2–3% in FY26, backed by roughly ₹500 crore of defence orders including the ₹420 crore telehandler order. The ACE KATO heavy-crane joint venture began operating in mid-2026. Management targets ₹300–400 crore of revenue from it within about three years, roughly 8–11% of today's ₹3,556 crore sales, at about 15% EBITDA after a lower first year. Exports are expected to be about 6% of sales, with a 10% ambition. New lines such as aerial work platforms, and planned reach stackers and piling rigs, are each pitched at ₹150–200 crore within two to three years. The backhoe loader push and the new plant 9 add capacity and volume rather than new businesses. Combined, these could lift the defence, export and new-product share of sales to well over 15%. They are expected to keep margins near today's 15–16% operating level rather than raise them. Most of it is unproven: JV revenue starts only in FY28, the anti-dumping duty that would help heavy cranes has not been notified, fixed-price defence contracts are exposed to steel inflation, and the reach-stacker and piling-rig lines have not been built.",
+  "nothing_new_because": null
+ }
+}

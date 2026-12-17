@@ -1,0 +1,423 @@
+{
+ "symbol": "KANOHAR",
+ "stamp": "d2a0d0a464d53db5c35765a1f3230da7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:20",
+ "usage": {
+  "input": 67804,
+  "output": 11051,
+  "seconds": 86
+ },
+ "cost_usd": 0.492236,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 743.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 209.0,
+   "sales_growth_latest_quarter": 1.1326530612244898,
+   "opm_pct": 35.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 716
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853160",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106817142",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840832",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-10-06",
+    "title": "Investor presentation",
+    "doc_id": "106808933",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781747",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781749",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781755",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781757",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Updates — 'Disclosure pursuant to Regulation 30(12) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Receipt of Notification of Award '.",
+    "doc_id": "106802152",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Outcome of Board Meeting — Kanohar Electricals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106808846",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Press Release - Q1/FY27 \".",
+    "doc_id": "106808936",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Intimation of updated contact details of Key Managerial Personnel authorised under Regulation 30(5) of SEBI LODR'.",
+    "doc_id": "106810406",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Kanohar Electricals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840467",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Kanohar Electricals Reports Q2 & H1FY27 Results\".",
+    "doc_id": "106840892",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kanohar Electricals makes high-voltage transformers at two plants in Meerut, Uttar Pradesh, with a combined capacity of about 19,200 MVA. It also runs an EPC business that builds substations and transmission lines. Its customers are mostly central PSUs and state transmission utilities, plus some private developers and Indian Railways' supply chain. In H1 FY27, transformers were about 88% of revenue and EPC about 12%. Within total H1 revenue, power transformers (mostly 400 kV) were about 56%, shunt reactors about 22% and Scott-connected railway transformers about 9%. Revenue for the four quarters to September 2026 was ₹743 crore, and management guides about ₹950 crore for FY27.",
+  "new": [
+   {
+    "name": "Shunt reactors for renewable grid integration",
+    "kind": "product",
+    "what": "Shunt reactors (up to 125 MVAR, 400 kV) stabilise grid voltage as renewable capacity is connected. They were 0.92% of FY26 revenue. In H1 FY27 they jumped to about 22% of revenue, and to about one-third of Q2 revenue. Most supplies so far are 245 kV, with some 420 kV. This is the fastest-changing part of the revenue mix.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Negligible in H1 FY26 (0.92% of FY26 revenue); became a major contributor in H1 FY27, especially Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 22,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So it is likely to remain in the 10% to 15% kind of zone for the revenues on an average basis.",
+     "market": "roughly the market is around 30,000 MVAR"
+    },
+    "numbers_note": "Shunt reactors were about 13.1% of the order book at 30 June 2026 and about 10% at 30 September 2026. The documents give no rupee revenue figure for the segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects shunt reactors to average 10% to 15% of revenue, and they are about 10% of the ₹2,711.2 crore order book. They were about 22% of H1 FY27 revenue, so H1 was above the stated average.",
+    "earnings_effect": "Management says shunt reactors carry a gross margin broadly similar to 400 kV power transformers and Scott transformers, which is above the company's EPC business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Shunt reactors were another important contributor this time, accounting for approximately 22% of H1 revenue compared to the negligible contribution in the corresponding period last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Their share in the Q2 was about one-third of the revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "So it is likely to remain in the 10% to 15% kind of zone for the revenues on an average basis."
+     }
+    ],
+    "watch": "The share is lumpy: the order-book share fell from 13.1% to about 10% in one quarter, so the 22% H1 share may not hold."
+   },
+   {
+    "name": "400 kV / 500 MVA power transformers",
+    "kind": "product",
+    "what": "After short-circuit testing a 500 MVA, 400 kV transformer in 2023, the company became eligible for large utility tenders at this rating. It says it is one of five Indian companies certified at this rating. 400 kV products rose from 10.3% of revenue in FY24 to 52% in FY26 and about 56% in H1 FY27. Power transformers grew 88% year on year in H1 FY27 and are about 78% of the order book, mostly at 400 kV.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Short-circuit test of the 500 MVA, 400 kV transformer in 2023; certifications mostly obtained in FY24",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 56,
+     "growth_pct": 88,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect 400 kV power transformers to remain our largest product segment",
+     "market": "About 60,000 to 70,000 MVA of 400 kV demand in India last year, growing 10%-15%; management agreed with an analyst's ₹4,000-6,000 crore annual estimate for 400 kV"
+    },
+    "numbers_note": "The 88% growth figure is for the power transformer line. The 400 kV share of Q2 FY27 revenue was 46.6%, against 70.16% in Q1 FY27.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "400 kV products were about 56% of H1 FY27 revenue and 52% of FY26 revenue. Power transformers, mostly 400 kV, are about 78% of the ₹2,711.2 crore order book.",
+    "earnings_effect": "Management says the higher share of 220 kV-and-above products improved the margin profile. Gross margin rose from 23.6% in FY23 to 38.9% in FY26 and was 44.2% in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The contribution of 400 kV Transformers increased from 10.3% in FY24 to 52% in FY26 and stood at about 70% in Q1 of FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "400 kV products contributed around 56% of our total revenues in H1."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, so to give a number, it was about 60,000 to 70,000 MVA in the last year"
+     }
+    ],
+    "watch": "Management expects new entrants to qualify at 400 kV over time, and in T2 it said margin pressure is possible beyond the next 3-4 years."
+   },
+   {
+    "name": "Scott-connected transformers for railways",
+    "kind": "product",
+    "what": "These transformers convert three-phase power to two-phase power for the 2x25 kV railway traction system used in high-speed and dedicated freight corridors. The company was the first Indian firm with RDSO approval for the 100 MVA, 220 kV rating. It says it is one of two certified makers at that rating and one of four at 100 MVA, 132 kV. The product entered the portfolio in FY25, reached 25.29% of FY26 revenue, and was about 9% of H1 FY27 revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Introduced in the FY25 portfolio; short-circuit tested in 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 25.29,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 1,000 traction substations (roughly 2,000 transformers) in the next 5 to 10 years, roughly ₹20,000 crore of market opportunity, per Railways' own figures"
+    },
+    "numbers_note": "The share fell from 25.29% of FY26 revenue to about 8.8%-9% of H1 FY27 revenue. The Scott share of the September 2026 order book is not clearly stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The product ranged from about 9% (H1 FY27) to 25.29% (FY26) of revenue. Management describes a ₹20,000 crore market over 5-10 years but cannot say when the orders will reach its revenue.",
+    "earnings_effect": "Management says its margins are broadly similar to 400 kV power transformers.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "#Scott transformers introduced in FY25 portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "And that's about 1,000 traction substations in the next 5 to 10 years, which translates into roughly INR20,000 crores of market opportunity."
+     },
+     {
+      "doc": "T1",
+      "quote": "In terms of competition, so right now we are one among two in 100 MVA, 220kV and one among four in 100 MVA 132 kV."
+     }
+    ],
+    "watch": "Railway demand depends on EPC tenders being awarded first, and management said it is hard to say in which quarter or year this shows up in revenue."
+   },
+   {
+    "name": "Brownfield capacity doubling at Gangol",
+    "kind": "capacity",
+    "what": "The company is adding about 18,000 MVA at its Gangol plant, taking total capacity from 19,200 MVA to roughly 38,000 MVA. Completion is expected by the end of FY28 or the beginning of FY29. The new capacity will also be able to make 765 kV units. It is partly funded from IPO proceeds. Management says current capacity is enough until FY28 and the new capacity is needed in FY29.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Planned with the IPO (listed 16 September 2026); capital work in progress of ₹16.2 crore at September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 64.2,
+     "target": "completion expected by the beginning of FY29",
+     "market": null
+    },
+    "numbers_note": "The ₹64.2 crore IPO capex allocation also covers an office building and solar/EV sustainability spending, not only the transformer capacity. A separate ₹155 crore of IPO money is for working capital.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity utilisation was 46% in FY26 and about 41% annualised in Q2 FY27. Management said 80% utilisation on the doubled capacity in FY29 would be 'too aggressive' and gave no FY29 revenue figure.",
+    "earnings_effect": "Management acknowledges that more volume brings operating leverage, but guides FY27 EBITDA margin only to the FY26 level of about 28%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "On the capacity side, we are planning a brownfield expansion of about 18,000 MVA at our Gangol plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "On this trajectory, we will need additional capacity in FY29, and that's where we have planned the brownfield additional capacity to come up online by then."
+     }
+    ],
+    "watch": "Current utilisation is well below capacity, so the payoff depends on sustaining roughly 40%+ growth beyond FY28, which management has not quantified."
+   },
+   {
+    "name": "765 kV transformers and reactors",
+    "kind": "technology",
+    "what": "The company has developed 765 kV technology in-house, without a tie-up. Its plants are suitable for this rating, and it says it is ready to build a prototype. To bid for regular tenders it must win first orders and build a field track record, which it expects to take three to four years. No Indian maker has yet completed a 765 kV short-circuit test.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stated as the next major step in the October 2026 Q1 FY27 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it is in the three to four-year kind of timeframe before we become eligible for the regular tenders",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no orders, revenue or market size for 765 kV in the documents. Eligibility for regular tenders is 3-4 years away, so little contribution is likely within three years.",
+    "earnings_effect": "Management says 400 kV and 765 kV carry a different (qualitatively higher) gross margin profile than 220 kV and 132 kV, but gives no figure for 765 kV.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Interestingly, no player in India has yet completed a 765 kV short-circuit test, so on that front, the field is level."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, we don't need to do any tie-up. Technology has been developed in-house or indigenously."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as we highlighted earlier, it is in the three to four-year kind of timeframe before we become eligible for the regular tenders."
+     }
+    ],
+    "watch": "No first order has been won yet, and established players such as Hitachi and GE (named by an analyst) already serve this segment."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Total orders received in Q2 FY27 (July-September 2026), including one large order of more than ₹250 crore from a central PSU",
+    "customer": "Central PSU (large order)",
+    "value_cr": 867.3,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we received orders worth INR867.3 crores during Q2, including a large order exceeding INR250 crores from a central PSU."
+   },
+   {
+    "date": null,
+    "what": "Single large order from a central PSU within Q2 FY27 inflows; value stated only as exceeding ₹250 crore",
+    "customer": "Central Public Sector Undertaking",
+    "value_cr": 250,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "including a large order exceeding INR250 crores from a central PSU."
+   },
+   {
+    "date": "2026-09-30",
+    "what": "Notification of Award from a central PSU disclosed to the exchange. The value is not shown in the filing excerpt, and the documents do not say whether this is the same order as the large Q2 order above.",
+    "customer": "Central Public Sector Undertaking",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "the Company has received a Notification of Award (NOA) from a Central Public Sector Undertaking."
+   },
+   {
+    "date": null,
+    "what": "Total orders received in Q1 FY27 (April-June 2026); the presentation P2 gives ₹332.3 crore",
+    "customer": null,
+    "value_cr": 332.2,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During Q1, that is April to June period, we added incremental orders worth INR332.2 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2711.2,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our order book stood at INR2,711.2 crores, an increase of 34% over the end of Q1."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Green Energy Corridor III, a ₹1.85 lakh crore programme focused on intra-state transmission, where 400 kV is typically the highest voltage",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Government of India announced the Green Energy Corridor III, which is entirely focused on the intra-state transmission with a ₹1.85 lakh crores outlay."
+   },
+   {
+    "condition": "Railways adopting the 2x25 kV traction system, which needs Scott-connected transformers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Railways also remain an important opportunity, particularly as the adoption of 2x25 kV traction system creates demand for Scott-connected transformers."
+   },
+   {
+    "condition": "Renewable capacity connecting to the grid, which raises demand for shunt reactors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And so as we know, because of more and more renewables getting connected to the grid, we need to connect these shunt reactors to fix the grid voltage profile."
+   },
+   {
+    "condition": "Long lead times of 12-24 months for high-voltage bushings; management calls supply chain the key risk",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In bushings, it could vary from 12 months to 24 months depending on the rating, etcetera for high voltage bushings."
+   },
+   {
+    "condition": "New entrants and added industry capacity at 400 kV and in Scott transformers; margins are stable now, but pressure is possible later",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Beyond that, there might be some short-term supply-demand mismatch and short-term kind of a margin pressure as well."
+   }
+  ],
+  "summary": "Kanohar is a decades-old transformer maker that has moved into premium, certification-gated products: 400 kV/500 MVA power transformers, Scott-connected railway transformers and shunt reactors. 400 kV products went from about 10% of revenue in FY24 to about 56% in H1 FY27. Scott transformers, launched in FY25, were 25% of FY26 revenue but only about 9% in H1 FY27. The newest change is shunt reactors, which rose from under 1% of FY26 revenue to about 22% of H1 FY27 and one-third of Q2; management expects them to average 10-15% of revenue over time. The ₹2,711.2 crore order book is about 3.6 times trailing sales of ₹743 crore and supports guidance of about ₹950 crore for FY27 and similar growth in FY28. An 18,000 MVA brownfield expansion is meant to double capacity by FY29, and a 765 kV entry is 3-4 years from eligibility for regular tenders. H1 FY27 EBITDA margin was 32.3%, but management guides the full year only to about the FY26 level of 28%, which implies a weaker H2 on its own arithmetic. Still unproven: whether the H1 margins and mix last, when railway Scott orders reach revenue, and whether 765 kV wins its first orders. Compared with the Q1 call, T1 extended the order book's execution period from 18-24 months to 24-30 months.",
+  "nothing_new_because": null
+ }
+}

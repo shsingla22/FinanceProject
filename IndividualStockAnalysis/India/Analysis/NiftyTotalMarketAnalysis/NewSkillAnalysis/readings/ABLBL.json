@@ -1,0 +1,560 @@
+{
+ "symbol": "ABLBL",
+ "stamp": "44292ff9bbbf9e34e5aeecafeba02fbf",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:00",
+ "usage": {
+  "input": 112021,
+  "output": 10153,
+  "seconds": 82
+ },
+ "cost_usd": 0.651144,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8829.0,
+   "sales_prev_ttm_cr": 7959.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2266.0,
+   "sales_growth_latest_quarter": 0.11187438665358185,
+   "opm_pct": 16.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 593
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850946",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732129",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617390",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524544",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437558",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838102",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106721103",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Cessation — Cessation of Mr Puneet Kumar Malik as SMP of the company w.e.f. January 31, 2026.",
+    "doc_id": "106459887",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106516204",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Aditya Birla Lifestyle Brands Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516227",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — issuance of Non Convertible Debentures",
+    "doc_id": "106516423",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Appointment — Appointment of Ms. Sonia Bhandari as Company Secretary & Compliance Officer of the company w.e.f. February 16, 2026.",
+    "doc_id": "106516438",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Press Release of the Board Meeting of the Company\".",
+    "doc_id": "106516451",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106560679",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — Aditya Birla Lifestyle Brands Limited has informed regarding disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106561384",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Outcome of Board Meeting — outcome of Board Meeting held on March 24, 2026 - Change in Company Secretary & Compliance Officer",
+    "doc_id": "106565261",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )",
+    "doc_id": "106576142",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Aditya Birla Lifestyle Brands Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613446",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — Press release on Audited Standalone & Consolidated Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106613485",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Retirement — Superannuation of Senior Management Personnel",
+    "doc_id": "106681551",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — Letter to Members pursuant to Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106711527",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — Deduction of tax at Source on Dividend - Shareholders Communication.",
+    "doc_id": "106711578",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting dated August 1, 2026.",
+    "doc_id": "106721061",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026.",
+    "doc_id": "106721066",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — outcome of the Board Meeting for formulation, adoption and implementation of Aditya Birla Lifestyle Brands Limited Employee Stock Options & Performance Stock Options Scheme 2026.",
+    "doc_id": "106721074",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Aditya Birla Lifestyle Brands Limited has submitted to the Exchange, the Unaudited Standalone & Consolidated Financial Results for the quarter ended September 30, 2026.",
+    "doc_id": "106838087",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press Release on Unaudited Standalone & Consolidated Financial Results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106838109",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Retirement — Completion of Tenure of Mr. Sunirmal Talukdar as an Independent Director of the Company.",
+    "doc_id": "106877796",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106877800",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aditya Birla Lifestyle Brands sells branded menswear and lifestyle apparel in India through its own and franchised stores (3,434 stores, about 5.1 million sq ft, in more than 800 cities and towns), wholesale and department stores, and e-commerce. It reports two segments. Lifestyle Brands (Louis Philippe, Van Heusen, Allen Solly, Peter England, Simon Carter) had Q2 FY27 revenue of ₹1,906 crore, about 84% of the ₹2,266 crore total. Emerging Business (Reebok, Van Heusen Innerwear and American Eagle) had ₹371 crore, about 16%. By channel in Q2 FY27, retail was ₹1,209 crore, wholesale ₹597 crore, e-commerce ₹360 crore and others (mainly contract manufacturing and institutional sales) ₹99 crore.",
+  "new": [
+   {
+    "name": "Reebok scale-up in India",
+    "kind": "business_line",
+    "what": "Reebok is a sportswear brand the company acquired about 2.5 to 3 years ago, when it sold about ₹250 crore a year. It has since grown to about ₹500 crore and opened its 250th store, with 300 or more stores expected by the end of FY27. Growth now comes from new store openings, strong like-for-like growth, a larger apparel share (from about 26% to about a third of the brand), women's ranges and a small-town format. It is the fastest-growing part of the Emerging Business segment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired about 2.5 to 3 years before the August 2026 call, when it was a ₹250 crore business with about 100 stores.",
+    "numbers": {
+     "revenue_cr": 500,
+     "revenue_period": "annual run-rate as stated on the August 2026 call",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we can further double it in another 3, 3.5 years; closer to 20% growth rate over longer term; 300 Plus stores by end of FY27",
+     "market": null
+    },
+    "numbers_note": "The 30% growth figure is for Q4 FY26 (T3). The ₹500 crore is management's rounded statement, not a reported segment figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹500 crore is roughly 5.7% of trailing sales of ₹8,829 crore. Doubling to about ₹1,000 crore in 3 to 3.5 years, against company sales growing at the guided 11% to 12%, would be roughly 8% of sales.",
+    "earnings_effect": "Management says Reebok is profitable at store level and its margins are improving through operating leverage and lower discounts. Over time it should reach margins similar to the other brands, less a royalty. Emerging Business EBITDA margin rose to 6.8% in Q2 FY27 from 1.5% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "That is why it has allowed us to grow this business from Rs. 250 crores to Rs. 500 crores, and we still feel confident over longer term, closer to 20% growth rate is what is possible for this business."
+     },
+     {
+      "doc": "T2",
+      "quote": "We more than doubled in less than three years. And I think the current trajectory gives us confidence that we can further double it in another 3, 3.5 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "Reebok achieved a significant milestone with the opening of its 250th store in India."
+     }
+    ],
+    "watch": "Reebok is a licensed brand that pays a royalty, and imports depend on annual BIS factory approvals, which management calls an ongoing problem."
+   },
+   {
+    "name": "Van Heusen Innerwear turnaround",
+    "kind": "business_line",
+    "what": "Innerwear and athleisure is an older business that lost money for years. After inventory corrections, it returned to double-digit growth from Q3 FY26. Retail like-for-like growth in its roughly 110 to 115 exclusive stores is above 20% to 30%, and losses halved in Q3 FY26. Management targets its first profitable quarter in FY27, and is building distribution, quick commerce and neighbourhood store formats.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Recovery visible from Q3 FY26 (October to December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we would have one profitable quarter in this year; FY '28 I hope is going to be a profitable year; about 20% kind of addition in the [38,000-40,000 outlet] network over the next couple of years",
+     "market": null
+    },
+    "numbers_note": "The documents do not give a separate revenue figure for innerwear. It is reported only inside the Emerging Business segment (₹703 crore in H1 FY27).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No standalone revenue is disclosed. The whole Emerging Business segment, which includes innerwear, is about 16% of sales today and is targeted to reach one-fourth of ABLBL in 4 to 5 years (T4), but innerwear's part of that is not stated.",
+    "earnings_effect": "Shrinking losses are a main reason Emerging Business margin rose to 6.8% in Q2 FY27. Breakeven, and later steady profitability, would add to group margins.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Van Heusen Innerwear business grew at double digits in this quarter, marking a strong recovery after several subdued quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "And, I had also in an earlier call said that we would have one profitable quarter in this year. So we'll hold ourselves to that."
+     },
+     {
+      "doc": "T3",
+      "quote": "Q3 might be a better shot at breakeven, and hopefully we will do that."
+     }
+    ],
+    "watch": "Management itself expects a negative quarter after the first profitable one, and says steady quarterly profitability is about six quarters away."
+   },
+   {
+    "name": "Vybe by Peter England (Gen Z sub-brand)",
+    "kind": "product",
+    "what": "Vybe is a new Peter England sub-brand aimed at consumers in their early 20s, sold on small 8 to 10 foot walls inside Peter England stores. In the stores that carry it, it already makes up 10% of sales, and it has brought in about 50,000 new young customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mentioned as a sub-brand in August 2026 and featured as a launch in the Q2 FY27 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 10% figure is Vybe's share of sales only in the stores that carry it, not a company-wide share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure and no store count for Vybe, so it cannot be sized against total sales of ₹8,829 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is actually, in the stores that have put VYBE, it's already at 10% of sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "Very interestingly, Abhijit, it's given us some 50,000 new consumers who are, you know, in their 20s, early 20s consumers."
+     }
+    ],
+    "watch": "Management itself names the challenge of following up a strong first season with the next ones."
+   },
+   {
+    "name": "Own e-commerce app and hyperlocal delivery",
+    "kind": "product",
+    "what": "Alongside selling through marketplaces, the company is building its own online store and app with online-only merchandise and hyperlocal delivery from its stores. Own e-commerce grew over 50% in Q1 FY27 and 70% in Q2 FY27, and visits to its own app in H1 rose 250%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growth called out from Q1 FY27; the wider e-commerce channel was reset during FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 70,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Own e-commerce revenue is not disclosed. Total e-commerce, which includes marketplaces and B2B sales, was ₹360 crore in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only growth rates are given. Total e-commerce is about 16% of Q2 sales, but the own-platform share of that is not stated.",
+    "earnings_effect": "Management says e-commerce profitability is now only marginally below retail profitability, and that it will not chase discount-led growth.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Own e-commerce business up 70% in Q2, led by enhanced hyperlocal capabilities, improved app performance and better customer service"
+     }
+    ],
+    "watch": "The base size is undisclosed, so high growth rates may reflect a small starting point."
+   },
+   {
+    "name": "Contract manufacturing from new Pulivendula factory",
+    "kind": "capacity",
+    "what": "The company added a new large factory at Pulivendula that qualified for a production-linked incentive (PLI) scheme. The extra capacity allowed it to grow a contract manufacturing business that exports garments to brands worldwide; this sits in the 'others' channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Factory added during FY26.",
+    "numbers": {
+     "revenue_cr": 99,
+     "revenue_period": "Q2 FY27, 'Others' channel (includes contract manufacturing and institutional sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹99 crore is the whole 'Others' channel, not contract manufacturing alone. The PLI benefit was about ₹20 crore, booked in Q4 FY26, and management says it was one-off.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The 'Others' channel was ₹99 crore of ₹2,266 crore in Q2 FY27, about 4.4%. No growth target is stated.",
+    "earnings_effect": "Q4 FY26 benefited from a one-off PLI incentive of about ₹20 crore that offset earlier start-up costs. Management says it will not recur.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Beyond the channel businesses, we also have a contract manufacturing business, which we use to export to brands across the world."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we have created a new factory in Pulivendula. There was a PLI scheme."
+     },
+     {
+      "doc": "T3",
+      "quote": "But some of that benefit would have come in Q4, about INR 20 crores would have come in Q4 from that."
+     }
+    ],
+    "watch": "Contract manufacturing is not separately disclosed, and the PLI boost was one-off."
+   },
+   {
+    "name": "Philippe bridge-to-luxury format",
+    "kind": "product",
+    "what": "Louis Philippe opened a bridge-to-luxury store, branded Philippe, at DLF Promenade in Delhi. It is an upward extension of the brand into a higher price tier.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Opened before the February 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The transcript spells the location 'DLS Promenade'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only a single store is mentioned, against a network of 3,434 stores and sales of ₹8,829 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have also created, we just put a bridge-to-luxury store from Louis Philippe called Philippe, which we opened in DLS Promenade in Delhi, which has again been off to a very good start."
+     }
+    ],
+    "watch": "It is a single store, and it was not mentioned again in later calls."
+   },
+   {
+    "name": "Quick commerce channel",
+    "kind": "customer_class",
+    "what": "The company sells through all the large quick-commerce platforms. Innerwear is the largest category there, and the Q2 FY27 presentation shows Van Heusen Innerwear 'scaling up' on quick commerce. Management says the channel is still very small for fashion.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed from August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls quick commerce 'very, very small' and 'not very significant at this point for us', and gives no figures or target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think innerwear is the largest part of our current business as far as quick commerce is concerned."
+     }
+    ],
+    "watch": "Management doubts that much premium fashion will move to quick commerce."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Input cost inflation from raw materials, logistics and wages has led to price increases of about 6% for the season, with the full effect in Q3 FY27. In August 2026 management had expected only a 3% to 4% cost increase.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, we have taken prices, about 6% is what we would have taken for the season."
+   },
+   {
+    "condition": "Higher minimum wages in several states are adding to operating costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Higher minimum wages, logistics and sourcing expenses adding to operating costs"
+   },
+   {
+    "condition": "Under the GST rate change, apparel below about ₹2,500 moved to 5% while wedding wear above that moved from 12% to 18%. The net effect for the company is a small negative.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Altogether, blended weighted average with current sales ratio, it's a small negative."
+   },
+   {
+    "condition": "Demand in small towns has recovered and is growing faster than in metros.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, Tier 3, tier 4 markets where small towns are, which is a small part of our business, is growing in excess of 15%, while metros in Tier 1 is growing closer to 10%."
+   },
+   {
+    "condition": "BIS certification rules require annual approval of the overseas factories that supply Reebok footwear.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, BIS does remain a problem."
+   }
+  ],
+  "summary": "Most of the company's business is its long-established Lifestyle Brands (about 84% of sales), which are growing through more and larger stores. That is more of the same, not something new. The genuinely growing new piece is Reebok: acquired at about ₹250 crore, now about ₹500 crore (roughly 6% of trailing sales of ₹8,829 crore), and targeted to double again in 3 to 3.5 years, which would be roughly 8% of sales. Van Heusen Innerwear is an old business now turning around, with double-digit growth and a first profitable quarter targeted in FY27. Together these lifted Emerging Business margin from 1.5% to 6.8% in a year, and that segment is targeted to reach one-fourth of company sales in 4 to 5 years. Smaller new initiatives are the Gen Z sub-brand Vybe, the company's own app and hyperlocal e-commerce (up 70%), a new export contract-manufacturing factory that received a one-off ₹20 crore PLI benefit, a single Philippe luxury store and quick commerce. None of these smaller items is sized in the documents. Still unproven are innerwear's lasting profitability, Reebok's royalty and import-approval risks, and whether consumers accept the 6% price increases now in place for the season.",
+  "nothing_new_because": null
+ }
+}

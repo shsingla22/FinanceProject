@@ -1,0 +1,672 @@
+{
+ "symbol": "GILLETTE",
+ "stamp": "0221537cf4e26400a52a620803a1ea17",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:09",
+ "usage": {
+  "input": 29737,
+  "output": 8285,
+  "seconds": 64
+ },
+ "cost_usd": 0.284648,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3211.0,
+   "sales_prev_ttm_cr": 2971.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 846.0,
+   "sales_growth_latest_quarter": 0.04315659679408146,
+   "opm_pct": 27.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 337
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-06-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106664926",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Appointment — Appointment of Mr Karthik Harugoli as senior management personnel of the company w.e.f. January 01, 2026.",
+    "doc_id": "106463313",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Cessation — Cessation of Mr Pawan Verma as senior management personnel of the company w.e.f. December 31, 2025, due to change in his assignment at P&G.",
+    "doc_id": "106463314",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Cessation — Cessation of Mr C P Gurnani as Non- Executive Independent Director of the company w.e.f. January 06, 2026.",
+    "doc_id": "106489833",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Resignation — Resignation of Mr C P Gurnani as Independent Director of the company w.e.f. January 06, 2026.",
+    "doc_id": "106489873",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — Appointment of Ms. Rohini Venkateswaran as the Whole-time Director of the Company via Postal Ballot",
+    "doc_id": "106494963",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511125",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Gillette India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511165",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Press Release for the quarter ended December 31, 2025\".",
+    "doc_id": "106511175",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511557",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Change in Management — Gillette India Limited has informed the Exchange that Mr. Ghanashyam Hegde, Legal Head of the Company will be moving to a regional role in P&G as Vice President & Associate General Counsel Market Operations, India, Middle East, Turkey & Africa effective July 1, 2026.",
+    "doc_id": "106543597",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106557826",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Appointment — Appointment of Mr Robin Thadathil as Other of the company w.e.f. April 01, 2026.",
+    "doc_id": "106559244",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Cessation — Cessation of Mr Srinivas PM as Other of the company w.e.f. March 31, 2026.",
+    "doc_id": "106559245",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — the update on our earlier intimation dated March 15, 2026.",
+    "doc_id": "106560429",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Gillette India Limited has provided an update on their earlier intimation dated March 18, 2026",
+    "doc_id": "106561648",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — the update on Special Window for Transfer and Dematerialization of Physical Securities",
+    "doc_id": "106582238",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Gillette India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106643125",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Mr. Krishnamurthy Iyer as Non- Executive Independent Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106643146",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Ghanashyam Hegde as Non- Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106643151",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Cessation — Cessation of Ms Srividya Srinivasan as Chief Financial Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106643154",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Mr Ashwath Rao as Chief Financial Officer of the company w.e.f. July 01, 2026.",
+    "doc_id": "106643157",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Press release for quarter and year ended March 31, 2026\".",
+    "doc_id": "106643167",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Cessation — Cessation of Ms Srividya Srinivasan as Executive Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106643172",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Change in Management — the change in Senior Management Personnel of the Company.",
+    "doc_id": "106661721",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662033",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — the TDS communication in respect of Final Dividend Income for the FY 2025-26",
+    "doc_id": "106677079",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation — Resignation of Ms Rohini Venkateswaran as Executive Director of the company w.e.f. July 31, 2026.",
+    "doc_id": "106683010",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — the change in Management of the Company.",
+    "doc_id": "106683027",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company.",
+    "doc_id": "106683247",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106683782",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — the addendum to the Communication in respect of deduction of Tax at Source (TDS) on the Dividend Income",
+    "doc_id": "106685649",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — the revised Annual General Meeting Date as August 31, 2026.",
+    "doc_id": "106693429",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Gillette India Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106716740",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Robin Thadathil as Executive Director of the company w.e.f. August 01, 2026.",
+    "doc_id": "106716743",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Press Release on the unaudited financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106716747",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Allotment of Director Identification Number to Mr. Robin Thadathil - Additional (Executive) Director of the Company'.",
+    "doc_id": "106717337",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for the Financial Year 2025-26",
+    "doc_id": "106733386",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — the appointment of Directors pursuant to the approvals of the Shareholders at the Annual General Meeting of the Company.",
+    "doc_id": "106765734",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — the Ease of Doing Investment - Special Window for Transfer and Dematerialization of Physical Securities",
+    "doc_id": "106784753",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation — resignation of Ms Flavia Machado as Company Secretary & Compliance Officer of the company w.e.f. close of business hours of September 28, 2026.",
+    "doc_id": "106793735",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106793846",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Gillette India Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106858457",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Gillette India Limited has informed the Exchange about the Press Release on the unaudited financial results for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106858463",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — the disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106863513",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — ' Intimation Regarding Ease Of Doing Business - Special Window For Transfer And Dematerialization Of Physical Securities'.",
+    "doc_id": "106864135",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — the Change in Senior Management Personnel of the Company.",
+    "doc_id": "106880110",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880249",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gillette India sells daily-use grooming and oral care products to Indian consumers through kirana stores, supermarkets, e-commerce and quick commerce, and exports finished goods to more than 10 countries. Grooming covers men's blades and razors (Gillette Guard, Mach3, Fusion), shave preparations, appliances such as trimmers, and Venus women's razors. Oral Care covers Oral-B manual and powered toothbrushes. For the year to March 2026 the company reported sales of about ₹3,100 crore (up 8%) and profit after tax of about ₹650 crore (up 23%); the documents do not state each segment's share of sales.",
+  "new": [
+   {
+    "name": "Gillette Trimmers (all-in-one appliance range)",
+    "kind": "product",
+    "what": "A new range of Gillette trimmers for beard and body grooming, launched about two months before the June 2026 call. It has four product propositions, including what management calls the A-I-O-9 franchise. The range takes the company further into multi-function electric grooming devices, a segment management says is growing at early double-digit rates, as younger men move between clean-shaven, stubble and bearded looks.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About April 2026 ('launched just 2 months ago' on the 16 June 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our ambition is to grow faster than the category – while also driving category growth by introducing unique propositions like our recent A-I-O-9 franchise.",
+     "market": "The trimmers category is expected to grow at early double-digit rates."
+    },
+    "numbers_note": "No revenue, volume or market-size figure is given for the trimmer range.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, volume or market-size figure for trimmers, so the range cannot be sized against the company's ₹3,211 crore of trailing sales.",
+    "earnings_effect": "Not stated specifically. Management names trimmers among the premium innovations behind margin expansion through consumer trade-up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Gillette Trimmers launched just 2 months ago, have four unique product propositions that are designed to offer versatile grooming solutions"
+     },
+     {
+      "doc": "T1",
+      "quote": "The trimmers category is expected to grow at early double-digit rates. Our ambition is to grow faster than the category – while also driving category growth by introducing unique propositions like our recent A-I-O-9 franchise."
+     }
+    ],
+    "watch": "No sales figure has been disclosed, and it is unproven whether a razor-led brand can win share in electric trimmers."
+   },
+   {
+    "name": "Gillette Guard 3in1 razor",
+    "kind": "product",
+    "what": "A new three-blade razor in the Gillette Guard franchise, priced as an accessible step-up from basic razors. It was launched with a cricket-led media campaign fronted by Abhishek Sharma. Management says it sold about 1 million razors and reached over 6 lakh stores in its launch month. It is an extension of an existing brand rather than a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "About April 2026 ('launched about 2 months ago' on the 16 June 2026 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "About 1 million razors were sold in the launch month across over 6 lakh stores; no price or rupee value is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only launch-month unit volume is stated, with no price or revenue, so it cannot be set against ₹3,211 crore of sales.",
+    "earnings_effect": "Not stated specifically. Management cites trade-up innovations such as Gillette 3-in-1 as a driver of margin expansion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the year, we introduced Gillette Guard 3in1 — a new addition to our men’s grooming portfolio, designed to deliver the performance of a 3-blade shave at an accessible price point."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the launch month itself we sold about 1 million razors, reaching over 6 lakh stores already."
+     }
+    ],
+    "watch": "Launch-month sales may reflect pipeline filling, and the product may partly cannibalise existing Guard razors."
+   },
+   {
+    "name": "Venus female grooming",
+    "kind": "product",
+    "what": "Venus women's razors are an older brand that is now a fast-growing part of grooming. It contributes a double-digit share of the grooming business and is growing at more than 20%. The company is scaling up influencer and expert-led content to win new users from creams, waxes and salons.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; an existing brand described as growing fast over recent years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Female hair removal, competing with creams, in-home waxes and salons; the company focuses on the in-home segment."
+    },
+    "numbers_note": "Growth is stated as 'upwards of 20%' and the share as 'double digit' of the grooming business, not of total sales. Grooming's share of company sales is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Venus is a double-digit share of grooming and growing above 20%, but grooming's share of the ₹3,211 crore total is not given, so its share of company sales cannot be computed.",
+    "earnings_effect": "Not stated; the company says it is continuing to invest in media and influencer activations to build the category.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Venus already contributes double digit to our Grooming Business and is growing upwards of 20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The biggest opportunity remains new user growth."
+     }
+    ],
+    "watch": "Growth depends on converting women from other hair-removal methods, which requires sustained marketing spend."
+   },
+   {
+    "name": "Oral-B Power Oral Care (electric toothbrushes)",
+    "kind": "product",
+    "what": "Oral-B powered toothbrushes are an existing line now growing quickly, helped by four new products in two years and social-media-led communication. Management says the business has doubled in three years.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; described as doubling over the last 3 years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The call gives two growth descriptions: 'steadily growing at double-digit' and 'growing…. at almost 1.5 times this year'. The business doubled over 3 years. No rupee figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither the revenue of Power Oral Care nor Oral Care's share of total sales is stated, so the line cannot be sized against ₹3,211 crore.",
+    "earnings_effect": "Not stated specifically. Management cites Power Oral Care among the premium innovations behind margin expansion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have doubled the business for Oral B Power Oral Care in the last 3 years!"
+     },
+     {
+      "doc": "T1",
+      "quote": "For Example, on Oral B Power Oral Care, just over the last 2 years we have launched 4 new products to strengthen our portfolio"
+     }
+    ],
+    "watch": "The size of the line is undisclosed, and the two growth statements in the call do not match."
+   },
+   {
+    "name": "Oral-B Sensitive Care toothbrush range",
+    "kind": "product",
+    "what": "A new range of soft-bristle manual toothbrushes for people with sensitive gums, priced and distributed widely. Management says it is growing at double digits and is driving growth in manual oral care, which is growing at high single digits.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "During FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is described only as 'double-digit'; no revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for the range, so it cannot be set against ₹3,211 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Oral B Sensitive is already driving double-digit growth, and is one of the fastest growing segments in the category."
+     }
+    ],
+    "watch": "It is a variant within manual toothbrushes, and its contribution to total sales is likely small and is undisclosed."
+   },
+   {
+    "name": "Consolidation of grooming manufacturing at Bhiwadi",
+    "kind": "capacity",
+    "what": "On 17 November 2026 the board approved moving grooming manufacturing from Baddi, Himachal Pradesh, to the existing Bhiwadi, Rajasthan plant in phases over about 18-24 months, including transfer of employees and machinery. The move costs about ₹100 crore one-time plus about ₹60 crore of capital investment, and is meant to save about ₹20 crore a year. It adds no new product capability; it is a cost and supply-chain move.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "2026-11-17 board approval",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "it will unlock annual savings of approximately Rs. 20 crores on an on-going basis.",
+     "market": null
+    },
+    "numbers_note": "In addition to the ₹60 crore capital investment, there is a one-time expense of about ₹100 crore over 2-3 years.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost item, not a sales driver. The ₹20 crore of annual savings equals about 0.6% of ₹3,211 crore of trailing sales and about 3% of the roughly ₹650 crore FY26 profit after tax.",
+    "earnings_effect": "Earnings fall in the near term from the roughly ₹100 crore one-time expense over 2-3 years, then gain about ₹20 crore a year in savings once the move is complete.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "approved the consolidation of the Company’s grooming manufacturing operations at Bhiwadi, Rajasthan, to build a more resilient, sustainable, and agile supply chain."
+     },
+     {
+      "doc": "F044",
+      "quote": "Over next 2-3 years, the consolidation will have a one-time expense of about Rs. 100 crores and a capital investment of approximately Rs. 60 crores, at the same time it will unlock annual savings of approximately Rs. 20 crores on an on-going basis."
+     }
+    ],
+    "watch": "Everything becomes concentrated at a single site whose operating consent was refused and then renewed in March 2026, so any regulatory or execution slip would disrupt grooming supply."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Crude oil and resin prices have risen about 50% because of the West Asia conflict, and resin availability is constrained.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As an example, crude has been highly volatile and prices have gone up by 50%. As an outcome, resins have gone up by about 50% as well."
+   },
+   {
+    "condition": "The male grooming category is growing at about 12%, and the company is the market leader in blades and razors.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Male Grooming category remains healthy and continues to grow at approximately 12%."
+   },
+   {
+    "condition": "Rising inflation is softening rural consumption.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While rural consumption continues to be higher than the Urban consumption, we are seeing a softening trend driven by uptick in the inflation rates."
+   },
+   {
+    "condition": "Decisions by P&G affiliate companies, including the closure of the Bangladesh distribution agreement, have cut export revenue; management says reported growth would be about twice as high without this.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This is due to certain calls by affiliate companies that have impacted the export revenue streams for Gillette India Limited."
+   },
+   {
+    "condition": "The Rajasthan pollution regulator refused and then, on 19 March 2026, renewed the Bhiwadi plant's consent to operate; management says there was no supply impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F015",
+    "quote": "This is to update that the Rajasthan State Pollution Control Board (RSPCB) has approved the application for renewal of the CTO today i.e. 19th March 2026."
+   }
+  ],
+  "summary": "Almost everything new at Gillette India is a product extension within its two existing businesses, grooming and oral care. The newest additions are Gillette Trimmers and the Guard 3in1 razor, both launched around April 2026; the razor sold about 1 million units in its launch month. Older lines that are now growing fast are Venus women's razors (a double-digit share of grooming, growing above 20%) and Oral-B powered toothbrushes (doubled in three years). None of these has a disclosed rupee revenue, so none can be sized against the company's ₹3,211 crore of trailing sales. The clearest quantified change is the planned move of grooming production from Baddi to Bhiwadi: about ₹100 crore of one-time cost and ₹60 crore of capital spending over 2-3 years, in exchange for about ₹20 crore of annual savings, roughly 3% of FY26 profit. Against this, crude and resin prices are up about 50%, rural demand is softening, and affiliate-related export losses are holding back reported growth; latest-quarter sales rose only 4.3%. Whether the new launches can lift growth meaningfully for a company of this size is unproven.",
+  "nothing_new_because": null
+ }
+}

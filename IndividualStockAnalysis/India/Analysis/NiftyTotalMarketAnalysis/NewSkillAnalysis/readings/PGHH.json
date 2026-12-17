@@ -1,0 +1,542 @@
+{
+ "symbol": "PGHH",
+ "stamp": "fad2485eb3d02a00af108ef60a141258",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:21",
+ "usage": {
+  "input": 32781,
+  "output": 4991,
+  "seconds": 41
+ },
+ "cost_usd": 0.23094399999999998,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4239.0,
+   "sales_prev_ttm_cr": 4327.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1145.0,
+   "sales_growth_latest_quarter": -0.004347826086956497,
+   "opm_pct": 23.0,
+   "industry": "Personal Care",
+   "broad_industry": "Personal Products",
+   "market_value_rank": 338
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-06-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106664750",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-16",
+    "title": "Investor presentation",
+    "doc_id": "106664149",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Appointment — Appointment of Mr Tushar Gupta as Category leader- Health Care of the company w.e.f. January 01, 2026.",
+    "doc_id": "106458203",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Cessation — Cessation of Ms Maithreyi Jagannathan as Category leader- Health Care of the company w.e.f. December 31, 2025.",
+    "doc_id": "106458204",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Appointment — Appointment of Mr Karthik Harugoli as Senior management personnel of the company w.e.f. January 01, 2026.",
+    "doc_id": "106463316",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Cessation — Cessation of Mr Pawan Verma as Senior management personnel of the company w.e.f. December 31, 2025, due to change in his assignment at P&G",
+    "doc_id": "106463317",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Procter & Gamble Hygiene and Health Care Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512935",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — Procter & Gamble Hygiene and Health Care Limited has informed regarding \"Press Release for the quarter ended December 31, 2025\".",
+    "doc_id": "106512954",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Deduction Of Tax At Source (TDS) On The Amount Of Dividend Income For The FY 2025-26",
+    "doc_id": "106514125",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Cessation — Mr. Ghanashyam Hegde, Company Secretary & Compliance Officer of the Company will be moving to a regional role in P&G as Vice President & Associate General Counsel Market Operations, India, Middle East, Turkey & Africa effective July 1, 2026",
+    "doc_id": "106543642",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Cessation — Cessation of Mr Ghanashyam Hegde as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106543648",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Cessation — Mr. Ghanashyam Hegde, Legal Head of the Company will be moving to a regional role in P&G as Vice President & Associate General Counsel Market Operations, India, Middle East, Turkey & Africa effective July 1, 2026",
+    "doc_id": "106543653",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Appointment — Appointment of Mr. Robin Thadathil as Head of Human Resources of the company w.e.f. April 01, 2026.",
+    "doc_id": "106559250",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Resignation — Resignation of Mr. Srinivas Maruthi Patnam as Head of Human Resources of the company w.e.f. March 31, 2026.",
+    "doc_id": "106559251",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — Special Window For Transfer And Dematerialization Of Physical Securities",
+    "doc_id": "106582246",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr as Chief Financial Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106644997",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Procter & Gamble Hygiene and Health Care Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645002",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Ms Srividya Srinivasan as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106645010",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Ms Srividya Srinivasan as Chief Financial Officer of the company w.e.f. July 01, 2026.",
+    "doc_id": "106645016",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr Ghanashyam Hegde as Non- Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106645020",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation — Resignation of Mr Gaurav Bhartia as Chief Financial Officer of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106645024",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Press Release — a press release dated May 28, 2026, titled \"Press Release for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106645028",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106645464",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106661722",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662054",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — ' Disclosure Under Regulation 7(2) Of the SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106667798",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Deduction Of Tax At Source (TDS) On The Amount Of Dividend Income From The Company'.",
+    "doc_id": "106670060",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106682986",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — '62nd Annual General Meeting Of The Company To Be Held On September 2, 2026'.",
+    "doc_id": "106693430",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Procter & Gamble Hygiene and Health Care Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106715068",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release on the unaudited financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106715074",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Annual General Meeting scheduled to be held on September 8, 2026'.",
+    "doc_id": "106730457",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting (BRSR) for the financial year ended March 31, 2026'.",
+    "doc_id": "106747337",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Annual Report for the financial year ended March 31, 2026'.",
+    "doc_id": "106747361",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Appointment of Ms. SrividyaSrinivasan as a Whole-time Director of the Company'.",
+    "doc_id": "106776380",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'SEBI Circular on Ease Of Doing Business - Special Window For Transfer And Dematerialization Of Physical Securities'.",
+    "doc_id": "106784671",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106788878",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Procter & Gamble Hygiene and Health Care Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106856521",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release on the unaudited financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106856526",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Agreements — an Advanced pricing agreement entered with the tax authorities today",
+    "doc_id": "106863736",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — update on Special Window For Transfer And Dematerialization Of Physical Securities.",
+    "doc_id": "106863751",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 07, 2026.",
+    "doc_id": "106880027",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106880029",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106880245",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Procter & Gamble Hygiene and Health Care sells daily-use consumer products in India in two categories: Feminine Care, led by the Whisper sanitary-protection brand, and Personal Healthcare, led by Vicks (rubs, cough drops, inhalers, cold tablets, and the ZzzQuil sleep range). For the fiscal year ended March 31, 2026 the company reported sales of about ₹4,300 crore, flat on the prior comparable year, and profit after tax of about ₹850 crore, up 19%, helped by ₹86 crore of productivity savings. The documents do not give the split of sales between the two categories. Sales of the last four quarters to September 2026 were ₹4,239 crore, against ₹4,327 crore in the four quarters before. The latest quarter was ₹1,145 crore, down 0.4% year on year, at a 23% operating margin.",
+  "new": [
+   {
+    "name": "Whisper Period Panties",
+    "kind": "product",
+    "what": "Whisper Period Panties are a pant-style period product offering '360-degree' leak protection, and the company says it is spearheading this new segment within feminine hygiene. In the last fiscal year it put a renewed media plan behind the product, using a social-first campaign with cricketer Jemimah Rodrigues as ambassador. Management says the business tripled and sold over 10 crore units. It also says one in four quick-commerce buyers of period products pick panties, and that Whisper is the leading brand there.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as a focus area 'for the last few years' and 'growing consistently over last 2 years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 200,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The feminine hygiene category is stated to be growing at 7-10%. The documents give no size for the period-panties segment."
+    },
+    "numbers_note": "The 200% growth figure is derived from management's statement that the business 'tripled' in FY2025-26. Volume is stated as over 10 crore units, which is a unit count, not rupees. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a unit count (over 10 crore units) and a tripling of the business, but no rupee revenue or share of sales. It therefore cannot be set against ₹4,239 crore of annual sales. Company sales were flat to slightly down over the same period, which suggests the product is not yet large enough to move the total.",
+    "earnings_effect": "Not stated for this product specifically. Management says more generally that margin expansion came partly from 'innovation in the premium segments to enable consumers to trade up'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Just this fiscal year, Whisper panties sold over 10cr units and tripled the business!"
+     },
+     {
+      "doc": "T1",
+      "quote": "In fact, Whisper is the undisputed leader of the period panties segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the same time, we are also spearheading a new segment with Whisper Period Panties."
+     }
+    ],
+    "watch": "No revenue figure is disclosed, and total company sales have not grown, so it is unproven whether the product adds to sales or mainly replaces the company's own pads."
+   },
+   {
+    "name": "Vicks Cough Syrup",
+    "kind": "product",
+    "what": "Vicks has recently launched a cough syrup with a non-drowsy formula that management says works on both wet and dry cough. This extends Vicks from rubs, drops, inhalers and cold tablets into syrups. Management says the healthcare sub-categories it plays in are growing at only about 2-3%, and that healthcare growth has been volatile.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described as 'recently launched' in the June 16, 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales, target or market size for the syrup, so its size against ₹4,239 crore of annual sales cannot be judged.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In response to the evolving consumer preferences for advanced cough and cold relief solutions, our recently launched Vicks Cough Syrup signifies a synergy between science and tradition."
+     }
+    ],
+    "watch": "The syrup enters a slow-growing, weather-dependent category, and the company has given no evidence of how it is selling."
+   },
+   {
+    "name": "Data platforms and AI Factory",
+    "kind": "technology",
+    "what": "The company is building a core data lake, standardised operational data, and an 'AI Factory' platform for digital tools. Uses so far include AI-led automated product-availability checks and a 'Smart Assortment' tool, which management says has driven double-digit portfolio optimisation. These are internal efficiency tools that support the productivity programme, not products sold to customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated. The data effort is described as having 'lasted years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹86 crore of FY2025-26 productivity savings covers the whole programme. It is not attributed to these tools.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These tools are an internal capability that generates no revenue. Their effect would show in costs and availability, not in sales.",
+    "earnings_effect": "Management presents them as part of the productivity programme, which 'gives us the fuel to invest in superiority, mitigate cost and currency headwinds, and drive margin expansion'. No figure is given for the tools themselves.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For example, our AI- led automated availability checks ensure seamless availability of our products for our consumers."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are able to integrate data points from internal and customer sources, and bring in interventions like Smart Assortment that has already driven double-digit portfolio optimization."
+     }
+    ],
+    "watch": "No saving or sales effect is quantified for these tools, so their contribution cannot be verified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Higher input costs linked to the West Asia conflict. Management says crude and resin prices have risen 30-50% and that both cost and availability are volatile.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As an example, crude prices have gone up by 30-50%, so have resin prices."
+   },
+   {
+    "condition": "Sharply higher competition in feminine hygiene from regional and direct-to-consumer brands. Management says more than 50 new players have entered the category in ten years.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Many regional players, D2C players have entered the category with a host of offerings."
+   },
+   {
+    "condition": "Feminine hygiene is growing at 7-10%, while the company's healthcare sub-categories are growing at only about 2-3%.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Feminine Hygiene is growing at 7-10%, whereas the healthcare sub-categories we play in are growing at about 2-3%."
+   },
+   {
+    "condition": "Consumer demand is softening because inflation is picking up, and management expects near-term challenges to continue.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "While rural consumption continues to be higher than the Urban consumption, we are seeing a softening trend driven by uptick in the inflation rates."
+   },
+   {
+    "condition": "Healthcare demand depends on the monsoon and has been volatile, after declining for many quarters following Covid.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Healthcare growth rates have been volatile this past year."
+   }
+  ],
+  "summary": "Little is genuinely new at this company; it remains a two-category business of Whisper feminine care and Vicks healthcare. The most significant new element is Whisper Period Panties, a segment the company says it leads. Management says that business tripled and sold over 10 crore units in FY2025-26, but it gives no rupee revenue, so its share of the company's ₹4,239 crore of sales cannot be measured. Total sales were flat for the year and fell slightly over the last four quarters, which suggests the new products are still too small to move the top line. A recently launched Vicks Cough Syrup and internal data/AI efficiency tools are smaller additions with no figures attached. Profit growth (PAT up 19%) has come from ₹86 crore of savings and premium trade-up, not from new businesses. Rising crude and resin costs, intense competition and softening consumption are current headwinds. Separately, a November 2026 advance pricing agreement with the tax authorities adds a one-off tax payment of about ₹14.3 crore and reduces contingent liabilities by about ₹94 crore, subject to withdrawal of the related tax litigation.",
+  "nothing_new_because": null
+ }
+}

@@ -154,7 +154,7 @@ From the documents:
 - *presentation of 9 Aug 2026* — “PLWPP Bag Market: 15% CAGR (FY24-29) with Share in WPP Bag Market projected to rise from 6.5-7% (FY2024) to 8.5-9% by 2029 (INR BN)”
 - *call of 2 Nov 2026* — “dog food industry is now in India, it is increasing in double digit.”
 
-**Across the industry** (Packaging): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Packaging): of the 10 other companies read, 90% have a condition working for them that is at least moderate.
 
 ## Management
 

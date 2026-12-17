@@ -1,0 +1,913 @@
+{
+ "symbol": "WEWORK",
+ "stamp": "27944c8b3cc4b5bf44c36d3fc89def5e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:12:29",
+ "usage": {
+  "input": 145548,
+  "output": 15473,
+  "seconds": 121
+ },
+ "cost_usd": 0.8916520000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2782.0,
+   "sales_prev_ttm_cr": 2141.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 768.0,
+   "sales_growth_latest_quarter": 0.3356521739130436,
+   "opm_pct": 64.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 613
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106836663",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106707890",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643976",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515972",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106445204",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106829269",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700687",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — WeWork India Management Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434380",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a Media release dated November 10, 2025, titled \"WeWork India Delivers Strong Q2 FY26 Results; Strengthens Position as India s Most Profitable Flex Workspace Platform\".",
+    "doc_id": "106434508",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Shareholders' Letter - Q2 FY26 dated November 10, 2025.",
+    "doc_id": "106434577",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Order passed by the Hon ble Bombay High Court dismissing writ petitions challenging IPO approval and disclosures in Offer Documents'.",
+    "doc_id": "106459117",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106469540",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106488039",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Press Release — a media release dated January 07, 2026, titled \"WeWork India crosses 1 lakh members, reinforcing its leadership in the flexible workspace sector\".",
+    "doc_id": "106489843",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a media release dated January 23, 2026, titled \"ICRA upgrades WeWork India Management Limited rating to [ICRA] A (Stable)\".",
+    "doc_id": "106506154",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — WeWork India Management Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106507835",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a Media release dated January 27, 2026, titled \"WeWork India Reports Strongest Quarter Yet in Q3 FY26; Revenue at &#8377;640 crores, EBITDA at &#8377;135 crore, PAT at &#8377;52 crore\".",
+    "doc_id": "106507840",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — Shareholders' Letter - Q3 FY26 dated January 27, 2026",
+    "doc_id": "106507846",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106512030",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a media release dated February 10, 2026, titled \"Global construction giant Turner International expands India operations with WeWork India to open 46,000 sq. ft. workspace in Airoli\".",
+    "doc_id": "106527694",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Media Statement - Disposal of Writ Petition and Interim Applications by the Hon ble Bombay High Court following its unconditional withdrawal by Mr. Rishab Agarwal\".",
+    "doc_id": "106532454",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Press Release — a media release dated February 16, 2026, titled \"WeWork India expands footprint in NCR with opening of WeWork Atrium Place in Gurugram\".",
+    "doc_id": "106536520",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106541449",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106543717",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106545487",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Product launch — WeWork India Management Limited has informed the Exchange that the Company will be launching a Design & Build vertical, branded as \"Rivet\", on March 9, 2026.",
+    "doc_id": "106551265",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Press Release — a media release dated March 09, 2026, titled \"Rivet by WeWork India Debuts as End-to-End Design & Build Platform for Enterprises & End-Users\".",
+    "doc_id": "106552792",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106553028",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"WeWork India Management Limited has informed the Exchange regarding a media release dated March 12, 2026, titled \"CRISIL assigns WeWork India Management Limited rating of CRISIL A+/Stable/CRISIL A1\"\".",
+    "doc_id": "106555928",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106559128",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106559132",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106561331",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106564993",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106565254",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a media release dated March 25, 2026, titled \"WeWork India accelerates Bengaluru expansion, invests Rs. 31 crore to add 81,000 sq. ft. at Embassy Vertex\".",
+    "doc_id": "106567136",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106574882",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"Driven by enterprise demand, WeWork India adds 700,000+ sq. ft. across Bengaluru, Hyderabad and Chennai\".",
+    "doc_id": "106579963",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106589211",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a media release dated May 04, 2026, titled \"WeWork India expands footprint in NCR with the opening of WeWork Worldmark 6, Aerocity\".",
+    "doc_id": "106607835",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — WeWork India Management Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633371",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"WeWork India caps off record FY26 after blockbuster Q4\".",
+    "doc_id": "106633419",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Shareholders' Letter - Q4 FY26.",
+    "doc_id": "106633431",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106680096",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"WeWork India launches Member Services, a first-of-its-kind business services platform for members\".",
+    "doc_id": "106698585",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — WeWork India Management Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700646",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"WeWork India delivers strong Q1 FY27 while accelerating expansion; revenue rises 28.5% YoY to &#8377;698 Cr, EBITDA grows 69.3% to &#8377;138.3 Cr and PAT surges 533.3% to &#8377;53.2 Cr\".",
+    "doc_id": "106700665",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Shareholders' Letter for Q1 FY27.",
+    "doc_id": "106700681",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Other Restructuring — Reduction of Share Capital (Securities Premium Account) of the Company",
+    "doc_id": "106700705",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — dispatch of letters to members whose e-mail address is not registered with the Company/Registrar and Share Transfer Agent/Depositories Participants.",
+    "doc_id": "106719861",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — WeWork India Management Limited has informed the Exchange that the Board of Directors of the Company, at its meeting held on September 3, 2026, has, inter alia, considered and accorded in-principle approval for setting up a 10 MWp captive solar power plant in Karnataka.",
+    "doc_id": "106768842",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Updates — 'e-filing of application in Form RSC-1 with the Hon ble National Company Law Tribunal for Reduction of Share Capital (Securities Premium Account) of the Company'.",
+    "doc_id": "106779618",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106805102",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"WeWork India expands Bengaluru and Pune footprint with Infinix Palladium and Millennium Towers\".",
+    "doc_id": "106806746",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106811509",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — WeWork India Management Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106829233",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a media release dated October 26, 2026, titled \"WeWork India delivers strong Q2 FY27 performance amid record capacity expansion\".",
+    "doc_id": "106829240",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — Shareholders' Letter for H1 & Q2 FY27",
+    "doc_id": "106829259",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106829339",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106857012",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106887315",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "WeWork India runs WeWork-branded flexible workspaces and custom-built 'managed offices' in Grade A buildings across 8 Indian cities. At September 2026 it had 85 centres, 145,300 desks and about 121,700 members. Its customers are mainly enterprises, which provide 77% of core revenue, including global capability centres (GCCs), Fortune 500 firms and startups. In Q2 FY27, revenue from operations was ₹766.5 crore on the company's preferred IGAAP-equivalent basis. Core workspace (private offices and managed offices) was ₹657.7 crore, about 86%. Value-added services (VAS: events, F&B, customisation, tech) were ₹79.6 crore, 10.4%. Digital products (All Access, Virtual Office, On-demand, Workplace) were ₹29.2 crore, 3.8%. Managed office was 21% of total revenue in early 2026. The 64% 'operating margin' in the headline figures is the Ind AS EBITDA margin; on the IGAAP-equivalent basis, which treats rent as an operating cost, the Q2 FY27 EBITDA margin was 21.2%.",
+  "new": [
+   {
+    "name": "Managed office business",
+    "kind": "business_line",
+    "what": "The company builds dedicated, customised offices for single large enterprises and operates them. These deals are signed only against committed demand and open at full occupancy. Customers named in the documents include TMUS (T-Mobile), JP Morgan, Amazon, Cognizant and Microsoft. In about two years the business went from a small base to roughly a fifth of revenue, and it is a large part of the record FY27 capacity additions.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "About two years before January 2026 (management says 'In just two years'); the first managed office, for Microsoft, was a five-year contract that has since been renewed.",
+    "numbers": {
+     "revenue_cr": 530,
+     "revenue_period": "annualised run rate as of Q3 FY26 (Dec 2025)",
+     "share_of_sales_pct": 21,
+     "growth_pct": 63,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will incrementally move up as a percentage of revenue closer to 30% in the next 24 months (said January 2026)",
+     "market": null
+    },
+    "numbers_note": "The 63% is a two-year CAGR, not one-year growth. The Q2 FY27 presentation shows '61.1% & 24.7%' under core operations; this may be the private-office and managed-office shares of revenue, but the slide does not label it clearly.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Managed office was 21% of revenue (about ₹530 crore annualised) in January 2026. Management expects it to approach 30% of revenue within 24 months, and in October 2026 said it had signed its 'largest deal ever'.",
+    "earnings_effect": "Mixed. Management says centre-level EBITDA margins are about 40–45% because these offices run at 100% occupancy. EBIT margins are low single digits in the first contract term because fit-out capex is written off over that term. Profitability is expected to jump on renewal once the capex is paid off. New managed-office deals carry a higher revenue-to-rent multiple of about 3x but also higher capex per square foot.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In just two years, we have scaled our Managed Office business to 26,000 desks across 1.7 million square foot, now contributing 21% of total revenue"
+     },
+     {
+      "doc": "T4",
+      "quote": "So, I think it will incrementally move up as a percentage of revenue closer to 30% in the next 24 months."
+     },
+     {
+      "doc": "T4",
+      "quote": "because they're always at 100% occupancy, you will see EBITDA margins being at a center level, roughly 40% to 45%."
+     }
+    ],
+    "watch": "Each deal ties up heavy customer-specific capex at thin first-term EBIT margins, and a large customer exit such as the Commonwealth Bank of Australia move to its own campus could leave space to backfill."
+   },
+   {
+    "name": "Rivet – design & build vertical",
+    "kind": "business_line",
+    "what": "Rivet designs and builds offices for enterprises, landlords and developers who do not take WeWork space. It uses the in-house team that fitted out WeWork's own centres. It was formally launched on 9 March 2026 after a few trial projects. Management treats it as a strategic funnel into the platform and as a way to cut external design-build fees on its own managed-office projects.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched 9 March 2026; trial projects were done in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our focus with this is not to grow this to some mass scale and it's become some 30% of our business or anything like that right now",
+     "market": "roughly $35 billion to $40 billion in terms of entire market size"
+    },
+    "numbers_note": "The market size is given in US$; at 85 per US$ it would be about ₹2.98–3.40 lakh crore, a conversion not made in the document. No revenue has been disclosed. In Q1 FY27 'no major revenue' was booked.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order book or target has been disclosed. Management says it does not intend to make Rivet a large share of the business, so it cannot be sized against ₹2,782 crore of trailing sales.",
+    "earnings_effect": "Lower margin than the core, about 10–15%, but capital-light with no lease liability. Management says that margin flows straight through to PAT.",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "will be launching a Design & Build vertical, branded as “Rivet”, on March 9, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, Rivet is, you know, anywhere between let's like a 10% to 15% margin business, but it's a complete 10% to 15% flow-through to PAT directly."
+     },
+     {
+      "doc": "T2",
+      "quote": "As you can see, we've not actually booked any major revenue in this quarter, but we see some coming through over the next three quarters"
+     }
+    ],
+    "watch": "It competes in a crowded design-build market with no revenue disclosed so far, and it was not mentioned on the latest call."
+   },
+   {
+    "name": "Member Services marketplace",
+    "kind": "product",
+    "what": "Member Services is a business-services marketplace inside the WeWork India app, launched 15 July 2026. Through it, members buy services from partner vendors at negotiated enterprise pricing: employee transport, hiring, staffing, insurance, IT hardware, GCC setup and similar. WeWork earns a listing fee from partners plus a commission (take rate) on each transaction. The aim is a bigger share of what its roughly 120,000 members already spend.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "15 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The stated take rate is 6% to about 16% depending on the service. Most transactions will be recorded as margin only, not as gross revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says most of this will show up as commission margin rather than revenue, and no revenue figure has been given. Its contribution to reported sales is therefore likely to stay small, though the documents do not size it.",
+    "earnings_effect": "Management describes it as a 'pure margin' business: no rent and no capex, adding directly to profit.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So on the 15th of July, we launched Member Services, a business services platform built exclusively for our members that lives inside the WeWork India app."
+     },
+     {
+      "doc": "T2",
+      "quote": "and then we have a take rate of anywhere between, you know, 6% to going up to almost 16% depending on the type of service as of right now."
+     },
+     {
+      "doc": "T2",
+      "quote": "so actually it will just add basically to the bottom line and the margin expansion on the business."
+     }
+    ],
+    "watch": "Uptake is unproven and no figures had been disclosed by the Q2 FY27 call."
+   },
+   {
+    "name": "Digital products (All Access, Virtual Office, On-demand, Workplace)",
+    "kind": "product",
+    "what": "These are digital and membership products that let members use the network on demand, plus a virtual office service. They started after COVID. They are now the fastest-growing revenue line, up 46% year on year in Q2 FY27, and run at close to an 80% EBITDA margin.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced after COVID; fastest growing segment in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 29.2,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.8,
+     "growth_pct": 45.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about 3% to 4% on digital",
+     "market": null
+    },
+    "numbers_note": "FY26 digital revenue was ₹82 crore. H1 FY27 digital revenue was ₹55.3 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Digital is 3.8% of revenue from operations (₹29.2 crore in Q2 FY27), and management guides to about 3–4% of revenue. That band holds even though it is growing faster than the core.",
+    "earnings_effect": "Higher margin than the core: close to 80% EBITDA margin, so it contributes disproportionately to profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "VAS grew 35% year-on-year to INR79.6 crores, and digital 46% to INR29.2 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Digital operates at close to 80% EBITDA margin, and VAS is margin accretive."
+     },
+     {
+      "doc": "T5",
+      "quote": "We have introduced our Digital Products business that came out of COVID that started adding into incremental revenue."
+     }
+    ],
+    "watch": "It is still under 4% of revenue, so even fast growth moves total sales only slightly."
+   },
+   {
+    "name": "Customisation revenue from large enterprise deals",
+    "kind": "product",
+    "what": "Enterprise clients, mostly in managed offices, pay upfront for fit-out upgrades beyond what was priced into their contract. This is part of VAS. After a lumpy ₹47 crore in Q4 FY26, the company changed its accounting in FY27: large customer-specific customisations are now spread over the contract term. Cash is still received upfront.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Customisation has been earned for about eight years; it became large with the managed-office deals of FY26, and amortisation began in FY27.",
+    "numbers": {
+     "revenue_cr": 18,
+     "revenue_period": "Q2 FY27 (about ₹30 crore in H1 FY27)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So typically, in the range of between INR10 crores to INR15 crores in a quarter is what we kind of expect will be run rate (Q1 call); T1 calls ~₹18 crore 'the run-rate expectation'",
+     "market": null
+    },
+    "numbers_note": "Before FY26 the run rate was about ₹30–50 crore a year. Q4 FY26 included about ₹47 crore and Q1 FY27 ₹9.5 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹18 crore a quarter, or about ₹72 crore a year, against ₹2,782 crore of trailing sales is roughly 2.6%. Management expects it to grow with more managed-office deals.",
+    "earnings_effect": "Higher margin than the core. Management calls it essentially full flow-through to EBITDA because there is no rent cost against it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I think in the quarter, we would have done about INR18 crores of customization revenue, and close to maybe about INR30 crores in the first half of this year"
+     },
+     {
+      "doc": "T2",
+      "quote": "we expect that the customization revenue becomes a significant portion of the overall revenue over the next few years."
+     }
+    ],
+    "watch": "It depends on winning large managed-office deals, and the switch to amortisation makes period-to-period comparisons harder."
+   },
+   {
+    "name": "Record FY27 capacity expansion and FY28 pipeline",
+    "kind": "capacity",
+    "what": "The company opened about 18,400 desks in H1 FY27, including 11,700 in Q2, its largest quarter ever. A further 4,500 desks opened in October. Signed leases and letters of intent (LOIs) add about 47,000 more desks, 32% above current capacity, with new lease filings in Pune, Hyderabad and Bengaluru through December 2026. Capex is guided at about ₹500 crore in FY27 and about ₹600 crore or more in FY28, funded from operating cash.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "The capex cycle began in Q1 FY27 (April 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 27,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "We expect to reach about 150,000 to 155,000 by March of 2027 and on the way to about 190,000 to 200,000 seats",
+     "market": null
+    },
+    "numbers_note": "The capex figure is the FY27 full-year guidance. FY28 capex is guided at about ₹600 crore or slightly more. The growth figure is year-on-year desk capacity growth.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 47,000 committed incremental desks on a 145,300 base would be roughly a quarter of a 190,000–195,000 desk portfolio. This is the existing core business growing, not a new line.",
+    "earnings_effect": "There is a short margin dip while new centres fill, then recovery. Management guides to a 20–23% EBITDA margin for FY28 and a 7–10% PAT margin, and says new desks fill faster than in the last cycle.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We added nearly 11,700 desks in Q2, more than we've ever opened in a quarter, taking us to 145,300 desks across 85 centres in 8 cities, which is up 27% year-over-year"
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect to reach about 150,000 to 155,000 by March of 2027 and on the way to about 190,000 to 200,000 seats, with supply for FY28 and FY29 already under negotiation."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, capex would possibly be closer to the INR600 crores mark, or maybe even slightly more than that for FY28."
+     }
+    ],
+    "watch": "A demand slowdown during this front-loaded build-out would hit occupancy, the business's key risk, with fixed rents already committed."
+   },
+   {
+    "name": "10 MWp captive solar power plant",
+    "kind": "capacity",
+    "what": "In September 2026 the board gave in-principle approval for a 10 MWp captive solar plant in Karnataka, where most of its portfolio sits. The purpose is to cut electricity costs at a time when backdated energy tariffs from BESCOM have raised operating costs.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 3 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment amount or savings figure has been disclosed. It is a cost measure, not a revenue line.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It produces no sales. The documents give no cost-saving figure.",
+    "earnings_effect": "It is meant to lower electricity costs, which would support margins, but no amount is stated.",
+    "evidence": [
+     {
+      "doc": "F043",
+      "quote": "considered and accorded in-principle approval for setting up a 10 MWp captive solar power plant in Karnataka."
+     },
+     {
+      "doc": "F043",
+      "quote": "The proposed project is intended to reduce the Company’s electricity costs, increase the use of renewable energy and support its sustainability objectives."
+     }
+    ],
+    "watch": "The project still depends on due diligence and regulatory approvals, and the investment and savings are undisclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-27",
+    "what": "Management says it has signed what is probably its largest deal ever, to be announced next quarter; it needs significant capex at a single asset.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We're actually, we've signed one of probably our largest deal ever, which we will announce in the next quarter."
+   },
+   {
+    "date": "2026-03-19",
+    "what": "Managed office across five floors at Phoenix H10, Hyderabad, about 250,348 sq ft, about 3,300 desks. The related lease filing states a required investment of about ₹100 crore.",
+    "customer": "TMUS India Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "the Company has entered into a Membership Agreement for Managed Office with TMUS India Private Limited."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "About 3,600 desks in Chennai through a fully demand-backed managed office deal (customer not named).",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Chennai added about 3,600 desks through a fully demand-backed managed office deal"
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Large managed office deal opening in Chennai.",
+    "customer": "Cognizant",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We've done a large deal for, you know, Cognizant, which is opening in Chennai."
+   },
+   {
+    "date": "2026-01-28",
+    "what": "Dedicated seats in a WeWork space in Chennai on a five-year term.",
+    "customer": "the largest e-commerce business in the world (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Just notably in this last quarter, we've done a large deal for a large global e-commerce business, the largest e-commerce business in the world in Chennai."
+   },
+   {
+    "date": "2026-07-17",
+    "what": "Renewal of the company's first managed office contract for a further 5 plus 5 years.",
+    "customer": "Microsoft",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We've seen a further 5 plus 5 renewal already happen on that contract."
+   },
+   {
+    "date": "2026-02-10",
+    "what": "46,000 sq ft workspace in Airoli, Navi Mumbai.",
+    "customer": "Turner International",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "Global construction giant Turner International expands India operations with WeWork India to open 46,000 sq. ft. workspace in Airoli"
+   }
+  ],
+  "order_book": {
+   "value_cr": 3843,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Locked-in core revenue grew nearly 66% to about INR3,843 crores, covering the INR1,421 crores of rent locked in against it"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "About eight GCC-as-a-service firms, including the group company Embark",
+    "what": "MoUs under which these firms refer GCCs setting up in India to WeWork as their workspace partner.",
+    "opens": "A new channel for capturing global capability centre demand beyond brokers.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "we strategically launched partnerships with about eight GCC as a service businesses where we signed MOUs, including one of our own internal companies called Embark"
+   },
+   {
+    "date": "2026-07-15",
+    "kind": "partnership",
+    "with": "Business service partners on the Member Services marketplace (not named)",
+    "what": "Enterprise-level pricing negotiated with vendors and offered to all members through the app.",
+    "opens": "Commission and listing-fee income from members' wider business spending.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We created a marketplace of business service partners and negotiated enterprise-level pricing and standards with each one of them."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Flex workspace has become India's largest office-occupier segment and keeps taking share of leasing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Flex took 24% of all leasing, about 5 million square feet, which is up 21%, ahead of BFSI at 22% and tech at 15%."
+   },
+   {
+    "condition": "Enterprises are moving away from long leases because headcount is uncertain.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "five-plus year leases have collapsed from 40% of enterprises to just 8%."
+   },
+   {
+    "condition": "Global firms are moving work to Indian GCCs, partly to build AI capability.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "they're all talking about moving jobs basically from the US to India and setting up these GCCs"
+   },
+   {
+    "condition": "Higher minimum wages and backdated energy tariffs are raising operating costs, especially in Karnataka.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "minimum wage increases that hit us basically in this first half for Karnataka was nearly 60%"
+   },
+   {
+    "condition": "Tight Grade A office supply gives landlords pricing power on rents.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "It's been landlords favor today, I would say, especially in the grade A supply that we're looking at."
+   }
+  ],
+  "summary": "The biggest newer piece is the managed-office business. It is not a startup idea; in about two years it went to roughly 21% of revenue (about ₹530 crore annualised in early 2026), and management expects it to approach 30% of revenue within two years. The latest call adds an unannounced 'largest deal ever'. It carries 40–45% centre-level EBITDA margins but thin first-term EBIT margins, so the profit payoff depends on renewals. Smaller new lines are also forming. Rivet design-and-build was launched in March 2026 at 10–15% margins with no revenue disclosed. The Member Services marketplace launched in July 2026 and is designed as commission-only margin. Digital products (₹29.2 crore in Q2 FY27, up 46%, about 80% EBITDA margin) and customisation revenue (about ₹18 crore a quarter) are both high-margin but each is under 5% of sales. A record capacity build is also under way: 145,300 desks heading to about 190,000–195,000, with ₹500–600 crore of annual capex funded from operating cash, plus a captive solar plant approved to cut power costs. Management guides FY28 EBITDA margin at 20–23% and PAT margin at 7–10%. Unproven so far: whether the many newly opened desks fill as fast as claimed, whether Rivet and Member Services become material, and how the planned exit of Commonwealth Bank of Australia, a large customer, is backfilled.",
+  "nothing_new_because": null
+ }
+}

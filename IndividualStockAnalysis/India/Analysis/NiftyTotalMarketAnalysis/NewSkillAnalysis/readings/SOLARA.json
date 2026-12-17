@@ -1,0 +1,640 @@
+{
+ "symbol": "SOLARA",
+ "stamp": "ecf4c6077988cc2d35172c4041ddb061",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:00",
+ "usage": {
+  "input": 93293,
+  "output": 9027,
+  "seconds": 71
+ },
+ "cost_usd": 0.553712,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1535.0,
+   "sales_prev_ttm_cr": 1206.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 417.0,
+   "sales_growth_latest_quarter": 0.3280254777070064,
+   "opm_pct": 18.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 962
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106826543",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714881",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633234",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528509",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437057",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release titled \"Solara is pleased to announce the successful closure of US FDA inspection of its Mangalore Facility with continued state of compliance on cGMP\".",
+    "doc_id": "106449577",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Resignation — Resignation of Mr. Mohan Muthunarayanan as Whole Time Director & Chief Operating Officer of the company w.e.f. December 31, 2025.",
+    "doc_id": "106462073",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Board Meeting held on December 17, 2025 interalia to consider appointment of Mr. Mohanraj (DIN:08420411) as Additional Executive Director and Whole Time Director",
+    "doc_id": "106470125",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106470129",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Reconstitution of Management Committee",
+    "doc_id": "106470137",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — dispatch of second reminder Notice for payment of first call under Rights Issue.",
+    "doc_id": "106520587",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — inter alia, the unaudited Standalone and Consolidated Financial Results for the quarter and nine months ended December 31, 2025 along with the Limited Review Report for the said period.",
+    "doc_id": "106523398",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — the press release dated February 06, 2026, titled \"Solara Q3'26 Performance.\"",
+    "doc_id": "106523432",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — The Company has reviewed and approved the revised Policy for Determining Materiality of Events / Information for Disclosure to Stock Exchanges and Policy for Governance of Related Party Transactions.",
+    "doc_id": "106523444",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — SOLARA: Intimation regarding the closure of wholly owned subsidiary of the Company in Brazil.",
+    "doc_id": "106549582",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "General Updates — Receipt of call money pursuant to the Second Reminder Notice issued for payment of First Call Money.",
+    "doc_id": "106549649",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the receipt of Demand Notice from the Income Tax Authorities.",
+    "doc_id": "106560623",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Solara Active Pharma Sciences Limited has informed the Exchange that the Rights issue committee members at its meeting held on March 24, 2026, has approved the making of Second & Final call of Rs. 112.50/- per equity shares (Rs. 3.00/- towards face value and Rs.109.50/- towards securities premium) per Rights Share in respect of partly paid Rights Shares and Fixed the Record date as April 02, 2026 ",
+    "doc_id": "106564958",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "General Updates — the completion of dispatch of Second and Final call Money notice to the eligible Partly paid Rights equity shareholders.",
+    "doc_id": "106582633",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — the press release dated April 28, 2026, titled Solara is pleased to announce the successful closure of US FDA inspection of its Puducherry Facility with continued state of cGMP compliance.",
+    "doc_id": "106602825",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — inter alia, to consider and approve the audited Standalone and Consolidated Financial Results for the year ended March 31, 2026 and unaudited Financial Results for the quarter ended March 31, 2026, along with the Auditor's report for the said period.",
+    "doc_id": "106624310",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Strong Q4 26 Results and a solid finish to the fiscal Year\".",
+    "doc_id": "106624318",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — Conversion Of Partly Paid Up Rights Equity Shares into Fully Paid Up Equity Shares in Relation to The Rights Issue by the Company, upon receipt of the Second and Final Call Monies",
+    "doc_id": "106624411",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — the reappointment of Internal Auditor and Cost Auditor for the FY 2026-27.",
+    "doc_id": "106624453",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — the approval and adoption of Board Evaluation policy and amendment to Whistle Blower Policy.",
+    "doc_id": "106624499",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — the Special window for Transfer and Dematerialisation of shares",
+    "doc_id": "106656325",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — SOLARA: Dispatch of notices regarding the transfer of equity shares to the IEPF in respect of the unclaimed and unpaid dividend for the financial year 2018 19.",
+    "doc_id": "106677698",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — approval of Reminder-cum-Forfeiture Notice by the Rights Issue Committee members, to be issued to the partly paid shareholders",
+    "doc_id": "106685959",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — inter alia, to consider and approve the unaudited Standalone and Consolidated Financial Results for the quarter ended June 30, 2026, along with the Limited Review Report for the said period.",
+    "doc_id": "106707878",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — the Press release dated July 23, 2026 titled - Solara reports Strong Q1 27 Base business performance with continued Growth and Profitability",
+    "doc_id": "106707900",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — the appointment of Mr. Ajit Manocha as Chief Information Officer (CIO) and designated him as Senior Management Personnel (SMP) with effect from August 10, 2026.",
+    "doc_id": "106707920",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — Submission of Machine Readable copy of financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106709601",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — the update with respect to our intimation dated July 23, 2026, regarding appointment of Chief Information Officer (\"CIO\") and Senior Management Personnel (\"SMP\")",
+    "doc_id": "106731209",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — Conversion of partly paid-up Rights Equity Shares into fully paid-up equity shares in Conversion of partly paid-up Rights Equity Shares into fully paid-up equity shares in relation to the rights issue by the Company, upon receipt of the Call Monies, as applicable.",
+    "doc_id": "106749359",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Business Responsibility and Sustainability Report for the financial year 2025-26.",
+    "doc_id": "106756161",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — Intimation in connection with the receipt of Rectification Order.",
+    "doc_id": "106760428",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — Intimation to furnish valid PAN, KYC details and Nomination by shareholders holding physical shares",
+    "doc_id": "106796195",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — update on approval of Final Reminder cum Forfeiture Notice for payment of outstanding call money",
+    "doc_id": "106812743",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "General Updates — the ESG rating received from Crisil ESG Ratings & Analytics Limited.",
+    "doc_id": "106813669",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — inter alia, to consider and approve the unaudited Standalone and Consolidated Financial Results for the quarter and half year ended September 30, 2026, along with the Limited Review Report for the said period.",
+    "doc_id": "106819987",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Solara s Q2 FY27 revenue grows 33% to INR 4,178 Mn and EBITDA more than doubles to INR 769 Mn, its best quarter in five years\".",
+    "doc_id": "106819995",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Updates — 'Final Reminder-cum-Forfeiture Notice for the payment of outstanding call money to the holders of partly paid-up equity shares of the Company.'",
+    "doc_id": "106821305",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — conversion of partly paid-up Rights Equity Shares into fully paid-up equity shares in relation to the Rights Issue by the Company, upon receipt of the Call Monies, as applicable.",
+    "doc_id": "106880540",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Solara Active Pharma Sciences makes active pharmaceutical ingredients (APIs), the raw drug substances that formulation companies turn into finished medicines. It sells a basket of about 50 to 70 products, with roughly 15 to 20 of them making up about 75% of sales, mainly to customers in regulated markets (US, Europe and Japan), which provide about 78% of revenue. It reports two segments. The 'base business' (catalogue generic APIs, polymer APIs, ibuprofen derivatives and a very small CRAMS contract-research and manufacturing arm) had Q2 FY27 revenue of ₹327 crore, about 78% of the ₹418 crore total, at a 23.6% EBITDA margin. The commodity plain-ibuprofen business, made at a single-product plant in Puducherry, had Q2 revenue of ₹91 crore, about 22%, and was close to EBITDA breakeven. The related party Strides accounts for about 25% of sales on average.",
+  "new": [
+   {
+    "name": "Ibuprofen strategic review: sell the plant or convert it to a multiproduct facility",
+    "kind": "business_line",
+    "what": "The board appointed bankers to evaluate strategic options for the loss-making plain-ibuprofen business. The two options named are selling the facility to a buyer or converting the single-product Puducherry plant into a multiproduct plant that could also make intermediates for the company's own use. The decision has slipped from Q4 FY26 to H1 FY27 and now to about 12 weeks after the October 2026 call. The company has already sold idle ibuprofen equipment at Vizag, booking a ₹4.5 crore exceptional loss.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Review announced at the Q3 FY26 call (February 2026); bankers appointed by May 2026; outcome promised within 12 weeks of 16 October 2026",
+    "numbers": {
+     "revenue_cr": 91,
+     "revenue_period": "Q2 FY27 (ibuprofen segment)",
+     "share_of_sales_pct": 22,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We estimate that we will be able to close this in 12 weeks.",
+     "market": null
+    },
+    "numbers_note": "The 22% share is ₹91 crore divided by the ₹418 crore Q2 FY27 total. In July 2026 the company put capital deployed in ibuprofen at about ₹700 crore of debt and equity. The Vizag equipment sale produced a ₹45 million (₹4.5 crore) exceptional loss.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Ibuprofen is about 22% of current sales (₹91 crore of ₹418 crore in Q2 FY27). Depending on the outcome, it could be sold off, kept, or replaced by other products, and the documents give nothing to size what follows.",
+    "earnings_effect": "Ibuprofen ran an EBITDA loss of about 21% two quarters ago, and in July management guided to ₹10–15 crore of quarterly EBITDA loss. It was near breakeven in Q2 FY27 because of temporary market conditions. Exiting or repurposing it would remove a drag. However, management said recovering the full capital invested is 'slightly farfetched', so a write-down is possible.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One is repurposing the plant from being a single product dedicated facility into a multiproduct facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "And of course, the other option is the internal option of finding an appropriate buyer who can take the facility."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, expecting entire capital invested on ibuprofen business will be slightly farfetched."
+     }
+    ],
+    "watch": "The timeline has already slipped twice, and the outcome, including any loss on a capital base of about ₹700 crore, is still unknown."
+   },
+   {
+    "name": "Revived R&D pipeline: new DMF filings including valbenazine",
+    "kind": "product",
+    "what": "After about four years without a meaningful new product filing, the company has restarted R&D. It plans four to five DMF filings (US regulatory dossiers for APIs) a year. Two were filed in FY27 up to Q2, one of them for valbenazine, and three more are targeted by March 2027. Management says these products will not bring meaningful revenue until around FY29–FY30.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "R&D revived in late FY26; first DMF filed in the first week of April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This year, we believe that we can do five DMF filings.",
+     "market": null
+    },
+    "numbers_note": "The company stated R&D spend of about ₹25 crore a year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for any filed product. Management says revenue comes only around FY29–FY30, which is at or beyond the three-year horizon.",
+    "earnings_effect": "This is an investment phase of about ₹25 crore a year in R&D. Management targets new products with 'difficult chemistry' and higher margins, but gives no figures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year, we believe that we can do five DMF filings. We've done one last quarter. We've done one this quarter, and I'm hopeful that we can do three more by the end of this financial year."
+     },
+     {
+      "doc": "T3",
+      "quote": "But all this will start seeing impactful revenues and margins coming in around the FY29, FY30 timeframe."
+     }
+    ],
+    "watch": "The company previously spent about ₹200 crore over 4–5 years on R&D without a new filing, and filings still have to turn into approvals and commercial sales."
+   },
+   {
+    "name": "New geographies for existing APIs (Latin America/Brazil, South Korea, Middle East)",
+    "kind": "geography",
+    "what": "The company is selling its existing base-business products into markets where it was not present before. Management says part of the base business's roughly 24% year-on-year growth came from these markets. The Cuddalore and Mangalore plants cleared audits by ANVISA (Brazil's drug regulator) in 2026, and a Chief Commercial Officer was hired to open these markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "During FY26 ('over the last 1 year', per July 2026); ANVISA audits in May and August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are fairly confident of growing this business by at least 10% year-on-year (base business, not specific to new geographies)",
+     "market": null
+    },
+    "numbers_note": "No revenue is broken out for the new geographies.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for the new geographies. They are named only as one driver of base-business growth, which management expects to be at least 10% a year.",
+    "earnings_effect": "Management says incremental gross margin from new territories and volumes should 'flow significantly through to the EBITDA' because operating costs are roughly flat at about ₹120 crore a quarter.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So some of this particular growth has come because of incremental business what we could secure at different geographies where we were not earlier present."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our Mangalore facility successfully completed an ANVISA audit in August."
+     },
+     {
+      "doc": "T5",
+      "quote": "For example, there are good markets in Latin America, there are markets like South Korea, there are markets in Middle East."
+     }
+    ],
+    "watch": "There is no disclosure of how much these markets contribute, so it is hard to tell how durable this growth is."
+   },
+   {
+    "name": "Debottlenecking capacity for high-margin products",
+    "kind": "capacity",
+    "what": "Instead of building new plants, the company is spending on targeted fixes to lines that limit output of high-margin products, aiming to raise those lines' capacity by 20–30%. Of about ₹55 crore of committed FY27 capex, about ₹40 crore goes to debottlenecking. A similar ₹40–50 crore a year of capex is planned for FY28 and FY29. Management says the debottlenecking already contributed to the base business's growth.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Incremental capex started in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 40,
+     "target": "And we are looking to expand those lines capacity by 20%, 30%.",
+     "market": null
+    },
+    "numbers_note": "₹40 crore is the FY27 debottlenecking portion of about ₹55 crore of committed capex. Average utilisation across the three base-business sites is about 70%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue linked to the debottlenecked lines. They state only a 20–30% capacity rise on the affected lines and a payback target of 2–3 quarters.",
+    "earnings_effect": "This is aimed at high-margin products with a payback of 'within, say, 2 or 3 quarters max', so it should support higher EBITDA on a flat cost base.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "out of that INR40 crores is towards the kind of incremental debottlenecking capex, balance INR10 crores - INR15 crores is towards maintenance capex"
+     },
+     {
+      "doc": "T2",
+      "quote": "And we are looking to expand those lines capacity by 20%, 30%."
+     }
+    ],
+    "watch": "The paybacks and the volume gain are management claims, with no product-level figures disclosed."
+   },
+   {
+    "name": "New API supply for a OneSource finished product",
+    "kind": "customer_class",
+    "what": "The company is preparing to launch an API that goes into a finished product made by OneSource, a contract manufacturer. Launch depends on the product's approval, which is expected in FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed at the Q3 FY26 call (February 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "And that approval should come in the FY '27, our financial year time frame.",
+     "market": null
+    },
+    "numbers_note": "The company declined to give a revenue or margin figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to discuss the revenue opportunity for this specific product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And that approval should come in the FY '27, our financial year time frame. I think that's when the product launch will happen."
+     }
+    ],
+    "watch": "The launch depends on a regulatory approval that later calls did not mention."
+   },
+   {
+    "name": "CRAMS (contract research and manufacturing) and the Vizag plant repurposing",
+    "kind": "business_line",
+    "what": "CRAMS earns only about ₹10–12 crore a year. The plan to carve it out with the polymers business as a separate entity, and to retrofit the mothballed Vizag plant as a multipurpose and high-potency facility, has been put on hold pending the ibuprofen review. Vizag still costs ₹12–15 crore a year in fixed costs while idle.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Existing but subscale; Vizag mothballed since 2024",
+    "numbers": {
+     "revenue_cr": 11,
+     "revenue_period": "annual (stated as ₹10–12 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹11 crore is the midpoint of the stated ₹10–12 crore. The CRAMS plus polymers combination is about ₹100 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹10–12 crore a year against about ₹1,535 crore of trailing sales is under 1%. Management says it has no strong pipeline and that CRAMS is not the focus.",
+    "earnings_effect": "The idle Vizag plant costs ₹12–15 crore a year in fixed costs. No CRAMS margin is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "For example, our annual numbers from CRAMS are close to INR10 crores - INR12 crores, and we don't have that kind of a stronger pipeline to give you those kind of projections on this."
+     },
+     {
+      "doc": "T1",
+      "quote": "So CRAMS is happening in the background, but the focus today is on what we have on the plate today."
+     }
+    ],
+    "watch": "There is no committed plan or timeline for CRAMS or Vizag until the ibuprofen review concludes."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The West Asia crisis is causing raw material and solvent shortages and higher input prices. This led to intermittent production stoppages, and the base-business gross margin was about 3 points below its historical level because not all cost increases could be passed on.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We continue to face pricing pressures and raw material availability challenges, which led to intermittent production stoppages."
+   },
+   {
+    "condition": "Tight ibuprofen supply and customers accepting price increases lifted ibuprofen prices. This took the segment to near EBITDA breakeven in Q2 FY27, though management calls it temporary.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So it's a mix of better prices and some macroeconomic conditions that has helped us break even in this quarter, okay?"
+   },
+   {
+    "condition": "New Indian ibuprofen capacity has outrun demand, causing structural pricing pressure. Some Western producers are reported to be shutting plants.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "Given that with the advent of significant new capacities out of India and the demand for ibuprofen not catching up to the capacities that has been built, we have been facing significant headwinds on the ibuprofen business."
+   },
+   {
+    "condition": "Container shortages linked to the crisis delay shipments, stretching the time from billing to shipment and pushing up trade receivables.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And because of challenges with respect to container availability because of all this crisis, what's going on, all those shipments are actually not being able to move out by 30th of that particular month or something."
+   },
+   {
+    "condition": "New US tariffs have been announced, but their scope, including whether they cover APIs, is unclear.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There is no legal implementing framework, and we are still awaiting clarification on what the product scope is."
+   }
+  ],
+  "summary": "Solara is mainly a turnaround of an existing API business rather than a company with a big new line. The base business grew 37% year on year to ₹327 crore in Q2 FY27, driven by new geographies, debottlenecked capacity and about ₹25–30 crore of price pass-through across the company. The biggest pending change is the strategic review of plain ibuprofen, about 22% of sales and about ₹700 crore of deployed capital. The company will either sell the plant or convert it into a multiproduct facility, with a decision promised within about 12 weeks of 16 October 2026 after two earlier slips. Exiting or repurposing would remove a business that lost ₹10–15 crore a quarter, though its current breakeven rests on temporary crisis-driven pricing, and a capital write-down is possible. The genuinely new growth items are small or early. Five DMF filings are planned this year, including valbenazine, but management expects revenue only from FY29–FY30. A OneSource-linked API launch awaits approval, and CRAMS earns only about ₹10–12 crore a year, under 1% of the roughly ₹1,535 crore of trailing sales. No sizeable orders, order book or partnerships are disclosed. What remains unproven is whether margin gains last once West Asia input costs and ibuprofen prices normalise.",
+  "nothing_new_because": null
+ }
+}

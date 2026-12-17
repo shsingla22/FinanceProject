@@ -199,14 +199,17 @@ From the documents:
 - *call of 4 Nov 2026* — “What we have seen in the last couple of quarters on detergents is that actually you get the benefit of formalization of the industry because there is still a bit of the local formalization and hence, there is also a reasonable amount of movement from powders to liquids.”
 - *call of 11 Aug 2026* — “Arnab, it's likely to stay for another 4 to 5 months and towards the lag end of second half, it is likely to reduce.”
 
+**Across the industry** (Personal Care): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 11 Aug 2026 | MD & CEO: effective | Aasif Malbari takes over from Sudhir Sitapati (internal); Managing Director & Chief Executive Officer. resignation | 80 |
-| 11 Aug 2026 | CFO: effective | Vishal Kedia takes over from Aasif Malbari (internal); Interim Chief Financial Officer. moved to another role in the company or group | 25 |
+| 11 Aug 2026 | CFO: effective | Vishal Kedia takes over from Aasif Malbari (internal); Chief Financial Officer / Interim Chief Financial Officer. moved to another role in the company or group | 25 |
+| 8 Dec 2026 | CFO: announced, not yet effective | Suman Satyanath Hegde takes over from Vishal Kedia (external); Chief Financial Officer (CFO) and Key Managerial Personnel (KMP). interim holder replaced | 25 |
 
 From the filings: “This is to inform you that Mr. Sudhir Sitapati (DIN: 09197063), Managing Director & Chief Executive Officer of the Company, vide his email dated August 10, 2026, has tendered his resignation from directorship (Managing Director & Chief Executive Officer) of the Company, with effect from August 11, 2026.”
 
@@ -230,11 +233,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 44 | 1 × 32 + 0.3 × 30 + 0.15 × 22 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 80 | a new chief executive from inside |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **64** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **70** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **10** | 30% of the rating |
-| **Rating** | **38 — D** |  |
+| **Rating** | **41 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

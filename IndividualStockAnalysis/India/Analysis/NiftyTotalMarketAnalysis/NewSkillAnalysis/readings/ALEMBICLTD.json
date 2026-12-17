@@ -1,0 +1,226 @@
+{
+ "symbol": "ALEMBICLTD",
+ "stamp": "794a67b39e4be207727e7dc7a0ee9b7c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:53",
+ "usage": {
+  "input": 88403,
+  "output": 3842,
+  "seconds": 31
+ },
+ "cost_usd": 0.43045199999999995,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 213.0,
+   "sales_prev_ttm_cr": 224.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 30.0,
+   "sales_growth_latest_quarter": -0.4642857142857143,
+   "opm_pct": 17.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 1058
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Alembic Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435137",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Updated Contact Details of Key Managerial Personnel to determine materiality of an event or information and to make necessary disclosures to the stock exchanges'.",
+    "doc_id": "106485023",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Alembic Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532128",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Alembic Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629834",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106631854",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655866",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106695877",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Alembic Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736761",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Alembic Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850747",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Alembic Limited has two businesses. It develops residential and commercial real estate on its Alembic City campus in Vadodara, Gujarat, selling homes and leasing office space. It also makes active pharmaceutical ingredients (APIs, the bulk drugs used in medicines) and intermediates, much of it as job work for pharmaceutical companies. On a standalone basis for FY2025-26, revenue was ₹231.93 crore, of which real estate was ₹185.35 crore and API ₹46.59 crore. The company's sustainability report splits turnover as 79.91% real estate and 20.09% API manufacturing, with residential development at 55.95%, commercial leasing at 23.61% and API job work at 17.76%. Sales for the four quarters to September 2026 were ₹213 crore, against ₹224 crore in the four quarters before, and the latest quarter's sales of ₹30 crore were 46.4% lower than a year earlier.",
+  "new": [
+   {
+    "name": "New commercial office building on the Alembic City campus",
+    "kind": "capacity",
+    "what": "Construction of a new commercial office building began in FY2024-25 and finished during FY2025-26. About 90% of its leasable area is already covered by lease commitments. It adds to the company's leasing portfolio, which management names as a priority source of recurring income. It extends an existing activity rather than opening a new one.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Construction began in the previous year (FY2024-25) and finished in FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "expansion of leasing-led recurring income",
+     "market": null
+    },
+    "numbers_note": "The documents give no rental figure, leasable area or cost for this building. Leasing of commercial properties as a whole was 23.61% of standalone turnover in FY2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No rent, area or cost is stated for the new building, so its addition to sales of about ₹213 crore cannot be sized. The only related figure is that leasing as a whole was 23.61% of standalone turnover.",
+    "earnings_effect": "Not stated. Management describes leasing only as recurring income.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The new commercial office building, construction of which had commenced in the previous year, was completed during this financial year, with approximately 90% of the leasable area covered by lease commitments."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company’s Real Estate Business remains guided by calibrated execution, selective development and the expansion of leasing-led recurring income."
+     }
+    ],
+    "watch": "Lease commitments still have to turn into rent actually received, and sales fell 46.4% year on year in the latest quarter."
+   },
+   {
+    "name": "Park Crescent residential project",
+    "kind": "product",
+    "what": "Park Crescent is a residential project of 3 BHK and 4 BHK apartments in Vadodara, launched in FY2024-25. It replaces sold-out projects: VEDA-II and The Gardens both reached full sales during FY2025-26. It is a new project of the kind the company already builds, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched in FY2024-25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no sales, bookings or project value for Park Crescent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is stated. Residential development as a whole was 55.95% of standalone turnover in FY2025-26.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Park Crescent, the Company’s residential project comprising 3 BHK and 4 BHK configurations and launched in the previous year, continued to receive encouraging response from homebuyers."
+     }
+    ],
+    "watch": "With two projects sold out and residential demand weakening at the end of the year, sales may depend on how fast Park Crescent sells."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Residential demand fell towards the end of FY2025-26 because of several external factors.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, towards the end of the financial year, multiple external factors led to a drop in overall demand."
+   },
+   {
+    "condition": "Tier II housing markets face affordability pressure, with sales and launches slowing.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "housing sales and launches moderating across several Tier II cities as rising prices and shrinking affordable supply affected volumes."
+   },
+   {
+    "condition": "Residential demand is shifting towards premium and higher-value homes, which matches the company's duplex, villa and 3/4 BHK products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In the residential segment, demand continued to display resilience, with a notable shift towards premium and higher-value housing."
+   },
+   {
+    "condition": "The API business is held back by a narrow product range, strong competition in several molecules, dependence on a few customers and a small low-margin job-work segment.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The API manufacturing business continued to operate in limited space due to constraints of a limited product portfolio, continued competitive intensity in several molecules and customer concentration, while the scale of the low-margin job-work segment remained subdued."
+   }
+  ],
+  "summary": "Very little is truly new at Alembic Limited. It remains a Vadodara real estate developer with a small API business on the side. The changes in the documents are more of the same: a new office building was finished with about 90% of its space committed to tenants, and the Park Crescent apartment project, launched in FY2024-25, is still selling. The documents give no revenue, rent or cost for either, so neither can be sized against sales of about ₹213 crore for the four quarters to September 2026. Management says it wants more leasing income, but it gives no margin effect for these projects. Against this, residential demand fell at the end of FY2025-26 and Tier II housing faces affordability pressure. Management calls the API business's long-term outlook uncertain. The latest quarter's sales fell 46.4% year on year to ₹30 crore, and the documents provided do not explain why. The documents contain no call transcripts, investor presentations, order wins or new partnerships.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,769 @@
+{
+ "symbol": "PATELENG",
+ "stamp": "37991b075c023d05f62bd776d6fb86dd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:52:11",
+ "usage": {
+  "input": 121123,
+  "output": 13653,
+  "seconds": 107
+ },
+ "cost_usd": 0.757552,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5152.0,
+   "sales_prev_ttm_cr": 5259.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1211.0,
+   "sales_growth_latest_quarter": 0.002483443708609201,
+   "opm_pct": 12.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1057
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857380",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746736",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630998",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541256",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449739",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847923",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734630",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441539",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press release on performance for the quarter ended Sept 30, 2025\".",
+    "doc_id": "106441553",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Patel Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441674",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106455114",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Rights Issue — Patel Engineering Limited has informed the Exchange that Board of Directors at its meeting held on November 28, 2025, has decided to issue equity shares on rights basis in the ratio of 147765820 : 844376117, i.e 147765820 Equity Shares for every 844376117 Equity Shares held. Issue Price is 27 per share.",
+    "doc_id": "106457127",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Outcome of the Allotment Committee of Board of Directors'.",
+    "doc_id": "106457130",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Intimation of International Securities Identification Number (ISIN) for the rights entitlements to be credited for the purpose of Rights Issue. Regulation 42 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106458369",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Submission of Letter of Offer for Rights Issue of Fully Paid-up Equity Shares of Patel Engineering Limited '.",
+    "doc_id": "106459069",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Submission of Revised Letter of Offer for Rights Issue of Fully Paid-up Equity Shares of Patel Engineering Limited (the Company ). '.",
+    "doc_id": "106459988",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Press Release for signing of MOU with government of Arunachal Pradesh '.",
+    "doc_id": "106471220",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Patel Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535405",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Press Release on performance of Company for quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106535435",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542401",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Patel Engineering in joint venture has been declared lowest bidder (L1) for an irrigation project of Rs. 133.25 crore from Maharashtra Krishna Valley Development Corporation. Patel Engineering share in the contract is Rs. 67.96 crore'.",
+    "doc_id": "106542458",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Appointment of Ms. Sudha Pravin Navandar (DIN: 02804964) as an Additional (Independent) Director of Company",
+    "doc_id": "106558596",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Press Release Letter of Acceptance ( LOA ) received for construction of Renukaji Dam Project (PKG1) of Rs. 910.08 crores from HPPCL Ltd'.",
+    "doc_id": "106561253",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Press Release - Patel Engineering has received theLetter of Award (LOA) from Dorjilung Hydro Power Limited for the BTN/INR 230.70 Crore preconstructionworks of 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan'.",
+    "doc_id": "106562242",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Cessation — Cessation of Ms. Sunanda Rajendran as Non- Executive Independent Director of the company w.e.f. March 23, 2026.",
+    "doc_id": "106564304",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589875",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Cessation — Cessation of Mr. Ashwin Parmar as Non- Executive Independent Director of the company w.e.f. April 19, 2026.",
+    "doc_id": "106592948",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Press Release PATEL ENGINEERING HAS BEEN DECLARED LOWEST BIDDER (L1) BY SJVN LOWER ARUN POWER DEVELOPMENT COMPANY (P) LTD. (SLPDC) FOR PACKAGE 2 OF THE 669 MW LOWER ARUN HYDROPOWER PROJECT IN NEPAL VALUED AT &#8377; 1,593.08 CRORES.\".",
+    "doc_id": "106597844",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Patel Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622365",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press release on the financial performance for the year ended March 31, 2026\".",
+    "doc_id": "106622383",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106622557",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641908",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644018",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Press release for revision of credit rating \".",
+    "doc_id": "106653622",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Press Release Letter of Acceptance ( LOA ) received for Rs. 126.37 crore for Tasgaon Lift Irrigation Scheme in Maharashtra.'.",
+    "doc_id": "106663369",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Company s Samardung Tunnel project incident update'.",
+    "doc_id": "106704744",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Company s Samardung Tunnel (Teesta VI) project incident update-Rescue OperationsConcluded'.",
+    "doc_id": "106708285",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Patel Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734289",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — Press Release on the performance for the quarter ended June 30, 2026",
+    "doc_id": "106734324",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Utilisation of Funds — Utilisation of Funds raised through Rights Issue",
+    "doc_id": "106734730",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.for the FY 2025-26",
+    "doc_id": "106754472",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — the successful completion of disinvestment of 32% in ACP Tollways Private Limited",
+    "doc_id": "106760556",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106838416",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106840384",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Patel Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846952",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release \".",
+    "doc_id": "106846983",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106871625",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Patel Engineering has been declared Lowest Bidder (L1) For Rs. 1,441.04 Crore -Gongri Hydro Power Project (144 Mw) In Arunachal Pradesh.\".",
+    "doc_id": "106871638",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 02, 2026.",
+    "doc_id": "106876563",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Patel Engineering has been declared Lowest Bidder (L1) by Dorjilung Hydro Power Limited (DHPL) for three Civil Packages of 1,125 MW Dorjilung Hydropower Project in Bhutan, aggregating Nu/INR &#8377; 4,534 Crore. \".",
+    "doc_id": "106884352",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106884353",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release (Revised) — a revised press release dated December 11, 2026, titled \"Patel Engineering emerges as Lowest Bidder (L1) for three Civil Packages of 1,125 MW Dorjilung Hydropower Project in Bhutan, aggregating Nu/INR &#8377; 4,534 Crore.\".",
+    "doc_id": "106885106",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts.",
+    "doc_id": "106885115",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Patel Engineering is an engineering, procurement and construction contractor that builds dams, hydropower plants, tunnels, irrigation systems and some roads and urban works. Its customers are mainly central government companies, state governments and agencies in Bhutan and Nepal. Central government and PSU clients make up ₹8,453 crore of the ₹13,546 crore order book. In Q2 FY27, standalone revenue came 71% from hydropower, 14% from irrigation, 11% from tunnelling and 4% from roads, urban infrastructure and others. Sales for the four quarters to September 2026 were ₹5,152 crore, almost flat on the year before, with an operating margin of about 12-13%.",
+  "new": [
+   {
+    "name": "Dorjilung hydropower project in Bhutan (entry into Bhutan)",
+    "kind": "geography",
+    "what": "In March 2026 the company won its first Bhutan contract, ₹230.70 crore of pre-construction works for the 1,125 MW Dorjilung hydropower project, and work has started. In December 2026 it emerged as lowest bidder for the three main civil and hydro-mechanical packages of the same project, together worth ₹4,534 crore. The company is only L1 at the financial bid opening, so this is not yet an award. If awarded, this one win would be worth about a third of today's order book and close to a year of the company's sales.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Letter of Award for pre-construction works on 2026-03-20; L1 on the main packages on 2026-12-10/11",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 213.6,
+     "order_value_cr": 4534,
+     "capex_cr": null,
+     "target": null,
+     "market": "Nepal and Bhutan have an untapped hydropower potential exceeding 70,000 megawatts (T3)"
+    },
+    "numbers_note": "The Bhutan order book of INR 2,136 Mn (₹213.6 crore) at 30 Sep 2026 is from P1. The ₹4,534 crore excludes taxes, is L1 status only and is not in that order book. The ₹230.70 crore pre-construction package is a separate, earlier award.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹4,534 crore is about 88% of trailing sales of ₹5,152 crore. Management says hydro projects generally run about 5 years, so execution would be roughly ₹900 crore a year, about 17% of current sales, once the work is mobilised.",
+    "earnings_effect": "No margin is stated for this project. Management says hydro has traditionally carried margins 100-200 basis points better than other segments, and that the first year of a new hydro project is mostly mobilisation with low execution.",
+    "evidence": [
+     {
+      "doc": "F045",
+      "quote": "Patel Engineering Limited (PEL) emerged as the lowest bidder (L1) at the financial bid opening for three main civil and hydro-mechanical packages of the 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan: DCP-I, DCP-II and DCP-III."
+     },
+     {
+      "doc": "T3",
+      "quote": "This project is strategically important for us because it further strengthens our international hydropower credentials and enables us to put our footprints in Bhutan, where substantial hydropower development opportunities are expected in coming years."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Bhutan also, work has commenced at the Dorjilung Hydropower Project, further strengthening our presence in the region and creating opportunities for participation in the larger packages of the project."
+     }
+    ],
+    "watch": "The company has only emerged as L1 at bid opening (it corrected 'declared' to 'emerged'), so the formal award, the timing of mobilisation and the project's margin are all unconfirmed."
+   },
+   {
+    "name": "Gongri 144 MW hydropower project on a BOOT basis (own power asset)",
+    "kind": "business_line",
+    "what": "The company signed an MoU with the Government of Arunachal Pradesh to restore and develop the previously terminated 144 MW Gongri hydropower project. It will own and operate the plant under a build-own-operate-transfer model and sell the power. Its wholly owned subsidiary Dirang Energy has named the company L1 for the construction work, worth ₹1,441.04 crore including GST. This takes the company from pure contracting into owning a power-generating asset, a model it ran into problems with in the past.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU signed 2025-12-18; EPC L1 from its own subsidiary on 2026-11-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1441.04,
+     "capex_cr": null,
+     "target": "After completing the project, we expect to get a revenue of around INR300 crores per annum",
+     "market": null
+    },
+    "numbers_note": "The EPC value includes GST and is awarded by a wholly owned subsidiary. The documents do not say how this EPC revenue will be treated on consolidation. Power revenue of about ₹300 crore a year starts only after about 4 years of construction.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹1,441 crore of EPC work over the stated 4-year construction period is about ₹360 crore a year, roughly 7% of ₹5,152 crore. The ₹300 crore a year of expected power revenue after completion would be about 6% of current sales. Both depend on how consolidation is treated, which is not stated.",
+    "earnings_effect": "The company is in an investment phase and says 'funding may be required'. After completion it is aiming for a cost-plus power purchase agreement so that 'our cost gets covered and we get reasonable margin'; 12% of the power goes free to the state.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "the Company has been declared as the successful lowest bidder (L1) by Dirang Energy Private Limited (DEPL), Its wholly owned subsidiary, for the execution of the 144 MW (2 X 72 MW) Gongri Hydro Electric Project in West Kameng Distrct, Arunachal Pradesh"
+     },
+     {
+      "doc": "T4",
+      "quote": "It is a BOOT project, so 4 years of construction, and then there will be a sale of power."
+     },
+     {
+      "doc": "T4",
+      "quote": "After completing the project, we expect to get a revenue of around INR300 crores per annum"
+     }
+    ],
+    "watch": "The power purchase agreement and tariff are not yet signed, funding is not settled, and the company previously had problems with owned assets (it impaired about ₹56 crore of hydro subsidiaries in Q4 FY26)."
+   },
+   {
+    "name": "Coal excavation and transport for South Eastern Coalfields",
+    "kind": "business_line",
+    "what": "The company received two letters of intent, worth ₹798.19 crore in total, to excavate and transport coal at the Jhiria West mine in Chhattisgarh for South Eastern Coalfields. Management called this an exploration of new opportunities; an analyst noted it is the first time the company has taken such mining work. The contract is small and runs over 7-8 years.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LOIs received 2025-11-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 798.19,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value excludes taxes. The LOIs were issued by Saidax Engineers and Infrastructures Pvt Ltd for an SECL mine.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹798 crore spread over the stated 7-8 years is about ₹100-115 crore a year, roughly 2% of ₹5,152 crore of sales.",
+    "earnings_effect": "Lower margin: management says this work earns 100-150 basis points less than the company's blended margin of about 13%.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "the total project value aggregating to ₹ 798.19 crores (excluding taxes)."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we are trying to explore new opportunities and we got this project. And this is a small project actually, it will take seven, eight years."
+     },
+     {
+      "doc": "T4",
+      "quote": "So yes, the margins in this is 100, 150 basis points lower than that, but that is a small project, around INR800 crores."
+     }
+    ],
+    "watch": "This is lower-margin work, and the documents give no sign of further mining wins beyond this single contract."
+   },
+   {
+    "name": "Pumped storage projects, including private developers",
+    "kind": "customer_class",
+    "what": "The company is bidding for pumped storage projects, including for private developers, and calls this an emerging segment. It already has the 500 MW Kundah pumped storage project in its hydro portfolio. In November 2025 pumped storage made up about 10% of bids under evaluation. No new pumped storage award is reported.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Bidding referred to from FY26; private pumped storage bids mentioned in the Nov 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Government roadmap for 100 gigawatts of pump storage capacity by 2035 (T2)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No pumped storage order or revenue is stated. The only figure is about 10% of the ₹34,000 crore of bids under evaluation in November 2025.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In addition to this, we have also participated in bidding for private pumped storage projects, an emerging segment which we believe offers significant long-term opportunities."
+     },
+     {
+      "doc": "T5",
+      "quote": "Out of 34,000, pump hydro storage is around 10%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, the government has set out an ambitious roadmap for 100 gigawatts of Pump Storage capacity by 2035, which we believe can create a sizable multi-year opportunity for EPC players with relevant capabilities."
+     }
+    ],
+    "watch": "No pumped storage contract has been won yet, and bid outcomes and timing are uncertain."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-11",
+    "what": "L1 for three main civil and hydro-mechanical packages (DCP-I, II, III) of the 1,125 MW Dorjilung hydropower project in Bhutan",
+    "customer": "Dorjilung Hydro Power Limited (JV of Druk Green Power and Tata Power)",
+    "value_cr": 4534,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "Patel Engineering Limited (PEL) emerged as the lowest bidder (L1) at the financial bid opening for three main civil and hydro-mechanical packages of the 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan: DCP-I, DCP-II and DCP-III."
+   },
+   {
+    "date": "2026-04-23",
+    "what": "L1 for Package 2 of the 669 MW Lower Arun hydropower project in Nepal",
+    "customer": "SJVN Lower Arun Power Development Company (P) Ltd.",
+    "value_cr": 1593.08,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "Patel Engineering Limited has been declared lowest Bidder (L1) for a ₹ 1,593.08 crore contract for Package 2 of the 669 MW Lower Arun Hydropower Project in Nepal by SJVN Lower Arun Power Development Company (P) Ltd."
+   },
+   {
+    "date": "2026-11-26",
+    "what": "L1 for construction of the 144 MW Gongri hydropower project (BOOT project of its own subsidiary), value including GST",
+    "customer": "Dirang Energy Private Limited (wholly owned subsidiary)",
+    "value_cr": 1441.04,
+    "new_segment": true,
+    "doc": "F040",
+    "quote": "the Company has been declared as the successful lowest bidder (L1) by Dirang Energy Private Limited (DEPL), Its wholly owned subsidiary, for the execution of the 144 MW (2 X 72 MW) Gongri Hydro Electric Project in West Kameng Distrct, Arunachal Pradesh"
+   },
+   {
+    "date": null,
+    "what": "Kondhane Dam water supply project in Maharashtra, secured during FY26",
+    "customer": "CIDCO",
+    "value_cr": 1300,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "The largest order secured was the around INR 1,300 crore Kondhane Dam project from CIDCO in Maharashtra to improve the water supply in the region."
+   },
+   {
+    "date": "2026-03-19",
+    "what": "Letter of Award for Renukaji Dam Project Package-1, value including GST",
+    "customer": "Himachal Pradesh Power Corporation Limited",
+    "value_cr": 910.08,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "Patel Engineering Limited (“Company” or “PEL”), a Mumbai-based infrastructure company, is pleased to announce that it has received the Letter of Award (LoA) from Himachal Pradesh Power Corporation Limited (HPPCL) for the prestigious Renuka Ji Dam Project (Package-1), valued at Rs. 910.08 crores including GST."
+   },
+   {
+    "date": "2025-11-26",
+    "what": "Two LOIs for coal excavation and transportation at Jhiria West OCP for South Eastern Coalfields",
+    "customer": "Saidax Engineers and Infrastructures Pvt Ltd (principal: South Eastern Coalfields Limited)",
+    "value_cr": 798.19,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "the total project value aggregating to ₹ 798.19 crores (excluding taxes)."
+   },
+   {
+    "date": null,
+    "what": "HEO 240 MW hydropower project, secured during FY26",
+    "customer": "NEEPCO",
+    "value_cr": 700,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In the hydropower segment, we secured around INR 700 crore HEO hydropower project from NEEPCO."
+   },
+   {
+    "date": "2026-03-20",
+    "what": "Package I pre-construction works of the 1,125 MW Dorjilung hydropower project in Bhutan",
+    "customer": "Dorjilung Hydro Power Limited",
+    "value_cr": 230.7,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "for a BTN/INR 230.70 crore (excluding taxes) contract for Package I: PreConstruction Works of the prestigious 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan."
+   },
+   {
+    "date": "2026-06-15",
+    "what": "LOA for Tasgaon Lift Irrigation Scheme in Maharashtra, in joint venture (company share stated as ₹67.96 crore at the L1 stage)",
+    "customer": "Maharashtra Krishna Valley Development Corporation",
+    "value_cr": 126.37,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "Letter of Acceptance (“LOA”) received for Rs. 126.37 crore for Tasgaon Lift Irrigation Scheme in Maharashtra."
+   }
+  ],
+  "order_book": {
+   "value_cr": 13546,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Moving to our order book, as of September 30, 2026, our order book stood at INR 13,546 crores, providing a strong foundation for revenue visibility in the coming quarters."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-18",
+    "kind": "mou",
+    "with": "Government of Arunachal Pradesh",
+    "what": "MoU for restoration and development of the 144 MW Gongri hydropower project under the state's policy for reviving terminated projects",
+    "opens": "Ownership of a power-generating asset under a BOOT model, with power sales after construction",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "the Company has signed a Memorandum of Understanding (MoU) with Government of Arunachal Pradesh for the restoration and development of 144 MW Gongri Hydropower Project in West Kameng District, Arunachal Pradesh."
+   },
+   {
+    "date": "2026-02-23",
+    "kind": "joint_venture",
+    "with": "Unnamed JV partners",
+    "what": "Joint venture bid for the Tasgaon lift irrigation contract; the company's share is ₹67.96 crore",
+    "opens": "Nothing new; this is irrigation work in the normal course",
+    "value_cr": 67.96,
+    "doc": "F014",
+    "quote": "along with its JV partners, as Lowest Bidder (L1) for a Rs. 133.25 crore contract for the works involving construction of head works"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A large government hydropower pipeline is coming up for bidding: the company has bid about ₹30,000 crore and sees ₹50,000 crore more within 12 months",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Looking ahead, we see another INR 50,000 crores worth of projects expected to come up for bidding over the next 12 months."
+   },
+   {
+    "condition": "No hydropower contracts have been awarded across the industry in the last six months, which has held back the company's order intake",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Hydropower projects are concerned, nothing has come in the last six months."
+   },
+   {
+    "condition": "Competition has risen; a ₹15,000-16,000 crore hydro project (Dibang) went to an aggressive new bidder, and management no longer expects margins to rise",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "See, Viraj, I cannot confirm on that because the competition and, etc., has increased."
+   },
+   {
+    "condition": "Clearances must now be obtained before projects start, and pending forest clearances have delayed new projects, which led to a cut in FY27 growth guidance to 7-8%",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "See, because primarily, because commencement of certain new projects has been delayed due to pending forest clearances."
+   },
+   {
+    "condition": "China has restricted exports of tunnel boring machines; the company owns four and says German makers are an alternative",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, we are open for all and we hope that China restrictions will be lifted very soon."
+   }
+  ],
+  "summary": "Most of Patel Engineering is unchanged: it remains a hydropower-led construction contractor whose sales have been flat at about ₹5,100-5,200 crore. FY27 growth guidance has been cut from 10% to 7-8%, and its order book has shrunk to ₹13,546 crore after only ₹64.5 crore of order intake in H1 FY27. The biggest new development is Bhutan. After a small ₹230.70 crore first contract, the company emerged as L1 in December 2026 for ₹4,534 crore of Dorjilung packages. If awarded, that is about a third of the order book, and at roughly ₹900 crore a year over a five-year build it could reach about 17% of sales. The second is Gongri, a 144 MW plant the company will own under a build-own-operate-transfer model. It carries ₹1,441 crore of construction work through its own subsidiary and a stated ₹300 crore a year of power revenue after about four years, but funding and the power purchase agreement are not settled. A ₹798 crore coal excavation contract is the company's first mining work; it is small at about 2% of sales a year and earns a lower margin. Pumped storage bidding, including for private developers, has produced no award yet. Most of this is still unproven: the Dorjilung and Gongri wins are L1 positions rather than signed awards, and the documents give no margin for them. The July 2026 tunnel accident that killed 25 workers at the Samardung site is a separate execution risk.",
+  "nothing_new_because": null
+ }
+}

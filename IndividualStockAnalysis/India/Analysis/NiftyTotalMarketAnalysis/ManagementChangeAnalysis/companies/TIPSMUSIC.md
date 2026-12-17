@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## TIPSMUSIC — Tips Music Ltd.
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | **Chief Executive Officer (Key Managerial Personnel)** | Hari Nair (resignation; last day 2026-04-30) | — not named | seat vacant — no successor named | 2026-03-10 |
 
-- **Why Hari Nair is leaving, in the filing's words:** “has tendered his resignation with effect from the close of business hours of April 30, 2026, in order to pursue new opportunities”
-- In the documents: “Hari Nair, Chief Executive Officer (Key Managerial Pers onnel) has tendered his resignation with effect from the close of business hours of April 30, 2026, in order to pursue new opportunities.” — [2026-03-10 Resignation](https://nsearchives.nseindia.com/corporate/TIPSINDLTD_10032026164201_TIPSMUSICCEOResignationP.pdf)
+- **Why Hari Nair is leaving, in the filing's words:** “Mr. Hari Nair has resigned from the position of Chief Executive Officer of the Company to pursue new opportunities.”
+- In the documents: “Tips Music Limited (BSE: 532375, NSE: TIPSMUSIC) announced today that Chief Executive Officer Mr. Hari Nair will be stepping down from his role effective April 30, 2026.” — [2026-03-10 Resignation](https://nsearchives.nseindia.com/corporate/TIPSINDLTD_10032026164201_TIPSMUSICCEOResignationP.pdf)
 
 *All 1 filing(s) read for the seats:* [2026-03-10 Resignation](https://nsearchives.nseindia.com/corporate/TIPSINDLTD_10032026164201_TIPSMUSICCEOResignationP.pdf)
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/TIPSMUSIC.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹499.35 on 2026-03-09 (the close before) → ₹777.75 on 2026-11-26: **+55.8%**; Nifty 500 +9.2% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Hari Nair** — Chief Executive Officer (Key Managerial Personnel), in the seat since FY2024 per the annual reports on file.
@@ -61,17 +59,7 @@ No successor or new owner is named yet.
 
 ### 5. On the calls
 
-6 passage(s) from 4 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
-
-#### Oct 2025 — about the seat
-
-**From the prepared remarks**
-
-> **Ayushi Gupta:** Thank you. Good evening, ladies and gentlemen. I welcome you to the Q2 and H1 FY '26 Earnings Conference Call for Tips Music Limited. To discuss this quarter's performance, we have from the management, Mr. Kumar Taurani, Chairman and Managing Director; Mr. Girish Taurani, Executive Director; Mr. Hari Nair, Chief Executive Officer; and Mr. Sushant Dalmia, Chief Financial Officer. Before we proceed with the call, I would like to mention that some of the statements made in today's call may be forward-looking in nature and may involve risks and uncertainties. For more detail, kindly refer to the investor presentation and other filings that can be found on the company's website. Over to you, sir.
-
-**From the prepared remarks**
-
-> **Kumar Taurani:** Yes. Good evening, everyone, and welcome to the Q2 and H1 Financial Year 2026 Earnings Call of Tips Music Limited. Thank you all for taking the time to join us today. Before we begin, I would like to extend my warm wishes to everyone for a joyous and prosperous Diwali in advance. Despite the challenging industry environment, the company's revenue grew by 15% in the first half year of financial year 2026. Over the longer term, we expect a strong business momentum supported by sustained paid subscriber growth, beginning of ad revenue sharing from short-form content platforms and robust expansion in the public performance segment. We will pursue a disciplined and selective content acquisition strategy, ensuring each investment meets our payback and return threshold. I am also pleased to share that the Board of Directors has cleared a second interim dividend INR4 per share for the financial year 2026. With that, I would now like to hand over the call to our CEO, Mr. Hari Nair, who will provide more insights.
+4 passage(s) from 3 call(s) in the window, oldest first — each question with every answer to it, as the transcript prints it.
 
 #### Jan 2026 — about the seat
 

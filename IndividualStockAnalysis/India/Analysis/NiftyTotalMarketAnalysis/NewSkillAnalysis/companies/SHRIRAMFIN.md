@@ -140,18 +140,13 @@ From the documents:
 - *call of 27 Oct 2026* — “This increase is mainly due to higher fuel and food prices, which rose amid West Asia war-driven supply disruption and delay in seasonal rains.”
 - *call of 27 Oct 2026* — “However, given current state of affair, the income may come down by 50% of what it is now.”
 
-**Across the industry** (Non Banking Financial Company (NBFC)): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Non Banking Financial Company (NBFC)): of the 26 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
-| Announced | What | The change | Counts |
-|---|---|---|---:|
-| 31 Oct 2025 | MD & CEO: effective | Parag Sharma takes over from Y. S. Chakravarti (internal); Managing Director & Chief Executive Officer. end of term | 80 |
-| 31 Oct 2025 | CFO: effective | Sunder Subramanian takes over from Parag Sharma (internal); Joint Managing Director & Chief Financial Officer. moved to another role in the company or group | 25 |
-
-From the filings: “Re-designation of Mr. Parag Sharma, Managing Director & CFO of the Company as Managing Director & Chief Executive Officer with effect from December 5, 2025”
+No change of owner, chief executive or chief financial officer in that window.
 
 ## A newer company
 
@@ -170,12 +165,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 99 | 1 × 72 + 0.3 × 72 + 0.15 × 35 (each: the size it can reach × its stage × how new it is) |
-| 1b. A new management | 80 | a new chief executive from inside |
+| 1b. A new management | 0 | none found |
 | 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **97** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **1. Something new** | **85** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **53 — C** |  |
+| **Rating** | **47 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

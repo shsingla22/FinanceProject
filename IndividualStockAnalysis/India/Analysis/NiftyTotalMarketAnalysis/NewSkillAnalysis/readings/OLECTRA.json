@@ -1,0 +1,394 @@
+{
+ "symbol": "OLECTRA",
+ "stamp": "3dfde48b5aba746d8670b77dafef82fb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:05:21",
+ "usage": {
+  "input": 30396,
+  "output": 5643,
+  "seconds": 46
+ },
+ "cost_usd": 0.23444399999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2572.0,
+   "sales_prev_ttm_cr": 1968.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 687.0,
+   "sales_growth_latest_quarter": 0.04566210045662111,
+   "opm_pct": 13.0,
+   "industry": "Passenger Cars & Utility Vehicles",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 583
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864944",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752853",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655698",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527622",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449789",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106856730",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-17",
+    "title": "Investor presentation",
+    "doc_id": "106746914",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 19, 2025.",
+    "doc_id": "106449761",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106464051",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106471367",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106485350",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Olectra Greentech Limited has submitted to the Exchange, the Un-Audited financial results for the period ended December 31, 2025.",
+    "doc_id": "106516192",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — change in Management-appointment of senior management personnel.",
+    "doc_id": "106522149",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management-appointment of senior management personnel.",
+    "doc_id": "106524182",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106542377",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Management — resignation of senior management personnel (SMP) of the company",
+    "doc_id": "106549029",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — status of Dispute with M.L.R. Motors Limited",
+    "doc_id": "106552142",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Change in Management — appointment of senior management personnel of the company.",
+    "doc_id": "106562531",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Olectra Greentech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647873",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106701771",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Olectra Greentech Limited has submitted to the Exchange, the unaudited financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742842",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 13, 2026.",
+    "doc_id": "106742889",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106762944",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Intimation of Book Closure'.",
+    "doc_id": "106763010",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Appointment — Appointment of Mr Surender Nath as Chief Operating Officer for the Energy Division of the Company w.e.f. October 15, 2026.",
+    "doc_id": "106818824",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Outcome of Board Meeting — Olectra Greentech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106853493",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "General Updates — sale of entire stake in associate company",
+    "doc_id": "106853526",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Olectra Greentech makes electric buses, sold largely to State Transport Undertakings and in large public e-bus procurement programmes. It also makes composite polymer insulators, and it describes itself as the largest maker of both in India. Its Mobility Division (electric buses and e-tippers) brought in ₹589 crore of ₹687 crore consolidated revenue in the September 2026 quarter, about 86%. Its Energy (insulator) Division brought in ₹98 crore, about 14%, and the split was similar for the half-year (₹1,084 crore and ₹179 crore of ₹1,263 crore). FY26 revenue was ₹2,312 crore, and the company sold 1,280 electric vehicles in FY26.",
+  "new": [
+   {
+    "name": "Greenfield EV manufacturing facility, Phase I (Seetharampur, Telangana)",
+    "kind": "capacity",
+    "what": "The company built a new greenfield electric-vehicle plant on 150 acres in Telangana. It declared 31 December 2025 as the plant's commercial operation date, with a Phase-I capacity of 2,500 buses a year per shift, which is half of the planned 5,000. The documents give no Phase-II date. This matters because Phase-I capacity alone is about twice the 1,280 vehicles sold in FY26, so the plant lifts the ceiling on the company's main business, which is about 86% of sales.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial Operation Date declared as 31 December 2025 (filing of 1 January 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 159.1,
+     "target": "Phase-I capacity of 2,500 buses per annum, representing 50% of the planned per shift annual capacity of 5,000 buses per annum",
+     "market": null
+    },
+    "numbers_note": "The capex figure is company-wide FY26 purchase of property, plant and equipment (₹15,910.14 lakh in the P2 cash flow). It is not stated as spending on this plant alone. Property, plant and equipment rose from ₹340.8 crore (Mar-2025) to ₹605.0 crore (Sep-2026).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The plant is where the Mobility Division builds its vehicles, and that division is about 86% of sales (₹1,084 crore of ₹1,263 crore in H1 FY27). Phase-I capacity of 2,500 buses a year compares with 1,280 vehicles sold in FY26. The plant is therefore not a separate business: its output underlies most of the company's sales.",
+    "earnings_effect": "The documents do not describe the plant's margin effect. The reported figures show heavier fixed costs as capacity came on stream: in H1 FY27, depreciation was ₹29.7 crore against ₹20.9 crore a year earlier, and finance costs were ₹45.6 crore against ₹25.8 crore. As a result, H1 profit before tax rose only 5% while revenue rose 26%.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "the Company has declared 31 st December, 2025 as the Commercial Operation Date (COD) for its Greenfield Electric Vehicle (EV) Manufacturing Facility situated at Seetharampur, Hyderabad, Telangana"
+     },
+     {
+      "doc": "F004",
+      "quote": "This Phase-I capacity achievement of 2,500 buses Per Annum represent 50% of the planned per shift annual capacity of 5,000 buses Per Annum."
+     },
+     {
+      "doc": "P1",
+      "quote": "Established a state-of-the-art greenfield electric vehicle manufacturing facility across 150 Acres in Telangana"
+     }
+    ],
+    "watch": "Revenue growth slowed to 4.6% in the September 2026 quarter, so it is unproven that orders will be delivered fast enough to fill the new capacity and cover the higher depreciation and interest."
+   },
+   {
+    "name": "Electric tippers (electric trucks)",
+    "kind": "product",
+    "what": "The company says it developed India's first electric tipper, and its vehicle sales counts include e-tippers. It names electric trucks, alongside buses, as a demand it is placed to capture. This takes it from buses into goods vehicles, but the documents give no separate revenue, volume or order figure.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "E-tipper sales are folded into the total of electric vehicles sold (1,280 in FY26) and into Mobility Division revenue. No figure is given that would size them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "^ Includes sales of E Tippers"
+     },
+     {
+      "doc": "P1",
+      "quote": "Olectra is well placed to capture India's fast-growing demand for electric buses and trucks."
+     }
+    ],
+    "watch": "Nothing in the documents shows how many e-tippers are sold or whether demand is real beyond a product launch."
+   },
+   {
+    "name": "Blade Battery technology in its electric vehicles",
+    "kind": "technology",
+    "what": "The company lists the introduction of Blade Battery technology among its milestones, saying it improves safety and efficiency. It is a technology upgrade to its existing electric vehicles, not a separate business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The technology is part of the existing vehicles, and no separate revenue or cost figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Introduced Blade Battery technology ensuring safety & enhancing efficiency"
+     }
+    ],
+    "watch": "The documents give no evidence that the technology wins orders or improves margins."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-23",
+    "what": "Letters of Award for supply, operation and maintenance of 1,085 electric buses (1,025 12-metre non-AC and 60 12-metre AC) for intra-city operations, received by Evey Trans Private Limited",
+    "customer": "Telangana State Road Transport Corporation (TGSRTC)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Evey Trans Private Limited (EVEY) has received two Letters of Award (LOAs) from Telangana State Road Transport Corporation (TGSRTC) for supply, operation and maintenance of 1,085 Electric Buses"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-12 (presentation for the quarter to September 2026); stated in buses, not rupees, and up from 8,000+ buses in the August 2026 presentation",
+   "doc": "P1",
+   "quote": "9,000+ Buses"
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Large-scale government e-bus procurement through CESL tenders, in which the company says it participates actively",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Active participation in CESL tenders, reinforcing presence in large-scale e-bus procurement programs"
+   },
+   {
+    "condition": "The company describes demand for electric buses and trucks in India as growing fast",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Olectra is well placed to capture India's fast-growing demand for electric buses and trucks."
+   }
+  ],
+  "summary": "The five call transcripts supplied are only cover letters that link to the transcripts, so nothing management said on the calls can be used. This reading rests on the two presentations and the exchange filings. The main new thing is capacity rather than a new business. The greenfield Telangana EV plant began commercial operation on 31 December 2025 with 2,500 buses a year of Phase-I capacity, about twice the 1,280 vehicles sold in FY26, and the stated order book rose from 8,000+ buses in August 2026 to 9,000+ buses in November 2026. That plant serves the Mobility Division, which is about 86% of sales, but so far it shows up mainly as higher costs. H1 FY27 depreciation and finance costs rose sharply, and profit before tax grew only 5% on 26% revenue growth; the September 2026 quarter's revenue grew only 4.6%. Electric tippers are a genuine adjacent product, but the documents give no figure that sizes them. Other items: a 1,085-bus TGSRTC award (value not stated), and on 9 November 2026 the company filed that it was selling its entire stake in an associate, without stating which one or the value. Still unproven are whether deliveries will rise to fill the new plant and whether margins hold once its fixed costs are fully absorbed. The insulator division's EBITDA margin also fell from 35.3% to 25.6% in the quarter, and no reason is stated.",
+  "nothing_new_because": null
+ }
+}

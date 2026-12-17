@@ -152,7 +152,7 @@ From the documents:
 - *call of 29 Oct 2026* — “Passive AUM grew 23% year-on-year, highlighting sustained investor interest.”
 - *call of 7 Aug 2026* — “We are very bullish about that because that's the very right step and the number of players will increase.”
 
-**Across the industry** (Asset Management Company): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Asset Management Company): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## BHARTIHEXA — Bharti Hexacom Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chief Executive Officer and Key Managerial Personnel** | Marut Dilawari (moved to another role in the company or group; last day 2026-11-05) | Amit Wadhwa (external; from 2026-11-06) | effective | 2026-11-05 |
 
-- **Why Marut Dilawari is leaving, in the filing's words:** “In view of my transition to a new role within the Group, I hereby demit the position of Chief Executive Officer of Bharti Hexacom Limited with effect from close of business hours of November 05, 2026.” Stays on as: a new role within the Group (role not named).
+- **Why Marut Dilawari is leaving, in the filing's words:** “In view of my transition to a new role within the Group, I hereby demit the position of Chief Executive Officer of Bharti Hexacom Limited with effect from close of business hours of November 05, 2026.” Stays on as: a new role within the Group.
 - In the documents: “Appointment of Amit Wadhwa as Chief Executive Officer of the Company with effect from November 06, 2026, in place of Marut Dilawari who shall cease to be a Chief Executive Officer and Key Managerial Personnel of the Company with effect from close of business hours of November 05, 2026, consequent to his movement in new role within the Group.” — [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BHARTIHEXA_ROID_104116_KMP_Doc.zip) · [2026-11-05 Change in Management](https://nsearchives.nseindia.com/corporate/HexacomApril20_05112026163831_Change_in_management__Stx_intimation.pdf) · [2026-11-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HexacomApril20_05112026164525_Change_in_management__Stx_intimation.pdf)
 
 *All 7 filing(s) read for the seats:* [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BHARTIHEXA_ROID_104116_KMP_Doc.zip) · [2026-11-05 Change in Management](https://nsearchives.nseindia.com/corporate/HexacomApril20_05112026163831_Change_in_management__Stx_intimation.pdf) · [2026-11-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/HexacomApril20_05112026164525_Change_in_management__Stx_intimation.pdf) · [2026-01-14 General Updates](https://nsearchives.nseindia.com/corporate/HexacomApril20_14012026234749_Reg30BHL.pdf) · [2025-12-18 Change in Management](https://nsearchives.nseindia.com/corporate/HexacomApril20_18122025181119_Intimation.pdf) · [2025-12-18 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/HexacomApril20_18122025181332_Intimation.pdf) · +1 more
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BHARTIHEXA.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,761.90 on 2025-12-17 (the close before) → ₹1,536.00 on 2026-11-26: **-12.8%**; Nifty 500 +2.5% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Marut Dilawari** — Chief Executive Officer and Key Managerial Personnel, in the seat since at least FY2024 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
@@ -59,12 +57,12 @@ The company's results over the part of the tenure the reports on file cover:
 
 **Amit Wadhwa** — Chief Executive Officer and Key Managerial Personnel. from: external; experience: over two decades; qualifications: MBA graduate.
 
-The filing's own profile: “Amit Wadhwa joined the Company on October 8, 2026, and is currently serving in his second stint with Bharti Group. Prior to joining the Company, he was associated with Jubilant FoodWorks Limited as Head - Business Development, Projects & Partner Management, where he led strategic growth initiatives, network expansion programmes, business transformation projects and partner management functions. … He had also previously been associated with Bharti Group (Airtel) for approximately 16 years, from July 2007 to 2023, during which he held leadership roles such as Business Head for Xtream Fiber-Prepaid, Sales Head for Mumbai etc.”
+The filing's own profile: “Amit Wadhwa joined the Company on October 8, 2026, and is currently serving in his second stint with Bharti Group. Prior to joining the Company, he was associated with Jubilant FoodWorks Limited as Head - Business Development, Projects & Partner Management, where he led strategic growth initiatives, network expansion programmes, business transformation projects and partner management functions. ... A seasoned leader and MBA graduate, Amit brings over two decades of rich leadership experience spanning telecom, consumer services, business development, operations, and large-scale business transformation.He had also previously been associated with Bharti Group (Airtel) for approximately 16 years, from July 2007 to 2023, during which he held leadership roles such as Business Head for Xtream Fiber-Prepaid, Sales Head for Mumbai etc.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Head - Business Development, Projects & Partner Management | Jubilant FoodWorks Limited (JUBLFOOD) | — | — |
-| leadership roles such as Business Head for Xtream Fiber-Prepaid, Sales Head for Mumbai | Bharti Group (Airtel) | 2007 | 2023 |
+| Business Head for Xtream Fiber-Prepaid; Sales Head for Mumbai | Bharti Group (Airtel) | 2007 | 2023 |
 
 ### 5. On the calls
 

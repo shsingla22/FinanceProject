@@ -1,0 +1,974 @@
+{
+ "symbol": "FSL",
+ "stamp": "8014a652527538ff6c59195cd615b8f4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:25:14",
+ "usage": {
+  "input": 125872,
+  "output": 19265,
+  "seconds": 149
+ },
+ "cost_usd": 0.8887880000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10577.0,
+   "sales_prev_ttm_cr": 8793.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2826.0,
+   "sales_growth_latest_quarter": 0.22231833910034604,
+   "opm_pct": 17.0,
+   "industry": "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 393
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837859",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737343",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618609",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521890",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834500",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728283",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"This is to inform that Firstsource invests in AppliedAI to power next-generation enterprise automation.\".",
+    "doc_id": "106437258",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"This is to inform that Firstsource recognized as a Leader for the second consecutive year inAvasant's Mortgage Business Process Transformation 2025 RadarView \".",
+    "doc_id": "106442081",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"This is to inform that Firstsource recognized as a Leader in Digital Operations in ISG Provider Lens 2025.\".",
+    "doc_id": "106454045",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"This is to inform that Firstsource recognized as a Global Leader in Generative AI Servicesin ISG Provider Lens 2025.\".",
+    "doc_id": "106460997",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106466334",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Change in Management — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 ( SEBI Listing Regulations ), we wish to inform you that based on therecommendation of Nomination and Remuneration Committee, the Board of Directors hasapproved the appointment of Mr. Matthew Barlow as President - Healthcare Payer Services(Senior Management Personnel) and Mr. Scott Schrader as ",
+    "doc_id": "106468640",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Press Release — a press release dated December 17, 2025, titled \"This is to inform that Firstsource recognized as a Leader in 2025 NelsonHall NEAT evaluation for CX Services Transformation.A copy of the Press Release on the said matter is attached along with this letter.We request you to take the above on record.\".",
+    "doc_id": "106470564",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Press Release — a press release dated January 06, 2026, titled \"This is to inform that Firstsource recognized as a Leader in Banking Operations by Everest Group and NelsonHall.\".",
+    "doc_id": "106488910",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106496551",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Firstsource acquires TeleMedik to Bolster Digital Offerings and Expand Presence in U.S. Healthcare Payer and Provider Markets.\".",
+    "doc_id": "106496563",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \" Firstsource tops Professional Services sector in S&P Global Sustainable1 FY25 \".",
+    "doc_id": "106505077",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Firstsource Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517724",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106517830",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Firstsource and Prosper AI Partner to Advance Healthcare Revenue Cycle Management with Next-Level Voice AI Capabilities\".",
+    "doc_id": "106521855",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Appointment — Appointment of Mr Rajiv Kumar as Non- Executive Independent Director of the company w.e.f. May 03, 2027.",
+    "doc_id": "106550271",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Appointment — Appointment of Mr Paras Kumar Chowdhary as Non- Executive Independent Director of the company w.e.f. March 01, 2026.",
+    "doc_id": "106550272",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Firstsource awarded Top 1% of S&P Global CSA Score for ESGIncluded in S&P Global Sustainability Yearbook for Third Consecutive Year\".",
+    "doc_id": "106550397",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Appointment — Appointment of Mr Paras Kumar Chowdhary as Non- Executive Independent Director of the company w.e.f. March 05, 2026.",
+    "doc_id": "106552945",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Firstsource Introduces Intelligence That Operates - A Full-Stack, Agent-First Model That Closes the Enterprise AI Deployment Gap\".",
+    "doc_id": "106561638",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Firstsource Named a Leader by Everest Group and NelsonHall in 2026 Healthcare Payer Assessments - Dual recognition highlights platform-led, AI-powered approach to transforming healthcare payer operations\".",
+    "doc_id": "106578434",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"Firstsource earns A in CDP Supplier Engagement Assessment; Secures B rating in CDP Climate and Water Security Disclosures for FY25\".",
+    "doc_id": "106585477",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Firstsource Launches Kairos The Operating System Powering Intelligence That Operates\".",
+    "doc_id": "106591627",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Cessation — Cessation of Ms Jagriti Bhattacharyya as Executive Vice President - General Counsel and Senior Management Personnel of the company",
+    "doc_id": "106603317",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106603329",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"This is to inform that a Press Release titled Firstsource Partners with Typeface to Launch Agentic Marketing Service is attached along with this letter.You are kindly requested to take the same on record and oblige.\".",
+    "doc_id": "106605835",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Firstsource Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610969",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Firstsource and AppliedAI Report Real-World Results from Strategic Partnership\".",
+    "doc_id": "106651441",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — Disclosures Under SEBI (Prohibition Of Insider Trading) Regulations, 2015",
+    "doc_id": "106680149",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Submission of Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106697718",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Firstsource Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728262",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"This is to inform that a Press Release titled Firstsource and Cresta Partner to Accelerate AI-Powered Customer Experience Transformation is attached along with this letter.You are kindly requested to take the same on record and oblige.\".",
+    "doc_id": "106736684",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation of ESG Rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited, is as enclosed",
+    "doc_id": "106784685",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Firstsource Recognized Among the Best in Services Eating Software at the 2026 HFS SaS Awards\".",
+    "doc_id": "106787775",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"Firstsource Named Among India s Best Workplaces for Women 2026 by Great Place to Work®\".",
+    "doc_id": "106793873",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Pursuant to Regulation 30 read with Para A(3) Part A of Schedule III of the SEBI Listing Regulations, this is to inform that NSE Sustainability Ratings and Analytics Limited has assigned an ESG rating of 75.00 to the Firstsource Solutions Limited ( Company ). The said rating was intimated to the stock exchanges by NSE Sustainability Ratings and Analytics Limited on 16th October 2026 at 2:09 p.m. (",
+    "doc_id": "106820480",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Press Release — a press release dated October 20, 2026, titled \"This is to inform that a Press Release titled Firstsource named Horizon 3 Market Leader in HFS Horizons: Customer Experience Services, 2026 is attached along with this letter.\".",
+    "doc_id": "106822814",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Firstsource Launches FY2025-26 ESG Report\".",
+    "doc_id": "106825111",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Firstsource Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834471",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"This is to inform that a Press Release titled Firstsource named a Leader in three ISG Provider Lens® 2026 quadrants across Generative AI and Agentic AI Services is attached along with this letter.\".",
+    "doc_id": "106847481",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"Firstsource and SEW.AI Partner to Launch Smart Revenue Operations and Smart Revenue Collections for Energy and Water Utilities\".",
+    "doc_id": "106866266",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Firstsource named a Leader in BFS Agentic Business Operations and a Major Contender and Star Performer in FCC Operations Services by Everest Group\".",
+    "doc_id": "106870419",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"AI Agents Are Outpacing Enterprise Knowledge, HFS Research Firstsource Study Finds\".",
+    "doc_id": "106878024",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Firstsource and MoEngage Partner to Bring AI-Powered Customer Engagement into Enterprise Operations\".",
+    "doc_id": "106887460",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Firstsource Solutions is a Mumbai-listed business process services company, part of the RP-Sanjiv Goenka Group, with 39,937 employees. It runs customer service, collections, claims, mortgage, revenue-cycle and back-office operations for large clients, increasingly with AI built in. Its clients are mainly in North America (65.6% of Q2FY27 revenue) and the UK/EMEA (32.7%). By industry, Q2FY27 revenue was Banking & Financial Services 35.5%, Healthcare 31.6%, Communication, Media & Technology 20.6%, and Diverse Industries (UK utilities and retail) 12.3%. FY26 revenue was ₹95.6 billion (US$1,082 million). Last-four-quarter sales are ₹10,577 crore, and the Q2FY27 EBIT margin was 12.5%.",
+  "new": [
+   {
+    "name": "Kairos operating system and 'productized services' (services-as-software)",
+    "kind": "technology",
+    "what": "In March 2026 the company launched 'Intelligence That Operates', and in April 2026 it launched Kairos, an AI-native operating system. Kairos packages the company's domain know-how into reusable workflows, AI agents and governance controls, so it can sell outcome-linked, platform-led services instead of seats. Management now frames the strategy as a shift from services to productized services. It says more than half of revenue is already non-linear (not priced per head), and that the Kairos context framework is attached to almost half of its top 50 clients. This matters because it is the company's main bet on avoiding AI-led deflation of seat-based outsourcing, and on widening its addressable market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Intelligence That Operates launched March 19, 2026; Kairos launched April 16, 2026 (F019, F022)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 23.3,
+     "target": "our objective is to further increase the share of non-linear, outcome-based, platform-led, and value-linked revenues over time",
+     "market": "Services-as-software opportunity of US$1.5tn by 2035 (HfS Research), described as a ~7x larger addressable market than the US$220bn global BPO services market"
+    },
+    "numbers_note": "The ₹23.3 crore is the ₹233 million of 'intangible assets under development' on the 30 Sep 2026 balance sheet. The CFO said only that this 'includes one of those items' (Kairos capitalisation), so it is not all Kairos spend. The '>50% non-linear revenue' figure covers all non-per-head pricing, not Kairos revenue alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for Kairos or for productized services. The only metrics are that more than 50% of revenue is non-linear and that the framework is attached to almost 50% of the top 50 clients, and neither sizes Kairos revenue itself.",
+    "earnings_effect": "Management says productization should give operating leverage because each later implementation costs less than the first. It expects this to support 50-75 bp of annual EBIT margin gains toward a 14-15% band. Part of the gains are being reinvested in capabilities, and some development cost is being capitalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Kairos, our AI-native operating system, serves as the engine for delivering, measuring, and scaling productized services."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, more than 50% of our revenues are already non-linear in nature, which we understand is an industry-leading metric."
+     },
+     {
+      "doc": "T1",
+      "quote": "A productized services allows you to recoup some of that because the second implementation should be cheaper than the first one."
+     }
+    ],
+    "watch": "There is no disclosed revenue for Kairos, and outcome-based pricing can shrink revenue if productivity gains are passed to clients faster than new scope is won."
+   },
+   {
+    "name": "TeleMedik acquisition (Puerto Rico clinical and utilization management)",
+    "kind": "acquisition",
+    "what": "In January 2026 a step-down subsidiary agreed to buy 100% of TeleMedik, a Puerto Rico company offering clinical operations, utilization management, telehealth and contact-centre services, mainly to Medicaid and Medicare Advantage payers. It was integrated in Q4FY26. It gives the company a lower-cost location inside US territory for Medicaid work, which cannot be done offshore, and adds clinical capabilities it lacked.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "SPA announced January 13, 2026; integrated in Q4FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The consideration was 'not exceeding USD 3.0 million', which is about ₹25.5 crore at 85 per US$; the document gives no rate. TeleMedik added 1.3% to Q4FY26 year-on-year constant-currency growth. Management expects TeleMedik and Pastdue Credit together to add about 2-2.5% to FY27 growth.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It contributed 1.3 percentage points of Q4FY26 year-on-year growth. That implies roughly 1% of current quarterly sales, and no growth target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "These numbers are inclusive of the TeleMedik acquisition, which we integrated during the quarter and that contributed 1.3% to our YoY growth in constant currency terms."
+     },
+     {
+      "doc": "F009",
+      "quote": "for acquisition of 100% ownership in TeleMedik for a consideration not exceeding USD 3.0 million"
+     },
+     {
+      "doc": "T1",
+      "quote": "We acquired TeleMedik earlier part of this year, and that gave us a Puerto Rico footprint"
+     }
+    ],
+    "watch": "It is small, and its value depends on payers actually moving Medicaid work to Puerto Rico at a time when Medicare Advantage clients are recalibrating program scope."
+   },
+   {
+    "name": "Pastdue Credit Solutions acquisition (UK utilities collections)",
+    "kind": "acquisition",
+    "what": "The UK subsidiary completed the 100% acquisition of Pastdue Credit Solutions on December 11, 2025. Pastdue provides white-label early-arrears collections and recovery services, mainly to UK utilities. It added several large utility logos and is being used to cross-sell customer service and collections. Some of its clients are also interested in moving work to South Africa.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition completed December 11, 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The purchase consideration was GBP 22 million, including GBP 4.4 million of earnouts. The company paid ₹2.2 billion (₹220 crore) in Q3FY26. Pastdue added about 2% to Q3FY26 year-on-year constant-currency growth.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "It added about 2 percentage points to Q3FY26 year-on-year growth, which is roughly 2% of sales today. Management cites cross-sell into customer operations, so it may hold or grow somewhat, but no target is given.",
+    "earnings_effect": "Management says its profitability is in line with the company's. Amortization is about GBP 2.5 million over 4 years.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "These numbers are inclusive of the Pastdue Credit acquisition, which we integrated during the quarter, and contributed to about 2% to our YoY growth in constant currency terms."
+     },
+     {
+      "doc": "T4",
+      "quote": "As we have reported earlier, we acquired a 100% stake in the company at a purchase consideration of GBP 22 million which includes GBP 4.4million as earnouts linked to achieving pre-defined milestones."
+     }
+    ],
+    "watch": "Growth depends on cross-selling into UK utilities clients who, the company says, remain focused on cost optimization."
+   },
+   {
+    "name": "New service lines: agentic marketing services and security & resiliency services",
+    "kind": "business_line",
+    "what": "In Q1FY27 the company stood up new 'capability frontiers' beyond process outsourcing. These are a marketing services offering, launched with Typeface as Agentic Marketing Services, and a security and resiliency services business, which includes pen-testing and red-team testing of AI models. Management cites individual client engagements in both areas as new revenue streams.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agentic Marketing Services launched April 30, 2026; both lines described as new in the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, deal count or target is given for either line. Only single client examples are cited.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "a security and resiliency services business that brings AI-era security leadership to our industry for the first time"
+     },
+     {
+      "doc": "T2",
+      "quote": "For another client, we're doing a lot of work on the pen-testing side, which is on the security services side, to ensure that their operations are going to be secure in an agentic AI world itself."
+     },
+     {
+      "doc": "F025",
+      "quote": "Firstsource Partners with Typeface to Launch Agentic Marketing Services"
+     }
+    ],
+    "watch": "These are early, with no disclosed revenue, and they compete in markets where the company has no established track record."
+   },
+   {
+    "name": "New geography growth engines: Middle East, Canada (and South Africa as a market)",
+    "kind": "geography",
+    "what": "The company has appointed dedicated leaders to build business in new geographies: the Middle East, South Africa and Canada. It is also setting up a sales presence in Canada. Management describes these as early-stage initiatives that are building pipeline.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Growth engines stood up in Q1FY27 (call of August 6, 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or pipeline figure is given for these geographies. Management says only that they are 'still at an early stage'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have stood up five new growth engines, each with a leader whose single mandate is to build and scale it to extend our reach in new geographies the Middle East, South Africa, and Canada."
+     }
+    ],
+    "watch": "No revenue or wins have yet been reported from the Middle East or Canada."
+   },
+   {
+    "name": "South Africa nearshore delivery",
+    "kind": "geography",
+    "what": "UK and US clients are moving work from onshore to South Africa, especially Cape Town, and South Africa is now the company's fastest-growing geography. This shifts revenue from high-price onshore seats to lower-price nearshore seats. As a result, offshore and nearshore delivery has risen to about 42-43% of revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing over FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "South Africa revenue is not disclosed separately. Offshore and nearshore delivery together was 42.3% of Q2FY27 revenue (P1). South Africa headcount rose about 50% over the four quarters to Q3FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the combined offshore and nearshore share (42.3%) is given. There is no South Africa revenue figure.",
+    "earnings_effect": "Moving work offshore lowers revenue per seat but supports margins. Management lists right-shoring as a lever toward the 14-15% EBIT margin target.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Also, our pitch for transformational programs and nearshore delivery from South Africa has been resonating strongly with clients, and South Africa is our fastest-growing geography today."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, that will give you a little bit of the trade-off that is playing out as you are optically shifting work from a high cost, high revenue geography towards a low cost, lower revenue geography."
+     }
+    ],
+    "watch": "Revenue deflation from moving onshore work offshore could outrun the volume gains."
+   },
+   {
+    "name": "Australia",
+    "kind": "geography",
+    "what": "Australia is a young market for the company and is growing fast. Revenue doubled year-on-year in Q1FY27 and rose 50% in Q2FY27, from new logos such as a regional water utility and a health insurer, as well as from existing clients.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Rest of World was 0.1% of revenue in Q2FY25 and 1.7% in Q2FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.7,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 1.7% is the Q2FY27 'Rest of World' share, which the documents do not break down; Australia is not stated separately. The 50% is Australia's year-on-year growth in Q2FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Rest of World is 1.7% of revenue and Australia is growing 50% year-on-year. If that growth continued for three years, the share would reach the low-to-mid single digits; no target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Australia delivered a strong quarter, with revenue growing 50% year-on-year, supported by continued momentum across existing relationships and a steadily improving pipeline."
+     }
+    ],
+    "watch": "The base is small, so a few contracts can swing growth either way."
+   },
+   {
+    "name": "US utilities and retail vertical expansion",
+    "kind": "customer_class",
+    "what": "The company is taking the utilities and retail capabilities it built in the UK, including through the Ascensos and Pastdue acquisitions, into the US. It has hired a leader for North American utilities and a US Retail and CPG practice. It has also partnered with SEW.AI to launch revenue operations and collections offerings for utilities.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Utilities leader onboarded around February-April 2026; SEW.AI offerings launched November 19, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Diverse Industries segment (UK utilities and retail) is 12.3% of Q2FY27 revenue, but no US figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No US revenue, win or pipeline figure is given for this expansion.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In fact, as we speak in the last three months or so, we onboarded somebody to spearhead our business from a utility standpoint in the North American region."
+     },
+     {
+      "doc": "F040",
+      "quote": "Firstsource and SEW.AI Partner to Launch Smart Revenue Operations and Smart Revenue Collections for Energy and Water Utilities"
+     }
+    ],
+    "watch": "No US utilities or retail client wins have yet been named."
+   },
+   {
+    "name": "AI-led healthcare provider revenue-cycle offerings (Voice AI, Denials AI)",
+    "kind": "product",
+    "what": "Voice AI agents (including with partner Prosper AI) and a Denials AI platform are now in production across eligibility, patient access, collections and denials management for US health systems. Management expects these to benefit from the HR1 change to six-monthly Medicaid renewals from January 2027, and from consolidation of small labour-heavy revenue-cycle vendors.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Prosper AI partnership February 5, 2026; described as in production at scale in Q1-Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Healthcare as a whole was 31.6% of Q2FY27 revenue (US$374m on a trailing-twelve-month basis). There is no figure for these AI offerings specifically.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for these offerings. They sit inside a healthcare vertical that grew 5% year-on-year and fell 2% quarter-on-quarter in Q2FY27.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Voice AI is live across our eligibility, patient access, and collections offerings, and Denials AI continues to gain traction."
+     },
+     {
+      "doc": "T1",
+      "quote": "We already run Medicaid eligibility at scale, so this is extending an operation rather than building one."
+     }
+    ],
+    "watch": "Healthcare growth has slowed, and the transformative payer BPaaS deal (about 1-1.5% of planned FY27 growth) was wound down."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-06",
+    "what": "Large transformative end-to-end back-office transformation deal (large deal = annual contract value over US$5m)",
+    "customer": "Leading UK-based benefits and pension administration provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We secured a large, transformative deal with a leading UK-based benefits and pension administration provider for end-to-end back-office transformation and resource optimization."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Transition of associates from a major banking client, which drove most of the 3,062 net headcount added in Q2FY27",
+    "customer": "Major banking client (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "This growth was driven by the transition of associates from a major banking client, alongside program ramp-ups predominantly in our offshore and near-shore delivery geographies"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Large deal for CX services",
+    "customer": "Leading digital bank in the US",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We won a large deal from a leading digital bank in the US for CX services."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Expanded customer experience relationship, including moving in-house operations offshore",
+    "customer": "Leading UK-based MVNO",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "We expanded our relationship with a leading UK-based MVNO for customer experience services across multiple markets, including transition of in-house operations to our offshore delivery center."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Claims processing for an existing client",
+    "customer": "Top 10 healthcare payer in North America",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "One of the top 10 healthcare payers in North America, an existing client, selected us for their claims processing."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Managed operations support services (new logo)",
+    "customer": "Leading UK and European bank",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We were also selected by a leading UK and European bank for managed operations support services. This, incidentally, is a new logo for us as well."
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Legal and third-party collections (new logo)",
+    "customer": "Leading US-based student loan provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also won a deal from a leading US-based student loan provider for legal and third-party collections. This is also a new logo for us."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Large deal for insurance follow-up, denials and complex claims (new logo)",
+    "customer": "Leading academic medical centre in the US",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We also won a large deal from a leading academic medical centre in the US for insurance follow-up, denials management, and complex claims resolution."
+   },
+   {
+    "date": "2026-05-06",
+    "what": "Large deal to redesign customer experience",
+    "customer": "Global leader in financial technology solutions in the US",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We won a large deal from a global leader in financial technology solutions in the US to redesign and transform their customer experience."
+   },
+   {
+    "date": "2026-05-06",
+    "what": "Large engagement across the value chain in Australia",
+    "customer": "Leading regional water utility in Australia",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In Australia, we won a large engagement with a leading regional water utilities service to help them across their value chain."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-11",
+    "kind": "acquisition",
+    "with": "Pastdue Credit Solutions Limited",
+    "what": "100% acquisition of a UK early-arrears and debt collections firm for GBP 22 million, including GBP 4.4 million of earnouts; ₹2.2 billion paid in Q3FY26",
+    "opens": "Large UK utility logos and cross-sell of collections and customer operations",
+    "value_cr": 220,
+    "doc": "F005",
+    "quote": "has completed the said acquisition with PDC on 11th December 2025 and all regulatory approvals are received."
+   },
+   {
+    "date": "2026-01-13",
+    "kind": "acquisition",
+    "with": "Jaye Inc. d/b/a TeleMedik",
+    "what": "100% acquisition of a Puerto Rico clinical, utilization management and telehealth provider; value converted at 85 per US$",
+    "opens": "Lower-cost delivery inside US territory for Medicaid work, plus clinical operations capability",
+    "value_cr": 25.5,
+    "doc": "F009",
+    "quote": "for acquisition of 100% ownership in TeleMedik for a consideration not exceeding USD 3.0 million"
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "technology_tie_up",
+    "with": "AppliedAI",
+    "what": "Strategic equity investment in an AI workflow automation platform, with live joint deployments reported by June 2026",
+    "opens": "End-to-end automation of regulated document-heavy workflows in healthcare and education",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "has made a strategic investment in AppliedAI – an AI workflow automation platform built to transform how complex, regulated enterprise processes are automated end-to-end."
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "partnership",
+    "with": "Prosper AI",
+    "what": "Voice AI partnership for healthcare revenue-cycle management",
+    "opens": "AI voice agents across eligibility, enrollment and patient access for US providers",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "today announced a strategic partnership with Prosper AI, a leading voice AI platform purpose-built for healthcare, to scale AI-driven voice workflows across healthcare revenue cycle management (RCM)."
+   },
+   {
+    "date": "2026-04-30",
+    "kind": "partnership",
+    "with": "Typeface",
+    "what": "Joint launch of Agentic Marketing Services",
+    "opens": "A new marketing content operations service line",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Firstsource Partners with Typeface to Launch Agentic Marketing Services"
+   },
+   {
+    "date": "2026-08-11",
+    "kind": "partnership",
+    "with": "Cresta",
+    "what": "Dedicated AI Centre of Excellence for customer experience AI",
+    "opens": "Systems integration and operation of CX AI platforms",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "The second one is Cresta, where we have stood up a dedicated AI Centre of Excellence that pairs their real-time AI decisioning with our CX and transformation design, consulting, and implementation services."
+   },
+   {
+    "date": "2026-08-06",
+    "kind": "partnership",
+    "with": "Zendesk",
+    "what": "Jointly built vertical-specific service solutions on Zendesk's AI platform",
+    "opens": "Platform-enabled recurring value in retail, financial services and healthcare",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Zendesk, we're moving past simple automation to jointly build vertical-specific service solutions, starting with retail, extending into financial services and healthcare, that embed Firstsource domain expertise directly into their AI-native platform."
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "partnership",
+    "with": "SEW.AI",
+    "what": "Jointly developed Smart Revenue Operations and Smart Revenue Collections offerings",
+    "opens": "AI-driven billing and collections for energy and water utilities",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "Firstsource and SEW.AI Partner to Launch Smart Revenue Operations and Smart Revenue Collections for Energy and Water Utilities"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "partnership",
+    "with": "MoEngage",
+    "what": "Partnership on AI-driven customer engagement",
+    "opens": "Planning, building and running AI-driven customer engagement journeys for enterprises",
+    "value_cr": null,
+    "doc": "F043",
+    "quote": "Together, the two companies will help businesses plan, build, and run AI-driven customer engagement across the full customer journey."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US HR1 law makes Medicaid renewals for expansion adults six-monthly instead of annual from January 2027",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "From January of 2027, under HR1, Medicaid renewals for expansion adults move from annual to six-monthly, phasing in through the year."
+   },
+   {
+    "condition": "CMS rate adjustments are leading Medicare Advantage payer clients to recalibrate and delay programs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "On the Healthcare Payer side, Q1 revenue reflected program timing effects as several Medicare Advantage clients recalibrated operational program scope in response to CMS rate adjustments and evolving utilization management requirements."
+   },
+   {
+    "condition": "AI productivity is deflating existing scope at contract renewals; the company says it is offsetting this with new work",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, in a couple of our existing customers where we've had renewals, I think we've been able to come out of that exercise despite having some deflation in the existing scope of work, still be able to maintain the revenue base at neutral because we've taken on other pieces of work with them."
+   },
+   {
+    "condition": "Clients are accelerating the move from onshore to offshore and nearshore delivery, which lowers revenue per seat",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "As we have highlighted in the past, we have seen an accelerated move towards offshore and nearshore delivery over the past few quarters with several of our clients."
+   },
+   {
+    "condition": "Record US consumer debt is keeping collections volumes high",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Within the vertical, collections demand stayed strong as US consumer debt touched record highs, keeping volumes and servicing complexity elevated."
+   }
+  ],
+  "summary": "Firstsource is a mid-sized business process services company (₹10,577 crore of trailing sales) that is trying to reposition itself around Kairos, an AI operating system launched in April 2026, and outcome-based 'productized services'. Management says more than 50% of revenue is already non-linear, but it discloses no revenue for Kairos itself; the only hard figure is about ₹23 crore of capitalised intangibles under development. The concrete additions are two small acquisitions. Pastdue Credit (UK utilities collections, about ₹220 crore paid) added about 2% to growth, and TeleMedik (Puerto Rico, up to US$3 million) added 1.3%; management expects the two together to add 2-2.5% to FY27 growth. Newer bets include agentic marketing and AI security services, Middle East and Canada growth engines, and US utilities and retail. All are at a first-client or building stage with no figures, while Australia (Rest of World at 1.7% of revenue, growing 50% year-on-year) and South Africa nearshore are scaling from small bases. None of these is yet large against total sales; the business is still driven by ordinary large deals (four or more per quarter, each over US$5m a year in contract value) in banking, healthcare and communications. On earnings, management links AI, productization and offshoring to 50-75 bp of yearly EBIT margin gains toward 14-15%, from 12.5% now, while reinvesting part of the gains. What remains unproven is whether outcome-based AI work grows revenue faster than it deflates existing seat-based revenue. Healthcare has also slowed after a transformative payer BPaaS engagement was wound down.",
+  "nothing_new_because": null
+ }
+}

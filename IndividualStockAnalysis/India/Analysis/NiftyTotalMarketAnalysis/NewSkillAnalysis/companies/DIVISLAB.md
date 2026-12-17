@@ -159,11 +159,11 @@ From the documents:
 - *call of 13 Nov 2026* — “We continue to witness sustained customer interest and program activity across the peptide fragments, with several products currently under validation or progressing through customer qualification.”
 - *call of 29 May 2026* — “See the currency benefit, because we are mostly an export-oriented company, it would definitely benefit is what we would foresee.”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

@@ -1,0 +1,476 @@
+{
+ "symbol": "PGHL",
+ "stamp": "3b0c158d6c2018a94959d7635aab74c1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:12:38",
+ "usage": {
+  "input": 32381,
+  "output": 8684,
+  "seconds": 68
+ },
+ "cost_usd": 0.30320400000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1490.0,
+   "sales_prev_ttm_cr": 1285.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 382.0,
+   "sales_growth_latest_quarter": 0.17538461538461547,
+   "opm_pct": 40.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 618
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-06-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106667385",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-06-18",
+    "title": "Investor presentation",
+    "doc_id": "106666318",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "General Updates — Appointment of Mr. Shashank Srowthy (11317956) as an Executive Director of the Company- via postal ballot",
+    "doc_id": "106447755",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a Press release on unaudited Financial Results for the quarter ended December 31, 2025.",
+    "doc_id": "106523518",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Procter & Gamble Health Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523535",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524061",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606574",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Procter & Gamble Health Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641563",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — re-appointment of Mr. S. Madhavan as Non- Executive Independent Director of the company w.e.f. November 15, 2026.",
+    "doc_id": "106641657",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release for the quarter and year ended March 31, 2026\".",
+    "doc_id": "106641698",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Mr Shine Matthew Sunny as Marketing Strategy and Planning leader, Commercial Excellence & E-commerce Leader of the company w.e.f. July 01, 2026.",
+    "doc_id": "106675846",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Mr. Nilesh Barbade as Sales Leader (Trade) of the company w.e.f. July 01, 2026.",
+    "doc_id": "106675847",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Mr M. Padmakar Rao as Sales Leader (North & West region) and Institutional Business Leader of the company w.e.f. July 01, 2026.",
+    "doc_id": "106675848",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Appointment — Appointment of Mr. Abhijit Roy as Sales Leader (South and East region) and Exports Leader of the company w.e.f. July 01, 2026.",
+    "doc_id": "106675849",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Communication in respect of deduction of tax at source (TDS) on the amount of Dividend income from Procter & Gamble Health Limited ( the Company )'.",
+    "doc_id": "106677761",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — revision in date of Company s Annual General Meeting for the Financial Year 2025-26 and Record date for the purpose of AGM and Final Dividend",
+    "doc_id": "106699064",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Procter & Gamble Health Limited has submitted to the Exchange, the financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106728413",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release on the unaudited Financial Results for the quarter ended June 30, 2026\".",
+    "doc_id": "106728421",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'This is in reference to our letter dated May 26, 2026, regarding re-appointment of Mr. S.Madhavan as Independent Director of the Company, for a period of five years, with effect fromNovember 15, 2026, subject to the approval of the shareholders of the Company. We are pleasedto inform you that the re-appointment of Mr. S. Madhavan as Independent Director of theCompany has been approved by the shar",
+    "doc_id": "106770080",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Update on Intimation Regarding Ease of Doing Investment - Special Window for Transfer and Dematerialization'.",
+    "doc_id": "106784904",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Procter & Gamble Health Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839484",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release for Unaudited Financial Results for Quarter ended September 30, 2026.",
+    "doc_id": "106839493",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — ''. Change in Corporate Office address of Registrar and Share Transfer Agent (RTA)",
+    "doc_id": "106859016",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Intimation Regarding Ease Of Doing Investment - Special Window For Transfer And Dematerialization.'.",
+    "doc_id": "106863835",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Procter & Gamble Health sells vitamin, mineral and supplement (VMS) products and nasal care in India. Its brands include Neurobion (Vitamin B / nerve health), Livogen (iron), Evion (Vitamin E), Polybion (B-complex), Seven Seas (Omega-3) and Nasivion (nasal care). It reaches consumers and patients through doctors (HCPs), chemists, distributors and, increasingly, e-pharmacies, e-commerce and quick commerce, and it has a small export business in markets such as Nepal and Sri Lanka. The documents give no segment split; for FY2025-26 (April to March) revenue from operations was ₹1,408 crore (+16%) and PAT ₹327 crore (+30%), and sales for the four quarters to September 2026 were ₹1,490 crore.",
+  "new": [
+   {
+    "name": "Livogen Iron Gummies",
+    "kind": "product",
+    "what": "Livogen Iron Gummies is a strawberry-flavoured gummy launched in FY26 as a new format for the 50-year-old Livogen iron brand. Management says it ranks number 1 with the highest category share among iron gummies on Amazon and has recorded double HCP conversions. It is one of three FY26 launches that together added early single-digit points of growth. It matters because management says gummies are gaining share from tablets and capsules.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fiscal year 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "As per reports, 1 in 2 women in India suffers from iron deficiency anemia"
+    },
+    "numbers_note": "No revenue is given for this product alone. The only figure is that the three FY26 launches together contributed early single-digit points of growth.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The three FY26 launches together added early single-digit points to FY26 growth, on sales of about ₹1,408 crore. One of the three alone is likely a low share of today's ₹1,490 crore four-quarter sales. No target is given.",
+    "earnings_effect": "Not stated for the product. The company says FY26 gross margin gains came from productivity, favourable product mix and pricing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This year we extended the Livogen range by introducing Iron Gummies as a further step to make iron supplementation easy & yummy!"
+     },
+     {
+      "doc": "T1",
+      "quote": "For instance, Livogen Iron Gummies achieved the highest category share on Amazon and ranked number 1 on the popular e-commerce platform in the Iron Gummies category."
+     }
+    ],
+    "watch": "Leadership on one e-commerce platform in a niche sub-category does not show that the product can reach a meaningful scale across channels."
+   },
+   {
+    "name": "Neurobion Nerve Pain Relief Cream",
+    "kind": "product",
+    "what": "This is a topical cream containing 0.075% capsaicin, launched in FY26 under the Neurobion nerve-health brand. It takes the brand from oral vitamins into topical symptomatic pain relief. The sales force has educated nearly 1 lakh HCPs about it, and its advertising reached about 14 million consumers. It is part of the trio of FY26 launches that together added early single-digit points of growth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fiscal year 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Over 10 crore adults in India experience symptoms associated with nerve related discomfort"
+    },
+    "numbers_note": "No revenue is given for this product alone.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only the collective early single-digit points of FY26 growth from three launches is stated, against about ₹1,408 crore of FY26 sales. Management refused to give revenue estimates for launches.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The newly launched Neurobion Nerve Pain Relief Cream aims to address this unmet need through its superior formulation."
+     },
+     {
+      "doc": "T1",
+      "quote": "Further, our medically trained sales force on the ground has educated nearly 1 lakh HCPs on the benefits of Neurobion Nerve Pain Relief Cream, driving increased recommendation share."
+     }
+    ],
+    "watch": "Topical pain relief is a crowded category where the company is new, and no sales figure shows that HCP education is turning into volume."
+   },
+   {
+    "name": "Evion L5000 for fatty liver",
+    "kind": "product",
+    "what": "Evion L5000 is a Vitamin E-based product positioned for non-alcoholic fatty liver disease. It offers what the company calls 3-in-1 liver benefits: hepatoprotection, lipid metabolism and antioxidant action. It was launched in FY26 and won an incremental prescription share of early single digits. It extends the Evion brand into a liver indication.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fiscal year 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure is a prescription-share gain of early single digits; no revenue is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is one of three launches that together added early single-digit points of FY26 growth on about ₹1,408 crore of sales. No target or revenue is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our brand Evion L5000 is designed to meet this need, with its 3-in1 Liver benefits that include Hepatoprotection, Lipid metabolism and antioxidant action."
+     },
+     {
+      "doc": "T1",
+      "quote": "Similarly, Evion L5000 contributed an incremental prescription share of early single digits this fiscal."
+     }
+    ],
+    "watch": "An analyst cited IQVIA data showing the Evion brand de-grew in FY26, so it is unproven whether this extension can lift the brand."
+   },
+   {
+    "name": "Neurobion Alfa D",
+    "kind": "product",
+    "what": "Neurobion Alfa D is a Neurobion extension launched in 2021. Management says it has grown at a high double-digit CAGR since launch, and it gives the product as proof that launches build over years as doctors and chemists adopt them. No size is given.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "2021",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is described only as 'a CAGR of high double digits'; no revenue base is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or share of sales is stated, so its size against ₹1,490 crore of sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For instance, our brand Neurobion Alfa D has been growing at a CAGR of high double digits since launch in 2021."
+     }
+    ],
+    "watch": "A high growth rate on an undisclosed and possibly small base may not matter to group sales."
+   },
+   {
+    "name": "Online channels (e-pharmacy, e-commerce, quick commerce)",
+    "kind": "customer_class",
+    "what": "The company is building branded presence and retail execution on e-pharmacies, e-commerce and quick commerce. Management calls online a rapidly growing and material channel, with growth spread across brands. It ties this to the VMS category's acceleration on e-pharmacy platforms.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst asked for the share of e-commerce and modern trade, but no share was disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls the channel 'material' but gives no share of sales or revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are seeing encouraging growth for our brands on online channels. It is a rapidly growing and material channel for us, with growth widely distributed across brands, rather than being singularly focused on brands."
+     }
+    ],
+    "watch": "The channel's size and its margin compared with chemist trade are not disclosed."
+   },
+   {
+    "name": "Export revival (Nepal, Sri Lanka)",
+    "kind": "geography",
+    "what": "Exports grew in FY26, with 3X growth in Nepal and high single-digit growth in Sri Lanka. Growth was helped by launches there such as Neurobion Forte and Evion Forte. These are existing markets, not new geographies.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Fiscal year 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Nepal grew 3X and Sri Lanka grew at high single digits; no export revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No export revenue or share is stated. Analysts asked whether the growth was a low-base effect, and management did not answer directly.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our exports business saw encouraging growth in FY26, reflecting the strength of our supply chain and strong manufacturing acumen, as well as our continued focus on consumer & patient insights and meeting their unmet needs."
+     },
+     {
+      "doc": "T1",
+      "quote": "This was bolstered by new product launches like Neurobion Forte and Evion Forte among others."
+     }
+    ],
+    "watch": "The rebound may be a low-base effect in small markets and may not last."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The VMS category has grown at a steady 9% CAGR over the last three years.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "9% CAGR in last 3 years"
+   },
+   {
+    "condition": "Consumers are shifting towards preventive health and adding supplements to daily routines.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "several reports indicate a strong shift among the population towards preventive health."
+   },
+   {
+    "condition": "New formats such as gummies are gaining over tablets and capsules.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Interestingly, other new age formats like gummies are gaining traction vs traditional formats like tablets/capsules."
+   },
+   {
+    "condition": "NPPA price control caps price increases, so pricing-led growth is limited.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "National Pharmaceutical Pricing Authority (NPPA) norms generally allow a maximum 10% price increase for non-scheduled drugs in any rolling 12-month period."
+   },
+   {
+    "condition": "Wider adoption of GLP-1 therapies, which management sees as a complementary demand driver for supplements; it gives no evidence.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Regarding GLP-1 growth, as shared earlier, we see this as a complementary opportunity."
+   }
+  ],
+  "summary": "Little at P&G Health is new to the company; what is new is three FY26 extensions of existing brands. These are Livogen Iron Gummies, Neurobion Nerve Pain Relief Cream (a move into topical relief) and Evion L5000 for fatty liver. Together they contributed early single-digit points of FY26 growth, so each is likely a low single-digit share of the company's ₹1,490 crore four-quarter sales, and management gives no targets. Most of the recent growth comes from the core brands: Neurobion and Livogen each grew about 20%. Management also credits a go-to-market change that added nearly 30,000 pharmacies and HCPs in extra-urban areas, along with fast-growing online channels and an export rebound; all of these are undisclosed in size and extend the existing business. The documents state no margin effect for the new products. Margin gains are credited to ₹35 crore of productivity savings, favourable mix and pricing within NPPA limits, while NPPA's 10% annual cap limits pricing. A one-off profit of about ₹32 crore from selling Mumbai property (April 2026) will flatter one period's earnings and is not a business change. Unproven: whether the launches can scale beyond niche wins such as an Amazon category rank, and how large the online channel and exports really are.",
+  "nothing_new_because": null
+ }
+}

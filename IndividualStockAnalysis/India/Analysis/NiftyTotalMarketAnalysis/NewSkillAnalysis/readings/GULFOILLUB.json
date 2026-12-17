@@ -1,0 +1,759 @@
+{
+ "symbol": "GULFOILLUB",
+ "stamp": "51d4695b2f5bb71c805bbda6754c2a0e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:29",
+ "usage": {
+  "input": 103849,
+  "output": 12878,
+  "seconds": 100
+ },
+ "cost_usd": 0.672956,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4809.0,
+   "sales_prev_ttm_cr": 3856.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1409.0,
+   "sales_growth_latest_quarter": 0.4570837642192347,
+   "opm_pct": 12.0,
+   "industry": "Lubricants",
+   "broad_industry": "Petroleum Products",
+   "market_value_rank": 798
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847217",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734130",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652608",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539362",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439892",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — We are pleased to inform you that the Company has acquired further 14.18% stake in its subsidiary - Tirex Transmission Private Limited (\"Tirex\"). As of today, the Company's stake in Tirex stands at 65.18%. For further information, kindly refer the enclosed intimation.",
+    "doc_id": "106444937",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — We enclose herewith the Investor Presentation on the Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half year ended September 30, 2025.",
+    "doc_id": "106447294",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Appointment — We wish to inform that Board of Directors, at its meeting held today i.e. December 22, 2025, based on the recommendation of Nomination & Remuneration Committee, considered and approved the appointment of Mr. Manish Kumar Gangwal (DIN: 00255201) as Whole-Time Director in addition to his current role of Chief Financial Officer of the Company. However, the same is subject to the approval of sharehold",
+    "doc_id": "106474150",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — Please find enclosed herewith a Press Release on the launch of new range of Gulf Syntrac, its 100% fully synthetic premium motorcycle engine oil range, at India Bike Week (IBW) 2025 - Asia's largest and most influential motorcycling festival.",
+    "doc_id": "106481332",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — Please find enclosed herewith intimation for allotment of Equity Shares to eligible employees under ESOP Scheme of the Company.",
+    "doc_id": "106499278",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — We are pleased to enclose herewith a Press Release announcing key strategic partnerships with leading construction equipment manufacturers, ACE - Action Construction Equipment Limited, Ammann India and XCMG.",
+    "doc_id": "106500637",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Please find enclosed Unaudited Financial Results of the Company for the quarter and nine months ended December 31, 2025, subject to limited review by the Statutory Auditors.",
+    "doc_id": "106527058",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — Please find enclosed herewith a press release on Unaudited Financial Results of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106527077",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — We enclose herewith the Investor Presentation on the Unaudited Financial Results (Standalone and Consolidated) and business performance of the Company for the third quarter and nine months ended December 31, 2025.",
+    "doc_id": "106540343",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — We are pleased to enclose herewith a Press Release announcing renewal of its Multi-Year Agreement with Mahindra and Mahindra Limited (Farm Equipment Business - Mahindra Tractors Division)",
+    "doc_id": "106541042",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — We are pleased to enclose herewith a Press Release announcing the extension of Gulf Oil Lubricants India Limited s long-standing partnership with Chennai Super Kings as Official Lubricants Partner of the franchise for the next four years.",
+    "doc_id": "106551338",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — Please find enclosed herewith intimation for allotment of Equity Shares to eligible employees under ESOP Scheme of the Company.",
+    "doc_id": "106589203",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — Please find enclosed herewith intimation for allotment of Equity Shares to an Eligible Employee under the ESOP Scheme of the Company.",
+    "doc_id": "106641743",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Gulf Oil Lubricants India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644215",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — Please find enclosed herewith a press release on Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106644339",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Updates — We enclose herewith the Investor Presentation on the Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106657288",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Press Release — A Press Release is enclosed which is self-explanatory.",
+    "doc_id": "106663210",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — Please find enclosed the intimation that has been sent to the identified Shareholders of the Company, advising them to update their KYC details. For further details, please refer the enclosure.",
+    "doc_id": "106679886",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — Please find enclosed herewith intimation for allotment of Equity Shares to Eligible Employees under the ESOP Scheme of the Company.",
+    "doc_id": "106697268",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company, at its meeting held today viz. Monday, August 3, 2026, has, inter-alia, considered and approved the Unaudited Financial Results (Standalone and Consolidated) for the first quarter ended June 30, 2026, subject to Limited Review by M/s S R B C & Co. LLP, Chartered Accountants, Statutory Auditors of the Company. Please take the same on",
+    "doc_id": "106722354",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — We wish to inform you that the 18th Annual General Meeting of the Members of the Company shall be held on Friday, September 11, 2026 through Video Conferencing/Other Audio Visual Means.",
+    "doc_id": "106722476",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — Press Release in respect of the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106722510",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — We enclose herewith the Investor Presentation for the quarter ended June 30, 2026 providing highlights on financial results for the quarter ended June 30, 2026 and business/industry overview.",
+    "doc_id": "106742487",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — Please find enclosed the Annual Report 2025-26 of the Company.",
+    "doc_id": "106749997",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — Please find enclosed Business Responsibility & Sustainability Report FY 2025-26.",
+    "doc_id": "106750047",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — A Press Release is enclosed which is self-explanatory.",
+    "doc_id": "106764206",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Cessation — We hereby inform you of cessation of a Senior Management Personnel (\"SMP\")",
+    "doc_id": "106772912",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106773189",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation — We hereby inform you that Mr. Ashish Pandey, Company Secretary and Compliance Officer (Key Managerial Personnel) of the Company has tendered his resignation from the services of the Company, effective from the close of business hours of September 16, 2026. Please refer the intimation, enclosed herewith.",
+    "doc_id": "106781571",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106782024",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — We wish to inform you that Crisil ESG Ratings & Analytics Limited (\"Crisil\") a SEBI registered ESG Rating Provider, has assigned the Company an ESG Rating of 63 with a corresponding Category of Strong.",
+    "doc_id": "106808284",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Disruption of Operations — We enclose herewith, intimation regarding a fire incident at one of the Company's Warehouse.",
+    "doc_id": "106831050",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company, at its meeting held today viz. Wednesday, October 28, 2026, has inter-alia, considered and approved the Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half year ended September 30, 2026, subjected to Limited Review by M/s S R B C & Co. LLP, Chartered Accountants, Statutory Auditors of the Compan",
+    "doc_id": "106832596",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — We enclose herewith a Press Release issued by the Company in respect of the Unaudited Financial Results (Standalone and Consolidated) for the second quarter and half year ended September 30, 2026.",
+    "doc_id": "106832895",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "News Verification — The Exchange has sought clarification from Gulf Oil Lubricants India Limited with respect to recent news item captioned Hindujas Gulf Oil scouts acquisitions in Asia, South America ahead of global listing. The response from the Company is awaited.",
+    "doc_id": "106839197",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106839425",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — We are pleased to enclose herewith a Press Release titled - \"Gulf Oil Kicks-off celebrations marking 125 years of global brand\".",
+    "doc_id": "106842272",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "News Verification — The Exchange has sought clarification from Gulf Oil Lubricants India Limited with respect to recent news item captioned Hindujas Gulf Oil scouts acquisitions in Asia, South America ahead of global listing. The response from the Company is attached.",
+    "doc_id": "106844115",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — We wish to inform you regarding the change in the Corporate Office address of KFin Technologies Limited, Registrar and Share Transfer Agent (\"RTA\") of the Company effective from December 1, 2026.",
+    "doc_id": "106874153",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Appointment — We wish to inform you that, the Board of Directors at their meeting held today, i.e. Friday, December 11, 2026, based on the recommendation of the Nomination and Remuneration Committee, has appointed Ms. Nidhi Tanna as Company Secretary and Compliance Officer, designated as Key Managerial Personnel (\"KMP\") of the Company with effect from December 14, 2026.",
+    "doc_id": "106884941",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gulf Oil Lubricants India, a Hinduja Group company, makes and sells automotive and industrial lubricants under the Gulf brand. It sells through a retail channel (B2C) and to vehicle makers, their franchisee workshops, and industrial, infrastructure, mining and marine customers (B2B). It also sells AdBlue (a diesel exhaust fluid), batteries, and EV chargers through its 65%-owned subsidiary Tirex. B2C is usually about 55% of lubricant sales and B2B about 45%, though the split was about 50-50 in Q2 FY27. Exports are now about 10% of the lubricant business, motorcycles and cars (personal mobility) are about 21% of volume, and management puts its overall market share at 7% to 8%.",
+  "new": [
+   {
+    "name": "Tirex EV chargers (DC and AC)",
+    "kind": "business_line",
+    "what": "Tirex makes fast (DC) chargers, mainly for electric buses, and slow (AC) chargers for car makers MG and VinFast. Gulf first bought 51% of Tirex and raised its stake to 65.18% in November 2025 for ₹38.09 crore. Tirex crossed ₹100 crore of revenue in FY26 and did about ₹33 crore in Q2 FY27, up 78%. Capacity is being raised to 3,000 chargers, and the business is the company's main step outside lubricants.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Gulf held 51% before FY26 (the documents do not give the date) and acquired a further 14.18% on 2025-11-14. At first acquisition Tirex's last reported turnover was ₹12 crore.",
+    "numbers": {
+     "revenue_cr": 33,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026); FY26 above ₹100 crore",
+     "share_of_sales_pct": null,
+     "growth_pct": 78,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our first aim is to have a INR300 crores to INR400 crores top line from this business in the next 3 years to 4 years' time",
+     "market": "8% to 10% share of the DC charger business; 35-40% share of new DC chargers for buses (T2, T3)"
+    },
+    "numbers_note": "₹33 crore is about 2.3% of the ₹1,409 crore consolidated sales of the latest quarter (own arithmetic). The new Tirex plant is funded with equity and borrowings, but no capex amount is stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹300-400 crore target set against trailing sales of ₹4,809 crore equals about 6-8%. The share would be lower if lubricant sales keep rising.",
+    "earnings_effect": "Management said Tirex would close FY26 above ₹100 crore with a positive EBITDA. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, on Tirex, Manish will add, but we've had a good quarter. I think Tirex, 78% growth in revenue. Of course, the bases are low, but still we have done, I think last year was INR 18 crore, now we have done about INR 33 crore plus."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our first aim is to have a INR300 crores to INR400 crores top line from this business in the next 3 years to 4 years' time, and then we'll build on that."
+     },
+     {
+      "doc": "T4",
+      "quote": "But overall, we are looking definitely to close above INR100 crores for sure for this business in this year with a positive EBITDA."
+     }
+    ],
+    "watch": "Growth depends on government e-bus tenders turning into depot installations, which slowed in Q1 FY27, and margins have never been disclosed."
+   },
+   {
+    "name": "Synthetic and premium lubricants (Syntrac and others)",
+    "kind": "product",
+    "what": "The company is pushing fully synthetic and other premium oils, including new Syntrac motorcycle oil variants launched in late 2025. It has also launched fire-resistant and zinc-free hydraulic oils and synthetic gear oils. These products are still single digits of volume, and management wants them at about 10% of the portfolio in 3-4 years.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "New Syntrac variants were launched in 2025 (T5), and a new range at India Bike Week in December 2025 (F004).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over a period of next 3 to 4 years, make it synthetic range about 10% of our portfolio",
+     "market": null
+    },
+    "numbers_note": "The target is stated as a share of the portfolio, likely by volume, not of revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management targets synthetics at about 10% of the portfolio in 3-4 years, from single digits today, rising by at least 1-1.5 percentage points a year.",
+    "earnings_effect": "Higher margin than the existing mix. Management says that as its share rises 'our margin profile will keep further improving', but these products also need matching investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, this is a range which we want to, over a period of next 3 to 4 years, make it synthetic range about 10% of our portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "So currently, they are single digit in terms of our volumes, but we expect it to go up by at least 1 or 1.5 percentage every year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And as and when the percentage of that contribution goes up, our margin profile will keep further improving."
+     }
+    ],
+    "watch": "This is an extension of the existing range, and with steep price increases customers may trade down rather than up."
+   },
+   {
+    "name": "70% capacity expansion at Chennai and Silvassa",
+    "kind": "capacity",
+    "what": "The company is raising lubricant manufacturing capacity by 70%, to 240 million litres, at its Chennai and Silvassa plants. Total capex is about ₹60-62 crore. Chennai should be ready by the end of Q3 FY27, but Silvassa has slipped one to two months to Q1 FY28. Until then the plants are running third shifts.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "₹55 crore of capex was announced before February 2026, and ₹5-7 crore more was sanctioned recently (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 62,
+     "target": "a 70% increase in manufacturing capacity to 240 million litres by March 2027",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as 'around INR 60 crore, INR 62 crore'; the upper figure is used.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The new capacity serves the existing lubricant business rather than a separate sales line. Management says volume growth will follow market demand, not capacity.",
+    "earnings_effect": "Mainly an operational benefit. Management says manufacturing cost is a very small part of the cost sheet, so savings are minor.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "the company is investing ahead of demand, targeting a 70% increase in manufacturing capacity to 240 million litres by March 2027"
+     },
+     {
+      "doc": "T1",
+      "quote": "So now the total capex for expansion is around INR 60 crore, INR 62 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "So maybe we should be ready by quarter 1 of next year."
+     }
+    ],
+    "watch": "Silvassa has already slipped past the March 2027 target."
+   },
+   {
+    "name": "Data centre liquid-cooling fluids",
+    "kind": "product",
+    "what": "With its global parent's formulations, the company has developed two fluids for liquid-cooled data centres, one synthetic (PAO-based) and one mineral-based, and now makes them in India. They have passed material-compatibility tests, and the next step is trials in data centres. There is no revenue yet, and the latest call (T1) gives no update.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Developed during 2025 (T5: 'over the last 6 months').",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Even if all data centres converted, less than 1% of India's automotive and industrial lubricant volume"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management itself says the whole Indian market would be under 1% of industry lubricant volume even with full conversion to liquid cooling.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Now we're happy to share with you that these products are now tested for their critical material compatibility parameters for the components that are used, soon we will be testing this in data centers to see."
+     },
+     {
+      "doc": "T5",
+      "quote": "But in India, if everything were to get converted, which is very, very small now, this is going to be less than 1% of the total volume, if you take entire automotive industrial, if you take out process oils and transformer oil."
+     }
+    ],
+    "watch": "No customer or field trial has been reported, and management calls it a niche market."
+   },
+   {
+    "name": "EV fluids",
+    "kind": "product",
+    "what": "The company sells fluids for electric vehicles and says it has already been approved by a number of vehicle makers. No sales figures are given.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Not stated; mentioned in May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or market size is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And EV fluids, we have already got into a number of OEMs, and we will be happy to share with you a few more names shortly as we see that portfolio growing."
+     }
+    ],
+    "watch": "The customer names promised by management have not been given in later calls."
+   },
+   {
+    "name": "ElectreeFi EV software (SaaS) and Indra investment",
+    "kind": "business_line",
+    "what": "The company has invested in a software-as-a-service business for EV charging, ElectreeFi, which it says is adding car makers as customers and works alongside Tirex. It also holds a global investment in Indra, a UK maker of AC chargers, and is studying bringing those chargers to India.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or investment amount is stated for either.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And a lot of synergy with our software as a service Company, ElectreeFi, is going to materialize, and we are adding new OEMs there."
+     },
+     {
+      "doc": "T3",
+      "quote": "we also have a global investment in a company called Indra which is a leader in the U.K. market, one of the leading companies."
+     }
+    ],
+    "watch": "There is no disclosure of size, ownership or profitability."
+   },
+   {
+    "name": "Batteries",
+    "kind": "product",
+    "what": "The company sells batteries through its outlets. Revenue was close to ₹80 crore last year and about ₹20 crore in Q1 FY27. Management plans 10-15% annual growth.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "Q1 FY27; about ₹80 crore 'last year'",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Normally, we look at 10%, 15% growth.",
+     "market": null
+    },
+    "numbers_note": "The documents also say Tirex did about ₹80 crore in FY25. The battery figure given in T2 for 'last year' is taken as stated, but the two may be confused.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹80 crore growing 10-15% a year reaches about ₹110-120 crore in three years. That is roughly 2% of current trailing sales of ₹4,809 crore and less as total sales grow.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So battery, we have seen a good quarter in terms of sales. We are obviously expanding our outlets. So, we, I think, last year did about INR80 crores, right, close to INR80 crores."
+     }
+    ],
+    "watch": "Management's planned growth is slower than the core business, so the line is unlikely to matter much."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-19",
+    "what": "Lubricant partnerships with construction equipment makers ACE, Ammann India and XCMG; Gulf is the official lubricants partner for Ammann's entire equipment portfolio",
+    "customer": "ACE, Ammann India, XCMG",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "These collaborations significantly strengthen Gulf's presence in the construction and infrastructure segment, aligning with India's accelerating infrastructure development."
+   },
+   {
+    "date": "2026-02-20",
+    "what": "Multi-year renewal of the tractor lubricant agreement with Mahindra",
+    "customer": "Mahindra & Mahindra (Farm Equipment)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "and Mahindra & Mahindra Limited (Farm Equipment Business – Mahindra Tractors Division) yesterday announced the strategic multi-year renewal of their partnership, reinforcing a growing collaboration that has spanned more than a decade."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "New B2B industrial customers provided about a third of incremental growth in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And I think some of the B2B industrial customers that came in, nearly 1/3 of the incremental growth is from new customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-14",
+    "kind": "acquisition",
+    "with": "Existing shareholders of Tirex Transmission",
+    "what": "Bought a further 14.18% of Tirex, taking the stake to 65.18%",
+    "opens": "More control over and share of the EV charger business",
+    "value_cr": 38.09,
+    "doc": "F001",
+    "quote": "The total consideration paid by the Company for the said acquisition was ₹ 38.09 crores and the said shares have been transferred to the Company, thereby, completed the transaction."
+   },
+   {
+    "date": "2026-01-19",
+    "kind": "partnership",
+    "with": "ACE, Ammann India, XCMG",
+    "what": "OEM-approved and genuine-oil lubricant ranges for construction equipment",
+    "opens": "Deeper presence in construction and infrastructure",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "basically Ammann India, which is a global leader in road building machinery and we are the official lubricants partner for the entire equipment portfolio."
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "partnership",
+    "with": "Mahindra & Mahindra (Tractors)",
+    "what": "Multi-year renewal of the tractor lubricant alliance",
+    "opens": "Continued tractor OEM and franchisee-workshop volume",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "and Mahindra & Mahindra Limited (Farm Equipment Business – Mahindra Tractors Division) yesterday announced the strategic multi-year renewal of their partnership, reinforcing a growing collaboration that has spanned more than a decade."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Indra (UK)",
+    "what": "Global investment in an AC charger maker",
+    "opens": "A possible AC charger technology source for India",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we also have a global investment in a company called Indra which is a leader in the U.K. market, one of the leading companies."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia crisis and a near-closed Strait of Hormuz disrupted base oil supply. Gulf kept supplying customers when others could not, won new ones, and grew lubricant volume 17% in Q1 and 16% in Q2 FY27.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "we have been able to make this sort of crisis situation into an opportunity for all of us and really optimized on the opportunities."
+   },
+   {
+    "condition": "Crude and base oil costs surged and the industry raised prices steeply. Revenue rose 44% in Q2, but the EBITDA margin dipped to 11.8%, and further cost rises in additives are pending.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Some of our other cost components like additive, et cetera, have been strengthening further in terms of cost and additive companies have been taking some price hikes."
+   },
+   {
+    "condition": "B2C retail prices rose by close to 100% in a few months, which raises the risk of rollbacks and customers trading down later.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the kind of price increase which has happened in the last 3 months, 4 months in B2C is in terms of almost touching to 3 digits."
+   },
+   {
+    "condition": "Global supply tightness lifted export demand, and exports are now about 10% of lubricants.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In the last six months, exports have gone up because of the global supply situation as well supply-demand situation."
+   },
+   {
+    "condition": "GST cuts on vehicles and tractors lifted vehicle sales, which supports factory-fill and workshop demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "As mentioned, the GST rationalization for ICE vehicles has improved, and this is really providing a renewed sense of optimism amongst the consumers, also creating additional growth opportunities, while EV also grows, which is an area of our entry and growth."
+   }
+  ],
+  "summary": "The main new business is Tirex, an EV charger maker in which Gulf now holds 65%. Tirex did over ₹100 crore in FY26 and about ₹33 crore in Q2 FY27 (+78%), and management targets ₹300-400 crore in 3-4 years, which would be roughly 6-8% of today's ₹4,809 crore sales. Tirex is said to be EBITDA-positive, but its margins are not disclosed. Smaller, earlier-stage bets include data centre cooling fluids (still in testing, in a market management calls under 1% of industry volume), EV fluids, the ElectreeFi charging software business and the Indra investment; none has disclosed revenue. In the core business, the push into synthetics aims to reach about 10% of the portfolio and lift margins, and a ₹60-62 crore expansion will raise capacity 70% to 240 million litres by around Q1 FY28. The biggest change this year is outside the company: the Hormuz supply crisis drove 16-17% volume growth and about 45% revenue growth through share gains and price increases. It has also squeezed percentage margins to 11.8%, swollen working capital, and may partly reverse when supply normalises.",
+  "nothing_new_because": null
+ }
+}

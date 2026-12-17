@@ -140,7 +140,7 @@ From the documents:
 - *call of 17 Nov 2026* — “One thing you also do have to remember is that the rupee is about 10% to 15% weaker this year compared to what it was 1 year ago.”
 - *filing of 15 May 2026* — “Renaissance Global Limited (RGL) wishes to clarify that the recent revision in import duty on gold and silver from 6% to 15%, and on platinum from 6.4% to 15.4%, is not likely to materially affect RGL’s business operations or financial performance.”
 
-**Across the industry** (Gems, Jewellery And Watches): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Gems, Jewellery And Watches): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

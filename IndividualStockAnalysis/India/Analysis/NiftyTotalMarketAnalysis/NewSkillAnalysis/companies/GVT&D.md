@@ -225,11 +225,11 @@ From the documents:
 - *call of 14 Aug 2026* — “Number two, there is some impact of elevated commodity prices impacting lower savings in execution compared to the initial plan.”
 - *call of 5 Nov 2026* — “So yes, supply chain today is one of the things which can have a very severe impact on the operations.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

@@ -1,0 +1,861 @@
+{
+ "symbol": "QUESS",
+ "stamp": "beb1a6078a9c9b9697b3ba9b3dc6a727",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:51:13",
+ "usage": {
+  "input": 144124,
+  "output": 12390,
+  "seconds": 101
+ },
+ "cost_usd": 0.824296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 16400.0,
+   "sales_prev_ttm_cr": 15158.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4396.0,
+   "sales_growth_latest_quarter": 0.14718162839248428,
+   "opm_pct": 1.9,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 826
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845360",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106765003",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721942",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613274",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518416",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837525",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716184",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — incorporation of a wholly-owned step-down subsidiary in Singapore",
+    "doc_id": "106441122",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106462013",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Management — change in Management - Appointment of CEO and CFO and Chanage in designation of ED",
+    "doc_id": "106462020",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Authorisation to determine the materiality of information or event",
+    "doc_id": "106462030",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Quess Corp elevates Lohit Bhatia to CEO to lead next phase of growth\".",
+    "doc_id": "106462041",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Allotment of equity shares under the Quess Stock Ownership Plan-2020'.",
+    "doc_id": "106471418",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106476864",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — Change in SMP",
+    "doc_id": "106488052",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Quess Corp Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106510334",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Quess delivers robust 28% YoY EBITDA growth to &#8377;80 cr; announces interim dividend of &#8377;5 per share\".",
+    "doc_id": "106510352",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513660",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106515133",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — 'Allotment of equity shares under the Quess Stock Ownership Plan-2020'",
+    "doc_id": "106542622",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106558535",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — Quess Stock Ownership Plan",
+    "doc_id": "106558537",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — 'Allotment of equity shares under the Quess Stock Ownership Plan-2020'",
+    "doc_id": "106565666",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI Listing Regulations",
+    "doc_id": "106575655",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106578778",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Refund from Income Tax",
+    "doc_id": "106584164",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — 'Reminder Letter to shareholders for claiming unclaimed dividends and updation of KYC Information'",
+    "doc_id": "106592730",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — the refund of Rs. 155.11 Cr under the Income Tax Act, 1961",
+    "doc_id": "106601089",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — the refund of Rs. 42.24 Cr under the Income Tax Act, 1961",
+    "doc_id": "106603048",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Quess Corp Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608810",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Quess Corp delivers EBITDA of &#8377;312 cr, Up 19% YoY in FY26; Board announces total dividend of &#8377;6 per share\".",
+    "doc_id": "106608833",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Mr Anish Thurthi as Non- Executive Director of the company w.e.f. May 04, 2026.",
+    "doc_id": "106608901",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Mr Anish Thurthi as Non- Executive Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106608932",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Resignation — Resignation of Mr Chandran Ratnaswami as Non- Executive Director of the company w.e.f. May 31, 2026.",
+    "doc_id": "106608954",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — authorisation to determine the materiality of an event.",
+    "doc_id": "106608982",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106608986",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — the \"Communication to shareholders w.r.t. deduction of tax at source on the Special Interim Dividend declared for the Financial Year 2025-26\"",
+    "doc_id": "106616548",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — the submission Of The Trust Deed Of The Quess Corp Limited Employees Welfare Trust",
+    "doc_id": "106617207",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — allotment of equity shares under the Quess Stock Ownership Plan 2020",
+    "doc_id": "106658940",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Intimation of receipt of In-principle approvals from BSE and NSE for listing up to a maximum of 52,50,000 equity shares of face value &#8377;10/- each under the Quess Stock Ownership Plan 2026 '.",
+    "doc_id": "106666633",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"Quess Partners with IGS and IPA to Open Indo Japan GCC Corridor\".",
+    "doc_id": "106670745",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Reminder Letter sent to holders of physical securities for updating the KYC details",
+    "doc_id": "106704863",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — the Annual General Meeting and the Record Date for the payment of final dividend",
+    "doc_id": "106709824",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Communication to shareholders w.r.t. deduction of tax at source on the Final Dividend for theFinancial Year 2025-26",
+    "doc_id": "106710447",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Quess Corp Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716166",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Quess Corp® Posts Strong Q1 FY27 Results; PAT Up 61% YoY at Rs. 82 Crore\".",
+    "doc_id": "106716178",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — letter sent to the physical shareholders",
+    "doc_id": "106719759",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106757077",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106757131",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Transcript for the 19th AGM'.",
+    "doc_id": "106765003",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106767763",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Communication regarding remittance of the Final Dividend for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106774675",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106779649",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106781697",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806925",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Quess Corp Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837502",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Quess Corp crosses headcount milestone of 500k in Q2;PAT grows 44% YoY to &#8377;75 Crore\".",
+    "doc_id": "106837519",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Update on the proposed change in Registrar to an Issue and Share Transfer Agent (RTA) of theCompany",
+    "doc_id": "106837535",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106842763",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106866298",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106870483",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873086",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — Allotment of equity shares under the Quess Stock Ownership Plan 2020",
+    "doc_id": "106873357",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875569",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880656",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) initiated or orders passed — order passed by the GST Authority",
+    "doc_id": "106885151",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Quess Corp is India's largest staffing company, with about 5,04,000 associates and over 2,300 clients. It places and manages contract workers for enterprises. In H1 FY27 it had revenue of ₹8,578 crore across three core segments. General Staffing is blue- and grey-collar staffing for consumer/retail/telecom, BFSI, manufacturing and construction clients, at ₹7,419 crore (86% of revenue, 53% of operating profit). Professional Staffing is IT and GCC talent, at ₹506 crore (6% of revenue, 27% of profit). The Overseas business in Singapore, Malaysia, the Philippines, Sri Lanka, Vietnam and the Middle East brought in ₹651 crore (8% of revenue, 21% of profit). There are also small digital platforms. Margins are thin: the consolidated EBITDA margin is about 2.0–2.1%, against roughly 1.5% in General Staffing, 10.5–12% in Professional Staffing and 6–7% in Overseas.",
+  "new": [
+   {
+    "name": "Quess 2.0 global talent corridors (Indo-Japan GCC corridor and outbound talent mobility)",
+    "kind": "geography",
+    "what": "Quess is building partner-led, capital-light 'corridors' in both directions. Foreign companies, starting with Japan, are to set up GCCs in India using Quess talent, and skilled Indian workers are placed abroad in healthcare, technology, MEP & civil, hospitality and finance. The Japan corridor was signed through a subsidiary with IGS and IPA in June 2026 and is described as in execution. Quess has also signed an MOU with IOM, is a founding member of GSMAI, and has mobilized 135 workers to the UAE in H1 FY27. Europe/Nordics, Israel and North America are still at discussion or exploration stage.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Japan collaboration announced 23 June 2026; the corridor strategy was set out in the Q1 FY27 presentation (July 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Aspiration: ~20–25% of revenue dollar-linked within 3–4 years (vs about 7% today); described by management as 'an aspiration rather than a guidance'",
+     "market": "Worldwide HR services about $700 billion, of which about $680 billion lies outside India; US, Canada, Nordics, UK and Japan make up 60–65% of that"
+    },
+    "numbers_note": "The 7% current dollar-linked share and the 20–25% aspiration cover all dollar-linked, higher-margin revenue, including the existing Overseas business. The documents give no separate revenue for the corridors.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing is the aspiration to lift dollar-linked revenue from about 7% to 20–25% of total in 3–4 years. That would add roughly 13–18 points of share, but the aspiration includes the existing Overseas segment and GCC work. Management declined to give margins or revenue for the corridors until MSAs are signed and delivery has begun.",
+    "earnings_effect": "Management expects corridor margins to be closer to the international and professional businesses and 'much lesser than' General Staffing in mix terms. It aims for 65% of profit from higher-margin businesses, against about 50% today. It gave no specific corridor margin and has made investments in skills and people for these lines.",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "In partnership with Japan-based Institution for a Global Society (IGS) and Indo-Pacific Advisory (IPA), the initiative aims to open opportunities for Japanese companies to set up GCCs in India across AI, engineering, cybersecurity, BFSI, and digital transformation."
+     },
+     {
+      "doc": "T1",
+      "quote": "Quess is a founding member of GSMAI, has signed an MOU with IOM, UN migrations division and has mobilized 135 workers to the UAE so far in the first half of the year."
+     },
+     {
+      "doc": "P2",
+      "quote": "Aspiration: ~20–25% of revenue dollar-linked within 3–4 years, changing the very colour of the company"
+     }
+    ],
+    "watch": "No corridor revenue is disclosed, only 135 workers have been mobilized, and success depends on partners, visas and trade agreements outside Quess's control."
+   },
+   {
+    "name": "Higher-margin General Staffing verticals: construction, value-added services and manufacturing",
+    "kind": "business_line",
+    "what": "Within General Staffing, Quess has built verticals over the last 2–3 years that earn more per associate than its traditional flat-fee consumer and BFSI staffing. Construction is about 2 years old and value-added services about 1.5–2 years. Manufacturing was the fastest-growing vertical in Q2 FY27, adding 7,800 associates, with about 10 car makers as customers. Construction EBITDA grew 71% year-on-year in Q2 FY27, and the vertical earned 8.3% margins in FY26, against roughly 1.5% for General Staffing as a whole.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last 2–3 years; construction about 2 years, VAS about 1.5–2 years (per T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 71,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "General Staffing margin to move to 1.5–1.6% in the near term and 1.8% in the medium to long term (Q3 FY26 call); PAPM 'will tend to move upwards' as these verticals grow",
+     "market": null
+    },
+    "numbers_note": "The 71% growth is construction EBITDA growth year-on-year in Q2 FY27, not revenue growth. Management says the three verticals together are 'about 20%' (stated as 18–20%) of the General Staffing business. No rupee revenue is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "General Staffing is 86% of revenue, and management says construction, VAS and manufacturing together are about 18–20% of it. That implies these verticals are already in the mid-teens as a share of total sales, and management intends them to grow faster than the traditional verticals.",
+    "earnings_effect": "Higher margin than core staffing. In manufacturing, gross margin is 5–6% against 2–3% in consumer, and PAPM is ₹800–1,100 against ₹600–700. Construction earned 8.3% margins in FY26. These verticals carry 15–30 day credit instead of collect-and-pay, which slightly weighs on collections.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continue to build higher-margin verticals such as construction, where EBITDA grew 71% year-on-year, along with value-added services and manufacturing, while growing our core volume segments of consumer, retail, telecom and banking."
+     },
+     {
+      "doc": "T1",
+      "quote": "Construction and VAS are still by the size and scale of our business, small, but when you put all 3 together, they are about -- 20%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our Construction vertical delivered margins of 8.3% in FY26, well above the General Staffing average for the industry."
+     }
+    ],
+    "watch": "Construction and VAS are still small, and the mix shift has not yet lifted General Staffing margins much above about 1.5%."
+   },
+   {
+    "name": "GCC-focused Professional Staffing",
+    "kind": "customer_class",
+    "what": "Since 2020–21, Quess has shifted its IT staffing towards Global Capability Centres set up in India by foreign companies, which hire experienced, niche-skilled talent. GCCs now contribute about 71% of Professional Staffing headcount and revenue. That shift took segment EBITDA margins from about 4.7% to 11–12.7%. The segment signed a record 62 new contracts in H1 FY27, more than in all of FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Pivot began in 2020–2021; GCCs became about 70% of the segment by FY26",
+    "numbers": {
+     "revenue_cr": 506,
+     "revenue_period": "H1 FY27 (whole Professional Staffing segment)",
+     "share_of_sales_pct": 6,
+     "growth_pct": 8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Professional Staffing margin guidance 11% to 12% with an exit near 12%; 10–11% headcount growth and 12–13% revenue growth expected for the year (Q4 FY26 call)",
+     "market": "2,100+ to 2,407 GCCs in India, 250–300 new ones a year; Quess has captured about 10% of them"
+    },
+    "numbers_note": "The revenue, share and growth figures are for the whole Professional Staffing segment, of which GCCs are about 71%. No separate GCC revenue in ₹ crore is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Professional Staffing was ₹930 crore in FY26 (about 6% of ₹15,305 crore), and GCCs are about 70% of it, so roughly 4% of sales. Guided growth of 12–13% is close to group revenue growth (15% in H1), so the share is unlikely to rise much in three years.",
+    "earnings_effect": "Much higher margin than the group, at 10.5–12.7% EBITDA against about 2% for the group. Q2 FY27 margin fell to 10.5% from 12.2% because of front-loaded investment in leadership, sales and delivery; management says it would have been 11.7% without that spending.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Global Capability Centres now account for more than 70% of its headcount and close to 70% of its revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "India has about 2,407 GCCs as we speak. As of date, we have been able to capture only 10% of them."
+     }
+    ],
+    "watch": "Segment revenue growth has been only single to low double digits, and EBITDA fell 2% year-on-year in Q2 FY27 while the new investments wait to pay back."
+   },
+   {
+    "name": "Quess IT Solutions (managed technology solutions practices)",
+    "kind": "business_line",
+    "what": "The IT staffing business has been renamed Quess IT Solutions. It has hired senior practice leaders in cybersecurity, data and AI, and program management, and aims to win its first solutions project in H2 FY27. This would move Quess beyond supplying people towards delivering projects, alongside a GCC-as-a-Service offering (Origint).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Renamed and leaders hired during H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Aim to land the first solutions project in the second half of FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target size is given; only the intent to land a first project in H2 FY27.",
+    "earnings_effect": "Investment phase: the leadership and practice investment cut Professional Staffing margin to 10.5% in Q2 FY27. Management says the investment is for the next 3–4 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our IT Staffing business is now Quess IT Solutions with senior practice leaders in cybersecurity, data and AI and program management. We aim to land our first solutions project in second half of this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "if these investments in the first quarter and the second quarter would not have been done, our margin for the PS business would have been at 11.7%."
+     }
+    ],
+    "watch": "No solutions project has been won yet, and the investment currently depresses margins."
+   },
+   {
+    "name": "Digital platforms: BCPL payroll/HRMS, Hamara Jobs and fractional workforce platform",
+    "kind": "product",
+    "what": "Quess runs a blue/grey-collar job platform (Hamara Jobs, with 12.6 million+ job seekers), an HRMS (Hamara HR) and a gig platform. BCPL, the digital platform business, turned EBITDA positive in Q2 FY27, and its paying clients grew from 14 to 54 between March and September 2026. An AI-enabled SaaS payroll module is being built. A first fractional-workforce deal with a large FMCG brand covers about 350 associates, with the platform going fully live in January 2027.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Investment over the last 6 quarters; first EBITDA-positive quarter in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Break even for FY27 after absorbing investments; positive numbers from next year onwards",
+     "market": null
+    },
+    "numbers_note": "BCPL's burn in FY26 was nearly ₹6 crore. No revenue is stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The business has only 54 paying clients and only recently reached break-even after a ₹6 crore annual burn. Nothing stated suggests it can become a material part of ₹16,400 crore of sales.",
+    "earnings_effect": "Moving from losses (about ₹6 crore burn in FY26) to break-even for FY27 and expected to turn positive afterwards.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "BCPL has turned EBITDA positive in Q2 after a burn of nearly INR6 crores in the last financial year. Paying clients have grown from 14 in March to 54 in September across enterprises, MSMEs and government."
+     },
+     {
+      "doc": "T1",
+      "quote": "We've signed our first fractional workforce deal with a large FMCG brand for about 350 associates to be deployed through the platform, while the work on the digital platform will continue till January 2027 when it goes completely live."
+     }
+    ],
+    "watch": "Profitability is one quarter old, and the fractional platform is not yet fully live."
+   },
+   {
+    "name": "AI-led sourcing and service engines (Brain, QMS, Project Confluence)",
+    "kind": "technology",
+    "what": "Quess has built an AI sourcing engine ('the Brain'). It has generated over 1.4 lakh candidate leads and about 24,700 offers, and already supplies about 13% of General Staffing hiring at lower cost. Quess has also launched an AI associate-query system (QMS), and a single client-to-cash platform (Confluence) goes live in phases from January 2027. These lower cost-to-serve rather than create new revenue streams.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Brain operating during FY27; QMS formally launched 2 October 2026; Confluence Phase 1 due January 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "35,000 to 40,000 offers from the Brain channel in H2 FY27; AI to answer half of associate queries by December and up to 80% by March 2027",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are internal productivity tools rather than products sold to customers, so the documents give no basis for any sales share.",
+    "earnings_effect": "Management says the tools deliver hiring 'at a much lower cost and faster time to service'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Brain channel already accounts for about 13% of our General Staffing hiring at a much lower cost and faster time to service."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect 35,000 to 40,000 offers from this channel in H2."
+     }
+    ],
+    "watch": "The cost savings are not quantified, so the effect on General Staffing margins remains unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "First fractional workforce deal, for about 350 associates to be deployed through the digital platform",
+    "customer": "A large FMCG brand (unnamed)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We've signed our first fractional workforce deal with a large FMCG brand for about 350 associates to be deployed through the platform, while the work on the digital platform will continue till January 2027 when it goes completely live."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-23",
+    "kind": "partnership",
+    "with": "Institution for a Global Society (IGS) and Indo-Pacific Advisory (IPA), Japan",
+    "what": "Strategic collaboration through Quess International Services Pvt Ltd to establish an Indo–Japan GCC corridor",
+    "opens": "Japanese companies setting up GCCs in India, plus placement of Indian talent in Japan, as a source of dollar-linked, higher-margin work",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "In partnership with Japan-based Institution for a Global Society (IGS) and Indo-Pacific Advisory (IPA), the initiative aims to open opportunities for Japanese companies to set up GCCs in India across AI, engineering, cybersecurity, BFSI, and digital transformation."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "IOM (UN migration agency); founding membership of GSMAI",
+    "what": "MOU and industry membership supporting international mobility of Indian workers",
+    "opens": "Outbound talent mobility corridors, starting with placements in the UAE",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Quess is a founding member of GSMAI, has signed an MOU with IOM, UN migrations division and has mobilized 135 workers to the UAE so far in the first half of the year."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The new Labour Codes and the rise in the PF wage ceiling from ₹15,000 to ₹25,000 are pushing employment towards formal, compliant employers. They also added a one-time, pass-through revenue of ₹298 crore in H1 FY27, which carried no profit.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So everything which is being done from the last year will eventually become a tailwind for Quess Corp because formality will increase"
+   },
+   {
+    "condition": "Rapid growth of foreign-owned Global Capability Centres in India is creating demand for experienced technology talent.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Over 2,100 GCCs operate in India today, and 250 to 300 new centres are being added every year."
+   },
+   {
+    "condition": "Regulators are restricting what banks can outsource; BFSI headcount share in General Staffing has been falling.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "As you know, there is a strong regulatory headwind in our industry, what can and cannot be outsourced."
+   },
+   {
+    "condition": "Geopolitical tension in the Middle East kept revenue in the region's high-margin business flat.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The Middle East delivered a margin of 14.2%, with flat revenues due to the geopolitical situation."
+   },
+   {
+    "condition": "AI is displacing some categories of contract work, although management expects the net effect to favour higher-value roles.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "AI is also here to look at certain displacements in certain categories of the contractual work."
+   }
+  ],
+  "summary": "Quess is a large, thin-margin staffing company, about 86% blue-collar General Staffing, trying to tilt its mix towards higher-margin, dollar-linked work it calls Quess 2.0. The genuinely new piece is the set of partner-led international talent corridors: an Indo-Japan GCC corridor signed in June 2026, an IOM MOU, and 135 workers mobilized to the UAE. These carry no disclosed revenue yet, and the only sizing is an aspiration (not guidance) to lift dollar-linked revenue from about 7% to 20–25% of sales in 3–4 years, which includes the existing Overseas business. The larger, already-visible shifts are adjacent to the core. The first is construction, value-added services and manufacturing staffing, about 18–20% of General Staffing, with construction earning 8.3% margins against about 1.5% for the segment. The second is GCC-led professional staffing, roughly 4% of sales at 11–12% margins. Smaller items are early-stage: Quess IT Solutions (no project won yet), the digital platforms (just reached EBITDA break-even), and internal AI tools that cut hiring costs. If the mix shift works, earnings could grow faster than sales, as profit from the high-margin segments is already about half the total. But the corridors are unproven, Professional Staffing margins dipped to 10.5% during the current investment phase, and recent revenue growth was flattered by one-time Labour Code pass-through revenue.",
+  "nothing_new_because": null
+ }
+}

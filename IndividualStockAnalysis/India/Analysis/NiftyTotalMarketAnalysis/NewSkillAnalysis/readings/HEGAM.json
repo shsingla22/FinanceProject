@@ -1,0 +1,1715 @@
+{
+ "symbol": "HEGAM",
+ "stamp": "1b09c0c15077aa932f00dc0af4d12dbc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:42:10",
+ "usage": {
+  "input": 191500,
+  "output": 18296,
+  "seconds": 144
+ },
+ "cost_usd": 1.13192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1985.0,
+   "sales_prev_ttm_cr": 1804.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 430.0,
+   "sales_growth_latest_quarter": 1.4431818181818183,
+   "opm_pct": 46.0,
+   "industry": "Electrodes & Refractories",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 862
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year",
+   "the letters of 7 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857546",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713863",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614314",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537054",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506665",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845809",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-23",
+    "title": "Investor presentation",
+    "doc_id": "106708618",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435336",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — HEG Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435421",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106435422",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106435466",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106435467",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106435468",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Approval for the Proposed Subscription of Unsecured Unlisted Optionally Convertible Debentures of TACC Limited (Wholly Owned Subsidiary Company)",
+    "doc_id": "106435526",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Sale of Stake held By Bhilwara Infotechnology Limited, a Wholly Owned Subsidiary Company, in Texnere India Private Limited",
+    "doc_id": "106435568",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Appointment of Shri Puneet Anand, as President, Group Chief Strategy Officer and Key Managerial Personnel (KMP) of the Company with effect from December 1, 2025",
+    "doc_id": "106435569",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Show Cause Notices for GST",
+    "doc_id": "106435570",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Shri Puneet Anand (contact details: +91,-1,20- 4390300, Fax no. +91,-'1,20- 4277841, email id: puneet.anand@lnibhilwara.com) will also be authorized in addition to existing KMP's for the purpose of determining materiality of an event/information as per Regulation 30(5) of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106435571",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'RTA Report On Re-Lodgment Of Transfer Requests Of Physical Shares.'.",
+    "doc_id": "106444751",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — Assignment of ESG Score by SES ESG Research Pvt Ltd.",
+    "doc_id": "106450862",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulation,2015'.",
+    "doc_id": "106453942",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulation,2015'.",
+    "doc_id": "106454074",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — report on Re-lodgment of Transfer Requests of Physical Shares.",
+    "doc_id": "106463305",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed relating to Bhilwara Infotechnology Limited (BIL), a wholly owned subsidiary of HEG Limited:",
+    "doc_id": "106466341",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Press Release — a press release dated December 24, 2025, titled \"Press Release issued by Bhilwara Energy Limited (Associate Company) of the Company, announcing the acquisition of 100% Stake in 76 MW Phata Byung Hydroelectric Project in Uttarakhand.\".",
+    "doc_id": "106476846",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'RTA Report On Re-Lodgment Of Transfer Requests Of Physical Shares.'.",
+    "doc_id": "106490789",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Update on Composite Scheme of Arrangement'.",
+    "doc_id": "106493114",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates on 'Update on Composite Scheme of Arrangement'.",
+    "doc_id": "106493123",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Allotment of Optionally Convertible Debentures (OCD's) by TACC Limited (\"Wholly Owned Subsidiary\") to the Company.",
+    "doc_id": "106493286",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Demerger Update Webinar Scheduled For January 19, 2026 At 16:00 Hours IST",
+    "doc_id": "106496473",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulation,2015'.",
+    "doc_id": "106500018",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106528715",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — HEG Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528788",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — grant of Corporate Guarantee on behalf of TACC Limited, a Wholly Owned Subsidiary Company.",
+    "doc_id": "106528819",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr. Salil Bawa as President-Investor Relations of the company w.e.f. February 10, 2026.",
+    "doc_id": "106528820",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Winding Up and Discontinuation of the Medical Transcription Business of Bhilwara Infotechnology Limited, a Wholly Owned Subsidiary of the Company with effect from 1st March, 2026.",
+    "doc_id": "106528850",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — approval for transfer of 51% equity stake held by Bhilwara Energy Limited (Associate Company) in Malana Power Company Limited to Chango Yangthang Hydro Power Limited (Wholly Owned Subsidiary Company of Bhilwara Energy Limited), subject to Bhilwara Energy Limited obtaining its Shareholder s Approval and other applicable approvals, if any.",
+    "doc_id": "106528851",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Outcome of Board Meeting dated February 10, 2026'.",
+    "doc_id": "106528901",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106538810",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Disclosures under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulation, 2015'.",
+    "doc_id": "106540405",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — Reporttng of Violations under SEBI (PIT) Regulations, by Designated Persons and Action taken by Company",
+    "doc_id": "106541952",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Wholly Owned Subsidiary\".",
+    "doc_id": "106543473",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106543474",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'RTA Report on Re-lodgment of Transfer Requests of Physical Shares.'.",
+    "doc_id": "106555023",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations,20l5.'.",
+    "doc_id": "106556801",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106559662",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — 'Update on Composite Scheme of Arrangement'.",
+    "doc_id": "106571641",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Notice of meetings of equity shareholders, secured creditors and unsecured creditors of HEG Limited ( Company ) convened pursuant to the directions of the Hon'ble National Company Law Tribunal, Indore Bench ( Tribunal )",
+    "doc_id": "106578772",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Assignment of ESG Score by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106578796",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Notice of meetings of equity shareholders of Bhilwara Energy Limited, ( TransferorCompany ) convened pursuant to the directions of the Hon'ble National Company LawTribunal, Indore Bench ( Tribunal )'.",
+    "doc_id": "106579251",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — RTA Report On Re-Lodgment Of Transfer Requests Of Physical Shares.",
+    "doc_id": "106580329",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Information To Concerned Shareholders Inter-Alia With Regard To Registration Of Their Email Address Etc. With The Registrar And Share Transfer Agent / Depository Participants.'.",
+    "doc_id": "106601508",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — HEG Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604395",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Appointment Of Cost Auditor, Internal Auditor And Tax Auditor",
+    "doc_id": "106604475",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Continuation Of Shri Shekhar Agarwal (DIN: 00066113), As Non-Executive Non-Independent Director Of The Company Who Will Be Attaining The Age Of 75 Years On 9Th October, 2027 In Financial Year 2027-28",
+    "doc_id": "106604476",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Approval for creation of Security in favour of Lender/Security Trustee on behalf of TACC Limited ( Wholly Owned Subsidiary )",
+    "doc_id": "106604477",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106604478",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Amendment in \"Code of Conduct for Procedure of Fair Disclosure of Unpublished Price Sensitive Information\".",
+    "doc_id": "106604494",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Proceedings of the meetings of the secured creditors of HEG Limited convened pursuant to the directions of the Hon'ble National Company Law Tribunal, Indore Bench ( Tribunal )",
+    "doc_id": "106610123",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Proceedings of the meetings of the unsecured creditors of HEG Limited convened pursuant to the directions of the Hon'ble National Company Law Tribunal, Indore Bench ( Tribunal )",
+    "doc_id": "106610137",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Voting Result and Scrutinizer's Report of NCLT Convened Equity Shareholders Meeting, Secured Creditors Meeting and Unsecured Creditors Meeting.",
+    "doc_id": "106611951",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Updates — 'Re-lodgment of Transfer Requests of physical shares.'.",
+    "doc_id": "106611978",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the year ended March 31, 2026'.",
+    "doc_id": "106630061",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Email communication to shareholders regarding amendment in taxation provisions relating to Dividend",
+    "doc_id": "106643222",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Press Release — \"Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Update on Wholly Owned Subsidiary\".",
+    "doc_id": "106652171",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Re-lodgment of Transfer Requests of Physical Shares.'.",
+    "doc_id": "106656770",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Intimation with respect to transfer of equity shares under Section 124(6) of the Companies Act, 2013 to the Investor Education and Protection Fund (IEPF) Authority",
+    "doc_id": "106666556",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Resignation — Resignation of Mrs Vinita Singhania as Non- Executive Director of the company w.e.f. Jun 21, 2026.",
+    "doc_id": "106669001",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669005",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106669568",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Intimation for 54th Annual General Meeting scheduled to be held through Video Conferencing/ Other Audio Visual Means (\"VC/OAVM\") only",
+    "doc_id": "106669946",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Updates — 'Intimation of AGM Date, Record Date, Cut-Off Date, E-Voting Dates, Book Closure Date'.",
+    "doc_id": "106669947",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Reconstitution of Committees of the Company.",
+    "doc_id": "106670070",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Notice of 54th AGM and Annual Report for FY 2025-26",
+    "doc_id": "106674967",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106675022",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Update on Composite Scheme of Arrangement.",
+    "doc_id": "106684488",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Update on Analyst / Institutional Investor Plant Visit Scheduled on July 9, 2026.",
+    "doc_id": "106687240",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Report of RTA on Re-lodgment of Transfer Requests of Physical Shares for the month of June, 2026'.",
+    "doc_id": "106687392",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 20L5 - Credit Rating Assigned to Wholly Owned Subsidiary for its Bank Loan Facilities",
+    "doc_id": "106697565",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — HEG Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106706789",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — Application for Reservation of Name",
+    "doc_id": "106706854",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Press Release being issued by the Company in relation to its Q1 FY27financial results and update on the Composite Scheme of Arrangement.\".",
+    "doc_id": "106709782",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106713233",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — the Proceeding of 54th Annual General Meeting held on July 29, 2026",
+    "doc_id": "106715376",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Intimation to physical shareholder- Important Action Required- Update KYC Details and Dematerialize your Shares of HEG Limited Before the Record Date for Allotment of Equity Shares of HEG Graphite Limited pursuant to the Composite Scheme of Arrangement",
+    "doc_id": "106715886",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Voting Results For 54th Annual General Meeting Held On July 29, 2026.",
+    "doc_id": "106717679",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Dividend Updates'.",
+    "doc_id": "106717680",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Updates — 'Disclosure Under Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulation, 2015'.",
+    "doc_id": "106724094",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Assignment / Review of ESG Rating by CRISIL ESG Ratings & Analytics Limited (ISIN: INE545A01024)",
+    "doc_id": "106725372",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106728892",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Disclosure under Regulation 7(2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106737230",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Agreements — Agreements with Media Company",
+    "doc_id": "106740536",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulation 2015",
+    "doc_id": "106744436",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Scheme of Arrangement — copy of the Order passed by the Hon ble National Company Law Tribunal, Indore Bench ( Tribunal ), sanctioning the Composite Scheme of Arrangement amongst HEG Limited ( Company or Demerged Company or Transferee Company ), HEG Graphite Limited ( Resulting Company ) and Bhilwara Energy Limited ( Transferor Company ) and their respective shareholders and creditors under Sections 230 to 232 and other a",
+    "doc_id": "106748767",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — copy of the Order passed by the Hon ble National Company Law Tribunal, Indore Bench ( Tribunal ), sanctioning the Composite Scheme of Arrangement.",
+    "doc_id": "106748773",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 19, 2026, titled \"NCLT Order sanctioning the Composite Scheme of Arrangement\".",
+    "doc_id": "106750163",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026 related to Change in Directors, KMP's, SMP's., etc.",
+    "doc_id": "106754609",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026 related to Effective Date of Scheme, Record Date for Scheme, Reconstitution of Committees, Noting of Certified Copy of Hon'ble NCLT Order for Composite Scheme of Arrangement etc.",
+    "doc_id": "106754610",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Cessation — Cessation of Shri Vivek Chaudhary as Company Secretary & Compliance Officer of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754646",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Cessation — Cessation of Shri Ravi Kant Tripathi as Chief Financial Officer of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754647",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Ms. Neha Rajvanshi as Chief Financial Officer of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754648",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Shri Ravi Gupta as Company Secretary & Compliance Officer of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754649",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Shri Riju Jhunjhunwala as Chairman, Managing Director & CEO of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754674",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Relinquishment of Shri Ravi Jhunjhunwala from the office of Chairman, Managing Director & Chief Executive Officer and Key Managerial Personnel pursuant to the effectiveness of the Composite Scheme of Arrangement i.e. September 1, 2026 and continue as the NonExecutive Non Independent Director of the Company, liable to retire by rotation.",
+    "doc_id": "106754675",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Shri Manish Sharma, Shri Pushp Jain, Shri Sanjeev Mehra, Shri Ameya Suresh Prabhu and Shri Rajiv Dewan as Independent Directors of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754676",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Shri Om Prakash Ajmera and Shri Yash Kela as Non- Executive Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754681",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Resignation — Resignation of Shri Jayant Davar and Shri Priya Shankar Dasgupta, Dr. Nand Gopal Khaitan and Shri Sandip Somany as Independent Directors of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754688",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Resignation — Resignation of Dr. Kamal Gupta and Shri Shekhar Agarwal as Non- Executive Directors of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754698",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Cessation — Cessation of Shri Manish Gulati as Executive Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754711",
+    "opened": false
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Appointment — Appointment of Shri Karunesh Kumar Chaturvedi, Shri Ranjan Sarkar, Ms. Indu Mehta and Ms. Jyoti Gupta as Senior Management Personnel of the company w.e.f. September 01, 2026.",
+    "doc_id": "106754712",
+    "opened": false
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Management — Cessation of Senior Management Personnel of the Company consequent upon transfer of their employment to HEG Graphite Limited pursuant to the effectiveness of the Composite Scheme of Arrangement w.e.f September 1, 2026.",
+    "doc_id": "106754713",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Management — cessation of Shri Puneet Anand from Key Managerial Personnel of the Company w.e.f. September 1, 2026.",
+    "doc_id": "106754723",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — authorization of Key Managerial Personnel of the Company for the purpose of determining materiality of an event or information.",
+    "doc_id": "106754724",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — HEG Limited has informed the Exchange that upon Scheme becoming effective and subject to approval of the Registrar of Companies and other statutory authorities, the name of HEG Limited is proposed to be changed to HEG Advanced Materials Limited and thereafter, HEG Graphite Limited is proposed to be renamed as HEG Limited .",
+    "doc_id": "106754725",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106754850",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106755570",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"HEG Demerger to Take Effect from September 1, 2026; Record Date Fixed for September 7, 2026; and Changes in leadership pursuant to the Scheme becoming effective from September 1, 2026\".",
+    "doc_id": "106755876",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Name Change — HEG Limited has informed the Exchange that the name has been changed from HEG Limited to HEG Advanced Materials Limited",
+    "doc_id": "106766812",
+    "opened": false
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Assignment of ESG Score by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106767847",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"HEG Limited is now HEG Advanced Materials Limited\".",
+    "doc_id": "106768097",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "Updates — 'change in the Company's website from www.hegltd.com to www.hegadvancedmaterials.com",
+    "doc_id": "106772140",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares for the month of August, 2026'.",
+    "doc_id": "106775414",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Resignation — Resignation of Mr Salil Bawa, President - Investor Relation, forming part of the Senior Management Personnel w.e.f. September 14, 2026.",
+    "doc_id": "106780030",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106780034",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Name and Symbol Change — HEG: Members of the Exchange are hereby informed that the name of HEG Limited will be changed to HEG Advanced Materials Limited and symbol will be changed to HEGAM w.e.f. September 22, 2026.",
+    "doc_id": "106781855",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of orders by Replus Engitech Private Limited, a subsidiary of the Company",
+    "doc_id": "106784611",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of orders by Replus Engitech Private Limited, a subsidiary of the Company (Revised Disclosure)",
+    "doc_id": "106784830",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Apportionment of the Cost of Acquisition of Equity Shares of the Company, between the Company and HEG Graphite Limited, pursuant to the Scheme'.",
+    "doc_id": "106801008",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"Replus Engitech and Indus Towers Collaborate on Energy Storage Solutions for Telecom Infrastructure\".",
+    "doc_id": "106801561",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of orders by Replus Engitech Private Limited, a subsidiary of the Company",
+    "doc_id": "106804657",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Re-lodgement of transfer requests of Physical Shares for the month of September, 2026'.",
+    "doc_id": "106810327",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Change in name of HEG Graphite Limited (Resulting Company as per Composite Scheme of Arrangement) to HEG Limited'.",
+    "doc_id": "106815847",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Intimation by Resulting Company (As per Composite Scheme of Arrangement) regarding dropping of proceedings by GST Authority for FY 2020-21'.",
+    "doc_id": "106819244",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Riju Jhunjhunwala appointed as Chairman of Malana Power and AD Hydropower\".",
+    "doc_id": "106828648",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Appointment/reappointment/change in designation of Directors by Malana Power Company Limited and AD Hydro Power Limited subsidiaries of the Company'.",
+    "doc_id": "106829273",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'change of Corporate Identification Number (CIN) of the Company'.",
+    "doc_id": "106835412",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Communication by HEG Graphite Limited (renamed as HEG Limited), Resulting Company (as per Composite Scheme of Arrangement) regarding unaudited financial results for the quarter and half year ended September 30, 2026'.",
+    "doc_id": "106837190",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — HEG Advanced Materials Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843187",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026.",
+    "doc_id": "106843195",
+    "opened": false
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — appointment of Senior Management Personnel",
+    "doc_id": "106843218",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 03, 2026, relating to Q2 and H1 FY27 financial results and other matters relating to capacity expansion of Anode plant and setting up of new businesses.\".",
+    "doc_id": "106843247",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 03, 2026, relating to Q2 and H1 FY27 financial results and other matters relating to capacity expansion of Anode plant, setting up of new businesses and ESOP scheme\".",
+    "doc_id": "106843268",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Approval letter for incentive under Electronics Component Manufacturing Scheme (ECMS) to TACC Limited, a wholly owned subsidiary, for manufacturing of Anode Material",
+    "doc_id": "106850135",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Press Release — a press release dated November 11, 2026, titled \"TACC Receives Approval Letter for Rs 609.50 Crore Incentive under ECMS for its Synthetic Graphite Anode Material Project in Dewas\".",
+    "doc_id": "106854567",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"TACC Limited signs a non-binding MoU with global lithium-ion cell manufacturer for supply of Anode Active Material\".",
+    "doc_id": "106856010",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Re-lodgement of transfer requests of Physical Shares for the month of October, 2026'.",
+    "doc_id": "106858946",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"TACC Signs a non-binding MoU to Explore the Supply of fast-charging anode materials for electric mobility\".",
+    "doc_id": "106861661",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'Disclosure under Regulation 7(2) read with Regulation 6(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106870772",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Grant of loan by HEG Graphene Materials Limited to Chango Yangthang Hydro Power Limited, both wholly owned subsidiary of the Company'.",
+    "doc_id": "106872019",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Press Release — a press release dated December 01, 2026, titled \"Replus Engitech and EKA Mobility Sign MoU to Power Around 9,000 Electric Buses and Trucks with Up to 3 GWh of Battery Supply\".",
+    "doc_id": "106875160",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Re-lodgement of transfer requests of Physical Shares for the month of November, 2026'.",
+    "doc_id": "106880635",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 11, 2026.",
+    "doc_id": "106885223",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "HEG Advanced Materials (formerly HEG Limited) is what remained after the graphite electrode business was demerged into a separate company with effect from 1 September 2026, and Bhilwara Energy was merged in. It sells hydro and wind power through two debt-free run-of-the-river hydro plants in Himachal Pradesh (Malana 86 MW and AD Hydro 192 MW) and a 14 MW wind farm, selling mainly on the merchant exchange market. It also sells lithium-ion battery packs, energy storage (BESS) systems and EV battery solutions through its 74%-owned subsidiary RePlus Engitech, where 70-80% of business is still EPC work. It is building a synthetic graphite battery anode plant, a graphene plant and a crucible plant through TACC and a graphene subsidiary. Restated continuing-operations revenue was ₹909.7 crore in FY26 and ₹725.8 crore in H1 FY27, of which ₹429.9 crore came in Q2. The power business is seasonal, with about 75% of generation in April to September. The company does not state each segment's share of sales; one analyst put Q2 power revenue at about ₹212 crore. The ₹1,985 crore four-quarter sales figure supplied appears larger than the restated continuing revenue, so shares measured against it are conservative.",
+  "new": [
+   {
+    "name": "Synthetic graphite battery anode material, Phase 1 (20,000 MT, Dewas)",
+    "kind": "business_line",
+    "what": "TACC, a wholly owned subsidiary, is building a 20,000 tonne-a-year plant at Dewas to make synthetic graphite anode material for lithium-ion cells. The plant is 61% complete and targets commercial operation in June 2027. A 200 MT demo plant has been supplying samples to global cell makers for qualification. The first output is planned to go mainly to export customers. Management says MoUs and agreements for over 100,000 MT are under discussion. TACC has received an approval letter for a ₹609.50 crore incentive under the government's ECMS scheme, and has a state power tariff below ₹5 per unit for five years. This is the company's largest growth bet and is aimed at the market for non-China anode supply.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Demo/pilot plant set up about 2-2.5 years before November 2026; Phase 1 construction under way through 2026, with COD targeted for June 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2350,
+     "target": "Revenue of around ₹600-700 crore in the first year, more than ₹1,200 crore in year 2, and around ₹1,500-1,600 crore in year 3 (T2). EBITDA margin of 28-33% (T1), rising to 35% or more with in-house crucibles.",
+     "market": "Graphite anode demand is expected to rise from about 2.9 million MT today to 8 million MT by 2035; non-China anode demand is expected to exceed 1 million tons by 2030; India's domestic cell capacity is projected at 250 GWh by 2035."
+    },
+    "numbers_note": "Capex was given as about ₹2,200-2,250 crore in January-July 2026 and as about ₹2,350 crore in T1. The planned first-year utilisation was 40-60% (T3) and 40-50% (T2); in T1 it is 35%. The ₹609.50 crore ECMS incentive is an approval letter, subject to the scheme's conditions.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management guides year-2 revenue above ₹1,200 crore and year-3 revenue of ₹1,500-1,600 crore. Year 2 falls around FY29, about three years out. ₹1,200-1,600 crore against ₹1,985 crore of current sales is roughly 60-80%.",
+    "earnings_effect": "Guided EBITDA margin is 28-33%, rising to 35% or more with crucible backward integration. That is below the current power-heavy group margin (Q2 EBITDA margin of 57%, helped by one-time income) but well above RePlus. The project is in an investment phase funded partly by a ₹1,240 crore SBI loan, so it adds interest and depreciation before it adds revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the anode front, our Phase 1 20,000 metric ton plant at Dewas is already 61% complete, tracking for commercial commissioning by June 2027."
+     },
+     {
+      "doc": "T2",
+      "quote": "which should give us a revenue of around INR600 crores to INR700 crores in the first year, which would ramp up to more than INR1,200 crores in year 2."
+     },
+     {
+      "doc": "F136",
+      "quote": "has received the approval letter for incentive of Rs. 609.50 Crore under Electronics Component Manufacturing Scheme (ECMS)"
+     }
+    ],
+    "watch": "No binding long-term offtake contract is disclosed (only LOIs and non-binding MoUs), and the guidance for first-year utilisation has been cut from 40-60% to 35%."
+   },
+   {
+    "name": "Anode Phase 2 expansion to 44,000 MT",
+    "kind": "capacity",
+    "what": "The company plans to add 24,000 MT of anode capacity on the same Dewas land and power connection, taking the total to 44,000 MT by March 2029. The cost is about ₹1,600 crore, roughly ₹6 lakh per ton against about ₹11 lakh per ton for Phase 1. Management says the decision was driven by customer demand. In mid-2026 the plan was only a 10,000-ton expansion to 30,000 tons for about ₹800 crore.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Announced with the Q2 FY27 results in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1600,
+     "target": "Total capacity of 44,000 metric tons by March 2029",
+     "market": null
+    },
+    "numbers_note": "₹6 lakh per ton = ₹0.06 crore per ton. No revenue figure is given for Phase 2 alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue for Phase 2. It would bring capacity to 2.2 times Phase 1 only from March 2029, so little of it falls within three years.",
+    "earnings_effect": "Lower capex per ton brings the average down to about ₹9 lakh per ton, which management says makes the plant more competitive. No margin figure is given beyond the 28-35% anode range.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Looking further ahead, we have already laid out our Phase 2 expansion to scale total capacity to 44,000 metric tons by March 2029, on the same land and on the same power footprint."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now the balance 24,000 tons will be coming up at INR6 lakh rupees per ton."
+     }
+    ],
+    "watch": "Phase 2 is committed before Phase 1 has been commissioned or stabilised, and it depends on MoUs turning into signed contracts."
+   },
+   {
+    "name": "Graphitisation crucible plant (backward integration)",
+    "kind": "capacity",
+    "what": "The company plans an 80,000-unit crucible plant costing ₹475 crore. Crucibles are the graphite vessels that hold anode powder during graphitisation, and they are currently mostly imported from China. Half the output is meant for its own anode plants, replacing about USD 17 million a year of imports at 44K MT. The other half is to be sold to outside buyers. Management says in-house crucibles will be about 40% cheaper than imports.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 475,
+     "target": "Lift anode EBITDA margin to 35% or more; sell about half of the crucibles to outside buyers at a 30-40% EBITDA margin",
+     "market": "The documents say the only producer of crucibles today is China."
+    },
+    "numbers_note": "The USD 17 million of imports replaced is about ₹145 crore at 85 per US$. That is a cost saving, not sales. The rate is assumed because no document gives one.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for external crucible sales, only that half of the 80,000 units would be sold outside.",
+    "earnings_effect": "Management says it will raise the anode EBITDA margin from 28-33% to 35% or more, cut working capital, and earn a 30-40% EBITDA margin on outside sales.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We will be spending INR500 crores on graphene and INR475 crores on my crucible 80,000 units facility that we will be developing."
+     },
+     {
+      "doc": "P1",
+      "quote": "At 44K MT, we are replacing approx. USD 17 Million/yr worth of crucible imports by making it in-house."
+     }
+    ],
+    "watch": "The plant has no stated timeline, and the documents give no evidence of outside crucible customers yet."
+   },
+   {
+    "name": "Graphene (500 MT commercial plant)",
+    "kind": "business_line",
+    "what": "The company makes graphene by a process it says is patented, in a 10 MT pilot plant. Graphene is a single-atom-layer carbon material used as an additive in concrete, paints, textiles, lubricants and batteries. It plans a 500 MT plant at a new location: 200 tons first, then 300 tons once land and environment permissions arrive. The target is for the plant to operate by September 2028, at a cost of about ₹500 crore. It holds 90 MT of confirmed orders and LOIs, to be supplied from H2 FY28. Earlier, in January 2026, the plan was described as 150-200 tons (and a 4,000 MT graphene derivative plant).",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "R&D for more than 2 years (the company says 7-10 years on the process); 500 MT plan announced November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "500 metric tons commercial plant operational by September 2028; asset turnover of about 1:1 on about ₹500 crore capex; EBITDA margin of 40-45%",
+     "market": "India pilot demand of 2,270-2,420 MT and full demand of 11,000-12,400 MT across concrete/roads, paints and textiles (P1)"
+    },
+    "numbers_note": "The company states only the capex and the 1:1 capital-output ratio. The chairman told analysts to 'do the math' himself.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹500 crore capex at a stated 1:1 asset turn implies sales of about ₹500 crore at full output, which is about 25% of ₹1,985 crore. The plant only starts in late 2028, so the share around three years out is likely within 10-25%.",
+    "earnings_effect": "Stated EBITDA margins are 35-45%, higher than anode and RePlus.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our 10 metric ton graphene pilot plant is up and running, and we are targeting 500 metric tons commercial plant to be operational by September 2028, with 90 tons of confirmed orders and LOIs already in hand."
+     },
+     {
+      "doc": "T1",
+      "quote": "And also like putting up a 500 ton plant, this thing -- or at around INR500 crores, with around 1:1 capital output ratio."
+     }
+    ],
+    "watch": "Confirmed demand covers only 90 of 500 MT, the product is customised and unpriced in the documents, and 300 MT still awaits land and environment permissions."
+   },
+   {
+    "name": "RePlus battery packs and BESS manufacturing (1 GWh to 6 GWh)",
+    "kind": "business_line",
+    "what": "RePlus Engitech, 74% owned, makes lithium-ion battery packs, BMS/EMS software and BESS containers for EVs, telecom, data centres and grid storage. It came into the listed company through the merger with Bhilwara Energy. It is expanding from 1 GWh to 6 GWh at a cost of ₹250 crore, with the new capacity due in March 2027. It plans to shift from EPC work (currently 70-80% of its business) to product sales. It has about 1.5-2 GWh of solutions under execution and has won ₹217.56 crore of battery orders from Indus Towers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "RePlus joined the group in 2022; it entered the listed company through the merger effective 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 217.56,
+     "capex_cr": 250,
+     "target": "About ₹6,000 crore of revenue at the full 6 GWh capacity (T5); EBITDA margin of about 10% plus or minus 1-2% (T1)",
+     "market": "480 GWh of renewable storage demand in India over 10 years; more than 1,000 GWh of lithium-ion demand over 10-12 years (T1)"
+    },
+    "numbers_note": "The order value is the Indus Towers order in F120. RePlus revenue on its own is not disclosed.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management targets about ₹6,000 crore at full 6 GWh capacity, which would be three times current sales of ₹1,985 crore, though it was described as 'in the long run'. Even a fraction of it would exceed 25%.",
+    "earnings_effect": "EBITDA margin of about 10%, far below power or anode, with stretched working capital in EPC work. Management expects margins to improve as product sales and localisation grow.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So, actually with the ultimate capacity I think we should be able to target ₹6000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, so the total capex which is put to expand the capacity from 1 gigawatt to 6 gigawatt is INR250 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The EBITDA numbers, as it is a very highly competitive market, so it remains in the range of, say, 10% plus minus 1% to 2%, kind of."
+     }
+    ],
+    "watch": "This is a low-margin, highly competitive, working-capital-heavy business; most of it is still EPC, and its revenue is not separately reported."
+   },
+   {
+    "name": "BESS IPP projects (Gujarat 200 MWh; Maharashtra 1,000 MWh L1)",
+    "kind": "business_line",
+    "what": "The company is building storage-led power projects. A 200 MWh BESS project for Gujarat Urja Vikas Nigam is 64% complete, costs ₹230 crore, earns a capacity-based tariff for 12 years, and targets commissioning in Q3 FY27. It was also declared L1 bidder for a 1,000 MWh project in Maharashtra. The plan is to sell projects to InvITs 6-12 months after commissioning, with a targeted equity IRR of 16-20%.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Gujarat order secured during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 230,
+     "target": "Equity IRR of 16% to 20%",
+     "market": "Cumulative BESS capacity of over 250 GWh projected across utility and C&I segments (T5)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No tariff or revenue figure is stated, and management says the IPP business should be judged on IRR, not sales.",
+    "earnings_effect": "Targets a 16-20% equity IRR. Projects are meant to be sold to InvITs after commissioning, so recurring earnings may be limited.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "During the current financial year, we have secured an order for a 200 MWh BESS project in Gujarat."
+     },
+     {
+      "doc": "T1",
+      "quote": "another INR230 crores on one of my BESS IPP projects that currently we are doing in Gujarat."
+     }
+    ],
+    "watch": "The Maharashtra project is only an L1 bid, and the asset-sale model is untested by the company."
+   },
+   {
+    "name": "300 MW C&I solar project",
+    "kind": "business_line",
+    "what": "The company plans a standalone 300 MW solar project selling to commercial and industrial buyers, at a cost of about ₹1,200 crore. It could come online about 12 months after November 2026, but it is still being signed and is not in the capex plan. In July 2026, management said this project together with a new hydro project would add about ₹200 crore of EBITDA.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed since mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1200,
+     "target": "Very good double-digit IRRs; with a new hydro project, about ₹200 crore of combined EBITDA (T2)",
+     "market": null
+    },
+    "numbers_note": "The ₹200 crore EBITDA in T2 combined solar with a hydro project. T1 suggests the hydro project may not go ahead.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is stated, and the project has not been signed.",
+    "earnings_effect": "Management describes it as a double-digit IRR project; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So standalone solar project on a C&I basis. And most probably, this project will come in line 12 months from now."
+     },
+     {
+      "doc": "T1",
+      "quote": "The project which we speak is still under signing."
+     }
+    ],
+    "watch": "The project is not signed and is not in the capex budget."
+   },
+   {
+    "name": "Full ownership of hydro assets (49% Statkraft stake) and Bhilwara Energy merger",
+    "kind": "acquisition",
+    "what": "Bhilwara Energy exercised its right of first refusal to buy Statkraft's 49% stake in the Malana and AD Hydro plants for ₹1,205 crore, funded half by bank debt. Bhilwara Energy was then merged into the listed company, which now owns 100% of 278 MW of debt-free hydro capacity. The plants produce about 1 billion units a year, of which 80% is saleable, at merchant prices of ₹6-6.5 this year. They supply the group's cash flow, and their profits are now consolidated in the listed company's results.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Stake acquisition before January 2026; merger effective 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1205,
+     "capex_cr": null,
+     "target": "About ₹350 crore of power EBITDA on conservative pricing (T1); free cash flow of ₹320-350 crore a year (T2)",
+     "market": null
+    },
+    "numbers_note": "Power segment revenue is not stated by the company. An analyst cited about ₹212 crore for Q2 FY27. About 40% of Q2 power segment EBIT was one-time income (transmission arrears and an insurance claim).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Power is already the bulk of continuing revenue. H1 FY27 continuing revenue was ₹725.8 crore, earned mostly from hydro, wind and BESS.",
+    "earnings_effect": "This is a high-margin, debt-free cash generator; the company states that both projects deliver an 80% EBITDA margin. Q2 profit was inflated by one-time items that management says will not recur.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Yeah. See, this 49% stake we have acquired from Statkraft with a valuation of precisely 1205 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "recently we have acquired the 49% stake from Statkraft, and that has been funded by the -- 50% by the banking community and the 50% by our own company and family office."
+     }
+    ],
+    "watch": "Output depends on water and merchant prices, and about 40% of Q2 power EBIT was one-time."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-18",
+    "what": "Orders for the supply of lithium-ion battery banks to RePlus Engitech",
+    "customer": "Indus Towers Limited",
+    "value_cr": 217.56,
+    "new_segment": false,
+    "doc": "F120",
+    "quote": "wherein the word “Crore” was not mentioned after “Rs. 217.56” in Sl. No. 7 of Annexure A."
+   },
+   {
+    "date": "2026-10-01",
+    "what": "Further orders for the supply of lithium-ion battery banks to RePlus Engitech (value not shown in the extract)",
+    "customer": "Indus Towers Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F123",
+    "quote": "has received orders from Indus Towers Limited (formerly Bharti Infratel"
+   },
+   {
+    "date": null,
+    "what": "200 MWh standalone BESS IPP project in Gujarat with a capacity-based tariff for 12 years",
+    "customer": "Gujarat Urja Vikas Nigam Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "During the current financial year, we have secured an order for a 200 MWh BESS project in Gujarat."
+   },
+   {
+    "date": null,
+    "what": "L1 bidder (lowest bidder, not yet awarded) for a 1,000 MWh standalone BESS project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "We have emerged as the L1 bidder for a 1000 MWh standalone BESS project in Maharashtra."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "90 MT of confirmed graphene orders and LOIs, to be supplied from H2 FY28",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "with 90 tons of confirmed orders and LOIs already in hand."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-05",
+   "doc": "T1",
+   "quote": "As we talk, we are in active execution of around 1.5 to 2 GWh of solutions."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-12",
+    "kind": "mou",
+    "with": "Unnamed global lithium-ion cell manufacturer",
+    "what": "Non-binding MoU for proposed long-term supply of synthetic graphite anode material, plus R&D on fast-charging materials",
+    "opens": "A potential anchor customer for up to 40,000 tonnes of anode, more than Phase 1 capacity",
+    "value_cr": null,
+    "doc": "F138",
+    "quote": "for a proposed long-term supply of upto 40,000 tonnes of synthetic graphite-based Anode Active Material (AAM) for electric mobility applications."
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "mou",
+    "with": "Unnamed global automotive OEM",
+    "what": "Non-binding MoU to explore supply of fast-charging anode materials for electric vehicles",
+    "opens": "Direct supply to an automaker, covering up to 30% of Phase 1 output",
+    "value_cr": null,
+    "doc": "F140",
+    "quote": "A potential future supply agreement could cover up to 30% of capacity from Phase 1 of TACC’s anode plant in Dewas."
+   },
+   {
+    "date": "2026-12-01",
+    "kind": "mou",
+    "with": "EKA Mobility",
+    "what": "MoU for RePlus to supply batteries for electric buses and trucks",
+    "opens": "Commercial EV battery volumes of up to 3 GWh, half of RePlus's planned 6 GWh capacity",
+    "value_cr": null,
+    "doc": "F143",
+    "quote": "Replus Engitech and EKA Mobility Sign MoU to Power Around 9,000 Electric Buses and Trucks with Up to 3 GWh of Battery Supply"
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "partnership",
+    "with": "Indus Towers",
+    "what": "Collaboration on energy storage for telecom towers, alongside battery orders",
+    "opens": "Telecom tower battery replacement demand",
+    "value_cr": null,
+    "doc": "F122",
+    "quote": "Replus Engitech and Indus Towers Collaborate on Energy Storage Solutions for Telecom Infrastructure"
+   },
+   {
+    "date": "2026-06-02",
+    "kind": "technology_tie_up",
+    "with": "Institute for Functional Intelligent Materials (I-FIM), National University of Singapore",
+    "what": "MoU for research collaboration in advanced materials and nanotechnology",
+    "opens": "Research support for the graphene and advanced carbon programme",
+    "value_cr": null,
+    "doc": "F058",
+    "quote": "announcing the signing of Memorandum of Understanding (MOU) with the Institute for Functional intelligent Materials (I-FIM) at the National University of Singapore (NUS) to collaborate in the fields of advanced materials science, nanotechnology, and related disciplines."
+   },
+   {
+    "date": "2026-02-24",
+    "kind": "partnership",
+    "with": "INOXAP",
+    "what": "Nitrogen supply arrangement for the TACC anode plant",
+    "opens": "Secured industrial gas supply for anode manufacturing",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "INOXAP to supply Nitrogen to TACC Limited to support advanced Carbon Materials manufacturing"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Statkraft",
+    "what": "Purchase of Statkraft's 49% stake in the Malana and AD Hydro plants",
+    "opens": "100% ownership of 278 MW of hydro assets and their cash flow",
+    "value_cr": 1205,
+    "doc": "T5",
+    "quote": "Yeah. See, this 49% stake we have acquired from Statkraft with a valuation of precisely 1205 crores."
+   },
+   {
+    "date": "2025-12-24",
+    "kind": "acquisition",
+    "with": "Statkraft (Phata Byung project)",
+    "what": "Acquisition of 100% of the 76 MW Phata Byung hydroelectric project in Uttarakhand by Bhilwara Energy",
+    "opens": "A third hydro plant, then said to start about 2.5 years later; in T1 an analyst says the hydro project will not go ahead, and management did not contradict this",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "announcing the acquisition of 100% Stake in 76 MW Phata Byung Hydroelectric Project in"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Battery makers outside China are diversifying anode supply away from China",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Crucially, as global supply chains diversify, non-China anode demand alone is set to exceed 1 million tons by 2030."
+   },
+   {
+    "condition": "Indian lithium-ion cell gigafactories are delayed, so early anode sales depend on exports",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "once the cell companies come on board in India, which is taking longer than this expected time."
+   },
+   {
+    "condition": "Government support for anode manufacturing through cheap state power and the ECMS incentive",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "And the state government of MP has given us a real good deal in which our power prices will remain significantly probably lower than Rs.5 for at least five years from today."
+   },
+   {
+    "condition": "Merchant power prices have firmed because thermal supply is short while demand rises",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And therefore, the prices have firmed up and our belief is that this trend is going to continue for next couple of years, that for sure."
+   },
+   {
+    "condition": "Rising storage mandates for renewable parks are increasing BESS demand",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, you have seen that the multiple CEA guidelines that have come starting from 1% going up to 10% will go up to 30% of storage, which will be mandatory with every renewable park."
+   }
+  ],
+  "summary": "After the September 2026 demerger, almost everything at HEG Advanced Materials is new: today it earns mainly from debt-free hydro power (now 100% owned after buying out Statkraft) and from RePlus battery packs and BESS. The biggest new item is TACC's 20,000 MT anode plant, which is 61% built and due in June 2027. Management guides its revenue at ₹600-700 crore in year one, over ₹1,200 crore in year two and ₹1,500-1,600 crore in year three, which is as large as most of today's ₹1,985 crore of sales, at a 28-35% EBITDA margin. On top of that come a planned expansion to 44,000 MT by March 2029, a ₹475 crore crucible plant, a ₹500 crore, 500 MT graphene plant by September 2028 (40-45% margin, 90 MT of orders and LOIs), and RePlus scaling to 6 GWh (a ₹6,000 crore long-run revenue target at about a 10% margin). Management's steady-state FY29-30 group revenue target is ₹7,500-8,200 crore at a 25-28% EBITDA margin, against about ₹5,500 crore of planned capex. The group margin would therefore fall from today's power-heavy level, which was also flattered in Q2 by one-time income. What is unproven is whether demand turns into sales: anode demand rests on non-binding MoUs and LOIs, first-year utilisation guidance has slipped to 35%, Indian cell makers are delayed, graphene demand covers only 90 of 500 MT, and RePlus is still mostly low-margin EPC work.",
+  "nothing_new_because": null
+ }
+}

@@ -158,11 +158,11 @@ From the documents:
 - *presentation of 6 Aug 2026* — “Baseline category growth to be ~20% YoY, cracking affordability can turbocharge it”
 - *filing of 22 Nov 2025* — “The Government of India has addressed a long-standing need to unify, simplify, and modernise the country’s social-security landscape through the consolidation of 29 central labour laws into four Labour Codes.”
 
-**Across the industry** (E-Retail/ E-Commerce): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (E-Retail/ E-Commerce): of the 9 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

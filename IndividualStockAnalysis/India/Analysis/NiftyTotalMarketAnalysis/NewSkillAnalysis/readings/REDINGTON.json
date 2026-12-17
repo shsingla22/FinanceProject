@@ -1,0 +1,728 @@
+{
+ "symbol": "REDINGTON",
+ "stamp": "1f79f540eefc5cb1e2225221f48fd8ab",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:59:35",
+ "usage": {
+  "input": 153946,
+  "output": 14659,
+  "seconds": 116
+ },
+ "cost_usd": 0.908964,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 142004.0,
+   "sales_prev_ttm_cr": 108184.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 42947.0,
+   "sales_growth_latest_quarter": 0.4770601183106342,
+   "opm_pct": 1.9,
+   "industry": "Trading & Distributors",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 274
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854238",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726397",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106671233",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632054",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530009",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843978",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715738",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484006",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Redington Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519959",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Redington Delivers 16% Revenue Growth in Q3 FY26; Sustained Profit Momentum Continues\".",
+    "doc_id": "106520027",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Newspaper Publication on financial results - Q3 & 9M FY 26",
+    "doc_id": "106521849",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Other Restructuring — Internal Restructuring",
+    "doc_id": "106527027",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106541489",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Re-domiciliation of wholly owned subsidiary",
+    "doc_id": "106543506",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Clarification on Spurt in Volume",
+    "doc_id": "106554797",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106555019",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Updates — 'Update on geopolitical developments in the Gulf region'.",
+    "doc_id": "106558553",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Cancellation of Analyst / Institutional Investor meeting",
+    "doc_id": "106579343",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Redington Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621382",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106621397",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Redington delivers record FY26 revenue of &#8377;119,347 crore; Q4 revenue grows 25% YoY\".",
+    "doc_id": "106621412",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Newspaper Publication on financial results",
+    "doc_id": "106624283",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Appointment — appointment of Mr Ajay Rotti as Non- Executive Independent Director of the Company w.e.f. Jun 22, 2026.",
+    "doc_id": "106669966",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679991",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Press Release — a press release dated July 06, 2026, titled \"Redington Earns Frontier Distributor Designation Within the Microsoft AI Cloud Partner Program\".",
+    "doc_id": "106687856",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Redington and Resulticks Enter into a 5-year Strategic Relationshipfor Market Expansion\".",
+    "doc_id": "106703766",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Redington Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715614",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Redington reports record Q1 FY27 revenue of &#8377;34,966 crore; PAT jumps 77% to &#8377;486 crore\".",
+    "doc_id": "106715854",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Contact details of Key Managerial Personnel of the Company authorised under Regulation 30(5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106716060",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Press Release - Siemens and Redington collaborate to accelerate digital transformation across Africa \".",
+    "doc_id": "106777827",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"OPSWAT signs distribution deal with Redington to scale critical infrastructure protection across the Middle East, Türkiye, Africa and the Commonwealth of Independent States\".",
+    "doc_id": "106804901",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Press Release on Redigton Gulf Signs Stategic Collobration agreement with AWS to Accelerrate AI Adoption\".",
+    "doc_id": "106825177",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Redington Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843972",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Redington Q2 FY27 revenue rises 48% to &#8377;43,002 crore\".",
+    "doc_id": "106843997",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Ms Anchal Dhir as Non- Executive Independent Director of the company w.e.f. November 04, 2026.",
+    "doc_id": "106844093",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Redington partners with salicru\".",
+    "doc_id": "106858986",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release titled \"Redington Limited Awarded a 2026 AWS Partner Award\".",
+    "doc_id": "106876641",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Redington distributes technology products and software across about 40 emerging markets, including India, the Middle East, Africa, Turkey and South/South-East Asia. It sells through tens of thousands of channel partners and also runs a logistics arm, ProConnect. In Q2 FY27 consolidated revenue was ₹43,002 crore. By segment, Mobility (smartphones) was 34% of revenue, Endpoint Solutions (PCs and printers) 30%, the Technology Solutions Group (servers, storage, networking) 20% and the Software Solutions Group (cloud, software, security, services) 15%. India and its neighbours (SISA) made up about 60% of revenue in the quarter. The company's distribution margins are thin, with PAT at about 1.35% of revenue in Q2 FY27.",
+  "new": [
+   {
+    "name": "AI server and data-centre large deals for neo cloud operators",
+    "kind": "customer_class",
+    "what": "Redington now supplies large GPU-server and data-centre deals, mostly to neo cloud operators building data centres in India. These deals were about ₹2,500 crore for all of FY26 and nearly ₹1,000 crore in Q1 FY27, then exceeded ₹3,800 crore in Q2 FY27, or about 9% of group revenue. They drove Technology Solutions Group growth of 91%. Management describes a large Indian data-centre build-out and says the move from CPU to GPU servers raises selling prices about fourfold.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Data-centre deals with neo cloud operators were first called out in Q3 FY26 (February 2026) and grew through FY27.",
+    "numbers": {
+     "revenue_cr": 3800,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says the data-centre funnel is 'many multiples of that INR1,000 crores for the next few quarters'.",
+     "market": "₹150,000 crore opportunity over the next 4 years as India's neo cloud capacity grows from 1.5 GW to 7 GW and then 12 GW."
+    },
+    "numbers_note": "₹3,800 crore is the Q2 FY27 large-deal figure. Large deals were about ₹2,500 crore for all of FY26 and nearly ₹1,000 crore in Q1 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "In Q2 FY27 large deals of ₹3,800 crore were about 9% of ₹43,002 crore quarterly revenue. For full FY26 they were about ₹2,500 crore against ₹119,347 crore, roughly 2%. Lumpiness makes a sustained 5–10% share plausible, but it is not assured.",
+    "earnings_effect": "Lower margin than the core business: management says these margins are 'not as interesting' as the 4.5–5% run-rate gross margins. Management also says return on capital is protected, the funded capital used is almost nil and incremental operating costs are small.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Large deals exceeded INR3,800 crores and accounted for roughly 9% of the group's revenue."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's almost all neo cloud."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see we talked about the next 4 years as INR150,000 crores opportunity."
+     }
+    ],
+    "watch": "The deals depend on a few neo cloud buyers and on continued AI spending, which management concedes could pull back, and they dilute margins."
+   },
+   {
+    "name": "Software Solutions Group (cloud, software, cybersecurity, services)",
+    "kind": "business_line",
+    "what": "Redington formed a global Software Solutions Group about a year before June 2026. It resells hyperscaler cloud services (AWS, Microsoft, Google), software licences and security products, with an increasing share of recurring subscriptions (74% of SSG revenue). SSG was a $2.2 billion business in FY26 and grew 39% in Q2 FY27 to ₹6,409 crore. Management targets about $5 billion of SSG revenue within three years.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Formed as a global business unit around mid-2025, building on an older cloud business.",
+    "numbers": {
+     "revenue_cr": 6409,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 15,
+     "growth_pct": 39,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue of about $5 billion in the next 3 years with gross margin of 5.5% to 6% and PAT closer to 2%. Aspiration for SSG to be around 25% of the business.",
+     "market": "$515 billion in 2025, growing towards $1.7 trillion (Gartner figures cited by management)."
+    },
+    "numbers_note": "$5 billion is about ₹42,500 crore at the default rate of ₹85 per US$, because the document gives no conversion rate for this figure.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "SSG is already 15% of sales (₹6,409 crore of ₹43,002 crore in Q2 FY27). Management says it could be 17–25% of the business if hardware keeps growing 15–20% and software 30–35%. The $5 billion (about ₹42,500 crore) target supports the upper end of that range.",
+    "earnings_effect": "Higher margin than the group: gross margin above 6% in Q2 FY27 and PAT above the group average. Management also describes an investment phase in which 80–90% of the spending is operating cost charged to profit, with payback expected in 3–5 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Software Solutions Group grew 39% and contributed to 15% of revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "Overall, we think in the next 3 years, we should be able to achieve a revenue of about $5 billion with a gross -- I mean, gross margin range of between 5.5% to 6%."
+     },
+     {
+      "doc": "T3",
+      "quote": "Our aspiration would be for SSG to be around 25% of our business in the coming years."
+     }
+    ],
+    "watch": "Growth slowed from 52% in Q1 FY27 to 39% in Q2, the top six vendors provide over 70% of SSG revenue, and hyperscaler marketplaces could bypass distributors."
+   },
+   {
+    "name": "Professional and managed services (cloud, security, AI)",
+    "kind": "product",
+    "what": "Redington is building a services practice for cloud migration and modernisation, managed security (DigiGlass) and AI services. It has a team of more than 500 professional-services staff and 5 or more delivery centres. The business is small, about $10 million, but earns gross margins above 20%. Management wants to multiply it 7–10 times and is exploring acquisitions in this area.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Built over the last few years; brought under one leader in India in 2026.",
+    "numbers": {
+     "revenue_cr": 85,
+     "revenue_period": "about June 2026 (annual)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Multiply professional services 7x, 10x over the next few years.",
+     "market": null
+    },
+    "numbers_note": "$10 million converted at the default ₹85 per US$. The Q1 FY27 call separately says services were about 2.5% of revenue, which does not reconcile with the $10 million figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Multiplying about ₹85 crore by 7–10 gives about ₹600–850 crore, which is under 1% of today's ₹142,004 crore trailing sales.",
+    "earnings_effect": "Higher margin: gross margin is in strong double digits, above 20%. Management also says attaching services to an offering lifts the margin on that solution by about 60%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And I can also tell you, while, I mean the professional services is a very small portion of our business, I mean, that's about $10-plus million today."
+     },
+     {
+      "doc": "T3",
+      "quote": "And our goal is to really multiply our professional services 7x, 10x over the next few years."
+     },
+     {
+      "doc": "T4",
+      "quote": "So as we have signalled before we are exploring inorganic opportunities, especially in the professional services area on cloud and security."
+     }
+    ],
+    "watch": "Management rates itself '2 to 3' out of 10 on this capability, and any acquisitions are not yet named."
+   },
+   {
+    "name": "Redington AI Exchange (AI-agent marketplace)",
+    "kind": "product",
+    "what": "The AI Exchange is a marketplace that connects independent software vendors' ready-made AI agents with Redington's channel partners and their customers. It was launched in mid-March 2026 with over 200 agents and had more than 450 by June 2026. Management says it has moved from concept to commercial activity, with early traction.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in Q4 FY26 (mid-March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size for the AI Exchange. Management calls it 'a long journey'.",
+    "earnings_effect": "Not stated; it is part of the SSG investment phase.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have launched an AI Exchange, which is like a marketplace with over 200 AI agents that brings ISVs and AI innovators and our customers through our partner ecosystem together."
+     },
+     {
+      "doc": "T3",
+      "quote": "Today, I'm proud to share with you that AI Exchange has more than about 450-plus curated, ready to deploy AI agents across multiple different industries, multiple different business functions and, of course, customer personas."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are seeing traction in small bits and bites and a good funnel."
+     }
+    ],
+    "watch": "Management itself says customers struggle to get a return on AI, so adoption may be slow and the marketplace may not scale."
+   },
+   {
+    "name": "South-East Asia expansion and Singapore AI Centre of Excellence",
+    "kind": "geography",
+    "what": "Redington is entering ASEAN markets, as well as CIS and South Africa, with a software-led approach. It has launched an AI Centre of Excellence and physical experience centre in Singapore as a regional hub. Management describes the region as relatively under-penetrated, with its software market growing 23%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Recent expansion. The Singapore AI CoE was launched during Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "South-East and South Asia software market said to be growing at 23%."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for these new geographies.",
+    "earnings_effect": "Not stated; the costs sit within the SSG investment phase.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Another aspect which I thought I should mention, our geographical expansions in the recent period are all focused on SSG, be it ASEAN countries, be it CIS countries, even South Africa."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the launch of AI COE in Singapore Physical Experience Center, also combined with the virtual COE that we are building."
+     },
+     {
+      "doc": "T5",
+      "quote": "Southeast Asia, we're just getting started."
+     }
+    ],
+    "watch": "There is no disclosed revenue yet, and success in new, fragmented markets is unproven."
+   },
+   {
+    "name": "Digital platforms: CloudQuarks 2.0, renewal automation and the hardware digital platform",
+    "kind": "technology",
+    "what": "Redington has rolled out CloudQuarks 2.0 for cloud and software commerce, including a marketplace and customer analytics. It has added the Reonix renewal-automation and TrackMyCloud usage tools, and runs a separate digital ordering platform for hardware partners. More than a third of the India business went through the digital platform in Q3 FY26. The platforms support recurring revenue: SSG renewal rates are 85%, with a target of 90%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "CloudQuarks 2.0 was rolled out in Q4 FY26. CloudQuarks 2.0 was extended to the Middle East and Africa in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Recurring revenue to move from 74% to 85% of SSG revenue, and the renewal rate to 90%, in the next 3 years.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are sales channels and tools rather than separate revenue lines, and the documents give no revenue figure for them.",
+    "earnings_effect": "Upfront investment; management expects lower cost of serving customers over time.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Our next version of Cloud Quarks platform, we call it 2.0 internally, has been rolled out this quarter."
+     },
+     {
+      "doc": "T5",
+      "quote": "More than a third of our business in India this quarter went through the digital platform."
+     }
+    ],
+    "watch": "Peers are building similar platforms, so whether these differentiate Redington is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "Large deals in the Technology Solutions Group in Q2 FY27, mostly data centres",
+    "customer": "Neo cloud operators",
+    "value_cr": 3800,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Large deals exceeded INR3,800 crores and accounted for roughly 9% of the group's revenue."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Total large deals in Q4 FY26 across segments",
+    "customer": null,
+    "value_cr": 1600,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "While for the quarter, the total quantum of large deals are about INR1,600-plus crores."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Large deals in the Technology Solutions Group in Q4 FY26",
+    "customer": null,
+    "value_cr": 1100,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We did large deals of more than INR1,100 crores in TSG during the quarter."
+   },
+   {
+    "date": "2026-07-30",
+    "what": "Large deals in Q1 FY27, mostly Indian data centres",
+    "customer": "Neo cloud operators",
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "There was a good chunk from large deals of nearly INR1,000 crores during the quarter, most of these being in India, in the data center category, with the visibility of strong deal pipeline for the rest of the year."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Large PC deals in the Endpoint Solutions Group in Q4 FY26",
+    "customer": null,
+    "value_cr": 500,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "as well as large deals during the quarter of nearly INR500 crores, again, I repeat INR500 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-07-30",
+   "doc": "T2",
+   "quote": "While about INR1,000 crores is a large deal revenue for the same current quarter majorly from India, the backlog is far more."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-22",
+    "kind": "partnership",
+    "with": "Amazon Web Services",
+    "what": "Strategic collaboration agreement signed by Redington Gulf",
+    "opens": "Accelerating AI adoption across the Middle East, Turkey and Africa",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "Redington Gulf, the leading technology aggregator, announced today that it has signed a strategic collaboration agreement (SCA) with Amazon Web Services (AWS), aimed at accelerating AI adoption in the Middle East, Turkey and Africa (META) region."
+   },
+   {
+    "date": "2026-06-17",
+    "kind": "partnership",
+    "with": "Amazon Web Services",
+    "what": "Strategic collaboration agreement described by AWS as a multibillion-dollar, roughly 5-year commitment",
+    "opens": "Partner enablement, generative AI adoption and new customer acquisition among SMBs, start-ups and the public sector",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "A multibillion-dollar agreement for about a 5-year commitment."
+   },
+   {
+    "date": "2026-07-06",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "Frontier Distributor designation in the Microsoft AI Cloud Partner Program",
+    "opens": "Top-tier status for Microsoft AI and cloud distribution",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Redington, a leading technology aggregator and innovation catalyst, today announced that it has earned the Frontier Distributor designation within the Microsoft AI Cloud Partner Program."
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "partnership",
+    "with": "Siemens Digital Industries Software",
+    "what": "Distributorship for Siemens industrial software in six African countries",
+    "opens": "Industrial software (digital twin, AI) for oil and gas, mining, agriculture and aerospace customers in Africa",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "Redington becomes the distributor for Siemens Digital Industries Software in Egypt, Kenya, Ethiopia, Nigeria, Morocco and Tanzania"
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "partnership",
+    "with": "OPSWAT",
+    "what": "Distribution deal for critical-infrastructure cybersecurity products",
+    "opens": "Critical-infrastructure security sales across the Middle East, Türkiye, Africa and CIS",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "OPSWAT signs distribution deal with Redington to scale critical infrastructure protection across the Middle East, Türkiye, Africa and the Commonwealth of Independent States"
+   },
+   {
+    "date": "2026-07-20",
+    "kind": "partnership",
+    "with": "Resulticks",
+    "what": "Five-year strategic distribution relationship",
+    "opens": "AI-driven customer-engagement software in the Middle East, India and South-East/South Asia",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "today announced a strategic distribution relationship with Resulticks, a global leader in real-time audience engagement solutions."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "partnership",
+    "with": "Salicru",
+    "what": "Distribution partnership for UPS and power-protection products",
+    "opens": "Power protection products for the Middle East and Africa, adjacent to data-centre infrastructure",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Redington Partners with Salicru to Expand Access to Power Protection Solutions across the Middle East & Africa"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Component shortages have pushed up prices of PCs, smartphones and servers by 30–50%, lifting revenue through higher selling prices.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The price increases have been anywhere between 30% to 50%. Yes."
+   },
+   {
+    "condition": "Higher prices are cutting unit volumes, especially in consumer PCs and phones, and management expects demand to soften at some point.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We can definitely see the volumes, as I said, the consumer volumes are declining, the unit volume shipments, and we can also see activations in PCs, Microsoft activation data is negative 20%, 30%."
+   },
+   {
+    "condition": "Enterprises and data centres are migrating from CPU to GPU servers, which raises selling prices about fourfold.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There is a real transition happening from CPUs to GPUs."
+   },
+   {
+    "condition": "The Indian data-centre tax holiday, together with European capacity limits, is drawing neo cloud investment into India.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "with all of that and the tax holiday that Indian government has announced, there is a movement of a lot of customers wanting to host in India"
+   },
+   {
+    "condition": "The West Asia conflict and closure of the Strait of Hormuz are lengthening supply chains, raising freight and insurance costs and inventory, and slowing collections.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Strait of Hormuz is closed, and we need to find alternate routes of receiving the material."
+   }
+  ],
+  "summary": "Redington remains a low-margin IT and mobile distributor, but two newer engines are now visible in its numbers. The first is AI and data-centre server deals for neo cloud operators. These rose from about ₹2,500 crore in all of FY26 to over ₹3,800 crore in Q2 FY27 alone, about 9% of quarterly revenue, and drove 91% growth in the Technology Solutions Group. The second is the Software Solutions Group (cloud, software and security), already 15–17% of sales and growing 39%. Management targets about $5 billion (about ₹42,500 crore at ₹85/$) for SSG in three years, a 17–25% share of sales. Smaller new efforts include professional services (about $10 million, with a 7–10x goal), the AI Exchange marketplace, South-East Asia expansion and several new vendor distributorships (AWS, Siemens, OPSWAT, Resulticks, Salicru). For earnings, the effects pull in different directions: SSG and services carry higher margins but are in an investment phase, while data-centre deals add revenue at lower margins with return on capital protected. The industry backdrop of 30–50% price increases and the CPU-to-GPU shift is boosting revenue now. Still unproven are how long price-led growth lasts before volumes fall, the lumpiness and AI-spending dependence of data-centre deals, and whether the AI and services initiatives become material.",
+  "nothing_new_because": null
+ }
+}

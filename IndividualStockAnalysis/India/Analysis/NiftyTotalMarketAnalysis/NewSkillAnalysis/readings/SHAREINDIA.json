@@ -1,0 +1,1293 @@
+{
+ "symbol": "SHAREINDIA",
+ "stamp": "a89e16d117d089ce4e53fcf58540a03b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:06",
+ "usage": {
+  "input": 100294,
+  "output": 18974,
+  "seconds": 150
+ },
+ "cost_usd": 0.780656,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1616.0,
+   "sales_prev_ttm_cr": 1263.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 380.0,
+   "sales_growth_latest_quarter": 0.11436950146627556,
+   "opm_pct": 46.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 878
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718630",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106637884",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106512869",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838464",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106711838",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106454029",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — Please find enclosed herewith disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 regarding the withdrawal of the proposal for incorporation of a Subsidiary.",
+    "doc_id": "106457504",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Resignation — Share India Securities Limited has informed the Exchange that Mr. Prabhakar Tiwari, Senior Vice President designated as Senior Management Personnel of the Company, has tendered his resignation with effect from November 28, 2025.",
+    "doc_id": "106457525",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that the Finance Committee at its meeting held today, December 10, 2025, has updated the total number of securities and tenure of Non-Convertible Debentures proposed to be issued by the Company",
+    "doc_id": "106465274",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that the Members of the Company at their Extra-ordinary General Meeting of the Company held on Wednesday, December 17, 2025, had approved the issuance of Foreign Currency Convertible Bonds.",
+    "doc_id": "106471519",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106474089",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — In continuation to our earlier disclosure dated October 30, 2025, please be informed that a subsidiary company of Share India Securities Limited has been incorporated in the name of Share India Cred Capital Private Limited , with the Registrar of Companies, Kanpur on January 06, 2026..",
+    "doc_id": "106489101",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that MSKA & Associates, Chartered Accountants, have intimated the Company on conversion of their firm into a Limited Liability Partnership with effect from January 13, 2026.",
+    "doc_id": "106498150",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Share India Securities Limited has submitted to the Exchange, the Un-audited Standalone and Consolidated Financial Results for quarter and nine months ended December 31, 2025.",
+    "doc_id": "106508666",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — the Outcome of the Board meeting held on January 27, 2026.",
+    "doc_id": "106508670",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — Press release of Un-audited Standalone & Consolidated Financial Results of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106508735",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106515811",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that the Finance Committee of the Company has approved the modification/amendment in the terms of the existing secured, rated, listed, transferable, taxable, redeemable, Non-Convertible Debentures (NCD) bearing ISIN: INE932X07023 (NCD under Series A) and INE932X07015 (NCD under Series B).",
+    "doc_id": "106517953",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Acquisition — SHAREINDIA: Share India Securities Limited has informed the Exchange that the Company has additionally acquired 59,93,994 equity shares of face value of Rs. 10/- each, offered by Share India Cred Capital Private Limited on a rights basis.",
+    "doc_id": "106542476",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — SHAREINDIA: Share India Securities Limited has informed the Exchange that the Company has been activated as a Depository Participant of National Securities Depository Limited w.e.f. February 24, 2026.",
+    "doc_id": "106544641",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106546594",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106548895",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Appointment — Appointment of Mr. Arun Kumar Jain as Non- Executive Independent Director of the company w.e.f. March 05, 2026.",
+    "doc_id": "106551244",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Redemption — the partial Redemption of face value of NCD Series A (ISIN: INE932X07023) and NCD Second Issue (ISIN: INE932X07031)",
+    "doc_id": "106554611",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106561413",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106574287",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106602539",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106626421",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 33 of SEBI (LODR) Regulations, 2015, please find attached herewith the Audited Standalone & Consolidated Financial Results for the quarter and financial year ended March 31, 2026 along with Statutory Auditors' Report and Declaration of unmodified opinion.",
+    "doc_id": "106630341",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106630357",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — Press Release of the Audited Standalone and Consolidated Financial Results of the Company for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106630411",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — regularization of Appointment of Mr Arun kumar Jain as Non- Executive Independent Director of the company w.e.f. March 05, 2026.",
+    "doc_id": "106637974",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Re-Appointment of Mr Piyush Mahesh Khandelwal as Non- Executive Independent Director of the company w.e.f. March 03, 2026.",
+    "doc_id": "106637975",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106639611",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation — Pursuant to Regulations 30 of the SEBI (LODR) Regulations, 2015, please find enclosed herewith disclosure pertaining to resignation of Mr. Subhash Chander Kalia (DIN: 00075644), Non-Executive Independent Director of the Company.",
+    "doc_id": "106653758",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106653775",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Redemption — the partial redemption of face value of NCD Series A (ISIN: INE932X07023) and NCD Second Issue (ISIN: INE932X07031).",
+    "doc_id": "106660006",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Resignation — resignation of Ms. Kesha Ankit Choksi as Compliance Officer - PIT as a Senior Management Personnel of the Company w.e.f. Jun 16, 2026.",
+    "doc_id": "106664671",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106664729",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Issue of Securities — Share India Securities Limited has informed the Exchange that pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, the Finance Committee, at its meeting held today, i.e., June 18, 2026, has approved the issuance of up to 50,000 secured, rated, senior, listed, taxable, transferable, redeemable Non-Convertible Debentures (NCDs) of face value INR 10,000/- each, on a private placement basis.",
+    "doc_id": "106666932",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Appointment — Appointment of Mr. Sarthak Bhalla as Other of the company w.e.f. Jun 22, 2026.",
+    "doc_id": "106669514",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Action(s) taken or orders passed — Please find attached herewith disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106671063",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Issue of Securities — Share India Securities Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please be informed that the Finance Committee, at its meeting held today i.e., July 20, 2026, have approved the issuance of up to 1,50,000 secured, rated, listed, taxable, transferable, redeemable Non-Convertible Debentures of face value of Rs. 10,000/- each, on a private p",
+    "doc_id": "106703509",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Share India Securities Limited has submitted to the Exchange, the Un-audited Standalone & Consolidated financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106710490",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106710509",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — Press Release of Un-audited Standalone & Consolidated Financial Results of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106710563",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that the Finance Committee of the Company at its Meeting held today, i.e., on Friday, July 31, 2026, has inter-alia approved the convening of a Meeting of the holders of NCDs bearing ISIN: INE932X07023 and ISIN: INE932X07015 to be held on Tuesday, August 25, 2026 at 04:00 p.m., through VC / OAVM, for the purpose of seeking the approval for t",
+    "doc_id": "106719070",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Action(s) taken or orders passed — Please find attached herewith disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106719086",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please find enclosed herewith the notice of meeting of holders of Non-Convertible Debentures scheduled to be held on August 25, 2026 through VC/OAVM.",
+    "doc_id": "106721722",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106731736",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Issue of Securities — Share India Securities Limited has informed the Exchange that pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, the Finance Committee at its meeting held today, i.e. August 12, 2026, approved the issuance of NCDs of up to Rs. 75 Crores including green shoe option of up to Rs. 25 crores",
+    "doc_id": "106739241",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that the Hon'ble NCLT, Ahmedabad Bench-I has approved the Scheme of Amalgamation of Silverleaf Capital Services Private Limited with Share India Securities Limited vide order dated August 20, 2026.",
+    "doc_id": "106752378",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please be informed that the meeting of holders of Non-Convertible Debentures of Series A and B convened today i.e. August 25, 2026 is adjourned due to absence of requisite quorum.",
+    "doc_id": "106755899",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Cessation — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform you that Mr. Shanti Kumar Jain (DIN: 07720091) has ceased to be an Independent Director of the Company with effect from August 27, 2026, upon attaining the age of 75 years.",
+    "doc_id": "106758534",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please find attached herewith the outcome of the Adjourned Meeting of holders of Non-Convertible Debentures of Series A and B",
+    "doc_id": "106767507",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please find attached herewith the Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768140",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please be informed that the Board of Directors at its meeting held on September 03, 2026, has inter alia approved re-appointment of Mr. Parveen Gupta (DIN:00013926) as the Managing Director of the Company, subject to the approval of shareholders at the ensuing AGM.",
+    "doc_id": "106768210",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please be informed that the Board of Directors at its meeting held on September 03, 2026, has inter alia approved re-appointment of Mr. Sachin Gupta (DIN: 0006070) as the Whole-Time Director of the Company, subject to the approval of shareholders at the ensuing AGM.",
+    "doc_id": "106768211",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please be informed that the Board of Directors at its meeting held on September 03, 2026, has inter-alia, approved appointment of Mr. Rajesh Arora (DIN:00341999) as an Additional Director, designated as Non-Executive Independent Director of the Company, subject to and w.e.f. the date of approval of the authorities as mentioned in the atta",
+    "doc_id": "106768212",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please be informed that Board of Directors on September 03, 2026, has inter alia approved the continuation of Directorship of Mr. Yogesh Lohiya (DIN: 00424142) as a Non-Executive Independent Director post attaining the age of 75 years, subject to the approval of shareholders of the Company at ensuing AGM.",
+    "doc_id": "106768213",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that the Company on September 07, 2026, has received a certified true copy of the Order of the Hon ble NCLT, Ahmedabad Bench I, approving the Scheme of Amalgamation of Silverleaf Capital Services Private Limited with Share India Securities Limited.",
+    "doc_id": "106774653",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please find attached herewith notice to holders of Non-Convertible Debentures (NCDs) of Series A and B.",
+    "doc_id": "106776946",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Redemption — Pursuant to Regulation 30 of SEBI (LODR) Regulation, 2015, please be informed that the Company has undertaken Partial Redemption of Face value of NCD Series A and NCD Second Issue.",
+    "doc_id": "106777682",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Acquisition — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please find enclosed herewith the intimation regarding the dilution of the Company s shareholding in Silverleaf Securities Research Private Limited, a subsidiary of the Company, pursuant to non-participation in the Rights Issue.",
+    "doc_id": "106780844",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Share India Securities Limited has informed the Exchange that pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find enclosed herewith an update on Acquisition of Enshrine Leasing and Infotech Private Limited.",
+    "doc_id": "106783205",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — SHAREINDIA: Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find attached herewith Outcome of Board Meeting held on September 21, 2026.",
+    "doc_id": "106786352",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find attached herewith Outcome of Board Meeting held on September 21, 2026.",
+    "doc_id": "106786353",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — SHAREINDIA: Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform you that Mr. Rajesh Arora (DIN: 00341999) has been appointed as an Additional Director designated as a Non-Executive Independent Director of the Company with effect from September 24, 2026.",
+    "doc_id": "106793627",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106799994",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Redemption — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please be informed that the Company has undertaken full redemption of the outstanding NCDs under Series A & B prior to their scheduled maturity along with accrued interest thereon.",
+    "doc_id": "106802026",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Please find attached herewith the outcome of the 32nd Annual General Meeting of the Company.",
+    "doc_id": "106805845",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Please be informed that the Board of Directors of the Company via resolution by circulation, has approved the appointment of Mr. Kalpesh Dave as President - Wealth Management classified as a Senior Management Personnel of the Company.",
+    "doc_id": "106814047",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — We are pleased to inform you that the Hon'ble NCLT, Ahmedabad Bench - 1, vide its Order pronounced on October 12, 2026, has rectified the Appointed Date of the Scheme from October 01, 2023 to April 01, 2026.",
+    "doc_id": "106815971",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Issue of Securities — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please be informed that the Finance Committee at its meeting held today i.e., on October 26, 2026, approved the issuance of Non-Convertible Debentures of up to Rs. 125 Crores including green shoe option of up to Rs. 50 Crores.",
+    "doc_id": "106829135",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106830384",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — We are pleased to inform you that the Company has received the certified true copy of the Rectification Order dated 12.10.2026 passed by the Hon'ble NCLT, Ahmedabad Bench -I along with the certified true copy of the Scheme of Amalgamation of Silverleaf Capital Services Private Limited with Share India Securities Limited.",
+    "doc_id": "106830668",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Please find enclosed herewith disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015, pertaining to change in tenure of Non - Convertible Debentures of the Company issued on October 26, 2026.",
+    "doc_id": "106832718",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 33 of SEBI (LODR) Regulations, 2015, please find attached herewith the Unaudited Standalone and Consolidated Financial Results for the Quarter and half year ended on September 30, 2026.",
+    "doc_id": "106837551",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find attached herewith Outcome of Board Meeting held on October 30, 2026.",
+    "doc_id": "106837573",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please be informed that the Board of Directors at its meeting held on October 30, 2026, has inter-alia, approved appointment of Mr. Krishan Singh Barguzar (DIN: 09811904) as an Additional Director, designated as Non-Executive Independent Director of the Company, subject to and w.e.f. the date of approval of the authorities as mentioned in",
+    "doc_id": "106837593",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — Press Release of Un-audited Standalone & Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106837632",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release (Revised) — , \"Share India securities limited has informed the exchanges about Press Release of Un-audited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106837700",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — We are pleased to inform you that pursuant to the filing of e-form INC 28 with the Registrar of Companies, the Scheme of Amalgamation of Silverleaf Capital Services Private Limited with Share India Securities Limited has become effective in accordance with its terms.",
+    "doc_id": "106841555",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106851248",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Amalgamation/Merger — Pursuant to Regulation 30 of SEBI(LODR) Regulations, 2015, please be informed that Board of Directors of the Company at its meeting held today i.e., on November 06, 2026, has approved the Scheme of Amalgamation of Ace Alpha Tech Limited with Share India Securities Limited with their respective shareholders and creditors.",
+    "doc_id": "106851263",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, and in continuation to our earlier disclosure dated September 21, 2026, we wish to inform you that a subsidiary company of Share India Securities Limited has been incorporated in the name of Share India Premier Wealth Securities Private Limited, with the Registrar of Companies, Kanpur on November 17, 2026.",
+    "doc_id": "106863991",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106867295",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106870749",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, We wish to inform you that Mr. Krishan Singh Barguzar (09811904) has been appointed as an Additional Director designated as a Non-Executive Independent Director of the Company W.e.f. November 25, 2026, subject to the approval of Shareholders of the Company.",
+    "doc_id": "106871702",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find enclosed herewith disclosure pertaining to ESG Rating assigned by ESG Risk Assessments & Insights Limited.",
+    "doc_id": "106876681",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed.",
+    "doc_id": "106877750",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106880378",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106881592",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106882606",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106883741",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Redemption — Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, please be informed that the Company has undertaken partial Redemption of Face Value of NCD Second Issue.",
+    "doc_id": "106883841",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Issue of Securities — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please be informed that the Finance Committee at its meeting held today i.e., on December 10, 2026, approved the issuance of Non-Convertible Debentures of up to Rs. 100 Crores, comprising up to Rs. 75 Crores under Series G and up to Rs. 25 Crores under Series H.",
+    "doc_id": "106883950",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106884824",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Share India Securities is a stockbroker and proprietary trader. It earns most of its money from broking, its own trading desk, margin trading funding (MTF) and arbitrage, serving retail investors, HNIs, corporates and institutions across equities, derivatives and commodities. Broking & Trading was 94.47% of consolidated revenue in Q1-FY27 (P2). The remaining few percent comes from NBFC lending, insurance broking, technology services (uTrade, Algowire) and merchant banking. Management said proprietary trading is about 58-60% of revenue and about 50-52% of profit (T1); in May it had put prop at around 70% of revenue (T2). Consolidated revenue was ₹1,470 crore in FY26 and ₹841.6 crore in H1-FY27, up 23.3% year on year (P1).",
+  "new": [
+   {
+    "name": "Share India Cred Capital – debt capital markets and NCD placement",
+    "kind": "business_line",
+    "what": "Share India Cred Capital is a new subsidiary, incorporated in January 2026 and led by the Goyal family. It places NCDs, corporate bonds and government securities. It began operating in Q1-FY27, when it raised ₹74.3 crore across six issues. In Q2-FY27 it raised ₹334.3 crore, taking the total to ₹408.6 crore for 36 issuers. This is a market the group was not in before.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Incorporated 6 January 2026; operations began in Q1-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 350,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the target is to do at least INR 500 crore worth of issues by FY27",
+     "market": null
+    },
+    "numbers_note": "₹743 million (Q1) and ₹3,343 million (Q2) of capital raised convert to ₹74.3 crore and ₹334.3 crore. These are issue volumes, not the company's revenue. The growth figure is the stated 4.5x rise in capital raised from Q1 to Q2. Q1 EBITDA was ₹1.08 crore and Q1 PAT was ₹0.40 crore (₹40 lakh).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only earnings figure given is Q1 EBITDA of ₹1.08 crore, earned on ₹74 crore of issues. The company's quarterly sales are about ₹380 crore. Even the full ₹500 crore FY27 issue target implies fee income that is small against ₹1,616 crore of annual sales.",
+    "earnings_effect": "Profitable from its first quarter, with ₹1.08 crore EBITDA and ₹0.40 crore PAT in Q1-FY27. Margins against the core business are not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "They have underwritten Rs. 74 crores and they have done six issues and with EBITDA of Rs. 1.08 crores and PAT of Rs. 40 lakhs."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capital raised increased to ₹3,343 million in Q2 from ₹743 million in Q1, representing 4.5x growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the target is to do at least INR 500 crore worth of issues by FY27."
+     }
+    ],
+    "watch": "Its revenue and profit after Q1 have not been disclosed, so the jump in issue volume has not yet been shown to produce meaningful earnings."
+   },
+   {
+    "name": "Margin Trading Facility book and direct Tier-3 branches",
+    "kind": "product",
+    "what": "Lending to clients against shares (MTF) has become a growth engine. The book was ₹239 crore at FY25, ₹424 crore at FY26, about ₹465 crore at Q1-FY27 and ₹588.5 crore at Q2-FY27. The company is opening company-owned branches in Tier-3 cities to lend directly to clients at higher rates than in the metros. Seven branches are open and 25-30 are planned over 24 months. Management says this shifts the business from transaction income toward interest income.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Book built over FY25-FY27; the direct Tier-3 branches opened from Q1-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 32.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rs. 1000 crore book we are targeting in next two years",
+     "market": null
+    },
+    "numbers_note": "MTF AUM of INR 5,885 million converts to ₹588.5 crore. Growth is year on year to Q2-FY27. The target has changed: in May, T2 gave ₹650 crore by FY27 (Abhinav Gupta said FY28); July's T1 gives ₹1,000 crore in two years. MTF interest income is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the book size and target but no interest income or yield, so revenue from a ₹1,000 crore book cannot be sized from them. Management says each branch should build a ₹15 crore MTF book within 8 months.",
+    "earnings_effect": "Management says MTF interest has a significant, direct effect on the bottom line. Each branch should break even within 8 months, and branches still unprofitable at 12 months will be shut. Borrowing costs are a drag: finance costs rose 27.6% year on year in H1-FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, Rs. 470 crore is the number and by next two years our target is touch four figures, Rs. 1000 crore book we are targeting in next two years."
+     },
+     {
+      "doc": "P1",
+      "quote": "MTF AUM grew 32.8% YoY to INR 5,885 Mn, driven by higher client participation and deeper customer engagement"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, there is a significant amount of interest income that comes through because of this on our income statement, which has a very significant and a direct impact on our bottom line."
+     }
+    ],
+    "watch": "Management itself says MTF demand depends on the market; the book fell from ₹457 crore to ₹424 crore in the volatile Q4-FY26, and funding costs are rising."
+   },
+   {
+    "name": "Silverleaf Capital Services amalgamation (HFT trading)",
+    "kind": "acquisition",
+    "what": "Silverleaf Capital Services is a high-frequency trading firm run by IIT Bombay graduates. It has been merged into Share India. The NCLT approved the scheme in August 2026, the appointed date was corrected to 1 April 2026, and the merger took effect on 3 November 2026. Management said it brings HFT technology and protocols and supports international expansion.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced about two years before T1; effective 3 November 2026, with appointed date 1 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are expecting top line of Rs. 50 crores to Rs. 60-odd crores, and that's the initial revenues ... these numbers can easily multiply by 2x to 3x in next one year or two years",
+     "market": null
+    },
+    "numbers_note": "The ₹50-60 crore gross revenue expectation was given in January 2026 (T3). A separate entity, Silverleaf Securities Research, remains a subsidiary; the company's stake in it fell to 64.81% after it skipped a rights issue (F059).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹50-60 crore is about 3-4% of the ₹1,616 crore trailing sales. Management's 2-3x expectation would mean ₹100-180 crore, about 6-11% of current sales.",
+    "earnings_effect": "Not stated. Management said growth depends on giving the business more risk appetite and capital.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, Silverleaf, once the merger will be done, we are expecting top line of Rs. 50 crores to Rs. 60-odd crores, and that's the initial revenues."
+     },
+     {
+      "doc": "F078",
+      "quote": "the Scheme of Amalgamation of Silverleaf Capital Services Private Limited with Share India Securities Limited has become effective in accordance with its terms."
+     }
+    ],
+    "watch": "This is capital-hungry proprietary trading, at a time when RBI rules have cut bank funding for prop desks; no Silverleaf revenue has been reported yet."
+   },
+   {
+    "name": "Ace Alpha Tech amalgamation (capital-markets technology for external clients)",
+    "kind": "acquisition",
+    "what": "Ace Alpha Tech is a listed company that builds custom trading front-ends and API integrations, and provides analytics and risk and user management for brokers, market makers, quant firms and corporates. On 6 November 2026 the board approved a scheme to merge it into Share India. The deal still needs approval from SEBI, the exchanges and the NCLT. It would give the group a technology business that serves outside clients.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board in-principle approval disclosed 30 October 2026; scheme approved 6 November 2026",
+    "numbers": {
+     "revenue_cr": 19.81,
+     "revenue_period": "H1-FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Ace Alpha's H1-FY27 figures convert as follows: revenue ₹198.1 million = ₹19.81 crore; EBITDA ₹166.8 million = ₹16.68 crore; PAT ₹121.5 million = ₹12.15 crore. The share-swap ratio is not stated in the documents.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Ace Alpha's H1-FY27 revenue of ₹19.8 crore equals about 2.4% of Share India's H1-FY27 consolidated revenue of ₹841.6 crore.",
+    "earnings_effect": "Much higher margins than the group: Ace Alpha's EBITDA margin was 84.2% and PAT margin 61.3% in H1-FY27, against 45.8% and 27.9% for Share India. The effect per share depends on a swap ratio that is not disclosed.",
+    "evidence": [
+     {
+      "doc": "F080",
+      "quote": "Board of Directors of the Company at its meeting held today i.e., on November 06, 2026, has approved the Scheme of Amalgamation of Ace Alpha Tech Limited with Share India Securities Limited with their respective shareholders and creditors."
+     },
+     {
+      "doc": "P1",
+      "quote": "Provides customised front-end development solutions and API integration capabilities for capital markets."
+     }
+    ],
+    "watch": "The scheme needs SEBI, exchange and NCLT approval (the Silverleaf merger took about two years), and dilution from the share swap is unknown."
+   },
+   {
+    "name": "Portfolio Management Services (PMS)",
+    "kind": "product",
+    "what": "The company has launched its own PMS, which is sold through its retail network. PMS plus advisory AUM reached about ₹150 crore by the end of Q1-FY27. This is the first step in building a wealth-management fee business alongside broking.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1-FY27 per T1; T2 (May 2026) said it started in Q4-FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our target by end of financial year anywhere around Rs. 250 odd crores",
+     "market": null
+    },
+    "numbers_note": "The figures are AUM, not revenue. The target was raised from ₹200 crore (T2, May 2026) to about ₹250 crore (T1, July 2026). No PMS fee income is disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The full-year AUM target of ₹250 crore is itself only about 15% of annual sales of ₹1,616 crore, so fee income earned on that AUM would be a small fraction of sales.",
+    "earnings_effect": "Not stated; management describes it as recurring fee income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We launched our PMS in Q1 and at the end of Q1 our PMS AUM and the direct PMS and advisory stands at Rs. 150 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "That's a very decent number as the PMS was launched in Q1 only and our target by end of financial year anywhere around Rs. 250 odd crores."
+     }
+    ],
+    "watch": "PMS AUM after Q1 has not been updated, and fees on a few hundred crore of AUM will not move group revenue."
+   },
+   {
+    "name": "AIF (Category III) and third-party wealth distribution",
+    "kind": "business_line",
+    "what": "The company has applied to SEBI for a Category III Alternative Investment Fund through a new wholly owned subsidiary, Share India Wealth Multiplier Solutions. It is also hiring a team to distribute third-party wealth products. Both are expected to start in Q3-FY27, completing a wealth-management offering next to the PMS.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "AIF application disclosed January 2026; operations targeted for Q3-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should be able to initiate our process in Q3 of current fiscal year",
+     "market": null
+    },
+    "numbers_note": "The timing has slipped: T3 expected wealth distribution from Q1-FY27, and T2 expected AIF approval by the end of Q2-FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no AUM, revenue or fund-size target for the AIF or for distribution.",
+    "earnings_effect": "Not stated; this is an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "AIF is application under process. And we should be able to initiate our process in Q3 of current fiscal year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, AIF CAT-3 has been applied to the SEBI."
+     },
+     {
+      "doc": "T1",
+      "quote": "wealth distribution team they are already hiring, the team hiring is going on and we believe that we will be able to start our operations by Q3 of this financial year."
+     }
+    ],
+    "watch": "The regulatory approval is still pending and launch dates have already slipped twice."
+   },
+   {
+    "name": "Share India Premier Wealth Securities (new subsidiary)",
+    "kind": "business_line",
+    "what": "The board approved investing up to ₹120 crore in a new subsidiary, which was incorporated on 17 November 2026. The excerpts shown do not state what business it will carry on, beyond what its name suggests.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval 21 September 2026; incorporated 17 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹120 crore is the approved ceiling for equity investment in the subsidiary, not money already spent.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no business plan or revenue target for it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F081",
+      "quote": "and to make an investment of up to ₹120 Crore/- (Rupees One Hundred and Twenty Crore only) in the equity shares of the Proposed Subsidiary."
+     }
+    ],
+    "watch": "Its purpose is undisclosed in these documents, so an investor cannot yet judge what the ₹120 crore is for."
+   },
+   {
+    "name": "uTrade retail algo-trading platform",
+    "kind": "product",
+    "what": "uTrade Algos is a no-code platform that lets retail and HNI clients build and run algorithmic trading strategies through their Share India accounts. Total subscriptions reached 73,551 and paid subscriptions 7,993 by Q2-FY27, up from 6,543 paid in Q1-FY27. A plan to offer it to other brokers has stalled because of a SEBI circular.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Developed over about two years; crossed 5,000 clients in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "uTrade numbers should also multiply by 2x to 3x in next one or two years (T3, January 2026)",
+     "market": null
+    },
+    "numbers_note": "The 22% growth figure is the rise in paid subscriptions from 6,543 to 7,993 between Q1 and Q2-FY27. Revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No uTrade revenue is given; management calls revenue not yet a big number.",
+    "earnings_effect": "Not stated; management says revenue is not the current focus and it aims for participation first.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It is still not a big number in terms of revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the third party, so multi-broker set up still is there but it is facing some challenges because the recent circular by the SEBI."
+     },
+     {
+      "doc": "T1",
+      "quote": "There we have seen a 20% growth into the subscriptions between Q4 and Q1."
+     }
+    ],
+    "watch": "Monetisation is unproven, and the route to other brokers' clients is blocked by the SEBI vendor rule."
+   },
+   {
+    "name": "Main-board IPO merchant banking",
+    "kind": "customer_class",
+    "what": "The merchant-banking subsidiary had mostly handled SME IPOs. In July 2026 it completed its first main-board IPO, which raised ₹167 crore. In Q2-FY27 it completed four listings (one main-board) and filed two more main-board DRHPs. This opens larger issuers as a customer class.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First main-board IPO in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹167 crore is the IPO size raised for the client, not fee income to Share India. Merchant banking is one of the non-broking segments that together made up about 5.5% of Q1-FY27 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No merchant-banking revenue target is given; management itself calls the revenue lumpy and cyclical.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And today when we are speaking, we have just finished our first main board IPO and we raised on Rs. 167 crores."
+     }
+    ],
+    "watch": "Deal flow depends on the IPO market, and the fee income is not disclosed."
+   },
+   {
+    "name": "GIFT City international trading desk",
+    "kind": "geography",
+    "what": "The company runs an international trading desk at GIFT City IFSC. After earlier losses it turned profitable in Q1-FY27, earning about ₹2 crore. Management presents it as the start of cross-border trading.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Started before FY27; first positive quarter Q1-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹2 crore is described as Q1 'numbers' (a profit), not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only a single quarter's profit of about ₹2 crore is given, with no revenue or target.",
+    "earnings_effect": "Moved from small losses to about ₹2 crore positive in Q1-FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "GIFT City, we started some international trading desk."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, GIFT City numbers in Q1 were positive."
+     }
+    ],
+    "watch": "One profitable quarter after losses does not show the desk can earn steadily."
+   },
+   {
+    "name": "Institutional broking desk",
+    "kind": "customer_class",
+    "what": "The institutional equities desk is about two years old. It has grown from 144 active institutional clients in Q1-FY26 to 230 in Q2-FY27, adding fee-based broking from institutions.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About two years before January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Every quarter they are able to grow around 15% to 20%.",
+     "market": null
+    },
+    "numbers_note": "The documents give client counts only; no revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed for the desk.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, even after the operation of only two years in the IC desk, we have now 174 institutions active with us."
+     }
+    ],
+    "watch": "Client counts are rising, but no revenue has been shown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-03",
+    "kind": "acquisition",
+    "with": "Silverleaf Capital Services Private Limited",
+    "what": "Amalgamation into Share India, effective 3 November 2026 with appointed date 1 April 2026",
+    "opens": "In-house high-frequency trading capability and HFT revenue",
+    "value_cr": null,
+    "doc": "F078",
+    "quote": "the Scheme of Amalgamation of Silverleaf Capital Services Private Limited with Share India Securities Limited has become effective in accordance with its terms."
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "acquisition",
+    "with": "Ace Alpha Tech Limited (listed)",
+    "what": "Board-approved scheme of amalgamation, subject to SEBI, exchange and NCLT approvals",
+    "opens": "Custom front-end, API integration and technology services sold to outside brokers, market makers and quant firms",
+    "value_cr": null,
+    "doc": "F080",
+    "quote": "Board of Directors of the Company at its meeting held today i.e., on November 06, 2026, has approved the Scheme of Amalgamation of Ace Alpha Tech Limited with Share India Securities Limited with their respective shareholders and creditors."
+   },
+   {
+    "date": "2026-09-17",
+    "kind": "acquisition",
+    "with": "Enshrine Leasing and Infotech Private Limited",
+    "what": "100% acquisition of a company that owns about 18,000 sq ft of office space in Mumbai, for ₹39.72 crore",
+    "opens": "A single consolidated Mumbai office; not a new business",
+    "value_cr": 39.72,
+    "doc": "T1",
+    "quote": "See, the basic idea of acquiring this property was to get a new office in Mumbai."
+   },
+   {
+    "date": "2026-01-06",
+    "kind": "partnership",
+    "with": "Goyal family (the earlier 'Share India Greyhill' partnership)",
+    "what": "Incorporation of the subsidiary Share India Cred Capital, plus a further ₹5.99 crore rights investment in February 2026",
+    "opens": "Debt capital markets: NCD placement and bond distribution",
+    "value_cr": 5.99,
+    "doc": "T3",
+    "quote": "So, this will be a technology-driven fixed income investment distribution platform, led by the Goyal family."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The RBI has stopped banks from giving intraday funding limits to brokers' proprietary trading desks. Share India is replacing part of these limits with bank guarantees for client business and with its own NCDs and commercial paper.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So, hardly 20% impact in the overall limits will be there from the prop side"
+   },
+   {
+    "condition": "SEBI's tightening of equity derivatives trading continues to weigh on industry volumes.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the capital market industry witnessed significant changes, including regulatory measures introduced by SEBI in derivative segment"
+   },
+   {
+    "condition": "A SEBI circular requires third-party algo vendors to set up separately for each broker, which blocks uTrade's plan to serve other brokers.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, recently SEBI came up with a circular where if you want to give any kind of services from a third-party vendor, then the vendor has to set up separately for every broker."
+   },
+   {
+    "condition": "Volatility in gold, silver, crude and other commodities has raised commodity trading volumes, both prop and retail.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But the real growth is coming from the commodity. Last 6 months commodity has shown very good results like because of the volatility in all the commodities like gold, silver, crude and all."
+   },
+   {
+    "condition": "Management says MTF demand in Tier-3 cities is poorly served, which lets direct branches lend at better rates.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But Tier-3 cities there is still lot of demand and there is no supply."
+   }
+  ],
+  "summary": "Share India is still overwhelmingly a broking and proprietary-trading house: Broking & Trading made up about 94% of Q1-FY27 revenue. Under pressure from RBI and SEBI rules on prop trading and derivatives, it is building several adjacent income streams. The genuinely new business is Share India Cred Capital, which entered debt placement in Q1-FY27 and raised ₹408.6 crore of issues in H1 against a ₹500 crore FY27 target. It earned ₹1.08 crore EBITDA in its first quarter, which is tiny against ₹1,616 crore of annual sales. The two technology mergers are potentially the largest additions. Silverleaf, now effective, was guided at ₹50-60 crore of initial revenue (about 3-4% of sales), possibly rising 2-3x. Ace Alpha Tech, still awaiting approvals, earned ₹19.8 crore of revenue at a 61% PAT margin in H1-FY27, about 2.4% of group revenue. The MTF book (₹588.5 crore, up 32.8% year on year, targeted at ₹1,000 crore in two years) shifts earnings toward interest income, but its revenue is not disclosed. PMS (₹150 crore AUM), the AIF and wealth distribution are early and small, and uTrade, institutional broking, main-board IPOs and GIFT City have no disclosed revenue. Still unproven: whether Silverleaf's HFT revenue materialises under tighter prop-funding rules, whether Ace Alpha clears approvals and on what swap terms, and whether the new wealth and debt lines produce earnings that matter against a ₹1,600 crore revenue base.",
+  "nothing_new_because": null
+ }
+}

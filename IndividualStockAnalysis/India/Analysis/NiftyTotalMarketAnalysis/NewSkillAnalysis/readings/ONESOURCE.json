@@ -1,0 +1,955 @@
+{
+ "symbol": "ONESOURCE",
+ "stamp": "f038cc60214792c4b73e7742993e077d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:23:16",
+ "usage": {
+  "input": 116121,
+  "output": 14085,
+  "seconds": 113
+ },
+ "cost_usd": 0.746184,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1683.0,
+   "sales_prev_ttm_cr": 1522.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 516.0,
+   "sales_growth_latest_quarter": 0.37234042553191493,
+   "opm_pct": 32.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 388
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841547",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106718838",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106630040",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106513982",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448655",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-09-03",
+    "title": "Investor presentation",
+    "doc_id": "106767635",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-13",
+    "title": "Investor presentation",
+    "doc_id": "106620249",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Onesource Specialty Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437696",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Financial results for the quarter ended September 30, 2025\".",
+    "doc_id": "106438226",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106442770",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — General Updates on Non-Participation of the representatives of the Company in Jefferies Conference",
+    "doc_id": "106448443",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — Allotment of ESOPS",
+    "doc_id": "106464169",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Intimation of Press Release done by the Credit Rating Agency'.",
+    "doc_id": "106484456",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — intimation of Amalgamation of two wholly owned subsidiaries of the Company",
+    "doc_id": "106497409",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "General Updates — Allotment of Equity shares under OneSource Employee Stock option plan -2021",
+    "doc_id": "106503811",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Board meeting held on January 23, 2026 for approving the unaudited financial results for the quarter ended December 31,2025",
+    "doc_id": "106506789",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Onesource Specialty Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506794",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — the addendum to the press release (original press release dated January 23, 2026).",
+    "doc_id": "106507142",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares & Takeovers)Regulations, 2011 and Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.Promoter entity (Tenshi Pharmaceuticals Private Limited), has purchased 200,000 equity shares of OneSource Specialty Pharma Limited, from the market, on January 28, 2026.'.",
+    "doc_id": "106510136",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 and Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015.Promoter group entities have purchased additional 443,906 equity shares of OneSource Specialty Pharma Limited, between January 30, 2026 and February 04, 2026.",
+    "doc_id": "106520353",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, \"OneSource-Hikma partnership secures approval tocommercialise generic version of Ozempic® in Saudi Arabia\".",
+    "doc_id": "106529290",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — ESG rating by SES ESG Research Private Limited",
+    "doc_id": "106532006",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — Intimation regarding receipt of No Objection / No Adverse Observation Letter from The National Stock Exchange of India Limited / BSE Limited in relation to the draft composite scheme of arrangement and amalgamation (merger by absorption) amongst Steriscience Specialties Private Limited, Brooks Steriscience Limited, Steriscience Pte. Limited, Strides Pharma Services Private Limited and Onesource Sp",
+    "doc_id": "106545635",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Update on Composite Scheme of Amalgamation (Merger by Absorption) amongst SteriscienceSpecialties Private Limited, Brooks Steriscience Limited, Steriscience Pte. Limited, Strides PharmaServices Private Limited and Onesource Specialty Pharma Limited and their respective shareholders -",
+    "doc_id": "106551725",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106585563",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Intimation of ESG Ratings received from NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106591098",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Intimation of \"Renewal of EU-GMP Certification for OneSource : Flagship Unit II Facility'.",
+    "doc_id": "106593033",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Orbicular s Partner secures tentative U.S. ANDA approval for a generic version of Ozempic® (Semaglutide Injection), supported by OneSource as CDMO partner\".",
+    "doc_id": "106595000",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106603288",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"OneSource s Partner Dr. Reddy's Laboratories receives Health Canada Approval for Generic Semaglutide Injection\".",
+    "doc_id": "106603622",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"OneSource Supports Second Generic Semaglutide Approval in Canada-Enables commercialisation for the first two entrants in the world s second-largest semaglutide market\".",
+    "doc_id": "106607673",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Onesource Specialty Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620198",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Resignation — Resignation of Prateek Gupta as (SVP & Head Technical Development) of the company w.e.f. May 13, 2026.",
+    "doc_id": "106620210",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — allotment of ESOPS",
+    "doc_id": "106620226",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Onesource Specialty Pharma Limited has informed the Exchange Update on Composite Scheme of Arrangement and Amalgamation (Merger by Absorption) amongstSteriscience Specialties Private Limited, Brooks Steriscience Limited, Steriscience Pte. Limited, Strides Pharma Services Private Limited and Onesource Specialty Pharma Limited and their respective shareholders (under section 230 to 232 read with sec",
+    "doc_id": "106620245",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"OneSource Announces FY26 Results with Strong Q4 Performance;Reaffirms FY28 Guidance\".",
+    "doc_id": "106620271",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — the receipt of in-principle approval from the Government of Karnataka for the application submittedby the Company for its Unit II expansion project under the Karnataka Industrial Policy (KIP) 2025 30, towards incentives and concessions.'.",
+    "doc_id": "106626142",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — resignation document of SMP.",
+    "doc_id": "106628900",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — In furtherance to the clarification sought by the exchange with regard to the OCR readable format of the financial results, Onesource Specialty Pharma Limited has submitted the OCR Readable financial results for the quarter and year ended March 31, 2026",
+    "doc_id": "106628944",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Completion of US-FDA Inspection at Sterile Product Division facility at Bengaluru'.",
+    "doc_id": "106684573",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — allotment of ESOPs",
+    "doc_id": "106690992",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulation, 2015'.",
+    "doc_id": "106691544",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'OneSource Specialty Pharma and Formycon AG announceStrategic Manufacturing Partnership for Biosimilars'.",
+    "doc_id": "106696513",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Onesource Specialty Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710318",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Management — change in Management of the Company",
+    "doc_id": "106710420",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"OneSource announces strong Q1FY27 results Revenue up 37% YoY and EBITDA up 39% YoY\".",
+    "doc_id": "106710515",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Allotment of ESOPs'.",
+    "doc_id": "106710576",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106712452",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Intimation of Business Responsibility and Sustainability Report for FY 25-26'.",
+    "doc_id": "106763306",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Updates — 'Addendum to the notice of the 19th AGM scheduled to be held on September 23, 2026",
+    "doc_id": "106779044",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Allotment of ESOPs'.",
+    "doc_id": "106794826",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Onesource Specialty Pharma Limited has submitted to the Exchange, the unaudited financial results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106829674",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106829682",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — 'Allotment of 360 Equity Shares of INR. 1/- each, under ONESOURCE ESOP 2021'.",
+    "doc_id": "106829687",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"OneSource Announces Strong Q2FY27 ResultsRevenue up 37% YoY and EBITDA up 53% YoY\".",
+    "doc_id": "106829699",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"OneSource Receives USFDA EIR with VAI Classification, Marking Completion of Inspection Process at its Sterile Product Division (SPD) Facility in Bengaluru\".",
+    "doc_id": "106836263",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — the Participation in Jefferies Global Healthcare Conference to be held from November 16, 2026 to November 19, 2026 in London.",
+    "doc_id": "106846451",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106863878",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106864236",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'ESG Ratings'.",
+    "doc_id": "106872142",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Updates — 'Intimation of Corporate Sustainability Assessment Score, as assessed by S&P Global'.",
+    "doc_id": "106885752",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — the Press Release 'OneSource achieves 94th industry percentile in its first S&P Global Corporate Sustainability Assessment'",
+    "doc_id": "106886922",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "OneSource Specialty Pharma is a contract development and manufacturing organisation (CDMO) for other drug companies. It develops and makes drug-device combinations (cartridge-filled pens, mainly generic semaglutide for customers such as Dr. Reddy's, Orbicular and Hikma), biologics (drug substance and drug product), sterile injectables (including penicillin and lyophilised products) and soft gelatin capsules. The documents give no segment split of sales. In May 2026 management said the soft gel and injectables businesses were 'trending closer to the $100 million mark' within its $400 million FY28 target. In January 2026 it said the ₹290 crore Q3FY26 quarter, when DDC revenue had largely stalled, was a 'fair reflection' of that base business. Sales for the four quarters to September 2026 were ₹1,683 crore, with ₹516 crore in Q2FY27 at a 32% operating margin.",
+  "new": [
+   {
+    "name": "Generic semaglutide / GLP-1 pen manufacturing (drug-device combination commercial supply)",
+    "kind": "business_line",
+    "what": "OneSource fills cartridges and assembles finished generic GLP-1 pens, mainly semaglutide, for generic drug companies. Commercial invoicing began in Q4FY26 when India opened on patent expiry. It has since been extended to Canada (all three approvals there are with its customers), Saudi Arabia through Hikma, and other emerging markets as they approve. This is the main driver behind revenue rising from ₹290 crore in Q3FY26 to ₹516 crore in Q2FY27, and behind the margin recovery to 32%.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Commercial invoicing started in Q4FY26 (Jan–Mar 2026) with the India launch at the end of March 2026; the first Canada approvals came in April–May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Company-level FY28 outlook of '$400 million revenue and $160 million EBITDA'; management said 'DDC will be a strong contributor to our FY28' but would not give the DDC share",
+     "market": "Per the Q4FY26 presentation's IQVIA table, the largest off-patent semaglutide market had 2025 sales of $2,182m (12.6m units). Management says Canada grew to about 16–17 million units after generics launched, and India rose from 20,000–25,000 units a month in February to more than 200,000 units a month by September 2026."
+    },
+    "numbers_note": "DDC revenue is not disclosed separately. Customer advances held for capacity bookings were about ₹250 crore (January 2026). The FY28 target converts to about ₹3,596 crore of revenue at the company's presentation rate of ₹89.898 per US$.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The FY28 target is $400m (about ₹3,596 crore at ₹89.898). Soft gels and injectables are 'trending closer to the $100 million mark', and biologics revenue in the guidance period is only pre-approval MSA work. That leaves most of the remaining roughly $300m to come from DDC. This is a judgement from those statements, not a company split.",
+    "earnings_effect": "Higher margin than the base business. Management says the DDC business has 'a very, very significant margin', and that operating leverage lifted EBITDA margin from 6% in Q3FY26 to 32% in Q2FY27. The FY28 target margin is 40%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our semaglutide footprint continued to grow during the quarter, and our partner, Hikma, launched the first generic semaglutide in Saudi Arabia, which really expands our presence in a very important market, which is off patent."
+     },
+     {
+      "doc": "T2",
+      "quote": "And as of June 26, more than 40% of the generic pens market sold in India are manufactured at our site."
+     },
+     {
+      "doc": "F048",
+      "quote": "Revenue of ₹5,162m, up 37% YoY and 15% QoQ, driven by new DDC capacity, strong MSA"
+     }
+    ],
+    "watch": "Revenue depends on customers' regulatory approvals and launches: Dr. Reddy's supply was halted mid-2026, and Brazil and other approvals are still pending. Generic competition and new fill-finish capacity elsewhere could also pressure volumes over time."
+   },
+   {
+    "name": "New cartridge filling lines 2, 3 and 4 at the flagship Unit II site (larger 500-litre batches)",
+    "kind": "capacity",
+    "what": "Under a roughly $100 million capex programme (stated earlier as over ₹700 crore), OneSource is adding bespoke cartridge lines that can run 500-litre batches. The existing line is limited to 200-litre batches. Line 2 began commercial batches in September 2026 and doubled sterile production days. Line 3 has arrived on site for qualification, and a fourth line is planned later in FY28. At 500 litres, a line yields about 120,000–130,000 pens a day, against 50,000–55,000 on line 1.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Line 2 was installed in early 2026 and became operational for commercial batches from September 2026. Line 3 completed its factory acceptance test in Germany and was on site by October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 700,
+     "target": "'we'll have all 3 lines fully operational and available for FY28', giving about 675 sterile days a year",
+     "market": null
+    },
+    "numbers_note": "Capex is given as 'over INR700 crores' (January 2026) and as a $100m programme, about 80% committed by mid-2026. What changed: T2 (July 2026) said line 3 would be ready within FY27, but T1 (October 2026) says its commercialisation 'might get pushed to the start of FY28' because of transit delays and qualification.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capacity behind the DDC business rather than a separate revenue line. Three lines at about 225 sterile days each give 675 days, and each 500-litre day yields about 2.4 times a line-1 day.",
+    "earnings_effect": "Management says operating costs were spent in advance, so incremental costs are 'very limited compared to the incremental revenue', which supports margin expansion. Steady state on a line is about 75% commercial and 25% MSA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But the fact is that today, the line already since September, it is operational, and it has immediately doubled our total sterile production days."
+     },
+     {
+      "doc": "T1",
+      "quote": "And if it goes to 500 liters, it comes to about anywhere between 120,000 to 130,000 because yield varies from product to product, from customer to customer."
+     },
+     {
+      "doc": "T4",
+      "quote": "Having said that, our aggressive capex of over INR700 crores to increase capacities are progressing very well"
+     }
+    ],
+    "watch": "Line 3 has already slipped by about six months. The larger batch sizes need customer and, in some markets, regulatory steps before the full output gain arrives."
+   },
+   {
+    "name": "Biologics CDMO customer wins (biosimilars, US biotech, animal health)",
+    "kind": "business_line",
+    "what": "OneSource is building integrated biologics drug-substance and drug-product CDMO work from 4 KL of mammalian and 1 KL of microbial capacity. Over the year it signed a strategic biosimilar manufacturing partnership with Formycon and onboarded a US biosimilar major. It also won two end-to-end projects from a US biotech and further programmes from a top global animal health company. The biologics RFP funnel is described as about four times the prior year. All revenue up to FY28 is pre-approval MSA work, with commercial manufacturing expected from FY29.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Funnel growth from FY25. A US biosimilar customer was added in Q3FY26, Formycon in July 2026, and the US biotech and animal health wins in Q2FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'the contribution from biologics will already be meaningful in FY28'; commercial revenue 'FY29 onwards'",
+     "market": null
+    },
+    "numbers_note": "The company declines to disclose biologics revenue or profit. Expansion of mammalian and microbial capacity is planned, at a capex management says will be 'significantly lower' than the DDC programme.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, contract value or target is given for biologics. Management says only that it will be 'meaningful in FY28' through MSA work, with larger commercial revenue from FY29.",
+    "earnings_effect": "Management calls it 'a very strong EBITDA business' but will not say whether it is yet profitable. It is in an investment phase, with further capacity expansion planned.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have onboarded 2 projects for end-to-end development to commercialization projects from a U.S. biotech."
+     },
+     {
+      "doc": "T1",
+      "quote": "the guidance period which we have given, all the revenue in the guidance period is coming from what we call MSA, which is a pre-approval R&D revenue."
+     },
+     {
+      "doc": "T3",
+      "quote": "I mean, just to let you know, it's a very strong EBITDA business."
+     }
+    ],
+    "watch": "Biologics has long gestation periods. Commercial revenue depends on customers' biosimilars and drugs reaching approval from FY29, which is unproven."
+   },
+   {
+    "name": "Regulated-market GLP-1 pipeline (US semaglutide tentative approval, tirzepatide first-to-file)",
+    "kind": "geography",
+    "what": "OneSource is the manufacturing partner behind a US tentative ANDA approval for generic semaglutide held by Orbicular's partner. Two customers hold first-to-file status in the US for tirzepatide. Its NATCO partnership for the regulated market carries a profit-share arrangement that management calls material. These products can only launch when patents expire, which management places around FY29–FY31 for Europe and the US.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The US tentative approval was announced in April 2026. Tirzepatide first-to-file status was mentioned in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says 'Europe starting to open FY30, '31, the big market, U.S. will open' and gives no market size."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given, and US and European launches fall at or beyond the three-year horizon. Management says FY28 guidance relies only on Canada and emerging markets.",
+    "earnings_effect": "The NATCO arrangement includes a 'material profit share'. No other earnings effect is stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Say for our partnership with NATCO, which is also the public domain, and there we have a profit share arrangement and this is a material profit share arrangement, but that obviously is for the regulated market."
+     },
+     {
+      "doc": "T2",
+      "quote": "two of our customers successfully getting the first-to-file status in US with tirzepatide"
+     },
+     {
+      "doc": "T2",
+      "quote": "However, from '29-30 onwards Europe opens up, and then of course US opens up with all our FTF customers."
+     }
+    ],
+    "watch": "Timing depends on patents, litigation and final approvals, all outside the company's control."
+   },
+   {
+    "name": "Soft gelatin capsules opened to outside CDMO customers (capacity tripled to 2.4 billion)",
+    "kind": "customer_class",
+    "what": "The soft gel business under Strides made captive, Strides-owned products. After capacity rose roughly threefold to 2.4 billion capsules a year, OneSource began offering soft gel CDMO services to third parties, partly European customers moving their manufacturing. Management now has visibility of 80%-plus utilisation. It plans a greenfield site that will add containment and high-potency soft gels, a new capability.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The capacity expansion went online around late 2025 ('We started adding capacity last year').",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Soft gels and injectables together are 'trending closer to the $100 million mark' within the $400 million FY28 target",
+     "market": null
+    },
+    "numbers_note": "$100 million is about ₹899 crore at ₹89.898 per US$, and it covers soft gels and injectables combined.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Soft gels and injectables together are put near $100m, about 25% of the $400m target. The CDMO portion of soft gels is not separated out.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Having said that, you know that this business under Strides was primarily focused on captive IP-led products."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we already have a visibility of -- as I said, visibility of 80% plus from a capacity utilization point of view."
+     },
+     {
+      "doc": "T3",
+      "quote": "we've alluded to the fact that our soft gels and injectables business are trending closer to the $100 million mark."
+     }
+    ],
+    "watch": "Technology transfers from other customers' sites take time. The current site cannot be expanded, so growth beyond it depends on a greenfield plant not yet built."
+   },
+   {
+    "name": "Injectable site upgrade: lyophilisation and high-viscosity pre-filled syringes",
+    "kind": "capacity",
+    "what": "The roughly 20-year-old sterile injectables site in Bangalore is being shut down for a few months to add lyophilisation capacity, pre-filled syringes and high-viscosity pre-filled syringes for long-acting injectables. The shutdown began at the end of Q2FY27, and the new lines are due from January 2027. Management targets lyophilised products in short supply.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced January 2026; shutdown from late September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'this addition will be a significant contributor to our FY28 numbers'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capex figure is given. It sits within the soft gel plus injectables base business, which is put near $100m of the $400m FY28 target.",
+    "earnings_effect": "There is a near-term revenue loss during the shutdown, which management calls not material. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And we are taking a four-month shutdown where we will significantly increase our capacities in lyophilization pre-filled syringes, high-viscosity pre-filled syringes, and also other capabilities"
+     },
+     {
+      "doc": "T1",
+      "quote": "And then starting January, the lines will be available. These will significantly increase our lyophilization capacity and capability"
+     }
+    ],
+    "watch": "Requalification after restart and how quickly customers fill the new lines are untested. The site's June 2026 USFDA inspection ended with one observation, later classified VAI."
+   },
+   {
+    "name": "First oncology soft gel NDA product",
+    "kind": "product",
+    "what": "The soft gel business won its first oncology approval, a branded NDA product partnered with a top-10 US generics company, with only one other supplier. The customer was expected to launch in Q2FY27. Management describes it as a capability showcase with a small market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approval in Q3FY26; launch expected in Q2FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "'it's a small market'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says 'we don't really see a very significant contribution to the revenue in near term'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In terms of revenue, I can only say that it's a small market, so we don't really see a very significant contribution to the revenue in near term."
+     }
+    ],
+    "watch": "Its value lies in winning further oncology or specialty soft gel work, which has not yet been shown."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-29",
+    "what": "Customer Dr. Reddy's received Health Canada approval for generic semaglutide made by OneSource; API supply has since resumed after a mid-2026 halt",
+    "customer": "Dr. Reddy's Laboratories",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F023",
+    "quote": "OneSource’s Partner Dr. Reddy's Laboratories receives Health"
+   },
+   {
+    "date": "2026-05-04",
+    "what": "Second generic semaglutide approval in Canada supported by OneSource, covering the first two entrants",
+    "customer": "Orbicular's Canadian partner",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "OneSource Supports Second Generic Semaglutide Approval in Canada"
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Approval to commercialise generic Ozempic in Saudi Arabia; Hikma launched in Q2FY27",
+    "customer": "Hikma",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "OneSource-Hikma partnership secures approval to"
+   },
+   {
+    "date": "2026-04-21",
+    "what": "US tentative ANDA approval for generic semaglutide with OneSource as CDMO",
+    "customer": "Orbicular's partner",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F021",
+    "quote": "Orbicular’s Partner secures tentative U.S. ANDA approval for a generic version of Ozempic®"
+   },
+   {
+    "date": null,
+    "what": "Two end-to-end biologics development-to-commercialisation projects",
+    "customer": "A US biotech (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have onboarded 2 projects for end-to-end development to commercialization projects from a U.S. biotech."
+   },
+   {
+    "date": null,
+    "what": "Additional biologics programme from an existing animal health customer",
+    "customer": "A top global animal health company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We secured additional new program for one of the top global animal health companies and our existing customer."
+   },
+   {
+    "date": null,
+    "what": "US biosimilar major onboarded as a biologics customer",
+    "customer": "A US-based biosimilar major (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Also happy to share that during the quarter, we onboarded yet another global biosimilar customer. This is a U.S.-based biosimilar major."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-14",
+    "kind": "partnership",
+    "with": "Formycon AG",
+    "what": "Strategic manufacturing partnership for biosimilars",
+    "opens": "Access to a European biosimilar developer's pipeline for drug substance and drug product manufacturing, with commercial supply expected FY29 onward",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Strategic Manufacturing Partnership for Biosimilars"
+   },
+   {
+    "date": "2026-02-11",
+    "kind": "partnership",
+    "with": "Hikma",
+    "what": "Generic semaglutide supply for Saudi Arabia and MENA",
+    "opens": "The MENA semaglutide market through its largest pharma company",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "OneSource-Hikma partnership secures approval to"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "NATCO (with Mylan)",
+    "what": "Regulated-market GLP-1 partnership with a profit share",
+    "opens": "A share of profits in regulated markets such as the US, rather than a fill-finish fee alone",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Say for our partnership with NATCO, which is also the public domain, and there we have a profit share arrangement and this is a material profit share arrangement, but that obviously is for the regulated market."
+   },
+   {
+    "date": "2026-05-13",
+    "kind": "acquisition",
+    "with": "Steriscience (Poland and Baroda sites) and Brooks Steriscience",
+    "what": "Proposed merger of two USFDA-approved injectable assets; the board decided not to pursue it in its current form",
+    "opens": "Would have added sterile fill-finish sites and about $100m of revenue toward an earlier $500m outlook; now paused until after FY28",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "decided to not pursue the transaction in the current form and revisit it following successful delivery of respective companies’ FY28 guidance."
+   },
+   {
+    "date": "2026-05-16",
+    "kind": "mou",
+    "with": "Government of Karnataka",
+    "what": "In-principle approval of incentives for the Unit II expansion under the Karnataka Industrial Policy 2025–30",
+    "opens": "State incentives and concessions on the flagship site expansion",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "We wish to inform that the Government of Karnataka has accorded in-principle approval for the application submitted"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Semaglutide patents have expired in Canada, India and many emerging markets, and demand outstrips the supply of pens",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "And the demandsupply gap will continue to be there at least for next 2 years."
+   },
+   {
+    "condition": "FDA and European changes to biosimilar approval rules remove most Phase III trials, cutting cost and time for biosimilar developers who use CDMOs",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "thanks to the change in the guidelines, most biosimilars do not require now or will not require a clinical trial of Phase III."
+   },
+   {
+    "condition": "Shortages of injectable and lyophilised drugs in the US and Europe",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In fact, most of the shortages, if you see in Europe or in U.S. if you see FDA's shortage list, 70%-75% is contributed by injectables and lyophilization is a big contributor to that."
+   },
+   {
+    "condition": "Middle East conflict and Gulf shipping disruption lengthen transit times, delaying equipment and stretching working capital",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The delayed deliveries to the customer does impact at least 45 to 60 days in terms of the overall cycle time."
+   },
+   {
+    "condition": "Announced US tariffs on generic drugs",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "It's too early to say, but we don't see this to be causing any long-term harm to us or to our customers."
+   }
+  ],
+  "summary": "The genuinely new business is commercial manufacture of generic semaglutide pens (drug-device combinations) for generic drug makers in India, Canada, Saudi Arabia and other emerging markets. It began invoicing in Q4FY26 and lifted quarterly revenue from ₹290 crore to ₹516 crore, and the EBITDA margin from 6% to 32%, by Q2FY27. It is backed by new 500-litre cartridge lines: line 2 has been running since September 2026, line 3 is slipping to the start of FY28, and a fourth line is planned. Management reaffirms an FY28 target of $400 million revenue (about ₹3,596 crore at its ₹89.898 rate, roughly 2.1 times trailing sales of ₹1,683 crore) and $160 million EBITDA. Soft gels and injectables are put near $100 million of that target, which implies DDC will be the largest part, though no segment split is given. Smaller new pieces include biologics CDMO wins (Formycon, a US biosimilar major, a US biotech and animal health), which are pre-approval work until FY29, and soft gel CDMO services for outside customers. An upgraded injectables site with lyophilisation and pre-filled syringe capacity restarts in January 2027. A US and European GLP-1 pipeline, including a NATCO profit share and tirzepatide first-to-file status, depends on patent expiry around FY29–31. Still unproven are partner approvals and launch timing, the line 3 schedule and batch-size scale-up, and whether biologics converts into commercial revenue. The Steriscience acquisition has been shelved.",
+  "nothing_new_because": null
+ }
+}

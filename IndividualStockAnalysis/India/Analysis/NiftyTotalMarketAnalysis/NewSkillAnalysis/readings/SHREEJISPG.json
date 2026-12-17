@@ -1,0 +1,713 @@
+{
+ "symbol": "SHREEJISPG",
+ "stamp": "61fc5acac9aa49748460c21a3556f384",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:57:34",
+ "usage": {
+  "input": 97511,
+  "output": 12762,
+  "seconds": 95
+ },
+ "cost_usd": 0.645284,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 821.0,
+   "sales_prev_ttm_cr": 631.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 226.0,
+   "sales_growth_latest_quarter": 0.3950617283950617,
+   "opm_pct": 25.0,
+   "industry": "Shipping",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 539
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Execution of Charter Party agreement",
+    "doc_id": "106459457",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Admiralty Proceedings",
+    "doc_id": "106479899",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — an update on the pending Litigation(s)/dispute(s)",
+    "doc_id": "106490802",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on ongoing litigation - update on admiralty proceedings",
+    "doc_id": "106503599",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Shreeji Shipping Global Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521843",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mr. Thomaskutty Varghese as Non- Executive Independent Director of the company w.e.f. January 31, 2026.",
+    "doc_id": "106528975",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Agreements — entering into a Strategic Port Handling Agreement.",
+    "doc_id": "106530891",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — With reference to our disclosure dated February 11, 2026 regarding execution of a Port Handling Agreement with Karanja Terminals and Logistics Private Limited ( KTLP ), we wish to inform you that the Company has received a communication dated February 14, 2026 from the Interim Resolution Professional ( IRP ) of KTLP, which is presently undergoing Corporate Insolvency Resolution Process under the I",
+    "doc_id": "106537407",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 19, 2026.",
+    "doc_id": "106561492",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Appointment — Appointment of Ms Mayuri Bipinbhai Rupareliya as Additional Director (Non- Executive Independent) of the company w.e.f. March 19, 2026.",
+    "doc_id": "106561503",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Incorporation of Subsidiary Company under the name Shreeji Tisha Maritime Private Limited, bearing Corporate Identification Number (CIN): U69100GJ2026PTC175627. The Certificate of Incorporation was issued by the Central Registration Centre, Manesar, on March 25, 2026.",
+    "doc_id": "106568517",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Bagging/Receiving of orders/contracts — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are pleased to inform you that our company has received a Letter of Award (LOA) from Kerwa coal Limited as Mine developer & Operator along with lead bid member M/s Nuravi Imports and Exports Private Limited (Nuravi), for a period twenty (20) years from the date of execution of the Agreemen",
+    "doc_id": "106579664",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Agreements — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Strategic Acquisition of Two Mini Bulk Carrier Vessels",
+    "doc_id": "106603762",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026.",
+    "doc_id": "106627212",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with applicable SEBI Circulars, we are pleased to inform the Stock Exchanges that Shreeji Shipping Global Limited ( the Company ) has received approval from the Income Tax Department for opting into the Tonnage Tax Scheme ( TTS ) under Chapter XII-G of the Income-tax Act, 1961 in respect ",
+    "doc_id": "106645543",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Shreeji Shipping Global Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648231",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Statement of Deviation/Variation in utilization of funds raised through Initial Public Offer for the quarter ended on March 31, 2026",
+    "doc_id": "106648317",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — Pursuant to SEBI (LODR) Regulations, 2015, we are pleased to enclosed herewith the Press Release relating to the performance of the company for the year ended on March 31, 2026",
+    "doc_id": "106650443",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Appointment — Appointment of Ms MAYURI BIPINBHAI RUPARELIYA as Non- Executive Independent Director of the company w.e.f. March 19, 2026.",
+    "doc_id": "106666692",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Shreeji Shipping Global Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744077",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Ms Manoj Pandya and Associates as Internal Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106744089",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Ms Mitesh Suvagiya & Co. as Cost Auditors of the company w.e.f. April 01, 2026.",
+    "doc_id": "106744092",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Ms Mitesh Suvagiya & Co. as Cost Auditors of the company w.e.f. April 01, 2026.",
+    "doc_id": "106744093",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Proposed sale of certain equity shares of the face value of &#8377;10 each ( Equity Shares ) of Shreeji Shipping Global Limited ( Company ) held by Mr. Ashokkumar Haridas Lal and Mr. Jitendrakumar Haridas Lal, Promoters of the Company ( Sellers ) in the open market for achieving minimum public shareholding ( Sale ).'.",
+    "doc_id": "106759754",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-06",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held today i.e. on September 06, 2026, in terms of second proviso to Regulation 30(6) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106772123",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — One pager sent to the shareholders of the company with the weblink of Annual Report for FY 2025-26 whose email ID not registered with Company/Depositories",
+    "doc_id": "106773437",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Agreements — Shreeji Shipping Global Limited has entered into a Time Charter Party Agreement with AMNS Shipping and Logistics Private Limited (CIN: U63000GJ2021PTC126941) on September 07, 2026 for deployment of its vessel MV Sanghi Sudarshan for coastal cargo movement along the Indian coastline.",
+    "doc_id": "106773655",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Agreements — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Execution of a Port Operations Agreement with Indo Energy International Limited for exclusive handling of permitted dry bulk cargo at Sanegaon Jetty, Raigad District, Maharashtra.",
+    "doc_id": "106780046",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Updates — ''.",
+    "doc_id": "106805962",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Offer for sale — Ashokkumar Haridas Lal and Jitendra Haridas Lal have informed the Exchange about an announcement with respect to offer for sale through Stock Exchange Mechanism for sale up to 30,00,000 shares of Shreeji Shipping Global Limited. Date and time of the opening of the offer for Non-Retail Investors: November 03, 2026 at 9:15 a.m.; Date and time of the closing of the offer for Non-Retail Investors: Nov",
+    "doc_id": "106840447",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Proposed offer for sale of equity shares of a face value of &#8377; 10 each (the Equity Shares ) of Shreeji Shipping Global Limited (the Company ), by its Promoters namely Ashokkumar Haridas Lal and Jitendra Haridas Lal, through the stock exchange mechanism in accordance with the relevant circulars issued by the Securities and Exchange Board of India (the SEBI ) in this regard'.",
+    "doc_id": "106840588",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Update on Offer for sale by the promoters'.",
+    "doc_id": "106842150",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Disclosure regarding completion of Offer for Sale of Equity Shares by Promoters of the Company. In continuation of the intimations dated November 02, 2026 and November 03, 2026, we wish to inform you that the Offer for Sale (OFS) of equity shares of face value of &#8377;10 each of the Company by the Promoters, namely, Mr. Ashokkumar Haridas Lal and Mr. Jitendrakumar Haridas Lal (Selling Promoters)",
+    "doc_id": "106847656",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Shreeji Shipping Global Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860737",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Stock split — Shreeji Shipping Global Limited has informed the Exchange that the Board of Directors at its meeting held on November 14, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 5 equity shares of Rs. 2 each.",
+    "doc_id": "106860743",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Shreeji Shipping Global is a Jamnagar-based company whose main business is stevedoring, lighterage and port handling. It moves dry-bulk cargo such as coal, pet coke and sulphur at non-major ports and jetties on India's west coast and at Puttalam Port in Sri Lanka, using a fleet it owns: 63 self-propelled barges, floating cranes, tugs and mini bulk carriers. It reports three service lines: cargo handling (lighterage, stevedoring and port services), transportation (port-to-premise delivery), and fleet chartering and equipment rentals. The documents give no share of sales for each line. FY26 consolidated revenue was ₹709.38 crore with a 34.3% EBITDA margin. Sales for the last four quarters to September 2026 were ₹821 crore, and the latest quarter grew 39.5% year on year.",
+  "new": [
+   {
+    "name": "Coastal cargo movement (time-chartered mini bulk carriers)",
+    "kind": "business_line",
+    "what": "The company has moved from handling cargo inside ports to carrying cargo along the Indian coast. Its GIFT City subsidiary deployed MV SJ Lily on a time charter to AMNS Shipping and Logistics from December 2025. MV Sanghi Sudarshan followed on a second AMNS charter in September 2026, after the company modified the vessel to carry steel coils. Management calls scaling this business a central priority for FY27 and beyond.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "December 2025 (MV SJ Lily delivered 1 December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Coastal cargo movement sits naturally atop our three decades of port-handling relationships and scaling this business is a central priority for FY 2027 and beyond.",
+     "market": null
+    },
+    "numbers_note": "The charter values are not disclosed. The ₹55.66 crore purchase of two mini bulk carriers (one of them MV Sanghi Sudarshan) is counted under the fleet expansion entry.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are two charters to a single customer, AMNS, and the documents give no revenue, charter rate or target for this business. It therefore cannot be sized against trailing sales of ₹821 crore.",
+    "earnings_effect": "The company describes these as \"new annuity-style revenue streams\". It gives no margin comparison with the existing business.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Through our wholly-owned subsidiary at GIFT City IFSC, we deployed MV SJ Lily under a time charter our first step from port-based lighterage into coastal movement"
+     },
+     {
+      "doc": "F027",
+      "quote": "has entered into a Time Charter Party Agreement with AMNS Shipping and Logistics Private Limited (CIN: U63000GJ2021PTC126941) on September 07, 2026 for deployment of its vessel “MV Sanghi Sudarshan” for coastal cargo movement along the Indian coastline."
+     }
+    ],
+    "watch": "Both charters are with one customer and their terms are undisclosed, so it is unproven whether the business can scale beyond a few vessels."
+   },
+   {
+    "name": "East coast entry: Kolkata / Diamond Harbour lighterage, including container lighterage",
+    "kind": "geography",
+    "what": "In 2025 the company won an exclusive 10-year contract from Syama Prasad Mookerjee Port, Kolkata, for container lighterage at Diamond Harbour. Its floating-crane lighterage operations there are expected to start in the second quarter or early third quarter of FY27. This would be its first operation on India's east coast, and it adds container cargo to a business built on dry bulk.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Contract awarded 2025; operations expected Q2/early Q3 FY2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commission the Kolkata floating-crane operations",
+     "market": null
+    },
+    "numbers_note": "No contract value is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no contract value, volume or revenue guidance for Kolkata.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Awarded an exclusive 10-year contract by Syama Prasad Mookerjee Port Trust, Kolkata, for container lighterage at Diamond Harbour."
+     },
+     {
+      "doc": "R1",
+      "quote": "Our floating-crane lighterage operations at Syama Prasad Mookerjee Port, Kolkata are expected to commence in the second quarter / early third quarter of FY 2027, extending our footprint to the east coast for the first time."
+     }
+    ],
+    "watch": "No filing confirms that operations have started, and container lighterage is cargo the company has not handled before."
+   },
+   {
+    "name": "Coal mining joint venture (mine developer and operator)",
+    "kind": "business_line",
+    "what": "Through its joint venture Shreeji Nuravi Chuperbhita Simlong Mines, the company is developing the Chuperbhita Simlong open-cast coal project. About 1,720 hectares of land have been acquired, and forest and environment clearance applications are near submission. Separately, the company and Nuravi, bidding as a consortium, received a 20-year Letter of Award from Kerwa Coal Limited as mine developer and operator; the company's share of rights and profit is 49%. Shareholders were asked to approve loans to the joint venture of up to ₹100 crore in FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Kerwa Letter of Award April 2026; Chuperbhita Simlong mine expected to open April 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the mine is expected to open in April, 2027, with coal production targeted from May-June 2027 the first quarter of FY 2028",
+     "market": null
+    },
+    "numbers_note": "The AGM notice seeks approval for loans and advances to the joint venture of up to ₹1,000 million (₹100 crore) in FY27. This is an approval limit, not stated spending. The Kerwa award was subject to a security deposit or performance guarantee by 15 May 2026, and the filings do not confirm it was met.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no production volume, contract value or revenue estimate. As a joint venture, its results may not appear in consolidated sales.",
+    "earnings_effect": "Management calls it a \"natural and value-accretive extension\". It is in an investment phase, funded partly by loans from the company.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Subject to receipt of clearances as anticipated, the mine is expected to open in April, 2027, with coal production targeted from May-June 2027 the first quarter of FY 2028."
+     },
+     {
+      "doc": "F012",
+      "quote": "Our company & Nuravi are in consortium of joint bidding for the said award with rights, obligations & profit-sharing ratio of 49 % & 51% respectively."
+     }
+    ],
+    "watch": "Revenue depends on forest and environment clearances not yet received, and the joint venture may need large loans from the listed company."
+   },
+   {
+    "name": "Dry dock yard and shipbuilding near Bedi Port",
+    "kind": "business_line",
+    "what": "The company is setting up a dry dock yard near Bedi Port, Jamnagar. It has state-level clearances and is awaiting central clearances. The yard would build and dry-dock the company's own fleet and would also build and repair vessels for other shipowners. In March 2026 the company incorporated a subsidiary, Shreeji Tisha Maritime, to carry on shipbuilding. The structure is still being decided and may involve promoter group entities.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated 25 March 2026; state clearances received by the FY26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "advance the dry dock yard through its remaining Central-level clearances",
+     "market": null
+    },
+    "numbers_note": "No investment or revenue figure is given. Related-party transactions of up to ₹200 crore with Shreeji Tisha Maritime are proposed for FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, capex or revenue target for the yard.",
+    "earnings_effect": "Management expects the yard to cut fleet downtime and, in time, to turn \"a recurring cost of fleet ownership into a source of revenue\". No margin is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Second, as a business in its own right: to build and repair vessels for other domestic and international shipowners."
+     },
+     {
+      "doc": "F011",
+      "quote": "The newly incorporated entity will be engaged in Activities of shipping cargo agents, Building of Ships and floating structures."
+     }
+    ],
+    "watch": "Central clearances are still pending, and how promoter-group entities will take part has not been decided."
+   },
+   {
+    "name": "Maharashtra jetty handling (Sanegaon Jetty, Raigad)",
+    "kind": "geography",
+    "what": "From 15 September 2026 the company holds an exclusive right to handle all permitted dry-bulk cargo at Sanegaon Jetty in Raigad district, Maharashtra, together with adjoining land for storage. This follows an earlier agreement for Karanja Creek, which the lenders of the insolvent counterparty declared void. The company is also evaluating owning one or two jetties in Gujarat and Maharashtra.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "15 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value or volume is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume or revenue figure for the jetty.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "Under the Agreement, IEIL has granted the Company the exclusive right to handle all permi ed dry bulk cargo at the Sanegaon Je y, together with adjoining land for cargo storage, stacking and deployment of equipment"
+     },
+     {
+      "doc": "F008",
+      "quote": "the Committee of Creditors (“CoC”) of KTLP in its meeting held on 13th February, 2026 has not approved the Port Handling Agreement and has taken a view that the agreement is not binding on KTLP and is void ab initio."
+     }
+    ],
+    "watch": "The earlier Karanja agreement collapsed within days, so it is unproven how durable these third-party jetty rights are."
+   },
+   {
+    "name": "Fleet expansion with all-weather mini bulk carriers",
+    "kind": "capacity",
+    "what": "During FY26 mini bulk carriers rose from 5 to 8, floating cranes from 7 to 9 and tugs from 8 to 11. In FY27 the company bought two more mini bulk carriers for ₹55.66 crore and has taken delivery of four new ones, with two more due in Q3 FY27. The vessels under construction can operate year-round, which the company says can make a business that has historically slowed in the monsoon increasingly all-season.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "FY2026 onwards",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 55.66,
+     "target": "take delivery of the two mini bulk carriers on schedule",
+     "market": null
+    },
+    "numbers_note": "₹55,66,05,000 inclusive of GST = ₹55.66 crore, for two vessels only (M.V. Gautam BSTAR II and M.V. Sanghi Sudarshan).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds capacity to existing lines and coastal movement; the documents give no revenue tied to the new vessels.",
+    "earnings_effect": "Year-round operation should reduce monsoon seasonality; the documents quantify no margin effect.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "as of the date of this Report we have taken delivery of four new mini bulk carriers, with two more under construction and expected to join the fleet in the Q3 of FY 2027."
+     },
+     {
+      "doc": "F013",
+      "quote": "for an aggregate consideration of ₹ 55,66,05,000/- (Rupees Fifty-Five Crore Sixty-Six Lakh Five Thousand only) inclusive of GST."
+     }
+    ],
+    "watch": "The new tonnage needs enough charter and lighterage demand to stay utilised."
+   },
+   {
+    "name": "Planned Supramax dry-bulk carriers (ocean-going vessels)",
+    "kind": "capacity",
+    "what": "Of the net IPO proceeds, ₹251.18 crore is earmarked for buying second-hand Supramax dry-bulk carriers and is held in bank deposits for now. These would be the company's first ocean-going vessels; the chairman notes the company does not operate such vessels today. Management says it will buy only when vessel prices and charter economics meet its return thresholds, and the Board may propose changing the use of the funds.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "IPO, August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 251.18,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹251.18 crore is the amount earmarked and still unspent as at 31 March 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No vessels have been bought and no revenue is guided.",
+    "earnings_effect": "This would expose earnings to global freight and charter cycles, which the company says do not currently affect it directly. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We will not be hurried into deploying this capital."
+     },
+     {
+      "doc": "R1",
+      "quote": "We do not operate ocean-going vessels on international freight routes"
+     }
+    ],
+    "watch": "The purchase may never happen, and the money could be redirected to other uses."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-04",
+    "what": "Letter of Award to act as coal mine developer and operator for 20 years (extendable by 5), in consortium with Nuravi, with a 49% share",
+    "customer": "Kerwa Coal Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "our company has received a Letter of Award (LOA) from Kerwa coal Limited as Mine developer & Operator along with lead bid member M/s Nuravi Imports and Exports Private Limited (Nuravi), for a period twenty (20) years from the date of execution of the Agreement"
+   },
+   {
+    "date": null,
+    "what": "Exclusive 10-year contract for container lighterage at Diamond Harbour, Kolkata (awarded in 2025)",
+    "customer": "Syama Prasad Mookerjee Port Trust, Kolkata",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Awarded an exclusive 10-year contract by Syama Prasad Mookerjee Port Trust, Kolkata, for container lighterage at Diamond Harbour."
+   },
+   {
+    "date": "2025-12-02",
+    "what": "Time charter of MV SJ Lily for coastal cargo movement",
+    "customer": "AMNS Shipping and Logistics Private Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F001",
+    "quote": "has entered into a Time Charter Party Agreement* with AMNS Shipping and Logistics Private Limited (CIN: U63000GJ2021PTC126941) for deployment of its vessel “MV SJ LILY” (commercial name: MV SJ LILY) for coastal cargo movement along the Indian coastline"
+   },
+   {
+    "date": "2026-09-07",
+    "what": "Time charter of MV Sanghi Sudarshan for coastal cargo movement",
+    "customer": "AMNS Shipping and Logistics Private Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F027",
+    "quote": "has entered into a Time Charter Party Agreement with AMNS Shipping and Logistics Private Limited (CIN: U63000GJ2021PTC126941) on September 07, 2026 for deployment of its vessel “MV Sanghi Sudarshan” for coastal cargo movement along the Indian coastline."
+   },
+   {
+    "date": "2026-09-14",
+    "what": "Port operations agreement for exclusive dry-bulk handling at Sanegaon Jetty, Maharashtra",
+    "customer": "Indo Energy International Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "Under the Agreement, IEIL has granted the Company the exclusive right to handle all permi ed dry bulk cargo at the Sanegaon Je y, together with adjoining land for cargo storage, stacking and deployment of equipment"
+   },
+   {
+    "date": null,
+    "what": "Two-year extension (June 2026 to May 2028) of coal lightering and barging for the Lakvijaya Power Plant at Puttalam, Sri Lanka",
+    "customer": "Ceylon Shipping Corporation Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "was extended for two further contract years, from 1st June, 2026 to 31st May, 2028, on existing terms."
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Port handling agreement for Karanja Creek, Maharashtra, later declared void by the counterparty's Committee of Creditors",
+    "customer": "Karanja Terminal & Logistics Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "the Committee of Creditors (“CoC”) of KTLP in its meeting held on 13th February, 2026 has not approved the Port Handling Agreement and has taken a view that the agreement is not binding on KTLP and is void ab initio."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-04",
+    "kind": "joint_venture",
+    "with": "Nuravi Imports and Exports Private Limited",
+    "what": "Consortium (49% Shreeji, 51% Nuravi) for the Kerwa Coal mine developer and operator award",
+    "opens": "Coal mining development and operation",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Our company & Nuravi are in consortium of joint bidding for the said award with rights, obligations & profit-sharing ratio of 49 % & 51% respectively."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Shreeji Nuravi Chuperbhita Simlong Mines Private Limited",
+    "what": "Joint venture developing the Chuperbhita Simlong open-cast coal project",
+    "opens": "Moving from carrying coal to taking part in mining it",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Subject to receipt of clearances as anticipated, the mine is expected to open in April, 2027, with coal production targeted from May-June 2027 the first quarter of FY 2028."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "acquisition",
+    "with": "Gautam Freight Private Limited",
+    "what": "Purchase of two mini bulk carriers, M.V. Gautam BSTAR II and M.V. Sanghi Sudarshan",
+    "opens": "Added coastal movement capacity",
+    "value_cr": 55.66,
+    "doc": "F013",
+    "quote": "for an aggregate consideration of ₹ 55,66,05,000/- (Rupees Fifty-Five Crore Sixty-Six Lakh Five Thousand only) inclusive of GST."
+   },
+   {
+    "date": "2026-09-14",
+    "kind": "partnership",
+    "with": "Indo Energy International Limited",
+    "what": "Exclusive port operations agreement at Sanegaon Jetty, Raigad",
+    "opens": "Dry-bulk handling in Maharashtra",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "Under the Agreement, IEIL has granted the Company the exclusive right to handle all permi ed dry bulk cargo at the Sanegaon Je y, together with adjoining land for cargo storage, stacking and deployment of equipment"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The company's eligible inland vessels were approved for the Tonnage Tax Scheme, effective from FY2025-26",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F015",
+    "quote": "The Company believes that the Tonnage Tax Scheme framework is expected to provide enhanced long-term tax visibility for its eligible shipping operations, which will have a positive impact on the Company’s profitability and cash flows over the long term."
+   },
+   {
+    "condition": "Record cargo volumes at India's ports and a policy push for more port capacity and coastal cargo",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s ports handled record cargo volumes in FY 2026, and the direction of national policy is unambiguous - greater port capacity, port-led industrialisation and a sustained push to move more cargo along India’s coastline."
+   },
+   {
+    "condition": "Government encouragement of coastal shipping as cheaper than road and rail",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F001",
+    "quote": "Coastal shipping is a rapidly emerging opportunity in India, strongly encouraged by the Government because it is significantly"
+   },
+   {
+    "condition": "Monsoon seasonality and the mix of geared and gearless vessels calling at its ports affect demand for its services",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "the mix of geared and gearless vessels calling at the ports we serve, which influences the demand for our floating cranes and lighterage fleet; and monsoon seasonality at the ports where we operate."
+   }
+  ],
+  "summary": "Shreeji is an established west-coast dry-bulk lighterage and stevedoring company that is adding several businesses around its core. The most advanced is coastal cargo movement, with two vessels on time charter to AMNS since December 2025 and September 2026. Next is an east-coast entry at Kolkata: a 10-year exclusive container lighterage contract with operations expected in Q2/Q3 FY27. Truly new businesses are coal mining, through a joint venture targeting first coal in May-June 2027 and a 20-year Kerwa Coal developer-operator award with a 49% share, and a dry dock and shipbuilding yard near Bedi Port that is awaiting central clearances. Planned ocean-going Supramax vessels, with ₹251.18 crore of IPO money earmarked, have not been bought. None of these has a disclosed revenue figure, contract value or order book, so none can be sized against trailing sales of ₹821 crore; the 39.5% rise in the latest quarter's sales also cannot be split between old and new businesses. On earnings, the Tonnage Tax approval is the clearest stated positive for profit and cash flow, while the mining joint venture and shipyard are in an investment phase that may need loans from the company and involve promoter-group dealings. Still unproven: mining clearances, the start of Kolkata operations, coastal movement growing beyond one customer, and whether the Supramax purchase happens. There was no call transcript (T1) among the documents, so this reading rests on the FY26 annual report and exchange filings.",
+  "nothing_new_because": null
+ }
+}

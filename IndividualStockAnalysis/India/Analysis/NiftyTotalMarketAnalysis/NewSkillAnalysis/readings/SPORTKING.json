@@ -1,0 +1,491 @@
+{
+ "symbol": "SPORTKING",
+ "stamp": "8818cb3e392d70cc02d1d3bc3928a684",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:40",
+ "usage": {
+  "input": 96362,
+  "output": 7124,
+  "seconds": 57
+ },
+ "cost_usd": 0.527928,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2768.0,
+   "sales_prev_ttm_cr": 2452.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 781.0,
+   "sales_growth_latest_quarter": 0.2456140350877194,
+   "opm_pct": 20.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1036
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846794",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106732902",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638990",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536939",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448780",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836593",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106721867",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — ''Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations )- Intimation of Fire Incident",
+    "doc_id": "106436412",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Sportking India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106438171",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"PRESS RELEASE REGARDING UNAUDITED FINANCIAL RESULTS FOR THE QUARTER AND HALF YEAR ENDED 30th SEPTEMBER 2025.\".",
+    "doc_id": "106438709",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Sportking India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525032",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Press Release — a press release dated February 07, 2026, titled \"Press Release with respect to Unaudited Financial Results for the quarter and nine month ended 31st December 2025\".",
+    "doc_id": "106525453",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106550248",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106605738",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Sportking India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626594",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106626634",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Appointment — Appointment of Mr as Cost Auditor of the company w.e.f. May 16, 2026.",
+    "doc_id": "106626637",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "General Updates — Financial Results (Revised)",
+    "doc_id": "106626727",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Press Release Regarding Audited Financial Results For The Quarter And Year Ended March 31st, 2026.\".",
+    "doc_id": "106627225",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Sportking India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627942",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates Machine Readable Form Financial Results",
+    "doc_id": "106636197",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106653401",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106666616",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Sportking India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106720917",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 01, 2026.",
+    "doc_id": "106720944",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106720956",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Press Release Regarding Unaudited Financial Results For the Quarter ended 30th June 2026\".",
+    "doc_id": "106721130",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Book Closure",
+    "doc_id": "106746730",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Letter to Members",
+    "doc_id": "106746956",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend",
+    "doc_id": "106748365",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106779743",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Sportking India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836220",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release\".",
+    "doc_id": "106836371",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sportking India makes yarn: 100% cotton yarns, polyester/cotton blended yarns, fancy and dyed yarns, and acrylic yarns. It runs about 3.79 lakh spindles in Punjab (Ludhiana and Bathinda) plus a dye house, and these have been running at roughly 96% utilisation. It sells to domestic fabric and garment makers and exports to 39 countries. Exports were about 52% of revenue in Q2 FY27 (₹399 crore of ₹781 crore) and domestic sales were about 48%. Bangladesh and China take most of the exports; management said 60% to 70% of exports go to these two countries.",
+  "new": [
+   {
+    "name": "Odisha greenfield spinning plant (1.5 lakh spindles)",
+    "kind": "capacity",
+    "what": "This is a roughly ₹1,000 crore greenfield plant in Odisha that adds 1.5 lakh spindles, about a 40% increase on the existing 3.79 lakh. Construction began around February 2026 and is almost complete. All the machinery has been ordered and is arriving on site, and erection is under way. As of the 30 October 2026 call, management expected commercial production within 30 to 40 days and completion of the whole project by March 2027. The plant matters because the existing mills are full, so this is the only source of volume growth, and it comes with state subsidies on capital, power and labour.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced and approved in Q1 FY26; ground-breaking around late January to February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1000,
+     "target": "Revenue of around INR1,200 to INR1,300 crores in next financial year and about INR150 to INR200 crores in this financial year; margins at least 4% to 5%, or maybe 6%, above the existing business",
+     "market": null
+    },
+    "numbers_note": "Management expects a 30% capital subsidy, about ₹200 to ₹220 crore paid back in 5 instalments, plus power at ₹4 per unit for 10 years. It put peak debt by March 2027 at below ₹1,000 crore. Capital work-in-progress was ₹117.7 crore at September 2026.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Stated full-year revenue of ₹1,200 to ₹1,300 crore is about 45% of trailing sales of ₹2,768 crore. Against management's FY28 company revenue indication of more than ₹4,000 crore, it would be about 30% of sales.",
+    "earnings_effect": "Management guides EBITDA margins at the Odisha unit 4% to 6% above the existing plants, helped by the subsidies, and says the plant will be EBITDA positive from day one. Depreciation and interest will rise on the new debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The entire machinery package has been ordered and has started arriving on the site in a staggered manner."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we expect a revenue of around INR1,200 to INR1,300 crores in next financial year and about INR150 to INR200 crores in this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, our margins in Odisha unit will be at least 4% to 5%, or maybe 6% more than whatever we achieve once it is operational."
+     }
+    ],
+    "watch": "The ramp-up of a large greenfield spinning plant and the claimed 4% to 6% margin premium are still unproven, and the timeline has already moved from 'Q3 commencement' to completion by March 2027."
+   },
+   {
+    "name": "Forward integration into fabric processing and garments (Marvel Dyers, Sobhagia Sales)",
+    "kind": "acquisition",
+    "what": "The board approved buying a majority stake in Marvel Dyers and Processors, which dyes, prints and finishes fabric. It also approved buying the manufacturing facilities of Sobhagia Sales, a maker and retailer of readymade garments, on a slump-sale basis. Both are group businesses. The deal would take the company beyond yarn into processed fabric and garments, and management has said it eventually wants to be predominantly a garment player. As of October 2026 the deals had still not closed; the units were being made compliant first.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval disclosed by the Q4 FY26 call (May 2026); the merger was discussed from FY26 onward",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "H1 FY27 (combined, approximate, unaudited management estimate)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around INR250 crores from next financial year; 8% to 10% to our top line",
+     "market": null
+    },
+    "numbers_note": "Earlier calls put the combined annual revenue at about ₹200 crore with an EBITDA margin of about 15%. Payment is to be mainly by non-convertible preferential shares, with cash of no more than ₹25 to ₹30 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A stated ₹250 crore target against FY28 company revenue of more than ₹4,000 crore is about 6%. Management itself says 8% to 10% of the top line.",
+    "earnings_effect": "Management describes EBITDA of about 15% to 20%, similar to the current yarn margins, so near-term earnings impact is small. H1 FY27 output was cut by stoppages during restructuring.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we have not yet merged those companies. We are working onto make them compliant to merge with us."
+     },
+     {
+      "doc": "T2",
+      "quote": "But in the short-term, we expect these businesses to start contributing to the tune of 8% to 10% to our top line and anywhere close to the similar kind of EBITDA what we have in our bottom line from next year."
+     }
+    ],
+    "watch": "The closing date has slipped repeatedly: 'by the end of this quarter' in February 2026, then 'another 1 quarter' in August, then 'next couple of months' in October. These are related-party deals, and scaling garments is still only a plan."
+   },
+   {
+    "name": "China becoming a meaningful export market",
+    "kind": "geography",
+    "what": "China re-emerged as a large importer of Indian cotton yarn because its domestic cotton is expensive and imported cotton carries a 40% duty. Sportking's exports to China rose sharply. China is now a top export destination alongside Bangladesh, and management calls it the source of most of India's incremental yarn export demand.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Early 2026 ('As the new year started, we have witnessed a sharp demand from China')",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said exports to China rose from 2% to 3% to about 10% to 12%. It did not make clear whether this is a share of exports or of total sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At 10% to 12% of exports, with exports about half of sales, China is roughly 5% to 6% of sales. No target is given.",
+    "earnings_effect": "Management credits China demand with lifting yarn prices across the market and so widening spreads. Spreads rose from about ₹113/kg in Q3 FY26 to ₹141/kg in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But at Sportking, yes, of course, we have also increased our exports to China from almost 2%, 3% to maybe 10%, 12% in last 1 quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "And China also, for last 12 months, they have been buying at about 60,000 because their cotton prices are much higher, the local prices are much higher than ours."
+     }
+    ],
+    "watch": "Management itself calls China a volatile buyer, and demand from China has swung sharply in past years."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-18",
+    "kind": "partnership",
+    "with": "Evincea Renewable Seven Private Limited (SPV)",
+    "what": "A 25-year solar power purchase agreement for a 40.3 MW plant supplying the Punjab units. Commercial operation began on 18 June 2026 after several delays.",
+    "opens": "Cheaper renewable power, which management says saves about ₹15 crore a year, roughly 12% to 15% of power cost.",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "we are pleased to inform you that the said solar power project has successfully commenced Commercial Operations with effect from today i.e. 18th June 2026."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Marvel Dyers and Processors Private Limited",
+    "what": "Acquisition of a majority stake.",
+    "opens": "Fabric dyeing, printing and finishing.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "As part of our strategic growth plan, the Board has approved the acquisition of a majority stake in Marvel Dyers and Processors Private Limited, which will strengthen our processing capabilities and enhance our integrated operations."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Sobhagia Sales Private Limited",
+    "what": "Acquisition of manufacturing facilities on a slump-sale basis, with land and building taken on lease.",
+    "opens": "Readymade garment manufacturing and retail.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The Board has also approved the acquisition of the manufacturing facilities of Sobhagia Sales Private Limited on a slump sale basis and land and building on lease basis subject to definitive agreement and customary approvals."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Yarn spreads have widened to multi-year highs on strong demand, and management expects them to hold at ₹130 to ₹145/kg for the next few months.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "No, Q1 was around INR133 and Q2 has been around INR141."
+   },
+   {
+    "condition": "Chinese buying of Indian yarn has driven incremental export demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So most of the incremental demand, which has come into India for yarn export is from China."
+   },
+   {
+    "condition": "Industry consolidation: old spindles have shut down and few new spindles are being announced.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "but we haven't seen many people raising up their hands and putting up announcing new spindles as of now."
+   },
+   {
+    "condition": "The cotton import duty waiver keeps being extended for short periods; the industry is lobbying for permanent removal.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Government of India had extended the import duty waiver till 31st October, and we expect the notification for extension till December somewhere to come very soon."
+   },
+   {
+    "condition": "The India-UK FTA and progress toward an India-EU trade agreement could lift Indian textile exports. Management said in August 2026 that no orders had yet come from it.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Further, the India-UK Free Trade Agreement and the ongoing momentum towards a broader India-EU trade have the potential to further strengthen India's competitiveness in important textile markets."
+   }
+  ],
+  "summary": "Sportking is a commodity yarn spinner, and its business today is the same as before. The biggest new thing is the ₹1,000 crore Odisha plant, which adds about 40% to spindle capacity. Management guides ₹1,200 to ₹1,300 crore of revenue from it in FY28, which would be roughly 30% of a company it expects to exceed ₹4,000 crore, at margins 4% to 6% above the existing plants because of state subsidies. The second new thing is a planned move into fabric processing and garments by acquiring two group companies, Marvel Dyers and Sobhagia Sales. These together bring about ₹200 to ₹250 crore of revenue, or 5% to 10% of sales, at similar margins, but the deals have not closed after repeated slippage. Industry conditions are the main reason for the current jump in earnings: Chinese demand, global spindle closures, wider spreads and cotton duty relief lifted the EBITDA margin from 10.4% to 19.8% year on year. Q2 profit was also helped by about ₹7 to ₹8 crore of lower depreciation after a change in method. Still unproven are the Odisha ramp-up and its margin premium, whether China-driven spreads last (management's long-run guidance is still about 15%), and the closing and scale-up of the garment businesses. A further 3 lakh-spindle phase in Odisha is only a plan.",
+  "nothing_new_because": null
+ }
+}

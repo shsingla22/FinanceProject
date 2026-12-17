@@ -1,0 +1,909 @@
+{
+ "symbol": "RHIM",
+ "stamp": "8dc532332bf5cd9971eeed945bac62f2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:20:00",
+ "usage": {
+  "input": 126781,
+  "output": 15905,
+  "seconds": 127
+ },
+ "cost_usd": 0.825224,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4068.0,
+   "sales_prev_ttm_cr": 3924.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1030.0,
+   "sales_growth_latest_quarter": -0.004830917874396157,
+   "opm_pct": 13.0,
+   "industry": "Electrodes & Refractories",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 653
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866232",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748251",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653740",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541240",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448649",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859695",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106736885",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — RHI MAGNESITA INDIA LTD has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434717",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"RHI Magnesita India Achieves Record Performance of Rs.1035 Crore in Revenue in Q2 FY26\".",
+    "doc_id": "106435020",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release (Revised) — a revised press release dated November 10, 2025, titled \"RHI Magnesita India Achieves Record Performance of Rs.1,035 Crore in Revenue inQ2 FY26\".",
+    "doc_id": "106438691",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Resignation — Resignation of Ms Ticiana Kobel as Non- Executive Director of the company w.e.f. November 17, 2025.",
+    "doc_id": "106448462",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Appointment — Appointment of Mr Alvaro Martin Rivero as Non- Executive Director of the company w.e.f. January 14, 2026.",
+    "doc_id": "106497074",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106513556",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534020",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — RHI MAGNESITA INDIA LTD has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534080",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"RHI Magnesita India continues its growth trajectory with strong financials, market leadership and strategic wins driven by resilience\".",
+    "doc_id": "106534152",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Ms. Sonu Chadha has been appointed as Non-Executive and Independent Director in material subsidiary of RHI Magnesita India Limited with effect from 20 May 2026",
+    "doc_id": "106631588",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633213",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Intimation regarding Scheme of Merger/ Amalgamation of Intermetal Engineers (India) Private Limited i.e. wholly owned Subsidiary of RHI Magnesita India Limited ( the Company ) with and into Ashwath Technologies Private Limited i.e. wholly owned subsidiary of Intermetal Engineers (India) Private Limited",
+    "doc_id": "106637162",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645317",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — RHI MAGNESITA INDIA LTD has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648214",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"Record Revenue of &#8377;4,000+ Crore & Record Cash Flow Sustainable Growth and Resilient Spirit in an Ever-Changing World\".",
+    "doc_id": "106648294",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Financial Results in legible form'.",
+    "doc_id": "106665786",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Agreements — Agreements",
+    "doc_id": "106674345",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106674363",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026.",
+    "doc_id": "106674377",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"RHI Magnesita & Khemka Refractories Form Joint Venture to Accelerate Circular Economy and Set Up Greenfield Facility in Odisha, India\".",
+    "doc_id": "106674422",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106682156",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"RHI Magnesita India Announces Leadership Transition\".",
+    "doc_id": "106682193",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106682263",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700853",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106722868",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"MINPRO to accelerate refractory recycling and circular mineral solutions in India s growing industrial markets\".",
+    "doc_id": "106723837",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733707",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106734296",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106734831",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — RHI MAGNESITA INDIA LTD has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736802",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release for quarter ended 30 June 2026\".",
+    "doc_id": "106736818",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 14, 2026.",
+    "doc_id": "106744708",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — cancellation of investor meet to be held in next 3 days",
+    "doc_id": "106747552",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — completion of merger of wholly owned subsidiary company",
+    "doc_id": "106748403",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Intimation of 16th Annual General Meeting of the Company will be held on Tuesday, 29 September 2026.",
+    "doc_id": "106764288",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Closure of Register of Members and Share Transfer Book",
+    "doc_id": "106764294",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Communication to shareholders on TDS for Dividend Income",
+    "doc_id": "106764315",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Notice of 16th Annual General Meeting'.",
+    "doc_id": "106769953",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106769965",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106770669",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mr. Pankaj Malhan as Director as well as Managing Director & CEO of the company w.e.f. September 29, 2026.",
+    "doc_id": "106803828",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — RHI MAGNESITA INDIA LTD has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859300",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation — Resignation of Mr. Azim Syed as Chief Financial Officer and Chief Investor Relations Officer of the Company effective from closure of business hours with effect from 31 December 2026",
+    "doc_id": "106859346",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Change in Management — Appointment of Mr. Abhishek Bajaj as Chief Financial Officer and Chief Investor Relations Officer of the Company with effect from 1 January 2027.",
+    "doc_id": "106859357",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106859512",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release\".",
+    "doc_id": "106859539",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106882253",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RHI Magnesita India makes and sells refractories. These are heat-resistant bricks, mixes, flow-control parts and related services used in high-temperature processes at steel plants, cement kilns, non-ferrous smelters and glass furnaces, and it is part of the global RHI Magnesita group. In the Q3 FY26 call management said steel was about 80% of revenue and industrial about 20%, with cement about 10%; cement was about 11% of revenue for FY26. Flow control, its highest-margin line, has been about 25-28% of revenue. Revenue passed ₹4,000 crore in FY26. Q2 FY27 revenue was ₹1,030 crore at a 14% EBITDA margin, while shipments fell 16% year on year to 118 kt because the company chose to walk away from low-margin orders.",
+  "new": [
+   {
+    "name": "Ironmaking refractories: coke oven silica, DRI and pellet",
+    "kind": "business_line",
+    "what": "The company says it had no ironmaking business about two years ago and has since built one in coke oven silica bricks, blast furnace, DRI and pellet applications. After the September 2026 quarter it received what it calls its largest coke oven order ever. That order books its silica lines at the Rajgangpur plant for about 18 months. It has also launched new DRI products and won one large DRI order. This is the main growth area management names for top-line growth and for absorbing fixed costs.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Entered within the two years before November 2025 (T5); the large coke oven order was received after 30 September 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects 4 or 5 more coke oven batteries to come up and says it expects to win 'at least 2 more out of the 5, very conservative approach' (T3).",
+     "market": "Indian refractory market for ironmaking including DRI & pellet is ~INR 1800 crores (P2); India is expected to add some 30 million tons of coke oven capacity in the next six to eight years (T1)."
+    },
+    "numbers_note": "The coke oven order is stated only in tonnes (30,000+ tonnes for 2 coke oven batteries, T3), not in rupees. The documents disagree on its timing: in May 2026 (T3) it was described as secured, in August 2026 (T2) as at the final negotiation stage, and in November 2026 (T1) as received after the quarter ended.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated addressable market of about ₹1,800 crore is roughly 44% of the company's ₹4,068 crore trailing sales. The company claims a 30%+ overall refractory share in India, so a comparable share of this market would be in the 5-10%+ range of sales. This band is a judgment, because no revenue for the segment is stated.",
+    "earnings_effect": "Management says coke oven projects carry better margins than its other ironmaking business and improve fixed-cost absorption. Margins should rise further once silica raw material comes from its own quartzite mines.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "subsequent to the quarter end, we received our largest coke oven order in our history to cover our silica production lines for the next 18 months."
+     },
+     {
+      "doc": "T5",
+      "quote": "When we entered in iron making area, we were 0. And in last 2 years, we entered into it."
+     },
+     {
+      "doc": "T3",
+      "quote": "coke oven projects typically generate better margins compared to our other iron-making businesses."
+     }
+    ],
+    "watch": "Coke oven work comes as lumpy projects; follow-on batteries are not yet won, and management names Chinese competition as a concern."
+   },
+   {
+    "name": "Captive quartzite mines (backward integration)",
+    "kind": "capacity",
+    "what": "The company received licences to quartzite mines that came with the Dalmia acquisition. At the end of the September 2026 quarter it began operating the Chiraipani mine, which has 40,000 tonnes of annual capacity. It expects to start the second mine, Bhikampali, in the next quarter. Quartzite feeds silica brick production; the company says it used to buy this material at about double its own mining cost.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mines transferred to the company's name by May 2026 (T3); Chiraipani operations began at the close of Q2 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "close to 3%-3.5% delta in terms of EBITDA going forward for the entire year; fully on own resources by the next financial year (T1)",
+     "market": null
+    },
+    "numbers_note": "Capacity is 40,000 tonnes a year, not a rupee figure. The CEO's '3%-3.5%' was clarified on the call only as an improvement in 'Overall EBITDA numbers'. It is unclear whether this means percentage points of margin or a percentage of EBITDA.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The mines supply the company's own silica brick plants and are a cost saving, not a source of external sales.",
+    "earnings_effect": "Management says the mines improve margins: a stated 3%-3.5% EBITDA benefit, against bought-in quartzite that cost about double the mining cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Chiraipani mines with an annual capacity of 40,000 tons, we have already commenced our operations."
+     },
+     {
+      "doc": "T1",
+      "quote": "And structurally, this should be able to give us close to 3%-3.5% delta in terms of EBITDA going forward for the entire year."
+     },
+     {
+      "doc": "T3",
+      "quote": "earlier, we were buying from the market at almost double the price of our mining cost."
+     }
+    ],
+    "watch": "In August the finance team said mining, transport and royalty costs were still being worked out, so the size of the saving is unproven, and the second mine has not started."
+   },
+   {
+    "name": "MINPRO refractory recycling joint venture",
+    "kind": "partnership",
+    "what": "MINPRO is a 51:49 subsidiary with Khemka Refractories, set up to recover and reprocess spent refractories at a greenfield facility at Dhenkanal, Odisha. It will feed recycled raw material to the company's own plants and also sell externally. The JV was approved in June 2026, incorporated in July and launched in August 2026. First invoicing, described as trading operations, began in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "JV approved 25 June 2026; incorporated 16 July 2026; launched 4 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35,
+     "target": "EBITDA should be around 8% to 10% and payback period should be less than 3 years or so after production (T2)",
+     "market": null
+    },
+    "numbers_note": "The ₹35 crore is the stated initial investment over two years, funded 51% by the company and 49% by Khemka. Khemka contributed land valued at ₹1.91 crore for its shares (F025).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or sales target is given. The ₹35 crore investment is small against ₹4,068 crore of sales, and much of the output is meant for captive use.",
+    "earnings_effect": "The stated 8-10% EBITDA margin is below the company's current ~14%. Management says the main benefit is secure supply of recycled raw material and better product recipes, not stand-alone profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "First invoicing has been raised from MINPRO and volumes are expected to scale up in the upcoming quarters."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is roughly INR35 crores initial investment in next 2 years' time. And we believe EBITDA should be around 8% to 10% and payback period should be less than 3 years or so after production."
+     }
+    ],
+    "watch": "The processing plant is greenfield and early, and management will not disclose margins or volumes."
+   },
+   {
+    "name": "4PRO robotics and automation solutions for steel plants",
+    "kind": "product",
+    "what": "Under its 4PRO model, the company now sells robots and machines with refractory supply and maintenance, not just bricks. In FY26 it installed what it calls India's first fully integrated robotic solution in caster operations: two robots at JSW under a 5-year contract. It then closed a 5-year machine and maintenance contract at Tata Steel KPO and is in technical evaluation with 4-5 more large steel customers. It offers a purchase option or a 5-year lease.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY26 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The broader 4PRO/TRM contract business was 33.1% of revenue in Q3 FY26 (T4), but most of it is conventional total refractory management. The robotics part is not sized, and management declined to give revenue or pipeline figures (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for robotics and automation. Only two robot installations and one machine contract are confirmed.",
+    "earnings_effect": "Management notes start-up costs for people and machine deployment, plus its own investment, before revenue and margin follow. No margin is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During financial year '26, we successfully implemented India's first fully integrated robotic solution in caster operations"
+     },
+     {
+      "doc": "T2",
+      "quote": "it is a 5-year contract. It includes everything: supply of refractory, maintaining of robotic part."
+     },
+     {
+      "doc": "P1",
+      "quote": "Technical evaluation with 4-5 big customers in steel industry with multiple robotic solutions"
+     }
+    ],
+    "watch": "Two robots and one machine contract are a very small base, and wider adoption is still at the evaluation stage."
+   },
+   {
+    "name": "Technology and product transfers from the RHI Magnesita group",
+    "kind": "technology",
+    "what": "The company is moving production of group products that it used to import, or did not make, into its Indian plants. Examples are MGG bricks transferred from the group's Dalian plant to Rajgangpur, magnesia spinel bricks for cement, and Mag-Chrome bricks for RH degassers. Newer items such as Thin Slab SEN are still at trial stage. Management says 4 or 5 more products should be made in India within about a year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing over the last few years; the ANKRAL and Radex cement brick transfers were completed by November 2025 (T5).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in maybe 1 year's time, we will have 4 or 5 more products being produced in India (T2)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Much of this replaces products the company already imports and sells, so the new sales it adds are not stated. Management declines to give percentages.",
+    "earnings_effect": "Management says the effect on margin will be small ('very, very lesser percentage'), with a larger working-capital benefit and better plant utilisation, which was about 64% consolidated in Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "one of the technology transfers that is now ramping up in India is going to be MGG bricks. It's the technology that we're doing a transfer from Dalian plant to our Rajgangpur plant."
+     },
+     {
+      "doc": "T4",
+      "quote": "definitely, it will overall improve our margin by very, very lesser percentage."
+     }
+    ],
+    "watch": "Each product needs local recipes, customer trials and acceptance, which management calls a slow, time-consuming process."
+   },
+   {
+    "name": "New industrial end-markets: coal gasifiers, glass, aluminium",
+    "kind": "business_line",
+    "what": "The new CEO named three industrial markets to build. Coal gasifiers are a market where the company has a usable product but no stated foothold. Glass is described as high-margin, and the company is creating a glass centre of competency. In aluminium its foothold is weak. Management says it is at a very early stage and is doing product transfers first.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Stated as a focus in the November 2026 call (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or market size are given for these markets; management explicitly declined to give numbers.",
+    "earnings_effect": "Glass is described as a very high-margin, accretive business for the company; no figure is given for the others.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Some of the key focus areas for the management in coming quarters are going to be establishing a strong foothold in coal gasifiers, which is a big opportunity in India."
+     },
+     {
+      "doc": "T1",
+      "quote": "Aluminum sector, our foothold is weak, but definitely there is a great headroom that we really want to get into."
+     },
+     {
+      "doc": "T1",
+      "quote": "Let me also tell those people who are asking for numbers that we are at a very early stage to do the product transfers first."
+     }
+    ],
+    "watch": "These are stated plans with almost no steps disclosed, and glass and non-ferrous projects have been cyclical and repeatedly delayed."
+   },
+   {
+    "name": "New steel applications: thin slab casters and reheating furnaces",
+    "kind": "product",
+    "what": "Within steel, the company is targeting two applications it does not serve today. For thin slab casters it has run trials with one large Indian account, and Thin Slab SEN is in trial. For reheating furnaces it has no foothold at present. Management calls both high-margin.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trials disclosed in the Q2 FY27 presentation and call (P1, T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or market figure is given.",
+    "earnings_effect": "Management describes these as quite high-margin businesses.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Second, where we are focusing in steel is going to be our reheating furnace markets, where we do not have any foothold as of now."
+     },
+     {
+      "doc": "T1",
+      "quote": "So those are the opportunities where we see straightaway which are quite high-margin businesses for us."
+     }
+    ],
+    "watch": "Only trials exist so far; no order has been reported."
+   },
+   {
+    "name": "Petrochemicals / hydrocarbon processing (legacy RESCO business)",
+    "kind": "business_line",
+    "what": "Through the RESCO acquisition, the company is building a hydrocarbon processing (petrochemicals) refractory business in India. The Q1 FY27 presentation lists high-chrome bricks for petrochemical use among its product transfers and mentions growth in oil & gas. Management named petrochemicals as a new industrial segment for FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Named as a FY26-FY27 focus (T4, T3); the acquisition date is not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or market figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Solidifying the HPI, Hydrocarbon Processing Industry business of legacy RESCO from U.S. in India and establishing a clear growth road map."
+     }
+    ],
+    "watch": "It was not mentioned at all in the latest call (T1), so progress is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Largest coke oven silica order in the company's history, filling the silica lines for about 18 months; earlier described as 30,000+ tonnes for 2 coke oven batteries.",
+    "customer": "Not named; described as one of the largest integrated steel players and a PSU plant",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "subsequent to the quarter end, we received our largest coke oven order in our history to cover our silica production lines for the next 18 months."
+   },
+   {
+    "date": null,
+    "what": "4PRO contract from the commissioning stage covering furnace, ladle, ISO and flow control; management said it should add ₹50-60 crore of business in FY27.",
+    "customer": "Tata Steel Ludhiana",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We just signed a 4PRO contract with Tata Steel Ludhiana in the month of January, which will get commissioned somewhere in the middle of the year, we'll start taking the benefit."
+   },
+   {
+    "date": null,
+    "what": "Five-year contract for robotic caster solutions including refractory supply and robot maintenance.",
+    "customer": "JSW",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "Yes, Pankaj, the contract with the JSW is for 5 years."
+   },
+   {
+    "date": null,
+    "what": "Five-year machine and maintenance contract (taphole breaking device) under 4PRO.",
+    "customer": "Tata Steel KPO",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Following new Machine and Maintenance 5 years contract successfully closed at Tata Steel KPO"
+   },
+   {
+    "date": null,
+    "what": "One large DRI order secured after launching new DRI products.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Successfully Launched advanced new DRI products and secured 1 big order"
+   },
+   {
+    "date": null,
+    "what": "Another strategic 4PRO contract added in Q2 FY27.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "we have added another strategic 4PRO contract in this quarter"
+   },
+   {
+    "date": null,
+    "what": "Three 4PRO contracts signed in January 2026.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "As Parmod ji was mentioning that we signed three 4PRO contracts."
+   },
+   {
+    "date": null,
+    "what": "Two new steel customers added in Q2 FY27.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "there are two customers in steel sector that we have added in this quarter, which are new to our account."
+   },
+   {
+    "date": null,
+    "what": "Taphole clay trials converted into orders.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Successfully conducted trials of Tap hole clay with concrete order conversion"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-25",
+    "kind": "joint_venture",
+    "with": "Khemka Refractories Private Limited",
+    "what": "A 51:49 JV, RHIM Khemka MINPRO, to build a greenfield refractory recycling and mineral processing facility in Odisha. Khemka contributed about 12.87 acres of land for shares valued at ₹1.91 crore.",
+    "opens": "Recycled raw material supply for the company's own plants, plus external sales of circular minerals.",
+    "value_cr": 35,
+    "doc": "F020",
+    "quote": "Together the companies will accelerate circular business models and establish a greenfield refractory recycling facility in the eastern state of Odisha, India."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "RHI Magnesita group (parent)",
+    "what": "Transfer of group product technologies, such as MGG bricks from the Dalian plant, into Indian plants.",
+    "opens": "Local production of products previously imported, higher plant utilisation and possible exports to the Middle East and Africa.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "It's the technology that we're doing a transfer from Dalian plant to our Rajgangpur plant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp increases in key raw material prices (bauxite, fused magnesia, DBM), plus higher freight and energy costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes, it's unfortunately bauxite, fused magnesia and DBM. These are the three places. Let me put it like this. Everywhere there is an increase, but these are the three that have sharply shot up."
+   },
+   {
+    "condition": "Refractory industry overcapacity and aggressive competitor pricing, especially in cement and commodity products.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So this capacity overhang will continue to be there for a while before India starts absorbing that capacity overhang in the refractory industry."
+   },
+   {
+    "condition": "Large planned additions to coke oven capacity in India, which drive demand for silica refractories.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, India is expected to add some 30 million tons of coke oven capacities in next six to eight years."
+   },
+   {
+    "condition": "Customers accepting refractory price increases to cover input costs.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And we, in some cases, even got double-digit price increases."
+   },
+   {
+    "condition": "Europe's CBAM makes exports to Europe uncompetitive.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "When you talk about Europe, due to the introduction of CBAM, it becomes highly uncompetitive for us to export there, despite we are getting a lot of technology from Europe to India."
+   }
+  ],
+  "summary": "The most substantial new element is the company's move into ironmaking refractories over the past two years, led by coke oven silica. Its largest-ever coke oven order, received after September 2026, fills the silica lines for about 18 months, but no rupee value is given; the stated ironmaking market is about ₹1,800 crore, against ₹4,068 crore of trailing company sales. Supporting this, the company began mining quartzite from its own Chiraipani mine (40,000 tonnes a year) and says captive supply could add 3%-3.5% to EBITDA once it is fully captive next financial year. It also launched the MINPRO recycling JV with Khemka, with a ₹35 crore initial investment and a stated 8-10% EBITDA margin; first invoicing has started. Its robotic and automation services for steel plants remain small at two robots and a few 5-year contracts, and new end-markets such as coal gasifiers, aluminium, glass, petrochemicals and reheating furnaces are at plan or trial stage with no numbers. Against these are real headwinds: shipments fell 16% in Q2 FY27, refractory overcapacity persists, and raw material costs are rising sharply. Management has also softened its earlier 7-9% FY27 volume guidance, now committing only to around 7% volume growth and a 13% EBITDA margin for FY28. The margin benefits from mining, coke oven projects and product transfers are management statements still to be proven in the reported numbers.",
+  "nothing_new_because": null
+ }
+}

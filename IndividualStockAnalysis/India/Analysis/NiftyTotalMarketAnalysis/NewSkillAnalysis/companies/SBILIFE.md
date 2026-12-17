@@ -164,9 +164,11 @@ From the documents:
 - *call of 30 Jul 2026* — “If you would have noticed that in the month of June also as per the yield curve movement, we improved IRR for the customers, and that is also resulting in good traction for this kind of product in the market.”
 - *call of 3 Nov 2026* — “And once we go towards the end of this financial year, by the end of March, we will finalize and then move towards the June 30, 2027 for the adoption.”
 
+**Across the industry** (Life Insurance): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 
@@ -192,11 +194,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 63 | 1 × 50 + 0.3 × 32 + 0.15 × 27 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **47** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **53** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **50** | 15% of the rating |
 | **3. New high off a proper base** | **20** | 30% of the rating |
-| **Rating** | **39 — D** |  |
+| **Rating** | **43 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

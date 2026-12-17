@@ -1,0 +1,964 @@
+{
+ "symbol": "KIRLPNU",
+ "stamp": "3e3669e46a554129ceb0e01bfd018e10",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:03",
+ "usage": {
+  "input": 99038,
+  "output": 16167,
+  "seconds": 125
+ },
+ "cost_usd": 0.719492,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1748.0,
+   "sales_prev_ttm_cr": 1603.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 326.0,
+   "sales_growth_latest_quarter": -0.15544041450777202,
+   "opm_pct": 12.0,
+   "industry": "Compressors, Pumps & Diesel Engines",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 616
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841283",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715103",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106605996",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510792",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830056",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705344",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106443635",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'Fourth Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106447733",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Fifth Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106464186",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Sixth Report on Transfer Requests of Physical Shares re-lodged under the special window'.",
+    "doc_id": "106493320",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Kirloskar Pneumatic Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506136",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Press Release\".",
+    "doc_id": "106506160",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Refer the Disclosure'.",
+    "doc_id": "106506294",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507209",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510219",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106511121",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Cessation — Cessation of Mr K Srinivasan as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106576845",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Appointment — Appointment of Mr Aman Rahul Kirloskar as Managing Director of the company w.e.f. April 01, 2026.",
+    "doc_id": "106576851",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576854",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576857",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Kirloskar Pneumatic Company Limited Announces Leadership Transition Mr. Aman Kirloskar Assumes Charge as Managing Director; Mr. Srinivasan Completes His Tenure\".",
+    "doc_id": "106577129",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Personnel(s) authorised for the purpose of determining material event and making relevantdisclosure(s) to Stock Exchange w.e.f April 1, 2026'.",
+    "doc_id": "106577337",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Kirloskar Pneumatic Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601029",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106601032",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601034",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106601035",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — ''.",
+    "doc_id": "106601044",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — PDF attached",
+    "doc_id": "106601052",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Stock split — Kirloskar Pneumatic Company Limited has informed the Exchange that the Board of Directors at its meeting held on April 27, 2026, has considered and approved subdivision of 1 equity shares of Rs. 2 each into 1 equity shares of Re. 1 each.",
+    "doc_id": "106601062",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106601388",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Kirloskar Pneumatic Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601524",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106607974",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \" Kirloskar Pneumatic enhanced stake to 100% equity in Systems & Components India Private Limited\".",
+    "doc_id": "106608011",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release on 'Tonalli' -A Sustainable Waste-to-Energy Solution\".",
+    "doc_id": "106629042",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates - BRSR",
+    "doc_id": "106680360",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106680363",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Kirloskar Pneumatic Unveils 'Tezcatlipoca' A800 Model Pioneering a New Era of Centrifugal Compression\".",
+    "doc_id": "106680741",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106681867",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Kirloskar Pneumatic Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106704798",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106704802",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release\".",
+    "doc_id": "106704812",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Appointment — Appointment of MR. RANGANATH NK as Independent Director of the company w.e.f. April 28, 2026.",
+    "doc_id": "106706337",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Appointment — Appointment of REAPPOINTMENT OF MR RAHUL KIRLOSKAR as Executive Director of the company w.e.f. January 23, 2027.",
+    "doc_id": "106706338",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Appointment — Appointment of as Other of the company w.e.f. July 21, 2026.",
+    "doc_id": "106706339",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Cessation — Cessation of DR AJAY DUA CEASED W.E.F. 22-07-2026 as Independent Director of the company w.e.f. July 22, 2026.",
+    "doc_id": "106706340",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106718629",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106722024",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release in respect of acquisition of 99.49% of the total voting power in Kirloskar South East Asia Co. Limited ('KSEA')\".",
+    "doc_id": "106722113",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Agreements — Agreements",
+    "doc_id": "106803400",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Kirloskar Pneumatic Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830025",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Press Release on Unaudited Financial Results\".",
+    "doc_id": "106830039",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Updates — ''.",
+    "doc_id": "106830062",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Retirement — Retirement",
+    "doc_id": "106839019",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Appointment — appointment of Mr Rahul Apte as Vice President - Air Compressor Division (ACD) of the company.",
+    "doc_id": "106862108",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kirloskar Pneumatic makes industrial compressors and the systems built around them: air compressors, ammonia refrigeration compressors and packages for cold storage, food processing, dairies and fisheries, and process gas packages for oil and gas, CNG stations, biogas and hydrogen. It also runs operation and maintenance for more than 1,060 CNG stations. In the Q2 FY27 call (T1) the CFO gave segment ranges of 16-20% for air compressors, about 42% for refrigeration, 32-35% for process gas and 6-9% for the new Precision Engineering division. Management describes the traditional mix as air 15-20%, process gas 30-40% and refrigeration 30-40%. Standard equipment was 78% of H1 FY27 business and large packages 22%, against 65%/35% a year earlier. Exports are under 10% of sales, and the company is debt-free with net cash of ₹513.7 crore.",
+  "new": [
+   {
+    "name": "Precision Engineering Division (forgings, castings, loco transmissions for an outside customer)",
+    "kind": "business_line",
+    "what": "This is a new division that uses spare capacity in the company's backward-integrated forging, foundry and machining plants at Nashik and Hadapsar to make parts for another industry. Management will not name that industry. The division won a large 'non-traditional' order in FY26. Documentation problems meant almost nothing was dispatched in H1 FY27. Dispatches started in Q3 FY27, and management expects almost the entire order to be executed in Q3 and Q4.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Orders were booked during FY26 and the division was set up in FY26. Dispatches began in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It might be 10% to 15% of our overall business 5 to 7 years from now.",
+     "market": null
+    },
+    "numbers_note": "In T1 the division is said to be about 13-14% of the current order book. In T2 (July 2026) the figure given was about 15%. The order's value is not disclosed. In T1 the MD said only that it is lower than the ₹450-500 crore an analyst suggested. The CFO's 6-9% revenue range for the division conflicts with the MD's statement that its dispatches had not picked up in H1.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "13-14% of the ₹2,040 crore order book is roughly ₹265-285 crore, which is about 15% of trailing sales of ₹1,748 crore. That is a single order, though, and new PED orders are 'not too much'. Management's own long-term target is 10-15% of the business in 5-7 years, so 5-10% about three years out is a cautious middle reading.",
+    "earnings_effect": "The former MD said margins should be no lower than, and possibly higher than, the compressor business. He also said cash-to-cash takes about 8 months, similar to a package order.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So almost the entire order will be executed starting this quarter and completing next quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "It might be 10% to 15% of our overall business 5 to 7 years from now."
+     },
+     {
+      "doc": "T4",
+      "quote": "I would say that the margins are not going to be any less than the compressor business."
+     }
+    ],
+    "watch": "This is essentially one order with documentation-driven delays, and management itself says it does not yet know whether the business will recur."
+   },
+   {
+    "name": "Zephyros ammonia-based air-conditioning package (PLI White Goods scheme)",
+    "kind": "product",
+    "what": "Zephyros is a comfort air-conditioning chiller that uses ammonia as its refrigerant, built on the company's own patents. It takes the company from industrial refrigeration into the commercial air-conditioning market. The company won approval under the government PLI scheme for White Goods, committing about ₹320 crore of capex. It has installed demonstration units in its own plants and sold its first unit, which is not yet commissioned. In T1 management said it is holding back further capex until sales pick up.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Demonstration units were commissioned by January 2026. PLI approval came in January 2026. Commercialisation was planned for Q1 FY27, and the first order was taken in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 320,
+     "target": "we have to deliver sales of at least 5 times, which we are very comfortable about doing",
+     "market": "The market size, like you said, can be anywhere up to INR5,000 crores."
+    },
+    "numbers_note": "The ₹320 crore is the PLI capex commitment. In April 2026 the CFO said about ₹60 crore had been spent. The 'at least 5 times' sales commitment was stated against roughly ₹300 crore of capex in the January 2026 call (T4).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "On paper, a sales commitment of five times ₹300-320 crore of capex, and a market of up to ₹5,000 crore, would be very large against ₹1,748 crore of sales. In practice, as of T1 only one unit has been sold, it is not commissioned, and capex is on hold pending sales. Management in T2 said the substantial jump would come in FY28.",
+    "earnings_effect": "Management expects lower margins than the core business because the segment is highly competitive, with volume meant to make up for it. It is in an investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have commercialized it, which means that we have sold it, but they have not yet been commissioned"
+     },
+     {
+      "doc": "T4",
+      "quote": "So we may have to make an additional capex of about INR200 crores, which we will do in the next year, 1.5 years. And we have to deliver sales of at least 5 times, which we are very comfortable about doing."
+     },
+     {
+      "doc": "T3",
+      "quote": "In this segment, considering that it is a highly competitive segment, we probably will not be targeting those kind of margins."
+     }
+    ],
+    "watch": "Adoption depends on 'concept selling' to a market new to the company, and slow early installations could leave PLI capex underused."
+   },
+   {
+    "name": "Tezcatlipoca centrifugal air compressors, including the new A800 frame",
+    "kind": "product",
+    "what": "Tezcatlipoca is the company's own oil-free centrifugal air compressor range, which management says is taking market share from multinationals. Capacity was doubled with new CNC machines from Q1 FY27. In June 2026 the company launched the A800, described as India's smallest centrifugal frame (600-980 CFM), which is meant to replace dry screw compressors.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "On the market for about three years. The A800 was launched on 26 June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are expecting to book more than 100 crores worth of orders in Tezcatlipoca this year",
+     "market": "it would be more than 500 crores"
+    },
+    "numbers_note": "The order target and the market figure both come from the Q1 FY27 call (T2). The installed base was 130 machines, 85 of them commissioned, as of April 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "More than ₹100 crore of orders a year is about 6% of trailing sales of ₹1,748 crore. Mid-teens share of a market above ₹500 crore, with the A800 widening that market, supports 5-10%.",
+    "earnings_effect": "Not stated specifically. Management credits product mix and in-house manufacturing for the higher gross margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our market share would be mid-teens, and we are expecting to book more than 100 crores worth of orders in Tezcatlipoca this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "On the Tezcatlipoca, we have about 130 machines in the field, of which 85 have been commissioned."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have invested in a couple of new CNC machines from Japan and Germany to double the capacity in this line to meet the growing demand."
+     }
+    ],
+    "watch": "The company is being selective with the A800's first installations, and wider customer acceptance is still unproven."
+   },
+   {
+    "name": "New refrigeration compressors: Khione packages and Tyche semi-hermetic compressors",
+    "kind": "product",
+    "what": "Khione is a refrigeration package now winning orders from fisheries, ice plants, food processing and export customers. Tyche is a semi-hermetic compressor that aims to replace roughly 2,000 imported units a year. Both are part of the company's push towards short-cycle equipment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Khione has been on the market for about three years. Tyche was launched and commissioned in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "from new products, we target that we should have at least 10% to 15% of sales",
+     "market": "India imports about 2,000 semi-hermetic compressors largely from Europe."
+    },
+    "numbers_note": "No revenue is given for either product. In January 2026 the former MD put all products launched in the last three years at about ₹250-300 crore, roughly 15% of sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, unit price or order figure is given for Khione or Tyche on their own. The only figure is the company-wide new-product target of 10-15% of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've booked orders across all 3 product lines, Khione, KC/KCX and Tyche."
+     },
+     {
+      "doc": "T4",
+      "quote": "India imports about 2,000 semi-hermetic compressors largely from Europe."
+     }
+    ],
+    "watch": "Tyche was described as still in the early 'tentative conversion' stage, at about 10%, in January 2026."
+   },
+   {
+    "name": "Hydrino oil-free water-injected screw compressor",
+    "kind": "product",
+    "what": "Hydrino is a new water-injected, fully oil-free screw compressor for the food and pharmaceutical industries, competing with imported machines. Management says it is gaining traction in pharmaceuticals.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "It would be about INR75-odd crores."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole stated market of about ₹75 crore equals only about 4% of trailing sales of ₹1,748 crore. Any realistic share of it would be under 2%.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the Hydrino side, the market would be, like I said, it's not a very large market. It would be about INR75-odd crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Additionally, our newly launched Hydrino is seeing good traction in the pharmaceutical space."
+     }
+    ],
+    "watch": "The market is small, so this cannot move the company's totals."
+   },
+   {
+    "name": "Tonalli containerised food-waste biogas plant",
+    "kind": "product",
+    "what": "Tonalli is a containerised plant that turns food waste into biogas and fertiliser. It comes in 100 kg to 1 tonne per day sizes and targets hotels, hospitals, factories and restaurants. It grew out of the company's own canteen.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said it is very difficult to say what the market would be.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or market figure for Tonalli.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is essentially a containerized biogas plant for a very specific use case, which is really waste food."
+     },
+     {
+      "doc": "T2",
+      "quote": "This then converts the food into a mix of fertilizer and biogas and the biogas can be reused within our own canteens, having a payback period of around 2.5 years."
+     }
+    ],
+    "watch": "This is a first-of-its-kind product with no stated market and cautious marketing."
+   },
+   {
+    "name": "Biogas, syngas and hydrogen compression",
+    "kind": "product",
+    "what": "Order booking for biogas compressors hit records in FY27, from a low base. The company has also booked syngas compressor orders and dispatched India's first 1,000-bar hydrogen refuelling station. Hydrogen is still pilot-scale.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Hydrogen and biogas orders were picked up during FY26. Record biogas order booking came in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management describes hydrogen as 'a fairly small part' and biogas as 'a fairly low base'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last quarter, we also dispatched India's first 1,000 bar hydrogen refuelling station."
+     },
+     {
+      "doc": "T2",
+      "quote": "Biogas, in particular, has been doing very well this quarter with order booking levels that are a record high for us."
+     },
+     {
+      "doc": "T2",
+      "quote": "So I think at the moment, it is a fairly small part of what we do."
+     }
+    ],
+    "watch": "Hydrogen economics are unproven, and biogas depends on a steady supply of feedstock."
+   },
+   {
+    "name": "Kobe Steel (KOBELCO) MoU for API 617/618 process compressors",
+    "kind": "partnership",
+    "what": "The MoU, signed in October 2026, is meant to bring KOBELCO's non-general-purpose reciprocating, centrifugal and screw compressor technology to India. It would let the company bid for downstream petrochemical work requiring API 617/618 compressors, and for very large machines in the tens of megawatts, markets it could not address before.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Signed 27 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is only an MoU to explore cooperation, and no value or target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Under our current partnerships, we could not address certain downstream petrochemical markets requiring API 617 and API 618 compressors."
+     },
+     {
+      "doc": "T1",
+      "quote": "Scaling this will take time as we build and demonstrate our capabilities, but it will build on KPCL's participation in India's energy transition."
+     }
+    ],
+    "watch": "An MoU is not a contract, and the company says it must still build and prove its capability in this market."
+   },
+   {
+    "name": "Kirloskar South East Asia (Thailand) acquisition",
+    "kind": "acquisition",
+    "what": "The company bought 99.49% of a Bangkok-based compressor trading company to get a local sales and after-sales presence in South-East Asia. This came as management moved export focus away from the Middle East. Export sales roughly doubled in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Became a subsidiary on 3 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 106,
+     "order_book_cr": null,
+     "order_value_cr": 4.95,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹4.95 crore consideration is Rs 4,94,52,975 (THB 1,70,52,750). The 106% growth is for total company exports, ₹31 crore to ₹64 crore in H1, not for KSEA alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No turnover figure for KSEA is given in the text shown, and total exports are under 10% of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "Kirloskar South East Asia Co. Ltd. (KSEA), incorporated in 2016, is engaged in the trading of compressors across the South-East Asian market."
+     },
+     {
+      "doc": "T1",
+      "quote": "On a positive note, export sales have dramatically increased from INR31 crores last year to INR64 crores in the first half."
+     }
+    ],
+    "watch": "It is a small trading company, and exports overall remain a small part of sales."
+   },
+   {
+    "name": "Systems & Components (India) refrigeration subsidiary, now wholly owned",
+    "kind": "acquisition",
+    "what": "Systems & Components is a refrigeration systems maker with more than 700 installations in pharma, chemical and food plants. The company took it to 100% ownership in May 2026 and is restructuring it. Sales were muted, but its order book has grown sharply.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The share purchase agreement is dated October 2024. It became wholly owned on 4 May 2026.",
+    "numbers": {
+     "revenue_cr": 9,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 22,
+     "order_value_cr": 12.55,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹12.55 crore was paid for the remaining 44.74% stake.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹9 crore of H1 revenue and a ₹22 crore order book are both under 2% of trailing sales of ₹1,748 crore.",
+    "earnings_effect": "It is under restructuring, and management says it will take time to give positive results.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "However, its order book has grown from INR4.1 crores at the start of the year to INR22 crores today, which gives us confidence in its growth over the coming quarters."
+     },
+     {
+      "doc": "F027",
+      "quote": "Kirloskar Pneumatic is undertaking a restructuring of its subsidiary to align performance with the expectations set at the time of acquisition."
+     }
+    ],
+    "watch": "The turnaround is still pending."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-23",
+    "what": "Large non-traditional order for parts made with the company's forging and machining capabilities, now executing in the Precision Engineering division",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "The bulk of our orders that we have taken this time are not bulk, a significant part of the orders that we have taken this time are from non-traditional areas, which utilize our manufacturing capacities and capabilities."
+   },
+   {
+    "date": null,
+    "what": "Several large refrigeration package orders booked in the last month of FY26",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "It is important to note, however, that the division did book several large package orders in the last month of the previous year."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Large CNG compressor orders in Q1 and Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "After a slower start to the year, the demand for CNG compressors seems to be very strong with large orders being booked last quarter even in this quarter, the trend continues."
+   },
+   {
+    "date": "2026-07-22",
+    "what": "Record quarterly order booking in the air compressor division, including large Tezcatlipoca orders",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "This division had the highest order booking in its history this quarter, driven by strong orders coming in from sectors like power plants, carbon dioxide and metals."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Significant refrigeration equipment orders from food processing",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have also booked significant orders for our refrigeration equipment coming from the food processing space."
+   },
+   {
+    "date": "2026-07-22",
+    "what": "First commercial order for the Zephyros air-conditioning package",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "We have got the first order for the Zephyros in this month and we'll execute in due course."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2040,
+   "as_of": "2026-10-01",
+   "doc": "T1",
+   "quote": "Company has an order book of over INR2,040 crores as on 1st October '26 against INR1,863 crores at the beginning of the year."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-27",
+    "kind": "mou",
+    "with": "Kobe Steel Ltd. (KOBELCO), Japan",
+    "what": "MoU to explore and develop oil and gas compression business in India and selected export projects",
+    "opens": "API 617/618 downstream petrochemical compressors and very large compressors in the tens of megawatts for petrochemicals, green ammonia and steel",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Kirloskar Pneumatic Company Limited (KPCL) and Kobe Steel Ltd. (KOBELCO), Japan have entered into a Memorandum of Understanding (MoU) to explore and develop business opportunities in the Oil & Gas sector."
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "acquisition",
+    "with": "Kirloskar South East Asia Co. Ltd. (Thailand)",
+    "what": "Acquired 99.49% of voting power",
+    "opens": "A local sales and after-sales presence in South-East Asia",
+    "value_cr": 4.95,
+    "doc": "F041",
+    "quote": "the Company has acquired 99.49% of the total voting power of Kirloskar South East Asia Co. Limited ('KSEA') at a total Consideration of 1,70,52,750 THB paid in cash equivalent to Rs. 4,94,52,975/- pursuant to the Share Purchase Agreement (SPA)."
+   },
+   {
+    "date": "2026-05-04",
+    "kind": "acquisition",
+    "with": "Systems and Components (India) Private Limited",
+    "what": "Acquired the remaining 44.74% stake, making it a wholly owned subsidiary",
+    "opens": "Full control of a refrigeration systems business serving pharma, chemical and food plants",
+    "value_cr": 12.55,
+    "doc": "F024",
+    "quote": "to acquire balance 44.74% equity shares of Systems and Components India Private Limited (Subsidiary Company) from the existing Promoter Shareholder of the Subsidiary Company at a consideration of Rs. 12.55 Crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Middle East conflict is delaying package order finalisation and blocking dispatches to parts of the region",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we are facing some of these impacts relating to inability to dispatch to certain areas in the Middle East due to the conflict."
+   },
+   {
+    "condition": "Domestic gas exploration and upstream activity is picking up",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think the domestic gas exploration is certainly picking up steam."
+   },
+   {
+    "condition": "CNG station compressor demand has revived after several stagnant years",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "After a slower start to the year, the demand for CNG compressors seems to be very strong with large orders being booked last quarter even in this quarter, the trend continues."
+   },
+   {
+    "condition": "Gas supply disruption is pushing users towards alternatives such as biogas",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "With the conflict in the Middle East affecting gas supplies, we are seeing an increase in adoption of alternatives like biogas."
+   },
+   {
+    "condition": "Strong demand from cold storage and food processing, while refrigeration packaging remains slow",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Like last year, our packaging business remains slow in the first half, while demand from food processing and cold storage has been quite strong."
+   }
+  ],
+  "summary": "The newest and largest change is the Precision Engineering division. It is a business outside compression, built on the company's in-house forging and foundry plants, and its single large order is about 13-14% of the ₹2,040 crore order book. Almost all of that order slipped from H1 into Q3-Q4 FY27, and management will not say whether it will recur; its own long-term ambition is 10-15% of the business in 5-7 years, at margins no lower than compressors. The second is Zephyros, an ammonia-based comfort air-conditioning package backed by a PLI commitment of about ₹320 crore of capex and a stated sales commitment of at least five times capex. So far only one unit has been sold, it is not commissioned, capex is being held back, and margins are expected to be lower than the core business. Among existing products, the Tezcatlipoca centrifugal compressor (with the new A800 frame) is the clearest growing line, with more than ₹100 crore of orders targeted this year, about 6% of sales. Hydrino, Tonalli, hydrogen, biogas, the Kobe Steel MoU and the Thai and Systems & Components acquisitions are each small or unquantified. The latest call (T1) is weaker than earlier ones: Q2 sales fell to ₹320 crore from ₹378 crore. Growth guidance has moved from '20% plus' in April to 'strong double-digit', while the 18-20% EBITDA target is unchanged. A strong H2 now depends on Precision Engineering dispatches and large package deliveries.",
+  "nothing_new_because": null
+ }
+}

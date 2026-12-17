@@ -193,6 +193,8 @@ From the documents:
 - *call of 16 Nov 2026* — “Much of healthcare decision-making has now moved to the World Wide Web, and it was very much under-leveraged in Sahyadri”
 - *call of 27 Aug 2026* — “The healthcare sector in general is poised to grow.”
 
+**Across the industry** (Hospital): of the 15 other companies read, 80% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -221,11 +223,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 90 | 1 × 72 + 0.3 × 40 + 0.15 × 40 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **63** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **69** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **100** | 15% of the rating |
 | **3. New high off a proper base** | **25** | 30% of the rating |
-| **Rating** | **57 — B** |  |
+| **Rating** | **61 — B** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

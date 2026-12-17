@@ -171,15 +171,15 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 31 Mar 2026 | ownership: stake change no control change | The promoter-and-group holding fell from 61.84% to 60.71% in the March 2026 quarter and has stayed there since. No filing explains the fall. The trustee disclosures record encumbrances over promoter shares being released and re-created, not a change of owner. | not counted |
+| 31 Mar 2026 | ownership: stake change no control change | The promoter group's holding fell from 61.84% to 60.71% between December 2025 and March 2026. No filing explains the 1.13-point fall. The rest of the window shows only lenders' trustees creating and releasing encumbrances on promoter shares. The same promoter group still controls the company. | not counted |
 | 24 Jul 2026 | CEO: effective | Amarendu Prakash takes over from Arun Misra (external); CEO & Whole-time Director. end of term | 100 |
 | 4 May 2026 | CFO: effective | Amit Gupta takes over from Sandeep Modi (group company); Chief Financial Officer. resignation | 25 |
 
-From the filings: “The Board of Directors has appointed Mr. Amarendu Prakash as the Chief Executive Officer and Whole-time Director of Hindustan Zinc Limited, effective August 01, 2026.”
+From the filings: “Board of Directors of Hindustan Zinc Limited ("Company"), at its meeting held today, i.e. Friday, July 24, 2026, based on the recommendation of the Nomination and Remuneration Committee, has approved the appointment of Mr. Amarendu Prakash as the CEO & Whole-time Director and Key Managerial Personnel ("KMP") of the Company, with effect from August 1, 2026, subject to the approval of shareholders of the Company.”
 
 ## A newer company
 

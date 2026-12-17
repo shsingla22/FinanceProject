@@ -199,11 +199,11 @@ From the documents:
 - *call of 6 Nov 2026* — “there is always going to be some overcapacity because of the euphoria created because of these GLP-1s that euphoria creates excess capacity.”
 - *call of 6 Nov 2026* — “I think it is a challenge. Not for CDMO. I think we have talent for generic, but not for CDMO.”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|

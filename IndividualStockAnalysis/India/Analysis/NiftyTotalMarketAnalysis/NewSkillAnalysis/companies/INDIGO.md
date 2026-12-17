@@ -183,11 +183,12 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 10 Mar 2026 | CEO: effective | William Walsh takes over from Pieter Elbers (external); Chief Executive Officer. resignation | 100 |
+| 10 Mar 2026 | CEO: effective | Rahul Bhatia takes over from Pieter Elbers (internal); Chief Executive Officer. resignation | 80 |
+| 31 Mar 2026 | CEO: effective | William Walsh takes over from Rahul Bhatia (external); Chief Executive Officer. interim holder replaced | 100 |
 | 27 Jul 2026 | CFO: effective | Kiran Thadimarri takes over from Gaurav Negi (internal); Chief Financial Officer (Key Managerial Personnel). moved to another role in the company or group | 25 |
 
 From the filings: “We wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., March 10, 2026, inter-alia, took note of the resignation tendered by Mr. Pieter Elbers, Chief Executive Officer.”

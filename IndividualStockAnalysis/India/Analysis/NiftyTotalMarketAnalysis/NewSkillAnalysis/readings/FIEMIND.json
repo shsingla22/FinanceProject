@@ -1,0 +1,732 @@
+{
+ "symbol": "FIEMIND",
+ "stamp": "0f45d2099c8ce53da52c21a283bfe42f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:51",
+ "usage": {
+  "input": 114262,
+  "output": 13831,
+  "seconds": 108
+ },
+ "cost_usd": 0.733668,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3153.0,
+   "sales_prev_ttm_cr": 2606.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 937.0,
+   "sales_growth_latest_quarter": 0.31048951048951046,
+   "opm_pct": 14.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 820
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863885",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748568",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656783",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538004",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447609",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857222",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739337",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Fiem Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439477",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Copy of Notice to Shareholders for claiming the Unpaid /Unclaimed Dividend",
+    "doc_id": "106505952",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106513552",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Fiem Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530060",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106530064",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106544471",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Fiem Industries Commissioned New State-of-the-Art EMI/EMC Laboratory at Gurugram\".",
+    "doc_id": "106558382",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Appointment — Appointment of Mr Vineet Sahni as CEO & Whole-time Director of the company w.e.f. May 01, 2026.",
+    "doc_id": "106572347",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — Resignation of CEO & Whole-time Director",
+    "doc_id": "106629879",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Fiem Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026 and final dividend.",
+    "doc_id": "106649413",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation — Resignation of Mr Vineet Sahni as CEO & Director of the company w.e.f. May 31, 2026.",
+    "doc_id": "106649418",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Update on KMPs for deciding materiality of event or information under Regulations 30(5) of SEBI (LODR) Regulations.",
+    "doc_id": "106649448",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106649679",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106649792",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Letter to shareholders, who have not registered their e-mail ID'.",
+    "doc_id": "106692068",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106719860",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Fiem Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739084",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Fiem Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856797",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Agreements — Intimation on Termination of TAA",
+    "doc_id": "106874255",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106885599",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Fiem Industries makes automotive lighting and signalling equipment (head lamps, tail lamps, blinkers, fog lamps), rear-view mirrors, plastic moulded parts and sheet-metal parts, almost entirely for two-wheeler makers in India. In H1FY27 (standalone), LED lighting was 48.68% of automotive sales, conventional lighting 28.03%, rear-view mirrors 10.37%, plastic moulded parts 8.52% and others 4.40%. Two-wheelers were 97.63% of automotive sales in Q2FY27 and four-wheelers 2.37%. The largest customers in H1FY27 were TVS (36.07% of automotive sales), Honda (23.80%), Yamaha (13.37%), Suzuki (7.96%) and Royal Enfield (5.42%); the replacement market was 4.51%.",
+  "new": [
+   {
+    "name": "Four-wheeler (passenger vehicle) lighting",
+    "kind": "business_line",
+    "what": "Fiem is building a car-lighting business. It supplies number plate lamps, reflectors and fog lamps to Mahindra & Mahindra, and has further Mahindra awards and a converted Force Motors RFQ under development. The business is about 2.4% of sales. Guidance has been cut: in June 2026 management guided ₹100–150 crore for FY27 and ₹200–250 crore for FY28. In August it said the ramp-up was pushed out, and in November it said the share would stay small for the next 12 months.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Supplies to Mahindra started about 1.5 years before the June 2026 call, as stated in T3",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.37,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR100–150 crores for FY27 and INR200–250 crores for FY28 (June 2026). Later pushed out: 'we do see that number remaining there for the next 12 months' (Nov 2026)",
+     "market": null
+    },
+    "numbers_note": "The 2.37% is the four-wheeler share of standalone automotive sales in Q2FY27 (P1). For FY26 the share was 2.85%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The old FY28 target of ₹200–250 crore would be about 6–8% of today's ₹3,153 crore annual sales. Management has since deferred it, says the share stays near 2.5% for the next 12 months, and total sales are growing 15–20% a year, so 2–5% is the realistic band.",
+    "earnings_effect": "Management says four-wheeler margins are similar to two-wheeler margins and the business will be margin-neutral at group level.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But if I have to give you a broad guidance for the year, our current 4-wheeler business would be in the range of INR100 crores to INR150 crores for the current year."
+     },
+     {
+      "doc": "T1",
+      "quote": "But having said that, I think as a percentage of our sales, it is still relatively small. And we do see that number remaining there for the next 12 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "I don't think the four-wheeler margin or two-wheeler margin is different."
+     }
+    ],
+    "watch": "The guidance has already been cut within one quarter, and customer conversion cycles of about three years could delay it again."
+   },
+   {
+    "name": "Lighting for electric two-wheeler makers",
+    "kind": "customer_class",
+    "what": "Fiem supplies lighting to new EV makers and EV platforms. It is the sole lamp supplier for all variants of Ather's Konarc, supplies River (RX02), Simple Energy and Royal Enfield's Flying Flea, and supplies all Vida lamps for Hero's new Andhra Pradesh plant. Sales to EV makers doubled over the last year. Management notes that EVs carry LED-intensive lighting content.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ather Konarc supplies began in Q1FY27, as stated in T2",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "EVs were more than 9% of two-wheeler volume in Q1FY27; about one in nine two-wheelers sold by September 2026"
+    },
+    "numbers_note": "The 100% growth figure rests on 'doubled over the last year'. No revenue figure is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for EV customers, so the business cannot be sized against ₹3,153 crore of sales.",
+    "earnings_effect": "Not stated; management says product-level margins are broadly similar across products.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our sales to electric vehicle maker doubled over the last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Supplies to Ather, which has just begun last quarter, has scaled up, and River and Simple Energy has also ramped up."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yeah, for Konarc, all models, all variants, we are the sole supplier for all the lamps which is being used by them in their vehicles."
+     }
+    ],
+    "watch": "EV start-up volumes are volatile, and the revenue from this group is not disclosed."
+   },
+   {
+    "name": "Hero MotoCorp becoming a fast-growing customer",
+    "kind": "customer_class",
+    "what": "Hero was historically small for Fiem. Business with Hero almost doubled over the last year, helped by Vida EV lamps and models such as the X440, Glamour and Xtreme. Nine to ten further projects, described as high-volume, are due to launch next year, including second-source work on existing models.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First Hero models (Glamour X 125, Xtreme) went into production in Q2FY26, as stated in T5",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management will give guidance once Hero reaches about 10% of revenue; 'Right now, it's much lower than that' (Nov 2025)",
+     "market": null
+    },
+    "numbers_note": "Hero is grouped within 'other customers' in the presentations, which were 8.87% of automotive sales in H1FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No Hero revenue is stated. Management says only that Hero is below 10% of revenue, and it declined to confirm a mid-to-high single-digit share for FY28.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With Hero, our business has almost doubled over the last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "There are nine to 10 projects which are, as of now, which will be launched during next year."
+     }
+    ],
+    "watch": "Revenue depends on how well the new Hero models sell, and the size of the account is not disclosed."
+   },
+   {
+    "name": "Lighting electronics: light control modules, hands-off detection, projection and adaptive lighting",
+    "kind": "technology",
+    "what": "Fiem is moving into electronics within lighting. It commissioned an in-house EMI/EMC lab in Gurugram in March 2026. Light control modules, hands-off detection sensors, projection and focus lighting, laser, ADB and matrix lighting are at the proof-of-concept or development stage, and some were shown at DVN. Management says added electronics can raise lamp content by 30–80%, but there is no revenue yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "EMI/EMC lab commissioned March 2026 (F007); POCs discussed from 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 30–80% content uplift is management's range for individual products, not a revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says revenue cannot be estimated until customers accept the POCs.",
+    "earnings_effect": "When asked, management agreed it should help both revenue and EBITDA margin; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There are few products which are under POC, which is recently been presented by us in DVN also."
+     },
+     {
+      "doc": "T4",
+      "quote": "It is totally dependent on product-wise. It is very difficult to say percentage, but it always varies from 30% to 80%."
+     },
+     {
+      "doc": "T2",
+      "quote": "Hands-off detection is very much on preliminary stage right now."
+     }
+    ],
+    "watch": "Adoption depends on customer acceptance and, for some products, on safety norms that have not yet been introduced."
+   },
+   {
+    "name": "Ambient interior lighting for cars",
+    "kind": "product",
+    "what": "Fiem is developing optical-fibre ambient lighting for cars. It made a proof of concept for a customer and received an RFQ in February 2026. Management hopes to win business within about a year.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "POC demonstrated by November 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are working as of now with ambient lighting, the project, which is being initiated by us with the optical fiber."
+     },
+     {
+      "doc": "T2",
+      "quote": "might be in this next year or so, we will be able to crack the business on that."
+     }
+    ],
+    "watch": "Hardware, software and in-car validation are still ahead, and no order has been won."
+   },
+   {
+    "name": "Mercedes and global car OEM supplier approval",
+    "kind": "customer_class",
+    "what": "Mercedes approved Fiem's plant as a potential global supplier of small lamps. Prototype samples are in testing and validation, which takes 1.5 to 2 years before mass-production RFQs. Another international OEM has approached the company at an early stage.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Approval after the January 2026 visit (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "There is no order. A validation period of 1.5–2 years, followed by about 18 months to 2 years of development, means little or no revenue within three years.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "our plant and other things stand approved as a potential supplier to Mercedes globally for small lamps."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, no, because those all models, whatever is being developed for Mercedes and others, are under evaluation and testing."
+     }
+    ],
+    "watch": "There is no RFQ for mass production yet, and the timeline is long."
+   },
+   {
+    "name": "Premium export lighting with animation (TVS Norton)",
+    "kind": "product",
+    "what": "Fiem developed CAN-controlled animated head and tail lamps for TVS's Norton motorcycles. Management describes this as a first in two-wheelers. The second Norton Manx model was launched for export to the UK.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Unveiled at the Milan show in November 2025; supplies starting around Q1FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue is stated.",
+    "earnings_effect": "Management said realisations are higher; the effect on margins is not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "This technology is also being a new technology, which is being first time launched in 2-wheeler, especially the animation factors in headlamp and rear lamp, which is being run with the CAN software."
+     },
+     {
+      "doc": "T2",
+      "quote": "the second model of the Norton Manx was launched for export to U.K."
+     }
+    ],
+    "watch": "Premium export volumes are likely small."
+   },
+   {
+    "name": "Piaggio mass-market two-wheelers in India",
+    "kind": "order",
+    "what": "Fiem says it holds the complete lighting for Piaggio's announced domestic and export models, including its planned entry into mass-market two-wheelers in India. Launches are expected by the end of 2027.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Stated at the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or value is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Hope by 2027 end, these all models will be launched. So complete set of lightings are with us only."
+     }
+    ],
+    "watch": "Depends on whether Piaggio's mass-market entry succeeds."
+   },
+   {
+    "name": "South India capacity expansion (Hosur, Mysore)",
+    "kind": "capacity",
+    "what": "Fiem raised its FY27 capex target from about ₹100 crore to about ₹150 crore, with a similar amount expected next year. The spending is mainly on injection moulding and metalizing capacity at Hosur and Mysore, near customers such as TVS and the EV makers. Utilisation is about 80%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "close to INR150 crores for the current financial year, similar next year",
+     "market": null
+    },
+    "numbers_note": "Capex in H1FY27 was ₹90.88 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds capacity for the existing business rather than a new line. At the stated asset turn of about 3x, ₹150 crore of capex would support roughly ₹450 crore of sales a year, but this is not a separate revenue stream.",
+    "earnings_effect": "Not stated; funded from internal accruals with no debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are adding capacity in South India at Hosur and Mysore, both plants close to our customers' plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "That should take our capex guidance to close to INR150 crores for the current financial year."
+     }
+    ],
+    "watch": "Investing ahead of demand weakens returns if two-wheeler growth slows."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-13",
+    "what": "Pipeline of more than 100 two-wheeler models to launch in FY28–FY29",
+    "customer": "Two-wheeler OEMs",
+    "value_cr": 800,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Those are almost INR800 croresINR900 crores of additional business."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Sole supplier of all lamps for all Konarc variants",
+    "customer": "Ather",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Yeah, for Konarc, all models, all variants, we are the sole supplier for all the lamps which is being used by them in their vehicles."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "All Vida lamps for Hero's new Andhra Pradesh plant",
+    "customer": "Hero MotoCorp",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "From next quarter, we will supply all Vida lamp for Hero new plant in Andhra Pradesh from our Hosur facility."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Nine to ten Hero projects to launch next year",
+    "customer": "Hero MotoCorp",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "There are nine to 10 projects which are, as of now, which will be launched during next year."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Complete lighting for Piaggio's announced domestic and export models",
+    "customer": "Piaggio",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Hope by 2027 end, these all models will be launched. So complete set of lightings are with us only."
+   },
+   {
+    "date": "2026-11-13",
+    "what": "Lamps for Honda's Rebel 300 and ADV 160",
+    "customer": "Honda",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We supply the headlamp, blinker, and license lamp for the Rebel and the rear combination lamp for the ADV 160."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Supplies for the Royal Enfield Flying Flea EV",
+    "customer": "Royal Enfield",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In addition, we have also commenced supply for Royal Enfield EV Flying Flea model."
+   },
+   {
+    "date": "2026-06-01",
+    "what": "Approval for a new Hero EV platform",
+    "customer": "Hero MotoCorp",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "At Hero, we achieved an important milestone with approval for a new upcoming EV platform"
+   },
+   {
+    "date": "2026-02-12",
+    "what": "Force Motors RFQ converted; under development",
+    "customer": "Force Motors",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "Yes, Force Motors has converted. We're -- this is under development."
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Car lamp awards from Mahindra: high-mount stop lamps, rear reflectors and fog lamps, side repeaters",
+    "customer": "Mahindra & Mahindra",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T5",
+    "quote": "high-mounted stop lamp for Bolero, high-mounted stop lamp for Scorpio, RR and Fog lamp for Scorpio, side repeater lamp for Bolero series."
+   }
+  ],
+  "order_book": {
+   "value_cr": 800,
+   "as_of": "2026-11-13 call. Stated as a range of ₹800–900 crore of additional two-wheeler business from more than 100 models launching in FY28–FY29; the lower end is shown here.",
+   "doc": "T1",
+   "quote": "Those are almost INR800 croresINR900 crores of additional business."
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-30",
+    "kind": "technology_tie_up",
+    "with": "TOYODENSO Co., Ltd. and Toyota Tsusho Corporation",
+    "what": "Mutual termination of the 2018 Technical Assistance Agreement under which Fiem makes Bank Angle Sensors, effective March 31, 2028",
+    "opens": "Nothing new. This removes the technical basis for a product supplied to Honda, which is a small negative.",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "It is to also inform that all the Parties of the TAA have mutually decided to terminate the TAA."
+   },
+   {
+    "date": "2025-11-13",
+    "kind": "mou",
+    "with": "Allight Lighting (Sweden)",
+    "what": "MoU on adaptive lighting for two-wheelers that keeps the beam stable when cornering",
+    "opens": "A safety-lighting product for two-wheelers, still at the demonstration stage",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "So we have recently signed an MOU and this is because of the government focus on safety."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rapid shift to electric two-wheelers, which use LED-intensive lighting",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "As of September, about one in every nine two-wheeler sold was electric."
+   },
+   {
+    "condition": "Strong two-wheeler production growth",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Production was 8.09 million units. This is 16.5% higher than the last year and about 11% higher than the first quarter."
+   },
+   {
+    "condition": "New models moving to LED, raising content per vehicle",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "See, now the market is moving towards LED and in all the customers who is introducing new models are coming with LEDs only."
+   },
+   {
+    "condition": "Higher plastic and electronic input costs and a weaker rupee; passed on to customers with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The auto industry was no exception, with impact on plastics and electronic components. A weaker rupee added to the cost of imported parts."
+   },
+   {
+    "condition": "Not participating in some upcoming Honda LED model changes, while a listed competitor claims share gains",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there are few model change from conventional to LED, wherein we are not participating in that model."
+   }
+  ],
+  "summary": "Fiem is still almost entirely a two-wheeler lighting supplier: two-wheelers are about 97.6% of sales, with TVS and Honda making up about 60%. Most of what is new is adjacent to that core. Fast-scaling supply to electric two-wheeler makers (sales doubled, sole supplier for Ather's Konarc) and Hero MotoCorp (business almost doubled) are adding growth on top of a 31% rise in quarterly sales, but neither revenue figure is disclosed. The genuinely new segment, four-wheeler lighting, is only about 2.4% of sales. Management cut its guidance from ₹100–150 crore in FY27 and ₹200–250 crore in FY28 to 'remaining there for the next 12 months', so a realistic three-year share is 2–5%, at margins management calls similar to the core. Lighting electronics, ambient car lighting and the Mercedes supplier approval are still at the proof-of-concept or validation stage with no revenue. Capex is rising to about ₹150 crore a year for South India capacity, while the 14% EBITDA margin guidance is unchanged. The main unproven points are four-wheeler conversion, some lost Honda LED models, and the coming end of the Bank Angle Sensor technical agreement in 2028.",
+  "nothing_new_because": null
+ }
+}

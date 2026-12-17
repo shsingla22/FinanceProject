@@ -1,0 +1,589 @@
+{
+ "symbol": "SATIN",
+ "stamp": "e4eaab77840faf135569c14e4de897c2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:42",
+ "usage": {
+  "input": 104377,
+  "output": 9809,
+  "seconds": 78
+ },
+ "cost_usd": 0.613688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3348.0,
+   "sales_prev_ttm_cr": 2783.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 926.0,
+   "sales_growth_latest_quarter": 0.18565941101152372,
+   "opm_pct": 26.0,
+   "industry": "Microfinance Institutions",
+   "broad_industry": "Finance",
+   "market_value_rank": 1078
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841883",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722439",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106624338",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106518454",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832328",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717476",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'allotment of commercial papers of INR 25 Crore'.",
+    "doc_id": "106452066",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "General Updates — General Updates - Announcement Under Regulation 30 of SEBI (LODR) Regulations, 2015 - Subsidiary Updates",
+    "doc_id": "106455076",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106462722",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 23, 2025.",
+    "doc_id": "106475463",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "General Updates — General Updates- Announcement Under Regulation 30 of SEBI (LODR) Regulations, 2015 - Subsidiary Updates",
+    "doc_id": "106499994",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Issue of Securities — Corrigendum to outcome of Working Committee meeting held on January 20, 2026 for issuance of NCDs",
+    "doc_id": "106502696",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106502975",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106504293",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Satin Creditcare Network Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509787",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations - 2015 - Press release\".",
+    "doc_id": "106509833",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 03, 2026.",
+    "doc_id": "106517677",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106527419",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 21, 2026.",
+    "doc_id": "106563118",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Press Release — a press release dated April 03, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106579019",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates- \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Business Updates\"",
+    "doc_id": "106582879",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106589202",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations , 2015 - Press Release\".",
+    "doc_id": "106589646",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — Announcement under Regulation 30(LODR) - Press Release",
+    "doc_id": "106612173",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Satin Creditcare Network Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617043",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Press Release — a press release dated May 11, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106617061",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 04, 2026.",
+    "doc_id": "106654746",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106654758",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release dated Jun 19, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106667980",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 23, 2026.",
+    "doc_id": "106671028",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — General Updates - \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Business Update\"",
+    "doc_id": "106687001",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Satin Creditcare Network Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717269",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106717390",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106721674",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106727818",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Change in Management — change in Management and amendment / variation to the Trust Deed of Satin Employees Welfare Trust",
+    "doc_id": "106729146",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Press Release — a press release dated August 26, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106756965",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Press Release — a press release dated September 14, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations , 2015 - Press Release\".",
+    "doc_id": "106779894",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates - Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Business Update",
+    "doc_id": "106809135",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Satin Creditcare Network Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832268",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Announcement under Regulation 30 of SEBI (LODR) Regulations, 2015 - Press Release\".",
+    "doc_id": "106832297",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Satin Creditcare Network is a rural lender. Its main business is unsecured microfinance loans to women borrowers through the joint-liability-group model, with about 34 lakh clients served from 2,075 branches. At September 2026, consolidated loans under management (AUM) were ₹16,589 crore, split as follows: microfinance ₹13,257 crore (about 80%), MSME lending ₹2,113 crore and housing finance ₹1,219 crore. Non-microfinance lending was 20% of consolidated AUM, against 15% a year earlier. The documents do not split sales by segment. The group also owns a technology company (Satin Technologies) and an alternative-investment-fund manager (Satin Growth Alternatives), which are tiny today. Last-four-quarter sales were ₹3,348 crore.",
+  "new": [
+   {
+    "name": "Satin Finserv – MSME, green and equipment lending",
+    "kind": "business_line",
+    "what": "Satin Finserv is a wholly owned subsidiary, set up in March 2019, that lends to small businesses against collateral. Its products include MSME loans, green finance for clean mobility and renewable energy, equipment finance and supply-chain finance. It has only recently started growing fast. AUM rose from ₹621 crore a year ago to ₹1,761 crore in September 2026, across 140 branches. The green-finance book alone reached ₹624 crore in Q1 FY27. This is the main engine behind the group's target of 30% non-microfinance AUM by 2030.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Subsidiary since March 2019; rapid scaling over FY26–FY27 (AUM up 184% year on year to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 184,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Non-MFI portfolio 30% of consolidated AUM by 2030, within a consolidated AUM target of ₹32,000 crore",
+     "market": null
+    },
+    "numbers_note": "The 184% growth figure is for AUM, not revenue. SFL's AUM of ₹1,761 crore is about 10.6% of consolidated AUM, and total MSME AUM of ₹2,113 crore is about 12.7%. The subsidiary's revenue is not clearly stated. Net worth is ₹460–461 crore, GNPA 3.07% and CRAR 26.94%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "MSME lending is already 12.7% of consolidated AUM (₹2,113 crore of ₹16,589 crore). Management says SFL yields are 'closer to the MFI yield', so its share of revenue should roughly follow its share of AUM. The stated goal is 30% non-MFI within ₹32,000 crore AUM by 2030, which implies about ₹9,600 crore of non-MFI loans.",
+    "earnings_effect": "Management says the subsidiaries are in an investment phase and carry fixed costs ahead of scale. It says operating leverage at SFL 'should become visible' as it approaches scale. SFL's GNPA of 3.07% is higher than the standalone microfinance book's 1.9%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Satin Finserv continues to be the standout with AUM of INR1,761 crores, up 184% year-on-year and 29% sequentially, now across 140 branches in 116 states with 19 branches added during the quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "SFL has nearly tripled in a year and is approaching the scale at which operating leverage should become visible."
+     },
+     {
+      "doc": "T1",
+      "quote": "Non-MFI portfolio now stands at 20% of consolidated AUM against 15% a year ago, and we are on track to achieve the target of 30% by 2030."
+     }
+    ],
+    "watch": "The book nearly tripled in a year and has not been through a credit cycle, and its GNPA of 3.07% is already above the core book's."
+   },
+   {
+    "name": "Satin Technologies – HRMS, core banking and quantum-safe cybersecurity (QTrino Labs)",
+    "kind": "technology",
+    "what": "Satin Technologies was set up in August 2024 to sell to outside customers the software the group built for itself. Its products are an HRMS platform, a core banking system for lenders, and planned loan-management and loan-origination systems for NBFCs. In January 2026 it bought a controlling stake in QTrino Labs, a post-quantum cybersecurity firm, and now holds 68%. HRMS has paying customers and QTrino has had its first customer revenue. Core banking is still in customer testing (UAT).",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Satin Technologies since August 2024; QTrino stake acquired January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Core banking go-live targeted for Q2 FY27, after which expansion into loan management and loan origination for NBFCs",
+     "market": null
+    },
+    "numbers_note": "No revenue is disclosed. Satin Technologies' net worth is stated as ₹20 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue or target is disclosed. With a net worth of ₹20 crore against group sales of ₹3,348 crore, it is very small. The documents give nothing that would make it material within three years.",
+    "earnings_effect": "Management describes it as fee-based and not capital-hungry, and calls it a future 'kicker' for return on assets. Today it is part of the group's investment phase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The HRMS platform remains live in production with an expanding customer base."
+     },
+     {
+      "doc": "P2",
+      "quote": "Paying HRMS customers; first customer revenue milestone achieved at QTrino Labs"
+     },
+     {
+      "doc": "T2",
+      "quote": "Satin Technology is a 2-year-old business and a growing share of that income is going to be feebased and not proportionately capital hungry."
+     }
+    ],
+    "watch": "The core banking go-live has slipped. It was targeted for 30 September 2026, but the October call still described it as being in customer UAT."
+   },
+   {
+    "name": "Satin Growth Alternatives – Category II AIF for rural MSMEs",
+    "kind": "business_line",
+    "what": "Satin Growth Alternatives received a SEBI licence on 13 April 2026 to run a Category II alternative investment fund. The fund is a ₹200 crore, women-led, gender-lens impact fund that provides quasi-debt and equity to rural MSMEs. It reached first close about 4.5 months after licensing and has made its first investment. It has also signed a co-investment MoU with State Bank of India. This takes the group into fee-earning asset management.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "SEBI registration dated 13 April 2026; first close and first investment in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "underfunded MSMEs, especially in rural and semi-urban India"
+    },
+    "numbers_note": "Scheme I fund size is ₹200 crore. This is fund size, not revenue. Fee income is not disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole fund is ₹200 crore, about 6% of last-four-quarter sales of ₹3,348 crore. Management fees on it would be a small fraction of that.",
+    "earnings_effect": "Management describes it as a fee-based, capital-light business that should help return on assets over the long term. No figures are given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Satin Growth Alternatives has achieved the first close of its Category II AIF in a record time of 4.5 months after getting the license, with institutional and high net worth LPs being onboarded against a strong deal pipeline, and the first deployment has already been done."
+     },
+     {
+      "doc": "T3",
+      "quote": "SGAL has signed a strategic MOU with the State Bank of India for co-investment, which is a powerful validation of the model."
+     }
+    ],
+    "watch": "The size of the first close, the fee terms and any income are not disclosed."
+   },
+   {
+    "name": "Entry into Kerala",
+    "kind": "geography",
+    "what": "In June 2026 the company began microfinance operations in Kerala, a state where it had no presence before. This adds to its existing South India footprint. It is the same microfinance product in a new state.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No Kerala branch count or portfolio figure is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no Kerala portfolio, branch count or target to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In June, we commenced operations in Kerala, strengthening our South India presence alongside Tamil Nadu, Karnataka, Andhra Pradesh and Telangana"
+     }
+    ],
+    "watch": "This is a new state for an unsecured lender, and early credit performance there is not reported."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-17",
+    "kind": "acquisition",
+    "with": "QTrino Labs Private Limited",
+    "what": "Satin Technologies agreed to acquire up to 76.40% of QTrino in tranches. It held 51% initially and 68% by the latest call.",
+    "opens": "Post-quantum cybersecurity products for businesses and governments",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "This month, Satin Technologies acquired 51% stake in QTrino Labs, a deep tech cybersecurity company focused on post-quantum cryptography."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "State Bank of India",
+    "what": "Strategic co-investment MoU with the group's AIF subsidiary, Satin Growth Alternatives.",
+    "opens": "A large co-investor alongside the new rural MSME fund",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "SGAL has signed a strategic MOU with the State Bank of India for co-investment, which is a powerful validation of the model."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed public sector bank",
+    "what": "A ₹2,000 crore direct-assignment sanction limit, through that bank's first-ever digital direct assignment.",
+    "opens": "Funding and liquidity through loan sell-downs",
+    "value_cr": 2000,
+    "doc": "T2",
+    "quote": "We secured a INR2,000 crores direct assignment sanction limit from a public sector bank through its first-ever digital direct assignment."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Microfinance share is shifting from banks to NBFC-MFIs",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Bank's share of outstanding microfinance loans has fallen to 26.4% from 32.6% a year ago, while NBFC MFIs have risen to 43.7% from 38.9%."
+   },
+   {
+    "condition": "Industry guardrails (a cap of three lenders per borrower and ₹2 lakh exposure) have reduced over-indebtedness, and the sector is recovering",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "95% of industry exposure now sits with borrowers who have 3 or fewer active lenders. The guardrails have done what they were designed to do."
+   },
+   {
+    "condition": "Repo rate hikes are under way and about half of borrowings are floating-rate. Management says it can pass higher costs on to customers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, we have broadly 50% of the borrowings on floating rates, and there are different dates on which this gets revised both upward, downward."
+   },
+   {
+    "condition": "Drought in Karnataka and Maharashtra. The company's exposure is about 1% in each state.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We want to address concerns around Karnataka and Maharashtra, which have both been viewed as stress states this year, owing to the drought conditions."
+   },
+   {
+    "condition": "A proposed merchant discount rate (MDR) on UPI payments. About 25% of collections are cashless.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, I think for us the effect is not going to be significant."
+   }
+  ],
+  "summary": "Satin remains essentially a rural microfinance lender: about 80% of its ₹16,589 crore AUM is microfinance, and last-four-quarter sales were ₹3,348 crore. The one new thing of real size is Satin Finserv's MSME, green and equipment lending. Its AUM nearly tripled to ₹1,761 crore in a year, and MSME lending is now about 13% of group AUM. Management targets 30% non-microfinance AUM by 2030 at yields close to microfinance, so this line could plausibly reach 10–25% of sales. Earnings from it are still in an investment phase, with subsidiaries carrying fixed costs before they reach scale. Satin Technologies (HRMS, core banking and the 68%-owned QTrino cybersecurity business) and the ₹200 crore AIF run by Satin Growth Alternatives are genuinely new to the company but tiny, with no disclosed revenue. Both are fee-based and pitched as future boosters of return on assets. The Kerala entry in June 2026 extends the same product to a new state. Still unproven: credit quality through a full cycle for the fast-grown MSME book, the slipped core-banking go-live, and whether the technology and AIF businesses produce meaningful revenue at all.",
+  "nothing_new_because": null
+ }
+}

@@ -179,16 +179,16 @@ From the documents:
 - *call of 30 Oct 2026* — “So for the U.S., there is a general acceptance that most products will have a waiver on Phase III.”
 - *call of 4 Jul 2026* — “We are looking at business growth from new products primarily because you rightly pointed out pricing pressures are there in the US generic business.”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 30 Oct 2025 | MD & CEO: effective | Achin Gupta takes over from Umang Vohra (internal); Managing Director & Global Chief Executive Officer. end of term | 80 |
-| 23 Jul 2026 | CFO: effective | Dinesh Jain takes over from Ashish Adukia (internal); Global Chief Financial Officer and Key Managerial Personnel. moved to another role in the company or group | 25 |
+| 23 Jul 2026 | CFO: effective | Dinesh Jain takes over from Ashish Adukia (internal); Global Chief Financial Officer. moved to another role in the company or group | 25 |
 
 From the filings: “As part of the Company’s structured succession planning, Mr Achin Gupta (DIN: 09491674), Global Chief Operating Officer has been elevated and appointed as the Managing Director & Global Chief Executive Officer of the Company with effect from 1st April, 2026 for a term of 5 years up to 31st March, 2031, liable to retire by rotation.”
 

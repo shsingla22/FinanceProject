@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## FACT — Fertilisers and Chemicals Travancore Ltd.
 
@@ -8,8 +8,8 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chairman and Managing Director (Addl. Charge)** | S.C. Mudgerikar (retirement; last day 2026-01-01) | Anupam Misra (interim; internal; from 2026-01-05) | effective | 2026-01-01 |
-| **Chairman and Managing Director** | Anupam Misra (interim holder replaced; last day 2026-02-02) | S. Sakthimani (internal; from 2026-02-02) | effective | 2026-02-02 |
+| **Chairman and Managing Director (Addl. Charge)** | S.C. Mudgerikar (retirement; last day 2025-12-31) | Anupam Misra (interim; internal; from 2026-01-05) | effective | 2026-01-01 |
+| **Chairman and Managing Director** | Anupam Misra (interim holder replaced) | S. Sakthimani (internal; from 2026-02-02) | effective | 2026-02-02 |
 
 - **Why S.C. Mudgerikar is leaving, in the filing's words:** “Completion of tenure / Superannuation.”
 - In the documents: “Shri S.C. Mudgerikar, (DIN: 03498837), has ceased to be the Chairman and Managing Director (Addl. Charge) of the Company with effect from 01.01.2026, on completion of his tenure / superannuation.” — [2026-06-08 General Updates](https://nsearchives.nseindia.com/corporate/FACT_08062026212027_CS-RO-NSE-136-HCL.pdf) · [2026-01-05 Change in Director(s)](https://nsearchives.nseindia.com/corporate/FACT_05012026172240_8725_disclosure_of_assumption_of_CMD_charge.pdf) · [2026-01-01 Cessation](https://nsearchives.nseindia.com/corporate/FACT_01012026100305_cessation_of_CMD.pdf) · +1 more
@@ -20,27 +20,25 @@
 
 ### 2. Financials — the last three years
 
-| | Mar 2023 | Mar 2024 | Mar 2025 |
+| | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 6,198 | 5,051 | 4,051 |
-| Sales growth (%) | 40.1 | -18.5 | -19.8 |
-| Operating profit (₹ cr) | 755 | 358 | 95.0 |
-| Operating profit margin (%) | 12.2 | 7.1 | 2.3 |
-| PAT (₹ cr) | 613 | 128 | 41.0 |
-| PAT growth (%) | 77.2 | -79.1 | -68.0 |
-| PAT margin (%) | 9.9 | 2.5 | 1.0 |
-| EPS (₹) | 9.5 | 2.0 | 0.6 |
-| Cash from operations (₹ cr) | 638 | 280 | 140 |
-| Free cash flow (₹ cr) | 556 | 126 | -13.0 |
-| ROCE (%) | 17.0 | 9.0 | — |
-| ROE (%) | 48.1 | 9.4 | 3.0 |
-| Borrowings (₹ cr) | 1,842 | 1,810 | 1,805 |
-| Debt / equity (x) | 1.4 | 1.3 | 1.3 |
-| Working-capital days | -120 | -175 | -239 |
+| Sales (₹ cr) | 5,051 | 4,051 | 5,724 |
+| Sales growth (%) | -18.5 | -19.8 | 41.3 |
+| Operating profit (₹ cr) | 358 | 95.0 | 69.0 |
+| Operating profit margin (%) | 7.1 | 2.3 | 1.2 |
+| PAT (₹ cr) | 128 | 41.0 | -40.0 |
+| PAT growth (%) | -79.1 | -68.0 | -198 |
+| PAT margin (%) | 2.5 | 1.0 | -0.7 |
+| EPS (₹) | 2.0 | 0.6 | -0.6 |
+| Cash from operations (₹ cr) | 280 | 140 | — |
+| Free cash flow (₹ cr) | 126 | -13.0 | — |
+| ROCE (%) | 9.0 | — | — |
+| ROE (%) | 9.4 | 3.0 | -3.0 |
+| Borrowings (₹ cr) | 1,810 | 3,717 | 3,985 |
+| Debt / equity (x) | 1.3 | 2.7 | 3.0 |
+| Working-capital days | -175 | -239 | — |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/FACT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹912.45 on 2025-12-31 (the close before) → ₹783.75 on 2026-11-26: **-14.1%**; Nifty 500 +0.9% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -55,8 +53,8 @@ When they took the seat is not in the documents or annual reports on file, so no
 | PAT (₹ cr) | 976 | 41.0 | -47.0% a year over 5 years |
 | Operating profit margin (%) | 10.1 | 2.3 | -7.8 pts |
 | ROCE (%) | 40.0 | — | — |
-| ROE (%) | -199 | 3.0 | +201.8 pts |
-| Borrowings (₹ cr) | 1,821 | 1,805 | -16 |
+| ROE (%) | -198 | 3.0 | +201.4 pts |
+| Borrowings (₹ cr) | 1,821 | 3,717 | +1,896 |
 
 **Anupam Misra** — Chairman and Managing Director, in the seat since FY2026 per the filing.
 
@@ -66,13 +64,13 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 **Anupam Misra** — Chairman and Managing Director (Addl. Charge) (interim). from: internal; experience: 27+ years; qualifications: Bachelor of Engineering from IIT, Kharagpur and PGDM from IIM, Lucknow.
 
-The filing's own profile: “He is a General Management professional, with 27+ years’ experience in the area marketing/ International Trading with rich hands-on-experience in Industrial raw materials, Agro-Commodities, Engineering Goods and Projects in multi-commodity and multi-market B2B context. He joined FACT on 14th July 2020 as Director (Marketing). Prior to joining FACT, he was Director (Marketing) for four years at PEC Ltd, a PSU under the Ministry of Commerce and Industry. He was previously working as General Manager (Marketing) at STC of India Ltd., New Delhi.”
+The filing's own profile: “Shri. Anupam Misra, Bachelor of Engineering from IIT, Kharagpur and PGDM from IIM, Lucknow. He is a General Management professional, with 27+ years' experience in the area marketing/ International Trading with rich hands-on-experience in Industrial raw materials, Agro-Commodities, Engineering Goods and Projects in multi-commodity and multi-market B2B context. He joined FACT on 14th July 2020 as Director (Marketing). Prior to joining FACT, he was Director (Marketing) for four years at PEC Ltd, a PSU under the Ministry of Commerce and Industry. He was previously working as General Manager (Marketing) at STC of India Ltd., New Delhi.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
 | Director (Marketing) | The Fertilisers and Chemicals Travancore Limited (FACT) | 2020 | — |
-| Director (Marketing) | PEC Ltd | — | — |
-| General Manager (Marketing) | STC of India Ltd., New Delhi | — | — |
+| Director (Marketing) | PEC Ltd | — | 2020 |
+| General Manager (Marketing) | STC of India Ltd. | — | — |
 
 **S. Sakthimani** — Chairman and Managing Director. from: internal; qualifications: Metallurgical Engineer and a qualified Cost and Management Accountant and Company Secretary.
 

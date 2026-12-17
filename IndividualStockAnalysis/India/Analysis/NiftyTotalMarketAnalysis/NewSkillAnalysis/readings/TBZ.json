@@ -1,0 +1,559 @@
+{
+ "symbol": "TBZ",
+ "stamp": "bdf1b65356bc605b4ed48cba1d499d54",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:31:55",
+ "usage": {
+  "input": 43551,
+  "output": 5361,
+  "seconds": 42
+ },
+ "cost_usd": 0.281424,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3437.0,
+   "sales_prev_ttm_cr": 2769.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 705.0,
+   "sales_growth_latest_quarter": 0.024709302325581328,
+   "opm_pct": 7.0,
+   "industry": "Gems, Jewellery And Watches",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 890
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-05-28",
+    "title": "Investor presentation",
+    "doc_id": "106645744",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-01-21",
+    "title": "Investor presentation",
+    "doc_id": "106503648",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Tribhovandas Bhimji Zaveri Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106444919",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444931",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Intimation about winning award by Mr. Shrikant Zaveri, CMD of the Company in the award function of Retail Jeweller MD & CEO Awards 2026'.",
+    "doc_id": "106492947",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on January 20, 2026.",
+    "doc_id": "106502228",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Tribhovandas Bhimji Zaveri Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106502235",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Resignation — Resignation of Ms. Shikha Khurana as Head - Human Resources of the company w.e.f. March 04, 2026.",
+    "doc_id": "106549699",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Appointment — Appointment of Ms. Sailaja M as Head - Human Resources of the company w.e.f. March 06, 2026.",
+    "doc_id": "106551535",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Tribhovandas Bhimji Zaveri Limited has submitted to the Exchange, the Financial Results for the period ended March 31, 2026.",
+    "doc_id": "106643654",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106689224",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106689486",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Tribhovandas Bhimji Zaveri Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736795",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 11, 2026.",
+    "doc_id": "106736847",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106736950",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates - Communication sent to Shareholders as per Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106743998",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "General Updates — submission of newspaper advertisement (Post) of Notice to the Shareholders",
+    "doc_id": "106746097",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates - Communication to Shareholders on deduction of tax at source on Dividend",
+    "doc_id": "106748285",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Disclosure of material issue — Tribhovandas Bhimji Zaveri Limited has informed regarding Disclosure under regulation 30 and 30A of SEBI (LODR), Regulations, 2015",
+    "doc_id": "106762561",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Press Release — a press release dated August 31, 2026, titled \"Press Release \".",
+    "doc_id": "106762635",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Receipt of Public Announcement in relation to Open Offer'.",
+    "doc_id": "106763242",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Public Announcement-Open Offer — Axis Capital Limited (Manager to the Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Tribhovandas Bhimji Zaveri Limited under Regulations 3(1), 3(2) and 4 read with Regulations 13(1), 13(2), 13(2A), 14 and 15(1) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 and sub",
+    "doc_id": "106763298",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Detailed Public Statement - Open Offer",
+    "doc_id": "106773341",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Axis Capital Limited (Manager to the Offer) has submitted to the Exchange a Detailed public statement dated September 4, 2026 (the Detailed Public Statement ) in relation to the open offer to the Public Shareholders (as defined in the Public Announcement) of Tribhovandas Bhimji Zaveri Limited ( Open Offer ).",
+    "doc_id": "106773429",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Summary Proceedings of the Annual General Meeting",
+    "doc_id": "106776414",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Receipt of Draft Letter of Offer in relation to Open Offer",
+    "doc_id": "106781081",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — the receipt of approval from Competition Commission of India",
+    "doc_id": "106816467",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Tribhovandas Bhimji Zaveri Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830271",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 27, 2026.",
+    "doc_id": "106830362",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 30, 2026.",
+    "doc_id": "106836318",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Reclassification in accordance with Regulation 31A(10) of the Listing Regulations'.",
+    "doc_id": "106836402",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Disclosure under regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106836477",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106836493",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr Govindarajulu Rajendran Ananthapadmanabhan as Managing Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836541",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Appointment of Mr Govindarajulu Rajendran Radhakrishnan as Managing Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836542",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation — Resignation of Mr Shrikant Gopaldas Zaveri as Managing Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836543",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation — Resignation of Ms Ms. Binaisha Shrikant Zaveri as Executive Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836544",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Resignation — Resignation of Raashi Shrikant Zaveri as Executive Director of the company w.e.f. October 30, 2026.",
+    "doc_id": "106836545",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106838160",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Disclosure under regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106844953",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 20, 2026.",
+    "doc_id": "106867256",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Appointment — Appointment of Mr R Vijayaraghavan as Executive Director of the company w.e.f. November 20, 2026.",
+    "doc_id": "106867263",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Appointment — Appointment of Mr Kumar Kandaswami as Non- Executive Independent Director of the company w.e.f. November 20, 2026.",
+    "doc_id": "106867264",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Receipt of Letter of Offer in relation to Open Offer",
+    "doc_id": "106876056",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — Axis Capital Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "doc_id": "106876513",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — the newspaper publication regarding reasoned recommendations of the Committee of Independent Directors",
+    "doc_id": "106882406",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — Axis Capital Ltd has submitted to the Exchange a copy of Pre-offer Advertisement in accordance with Regulation 18(7)of the SEBI (SAST) Regulations, 2011, and subsequent amendments thereto, and corrigendum to the detailed public statement with respect to the open offer, for the attention of the public shareholders of the company.",
+    "doc_id": "106883824",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tribhovandas Bhimji Zaveri (TBZ – The Original) is a Mumbai-based jewellery retailer, in business since 1864. It sells gold, diamond and other precious-gemstone jewellery to Indian consumers through 37 stores covering about 1,00,000+ sq ft in 28 cities and 13 states. The company says about 65% of its sales are wedding and occasion purchases. Gold jewellery making is outsourced to a network of 150+ vendors, while diamond jewellery is made at its own facility in Kandivali, Mumbai. FY26 standalone revenue was ₹32,029.53 million (about ₹3,203 crore), up 22.23%, and PAT was ₹2,004.92 million (about ₹200 crore). The documents give no split of sales by segment or product.",
+  "new": [
+   {
+    "name": "Change of control: GRT Jewellers acquires 74.12% from the Zaveri promoters",
+    "kind": "acquisition",
+    "what": "On 31 August 2026 the Zaveri promoter family agreed to sell 4,94,59,775 shares (74.12% of the company) to GRT Jewellers (India) Private Limited. This triggered a mandatory open offer to public shareholders. The Competition Commission of India approved the deal in October 2026, and the share transfer to GRT was disclosed on 4 November 2026. GRT nominees became Managing Directors on 30 October 2026, the Zaveri family members resigned, and the open offer's letter of offer was issued on 1 December 2026. This is the single largest change at the company: a new controlling owner from the same industry, and a new management.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Share purchase agreement dated August 31, 2026; shares transferred around October 30 – November 4, 2026; open offer under way in December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filings give no deal price, no open-offer price and no stated synergies or plans for the business under GRT.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a change of ownership, not a revenue line. The documents state no plan, target or synergy from which its effect on sales could be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "pursuant to which the Sellers have agreed to sell to the Acquirer 4,94,59,775 equity shares held by the Sellers (in aggregate) in the Company, constituting 74.12% of the total issued and paid-up equity share capital of the Company"
+     },
+     {
+      "doc": "F025",
+      "quote": "has received the approval of the Competition Commission of India with respect to GRT’s proposed acquisition of majority stake in Tribhovandas Bhimji Zaveri Limited"
+     },
+     {
+      "doc": "F032",
+      "quote": "Appointment of Mr Govindarajulu Rajendran Ananthapadmanabhan as Managing Director of the company w.e.f. October 30, 2026."
+     }
+    ],
+    "watch": "The documents say nothing about what GRT intends for the TBZ brand, its stores, its sourcing or its listing, so any benefit to sales or margins is unproven."
+   },
+   {
+    "name": "Dohra detachable jewellery collection",
+    "kind": "product",
+    "what": "Dohra is a detachable, multi-use jewellery concept launched in November 2025. In December 2025 the company extended it into a bridal line, 'Dohra – Detachable Bridal Jewellery'. The company presents it as product-led differentiation meant to widen the occasions a piece can be worn for and to strengthen value perception. The documents give no sales figure for it.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "November 2025 (collection launch); December 2025 (bridal version)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or share of sales for Dohra. It is one of the 8–10 new jewellery lines the company says it launches each year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "As the festive season closed, TBZ pivoted to a new collection launch, “Dohra”, positioned as a detachable, multi-use jewellery concept designed to extend usage occasions and strengthen value perception."
+     }
+    ],
+    "watch": "This looks like a routine design refresh, and there is no evidence that it moves overall sales."
+   },
+   {
+    "name": "Expanded in-house diamond jewellery facility",
+    "kind": "capacity",
+    "what": "The company lists among its recent milestones an expansion of its diamond jewellery facility from about 6,000 sq ft to about 24,000 sq ft. It says in-house diamond manufacturing gives exclusive designs, lower costs and higher margins. This is more capacity for something the company already does.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Shown in the milestone timeline around 2024–2025; the documents do not give an exact date",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex figure and no diamond share of sales are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state the diamond share of sales or the output of the expanded facility.",
+    "earnings_effect": "The company says in-house diamond manufacturing gives lower costs and higher margins. FY26 gross margin rose 381 bps to 17.47%, which it attributes partly to a favourable product mix.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "In-house diamond jewellery manufacturing leading to exclusive designs, lower costs, and higher margins"
+     }
+    ],
+    "watch": "The documents do not link the margin gain to the larger facility in any figure."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-31",
+    "kind": "acquisition",
+    "with": "GRT Jewellers (India) Private Limited",
+    "what": "GRT agreed to buy 74.12% of the company from the Zaveri promoter group, made an open offer to public shareholders, and completed the purchase of the 74.12% stake.",
+    "opens": "A new controlling shareholder from the same jewellery business, with new Managing Directors. The documents state no business plans.",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "in relation to the purchase of an aggregate of 4,94,59,775 equity shares of the Company representing 74.12% of the total paid-up equity share capital of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising gold prices strain the company's gold-lease financing, because leased gold is marked to market daily and higher prices force the company to top up its bank guarantees.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Sharp increase in gold prices: Gold lease is marked to market on a daily basis. So, any increase in gold price will cause TBZ to top up its bank guarantee."
+   },
+   {
+    "condition": "Demand was strong through FY26, and gross margin widened on better realisations and product mix.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "For FY26, revenue stood at ₹32,029.53 million, reflecting 22.23% growth over the previous fiscal year, underscoring sustained demand momentum and strong execution across the retail network."
+   },
+   {
+    "condition": "The Indian jewellery market is growing, according to third-party data the company cites.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "The market was valued at $78.50 billion in 2021 and is expected to reach $119.80 billion by 2027, with a CAGR of 8.34%."
+   }
+  ],
+  "summary": "The genuinely new thing at TBZ is its change of control. GRT Jewellers agreed on 31 August 2026 to buy the Zaveri family's 74.12% stake, received Competition Commission approval in October, and completed the purchase by early November 2026. GRT nominees replaced the Zaveri family as Managing Directors, and the open offer to public shareholders was under way in December 2026. The documents give no price, plan or synergy for the new owner, so its effect on sales and earnings cannot be sized from them. Everything else is ordinary business: new stores in Ahmedabad and Hyderabad, the Dohra detachable collection, and an expanded diamond facility, none with a revenue figure. FY26 was strong, with revenue up 22% to about ₹3,203 crore, EBITDA margin at 11.18% and PAT nearly tripled to about ₹200 crore. The latest quarter supplied, however, shows sales up only 2.5% to ₹705 crore at a 7% operating margin, and no document explains that slowdown. Whether new ownership changes the trajectory is entirely unproven.",
+  "nothing_new_because": null
+ }
+}

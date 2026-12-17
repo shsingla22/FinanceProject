@@ -1,0 +1,920 @@
+{
+ "symbol": "TATAELXSI",
+ "stamp": "d79baf83df4b70c39d0ef5f100f09626",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:20:59",
+ "usage": {
+  "input": 105389,
+  "output": 20296,
+  "seconds": 158
+ },
+ "cost_usd": 0.8274760000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4024.0,
+   "sales_prev_ttm_cr": 3657.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1056.0,
+   "sales_growth_latest_quarter": 0.15032679738562083,
+   "opm_pct": 22.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 375
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821888",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106701587",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599746",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106502040",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-13",
+    "title": "Investor presentation",
+    "doc_id": "106816186",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-14",
+    "title": "Investor presentation",
+    "doc_id": "106697502",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Tata Elxsi s xG-Force Lab and Druid Software Expand the Enterprise 5G Ecosystem\".",
+    "doc_id": "106455852",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Tata Elxsi, University of Illinois Urbana-Champaign, and OSF HealthCare Partner to Transform Rural Healthcare Access in the United States \".",
+    "doc_id": "106459080",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'This is to inform that the Company has allotted 1,471 equity shares on December 03, 2025, pursuant to the exercise of performance stock options by the eligible employees, under Tata Elxsi Limited Performance Stock Option Plan 2023'.",
+    "doc_id": "106460084",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Tata Elxsi Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106496357",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Tata Elxsi delivers healthy growth in Q3 FY 26 \".",
+    "doc_id": "106496371",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'The Board of Directors at its Meeting held today i.e. January 13, 2026, has allotted 543 equity shares, pursuant to the exercise of performance stock options by the eligible employees, under Tata Elxsi Limited Performance Stock Option Plan 2023'.",
+    "doc_id": "106496426",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Allotment of Equity Shares'.",
+    "doc_id": "106545736",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"Tata Elxsi Launches DevStudio.ai, a Multi-Agent, ASPICE-Aligned GenAI Platform to Accelerate Automotive Software Engineering\".",
+    "doc_id": "106550458",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'Disclosure under Regulation 30 Of SEBI LODR Regulations'.",
+    "doc_id": "106551614",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"Tata Elxsi Announces the Launch of a Global Offshore Development Center (ODC) for Terumo Corporation\".",
+    "doc_id": "106561448",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Outcome of Board Meeting — Tata Elxsi Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106595852",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Tata Elxsi operating revenue at Rs. 993.8 Cr, registers healthy growth of 4.2% QoQ\".",
+    "doc_id": "106595863",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Allotment of Equity Shares'.",
+    "doc_id": "106595979",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"JSW Motors and Tata Elxsi Form Strategic Partnership to Power Next-generation Connected & Software-Defined Mobility in India\".",
+    "doc_id": "106599391",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106600651",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106600654",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106616078",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Please find enclosed specimen of the e-mail communication sent to the shareholders whose email addresses are registered, relating to the deduction of applicable tax at source from dividend to be paid to shareholders by the Company during the financial year 2026-27.",
+    "doc_id": "106630182",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Please find enclosed the Press Release dated May 26, 2026, titled Tata Elxsi Launches ViTel , a Material Intelligence Solution for Med-Tech Powered by Viridium AI .\".",
+    "doc_id": "106641407",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Please find enclosed the Press Release dated May 27, 2026, titled Tata Elxsi Launches AnaTel , an AI-Native Software Development Platform for Healthcare and Med-Tech Powered by OpenAna .\".",
+    "doc_id": "106643488",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 Authorization of Key Managerial Personnel to Determine Materiality of Events or Information'.",
+    "doc_id": "106648828",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Intimation of the 37th Annual General Meeting and Record Date for payment of Dividend'.",
+    "doc_id": "106651115",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106651240",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — ' Announcement Under Regulation 30 - Letter Sent To Shareholders Of The Company'.",
+    "doc_id": "106651440",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Intimation letter sent to the Shareholders holding shares in physical form regarding furnishing of their PAN, KYC, Nomination and Bank details as per the SEBI Master Circular dated February 06, 2026.'.",
+    "doc_id": "106664707",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Press Release — a press release dated Jun 24, 2026, titled \"Tata Elxsi and Sky Mark a Major Milestone in AI-led Autonomous Network Transformation with NEURON.\".",
+    "doc_id": "106672487",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI LODR Regulations, 2015'.",
+    "doc_id": "106679798",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Allotment of Equity Shares'.",
+    "doc_id": "106683314",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Tata Elxsi Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106697464",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Press Release — a press release dated July 14, 2026, titled \"Tata Elxsi delivers steady growth at 2.8% QoQ and 14.5% YoY in Q1 FY27\".",
+    "doc_id": "106697478",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106703387",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"SCTIMST and Tata Elxsi Forge Strategic Partnership to Accelerate Healthcare Innovation and Medical Technology Development\".",
+    "doc_id": "106711506",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Allotment of Equity Shares'.",
+    "doc_id": "106762577",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Tata Elxsi and Sarla Aviation Partner to Accelerate Development of Shunya, India s First Indigenous eVTOL Aircraft.\".",
+    "doc_id": "106763779",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Tata Elxsi Invests in KAVIA AI to Scale AI-Driven Software Engineering for Products and Enterprises\".",
+    "doc_id": "106777520",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Tata Elxsi Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106816115",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — appointment of Statutory Auditors of the Company.",
+    "doc_id": "106816160",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Tata Elxsi delivers healthy revenue growth of 3.4% QoQ and 15% YoY in Q2 FY 27\".",
+    "doc_id": "106816175",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Allotment of equty shares'.",
+    "doc_id": "106816210",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'the Allotment of 1,187 equity shares pursuant to exercise of stock options.",
+    "doc_id": "106874271",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"beIN Media Group Extends Partnership with Tata Elxsi\".",
+    "doc_id": "106883536",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Philips, Tata Elxsi, and Tata AutoComp (TACO) sign MoU to explore local manufacturing of diagnostic imaging systems in India\".",
+    "doc_id": "106887243",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Elxsi sells design and engineering services: product design, embedded and application software, validation and digital engineering. Its customers are automotive and other transport makers, media and telecom operators, broadcasters and device makers, and medical-technology companies. In Q2 FY27 (quarter to September 2026), Software Development & Services made up 97.0% of operating revenue and System Integration & Support 3.0%. Within Software Development & Services, Transportation was 55.3%, Media & Communications 33.6%, Healthcare & Life Sciences 9.3% and 'Others' 1.8%. Carmakers (OEMs) supplied 78% of automotive revenue in Q1 FY27, and about three-quarters of revenue is delivered offshore from India. Quarterly revenue reached ₹1,055.7 crore with a 21.9% EBITDA margin.",
+  "new": [
+   {
+    "name": "Non-car transport adjacencies (off-road, construction equipment, rail)",
+    "kind": "business_line",
+    "what": "Beyond passenger cars and commercial vehicles, the company is building engineering work for off-highway and farm equipment, construction equipment, rail signalling (KAVACH with NOVA) and aerospace. It won a US construction-equipment autonomy deal in Q1 FY27. In January 2026 management said these segments were about 7.5-8% of transportation revenue, against a target of 20%. Their growth is reported inside the transportation vertical, not separately.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Entered in recent years; on 13 January 2026 management said it was about 7.5-8% of transportation revenue and still tracking a 20% target.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are still tracking that 20% (of transportation revenue, over 'the next couple of years or 3 years')",
+     "market": null
+    },
+    "numbers_note": "The 7.5-8% is a share of transportation revenue, not of total sales, and was stated in January 2026. Management said in July 2026 it hoped to disclose adjacency revenue by the end of FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Transportation is 55.3% of Software Development & Services, which is 97% of revenue, or about 53.6% of total sales. At 7.5-8% of that, the adjacencies are about 4% of sales today. Reaching the 20% target would put them at roughly 10.7% of sales, so the band assumes partial progress towards the target.",
+    "earnings_effect": "Not stated specifically. Management said newly won deals are 'reasonably flat' on margin rather than improving over time. It also said Indian defence work would need tweaks to its business model because of receivables.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Yes, we are still tracking that 20%. So I think today, we are about 7.5-8 % is where we are today."
+     },
+     {
+      "doc": "P2",
+      "quote": "Our Transportation business reported a growth of 13.3% YoY, driven by accelerated OEM engagements and strategic wins in the off-road and aerospace segments."
+     },
+     {
+      "doc": "T1",
+      "quote": "If you look at aerospace and defense and offroad, you will see that growth is baked into the automotive growth that we're showing."
+     }
+    ],
+    "watch": "The company has not disclosed revenue for these segments, and management itself called the market smaller than automotive, so progress towards 20% cannot yet be checked."
+   },
+   {
+    "name": "Aerospace and defence engineering",
+    "kind": "business_line",
+    "what": "The company is building an aerospace and defence practice, a new end-market for it. Work so far:\n- Q1 FY27: a certification deal for safety-critical embedded aerospace systems with a US aerospace systems provider.\n- Q2 FY27: a test-rig and validation contract with a global aerospace supplier.\n- September 2026: a collaboration with Sarla Aviation on India's first indigenous eVTOL (electric vertical take-off and landing) aircraft.\n- Bids with Indian defence organisations such as HAL and the Aeronautical Development Agency.\nManagement says the business grew smartly in Q2 FY27 but on too small a base to report.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Named as a focus vertical in FY26 calls; first disclosed aerospace deal wins came in Q1 FY27 (July 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So I think till we reach a size, I think we will continue to invest there.",
+     "market": null
+    },
+    "numbers_note": "Management declined to give a growth figure because of the small base.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for aerospace on its own; it sits inside the transportation adjacencies discussed above.",
+    "earnings_effect": "Investment phase. Management says these deals take at least two to three quarters to ramp up. In January 2026 it flagged receivables issues and ITAR compliance requirements in defence work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the aerospace segment, we continued to see business traction, albeit on a small base."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the aerospace business, the volumes are still small, and I think it showed a smart growth, but I think it's too early to report it because it'll be misleading if I say we grew x percentage, because the growth is over a very small base, right?"
+     },
+     {
+      "doc": "F034",
+      "quote": "Tata Elxsi and Sarla Aviation Partner to Accelerate Development of Shunya, India’s First Indigenous eVTOL Aircraft"
+     }
+    ],
+    "watch": "Commercial scale is unproven, and Indian defence contracts bring long cycles and slow payments."
+   },
+   {
+    "name": "Battery energy storage, smart manufacturing and other incubated verticals",
+    "kind": "business_line",
+    "what": "The company has incubated battery energy storage systems and smart manufacturing (industrial IoT and manufacturing execution systems) as new areas. It showed its Mobius+ battery lifecycle platform and TETHER smart-manufacturing platform at MoGEN Expo 2026. These areas are reported in the 'Others' part of Software Development & Services. That line was 1.8% of the segment in Q2 FY27 and grew 74.2% year on year in constant currency (i.e. excluding exchange-rate effects).",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Announced as focus areas on the 21 April 2026 call; described as incubated, with initial customers in manufacturing.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 1.8,
+     "growth_pct": 74.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the coming financial year, we hope that that will be a reasonably sized vertical for us",
+     "market": null
+    },
+    "numbers_note": "The 1.8% and 74.2% (constant-currency year on year, Q2 FY27) are for the whole 'Others' line of Software Development & Services, not for battery storage alone. That line fell 10.2% quarter on quarter.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "'Others' is about 1.8% of Software Development & Services and grew 74.2% year on year. If growth near that pace continued, it would pass 2% of sales, but no target figure is given.",
+    "earnings_effect": "Management says it avoids low-margin business in these incubations ('we don't want to do low-margin business'). No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So that is something we have incubated, and I think the coming financial year, we hope that that will be a reasonably sized vertical for us."
+     },
+     {
+      "doc": "T1",
+      "quote": "All that is reflected in the others part of our SDS."
+     },
+     {
+      "doc": "T1",
+      "quote": "On one hand, it's just about 2%. But if you look at it on a year-on-year basis, you'll find that it's grown 60%, 70%, right?"
+     }
+    ],
+    "watch": "Revenue is tiny and volatile from quarter to quarter, and management is not yet calling these out as verticals."
+   },
+   {
+    "name": "AI-native engineering platforms (DevStudio.ai, ViTel, AnaTel, NEURON)",
+    "kind": "product",
+    "what": "The company has launched a set of AI platforms:\n- DevStudio.ai (March 2026): a multi-agent tool for automotive software engineering.\n- ViTel (May 2026): a material-intelligence platform for medtech, built with Viridium AI.\n- AnaTel (May 2026): an AI-native development platform for regulated healthcare software, built with OpenAna.\n- NEURON: a network-automation platform now deployed at Sky.\nViTel has a first customer deal with a global medtech company. Management says the platforms mainly help it win work rather than change billing rates today.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "DevStudio.ai launched March 2026; ViTel and AnaTel launched May 2026; Sky NEURON milestone June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No platform revenue is disclosed. Management describes adoption as 'thoughtful and calibrated' and the benefit as a halo on win rates.",
+    "earnings_effect": "Investment phase. Spending on AI tools and infrastructure was part of a 220-230 basis-point margin hit in Q1 FY27 (one basis point = 0.01 percentage point). Management says the platforms improve win ratios.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Tata Elxsi Launches DevStudio.ai, a Multi-Agent, ASPICE-Aligned GenAI Platform to Accelerate Automotive Software Engineering"
+     },
+     {
+      "doc": "T2",
+      "quote": "Our AI-led material intelligence platform ViTel also inked a strategic deal with a global medtech company."
+     },
+     {
+      "doc": "T2",
+      "quote": "Traction is fantastic. Reception is fantastic. Adoption, we believe will be thoughtful and calibrated simply because customers are not going to jump on the first platform they see."
+     }
+    ],
+    "watch": "There is no evidence yet that the platforms produce separately meaningful revenue."
+   },
+   {
+    "name": "GenAI-led service engagements",
+    "kind": "product",
+    "what": "The company is winning engagements where generative AI is the core of the work. Examples:\n- A GenAI virtual assistant for a US global technology leader.\n- A GenAI knowledge-graph platform for a US media leader.\n- A GenAI-powered AdTech transformation and managed-services deal.\nManagement attributed part of Media & Communications' 3.4% quarter-on-quarter growth in Q2 FY27 to AI-led deal wins.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Deal wins disclosed in Q1 FY27 (July 2026) and Q2 FY27 (October 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or deal values are given for AI engagements.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This growth was driven by sustained ramp-ups across key engagements and AI-led deal wins."
+     },
+     {
+      "doc": "P1",
+      "quote": "Tata Elxsi has been selected as a strategic AI partner by a US headquartered global technology leader for development and training of a GenAI based virtual assistant focused on multilingual intelligence and global-scale digital experiences."
+     }
+    ],
+    "watch": "Management also says enterprise AI budgets are taking money from engineering R&D budgets, which could offset these gains."
+   },
+   {
+    "name": "Large multi-year consolidation and managed-services deals",
+    "kind": "order",
+    "what": "Historically the company focused on new-product engineering rather than taking over customers' existing engineering. It has now won large consolidation and cost-takeout deals, chiefly in media and telecom, including taking over all legacy-product engineering for one customer. Management cites deal sizes of $50-100 million. These ramp-ups drove Media & Communications growth of 22.2% year on year in rupee terms in Q1 FY27 and 10.9% in constant currency in Q2 FY27. Management says these multi-year deals reduce the revenue leakage that comes from projects ending.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Large deals won during FY26, ramping up from Q3-Q4 FY26 onward.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The $50-100 million figures are general deal sizes the company says it can now win (about ₹425-850 crore at 85 per US$), not specific disclosed contracts. The Media & Communications vertical as a whole was 33.6% of Software Development & Services in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order book or contract values are disclosed, so this business cannot be separated from the Media & Communications vertical.",
+    "earnings_effect": "Lower margin at first. These deals carry transition and 'bubble' costs in their first quarters; Q1 FY27 took about 150 basis points of one-off costs, partly from transitions. Management says new deals stay 'reasonably flat' on margin rather than improving over time.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We've always been about do the new and less about consolidate."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think is the biggest single factor that you are able to go there and win $100 million deals that you are able to go there and win $50 million deals."
+     },
+     {
+      "doc": "P2",
+      "quote": "In Media & Communications, we delivered another strong quarter, growing 22.2% YoY through continued ramp-up of key engagements and expanded programs with global operators, broadcasters and device OEMs."
+     }
+    ],
+    "watch": "Consolidation work is lower-margin, and media-industry mergers can also remove the need for outside vendors."
+   },
+   {
+    "name": "Medical imaging manufacturing MoU with Philips and Tata AutoComp",
+    "kind": "partnership",
+    "what": "On 15 December 2026 the company signed an MoU with Philips and Tata AutoComp to explore local manufacturing of diagnostic imaging systems in India. Only the press-release title is in the documents, so Tata Elxsi's role is not described. Manufacturing would be a departure from its services model.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2026-12-15",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an MoU to 'explore', with no stated value or scope.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F042",
+      "quote": "Philips, Tata Elxsi, and Tata AutoComp (TACO) sign MoU to explore local manufacturing of diagnostic imaging systems in India"
+     }
+    ],
+    "watch": "It is only an exploratory MoU, and Tata Elxsi's role and economics are unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-21",
+    "what": "Multi-year large deal for the customer's portfolio of video and broadband products",
+    "customer": "A world-leading device OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In the quarter, we also won a multi-year large deal from a world-leading device OEM for its portfolio of video and broadband products."
+   },
+   {
+    "date": "2026-10-13",
+    "what": "Multi-year programme to develop, migrate and operate a cloud-based telematics and connected-vehicle ecosystem",
+    "customer": "Asian auto OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Tata Elxsi has been chosen by a leading OEM to develop, migrate and operate a next-generation cloud-based telematics and connected vehicle ecosystem."
+   },
+   {
+    "date": "2026-07-14",
+    "what": "GenAI-powered transformation and managed-services deal for an AdTech ecosystem",
+    "customer": "Global media and entertainment conglomerate",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Tata Elxsi won a strategic Gen AI powered transformation and managed services deal for a large-scale AdTech ecosystem, delivering end-to-end application support and phased modernization of legacy systems."
+   },
+   {
+    "date": "2026-10-13",
+    "what": "Full redesign of a next-generation home dialysis system",
+    "customer": "Global renal care leader",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Tata Elxsi has been chosen by a global leader in renal care to fully redesign a next-generation home dialysis system."
+   },
+   {
+    "date": "2026-10-13",
+    "what": "Test rigs and system validation for a commercial aircraft system",
+    "customer": "Global aerospace supplier",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Tata Elxsi has been selected by a global Aerospace supplier to design, develop and supply specialized test rigs and system validation services for a complex commercial aircraft system."
+   },
+   {
+    "date": "2026-10-13",
+    "what": "GenAI-based multilingual virtual assistant",
+    "customer": "US-headquartered global technology leader",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Tata Elxsi has been selected as a strategic AI partner by a US headquartered global technology leader for development and training of a GenAI based virtual assistant focused on multilingual intelligence and global-scale digital experiences."
+   },
+   {
+    "date": "2026-10-13",
+    "what": "GenAI enterprise knowledge-graph platform",
+    "customer": "Global US-headquartered media and entertainment leader",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Tata Elxsi has been selected to implement a Gen AI powered enterprise Knowledge Graph platform to unify audience, content, and business data, enabling advanced analytics, AI-driven personalization, and monetization opportunities at scale for a global US headquartered Media and Entertainment leader."
+   },
+   {
+    "date": "2026-07-14",
+    "what": "Connected-mobility roadmap for a next-generation vehicle platform",
+    "customer": "Leading Japanese auto OEM",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Tata Elxsi secured a strategic engagement with a leading Japanese auto OEM to define the connected mobility roadmap for its next-generation vehicle platform."
+   },
+   {
+    "date": "2026-07-14",
+    "what": "Edge-AI automated flagger system for road construction",
+    "customer": "US construction equipment leader",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Tata Elxsi has secured a strategic engagement with a US headquartered construction equipment leader, to develop a next-generation automated flagger system, leveraging advanced edge AI based perception and autonomy technologies to enhance safety and operational efficiency."
+   },
+   {
+    "date": "2026-07-14",
+    "what": "Certification enablement for a safety-critical aerospace embedded platform",
+    "customer": "US-based aerospace systems provider",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Tata Elxsi won a strategic deal for a mission-critical embedded platform for safety-critical aerospace systems, focused on advancing certification for next-generation technology and processor architectures."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-01",
+    "kind": "partnership",
+    "with": "Sarla Aviation",
+    "what": "Support for development of the Shunya eVTOL aircraft",
+    "opens": "Advanced air mobility and aerospace programmes in India",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "Tata Elxsi and Sarla Aviation Partner to Accelerate Development of Shunya, India’s First Indigenous eVTOL Aircraft"
+   },
+   {
+    "date": "2026-09-10",
+    "kind": "technology_tie_up",
+    "with": "KAVIA AI",
+    "what": "Strategic investment in a Silicon Valley AI software-engineering platform company",
+    "opens": "AI-driven software modernisation for enterprises",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "Tata Elxsi Invests in KAVIA AI to Scale AI-Driven Software Engineering for Products and Enterprises"
+   },
+   {
+    "date": "2026-04-24",
+    "kind": "partnership",
+    "with": "JSW Motors",
+    "what": "JNEXT technology centre in Pune for software-defined vehicles",
+    "opens": "A new Indian new-energy vehicle OEM customer",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "JSW Motors and Tata Elxsi Form Strategic Partnership to Power Next-generation Connected & Software-Defined Mobility in India"
+   },
+   {
+    "date": "2026-12-15",
+    "kind": "mou",
+    "with": "Philips and Tata AutoComp (TACO)",
+    "what": "Explore local manufacturing of diagnostic imaging systems",
+    "opens": "Possible role in medical-device manufacturing in India",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Philips, Tata Elxsi, and Tata AutoComp (TACO) sign MoU to explore local manufacturing of diagnostic imaging systems in India"
+   },
+   {
+    "date": "2026-05-26",
+    "kind": "technology_tie_up",
+    "with": "Viridium AI",
+    "what": "Co-developed ViTel material-intelligence platform",
+    "opens": "AI compliance and material-risk products for medtech",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Tata Elxsi Launches ViTel™, a Material Intelligence Solution for Med-Tech Powered by Viridium AI"
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "technology_tie_up",
+    "with": "OpenAna",
+    "what": "Co-developed AnaTel AI-native software development platform",
+    "opens": "AI engineering platform for regulated healthcare software",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "Tata Elxsi Launches AnaTel™, an AI-Native Software Development Platform for Healthcare and Med-Tech Powered by OpenAna"
+   },
+   {
+    "date": "2026-06-24",
+    "kind": "partnership",
+    "with": "Sky",
+    "what": "NEURON platform deployment for autonomous network operations",
+    "opens": "Platform-led telecom network automation",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "Tata Elxsi and Sky Mark a Major Milestone in AI-led Autonomous Network Transformation with NEURON"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "partnership",
+    "with": "SCTIMST",
+    "what": "Strategic partnership on healthcare innovation and medical technology development",
+    "opens": "Medical technology development in India",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "SCTIMST and Tata Elxsi Forge Strategic Partnership to Accelerate Healthcare Innovation and Medical Technology Development"
+   },
+   {
+    "date": "2026-03-19",
+    "kind": "partnership",
+    "with": "Terumo Corporation",
+    "what": "Global offshore development centre for cardiac and vascular solutions",
+    "opens": "A new Japanese medtech customer, diversifying healthcare away from the US",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Tata Elxsi Announces the Launch of a Global Offshore Development Center (ODC) for Terumo Corporation"
+   },
+   {
+    "date": "2026-10-13",
+    "kind": "partnership",
+    "with": "Startup Autobahn India (Mercedes-Benz R&D India)",
+    "what": "Foundation membership of an automotive open-innovation programme",
+    "opens": "Access to automotive startups and OEMs",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Tata Elxsi is delighted to join Autobahn India as a foundation member along with select global OEMs and Tier 1 suppliers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "European carmakers are delaying decisions on large engineering deals, and Europe remains the largest automotive geography",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Unfortunately, because of the situation with the OEMs there, especially the big OEMs, we are seeing a delay in decision-making."
+   },
+   {
+    "condition": "Enterprise AI budgets are taking money from discretionary engineering R&D, though spending is becoming more ROI-based",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And to that extent, that does take away from what could otherwise be discretionary budgets."
+   },
+   {
+    "condition": "Global capability centres in India are competing for specialised engineering talent, pushing up wages",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Especially in the ER&D space, we need to work hard to retain our talent. Let me put it that way."
+   },
+   {
+    "condition": "US visa restrictions are forcing the use of costlier onsite contractors for deal transitions",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "We have incurred additional cost of deploying forward teams as well as specialist third-party contractors to help accelerate transitions and mitigate visa delays for our engineers."
+   },
+   {
+    "condition": "Media-industry mergers are pushing customers to consolidate work with offshore-centric vendors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And when an M&A happens, of course the customer is trying to see how to optimize and how to move work to vendors that are lot more offshore-centric so that their overall cost can come down."
+   }
+  ],
+  "summary": "Most of what is new at Tata Elxsi grows out of its existing engineering services rather than being a new business. The largest change is a move into large multi-year consolidation and managed-services deals, mainly in media and telecom; these are already visible in Media & Communications growth of 10.9% year on year in constant currency in Q2 FY27, but at lower starting margins. Genuinely new end-markets are aerospace and defence, battery energy storage and smart manufacturing. Off-road, construction and rail adjacencies were about 7.5-8% of transportation revenue (roughly 4% of sales) in January 2026, against a target of 20% (roughly 11% of sales). The 'Others' line holding battery storage and manufacturing is only 1.8% of Software Development & Services, though it grew 74% year on year. AI platforms (DevStudio.ai, ViTel, AnaTel, NEURON) and GenAI engagements are at first-customer stage with no revenue disclosed, and they cost margin in Q1 FY27 as an investment. A December 2026 MoU with Philips and Tata AutoComp to explore imaging-system manufacturing is announcement-only. On outlook, the April 2026 call spoke of high-single-digit FY27 growth and a 27% pre-tax margin exit for Q4 FY27; the October call said the company gives no guidance and gave no margin number, only a gradual improvement from the current 21.9% EBITDA margin. Against trailing sales of ₹4,024 crore (up about 10% on the prior year), none of the new lines is yet large enough to change earnings on its own.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,741 @@
+{
+ "symbol": "PSB",
+ "stamp": "3dda2058b5f28d9f120a500a312f5e84",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:35:31",
+ "usage": {
+  "input": 103964,
+  "output": 12071,
+  "seconds": 97
+ },
+ "cost_usd": 0.657276,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12679.0,
+   "sales_prev_ttm_cr": 12000.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3394.0,
+   "sales_growth_latest_quarter": 0.13171057019006338,
+   "opm_pct": 6.0,
+   "industry": "Public Sector Bank",
+   "broad_industry": "Banks",
+   "market_value_rank": 440
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830811",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712485",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611565",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106510000",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-17",
+    "title": "Investor presentation",
+    "doc_id": "106821339",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-01",
+    "title": "Investor presentation",
+    "doc_id": "106764304",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Provisional Business Figures of the Bank for the Quarter ended 31.12.2025'.",
+    "doc_id": "106485369",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Addendum to Notice of Extraordinary General Meeting (EGM)",
+    "doc_id": "106491680",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Outcome of Board Meeting — Punjab & Sind Bank has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106499927",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Press Release — a press release dated January 17, 2026, titled \"Highlights of the Financial Results for the quarter ended 31.12.2025\".",
+    "doc_id": "106500039",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Updates — 'Notice of Strike'.",
+    "doc_id": "106507534",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — Permission from Reserve Bank of India to setup IFSC Banking Unit (IBU) at Gift City, Gujarat",
+    "doc_id": "106509635",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Notice of Strike by AIBEA, BEFI and AIBOA'.",
+    "doc_id": "106530076",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106577140",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Provisional Business Figures Of The Bank'.",
+    "doc_id": "106578448",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106587631",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Chapter XIV - Centralized Database for corporate bonds/debentures'.",
+    "doc_id": "106588066",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Details of Bonds issued and Outstanding as on 31.03.2026'.",
+    "doc_id": "106588068",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Punjab & Sind Bank has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106601500",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Updates — 'Punjab & Sind Bank Final Dividend'.",
+    "doc_id": "106601522",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Punjab & Sind Bank Press Release dated April 27, 2026\".",
+    "doc_id": "106601534",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Strikes/Lockouts/Disturbances — strikes/lockouts/disturbances",
+    "doc_id": "106613568",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Provisional Business figures of the Bank '.",
+    "doc_id": "106683715",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683723",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106687303",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Receipt of Licence from IFSCA for establishing IFSC Banking Unit at GIFT IFSC'.",
+    "doc_id": "106690379",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Outcome of Board Meeting — Punjab & Sind Bank has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106702703",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Press Release — a press release dated July 18, 2026, titled \"FINANCIAL RESULTS FOR THE QUARTER ENDED 30th June 2026\".",
+    "doc_id": "106702724",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106740964",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Strike",
+    "doc_id": "106778078",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Notice of Strike'.",
+    "doc_id": "106788146",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106789948",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 29, 2026.",
+    "doc_id": "106800417",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Provisional Business figures of the Bank'.",
+    "doc_id": "106805093",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Details of Bonds issued and Outstanding as on 30.09.2026'.",
+    "doc_id": "106817126",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Outcome of Board Meeting — Punjab & Sind Bank has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106821297",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Press Release — a press release dated October 17, 2026, titled \"Press Release on the Reviewed / Unaudited Financial Results of the Bank for the Quarter (Q2) / Half Year ended September 30, 2026\".",
+    "doc_id": "106821319",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106839634",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106839649",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106845335",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106845344",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Change in Management - Revision'.",
+    "doc_id": "106845556",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106875180",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Intimation of Strike'.",
+    "doc_id": "106876933",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106880638",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Punjab & Sind Bank is a public sector commercial bank, 93.85% owned by the Government of India. It takes deposits (₹1,53,312 crore at September 2026, with CASA at 28.83%) and lends to retail, agricultural, MSME and corporate borrowers through 1,694 branches, 1,212 ATMs and 3,405 business correspondents, most of them in northern India. Gross advances were ₹1,25,919 crore at September 2026. Retail, agriculture and MSME loans together (\"RAM\") made up 61.37% of the book: retail 26.59%, agriculture 13.67% and MSME 21.11%. Corporate loans made up the remaining roughly 38.6%. Income is mainly interest: ₹3,395 crore of interest income in the September 2026 quarter, against ₹352 crore of non-interest income such as fees, treasury gains and recoveries from written-off loans.",
+  "new": [
+   {
+    "name": "Gold loan book built through direct assignment, co-lending and digital journeys",
+    "kind": "product",
+    "what": "Gold loans were a small line a year ago and are now a large part of retail lending. The bank buys pools through direct assignment, co-lends with NBFCs and runs its own digital (STP) gold loan journey, which now goes up to ₹50 lakh per loan. The retail gold loan book was ₹1,378 crore at September 2025 and ₹9,804 crore at September 2026. Of that, ₹7,087 crore came through direct assignment. It matters because management uses gold loans to replace low-yield corporate assets and lift margins.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Co-lending in gold loans was described as being done 'for the first time' in the January 2026 call (T4). Direct-assignment balances first appear at March 2026 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Gold loan co-lending book to increase 'somewhere around increasing our Rs.3,000 crores during the year' (T2, Q1 FY27 call)",
+     "market": null
+    },
+    "numbers_note": "The P1 retail table gives the gold loan balances: ₹1,378 crore at Sep'25, ₹4,463 crore at Mar'26, ₹7,863 crore at Jun'26 and ₹9,804 crore at Sep'26, of which direct assignment was ₹7,087 crore. ₹9,804 crore is about 7.8% of gross advances and 29.28% of retail loans. T4 gave the gold loan yield as about 8.85%. No interest income from gold loans is stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹9,804 crore of gold loans at the stated yield of about 8.85% gives roughly ₹870 crore a year of interest. That is about 7% of the ₹12,679 crore of trailing interest income ('sales'). Further growth is guided at about ₹3,000 crore a year, which would keep it in the 5–10% band.",
+    "earnings_effect": "Management says it is replacing low-yield assets, such as a ₹5,000 crore government-guaranteed exposure it has shed, with higher-yielding RAM loans including gold. The 8.85% gold yield (T4) is above the bank's FY26 yield on advances of 8.38% (P2), so this should support NIM.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Regarding the overall Gold Loan portfolio of Rs.4800 Crore, Rs.1700 Crore is through co-lending and out of that Rs.1000 Crore is agriculture and with regard to the yield in gold loan, it is somewhere around 8.85%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are now building up on the gold loan. Earlier we did it for up to Rs.2.5 lakhs, now we have opened it up to Rs.50 lakhs."
+     }
+    ],
+    "watch": "Much of the book is bought through direct assignment rather than originated by the bank. Co-lending has slowed while the bank rebuilds its systems to meet the new RBI co-lending guidelines."
+   },
+   {
+    "name": "Co-lending platform with NBFC and fintech partners",
+    "kind": "partnership",
+    "what": "The bank has built a co-lending platform with about 11 NBFC and fintech partners. It covers gold, MSME and other retail loans and is integrated so it can handle about 10,000 loans a day. Management called it a source of good yield and put it at over ₹10,000 crore in April 2026. In the latest call it said co-lending has slowed until its systems meet the RBI's new co-lending guidelines (CLM-1 and CLM-2).",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Co-lending in gold was described as first-time in January 2026 (T4). The platform was over ₹10,000 crore by April 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹10,000 crore portfolio figure (T3) overlaps with the gold loan book in the previous item. It is not additive.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹10,000 crore is about 8% of gross advances. However, it overlaps with the gold loan book, no yield or income is stated for it, and growth has paused for regulatory integration. Its separate contribution cannot be sized.",
+    "earnings_effect": "Management calls it a platform 'which give us good yield'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have a good robust co-lending platform over Rs.10,000 crores which give us good yield, but a gradual progression will happen."
+     },
+     {
+      "doc": "T1",
+      "quote": "The co-lending as of now seems to have slowed down a bit."
+     }
+    ],
+    "watch": "Growth depends on finishing system integration to the regulator's satisfaction, which management expects to take another one or two months."
+   },
+   {
+    "name": "GIFT City IFSC Banking Unit (first offshore-type branch)",
+    "kind": "geography",
+    "what": "The bank has no foreign branch. It received RBI permission in January 2026 and an IFSCA licence in July 2026 to open an IFSC Banking Unit in GIFT City. This would let it raise and lend foreign currency and do forex business from India. The target opening date has moved from October (T3) to November (T2) and then to November end (T1).",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "RBI permission dated January 27, 2026 (F006). IFSCA licence dated July 7, 2026 (F020).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expects to mobilize around $100 million across FCNR(B) deposits and the two borrowing routes (OFCB and ECB), including $20–25 million of FCNR(B) (T2)",
+     "market": null
+    },
+    "numbers_note": "$100 million is about ₹850 crore at the assumed rate of ₹85 per US$, since the document gives no rate. This is funding to be raised, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The only stated size is about ₹850 crore of foreign-currency resources. That is under 1% of deposits, and the income it can earn is a small fraction of ₹12,679 crore of interest income.",
+    "earnings_effect": "Not stated. Management expects 'some movement in our resource mobilization and deployment of resources through the Gift City'.",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "has granted licence to the Bank to setup an IFSC Banking Unit as branch of the Bank at GIFT IFSC."
+     },
+     {
+      "doc": "T1",
+      "quote": "our GIFT City branch is now just around the corner. It should be live and kicking around November end."
+     },
+     {
+      "doc": "T2",
+      "quote": "we expect to mobilize around $100 million in this matter, that’s the estimate for us."
+     }
+    ],
+    "watch": "The opening has already slipped twice. Management itself said it has no big aspirations for FCNR(B) because it lacks a foreign branch network."
+   },
+   {
+    "name": "Digital lending journeys (STP) across retail, MSME and gold",
+    "kind": "technology",
+    "what": "Since November 2024 the bank has built straight-through digital loan journeys. Twelve products sit behind a single QR code, covering home, vehicle, personal, gold, commercial vehicle and MSME loans and loans against mutual funds. More than half of vehicle loans and over 40% of home loans now come through digital or assisted digital journeys. Limits have been raised: MSME to ₹3 crore and gold to ₹50 lakh.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "4 November 2024 (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "About 40,000 proposals worth about ₹8,000 crore have been sourced digitally since inception (T1). This is cumulative sourcing, not the outstanding book.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹8,000 crore of cumulative sourcing is about 6% of gross advances. However, this is a sales channel for existing loan products, not new income, so its separate share cannot be sized.",
+    "earnings_effect": "Management says it frees up manual effort and supports growth in higher-yield RAM loans. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "from 4th of November 2024, we have sourced approximately 40,000 proposals digitally to a tune of approximately Rs.8,000 crore"
+     }
+    ],
+    "watch": "Digital underwriting at higher ticket sizes has not yet been tested through a credit cycle."
+   },
+   {
+    "name": "Supply chain finance",
+    "kind": "product",
+    "what": "The bank has built a digital, cash-flow-based supply chain finance platform for dealers and suppliers, with fintech partners and a centralized cell. It is live with two or three corporates and plans to widen it.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Planned in January 2026 (T4). Live by October 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No balances, income or targets are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are live and ticking with two, three corporates already."
+     }
+    ],
+    "watch": "It is still only a pilot with a handful of corporates."
+   },
+   {
+    "name": "Cash management, collections and payment gateway services",
+    "kind": "product",
+    "what": "The bank is adding cash management and collections and payments solutions for corporate and government bodies. It has also added an Easebuzz-powered payment gateway for institutions and virtual account management. The aim is to raise core fee income, which was ₹246 crore in the September 2026 quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Cash management was targeted for June 2026 (T4). It appears in the Q2 FY27 presentation (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Core fee income target of Rs.900 crore to Rs.1000 crores for the current year, for all fee lines combined (T2)",
+     "market": null
+    },
+    "numbers_note": "The fee target covers all fee lines, not these services alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No income is stated for these services specifically. Total core fee income is guided at ₹900–1,000 crore.",
+    "earnings_effect": "Fee income needs no capital, so it would help the cost-to-income ratio. No specific figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are bringing the collections management solutions, both payment and collections for corporate and government organizations."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are going to have cash management services by June."
+     }
+    ],
+    "watch": "There is no evidence yet of how much fee income these services generate."
+   },
+   {
+    "name": "Centralized forex / trade finance module",
+    "kind": "technology",
+    "what": "The bank is building a centralized trade finance and forex solution, including a forex card, to grow forex business. It has very little forex business today, at ₹5 crore of forex income in the September 2026 quarter. The module is expected to go live in Q3 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Described as at an advanced stage in January 2026 (T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Forex income was ₹5 crore in Q2 FY27 (P1).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Forex income is ₹5 crore a quarter against about ₹3,395 crore of quarterly interest income, and no target is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also more or less ready with the forex trade module, which should kick-in during this Q3."
+     }
+    ],
+    "watch": "The starting base is tiny, and the bank said its limited forex business is why it has little exposure."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-07",
+    "kind": "licence",
+    "with": "International Financial Services Centres Authority (IFSCA)",
+    "what": "Licence to set up an IFSC Banking Unit as a branch at GIFT IFSC",
+    "opens": "Foreign-currency deposits, borrowing and lending from GIFT City; the bank has no foreign branch",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "has granted licence to the Bank to setup an IFSC Banking Unit as branch of the Bank at GIFT IFSC."
+   },
+   {
+    "date": "2026-01-27",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Permission to set up an IFSC Banking Unit in GIFT City",
+    "opens": "The regulatory path to the GIFT City unit",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "has permitted Punjab & Sind Bank to set up an IFSC Banking Unit (IBU) in GIFT City, Gujarat."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "About 11 co-lending partners (NBFCs/fintechs, not named)",
+    "what": "Co-lending arrangements in gold, MSME and retail loans",
+    "opens": "Fast growth in higher-yield gold and MSME loans without its own branch reach",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "as far as the co-lending partners are concerned, around 11 partners are there as of now."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Maruti, Mahindra and Hyundai",
+    "what": "OEM tie-ups for car loans",
+    "opens": "Dealer-point sourcing of vehicle loans",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "With regard to the car loans, we are tying up with the OEMs like Maruti, Mahindra and Hyundai, and we are also tying up with the other agencies as well."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Easebuzz",
+    "what": "Integrated payment gateway with tailor-made SaaS/ERP solutions",
+    "opens": "Collections and payments services for institutions, which brings fee income",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Launched an integrated Payment Gateway with Easebuzz-powered, tailor-made SaaS/ERP solutions"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "A global consultant (not named)",
+    "what": "Holistic digital transformation 2.0 on both assets and liabilities (UnIC 2.0)",
+    "opens": "A unified mobile and digital platform aimed at deposit and loan acquisition",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have now engaged a global consultant to do a holistic digital transformation, both on the asset and on the liability side."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Expected Credit Loss (ECL) provisioning regime starts on 1 April 2027. The bank expects a one-time impact of about 5% of net worth (around ₹700 crore, including mark-to-market on held-to-maturity investments), spread over a glide path. It expects ongoing credit cost of 50–60 basis points.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are expecting that around 5% on the total net worth will be the additional impact, like when I’m looking for total impact perspective, so around Rs.700 crore we are expecting."
+   },
+   {
+    "condition": "The RBI has started raising the repo rate (25 basis points so far, with more possible). Management expects this to lift margins as loans reprice.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the 25 bps that has already been done and some more which may be in the offing in the next cycle."
+   },
+   {
+    "condition": "Bond yields have hardened amid geopolitical tension, which has held down treasury gains.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, in view of the geopolitical situation and the hardening of yields, the treasury performance has been muted."
+   },
+   {
+    "condition": "New RBI co-lending guidelines (CLM-1 and CLM-2) require system integration, and the bank's co-lending growth has slowed meanwhile.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The co-lending as of now seems to have slowed down a bit."
+   },
+   {
+    "condition": "Global disruption is passing through to small MSME borrowers, and MSME slippages may continue at the current pace.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "This run rate may continue, because whenever certain things happen globally, some trickle-down effect does happen on the MSMEs."
+   }
+  ],
+  "summary": "Most of what is new at Punjab & Sind Bank is a shift in its loan mix rather than a new business. The largest change is gold lending. Built mostly through direct assignment and NBFC co-lending, the gold loan book grew from ₹1,378 crore to ₹9,804 crore in a year. That is now about 7.8% of advances, and at the stated 8.85% yield roughly 7% of interest income, which is above the bank's average loan yield. Digital lending journeys (about ₹8,000 crore sourced since November 2024), supply chain finance (live with two or three corporates), cash management and collections products, and a forex trade module are adjacent additions; only the digital journeys are visible in the numbers. The one genuinely new geography is the GIFT City IFSC banking unit. It holds RBI and IFSCA approvals, has been delayed to around November end 2026, and is sized at only about $100 million of fund-raising, so it will stay small. Against this, ECL provisioning from April 2027 (about ₹700 crore, or 5% of net worth), harder bond yields and a pause in co-lending are headwinds, while the RBI's rate hikes may lift margins. What is unproven is the credit quality of the fast-grown, largely purchased gold book, and whether the new fee products and the GIFT unit produce meaningful income. The bank also plans a QIP to fund growth, which would dilute existing shareholders.",
+  "nothing_new_because": null
+ }
+}

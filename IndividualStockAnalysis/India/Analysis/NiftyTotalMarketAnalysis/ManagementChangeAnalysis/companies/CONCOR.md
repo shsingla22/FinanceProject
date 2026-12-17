@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## CONCOR — Container Corporation of India Ltd.
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Chairman and Managing Director (CMD)** | Sanjay Swarup (retirement; last day 2026-07-31) | Ajit Kumar Panda (internal; from 2026-08-01) | effective | 2026-06-29 |
 
-- **Why Sanjay Swarup is leaving, in the filing's words:** “has ceased to hold the office of CMD / CONCOR on his superannuation on 31.07.2026”
+- **Why Sanjay Swarup is leaving, in the filing's words:** “Shri Sanjay Swamp (DIN: 05159435) has ceased to hold the office of CMD / CONCOR on his superannuation on 31.07.2026”
 - In the documents: “Shri Ajit Kumar Panda (DIN: 08221385) has taken over the charge of the post of Chairman and Managing Director/CONCOR w.e.f. 01.08.2026.” — [2026-08-01 Change in Director(s)](https://nsearchives.nseindia.com/corporate/CONCOR_01082026112246_CONCOR_SE_01082026_CMD.pdf) · [2026-07-24 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_24072026183338_CONCOR_SE_CMDBOD_24072026.pdf) · [2026-07-07 Cessation](https://nsearchives.nseindia.com/corporate/CONCOR_07072026164508_CONCOR_SE_07072026.pdf) · +1 more
 
 *All 24 filing(s) read for the seats:* [2026-11-19 General Updates](https://nsearchives.nseindia.in/corporate/CONCOR_19112026165758_CONCOR_SE_19112026.pdf) · [2026-10-22 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_22102026153835_CONCOR_SE_221026_AS.pdf) · [2026-09-28 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_28092026194037_CONCOR_SE_28092026__002_.pdf) · [2026-09-23 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_23092026145731_CONCOR_SE_23092026.pdf) · [2026-09-04 General Updates](https://nsearchives.nseindia.com/corporate/CONCOR_04092026150826_CONCOR_SE_04092026S.pdf) · [2026-09-01 Appointment](https://nsearchives.nseindia.com/corporate/CONCOR_01092026180931_CONCOR_SE_01092026s.pdf) · +18 more
@@ -21,10 +21,10 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 8,653 | 8,887 | 9,079 |
 | Sales growth (%) | 5.9 | 2.7 | 2.2 |
-| Operating profit (₹ cr) | 1,959 | 1,930 | 1,950 |
+| Operating profit (₹ cr) | 1,959 | 1,930 | 1,951 |
 | Operating profit margin (%) | 22.6 | 21.7 | 21.5 |
-| PAT (₹ cr) | 1,262 | 1,292 | 1,246 |
-| PAT growth (%) | 7.6 | 2.4 | -3.6 |
+| PAT (₹ cr) | 1,262 | 1,293 | 1,246 |
+| PAT growth (%) | 7.6 | 2.5 | -3.6 |
 | PAT margin (%) | 14.6 | 14.5 | 13.7 |
 | EPS (₹) | 16.6 | 16.9 | 16.3 |
 | Cash from operations (₹ cr) | 1,388 | 1,712 | 1,482 |
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/CONCOR.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹425.30 on 2026-03-30 (the close before) → ₹421.00 on 2026-11-26: **-1.0%**; Nifty 500 +17.3% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Sanjay Swarup** — Chairman and Managing Director (CMD), in the seat since at least FY2024 (the earliest annual report on file — they held the seat at least since then, possibly for years before).
@@ -48,7 +46,7 @@ The company's results over the part of the tenure the reports on file cover:
 | Mar 2023 → Mar 2026 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 8,169 | 9,079 | +3.6% a year over 3 years |
-| Operating profit (₹ cr) | 1,868 | 1,950 | +1.4% a year over 3 years |
+| Operating profit (₹ cr) | 1,868 | 1,951 | +1.5% a year over 3 years |
 | PAT (₹ cr) | 1,173 | 1,246 | +2.0% a year over 3 years |
 | Operating profit margin (%) | 22.9 | 21.5 | -1.4 pts |
 | ROCE (%) | 14.0 | 12.0 | -2.0 pts |
@@ -59,7 +57,7 @@ The company's results over the part of the tenure the reports on file cover:
 
 **Ajit Kumar Panda** — Chairman and Managing Director (CMD). from: internal; experience: three and half decades; qualifications: BSc Engineering in Mechanical Engineering from NIT, Rourkela and M. Tech (Thermal Engineering) from IIT, Delhi.
 
-The filing's own profile: “Shri Ajit Kumar Panda holds Degrees of BSc Engineering in Mechanical Engineering from NIT, Rourkela and M. Tech (Thermal Engineering) from IIT, Delhi. He has been an Officer of Indian Railway Service of Mechanical Engineers (1990 batch). In his career spanning three and half decades, Shri Panda has acquired rich experience and expertise in Railway services, operations, logistics, productions, infrastructure, Rolling Stock and Public Private Partnerships.”
+The filing's own profile: “Shri Ajit Kumar Panda holds Degrees of BSc Engineering in Mechanical Engineering from NIT, Rourkela and M. Tech (Thermal Engineering) from IIT, Delhi. He has been an Officer of Indian Railway Service of Mechanical Engineers (1990 batch). In his career spanning three and half decades, Shri Panda has acquired rich experience and expertise in Railway services, operations, logistics, productions, infrastructure, Rolling Stock and Public Private Partnerships. As Director (Projects & Services) of Container Corporation of India Limited since December, 2022, Shri Panda was in charge of CONCOR's infrastructure including setting up of Multi Modal Logistics Parks, acquisition of new Rolling Stock, Containers and handling machines and development of CONCOR's MIS and IT platforms.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|
@@ -67,6 +65,7 @@ The filing's own profile: “Shri Ajit Kumar Panda holds Degrees of BSc Engineer
 | Executive Director (Mechanical Engineering and Project Planning & Development) | Rail Vikas Nigam Limited (RVNL) | — | — |
 | Director (Production Units and Efficiency & Research) | Ministry of Railways (Railway Board) | — | — |
 | Chief Workshop Manager | East Coast Railway, Mancheswar | — | — |
+| Officer (1990 batch) | Indian Railway Service of Mechanical Engineers | 1990 | — |
 
 ### 5. On the calls
 

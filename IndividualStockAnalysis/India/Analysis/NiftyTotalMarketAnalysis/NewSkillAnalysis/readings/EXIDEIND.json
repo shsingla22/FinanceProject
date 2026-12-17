@@ -1,0 +1,739 @@
+{
+ "symbol": "EXIDEIND",
+ "stamp": "a58c0b7a3aeaa615bd7075488687a9cf",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:55:01",
+ "usage": {
+  "input": 119652,
+  "output": 15280,
+  "seconds": 121
+ },
+ "cost_usd": 0.784208,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 19756.0,
+   "sales_prev_ttm_cr": 17412.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5292.0,
+   "sales_growth_latest_quarter": 0.21237113402061847,
+   "opm_pct": 11.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 251
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854061",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728174",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616853",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525826",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451860",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843955",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720961",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Exide Industries Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2025.",
+    "doc_id": "106444808",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106444837",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"For the first half of the financial year 2025-26, sales grew by 1.3% on YoY basis despitetransitionary impact due to changes of GST rates.\".",
+    "doc_id": "106444861",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106454073",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — change in KMP of Exide Energy Solutions Limited, Wholly owned subsidiary of the Company.",
+    "doc_id": "106474743",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106474760",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — the appointment of Senior Management Personnel (SMP) of the Company.",
+    "doc_id": "106494668",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — further investment in its Wholly Owned Subsidiary, Exide Energy Solutions Limited",
+    "doc_id": "106509792",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Exide Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106512891",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106512905",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"For Q3 FY26, Revenue grew 4.7% on YoY basis and PBT grew 5.6%, buoyed by strong growthin replacement and auto OEM market\".",
+    "doc_id": "106512916",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'One-on-one Investor/Analyst meet'.",
+    "doc_id": "106537019",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106543594",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106567727",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Exide Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608059",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'AGM Date'.",
+    "doc_id": "106608068",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"EXIDE INDUSTRIES LIMITED: For Q4 FY26, Revenue grew 9.4% on YoY basis and PBT grew 22.6%, buoyed by strong growth across most key businesses\".",
+    "doc_id": "106608071",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations 2015 ( Listing Regulations ) Appointment of Senior Management Personnel",
+    "doc_id": "106608084",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Updates — merger of CB Management Services Private Limited, the Registrar and Share Transfer Agent of the Company, with MUFG Intime India Private Limited '.",
+    "doc_id": "106620582",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106699192",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Exide Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716895",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Strong Start to FY27: Revenue growth 17.6% and PAT growth of 27.1% reflecting operating leverage and sharper execution\".",
+    "doc_id": "106716932",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, wholly owned subsidiary of the Company,",
+    "doc_id": "106748432",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Exide, India and ExCom, Germany Enter into Strategic Cooperation to Strengthen Industrial Battery Business Across the European Economic Area\".",
+    "doc_id": "106781303",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — updates on Exide Energy Solutions Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106789377",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106800463",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106830594",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Exide Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843889",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"H1 FY27 Revenue growth 18.9%, PAT growth 46.7%. Sustained Momentum in Q2. 6 GWh of Lithium-ion Cell Gigafactory Commissioned\".",
+    "doc_id": "106843910",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Regulation 30 Update on Divestment from captive wind power project",
+    "doc_id": "106864382",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — further investment in Exide Energy Solutions Limited, wholly owned subsidiary of the Company.",
+    "doc_id": "106871722",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Exide Industries is mainly a lead-acid battery maker. It sells starter batteries to vehicle makers and to the replacement market for two-wheelers, three-wheelers and four-wheelers. It also sells home inverter and UPS batteries, solar systems, industrial batteries (industrial UPS, data centres, railways, traction, power projects, telecom, submarines) and exports to more than 70 countries. Management puts automotive at roughly half of sales (about 53:47 auto to non-auto), industrial at about 30%, inverters at about 20% of full-year sales (up to 25% in season), solar at 4–5%, exports at about 5% and telecom at about 1%. A wholly owned subsidiary, Exide Energy Solutions (EESL), has just commissioned a 6 GWh lithium-ion cell plant in Bengaluru. In Q2 FY27 standalone revenue was ₹5,026 crore with a 12.1% EBITDA margin, and the company is debt-free.",
+  "new": [
+   {
+    "name": "Lithium-ion cell manufacturing (EESL, 6 GWh Bengaluru gigafactory)",
+    "kind": "business_line",
+    "what": "EESL, a wholly owned subsidiary, completed a 6 GWh lithium-ion cell plant in Bengaluru on 23 September 2026. The plant makes NMC cylindrical cells (3 GWh, for two-wheelers) and LFP prismatic cells (3 GWh, for three-wheelers, e-rickshaws, telecom, stationary storage and later four-wheelers), using products licensed from technology partner SVOLT. LFP cell revenue began in October 2026, first in Exide's own e-rickshaw packs and in telecom samples. Small customers have placed firm NMC orders, and supplies to major two-wheeler OEMs are hoped for from February or Q4 FY27. Before this, the company only assembled packs from imported cells.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Project under way since about 2022; plant commissioned 23 September 2026; LFP cell revenue from October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5602,
+     "target": "25% to 30% utilisation in the first year; make it cash neutral in two to three years' time, with about 80% utilisation in two to three years; phase two (to 12 GWh) to be decided at about 80% utilisation",
+     "market": "About 25 GWh current Indian market, largely imported, rising to a 140–150 GWh demand potential by 2030 (BCG estimates, P1). Electric two-wheeler registrations of about 2 lakh a month equal a 7.5–8 GWh market (T1)."
+    },
+    "numbers_note": "₹5,602 crore is Exide's cumulative equity investment in EESL after the 26 November 2026 infusion (F031). T1 gives ₹5,352 crore as of the call. The Board approved ₹1,400 crore for FY27, of which ₹800 crore had been invested by 26 November 2026. The earlier pack business, which used imported cells, had revenue of about ₹100 crore in 9M FY26 (T4) and is not cell revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is 6 GWh, with 25–30% utilisation targeted in the first year and about 80% in two to three years. Management declines to give a rupee revenue figure ('put a number around that gigawatt hour'), and no price per kWh is stated, so the size cannot be set against ₹19,756 crore of sales.",
+    "earnings_effect": "This is an investment and ramp-up phase. Depreciation on the new plant hits fully from H2 FY27. Cells still carry a 5–10% landed-cost gap against Chinese imports. Management targets cash neutrality in two to three years and gives no margin guidance yet. Earlier, it said steady-state margins should fall between lead-acid OEM and lead-acid trade margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "23rd September was a milestone for us. Exide Energy completed commissioning of 6 GWh of lithium-ion cell plant in Bengaluru."
+     },
+     {
+      "doc": "T1",
+      "quote": "Therefore, we started doing that from October, not in Q2, but from October."
+     },
+     {
+      "doc": "T1",
+      "quote": "We still have a 5%-10% cost gap with imported Chinese on landed basis, based on the form factor and chemistry."
+     }
+    ],
+    "watch": "Yields, OEM lifecycle validation for NMC, and closing the cost gap with Chinese cells are unproven, and the timing for major two-wheeler OEMs has already slipped from around March–April 2026 to Q4 FY27."
+   },
+   {
+    "name": "Large-format LFP cells for battery energy storage (BESS), Line 4",
+    "kind": "product",
+    "what": "The fourth production line is meant to make a large prismatic LFP cell of 300+ Ah for battery energy storage systems. This is one of the products licensed from the technology partner. Management will not set out a BESS roadmap until the government's production-linked incentive (PLI) scheme is clear. The line can be used for other products if the PLI does not happen.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Line 4 under installation and commissioning during 2026; internal validations positive (T1)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity split, revenue or target for BESS cells, and management says three-wheeler, telecom and two-wheeler cells come first.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have said that in the fourth line, the line four which we have, that is the line where we will make this BESS cell."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are waiting for the PLI, we will of course apply for the PLI."
+     }
+    ],
+    "watch": "This depends on a PLI scheme whose terms are not yet clear, and management calls the BESS market 'overhyped'."
+   },
+   {
+    "name": "Hyundai–Kia co-investment lithium cell line",
+    "kind": "partnership",
+    "what": "Exide has a separate contract with Hyundai under which a customised cell line would be set up with co-investment from Hyundai. This would add capacity on top of the 6 GWh. Discussions slowed but have re-accelerated, and both parties will make a joint statement when they reach a milestone. Management said it will not come in FY27.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement made public by Hyundai around late 2025 (T5); discussions ongoing as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, value or timing has been disclosed. Management calls it a material disclosure still to come.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So, with Hyundai, we have a separate contract, which where there is a co-investment."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this will not come this calendar year or this fiscal year rather."
+     },
+     {
+      "doc": "T1",
+      "quote": "All I can tell you, the discussions are in very accelerated way, I would say."
+     }
+    ],
+    "watch": "Management admits there have been delays, and no binding capacity or investment figure has been made public."
+   },
+   {
+    "name": "Solar vertical (rooftop solar systems and batteries)",
+    "kind": "business_line",
+    "what": "The company built a separate solar vertical that sells end-to-end rooftop solutions: PV modules, inverters and batteries. It sells through Exide's battery channel and benefits from the PM Surya Ghar scheme and the GST cut on solar packs. The vertical crossed ₹1,000 crore in FY26 and posted its highest quarter, over ₹400 crore, in Q1 FY27. It grew more than 40% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Separate vertical set up around FY25 ('last year', per the November 2025 call)",
+    "numbers": {
+     "revenue_cr": 1000,
+     "revenue_period": "FY26 (full year, 'crossed Rs. 1000 crore')",
+     "share_of_sales_pct": 5,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2 to 3 years' time, we want to make this franchise about INR1,500 crores (stated November 2025)",
+     "market": "PM Surya Ghar targets 1 crore households with a ₹75,000 crore outlay; 500 GW renewable energy target by 2030 (P1)"
+    },
+    "numbers_note": "Share is the 4–5% of revenue stated in T4. Q2 FY27 growth is stated as '40%+'. The ₹1,500 crore target was set in November 2025, before FY26 crossed ₹1,000 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated ₹1,500 crore target against ₹19,756 crore of trailing sales is about 7.6%. Over ₹1,000 crore in FY26, ₹400+ crore in Q1 FY27 alone and 40%+ growth in Q2 support at least that level.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "I am happy to inform you that we have incubated and nurtured this solar vertical for the last few years and this year they have crossed the Rs. 1000 crore mark for the full year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Solar achieved its highest ever quarterly revenue of INR400 crores plus."
+     },
+     {
+      "doc": "T1",
+      "quote": "Home inverters grew by 20% year-on-year, while solar grew by 40%+, supported by the favourable seasonal demand as well as the government initiatives, including the PM Surya Ghar Yojana."
+     }
+    ],
+    "watch": "Demand leans on government subsidy and seasonal factors, and solar fell 5% in Q2 FY26 when buyers deferred purchases."
+   },
+   {
+    "name": "Data-centre batteries (front-access high-power lead-acid)",
+    "kind": "product",
+    "what": "Exide sells a dedicated front-access, high-power lead-acid battery range (EHP) for enterprise and lower-tier data centres. These centres prize reliability over compact footprint. Data-centre revenue is ₹75–100 crore a quarter, and management describes the pipeline of tenders and requests for quotation as very strong.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; discussed as a growing part of industrial UPS in February 2026",
+    "numbers": {
+     "revenue_cr": 100,
+     "revenue_period": "per quarter, stated as ₹75–100 crore (Q3 FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The upper end of the stated ₹75–100 crore quarterly range is shown.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹75–100 crore a quarter is about ₹300–400 crore a year, or roughly 1.5–2% of ₹19,756 crore. No target is given beyond a 'very strong' pipeline.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Data center revenue at this moment, as I said, in a quarter, it will be about, let's say, INR75 crores to INR100 crores, only data centers."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have a dedicated product in lead acid for data centers, which is called front access."
+     }
+    ],
+    "watch": "Hyperscale data centres favour lithium-ion, and orders take three to four quarters to win."
+   },
+   {
+    "name": "European industrial battery expansion through ExCom (Germany)",
+    "kind": "geography",
+    "what": "In September 2026 Exide signed a long-term strategic cooperation agreement with ExCom Energy Solutions GmbH. ExCom will be the commercial and technical interface for Exide-made industrial batteries in the European Economic Area, sold under the ExCom brand. The partnership starts with traction and motive-power batteries and stationary systems. It follows an export slump; exports fell from about 8% of revenue to about 5% and have only recently returned to 20%+ growth on a low base.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement signed 15 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is stated for the ExCom arrangement. Total exports are about 5% of sales, down from 8% a couple of years earlier.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In September, we signed a long-term strategic cooperation agreement with the ExCom Energy Solutions GmbH, Germany."
+     },
+     {
+      "doc": "F024",
+      "quote": "The partnership will initially focus on traction and motive-power battery solutions serving material-handling equipment, logistics operations, and other industrial mobility applications, as well as stationery battery systems for industrial, infrastructure and energy storage applications."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, Exports was already 8% of our revenue a couple of years back. So, we came down to 5%."
+     }
+    ],
+    "watch": "No sales have yet been reported under the agreement, and exports have been hit by tariffs and geopolitics."
+   },
+   {
+    "name": "EFB and AGM premium automotive batteries",
+    "kind": "technology",
+    "what": "Exide launched AGM batteries for premium passenger vehicles in Q3 FY26. It also sells advanced EFB batteries for start-stop vehicles and auxiliary batteries for EV and hybrid platforms. Management expects automotive batteries to shift from standard flooded batteries to EFB and AGM, and says EFB sales in the aftermarket have 'picked up big time'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "AGM launched in Q3 FY26 (October–December 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or share for EFB/AGM. These batteries replace part of an automotive business that is about half of sales, so they are mostly a mix upgrade rather than added volume.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Some of you may have noticed, this quarter, we have just launched AGM batteries for premium passenger vehicles."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the technology in automotive will shift, I believe, from the standard flat plate flooded battery to EFB and AGM."
+     },
+     {
+      "doc": "T1",
+      "quote": "Even in aftermarket, the EFB sales have picked up big time."
+     }
+    ],
+    "watch": "Without figures, it is unclear how much of the mix has shifted or whether premium pricing holds against competitors."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "100% share of business for Exide's auxiliary battery on the MG Hector Tomahawk (EV and PHEV)",
+    "customer": "MG (maker of Hector Tomahawk)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We gained high share across key upcoming OEM launches, the new launches, for example, MG Hector Tomahawk, and Tata Aeris."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "100% share of business on Tata Aeris CNG models",
+    "customer": "Tata Motors",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Share of business in CNG models"
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Firm orders for NMC lithium-ion cells from small two-wheeler customers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Few small-time customers have also given firm orders even for NMC."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "Sole (100%) supplier for the Tata Sierra petrol model and the new domestic Kia Seltos",
+    "customer": "Tata Motors; Kia",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In addition, we have also supported Tata Sierra Petrol model and the new domestic Kia Seltos model as 100% supplier to these 2 SKUs of our customers."
+   },
+   {
+    "date": "2026-02-03",
+    "what": "Lithium-ion packs for telecom towers, with projections from Indus for the next fiscal year",
+    "customer": "Indus Towers",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We still have projections from Indus for next fiscal year."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-15",
+    "kind": "partnership",
+    "with": "ExCom Energy Solutions GmbH, Germany",
+    "what": "Long-term strategic cooperation agreement for industrial batteries and energy storage across the European Economic Area, sold under the ExCom brand",
+    "opens": "Distribution and technical support for Exide's traction, motive-power and stationary batteries in Europe",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In September, we signed a long-term strategic cooperation agreement with the ExCom Energy Solutions GmbH, Germany."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Hyundai (Hyundai–Kia)",
+    "what": "Separate contract for a co-invested, customised lithium-ion cell line",
+    "opens": "A dedicated four-wheeler EV cell line beyond the 6 GWh, for a large car maker",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So, with Hyundai, we have a separate contract, which where there is a co-investment."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "SVOLT (technology partner)",
+    "what": "Licences for 4–5 lithium-ion cell products, plus access to the partner's approved raw-material vendors",
+    "opens": "Cell technology and supply chain the company did not have",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So as of now, we have licensed 4 or 5 products from our tech partners."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Raw-material suppliers (not named)",
+    "what": "Long-term purchase agreements for cell raw materials, in view of possible Chinese export controls",
+    "opens": "Supply security for imported cell materials",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "To safeguard ourselves, we have also done a long-term purchase agreements with the suppliers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The GST cut on batteries (28% to 18%) and on vehicles lifted automotive OEM and replacement demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The affordability gains from GST rationalization supported the automotive demand, aided by healthy replacement market."
+   },
+   {
+    "condition": "Input costs (sulfur and sulfuric acid, alloys, plastics) are elevated by the West Asia conflict and a weaker rupee, forcing step-by-step price increases.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Input costs remained elevated vs last year due to prolonged geopolitical challenges, especially across West Asia, as well as a weaker rupee."
+   },
+   {
+    "condition": "Rising electric two-wheeler penetration enlarges the market for locally made lithium-ion cells.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Electric two-wheelers reached 11.6% of the two-wheeler retail in September, which is directly relevant for our lithium-ion business."
+   },
+   {
+    "condition": "China's withdrawal of VAT export rebates raises the landed cost of imported cells.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, it will be overall 9% increase that will happen. So, this will also help us."
+   },
+   {
+    "condition": "Possible Chinese export controls on cell raw materials could lengthen lead times and require larger inventories.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In case of those kind of controls, if it comes in the future, the lead time will increase possibly, the lead time of delivery."
+   }
+  ],
+  "summary": "The genuinely new thing at Exide is lithium-ion cell manufacturing. Its subsidiary EESL commissioned a 6 GWh plant in Bengaluru in September 2026, began LFP cell revenue in October, has small firm NMC orders, and hopes to supply major two-wheeler OEMs from around February 2027. Exide has put about ₹5,602 crore of equity into EESL so far. The documents give no rupee revenue or margin for cells, so their eventual share of ₹19,756 crore of sales cannot be sized. For now the cell business is a drag on earnings: depreciation rises from H2 FY27, cells carry a 5–10% cost gap against Chinese imports, and the target is only cash neutrality in two to three years. Further options are BESS cells (waiting on the PLI scheme) and a Hyundai co-invested line (undisclosed and not in FY27). In the core business, the solar vertical has passed ₹1,000 crore a year and is growing 40%+, about 5% of sales with a ₹1,500 crore target. Data-centre batteries run at about ₹300–400 crore a year, and a new German partner, ExCom, aims to rebuild European exports. Lead-acid demand is strong on GST cuts, but input-cost inflation and yield, validation and cost-gap risks on the lithium side remain unproven.",
+  "nothing_new_because": null
+ }
+}

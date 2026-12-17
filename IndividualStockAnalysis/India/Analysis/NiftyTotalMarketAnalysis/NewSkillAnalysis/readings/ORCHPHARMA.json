@@ -1,0 +1,667 @@
+{
+ "symbol": "ORCHPHARMA",
+ "stamp": "278e713a42099fddfe078671a4e88c4d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:56:53",
+ "usage": {
+  "input": 99837,
+  "output": 13752,
+  "seconds": 110
+ },
+ "cost_usd": 0.674388,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1220.0,
+   "sales_prev_ttm_cr": 1015.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 341.0,
+   "sales_growth_latest_quarter": 0.14429530201342278,
+   "opm_pct": 7.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 807
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867248",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106754582",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106651443",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537015",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447564",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862767",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-20",
+    "title": "Investor presentation",
+    "doc_id": "106751267",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Orchid Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437094",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Orchid Pharma Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530313",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — outcome of the Board meeting held on February 11, 2026.",
+    "doc_id": "106530326",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Update on Scheme of arrangement'.",
+    "doc_id": "106560722",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — 'Investor Roadshow scheduled to be held on April 10, 2026'.",
+    "doc_id": "106582496",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106587543",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Orchid Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639977",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — 'Update on Scheme of Arrangement' that in continuation of our earlier intimations dated March 18, 2026, with respect to the merger petition, we would like to inform that Hon ble National Company Law Tribunal, Chennai ( NCLT ) on June 05, 2026, i.e. today has allowed our petition sanctioning the scheme of Amalgamation and Arrangement of Dhanuka Laboratories Limited with Orchid Pharma Limited and th",
+    "doc_id": "106656165",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106660998",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106661939",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated 0 ,",
+    "doc_id": "106689618",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Update related to the Scheme of Amalgamation of Dhanuka Laboratories Limited (\"Amalgamating Company\") with Orchid Pharma Limited (\"Amalgamated Company/Company\") and their respective shareholdersand creditors (\"the Scheme\") under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\"), as amended.'.",
+    "doc_id": "106694126",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting: Noting the effect of Scheme of Amalgamation",
+    "doc_id": "106694155",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — 'Intimation regarding investor roadshow '.",
+    "doc_id": "106710965",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 01, 2026.",
+    "doc_id": "106720663",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Orchid Pharma Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745105",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Orchid Pharma Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106745180",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 03, 2026.",
+    "doc_id": "106768815",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Change in Management — appointment of cost auditor and change in designation of a Director.",
+    "doc_id": "106768846",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106773973",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Investor Roadshow Scheduled to be held in Mumbai'.",
+    "doc_id": "106786470",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI ( Listing obligation and Disclosure Requirement) Regulations, 2015'.",
+    "doc_id": "106788354",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Trading Approval of Equity Shares issued and allotted under Scheme of Amalgamation'.",
+    "doc_id": "106790052",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 20, 2026.",
+    "doc_id": "106822709",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106822714",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — a press release dated October 24, 2026, titled \"Announcement under Regulation 30 regarding the licensing and supply agreement with Laboratorio Libra S.A.(\"Libra\"}\".",
+    "doc_id": "106827641",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Orchid Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860726",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Board comments on fine levied by the Exchange'.",
+    "doc_id": "106862823",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — Investor Roadshow Scheduled To Be Held In Mumbai",
+    "doc_id": "106879553",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Orchid Pharma makes cephalosporin antibiotic APIs (active ingredients), oral and sterile, in a roughly 2:1 oral-to-sterile mix. About 80% of sales are exports. In FY26 about 30% of sales went to regulated markets and 70% to the rest of the world. Since 10 July 2026 it has also included Dhanuka Laboratories, which adds more cephalosporin capacity and a small non-penicillin, non-cephalosporin (NPNC) API and formulation business of about ₹20–25 crore a quarter. It also runs a small Indian hospital brand business (AMS) selling its own antibiotic Orblicef and other injectables. Restated combined revenue was ₹1,233 crore in FY26. Trailing-four-quarter sales to September 2026 were ₹1,220 crore.",
+  "new": [
+   {
+    "name": "Exblifep (cefepime/enmetazobactam) global rights and out-licensing",
+    "kind": "acquisition",
+    "what": "Orchid invented enmetazobactam and earlier depended on a royalty from Allecra. After Allecra's insolvency, Orchid bought back the global rights and the Exblifep trademark. It now earns royalties from Advanz in Europe and milestone and licence income from new partners. It has signed Pharmasyntez (Russia, estimated 10-year sales of US$178 million) and Laboratorio Libra (9 Latin American markets, US$80 million). It hopes to sign three to four more licences over the next two quarters. A US deal, which earlier was expected 'within this year', is now described as only at a preliminary stage with no timeline.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisition of global rights completed by November 2025; Russia licence July 2026, Latin America licence October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "current annual run rate",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We still maintain the lifetime sales would be between $1 billion to $2 billion overall during the life of the patent (partner sales, not Orchid revenue)",
+     "market": "Signed partners' estimated 10-year sales: US$178 million Russia plus US$80 million Latin America, US$258 million combined"
+    },
+    "numbers_note": "Royalty and milestone run rate of US$3–4 million a year is about ₹26–34 crore at an assumed ₹85 per US$; the documents give no rupee figure. The US$ market figures are partners' end-sales, not Orchid's income.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The current royalty and milestone run rate of US$3–4 million (about ₹26–34 crore) is roughly 2–3% of ₹1,220 crore of sales. Management expects significantly more commercial sales about two years from now as partners register the product, but Orchid's share of the US$1–2 billion lifetime partner sales is not stated.",
+    "earnings_effect": "Royalties are high-margin income that management says falls to the bottom line. They are booked as royalty income, not in the sales line.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I can say the current run rate of royalties and milestone payments that we have started receiving from this business is to the order of $3 million-$4 million per year."
+     },
+     {
+      "doc": "T5",
+      "quote": "the acquisition of global rights to Enmetazobactam and the trademark Exblifep has now been formally completed."
+     },
+     {
+      "doc": "T1",
+      "quote": "U.S. market is currently not at advanced stages."
+     }
+    ],
+    "watch": "Partners must still register the product country by country, which takes 12–24 months, and the US, the largest market, has no deal or timeline."
+   },
+   {
+    "name": "7-ACA fermentation plant at Jammu (backward integration)",
+    "kind": "capacity",
+    "what": "Orchid is building a 1,000 tonnes-per-year fermentation plant in Jammu to make 7-ACA, its largest imported raw material, which is now bought from a few Chinese makers. Pilot technology from an external consultant has been validated at the minimum commercial yield. Commercial operations are scheduled for March 2027. Long-term, about 20% of output would be sold to third parties and the rest converted in-house into downstream intermediates and APIs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project under construction through FY26; fermenters erected by November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 750,
+     "target": "our ramp-up plan is to go to about 80% to 100% by the end of the first year; long-term 80% in-house use and 20% selling to third party",
+     "market": "7-ACA price has hovered around $50 plus/minus 10% for five to six years"
+    },
+    "numbers_note": "The ₹750 crore capex is before a cost overrun that management says is due to commodity prices and has not quantified.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Twenty percent of 1,000 tonnes is 200 tonnes. At the stated price of about $50 per kg, that is about US$10 million, or roughly ₹85 crore at an assumed ₹85 per US$, which is about 7% of ₹1,220 crore of sales. Downstream products made from the rest would add further sales, but their value is not stated.",
+    "earnings_effect": "It should lower raw-material cost; management says rupee depreciation favours it 'significantly'. Earlier guidance was about 5% additional EBITDA margin on downstream products. A two-year PLI benefit and Jammu GST and tax benefits are expected.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The plant is designed for a capacity of 1,000 metric tons per annum, and commercial operations are currently scheduled for March of 2027."
+     },
+     {
+      "doc": "T2",
+      "quote": "With respect to utilization, our long-term guidance on this is 80% in-house use and 20% selling to third party."
+     },
+     {
+      "doc": "T1",
+      "quote": "Part of the fund will be used to fund the cost overrun of the 7-ACA project."
+     }
+    ],
+    "watch": "Fermentation scale-up from pilot is about 800x and could take longer than 12 months to stabilise, and Chinese suppliers could cut 7-ACA prices."
+   },
+   {
+    "name": "Cefiderocol manufacturing and India marketing (Shionogi/GARDP/CHAI)",
+    "kind": "partnership",
+    "what": "Orchid is building a sterile facility with capacity of 1 million vials to make cefiderocol, a last-line antibiotic, under licence for 135 low- and middle-income countries including India. Manufacturing is on a cost-plus basis with a fixed 20–25% PBT. GARDP and Shionogi have agreed to give Orchid the India marketing licence, but the agreement is not yet signed. Commissioning is targeted for December 2026. In the latest call, management said manufacturing will be completed by March 2027 and the drug could be commercialised around September–October 2027, after about six months for a DCGI (Indian regulator) licence; this is later than the Q2–Q3 calendar 2027 launch given in May.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project under construction since FY26; API already made at pilot stage by February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 173,
+     "target": "it could be around 400,000 vials for the first few years depending on which all geographies open",
+     "market": "135 low and medium income countries; management feels 30%–40% may be consumed in India"
+    },
+    "numbers_note": "₹173 crore is the amount invested as of 30 September 2026. Earlier the project was described as US$20–25 million. The company has not stated a price per vial.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management estimates about 400,000 vials a year in the first years against 1 million vials of capacity. Because no realisation per vial is stated, revenue cannot be sized from the documents.",
+    "earnings_effect": "Manufacturing earns a guaranteed fixed PBT of about 20–25% on a cost-plus basis. A separate margin for India marketing is still under negotiation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On cefiderocol, the project is at an advanced stage with INR173 crores invested as of September 30, 2026."
+     },
+     {
+      "doc": "T3",
+      "quote": "our agreement is designed to be a cost-plus basis where we are guaranteed a fixed PBT."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is our estimate that it could be around 400,000 vials for the first few years depending on which all geographies open."
+     }
+    ],
+    "watch": "The launch depends on a DCGI clinical-trial waiver, on validation, and on GARDP signing distributors, and the timeline has already moved toward late 2027."
+   },
+   {
+    "name": "AMS hospital antibiotics business in India",
+    "kind": "business_line",
+    "what": "This is Orchid's own branded hospital sales platform for critical-care antibiotics in India. It sells Orblicef, ceftaroline (ORTARO, where Orchid is the only supplier besides Pfizer) and newly launched aztreonam-avibactam, 15 products in all. It works regularly with more than 120 hospitals and is growing 10–15% a quarter. It is also meant to be the launch platform for cefiderocol in India.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Orblicef launched October 2024; platform in market about one and a half years",
+    "numbers": {
+     "revenue_cr": 5,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 15,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I mean I'll be happy if we do INR20 crores (FY27)",
+     "market": "about 1,200 tertiary care hospitals in India"
+    },
+    "numbers_note": "The growth figure is the upper end of the stated 10–15% quarter-on-quarter growth. Cipla's sales of the same molecule are not included.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹20 crore FY27 aspiration is about 1.6% of ₹1,220 crore of sales. Cefiderocol marketing could add to this later, but no figure is given.",
+    "earnings_effect": "It is still loss-making but improving: the EBITDA drag is about ₹1.5 crore a quarter, down from about ₹8 crore a year earlier. Management treats it as an investment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are now working with more than 120 hospitals on a regular basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "The AMS business continues to be run with financial discipline, and its quarterly EBITDA drag has come down to approximately INR1.5 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "I mean I'll be happy if we do INR20 crores."
+     }
+    ],
+    "watch": "The business is small and constrained by hiring of sales staff, so it stays immaterial unless cefiderocol marketing rights are signed."
+   },
+   {
+    "name": "US sterile cephalosporin formulations (fill-finish and ANDAs)",
+    "kind": "business_line",
+    "what": "Orchid plans to add fill-finish and formulation capability at the cefiderocol site so it can sell sterile finished products in the US. It plans five to six products by 2030, including ceftazidime-avibactam, ceftaroline and ceftolozane-tazobactam. The first ANDAs (US generic approval filings) will go through a contract manufacturer. An earlier ceftazidime-avibactam filing drew FDA objections, and the next filings are at least six to eight months away.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Strategy announced May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "five to six large sterile products catering to nearly two-thirds of the U.S. Cephalosporin market; guidance is still 2030",
+     "market": "approximately $1.2 billion US cephalosporin opportunity"
+    },
+    "numbers_note": "The US$1.2 billion market is about ₹10,200 crore at an assumed ₹85 per US$. It is the total market, not Orchid's expected sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given, and management says nothing starts before 2028, so its size three years out cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Over the next few years, Orchid plans to launch approximately five to six large sterile products catering to nearly two-thirds of the U.S. Cephalosporin market"
+     },
+     {
+      "doc": "T3",
+      "quote": "This overall opportunity size is estimated at approximately $1.2 billion."
+     },
+     {
+      "doc": "T1",
+      "quote": "Not in the immediate, I would say. At least six to eight months away."
+     }
+    ],
+    "watch": "No ANDA has yet been filed or accepted, and a prior US filing drew objections."
+   },
+   {
+    "name": "Amalgamation of Dhanuka Laboratories",
+    "kind": "acquisition",
+    "what": "Dhanuka Laboratories, a promoter-group cephalosporin and NPNC API and formulation maker, merged into Orchid effective 10 July 2026, with an appointed date of 1 April 2024. Comparative figures have been restated. Orchid issued 4.46 crore shares for the merger. Management is integrating procurement, manufacturing and capacities, and expects the first savings toward the end of FY27.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Effective 10 July 2026",
+    "numbers": {
+     "revenue_cr": 450,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 36,
+     "growth_pct": -10,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the merger itself can potentially contribute nearly 1% to 2% EBITDA margin expansion",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹450 crore against restated combined FY26 revenue of ₹1,233 crore. It is already inside reported sales, so it adds no new revenue going forward.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Dhanuka's ₹450 crore of FY26 revenue is about 36% of restated combined FY26 revenue of ₹1,233 crore and is already in the numbers.",
+    "earnings_effect": "Dhanuka has historically earned a lower EBITDA margin of 5–8%. Management expects 1–2 percentage points of combined margin expansion from synergies over time.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "Accordingly, the Scheme has become effective today, i.e. July 10, 2026"
+     },
+     {
+      "doc": "T3",
+      "quote": "we internally estimate that the merger itself can potentially contribute nearly 1% to 2% EBITDA margin expansion."
+     },
+     {
+      "doc": "T3",
+      "quote": "The revenue numbers are INR450 crores, which was INR500 crores last year"
+     }
+    ],
+    "watch": "Synergies are unproven, and Q2 FY27 included a roughly ₹5 crore impairment linked to the merger."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-07",
+    "kind": "licence",
+    "with": "Pharmasyntez JSC",
+    "what": "Licensing and supply agreement for Exblifep in Russia",
+    "opens": "Russian market for Exblifep, with estimated 10-year sales of US$178 million (partner sales). Registration is expected to take about 1.5–2 years.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "the Company has entered into a licensing and supply agreement with Pharmasyntez JSC, Russia."
+   },
+   {
+    "date": "2026-10-24",
+    "kind": "licence",
+    "with": "Laboratorio Libra S.A.",
+    "what": "Licensing and supply agreement for Exblifep in 9 Latin American markets",
+    "opens": "Chile, Uruguay, Panama, El Salvador, Guatemala, Ecuador, Honduras, Paraguay and Costa Rica, with estimated sales potential of US$80 million (partner sales)",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "the Company has entered into a licensing and supply agreement with Libra."
+   },
+   {
+    "date": "2026-07-10",
+    "kind": "acquisition",
+    "with": "Dhanuka Laboratories Limited",
+    "what": "Amalgamation of the promoter-group API company into Orchid",
+    "opens": "Additional cephalosporin capacity, an NPNC API and formulation business, and merger synergies",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Accordingly, the Scheme has become effective today, i.e. July 10, 2026"
+   },
+   {
+    "date": "2025-11-11",
+    "kind": "acquisition",
+    "with": "Allecra (insolvent licensee)",
+    "what": "Acquisition of global rights to enmetazobactam and the Exblifep trademark",
+    "opens": "Full control of worldwide licensing and the economics of Exblifep, including Advanz's European royalties",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "the acquisition of global rights to Enmetazobactam and the trademark Exblifep has now been formally completed."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Shionogi and GARDP",
+    "what": "Cefiderocol manufacturing licence for 135 countries. The India marketing licence is agreed but not yet signed.",
+    "opens": "A last-line antibiotic for India and low- and middle-income countries, sold through the AMS platform",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "GARDP and Shionogi have agreed to give, provide the marketing license to us only."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "External fermentation technology consultant (not named)",
+    "what": "Strain and process technology for the 7-ACA plant, with a royalty incentive for yield improvement",
+    "opens": "Fermentation capability to make 7-ACA in-house",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have reached already the minimum required for commercialization as per the agreement with the consultant."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Oral cephalosporin APIs, especially cefixime, remain under price and overcapacity pressure after an FY26 downturn that management called among the worst in 15–20 years",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The oral businesses seem to still have some constraints, probably because of less demand or maybe too much capacity."
+   },
+   {
+    "condition": "Injectable cephalosporin demand and pricing have recovered",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We find that the injectable business has seen recovery."
+   },
+   {
+    "condition": "Higher fuel and energy costs due to the war in the Middle East",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Fuel and energy costs were nearly 30% higher year-on-year, which we are all aware due to the ongoing war in the Middle East."
+   },
+   {
+    "condition": "Stable 7-ACA prices combined with a weaker rupee improve the economics of making 7-ACA domestically",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Considering the current devaluation of Indian currency, we would say that it favors us significantly."
+   },
+   {
+    "condition": "Weak demand in Europe, a higher-margin regulated market",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "To be honest with you, Europe is not doing so well in terms of the demand."
+   }
+  ],
+  "summary": "Orchid is a cephalosporin API maker coming out of a severe FY26 price downturn. In Q2 FY27 sales grew 14% to ₹341 crore, but EBITDA excluding other income was only about ₹24 crore, or about ₹34 crore adjusted for two ₹5 crore one-offs. Its genuinely new engines are Exblifep out-licensing, the Jammu 7-ACA fermentation plant, cefiderocol manufacturing, a small Indian hospital brand business, and a planned US sterile formulations entry. Today only Exblifep earns money, at a royalty and milestone run rate of US$3–4 million (roughly 2–3% of sales, mostly high-margin), and the AMS business sells about ₹5 crore a quarter at a small loss. The 7-ACA plant (₹750 crore plus an unquantified overrun, starting March 2027) is mainly a cost-saving backward integration. External sales of about 20% of output could be worth roughly 7% of sales at the stated $50/kg. Cefiderocol carries a fixed 20–25% PBT, but its revenue cannot be sized because no price per vial is stated. Timelines have slipped since the May call: the US Exblifep deal is now only preliminary, cefiderocol's India launch is now expected around September–October 2027, and the 7-ACA cost overrun is part of why the board approved a possible equity fundraise. The fermentation scale-up, DCGI approvals and partner registrations all remain unproven.",
+  "nothing_new_because": null
+ }
+}

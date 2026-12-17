@@ -1,0 +1,717 @@
+{
+ "symbol": "URBANCO",
+ "stamp": "c5e593138e5ee587ae7753ec406ce17e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:58",
+ "usage": {
+  "input": 111613,
+  "output": 12745,
+  "seconds": 104
+ },
+ "cost_usd": 0.701352,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1874.0,
+   "sales_prev_ttm_cr": 1333.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 537.0,
+   "sales_growth_latest_quarter": 0.41315789473684217,
+   "opm_pct": -36.0,
+   "industry": "E-Retail/ E-Commerce",
+   "broad_industry": "Retailing",
+   "market_value_rank": 310
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821329",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721258",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616187",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514686",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106827041",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106473084",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Outcome of Board Meeting — Outcome of Nomination and Remuneration Committee meeting held on January 13, 2026 - Grant of 565,100 stock options under the Employee Stock Option Scheme, 2015.",
+    "doc_id": "106495630",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Incorporation — Incorporation of Urban Essentials General Trading L.L.C a wholly owned subsidiary of Urban Home Experts Pte Limited",
+    "doc_id": "106495976",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Outcome of BM regarding Approval of Financial Results (Standalone and Consolidated) of the Company for the Quarter and Nine months ended December 31, 2025",
+    "doc_id": "106506218",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Shareholders Letter dated January 23, 2026",
+    "doc_id": "106506234",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Media Release on financial results (standalone and consolidated) for quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106506273",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106506302",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Urban Company Limited has submitted to the Exchange, Outcome of BM regarding Approval of Financial Results (Standalone and Consolidated) of the Company for the Quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106506405",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled ''Urban Company and HDFC Pension Come Together to Secure the Future of 50,000+ Service Professionals.\".",
+    "doc_id": "106509383",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Urban Company partners'' net in-hand earnings rises to INR 28,332 per month; Top earners make INR 51,673 or 60% higher than entry level IT salaries\"\".",
+    "doc_id": "106519066",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release (Revised) — a revised press release dated February 04, 2026, titled \"Urban Company partners'' net in-hand earnings rises to INR 28,332 per month; Top earners make INR 51,673 or 60% higher than entry level IT salaries\".",
+    "doc_id": "106519328",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106530912",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Urban Company''s InstaHelp crosses 50,000 daily bookings in less than 1 year of launch\".",
+    "doc_id": "106542305",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"Urban Company and International Labour Organization collaborate to expand e-Shram registration for UC service professionals\".",
+    "doc_id": "106548166",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Disclosure under Regulation 3(3) of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 Submission of ESOP Trust Deed'.",
+    "doc_id": "106553724",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Press Release titled - Mobility as a Multiplier: Two-Wheeler Ownership Boosts Women Professionals Earnings by 14%, Urban Company Report Finds\".",
+    "doc_id": "106567319",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Press Release — a press release dated March 28, 2026, titled \"Urban Company s InstaHelp Crosses 1 Million Monthly Delivered Bookings; Becomes Fastest-Growing Vertical in Company History\".",
+    "doc_id": "106573060",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106609745",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Urban Company Limited has submitted to the Exchange, the audited financial results standalone and consolidated for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106614564",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a Media release dated May 08, 2026, titled \"Media release on the financial results (standalone and consolidated) of the Company for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106614594",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Shareholders Letter dated May 08, 2026",
+    "doc_id": "106614612",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Action(s) taken or orders passed — Receipt of an order from the Office of Divisional Commissioner, Revenue Department: Stamp & Registration Branch, Government of National Capital Territory of Delhi",
+    "doc_id": "106623705",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106645968",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Sale or disposal — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Update",
+    "doc_id": "106651641",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — the Intimation regarding 12th Annual General Meeting of Members of the Company for the financial year 2025- 26",
+    "doc_id": "106654129",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Resignation — change in Senior Management Personnel of the Company",
+    "doc_id": "106694559",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694574",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Urban Company Limited has submitted to the Exchange, Outcome of BM regarding Approval of Financial Results (Standalone and Consolidated) of the Company for the Quarter ended June 30, 2026",
+    "doc_id": "106719193",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Shareholders Letter and Report dated July 31, 2026",
+    "doc_id": "106719225",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Media Release on financial results (standalone and consolidated) for quarter ended June 30, 2026\".",
+    "doc_id": "106719233",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Press Release — a press release dated August 02, 2026, titled \"InstaHelp by Urban Company crosses 1,00,000 daily delivered orders\".",
+    "doc_id": "106721266",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Urban Company launches Native M3 Pro with 3-year unconditional warranty and long-life filtration\".",
+    "doc_id": "106726190",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Disclosure under Regulation 3(3) of the SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 Submission of Amended and Restated Urban Company ESOP Trust Deed'.",
+    "doc_id": "106752817",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-23",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106753676",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Receipt of Show Cause Notice from GST Authorities",
+    "doc_id": "106801399",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Urban Company Limited has submitted to the Exchange, Approval for Financial Results (Standalone and Consolidated) of the Company for the Quarter and half year ended September 30, 2026 and fund raising",
+    "doc_id": "106820169",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Shareholders Letter & Report dated October 16, 2026",
+    "doc_id": "106820192",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a Media release dated October 16, 2026, titled \"Media release on the financial results (standalone and consolidated) of the Company for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106820204",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026 - Approval for Financial Results (Standalone and Consolidated) of the Company for the Quarter and half year ended September 30, 2026 and fund raising",
+    "doc_id": "106820216",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Qualified Institutional Placement — Qualified institutions placement",
+    "doc_id": "106862833",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 19, 2026.",
+    "doc_id": "106866110",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Qualified Institutional Placement — Closure of Issue of qualified Institutional Placement",
+    "doc_id": "106866582",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Urban Company raises 2,500 crore through Qualified Institutions Placement\".",
+    "doc_id": "106866924",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Urban Company enters air conditioners with Native AC, backed by a 5-year unconditional warranty\".",
+    "doc_id": "106871694",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Urban Company runs an app-based home services marketplace. It sends trained professionals for cleaning, beauty, salon and massage, AC and appliance repair, electrician, plumber and carpentry work and home improvement, mainly in India, and also in the UAE and Singapore, with a 50:50 joint venture in Saudi Arabia that it does not consolidate. It also sells its own 'Native' water purifiers and smart door locks, and runs InstaHelp, an on-demand house-help service. Of H1 FY27 revenue of ₹1,066 crore, India Consumer Services (excluding InstaHelp) contributed ₹693 crore (about 65%), Native ₹201 crore (about 19%) and International ₹140 crore (about 13%); InstaHelp is the small remainder. Sales over the last four quarters were ₹1,874 crore, up from ₹1,333 crore, and the latest quarter's operating margin was -36%, almost entirely because of heavy InstaHelp losses.",
+  "new": [
+   {
+    "name": "InstaHelp (on-demand house help)",
+    "kind": "business_line",
+    "what": "InstaHelp is a high-frequency service: house help (mainly cleaning) booked on the app and delivered within minutes. It mostly serves households whose regular help is absent. It did not exist at the start of FY26. In Q2 FY27 it delivered 6.23 million orders, up 63% on the previous quarter, with ₹71 crore of net transaction value. Management treats it as the platform's 'frequency layer': about 45% of new platform users in InstaHelp micro-markets now come through it. It is being run at a deliberate, large loss to win market leadership.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Launched in FY26: Q1 FY26 had 72,000 orders, and the business 'didn't exist at the start of FY26'.",
+    "numbers": {
+     "revenue_cr": 32,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 3.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Break-even for InstaHelp 'as far out as FY31'; net order value to reach 'roughly about ₹300' (about ₹200 an hour) at steady state, which would be a 'low single-digit' margin category.",
+     "market": "₹7,000 to ₹12,000 crore NTV a year in the top 15 cities (base case ₹7,000–8,000 crore)."
+    },
+    "numbers_note": "The ₹32 crore H1 FY27 revenue is read from a garbled segment table in the investor presentation (P1). It matches total revenue less the other three segments (1,066 − 693 − 201 − 140). The 3% share is that figure divided by ₹1,066 crore. Net transaction value was ₹124 crore in H1 FY27 and ₹71.0 crore in Q2 FY27. Adjusted EBITDA was a loss of ₹173.7 crore in Q2 FY27 and ₹306 crore in H1 FY27. Loss per order fell from ₹346 to ₹279. Orders grew 63% quarter on quarter, but no revenue growth rate is stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "InstaHelp revenue is about ₹32 crore of ₹1,066 crore in H1 FY27, roughly 3%. Orders are growing 63% quarter on quarter, and the stated market is ₹7,000–12,000 crore NTV. However, management expects order volumes to fall when prices are raised towards a ₹300 order value, and break-even is not expected before FY31. So a share in the mid-to-high single digits three years out is a judgment, not a stated target.",
+    "earnings_effect": "This is a heavy drag on earnings. Its Q2 FY27 adjusted EBITDA loss of ₹174 crore exceeded the ₹30 crore profit of the rest of the group. Management says losses will stay 'elevated for the next few quarters', with break-even only by FY31 and a low single-digit margin at steady state. Group adjusted EBITDA break-even is still targeted for Q3 FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In InstaHelp, we continue to be aggressive. Orders grew 63% quarter-on-quarter to reach 6.23 million, and in the micro-markets of InstaHelp, which run alongside our core business, about 45% of all new users to the platform now come through InstaHelp."
+     },
+     {
+      "doc": "T2",
+      "quote": "We believe the addressable market in the top 15 cities ranges anywhere from ₹7,000 to ₹12,000 crores NTV annually."
+     },
+     {
+      "doc": "T1",
+      "quote": "As we've said earlier, our break-even target for InstaHelp is as far out as FY31, so we're in no rush."
+     }
+    ],
+    "watch": "Net order value has fallen from ₹172 to ₹114 per order, and management itself expects orders to drop once prices rise towards ₹300, so the unit economics and the market size are not yet proven against funded competitors."
+   },
+   {
+    "name": "Native smart home products (water purifiers, smart locks)",
+    "kind": "product",
+    "what": "Native is the company's own brand of tech-led home devices. It started with water purifiers (M1/M2, launched October 2023) and smart door locks, and recently added the M3/M3 Pro purifier with a 3-year filter life and the Lock Ultra. It sells through the Urban Company app, e-commerce and, to a small extent, modern retail, and uses the existing service fleet for after-sales. It is now about a fifth of group revenue and growing about 49% a year. Filter renewals (about 75% of the eligible early cohort, at about ₹5.5k each) add recurring revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First water purifiers M1 and M2 launched in October 2023.",
+    "numbers": {
+     "revenue_cr": 201,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 18.9,
+     "growth_pct": 48.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "An analyst referred to a target of quadrupling Native's net revenue; management said 'We've not put a timeline to it deliberately' and that profitability is 'within touching distance'.",
+     "market": null
+    },
+    "numbers_note": "FY26 Native revenue was ₹267 crore (NTV ₹345 crore, up 122%). H1 FY27 NTV was ₹251 crore. H1 FY27 adjusted EBITDA was a loss of ₹18 crore, or −7.0% of NTV, against −10.1% a year earlier. The 18.9% share is ₹201 crore divided by ₹1,066 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Native is already ₹201 crore of ₹1,066 crore in H1 FY27, about 19%, growing 48.7% a year against about 43% for the group. If those rates hold, it stays in the 10–25% band.",
+    "earnings_effect": "Native is still loss-making but losses are narrowing: −25.1% of NTV in FY25, −8.9% in FY26 and −7.0% in H1 FY27. Management says R&D for new products is 'the bulk of the EBITDA losses', the underlying business is close to break-even, and gross margin is 47.8% of revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I think back in 2023 October, when we launched our first set of water purifiers M1 and M2 -- they completely changed the language of the category."
+     },
+     {
+      "doc": "T2",
+      "quote": "NTV grew 51% year-on-year to reach ₹119 crores, and net revenue grew 60% year-on-year to reach ₹95 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Native has been doing very well — growth has been strong, and margins have been improving, and we now believe we're within touching distance of profitability in Native"
+     }
+    ],
+    "watch": "Competition in water purifiers is heating up, including a disparagement dispute with Kent RO, and the new AC line adds R&D cost just as Native nears break-even."
+   },
+   {
+    "name": "Native residential air conditioners",
+    "kind": "product",
+    "what": "The Board approved adding residential air conditioners (Native Ultra and Native Ultra Air) to the Native portfolio. Pre-booking opened on November 26, 2026, exclusively on the Urban Company app, backed by a 5-year unconditional warranty. Management says it builds on 11–12 years of AC servicing data. It also says AC servicing volumes are about 10 times those of water purifiers and the category is about 10 times larger. The rollout will be slow and app-only, treated as a learning phase for the first one to two years.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Board approval intimated November 19, 2026; pre-booking from November 26, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it is not 'looking at any immediate numbers in the first one or two years'; it 'can become a fairly strong pillar for Native' over 5–10 years.",
+     "market": "About 12 million residential ACs were sold in India in FY26; volume is projected at about 19.6–24.6 million units by FY31E (10–15% CAGR), with premium ACs growing faster."
+    },
+    "numbers_note": "The market figures are unit volumes from a Redseer-sourced presentation slide, not rupee values.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management explicitly expects no meaningful numbers in the first one or two years and will sell only through its own app. Even though the market is large (about 12 million units a year), the documents support only a small share within three years.",
+    "earnings_effect": "This is an investment phase: management wants AC to not 'in any way, deviate' Native from its path to profitability, but adds R&D and launch cost. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "Pre-booking from November 26, 2026 exclusively"
+     },
+     {
+      "doc": "T1",
+      "quote": "We do almost 10 times more air conditioner servicing, repair and installation orders compared to water purifiers, and the category is also perhaps 10 times larger in terms of TAM."
+     },
+     {
+      "doc": "T1",
+      "quote": "I don't think we're looking at any immediate numbers in the first one or two years — I think it's all about keeping things in a learning phase"
+     }
+    ],
+    "watch": "Making and selling ACs against established brands is new territory for the company, and early losses could delay Native's break-even."
+   },
+   {
+    "name": "UC Instant (30–60 minute core services)",
+    "kind": "technology",
+    "what": "UC Instant lets customers get core services such as salon, cleaning, AC repair, electrician, plumber and carpenter within 30 to 60 minutes, instead of booking a slot ahead. It is enabled by denser micro-markets. It has been rolled out over the last few quarters in India's top cities and also in the UAE and Singapore, though coverage is still limited. Management credits it, along with denser micro-markets, for India core NTV growth accelerating from 19% to 29% and then 26% in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Rolled out 'through the last two quarters' before the July 2026 call (around Q3–Q4 FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate revenue is reported; UC Instant is part of India Consumer Services (₹693 crore revenue in H1 FY27, up 29.8%).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a delivery mode within the existing core business, not a separately reported revenue line, so the documents give nothing to size its own share.",
+    "earnings_effect": "Management says instant delivery raises partner utilisation and makes micro-markets more profitable without extra investment. No premium is charged today.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And this has allowed us, through the last two quarters, to roll out UC Instant, which is basically getting all our core services, be it Salon, Cleaning, AC Repair, Electrician's Plumber, Carpenter, etc, etc, between 30 to 60 minutes, so users don't have to wait and plan anymore."
+     },
+     {
+      "doc": "T4",
+      "quote": "In fact, on the contrary, as we flip micro markets, quote unquote, towards becoming more instantaneous in nature, partner utilization actually improves."
+     },
+     {
+      "doc": "T1",
+      "quote": "So right now, we don't charge any premium, and in the future, we're open"
+     }
+    ],
+    "watch": "Coverage is still limited, and whether the growth acceleration it is credited with lasts beyond easy comparison bases is not yet shown."
+   },
+   {
+    "name": "International (UAE, Singapore) turning profitable and accelerating",
+    "kind": "geography",
+    "what": "The company has operated in the UAE for over seven years and in Singapore for over six. Only recently has this become a fast-growing, profitable segment: revenue rose 82% in H1 FY27, and adjusted EBITDA turned positive (₹6 crore in FY26, ₹8 crore in H1 FY27). A new step-down subsidiary, Urban Essentials General Trading L.L.C., was incorporated in the UAE in January 2026; its purpose is not stated. Management calls International 'the second core profit engine' and rules out entering new countries.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Long-standing markets; adjusted EBITDA turned positive in FY26.",
+    "numbers": {
+     "revenue_cr": 140,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 13.1,
+     "growth_pct": 82.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Combined UAE plus Singapore serviceable market of about ₹52k crore."
+    },
+    "numbers_note": "NTV in H1 FY27 was ₹504 crore, up 70.6%. Q2 FY27 NTV growth was 66.2%. The 13.1% share is ₹140 crore divided by ₹1,066 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "International is already about 13% of H1 FY27 sales and growing much faster (82% revenue growth) than the group (about 43%).",
+    "earnings_effect": "Margins are positive and improving: −8.2% of NTV in FY25, 0.8% in FY26 and 1.6% in H1 FY27. Management says it is one and a half to two years behind India in margin maturity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to our international markets, we grew at 66.2% year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "The second point that I want to highlight is that our International business is now scaling fast and profitably and will become the second core profit engine of Urban Company in the coming time."
+     }
+    ],
+    "watch": "Growth is partly currency-aided (58% excluding currency in Q1 FY27), and the UAE is exposed to the Middle East conflict."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-23",
+    "kind": "partnership",
+    "with": "Amber Enterprises India Limited",
+    "what": "Agreement for the manufacture and supply of Native-brand products.",
+    "opens": "A second contract manufacturer for Native water purifiers, to reduce dependence on a single supplier and improve product quality as volumes grow.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "has considered and approved entering into an agreement with Amber Enterprises India Limited for manufacture and supply of the products under the ‘Native’ Brand of the Company."
+   },
+   {
+    "date": "2026-01-28",
+    "kind": "partnership",
+    "with": "HDFC Pension",
+    "what": "Pension coverage for service professionals.",
+    "opens": "Retirement savings for more than 50,000 service partners, which supports supply-side retention.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "Urban Company and HDFC Pension Come Together to Secure the Future of 50,000+ Service Professionals"
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "mou",
+    "with": "International Labour Organization",
+    "what": "Collaboration to expand e-Shram registration for service professionals.",
+    "opens": "Access to government social-security registration for its partners.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "Urban Company and International Labour Organization collaborate to expand e-Shram registration for UC service professionals"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Forest Essentials",
+    "what": "A co-developed line of Ayurvedic facials in the premium Luxe beauty category.",
+    "opens": "A premium beauty assortment.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "In our Luxe category, we've launched, you know, in partnership with Forest Essentials, a new line of Ayurvedic facials and solutions."
+   },
+   {
+    "date": "2025-01-01",
+    "kind": "joint_venture",
+    "with": "Partner not named in the documents (Kingdom of Saudi Arabia)",
+    "what": "A 50:50 JV for the Saudi business, which is deconsolidated; the old Saudi subsidiary was dissolved in May 2026.",
+    "opens": "Presence in Saudi Arabia with shared losses. JV NTV was ₹171 crore in H1 FY27 (up 144%), with its adjusted EBITDA margin improving from −54% to −15% of NTV.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "And as you might be aware, from the 1st of January, we've entered into a 50-50 JV in the Kingdom of Saudi Arabia."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Funded competitors in instant house help are subsidising orders heavily, which keeps InstaHelp prices low and losses high.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "Most of the investment today is actually not going into expanding coverage and expanding lots of new users into the TAM; where it's actually going into is artificially subsidising orders largely of repeat users."
+   },
+   {
+    "condition": "AI is being used across support, quality audits, training, fraud detection and coding, which lowers costs.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "more than 90-95% of our code now is written by AI, and we are seeing a lot of leverage in our engineering costs and headcount therein."
+   },
+   {
+    "condition": "New social-security rules may require contributions for gig workers; the rate and method are not yet known.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "On the gig workers, while, you know, the government has announced intent, the method of computation and the rate of contribution is still unclear."
+   },
+   {
+    "condition": "Conflict in the Middle East has weighed on UAE demand, though management says growth held up.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "UAE is a very large market for us, and despite the war, it has continued to grow very well"
+   },
+   {
+    "condition": "Water-purifier incumbents are competing aggressively, including Kent RO advertising against Native; the company sued over it.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F034",
+    "quote": "Kent RO launched a"
+   }
+  ],
+  "summary": "Two things are genuinely new at Urban Company. The first is InstaHelp, an on-demand house-help service launched in FY26 that delivered 6.23 million orders in Q2 FY27 (up 63% on the previous quarter). Its revenue is still only about 3% of sales, but its adjusted EBITDA loss of ₹174 crore in the quarter is what makes the whole company loss-making. The second is Native, the own-brand device business. It began with water purifiers in October 2023 and is already about 19% of sales (₹201 crore in H1 FY27, up 49%), close to break-even, and has just opened AC pre-bookings, which management says will be a slow learning phase with no meaningful numbers for one to two years. The core India services business is accelerating (26–29% NTV growth) with the faster UC Instant delivery model and rising margins (5.3% of NTV in H1 FY27), and International is growing 70–80% and now profitable. To fund all of this, the company raised ₹2,500 crore through a QIP in November 2026, on top of ₹1,901 crore of cash and treasury investments. The company still targets group adjusted EBITDA break-even by Q3 FY28 and ₹1,000 crore of adjusted EBITDA by FY31, almost all from the core businesses. What remains unproven is whether InstaHelp can lift its price per order from ₹114 to about ₹300 against funded rivals without losing volume, and whether the AC launch can be absorbed without delaying Native's profitability.",
+  "nothing_new_because": null
+ }
+}

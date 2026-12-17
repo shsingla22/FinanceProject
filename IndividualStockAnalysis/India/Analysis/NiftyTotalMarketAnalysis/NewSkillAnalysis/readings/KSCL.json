@@ -1,0 +1,549 @@
+{
+ "symbol": "KSCL",
+ "stamp": "9d2d6f67651c4324d125f08b541f1c1d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:28:22",
+ "usage": {
+  "input": 85390,
+  "output": 11505,
+  "seconds": 92
+ },
+ "cost_usd": 0.57166,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1303.96,
+   "sales_prev_ttm_cr": 1341.73,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 244.14,
+   "sales_growth_latest_quarter": 0.11530379168570115,
+   "opm_pct": 0.25,
+   "industry": "Other Agricultural Products",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 910
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840308",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749898",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106648996",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533423",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106443251",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106833892",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106743127",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates on Acquisition of 30% Equity Holding in Aditya Agritech Privte Limited by Kaveri Seed Company Limited. This is further to our communication dated 19th May, 2025.",
+    "doc_id": "106437854",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Kaveri Seed Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025, which was approved at its Board Meeting held on 09th February, 2026.",
+    "doc_id": "106526030",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press release on Un-audited Standalone and Consolidated financial results of the Company for the quarter and nine months ended 31st December, 2025.\".",
+    "doc_id": "106527132",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates that the Nomination and Remuneration Committee at its meeting held on March 30, 2026 approved the grant of 1,42,352 (One Lakh Fourty Two Thousand Three Hundred and Fifty Two) Options to eligible employees of the Company exercisable into equivalent number of fully paid-up equity shares of Rs 2/- each acquired by the Kaveri Employees Trust through the secondary market route.",
+    "doc_id": "106573878",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates regarding the intimation of Disclosure on receipt of Order from the Income Tax Department under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106575529",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates regarding the Intimation of Disclosure of Receipt of Order from the Income Tax Department under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106583205",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates regarding an intimation of Disclosure on Receipt of favorable Order from the Income Tax Department dated 08th April, 2026 for the Assessment Year 2023-24.",
+    "doc_id": "106583520",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General Updates Annual Compliance status certificate from an Independent Auditor in accordance with the SEBI Order number WTM/SKM/CFD/12/2021-22, dated 19th April, 2021 read with its corrigendum order no. WTM/SM/CFD/5/2022-23, dated 30th November, 2022 for Kaveri Seed Company Limited. In relation to Pawan Private Trust (Acquirers), as per the conditions mentioned in para 5(j) of the SEBI Order, pl",
+    "doc_id": "106591447",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — General update of Annual Compliance status certificate from an Independent Auditor in accordance with the SEBI Order number WTM/SKM/CFD/12/2021-22, dated 19th April, 2021 read with its corrigendum order no. WTM/SM/CFD/5/2022-23, dated 30th November, 2022 for Kaveri Seed Company Limited. In relation to Madhushree Private Trust (Acquirer), as per the conditions mentioned in para 5(j) of the SEBI Ord",
+    "doc_id": "106591451",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Kaveri Seed Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641081",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release dated 26th May, 2026 on the Audited Standalone and Consolidated Financial Results of the Company for the quarter and year ended 31st March, 2026.\".",
+    "doc_id": "106641828",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — General Updates of intimation of Receipt of Notice of Hearing from the Income Tax Appellate Tribunal, Hyderabad Benches.",
+    "doc_id": "106653975",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Retirement — Retirement of Mr. K.V. Chalapathi Reddy, Chief Financial Officer and Key Managerial Personnel is retiring from the services of the Company upon attaining the age of Superannuation/ retirement, in accordance with the terms of his employment with effect from the close of business hours on July 31, 2026.",
+    "doc_id": "106717663",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Intimation of Receipt of Notice of Hearing from the Income Tax Appellate Tribunal, Hyderabad benches.'.",
+    "doc_id": "106729107",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Kaveri Seed Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741377",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press Release on Un-audited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th June, 2026.\".",
+    "doc_id": "106743041",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates on the Company has sent a letter providing a web-link including the exact path, where complete details of the Annual Report for the FY 2025-26, are available to those Members who have not registered their email addresses with the Company / Registrar & Transfer Agent / Depositories.",
+    "doc_id": "106770140",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates on Book Closure for the purpose of 39th AGM scheduled to be held on Tuesday, 29th September, 2026.",
+    "doc_id": "106770381",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates on the Company has received a Notice of Hearing in Appeal No.ITA2422/Hyd/2026 filed by the Income Tax Department before the Income Tax Appellate Tribunal, Hyderabad Benches against the order passed by the Hon'ble Commissioner of Income Tax (Appeals) for the Assessment Year 2022-23.",
+    "doc_id": "106784404",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Kaveri Seed Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and Interim Dividend for the FY 2026-27.",
+    "doc_id": "106831939",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Management — change in Management in connection with appointment of Mr. M. Bhanu Prakash as Chief Financial Officer and Key Managerial Personnel of the Company w.e.f 28th October, 2026.",
+    "doc_id": "106831996",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release \". Press Release dated 28th October, 2026 on the Un-audited Standalone and Consolidated Financial Results of the Company for the quarter ended 30th September, 2026.",
+    "doc_id": "106833907",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Intimation of Payment Date of Interim Dividend for the FY 2026-27 .'.",
+    "doc_id": "106857172",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kaveri Seed Company develops, produces and sells hybrid and varietal seeds to Indian farmers through dealers. It also exports a small but fast-growing amount. Its main crops are cotton, maize, hybrid rice, selection (varietal) rice and vegetables, plus 'others' (bajra, mustard, sunflower, wheat and similar). FY26 revenue from operations was ₹1,303.77 crore. In H1 FY27 (standalone), revenue of ₹940.44 crore split into non-cotton ₹718.40 crore and cotton ₹222.04 crore (about 24%). Within non-cotton, hybrid rice was ₹264.4 crore, selection rice ₹169.5 crore, maize ₹188.5 crore, vegetables ₹26.0 crore and others ₹70.1 crore. Management says cotton has fallen from close to 85-90% of revenue at its peak to under 20-25% today, and that sales are heavily concentrated in the Kharif (Q1) season.",
+  "new": [
+   {
+    "name": "Export business",
+    "kind": "geography",
+    "what": "The company sells seed overseas through local distributors, who sell under their own brand or Kaveri's. Trials have been completed in the Philippines, Vietnam and Indonesia. Exports grew 2.63 times in H1 FY27, and export-led hybrid paddy lifted Q2 hybrid rice revenue from ₹2.37 crore to ₹17.33 crore. This is one of the few parts of the business growing through a weak domestic season.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Management describes efforts in new international markets over the last five years; growth accelerated in FY26 (about 90%) and FY27.",
+    "numbers": {
+     "revenue_cr": 33.07,
+     "revenue_period": "H1 FY27 (vs ₹12.56 crore in H1 FY26)",
+     "share_of_sales_pct": null,
+     "growth_pct": 163,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the August 2026 call: 'in the next 3 years, we'll reach RS. 100 crores' (pulled in from an earlier 5-year target).",
+     "market": null
+    },
+    "numbers_note": "Growth of 163% is the stated 2.63-times rise. The figures conflict across calls. On the October 2026 call management said exports had grown from Rs. 10-12 crore to 'almost like Rs. 65-70 crores now' (transcript text garbled), while in November 2025 it guided FY26 exports to about ₹35 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated ₹100 crore target within three years equals about 7.7% of the ₹1,304 crore trailing four-quarter sales. H1 FY27 exports of ₹33.07 crore equal about 3.5% of H1 standalone revenue of ₹940.44 crore.",
+    "earnings_effect": "Management says export margins will be in line with the existing business, at 25% to 30%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Export business increased significantly from ₹12.56 crore to ₹33.07 crore"
+     },
+     {
+      "doc": "T2",
+      "quote": "But in the next 3 years, we'll reach RS. 100 crores, both in terms of vegetables and"
+     },
+     {
+      "doc": "T2",
+      "quote": "It will be in line with what we get now. It should be in between that 25% to 30%."
+     }
+    ],
+    "watch": "Export revenue is still small and lumpy, the stated size of the business differs between calls, and an earlier attempt to build a brand in Bangladesh was slower than hoped."
+   },
+   {
+    "name": "Own-brand overseas subsidiaries in eight countries",
+    "kind": "geography",
+    "what": "The Board has approved wholly owned subsidiaries in Tanzania, Kenya, Vietnam, Thailand, the Philippines, Indonesia, Zambia and Peru. They will handle product registration, research for seed and vegetable crops, and marketing and distribution. The aim is to move from selling through distributors to selling under Kaveri's own brand. Management said on the October 2026 call that registration and trials take 3-4 years and that a business there would take at least 4-5 years to start; it called the investment minimal.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval disclosed with Q2 FY27 results (October 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No investment amount is stated; management described it only as minimal (October 2026 call, garbled text).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for the subsidiaries. Management expects at least 4-5 years before business starts, which is beyond the three-year horizon.",
+    "earnings_effect": "Not stated beyond a 'minimum investment' in the registration phase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Wholly owned subsidiaries in Tanzania, Kenya, Vietnam, Thailand, Philippines, Indonesia, Zambia and Peru"
+     },
+     {
+      "doc": "T4",
+      "quote": "Our efforts in entering into newer international markets in the last five years and increasing registration of our seeds in these countries are expanding at ground level and delivering good results on our export front."
+     }
+    ],
+    "watch": "Registration and brand building abroad take years and may not produce revenue within the next three years."
+   },
+   {
+    "name": "New cotton hybrids, including the northern cotton markets",
+    "kind": "product",
+    "what": "Cotton hybrids launched in the last three years now make up 37.7% of cotton sales, up from 21.4% a year earlier and from 10.3% two years ago. Management says they have built a base in Haryana, Punjab and Rajasthan, where Kaveri roughly doubled its cotton sales from a small base. Management expects 80-90% of cotton sales to come from new hybrids in 3-4 years. Total cotton revenue was nonetheless flat to slightly down in H1 FY27 because of illegal seed and lower acreage.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Hybrids launched over the last three years; the share rose from 10.3% to 30.05% in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Total cotton revenue was ₹222.04 crore in H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In May 2026 management guided cotton growth of 'more than 20-odd percent' for FY27. In October 2026 it said it can double cotton sales in the next 3-4 years (transcript text garbled).",
+     "market": null
+    },
+    "numbers_note": "The 37.7% figure is a share of cotton revenue, not of total company sales. The FY27 cotton growth guidance has not been met so far: H1 cotton revenue fell 1.3%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Cotton was ₹222.04 crore in H1 FY27, with new hybrids at 37.7% of it. If cotton doubles towards about ₹500 crore as management hopes, and 80-90% comes from new hybrids, new cotton hybrids could reach roughly a quarter of today's ₹1,304 crore sales. Much of this would replace older hybrids rather than add to total sales.",
+    "earnings_effect": "Cotton is lower-margin than the rest of the business because MRP is capped. Management says Kaveri still realises more per packet than most rivals; cotton EBITDA margin was described as about 15%, versus about 35% historically.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Despite challenges such as illegal cotton and lower acreage, cotton volumes were maintained vis-à-vis last year; new products' contribution rose from 21.4% to 37.7%"
+     },
+     {
+      "doc": "T3",
+      "quote": "Contribution for new cotton hybrids improved significantly, increasing from 10.3% to 30.05%, demonstrating strong acceptance of newly launched hybrids"
+     },
+     {
+      "doc": "T2",
+      "quote": "In cotton, the MRP is capped."
+     }
+    ],
+    "watch": "Rising new-hybrid share has not yet produced cotton sales growth, and illegal seed and capped prices could keep cotton flat."
+   },
+   {
+    "name": "Single-cross maize hybrids",
+    "kind": "product",
+    "what": "Newer single-cross maize hybrids contributed 21.8% of the maize portfolio in H1 FY27. Management says the pipeline hybrids now target both Kharif and Rabi and all regions, including Madhya Pradesh, where Kaveri has been weak. Maize revenue overall fell 36.3% in H1 FY27 because of the Karnataka rainfall deficit.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Recent launches; above 20% of maize sales by Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Total maize revenue was ₹188.47 crore in H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 21.8% figure is a share of maize revenue, not of total company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No target is given. At 21.8% of ₹188.47 crore of H1 maize revenue, these hybrids are a low single-digit share of company sales today.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Our new single-cross maize hybrids are doing well. They now make up more than 20% of our maize sales."
+     }
+    ],
+    "watch": "Maize depends on rain in Karnataka and the south, and the company is late into Madhya Pradesh, where acreage is growing."
+   },
+   {
+    "name": "New hybrid rice products KRH7344 and KRH7227",
+    "kind": "product",
+    "what": "Two new hybrid paddy products launched in FY27 made up 62% of the new-product bucket within hybrid rice in their first season. Management says they target markets different from its main hybrid rice product, 468, on which hybrid rice revenue still largely depends.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "First season in Kharif FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Total hybrid rice revenue was ₹264.4 crore in H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said new products are 'below 20%, 20%, 25%' of hybrid rice, but this statement is unclear.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given for these two products.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We launched 2 new hybrids paddy products, KRH7344 and KRH7227 in their very first season. They brought in 62% of our new product sales."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, they are altogether in different markets. Most of the new launches are in the different markets."
+     }
+    ],
+    "watch": "Hybrid rice remains heavily dependent on a single hybrid, 468."
+   },
+   {
+    "name": "Mustard and sunflower (within 'others')",
+    "kind": "product",
+    "what": "Smaller crops are growing fast from a low base. The 'others' segment (mustard, sunflower, bajra, wheat) rose 71.6% to about ₹70 crore in H1 FY27. In FY26 mustard volumes grew 64% and sunflower volumes 94%. Management expects mustard to become a sizable business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Growth noted through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": 70.1,
+     "revenue_period": "H1 FY27, entire 'others' segment (vs ₹40.9 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 71.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'this is going to be a sizable business in the next couple of years for us' (mustard)",
+     "market": null
+    },
+    "numbers_note": "No separate figure is given for mustard or sunflower; the revenue shown covers the whole 'others' segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "'Others' was ₹70.1 crore of ₹940.44 crore in H1 FY27, but there is no split for mustard and no target figure. Management calls these 'very small markets'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The increasing areas of mustard and our continuous focus on bringing new varieties in, is paying off, and this is going to be a sizable business in the next couple of years for us."
+     },
+     {
+      "doc": "T4",
+      "quote": "Sunflower has grown by 94% in volume and mustard has grown by 64% in volume."
+     }
+    ],
+    "watch": "Management itself calls these small, limited markets."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-11",
+    "kind": "acquisition",
+    "with": "Aditya Agritech Private Limited",
+    "what": "Kaveri bought the remaining 30% of Aditya Agritech, making it a wholly owned subsidiary.",
+    "opens": "Full ownership of a marketing subsidiary that sells Kaveri-bred hybrids under a separate brand. It adds no new crop or market.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "completed the acquisition of 30% of the iszued and paid-up"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "An El Nino-driven monsoon deficit cut Kharif FY27 sowing, especially maize in Karnataka.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "El Nino brought a weak monsoon and Q1 had one of the shortest sowing windows of recent seasons with less rain through the quarter."
+   },
+   {
+    "condition": "Illegal (unapproved) BT cotton seed keeps taking share from legal cotton seed.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Cotton sales continue to impact by increased illegal cotton and high cost of production."
+   },
+   {
+    "condition": "Seed inventories are high across the industry, limiting price increases. Kaveri's own inventory is about ₹150 crore higher year on year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So the inventory levels are pretty high in the system, especially with the companies. So that's a challenge."
+   },
+   {
+    "condition": "High maize grain prices should support maize acreage in Rabi and next Kharif.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Now the maize price is also around RS. 27, RS. 28. So even most of the Rabi comes from maize crop. So maize should pick up in the second half."
+   },
+   {
+    "condition": "A draft Seeds Bill, which management expects to pass soon, would bring one national licence and formal registration of hybrids.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "In the new Seed Bill, lot of the things are trying to be addressed, one nation, one license."
+   }
+  ],
+  "summary": "Kaveri is an established seed company, and most of what is new is a refresh of its own hybrids rather than a new business. The newest step is overseas. Exports rose 2.63 times to ₹33.07 crore in H1 FY27, management targets ₹100 crore within three years (about 8% of today's ₹1,304 crore trailing sales) at the company's usual 25-30% margin, and the Board has approved own-brand subsidiaries in eight countries that management says will take 4-5 years to produce business. At home, new cotton hybrids now supply 37.7% of cotton sales and new single-cross maize hybrids 21.8% of maize, but total cotton sales were flat and maize fell 36% in a drought-hit season. Management has cut its outlook from 15-20% FY27 growth (May 2026) to roughly flat-to-minus-10% for H2 (October 2026). Inventory of about ₹1,200 crore is tying up cash. The unproven points are whether new hybrids can turn into real growth rather than simply replacing old ones, and whether export targets that have shifted between calls will be met.",
+  "nothing_new_because": null
+ }
+}

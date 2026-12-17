@@ -160,7 +160,7 @@ From the documents:
 - *call of 29 Oct 2026* — “So, we don't give exact sales number of a particular geography, but US market I mean the last quarter was a challenging quarter for the US shipments, largely because of high sea freights and high insurance rates.”
 - *call of 23 Jul 2026* — “So, there is lot of expansion which is going on amongst ourselves, amongst all the players and we are also expanding, so we are no exception to that.”
 
-**Across the industry** (Cables - Electricals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cables - Electricals): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

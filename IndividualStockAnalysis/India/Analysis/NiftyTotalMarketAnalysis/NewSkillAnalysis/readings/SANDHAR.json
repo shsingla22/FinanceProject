@@ -1,0 +1,780 @@
+{
+ "symbol": "SANDHAR",
+ "stamp": "5789138cecd4c52658aa10b87224747c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:48",
+ "usage": {
+  "input": 99628,
+  "output": 13462,
+  "seconds": 107
+ },
+ "cost_usd": 0.6677519999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5492.0,
+   "sales_prev_ttm_cr": 4348.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1618.0,
+   "sales_growth_latest_quarter": 0.274015748031496,
+   "opm_pct": 8.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 969
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865924",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106645248",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540155",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451035",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-11",
+    "title": "Investor presentation",
+    "doc_id": "106854981",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106740528",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Updates - Corrigendum to the Intimation dated 18th August, 2025",
+    "doc_id": "106435919",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106441542",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Sandhar Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441582",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450023",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106529816",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Sandhar Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529821",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates - Investment in Overseas wholly owned subsidiary",
+    "doc_id": "106562352",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates- Outcome of Board Meeting",
+    "doc_id": "106569970",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Sandhar Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633483",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — re-appointment of Internal Auditor",
+    "doc_id": "106633508",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Cessation — Cessation of Mr Arjun Sharma as Non- Executive Independent Director of the company w.e.f. May 23, 2026.",
+    "doc_id": "106638290",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — 'Intimation regarding Leadership Transition and Reporting Structure in Automotive Business Group '. Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")",
+    "doc_id": "106662835",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106663506",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106665867",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Cessation — Cessation of Mr Atul Sharma as Other of the company w.e.f. September 11, 2026.",
+    "doc_id": "106665901",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Resignation — Resignation of Mr Vikas Puri as Other of the company w.e.f. Jun 17, 2026.",
+    "doc_id": "106665910",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation — Resignation of Mr Rashmi Mohan Shrivastva as Other of the company w.e.f. Jun 25, 2026.",
+    "doc_id": "106675264",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106675678",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106684884",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates - Participation in EMKAY Confluence 2026 Annual Investor Conference",
+    "doc_id": "106735960",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Sandhar Technologies Limited has submitted to the Exchange, the Un-audited financial results (Both Standalone & consolidated) for the period ended Jun 30, 2026.",
+    "doc_id": "106736496",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mrs Gazal kalra as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736512",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Management — change in Management - Reappointment of Cost Auditor M/s Satija & Co. for the cost Audit for the Financial Year 2026-27",
+    "doc_id": "106736518",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756361",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106756973",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Updates — 'Communication to Shareholders of Sandhar Technologies Limited ( the Company ) regarding Tax Deduction at Source (TDS) on Dividend'.",
+    "doc_id": "106758647",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Resignation — Resignation of Mr VIJAY DAHIYA as SMP of the company w.e.f. September 03, 2026.",
+    "doc_id": "106768381",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106769505",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Updates — 'Intimation regarding investment in Clean Renewable Energy HR 1B Private Limited'.",
+    "doc_id": "106814821",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Sandhar Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846826",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Update - Machine Readable Form / Legible copy of Unaudited Financial Results approved in Board Meeting held on November 5, 2026'.",
+    "doc_id": "106883611",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Update - Machine Readable Form / Legible copy of Unaudited Financial Results approved in Board Meeting held on November 5, 2026'.",
+    "doc_id": "106884671",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation — Resignation of Mr Bharat Anand as Non- Executive Independent Director of the company w.e.f. December 11, 2026.",
+    "doc_id": "106884673",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106884741",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sandhar Technologies makes auto components, mainly for Indian two-wheeler makers, which take about 70% of sales. It also supplies passenger vehicles, off-highway/construction equipment and overseas (mostly European) car-parts customers. In H1 FY27 sales were about ₹3,000 crore across these segments: sheet-metal fabrication ₹861 crore (29%), Indian aluminium die casting ₹765 crore (25%), locking and vision systems such as locks and mirrors ₹686 crore (23%), cabins and fabrication for off-highway vehicles ₹307 crore (10%), overseas die casting in Spain, Mexico, Romania and Poland ₹258 crore (9%), other automotive components ₹81 crore (2.7%) and the EV powertrain business ₹18 crore (0.6%). Consolidated sales for the four quarters to September 2026 were ₹5,492 crore, up from ₹4,348 crore a year earlier.",
+  "new": [
+   {
+    "name": "Aluminium die-casting business acquired from Sundaram-Clayton, moving to a new Hosur plant",
+    "kind": "acquisition",
+    "what": "Sandhar bought Sundaram-Clayton's aluminium die-casting business in March 2025. It is moving that business from rented premises into a new plant at Hosur that it calls one of its largest casting facilities, with high- and low-pressure die casting, alloy making, machining and a tool room. High-pressure casting is already running in the new plant. Low-pressure casting and some machining lines are waiting for the rest of the plant's 4 MW power supply. Until the move is complete the company is running two facilities, which is why this business is losing money now.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired March 2025; new Hosur plant on trial run, with relocation targeted for March 2027 and mass production for April 2027 (P1)",
+    "numbers": {
+     "revenue_cr": 369,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "They should be around INR500 crores. (FY27 revenue, said in the Q3 FY26 call); turnaround expected Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "₹369 crore is FY26 revenue stated in T2. The capex for this plant alone is not stated; it is part of ₹540 crore invested across five new projects. H1 FY27 loss before tax was ₹14.38 crore and EBITDA a ₹1 crore loss (T1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹500 crore a year of revenue (T3) against trailing sales of ₹5,492 crore is roughly 9%. Management also expects the five new projects together (₹540 crore invested) to reach revenue of 3 to 4 times their investment.",
+    "earnings_effect": "It is loss-making now: a ₹14.38 crore loss before tax in H1 FY27, largely from unabsorbed finance cost, depreciation and running two facilities. Management says the loss will be eliminated next year and margins will rise toward the 9–9.5% of its other die-casting units. The schedule has slipped: in February and May 2026 management expected the move by April or end-Q2 2026 and 7–7.5% EBITDA in FY27; T1 now points to Q4 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "It was INR 369 crores, sir."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, INR14.38 crores has been an EBT level loss, while EBITDA has been INR1 crores loss only."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are very, very confident that you will not see a loss in this aspect in the next year itself."
+     }
+    ],
+    "watch": "The move has already slipped by about a year and depends on the state releasing the rest of the power supply."
+   },
+   {
+    "name": "Sheet-metal fabrication for two-wheelers, including the new Oragadam (Chennai) plant",
+    "kind": "business_line",
+    "what": "Sheet-metal parts such as frames, fuel tanks, mufflers, swing arms and skin panels for two-wheelers have grown from under ₹200 crore a few years ago into the company's largest segment. Management says the growth comes mostly from new business won from TVS, Hero, Royal Enfield and Honda. A new plant at Oragadam, Chennai has started Phase I, with Phase II due by March 2027.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built up over the last few years; Oragadam Phase I started by Q1 FY27",
+    "numbers": {
+     "revenue_cr": 861,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 29,
+     "growth_pct": 31,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are now looking at crossing INR1,000 crores of the same business in sheet metal (said in November 2025); Oragadam turnaround FY-28",
+     "market": "we've tapped less than 10% of the market (sheet-metal/casting content opportunity, T1)"
+    },
+    "numbers_note": "Revenue, share and growth are from the P1 business-portfolio slide.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At ₹861 crore in H1 FY27 the segment is already 29% of sales and is growing 31% a year, faster than the company as a whole.",
+    "earnings_effect": "Management says its established verticals earn above 9% margin. The new Oragadam plant is among the loss-making new projects but is expected to be in profit next year.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "From a business only a few years ago, which was less than INR200 crores, we are now looking at crossing INR1,000 crores of the same business in sheet metal."
+     },
+     {
+      "doc": "T1",
+      "quote": "These are largely new businesses."
+     },
+     {
+      "doc": "T1",
+      "quote": "Well, some of them, for example, I am very confident that the sheet metal business will be in profits."
+     }
+    ],
+    "watch": "The business depends heavily on a few two-wheeler makers, and the Oragadam plant has still to fill its capacity."
+   },
+   {
+    "name": "EV powertrain electronics (motor controllers, battery chargers, DC-DC converters)",
+    "kind": "product",
+    "what": "Through a wholly owned subsidiary, Sandhar has begun selling motor controllers and battery chargers it designs and builds in India for electric two-wheelers. A DC-DC converter is at pilot stage. In H1 FY27 it sold about 11,116 motor controllers and 19,209 battery chargers.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial invoicing began in FY26",
+    "numbers": {
+     "revenue_cr": 18,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 0.6,
+     "growth_pct": 162,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "On the EV side, we had a budget of doubling our revenue from last year (FY26 revenue was ₹20 crore)",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Doubling FY26's ₹20 crore gives about ₹40 crore, under 1% of ₹5,492 crore in sales. Management itself calls EV 'very, very insignificant' to the company.",
+    "earnings_effect": "The business is loss-making while it develops products. Management expects it to turn profitable in FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the first half of 2027, our EV business recorded a revenue of INR18 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "And then EV business, we expect to turnaround in profitability in FY '28, means the next financial year."
+     }
+    ],
+    "watch": "It is too small to move company earnings and is still losing money."
+   },
+   {
+    "name": "Smart (keyless) locks for two-wheelers",
+    "kind": "product",
+    "what": "Sandhar began producing smart locks in 2025 for two main two-wheeler customers and is supplying about 5,000 lock sets a month. Management says adoption across the market is slower than expected because of high prices.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production started around Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "we do expect that the numbers for this would still be less than 2% to 3% of the overall market."
+    },
+    "numbers_note": "Volume only (about 5,000 lock sets a month); no revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or price figure is given, only a volume of about 5,000 sets a month and market adoption under 2–3%.",
+    "earnings_effect": "Management expects margins like its locks business, 12–14% EBITDA, possibly higher at low volumes.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "of about 5,000 locksets per month."
+     },
+     {
+      "doc": "T4",
+      "quote": "But at any point of time, as our locks business is, that gives us a margin of 12%-14%."
+     }
+    ],
+    "watch": "Market adoption is slow because of price, and only two customers have launched."
+   },
+   {
+    "name": "Electronic mirrors for Hyundai",
+    "kind": "customer_class",
+    "what": "Sandhar won approval to begin mass supplies of electronic mirrors to Hyundai from 1 April 2026, after the start slipped from end-February. This extends its vision-systems business to a passenger-car customer.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mass supplies from 1 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given for this supply.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Yes. Yes. So we've got a go-ahead now. We start supplies on the 1st of April."
+     }
+    ],
+    "watch": "There has been no update on volumes since supplies began."
+   },
+   {
+    "name": "New cabins and fabrication plant at Sanaswadi, Pune",
+    "kind": "capacity",
+    "what": "This is a new plant for cabins and fabricated parts for construction and off-highway equipment. It is one of the five 'new projects' still losing money.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Built in FY26; turnaround expected Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected turnaround Q3 FY-27",
+     "market": null
+    },
+    "numbers_note": "Its figures are not separated from the five new projects, which together had ₹540 crore invested, ₹312 crore H1 FY27 revenue and a ₹25.09 crore loss before tax (P1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant's own revenue is not given. The whole cabins segment was ₹307 crore, or 10% of sales, in H1 FY27.",
+    "earnings_effect": "It is loss-making now. Management expects a turnaround in Q3 FY27, which earlier calls had expected by Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are already in place where we will see a turnaround happening in the quarter three of this year as well."
+     }
+    ],
+    "watch": "The turnaround date has already moved, and off-highway demand has been weak."
+   },
+   {
+    "name": "Romania seat-belt spool plant",
+    "kind": "capacity",
+    "what": "Sandhar set up a plant in Romania to make thin-walled aluminium seat-belt spools. The project was delayed by the Ukraine war and higher energy costs, and new overseas projects are being routed through it.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Set up before the period covered; turnaround expected FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected turnaround FY-28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is given for Romania. All overseas subsidiaries together were ₹258 crore, or 9%, in H1 FY27.",
+    "earnings_effect": "It is loss-making now. Management expects no loss next year and break-even or profit in FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Romania business is the overseas business where we put up a project and it got delayed on account of the Ukraine war."
+     },
+     {
+      "doc": "T2",
+      "quote": "And Romania also, FY '28, we are expecting to go at a break-even or I would say in a profitability mode."
+     }
+    ],
+    "watch": "The overseas business has repeatedly missed turnaround dates. T1 now speaks of profit from April 2028, against April 2026 said in February 2026."
+   },
+   {
+    "name": "Automotive (locks/mirrors) assembly facility in Mexico",
+    "kind": "geography",
+    "what": "In March 2026 the board approved setting up an assembly or manufacturing facility for the company's automotive business in Mexico, to be closer to OEM customers. The structure, whether a branch or a subsidiary, was still to be finalised. The company already has a die-casting plant in Mexico.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval, 26 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity or revenue figure has been disclosed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "has, inter alia, considered and approved a proposal to establish an assembling/manufacturing facility for the Company’s automotive business in Mexico."
+     }
+    ],
+    "watch": "There has been no follow-up disclosure, and it is not mentioned in the later calls."
+   },
+   {
+    "name": "Telematics / connected-vehicle products",
+    "kind": "technology",
+    "what": "Sandhar is developing telematics-type products in its own R&D centre and with prospective technology partners under royalty arrangements rather than joint ventures. It has started presenting them to customers and plans proofs of concept. Management aimed to take them to market within about 12 months of May 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussed in the May 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "take that to the market within the next 12 months",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figures are given.",
+    "earnings_effect": "Management intends to use existing infrastructure at incremental capital cost so that returns come faster. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have actually started presenting them to the customers."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are not looking at joint ventures at this time."
+     }
+    ],
+    "watch": "No partner has been named and there is no customer commitment; it was not mentioned in the November 2026 call."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-16",
+    "what": "New sheet-metal and casting business from the major two-wheeler makers, now being stabilised and grown",
+    "customer": "TVS, Hero, Royal Enfield, Honda",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "All of them have given us new businesses which we've now undertaken and are in the process of stabilizing and growing."
+   },
+   {
+    "date": "2026-02-16",
+    "what": "Go-ahead for mass supply of electronic mirrors from 1 April 2026",
+    "customer": "Hyundai",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Yes. Yes. So we've got a go-ahead now. We start supplies on the 1st of April."
+   },
+   {
+    "date": "2026-02-16",
+    "what": "New client wins in the overseas die-casting business, taking share from other suppliers",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "Yes, we have new client wins."
+   },
+   {
+    "date": "2025-11-17",
+    "what": "New projects starting with Honda two-wheelers (HMSI) across sheet metal, castings, locks, mirrors and smart locks; HMSI's share of sales rose from 3.7% to 4.2%",
+    "customer": "HMSI",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "There are some new projects that are starting with HMSI as we speak."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-02",
+    "kind": "partnership",
+    "with": "Hero Rooftop Energy Private Limited / Clean Renewable Energy HR 1B Private Limited (SPV)",
+    "what": "Subscription to a minimum 26% stake in a solar-power special-purpose company; investment completed 12 October 2026",
+    "opens": "Captive solar power to cut energy costs; not a new business line",
+    "value_cr": 1.63,
+    "doc": "F019",
+    "quote": "Company agreed to subscribe minimum 26 % shareholding in the SPV (as per the current shareholding structure) for a cash consideration of INR 162.52 Lakhs."
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "partnership",
+    "with": "Clean Renewable Energy HR 1B Private Limited",
+    "what": "Completion of the ₹1.62 crore equity investment",
+    "opens": "Lower-cost renewable power for its plants",
+    "value_cr": 1.62,
+    "doc": "F029",
+    "quote": "The investment is intended to enable the Company to avail solar power, thereby reducing its energy costs"
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "technology_tie_up",
+    "with": "Unnamed prospective technology partners",
+    "what": "Planned technology transfer or collaboration on a royalty basis for telematics-type products",
+    "opens": "Connected-vehicle electronics",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "I am not at liberty to say, but we have identified some prospective partners who should be able to give us the technology that we seek."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong two-wheeler demand, with Sandhar growing faster than the industry",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The overall industry growth was 21%. Sandhar grew at 27%."
+   },
+   {
+    "condition": "OEMs are cutting the number of suppliers in favour of larger, financially sound suppliers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This consolidation will continue, and I think it'll have the important and the opportunistic benefit to companies like Sandhar."
+   },
+   {
+    "condition": "State minimum-wage increases raised labour cost by about ₹13 crore in H1 FY27; compensation from customers is still being negotiated",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we mentioned in the presentation also, there is an impact of INR13 crores on account of the minimum wages impact that has been high in this year's financials compared to the last year,"
+   },
+   {
+    "condition": "Higher aluminium and other commodity prices, passed on to customers with a lag (about three months in India, longer overseas)",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Basically, the percents are impacted because there has been a rise in the commodity prices."
+   },
+   {
+    "condition": "Industry-wide repricing of old contracts as input costs rise, which management sees as a chance to reset prices",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "there will be a pricing retrigger mechanism that will be activated"
+   }
+  ],
+  "summary": "Most of what is new at Sandhar is an extension of what it already does. The main items are the aluminium die-casting business bought from Sundaram-Clayton, a set of new plants (Hosur, Oragadam, Sanaswadi, Romania) and a sheet-metal business that has grown into its largest segment. Sheet metal is already significant at ₹861 crore in H1 FY27 (29% of sales, +31%). The Sundaram-Clayton business did ₹369 crore in FY26 and is guided to about ₹500 crore, roughly 9% of current sales. Management expects the five new projects (₹540 crore invested, ₹312 crore H1 revenue) to reach revenue of 3 to 4 times their investment, and the company aims to double revenue every three to four years. Truly new-to-company items are small: EV powertrain electronics had ₹18 crore of H1 revenue (0.6% of sales) and is still loss-making, and telematics and the Mexico automotive facility are only at development or approval stage. For earnings, the new projects lost ₹25 crore before tax in H1 FY27. Management says most of that loss disappears next year, and the running business earns about a 10% EBITDA margin. The main unproven point is timing: the Sundaram-Clayton relocation and the overseas turnaround have each slipped by about a year since the February and May 2026 calls.",
+  "nothing_new_because": null
+ }
+}

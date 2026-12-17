@@ -204,9 +204,11 @@ From the documents:
 - *call of 19 Aug 2026* — “But what is happening is people are moving from expensive traditional opticians to D2C brands.”
 - *call of 4 Dec 2025* — “And I would say GST, coming to your second question, definitely has unlocked more demand, because it was a category which was sitting at 12% GST, which has now come at 5%.”
 
+**Across the industry** (Speciality Retail): of the 12 other companies read, 92% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

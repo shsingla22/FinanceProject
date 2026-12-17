@@ -197,11 +197,11 @@ From the documents:
 - *call of 5 Aug 2026* — “Right now, the Indian market is soft.”
 - *call of 10 Nov 2026* — “However, revenue for the quarter registered a degrowth on account of restructuring required in some partnerships attributable to the RBI's revised circular on business conduct by NBFCs.”
 
-**Across the industry** (Holding Company): of the 3 other companies read, 0% have a condition working for them that is at least moderate.
+**Across the industry** (Holding Company): of the 6 other companies read, 33% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 
@@ -225,11 +225,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 30 | 1 × 22 + 0.3 × 19 + 0.15 × 15 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 22 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **24** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 48 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **37** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **16** | 30% of the rating |
-| **Rating** | **18 — E** |  |
+| **Rating** | **25 — E** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

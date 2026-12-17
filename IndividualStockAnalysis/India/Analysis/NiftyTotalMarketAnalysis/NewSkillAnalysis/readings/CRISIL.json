@@ -1,0 +1,564 @@
+{
+ "symbol": "CRISIL",
+ "stamp": "f00f9bf82b11af24657f6ffb9f1e95dc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:56:14",
+ "usage": {
+  "input": 54601,
+  "output": 9388,
+  "seconds": 72
+ },
+ "cost_usd": 0.40616399999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4310.0,
+   "sales_prev_ttm_cr": 3480.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1095.0,
+   "sales_growth_latest_quarter": 0.20197585071350166,
+   "opm_pct": 28.0,
+   "industry": "Other Financial Services",
+   "broad_industry": "Finance",
+   "market_value_rank": 261
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599703",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106827017",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705765",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — Please find enclosed disclosure for change in senior management under SEBI Listing Regulations.",
+    "doc_id": "106458301",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Cessation — Cessation of Ms. Shyamala Gopinath as Non- Executive Independent Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484991",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106485008",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — CRISIL Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534270",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release on Audited Financial Results for the Quarter & Year ended December 31, 2025\".",
+    "doc_id": "106534317",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — Intimation of authorized persons under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106534366",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mr. Amish Mehta as Managing Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106534581",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mr Mr. Amar Raj Bindra as Independent Director of the company w.e.f. December 01, 2026.",
+    "doc_id": "106534612",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — Cessation of ESG Rating Providers Association as an Associate Company",
+    "doc_id": "106548396",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Please find enclosed intimation under Regulation 30 of SEBI LODR.",
+    "doc_id": "106566215",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Please find enclosed disclosure under Regulation 30 of the SEBI (Listing obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106573961",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Please find enclosed outcome of Board Meeting.",
+    "doc_id": "106592505",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"Press Release on Unaudited Financial Results for the Quarter ended March 31, 2026.\"",
+    "doc_id": "106592564",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Please find enclosed disclosure regarding the assessment order received by the Company.",
+    "doc_id": "106596127",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — role enhancement of Key Managerial Personnel of the Company.",
+    "doc_id": "106605288",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Resignation — Resignation of Mr. Saugata Saha as Non- Executive Director of the company.",
+    "doc_id": "106642854",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Please find enclosed intimation under Regulation 30 of SEBI LODR",
+    "doc_id": "106667251",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Please find enclosed update on closure of Coalition Development Singapore Pte. Ltd.",
+    "doc_id": "106704617",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Crisil Limited has submitted to the Exchange, the financial results for the period ended June 30, 2026.",
+    "doc_id": "106705746",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106705751",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Press Release on Unaudited Financial Results for the quarter and half year endedJune 30, 2026\".",
+    "doc_id": "106705763",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Code of Practices and Procedures for Fair Disclosure of UPSI.",
+    "doc_id": "106705772",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Amalgamation/Merger — Please find intimation of amalgamation of Crisil Canada Inc. and Crisil PriceMetrix Co.",
+    "doc_id": "106705788",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106705791",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Amalgamation/Merger — Update on amalgamation Of Crisil Canada Inc. and Crisil PriceMetrix Inc.",
+    "doc_id": "106726513",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Crisil Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826592",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Unaudited financial results for the third quarter ended September 30, 2026.\".",
+    "doc_id": "106826689",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Mr Sunilsingh Rajput as CTIO of the company w.e.f. November 03, 2026.",
+    "doc_id": "106841196",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in corporate office address of Registrar and Share Transfer Agent'.",
+    "doc_id": "106875953",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_this_today": null,
+  "business_today": "Crisil sells credit ratings in India, together with research, analytics, benchmarking, risk and regulatory solutions to banks, asset managers, corporates and governments in India and abroad. It reports two segments. The first is Ratings Services, which covers Crisil Ratings and the Global Analytical Center (GAC) that does work for S&P Global Ratings; it earned ₹973.4 crore in 9M 2026, about 30% of the ₹3,228 crore total. The second is Research, Analytics & Solutions (RAS), which covers Crisil Coalition Greenwich, Crisil Integral IQ and Crisil Intelligence; it earned ₹2,256.4 crore, about 70%. Crisil is majority owned by S&P Global. Management says Coalition Greenwich and Integral IQ are the two largest parts of RAS but does not disclose figures for the individual businesses.",
+  "new": [
+   {
+    "name": "PriceMetrix acquisition: wealth management benchmarking and a Canada base",
+    "kind": "acquisition",
+    "what": "Crisil bought PriceMetrix, a wealth management analytics business based in Toronto. This added Canada as a new geography and extended Coalition Greenwich into wealth management. Its results have been consolidated since 7 November 2025. In August 2026 PriceMetrix was merged with Crisil Canada Inc. into a single company. Management says the deal sped up its push into wealth, which it follows in both global markets and India.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Consolidated from November 7, 2025 (acquired in Q4 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management declined to give PriceMetrix revenue, EBITDA or PAT. The documents give no purchase price. Its revenue sits inside the RAS segment and makes the year-on-year comparisons for 2026 not like-for-like.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, deal value or target for PriceMetrix, so it cannot be sized against the ₹4,310 crore of trailing sales. Management only says Q1 2025 'is not directly comparable' to Q1 2026 because of it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we've added a new geography, Canada, followed by our acquisition of PriceMetrix, a Toronto-based organization."
+     },
+     {
+      "doc": "T1",
+      "quote": "Please note that the full year '25 figures incorporate the financials of Crisil PriceMetrix only beginning November 7, 2025."
+     },
+     {
+      "doc": "F025",
+      "quote": "Accordingly, Crisil Canada Inc. and Crisil PriceMetrix Inc. have been amalgamated into a single entity, viz. Crisil PriceMetrix Inc., effective August 1, 2026."
+     }
+    ],
+    "watch": "No figures are disclosed, so investors cannot tell whether wealth cross-selling is adding meaningfully to RAS growth beyond the one-time boost from consolidating the business."
+   },
+   {
+    "name": "GAC work for S&P Global beyond ratings",
+    "kind": "customer_class",
+    "what": "For about 23 years the Global Analytical Center has supported S&P Global Ratings. It is now taking on more surveillance work for S&P Global Ratings and adding analytical, technology, programme management and research work for other S&P Global divisions. Shareholders earlier approved a higher limit for this related-party work. The work is billed at a fixed transfer-pricing margin on cost.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing in 2025–2026; management says it started technology-side work recently",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "GAC revenue is reported inside the Ratings Services segment and is not disclosed separately. Ratings Services as a whole grew 23.6% in 9M 2026 to ₹973.4 crore. The fixed margin is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GAC revenue is not separated from the ₹973.4 crore 9M 2026 Ratings Services figure. Management refused to comment on whether the growth rate can be sustained.",
+    "earnings_effect": "Management says the new work earns a margin similar to the existing S&P ratings work, set at a benchmarked transfer-pricing margin on cost.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Global Analytics Center saw growth in delegation of surveillance support to S&P Global Ratings and expanded analytical and operational support to S&P in new areas"
+     },
+     {
+      "doc": "T1",
+      "quote": "This is a business where we work at a transfer pricing fixed margin on the cost that we incur"
+     },
+     {
+      "doc": "T1",
+      "quote": "No, see we are doing similar profile of work, so the margin profile remains to be similar."
+     }
+    ],
+    "watch": "The growth depends on a single related-party customer, S&P Global, and earns a fixed cost-plus margin, so it adds revenue without raising margins."
+   },
+   {
+    "name": "Domain-led Gen-AI products",
+    "kind": "product",
+    "what": "In 2025 Crisil launched several Gen-AI products. These include GenEye Credit, which automates credit reports; DeepMind, which extracts loan data; Crisil i360, an intelligence platform; and ICON, a credit workflow tool. It also built Myron AI, an internal low-code platform for agentic workflows. Management presents these as a way to protect competitiveness and to reach mid-tier and Tier 2 clients.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue, client count or investment figure is disclosed. Management said it has 'no single measure' of how much of its work is AI-assisted.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for any of the AI products. They are described as tools for efficiency and for opening doors with clients, not as separate revenue lines.",
+    "earnings_effect": "Management says the aim is efficiency and productivity while keeping margins steady. It is adding staff partly to invest in Gen-AI. No margin effect is quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In 2025, we launched several pioneering Gen-AI products."
+     },
+     {
+      "doc": "T1",
+      "quote": "because it allows us to open doors, particularly in the mid-tier and the Tier 2 clients."
+     },
+     {
+      "doc": "T1",
+      "quote": "The two key risks here would be the emergence of enhanced Gen-AI models and inadequate pace of Gen-AI adoption by organizations"
+     }
+    ],
+    "watch": "Gen-AI could equally compress revenue in Crisil's research and analytics services. The documents show no revenue from these products yet."
+   },
+   {
+    "name": "Regional banks and private markets as new client segments",
+    "kind": "customer_class",
+    "what": "Crisil is taking its risk, credit and benchmarking offerings beyond the top 20 global investment banks. It is targeting regional (second-tier) banks in the US, Europe, the Middle East and Asia, and private-markets clients through Integral IQ. Coalition Greenwich reported good growth from regional banks, and Integral IQ hosted a Private Markets Forum in New York in 2026. Management says this diversification helps offset any slowdown in discretionary spending by large banks.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Over the last couple of quarters before April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are disclosed for either segment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, client numbers or targets for regional-bank or private-markets work.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, diversify into private markets, diversify into risk and credit solutions for the regional banks, which is the second-tier banks globally."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also saw good growth from regional banks across Europe, Middle East, and Asia."
+     },
+     {
+      "doc": "P2",
+      "quote": "Crisil Integral IQ hosted the Private Markets Forum 2026 in New York"
+     }
+    ],
+    "watch": "RAS segment profit fell 8.3% in Q3 2026, so it is not yet shown that the new client segments offset weaker spending by large banks."
+   },
+   {
+    "name": "West Asia / Middle East market",
+    "kind": "geography",
+    "what": "Management says Crisil has opened up the West Asia (Middle East) market and grown its client footprint there. Coalition Greenwich has published work on Middle East treasury resilience. Direct revenue exposure to the region is still described as comparatively low.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025–Q1 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management describes West Asia revenue only as 'comparatively low' and gives no figure or target.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we've opened up the West Asia market, the Middle East market specifically."
+     },
+     {
+      "doc": "T1",
+      "quote": "At present, our direct exposure to revenues from West Asia remains comparatively low."
+     }
+    ],
+    "watch": "The West Asia conflict, which management itself names as a risk to decision-making and spending, could slow growth in this new region."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-07",
+    "kind": "acquisition",
+    "with": "PriceMetrix (Toronto)",
+    "what": "Acquisition of a wealth management analytics business, later merged with Crisil Canada Inc. into Crisil PriceMetrix Inc. on August 1, 2026.",
+    "opens": "Wealth management offerings within Coalition Greenwich and a presence in Canada.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we've added a new geography, Canada, followed by our acquisition of PriceMetrix, a Toronto-based organization."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "An unnamed SME platform company in India",
+    "what": "A small minority stake.",
+    "opens": "Exposure to the Indian SME segment; management did not say more.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have taken a small stake in one of the SME platform companies in India."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "S&P Global",
+    "what": "Close collaboration with the parent company on Gen-AI adoption and best practices.",
+    "opens": "Access to the parent's AI learning and practices.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Additionally, we are collaborating very closely with S&P Global to learn, to drive adoption, to get best practices"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian corporate bond issuance is falling as companies switch to bank loans, which lowers bond-rating volumes even though Crisil's ratings revenue still grew 23.6% in 9M 2026.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Corporate bond issuances declined 6% in 9M 2026 despite a low-base-driven 36% increase in Q3, while bank credit growth remained robust"
+   },
+   {
+    "condition": "Strong bank credit growth supports demand for bank-loan ratings.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect the bank credit to grow at around 13% in fiscal 2027, driven by healthy growth in MSME and retail segment"
+   },
+   {
+    "condition": "Global investment banks are scrutinising discretionary spending and consolidating vendors. This is a change from the April call, where management said it had seen no decline in client engagement. RAS revenue growth slowed to 16.5% in Q3 2026 and segment profit fell 8.3%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Despite record CIB revenues, margin pressures are driving greater scrutiny of discretionary spending and productivity, resulting in vendor consolidation"
+   },
+   {
+    "condition": "Banks are shifting technology budgets toward AI, which squeezes other technology and analytics spending that Crisil's RAS businesses depend on.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Banks are redirecting priorities toward credit quality, payments, and automation, while AI investments continue to crowd out other tech spends"
+   },
+   {
+    "condition": "Rising inflation and likely further monetary tightening would harden bond yields, which management says does not favour bond issuance.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Inflation is expected to rise to 5.3% in FY27*, driven by higher energy and food prices, with further monetary tightening likely"
+   }
+  ],
+  "summary": "Crisil has little that is truly new. Most of what has changed extends its existing ratings and analytics businesses. The main new items are the PriceMetrix acquisition, which brought wealth management benchmarking and a Canadian base and has been consolidated since November 2025, and the broadening of GAC work into other S&P Global divisions. Smaller additions are new client segments (regional banks and private markets), the West Asia market, and Gen-AI products launched in 2025. None of these is sized in the documents: management declines to give PriceMetrix, GAC or sub-business figures and gives no guidance, so none can be measured against the ₹4,310 crore of trailing sales. GAC's new work earns the same fixed cost-plus margin, so it adds revenue but not margin. The other items have no stated earnings effect. Growth has also slowed sharply. Q3 2026 revenue rose 20.2% but PBT only 5.3%, and RAS segment profit fell 8.3% after the early renewals in H1 2026 and amid tighter bank discretionary spending. Whether the new segments and AI products can offset bank vendor consolidation and the risk of AI-driven pricing pressure is still unproven.",
+  "nothing_new_because": null
+ }
+}

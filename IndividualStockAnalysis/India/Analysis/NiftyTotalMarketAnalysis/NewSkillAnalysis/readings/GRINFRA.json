@@ -1,0 +1,1044 @@
+{
+ "symbol": "GRINFRA",
+ "stamp": "adf34fee5d17cf17a7432b1929e55388",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:37",
+ "usage": {
+  "input": 145416,
+  "output": 13348,
+  "seconds": 106
+ },
+ "cost_usd": 0.848624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9917.0,
+   "sales_prev_ttm_cr": 7560.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2325.0,
+   "sales_growth_latest_quarter": 0.4513108614232211,
+   "opm_pct": 19.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 660
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853983",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735194",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626438",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531690",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442606",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845470",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729599",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435881",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — G R Infraprojects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435891",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — Intimation of cessation of Director.",
+    "doc_id": "106435939",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Resignation — Resignation of Vinod Kumar Agarwal as Executive Director of the company w.e.f. November 10, 2025.",
+    "doc_id": "106435946",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Intimation of declaration of Appointed Date.",
+    "doc_id": "106449075",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — Intiamtion of Execution of EPC Agreement.",
+    "doc_id": "106461994",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Issue of Provisional Completion Certificate for Construction of Eight lane access controlled Expressway from Km 26+582 to Km 50+700 of Main Expressway and Km 0+0 to Km 3+000 of SPUR (Shirsad to Masvan Section of Vadodara Mumbai Expressway} in the State of Maharashtra on Hybrid Annuity mode under Bharatmala Pariyojana (Phase II-Package XIII) .",
+    "doc_id": "106463310",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Issue of Provisional Completion Certificate for \"Upgradation to Four Lane with paved Shoulder of NH-341 from Bhimasar, Junction of NH-41 to Anjar- Bhuj upto Airport Junction, Km. 0.000 to Km. 65.478 in the state of Gujarat on Hybrid Annuity Mode.\"",
+    "doc_id": "106476417",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Intimation of execution of Share Purchase Agreement.",
+    "doc_id": "106482175",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Intimation of Sale and Transfer of Wholly Owned Subsidiary.",
+    "doc_id": "106483131",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Resignation — Resignation of Mr. Sibanarayan Nayak as Senior Management Personnel of the company w.e.f. December 31, 2025.",
+    "doc_id": "106488689",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Issuance of Provisional Completion Certificate",
+    "doc_id": "106491531",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "General Updates — G R Infraprojects Limited has informed that the Company has been emerged as L-1 bidder for the project EPC Package for BESS Implementation at NTPC Thermal Power Stations (Lot-1); Mouda Super Thermal Power Station (Mouda) .",
+    "doc_id": "106499573",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524423",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Board Comments on the fine levied by the National Stock Exchange of India Limited ( NSE )",
+    "doc_id": "106524476",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — G R Infraprojects Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528730",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — G R Infraprojects Limited has emerged as L-1 bidder for a project",
+    "doc_id": "106529687",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts that Company has emerged as L-1 bidder for a project",
+    "doc_id": "106529696",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — declaration of Interim Dividend and approval of Non-Binding Counter Offer received from Indus Infra Trust.",
+    "doc_id": "106534748",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106537911",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106560521",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'G R Infraprojects Limited has informed the Exchange regarding 'Disclosure under Regulation 10(5) of Securities and Exchange Board of India (Substantial Acquistion of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106560737",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — 'Disclosure under Regulation 10(5) of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106561674",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106564063",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — execution of Share Purchase Agreements.",
+    "doc_id": "106567057",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Intimation of Sale and Transfer of Three Wholly Owned Subsidiaries.",
+    "doc_id": "106568625",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106572330",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106573410",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Bagging/Receiving of orders/contracts — receipt of notification of award for a project.",
+    "doc_id": "106573413",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Letter of Acceptance for a Project.",
+    "doc_id": "106574477",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — Disclosure under Regulation 10(6), 29(1) & 29(2) of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 received by the Company.",
+    "doc_id": "106577595",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Execution of EPC Agreement '.",
+    "doc_id": "106578471",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Execution of the EPC Agreement for project EPC Package for BESS Implementation at NTPC Thermal Power Stations (Lot-1); Mouda Super Thermal Power Station (Mouda) .'.",
+    "doc_id": "106598078",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Updates — 'Disclosure under Regulation 10(7) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011.'.",
+    "doc_id": "106599658",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Issue of Completion Certificate'.",
+    "doc_id": "106602545",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — G R Infraprojects Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617537",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — Appointment of Cost Auditor of the Company.",
+    "doc_id": "106617571",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — appointment of Chairman of the Company.",
+    "doc_id": "106617575",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — Re-appointment of Independent Director for second term.",
+    "doc_id": "106617585",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Management — Appointment of Additional Director of the Company.",
+    "doc_id": "106617589",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106617595",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — issuance of provisional completion certificate.",
+    "doc_id": "106620871",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Execution of the Concession Agreement by Munger Link Highway Private Limited ( Wholly Owned Subsidiary ) with the National Highways Authority of India.",
+    "doc_id": "106622414",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Intimation of Execution of Concession Agreement by Nasarpore Malotha Highway Private Limited (Wholly Owned Subsidiary) with the National Highways Authority of India.",
+    "doc_id": "106627375",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Disclosure under Regulation 10(5) of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+    "doc_id": "106636093",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — declaration of Appointed Date",
+    "doc_id": "106663274",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "General Updates — Recommendation for appointment of Statutory Auditors",
+    "doc_id": "106668704",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — Intimation of sad Demise of Chairman Emeritus and Founder Promoter of the Company.",
+    "doc_id": "106674433",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Intimation of 30th Annual General Meeting'.",
+    "doc_id": "106681952",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Please find enclosed BRSR for the Financial Year 2025-26'.",
+    "doc_id": "106682005",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — issuance of letter to shareholders under Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\").'.",
+    "doc_id": "106684870",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106686584",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Issuance of Provisional Completion Certificate.",
+    "doc_id": "106704894",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — 'Outcome, proceedings, voting results and scrutinizer report of the 30th Annual General Meeting.",
+    "doc_id": "106710225",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106710283",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106710294",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106710305",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — G R Infraprojects Limited has submitted to the Exchange regarding outcome of Board Meeting held on 06th August 2026.",
+    "doc_id": "106729476",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — G R Infraprojects Limited has informed the Exchange emerging as successful Bidder for a project.",
+    "doc_id": "106731892",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Intimation of Letter of Award.",
+    "doc_id": "106742079",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Litigations of Nagaur Mukundgarh Highways Private Limited, a subsidiary of the Company.",
+    "doc_id": "106748828",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Receipt of Show Cause Notice from GST Department.",
+    "doc_id": "106757926",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Intimation for issuance of Notice of Termination'.",
+    "doc_id": "106782318",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Invocation of Mobilization advance Bank Guarantee & Insurance Performance Surety bonds.",
+    "doc_id": "106783664",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Intimation of Declaration of Appointed Date'.",
+    "doc_id": "106784646",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Show Cause Notice from GST Department.",
+    "doc_id": "106793342",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — Intimation of change in the Senior Management Personnel of the Company.",
+    "doc_id": "106817528",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — execution of concession agreement.",
+    "doc_id": "106818541",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on Receipt of Show Cause Notice from GST Department.",
+    "doc_id": "106820626",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106839640",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — G R Infraprojects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845503",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — change in address of Registrar and Share Transfer Agent of the Company.",
+    "doc_id": "106869698",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "G R Infraprojects is an Indian infrastructure construction company. It builds highways under EPC contracts and through hybrid-annuity (HAM) and toll (BOT/DBFOT) concessions for NHAI, state road bodies and other government clients. It also does railway and metro, tunnel and hydro, and power transmission (BOOT) work, and it sells completed HAM assets to Indus Infra Trust. Consolidated revenue was ₹2,325 crore in Q2 FY27, against ₹2,019 crore standalone. The ₹24,577 crore order book is mostly transport; management's own inflow targets put transport at about ₹13,500 crore out of a ₹20,000 crore annual goal. The documents give no segment split of sales.",
+  "new": [
+   {
+    "name": "Offshore oil and gas EPC",
+    "kind": "business_line",
+    "what": "Since FY26 the company has done offshore oil and gas EPC work: subsea pipeline laying and platform modification and erection. It entered by joining an existing contractor on projects already awarded, using leased vessels and equipment. The segment has already produced meaningful revenue. Management wants to bid directly through a subsidiary or JV.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Entered in FY26; about ₹400 crore of revenue in Q3 FY26, rising to about ₹900 crore in H1 FY27.",
+    "numbers": {
+     "revenue_cr": 900,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 300,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 oil and gas turnover around ₹1,200 crore. A new-order target of about ₹2,000 crore, of which about ₹1,000 crore of revenue is expected in FY28.",
+     "market": "₹84,000 crore government scheme for deep-water exploration (industry context)"
+    },
+    "numbers_note": "In T2 (August) the FY27 target was ₹1,000 crore plus; T1 (November) raised it to about ₹1,200 crore. Oil and gas receivables were about ₹740 crore at September 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹1,200 crore in FY27 is roughly 12% of trailing sales of ₹9,917 crore. However, management expects turnover to fall to about ₹1,000 crore in FY28, and the current order book is only about ₹300 crore. That points to a mid-to-high single-digit share unless new direct orders are won.",
+    "earnings_effect": "Management targets 8–10% margin, below the existing business. The work is lease-based, and management says it is 'dragging our margin -- overall margin'. It also ties up working capital through slow-paid receivables.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For FY27, the overall oil and gas turnover would remain around INR1200 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "See we are into Oil and Gas EPC where we are laying pipeline to the -- subsea pipeline we are laying, right?"
+     },
+     {
+      "doc": "T3",
+      "quote": "See, our target is to have at least 10%, 8% to 10% kind of margin, but what has happened is because we are the, you know, new entrant into the sector, so we have to learn through this process."
+     }
+    ],
+    "watch": "The order book has shrunk to about ₹300 crore, direct qualification is not yet in place, and FY28 revenue is guided lower, so the segment depends on winning new orders."
+   },
+   {
+    "name": "Power transmission (BOOT) with in-house tower manufacturing",
+    "kind": "business_line",
+    "what": "The company builds and owns inter-state transmission projects under BOOT concessions. Two Rajgarh systems are operational, and Tumkur, Bijapur and Rajgarh-Neemuch are under construction. It has set up its own transmission tower manufacturing because towers were not arriving on time. Management is targeting larger tickets of ₹3,000–4,000 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Power division established in 2022; first transmission LoA in Madhya Pradesh in 2022.",
+    "numbers": {
+     "revenue_cr": 110,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2800,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹5,000 crore of new transmission orders in FY27 (May 2026), later about ₹3,500 crore (Nov 2026). 'at least INR2,000 to INR3,000 crores of the revenue coming in from transmission sector'",
+     "market": "Pipeline of about ₹92,000 crore, of which the company is focusing on ₹32,000 crore. Industry transmission capex estimated at ₹5–6 lakh crore over FY27–32."
+    },
+    "numbers_note": "The ₹2,800 crore is the EPC order pending as of November 2025 (T5). About ₹1,100 crore of equity was then pending for transmission. Material bought directly by the project companies is not counted as revenue.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management has said transmission can bring ₹2,000–3,000 crore of revenue a year. That would be about 20–30% of trailing sales of ₹9,917 crore. Today the run-rate is about ₹110 crore a quarter, and the inflow target has been cut from ₹5,000 crore to about ₹3,500 crore.",
+    "earnings_effect": "There is no price escalation on aluminium and copper in these contracts, so metal price swings hurt project margin. The projects also need large equity commitments; management plans to monetise them once built.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "So our revenue would be basically going forward, I will be having at least INR2,000 to INR3,000 crores of the revenue coming in from transmission sector, right."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the T&D vertical first quarter revenue was approximately INR110 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have set up the manufacturing facilities, transmission towers."
+     }
+    ],
+    "watch": "Bidding activity has been thin this year and there is no escalation protection, so both the revenue ramp and margins are unproven."
+   },
+   {
+    "name": "BharatNet telecom/optical fibre project (BSNL)",
+    "kind": "business_line",
+    "what": "This is the company's first telecom and IT infrastructure contract (LoA in 2025). It covers laying optical fibre cable plus operation and maintenance of the existing network. O&M has started. New construction has waited for right-of-way clearance, which management now expects from January.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "LoA in 2025; O&M began around late 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About ₹400 crore of revenue in FY27, of which about ₹300 crore from capex works (August 2026 guidance)",
+     "market": null
+    },
+    "numbers_note": "The order book is stated as about ₹1,000 crore including O&M; the construction portion is about ₹650 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹1,000 crore of total order value, spread over several years, is about ₹300–400 crore a year at most. That is roughly 3–4% of trailing sales of ₹9,917 crore.",
+    "earnings_effect": "The contract has no escalation from the client, and fibre cable has risen sharply in price. The fixed-price vendor contract offsets this only partly, and management says 'there is pressure'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So in the FY '27 we are expecting around INR400 crores from BharatNet"
+     },
+     {
+      "doc": "T1",
+      "quote": "In BharatNet project, there are currently certain challenges regarding the right of way."
+     },
+     {
+      "doc": "T2",
+      "quote": "But theoretically, yes, I mean there is no escalation which we are getting from our client, and we also are not supposed to pay any escalation to our vendor."
+     }
+    ],
+    "watch": "The right-of-way delay has dragged on for a year, so the FY27 revenue guidance is at risk."
+   },
+   {
+    "name": "Battery energy storage (BESS) EPC for NTPC – terminated",
+    "kind": "order",
+    "what": "In early 2026 the company won its first BESS EPC contract, worth ₹413.37 crore, at NTPC's Mouda plant. Battery prices then surged. In September 2026 the company issued a termination notice citing force majeure, and NTPC invoked bank guarantees and surety bonds of about ₹91 crore. Management says talks continue on revised terms.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "L1 in January 2026; EPC agreement signed in April 2026; terminated in September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 413.37,
+     "capex_cr": null,
+     "target": null,
+     "market": "CEA estimates a need for about 236 GWh of battery storage worth more than ₹1 lakh crore (industry context)"
+    },
+    "numbers_note": "The guarantees invoked were ₹49.53 crore (bank guarantee) and ₹41.34 crore (surety bonds), about ₹90.9 crore in total.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹413 crore over 15 months is about ₹330 crore a year at most, roughly 3% of sales, and the contract is currently terminated. Nothing else is stated.",
+    "earnings_effect": "Not stated. The guarantee invocation is a potential cash loss while the dispute is examined.",
+    "evidence": [
+     {
+      "doc": "F063",
+      "quote": "the Company has issued a notice of termination to NTPC Limited"
+     },
+     {
+      "doc": "F064",
+      "quote": "Limited of (i) the Mobilization Advance Bank Guarantee amounting to Rs. 49,52,59,040/- issued by"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, so see the force majeure clause was activated considering this war situation. The prices, you know, of the battery have skyrocketed."
+     }
+    ],
+    "watch": "The first entry into BESS has turned into a dispute with about ₹91 crore of guarantees invoked, and it is unclear whether the project will be revived."
+   },
+   {
+    "name": "Logistics parks and warehousing",
+    "kind": "business_line",
+    "what": "The company is developing multimodal logistics parks on a PPP/DBFOT basis. Indore is under construction, and Varanasi was won in August 2026 with the concession signed in October 2026. It also plans warehousing and runs leased dark stores. This is an asset-ownership business with a long gestation period.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MMLP Indore LoA in 2023; Varanasi MMLP awarded in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 91.6,
+     "capex_cr": 500,
+     "target": "About ₹600–700 crore of equity over three years. ₹450–500 crore planned to be deployed in FY27 against ₹130 crore deployed so far.",
+     "market": "India could require around 216 multimodal logistics parks by 2047 (industry context)"
+    },
+    "numbers_note": "The capex figure is the upper end of the ₹450–500 crore planned FY27 deployment.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only investment amounts and the ₹91.6 crore Varanasi contract size, with no revenue target for this business.",
+    "earnings_effect": "Management says it may weigh on return on equity in the near term. Returns are expected only after completion and monetisation, over about two years.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So as on date, there is a deployment of around INR130 crores and for this current financial year '27, we have a plan of around INR450 crores to INR500 crores."
+     },
+     {
+      "doc": "F068",
+      "quote": "Varanasi Private Limited”, wholly owned subsidiary of the Company, has executed the concession"
+     },
+     {
+      "doc": "T3",
+      "quote": "So this is of course a long gestation period."
+     }
+    ],
+    "watch": "The business needs capital up front, land acquisition for two sites was still under discussion, and its returns are unproven."
+   },
+   {
+    "name": "Hydro, tunnels and pumped-storage bidding",
+    "kind": "business_line",
+    "what": "The tunnel and hydro division was set up in 2022 and is executing hydro tunnel work, including breakthrough of a 4,185 m tunnel at the Dibang project. Management now targets about ₹2,500–3,000 crore of tunnel and hydro orders a year. It is pre-qualifying for pumped-storage projects of about ₹3,000 crore each, one directly and one through a JV.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Tunnel division established in 2022; hydro tunnel LoA in 2023.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A new order book of ₹2,000–3,000 crore of tunnel and hydro projects in FY27",
+     "market": "Bid pipeline of ₹87,000 crore with a ₹23,000 crore company focus. About 73.93 GW of storage capacity needed by 2031-32 per CEA."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only an order-inflow target of ₹2,500–3,000 crore a year, with no revenue figure for the segment.",
+    "earnings_effect": "Management says only that 'Margins should be somewhat okay'; they can be judged after winning. Tunnel capex is part of the ₹200–250 crore FY27 capex.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are targeting a new order book of INR2,000 crores to INR3,000 crores worth of projects in Financial Year 2027."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's around INR3,000 crores."
+     }
+    ],
+    "watch": "Pumped-storage qualification is still evolving project by project, and no pumped-storage order has been won."
+   },
+   {
+    "name": "Large BOT toll concession (Agra–Gwalior)",
+    "kind": "order",
+    "what": "This is the company's first large toll (DBFOT) road concession, worth ₹3,686 crore. Its appointed date of 7 September 2026 came after a long delay. It marks a move toward the BOT toll model that NHAI is now favouring, which carries traffic risk and needs more equity.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Appointed date 7 September 2026 (letter dated 18 September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 3686,
+     "capex_cr": null,
+     "target": "About ₹250 crore of revenue in FY27 and ₹1,200–1,400 crore in FY28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹1,200–1,400 crore in FY28 is about 12–14% of trailing sales of ₹9,917 crore, but it is a single project that will taper as it is completed. A lower band therefore fits three years out.",
+    "earnings_effect": "Not stated. The project requires equity contribution from the company.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And also Agra-Gwalior is INR3,686 crores to be precise."
+     },
+     {
+      "doc": "F065",
+      "quote": "the Company has received a letter dated 18th September 2026 from National Highways Authority of"
+     }
+    ],
+    "watch": "Toll revenue depends on full land handover and traffic, and management itself was cautious about land risk on BOT projects."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-18",
+    "what": "Agra–Gwalior greenfield highway, DBFOT toll; appointed date declared 7 Sep 2026",
+    "customer": "National Highways Authority of India",
+    "value_cr": 3686,
+    "new_segment": false,
+    "doc": "F065",
+    "quote": "the Company has received a letter dated 18th September 2026 from National Highways Authority of"
+   },
+   {
+    "date": "2026-03-23",
+    "what": "4-lane greenfield Mokama–Munger section of NH-33, Bihar, HAM",
+    "customer": "National Highways Authority of India",
+    "value_cr": 2440.87,
+    "new_segment": false,
+    "doc": "F024",
+    "quote": "our Company has received Letter of Award dated 23rd March 2026 from"
+   },
+   {
+    "date": "2026-02-17",
+    "what": "New railway line Bahari–Gondawali, Sidhi–Singrauli rail link, Madhya Pradesh, EPC",
+    "customer": "West Central Railway",
+    "value_cr": 1897.51,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "our Company has received Letter of Acceptance dated 17 th February 2026"
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Nasarpore–Malotha 4-laning of NH-56, Gujarat, HAM",
+    "customer": "National Highways Authority of India",
+    "value_cr": 1453.57,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "we are pleased to inform you that our Company has received Letter of Acceptance dated 30th March 2026"
+   },
+   {
+    "date": "2026-04-23",
+    "what": "BESS EPC package at NTPC Mouda; later terminated by the company in September 2026",
+    "customer": "NTPC Limited",
+    "value_cr": 413.37,
+    "new_segment": true,
+    "doc": "F033",
+    "quote": "and Construction Agreement (“EPC”) has been executed for project “EPC Package for BESS Implementation"
+   },
+   {
+    "date": "2025-12-04",
+    "what": "Giridih bypass road, Jharkhand, EPC",
+    "customer": "State Highways Authority of Jharkhand",
+    "value_cr": 290.23,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "Procurement and Construction Agreement (“EPC”) has been executed for project “Construction of Giridih"
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Multi-modal logistics park Varanasi, DBFOT",
+    "customer": "Varanasi MMLP Limited",
+    "value_cr": 91.6,
+    "new_segment": true,
+    "doc": "F068",
+    "quote": "Varanasi Private Limited”, wholly owned subsidiary of the Company, has executed the concession"
+   }
+  ],
+  "order_book": {
+   "value_cr": 24577,
+   "as_of": "2026-10-01",
+   "doc": "T1",
+   "quote": "As of 1st October 2026, our order book stands at approximately INR24,577 crores."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "War-driven rises in fuel, oil-linked products, cement and steel costs are only partly passed through; bitumen is compensated by the authority, diesel is not",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So ma'am, the main reason remains around 2% to 2.5% impact due to the increase in cost of construction, which is driven by due to this war impact and price escalation on oil related products."
+   },
+   {
+    "condition": "A new HAM net-worth qualification of 20% of unexecuted work shuts out weaker bidders",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Previously, there was no net worth criterion under HAM. However, a requirement has now been introduced: the net worth must be at least 20% of the value of all unexecuted projects in one's portfolio."
+   },
+   {
+    "condition": "Highway awarding remains slow despite large stated pipelines",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Looking at the first half of the year, not many projects have been awarded yet."
+   },
+   {
+    "condition": "Intense road competition has pushed bid prices well below authority estimates, squeezing margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, it is because of competition."
+   },
+   {
+    "condition": "Large transmission investment needed to evacuate renewable power",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The sector is emerging as a significant infrastructure opportunity with industry estimates indicating transmission capex of around INR5 lakh to INR6 lakh crores between financial year '27 and '32."
+   }
+  ],
+  "summary": "G R Infraprojects is still mainly a highway builder, but it has added several businesses since 2022. The most visible is offshore oil and gas EPC, which went from nothing to about ₹900 crore in H1 FY27 and is guided at about ₹1,200 crore for FY27 (raised from ₹1,000 crore plus in August). That is roughly 12% of trailing sales of ₹9,917 crore, but the order book is now only about ₹300 crore, FY28 is guided lower at about ₹1,000 crore, and margins of 8–10% are below the core business. Power transmission under BOOT, now backed by in-house tower manufacturing, is the business management sees reaching ₹2,000–3,000 crore of revenue a year (10–25% of sales), but it is still running at about ₹110 crore a quarter and the FY27 inflow target was cut from ₹5,000 crore to about ₹3,500 crore. Smaller new lines are stalled or early: BharatNet telecom (about ₹1,000 crore order, held up by right-of-way), logistics parks (₹450–500 crore of equity planned in FY27 with a long gestation), and pumped-storage bidding. The first BESS contract with NTPC was terminated, and about ₹91 crore of guarantees were invoked. Fuel-cost inflation of 2–2.5% of margin and slow highway awarding weigh on the core business, while tighter HAM qualification norms could reduce competition.",
+  "nothing_new_because": null
+ }
+}

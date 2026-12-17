@@ -1,0 +1,914 @@
+{
+ "symbol": "DEEPINDS",
+ "stamp": "b521f7e73fdb033fadc22a1538ea1a3d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:38",
+ "usage": {
+  "input": 129234,
+  "output": 13905,
+  "seconds": 106
+ },
+ "cost_usd": 0.795036,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1045.0,
+   "sales_prev_ttm_cr": 743.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 295.0,
+   "sales_growth_latest_quarter": 0.33484162895927594,
+   "opm_pct": 36.0,
+   "industry": "Oil Equipment & Services",
+   "broad_industry": "Oil",
+   "market_value_rank": 835
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851369",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722217",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633756",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532436",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444930",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-27",
+    "title": "Investor presentation",
+    "doc_id": "106873199",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-31",
+    "title": "Investor presentation",
+    "doc_id": "106762245",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106459403",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106459415",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106488032",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106493840",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106508712",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521241",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Deep Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521251",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release on Financial Result for Quarter and nine months ended on December 31, 2025\".",
+    "doc_id": "106521559",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534572",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press release regarding the provisional suspension of business dealings with Oil and Natural Gas Corporation Limited (ONGC)\".",
+    "doc_id": "106534910",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106534935",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106555934",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026.",
+    "doc_id": "106555935",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Appointment — Appointment of Mr Shalin Patel as Non- Executive Independent Director of the company w.e.f. March 12, 2026.",
+    "doc_id": "106555981",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106555982",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106555983",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Memorandum of Understanding/Agreements — Memorandum of Understanding/Agreements",
+    "doc_id": "106557043",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106561387",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106565445",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106580882",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606067",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106612841",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Deep Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623202",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026.",
+    "doc_id": "106623204",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release for Quarter and Year ended March 31, 2026\".",
+    "doc_id": "106623241",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Revised Financial Statement",
+    "doc_id": "106623741",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106668699",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106688613",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Deep Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713426",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of Mr Rajeev Kuma as Other of the company w.e.f. August 01, 2026.",
+    "doc_id": "106713448",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026.",
+    "doc_id": "106713451",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026.",
+    "doc_id": "106713458",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 28, 2026.",
+    "doc_id": "106713459",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — BOARD HAS APPROVED THE ESOP 2026 SCHEME OF THE COMPANY",
+    "doc_id": "106713461",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Achieved all-time high quarterly revenue and profitability, driven by strong operationalexecution and market demand\".",
+    "doc_id": "106713484",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Book Closure Announcement'.",
+    "doc_id": "106730781",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106774483",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Deep Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841533",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Ms Nishtha Patel as Company Secretary & Compliance Officer of the company w.e.f. November 03, 2026.",
+    "doc_id": "106841539",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106841541",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press release for the quarter and half year ended on September 30, 2026\".",
+    "doc_id": "106841568",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106887740",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887889",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Deep Industries rents out oil and gas field equipment and services on charter hire. It does gas compression (more than 80 compressors, the largest fleet in India), gas dehydration, full gas-processing facilities, and drilling and workover rigs (20 onshore rigs: 6 drilling and 14 workover). It also runs integrated drilling projects, a 15-year production enhancement contract with ONGC, and offshore support services through its 75%-owned Dolphin Offshore. Customers are mainly state oil companies (ONGC, Oil India, GAIL) plus private producers such as Vedanta and Antelopus Selan. Management says it has cut single-client dependence to below 40% of operating revenue, from about 60% for ONGC a year earlier. Segment shares of sales are not stated, apart from Dolphin's roughly ₹43 crore in Q1 FY27.",
+  "new": [
+   {
+    "name": "Production Enhancement Contract (ONGC Rajahmundry mature field)",
+    "kind": "business_line",
+    "what": "Under a 15-year, ₹1,402 crore ONGC contract, Deep runs a mature gas field and earns from production above a baseline. This moves it from renting equipment to being paid on output. It took over the field in April 2025. A gas-leak incident at well Mori-5 in January 2026 delayed incremental production by 5 to 6 months. Management now expects incremental production from Q3 FY27, backed by about ₹150 crore of capex, and is bidding for further PEC tenders from ONGC and private operators.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Field taken over in April 2025; incremental production expected from Q3 FY27",
+    "numbers": {
+     "revenue_cr": 150,
+     "revenue_period": "FY28 expected (₹50–60 crore expected in the balance of FY27)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1300,
+     "order_value_cr": 1402,
+     "capex_cr": 150,
+     "target": "on a full year basis, we are expecting to contribute this contract around INR150 crores in revenue by next financial year",
+     "market": "New PEC tenders from ONGC (Gamij, Geleki) and possibly private operators; not sized by the company"
+    },
+    "numbers_note": "The ₹1,300 crore order-book figure for the PEC is from the November 2025 call (T5). The revenue figures are management expectations, not reported results.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹150 crore of expected FY28 revenue is roughly 14% of the last four quarters' sales of ₹1,045 crore. It would be nearer 10% of FY28 sales if the guided 30–35% annual growth is delivered. New PEC wins would add to this.",
+    "earnings_effect": "Higher margin than the group: management expects about 50% EBITDA on this contract, against 42–43% guided for the group. It says group margins should improve as PEC revenue grows.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Deep Industries has secured INR1,402 crores contract from ONGC for 15 years."
+     },
+     {
+      "doc": "T2",
+      "quote": "And for FY28, we are quite bullish on getting almost more than INR150 crores of revenue from this particular contract."
+     },
+     {
+      "doc": "T5",
+      "quote": "And the margins we are expecting out of this contract in range of around 50% kind of EBITDA."
+     }
+    ],
+    "watch": "Incremental production has already slipped once because of the Mori-5 incident, revenue depends on gas output and free-market gas prices, and the ramp-up had not shown in reported numbers by Q2 FY27."
+   },
+   {
+    "name": "Offshore support services via Dolphin Offshore",
+    "kind": "business_line",
+    "what": "Deep entered offshore oil and gas support services by acquiring 75% of Dolphin Offshore through insolvency, taking control in January 2023. Its DP2 barge Prabha works overseas, including African waters, on a 3-year contract. An anchor-handling tug held through a JV operates without a long-term contract. Management plans to add tugs, barges and support vessels, but only once firm contracts are won, and points to the Samudra Manthan offshore scheme as a further opportunity.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Control gained in January 2023; Prabha barge in operation during FY26",
+    "numbers": {
+     "revenue_cr": 43,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "with the single assets which we are already operating, we are expecting top line of around INR150 crores from this financial year and the current FY27 with EBITDA of almost 60%",
+     "market": "Samudra Manthan offshore scheme with ₹84,084 crore outlay through FY31 (sector opportunity, not an award)"
+    },
+    "numbers_note": "Management also mentioned possible capex of ₹100–200 crore in Dolphin, depending on contract awards (T1). That figure is not entered above because the quote is garbled in the transcript.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About ₹150 crore expected in FY27 from the single barge is roughly 14% of last-four-quarter sales of ₹1,045 crore (₹43 crore in Q1 FY27 is about 15% of that quarter). Any growth beyond this depends on adding vessels against new contracts.",
+    "earnings_effect": "Higher margin than the group: about 60% EBITDA is expected, and management says offshore margins exceed onshore. The Q4 FY26 quarter carried a one-off expected-credit-loss provision of about ₹10 crore.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "with the single assets which we are already operating, we are expecting top line of around INR150 crores from this financial year and the current FY27 with EBITDA of almost 60%."
+     },
+     {
+      "doc": "T2",
+      "quote": "So apart from Dolphin contributing around INR43 crores in this quarter, we have a good amount of contribution from other subsidiaries"
+     }
+    ],
+    "watch": "Growth rests on one barge until new long-term charters are won, and roughly ₹160 crore of legacy Dolphin-group receivables are still awaiting recovery."
+   },
+   {
+    "name": "Overseas operations through Dubai subsidiaries",
+    "kind": "geography",
+    "what": "Two Dubai subsidiaries provide gas processing services and sell equipment abroad. Management reports traction in the Middle East, Africa and Venezuela, and says it has a subsidiary presence in the UAE.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Contributing in FY26–FY27; no exact start date given",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "Q1 FY27 (two Dubai subsidiaries plus an Indian subsidiary combined)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹50 crore figure combines the Dubai subsidiaries with an Indian subsidiary, so the overseas share alone is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only figure is 'more than ₹50 crore' in one quarter across three subsidiaries combined, with no overseas target given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, the Dubai subsidiaries are primarily into same gas processing services as well as they are having some opportunities in equipment sales as well"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, there is a lot of traction in Middle East."
+     }
+    ],
+    "watch": "The overseas revenue is not separated out, and management did not say whether this level will be sustained."
+   },
+   {
+    "name": "Higher-capacity (2,000 HP+) drilling rigs via overseas JV",
+    "kind": "partnership",
+    "what": "Deep wants to enter higher-capacity drilling rigs, which are beyond its current 1,000 HP fleet. It lacks the bid qualifications on its own, so it is forming a JV with an unnamed overseas company. It says the JV procedures are partly done and it will bid when tenders come.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed since early 2026; JV with an overseas company under way as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Not included in FY28 guidance",
+     "market": null
+    },
+    "numbers_note": "Management estimated about ₹100–120 crore per rig, to be spent only if a contract is won (T3).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract, bid value or revenue target is given, and the opportunity is excluded from guidance.",
+    "earnings_effect": "Management said higher-capacity opportunities should carry good margins and that new capex should earn more than 20% ROI; no figure is given for this line specifically.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In higher capacity drilling rigs, we alone as a Deep Industries are not having qualifications."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is an overseas company. So we are working towards it, yes."
+     },
+     {
+      "doc": "T3",
+      "quote": "So our primary estimate is the rig can be of around INR100 crores or INR100 crores to INR120 crores"
+     }
+    ],
+    "watch": "This has been talked about for several quarters with no bid or award yet, and an earlier JV attempt in this segment did not lead to a contract."
+   },
+   {
+    "name": "Green hydrogen balance-of-plant (MoU with Advait Greenergy)",
+    "kind": "partnership",
+    "what": "In March 2026 Deep signed an MoU with Advait Greenergy to bid for and carry out green hydrogen projects. Deep would supply the balance of plant (EPC work) while the partner supplies the electrolyser, and it would like to offer projects on charter hire. One tender has been bid, with no result yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU dated March 13, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said it could not size the opportunity, and nothing has been won.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "This MOU aims to bid for and execute various Green Hydrogen project tenders and contracts issued by government bodies, PSUs, private entities or any other organizations in India and abroad."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have already bidded one of the tender wherein we have undertaken the job to do a balance of plant that is the EPC jobs"
+     }
+    ],
+    "watch": "It is only an MoU with a single bid outstanding and no revenue."
+   },
+   {
+    "name": "Compressed biogas (CBG) compression and purification",
+    "kind": "business_line",
+    "what": "The government's ₹23,731 crore GOBARdhan scheme mandates CBG blending of 3%, rising to 5%. Every CBG plant needs compression and purification, and Deep sees its charter-hire model fitting these plants. It is evaluating opportunities but has nothing contracted.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussed in the FY26–FY27 calls; scheme approved in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "₹23,731 crore GOBARdhan outlay over FY27–FY36; 1,900+ CBG plants registered, 216 commissioned"
+    },
+    "numbers_note": "The market figures describe the government scheme, not Deep's addressable revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no bid, order or revenue target, and the company itself says the slide does not represent any confirmed order.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Every CBG plant needs purification and compression before grid injection or fuel dispensing and our charter hire model suits producers seeking reliable operations without heavy upfront capital."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are actively evaluating opportunities in this segment."
+     }
+    ],
+    "watch": "Nothing has been bid or won yet."
+   },
+   {
+    "name": "Kandla in-house hydrocarbon-fluid manufacturing (backward integration)",
+    "kind": "acquisition",
+    "what": "Kandla Energy & Chemicals was bought through insolvency in March 2025 and merged into Deep with effect from March 30, 2026. The aim is to make in-house a drilling chemical (hydrocarbon fluids) that Deep currently buys. The plant is being revived, with some contribution expected around Q4 FY27. About ₹208 crore of Kandla legacy receivables was written off in FY26 as an exceptional item.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquired March 2025; merger effective March 30, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 15,
+     "target": "we can improve on operating margin by 1.5% with the help of manufacturing this chemical in-house",
+     "market": null
+    },
+    "numbers_note": "Revival capex was estimated at ₹10–15 crore; the upper end is shown above.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said it does not expect much revenue from Kandla; the benefit is a margin gain of about 1.5 percentage points.",
+    "earnings_effect": "About 1.5 percentage points of EBITDA margin improvement once running. The ₹208 crore receivables write-off in FY26 was non-cash.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, our primary estimate suggests that we can improve on operating margin by 1.5% with the help of manufacturing this chemical in-house."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we believe we should see some flavor in probably Q4."
+     },
+     {
+      "doc": "T3",
+      "quote": "under exceptional item, we have taken write-off of around INR208 crores of Kandla legacy trade receivables after intensive recovery process."
+     }
+    ],
+    "watch": "The contribution date has slipped from H2 FY27 to 'probably Q4', and the plant is not yet producing."
+   },
+   {
+    "name": "Geothermal drilling",
+    "kind": "business_line",
+    "what": "Management says its onshore drilling skills carry over directly to geothermal wells and that it is exploring opportunities. No bid or project is mentioned.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Mentioned in the FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures, bids or targets are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On geothermal, our onshore drilling expertise transfers directly"
+     }
+    ],
+    "watch": "This is stated intent only, with no step taken."
+   },
+   {
+    "name": "RAAS Equipment – city-gas compressors including online compressors",
+    "kind": "product",
+    "what": "Subsidiary RAAS Equipment sells booster compressors for city gas distribution and runs operations and maintenance on units already sold. It has built a trial online compressor, which is under testing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Online compressor trial reported in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said the subsidiary is not contributing substantially and gave no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have done one trial of making such compressor."
+     }
+    ],
+    "watch": "The product is still in testing and its contribution is not quantified."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-15",
+    "what": "Gas compression, gas dehydration and dew point depression services at various locations of ONGC's Cauvery Asset, for 3 years",
+    "customer": "Oil and Natural Gas Corporation Limited",
+    "value_cr": 208,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "The total estimated value of the said award is approximately INR 208 crores."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Hiring of a 1000 HP mobile drilling rig package in Assam and Arunachal Pradesh, for 4 years",
+    "customer": "Oil India Limited",
+    "value_cr": 148,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "The total estimated value of the said award is approximately INR 148 crores."
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Hiring of a compression facility at the RT-USAR plant, for 880 days",
+    "customer": "GAIL (India) Limited",
+    "value_cr": 108,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "The total estimated value of the said award is approximately INR 108 crores."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "Gas compression services at Balol GGS-1, Mehsana asset, for 3 years",
+    "customer": "Oil and Natural Gas Corporation Limited",
+    "value_cr": 88.15,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "Hiring of services of Gas Compression from Oil and Natural Gas Corporation Limited at Balol GGS-1"
+   },
+   {
+    "date": "2026-06-20",
+    "what": "Gas compression charter hire at Lakhmani GGS-5, Assam Asset, for 3 years",
+    "customer": "Oil and Natural Gas Corporation Limited",
+    "value_cr": 83.81,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "The total estimated value of the said award is approximately INR 83.81 crores."
+   },
+   {
+    "date": "2026-05-07",
+    "what": "30-month extension of integrated drilling services from July 1, 2026",
+    "customer": "Antelopus Selan Energy Limited",
+    "value_cr": 78,
+    "new_segment": false,
+    "doc": "F022",
+    "quote": "The total estimated value of the said extension is USD 8.28 Million equivalent to approximate INR 78 crores."
+   },
+   {
+    "date": "2026-04-06",
+    "what": "Gas compression, dehydration and dew point depression at Malleswaram, Rajahmundry Asset, for 3 years",
+    "customer": "Oil and Natural Gas Corporation Limited",
+    "value_cr": 59,
+    "new_segment": false,
+    "doc": "F020",
+    "quote": "The total estimated value of the said award is approximately INR 59 crores."
+   },
+   {
+    "date": "2026-07-07",
+    "what": "Natural gas compression charter hire at GGS Paliyad, Ahmedabad asset, for 5 years",
+    "customer": "Oil and Natural Gas Corporation Limited",
+    "value_cr": 49.1,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "is approximately INR 49.10 crores."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3089,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on date, our order book stood at INR3,089 crores, which provides strong revenue visibility for FY27 and FY28"
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-13",
+    "kind": "mou",
+    "with": "Advait Greenergy Private Limited",
+    "what": "MoU to bid for and execute green hydrogen projects",
+    "opens": "Green hydrogen balance-of-plant and EPC work, possibly on a charter-hire basis",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "This MOU aims to bid for and execute various Green Hydrogen project tenders and contracts issued by government bodies, PSUs, private entities or any other organizations in India and abroad."
+   },
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "An unnamed overseas company",
+    "what": "JV to meet the bid qualifications for higher-capacity drilling rig tenders",
+    "opens": "Entry into 2,000 HP+ drilling rigs",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "It is an overseas company. So we are working towards it, yes."
+   },
+   {
+    "date": "2026-03-24",
+    "kind": "acquisition",
+    "with": "Kandla Energy and Chemicals Limited (merger)",
+    "what": "NCLT sanctioned the amalgamation of the wholly owned Kandla subsidiary into Deep",
+    "opens": "In-house manufacture of hydrocarbon fluids used in drilling (backward integration)",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "the said Scheme has been sanctioned by the Hon’ble National Company Law Tribunal, Ahmedabad Bench"
+   },
+   {
+    "date": "2025-12-02",
+    "kind": "acquisition",
+    "with": "Deep Natural Resources Limited",
+    "what": "Acquired 70% (350,000 shares), making it a subsidiary",
+    "opens": "Hiring of heavy vehicles, cranes and buses",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "the Company has acquired 350,000 equity shares (comprising 70%) of DNRL"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The closure of the Strait of Hormuz and higher crude prices are pushing India to cut import dependence and raise domestic oil and gas production",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "closure of Strait of Hormuz and the sharp rise in crude oil prices have caused significant supply side disruptions."
+   },
+   {
+    "condition": "Exploration blocks can now be applied for every month under a special OALP round, instead of waiting for annual rounds",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So bidders no longer have to wait for an annual round."
+   },
+   {
+    "condition": "Samudra Manthan offshore exploration scheme (₹84,084 crore through FY31); Deep is a potential service provider, not an awarded participant",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Samudra Manthan is implemented by ONGC/OIL and private E&P operators; Deep Industries is a services provider, not an awarded participant."
+   },
+   {
+    "condition": "Expansion of the gas pipeline grid raises demand for compression and dehydration",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India's operational gas pipeline network has crossed 25,000 kilometers with over 10,000"
+   },
+   {
+    "condition": "ONGC provisionally suspended business dealings with Deep over one drilling rig contract; this was later revoked for compression, dehydration, 1000 HP rig and other services",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F009",
+    "quote": "the Provisional suspension of business dealings with Oil and Natural Gas Corporation Limited due to nonperformance in one of Drilling Rig contract."
+   }
+  ],
+  "summary": "Deep's core business of renting compressors, gas-processing units and onshore rigs keeps growing, but two newer lines matter most. The first is the 15-year, ₹1,402 crore ONGC production enhancement contract, where Deep is paid for raising field output. Management expects ₹50–60 crore from it in the rest of FY27 and about ₹150 crore in FY28, at roughly 50% EBITDA. That is around 14% of last-four-quarter sales of ₹1,045 crore, or nearer 10% of guided FY28 sales. The second is offshore support through Dolphin Offshore. One barge brought in ₹43 crore in Q1 FY27 and about ₹150 crore is expected in FY27 at roughly 60% EBITDA, with further growth tied to buying vessels against new contracts. Both lines carry higher margins than the group's guided 42–43% EBITDA, which is why management says group margins should rise. They underpin guidance of 30–35% revenue growth in FY27 and FY28 and PAT of ₹350–370 crore in FY27 and ₹470–500 crore in FY28. Smaller options remain early or unquantified: 2,000 HP rigs via an overseas JV, the green hydrogen MoU with Advait, CBG compression, geothermal, RAAS compressors, Dubai-based overseas work, and Kandla in-house chemicals (worth about 1.5 points of margin). What is still unproven: the PEC ramp-up was delayed by the Mori-5 incident and had not shown in reported numbers by Q2 FY27, Dolphin's growth depends on contracts not yet won, and roughly ₹160 crore of legacy Dolphin receivables is still awaiting recovery.",
+  "nothing_new_because": null
+ }
+}

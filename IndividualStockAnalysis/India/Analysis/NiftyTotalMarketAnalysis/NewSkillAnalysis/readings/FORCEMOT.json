@@ -1,0 +1,777 @@
+{
+ "symbol": "FORCEMOT",
+ "stamp": "aa813683d581e7dc39406ce0d328bb4f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:13:21",
+ "usage": {
+  "input": 110500,
+  "output": 10655,
+  "seconds": 86
+ },
+ "cost_usd": 0.6551,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10044.0,
+   "sales_prev_ttm_cr": 8623.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2925.0,
+   "sales_growth_latest_quarter": 0.4055742431523306,
+   "opm_pct": 15.0,
+   "industry": "Passenger Cars & Utility Vehicles",
+   "broad_industry": "Automobiles",
+   "market_value_rank": 340
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Investor Presentation on Unaudited Standalone and Consolidated financial results for quarter and half year ended on 30th September, 2025'.",
+    "doc_id": "106445136",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2025",
+    "doc_id": "106458310",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472530",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Appointment — Appointment of Mr Gautam Hemant Bambawale as Non- Executive Independent Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472548",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Appointment — Appointment of Mr Nitin Nandkishor Kareer as Non- Executive Independent Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472552",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of December, 2025",
+    "doc_id": "106485198",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Certificate under Reg 74 (5) of SEBI (DP) Regulations 2018 for quarter ended on 31/12/2025 '.",
+    "doc_id": "106497116",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Appointment — Appointment of Mr Lt. Gen. Vinod Gulabrao Khandare (Retd.) as Non- Executive Independent Director of the company w.e.f. January 29, 2026, for the first term of 5 years, subject to approval of shareholders.",
+    "doc_id": "106512037",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of January 2026",
+    "doc_id": "106515790",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — FORCE MOTORS LTD has submitted to the Exchange, Unaudited Standalone and Consolidated financial results for the quarter and nine months ended on December 31, 2025.",
+    "doc_id": "106520383",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106520473",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Communication received from SEBI seeking aditional information '.",
+    "doc_id": "106521644",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Acquisition — updates on Acquisition intimated by the Company on 4th February, 2026.",
+    "doc_id": "106524243",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Investor Presentation' on Unaudited (Standalone & Consolidated) Financial Results for the Quarter and nine months ended on 31st December, 2025.",
+    "doc_id": "106531243",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of February 2026",
+    "doc_id": "106548121",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — General Updates- Intimation under Regulation 30(13) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106550353",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — General Updates- Intimation under Regulation 30(13) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106550360",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of March 2026",
+    "doc_id": "106577261",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Acquisition — Update on Acquisition- Completion of Acquisition.",
+    "doc_id": "106598588",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — FORCE MOTORS LTD has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604371",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — FORCE MOTORS LTD has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604400",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Product launch — Product launch",
+    "doc_id": "106609319",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Force Motors launches- New Force Traveller N Range Reimagined for the future of shared passenger mobility\".",
+    "doc_id": "106609326",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026",
+    "doc_id": "106609513",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of May 2026",
+    "doc_id": "106651527",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106651585",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Cessation — Cessation of Mr Manoj Laxman Patil as SMP of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651593",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Resignation — Resignation of Mr Manoj Laxman Patil as SMP of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106651604",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates- Investor presentation on financial performance for quarter ended on 31/03/2026",
+    "doc_id": "106677520",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of June 2026",
+    "doc_id": "106683606",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Resignation — Resignation of Mr. Amit Pramod Joshi as Associate Vice President of the company w.e.f. July 17, 2026.",
+    "doc_id": "106702112",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106702120",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106702122",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106702138",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Notice to shareholders regarding Transfer of Shares to IEPF through letter and newspaper publication'.",
+    "doc_id": "106705230",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — FORCE MOTORS LTD has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715588",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026 - Re-appointment of three existing Independent Directors of the Company for a second term of 5 years.",
+    "doc_id": "106715665",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106715692",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Re-appointment of Mr. Vallabh Bhanshali as Non- Executive Independent Director of the company for a second term of 5 years w.e.f. August 13, 2027.",
+    "doc_id": "106715714",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Re-appointment of Mr. Mukesh Patel as Non- Executive Independent Director of the company for a second term of 5 years w.e.f. August 13, 2027.",
+    "doc_id": "106715715",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Re-appointment of Ms. Sonia Prashar as Non- Executive Independent Director of the company for a second term of 5 years w.e.f. September 28, 2027.",
+    "doc_id": "106715716",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026 - Changes in Senior Management Officials of the Company w.e.f. 29.07.2026.",
+    "doc_id": "106715820",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Cessation — Cessation of following officials as Senior Management Officials of the Company w.e.f. July 29, 2026.1. - Mr. Makarand P. Kanade;2. - Mr. Pradeep S. Dhadiwal;3. - Mr. Ajai Kumar Sharma;4. - Mr. Vivek Gosain;5. - Mr. Anshul Saxena;6. - Ms. Archana Ashok Gharte;7. - Mr. Ram Kumar;8. - Mr. Manish Badoniya;9. - Mr. Jeevan Narayanan;10. - Mr. Sajan Sivaraman; and11. - Ms. Ananya Bhattacharjee",
+    "doc_id": "106715879",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of July 2026",
+    "doc_id": "106721797",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates- Investor Presentation on the Standalone and Consolidated financial performance of the Company for the quarter ended on 30th June, 2026.",
+    "doc_id": "106731594",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Communication to Shareholders holding Shares in Physical Mode for furnishing of PAN and Other KYC details",
+    "doc_id": "106756126",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates-Date of AGM-16-09-2026",
+    "doc_id": "106756422",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'intimation of book closure'-10-09-2026 to 16-09-2026 (both days inclusive).",
+    "doc_id": "106756471",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'date of payment of Dividend'.",
+    "doc_id": "106756473",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of August 2026",
+    "doc_id": "106763955",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — ''ESG Ratings\".",
+    "doc_id": "106784971",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 25, 2026.",
+    "doc_id": "106793961",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of September 2026",
+    "doc_id": "106803924",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates-Shareholders Meeting- date of EGM and related information for A Equity Shareholders.",
+    "doc_id": "106804969",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates-Shareholders Meeting- date of EGM and related information for Second A Equity Shareholders.",
+    "doc_id": "106804978",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — FORCE MOTORS LTD has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832448",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of October 2026",
+    "doc_id": "106838771",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — General Updates- Investor Presentation on standalone and consolidated financial performance of the Company for the quarter and half year ended on 30th September, 2026.",
+    "doc_id": "106871397",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106874920",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'ESG Rating'.",
+    "doc_id": "106884924",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Force Motors makes light commercial vehicles, small commercial vehicles and utility vehicles. Its main products are the Traveller van, Urbania, Monobus, Trax and Gurkha 4x4, sold to tour and travel operators, school and staff transport, health services, government and defence buyers. It also makes engines and axles for Mercedes-Benz India at Chakan, and engines and CRFM modules for BMW India at Chennai. In FY 2025-26 commercial vehicles were 63.64% of turnover, motor vehicle engines 24.82% and parts and accessories 5.40%. The company also holds 51% of Force MTU Power Systems, a joint venture with Rolls-Royce that makes MTU Series 1600 engines and gensets.",
+  "new": [
+   {
+    "name": "New-generation Traveller N Range",
+    "kind": "product",
+    "what": "The company launched a new-generation Traveller N Range on 5 May 2026 and switched its entire Traveller range to it from May 2026. The Traveller is the company's core van, and the company says it holds over 70% share of the van segment, so this is a full replacement of its largest vehicle platform rather than a niche addition. Monthly volumes fell 15.35% in May 2026, during the changeover. They then rose 36.84% to 58.22% year on year from July to September 2026. The documents do not attribute that rise specifically to the N Range.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Launched 5 May 2026; the whole Traveller range moved to it effective May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Core van segment, where Traveller commands over 70% market share"
+    },
+    "numbers_note": "Traveller's own revenue is not stated. Commercial vehicles as a whole were 63.64% of FY 2025-26 turnover.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Commercial vehicles were 63.64% of FY 2025-26 turnover, and the whole Traveller range has moved to the N Range. It is therefore already a large share of sales, though the exact Traveller share is not given.",
+    "earnings_effect": "Not stated for the N Range specifically. The company attributes its higher net profit margin to 'better sales mix, operational efficiency and controlled overheads'.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "With this launch, Force Motors will transition entirely its Traveller range to this new range effective May, 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "Traveller maintained its clear leadership in the core van segment, commanding over 70% market share."
+     }
+    ],
+    "watch": "This replaces an existing leader rather than opening a new market, so the upside is mainly in share and pricing within the van segment, which the documents do not quantify."
+   },
+   {
+    "name": "Urbania premium passenger van",
+    "kind": "product",
+    "what": "Urbania is the company's premium passenger mobility van. In FY 2025-26 its volumes grew by over 100%, and the company calls it a significant growth driver. Management links its demand to the growth of Global Capability Centres needing premium employee transport. A new Urbania DX was also introduced.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not stated; volumes more than doubled in FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Premium mobility demand from Global Capability Centres in India (not sized)"
+    },
+    "numbers_note": "The growth figure is 'over 100%' in volumes for FY 2025-26. No revenue is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give volume growth of over 100% but no Urbania revenue or unit count. Its share of the company's ₹10,044 crore sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Urbania emerged as a significant growth driver, recording over 100% growth in volumes and strengthening its position in premium passenger mobility."
+     },
+     {
+      "doc": "R1",
+      "quote": "Also, the growth of Global Capability Centres in India significantly increases the demand for premium mobility, wherein the Company is well positioned with its Urbania offering."
+     }
+    ],
+    "watch": "Growth is from an undisclosed base, so its weight in total sales is unknown."
+   },
+   {
+    "name": "Gurkha supplies to the Indian Army (defence)",
+    "kind": "customer_class",
+    "what": "The Special Vehicle Division supplied its first lot of Gurkha vehicles to the Indian Army during FY 2025-26. The company says it sees continued opportunities in defence and specialised mobility built on purpose-built vehicles. It already had some institutional and defence presence, so this deepens a customer class rather than creating one.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First lot supplied during FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No order value or quantity is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order size, order book or target is stated, so it cannot be set against the ₹10,044 crore sales base.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Special Vehicle Division further strengthened the Company’s institutional and defence presence with the supply of the first lot of Gurkha vehicles to the Indian Army."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company also sees continued opportunities in the defence and specialised mobility sectors, where its engineering capabilities and experience in developing purpose-built vehicles provide a strong foundation for future growth."
+     }
+    ],
+    "watch": "Only a first lot is disclosed, and it is unclear whether repeat defence orders of meaningful size will follow."
+   },
+   {
+    "name": "Electric vehicles: electric ambulance and electric Traveller",
+    "kind": "technology",
+    "what": "Force Motors says it is the first manufacturer to develop and homologate an electric ambulance, which it will offer under the PM E-DRIVE Scheme. The Traveller is also available in an electric version. The company invested ₹40 crore in upgrading R&D development and testing infrastructure. It has authorised ₹45 crore for EV engineering infrastructure, assembly stations and a testing lab.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Electric ambulance homologated and EV investments made during FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 45,
+     "target": null,
+     "market": "EV penetration in medium to heavy passenger carriers 'still at an early stage of 2-3%'"
+    },
+    "numbers_note": "Capex is the ₹45 crore authorised for EV engineering infrastructure. A further ₹40 crore was invested in general R&D development and testing infrastructure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No EV revenue, volume or target is stated. The documents give only market penetration of 2-3% and ₹45 crore of authorised investment.",
+    "earnings_effect": "Investment phase: ₹45 crore authorised for EV infrastructure, with total R&D spend rising to 3.98% of revenue. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Force Motors has also become the first manufacturer to develop and homologate an electric ambulance and will offer these vehicles for sale under the PM E-DRIVE Scheme."
+     },
+     {
+      "doc": "R1",
+      "quote": "In order to ensure next-generation electric vehicle development, company has authorized a total investment of INR 45 Cr. in EV Engineering Infrastructure, assembly stations and testing lab (mainly Powertrain Dyno & Power electronics testing stations)."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Traveller platform, which enjoys a leading position in the passenger van segment, is also available in an electric version, reflecting the Company’s preparedness to offer appropriate solutions as the market evolves."
+     }
+    ],
+    "watch": "No EV sales are disclosed, and management itself says the transition will be slow and uneven across applications."
+   },
+   {
+    "name": "Force MTU new gensets (500 KVA CPCB IV+) and railway DA sets",
+    "kind": "product",
+    "what": "The Rolls-Royce joint venture subsidiary, Force MTU Power Systems, developed a 500 KVA genset that meets the CPCB IV+ emission norms. The company says this more than doubled its accessible market in India. It also developed a Diesel Alternator set to power Indian Railways passenger coaches, which gives it access to an entirely new market. Management expects a significant revenue boost from these products, but the subsidiary's revenue fell in FY 2025-26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Developed during FY 2025-26",
+    "numbers": {
+     "revenue_cr": 260.32,
+     "revenue_period": "FY 2025-26 (whole of FMTU)",
+     "share_of_sales_pct": 2.6,
+     "growth_pct": -4.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "These new products are expected to provide a significant revenue boost in coming years.",
+     "market": "Indian high-powered gensets from 500 KVA to 1010 KVA, plus Indian Railways coach power"
+    },
+    "numbers_note": "Revenue is ₹26,032 lakh ÷ 100 = ₹260.32 crore for the whole of FMTU, not only the new products, down from ₹273.57 crore. The 2.6% share is calculated against the ₹10,044 crore trailing sales. FMTU's net profit was ₹0.22 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All of FMTU is about ₹260 crore, roughly 2.6% of ₹10,044 crore sales. The new products are a subset of that, so even a significant boost is unlikely to take them past 2% of a growing total.",
+    "earnings_effect": "FMTU earned only ₹0.22 crore net profit in FY 2025-26, down from ₹1.01 crore. No margin guidance is given for the new products.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "This new product has more than doubled up the accessible market for FMTU in India."
+     },
+     {
+      "doc": "R1",
+      "quote": "This has provided FMTU access to an entirely new market. These new products are expected to provide a significant revenue boost in coming years."
+     },
+     {
+      "doc": "R1",
+      "quote": "During the year under review, FMTU achieved a top line of `26,032 lacs as compared to top line of `27,357 lacs during the previous financial year."
+     }
+    ],
+    "watch": "FMTU's sales and profit both fell in FY 2025-26, and no railway or genset orders are disclosed yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Supply of the first lot of Gurkha vehicles to the Indian Army during FY 2025-26",
+    "customer": "Indian Army",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "The Special Vehicle Division further strengthened the Company’s institutional and defence presence with the supply of the first lot of Gurkha vehicles to the Indian Army."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-23",
+    "kind": "acquisition",
+    "with": "Veera Tanneries Private Limited and its shareholders",
+    "what": "Acquisition of 100% of VTPL, which became a wholly owned subsidiary. The MoU signed on 6 February 2026 had set the consideration at ₹175 crore before due diligence.",
+    "opens": "Not stated in the documents provided; the target's business details were cut off in the filing.",
+    "value_cr": 161.96,
+    "doc": "F019",
+    "quote": "The total consideration for purchase of entire shareholding of VTPL was Rs. 161,96,25,729."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's passenger carrier market is expected to grow 8-9% a year. The end-segments the company serves (education, hospitality, tourism, healthcare) are expected to grow 1.5 to 2 times in five years.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "India’s passenger carrier market is expected to grow at an annual rate of 8-9% YOY for the next few years, supported by fundamental changes in market dynamics."
+   },
+   {
+    "condition": "Rationalisation of GST rates improved vehicle affordability and demand.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The rationalisation of GST rates during the year also provided an impetus to demand across several vehicle categories, improving affordability for customers."
+   },
+   {
+    "condition": "Supply chain constraints and labour shortages hit April 2026 volumes. Volumes recovered strongly from June 2026.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F024",
+    "quote": "Volumes were impacted due to supply chain constraints and labour shortages across the supply channels."
+   },
+   {
+    "condition": "Geopolitical tensions, especially in the Middle East, cut export volumes and threaten input availability, commodity prices and shipping.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Disruptions in the availability of energy and other essential inputs, rising commodity prices and disturbances to shipping and supply chains can impact both production and costs."
+   },
+   {
+    "condition": "Early-stage electrification of medium and heavy passenger carriers, supported by government EV schemes.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Lastly, with EV penetration in medium to heavy passenger carriers still at an early stage of 2-3%, the segment offers substantial growth potential."
+   }
+  ],
+  "summary": "Most of what is new at Force Motors is an extension of its existing van and utility-vehicle business, not a new business. The biggest change is the full switch of the dominant Traveller range (over 70% van-segment share) to the new N Range from May 2026; commercial vehicles were already 63.64% of turnover. Monthly volumes then rose 37-58% year on year in July to September 2026, and latest-quarter sales rose 40.6% to ₹2,925 crore, though the documents do not attribute this to the N Range. Urbania is scaling, with volumes up over 100%, and a first lot of Gurkhas went to the Indian Army, but neither is sized in rupees. Genuinely new technology is at an early stage: an electric ambulance, an electric Traveller and ₹45 crore authorised for EV infrastructure, with no EV sales disclosed. Force MTU's new gensets and railway DA sets open new markets, but the whole subsidiary is only about ₹260 crore of sales, about 2.6% of the total, with near-zero profit. Two further steps have no stated business purpose yet. The company bought Veera Tanneries for ₹161.96 crore without saying in these documents what it opens. It also proposed new MoA object clauses covering real estate, contract manufacturing, securities investment and power generation, which are enabling changes with no operating step taken. Earnings gains so far come from volume, mix and efficiency in the core business, with EBITDA margin at 17.74% in FY 2025-26 and an operating margin of 15% in the latest quarter.",
+  "nothing_new_because": null
+ }
+}

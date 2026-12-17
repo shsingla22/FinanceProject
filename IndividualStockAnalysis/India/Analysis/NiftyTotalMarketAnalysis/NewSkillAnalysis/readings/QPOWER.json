@@ -1,0 +1,919 @@
+{
+ "symbol": "QPOWER",
+ "stamp": "4f40256d7f5a422b227dd20087eb15a8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:53",
+ "usage": {
+  "input": 164106,
+  "output": 16491,
+  "seconds": 131
+ },
+ "cost_usd": 0.986244,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1071.0,
+   "sales_prev_ttm_cr": 564.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 273.0,
+   "sales_growth_latest_quarter": 0.325242718446602,
+   "opm_pct": 23.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 547
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852672",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745242",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632244",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528623",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450038",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-01",
+    "title": "Investor presentation",
+    "doc_id": "106838894",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734285",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Quality Power Electrical Equipments Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440580",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release pertaining to the Financial Results of FY 2025-26\".",
+    "doc_id": "106440908",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106452154",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106459391",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106477514",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Mr Vivek Moroney as Other of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484267",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Press Note regarding Clarification on Recent Media Reports and Investor Queries\".",
+    "doc_id": "106492749",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Acquisition — the Acquisition of 20,42,754 (50%) Equity shares of Sukrut Electric Company Private Limited",
+    "doc_id": "106493164",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Acquisition — Acquisition Update, i.e. Nomination of Mr. Ashish Bhardwaj as Nominee Director on the Board of Sukrut Electric Company Private Limited",
+    "doc_id": "106508379",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 4th February 2026",
+    "doc_id": "106520197",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr Rajendra Iyer as Non- Executive Independent Director of the company w.e.f. February 15, 2026.",
+    "doc_id": "106520305",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr Sanjog Mhatre as Chief Executive Officer of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520313",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Financial Results pertaining to Q3 FY 2025-26\".",
+    "doc_id": "106520477",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Bagging/Receiving of orders/contracts — the receipt of the Letter of Award by a material subsidiary for the supply of Instrument Transformers.",
+    "doc_id": "106541236",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Multiple Conditional Orders for supply of reactors including 800 KV HVDC Class",
+    "doc_id": "106545488",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Multiple Orders for supply of reactors",
+    "doc_id": "106545533",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Bagging/Receiving of orders/contracts — the receipt of Multiple Orders for the supply of HVDC Reactors.",
+    "doc_id": "106546901",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — the receipt of significant Order by a material step-down subsidiary",
+    "doc_id": "106571165",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Significant Order for supply of Reactors",
+    "doc_id": "106600506",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Quality Power Electrical Equipments Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621352",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 13, 2026.",
+    "doc_id": "106621372",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press release pertaining to the financial results of the quarter and year ended on 31st March2026.\".",
+    "doc_id": "106621467",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"Press Release in connection with the execution of Term Sheet for the acquisition 100% stake in Winwin Speciality Insulators Limited\".",
+    "doc_id": "106658989",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 30, 2026.",
+    "doc_id": "106682133",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Bagging/Receiving of orders/contracts — the receipt of an order by a material subsidiary for supply of FACTS equipment in Japan",
+    "doc_id": "106685457",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts by a material subsidiary for the supply of 400 KV Instrument Transformers.",
+    "doc_id": "106686207",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Outcome of Board Meeting — Quality Power Electrical Equipments Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733625",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "Press Release — a press release dated August 09, 2026, titled \"Press release pertaining to the financial results of Quarter ended on 30th June 2026\".",
+    "doc_id": "106733639",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766657",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — the Issuance of letters to shareholders pursuant to Regulation 36 (1) (b) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, whose email addresses are not registered with Company/RTA/Depository Participants",
+    "doc_id": "106771762",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106790201",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "General Updates — the commencement of Manufacturing Operations at PCS Facility in Ni&#287;de, Türkiye",
+    "doc_id": "106821170",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "General Updates — the commencement of its new Global Coil Factory at Kupwad MIDC, Sangli, Maharashtra.",
+    "doc_id": "106822750",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Addendum report to the valuation report in respect of the preferential issue of Equity Shares for consideration other than cash.",
+    "doc_id": "106826467",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Quality Power Electrical Equipments Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838521",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — a press release dated October 31, 2026, titled \"Press release pertaining to the financial results of the Quarter and Half Year Ended on 30th September 2026\".",
+    "doc_id": "106838582",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — the resignation of Nominee Director from Joint Venture Company",
+    "doc_id": "106851293",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Outcome of Fund Raising Committee regarding Qualified Institutions Placement.",
+    "doc_id": "106870887",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Outcome of Fund Raising Committee approving closure of QIP, Allocation and Placement Document etc held today i.e. 27th November 2026",
+    "doc_id": "106873172",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Press Release — a press release dated November 30, 2026, titled \"Press Release of Allotment of 39,07,431 equity shares through QIP\".",
+    "doc_id": "106874804",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Quality Power is a group that makes high-voltage electrical equipment for power grids, sold to utilities, global equipment makers (Hitachi, Siemens, GE) and industry in India, Europe, the US, the Middle East and Australia. It has four main businesses. Quality Power standalone makes coil products such as reactors. Mehru, 51% owned, makes instrument transformers. Endoks in Turkey, 51% owned, makes power electronics: SVC, STATCOM and battery storage converters. A smaller line makes transformer accessories. Approximate Q2 FY27 shares of total income were Endoks 41%, Mehru 33% and Quality Power 26%. FY26 revenue was about ₹468 crore at Endoks, ₹318 crore at Mehru and ₹246 crore at Quality Power standalone.",
+  "new": [
+   {
+    "name": "Battery storage power conversion systems (PCS/BESS) at Endoks",
+    "kind": "business_line",
+    "what": "Endoks has developed its own power conversion systems, the converters that connect grid batteries to the grid, and sells them inside complete battery containers. A dedicated factory at Nigde, Turkey, began manufacturing on 16 October 2026. Billing may start in the current quarter, subject to contract milestones. Management says the plant can make about 4 GW a year and that about 1 GW is already on order.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Orders were taken during FY26, including a significant BESS order on 27 March 2026. The Nigde factory began manufacturing on 16 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 510,
+     "order_value_cr": null,
+     "capex_cr": 21,
+     "target": "I believe it can go about INR1,500 crores to INR2,000 crores, the kind of for the PCS BESS business.",
+     "market": "Management calls it 'a billion-dollar opportunity'. A gigawatt is about US$60 million including battery and PCS."
+    },
+    "numbers_note": "The order book figure is US$60 million of BESS/PCS orders in the pipeline (T2), converted at ₹85 per US$. Capex is about US$2.5 million for the new factory (T1), also converted at ₹85. The two calls size the plant differently: T2 gave a peak of US$70-80 million, while T1 gave ₹1,500-2,000 crore. Battery value is a pass-through and inflates revenue.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "US$60-80 million (about ₹510-680 crore) of orders and plant peak is roughly half of last-four-quarter sales of ₹1,071 crore. Management's ₹1,500 crore figure for 4 GW would exceed today's total sales.",
+    "earnings_effect": "Lower margin than the group. PCS is booked at about 10-12% with batteries passed through, against roughly 25% in Endoks' traditional products. Management expects about 17-18% with volume. It warns of a high-sales, low-margin Q4.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Turkey, our new PCS factory for BESS applications at Nigde has also commenced manufacturing operations."
+     },
+     {
+      "doc": "T1",
+      "quote": "Endoks PCS factory, the capability is about 4 GW. That is what the planned capacity increases, of which 1 GW is what we've got the orders."
+     },
+     {
+      "doc": "T1",
+      "quote": "We booked the PCS at about 10% to 12%. The battery was a pass-through."
+     }
+    ],
+    "watch": "It is a new product from a new factory with no billed revenue yet; it faces Chinese competition, depends on scarce IGBT chips, and margins are not proven."
+   },
+   {
+    "name": "High-voltage insulators via acquisition of Winwin Speciality (WS) Insulators",
+    "kind": "acquisition",
+    "what": "The company is buying 100% of Winwin Speciality Insulators, a porcelain and composite insulator plant in the Visakhapatnam SEZ. The total transaction value is about ₹315 crore, paid half in cash and half in shares. The deal is still being completed. Even so, WS has completed 400 kV type tests and won orders for 800 kV HVDC, 765 kV and 400 kV insulators, including from Power Grid. Insulators are a globally scarce part, and management plans to use them to sell its other products alongside.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Term sheet signed June 2026; acquisition still underway as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 75,
+     "capex_cr": 70,
+     "target": "We see the revenue at least guidance of about INR200 crores next year, based on the order book what we have and commitments to the customers.",
+     "market": "Negotiation pipeline about ₹1,000 crore. Management says demand is about four times supply in 765 kV/HVDC/400 kV insulators."
+    },
+    "numbers_note": "₹75 crore of orders were taken in two months, an average of about ₹35 crore a month. Expansion capex is stated as ₹50-70 crore; the upper end is shown. The current plant can support about ₹300 crore of sales, and slightly over ₹500 crore after the new capex. Total transaction value is about ₹315 crore (P2); P1 lists an investment of ₹272.34 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹200 crore revenue guidance for next year is about 19% of ₹1,071 crore. Capacity of over ₹500 crore after capex could take it higher.",
+    "earnings_effect": "Higher margin. Orders are booked at 20-25% EBIT even after an 8.25% duty when selling into India. Management expects 40% or more if it sells directly in the US. The deal uses about ₹175 crore of QIP money to repay debt and pay WS promoters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For insulators, in the last 2 months, I believe we have picked up orders for about INR75 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We see the revenue at least guidance of about INR200 crores next year, based on the order book what we have and commitments to the customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "But in spite of that, I think the orders are being booked between 20% and 25% EBIT."
+     }
+    ],
+    "watch": "Closing still needs SEZ approvals and other sign-offs. The plant was idle for years and earlier fell into trouble over gas supply, so the turnaround is unproven."
+   },
+   {
+    "name": "New Global Coil Factory, Sangli",
+    "kind": "capacity",
+    "what": "This is a large greenfield factory for air-core reactors and coil products for HVDC, FACTS and data-centre uses, rated up to 1,050 kV. It began operations on 20 October 2026. It needs about 60 customer audits over roughly six months before it can carry full volume. Production will move gradually from the old plant to the new one.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Manufacturing operations began on 20 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 600,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak revenue potential 'north of INR1,500 crores'. Management expects ₹200-500 crore of order intake in the next few months.",
+     "market": "Management says the US data-centre reactor market alone is about ₹1,500 crore a year."
+    },
+    "numbers_note": "The ₹600 crore order book is Quality Power standalone's (P1/T1). Quality Power standalone did about ₹220-246 crore of revenue last year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The coil business is already about 26% of income. Its ₹600 crore order book, executable over 15-18 months, works out to roughly ₹400 crore a year against ₹1,071 crore of sales. Most of the factory's output, however, is relocated existing business.",
+    "earnings_effect": "There is a temporary hit first. Depreciation and fixed costs arrive before utilisation, and Q3 is flagged as 'a tough time' at Quality Power. The coil business carries margins above 25%.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "Quality Power Electrical Equipments Limited has commenced manufacturing operations at its new Global Coil Factory at Kupwad MIDC, Sangli, Maharashtra, with effect from 20 October 2026"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it will not be additional. We will be shifting all of our reactor manufacturing into that facility, consolidating all coil products into that facility."
+     },
+     {
+      "doc": "T1",
+      "quote": "It is north of INR1,500 crores, sir."
+     }
+    ],
+    "watch": "Ramp-up depends on about 60 customer audits run one or two a week, and on training about 400 people per product line."
+   },
+   {
+    "name": "HVDC CTC magnet wire (winding conductor) plant",
+    "kind": "product",
+    "what": "This is backward integration into HVDC winding cable, which has been a supply bottleneck because imports need a BIS licence and Indian capacity is booked out. The machines are installed and trials have started. Customer qualification is expected to take 4-5 months, with an update around Q4 FY27. Management also hopes to sell the wire to transformer makers through Sukrut's customer base.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Machinery installation began in Q1 FY27; trials were underway by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I believe over the next two, three years we should be doing at least INR500 crores in aluminium wire, which is equal to about INR1500 crores to INR1800 crores in copper wires for as a CTC business.",
+     "market": null
+    },
+    "numbers_note": "Management says internal consumption is not counted as sales, so most of this output may never appear as revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹500 crore target is stated, but management says the output is mainly internal and 'I wouldn't bet too much on ancillary at this moment'.",
+    "earnings_effect": "Mixed. The wire will cost more than buying from vendors, but it saves about 8% import duty on domestic business. It also adds about four months of working capital per project.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have started trial, but I don't think we will use the cables immediately."
+     },
+     {
+      "doc": "T2",
+      "quote": "I believe over the next two, three years we should be doing at least INR500 crores in aluminium wire, which is equal to about INR1500 crores to INR1800 crores in copper wires for as a CTC business."
+     },
+     {
+      "doc": "T1",
+      "quote": "But I think we may save at least 8% in import duty for the domestic business."
+     }
+    ],
+    "watch": "This is a new product for the team, and customer qualification and quality are not yet proven."
+   },
+   {
+    "name": "Gas-insulated (GIS) components with Hyosung: GIS instrument transformers, grading capacitors, GIS bushings",
+    "kind": "technology",
+    "what": "Mehru has a co-development agreement with Hyosung for gas-insulated instrument transformers. Quality Power is also developing grading capacitors and GIS bushings. Prototypes were targeted for mid-2026, and a GIS plant with clean rooms is being installed. Management said in November 2026 that it had started delivering GIS bushings.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The Hyosung partnership was announced around November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 17.2,
+     "target": "And the GIS, I would say monetization would start happening in about a year's time.",
+     "market": "An import substitution product worth ₹200-300 crore in India, and a global market of ₹2,000-3,000 crore (T5)."
+    },
+    "numbers_note": "The ₹17.2 crore capex is Mehru's programme for GIS and high-voltage testing equipment (T3).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only market sizes are given. The documents state no revenue, orders or target.",
+    "earnings_effect": "Management describes GIS as having 'higher margins and higher entry barriers' than air-insulated products. No figures are given.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Mehru Electrical and Mechanical Engineers has entered into a co development agreement with Hyosung T&D India Private Limited for gas insulated instrument transformers."
+     },
+     {
+      "doc": "T5",
+      "quote": "The GIS is between INR 200 crores to INR 300 crores import substitution product, which is currently being developed by Mehru in collaboration with Hyosung."
+     },
+     {
+      "doc": "T1",
+      "quote": "GIS, we're already started delivering."
+     }
+    ],
+    "watch": "Type tests and customer acceptance of these R&D products are still pending, and qualification cycles are long."
+   },
+   {
+    "name": "US data-centre reactors",
+    "kind": "customer_class",
+    "what": "The company has moved from a Microsoft data centre in Finland to a ₹48.3 crore reactor order for a US data-centre project. Management says several more US customers have 'shaken hands' and are waiting on their own financing. Capacity has limited how many such orders it could take.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Finland in FY25; US order in April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 48.3,
+     "capex_cr": null,
+     "target": null,
+     "market": "I believe the market size for just data center integration for reactors in the US market is about INR 1,500 crores per year."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The single stated order of ₹48.3 crore is about 4.5% of ₹1,071 crore. Further orders are not yet signed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Data centre project in the United States. Execution expected over approximately twelve months."
+     },
+     {
+      "doc": "T3",
+      "quote": "I believe the market size for just data center integration for reactors in the US market is about INR 1,500 crores per year."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the data center business, we have shaken hands with multiple customers in the US. They are awaiting their financial closure before giving in an LOA."
+     }
+    ],
+    "watch": "Follow-on orders depend on customers' financing and on the new factory being qualified."
+   },
+   {
+    "name": "Mehru instrument transformers (acquired 2025), 765 kV launch and capacity expansion",
+    "kind": "acquisition",
+    "what": "The 51% stake in Mehru, bought in 2025 for ₹120 crore, made instrument transformers a third of group income. Its margin has been lifted from about 8% to 18-20%. Its factory is nearly full, at about ₹500 crore of sales capacity. The company plans a rented facility first and then a new plant to double capacity, with a large capex plan due in 3-6 months. A 765 kV instrument transformer launches in Q4 FY27, and exports have begun to Denmark.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired 2025",
+    "numbers": {
+     "revenue_cr": 318,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 33,
+     "growth_pct": null,
+     "order_book_cr": 610,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The current capacity at this moment would be over by about INR500 crores in the current factory.",
+     "market": null
+    },
+    "numbers_note": "The 33% share is Mehru's approximate share of Q2 FY27 total income (P1). The ₹610 crore order book is from P1.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹318 crore of FY26 revenue is about 30% of ₹1,071 crore, and the ₹610 crore order book is already larger than a year's sales.",
+    "earnings_effect": "Lower margin than the group. Mehru earned about 18% in Q1 FY27, hurt by copper and oil prices, against an internal target of 22-23%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Mehru is INR 318 crores and Endoks is INR 468 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The current capacity at this moment would be over by about INR500 crores in the current factory."
+     },
+     {
+      "doc": "T1",
+      "quote": "In 765, just to give an idea, in 765, we are launching our instrument transformers in Q4 this year in Elecrama."
+     }
+    ],
+    "watch": "The doubling plan has no site or capex figure yet. Earlier talk of a Turkish plant has shifted toward India."
+   },
+   {
+    "name": "Sukrut Electric transformer components joint venture",
+    "kind": "partnership",
+    "what": "Quality Power bought 50% of Sukrut, a maker of transformer tanks and accessories, in a joint venture with Yash Highvoltage. Sukrut gives the company access to transformer makers as customers. Management says it has turned profitable and grew about 40% in H1.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "January 2026",
+    "numbers": {
+     "revenue_cr": 28,
+     "revenue_period": "FY26 (anticipated)",
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5.24,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹5.24 crore is the acquisition consideration. The 40% growth figure is for H1 FY27. Being a 50% JV, Sukrut is not fully consolidated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹28 crore of revenue at a 50% stake is under 2% of ₹1,071 crore.",
+    "earnings_effect": "It turned from losses to profit and has about ₹25 crore of carried-forward losses to use against tax.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "Sukrut has become a joint venture of the Company with Yash Highvoltage Limited (50%)."
+     },
+     {
+      "doc": "T5",
+      "quote": "The current revenues of this year is anticipated to be about INR 28 crores at Sukrut"
+     }
+    ],
+    "watch": "The group's nominee director and Sukrut's joint MD resigned in November 2026."
+   },
+   {
+    "name": "US entry: sales office and possible local manufacturing",
+    "kind": "geography",
+    "what": "Part of the ₹570 crore raised in the QIP is earmarked for a US office and possibly local manufacturing, with infrastructure for both air-core and oil-filled reactors. WS insulators would also be sold directly under the company's own brand, to take advantage of new US limits on Chinese grid equipment.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Funding plan described in the November 2026 call; QIP completed 27 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No amount is stated for the US portion of the QIP.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capex figure for the US entry.",
+    "earnings_effect": "Management expects higher insulator margins if it sells directly in the US. Otherwise not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also using a significant amount of money to set up, what we say, initially an office in the U.S., but also looking out to start a Class B level manufacturing in the U.S. for some of our product categories."
+     }
+    ],
+    "watch": "Management calls this a medium-term plan, and no step beyond funding has been taken."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-25",
+    "what": "High-voltage reactors for a data centre project in the US",
+    "customer": null,
+    "value_cr": 48.3,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Data centre project in the United States. Execution expected over approximately twelve months."
+   },
+   {
+    "date": "2026-07-03",
+    "what": "FACTS system and equipment order in Japan won by Endoks",
+    "customer": null,
+    "value_cr": 40.9,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "International order in Japan. Execution expected by December 2027."
+   },
+   {
+    "date": "2026-07-03",
+    "what": "400 kV instrument transformers won by Mehru",
+    "customer": "Hitachi Energy India Limited",
+    "value_cr": 15.7,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Multiple orders from Hitachi Energy India Limited. Execution over approximately twelve months."
+   },
+   {
+    "date": "2025-12-02",
+    "what": "Coil products",
+    "customer": null,
+    "value_cr": 13.9,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "has received significant order (Value of Rs 13.90 Crores Excluding Taxes) for supply of Coil Products."
+   },
+   {
+    "date": "2026-03-27",
+    "what": "Supply and integration of a battery energy storage system, won by Endoks",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F018",
+    "quote": "has received a significant order for the supply and Integration of Energy Battery Storage System."
+   },
+   {
+    "date": null,
+    "what": "WS insulator orders, including 800 kV HVDC, 765 kV and 400 kV, totalling about ₹75 crore over two months",
+    "customer": "Large Indian utilities and equipment makers, including Power Grid",
+    "value_cr": 75,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "For insulators, in the last 2 months, I believe we have picked up orders for about INR75 crores."
+   },
+   {
+    "date": "2026-02-26",
+    "what": "Multiple conditional orders for reactors including 800 kV HVDC class",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "has received multiple Conditional purchase order for the Supply of reactors including 800 KV HVDC Class."
+   },
+   {
+    "date": "2026-02-27",
+    "what": "Multiple orders for HVDC reactors",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F017",
+    "quote": "has received multiple purchase order for the Supply of HVDC Reactors."
+   },
+   {
+    "date": "2025-11-21",
+    "what": "400/220/132 kV current transformers won by Mehru",
+    "customer": "Power Grid Corporation of India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "has received significant order for supply of 400 kV, 220 kV and 132 kV Oil-Cooled Current Transformers"
+   }
+  ],
+  "order_book": {
+   "value_cr": 2010,
+   "as_of": "2026-10-31",
+   "doc": "P1",
+   "quote": "Rs. 2,010 Cr approx. Order Book as on date"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-09",
+    "kind": "acquisition",
+    "with": "Winwin Speciality Insulators Limited",
+    "what": "Proposed 100% acquisition of a high-voltage porcelain and composite insulator maker for about ₹315 crore, paid half in cash and half in shares",
+    "opens": "Own supply of scarce insulators up to 1,200 kV, insulator sales, and a way to bundle insulators with other group products",
+    "value_cr": 315,
+    "doc": "F023",
+    "quote": "in connection with the execution of Term Sheet for the proposed acquisition of 100% stake in Winwin Speciality Insulators Limited."
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "joint_venture",
+    "with": "Sukrut Electric Company (with Yash Highvoltage Limited)",
+    "what": "50% stake in a transformer component maker",
+    "opens": "Transformer components and access to transformer makers as customers",
+    "value_cr": 5.24,
+    "doc": "F008",
+    "quote": "Sukrut has become a joint venture of the Company with Yash Highvoltage Limited (50%)."
+   },
+   {
+    "date": "2025-12-25",
+    "kind": "acquisition",
+    "with": "Veeral Controls Private Limited",
+    "what": "76% stake taken through subsidiary Quality Power Engineering Projects",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "acquisition of 76% Equity Shares Veeral Controls Private Limited by its subsidiary company"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Hyosung T&D India",
+    "what": "Co-development of gas-insulated instrument transformers with Mehru",
+    "opens": "Entry into GIS components for India and export markets",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Mehru Electrical and Mechanical Engineers has entered into a co development agreement with Hyosung T&D India Private Limited for gas insulated instrument transformers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Severe shortage of high-voltage insulators, with long deliveries on switchgear",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I believe the current demand-supply is demand may be about four, supply may be about one."
+   },
+   {
+    "condition": "Constrained global supply chain for specialised electrical equipment",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The global supply chain for specialized electrical equipment remains constrained."
+   },
+   {
+    "condition": "Rising aluminium, copper and resin prices under fixed-price contracts",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "aluminum price rose quite significantly, along with resin prices."
+   },
+   {
+    "condition": "New US limits on Chinese equipment above 69 kV",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "where all Chinese equipment’s are banned after 69 kV"
+   },
+   {
+    "condition": "GE Vernova's acquisition of rival Trench may push Hitachi and Siemens to buy more from Quality Power",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "I believe the sourcing volume from Quality Power can go up drastically over the next 2, 3 years"
+   }
+  ],
+  "summary": "Quality Power is turning several new things into revenue at once.\n\n- **Battery storage converters:** Endoks' Nigde factory has been making power conversion systems for battery storage since October 2026. About 1 GW of its 4 GW capacity is on order, and management sizes the business at US$60-80 million and higher. That is up to half of the company's ₹1,071 crore of trailing sales, but at only 10-12% margins.\n- **Insulators:** The pending Winwin acquisition, about ₹315 crore, brings in a scarce product. It already has about ₹75 crore of orders, guidance of ₹200 crore of revenue next year (about 19% of sales) and margins of 20-25%.\n- **New coil factory:** The Sangli factory is mostly a relocation of the existing coil business, with a peak potential above ₹1,500 crore. It brings near-term cost drag and needs about six months of customer audits.\n- **Smaller bets:** GIS components with Hyosung, HVDC winding wire, US data-centre reactors and a planned US presence are earlier-stage. Their revenue is either small or not stated.\n\nThe order book reached about ₹2,010 crore and a ₹570 crore QIP was completed in November 2026. Management guides about 50% growth for FY28 and about 25% stable margins. Q3 FY27 is flagged as weak at Quality Power, and the growth in battery storage sales would dilute margins. What remains unproven: factory qualification, closing and turning around Winwin, margins on battery storage converters, and supply-chain and commodity pressure on fixed-price contracts.",
+  "nothing_new_because": null
+ }
+}

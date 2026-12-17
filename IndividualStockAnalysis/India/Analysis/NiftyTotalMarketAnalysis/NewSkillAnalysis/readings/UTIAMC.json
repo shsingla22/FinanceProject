@@ -1,0 +1,592 @@
+{
+ "symbol": "UTIAMC",
+ "stamp": "874f7ad9772ccd5682e2b6eb2ca13ec8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:48",
+ "usage": {
+  "input": 108535,
+  "output": 11592,
+  "seconds": 92
+ },
+ "cost_usd": 0.66598,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1906.0,
+   "sales_prev_ttm_cr": 1760.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 415.0,
+   "sales_growth_latest_quarter": -0.009546539379474916,
+   "opm_pct": 46.0,
+   "industry": "Asset Management Company",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 551
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839728",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713180",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106602481",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-24",
+    "title": "Investor presentation",
+    "doc_id": "106827362",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707041",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — General Update on report on re-lodgement of transfer of physical shares.",
+    "doc_id": "106434884",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Updation in the UTI AMC Employee Stock Option Scheme 2007 '.",
+    "doc_id": "106454021",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106456034",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates on change in Board and Committee composition",
+    "doc_id": "106456036",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106470325",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106486081",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — General Update on report on re-lodgement of transfer of physical shares.",
+    "doc_id": "106491672",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — UTI Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503725",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"UTI Asset Management Company Limited announced its Q3 & 9M FY2025-26 Financial and Business Performance today\".",
+    "doc_id": "106503752",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — Disclosure under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations, 2015",
+    "doc_id": "106513531",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Re-constitution of Board-level Committees'.",
+    "doc_id": "106536999",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — UTI Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598328",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"UTI Asset Management Company Limited announced its Q4 & FY2025-26 Financial and Business Performance today\".",
+    "doc_id": "106598434",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"UTI Mutual Fund Launches Wealth 360 to Simplify Wealth Tracking\".",
+    "doc_id": "106639012",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for the financial year 2025 26.",
+    "doc_id": "106673498",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — UTI Asset Management Company Limited has informed the Exchange that Register of Members & Share Transfer Books of the Company will remain closed from 15-Jul-2026 to 21-Jul-2026 for the purpose of Dividend.",
+    "doc_id": "106673507",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — letter sent to shareholders providing web-link of the Notice of the 23rd AGM and Annual Report for FY 2025-26.",
+    "doc_id": "106674232",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — UTI Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707016",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"UTI Asset Management Company Limited announced its Q1 FY2026-27 Financial and Business Performance today.\"",
+    "doc_id": "106707047",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106707148",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates on change in composition of Board and selection of next Chairperson",
+    "doc_id": "106707150",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106718778",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — 'Re-constitution of Board-level Committees'.",
+    "doc_id": "106730959",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106798611",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — UTI Asset Management Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826963",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"UTI Asset Management Company Limited announced its Q2 & H1 FY27 Financial and Business Performance today.\"",
+    "doc_id": "106826984",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Intimation of change in corporate office of the KFin Technologies Limited, RTA of the Company",
+    "doc_id": "106841775",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "UTI Asset Management Company is a fund manager with no identifiable promoter. Its main business is UTI Mutual Fund, which had quarterly average assets of ₹4,02,337 crore in Q2 FY27, a 4.61% market share. It also runs portfolio management mandates for EPFO, CMPFO and PLI, a pension fund that manages about 24% of NPS assets, an international arm with assets of US$1.67 billion, and an alternatives business that manages private credit funds. In Q2 FY27 consolidated sale of services (fee income) was ₹398 crore: mutual fund fees ₹319 crore (about 80%), UTI Pension Fund ₹45 crore (about 11%), UTI International ₹24 crore (about 6%), UTI Alternatives ₹9 crore (about 2%) and PMS fees ₹5 crore, less ₹4 crore of eliminations. The ₹1,906 crore four-quarter sales figure is total revenue from operations. That figure includes volatile fair-value gains on the company's own investments, for example ₹187 crore in Q1 FY27 and nil in Q2 FY27, so it overstates recurring fee income.",
+  "new": [
+   {
+    "name": "Specialised Investment Fund (SIF): UTI Classif Hybrid Long Short Fund",
+    "kind": "product",
+    "what": "A Specialised Investment Fund is a new regulated product category that sits between mutual funds and PMS/AIFs and allows long-short strategies. UTI has received SEBI approval and plans to launch its first SIF, a hybrid long-short fund, in Q3 FY27. Management says it will start on the hybrid side and decide on further strategies over one to two years, depending on demand.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned in April 2026. SEBI approval was reported in October 2026 and launch is due in Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management gave no AUM target. It said it will decide 'over the next one or two years what kind of products we want to launch'.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no AUM, revenue or target for the SIF. Management called the category's industry growth so far 'not particularly dramatic'.",
+    "earnings_effect": "The first product is described as close to plain vanilla, so its yield may match mutual funds. Only a later, genuinely differentiated long-short product would be priced at a higher yield.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have received SEBI approval for our Specialised Investment Fund - SIF initiative and will be launching the UTI Classif Hybrid Long Short Fund in quarter three of FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think if you can do something which is genuinely differentiated in terms of risk and reward to the investor, my intention would be then to price that at a superior yield to the mutual fund."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think the first product will be just a little bit more than a plain vanilla product, and so, I would not expect it on the first product."
+     }
+    ],
+    "watch": "The product has not launched, management calls the category early-stage across the industry, and the first fund may earn no premium yield."
+   },
+   {
+    "name": "UTI Alternatives: private credit, private equity and real estate funds",
+    "kind": "business_line",
+    "what": "UTI Alternatives manages alternative investment funds. It runs six domestic funds in performing credit and multi-strategy, plus two GIFT City feeder funds. Its AUM grew 52% to about ₹4,045 crore, and SDOF IV crossed ₹1,000 crore. It is now moving into private equity: it appointed a dedicated head of private equity and signed the first investment of a late-stage private equity fund. It also runs a real estate credit fund.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The SDOF series began in 2017. SDOF IV launched in FY26. The private equity effort started in FY27.",
+    "numbers": {
+     "revenue_cr": 14.6,
+     "revenue_period": "H1 FY27 (sale of services)",
+     "share_of_sales_pct": 1.9,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "SDOF IV is 'planned as a Rs. 1,500 crores with a greenshoe option of Rs. 500 crores'.",
+     "market": null
+    },
+    "numbers_note": "The 1.9% share is ₹14.6 crore against consolidated H1 FY27 sale of services of ₹777 crore. Against total revenue from operations of ₹983 crore it is about 1.5%. The 50% growth figure is as stated in the presentation (₹14.6 crore vs ₹9.7 crore).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Revenue was ₹14.6 crore in H1 FY27, roughly ₹29 crore a year, which is about 1.5% of ₹1,906 crore sales. Stated growth of 50% and AUM growth of 52% would need to continue for about three years to reach low single digits.",
+    "earnings_effect": "It is still in an investment phase. UTI Alternatives posted a loss after tax of ₹1.3 crore in H1 FY27, against a profit of ₹0.08 crore a year earlier, as employee costs rose to ₹12.8 crore from ₹7.3 crore.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "UTI Alternatives' AUM has grown to approximately Rs. 4,045 crores, up 52% from Rs. 2,669 crores as on September of 2025."
+     },
+     {
+      "doc": "T1",
+      "quote": "In our alternatives business, the first investment for the late-stage private equity fund was signed, while SDOF IV crossed Rs. 1,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "We strengthened our private equity platform or unlisted equity offering with the appointment of a dedicated head of private equity."
+     }
+    ],
+    "watch": "The business is loss-making and small, and the private equity strategy has no track record yet."
+   },
+   {
+    "name": "UTI Pension Fund: push into private-sector (non-government) NPS",
+    "kind": "customer_class",
+    "what": "The pension subsidiary manages about 24% of NPS assets and is expanding into private-sector pension clients. Private-sector pension AUM grew 46% in FY26. The subsidiary onboarded 169 new corporates between April and October 2026, signed an MoU with a farmer producer organisation, and plans to more than double its headcount over the next 12 to 18 months. Management calls the long-duration money highly attractive.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The headcount expansion was approved in October–November 2025. Private-sector AUM growth was reported for FY26.",
+    "numbers": {
+     "revenue_cr": 86.8,
+     "revenue_period": "H1 FY27 (whole UTI Pension Fund sale of services)",
+     "share_of_sales_pct": 11.2,
+     "growth_pct": 16,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said the subsidiary will 'almost more than double their headcount over the next year, year and a half'.",
+     "market": "Manages approximately 24.01% of the NPS industry's AUM."
+    },
+    "numbers_note": "The revenue figure covers the whole pension subsidiary. The documents do not split out private-sector revenue. The 11.2% share is ₹86.8 crore against ₹777 crore of consolidated sale of services. Total pension AUM was about ₹4.32 lakh crore (₹4,31,769 crore) at 30 September 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The pension subsidiary already earns ₹86.8 crore in a half year, about 9% of H1 total revenue of ₹983 crore, and is growing 16%. The private-sector part is unsized, so the band applies to the subsidiary as a whole.",
+    "earnings_effect": "This is lower-margin money. Management says it will reinvest for growth rather than expand margins. H1 FY27 profit after tax was ₹30.0 crore, against ₹28.1 crore a year earlier, while expenses rose to ₹54.7 crore from ₹45.8 crore.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "our pension business grew during the year with total AUM at Rs 4.02 lakh crores, representing a 11.8% increase year on year, while the private sector pension AUM grew by 46% year on year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, I think they will almost more than double their headcount over the next year, year and a half."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we will be happy to take rupee profits growth in that business, but we are not interested in trying to exploit operating leverage."
+     }
+    ],
+    "watch": "Doubling headcount raises costs ahead of revenue in a low-fee business, and private-sector revenue is not disclosed."
+   },
+   {
+    "name": "UTI International: new fund launches, alliance-led expansion and GIFT City retail licence",
+    "kind": "geography",
+    "what": "The international business is shrinking, with sale of services down 28% in H1 FY27, because foreign investors have pulled money out of India. Management plans two new international fund launches by Q3 or Q4 FY27. It is exploring partnerships with asset managers in East Asia and Latin America and wants to grow through alliances rather than new fixed costs. Separately, UTI received a retail fund-management (FME) licence in GIFT City for two-way outbound and inbound products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The GIFT City retail FME approval came in April 2026. The new fund launches are guided for Q3–Q4 FY27.",
+    "numbers": {
+     "revenue_cr": 47.5,
+     "revenue_period": "H1 FY27 (UTI International sale of services)",
+     "share_of_sales_pct": 6.1,
+     "growth_pct": -28,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects 'two new fund launches on the UTI International side' by the end of Q3 or Q4 FY27.",
+     "market": null
+    },
+    "numbers_note": "AUM was ₹16,063 crore (US$1.67 billion) at 30 September 2026, as stated. The 6.1% share is ₹47.5 crore against ₹777 crore of sale of services.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The existing international revenue is ₹47.5 crore a half year, about 5% of total revenue, and is falling. The new launches and partnerships are unsized.",
+    "earnings_effect": "H1 FY27 profit after tax of ₹36.3 crore was driven by ₹64.7 crore of investment income on seed money, not fees. Management says the alliance route avoids taking costs on its own books upfront.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But definitely, you will hear, either by the end of quarter three or quarter four, there are two new fund launches on the UTI International side."
+     },
+     {
+      "doc": "T1",
+      "quote": "UTI International is actively exploring strategic partnership opportunities with leading asset managers in key international markets, including East Asia and Latin America"
+     },
+     {
+      "doc": "T3",
+      "quote": "We have now just last week received the approval for Retail FME."
+     }
+    ],
+    "watch": "Management itself calls negative foreign sentiment towards India a headwind it cannot overcome, and no partnership has been signed."
+   },
+   {
+    "name": "Passive (ETF and index) franchise expansion",
+    "kind": "product",
+    "what": "Passive funds are already UTI's largest asset category, with ₹1,87,807 crore of quarterly average AUM and a 12.66% market share, growing 15.61% year on year. In Q2 FY27 UTI launched four passive products on the Nifty 500 and BSE India Sector Leaders indices. More are in the pipeline, including Nifty India New Age Consumption and Nifty India Internet.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "These are existing passive products. The new index funds launched in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 15.61,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The growth figure is for passive quarterly average AUM. Yield on ETFs and index funds is about 8 basis points, against 73–74 basis points for equity and hybrid funds. The documents give no passive revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents do not state passive revenue. Passive is large by AUM but earns about 8 basis points.",
+    "earnings_effect": "Passive dilutes the overall revenue yield. Management says incremental passive revenue drops straight to profit because the teams and processes are already in place.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During quarter two of FY27, we launched the UTI Balanced Hybrid Fund and four passive products linked to the Nifty 500 and BSE India Sector Leaders indices."
+     },
+     {
+      "doc": "T1",
+      "quote": "Any incremental growth in AUM with respect to the passive strategy straightaway gets added to the bottom line."
+     }
+    ],
+    "watch": "Faster passive growth lowers the blended yield, which was about 31 basis points, so revenue may lag AUM growth."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-23",
+    "what": "Re-selected as one of the portfolio managers for EPFO for a third consecutive term, for 5 years. EPFO later spread its fixed-income mandate across four managers instead of two, which cut UTI's PMS AUM.",
+    "customer": "EPFO",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "For the third consecutive term, UTI AMC was selected as one of the portfolio managers for EPFO."
+   },
+   {
+    "date": "2026-04-23",
+    "what": "Chosen as one of two portfolio managers for CMPFO for a second consecutive term, for 5 years.",
+    "customer": "CMPFO",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "In the case of CMPFO, we were chosen as one of the two portfolio managers for the second consecutive term. Both mandates have been awarded for a tenure of 5 years."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-23",
+    "kind": "mou",
+    "with": "A farmer producer organisation (not named)",
+    "what": "Described as the first MoU in the country between a pension fund and a farmer producer organisation.",
+    "opens": "Pension outreach to the farming community for UTI Pension Fund.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During this quarter, we achieved an industry-first milestone by signing the country's first-ever Memorandum of Understanding between a pension fund and a farmer producer organisation, strengthening retirement awareness across the farming community."
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "partnership",
+    "with": "Ten new fintech platforms (not named)",
+    "what": "Distribution tie-ups with fintech platforms. Fintech partners contributed 67% of new investor acquisitions.",
+    "opens": "Digital reach to younger, first-time investors.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We onboarded ten new Fintech partners and continued building digital infrastructure"
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "partnership",
+    "with": "Google",
+    "what": "A digital marketing partnership that reached over 10 crore unique individuals in nine months.",
+    "opens": "Brand visibility with younger digital cohorts.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "Additionally, our digital marketing partnership with Google has expanded us to reach over 10 crores unique individuals over the past nine months"
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "partnership",
+    "with": "Industry bodies in the MSME ecosystem (not named)",
+    "what": "Strategic partnerships for pension distribution.",
+    "opens": "MSME employees as pension customers.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We also expanded our presence across the MSME ecosystem with strategic partnerships with industry-leading bodies"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "SEBI changed the fee structure from TER to BER and cut the exit-load allowance by 5 basis points. UTI passed the impact on to distributors, so management sees little effect on its yield.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The repricing of the commission pursuant to the SEBI TER regulation changes from TER to BER."
+   },
+   {
+    "condition": "EPFO spread its fixed-income mandate across four managers instead of two, which cut UTI's group and PMS AUM. Management says the fee impact is marginal.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "The declines in Group AUM for June and September 2026 reflect EPFO’s February 2026 reallocation of assets after it expanded its fixed income mandate from two managers to four."
+   },
+   {
+    "condition": "Retail SIP flows into Indian mutual funds are at record levels.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In September '26, the equity inflows stood at Rs. 38,307 crores, while the monthly SIP contribution reached a record Rs. 32,490 crores, with the SIP AUM being at Rs. 17.86 lakh crores for industry."
+   },
+   {
+    "condition": "Foreign investors are pulling money out of India, which hurts UTI International.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "effectively foreigners have pulled out $40 billion out of India."
+   },
+   {
+    "condition": "Assets are shifting towards low-yield passive products, which dilutes the blended revenue yield.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So yes, obviously, if passive grows at a higher rate than active, then there'll be some marginal dilution in the overall weighted average yield"
+   }
+  ],
+  "summary": "UTI AMC is still overwhelmingly a mutual fund manager: mutual fund fees were about 80% of its ₹398 crore Q2 FY27 fee income, which grew only 2% year on year while active equity suffered net outflows. The new elements are adjacent extensions rather than new businesses. They are a first Specialised Investment Fund due in Q3 FY27, an alternatives arm growing about 50% but earning only ₹14.6 crore in H1 and making a small loss, and a private-sector push at the pension subsidiary, which already earns about ₹87 crore a half year. The others are planned international launches, a GIFT City retail licence and alliance strategy, and more passive index products. The pension business is the only one large enough to matter, at about 9–11% of revenue, and management says it will reinvest rather than expand its margins. Alternatives could reach low single digits of sales only if its current growth holds. The SIF and international initiatives are unsized, and international revenue is falling 28%. Nothing here is yet a startling change to sales or earnings. The near-term earnings driver remains recovery in active equity flows, which management ties to fund performance.",
+  "nothing_new_because": null
+ }
+}

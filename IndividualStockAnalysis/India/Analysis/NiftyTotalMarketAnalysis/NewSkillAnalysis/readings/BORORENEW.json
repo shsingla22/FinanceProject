@@ -1,0 +1,590 @@
+{
+ "symbol": "BORORENEW",
+ "stamp": "52166a033852019219bc58fe09a31fb9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:15",
+ "usage": {
+  "input": 116708,
+  "output": 6763,
+  "seconds": 55
+ },
+ "cost_usd": 0.6020920000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1633.0,
+   "sales_prev_ttm_cr": 1461.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 397.0,
+   "sales_growth_latest_quarter": 0.0474934036939314,
+   "opm_pct": 26.0,
+   "industry": "Glass - Industrial",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 746
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844536",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706037",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106626299",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517550",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447910",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836516",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-07",
+    "title": "Investor presentation",
+    "doc_id": "106772204",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on November 11, 2025.",
+    "doc_id": "106436831",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — BOROSIL RENEWABLES LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436840",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — 'Rectification of inadvertent error in the Unaudited Consolidated Financial Results submitted as part of the Outcome of the Board Meeting held on November 11, 2025'.",
+    "doc_id": "106439529",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Resignation — Resignation of Mr Vikas Runthala as Head - Internal Audit of the company w.e.f. November 27, 2025.",
+    "doc_id": "106456147",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Receipt of Capital Subsidy from Ministry of Electronics & Information Technology'.",
+    "doc_id": "106456772",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — Appointment of Mr Dhaval Patel as Other of the company w.e.f. December 16, 2025.",
+    "doc_id": "106469213",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Extension of tenure of Countervailing Duty on imports of solar glass from Malaysia'.",
+    "doc_id": "106471667",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman with CNBC-TV 18'.",
+    "doc_id": "106472279",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — filing of voluntary insolvency application by wholly owned subsidiary",
+    "doc_id": "106475058",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman with ET Now'.",
+    "doc_id": "106485287",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Restructuring the utilisation of proceeds from the Preferential Issue of Equity Shares'.",
+    "doc_id": "106491226",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Resignation — change in Senior Management",
+    "doc_id": "106502466",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106503248",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — BOROSIL RENEWABLES LIMITED has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106510198",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman with ET Now'.",
+    "doc_id": "106538973",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Interview Of Mr. Pradeep Kumar Kheruka, Executive Chairman With ET Now On February 18, 2026 - Updated Link'.",
+    "doc_id": "106539910",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — Update regarding Special window for re-lodgement of documents for transfer of physical shares.",
+    "doc_id": "106549556",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman with CNBC-TV 18'.",
+    "doc_id": "106553758",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+    "doc_id": "106575730",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman with ET Now.",
+    "doc_id": "106582229",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Intimation regarding Second 100-Day Campaign Saksham Niveshak '.",
+    "doc_id": "106583494",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — BOROSIL RENEWABLES LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618466",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Management - Re-appointment of Mr Sunil Roongta as Whole Time Director",
+    "doc_id": "106618552",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106618565",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with CNBC- TV18.",
+    "doc_id": "106622155",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with ET Now.",
+    "doc_id": "106629596",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — Receipt of Show Cause Notice under the Customs Act, 1962.",
+    "doc_id": "106650994",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — Imposition of Countervailing duty on imports from Malaysia.",
+    "doc_id": "106653288",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with NDTV Profit .",
+    "doc_id": "106653552",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with CNBC Awaaz.",
+    "doc_id": "106653602",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — DSIR Recognition to Borosil Renewables s In-House R &D Unit.",
+    "doc_id": "106674663",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "News Verification — The Exchange has sought clarification from BOROSIL RENEWABLES LIMITED with respect to recent news item captioned Borosil Renewables stock surges over 10% on report of strategic investment talks.. The response from the Company is awaited.",
+    "doc_id": "106691873",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "News Verification — The Exchange has sought clarification from BOROSIL RENEWABLES LIMITED with respect to recent news item captioned Borosil Renewables stock surges over 10% on report of strategic investment talks.. The response from the Company is attached.",
+    "doc_id": "106692080",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Cessation — Cessation of Mr. Dilip Acharya, General Manager Human Resources as Senior Management Personnel of the Company with effect from July 13, 2026, due to a change in the internal reporting structure. He is continuing as an employee of the Company.",
+    "doc_id": "106696620",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — BOROSIL RENEWABLES LIMITED has submitted to the Exchange, Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter ended June 30, 2026.",
+    "doc_id": "106700139",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with NDTV Profit.",
+    "doc_id": "106703588",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — 63rd Annual General Meeting ( AGM ) of the shareholders of the Company will be held on Thursday, August 27, 2026 at 11:00 a.m. (IST) through VC",
+    "doc_id": "106713621",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — Business Responsibility and Sustainability Report for FY 2025-26.",
+    "doc_id": "106716899",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Web Link of the Annual Report for the FY 2025-26",
+    "doc_id": "106719102",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Forfeiture — Forfeiture of 1,12,578 warrants pursuant to non-receipt of balance amount.",
+    "doc_id": "106743878",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with CNBC Bajar.",
+    "doc_id": "106778021",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Capacity addition — Update on Capacity expansion",
+    "doc_id": "106787257",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Action(s) taken or orders passed — Receipt of an adjudication order from Additional Commissioner of Customs (NS-V), JNCH, Nhava Sheva",
+    "doc_id": "106821076",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — BOROSIL RENEWABLES LIMITED has submitted to the Exchange about Unaudited Financial Results (Standalone & Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106836458",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with Republic Business.",
+    "doc_id": "106858409",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Interview of Mr. Pradeep Kumar Kheruka, Executive Chairman of the Company with NDTV Profit'.",
+    "doc_id": "106865649",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Borosil Renewables makes solar glass, the textured, tempered cover glass used in solar panels. It sells it mainly to Indian solar module manufacturers from a 1,000 tonnes-per-day plant at Bharuch, Gujarat, which equals about 6.5 GW of modules, and serves more than 100 domestic customers. Its top 10 customers take about 65-68% of volume. Exports were about 7.4% of FY26 standalone sales (₹113.29 crore of ₹1,534.83 crore). A new rooftop solar kit business added ₹14.1 crore of the ₹396.2 crore standalone sales in Q2 FY27. Its European subsidiaries (GMB and Geosphere in Germany) went into insolvency in 2025 and have been written off, so the consolidated and standalone figures are now almost the same.",
+  "new": [
+   {
+    "name": "600 TPD solar glass expansion (furnaces SG-4 and SG-5)",
+    "kind": "capacity",
+    "what": "The company is building two new 300 tonnes-per-day furnaces at its existing Bharuch site. This lifts capacity by 60%, from 1,000 to 1,600 tonnes per day, or from about 6.5 GW to about 10.5 GW of module equivalent. The building is largely complete and machine deliveries are under way. Firing is planned for February and March 2027. It matters because management says India's solar glass supply falls far short of demand, so the extra output can be sold, and it says turnover should rise by a similar 60%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Work began in 2025 after anti-dumping duties were imposed in December 2024. Completion was first expected by December 2026 and was moved to the end of March 2027 in the 22 September 2026 board update.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1100,
+     "target": "~₹2,500 Cr expected turnover at full-year run rate post expansion (~60% increase vs. FY26); ~3% estimated operating leverage in EBITDA margin",
+     "market": "Solar glass demand of 10,400 TPD (~62 GW equivalent) against current domestic capacity of 2,900 TPD, with domestic capacity expected to reach 7,900 TPD by March 2027 (P1)"
+    },
+    "numbers_note": "growth_pct is the capacity increase. Project cost rose by ₹150 crore to about ₹1,100 crore in September 2026, funded with ₹800 crore of internal money and ₹300 crore of debt already signed but not yet drawn. Capital work in progress was ₹349 crore at September 2026. In July (T2) management told investors to model revenue from the new furnaces only from 1 April 2027. Separately, older furnaces SG1 and SG2 may each be shut for about 75 days for rebuild in H1 FY28, at roughly ₹100 crore capex for the two (T3).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Capacity rises from 1,000 to 1,600 TPD, so the new furnaces would supply about 600/1,600 = 37.5% of output. On trailing sales of ₹1,633 crore, a 60% rise means roughly ₹980 crore of extra sales, consistent with the company's ~₹2,500 crore full-year target.",
+    "earnings_effect": "Management expects EBITDA to rise roughly in line with sales: about ₹80-85 crore more EBITDA per quarter at Q1 FY27 run rates (T2). It also expects about 2-3 percentage points of extra margin from operating leverage (T1). There will be extra depreciation on about ₹950 crore of capitalisation (T3).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Work on an ongoing 60% capacity expansion by adding production facilities of 600 tons per day at our existing location is in full swing, and we expect the commissioning of the project towards the end of Q4 FY27."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the entire funding is already in place. INR1100 crores will be funded internally by INR800 crores and INR300 crores is the debt which we had signed much earlier."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we are expanding by 60%. So, similar percentage rise we can expect in the turnover."
+     }
+    ],
+    "watch": "The project has already slipped one quarter and cost ₹150 crore more, new furnaces can take 1-3 months to stabilise, and the planned 75-day rebuilds of SG1 and SG2 in H1 FY28 could hold back FY28 volume."
+   },
+   {
+    "name": "Borosil-branded rooftop solar kits and solutions",
+    "kind": "business_line",
+    "what": "This is a new division selling complete rooftop solar kits under the Borosil brand, made up of a module, an inverter and a battery. It targets homes (including the PM Surya Ghar scheme) and small commercial and industrial users. The company buys all components, partly from its own glass customers, so it works as a trading business. It has started in four to five states with distributors. Management says it strengthens ties with glass customers and gives direct contact with end buyers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced in May 2026; first sales were booked in March 2026, and Q1 FY27 revenue was about ₹1.3 crore.",
+    "numbers": {
+     "revenue_cr": 14.1,
+     "revenue_period": "Q2 FY27 (H1 FY27: ₹15.4 crore)",
+     "share_of_sales_pct": 3.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "our internal target is to generate revenue of about INR36 crores in this financial year (T2); earlier the chairman said 'we might be aiming for about INR75 crores sales for the first year' (T3)",
+     "market": "PM Surya Ghar: about 50 lakh homes done so far and another 50 lakh proposed, plus commercial and industrial demand (T1)"
+    },
+    "numbers_note": "Share of sales is ₹14.1 crore of ₹396.2 crore standalone Q2 FY27 sales. The first-year target fell from ₹75 crore (May 2026) to ₹36 crore for FY27 (July 2026). H1 FY27 revenue of ₹15.4 crore is already ahead of the pace that target implies.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The stated targets of ₹36-75 crore a year are about 1.4-3% of the ~₹2,500 crore turnover the company expects after expansion. The Q2 run rate of about ₹56 crore a year is about 2-3% of that. Management notes sales could rise sharply if it chose to sell more aggressively.",
+    "earnings_effect": "Lower margin than glass. The company says it had negligible EBITDA in Q2 FY27 and expects single-digit margins, below 10%, in what it calls a competitive trading business. It does not expect profit in the first year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Coming to the quarterly sales, total sales during the quarter stood at INR396.2 crores including solar kits which accounted for INR14.1 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "But our internal target is to generate revenue of about INR36 crores in this financial year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Here, the profitability will be much lower in single digit."
+     }
+    ],
+    "watch": "Competition is crowded (Havells, Luminous and Tata were named), margins are thin, and the target has already been cut from ₹75 crore to ₹36 crore, so the business may stay too small to matter to earnings."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Anti-dumping duty, in the form of a reference price, on solar glass imported from China and Vietnam, in force until December 2029. It lets Indian makers price at the landed cost of imports.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our anti-dumping duty, which is there against China and Vietnam, which is in place until December ‘29."
+   },
+   {
+    "condition": "The countervailing duty on solar glass from Malaysia was extended for five years from June 2026. Malaysia had grown to about 25% of India's solar glass imports after the China duty.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F028",
+    "quote": "has recommended continued imposition of definitive countervailing duty (‘CVD’) on the imports of solar glass (Textured Tempered Glass) from Malaysia, for a period of five years"
+   },
+   {
+    "condition": "Domestic solar glass is short of demand. Module output is about 62 GW against domestic glass supply of about 18 GW, so most glass is imported.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The domestic players are able to supply about 18 gigawatt and rest is imported."
+   },
+   {
+    "condition": "Higher gas and fuel costs from the West Asia war. A fuel surcharge was cut in July 2026 and restored from October, and soda ash and imported raw materials also rose in price. Margin fell to 28.6% in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Post that, the fuel cost has remained elevated which has also impacted our profitability."
+   },
+   {
+    "condition": "Domestic competitors are adding capacity. Indian solar glass capacity is expected to roughly triple by March 2027, though much of it is for the builders' own use.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Domestic solar glass production capacity is expected to rise gradually to 7,700 ton per day, which will be close to 51 gigawatt by March '27, still leaving a supply gap."
+   }
+  ],
+  "summary": "Two things are new at Borosil Renewables. The first and far larger is a 60% capacity expansion: two new 300 TPD furnaces costing about ₹1,100 crore, due to be fired in February-March 2027. Management expects this to lift turnover by about 60%, to roughly ₹2,500 crore, with 2-3 points of extra EBITDA margin from operating leverage. Duties on Chinese, Vietnamese and Malaysian glass, and a domestic supply that meets only a minority of demand, support the case that the extra output will sell. The second is a Borosil-branded rooftop solar kit business. It sold ₹14.1 crore in Q2 FY27, about 3.6% of sales, earns near-zero to single-digit margins, and targets only ₹36 crore this year, so it is unlikely to exceed about 2-5% of sales. Still unproven: the expansion has slipped once from December 2026 to March 2027 and its cost rose by ₹150 crore. New furnaces need time to stabilise, the older furnaces may need 75-day rebuilds in H1 FY28, and fuel and raw material costs are squeezing margins. Rival domestic capacity is also rising toward 7,700-7,900 TPD. Management also says it is studying a further growth project and expects to decide before March 2027, but no step has yet been taken.",
+  "nothing_new_because": null
+ }
+}

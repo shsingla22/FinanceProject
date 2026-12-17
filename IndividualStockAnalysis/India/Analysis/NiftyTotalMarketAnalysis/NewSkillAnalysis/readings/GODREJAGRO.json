@@ -1,0 +1,833 @@
+{
+ "symbol": "GODREJAGRO",
+ "stamp": "dc8407a6e8a59836300027372e1a5d81",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:27",
+ "usage": {
+  "input": 133443,
+  "output": 12461,
+  "seconds": 99
+ },
+ "cost_usd": 0.782992,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10901.0,
+   "sales_prev_ttm_cr": 9765.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2995.0,
+   "sales_growth_latest_quarter": 0.16673159329957143,
+   "opm_pct": 7.0,
+   "industry": "Animal Feed",
+   "broad_industry": "Food Products",
+   "market_value_rank": 524
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856359",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738751",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106614407",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106529755",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439589",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849600",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727173",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025.",
+    "doc_id": "106442325",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"Memorandum of Understanding between Creamline Dairy Products Limited (Unlisted Material Subsidiary of Godrej Agrovet Limited) and Government of Telangana\".",
+    "doc_id": "106464276",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 03, 2026.",
+    "doc_id": "106517812",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Godrej Agrovet Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517814",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Press Release for the Quarter and Nine Months' Period ended December 31, 2025\".",
+    "doc_id": "106518486",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Product launch — Product launch",
+    "doc_id": "106524795",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106543858",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "News Verification — The Exchange has sought clarification from Godrej Agrovet Limited with respect to recent news item captioned Godrej Agrovet expanding product portfolio, strengthening distribution networks in North and East for Crop Protection biz. The response from the Company is awaited.",
+    "doc_id": "106548064",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Godrej Agrovet Limited with respect to recent news item captioned Godrej Agrovet expanding product portfolio, strengthening distribution networks in North and East for Crop Protection biz. The response from the Company is attached.",
+    "doc_id": "106551220",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Disclosure of material issue — Godrej Agrovet Limited has informed regarding entering into an Agreement for sale / transfer of leasehold rights of land situated at Sachin, Gujarat, for a total consideration of Rs. 35 Crore.",
+    "doc_id": "106560682",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — Appointment of Mr Ashok Gulati as Non- Executive Independent Director of the company w.e.f. May 07, 2026.",
+    "doc_id": "106564500",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Board's approval for conducting for re-appointment of Dr. Ashok Gulati as a Non-Executive & Independent Director for the second term.",
+    "doc_id": "106564501",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr. Vivek Shah as Head - Sales Development of the company w.e.f. April 10, 2026.",
+    "doc_id": "106575637",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 13, 2026.",
+    "doc_id": "106588475",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Retirement — Retirement",
+    "doc_id": "106588491",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Cessation — Cessation of Mr Nadir Godrej as Other of the company w.e.f. August 13, 2026.",
+    "doc_id": "106588496",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Appointment — Appointment of Mr Burjis Godrej as Chairman of the company w.e.f. August 14, 2026 and \"Chairman - Designate\" w.e.f. April 13, 2026\".",
+    "doc_id": "106588513",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — approval of shareholders for re-appointment of Dr. Ashok Gulati as Independent Director of the company w.e.f. May 07, 2026.",
+    "doc_id": "106601696",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106601701",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Appointment — approval of Shareholders for re-appointment of Dr. Ashok Gulati as Independent Director of the company w.e.f. May 07, 2026.",
+    "doc_id": "106601707",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106605957",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Godrej Agrovet Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106606056",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — the date of the Thirty-Fifth Annual General Meeting",
+    "doc_id": "106606151",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a press release dated April 30, 2026, titled \"Press Release for the Quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106606556",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641645",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Cessation — Cessation of Ms Mallika Mutreja as Other of the company w.e.f. August 07, 2026.",
+    "doc_id": "106669480",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669534",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669537",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Business Responsibility And Sustainability Reporting for the Financial Year 2025-26",
+    "doc_id": "106694259",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Regulation 36(1)(b) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations 2015",
+    "doc_id": "106694264",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Inauguration of New Oil Palm Complex in Telangana",
+    "doc_id": "106703234",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Communication to the Shareholders in respect of deduction of tax at source (TDS) on Final Dividend for the Financial Year 2025-26, if any, and other matters",
+    "doc_id": "106712361",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Godrej Agrovet Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726351",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 05, 2026.",
+    "doc_id": "106726356",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 05, 2026.",
+    "doc_id": "106726368",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Cessation — Cessation of Mr S VARADARAJ as Chief Financial Officer of the company w.e.f. October 01, 2026.",
+    "doc_id": "106726374",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr RAVISHANKAR A as Chief Financial Officer of the company w.e.f. October 01, 2026.",
+    "doc_id": "106726381",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr RAVISHANKAR A as Chief Financial Officer of the company w.e.f. October 01, 2026.",
+    "doc_id": "106726391",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Appointment — Appointment of Mr RAVISHANKAR A. as a Chief Financial Officer - Designate of the company from 21st September, 2026 to 30th September, 2026.",
+    "doc_id": "106726419",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release for the Quarter ended June 30, 2026.\".",
+    "doc_id": "106727148",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Appointment — Appointment of Ms. Anushree Singh as Chief Human Resources Officer of the company w.e.f. September 07, 2026.",
+    "doc_id": "106766158",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Cessation — Cessation of Mr Rajavelu NK as Chief Executive Officer - Crop Care business of the company w.e.f. close of business hours on November 24, 2026.",
+    "doc_id": "106786715",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Appointment of Mr Sivaram Yadavalli, Head - Strategy & Business Development also as \"Chief Executive Officer - Crop Care Business\"of the company w.e.f. November 25, 2026.",
+    "doc_id": "106786716",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106786718",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106786737",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Godrej Agrovet Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849543",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106849552",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Media Release\".",
+    "doc_id": "106849587",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mr. Sivaram Yadavalli, as Chief Executive Officer Crop Protection Business of the Company with effect from December 1, 2026.",
+    "doc_id": "106875796",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Cessation — Cessation of Dr. Kamlesh Fondekar, Head Research & Development of the Company from the close of business hours on January 15, 2027.",
+    "doc_id": "106875809",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Appointment & Resignation of Senior Management Personnel and Lapse of 6677 Stock Options.",
+    "doc_id": "106875865",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106875912",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Godrej Agrovet is a diversified Indian agri-food company. It sells compound feed for cattle, poultry and fish (Animal Nutrition, 46% of Q2 FY27 revenue). It grows and processes oil palm into crude palm oil and palm kernel oil (Oil Palm, 27%). It sells milk and dairy products through Creamline Dairy (14%), crop protection chemicals to farmers (Crop Care, 7%), and branded chicken and frozen foods through Godrej Foods (7%). Its listed subsidiary Astec LifeSciences makes agrochemical active ingredients and does contract manufacturing (CDMO) for global customers (2%). It also owns a share of ACI Godrej Agrovet, an animal feed joint venture in Bangladesh. Consolidated Q2 FY27 revenue was ₹2,995 crore, up 17%, but EBITDA was flat at ₹222 crore as El Niño and input-cost inflation hurt crop care, dairy and Astec.",
+  "new": [
+   {
+    "name": "Oil palm downstream: Khammam integrated complex and CPKO/specialty-fats refinery",
+    "kind": "capacity",
+    "what": "The company is moving its oil palm business from selling crude oil to making value-added specialty fats, such as cocoa butter substitutes, for food FMCG companies. In July 2026 it inaugurated an integrated oil palm complex in Khammam, Telangana, covering nursery, R&D, a mill and an upcoming refinery. The first phase of a CPKO refinery opened on 1 September 2026. Hydrogenation and fractionation follow in December. Management expects meaningful sales from Q4 FY27 and a real scale-up in FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mill commissioned July 2026; CPKO refinery first phase opened 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Over two to four years, add roughly 2 percentage points to the oil palm business's EBITDA margin; 50% to 55% of the oil palm portfolio from value-added products by about FY31",
+     "market": null
+    },
+    "numbers_note": "The ₹300 crore is the cumulative investment for the whole Khammam complex, not only the refinery. In Q3 FY26 value-added products were about 8% of oil palm segment EBIT (T4).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Oil palm is about 27% of revenue. The stated aim is 50-55% of that portfolio from value-added products by FY31, which equals roughly 13-15% of today's sales. Three years out it should be lower, and much of it converts the company's own oil rather than adding new sales.",
+    "earnings_effect": "Higher margin: management guides about +2 percentage points to oil palm EBITDA margin in the medium term, at an IRR of 16-18%. No meaningful contribution came in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We commissioned a mill at the complex along with a CPKO refinery and biogas plant during the quarter, strengthening our integrated ecosystem."
+     },
+     {
+      "doc": "T1",
+      "quote": "this will add overall roughly around 2% to the overall EBITDA margin of the oil palm business."
+     },
+     {
+      "doc": "F031",
+      "quote": "The company’s cumulative investment will be INR 300 Crore once the entire complex is operational."
+     }
+    ],
+    "watch": "Orders from FMCG customers are still at the sample stage, and a fall in palm or PKO prices could reduce the benefit."
+   },
+   {
+    "name": "Ashitaka maize herbicide",
+    "kind": "product",
+    "what": "Ashitaka is the company's first herbicide for maize. It moves crop care beyond its dependence on cotton and chilli. It was launched in late 2025 and reached 2,500+ tracked retailers. H1 FY27 sales were about six times those of a year earlier. Management says first-year revenue would cross ₹100 crore despite a very weak agrochemical year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched December 2025 per T3 (T5 describes a launch around end August/early September 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First-year revenue to cross ₹100 crore; with Takai, 16% to 18% of crop care business in FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore is management's first-year expectation, not reported revenue. H1 growth is stated only as '~6X'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹100 crore against ₹10,901 crore of trailing sales is about 0.9%. The whole crop care segment is only about 7% of revenue.",
+    "earnings_effect": "Margins are lower than the in-house Hitweed but 'pretty healthy'. The product partly offset crop care's 23% fall in Q2 segment profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This would be the launch which in its first year would have crossed INR100 crores in revenue."
+     },
+     {
+      "doc": "P1",
+      "quote": "Strong traction of Ashitaka®; ~6X sales in H1 vs. LY"
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect these two products itself to contribute roughly around anywhere between 16% to 18% of our business."
+     }
+    ],
+    "watch": "Ashitaka's success relied on a good monsoon in Madhya Pradesh, so weather in its key states could reverse it."
+   },
+   {
+    "name": "Takai insecticide and Ghassnash soybean herbicide",
+    "kind": "product",
+    "what": "Takai is an in-licensed multi-crop insecticide led by paddy, using ISK Japan's Cyclapryn technology. It was launched in February 2026 and has label claims approved for five more crops. Ghassnash is a soybean herbicide launched in May 2026. Both open crop segments the company was not in. Management calls Takai 'a little longer haul' that needs continued investment.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Takai 7 February 2026; Ghassnash May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Seven different crop segments by FY29-2030, with one or two new products every year",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 volumes were 13 kL for Takai and 26 kL for Ghassnash. No rupee revenue is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole crop care segment is about 7% of company revenue (H1 FY27 ₹469 crore), and these are two of several products within it.",
+    "earnings_effect": "These are in-licensed products, with margins below the in-house Hitweed but described as healthy. They need ongoing investment.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "Crop Protection business is launching “TAKAI” a new insecticide developed for Rice crops."
+     },
+     {
+      "doc": "P2",
+      "quote": "Ghassnash launched in May 2026; 26 KL Q1 sales, with further ramp-up planned in Q2"
+     },
+     {
+      "doc": "T1",
+      "quote": "That, I believe, will be a little longer haul because it will have to be invested continuously."
+     }
+    ],
+    "watch": "The Rabi season is expected to be tough because reservoirs are at a 10-year low."
+   },
+   {
+    "name": "Godrej Foods B2C frozen foods: frozen chicken, momos, nuggets via quick commerce",
+    "kind": "business_line",
+    "what": "Godrej Foods is turning from a poultry and live-bird trader into a consumer frozen-protein brand business. It has entered new categories: frozen chicken and frozen momos, with non-veg launched and veg momos now rolling out. It sells heavily through quick commerce, and live bird trading is being closed. B2C grew about 50% in Q2 FY27 and reached about 38% of Godrej Foods revenue. Products launched in the last year make up about 25% of the business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Momos launched around April 2026; B2C pivot set out in FY26-FY27 strategy",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 50,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "B2C to be 65-70% of Godrej Foods by the end of the long-range plan period, with a very healthy margin",
+     "market": null
+    },
+    "numbers_note": "The 38% salience is of Godrej Foods revenue (Q2 FY27 ₹198 crore), not of company sales. No separate B2C rupee figure is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Godrej Foods is about 7% of company revenue (H1 ₹386 crore). Even at the targeted 65-70% B2C salience, B2C would be roughly 4-5% of today's sales.",
+    "earnings_effect": "Investment phase. Q2 EBITDA margin was 2.7%; 'EBITDA + working media' margin was 5.8%, up 20 bps. Management says it will temper investment later.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "B2C salience ~38% from ~27% LY, offsetting strategic livebird reduction, driving value-accretive growth strategy"
+     },
+     {
+      "doc": "T1",
+      "quote": "25% of our current business has started coming from the new product which we have launched in the last one year."
+     },
+     {
+      "doc": "T2",
+      "quote": "it should reach something around, I think, 65-odd 70% of this company should be finally at the end of LRP period, a B2C company with a very healthy margin."
+     }
+    ],
+    "watch": "Frozen chicken and momos are category-creation bets that need heavy spending, and reported revenue will stay muted while live-bird sales are cut."
+   },
+   {
+    "name": "Pet food contract manufacturing for Godrej group's pet care business",
+    "kind": "business_line",
+    "what": "The company built a pet food plant and makes pet food for the Godrej Consumer pet care business, which owns the brand and front end. It is paid on the manufacturing, so no revenue is booked. The income sits in other income. It brought about ₹9.5 crore in Q4 FY26 and about ₹5 crore in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Plant ready to commission around March 2026; income first reported in Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The figures are profit/other income, not revenue: about ₹9.5 crore in Q4 FY26 and about ₹5 crore in Q2 FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "No revenue is recognised under the contract-manufacturing arrangement, so it adds nothing to reported sales.",
+    "earnings_effect": "Pure profit in other income. About ₹5 crore a quarter is roughly 4% of Q2 FY27 PBT of ₹131 crore.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "part of the reason for the improvement in segment margin in Q4 is that includes the pet food business income of around INR9.5crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The reason why you are seeing it slightly higher is, the pet food one. It is roughly about INR5 crores in the quarter."
+     }
+    ],
+    "watch": "The business depends entirely on one related-party customer, and income has already fallen from ₹9.5 crore to ₹5 crore a quarter."
+   },
+   {
+    "name": "Oil palm expansion into Telangana and the Northeast",
+    "kind": "geography",
+    "what": "The company is pushing oil palm plantations into Telangana and the Northeast. The aim is to roughly double plantation area from about 80,000 to about 150,000 hectares over the long-range plan. It added about 17,000 hectares in FY26 and 13,000 hectares in H1 FY27, ahead of plan. About half the trees are still juvenile and not yet productive.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Expansion drive under way in FY26-FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 14,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit FFB volume growth; healthy double-digit oil palm EBITDA CAGR",
+     "market": null
+    },
+    "numbers_note": "The 14% is Q2 FY27 fresh fruit bunch (FFB) volume growth for the whole oil palm business, not for new geographies alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for the new geographies. They feed the existing oil palm segment (27% of revenue) over a four-to-five-year horizon.",
+    "earnings_effect": "Not stated separately. Oil palm segment margin fell to 18.2% in Q2 FY27 on lower oil extraction after drought.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "our entire LRP plan of moving from roughly around 80,000 hectares to roughly around 150,000 hectares, which is close to doubling is going to come a lot from these new geographies."
+     },
+     {
+      "doc": "T1",
+      "quote": "During H1, we added 13,000 hectares of plantations and inaugurated India's first integrated oil palm complex in Khammam in Telangana."
+     }
+    ],
+    "watch": "New plantations take four to eight years to reach full yield, and drought can hurt yields and oil extraction."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-07",
+    "kind": "licence",
+    "with": "ISK Japan",
+    "what": "Takai insecticide uses ISK Japan's Cyclapryn technology (in-licensed product)",
+    "opens": "Entry into paddy and multi-crop insecticides",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Powered by CyclaprynTM technology developed by ISK Japan"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Godrej Consumer Products (Godrej Pet Care)",
+    "what": "The company manufactures pet food; the GCPL pet care business handles brand and sales",
+    "opens": "A new contract-manufacturing income stream in pet food",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The frontend is taken care of by GCPL Godrej Pet Care Food business and the back-end is sort of taken care of by us."
+   },
+   {
+    "date": "2025-11-13",
+    "kind": "mou",
+    "with": "Government of Andhra Pradesh",
+    "what": "Non-binding MoU to invest ₹70 crore in dairy processing and value-added capacity and new Samadhan centres for oil palm farmers",
+    "opens": "More dairy value-added capacity and farmer support in Andhra Pradesh",
+    "value_cr": 70,
+    "doc": "F001",
+    "quote": "Under this MoU, the company would be investing INR 70 Crore to expand the dairy processing and value-added product capacities in its dairy business"
+   },
+   {
+    "date": "2025-12-09",
+    "kind": "mou",
+    "with": "Government of Telangana",
+    "what": "MoU signed by subsidiary Creamline Dairy Products",
+    "opens": "Details are not stated in the documents",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "has entered into a Memorandum of Understanding (“MOU”) with the Government of Telangana."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Creamline Dairy minority shareholders",
+    "what": "Bought the remaining stake in Creamline Dairy during FY26",
+    "opens": "Full ownership of the dairy business; no new market",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we acquired the remainder stake in our dairy business, that is Creamline Dairy."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A 'super' El Niño left the monsoon about 13% short and reservoirs at a 10-year low, hitting crop care, Astec and oil extraction",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "El Niño intensified into a ‘super’ event in Q2; monsoon ended ~13% short with wide spatial and temporal deviations, causing drought, especially across southern and western India"
+   },
+   {
+    "condition": "Milk procurement prices are high and expected to stay so for at least two quarters, squeezing dairy margins but pushing farmers toward branded cattle feed",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So, I think we will have to expect that next two quarters there is no respite."
+   },
+   {
+    "condition": "Geopolitical disruption keeps milk, packaging and feed input costs high",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Commodity inflation felt across businesses, particularly milk, packaging and feed inputs"
+   },
+   {
+    "condition": "High CPO and PKO prices lift oil palm realizations, though palm prices fell sharply just before the November call",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Elevated CPO and PKO prices supported oil palm realizations"
+   },
+   {
+    "condition": "Quick commerce and dark stores make frozen foods easier to distribute without freezers everywhere",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "segment is seeing a structural tailwind thanks to the change event of quick commerce in this country."
+   }
+  ],
+  "summary": "What is new at Godrej Agrovet is mostly adjacent moves within its existing segments rather than new businesses. The largest is in oil palm: a ₹300 crore integrated complex in Telangana and a CPKO/specialty-fats refinery that started in September 2026. Management says it can add about 2 percentage points to oil palm EBITDA margin in two to four years, with meaningful sales only from Q4 FY27. In crop care, the maize herbicide Ashitaka is expected to cross ₹100 crore in its first year (under 1% of company sales), and Takai and Ghassnash are still small. Godrej Foods is pivoting to consumer frozen foods (frozen chicken, momos, nuggets) through quick commerce; B2C grew 50% but is about 38% of a segment that is only 7% of revenue, and it is in an investment phase. A pet food contract-manufacturing line adds about ₹5 crore a quarter of other income with no reported sales. The company is also exiting shrimp feed and live bird trading. Against ₹10,901 crore of trailing sales, none of these is likely to be more than a high-single-digit share of sales within three years. The near-term picture has worsened: in T1 management softened its FY27 guidance from mid-teens PBT growth to 'chasing' double digits, and Astec swung to a wider loss after an earlier 20%+ growth guidance.",
+  "nothing_new_because": null
+ }
+}

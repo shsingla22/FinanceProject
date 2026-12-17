@@ -1,0 +1,851 @@
+{
+ "symbol": "NUVAMA",
+ "stamp": "a716cd44074e25588dfeed609439b42a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:05",
+ "usage": {
+  "input": 135866,
+  "output": 16108,
+  "seconds": 128
+ },
+ "cost_usd": 0.865624,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5115.0,
+   "sales_prev_ttm_cr": 4412.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1366.0,
+   "sales_growth_latest_quarter": 0.20352422907488976,
+   "opm_pct": 53.0,
+   "industry": "Stockbroking & Allied",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 284
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106859327",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726904",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628189",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516335",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439045",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862318",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Investor Presentation (in US Dollars) on the Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2025",
+    "doc_id": "106448930",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451950",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464191",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464463",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106480066",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Intimation of credit confirmation of equity shares from Depositories withregard to Sub-division / Split of equity shares of the Company'.",
+    "doc_id": "106482708",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106488842",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Nuvama Wealth Management Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506510",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106506520",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — Investment in wholly owned subsidiary",
+    "doc_id": "106506530",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506578",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106519741",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106527486",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106541725",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548691",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106578387",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598081",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106604434",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106612399",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617534",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Nuvama Wealth Management Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617576",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106617594",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — Nuvama Wealth Management Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617633",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Communication to the Equity Shareholders of the Company for Tax Deduction at Source (TDS)/Withholding Tax on Interim Dividend",
+    "doc_id": "106618585",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — Investor Presentation (in US Dollars) on the audited Consolidated Financial Results for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106633954",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106659395",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662769",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106679501",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106702419",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Nuvama Wealth Management Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717879",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — acquisition/investment",
+    "doc_id": "106717884",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Mr Birendra Kumar as Non- Executive Independent Director of the company w.e.f. July 22, 2027.",
+    "doc_id": "106717892",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Appointment — Appointment of Ms Anisha Motwani as Non- Executive Independent Director of the company w.e.f. July 22, 2027.",
+    "doc_id": "106717909",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106717914",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106717939",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — Investor Presentation (in US Dollars) on the unaudited Consolidated Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106727137",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Grant of Employee Stock Appreciation Rights under the Nuvama Wealth Management Limited Employee Stock Appreciation Rights Scheme 2026",
+    "doc_id": "106765021",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — an update on material litigation",
+    "doc_id": "106767011",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Letter to Members in relation to Notice of the 33rd Annual General Meeting and Annual Report for FY 2026'.",
+    "doc_id": "106768712",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Grant of approval to Nuvama Asset Management Limited a wholly owned subsidiary of the Company by SEBI to establish Specialized Investment Fund.",
+    "doc_id": "106822243",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Nuvama Wealth Management Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850062",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106850067",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nuvama Wealth Management is an Indian financial services group. It sells wealth management to affluent, HNI and ultra-HNI clients through Nuvama Wealth and Nuvama Private, which earn distribution and managed-product fees, broking and lending interest. It also runs alternative asset management, asset services (clearing and custody, mainly for foreign HFT/quant funds and domestic AIF/PMS managers) and capital markets (institutional equities and investment banking). In FY26 the presentation shows net revenue of US$343 Mn: wealth management US$189 Mn (about 55%), asset services US$81 Mn (about 24%), capital markets US$67 Mn (about 20%) and asset management US$6 Mn (about 2%). In Q2 FY27 net revenue was ₹937 crore, with wealth management at 53% of it.",
+  "new": [
+   {
+    "name": "Mutual fund licence and Specialized Investment Fund (Numa SIF)",
+    "kind": "business_line",
+    "what": "Nuvama received a SEBI mutual fund registration in June 2026 and SEBI approval in October 2026 to launch a Specialized Investment Fund platform, Numa SIF. The first product is an equity long-short strategy that mirrors its existing long-short AIF. SIFs are more tax-efficient than AIFs and take a ₹10 lakh minimum instead of ₹1 crore, so management wants to move about ₹5,000 crore of public-market AIF assets into the SIF and reach a wider distributor base. Its public-market AIFs are currently losing money to SIF competition, so this move is partly defensive.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Mutual fund application filed in 2025; SEBI MF registration on June 9, 2026; SIF approval on October 19, 2026; launch expected within 25-30 days of the November 9, 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Our SIF approval has come, and that launch is also expected in the next 25 days to 30 days.",
+     "market": "About INR5,000 crores of existing public-market AIF assets to migrate; access opens to the INR10 lakh ticket-size distributor community"
+    },
+    "numbers_note": "No revenue figure is given for the SIF. Public-market fees were stated at around 60-62 basis points (T4).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Migrating ₹5,000 crore at the stated 60-62 bps public-market fee gives about ₹30 crore a year, below 1% of the ₹5,115 crore sales figure, even before any new inflows.",
+    "earnings_effect": "This is an investment phase. A separate mutual fund infrastructure raised asset-management costs, and management guided to a cumulative asset-management loss of about ₹35-40 crore in FY27, with the cost-income benefit expected 12-15 months out.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our SIF approval has come, and that launch is also expected in the next 25 days to 30 days."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we had no choice because we had INR5,000 crores of assets there, which was earning revenues for both wealth management and asset management."
+     },
+     {
+      "doc": "T2",
+      "quote": "So this year, we will end up at a cumulative loss of around INR35 crores to INR40 crores."
+     }
+    ],
+    "watch": "The launch has slipped repeatedly: Q1 FY27 was guided in January 2026 and it had still not launched by November. Migrating AIF money is not yet proven to offset the outflows already happening."
+   },
+   {
+    "name": "Commercial real estate funds (PRIME), JV with Cushman & Wakefield",
+    "kind": "business_line",
+    "what": "Nuvama runs a 50:50 commercial real estate fund JV with Cushman & Wakefield. Its first fund, PRIME Offices Fund, closed at about ₹4,000 crore against a ₹3,000 crore target and has bought Grade A office assets. A second fund targeting about ₹5,000 crore is about to launch. The funds also give the wealth businesses co-invest and syndication deals, which drove a large transactional gain in Q2 FY26. Management has also floated a REIT platform over 24 months, but no step has been taken on that.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Fund raising was under way by Q2 FY26 (₹2,400 crore raised by November 2025); the first fund closed by mid-2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The target is to raise about INR5,000 crores there.",
+     "market": null
+    },
+    "numbers_note": "No separate revenue is given. The stabilised fee was stated at about 50-55 bps on the fund. The JV is not consolidated line by line; Nuvama's share of profit or loss is included.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹4,000 crore at 50-55 bps is about ₹20-22 crore a year, and a ₹5,000 crore second fund would add about ₹25-28 crore. Together that is around 1% of ₹5,115 crore, plus syndication income booked in the wealth businesses.",
+    "earnings_effect": "Management says commercial real estate is already making money at the strategy level. It also says the fund lifts wealth transactional income through co-invest and syndication.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We successfully closed our first commercial real estate fund. It's branded as PRIME (PRIME Offices Fund). We closed at around INR4,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it is time to now launch the second fund, which is going to get launched anytime soon, in maybe another two weeks or so. The target is to raise about INR5,000 crores there."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, once we hit INR4,000 crores on commercial real estate, the fees will stabilize, which will be order of magnitude, 50-55 basis points."
+     }
+    ],
+    "watch": "Fee income is small against group sales. Syndication income is lumpy, as the high Q2 FY26 base showed."
+   },
+   {
+    "name": "Private credit fund",
+    "kind": "business_line",
+    "what": "Nuvama hired a private credit CIO and built a team, and plans its first private credit fund. The fund will sit between performing credit and special situations, at 15-18% returns. Management expects the fund to add fee income and also give the wealth businesses regular co-invest and syndication deals; today it relies on external credit managers for these.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "CIO hired by the May 2026 call; launch expected in the 25-30 days after the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will target somewhere between INR1,500 crores to INR2,000 crores or INR2,500 crores.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given. Management said new AM products carry total fees of 1.5%-1.75%, which are split between asset management and wealth distribution (T4).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹1,500-2,500 crore at the stated 1.5-1.75% total fee gives at most about ₹22-44 crore a year, below 1% of ₹5,115 crore.",
+    "earnings_effect": "Costs have come before revenue. The team is built but revenues have not started, which adds to this year's asset-management loss.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Private credit, the full team is intact, now in place, and we will launch a private credit fund also in the next maybe 25 days to 30 days."
+     },
+     {
+      "doc": "T1",
+      "quote": "we built the whole private credit team where revenues have not started coming in."
+     }
+    ],
+    "watch": "The launch date has moved several times, from about April 2026 to Q2, then Q3, then December 2026, and the fund has no track record yet."
+   },
+   {
+    "name": "Scaled-up lending book (LAS, ESOP and margin financing)",
+    "kind": "business_line",
+    "what": "Lending against securities, ESOP funding and margin financing is an existing product. From FY26, management deliberately began growing it to lift revenue per client. The Nuvama Wealth loan book is about ₹6,000 crore, up about 60% year on year. The Nuvama Private book grew about 50% in H1 FY27. NII is now about 24% of Nuvama Wealth revenue.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The book expansion began in FY26 after a FY25 focus on discipline",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "you still can grow by 40%.",
+     "market": null
+    },
+    "numbers_note": "The growth figure is for the Nuvama Wealth loan book (US$699 Mn at ₹91 per US$, about ₹6,360 crore). The presentation shows NII at 24% of Nuvama Wealth H1 FY27 revenue of US$58 Mn.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "NII of 24% on Nuvama Wealth H1 revenue of US$58 Mn (about ₹528 crore) is about ₹127 crore for the half, or about ₹250 crore a year. Adding Private lending, which is 10-12% of Private revenue, puts lending at roughly 6-7% of ₹5,115 crore. A further ~40% book growth funded internally would keep it within 5-10%.",
+    "earnings_effect": "Lending raises revenue and productivity per client and recently improved NIM. However, it consumes capital: debt-to-equity reached 2.9x against a 2.5x comfort level, which led the board to skip the H1 FY27 dividend and review the 40-60% payout policy.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our loan book in this business is about INR6,000 crores, growing about 60% year-over- year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Here, the book has grown by about 50% on an H1 basis, and NII also has grown by about 50% on an H1 basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are already at a debt-to-equity gearing of around 2.9x."
+     }
+    ],
+    "watch": "Growth is now limited by leverage, credit ratings and covenants. Shareholders are already giving up dividends to fund it."
+   },
+   {
+    "name": "Offshore wealth platform (Dubai and Singapore)",
+    "kind": "geography",
+    "what": "Nuvama Private has built offshore wealth offices in Dubai (DIFC) and Singapore to serve clients investing abroad and diaspora clients. It is also seeking a mainland Dubai licence. Offshore lending is booked by partner banks, so it uses little capital.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Dubai operations stabilised and broke even by 2025; Singapore started around Q2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Overall, revenue contribution from offshore will remain between 5% to 7% at least in this year.",
+     "market": "Management expects around 15-20% of client portfolios to sit in offshore assets over 3-4 years"
+    },
+    "numbers_note": "The 5-7% is a share of Nuvama Private revenue, not group revenue. FY26 Private revenue was US$83 Mn at ₹91 per US$, about ₹755 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "5-7% of about ₹755 crore of Private revenue is about ₹38-53 crore, which is around 1% of ₹5,115 crore.",
+    "earnings_effect": "Management calls it highly ROE-accretive once break-even is reached, because no balance sheet is used. Dubai has broken even and Singapore is expected to break even by year-end.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We have 2 locations, Dubai and Singapore, Dubai, we've already broken even and Singapore will breakeven by the end of this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "It is a highly accretive ROE business because lending in this business doesn't sit on our books, any offshore lending sits in the books of our partners."
+     }
+    ],
+    "watch": "Costs abroad are high and Singapore has not yet broken even."
+   },
+   {
+    "name": "Commodities and GIFT City clearing for asset-services clients",
+    "kind": "product",
+    "what": "Nuvama is extending its clearing service for foreign HFT and quant clients from equity derivatives into commodities. This uses client collateral that otherwise sits idle on non-expiry days. It has also had requests to support single-stock futures in GIFT City. Four or five clients have started trading commodities.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Raised as an initiative on the July 2026 call; first clients by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "7%-8% of the size of the opportunity in equity derivatives (T1); earlier put at 15% to 20% of the equity market size (T2)"
+    },
+    "numbers_note": "Management cut its sizing from 15-20% (July) to 7-8% (November) of the equity-derivatives opportunity.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Asset-services revenue was ₹245 crore in Q2 FY27, about ₹980 crore a year. At 7-8% of that, the opportunity is about ₹70-80 crore, roughly 1.5% of ₹5,115 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "They are starting out, but overall assessment of the opportunity, what we see right now is like 7%-8% of the size of the opportunity in equity derivatives."
+     },
+     {
+      "doc": "T1",
+      "quote": "Out of our client set, I think four or five have started, and some are ramping up the margins also."
+     }
+    ],
+    "watch": "Management has already halved its sizing of the opportunity. Ramp-up depends on each client building algos and teams, which it says may take two to three more quarters."
+   },
+   {
+    "name": "Global custodian-local custodian tie-up",
+    "kind": "partnership",
+    "what": "Nuvama is seeking a tie-up with global custodians that have no India presence, under which Nuvama would provide the India leg. This would give it access to long-only and hedge fund FPIs, a client segment it currently cannot serve. In May 2026 management said it was on the verge of signing one. The November call does not mention the tie-up.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pursued since at least May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it 'can become very, very large' but gives no figure to size it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "On the international side, we are aggressively working with what is called GC-LC tie up (Global Custodian - Local Custodian), and we are on the verge of signing one of them globally."
+     },
+     {
+      "doc": "T2",
+      "quote": "And the third one, which I mentioned, which actually can become very, very large is the global custodian-local custodian tie up"
+     }
+    ],
+    "watch": "No signed agreement has been disclosed, and the topic was absent from the latest call."
+   },
+   {
+    "name": "RTA and trustee services for AIF/PMS managers",
+    "kind": "product",
+    "what": "Nuvama is adding registrar-and-transfer-agent (RTA) and trustee services for its domestic AIF and PMS asset-services clients, to become a one-stop shop and gain market share. A trusteeship subsidiary was incorporated in December 2025.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiary incorporated December 9, 2025; RTA live by November-December 2026 in a basic form, full version by March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least RTA will go live with minimum value proposition by end of November or December, and full-blown by March.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or fee figure is given. Management presents it as a way to win market share (it captures about 25% of new AIF/PMS registrations) rather than as a revenue line in itself.",
+    "earnings_effect": "Management says a large part of the costs are already incurred and the expenditure is not high.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At least RTA will go live with minimum value proposition by end of November or December, and full-blown by March."
+     },
+     {
+      "doc": "F004",
+      "quote": "that the Company has incorporated a wholly owned subsidiary in the name and style of Nuvama Trusteeship Company Limited."
+     }
+    ],
+    "watch": "Go-live has slipped from 'next 3 months' in January 2026 to a phased rollout ending in March 2027."
+   },
+   {
+    "name": "UHNI advisory offerings (Pinnacle, Infinity)",
+    "kind": "product",
+    "what": "Nuvama Private is pushing fee-based advisory, through its Infinity platform and the new Pinnacle offering for top clients. Advisory assets were about ₹13,000 crore of the roughly ₹58,500 crore ARR book in July 2026. Management says the impact will be reported separately in coming quarters.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Pinnacle launched around Q1 FY27; Infinity existed earlier",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maybe in next 3-4 quarters, you will see the numbers separately coming from advisory.",
+     "market": null
+    },
+    "numbers_note": "The ₹13,000 crore is advisory assets (T2), not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No advisory revenue or yield is stated separately. Management says the full advisory yield is similar to the combined Private yield.",
+    "earnings_effect": "Management says advisory can become more rewarding if played well, with higher stickiness. In Q1 FY27 it let low-yield corporate-treasury advisory mandates go.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On our initiatives to improve this even further, we spoke about Pinnacle as one of our UHNI offering, which brings together multiple things."
+     },
+     {
+      "doc": "T2",
+      "quote": "So advisory in the end can actually become more rewarding for a wealth manager if played well."
+     }
+    ],
+    "watch": "Management itself says many large clients do not want to move to paid advisory."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Cushman & Wakefield",
+    "what": "50:50 commercial real estate fund JV",
+    "opens": "A commercial real estate alternatives strategy and syndication deals for wealth clients",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Commercial real estate (CRE) is a 50:50 JV with Cushman and Wakefield."
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "licence",
+    "with": "SEBI",
+    "what": "Certificate of registration for Nuvama Mutual Fund",
+    "opens": "The mutual fund and SIF business",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "We are pleased to inform that SEBI vide letter dated June 9, 2026, has granted certificate of registration for “Nuvama Mutual Fund”."
+   },
+   {
+    "date": "2026-10-19",
+    "kind": "licence",
+    "with": "SEBI",
+    "what": "Approval to launch the Specialized Investment Fund platform Numa SIF",
+    "opens": "Tax-efficient long-short products at a ₹10 lakh minimum ticket",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "has received approval from the Securities and Exchange Board of India to establish / launch a Specialized Investment Fund (SIF)"
+   },
+   {
+    "date": "2026-07-30",
+    "kind": "acquisition",
+    "with": "Pickright Technologies Private Limited",
+    "what": "Acquisition of an additional 26% stake in an existing subsidiary",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "F031",
+    "quote": "acquisition of additional equity stake of 26% in Pickright Technologies Private"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Partner in 49% custody JV (not named)",
+    "what": "Planned buyout of the remaining 51% of the custody associate, subject to board and regulatory steps",
+    "opens": "Full ownership of custody; management calls it a legal adjustment of entities",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Yes, we will. As the new license regime is now changing, we will also proceed to do that."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "2-3 large global custodians (not named)",
+    "what": "Global custodian-local custodian tie-up under negotiation",
+    "opens": "Access to long-only and hedge fund FPIs in India",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we are actually closely working with 2-3 large global custodians who have access to global long only"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "SIF regulation makes SIFs more tax-efficient than AIFs. This is pulling money out of Nuvama's public-market AIFs until its own SIF launches.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On public market, we are still on the transition phase, where we continue to lose money on our AIFs because now SIFs have become far more tax-efficient."
+   },
+   {
+    "condition": "More custodian licences are being granted to domestic players, which will raise competition in asset services.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think over the next two years, you will see more number of licenses coming in."
+   },
+   {
+    "condition": "The primary market revived sharply in Q2 FY27, lifting ECM revenue.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We track IPOs above INR400 crores, from 4 IPOs to 38 IPOs. Q1 had about 4 IPOs, and Q2 had about 38 IPOs. So there is a massive jump."
+   },
+   {
+    "condition": "CAS cut derivative volumes and institutional broking income by ₹2-3 crore a month; management expects this to reverse from December.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In secondary market, there was impact of introduction of CAS, which had impacted derivative volumes and incomes related to derivative volume."
+   },
+   {
+    "condition": "The government made G-Sec income tax-free for FPIs, creating a fixed-income trading opportunity. Management says about ₹20-25 crore of the resulting Q1 income may not repeat.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "This was because there was an opportunity, when on 7th of June the government made G-Sec interest income as well as capital gain tax-free and also announced no withholding tax."
+   }
+  ],
+  "summary": "The core business (wealth, clearing and custody, capital markets) is established and growing about 20%. What is new is mostly in asset management and in adjacent asset-services products. The one new thing already large enough to register is the lending push: the Nuvama Wealth loan book is up 60% to about ₹6,000 crore and lending is roughly 6-7% of sales. However, lending has pushed debt-to-equity to 2.9x and led the board to skip the H1 FY27 dividend. The genuinely new lines are each small against ₹5,115 crore of sales: the SIF platform and mutual fund licence, the commercial real estate funds (₹4,000 crore raised, a ₹5,000 crore second fund launching), the first private credit fund, offshore wealth in Dubai and Singapore, commodities clearing, and RTA/trustee services. Each is likely to stay under about 2% of sales on the stated fees and targets. Asset management is in an investment phase and guided to a ₹35-40 crore loss in FY27. A ₹16 crore one-time charge came from shutting the venture debt fund. Launches of the SIF, private credit fund and RTA have each slipped repeatedly, and the global custodian tie-up remains unsigned. None of these is yet a proven earnings driver at group scale.",
+  "nothing_new_because": null
+ }
+}

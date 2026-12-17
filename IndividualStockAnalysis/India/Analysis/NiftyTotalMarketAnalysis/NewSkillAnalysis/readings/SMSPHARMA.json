@@ -1,0 +1,639 @@
+{
+ "symbol": "SMSPHARMA",
+ "stamp": "86ca4f3c7e81c2ecc9c9e1f742d8088c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:19",
+ "usage": {
+  "input": 55407,
+  "output": 11940,
+  "seconds": 96
+ },
+ "cost_usd": 0.46042799999999995,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 971.0,
+   "sales_prev_ttm_cr": 859.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 316.0,
+   "sales_growth_latest_quarter": 0.30578512396694224,
+   "opm_pct": 21.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 885
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854258",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106649008",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442428",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845215",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-01",
+    "title": "Investor presentation",
+    "doc_id": "106720931",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Press Release — a press release dated November 10, 2025, titled \"Press release on financial results\".",
+    "doc_id": "106435324",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Press Release\".",
+    "doc_id": "106454564",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"Completion of USFDA inspection at Vizag manufacturing facility\".",
+    "doc_id": "106467381",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "General Updates — Incorporation of wholly owned subsidiary company",
+    "doc_id": "106476157",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Investments in Subsidiary Company by way of subscription towards Rights Issue",
+    "doc_id": "106479055",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Updates — 'Report on transfer requests of physical shares re-lodged under the special window'.",
+    "doc_id": "106499918",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — SMS Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525136",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press release on Financial Results\".",
+    "doc_id": "106526916",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106576337",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106603812",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605786",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — SMS Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635786",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Press Release\".",
+    "doc_id": "106638016",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106638065",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655966",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106703613",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106706266",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — SMS Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719421",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719504",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106719658",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Press Release — a press release dated August 01, 2026, titled \"Press Release on Financial Results\".",
+    "doc_id": "106720924",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Intimation on tax deduction at source on dividend '.",
+    "doc_id": "106728272",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — change in date of 38th Annual General Meeting",
+    "doc_id": "106758521",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26'.",
+    "doc_id": "106769450",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Letter to Shareholders regarding Annual Report'.",
+    "doc_id": "106769810",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836783",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106838343",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106838355",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — SMS Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106843903",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106843953",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106844961",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press release on Financial Results\".",
+    "doc_id": "106845254",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SMS Pharmaceuticals makes active pharmaceutical ingredients (APIs) and intermediates. It sells them mainly to large and mid-sized drug makers, with 88% of revenue from regulated markets, more than 800 customers and plants at Hyderabad and Vizag. FY26 revenue of ₹887 crore came from anti-retrovirals (ARV) 28%, anti-inflammatory (mainly ibuprofen, about 20% of revenue on its own) 20%, anti-diabetic 15%, anti-migraine 11%, anti-erectile dysfunction 6%, anti-epileptic 6%, anti-ulcer 5%, anti-anginal 5% and others 4%. It also owns about 34-35% of VKT Pharma, a formulations associate, and has a long-running development joint venture with Chemo of Spain.",
+  "new": [
+   {
+    "name": "Peptides business (SMS Peptides Private Limited)",
+    "kind": "business_line",
+    "what": "SMS has set up a 99.99%-owned subsidiary to build a peptide business. It plans generic peptides, ranging from GLP-type to cosmetic peptides, and later CRO/CDMO work for outside customers. The R&D facility is operational with about 30 chemists, and the Board approved a loan of up to ₹50 crore after an ₹8 crore investment in FY26. Pilot-scale production is targeted for Q4 FY27, and no samples have been sent to customers yet. Management calls it the biggest growth driver beyond the existing business.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Investment in peptide R&D began in FY26. SMS invested ₹8 crore in FY26 and subscribed ₹3.99 crore in a rights issue in December 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pilot scale production targeted for Q4 FY27 and first CRO revenue expected in Q2 FY28. Meaningful revenue anticipated in 2 to 3 years; the Q4 FY26 call said meaningful contributions from FY29 onwards.",
+     "market": null
+    },
+    "numbers_note": "The ₹50 crore is a loan facility from SMS to the subsidiary (F026), not stated capex. A separate ₹8 crore was invested in FY26 (P2).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target, capacity or order figure for peptides. They say only that meaningful revenue is expected in 2-3 years, so it cannot be sized against the ₹971 crore sales base.",
+    "earnings_effect": "This is an investment phase with no revenue yet. Management said it is too early to know margins, but that peptides typically carry 40%-plus margins, above the company's 21% EBITDA margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "To support its expansion, the Board recently approved a loan of INR50 crores to the subsidiary. Pilot scale production is targeted for Q4 FY27 and we expect our first CRO revenue from it in Q2 FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "But typically, peptides have a decent margin with respect to, I think, 40% plus margins are available for peptides."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we've not sent any samples as such to any of the customers yet, but definitely we'll be targeting domestic and international, both the customers."
+     }
+    ],
+    "watch": "There are no customers, samples or CDMO talks yet. Management also contradicted itself on whether the Q2 FY28 revenue is CRO work or its own generic peptides, and timelines have moved between calls."
+   },
+   {
+    "name": "CDMO platform (SMS coLab Private Limited)",
+    "kind": "business_line",
+    "what": "SMS incorporated a wholly owned subsidiary in December 2025 to serve as a dedicated contract development and manufacturing (CDMO) platform for APIs and peptides. This would be the company's first CDMO activity. No facility has been set up and there are no customer discussions yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The subsidiary was incorporated on 23 December 2025 (F004).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Start with Tier C and Tier B customers, then move up to Tier A customers.",
+     "market": null
+    },
+    "numbers_note": "The subsidiary's paid-up capital is ₹1 lakh (₹0.01 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity, revenue target or customer for the CDMO platform.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also set up SMS coLab Private Limited, a wholly owned subsidiary which will serve as a dedicated CDMO platform for APIs and peptides."
+     },
+     {
+      "doc": "T1",
+      "quote": "Again, as of now, we've not set up the facility yet, right? So without the facility or the R&D, there will probably not be any discussions as of now."
+     }
+    ],
+    "watch": "This is an entity on paper with no facility, team detail or customers. Management itself says top customers will take time to attract."
+   },
+   {
+    "name": "Ibuprofen capacity expansion to 9,600 tonnes a year",
+    "kind": "capacity",
+    "what": "SMS is expanding its backward-integrated ibuprofen capacity from about 400-500 tonnes a month to 800 tonnes a month (9,600 tonnes a year). The existing plant runs at 90-95% utilisation and management says it has enough customer orders. Ibuprofen is about 20% of revenue. The expansion is part of the ₹280 crore capex and should be complete in 1-2 quarters, with near-full use expected within 6-8 months after that. The company also sells higher-margin ibuprofen salts and derivatives.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The expansion is part of the ₹280 crore capex programme started in FY26. Asia's largest dedicated automated ibuprofen block was launched in 2022-2025.",
+    "numbers": {
+     "revenue_cr": 110,
+     "revenue_period": "H1 FY27 (whole anti-inflammatory segment)",
+     "share_of_sales_pct": 20,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "90% occupancy of 9,600 tons within about 6 to 8 months of completion. Ibuprofen dependency to be kept below 35% of revenue.",
+     "market": null
+    },
+    "numbers_note": "The ₹110 crore and 25% growth are for the anti-inflammatory segment, of which ibuprofen is the majority. The 20% share is management's stated ibuprofen share of revenue (T2). The capex for this part of the ₹280 crore programme is not split out.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Ibuprofen is about 20% of sales today at 400-500 tonnes a month, and capacity is rising to 800 tonnes a month. Management says that even with the added capacity ibuprofen will be around 30-35% of revenue, so the new capacity adds roughly 10-15 percentage points of sales.",
+    "earnings_effect": "Management says ibuprofen EBITDA margins are in the teens, roughly similar to the company average, up from below 10% before backward integration. Derivatives and salts earn much higher margins but on low volumes. Operating leverage is cited for margin gains.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This will take our total capacity to 9,600 tons a year and the volumes will ramp up gradually over the next few quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "So even with our increased capacity of ibuprofen, we think it will be below 30% or around that 30%-35%."
+     },
+     {
+      "doc": "T1",
+      "quote": "So right now, the utilization level is at 90% right now, 90% to 95%."
+     }
+    ],
+    "watch": "Ibuprofen is a cyclical commodity: management says prices recently rose from $7 or below to $8-9, and a price fall would hit the larger volume."
+   },
+   {
+    "name": "Backward integration into key intermediates",
+    "kind": "technology",
+    "what": "Over 12-18 months to late 2025, SMS invested close to ₹150 crore to make critical intermediates in-house, notably for ibuprofen, reducing dependence on Chinese suppliers. The projects were commissioned around mid-2025. Management credits them for gross margin rising to 35% in Q2 FY27 from 32% a year earlier, and for supply security when input prices spiked.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "The projects were commissioned in the quarters before Q2 FY26 (around mid-2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Management says it will keep investing in backward integration across the core portfolio.",
+     "market": null
+    },
+    "numbers_note": "₹150 crore is described as invested 'close to' over the 12-18 months before November 2025.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and supply measure rather than a source of new sales, so it cannot be sized as a share of sales.",
+    "earnings_effect": "It raises margins: gross margin went from 32% (Q2 FY26) to 35% (Q2 FY27), and ibuprofen margin went from below 10% to the teens. Management targets 22-24% EBITDA margin next year.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Over the past 12 to 18 months, we've invested close to INR150 crores to build in-house capabilities for critical intermediates across our API portfolio."
+     },
+     {
+      "doc": "T1",
+      "quote": "Backward integration gives us a structural cost advantage, not a temporary pricing benefit."
+     }
+    ],
+    "watch": "Part of the recent margin gain coincided with input-price spikes and ibuprofen price increases, so it is not yet proven how much is structural."
+   },
+   {
+    "name": "Brownfield block for 6-8 new high-value APIs",
+    "kind": "capacity",
+    "what": "A dedicated brownfield block is being built for new APIs whose filings the company cannot commercialise in existing capacity. It is part of the ₹280 crore capex, of which ₹160 crore has been deployed. The filings cover anti-ulcer, anti-migraine, antidepressant, antifungal and antifibrotic APIs, and 6-8 new molecules are expected to start commercial production in FY28. SMS targets 10 DMF/CEP filings in FY27, with 6 completed so far.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The capex programme started in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 280,
+     "target": "6 to 8 new molecules to start commercial production in FY28, scaling up over the following six quarters. High-value share to rise to about 60%. Asset turnover target of 1.75x in 2-3 years.",
+     "market": null
+    },
+    "numbers_note": "₹280 crore is the whole programme: 89% brownfield (including the ibuprofen expansion) and 11% greenfield land. The new-API block alone is not split out. ₹160 crore was deployed as of November 2026.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management expects the high-value share of revenue to rise from 49% (H1 FY27) to about 60% as the new APIs come in. That is about an 11-point mix shift, but only part of it will come from these new molecules. No revenue figure is given for them.",
+    "earnings_effect": "Management says the new molecules carry profitability above the current portfolio average and should be EBITDA-accretive. The capex targets high-teens returns.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As a result of these APIs, we now expect 6 to 8 new molecules to start commercial production in FY28."
+     },
+     {
+      "doc": "T2",
+      "quote": "This expansion includes multiple high-margin molecules that are expected to generate profitability above our current portfolio average."
+     }
+    ],
+    "watch": "Some of the filed products are still under patent, so commercial timing depends on patent expiry and customer wins."
+   },
+   {
+    "name": "Five new products under the Chemo joint venture",
+    "kind": "partnership",
+    "what": "Under its roughly 10-year development and marketing joint venture with Chemo of Spain, SMS is developing five new products, which it said in May 2026 would be commercialised in FY27. The earlier JV products (sitagliptins and flozins) built the anti-diabetic segment, 15% of FY26 sales, where SMS was first to market in Europe.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The products were announced on the May 2026 call. The JV itself is about 10 years old.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Five new products to be commercialised in FY27. Similar growth to the anti-diabetic segment could happen.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given. The only reference point is management's comparison with anti-diabetic JV products, which reached 15% of FY26 sales.",
+    "earnings_effect": "Management describes them as high-value products under a profit-share arrangement. No margin is given.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, we are already developing five new products for them. So, which will be commercialized in this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "All the sitagliptins and the flozins and few other products are developed on this partnership and there's a profit share between both the companies that happen."
+     }
+    ],
+    "watch": "The November 2026 call gave no update on these five launches, and earlier JV products lost share once patents expired and competitors entered."
+   },
+   {
+    "name": "VKT Pharma (associate) reformulated Ranitidine approval",
+    "kind": "product",
+    "what": "VKT Pharma, a formulations company in which SMS holds about 34-35%, received USFDA approval for reformulated Ranitidine in November 2025. In FY26 this lifted SMS's share of associate profit to ₹14 crore from ₹1.7 crore. VKT also buys about ₹40 crore of APIs a year from SMS.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "USFDA approval was announced on 26 November 2025 (F002).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": -49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said in May 2026 that VKT's contribution would be sustainable and strengthen into FY27.",
+     "market": null
+    },
+    "numbers_note": "The share of associate profit was ₹13.99 crore in FY26 and ₹0.99 crore in H1 FY27, against ₹1.96 crore in H1 FY26 (down 49%). This flows below EBITDA as associate profit, not into SMS's sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "VKT is an associate, so its sales are not consolidated. Only the profit share and about ₹40 crore of API sales to VKT are stated.",
+    "earnings_effect": "It adds to net profit through the share of associate profit: ₹14 crore in FY26, of ₹102 crore PAT. However, the contribution fell to ₹1 crore in H1 FY27.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We anticipate VKT Pharma's full year contribution to be sustainable and strengthen into FY27."
+     }
+    ],
+    "watch": "H1 FY27 associate profit fell 49%, contradicting the May 2026 expectation that the contribution would strengthen."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Chemo (Chemo Iberica S.A., Spain)",
+    "what": "A long-running joint development and marketing venture with profit sharing. SMS develops and makes the APIs and Chemo markets them in Europe and other regulated markets. Five new products were said to be under development in May 2026.",
+    "opens": "First-to-market API launches in regulated markets, as previously in anti-diabetics. This partnership is about 10 years old, not new this year.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "All the sitagliptins and the flozins and few other products are developed on this partnership and there's a profit share between both the companies that happen."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material and solvent costs rose sharply because of the war in the Middle East. Management expects pressure for 1-2 more quarters.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So because of the war, the solvent costs have increased drastically, and that resulted in increase of raw material cost for the product."
+   },
+   {
+    "condition": "Ibuprofen prices have risen. Management said prices had been $7 or below and now stand at $8-9 per kg, and sees room for further improvement as some peers shut capacity.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And definitely, there is a price increase also that is happening in products like ibuprofen"
+   },
+   {
+    "condition": "Geopolitical tensions in the Middle East have created logistics, freight and supply chain uncertainty. This is why the FY27 guidance was set conservatively at 15% growth, which T1 now expects to exceed.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Ongoing geopolitical developments in the Middle East have introduced uncertainties around logistics, freight movements and supply chain stability for both raw materials and finished products."
+   },
+   {
+    "condition": "Global customers are seeking dependable non-Chinese API suppliers, which favours backward-integrated Indian makers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "In today's environment, where global customers are actively seeking dependable non-Chinese source."
+   },
+   {
+    "condition": "Patent expiries in anti-diabetics, such as sitagliptin, have brought new competitors and price pressure. SMS redirected resources to ARVs and anti-inflammatories from Q3 FY26.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So definitely, we saw more players coming in and obviously getting some market share."
+   }
+  ],
+  "summary": "SMS Pharmaceuticals is an established API maker, and most of what is new is an extension of that business. The near-term drivers are a near-doubling of ibuprofen capacity to 9,600 tonnes a year and a brownfield block for 6-8 new high-value APIs due in FY28, both part of a ₹280 crore capex of which ₹160 crore is spent. Ibuprofen is about 20% of sales and management sees it reaching 30-35%, which could add roughly 10-15 points of sales. The new APIs should lift the high-value share from 49% towards about 60%. Backward integration (about ₹150 crore invested) has already lifted gross margin to 35% and EBITDA margin to 21%. Management now expects to beat its FY27 guidance of 15% growth and 20% margin, and targets 22-24% EBITDA margin next year. The genuinely new businesses, peptides (SMS Peptides, up to ₹50 crore loan, pilot in Q4 FY27) and CDMO (SMS coLab, no facility yet), have no revenue, customers or samples, and their timelines and description shifted between calls, so they cannot be sized. Debt is expected to peak around ₹400 crore by FY27 end, and the associate VKT Pharma's profit contribution fell 49% in H1 FY27 despite earlier optimism.",
+  "nothing_new_because": null
+ }
+}

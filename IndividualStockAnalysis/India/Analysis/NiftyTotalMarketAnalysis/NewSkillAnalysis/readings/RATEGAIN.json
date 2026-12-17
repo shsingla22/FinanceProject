@@ -1,0 +1,1220 @@
+{
+ "symbol": "RATEGAIN",
+ "stamp": "7182838f518a71391e2c0f5a2eeecf05",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:07:23",
+ "usage": {
+  "input": 63296,
+  "output": 12737,
+  "seconds": 99
+ },
+ "cost_usd": 0.507924,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2786.0,
+   "sales_prev_ttm_cr": 1108.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 745.0,
+   "sales_growth_latest_quarter": 1.5254237288135593,
+   "opm_pct": 21.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 589
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854037",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736924",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106638856",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540106",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444065",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847712",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728376",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Rategain Travel Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436625",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release\".",
+    "doc_id": "106436640",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Tigerair Taiwan partners with RateGain to strengthen pricing intelligence across key Asian Markets\".",
+    "doc_id": "106441080",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"RateGain Unveils a New Logo Reflecting Its Evolution into an AI-First, Connected Travel Technology Leader\".",
+    "doc_id": "106449650",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Press Release — a press release dated November 21, 2025, titled \"RateGain and HotelIQ partner to bring real-time shopping to smarter revenue management.\".",
+    "doc_id": "106451652",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"RateGain and Arpon Enterprise forge strategic partnership to redefine hotel technology with integrated PMS and Channel manager solution\".",
+    "doc_id": "106453769",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Press Release — a press release dated November 27, 2025, titled \"Singapore Airlines Extends Long-Standing Partnership with RateGain for Four More Years \".",
+    "doc_id": "106455625",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"RateGain Recognized Among India s Best Workplaces in IT & IT-BPM 2025 by Great Place to Work® India\".",
+    "doc_id": "106459071",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Press Release — a press release dated December 04, 2025, titled \"RateGain Launches Rev-AI Clarity, a Revenue Assistant for Car Rentals\".",
+    "doc_id": "106460829",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025, titled \"RateGain s UNO Booking Engine Integrates with PayU to Strengthen India s Swadeshi Tech Ecosystem\".",
+    "doc_id": "106463895",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"RateGain s UNO Channel Manager Wins World s Best Hotel Channel Manager 2025 for Redefining Speed, Reliability, and Control in Hotel Distribution\".",
+    "doc_id": "106465858",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"RateGain Recognized by Trip.com as Favored Connectivity Partner for 2025\".",
+    "doc_id": "106469131",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"RateGain Announces Exclusive Partnership with Aztech Digital to Accelerate UNO VIVA s Expansion Across Europe.\".",
+    "doc_id": "106491246",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"RateGain Strengthens Global Hospitality Leadership as Sojern Is Named the No.1 Digital Marketing Agency for Hotels\".",
+    "doc_id": "106495670",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Press Release — a press release dated January 15, 2026, titled \"RateGain Powers Sunlight Air s Growth Journey with Smarter Pricing Decisions\".",
+    "doc_id": "106498021",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"RateGain Enhances Global People & Culture Leadership to Enable Next-Phase Growth\".",
+    "doc_id": "106500628",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"RateGain Recognized as a Great Place To Work® for the Seventh Consecutive Year in India\".",
+    "doc_id": "106503369",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release dated January 27, 2026, titled \"Relationship with AI Concierge Rollout \".",
+    "doc_id": "106507899",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106522536",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Rategain Travel Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533497",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Un-Audited (Standalone and Consolidated) Financial Results of the Company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106533502",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534571",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Press Release — a press release dated February 18, 2026, titled \"RateGain Highlights Findings from Sojern s 2026 State of Destination Marketing Report: Measuring Economic Impact Ranks as DMOs Top Priority Amid AI Disruption.\".",
+    "doc_id": "106538867",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Press Release — a press release dated February 20, 2026, titled \"RateGain s UNO Booking Engine Integrates Stripe to Strengthen Direct Booking Payments for Hotels Globally\".",
+    "doc_id": "106540826",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Press Release — a press release dated March 02, 2026, titled \"RateGain SoHo Wins Eight 2026 HSMAI Adrian Awards for PerformanceDriven Social Media Campaigns\".",
+    "doc_id": "106547984",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"RateGain Consolidates MarTech Capabilities Under Sojern, Creating the World s Largest Source of Travel Intent Data\".",
+    "doc_id": "106548863",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"RateGain Launches Agentic ARI to Make UNO the Industry s First CRS Built on Intelligent ARI Logic\".",
+    "doc_id": "106551223",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"RateGain Launches RG Pay, Expanding Embedded Payments Across the Global Travel and Hospitality Ecosystem\".",
+    "doc_id": "106553755",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"RateGain and Juspay Partner to Power RG Pay, a High-Performance Financial Technology Platform for the Global Travel and Hospitality Industry\".",
+    "doc_id": "106555607",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — General Updates- Intimation of Cancellation of analyst/ institutional investor meet/call scheduled on March 16, 2026 to March 19, 2026",
+    "doc_id": "106557554",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Press Release — a press release dated March 17, 2026, titled \"RateGain Recognized as an Expedia Group 2026 Elite Connectivity Partner for the Fourth Consecutive Year\".",
+    "doc_id": "106559063",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"RateGain Launches SoHo Suite: AI-Powered Social Growth Platform for Hospitality \".",
+    "doc_id": "106561181",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"RateGain Strengthens Sojern Leadership with Appointment of Sylvia Weiler to Lead Global Destinations Business\".",
+    "doc_id": "106563801",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"Myanmar Airways International (MAI) Partners with AirGain to Strengthen Pricing Intelligence and Market Responsiveness\".",
+    "doc_id": "106565124",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Press Release — a press release dated March 26, 2026, titled \"RateGain Partners with Cashfree Payments as Platinum Partner for RG Pay to Enable Local Payment Acceptance for Global Travel Brands\".",
+    "doc_id": "106569046",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106570463",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"RateGain Partners with Razorpay as Platinum Partner for RG Pay to Power High-Conversion Checkout Experiences for Global Travel Brands\".",
+    "doc_id": "106578181",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Press Release — a press release dated April 09, 2026, titled \"RateGain s UNO Platform Powers Direct GDS Connectivity for Hotelogix Worldwide\".",
+    "doc_id": "106584493",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Press Release — a press release dated April 13, 2026, titled \"RateGain Launches RG Varsity, a Certi&#1049552;ication Initiative Built for the AI Eraof Hotel Marketing\".",
+    "doc_id": "106587814",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"RateGain Launches FIFA World Cup 2026 Market Pulse Dashboard for Real-Time Travel Demand Insights Across 16 Host Cities\".",
+    "doc_id": "106590001",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Press Release — a press release dated April 17, 2026, titled \"MIAT Mongolian Airlines Strengthens Pricing Agility with AI-Led Capabilities from RateGain\".",
+    "doc_id": "106592523",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Press Release — a press release dated April 21, 2026, titled \"Press Release on RateGain Partners with Easebuzz as a Gold Partner for RG Pay to Strengthen Payment Capabilities in India \".",
+    "doc_id": "106595266",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — a press release dated April 27, 2026, titled \"Press Release on RateGain Wins Emerging Company of the Year at The Economic Times Awards for Corporate Excellence \".",
+    "doc_id": "106600843",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release on RateGain Appoints Oscar Ganuza as Senior Vice President Revenue to Lead European Market Growth \".",
+    "doc_id": "106603903",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614971",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106616462",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106625133",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Rategain Travel Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633434",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Audited (Standalone and Consolidated) Financial Results of the Company for the Quarter and Financial Year ended March 31, 2026\".",
+    "doc_id": "106633463",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release on RateGain Appoints Heather Moses as Chief Marketing Officer to Strengthen Its AI-First Global Growth Strategy \".",
+    "doc_id": "106640817",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Press Release — a press release dated May 29, 2026, titled \"RateGain Launches The APMEA Direct Booking Friction Report 2026; Warns AI Search Could Push Hotel Websites Out of the Booking Journey\".",
+    "doc_id": "106646554",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"RateGain and BoxPay Partner to Simplify Travel and Hospitality Payments and Reconciliation through RG Pay\".",
+    "doc_id": "106654600",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Press Release — a press release dated Jun 09, 2026, titled \"Press Release on RateGain and ZentrumHub Announce Strategic Connectivity Partnership to Simplify Hotel Distribution \".",
+    "doc_id": "106658292",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Press Release — a press release dated Jun 16, 2026, titled \"Press Release on RateGain and Duetto Partner to Power Autonomous, Real-Time Revenue Optimization for Hotels Worldwide \".",
+    "doc_id": "106664195",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"Press Release on RateGain Signs Cinko as a Demand Partner to Help Hotels Capture LastMinute Booking Demand \".",
+    "doc_id": "106666443",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106676698",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Press Release — a press release dated Jun 29, 2026, titled \"Press Release- World Cup, Wanderlust and a Wait-and-See World: What's Shaping Global Summer Travel in 2026\".",
+    "doc_id": "106678971",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Press Release on Philippine Airlines Partners with RateGain to Strengthen Competitive Pricing Intelligence Across Its Global Network\"\".",
+    "doc_id": "106688608",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Appointment — Appointment of Ms Aditi Gupta as Non- Executive Independent Director of the company w.e.f. July 15, 2026.",
+    "doc_id": "106693888",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"Press Release on Citrus Leisure Partners with RateGain s UNO Direct Stack to Power the End-to-End Direct Booking Journey Across Sri Lanka \".",
+    "doc_id": "106699767",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106705745",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Appointment of Mr. Bhanu Chopra as Chairman & Managing Director of the company w.e.f. August 05, 2026.",
+    "doc_id": "106718620",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — \"Intimation regarding prepayment of loan\"",
+    "doc_id": "106726726",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Rategain Travel Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728356",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release on the Un-Audited (Standalone and Consolidated) FinancialResults of the Company for the Quarter ended June 30, 2026\".",
+    "doc_id": "106728374",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \"Press Release on VIETJET QAZAQSTAN Strengthens Market Position with AirGain s Competitive Fare Intelligence \".",
+    "doc_id": "106747886",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106751317",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106754855",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \"Appointment of New CHRO\".",
+    "doc_id": "106754856",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106754981",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — a press release dated August 27, 2026, titled \"Press Release on RateGain Recognized for Building Future-Ready Skills at People Matters Infini-T Awards India 2026 \".",
+    "doc_id": "106758503",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Press Release — a press release dated September 10, 2026, titled \"Press Release on RateGain s UNO Channel Manager Wins Trip.com Favoured ConnectivityPartner Recognition for the Third Consecutive Year \".",
+    "doc_id": "106777471",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"More Than 50% of Hotels Use AI, but Under 10% See Real Impact, Finds State of Distribution 2026 Report from RateGain, NYU SPS and HEDNA\".",
+    "doc_id": "106780979",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Press Release on RateGain Named Fastest Growing SaaS Company at The Economic TimesEnterprise AI Awards 2026 \".",
+    "doc_id": "106784113",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"Press Release on Sojern's Sylvia Weiler Named a 2026 AdExchanger Top Women in Mediaand Ad Tech Honoree \".",
+    "doc_id": "106787388",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 28, 2026.",
+    "doc_id": "106797004",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106797047",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106797059",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Press Release on RateGain Appoints Chetan Garg as Chief Financial Officer \".",
+    "doc_id": "106797068",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106797448",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106806915",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Press Release — a press release dated October 07, 2026, titled \"Press Release on RateGain Partners with Vietnam Airlines to Strengthen Competitive Pricing Intelligence \".",
+    "doc_id": "106809402",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Press Release on Sojern Convenes European Destination Leaders in Athens for SecondAnnual Destinations Advisory Board \".",
+    "doc_id": "106810816",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106846937",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Rategain Travel Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847550",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Financial results\".",
+    "doc_id": "106847853",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release on Uzbekistan Airways Selects RateGain to Strengthen Pricing Agility AcrossIts Expanding International Network \"\".",
+    "doc_id": "106856245",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Press Release — a press release dated November 17, 2026, titled \"Press Release on Quicklease Car Rental Partners with RateGain to Strengthen CompetitivePricing Intelligence Across Its Fleet \".",
+    "doc_id": "106863365",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Press Release — a press release dated November 25, 2026, titled \"Press Release on Holiday Travel Demand Diverges as Hotel Searches Rise and Flight Bookings Lag \".",
+    "doc_id": "106870449",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106874262",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mr Rohit Dogra as Other of the company w.e.f. December 01, 2026.",
+    "doc_id": "106876052",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878482",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878782",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879480",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106880534",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884919",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"Press Release on RateGain's Airline platform, AirGain, Named World's Best AirlineTechnology Provider at 2026 World Travel Tech Awards \".",
+    "doc_id": "106887075",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RateGain sells software, data and marketing services to the travel and hospitality industry. Its customers include hotel chains, online travel agencies (OTAs), airlines, car-rental firms, cruise lines and destination marketing organisations (DMOs), and it reports 14,538 customers. It has three segments: DaaS (rate and price intelligence, travel-intent data), Distribution (connectivity between hotels and OTAs, GDS and direct channels), and MarTech (hotel and destination digital marketing, now largely run under Sojern). For H1 FY2027 the presentation shows a revenue mix of 13.2% DaaS, 6.6% Distribution and 80.2% MarTech, on operating revenue of ₹1,530.4 crore.",
+  "new": [
+   {
+    "name": "Sojern acquisition and the MarTech business built around it",
+    "kind": "acquisition",
+    "what": "RateGain bought Sojern, a travel-intent data and performance-marketing company, in 2025. In March 2026 it merged all its MarTech products, including the earlier Adara acquisition, under Sojern. MarTech now serves independent and chain hotels (Properties, 44.7% of MarTech), destination marketers and attractions (Destinations, 39.7%) and corporate travel brands (15.6%). This one deal has turned RateGain from a DaaS and Distribution company into a business where MarTech makes up about four-fifths of revenue. It is the main reason trailing sales rose to ₹2,786 crore from ₹1,108 crore.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Sojern acquired in 2025 (listed as 'Sojern (2025)'); MarTech consolidated under Sojern on 2026-03-03",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY2027",
+     "share_of_sales_pct": 80.2,
+     "growth_pct": 319.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In the second half, our priority is to bring the full RateGain and Sojern platform to more of these customers and to execute well",
+     "market": "Total SAM shown as USD 5.8 Bn against the MarTech column (about ₹49,300 crore at 85 per US$)"
+    },
+    "numbers_note": "The 80.2% share and 319.8% year-on-year growth are for the MarTech segment in H1 FY2027, set against operating revenue of ₹1,530.4 crore. MarTech growth was 341.2% in Q1 FY2027. The documents do not state the purchase price or a separate Sojern revenue figure. The SAM conversion uses 85 per US$ because the document gives no rate.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "MarTech is already 80.2% of H1 FY2027 revenue (₹1,530.4 crore in total), so it will stay well above a quarter of sales.",
+    "earnings_effect": "Mixed. Adjusted EBITDA margin rose to 23.7% in H1 FY2027 from 18.2% a year earlier. Gross margin fell to 68.5% from about 75%, because of ad spend and data-partner costs. The deal also brings: amortisation of acquisition cost (₹69.4 crore in H1 FY2027 against ₹13.9 crore a year earlier); finance costs (₹32.7 crore against ₹0.6 crore); and a deferred deal consideration (₹38.0 crore in H1) that runs until Q3 FY29. As a result, reported PAT margin fell to 11.1% from 17.2%. The company is refinancing part of the acquisition-related UK loans with an HDFC loan of up to ₹340 crore to reduce borrowing cost.",
+    "evidence": [
+     {
+      "doc": "F026",
+      "quote": "RateGain Consolidates MarTech Capabilities Under Sojern, Creating the World’s Largest Source of Travel Intent Data"
+     },
+     {
+      "doc": "P1",
+      "quote": "Increased AdSpend & Data Partner spend leading to higher renewals and continued revenue traction, has an impact on Gross Margins"
+     },
+     {
+      "doc": "P1",
+      "quote": "This expense is to be incurred for 3 years ending Q3FY 29"
+     }
+    ],
+    "watch": "Revenue fell 5.0% from the previous quarter in Q2 FY2027 (₹745.4 crore against ₹785.0 crore), and the year-on-year growth will drop sharply once Sojern is in the base. Its lower-gross-margin, ad-spend-driven revenue and the deal debt will then have to show organic growth."
+   },
+   {
+    "name": "RG Pay embedded payments platform",
+    "kind": "product",
+    "what": "In March 2026 RateGain launched RG Pay, a payments layer for travel and hospitality. It offers checkout, BNPL/EMI, issuing and settlement of virtual credit cards (VCCs) in 25+ currencies, and FX optimisation. The company signed a series of payment partners for it: Juspay, Cashfree, Razorpay, Easebuzz and BoxPay. Payments is a field the company was not in before, beyond its booking-engine integrations with PayU and Stripe.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched 2026-03-10 (F028)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figures given are customer-benefit claims in the Q1 presentation (15% revenue uplift, 2-4% reduction in revenue leakage, ~20% lift in stay conversion). There is no RG Pay revenue. RG Pay appeared on a slide in the Q1 FY2027 presentation but not in the Q2 FY2027 presentation.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, customer count, pricing or target for RG Pay, so it cannot be sized against ₹2,786 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "RateGain Launches RG Pay, Expanding Embedded Payments Across the Global Travel and Hospitality Ecosystem"
+     },
+     {
+      "doc": "P2",
+      "quote": "Issue and accept VCCs in 25+ currencies with automated reconciliation, split settlements and payouts"
+     }
+    ],
+    "watch": "RG Pay was dropped from the latest presentation and has no reported revenue, so it is unproven whether it is gaining traction."
+   },
+   {
+    "name": "Agentic AI products (Agentic ARI, RateIQ, UNO VIVA voice agent, AI Concierge)",
+    "kind": "technology",
+    "what": "RateGain is adding AI agents across its products. These include: Agentic ARI, an engine that decides on its own which rate and availability updates to send to distribution channels first; RateIQ, which finds revenue leakage across a hotel's distribution channels; UNO VIVA, a voice agent that takes reservations; and an AI Concierge, which Sojern is rolling out with Red Roof. These are AI upgrades of the existing DaaS, Distribution and MarTech products, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Agentic ARI launched 2026-03-06; AI Concierge expansion with Red Roof announced 2026-01-27; UNO VIVA Europe partnership 2026-01-08",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The only figure stated is a claimed '30 - 40% optimization in ARI Traffic' for Agentic ARI. There is no revenue figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These features sit inside existing segments. Distribution, where Agentic ARI and RateIQ belong, is 6.6% of sales and grew only 2.2% in H1 FY2027. No separate revenue is given.",
+    "earnings_effect": "not stated; the CFO says Q2 results give confidence 'to accelerate investments in product innovation, AI and market expansion'",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "RateGain Launches Agentic ARI to Make UNO the Industry’s First CRS Built on Intelligent ARI Logic"
+     },
+     {
+      "doc": "P1",
+      "quote": "RateIQ = Revenue Recovery Intelligence Layer"
+     }
+    ],
+    "watch": "Distribution growth slowed to 2.2% and DaaS growth to 13.9% (from 22.7% in Q1), so these AI launches have not yet shown up as faster growth."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-27",
+    "what": "Four-year extension of the airline pricing-intelligence partnership",
+    "customer": "Singapore Airlines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F007",
+    "quote": "Singapore Airlines Extends Long-Standing Partnership with RateGain for Four More Years"
+   },
+   {
+    "date": "2026-10-07",
+    "what": "Competitive pricing intelligence for an airline",
+    "customer": "Vietnam Airlines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F082",
+    "quote": "RateGain Partners with Vietnam Airlines to Strengthen Competitive Pricing Intelligence"
+   },
+   {
+    "date": "2026-11-12",
+    "what": "Pricing intelligence across the airline's international network",
+    "customer": "Uzbekistan Airways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F087",
+    "quote": "Uzbekistan Airways Selects RateGain to Strengthen Pricing Agility Across Its Expanding International Network"
+   },
+   {
+    "date": "2026-07-07",
+    "what": "Competitive pricing intelligence across the airline's global network",
+    "customer": "Philippine Airlines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F058",
+    "quote": "Philippine Airlines Partners with RateGain to Strengthen Competitive Pricing Intelligence Across Its Global Network"
+   },
+   {
+    "date": "2026-01-27",
+    "what": "Expanded Sojern relationship with an AI Concierge rollout",
+    "customer": "Red Roof",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "RateGain Announces Sojern and Red Roof’s Expanded Relationship with AI Concierge Rollout"
+   },
+   {
+    "date": null,
+    "what": "Sojern commission-based marketing for a portfolio of hotels",
+    "customer": "La Quinta Inn",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Sojern expanded relationship with La Quinta Inn on Property Commission for a portfolio of Properties"
+   },
+   {
+    "date": "2026-04-09",
+    "what": "Direct GDS connectivity through the UNO platform",
+    "customer": "Hotelogix",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "RateGain’s UNO Platform Powers Direct GDS Connectivity for Hotelogix Worldwide"
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Airline pricing intelligence in Asian markets",
+    "customer": "Tigerair Taiwan",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F003",
+    "quote": "Tigerair Taiwan Partners with RateGain to Strengthen Pricing Intelligence Across Key Asian Markets"
+   },
+   {
+    "date": "2026-04-17",
+    "what": "AI-led airline pricing capabilities",
+    "customer": "MIAT Mongolian Airlines",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "MIAT Mongolian Airlines Strengthens Pricing Agility with AI-Led Capabilities from RateGain"
+   },
+   {
+    "date": "2026-11-17",
+    "what": "Car-rental pricing intelligence",
+    "customer": "Quicklease Car Rental",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F088",
+    "quote": "Quicklease Car Rental Partners with RateGain to Strengthen Competitive Pricing Intelligence Across Its Fleet"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-16",
+    "kind": "technology_tie_up",
+    "with": "Duetto",
+    "what": "Integration for autonomous, real-time hotel revenue optimisation",
+    "opens": "Links RateGain's rate data to a revenue-management system for automated pricing",
+    "value_cr": null,
+    "doc": "F054",
+    "quote": "RateGain and Duetto Partner to Power Autonomous, Real-Time Revenue Optimization for Hotels Worldwide"
+   },
+   {
+    "date": "2026-06-09",
+    "kind": "partnership",
+    "with": "ZentrumHub",
+    "what": "Strategic connectivity partnership",
+    "opens": "Another hotel distribution channel",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "RateGain and ZentrumHub Announce Strategic Connectivity Partnership to Simplify Hotel Distribution"
+   },
+   {
+    "date": "2026-06-18",
+    "kind": "partnership",
+    "with": "Cinko",
+    "what": "Demand partner for last-minute bookings",
+    "opens": "A last-minute booking demand channel for hotels",
+    "value_cr": null,
+    "doc": "F055",
+    "quote": "RateGain Signs Cinko as a Demand Partner to Help Hotels Capture Last-Minute Booking Demand"
+   },
+   {
+    "date": "2026-03-12",
+    "kind": "technology_tie_up",
+    "with": "Juspay",
+    "what": "Technology partner powering RG Pay",
+    "opens": "Payments infrastructure for the new RG Pay product",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "RateGain and Juspay Partner to Power ‘RG Pay,’ a High-Performance Financial Technology Platform for the Global Travel and Hospitality Industry"
+   },
+   {
+    "date": "2026-04-02",
+    "kind": "partnership",
+    "with": "Razorpay",
+    "what": "Platinum partner for RG Pay",
+    "opens": "Checkout capability for RG Pay",
+    "value_cr": null,
+    "doc": "F037",
+    "quote": "RateGain Partners with Razorpay as Platinum Partner for RG Pay to Power High-Conversion Checkout Experiences for Global Travel Brands"
+   },
+   {
+    "date": "2026-03-26",
+    "kind": "partnership",
+    "with": "Cashfree Payments",
+    "what": "Platinum partner for RG Pay",
+    "opens": "Local payment acceptance for global travel brands",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "RateGain Partners with Cashfree Payments as Platinum Partner for RG Pay to Enable Local Payment Acceptance for Global Travel Brands"
+   },
+   {
+    "date": "2026-04-21",
+    "kind": "partnership",
+    "with": "Easebuzz",
+    "what": "Gold partner for RG Pay",
+    "opens": "Payment capabilities in India",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "RateGain Partners with Easebuzz as a Gold Partner for RG Pay to Strengthen Payment Capabilities in India"
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "partnership",
+    "with": "BoxPay",
+    "what": "Payments and reconciliation through RG Pay",
+    "opens": "Reconciliation features for RG Pay",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "RateGain and BoxPay Partner to Simplify Travel and Hospitality Payments and Reconciliation through RG Pay"
+   },
+   {
+    "date": "2026-01-08",
+    "kind": "partnership",
+    "with": "Aztech Digital",
+    "what": "Exclusive partnership for the UNO VIVA voice agent",
+    "opens": "European expansion of the AI voice agent",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "RateGain Announces Exclusive Partnership with Aztech Digital to Accelerate UNO VIVA’s Expansion Across Europe"
+   },
+   {
+    "date": "2026-02-20",
+    "kind": "technology_tie_up",
+    "with": "Stripe",
+    "what": "Stripe integrated into the UNO Booking Engine",
+    "opens": "Global direct-booking payments for hotels",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "RateGain’s UNO Booking Engine Integrates Stripe to Strengthen Direct Booking Payments for Hotels Globally"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Travellers are quickly adopting AI to plan trips, which increases demand for AI-based travel-intent data and marketing.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "75% of travelers intend to use AI to plan future trips"
+   },
+   {
+    "condition": "Many hotels use AI but few see results, which leaves room to sell measurable AI products.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F073",
+    "quote": "More Than 50% of Hotels Use AI, but Under 10% See Real Impact, Finds State of Distribution 2026 Report from RateGain, NYU SPS and HEDNA"
+   },
+   {
+    "condition": "AI search could cut hotel websites out of the booking journey, a risk to the direct-booking products and marketing the company sells.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F051",
+    "quote": "RateGain Launches The APMEA Direct Booking Friction Report 2026; Warns AI Search Could Push Hotel Websites Out of the Booking Journey"
+   },
+   {
+    "condition": "Travel revenue is being carried by higher prices while volume growth slows.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "A flat headline masks divergence, as higher prices carry revenue while volume growth slows"
+   },
+   {
+    "condition": "Conflict hit travel in the Middle East and Africa.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Middle East & Africa index fell from 100 in June to 94 in July amid renewed conflict"
+   }
+  ],
+  "summary": "The big new thing at RateGain is the 2025 Sojern acquisition. With all MarTech merged under Sojern, it already makes up 80.2% of H1 FY2027 revenue and grew 319.8%, lifting trailing sales to ₹2,786 crore from ₹1,108 crore. It has raised adjusted EBITDA margin (23.7% against 18.2%). It has also lowered gross margin (68.5%) and brought heavy amortisation, interest and a deferred deal consideration that runs to Q3 FY29, so reported PAT margin fell to about 11%. The company is now refinancing part of the deal debt with an HDFC loan of up to ₹340 crore. The other new items are smaller and unsized: RG Pay, an embedded-payments product launched in March 2026 with several payment partners, and a set of agentic AI features (Agentic ARI, RateIQ, UNO VIVA, AI Concierge) that upgrade existing products. The company states no order book; the slides show a ₹660 crore pipeline. Still unproven: organic growth once Sojern is in the base, given that Q2 revenue fell 5% from Q1 and Distribution grew only 2.2%; and whether RG Pay produces any revenue. Note that the five 'transcript' documents contain only cover letters, not the call discussions.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,926 @@
+{
+ "symbol": "CARYSIL",
+ "stamp": "0ac08b53bc99afe5390930fb6dd01494",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:35",
+ "usage": {
+  "input": 119113,
+  "output": 17820,
+  "seconds": 143
+ },
+ "cost_usd": 0.8328519999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 995.0,
+   "sales_prev_ttm_cr": 875.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 276.0,
+   "sales_growth_latest_quarter": 0.14522821576763478,
+   "opm_pct": 19.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1016
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853472",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744519",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643289",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532796",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448591",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846118",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106735923",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — CARYSIL LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434683",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Updates'.",
+    "doc_id": "106448707",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463207",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — CARYSIL LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519401",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106550540",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556819",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 20, 2026.",
+    "doc_id": "106562350",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106562408",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106562444",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562447",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106562482",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575753",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mrs. Sonal Ambani as Non- Executive Independent Director of the company w.e.f. March 31, 2026 due to Completion of her Second Term.",
+    "doc_id": "106576105",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106594382",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — CARYSIL LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631358",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633677",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106651258",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Sale or disposal — voluntary dissolution of a Company",
+    "doc_id": "106658625",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667934",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106688838",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — CARYSIL LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734416",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Management — change in designation of Senior Management Personnel",
+    "doc_id": "106734472",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — General Update.",
+    "doc_id": "106748003",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'BRSR'.",
+    "doc_id": "106756276",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — CARYSIL LIMITED has informed the Exchange that Pursuant to Regulation 36(1)(b) of the SEBI Listing Regulations, the Company has sent a letter providing a web-link of the Integrated Annual Report 2025-26.",
+    "doc_id": "106756345",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756408",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Appointment — Appointment of Mr. Sumit Kumar as Chief Technology Officer (CTO) of the company w.e.f. September 03, 2026.",
+    "doc_id": "106767499",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786299",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 22, 2026.",
+    "doc_id": "106787420",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Appointment — Appointment of Mr. Prayasvin B. Patel as Additional Independent Director of the company w.e.f. September 22, 2026.",
+    "doc_id": "106787435",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — AGM Presentation",
+    "doc_id": "106787946",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Press Release\".",
+    "doc_id": "106811219",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — CARYSIL LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844044",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation — Resignation of Mr. Anand Kumar Sharma as Executive Director and Group CFO of the company w.e.f. November 17, 2026.",
+    "doc_id": "106844075",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026.",
+    "doc_id": "106844091",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106844409",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Resignation — Resignation of Mr. Anand Kumar Sharma as Executive Director and Group CFO of the company w.e.f. November 17, 2026.",
+    "doc_id": "106863274",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106863325",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Agreements — Agreement",
+    "doc_id": "106869716",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106873217",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875224",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106883516",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Carysil makes kitchen sinks in Bhavnagar, Gujarat, and sells them mostly abroad. Exports were 81% of FY26 sales. The main product is quartz (granite composite) sinks, which were about 54% of revenue in Q2 FY27. Quartz and stainless-steel sinks together were 65% of revenue. Kitchen appliances and faucets are smaller. Surfaces (worktop fabrication through its UK subsidiary Carysil Surfaces and US subsidiary United Granite) were about 25-26% of FY26 sales. Large customers include IKEA, Lowe's, Home Depot, Karran, Grohe, Kohler and Hafele. India contributed 21% of revenue in H1 FY27.",
+  "new": [
+   {
+    "name": "Quartz sink capacity expansion to 1.25 million units",
+    "kind": "capacity",
+    "what": "The company is raising quartz sink capacity by 25%, from 1.0 million to 1.25 million units a year. It says the expansion follows advanced talks with the largest US home-improvement chains, which want exclusive models. The existing plant ran at 92% utilisation in Q2 FY27 and briefly above 100% in one month. Infrastructure is being built for 500,000 sinks, with the first 250,000 being equipped now.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced 20 April 2026 (an earlier plan for 1.1 million was dated October 2025); completion targeted by end of FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 54,
+     "growth_pct": 10,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Long term 1.5 million granite sinks; a further 250,000 can be added in about four months if orders come",
+     "market": "USD 3.8 bn expected global quartz sink market by CY2034 (CAGR 6.2%)"
+    },
+    "numbers_note": "The 54% share and 10% volume growth are for Q2 FY27 quartz sinks as a whole (T1), not for the new capacity. The Q2 FY26 call (T2) gave quartz capex as Rs 40-50 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Capacity rises 25% on a product line that is about 54% of sales. At full use that is roughly 13% more company sales at today's prices.",
+    "earnings_effect": "Not stated specifically. Management expects operating leverage and keeps 18-20% EBITDA margin guidance, saying it tracks the upper end.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "the Company now proposes to enhance its annual installed manufacturing capacity of quartz kitchen sinks from existing 1 Million p.a. to 1.25 Million p.a."
+     },
+     {
+      "doc": "F014",
+      "quote": "The estimated total investment for this project estimated to be ~₹50 crores, and the project is targeted to be completed by end of FY 2026–27."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our granite sink plant is running at a 92% utilization, stainless steel plant running at a 91% capacity utilization in quarter 2 FY27, which is close to optimum level."
+     }
+    ],
+    "watch": "The timeline has already slipped from Q1 FY27 to Q4 FY27, and filling the plant depends on US retail deals that are not yet signed."
+   },
+   {
+    "name": "Stainless-steel sink expansion and OEM supply to global brands",
+    "kind": "capacity",
+    "what": "Stainless-steel sink capacity rose from 180,000 to 250,000 units on 21 May 2026. Another 150,000 units are due by March 2027 on newly acquired adjacent land. Growth is driven by OEM supply to Kohler, Hafele and Grohe, and by premium handmade sinks. Management also expects first US stainless-steel orders by end of this year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "OEM supplies started in FY26; the 70,000-unit addition began 21 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 11,
+     "growth_pct": 8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "Total capacity of about 400,000 units after the next 150,000; long term 0.5 million",
+     "market": "USD 3.7 bn expected global stainless-steel sink market by CY2030 (CAGR 5.7%)"
+    },
+    "numbers_note": "The 11% share is the FY26 revenue contribution (P1). The 8% is Q2 FY27 volume growth (T1). The Rs 20 crore capex is the FY27 figure from T2.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The line is about 11% of sales today. Capacity rises from 250,000 to about 400,000 units, about 60% more. At full use that would put it near 17-18% of today's sales.",
+    "earnings_effect": "Management says it has good operating and gross margins for both sink lines. No separate figure is given.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "has successfully commenced commercial production of additional 70,000 Steel Sinks p.a with effect from May 21, 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "Stainless steel, 70,000 is already added now. The another 150,000 will be added in March 2027."
+     },
+     {
+      "doc": "T2",
+      "quote": "breakthrough with large OEM customers like Kohler and so Kohler, for example, has almost doubled their volumes with us."
+     }
+    ],
+    "watch": "Volume growth slowed from 16% in Q1 to 8% in Q2, and management only says 'quarter-on-quarter we'll be able to maintain the sales'."
+   },
+   {
+    "name": "In-house manufacturing of built-in kitchen appliances",
+    "kind": "capacity",
+    "what": "Carysil used to buy most of its appliances from outside suppliers. It began pilot assembly of hoods and chimneys (50,000 units) and is building a new plant for hobs, ovens, microwaves and food-waste disposers. That plant will double capacity to 100,000 units by end FY27. The change is pushed by India's BIS rules, which will stop appliance imports after March 2027. Management says 70-80% of appliances are now made in-house.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phase 1 assembly of hoods began in FY26; Phase 2 is due by end FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 20,
+     "target": "Revenue of 5x to 6x the capex; 80-85% utilisation next year",
+     "market": "USD 393.9 bn expected global built-in appliances market by CY2031 (CAGR 4.0%)"
+    },
+    "numbers_note": "The 12% is the FY26 share of 'Kitchen Appliances & Others', which also includes faucets. The Rs 20 crore capex (T2) covers faucets and appliances together. Other figures given were Rs 25 crore (T5) and Rs 30-40 crore of infrastructure (T3). The appliance segment grew only about 1% in Q2 FY27.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Rs 20 crore of combined capex at 5-6x turnover gives about Rs 100-120 crore of revenue. That is roughly 10-12% of the Rs 995 crore trailing sales, shared between appliances and faucets.",
+    "earnings_effect": "Management expects hoods and faucets to carry the best margins, with gross margins of 50-60%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So most of our, appliances now, the total almost 70% to 80% of the appliances are manufactured by us in-house."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the turnover will be 5x to 6x of the capex what we are doing."
+     },
+     {
+      "doc": "T3",
+      "quote": "So I think on the kitchen hoods and the faucets, I think moving forward, is going to have the best margins. Approximately it's going at about 50% to 60% gross margins"
+     }
+    ],
+    "watch": "The first year of in-house assembly caused supply-chain problems, a key premium launch slipped past Diwali, and segment growth was flat in Q2."
+   },
+   {
+    "name": "Faucet manufacturing, including RO drinking-water faucets",
+    "kind": "product",
+    "what": "Carysil now makes stainless-steel and brass kitchen faucets in-house and is doubling capacity from 50,000 to 100,000 units by end FY27. It launched an RO drinking-water faucet using technology from its UK acquisition (The Tap Factory); the first imported consignment sold out. Sales are about 95-97% domestic so far. Exports wait on certification and a possible technical collaboration.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Faucet manufacturing began in FY26; the RO faucet launched in India in FY26/FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 33.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capacity of 100,000 units p.a. by end FY27",
+     "market": "USD 59.3 bn expected global faucet market by CY2034 (CAGR 6.4%)"
+    },
+    "numbers_note": "The 33.4% is Q1 FY27 volume growth as stated in management's opening remarks. Capex is shared with appliances (Rs 20 crore combined). T4 said export orders had started, but T2 later said faucet exports have not begun.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "100,000 faucets at the stated Rs 8,000-9,000 per faucet (T4) gives about Rs 80-90 crore, or about 8-9% of the Rs 995 crore trailing sales.",
+    "earnings_effect": "Management expects faucets to be among the best-margin products, at 50-60% gross margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Faucets continue to be remain a strong traction with volume growing at 33.4%, making one of the Carysil fastest growing categories."
+     },
+     {
+      "doc": "T2",
+      "quote": "we acquired this company primarily to get the technology of the RO water system."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have still not started our acquired faucet for export market."
+     }
+    ],
+    "watch": "Export volumes depend on passing UK, EU and US water certifications that are still pending."
+   },
+   {
+    "name": "India domestic push: B2B builder vertical, e-commerce and brand",
+    "kind": "geography",
+    "what": "India, historically a small part of an export-led business, is now management's stated growth engine. The company created a dedicated B2B vertical for builders and architects, which did not exist before. It also started selling on Amazon and Flipkart, is restructuring the sales team with PwC's help, and signed actor Bobby Deol as brand ambassador. Domestic sales grew 30% in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26 (B2B vertical and e-commerce); Bobby Deol signed October 2026",
+    "numbers": {
+     "revenue_cr": 175,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 21,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR500 crores domestic revenue over the next three years",
+     "market": null
+    },
+    "numbers_note": "The Rs 175 crore FY26 figure was stated by an analyst on the call (T3) and not disputed. The 21% share and 30% growth are for H1 FY27 (T1). The target horizon changed from 'within 5 years' (T3, May 2026) to 'over the next three years' (T1, Nov 2026).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "A Rs 500 crore target is about 50% of the Rs 995 crore trailing sales. It would still be about a third of sales if the whole company grew 15% a year.",
+    "earnings_effect": "India's net margin is below exports because of launch-phase marketing and hiring. Management plans about 5% of sales on advertising, funded by removing a 5% distributor discount so margins are not hurt; e-commerce sales are expected to triple this year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We remain on track to achieve our INR500 crores domestic revenue over the next three years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So our business grew by 30% in the first half, and India contributed 21% of our revenue versus 19% last year."
+     },
+     {
+      "doc": "T3",
+      "quote": "So on the net profit side, because of the higher marketing costs, we had a launch phase, and we are recruiting new teams on a net level, it is lower than export."
+     }
+    ],
+    "watch": "Reaching the target needs roughly 40% annual growth with a new sales structure that management admits it does not yet have strong controls over."
+   },
+   {
+    "name": "US big-box retail and online customers (Karran/Lowe's, Home Depot, Amazon)",
+    "kind": "customer_class",
+    "what": "Carysil has moved from OEM and IKEA supply into US home-improvement chains. Steps so far:",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Karran contract in 2025; Home Depot extended and first Amazon US order in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Karran: 150,000 quartz sinks annually",
+     "market": null
+    },
+    "numbers_note": "The Lowe's display contribution was stated as USD 5-6 million and is not converted here. No US revenue figure in rupees is stated.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Karran's 150,000 sinks a year is about 19% of FY26 quartz volume (782,000 units). Quartz is about 51% of sales, so Karran alone is roughly 10% of sales. Home Depot and Amazon are not sized.",
+    "earnings_effect": "Tariff-period discounts of 15-20% on US business were about 90% rolled back by June 2026, which management says will expand margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Entered into long term agreement with Karran USA to supply 150,000 quartz sinks annually."
+     },
+     {
+      "doc": "T2",
+      "quote": "We would also like to announce that we have extended our partnership with Home Depot US and Canada."
+     },
+     {
+      "doc": "T1",
+      "quote": "We received the first order from Amazon US"
+     }
+    ],
+    "watch": "US demand depends on tariffs and on the retail deals management describes as 'on the edge' converting into orders."
+   },
+   {
+    "name": "Nanotechnology-based premium sinks",
+    "kind": "technology",
+    "what": "Carysil is preparing a global launch in 2027 of a new sink with a silk-smooth finish made using nanotechnology and additives other than quartz. Launch is planned at the KBIS show in Las Vegas in February, starting with Europe and the US. Management says this segment is about 25% of competitors' global revenue and carries about 20% more value addition than current granite sinks.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Launch planned for February 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About 25% of the global luxury kitchen sink business, per management"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or capacity is given for the new sinks.",
+    "earnings_effect": "Value addition is about 20% more than current granite sinks, which implies a higher-margin product.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are preparing global launch of our nanotechnology-based sinks in 2027, starting with Europe and US."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, the value addition is approximately 20% more than the current Granite sinks."
+     }
+    ],
+    "watch": "Nothing has been sold yet, and customer acceptance against established European luxury brands is untested."
+   },
+   {
+    "name": "Surfaces fabrication in India (CNC worktops)",
+    "kind": "business_line",
+    "what": "Carysil already fabricates worktops in the UK and US. It is now setting up what it calls India's first fully CNC-automated worktop fabrication process, to sell worktops alongside sinks in modular kitchens. The facility is targeted for March 2027, and a prototype was shown at its April 2026 expo.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plans discussed since November 2025; facility due by March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects 'a very significant amount of business' to India over the next five years",
+     "market": "US about USD 60 billion, UK about GBP 10 billion, world about USD 100 billion (no India figure)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or capacity is given for the India surfaces business.",
+    "earnings_effect": "Not stated for India. US surfaces gross margin rose from 35% to about 50% after a shift to exotic stones.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, we have already on track. I think the fabrication should be ready by FY27, March '27."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, I have been always very confident about it and hence we will be the first company in India to come with a whole CNC automated fabrication process."
+     }
+    ],
+    "watch": "The existing surfaces business is shrinking in the UK (Carysil Surfaces revenue down from GBP 7.0m to 5.8m in H1), and India demand for this service is unproven."
+   },
+   {
+    "name": "Carysil Blue D2C bathroom brand",
+    "kind": "product",
+    "what": "Carysil launched a direct-to-consumer bathroom brand, Carysil Blue, with its first store in India. It is filling gaps in colours and SKUs and plans at least 10 brand stores by March.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First store open by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least our first 10 brand Carysil Blue brand stores in India",
+     "market": "USD 195.4 bn expected global bathroom surfaces market by CY2034 (CAGR 3.9%)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. Ten stores against Rs 995 crore of sales is small.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Carysil Blue is, we have started with, with our, with our first store."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think we will be doing at least about by end of this calendar year or by latest March, at least our first 10 brand Carysil Blue brand stores in India."
+     }
+    ],
+    "watch": "The brand was not mentioned on the latest call, so progress is unknown."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Long-term contract to supply 150,000 quartz sinks a year",
+    "customer": "Karran USA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Entered into long term agreement with Karran USA to supply 150,000 quartz sinks annually."
+   },
+   {
+    "date": "2026-11-24",
+    "what": "Framework supply agreement for 11 SKUs of quartz and stainless-steel sinks for the EU and Switzerland",
+    "customer": "Unnamed Germany-based specialist retailer of bathroom, kitchen and lighting products",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F039",
+    "quote": "The customer has the potential to be among the Company's top ten customers in the medium term and top five in the long term."
+   },
+   {
+    "date": null,
+    "what": "Supply deal of about 25,000-30,000 sinks a year; first orders received, to be dispatched next month",
+    "customer": "Hafele Australia and New Zealand",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "I think the deal was about anywhere around 25,000 to 30,000 sinks a year."
+   },
+   {
+    "date": null,
+    "what": "Lowe's plans to double Carysil SKUs in its stores in 2026",
+    "customer": "Lowe's",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "The Lowe's is planning to double the SKUs at their stores in this 2026."
+   },
+   {
+    "date": null,
+    "what": "Partnership extended to the US and Canada",
+    "customer": "Home Depot",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We would also like to announce that we have extended our partnership with Home Depot US and Canada."
+   },
+   {
+    "date": null,
+    "what": "OEM stainless-steel sink volumes almost doubled",
+    "customer": "Kohler",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "breakthrough with large OEM customers like Kohler and so Kohler, for example, has almost doubled their volumes with us."
+   },
+   {
+    "date": null,
+    "what": "New OEM customer in Italy; first orders received",
+    "customer": "Smeg",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In Italy, for example, we just got a new OEM customer, which is probably the number one luxury brand in the appliances. It's called Smeg."
+   },
+   {
+    "date": null,
+    "what": "First order from Amazon USA for granite sinks",
+    "customer": "Amazon USA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We received the first order from Amazon US"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-24",
+    "kind": "partnership",
+    "with": "Unnamed Germany-based specialist retailer",
+    "what": "Long-term framework agreement to supply quartz and stainless-steel sinks on DAP basis, to be sold under a leading international premium brand",
+    "opens": "A large new European retail customer for both sink types",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "The customer has the potential to be among the Company's top ten customers in the medium term and top five in the long term."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hafele Australia and New Zealand",
+    "what": "Collaborative supply agreement",
+    "opens": "Retail presence in Australia and New Zealand, later extended to Thailand and Indonesia",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have also entered into a collaborative agreement with Hafele Australia and New Zealand one of the biggest chain retail in Australia."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Home Depot",
+    "what": "Extension of the partnership",
+    "opens": "Wider US and Canada big-box retail distribution",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We would also like to announce that we have extended our partnership with Home Depot US and Canada."
+   },
+   {
+    "date": "2026-10-08",
+    "kind": "partnership",
+    "with": "Bobby Deol (via Uniworld Being Talented LLP)",
+    "what": "Celebrity endorsement agreement for FY27 and FY28",
+    "opens": "Mass-market brand building in India for the Rs 500 crore domestic target",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "has entered into a Celebrity Endorsement Agreement with renowned actor and celebrated public figure, Vijay Singh Deol (A.K.A BOBBY DEOL), as Brand Endorser of the Company."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "US tariff on Indian goods cut from 50% to 18%; Carysil is rolling back the discounts it gave US customers",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "We are happy to understand that the bilateral trade tariff between India and the US agreed for the tariff at 18% from the base of 50%."
+   },
+   {
+    "condition": "Higher raw material (MMA) and sea freight costs cut Q2 FY27 consolidated EBITDA margin to 19.4%, an impact of about 1.5-2%; a 5% price increase was taken",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "This margin decrease is on account of higher raw material cost and sea freight."
+   },
+   {
+    "condition": "BIS rules in India stop appliance imports after March 2027, pushing OEMs toward local manufacturing",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "It also plans to witness a growing interest of OEM, large global OEM players increasing domestic manufacturing opportunities arising out of BIS related regulation in India."
+   },
+   {
+    "condition": "European competitors are weakening and Far East freight costs are high, shifting sourcing enquiries to Carysil",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have heard that one of the Italian companies has shut or will be closing down."
+   },
+   {
+    "condition": "Weak UK new-kitchen demand is shrinking the UK surfaces business",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So anyway, UK is right now very soft and that's why you would have seen the Surfaces"
+   }
+  ],
+  "summary": "Most of what is new at Carysil is more of its core sink business. Quartz sink capacity is rising 25% to 1.25 million units (about Rs 50 crore, due March 2027), stainless-steel capacity is going from 250,000 to about 400,000 units, and new US big-box and online customers (Karran for Lowe's, Home Depot, Amazon) plus a large German retailer framework deal should help fill them. Together the two sink expansions could add roughly a quarter to today's Rs 995 crore of trailing sales at full use. The genuinely adjacent moves are in-house appliances and faucets, which management says will turn over 5-6x a combined Rs 20 crore capex (about 10-12% of sales) at 50-60% gross margins; the India push targets Rs 500 crore in three years, against about Rs 175 crore in FY26. Earlier-stage ideas are nanotechnology sinks launching in February 2027, CNC worktop fabrication in India by March 2027 and the Carysil Blue bathroom brand, none of which have figures. Earnings should benefit from operating leverage, the US discount rollback and higher-margin new products, but Q2 FY27 margins fell to 19.4% on freight and raw material costs. India also earns lower margins during its marketing build-out. Still unproven: whether new US and European deals convert into orders, whether appliance growth (flat in Q2) recovers after the BIS-driven shift to local manufacturing, and whether the India target is reached under a new sales structure and a new CFO.",
+  "nothing_new_because": null
+ }
+}

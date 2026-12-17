@@ -1,0 +1,760 @@
+{
+ "symbol": "SAREGAMA",
+ "stamp": "8c7c2e64a9379d50f137103b0ff90ea6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:09:16",
+ "usage": {
+  "input": 138787,
+  "output": 16306,
+  "seconds": 132
+ },
+ "cost_usd": 0.8812679999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1125.0,
+   "sales_prev_ttm_cr": 1161.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 314.0,
+   "sales_growth_latest_quarter": 0.3652173913043477,
+   "opm_pct": 32.0,
+   "industry": "Media & Entertainment",
+   "broad_industry": "Entertainment",
+   "market_value_rank": 596
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856806",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737470",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633189",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528692",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106473958",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843772",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723540",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106450191",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on December 16, 2025 with respect to approval for acquisition of Bhansali Productions Private Limited by SAREGAMA.",
+    "doc_id": "106469372",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"\"Saregama and Bhansali Productions Announce Strategic Partnership.\"\".",
+    "doc_id": "106469378",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Acquisition — Acquisition of Bhansali Productions Private Limited by the Company.",
+    "doc_id": "106469380",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106473311",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106513309",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Saregama India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517469",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Revenue from operations stood at Rs. 2,604 Mn in Q3 FY 26, recording a QoQ growth of 13%; Music Licensing plus Artiste Management up by 23% QoQ and 29% YOY\".",
+    "doc_id": "106517481",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mr. Pankaj Chaturvedi as Chief Financial Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106528620",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Incorporation — Saregama India Limited has informed the Exchange Update on Incorporation of a Wholly Owned Subsidiary of the Company in Dubai Mainland.",
+    "doc_id": "106541350",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Updates — ' Intimation Of Appointment Of Nodal Officer Under IEPF (Accounting, Audit, Transfer And Refund) Rules, 2016'.",
+    "doc_id": "106568571",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release Q4 FY 26\".",
+    "doc_id": "106622221",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Board meeting held on May 14, 2026, - Considered, approved and took on record the Annual Audited Financial Results (Standalone and Consolidated) of the Company, for the quarter and year ended on 31st March, 2026.",
+    "doc_id": "106622233",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — General Updates with regards to Regulation 30(5) with regards to authorized KMPs for determining the materiality of any event or information to Stock Exchanges.",
+    "doc_id": "106622235",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Updated Insider Trading Prohibition Code, pursuant to the applicable provisions of the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106622240",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 24, 2026.",
+    "doc_id": "106672144",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106672146",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Appointment — Appointment of Mr Abhishek Kapoor as Chief Financial Officer of the company w.e.f. July 15, 2026.",
+    "doc_id": "106672149",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Appointment — Appointment of Mr. Kuldeep Kothari as Interim Chief Financial Officer (\"Interim CFO\") and Key Managerial Personnel of the company w.e.f. Jun 24, 2026.",
+    "doc_id": "106672153",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Appointment of Mr. Abhishek Kapoor as Chief Financial Officer (\"CFO\") and Key Managerial Personnel of the Company w.e.f 15th July, 2026 and Appointment of Mr. Kuldeep Kothari as Interim Chief Financial Officer (\"Interim CFO\") and Key Managerial Personnel of the Company w.e.f 24th June, 2026.",
+    "doc_id": "106672157",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106707074",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Corporate Presentation.",
+    "doc_id": "106709726",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Board meeting held on August 4, 2026, - Considered, approved and took on record the Unaudited Financial Results (Standalone and Consolidated) of the Company, for the quarter ended on 30th June, 2026.",
+    "doc_id": "106723470",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release Q1 FY 27\".",
+    "doc_id": "106723509",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Saregama India Limited has informed the Exchange, Pursuant to Regulation 30(5) of the SEBI Listing Regulations, the Board of Directors authorized Key Managerial Personnel of the Company to determine materiality of an event or information for the purpose of making disclosure to the stock exchange(s).",
+    "doc_id": "106723546",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — Press Release.",
+    "doc_id": "106738967",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Pursuant to the provisions of Regulation 36(1)(b) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015, we hereby inform you that the Company has sent a letter providing weblink for accessing the Notice of the 79th Annual General Meeting and the Integrated Annual Report for FY 2025-26 to those Members who have not registered their e-mail address with the Company/Registrar ",
+    "doc_id": "106754101",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — Business Responsibility and Sustainability Report of the Company for the financial year 2025-26, which also forms part of the Integrated Annual Report for the financial year 2025-26.",
+    "doc_id": "106754102",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Board meeting held on November 04, 2026, - Considered, approved and took on record the Unaudited Financial Results (Standalone and Consolidated) of the Company, for the quarter and half year ended on 30th September, 2026.",
+    "doc_id": "106843768",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release Q2 FY 27\".",
+    "doc_id": "106843778",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Other Restructuring — Saregama India Limited has informed the Exchange that the Board of Directors at its Meeting held today, i.e., Wednesday, 4th November, 2026, has considered and approved the closure of Saregama FZE, Dubai, a wholly owned subsidiary of the Company.",
+    "doc_id": "106843781",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Other Restructuring — Saregama India Limited has informed the Exchange that the Board of Directors at its Meeting held today, i.e., Wednesday, 4th November, 2026, has considered and approved Voluntary liquidation of Kolkata Metro Networks Limited, a wholly owned subsidiary of the Company.",
+    "doc_id": "106843784",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Saregama owns a catalogue of more than 180,000 songs. It licenses this music to streaming platforms, TV, radio and brands, manages artistes, and sells Carvaan music players and vinyl. It also runs live events and makes TV, digital-series and short-format video content. In FY26 music (licensing, artiste management and retail) was 83% of revenue, live events 6% and video 11%. By source, 67% came from platforms, 19% from brands and 14% directly from customers. In Q2 FY27, revenue was ₹314.3 crore: music ₹251.3 crore (licensing plus artiste management ₹230.2 crore, retail ₹21.1 crore), live events ₹44.7 crore and video ₹18.3 crore. Management guides the music vertical to 20–23% revenue CAGR over three to five years at a 60–65% EBITDA margin.",
+  "new": [
+   {
+    "name": "Strategic stake in Bhansali Productions with exclusive film-music rights",
+    "kind": "acquisition",
+    "what": "Saregama subscribed to compulsorily convertible preference shares (CCPS) in Bhansali Productions for ₹325 crore. Depending on Bhansali's performance over three years, these convert into a 28% to 49.9% stake. Bhansali Productions will sell all its future film music exclusively to Saregama under a pre-agreed formula, which secures a pipeline of marquee Hindi film music without competitive bidding. In return, Saregama is winding down its own film production.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved 16 December 2025; subscription completed 30 January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 325,
+     "capex_cr": null,
+     "target": "Saregama anticipates that around 30% of all its Hindi film music content is now going to be coming from this deal; the number can even go up to 40%.",
+     "market": null
+    },
+    "numbers_note": "₹325 crore is the initial investment, not capex. The valuation of Bhansali Productions is to be fixed between ₹650 crore and ₹1,590 crore after three years. A further payment of about ₹120 crore in September 2028 is possible in the best case. Bhansali Productions reported FY25 revenue of ₹304 crore and PAT of ₹45 crore. Saregama equity-accounts it as an associate: share of associates' profit was ₹4.0 crore in Q2 FY27 and a loss of ₹1.2 crore in Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Bhansali Productions is equity-accounted, so its revenue does not enter Saregama's sales. Its effect shows through cheaper film-music supply inside the music vertical and through the share of associate profit. No figure sizes that effect.",
+    "earnings_effect": "Management says the investment is expected to be EPS-accretive by FY27. It also expects music margins to improve in the short to medium run because the music is bought without bidding wars. The cost of Bhansali music is paid from the regular content budget.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "These CCPS converting into equity will result in anything between 28% to 49.9% stake for Saregama in Bhansali Productions."
+     },
+     {
+      "doc": "T5",
+      "quote": "The other very important part of this deal is that now Bhansali Productions will exclusively sell all its future film music to Saregama only, basis a pre-agreed formula."
+     },
+     {
+      "doc": "T1",
+      "quote": "Bhansali Productions is all geared up for its biggest release Love & War in quarter four and is actively working on the slate for financial year 28."
+     }
+    ],
+    "watch": "Film outcomes are hit-driven. The first big release, Love & War, has already been delayed and is now due in Q4 FY27, and the final stake and price depend on Bhansali's results."
+   },
+   {
+    "name": "Artiste management vertical",
+    "kind": "business_line",
+    "what": "Saregama makes artistes popular through its own music and video releases. It then earns a share of their fees from live shows, weddings, corporate events and brand endorsements. The roster grew from about 270 artistes in Q3 FY26 to 340 at the end of Q2 FY27, with more than 450 million followers combined. It now reports this vertical together with licensing and retail as 'music'.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Built over the last 3–4 years per the May 2026 call; described as the newest vertical under music.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No separate guidance; it is included in the music vertical's 20% to 23% CAGR guidance.",
+     "market": null
+    },
+    "numbers_note": "The company does not state artiste-management revenue separately in these documents. In Q2 FY27 an analyst cited segmental music (licensing plus retail) at about ₹200 crore against about ₹250 crore for all three music lines, which implies roughly ₹50 crore for artiste management; management did not dispute it. Analysts also cited about 17% of Q1 FY27 revenue, almost 100% H1 growth and an EBITDA margin of about 10%. These are analyst figures, not company statements.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "On the analyst-cited figures, artiste management is already about ₹50 crore a quarter, or roughly 16–17% of quarterly revenue of about ₹314 crore. Management says growth will temper but gives no separate target.",
+    "earnings_effect": "Lower margin than music licensing, though it needs little investment. Management says it is working to improve the margin by a few percent but gives no guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At the end of this quarter, we represent 340 artists with a combined follower base of more than 450 million on Instagram and YouTube."
+     },
+     {
+      "doc": "T2",
+      "quote": "Artiste Management is always a lower margin."
+     },
+     {
+      "doc": "T2",
+      "quote": "Artiste Management, the newest vertical under music, works by making the music-based artists popular through their content releases and then monetizing them via bookings for live events, weddings and brand endorsements from which Saregama earns a share."
+     }
+    ],
+    "watch": "Management itself says the rapid growth will temper. Margins are low, and the business depends on keeping artistes from leaving."
+   },
+   {
+    "name": "Multi-format live events built around owned IPs",
+    "kind": "business_line",
+    "what": "Live events has moved beyond one-off big tours to several formats: concerts, devotional shows (Krishna with Manoj Muntashir), stand-up comedy (HaHaKaar), the UN40 music festival and Carvaan Live sit-down concerts for older audiences. Saregama is deliberately shifting from artiste-led concerts towards IPs it owns. These IPs carry upfront losses but should give it pricing power over time.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Events business started about 2.5 years before February 2026. UN40 launched in Q4 FY26 and Carvaan Live from the start of FY27.",
+    "numbers": {
+     "revenue_cr": 44.7,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 14.2,
+     "growth_pct": 101,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In a steady state we want it to be a high single-digit margin percentage; UN40 expected to break even by FY28.",
+     "market": null
+    },
+    "numbers_note": "₹447 Mn is converted to ₹44.7 crore. The 14.2% share is ₹447 Mn of Q2 revenue of ₹3,143 Mn. FY26 live events revenue was ₹62 crore, and H1 FY27 was ₹61 crore. The business is lumpy: FY25 included a one-off Diljit Dosanjh India tour.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Live events was 6% of FY26 revenue. H1 FY27 live revenue of ₹60.7 crore was about 10.5% of H1 revenue of ₹577.9 crore. Management gives no revenue target and calls the business lumpy.",
+    "earnings_effect": "Low margin: the target is a high single-digit margin. New IP-based events are loss-making at first because launch costs are expensed, and the segment made a loss in Q2 FY27 despite higher revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Live Events Revenue at INR 447 Mn registered 101% YoY growth"
+     },
+     {
+      "doc": "T1",
+      "quote": "In all the IP-based concepts, in the initial run, there will be higher investments going in."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect this IP to break even by FY28."
+     }
+    ],
+    "watch": "Profitability is unproven, and own-IP formats are still losing money. Revenue swings with whether large tours happen; the company is not doing a Diljit tour this season."
+   },
+   {
+    "name": "Diaspora live tours (US) and a Dubai live-events entity",
+    "kind": "geography",
+    "what": "Saregama has increased its focus on the American market with diaspora tours, including Ilaiyaraaja's 11-city US tour in Q2 FY27 and an Arjan Dhillon tour. It also incorporated a wholly owned Dubai subsidiary for performing arts and music festivals. Separately, it approved the closure of another Dubai subsidiary, Saregama FZE.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY27 (US focus); Dubai subsidiary incorporated 20 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue is stated for overseas events; they sit inside live events revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no separate revenue or target for overseas events.",
+    "earnings_effect": "Not stated separately. Management describes diaspora audiences as willing to pay a premium.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This year, we are increasing our focus on the American market."
+     },
+     {
+      "doc": "T1",
+      "quote": "The other big highlight of this quarter was our Ilaiyaraaja's US tour across 11 cities serving 20,000 audience members."
+     },
+     {
+      "doc": "F010",
+      "quote": "has been duly incorporated in Dubai Mainland, United Arab Emirates (UAE)."
+     }
+    ],
+    "watch": "Overseas tours depend on a few artistes and carry cost and currency risk. No figures show whether they are profitable."
+   },
+   {
+    "name": "Centralised brand-partnerships vertical",
+    "kind": "business_line",
+    "what": "Saregama created a single team to sell to brands across music licensing, live-event sponsorships and short-format video, instead of each vertical selling separately. It did more than 20 brand deals in Q2 FY27, with Apple, Google, Cadbury, Tanishq and others. Brands were 19% of FY26 revenue by source.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Created around FY26; first described as new on the call before February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 19,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 19% is FY26 revenue by source (brands) across all segments. It overlaps with segment figures and is not a separate segment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Brands were already 19% of FY26 revenue, and management wants to grow brand and direct-to-customer revenue further. No growth rate is disclosed.",
+    "earnings_effect": "Described by management as a high-margin revenue stream.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "As mentioned last time, we have created a new vertical called brand partnerships in order to maximize revenue from the brands across the various businesses that we have, which is music, live events and short-format videos."
+     },
+     {
+      "doc": "T1",
+      "quote": "This quarter, we did over 20 brand deals with partners like Apple, Airbnb, Google, Cadbury, Tanishq, etcetera."
+     },
+     {
+      "doc": "T2",
+      "quote": "19% of revenue comes from brand tie-ups"
+     }
+    ],
+    "watch": "The company declines to give growth rates or values for brand revenue, so the gain from centralising sales cannot be verified."
+   },
+   {
+    "name": "Generative-AI content and process teams",
+    "kind": "technology",
+    "what": "Saregama set up two AI teams. One uses generative-AI tools to make new music videos for old catalogue songs (whose original videos it does not own) and podcasts built around its songs. The other uses AI to streamline company processes. It is also tracking unlicensed AI covers and wants to own the AI versions of its biggest songs.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Experiments from about Q2–Q3 FY26; dedicated teams set up by FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around 100 hours of podcast content in Q3 FY27; full impact over the next few quarters.",
+     "market": null
+    },
+    "numbers_note": "Management says the spending is too small to call out and is covered by the ₹300–350 crore content budget. An AI music video can cost as little as ₹70,000.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given; the monetisation model is still being tested.",
+    "earnings_effect": "Lower cost and faster time to market: video production fell from 10–15 days to under 3 days, and there have been marginal manpower savings so far.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We will be releasing around 100 hours of podcast content in Q3 using these tools."
+     },
+     {
+      "doc": "T2",
+      "quote": "The cost of a music video, if it is done through AI can be Rs. 70,000 also."
+     },
+     {
+      "doc": "T4",
+      "quote": "Something that used to take 10 to 12 days through the earlier possible tools or if we had to shoot used to take up to 15 days, including editing, can now easily be done in less than 3 days."
+     }
+    ],
+    "watch": "There is no revenue model yet. Whether AI podcasts and videos earn meaningful money is unproven."
+   },
+   {
+    "name": "Punjabi music push and multi-language Indian pop (I-Pop) deal",
+    "kind": "product",
+    "what": "Saregama is filling what it called its one weakness, Punjabi music. It is doing combined recorded-music and live-event deals with artistes such as Arjan Dhillon and released Nijjar's album. It also signed a multi-year deal with a partner for Indian pop content in Hindi, Tamil and Malayalam; the I-Pop Star albums produced several trending songs in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Planned in May 2026; first Punjabi releases and the I-Pop deal in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Spending sits inside the FY27 new-content budget of ₹300–350 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed for these language or genre lines; they feed music licensing.",
+    "earnings_effect": "Subject to the company's five-year payback rule for new content. No margin is stated separately.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And this year, we plan to go back and build that one weakness that we had, we want to fill in that gap, which is Punjabi Music."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have also entered into a multi-language multiyear deal with a partner for Indian pop content."
+     }
+    ],
+    "watch": "Management admits two earlier attempts at Punjabi music failed, and it calls that market very expensive."
+   },
+   {
+    "name": "Vinyl records and Carvaan app/community",
+    "kind": "product",
+    "what": "Within retail, Saregama is scaling premium vinyl for collectors and superfans and launched Carvaan 3.0. It is also testing a Carvaan app and Carvaan Club to build a community of older listeners linked to Carvaan hardware and Carvaan Live events. The app is not yet being promoted.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Vinyl being built up through FY26–FY27; the app is in test phase in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "More details on the app to be shared by the end of the year.",
+     "market": null
+    },
+    "numbers_note": "Total music retail (Carvaan plus vinyl) was ₹21.1 crore in Q2 FY27. Vinyl revenue is not stated separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All of retail is about ₹21 crore of ₹314 crore quarterly revenue (about 7%). Vinyl and the app are small parts of that, and no targets are given.",
+    "earnings_effect": "Retail is described as profitable. Nothing is being spent yet on promoting the app.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the Carvaan app for us is still in the test phase."
+     },
+     {
+      "doc": "P2",
+      "quote": "Capitalising on Vinyl Revival"
+     }
+    ],
+    "watch": "The app has no stated monetisation model, and vinyl volumes are small."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-30",
+    "kind": "acquisition",
+    "with": "Bhansali Productions Private Limited",
+    "what": "Subscription to 9,960 CCPS for ₹325 crore, converting into a 28%–49.9% stake, with an exclusive pre-agreed formula for all future film music.",
+    "opens": "A secured pipeline of marquee Hindi film music without bidding, and an exposure to film production through an associate instead of in-house production.",
+    "value_cr": 325,
+    "doc": "F006",
+    "quote": "has today i.e. 30th January, 2026 completed the acquisition of the securities by way of subscription to"
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "acquisition",
+    "with": "Finnet Media Private Limited (acquired by subsidiary Pocket Aces)",
+    "what": "Pocket Aces, a material subsidiary, acquired 100% of Finnet Media's equity from its promoters.",
+    "opens": "Not stated in the documents.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "completed the acquisition by purchase of the entire 100% equity stake held by the existing promoters in"
+   },
+   {
+    "date": "2026-07-22",
+    "kind": "acquisition",
+    "with": "Pocket Aces Pictures Private Limited (selling shareholders)",
+    "what": "Third-tranche purchase of about 4.82% for about ₹20.05 crore, raising the holding to 95.76%.",
+    "opens": "Fuller ownership of the Gen Z digital marketing and short-format arm that promotes Saregama's music and artistes.",
+    "value_cr": 20.05,
+    "doc": "F021",
+    "quote": "Post-Acquisition, the Shareholding of the Company in Pocket Aces has increased to 95.76 %."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Unnamed partner for Indian pop content",
+    "what": "Multi-language, multi-year deal for Indian pop content in Hindi, Tamil and Malayalam.",
+    "opens": "Non-film pop music supply (the I-Pop Star albums).",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have also entered into a multi-language multiyear deal with a partner for Indian pop content."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Arjan Dhillon (Punjabi artiste)",
+    "what": "Combined deal covering an album and a live tour.",
+    "opens": "Entry into Punjabi music, using combined recorded-music and live deals.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So it's a combined deal that we have done with Arjan."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Ex-promoters of Nav Haryanvi",
+    "what": "Strategic new-content partnership following the Nav Haryanvi catalogue acquisition.",
+    "opens": "A leadership position in Haryanvi music.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Our new content strategic partnership with the ex-promoters on Nav Haryanvi is going very strong."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Streaming revenue growth is shifting to paid subscriptions, which yield more per stream than free listening.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It's paid subscription that is growing much, much faster than the ad-based stuff."
+   },
+   {
+    "condition": "Platforms are pushing users to pay: Spotify is raising ad load on its free tier in India, and labels are agreeing to windowing that releases content to paid users first.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Spotify is backing this by making changes to its free tier in a market like India by increasing the ad load adjustments in order to drive conversion to paid."
+   },
+   {
+    "condition": "The drag from free streaming platforms shutting down (Wynk, Resso, Hungama, Gaana going paid) has passed out of the comparison base.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "It's over. There's no platform sitting out there now in our denominator."
+   },
+   {
+    "condition": "Generative AI produces cheap music and unlicensed AI covers of existing hits. Management sees the covers as the near-term risk, and AI as a long-run cost benefit.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "For a catalog owner, the bigger near-term issue is probably unlicensed AI covers and remakes of our songs and not AI songs competing with our new releases."
+   },
+   {
+    "condition": "Short-format apps (Reels, Shorts) still pay labels fixed annual fees instead of a share of advertising, which limits monetisation.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "These are still all fixed-fee deals."
+   }
+  ],
+  "summary": "Saregama is still mainly a music-catalogue company, but several adjacent businesses built around that catalogue are now visible in the numbers. Artiste management has become a sizeable part of the music vertical: analyst-cited figures put it at roughly ₹50 crore a quarter, or about 16–17% of revenue. Brands, sold through a new centralised team, supplied 19% of FY26 revenue. Live events has broadened into owned IPs (UN40, Carvaan Live, Krishna, HaHaKaar) and US diaspora tours, with revenue doubling to ₹44.7 crore in Q2 FY27 (about 14% of that quarter). The largest strategic step is the ₹325 crore stake in Bhansali Productions, which gives exclusive, non-bid access to marquee Hindi film music while Saregama winds down its own film production; it is equity-accounted, so it affects profits through music costs and associate income rather than sales. Smaller experiments are generative-AI videos and podcasts, a Punjabi and I-Pop content push, vinyl and a Carvaan app. The earnings effects pull in different directions: artiste management and live events carry low margins, and own-IP events are loss-making for now, while brands are described as high-margin and the Bhansali deal is expected to lower content costs and be EPS-accretive by FY27. Still unproven are the profitability of own-IP events, the delayed Bhansali film slate (Love & War due in Q4 FY27), and any revenue from AI initiatives.",
+  "nothing_new_because": null
+ }
+}

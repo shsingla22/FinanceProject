@@ -1,0 +1,788 @@
+{
+ "symbol": "NCC",
+ "stamp": "40f3cd49899d6cf4f0306b75f65213b5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:44",
+ "usage": {
+  "input": 128452,
+  "output": 13228,
+  "seconds": 107
+ },
+ "cost_usd": 0.7783680000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 22928.0,
+   "sales_prev_ttm_cr": 21198.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 6015.0,
+   "sales_growth_latest_quarter": 0.32401496808276464,
+   "opm_pct": 9.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 641
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854031",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736952",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631708",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106527783",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439802",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848694",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729478",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106454117",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106457706",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Addition of Person to Promoter Group of the Company'.",
+    "doc_id": "106460076",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Re-lodgement of Transfer requests of Physical Shares'.",
+    "doc_id": "106460078",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106470208",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106484108",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'Re-lodgement of Transfer requests of Physical Shares'.",
+    "doc_id": "106487612",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Updates — 'Sanction of the Scheme of Amalgamation between NCC Infrastructure Holdings Limited and NCC Limited by NCLT, Hyderabad'.",
+    "doc_id": "106514377",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Retirement — Retirement",
+    "doc_id": "106514704",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106514725",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — NCC Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521852",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Action(s) taken or orders passed — Order of Debarment issued by National Highways Authority of India",
+    "doc_id": "106539206",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — disclosure regarding ESG Rating by NSE Sustainability Ratings & Analytics Limited",
+    "doc_id": "106541303",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "General Updates — Update on Debarment Order by NHAI - Interim Relief granted by Delhi High Court",
+    "doc_id": "106541801",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — disclosure regarding ESG Rating by SES ESG Research Private Limited.",
+    "doc_id": "106545289",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Update on Debarment Order by NHAI - Interim Suspension by Telangana High Court",
+    "doc_id": "106546624",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106547431",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Resignation — Resignation of Mr Sisir K Mishra as Company Secretary & Compliance Officer of the company w.e.f. April 06, 2026.",
+    "doc_id": "106571999",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576057",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106606006",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — NCC Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106624881",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr A Karthik as Company Secretary & Compliance Officer of the company w.e.f. May 15, 2026.",
+    "doc_id": "106624897",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Sri Rajender Mohan Malla (DIN: 00136657) as Chairman of the company w.e.f. May 24, 2026.",
+    "doc_id": "106625017",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Sri A V N Raju (DIN: 00018965) as Executive Director of the company w.e.f. May 30, 2026.",
+    "doc_id": "106625035",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Smt. Kausalya Bhupathi Raju as Other of the company w.e.f. September 01, 2026.",
+    "doc_id": "106625176",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106650360",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106681628",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Communication to the Shareholders holding shares in Physical Form for furnishing/updating KYC details'.",
+    "doc_id": "106683201",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'Submission Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106712280",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106719430",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — NCC Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728951",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts during the Month of August 2026.",
+    "doc_id": "106762706",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — disclosure regarding ESG Rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106776170",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106797754",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106803086",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106811409",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'the demise of Padma Shri Dr. A V S Raju, Founder, Chairman Emeritus and Promoter of the Company.'",
+    "doc_id": "106816513",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106838304",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — NCC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847908",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Re-appointment of Sri A A V Ranga Raju as Managing Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106848183",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Re-appointment of Sri A G K Raju as Executive Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106848184",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Re-appointment of Sri J V Ranga Raju as Whole Time Director of the company w.e.f. April 01, 2027.",
+    "doc_id": "106848185",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106874378",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company '.",
+    "doc_id": "106875170",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106876696",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Change in Management — change in Management-Resignation of Senior Management Personnel",
+    "doc_id": "106876702",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NCC Ltd. is an Indian engineering, procurement and construction (EPC) contractor. It works across seven verticals: Buildings, Transportation, Water & Railways, Electrical (T&D), Mining, Irrigation and Others. About 95% of its order book comes from central and state governments, their agencies and PSUs. At 30 September 2026 the ₹80,167 crore order book was split Buildings 28%, Transportation 20%, Electrical T&D 15%, Mining 15%, Water & Railways 15% and Irrigation & others 7%. Core construction was 80% of FY26 group revenue. In Q2 FY27 the standalone company was 82% of revenue and subsidiaries 18%. The main subsidiaries are the Pachhwara coal-mining MDO (14% of group revenue in Q2 FY27), the Maharashtra smart-meter SPVs (6% of FY26 group revenue), the GMLR tunnel JV and NCC Urban real estate.",
+  "new": [
+   {
+    "name": "Smart metering (AMISP under RDSS, DBFOOT annuity model)",
+    "kind": "business_line",
+    "what": "NCC installs and will operate about 8 million smart electricity meters under three design-build-finance-own-operate-transfer contracts. Two are Maharashtra (MSEDCL) packages held through two 100% SPVs, and one is a Bihar (NBPDCL) contract executed by NCC itself. The two SPVs earned ₹1,254 crore in FY26 and ₹488 crore in H1 FY27. Installation was about 51-54% complete at September 2026. After installation the business moves to fixed per-meter payments over the concession, which gives NCC a recurring, annuity-type income it did not have before.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "SPV investment began by FY25 (₹70 crore invested up to March 2025); management calls it one of its 'new areas'.",
+    "numbers": {
+     "revenue_cr": 1254,
+     "revenue_period": "FY26 (two Maharashtra SPVs combined); ₹488 crore in H1 FY27; ₹253 crore in Q2 FY27",
+     "share_of_sales_pct": 6,
+     "growth_pct": null,
+     "order_book_cr": 520,
+     "order_value_cr": 8080,
+     "capex_cr": 469,
+     "target": "installation (capex phase) expected to be completed by March 2027; IRR of 18% on total capital",
+     "market": null
+    },
+    "numbers_note": "₹8,080 crore is the presentation's combined value of the three contracts, marked 'basis to be confirmed'. The Maharashtra packages are ₹6,791.59 crore including GST and Bihar is ₹1,648 crore. The ₹520 crore order book is the subsidiary (SPV) smart-meter backlog at September 2026. In March 2026 the standalone smart-meter order book was stated as ₹4,456 crore. NCC has invested ₹469 crore (equity and loans), and the SPVs have drawn ₹1,461 crore of project debt.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of ₹1,254 crore was 6% of group revenue, but installation is meant to end by March 2027. The remaining SPV backlog is only ₹520 crore. Management's O&M rule of about ₹1 crore a year per lakh meters, applied to ~8 million meters, gives roughly ₹80 crore a year, under 1% of ₹22,928 crore. The ₹4,456 crore standalone smart-meter order book (Bihar plus O&M) could keep it near 2-5% over the next three years.",
+    "earnings_effect": "The Maharashtra SPVs made PBT of ₹148 crore on ₹1,254 crore revenue in FY26 (about 12%) and ₹50 crore on ₹488 crore in H1 FY27. Management targets an 18% IRR on total capital. However, the business carries ₹1,461 crore of SPV project debt at 9.15%, which raises consolidated interest cost. O&M income will carry overheads.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "FY26 smart-meter revenue of ₹1,254 Cr was 6% of group revenue."
+     },
+     {
+      "doc": "T2",
+      "quote": "We were looking at IRR of 18%. And we expect that we will be maintaining that in the project."
+     },
+     {
+      "doc": "T2",
+      "quote": "But generally, what happens is that for every one lakh meters that we are coming into operation, we will be generating about INR 1 crore for the O&M."
+     }
+    ],
+    "watch": "Installation is only about half done against a March 2027 target, and the annuity phase depends on DISCOM payments over the concession while the SPVs carry ₹1,461 crore of debt."
+   },
+   {
+    "name": "TBM tunnelling (GMLR tunnel JV, Mumbai)",
+    "kind": "technology",
+    "what": "NCC has entered tunnelling with tunnel boring machines (TBMs) through a 51% JV on Mumbai's GMLR project. It bought a project-specific TBM for about ₹310-320 crore, which was capitalised and began work in September 2026. The JV's revenue rose from ₹129 crore in Q1 FY27 to ₹250 crore in Q2 FY27 as the tunnelling phase started.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "TBM bought in FY26; operations started in September 2026 (Q2 FY27).",
+    "numbers": {
+     "revenue_cr": 250,
+     "revenue_period": "Q2 FY27 (GMLR tunnel JV); ₹129 crore in Q1 FY27",
+     "share_of_sales_pct": 4,
+     "growth_pct": 94,
+     "order_book_cr": 2431,
+     "order_value_cr": 3000,
+     "capex_cr": 320,
+     "target": "about 5 years' time to execute",
+     "market": null
+    },
+    "numbers_note": "The share and growth figures are my arithmetic: ₹250 crore of ₹6,015 crore Q2 consolidated revenue, and Q1 to Q2 growth. ₹3,000 crore is NCC's stated part of a roughly ₹6,000 crore project. ₹2,431 crore is the subsidiary transportation order book at September 2026, which is mostly this JV. TBM capex was stated as about ₹310-320 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "NCC's ₹3,000 crore share over about 5 years is roughly ₹600 crore a year, about 2.6% of ₹22,928 crore sales. The Q2 run-rate of ₹250 crore a quarter would be about 4%.",
+    "earnings_effect": "Depreciation rises from Q3 FY27. The TBM is to be fully depreciated in about 3 years, which weighs on profit during execution. Management says depreciation should stay around 1.48% of revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already entered in new areas such as smart meters and tunneling using TBMs in the recent past."
+     },
+     {
+      "doc": "P1",
+      "quote": "TBM operations in GMLR project started enabling execution phase of tunnelling of the project."
+     },
+     {
+      "doc": "T1",
+      "quote": "Definitely, the depreciation is going to go up in the third quarter and fourth quarter."
+     }
+    ],
+    "watch": "This is NCC's first TBM tunnel, and the machine is project-specific, so execution risk and recovery of the capex rest on a single project."
+   },
+   {
+    "name": "Amrapali coal mining contract (standalone, Jharkhand)",
+    "kind": "order",
+    "what": "In October 2025 NCC won a mining contract of about ₹6,800 crore over 7 years at Amrapali, Jharkhand. Unlike the Pachhwara MDO subsidiary, this contract sits directly in NCC Limited. It moves standalone NCC into capital-intensive mining operations. Mobilisation began in early 2026, and mining equipment is being bought in phases.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Order received in October 2025; work expected to start around March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 6750,
+     "order_value_cr": 6800,
+     "capex_cr": 150,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹6,750 crore is the standalone mining order book stated at March 2026. Capex is the stated ₹100-150 crore for mining in FY27, plus ₹150-160 crore of machinery already bought in FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹6,800 crore over 7 years is about ₹970 crore a year, roughly 4% of ₹22,928 crore sales.",
+    "earnings_effect": "Management calls it capital intensive, with depreciation rising and further capex likely in FY28. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Recently, we have bagged a big mining project, a little more than INR6,000 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it is a capital-intensive project. It may require some kind of capex in the next year also."
+     }
+    ],
+    "watch": "The revenue ramp is not yet disclosed separately, and returns depend on equipment spending being recovered over the 7-year term."
+   },
+   {
+    "name": "BharatNet optical fibre network (MP and Uttarakhand)",
+    "kind": "business_line",
+    "what": "NCC is building BharatNet rural optical fibre networks in Madhya Pradesh and Uttarakhand, housed in its Electrical T&D division. The contract is fixed-price. About 11% has been executed and roughly ₹1,000 crore spent, and billing has only just started. Optical fibre cable prices have risen sharply.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Execution under way by FY26; ₹620 crore of cumulative revenue by Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 185,
+     "revenue_period": "Q1 FY27 (₹620 crore cumulative to date)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 6500,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹6,500 crore balance order was stated at the August 2026 call (June 2026 position).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The Q1 FY27 run-rate of ₹185 crore a quarter is about ₹740 crore a year, around 3% of ₹22,928 crore. The ₹6,500 crore balance could lift this if execution speeds up, but no timeline is stated.",
+    "earnings_effect": "Management says higher fibre prices on a fixed-price contract will mean lower profit, not a loss. Conversion from work to billing and cash takes longer than usual, which raises unbilled revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "6,500 is the balance order to be executed for BharatNet project."
+     },
+     {
+      "doc": "T2",
+      "quote": "It may not be resulting into a loss, but it will result into a lesser profit."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have done almost like 11% of the total contract we have executed in both MP and Uttarakhand."
+     }
+    ],
+    "watch": "Fibre cable price and availability on a fixed-price contract could squeeze margins and delay completion."
+   },
+   {
+    "name": "Private-sector clients",
+    "kind": "customer_class",
+    "what": "Historically NCC has worked almost only for governments, PSUs and multilateral-funded projects. It has started taking private-sector orders, including some for private residential developers. These now make up about 4% of the order book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stated as 4-5% of the order book from late 2025 onward.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "likely that we will see some kind of increase in the entry of private projects",
+     "market": null
+    },
+    "numbers_note": "Only a share of the order book (about 4%) is stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 4% of an ₹80,167 crore order book is roughly ₹3,200 crore. If revenue mirrors the book, it would be about 4% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And from the private clients, we started taking the orders, which constitute about 4%."
+     }
+    ],
+    "watch": "Growth beyond a small share is unproven, and no margins or payment terms are given."
+   },
+   {
+    "name": "Board approval to widen the objects in the Memorandum of Association",
+    "kind": "business_line",
+    "what": "The Board has approved changes to the company's Memorandum of Association to widen its permitted activities. Management describes this as part of a medium-term plan to pursue emerging opportunities in technology-enabled infrastructure. No specific new business has been named.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Disclosed at the Q2 FY27 call (November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no business, revenue or investment figure to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As part of our medium-term plan to pursue emerging business opportunities, our Board has approved a few modifications in the Memorandum of Association to enlarge the scope of activities to be undertaken by the company."
+     }
+    ],
+    "watch": "This is an enabling step only; the new activities have not been named."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Amrapali coal mining contract, Jharkhand, about 7 years (standalone)",
+    "customer": null,
+    "value_cr": 6800,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "It's a large order. It's a large order of INR6,800-odd crores."
+   },
+   {
+    "date": null,
+    "what": "Pachhwara Coal Mining order book addition in Q4 FY26 (3-year look-ahead)",
+    "customer": "WBPDCL",
+    "value_cr": 4800,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "So, we generally take -- look ahead for 3 years as the order book. That was INR4,800 crores."
+   },
+   {
+    "date": "2025-11-25",
+    "what": "Expansion and modernisation of Gauhati Medical College & Hospital, Guwahati",
+    "customer": "Public Works (Health & Education) Department, Assam",
+    "value_cr": 2062.71,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "receipt of one (1) Major Order valued Rs. 2062.71 Crore (excl. GST) by the Company."
+   },
+   {
+    "date": "2026-01-31",
+    "what": "Water division orders received in January 2026 (part of ₹2,456.89 crore across five orders)",
+    "customer": null,
+    "value_cr": 1922.26,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "Rs.1,922.26 Crore pertains to the Water Division"
+   },
+   {
+    "date": "2026-10-08",
+    "what": "Radial Road-2 from ORR near Budwel to Nacharam on NH-167N (Package-1), Telangana",
+    "customer": "Hyderabad Growth Corridor Limited",
+    "value_cr": 1286.03,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "receipt of one (1) Major Order valued Rs. 1286.03 Crore (excl. GST) by the Company."
+   },
+   {
+    "date": "2026-09-28",
+    "what": "Multi-village drinking water scheme on Yeleru Reservoir, Anakapalli District, Andhra Pradesh",
+    "customer": "Rural Water Supply and Sanitation Department, Visakhapatnam, Government of Andhra Pradesh",
+    "value_cr": 1076.71,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "receipt of one (1) Major Order valued Rs. 1076.71 Crore (excl. GST) by the Company."
+   }
+  ],
+  "order_book": {
+   "value_cr": 80167,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our order book stands at INR80,167 crores, which is 11% higher than a year ago."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "GMLR tunnel JV partner (not named in the documents)",
+    "what": "A 51%-owned JV executing the TBM tunnelling on Mumbai's GMLR project",
+    "opens": "Tunnelling with tunnel boring machines, a capability NCC did not previously have",
+    "value_cr": 3000,
+    "doc": "P1",
+    "quote": "GMLR tunnel JV"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Prices of petroleum-linked inputs, aluminium, copper and optical fibre cable have risen. About 81% of contracts have escalation clauses that partly offset this.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But the commodities which are related to the linked to the petroleum products and aluminum and copper, we are looking at little price increase."
+   },
+   {
+    "condition": "Government payment cycles, including Jal Jeevan Mission payments, have improved, which has helped execution and collections.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In general, we have seen the payment cycle is improving."
+   },
+   {
+    "condition": "Central government capital expenditure has risen to ₹12.20 lakh crore in the FY27 Union Budget.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Central government capital expenditure in the Union Budget FY27 (FY26: ₹11.21 lakh crore)."
+   },
+   {
+    "condition": "Contracts are shifting to PPP, HAM and annuity modes, which require the contractor to put in capital and carry debt.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Now the contracts are coming on either PPP mode or HAM mode or annuity mode."
+   },
+   {
+    "condition": "Higher retention money on new contracts (5%, and up to 20% on some electrical contracts) ties up working capital.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In the present context, what is happening, almost all the contracts have a retention money, 5% of retention money, and some of the contracts in electrical division where we have lost, the retention money is as high as 20%."
+   }
+  ],
+  "summary": "NCC remains a government-focused EPC contractor, but several newer lines have been added around the core. The largest is smart metering: the Maharashtra SPVs earned ₹1,254 crore in FY26, about 6% of group revenue. That business is meant to finish installation by March 2027 and then shrink to a smaller annuity and O&M stream, so it will likely settle at roughly 2-5% of sales or below. Three other additions should each be worth roughly 2-5% of the ₹22,928 crore sales base. TBM tunnelling through the GMLR JV started in September 2026 and earned ₹250 crore in Q2. The ₹6,800 crore Amrapali mining contract brings capital-intensive mining into the standalone company. BharatNet fibre work has a ₹6,500 crore balance. Private-sector clients are about 4% of the order book. The board has also approved widening the company's objects, but no new business is named. On earnings, these lines bring higher depreciation (TBM, mining equipment), ₹1,461 crore of SPV debt, and margin pressure on the fixed-price BharatNet contract, against a targeted 18% IRR on smart meters. Still unproven are the ramp-up of Amrapali and the tunnel, BharatNet margins, and the annuity phase of smart meters. Management has also kept FY27 revenue guidance at 8-10% even after 21% growth in H1.",
+  "nothing_new_because": null
+ }
+}

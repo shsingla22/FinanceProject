@@ -1,0 +1,1950 @@
+{
+ "symbol": "THOMASCOOK",
+ "stamp": "a4d9d86b8a9c1ad6e48eba800d06a4c4",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:45:49",
+ "usage": {
+  "input": 208068,
+  "output": 17702,
+  "seconds": 142
+ },
+ "cost_usd": 1.186312,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7953.0,
+   "sales_prev_ttm_cr": 8512.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1944.0,
+   "sales_growth_latest_quarter": -0.06268081002892956,
+   "opm_pct": 4.8,
+   "industry": "Tour, Travel Related Services",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 849
+  },
+  "left_out": [
+   "the end of P2 (it runs to 61,823 characters)",
+   "2 older presentations of the year",
+   "the letters of 4 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853458",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735173",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628040",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532486",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451165",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840608",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722708",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106434520",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Thomas Cook (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439992",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106440059",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Thomas Cook (India) Limited reports Revenue from Operations growth of 9% y-o-y to Rs. 44,818 Mn for H1 FY26; growth of 3% y-o-y to Rs. 20,738 Mn for Q2 FY26 despite headwinds owing to geopolitical events and weather disturbances in key domestic markets\".",
+    "doc_id": "106440221",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106440405",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106440436",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — amendments to the ESOP Schemes, subject to approval of Shareholders.",
+    "doc_id": "106440456",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — approval to execute and enter into an addendum to the Joint Venture Agreement with Atirath Technologies Private Limited ( JV Partner ) and Indian Horizon Marketing Services Limited (JV Company) and making further investment upto INR 27,000,000 in JV Company. For further details kindly refer enclosed file.",
+    "doc_id": "106440493",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Thomas Cook India elevates its forex retail experience with newly designed store in Kottayam, Kerala\".",
+    "doc_id": "106443994",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Thomas Cook India & SOTC Travel launch Europe Summer 2026 Holidays - Leverage their Europe expertise with a comprehensive portfolio of exclusive experiences and iconic landmarks\".",
+    "doc_id": "106450768",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Press Release — a press release dated December 02, 2025, titled \"Thomas Cook India and SOTC Travel Unveil Winter Travel Trends 2025\".",
+    "doc_id": "106459004",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Thomas Cook India expands its Foreign Exchange distribution - To tap into the growing Forex Demand in the region, Inaugurates first outlet in Varanasi\".",
+    "doc_id": "106461744",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106464484",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106466406",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled Thomas Cook India launches innovative marketing campaign using TACY AI-generated digital avatar as brand ambassador and travel assistant .",
+    "doc_id": "106466972",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Press Release — a press release dated December 12, 2025, titled \"Thomas Cook India strengthens footprint in Madhya Pradesh - Opens third outlet in Indore s to high-potential market - Increases consumer access to 5 locations in the State\".",
+    "doc_id": "106467206",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106471221",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting held on December 18, 2025",
+    "doc_id": "106471436",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106471443",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Outcome of Postal Ballot.",
+    "doc_id": "106472733",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Cessation — Cessation of Mr. Sunil Behari Mathur as Non- Executive Independent Director of the company w.e.f. December 22, 2025.",
+    "doc_id": "106474991",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Cessation — Cessation of Mr. Nilesh Shivji Vikamsey as Non- Executive Independent Director of the company w.e.f. December 22, 2025.",
+    "doc_id": "106474998",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106475000",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106475140",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106478460",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106481554",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106482819",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484354",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — shifting of registered office of Sterling Holiday Resorts Limited (Wholly Owned Material Subsidiary of Thomas Cook (India) Limited) from Tamil Nadu to Maharashtra.",
+    "doc_id": "106487866",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated January 08, 2026, titled Sterling expands its portfolio in North East India with the launch of Sterling Mount Olive Gangtok .",
+    "doc_id": "106491480",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Press Release — a press release dated January 08, 2026, titled \"Thomas Cook India s Nature Trails expands beyond Maharashtra with its 4th resort - Launches Nature Trails Rock Valley at Ponda, Goa.\"",
+    "doc_id": "106491511",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Press Release — a press release dated January 13, 2026, titled \"Thomas Cook India signs MOU with the Government of Gujarat - Strategic partnership to boost & promote Gujarat s domestic tourism\".",
+    "doc_id": "106496297",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Press Release — a press release dated January 20, 2026, titled \"Thomas Cook India s Nature Trails expands network with its 5th resort - Launches Nature Trails Rishikesh in Uttarakhand\".",
+    "doc_id": "106501897",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated January 23, 2026, titled \"Sterling Strengthens Its Rajasthan Footprint with the Launch of Sterling Amargarh Jodhpur\".",
+    "doc_id": "106506107",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated January 27, 2026, titled \"Sterling Strengthens Its Himalayan Presence with the Launch of Sterling Nirmaya Dharamshala\".",
+    "doc_id": "106508177",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Thomas Cook India Expands Foreign Exchange Presence in Bengaluru - The new JP Nagar store strengthens retail footprint in Karnataka\".",
+    "doc_id": "106510898",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated January 30, 2026, titled \"Sterling Announces Arka Suites Puri, an All-Suite Boutique Addition to Its Flagship Puri Resort\".",
+    "doc_id": "106512941",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Thomas Cook India & SOTC Travel sign strategic MOU with Government of Tamil Nadu - Announce long-term partnership to unlock the State s tourism market potential\".",
+    "doc_id": "106516086",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"Sterling Launches Valley of Pine, Lansdowne - An off-the-grid Uttarakhand retreat for drive-to travellers\".",
+    "doc_id": "106519336",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Transfer of ESOP shares from Thomas Cook (India) Limited ESOP Trust'.",
+    "doc_id": "106521386",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Thomas Cook India & SOTC Travel sign strategic MOU with Cinnamon Life at City of Dreams Sri Lanka\".",
+    "doc_id": "106521397",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Thomas Cook (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521502",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Outcome of Board Meeting.",
+    "doc_id": "106521512",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Thomas Cook India consolidated PBT grows by 20% for Q3 FY26 to Rs 897 Mn excluding a one-time provision of Rs 301 Mn due to implementation of new Labour Code\".",
+    "doc_id": "106521570",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106521660",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — change in Director(s).",
+    "doc_id": "106521670",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "General Updates — Vesting of Options pursuant to the Thomas Cook Employees Stock Option Scheme 2018 Execom",
+    "doc_id": "106522478",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Thomas Cook India & SOTC Travel ink MOU with Mauritius Tourism Promotion Authority\".",
+    "doc_id": "106523807",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated February 10, 2026, titled \"Sterling Delivers Record Q3 FY26 Results with Highest-Ever Revenue, EBITDA & Profitability\".",
+    "doc_id": "106528827",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Thomas Cook India & SOTC Travel announce direct Charter flights to Bhutan from Bengaluru and Ahmedabad for the second consecutive year\".",
+    "doc_id": "106531407",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — transfer of 24388 equity shares of Re. 1/- each from IDBI Trusteeship Services Limited to eligible employees of the Company under the various ESOP Schemes.",
+    "doc_id": "106531938",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Sterling Launches Sterling Saryu Ayodhya Its Second Hotel in the Holy City\".",
+    "doc_id": "106533394",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated February 17, 2026, titled \"Sterling Avante Mohali Opens in Punjab s High-Energy Tricity Corridor\".",
+    "doc_id": "106537801",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a press release dated February 23, 2026, titled \"Thomas Cook India & SOTC Travel launch Business Travel Report 2026\".",
+    "doc_id": "106542437",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Thomas Cook India announces special Marathi Europe Tours - Appoints acclaimed Marathi actor Subodh Bhave as a brand ambassador for the Maharashtra market\".",
+    "doc_id": "106546404",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Press Release — a press release dated February 27, 2026, titled \"Thomas Cook India s Nature Trails strengthens its network to 6 resorts - Launches Nature Trails Ashoka Resort, Hampi in Karnataka\".",
+    "doc_id": "106546452",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Press Release — a press release dated March 06, 2026, titled \"Thomas Cook India strengthens footprint in Madhya Pradesh - Opens first outlet in Gwalior s high-potential market\".",
+    "doc_id": "106551502",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Action(s) taken or orders passed — Update on litigation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106551806",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on litigation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106551808",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Action(s) taken or orders passed — Update on litigation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106552779",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update on litigation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106552785",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Press Release — a press release dated March 10, 2026, titled \"Thomas Cook India and SOTC Travel partner with Booking.com to offer corporate clients world-class accommodation solutions to enhance their business travel experience\".",
+    "doc_id": "106553648",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Press Release — a press release dated March 11, 2026, titled \"Thomas Cook India strengthens Maharashtra footprint with Kolhapur outlet - Expands consumer access to 29 locations across the State\".",
+    "doc_id": "106554767",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Outcome of Postal Ballot.",
+    "doc_id": "106556972",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106556980",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Change in Management — change in Director(s).",
+    "doc_id": "106557007",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "General Updates — transfer of 49196 equity shares of Re. 1/- each from Thomas Cook (India) Limited ESOP Trust (\"ESOP Trust\") acting through its Trustee, IDBI Trusteeship Services Limited to eligible employees under various ESOP Schemes.",
+    "doc_id": "106557680",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed.",
+    "doc_id": "106560693",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 20, 2026..",
+    "doc_id": "106562576",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Scheme of Arrangement — Scheme of Arrangement.",
+    "doc_id": "106562592",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Amalgamation/Merger — Composite Scheme of Arrangement.",
+    "doc_id": "106562608",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Demerger — Composite Scheme of Arrangement.",
+    "doc_id": "106562614",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Other Restructuring — Consolidation of Share Capital.",
+    "doc_id": "106562618",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Other Restructuring — Reduction of Share Capital.",
+    "doc_id": "106562622",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Thomas Cook (India) Limited announces the demerger of its Resorts and Resort Management business into Sterling Holiday Resorts Limited\".",
+    "doc_id": "106562626",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Outcome of Board Meeting — Appointment of Senior Management Personnel (SMP).",
+    "doc_id": "106562640",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of Mr Deepesh Varma as the Chief Business Officer - Foreign Exchange and designated him as Senior Management Personnel (SMP) of the company w.e.f. April 01, 2026.",
+    "doc_id": "106562646",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of Ms Deepti Sheth as the President and Group Head - Human Resources and designated her as Senior Management Personnel (SMP) of the company w.e.f. April 01, 2026.",
+    "doc_id": "106562649",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Conversion of Inter-company loan given by the Company to Thomas Cook Lanka (Private) Limited (Non-Material Wholly Owned Subsidiary) into Optionally Convertible Cumulative Redeemable Preference Shares (OCCRPS).",
+    "doc_id": "106562655",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — Grant of Options under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106562670",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — approval of Composite Scheme of Arrangement by Board of Directors of Sterling Holiday Resorts Limited (Wholly Owned Material Subsidiary of Thomas Cook (India) Limited) under Regulation 30(9) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106562684",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Agreements — Execution of Supplemental Agreement to Share Subscription cum Joint Venture Agreement.",
+    "doc_id": "106566212",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — further investment in Indian Horizon Marketing Services Limited",
+    "doc_id": "106572502",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed.",
+    "doc_id": "106574802",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Retirement — Retirement of Mrs. Mona Cheriyan, President and Group Head, Human Resources, Senior Management Personnel with effect from the close of business hours of March 31, 2026.",
+    "doc_id": "106577060",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"CRISIL reaffirms Thomas Cook India Group s ratings at CRISIL AA/Stable/CRISIL A1+ Highest rating for a travel & tourism company in India\".",
+    "doc_id": "106577165",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"Thomas Cook India strengthens its Foreign Exchange footprint in Assam Inaugurates new outlet in Guwahati\".",
+    "doc_id": "106582075",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Press Release — a press release dated April 10, 2026, titled \"Deepti Sheth elevated as President & Group Head Human Resources at Thomas Cook India Group\".",
+    "doc_id": "106586323",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed.",
+    "doc_id": "106593077",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026, titled \"Thomas Cook India & SOTC Travel launch unique Visa Rejection Cover - A first in the Indian Travel & Travel Insurance Industry\".",
+    "doc_id": "106594215",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — a Press Release dated April 30, 2026, titled \"Thomas Cook India expands its prepaid forex cards to 28 Currencies\".",
+    "doc_id": "106605255",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Thomas Cook India & SOTC Travel sign strategic MoU with Vinpearl of Vietnam to enhance experiences for Indian travellers\".",
+    "doc_id": "106613163",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106617539",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Thomas Cook (India) Limited has submitted to the Exchange, the financial results and dividend for the period ended March 31, 2026.",
+    "doc_id": "106619394",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Thomas Cook (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619484",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Thomas Cook India s Total Income for FY 2026 grows by 3% to Rs. 85,578 Mn despite the challenging geo-political environment.\".",
+    "doc_id": "106619519",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 12, 2026.",
+    "doc_id": "106619525",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — 'Book Closure'.",
+    "doc_id": "106619591",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — 'Intimation of Director Liable to Retire by Rotation'.",
+    "doc_id": "106619593",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — director retiring at the ensuing Annual General Meeting.",
+    "doc_id": "106619594",
+    "opened": true
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — 'Dividend Updates'.",
+    "doc_id": "106619604",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — transfer of 17098 equity shares of Re. 1/- each from Thomas Cook (India) Limited ESOP Trust (\"ESOP Trust\") acting through its Trustee, IDBI Trusteeship Services Limited to eligible employees under various ESOP Schemes.",
+    "doc_id": "106619623",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, Wholly owned subsidary of M/s. Thomas Cook (India) Limited dated May 14, 2026, titled \"Sterling Delivers Record FY26 Performance with Highest-Ever Q4 Revenue, Strong Profitability & Accelerated Expansion\".",
+    "doc_id": "106622796",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106637522",
+    "opened": false
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106640039",
+    "opened": false
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Thomas Cook India and Atlys, a Leading Visa Processing Platform Announce Partnership to Integrate Forex into the Visa Application Journey\".",
+    "doc_id": "106641244",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — transfer of 10052 Equity Shares of Thomas Cook (India) Limited to the eligible employee(s) under Thomas Cook ESOP Scheme EXECOM 2018.",
+    "doc_id": "106647210",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated June 01, 2026, titled \"Thomas Cook India extends services for Indian enterprises operating or planning operations in the European Union via its Cyprus subsidiary\".",
+    "doc_id": "106650913",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106663536",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 18, 2026, titled \"Thomas Cook India introduces industry-first cross-border rewards programme for its forex card customers\".",
+    "doc_id": "106666630",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Press Release — a press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated Jun 19, 2026, titled \"Sterling Kanha Wins Tripadvisor Best of the Best for Fourth Consecutive Year - 28 Sterling Resorts Earn Travellers' Choice Honours\".",
+    "doc_id": "106667768",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Festivals are increasingly shaping travel decisions among Indians, Regional celebrations emerge as key holiday travel drivers.\"",
+    "doc_id": "106688859",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Press Release — a press release dated July 13, 2026, titled \"Thomas Cook India introduces Zero Markup Forex Card for frequent travellers seeking more value from their overseas spends\".",
+    "doc_id": "106695519",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Update on shifting of registered office of Sterling Holiday Resorts Limited (Wholly Owned Material Subsidiary of Thomas Cook (India) Limited) from Tamil Nadu to Maharashtra..",
+    "doc_id": "106697431",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Clarification letter.",
+    "doc_id": "106708211",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Communication to Shareholders - Intimation on Tax Deduction on Dividend.",
+    "doc_id": "106712535",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106712571",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Thomas Cook India & SOTC Travel Launch Premium Rail Experiences, Expanding International Holiday Portfolio\".",
+    "doc_id": "106715116",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Thomas Cook (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722222",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — Outcome of Board Meeting.",
+    "doc_id": "106722256",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — updated Financial Results",
+    "doc_id": "106722445",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 03, 2026 along with updated financial results.",
+    "doc_id": "106722458",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Thomas Cook India Limited delivers a resilient Q1 FY27 performance despite the challenging geopolitical & business environment\".",
+    "doc_id": "106722621",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated August 4, 2026 titled, Sterling Delivers Best Ever Quarter, Marks a Defining Inflection Point .",
+    "doc_id": "106724687",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Thomas Cook India strengthens footprint in Gujarat with new outlet in Ahmedabad\".",
+    "doc_id": "106734602",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Thomas Cook India launches India Forex Report 2026 - Unveiling key shifts in how Indians buy, carry and spend forex\".",
+    "doc_id": "106739156",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated August 13, 2026, titled \"Sterling Deepens Wildlife Leadership with the Launch of Sterling Quinta Jim Corbett\".",
+    "doc_id": "106741970",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Thomas Cook India & SOTC Travel Partner with DCT Abu Dhabi to offer complimentary UAE entry visas for eligible Indian travellers\".",
+    "doc_id": "106743986",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"Thomas Cook India & SOTC Travel Strengthen Luxury Cruise Portfolio\".",
+    "doc_id": "106746747",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — the Integrated Annual Report for the Financial Year 2025-26 along with the AGM Notice.",
+    "doc_id": "106750234",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — regarding Notice of the 49th Annual General Meeting of the Company.",
+    "doc_id": "106750299",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Updates — Letters sent to shareholders under Regulation 36(1)(b) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106750985",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Press Release — a press release dated August 25, 2026, titled \"Thomas Cook India & SOTC Travel Curate unique experiential Fall & Winter journeys across Europe, North America, Australia & New Zealand\".",
+    "doc_id": "106755555",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Press Release — press release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated August 27, 2026, titled \"Sterling Expands its Kumaon Circuit with Sterling Lake View Sattal\".",
+    "doc_id": "106758883",
+    "opened": true
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Press Release — press release of M/s. Sterling Holiday Resorts Limited, wholly owned Subsidiary of M/s. Thomas Cook (India) Limited dated August 28, 2026, titled \"Sterling Puts Bastar on the Traveller's Map with its 80th Resort\".",
+    "doc_id": "106760566",
+    "opened": true
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — receipt of Observation Letter from BSE Limited in relation to Composite Scheme of Arrangement.",
+    "doc_id": "106764303",
+    "opened": true
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"Thomas Cook India strengthens Tamil Nadu footprint, Opens outlet in Manapakkam, Chennai\".",
+    "doc_id": "106764322",
+    "opened": true
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026 titled, \"Thomas Cook India & SOTC Travel Launch Exclusive Lakshadweep Charter Flights from Bengaluru for Year-End 2026\".",
+    "doc_id": "106765894",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — receipt of Observation Letter from National Stock Exchange of India Limited in relation to Composite Scheme of Arrangement.",
+    "doc_id": "106765918",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Intimation of Allotment of Shares in Step-Down Subsidiary under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106773694",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Outcome of 49th Annual General Meeting including Scrutinizer's Report.",
+    "doc_id": "106778194",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — proceedings of 49th Annual General Meeting held on September 10, 2026.",
+    "doc_id": "106778196",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106778237",
+    "opened": false
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Cessation — Cessation of Mr. Chandran Ratnaswami as Non- Executive Director of the company w.e.f. September 10, 2026.",
+    "doc_id": "106778244",
+    "opened": false
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Press Release — a press release dated September 15, 2026, titled \"India s travel calendar expands beyond traditional peak seasons, with September October seeing stronger traveller interest\".",
+    "doc_id": "106780533",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Thomas Cook India Opens Forex Counters at the New Vizag Airport in Bhogapuram\".",
+    "doc_id": "106781857",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release dated September 22, 2026, titled \"World Tourism Day: From Experience-First Holidays to Tap-and-Pay Travel, Behaviours Shaping the New Indian Traveller\".",
+    "doc_id": "106787571",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Thomas Cook India strengthens Karnataka footprint Opens new outlet in Raja Rajeshwari Nagar, Bengaluru\".",
+    "doc_id": "106791013",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — Press Release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated September 28, 2026 titled, Beyond The Taj: Sterling Regalia A New Landmark in Agra .",
+    "doc_id": "106797159",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Press Release — Press Release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated September 29, 2026 titled, Sterling Deepens Spiritual Tourism Strategy with Entry into Varanasi .",
+    "doc_id": "106800181",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — Press Release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated October 14, 2026 titled, Sterling Opens Leopard Haven Jawai, Deepens Rajasthan Footprint and Wilderness Portfolio .",
+    "doc_id": "106817076",
+    "opened": true
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — voluntary dissolution of its stepdown subsidiary Digiphoto Entertainment Imaging INC in Canada.",
+    "doc_id": "106817860",
+    "opened": true
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — Press Release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated October 16, 2026 titled, Sterling Expands its Wildlife Portfolio with Vanyatara Tadoba .",
+    "doc_id": "106819997",
+    "opened": true
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — Press Release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated October 26, 2026 titled, Sterling Opens Bandhavgarh Resort, Bringing Together Tiger Country, Heritage and Culture .",
+    "doc_id": "106828700",
+    "opened": true
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Thomas Cook India & SOTC Travel Curate Holidays Combining Year-End Celebrations with Immersive Experiences\".",
+    "doc_id": "106836173",
+    "opened": true
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Thomas Cook (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106840152",
+    "opened": false
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 02, 2026.",
+    "doc_id": "106840272",
+    "opened": false
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"TCIL Q2 FY27 profits remain resilient, with PBT* at Rs. 848 Mn despite global headwinds\".",
+    "doc_id": "106840468",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — Press Release of M/s. Sterling Holiday Resorts Limited, wholly owned subsidiary of M/s. Thomas Cook (India) Limited dated November 04, 2026 titled, Sterling Posts 27th Consecutive Profitable Quarter Record Expansion Takes Portfolio Past 4,000-Key Milestone .",
+    "doc_id": "106844242",
+    "opened": true
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Thomas Cook India strengthens footprint in Uttar Pradesh, Opens first outlet in Gorakhpur s high-potential market\".",
+    "doc_id": "106844259",
+    "opened": true
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — the communication sent to the shareholders on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106845454",
+    "opened": true
+   },
+   {
+    "id": "F162",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — the Order of the Hon ble National Company Law Tribunal in relation to the Composite Scheme of Arrangement.",
+    "doc_id": "106846545",
+    "opened": true
+   },
+   {
+    "id": "F163",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Thomas Cook owned Nature Trails expands network with its seventh resort at Dodamarg - nestled in Maharashtra's scenic countryside near Goa\".",
+    "doc_id": "106856420",
+    "opened": true
+   },
+   {
+    "id": "F164",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Press Release — a press release dated November 24, 2026, titled \"Thomas Cook India strengthens West Bengal footprint, Opens outlet in Kolkata - Increases consumer access to 10 locations in the city\".",
+    "doc_id": "106869653",
+    "opened": true
+   },
+   {
+    "id": "F165",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — granting of ISO/IEC 27001:2022 Certification on management system.",
+    "doc_id": "106869907",
+    "opened": true
+   },
+   {
+    "id": "F166",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Thomas Cook India announces their Europe Summer 2027 holidays with exciting launch offers including free European holiday extensions, European cruises or attractive early-bird discounts for the first 1,000 customers\".",
+    "doc_id": "106871596",
+    "opened": true
+   },
+   {
+    "id": "F167",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — the NCLT Convened Meeting of the Unsecured Creditors of the Company which is scheduled to be held on Monday, December 21, 2026 at 3:30 PM (IST).",
+    "doc_id": "106872135",
+    "opened": true
+   },
+   {
+    "id": "F168",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — the Letters sent to the following, whose email Ids are not registered/not available with the Company.1. Equity Shareholders - regarding a meeting convened as per the directions of the Hon ble National Company Law Tribunal, Mumbai Bench ( NCLT ).2. Unsecured Creditors - regarding a meeting convened as per the directions of the Hon ble National Company Law Tribunal, Mumbai Bench ( NCLT ).3. Equity S",
+    "doc_id": "106872944",
+    "opened": true
+   },
+   {
+    "id": "F169",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Corrigendum to notice of NCLT convened Meeting of Equity Shareholders",
+    "doc_id": "106880623",
+    "opened": true
+   },
+   {
+    "id": "F170",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — Corrigendum to the notice of NCLT convened the Meeting of Unsecured Creditors",
+    "doc_id": "106880639",
+    "opened": true
+   },
+   {
+    "id": "F171",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "General Updates — the Follow-on Notice of the Extra Ordinary General Meeting ( EGM ) of the Equity Shareholders of the Company which is scheduled to be held on Monday, December 21, 2026 at 4:00 PM (IST) through Video Conferencing/ Other Audio Visual Means (VC/OAVM).",
+    "doc_id": "106880654",
+    "opened": true
+   },
+   {
+    "id": "F172",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — the Letters sent to the following, whose email Ids are not registered/not available with the Company. 1.Updated notice to the Equity Shareholders pursuant to the Corrigendum to the notice of the meeting. 2. Updated notice to the Unsecured Creditors pursuant to the Corrigendum to the notice of the meeting. 3. Follow-on Notice of the Extra Ordinary General Meeting of the Company.",
+    "doc_id": "106881833",
+    "opened": true
+   },
+   {
+    "id": "F173",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Press Release — a press release dated December 09, 2026, titled \"Plan Ahead, Travel Better: Thomas Cook India & SOTC Travel Unveil 2027 Long Weekend Travel Calendar\".",
+    "doc_id": "106882616",
+    "opened": true
+   },
+   {
+    "id": "F174",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"Thomas Cook (India) Ltd., SOTC Travel Ltd. and Travel Corporation (India) Ltd. receive internationally recognised ISO/IEC 27001:2022 certification for information security management, data protection and operational resilience\".",
+    "doc_id": "106883711",
+    "opened": true
+   },
+   {
+    "id": "F175",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Thomas Cook India recognised among the Top 20 Innovative Companies at CII Industrial Innovation Awards 2026\".",
+    "doc_id": "106884758",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Thomas Cook (India) is a travel and travel-related services group. In Q2 FY27 its revenue from operations was ₹19,442 million (₹1,944 crore). Travel & Related Services brought in ₹15,683 million, about 81% of the total. That segment covers B2B destination management, MICE (meetings, incentives, conferences and events) and corporate travel, plus B2C leisure holidays under the Thomas Cook and SOTC brands. The other segments were Digital Imaging (DEI, photo souvenirs at attractions) at ₹1,474 million (about 8%), Leisure Hospitality (Sterling Holiday Resorts and Nature Trails) at ₹1,259 million (about 6%), and Financial Services (forex, reported on a net basis) at ₹1,025 million (about 5%). Financial Services earns by far the highest margin: its EBIT margin was 44.1%, against 2.9% in travel. The resorts business is being demerged into a separately listed Sterling Holiday Resorts, with completion targeted by Q1 FY28.",
+  "new": [
+   {
+    "name": "Sterling's asset-light managed-resort and business-hotel expansion",
+    "kind": "business_line",
+    "what": "Sterling has moved from selling vacation memberships to running resorts. It is now adding mostly management-contract properties and extending into business and 'bleisure' destinations beyond pure leisure. In Q2 FY27 it opened 7 resorts, its highest ever in a quarter, taking it to 83 properties and more than 4,000 keys. Managed-resort revenue grew 70% to ₹387 million.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Membership selling stopped in 2023. Expansion has run at about 14–15 resorts a year over the last two years.",
+    "numbers": {
+     "revenue_cr": 125.9,
+     "revenue_period": "Q2 FY27 (Leisure Hospitality segment)",
+     "share_of_sales_pct": 6.5,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We expect to cross 95 resorts and 4,500 rooms in 2027 (Q4 FY26 call). The Q2 FY27 presentation shows 99 resorts and 5,100 rooms for FY27.",
+     "market": null
+    },
+    "numbers_note": "₹1,259 million = ₹125.9 crore. The 6.5% share is against Q2 FY27 consolidated revenue from operations of ₹19,442 million. Managed-resort revenue was ₹387 million (₹38.7 crore) in Q2.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Managed-resort revenue of ₹387 million is about 2% of quarterly group revenue of ₹19,442 million and is growing 70%. The whole Sterling segment is about 6.5% of group revenue. However, it is being demerged into a separately listed company (0.81 Sterling shares for each TCIL share) by about Q1 FY28, so it will not stay in TCIL's own sales.",
+    "earnings_effect": "Management guides to an EBITDA margin of 32–37% across seasons, far above the travel business. New resorts take about 90 days before they start to ramp. Q2 EBITDA absorbed about ₹40 million of GST input-tax-credit cost that was not there a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our portfolio continued to grow during the quarter with 7 new resorts opening, the highest number of openings we've done in a single quarter, comprising 6 management contracts and 1 revenue share property."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the same time, Sterling is progressively broadening its presence through beyond traditional leisure destinations into other travel occasions, including business destinations and destinations having a flavor of both business and leisure apart from continuing to strengthen our leisure DNA, including spiritual, wildlife and destination-led hospitality."
+     }
+    ],
+    "watch": "The demerger moves this growth out of TCIL, and the many new resorts still have to ramp to mature profitability."
+   },
+   {
+    "name": "Education forex (Study Buddy card and NBFC/counsellor tie-ups)",
+    "kind": "customer_class",
+    "what": "TCIL has built a student-focused forex offering for remittances, currency and cards. It is distributed through more than 800 overseas education counsellors and NBFC education-loan partners, and in Q1 FY27 a Study Buddy card was launched with Visa. Education turnover grew 33% in Q2 FY27 to ₹14.3 billion, even though industry education remittances fell 34%. It is now the largest retail forex cohort.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "It is an older segment, but growth has been 17–39% over the last several quarters.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should expect a double-digit growth on this business for some time to come (said of Financial Services as a whole)",
+     "market": "Indian overseas education spend growing at ~13% CAGR to 2030; 800K+ Indian students abroad (company presentation)"
+    },
+    "numbers_note": "₹14.3 billion (₹1,430 crore) is gross forex turnover for Q2 FY27, not revenue. Education revenue is not disclosed. The whole Financial Services segment had revenue of ₹1,025 million (₹102.5 crore) in Q2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Financial Services is about 5.3% of group revenue (₹1,025 million of ₹19,442 million). Education is ₹14.3 billion of ₹38.9 billion forex turnover, so its revenue is likely a few percent of group sales. At 30%-plus growth it could reach the upper part of this band, but no revenue figure is given.",
+    "earnings_effect": "Financial Services runs at a 44–45% EBIT margin, and management guides to a 40–45% range. That is far richer than travel, so growth here lifts group margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "RBI data for April to August 2026 shows that outbound remittances under the education category declined by 34%, while travel-related foreign exchange remittance declined by 1%. Against this backdrop, our education forex business grew by 33%."
+     },
+     {
+      "doc": "T2",
+      "quote": "We also witnessed encouraging traction from our Study Buddy Card program launched in partnership with Visa during the quarter."
+     }
+    ],
+    "watch": "This growth comes from market-share gains in a shrinking student-remittance market. Revenue for the cohort is not disclosed."
+   },
+   {
+    "name": "Trade (capital-account) remittances under new RBI forex rules",
+    "kind": "business_line",
+    "what": "An RBI notification lets TCIL, under its AD-II licence, handle trade-related remittances of up to ₹25 lakh per transaction. This business was previously open only to banks. Management sees TCIL's corporate forex and corporate travel clients, many of them SMEs, as a ready base for it. Operational details were still to be set by RBI.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed on the Q4 FY26 call (May 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The per-transaction cap is ₹25 lakh, which is ₹0.25 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given. The only sizing is the client base: about 1,100 forex corporates and about 800 corporate travel relationships.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "What it has allowed or what the circular talks about is that we can now undertake capital account transactions, by definition, trade transaction up to INR 25 lakh per transaction."
+     },
+     {
+      "doc": "T3",
+      "quote": "So that opens a new avenue of business for us, which currently is outside the ambit and was always a domain of banks."
+     }
+    ],
+    "watch": "RBI's operating rules were not yet defined, and the latest call (T1) gave no update on progress."
+   },
+   {
+    "name": "AI travel-sales platform (TACY chatbot/voicebot, Agent Assist, QC bot) and the Atirath AI joint venture",
+    "kind": "technology",
+    "what": "TCIL has deployed AI tools across its holiday sales funnel. The TACY chatbot and voicebot now include dynamic packaging, Agent Assist went live in May 2026, and an automated QC bot audits calls. It is also co-developing a Travel AI Platform through a 50:50 joint venture (Indian Horizon Marketing Services) with Atirath Technologies. In Q2, conversion on offered calls per agent rose from 2.15% to 3.40%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The joint venture dates from September 2024 and was amended in November 2025 and March 2026. The tools went live from January to June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 2.5,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹2.5 crore is the further investment in the joint venture authorised in March 2026 (F083). The Board had approved up to INR 27,000,000, about ₹2.7 crore (F008). The QC bot's stated cost avoidance is over ₹19 million (₹1.9 crore) a year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are productivity and conversion tools, not a separate revenue line. No revenue is attributed to them.",
+    "earnings_effect": "The documents describe better conversion and agent productivity, plus cost avoidance of over ₹19 million a year from the QC bot.",
+    "evidence": [
+     {
+      "doc": "F082",
+      "quote": "for investing in Indian Horizon Marketing Services Limited (JV Co.) for the purpose of co - developing the Travel AI Platform."
+     },
+     {
+      "doc": "T1",
+      "quote": "Together with Agent Assist and QC bot have translated into stronger conversion performance with conversion rates on offered calls per agent improving from 2.15% to 3.40% post deployment during the quarter."
+     }
+    ],
+    "watch": "The Agent Assist gains come from an initial pilot with newer agents, and the impact on segment margins is not yet shown."
+   },
+   {
+    "name": "Spiritual / pilgrimage travel (Bhakti and Darshan)",
+    "kind": "product",
+    "what": "TCIL and SOTC have built dedicated pilgrimage brands. The circuits include Char Dham, Kailash Mansarovar (restarted in 2025 for the first time since COVID), Ayodhya–Varanasi and Ramayan yatras, with premium add-ons such as VIP and helicopter darshans. This helped domestic leisure grow 29% in Q1 and 8% in Q2 FY27. Q2 growth was held back by ₹185 million of Kailash cancellations caused by China visa problems.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Kailash Mansarovar was restarted in Q2 FY26, and the category was pushed through FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Spiritual revenue is not split out. The whole domestic leisure line was ₹205 million (₹20.5 crore) in Q2 FY27 and ₹867 million (₹86.7 crore) in Q1 FY27. Kailash cancellations totalled ₹185 million (₹18.5 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All of domestic leisure, of which spiritual travel is only a part, was about 1% of Q2 group revenue (₹205 million of ₹19,442 million).",
+    "earnings_effect": "Not stated. Premium offerings are described as driving higher average selling prices.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Increasing demand for pilgrimage circuits, premium spiritual experiences and destinations such as Kailash Mansarovar reinforces our confidence in the fast-growing category."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our cancellation on account of this were to the tune of INR 185 million."
+     }
+    ],
+    "watch": "Kailash trips depend on China visas, which already caused heavy cancellations."
+   },
+   {
+    "name": "Corporate travel hotel platform (Lodging One, Booking.com tie-up)",
+    "kind": "product",
+    "what": "Corporate travel, which is reported on a net basis, added an integrated hotel booking platform, Lodging One, in Q4 FY26 and partnered with Booking.com for accommodation content. Hotel volumes grew 82% in Q2 FY27. Corporate travel revenue rose 11% to ₹446 million on gross turnover of about ₹8 billion.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Lodging One launched in Q4 FY26. The Booking.com partnership was signed in March 2026.",
+    "numbers": {
+     "revenue_cr": 44.6,
+     "revenue_period": "Q2 FY27 (all corporate travel, net revenue)",
+     "share_of_sales_pct": 2.3,
+     "growth_pct": 11,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Corporate travel market to double to ~$21 bn by FY2030 (company presentation)"
+    },
+    "numbers_note": "The figures cover all of corporate travel. Hotel revenue alone is not given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "All of corporate travel is about 2.3% of group revenue (₹446 million of ₹19,442 million). The hotel piece is a part of that.",
+    "earnings_effect": "Not stated for hotels. Corporate travel's average gross margin is given as 4–5%.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Hotel volumes increased by 33.7% y-o-y, making accommodation one of the fastest-growing segments within the Company's corporate travel portfolio"
+     },
+     {
+      "doc": "F062",
+      "quote": "Thomas Cook India and SOTC Travel partner with Booking.com to offer corporate clients world-class accommodation solutions to enhance their business travel experience"
+     }
+    ],
+    "watch": "Volume growth may not translate into much net revenue."
+   },
+   {
+    "name": "Corporate travel from Cyprus for the EU",
+    "kind": "geography",
+    "what": "TCIL started air and hotel operations from its TCI-Euro office in Cyprus to serve multinational and Indian enterprises operating in the European Union.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26. A further announcement followed in June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also expanded our international footprint during the quarter with the commencement of our air and hotel operations from our TCI-Euro office in Cyprus, further enhancing our ability to service multinational clients and support cross-border travel requirements."
+     }
+    ],
+    "watch": "There is no evidence yet of meaningful revenue."
+   },
+   {
+    "name": "Forex cards sold through Blinkit quick commerce",
+    "kind": "product",
+    "what": "TCIL was the first forex provider to sell prepaid forex cards through Blinkit, which delivers them to the customer's door within minutes. The service has expanded to 12 cities. It sold 1,727 cards in Q2 FY27, up 96% on Q3 FY26.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 96,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 96% growth compares Q2 FY27 with Q3 FY26, which the company says is not a like-for-like comparison.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "1,727 cards a quarter is tiny against about 1.1 million active card users.",
+    "earnings_effect": "Not stated. Digital channels are described as adding business at limited incremental cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The number of forex cards sold through this platform grew 96% as compared to Q3 FY26, not an entirely like-to-like comparison, but it gives you a sense of the growth."
+     }
+    ],
+    "watch": "This is a distribution channel with very small volumes so far."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "DEI signed to provide imaging at the Warner Bros. Harry Potter exhibit in Shanghai",
+    "customer": "Warner Bros. Harry Potter exhibit, Shanghai",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Going forward, new opportunities, we just signed up the Warner Bros. Harry Potter exhibit in Shanghai, and we're very optimistic that it will bring us a sizable recovery on our revenue in the coming quarters."
+   },
+   {
+    "date": null,
+    "what": "SOTC handled a 7,000-delegate MICE movement to Bangkok in Q2 FY27",
+    "customer": "a leading Indian pharmaceutical company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "SOTC successfully managed a mega MICE movement in Bangkok, comprising 7,000 delegates from one of India’s leading pharmaceutical companies"
+   },
+   {
+    "date": "2026-11-03",
+    "what": "DEI signed 5 new site partnerships in Q2 FY27",
+    "customer": "attractions in Malaysia, Maldives, Singapore and India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We had 5 new partnerships in the quarter signed up in Malaysia, Maldives, Singapore and India."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "DEI signed partnerships at Six Flags in Saudi Arabia and Haribo Happy World in the UAE",
+    "customer": "Six Flags (Saudi Arabia); Haribo Happy World (UAE)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Moving forward, we have two new partnerships signed in Q3 for Saudi Arabia, Six Flags, and in UAE, we've signed up Haribo, Happy World."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-24",
+    "kind": "joint_venture",
+    "with": "Atirath Technologies Private Limited",
+    "what": "A 50:50 joint venture, Indian Horizon Marketing Services, to co-develop a Travel AI Platform",
+    "opens": "Its own AI technology for travel sales and service",
+    "value_cr": 2.5,
+    "doc": "F082",
+    "quote": "for investing in Indian Horizon Marketing Services Limited (JV Co.) for the purpose of co - developing the Travel AI Platform."
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "partnership",
+    "with": "Booking.com",
+    "what": "Accommodation content for corporate clients",
+    "opens": "Wider hotel inventory for corporate travel",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "Thomas Cook India and SOTC Travel partner with Booking.com to offer corporate clients world-class accommodation solutions to enhance their business travel experience"
+   },
+   {
+    "date": "2026-05-26",
+    "kind": "partnership",
+    "with": "Atlys",
+    "what": "Forex integrated into Atlys's visa application journey",
+    "opens": "A new digital route to forex customers",
+    "value_cr": null,
+    "doc": "F106",
+    "quote": "Thomas Cook India and Atlys, a Leading Visa Processing Platform Announce Partnership to Integrate Forex into the Visa Application Journey"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "partnership",
+    "with": "DCT Abu Dhabi",
+    "what": "Complimentary UAE entry visas on eligible packages",
+    "opens": "Support for reviving Middle East holiday demand",
+    "value_cr": null,
+    "doc": "F128",
+    "quote": "Thomas Cook India & SOTC Travel Partner with DCT Abu Dhabi to offer complimentary UAE entry visas for eligible Indian travellers"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Visa",
+    "what": "The Study Buddy student forex card",
+    "opens": "Deeper reach into the education forex cohort",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We also witnessed encouraging traction from our Study Buddy Card program launched in partnership with Visa during the quarter."
+   },
+   {
+    "date": "2026-01-13",
+    "kind": "mou",
+    "with": "Government of Gujarat",
+    "what": "Promotion of domestic tourism in Gujarat",
+    "opens": "A role as distribution and marketing partner for a state government",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "Thomas Cook India signs MOU with the Government of Gujarat"
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "mou",
+    "with": "Government of Tamil Nadu",
+    "what": "A long-term tourism partnership",
+    "opens": "State-backed domestic tourism promotion",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "Thomas Cook India & SOTC Travel sign strategic MOU with Government of Tamil Nadu"
+   },
+   {
+    "date": "2026-02-05",
+    "kind": "mou",
+    "with": "Cinnamon Life at City of Dreams Sri Lanka",
+    "what": "Joint marketing of the integrated resort to leisure and MICE customers",
+    "opens": "Near-exclusive Sri Lanka offerings",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "Thomas Cook India & SOTC Travel sign strategic MOU with Cinnamon Life at City of Dreams Sri Lanka"
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "mou",
+    "with": "Mauritius Tourism Promotion Authority",
+    "what": "Destination promotion",
+    "opens": "Marketing support for Mauritius holidays",
+    "value_cr": null,
+    "doc": "F048",
+    "quote": "Thomas Cook India & SOTC Travel ink MOU with Mauritius Tourism Promotion Authority"
+   },
+   {
+    "date": "2026-05-07",
+    "kind": "mou",
+    "with": "Vinpearl (Vietnam)",
+    "what": "Enhanced experiences for Indian travellers",
+    "opens": "Stronger Vietnam short-haul product",
+    "value_cr": null,
+    "doc": "F092",
+    "quote": "Thomas Cook India & SOTC Travel sign strategic MoU with Vinpearl of Vietnam to enhance experiences for Indian travellers"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia conflict has hit the Middle East businesses (Desert Adventures down 67% in Q2, DEI's UAE sites) and long-haul outbound travel, though it improved from Q1",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our international business continued to face a challenging environment, particularly given the geopolitical situation, which had a direct impact on the operations of Desert Adventures and DEI."
+   },
+   {
+    "condition": "High China visa rejection rates are blocking bookings from converting into travel",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "High visa rejection rates for China, traditionally one of our leading destinations affected booking conversions and travel volumes weighing on the segment's overall performance."
+   },
+   {
+    "condition": "Demand is shifting from long-haul to lower-ticket short-haul destinations, which lowers average value per booking even where gross margins are similar",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "To your second question on the short-haul side, yes, what we are also witnessing is the demand from the westbound long-haul flights or long-haul travel is now moving to short-haul destinations."
+   },
+   {
+    "condition": "The RBI's new forex framework stops fresh FFMC licences and widens what AD-II licence holders may do",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The second advantage or the positive that I see is that RBI is now not going to issue fresh FFMC licenses."
+   },
+   {
+    "condition": "TCS on overseas tour packages was cut to 2%, though in August 2026 management said it had seen no big impact",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "The rationalization of TCS on overseas tour packages to a flat 2% from the earlier rates of 5% and 20%, respectively, provides immediate relief and leaves more cash in the hands of travellers, thereby spurring discretionary consumer spending."
+   }
+  ],
+  "summary": "Most of what is new at Thomas Cook (India) is adjacent extensions of existing businesses rather than new businesses. The fastest-growing pieces are Sterling's asset-light resort expansion (managed-resort revenue up 70% to ₹387 million in Q2 FY27; the segment is about 6.5% of group revenue) and education forex (turnover up 33% to ₹14.3 billion). Both sit in higher-margin segments: Sterling guides to a 32–37% EBITDA margin, and Financial Services runs at a 40–45% EBIT margin. Sterling, however, is being demerged into a separately listed company by about Q1 FY28, so its growth will leave TCIL's own sales. The only truly new business is trade remittances of up to ₹25 lakh per transaction, which a new RBI rule allows under the AD-II licence. It remains only announced, with no figures and no update on the latest call. Other new items are small against roughly ₹7,953 crore of annual sales: AI sales tools and the small ₹2.5 crore Atirath AI joint venture (which lifted call conversion from 2.15% to 3.40%), pilgrimage travel, a corporate hotel platform, Cyprus operations and Blinkit card sales. The core travel business still hinges on recovery from the West Asia conflict. India leisure forward bookings are up 30% for Q3 FY27.",
+  "nothing_new_because": null
+ }
+}

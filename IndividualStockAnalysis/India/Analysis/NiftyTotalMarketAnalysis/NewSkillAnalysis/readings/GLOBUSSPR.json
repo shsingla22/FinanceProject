@@ -1,0 +1,566 @@
+{
+ "symbol": "GLOBUSSPR",
+ "stamp": "97160fa2f0fd6c0e32bc9635286aa254",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:28",
+ "usage": {
+  "input": 124441,
+  "output": 11321,
+  "seconds": 89
+ },
+ "cost_usd": 0.7241839999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2900.0,
+   "sales_prev_ttm_cr": 2618.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 762.0,
+   "sales_growth_latest_quarter": 0.15279878971255667,
+   "opm_pct": 8.0,
+   "industry": "Breweries & Distilleries",
+   "broad_industry": "Beverages",
+   "market_value_rank": 1077
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849698",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711066",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620382",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106501302",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452121",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836320",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-17",
+    "title": "Investor presentation",
+    "doc_id": "106701472",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Board meeting held on November 12, 2025.",
+    "doc_id": "106439082",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Outcome of Board Meeting — Board meeting held on November 20, 2025.",
+    "doc_id": "106450870",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Outcome of Board Meeting — Resubmission of outcome of Board Meeting held on 12th November 2025",
+    "doc_id": "106470239",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Globus Spirits Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106492943",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Board meeting held on January 09, 2026.",
+    "doc_id": "106492969",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106509298",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106510387",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524007",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 05, 2026.",
+    "doc_id": "106550204",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106580692",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Globus Spirits Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612862",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Outcome of Board Meeting — Globus Spirits Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106701388",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Standlone and Consolidated F.S. for the F.Y. ended March 31, 2026",
+    "doc_id": "106724254",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — Standlone & Consolidated F.S. for the F.Y. ended on March 31, 2026",
+    "doc_id": "106724822",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015 Press Release - w.r.t. QIP Launch.\".",
+    "doc_id": "106731076",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — General Updates under Regulation 30 of SEBI (LODR)",
+    "doc_id": "106748335",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Globus Spirits Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836290",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106854197",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Globus Spirits is an integrated grain-based distiller with two engines. The manufacturing business sells bulk ENA and ethanol to oil marketing companies, other bottlers and export buyers, does franchise bottling and sells by-products; it is about 60% of revenue (H1 FY27). The consumer business is about 40% of revenue: Regular & Others (country and medium liquor, mainly Rajasthan and now Uttar Pradesh), Prestige & Above (IMFL brands such as Mountain Oak, Brothers & Co. and Snoski) and a small luxury range (DOAAB, TERAI). Prestige & Above was about 19% of consumer revenue in H1 FY27. Standalone revenue was ₹1,551 crore in H1 FY27 and ₹762 crore in the latest quarter, with an 8% operating margin.",
+  "new": [
+   {
+    "name": "Prestige & Above IMFL portfolio scaling across new states",
+    "kind": "business_line",
+    "what": "Branded IMFL in the Prestige & Above segment began about 4-5 years ago and is only now becoming a visible, fast-growing part of the business. The company is in 12 P&A markets, has recently entered Assam and Jharkhand, and plans 2 more states and 5 duty-free channels in FY27. Revenue grew 54% year-on-year in Q2 FY27 and the segment's loss has narrowed to almost zero.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started about 4-5 years ago; scaling visibly in FY26-FY27",
+    "numbers": {
+     "revenue_cr": 114.9,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7.4,
+     "growth_pct": 44,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR500 crores of P&A revenue by FY29, with 15% to 17% EBITDA margin in FY29",
+     "market": null
+    },
+    "numbers_note": "Share of sales is calculated from stated figures: ₹114.9 crore of P&A revenue against ₹1,551.2 crore of H1 FY27 standalone revenue. Growth is the H1 figure; Q2 growth was 54%. FY26 P&A revenue was ₹164 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹500 crore FY29 target is about 17% of the ₹2,900 crore of trailing sales. It would be a lower share if total sales grow.",
+    "earnings_effect": "The segment is in an investment phase. Its EBITDA loss narrowed to ₹0.2 crore in Q2 FY27 and 5 of 12 states are profitable. Management targets a 15-17% EBITDA margin by FY29 and says it would choose growth over near-term profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "P&A revenue grew 54% yearon-year to INR59.9 crores while volumes increased 64% to 0.46 million cases."
+     },
+     {
+      "doc": "T1",
+      "quote": "EBITDA loss narrowed down to INR0.2 crores, bringing the segment very close to breakeven."
+     },
+     {
+      "doc": "T3",
+      "quote": "The number for P&A is INR500 crores, not INR1,000 crores."
+     }
+    ],
+    "watch": "Reaching ₹500 crore needs roughly a tripling from FY26. A single-state disruption, like the Delhi episode in FY26, can derail growth."
+   },
+   {
+    "name": "Uttar Pradesh Regular & Others (country and medium liquor) business",
+    "kind": "geography",
+    "what": "Uttar Pradesh is a new large market for the company's mass-market liquor. Management describes it as about 3x Rajasthan, at almost 95 lakh cases a month. UP volumes grew 2.4x year-on-year and crossed 0.2 million cases a month in Q1 FY27. Management says all of the Regular & Others growth beyond Rajasthan now comes from UP.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built from FY26; reached 1 lakh cases in December 2025 and crossed 0.2 million cases per month in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 140,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY29 projection anchored UP at 5 million cases, about a 5% share",
+     "market": "almost 95-odd lakh cases a month"
+    },
+    "numbers_note": "Growth of 140% corresponds to the stated 2.4x year-on-year volume growth in Q1 FY27. UP revenue is not disclosed separately.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "5 million cases at the segment's stated Q2 FY27 realisation (₹242.8 crore / 4.24 million cases, about ₹573 a case) is roughly ₹285 crore, about 10% of ₹2,900 crore of sales. UP prices are stated to be lower, so the band is set at 5-10%.",
+    "earnings_effect": "UP margins are stated to be lower than Rajasthan's, which pulls the segment margin from 17-18% toward the 15-17% guidance range. Absolute EBITDA rises.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "UP R&O volumes grew 2.4 times year-on-year and crossed 0.2 million cases per month during the quarter."
+     },
+     {
+      "doc": "T4",
+      "quote": "we have in our FY'29 projection anchored UP at 5 million cases, which pegs us even if the market does not grow and holds its volume, it pegs us 5% share."
+     },
+     {
+      "doc": "T1",
+      "quote": "A lot of the balance growth, in fact, entirely the balance growth has come from UP."
+     }
+    ],
+    "watch": "UP revenue and margins are not disclosed separately, and the state's lower price points could dilute segment margins more than guided."
+   },
+   {
+    "name": "Uttar Pradesh distillery (Lakhimpur Kheri)",
+    "kind": "capacity",
+    "what": "The company commissioned a 100 KLPD grain (or 80 KLPD molasses) distillery in Uttar Pradesh in January 2026. It supplies ENA to the UP consumer business in place of purchased ENA, and sells the surplus in bulk, including as the company's flagship export source. It is running above 90% utilisation. Management describes it as the last capacity addition planned.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned January 2026 (disclosed 2026-01-28)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "UP should give us about somewhere around 2 crores liters",
+     "market": null
+    },
+    "numbers_note": "Capex is management's stated capitalisation of 'around INR200 crores'. About 25% of output is used captively.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 2 crore litres of bulk sales at the Q2 FY27 manufacturing realisation (₹455 crore / 55.26 million litres, about ₹82 a litre) is roughly ₹165 crore, about 5.7% of ₹2,900 crore of sales.",
+    "earnings_effect": "Bulk sales are guided at ₹5-7 EBITDA per litre. The plant is also expected to lift UP consumer margins through captive ENA. It adds about ₹14 crore a year of depreciation, which weighed on PAT in FY27.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We're expecting capitalization of our UP assets worth around INR200 crores in Q4, which will add a capacity of 100,000 liters per day of grain ENA production."
+     },
+     {
+      "doc": "T3",
+      "quote": "UP should give us about somewhere around 2 crores liters."
+     },
+     {
+      "doc": "T2",
+      "quote": "Shekhar, it's more than 90%. So UP is more than 90%."
+     }
+    ],
+    "watch": "Bulk margins swing with grain prices, as Q2 FY27 fell to ₹4.6 a litre, and captive use will absorb more output as UP brands grow."
+   },
+   {
+    "name": "ENA exports",
+    "kind": "customer_class",
+    "what": "The company began exporting ENA in Q4 FY26 to capture higher international prices. Its Haryana, Bihar and UP plants are geared for export. It is used as a volume lever within the manufacturing basket and is not tracked as a separate business.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Volumes are stated: 3.7 million litres in Q4 FY26 and about 5 million litres in H1 FY27. Export revenue is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About 10 million litres a year (H1 run-rate doubled) at the stated average manufacturing realisation of about ₹82 a litre is roughly ₹80 crore, about 3% of sales.",
+    "earnings_effect": "Management says exports are 'not strategically more profitable or less profitable'; they sit within the ₹5-7 per litre basket.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In Q4, we started this journey and exported 3.7 million liters."
+     },
+     {
+      "doc": "T1",
+      "quote": "My sense would be that H1, there would be about 5 million litres or so would have been the exports, just to give some sense to the numbers, that's H1."
+     }
+    ],
+    "watch": "Export volumes depend on an overseas price window and longer permission cycles, and the run-rate slowed from Q4 FY26 to H1 FY27."
+   },
+   {
+    "name": "Luxury brands and new launches (DOAAB, TERAI including Tequila, DWAAR)",
+    "kind": "product",
+    "what": "The company is building in-house luxury brands. These include DOAAB single malt (Expression 02 in Mizunara oak), TERAI vodka and gin, TERAI Tequila (announced April 2026) and DWAAR, a new Indian blended luxury whisky launched in Haryana, Chandigarh and Goa. They are meant to build brand equity rather than volume, and malt maturation and bottling capex is under way.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "DOAAB/TERAI expressions in 2025; TERAI Tequila April 2026; DWAAR Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Luxury revenue is reported within Prestige & Above and is not disclosed separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the luxury range alone.",
+    "earnings_effect": "Not stated separately. It needs advertising spend and whisky maturation inventory, and capital work in progress rose ₹36 crore mainly for malt and bottling capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have also introduced DWAAR our new Indian blended luxury whiskey."
+     },
+     {
+      "doc": "F010",
+      "quote": "please find enclosed herewith the disclosure for announcing the launch of TERAI Tequila."
+     }
+    ],
+    "watch": "Luxury is described as 'brand seeding rather than volume-led expansion', so it may stay too small to move company sales."
+   },
+   {
+    "name": "Canteen Stores Department (CSD) and duty-free channels",
+    "kind": "customer_class",
+    "what": "The company has not previously sold through the defence canteen (CSD) or travel retail. It gained CSD approval for DOAAB single malt in November 2026, which gives access to all CSD outlets nationwide. It is present in Mumbai duty-free and plans 5 more duty-free channels in FY27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Mumbai duty-free by H1 FY27; CSD approval 2026-11-10",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "5 additional duty-free channels and entry into 2 new states during FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or volume expectation for CSD or duty-free.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "This approval allows DŌAAB to access all CSD outlets nationwide."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our next phase of expansion includes 5 additional duty-free channels and entry into 2 new states during FY27."
+     }
+    ],
+    "watch": "The approval so far covers one luxury brand, and CSD listings for the mainstream P&A brands are still pending."
+   },
+   {
+    "name": "Medium liquor in Uttar Pradesh (Globus Spirits Ryder)",
+    "kind": "product",
+    "what": "In February 2026 the company launched 'Globus Spirits Ryder' in UP's medium-liquor category at ₹90 per 180ml Tetra pack. This is its third state for medium liquor after Rajasthan and Haryana. State policy limits the category to players with their own distillery in UP, which the new plant now provides.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given; it is reported inside UP Regular & Others.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "To keep costs low, by state policy, the category is accessible for players that have their own distillery in the state."
+     }
+    ],
+    "watch": "No sales figure has been given, so its traction cannot be checked."
+   },
+   {
+    "name": "Carib Beer (beer in UP)",
+    "kind": "product",
+    "what": "In May 2025 the company entered beer with canned strong beer, sold only in UP. The November 2025 call cited about 40,000 cases in a quarter, and management said it was too early to talk about growth. The 2026 documents do not mention it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "May 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 40,000 cases figure was stated by an investor on the call, not by management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "we have entered the Carib Beer category with a strong beer only in cans and only in the UP market to begin the journey."
+     }
+    ],
+    "watch": "It has not been mentioned in any 2026 call or presentation, so its status is unknown."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Lower sugar-based ethanol supply in the 2026-27 ethanol year is expected to raise demand for, and utilisation of, grain-based distilleries.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "we are expecting higher capacity utilizations going forward because of a lower sugar ethanol demand next year."
+   },
+   {
+    "condition": "The ethanol procurement price for maize-based ethanol has been cut by ₹3 a litre.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "there has been a recent change in terms of the prices from maize-based ethanol being reduced by INR3 per litre."
+   },
+   {
+    "condition": "FCI's tighter broken-grain norm for raw rice is expected to release more broken rice and keep grain feedstock prices subdued.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We also expect enhanced broken rice availability following the reduction in permissible broken grain content in raw rice from 25% to 10% being implemented progressively from the Kharif marketing season '26-'27."
+   },
+   {
+    "condition": "Glass and PET packaging costs are rising with oil prices, squeezing consumer-segment margins.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the packing material inflation due to the whole oil scenario in the world."
+   },
+   {
+    "condition": "Rajasthan granted a 5% price increase for regular brands from April 2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F006",
+    "quote": "Net selling value per unit for our regular brands {in both country liquor (CL) and Rajasthan made liquor (RML)} in the state of Rajasthan will increase by 5% against EDP (ex-distillery price) of FY 25-26 effective from April 1, 2026."
+   }
+  ],
+  "summary": "The newest elements at Globus are mostly extensions of what it already does rather than wholly new businesses. The largest is the Prestige & Above IMFL brand business. It made ₹114.9 crore in H1 FY27, about 7% of sales, grew 44-54%, and has a ₹500 crore FY29 target, about 17% of today's ₹2,900 crore sales. Uttar Pradesh is the main new geography: the mass-market business has crossed 0.2 million cases a month and targets 5 million cases by FY29. The new UP distillery (about ₹200 crore capex, commissioned January 2026) adds about 2 crore litres of bulk sales; together these could each be roughly 5-10% of sales on stated figures. Smaller new channels and products include ENA exports (about 5 million litres in H1 FY27), CSD approval for DOAAB, duty-free, the luxury launches (DWAAR, TERAI Tequila), UP medium liquor and a canned beer. None of these has disclosed revenue. On earnings, P&A is near breakeven and targets 15-17% EBITDA by FY29, UP dilutes Regular & Others margins toward 15-17%, and bulk margins are guided at ₹5-7 a litre but fell to ₹4.6 in Q2 FY27 on grain and fuel costs. Still unproven are whether P&A can triple in three years, the profitability of UP, and how the ₹3/litre maize-ethanol price cut nets against expected higher grain-ethanol volumes; a ₹200 crore QIP has cut debt to about 2x EBITDA.",
+  "nothing_new_because": null
+ }
+}

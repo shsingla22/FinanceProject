@@ -1,0 +1,1015 @@
+{
+ "symbol": "IRCTC",
+ "stamp": "99ca78333d3c4f6e12f410ff7eeb204b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:53:02",
+ "usage": {
+  "input": 72580,
+  "output": 16479,
+  "seconds": 128
+ },
+ "cost_usd": 0.6199,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5612.0,
+   "sales_prev_ttm_cr": 4800.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1333.0,
+   "sales_growth_latest_quarter": 0.16317626527050622,
+   "opm_pct": 31.0,
+   "industry": "Tour, Travel Related Services",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 245
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749549",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647700",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538823",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448607",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Indian Railway Catering And Tourism Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440309",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — Communication regarding Tax Deducted at Source (TDS) on Interim Dividend for the Financial Year 2025-26.",
+    "doc_id": "106440421",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457709",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Change in Management — change in Senior Management-Cessation.",
+    "doc_id": "106479245",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484294",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — ' Board Comments on fines levied by the Exchanges for the quarter ended 30th September, 2025'.",
+    "doc_id": "106492971",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106499373",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106517975",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Indian Railway Catering And Tourism Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532208",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — the communication regarding Tax Deducted at Source (TDS) on Second (2nd) Interim Dividend for the Financial Year 2025-26.",
+    "doc_id": "106532320",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — disclosure of ESG rating by NSE Sustainability Ratings & Analytics Limited.",
+    "doc_id": "106540271",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Appointment of Part-time Government Director on the Board of Directors of Indian Railway Catering and Tourism Corporation Limited (IRCTC).",
+    "doc_id": "106545333",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Appointment — Appointment of Mr Navin Kumar Parsuramka as Non- Executive Director of the company w.e.f. February 27, 2026.",
+    "doc_id": "106546837",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547241",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106552104",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106553484",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — i. Board Comments on fines levied by the Exchanges for the quarter ended 31st December, 2025; and ii. Change in the nomination of Chief Investor Relations Officer (CIRO).",
+    "doc_id": "106565946",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — disclosure of ESG rating by ESG Risk Assessments & Insights Limited.",
+    "doc_id": "106570887",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106572099",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Change in Management — change in Management - cessation of senior management",
+    "doc_id": "106574685",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Cessation — Cessation of Mr Vinay Kumar Pathak as Senior Management of the company w.e.f. April 13, 2026.",
+    "doc_id": "106588672",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106589576",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106639254",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Indian Railway Catering And Tourism Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642302",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Indian Railway Catering And Tourism Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106642336",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106644765",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106655134",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — letter received from Ministry of Railways regarding appointment to the post of Director (Finance), IRCTC.",
+    "doc_id": "106661123",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106663653",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Management — change in CFO and Senior Management",
+    "doc_id": "106663657",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106663667",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106668112",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Change in Composition of the Board.",
+    "doc_id": "106671000",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106671087",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015, it is hereby informed that Board of Directors, at its meeting held on 14th July, 2026 has appointed Shri Rajneesh Narain (DIN: 09759359), Director (Finance), IRCTC as CFO and KMP of the Company w.e.f. 14th July, 2026.",
+    "doc_id": "106696981",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Change in Management — appointment of Chief Financial Officer (CFO) and Key Managerial Personnel (KMP).",
+    "doc_id": "106696985",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Board Comments on fines levied by the Exchanges for the quarter ended 31st March, 2026.",
+    "doc_id": "106696995",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106700468",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106703286",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106715489",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Indian Railway Catering And Tourism Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106740243",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — appointment of Non-Official Director on the Board of Indian Railway Catering and Tourism Corporation Limited (IRCTC).",
+    "doc_id": "106742772",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106744670",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756818",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106762717",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Intimation of 27th Annual General Meeting of the members of the Company, E-voting , and Record Date .",
+    "doc_id": "106770900",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "General Updates — Communication regarding Tax Deducted at Source ( TDS ) on Final Dividend for the Financial Year ended on March 31, 2026.",
+    "doc_id": "106770912",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — disclosure of ESG rating by Crisil ESG Ratings & Analytics Limited.",
+    "doc_id": "106782149",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — disclosure of ESG rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited.",
+    "doc_id": "106784126",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106818851",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106819208",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a press release dated October 15, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Digital, Third-Party Food Safety and Hygiene Audit\".",
+    "doc_id": "106819219",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106822473",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Board Comments on fines levied by the Exchanges for non-compliances of certain Regulations of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106831762",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Indian Railway Catering And Tourism Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857040",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106873999",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis.",
+    "doc_id": "106879201",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — disclosure of ESG rating by SES ESG Research Private Limited.",
+    "doc_id": "106887301",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IRCTC is the Indian Railways' catering, online ticketing, packaged drinking water and tourism company. Its customers are rail passengers, Indian Railways itself and travellers. In Q1 FY27 (June 2026 quarter) revenue from operations was ₹1,370 crore. Catering was ₹732 crore (about 54%), Internet Ticketing ₹361 crore (about 26%), Tourism ₹168 crore and Rail Neer bottled water ₹109 crore. Internet ticketing is the profit engine, with segment margins of about 80-85% against roughly 10-12% in catering. FY26 revenue from operations was ₹5,215 crore.",
+  "new": [
+   {
+    "name": "Payment aggregator business (IRCTC Payments Limited / iPay)",
+    "kind": "business_line",
+    "what": "IRCTC received in-principle approval from the RBI for a payment aggregator licence. It has set up a subsidiary, engaged a technology service provider and submitted its final application before the August 2026 deadline. Today iPay handles only part of IRCTC's own ticket payments. Once licensed, management plans to expand it across IRCTC, then to railway passenger and freight services, and then to the private market.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "In-principle RBI approval on 4 August 2025; final application submitted by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand across IRCTC, then railways' passenger and freight services, then the private market 'like any other payment aggregator, like Razorpay or PhonePe'",
+     "market": "IRCTC's own payment flow of 'something around 70,000 crore', of which iPay handles about ₹13,000 crore (20%)"
+    },
+    "numbers_note": "The ₹70,000 crore and ₹13,000 crore figures are transaction values (GMV), not IRCTC revenue. No revenue or fee rate is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give the transaction value IRCTC could route through iPay (₹13,000 crore now against about ₹70,000 crore possible). They give no fee rate or revenue, so the share of the ₹5,612 crore sales base cannot be sized.",
+    "earnings_effect": "Not stated. iPay revenue sits in the high-margin non-convenience fee part of internet ticketing, and management said 'iPay has been hit a bit' in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And they had given us a time limit for submitting the final application on 4th August 2026. We have submitted the final application number one."
+     },
+     {
+      "doc": "T4",
+      "quote": "But I can tell you that our business alone, presently we are doing with our I-Pay only 20% of the total transaction GMP value, which we have a scope of around going up to 100%."
+     },
+     {
+      "doc": "T1",
+      "quote": "It should take this financial year for RBI to respond."
+     }
+    ],
+    "watch": "The RBI licence is not yet granted, and no fee economics have been disclosed."
+   },
+   {
+    "name": "Unified travel portal and cross-selling to rail passengers",
+    "kind": "platform",
+    "what": "IRCTC plans one portal that cross-sells hotels, flights, tour packages and other travel services to the roughly 1.5-1.6 million rail tickets it books daily. Today its non-rail transactions are tiny by comparison. A beta version of the redesigned website, without ads or pop-ups, was launched on 15 July 2026. The portal itself is still being planned.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Described as a 'big plan' in the Q2 FY26 call (November 2025); beta website launched 15 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Bring non-convenience fee revenue back to about ₹150 crore a quarter, from ₹113 crore in Q1 FY27",
+     "market": "Around 1,600,000 rail tickets booked a day against about 10,000 other transactions (hotels, airlines, tour packages)"
+    },
+    "numbers_note": "The ₹150 crore target covers the whole non-convenience fee line (ads, agents, iPay, loyalty, portal), not the portal alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for the portal itself. The whole non-convenience fee line targeted at about ₹150 crore a quarter (about ₹600 crore a year) would be roughly 10% of today's ₹5,612 crore sales, but it is mostly existing business.",
+    "earnings_effect": "Not quantified. The website overhaul removed ad revenue and cost about ₹10 crore of maintenance in Q1 FY27, pushing ticketing margin down to 80.33% from 84.12%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The other big plan for IRCTC is, besides its normal business, is unified travel portal."
+     },
+     {
+      "doc": "T3",
+      "quote": "And our total other transactions are only 1,0000 a day which includes hotels, airlines, tool packages and all."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we will try to come back to INR150 crores in this segment also."
+     }
+    ],
+    "watch": "Non-convenience fees fell to ₹113 crore from ₹123 crore a year earlier as ads were removed and agents restricted. Bookings are also diverting to the Railways' RailOne app, so the recovery is unproven."
+   },
+   {
+    "name": "Vande Bharat (chair car and new Sleeper) prepaid catering expansion",
+    "kind": "business_line",
+    "what": "Prepaid catering on premium trains is the main driver of catering growth. Onboard sales from prepaid trains rose to ₹413 crore from ₹301 crore in Q1 FY27, and IRCTC currently caters all 81 Vande Bharat trains. The Ministry plans 260 Vande Bharat train sets over several years, and management expects about 20 Vande Bharat Sleeper trains within roughly a year. However, a Railway Board circular of 3 December 2026 sets new trial guidelines for catering on 39 Vande Bharat trains and all new chair-car versions for two years. Its impact on IRCTC is yet to be assessed.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Ramp-up visible from Q3 FY26, when 40 trains (19 of them Vande Bharat) were added year on year",
+    "numbers": {
+     "revenue_cr": 413,
+     "revenue_period": "Q1 FY27 onboard sales from all prepaid trains",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 20 Vande Bharat Sleeper trains, with licence fee 'calibrated to around INR6 crores per train to INR120 crores'",
+     "market": "260 Vande Bharat train sets announced by the rail ministry"
+    },
+    "numbers_note": "The ₹413 crore covers all prepaid trains (Rajdhani, Shatabdi, Vande Bharat and others), not Vande Bharat alone. It is up from ₹301 crore a year earlier.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The 20 Sleeper trains at about ₹6 crore of licence fee each give ₹120 crore, about 2% of ₹5,612 crore sales. Onboard billing on these trains comes on top, and the 260-train pipeline is larger but undated.",
+    "earnings_effect": "Lower margin than the rest of catering. IRCTC pays 5% GST on prepaid billing without input tax credit, and catering margin was 9.29% in Q1 FY27 against 10.42% in FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So now catering at INR185 crores delta, out of which onboard sales from prepaid trains rose from INR301 crores to INR413 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "normally there may be around 20 Vande Bharat sleeper trains introduced in this financial year or the period of next one year. So, the license fee of this can be calibrated to around INR6 crores per train to INR120 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "wherein it is very categorically told by rail ministry that they are going to introduce 260 Vande Bharat train sets."
+     }
+    ],
+    "watch": "The December 2026 Railway Board trial guidelines (F057) could change how Vande Bharat catering is run, and the timing of new trains is set by the Ministry, not IRCTC."
+   },
+   {
+    "name": "E-catering and e-pantry ordering",
+    "kind": "product",
+    "what": "Passengers can order meals through e-catering, including tie-ups such as Swiggy and Zomato integrations, and through e-pantry. E-pantry lets them order from the train's own pantry by mobile or QR code, which avoids overcharging. E-catering volume has risen to more than 1.6 lakh meals a day. E-pantry covers 50-plus trains and may reach about 100.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growing through FY26; e-pantry rollout cited in Q1 FY27",
+    "numbers": {
+     "revenue_cr": 22,
+     "revenue_period": "Q1 FY27 e-catering licence fee",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "E-pantry 'may reach around 100 trains'",
+     "market": null
+    },
+    "numbers_note": "The call gives two prior-year bases: the e-catering licence fee 'rose from INR9 crores to INR22 crores', and e-catering revenue 'grown by INR6 crores from INR16 crores to INR22 crores'. The growth rate is therefore left null.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹22 crore a quarter is about ₹88 crore a year, under 2% of ₹5,612 crore sales, even after strong growth.",
+    "earnings_effect": "Not stated. Management calls it complementary to onboard catering rather than cannibalising it.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Then license fee from static units rose from INR20 crores to INR33 crores, and license fee for e-catering rose from INR9 crores to INR22 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the given regime, we also have the option of e-catering, which has grown from around 1.25 lakh meals to more than 1.6 lakh meals per day."
+     }
+    ],
+    "watch": "The call gives conflicting base figures for e-catering, and the business remains small relative to the group."
+   },
+   {
+    "name": "Rail Neer capacity expansion (two brownfield, four greenfield plants)",
+    "kind": "capacity",
+    "what": "Installed capacity is 17.77 lakh bottles a day, down from 18.4 lakh after one plant closed, against demand that is much higher. IRCTC is expanding Ambernath (from 2 to 3 lakh bottles a day) and Danapur (from 1 to 2 lakh), with a partner already tied up for these. It is also building four new plants at Prayagraj, Mysore, Ranchi and Bhagalpur, where land is allotted at Prayagraj and Mysore and confirmed at Ranchi. The Board has sanctioned the plants.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board sanction reported in the Q3 FY26 call (February 2026)",
+    "numbers": {
+     "revenue_cr": 391,
+     "revenue_period": "FY26 Rail Neer segment revenue",
+     "share_of_sales_pct": null,
+     "growth_pct": 3.17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Adding 'around 25% to 30% capacity' in about 1.5 years (Q3 FY26). The latest call says new plants may spill into the next financial year, while the two expansions should be finalised this year.",
+     "market": "Rail Neer serves about 50-60% of demand depending on season"
+    },
+    "numbers_note": "The timeline slipped: Q3 FY26 said about 1.5 years, while T1 (August 2026) says the new plants 'can easily extend to the financial year beyond '26, '27'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "25-30% more capacity on a segment with ₹391 crore of FY26 revenue would add roughly ₹100 crore at full use, under 2% of ₹5,612 crore sales.",
+    "earnings_effect": "Low-margin business. The segment margin was about 10% in Q1 FY27, down from about 14% as resin costs rose.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For Danapur, we are trying to increase from 1 lakh to 2 lakh bottles per day. Other than that, we are coming with upcoming four new plants, Prayagraj, Mysore, Ranchi, and Bhagalpur."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we'll be adding around 25% to 30% capacity in say -- in 1.5 years."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the timeline can easily extend to the financial year beyond '26, '27."
+     }
+    ],
+    "watch": "Land, water quality (Bhagalpur land was rejected) and timelines have already slipped."
+   },
+   {
+    "name": "MICE (meetings and events) business in tourism",
+    "kind": "business_line",
+    "what": "IRCTC has started organising meetings and events. It ran the Indo-ASEAN Mart in Bangkok for the Ministry of External Affairs, with 11 countries participating. It plans to target ministries, state governments and PSUs through five clusters backed by PPP partners.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Started by Q2 FY26 (November 2025 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Minimum margin of 8%",
+     "market": "Government and semi-government organisations including PSUs"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given for MICE.",
+    "earnings_effect": "A minimum margin of 8%, which is below the tourism segment's Q4 FY26 margin of 16%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "I am happy to inform you that we have started taking up MICE event."
+     },
+     {
+      "doc": "T4",
+      "quote": "You see, it will be what we have thought of as a minimum margin of 8% will keep."
+     }
+    ],
+    "watch": "There has been no update on MICE in the later calls, so scale is unknown."
+   },
+   {
+    "name": "E-ticketing platforms for non-railway clients",
+    "kind": "customer_class",
+    "what": "IRCTC is selling its e-ticketing expertise outside the railways. Examples include Char Dham Heli Yatra and agreements with the Union Territory of Lakshadweep Administration, Andaman and Majuro. This opens government transport clients beyond Indian Railways.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreements cited in the Q1 FY27 call (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is reported within non-convenience fees (₹113 crore in Q1 FY27 in total), and no separate figure is given. These are small, niche contracts.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are trying to take advantage by utilizing our e-ticketing expertise, like we have done in Char Dham Heli Yatra."
+     },
+     {
+      "doc": "T1",
+      "quote": "Then we have signed an agreement with UTLA, Union Territory of Lakshadweep Administration, with Andaman and with Majuro."
+     }
+    ],
+    "watch": "No revenue has been disclosed, and the scale is likely small."
+   },
+   {
+    "name": "Train naming rights and non-fare revenue on Tejas trains",
+    "kind": "product",
+    "what": "For the first time a Tejas Express is being named after a brand (Sprite Tejas Express). This sits alongside vinyl wrapping and in-coach advertising under a non-fare revenue policy, aimed at improving the profitability of IRCTC's two private Tejas trains.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced around August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management says 'there are amounts fixed' but gives no figure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It applies to two trains; total Tejas revenue was about ₹50 crore in Q3 FY26.",
+    "earnings_effect": "Meant to improve the viability of the Tejas trains; no amount is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So now it has come up for the first time and let me inform you the naming of the train of Tejas Express is being done for the very first time."
+     },
+     {
+      "doc": "T1",
+      "quote": "Like you can have LIC Tejas Express, you have a Sprite Tejas Express."
+     }
+    ],
+    "watch": "It is limited to two trains and is immaterial to group sales."
+   },
+   {
+    "name": "Branded catering players and quality-led catering pilots",
+    "kind": "partnership",
+    "what": "Guided by the Ministry, IRCTC is considering bringing branded catering players and automated, hygienic kitchens into train catering. It ran proof-of-concept pilots on six trains, paying licensees more to improve food. It also signed a third-party food safety audit MoU with QCI.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pilots began in Q1 FY26; branded-player concept described as nascent in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Pilots to end: four trains in Q2, two in Q3, none in Q4 FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a quality and policy change within the existing catering business. No incremental revenue is stated.",
+    "earnings_effect": "Cost so far. The pilots hit catering profit by more than ₹4 crore in Q1 FY27, which management expects to fade by Q4 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "so we are also thinking in a guided by ministry of bringing in branded players."
+     },
+     {
+      "doc": "T1",
+      "quote": "So in this quarter, the impact of that proof of concept on six trains around about maybe around more than INR4 crores, was impacted"
+     }
+    ],
+    "watch": "This is still at policy formulation, and it is unclear whether branded players add to or dilute IRCTC's share of catering economics."
+   },
+   {
+    "name": "Prepaid catering in Amrit Bharat trains",
+    "kind": "business_line",
+    "what": "The Railways' policy allowing prepaid catering on Amrit Bharat trains is out. IRCTC serves about 15 Amrit Bharat trains, none yet on the prepaid model, and is putting systems in place.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Policy noted in the Q2 FY26 call (November 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "IRCTC provides mobile catering on 1,318 trains, of which about 15 are Amrit Bharat"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or train count is given for prepaid Amrit Bharat catering.",
+    "earnings_effect": "Management says it 'will give us a good gain'; no figure is given.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "At the moment none of the Amrit Bharat trains we are running on pre-paid model but yes, the policy is out."
+     }
+    ],
+    "watch": "Not mentioned in the later calls, so there is no evidence of rollout."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-13",
+    "what": "Organising the Indo-ASEAN Mart in Bangkok (MICE event, 11 countries)",
+    "customer": "Ministry of External Affairs",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "We participated in PATA, and we have been given by MEA this work, not to Ministry of Tourism."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "E-ticketing platform agreements for island administrations",
+    "customer": "Union Territory of Lakshadweep Administration; Andaman; Majuro",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Then we have signed an agreement with UTLA, Union Territory of Lakshadweep Administration, with Andaman and with Majuro."
+   },
+   {
+    "date": "2026-08-13",
+    "what": "Naming and advertising rights on a Tejas Express",
+    "customer": "Sprite",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Like you can have LIC Tejas Express, you have a Sprite Tejas Express."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-15",
+    "kind": "mou",
+    "with": "Quality Council of India (QCI)",
+    "what": "Digital, independent third-party food safety and hygiene audits of IRCTC mobile and static catering units",
+    "opens": "Quality assurance in catering; no new revenue stated",
+    "value_cr": null,
+    "doc": "F052",
+    "quote": "the Indian Railway Catering and Tourism Corporation Limited (IRCTC) has signed a strategic Memorandum of Understanding (MoU) with the Quality Council of India (QCI)."
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "technology_tie_up",
+    "with": "Technology service provider (unnamed) for iPay",
+    "what": "Technology partner required by the RBI for the payment aggregator licence application",
+    "opens": "The payment aggregator business",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "At the same time, they wanted a TSP to be finalized, where there is a technological service provider, which we have already engaged."
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "partnership",
+    "with": "HDFC Bank, RBL Bank, State Bank of India, Bank of Baroda",
+    "what": "E-wallet loyalty programme",
+    "opens": "Non-convenience fee income; loyalty income was ₹21.88 crore in Q3 FY26",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "E-wallet loyalty program with four banks, I think HDFC Bank, RBL Bank, State Bank of India, and Bank of Baroda, has grown around INR3 crores."
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "partnership",
+    "with": "Unnamed partner for Rail Neer plant expansion",
+    "what": "Expansion of the Ambernath (2 to 3 lakh bottles a day) and Danapur (1 to 2 lakh) plants",
+    "opens": "More bottled-water capacity",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, we have already tied up with the partner."
+   },
+   {
+    "date": "2026-08-13",
+    "kind": "technology_tie_up",
+    "with": "Akamai",
+    "what": "Bot mitigation and content delivery for the ticketing site",
+    "opens": "Protecting the ticketing platform from spurious agent traffic",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "For this, we have built a regimen other than employing Akamai, who does the bot mitigation and CDN delivery, content delivery network, by offloading the static content, and other agencies who try to ensure that these scurries do not come in."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rail passenger traffic is growing about 8% a year and more trains, including Vande Bharat, are being added. This lifts catering and ticketing volumes.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Plus considering the fact that there will be increase in number of passengers, there will be increase in number of trains, the 20 trains will be included, and there is 8% growth in passengers also year-on-year from the railways figure."
+   },
+   {
+    "condition": "The West Asia crisis pushed up petroleum-based resin costs for Rail Neer bottles. Rail Neer margin fell to about 10% from about 14%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Due to the increase of petroleum product due to West Asia crisis, the material cost increased from INR55 crores to INR61 crores."
+   },
+   {
+    "condition": "UPI's share of ticket payments rose to 51.22%. UPI carries a lower convenience fee, which holds back ticketing revenue, and the fee itself is set by policy and has not been raised for years.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "UPI is something which has grown. It has grown, that is why it is digging into your profits."
+   },
+   {
+    "condition": "The GST tribunal accepted the anti-profiteering report against IRCTC. It ordered IRCTC to deposit about ₹50.4 crore plus 18% interest from June 2019.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F051",
+    "quote": "IRCTC has now been directed to deposit the profiteered amount as calculated, i.e ₹50,41,44,461/- along with interest @ 18% as per Rule 133(3)(c) of the CGST Rules, 2017 w.e.f. 28.06.2019,"
+   },
+   {
+    "condition": "A Railway Board circular sets new trial guidelines for onboard catering on 39 Vande Bharat trains and all new chair-car Vande Bharats for two years, to bring in reputed service providers. IRCTC says the impact is still to be assessed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F057",
+    "quote": "Railway Board (Ministry of Railways) vide its Commercial Circular dated 3rd December 2026 has issued broad guidelines for onboard catering services on a trial basis for a period of 2 years in selected 39 Vande Bharat Trains."
+   }
+  ],
+  "summary": "IRCTC is mostly growing its existing franchise rather than starting new businesses. Catering grew 34% in Q1 FY27 on prepaid and Vande Bharat trains, and that is already a large part of sales. The genuinely new lines are a payment aggregator business (iPay), a unified travel portal for cross-selling, MICE events, and e-ticketing platforms sold to non-railway clients. iPay is the largest opportunity, aiming at about ₹70,000 crore of IRCTC's own payment flow against ₹13,000 crore today. But the RBI licence is still pending and no revenue or fee economics are given, so it cannot be sized. The 20 planned Vande Bharat Sleeper trains would add about ₹120 crore of licence fees, roughly 2% of ₹5,612 crore sales. Rail Neer capacity expansion (25-30% more) and e-catering (₹22 crore a quarter) each stay under 2% of sales. These additions come at lower margins than ticketing: prepaid catering bears 5% GST without credit, MICE targets 8%, and platform investment, catering pilots and a ₹20 crore HR charge pulled Q1 FY27 EBITDA margin down to 28%. What is unproven: the RBI licence, recovery of non-convenience fees to about ₹150 crore a quarter, Rail Neer plant timelines (already slipping), and the effect of the December 2026 Vande Bharat catering guidelines.",
+  "nothing_new_because": null
+ }
+}

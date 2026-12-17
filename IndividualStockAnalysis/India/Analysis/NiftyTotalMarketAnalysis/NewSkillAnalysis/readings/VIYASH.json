@@ -1,0 +1,1048 @@
+{
+ "symbol": "VIYASH",
+ "stamp": "9d42c511845bd3afa638a2b29ef5cedd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:03:22",
+ "usage": {
+  "input": 133024,
+  "output": 16611,
+  "seconds": 136
+ },
+ "cost_usd": 0.8643160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3712.0,
+   "sales_prev_ttm_cr": 2818.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 988.0,
+   "sales_growth_latest_quarter": 0.1623529411764706,
+   "opm_pct": 17.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 565
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864000",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746309",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635361",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526184",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451780",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859499",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106738348",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — ESOP Allotment",
+    "doc_id": "106436762",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Sequent Scientific Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445683",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445690",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-16",
+    "title": "General Updates — Newspaper publication Q2 FY26 Results",
+    "doc_id": "106446968",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Scheme of Arrangement — Intimation of the Pronouncement by Hon''ble NCLT, Hyderabad Bench approving Composite Scheme of amalgamation",
+    "doc_id": "106449270",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Press Release — a press release dated November 18, 2025, titled \"Press Release\".",
+    "doc_id": "106449334",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Scheme of Arrangement — Written order of NCLT, Hyderabad Bench.Arrangement",
+    "doc_id": "106449859",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Scheme of Arrangement — Certified order passed by NCLT Hyderabad Bench",
+    "doc_id": "106451134",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Scheme of Arrangement — Update on merger scheme",
+    "doc_id": "106452678",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106456546",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — ESOP Allotment",
+    "doc_id": "106466014",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Outcome of Board Meeting — Board meeting held on December 16, 2025.",
+    "doc_id": "106469602",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106469607",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Scheme of Arrangement — Scheme of Arrangement-Update",
+    "doc_id": "106469615",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Cessation — Resignation of Mr Ashish Kakabalia as SMP of the company w.e.f. December 23, 2025.",
+    "doc_id": "106475479",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Allotment of ESOP",
+    "doc_id": "106482558",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Name Change — Sequent Scientific Limited has informed the Exchange that the name has been changed from SequentScientific Limited to Viyash Scientific Limited",
+    "doc_id": "106492895",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Name and Symbol Change — SEQUENT: Members of the Exchange are hereby informed that the name of Sequent Scientific Limited shall be changed to Viyash Scientific Limited and symbol be changed to VIYASH w.e.f. January 23, 2026.",
+    "doc_id": "106500891",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Press Release Viyash Scientific announces partnership with Boehringer Ingelheim toexpand companion animal portfolio in India\".",
+    "doc_id": "106504822",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — ESOP Allotment",
+    "doc_id": "106511201",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Viyash Scientific Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522483",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106522507",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106522674",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".",
+    "doc_id": "106522693",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Updates — 'Allotment of Equity Shares under Sequent Scientific Limited Employee Stock Option Plan 2020'.",
+    "doc_id": "106542778",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — ESOP Allotment",
+    "doc_id": "106545778",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Report On Distribution Of Sale Proceeds Of Fractional Shares",
+    "doc_id": "106553961",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Resignation — Resignation of Mr Mr Greg Andrews and Mr Fabian Martin Kausche as Non- Execut of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574953",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Clarification letter on Intimation submitted on March 30, 2026'.",
+    "doc_id": "106575510",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Allotment of Equity Shares under Sequent Scientific Limited Employee Stock Option Plan 2020",
+    "doc_id": "106578809",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Change in Domain name and website of the Company",
+    "doc_id": "106594008",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026.",
+    "doc_id": "106596739",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Appointment of Directors as Non- Executive Director of the company w.e.f. April 22, 2026.",
+    "doc_id": "106596764",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — allotment of equity shares under the Company's ESOP Scheme.",
+    "doc_id": "106603154",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Viyash Scientific Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629938",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629946",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release for quarter and year ended 31 March 2026\".",
+    "doc_id": "106630089",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — General Updates-Acquisition",
+    "doc_id": "106657372",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Press Release — a press release dated Jun 08, 2026.",
+    "doc_id": "106657374",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106689728",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106701691",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — letter to the shareholder",
+    "doc_id": "106701961",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates - Intimation under Regulation 30 of SEBILODR",
+    "doc_id": "106705294",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — ESOP Allotment",
+    "doc_id": "106721027",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Viyash Scientific Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736363",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — General Updates Allotment of ESOP under Viyash Scientific Limited -Employee Stock Option Scheme 2026",
+    "doc_id": "106736399",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release for Q1 FY 2026-27\".",
+    "doc_id": "106736652",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — ESOP Allotment",
+    "doc_id": "106769339",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Update on proposed acquisition of BioForLife Italia S.r.l",
+    "doc_id": "106775160",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Allotment of ESOP",
+    "doc_id": "106784211",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Acquisition — Completion of acquisition of BioForLife Italia S.r.l",
+    "doc_id": "106805180",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Allotment of ESOP",
+    "doc_id": "106810764",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106822755",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Acquisition — the update on Incorporation of step down wholly owned Subsidiary in vietnam.",
+    "doc_id": "106840035",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Viyash Scientific Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859194",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release for Q2 FY27\".",
+    "doc_id": "106859473",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Updates — 'Change in Corporate Office address of Registrar and Share Transfer Agent.",
+    "doc_id": "106869501",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106883400",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Resignation — Resignation of Mr Anuj Poddar as Non- Executive Director of the company w.e.f. December 10, 2026.",
+    "doc_id": "106883401",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106883416",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Viyash Scientific (formerly SeQuent Scientific) is an integrated drug maker covering both animal and human health. It makes active pharmaceutical ingredients (APIs), does contract development and manufacturing for drug originators and specialty firms, sells animal-health formulations in Europe, emerging markets (Turkey, Brazil, Mexico) and India, and sells human generic formulations in the US. In Q2 FY27, formulations were ₹559 crore of ₹986 crore global sales (about 57%) and APIs were ₹415 crore (about 42%). Within formulations, Europe was ₹186 crore, emerging markets ₹203 crore, India ₹50 crore and the US ₹119 crore. Management says the US business is human health, about 10% of revenue, and the other formulation regions are animal health. It describes APIs as roughly two-thirds human and one-third animal.",
+  "new": [
+   {
+    "name": "SeQuent–Viyash merger: human-health APIs and US generics added to an animal-health company",
+    "kind": "acquisition",
+    "what": "Under a court-sanctioned amalgamation, the listed animal-health company SeQuent absorbed the Viyash group. Viyash brought human-health APIs, intermediates, contract manufacturing (CDMO) and a US generic formulations business. The NCLT approved the scheme in November 2025 and the company was renamed Viyash Scientific in January 2026. FY26 was the first full year of combined results: revenue of ₹3,420 crore and adjusted EBITDA of ₹702 crore, up 59.6%.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "NCLT sanction on 18 November 2025; first combined quarterly results for Q3 FY26",
+    "numbers": {
+     "revenue_cr": 3420,
+     "revenue_period": "FY26 combined entity",
+     "share_of_sales_pct": null,
+     "growth_pct": 13.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Synergies tracking about ₹60 crore annualised, rising to ₹125–150 crore over the next 12–18 months; an aspiration of US$1 billion revenue by 2032 (about 17–18% CAGR)",
+     "market": null
+    },
+    "numbers_note": "No figure is stated for the combined human-health share. From stated figures: US formulations were about ₹426 crore in FY26, and human APIs are about two-thirds of FY26 API sales of ₹1,491 crore. Together that is roughly 40% of FY26 sales.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "US formulations (₹400–420 crore, about 10% of revenue) plus human APIs (about two-thirds of API sales of roughly ₹1,500 crore) already come to about 40% of sales.",
+    "earnings_effect": "Higher margins. Gross margin rose 321 bps to 54.3% in FY26 and EBITDA margin rose 590 bps to 20.5%. Further cost and manufacturing synergies are expected.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Yesterday, the National Company Law Tribunal, the NCLT, has allowed the petition for merger and approved the scheme of merger between SeQuent and the Viyash Group of companies."
+     },
+     {
+      "doc": "T3",
+      "quote": "But next 12 to 18 months, it's going to happen that INR125 crores, INR150 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, today it's maybe two-third Human, one-third Animal."
+     }
+    ],
+    "watch": "The ESOP charge (about ₹148–149 crore in FY27) and minority interests (about 16–17% of profit) dilute the benefit to shareholders. The larger synergies still depend on regulatory approvals."
+   },
+   {
+    "name": "Companion-animal (pet) medicines business",
+    "kind": "business_line",
+    "what": "The company is building a branded generic business in medicines for dogs and cats, alongside its traditional farm-animal portfolio. Management calls this its number-one strategic growth area. Steps taken so far: distributing Boehringer Ingelheim pet products in India, buying BioForLife in Italy, doubling the animal-health R&D team and tripling its spend. Management expects about US$30 million of companion-animal sales in FY27, including BioForLife, which is growth of about 60%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Focus widened from farm animals to companion animals from last year, as management said in May 2026; R&D and manufacturing build-out during FY27",
+    "numbers": {
+     "revenue_cr": 255,
+     "revenue_period": "FY27 expected (about US$30 million including BioForLife)",
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "150 million-200 million companion animals by 2032",
+     "market": "Europe addressable about US$1 billion. The targeted markets for the 2029 patent expiries are about US$1.5 billion, excluding the US."
+    },
+    "numbers_note": "US$30 million converted at ₹85 per US$, since the documents give no rate. Management said 'today still we are at 10% level', which is ambiguous. The FY27 figure is about 7% of LTM sales of ₹3,712 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY27 revenue of about ₹255 crore is roughly 7% of LTM sales of ₹3,712 crore, growing about 60%. The big generic launches come only from February–March 2029 (FY30), and the US$150–200 million target is for 2032.",
+    "earnings_effect": "Management says companion-animal gross margins are better than the rest of the business. For now it is an investment phase: animal-health R&D is at least ₹40 crore a year, and management says EBITDA margins are not growing because the company is investing for the future.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I think this year, companion animal, we are going to do, including the BFL, close to $30 million, which is actually growth of around 60%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Companion animal gross margins are better. But the majority chunk is going to come from 29, because today still we are at 10% level."
+     },
+     {
+      "doc": "T2",
+      "quote": "All put together, we mentioned 150 million-200 million companion animals by 2032."
+     }
+    ],
+    "watch": "Most of the growth depends on Day-1 generic launches in 2029 that have not yet been filed or approved, and on market access that is not yet built."
+   },
+   {
+    "name": "BioForLife Italia acquisition",
+    "kind": "acquisition",
+    "what": "The company bought 100% of BioForLife Italia, a Milan-based marketer and distributor of companion-animal products, through its Irish subsidiary Alivira. The deal brings about 85–90 pet products and a salesforce covering about 85% of Italian vet clinics. It closed on 1 October 2026 and will be consolidated from Q3 FY27. The company is now registering an initial 10 BioForLife products in its other markets.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Binding agreement 8 June 2026; SPA 21 July 2026; completed 1 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Benefits expected to start flowing in the next two to three years; natural growth in Italy of double digits",
+     "market": null
+    },
+    "numbers_note": "Consideration is EUR 16.975 million (EUR 15.0 million at closing plus EUR 1.975 million deferred). No ₹ conversion is given in the documents. Management also said BioForLife 'still they do 10 million actually', currency unstated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The purchase price is about EUR 17 million, and management describes BioForLife's own products as giving only small 10–20% increases. Its main value is as a launch pad for the wider companion-animal pipeline.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have closed the acquisition of BioForLife effective from 1st October, and the results will be consolidated from Q3 FY27 onwards."
+     },
+     {
+      "doc": "F038",
+      "quote": "The aggregate consideration for the transaction is EUR 16.975 million, structured as follows:"
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the benefits to start flowing in next two-three years."
+     }
+    ],
+    "watch": "An analyst on the calls pointed to past Indian acquisitions in Europe that struggled, including SeQuent's Alivira deal. Integration and cross-registrations take 15–24 months."
+   },
+   {
+    "name": "Day-1 generic launch pipeline for companion-animal blockbusters, with a dedicated Ambernath tablet plant",
+    "kind": "product",
+    "what": "The company is developing generics of major pet drugs whose patents expire from 2029, aiming to launch on the first day after expiry in Europe, Brazil, Turkey, Mexico, India and Southeast Asia. Steps taken: R&D tripled, a dedicated companion-animal tablet facility under construction at Ambernath for commissioning in Q1 FY28, and a Europe-approved partner site in Turkey as backup. The opportunity matters because three or four of these products together carry about US$3 billion of branded sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Initiated in FY27; first launches expected in calendar 2029 (February–March 2029, which falls in FY30)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commission the plant by Q1 FY28; launches from 2029; management aims for 10–15% market share",
+     "market": "Brand value about US$3 billion for three to four products (all markets). Targeted markets about US$1.5 billion, excluding the US."
+    },
+    "numbers_note": "Total group capex is guided at about ₹140–150 crore this year and around ₹150 crore a year for the next two years. The plant's own cost is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give a market size but no revenue target for these launches. Revenue only begins in FY30, at the edge of a three-year horizon.",
+    "earnings_effect": "Investment phase now (higher R&D spend and pre-operating costs). Management notes that animal-health generic prices fall to only about 60–70% of the originator's price, far less than in human generics.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This is going to be commissioned by Q1 FY28, and the time is sufficient to meet the launch requirements of FY29."
+     },
+     {
+      "doc": "T1",
+      "quote": "But our targeted market itself actually coming where we see, it is coming to close to $1.5 billion."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capex initiated for new tablet facility"
+     }
+    ],
+    "watch": "Success needs timely approvals and plant audits plus front-end access, all against other generic entrants on the same expiry dates."
+   },
+   {
+    "name": "Boehringer Ingelheim companion-animal distribution in India",
+    "kind": "partnership",
+    "what": "The company signed an exclusive agreement to distribute Boehringer Ingelheim's companion-animal products in India. Distribution started around February 2026. Management says it will use this as the platform for its whole Indian pet business, and Indian formulations grew strongly in both own and distributed products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced January 2026; distribution from about February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "India pet medicines are described as 'going to be a few hundred crores'"
+    },
+    "numbers_note": "No revenue is given for the Boehringer products. Total India formulations were ₹50 crore in Q2 FY27, up 39%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "All of India formulations, own and distributed together, are only about 5% of quarterly sales. The Boehringer portion is not disclosed.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And as you know, we have already signed an exclusive distribution agreement with the Boehringer Ingelheim, which is one of the innovator companies."
+     },
+     {
+      "doc": "T1",
+      "quote": "Indian formulation also witnessed strong growth across both own and distributed products."
+     }
+    ],
+    "watch": "Distribution margins and the partnership's terms and duration are not disclosed."
+   },
+   {
+    "name": "Oncology / high-potent finished dosages for the US",
+    "kind": "technology",
+    "what": "The company has commissioned a finished-dosage oncology R&D centre in Hyderabad that can handle the most potent drugs (OEB 4 and 5) and run pilot batches. It has also tied up with a partner manufacturer that has an oncology plant. The aim is to become fully integrated in cancer generics, from its existing oncology APIs to finished products, mostly Para IV patent-challenge filings for the US.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Formulation work initiated in the 12 months before August 2026; R&D centre commissioned in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Material contribution in FY30; the big formulation revenue starts after 2030",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target or market size is given, and material revenue is only expected from FY30.",
+    "earnings_effect": "Not stated for this line. Management says gross margins would spike only if the company wins an exclusive launch.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently, we commissioned a new oncology finished doses R&D centre."
+     },
+     {
+      "doc": "T1",
+      "quote": "2029 or 2030. FY30, you can expect."
+     },
+     {
+      "doc": "P1",
+      "quote": "Isolator-based facility to handle high-potent molecules"
+     }
+    ],
+    "watch": "Para IV patent challenges can end with one competitor or ten, and revenue is four or more years away."
+   },
+   {
+    "name": "CDMO and lifecycle-management supply to originators",
+    "kind": "customer_class",
+    "what": "This is contract development and manufacturing for innovator companies whose drugs are coming off patent, plus co-development work for specialty generic companies. Management puts the innovator lifecycle business at a base of about ₹200–225 crore and expects 40% growth in FY27. It works with 8–10 large innovators, and 16-plus specialty products target launches from 2029 to 2035.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Viyash began CDMO in the 12–18 months before November 2025",
+    "numbers": {
+     "revenue_cr": 225,
+     "revenue_period": "Base for FY27 (stated as ₹200–225 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Innovator lifecycle business to grow at least 40% in FY27",
+     "market": null
+    },
+    "numbers_note": "Upper end of the stated ₹200–225 crore range used. In February 2026 management separately cited ₹70–90 crore of pure CDMO/CMO revenue for FY26.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "A base of ₹200–225 crore is about 6% of LTM sales of ₹3,712 crore. Growing 40% in FY27 would take it to roughly ₹300 crore, while the specialty-partner products launch only from 2029.",
+    "earnings_effect": "Management calls innovator business 'quite sustainable and reasonably profitable'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "FY27, I can say, at least innovative business on this life cycle management, I am expecting to grow 40% and the base is around INR200 crores, INR225 crores on that."
+     },
+     {
+      "doc": "T3",
+      "quote": "Innovator business is quite sustainable and reasonably profitable business."
+     }
+    ],
+    "watch": "Innovator qualification typically takes three to five years, and new contracts are small development deals with launches in 2034."
+   },
+   {
+    "name": "Exclusive first-filer US generic launch expected next year",
+    "kind": "product",
+    "what": "The company is the only filer, and fully backward-integrated, for a US generic whose market is about US$90 million, and expects to launch it next year. In Q2 FY26 a similar exclusive launch gave about US$5 million of sales in 45 days at gross margins above 90%. Management says a Day-1 launch can hold 50–60% market share.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Filed; launch expected next year (FY28)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Product size about US$90 million (about ₹765 crore at ₹85 per US$)"
+    },
+    "numbers_note": "₹85 per US$ assumed; the documents give no rate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the market size is given; the company's own revenue from the launch depends on exclusivity and price erosion, which are not stated.",
+    "earnings_effect": "The earlier exclusive launch carried gross margins above 90%, so a win would lift margins temporarily.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are expecting next year one big launch exclusive, okay? At this time, we are only one filer."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, that product size is about $90 million."
+     }
+    ],
+    "watch": "There is 'a small litigation', and exclusivity windows are short, as the steep drop after the Q2 FY26 launch showed."
+   },
+   {
+    "name": "Vietnam and other new animal-health geographies",
+    "kind": "geography",
+    "what": "The company incorporated Alivira Vietnam in October 2026 and has started product registrations, with commercial sales expected early next year. It is mainly a farm-animal market. Management is also exploring Australia and Canada for companion-animal filings.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiary incorporated 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR 3 - 5 million going forward next couple of years (as stated)",
+     "market": null
+    },
+    "numbers_note": "The transcript says 'INR 3 - 5 million', which is probably meant as US$. Either way the figure is small.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even read as US$3–5 million (about ₹25–43 crore), it is around 1% of ₹3,712 crore sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We completed registration of our entity in Vietnam, and product registration has been started already, and we expect commercial sales to start from early next year."
+     },
+     {
+      "doc": "F054",
+      "quote": "Alivira Vietnam Company Limited has been incorporated in Vietnam on October 30, 2026"
+     }
+    ],
+    "watch": "Registrations and commercial build-out in a new market can slip."
+   },
+   {
+    "name": "API capacity additions (Nalgonda 128 KL block, Albendazole expansion)",
+    "kind": "capacity",
+    "what": "A new 128 KL manufacturing block at Viyash-IV in Nalgonda has received all approvals, adding capacity for in-demand APIs. Separately, Albendazole capacity was more than doubled and the Vizag site gained US approval. These support animal-health API growth of 20% or more from a base of about ₹400 crore.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Albendazole commercialisation from July 2026; Nalgonda block approved by Q2 FY27",
+    "numbers": {
+     "revenue_cr": 400,
+     "revenue_period": "FY26 animal-health API base",
+     "share_of_sales_pct": null,
+     "growth_pct": 20,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Animal-health API growth of 20%-plus; total API growth mid-teens in FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an expansion of an existing business, and the documents do not size the new block's revenue.",
+    "earnings_effect": "Not stated for the block. Management expects gross margins to hold at 54–55%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "128 KL Additional capacity"
+     },
+     {
+      "doc": "T1",
+      "quote": "Last year base was close to INR 400 crores. I also said it's going to grow 20% plus percentage."
+     }
+    ],
+    "watch": "First-half API growth was only about 8%, so the full-year guidance needs a strong second half."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Commercial supply of Albendazole for the US to a customer. Management expects about 3–4 million this year (currency unstated, probably US$).",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Like last quarter, we commercialized one product, albendazole for U.S. So that's coming 3, 4 million this year kind of thing."
+   },
+   {
+    "date": null,
+    "what": "A CDMO development contract with a specialty company for a product launching in 2034, at about US$1.6–1.7 million of development cost (about ₹14 crore at ₹85 per US$). Management said the company 'may end up signing' it this quarter.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "this quarter, we may end up signing one product, close to $1.6 -1.7 million development cost, which is coming for launch 2034."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-01",
+    "kind": "acquisition",
+    "with": "BioForLife Italia s.r.l. (Italy)",
+    "what": "Purchase of 100% of a companion-animal marketer and distributor",
+    "opens": "A direct Italian pet market, 85–90 products and vet-clinic coverage, plus a European launch pad for the company's pipeline",
+    "value_cr": null,
+    "doc": "F051",
+    "quote": "Consequently, BFL Italy has become a step-down wholly owned subsidiary of the Company with effect from October 1, 2026."
+   },
+   {
+    "date": "2026-01-22",
+    "kind": "partnership",
+    "with": "Boehringer Ingelheim",
+    "what": "Exclusive distribution of its companion-animal products in India",
+    "opens": "An Indian companion-animal portfolio and platform",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "And as you know, we have already signed an exclusive distribution agreement with the Boehringer Ingelheim, which is one of the innovator companies."
+   },
+   {
+    "date": "2025-11-18",
+    "kind": "acquisition",
+    "with": "Viyash Life Sciences group (via a composite scheme of amalgamation)",
+    "what": "Merger of the Viyash group into SeQuent",
+    "opens": "Human-health APIs, US generic formulations and CDMO",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Yesterday, the National Company Law Tribunal, the NCLT, has allowed the petition for merger and approved the scheme of merger between SeQuent and the Viyash Group of companies."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "An unnamed strategic manufacturer with an oncology site",
+    "what": "Manufacturing tie-up for high-potent oncology formulations",
+    "opens": "Oncology finished-dose manufacturing",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we tied up with one of the strategic manufacturers who is having oncology manufacturing site."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "An unnamed partner in Turkey with a Europe-approved facility",
+    "what": "Backup manufacturing site and Turkey launch base for companion-animal products",
+    "opens": "Earlier, de-risked companion-animal launches in Turkey and Europe",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "That's where we are working actually these markets from Turkey with a partner, which is going to be Europe approved facility."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Major companion-animal blockbuster drugs lose patent protection from 2029",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Majority big blockbusters are expiring from 29 in major countries."
+   },
+   {
+    "condition": "Generic adoption in pet medicines is rising as pet numbers and treatment costs grow",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We believe actually next three, four years, once you see the bigger launches comes in, 2029, 2030, definitely it is going to move to 70%-80% level."
+   },
+   {
+    "condition": "Animal-health generics see much smaller price falls than human generics",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "It tends to be more like 60%, 70% of the innovator's price."
+   },
+   {
+    "condition": "War-driven increases in raw material and solvent prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Second quarter is fully impacted, whatever is the raw material / solvent hikes because of war."
+   }
+  ],
+  "summary": "The biggest change is structural. The November 2025 merger turned SeQuent, a pure animal-health company, into Viyash Scientific, which also makes human-health APIs, does CDMO work and sells US generics. Human health is now roughly 40% of sales, and margins have risen to about 21%. The main new growth bet is companion-animal (pet) medicines. That business is expected at about US$30 million (about ₹255 crore, roughly 7% of sales) in FY27, growing about 60%, helped by the BioForLife acquisition in Italy and the Boehringer Ingelheim distribution deal in India. Management targets US$150–200 million of pet-medicine sales by 2032. That target rests on Day-1 generic launches of blockbusters losing patents in 2029, supported by a dedicated Ambernath plant due in Q1 FY28. Innovator CDMO work (about ₹200–225 crore, guided to grow 40%) and a possible exclusive US generic launch next year are nearer-term adds. Oncology finished dosages and the Vietnam entry are small or years away. Pet products carry better gross margins, but for now the build-out is an investment phase that is holding margins flat. The 2029 launches, approvals and market access are all still unproven.",
+  "nothing_new_because": null
+ }
+}

@@ -106,17 +106,17 @@ From the documents:
 - *presentation of 17 Oct 2026* — “Net credit cost9 at 0.45%, down 28 bps YOY and 18 bps QOQ”
 - *presentation of 17 Oct 2026* — “Cost of funds decreased by 8 bps YOY”
 
-**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 18 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 29 Jun 2026 | CFO: effective | Rajeev Mantri takes over from Puneet Sharma (external); Chief Financial Officer (“CFO ”) and a Key Managerial Person nel of the Bank. resignation | 25 |
+| 29 Jun 2026 | CFO: effective | Rajeev Mantri takes over from Puneet Sharma (external); Chief Financial Officer. resignation | 25 |
 
-From the filings: “Puneet Sharma , Chief Financial Officer of the Bank has tendered his resignation on June 2 8, 2026 to pursue next phase of his professional journey.”
+From the filings: “Puneet Sharma, Chief Financial Officer of the Bank has tendered his resignation on June 28, 2026 to pursue next phase of his professional journey.”
 
 ## A newer company
 

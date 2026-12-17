@@ -1,0 +1,386 @@
+{
+ "symbol": "INDORAMA",
+ "stamp": "560e07e8f740983c48505752064b842b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:11",
+ "usage": {
+  "input": 44082,
+  "output": 6826,
+  "seconds": 55
+ },
+ "cost_usd": 0.312848,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4662.0,
+   "sales_prev_ttm_cr": 4891.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1341.0,
+   "sales_growth_latest_quarter": 0.0982800982800982,
+   "opm_pct": 8.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1079
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839837",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-23",
+    "title": "Investor presentation",
+    "doc_id": "106826835",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Indo Rama Synthetics (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435496",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435519",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — intimation of fixation of Cut-off Date to record the entitlement of the Members to cast their vote electronically and by way of Postal Ballot",
+    "doc_id": "106439472",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106444163",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106482445",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Report on Re-Lodgement of Transfer Request of Physical Shares'.",
+    "doc_id": "106494980",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Indo Rama Synthetics (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514891",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Board meeting held on January 31, 2026.",
+    "doc_id": "106514895",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106559260",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Submission of Audited Financial Results for Fourth Quarter and Year ended 31.03.2026.",
+    "doc_id": "106639845",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Indo Rama Synthetics (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640073",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 25, 2026.",
+    "doc_id": "106640085",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Cessation — Intimation of sad demise of Mr. Dhanendra Kumar, Independent Director of the Company and cessation w.e.f. May 28, 2026.",
+    "doc_id": "106646925",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Appointment of Additional Directors in the category of Non-executive Independent Directors and re-constitution of various Committees of the Board.",
+    "doc_id": "106712712",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Indo Rama Synthetics (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715574",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106715697",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Book Closure for the purpose of Annual General Meeting",
+    "doc_id": "106737744",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Disclosure under Reg 7(2) of SEBI(PIT) Regulations, 2015'.",
+    "doc_id": "106777675",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Indo Rama Synthetics (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106820069",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106820074",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release\".",
+    "doc_id": "106820613",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release\".",
+    "doc_id": "106820726",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indo Rama Synthetics is an integrated polyester maker with one manufacturing complex at Butibori, near Nagpur. It has 6.72 lakh tonnes a year of polyester capacity and makes polyester staple fibre (PSF), filament yarn (POY/FDY), draw textured yarn (DTY), polyester chips and bottle-grade PET resin. It sells to yarn spinners, non-woven makers, weavers, knitters and bottle/packaging manufacturers, and exports make up 5.59% of operating revenue. The presentation's product table, which is garbled in the extracted text, appears to show these revenue shares: PSF about 41%, DTY about 32%, bottle-grade PET resin about 23% and filament yarn about 2% (the filament figure excludes POY used internally). The company is about 38.56% held within the Thai Indorama Ventures group.",
+  "new": [
+   {
+    "name": "Specialty filament and specialty fibre expansion (~₹200 crore)",
+    "kind": "capacity",
+    "what": "The board has approved about ₹200 crore of new investment, split between the company and its wholly owned subsidiary Indorama Ventures Yarns Private Limited. The money will add extruders so the plants can make specialty yarns (cationic, dope-dyed, coloured) and specialty fibres, including hollow fibre. About 115-120 tonnes a day of semi-dull filament will be converted to specialty grades, a further roughly 70 tonnes a day of specialty filament will run on separate machines, and a fibre line that has long been closed will restart. Management says these are products the company does not make today, and that they earn higher margins than its commodity output.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval, presented in October 2026; commercial operations expected within calendar year 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "we expect around 15% growth in top line, and a 20% growth in EBITDA because of this investment, with a payback of less than 2 years; the chairman also put about INR100 crores of EBITDA from it in FY'28-29",
+     "market": null
+    },
+    "numbers_note": "The documents disagree on timing. The presentation says full benefits come in FY27-28, while the chairman on the call placed the roughly ₹100 crore EBITDA in FY28-29.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management guides to about 15% growth in sales from this project. If sales rise 15%, the new output would be about 13% of the enlarged total (15 divided by 115). Against trailing sales of ₹4,662 crore, a 15% addition would be roughly ₹700 crore.",
+    "earnings_effect": "Management expects about 20% higher EBITDA, which is more than the 15% sales gain, so the project should lift margins. The chairman says specialty products earn margins of about 15%, against roughly 9.9% for the company in H1 FY27. Funding is a mix of term loans and internal accruals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Based on the current estimates, we expect around 15% growth in top line, and a 20% growth in EBITDA because of this investment, with a payback of less than 2 years, subject to execution, ramp-up, and market conditions."
+     },
+     {
+      "doc": "T1",
+      "quote": "In filament, it will be around 115- 120 tonnes per day, which we will convert our semi-dull products to specialty for that 120 tonnes per day."
+     },
+     {
+      "doc": "T1",
+      "quote": "Some specialty products which we make, 10% to 15%, which gives a margin maybe 15%, but they are some specialty product"
+     }
+    ],
+    "watch": "Nothing has been built yet, and the sales and EBITDA guidance depends on on-time execution, ramp-up and whether the market takes specialty grades at premium margins."
+   },
+   {
+    "name": "Bottle-grade PET resin",
+    "kind": "product",
+    "what": "In June 2023 the company started commercial production of bottle-grade PET resin, with 2.28 lakh tonnes a year of capacity, as part of ₹628 crore of capex across FY23-FY24. The product is already about 23% of revenue. However, the chairman says the PET chip plant runs at only about 60%, while fibre and filament run at 100%. Raising PET output is his main lever for higher volumes.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Commercial production from June 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 23,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are trying to see that how we can increase the PET chip production, so that will increase the volume",
+     "market": null
+    },
+    "numbers_note": "The 23% share is read from the garbled product table in P1. The ₹628 crore capex covers all FY23-FY24 additions, not PET resin alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The product is already about 23% of revenue while running at about 60% utilisation. Higher utilisation could keep it at around a quarter of sales or push it somewhat higher, but the documents give no target.",
+    "earnings_effect": "The chairman says all product lines earn broadly similar margins, within 1-2% of each other. Better PET utilisation is described as a source of volume and of operating leverage.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In June, we commenced commercial production of bottle-grade PET resin with a capacity of 2.28 lakh tonnes per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "Secondly, actually we are operating the PET chip plant only at 60%."
+     }
+    ],
+    "watch": "Two years after start-up the plant is still only 60% utilised, and higher output depends on virgin PET staying competitive with recycled chips."
+   },
+   {
+    "name": "Expanded DTY (textured yarn) capacity at the subsidiary",
+    "kind": "capacity",
+    "what": "In June 2023 the subsidiary added 39 texturising machines, taking installed DTY capacity to 1.75 lakh tonnes a year. DTY is now about 32% of revenue. The chairman says DTY's share of sales will stay about the same, so this is an enlarged existing line rather than a new business.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "June 2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 32,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 32% share is read from the garbled product table in P1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "DTY is already about 32% of revenue, which is above the 25% mark. Management says the share will remain the same. The new specialty project and recovering PET volumes would dilute it slightly, which is why the band is 10-25%.",
+    "earnings_effect": "Management says export DTY margins used to be higher than the rest of the business but are not higher today.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Around the same time, our subsidiary commenced 39 additional DTY machines, textured machines, taking its total installed textured yarn capacity to 1.75 lakh tonnes per annum."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, draw textured yarn remains the same."
+     }
+    ],
+    "watch": "This is commodity capacity whose returns depend on yarn spreads and on export demand recovering."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "New domestic PTA capacity (IOCL at Paradip, GAIL at Mangalore, and Reliance) is expected from 2027-28. The chairman says Nagpur is the nearest customer for these plants, which could cut freight and import costs by perhaps 2-3%.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Indian Oil 1.2 million tonne per annum project at Paradip and GAIL 1.25 million tonne per annum facility at Mangalore could broaden domestic sourcing options as production becomes available and stabilizes."
+   },
+   {
+    "condition": "War in West Asia and disruption around the Strait of Hormuz pushed crude to about USD115. Raw materials rose 40-50%, and the supply problems cut H1 sales by 9.7%. Management says it passed the cost increases on to customers.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Geopolitical uncertainties, particularly in West Asia, continue to pose risk to energy and petrochemical supply chains, disruptions around key shipping routes, including Strait of Hormuz, is affecting raw material availability, freight, and insurance costs."
+   },
+   {
+    "condition": "New trade agreements are opening export demand for downstream textile customers: the India-UK agreement is in force from July 2026, with the India-EU FTA and a possible US deal to follow. Management hopes to lift exports from about 6% back to 20-25% of sales.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Beyond domestic demand, the India-UK trade agreement, which came into force in July 2026, creates opportunity for our downstream textile customers."
+   },
+   {
+    "condition": "Chinese competition is weakening as the rupee has fallen against the yuan (from about INR12 to INR14.5) and China moves out of commodity polyester.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So Chinese competition is getting away and going forward, I do not see much Chinese competition and our margin may be maintained."
+   },
+   {
+    "condition": "Anti-dumping duties and quality control orders (QCOs) on PTA and MEG have been removed or eased, which management says lowers raw-material costs for the industry.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "No anti-dumping duty, no QCO, textile agreement coming in place and PTA plant coming in place."
+   }
+  ],
+  "summary": "The one genuinely new initiative is a board-approved ₹200 crore specialty filament and fibre project, covering cationic, dope-dyed and hollow grades. It is not built yet and is expected to start commercial operations in calendar 2027. Management guides that it will add about 15% to sales and about 20% to EBITDA, with a payback of under two years. That would make it roughly 13% of a larger total against today's ₹4,662 crore of trailing sales, at margins near 15% versus about 9.9% now. The earlier expansions, bottle-grade PET resin (about 23% of revenue) and extra DTY capacity (about 32%), began in 2023 and are already large parts of the business. Their upside now comes from utilisation, since the PET plant runs at only about 60%. Industry changes, rather than new products, explain most of the recent recovery: duty and QCO relief on raw materials, weaker Chinese competition, new trade agreements, and new domestic PTA plants coming in 2027-28. Against these, West Asia supply disruption cut H1 sales by 9.7%. Still unproven are the execution and pricing of the specialty project, whether PET utilisation can be raised, and whether today's elevated margins hold once raw-material prices correct. The company states no order book and reports no new partnerships.",
+  "nothing_new_because": null
+ }
+}

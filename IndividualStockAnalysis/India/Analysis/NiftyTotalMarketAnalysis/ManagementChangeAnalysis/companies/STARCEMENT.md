@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## STARCEMENT — Star Cement Ltd.
 
@@ -6,66 +6,61 @@
 
 ### 1. What is changing
 
-**Ownership — A promoter leaves; no new one arrives.** The board approved reclassifying 29 members of the Chamaria Group, holding 6.05%, from promoter group to public. The company applied to NSE and BSE for no-objection on 10 February 2026. The promoter holding still stood at 58.11% in September 2026, so the reclassification appears pending.
+**Ownership — A promoter leaves; no new one arrives.** On 6 February 2026 the board approved moving the 29-member Chamaria Group, holding 6.05%, from the promoter group to the public category. The company applied to NSE and BSE on 10 February 2026. Exchange approval is not shown yet.
 
 | | Who | Kind | Stake before | Stake after |
 |---|---|---|---|---|
-| Outgoing | Chamaria Group (29 members) | founder family | 6.05% | 6.05% (to be held as public) |
+| Outgoing | Chamaria Group (29 members) | founder family | 6.052% | 6.052% (as public shareholders, not promoters) |
 | Incoming | — | — | — | — |
 
-**Final shareholding:** Outgoing promoter — Chamaria family (Chamaria Group): **6.05%**, kept as a public shareholder on completion; Staying promoter — Bhajanka family (Sajjan Bhajanka and persons acting together; Prem Kumar Bhajanka); Sanjay Agarwal family (Sanjay Agarwal with one person and one body corporate): **52.06%** on completion. *Basis: Derived: 58.11% promoter holding at 30 September 2026 less Chamaria's 6.05% at 31 December 2025; approval pending.*
+**Final shareholding:** Outgoing promoter — Chamaria family (Chamaria Group): **6.05%**, kept as a public shareholder on completion; Staying promoter — Bhajanka and Agarwal families (Remaining promoter group): **52.06%** (was 51.57%) on completion. *Basis: On exchange approval of the reclassification, using 31 Dec 2025 Chamaria holdings and the 30 Sep 2026 group total.*
 
-**How the promoter left:** Reclassification — Nobody arrives. The Chamaria Group is leaving by reclassification from promoter group to public under Regulation 31A, keeping its 6.05% shareholding. The board approved this on 6 February 2026 and the company applied to the exchanges on 10 February 2026. No exchange approval is shown.
+**How the promoter left:** Reclassification — The Chamaria Group is not selling shares. Its 29 members, holding 2,44,60,037 shares (6.052%), are being reclassified from promoter group to public under Regulation 31A. The board approved this, and the company asked the exchanges for no-objection on 10 February 2026.
 
 - mode: reclassification of promoters · control does not change
-- Management changing with it: None tied to the reclassification. Separately, on 22 May 2026 Tushar Bhajanka became Managing Director & CEO and Prem Kumar Bhajanka became Vice Chairman & Managing Director.
+- Why the seller is selling, in their words: “The board said the Chamaria Group meets the conditions of Regulation 31A(3)(b) of SEBI LODR for reclassification as public.”
+- Management changing with it: No board change is tied to the reclassification. Separately, on 22 May 2026 Tushar Bhajanka became MD & CEO and Prem Kumar Bhajanka became Vice Chairman & MD.
 
 **How it was structured, and the timeline:**
 
-**What is happening:** The board approved reclassifying 29 members of the Chamaria Group, holding 6.05%, from promoter group to public. The company applied to NSE and BSE for no-objection on 10 February 2026. The promoter holding still stood at 58.11% in September 2026, so the reclassification appears pending.
+**What is happening:** On 6 February 2026 the board approved moving the 29-member Chamaria Group, holding 6.05%, from the promoter group to the public category. The company applied to NSE and BSE on 10 February 2026. Exchange approval is not shown yet.
 
-- **Leaving as promoter:** Chamaria family (Chamaria Group), 6.05% → 6.05% (kept, now as a public shareholder)
-- **Staying as promoter:** Bhajanka family (Sajjan Bhajanka and persons acting together), 17.2%; Bhajanka family (Prem Kumar Bhajanka), 10.76%; Sanjay Agarwal family (Sanjay Agarwal with one person and one body corporate), 11.16%
+- **Leaving as promoter:** Chamaria family (Chamaria Group), 6.052% → 6.052% (kept, now as a public shareholder)
+- **Staying as promoter:** Bhajanka and Agarwal families (Remaining promoter group), 51.57% → 52.06%
 - **Arriving as promoter:** nobody
-- **Control:** Bhajanka family and Sanjay Agarwal group; Chamaria Group in promoter group → Bhajanka family and Sanjay Agarwal group; Chamaria Group to become public
+- **Control:** Bhajanka, Agarwal and Chamaria promoter families → Bhajanka and Agarwal promoter families
 
-**Final shareholding:** Outgoing promoter — Chamaria family (Chamaria Group): **6.05%**, kept as a public shareholder on completion; Staying promoter — Bhajanka family (Sajjan Bhajanka and persons acting together; Prem Kumar Bhajanka); Sanjay Agarwal family (Sanjay Agarwal with one person and one body corporate): **52.06%** on completion. *Basis: Derived: 58.11% promoter holding at 30 September 2026 less Chamaria's 6.05% at 31 December 2025; approval pending.*
+**Final shareholding:** Outgoing promoter — Chamaria family (Chamaria Group): **6.05%**, kept as a public shareholder on completion; Staying promoter — Bhajanka and Agarwal families (Remaining promoter group): **52.06%** (was 51.57%) on completion. *Basis: On exchange approval of the reclassification, using 31 Dec 2025 Chamaria holdings and the 30 Sep 2026 group total.*
 
-**How the promoter left:** Reclassification — Nobody arrives. The Chamaria Group is leaving by reclassification from promoter group to public under Regulation 31A, keeping its 6.05% shareholding. The board approved this on 6 February 2026 and the company applied to the exchanges on 10 February 2026. No exchange approval is shown.
+**How the promoter left:** Reclassification — The Chamaria Group is not selling shares. Its 29 members, holding 2,44,60,037 shares (6.052%), are being reclassified from promoter group to public under Regulation 31A. The board approved this, and the company asked the exchanges for no-objection on 10 February 2026.
 
-**Share price since the announcement:** ₹215.43 (2026-02-06) → ₹171.53 on 2026-12-01: −20.4% in 10 months (under a year: not annualised); Nifty 500 +3.5% over the same days. Price only, dividends not included.
-
-**How it was structured:** Single leg: a reclassification of promoters, with no shares sold or issued. The board approved moving 29 Chamaria Group members, holding 6.05%, from promoter group to public. The company applied to NSE and BSE for no-objection. The Chamaria Group keeps its shares; only the label changes. The Bhajanka family and Sanjay Agarwal group stay promoters.
+**How it was structured:** The deal has one leg: a reclassification under Regulation 31A of the SEBI listing rules. No shares change hands and no new owner arrives. The 29-member Chamaria Group keeps its 6.052% but moves from the promoter group to the public category. The board approved it first, then the company applied to NSE and BSE. The exchanges' no-objection is still outstanding.
 
 | Leg | From | To | Shares | % of capital | Price | Value | Status |
 |---|---|---|---:|---:|---:|---:|---|
-| reclassification of promoters | Chamaria Group (promoter group) | Chamaria Group (as public shareholders) | 24,460,037 | 6.05% | — | — | pending |
+| reclassification of promoters | Chamaria Group (29 members) | public shareholders | 24,460,037 | 6.052% | — | — | pending |
 
-*Still pending:* reclassification of promoters (Chamaria Group (as public shareholders)): waits on NSE and BSE no-objection.
+*Still pending:* reclassification of promoters (public shareholders): waits on No-objection from NSE and BSE.
 
 | Date | What happened | Shares moved | Deal price | Share price (NSE close) | Move on the day | Move since the previous step | Incoming owner holds | Earlier promoter holds | Promoter group in total | Source |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | ₹254.30 | −0.6% | — | — | — | **57.59%** | *NSE shareholding register* |
-| 2025-10-14 | Board decided to raise up to ₹1,500 crore by issuing securities, by preferential issue, rights issue, placement or other mode. | — | — | ₹266.25 | −0.3% | +4.7% | — | — | — | Q2 results notes, 4 Nov 2025 |
-| 2025-10-19 | Postal ballot e-voting opened for shareholder approval of the fund raise of up to ₹1,500 crore. | — | — | ₹262.65 (next session, 2025-10-20) | +1.9% | −1.4% | — | — | — | Q2 results notes, 4 Nov 2025 |
-| 2025-11-17 | Postal ballot e-voting on the fund raise was scheduled to close; the result is not stated. | — | — | ₹235.25 | +0.6% | −10.4% | — | — | — | Q2 results notes, 4 Nov 2025 |
-| 2025-12-31 | The 29 Chamaria Group members together held 24,460,037 shares, the holding used in the reclassification application. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹225.51 | +1.8% | −4.1% | — | 6.05% | 57.62% | Reg 31A intimation, 30 Mar 2026 |
-| 2026-02-06 | Board approved reclassifying 29 Chamaria Group members from promoter group to public and authorised the stock exchange application. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹215.43 | −3.2% | −4.5% | — | 6.05% | — | Board meeting outcome, 6 Feb 2026 |
-| 2026-02-10 | Company applied to NSE and BSE for no-objection to the Chamaria Group reclassification. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹218.58 | −1.4% | +1.5% | — | 6.05% | — | Reg 31A intimation, 30 Mar 2026 |
-| 2026-02-23 | *Sajjan Bhajanka (promoter) acquired via open market, trades of 30-DEC-2024 to 17-FEB-2026* *— holds 58.11% after* | 1.06% of the capital | — | ₹219.74 | +2.9% | +0.5% | — | — | — | *Reg 29 disclosure* |
-| 2026-03-30 | Company told the exchanges it had filed the reclassification application, listing the 29 members and their holdings. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹203.24 | −1.7% | −7.5% | — | 6.05% | — | Reg 31A intimation, 30 Mar 2026 |
-| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 57.62%)* | — | — | ₹205.82 (next session, 2026-04-01) | +1.3% | +1.3% | — | — | **58.12%** | *NSE shareholding register* |
-| 2026-09-30 | Promoter and group holding stood at 58.11%, so the reclassification appears still pending. **Control: Bhajanka family and Sanjay Agarwal group.** | — | — | ₹181.96 | +2.2% | −11.6% | — | — | 58.11% | NSE shareholding register, Sep 2026 |
+| 2025-09-30 | *Promoter-and-group holding at the quarter end — the starting point* | — | — | — | — | — | — | — | **57.59%** | *NSE shareholding register* |
+| 2025-10-06 | *Mahabir Prasad Agarwal For and on behalf of Acquirer and PACs (not a promoter) acquired via open market, trades of 01-APR-2023 to 25-SEP-2025* *— holds 21.37% after* | 1.34% of the capital | — | — | — | — | — | — | — | *Reg 29 disclosure* |
+| 2026-02-06 | The board approved moving 29 Chamaria Group members from the promoter group to the public category and authorised the exchange application. **Control: Bhajanka, Agarwal and Chamaria families.** | — | — | — | — | — | — | 6.052% | — | Board meeting outcome, 6 Feb 2026 |
+| 2026-02-10 | The company applied to NSE and BSE for no-objection to reclassifying the Chamaria Group as public shareholders. | — | — | — | — | — | — | 6.052% | — | Regulation 31A(8)(c) disclosure, 30 Mar 2026 |
+| 2026-02-23 | *Sajjan Bhajanka (promoter) acquired via open market, trades of 30-DEC-2024 to 17-FEB-2026* *— holds 58.11% after* | 1.06% of the capital | — | — | — | — | — | — | — | *Reg 29 disclosure* |
+| 2026-03-30 | The company told the exchanges it had applied on 10 February and listed the 29 Chamaria members and their holdings. | — | — | — | — | — | — | 6.052% | — | Regulation 31A(8)(c) disclosure, 30 Mar 2026 |
+| 2026-03-31 | *Promoter-and-group holding at the quarter end (was 57.62%)* | — | — | — | — | — | — | — | **58.12%** | *NSE shareholding register* |
 
-**Share price over the change:** ₹255.75 on 2025-09-29, the last close before the first step → ₹171.53 on 2026-12-01: **−32.9%** (Nifty 500 +6.6% over the same days).
+*Share price: the exchange's price files on hand do not cover these dates.*
 
-**Before:** Promoter and group 57.62% at 31 December 2025, including Chamaria Group 6.05%. Sajjan Bhajanka group 17.2%, Prem Kumar Bhajanka 10.76%, Sanjay Agarwal group 11.16% (dates not stated). Public: not stated.
+**Before:** At 31 Dec 2025 the promoter group held 57.62%: Bhajanka and Agarwal families 51.57%, Chamaria Group 6.052% (24,460,037 shares). Public shareholders held the remaining 42.38%.
 
-**After:** Promoter and group 58.11% at 30 September 2026, Chamaria Group apparently still included. On completion Chamaria Group's 6.05% counts as public; resulting promoter total not stated.
+**After:** Once approved, the promoter group will be the Bhajanka and Agarwal families with 52.06%. The Chamaria Group will hold its 6.052% as public shareholders. The NSE register still showed 58.11% at 30 Sep 2026.
 
-**Still to come:** NSE and BSE no-objection to the reclassification, then the Chamaria Group moving to the public category; no expected dates stated. Outcome and use of the ₹1,500 crore fund-raise approval are not stated.
+**Still to come:** NSE and BSE must still give their no-objection. No expected date is stated. After approval, the promoter-group holding should be restated without the Chamaria Group.
 
-- In the documents: “The Board of Directors at the said meeting noted that 'Chamaria Group' fulfills the conditions enumerated in Clause 31A(3)(b) of SEBI LODR in true sense.”
+- In the documents: “this is to further inform you that the Board of Directors of the Company at their duly convened meeting held today, inter alia, has considered and approved the re-classification of 29 members of ‘Chamaria Group’ ( List of members enclosed and marked as “Annexure –B”) from ‘Promoter & Promoter’ Group category to ‘Public’ Category .”
 
 **Promoter-and-group holding, quarter by quarter (NSE shareholding register):** 57.59% (2025-09-30) → 57.62% (2025-12-31) → 58.12% (2026-03-31) → 58.1% (2026-06-30) → 58.11% (2026-09-30)
 **Reg 29 disclosures in the window:** promoters sold 0.72% and bought 1.06%.
@@ -74,10 +69,11 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Managing Director & Chief Executive Officer (CEO)** | — (new seat) | Tushar Bhajanka (promoter family; from 2026-05-22) | effective | 2026-05-22 |
+| **Managing Director & Chief Executive Officer (CEO)** | — (new seat) | Tushar Bhajanka (internal; from 2026-05-22) | effective | 2026-05-22 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
-- In the documents: “In terms of reco mmendation of the Nomination & Remuneration Committee , the Board of Directors of the Company, has approved the change in designation of Mr. Tushar Bhajanka (DIN: 09179632 ) from Deputy Managing Director to Managing Director & Chief Executive Officer ( CEO ) of the Company with immediate effect and re -appoint ed him for a further period of 3 (three) years with effect from 22nd May, 2026 up to 21st May, 2029 , subject to approval of the members of the Company at the General Meeting and other applicable approvals, if required with revised terms and conditions .” — [2026-08-07 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026135147_SCL_Outcome_Signed.pdf) · [2026-08-07 General Updates](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026140308_SCL_Outcome_Signed.pdf) · [2026-05-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_22052026151955_SCL-Outcome_Financial.pdf) · +1 more
+- In the documents: “In terms of recommendation of the Nomination & Remuneration Committee, the Board of Directors of the Company, has approved the change in designation of Mr. Tushar Bhajanka (DIN: 09179632) from Deputy Managing Director to Managing Director & Chief Executive Officer (CEO) of the Company with immediate effect and re-appointed him for a further period of 3 (three) years with effect from 22nd May, 2026 up to 21st May, 2029, subject to approval of the members of the Company at the General Meeting and other applicable approvals, if required with revised terms and conditions.” — [2026-08-07 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026135147_SCL_Outcome_Signed.pdf) · [2026-08-07 General Updates](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026140308_SCL_Outcome_Signed.pdf) · [2026-05-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_22052026151955_SCL-Outcome_Financial.pdf) · +1 more
+  > ⚠ Not fully verified — the quote is in the documents but does not itself state an appointment or a departure. Read the filing before relying on it.
 
 *All 6 filing(s) read for the seats:* [2026-08-10 Shareholders meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_10082026190936_SCL_Outcome_PostalBallot.pdf) · [2026-08-07 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026135147_SCL_Outcome_Signed.pdf) · [2026-08-07 General Updates](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026140308_SCL_Outcome_Signed.pdf) · [2026-08-07 Change in Management](https://nsearchives.nseindia.com/corporate/STARCEMENT_07082026140642_SCL_Outcome_Signed.pdf) · [2026-05-22 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/STARCEMENT_22052026151955_SCL-Outcome_Financial.pdf) · [2026-05-22 Change in Management](https://nsearchives.nseindia.com/corporate/STARCEMENT_22052026152633_SCL-Outcome_Financial.pdf)
 
@@ -103,17 +99,15 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/STARCEMENT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹222.54 on 2026-02-05 (the close before) → ₹171.26 on 2026-11-26: **-23.0%**; Nifty 500 +2.9% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
-**Chamaria Group (29 members)** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 6.05% → 6.05% (to be held as public).
+**Chamaria Group (29 members)** (founder family) — the outgoing owner. The record of the company under this ownership is the financials above; the promoter holding moved 6.052% → 6.052% (as public shareholders, not promoters).
 
 ### 4. Track record — the incoming management
 
-**Tushar Bhajanka** — Managing Director & Chief Executive Officer (CEO). from: promoter family; age about 29 years; experience: Around 7 years; qualifications: M-phil in Economics from Cambridge University.
+**Tushar Bhajanka** — Managing Director & Chief Executive Officer (CEO). from: internal; age 29; experience: Around 7 years; qualifications: M-phil in Economics from Cambridge University.
 
-The filing's own profile: “Mr. Tushar Bhajanka, aged about 29 years is M -phil in Economics from Cambridge University. He is having two years of consulting experience in London. He is responsible for driving overall Operations and Management of the Company.”
+The filing's own profile: “Mr. Tushar Bhajanka, aged about 29 years is M-phil in Economics from Cambridge University. He is having two years of consulting experience in London. He is responsible for driving overall Operations and Management of the Company.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

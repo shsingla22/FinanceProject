@@ -1,0 +1,407 @@
+{
+ "symbol": "NSLNISP",
+ "stamp": "ea11df877743fc908efcf40f6c04a31a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:55:32",
+ "usage": {
+  "input": 93167,
+  "output": 7162,
+  "seconds": 57
+ },
+ "cost_usd": 0.515908,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14313.0,
+   "sales_prev_ttm_cr": 11713.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3764.0,
+   "sales_growth_latest_quarter": 0.11032448377581128,
+   "opm_pct": 12.0,
+   "industry": "Iron & Steel",
+   "broad_industry": "Ferrous Metals",
+   "market_value_rank": 533
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Cessation — Cessation of Mr Vishwanath Suresh as Director (Commercial) of the company w.e.f. January 07, 2026.",
+    "doc_id": "106490766",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106494699",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498309",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106508481",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-01",
+    "title": "Cessation — Cessation of Mrs PRIYADARSHINI GADDAM as Executive Director of the company w.e.f. January 04, 2026.",
+    "doc_id": "106515190",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — NMDC Steel Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517575",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106559654",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106560741",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Appointment — Appointment of Mr Krishna Kumar Thakur as Executive Director of the company w.e.f. March 19, 2026.",
+    "doc_id": "106561849",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575303",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Appointment — Appointment of Mr ANURAG KAPIL as Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106575599",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Mr K RAJ SHEKHAR as Chief Financial Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106575824",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — NMDC Steel Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106648097",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106648198",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698686",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "Appointment — Appointment of Mr VIVEK NISHANT NATH as Director (Commercial) of the company w.e.f. July 15, 2026.",
+    "doc_id": "106702842",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719742",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Outcome of Board Meeting — NMDC Steel Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106746044",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106754131",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Cessation — Cessation of Mr Ashish Chatterjee as Government Director of the company w.e.f. August 24, 2026.",
+    "doc_id": "106759437",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106772953",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106816380",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Appointment — Appointment of Ms Sarita Chauhan as Non- Executive - Government Director of the company w.e.f. October 12, 2026.",
+    "doc_id": "106816412",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — NMDC Steel Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857688",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NMDC Steel Ltd. runs one 3.0 MTPA integrated steel plant at Nagarnar, Chhattisgarh. The plant began making hot-rolled (HR) coils on 31 August 2023 and sells them to infrastructure, construction, automotive, energy and engineering customers. The company reports a single segment, Steel Plant. In FY2025-26, HR coil sales were ₹11,608.58 crore of ₹13,641.81 crore revenue from operations, about 85%. Other sales were ₹2,033.23 crore, mainly pig iron at ₹1,627.20 crore, plus coke products, coal tar and others. The company is a government company under the Ministry of Steel. The President of India holds 60.79% and the plant draws high-grade iron ore from NMDC's Bailadila mines.",
+  "new": [
+   {
+    "name": "Ramp-up of the Nagarnar integrated steel plant to profitability",
+    "kind": "capacity",
+    "what": "The company itself is new. The plant was demerged from NMDC, its blast furnace was inaugurated in August 2023 and HR coil production began on 31 August 2023. In FY2025-26 HR coil output rose to 23.25 lakh tonnes from 14.39 lakh tonnes. Revenue rose about 60% and EBITDA swung from a loss of ₹1,716.89 crore to a profit of ₹1,604.44 crore. Management says its immediate priority is turning commissioned capacity into stable, predictable production and sales.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Commercial production of HR coils from 31 August 2023; first profitable year FY2025-26",
+    "numbers": {
+     "revenue_cr": 13641.81,
+     "revenue_period": "FY2025-26 (year to 31 March 2026)",
+     "share_of_sales_pct": 100,
+     "growth_pct": 60.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "to convert our commissioned capacity into stable, predictable and increasingly efficient production and sales",
+     "market": "Indian finished steel consumption of 163.7 million tonnes in FY2025-26 (provisional)"
+    },
+    "numbers_note": "Growth is computed from ₹13,641.81 crore against ₹8,503.05 crore in FY2024-25. The data source shows ₹14,313 crore of sales in the four quarters to September 2026 and ₹3,764 crore in the latest quarter, up 11.0% year on year, at a 12% operating margin.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The plant is the whole business, so it is 100% of sales. Further growth room comes from volume and mix. FY2025-26 HR coil output of 23.25 lakh tonnes compares with stated Hot Strip Mill capacity of 2.9 MTPA, roughly 80% use. That implies about 25% more HR coil volume at full use, before any price change.",
+    "earnings_effect": "Strongly positive so far. EBITDA turned from minus ₹1,716.89 crore to plus ₹1,604.44 crore and PAT from a loss of ₹2,373.78 crore to a profit of ₹58.72 crore. The operating margin was 11.76% and finance cost fell to ₹486.64 crore from ₹651.94 crore. Profit is still thin against depreciation of ₹1,041.78 crore and borrowings of ₹4,601.94 crore. Specific energy consumption fell from 6.99 to 6.21 Gcal/tcs, with a target below 6.15.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "FY 2025-26 marked a decisive inflection point, as NSL achieved profitability within just two years of commencing operations, alongside its highest-ever production of 2.3 MT and sales of 2.4 MT."
+     },
+     {
+      "doc": "R1",
+      "quote": "Revenue from operations increased by nearly 60% to ₹13,641.81 crore, compared with ₹8,503.05 crore in FY 2024–25, while total income stood at ₹13,727.81 crore."
+     },
+     {
+      "doc": "R1",
+      "quote": "EBITDA turned positive at ₹1,604.44 crore, compared with a negative EBITDA of ₹1,716.89 crore in the previous year."
+     }
+    ],
+    "watch": "PAT of ₹58.72 crore is very slim and working capital was negative at ₹5,736.26 crore, so a fall in steel prices or a rise in coking-coal costs could push the company back into losses."
+   },
+   {
+    "name": "Value-added HR coil grades (HSLA, automotive, API line-pipe, pressure-vessel) and oil & gas qualification",
+    "kind": "product",
+    "what": "The company is widening its HR coil mix beyond commodity grades. It is adding high-strength low-alloy, automotive, API line-pipe (API-5L up to X-80) and boiler/pressure-vessel grades. It received ISO 29001:2020 certification, which it says lets it supply the petroleum, petrochemical and natural gas industries. It also holds BIS certifications for over 6 HRC grades. This matters because management ties it to better price realisations, but no revenue for these grades is disclosed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2025-26 (certifications and grade development during the year)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expanding the HRC grade mix. Adding more high-strength low-alloy (HSLA) grades, automotive-grade HRC and API pipe and pressure-vessel grades.",
+     "market": null
+    },
+    "numbers_note": "No volume, revenue or share figures are given for value-added grades.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target share for these grades. They say only that the focus is on improving realisations within HR coil sales of ₹11,608.58 crore.",
+    "earnings_effect": "Management links it to 'improving realisations, strengthening market positioning'. No margin figures are stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "We will continue to expand and optimise our HR Coil product portfolio, with greater focus on high-strength low-alloy and automotive grades, while strengthening our relationships with customers across the automotive, energy and infrastructure sectors."
+     },
+     {
+      "doc": "R1",
+      "quote": "This certification enables NSL to manufacture and supply its products to the petroleum, petrochemical, and natural gas industries."
+     }
+    ],
+    "watch": "Automotive and API pipe customers need long qualification and audits, and no orders or revenue from these grades are disclosed yet."
+   },
+   {
+    "name": "CE certification for European market access",
+    "kind": "geography",
+    "what": "The company received CE certification for its product portfolio. Management says this opens European markets. However, the company reported nil foreign exchange earnings for FY2025-26, so no exports have been made yet.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 0% share is based on 'Foreign Exchange Earning – NIL' for FY2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Export earnings were nil in FY2025-26 and no export target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "we also received CE certification to open doors into European markets."
+     },
+     {
+      "doc": "R1",
+      "quote": "Foreign Exchange Earning – NIL"
+     }
+    ],
+    "watch": "The certificate is only an enabler, and the MD&A itself names CBAM carbon-border costs as a challenge for selling into Europe."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Public Sector Undertakings (not named)",
+    "what": "Memoranda of Understanding for the supply of raw materials",
+    "opens": "More domestic, assured sourcing of inputs. Premium low-ash coking coal is still imported.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "NSL has entered into Memoranda of Understanding (MoUs) with PSUs for the supply of raw materials."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A 12% safeguard duty was imposed on select flat steel products, which include the company's HR coils, protecting domestic producers from import surges.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During FY 2025–26, a 12% safeguard duty was imposed on select flat steel products, protecting domestic manufacturers from import surges, thereby, ensuring fair market competition."
+   },
+   {
+    "condition": "Indian steel demand is growing fast on infrastructure spending: consumption rose to 163.7 MT from 152.1 MT.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Executed steel consumption hiked to 163.7 million tonnes from 152.1 million tonnes in the previous year, while crude steel production grew by 10.7% to 168.4 million tonnes"
+   },
+   {
+    "condition": "Chinese steel exports above 119 MT and global overcapacity are pressuring international steel prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "However, persistent downturn in the real estate market and moderating infrastructure activity constrained domestic steel demand, thereby, resulting in exports surpassing 119 million tonnes."
+   },
+   {
+    "condition": "Raw material costs are volatile, especially imported coking coal. Foreign exchange outgo was ₹4,446.33 crore in FY2025-26.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Steel production remains highly dependent on key raw materials such as coking coal, limestone and ferro alloys, the prices of which are subject to global market fluctuations."
+   },
+   {
+    "condition": "Logistics bottlenecks and limited availability of inputs such as lime are constraining steady production.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Critical operational constraints encompassing the challenges in logistics and availability of required raw materials such as Lime, are being addressed to facilitate seamless production."
+   }
+  ],
+  "summary": "What is new here is the company itself. Its 3 MTPA Nagarnar plant began HR coil production in August 2023 and in FY2025-26 reached its first profitable year: revenue of ₹13,641.81 crore, up about 60%, EBITDA of ₹1,604.44 crore and a thin PAT of ₹58.72 crore. Sales in the four quarters to September 2026 reached ₹14,313 crore, and the latest quarter grew 11% at a 12% operating margin. HR coil output of 23.25 lakh tonnes against 2.9 MTPA of mill capacity implies roughly 25% further volume headroom, which is the main source of growth. Beyond volume, the company is developing value-added grades (HSLA, automotive, API pipe, pressure vessel), holds ISO 29001 certification for oil and gas supply, and has CE certification for Europe. None of these has disclosed revenue, and export earnings were nil. The 12% safeguard duty and strong Indian demand help. Chinese exports, global overcapacity and imported coking-coal costs work against it, and with profit this thin, price swings matter a lot to earnings. No order wins, order book or management call transcripts are in the documents. Unproven: sustained profitability, the debt load (₹4,601.94 crore, though the rating was upgraded to Crisil A in August 2026), and actual sales of premium grades and exports.",
+  "nothing_new_because": null
+ }
+}

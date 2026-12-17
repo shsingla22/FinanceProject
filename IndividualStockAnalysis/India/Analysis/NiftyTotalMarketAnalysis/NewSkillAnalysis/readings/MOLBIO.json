@@ -1,0 +1,588 @@
+{
+ "symbol": "MOLBIO",
+ "stamp": "cc2701e53edf31a7ac56df8acd43e2e6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:44:45",
+ "usage": {
+  "input": 55213,
+  "output": 15688,
+  "seconds": 123
+ },
+ "cost_usd": 0.5346120000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1808.29,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 259.02,
+   "sales_growth_latest_quarter": -0.5536215899495063,
+   "opm_pct": 16.97,
+   "industry": "Medical Equipment & Supplies",
+   "broad_industry": "Healthcare Equipment & Supplies",
+   "market_value_rank": 476
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855514",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106779619",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848007",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106759414",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Outcome of Board Meeting — Molbio Diagnostics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106771600",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Press Release — a press release dated September 07, 2026, titled \"Press Release for the Quarter ended June 30, 2026.\".",
+    "doc_id": "106772206",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Investor Presentation on the Unaudited Financial Results (Standalone & Consolidated) for the quarter ended June 30, 2026",
+    "doc_id": "106774581",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — Intimation regarding change of Corporate Identification Number (CIN) of the Company.",
+    "doc_id": "106776118",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 25, 2026 for re-appointment of M/s K. S. Kamalakara & Co, Cost Accountants as the Cost Auditor of the Company for FY 2026-27.",
+    "doc_id": "106793292",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Molbio Diagnostics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847840",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Newspaper Advertisements for proposed Postal Ballot Notice and remote e-voting'.",
+    "doc_id": "106866375",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Molbio Diagnostics makes Truenat, a portable, battery-operated molecular (real-time PCR) testing machine, and the single-use test kits that run on it. About 12,500 machines have been sold across 90-plus countries, and most domestic sales go to the Indian government's TB programme. In H1 FY27, Truenat test kits brought in ₹570 crore of ₹667 crore revenue from operations (about 85%). The rest came from Truenat devices (₹46 crore), Prognosys radiology/X-ray (₹20 crore), OptraScan digital pathology (₹6 crore) and services/other (₹26 crore). India was 81% of H1 FY27 sales and exports 19%; in FY26 test kits were 73.98% of product revenue.",
+  "new": [
+   {
+    "name": "OptraScan digital pathology (US subsidiary)",
+    "kind": "acquisition",
+    "what": "OptraScan makes slide scanners, cloud software and AI tools that let pathologists read biopsy slides digitally instead of under a microscope. Molbio bought a 19% stake in October 2024 and raised it to 60% in October 2025, putting in fresh equity. OptraScan received US FDA 510(k) clearance in July 2026 and is now running clinical studies with large US laboratory networks. It also has about 35-40 installations in India. It takes the company into histopathology and into the US, which management says is about 60% of the world pathology market.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Minority stake October 2024, subsidiary from October 2025 (H2 FY26), US FDA clearance July 2026",
+    "numbers": {
+     "revenue_cr": 6,
+     "revenue_period": "H1 FY27 (₹5 crore in Q2 FY27)",
+     "share_of_sales_pct": 0.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "OptraSCAN picking up a little bit in the second half, but the real action probably would start from the next fiscal; '28 and '29 onwards, we should see meaningful contribution",
+     "market": "U.S. contributes to about 60% of the world pathology market"
+    },
+    "numbers_note": "The share of sales is computed as 6 ÷ 667 from the P1 product table. The $30 million investment for the 60% stake is about ₹255 crore at 85 per US$; the documents give no rupee rate. Management says this money funds the business for 2-3 years.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target. H1 FY27 revenue was ₹6 crore against trailing sales of ₹1,808 crore, and management only says contribution should become meaningful from FY28-FY29.",
+    "earnings_effect": "Loss-making for now. It carried an EBITDA loss of ₹15 crore in H1 FY27 (about 2.2 points of margin) and is not expected to be profitable in FY27. Interest on the acquisition term loan and amortisation of acquired intangibles also lowered H1 FY27 PAT.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This includes EBITDA loss of INR15 crores, which is approximately 2.2%, on account of OptraSCAN, which was not in the numbers in last year as it became a subsidiary only in H2 of last year."
+     },
+     {
+      "doc": "T2",
+      "quote": "OptraScan has recently received US FDA clearance, as recently as July this year, and when we invested in this company, it was all fresh equity."
+     },
+     {
+      "doc": "T1",
+      "quote": "you will see OptraSCAN picking up a little bit in the second half, but the real action probably would start from the next fiscal, when we can see some good uptake in OptraSCAN."
+     }
+    ],
+    "watch": "US laboratory chains have not yet adopted it commercially, and losses from it are already weighing on group margins and profit."
+   },
+   {
+    "name": "Veterinary diagnostics vertical",
+    "kind": "business_line",
+    "what": "The company is building a new veterinary vertical that reuses its existing platforms. Prognosys X-rays, including ultra-portable units, are already being sold to veterinary clinics, and a Truenat rabies test is on the market. Six more Truenat veterinary assays are in development, starting with companion-animal diseases such as parvo, canine distemper and leptospirosis. Truecyte is also planned for veterinary use, a team is being built in India and abroad, and there is a collaboration with Equine Biotech.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Radiology sales to vets and the rabies assay are already on the market; the six new assays are expected in FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "these products would essentially come into the market in FY28",
+     "market": "Unorganized; there is no separate market sizing that is available in terms of molecular"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size, and management says it will scale gradually rather than contribute quickly.",
+    "earnings_effect": "Not stated. It is an investment phase, with a new team and assay development.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So with that, we are building a new vertical in the company for veterinary application, which would include the X-ray."
+     },
+     {
+      "doc": "T1",
+      "quote": "We believe that these products would essentially come into the market in FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it's not that tomorrow you're going to get a lot of business coming from it."
+     }
+    ],
+    "watch": "This is a market the company says it has to create, with no sizing, so uptake by vet clinics is unproven."
+   },
+   {
+    "name": "Trueamp multiplex (syndromic) testing platform",
+    "kind": "product",
+    "what": "Trueamp is a new in-house multiplex PCR platform. It tests one sample for many pathogens at once (up to 16 targets per run on the Trueamp Mini). Initial panels cover respiratory, STI, HPV genotyping, sepsis and antimicrobial resistance. It is aimed mainly at private hospitals and labs, where the company already has about 1,200 Truenat devices placed. Management positions it as a lower-cost alternative to BioFire.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Going into validation; CDSCO licensing expected in about 4-5 months from November 2026, followed by a global launch",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target or market size for this platform.",
+    "earnings_effect": "No royalties are payable because it was developed fully in-house. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Trueamp® provides comprehensive syndromic testing, so respiratory panels, STI panels, sepsis antimicrobial resistance, these are the kind of things that we need answers for today and Trueamp® addresses that need."
+     },
+     {
+      "doc": "T1",
+      "quote": "Trueamp®, as, as you mentioned, will be a product that will go largely into the private sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, it's a matter of maybe 4 or 5 months for that process to get completed."
+     }
+    ],
+    "watch": "It is not yet approved, and it depends on a private-sector channel that has so far been a small part of a business led by public health programmes."
+   },
+   {
+    "name": "Truecyte AI haematology / cell morphology platform",
+    "kind": "technology",
+    "what": "Truecyte is an AI-powered blood-analysis device meant for the doctor's table. It gives total count, 5-part differential count and haemoglobin, plus cell morphology, from a finger-prick sample. It is a new technology area (haematology/cellular imaging) beyond molecular PCR and is meant for both human and veterinary use. Management says it may sell it through tie-ups with pharma companies.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Close to launch as of November 2026; veterinary studies under way and validation to follow",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size.",
+    "earnings_effect": "No royalties are payable (developed in-house). No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Truecyte® is essentially a product for the doctor's table, which can do, in addition to CBC counts, also do cell morphology."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, for that, we could also potentially look at some tie-ups with some of the pharma companies."
+     }
+    ],
+    "watch": "It still needs regulatory approval and a new go-to-market channel into doctors' clinics that the company does not yet have."
+   },
+   {
+    "name": "Truepoc swab-based screening platform",
+    "kind": "product",
+    "what": "Truepoc is a simpler, one-step molecular screening tool built with Gates Foundation support. It detects TB from sputum or tongue swabs and is meant to reach health facilities below where Truenat is placed. It will be sold mainly through public health programmes using the company's existing global team.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Going into validation soon as of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size.",
+    "earnings_effect": "No royalties are payable to the Gates Foundation. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "is a product called Truepoc™, which is essentially reaching deeper into the hinterland for screening purposes."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would also like to acknowledge Gates Foundation support for the Truepoc™ development, but there are no royalties payable to them."
+     }
+    ],
+    "watch": "It is unvalidated, and as a cheaper screening tool it could partly overlap with Truenat use in the same programmes."
+   },
+   {
+    "name": "Hepatitis B/C testing in the national programme",
+    "kind": "product",
+    "what": "Truenat hepatitis B and C tests are approved and included in India's national testing algorithm. States are already buying them, and a central government procurement has been initiated and was being finalised in November 2026 as a first-round order. The tests run on the roughly 10,000 Truenat machines already installed for TB, though some new machines will also be bought. This is the first non-TB disease programme moving to central procurement.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "State procurement under way; central procurement initiated by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order value or volume. Management says only that volumes will keep growing like TB.",
+    "earnings_effect": "Management says public-health pricing across diseases is similar to TB, so profitability should not change.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And while state government procurements are happening, now a central government procurement has been initiated."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, pricing across the disease spectrum would be similar to what we have on TB."
+     }
+    ],
+    "watch": "The size and timing of the first central order are not disclosed, and government procurement has already proved prone to delays."
+   },
+   {
+    "name": "HPV cervical-cancer screening (India programme)",
+    "kind": "product",
+    "what": "Truenat HPV was validated in an AIIMS-led study as the only Indian HPV DNA test to meet international criteria. It has been recommended to the Government of India for roll-out under the national programme and found cost-effective in a health technology assessment. The company is also applying for WHO prequalification. In September 2026 management deferred volume guidance to the next quarter; by November it said HPV is likely to start soon.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Validation and approvals in place by September 2026; programme roll-out awaited",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "every woman in the age group of 30 to 45 has to be screened as per the protocol"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give first-year volumes and the documents state no value.",
+    "earnings_effect": "Pricing is expected to be similar to TB in public health. No separate margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "concluded that Truenat was the only test from India to meet all the international criteria, and based on which a recommendation has been made to the Government of India to roll out this test under the national program."
+     },
+     {
+      "doc": "T1",
+      "quote": "HPV is likely to start soon."
+     }
+    ],
+    "watch": "No government order has been placed yet, and the timing depends on programme algorithms and funding."
+   },
+   {
+    "name": "Entry into Europe with EU IVDR-certified CT/NG test",
+    "kind": "geography",
+    "what": "Molbio says it is the first Indian company to receive EU IVDR Class C certification, which it holds for its Truenat CT/NG (chlamydia/gonorrhoea) test. It plans to use this to enter European markets with point-of-care STI testing where today there is nobody at the primary level. Most exports so far go to low- and middle-income countries in Africa and Southeast Asia.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "IVDR certification in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Total exports were about ₹120 crore in H1 FY27 (19% of sales), but no European figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No European revenue or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are also the first Indian company to have received the EU IVDR certification for our CT/NG test kit."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we're also getting into Europe now with our IVDR certification for some products"
+     }
+    ],
+    "watch": "There are no European customers or sales yet, and developed markets have entrenched centralised lab testing."
+   },
+   {
+    "name": "Prognosys radiology, including PRORAD ultra-portable X-ray",
+    "kind": "acquisition",
+    "what": "Prognosys, 70% owned and acquired in 2023, makes digital X-ray systems. It also makes the handheld, battery-operated PRORAD ultra-portable X-ray, which is used with Truenat for TB screening. Its range now has US FDA 510(k) clearance and EU MDR certification, which opens the US and EU markets. It is also the first product line being sold into veterinary clinics.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired 2023, stake raised from about 64% to 70% in 2025; US FDA clearance for the ultra-portable units in 2026",
+    "numbers": {
+     "revenue_cr": 154,
+     "revenue_period": "FY26 (₹20 crore in H1 FY27)",
+     "share_of_sales_pct": 10.6,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Prognosys would deliver similar margins as full year last year, closer to about 19% EBITDA",
+     "market": null
+    },
+    "numbers_note": "Share of sales = 154 ÷ 1,446 FY26 consolidated revenue (management said upwards of 10%). H1 FY27 Prognosys revenue in P1 is only ₹20 crore, about 3% of H1 sales.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Prognosys was about 10.6% of FY26 sales (₹154 crore of ₹1,446 crore) but only about 3% in H1 FY27 (₹20 crore of ₹667 crore). With no growth target stated, a mid-single-digit to roughly 10% share is the range the stated figures support.",
+    "earnings_effect": "Accretive. It earned about ₹12 crore PAT on ₹154 crore revenue in FY26, and an EBITDA margin of about 19% is expected in FY27, somewhat below the group's 24-25% guidance.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "last year, Prognosys delivered ₹154 crores revenue and roughly 12 crores of PAT."
+     },
+     {
+      "doc": "T2",
+      "quote": "we expect that while Prognosys would deliver similar margins as full year last year, closer to about 19% EBITDA, OptraScan would not be profitable for FY27."
+     }
+    ],
+    "watch": "H1 FY27 Prognosys revenue (₹20 crore) is far below the FY26 run-rate, so the full-year contribution is uncertain."
+   },
+   {
+    "name": "Automation of kit manufacturing (IPO-funded)",
+    "kind": "capacity",
+    "what": "Of the ₹200 crore raised in the August 2026 IPO, ₹72 crore is earmarked for automation, and purchase orders for the equipment have been placed. Another roughly ₹105 crore goes to an integrated R&D centre in Bangalore. In FY26 kit capacity was 39 million a year at 58.25% utilisation, and device capacity was 5,400 a year at 42.30%. In September management said automation would support 2x FY26 revenue; in November it said 3x of about ₹1,000 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "IPO August 2026; purchase orders placed by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 72,
+     "target": "with the automation itself, we should be able to go 3x of that number",
+     "market": null
+    },
+    "numbers_note": "The ₹72 crore is for automation only. The R&D centre is a separate ~₹105 crore. The statement on how much revenue the capacity supports rose from 2x (T2) to 3x (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This adds capacity for the existing business rather than a new revenue stream. Management says no further capacity capex is needed to support growth.",
+    "earnings_effect": "Management expects efficiencies and some cost savings. No figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And happy to inform you all that we've already put out purchase orders for the equipment."
+     },
+     {
+      "doc": "T1",
+      "quote": "we believe that with the automation itself, we should be able to go 3x of that number."
+     }
+    ],
+    "watch": "Capacity is not the constraint today; demand and the timing of government orders are."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-01",
+    "what": "Renewal of the two-year rate contract for Truenat TB test kits with the central government. Negotiations pushed about ₹100 crore of sales from H1 into H2 FY27.",
+    "customer": "Government of India (central TB programme procurement)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Right now, we have a two-year rate contract. This happened only last month."
+   },
+   {
+    "date": null,
+    "what": "First-round central government procurement for Truenat hepatitis B/C tests, initiated and being finalised as of November 2026.",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "And while state government procurements are happening, now a central government procurement has been initiated."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-01",
+    "kind": "acquisition",
+    "with": "OptraScan (US)",
+    "what": "The stake was raised from 19% (October 2024) to 60% with about $30 million of fresh equity (about ₹255 crore at 85 per US$; the documents give no rupee figure).",
+    "opens": "Digital pathology and the US pathology market",
+    "value_cr": 255,
+    "doc": "T2",
+    "quote": "So, the entire $30 million that we put in for a 60% stake is all fresh money, which will now be utilized for expanding the business post us having received the US FDA clearance."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Gates Foundation",
+    "what": "Development support for the Truepoc swab-based screening platform, with no royalties payable.",
+    "opens": "A cheaper screening tool for primary-level public health programmes",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "I would also like to acknowledge Gates Foundation support for the Truepoc™ development, but there are no royalties payable to them."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Equine Biotech",
+    "what": "Collaboration on veterinary diagnostics development.",
+    "opens": "Veterinary diagnostics",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Collaboration with Equine Biotech veterinary diagnostics development"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "UE LifeSciences",
+    "what": "Non-investment partnership with a maker of a handheld, radiation-free breast health scanner.",
+    "opens": "Early breast-cancer screening (women's health)",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "One such partnership is a with a company called UE LifeSciences, which has a handheld, radiation-free breast health scanner"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India and global programmes are mandated to replace smear microscopy with WHO-approved molecular TB tests; only about 8,000-9,000 of 25,000-30,000 Indian TB diagnostic centres have Truenat so far.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So, look, there is a very clear mandate both in India and globally to replace the traditional TB diagnostic method, which was the smear microscopy, over to molecular diagnostic tools that are approved by WHO."
+   },
+   {
+    "condition": "HPV screening is shifting from traditional methods to molecular DNA tests in India and globally.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Now, as you would know that globally and also in India, there is a very strong drive to transition away from traditional HPV screening methods over to a molecular test, a DNA test."
+   },
+   {
+    "condition": "Government tendering and rate-contract processes can be delayed, which shifts revenue between quarters. Q2 FY27 revenue fell to ₹259 crore from ₹580 crore a year earlier.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So all that will happen and sometimes it gets delayed because the general body did not happen in this month."
+   },
+   {
+    "condition": "The renewed government rate contract was priced similar to the prior year, with no pressure to cut kit prices.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But from a rate contract with the government, it is similar to what we had seen in the last financial year."
+   },
+   {
+    "condition": "Developed countries are moving testing closer to patients rather than relying only on central labs.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "now even developed countries are finding that centralized model is not good enough as a solution, and they have to take technologies much closer to the patients."
+   }
+  ],
+  "summary": "Molbio is still overwhelmingly a Truenat test-kit business sold to India's TB programme; kits were about 85% of H1 FY27 revenue. What is new is a wave of adjacent and new-to-company bets, none yet large in the numbers. OptraScan digital pathology (₹6 crore in H1 FY27, US FDA-cleared in July 2026) is loss-making and cost about 2.2 points of EBITDA margin in H1. A veterinary vertical has started with X-rays and a rabies assay, with six more assays due in FY28. Three in-house platforms (Trueamp multiplex, Truecyte AI haematology and Truepoc swab screening) are in validation, with Indian approval expected in about 4-5 months. Hepatitis B/C has reached central government procurement, HPV is awaiting programme roll-out, and EU IVDR certification opens Europe. Prognosys radiology, acquired in 2023, is the only one already meaningful, at about 10.6% of FY26 sales, though only about 3% in H1 FY27. None of the other new items has a stated revenue target, so their potential cannot be sized from the documents. Meanwhile H1 FY27 revenue was flat at ₹667 crore and PAT fell to ₹60 crore from ₹83 crore, while management keeps its 25% FY27 growth and 24-25% EBITDA margin guidance on the back of a delayed government rate contract.",
+  "nothing_new_because": null
+ }
+}

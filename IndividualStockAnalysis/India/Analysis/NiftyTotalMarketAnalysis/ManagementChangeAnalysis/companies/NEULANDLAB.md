@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## NEULANDLAB — Neuland Laboratories Ltd.
 
@@ -37,8 +37,6 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/NEULANDLAB.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹15,306.00 on 2025-09-22 (the close before) → ₹21,119.00 on 2026-11-26: **+38.0%**; Nifty 500 +3.0% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 **Sucheth Rao Davuluri** — CEO & Managing Director, date of taking the seat not on file.
@@ -57,9 +55,9 @@ When they took the seat is not in the documents or annual reports on file, so no
 
 ### 4. Track record — the incoming management
 
-**Saharsh Rao Davuluri** — CEO & Managing Director. from: internal; experience: more than 18 years with the company.
+**Saharsh Rao Davuluri** — CEO & Managing Director. from: internal; experience: more than 18 years (with the company).
 
-The filing's own profile: “Saharsh has been with the company for more than 18 years and will position the CDMO as a premier global API process development and commercial manufacturing specialist. Saharsh has led Neuland’s transformation into a new chemical entity (NCE) -focused drug substance CDMO. In recent years, the company has secured a growing number of commercial manufacturing contracts with global innovator companies, reflecting rising demand for its strengths in process chemistry, scale -up, and reliable commercial supply.”
+The filing's own profile: “Saharsh has been with the company for more than 18 years and will position the CDMO as a premier global API process development and commercial manufacturing specialist. ... Saharsh has led Neuland’s transformation into a new chemical entity (NCE) -focused drug substance CDMO. In recent years, the company has secured a growing number of commercial manufacturing contracts with global innovator companies, reflecting rising demand for its strengths in process chemistry, scale -up, and reliable commercial supply. ... In his current role, Mr. Saharsh Rao has helped build the CMS business elevating Neuland to a reputed CDMO. Mr. Saharsh Rao will assume responsibility for day -to-day operations, leveraging his experience in building the CMS business and understanding of client and market needs.”
 
 | Earlier role | Company | From | To |
 |---|---|---|---|

@@ -207,16 +207,17 @@ From the documents:
 - *annual report, year to 31 Mar 2025* — “Ten rounds of commercial mining auctions have invited private participation.”
 - *filing of 10 Apr 2026* — “CIL insulates Indian coal users from increasing input costs”
 
+**Across the industry** (Coal): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 26 May 2026 | ownership: stake change no control change | The Government of India, the promoter, sold 2.00% of Coal India through an offer for sale on the stock exchanges on 27 and 29 May 2026. Its holding fell from 63.13% to 61.13%. It remains the promoter and majority owner. | not counted |
-| 15 Dec 2025 | CMD: effective | B. Sairam takes over from Sanoj Kumar Jha (group company); Chairman-cum-Managing Director(CMD) on the Board of Coal India Limited (CIL). interim holder replaced | 100 |
+| 26 May 2026 | ownership: stake change no control change | The Government of India, Coal India's promoter, sold 2.00% of the company through an offer for sale on the stock exchanges on 27 and 29 May 2026. Its holding fell from 63.13% to 61.13%. It still controls the company. | not counted |
 
-From the filings: “Yes, the Seller is the Promoter of the Company.”
+From the filings: “Offer for Sale by President of India, acting through the Ministry of Coal, Government of India (the "Seller") through the stock exchange mechanism”
 
 ## A newer company
 
@@ -237,12 +238,12 @@ The rating comes after the findings and is built from them by fixed tables; the 
 | Part | Score | How |
 |---|---:|---|
 | 1a. New business and products | 28 | 1 × 20 + 0.3 × 19 + 0.15 × 16 (each: the size it can reach × its stage × how new it is) |
-| 1b. A new management | 100 | a new chief executive from outside |
+| 1b. A new management | 0 | none found |
 | 1c. New industry conditions | 100 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **89** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| **1. Something new** | **67** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **14** | 30% of the rating |
-| **Rating** | **53 — C** |  |
+| **Rating** | **41 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

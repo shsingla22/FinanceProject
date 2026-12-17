@@ -1,0 +1,1304 @@
+{
+ "symbol": "RVNL",
+ "stamp": "01de991e7a40f0aa24576a1f0a995443",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:02",
+ "usage": {
+  "input": 109915,
+  "output": 14082,
+  "seconds": 112
+ },
+ "cost_usd": 0.7213,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 20402.0,
+   "sales_prev_ttm_cr": 20026.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4701.0,
+   "sales_growth_latest_quarter": -0.08237360921335157,
+   "opm_pct": 6.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 223
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867322",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748198",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652297",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526685",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447644",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863571",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Letter of Acceptance (LOA) from South Central Railway.",
+    "doc_id": "106435625",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Rail Vikas Nigam Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025- Outcome of Board Meeting.",
+    "doc_id": "106437944",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — Board Comments on fine levied by the Exchanges for the quarter ended 30th June, 2025.",
+    "doc_id": "106437990",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 11, 2025 - Appointment of Internal Auditor",
+    "doc_id": "106438129",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from North Eastern Railway- Normal course of business of the Company.",
+    "doc_id": "106452023",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Award (LOA) from East Coast Railway.",
+    "doc_id": "106456026",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Imposition of fine by NSEfor the quarter ended 30th September, 2025.",
+    "doc_id": "106457028",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by BSE for the quarter ended 30th September, 2025.",
+    "doc_id": "106457505",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Acceptance (LOA) from Southern Railway.",
+    "doc_id": "106460319",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Appointment — Appointment of Mr Vegi Ramu Naidu as Executive Director(Civil) of the company w.e.f. December 03, 2025.",
+    "doc_id": "106460345",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Award (LOA) from North Eastern Railway",
+    "doc_id": "106469713",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Action(s) taken or orders passed — Demand Notice received from the Office of the Senior Joint Commissioner, Large Taxpayer Unit, Corporate Division, Kolkata, West Bengal",
+    "doc_id": "106471335",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) taken or orders passed — Demand Notice received from the Office of the Assistant Commissioner (ST), Alwarpet, South-I, Chennai South, Tamil Nadu",
+    "doc_id": "106473818",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — Demand Notice received from the Office of the Deputy Commissioner DGSTO-1, Bengaluru,Karnataka",
+    "doc_id": "106474788",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Cessation — Cessation of Mr. Sukhmal Chand Jain as Chairman & Managing Director of the company w.e.f. 23.12.2025 (A/N).",
+    "doc_id": "106475543",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Appointment — Appointment of Mr. Saleem Ahmad as Chairman & Managing Director of the company w.e.f. 23.12.2025 (A/N).",
+    "doc_id": "106475546",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Demand Notice received from the Office of the Assistant Commissioner Range-2, Division-1, Ahmedabad, Gujarat state",
+    "doc_id": "106476148",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Action(s) taken or orders passed — Demand Notice received from the Office of the Deputy Commissioner Jurisdiction: BEGUMPETSTU3, Telangana State, Hyderabad",
+    "doc_id": "106476339",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from East Coast Railway- Normal course of business of the Company.",
+    "doc_id": "106481248",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Mr. Amit Tandon as Director (Projects) of the company.",
+    "doc_id": "106486105",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Cessation — Cessation of Mr. Prem Sagar Gupta as Part-time (Official) Director of the Company.",
+    "doc_id": "106487845",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Acceptance (LOA) from East Coast Railway",
+    "doc_id": "106491639",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Newspaper Publication on Investor awareness ( Saksham Niveshak )'.",
+    "doc_id": "106496382",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — Board Comments on fine levied by the Exchanges for the quarter ended 30th September, 2025.",
+    "doc_id": "106498381",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from South Eastern Railway- Normal course of business of the Company.",
+    "doc_id": "106499107",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Appointment — Appointment of Mr. Baldev Singh Jaryal as Executive Director (Civil) of the Company w.e.f. 22.01.2026.",
+    "doc_id": "106505220",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Appointment of Shri B. K. Jain, Executive Director/L&A, Railway Board as Part-time Government Director on the Board of Rail Vikas Nigam Limited (RVNL).",
+    "doc_id": "106505289",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from South Central Railway- Normal course of business of the Company.'",
+    "doc_id": "106508426",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr. B.K. Jain as Part-Time (Official) Director on the Board of the Company w.e.f. 28.01.2026",
+    "doc_id": "106509669",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — \"M/s RVNL-GPT JV emerges as the Lowest Bidder (L1) from Northern Railway.\"",
+    "doc_id": "106510112",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Rail Vikas Nigam Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521568",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Acceptance (LOA) from Northern Railway",
+    "doc_id": "106539081",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Execution of Strategic Joint Venture Shareholders Agreement with Texmaco Rail & Engineering Limited'.",
+    "doc_id": "106540344",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Acceptance (LOA) from Central Railway",
+    "doc_id": "106543492",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of LOA from National Mineral Development Corporation (NMDC)",
+    "doc_id": "106544894",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of LOA from National Mineral Development Corporation (NMDC)",
+    "doc_id": "106544899",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Award (LOA) from National Mineral Development Corporation (NMDC) Limited",
+    "doc_id": "106545513",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Award (LOA) from National Mineral Development Corporation (NMDC) Limited",
+    "doc_id": "106545516",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Award (LOA) from National Mineral Development Corporation (NMDC) Limited",
+    "doc_id": "106545519",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by NSE & BSE for the quarter ended 31st December, 2025",
+    "doc_id": "106548419",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Appointment — Intimation regarding Change in the Senior Management-Appointment",
+    "doc_id": "106548477",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Rail Vikas Nigam Limited with respect to recent news item captioned Ministry Of Railways Proposes Merger Of IRCON And RVNL As Shares Surge. The response from the Company is awaited.",
+    "doc_id": "106551258",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Rail Vikas Nigam Limited with respect to recent news item captioned Ministry Of Railways Proposes Merger Of IRCON And RVNL As Shares Surge. The response from the Company is attached.",
+    "doc_id": "106551408",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Appointment — Intimation regarding Change in the Senior Management- Appointment",
+    "doc_id": "106555995",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of LOA from National Mineral Development Corporation (NMDC) Limited",
+    "doc_id": "106558264",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106578654",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from East Coast Railway- Normal course of business of the Company.",
+    "doc_id": "106591805",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Appointment — Appointment of Mr. Ashutosh Gautam as Executive Director (Civil) of the company w.e.f. 17th April, 2026 (A/N).",
+    "doc_id": "106592872",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of LOA from NMDC Limited",
+    "doc_id": "106603003",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Retirement — Intimation regarding Change in the Senior Management- Superannuation.",
+    "doc_id": "106606072",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from South East Central Railway - Normal course of business of the Company.",
+    "doc_id": "106618998",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from North Eastern Railway - Normal course of business of the Company.",
+    "doc_id": "106631310",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from East Coast Railway - Normal course of business of the Company.",
+    "doc_id": "106631962",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from West Central Railway - Normal course of business of the Company.",
+    "doc_id": "106635607",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Receipt of Letter of Award of Contract from NMDC Limited.",
+    "doc_id": "106635639",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Rail Vikas Nigam Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639589",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 25, 2026- Closure of Kyrgyzindustry- RVNL CJSC in Kyrgyzstan.",
+    "doc_id": "106639665",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by BSE for the quarter ended 31st March, 2026.",
+    "doc_id": "106643845",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Imposition of fine by NSE for the quarter ended 31st March, 2026.",
+    "doc_id": "106644492",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance",
+    "doc_id": "106657603",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance.",
+    "doc_id": "106665913",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-06-20",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Award of Contract from NMDC Limited.",
+    "doc_id": "106668616",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Appointment — Appointment of Mr. Suyash Trivedi as Executive Director (Civil), Kolkata of the company w.e.f. July 13, 2026.",
+    "doc_id": "106695762",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr. Jay Singh as Executive Director (S&T) of the company w.e.f. July 15, 2026.",
+    "doc_id": "106698934",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Rail Vikas Nigam Limited (RVNL) has signed MoU with the Government of Goa (GoG)",
+    "doc_id": "106701375",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from East Central Railway - Normal course of business of the Company.",
+    "doc_id": "106703339",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 25, 2026.",
+    "doc_id": "106710857",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Updates — Board Comments on fine levied by the Exchanges.",
+    "doc_id": "106710886",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — Intimation for the 23rd Annual General Meeting (AGM), Book Closure, E-voting and Fixation of Record Date for Final Dividend.",
+    "doc_id": "106713758",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance from East Central Railway",
+    "doc_id": "106714065",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Appointment — Intimation regarding Change in Senior Management",
+    "doc_id": "106715923",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Cessation — Intimation regarding Change in the Senior Management",
+    "doc_id": "106717234",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Intimation regarding Change in the Senior Management- Superannuation",
+    "doc_id": "106719678",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106720905",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Rail Vikas Nigam Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106736515",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Appointment of Mr. Rakesh Bhalla as Non-Offical (Independent) Director on the Board of Rail Vikas Nigam Limited w.e.f. August 13, 2026.",
+    "doc_id": "106745095",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance from East Coast Railway",
+    "doc_id": "106750818",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by BSE for the quarter ended 30th June, 2026",
+    "doc_id": "106756382",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by NSE for the quarter ended 30th June, 2026",
+    "doc_id": "106757320",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106759199",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Cessation — Cessation of Mr Ajit Singh as Other of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763165",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from East Coast Railway - Normal course of business of the Company.",
+    "doc_id": "106767907",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Award from SJVN Thermal Private Limited (a wholly owned subsidiary of SJVN Limited)",
+    "doc_id": "106770439",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance from East Coast Railway",
+    "doc_id": "106785519",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Entrustment of additional charge of post of Director (Finance) on the Board of Rail Vikas Nigam Limited",
+    "doc_id": "106800714",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting",
+    "doc_id": "106802035",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106802666",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Bagging/Receiving of orders/contracts — Cancellation of Letter of Award received from East Coast Railway",
+    "doc_id": "106805414",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — Board Comments on fine levied by the Exchanges.",
+    "doc_id": "106807104",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — Appointment of Shri Deepak Mohanty as Non-Official (Independent) Director on the Boardof Rail Vikas Nigam Limited",
+    "doc_id": "106808725",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Appointment — Appointment of Shri Deepak Mohanty (DIN: 09356933) as Non-Official (Independent) Director on the Board of Rail Vikas Nigam Limited",
+    "doc_id": "106814720",
+    "opened": false
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — Rail Vikas Nigam Limited (RVNL) has signed MoU with the Damodar Valley Corporation (DVC).",
+    "doc_id": "106818755",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Management — Intimation regarding Change in Senior Management",
+    "doc_id": "106821902",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Bagging/Receiving of orders/contracts — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Award from Ministry of External Affairs",
+    "doc_id": "106835312",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Rail Vikas Nigam Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857588",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — Presentation on Unaudited Financial Results for quarter and half year ended 30th September, 2026",
+    "doc_id": "106864769",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Updates — 'Rail Vikas Nigam Limited emerges as the Lowest Bidder (L1) from East Coast Railway-Normal course of business of the Company.'.",
+    "doc_id": "106868351",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106869375",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015-Imposition of fine by NSE & BSE for the quarter ended 30th September, 2026",
+    "doc_id": "106874117",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — Rail Vikas Nigam Limited (RVNL) has signed MoU with Bharat Electronics Limited (BEL).",
+    "doc_id": "106883538",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rail Vikas Nigam (RVNL) is a government-owned infrastructure company. It builds and manages projects mainly for the Ministry of Railways, partly on a nomination and management-fee basis and partly through contracts won in competitive bidding. It also works in metros, roads and highways, signalling and telecom (including the BharatNet fibre project), power transmission, buildings, ports, and hydro and irrigation. The order book of ₹90,099 crore at 30 September 2026 splits as: railways ₹56,816 crore, signalling and telecom ₹12,224 crore, buildings ₹6,504 crore, metros ₹5,346 crore, power and transmission ₹3,876 crore, ports, roads and highways ₹3,534 crore, hydro and irrigation ₹1,237 crore, and other works ₹562 crore. Management said about 63% of Q1 FY27 revenue came from railway management work, and building works were 33.53% of H1 FY27 revenue from operations; trailing four-quarter sales were ₹20,402 crore.",
+  "new": [
+   {
+    "name": "Vande Bharat sleeper train manufacturing and 35-year maintenance (Kinet Railway Solutions)",
+    "kind": "business_line",
+    "what": "RVNL's company Kinet Railway Solutions, built with Russia's TMH, is to make 120 Vande Bharat sleeper trainsets at Latur and then maintain them for 35 years. This takes RVNL into rolling-stock manufacturing for the first time. The first prototype has slipped from June 2026, then December 2026, and is now promised for March to June 2027. Regular deliveries start only after the prototype is tested, at five sets in the first year according to the Q4 FY26 call.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Ongoing through FY26; the first prototype is now targeted for March to June 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 8640,
+     "order_value_cr": 14400,
+     "capex_cr": null,
+     "target": "We'll deliver it between March and June '27 (first prototype); 120 sets to be supplied in five years after the prototype, then 35 years of maintenance.",
+     "market": null
+    },
+    "numbers_note": "₹14,400 crore is the whole project and ₹8,640 crore is RVNL's stated share (P1). P1 lists Kinet as a 'Strategic Associate' while T1 calls it 'an SPV of RVNL', so it is not clear how much of this would appear in RVNL's consolidated sales rather than as share of profit.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "RVNL's ₹8,640 crore share spread over the roughly six-year delivery schedule is about ₹1,400–1,500 crore a year, or about 7% of ₹20,402 crore of sales. Early years carry fewer sets (five in year one) and the revenue may be accounted for as an associate, so this is an upper-end reading.",
+    "earnings_effect": "Management says the long maintenance contract is likely to give good revenue 'with positive margins'. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Vande Bharat sleeper train set, an INR 14,400 crore project with 35-year maintenance arrangements, is being executed by Kinet Railway, an SPV of RVNL."
+     },
+     {
+      "doc": "T1",
+      "quote": "We'll deliver it between March and June '27."
+     },
+     {
+      "doc": "T3",
+      "quote": "Thereafter, in the first year, five sets will be supplied."
+     }
+    ],
+    "watch": "The prototype has been delayed at least twice, RVNL has no prior rolling-stock experience, and its revenue may not consolidate into RVNL's sales."
+   },
+   {
+    "name": "BharatNet rural broadband fibre project for BSNL (design-build-operate-maintain)",
+    "kind": "order",
+    "what": "This ₹13,236 crore contract from BSNL covers building and then maintaining for 10 years an optical-fibre network in UP East and UP West. It is RVNL's first large mandate outside rail. Execution was troubled at first by site and payment problems, and physical progress was only 15% at end-FY26. Management now says work is in full swing, and the implementation period will be extended by six to eight months.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Awarded in FY25; 15% physical progress at end-FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 13236,
+     "capex_cr": null,
+     "target": "we are expecting good revenue and profit margins this year",
+     "market": null
+    },
+    "numbers_note": "The documents give the route length as 8,206 km (P1, T3) and as 82,607 km (T1). The contract value includes 10 years of maintenance, and no split is given.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "About 85% of the ₹13,236 crore (roughly ₹11,000 crore) is unexecuted. Even with maintenance spread over 10 years, building out the bulk within about three years would mean several thousand crore a year against ₹20,402 crore of sales. The signalling and telecom order book that contains it stands at ₹12,224 crore.",
+    "earnings_effect": "Management expects 'good revenue and profit margins' and says the maintenance phase needs less capital and gives steadier margins than construction work. It is a bid project, and management says such projects carry lower margins than nomination work. Funding may need bank lines at 5.5–5.9%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Won against established telecom firms, RVNL's first large mandate outside rail"
+     },
+     {
+      "doc": "T2",
+      "quote": "For BharatNet, initially, there were some challenges. We faced some problems in execution also."
+     },
+     {
+      "doc": "T2",
+      "quote": "This will take another six to eight months. It will be extended."
+     }
+    ],
+    "watch": "Progress was only 15% at end-FY26, BSNL payment delays were still being resolved, and the timeline is already extended."
+   },
+   {
+    "name": "Nomination and project-management work for non-railway PSUs, led by NMDC",
+    "kind": "customer_class",
+    "what": "RVNL has begun winning work on nomination from public-sector companies outside the railways, mainly the mining company NMDC. NMDC has awarded townships, residential towers, a hospital, railway sidings, track refurbishment and a stockpile yard. The total NMDC contract is ₹6,504 crore, of which ₹3,869 crore was received in H1 FY27, and management expects another ₹2,500 crore from NMDC. Building works rose to 33.53% of H1 FY27 revenue.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "LOAs from February 2026 onwards (F035–F039); work started by Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 6504,
+     "order_value_cr": 6504,
+     "capex_cr": null,
+     "target": "another work of INR 2,500 crore from NMDC will be awarded in another two months.",
+     "market": null
+    },
+    "numbers_note": "The buildings order book of ₹6,504 crore equals the stated NMDC contract value.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹6,504 crore executed over about three years (NMDC contracts run 15–36 months) is about ₹2,170 crore a year, roughly 10.6% of ₹20,402 crore of sales. The expected further ₹2,500 crore would add to this.",
+    "earnings_effect": "Management puts the margin on PSU project-management work at about 7%. That is above the 5–6% it cites for domestic bid work and below the 8–10% on railway management work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have started work on the NMDC contract. The total value of contract is INR 6,504 crore, of which INR 3,869 crore has been received during H1 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "For PMC work, which we have got from PSU is almost 7%."
+     }
+    ],
+    "watch": "Most of the work comes from one client, NMDC, and execution has only just begun."
+   },
+   {
+    "name": "International projects (Maldives, Saudi Arabia, Rwanda, Uzbekistan; bids in Israel, Serbia, Sierra Leone, Seychelles)",
+    "kind": "geography",
+    "what": "RVNL has a small overseas business. It has completed or is running work in the Maldives (harbour), Saudi Arabia, Rwanda (transmission) and Uzbekistan (solar, through a JV). It is L1 on a ₹220 crore grant project in Sierra Leone, won a detailed-project-report job in Seychelles from the Ministry of External Affairs, and has prequalified for the Israel Metro and a Serbian project. Management says the Israel and Serbia orders will not come this year, and it closed its Kyrgyz and South African entities.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First overseas project was the Maldives harbour in 2022–23; Israel and Serbia prequalification came in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 3500,
+     "order_value_cr": 220,
+     "capex_cr": null,
+     "target": "So our part will be around INR 10,000 crore if we get that order. And Serbia is INR 12,000 crore.",
+     "market": null
+    },
+    "numbers_note": "The ₹3,500 crore international order book is from the February 2026 call (T4), and the November 2025 call gave about ₹3,200 crore. ₹220 crore is the Sierra Leone L1 position. The Israel and Serbia figures are prospects only.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "An international book of about ₹3,500 crore executed over three or more years is roughly ₹1,000–1,200 crore a year, about 5% of ₹20,402 crore at most. A Saudi project closure even reduced H1 revenue. Israel (about ₹10,000 crore RVNL share) and Serbia (₹12,000 crore) would change this only if won, which management says will not happen this year.",
+    "earnings_effect": "Management expects 15–20% margins overseas, against 5–6% on domestic bid work.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also the lowest bidder (L1) for a work in Sierra Leone, which is a grant project of around INR 220 crore."
+     },
+     {
+      "doc": "T2",
+      "quote": "But for the overseas, we are expecting margins of 15-20%, which we are trying in Georgia, in Africa, and other countries."
+     },
+     {
+      "doc": "T4",
+      "quote": "And besides that, we have got an order book of around INR3,500 crores from international projects."
+     }
+    ],
+    "watch": "The large overseas prospects are only prequalifications in geopolitically volatile regions, and RVNL has already exited two countries."
+   },
+   {
+    "name": "Solar and renewable energy projects (Jakson Green JV abroad, hybrid renewables in India)",
+    "kind": "business_line",
+    "what": "Through a JV with Jakson Green in which RVNL holds 49%, RVNL is involved in a 250 MW solar plant in Uzbekistan and a 450 MW plant at Tabarjal in Saudi Arabia. It is also executing 300 MW of hybrid renewable energy projects in Bihar, Jharkhand and Karnataka. The documents give no revenue or order value for this line.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Entered solar and renewables in 2024–25 (P1 milestones).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for the solar work. The JV is equity-accounted at 49%, so its contribution may show up as share of profit rather than sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Jakson Green JV (49% RVNL equity) establishing massive solar grids."
+     },
+     {
+      "doc": "P1",
+      "quote": "Executing 300 MW hybrid renewable energy projects across Bihar, Jharkhand, and Karnataka."
+     }
+    ],
+    "watch": "There is no stated size, revenue or margin, so the contribution cannot be judged."
+   },
+   {
+    "name": "Multimodal logistics parks (Chennai and Bengaluru SPVs)",
+    "kind": "business_line",
+    "what": "RVNL has taken equity, alongside other stakeholders, in newly formed companies that will build and run multimodal logistics parks in Chennai and Bengaluru. In November 2025 management described this as a source of long-term, steady revenue. No investment or revenue figures are given.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "November 2025 call said four parks were in the process of being made operational.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, revenue or capacity figure is stated. These are minority equity stakes, which are unlikely to add to consolidated sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are already part of multimodal logistics parks in Chennai and Bangalore. We are infusing some equity with other stakeholders."
+     },
+     {
+      "doc": "P1",
+      "quote": "Multi-Modal Logistics Parks (MMLPs) — Newly incorporated SPVs in Chennai, Bengaluru to create integrated freight hubs"
+     }
+    ],
+    "watch": "The equity is committed, but the returns and timing are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-17",
+    "what": "NMDC nomination works: residential towers, township, track refurbishment and sidings in Chhattisgarh",
+    "customer": "NMDC Limited",
+    "value_cr": 6504,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have started work on the NMDC contract. The total value of contract is INR 6,504 crore, of which INR 3,869 crore has been received during H1 FY27."
+   },
+   {
+    "date": "2026-11-17",
+    "what": "Railway contracts won through bidding in H1 FY27 (roadbed, bridges and allied works)",
+    "customer": "Indian Railways",
+    "value_cr": 1953,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "~₹1,953 Cr worth contract’s won though bidding and ~4,777 Cr through nomination in H1FY27"
+   },
+   {
+    "date": "2026-09-04",
+    "what": "Permanent railway siding for the 1,320 MW Buxar thermal power plant; the presentation lists about ₹903 crore against it, though the layout makes this uncertain",
+    "customer": "SJVN Thermal Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F083",
+    "quote": "Rail Vikas Nigam Limited has received Letter of Award from SJVN Thermal Private Limited (a wholly owned subsidiary of SJVN Limited)"
+   },
+   {
+    "date": "2026-02-18",
+    "what": "New rail-cum-road bridge over the Ganga at Varanasi (through the RVNL-GPT JV)",
+    "customer": "Northern Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F032",
+    "quote": "Rail Vikas Nigam Limited has received LOA from Northern Railway for \"Design and Construction of New Rail Cum Road Bridge No. 11 over river Ganga"
+   },
+   {
+    "date": "2026-06-17",
+    "what": "Major steel-girder bridges over the Mahanadi and other rivers for 3rd and 4th lines on the Bhadrak–Vizianagaram section",
+    "customer": "East Coast Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F061",
+    "quote": "Rail Vikas Nigam Limited has received LOA from East Coast Railway for “3rd and 4th line between NergundiBarang (22Km) and Khurda Road-Vizianagaram (363Km)"
+   },
+   {
+    "date": "2026-09-19",
+    "what": "Roadbed, bridges and track works for a 3rd line between Khurda Road and Gangadharpur",
+    "customer": "East Coast Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F084",
+    "quote": "Rail Vikas Nigam Limited has received LOA from East Coast Railway for “Execution of Roadbed, Minor Bridges, Major Bridges RUBs/LHS, Building Works"
+   },
+   {
+    "date": "2026-07-28",
+    "what": "Doubling work on the Sitamarhi–Raxaul section (41.04 km)",
+    "customer": "East Central Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F070",
+    "quote": "Rail Vikas Nigam Limited has received LOA from East Central Railway for “Construction of doubling work including earth work, blanketing, minor bridges, major bridges"
+   },
+   {
+    "date": "2026-11-17",
+    "what": "Grant-funded project in Sierra Leone (L1 position, not yet awarded)",
+    "customer": null,
+    "value_cr": 220,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We are also the lowest bidder (L1) for a work in Sierra Leone, which is a grant project of around INR 220 crore."
+   },
+   {
+    "date": "2025-12-29",
+    "what": "Wagon overhaul workshop of 200-wagon capacity at Kantabanji (LOA received 8 January 2026)",
+    "customer": "East Coast Railway",
+    "value_cr": 201.23,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "Project Cost excluding GST as Rs. 201,23,47,556.55/"
+   },
+   {
+    "date": "2026-10-29",
+    "what": "Detailed project report for a technical education centre in Seychelles",
+    "customer": "Ministry of External Affairs",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F094",
+    "quote": "Rail Vikas Nigam Limited has received LOA from Ministry of External Affairs for “Preparation of Detailed Project Report (DPR) for Setting up of ‘Professional and Technical Education Centre’ (PTEC) in Seychelles.”"
+   }
+  ],
+  "order_book": {
+   "value_cr": 90099,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on September 30, 2026, the company's total order book stood at an impressive INR 90,099 crore."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-19",
+    "kind": "joint_venture",
+    "with": "Texmaco Rail & Engineering Limited",
+    "what": "Shareholders' agreement signed to incorporate and operate a joint venture company",
+    "opens": "Rolling-stock manufacturing, maintenance and related technology",
+    "value_cr": null,
+    "doc": "F033",
+    "quote": "the Company has executed today Strategic Joint Venture Shareholders’ Agreement with Texmaco Rail & Engineering Limited for incorporation and operation of joint venture company."
+   },
+   {
+    "date": "2026-07-17",
+    "kind": "mou",
+    "with": "Government of Goa",
+    "what": "RVNL to act as project executing agency for infrastructure projects in Goa",
+    "opens": "Nomination-style work from a state government",
+    "value_cr": null,
+    "doc": "F065",
+    "quote": "It is hereby informed that Rail Vikas Nigam Limited (RVNL) has signed MoU with the Government of Goa (GoG) for cooperation in the development and implementation of infrastructure projects in the State of Goa."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "mou",
+    "with": "Damodar Valley Corporation",
+    "what": "Rail connectivity and loading systems for DVC's power plants and captive coal mines",
+    "opens": "Rail work from a power-sector PSU",
+    "value_cr": null,
+    "doc": "F092",
+    "quote": "It is hereby informed that Rail Vikas Nigam Limited (RVNL) has signed MoU with Damodar Valley Corporation (DVC) for cooperation in the development, upgradation, renovation and construction of rail infrastructure"
+   },
+   {
+    "date": "2026-12-10",
+    "kind": "mou",
+    "with": "Bharat Electronics Limited",
+    "what": "Long-term cooperation in rail and metro electronics, propulsion, train-control software, IT, cyber security and AI",
+    "opens": "Rail electronics and propulsion systems, in India and for export",
+    "value_cr": null,
+    "doc": "F100",
+    "quote": "To establish a long term and fair joint cooperation in the domains of Railways & Metro Rail Electronics, Power Electronics, Electric Propulsion Systems, TCMS Software, IT, Cyber Security and AI-based projects"
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "mou",
+    "with": "Visakhapatnam Port Authority",
+    "what": "Development of infrastructure projects in the port",
+    "opens": "Port-sector project-management work",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have also signed an MOU with Visakha Port Authorities for development of various infrastructure projects in that port."
+   },
+   {
+    "date": "2026-11-17",
+    "kind": "joint_venture",
+    "with": "Partners in Chennai and Bengaluru multimodal logistics park SPVs",
+    "what": "Equity in companies building multimodal logistics parks",
+    "opens": "Freight logistics hubs",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Multi-Modal Logistics Parks (MMLPs) — Newly incorporated SPVs in Chennai, Bengaluru to create integrated freight hubs"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sustained government spending on railway infrastructure such as doubling and new lines",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Railway is continuously spending money on the infrastructure improvement, whether it's doubling of the line or the new lines."
+   },
+   {
+    "condition": "Shift from nomination work to lower-margin competitive bidding",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "But profit, we are not expecting such good profit this year because a major part of our revenue -- of our income will be from the bidding works, where the margins are less."
+   },
+   {
+    "condition": "Geopolitical situation slowing execution",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Q2 has been held back by the monsoon and by the geopolitical situation and its effects."
+   },
+   {
+    "condition": "Shortage of construction labour",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Labor is not available for works, we have to make extra effort to get the labor for execution of our works."
+   },
+   {
+    "condition": "Input-cost inflation, largely covered by price-variation clauses",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Vishal, generally, all the contracts are covered by price variation, which generally covers the price inflation."
+   }
+  ],
+  "summary": "RVNL is a ₹20,402 crore railway-infrastructure contractor trying to move beyond railway nomination work, and several of the new pieces are large against its sales. The ₹13,236 crore BharatNet fibre project and ₹6,504 crore of nomination work from NMDC could each reach about 10% or more of sales within three years if executed. However, BharatNet was only 15% complete at end-FY26 and needs a time extension, and the NMDC work has only just started. The Vande Bharat sleeper-train programme (RVNL share ₹8,640 crore) could add about 7% a year once deliveries begin, but the prototype has slipped again to March–June 2027 and the manufacturing company may be accounted for as an associate. Overseas work (about ₹3,500 crore book, Sierra Leone L1, Israel and Serbia prequalifications) carries hoped-for 15–20% margins but is small today. Solar, logistics parks and the Texmaco and BEL tie-ups are not sized in the documents. Management has cut its FY27 guidance from 15–20% revenue growth (May and August calls) to about 10–15% (November call) after a flat H1, while raising its order-inflow target from about ₹20,000 crore to ₹25,000 crore. The overall margin effect is mixed: bid work earns 5–6% and PSU project-management work about 7%, against a stated target of a 6–7% core EBITDA margin.",
+  "nothing_new_because": null
+ }
+}

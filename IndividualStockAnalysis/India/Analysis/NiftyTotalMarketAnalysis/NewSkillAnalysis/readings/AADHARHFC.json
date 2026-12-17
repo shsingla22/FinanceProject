@@ -1,0 +1,671 @@
+{
+ "symbol": "AADHARHFC",
+ "stamp": "7e2d3888e4e3609c3bfd2f27178be764",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:20:58",
+ "usage": {
+  "input": 144716,
+  "output": 7449,
+  "seconds": 62
+ },
+ "cost_usd": 0.727844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3969.0,
+   "sales_prev_ttm_cr": 3376.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1048.0,
+   "sales_growth_latest_quarter": 0.1683389074693422,
+   "opm_pct": 39.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 381
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856244",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724382",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106617041",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519571",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106436604",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847534",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719270",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI(LODR) Regulations 2015",
+    "doc_id": "106437740",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106485272",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Disclosure of material issue — Aadhar Housing Finance Limited has informed regarding approval of Reserve Bank of India (RBI) for the proposed transaction",
+    "doc_id": "106498130",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106507494",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Updates — JM Financial Limited has Submitted to the Exchange a copy of Letter of Offer.",
+    "doc_id": "106507804",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "General Updates — Newspaper Publication w.r.t. Recommendation of Committee of Independent Directors pursuant to Regulation 26(7) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 (\"Takeover Regulations\")",
+    "doc_id": "106511041",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Aadhar Housing Finance Limited has submitted to the Exchange, the financial results for the quarter ended December 31, 2025.",
+    "doc_id": "106513166",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026 , titled \"Press Release on the Unaudited Results\".",
+    "doc_id": "106513246",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513318",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — JM Financial Ltd has submitted to the Exchange a copy of PRE-OFFER ADVERTISEMENT IN ACCORDANCE WITH REGULATION 18(7) OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011, AS AMENDED, AND CORRIGENDUM TO THE DETAILED PUBLIC STATEMENT FOR THE ATTENTION OF THE PUBLIC SHAREHOLDERS OF the company",
+    "doc_id": "106513819",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Open Offer — JM Finance Limited has submitted to the Exchange a copy of open offer",
+    "doc_id": "106516390",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — JM Financial Limited has submitted to the Exchange a copy of open offer.",
+    "doc_id": "106518265",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — JM Finance Limited has submitted to the Exchange a copy of open offer.",
+    "doc_id": "106520267",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Open Offer — JM Financial Ltd (Manager to the Open Offer) has submitted to the Exchange a copy of Disclosure of number of Equity Shares tendered in connection with the Open Offer to the public shareholders of Aadhar Housing Finance Limited (Target Company).",
+    "doc_id": "106523111",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — JM Finance Ltd has submitted to the Exchange a copy of Open offer",
+    "doc_id": "106524283",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — JM Finance Limited has submitted to the Exchange a copy of Open offer",
+    "doc_id": "106526822",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — JM Finance Limited has submitted to the Exchange a copy of Open offer.",
+    "doc_id": "106530525",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — JM Financial Limited has submitted to the Exchange a copy of open offer.",
+    "doc_id": "106532341",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'JM Financial Limited has submitted to the Exchange a copy of Disclosure of number of Equity Shares tendered in connection with the Open Offer to the public shareholders of Aadhar Housing Finance Ltd (Target Company)'.",
+    "doc_id": "106536241",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106540461",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Change in Control of the Company.",
+    "doc_id": "106545747",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Disclosure under Regulation 31A of SEBI (LODR) Regulations, 2015- Reclassification of Promoters and Members of the Promoter Group to Public Category pursuant to the Open Offer.",
+    "doc_id": "106545759",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Disclosure Under Regulation 7(2)(B) Of Securities And Exchange Board Of India (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106546682",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106598306",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Appointment — Appointment of Mr. Ashutosh Balyan as Head of Credit of the company w.e.f. April 24, 2026.",
+    "doc_id": "106599729",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Options to purchase securities",
+    "doc_id": "106601985",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Aadhar Housing Finance Limited has submitted to the Exchange, the financial results for the year ended March 31, 2026.",
+    "doc_id": "106609687",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Press Release on Financial Results for quarter ended 31 March 2026\".",
+    "doc_id": "106609785",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for Appointment of Statutory Auditor subject to approval of the shareholders at the ensuing annual general meeting of the Company.",
+    "doc_id": "106609800",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Aadhar Housing Finance Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106609840",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Disclosure of ESG Rating",
+    "doc_id": "106612931",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — In terms of Regulation 24A (2) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, we enclose herewith the Annual Secretarial Compliance Report for the financial year ended 31st March 2026 dully Issued by M/s Aashish K. Bhatt & Associates, Practicing Company Secretaries",
+    "doc_id": "106641276",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — the Submission of Business Responsibility & Sustainability Report for FY 2025-26",
+    "doc_id": "106693639",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — 'Letter to Members '. Detailed communication providing weblink of the Annual Report for the FY 2025-26 and Notice of AGM 2026",
+    "doc_id": "106693649",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Aadhar Housing Finance Limited has submitted to the Exchange, the Financial Results for the quarter ended June 30, 2026.",
+    "doc_id": "106719197",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release for Q1 FY27 Financial Results\".",
+    "doc_id": "106719258",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating.",
+    "doc_id": "106728337",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating.",
+    "doc_id": "106736157",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr Nikhil Goyal as Additional Director of the company w.e.f. August 12, 2026.",
+    "doc_id": "106739463",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) ESG Rating",
+    "doc_id": "106767934",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106784264",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Appointment — Appointment of Mr Nikhil Goyal as Non- Executive (Nominee) Director of the company w.e.f. August 12, 2026.",
+    "doc_id": "106786637",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Change in Management — change in Board composition of the Company",
+    "doc_id": "106824039",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Change in Corporate Office address of Registrar and Share Transfer Agent",
+    "doc_id": "106842030",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Aadhar Housing Finance Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106847424",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release for Q2 & H1 FY27 Financial Results\".",
+    "doc_id": "106847457",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Management — change in designation of SMP",
+    "doc_id": "106847974",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106862305",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106869751",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aadhar Housing Finance is a housing finance company that lends to low-income families, mostly in Tier 2, Tier 3 and smaller towns. All of its loans are secured, retail loans. Assets under management were ₹32,643 crore at 30 September 2026, of which home loans were 73% and non-home loans (loan against property) were 27%. The average ticket size is ₹11.3 lakh and salaried borrowers make up 55% of AUM. It operates through 632 branches in 23 states. Q2 FY27 total income was ₹1,047.9 crore; interest on loans was ₹897.9 crore of that, and the rest came from fee income, assignment income and investment income.",
+  "new": [
+   {
+    "name": "In-house AI platforms across the lending cycle",
+    "kind": "technology",
+    "what": "The company is building five proprietary AI platforms in-house: LEKHA (documents), DHVANI (voice), SAMVIT (decisioning), SAARTHI (enterprise assist) and GATI (management intelligence). They sit within a 6-layer AI architecture covering origination, underwriting, surveillance, collections and retention. Tools already in daily use include a reject scorecard, early-warning signals, collections prioritisation and in-house applications that replace external vendor systems. These platforms will not earn revenue directly; they matter only through lower costs and better credit quality.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Presented as institutionalised AI from the Q1 FY27 call (July 2026); AI and analytics tools were already in use during FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cost to income to fall by about 30-40 bps a year and cost to AUM by about 6-7 bps a year. Management says that if the AI projects lift productivity, 'probably we would see some more cost benefits in terms of cost to assets'.",
+     "market": null
+    },
+    "numbers_note": "The documents give no spend figure and no revenue for the AI programme. ESOP-adjusted cost to income was 33.9% in Q2 FY27, 230 bps lower than a year earlier.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is an internal cost and credit-quality tool, not a revenue line. Its effect would show up in the cost-to-income ratio, which management guides to fall 30-40 bps a year, rather than in sales.",
+    "earnings_effect": "Management presents it as a source of lower operating cost, lower vendor and licensing costs, and fewer loans flowing into NPA buckets. The documents do not quantify any benefit beyond the general cost-to-income guidance.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also building in-house platforms across document intelligence, voice intelligence, decisioning intelligence, enterprise access, and management intelligence to improve information processing, decision-making, and support for our teams."
+     },
+     {
+      "doc": "T2",
+      "quote": "And if some of the AI projects that we are taking up, which Rishi explained, if that starts pushing in and improves productivity and overall cost benefits, probably we would see some more cost benefits in terms of cost to assets."
+     }
+    ],
+    "watch": "No measured saving has been disclosed, so the gain in cost-to-income cannot yet be separated from normal operating leverage."
+   },
+   {
+    "name": "AA+ rating from all three agencies opens new lender pools",
+    "kind": "customer_class",
+    "what": "In Q2 FY27, India Ratings and ICRA upgraded the company to AA+ Stable. CARE had already done so, so all three agencies now rate it AA+. Management says this lets it borrow from pension funds and life insurers, which it describes as lenders that do not usually lend to AA companies and that offer longer tenors. It also expects AA+ NCDs to cost about 20 bps less on average. This is a new class of funders on the liability side, not a new class of borrowers.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "CARE upgraded to AA+ by Q1 FY27; ICRA and India Ratings followed in Q2 FY27 (July-September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "AA+ NCDs 'could be anywhere 20-30 basis points cheaper', which management averages at 'about 20 basis points'.",
+     "market": null
+    },
+    "numbers_note": "NCDs were 15% of the ₹20,400 crore borrowings at September 2026. The saving applies only to new NCD issues.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This affects funding cost, not sales. The stated benefit is about 20 bps on new NCD issuance, and NCDs are 15% of borrowings.",
+    "earnings_effect": "It could modestly lower borrowing cost and lengthen liability tenor. However, management also says cost of funds is an input to its RPLR pricing model, so benefits may be passed on to customers. Against this, the RBI repo hike is pushing rates up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Now all the three rating agencies, that is India Ratings, CARE, and ICRA, have rated the company AA+ on a stand-alone basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "The second is, more interestingly, it allows us to tap certain pools of lenders who normally do not lend to an AA company. For example, pension funds, for example, life insurance companies."
+     }
+    ],
+    "watch": "No borrowing from pension funds or insurers has been reported yet, and rising policy rates may offset the rating benefit."
+   },
+   {
+    "name": "Entry into Jammu & Kashmir",
+    "kind": "geography",
+    "what": "In Q2 FY27 the company opened its first branch in Jammu, which took it to 23 states. It is a single branch running the same low-income housing loan business. The company calls Jammu an important territory.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (July-September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "One branch out of 632.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is one branch out of 632. The company also caps any single state at no more than 15% of AUM, and gives no target for Jammu & Kashmir.",
+    "earnings_effect": "Not stated. Management says new branches take 9-18 months to break even, depending on branch size.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we expanded our footprint to Jammu, an important territory for us, by adding one branch there, taking our network to 632 branches across now 23 states and covering over 555 districts as of September '26."
+     },
+     {
+      "doc": "P1",
+      "quote": "Entered Jammu & Kashmir State in Q2 FY27"
+     }
+    ],
+    "watch": "A single branch is immaterial unless it becomes a wider build-out, and none is stated."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-25",
+    "kind": "acquisition",
+    "with": "BCP Asia II Holdco VII Pte. Ltd. (Blackstone affiliate)",
+    "what": "Another Blackstone entity acquired the promoter stake from BCP Topco VII at ₹425 per share and also bought shares through an open offer. The company's control therefore stays with Blackstone.",
+    "opens": "The documents state no new business opportunity from this. It is a change of promoter entity within Blackstone.",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "pursuant to the terms of the SPA, the Acquirer has acquired 28,20,52,121 equity shares at a price of ₹425.00 per equity share of the Company from the Seller on February 25, 2026."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "NABFID (National Bank for Financing Infrastructure and Development)",
+    "what": "A ₹500 crore term loan taken in Q4 FY26.",
+    "opens": "A development finance institution as a new source of funding, as part of diversifying borrowings.",
+    "value_cr": 500,
+    "doc": "T3",
+    "quote": "As a strategy to diversify the funding mix, during quarter 4 FY '26, we have upheld term loan of INR500 crores from domestic DFI NABFID, which is National Bank of Financing Infrastructure and Development."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "National Housing Bank",
+    "what": "A fresh refinance sanction of ₹1,000 crore received in the week of the Q2 FY27 call (November 2026).",
+    "opens": "Additional refinance funding. NHB borrowing has historically cost less than the company's average incremental borrowing.",
+    "value_cr": 1000,
+    "doc": "T1",
+    "quote": "Further, in this week, we have received a fresh sanction of INR1,000 crores from National Housing Bank."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI raised the repo rate by 25 bps to 5.5% and signalled calibrated tightening. The company's cost of funds will rise; management says about 75% of its loans are floating-rate, so it can pass increases on to borrowers, with up to a quarter's lag.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the recent revision in RBI monetary policy, with 25 basis points increase in repo rate to 5.5% and a shift towards calibrated tightening, marks a change in the interest rate environment."
+   },
+   {
+    "condition": "Competition in affordable housing finance is increasing.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "At the same time, competition is increasing, making it important for lenders to develop new catchments while improving productivity and customer retention in the existing markets."
+   },
+   {
+    "condition": "Strengthening El Niño conditions could hurt borrower cash flows in semi-urban markets. About 5-6% of AUM is in high-priority El Niño districts.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We also remain mindful of external factors as we grow business, including geopolitical developments and on the strengthening El Niño conditions that can impact the borrower's cash flow, particularly in the semi-urban markets."
+   },
+   {
+    "condition": "Draft IRDAI insurance guidelines could reduce insurance fee income. The industry is waiting for the final rules.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The third one on insurance, I think, these were draft guidelines. The entire industry has sent out their recommendation. We will have to wait out for the final guidelines to come in."
+   },
+   {
+    "condition": "The PMAY 2.0 interest subsidy is supporting demand from first-time low-income buyers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "The availability of interest subsidy under the PMAY 2.0 has improved affordability for the first-time homebuyers, particularly in the EWS LIG segment."
+   }
+  ],
+  "summary": "Aadhar is a steady low-income housing lender growing AUM about 18-20% a year, and very little about it is genuinely new. The new items are internal or small. The first is an in-house AI platform programme intended to lower cost to income by about 30-40 bps a year and to reduce slippage into NPAs. The second is an AA+ rating from all three agencies, which management says opens pension-fund and insurance lenders and could make new NCDs about 20 bps cheaper. The third is a single-branch entry into Jammu. None of these is a revenue line: the AI and rating items work through costs and funding, and Jammu will stay well under 2% of sales. Other changes are routine. Non-home loans are being restored to about 28% of disbursements after a cautious period, disbursements are now recognised on cheque realisation, and control passed between Blackstone entities. The industry backdrop has turned harder: RBI has raised the repo rate to 5.5%, competition is increasing, El Niño is a risk and draft IRDAI insurance rules are pending, with PMAY 2.0 as the main support. Still unproven are any measured AI savings, actual borrowing from new lender pools, and the planned rate pass-through, which is due after the ALCO meets in December or January.",
+  "nothing_new_because": null
+ }
+}

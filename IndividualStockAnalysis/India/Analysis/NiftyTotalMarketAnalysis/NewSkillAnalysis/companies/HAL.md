@@ -212,11 +212,11 @@ From the documents:
 - *call of 22 May 2026* — “And they have not indicated that the same person will do production.”
 - *filing of 23 Feb 2026* — “There has been no reported crash of the LCA Tejas.”
 
-**Across the industry** (Aerospace & Defense): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Aerospace & Defense): of the 21 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|

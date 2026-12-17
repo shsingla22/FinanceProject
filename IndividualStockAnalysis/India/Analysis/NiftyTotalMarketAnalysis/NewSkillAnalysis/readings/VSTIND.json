@@ -1,0 +1,319 @@
+{
+ "symbol": "VSTIND",
+ "stamp": "3c38e8fda1cf18fbdbcf1834eaabbe96",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:42",
+ "usage": {
+  "input": 92911,
+  "output": 4946,
+  "seconds": 39
+ },
+ "cost_usd": 0.470564,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1327.0,
+   "sales_prev_ttm_cr": 1350.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 241.0,
+   "sales_growth_latest_quarter": -0.28273809523809523,
+   "opm_pct": 18.0,
+   "industry": "Cigarettes & Tobacco Products",
+   "broad_industry": "Cigarettes & Tobacco Products",
+   "market_value_rank": 966
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106464177",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Appointment — Appointment of Mr. Saurabh Grover as Other of the company w.e.f. January 19, 2026.",
+    "doc_id": "106500737",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — VST Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511128",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106511130",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Unaudited Financial Results-Press Release\".",
+    "doc_id": "106511498",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Resignation — Resignation of Mr. Sanjay Wali as Director and Whole-time Director of the company w.e.f. March 02, 2026.",
+    "doc_id": "106548057",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of SEBI (LODR) 2015'.",
+    "doc_id": "106548175",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106583238",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — VST Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106591861",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Audited Financial Results-Press Release\".",
+    "doc_id": "106591894",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106597747",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Business Responsibility and Sustainability Report'.",
+    "doc_id": "106687772",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Appointment — Appointment of Mr. Venkateshwaran Sundaram as the CHRO of the company w.e.f. July 13, 2026.",
+    "doc_id": "106695334",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — VST Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713847",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Press Release — a press release dated July 28, 2026, titled \"Unaudited Financial Results-Press Release\".",
+    "doc_id": "106714087",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — VST Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832163",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Unaudited Financial Results- Press Release\".",
+    "doc_id": "106832251",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Change in Corporate Office of the Company's Registrar to an Issue and Share Transfer Agent (RTA)-M/s. KFin Technologies Limited effective 1st December, 2026'.",
+    "doc_id": "106847234",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106856776",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "VST Industries makes and sells cigarettes in India and also exports unmanufactured (leaf) tobacco. It owns brands such as TOTAL, EDITIONS, CHARMS, SPECIAL and MOMENTS, all produced at one integrated factory at Toopran near Hyderabad. In FY 2025-26 revenue from operations was ₹2,045.7 crore, of which leaf tobacco turnover was ₹301 crore, about 15%. In the first half of FY 2026-27 net revenue was ₹498 crore: cigarettes (net of excise duty) ₹403 crore, about 81%, and unmanufactured tobacco and other ₹95 crore.",
+  "new": [
+   {
+    "name": "EDITIONS and TOTAL push into the mid-premium cigarette segment",
+    "kind": "product",
+    "what": "EDITIONS was a regional king-size brand. It has now become the company's second national brand after TOTAL and has won share in the mid-premium segment, where the company had no presence two years ago. Newer variants support the push, including EDITIONS Trio, TOTAL Spin and TOTAL Paan Delight. It matters because the mid-premium segment is over 40% of the industry, and the chairman singles it out as where the company's performance 'stood out' in FY 2025-26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About two years before the FY 2025-26 annual report; the documents say the brands gained significant traction in FY 2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Your Company remains committed to expand EDITIONS’ appeal by launching innovative offers.",
+     "market": "The mid-premium segment accounts for over 40% of the industry; the Indian cigarette market is put at about ₹1,20,000 crore in 2025."
+    },
+    "numbers_note": "The documents give no brand-level or segment-level revenue for EDITIONS or TOTAL. Company cigarette volume grew about 9% in FY 2025-26, but fell 16.8% year on year in H1 FY 2026-27 after the tax increase.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, volume share or target is stated for the mid-premium brands, so their share of the company's roughly ₹1,327 crore trailing sales cannot be sized from the documents.",
+    "earnings_effect": "Not stated for the segment. The chairman says the mid-premium portfolio is poised to become 'stronger and more sustainable', but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "EDITIONS made impressive inroads in the mid premium segment where your Company had no presence till two years ago."
+     },
+     {
+      "doc": "R1",
+      "quote": "EDITIONS transitioned from a regional brand and strongly emerged as your Company’s second national trademark with gains in core geographies and weak markets."
+     },
+     {
+      "doc": "R1",
+      "quote": "The mid-premium segment accounts for over 40% of the industry."
+     }
+    ],
+    "watch": "The gains were made before the February 2026 tax increase; since then volumes and net revenue have fallen sharply, and it is unproven that mid-premium share holds amid intense price competition and illicit trade."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "TraceX Technologies",
+    "what": "A blockchain-based leaf supply chain system covering agronomy, procurement and processing.",
+    "opens": "Farm-to-factory traceability of leaf tobacco; no new market is opened.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "We implemented a blockchain-based solution for the leaf supply chain with the support of TraceX Technologies"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Siemens (PM Analyse)",
+    "what": "A manufacturing performance-monitoring system used in cigarette making.",
+    "opens": "Better plant efficiency and quality tracking; no new market is opened.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "We leveraged Siemens PM Analyse solution for cigarette manufacturing"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Bizom",
+    "what": "A distributor management and sales force automation system.",
+    "opens": "Visibility over trade marketing and distribution.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "We operationalised the end-to-end implementation of the Bizom DMS/SFA solution for the trade marketing and distribution function."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "From 1 February 2026 the compensation cess on cigarettes was cut to nil while GST and excise duty were changed at the same time. The chairman calls the overall tax increase unprecedented. Since then company cigarette volume is down 16.8% and net revenue down 21% year on year in H1 FY 2026-27, and Q2 net revenue is down 30%.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The tax increase on cigarettes was unprecedented in known history."
+   },
+   {
+    "condition": "The tax increase continues to depress the company's results through the second quarter of FY 2026-27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F017",
+    "quote": "Year-to-date performance remains under pressure due to an extraordinary tax increase"
+   },
+   {
+    "condition": "Higher taxes have widened the price gap with illegal cigarettes, which raises the threat of illicit trade.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The challenge ahead lies in navigating this complex environment while also negating the impact of illegal cigarettes where the tax arbitrage has grown substantially."
+   },
+   {
+    "condition": "The global leaf tobacco market is soft because of large crops and cautious buyers, which has hurt the company's leaf exports (FY26 leaf turnover ₹301 crore).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Consequently, the Indian tobacco industry faced subdued demand amid intensified competition among exporting countries."
+   },
+   {
+    "condition": "The mid-premium price segment is growing its share of the industry, which is where EDITIONS and TOTAL are building positions.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The vibrant mid-premium price segment further strengthened its position across markets driven by legacy brands and convenient pricing."
+   }
+  ],
+  "summary": "Little is genuinely new at VST Industries. It remains a cigarette maker with a leaf tobacco export arm. The main development is that its EDITIONS and TOTAL brands have entered the mid-premium segment, where it had no presence two years ago; this segment is over 40% of the industry, and EDITIONS has become a second national brand. The documents give no revenue figure for these brands, so how large they can become against the company's roughly ₹1,327 crore trailing sales cannot be judged. The bigger new condition is unfavourable: the tax increase from 1 February 2026, which the chairman calls unprecedented, has cut volume by 16.8% and net revenue by 21% in H1 FY 2026-27. The latest quarter's net revenue fell about 30% and EBITDA margin fell to about 18%. Illicit trade and a soft leaf export market add to the pressure. Whether the mid-premium gains survive the new tax regime is unproven.",
+  "nothing_new_because": null
+ }
+}

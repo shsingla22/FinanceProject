@@ -1,0 +1,726 @@
+{
+ "symbol": "BALRAMCHIN",
+ "stamp": "226a8bfd074ab2be896e1c134aaf9dfd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:47:41",
+ "usage": {
+  "input": 101914,
+  "output": 9040,
+  "seconds": 73
+ },
+ "cost_usd": 0.588456,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6571.0,
+   "sales_prev_ttm_cr": 5909.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1876.0,
+   "sales_growth_latest_quarter": 0.12268102932375813,
+   "opm_pct": 9.0,
+   "industry": "Sugar",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 493
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855379",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748682",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636175",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606501",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534774",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844629",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737231",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Balrampur Chini Mills Limited has submitted to the Exchange, the Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106436939",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Q2 FY26 Financial Results\".",
+    "doc_id": "106437140",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Communication to the Shareholders regarding Tax Deduction at Source on Dividend payout'.",
+    "doc_id": "106438207",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Grant of Employee Stock Appreciation Rights (ESARs)'.",
+    "doc_id": "106459289",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Communication to the shareholders'. regarding(1). Non submission of KYC documents and/or Insufficient Bank details(2). Dividend payment withheld vide SEBI Circulars",
+    "doc_id": "106466375",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106493065",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Balrampur Chini Mills Limited has submitted to the Exchange, the Un-Audited Financial Results (Standalone and Consolidated) for the quarter and Nine months ended December 31, 2025",
+    "doc_id": "106528070",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Consideration and Designation of Chairperson of the Executive Committees of the Board of Directors'.",
+    "doc_id": "106528202",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Q3 FY26 Financial Results\".",
+    "doc_id": "106528491",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — 'Communication to the Shareholders regarding (1). Non-credit of Dividend due to Incorrect Bank Details Submission of Correct Bank Details and KYC Documents'.",
+    "doc_id": "106540472",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Press Release — a Press Release being issued with respect to the Poly Lactic Acid (PLA) vertical of the Company, titled as \"Balrampur Chini Mills Signs MoU with Lucknow Cantonment Board; Secures First Institutional Order from Lucknow Cantonment Board\".",
+    "doc_id": "106542246",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Submission of ESG Report for FY 2025'.",
+    "doc_id": "106545784",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106555900",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106595883",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 23, 2026.",
+    "doc_id": "106598077",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Grant of Employee Stock Appreciation Rights (ESARs)'.",
+    "doc_id": "106598104",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Issue of Securities — (1)Preferential issue of equity shares of face value of Rs. 1 each (the Equity Shares ) and (2)issuance of Listed, Secured, Non-Convertible Debentures ( NCD ) on private placement basis",
+    "doc_id": "106598646",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Preferential issue — (1)Preferential issue of equity shares of face value of Rs. 1 each (the Equity Shares )",
+    "doc_id": "106598654",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — raising of funds",
+    "doc_id": "106598657",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Revision in the CAPEX for Installation of new Poly Lactic Acid (PLA) Project'.",
+    "doc_id": "106598677",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — \"Establishment of a Gypsum Processing Plant at Kumbhi, Uttar Pradesh\".",
+    "doc_id": "106598679",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Balrampur Chini Mills Ltd announces &#8377;160 Crore Lactogypsum Processing Plant at Kumbhi to Transform PLA By-Products into High-Value Gypsum Boards\".",
+    "doc_id": "106599508",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106602548",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Operational Data for Sugar Season 2025-26'.",
+    "doc_id": "106607335",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Press Release — a press release dated May 06, 2026, titled \"New Study by Premier Government Institution Advancing Technical Education and Innovation Across the Plastics Value Chain Confirms PLA Microplastics Breaks Down Safely in Indian Soil, Unlike Conventional Plastics\".",
+    "doc_id": "106611012",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106613432",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026 and submission of Audited Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026.",
+    "doc_id": "106625581",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106625719",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Q4 FY26 Financial Results\".",
+    "doc_id": "106625887",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Balrampur Foundation Introduces Building Skills. Transforming Futures Balrampur Bioyug Bioplastic 3D Printing Project A Women-Focused Skill Development Programme in Collaboration with Balrampur Bioyug & ITI Mohammadi\".",
+    "doc_id": "106629685",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Intimation of receipt of In-Principle approval for Preferential Issue under Regulation 28(1) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106644387",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"BCML and the Lucknow Cantonment Board Launch Landmark Bioplastics Adoption Initiative at Bioyug Green Command 2026\".",
+    "doc_id": "106656344",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Intimation of receipt of Listing Approval for 93,16,771 Equity Shares having face value of Re. 1/- (Rupee One only) each issued to Promoters and Non-promoters on Preferential Basis'.",
+    "doc_id": "106671750",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Intimation of receipt of Trading Approval for 93,16,771 (Ninety Three Lakhs Sixteen Thousand Seven Hundred Seventy One) Equity Shares having face value of Re. 1/- (Rupee One only) each allotted to Promoter and Non Promoter on a Preferential Basis'.",
+    "doc_id": "106682014",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Balrampur Bioyug's 'Bioyug On Wheels' Engages Rajkot Citizens in Conversations on Sustainable Alternatives to Conventional Plastics\".",
+    "doc_id": "106691649",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Press Release — a press release dated July 10, 2026, titled Bioyug On Wheels Brings the Conversation on Compostable Bioplastics to Shree Somnath Temple .",
+    "doc_id": "106694401",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106705676",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Balrampur Chini Mills Limited has submitted to the Exchange, outcome of Board Meeting held on August 11, 2026 and Un-audited Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026",
+    "doc_id": "106736613",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — appointment of Ms. Vartika Shukla as an Additional Director (in the category of Non-Executive Independent Director) of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736631",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Book Closure for the 50th Annual General Meeting of the Company'.",
+    "doc_id": "106753021",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Letter To The Members Pursuant To Regulation 36(1)(B) Of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106753026",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779253",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106779680",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106782382",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784269",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Government of India Awards &#8377;75 Crore BioE3 Grant to BCML to Advance India's Bioeconomy\".",
+    "doc_id": "106790597",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Reminder intimation sent to the Physical Shareholders to update KYC details and Claim Unpaid/Unclaimed Dividends and Shares'.",
+    "doc_id": "106794648",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Updates — 'Grant of Employee Stock Appreciation Rights (ESARs)'.",
+    "doc_id": "106821353",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Balrampur Chini Mills Limited has submitted to the Exchange, the Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844142",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Reconstitution of Committees of the Board of Directors'.",
+    "doc_id": "106844224",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Q2 FY27 Financial Results\".",
+    "doc_id": "106845260",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Communication to the Shareholders regarding Tax Deduction at Source on Dividend payout'.",
+    "doc_id": "106845908",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Updates — 'Grant of Employee Stock Appreciation Rights (ESARs)'.",
+    "doc_id": "106863925",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106871926",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'change in the Corporate Office of the Registrar and Share Transfer Agent (RTA) of the Company '.",
+    "doc_id": "106874689",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106875588",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106876001",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Balrampur Chini Mills is one of India's largest integrated sugar companies. It runs ten sugar factories in Uttar Pradesh with 80,000 TCD of cane-crushing capacity, 1,050 KLPD of distillery capacity and 175.7 MW of saleable co-generation power, and sells sugar, ethanol (mainly to oil marketing companies), ENA and power. In FY26 the sugar segment's revenue was ₹5,507 crore and the distillery segment's was ₹1,721 crore, against total revenue from operations of ₹6,271 crore; the segment figures include inter-segment sales, so they are not clean shares of sales. Sales for the four quarters to September 2026 were ₹6,571 crore, and the September 2026 quarter grew 12.3% on higher sugar volumes and prices.",
+  "new": [
+   {
+    "name": "80,000 TPA Poly Lactic Acid (PLA) bioplastic plant",
+    "kind": "business_line",
+    "what": "The company is building India's first PLA plant, of 80,000 tonnes a year, at a revised cost of about ₹3,080 crore. It will turn its own sugar into a biodegradable polymer for packaging, bags, cutlery, bottles and similar uses. About ₹2,397 crore had been spent by 15 October 2026. The company is seeding the market by trading imported PLA, has a first institutional order from the Lucknow Cantonment Board, and is working on gutka/pan masala packaging, which a government mandate may require. It is the company's first business outside sugar, ethanol and power, and at full capacity it would add revenue equal to about 30% of today's sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Project under construction through FY26–FY27. Imported PLA has been traded for market development since at least FY26. Commissioning is targeted for November 2026 (T1), with commercial operations in Q4FY27 (P1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3080,
+     "target": "Revenue potential of ~₹2,000 crore at full capacity; an aspiration of 35% EBITDA margin (excluding incentives); around 40% average capacity utilisation in January–March 2027; management declines to guide for the next two quarters or to project FY28–FY30.",
+     "market": "Neat PLA imports into India of about 10,000 tonnes in 2025, with compounds and finished goods four to five times that; a project pipeline exceeding 80,000 tonnes a year anticipated by end of 2027; gutka/pan masala sachet use put at 'hundreds of thousands of tonnes'."
+    },
+    "numbers_note": "No PLA production revenue has been reported yet. Q2FY27 purchases of stock-in-trade of ₹33.36 crore were for imported PLA traded to develop the market. The PLA segment's PBIT loss was ₹15.43 crore in H1FY27. Capex was revised up from ₹2,850 crore to ₹3,080 crore. A 50% UP capital subsidy is available if utilisation reaches 40% in year one and 75% thereafter.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Stated full-capacity revenue of ~₹2,000 crore is about 30% of the latest four-quarter sales of ₹6,571 crore. On a company total that includes PLA (~₹8,571 crore), it is about 23%. Reaching full capacity within three years is not guided, so the 10–25% band is used.",
+    "earnings_effect": "The business is in an investment phase and is loss-making today (PLA segment PBIT loss of ₹15.43 crore in H1FY27). Depreciation and interest on ~₹1,221 crore of PLA borrowings will follow once it starts. Management aspires to a 35% EBITDA margin, well above the existing business; capital subsidy and interest subvention would come below EBITDA. T1 adds that the sugar input transfer price will be higher and that actual costs are still only 'on a spreadsheet'.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "And then if on full capacity utilization, the revenue potential is INR2,000 crore at peak and we have given guidance before of a 35% EBITDA profit margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "On our strategic initiative, the 80,000 PLA project continues to remain on track, and we are hoping to commence operations in November itself."
+     },
+     {
+      "doc": "P1",
+      "quote": "We expect the plant to commence commercial operations in Q4FY27."
+     }
+    ],
+    "watch": "This is a new chemistry business: yields, conversion costs, quality, customer adoption and the pan masala mandate are all unproven, and management has asked for six months' patience before giving guidance."
+   },
+   {
+    "name": "Lactogypsum (gypsum board) processing plant at Kumbhi",
+    "kind": "capacity",
+    "what": "In April 2026 the board approved a ₹160 crore plant to turn lactogypsum, a by-product of PLA manufacture, into gypsum boards. The plan is about 76 lakh boards a year (63 lakh in the CFO's later answer), with commercial production about 18 months after approval. This would move the company into building materials and make money from a by-product it otherwise could not dispose of profitably.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 23 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 160,
+     "target": "Annual revenue potential of around ₹150 crore; payback of around 5 years; commercial production in 18 months.",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated as ~76 lakh boards (T4 opening remarks) and as 63 lakh boards from 1.16 lakh tonnes of lactogypsum (CFO's answer in the same call).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Stated revenue potential of about ₹150 crore is about 2.3% of the latest four-quarter sales of ₹6,571 crore.",
+    "earnings_effect": "Payback of around 5 years. Management says board prices assumed in the evaluation have already risen 25%, which could shorten the payback. Steam and power will be charged to the plant at transfer prices.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The proposed plant has an investment outlay of INR160 crore and is expected to have a production capacity of ~76 lakh boards per annum, with commercial production starting in 18 months."
+     },
+     {
+      "doc": "T4",
+      "quote": "And this has an annual revenue potential of around INR150-odd crore."
+     }
+    ],
+    "watch": "It depends on the PLA plant running at scale, and the sales and branding strategy for the boards has not yet been decided."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-23",
+    "what": "First institutional order for PLA products: compostable garbage bags, 300 ml PLA bottles, 3D-printed pens and folders",
+    "customer": "Lucknow Cantonment Board",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F011",
+    "quote": "Balrampur Chini Mills Signs MoU with Lucknow Cantonment Board; Secures First Institutional Order from Lucknow Cantonment Board"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-23",
+    "kind": "mou",
+    "with": "Lucknow Cantonment Board",
+    "what": "MoU for adoption of bioplastics, alongside a first institutional PLA order",
+    "opens": "Government and defence-establishment buyers for PLA products",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Balrampur Chini Mills Signs MoU with Lucknow Cantonment Board; Secures First Institutional Order from Lucknow Cantonment Board"
+   },
+   {
+    "date": "2026-09-24",
+    "kind": "partnership",
+    "with": "BIRAC, Department of Biotechnology, Government of India",
+    "what": "₹75 crore BioE3 grant to set up a 100 TPA PLA co-polymer R&D facility",
+    "opens": "R&D into advanced PLA co-polymer grades",
+    "value_cr": 75,
+    "doc": "F046",
+    "quote": "Government of India Awards ₹75 Crore BioE3 Grant to BCML to Advance India's Bioeconomy"
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "PI-RAHI, Northern Region S&T Cluster",
+    "what": "MoU on biopolymers, PLA, biotechnology and circular-economy solutions",
+    "opens": "Research and technology-development collaboration for the PLA business",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Balrampur Chini Mills Limited (BCML) and PIRAHI, the Northern Region S&T Cluster, have signed an MoU to advance collaboration in biopolymers, PLA, biotechnology and circular economy solutions."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Sulzer",
+    "what": "Technology supplier for the PLA plant",
+    "opens": "PLA process technology and grade know-how",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we have a big team which is dealing with Sulzer, which is the technology supplier."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A tight domestic sugar balance: the season closed with ~3.6 MMT of stock and lower 2026-27 production is expected in Maharashtra and Karnataka, which is firming sugar prices. Sugar realisation rose ~14.5% year on year in Q2FY27.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The tighter demandsupply balance has led to firming up of domestic sugar prices, providing relief to millers and offsetting higher cane costs and pressure on ethanol margin."
+   },
+   {
+    "condition": "Ethanol procurement prices for the juice and B-heavy routes are unrevised for three years despite cane-price rises, and sugar diversion to ethanol is set at zero for ESY 2026-27. This compresses distillery margins and volumes; the company guides 18–20 crore litres versus a peak of ~28 crore.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "FRP is increased by 16%, ethanol price has not gone up."
+   },
+   {
+    "condition": "A further UP cane price (SAP) increase is expected but not yet announced, with state elections approaching.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Every INR10 increase in cane price will result into INR100 crores of incremental raw material cost."
+   },
+   {
+    "condition": "The government is allowing duty-free raw sugar imports to contain prices; management projects 2.5–3.5 MMT of imports may be needed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "However, the Government has taken various measures to ensure adequate availability and contain sharp price movements, including permitting duty-free imports of 1 MMT of raw sugar."
+   },
+   {
+    "condition": "Moves toward non-plastic, sustainable packaging for gutka and pan masala, which could create large demand for PLA; whether PLA qualifies was still being clarified.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So yes, there is definitely movement happening in more sustainable packaging for pan masala, gutka, and we are pretty much in the thick of it."
+   }
+  ],
+  "summary": "The genuinely new thing at Balrampur Chini is its entry into bioplastics: an 80,000 TPA PLA plant costing about ₹3,080 crore, of which ~₹2,397 crore had been spent by mid-October 2026. Commissioning is targeted for around November 2026 and commercial operations for Q4FY27; the August call had said December for PLA. Today PLA is only a small trading and market-development activity with a segment loss of ₹15.43 crore in H1FY27, a first institutional order from the Lucknow Cantonment Board, and a ₹75 crore government R&D grant. At full capacity management puts revenue at ~₹2,000 crore, about 30% of current sales, with an aspired 35% EBITDA margin well above the sugar business, plus UP incentives including a 50% capital subsidy tied to utilisation thresholds. A ₹160 crore gypsum-board plant using PLA by-product could add ~₹150 crore of revenue, roughly 2% of sales. In the core business, tight sugar supply is lifting realisations, while frozen ethanol prices, zero sugar diversion to ethanol and a pending cane-price hike weigh on margins. The PLA economics are unproven: yields, conversion costs, quality, customer adoption and the pan masala mandate are untested, and in the latest call management refused to guide for the next two quarters.",
+  "nothing_new_because": null
+ }
+}

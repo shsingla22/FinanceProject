@@ -1,0 +1,639 @@
+{
+ "symbol": "GUJTHEM",
+ "stamp": "1323f372fbf21980062c6fc932c93dec",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:36:11",
+ "usage": {
+  "input": 56463,
+  "output": 12228,
+  "seconds": 96
+ },
+ "cost_usd": 0.470412,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 178.85,
+   "sales_prev_ttm_cr": 155.48000000000002,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 47.46,
+   "sales_growth_latest_quarter": 0.1206611570247933,
+   "opm_pct": 37.36,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 879
+  },
+  "left_out": [
+   "3 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746007",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-16",
+    "title": "Investor presentation",
+    "doc_id": "106862352",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106746007",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106434817",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Gujarat Themis Biosyn Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435044",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Appointment — Appointment of Mr. Rajneesh Anand (DIN: 00134856) as Non- Executive Director of the company w.e.f. November 10, 2025.",
+    "doc_id": "106435141",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — ''Report on special window for re-lodgement of transfer request of physical shares'.",
+    "doc_id": "106482351",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'GUJARATTHEMIS'.",
+    "doc_id": "106497666",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521686",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Appointment — Appointment of Ms Kirandeep as Independent Director of the company w.e.f. May 01, 2026.",
+    "doc_id": "106521820",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106521828",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Gujarat Themis Biosyn Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106522258",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Agreements — Agreements",
+    "doc_id": "106598884",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Acquisition of Sanofi s Global Anti-TB and Anti-Infective Portfolio.\".",
+    "doc_id": "106598886",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106630209",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106632488",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Agreements — Agreements",
+    "doc_id": "106637096",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release dated 22nd May, 2026\".",
+    "doc_id": "106637111",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Gujarat Themis Biosyn Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106639056",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106648572",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 06, 2026.",
+    "doc_id": "106656952",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106666014",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106677976",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — General Updates on Arbitration matter.",
+    "doc_id": "106696186",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Gujarat Themis Biosyn Limited has submitted to the Exchange, the Unaudited standalone and consolidated financial Results for the period ended Jun 30, 2026.",
+    "doc_id": "106730788",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756479",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates - Outcome of Board meeting relating to QIP Issue.",
+    "doc_id": "106756630",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — the closure of QIP Issue.",
+    "doc_id": "106760850",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 01, 2026.",
+    "doc_id": "106764320",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 10, 2026.",
+    "doc_id": "106778098",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782366",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106784079",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates on Record Date for the Dividend for FY 2025-26.",
+    "doc_id": "106784556",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826055",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106844923",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Gujarat Themis Biosyn Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860653",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106861087",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Cessation — Cessation of Mr. Vineet Ganesh Gawankar as Company Secretary & Compliance Officer of the company w.e.f. November 30, 2026.",
+    "doc_id": "106861100",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106861106",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Outcome of Board Meeting — Issuance of Non-Convertible Debentures (NCDs) aggregating upto INR 140 Crores on private placement basis",
+    "doc_id": "106872499",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Issue of Securities — issue of NCDs on Private Placement Basis.",
+    "doc_id": "106872554",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Themis Biosyn makes fermentation-based pharmaceutical intermediates, mainly Rifamycin S and Rifamycin O, at one plant in Vapi, Gujarat. It sells them to companies that make the anti-tuberculosis drug Rifampicin and the gut antibiotic Rifaximin, and it is now also making the APIs Rifampicin, Rifapentine and Rifaximin. Before its acquisition the business ran at about ₹42-45 crore of quarterly sales, with a stated EBITDA margin of 42-45%; sales over the last four quarters were ₹179 crore. On 18 September 2026 it completed the purchase of MicroBiopharm Japan (MBJ), a fermentation-based API maker and contract manufacturer (CDMO) with FY26 revenue of ₹557 crore. MBJ's FY26 revenue was 34.2% proprietary pharmaceuticals, 29.2% contract pharmaceuticals, 16.6% contract biopharmaceuticals and 15.2% non-pharmaceuticals, and it is 59% Japan, 24% Asia and 17% Europe by geography; the documents give no segment split for the original Indian business.",
+  "new": [
+   {
+    "name": "Acquisition of MicroBiopharm Japan (MBJ), a fermentation-based CDMO",
+    "kind": "acquisition",
+    "what": "The company bought 100% of MBJ, a Japanese maker of fermentation-based APIs and contract manufacturer with three plants in Japan. The deal was signed in May 2026 and completed on 18 September 2026. It brings new therapy areas (immunosuppressants, oncology), new technologies (peptides, plasmid DNA, ADC conjugation, a P450 enzyme library, precision fermentation) and Japanese and global big-pharma customers on long-term contracts. MBJ's revenue is about three times the Indian company's own sales, so it changes the company's scale and turns it into a CDMO.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Agreement signed 22 May 2026; acquisition completed 18 September 2026; only 13 days were consolidated in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 557,
+     "revenue_period": "FY26 (MBJ, Japanese GAAP)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1351,
+     "capex_cr": null,
+     "target": "Management hopes that after integration and stabilisation, margins will be close to where they are right now, and expects some synergy projects to start within the first year.",
+     "market": null
+    },
+    "numbers_note": "MBJ revenue of JPY 9.5 billion is converted at the presentation's rate of 1 JPY = INR 0.6087, giving ₹557 crore. The presentation chart, as extracted, appears to show FY24-FY26 MBJ revenue of ₹568, ₹520 and ₹557 crore and EBITDA of ₹113, ₹92 and ₹138 crore, but the chart labels are garbled. The ₹1,351 crore purchase consideration includes stock options and bonus pay. A separate ₹632 crore refinancing of MBJ's existing debt was funded by ₹443 crore of Singapore NCDs and ₹189 crore of MBJ's own cash.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "MBJ's FY26 revenue of ₹557 crore compares with the company's own ₹179 crore of trailing sales. On a full-year basis MBJ would be roughly three-quarters of combined sales.",
+    "earnings_effect": "MBJ's EBITDA margin, roughly 20-25% from the presentation chart, is below the Indian business's stated 42-45%. Acquisition debt raised finance costs. Q2 FY27 consolidated results showed EBITDA of minus ₹0.9 crore and a net loss of ₹13.8 crore, which the company attributes to a one-time ₹15.57 crore unrealised foreign-exchange loss, only 13 days of MBJ consolidation and ₹1.2 crore of earthquake-related costs at MBJ.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "has completed the acquisition of MicroBiopharm Japan Co., Ltd. (MBJ), Japan, through its wholly owned subsidiary, Themis Biosyn Japan Limited (TBJ), by making an investment of INR 475 Crores towards capital contribution and INR 745 Crores by way of loan in TBJ."
+     },
+     {
+      "doc": "T1",
+      "quote": "So MicroBiopharm is 100% API CDMO. There is very little formulation, probably about 4% or 5% formulation, which is there and APIs, which are predominantly made by fermentation."
+     },
+     {
+      "doc": "T1",
+      "quote": "We would hope that once this integration is completed and once the stabilization is done, we would be -- we'll be close to where we are right now."
+     }
+    ],
+    "watch": "MBJ's top line has not grown in recent years, and synergies, integration across countries and servicing the acquisition debt are all unproven."
+   },
+   {
+    "name": "Sanofi's anti-TB and anti-infective brand portfolio (13 branded generics, 55+ countries)",
+    "kind": "acquisition",
+    "what": "In April 2026 the company signed an asset purchase agreement to buy 13 established branded generic anti-TB and anti-infective products from Sanofi. The brands are sold in more than 55 countries across Europe, the Middle East and Africa. No plants or staff are included: manufacturing will move to contract manufacturers under a 3-year transition agreement, and the company plans eventually to supply its own APIs into these products. This takes the company into finished formulations and international branded markets for the first time.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Asset Purchase Agreement signed 23 April 2026; closing awaits approvals, with a long stop date of June 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "2025 (portfolio net sales of approximately EUR 62 million)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects significant improvement in margins by putting its own API into the supply chain, plus better distribution through more aggressive marketing.",
+     "market": "13 branded generics across more than 55 countries in Europe, the Middle East and Africa"
+    },
+    "numbers_note": "The documents state portfolio sales only in euros (about EUR 62 million for 2025) and give no exchange rate, so no rupee figure is given. The purchase price is not stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The portfolio's stated 2025 net sales of about EUR 62 million are larger than the company's own ₹179 crore of trailing sales. If the deal closes, this would be a large share of total sales even alongside MBJ.",
+    "earnings_effect": "Management describes the portfolio as giving a healthy stack of margins and expects significant margin improvement from integrating its own API. No figures are given.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The Company has entered into an Asset Purchase Agreement for acquisition of 13 established branded generic products with a strong presence across more than 55 countries in Europe, the Middle East and Africa."
+     },
+     {
+      "doc": "F010",
+      "quote": "The concerned portfolio reported net sales of approximately EURO 62 million for the year ended 2025."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also are expecting significant improvement in margins by integrating our API that we are producing into the supply chain visa-vis the API that currently Sanofi uses."
+     }
+    ],
+    "watch": "The deal has not closed and needs antitrust and FDI approvals in many countries; funding, transfer of manufacturing to contract manufacturers and approval of the company's own APIs are all still ahead."
+   },
+   {
+    "name": "Fermentation capacity more than doubled (450 KL to 990 KL)",
+    "kind": "capacity",
+    "what": "After years of running sold out at 450 KL, the company has expanded fermentation capacity at Vapi to 990 KL. Part of the addition goes to R&D and cGMP pilot facilities. Management says it can sell everything it produces. The commissioning hurt Q2 FY27 margins, and revenue benefits are expected from Q4 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Built over the last three years; the expanded site was to run at full steam from end-August 2026; revenue benefit expected from Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Asset turn of 1.4x to 1.5x on about ₹200 crore of fermentation and API capex; on a base case, growth on a 'high-teen basis'.",
+     "market": null
+    },
+    "numbers_note": "₹200 crore is the part of the ₹370 crore gross-block addition between FY23 and FY26 that relates to the new fermentation and API facilities. The ₹370 crore also includes R&D infrastructure and the hybrid power project.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹200 crore at the stated 1.4-1.5x asset turn implies about ₹280-300 crore of revenue a year. That exceeds the current ₹179 crore of trailing sales and would remain above a quarter of consolidated sales even including MBJ's ₹557 crore.",
+    "earnings_effect": "Margins dipped temporarily in Q2 FY27 during commissioning. The business historically earned 42-45% EBITDA margins, but the margin on the new volume is not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expanded fermentation capacity from 450 KL to 990 KL, more than doubling installed capacity"
+     },
+     {
+      "doc": "T1",
+      "quote": "So if I can say on asset turn basis, it is around INR200 crores, you can say 1.4x to 1.5x is the asset turn."
+     },
+     {
+      "doc": "P1",
+      "quote": "EBITDA and operating margins temporarily declined in Q2 FY27 due to the commissioning of the new fermentation facility, with revenue benefits expected to materialize from Q4 FY27."
+     }
+    ],
+    "watch": "The projects already ran about a year late, and selling double the output to new customers at current prices is not yet shown in the numbers."
+   },
+   {
+    "name": "Forward integration into Rifa-based APIs (Rifampicin, Rifapentine, Rifaximin)",
+    "kind": "product",
+    "what": "Historically the company sold only intermediates. It has commissioned an API facility and says it is now booking all three Rifa-based APIs: Rifampicin, Rifapentine and Rifaximin. Earlier the API block could not start because all intermediate output was already contracted; the new fermentation capacity now frees up intermediate for API production. The company is seeking regulatory approvals aimed at US and European export markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "API block guided in 2023 for FY25 revenue but delayed; production began with the new fermentation capacity in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects API approvals in the coming years and plans eventually to supply its API into the Sanofi portfolio.",
+     "market": "Export markets, particularly the US and Europe"
+    },
+    "numbers_note": "API revenue is not disclosed separately. The API capex is included within the ₹200 crore figure for fermentation and API facilities.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no API revenue, volume or target, only that APIs are part of the ₹200 crore capex expected to turn 1.4-1.5x.",
+    "earnings_effect": "Not stated for the API sales themselves. Management says putting its API into the Sanofi supply chain would improve margins there.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Historically, the company has developed deep expertise in fermentation-based intermediates. Going forward, we aim to progressively move downstream into APIs and other high-value products, thereby capturing a larger share of the pharmaceutical value chain."
+     },
+     {
+      "doc": "P1",
+      "quote": "New facility is expected to support expansion in export markets, particularly the US & Europe"
+     },
+     {
+      "doc": "T1",
+      "quote": "No, but we are expecting approvals for our APIs in the coming years."
+     }
+    ],
+    "watch": "Regulatory approvals for regulated markets are still pending, and the company now has to sell APIs to markets where its intermediate customers also compete."
+   },
+   {
+    "name": "New modalities via MBJ: plasmid DNA, ADC conjugation, P450 enzyme library, peptides",
+    "kind": "technology",
+    "what": "Through MBJ the company gains technology platforms it never had. These are GMP plasmid DNA manufacturing (used for gene therapy), a proprietary enzyme-based ADC conjugation technology, a P450 enzyme library that shortens complex syntheses, peptides and precision fermentation. Management says all of these are commercialised except ADCs, where no CDMO project has yet been won. MBJ's growth plan includes entering the European and US plasmid market.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Acquired with MBJ on 18 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it can do a fair amount of work within the first year and expects some synergy projects to start within the first year.",
+     "market": null
+    },
+    "numbers_note": "Revenue by platform is not disclosed. Management said it is 'not in a position to diverge at this stage'. MBJ's contract biopharmaceuticals segment was 16.6% of its FY26 revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue per platform is given. These platforms sit inside MBJ's ₹557 crore of revenue.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "ADCs is something which will be -- so they have the technology, but there is no project which is still bagged from a CDMO perspective."
+     },
+     {
+      "doc": "P1",
+      "quote": "GMP-compliant Plasmid DNA manufacturer supplying major Japanese and international pharma companies, offering end-to-end support from early research through commercial supply"
+     }
+    ],
+    "watch": "ADC has no customer project yet, and whether the plasmid and enzyme platforms can grow beyond Japan is unproven."
+   },
+   {
+    "name": "18.45 MW hybrid solar and wind captive power project",
+    "kind": "capacity",
+    "what": "The company is building an 18.45 MW hybrid renewable power project at Kamlapur, Rajkot. Of this, 12.15 MW (9 MW solar plus 3.15 MW wind) was operational as of 9 October 2026, with further wind turbines due in November and December 2026. It lowers power costs rather than adding sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phase 1 went live on 9 October 2026; the remaining turbines are due November-December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it will allow the company to get power at a significantly lower price.",
+     "market": null
+    },
+    "numbers_note": "Capex is included within the ₹370 crore gross-block addition and is not stated separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a captive cost-saving asset that does not generate external sales.",
+    "earnings_effect": "Management says it should improve EBITDA margins through lower power costs. No size is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And it should improve our EBITDA margins for sure, this will allow us to get power at a significantly lower price."
+     }
+    ],
+    "watch": "The size of the margin saving has not been quantified."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-18",
+    "kind": "acquisition",
+    "with": "MicroBiopharm Japan Co., Ltd. (from funds of T Capital Partners)",
+    "what": "Purchase of 100% of MBJ through the Japanese subsidiary Themis Biosyn Japan Limited.",
+    "opens": "A fermentation-based CDMO business, Japanese plants and customers, oncology and immunosuppressant APIs, and plasmid, ADC, peptide and enzyme technologies.",
+    "value_cr": 1351,
+    "doc": "F029",
+    "quote": "has completed the acquisition of MicroBiopharm Japan Co., Ltd. (MBJ), Japan, through its wholly owned subsidiary, Themis Biosyn Japan Limited (TBJ), by making an investment of INR 475 Crores towards capital contribution and INR 745 Crores by way of loan in TBJ."
+   },
+   {
+    "date": "2026-04-23",
+    "kind": "acquisition",
+    "with": "Sanofi (French holding company of the Sanofi group)",
+    "what": "Asset purchase of 13 branded generic anti-TB and anti-infective products, with a 3-year transition services agreement.",
+    "opens": "Finished branded formulations in more than 55 countries across Europe, the Middle East and Africa, and a captive outlet for the company's own APIs.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "The Company has entered into an Asset Purchase Agreement for acquisition of 13 established branded generic products with a strong presence across more than 55 countries in Europe, the Middle East and Africa."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The global anti-TB market is shifting from Rifampicin towards Rifapentine, which needs more of the company's Rifamycin S intermediate per kilogram of drug.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we like the fact that the market is moving towards Rifapentine, although not as rapidly as we would like because the requirement of Rifa-S to manufacture 1 kilo of Rifapentine is more than what you require to manufacture Rifampicin."
+   },
+   {
+    "condition": "Demand is growing for complex APIs and fermentation-based products, and customers want end-to-end development and manufacturing partners.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The global pharmaceutical industry continues to evolve with increasing demand for complex APIs, specialty pharmaceutical ingredients and fermentation-based products."
+   },
+   {
+    "condition": "Demand for the company's intermediates is ample: it stayed sold out even while a major customer was in dispute and not buying.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So there is -- there are more than enough buyers for the same product in the country."
+   }
+  ],
+  "summary": "Gujarat Themis Biosyn is changing from a single-plant maker of Rifamycin intermediates, with about ₹179 crore of annual sales, into a much larger fermentation-based API and CDMO group. The biggest change is the September 2026 acquisition of MicroBiopharm Japan: about ₹557 crore of FY26 revenue, roughly three times the company's own sales, bought for ₹1,351 crore and funded by a QIP and NCDs. A signed but not yet closed purchase of 13 Sanofi anti-TB and anti-infective brands, with about EUR 62 million of 2025 sales, would add finished-formulation sales in more than 55 countries. At home, fermentation capacity has more than doubled to 990 KL and the company has started making its own APIs. Management guides a 1.4-1.5x asset turn on about ₹200 crore of new plant, which implies roughly ₹280-300 crore of extra revenue, and high-teens growth. Earnings may not rise in step with sales: MBJ's margins of roughly 20-25% are below the Indian business's 42-45%, acquisition debt has raised interest costs, and Q2 FY27 showed a consolidated loss after a one-time foreign-exchange loss. Still unproven are the Sanofi closing, demand for double the intermediate output, API approvals for regulated markets, the ADC platform, and whether MBJ's flat top line can be grown through synergies.",
+  "nothing_new_because": null
+ }
+}

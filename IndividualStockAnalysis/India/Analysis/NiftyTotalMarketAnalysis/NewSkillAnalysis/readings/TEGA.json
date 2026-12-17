@@ -1,0 +1,824 @@
+{
+ "symbol": "TEGA",
+ "stamp": "b9698c98122da5e6baf59b3a22779d58",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:34:16",
+ "usage": {
+  "input": 106489,
+  "output": 12437,
+  "seconds": 101
+ },
+ "cost_usd": 0.674696,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6908.0,
+   "sales_prev_ttm_cr": 1706.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4254.0,
+   "sales_growth_latest_quarter": 9.503703703703703,
+   "opm_pct": 12.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 435
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856323",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750723",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657654",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540061",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449901",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847327",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741571",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Tega Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441715",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106445679",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "General Updates — incorporation of a wholly owned subsidiary.",
+    "doc_id": "106449866",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457380",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106457381",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Press Release — a press release dated November 29, 2025, titled \" Tega Industries Limited Executes Definitive Agreement for Molycop Acquisition \".",
+    "doc_id": "106457385",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Disclosure pursuant to Reg. 29(2) of the SEBI (SAST) Regulations, 2011.",
+    "doc_id": "106459084",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Certificate of Statutory Auditor pursuant to Reg. 169(5) of the SEBI ICDR Regulations, 2018.",
+    "doc_id": "106459120",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — receipt of Listing Approval from National Stock Exchange of India Limited and BSE Limited.",
+    "doc_id": "106472767",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — intimation of receipt of Trading Approval from National Stock Exchange of India Limited and BSE Limited.",
+    "doc_id": "106483092",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "General Updates — intimation pursuant to Reg. 30 of the SEBI LODR Regulations, 2015.",
+    "doc_id": "106507066",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106512806",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531744",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Tega Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531784",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106531866",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106531945",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Reappointment of Mr. Jagdishwar Prasad Sinha (DIN: 02345086), as an Independent Director for a second term of five consecutive years, subject to the approval of members.",
+    "doc_id": "106532022",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106534913",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106565331",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Update on wholly owned material subsidiary.",
+    "doc_id": "106576431",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — an update on material subsidiary.",
+    "doc_id": "106577999",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — incorporation of wholly owned subsidiary.",
+    "doc_id": "106593334",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — intimation pursuant to Reg. 30 of the SEBI LODR Regulations, 2015.",
+    "doc_id": "106599973",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106599985",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106599991",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — disclosure pursuant to Reg. 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106627379",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — intimation pursuant to Reg. 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106637497",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Tega Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646909",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106646914",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Financial Results of the Company for the Financial Year ended on March 31, 2026.",
+    "doc_id": "106647194",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106651772",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"Tega Industries Limited Completes the Acquisition of Molycop in Consortium with Apollo Funds at an Enterprise Value of Approx. USD 1.5 Billion \".",
+    "doc_id": "106651779",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106655028",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698314",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106705441",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — intimation pursuant to Reg. 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106728335",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Tega Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741481",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — the re-appointment of Mr. Ashwani Maheshwari (DIN: 07341295) for a second term of five consecutive years.",
+    "doc_id": "106741493",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 22, 2026.",
+    "doc_id": "106753281",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759011",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — date of payment of dividend.",
+    "doc_id": "106764220",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Record date.",
+    "doc_id": "106764221",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106765974",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774292",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774881",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106778841",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — intimation pursuant to Reg. 30 of the SEBI LODR Regulations, 2015.",
+    "doc_id": "106784789",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789096",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of In-principle approval from National Stock Exchange of India Limited and BSE Limited.",
+    "doc_id": "106808833",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — Certificate of Statutory Auditor pursuant to Reg. 169(5) of the SEBI ICDR Regulations, 2018.",
+    "doc_id": "106820433",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106820440",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Tega Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847040",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — receipt of Listing Approval from National Stock Exchange of India Limited and BSE Limited.",
+    "doc_id": "106863840",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — receipt of Trading Approval from National Stock Exchange of India Limited and BSE Limited.",
+    "doc_id": "106873096",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "General Updates — an update on the wholly owned material subsidiary of the Company.",
+    "doc_id": "106881446",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106882418",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tega Industries sells wear-resistant mill liners and related consumables, and mineral-processing equipment through Tega McNally, mainly to gold and copper mines. Since 1 June 2026 it also owns Molycop, a global maker of steel grinding media, which it bought with Apollo Funds. In Q2 FY27 consolidated revenue from operations was ₹4,254 crore. Molycop's grinding media was ₹3,771.6 crore of that (about 89%), legacy consumables ₹420.9 crore and equipment ₹61.5 crore. Before the acquisition, in FY26, consumables were 84% of Tega's revenue and equipment 16%.",
+  "new": [
+   {
+    "name": "Molycop grinding media business (acquisition)",
+    "kind": "acquisition",
+    "what": "Tega, in a consortium with Apollo Funds, completed the acquisition of Molycop on 1 June 2026 at an enterprise value of about US$1.5 billion. Tega holds about 84.2% of the joint venture. Molycop makes steel grinding media for copper and gold mines and says it has above 50% market share in its core regions. Q2 FY27 was its first full quarter in Tega's accounts, and it multiplied the group's sales about ninefold.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Closed 1 June 2026; consolidated from June 2026 (one month in Q1 FY27, the full Q2 FY27)",
+    "numbers": {
+     "revenue_cr": 3771.6,
+     "revenue_period": "Q2 FY27 (Jul-Sep 2026)",
+     "share_of_sales_pct": 88.7,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Volume growth guidance 'We maintain 5% as of now'; approximately USD20 million of cost synergies in two to two and a half years; EBITDA margin to rise by 100 basis points in the coming year; consolidated margin 'vision' of 17%-18%",
+     "market": "Above 50% market share in its core regions (South America largest, then North America, Australasia, Africa)"
+    },
+    "numbers_note": "Revenue of ₹37,716 million was stated as about US$396 million, which implies roughly ₹95 per US$. Q2 volume was 'relatively flat' year on year. Over the four months June-September 2026 revenue was ₹5,063.2 crore and EBITDA ₹677.2 crore. Purchase consideration was ₹4,242.2 crore. Molycop's prior-year revenue was given as US$1,539 million.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Molycop was ₹3,771.6 crore of ₹4,254 crore Q2 FY27 consolidated revenue (about 89%). Its full-year run-rate of about ₹15,000 crore is roughly twice the trailing four-quarter sales of ₹6,908 crore, which include only four months of Molycop.",
+    "earnings_effect": "Lower margin than the legacy business: about 14% EBITDA versus about 19-20% for legacy Tega. It brings heavy debt: group net debt is about ₹10,461 crore and H1 finance cost was ₹408.6 crore. The group reported an H1 loss after tax of ₹167 crore, and grinding media showed an adjusted H1 loss of ₹15 crore. Management guides a 100 bp margin gain from synergies.",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "Tega Industries Limited Completes the Acquisition of Molycop in Consortium with Apollo Funds at an Enterprise Value of Approx. USD 1.5 Billion"
+     },
+     {
+      "doc": "T1",
+      "quote": "For our grinding media business, the second quarter of FY 2027, which is our first full quarter, revenue was INR37,716 million, which is equivalent to about US$396 million, and EBITDA of INR5,144 million, which is approximately US$54 million, at a margin of 14%."
+     },
+     {
+      "doc": "T1",
+      "quote": "The group reported a loss after tax of INR1,670 million for this half."
+     }
+    ],
+    "watch": "Volumes are flat, the Grasberg and Cobre Panamá recoveries have slipped toward FY28, and leverage and finance costs must come down for the acquisition to add to per-share earnings."
+   },
+   {
+    "name": "Cross-selling Molycop grinding media to Tega mill-liner customers",
+    "kind": "customer_class",
+    "what": "The first commercial synergy of the combination is a trial supply of 500 tons of Molycop grinding media to an existing Tega mill-liner customer. Management says this trial could become annual supplies of over 30,000 tons, and that other cross-sell initiatives are in the pipeline across several geographies.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Trial supply disclosed on the Q2 FY27 call, 5 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Opportunity 'for annualized supplies of over 30,000 tons'; on the same call, 'anywhere between 20,000- 30,000 tons'",
+     "market": null
+    },
+    "numbers_note": "No rupee value was given for the trial or the potential volume. Management gave both 'over 30,000 tons' and '20,000-30,000 tons' on the same call.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "30,000 tons a year is about 2.5% of Molycop's 1.204 million tons of annual volume. Molycop is about 89% of group sales, so this one customer would be roughly 2% of group sales at best if realisations are similar; no other cross-sell volumes are stated.",
+    "earnings_effect": "Not stated; management calls cross-selling a 'top-up' to the US$20 million of cost synergies.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am pleased to share that we have made a trial supply of Molycop's grinding media to one of Tega's existing customers, starting with an initial volume of 500 tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "This trial creates an opportunity for annualized supplies of over 30,000 tons."
+     }
+    ],
+    "watch": "This is a single trial that has not yet converted into a contract, and no rupee figure exists for cross-sell revenue."
+   },
+   {
+    "name": "New Chile manufacturing plant",
+    "kind": "capacity",
+    "what": "Tega is building a plant in Chile for its consumables business. Soft commissioning is set for January 2027 and commercial production for March 2027, subject to local regulatory approvals. This timeline is later than the September 2026 (Q2 FY27) date given in November 2025. Management says the plant is to sustain its capacity needs for four to five years, not to add revenue.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction through FY26; capex guided since at least November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "January 2027 startup and March 2027 commercial production",
+     "market": null
+    },
+    "numbers_note": "Chile capex was stated as about US$25-30 million (about ₹213-255 crore at 85 per US$, a rate the document does not give). Total Tega ex-Molycop FY27 capex, including Chile, was stated as about US$40 million.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states it does not anticipate any additional revenue from the plant; growth is already inside the 15% CAGR guidance for consumables.",
+    "earnings_effect": "Not stated beyond higher depreciation once the plant is capitalised (Q2 FY26 call).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Chile is on track for January startup and March commercial production."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not anticipating any additional revenue because of the new plant."
+     }
+    ],
+    "watch": "The timeline has already slipped from September 2026, and commercial production depends on local approvals."
+   },
+   {
+    "name": "Aggregate-business equipment product with a Japanese collaborator",
+    "kind": "product",
+    "what": "In June 2026 the equipment arm, Tega McNally, said it would launch a new product for the aggregate business through a collaboration with a Japanese company, with launch expected in Q3 FY27. The November 2026 call did not mention it.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced on the Q4 FY26 call, 2 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Launch in Q3 FY27",
+     "market": null
+    },
+    "numbers_note": "The Japanese partner is not named and no figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or market figure is given. The whole equipment segment was only ₹61.5 crore in Q2 FY27, so any new product would be small against group sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we are also going to have a new product launch in aggregate business."
+     },
+     {
+      "doc": "T3",
+      "quote": "this product will be launched in Q3."
+     }
+    ],
+    "watch": "There has been no update since June 2026, and the equipment segment's growth guidance was cut from 25% to 15%."
+   },
+   {
+    "name": "Equipment exports to Canada, CIS and Middle East",
+    "kind": "geography",
+    "what": "Tega McNally, historically focused on India, said in June 2026 that it is pursuing equipment business abroad. It reported some success in Canada, project participation in CIS countries, and efforts to expand in the Middle East, where it already exports beneficiation equipment.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Stated on the Q4 FY26 call, 2 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order figures are given for these geographies.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And we have got some success as well in Canada."
+     }
+    ],
+    "watch": "Equipment revenue fell in H1 FY27 on customer delays, and the export wins are not quantified."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-18",
+    "what": "Equipment contract covering design, engineering, manufacture, supply, erection supervision and commissioning, to be executed over 14 months, won by subsidiary Tega McNally Minerals",
+    "customer": "Kalpataru Projects International Limited",
+    "value_cr": 126,
+    "new_segment": false,
+    "doc": "F047",
+    "quote": "having an aggregate value of INR 126,00,00,000/- (excluding GST) to be executed over a period of 14 months."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Trial order for 500 tons of Molycop grinding media from an existing Tega mill-liner customer, the first cross-sell",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "As we mentioned in our call earlier, 500 tons of grinding media has been secured as a trial order with an existing mill lining customer."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1397.6,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Our order book as of 30th September 2026, excluding our grinding media business, stands at INR13,976 million, up 14% from INR12,313 million at the end of quarter one"
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-01",
+    "kind": "acquisition",
+    "with": "Apollo Funds (consortium partner); sellers AIP MC Holdings LLC and affiliates",
+    "what": "Acquisition of the Molycop group through a Singapore joint-venture company, about 84.2% Tega and 15.8% Apollo",
+    "opens": "Global grinding media business, a scale presence in South America, North America, Australasia and Africa, and a combined mill-liner plus grinding-media offer to mines",
+    "value_cr": 4242.2,
+    "doc": "F032",
+    "quote": "Tega Industries Limited Completes the Acquisition of Molycop in Consortium with Apollo Funds at an Enterprise Value of Approx. USD 1.5 Billion"
+   },
+   {
+    "date": "2026-01-24",
+    "kind": "joint_venture",
+    "with": "AP Jupiter Holdco (SG) Pte. Ltd. (Apollo)",
+    "what": "Tega exercised an upsize option, raising its stake in the Molycop JV holding company to about 84.2%",
+    "opens": "Majority control of Molycop alongside a financial sponsor; Apollo's stake is booked as a financial liability (about ₹710 crore) tied to its future exit",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "Tega HoldCo will now invest a total of USD 394,295,423 for a total of 394,295,423 ordinary shares of SG Company and upon comple on of the investment hold ~84.2% of the total ordinary shareholding of the SG Company"
+   },
+   {
+    "date": "2026-10-06",
+    "kind": "partnership",
+    "with": "AP Jupiter Holdings II, Ltd. (Apollo-managed fund)",
+    "what": "Preferential allotment of 4,78,435 Tega shares at ₹1,994 each, about ₹95.4 crore, mainly to repay borrowings",
+    "opens": "Apollo becomes a direct shareholder of Tega; the money funds deleveraging",
+    "value_cr": 95.4,
+    "doc": "F049",
+    "quote": "for the issue and allotment of 4,78,435 equity shares of Rs. 10/- each at an issue price of Rs. 1,994/- per equity share to a Non-Promoter entity on preferential basis."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed Japanese company",
+    "what": "Collaboration for a new equipment product in the aggregate business",
+    "opens": "An aggregates equipment product line for Tega McNally",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we are also going to have a new product launch in aggregate business."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Copper prices are at record highs, supporting mine throughput and demand for comminution consumables",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Copper prices have been breaking record historical highs over the past few months, reaching highs of over $14,800 per metric ton."
+   },
+   {
+    "condition": "Long-term copper demand growth from electrification is expected to drive new mines and higher ore processing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "According to UNCTAD, global copper demand is expected to increase by more than 40% by the year 2040."
+   },
+   {
+    "condition": "Large customer mines Grasberg and Cobre Panamá are still below normal output, so the hoped-for volume recovery is deferred to FY28",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "During the quarter, their mill throughput averaged approximately 67% of the normalized run rates prior to the incident."
+   },
+   {
+    "condition": "Canada found that Chinese forged grinding media threatens injury to domestic producers and will collect anti-dumping and countervailing duties, which favours Moly-Cop Canada",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F048",
+    "quote": "Accordingly, an -dumping and countervailing du es will therefore be collected by the Canada Border Services Agency."
+   },
+   {
+    "condition": "Freight and container costs have risen; Tega passes them through with about a quarter's lag",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So yes, freight costs have gone up and, and we do pass that through."
+   }
+  ],
+  "summary": "The one big new thing at Tega is the Molycop grinding-media acquisition, closed on 1 June 2026 with Apollo Funds. It already makes up about 89% of quarterly sales (₹3,771.6 crore of ₹4,254 crore in Q2 FY27) and turns Tega from a ₹1,700-1,800 crore mill-liner and equipment maker into a group with a run-rate above ₹15,000 crore. It brings lower margins (about 14% EBITDA versus about 20% for legacy Tega) and heavy debt (net debt about ₹10,461 crore), and the group reported an H1 FY27 loss of ₹167 crore. Management guides 5% Molycop volume growth, US$20 million of cost synergies over two to two and a half years, and a 100 bp margin gain, but Q2 volumes were flat and the recovery of key mines (Grasberg, Cobre Panamá) has slipped toward FY28. Cross-selling has started only as a 500-ton trial with one liner customer, which could become 20,000-30,000 tons a year. Smaller items are the Chile plant (March 2027 commercial production, with no incremental revenue expected), a planned aggregates product with a Japanese partner, the ₹126 crore Kalpataru equipment order, and a Canadian duty on Chinese grinding media. Equipment guidance was cut from 25% to 15% growth. The investment case now rests on Molycop deleveraging and synergies being delivered.",
+  "nothing_new_because": null
+ }
+}

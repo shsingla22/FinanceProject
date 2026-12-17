@@ -1,0 +1,1069 @@
+{
+ "symbol": "KFINTECH",
+ "stamp": "1b8d672652a30aace8ff9c54e153f655",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:37:00",
+ "usage": {
+  "input": 160841,
+  "output": 18319,
+  "seconds": 143
+ },
+ "cost_usd": 1.009744,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1477.0,
+   "sales_prev_ttm_cr": 1156.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 402.0,
+   "sales_growth_latest_quarter": 0.30097087378640786,
+   "opm_pct": 40.0,
+   "industry": "Depositories, Clearing Houses and Other Intermediaries",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 446
+  },
+  "left_out": [
+   "the end of P1 (it runs to 90,304 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842667",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720078",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613724",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106542452",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106829202",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106710450",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — receipt of request for Re-classification of an entity forming part of the 'Promoter(s) Group' category of the Company to the 'Public' category",
+    "doc_id": "106491544",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — receipt of request for Re-classification of an entity forming part of the 'Promoter(s) Group' category of the Company to the 'Public' category.",
+    "doc_id": "106498045",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Resignation — resignation of a Senior Management Personnel",
+    "doc_id": "106514852",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — Update on requests for Re-classification of entities forming part of the Promoter(s) Group category'.",
+    "doc_id": "106516257",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — update on request for re-classification of House of Anita Dongre Private Limited, entity forming part of the 'Promoter(s) Group' category to 'Public' category, with respect to submission of an application to the Stock Exchanges.",
+    "doc_id": "106517858",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — update on request for re-classification of Capital Foods Private Limited, entity forming part of the 'Promoter(s) Group' category to 'Public' category, with respect to submission of an application to the Stock Exchanges.",
+    "doc_id": "106520078",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Change in Management — Change in Role and Designation and Appointment of Senior Management Personnel",
+    "doc_id": "106526339",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on February 13, 2026.",
+    "doc_id": "106534577",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Robust Growth and Profitability Led by Business Diversification\".",
+    "doc_id": "106534712",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Resignation — Resignation of a Senior Management Personnel.",
+    "doc_id": "106536345",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Appointment — Appointment of a Senior Management Personnel",
+    "doc_id": "106537176",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance (\"ESG\") Rating for the Financial Year 2024-25",
+    "doc_id": "106543318",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Press Release — a press release dated February 24, 2026, titled \"KFintech enables NPS Swasthya initiative to help address healthcare expenses within the NPS framework\".",
+    "doc_id": "106543481",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Press Release — a press release dated February 25, 2026, titled \"MF Central Strengthens Independent Governance; Appoints Supratim Bandyopadhyay as Non-Executive Chairman and Rajesh Krishnamoorthy as CEO\".",
+    "doc_id": "106544535",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — Certificate of Registration granted to KFin Global Technologies (IFSC) Limited under IFSCA s TechFin and Ancillary Services Framework",
+    "doc_id": "106546505",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — update on request for Re-classification of House of Anita Dongre Private Limited, entity forming part of the Promoter(s) Group category to 'Public' category, with respect to receipt of no-objection letter from Stock Exchanges.",
+    "doc_id": "106561587",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance (\"ESG\") Rating for the Financial Year 2024-25.",
+    "doc_id": "106563081",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — update on request for Re-classification of Capital Foods Private Limited, entity forming part of the Promoter(s) Group category to 'Public' category, with respect to receipt of no-objection letter from Stock Exchanges.",
+    "doc_id": "106574683",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Grant of Perpetual Certificate of Registration to act as Central Recordkeeping Agency under the National Pension System architecture",
+    "doc_id": "106578375",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — Amendments to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information.",
+    "doc_id": "106584136",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on April 29, 2026",
+    "doc_id": "106604646",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Additional Director (Non&#8209;Executive, Independent) and an Additional Director (Whole&#8209;Time Director) of the Company",
+    "doc_id": "106604655",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled Stable Performance amidst Global Uncertainty, backed by Diversified Business Model and Expanding Global Footprints .",
+    "doc_id": "106604672",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — Change and Enhancement in Role and Designation of Senior Management Personnel",
+    "doc_id": "106615819",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"KFin Technologies Launches AEGIX, India s First AI-native Integrated Investor Relations Intelligence Platform\".",
+    "doc_id": "106631142",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Investment in KFin Technologies (Singapore) Pte. Ltd., wholly owned subsidiary of the Company.",
+    "doc_id": "106660144",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Transition of the Company's GIFT City Branch'.",
+    "doc_id": "106660189",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 9th Annual General Meeting.",
+    "doc_id": "106663631",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Submission of Annual Report (Non-Interactive) for the Financial Year 2025-26 including the Notice of the 9th Annual General Meeting of the Company'.",
+    "doc_id": "106680489",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — Submission of Annual Report (Interactive) for the Financial Year 2025-26 including notice of the Annual General Meeting of the Company.",
+    "doc_id": "106681252",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — letter dispatched to Members of the Company pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106681306",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Cessation — Cessation of a Senior Management Personnel",
+    "doc_id": "106685009",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Change in Management — Enhancement of Role and Change in Designation of a Senior Management Personnel.",
+    "doc_id": "106688116",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — a press release dated July 08, 2026, titled \"KFintech s Finex Accelerates Same-Day Physical SIPs to Redefine Wealth Creation\".",
+    "doc_id": "106690202",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation — Resignation of a Senior Management Personnel",
+    "doc_id": "106694002",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694089",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — Updates on Investment in KFin Technologies (Singapore) Pte. Ltd., wholly owned subsidiary of the Company",
+    "doc_id": "106700278",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on July 24, 2026",
+    "doc_id": "106710256",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Steady Performance, Led by International Growth and Robust Deal Momentum\".",
+    "doc_id": "106710368",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Retirement — Retirement of a Senior Management Personnel.",
+    "doc_id": "106720066",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Appointment — Appointment of a Senior Management Personnel.",
+    "doc_id": "106720678",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a Press Release dated August 11, 2026, titled \"KFinTech Launches Klarity, an enterprise-grade Agentic AI solution to Eliminate Signature Fraud in BFSI\".",
+    "doc_id": "106737739",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance ( ESG ) Rating for the Financial Year 2025-26",
+    "doc_id": "106745687",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Resignation — Resignation of a Senior Management Personnel",
+    "doc_id": "106763156",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106764651",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Amalgamation/Merger — KFINTECH: KFin Technologies Limited has informed the Exchange that Board of Directors of the Company at their meeting held today have approved the Composite Scheme of Amalgamation.",
+    "doc_id": "106764947",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Incorporation of a step-down subsidiary in Philippines",
+    "doc_id": "106765000",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — enhancement of role and extension of employment of Senior Management Personnel.",
+    "doc_id": "106765017",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Press Release — a press release dated September 02, 2026, titled \"KFintech Redefines Mutual Funds Transacting Architecture with AI: Unveils ARYA, Conversational Intelligence & Investor Servicing Platform\".",
+    "doc_id": "106765849",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance (ESG) Rating for the Financial Year 2025-26.",
+    "doc_id": "106767810",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance (ESG) Rating for the Financial Year 2025-26.",
+    "doc_id": "106784493",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Retirement — Retirement of a Non-Executive Director and Chairperson of the Board of Directors of the Company.",
+    "doc_id": "106803442",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Press Release — a press release dated October 01, 2026, titled \"KFintech and APMI Launch InPro, an Industry Wide AML Platform for India s PMS Industry\".",
+    "doc_id": "106804376",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Management — Enhancement of Role and Change in Designation of a Senior Management Personnel.",
+    "doc_id": "106820698",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting held on October 26, 2026.",
+    "doc_id": "106829157",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Strong Performance Driven by Broad-Based Revenue Growth and Margin Expansion\".",
+    "doc_id": "106829180",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "General Updates — the Grant of Foreign Business License to KFin Technologies (Thailand) Limited, a subsidiary of the Company.",
+    "doc_id": "106829661",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Intimation of Environmental, Social, and Governance (ESG) Rating for the Financial Year 2025-26.",
+    "doc_id": "106843809",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Action(s) taken or orders passed — Intimation of Disclosure under sub-para 20 of Para A of Part A of Schedule III of Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106871037",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Amalgamation/Merger — an update on Composite Scheme of Amalgamation.",
+    "doc_id": "106882701",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Change in Management — enhancement and change in Roles and Designations of Senior Management Personnel.",
+    "doc_id": "106885309",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "KFin Technologies is a registrar, transfer agent and fund administrator. It keeps investor records and processes transactions for Indian mutual funds, listed and unlisted companies (issuer solutions), alternative investment funds, wealth managers and the National Pension System, and it serves fund managers in 18 jurisdictions abroad. In Q2 FY27 (₹401.8 crore of revenue), domestic mutual funds made up 57.9% of sales, international investor solutions 19.8%, issuer solutions 12.7%, alternates, private wealth and PMS 5.6%, and NPS 1.0%. Non-domestic-mutual-fund revenue has risen to 42.1% of the total, from 30.0% a year earlier, mainly because of the Ascent acquisition.",
+  "new": [
+   {
+    "name": "Ascent Fund Services (global alternatives fund administration)",
+    "kind": "acquisition",
+    "what": "KFin bought a 51% stake in Singapore-based Ascent Fund Services on 13 October 2025, with a path to 100% ownership over five years. Ascent administers private funds (hedge, private equity, venture, digital-asset and real estate funds) for 394 clients and 867 funds across Singapore, Cayman, the Middle East, Hong Kong, the US and other places. It has started winning larger mandates, including six funds with over US$100 million of AUM and two US deals of a little over $1 million each. It is the main reason consolidated revenue grows about 30% while the business excluding Ascent grows about 11%.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Consolidated from 13 October 2025",
+    "numbers": {
+     "revenue_cr": 58.9,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 14.7,
+     "growth_pct": 31.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Double-digit EBITDA margin in the next couple of quarters; about 20% plus in the next fiscal year; then work towards KFin's overall margins over the following two years.",
+     "market": "A $40 billion addressable market for global fund administration, as the CEO puts it"
+    },
+    "numbers_note": "Revenue is the difference between consolidated revenue including Ascent (₹4,018.0 million) and excluding Ascent (₹3,429.1 million) in Q2 FY27. The Q4 FY26 call put Ascent at 15% of revenue, and the Q1 FY27 call gave its quarterly revenue as US$5.9 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Ascent is about 15% of sales today and grows about 31% a year, against company guidance of 18–20% revenue growth. At that pace its share would drift up but stay below 25% in three years.",
+    "earnings_effect": "Ascent dilutes margins. Its EBITDA margin is about 8%, against 45.8% for the rest of KFin. It also adds about ₹3.6 crore a quarter of amortisation of acquired intangibles and raises the tax rate because its losses cannot be offset. As a result, consolidated PAT grew only 7.5% in Q2 FY27 while revenue grew 29.9%. Management expects its margin to rise to about 20% next fiscal year.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Ascent Fund Services revenue up by 31.3% y-o-y"
+     },
+     {
+      "doc": "T1",
+      "quote": "And last quarter, it was around 7%-7.5%. This quarter, it is around 8%."
+     },
+     {
+      "doc": "T1",
+      "quote": "As per our base case, we will touch double digits, and we are looking at about 20% plus thereabouts into the next fiscal year."
+     }
+    ],
+    "watch": "About 25% of Ascent's revenue comes from the Middle East, client additions were flat in Q2 FY27, and the timeline to double-digit margins has already moved between calls (12 months in the July call, the next couple of quarters in the October call)."
+   },
+   {
+    "name": "Organic international fund administration (GFS) and new countries",
+    "kind": "geography",
+    "what": "KFin's own international business serves 121 clients in Malaysia, the Philippines, Singapore, Bahrain, Thailand and GIFT City. Eighteen new clients are being transitioned and have yet to go live. The sales pipeline has grown to about US$47 million from about US$20 million a year ago, and at least six deals are worth more than US$4–5 million each. In the last year the company approved a step-down subsidiary in the Philippines and received a Thai foreign business licence.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Started earlier; the larger deals and new countries came in FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4.5,
+     "growth_pct": 32,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In April 2026 management said it was looking at 60% plus growth in GFS for the year; in the July 2026 call the CFO expected growth of over 25%.",
+     "market": null
+    },
+    "numbers_note": "The 4.5% share of revenue is for Q4 FY26 (T3). The 32% growth is the organic international growth for Q1 FY27 (T2). The pipeline of US$47 million is about ₹400 crore at 85 per US$; it is a pipeline, not won business.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "GFS is about 4.5% of sales and grows at roughly 25–32% a year, against 18–20% for the company. Converting part of the US$47 million (about ₹400 crore total contract value) pipeline would lift it to somewhere between 5% and 10% in about three years.",
+    "earnings_effect": "Management says individual international contracts are more profitable than most Indian contracts. Reported margins look lower for now because transition costs are booked before the revenue arrives.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The pipeline itself currently stands at roughly US$47 million dollars."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have added 18 new clients, which are in the transition and they are expected to go live into the coming quarter to two, depending upon the transition timelines,"
+     },
+     {
+      "doc": "F047",
+      "quote": "has inter-alia granted its approval for incorporation of a step-down subsidiary in Philippines through KFin Technologies (Singapore) Pte. Ltd., a wholly-owned subsidiary of the Company"
+     }
+    ],
+    "watch": "The 60% growth hope from April has been scaled back, and the Philippines pension deal has neither been awarded nor cancelled."
+   },
+   {
+    "name": "Value-added tech, data and platform services",
+    "kind": "product",
+    "what": "KFin is selling technology implementations, data-lake and platform products to asset managers, distributors and other financial firms. This revenue does not depend on market levels. It includes a single ₹25 crore data-lake and wealth deal to be delivered over 18 months, and about ₹40 crore of such deals signed in one quarter. Value-added services were 7.5% of revenue in Q2 FY27, and management has an internal goal of reaching double digits.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "An existing stream that is now being pushed as a growth line in FY26–FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 7.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 40,
+     "capex_cr": null,
+     "target": "to get the value-added solutions to double-digit figure in the next three to four quarters",
+     "market": null
+    },
+    "numbers_note": "The ₹40 crore is the total of deals signed in one quarter, as stated in the July 2026 call. It includes the single ₹25 crore deal.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "These services are 7.5% of sales today, and management's stated goal is double digits within three to four quarters. Broader 'controllable' revenue is targeted at 20% plus of the total.",
+    "earnings_effect": "Not stated as a margin. Management values it for predictability because it does not depend on the market, and notes that the revenue is episodic, milestone-based and not annuity revenue.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is now 7.5% of the total revenue of the organization."
+     },
+     {
+      "doc": "T2",
+      "quote": "we have, in the previous quarter, have signed deals worth roughly about INR 40 crores in total top-line, which some will be done in 3 months, some 6 months, some 15 months, so on and so forth."
+     }
+    ],
+    "watch": "The revenue is lumpy and depends on clients signing technology contracts, which they deferred in FY26 because of the war."
+   },
+   {
+    "name": "mPowerWealth platform for wealth managers",
+    "kind": "business_line",
+    "what": "KFin entered the wealth management business in the previous year with a platform called mPower Wealth. It offers the platform either on a fixed-fee basis or as a full service charged in basis points on assets under management. It won three mandates from private wealth firms in Q1 FY27, which are now in transition, and says it is close to winning a bank-based wealth platform.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Entered in FY26; three mandates won in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Wealth revenue is reported inside 'Alternates, Private Wealth and PMS', which was 5.6% of Q2 FY27 revenue. Wealth is not shown separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or contract value for the wealth platform.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We created arguably one of the best platforms we have in India today called mPower Wealth for the wealth management industry."
+     },
+     {
+      "doc": "T2",
+      "quote": "Very happy to inform you that we have won three mandates on this particular line of business, which are currently in the process of transition and deployment."
+     }
+    ],
+    "watch": "None of the three mandates has gone live yet, and the bank deal has not been won."
+   },
+   {
+    "name": "NPS pension record-keeping and global pension platforms",
+    "kind": "business_line",
+    "what": "KFin is one of three central record-keeping agencies for India's National Pension System. Its subscriber base reached 2.53 million, growing 41% against about 14% for the industry. The business broke even about three quarters ago and received a perpetual registration from the regulator in April 2026. The company launched SupremaPlus, a cloud pension administration platform, and is bidding for pension contracts abroad, including in the Philippines.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "A young business; break-even was reached around Q3 FY26",
+    "numbers": {
+     "revenue_cr": 9.44,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1.0,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "NPS revenue was ₹94.4 million in H1 FY27 and ₹163.8 million in FY26.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "NPS revenue is about 1% of sales (₹4.05 crore in Q2 FY27). Even at 35–40% growth it stays under 2% in three years, unless overseas pension contracts are won.",
+    "earnings_effect": "It is no longer loss-making and runs at about 15% plus EBITDA, which was earlier stated as close to 30% in one quarter. Management expects it to become one of the highest-margin businesses as it scales.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "NPS subscriber base grew by 41.2% Y-o-Y vs 14.1% Y-o-Y growth for the industry"
+     },
+     {
+      "doc": "T2",
+      "quote": "It is no longer a loss-making, but adds to about roughly 15% plus in terms of the EBITDA."
+     }
+    ],
+    "watch": "The business is still tiny against total sales, and the overseas pension deals remain unawarded."
+   },
+   {
+    "name": "KRA (KYC registration agency) business",
+    "kind": "business_line",
+    "what": "KFin's KYC registration agency platform went live in late Q3 or early Q4 FY26. Within a short period it signed contracts with more than 25 asset managers and large brokers. AMFI chose it as the preferred partner for tracing unclaimed assets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Went live late Q3 or early Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure for the KRA business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So the KRA platform, as you rightly said, went live late Q3, in fact, early Q4."
+     },
+     {
+      "doc": "T3",
+      "quote": "we have closed contracts with a little over 25 asset management companies, large brokers, and have been chosen by AMFI to be the preferred partner in the objective of identifying the unclaimed assets that are lying in the country."
+     }
+    ],
+    "watch": "A proposed single point-of-sale ID could remove the industry's KYC fetch fees, which are a decent part of KRA revenue."
+   },
+   {
+    "name": "AI-native platform rebuild (FinEx, ARYA, Klarity, AEGIX)",
+    "kind": "technology",
+    "what": "KFin is rebuilding its core platforms as AI-native and cloud-native systems. For mutual funds this is FinEx, about a third deployed; issuer solutions, pensions and wealth are due to go live by January. It has also launched products: ARYA, a conversational investor-servicing platform; Klarity, which targets signature fraud; and AEGIX, an investor-relations platform. Most of the benefit so far is lower operating cost rather than new revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY26–FY27; most platforms are to be rolled out by the end of Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "by end of Q4 this fiscal year, we would have rolled out nearly all of the transformational platforms",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are mainly productivity tools. The documents give no separate revenue for them.",
+    "earnings_effect": "Management credits AI and RPA productivity, together with international scale, for part of the EBITDA margin rise from 34% to 40%. Part of the gain is being offset by cloud, memory and compute costs that have doubled or tripled.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you saw the overall margin moving from about 34% to 40% thereabout on EBITDA profile, part of that is the scale benefits in the form of our international business and part of it is productivity again driven through large scale RPA and AI native solutions."
+     },
+     {
+      "doc": "T1",
+      "quote": "Aria.AI is India's and probably world's first generative AI intelligence platform, not just for purchase and redemption and commercial transactions, but also for all non-commercial transactions"
+     }
+    ],
+    "watch": "The mutual fund rebuild is the most complex part and is only about a third deployed, and rising infrastructure costs may absorb the savings."
+   },
+   {
+    "name": "GIFT City international hub",
+    "kind": "geography",
+    "what": "A wholly owned subsidiary, KFin Global Technologies (IFSC), received IFSCA registration as a TechFin and ancillary services provider. The board approved moving the GIFT City branch business into this subsidiary. KFin says it is the largest provider of solutions to GIFT City funds, and it won four new GIFT City fund administration mandates in Q2 FY27. It plans to consolidate international delivery there over time.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "IFSCA registration in February 2026; branch transition approved in June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no GIFT City revenue figure.",
+    "earnings_effect": "Management expects a 20-year tax holiday when the international business moves there, but gives no timing.",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "has granted the Certificate of Registration to KFin Global Technologies (IFSC) Limited, a wholly owned subsidiary of the Company, to operate as a TechFin and Ancillary Services Provider"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking at moving over a period of time to the GIFT City, which should give us the advantage of 20 year tax holiday."
+     }
+    ],
+    "watch": "The CFO said he cannot give guidance on when the tax benefit will arrive."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-27",
+    "what": "Technology and platform deals signed in one quarter, delivered over 3 to 15 months",
+    "customer": null,
+    "value_cr": 40,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "we have, in the previous quarter, have signed deals worth roughly about INR 40 crores in total top-line, which some will be done in 3 months, some 6 months, some 15 months, so on and so forth."
+   },
+   {
+    "date": "2026-07-27",
+    "what": "Big data and wealth platform implementation, to be delivered over 18 months",
+    "customer": "A domestic investment manager (not named)",
+    "value_cr": 25,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "So, the INR 25 crore, that is a single deal."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Two Ascent alternative-fund administration deals in the US, each worth a little over US$1 million",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Basically, in the last 12 months, there were two deals which are worth a little over $1 million each."
+   },
+   {
+    "date": "2026-07-27",
+    "what": "One Constellation onboarding platform contract, deployed in Hong Kong and worth ₹6–7 crore",
+    "customer": "Standard Chartered",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "And it is that contract that is about a 6 to 7 crore contract."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "RTA mandate for the Jio Platforms IPO, which management calls the world's largest IPO",
+    "customer": "Jio Platforms",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "New IPO mandates won during the quarter include Jio Platforms, Razorpay Software, and Garuda Aerospace"
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Ascent won 18 funds in the quarter, six of them with over US$100 million of AUM each",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Ascent added 18 funds during the quarter including 6 funds each with $100mn+ AUM."
+   },
+   {
+    "date": "2026-07-24",
+    "what": "Three mPowerWealth platform deals",
+    "customer": "Private wealth management firms",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Won three new deals for the wealth platform ‘mPowerWealth’ from private wealth management firms"
+   },
+   {
+    "date": "2026-10-26",
+    "what": "End-to-end mPower platform mandate from a pension fund",
+    "customer": "A pension fund (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won a new mandate from a pension fund for end-to-end mPower platform solution"
+   },
+   {
+    "date": "2026-10-26",
+    "what": "Appointment as RTA",
+    "customer": "Piramal Finance",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Appointed as an RTA for Piramal Finance"
+   },
+   {
+    "date": "2026-10-26",
+    "what": "New mutual fund RTA deal",
+    "customer": "Ashika Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Won a new RTA deal from Ashika Group"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-13",
+    "kind": "acquisition",
+    "with": "Ascent Fund Services (Singapore)",
+    "what": "Acquisition of a 51% stake, with a path to 100% over five years",
+    "opens": "Fund administration for alternative funds in 18 countries",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "This time, we integrated Ascent effective 13th October 2025."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "BlackRock Aladdin",
+    "what": "Integration of KFin's mPower fund accounting platform with the Aladdin front-office system",
+    "opens": "Fund accounting for clients of a large international platform",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Our platform is mPower. The front office system is Aladdin."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Standard Chartered",
+    "what": "One Constellation onboarding platform deployed in Hong Kong",
+    "opens": "Onboarding solutions for other fund managers served by Standard Chartered",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "It is currently the contract is deployed in Hong Kong and as a partnership for Stanchart and Stanchart in turn basically does onboarding solutions for multiple other fund managers, including BlackRock."
+   },
+   {
+    "date": "2026-10-01",
+    "kind": "partnership",
+    "with": "APMI",
+    "what": "InPro, an industry-wide anti-money-laundering platform",
+    "opens": "An AML service for India's PMS industry",
+    "value_cr": null,
+    "doc": "F053",
+    "quote": "KFintech and APMI Launch InPro, an Industry Wide AML Platform for India’s PMS Industry"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "AMFI",
+    "what": "Preferred partner for identifying unclaimed assets, through the KRA platform",
+    "opens": "Support for the KRA business",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we have closed contracts with a little over 25 asset management companies, large brokers, and have been chosen by AMFI to be the preferred partner in the objective of identifying the unclaimed assets that are lying in the country."
+   },
+   {
+    "date": "2026-02-27",
+    "kind": "licence",
+    "with": "IFSCA",
+    "what": "Registration of the GIFT City subsidiary as a TechFin and ancillary services provider",
+    "opens": "A base for international delivery, with a possible tax holiday",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "has granted the Certificate of Registration to KFin Global Technologies (IFSC) Limited, a wholly owned subsidiary of the Company, to operate as a TechFin and Ancillary Services Provider"
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "licence",
+    "with": "Ministry of Commerce, Thailand",
+    "what": "Foreign business licence for the Thai subsidiary",
+    "opens": "Operations in Thailand",
+    "value_cr": null,
+    "doc": "F057",
+    "quote": "Department of Business Development, Ministry of Commerce, Thailand has granted the Foreign Business License to the KFin Technologies (Thailand) Limited, a subsidiary of the Company"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A shift into metal ETFs and passive funds, and from debt into liquid funds, lowered mutual fund yields. The October 2026 call says yields rose about 2% in the quarter and should now hold steady.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The metal ETFs, thanks to the tremendous rise of silver and gold, as we all know, into the Q2, Q3, Q4, had meant that the asset mix for us for equity has come down by 200 basis points into the last 2 quarters."
+   },
+   {
+    "condition": "Retail investors are leaving the secondary market, which shrinks the number of shareholder records at existing issuer clients",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, our total folios grew, but that is because we won a lot more clients, not because the shareholders of the existing clients actually grew. They actually have de-grown."
+   },
+   {
+    "condition": "Cloud, memory, compute and energy costs have doubled or tripled",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Of course, there had been compensatory offsetting because of cloud costs, infra costs, as we all know, the memory and the compute space, and energy and all of these costs have doubled and tripled."
+   },
+   {
+    "condition": "A pipeline of large IPOs, led by Jio Platforms, which adds new shareholder records for the issuer business",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And we have completed the entire activity 12 hours ahead, considering it is the world's largest IPO."
+   },
+   {
+    "condition": "The Middle East conflict is slowing growth at Ascent",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "especially given that 25% of our revenues come from the Middle East for Ascent and given the situation that one would have imagined, maybe the growth could have been tepid."
+   }
+  ],
+  "summary": "The biggest new element is the Ascent acquisition. It is already about 15% of sales (about ₹59 crore in Q2 FY27), grows about 31% a year, and is the main reason consolidated revenue is up 30% while the rest of the business grows about 11%. Its EBITDA margin is only about 8% against about 46% for the rest of KFin, so it has pulled consolidated margins and earnings growth down; management targets about 20% margin next fiscal year. The second lever is the organic international business (about 4.5% of sales, growing about 30%, with a US$47 million pipeline) together with technology and value-added services (7.5% of sales, ₹40 crore of deals signed in one quarter, and a goal of double digits). Newer lines such as the mPowerWealth platform, the KRA business and the GIFT City hub have first customers but no stated revenue, and NPS is about 1% of sales though now profitable. The AI platform rebuild matters mainly for margins, which recovered from 34% to 40%, but rising cloud costs partly offset the gains. Still unproven: Ascent's margin path while it is exposed to the Middle East, conversion of the international pipeline (the April hope of 60% GFS growth has faded), and the timing of the GIFT City tax benefit.",
+  "nothing_new_because": null
+ }
+}

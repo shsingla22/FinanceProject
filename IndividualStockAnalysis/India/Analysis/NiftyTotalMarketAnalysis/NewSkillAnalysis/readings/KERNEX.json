@@ -1,0 +1,656 @@
+{
+ "symbol": "KERNEX",
+ "stamp": "f3cce6a8a54583d2d1e23022907dc79b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:57:21",
+ "usage": {
+  "input": 97073,
+  "output": 12680,
+  "seconds": 97
+ },
+ "cost_usd": 0.641892,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1375.0,
+   "sales_prev_ttm_cr": 223.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 543.0,
+   "sales_growth_latest_quarter": 10.553191489361701,
+   "opm_pct": 35.0,
+   "industry": "Transport Related Services",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 1035
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Kernex Microsystems (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441783",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Allotment of Equity Shares pursuant to exercise of options under KMIL ESOS-2023'.",
+    "doc_id": "106469439",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — 'Update on CLW order'.",
+    "doc_id": "106493661",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106498002",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Obtained Listing and Trading approval for 43,000 equity shares issued and allotted under KMIL ESOS 2023'.",
+    "doc_id": "106516159",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106530063",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Kernex Microsystems (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531269",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Agreements — Agreements",
+    "doc_id": "106552334",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106579473",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106588116",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106643079",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106645696",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Kernex Microsystems (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646830",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of Mrs Parvathi Manthena as Non- Executive Director of the company w.e.f. May 29, 2026.",
+    "doc_id": "106646838",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106646863",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'In continuation to the Outcome of the Board Meeting held on 29th May, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has approved the re-appointment of M/s. Thirupathi & Associates as the Internal Auditors of the Company for the Financial Year 2026 27.Accordingly, the earlier reference to M/s. Thirupathi & Associates as Cost Auditors shall be re",
+    "doc_id": "106646905",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106680799",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Successful Commissioning of Kernex-built Kavach System on North Central Railway'.",
+    "doc_id": "106684327",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Listing and Trading Approval for 1,200 shares issued and allotted under KMIL ESOS-2023'.",
+    "doc_id": "106687700",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106696709",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106721214",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Kernex Microsystems (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741023",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr M B Narayana Raju as Executive Director of the company w.e.f. September 02, 2026.",
+    "doc_id": "106741035",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr M Sitarama Raju as Executive Director of the company w.e.f. September 02, 2026.",
+    "doc_id": "106741049",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — 'Update on Operations'.",
+    "doc_id": "106746876",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106750591",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106769138",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Appointment — Appointment of Mrs Renuka Rani C as Non- Executive Independent Director of the company w.e.f. September 06, 2026.",
+    "doc_id": "106771746",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Appointment — Appointment of Mr A Seshagiri Rao as Non- Executive Independent Director of the company w.e.f. September 06, 2026.",
+    "doc_id": "106771747",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Appointment — Appointment of Mr P Dnakara Rao as Non- Executive Independent Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106771748",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Retirement — Retirement",
+    "doc_id": "106771749",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Addendum — Addendum",
+    "doc_id": "106787627",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Kernex Microsystems (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861281",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Grant of ESOS",
+    "doc_id": "106861299",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kernex Microsystems makes and installs railway safety systems, mainly the Kavach train collision avoidance system (also called TCAS). It sells to Indian Railways zones and to the railways' locomotive and coach factories (CLW, BLW, PLW, ICF), and has a small international level-crossing project in Egypt. The company reports a single segment, 'Rail Safety equipment and services'. Standalone revenue from operations was ₹42,580.96 lakh (about ₹425.8 crore) in FY2025-26, against ₹18,965.11 lakh in FY2024-25. Sales of the last four quarters to September 2026 were ₹1,375 crore, against ₹223 crore in the four quarters before. Exports of goods were small, at ₹280.28 lakh (about ₹2.8 crore) in FY2025-26.",
+  "new": [
+   {
+    "name": "On-board (locomotive) Kavach at scale – CLW-II order of 3,024 units",
+    "kind": "order",
+    "what": "Chittaranjan Locomotive Works awarded Kernex an order to supply, install and maintain on-board Kavach 4.0 equipment on 3,024 locomotives across 37 loco sheds, worth about ₹2,465.70 crore. By 13 August 2026 the company had supplied 1,360 units. Of the balance 1,664 units, 175 were in pre-dispatch and 1,025 were about 95% complete and planned for dispatch in September and October 2026. This single order is larger than the company's last four quarters of sales and is the main driver of the jump in revenue.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Order announced 15 January 2026 (F004); supplies during FY2025-26 and up to 13 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 2465.71,
+     "capex_cr": null,
+     "target": "1,025 units \"planned for dispatch during September and October 2026, with a minimum of 500 units planned for dispatch in each month\"",
+     "market": "Railways are installing Kavach on 7,435 locomotives and 1,200 EMU/MEMU trains"
+    },
+    "numbers_note": "The order value is ₹2,465.71 crore in F004 and approximately ₹2,465.70 crore in the annual report. The documents do not give revenue recognised from this order separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The order is worth ₹2,465.71 crore, against last-four-quarter sales of ₹1,375 crore. About 1,664 of the 3,024 units remained to be supplied after August 2026, and most of them were scheduled for September–October 2026.",
+    "earnings_effect": "Not stated for this order separately. At company level, FY2025-26 operating profit margin was 31.03% and the latest quarter's operating margin was 35%. Management states: \"We expect a substantial increase in production, which is leading to good improvement in operating margins.\"",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "has awarded an order valued at Rs. 2,465.71 Crores to the Company for the Supply, Installation, Testing and Commissioning of 3,024 sets of On-board KAVACH Loco Equipment"
+     },
+     {
+      "doc": "F025",
+      "quote": "Of the balance 1,664 units, 175 units have been completed and are currently undergoing the predispatch process and are expected to be dispatched during the current month."
+     }
+    ],
+    "watch": "An earlier 2024 CLW order for 2,500 locomotives missed its deadline because of certification delays, and CLW refused to extend it (F003), so on-time delivery and certification are the key risks."
+   },
+   {
+    "name": "Trackside Kavach 4.0 projects through consortia (SER, SR, WR, WCR)",
+    "kind": "order",
+    "what": "Through consortia with MRT Signals, VRRC and KEC, Kernex is executing trackside Kavach projects on several railway zones. These are: South Eastern Railway, 688 RKM, about ₹325.33 crore; two Southern Railway sections, about ₹173.11 crore and ₹135 crore; a Western Railway section, about ₹182.81 crore; and a West Central Railway section, about ₹151.4 crore. Most of these projects have completed two or three milestones and are in installation. This widens the company's trackside work beyond its North Central and South Central Railway sections.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Awarded before FY2025-26 ended; milestones under execution in 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "\"work under progress on a further 21,937 route km\"; target coverage of 44,000 route km"
+    },
+    "numbers_note": "The stated contract values add up to about ₹967.65 crore. These are consortium values, and Kernex's own share is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The consortium contracts total about ₹967.65 crore. Spread over about three years, that is roughly ₹320 crore a year against sales of ₹1,375 crore, and less once partners' shares are taken out.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Kernex Microsystems (India) Limited, in consortium with MRT Signals Limited, has successfully secured a major contract valued at approximately ₹325.33 crores."
+     },
+     {
+      "doc": "R1",
+      "quote": "KERNEX-KEC Consortium has bagged order for Provision of KAVACH Version 4.0 or latest"
+     }
+    ],
+    "watch": "Milestone-based payments depend on site readiness, third-party contractors and Independent Safety Assessor (ISA) approvals, and the documents flag all of these as sources of delay."
+   },
+   {
+    "name": "On-board Kavach for trainsets and EMU/MEMU, and version upgrades (ICF orders)",
+    "kind": "customer_class",
+    "what": "Integral Coach Factory placed three orders in July–August 2026 for on-board Kavach, including warranty and annual maintenance. These cover trainsets (₹100.53 crore), EMU/MEMU suburban units (₹66.62 crore) and an upgrade of existing equipment from version 3.2 to 4.0 (₹31.87 crore). The trainset and EMU/MEMU orders extend the on-board product from locomotives to new rolling-stock types.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "July–August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 199.02,
+     "capex_cr": null,
+     "target": null,
+     "market": "\"installation being taken up on 7,435 locomotives and 1,200 EMU/MEMU trains\""
+    },
+    "numbers_note": "The ₹199.02 crore total is the sum of three orders: ₹100.53 crore, ₹66.62 crore and ₹31.87 crore. All values include GST.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹199.02 crore of orders including GST, executed over about three years, is roughly ₹65 crore a year, or about 5% of ₹1,375 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "has awarded an order valued at Rs. 66.62 Crores (Incl. GST) to the Company for the Goods, Supply, Installation, interfacing with Electrics of EMU/MEMU,"
+     },
+     {
+      "doc": "F020",
+      "quote": "has awarded an order valued at Rs. 100.53 Crores (lncl. GST) to the Company for the Supply, Installation, interfacing with E lectrics of Trainset"
+     }
+    ],
+    "watch": "These are first orders. Repeat volumes from the 1,200 EMU/MEMU programme are not yet shown."
+   },
+   {
+    "name": "Industrial yard safety and automation (Jindal Steel)",
+    "kind": "business_line",
+    "what": "Jindal Steel issued a Letter of Intent worth ₹15.90 crore for a yard safety management and automation system that tracks torpedo ladles and locomotives. The company describes the system as proprietary, combining tracking, interlocking, sensors and AI-based monitoring. This is the company's first stated sale of its safety technology to an industrial customer outside the railways.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "28 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 15.9,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹15.90 crore excluding GST.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "A ₹15.90 crore Letter of Intent is about 1.2% of ₹1,375 crore of sales, and no pipeline or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "The Company believes that no comparable integrated yard automation and safety solution presently exists in Indian industrial environments at this scale, positioning Kernex as an early mover and technology leader in this emerging segment."
+     }
+    ],
+    "watch": "It is a Letter of Intent from a single customer, and no follow-on industrial demand is shown."
+   },
+   {
+    "name": "Moving Block / ATS / ATO joint venture with Bharat Heavy Engineering (BHEPL)",
+    "kind": "partnership",
+    "what": "In March 2026 Kernex signed a joint venture agreement with Bharat Heavy Engineering Private Limited, with a 51:49 share, to develop a Moving Block System integrated with ATS (automatic train supervision) and ATO (automatic train operation) on the Kavach platform, and CTC (centralised traffic control). This would take Kernex from train protection into more advanced train-control technology.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "7 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target is stated for the joint venture.",
+    "earnings_effect": "Not stated. The AOC-1 statement shows a nil profit considered for the BHEPL joint venture.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "For developing Moving Block System integrated with ATS and ATO on the Kavach platform and CTC."
+     }
+    ],
+    "watch": "This is a development effort with no product approval or order yet, and the sharing ratio \"will be changed as per the scope of the projects\"."
+   },
+   {
+    "name": "Kavach maintenance and 24x7 monitoring services",
+    "kind": "product",
+    "what": "As locomotives and sections are commissioned, Kernex is entering long-term maintenance. Its orders include defect liability and long-term annual maintenance. In FY2026-27 it plans a 24x7 call centre and IT systems to track maintenance of more than 1,200 locomotives and more than 100 stationary installations. It has also completed development of a Kavach Network Management System, which is being tested on North Central Railway.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY2026-27 plan",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "infrastructure \"to support maintenance tracking of 1,200+ locomotives and 100+ stationary Kavach installations\"",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No maintenance revenue or contract value is given separately.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "This will include establishing a 24x7 call centre and IT systems to support maintenance tracking of 1,200+ locomotives and 100+ stationary Kavach installations."
+     }
+    ],
+    "watch": "The value and margin of maintenance contracts are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-15",
+    "what": "Supply, installation, testing and commissioning of 3,024 sets of on-board Kavach 4.0 loco equipment",
+    "customer": "Chittaranjan Locomotive Works",
+    "value_cr": 2465.71,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "has awarded an order valued at Rs. 2,465.71 Crores to the Company for the Supply, Installation, Testing and Commissioning of 3,024 sets of On-board KAVACH Loco Equipment"
+   },
+   {
+    "date": "2026-05-27",
+    "what": "On-board Kavach loco equipment",
+    "customer": "Chittaranjan Locomotive Works",
+    "value_cr": 475.21,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Rs_ 475.21 Crores to the Company for the Supply, Installation, Testing and Commissioning of Onboard KA VACH Loco Equipment"
+   },
+   {
+    "date": "2026-02-11",
+    "what": "505 sets of on-board Kavach loco equipment (including GST)",
+    "customer": "Banaras Locomotive Works",
+    "value_cr": 411.17,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "has awarded an order valued at Rs. 411.17 Crores (Inc!. GST) to the Company for the Supply, Installation, Testing and Commissioning of 505 no's of On-board KAV ACH Loco Equipment"
+   },
+   {
+    "date": "2026-07-14",
+    "what": "On-board Kavach for trainsets, including warranty and annual maintenance (including GST)",
+    "customer": "Integral Coach Factory, Chennai",
+    "value_cr": 100.53,
+    "new_segment": true,
+    "doc": "F020",
+    "quote": "has awarded an order valued at Rs. 100.53 Crores (lncl. GST) to the Company for the Supply, Installation, interfacing with E lectrics of Trainset"
+   },
+   {
+    "date": "2026-04-13",
+    "what": "On-board Kavach loco equipment (including GST)",
+    "customer": "PCMM Office, Patiala (PLW)",
+    "value_cr": 67.53,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "has awarded an order valued at Rs. 67.53 Crores (Inc!. GST) to the Company for the Supply, Installation, Testing and Commissioning of On-board KAVACH Loco Equipment"
+   },
+   {
+    "date": "2026-08-02",
+    "what": "On-board Kavach for EMU/MEMU, including warranty and annual maintenance (including GST)",
+    "customer": "Integral Coach Factory, Chennai",
+    "value_cr": 66.62,
+    "new_segment": true,
+    "doc": "F021",
+    "quote": "has awarded an order valued at Rs. 66.62 Crores (Incl. GST) to the Company for the Goods, Supply, Installation, interfacing with Electrics of EMU/MEMU,"
+   },
+   {
+    "date": "2026-08-20",
+    "what": "Upgrade of on-board Kavach from version 3.2 to 4.0 (including GST)",
+    "customer": "Integral Coach Factory, Chennai",
+    "value_cr": 31.87,
+    "new_segment": false,
+    "doc": "F026",
+    "quote": "has awarded an order valued at Rs. 31.87 Crores (Inc!. GST) to the Company for the Supply, Installation, Testing and Commissioning of On-board KAVACH by the way of up gradation from version 3.2 to 4.0"
+   },
+   {
+    "date": "2026-05-28",
+    "what": "Letter of Intent for a yard safety management and automation system (torpedo and loco tracking), excluding GST",
+    "customer": "Jindal Steel Limited",
+    "value_cr": 15.9,
+    "new_segment": true,
+    "doc": "F012",
+    "quote": "has awarded Letter of Intent (\"LOI\") for the design, supply, installation, testing and commissioning of an advanced Yard Safety Management & Automation System"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-07",
+    "kind": "joint_venture",
+    "with": "Bharat Heavy Engineering Private Limited",
+    "what": "Joint venture with a 51% Kernex and 49% BHEPL share to develop a Moving Block System with ATS and ATO on the Kavach platform, and CTC",
+    "opens": "Advanced train-control technology beyond Kavach train protection",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "For developing Moving Block System integrated with ATS and ATO on the Kavach platform and CTC."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "KEC (KERNEX-KEC Consortium)",
+    "what": "Consortium for Kavach 4.0 projects on Western Railway and West Central Railway, including a UHF and OFC communication backbone",
+    "opens": "Bidding for bundled trackside Kavach and communication packages",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "KERNEX-KEC Consortium has bagged order for Provision of KAVACH Version 4.0 or latest"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A dedicated Kavach budget allocation and a rising signalling and telecom outlay",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The Kavach-specific allocation for 2026-27 is ₹2,066.24 crore, against cumulative utilisation of ₹3,874.9 crore up to June 2026."
+   },
+   {
+    "condition": "Large network-wide Kavach rollout still under way, on track and on rolling stock",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Kavach 4.0 has been commissioned on 2,490 route km covering the high-density Delhi–Mumbai and Delhi–Howrah routes, with work under progress on a further 21,937 route km"
+   },
+   {
+    "condition": "Competition and lowest-bid (L1) tendering",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Increased competition and L1-based tendering sometimes lead to price undercutting and margin pressure."
+   },
+   {
+    "condition": "RDSO and Railway Board require a new braking algorithm and re-certification of the product",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This will require re-certification of the Generic Product and Application, targeted for completion by end-December 2026."
+   },
+   {
+    "condition": "Dependence on imported electronic components",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "High dependency on imported electronic components and semiconductors exposes the business to global supply chain disruptions, currency fluctuations, and lead time uncertainties."
+   }
+  ],
+  "summary": "Kernex is a single-segment railway safety company whose Kavach business has moved from pilots to mass execution. Sales rose from ₹223 crore to ₹1,375 crore over the last four quarters, and the latest quarter's operating margin was 35%. The dominant development is the ₹2,465.71 crore CLW order for 3,024 on-board loco units. That one order is larger than a year's sales, and roughly half of it had been supplied by August 2026. It is backed by further loco orders from CLW (₹475.21 crore), BLW (₹411.17 crore) and PLW (₹67.53 crore), and by about ₹968 crore of consortium trackside contracts. Genuinely new areas are small so far: ICF trainset and EMU/MEMU on-board orders (about ₹199 crore together), a first industrial yard-automation Letter of Intent from Jindal Steel (₹15.90 crore), a JV with BHEPL to develop moving-block, ATS and ATO technology, and a planned maintenance and monitoring service business. None of these has stated revenue. Management expects production growth to improve operating margins, but it gives no margin figures for the new lines and does not state an order book. The main unproven points are on-time delivery and certification, given that CLW refused an extension on an earlier 2,500-loco order. Product re-certification is due by December 2026, competition is rising, and it is not yet clear whether orders keep coming as the loco programme is completed.",
+  "nothing_new_because": null
+ }
+}

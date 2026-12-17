@@ -219,11 +219,11 @@ From the documents:
 - *call of 13 Nov 2026* — “Second, as Vaaman and Mr. Sehgal mentioned, India continues with its bright phase of growth after GST relaxation, so that also contributed.”
 - *call of 13 Nov 2026* — “You are right, there are workarounds being managed by the OEMs as of now, not to use expensive technologies.”
 
-**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 61 other companies read, 98% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

@@ -1,0 +1,307 @@
+{
+ "symbol": "TSFINV",
+ "stamp": "9107c8ffb45911e84ab64282c94981d1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:29",
+ "usage": {
+  "input": 88822,
+  "output": 8307,
+  "seconds": 67
+ },
+ "cost_usd": 0.521428,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1179.0,
+   "sales_prev_ttm_cr": 511.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 317.0,
+   "sales_growth_latest_quarter": 0.268,
+   "opm_pct": 21.0,
+   "industry": "Investment Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 575
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Appointment — Appointment of Ms Meenakshi Ramani as Non- Executive Independent Director of the company w.e.f. January 01, 2026.",
+    "doc_id": "106474932",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — TSF INVESTMENTS LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517484",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Cessation — Cessation of Ms Shobhana Ramachandhran as Non- Executive Independent Director of the company w.e.f. February 16, 2026.",
+    "doc_id": "106536644",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — TSF INVESTMENTS LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106630314",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Press Release\".",
+    "doc_id": "106630337",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Acquisition — Further Acquisition of Shares in Wheels India Limited",
+    "doc_id": "106719476",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — TSF INVESTMENTS LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723710",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106749534",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776470",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Updates — 'Sale of shares held in M/s. TVS Holdings Limited (formerly Sundaram Clayton Limited)'.",
+    "doc_id": "106828598",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — TSF INVESTMENTS LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855631",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Appointment — Appointment of Dr R Raghuttama Rao as Non- Executive Independent Director of the company w.e.f. November 11, 2026.",
+    "doc_id": "106855651",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Updates — 'Investments in debt instruments issued by Group Companies '.",
+    "doc_id": "106855663",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "TSF Investments Ltd. (formerly Sundaram Finance Holdings) is an exempted core investment company. It holds stakes in TSF Group auto-component companies: associates Brakes India, Turbo Energy, Wheels India, Dunes Oman, India Motor Parts & Accessories (IMPAL), Sundaram Dynacast and Transenergy, plus minority stakes in TVS Holdings, Sundaram Clayton and Lucas-TVS. Its standalone income is mainly dividends from these companies, ₹207.67 crore in FY2025-26. Its consolidated sales come from three subsidiaries: Axles India (62.98%), which makes axle housings for medium and heavy commercial vehicles; Sundaram Business Services (100%), an outsourcing company; and Forge 2000 (100%), which makes forged components. The documents give no segment split of consolidated sales.",
+  "new": [
+   {
+    "name": "Axles India becomes a consolidated subsidiary",
+    "kind": "acquisition",
+    "what": "During FY2025-26 Axles India, a maker of axle housings for medium and heavy commercial vehicles, became a subsidiary in which the company holds 62.98%. The company now consolidates an operating manufacturing business instead of only collecting dividends. Axles India's FY26 revenue of ₹887.85 crore explains most of the jump in consolidated sales, from ₹511 crore to ₹1,179 crore over four quarters. In August 2026 the tribunal sanctioned the merger of Forge 2000, a loss-making wholly owned forging subsidiary, into Axles India.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "FY2025-26 (during the year to 31 March 2026)",
+    "numbers": {
+     "revenue_cr": 887.85,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": 4.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is ₹887.85 crore against ₹846.78 crore in the prior year. Axles India's revenue is about 75% of the ₹1,179 crore four-quarter consolidated sales, but the periods differ, so share_of_sales_pct is left null.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Axles India's FY26 revenue of ₹887.85 crore is already about three-quarters of the ₹1,179 crore four-quarter consolidated sales.",
+    "earnings_effect": "Axles India's profit after tax was ₹73.24 crore against ₹68.70 crore in the prior year. Forge 2000, which is being merged into it, lost ₹17.36 crore on revenue of ₹30.88 crore. The documents do not state a margin comparison.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year under review, Axles India Limited became a subsidiary of the company."
+     },
+     {
+      "doc": "R1",
+      "quote": "by the company stood at `887.85 Cr. as against `846.78 Cr. in the previous year. The profit after tax for the year was `73.24 Cr. as against `68.70 Cr. in the previous year."
+     },
+     {
+      "doc": "F009",
+      "quote": "vide Order dated 27th August 2026 has sanctioned the scheme of"
+     }
+    ],
+    "watch": "Axles India depends on the commercial-vehicle cycle, and management expects FY2026-27 to be a consolidation year with CV growth of only 5–8%; absorbing loss-making Forge 2000 could also weigh on its profit."
+   },
+   {
+    "name": "Investing in debt instruments of group companies",
+    "kind": "business_line",
+    "what": "In November 2026 the board approved investing up to ₹1,500 crore, in tranches, in debt instruments issued by group companies. Until now the company has invested in group-company equity. This would add interest income to a company whose income has been mainly dividends. It is a material related-party transaction and needs shareholder approval by postal ballot.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "2026-11-11 board approval",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1500,
+     "capex_cr": null,
+     "target": "up to a limit not exceeding ₹1,500 Crores",
+     "market": null
+    },
+    "numbers_note": "₹1,500 crore is an investment limit, not revenue. No interest rate or yield is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only the ₹1,500 crore limit, with no yield, timing or tranche sizes, so the income it adds cannot be sized.",
+    "earnings_effect": "Not stated. It would add interest income, but no figure is given.",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "investments of up to a limit not exceeding ₹1,500 Crores"
+     },
+     {
+      "doc": "F013",
+      "quote": "in one or more tranches, by subscribing to debt instruments issued"
+     }
+    ],
+    "watch": "Shareholder approval is pending, and lending heavily to related group companies concentrates credit risk within the group."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Axles India Limited",
+    "what": "Axles India became a 62.98% subsidiary during FY2025-26.",
+    "opens": "Consolidation of an operating axle-housing manufacturing business.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Your Company holds a 62.98% stake"
+   },
+   {
+    "date": "2026-08-19",
+    "kind": "acquisition",
+    "with": "Wheels India Limited",
+    "what": "Subscription to 10,57,827 shares in Wheels India's preferential issue at ₹1,418 per share.",
+    "opens": "A larger stake in an existing associate.",
+    "value_cr": 150,
+    "doc": "F008",
+    "quote": "amount not exceeding ₹150 Crs."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "acquisition",
+    "with": "Trichur Sundaram Santhanam & Family Private Limited (shares of Wheels India)",
+    "what": "Inter-se purchase of 2,56,547 Wheels India shares between promoters.",
+    "opens": "A larger stake in an existing associate.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "representing 1.050% in the paid-up equity share capital of M/s.Wheels India Limited (WIL).,"
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "India Motor Parts & Accessories Limited",
+    "what": "Bought 2,37,120 shares, raising the stake from 20.00% to 21.90%.",
+    "opens": "A larger stake in an existing associate.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the financial year, the Company acquired 2,37,120 equity"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commercial vehicles entered an upcycle in FY26, which supports Axles India.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Commercial vehicles entered a goods-led upcycle after a subdued FY 2024-25, supported by improving freight demand, infrastructure activity, replacement demand and better fleet economics aided by the rate cut cycle."
+   },
+   {
+    "condition": "Auto growth is expected to slow in FY2026-27 after a high base.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "FY 2026 - 27 is shaping up as a consolidation year."
+   },
+   {
+    "condition": "Rising commodity and labour costs are the key margin risks for the portfolio companies.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "commodity pressures and labour tightness are the key margin"
+   },
+   {
+    "condition": "The West Asia conflict caused gas shortages that stressed auto suppliers.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The West Asia conflict introduced transient gas shortages in early CY26, creating stress for auto MSMEs, though the structural demand recovery held."
+   }
+  ],
+  "summary": "The main new thing at TSF Investments is that Axles India, a maker of axle housings for medium and heavy commercial vehicles, became a 62.98% subsidiary in FY2025-26. Its ₹887.85 crore of revenue explains most of the rise in consolidated sales, from ₹511 crore to ₹1,179 crore, and makes the group's reported sales largely an auto-component manufacturing business. Axles India earned ₹73.24 crore after tax. Loss-making Forge 2000 is being merged into it after a tribunal sanction in August 2026. The second new item is a board-approved plan to invest up to ₹1,500 crore in debt instruments of group companies. That plan awaits shareholder approval, and no yield is stated, so its earnings effect cannot be sized. Other moves reshape the portfolio rather than add new businesses: a larger stake in Wheels India (including a subscription of up to ₹150 crore), a larger stake in IMPAL, an exit from the remaining 3.74% of TVS Holdings, and the end of the company's own BPO operations. What remains unproven is how Axles India performs in a commercial-vehicle market that management expects to consolidate in FY2026-27.",
+  "nothing_new_because": null
+ }
+}

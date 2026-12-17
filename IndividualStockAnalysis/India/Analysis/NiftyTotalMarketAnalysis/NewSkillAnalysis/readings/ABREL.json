@@ -1,0 +1,665 @@
+{
+ "symbol": "ABREL",
+ "stamp": "6f46e879947c34df016ebac910c8d50a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:21",
+ "usage": {
+  "input": 118500,
+  "output": 9843,
+  "seconds": 83
+ },
+ "cost_usd": 0.67086,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1178.0,
+   "sales_prev_ttm_cr": 843.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 825.0,
+   "sales_growth_latest_quarter": 7.418367346938776,
+   "opm_pct": 19.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 495
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106837226",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106750845",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106620954",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520206",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828295",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741365",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Press Release — a press release dated December 09, 2025 of Birla Estates Private Limited a Wholly owned subsidiary of the Company\".",
+    "doc_id": "106463884",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — Update on acquisition of Pulp and Paper business of the Company by ITC Limited",
+    "doc_id": "106470275",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — Grant of Stock Option CTIL Employee Stock Option Scheme 2023",
+    "doc_id": "106473952",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — Certificate relating to Commercial Paper of the Company for the quarter ended on 31st December, 2025",
+    "doc_id": "106486148",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Aditya Birla Real Estate Limited has submitted to the Exchange, the unaudited financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106509456",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Appointment — Appointment of Mr. Keyur Shah as Chief Financial Officer and key managerial personnel of the company w.e.f. March 01, 2026.",
+    "doc_id": "106509459",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Retirement — Retirement of Mr. Snehal Shah, Chief Financial Officer of the Company w.e.f. close of business hours of 28th February, 2026.",
+    "doc_id": "106509462",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — ESG Rating of the Company",
+    "doc_id": "106540276",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106565827",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106566177",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — Press release dated March 27, 2026, titled \"Press release of Birla Estates Private Limited, a wholly owned subsidiary of Aditya Birla Real Estate Limited (the Company)\".",
+    "doc_id": "106571055",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — Disclosure under Regulation 30 regarding approval for selling of the unappropriated inventory of shares not backed by any grant of Stock Option under CTIL Employee Stock Option Scheme, 2023",
+    "doc_id": "106574968",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — ESG Rating of the Company",
+    "doc_id": "106576286",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Action(s) taken or orders passed — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106581032",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — Press release dated April 07, 2026, titled \"Press Release of Birla Estates Private Limited a Wholly Owned Subsidiary of the Company\".",
+    "doc_id": "106582074",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "General Updates — Call Option notice and Record date for early redemption of Debentures of Rs. 250 Crores under ISIN (INE055A08078)",
+    "doc_id": "106585596",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Certificate relating to Commercial Paper of the Company for the quarter ended on 31st March, 2026",
+    "doc_id": "106588472",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Press Release — Press release dated April 14, 2026, titled Birla Estates records robust bookings of INR 650 crores at Birla Trimaya Phase 4 in Bengaluru",
+    "doc_id": "106589082",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — 'Disclosure regarding incorporation of a step-down wholly owned subsidiary of the Company'.",
+    "doc_id": "106592629",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "News Verification — The Exchange has sought clarification from Aditya Birla Real Estate Limited with respect to recent news item captioned Birla Estates enters JV with M S Ramaiah Realty, targets Rs 3000 cr revenue. The response from the Company is awaited.",
+    "doc_id": "106592809",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — 'Disclosure regarding incorporation of a step-down wholly owned subsidiary of the Company",
+    "doc_id": "106592928",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "News Verification — The Exchange has sought clarification from Aditya Birla Real Estate Limited with respect to recent news item captioned Birla Estates enters JV with M S Ramaiah Realty, targets Rs 3000 cr revenue. The response from the Company is attached.",
+    "doc_id": "106593106",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — press release of Birla Estates Pvt. Ltd. a wholly owned subsidiary, titled \"Birla Estates Delivers Strong FY26 Performance with Rs.8,136 Cr Booking Value; Sales Momentum driven by NCR, followed by Bengaluru and MMR\"",
+    "doc_id": "106598099",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Outcome of Board Meeting — Aditya Birla Real Estate Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106610993",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — Aditya Birla Real Estate Limited has informed the Exchange Appointment of M/s. Singhi & Co. as Statutory Auditors for a first term of 5 years subject to approval of shareholders at the ensuing annual general meeting.",
+    "doc_id": "106611332",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Annual Secretarial Compliance Report for the Financial Year ended 31st March 2026",
+    "doc_id": "106627748",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — an update regarding Birla Taranya project at Thane of Birla Estates Private Limited, a wholly owned subsidiary of the Company",
+    "doc_id": "106631152",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Disclosure under Regulation 30 regarding sale of the unappropriated inventory of 80,749 equity shares not backed by any grant of Stock Option under CTIL Employee Stock Option Scheme, 2023",
+    "doc_id": "106642076",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Updates — '129th Annual General Meeting, Book Closure and Record date'.",
+    "doc_id": "106672749",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — the date of payment of dividend.",
+    "doc_id": "106672847",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Communication to the Shareholders of the Company regarding Deduction of Tax at Source on Dividend Payment'.",
+    "doc_id": "106680233",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Business Responsibility and Sustainability Report of the Company for FY2025-26",
+    "doc_id": "106683283",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Letter sent to shareholders pursuant to Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106685721",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Certificate relating to Commercial Paper of the Company for the quarter ended on 30th June, 2026",
+    "doc_id": "106705450",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Update on acquisition of Pulp and Paper business of the Company by ITC Limited'.",
+    "doc_id": "106721043",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on 13th August 2026 approved inter alia Unaudited Financial Results (Standalone & Consolidated) for the quarter ended 30th June 2026 and ABREL ESOP Scheme 2026.",
+    "doc_id": "106741288",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Outcome of the Board Meeting approving formulation, adoption and implementation of ABREL ESOP Scheme 2026 through trust by way of secondary acquisition subject to approval of the shareholders of the Company by way of postal ballot.",
+    "doc_id": "106741290",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — Press Release of Birla Estates Private Limited a Wholly Owned Subsidiary of the Company titled \"Birla Estates enters Navi Mumbai Redevelopment segment with Vashi Project worth approx. Rs. 2600 Crores in revenue.\"",
+    "doc_id": "106741684",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — ESG rating 'Crisil ESG- 60' voluntary assigned by Crisil ESG Ratings to the Company",
+    "doc_id": "106745214",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Aditya Birla Real Estate Limited has informed the Exchange that NSE Sustainability Ratings and Analytics Limited vide its ESG ratings report dated 2nd September 2026 has voluntarily assigned \"ESG Rating-67\" under aspiring category to the Company for FY2026.",
+    "doc_id": "106767709",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Cessation — cessation of Mr. Ajay Kumar Gupta as CEO of erstwhile Century Pulp and Paper ( CPP ) business division on account of sale of the CPP business division to ITC Limited as a going concern on slump sale basis and therefore, he has ceased as Senior Management Personnel ( SMP ) of the Company w.e.f. 16th September, 2026",
+    "doc_id": "106782189",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Certificate relating to Commercial Paper of the Company for the quarter ended on 30th September, 2026",
+    "doc_id": "106823668",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release of Birla Estates Private Limited, a wholly owned subsidiary, titled \"Birla Estates Expands Pune Portfolio with Premium residential project in Hinjewadi with a revenue potential of Rs. 1,650 Crore\".",
+    "doc_id": "106826389",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Aditya Birla Real Estate Limited has submitted to the Exchange, the unaudited financial results (Standalone & Consolidated) for the quarter ended 30th September 2026.",
+    "doc_id": "106828223",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106828234",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Birla Estates investment through Rights Issue in Unnatam Properties Private Limited, step-down wholly owned subsidiary of the Company",
+    "doc_id": "106868835",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106879730",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Retirement — Cessation of Mr. Sunirmal Talukdar as a Independent Director of the Company",
+    "doc_id": "106879731",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Aditya Birla Real Estate Limited has informed the Exchange that CFC Finlease Private Limited a SEBI registered ESG Rating Provider has voluntarily assigned an 'ESG rating - 71' under very good category to the Company on 9th December, 2026.",
+    "doc_id": "106883957",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — Grant Of Employee Stock Options And Performance Stock Units Under Aditya Birla Real Estate Limited Employee Stock Options And Performance Stock Units Scheme 2026",
+    "doc_id": "106885142",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aditya Birla Real Estate (formerly Century Textiles) develops mainly premium and luxury housing under the Birla Estates brand in four markets: Mumbai Metropolitan Region (MMR), Bengaluru, NCR and Pune. It also owns two fully let office buildings in Mumbai, Birla Aurora and Birla Centurion, which bring in about ₹140-150 crore of rent a year. The pulp and paper business was sold to ITC on 1 August 2026, so the company is now a pure real-estate business. It books revenue only when a project is handed over (completed-contract accounting), so sales are lumpy. The ₹825 crore of sales in the September 2026 quarter came mainly from handing over Birla Tisya (₹181 crore EBITDA, 28% margin) and Birla Navya (₹39 crore EBITDA, 35% margin). The documents give no segment split of sales.",
+  "new": [
+   {
+    "name": "Housing redevelopment in Mumbai, including first entry into Navi Mumbai (Khar and Vashi)",
+    "kind": "business_line",
+    "what": "Birla Estates has started a new line of redeveloping old housing societies. It does this with landowners and partners on a revenue-share basis rather than buying land outright. Its first project, in Khar, was signed in FY26: the development agreement is signed, demolition has started and launch is expected in January-February 2027. A second project, at Vashi, was signed in August 2026 with an affiliate of Priyanka Group and is targeted for launch in Q2 FY28; it is also the company's first project in Navi Mumbai. Management says it is in talks on more redevelopment projects in high-demand MMR micro-markets.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Khar was announced in Q4 FY26 as the 'maiden redevelopment project'; Vashi was announced on 12 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Khar launch 'sometime in Jan, Feb in the coming year'; Vashi launch 'next year, not this year'. The redevelopment portfolio is about Rs. 4,300 crores of GDV.",
+     "market": null
+    },
+    "numbers_note": "GDV (gross development value, the total expected sales value of a project) is ₹1,631 crore for Khar (87% economic interest) and ₹2,638 crore for Vashi (90% economic interest), per P1. These are presales potential, not revenue: revenue is booked only on handover, and the documents give no completion dates for these projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The combined GDV of about ₹4,300 crore is several times the ₹1,178 crore of trailing sales. However, under completed-contract accounting it becomes revenue only on handover, and no completion dates are stated. It is therefore unclear how much would reach reported sales within three years.",
+    "earnings_effect": "Management says redevelopment margins are in line with its other projects, about 25-30%.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "With this addition, our total residential redevelopment portfolio has increased to approximately Rs. 4,300 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are in the range of about 25%-30%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Khar should be coming sometime in Jan, Feb in the coming year"
+     }
+    ],
+    "watch": "Redevelopment depends on managing hundreds of society members, getting municipal approvals and keeping to launch timing, and none of these projects has launched yet."
+   },
+   {
+    "name": "Scaling up the commercial leasing (rental office) portfolio",
+    "kind": "business_line",
+    "what": "Management plans to grow rental income from about ₹150 crore to ₹1,500 crore a year, partly as a hedge against a turn in the housing cycle. The first step is a new office tower of about 1.3 million sq ft on the Birla Niyaara land in Worli, which is still in design and approvals. Management expects at least ₹800 crore of annual rent from it once stabilised. Other planned sources are a redevelopment of Century Bhavan (₹400-450 crore of extra rent), about 5 lakh sq ft of commercial space at Thane, and land acquisitions in Mumbai and NCR. Capex for the Worli building is about ₹1,400-1,500 crore over four years, funded by debt and equity; an institutional partner is being considered.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Discussed since at least the Q3 FY26 call (January 2026), when the target was at least ₹1,000 crore of rent in 4-5 years. In the October 2026 call the target was raised to ₹1,500 crore.",
+    "numbers": {
+     "revenue_cr": 71,
+     "revenue_period": "H1 FY27 net leasing income from the existing two buildings",
+     "share_of_sales_pct": null,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1400,
+     "target": "increasing the commercial portfolio annual income from INR150 crores to INR1,500 crores",
+     "market": null
+    },
+    "numbers_note": "The capex was stated as roughly ₹1,400-1,500 crore over the next four years for the Worli commercial building. The revenue and growth figures are for the existing buildings (up 21% year on year in H1 FY27), not for the new projects.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the Worli tower needs about 9-10 months for approvals and another 4 years to build. The new space would therefore earn little or no rent within three years, even though ₹800-1,500 crore a year of eventual rent would be large against ₹1,178 crore of current sales.",
+    "earnings_effect": "Investment phase first, with capex of about ₹1,400-1,500 crore over four years. Management does not state margins for the business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I think we want to kind of hedge our bets by increasing the commercial portfolio annual income from INR150 crores to INR1,500 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Given the current market conditions, I think it should be at least about Rs. 800 crores annual leasing when it is fully stabilized."
+     },
+     {
+      "doc": "T1",
+      "quote": "About 9 to 10 months for the approvals and another 4 years for construction."
+     }
+    ],
+    "watch": "Construction has not started, approvals are pending, Century Bhavan is still only being evaluated, and the timing has already shifted along with the Niyaara Tower C redesign."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": 15742,
+   "as_of": "2026-09-30. This is the value still to be collected from homes already sold; the company does not call it an order book.",
+   "doc": "P1",
+   "quote": "Pending Collection from Sold Inventories"
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-12",
+    "kind": "partnership",
+    "with": "An affiliate of Priyanka Group",
+    "what": "Joint redevelopment of Shiv Sai Co-operative Housing Society in Vashi, with a 90:10 revenue share in favour of Birla Estates.",
+    "opens": "First project in Navi Mumbai and a larger redevelopment portfolio.",
+    "value_cr": 2600,
+    "doc": "F038",
+    "quote": "undertaken jointly with an affiliate of Priyanka Group, a reputed developer in Navi Mumbai."
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "partnership",
+    "with": "Landowner of a 5.6-acre parcel in Hinjewadi Phase 1, Pune (not named)",
+    "what": "Joint development agreement for a project with about ₹1,650 crore of top line, a 75:25 revenue share and about ₹50 crore paid upfront.",
+    "opens": "More of the Pune pipeline in an existing market. Management expects about 30% margin.",
+    "value_cr": 50,
+    "doc": "T1",
+    "quote": "It's a rev share of 75% to us and 25% to the partner. And the upfront is about INR50 crores."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Housing society at Khar, Mumbai",
+    "what": "Development agreement for the company's first redevelopment project (GDV about ₹1,631 crore, 87% economic interest). Demolition has started.",
+    "opens": "Entry into society redevelopment.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "No, Mr. Brahmbhatt, we have signed the DA. We have started the demolition process and all that."
+   },
+   {
+    "date": "2026-08-01",
+    "kind": "acquisition",
+    "with": "ITC Limited (buyer)",
+    "what": "Slump sale of the Century Pulp and Paper business to ITC. About ₹3,325 crore had been received by August 2026.",
+    "opens": "Exit from paper and a pure real-estate focus. Net debt fell to about ₹284 crore by September 2026, leaving cash for land acquisitions.",
+    "value_cr": 3498,
+    "doc": "P2",
+    "quote": "Structured as a slump sale for ₹34.98 Bn (subject to adjustments)"
+   },
+   {
+    "date": "2026-04-17",
+    "kind": "joint_venture",
+    "with": "M S Ramaiah Realty (per a news report)",
+    "what": "The exchange asked the company to clarify a news report of a joint venture. The company's response is not reproduced in the documents, and no such project appears in the portfolio slides.",
+    "opens": "Unconfirmed in these documents.",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "The Exchange has sought clarification from Aditya Birla Real Estate Limited with respect to recent news item captioned Birla Estates enters JV with M S Ramaiah Realty, targets Rs 3000 cr revenue."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand is holding up in premium and luxury housing (above ₹1 crore) while the cheaper segment weakens. This suits the company's premium positioning.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The premium and luxury market continues to see strong demand."
+   },
+   {
+    "condition": "House prices are rising year on year in all four focus markets: NCR 17.5%, Bengaluru 8.2%, Pune 3.2% and MMR 0.6% in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Residential prices continued to appreciate across all four regions on a YoY basis:"
+   },
+   {
+    "condition": "Strong office leasing, driven by global capability centres (GCCs), supports the plan to build rental offices.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "GCCs remained the key demand driver, accounting for around 41% of leasing, alongside robust demand for Grade A and green-certified assets."
+   },
+   {
+    "condition": "Environmental and National Green Tribunal (NGT) approvals make launch timing hard to predict; launches have repeatedly slipped, including Niyaara Tower C.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Approvals are largely based on two things. One is the environmental and the NGT."
+   },
+   {
+    "condition": "Oil prices and supply-chain disruption are raising construction costs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "because of oil prices and disruption in supply chains, there has been an impact on cost."
+   }
+  ],
+  "summary": "The company has two genuinely new things: a society-redevelopment business and a plan to scale up rental offices. Both are tied to its existing premium-housing business. Redevelopment (Khar, plus Vashi as the first Navi Mumbai project) carries about ₹4,300 crore of GDV at stated 25-30% margins, but neither project has launched yet; Khar is due in January-February 2027 and Vashi in FY28. The commercial plan targets ₹1,500 crore of annual rent, up from about ₹150 crore today. Its first step, a 1.3 million sq ft Worli tower, is still awaiting approvals and needs about four years of building, so it will add little to sales within three years. The bigger near-term change is structural: the paper business has been sold and net debt is close to zero. Reported sales will instead swing with project handovers; management says little further revenue will be recognised this year, with Niyaara Tower A (stated margins of 40%+) handing over across FY28-FY29. Unproven: FY27 presales will fall short of ₹8,000 crore after the Niyaara Tower C launch moved to FY28, and the ₹15,000 crore presales target has slipped to FY29. Delivery also depends on approvals and on closing the guided ₹10,000 crore-plus of new land deals.",
+  "nothing_new_because": null
+ }
+}

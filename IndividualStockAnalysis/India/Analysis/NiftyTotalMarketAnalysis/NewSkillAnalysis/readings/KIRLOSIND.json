@@ -1,0 +1,1574 @@
+{
+ "symbol": "KIRLOSIND",
+ "stamp": "8cdb642aa9c151f25a3f6f2dcdf37ed6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:13",
+ "usage": {
+  "input": 131136,
+  "output": 10087,
+  "seconds": 79
+ },
+ "cost_usd": 0.726284,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7295.0,
+   "sales_prev_ttm_cr": 6842.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2075.0,
+   "sales_growth_latest_quarter": 0.16442199775533117,
+   "opm_pct": 12.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 936
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Special Window for re-lodgement of share transfer request of physical shares. Please find enclosed the fourth report received from Registrar and Share Transfer Agent, i.e., MUFG Intime India Private Limited, for the month ended 31 October 2025'.",
+    "doc_id": "106443094",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Kirloskar Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443926",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106443931",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Sumit Mitra as Non- Executive Independent Director of the company w.e.f. November 14, 2025.",
+    "doc_id": "106443958",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Venkataramani Sathya Moorthy as Non- Executive Independent Director of the company w.e.f. November 14, 2025.",
+    "doc_id": "106443959",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Rahul Kirloskar as Non- Executive Director of the company w.e.f. November 14, 2025.",
+    "doc_id": "106443960",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106443964",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106443965",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106443966",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management for appointment of Mr. Bharathan Gopalakrishnan as Chief Financial Officer of the Company with effect from 14 November 2025",
+    "doc_id": "106443977",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Change in Management — change in Management for appointment of Mr. Rohan Sapkal as Head Human Resources of the Company with effect from 01 January 2026",
+    "doc_id": "106443978",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Bharathan Gopalakrishnan as Chief Financial Officer of the company w.e.f. November 14, 2025.",
+    "doc_id": "106443984",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mr Rohan Sapkal as Head-Human Resorces of the company w.e.f. January 01, 2026.",
+    "doc_id": "106443985",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates for updating contact details of KMPs to determine the materiality of event",
+    "doc_id": "106443991",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Intimation in continuation of the earlier intimation dated 14 November 2025, for submitting the Board Meeting Outcome '. In continuation of our intimation dated 14 November 2025, pertaining to the submission of the Standalone and Consolidated Un-audited Financial Results of the Company for the quarter and six months ended 30 September 2025, we wish to inform you that an unsigned page of the Limit",
+    "doc_id": "106444604",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Dear Sir/Madam,Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, (LODR), including amendments thereunder, this is to inform you that the press release in respect of the Un-Audited Standalone and Consolidated Financial Results for the quarter and half year ended 30 September 2025, is enclosed.You a",
+    "doc_id": "106444670",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-11-17",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106447888",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106456065",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106459341",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Update of Avante Spaces Limited, a Wholly-Owned Subsidiary of the Company'.",
+    "doc_id": "106460001",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106461088",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited, a listed material subsidiary of the Company'.",
+    "doc_id": "106462695",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Special Window for re-lodgement of share transfer request of physical shares'. Please find enclosed the fifth report received from Registrar and Share Transfer Agent, i.e., MUFG Intime India Private Limited, for the month ended 30 November 2025.",
+    "doc_id": "106466114",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106466304",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106466325",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'update of material listed subsidiary'.",
+    "doc_id": "106466946",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2025-12-14",
+    "title": "Updates — 'Update of Material Subsidiary'. Please find enclosed the update of Kirloskar Ferrous Industries Limited (KFIL), a listed Material Subsidiary of the Company. You are requested to take the same on your record.",
+    "doc_id": "106467885",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106477327",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Update of Material Subsidiary'. Please find enclosed the update of Kirloskar Ferrous Industries Limited (KFIL), a listed Material Subsidiary of the Company. You are requested to take the same on your record.",
+    "doc_id": "106479624",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106481613",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106483963",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Cessation — Cessation of Mr Jagdish Purandare as Other of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484999",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485000",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Appointment — Appointment of Mr Rohan Sapkal as Other of the company w.e.f. January 01, 2026.",
+    "doc_id": "106485002",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485003",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106490664",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Relodgement of transfer request of physical shares'.",
+    "doc_id": "106492001",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106497553",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106497557",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106497568",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Cessation — Cessation of Mr D.Sivanandhan as Independent Director of the company w.e.f. February 03, 2026.",
+    "doc_id": "106517100",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106517141",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106525356",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited, a listed material subsidiary of the Company'.",
+    "doc_id": "106528674",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited, a listed material subsidiary of the Company'.",
+    "doc_id": "106528698",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited, a listed material subsidiary of the Company'.",
+    "doc_id": "106528772",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited, a listed material subsidiary of the Company'.",
+    "doc_id": "106528789",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106530665",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Kirloskar Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533558",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533574",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Resignation — Resignation of Mr Ashit Parekh as Independent Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106533588",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106533590",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"press release in respect of the Un-Audited Standalone and Consolidated Financial Results for the quarter and nine months ended 31 December 2025.You are requested to take the same on your record.\".",
+    "doc_id": "106534058",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106534103",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited, a listed material subsidiary of the Company'.",
+    "doc_id": "106535441",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106539265",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106545946",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106547321",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106549646",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106550548",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106552954",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'update of Avante Spaces Limited, a wholly owned subsidiary of the company'.",
+    "doc_id": "106554807",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Board comments on fine levied by the Exchange '.",
+    "doc_id": "106554903",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106559605",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106560730",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-03-22",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106563262",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106570017",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106587048",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106587059",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106591892",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106593034",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106594393",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106595875",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106610141",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106613403",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106613419",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106614470",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106614477",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Update of kirloskar Ferrous Industries Limited (KFIL), a liste material subsidiary of the Company'.",
+    "doc_id": "106614479",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106615371",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106626169",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Kirloskar Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629259",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Press Release — a press release dated May 19, 2026, titled \"Sir / Madam,Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, (LODR), including amendments thereunder, this is to inform you that the press release in respect of the Audited Standalone and Consolidated Financial Results for the quarter and year ended 31 March 2026, is enclosed.You are requested to take",
+    "doc_id": "106629628",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106641985",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106654106",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106661966",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106662352",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106662354",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106662362",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106664857",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106664858",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106666393",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'update'.",
+    "doc_id": "106667721",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Update of material subsidiary'.",
+    "doc_id": "106667732",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106683752",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106692568",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106695513",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Annual General Meeting, Record date, E-Voting and attendance through VC / OAVM facility'.",
+    "doc_id": "106695917",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'Annual General Meeting, Record date, Book Closure, E-Voting, attendance through VC/OAVM facility'.",
+    "doc_id": "106695957",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106697573",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106697588",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — the Annual Report along with the Annual General Meeting Notice for the Financial Year 2025-2026",
+    "doc_id": "106708428",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — the Business Responsibility and Sustainability Report for the Financial Year 2025-2026",
+    "doc_id": "106708469",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Communication To Shareholders Regarding The Weblink Of Annual Report For Financial Year 2025-2026'.",
+    "doc_id": "106710000",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Update of material subsidiary'.",
+    "doc_id": "106722692",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106727099",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106727108",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106727113",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106727306",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106729539",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106729554",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106729565",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106730384",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106730389",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106730390",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106731812",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Kirloskar Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106738713",
+    "opened": false
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Appointment — Appointment of Mr Sandeep Gokhale as Non- Executive Independent Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106738737",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106738747",
+    "opened": false
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Sir / Madam,Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, (LODR), including amendments thereunder, this is to inform you that the press release in respect of the Unaudited Standalone and Consolidated Financial Results for the quarter ended 30 June 2026, is enclosed.You are requested to take the ",
+    "doc_id": "106739042",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation — Resignation of Mr Vijay Varma as Non- Executive Independent Director of the company w.e.f. close of business hours on 30 September 2026, due to his pre-occupations.",
+    "doc_id": "106740051",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106740067",
+    "opened": false
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106740149",
+    "opened": false
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106740188",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106742813",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106763662",
+    "opened": false
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Appointment of Mr Sandeep Gokhale as Non- Executive Independent Director of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763665",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'announcements loaded successfully.Clarification Sought On Significant Increase In The Volumeby BSE.'.",
+    "doc_id": "106780475",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Updates — 'Update of Avante Spaces Limited'.",
+    "doc_id": "106784117",
+    "opened": true
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Press Release — a press release dated September 18, 2026, titled \"Press release issued by Avante Spaces Limited, A wholly - Owned Subsidiary of the Company\".",
+    "doc_id": "106784122",
+    "opened": true
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106786098",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106786099",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106786376",
+    "opened": true
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Cessation — Cessation of Mr Vijay Varma as Non- Executive Independent Director of the company w.e.f. October 01, 2026.",
+    "doc_id": "106804284",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106804353",
+    "opened": false
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805511",
+    "opened": false
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106805515",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106805530",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106805539",
+    "opened": true
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'In continuation of our earlier intimations dated 12 August 2026, 4 September 2026 and 5 October 2026 and pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (the Regulations), and based on the Scrutiniser s Report on voting results, this is to inform you that the members of the Company, through Postal Ballot Notice dated 12 August 2026, approv",
+    "doc_id": "106807266",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106808844",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106810114",
+    "opened": true
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106820609",
+    "opened": true
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Updates — 'update of material subsiaidry'.",
+    "doc_id": "106821334",
+    "opened": true
+   },
+   {
+    "id": "F145",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106834982",
+    "opened": true
+   },
+   {
+    "id": "F146",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106836309",
+    "opened": true
+   },
+   {
+    "id": "F147",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'update of material subsidiary'.",
+    "doc_id": "106836316",
+    "opened": true
+   },
+   {
+    "id": "F148",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106838615",
+    "opened": true
+   },
+   {
+    "id": "F149",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106838618",
+    "opened": true
+   },
+   {
+    "id": "F150",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Update of material subsidiary'.",
+    "doc_id": "106840616",
+    "opened": true
+   },
+   {
+    "id": "F151",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Kirloskar Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849901",
+    "opened": false
+   },
+   {
+    "id": "F152",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106849906",
+    "opened": false
+   },
+   {
+    "id": "F153",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Ms Aditi Chirmule as Executive Director of the company w.e.f. January 25, 2027.",
+    "doc_id": "106849908",
+    "opened": false
+   },
+   {
+    "id": "F154",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Management — change in Management. Based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors, in its meeting held today, has appointed Mr. Amarjeet Singh as Vice President - Human Resources and Corporate Affairs with effect from 6 November 2026.",
+    "doc_id": "106849918",
+    "opened": false
+   },
+   {
+    "id": "F155",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Kirloskar Industries Limited has informed the Exchange that based on the recommendation of the Nomination and Remuneration Committee, the Board of Directors, in its meeting held today, has appointed Mr. Amarjeet Singh as Vice President - Human Resources and Corporate Affairs with effect from 6 November 2026.",
+    "doc_id": "106849932",
+    "opened": false
+   },
+   {
+    "id": "F156",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Press release for the unaudited Standalone and Consolidated financial results for the quarter and half year ended 30 September 2026.\".",
+    "doc_id": "106850252",
+    "opened": true
+   },
+   {
+    "id": "F157",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106852713",
+    "opened": true
+   },
+   {
+    "id": "F158",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106852719",
+    "opened": true
+   },
+   {
+    "id": "F159",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Update of Material Subsidiary'.",
+    "doc_id": "106852727",
+    "opened": true
+   },
+   {
+    "id": "F160",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106866335",
+    "opened": true
+   },
+   {
+    "id": "F161",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Updates — 'Update of Kirloskar Ferrous Industries Limited (KFIL), a listed material subsidiary of the Company'.",
+    "doc_id": "106869280",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kirloskar Industries Limited (KIL) describes itself as an unregistered Core Investment Company. It holds stakes in Kirloskar Group companies, earns dividends (₹66.71 crore in FY 2025-26) and rents out property (₹16.00 crore). Its consolidated sales come almost entirely from its 45.93%-owned subsidiary Kirloskar Ferrous Industries Limited (KFIL). KFIL makes pig iron, grey iron castings, steel and seamless tubes for automotive, tractor, engine, bearing, power and oil-and-gas customers. On KFIL's stated FY 2025-26 net sales of ₹6,888.57 crore, the segments were tubes ₹2,130 crore (about 31%), pig iron ₹1,937 crore (about 28%), castings ₹1,876 crore (about 27%) and steel ₹605 crore (about 9%). A second, much smaller arm is Avante Spaces Limited, a wholly owned subsidiary developing commercial offices in Kothrud, Pune.",
+  "new": [
+   {
+    "name": "Avante Spaces commercial office development (Infinia / Avante Business Park Phase II)",
+    "kind": "business_line",
+    "what": "Through its wholly owned subsidiary Avante Spaces, KIL is moving into premium commercial real estate. Its first building, One Avante, was delivered in the previous year and houses Kirloskar Group companies. Avante earns service revenue there from amenities and facility management. The next building, Infinia, is a Grade A+ office tower of about 2 million sq. ft. built-up area (about 1.6 million sq. ft. leasable), aimed at multinationals, Global Capability Centres, banks and insurers, and technology firms. Management calls real estate 'our core focus area going forward', and KIL lent Avante a further ₹92.50 crore in the year.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "One Avante was delivered in FY 2024-25. Infinia is under construction through FY 2025-26, and Avante Business Park was launched to the market in Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "completion targeted during FY 27-28",
+     "market": "Indian real estate projected to expand from approximately USD 200 billion in 2021 to over USD 1 trillion by 2030; Pune gross office absorption of approximately 1.4 million sq. ft. in Q1 FY26"
+    },
+    "numbers_note": "Avante's profit (loss) before tax for FY 2025-26 was ₹(18.04) crore. KIL's loans to Avante outstanding were ₹353.15 crore at 31 March 2026. No rent, leasing or project-cost figure is given for Infinia.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give leasable area (about 1.6 million sq. ft.) and a completion target (FY 27-28). They give no rent, pre-leasing or revenue target to set against consolidated sales of ₹7,295 crore.",
+    "earnings_effect": "Investment phase and loss-making today: Avante posted a pre-tax loss of ₹18.04 crore in FY 2025-26, funded by loans from KIL.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Construction continues in line with planned timelines, with all statutory approvals in place and completion targeted during FY 27-28."
+     },
+     {
+      "doc": "R1",
+      "quote": "The real estate sector, our core focus area going forward, has performed remarkably in the last Financial Year."
+     },
+     {
+      "doc": "R1",
+      "quote": "The profit (loss) before tax for the year under review stood at H (18.04) crores."
+     }
+    ],
+    "watch": "No leasing commitments for Infinia are disclosed, and the business loses money and depends on loans from KIL until tenants are signed."
+   },
+   {
+    "name": "Rajpura foundry via merger of Oliver Engineering (and Adicca Energy Solutions) into KFIL",
+    "kind": "acquisition",
+    "what": "NCLT sanctioned the merger of Oliver Engineering Private Limited and Adicca Energy Solutions Private Limited into KFIL, effective 11 June 2026. This adds a castings foundry at Rajpura, Punjab, KFIL's first plant in north India. The annual report lists Rajpura capacity as Phase 1 28K MTPA and Phase II 60K MTPA. KIL restated its consolidated FY 2025-26 results after the merger.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Scheme effective 11 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No revenue or deal value is stated for Oliver or Adicca. Capacity is stated as Phase 1 28K MTPA and Phase II 60K MTPA.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "KFIL sold 152,568 MT of castings for ₹1,876 crore in FY26, about ₹1.23 lakh per tonne. At that realisation, Rajpura's 28K MTPA Phase 1, fully used, would be roughly ₹345 crore, about 4.7% of ₹7,295 crore sales. This assumes full use. Phase II at 60K MTPA could take it nearer 10%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Scheme became effective on 11 June 2026 upon filing a certified copy of the aforesaid Order together with a copy of the Scheme with the Registrar of Companies, Pune, on 11 June 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "With manufacturing operations strategically located across Koppal, Hiriyur, Solapur, Jejuri, Baramati and the recently integrated Oliver Engineering foundry at Rajpura, KFIL has established a geographically diversified and operationally integrated manufacturing network"
+     }
+    ],
+    "watch": "The documents give no figures for Rajpura's current output, utilisation or profitability, so its actual contribution is unproven."
+   },
+   {
+    "name": "Captive iron ore mines (Bharath mine and Jambunatha bid)",
+    "kind": "capacity",
+    "what": "KFIL began dispatches from its captive Bharath iron ore mine in FY 2024-25. It has also been declared preferred bidder for the Jambunatha Iron Ore Mine in Karnataka and is seeking environmental and forest clearances. The aim is raw material security and lower cost, not new sales.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Bharath dispatches began in FY 2024-25. The Jambunatha preferred-bidder status is reported in the FY 2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The chairman's letter mentions an 'ongoing ₹900 crores expansion plan' alongside the Bharath mine, but does not say how much of it relates to mining.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ore is for captive use, so it lowers costs rather than adding sales. No output or cost-saving figures are given.",
+    "earnings_effect": "Management says it will 'reduce costs' and enhance raw material security; no quantification.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "KFIL has been declared as a preferred Bidder for the Jambunatha Iron Ore Mine and is in the process of obtaining necessary regulatory clearances from the environmental and the forest authorities."
+     },
+     {
+      "doc": "R1",
+      "quote": "The activation of the Bharath iron ore mine and the ongoing H900 crores expansion plan are strategic steps that will enhance raw material security, reduce costs, and fortify its competitive advantage for the future."
+     }
+    ],
+    "watch": "Jambunatha still needs environmental and forest clearances, and no cost savings have been quantified."
+   },
+   {
+    "name": "Export markets for pig iron and steel",
+    "kind": "geography",
+    "what": "KFIL is starting to sell abroad. It made its maiden export of steel bars, 300 MT to a North American customer in Costa Rica. It also won an order from a London-based buyer for about 30,000 MT of basic-grade pig iron, to be shipped by 15 August 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY 2025-26 (steel); June 2026 (pig iron order)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The contract value of the pig iron order is cut off in the filing. Volume is 30,000 MT (+/- 5%).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "30,000 MT is about 6% of KFIL's 510,080 MT annual pig iron sales. At the stated ₹38,000/MT realisation it would be roughly ₹114 crore, about 1.6% of ₹7,295 crore sales. The steel export was only 300 MT.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In steel and tubes business, KFIL made its maiden export of 300 MT steel bars to a North American customer at Costa Rica for a very critical application."
+     },
+     {
+      "doc": "F092",
+      "quote": "Supply of 30,000 (+/- 5%) MT of basic grade Pig Iron on FOB basis against the Letter of Credit payable at sight."
+     }
+    ],
+    "watch": "These are one-off orders so far; there is no evidence yet of recurring export volumes."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-18",
+    "what": "Export order for about 30,000 MT of basic-grade pig iron on FOB basis, shipment by 15 August 2026",
+    "customer": "A buyer with an office in London, UK",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F092",
+    "quote": "Supply of 30,000 (+/- 5%) MT of basic grade Pig Iron on FOB basis against the Letter of Credit payable at sight."
+   },
+   {
+    "date": null,
+    "what": "Single-source supplier nominations for new engine platforms in castings",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "Strategic customer development initiatives, including production expansion plans, transition to in-house engine manufacturing, single source supplier nominations for new engine platforms and ramp up of key production programmes are expected to support future growth"
+   },
+   {
+    "date": null,
+    "what": "Long-term slag sales contracts with cement companies",
+    "customer": "Cement companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "In parallel, finalised long-term slag sales contracts with cement companies, strengthening strategic market position and providing a stable foundation for future business growth."
+   },
+   {
+    "date": null,
+    "what": "Maiden export of 300 MT steel bars",
+    "customer": "A North American customer in Costa Rica",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "In steel and tubes business, KFIL made its maiden export of 300 MT steel bars to a North American customer at Costa Rica for a very critical application."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-11",
+    "kind": "acquisition",
+    "with": "Oliver Engineering Private Limited and Adicca Energy Solutions Private Limited",
+    "what": "Merger by absorption into KFIL, sanctioned by NCLT on 2 June 2026",
+    "opens": "A castings foundry at Rajpura, Punjab (Phase 1 28K MTPA, Phase II 60K MTPA)",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Scheme became effective on 11 June 2026 upon filing a certified copy of the aforesaid Order together with a copy of the Scheme with the Registrar of Companies, Pune, on 11 June 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong demand for castings from tractor, commercial vehicle, passenger vehicle and engine makers",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "During the year under review, the casting division witnessed strong demand across tractor, commercial vehicle, passenger vehicle and engine segments."
+   },
+   {
+    "condition": "Lower pig iron realisations and margin pressure",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The reduction in the sale value is basically on account of drop in sales realisation of pig iron by 6% from around H 40,600 per MT in the previous year to around H 38,000 per MT this year due to margin pressure in the pig iron business."
+   },
+   {
+    "condition": "Rising coking coal, bunker and logistics costs in the second half",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Coal prices remained stable during the first half of the financial year; however, the second half witnessed an upward trend due to an increase in international coking coal prices, bunker charges, and logistics costs."
+   },
+   {
+    "condition": "Steel pricing pressure from larger blast furnace–basic oxygen furnace mills",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While market pricing remained under pressure due to competition from blast furnace – basic oxygen furnace route steel mills and lower raw material costs"
+   },
+   {
+    "condition": "Rising office demand in Pune, led by Global Capability Centres",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Pune continued to strengthen its position as one of India's fastest-growing commercial office markets, recording a gross absorption of approximately 1.4 million sq. ft."
+   }
+  ],
+  "summary": "KIL is a holding company whose consolidated sales of ₹7,295 crore come almost entirely from KFIL's pig iron, castings, steel and tubes. Sales grew 16.4% in the September 2026 quarter, but KFIL's EBITDA rose only 4%, so margins are under pressure. The newest piece is Avante Spaces' office business: One Avante is operating, and the roughly 2 million sq. ft. Infinia tower is due in FY 27-28. Avante is still in its investment phase, with a pre-tax loss of ₹18.04 crore and ₹353.15 crore of loans from KIL. The documents give no rent or leasing figures, so its eventual size against sales cannot be judged. In the core business, the merger of Oliver Engineering adds a Rajpura foundry. At full use of its 28K MTPA first phase and FY26 casting prices, it could be worth around 5% of sales, but no actual output is disclosed. First export orders for pig iron and steel, and the Jambunatha mine bid, extend the existing business rather than create a new one; the mine still awaits clearances. No call transcripts were provided, so nothing here reflects later management commentary.",
+  "nothing_new_because": null
+ }
+}

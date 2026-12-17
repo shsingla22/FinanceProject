@@ -1,0 +1,451 @@
+{
+ "symbol": "LUMINO",
+ "stamp": "1aa15710749672665127dde4b8e49273",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:37",
+ "usage": {
+  "input": 38184,
+  "output": 12848,
+  "seconds": 104
+ },
+ "cost_usd": 0.40969600000000006,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2403.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 661.0,
+   "sales_growth_latest_quarter": 0.2986247544204321,
+   "opm_pct": 13.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 992
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855163",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-17",
+    "title": "Investor presentation",
+    "doc_id": "106863884",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106774720",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Outcome of Board Meeting — Lumino Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106786681",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Press Release — a press release dated September 21, 2026, titled \"Press Release on Financial Results for quarter ended June 30, 2026\".",
+    "doc_id": "106786694",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"Press Release for new orders worth Rs. 496 Cr.\".",
+    "doc_id": "106814131",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Intimation regarding change in Corporate Identification Number and Listing Status of the Company'.",
+    "doc_id": "106836150",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Lumino Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845472",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release for the quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106845583",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "Rescission/termination(s) — Dissolution of Joint Venture Agreement.",
+    "doc_id": "106869750",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Lumino Industries works in India's power transmission and distribution chain through two segments. Manufacturing makes aluminium conductors (conventional, AL-59 and HTLS), low-voltage power cables and 'Lumicon' electrical wires at two plants in Howrah with 40,000 MT of capacity. Its customers are utilities, EPC contractors, export buyers and the company's own projects. EPC builds substations, distribution networks and HTLS re-conductoring projects. In H1 FY27, manufacturing was ₹831 crore (70%) and EPC ₹352 crore (30%) of ₹1,183 crore revenue. Within manufacturing, about 65% came from conductors and 35% from cables, and management says manufacturing will always be at least 70% of revenue.",
+  "new": [
+   {
+    "name": "Ranihati plant and entry into medium/high-voltage (HT) power cables",
+    "kind": "capacity",
+    "what": "A greenfield plant at Ranihati, Howrah, will add 35,000 MT in three phases: 10,000 MT in Q4 FY27, 10,000 MT in Q3 FY28 and 15,000 MT in Q1 FY29. That takes total capacity from 40,000 MT to 75,000 MT. The plant is meant mainly for cables, and for the first time lets Lumino make medium- and high-voltage cables from 3.3 kV up to 66 kV, where until now it has made only low-voltage cables up to 1.1 kV. Before production has started, the company already holds about ₹50-55 crore of 11 kV and 33 kV cable orders from customers including H.G. Infra, Hartek Power, BHEL and BPCL.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Land was acquired in 2025. On the 5 November 2026 call, management said commercial production would start around December 2026 or the first week of January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 55,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "next financial year we should be able to use at least 70%, 75% of the 10,000 metric tons of new capacity; at 75,000 MT, use capacity to the extent of 80%, 85%, with 20,000-25,000 MT in cables",
+     "market": "Power cables are put at 43-45% of an Indian wires & cables market of about ₹1,618 billion (FY26E), and the market is projected at ₹2,980-3,120 billion by FY31 (CRISIL, as cited)"
+    },
+    "numbers_note": "The HT cable order book is stated as 'INR50 crores, INR55 crores'; the upper figure is shown. Planned capex is Rs. 200 Cr on one slide and Rs 180 Cr on another. Start dates also differ: one slide says 'Operations to commence in phases from H2 FY28', while the call and another slide say Q4 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At 75,000 MT and 80-85% use, management plans 56,000-60,000 MT of output, of which 20,000-25,000 MT is cables, against total current capacity of 40,000 MT. Ranihati adds 35,000 MT, nearly doubling capacity. Since it is dedicated to cables, including HT, it could plausibly carry 10-25% of sales by FY29. No revenue figure is stated, so this is a capacity-based judgement.",
+    "earnings_effect": "Management says HT cables earn 1-2% higher EBITDA than normal cables. It also says there will be no substantial margin gain this financial year, and that as a new entrant facing price competition the benefits should show only after about 12 months. Blended manufacturing EBITDA is guided at 12% to 13.5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "From December or January next calendar year, we will start manufacturing cable of medium voltage, which is right from 3.3 kV to 33 kV."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, you can expect that our EBITDA would also go up by 1%, 2% on HT cables."
+     },
+     {
+      "doc": "P1",
+      "quote": "Additional capacity of 35,000 MT with planned capex of Rs. 200 Cr"
+     }
+    ],
+    "watch": "Lumino is a new entrant in MV/HT cables and management itself expects price competition and slow penetration, so filling the new capacity on time and at a good margin is unproven."
+   },
+   {
+    "name": "HTLS conductors (with CTC Global licence)",
+    "kind": "product",
+    "what": "High-temperature low-sag (HTLS) conductors can carry much more current on existing transmission lines. Lumino says it is one of the few Indian companies qualified to supply them. It has signed a conductor manufacturing licence and core supply agreements with US-based CTC Global, and also does HTLS re-conductoring as EPC work. HTLS revenue was ₹50 crore in H1 FY27, and management puts next year's HTLS market at ₹5,000 crore, of which it aims to win 10-15% as orders.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The milestone slide lists the CTC Global licence and core supply agreements under 2026. HTLS volumes rose in H1 FY27 compared with H1 FY26.",
+    "numbers": {
+     "revenue_cr": 50,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 4.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect that 10% to 15% of the TAM is what we would be able to convert as our orders",
+     "market": "HTLS TAM for next financial year, we are looking at INR5,000 crores"
+    },
+    "numbers_note": "The share of sales is ₹50 crore divided by H1 FY27 revenue of ₹1,183 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Winning 10-15% of a ₹5,000 crore market would mean ₹500-750 crore of orders a year. That is about 21-31% of trailing sales of ₹2,403 crore, and a smaller share once total sales grow. Today HTLS is about 4% of sales (₹50 crore in H1).",
+    "earnings_effect": "Management calls HTLS a value-added, better-margin product, but gives no separate HTLS margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For the HTLS segment, we did HTLS revenue of INR50 crores in H1."
+     },
+     {
+      "doc": "T1",
+      "quote": "HTLS TAM for next financial year, we are looking at INR5,000 crores."
+     },
+     {
+      "doc": "P1",
+      "quote": "Purchase agreement with US-based CTC Global for ACCC Core used in manufacturing HTLS conductors in India"
+     }
+    ],
+    "watch": "The order-conversion target is unproven, and HTLS depends on core material supplied by CTC Global."
+   },
+   {
+    "name": "AL-59 high-performance conductors becoming the core conductor",
+    "kind": "product",
+    "what": "AL-59 is a high-conductivity alloy conductor. Lumino received Grade A approval from Power Grid Corporation of India for it in 2025, and the company says AL-59 is replacing conventional conductors in transmission (TBCB) tenders. It takes about 1.5 times the plant capacity of a conventional conductor, so tonnage fell in H1 FY27 (13,781 MT against about 15,800 MT) while value rose. Management plans about 25,000 MT of AL-59 a year at full 75,000 MT capacity.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Grade A MQP approval from PGCIL for AL-59 supply was received in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "approximately 25,000 metric tons in AL-59 out of 56,000-60,000 MT of annual output at 75,000 MT capacity",
+     "market": "Conductor market put at ~Rs. 400-460 billion by FY31 (CRISIL, as cited)"
+    },
+    "numbers_note": "No AL-59 revenue figure is given; the targets are in tonnes.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "25,000 MT is about 42-45% of the planned 56,000-60,000 MT output. Conductors are already about 65% of manufacturing revenue, which is 70% of total. Much of this AL-59 volume replaces conventional conductors rather than adding new business.",
+    "earnings_effect": "Management says the margin is 'mostly the same', only a little better than conventional conductors, and that blended EBITDA should stay in the 12% to 13.5% band.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Because right now the demand from the TBCB is mostly for AL-59, the conventional conductor demand is gradually reducing, is phasing out."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the EBITDA margin is mostly the same when it comes to -- a little bit better in AL-59 compared to conventional conductor."
+     },
+     {
+      "doc": "P1",
+      "quote": "Received grade A in the MQP approval from the Power Grid Corporation of India Limited for the supply of AL 59 and ACSR conductors"
+     }
+    ],
+    "watch": "Because AL-59 uses more plant capacity without a matching price premium, it can lower tonnage without lifting profit."
+   },
+   {
+    "name": "Eligibility for 765 kV substation tenders",
+    "kind": "customer_class",
+    "what": "Lumino's EPC arm builds 220 kV and 400 kV substations. Management says that once six substations (five 220 kV and one 400 kV) are handed over by March 2027, it will qualify to bid for tenders up to 765 kV. That would open a higher tier of transmission substation work.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "These substations come from orders received last year and are due for completion by March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "next financial year, the company should be qualified to bid in tenders up to 765 kV",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is given for 765 kV work. Management also says EPC will be held to about 30% of revenue.",
+    "earnings_effect": "Not stated specifically. EPC EBITDA is guided at 13% to 14%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, once we hand over these substations within March '27, we would become eligible to bid in tenders up to 765 kV."
+     }
+    ],
+    "watch": "Eligibility depends on finishing six substations on time, and management's cap on EPC limits how much this can add."
+   },
+   {
+    "name": "Exports to the US and Europe (UL certification) and international EPC",
+    "kind": "geography",
+    "what": "Lumino obtained UL certification to support cable exports to the US and Europe and completed its first cable export shipment to the United States in FY26. It says it exports to 17 countries. It has also executed its first international EPC power distribution project, in Rwanda.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The first US cable shipment was in FY26. Exports reached 17 countries as of September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Conductor exports projected at Rs. 50-60 billion by FY31 (CRISIL, as cited)"
+    },
+    "numbers_note": "The only export figure given is a highest-ever export turnover of Rs. 67 Cr, reported in the milestone timeline. No current export revenue is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There is no current export revenue, target or order figure to size it by. The past ₹67 crore export turnover would be about 2.8% of trailing sales of ₹2,403 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have recently obtained UL certification to support exports to the markets including US and Europe."
+     },
+     {
+      "doc": "P1",
+      "quote": "Completed the first export shipment of cables to the United States in FY26"
+     },
+     {
+      "doc": "P1",
+      "quote": "Successfully executed 1st international EPC power distribution project in Rwanda"
+     }
+    ],
+    "watch": "The US and Europe business is only at first-shipment stage, and no export growth figures are given."
+   },
+   {
+    "name": "Underground cabling EPC orders",
+    "kind": "order",
+    "what": "Since listing, Lumino has won a ₹157 crore EPC order for underground cabling. Management also mentioned an order of about ₹75 crore from Gujarat's DGVCL for EPC and supply of underground cables, roughly 60% of it HT cable. This ties the EPC arm to the new HT cable plant.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The orders were won between September and November 2026. An earlier underground cable job at Patan appears among recent projects.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 157,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not make clear whether the ₹75 crore DGVCL order is separate from the ₹157 crore EPC order.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹157 crore, plus possibly ₹75 crore, would be executed over EPC timelines that management puts at about 3 years. That gives roughly ₹50-80 crore a year, or 2-3% of ₹2,403 crore trailing sales.",
+    "earnings_effect": "Not stated specifically. EPC EBITDA is guided at 13% to 14%.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "EPC Order of ₹ 157 Cr for Underground Cabling"
+     },
+     {
+      "doc": "T1",
+      "quote": "And also we've received an order a few days back from Gujarat Electricity Board, DGVCL, which is an underground cabling order."
+     }
+    ],
+    "watch": "These are EPC jobs with milestone-linked billing and retention money, which can stretch working capital."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-12",
+    "what": "Manufacturing orders for conductors and cables secured since listing",
+    "customer": null,
+    "value_cr": 339,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Manufacturing Orders of ₹ 339 Cr for Conductors and Cables"
+   },
+   {
+    "date": "2026-10-12",
+    "what": "EPC order for underground cabling",
+    "customer": null,
+    "value_cr": 157,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "EPC Order of ₹ 157 Cr for Underground Cabling"
+   },
+   {
+    "date": null,
+    "what": "Orders secured in October 2026 (₹229 crore manufacturing, ₹157 crore EPC); these likely overlap with the orders in F004",
+    "customer": null,
+    "value_cr": 386,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Additionally, we secured orders worth INR386 crores in October,"
+   },
+   {
+    "date": null,
+    "what": "Underground cabling EPC and supply order, about 60% HT cable",
+    "customer": "DGVCL (Gujarat)",
+    "value_cr": 75,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So that is about a INR75 crores order"
+   },
+   {
+    "date": null,
+    "what": "11 kV and 33 kV (HT) cable orders ahead of the new plant starting",
+    "customer": "H.G. Infra, Hartek Power, BHEL, BPCL",
+    "value_cr": 50,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So in that, we have already received orders worth INR50-odd crores of 11 kV and 33 kV, and these are different clients like [H.G. Infra 00:37:07], Hartek Power, BHEL and BPCL."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3093,
+   "as_of": "October 2026 (₹2,885 crore at 30 September 2026: ₹922 crore manufacturing, ₹1,963 crore EPC)",
+   "doc": "T1",
+   "quote": "comprising of INR229 crores for manufacturing segment and INR157 crores for EPC segment, taking the order book total to INR3,093 crores as of October."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "CTC Global Corporation (US)",
+    "what": "A conductor manufacturing licence and core supply agreements, including the purchase of ACCC core used in HTLS conductors.",
+    "opens": "The ability to make advanced ACCC-type HTLS conductors in India.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Signed conductor manufacturing licence and core supply agreements with CTC Global Corporation"
+   },
+   {
+    "date": "2026-11-24",
+    "kind": "joint_venture",
+    "with": "not stated",
+    "what": "A joint venture agreement was dissolved. The filing gives no counterparty or details.",
+    "opens": "Nothing; this is a termination. The joint venture's share of profit in the results is shown as about zero.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "Dissolution of Joint Venture Agreement"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Utilities are shifting to HTLS conductors to raise power transfer on existing lines where new corridors are hard to build.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We also see opportunities for specialized products, particularly STLs conductor, as utilities seek to increase power transfer capacity across existing networks."
+   },
+   {
+    "condition": "Large planned investment in transmission and distribution, together with data-centre expansion, is expected to lift demand for conductors and cables.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Investments of Rs. 4–5 lakh Cr each in transmission and distribution over FY27 – FY31, alongside data center expansion,"
+   },
+   {
+    "condition": "Green Energy Corridor Phase III will fund renewable evacuation lines.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Green Energy Corridor Phase III has an approved outlay of Rs. 1.86 lakh Crs, including 50 GWh of battery storage, to integrate up to 135 GW of renewable energy by FY33"
+   },
+   {
+    "condition": "AL-59 is replacing conventional conductors, but its premium does not fully cover the extra plant capacity it uses.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So that is why we see that there is a premium, but it's not substantial enough to cover that."
+   },
+   {
+    "condition": "Labour shortages in transmission-line EPC, which Lumino says it largely avoids because it does not build transmission lines.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Mostly it is in the transmission line where the labor shortage is happening, and we are not doing transmission line projects."
+   }
+  ],
+  "summary": "The most significant new development is the Ranihati plant. It adds 35,000 MT to the existing 40,000 MT in phases from Q4 FY27, at a planned capex of ₹180-200 crore, and takes Lumino into medium- and high-voltage cables up to 66 kV for the first time, with about ₹50-55 crore of orders before production starts. HTLS conductors, backed by a licence and core supply deal with CTC Global, brought in ₹50 crore in H1 FY27 (about 4% of sales). Management puts the HTLS market at ₹5,000 crore next year and aims to win 10-15% of it, which would be orders equal to roughly a fifth to a third of current yearly sales of ₹2,403 crore. AL-59 conductors are taking over from conventional conductors, but at roughly the same margin, so this is more a change in mix than new earnings. Smaller new threads are underground cabling EPC orders, eligibility for 765 kV substation tenders after March 2027, and early US/Europe cable exports. On earnings, management guides blended EBITDA at 12-13.5% for manufacturing and 13-14% for EPC; HT cables earn 1-2% more, but only after about a year of price competition. A drop of ₹20-25 crore a year in finance cost after the IPO-funded debt repayment should help profit. What is unproven is whether a newcomer can fill the HT cable capacity at good margins, whether the HTLS order target is met, and the plant's timing, since one slide says operations start in H2 FY28 while the call says around January 2027.",
+  "nothing_new_because": null
+ }
+}

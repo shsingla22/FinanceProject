@@ -201,15 +201,15 @@ From the documents:
 - *call of 13 Nov 2026* — “Out of that, we have awarded 73 projects. PPA has been signed only for 9,000 MW.”
 - *call of 13 Nov 2026* — “But connectivity issues are there which all the solar projects are facing.”
 
-**Across the industry** (Power Generation): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Power Generation): of the 19 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 10 Jun 2026 | ownership: stake change no control change | The Government of India, NHPC's promoter, sold 6.01% of the capital in June 2026. Its holding fell from 67.4% to 61.39%. It remains the promoter and majority owner. No new promoter arrived. | not counted |
+| 10 Jun 2026 | ownership: stake change no control change | The Government of India, through the President of India and the Ministry of Power, sold about 6.01% of NHPC. Its holding fell from 67.4% to 61.39%. The Government remains the promoter and majority owner, so control did not change. | not counted |
 
 ## A newer company
 

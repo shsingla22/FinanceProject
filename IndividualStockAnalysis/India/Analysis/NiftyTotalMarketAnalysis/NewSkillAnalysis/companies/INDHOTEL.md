@@ -213,11 +213,11 @@ From the documents:
 - *call of 28 Oct 2026* — “Yes. See, you're right, the wedding calendar for next year is actually more of 95 wedding nights as opposed to normal 65-odd 60, 65 wedding nights.”
 - *call of 28 Oct 2026* — “There was code of wages which got implemented. All of that is sort of has been absorbed in the numbers.”
 
-**Across the industry** (Hotels & Resorts): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+**Across the industry** (Hotels & Resorts): of the 16 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

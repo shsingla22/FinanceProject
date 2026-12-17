@@ -187,11 +187,11 @@ From the documents:
 - *call of 14 May 2026* — “scale, I think Rs. 12,000 crores plus would be an amount that we'll be disbursing on the ECLGS.”
 - *call of 4 Nov 2026* — “there would be impact if there is a commission rationalization happening”
 
-**Across the industry** (Public Sector Bank): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Public Sector Bank): of the 11 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

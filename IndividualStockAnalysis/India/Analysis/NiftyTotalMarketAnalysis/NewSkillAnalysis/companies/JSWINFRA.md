@@ -217,11 +217,11 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 22 Jun 2026 | ownership: stake change no control change | In June 2026 the company ran a qualified institutions placement combining a fresh issue with an offer for sale by the promoter, Sajjan Jindal Family Trust, to meet the minimum public shareholding requirement. Promoter-group holding fell from 83.62% to 73.93%. Control is unchanged. | not counted |
+| 22 Jun 2026 | ownership: stake change no control change | JSW Infrastructure ran a qualified institutions placement to meet the minimum public shareholding rule. It combined a fresh issue of shares with an offer for sale by the Sajjan Jindal Family Trust. Promoter holding fell from 83.62% to 73.93%. The JSW Group promoters still control the company. | not counted |
 
 From the filings: “Qualified institutions placement of equity shares of face value of ₹ 2 each (the “Equity Shares”) by JSW Infrastructure Limited (the “Company”) and an offer for sale of Equity Shares by Sajjan Jindal Family Trust, as the promoter selling shareholder (the “Promoter Selling Shareholder”)”
 

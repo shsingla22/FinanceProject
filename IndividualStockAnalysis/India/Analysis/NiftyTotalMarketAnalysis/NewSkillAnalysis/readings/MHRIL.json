@@ -1,0 +1,655 @@
+{
+ "symbol": "MHRIL",
+ "stamp": "f674dcfa258161983c6b8ca0c8a0246e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:26:49",
+ "usage": {
+  "input": 106029,
+  "output": 8987,
+  "seconds": 76
+ },
+ "cost_usd": 0.603856,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3090.0,
+   "sales_prev_ttm_cr": 2875.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 784.0,
+   "sales_growth_latest_quarter": 0.0934449093444909,
+   "opm_pct": 20.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 915
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106829786",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713419",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606258",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517368",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106456836",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-21",
+    "title": "Investor presentation",
+    "doc_id": "106823248",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106706408",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Adoption of new line(s) of business — approval by the Board of Directors for entering into new line of business i.e. Leisure Hospitality Business which shall be carried out through a wholly owned subsidiary of the Company.",
+    "doc_id": "106450492",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Mahindra Holidays Sets Bold Vision for Leisure Hospitality\".",
+    "doc_id": "106450493",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106476897",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106479707",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 - ESG Rating",
+    "doc_id": "106501049",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Mahindra Holidays & Resorts India Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106511119",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Unaudited standalone and consolidated Financial Results of the Company for the third quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106511134",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information- Intimation under Regulation 8(2) of SEBI (Prohibition of InsiderTrading) Regulations, 2015'.",
+    "doc_id": "106511155",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Club Mahindra expands portfolio by launching second resort in Jim Corbett.\".",
+    "doc_id": "106539938",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Press Release — a press release dated March 04, 2026, titled \"Club Mahindra Adds 110 Keys in Maharashtra with Strategic Beachside Resort Signing in Dapoli near Murud Beach\".",
+    "doc_id": "106549377",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Press Release — a press release dated March 20, 2026, titled \"Club Mahindra Adds 159 Keys with New Resorts in Amba Ghat andBandhavgarh\".",
+    "doc_id": "106562104",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting - Audited Standalone and Consolidated Financial Results of the Company for the fourth quarter and financial year ended 31st March 2026",
+    "doc_id": "106601067",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Acquisition — Acquisition of 100% stake in Aditatva Estates Private Limited",
+    "doc_id": "106601071",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Press Release — Press Release - Audited standalone and consolidated Financial Results for the fourth quarter and financial year ended 31st March 2026",
+    "doc_id": "106601074",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Intimation under Regulation 30 of SEBI Listing Regulations Outcome of Board Meeting - Change in Key Managerial Personnel (Chief Financial Officer)",
+    "doc_id": "106609000",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation — Resignation of Mr. Vimal Agarwal as Chief Financial Officer of the company w.e.f. 30th June 2026.",
+    "doc_id": "106609001",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Appointment — Appointment of Rajiv Vimal as Chief Financial Officer of the company w.e.f. 1st July 2026.",
+    "doc_id": "106609002",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106609100",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Acquisition — Update on Acquisition",
+    "doc_id": "106664373",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — Business Responsibility and Sustainability Report ( BRSR ) of the Company for the financial year 2025-2026.",
+    "doc_id": "106677412",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "General Updates — Letter sent to the Members of the Company providing a web-link and QR Code to access Notice of the 30th Annual General Meeting and Integrated Annual Report for FY2025-2026",
+    "doc_id": "106678552",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Internal Auditor of the Company Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106681998",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — Cessation of Internal Auditor of the Company Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106682012",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Contact Details of Key Managerial Personnel Under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106682024",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Mahindra Holidays & Resorts India Limited has submitted to the Exchange, the financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106706391",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — Appointment of Internal Auditor of The Company with effect from 22nd July 2026'. Detailed disclosure in this regard is attached. Kindly take the same on record and acknowledge receipt.",
+    "doc_id": "106706397",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026 regarding Unaudited standalone and consolidated Financial Results of the Company for the first quarter ended 30th June 2026",
+    "doc_id": "106706401",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — ESG Rating received from ESG Risk Assessments & Insights Limited. Detailed disclosure is attached.",
+    "doc_id": "106713687",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — ESG Rating received from Crisil ESG Ratings & Analytics Limited. Detailed disclosure is attached.",
+    "doc_id": "106718984",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106757210",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106766000",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106804623",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation — Resignation of Mr. Rohit Malik as Chief - Strategic Initiatives of the company w.e.f. October 31, 2026.",
+    "doc_id": "106819155",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106819237",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Outcome of Board Meeting — Mahindra Holidays & Resorts India Limited has submitted to the Exchange, the financial results for the second quarter and half year ended September 30, 2026.",
+    "doc_id": "106823243",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release — a press release dated 21 October 2026 with regard to unaudited standalone and consolidated financial results for the second quarter and half year ended 30 September 2026",
+    "doc_id": "106823246",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Press Release (Revised) — revised Press Release - Unaudited standalone and consolidated Financial Results of the Company for the second quarter ended 30th September 2026 Correction in Standalone EBIDTA figures",
+    "doc_id": "106823759",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation — Resignation of Mr. Manish Goel as Chief Projects Officer of the company w.e.f. November 02, 2026.",
+    "doc_id": "106840314",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106840332",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106847268",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Change In Address Of The Corporate Office Of The Registrar To An Issue And Share Transfer Agent'.",
+    "doc_id": "106847334",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106857720",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106882601",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Mahindra Holidays & Resorts sells long-duration vacation-ownership memberships under the Club Mahindra brand (being renamed Club M) to Indian families. It earns membership income, annual subscription fees and interest, plus resort income from rooms, food and beverage, spa and experiences, for members and, increasingly, for non-member guests. It had about 3.03 lakh members and 5,762 keys across 106 resorts at September 2026. Its Finnish subsidiary, Holiday Club Resorts (HCR), runs timeshare and spa hotels and reported €36.5 million revenue in Q2 FY27. In Q2 FY27 the standalone business's total income was ₹395.3 crore, against consolidated total income of ₹819.7 crore. Within the standalone figure, vacation-ownership income was ₹265.8 crore (about two-thirds) and resort income was ₹88.5 crore.",
+  "new": [
+   {
+    "name": "Mahindra Signature Resorts (luxury leisure hospitality)",
+    "kind": "business_line",
+    "what": "This is a new luxury leisure hotel brand, run through a wholly owned subsidiary as a conventional hospitality business rather than a membership business. The board approved it in November 2025. The first resort, at Theog in Himachal Pradesh, has its civil structure almost complete, but design rework has pushed its opening to Q3 or Q4 of FY28. A second resort is in design and a third is at an early stage. It matters because it takes the company into the large regular-hotel leisure market, where management says it has almost no share today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 19 November 2025; Theog was already under construction then.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2,000 keys by FY30 in this brand, at a targeted ARR of about INR20,000 and normal leisure occupancy of 55% to 60%",
+     "market": "Management says vacation ownership is only 8% of the leisure market and regular hospitality is 92%, where the company has 'almost 0 market share'. It cites a '4 billion branded leisure market by F '30'."
+    },
+    "numbers_note": "The targeted ARR rose from INR12,000–15,000 (November 2025 call) to about INR20,000 (October 2026 call). Theog is now 3 to 4 quarters behind plan, with a cost overrun of 5% to 10%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The only sizing figures are the 2,000-key FY30 target, about ₹20,000 ARR and 55–60% occupancy. With the first resort not due until Q3/Q4 FY28 and construction taking 2.5 to 3 years, the documents give no basis for keys in operation about three years out.",
+    "earnings_effect": "Investment phase. Management says new resorts are not profitable initially, and branding and consultancy for the Signature design cost about ₹2 crore in Q1 FY27. Management contracts are expected to be capital-light later.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "In this brand, we plan to add another 2,000 keys."
+     },
+     {
+      "doc": "T2",
+      "quote": "As of now, I think this will be probably in the second half of F '28, somewhere in probably the fourth quarter is what we are targeting."
+     },
+     {
+      "doc": "T1",
+      "quote": "And to look at that, I think from a targeted ARR, we are looking at about INR20,000 ARR."
+     }
+    ],
+    "watch": "The first resort has already slipped by about a year, and the brand is untested against established luxury operators."
+   },
+   {
+    "name": "Keystone membership product",
+    "kind": "product",
+    "what": "Keystone is a complete overhaul of the core membership. It cut the number of plans from 23 to 12 and the seasons from 4 to 3, and it adds included breakfast, a concierge service, fewer booking rules and a buyback option. Existing members can move to it through paid upgrades. Since launch, average unit realization and upgrade sales have risen sharply, while new member numbers have stayed roughly flat.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched 17 December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹141 crore in Q2 FY27 is sales value including upgrades (₹83 crore of upgrades), not revenue. It was ₹154 crore in Q1 FY27 (+22%). The company says sales value is amortized over the life of the membership. Standalone 'Income from VO' was ₹127.6 crore in Q2 FY27, down 1%. AUR including upgrades was ₹13.4 lakh (+43%).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Keystone replaces the existing membership product rather than adding a new revenue line, and its sales value of about ₹141–154 crore a quarter is recognized over memberships of up to 10 years or more. The documents give no figure for how much reported revenue it will produce in three years.",
+    "earnings_effect": "Management says cost of acquisition as a percentage has come down. Included breakfast may reduce net resort income in later years, which management expects to offset through the mix. Management denies the buyback creates a material liability.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We launched our plan called Keystone in December, which is on December 17th."
+     },
+     {
+      "doc": "T1",
+      "quote": "the total sales value, including upgrades, grew 6% year-on-year to INR141 crores, while the upgrade value grew at 26% to INR83 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "Sales value is about INR160 crores, which as you know, this doesn't come directly into the P&L. This is amortized over the life of the membership."
+     }
+    ],
+    "watch": "Growth in sales value slowed from 22% in Q1 to 6% in Q2, and upgrades so far reach only a small fraction of the 3 lakh members."
+   },
+   {
+    "name": "Non-member (market-linked) stays, corporate and MICE",
+    "kind": "customer_class",
+    "what": "The company now sells spare rooms to non-member guests through online travel agents, intermediaries, corporates, weddings and MICE (meetings and events), and is building its own website channel. This shifts it from a members-only model towards a hotel-like one as its keys grow faster than its member base. Management says this business grew 40% last year and 30% in Q1 FY27, and that realizations rose about 10%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older, but only being pushed actively in the last two years",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management says it remains a growth area and is 'going to be potentially a big growth area in the future as we add more resorts'",
+     "market": null
+    },
+    "numbers_note": "The 30% growth is for Q1 FY27. Total resort revenue, which includes members, was ₹96 crore in Q2 FY27 (+15%). The non-member share is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls it 'a very small fraction' of the business and gives no revenue figure. Its growth depends on keys rising toward 10,000 while membership stays flattish.",
+    "earnings_effect": "Not stated directly. Management says non-member rates are 'very, very comparable' to member rates and that the non-member business was invested in ahead of time.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we are seeing strong strength in the nonmember business, which grew about 30% even in this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "this is something which is a growth area, but it is still a very small fraction of whatever we do today."
+     }
+    ],
+    "watch": "No revenue figure is disclosed, and it competes with members for the best dates."
+   },
+   {
+    "name": "Network expansion toward 10,000 keys",
+    "kind": "capacity",
+    "what": "The company plans about 1,000 gross keys in the six months after September 2026. It has 8 ongoing greenfield and brownfield projects, including the roughly 160-key Ganpatipule resort, and targets 10,000 keys by FY30, against 5,762 today. It is also exiting low-rated partner resorts (about 650 keys this year) and renovating 442 keys. Management describes this as the base for future resort revenue growth.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Strategy set out in November 2025; about 900 keys were added in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 312,
+     "target": "10,000 keys by FY30, with 85% visibility; about 1,000 gross keys in the next 6 months",
+     "market": null
+    },
+    "numbers_note": "₹312 crore is H1 FY27 capex. Management expects to spend 'almost an equal amount' in H2. About 70% of capital goes to new resorts and 30% to existing ones.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These are more resorts of the same kind, adding to existing resort and membership income. The documents give no revenue per key or revenue target for the added keys.",
+    "earnings_effect": "Near-term drag. Management attributed about 20% of the Q1 profit decline to new resorts and about 30% to keys shut for renovation, and expects treasury income to fall as cash is spent on capex.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Beyond the near-term additions, our objective to reach 10,000 keys by F'30 is very much on track."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the third leg of investments is usually new properties don't make money immediately."
+     }
+    ],
+    "watch": "Project costs have risen and openings have been delayed, and the net key count fell by 103 in Q2."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-15",
+    "kind": "acquisition",
+    "with": "Aditatva Estates Private Limited",
+    "what": "Acquired 100% of a company holding a coffee plantation on about 50 acres in Chikmagalur, Karnataka",
+    "opens": "Owned land for a future leisure resort",
+    "value_cr": 37.5,
+    "doc": "F019",
+    "quote": "completed the acquisition of 100% equity stake in Aditatva Estates Private Limited (“Aditatva”) for an aggregate consideration of Rs. 37.5 Crores."
+   },
+   {
+    "date": "2026-03-04",
+    "kind": "partnership",
+    "with": "Not named",
+    "what": "Signed a new 110-key beachside resort in Dapoli, to be launched in phases",
+    "opens": "Added inventory on the Maharashtra coastline",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "Spanning across 13 acres the upcoming Club Mahindra Dapoli Resort will feature 110 keys, to be launched in phases."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Branded leisure room demand is growing faster than supply",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Branded room demand CAGR of 10.4% vs ~9% supply, FY26–30E"
+   },
+   {
+    "condition": "Geopolitical events limited foreign travel, which helped domestic occupancy in Q1 FY27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "It was obviously helped by some of the geopolitical events, including foreign travel being limited for a while, especially to some of the more popular destinations around India."
+   },
+   {
+    "condition": "The West Asia crisis raised airfares, which slightly hit fly-in destinations, raised project costs and delayed some openings",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think where we have seen some impact is on some of the projects because the cost for delivering the projects have gone up in some cases."
+   },
+   {
+    "condition": "Changes to GST law and to Maharashtra's solar-usage rules weigh on profitability",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "There is an element of regulatory, which is the GST law changes and some changes, especially in Maharashtra, which -- on solar usage, which is also impacting profitability"
+   },
+   {
+    "condition": "A weak Finnish economy keeps the HCR subsidiary loss-making",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "HCRO delivered a stable performance compared to the same quarter last year, although it continued to report a net loss amid a challenging Finnish economic environment."
+   }
+  ],
+  "summary": "The one business that is genuinely new to the company is Mahindra Signature Resorts, a luxury leisure hotel brand. It targets 2,000 keys by FY30 at about ₹20,000 ARR, but it has no revenue yet: the first resort at Theog has slipped to Q3/Q4 FY28, so it cannot be sized against ₹3,090 crore of annual sales from the documents. Keystone, the overhauled membership launched in December 2025, has lifted sales value (₹141 crore in Q2 FY27, +6%) and average realization (+43%), but this is booked over the membership life and standalone VO income is flat at about ₹128 crore a quarter. The push to sell rooms to non-members, corporates and MICE grew 30% in Q1 but is still 'a very small fraction' of revenue. The expansion toward 10,000 keys, with about ₹312 crore of capex in H1 and a similar amount planned for H2, is more of the same business. For now all of these are investments: standalone EBITDA fell 12% and PAT fell 16% in Q2 FY27, on renovation shutdowns, young resorts, branding and regulatory costs. What remains unproven is whether added keys and non-member demand can lift resort revenue enough, and whether the luxury brand can open on time and earn its targeted rates. The HCR strategic review, including possible partnership or other options, is still open.",
+  "nothing_new_because": null
+ }
+}

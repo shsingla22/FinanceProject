@@ -1,0 +1,1134 @@
+{
+ "symbol": "HGINFRA",
+ "stamp": "3cbd89674c013975751aebda8df0385f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:09",
+ "usage": {
+  "input": 50028,
+  "output": 12804,
+  "seconds": 101
+ },
+ "cost_usd": 0.456192,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4923.0,
+   "sales_prev_ttm_cr": 5012.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 974.0,
+   "sales_growth_latest_quarter": 0.07743362831858414,
+   "opm_pct": 26.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1023
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852203",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747200",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652390",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538279",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448674",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842677",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106740966",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — H.G. Infra Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440173",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Updates — 'H.G. Infra Engineering Limited has received an Order by the DLF Cyber City Developers Limited'.",
+    "doc_id": "106449870",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106450931",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Updates — 'H.G. Infra Engineering Limited has been declared as L-1 bidder by the Maharashtra Metro Rail CorporationLimited'.",
+    "doc_id": "106451955",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106453262",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106454882",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Execution of Battery Energy Storage Purchase Agreement by H.G. Choraniya Bess Private Limited'.",
+    "doc_id": "106457037",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Intimation under Regulations 30 & 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106464302",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Receipt of Letter of Acceptance (LOA) from Maharashtra Metro Rail Corporation Limited (Thane Metro Rail Project)'.",
+    "doc_id": "106465849",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106469588",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — 'Intimation for the execution of Securities Purchase Agreements with Neo Infra IncomeOpportunities Fund'.",
+    "doc_id": "106471720",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106476618",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Intimation for the execution of Securities Purchase Agreement with Neo Infra IncomeOpportunities Fund'.",
+    "doc_id": "106479255",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106482940",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106486764",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106487899",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106489315",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Intimation for the execution of Securities Purchase Agreement with Neo Infra Income Opportunities Fund'.",
+    "doc_id": "106498357",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Intimation under Regulations 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106499109",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Declaration of Appointed date by National Highways Circle, PWD Lucknow'.",
+    "doc_id": "106499579",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106505339",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106506178",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106510506",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — H.G. Infra Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532729",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Intimation under the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106532802",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'H.G. Infra Engineering Limited has been declared as L-1 bidder by the National Highways Authority of India (NHAI)'.",
+    "doc_id": "106543767",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106546508",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — 'Receipt of Letter of Award (LOA) from National Highways Authority of India (NHAI)'.",
+    "doc_id": "106547024",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Intimation of Financial Closure - H.G. Bahuvan Jagarnathpur Highway Private Limited'.",
+    "doc_id": "106552076",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'H.G. Infra Engineering Limited has received an Order from Anuppur Thermal Energy (MP) Private Limited '.",
+    "doc_id": "106553903",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106561539",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106562676",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106564423",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106568453",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106574813",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106575022",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106575935",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'H.G. Infra Engineering Limited has received an Order from Mirzapur Thermal Energy (UP) Private Limited'.",
+    "doc_id": "106588542",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-19",
+    "title": "Other Restructuring — Incorporation of a Wholly Owned Subsidiary Company (WoS)",
+    "doc_id": "106593661",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106598538",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Updates — 'H.G. Infra Engineering Limited has received a Letter of Award from Welspun Enterprises Limited'.",
+    "doc_id": "106617477",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Update on Projects awarded by Maharashtra State Road Development Corporation (MSRDC)'.",
+    "doc_id": "106631636",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — H.G. Infra Engineering Limited has been declared as a qualified bidder by the REC Power Development and Consultancy Limited'.",
+    "doc_id": "106641461",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'H.G. Infra Engineering Limited has been declared as successful bidder by the REC Power Development and Consultancy Limited'.",
+    "doc_id": "106643730",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — H.G. Infra Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645951",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Recommended a final dividend of Rs. 2/-'.",
+    "doc_id": "106646153",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106646160",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Appointment — Appointment of Mr Vikas Jain as Chief Financial Officer of the company w.e.f. July 13, 2026.",
+    "doc_id": "106646166",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — 'Reappointment of Auditors'.",
+    "doc_id": "106646172",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106646224",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — 'Declaration of Appointed date by National Highways Authorities of India'.",
+    "doc_id": "106650624",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106656416",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Receipt of Provisional Completion Certificate for the Project in the state of Uttar Pradesh'.",
+    "doc_id": "106656784",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106659125",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — 'Receipt of Letter of Intent from REC Power Development and Consultancy Limited'.",
+    "doc_id": "106662717",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106666838",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106666956",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106682350",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106682764",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106688959",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Other Restructuring — Incorporation of a Wholly Owned Subsidiary Company ( WoS )",
+    "doc_id": "106694266",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "Updates — 'H.G. Infra Engineering Limited has been declared as L-1 bidder by the Department of Skill, Employment & Entrepreneurship Government of Rajasthan'.",
+    "doc_id": "106695526",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106708762",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106713334",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Business Responsibility and Sustainability Reporting'.",
+    "doc_id": "106714446",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Letter Sent to non email members'.",
+    "doc_id": "106715699",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — ''.",
+    "doc_id": "106722264",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106729455",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — 'Receipt of Letter of Award (LOA) from Department of Skill, Employment & Entrepreneurship Government of Rajasthan'.",
+    "doc_id": "106737272",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — H.G. Infra Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739342",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Receipt of Letter of Intent from REC Power Development and Consultancy Limited'.",
+    "doc_id": "106748476",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106750212",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106782118",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — 'Receipt of Completion Certificate for the Project in the state of Delhi'.",
+    "doc_id": "106790908",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106795536",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — 'Intimation of Financial Closure - H.G. Gobindpur Tangi Highway Private Limited'.",
+    "doc_id": "106799540",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106808202",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Other Restructuring — Incorporation of a Section 8 Company",
+    "doc_id": "106813752",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — H.G. Infra Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842250",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106870575",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106874485",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "Updates — 'H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Development and Consultancy Limited'.",
+    "doc_id": "106879496",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106887511",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'H.G. Infra Engineering Limited has been declared as L-1 bidder by the REC Power Development and Consultancy Limited'.",
+    "doc_id": "106887570",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "H.G. Infra Engineering builds highways, railways and metro works, power transmission lines, battery energy storage systems (BESS) and solar plants, mostly for government highway and rail authorities and increasingly for private developers. Some work is contracted outright (EPC, 70% of the order book) and some under hybrid-annuity (HAM) concessions it owns through subsidiaries (30%). Its order book of Rs 13,685 crore at September 2026 is 64% road, 21% railway, 10% transmission, 4% BESS and 1% solar, and 65% government against 35% private. The documents give no revenue split by segment. Consolidated revenue in Q2FY27 was Rs 9,735.87 million, about Rs 974 crore and up 7.6%, at a 25.6% EBITDA margin. Standalone revenue fell 37.5% in H1FY27, and consolidated H1 profit fell 76.7% after a Rs 1,467.81 million exceptional charge in Q1.",
+  "new": [
+   {
+    "name": "Power transmission projects won by tariff-based bidding",
+    "kind": "business_line",
+    "what": "In 2026 the company won two transmission projects from REC Power Development and Consultancy through tariff-based competitive bidding. One is the WR-ER Part C inter-state line in Jharkhand, with a 35-year term. The other is the Ranipur–Chunar substations and lines in Uttar Pradesh. It has acquired 100% of both project companies (SPVs), and in December 2026 it was declared lowest bidder (L-1) on two more: Kukshi/Alirajpur in Madhya Pradesh and Rajasthan REZ Bikaner Part D. Transmission is already 10% of the order book.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Successful bidder on 27 May 2026; first SPV acquired 30 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1400.1,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order book figure is the stated Rs 14,001 million (10% of the order book) converted at 10 million per crore. The two December L-1 wins carry no stated value and may not be in this figure.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The transmission order book of about Rs 1,400 crore equals roughly 28% of trailing sales of Rs 4,923 crore. Spread over about three years of construction, that is roughly 9% of annual sales, before counting the two December L-1 bids, which have no stated value.",
+    "earnings_effect": "Not stated. The projects are long-term (35-year) tariff concessions held in SPVs, so they will need equity investment from the company.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "Accordingly, the Company has executed a Share Purchase Agreement with REC Power Development on"
+     },
+     {
+      "doc": "F044",
+      "quote": "Limited (A wholly owned subsidiary of REC Limited) to establish Inter-State Transmission system for"
+     },
+     {
+      "doc": "F084",
+      "quote": "as part of Rajasthan REZ Ph-IV (Part-6: 6GW) (Bikaner Complex) (Bikaner V: 6GW) – Part D through"
+     }
+    ],
+    "watch": "The company has no stated track record in transmission, and the documents give no project costs, tariffs or equity needs, so execution and returns are unproven."
+   },
+   {
+    "name": "Battery energy storage (BESS) projects",
+    "kind": "business_line",
+    "what": "The subsidiary H.G. Choraniya Bess signed a long-term storage purchase agreement with Gujarat Urja Vikas Nigam for a 300 MW / 600 MWh battery system. The company has also put equity into other BESS subsidiaries: Rs 48.52 crore into H.G. Banaskantha Bess and Rs 33.80 crore into H.G. Gujarat Bess. BESS is 4% of the order book.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Storage purchase agreement signed 28 November 2025; earlier announcements date from April 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 502.6,
+     "order_value_cr": null,
+     "capex_cr": 82.32,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order book is the stated Rs 5,026 million. The capex figure is the sum of the two stated equity infusions (Rs 48.52 crore and Rs 33.80 crore), not total project cost.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The BESS order book of about Rs 503 crore is roughly 10% of trailing sales of Rs 4,923 crore. Spread over about three years, that is around 3% of annual sales.",
+    "earnings_effect": "Not stated. The company is in an investment phase, putting equity into the SPVs.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "Procurement of battery energy storage system for 300 MW/ 600 MWh On Long Term Basis."
+     },
+     {
+      "doc": "F068",
+      "quote": "following wholly owned subsidiary by way of subscription of Rights issue:"
+     }
+    ],
+    "watch": "The documents give no commissioning date, tariff or return figure for the storage assets."
+   },
+   {
+    "name": "Solar and clean-energy subsidiary",
+    "kind": "business_line",
+    "what": "The company formed H.G. Clean Energy Solutions as a wholly owned subsidiary for solar, green hydrogen and battery storage. Its order book includes 163 solar plants, counted as one project, worth about Rs 107 crore. Separately, 14 solar project subsidiaries incorporated in 2024 never started operations and are being struck off.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Subsidiary incorporated 20 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 106.8,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order book is the stated Rs 1,068 million (1% of the order book).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The solar order book of about Rs 107 crore is around 2% of one year's sales of Rs 4,923 crore, so well under 2% a year once spread over execution.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "associated with Solar, Green Hydrogen and Battery energy storage systems."
+     },
+     {
+      "doc": "F031",
+      "quote": "Since inception the abovementioned companies have not commenced their operations. Accordingly, the"
+     }
+    ],
+    "watch": "Fourteen solar subsidiaries were wound up without operating, and green hydrogen has no step taken beyond the subsidiary's stated purpose."
+   },
+   {
+    "name": "Railway, metro and power-plant rail infrastructure",
+    "kind": "business_line",
+    "what": "Railway and metro is one of the company's five segments and is now 21% of the order book, across 10 railway projects. In the last year it won a 40% share of the Thane metro viaduct joint venture with Kalpataru Projects. It also won two orders to build rail infrastructure at private 2x800 MW thermal power plants, at Anuppur and Mirzapur.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The documents do not say when railway work began. The metro LOA is dated 10 December 2025 and the thermal-plant orders March and April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2883.3,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order book is the stated Rs 28,833 million. Stated order values are Rs 1,415 crore for the whole metro JV including taxes (the company holds 40%), Rs 401.33 crore for Anuppur and Rs 519.33 crore for Mirzapur, both including taxes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The railway order book of about Rs 2,883 crore is about 59% of trailing sales of Rs 4,923 crore. Spread over about three years, that is roughly 20% of annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "Metro Rail Corporation Limited in a Joint Venture bidding. HGINFRA has 40% share and Kalpataru Projects"
+     },
+     {
+      "doc": "F038",
+      "quote": "the state of Uttar Pradesh on April 13, 2026 for the below project:"
+     }
+    ],
+    "watch": "The documents give no railway revenue or margin, so how much of the business it already is cannot be checked."
+   },
+   {
+    "name": "Large private-sector customers (Welspun, DLF)",
+    "kind": "customer_class",
+    "what": "The company won a Rs 3,931.11 crore item-rate highway contract from Welspun Enterprises (Pune–Shirur, Maharashtra) and a Rs 274.11 crore road-network order from DLF Cyber City Developers. Private clients now make up 35% of the order book. Maharashtra is 35.1% of the order book by state.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "DLF order on 19 November 2025; Welspun letter of award on 11 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 4840.9,
+     "order_value_cr": 4205.22,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order book is the stated private-client figure of Rs 48,409 million. The order value is Welspun (Rs 3,931.11 crore) plus DLF (Rs 274.11 crore), both excluding taxes.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The private-client order book of about Rs 4,841 crore is about 98% of trailing sales of Rs 4,923 crore. Spread over about three years, that is roughly a third of annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "of Maharashtra on May 11, 2026 for the below project:"
+     },
+     {
+      "doc": "F002",
+      "quote": "works’ at DLF Downtown, Phase-2 project located at Sector-25A, Gurugram, Haryana by DLF Cyber City"
+     }
+    ],
+    "watch": "One 36-month private contract now dominates execution, which concentrates the company's exposure on Welspun's payments and progress."
+   },
+   {
+    "name": "ITI upgradation and operation under a PPP (skilling)",
+    "kind": "business_line",
+    "what": "The company is the anchor industry partner for upgrading and running the Bhiwadi cluster of Industrial Training Institutes for the Government of Rajasthan, under a 10-year public-private partnership. Its stated share is Rs 17.10 crore of an estimated Rs 241 crore. The company also incorporated a Section 8 (not-for-profit) company in October 2026, which the documents do not describe.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "L-1 on 13 July 2026; letter of award on 11 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 17.1,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Rs 17.10 crore is the company's stated share as anchor industry partner of the estimated Rs 241 crore project cost.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Rs 17.10 crore spread over a 10-year operation period is far below 1% of sales of Rs 4,923 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F062",
+      "quote": "Entrepreneurship Government of Rajasthan for Upgradation of Industrial Training Institutes (ITIs) under"
+     },
+     {
+      "doc": "F069",
+      "quote": "received Letter of Award (“LOA”) vide letter dated August 10, 2026 from Department of Skill,"
+     }
+    ],
+    "watch": "This is too small to matter for sales, and its economics are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-11",
+    "what": "6-lane, partly elevated Pune–Shirur highway corridor (NH-753F), item-rate, 36 months",
+    "customer": "Welspun Enterprises Limited",
+    "value_cr": 3931.11,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "of Maharashtra on May 11, 2026 for the below project:"
+   },
+   {
+    "date": "2026-02-27",
+    "what": "Six-lane Capital Region Ring Road Package-III, Gobindpur–Tangi, Odisha, on HAM; financial close on 16 September 2026",
+    "customer": "National Highways Authority of India",
+    "value_cr": 1582.11,
+    "new_segment": false,
+    "doc": "F028",
+    "quote": "vide letter dated February 27, 2026 from National Highways Authority of India (NHAI) for the project mentioned below."
+   },
+   {
+    "date": "2025-12-10",
+    "what": "Elevated metro viaduct (20.527 km) for the Thane Integral Ring Metro; the company holds 40% of the JV and the value is for the whole JV including GST",
+    "customer": "Maharashtra Metro Rail Corporation Limited",
+    "value_cr": 1415.0,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Metro Rail Corporation Limited in a Joint Venture bidding. HGINFRA has 40% share and Kalpataru Projects"
+   },
+   {
+    "date": "2026-04-13",
+    "what": "Railway infrastructure at a 2x800 MW thermal power plant at Mirzapur, including taxes",
+    "customer": "Mirzapur Thermal Energy (UP) Private Limited",
+    "value_cr": 519.33,
+    "new_segment": false,
+    "doc": "F038",
+    "quote": "the state of Uttar Pradesh on April 13, 2026 for the below project:"
+   },
+   {
+    "date": "2026-03-10",
+    "what": "Railway infrastructure at a 2x800 MW thermal power plant at Anuppur, including GST",
+    "customer": "Anuppur Thermal Energy (MP) Private Limited",
+    "value_cr": 401.33,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "in the state of Madhya Pradesh on March 10, 2026 for the below project:"
+   },
+   {
+    "date": "2025-11-19",
+    "what": "Access road network at DLF Downtown Phase-2, Gurugram, excluding taxes",
+    "customer": "DLF Cyber City Developers Limited",
+    "value_cr": 274.11,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "works’ at DLF Downtown, Phase-2 project located at Sector-25A, Gurugram, Haryana by DLF Cyber City"
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Upgradation and 10-year operation of the ITI Bhiwadi cluster under a PPP; value is the company's share",
+    "customer": "Department of Skill, Employment & Entrepreneurship, Government of Rajasthan",
+    "value_cr": 17.1,
+    "new_segment": true,
+    "doc": "F069",
+    "quote": "received Letter of Award (“LOA”) vide letter dated August 10, 2026 from Department of Skill,"
+   },
+   {
+    "date": "2026-06-13",
+    "what": "WR-ER Inter-Regional Network Expansion Scheme Part C transmission system, Jharkhand (tariff-based bidding, 35 years)",
+    "customer": "REC Power Development and Consultancy Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F055",
+    "quote": "of Intent (LOI) on June 13, 2026, from REC Power Development and Consultancy Limited to establish InterState Transmission system"
+   },
+   {
+    "date": "2026-08-18",
+    "what": "Ranipur (Mau) and Chunar (Mirzapur) 220/132/33 kV substations and lines, Uttar Pradesh",
+    "customer": "REC Power Development and Consultancy Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F071",
+    "quote": "received Letter of Intent (LOI) on August 18, 2026 from REC Power Development and Consultancy"
+   },
+   {
+    "date": "2026-12-15",
+    "what": "L-1 bidder (not yet an award) for the Rajasthan REZ Ph-IV Bikaner V Part D power evacuation transmission scheme",
+    "customer": "REC Power Development and Consultancy Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F084",
+    "quote": "as part of Rajasthan REZ Ph-IV (Part-6: 6GW) (Bikaner Complex) (Bikaner V: 6GW) – Part D through"
+   }
+  ],
+  "order_book": {
+   "value_cr": 13685,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Rs. 13,685"
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-10",
+    "kind": "joint_venture",
+    "with": "Kalpataru Projects International Limited",
+    "what": "JV (company 40%, Kalpataru 60% and lead member) that won the Thane Integral Ring Metro viaduct",
+    "opens": "A larger metro viaduct contract than the company could take alone",
+    "value_cr": 1415.0,
+    "doc": "F004",
+    "quote": "Metro Rail Corporation Limited in a Joint Venture bidding. HGINFRA has 40% share and Kalpataru Projects"
+   },
+   {
+    "date": "2026-06-30",
+    "kind": "acquisition",
+    "with": "REC Power Development and Consultancy Limited",
+    "what": "Acquisition of 100% of WR ER Part C Power Transmission Limited, the project SPV, as the bid terms require",
+    "opens": "Its first inter-state transmission concession",
+    "value_cr": null,
+    "doc": "F058",
+    "quote": "Accordingly, the Company has executed a Share Purchase Agreement with REC Power Development on"
+   },
+   {
+    "date": "2026-09-26",
+    "kind": "acquisition",
+    "with": "REC Power Development and Consultancy Limited",
+    "what": "Acquisition of 100% of Ranipur Chunar Power Transmission Limited, the project SPV",
+    "opens": "An intra-state transmission concession in Uttar Pradesh",
+    "value_cr": null,
+    "doc": "F075",
+    "quote": "Consultancy Limited on September 26, 2026, at about 11:30 a.m. IST and has acquired 100% of the equity"
+   },
+   {
+    "date": "2025-11-28",
+    "kind": "partnership",
+    "with": "Gujarat Urja Vikas Nigam Limited",
+    "what": "Long-term battery energy storage purchase agreement for 300 MW / 600 MWh, signed through the subsidiary H.G. Choraniya Bess",
+    "opens": "Long-term storage revenue from a state power utility",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "Procurement of battery energy storage system for 300 MW/ 600 MWh On Long Term Basis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Power transmission and renewable-evacuation schemes are being tendered through tariff-based competitive bidding by REC Power Development and Consultancy, and the company has won or is L-1 on four of them",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F084",
+    "quote": "as part of Rajasthan REZ Ph-IV (Part-6: 6GW) (Bikaner Complex) (Bikaner V: 6GW) – Part D through"
+   },
+   {
+    "condition": "MSRDC returned the bid-security bank guarantees on two Nagpur–Chandrapur expressway packages (company bids of Rs 1,991.11 crore and Rs 2,151.11 crore) without giving reasons",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F042",
+    "quote": "The Company wishes to inform that the Bank Guarantees submitted in relation to the said projects against"
+   }
+  ],
+  "summary": "H.G. Infra is still mainly a road contractor, with 64% of its Rs 13,685 crore order book in roads, but it is building out new lines. The largest is power transmission: two REC tariff-based projects won and their SPVs acquired in 2026, plus two December L-1 bids, giving about Rs 1,400 crore (10%) of the order book and perhaps around 9% of annual sales if executed over three years. Battery storage (about Rs 503 crore of order book, a 300 MW/600 MWh GUVNL agreement) and solar (about Rs 107 crore) are smaller and still in the investment or early-order stage, adding roughly 3% and under 2% of sales. Railway and metro (Rs 2,883 crore, 21%) and private-client road work led by the Rs 3,931 crore Welspun Pune–Shirur contract (35% of the order book) are extensions of existing work that are now sizeable against Rs 4,923 crore of trailing sales. The documents give no segment revenue or margins, so the earnings effect of these lines is not stated; consolidated EBITDA margin was 25.6% against 11.9% standalone in Q2FY27, but the documents do not attribute the gap to any segment. The order book fell from Rs 14,502 crore in June to Rs 13,685 crore in September, standalone revenue fell 37.5% in H1, and the transmission and BESS concessions need equity and are unproven in execution. The call transcripts filed (T1–T5) contain only cover letters, so there is no management commentary to draw on.",
+  "nothing_new_because": null
+ }
+}

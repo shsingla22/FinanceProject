@@ -240,11 +240,11 @@ From the documents:
 - *call of 22 May 2026* — “Let me tell you, all semiconductors right now are imported because still in India, that infrastructure is just coming up.”
 - *call of 28 Jul 2026* — “See, current year January '27, current financial year from January '27 onwards the wage revision is due.”
 
-**Across the industry** (Aerospace & Defense): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Aerospace & Defense): of the 21 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

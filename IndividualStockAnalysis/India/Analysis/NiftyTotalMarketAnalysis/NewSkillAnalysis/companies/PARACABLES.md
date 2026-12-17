@@ -179,7 +179,7 @@ From the documents:
 - *call of 28 May 2026* — “AI-focused data centers require around 70% higher cable density than conventional facilities, a significant tailwind.”
 - *call of 2 Nov 2026* — “On metals, copper prices touched record highs during the quarter and moved quite sharply from week to week”
 
-**Across the industry** (Cables - Electricals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cables - Electricals): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

@@ -1,0 +1,872 @@
+{
+ "symbol": "TEJASNET",
+ "stamp": "69e789492041d2b470dc4eaa0e1b0806",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:13:42",
+ "usage": {
+  "input": 84824,
+  "output": 16523,
+  "seconds": 125
+ },
+ "cost_usd": 0.669756,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1448.0,
+   "sales_prev_ttm_cr": 5013.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 406.0,
+   "sales_growth_latest_quarter": 0.549618320610687,
+   "opm_pct": -26.0,
+   "industry": "Telecom -  Equipment & Accessories",
+   "broad_industry": "Telecom -  Equipment & Accessories",
+   "market_value_rank": 619
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106824911",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721624",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106595761",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499032",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-16",
+    "title": "Investor presentation",
+    "doc_id": "106820605",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712698",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Report on Re-lodgement of requests for transfer of physical shares'.",
+    "doc_id": "106437669",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — Tejas Networks Limited has provided Clarification on spurt in volume",
+    "doc_id": "106441136",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106456967",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"Tejas Networks emerges as a leading supplier of IP Routing products across the country for BharatNet Phase III packages \".",
+    "doc_id": "106465685",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Outcome of Board Meeting — Tejas Networks Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106493245",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Press Release — a press release dated January 09, 2026, titled \"Financial Results for Q3 FY26\".",
+    "doc_id": "106493322",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106539318",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Press Release — a press release dated February 26, 2026, titled \"Tejas Networks wins contract to supply 5G Massive MIMO Radios\".",
+    "doc_id": "106545121",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Press Release — a press release dated March 03, 2026, titled \"Union Minister for Communications launches Tejas Networks hyper-scalable Data Center Interconnect (DCI) platform at Mobile World Congress\".",
+    "doc_id": "106549151",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Tejas Networks selected for a 4G network expansion project in South Asia\".",
+    "doc_id": "106557880",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"Tejas Networks completes delivery of 17,000 IP/MPLS routers for BharatNet Phase III\".",
+    "doc_id": "106573536",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Press Release — a press release dated April 01, 2026, titled \"Tejas Networks and IIT Gandhinagar sign MoU to boost domestic innovation in next-generation telecom technologies \".",
+    "doc_id": "106576630",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Press Release — a press release dated April 08, 2026, titled \"Tejas Networks wins the Golden Peacock Innovative Product / Service Award 2026\".",
+    "doc_id": "106582881",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Outcome of Board Meeting — Tejas Networks Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106590694",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Tejas announces Q4FY26 results\".",
+    "doc_id": "106590703",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106590720",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Intimation of date of 26th Annual General Meeting",
+    "doc_id": "106614540",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — communication sent to the Shareholders of the Company, to claim their Unclaimed Dividend on Equity Shares for the Financial Year 2018-2019",
+    "doc_id": "106623123",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106625277",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — communication sent to the Shareholders about the proposed transfer of Equity Shares to IEPF.",
+    "doc_id": "106628012",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Tejas Networks partners with MahaIT to nurture telecom engineering talent in Maharashtra\".",
+    "doc_id": "106633423",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26",
+    "doc_id": "106650894",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — 'Letter sent to Shareholders providing web-link of Annual Report for FY 2025-2026'",
+    "doc_id": "106653768",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Tejas Networks Limited has submitted to the Exchange, the financial results for the quarter ended June 30, 2026.",
+    "doc_id": "106712270",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106712367",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Tejas announces Q1FY27 results\".",
+    "doc_id": "106712635",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Bagging/Receiving of orders/contracts — receipt of a Letter of Intent dated August 27, 2026, from Tata Consultancy Services Limited ( TCS ) for supply of RAN equipment, accessories & installation materials for BSNL 4G mobile network for 18,685 sites, valued at Rs.1537 Crores.",
+    "doc_id": "106759415",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Press Release — a press release dated October 08, 2026, titled \"Tejas Networks and Qualcomm jointly demonstrate 6G Integrated Sensing and Communications (ISAC) technology at India Mobile Congress 2026\".",
+    "doc_id": "106810990",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Tejas Networks Limited has submitted to the Exchange, the unaudited financial results for the quarter and six months ended September 30, 2026.",
+    "doc_id": "106820481",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Press Release on financials for Q2 FY 2027\".",
+    "doc_id": "106820572",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "News Verification — The Exchange has sought clarification from Tejas Networks Limited with respect to recent news item captioned Tejas Networks shares rise 3% as Tata Sons plans fresh capital infusion; stock down 10% in 2026. The response from the Company is awaited.",
+    "doc_id": "106875359",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11) regarding Clarification on News Item.",
+    "doc_id": "106875464",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "News Verification — The Exchange has sought clarification from Tejas Networks Limited with respect to recent news item captioned Tejas Networks shares rise 3% as Tata Sons plans fresh capital infusion; stock down 10% in 2026. The response from the Company is attached.",
+    "doc_id": "106875506",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Tejas Networks High-Capacity Optical Transport Solution Goes Live on Telecom Egypt Network \".",
+    "doc_id": "106876613",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tejas Networks designs, makes and sells telecom network equipment. Its wireline products are optical/DWDM transport, IP/MPLS routers and GPON/FTTx broadband access. Its wireless products are 4G/5G radio access network (RAN) equipment, baseband and core. Customers are Indian private telcos and ISPs, BSNL (through its system integrator TCS), BharatNet system integrators, utilities, data-center builders and a growing set of international operators. The company gives no split between wireless and wireline. In Q2 FY27 India was 88% of revenue and international 12%, against 50%/50% in Q1 FY27. Sales have fallen from ₹5,013 crore in the prior four quarters to ₹1,448 crore in the last four, after the first BSNL 4G project ended. The company is loss-making: Q2 FY27 EBITDA was a loss of ₹108 crore and PAT a loss of ₹207 crore.",
+  "new": [
+   {
+    "name": "International 4G/5G wireless (RAN, baseband and core) sales",
+    "kind": "geography",
+    "what": "After building its radios for BSNL, Tejas has started selling wireless equipment abroad. It has shipped 5G massive MIMO radios to a European customer with NEC, won its first end-to-end 5G network order in South America (radio, baseband and core, with shipments begun in Q2 FY27), and won a 4G expansion order in South Asia. It is also running POCs in North America and Asia-Pacific. This is a new customer class and geography for its wireless business, and management says international prices and margins are higher than in India.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Initial international wireless wins in FY26 (NEC supply agreement February 2026, South Asia order March 2026); first end-to-end 5G win in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No wireless revenue is disclosed. International was 50% of Q1 FY27 revenue of ₹402 crore ('largely wireless') and 12% of Q2 FY27 revenue of ₹406 crore. International was 4% of the ₹2,315 crore order book at end-Q2 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "International revenue, described as largely wireless, was about half of Q1 FY27 revenue (50% of ₹402 crore) but only 12% of Q2 FY27 revenue. The international order book is only 4% of ₹2,315 crore. Sales from this business are therefore real but lumpy, and the band assumes it holds near the Q1-Q2 average against ₹1,448 crore of annual sales.",
+    "earnings_effect": "Management says international prices and margins are at a different, higher level than India, where pricing is very competitive. It expects margin expansion from international business to lower the revenue needed for profitability.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And the other highlight was our first commercial win for end-to-end 5G network deployment in South America."
+     },
+     {
+      "doc": "T2",
+      "quote": "But we have said that India has been 50% and international 50%, right? So international has been largely wireless and some wireline also for some of our existing customers."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, yes, in the international markets, wherever we are engaging and wherever we are in commercial discussions, the prices are at a much different level and the margins are also at a different level."
+     }
+    ],
+    "watch": "International share fell from 50% in Q1 to 12% in Q2 and is only 4% of the order book, so repeat orders are not yet visible."
+   },
+   {
+    "name": "NEC radio licence and custom 5G radio development partnership",
+    "kind": "partnership",
+    "what": "Tejas licensed massive MIMO 5G radio technology from NEC and signed an agreement to manufacture and supply these radios for NEC's customers. It says it is the radio development partner for many of NEC's future radios. It is also in discussions with Tier-1 mobile operators to develop custom 5G radios. This gives it access to NEC's customers in Japan and Europe and a route into Tier-1 operators.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Partnership announced in FY26; supply agreement signed February 26, 2026; first radios supplied in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst described the NEC technology investment as 'about INR550-odd crores'. Management did not confirm the figure, so it is not used. The licence sits in intangibles under development, which rose from about ₹400 crore to ₹960 crore according to the analyst's question.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give NEC-related revenue or order sizes. It said follow-on orders depend on the customer's rollout.",
+    "earnings_effect": "The licence is capitalised and will be amortised; depreciation and amortisation is already sizeable at ₹104 crore in Q3 FY26. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But as we have announced, we have licensed the massive MIMO 5G radio technology from NEC. And we have started to supply that technology to some of their customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are part of the agreement that we are radio development partner for many of their future radios, and we are engaged in developing many of the new generation radios for their customers in their international markets."
+     },
+     {
+      "doc": "P1",
+      "quote": "Engaged in discussions with Tier-1 MNOs for custom 5G Radio development"
+     }
+    ],
+    "watch": "The value of the NEC relationship depends on NEC's own customers' rollouts, which Tejas does not control and has not quantified."
+   },
+   {
+    "name": "BSNL 4G add-on order (18,685 sites)",
+    "kind": "order",
+    "what": "TCS issued a Letter of Intent to Tejas worth ₹1,537 crore to supply RAN equipment for 18,685 more BSNL 4G sites. Purchase orders are arriving in tranches and initial shipments began in Q2 FY27. The order uses inventory Tejas built up in advance. Management says execution will cut inventory, receivables and gross debt significantly.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "LOI dated August 27, 2026; shipments started in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1537,
+     "capex_cr": null,
+     "target": "most of it, we expect to come by the end of this quarter (into the order book)",
+     "market": null
+    },
+    "numbers_note": "In the Q1 FY27 call (T2) management spoke of 26,000 additional sites. The LOI (F027) and the Q2 call (T1) give 18,685 sites. Only part of the ₹1,537 crore was in the ₹2,315 crore order book at end-Q2.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹1,537 crore is about 106% of the last four quarters' sales of ₹1,448 crore. It is a one-off order to be executed over the next few quarters, so it is not a lasting share of sales three years out.",
+    "earnings_effect": "Management says the economics match the first BSNL order. It notes that Indian pricing is very competitive. Its main stated effect is on working capital: lower inventory, receivables and debt.",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "for supply of RAN equipment, accessories & installation materials for BSNL 4G mobile network for 18,685 sites, valued at Rs.1537 Crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So all of INR1,500 crores is not there in the order book yet, but they will come -- most of it, we expect to come by the end of this quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "An important thing that's going to happen is the execution of the BSNL expansion order, which will bring down our inventory and gross debt significantly."
+     }
+    ],
+    "watch": "Purchase orders depend on BSNL site readiness, which delayed this order for more than a year, and BSNL collections have historically been slow."
+   },
+   {
+    "name": "BSNL network annual maintenance (AMC) service revenue",
+    "kind": "business_line",
+    "what": "After warranty ends on the BSNL 4G network, Tejas expects multi-year AMC contracts. These would arrive circle by circle and be recognised over eight years. This would be a recurring service revenue stream the company has not yet earned.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Management said in July 2026 it would start 'in the next few quarters'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It's going to start in the next few quarters.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management has not disclosed the AMC value. It says revenue will be recognised over eight years.",
+    "earnings_effect": "Management says AMC revenues come with a much higher margin and will help profitability.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So the AMC revenues would be recognized over a period of 8 years when it starts."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think the AMC revenues come with a much higher margin, obviously."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we have not yet shared the AMC numbers for the network."
+     }
+    ],
+    "watch": "Size and start date are undisclosed and depend on site acceptance and warranty expiry."
+   },
+   {
+    "name": "Data center interconnect and AI data-center networking",
+    "kind": "product",
+    "what": "Tejas launched the TJ1600-D3 data center interconnect product at MWC in March 2026. In Q3 FY26 it won its first networking application inside a data center, a sovereign data center using its switching products. DCI is now a stated strategic focus, sold through system integrators that build data-center racks. The TJ1600-D3 is still at initial customer engagements and field trials, with deployment expected around the end of the financial year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "TJ1600-D3 launched March 3, 2026; first in-data-center switching win reported January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or market figure is given for data-center products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "today announced the launch of TJ1600-D3, its next-generation, versatile WDM (Wavelength Division Multiplexing) optical transport product which is purpose-built to meet the surging demand for terabit-scale data center interconnections worldwide."
+     },
+     {
+      "doc": "T4",
+      "quote": "Another significant one was the first win in a sovereign data center networking application in India for our switching products."
+     },
+     {
+      "doc": "T2",
+      "quote": "Similarly, the new DCI product, the TJ1600-D3 product is at the initial customer engagements right now."
+     }
+    ],
+    "watch": "The new DCI product has not yet reached customer deployment, and no data-center revenue has been disclosed."
+   },
+   {
+    "name": "Direct-to-Mobile (D2M) broadcast radios",
+    "kind": "product",
+    "what": "Tejas has developed broadcast radio heads for D2M. It completed field and lab trials with Prasar Bharati and FreeStream, and management says only its equipment has gone through the proof-of-concept trials. It plans to supply the radios to whichever system integrators win a government tender that has not yet been issued.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Trials completed by Q1 FY27 (July 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "close to $1 billion of TAM if rolled out nationwide (about ₹8,500 crore)"
+    },
+    "numbers_note": "US$1 billion converted at ₹85 per US$, since the document gives no rate. The TAM is for the whole rollout, not Tejas's share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A ~₹8,500 crore nationwide TAM is stated, but there is no tender date. Rollout may be phased and Tejas would only supply radios to the winners.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "If the rollout happens nationwide to the scale at which we anticipate it to happen, then it could be close to $ 1 billion of TAM."
+     },
+     {
+      "doc": "T2",
+      "quote": "So at this point in time, there is no clarity on when exactly the tender will happen."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are well-positioned if this network were to happen when this happens to be the broadcast radio providers, okay, to the winners."
+     }
+    ],
+    "watch": "The government tender has not been issued, and its timing and scale are unknown."
+   },
+   {
+    "name": "Private 5G and railway (Kavach) 5G networks",
+    "kind": "customer_class",
+    "what": "Tejas has won private 5G deployments for ports and mines in India. It was selected as 5G RAN supplier for a 700 MHz railway pilot on a section of the Delhi-Mumbai corridor, which has now been deployed. It expects to expand if the trial succeeds. These are new customer classes beyond telecom operators.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Reported in the Q3 FY26 call (January 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given. Management says each private 5G deployment is relatively small.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have been selected as a 5G RAN supplier on a section of the Delhi-Mumbai railway corridor for a pilot on the Kavach project that you are all familiar with."
+     },
+     {
+      "doc": "T4",
+      "quote": "We have multiple wins for our private 5G deployments in India for applications in ports and mines."
+     },
+     {
+      "doc": "T1",
+      "quote": "And based on the results of the trial, we expect to expand."
+     }
+    ],
+    "watch": "Railway expansion depends on trial results, and private 5G deals are small."
+   },
+   {
+    "name": "5G-Advanced/6G technology, including integrated sensing",
+    "kind": "technology",
+    "what": "Tejas is investing in 5G-Advanced and 6G, including AI-RAN and integrated sensing and communication. It demonstrated sensing with Qualcomm at IMC 2026, and 266 of its 748 patent filings relate to 5G-Advanced/6G standards. Commercial 6G products are expected only around 2029-30.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Ongoing; ISAC demonstration October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So we expect to have product launches just before that, probably in 2029.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management dates 6G product launches to about 2029, so little revenue is likely within three years.",
+    "earnings_effect": "This is an investment phase: R&D spending is continuing while the company makes losses.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "in collaboration with Qualcomm Technologies is demonstrating Integrated Sensing and Communication (ISAC) at the India Mobile Congress (IMC) 2026."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we expect to have product launches just before that, probably in 2029."
+     }
+    ],
+    "watch": "Timing depends on 3GPP standards and spectrum allotment, both outside the company's control."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-27",
+    "what": "LOI to supply RAN equipment for 18,685 BSNL 4G add-on sites",
+    "customer": "Tata Consultancy Services (for BSNL)",
+    "value_cr": 1537,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "for supply of RAN equipment, accessories & installation materials for BSNL 4G mobile network for 18,685 sites, valued at Rs.1537 Crores."
+   },
+   {
+    "date": "2026-03-30",
+    "what": "Supply of nearly 60,000 TJ1400 IP/MPLS routers for BharatNet Phase III",
+    "customer": "BharatNet Phase III project implementation agencies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F011",
+    "quote": "Altogether, the company will be supplying nearly 60,000 TJ1400 routers for BharatNet Phase III which will be deployed across 55,000+ GPs (Gram Panchayats) and 2000 Blocks in the country."
+   },
+   {
+    "date": null,
+    "what": "Strategic pan-India OTN network order (P1 describes it as declared L1 in the tender)",
+    "customer": "A Government of India Enterprise",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also won a significant order for building a strategic OTN network -- it's a pan-India network for a Government of India Enterprise."
+   },
+   {
+    "date": null,
+    "what": "End-to-end 5G network (RAN, baseband, core) for an operator in South America",
+    "customer": "Operator in South America",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Received purchase order to deliver end-to-end 5G network for an operator in South America"
+   },
+   {
+    "date": "2026-02-26",
+    "what": "Agreement to manufacture and supply 5G massive MIMO radios",
+    "customer": "NEC Corporation",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F008",
+    "quote": "today announced that it has signed an agreement with NEC Corporation to manufacture and supply 5G massive MIMO radios."
+   },
+   {
+    "date": "2026-03-16",
+    "what": "4G RAN supply for a mobile network expansion in South Asia",
+    "customer": "Mobile operator in South Asia",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F010",
+    "quote": "today announced that the company has received a purchase order to supply its state-of-the-art 4G RAN (Radio Access Network) solutions for a mobile network in South Asia."
+   },
+   {
+    "date": null,
+    "what": "LOI for IP routers to upgrade the BharatNet middle-mile network in three states",
+    "customer": "SI partner (BharatNet)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Received LOI from an SI partner to supply IP Routers for upgrading the BharatNet middle-mile network in three states"
+   },
+   {
+    "date": null,
+    "what": "Selected as DWDM vendor (400G optical) for a new pan-African Tier-1 operator",
+    "customer": "Tier-1 pan-African telecom operator",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Selected as a DWDM vendor by a tier-1 pan-African telecom operator in Africa"
+   },
+   {
+    "date": "2026-12-02",
+    "what": "TJ1600 optical transport deployed on Telecom Egypt's live network",
+    "customer": "Telecom Egypt",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F034",
+    "quote": "today announced the successful deployment of its high-capacity optical transport solution on Telecom Egypt's live network after extensive validation of its 400 Gbps transmission performance and reliability against Telecom Egypt's technical specifications."
+   },
+   {
+    "date": null,
+    "what": "5G RAN supplier for the Kavach railway pilot",
+    "customer": "Indian Railways (Delhi-Mumbai corridor section)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "We have been selected as a 5G RAN supplier on a section of the Delhi-Mumbai railway corridor for a pilot on the Kavach project that you are all familiar with."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2315,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "Order book at end of Q2: INR 2,315 Cr (1,529 Cr in Q1FY27)"
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "NEC Corporation",
+    "what": "Licence of massive MIMO 5G radio technology, supply agreement, and role as radio development partner for NEC's future radios",
+    "opens": "Access to NEC's international customers, especially in Japan and Europe, and a massive MIMO radio portfolio",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "But as we have announced, we have licensed the massive MIMO 5G radio technology from NEC. And we have started to supply that technology to some of their customers."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Rakuten Symphony",
+    "what": "Open RAN partnership with multiple POCs",
+    "opens": "International Open RAN opportunities",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "And with Rakuten Symphony, we have partnered with Open RAN Solutions, and we have multiple ongoing POCs across the world, and one of them was completed successfully very recently."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "A global Tier-1 telco (unnamed)",
+    "what": "Joint R&D project in 5G",
+    "opens": "Possible future product business with a Tier-1 operator",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We were also selected by a global Tier 1 telco for a joint R&D project in 5G."
+   },
+   {
+    "date": "2026-10-08",
+    "kind": "technology_tie_up",
+    "with": "Qualcomm Technologies",
+    "what": "Joint demonstration of 6G integrated sensing and communication",
+    "opens": "6G sensing capability",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "in collaboration with Qualcomm Technologies is demonstrating Integrated Sensing and Communication (ISAC) at the India Mobile Congress (IMC) 2026."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Prasar Bharati and FreeStream",
+    "what": "Field trials of D2M broadcast equipment",
+    "opens": "A position in a possible D2M rollout",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "And this was also a significant milestone where along with Prasar Bharati and FreeStream, we were engaged in extensive field trials for our broadcast equipment."
+   },
+   {
+    "date": "2026-04-01",
+    "kind": "mou",
+    "with": "IIT Gandhinagar",
+    "what": "Research and skilling MoU and telecom Centre of Excellence",
+    "opens": "R&D and talent pipeline",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "today announced that it has signed a Memorandum of Understanding (MoU) with the Indian Institute of Technology Gandhinagar (IITGN) to catalyze innovation, research, and skill development in emerging telecom technologies."
+   },
+   {
+    "date": "2026-05-21",
+    "kind": "mou",
+    "with": "Maharashtra Information Technology Corporation (MahaIT)",
+    "what": "Training and certification of engineering students in telecom",
+    "opens": "Talent pipeline",
+    "value_cr": null,
+    "doc": "F021",
+    "quote": "today announced that it has signed a Memorandum of Understanding (MoU) with the Maharashtra Information Technology Corporation Limited (MahaIT) to jointly impart world-class training and certification in emerging telecom technologies to engineering students across Maharashtra, especially in the underserved regions of the state."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI is driving traffic growth and upgrades of optical, data-center interconnect and access networks",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So this introduction of AI for pretty much everything that we do today has led to significant growth in the traffic. So AI has increased the traffic by 20x."
+   },
+   {
+    "condition": "5G rollouts in emerging markets are expected to continue to 2030",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So looking forward, some of the key business drivers in wireless continues to be the expansion of 5G deployment in emerging markets and the 5G rollouts, which are supposed to continue until 2030."
+   },
+   {
+    "condition": "Indian private operators have largely finished their 4G/5G build-outs, so wireless entry there waits for the next phase",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So I think if you look at it, by the time we were delivering BSNL, a lot of the Indian operators had already built their 4G and 5G networks, right?"
+   },
+   {
+    "condition": "Competitive, low pricing in the Indian telecom equipment market",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So, the price levels in India are quite different and quite challenging as compared to international markets."
+   },
+   {
+    "condition": "Higher memory prices and lead times; the company is renegotiating prices with customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Yes. The cost of memory does impact the cost of our products, even though it's a small component of our product cost."
+   }
+  ],
+  "summary": "The most important new thing at Tejas is its move into international wireless. It has 5G radios supplied with NEC, a first end-to-end 5G network order in South America and a 4G order in South Asia. International sales, described as largely wireless, were half of Q1 FY27 revenue of ₹402 crore but only 12% of Q2 revenue, and just 4% of the ₹2,315 crore order book, so the business is real but lumpy. The nearer-term swing factor is the ₹1,537 crore BSNL 4G add-on order, about 106% of the last four quarters' sales of ₹1,448 crore. It is more of the same business, already in shipment, and should mainly cut inventory and debt. Later, management expects higher-margin, eight-year BSNL AMC revenue, though it has not disclosed its value. Smaller or earlier-stage new items are the TJ1600-D3 data center interconnect product and in-data-center switching, private 5G and railway Kavach pilots, D2M broadcast radios (a stated ~₹8,500 crore nationwide TAM but no tender yet) and 6G work expected to yield products only around 2029. Management says international and AMC work carry higher margins and targets quarterly positive EBITDA, which it said in July was 12-18 months away. Against that, the company lost ₹207 crore in Q2 FY27 on net debt of ₹4,384 crore. Repeat international orders, the size of the AMC contracts and the timing of the D2M and data-center opportunities are all unproven.",
+  "nothing_new_because": null
+ }
+}

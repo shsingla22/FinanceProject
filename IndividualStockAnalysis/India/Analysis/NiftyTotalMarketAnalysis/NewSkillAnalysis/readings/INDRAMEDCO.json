@@ -1,0 +1,201 @@
+{
+ "symbol": "INDRAMEDCO",
+ "stamp": "dd47d064236c150d8c128bb5376b27bc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:28",
+ "usage": {
+  "input": 90162,
+  "output": 3052,
+  "seconds": 25
+ },
+ "cost_usd": 0.421688,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1556.0,
+   "sales_prev_ttm_cr": 1405.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 413.0,
+   "sales_growth_latest_quarter": 0.08398950131233596,
+   "opm_pct": 19.0,
+   "industry": "Hospital",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 980
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Indraprastha Medical Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106518140",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Mr Mr. Harsh Pati Singhania as Non- Executive Independent Director of the company w.e.f. February 03, 2026.",
+    "doc_id": "106518201",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Mr Mr. Salil Singhal as Non- Executive Independent Director of the company w.e.f. February 08, 2026.",
+    "doc_id": "106518209",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Ms Vineeta Rai as Non- Executive Independent Director of the company w.e.f. February 08, 2026.",
+    "doc_id": "106518212",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Ms Madhumita Ganguli as Non- Executive Independent Director of the company w.e.f. Jun 09, 2026.",
+    "doc_id": "106518218",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Updates — ''.",
+    "doc_id": "106525857",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106577183",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Indraprastha Medical Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618995",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Indraprastha Medical Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729249",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106729307",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106761406",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Indraprastha Medical Corporation Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834538",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106846333",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indraprastha Medical Corporation runs Indraprastha Apollo Hospitals, a multi-speciality hospital at Sarita Vihar in New Delhi, and a second hospital in Noida. It began in 1988 as a public-private joint venture between the Government of NCT of Delhi and the Apollo Hospitals Group, and it has no subsidiaries, associates or joint ventures. It treats domestic and international patients across cardiac care, oncology, neurosciences, gastroenterology, orthopaedics and transplants, and it reports no segment split. Income from operations grew 9.3% to ₹1,482.51 crore in FY2025-26, profit after tax grew 14% to ₹183.62 crore, and foreign exchange earnings, mainly from international patients, were ₹281.28 crore.",
+  "new": [],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "The long-running free-treatment litigation remains unresolved. The Delhi High Court ordered that the free treatment the hospital must give includes medicines and consumables. The company has appealed to the Supreme Court, and the Delhi government filed an additional affidavit in February 2026. The final cost to the company is unknown until the Supreme Court decides. In FY26 the hospital treated 48,737 patients under the free category.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The financial impact in the matter can be quantified only after the final decision by the Hon’ble Supreme Court of India."
+   },
+   {
+    "condition": "The Delhi government filed a fresh affidavit in the pending free-patient case before the Supreme Court. This shows the matter is still active.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F006",
+    "quote": "Noted additional Affidavit filed by Govt. of NCT of Delhi in the pending Free Patient Matter i.e., SLP (C) No. 29482/2009."
+   },
+   {
+    "condition": "Wider health insurance coverage is expected to raise hospitalisation rates and demand for advanced treatment.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "As insurance coverage expands, healthcare utilisation and hospitalisation rates are expected to increase, supporting sustained demand for preventive care, diagnostics and advanced treatments."
+   },
+   {
+    "condition": "India's medical value travel is growing. The company already earns ₹281.28 crore a year in foreign exchange, about a fifth of its sales, so this matters to it.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "India’s cost competitiveness and clinical expertise continue to support medical value travel growth"
+   },
+   {
+    "condition": "Hospital chains plan large bed additions across the sector. Listed chains are expected to add about 24,500–25,500 beds over FY26–FY29, and smaller chains 8,000–9,000. The documents do not call this a headwind; treating it as more competition for a single-campus operator is this analysis's reading.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "In addition, smaller hospital chains are projected to add 8,000–9,000 beds during the same period, reflecting broad-based expansion across the sector."
+   }
+  ],
+  "summary": "The documents show nothing genuinely new at Indraprastha Medical Corporation. It is the same two-site hospital business, growing steadily. Sales were ₹1,556 crore over the last four quarters, up about 11% on the previous four quarters. The latest quarter was ₹413 crore, up 8.4%, with a 19% operating margin. The only additions named in FY26 are routine clinical equipment: a nerve monitor, dental scanners, a neuromuscular monitor and a bed-cycling trainer. There is no new business line, capacity, acquisition, partnership or order book. The headline figures in the opening letter, such as 42 robotic systems, the Apollo 24|7 platform and 78 hospitals, describe the wider Apollo group, not this company. The main open issues are industry conditions: the Supreme Court case on free treatment for government-referred patients, which could raise costs by an amount the company says cannot yet be quantified; supportive demand from insurance growth and medical travel; and a large wave of new beds from other hospital chains.",
+  "nothing_new_because": "The documents describe only routine equipment upgrades and continued operation of the existing Delhi and Noida hospitals, with no new business, capacity, geography, partnership or large contract."
+ }
+}

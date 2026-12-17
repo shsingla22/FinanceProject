@@ -1,0 +1,934 @@
+{
+ "symbol": "WAAREERTL",
+ "stamp": "a3a00f7f330fed33e5330b96b8c6096e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:15:17",
+ "usage": {
+  "input": 122567,
+  "output": 13713,
+  "seconds": 107
+ },
+ "cost_usd": 0.764528,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3935.0,
+   "sales_prev_ttm_cr": 2215.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1058.0,
+   "sales_growth_latest_quarter": 0.3651612903225807,
+   "opm_pct": 15.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 628
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106832362",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717542",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106599755",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106506082",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-19",
+    "title": "Investor presentation",
+    "doc_id": "106822259",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-22",
+    "title": "Investor presentation",
+    "doc_id": "106707209",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106435143",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Intimation under Regulation 30 of the SEBI (Listing Obligations and DisclosureRequirements) Regulations, 2015-Signing of PPA by Wholly Owned Subsidiary'.",
+    "doc_id": "106469643",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475480",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106482273",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106483852",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106491742",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Resignation — Resignation of Mr Kamlesh Harchandani as Other of the company w.e.f. January 09, 2026.",
+    "doc_id": "106493980",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106497102",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Board meeting held on January 14, 2026.",
+    "doc_id": "106497706",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Outcome of Board Meeting — Waaree Renewable Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106497710",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Press Release — a press release dated 0 ,",
+    "doc_id": "106497711",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106501168",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Outcome of Board Meeting — Board meeting held on January 26, 2026.",
+    "doc_id": "106507528",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 26, 2026.",
+    "doc_id": "106507530",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "General Updates — Proposed Acquisition of a Company",
+    "doc_id": "106507531",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-26",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106507532",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Credit Rating Rational from CARE(Credit Rating Agency)",
+    "doc_id": "106523877",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106554078",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 13, 2026.",
+    "doc_id": "106556890",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Waaree Renewable Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106591926",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — Appointment of Internal Auditor for FY 2026-27",
+    "doc_id": "106591933",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "General Updates — Appointment of Statutory Auditors for a period of 5 consecutive years",
+    "doc_id": "106591935",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Press Release\".",
+    "doc_id": "106591942",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 16, 2026 for Appointment of Internal and Statutory Auditor.",
+    "doc_id": "106591952",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Agreements — Agreements",
+    "doc_id": "106612612",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106628181",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106657368",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Update on Acquisition of Associated Power Structures Private Limited (formerly known as Associated Power Structures Limited)",
+    "doc_id": "106663342",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106665836",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Completion of Acquisition of Associated Power Structures Private Limited (formerly known as Associated Power Structures Limited) ( APSPL ).",
+    "doc_id": "106666695",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Waaree Renewable Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106707131",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release \".",
+    "doc_id": "106707165",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106711251",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712026",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106727116",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106733919",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 27, 2026.",
+    "doc_id": "106759389",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759398",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Sale or disposal — Sale of Wholly Owned Subsidiary",
+    "doc_id": "106759402",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106760366",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'BRSR'.",
+    "doc_id": "106763248",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Updates — 'Letter to shareholders'.",
+    "doc_id": "106763251",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — Incorporation of Step Down Wholly Owned Subsidiary",
+    "doc_id": "106779639",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "General Updates — Incorporation of Step Down Wholly Owned Subsidiary",
+    "doc_id": "106780070",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106798553",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106811667",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106818739",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Waaree Renewable Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106822234",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Please find attached herewith Press Release for the quarter and half year ended 30th September 2026\".",
+    "doc_id": "106822246",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release (Revised) — a revised press release dated October 19, 2026, titled \"Revised Press Release for the quarter and half year ended 30th September 2026\".",
+    "doc_id": "106822441",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106826472",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106830135",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836572",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106836855",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106838775",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106852050",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106869638",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106872005",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878666",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879203",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 12, 2026.",
+    "doc_id": "106885607",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Appointment — Appointment of Mr Madhavan Venkataveera Raghavan as Chief Executive Officer of the company w.e.f. December 14, 2026.",
+    "doc_id": "106885608",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106885609",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Waaree Renewable Technologies (a subsidiary of Waaree Energies) is mainly an engineering, procurement and construction (EPC) contractor. It builds large ground-mounted solar plants for private developers, group companies and a few public-sector clients, and it also earns small recurring income from operation and maintenance (O&M, about 1.5 GWp) and its own solar power plants (82.82 MWp). Until FY26, EPC was about 97-98% of revenue; FY26 revenue was ₹3,331 crore at a 19.24% EBITDA margin. Since June 2026 it also consolidates Associated Power Structures (APSPL), a 55%-owned transmission and distribution (T&D) EPC and tower-making company. An analyst on the Q2 FY27 call put the quarter's solar-to-T&D mix at about 60:40, and management did not dispute it.",
+  "new": [
+   {
+    "name": "Transmission & distribution EPC via 55% acquisition of Associated Power Structures (APSPL)",
+    "kind": "acquisition",
+    "what": "In June 2026 the company completed buying 55% of APSPL for about ₹1,225 crore, about 75% of it funded with debt. APSPL is a 30-year-old maker of transmission towers and EPC contractor for transmission lines and substations, with 108,000 MTPA of fabrication and galvanising capacity. This takes the company from pure solar EPC into grid and power-evacuation work. Q2 FY27 was the first full quarter of consolidation, and the effect was already large in both revenue and costs.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Binding term sheet approved 26 January 2026; acquisition completed 18 June 2026 (about 12 days consolidated in Q1 FY27, first full quarter in Q2 FY27).",
+    "numbers": {
+     "revenue_cr": 1995,
+     "revenue_period": "APSPL's previous financial year (FY26, before acquisition), as stated by the CFO",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 2200,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management targets T&D margins of around 9% to 10% that 'should be improving in the coming quarters', and says it will 'try to maintain around 15% of the margin for the financial year' at the consolidated level.",
+     "market": "APSPL is pursuing 'more than INR20,000 crores worth of order pipeline'; the National Electricity Plan has about ₹4.9 lakh crore of transmission capex planned for FY2027-32."
+    },
+    "numbers_note": "The acquisition consideration of ~₹1,225 crore (F016) is a purchase price, not capex. The order book of ₹2,200 crore+ is as of 30 September 2026. The ~40% share of Q2 sales comes from an analyst's question, not from a company figure.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "APSPL alone had about ₹1,995 crore of revenue last year. That is about half of the company's trailing four-quarter sales of ₹3,935 crore, which already include one full quarter of APSPL. APSPL also has ₹2,200 crore of T&D orders and a ₹20,000 crore pipeline, so it already looks like roughly a third or more of consolidated sales.",
+    "earnings_effect": "This is lower-margin business, around 9-10% EBITDA against about 19% in solar EPC. It is also acquisition-debt funded. Consolidated EBITDA margin fell to 15.12% in Q2 FY27 from 20.39% a year earlier. Finance cost rose from ₹9.59 crore in Q1 to ₹36.83 crore in Q2, depreciation rose from ₹5.78 crore to ₹26.97 crore, and quarterly profit after tax fell 30% even though revenue grew 36.5%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last year, they have achieved around INR1,995 crores, means close to INR2,000 crores they've already achieved in the previous year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Margin profile as of now is around 9% to 10%. That is going to improve because -- that we should be improving in the coming quarters."
+     },
+     {
+      "doc": "P1",
+      "quote": "As transmission contribution scales up, consolidated percentage margins may moderate, while the larger revenue base expands the opportunity to grow absolute revenue and operating earnings."
+     }
+    ],
+    "watch": "The margin improvement and debt reduction are only promised, and the acquisition debt and lower T&D margins have so far cut profit even as sales grew."
+   },
+   {
+    "name": "Battery energy storage (BESS) EPC",
+    "kind": "business_line",
+    "what": "The company has begun building grid battery-storage projects, both standalone and paired with solar. It moved from a small 45 MWh job in FY26 to a 350 MW/1,400 MWh order from a group company (May 2026), a 280 MWh order alongside a 291 MWp solar plant (August 2026) and a 200 MW/500 MWh order from an independent power producer (October 2026). It matters because storage is increasingly being required alongside solar.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First small BESS order executed during FY26; large orders from Q1 FY27 onward.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 200,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "CEA estimates India's battery storage requirement at around 208 GWh by 2030; about 144 GWh of BESS projects above 1 MWh were in the pipeline as of May 2026."
+    },
+    "numbers_note": "The ₹200 crore unexecuted BESS order book is as of Q1 FY27 (T2). Later BESS orders (280 MWh, 200 MW/500 MWh) have no stated value. The 1,400 MWh order is from Waaree Forever Energies, a group entity.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The only stated BESS value is a ₹200 crore unexecuted book, which is about 5% of trailing sales of ₹3,935 crore. Later orders are unvalued, so the band rests on this one figure.",
+    "earnings_effect": "Management says BESS margins will be kept in the same range as the company's overall margin.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "This INR2,400 crores is the pure solar EPC and remaining INR200 crores is from the BESS EPC."
+     },
+     {
+      "doc": "T2",
+      "quote": "I will keep in the same range with the overall margin of the company, which we decide when we take the order."
+     },
+     {
+      "doc": "F054",
+      "quote": "has received a Letter of Award (LOA) for execution of Engineering, Procurement and Construction (EPC) works of a Battery Energy Storage Project (BESS) Project with a capacity of 200 MW / 500MWh."
+     }
+    ],
+    "watch": "The largest BESS order came from a group company, and BESS margins and risk on these much bigger projects are not yet shown in reported results."
+   },
+   {
+    "name": "Own solar power plants (independent power producer assets)",
+    "kind": "business_line",
+    "what": "The company is moving away from being purely asset-light by building its own solar plants to earn long-term power-sale income. It has 82.82 MWp operating and is setting up another 233.6 MWp. A wholly owned subsidiary, Sunsational Power, signed a 300 MW power purchase agreement with a global technology company and is developing an additional 450 MWp; that subsidiary has given the company a 450 MWp EPC order.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About 54 MWp operating by FY26; 82.82 MWp by Q1 FY27; power purchase agreement signed December 2025.",
+    "numbers": {
+     "revenue_cr": 26,
+     "revenue_period": "FY26 (from about 54 MW operating)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said 'in overall revenue stream, the percentage will be very less actually.'",
+     "market": null
+    },
+    "numbers_note": "Management gave a generic cost of ₹3-3.5 crore per MWp for solar plants, not a capex figure for this programme. Earlier plants were funded from internal cash; the funding for the 450 MWp is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Own plants earned about ₹26 crore in FY26 from roughly 54 MWp, under 1% of trailing sales of ₹3,935 crore. Capacity is planned to rise to about 766 MWp (82.82 + 233.6 + 450), but management calls the revenue share 'very less'.",
+    "earnings_effect": "Management describes power sales as more profitable and long-lived, but the plants need capital. Group-internal EPC for its own subsidiary is eliminated on consolidation.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "has executed a long-term Power Purchase Agreement (PPA) for a 300 MW Inter-State Transmission System (ISTS) connected Solar power project."
+     },
+     {
+      "doc": "T4",
+      "quote": "it is getting into more profitable and giving a revenue stream for the company for next 20 years, 25 years."
+     }
+    ],
+    "watch": "The plants are capital-heavy for an asset-light contractor, and EPC work for its own subsidiary adds no consolidated revenue."
+   },
+   {
+    "name": "Entry into Australia and New Zealand",
+    "kind": "geography",
+    "what": "The company signed an Early Contractor Involvement agreement, in a consortium with two local firms, for a utility-scale solar-plus-battery project in New Zealand. It describes this as its strategic entry into the Australia and New Zealand market. This is preliminary work only; the developer may later sign the EPC contract with the consortium. As of FY26 the company executed no overseas projects.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement signed 27 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management says it follows around 9 GW of international order pipeline."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No contract value or revenue is stated; only a 9 GW international pipeline is mentioned.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F034",
+      "quote": "This marks the Company’s strategic entry into the Australia and New Zealand (ANZ) renewable energy market."
+     }
+    ],
+    "watch": "The agreement covers preliminary work only, and the EPC contract may never be signed."
+   },
+   {
+    "name": "APSPL's new Azamnagar tower and galvanising plant",
+    "kind": "capacity",
+    "what": "APSPL is building a 100,000 MTPA facility at Azamnagar, Gujarat. This nearly doubles its current 108,000 MTPA tower and structure capacity. The presentation notes galvanisation is operating at high utilisation, so the plant gives the T&D business room to grow.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Under construction as of Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex or commissioning date is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant adds 100,000 MTPA to 108,000 MTPA of existing capacity, but no revenue per tonne or timeline is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are expanding our manufacturing capabilities through the additional facility of Azamnagar with a capacity of 1 lakh metric tons."
+     }
+    ],
+    "watch": "No cost or start date is disclosed, and it adds investment to an already debt-funded subsidiary."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-26",
+    "what": "Two ground-mounted solar EPC contracts of 800 MWac / 1,082 MWp, later revised to 1,109 MWp",
+    "customer": "One of India’s leading Renewable Energy companies",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F033",
+    "quote": "has received two Letters of Award (LOA for execution of Engineering, Procurement and Construction (EPC) works for two ground-mounted Solar PV plants of 400 MWac / 530 MWp and 400 MWac / 552 MWp respectively, aggregating 800 MWac / 1,082 MWp."
+   },
+   {
+    "date": "2026-05-18",
+    "what": "350 MW / 1,400 MWh battery storage EPC with two years of O&M",
+    "customer": "Waaree Forever Energies Private Limited (group entity)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F026",
+    "quote": "has signed turnkey Contract for the execution of Engineering, Procurement and Construction (EPC) works for 350MW/1400MWh BESS Order with Two years of operation and maintenance services."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "200 MW / 500 MWh battery storage EPC",
+    "customer": "A leading Independent Power Producer (IPP) Company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F054",
+    "quote": "has received a Letter of Award (LOA) for execution of Engineering, Procurement and Construction (EPC) works of a Battery Energy Storage Project (BESS) Project with a capacity of 200 MW / 500MWh."
+   },
+   {
+    "date": "2026-06-08",
+    "what": "300 MW / 450 MWp solar EPC with two years of O&M for its own power-producing subsidiary",
+    "customer": "Sunsational Power Private Limited (wholly owned subsidiary)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "has signed LOA of the execution of Engineering, Procurement and Construction (EPC) contract for 300MW/450MWp Ground Mount Solar project with Two years of operation and maintenance services from its wholly-owned subsidiary."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "450 MWp solar EPC",
+    "customer": "A leading Independent Power Producer (IPP) Company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F052",
+    "quote": "has received a Letter of Award (LOA) for execution of Engineering, Procurement and Construction (EPC) works for Solar Power Project of 450 MWp."
+   },
+   {
+    "date": "2026-03-10",
+    "what": "300 MWac / 420 MWp ground-mounted solar EPC",
+    "customer": "Company involved in power generation using renewable energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F018",
+    "quote": "has signed Contract for the execution of Engineering, Procurement and Construction (EPC) works of Ground Mount Solar PV Plant of 300MWac/420MWp."
+   },
+   {
+    "date": "2026-08-28",
+    "what": "291 MWp solar plus 280 MWh battery storage EPC",
+    "customer": "One of India’s Thermal Power Generating Company",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F040",
+    "quote": "Engineering, Procurement and Construction (EPC) works for ground-mounted Solar PV project of 291 MWp and 280 MWh Battery Energy Storage System (BESS)."
+   },
+   {
+    "date": "2026-11-07",
+    "what": "285 MWp solar EPC work order",
+    "customer": "A leading Independent Power Producer (IPP) Company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F056",
+    "quote": "has signed Work Order for execution of Engineering, Procurement and Construction (EPC) works for Solar Power Project of 285 MWp."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "210 MWp (150 MWac) turnkey solar EPC with two years of O&M",
+    "customer": "Solaris Horizon Energy Private Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "has signed turnkey Contract for the execution of Engineering, Procurement and Construction (EPC) works for 210MWp (150MWac) Order with Two years of operation and maintenance services."
+   },
+   {
+    "date": "2025-12-31",
+    "what": "28.60 MWac / 39.80 MWp turnkey solar EPC (largest order with a stated value)",
+    "customer": "Private Limited Company",
+    "value_cr": 96.51,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Approximately INR 96.51 Cr. (Excl."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5500,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As of 30th September 2026, our consolidated unexecuted order book stands at more than INR5,500 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-26",
+    "kind": "acquisition",
+    "with": "Associated Power Structures Private Limited (APSPL)",
+    "what": "Purchase of about 55% through primary and secondary shares; completed 18 June 2026, about 75% debt-funded",
+    "opens": "Transmission line, substation and lattice tower EPC and manufacturing, a segment the company was not in",
+    "value_cr": 1225,
+    "doc": "F016",
+    "quote": "to enter into a binding term sheet for acquisition of ~55% of the stake in the equity share capital of Associated Power Structures Limited (“ASPL”) for a total consideration of INR ~1,225 crores mix of primary & secondary"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "partnership",
+    "with": "A special purpose vehicle of a leading global independent power producer, in consortium with two New Zealand companies",
+    "what": "Early Contractor Involvement agreement for a solar-plus-battery project in New Zealand",
+    "opens": "First entry into the Australia and New Zealand market",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "has signed an Early Contractor Involvement (ECI) Agreement with a Special Purpose Vehicle of a leading global Independent Power Producer (IPP) (Principal), for development of utility-scale solar photovoltaic (PV) project integrated with a Battery Energy Storage System (BESS) in New Zealand, in consortium with two experienced local companies."
+   },
+   {
+    "date": "2025-12-16",
+    "kind": "partnership",
+    "with": "A leading global technology company (unnamed), through subsidiary Sunsational Power",
+    "what": "Long-term power purchase agreement for a 300 MW grid-connected solar project",
+    "opens": "A large anchor customer for the company's own power plants",
+    "value_cr": null,
+    "doc": "F002",
+    "quote": "has executed a long-term Power Purchase Agreement (PPA) for a 300 MW Inter-State Transmission System (ISTS) connected Solar power project."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Battery storage is becoming essential alongside solar, with a large national requirement",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The CEA estimates India's battery storage requirement at around 208 gigawatt hours by 2030, and the project pipeline is building up with this."
+   },
+   {
+    "condition": "Government approval of Green Energy Corridor Phase 3 for transmission build-out",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Furthermore, the Union Cabinet recently approved the Green Energy Corridor Phase 3 scheme with a total outlay of around INR1.86 lakh crores."
+   },
+   {
+    "condition": "India's solar installations remain strong",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And to be more specific, last year, installation was around 44 gigawatt. And by H1, we have already achieved more than 20 gigawatt."
+   },
+   {
+    "condition": "Developers are slow to hand over land and grid connections, which delays execution",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "However, during the current quarter, because of some land portion handover delay, this has been a case in this quarter."
+   },
+   {
+    "condition": "More competitors are entering solar EPC",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "No. Actually, there are -- competition is always good for the industry. But as far as we are concerned, we are only taking those projects which are really profitable and suits our risk/reward metrics."
+   }
+  ],
+  "summary": "The biggest new thing is transmission and distribution work, bought through the 55% acquisition of APSPL for about ₹1,225 crore. APSPL earned about ₹1,995 crore last year, roughly half of the company's trailing sales of ₹3,935 crore, and has a ₹2,200 crore T&D order book. That is why trailing sales are up 78% and Q2 revenue rose 36.5%. But the new business earns about 9-10% EBITDA against about 19% in solar, and it came with acquisition debt. As a result, the Q2 EBITDA margin fell to 15.12%, interest and depreciation multiplied, and quarterly profit fell about 30%. Battery-storage EPC is a second, smaller new line, with large first orders (including 1,400 MWh from a group company) but only about ₹200 crore of stated value. The company's own solar plants, now 82.82 MWp with more under construction, and a first New Zealand engagement are early and small. A data-centre subsidiary was formed and then transferred to the parent in October 2026, so that is no longer part of this company. Still unproven: whether T&D margins actually improve, whether debt comes down, and whether the solar EPC business recovers from the Q2 slowdown caused by developer land delays.",
+  "nothing_new_because": null
+ }
+}

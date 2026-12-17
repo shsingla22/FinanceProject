@@ -1,0 +1,365 @@
+{
+ "symbol": "IFCI",
+ "stamp": "2d422ba889706b8008fae7cfaa4d8ded",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:19:07",
+ "usage": {
+  "input": 91611,
+  "output": 6947,
+  "seconds": 55
+ },
+ "cost_usd": 0.505384,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1986.0,
+   "sales_prev_ttm_cr": 2015.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 733.0,
+   "sales_growth_latest_quarter": -0.0027210884353741083,
+   "opm_pct": 58.0,
+   "industry": "Financial Institution",
+   "broad_industry": "Finance",
+   "market_value_rank": 374
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — IFCI Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437453",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Change in Management — change in Management - Change in KMP",
+    "doc_id": "106437835",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — ''Sale of Stake in North Eastern Development Finance Corporation (NEDFi)\"",
+    "doc_id": "106482765",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed - the Company has received an order under Section 154 of the Income-Tax Act, 1961.",
+    "doc_id": "106489287",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — IFCI Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511512",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Change in Management — change in Management - Re-appointment of Chief Risk Officer (CRO) of the Company",
+    "doc_id": "106547496",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106573398",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Appointment — Appointment of Shri Manikumar Sivaramakrishnan as Deputy Managing Director (DMD) of the company w.e.f. April 06, 2026.",
+    "doc_id": "106580648",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — IFCI Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602426",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-10",
+    "title": "Cessation — Cessation of Shri Umesh Kumar Garg as Non- Executive Independent Director of the company w.e.f. May 10, 2026.",
+    "doc_id": "106616134",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — IFCI Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736736",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Appointment — Appointment of M/s Dhawan & Co as Statutory Auditor of the company for FY 2026-27 w.e.f. September 08, 2026.",
+    "doc_id": "106774822",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Appointment — Appointment of Mr Dilip Singh Punia (DIN: 11943788) as Non- Executive Independent Director of the company w.e.f. September 11, 2026.",
+    "doc_id": "106780722",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Addendum — Addendum to the Notice of 33rd Annual General Meeting (AGM) scheduled on September 25, 2026.",
+    "doc_id": "106782251",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Retirement — Retirement of Prof. Narayanaswamy Balakrishnan as Non-Executive, Non Independent Director of the Company w.e.f. September 25, 2026.",
+    "doc_id": "106794844",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — IFCI Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856865",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Update under Regulation 30 of SEBI LODR.",
+    "doc_id": "106865115",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Appointment — Appointment of Shri Amar Nath (DIN 05130108) as Non- Executive Non Independent Director of the company w.e.f. November 21, 2026.",
+    "doc_id": "106868257",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IFCI is a Government of India–controlled financial institution (72.57% government-owned) registered as a non-deposit-taking NBFC. Its original business is lending to industry, but it did not sanction or disburse any new loan in FY 2025-26. Its income now comes mainly from recoveries of bad loans, treasury, dividends, rent and advisory fees for government schemes. Consolidated, it also includes subsidiaries such as Stock Holding Corporation of India (StockHolding, 52.86% owned, its material subsidiary), broking (IFIN), venture capital (IVCF), factoring and infrastructure/real estate (IIDL). Standalone total income was ₹924.07 crore in FY 2025-26 against ₹2,134.27 crore consolidated. The company reports a single segment and gives no split of sales by business. Its capital adequacy ratio is negative at (-)18.78%, and its long-term debt is rated B+ to BB.",
+  "new": [
+   {
+    "name": "Advisory and project management for government schemes (PLI and others)",
+    "kind": "business_line",
+    "what": "IFCI acts as Project Management Advisor or Nodal Agency for 10 of the 14 Production Linked Incentive (PLI) schemes and for other government schemes. It lists about 20 such mandates, including the India Semiconductor Mission, PM E-DRIVE and the Sugar Development Fund. In FY 2025-26 it won new assignments under the rare-earth permanent magnet (REPM) scheme and portal development work for the Electronic Component Manufacturing Scheme (ECMS). With lending halted, this fee business is one of the few growing operating income lines.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Earlier years (for example FAME-II and the PLI schemes); new REPM and ECMS assignments added during FY 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "PMA for 10 out of the 14 PLI schemes, plus other Government of India schemes"
+    },
+    "numbers_note": "The documents give no separate figure for advisory income.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No advisory revenue, fee or order value is disclosed. The business cannot be sized against consolidated sales of ₹1,986 crore over the last four quarters.",
+    "earnings_effect": "The Boards' Report names higher advisory income as one of the reasons standalone profit after tax improved to ₹51.71 crore from ₹43.80 crore. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "At present, IFCI is the Project Management Advisor (PMA) for 10 out of the 14 PLI schemes."
+     },
+     {
+      "doc": "R1",
+      "quote": "As part Your Company’s strategy to diversify into advisory services, Your Company has continued to bag assignments under various Government of India schemes during FY 2025–26, including the Scheme to Promote Manufacturing of Sintered Rare Earth Permanent Magnets (REPM), and the Electronic Component Manufacturing Scheme (ECMS) for portal development work."
+     },
+     {
+      "doc": "R1",
+      "quote": "The improvement in profitability was primarily attributable to higher dividend income, rental income, advisory income,"
+     }
+    ],
+    "watch": "The mandates depend on government schemes with fixed tenures (the drone PLI scheme has already ended), and no revenue is disclosed to show their scale."
+   },
+   {
+    "name": "StockHolding Services tie-up with Department of Posts",
+    "kind": "customer_class",
+    "what": "StockHolding Services Limited, a step-down subsidiary, entered into a business tie-up with the Department of Posts. The tie-up gives post office customers online access to capital market products. This opens a new mass retail distribution channel for the group's broking and distribution business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "During 2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No customer numbers, revenue or targets are given for the tie-up.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "StockHolding Services Limited (SSL) has also entered into a business tie-up with Department of Posts to provide online access for Post office customers to capital market products, expanding financial inclusion and distribution reach."
+     }
+    ],
+    "watch": "There is no evidence yet that post office customers are actually opening accounts or trading."
+   },
+   {
+    "name": "StockHolding custody-banking alliance with SBI and IDFC First Bank",
+    "kind": "partnership",
+    "what": "StockHolding, the material subsidiary, formed a strategic alliance with State Bank of India and IDFC First Bank. The alliance offers a combined custody and banking proposition to foreign and domestic institutional investors. It extends the existing custody business with banking services the company could not offer alone.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported in the FY 2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, client numbers or revenue are disclosed for the alliance.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "StockHolding has established a strategic alliance with State Bank of India and IDFC First Bank to offer seamless Custody-Banking proposition for both foreign and domestic institutional investors."
+     }
+    ],
+    "watch": "It is unproven whether the alliance wins new institutional clients or only repackages existing custody business."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "New advisory assignments under the Rare Earth Permanent Magnets scheme and portal development work for the Electronic Component Manufacturing Scheme",
+    "customer": "Government of India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "As part Your Company’s strategy to diversify into advisory services, Your Company has continued to bag assignments under various Government of India schemes during FY 2025–26, including the Scheme to Promote Manufacturing of Sintered Rare Earth Permanent Magnets (REPM), and the Electronic Component Manufacturing Scheme (ECMS) for portal development work."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "State Bank of India and IDFC First Bank",
+    "what": "Strategic alliance by subsidiary StockHolding for a combined custody and banking offering",
+    "opens": "Combined custody and banking service for foreign and domestic institutional investors",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "StockHolding has established a strategic alliance with State Bank of India and IDFC First Bank to offer seamless Custody-Banking proposition for both foreign and domestic institutional investors."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Department of Posts",
+    "what": "Business tie-up by StockHolding Services Limited",
+    "opens": "Online access to capital market products for post office customers",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "StockHolding Services Limited (SSL) has also entered into a business tie-up with Department of Posts to provide online access for Post office customers to capital market products, expanding financial inclusion and distribution reach."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "University of Mumbai and FICCI",
+    "what": "MoU signed by IFCI Venture Capital Funds Limited",
+    "opens": "Awareness of the venture capital funds it manages; no commercial value stated",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "IFCI Venture Capital Funds Limited (IVCF) signed an MoU with University of Mumbai, The Federation of Indian Chambers of Commerce and Industry (FICCI) for awareness with respect to venture capital funds."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government push for domestic manufacturing through PLI and related schemes, which IFCI administers as advisor",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "PLI Schemes are the cornerstone of the Government of India’s push for achieving an Aatma Nirbhar Bharat."
+   },
+   {
+    "condition": "Government schemes have finite tenures, so advisory mandates expire",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Note: The tenure of the Production Linked Incentive (PLI) Scheme for Drones and Drone Components concluded during FY 2024–25."
+   },
+   {
+    "condition": "Geopolitical risk from the West Asia conflict weighing on growth and markets",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "As per RBI’s Annual Report, 2025-26, geopolitical risk has re-emerged as the dominant drag on global growth in 2026."
+   }
+  ],
+  "summary": "IFCI has stopped lending: it sanctioned and disbursed no new loans in FY 2025-26. It now lives on recoveries (₹397 crore from bad loans and security receipts in the year), treasury, dividends, rent, advisory fees and its subsidiaries, chiefly StockHolding. The main thing that is growing is advisory and project management work for government schemes, where it is advisor for 10 of 14 PLI schemes and added rare-earth magnet and electronic component scheme mandates in FY 2025-26. The documents give no revenue for this work, so it cannot be sized against the ₹1,986 crore of consolidated sales over the last four quarters. The documents do say advisory income helped lift standalone profit to ₹51.71 crore. In the subsidiaries, StockHolding formed a custody-banking alliance with SBI and IDFC First Bank, and its broking arm tied up with the Department of Posts; neither has a stated value. Separately, a proposed merger of IFCI with StockHolding and other group entities has in-principle approval but no further step is described, and IFCI sold its NEDFi stake for ₹121.77 crore (an asset sale, not a new business). Nothing here is proven at scale. The company's negative capital adequacy of (-)18.78% and B+ ratings limit what it can build.",
+  "nothing_new_because": null
+ }
+}

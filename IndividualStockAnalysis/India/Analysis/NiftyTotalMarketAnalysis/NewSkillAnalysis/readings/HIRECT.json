@@ -1,0 +1,935 @@
+{
+ "symbol": "HIRECT",
+ "stamp": "27ae5483ce38948280e3d413ac4f13a5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:29:11",
+ "usage": {
+  "input": 79450,
+  "output": 14275,
+  "seconds": 111
+ },
+ "cost_usd": 0.6033,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1037.0,
+   "sales_prev_ttm_cr": 796.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 294.0,
+   "sales_growth_latest_quarter": 0.2951541850220265,
+   "opm_pct": 8.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 907
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863803",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748623",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636099",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537150",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441907",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-10",
+    "title": "Investor presentation",
+    "doc_id": "106854366",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-11",
+    "title": "Investor presentation",
+    "doc_id": "106737902",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106453301",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2025.",
+    "doc_id": "106461570",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461575",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513717",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513747",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106529844",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bonus — Hind Rectifiers Limited has informed the Exchange that the Board of Directors at its meeting held on February 11, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106529875",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Hind Rectifiers Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529898",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bonus — Hind Rectifiers Limited has informed the Exchange that the Board of Directors at its meeting held on February 11, 2026, have considered and approved bonus at the ratio of 1 : 1, i.e 1 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106529907",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Hind Rectifiers Limited reports robust Q3FY26 financial performance driven by sustained business momentum\".",
+    "doc_id": "106530844",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 13, 2026 - Incorporation of a wholly owned subsidiary in the United Arab Emirates.",
+    "doc_id": "106556742",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — General Updates. - Revised Intimation of Record Date. In our earlier communication dated March 20, 2026, we inadvertently mentioned the value of the new bonus shares as Rs. 10/- (Rupees Ten Only) instead of current face value of the company of Rs. 02/- (Rupees Two Only). We regret this inadvertent error and are submitting this revised intimation to rectify the same. All other details of the afores",
+    "doc_id": "106563797",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — Appointment of Mr Chidambaram Balakrishnan as Chief Global Growth Officer and Senior Management Personnel of the company w.e.f. March 23, 2026.",
+    "doc_id": "106563812",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"Hind Rectifiers Ltd. appoints Mr. Chidambaram Balakrishnan as the Chief Global Growth Officer\".",
+    "doc_id": "106563815",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — a press release dated March 23, 2026, titled \"HIRECT Announces Availability of Advanced Copper Conductors forHigh-Power Transformers from Expanded India Facility\".",
+    "doc_id": "106563817",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Intimation of allotment of 4625 equity shares pursuant to exercise of stock options by the options grantees under the Company''s Stock Option Plan.'.",
+    "doc_id": "106604005",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Hind Rectifiers Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106626294",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026.",
+    "doc_id": "106626383",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026.",
+    "doc_id": "106626384",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106626561",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106626584",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Press Release — a press release dated May 16, 2026, titled \"Hind Rectifiers Limited reports robust financial performance driven by sustained businessmomentum\".",
+    "doc_id": "106626735",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 10, 2026.",
+    "doc_id": "106659535",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Name Change — Hind Rectifiers Limited has informed the Exchange that Board of Directors at its meeting held on June 10, 2026 has approved change of name of the Company to Hirect Limited , subject to approval of the shareholders and approval of the Ministry of Corporate Affairs, and consequent amendments to the Memorandum and Articles of Association of the Company, in accordance with the provisions of the Compan",
+    "doc_id": "106659559",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106659721",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — intimation to the holders of physical securities to furnish KYC details.",
+    "doc_id": "106667000",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — intimation to the holders of physical securities to furnish KYC details. In the previous file the digital signature of the Compliance Officer could not be affixed, hence the revised submission is made.",
+    "doc_id": "106667017",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — sale of part of non-operational Dehradun Plant",
+    "doc_id": "106669862",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — incorporation of a Wholly Owned Subsidiary in Dubai International Financial Centre, United Arab Emirates",
+    "doc_id": "106674838",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — the 68th Annual General Meeting of the Company.",
+    "doc_id": "106694131",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Physical letter to Shareholders pursuant to Regulation 36(1)(b) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106696880",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Name Change — Hind Rectifiers Limited has informed the Exchange that the name has been changed from Hind Rectifiers Limited to Hirect Limited with effect from July 24, 2026.",
+    "doc_id": "106709490",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Bagging/Receiving of orders/contracts — The Company has secured its first development order for Vande Metro (Namo Bharat) trainset from Indian Railways.",
+    "doc_id": "106711210",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Awarding of order(s)/contract(s) — The Company has secured its maiden order for Mainline Electric Multiple Unit (MEMU) trainsets from Modern Coach Factory",
+    "doc_id": "106711241",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Hirect Secures First Vande Metro Development Order, Expands Presence in Next Generation Trainset Applications. \".",
+    "doc_id": "106711720",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Hirect secures maiden MEMU Trainset order, marking entry into next-generation Rail Systems\".",
+    "doc_id": "106711725",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — adoption of new logo.",
+    "doc_id": "106713168",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled - \"Hirect Secures First Order from the United States for Traction Motor Assemblies\".",
+    "doc_id": "106715327",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Hirect Secures Order from the United States for IGBT Converters for the Mining Industry\".",
+    "doc_id": "106718827",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Hind Rectifiers Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736334",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Rahul Rai as Non- Executive Independent Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736565",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Anil Kumar Nemani as Executive Director of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736575",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation — Resignation of Douglas J. Bailey as Global Chief Executive Officer (Senior Management Personnel) of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736584",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Appointment — Appointment of Mr. Chidambaram Balakrishnan as Global Chief Executive Officer and Senior Management Personnel of the company w.e.f. August 11, 2026.",
+    "doc_id": "106736597",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106736720",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106736764",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Hirect Limited reports healthy performance driven by sustained business momentum\".",
+    "doc_id": "106737897",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Name Change — HIRECT: Members of the Exchange are hereby informed that the name of Hind Rectifiers Limited will be changed to Hirect Limited w.e.f. August 18, 2026.",
+    "doc_id": "106738979",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — dispatch of Dividend",
+    "doc_id": "106746652",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — sale of residual part of non-operational Dehradun Plant.",
+    "doc_id": "106791800",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation — Resignation of Mrs Preeti Sharma as Other of the company w.e.f. September 24, 2026.",
+    "doc_id": "106791933",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106791961",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106791997",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Hirect Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854078",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — change in RTA.",
+    "doc_id": "106854095",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "General Updates — issuance of Corporate Guarantee to subsidiary Company",
+    "doc_id": "106854100",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"Hirect Limited reports highest-ever quarterly and half-yearly revenue, driven by strong business momentum\".",
+    "doc_id": "106854381",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-16",
+    "title": "Press Release — a press release dated November 16, 2026, titled \"Hirect receives a letter of acceptance for Appx. &#8377;133.38 Crore Order from Chittaranjan Locomotive Works for IGBT-Based Propulsion Systems \".",
+    "doc_id": "106861851",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Press Release — a press release dated November 18, 2026, titled \"HIRECT receives a letter of acceptance for Appx. &#8377; 136.26 Crore Order from Chittaranjan Locomotive Works for 900 Traction Motors for WAG-9 Electric Locomotives\".",
+    "doc_id": "106864581",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hirect Limited (formerly Hind Rectifiers) makes power electronics and electrical equipment for Indian Railways and railway OEMs, plus industrial rectifiers and power supplies for industries such as steel, chemicals and power. Its railway products include traction transformers, traction motors, auxiliary and hotel-load converters, battery chargers, loco panels and HVAC, and now IGBT propulsion systems. The company says its order book is 'anchored by our core Railway Transformer business', with railway electronics and electromechanical products the next largest parts. Consolidated FY26 revenue was ₹999.1 crore, which includes the loss-making French subsidiary Elventive France (formerly BeLink Solutions) that does EMS, robotics and printed electronics.",
+  "new": [
+   {
+    "name": "Indigenous IGBT propulsion systems for locomotives",
+    "kind": "product",
+    "what": "Hirect has developed its own IGBT-based 3-phase propulsion system for electric locomotives. This is a system-level product, a step up from the components and sub-systems it has supplied so far. It started official 50,000 km field trials on Western Railway and was added to RDSO's UVAM list as a Development Source, and supplies have commenced. After initial orders of about ₹50 crore (roughly 40 systems), it received a ₹133.38 crore letter of acceptance from Chittaranjan Locomotive Works in November 2026 for 78 sets, with deliveries from April 2027 to February 2028.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Trials discussed since at least 2025. Official trials began by February 2026. RDSO development-source listing and first supplies came in H1 FY27. The first large order is dated November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 133.38,
+     "capex_cr": null,
+     "target": "Management said 'at least in the forward-looking year, next year, we expect to gain from the propulsion tender' and that no capex is needed: 'We have enough capacity already built.'",
+     "market": "The company states content per locomotive of ₹5-5.5 crore in its 'Era 3' (propulsion, brake systems), against ₹3-3.5 crore in Era 2 and ₹1.5-1.6 crore in Era 1. Indian Railways 'plans to manufacture 1,700 electric locomotives in the next year'."
+    },
+    "numbers_note": "The ₹133.38 crore is the CLW order alone. Earlier initial propulsion orders were 'roughly about INR50 crores' (February 2026 call). The ₹133.38 crore order is not in the ₹795 crore September 2026 order book.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹133.38 crore CLW order is delivered over about 11 months (April 2027 to February 2028), which is about 13% of trailing sales of ₹1,037 crore. The ~₹50 crore of earlier orders sits on top of that. Further tenders are expected from the 1,700-locomotive programme.",
+    "earnings_effect": "Not stated directly. The company presents propulsion as raising content per locomotive to ₹5-5.5 crore and says no new capex is needed. It gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "F058",
+      "quote": "The order, valued at ₹133.38 crore, further strengthens Hirect's position as a Development Source for propulsion systems under the RDSO's Unified Vendor Approval Module (UVAM)."
+     },
+     {
+      "doc": "P1",
+      "quote": "HIRECT has been included in RDSO's UVAM (Unified Vendor Approval Module) list of Development Source for propulsion system, with supplies already commenced."
+     },
+     {
+      "doc": "T4",
+      "quote": "Valued about roughly about INR50 crores. We have the initial orders on hand."
+     }
+    ],
+    "watch": "Development-source status means a limited share of tenders, and the 50,000 km trial completion has slipped repeatedly. Field performance and margins on a first-generation system are unproven."
+   },
+   {
+    "name": "Complete propulsion packages for trainsets (MEMU and Vande Metro)",
+    "kind": "customer_class",
+    "what": "Hirect won its first trainset orders in July 2026, moving beyond locomotives. One is about ₹60 crore from Modern Coach Factory for complete propulsion systems for 4 MEMU trainsets. The other is about ₹60 crore from Rail Coach Factory, Kapurthala, for one 16-coach Vande Metro (Namo Bharat) trainset. Both cover propulsion, traction transformers, traction motors and TCMS, and the Vande Metro order includes annual maintenance. Both are development orders meant to qualify the company for larger trainset programmes.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 120,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Q1 FY27 presentation projects cumulative MEMU fleet demand of 1,284 (FY26E) rising to 2,045 (FY51E)."
+    },
+    "numbers_note": "₹120 crore is the company's stated combined value (~₹60 crore each). Execution runs ~21-24 months.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹120 crore over about two years is roughly ₹60 crore a year, about 6% of trailing sales of ₹1,037 crore. Any follow-on series orders would add to this, but none are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "The development order, valued at approximately ₹60 crore, involves the supply of complete Propulsion Systems for 4 MEMU trainsets, including Traction Transformers, Traction Motors, Complete Propulsion System with TCMS (Train Control and Management System)."
+     },
+     {
+      "doc": "F035",
+      "quote": "The order, valued at approximately ₹60 crores, involves the Design, Development, Manufacture, Supply, Installation, Testing and Commissioning of an IGBT-based 3-phase propulsion system, Traction Transformers, Traction Motors, TCMS (Train Control and Management System) and other equipment."
+     }
+    ],
+    "watch": "These are development orders, so they only matter if they lead to series orders, which depends on performance in service."
+   },
+   {
+    "name": "Specialised copper conductor plant (CTC, EPICC, PICC) at Sinnar",
+    "kind": "capacity",
+    "what": "Hirect built a ~₹56 crore backward-integration plant at Sinnar to make continuously transposed and paper-insulated copper conductors. Before this it bought these conductors, and a shortage had forced costly imports by air. The plant began commercial production in Q2 FY26 with 350 TPM capacity against ~220 TPM of internal demand, leaving surplus to sell to other transformer makers. It has won orders from private customers and, in Q2 FY27, CTC and PICC approvals from Indian Railways.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production began in Q2 FY26 (July-September 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 56,
+     "target": "In February 2026 the CMD said the margin benefit would come 'From Q2 of the next year' (Q2 FY27).",
+     "market": "Management: 'Every transformer manufacturer needs these kind of copper conductors. There are more transformer guys than there are CTC people today.'"
+    },
+    "numbers_note": "The Q2 FY27 presentation headlines '500 TPM' installed capacity but its text and history slide say 350 TPM. 350 TPM is used here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "About 130 TPM of surplus capacity (350 less ~220 internal) is available for outside sale. The documents give no price or revenue figure to size it against ₹1,037 crore of sales.",
+    "earnings_effect": "Management expected it to cut material cost and restore margins: 'the real upside will come from Q2 onwards'. In Q2 FY27, however, standalone gross margin fell to 22.5% from 25.4%, which the company blamed on elevated raw material costs and product mix. The benefit is not yet visible in the numbers.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "350 TPM installed capacity, exceeding internal demand (~220 TPM) and creating surplus capacity for external sales"
+     },
+     {
+      "doc": "T5",
+      "quote": "The total investment for this initiative was about Rs. 56 crores funded through a balanced mix of internal and term loans."
+     },
+     {
+      "doc": "P1",
+      "quote": "Received CTC and PICC approvals from Indian Railways for deployment in Traction Transformers"
+     }
+    ],
+    "watch": "The promised margin recovery from Q2 FY27 has not appeared, and external sales are unquantified."
+   },
+   {
+    "name": "Elventive France (formerly BeLink Solutions) – European EMS, robotics and printed electronics",
+    "kind": "acquisition",
+    "what": "In Q2 FY26 Hirect, jointly with its promoters who hold 35%, acquired BeLink Solutions out of receivership. BeLink is a French company in electronics manufacturing services, robotics, power electronics and patented printed electronics, and is now renamed Elventive France. It brings a European manufacturing base and customers in auto, defence and aerospace. Management said it does about EUR10 million of sales and will stay loss-making for several quarters, with Hirect committed to fund about EUR1.5 million a year for three years.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Acquired in Q2 FY26 (July-September 2025).",
+    "numbers": {
+     "revenue_cr": 34,
+     "revenue_period": "Q3 FY26 (October-December 2025), as stated by an analyst on the call and not corrected",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Breakeven in about 3-5 quarters from Q1 FY27. Management: 'when the turnaround does happen, the profitability will be in big multiples.'",
+     "market": null
+    },
+    "numbers_note": "Management gave revenue as ~EUR10 million a year, and the documents give no EUR rate. In Q2 FY27, consolidated revenue (₹315.7 crore) exceeded standalone revenue (₹294.3 crore) by ₹21.4 crore, and consolidated EBITDA (₹13.6 crore) was ₹10.4 crore below standalone (₹24.0 crore). These differences are derived from stated figures and include all subsidiaries.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Subsidiaries added ₹21.4 crore in Q2 FY27, about ₹86 crore annualised, or roughly 8% of trailing sales of ₹1,037 crore. Management's EUR10 million figure points to a similar order of size.",
+    "earnings_effect": "Loss-making, and the main reason consolidated EBITDA margin fell to 4.3% in Q2 FY27 from 11.4% a year earlier, against 8.2% standalone. Management expects 'EBITDA margins at consolidated level are expected to remain under pressure over the next few quarters'. A corporate guarantee or standby letter of credit of up to EUR2 million to the subsidiary was approved in November 2026.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "BeLink is doing roughly EUR10 million, they have EUR10 million worth of orders and sales will be around the same. It is not profitable yet, in fact it will not be profitable for at least another several quarters."
+     },
+     {
+      "doc": "P2",
+      "quote": "We expect near-term margin pressure to continue over the next 3-5 quarters as Elventive France progresses towards breakeven, following which margins are expected to improve gradually as the business scales."
+     },
+     {
+      "doc": "T5",
+      "quote": "So we have a commitment that we will fund about EUR1.5 million every year for 3 years."
+     }
+    ],
+    "watch": "A turnaround of a business taken out of receivership in a declining European auto market is unproven, and support is already extending beyond the stated funding commitment to a guarantee."
+   },
+   {
+    "name": "Entry into the United States (rail traction motors and mining IGBT converters)",
+    "kind": "geography",
+    "what": "In July 2026 Hirect won its first US order, for traction motor assemblies to be delivered in FY27. It also won a separate US order for IGBT converters for the mining industry, which is its first entry into mining. These follow earlier one-off exports of a traction transformer to Germany and a converter to the US.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The company aims at 'establishing a foothold in the U.S. rail and mining markets'.",
+     "market": null
+    },
+    "numbers_note": "No order values were disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither order has a stated value, and management called exports 'a long game'.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F038",
+      "quote": "HIRECT has secured its first order from the United States for Traction Motor Assemblies, marking its initial entry into the U.S. market"
+     },
+     {
+      "doc": "F039",
+      "quote": "The order marks the Company's entry into the mining segment, where power electronics are required to operate in demanding environments with stringent requirements for robustness, reliability and uninterrupted performance."
+     }
+    ],
+    "watch": "These are undisclosed, probably small orders, and repeat business is not yet shown."
+   },
+   {
+    "name": "Indigenous locomotive brake system",
+    "kind": "product",
+    "what": "The company says it is the first Indian company to develop and successfully test an indigenous brake system for 6,000 HP locomotives. It lists brake systems as part of its 'Era 3' system offering, alongside propulsion.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Shown in the Q1 FY27 and Q2 FY27 presentations (2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No orders, approvals or revenue are stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "First Indian company to develop & successfully test an indigenous brake system"
+     }
+    ],
+    "watch": "No approval or order has been disclosed."
+   },
+   {
+    "name": "Coincade Studios – in-house AI software subsidiary",
+    "kind": "technology",
+    "what": "Coincade Studios is a wholly owned subsidiary for AI software and design. The board approved a further ₹90 lakh investment in it in Q3 FY26, and the company describes its use for predictive analytics and smarter manufacturing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Investment approved in Q3 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0.9,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹90 lakh = ₹0.9 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is an internal capability with ₹0.9 crore invested and no external revenue stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Just to remind you, Coincade is our in-house AI software and design company."
+     }
+    ],
+    "watch": "Nothing measurable has been disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-18",
+    "what": "900 three-phase asynchronous traction motors for WAG-9 locomotives, supplied January-December 2027",
+    "customer": "Chittaranjan Locomotive Works, Indian Railways",
+    "value_cr": 136.26,
+    "new_segment": false,
+    "doc": "F059",
+    "quote": "The order, valued at approximately ₹136.26 crore, further strengthens HIRECT's presence in the railway traction segment"
+   },
+   {
+    "date": "2026-11-16",
+    "what": "78 sets of IGBT-based 3-phase drive propulsion equipment for WAG9, WAG9H, WAP7 and WAP5 locomotives, delivered April 2027-February 2028",
+    "customer": "Chittaranjan Locomotive Works, Indian Railways",
+    "value_cr": 133.38,
+    "new_segment": true,
+    "doc": "F058",
+    "quote": "for the supply of 78 sets of IGBT-based 3-phase drive propulsion equipment"
+   },
+   {
+    "date": "2026-07-26",
+    "what": "Maiden order for complete propulsion systems for 4 MEMU trainsets, within 24 months",
+    "customer": "Modern Coach Factory, Indian Railways",
+    "value_cr": 60,
+    "new_segment": true,
+    "doc": "F034",
+    "quote": "has secured its maiden order for Mainline Electric Multiple Unit (MEMU) trainsets from Modern Coach Factory (MCF)."
+   },
+   {
+    "date": "2026-07-25",
+    "what": "First development order for a Vande Metro (Namo Bharat) trainset, within 21 months",
+    "customer": "Rail Coach Factory, Kapurthala, Indian Railways",
+    "value_cr": 60,
+    "new_segment": true,
+    "doc": "F033",
+    "quote": "has secured its first development order for Vande Metro (Namo Bharat) trainset from Indian Railways."
+   },
+   {
+    "date": "2026-02-12",
+    "what": "Initial propulsion system orders for roughly 40 systems",
+    "customer": null,
+    "value_cr": 50,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "Valued about roughly about INR50 crores. We have the initial orders on hand."
+   },
+   {
+    "date": "2026-07-29",
+    "what": "First US order for traction motor assemblies, for delivery in FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F038",
+    "quote": "HIRECT has secured its first order from the United States for Traction Motor Assemblies, marking its initial entry into the U.S. market"
+   },
+   {
+    "date": "2026-07-31",
+    "what": "US order for IGBT converters for the mining industry",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F039",
+    "quote": "Hirect has secured an order from the United States for IGBT Converters for the Mining Industry."
+   }
+  ],
+  "order_book": {
+   "value_cr": 795,
+   "as_of": "2026-09-30",
+   "doc": "P1",
+   "quote": "As of September 2026, our order book stood at approximately ₹795 crore, providing healthy revenue visibility and reflecting continued demand across our railway and industrial businesses."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "BeLink Solutions, France (now Elventive France), held with promoters who own 35%",
+    "what": "Acquisition out of receivership of a European EMS, robotics, power-electronics R&D and printed-electronics company",
+    "opens": "A European manufacturing base, certifications, and customers in auto, defence and aerospace, plus a route to sell Hirect's IP in Europe and North America",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "The second major development during the quarter was the strategic acquisition of BeLink Solutions."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record Indian Railways capital budget of ₹2.93 lakh crore, with focus on electrification, rolling stock and high-speed corridors",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "the union budget has announced a record capital expenditure of INR2.93 lakh crores for Indian Railways, the highest ever allocation for the sector."
+   },
+   {
+    "condition": "Large planned electric locomotive production, the main demand driver for transformers, motors and propulsion",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "So Indian Railways plans to manufacture 1,700 electric locomotives in the next year."
+   },
+   {
+    "condition": "Elevated raw material (copper) costs from geopolitical events and supply-chain disruption, compressing gross margins",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Geopolitical developments and supply-chain disruptions have added to input cost pressures."
+   },
+   {
+    "condition": "Domestic shortage of specialised copper conductors forcing costly imports, which the Sinnar plant is meant to fix",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "because of the shortage of the copper conductors, we have had to import from South Korea, from China."
+   },
+   {
+    "condition": "Railway tender finalisation slipping by a quarter, slowing order inflow",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "particularly during this quarter, the railway tenders, which were expected to be closed had kind of moved out by a quarter"
+   }
+  ],
+  "summary": "The genuinely new things at Hirect are three. First, its move from supplying railway components to supplying complete systems: indigenous IGBT propulsion for locomotives, with a ₹133.38 crore CLW order on top of ~₹50 crore of initial orders, and first trainset packages for MEMU and Vande Metro worth ~₹120 crore. Second, a European EMS and robotics business bought out of receivership (Elventive France). Third, a ₹56 crore copper conductor plant. Against trailing sales of ₹1,037 crore, propulsion alone could reach roughly 10-25% of sales once the CLW order is delivered (April 2027-February 2028), trainsets about 5-10%, and Elventive is already roughly 8%. First US orders, in rail traction motors and a new mining end-market, are unvalued. The earnings picture has worsened: Elventive's losses cut consolidated Q2 FY27 EBITDA margin to 4.3% from 11.4%, and the CTC plant has not yet delivered the promised margin recovery, with standalone gross margin down to 22.5%. Management now guides to pressure 'over the next few quarters', a change from February 2026, when it expected margins to recover from Q2 FY27 and growth of 30%. Standalone H1 FY27 growth was 20.1%. The order book fell from ₹1,103 crore in December 2025 to ₹795 crore in September 2026, before ~₹270 crore of CLW awards in November. The November 2026 call transcript (T1) is only a cover letter in these documents, so the latest commentary comes from the Q2 FY27 presentation. Unproven: propulsion performance at scale, follow-on trainset orders, Elventive's turnaround, and outside CTC sales.",
+  "nothing_new_because": null
+ }
+}

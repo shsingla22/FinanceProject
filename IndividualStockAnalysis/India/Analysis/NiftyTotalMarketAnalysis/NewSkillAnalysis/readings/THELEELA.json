@@ -1,0 +1,790 @@
+{
+ "symbol": "THELEELA",
+ "stamp": "b91455501f6f1d7554ee702c5086e72a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:24:34",
+ "usage": {
+  "input": 118797,
+  "output": 14064,
+  "seconds": 110
+ },
+ "cost_usd": 0.7564679999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1705.0,
+   "sales_prev_ttm_cr": 1381.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 412.0,
+   "sales_growth_latest_quarter": 0.32475884244373,
+   "opm_pct": 43.0,
+   "industry": "Hotels & Resorts",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 392
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825296",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728927",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611246",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106505362",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817196",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718960",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106436844",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — Disclosure under Regulation 30 (7) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.- Update",
+    "doc_id": "106455493",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-29",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of the Company",
+    "doc_id": "106457384",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of the Company",
+    "doc_id": "106472815",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of the Company",
+    "doc_id": "106474377",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of the Company",
+    "doc_id": "106474436",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106483139",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106485349",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Acquisition — Incorporation of Wholly Owned Subsidiary of the Company",
+    "doc_id": "106488001",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106493967",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106496539",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on January 16, 2026",
+    "doc_id": "106498926",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Press Release — Pursuant to Regulation 30 of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release on Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106498955",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106524462",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Acquisition — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 Further Investment in Leela Luxe Hotels & Resorts Private Limited, a wholly owned subsidiary of Leela Palaces Hotels & Resorts Limited ( the Company )",
+    "doc_id": "106558561",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Agreements — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106558567",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "General Updates — The Leela Palaces Hotels and Resorts Acquires Ultra-Luxury Resort In Coorg, Karnataka",
+    "doc_id": "106558570",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106575509",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106577452",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held on April 28, 2026",
+    "doc_id": "106602420",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release on the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and year ended March 31, 2026.",
+    "doc_id": "106602460",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106603070",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106620797",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Press Release — Press Release - The Leela Ranked the World's #2 Best Hotel Brand in the Travel + Leisure World's Best Awards 2026 Survey",
+    "doc_id": "106690075",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — Press Release - THE LEELA UNVEILS THE LEELA COORG FOREST SANCTUARY",
+    "doc_id": "106691970",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Cessation — Intimation of resignation of Senior Managerial Personnel (SMP)",
+    "doc_id": "106693989",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694032",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694035",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106694148",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Grant of Employee Stock Options under the Leela Employee Stock Option Scheme 2024",
+    "doc_id": "106705762",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Leela Palaces Hotels & Resorts Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106718924",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106718926",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release titled LEELA PALACES, HOTELS & RESORTS REPORTS STRONG Q1 FY27 PERFORMANCE REINFORCING ITS LEADERSHIP IN LUXURY HOSPITALITY .",
+    "doc_id": "106719024",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Acquisition — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106733980",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — Intimation of 7th Annual General Meeting (AGM)",
+    "doc_id": "106737542",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Business Responsibility and Sustainability Report of Leela Palaces Hotels & Resorts Limited for the Financial Year 2025-26",
+    "doc_id": "106742561",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — Pursuant to Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015, the Company has sent a letter providing weblink of the Annual Report 2025-26 to those members who have not registered their email addresses with the Company, RTA and Depositories",
+    "doc_id": "106742601",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Leela Palaces Hotels & Resorts Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106817162",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release titled Leela Palaces, Hotels & Resorts delivers continued outperformance in Q2 FY27 with 30% RevPAR Growth and 36% operating EBITDA Growth .",
+    "doc_id": "106817177",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith Press Release titled \"The Leela Expands its Leisure Portfolio with two new signings in the Andaman and Nicobar Islands\".",
+    "doc_id": "106871725",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Leela Palaces Hotels & Resorts is a pure-play luxury hotel company under 'The Leela' brand. It runs 15 operating hotels with 4,162 keys and has 10 more in its pipeline, for 5,257 keys in total, split roughly half owned and half managed. Its owned palaces are in New Delhi, Bengaluru, Chennai, Udaipur and Jaipur, plus the newly acquired Coorg resort, and it also earns management fees from hotels it runs for other owners. In H1 FY27, operating revenue of ₹763.8 crore came 48% from rooms, 36% from food and beverage, 7% from hotel management fees and 8% from other services (wellness, retail, club membership, transport). FY26 operating revenue was ₹1,527 crore at a 49% operating EBITDA margin.",
+  "new": [
+   {
+    "name": "The Leela Luxury Residences, Mumbai (branded residences vertical)",
+    "kind": "business_line",
+    "what": "This is a 63-key serviced luxury residence (2- and 3-bed homes) in Mumbai that the company will manage. Management calls it a new business vertical. Pre-opening teams are in place, interior fit-outs are in their final stages, and the first residents are expected in Q4 FY27 once the occupancy certificate is received. Management says the model can be extended to Gurgaon/NCR, Hyderabad and Bangalore.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in FY26; opening planned in the last quarter of FY27 (CY26 per the pipeline table)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we should look at having our first set of residents in the last quarter of this financial year",
+     "market": null
+    },
+    "numbers_note": "Management declined to give a revenue figure. The property is managed, so the company earns fees rather than full revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a single 63-key managed property, and no revenue is stated. For comparison, the 80-key managed Jaisalmer resort is guided at about ₹6 crore of fees in a stabilized year, which is well under 1% of ₹1,705 crore of sales. It becomes larger only if the model is replicated in other cities.",
+    "earnings_effect": "Not stated for this property. Management says fee income from managed properties flows 85–90% to EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Leela Jaisalmer, a luxury desert resort and spa, and The Leela Luxury Residences in Mumbai that marks a new business vertical for us, are both in pre-opening phase with teams on board."
+     },
+     {
+      "doc": "T1",
+      "quote": "We already have a funnel of queries to open the asset in the fourth quarter of this financial year."
+     }
+    ],
+    "watch": "Opening depends on last-mile occupancy-certificate approvals, and the economics of the vertical have never been disclosed."
+   },
+   {
+    "name": "ARQ by The Leela – invite-only members' club",
+    "kind": "business_line",
+    "what": "ARQ is an ultra-premium, invite-only membership club inside Leela palaces. Members pay an initiation fee and then an annual fee, on 10-year or lifetime memberships. The first club opened in Bengaluru in FY26 and New Delhi opened in Q1 FY27. Chennai was due to open in Q3 FY27, and Mumbai is planned. Management targets 2,000 members once the clubs stabilize.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Bengaluru soft launch in FY26, with revenue starting 1 January 2026; New Delhi opened Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We are looking at an overall stabilized number of 2,000 members",
+     "market": null
+    },
+    "numbers_note": "The initiation fee is ₹45 lakh plus GST, or ₹0.45 crore per member. Club revenue is reported inside 'Other Operational Services Revenue', which was ₹33.3 crore in Q2 FY27 (up 25%) and also includes wellness, retail and transport.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "2,000 members × ₹0.45 crore comes to about ₹900 crore of initiation fees in total. The documents do not say over what period these fees are collected or how they are recognised as revenue, so the size of the annual revenue cannot be judged.",
+    "earnings_effect": "Not stated. Extra staff hired for ARQ and other new venues raised payroll in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "See, the current initiation fee is INR45 lakh plus GST."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are looking at an overall stabilized number of 2,000 members"
+     },
+     {
+      "doc": "T1",
+      "quote": "Arq By The Leela in New Delhi is operational, and the Arq Chennai is scheduled to open this quarter."
+     }
+    ],
+    "watch": "No member numbers or club revenue have been disclosed, so the pace of enrolment is unproven."
+   },
+   {
+    "name": "Dubai Palm Jumeirah hotel and branded residences (25% stake)",
+    "kind": "geography",
+    "what": "Through a joint holding with sponsor Brookfield (75%), the company owns 25% of Sofitel The Palm. This is a 23-acre Palm Jumeirah property with a 361-key hotel, 182 branded residences and 3 villas, and it is the company's first international owned asset. Leela takes over the hotel around early 2027, will renovate it for about a year, and will then rebrand it. It will earn management fees and royalties on residence sales. The equity is expected to be recovered within 2–3 years from residence sales.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Transaction closed 26 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 595,
+     "target": "the 25% equity stake and the HMA contract is expected to generate Rs 180 crores in stabilized earnings",
+     "market": null
+    },
+    "numbers_note": "Total planned equity, including future capex, is USD 70 million. This is converted at ₹85 per US$ because the documents give no rate. Management said about ₹400 crore had been used to pay for the acquisition. The JV is not consolidated line by line; the 25% share of its loss is booked below EBITDA (H1 FY27 loss of ₹27.1 crore).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the management fees and residence royalties will appear in revenue, and the documents do not split them out. The ₹180 crore stabilized earnings figure mostly reflects the equity share, which sits below revenue.",
+    "earnings_effect": "Currently a drag. The share of JV loss was ₹15.6 crore in Q1 and ₹11.5 crore in Q2 FY27 because of interest and depreciation, although the hotel is EBITDA-positive. Management expects ₹180 crore of stabilized earnings later.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Furthermore, the 25% equity stake and the HMA contract is expected to generate Rs 180 crores in stabilized earnings."
+     },
+     {
+      "doc": "T4",
+      "quote": "This is expected to be fully recovered in 2 to 3 years through sale of our brand-new residences, making this effectively an asset-light investment."
+     },
+     {
+      "doc": "T1",
+      "quote": "The hotel was operationally breakeven even in Q2"
+     }
+    ],
+    "watch": "The West Asia conflict has cut room rates and slowed residential transaction volumes, and both the capital recovery and the earnings depend on selling residences."
+   },
+   {
+    "name": "Mumbai BKC mixed-use JV with Brookfield",
+    "kind": "partnership",
+    "what": "This is a 50:50 joint venture with Brookfield for a 250-key Leela Palace hotel and 700k sq ft of offices in Mumbai's Bandra-Kurla Complex. The land lease with MMRDA was executed in September 2026. Leela will seek shareholder approval to fund the purchase of FSI (permitted built-up area). It plans eventually to divest its office stake and keep 50% of the hotel. The hotel is targeted for CY30.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Added in Q1 FY26; lease deed executed September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": "CY30 timelines are realistic",
+     "market": null
+    },
+    "numbers_note": "₹800 crore is Leela's committed capex (₹400 crore equity and ₹400 crore debt). The CFO said the FSI purchase will take this above ₹800 crore until the planned demerger is approved. A stabilized hotel revenue of about ₹480 crore, put to management by an analyst, was accepted as the second-stabilized-year number. That figure is for the whole hotel, of which Leela owns 50%.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The hotel opens in CY30, beyond the three-year window, so it adds almost nothing to sales by then. In the longer run, about ₹480 crore of hotel revenue at 50% ownership would be large against ₹1,705 crore of sales.",
+    "earnings_effect": "Investment phase until CY30. The office stake is meant to be sold so it does not weigh on the balance sheet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the mixed-use project is planned as a 250-key Leela Palace Hotel and a 700k square feet office with Leela and Brookfield owning 50% share each in the JV."
+     },
+     {
+      "doc": "T1",
+      "quote": "The INR 800 crores of our committed capex remains the same; INR 400 crores of equity and INR 400 crores of debt."
+     }
+    ],
+    "watch": "The structure has changed more than once, the FSI purchase is a related-party deal needing shareholder approval, and the value of the office divestment is undecided."
+   },
+   {
+    "name": "The Leela Coorg Forest Sanctuary (acquired wellness resort)",
+    "kind": "acquisition",
+    "what": "In March 2026 the company bought a 71-key all-villa operating resort on 76 acres in Coorg, its first nature and wellness destination. It was rebranded as The Leela on 8 July 2026. Room rates have roughly doubled since acquisition and the resort is EBITDA-breakeven. A 19-villa expansion costing ₹38 crore is planned once the resort stabilizes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired 18 March 2026; rebranded 8 July 2026",
+    "numbers": {
+     "revenue_cr": 67.5,
+     "revenue_period": "FY27 guidance (₹65–70 crore, first year)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 38,
+     "target": "₹165–175 crore stabilized revenue in year four, including 19 new villas",
+     "market": null
+    },
+    "numbers_note": "₹67.5 crore is the midpoint of the ₹65–70 crore guidance. ₹38 crore is the capex for the 19 extra villas. The acquisition price is not stated in these documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY27 guidance of ₹65–70 crore is about 4% of ₹1,705 crore. Stabilized revenue of ₹165 crore in year four would be about 9.7% of current sales, and less as the rest of the company grows.",
+    "earnings_effect": "Currently near breakeven, which diluted flow-through in Q2 FY27. Management targets a 50–55% EBITDA margin at stabilization, like its other resorts. A deferred tax asset recognised for Coorg lowered the Q2 tax charge.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We'll do somewhere around INR 65 crores to INR 70 crores will be the first year of revenue"
+     },
+     {
+      "doc": "T3",
+      "quote": "So, the INR 165 crores of revenue numbers includes the 19 villas that we had planned for Phase 1."
+     },
+     {
+      "doc": "T2",
+      "quote": "Notably, the ADR at Coorg has nearly doubled post our acquisition, and the asset broke even operationally in the quarter even before its rebranding."
+     }
+    ],
+    "watch": "First-year occupancy is guided only in the early 40s, and reaching the year-four target depends on filling the resort and building the villa expansion."
+   },
+   {
+    "name": "Owned greenfield pipeline including a new wildlife circuit",
+    "kind": "capacity",
+    "what": "The company is building owned hotels in Srinagar, Bandhavgarh, Ayodhya, Agra and Ranthambore, with Sikkim also under construction, and signed a 60-year concession for a 30-key Tadoba wildlife resort. Bandhavgarh, Ranthambore and Tadoba open a new wildlife-tourism segment, and Ayodhya and Agra add heritage destinations. Srinagar and Bandhavgarh are expected to open towards the end of CY27, four more hotels in CY28, and Tadoba in CY30.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Projects contracted before and after the listing; Tadoba concession signed in Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1432,
+     "target": "Srinagar and Bandhavgarh towards end CY27; Agra, Ayodhya, Ranthambore and Sikkim in CY28; Tadoba CY30; Tadoba targeted at a 15–17% yield on cost",
+     "market": "Tadoba: 2L+ annual visitors growing at ~7% CAGR; only 1 luxury hotel and 8 upscale hotels with ~155 keys"
+    },
+    "numbers_note": "₹1,432 crore covers the five contracted hotels (Agra, Srinagar, Ayodhya, Ranthambore, Bandhavgarh). About ₹150 crore has been spent, about ₹450 crore is planned by FY27 end and about ₹600 crore next year. Tadoba is a separate ₹120 crore. A further investment of up to ₹185 crore in the Ayodhya subsidiary was approved.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capex and key counts but no revenue figures for these hotels. Most of them open in late CY27–CY28, so by about three years out they will still be ramping up.",
+    "earnings_effect": "Investment phase, funded by internal cash and debt. Management expects net debt to EBITDA to stay around 1.4–1.6x and is comfortable up to an average of 2.5x. Depreciation will rise when the hotels open.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, I'll tell you the capex for our five contracted pipelines, is Agra, Srinagar, Ayodhya, Ranthambore, Bandhavgarh is around INR1,432 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "I would say Srinagar and Bandhavgarh would open towards the end of calendar year '27."
+     },
+     {
+      "doc": "T2",
+      "quote": "we'll generate 15% to 17% of YOC on that deal"
+     }
+    ],
+    "watch": "Several projects have already slipped by a quarter or two (Ranthambore's fort-wall work, for example), and revenue from them remains unproven."
+   },
+   {
+    "name": "Hotel management fee (asset-light) business scaling",
+    "kind": "business_line",
+    "what": "Fees from managed hotels are growing far faster than the rest of the business. They rose 76% in Q2 FY27 and 81% in H1, helped by managed hotels such as Hyderabad ramping up and by performance-linked fees. New contracts add to this: Jaisalmer opening in FY27, two Andaman resorts signed in November 2026 for 2029, Mumbai Residences, and Dubai from 2028.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Existing business; growth accelerated from Q4 FY26",
+    "numbers": {
+     "revenue_cr": 55.1,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 7,
+     "growth_pct": 81,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we remain confident about the trajectory of the fee income given the expanding management portfolio",
+     "market": null
+    },
+    "numbers_note": "H1 FY27 fees were ₹551 million (₹55.1 crore). FY26 fees were about ₹95 crore. Q2 FY27 fees were ₹28.9 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Fees are already about 7% of operating revenue (₹55.1 crore of ₹763.8 crore in H1 FY27). The managed pipeline should keep the share in this band.",
+    "earnings_effect": "Higher margin than the owned hotels: management says 85–90% of fees from a new managed opening flow through to EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Management fees grew 76% to INR 289 million"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, yes, for a new managed opening, if you get a management fees, it flows down to 85% to 90% into the EBITDA."
+     }
+    ],
+    "watch": "Part of the jump comes from performance-linked incentive fees and past key-money arrangements, which management says will vary from quarter to quarter."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-26",
+    "what": "Hotel management agreements for two luxury resorts in the Andaman and Nicobar Islands (160 keys, opening from 2029); the company's entry into the islands",
+    "customer": "Sheeraj Group",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "The Leela will manage both resorts for the Sheeraj Group under Hotel Management Agreements."
+   },
+   {
+    "date": "2026-09-01",
+    "what": "Land lease deed executed for the Mumbai BKC hotel-and-office project",
+    "customer": "MMRDA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "For the Mumbai BKC project, we would like to update that the lease deed in respect of the land was executed in September 2026 with MMRDA."
+   },
+   {
+    "date": "2026-07-01",
+    "what": "60-year concession, extendable by 30 years, to develop a 30-key wildlife resort in Tadoba (₹120 crore project)",
+    "customer": "MTDC",
+    "value_cr": 120,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "During the quarter, we signed a concession agreement to develop a premium resort in Tadoba in Maharashtra, an underserved premium wildlife tourism location."
+   },
+   {
+    "date": "2026-01-16",
+    "what": "Management agreement for an 80-key luxury resort in Jaisalmer, with stabilized fees of about ₹6 crore a year",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We are also pleased to announce that we have signed a management agreement for a marquee 80-key luxury hotel in Jaisalmer."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-27",
+    "kind": "acquisition",
+    "with": "Argon Holdings (DIFC), held 25% with Brookfield",
+    "what": "Indirect 25% stake in Sofitel The Palm FZE, Palm Jumeirah, Dubai",
+    "opens": "First international asset, plus a future management contract and royalties on branded-residence sales",
+    "value_cr": 406,
+    "doc": "F002",
+    "quote": "As the Company owns 25% of Argon through Aries, it has effectively made an investment in Sofitel The Palm FZE."
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "acquisition",
+    "with": "Pai Vista Hotels Private Limited",
+    "what": "Slump-sale purchase of a 71-key luxury resort business in Coorg, with adjoining land",
+    "opens": "Entry into nature-immersive, wellness-led resorts in South India",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "has approved the acquisition of the business undertaking in relation to a luxury resort/hotel undertaking, located in Coorg (Kodagu) district, Karnataka"
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "joint_venture",
+    "with": "Brookfield (BPBKC Properties Private Limited)",
+    "what": "50:50 JV for a 250-key hotel and 700k sq ft office at BKC, Mumbai",
+    "opens": "An owned CBD hotel in Mumbai; the company intends to exit the office portion",
+    "value_cr": 800,
+    "doc": "F022",
+    "quote": "Approved the investment of funds in BPBKC Properties Private Limited"
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "partnership",
+    "with": "Le Cordon Bleu",
+    "what": "Leela Centre of Excellence training hub, expected to train 3,000+ associates over three years",
+    "opens": "A talent pipeline to staff the expanding portfolio",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the quarter, we launched The Leela Centre of Excellence (LCOE), a 9,600 square feet purpose-built learning hub developed in partnership with Le Cordon Bleu."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Luxury room supply in India is growing much more slowly than demand",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "Demand is expected to grow at a macro level between 11% to 14% and the supply is in mid and low single digits."
+   },
+   {
+    "condition": "Domestic luxury demand is broadening, including staycations, celebrations and weddings",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Luxury demand in India is broadening and deepening, supply remains constrained"
+   },
+   {
+    "condition": "India is hosting more global summits and MICE events, which lift room rates",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We see India's growing events and MICE calendar as a structural tailwind for rates, and we have a strong line-up of events in New Delhi and Bangalore in the second half."
+   },
+   {
+    "condition": "The West Asia conflict disrupted international air travel and Dubai hotel rates",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Given that nearly 40% of India's international air traffic transits through West Asia, these disruptions have impacted both inbound and outbound travel demand since March."
+   },
+   {
+    "condition": "Online travel agencies moved to charging commission on a gross basis",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "Expedia and Agoda started charging on a gross basis rather than net basis"
+   }
+  ],
+  "summary": "The Leela's core is still its five owned luxury palaces and its managed hotels, which grew operating revenue 33% and operating EBITDA 36% in Q2 FY27. The new elements are three new verticals and a set of new assets. The verticals are the ARQ members' clubs (live in Bengaluru and Delhi), branded residences (Mumbai, opening Q4 FY27) and a fast-growing fee business, now about 7% of revenue. The assets are the Coorg wellness resort, a 25% stake in a Dubai hotel and residences, a 50:50 BKC Mumbai JV with Brookfield, and a wildlife and heritage pipeline backed by ₹1,432 crore of capex. Of these, only Coorg has a stated revenue path: ₹65–70 crore in FY27, rising to ₹165–175 crore by year four, or about 10% of today's ₹1,705 crore of sales, at a targeted 50–55% EBITDA margin. Fee income flows 85–90% to EBITDA and should lift margins. Dubai is meant to yield ₹180 crore of stabilized earnings, but it is currently booking a share-of-loss and depends on selling residences. BKC, Tadoba and most greenfield hotels open from late CY27 to CY30, so they are an investment drag before they add sales. Club and residence economics are undisclosed, and Dubai, BKC's changing structure and project timelines are the main things still unproven.",
+  "nothing_new_because": null
+ }
+}

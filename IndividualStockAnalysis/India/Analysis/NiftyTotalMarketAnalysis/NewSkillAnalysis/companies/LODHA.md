@@ -190,9 +190,11 @@ From the documents:
 - *call of 5 Nov 2026* — “So, you're correct in saying that the entry-level housing homes beginning of INR 1 crore, INR 2 crores, INR 3 crores are the ones which are likely to have impact from the increase in interest rates.”
 - *filing of 10 Dec 2026* — “Navi Mumbai Data Centre Campus has been approved as Green Data Centre Park in 2025.”
 
+**Across the industry** (Residential, Commercial Projects): of the 34 other companies read, 94% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

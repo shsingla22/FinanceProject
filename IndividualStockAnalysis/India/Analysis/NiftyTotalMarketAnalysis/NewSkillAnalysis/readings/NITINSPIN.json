@@ -1,0 +1,415 @@
+{
+ "symbol": "NITINSPIN",
+ "stamp": "a60963dd50685282acca00c47c6bb3cb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:12:03",
+ "usage": {
+  "input": 101420,
+  "output": 9436,
+  "seconds": 78
+ },
+ "cost_usd": 0.5944,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3521.0,
+   "sales_prev_ttm_cr": 3233.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 985.0,
+   "sales_growth_latest_quarter": 0.29605263157894735,
+   "opm_pct": 18.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 971
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850117",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741925",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622353",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524142",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838129",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733199",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106452468",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Reporting of Code of Conduct violations under SEBI (PIT) Regulations 2015'.",
+    "doc_id": "106459965",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466131",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472998",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Board meeting held on January 31, 2026.",
+    "doc_id": "106514461",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Nitin Spinners Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514479",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — 'Intimation of Acquisition under regulation 30 of the SEBI (listing Obligations and Disclosure Reuirements) Regulations 2015'.",
+    "doc_id": "106571040",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Nitin Spinners Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106614509",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106614535",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Nitin Spinners Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733021",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106733040",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Cessation — Cessation of Mr SH. OM PRAKASH VERMA as Other of the company w.e.f. August 08, 2026.",
+    "doc_id": "106733379",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106733383",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'INTIMATION OF ACQUISITION UNDER REGULATION 30 OF THE SEBI LISTING OBLIGATION AND DISCLOSURE REQUIREMENTS REGULATIONS 2015'.",
+    "doc_id": "106749705",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760228",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782824",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106782826",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Nitin Spinners Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838021",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106875435",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Nitin Spinners is an integrated textile maker based in Bhilwara and Chittorgarh, Rajasthan. It spins cotton and blended yarns, knits fabric, and weaves, dyes, prints and finishes woven fabric. It sells to garment makers, brands, traders and other textile mills in 55+ countries. In Q2 FY27 yarn was 74.0% of revenue (₹728.8 crore), fabrics 21.2% (₹208.8 crore) and others 4.8%. Exports were 68% of quarterly revenue of ₹985.2 crore. Before the current expansion, capacity was 1.10 lakh tons of yarn, 36 million metres of finished woven fabric and 11,000 tons of knitted fabric.",
+  "new": [
+   {
+    "name": "Doubling of integrated finished woven fabric capacity (35 million metres a year)",
+    "kind": "capacity",
+    "what": "The company is adding 35 million metres a year of integrated weaving, dyeing and finishing capacity, taking finished woven fabric capacity from about 36 to 71 million metres. The new line covers solid-dyed and yarn-dyed fabrics, and the product mix moves away from mainly bottom-weights. Trial production of greige woven fabric began in Q2 FY27: 4.1 million metres were produced and part was sold for about ₹21 crore. Commercial production is expected by end-December 2026, with finished fabric reaching full use around August–September 2027.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Part of the roughly ₹1,120 crore expansion. Trial production of greige woven fabric started in Q2 FY27 (July–September 2026).",
+    "numbers": {
+     "revenue_cr": 21,
+     "revenue_period": "Q2 FY27 (trial production sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Fabric will be about 600 plus (of the roughly ₹1,000 crore annual revenue from the new project); 'Going forward in FY28, we are expecting that our revenues will go up to INR1,200 crores from this' (total fabric revenue, from about ₹700 crore); fabric to be about 30% of revenue by FY28.",
+     "market": null
+    },
+    "numbers_note": "The ₹600 crore capex is management's figure for the project excluding spinning (T4). The whole project is about ₹1,120 crore. Older calls said ₹650–700 crore of fabric revenue (T4), and T2 said about ₹500 crore would be added to fabric revenue in FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management expects about ₹600–700 crore of fabric revenue a year from the new capacity. That is about 17–20% of the ₹3,521 crore trailing sales, or roughly 12–15% of the ₹4,800–5,000 crore FY29 revenue aspiration. Total fabric is guided to about 30% of revenue by FY28.",
+    "earnings_effect": "Management says the higher fabric mix should add 100–150 bps to the company's EBITDA margin, and that finished fabric margins are better than yarn margins. In the trial phase it is slightly loss-making: about ₹1 crore of EBITDA loss in Q2 FY27, with margin 18.5% excluding it versus 17.8% reported. Depreciation will rise from about ₹38 crore to ₹53–54 crore a quarter. Fabric prices also pass on cost increases with a lag.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "On the capacity expansion front, we have commenced trial production of griege woven fabric."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this should add about 100 to 150 bps to our margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the finished fabric capacity due to the marketing constraints and the development of the customers and the products should take a little higher time, and we may reach to that level in next 8 to 9 months."
+     }
+    ],
+    "watch": "Finished fabric depends on winning new customers and products, including new UK/EU buyers, so the ramp-up to full use by around August–September 2027 is unproven."
+   },
+   {
+    "name": "Added spinning capacity (22,400 tons a year) including dyed yarn, a new product",
+    "kind": "capacity",
+    "what": "Spinning capacity rises about 20%, from 110,000 to about 132,400 tons a year. Roughly 60% of the new yarn will feed the new fabric lines in-house. The project includes yarn-dyeing capacity, which management calls a new product for the company, plus dyed yarn and value-added blends for sale. Spinning is expected to reach 95%+ use by end-March 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Part of the expansion approved earlier. Trials were under way across segments by November 2026, with commercial production expected by end-December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR300 crores to INR350 crores will come from yarn (of the roughly ₹1,000 crore annual revenue from the new project).",
+     "market": null
+    },
+    "numbers_note": "No separate capex is given for spinning. The total project is about ₹1,120 crore, of which about ₹600 crore is outside spinning (T4).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management expects ₹300–350 crore a year of external yarn sales from the new capacity. That is about 9–10% of the ₹3,521 crore trailing sales, or about 6–7% of the ₹4,800–5,000 crore FY29 aspiration.",
+    "earnings_effect": "Management states that the new products should at least match yarn margins. Most of the yarn goes in-house to fabric, which management describes as margin-accretive. No separate margin is stated for dyed yarn.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Also we are adding yarn dyeing capacities."
+     },
+     {
+      "doc": "T4",
+      "quote": "Balance INR300 crores is going to come from the yarn."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, the capacity utilization, we expect that spinning capacity, we should be able to reach the normal 95% level, 95% plus level by the end of March this year."
+     }
+    ],
+    "watch": "Dyed yarn is new to the company and the ramp-up starts at about 50% use, so a slower ramp would delay the revenue."
+   },
+   {
+    "name": "Captive solar and hybrid renewable power expansion (to about 95 MW)",
+    "kind": "capacity",
+    "what": "The board approved a ₹230 crore captive solar project of about 41 MW AC with battery storage (33 MW at Jodhpur and about 7.8–8.1 MW at Chittorgarh), plus hybrid power purchase agreements. The 33 MW and 7.83 MW plants started commercial operations on 1 December 2026. Renewable capacity goes from 41 MW to about 95 MW, meeting 50–55% of power needs. It adds no sales but lowers costs.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Captive solar capex announced in Q3 FY26 (February 2026). Commercial operations started 1 December 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 230,
+     "target": "Annual savings at the EBITDA level of around ₹50 crore. Management may later raise renewables to about 65% of requirement.",
+     "market": null
+    },
+    "numbers_note": "A further ₹9.5 crore was committed for a 10 MW hybrid PPA (T3). The ₹50 crore is a cost saving, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It generates no sales. Its value is the stated saving of about ₹50 crore a year at EBITDA, which is about 1.4% of the ₹3,521 crore trailing sales.",
+    "earnings_effect": "Lowers power cost by about ₹50 crore a year at EBITDA, with management assuming roughly a quarter of that from Q4 FY27. Management says this should cushion rising input and freight costs and support margins.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The Board has approved an additional capex of INR230 crores for captive solar power capacity of about 41.1megawatt AC, out of which 33 megawatts will be under open access at Jodhpur District and additional 8.1 megawatt of solar power capacity within our Chittorgarh unit premises."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes I think annually it will be about it should at the EBITDA level it should be around 50 crores."
+     },
+     {
+      "doc": "F019",
+      "quote": "have started commercial operations."
+     }
+    ],
+    "watch": "The ₹50 crore saving is a management estimate and has not yet shown up in reported results."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-19",
+    "kind": "acquisition",
+    "with": "CGE II Hybrid Energy Private Limited",
+    "what": "The company signed a power supply agreement and share purchase agreement (March 2026) and bought equity, reaching a 7.36% stake in this renewable energy generator.",
+    "opens": "Hybrid renewable power supply under a power purchase arrangement, which lowers power cost. The documents do not state the investment value for this stake.",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "2,57,04,545 Equity shares i.e.7.36%of its paid up share capital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The cotton import duty exemption keeps Indian cotton at par with international prices, keeping Indian yarn competitive.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The import duty exemption on cotton improved the raw material availability and is extended for the nearly half of this year."
+   },
+   {
+    "condition": "Closure of weaker spinning capacity over two years has tightened supply. Yarn spreads are about ₹125–130/kg, against ₹99 in Q3 FY26.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "In last in last two years we have seen consolidation, some weaker players going out of business, some smaller capacities which were unviable also stopped"
+   },
+   {
+    "condition": "Higher yarn imports by China add to export demand for Indian spinners.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The increased demand of cotton yarn in export market from China was one of the factors for a better demand scenario for the Indian spinners."
+   },
+   {
+    "condition": "UK and EU free trade agreements open duty-free access. Management says garments and home textiles benefit most, with yarn and fabric benefiting more indirectly.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The recently implemented India U.K. FTA is also expected to support India's exports by opening up new sourcing and export opportunities for the Indian textile sector."
+   },
+   {
+    "condition": "Rising costs for dyes, chemicals, coal, packaging and freight, with fabric prices passing on increases slowly.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing a lot of the input costs going up, including the dyes, chemicals, coal, packaging costs, the freights are increasing."
+   }
+  ],
+  "summary": "The main new thing at Nitin Spinners is its roughly ₹1,120 crore expansion. It doubles finished woven fabric capacity by 35 million metres and adds 22,400 tons of spinning, including dyed yarn, which is new for the company. Management expects about ₹1,000 crore of extra annual revenue in FY28: about ₹600–700 crore from fabric and ₹300–350 crore from yarn. That is roughly 28% of today's ₹3,521 crore trailing sales, and fabric is guided to rise to about 30% of revenue. Today the new capacity is only in trials, with about ₹21 crore of sales and a ₹1 crore EBITDA loss in Q2 FY27. Commercial production is expected by end-December 2026, and FY27 revenue from it is guided at ₹300–350 crore (up from the ₹200–300 crore said in August). Management says the fabric mix adds 100–150 bps to margin, and the new captive solar plants (live since 1 December 2026) should save about ₹50 crore a year. Against that, depreciation rises to about ₹53–54 crore a quarter and total debt peaks near ₹1,950 crore. Unproven so far are the ramp-up of finished fabric (full use only around August–September 2027), customer wins in new markets, and whether current strong yarn spreads and the cotton duty exemption last. Garmenting is only an aspiration with no step taken, and the company does not disclose an order book.",
+  "nothing_new_because": null
+ }
+}

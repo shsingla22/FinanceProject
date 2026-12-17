@@ -1,0 +1,824 @@
+{
+ "symbol": "THERMAX",
+ "stamp": "cddbf76ac0126c18ff165af3dc593422",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:50:06",
+ "usage": {
+  "input": 38254,
+  "output": 15357,
+  "seconds": 123
+ },
+ "cost_usd": 0.460156,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11122.0,
+   "sales_prev_ttm_cr": 10207.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2756.0,
+   "sales_growth_latest_quarter": 0.11398544866612781,
+   "opm_pct": 7.0,
+   "industry": "Heavy Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 230
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856053",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106728743",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618008",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526647",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447495",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848201",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106718512",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Thermax Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437460",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437472",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106451870",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106454888",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Press Release — a press release dated November 26, 2025, titled \"Thermax Group secures an order valued at more than Rs. 580 crorefrom an African industry major\".",
+    "doc_id": "106454891",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Press Release — a press release dated December 08, 2025, titled \"Thermax Celebrates 30 Years of NSE Listing\".",
+    "doc_id": "106463200",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106464471",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106465054",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106469646",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106485213",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106486962",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106499343",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106510181",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Thermax Limited and Hindustan Petroleum Corporation Limited (HPCL) sign MoU to advance sustainable energy solutions at India Energy Week 2026\".",
+    "doc_id": "106512568",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Thermax Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516541",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106516547",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516553",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106519796",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106547032",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Other Restructuring — Other Restructuring",
+    "doc_id": "106558458",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106572530",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Thermax secures a breakthrough boiler packagesupply order worth approximately Rs. 1,600 crore for an ultra-supercritical thermal power project\".",
+    "doc_id": "106572766",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575318",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106578414",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106585410",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Thermax Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106613150",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Management — Thermax Limited has informed the Exchanges about the appointment of Chief Human Resources Officer and Senior management Personnel of the Company",
+    "doc_id": "106613206",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106613226",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Updates — 'Annual Secretarial Compliance Report for FY 2025-26.",
+    "doc_id": "106632010",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — order passed by the Hon'ble National Company Law Tribunal, Mumbai Bench approving the Scheme of Merger by Absorption of Buildtech Products India Private Limited with the Company.",
+    "doc_id": "106653398",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — incorporation of wholly owned step down subsidiary",
+    "doc_id": "106675995",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Mr Kirtiraj Jilkar, Senior Management Personnel of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106681916",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — Thermax Limited has submitted the BRSR for the FY 2025-26",
+    "doc_id": "106685951",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Thermax Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717265",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106717266",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Demerger — Demerger",
+    "doc_id": "106717292",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106717314",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Appointment of Mr Ravi Shankar Gopinath as Non- Executive Independent Director of the company w.e.f. November 10, 2026.",
+    "doc_id": "106719731",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Acquisition — incorporation of wholly owned step-down subsidiary",
+    "doc_id": "106780725",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106803609",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Clarification news published in Mainstream Media'.",
+    "doc_id": "106812761",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106847169",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Thermax Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848048",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Retirement — Retirement",
+    "doc_id": "106853652",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Cessation — Cessation of Mr Harsh Mariwala as Non- Executive Independent Director of the company w.e.f. November 09, 2026.",
+    "doc_id": "106853657",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Change in Registered Office of RTA '.",
+    "doc_id": "106859032",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Thermax makes and installs energy and environment equipment for industry: boilers and heaters, cooling and heating systems, air pollution control and water and waste-water treatment. It also builds large boilers and captive power plants through its subsidiary TBWES, supplies green steam and renewable power under long-term contracts (TOESL, FEPL, bio-CNG), and sells chemicals such as ion exchange resins, water treatment chemicals and construction chemicals. In Q2 FY27 segment sales were Industrial Products ₹1,303 crore, Industrial Infra ₹1,006 crore, Green Solutions ₹288 crore and Chemicals ₹226 crore, against consolidated operating revenue of ₹2,756 crore. Its customers are mainly heavy industry: metals and mining make up 32% of the order book and cement 17%. The four quarters to September 2026 brought ₹11,122 crore of sales, up about 9% on the year before. Q2 profit fell, however: PBT was ₹169 crore against ₹174 crore a year earlier.",
+  "new": [
+   {
+    "name": "Data centre customers (US data centre boiler pressure parts)",
+    "kind": "customer_class",
+    "what": "Thermax has begun supplying equipment for data centres. In Q1 FY27 it won an order worth more than ₹400 crore for boiler pressure parts for a data centre project in the USA. Management calls data centres a high-potential growth sector and says AI and cloud investment creates opportunities in power, cooling and water. This is a new customer class for its existing products and also brings export revenue.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Q1 FY 2026-27 (April–June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 400,
+     "capex_cr": null,
+     "target": null,
+     "market": "Data centre investments continue to accelerate, driven by AI and cloud adoption (no size given)"
+    },
+    "numbers_note": "The order is stated as 'more than Rs. 400 crore'. Data centres were 17% of the Q1 FY27 order-mix chart but only 2% in the Q2 FY27 chart. The two-quarter swing reflects how lumpy single orders are.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The single order of more than ₹400 crore equals about 3.6% of trailing four-quarter sales of ₹11,122 crore. The Q2 chart puts data centres at only 2% of the order mix, and no target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "During the quarter, the Industrial Product Segment secured an order worth more than Rs. 400 crore for the supply of boiler pressure parts for a data centre project in the USA."
+     },
+     {
+      "doc": "P2",
+      "quote": "Data centres are gaining traction as a high-potential growth sector."
+     },
+     {
+      "doc": "P1",
+      "quote": "Data centre investments continue to accelerate, driven by AI and cloud adoption, creating strong opportunities in power, cooling and water management solutions."
+     }
+    ],
+    "watch": "Only one large data centre order is disclosed and the share fell to 2% of the Q2 order mix, so repeat business is unproven."
+   },
+   {
+    "name": "Ultra-supercritical utility boiler package (~₹1,600 crore)",
+    "kind": "order",
+    "what": "In March 2026 TBWES won a boiler package supply order worth about ₹1,600 crore for a 1x800 MW ultra-supercritical thermal power plant. The customer is Anuppur Powerprojects Private Limited in Central India. The company calls it a 'significant breakthrough', which marks entry into large utility-scale ultra-supercritical boilers. Until now its infra work has been mainly captive power and industrial boilers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "2026-03-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1600,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value is stated as approximately ₹1,600 crore. The execution period is not stated; it is only 'aligned with project milestones and delivery schedules'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The order equals about 14% of trailing sales of ₹11,122 crore. No execution period is stated, so the yearly sales contribution cannot be sized from the documents.",
+    "earnings_effect": "Not stated for this order. The Industrial Infra segment took a ₹91 crore cost-overrun provision on one project in Q1 FY27, which shows the margin risk in large projects.",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "Thermax secures a breakthrough boiler package supply order worth approximately Rs. 1,600 crore for an ultra-supercritical thermal power project"
+     },
+     {
+      "doc": "F022",
+      "quote": "This order marks a significant breakthrough for Thermax and reinforces our proven capabilities in large scale energy solutions."
+     },
+     {
+      "doc": "P2",
+      "quote": "The current quarter's results were impacted by a Rs. 91 crore increase in the estimated cost to complete provision for a specific project in the Industrial Infra Segment, arising from events identified during the quarter."
+     }
+    ],
+    "watch": "This is a first project of this size and type, and recent overruns in Industrial Infra show that execution and margins on it are unproven."
+   },
+   {
+    "name": "Green hydrogen and new-energy technologies (purification order, HPCL MoU)",
+    "kind": "technology",
+    "what": "Thermax won what it calls a first-of-its-kind green hydrogen purification order for a 96 MW green hydrogen project, which it describes as the largest in India. In January 2026 it signed an MoU with HPCL for joint research and deployment in AEM electrolysers, CO2 capture and bio-pyrolysis oil processing. Together these move it into hydrogen and carbon-capture equipment.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "MoU January 2026; purification order disclosed in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is given for the order or for the MoU.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no order value, revenue or target for hydrogen or carbon capture.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Secured a first-of-its-kind green hydrogen purification order for a 96 MW green hydrogen project, largest in India, marking a significant milestone in Thermax’s clean energy journey."
+     },
+     {
+      "doc": "F014",
+      "quote": "carry out joint research, and encourage demonstration & deployment in the field of HP AEM electrolysers, CO2 capture solutions, bio-pyrolysis oil processing and other emerging new energy areas."
+     }
+    ],
+    "watch": "These are a single unpriced order and a research MoU, with no evidence yet of repeat orders or revenue."
+   },
+   {
+    "name": "Renewable power and green energy platform (FEPL, TOESL, bio-CNG)",
+    "kind": "business_line",
+    "what": "The Green Solutions segment covers three activities. FEPL builds wind, solar and hybrid renewable power for commercial and industrial customers. TOESL sells green steam under long-term contracts. A bio-CNG plant has exceeded its guaranteed output. FEPL is commissioning several projects and has a new CEO, and the company says it is evaluating a growth partner for the renewable portfolio. The segment is already about a tenth of sales but loses money.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Ongoing; projects commissioned through 2026",
+    "numbers": {
+     "revenue_cr": 288,
+     "revenue_period": "Q2 FY 2026-27",
+     "share_of_sales_pct": 10.4,
+     "growth_pct": 9.9,
+     "order_book_cr": 1557,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Figures are for the whole Green Solutions segment, not FEPL alone. The share is the segment's ₹288 crore against consolidated revenue of ₹2,756 crore. Growth compares with ₹262 crore in Q2 FY26. Part of the order-book rise comes from TOESL's change in reporting method.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment had sales of ₹288 crore in Q2 FY27, about 10% of consolidated revenue of ₹2,756 crore, and ₹535 crore in the half year. Its order balance of ₹1,557 crore is about 14% of trailing sales.",
+    "earnings_effect": "The segment is loss-making. Q2 FY27 PBT was −₹25 crore (−8.7%) and half-year PBT −₹45 crore. The quarter included a ₹15 crore impairment on a hybrid renewable project.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "the Company is evaluating various strategic opportunities for its renewable portfolio under FEPL for attracting a growth partner to strengthen the platform."
+     },
+     {
+      "doc": "P1",
+      "quote": "Achieved partial commissioning of 9.9 MW wind and 7.2 MW solar capacity at the FEPL Gujarat project."
+     },
+     {
+      "doc": "P1",
+      "quote": "The Green Solutions business margins impacted due to impairment provision in one of the hybrid renewable energy projects."
+     }
+    ],
+    "watch": "The segment keeps posting losses and impairments, and the growth partner is only under evaluation with no deal announced."
+   },
+   {
+    "name": "Africa and Middle East expansion",
+    "kind": "geography",
+    "what": "Thermax won a more-than-₹580 crore order from Dangote's refinery and petrochemical complex in Nigeria for four 400 TPH oil- and gas-fired boilers, plus an EPC order from a Nigerian cement maker. It also formed new step-down subsidiaries in Saudi Arabia (January 2026), Dubai (June 2026) and Botswana (September 2026). It says it is strengthening its presence in Africa with large-scale EPC capabilities.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "November 2025 onward",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 580,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Dangote order is stated as 'more than Rs. 580 crore', with a delivery period of 22 months. No value is given for the Nigerian cement order.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹580 crore spread over the stated 22-month delivery period is roughly ₹316 crore a year, about 2.8% of trailing sales of ₹11,122 crore. No regional target is given.",
+    "earnings_effect": "Not stated. The company says contribution variance is lower for export projects than for PSU projects.",
+    "evidence": [
+     {
+      "doc": "F005",
+      "quote": "Thermax Group secures an order valued at more than Rs. 580 crorefrom an African industry major"
+     },
+     {
+      "doc": "P1",
+      "quote": "Strengthening our presence in Africa with large-scale EPC capabilities"
+     },
+     {
+      "doc": "F031",
+      "quote": "Thermax Integrated Middle East L.L.C has become a wholly owned subsidiary of TESPL and a wholly owned step-down subsidiary of the Company."
+     }
+    ],
+    "watch": "The West Asia conflict is flagged as a risk to regional capex and to project timelines."
+   },
+   {
+    "name": "Thermax-i intelligent boilers and high-temperature electric heat pumps",
+    "kind": "product",
+    "what": "In Q2 FY27 Thermax launched the Thermax-i series of self-optimising boilers and heaters. Its first product is UltraPac-i, a biomass-fired boiler that showed fuel savings of up to 10% in pilot installations. Separately, it installed what it calls a first-of-its-kind high-temperature dual-source electric heat pump for a textile customer, supplying hot water at up to 100°C.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target figure for these products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "During the quarter, Thermax launched the Thermax-i series of intelligent boilers and heaters."
+     },
+     {
+      "doc": "P1",
+      "quote": "Pilot installations have demonstrated fuel savings of up to 10%, offering the potential to lower operating costs and associated carbon emissions."
+     },
+     {
+      "doc": "P1",
+      "quote": "First-of-its-kind hightemperature electric heat pump for the textile industry"
+     }
+    ],
+    "watch": "These are product refreshes within an existing line, with no sales disclosed, so their effect on group sales is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-27",
+    "what": "Boiler package supply for a 1x800 MW ultra-supercritical thermal power plant",
+    "customer": "Anuppur Powerprojects Private Limited",
+    "value_cr": 1600,
+    "new_segment": true,
+    "doc": "F022",
+    "quote": "Thermax secures a breakthrough boiler package supply order worth approximately Rs. 1,600 crore for an ultra-supercritical thermal power project"
+   },
+   {
+    "date": "2025-11-26",
+    "what": "Four 400 TPH oil- and gas-fired bi-drum utility boilers for a Nigerian refinery and petrochemical complex, 22-month delivery",
+    "customer": "Dangote Petroleum Refinery and Petrochemicals Free Zone Enterprise",
+    "value_cr": 580,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Thermax Group secures an order valued at more than Rs. 580 crorefrom an African industry major"
+   },
+   {
+    "date": null,
+    "what": "Boiler pressure parts for a US data centre project, booked in Q1 FY27",
+    "customer": null,
+    "value_cr": 400,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "During the quarter, the Industrial Product Segment secured an order worth more than Rs. 400 crore for the supply of boiler pressure parts for a data centre project in the USA."
+   },
+   {
+    "date": null,
+    "what": "Over 300 TPH IR-CFB standby boiler for a steel maker's captive power plant, one of two major captive power orders booked in Q2 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "TBWES secured an order for an over 300 TPH IR-CFB boiler as a standby unit for a leading steel manufacturer’s captive power plant in South India."
+   },
+   {
+    "date": null,
+    "what": "Green hydrogen purification for a 96 MW green hydrogen project",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Secured a first-of-its-kind green hydrogen purification order for a 96 MW green hydrogen project, largest in India, marking a significant milestone in Thermax’s clean energy journey."
+   },
+   {
+    "date": null,
+    "what": "Large CFBC boiler for a captive power project in the steel sector, booked in Q1 FY27",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "TBWES will supply a large CFBC boiler for a captive power project in East India, designed to fire dolochar and Indian coal."
+   }
+  ],
+  "order_book": {
+   "value_cr": 14250,
+   "as_of": "2026-09-30 (end of Q2 FY 2026-27)",
+   "doc": "P1",
+   "quote": "Order balance 14,250 ▲ 16%"
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-29",
+    "kind": "mou",
+    "with": "Hindustan Petroleum Corporation Limited (HPCL)",
+    "what": "MoU for joint research and demonstration in new energy technologies",
+    "opens": "AEM electrolysers for hydrogen, CO2 capture and bio-pyrolysis oil processing",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "carry out joint research, and encourage demonstration & deployment in the field of HP AEM electrolysers, CO2 capture solutions, bio-pyrolysis oil processing and other emerging new energy areas."
+   },
+   {
+    "date": "2026-04-09",
+    "kind": "acquisition",
+    "with": "Exactspace Technologies Private Limited",
+    "what": "Bought a further 35.83% stake, raising the holding from 15.17% to 51% and making Exactspace a subsidiary, with a right to buy the remaining 49% after three years",
+    "opens": "The documents do not describe Exactspace's business or what it adds",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "the Company’s shareholding has increased to 51% (on a fully diluted basis), resulting in Exactspace becoming a Subsidiary of the Company."
+   },
+   {
+    "date": "2026-09-30",
+    "kind": "acquisition",
+    "with": "TSA Process Equipments Private Limited",
+    "what": "Bought the remaining 49%, making TSA a wholly owned subsidiary",
+    "opens": "Full ownership of a business already 51% held; nothing new is stated",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "the Company has now completed the acquisition of the remaining 49% equity share capital."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel, fuel and freight costs rose sharply in Q2 FY27, cutting margins in Industrial Products and Chemicals",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Steel prices rose sharply in Q2, impacting tubes and pipes, driven by global factors and stronger demand."
+   },
+   {
+    "condition": "Data centre investment driven by AI and cloud is creating demand for power, cooling and water equipment",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Data centre investments continue to accelerate, driven by AI and cloud adoption, creating strong opportunities in power, cooling and water management solutions."
+   },
+   {
+    "condition": "The West Asia conflict and high input costs threaten industrial capex and project timelines",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "West Asia conflict and elevated input costs remain key risks, potentially affecting industrial capex decisions, project timelines and near-term demand visibility."
+   },
+   {
+    "condition": "Middle East tensions are disrupting raw material supply and prices for the chemicals business",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Raw material price volatility and supply chain challenges continued amid Middle East geopolitical tensions."
+   },
+   {
+    "condition": "India's manufacturing activity stayed in expansion through Q2 FY27",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Stayed above the 50 expansion mark through Q2 FY27; September’s recovery reflected stronger domestic and export demand, renewed hiring and improved business confidence, signaling a firmer close to the quarter."
+   }
+  ],
+  "summary": "Thermax has several genuinely new threads, but none is yet large or visible in profits. The biggest are a first large ultra-supercritical utility boiler order of about ₹1,600 crore (about 14% of trailing sales of ₹11,122 crore, with no stated execution period) and a first big data centre order of more than ₹400 crore (about 3.6% of trailing sales). Further growth is coming from Africa and the Middle East, led by a more-than-₹580 crore Dangote order and new subsidiaries in Saudi Arabia, Dubai and Botswana. Smaller technology steps include a first green hydrogen purification order, an HPCL MoU on electrolysers and CO2 capture, and the new Thermax-i boilers and high-temperature heat pumps, none of which has a stated value. The renewable and green energy business (Green Solutions) is already about 10% of sales but loses money, including a ₹15 crore impairment in Q2, and a growth partner for FEPL is only being evaluated. The order book of ₹14,250 crore is up 16%, but earnings are under pressure from steel and fuel costs, Middle East disruption and project overruns, including ₹91 crore in Industrial Infra in Q1. The call transcripts provided (T1–T5) are only cover letters with no call content, so the presentations and filings are the basis here, and management's spoken view could not be checked.",
+  "nothing_new_because": null
+ }
+}

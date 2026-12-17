@@ -1,0 +1,731 @@
+{
+ "symbol": "MASFIN",
+ "stamp": "8681781cd2faecff31138e7555004d44",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:28",
+ "usage": {
+  "input": 171061,
+  "output": 11100,
+  "seconds": 89
+ },
+ "cost_usd": 0.9062439999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2200.0,
+   "sales_prev_ttm_cr": 1795.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 589.0,
+   "sales_growth_latest_quarter": 0.2270833333333333,
+   "opm_pct": 26.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 821
+  },
+  "left_out": [
+   "the end of T4 (it runs to 147,429 characters)",
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106842472",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106727368",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611108",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541778",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520985",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-28",
+    "title": "Investor presentation",
+    "doc_id": "106832865",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716271",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "General Updates — 'ESG Rating\"",
+    "doc_id": "106481186",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Outcome of Board meeting",
+    "doc_id": "106509752",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106509786",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106509791",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press Release dated January 28, 2026\".",
+    "doc_id": "106509805",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106548209",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Others — Investment in Subsidiary Company",
+    "doc_id": "106575524",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Subsidiary Company",
+    "doc_id": "106576338",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106598033",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — MAS Financial Services Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604086",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604108",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Press Release\".",
+    "doc_id": "106604182",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — pursuant to PIT Amendments to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price SensitiveInformation.",
+    "doc_id": "106604224",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press Release dated May 12, 2026\".",
+    "doc_id": "106618128",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106629773",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press release dated May 22, 2026\".",
+    "doc_id": "106636721",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Intimation regarding redemption of Optionally Convertible Preference Shares (OCPS) issued by MAS Rural Housing and Mortgage Finance Limited, Subsidiary Company held by MAS Financial Services Limited",
+    "doc_id": "106671470",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — MAS Financial Services Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715182",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106715186",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106715194",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — AGM to be held on September 2, 2026",
+    "doc_id": "106715211",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release dated 29.07.2026\".",
+    "doc_id": "106715213",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106719414",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates - Letter to shareholders",
+    "doc_id": "106731289",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106777661",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106779070",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — Intimation regarding redemption of Optionally Convertible Preference Shares ( OCPS ) issued by MASRural Housing and Mortgage Finance Limited, Subsidiary Company, and held by MAS Financial Services Limited",
+    "doc_id": "106779620",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — intimation of ESG Rating",
+    "doc_id": "106784588",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — MAS Financial Services Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832130",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release \".",
+    "doc_id": "106832151",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — Intimation on the upgrading of ESG Rating Score",
+    "doc_id": "106883984",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Machine Readable Form / Legible copy of Financial Results for the quarter and half year ended September 30, 2026'.",
+    "doc_id": "106884521",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MAS Financial Services is an Ahmedabad-based non-bank lender. It lends mainly to micro and small businesses, and also offers two-wheeler, used commercial vehicle and salaried personal loans. As of September 2026 its standalone loan book (AUM) was ₹16,011 crore: micro-enterprise loans about 42%, SME loans about 36%, salaried personal loans about 9%, two-wheeler loans about 7% and commercial vehicle loans about 7%. About 68% of the book comes through its own 209 branches and about 32% through loans to 227 partner NBFCs. A housing finance subsidiary adds about ₹1,031 crore, taking consolidated AUM to ₹17,043 crore.",
+  "new": [
+   {
+    "name": "Factoring business (RBI licence)",
+    "kind": "business_line",
+    "what": "In March 2026 the company received an additional RBI registration that lets it carry on factoring business, meaning the purchase of trade receivables. It already offers invoice-discounting supply-chain products to SMEs, and factoring would let it serve that need directly. It has not said that it has started.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "RBI certificate disclosed on 2026-03-02",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no plan, size or timeline for factoring. They say only that the company 'may commence' it.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "Subject to market conditions and the availability of suitable opportunities, the Company may commence factoring business in due course."
+     },
+     {
+      "doc": "T4",
+      "quote": "Supply chain is the product, purchase invoice discounting, sales invoice discounting."
+     }
+    ],
+    "watch": "No step beyond obtaining the licence is disclosed, and none of the 2026 calls mentions factoring."
+   },
+   {
+    "name": "Embedded finance with a payments company",
+    "kind": "product",
+    "what": "This is a pilot of small working-capital loans to small merchants. The loans are underwritten on the merchants' transaction history with one of the country's two largest payment companies and repaid through daily instalments. Ticket sizes are up to ₹5 lakh, averaging about ₹1.3–1.5 lakh, and loans are disbursed within hours. It sits inside the micro-enterprise loan program and helps raise ticket sizes.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pilot started about 6–8 months before February 2026, i.e. mid-2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Yield to the company stated as 14%–15%. No book size is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No AUM or revenue is disclosed for the pilot. Management says it will scale it gradually if it succeeds.",
+    "earnings_effect": "Net yield to the company is stated at about 14%–15%, below the company's 16%–17% average yield. Nothing is stated on profit.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The newest one of the lot that we have started to cater to under the MSME program is embedded finance net to the company yield is around 14% to 15%."
+     },
+     {
+      "doc": "T4",
+      "quote": "So this is a new pilot that we have started around 6 to 8 months ago, we partnered up with one payment big payment company, one in the top two currently in the country"
+     },
+     {
+      "doc": "T5",
+      "quote": "We are working with one payment company, wherein -- which falls under our MEL program, where the average ticket size is closer to INR1.5 lakhs."
+     }
+    ],
+    "watch": "It is still a pilot with one partner, and credit performance of very small daily-repayment loans is untested at scale."
+   },
+   {
+    "name": "Fintech-sourced lending",
+    "kind": "partnership",
+    "what": "The company sources loans through tie-ups with three or four fintechs, mostly for salaried personal loans. It books the full interest income and pays the fintech's share as commission. Management says about 10% of business now comes this way, and that it helped lift yields.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Not dated; discussed through FY26 and FY27 calls",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 10% is management's share of 'business', not of revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management says about 10% of business comes from fintechs. The personal-loan product it mainly feeds is capped at 10% of AUM.",
+    "earnings_effect": "It raises both reported income and operating expense, because interest is booked gross and the partner's share is booked as commission. Management says ROA is unaffected. Fintech partners provide default loss guarantees that keep loss rates low.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So around close to 10% of our business is from fintech."
+     },
+     {
+      "doc": "T5",
+      "quote": "That is one of the major reason in the increase in opex because right now, we are working with 3, 4 fintechs on various products."
+     }
+    ],
+    "watch": "The economics depend on partner fintechs and their loss guarantees, and fintech lending is a regulatory focus."
+   },
+   {
+    "name": "Salaried personal loans",
+    "kind": "product",
+    "what": "This is an unsecured consumption loan to salaried employees of approved companies, mostly up to ₹10 lakh and largely sourced via fintechs. It was described as recently launched and has grown to about 9% of AUM. Management caps it at 10% of AUM.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Scaled over roughly 8–10 quarters before January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 24.26,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we don't intend to have it more than 10% of our total asset size",
+     "market": null
+    },
+    "numbers_note": "AUM was ₹1,458 crore at September 2026 (₹14,582 Mn), up 24.26% year on year. That is about 9% of AUM. Revenue is not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "It is about 9% of AUM now, and management caps it at 10% of AUM. Its share of sales should stay near that level.",
+    "earnings_effect": "Gross NPA is higher than the company average (3.45% vs 2.56% in early 2026). Management says fintech loss guarantees keep losses low. Nothing more is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The Salaried Personal Loan, as we have shared earlier, we don't intend to have it more than 10% of our total asset size. So that is around 9%."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we have just launched salaried personal loan in which mostly business is running from FinTech companies right now"
+     }
+    ],
+    "watch": "It is unsecured lending with above-average NPAs, and growth is capped by policy."
+   },
+   {
+    "name": "Housing subsidiary push into Tamil Nadu and Karnataka",
+    "kind": "geography",
+    "what": "The affordable housing subsidiary operates in Gujarat, Maharashtra, Madhya Pradesh and Rajasthan. It is entering Tamil Nadu and Karnataka, with recruitment under way and first numbers expected from Q4 FY27. It crossed ₹1,000 crore AUM in Q2 FY27, and management targets 30%–35% growth and a potential IPO within five years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Targeted from Q2 FY27 (July 2026 call); first business expected from Q4 FY27",
+    "numbers": {
+     "revenue_cr": 30.54,
+     "revenue_period": "Q2 FY27 total income of the whole housing subsidiary",
+     "share_of_sales_pct": null,
+     "growth_pct": 22.57,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "housing vertical should contribute 15% of the consolidated AUM in medium to long-term",
+     "market": null
+    },
+    "numbers_note": "All figures are for the whole housing subsidiary. Nothing is given for the southern states alone. Subsidiary AUM is ₹1,031 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The housing subsidiary as a whole earns about ₹122 crore a year (₹30.54 crore × 4), roughly 5.5% of ₹2,200 crore sales. Management's target is 15% of consolidated AUM over the medium to long term. Nothing sizes the southern entry itself.",
+    "earnings_effect": "Subsidiary profit grew about 55% year on year, and management expects profitability from day one. The ROA target is 2%–2.5%, below the parent's.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, southern part of the country, especially Tamil Nadu, Karnataka are two areas which we are targeting starting from this quarter itself."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, the plan stands, and from Q4 onwards we will start seeing some numbers coming up over there."
+     },
+     {
+      "doc": "T4",
+      "quote": "And this vertical, housing vertical should contribute 15% of the consolidated AUM in medium to long-term."
+     }
+    ],
+    "watch": "The subsidiary has repeatedly grown slower than its 30%–35% aim, and new-state team building has churned in the past."
+   },
+   {
+    "name": "Insurance broking",
+    "kind": "business_line",
+    "what": "The insurance broking subsidiary received an IRDAI direct broker licence (life and general) in 2025. It has started offering credit life cover on loans, focused on coverage first. The long-term aim is fee income, but a regulatory consultation paper has since emerged.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "IRDAI registration in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The medium-term goal was to generate fee-based income",
+     "market": null
+    },
+    "numbers_note": "Management calls the income immaterial. No figure is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management describes current insurance income as a very immaterial amount, and the regulatory proposal clouds the fee upside.",
+    "earnings_effect": "Not material today, as management states.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, it is a very immaterial amount currently, the insurance income that we have."
+     },
+     {
+      "doc": "T1",
+      "quote": "The medium-term goal was to generate fee-based income, but then the first target was coverage."
+     }
+    ],
+    "watch": "A pending regulatory circular on insurance sold with loans could limit the fee opportunity."
+   },
+   {
+    "name": "Used car loans",
+    "kind": "product",
+    "what": "The company has begun lending for used cars within its wheels business. It is not yet large enough to report as a separate product.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Before January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No size is disclosed. Management expected 2–3 quarters from January 2026 before it gains scale.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "We are yet to achieve that critical mass in used cars to define it as a different product."
+     }
+    ],
+    "watch": "It is not mentioned in the later calls, and the wheels business overall has been held back by asset quality concerns."
+   },
+   {
+    "name": "In-house AI and rule-engine underwriting",
+    "kind": "technology",
+    "what": "The company has rolled out its own loan origination system with business rule engines across products. It uses AI-based video personal discussions with transcripts and translation, and is building agentic AI for collections and chatbots. It cut 380 employees in Q1 FY27, which it credits to technology.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Built over the last four to five years; rule engines live for all major products by January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Annual tech cost stated as about ₹12–15 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost and turnaround-time lever, not a source of sales.",
+    "earnings_effect": "Management links it to lower headcount and employee cost. Standalone opex to NII improved to 34.59% from 36.30% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We could also reduce the employee count by 380 this quarter, which you will see is reflected in the employee cost also and that is because of the adoption of technology."
+     },
+     {
+      "doc": "T4",
+      "quote": "We are working on Agentic AI for CRM department for collections where we don't have to deploy additional manpower, number one."
+     }
+    ],
+    "watch": "Micro-enterprise and commercial vehicle loans remain field-based, so automation gains may be limited there."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-20",
+    "kind": "partnership",
+    "with": "FMO, the Dutch Entrepreneurial Development Bank",
+    "what": "Five-year senior secured listed NCDs of ₹360 crore",
+    "opens": "Foreign development-finance funding earmarked for women-led, youth-led and rural SMEs",
+    "value_cr": 360,
+    "doc": "F016",
+    "quote": "MAS Financial Services Limited raises ₹360 Crore through NCD from FMO, the Dutch Entrepreneurial Development Bank"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Not named (foreign lender)",
+    "what": "First external commercial borrowing of USD 25 million in Q2 FY27",
+    "opens": "Overseas debt as a new funding source",
+    "value_cr": 212.5,
+    "doc": "T1",
+    "quote": "We also raised ECB of USD 25 million during the quarter."
+   },
+   {
+    "date": "2026-07-31",
+    "kind": "licence",
+    "with": "UIDAI / Protean eGov Technologies Limited",
+    "what": "Appointment as Sub-AUA and Sub-KUA",
+    "opens": "Direct Aadhaar authentication and eKYC in its digital onboarding",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "We wish to inform you that MAS Financial Services Limited has received approval from the Unique Identification Authority of India (UIDAI) for its appointment as a Sub-Authentication User Agency (Sub-AUA) and Sub-eKYC User Agency (Sub-KUA) under Protean eGov Technologies Limited."
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "licence",
+    "with": "Reserve Bank of India",
+    "what": "Additional registration for factoring",
+    "opens": "Factoring of receivables",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "Subject to market conditions and the availability of suitable opportunities, the Company may commence factoring business in due course."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A top-two Indian payment company (not named)",
+    "what": "Embedded-finance merchant loan pilot",
+    "opens": "Small merchant working-capital loans underwritten on payment data",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So this is a new pilot that we have started around 6 to 8 months ago, we partnered up with one payment big payment company, one in the top two currently in the country"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI has begun raising the repo rate, with one more hike expected; the company expects its borrowing cost to rise 20–25 basis points from 9.19%",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "With the current 25 basis point increase in repo rate by RBI and an expected further increase of 25 basis points during the year, we expect cost of borrowing to increase by 20 basis points to 25 basis points."
+   },
+   {
+    "condition": "Drought from El Nino in several states covering about 10% of the portfolio",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Let me share with you that with all the states that are declared under drought, around 10% of our portfolio is there, but with a very strong caveat that we don't do direct agri."
+   },
+   {
+    "condition": "West Asia crisis and energy disruption led to tighter credit screens and lower eligible demand",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, I'll call it eligible demand definitely decreased."
+   },
+   {
+    "condition": "Credit demand from small borrowers remains strong",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "What has happened, Abhijit, is that the credit demand still remains very strong."
+   },
+   {
+    "condition": "Proposed regulation (consultation paper) on insurance sold with loans",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So, we were in that phase right now, and that is where this circular has come in."
+   }
+  ],
+  "summary": "MAS is a steady MSME lender growing 20%–25% a year, and most of its growth is more of the same. The newer pieces that are already significant are fintech-sourced lending (about 10% of business) and salaried personal loans (about 9% of AUM, capped at 10%). Those two are already in the numbers and cannot grow much further as a share. The genuinely new options are small or unstarted. These are an RBI factoring licence with no launch announced, an embedded-finance pilot with a large payments company, used car loans below critical mass, and an insurance broking arm whose income management calls immaterial. The housing subsidiary is entering Tamil Nadu and Karnataka, with numbers expected from Q4 FY27. The whole subsidiary earns only about 5.5% of consolidated revenue, though management targets 15% of AUM over time. In-house AI and rule-engine underwriting is a cost lever rather than a sales driver, credited with a 380-person headcount cut and a better cost-to-income ratio. None of the new items is sized well enough to show it can move sales materially within three years, and a rising rate cycle is the main near-term pressure on margins.",
+  "nothing_new_because": null
+ }
+}

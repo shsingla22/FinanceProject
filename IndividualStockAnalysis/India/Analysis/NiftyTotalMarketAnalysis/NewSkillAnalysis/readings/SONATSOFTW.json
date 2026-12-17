@@ -1,0 +1,873 @@
+{
+ "symbol": "SONATSOFTW",
+ "stamp": "9809ccc3f9a7af19afd4d5c0fec7eba6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:21:50",
+ "usage": {
+  "input": 125260,
+  "output": 14244,
+  "seconds": 109
+ },
+ "cost_usd": 0.7859200000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11341.0,
+   "sales_prev_ttm_cr": 10544.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2445.0,
+   "sales_growth_latest_quarter": 0.15384615384615374,
+   "opm_pct": 7.0,
+   "industry": "Computers - Software & Consulting",
+   "broad_industry": "IT - Software",
+   "market_value_rank": 661
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855201",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737384",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627691",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530497",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451024",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849715",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730833",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Sonata Software Limited has submitted to the Exchange, Outcome of Board Meeting for the second quarter and half year ended 30th September 2025.",
+    "doc_id": "106442195",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Analyst Call / Investor meet'.",
+    "doc_id": "106458871",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106459972",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106461144",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106461948",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'outcome of Board Meeting held on 13th November, 2025 in legible / machine readable copy'.",
+    "doc_id": "106463476",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106465189",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106466133",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Updates — Analyst Call / Investor Meet.",
+    "doc_id": "106470202",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — Analyst Call / Investor Meet.",
+    "doc_id": "106473536",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Analyst Call/ Investor Meet'.",
+    "doc_id": "106482930",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Sonata Software Limited has submitted to the Exchange, Outcome of Board Meeting for the third quarter and nine months ended 31st December, 2025.",
+    "doc_id": "106523882",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106523995",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — ' Sonata SoftwareAchieves AWS Premier Tier Status in the AWS Partner Network .'.",
+    "doc_id": "106528183",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Analyst Call / Investor Meet update'.",
+    "doc_id": "106532739",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Analyst Call/ Investor Meet Update'.",
+    "doc_id": "106532749",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Analyst / Investor Meet'.",
+    "doc_id": "106534399",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Analyst / Investor Meet'.",
+    "doc_id": "106537184",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106539616",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Updates — ' Analyst Call / Investor Meet'.",
+    "doc_id": "106540356",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Updates — 'Analyst Call/ Investor Meet Update'.",
+    "doc_id": "106541452",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — \"Sonata Software among the first Companies to be recognized as a Microsoft Frontier Partner\".",
+    "doc_id": "106548923",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI LODR'.",
+    "doc_id": "106552058",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Change in Management — Appointment of Mr. Balaji Kumar as Chief Human Resources Officer of the Company",
+    "doc_id": "106557638",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — changes in the role of current Senior Management Personnel.",
+    "doc_id": "106577009",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Updates — 'Sonata Software Achieves AWS Migration and Modernization Competency Status'.",
+    "doc_id": "106595614",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 25, 2026.",
+    "doc_id": "106600531",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-26",
+    "title": "Updates — 'Press Release -Sonata Software Limited Announces Leadership Transition.'",
+    "doc_id": "106600632",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting for the quarter and financial year ended 31st March 2026",
+    "doc_id": "106613088",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Action(s) taken or orders passed — sanction of Scheme of Arrangement and Amalgamation by Hon'ble NCLT Chennai Bench",
+    "doc_id": "106661431",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106680038",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI LODR'.",
+    "doc_id": "106686270",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — date of 31st Annual General Meeting of the Company",
+    "doc_id": "106689567",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106689636",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Sonata Software Limited has submitted to the Exchange Outcome of Board Meeting for the quarter ended 30th June, 2026.",
+    "doc_id": "106729851",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Press Release — a press release dated August 17, 2026, titled \"Press Release-Sonata Software appoints Hariprasad Rebala as Chief AI Officer\".",
+    "doc_id": "106746960",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106748329",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'intimation on effective date of merger of wholly owned subsidiary with the Company'.",
+    "doc_id": "106755530",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106770165",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Updates — 'SonataInformation Technology Limited signs Five-Year Strategic Collaboration Agreement with AWSto Accelerate Cloud Modernization in India'.",
+    "doc_id": "106780688",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Updates — ' SonataSoftware Achieves the 2026 2027 Microsoft AI Business Solutions Inner Circle Award '.",
+    "doc_id": "106809914",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Sonata Software Limited has submitted to the Exchange, the outcome of Board Meeting for the second quarter and half year ended 30th September, 2026.",
+    "doc_id": "106848628",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106858869",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Agreements — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106865602",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106877694",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Analyst call / Investor meet'.",
+    "doc_id": "106881423",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 09, 2026.",
+    "doc_id": "106882788",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'Analyst Call / Investor Meet'.",
+    "doc_id": "106883744",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sonata Software has two businesses. The first is an international IT services business that does software engineering, cloud, data, Microsoft Dynamics and AI-led modernization work, mainly for US clients (74% of the segment's revenue). The second is a domestic business in India (SITL) that resells cloud, software and platforms from Microsoft, AWS and other OEMs, and adds system-integration and managed services. In Q2 FY27 consolidated revenue was ₹2,445.2 crore: international services ₹797.9 crore (about 33%) and domestic ₹1,655.6 crore (about 68%). The domestic business is very low-margin, and management tracks it by gross contribution, which was ₹82 crore. International revenue by vertical is TMT 32%, Retail & Manufacturing 31%, BFSI 17% and Healthcare 16%; by service line, Cloud is 63%, Dynamics 23% and Data 10%.",
+  "new": [
+   {
+    "name": "AI-led offerings (Harmoni.AI, Enterprise Workbench, AgentBridge, migration studio)",
+    "kind": "product",
+    "what": "Under a new CEO, the international business has repositioned itself as 'engineering the AI enterprise'. It is built around six horizontal AI offerings and its own Harmoni.AI platforms, including the Enterprise Workbench for AI-native delivery and a migration studio for legacy modernization. The AI-led share of the order book rose from 10% in Q2 FY26 to 14%, then 18%, and is now about 25%. Three of the offerings (legacy modernization, AI-powered engineering and AI-ready data) supply about 61% of newly added pipeline.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "AI order book disclosed since FY26; the 'AI-native' strategy and Workbench were launched in Q1 FY27 (May–August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 13.5,
+     "order_book_cr": 233,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "AI-led pipeline of US$358 million (about ₹3,451 crore) in Q2 FY27"
+    },
+    "numbers_note": "US$24.2 million of AI-led order book in Q2 FY27 was converted at about ₹96.4 per US$. That rate is implied by the company's Q2 FY27 international revenue (₹797.9 crore = US$82.8 million). Growth of 13.5% is quarter-on-quarter growth in the AI-led order book, from P1. AI-led revenue itself is not disclosed.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "AI-led bookings of about US$24 million a quarter come to roughly US$97 million (about ₹930 crore) a year, which is about 8% of the ₹11,341 crore trailing consolidated sales. The ceiling is that the whole international business is only about a third of consolidated sales.",
+    "earnings_effect": "Investment phase. One-time proof-of-concept spending for clients cost about 100 basis points of international EBITDA margin in Q2 FY27 and may partly continue. Management aims to return to an 18–20% EBITDA margin from 15.5% now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We clocked AI-led order book of 24.2 million in Q2 2027 and now contributed to approximately 25% of the overall order book."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now, of the six new horizontal offerings that we have, three of them provide about 61% of an additional pipeline that we have injected and that includes legacy modernization, AI-powered engineering, and AI-ready data."
+     },
+     {
+      "doc": "T1",
+      "quote": "and also there is one time proof of concept investment is around 100 basis point for us."
+     }
+    ],
+    "watch": "The order-book share is rising, but total international dollar revenue grew only 0.9% year-on-year, so it is not yet clear whether AI work adds net revenue or only replaces older work."
+   },
+   {
+    "name": "Five-year Strategic Collaboration Agreement with AWS (domestic business)",
+    "kind": "partnership",
+    "what": "In September 2026, SITL signed a five-year Strategic Collaboration Agreement with AWS. It covers joint go-to-market for cloud and AI modernization in India, and Sonata is building a dedicated AWS team for it. This moves the domestic business beyond its Microsoft-heavy reselling base. Management aims to double its AWS earnings, with execution starting in Q1 FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "September 15, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "looking to double our earnings from AWS technology areas",
+     "market": null
+    },
+    "numbers_note": "The documents do not state the current AWS revenue or earnings base.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The target is to double AWS earnings, but the base is not disclosed, so the effect on total sales cannot be sized.",
+    "earnings_effect": "Investment phase first: Sonata will invest in dedicated AWS sales, presales, technical and delivery capability before execution begins.",
+    "evidence": [
+     {
+      "doc": "F040",
+      "quote": "has signed a five-year Strategic Collaboration Agreement (SCA) with Amazon Web Services (AWS) to accelerate cloud adoption and modernization for enterprises across India."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, this will take around two to three quarters to set it up and have the GTMs and the execution will most probably be starting from the Q1 of the next financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "essentially we are looking to double our earnings from AWS technology areas, what we are having currently and that is how this program has been designed."
+     }
+    ],
+    "watch": "No revenue is expected until FY28, and the size of the AWS base being doubled is unknown."
+   },
+   {
+    "name": "Google Gemini Enterprise joint go-to-market (domestic business)",
+    "kind": "partnership",
+    "what": "The domestic business signed a three-year joint go-to-market initiative with Google India for Google's Gemini Enterprise AI product. This adds a third hyperscaler AI offering to sell to Indian enterprises.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Q2 FY27 (July–September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or order figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also signed a three year joint go-to-market initiative with Google India for Google's Gemini enterprise."
+     }
+    ],
+    "watch": "It is mentioned only once on the call, with no figures or timeline."
+   },
+   {
+    "name": "Domestic multi-cloud managed services, enterprise IT services and GCC professional services",
+    "kind": "business_line",
+    "what": "Beyond pure resale, SITL is building multi-cloud management services, enterprise IT services and professional services for global capability centres (GCCs). It has set up an inside-sales group for these new go-to-market lines. Management sees multi-cloud managed services as a source of recurring revenue, and says it won several deals in banking, financial services and manufacturing during the quarter.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Built up over FY26–FY27 as part of the 'three-pillar strategy'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is disclosed for these lines.",
+    "earnings_effect": "Not stated for these lines specifically. In T3, management said new large domestic deals can start at a very low or nil margin and that margin improves as services are added.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We continue to set up, build, and expand our addressable market through focused investment in new growth areas to reimagine the next stretch of growth across enterprise IT services, GCC focused professional services, and multi-cloud management services."
+     },
+     {
+      "doc": "T1",
+      "quote": "As customers increasingly seek support for managing complex hybrid and multi-cloud environments, we believe this business provides a significant opportunity to build a stronger recurring revenue stream while deepening long-term customer relationships."
+     },
+     {
+      "doc": "T1",
+      "quote": "We operationalized our inside sales group to strengthen market coverage and demand generation for some of these new business GTMs."
+     }
+    ],
+    "watch": "None of these lines is sized. They sit inside a reselling business whose profit is only about ₹82 crore of gross contribution a quarter."
+   },
+   {
+    "name": "Small, mid-corporate (SMC) and corporate customer segment in India",
+    "kind": "customer_class",
+    "what": "After Microsoft began billing a large client directly, SITL pushed into smaller and mid-sized Indian corporates. This segment grew about 27% year-on-year in FY26 and about 82% year-on-year by Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "About four quarters before February 2026 (T4)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 82,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 82% year-on-year growth figure is from the Q1 FY27 call (T2). The absolute size of the segment is not given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only growth rates are given, with no absolute revenue.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are expanding our market coverage and software focus on SMC and corporate segment. We have grown this business around 82% year-on-year."
+     }
+    ],
+    "watch": "Fast growth from an undisclosed, possibly small base."
+   },
+   {
+    "name": "Micro-vertical focus (agri, pharma/medtech, mortgage & lending)",
+    "kind": "business_line",
+    "what": "The international business is targeting nine micro-verticals with packaged propositions. It has early wins in agri and maturing prospects in life sciences. Management says these are areas where Sonata already works, sharpened into a tighter focus.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Q1 FY27 (August 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue itself will play out only in the midterm",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given, and management says revenue will come in the medium term.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Having said that, revenue itself will play out only in the midterm."
+     },
+     {
+      "doc": "T1",
+      "quote": "Agri, we already have wins and we are strengthening that."
+     }
+    ],
+    "watch": "This is a refocusing of existing verticals rather than a new market, and there is no revenue evidence yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "Large deal (over US$5 million by the company's definition) for cloud modernization and a kitchen automation platform",
+    "customer": "US food service equipment / food safety systems provider for retail and quick-service restaurants",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "One of them was a large deal, which was around the cloud modernization and that is a US food service equipment provider for the retail and quick services restaurants."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Multi-year large deal to modernize core digital wallet platforms",
+    "customer": "Global Fortune 500 provider of financial technology and payment solutions",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "They awarded Sonata a multi-year contract to modernize their core digital wallet platforms to enable faster and secure payments."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Multi-year large deal to modernize core platforms with automation and AI",
+    "customer": "A leading mortgage provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "A leading mortgage provider awarded Sonata a multiyear contract to modernize their core platforms leveraging automation and AI to drive enhanced consumer experience, reduce technical debt, and AI enablement and data-driven insights for their end consumers."
+   },
+   {
+    "date": "2026-05-11",
+    "what": "Large deal (one of two in Q4 FY26) for core banking platform modernization and AI-led implementation",
+    "customer": "A major global fintech company",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "with a major global Fintech company as a part of program, Sonata will execute their modernization of core banking platform and AI led-implementation to unify their"
+   },
+   {
+    "date": "2026-05-11",
+    "what": "Large deal (the second of two in Q4 FY26): multi-year managed services cloud support contract",
+    "customer": "PE-backed software holding company acquiring vertical B2B SaaS firms",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "this is a multi-year managed services cloud support contract across Java."
+   },
+   {
+    "date": "2026-08-07",
+    "what": "Multi-year key deal to modernize retail applications and cloud infrastructure",
+    "customer": "Global beverage / coffeehouse brand with over 800 locations in 11 countries",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have won a key deal with a global beverage brand with over 800 locations across 11 countries, and we are working with them on modernizing their retail application and cloud infrastructure this is a multi-year deal."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Key deal of about US$4.2 million in Q2 FY27",
+    "customer": null,
+    "value_cr": 40,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "For example, we have a deal this quarter, which is about $4.2 million, right?"
+   }
+  ],
+  "order_book": {
+   "value_cr": 950,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Q2 2027 order book stood at Rs.98.5 million, which is with a book to bill ratio of 1.18x."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-15",
+    "kind": "partnership",
+    "with": "Amazon Web Services (AWS)",
+    "what": "Five-year Strategic Collaboration Agreement with joint go-to-market in India",
+    "opens": "A larger AWS cloud and AI modernization business for the domestic arm, beyond Microsoft",
+    "value_cr": null,
+    "doc": "F040",
+    "quote": "Under the agreement, Sonata will invest in dedicated AWS-focused sales, presales, technical, and delivery"
+   },
+   {
+    "date": "2026-11-06",
+    "kind": "partnership",
+    "with": "Google India",
+    "what": "Three-year joint go-to-market for Gemini Enterprise",
+    "opens": "Reselling and implementation of Google's enterprise AI product in India",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We also signed a three year joint go-to-market initiative with Google India for Google's Gemini enterprise."
+   },
+   {
+    "date": "2026-08-07",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "Invited to the Copilot agents and platform engineering Depth Partner Program (among about 40 firms globally)",
+    "opens": "Joint go-to-market with Microsoft around Copilot and AI agents",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We have officially been invited by Microsoft to join Copilot agents and platform engineering Depth Partner Program, which is a very select group of people globally"
+   },
+   {
+    "date": "2026-03-03",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "Recognized as a Microsoft Frontier Partner",
+    "opens": "Positioning among Microsoft's leading AI partners",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "today announced that it has been recognized as a Microsoft Frontier Partner."
+   },
+   {
+    "date": "2026-10-07",
+    "kind": "partnership",
+    "with": "Microsoft",
+    "what": "2026–2027 Microsoft AI Business Solutions Inner Circle award (the company's sixth)",
+    "opens": "Continuity of top-tier Microsoft Dynamics/AI partner status",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "earned the 2026–2027 Microsoft AI Business Solutions Inner Circle award."
+   },
+   {
+    "date": "2026-02-10",
+    "kind": "partnership",
+    "with": "Amazon Web Services (AWS)",
+    "what": "AWS Premier Tier Services Partner status",
+    "opens": "Higher standing to win AWS migration and modernization work",
+    "value_cr": null,
+    "doc": "F014",
+    "quote": "today announced that it has achieved Amazon Web Services (AWS) Premier Tier Services Partner status in the AWS Partner Network (APN)."
+   },
+   {
+    "date": "2026-04-21",
+    "kind": "partnership",
+    "with": "Amazon Web Services (AWS)",
+    "what": "AWS Migration and Modernization Competency",
+    "opens": "Credentials for AWS migration work",
+    "value_cr": null,
+    "doc": "F026",
+    "quote": "Sonata Software Achieves AWS Migration and Modernization Competency Status"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Enterprises are moving from AI experimentation to adoption, creating demand for cloud, AI tools, infrastructure and managed services",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Enterprises are increasingly moving from experimentation to adoption, creating demand for cloud platforms, AI tools, infrastructure readiness, and managed services."
+   },
+   {
+    "condition": "Clients expect AI-driven productivity gains to be passed on to them",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Having said that, the negative is that customers do expect more productivity now, which I think is fair."
+   },
+   {
+    "condition": "Macro uncertainty keeps client decision cycles long",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "While the macro environment continues to remain dynamic and client decision cycles remain elongated, we are encouraged by momentum in our pipeline, especially around digital and AI-led transformative initiative."
+   },
+   {
+    "condition": "Large deals are slow and complex to close, so the company is shifting to US$2–4 million key deals",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "See, large deals we are classified at over 5 million, but see, one of the things that in this market, personally our strategy is not to be dependent only on large deals because it has decision making delays and complexities which is affecting our performance."
+   },
+   {
+    "condition": "OEMs such as Microsoft billing large Indian customers directly; management says this is now behind it",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "As discussed in the previous quarters, our anticipated headwinds resulting from changes in the go-to-market models of several large OEM partners are already now behind us."
+   }
+  ],
+  "summary": "The main new element at Sonata is its pivot to AI-led services in the international business. AI-led orders are now about 25% of the order book (about US$24 million, or ₹233 crore, in Q2 FY27), up from 10% a year earlier. Even fully converted, annualised AI bookings would be only about 8% of the ₹11,341 crore trailing consolidated sales, because international services is only about a third of revenue. In the domestic business, the new elements are a five-year AWS Strategic Collaboration Agreement, a Google Gemini Enterprise go-to-market deal, and multi-cloud managed services and GCC/enterprise IT services lines. None of these has a disclosed revenue figure, and AWS execution only starts in FY28. On earnings, the AI push is in an investment phase: one-time proof-of-concept spending cost about 100 basis points of margin in Q2 FY27, and international EBITDA margin is 15.5% against a stated 18–20% aspiration. Separately, a US$5.25 million settlement in the company's favour was reached with the former promoter of the acquired Quant business (F044). What remains unproven is whether the AI-led bookings turn into net revenue growth, since international dollar revenue grew only 0.9% year-on-year, and whether the AWS and Google tie-ups add material gross contribution.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,877 @@
+{
+ "symbol": "TATACHEM",
+ "stamp": "27592800fbf09135d7b43e6969da72e7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:31:40",
+ "usage": {
+  "input": 103812,
+  "output": 14620,
+  "seconds": 115
+ },
+ "cost_usd": 0.707648,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15420.0,
+   "sales_prev_ttm_cr": 14695.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4177.0,
+   "sales_growth_latest_quarter": 0.07737941707505813,
+   "opm_pct": 9.0,
+   "industry": "Commodity Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 421
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855252",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722042",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616045",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523964",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437099",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-07",
+    "title": "Investor presentation",
+    "doc_id": "106852620",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712344",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437884",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106452134",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Disclosure under Regulation 30 (5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106458237",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106465406",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106472442",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106496961",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Tata Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516068",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Press Release — a press release dated February 02, 2026, titled \"Unaudited Consolidated and Audited Standalone Financial Resultsof the Company for the third quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106516223",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106516284",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Press Release Investment of &#8377; 515 crore in New Iodised Vacuum Salt Dried manufacturing facility in Tamil Nadu'.",
+    "doc_id": "106523640",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539271",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106561524",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Press Release - Tata Chemicals MithapurFacility achieves 1 Million Tonnes Soda Ash Production Milestone in FY 2025 26 '.",
+    "doc_id": "106573958",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — simplification of the holding structure of the UK operations of the Company",
+    "doc_id": "106575307",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "General Updates — Voluntary Strike-off and dissolution of Cheshire Salt Holdings Limited and New Cheshire Salt Works Limited, wholly owned subsidiaries of the Company",
+    "doc_id": "106589553",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Tata Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608437",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106608501",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Audited Consolidated and Standalone Financial Results of the Company for the quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106608526",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610098",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Updates — 'Intimation of date of 87th Annual General Meeting to be held on Friday, June 26, 2026 through Video Conferencing/Other Audio-Visual Means'.",
+    "doc_id": "106623520",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — date of payment of dividend",
+    "doc_id": "106623549",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — 'Communication to Shareholders - Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106624330",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106640309",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106640963",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106655277",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — dispatch of letters to shareholders providing weblink and QR code for accessing the Integrated Annual Report FY 2025 -26.",
+    "doc_id": "106656089",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106681966",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Change in Management — enhanced role of Senior Management Personnel",
+    "doc_id": "106688720",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106697661",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Tata Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106712168",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 27, 2026, titled \"Unaudited Consolidated and Audited Standalone Financial Results of the Company for the quarter ended June 30, 2026\".",
+    "doc_id": "106712337",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106715215",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106715440",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106715626",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106761071",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Press Release — a press release dated August 29, 2026, titled \"Tata Chemicals North America acquires customer contracts expected to generate over USD 110 million in revenue through 2028\".",
+    "doc_id": "106761630",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Press Release — a press release dated September 01, 2026, titled \"CSIR-CSMCRI study finds Mithapur coastal ecosystem healthy and biodiverse following treated wastewater pipeline transition\".",
+    "doc_id": "106764207",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106767781",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Response to media and news articles on Tata Chemicals Magadi Limited'.",
+    "doc_id": "106769263",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for Update on Notice issued to Tata Chemicals Magadi Limited",
+    "doc_id": "106775965",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-12",
+    "title": "General Updates — General Updates - Update on Tata Chemicals North America Inc.",
+    "doc_id": "106779653",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — Change in Statutory Auditor in Material Subsidiaries of the Company in the UK",
+    "doc_id": "106795205",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Tata Chemicals Limited with respect to recent news item captioned Tata Chemicals, TMPV shares fall up to 3% after Trusts' proposal dims Tata Sons' listing hopes.. The response from the Company is awaited.",
+    "doc_id": "106799922",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "News Verification — The Exchange has sought clarification from Tata Chemicals Limited with respect to recent news item captioned Tata Chemicals, TMPV shares fall up to 3% after Trusts' proposal dims Tata Sons' listing hopes.. The response from the Company is attached.",
+    "doc_id": "106801312",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106807962",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company - Update on ongoing litigation",
+    "doc_id": "106819893",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for Update on Notice issued to Tata Chemicals Magadi Limited",
+    "doc_id": "106827351",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106838794",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Tata Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852597",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"Unaudited Consolidated and Audited Standalone Financial Results of the Company for the second quarter and half-year ended September 30, 2026\".",
+    "doc_id": "106852630",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "News Verification — The Exchange has sought clarification from Tata Chemicals Limited with respect to recent news item captioned Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms. The response from the Company is awaited.",
+    "doc_id": "106863337",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "News Verification — The Exchange has sought clarification from Tata Chemicals Limited with respect to recent news item captioned Tata Sons IPO soon? Tata Chemicals, Tata Investment Corp shares rally up to 9% after RBI nudge to comply with listing norms. The response from the Company is attached.",
+    "doc_id": "106863499",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Tata Chemicals makes basic and value-added chemicals in India, the US, the UK, Kenya and Singapore, and sells them to glass, detergent, food, feed, pharma, tyre and farm customers. It reports three segments. In H1 FY27 (₹8,637 crore before inter-segment eliminations), Industrial Essentials (soda ash, silica, bromine and other industrial chemicals) brought in ₹4,502 crore, about 52%. Living Essentials (salt, sodium bicarbonate, prebiotics) brought in ₹2,255 crore, about 26%. Farm Essentials (Rallis agrochemicals and seeds, plus its share of the Moroccan phosphoric acid joint venture) brought in ₹1,880 crore, about 22%. Management says soda ash alone is 'almost 50% of the revenue', and that business is currently loss-making at the segment EBIT level because of a global price slump.",
+  "new": [
+   {
+    "name": "Searles Valley Minerals customer contracts (US)",
+    "kind": "order",
+    "what": "Tata Chemicals' US subsidiary (TCNA) won the Chapter 11 bankruptcy auction for the North American soda ash customer contracts of Searles Valley Minerals. These contracts cover more than 500,000 tonnes through December 2028. TCNA paid $22 million, which it books as an intangible asset amortised over five years, and completed the deal on 11 September 2026. The contracts are domestic, overland sales into California and Mexico. That lets the US plant shift volume away from Southeast Asian exports, which management calls unremunerative.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Declared successful bidder 29 August 2026; acquisition completed 11 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 935,
+     "capex_cr": 187,
+     "target": "expected to generate over USD 110 million in revenue through 2028",
+     "market": "domestic North American customers in California and the neighbouring market of Mexico"
+    },
+    "numbers_note": "USD 110 million of revenue and the $22 million payment are converted at an assumed ₹85 per US$, because the documents give no rate. The contracts run about 2.3 years, ending December 2028.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹935 crore over roughly 2.3 years is about ₹400 crore a year, or about 2.6% of trailing sales of ₹15,420 crore. The contracts end in December 2028 and then need renewal.",
+    "earnings_effect": "Management says pricing is 'substantially more than the export option'. The $22 million (about ₹187 crore) is amortised over five years, roughly ₹37 crore a year.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Tata Chemicals North America acquires customer contracts expected to generate over USD 110 million in revenue through 2028"
+     },
+     {
+      "doc": "T1",
+      "quote": "What we have paid them, $22 million, is over intangible over five years' time as an amortization part."
+     },
+     {
+      "doc": "T1",
+      "quote": "Exact pricing we can't disclose, but I think it's substantially more than the export option which we currently have."
+     }
+    ],
+    "watch": "The contracts last only two years, and management says renewal beyond that is not assured."
+   },
+   {
+    "name": "Novabay Singapore premium bicarbonate acquisition",
+    "kind": "acquisition",
+    "what": "A Singapore subsidiary bought 100% of Novabay Pte. Limited, which makes premium-grade sodium bicarbonate for pharma, food and personal care. The plant has 60,000 tonnes a year of capacity on Jurong Island. The deal adds Asian markets to the bicarbonate business, which already serves Europe from the UK and India from India. A further 40 KTPA of bicarbonate capacity at Singapore is listed as an expansion plan, and management said the site can double to 120,000 tonnes at low cost.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Share purchase agreement 19 December 2025; completed 19 March 2026; consolidated with effect from 1 January 2026",
+    "numbers": {
+     "revenue_cr": 117,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "flexibility at a very low cost to double the capacity to 120,000 tonne from the current 60,000 tonne",
+     "market": "the Asian markets, including ASEAN and Far East"
+    },
+    "numbers_note": "Share is H1 FY27 revenue of ₹117 crore against consolidated revenue of ₹8,432 crore. The acquisition price is not stated. Novabay made ₹5 crore EBITDA and a ₹11 crore loss in Q2 FY27.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹117 crore a half-year is about ₹234 crore a year, or 1.5% of ₹15,420 crore. The 40 KTPA expansion on 60 KTPA could take it toward roughly 2.5%, but no timeline or cost is stated.",
+    "earnings_effect": "Loss-making so far: H1 FY27 EBITDA was –₹1 crore and PAT –₹12 crore, hurt by higher CO2 costs from the Middle East crisis. Management plans to cut feedstock cost by supplying soda ash from its own sources.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "has completed the acquisition of 100% equity share capital of Novabay Pte. Limited today i.e. March 19, 2026 upon fulfilment of various conditions precedent as specified in the Share Purchase Agreement."
+     },
+     {
+      "doc": "T4",
+      "quote": "But needless to say, that it also gives us flexibility at a very low cost to double the capacity to 120,000 tonne from the current 60,000 tonne."
+     }
+    ],
+    "watch": "The unit is still loss-making at PAT, and its CO2 input cost and availability are exposed to the Middle East conflict."
+   },
+   {
+    "name": "50 KTPA precipitated silica plant, Cuddalore",
+    "kind": "capacity",
+    "what": "The board approved ₹775 crore to add 50,000 tonnes a year of precipitated silica at Cuddalore, against existing specialty silica capacity of 13,800 tonnes. That is roughly a 3.6-fold increase. The output is aimed at the tyre industry in South India, where the company says it will be the only producer, giving it a freight advantage. A 3,000 TPA pearl-grade silica line was already commissioned at Cuddalore in December 2025.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 21 November 2025; operational sometime in 2028",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 775,
+     "target": "will become operational sometime during 2028; IRR between 15% at the low end or 20% at the high end",
+     "market": "tyre industry in South India"
+    },
+    "numbers_note": "An analyst put current silica sales at about ₹60 crore on 10,000 tonnes, and management said realisations from the expansion 'would be similar'. Management has not stated a revenue figure itself.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "If realisations match roughly ₹60 crore per 10,000 tonnes, 50,000 tonnes would be about ₹300 crore, or about 1.9% of ₹15,420 crore. The plant only starts in 2028, so it would still be ramping up three years out.",
+    "earnings_effect": "Management expects a 15–20% IRR and operating leverage because it uses the same site with no incremental fixed cost. It also said the project was 'undergoing a review'.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "investment of ₹ 775 crore towards expansion of precipitated silica manufacturing capacity"
+     },
+     {
+      "doc": "T2",
+      "quote": "Similar is the execution timeline for 50 KTPA silica plant. So, they will become operational sometime during 2028."
+     },
+     {
+      "doc": "T3",
+      "quote": "The precipitated silica plant is undergoing a review, detailed review in terms of various elements, but if this capex were to stay, this will be towards anywhere between 15% at the low end or 20% at the high end."
+     }
+    ],
+    "watch": "An analyst questioned how a 15–20% IRR is possible at current silica prices, and management itself flagged the project as under review."
+   },
+   {
+    "name": "Sodium-ion battery for energy storage",
+    "kind": "technology",
+    "what": "The company has developed and patented an indigenous sodium-ion battery and built a full pack with a battery management system. Power companies and data centres are testing it for stationary storage, not mobility. Management says the chemistry uses soda ash as a cathode active material. The business strategy is still under review.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First battery pack disclosed on the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "piloting to finish in about 6 to 9 months; full-scale plant two years after that",
+     "market": "energy storage mainly for renewable power as well as data centers"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or capex figure. On the stated timeline, a full-scale plant would come around 2029.",
+    "earnings_effect": "Not stated. It is in the testing and pilot phase.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, on the battery side, we have certainly made the first battery pack and it's undergoing testing, and at the same time we are reviewing the entire business strategy for the sodium-ion battery, especially for the storage application."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have produced the full unit including BMS, full assembly including BMS to be tested by power companies and data center for their application."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, we expect the piloting to finish in about 6 to 9 months so that we at least get a clear understanding of what is the customer responsiveness."
+     }
+    ],
+    "watch": "No energy-density or cycle data has been shared, the strategy is still under review, and the November 2026 call did not mention the project."
+   },
+   {
+    "name": "LFP battery recycling at Mithapur",
+    "kind": "business_line",
+    "what": "The company is setting up an in-house unit at Mithapur to recycle lithium iron phosphate (LFP) batteries. The business is meant to be built on tie-ups with car makers. Management says initial volumes are very small because few electric vehicles are old enough to be scrapped.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Disclosed in the FY26 annual report and the July 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given, and management describes the initial volumes as very small.",
+    "earnings_effect": "Not stated, apart from 'no major capex is needed'.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In terms of the recycling business, we are working internally to set up this entire unit and no major capex is needed."
+     }
+    ],
+    "watch": "Feedstock depends on the slow build-up of end-of-life EV batteries and on OEM tie-ups that have not yet been announced."
+   },
+   {
+    "name": "Salt capacity additions (Mithapur 82.5 KTPA and Valinokkam 210 KTPA)",
+    "kind": "capacity",
+    "what": "The company is adding 292,500 tonnes a year of iodised vacuum salt to its 1.6 million tonnes at Mithapur, which was running at 92% utilisation. That is about an 18% increase. The ₹100 crore Mithapur debottlenecking is due to supply the market from Q1 FY28. The ₹515 crore greenfield plant at Valinokkam in Tamil Nadu creates a second, southern site meant to cut freight costs.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Valinokkam approved 2 February 2026; Mithapur debottlenecking approved 4 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 615,
+     "target": "returns 'in the upwards of 20%' for Mithapur; 'in the range of 20%' for Valinokkam",
+     "market": "Southern markets, saving freight"
+    },
+    "numbers_note": "Capex is ₹100 crore for Mithapur plus ₹515 crore for Valinokkam. Salt revenue is not stated separately.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity rises about 18%, but salt revenue is not disclosed, so the added sales cannot be sized.",
+    "earnings_effect": "Management says margins should match the existing salt business, because the higher capital cost is offset by freight savings. It targets about 20% returns.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "considered and approved an investment of ₹ 100 crore towards Debottlenecking salt capacity at its plant located at Mithapur by 82,500 TPA."
+     },
+     {
+      "doc": "F009",
+      "quote": "approved investment of ₹ 515 crore for setting up a greenfield manufacturing facility for 210 Kilo Tons Per Annum (KTPA) Iodised Vacuum Salt Dried (IVSD) capacity at Valinokkam, Ramnathapuram district in the State of Tamil Nadu."
+     },
+     {
+      "doc": "T2",
+      "quote": "The 210 KTPA Salt plant in South India, has a 24-month execution time."
+     }
+    ],
+    "watch": "Salt is a mature product sold largely to a group company, so this adds volume rather than a new market."
+   },
+   {
+    "name": "350 KTPA dense soda ash for solar glass (Mithapur)",
+    "kind": "capacity",
+    "what": "The board approved ₹135 crore to repurpose the cement unit at Mithapur into a 350,000-tonne dense soda ash plant. The aim is to serve new solar glass makers in India. The company would exit cement once the decision is taken.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 21 November 2025; over the next 24 months",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 135,
+     "target": "at least 50% utilization as it comes on stream",
+     "market": "approximately 7,500 - 10,000 tons of demand every month for the dense ash incrementally during the initial period"
+    },
+    "numbers_note": "The Q1 and Q2 FY27 presentations' expansion lists do not include this project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Neither soda ash realisations nor the lost cement revenue are stated, so the net addition to sales cannot be sized.",
+    "earnings_effect": "Management calls the capex 'very, very competitive' because the plant reuses existing facilities. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And even in the commoditized space, if you look at the CAPEX, which are highlighted for dense ash, for 350,000 tonnes of dense ash, spending 135 crore is a very, very competitive number."
+     },
+     {
+      "doc": "T3",
+      "quote": "It's safe to assume that when the solar glass units are running, we would be anywhere between approximately 7,500 - 10,000 tons of demand every month for the dense ash incrementally during the initial period."
+     }
+    ],
+    "watch": "This adds to soda ash in an oversupplied market, and it has dropped out of the latest presentations' expansion lists."
+   },
+   {
+    "name": "Prebiotics (FOS) capacity",
+    "kind": "product",
+    "what": "The company makes fructo-oligosaccharide (FOS) prebiotics at Mambattu and commissioned a new L55 line there in October 2025. Installed prebiotic capacity is 6,770 tonnes a year. Management lists prebiotics as a long-term growth opportunity within Living Essentials.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "New L55 line commissioned October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "quickly reaches 80% utilization so that, we can add another 5,000 tonnes",
+     "market": null
+    },
+    "numbers_note": "The 9% growth is the Q3 FY26 sales-volume increase. FOS sales were 858 tonnes in Q2 FY26. Revenue is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Capacity of under 7,000 tonnes a year and quarterly sales of a few hundred tonnes are tiny against ₹15,420 crore of sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also commissioned a new L55 line in Mambattu in October 2025."
+     },
+     {
+      "doc": "T1",
+      "quote": "Salt and bicarbonate are expected to continue to provide stable growth, while prebiotics offer attractive long-term opportunities driven by increasing customer focus on gut health and wellness."
+     }
+    ],
+    "watch": "It is too small to move group results."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-29",
+    "what": "Acquisition of Searles Valley Minerals' North American soda ash customer contracts: over 500,000 tonnes through December 2028, expected to generate over USD 110 million of revenue (about ₹935 crore at an assumed ₹85/US$)",
+    "customer": "Former Searles Valley Minerals customers in North America",
+    "value_cr": 935,
+    "new_segment": false,
+    "doc": "F041",
+    "quote": "TCNA has successfully completed the acquisition of customer contracts on September 11, 2026"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-19",
+    "kind": "acquisition",
+    "with": "Novabay Pte. Limited, Singapore",
+    "what": "100% acquisition of a 60,000 TPA premium sodium bicarbonate maker",
+    "opens": "Pharma and food-grade bicarbonate in ASEAN and the Far East",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "has completed the acquisition of 100% equity share capital of Novabay Pte. Limited today i.e. March 19, 2026 upon fulfilment of various conditions precedent as specified in the Share Purchase Agreement."
+   },
+   {
+    "date": "2026-09-11",
+    "kind": "acquisition",
+    "with": "Searles Valley Minerals Inc. (in Chapter 11)",
+    "what": "Assignment of soda ash customer contracts for a $22 million payment (about ₹187 crore at an assumed ₹85/US$)",
+    "opens": "Domestic customers in California and Mexico close to the US plant, replacing unremunerative exports",
+    "value_cr": 187,
+    "doc": "T1",
+    "quote": "What we have paid them, $22 million, is over intangible over five years' time as an amortization part."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global soda ash oversupply led by new Chinese capacity, with Chinese producer inventory near 1.89 million tonnes, is keeping prices weak. US exports to Southeast Asia are unremunerative.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Market conditions are characterized by persistent oversupply, subdued industrial demand, especially in China, and intense competition across export markets."
+   },
+   {
+    "condition": "The Middle East conflict has raised UK gas, CO2, freight and logistics costs, turning Living Essentials subsidiaries loss-making in Q2 FY27.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Despite a resilient operating standalone performance, our consolidated results were sharply impacted by natural gas cost increases in U.K."
+   },
+   {
+    "condition": "Kenyan operations (Magadi) were suspended after a notice from Kenya's Ministry of Mining. Q2 FY27 revenue was ₹71 crore against ₹129 crore a year earlier. Litigation and a technical committee are still under way.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "It is unfortunate that the operations were suspended post notice from the Ministry of Mining."
+   },
+   {
+    "condition": "India's DGTR has recommended two years of quantity restrictions on soda ash imports. This would protect domestic pricing if implemented.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Within India, DGTR has recommended quantity restrictions on soda ash imports for two years after concluding that imports have surged and are causing serious injury to domestic industry."
+   },
+   {
+    "condition": "Competitors are starting to cut supply: a US producer is reducing Wyoming output by 1.5 million tonnes, and some Chinese closures and rate cuts have been announced.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Recent announcement by a U.S. producer to reduce production at Wyoming by 1.5 million tons and exit uneconomic export volume underscores the severity of current market conditions."
+   }
+  ],
+  "summary": "Most of what is new at Tata Chemicals is either a modest bolt-on or still being built. The only new items already in the numbers are Novabay, the Singapore premium-bicarbonate business, and the Searles Valley customer contracts in the US. Novabay brought in ₹117 crore in H1 FY27, about 1.4% of sales, and is still loss-making. The Searles contracts are worth over USD 110 million (about ₹935 crore) through 2028, roughly 2–3% of sales a year, at better netbacks than the export sales they replace. Planned capacity includes a ₹775 crore precipitated silica plant (about 2% of sales if realisations hold), ₹615 crore of salt additions and a ₹135 crore dense soda ash conversion; all come on stream in FY28–2028 and mostly extend existing products. The genuinely new technology bets, a sodium-ion storage battery and LFP battery recycling, are in testing or pilot with no figures, and a full-scale battery plant is about two years beyond the pilot. These new items are small against the core problem: a soda ash glut, Middle East energy costs and the suspension in Kenya, which together pushed the company to a ₹50 crore consolidated loss in Q2 FY27. The possible Indian import quantity restrictions on soda ash would likely matter more to earnings than any of the new lines.",
+  "nothing_new_because": null
+ }
+}

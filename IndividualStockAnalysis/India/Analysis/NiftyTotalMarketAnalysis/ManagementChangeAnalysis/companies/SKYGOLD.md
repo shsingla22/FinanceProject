@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## SKYGOLD — SKY GOLD AND DIAMONDS Ltd.
 
@@ -19,9 +19,9 @@
 
 | | Mar 2024 | Mar 2025 | Mar 2026 |
 |---|---:|---:|---:|
-| Sales (₹ cr) | 1,745 | 3,548 | 6,295 |
-| Sales growth (%) | 51.2 | 103 | 77.4 |
-| Operating profit (₹ cr) | 78.0 | 197 | 434 |
+| Sales (₹ cr) | 1,745 | 3,548 | 6,292 |
+| Sales growth (%) | 51.2 | 103 | 77.3 |
+| Operating profit (₹ cr) | 78.0 | 197 | 436 |
 | Operating profit margin (%) | 4.5 | 5.6 | 6.9 |
 | PAT (₹ cr) | 40.0 | 133 | 282 |
 | PAT growth (%) | 110 | 232 | 112 |
@@ -30,14 +30,12 @@
 | Cash from operations (₹ cr) | -158 | -273 | -45.0 |
 | Free cash flow (₹ cr) | -178 | -288 | -140 |
 | ROCE (%) | 21.0 | 27.0 | — |
-| ROE (%) | 16.4 | 19.4 | 23.5 |
+| ROE (%) | 16.4 | 19.4 | 23.7 |
 | Borrowings (₹ cr) | 330 | 630 | 869 |
 | Debt / equity (x) | 1.4 | 0.9 | 0.7 |
 | Working-capital days | 14.0 | 25.0 | 28.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/SKYGOLD.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹492.25 on 2026-06-08 (the close before) → ₹808.90 on 2026-11-26: **+64.3%**; Nifty 500 +8.6% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -45,7 +43,7 @@ No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Akash Talesara** — Chief Executive Officer (CEO). experience: over two decades; qualifications: A graduate of NIFT with advanced management education from IIM.
+**Akash Talesara** — Chief Executive Officer (CEO). experience: over two decades of experience in the gems and jewellery industry; qualifications: A graduate of NIFT with advanced management education from IIM.
 
 The filing's own profile: “A highly accomplished business leader with over two decades of experience in the gems and jewellery industry, with expertise spanning exports, diamond jewellery sales, merchandising, business development, and market expansion. Throughout his career, he has successfully built and scaled businesses by combining deep industry knowledge with a strong commercial and customer focused approach. A graduate of NIFT with advanced management education from IIM, Akash brings together strategic vision and execution excellence.”
 

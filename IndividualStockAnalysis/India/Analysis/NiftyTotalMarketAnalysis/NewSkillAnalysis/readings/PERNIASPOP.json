@@ -1,0 +1,248 @@
+{
+ "symbol": "PERNIASPOP",
+ "stamp": "4ae60e4d7a9961c598ec12c8a7df2a24",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:02",
+ "usage": {
+  "input": 66442,
+  "output": 6255,
+  "seconds": 52
+ },
+ "cost_usd": 0.390868,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 521.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 142.0,
+   "sales_growth_latest_quarter": 0.12264150943396235,
+   "opm_pct": -12.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 891
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851338",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106808232",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-02",
+    "title": "Investor presentation",
+    "doc_id": "106840387",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-24",
+    "title": "Investor presentation",
+    "doc_id": "106792125",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Disclosure under Regulation 30(5) of SEBI Listing Obligations and Disclosure Requirements Regulations 2015",
+    "doc_id": "106773570",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the Securities Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106773576",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106780657",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 - Acquisition in Purple Style Labs USA, Inc., wholly owned subsidiary of the Company.",
+    "doc_id": "106786184",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Outcome of Board Meeting — Purple Style Labs Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106792024",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — ' Intimation regarding change of Corporate Identification Number (CIN) of the Purple Style Labs Limited'.",
+    "doc_id": "106792332",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Purple Style Labs Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106840276",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Purple Style Labs runs Pernia's Pop-Up Shop, a multi-designer luxury fashion platform. It sells Indian designer occasion and wedding wear online and through 14 stores in 11 cities, including London and New York, from more than 1,100 designer brands. In FY26 its GMV (the value of goods ordered, at full retail price) was ₹722 crore. By city, Mumbai was ₹205 crore, Delhi ₹166 crore, the USA ₹77 crore and the UK ₹40 crore. By category, womenswear priced above ₹1 lakh was ₹312 crore (about 43%), womenswear at ₹35k–1 lakh ₹163 crore, menswear ₹132 crore, womenswear up to ₹35k ₹86 crore, and others including jewellery ₹29 crore. Revenue from operations was ₹558 crore in FY26 and ₹262 crore in H1 FY27, with EBITDA of –₹7 crore and a net loss of ₹156 crore in H1 FY27.",
+  "new": [
+   {
+    "name": "New York flagship store (Madison Avenue) and the US omnichannel push",
+    "kind": "geography",
+    "what": "Until March 2026 the company's US business was online only. It then opened a large-format flagship store on Madison Avenue in New York, on a short lease ending June 2027, paid partly upfront. Management credits the store for US GMV rising to ₹64 crore in H1 FY27 from ₹42 crore a year earlier. Store order values are above US$1,500, against about US$500 online. The company has also approved putting US$7 million of IPO money into its US subsidiary.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Store opened towards the end of March 2026 (operational from Q1 FY27)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a GMV target of INR270 crores by 2030 (USA)",
+     "market": null
+    },
+    "numbers_note": "The figures are GMV, not revenue: US GMV was ₹64 crore in H1 FY27 against ₹42 crore in H1 FY26, about 52% growth by arithmetic. Management does not split US GMV between the store and online. It says annual revenue is about 80% ± 3% of GMV. The upfront US rent of $3 million is rounded by management to about ₹30 crore. The US$7 million investment in the US subsidiary (F004) has no rupee value stated; at 85 per US$ it would be about ₹60 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY30 plan is ₹270 crore of US GMV out of a total target of ₹2,100 crore, about 13% of GMV, and revenue converts at roughly 80% of GMV. The US was already about 16% of H1 FY27 GMV (₹64 crore of ₹397 crore), so the store's own share cannot be separated.",
+    "earnings_effect": "Not stated for the store alone. Management says the cost structure is largely fixed, so extra sales flow from gross profit to EBITDA. Reaching ₹270 crore over three years needs no major change in cost structure. Whether the store breaks even has not been disclosed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the international front, USA GMV contribution increased to INR64 crores in 6 months of FY27 versus INR42 crores in 6 months of FY26, attributable to the recent New York store."
+     },
+     {
+      "doc": "T1",
+      "quote": "Internationally, USA, especially New York, remains an important growth opportunity with a GMV target of INR270 crores by 2030."
+     },
+     {
+      "doc": "T1",
+      "quote": "The idea of doing a short lease earlier was because it was new geography, we didn't want to tie ourselves to a long-term lease."
+     }
+    ],
+    "watch": "The lease ends in June 2027 and a decision on renewing, renegotiating or exiting is promised only by the Q3 call. Store profitability and the store-versus-online split are not disclosed."
+   },
+   {
+    "name": "Real (fine) jewellery in flagship stores",
+    "kind": "product",
+    "what": "The company has started selling real jewellery from some of its large flagship stores. FY27 is the first full year of this category. It does not buy inventory for it, and management says it lifts average order value. Sales are too small to report separately and sit inside the 'others' category.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recent; FY27 is described as the first full year",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figure is disclosed. The 'others' category, which includes jewellery, accessories, kidswear and home decor, was ₹29 crore of GMV in FY26. Management's mention of jewellery reaching ₹100 crore of a ₹2,100 crore FY30 GMV was framed as a hypothetical threshold for reporting it separately, not as a target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no revenue, target or capacity for jewellery and says the base is too small to judge.",
+    "earnings_effect": "Not stated. Management says it raises average order value and requires no inventory purchase.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So yes, we have started selling real jewelry from some of our stores. FY27 is better than FY26 without putting a number to it because it's the first full year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We're not buying inventory in real jewelry."
+     }
+    ],
+    "watch": "No sales figure exists, so neither the size of the category nor its margin can be checked."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Luxury spending in India is broadening beyond the ultra-rich and shifting towards personal consumption.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The luxury consumer base is broadening in India beyond the ultra-rich, and there's a shift in spending towards personal consumption."
+   },
+   {
+    "condition": "Industry projections cited by the company show the Indian designer wear market growing roughly tenfold by 2040.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Indian designer wear market has grown very rapidly over the past decade to currently over INR10,000 crores and is expected to cross INR1 lakh crores by 2040."
+   },
+   {
+    "condition": "US tariffs from FY26 hit the US online business: US GMV fell from ₹138 crore in FY24 to ₹77 crore in FY26. Management also attributes part of the fall to deliberately trimming low-value customers and brands.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "so if you see the last 3-4 years before the tariffs came into play for FY26, the average was about INR100-INR120 crores of sales."
+   },
+   {
+    "condition": "Wedding shopping started later this year, delaying Q2 demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The only difference this year is we had a bit of delay in terms of wedding shopping start, which for us is typically Diwali minus 3 months."
+   },
+   {
+    "condition": "An analyst raised a festive-calendar shift and less travel to India for destination weddings. Management called these minor because of its global presence.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So usually, Devanshu, a lot of these are minor headwinds from our lens because we have a global presence."
+   }
+  ],
+  "summary": "Little at Purple Style Labs is genuinely new. Most of its growth comes from more and bigger stores of the same multi-designer format in Mumbai and Delhi, which does not count as new here. The clearest new step is the Madison Avenue, New York flagship, the company's first physical store in the US, open since March 2026. With it, US GMV rose to ₹64 crore in H1 FY27 from ₹42 crore. Management targets ₹270 crore of US GMV by FY30, about 13% of its ₹2,100 crore GMV goal, which would put the US business at roughly 10–25% of sales if reached. The second new item, real jewellery sold from flagship stores, is small and undisclosed. Announced plans include a roughly 100,000 sq ft 'Gen-4' Delhi flagship, three store upgrades in Ahmedabad, Kolkata and Bangalore, and a London store upgrade, costing about ₹80–85 crore together. None of these sites is signed yet. On earnings, management argues that costs are now largely fixed, so higher throughput should close the gap: H1 FY27 EBITDA was –₹7 crore and the net loss ₹156 crore. Still unproven are New York's profitability and lease renewal in June 2027, and whether FY28 cash breakeven arrives. Note that the trailing sales figure supplied (₹521 crore) differs from the sum of the last four quarters' revenue in the presentation (₹189 + 154 + 119 + 142 = ₹604 crore).",
+  "nothing_new_because": null
+ }
+}

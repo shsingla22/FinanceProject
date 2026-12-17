@@ -1,0 +1,1455 @@
+{
+ "symbol": "RAILTEL",
+ "stamp": "7d84ef598e3cbd8d61f20dbfa38bdc0e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:16:46",
+ "usage": {
+  "input": 64416,
+  "output": 10671,
+  "seconds": 87
+ },
+ "cost_usd": 0.471084,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4621.0,
+   "sales_prev_ttm_cr": 3771.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1146.0,
+   "sales_growth_latest_quarter": 0.20504731861198744,
+   "opm_pct": 15.0,
+   "industry": "Other Telecom Services",
+   "broad_industry": "Telecom - Services",
+   "market_value_rank": 640
+  },
+  "left_out": [
+   "the letters of 44 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841884",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726874",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106611486",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106524017",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-03-27",
+    "title": "Investor presentation",
+    "doc_id": "106572189",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106457032",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106457039",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106460292",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106461025",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106462632",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466836",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106469189",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106469581",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106479305",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106485359",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106491222",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Change in Management — change in Senior Management due to change in designation",
+    "doc_id": "106493990",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Appointment — Appointment of Mrs Madulika Pathak as PED Finance of the company w.e.f. January 13, 2026.",
+    "doc_id": "106496796",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Cancellation of an Order",
+    "doc_id": "106496797",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Cancellation of an Order",
+    "doc_id": "106496798",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Cancellation of an Order",
+    "doc_id": "106496799",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106497047",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106497376",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106498411",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106500027",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106504596",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106507803",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106512690",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Railtel Corporation Of India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516225",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106519301",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106526753",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106530083",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106534633",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106540176",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106541688",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Board comments on fine levied by NSE for non-compliance with SEBI LODR for the quarter ended30th September 2025'.",
+    "doc_id": "106543726",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106545628",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106548326",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106552326",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "News Verification — The Exchange has sought clarification from Railtel Corporation Of India Limited with respect to recent news item captioned GAIL signs MoU with RailTel to build digital infrastructure backbone. The response from the Company is awaited.",
+    "doc_id": "106552887",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106554608",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "News Verification — The Exchange has sought clarification from Railtel Corporation Of India Limited with respect to recent news item captioned GAIL signs MoU with RailTel to build digital infrastructure backbone. The response from the Company is attached.",
+    "doc_id": "106554625",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Updates — 'Email intimation to the shareholder '.",
+    "doc_id": "106554711",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557505",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557506",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106558427",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106561136",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106561137",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106562265",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106562266",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106568523",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106570043",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106572215",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573109",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106575366",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106576370",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106577201",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Updates — 'Board Comments on fine levied by NSE for non-compliance with SEBI LODR for the quarter ended31st December 2025'.",
+    "doc_id": "106583364",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106585948",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106588659",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106588668",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106589054",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Cancellation of Work Order awarded by Navodaya Vidyalaya Samiti'.",
+    "doc_id": "106589058",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106589494",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106589495",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Cessation — Cessation of Dr. Subhash Sharma as Non- Executive independent Director of the company w.e.f. April 15, 2026 upon completion of his tenure.",
+    "doc_id": "106590333",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106590785",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106594750",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106601533",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106602442",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106605055",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Railtel Corporation Of India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106605992",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106609492",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106614196",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106622407",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106626862",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — cancellation of an order.",
+    "doc_id": "106634160",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106637655",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106647672",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106656780",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106657400",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106663628",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106665683",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106670661",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106674234",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680147",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680770",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106682203",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — Appointment and cessation of SMP",
+    "doc_id": "106682979",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683770",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106684657",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Updates — 'Appointment of Internal and Cost Auditor'.",
+    "doc_id": "106691029",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Profile of the Cost Auditors and Internal Auditors'.",
+    "doc_id": "106692140",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106692996",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106701638",
+    "opened": false
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106708702",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — submission of BRSR report",
+    "doc_id": "106713678",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106713684",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "General Updates — dispatch of Letter to Shareholders under Regulation 36(1)(b)",
+    "doc_id": "106714139",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Railtel Corporation Of India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717489",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106718964",
+    "opened": true
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106729229",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106735607",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106735647",
+    "opened": false
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "General Updates — the appointment of Shri Rajesh Gupta (DIN: 11881983) as Part-time Govt. Nominee Director w.e.f. 10/08/2026",
+    "doc_id": "106737620",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Addendum to the Notice of the 26th Annual General Meeting",
+    "doc_id": "106739729",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106740682",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106748763",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106751162",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106759438",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106759852",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106759853",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Board Comments on fine levied by NSE for non-compliance with SEBI LODR for the quarter ended31st March 2026'.",
+    "doc_id": "106760824",
+    "opened": false
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'Intimation regarding cancellation Letter of Acceptance'.",
+    "doc_id": "106768547",
+    "opened": false
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — profile of statutory auditors",
+    "doc_id": "106778795",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106782667",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106785299",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106787201",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106795229",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106807946",
+    "opened": true
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106810886",
+    "opened": true
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106812999",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106816111",
+    "opened": true
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106816854",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106821055",
+    "opened": true
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106821056",
+    "opened": true
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-10-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106822772",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106827304",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "Outcome of Board Meeting — Railtel Corporation Of India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827836",
+    "opened": false
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106829537",
+    "opened": true
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106829538",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106833842",
+    "opened": true
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106835887",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106841912",
+    "opened": false
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — ': Board comments on fine levied by NSE for non-compliance with SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for the quarter ended 30th June 2026'.",
+    "doc_id": "106866542",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-11-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106868376",
+    "opened": true
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106873511",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106873936",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106884572",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "RailTel Corporation of India is a Navratna central public sector enterprise under the Ministry of Railways. It runs a telecom network along railway lines, with more than 63,000 route km of backbone fibre and more than 11,000 points of presence. It sells leased lines, bandwidth, dark fibre, tower colocation, VPN and RailWire retail broadband (5.84 lakh+ subscribers). It also sells data-centre, cloud and security-operations services from Tier-III centres at Gurgaon and Secunderabad, and carries out ICT, system-integration, signalling and Kavach projects for Indian Railways, state governments, central departments, PSUs and banks. The presentation names two segments, Telecom and Projects, but its chart does not give a legible split of sales between them. Its ₹10,166 crore order book is 43.2% state governments, 24.6% Indian Railways, 16.6% government departments, 11.4% CPSEs and small shares from banks, private firms and telcos. Sales for the four quarters to September 2026 were ₹4,621 crore, up about 22.5% on the ₹3,771 crore of the year before. The latest quarter's sales were ₹1,146 crore, up 20.5%, at a 15% operating margin.",
+  "new": [
+   {
+    "name": "10 MW Noida data centre",
+    "kind": "capacity",
+    "what": "RailTel is building a 10 MW data centre at Noida in partnership with Techno Electric & Engineering, and the first 5 MW phase is due to be completed by May 2027. The company already runs managed data centres at Gurgaon and Secunderabad, so this is a large step-up in data-centre capacity rather than a new business. It matters because it moves RailTel further into data-centre and cloud services beyond its railway telecom base.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Bhoomi pujan (groundbreaking) is listed among the highlights of FY2025-26 in the March 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Phase 1 for 5 MW Data Centre to be completed by May’2027",
+     "market": null
+    },
+    "numbers_note": "The documents give no capex, revenue or tenancy figures for the Noida data centre.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give only the capacity (10 MW, with 5 MW in phase 1) and the completion date. They give no revenue, pricing or capex, so it cannot be sized against ₹4,621 crore of annual sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "10MW Data Centre at NOIDA- Phase 1 for 5 MW Data Centre to be completed by May’2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "RailTel performs Bhoomi Pujan for its upcoming 10MW Noida Data Centre in partnership with Techno Electric & Engineering Company Limited"
+     }
+    ],
+    "watch": "The centre is not yet built, and there is no stated capex, customer commitment or revenue expectation, so both returns and timing are unproven."
+   },
+   {
+    "name": "Edge data centre network",
+    "kind": "capacity",
+    "what": "RailTel plans 100 edge data centres across India. The Gurgaon and Mumbai sites are operational, and Chandigarh, Indore and Vizag were due to be operational by October 2026. Edge data centres extend its existing data-centre business by using its pan-India railway network footprint.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Two sites were operational by the March 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "100 Edge Data Centers across India",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue or capex figures. The available call transcripts contain only cover letters, so it is not confirmed whether the October 2026 sites opened.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only site counts are given (2 operational, 3 more targeted, 100 planned), with no revenue or investment figures to set against ₹4,621 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "100 Edge Data Centers across India : EDC at Gurgaon and Mumbai -operational."
+     },
+     {
+      "doc": "P1",
+      "quote": "Three more EDCs at Chandigarh , Indore and Vizag - to be operational by October’26."
+     }
+    ],
+    "watch": "Five sites against a stated plan of 100 is an early start, and demand and utilisation for edge capacity are not shown anywhere."
+   },
+   {
+    "name": "Kavach train-protection and railway signalling scale-up",
+    "kind": "business_line",
+    "what": "RailTel is scaling up railway safety and signalling work centred on Kavach, India's automatic train protection system. It states a Kavach order book of ₹1,000 crore, covering 502 km and 607 km on East Central Railway and 1,067 km on West Central Railway's Jabalpur division. This builds on its existing signalling and telecom work for Indian Railways but is a much larger safety-systems line than before.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Major Kavach orders are listed among FY2025-26 order wins.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 1000,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Scaling up Railway safety & Signaling work with focus on KAVACH",
+     "market": null
+    },
+    "numbers_note": "The individual Kavach order values in the presentation table cannot be matched reliably to each order because the table's layout is garbled. Only the ₹1,000 crore Kavach order book total is used here.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹1,000 crore Kavach order book equals about 22% of the ₹4,621 crore of sales for the last four quarters. If it is executed over roughly three years, that is about ₹330 crore a year, or around 7% of sales. The execution period is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "KAVACH order book of Rs.1000 Cr."
+     },
+     {
+      "doc": "P1",
+      "quote": "KAVACH in EC Railway (502 kms & 607 Kms) and"
+     }
+    ],
+    "watch": "Execution pace, margins on these project contracts and further Kavach awards are not disclosed."
+   },
+   {
+    "name": "AI-enabled applications and AI-based surveillance",
+    "kind": "technology",
+    "what": "RailTel lists an AI-enabled tool for government applications as a new initiative. In May 2026 the Ministry of Railways awarded it AI-based surveillance at New Delhi Railway Station, an extension of its existing video-surveillance work at 4,652 stations. The contract value had not yet been worked out at the time of the award.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The New Delhi station AI surveillance award is dated 13 May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing states that the financial consideration had not been worked out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value is stated for the AI award or the AI tool, so there is nothing to set against ₹4,621 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "AI enabled tool for Government Applications."
+     },
+     {
+      "doc": "F070",
+      "quote": "has awarded the work relating to Provision of AI-based Surveillance System at New Delhi Railway Station to RailTel Corporation of India Limited."
+     },
+     {
+      "doc": "F070",
+      "quote": "The Financial consideration has not been worked out at this stage and shall be informed once finalised."
+     }
+    ],
+    "watch": "The first AI award has no value yet, and it is unclear whether AI work becomes more than an add-on to existing surveillance contracts."
+   },
+   {
+    "name": "International projects",
+    "kind": "geography",
+    "what": "RailTel has carried out work abroad, mainly through India's Ministry of External Affairs: LED scoreboards in Jamaica, laptops for Trinidad & Tobago, a greenfield data centre for Ethiopia's Ministry of Foreign Affairs, and BHISHM disaster-relief cubes for several countries. It says it is taking part in international competitive bidding and seeking strategic tie-ups to win more business abroad.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Listed as a new initiative in the March 2026 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or order value is given for international work.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Establishment of greenfield Data Centre for Ministry of Foreign Affairs, Addis Ababa, Ethiopia"
+     },
+     {
+      "doc": "P1",
+      "quote": "Participation in International Competitive Biddings and strategic tie ups for securing more business abroad."
+     }
+    ],
+    "watch": "The work so far appears to be small, government-to-government supply projects, and there is no evidence yet of competitive wins abroad."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Managed service provider for modernisation of the offices of the Inspector General of Registration and Controller of Stamps, Government of Maharashtra. The ₹1,136.19 crore value appears first in the FY2025-26 major-orders table and is the largest figure listed.",
+    "customer": "Inspector General Of Registration, Government of Maharashtra",
+    "value_cr": 1136.19,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Selection of MSP for Modernization of Offices of IGR and Controller of Stamps under Govt. of Maharashtra"
+   },
+   {
+    "date": null,
+    "what": "Kavach automatic train protection over 1,067 route km on West Central Railway's Jabalpur division. The value cannot be matched reliably from the garbled table.",
+    "customer": "West Central Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Implementation of Kavach (Automatic Train Protection System) across 1,067 route kilometers (RKM) in the West Central Railway’s Jabalpur division"
+   },
+   {
+    "date": null,
+    "what": "Kavach on low-density track over 607 route km of East Central Railway. The value cannot be matched reliably from the table.",
+    "customer": "East Central Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Provision of Kavach (indigenous Train Collision Avoidance System) on Low Density Railway Track in 607 RKm of East Central Railway"
+   },
+   {
+    "date": null,
+    "what": "Hospital management information system (HMIS) for the health department of Mumbai's municipal corporation.",
+    "customer": "Municipal Corporation of Greater Mumbai",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Supply, Installation, Testing, Commissioning, Operations & Maintenance of HMIS for Health Department of BMC"
+   },
+   {
+    "date": null,
+    "what": "Intelligent traffic management system in Vidarbha.",
+    "customer": "Motor Vehicles Department, Maharashtra",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Implementation of Operations and Maintenance of Intelligent Traffic Management System in Vidarbha"
+   },
+   {
+    "date": null,
+    "what": "Physics, chemistry and biology labs in Bihar government schools.",
+    "customer": "Bihar Education Project Council",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Establishment of Physics, Chemistry and Biology Labs on Turn Key Basis in"
+   },
+   {
+    "date": null,
+    "what": "Safe City project in Bihar.",
+    "customer": "Bihar State Electronics Development Corporation Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Implementation of Mukhyamantree Surakshit Sushaasit Shahar (Safe City)"
+   },
+   {
+    "date": null,
+    "what": "Cloud-based integrated newsroom for Doordarshan.",
+    "customer": "Prasar Bharti, Doordarshan",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "SITC/Services of Cloud Based Integrated News Room for Doordarshan News, DD India and Regional News Units of Doordarshan."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "AI-based surveillance system at New Delhi Railway Station. The value was not yet determined.",
+    "customer": "Ministry of Railways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F070",
+    "quote": "has awarded the work relating to Provision of AI-based Surveillance System at New Delhi Railway Station to RailTel Corporation of India Limited."
+   }
+  ],
+  "order_book": {
+   "value_cr": 10166,
+   "as_of": "March 2026 (investor presentation filed 2026-03-27)",
+   "doc": "P1",
+   "quote": "RailTel’s current orderbook – ₹ 10166 Cr"
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-27",
+    "kind": "partnership",
+    "with": "Techno Electric & Engineering Company Limited",
+    "what": "Partner for the 10 MW Noida data centre.",
+    "opens": "Larger-scale data-centre capacity beyond the existing Gurgaon and Secunderabad centres.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "RailTel performs Bhoomi Pujan for its upcoming 10MW Noida Data Centre in partnership with Techno Electric & Engineering Company Limited"
+   },
+   {
+    "date": "2026-03-09",
+    "kind": "mou",
+    "with": "GAIL",
+    "what": "A news report said GAIL signed an MoU with RailTel to build a digital infrastructure backbone. The exchange sought clarification, and the company's response is attached to F037 but its text is not included here, so the MoU is unconfirmed in these documents.",
+    "opens": "Possibly digital-infrastructure work for the gas utility; not confirmed in the documents.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "The Exchange has sought clarification from Railtel Corporation Of India Limited with respect to recent news item captioned GAIL signs MoU with RailTel to build digital infrastructure backbone."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RailTel's network has been designated critical information infrastructure (NCII) by the national protection agency NCIIPC, and it uses no network elements from countries sharing a land border with India. This supports its position for sensitive government work.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Identified as NCII by NCIIPC on 22nd Apr 2024"
+   },
+   {
+    "condition": "Indian Railways is rolling out Kavach train-protection, which creates signalling demand that RailTel is tapping.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "KAVACH order book of Rs.1000 Cr."
+   }
+  ],
+  "summary": "RailTel is a railway-linked telecom and IT/projects public sector company whose sales grew about 22.5% to ₹4,621 crore over the last four quarters. Its order book stood at ₹10,166 crore in March 2026, mostly from state governments and Indian Railways. What is new is mostly an extension of what it already does: a 10 MW Noida data centre (5 MW due by May 2027) and an edge data-centre rollout (2 of 100 sites operational), a ₹1,000 crore Kavach train-protection order book, first AI-based applications and surveillance work, and small international projects. Only Kavach can be sized: at about 22% of a year's sales, it could be roughly 7% of annual sales if executed over three years, though the execution period is not stated. None of the documents give the margin or profit effect of any new initiative, and the data-centre and AI efforts have no stated revenue or capex. All four call transcripts provided contain only cover letters, so there is no recent management commentary to update the March 2026 presentation. Points to watch include several order cancellations during the year (F014–F016, F058, F072, F109), repeated NSE fines for listing-rule non-compliance, and whether the new data-centre capacity finds paying customers.",
+  "nothing_new_because": null
+ }
+}

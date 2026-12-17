@@ -1,0 +1,733 @@
+{
+ "symbol": "AJAXENGG",
+ "stamp": "560f3708581e51cb9c6730167023f6e3",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:22:59",
+ "usage": {
+  "input": 125932,
+  "output": 13324,
+  "seconds": 107
+ },
+ "cost_usd": 0.770208,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2154.0,
+   "sales_prev_ttm_cr": 2216.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 487.0,
+   "sales_growth_latest_quarter": 0.09438202247191008,
+   "opm_pct": 11.0,
+   "industry": "Construction Vehicles",
+   "broad_industry": "Agricultural, Commercial & Construction Vehicles",
+   "market_value_rank": 708
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106860325",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106740876",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643395",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540326",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450501",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849989",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727409",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Ajax Engineering Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106442288",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Ajax Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442445",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Ajax Engineering Reports Y-O-Y Revenue Growth in Q2 and H1 FY26 \".",
+    "doc_id": "106442529",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Updates — 'Update - Machine Readable Form / Legible copy of Unaudited Financial Results approved in Board Meeting held on November 13, 2025'.",
+    "doc_id": "106456666",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Outcome of Board Meeting — Board meeting held on December 31, 2025.",
+    "doc_id": "106484286",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Ajax Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532527",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Please find attached press release on the unaudited financial results for the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106532577",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Resignation — Resignation of Mr Raghavan Sadagopan as Non- Executive Independent Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106575986",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Ajax Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628401",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Cessation — Cessation of Mr Jacob Jiten John as Executive Director of the company w.e.f. May 18, 2026.",
+    "doc_id": "106628447",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Appointment — Appointment of Mr Sachin Rajkumar Nandgaonkar as Non- Executive Director of the company w.e.f. May 18, 2026.",
+    "doc_id": "106628449",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Ajax Engg reports stable FY26 revenue; Q4 margins improve on operational efficiencies andpricing actions\".",
+    "doc_id": "106628452",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106628457",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 02, 2026.",
+    "doc_id": "106652857",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106652860",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Resignation — Resignation of Mr Ganesh B J as Chief Financial Officer of the company w.e.f. Jun 02, 2026.",
+    "doc_id": "106652862",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Appointment — Appointment of Mr Ketan Pendse as Chief Financial Officer of the company w.e.f. Jun 02, 2026.",
+    "doc_id": "106652864",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation — Resignation of Mr Rajan Wadhera as Non- Executive Independent Director of the company w.e.f. Jun 18, 2026.",
+    "doc_id": "106667711",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106667727",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 05, 2026.",
+    "doc_id": "106686962",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Ajax Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727295",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Pursuant to Regulation 30 read with Regulation 36(1)(b) of the SEBI (LODR) regulation, 2015 the company has dispatched a letter providing web-link and all the necessary details for accessing the Annual report of the company to the all shareholders whose email ID is not registered with company/depository participants'.",
+    "doc_id": "106770845",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation — Resignation of Mr Ketan Pendse as Chief Financial Officer of the company w.e.f. September 07, 2026.",
+    "doc_id": "106773848",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106773883",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783333",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Appointment — Appointment of Mr Shishir Joshipura as Non- Executive Independent Director of the company w.e.f. September 17, 2026.",
+    "doc_id": "106783335",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Ajax Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849954",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Resilient performance in H1 FY27; Increased Market Share in SLCM segment\".",
+    "doc_id": "106850068",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2026.",
+    "doc_id": "106878440",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Appointment — Appointment of Mr Ganesh B J as Chief Financial Officer of the company w.e.f. December 04, 2026.",
+    "doc_id": "106878446",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2026.",
+    "doc_id": "106879215",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Appointment — Appointment of Mr Ganesh B J as Chief Financial Officer of the company w.e.f. December 04, 2026.",
+    "doc_id": "106879220",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 04, 2026.",
+    "doc_id": "106879247",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Appointment — Appointment of Mr Ganesh B J as Chief Financial Officer of the company w.e.f. December 04, 2026.",
+    "doc_id": "106879250",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885123",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ajax Engineering makes concreting equipment in India. Its main product is the self-loading concrete mixer (SLCM), sold mostly through 68 exclusive dealers to individual contractors, small and mid-sized contracting firms and rental companies, and it says it holds a 75.5% retail market share (H1 FY27). In FY26 SLCMs were ₹1,757.5 crore of ₹2,102.5 crore revenue (about 84%). Non-SLCM equipment (batching plants, concrete pumps, boom pumps, transit mixers, slip-form pavers, 3D concrete printers) was ₹193.4 crore (about 9%), and spares and services ₹151.7 crore (about 7%). In H1 FY27 the split was about 81% SLCM, 11% non-SLCM and 8% spares and services, out of ₹961.6 crore. Exports were 7.4% of revenue in Q2 FY27 and 9% in Q1 FY27.",
+  "new": [
+   {
+    "name": "Non-SLCM push through the B2B channel and dealer-sold pumps",
+    "kind": "business_line",
+    "what": "Ajax has sold batching plants, pumps and boom pumps for years. In the last year it built a B2B sales team for large customers and got its SLCM dealers to sell concrete pumps. That team has opened doors at large players it had not supplied, or had not supplied for a long time, such as Ultratech, JSW, ACC and J. Kumar. Non-SLCM revenue rose 64.7% in Q2 FY27 and 31.5% in H1 FY27, making it the fastest-growing part of the business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "B2B channel initiative introduced in FY26 ('last year' on the November 2026 call)",
+    "numbers": {
+     "revenue_cr": 103.5,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 10.8,
+     "growth_pct": 31.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In August 2026 management said it would be happy with 'about 10%-15% growth over the previous year'; in November 2026 it expected 'a steady growth trajectory for the non-SLCM business in the coming years'",
+     "market": "Mechanised concrete equipment market (all products, not only non-SLCM) of ₹61 bn in FY24, expected to reach ₹178 bn by FY29E, per the company presentation"
+    },
+    "numbers_note": "Share of sales is ₹103.5 crore of ₹961.6 crore H1 FY27 revenue. Q2 FY27 non-SLCM revenue was ₹55.8 crore. FY26 non-SLCM revenue was ₹193.4 crore (+7%). The market figure (₹61 bn = ₹6,100 crore; ₹178 bn = ₹17,800 crore) covers all mechanised concrete equipment.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Non-SLCM is already about 10.8% of H1 FY27 sales (₹103.5 crore of ₹961.6 crore). It grew 31.5% in H1 while total revenue grew 5.5%, so even management's modest 10-15% growth target keeps it at or above 10% of sales.",
+    "earnings_effect": "Not stated. The company says it will not grow this segment by cutting prices. It attributed most of the quarter-on-quarter gross margin decline to commodity costs rather than to mix.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Non-SLCM revenue for Q2 FY27 at INR55.8 crores has shown a robust 64.7% over Q2 FY26."
+     },
+     {
+      "doc": "T1",
+      "quote": "62 out of 68 dealers have had a chance to sell at least one pump."
+     },
+     {
+      "doc": "T2",
+      "quote": "For example, large players like Ultratech, JSW, ACC, J. Kumar, where either where we were not present or not present for quite a long period of time."
+     }
+    ],
+    "watch": "Growth in this segment has been lumpy: it was only about 7% in FY26 and 6.4% in Q1 FY27, so the Q2 jump may not continue."
+   },
+   {
+    "name": "UDAAN entry-level SLCM",
+    "kind": "product",
+    "what": "UDAAN is a small (about 0.75-0.8 cubic metre) self-loading mixer. It is aimed at first-time buyers replacing manual mixers on rural roads, small precast work, brick making and similar small jobs, uses Ajax has said its larger ARGO machines would not reach. It started in Uttar Pradesh and is now sold in 20 states. H1 FY27 volume was about 216 units against 49 a year earlier, and FY26 volume was about 202 units. Revenue is reported inside the SLCM segment and is not disclosed separately.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in a beachhead market (Uttar Pradesh) and extended to more states from H2 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "For FY27: 'If we can manage to do two times to three times that number, I think I'd be delighted' (referring to FY26 volume of about 202 units)",
+     "market": "Manual mixers were 72% of concrete equipment unit sales in FY24, per the company presentation"
+    },
+    "numbers_note": "Units only. About 216 UDAAN units in H1 FY27 against 2,370 total SLCM units, roughly 9% of SLCM units. The machine is much smaller, so its revenue share will be lower than its unit share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give UDAAN unit volumes (about 202 in FY26, about 216 in H1 FY27, a target of 2-3x FY26) but no revenue or price, so its share of the ₹2,154 crore sales cannot be sized.",
+    "earnings_effect": "Not stated. Management says the customer's savings mean 'in less than three years, the machine becomes free'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Last year, I think we had a base volume in H1 of only about 49 units. That in H1 has gone to about 216 units."
+     },
+     {
+      "doc": "T1",
+      "quote": "First is that there are 20 states now that have started selling UDAAN, and six new states have got added in H1."
+     },
+     {
+      "doc": "T3",
+      "quote": "If we can manage to do two times to three times that number, I think I'd be delighted given the current demand conditions in the country."
+     }
+    ],
+    "watch": "The volume is still small, and the planned pump-plus-UDAAN solution for taking concrete upward is still being worked on."
+   },
+   {
+    "name": "Shift of SLCM demand to private building and urban infrastructure",
+    "kind": "customer_class",
+    "what": "Government road work has slowed. Ajax has steered SLCM sales toward private factories, buildings and urban infrastructure, such as warehousing, industrial foundations and layouts in Gujarat, Karnataka, Telangana and Andhra Pradesh. This application mix rose from 13% in FY25 and 15% in FY26 to about 39% of SLCM applications in FY27 year to date, while roads fell from 70% to about 40%. Management says its market share has also grown in this segment.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Visible from FY26 and sharply higher in FY27 year to date",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 39% is a share of the SLCM application mix, not a revenue figure.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Factories, buildings and urban infrastructure are about 39% of SLCM applications in FY27 year to date, and SLCMs are about 81% of H1 FY27 sales. That implies roughly 30% of sales, though the documents give no revenue split.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "If you look at it, as you rightly pointed out, the more private space of building and urban infra, which was only 13% in FY25, has moved up to 15% in FY26, but moved up very sharply this year to about 39% on a YTD basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "But the largest change that has happened is move away from roads into factories, buildings, and urban infra, which is in the more private kind of a space."
+     }
+    ],
+    "watch": "Part of this rise reflects weak road demand rather than new private demand, so the mix could swing back if government road spending recovers."
+   },
+   {
+    "name": "Export expansion",
+    "kind": "geography",
+    "what": "Ajax has exported since 2018 through 32 international distributors, mainly in Africa (Kenya, Nigeria, Algeria) and Southeast Asia. Exports grew 47-48% in H1 FY27. Management is targeting South Africa next and is evaluating Latin America outside Brazil. The export mix (65% SLCM, 35% non-SLCM) is broader than the domestic mix.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Exports began in 2018; the new markets (South Africa, LATAM) are only targets",
+    "numbers": {
+     "revenue_cr": 103,
+     "revenue_period": "FY26 (approximate, from the May 2026 call)",
+     "share_of_sales_pct": 7.4,
+     "growth_pct": 47,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'grow at a 30% CAGR, if not more' over the next three years (August 2026); in May 2026 management had said 20% to 25% for FY27",
+     "market": null
+    },
+    "numbers_note": "The 7.4% share is for Q2 FY27 (9% in Q1 FY27). The call says 47% H1 growth; the presentation says 48%. The FY26 figure is 'about INR103 odd crores'.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports were about ₹103 crore in FY26 and 7.4-9% of revenue in H1 FY27. Three years of the stated 30% CAGR would take ₹103 crore to about ₹226 crore, roughly 10% of today's ₹2,154 crore sales.",
+    "earnings_effect": "Not stated. Management said it has taken some price increases in export markets.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Export revenue grew by 47% on a year-over-year basis in H1 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "We anticipate that in the next three years, I think our business should continue to grow at a 30% CAGR, if not more"
+     },
+     {
+      "doc": "T1",
+      "quote": "we are targeting to get to South Africa sooner than later, and that could become a very important beachhead for us in terms of market expansion."
+     }
+    ],
+    "watch": "Management itself flags country, currency and war-related risks in its African and Middle East markets."
+   },
+   {
+    "name": "Slip-form paver sales",
+    "kind": "product",
+    "what": "Ajax says it is the only Indian company to have developed a slip-form paver in-house (2019). It has sold pavers to Russia, Gabon and Saudi Arabia: two exported in FY25 and one in Q1 FY27. One domestic contractor rented a paver for a 25 km road stretch. Pavers are high-ticket, high-margin machines, but sales are one or two units a year.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Developed in 2019; first exports in FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we are very strongly actioning efforts to make sure that we can get at least one more paver' this year",
+     "market": "Management calls the paver market 'a small market'"
+    },
+    "numbers_note": "Units only: two in FY25 and one in Q1 FY27. No revenue is disclosed.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Sales run at one or two units a year and management calls it 'a small market'. The only stated effect is about 50 bps of margin in FY25.",
+    "earnings_effect": "Higher margin than the rest of the business. The absence of paver sales cost about 50 bps of FY26 margin against FY25.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Exported two Pavers in FY25 and one Paver in Q1 FY27"
+     },
+     {
+      "doc": "T4",
+      "quote": "Pavers, as you know, are a high ticket size and higher margin product."
+     },
+     {
+      "doc": "T3",
+      "quote": "There was also a minor impact on the margin of 50 bps due to sale of high-margin slip form paver in FY 2025."
+     }
+    ],
+    "watch": "Sales are one-off and depend on concrete (rather than bitumen) road policy, which management says has shifted away from concrete in the past."
+   },
+   {
+    "name": "3D concrete printing",
+    "kind": "technology",
+    "what": "Ajax says it was the first to commercialise an in-house 3D concrete printer (2023). It also runs an R&D and training centre (Ajax School of Concrete). The Border Roads Organization and Ministry of Defence have shown interest, but management calls the business a slow burn. It has also said it is interested in precast concrete solutions, but no step has been taken there.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, orders or targets are stated; management describes only interest from defence bodies.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "As far as 3D printing is concerned, I think 3D printing is a slow burn at this point in time."
+     },
+     {
+      "doc": "T4",
+      "quote": "there is some interest that has come in from the Border Roads Organization and the Ministry of Defense, who are wanting to look at the potential applications of developing certain sections using 3D printer."
+     }
+    ],
+    "watch": "There is no evidence of paying customers."
+   },
+   {
+    "name": "ARGO 4000 SLCM",
+    "kind": "product",
+    "what": "ARGO 4000 is a new model in the core ARGO SLCM range. It was launched around Q2 FY27 to fill a gap in the SLCM portfolio.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Planned for Q2 FY27; described as launched on the November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume or revenue for the model.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also nearing the launch of our ARGO 4000. In fact, it has already been launched."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will address an important gap in our SLCM portfolio, further broadening our product offering and strengthening our overall value proposition."
+     }
+    ],
+    "watch": "It may mostly replace sales of other ARGO models rather than add new volume."
+   },
+   {
+    "name": "Adinarayanahosahalli plant",
+    "kind": "capacity",
+    "what": "This is a new facility with fungible capacity to assemble a variety of concrete equipment, mainly meant for the non-SLCM portfolio. Its start has slipped several times: H2 FY26, then Q1 FY27, then H1 FY27, now H2 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction since at least FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expected to be operational in H2 FY27",
+     "market": null
+    },
+    "numbers_note": "In November 2025 capital work-in-progress was about ₹35 crore, with another ₹10-15 crore expected for the year. Capital work-in-progress was ₹28.5 crore at September 2026. No total project cost is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity figure or revenue potential is given for the plant.",
+    "earnings_effect": "Not stated. The business is described as asset-light, with asset turnover above 7x.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Expected to be operational in H2 FY27"
+     },
+     {
+      "doc": "T4",
+      "quote": "That was predominantly for the non-SLCM portfolio."
+     }
+    ],
+    "watch": "The plant has been delayed repeatedly, and how much output it adds is not stated."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-11-14",
+    "what": "A quasi-government (Border Roads Organization) tender for 110+ SLCMs, executed entirely in Q2 FY26 at aggressive pricing. It added about five percentage points to H1 FY26 SLCM volume growth.",
+    "customer": "Border Roads Organization (quasi-government authority)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T5",
+    "quote": "It was for SLCMs and 110 plus machines were as part of quasi government authority tender."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Wins through the B2B channel at large non-SLCM customers it had not supplied, or had not supplied for a long time.",
+    "customer": "Ultratech, JSW, ACC, J. Kumar",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "For example, large players like Ultratech, JSW, ACC, J. Kumar, where either where we were not present or not present for quite a long period of time."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Steel and other crude-linked raw material costs have risen sharply, lifting raw material cost by close to mid-single digits in H1 FY27, and management expects further rises.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The steel price has gone up from INR58 per kilo to close to about INR70 per kilo as we speak."
+   },
+   {
+    "condition": "State government capex is below budget and contractor payments are delayed, especially in Maharashtra and Madhya Pradesh, which dampens equipment purchases.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Contractors in some key states continue to experience delays in payments from the respective state authorities, leading to strained cash flows, dampened sentiment and reduced appetite to undertake fresh investments in equipment."
+   },
+   {
+    "condition": "Demand is moving from government roads to private building and urban infrastructure, where Ajax says it is gaining share.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But the largest change that has happened is move away from roads into factories, buildings, and urban infra, which is in the more private kind of a space."
+   },
+   {
+    "condition": "Uttar Pradesh is preparing a circular requiring SLCMs and batching plants instead of manual mixers for concrete road contracts.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The good news is that Uttar Pradesh government is also putting in place a circular which puts SLCMs and batching plants in tandem to be used for making these roads as opposed to the manual mixers in the past."
+   },
+   {
+    "condition": "Ajax is raising prices in steps (about 2% in Q4 FY26, 1% in September 2026, 1% in November 2026, and another 2% planned for Q4 FY27). Management said in May 2026 that competitors had taken no price increases.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "we have another decision to make another 2% price increase coming up in the fourth quarter."
+   }
+  ],
+  "summary": "Ajax is mainly a self-loading concrete mixer company. Little is new to the company; most of the 'new' is extensions of what it already does. The most material change is the non-SLCM push (batching plants and pumps sold through a new B2B team and through dealers). It reached ₹103.5 crore in H1 FY27, about 11% of sales, growing 31.5%, and could stay at 10% or more of sales, though management's own target was only 10-15% growth. The UDAAN entry-level mixer is scaling in units (216 in H1 FY27 against 49), but its revenue is not disclosed. SLCM demand has also shifted toward private building and urban-infrastructure work, now about 39% of applications, which has offset weak government road spending. Exports (about ₹103 crore in FY26, growing 47-48%, with a 30% CAGR target) could approach 10% of sales. Pavers and 3D printing are small and unproven, and the new plant has been delayed repeatedly. On earnings, steel inflation is the main headwind and staged price increases the offset; FY26 EBITDA margin was 12.6% and H1 FY27 11.5%, against a stated 13-15% longer-term aim. Management says it is pursuing acquisitions with its roughly ₹1,151 crore of cash, but nothing has been announced.",
+  "nothing_new_because": null
+ }
+}

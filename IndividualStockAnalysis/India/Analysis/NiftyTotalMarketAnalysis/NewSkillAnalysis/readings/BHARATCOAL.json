@@ -1,0 +1,1107 @@
+{
+ "symbol": "BHARATCOAL",
+ "stamp": "9cf24c87846b9ecb391248889f39e207",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:40:00",
+ "usage": {
+  "input": 109885,
+  "output": 12993,
+  "seconds": 104
+ },
+ "cost_usd": 0.6994,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 14752.0,
+   "sales_prev_ttm_cr": 14447.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4413.0,
+   "sales_growth_latest_quarter": 0.3907973526630948,
+   "opm_pct": 4.5,
+   "industry": "Coal",
+   "broad_industry": "Consumable Fuels",
+   "market_value_rank": 459
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Un-Audited Financial Results of Bharat Coking Coal Limited (Standalone) for the 3rd Quarter / Nine Months ended 31st December 2025",
+    "doc_id": "106517630",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106517634",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Un-Audited Financial Results of Bharat Coking Coal Limited (Standalone) for the 3rd Quarter / Nine Months ended 31st December 2025",
+    "doc_id": "106517648",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Presentation made by Company on the Un-Audited Financial Results of Bharat Coking Coal Limited (Standalone) for the 3rd Quarter ended 31st December 2025",
+    "doc_id": "106517711",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — Pursuant to Regulation 30 of SEBI LoDR 2015 and SEBI Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 dated 11th November 2024, kindly note that Shri Sanjay Kumar Agarwal has been transferred from the post of General Manager (Civil-Welfare) and Shri Suman Kumar has been transferred and posted as General Manager (Civil-Welfare) on 03.02.2026. Accordingly, Shri Suman Kumar has become Senior Management Perso",
+    "doc_id": "106518205",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and DisclosureRequirements), Regulations 2015- Upgradation of Pay Scale ofExecutives",
+    "doc_id": "106518365",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Pursuant to Regulation 30 of SEBI LoDR 2015 and relevant SEBI Circular, kindly note that Shri Rajesh Kumar has assumed the charge of Director (Finance), Bharat Coking Coal Limited w.e.f. 10.02.2026. Shri Manoj Kumar Agarwal, CMD BCCL ceases to hold the additional charge of Director (Finance). Accordingly, Shri Rajesh Kumar has become Director/KMP of Bharat Coking Coal Limited.Brief Profile of Shri",
+    "doc_id": "106528760",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release and social media posts dated February 12, 2026, titled \"BCCL Driving Growth across Mining & Coal Beneficiation\".",
+    "doc_id": "106533359",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533602",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 28, 2026.",
+    "doc_id": "106547324",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106547410",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547723",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106552113",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106554871",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Agreements — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Termination of Contract Agreement with Loyabad Coalfields Private Limited",
+    "doc_id": "106557261",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — ''Record Single Day Coal Booking under Special Discount Scheme.\"",
+    "doc_id": "106561308",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — 'Change of Corporate Identification Number (CIN) '.",
+    "doc_id": "106562143",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106576401",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Revision of Modulated price for coking coal and washed coal products'.",
+    "doc_id": "106576506",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Provisional Monthly Production Performance for the month of March, 2026'.",
+    "doc_id": "106577130",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106579387",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Disclosure of material issue — Bharat Coking Coal Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106579453",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Bharat Coking Coal Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106597422",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Updates — 'Submission of Financial Results in Machine Readable / Legible Form for the period ended March 31, 2026'.",
+    "doc_id": "106598305",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106601006",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Demand Notices received from State Authorities of Jharkhand and Interim Order of Revisional Authority",
+    "doc_id": "106605123",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106605497",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106606733",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606755",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of April 2026. We are enclosing the provisional monthly production performance of Bharat Coking Coal Limited for the month of April, 2026.",
+    "doc_id": "106606822",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106607115",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Disruption of Operations — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Intimation of Accident at Moonidih Washery of BCCL",
+    "doc_id": "106607584",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106623515",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106626534",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106628251",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106628252",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106632072",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106639588",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106642910",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106648431",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Change in Management — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Change in key managerial personnel",
+    "doc_id": "106650199",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and DisclosureRequirements), Regulations 2015",
+    "doc_id": "106650207",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Monthly Business Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Provisional Monthly Production Performance May 2026",
+    "doc_id": "106650943",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — \"Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Implementation of Interim Measures for Mitigation of Financial Stress in Outsourced Contracts arising from increase in Bulk Diesel Prices\"",
+    "doc_id": "106655517",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "General Updates — Board comments on fine levied by the Exchange",
+    "doc_id": "106661277",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Press Release — a press release dated Jun 17, 2026, titled \"Site Hand-Over of Dugdha Coal Washery to JSW Steel Limited\".",
+    "doc_id": "106666564",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106673170",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106682901",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Monthly Business Updates — Provisional Monthly Production Performance for the month of June 2026",
+    "doc_id": "106683034",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106686832",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106687881",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Bharat Coking Coal Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106705898",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — 'Presentation made by Company on the Quarterly Financial Results for the 1st Quarter ended 30th June 2026'.",
+    "doc_id": "106706119",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Monthly Business Updates — the provisional monthly production performance of Bharat Coking Coal Limited for the month of July, 2026.",
+    "doc_id": "106720670",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Updates — '55th AGM Proceedings of Bharat Coking Coal Limited along with Chairman Speech held on 07.08.2026'.",
+    "doc_id": "106730895",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106749420",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106757908",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106763868",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Monthly Business Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements), Regulations 2015- Provisional Monthly Production Performance August 2026",
+    "doc_id": "106763883",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106765638",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106790599",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"SAIL and BCCL Sign MoU to Increase Domestic Coking Coal Production\".",
+    "doc_id": "106794781",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 26, 2026.",
+    "doc_id": "106795661",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — 'Board comments on the fine levied by the Exchanges'.",
+    "doc_id": "106795700",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Monthly Business Updates — provisional monthly production performance for the month of September, 2026",
+    "doc_id": "106804931",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106805587",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106814786",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 13, 2026.",
+    "doc_id": "106816433",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106817363",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106820700",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "Outcome of Board Meeting — Bharat Coking Coal Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106827835",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "Updates — 'Presentation made by Company on the Quarterly Financial Results for the 2nd Quarter and Half -Year ended 30th Sep 2026'.",
+    "doc_id": "106827839",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106831592",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838757",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Monthly Business Updates — Provisional Monthly Production Performance for the month of October 2026",
+    "doc_id": "106838769",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106842163",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106851837",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 27, 2026.",
+    "doc_id": "106873194",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873356",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106874504",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106875145",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Monthly Business Updates — Monthly Business Updates for the month of November 2026",
+    "doc_id": "106875376",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106875925",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106884074",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106884783",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharat Coking Coal is a Coal India subsidiary (90% held after a 10% offer for sale; listed 19 January 2026) that mines coal in the Jharia and Raniganj coalfields. In FY 2025-26 it produced 35.52 million tonnes of raw coal, of which 33.70 million tonnes was coking coal, and reported revenue from operations of ₹13,644.78 crore. Sales are not split by segment in rupees. By volume, power plants took 24.51 of the 33.05 million tonnes despatched. Washeries took 5.68 million tonnes, steel 1.21, e-auction 0.77 and fertilizer 0.51. It also runs coking coal washeries with 13.65 MTPA of raw coal washing capacity, which supply washed coking coal to the steel sector.",
+  "new": [
+   {
+    "name": "North Tisra / South Tisra Kujama opencast mine run by a mine developer and operator",
+    "kind": "capacity",
+    "what": "The North Tisra / South Tisra expansion was folded into an 8.5 MTY Amalgamated NTST Kujama opencast project. The project is worked by an outside Mine Developer and Operator (MDO), the DCPL-GCL Consortium. Production began in April 2024 and reached 6.93 million tonnes in FY 2025-26. That makes it already a large block of the company's output.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Production by the MDO began on 19.04.2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "8.5 MTY capacity",
+     "market": null
+    },
+    "numbers_note": "Only tonnage is stated. 6.93 Mte is about 19.5% of FY 2025-26 raw coal production of 35.52 Mte (my arithmetic). Revenue from this mine is not stated.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At its 8.5 MTY capacity the mine would be about 22% of the 39 MTe production plan for 2026-27 and 17% of the 50 MTe plan for 2028-29. These are volume shares, not revenue shares.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Production by MDO started w.e.f. 19.04.2024."
+     },
+     {
+      "doc": "R1",
+      "quote": "Production of 6.93 Mte has been achieved in 2025-26."
+     }
+    ],
+    "watch": "Revenue and margin from this outsourced mine are not disclosed, so its profit contribution cannot be checked."
+   },
+   {
+    "name": "2.0 MTPA Bhojudih Coal Washery",
+    "kind": "capacity",
+    "what": "Bhojudih is a new three-product medium coking coal washery that washes 2.0 MTPA of raw coal. It was built under a Build-Operate-Maintain model and uses heavy media cyclones, spirals and froth flotation. It began commercial operation in May 2026 and adds washed coking coal for the steel sector. Washed coal output was 1.616 Mte in FY 2025-26 against a 2.598 Mte target.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial operation from 26 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Washed coking coal for the steel sector; Q1 FY 2026-27 basic price ₹13,403 per MT for washed prime and ₹10,937 per MT for washed medium coking coal"
+    },
+    "numbers_note": "The 2.0 MTPA figure is raw coal input, not washed coal output. The washery yield is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Washed output yield and the revenue from this washery are not stated. Its washed coal would also partly replace raw coal that is sold today, so the extra revenue cannot be sized.",
+    "earnings_effect": "The company says the washery is expected to enhance coal quality, improve resource utilisation and strengthen revenue realisation. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "F039",
+      "quote": "this is to inform that the commercial operation of the 2.0 MTPA Bhojudih Coal Washery of Bharat Coking Coal Limited (BCCL), has commenced with effect from 26th May, 2026."
+     },
+     {
+      "doc": "F039",
+      "quote": "The washery shall facilitate production of washed coking coal for supply to the steel sector."
+     }
+    ],
+    "watch": "Existing washeries lost 21.89 lakh tonnes of washed coal output in FY 2025-26 to breakdowns and raw coal shortages, so ramp-up is unproven."
+   },
+   {
+    "name": "Monetisation of Dugda washery to JSW Steel",
+    "kind": "partnership",
+    "what": "BCCL monetised its 2.0 MTPA Dugda Coal Washery through a long-term Washery Development and Operations Agreement. The company calls this the first such monetisation of a coal washery in India. The site was handed over to JSW Steel in June 2026. This brings a private steel maker in to run one of the company's washeries.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Monetised during FY 2025-26; site handed over 17 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated for the agreement.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, fee or volume terms for the agreement.",
+    "earnings_effect": "The company describes it as improving value realisation. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "BCCL successfully monetised the 2.0 MTPA Dugda Coal Washery during the year"
+     },
+     {
+      "doc": "F046",
+      "quote": "Site Hand-Over of Dugdha Coal Washery to JSW Steel Limited"
+     }
+    ],
+    "watch": "The economic terms are undisclosed, so the earnings benefit cannot be judged."
+   },
+   {
+    "name": "Reopening discontinued underground mines through MDOs on revenue sharing",
+    "kind": "business_line",
+    "what": "BCCL tendered 10 discontinued underground mines for outside operators to reopen on a revenue-sharing basis. Six have been awarded. The first, PB Project, began producing in July 2025. The Loyabad mine agreement was ended in March 2026 after its operator found the project unviable.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "PB Project production from 8 July 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Underground production road map of 2.170 MTe in 2026-27, 5.240 in 2027-28, 7.010 in 2028-29 and 10.765 in 2029-30 (all underground, not only MDO)",
+     "market": null
+    },
+    "numbers_note": "FY 2025-26 output was 25,669 tonnes, about 0.07% of total raw coal production (my arithmetic).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Output so far is 25,669 tonnes against 35.52 Mte in total. No per-mine targets are given, and the underground road map covers all underground methods.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Coal production at PB Project commenced on 8th July, 2025, with total production during FY 2025–26 amounting to 25,669 tonnes."
+     },
+     {
+      "doc": "F015",
+      "quote": "has approved the Termination of Contract Agreement with Loyabad Coalfields Private Limited"
+     }
+    ],
+    "watch": "One of the six awarded mines has already been dropped as unviable."
+   },
+   {
+    "name": "Longwall mining at Moonidih XV seam",
+    "kind": "technology",
+    "what": "This is a 2.50 MTY mass-production longwall project with a ₹1,230.27 crore capital cost, contracted to a consortium. It has been delayed for years by land issues, an equipment supplier's closure and the Ukraine war. Panel development is under way, and longwall production is expected from August 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Agreement signed April 2014; production anticipated from Aug 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1230.27,
+     "target": "Minimum guaranteed production of 22.5 Mt in 9 Annual Production Plan; 2.50 MTY capacity",
+     "market": null
+    },
+    "numbers_note": "A revised cost estimate was vetted and submitted on 30.04.2026. Its value is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At 2.5 MTY this would be about 6% of the 43 MTe production plan for 2027-28 (2.5/43, a volume share). A partial ramp-up within three years points to the lower band.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Production through Longwall is anticipated from Aug 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "Award of work to M/s INDU-SCCL-CGME Consortium at a capital cost of ₹ 1230.274 Cr."
+     }
+    ],
+    "watch": "The FY 2025-26 shortfall at this seam was blamed on machine breakdowns and a shortage of skilled contractor manpower."
+   },
+   {
+    "name": "Block-E opencast project (15 MTY)",
+    "kind": "capacity",
+    "what": "This is a newly sanctioned 15 MTY opencast project to mine 376.30 million tonnes over 27 years on a long-term outsourcing basis. The sanctioned capital is ₹5,850.83 crore and the stated IRR is 29.11%. The documents show only board approvals, not construction or production.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Approved by the BCCL Board on 02.12.2023 and the CIL Board on 26.03.2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 5850.83,
+     "target": "15.0 MTY; 376.30 Million Tonne of Coal in 27 years",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "15 MTY equals about 42% of FY 2025-26 output of 35.52 Mte, which would be very large. However, no start date or ramp-up schedule is given.",
+    "earnings_effect": "The project is sanctioned with an IRR of 29.11% at 85% production level. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Project has sanctioned capital investment of ₹ 5850.83 Crores with an IRR of 29.11% at 85% production level to be worked on Long Term Outsourcing basis."
+     }
+    ],
+    "watch": "No execution step beyond board sanction is reported."
+   },
+   {
+    "name": "Joint Kalyaneshwari–Ramnagore opencast mine with SAIL",
+    "kind": "partnership",
+    "what": "BCCL plans to mine its Kalyaneshwari coal block jointly with SAIL's adjoining Ramnagore block, because neither block can be mined on its own. The plan is staggered, with Kalyaneshwari mined first. The project report covers 4 MTY (+30%), seam-opening permission was obtained in November 2025, and an MoU with SAIL was signed in September 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Project approved 2024; MoU with SAIL September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "4 MTY + 30%",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "4 MTY would be about 9–11% of 2026-27 to 2027-28 planned output (39–43 MTe) by volume. No production start date is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F062",
+      "quote": "for the joint operation of Indikatta Ramnagore Coal Block of SAIL and the East of Damagoria (Kalyaneshwari) Coal Block of BCCL in West Bengal."
+     },
+     {
+      "doc": "R1",
+      "quote": "A Project Report having capacity (4 MTY + 30%) has been prepared by CMPDI for Joint exploitation of Kalyaneshwari Block of BCCL with Ramnagore Block of SAIL."
+     }
+    ],
+    "watch": "The block has a long history of boundary and land issues, and no timeline is given."
+   },
+   {
+    "name": "Coal bed methane, Jharia Block-I",
+    "kind": "business_line",
+    "what": "BCCL has a revenue-sharing contract with Prabha Energy to develop coal bed methane in a 26.55 sq km area of its leasehold. Gas-in-place is assessed at 25 BCM. All 5 core holes and 3 of 5 test wells have been drilled in the exploration phase. A field development plan will follow. Block-II (360.50 MMSCM) is still awaiting a developer tender.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Contract signed 20 September 2021; exploration phase from 31.03.2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Gas-in-place of 25 BCM in Block-I"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue share percentage, production forecast or timeline is stated. Production forecasts await well testing.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Out of the planned 5 wells, 3 (three) test wells have been drilled up to the target depth."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Gas–In –Place over the delineated area of 26.55 Sq. Km has been assessed as 25 Billion Cubic meters (BCM)."
+     }
+    ],
+    "watch": "Commercial viability depends on well tests and a field development plan that does not yet exist."
+   },
+   {
+    "name": "Critical mineral / rare earth sampling of overburden dumps",
+    "kind": "technology",
+    "what": "Following a Coal India directive, BCCL identified 2 inactive overburden dumps for baseline sampling of critical minerals and rare earth elements. CMPDIL has completed pit sampling at both dumps.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Work order 15.12.2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only sampling has been done, and no results are reported.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "A work order for carrying out the sampling work at both the OB dumps was issued to RI-II, CMPDIL on 15.12.2025."
+     }
+    ],
+    "watch": "It is entirely unproven whether the dumps contain recoverable minerals."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-25",
+    "kind": "mou",
+    "with": "Steel Authority of India Limited (SAIL)",
+    "what": "MoU for joint operation of SAIL's Ramnagore block and BCCL's Kalyaneshwari block",
+    "opens": "A 4 MTY opencast mine on blocks neither company can mine alone",
+    "value_cr": null,
+    "doc": "F062",
+    "quote": "The MoU marks an important step towards strengthening cooperation between the two CPSEs and developing domestic sources of coking coal"
+   },
+   {
+    "date": "2026-06-17",
+    "kind": "partnership",
+    "with": "JSW Steel Limited",
+    "what": "Site hand-over of the monetised 2.0 MTPA Dugda coal washery under a long-term development and operations agreement",
+    "opens": "A private steel maker as operator of a company washery",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Site Hand-Over of Dugdha Coal Washery to JSW Steel Limited"
+   },
+   {
+    "date": "2025-09-05",
+    "kind": "partnership",
+    "with": "Mine Developer and Operator (unnamed) for Kharkharee Coal Mine",
+    "what": "Appointed Date declared for reopening a discontinued mine on revenue sharing",
+    "opens": "Output from previously closed underground mines",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Appointed Date was declared for PB Project and Kharkharee Coal Mine on 5th April, 2025 and 5th September, 2025, respectively."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government policy push to cut coking coal imports and raise domestic production",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The Government of India has accorded renewed policy emphasis to Aatmanirbhar Bharat, with a strong focus on reducing dependence on imported coking coal and strengthening domestic production."
+   },
+   {
+    "condition": "Weak demand and excess coal stock, cleared with discounts of ₹100–600 per tonne in e-auctions; power sector supply fell 17.46% in FY 2025-26",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F016",
+    "quote": "Under the scheme, discounts ranging from ₹100 to ₹600 per tonne were offered across various slabs, which received an encouraging response from consumers."
+   },
+   {
+    "condition": "Sharp rise in bulk diesel prices, passed on to outsourced HEMM and transport contractors through price variation",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F044",
+    "quote": "abnormal increase in bulk diesel prices in respect of eligible ongoing contracts."
+   },
+   {
+    "condition": "Executive pay scales across Coal India revised following a court direction, effective from January 2026 salary",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F006",
+    "quote": "the pay scales of executive of Coal India Limited (including executives of Bharat Coking Coal Limited) are being revised."
+   },
+   {
+    "condition": "Only a small WPI-linked rise in modulated coking and washed coal prices for FY 2026-27",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "F019",
+    "quote": "The revision, effective from 01 April 2026, is based on WPI indexation, with an increase of 0.24% over last year."
+   }
+  ],
+  "summary": "Little at BCCL is new in kind: it remains a coking coal miner selling mostly to power plants, and its new items are mainly capacity and new operating models. The largest is the outsourced NTST Kujama opencast mine, which produced 6.93 Mte (about 19.5% of output) in FY 2025-26. The newer items are the 2.0 MTPA Bhojudih washery (commercial from May 2026), the monetisation of Dugda washery to JSW Steel, and the first revenue-sharing MDO restart of a closed mine (25,669 tonnes, with one contract already terminated). Further ahead are the Moonidih XV longwall (2.5 MTY, expected from August 2026), the joint Kalyaneshwari mine with SAIL (4 MTY) and the sanctioned 15 MTY Block-E project (₹5,850.83 crore capex). These would be large against FY 2025-26 output of 35.52 Mte, but no start dates or rupee figures are given. Coal bed methane and rare earth sampling are new to the company but still at exploration stage. Earnings are under pressure: FY 2025-26 profit fell to ₹128.28 crore from ₹1,240.19 crore, the latest quarter's operating margin is 4% despite sales up 39.1%, and diesel and pay costs are rising while discounts were needed to move stock. None of the new projects has a stated revenue or margin, so their earnings effect is unproven.",
+  "nothing_new_because": null
+ }
+}

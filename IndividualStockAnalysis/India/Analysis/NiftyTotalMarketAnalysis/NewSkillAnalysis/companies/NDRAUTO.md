@@ -185,7 +185,7 @@ From the documents:
 - *call of 12 Nov 2026* — “Adding a new player, definitely makes it tougher to enter a new OEM.”
 - *call of 17 Aug 2026* — “We were hoping that the Toyota project would have come earlier which would have helped us a little, but I think that is also slightly delayed.”
 
-**Across the industry** (Auto Components & Equipments): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Auto Components & Equipments): of the 61 other companies read, 98% have a condition working for them that is at least moderate.
 
 ## Management
 

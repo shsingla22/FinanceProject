@@ -1,0 +1,705 @@
+{
+ "symbol": "VTL",
+ "stamp": "6c1447fc447a5e0532bb9974393596f8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:35",
+ "usage": {
+  "input": 97454,
+  "output": 11628,
+  "seconds": 92
+ },
+ "cost_usd": 0.622376,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10572.0,
+   "sales_prev_ttm_cr": 9840.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2866.0,
+   "sales_growth_latest_quarter": 0.1556451612903227,
+   "opm_pct": 20.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 428
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853956",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106721900",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618940",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106507229",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850116",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106717344",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Memorandum of Understanding/Agreements — execution of Agreements.",
+    "doc_id": "106453946",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Updates — 'Demat Report for the month ended November, 2025.'.",
+    "doc_id": "106462448",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "General Updates — Update on Investment in Sone Solar Energy One Private Limited.",
+    "doc_id": "106467184",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Demat Report for the month ended December, 2025.'.",
+    "doc_id": "106491879",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Vardhman Textiles Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106503303",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on January 21, 2026.",
+    "doc_id": "106503323",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Demat Report for the month ended January, 2026.'.",
+    "doc_id": "106521158",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations.",
+    "doc_id": "106547623",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations.",
+    "doc_id": "106552136",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Demat Report for the month ended February 2026.'.",
+    "doc_id": "106552659",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — the Outcome of Postal Ballot ended on 11.03.2026.",
+    "doc_id": "106554975",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Demat Report for the month ended March, 2026.",
+    "doc_id": "106583664",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Memorandum of Understanding/Agreements — execution of Agreements.",
+    "doc_id": "106598135",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Updates — 'Demat Report for the month ended April, 2026.'.",
+    "doc_id": "106607411",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Vardhman Textiles Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612558",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Change in Management.",
+    "doc_id": "106612568",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — approval for expanding the capacity of Garment Unit.",
+    "doc_id": "106612575",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Amendment(s) — Amendment(s).",
+    "doc_id": "106646930",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Investment in Renew Green (MPR Four) Private Limited.",
+    "doc_id": "106647616",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Updates — 'Demat Report for the month ended May, 2026.'.",
+    "doc_id": "106656782",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — outcome of Postal Ballot ended on 25.06.2026.",
+    "doc_id": "106675116",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Demat Report for the month ended June, 2026.'.",
+    "doc_id": "106689125",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Vardhman Textiles Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106716777",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Updates — 'Demat Report for the month ended July, 2026.'.",
+    "doc_id": "106727915",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'BRSR for the FY 2025-26.'.",
+    "doc_id": "106756372",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — dispatch of letter to the Members of the Company.",
+    "doc_id": "106757118",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Updates — 'Demat Report for the month ended August, 2026'.",
+    "doc_id": "106775991",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Memorandum of Understanding/Agreements — execution of Agreements.",
+    "doc_id": "106806629",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Demat Report for the month ended September, 2026 '.",
+    "doc_id": "106807207",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Vardhman Textiles Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106849658",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 06, 2026.",
+    "doc_id": "106849689",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Updates — 'Demat Report for the month ended October, 2026.'.",
+    "doc_id": "106852102",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Amendment(s) — Amendment(s).",
+    "doc_id": "106858561",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Demat Report for the month ended November, 2026.'.",
+    "doc_id": "106881324",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vardhman Textiles is a vertically integrated Indian textile maker. It spins cotton and blended yarn on more than 1.25 million spindles, weaves and processes fabric (1,550 looms, 240 million metres a year of processed fabric capacity) and makes shirts. It sells yarn to domestic and export customers and uses part of it internally, and it sells fabric and garments to brands and garment makers. In Q2 FY27 yarn was 72% of revenue and fabric 28%, and sales were split 50% export and 50% domestic. Standalone Q2 FY27 revenue from operations was ₹2,793 crore at a 22.1% EBITDA margin. Management says part of that margin came from one-off cotton trading gains that may not recur.",
+  "new": [
+   {
+    "name": "Vardhman Performance Fabrics (synthetic / technical textile woven fabric)",
+    "kind": "business_line",
+    "what": "This is a new filament-based, 100% synthetic woven fabric plant at Baddi, aimed at performance wear, sportswear and outdoor customers. Management also mentions possible defence work later. The plant began commercial production in March 2026 with capacity of 15 lakh metres a month. It has won approvals from two large brands and is moving from sampling to bulk orders. The business is new to the company, which until now made cotton and blended fabric starting from its own yarn. Management says India has a capacity shortage in this product.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Commercial production began on 1 March 2026 (F008).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Operating positive in H2 FY27. Break-even at about 50% utilization. 100% utilization hoped for in the next six to eight months (T1). The earlier target in T2 was 70-80% utilization within six months.",
+     "market": "Management says these products would mostly replace imported fabrics and that India has a huge capacity shortage in them. No size is given."
+    },
+    "numbers_note": "Capacity is 15 lakh metres a month, about 18 million metres a year (P2). No revenue figure is disclosed. Utilization was 15-20% in July 2026 (T2) and 35-40% in November 2026 (T1), which is slower than the T2 target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (about 18 million metres a year) and utilization but no revenue or price per metre. The plant's contribution to sales of ₹10,572 crore therefore cannot be sized from the documents.",
+    "earnings_effect": "Small losses are expected in the first year while utilization is low. Break-even comes at about 50% utilization. Management believes margins and return on capital could eventually beat the existing fabric line.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "They have started reaching almost 35%, 40% capacity utilization. Once we start touching 50%, at least we will be starting the break-even of that plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the synthetics business to turn operating positive in the second half of this year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So my belief going by the per meter cost of this product, the margin as a percentage of sales as well as a percent on the capital employed could be better compared to the existing product line."
+     }
+    ],
+    "watch": "The ramp-up has been slower than the July target, and any further expansion depends on reaching stable utilization and the right product mix."
+   },
+   {
+    "name": "Processed fabric capacity expansion (processing line-4 at Budhni)",
+    "kind": "capacity",
+    "what": "A fourth processing line of about 31 million metres a year started commercial production in March 2026. It lifts processed fabric capacity in the natural-fibre fabric business by more than 25%. The line came on stream just as US tariffs cut export orders, so utilization fell. Utilization was 70-75% in Q2 and is about 80% now, against 100% before the expansion.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production began on 7 March 2026 (F009).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Full utilization (90-95%) in a few quarters. At least a 15% revenue increase from current capacity (T1).",
+     "market": null
+    },
+    "numbers_note": "Fabric was 28% of Q2 FY27 revenue (P1). Segment revenue is not disclosed.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A stated revenue increase of at least 15% on a fabric segment that is about 28% of sales would add roughly 4% to total sales of ₹10,572 crore.",
+    "earnings_effect": "Under-use of the new capacity has hurt fixed-cost absorption, and fabric profit fell in Q2. Better utilization should help margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In our naturals business, our processed fabric capacity expanded by over 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are at around 80% utilization right now."
+     },
+     {
+      "doc": "T1",
+      "quote": "You can expect an increase in at least 15%."
+     }
+    ],
+    "watch": "Filling the line depends on US and export fabric orders recovering from tariff-related delays and on passing through higher yarn costs."
+   },
+   {
+    "name": "Garment unit capacity doubling",
+    "kind": "capacity",
+    "what": "The board approved doubling the shirt unit's capacity from 2.2 million to 4.5 million shirts a year, at an investment of about ₹125 crore, with completion expected by end of FY27. The unit dates from 2011 and has been a minor business. This is the first expansion, and management will decide later whether to grow it further at a new site.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved by the board on 7 May 2026 (F017).",
+    "numbers": {
+     "revenue_cr": 150,
+     "revenue_period": "current annual run-rate as stated in November 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 125,
+     "target": "Peak revenue of close to ₹300 crore at full capacity (T2). EBITDA margin to rise from about 7-8% to about 13-14% (T1).",
+     "market": null
+    },
+    "numbers_note": "About 30% of the unit's sales are exports and 70% go to domestic brands (T2).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹300 crore of peak revenue against sales of ₹10,572 crore is about 2.8%.",
+    "earnings_effect": "Costs are high at the current small scale. Management expects the doubling to lift EBITDA margin to about 13-14%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Today, this business is close to about 7,000 shirts per day, and in terms of the top line, close to about INR150 crores or so."
+     },
+     {
+      "doc": "T2",
+      "quote": "Close to about INR300 crores"
+     },
+     {
+      "doc": "P1",
+      "quote": "Investment of approximately Rs. 125 cr"
+     }
+    ],
+    "watch": "Management says the business must still prove itself before any larger expansion, and training workers may delay full utilization."
+   },
+   {
+    "name": "Open-end spinning project",
+    "kind": "capacity",
+    "what": "An open-end yarn project of about 50 tonnes a day is under construction, on a base of about 700 tonnes a day. Management says it will add about 8% organic growth to yarn. Spinning already runs at about 100% utilization, so this is the only near-term volume addition in yarn.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Construction started in July 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "Operational in the next six to seven months (T1). P1 says completion by FY2027-28.",
+     "market": null
+    },
+    "numbers_note": "The capex is stated in T1 as about ₹500 crore, printed with an OCR error ('INR5O0'). T2 put capacity at 55-60 tonnes a day with completion in about 10 months.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 8% more yarn volume on a yarn segment that is about 69-72% of sales would add roughly 5.5-6% of total sales.",
+    "earnings_effect": "Not stated separately.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "50 tons per day on a base of 700."
+     },
+     {
+      "doc": "T1",
+      "quote": "the one plant which is already under construction for us, this will give us about 8% organic growth as well"
+     },
+     {
+      "doc": "P1",
+      "quote": "Open-end project to be completed by FY 2027 - 28"
+     }
+    ],
+    "watch": "The timelines differ between documents (six to seven months in T1 versus FY2027-28 in P1)."
+   },
+   {
+    "name": "Large-scale Chinese demand for Indian yarn",
+    "kind": "customer_class",
+    "what": "Since about November-December 2025, Chinese buyers have taken roughly 20-30 million kg of yarn a month from India, up from 7-8 million kg before. Management links this to high Chinese cotton prices and brands avoiding Xinjiang cotton. For Vardhman, about 7-8% of total yarn production now goes to China. This demand, together with cost push, lifted yarn prices and spreads.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "November-December 2025 (T1, T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "China buys about 20-25 million kg of yarn a month from India (T1). India's total yarn exports are about 110 million kg a month."
+    },
+    "numbers_note": "The share is of yarn production, not revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About 7-8% of production goes to China (T2), and yarn is about 69-72% of sales.",
+    "earnings_effect": "This demand helped restore yarn spreads from about $0.60-0.65/kg to about $0.85-0.90/kg, which management calls sustainable.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "And so one-third, 33% of total, which means about 7% to 8% of my total production goes to China."
+     },
+     {
+      "doc": "T1",
+      "quote": "Two, the demand from China continues as of now, and whatever they were buying about 20 million kg, 20 million kg-25 million kg from India, that continues."
+     }
+    ],
+    "watch": "The demand depends on Chinese cotton prices and Xinjiang-related sourcing behaviour, which could reverse."
+   },
+   {
+    "name": "Captive renewable power and biomass boilers",
+    "kind": "technology",
+    "what": "The company is buying equity stakes in third-party solar and wind-solar hybrid plants under captive power agreements and replacing coal boilers with biomass boilers. The aim is to raise green power from 9% to about 50% of demand in FY27. About 40-50% of the projects are done and the rest are due in three to four months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Agreements signed November 2025 to October 2026. A biomass boiler at Baddi started in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "60% green power generation by FY2027-28 (P1). About 49-50% of demand from green power in FY27 (T4).",
+     "market": null
+    },
+    "numbers_note": "The equity stakes disclosed are ₹9.13 crore (Sone Solar, approved) and ₹24.46 crore (Renew Green). Total green capex is not given separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "This is a cost-saving measure and adds no sales.",
+    "earnings_effect": "Management expects power cost to fall by about ₹1-1.5 per unit, which should support margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Practically, the cost of generation for us or the cost of consumption of power, there should be whatever we are doing should be a reduction of about INR1, INR1.5 the unit."
+     },
+     {
+      "doc": "T4",
+      "quote": "9% of our total demand is green power. And in FY '27, we are in line to increase this to about 49%, 50%."
+     }
+    ],
+    "watch": "The rupee value of the saving is not quantified, and part of the benefit is still to come."
+   },
+   {
+    "name": "PM MITRA Park land at Dhar, Madhya Pradesh",
+    "kind": "capacity",
+    "what": "The company has taken a large land parcel in the PM MITRA Park at Dhar for future spinning and possibly other projects. Management says this is where major growth must come from because its other sites are full. Handover of the land is delayed by eight to nine months, and no capex has been announced.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Land taken before May 2026. Handover was expected December 2026 but is now delayed.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "No decision yet. Management says a 100,000-spindle plant would cost more than ₹1,000 crore.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No project or capex has been approved.",
+    "earnings_effect": "Not stated. Management says investing its surplus cash would improve ROCE.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So whatever capex has been announced, whatever capex has been announced, this does not take any expenditure on Dhar as of now."
+     },
+     {
+      "doc": "T1",
+      "quote": "Eventually, the major growth as of now can come from that location only because the other locations are full."
+     }
+    ],
+    "watch": "Delays in land and power availability, and uncertain cotton import policy, could push any project out by years."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-31",
+    "what": "Approvals from two large brands for the new synthetic performance fabric plant, with production starting in August 2026",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "But I'm happy to share last 1 month, we got two big approvals from the two big brands and where the production is starting this month itself, within August itself."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-25",
+    "kind": "acquisition",
+    "with": "ASG Holdco Beta Pte. Ltd. / Sone Solar Energy One Pvt. Ltd.",
+    "what": "Purchase of a 19.5% stake plus a power purchase agreement for a 30 MWac solar plant in Punjab on a group captive basis",
+    "opens": "Captive solar power at lower cost",
+    "value_cr": 9.13,
+    "doc": "F003",
+    "quote": "of Rs. 9.13 crore for acquisition of 19.5% stake in the Equity Securities (i.e. Equity Shares and"
+   },
+   {
+    "date": "2026-05-29",
+    "kind": "acquisition",
+    "with": "Renew Green Energy Solutions / Renew Green (MPR Four) Pvt. Ltd.",
+    "what": "A 31.2% stake plus a captive power purchase agreement for a 19 MW AC wind-solar hybrid plant in Ratlam, Madhya Pradesh",
+    "opens": "Captive wind-solar power for Madhya Pradesh units",
+    "value_cr": 24.46,
+    "doc": "F019",
+    "quote": "made an Investment of Rs. 24.46 crore by subscribing to 4,64,926 Equity Shares of face value"
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "acquisition",
+    "with": "Serentica Renewables India Pvt. Ltd. / Serentica Renewables India 32 Pvt. Ltd.",
+    "what": "A 26% stake plus a power delivery agreement",
+    "opens": "Further captive renewable power supply",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "to be entered into by the Company with Serentica Renewables India Private"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Chinese buyers are sourcing large volumes of yarn from India, which has lifted Indian yarn exports and prices.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Two, the demand from China continues as of now, and whatever they were buying about 20 million kg, 20 million kg-25 million kg from India, that continues."
+   },
+   {
+    "condition": "About 12-13 million Indian spindles have closed permanently, tightening yarn supply and restoring spreads.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Our rated capacity, which used to be about 52, 53 million spindles, today would not be more than 40 million spindles or so."
+   },
+   {
+    "condition": "Cotton has risen to about ₹64,000-65,000 a candy, and India faces a crop shortfall of 6-8 million bales. One-off trading gains from cheap cotton will fade.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "definitely the cost of cotton this year will be much higher than compared to the last year."
+   },
+   {
+    "condition": "US tariff uncertainty delayed fabric export orders and pushed fabric sales into a more competitive domestic market.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Key factors were lower export volumes, and this has happened amid tariff uncertainty."
+   },
+   {
+    "condition": "India's FTAs with the UK and EU are expected to lift demand from Indian garment and home-textile exporters, who are the company's customers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "India has a huge advantage, a natural advantage, which we got created, thanks to the Government of India, where all these FTAs have happened, U.K. and EU."
+   }
+  ],
+  "summary": "The most important change at Vardhman is in its industry rather than its products. Chinese buying of Indian yarn, now taking about 7-8% of the company's production, and the permanent closure of 12-13 million Indian spindles have restored yarn spreads. That pushed the standalone EBITDA margin to 22.1% in Q2 FY27, though management warns part of this was one-off cotton trading gain and the cost of new cotton is much higher. The only business genuinely new to the company is the synthetic performance fabric plant, started in March 2026. It runs at 35-40% utilization, needs about 50% to break even, and is expected to turn operating positive in H2 FY27, but no revenue figure is given to size it. The other new items extend existing businesses. The open-end spinning project (about 8% more yarn) could add roughly 5-6% of sales. Filling the new processed-fabric line (at least 15% more fabric revenue) could add about 4%. The garment doubling (peak revenue of about ₹300 crore) could add about 3%. Captive renewable power should cut power costs by ₹1-1.5 a unit. Still unproven are how long the yarn spreads and Chinese demand last, the pace of the synthetic fabric ramp-up after missing its July target, and the large Dhar expansion, which has land but no approved project.",
+  "nothing_new_because": null
+ }
+}

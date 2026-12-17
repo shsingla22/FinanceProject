@@ -1,0 +1,483 @@
+{
+ "symbol": "SWANCORP",
+ "stamp": "10451bd2ca3c45987814bea3644e635c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:10:19",
+ "usage": {
+  "input": 90836,
+  "output": 9991,
+  "seconds": 79
+ },
+ "cost_usd": 0.563164,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4080.0,
+   "sales_prev_ttm_cr": 5115.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1046.0,
+   "sales_growth_latest_quarter": -0.08084358523725832,
+   "opm_pct": -0.5,
+   "industry": "Petrochemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 606
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — SWAN CORP LIMITED has submitted to the Exchange, the financial results for the period quarter and half year ended September 30, 2025.",
+    "doc_id": "106445387",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Resignation — Resignation of Bhushan Kishor Joshi as Company Secretary & Compliance Officer of the company w.e.f. November 14, 2025.",
+    "doc_id": "106445487",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Saptarshi Ganguly as Company Secretary & Compliance Officer of the company w.e.f. November 14, 2025.",
+    "doc_id": "106445519",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — 'UFR in searchable mode'.",
+    "doc_id": "106467296",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Resignation — Resignation of Shanaya Munot as Independent Director of the company w.e.f. December 15, 2025.",
+    "doc_id": "106468558",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Updates — 'Update on Announcement dated 15.12.2025'.",
+    "doc_id": "106469653",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508374",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508425",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Intimation of Postal Ballot Notice'.",
+    "doc_id": "106510905",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — SWAN CORP LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524450",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Resignation — Resignation of Mr. Ashishkumar Bairagra as Non- Executive Independent Director of the Company w.e.f. February 20, 2026.",
+    "doc_id": "106541297",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — Reconstitution of Audit Committee of the Board of Directors.",
+    "doc_id": "106544558",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — Appointment of Ms. Bhagwati Sharma as Non- Executive Independent Director of the Company w.e.f. March 23, 2026.",
+    "doc_id": "106564396",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — Appointment of Ms. Bhagwati Sharma as Non- Executive Independent Director of the Company w.e.f. March 23, 2026.",
+    "doc_id": "106564418",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Mr. Ashish Chhabria as Non- Executive Independent Director of the company w.e.f. March 25, 2026.",
+    "doc_id": "106568513",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Non-Applicability of Disclosure of Large Entity/Large Corporate for the Financial Year ended March 2026'.",
+    "doc_id": "106605935",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106633465",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — SWAN CORP LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647829",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Re-appointment of Mr. Sugavanam Padmanabhan as Whole Time Director of the Company",
+    "doc_id": "106647864",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — Book closure for the purpose of Dividend",
+    "doc_id": "106647913",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — SWAN CORP LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106742471",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Physical letter to shareholders of Swan Corp Limited.",
+    "doc_id": "106744871",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106770521",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Updates — ''Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended - ESG Rating.",
+    "doc_id": "106799750",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Swan Realty Launches Bodhi an exquisite, low-density residential project in Jayanagar\".",
+    "doc_id": "106816659",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — SWANCORP: SWAN CORP LIMITED has submitted to the Exchange, the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106844541",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Resignation — Resignation of Mr. Kavin Mirchandani as Chief Strategy Officer of the company w.e.f. November 30, 2026.",
+    "doc_id": "106874496",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Swan Corp Ltd (formerly Swan Energy) is a diversified group with four businesses. Textiles. Energy, which covers the LNG terminal project and petroleum and petrochemical trading and distribution, largely through UAE subsidiaries. Defence, shipbuilding and heavy engineering, through its 89.90%-held step-down subsidiary Swan Defence and Heavy Industries (SDHI, the former Reliance Naval shipyard). Real estate in Bengaluru. Consolidated revenue from operations was ₹4,371 crore in FY26, down from ₹4,938 crore in FY25. The documents give no segment split. Standalone subsidiary figures show that trading dominates: Veritas International FZE had turnover of ₹3,024 crore, Ignivis Trading FZE ₹648 crore and SDHI ₹282 crore. Sales over the last four quarters fell to ₹4,080 crore from ₹5,115 crore, and the latest quarter's operating margin was 0%.",
+  "new": [
+   {
+    "name": "Commercial and defence shipbuilding through SDHI",
+    "kind": "business_line",
+    "what": "Swan took over a large integrated shipyard through the insolvency process (CIRP). In FY26 it exited the CIRP by prepaying all creditor obligations ahead of schedule, and the promoters sold about 5% of SDHI in an offer for sale of about ₹500 crore. During FY26 SDHI won its first newbuild orders since the acquisition: six chemical tankers for a Norwegian owner (USD 227 million), four dual-fuel ammonia bulk carriers, and a naval training vessel for the Royal Navy of Oman. It also completed about twenty ship repair and refit jobs. This is the main new business in the group, but today it is small and loss-making.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Shipyard acquired through CIRP before FY26; the first shipbuilding orders after acquisition were won in FY26",
+    "numbers": {
+     "revenue_cr": 282.1,
+     "revenue_period": "FY2025-26 (SDHI standalone revenue from operations)",
+     "share_of_sales_pct": 6.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1929.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "SDHI revenue is ₹28,213.87 lakh, converted to ₹282.1 crore. The share of sales is computed against FY26 consolidated revenue of ₹4,371 crore. The order value is the USD 227 million chemical tanker contract only, converted at an assumed ₹85 per US$ because the document gives no rate. The ammonia carrier and Oman orders have no stated value.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "SDHI's FY26 revenue of ₹282 crore is about 7% of trailing sales of ₹4,080 crore. The chemical tanker order alone, about ₹1,930 crore, equals roughly 47% of trailing sales, and two more orders are unvalued. Executed over several years, this could lift shipbuilding to 10-25% of sales, though no delivery schedule is stated.",
+    "earnings_effect": "Currently loss-making. SDHI posted a standalone loss after tax of ₹227.5 crore on ₹282 crore of revenue in FY26, with net worth of only ₹64 crore. Swan is seeking approval for up to ₹4,000 crore of guarantees and up to ₹500 crore of loans to SDHI. The documents state no margin guidance.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company secured a USD 227 million contract from Rederiet Stenersen AS, Norway, for construction of six 18,000 DWT IMO Type II chemical tankers."
+     },
+     {
+      "doc": "R1",
+      "quote": "The shipyard delivered around twenty ship repair and refit projects while securing the country's first chemical tanker order, first dual-fuel ammonia bulk carrier order, and a prestigious defence export order for a naval training vessel."
+     }
+    ],
+    "watch": "The shipyard's ability to deliver first-of-kind vessels on time and at a profit is unproven: it lost ₹227.5 crore in FY26 and leans on parent guarantees of up to ₹4,000 crore."
+   },
+   {
+    "name": "Jafrabad LNG regasification terminal (Swan LNG)",
+    "kind": "capacity",
+    "what": "Swan LNG (63% owned) is building what the company calls India's first greenfield LNG port terminal, with capacity of up to 10 MMTPA at Jafrabad, Gujarat. Construction was 92.86% complete at March 2026, with the jetty and marine facilities done and the breakwater nearly complete. Over ₹3,500 crore of the roughly ₹4,500 crore committed cost has been invested. The floating storage and regasification unit (FSRU) has not yet been chartered, and talks with suppliers and offtakers are under way.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Not stated; the project was in an advanced pre-operational phase in FY26",
+    "numbers": {
+     "revenue_cr": 2.14,
+     "revenue_period": "FY2025-26 (SLPL standalone total income)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4500,
+     "target": null,
+     "market": "Total capacity of upto 10 MMTPA; positioned to support India's long-term natural gas demand growth"
+    },
+    "numbers_note": "Capex of ₹4,500 crore is the stated total committed project cost, of which over ₹3,500 crore has been invested. Total income is ₹214.48 lakh.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state the capacity (10 MMTPA) and the project cost. They give no tariff, contracted volumes, start date or revenue guidance, so the terminal's contribution to sales cannot be sized.",
+    "earnings_effect": "Investment phase. SLPL lost ₹96.5 crore in FY26 and has a debt service coverage ratio of 0.01. Swan is seeking approval for up to ₹3,100 crore each of loans to and borrowings from SLPL.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has achieved an overall 92.86% progress on the construction of Port Project upto 31st March 2026."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company is currently working towards finalisation and deployment of the Floating Storage and Regasification Unit (FSRU), with discussions underway with leading global FSRU suppliers."
+     }
+    ],
+    "watch": "No FSRU is chartered and no offtake contracts are disclosed, so the start of operations and the returns on more than ₹3,500 crore already invested remain uncertain."
+   },
+   {
+    "name": "Bodhi luxury residential project, Jayanagar, Bengaluru",
+    "kind": "product",
+    "what": "Swan Realty launched Bodhi in October 2026, its second Bengaluru project after Cardinal One. The project has 24 four-bedroom residences of over 4,000 sq ft each. It has Karnataka RERA approval, and construction had reached the 6th floor slab by FY26.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched 14 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No price, sales value or booking figures are given for the 24 units. For context, Cardinal One collected ₹34.23 crore in FY26, under 1% of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Spread over 30,000 sq. ft, the project offers 24 four-bedroom residences, with only two apartment per floor."
+     }
+    ],
+    "watch": "With only 24 units, Bodhi is unlikely to move group sales, and its pricing and sales pace are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Six 18,000 DWT IMO Type II chemical tankers, with an option for six more; described as the first chemical tanker order awarded to an Indian shipyard",
+    "customer": "Rederiet Stenersen AS, Norway",
+    "value_cr": 1929.5,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "The Company secured a USD 227 million contract from Rederiet Stenersen AS, Norway, for construction of six 18,000 DWT IMO Type II chemical tankers."
+   },
+   {
+    "date": null,
+    "what": "Four 92,500 DWT dual-fuel ammonia bulk carriers",
+    "customer": "Energy ONE Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "During the year, SDHI secured an order for construction of four 92,500 DWT dual-fuel ammonia bulk carriers from Energy ONE Limited"
+   },
+   {
+    "date": null,
+    "what": "Defence export order for a naval training vessel",
+    "customer": "Government of the Sultanate of Oman (Royal Navy of Oman)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "During the year, SDHI secured a prestigious defence export order from the Government of the Sultanate of Oman for construction of a state-of-the-art training vessel for the Royal Navy of Oman (RNO)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Samsung Heavy Industries",
+    "what": "Strategic partnership with SDHI",
+    "opens": "Technology integration and capability across commercial, defence, offshore and green vessels",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, SDHI forged strategic partnerships with premier maritime entities, including Samsung Heavy Industries, Royal IHC, Mazagon Dock Shipbuilders Ltd, and Garden Reach Shipbuilders & Engineers Ltd."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Royal IHC",
+    "what": "Strategic partnership with SDHI",
+    "opens": "Technology and capability in specialised vessel segments",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, SDHI forged strategic partnerships with premier maritime entities, including Samsung Heavy Industries, Royal IHC, Mazagon Dock Shipbuilders Ltd, and Garden Reach Shipbuilders & Engineers Ltd."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Mazagon Dock Shipbuilders Ltd",
+    "what": "Strategic partnership with SDHI",
+    "opens": "Collaboration on defence shipbuilding",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, SDHI forged strategic partnerships with premier maritime entities, including Samsung Heavy Industries, Royal IHC, Mazagon Dock Shipbuilders Ltd, and Garden Reach Shipbuilders & Engineers Ltd."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Garden Reach Shipbuilders & Engineers Ltd",
+    "what": "Strategic partnership with SDHI",
+    "opens": "Collaboration on defence shipbuilding",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the year, SDHI forged strategic partnerships with premier maritime entities, including Samsung Heavy Industries, Royal IHC, Mazagon Dock Shipbuilders Ltd, and Garden Reach Shipbuilders & Engineers Ltd."
+   },
+   {
+    "date": "2025-04-20",
+    "kind": "acquisition",
+    "with": "Swan Balu Heavy Industries Private Limited",
+    "what": "Became a subsidiary of the company",
+    "opens": "Not stated in the documents",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Further, Swan Balu Heavy Industries Private Limited became a Subsidiary of the Company w.e.f. 20th April, 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Iran-US conflict and concerns over the Strait of Hormuz disrupted LNG trade flows",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Escalating tensions arising from the Iran-US conflict and concerns relating to the Strait of Hormuz also impacted global LNG trade flows and market dynamics."
+   },
+   {
+    "condition": "A volatile global LNG market with rising prices",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "During the year, the global LNG market continued to witness volatility due to geopolitical uncertainties, rising LNG prices, and disruptions in global energy supply chains."
+   },
+   {
+    "condition": "New UAE ports outside the Strait of Hormuz devalued assets inside the strait, prompting the proposed sale of Verasco FZE's assets",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Additionally, driven by the development of new UAE ports outside the Strait of Hormuz and the resulting strategic devaluation of assets within the strait, the Company initiated a strategic restructuring."
+   },
+   {
+    "condition": "India's push for self-reliance, manufacturing and defence capability",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The nation's emphasis on self-reliance, manufacturing excellence, strategic infrastructure and defence capability presents unprecedented opportunities."
+   }
+  ],
+  "summary": "The genuinely new business at Swan Corp is shipbuilding and defence through SDHI, the revived former Reliance Naval shipyard. In FY26 SDHI won its first newbuild orders: six chemical tankers worth USD 227 million (about ₹1,930 crore at an assumed ₹85/US$), four dual-fuel ammonia bulk carriers, and a naval training vessel for Oman. It also partnered with Samsung Heavy Industries, Royal IHC, Mazagon Dock and GRSE. Today SDHI is small, with ₹282 crore of revenue (about 7% of trailing sales of ₹4,080 crore), and it lost ₹227.5 crore in FY26. The tanker order alone is close to half of group sales, so shipbuilding could plausibly become 10-25% of sales over the next three years, but no order book or delivery schedule is disclosed. The second large item is the Jafrabad LNG terminal: 92.86% built, with over ₹3,500 crore invested, but still awaiting an FSRU and offtakers and earning almost nothing. Its future contribution cannot be sized from the documents. Meanwhile the core trading business is shrinking under an order-backed model and Strait of Hormuz disruptions. Sales fell about 20% year on year and the latest quarter's operating margin was zero, so the new ventures are still in a loss-making investment phase rather than adding to earnings.",
+  "nothing_new_because": null
+ }
+}

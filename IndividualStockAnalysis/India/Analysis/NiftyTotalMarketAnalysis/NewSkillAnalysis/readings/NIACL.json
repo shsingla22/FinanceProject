@@ -1,0 +1,609 @@
+{
+ "symbol": "NIACL",
+ "stamp": "0f425f3390a8c0754a9971c66e9d4c47",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:02:50",
+ "usage": {
+  "input": 64487,
+  "output": 10479,
+  "seconds": 83
+ },
+ "cost_usd": 0.46752800000000005,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 50234.0,
+   "sales_prev_ttm_cr": 47536.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 13721.0,
+   "sales_growth_latest_quarter": 0.020148698884758343,
+   "opm_pct": -9.0,
+   "industry": "General Insurance",
+   "broad_industry": "Insurance",
+   "market_value_rank": 291
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106629540",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523333",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451789",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106710514",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-11",
+    "title": "Investor presentation",
+    "doc_id": "106617674",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442856",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — The New India Assurance Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442865",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Disclosure of material issue — The New India Assurance Company Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106483123",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Cessation — Cessation of Mrs Smita Srivastava as Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484325",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Board meeting held on January 30, 2026.",
+    "doc_id": "106513653",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — The New India Assurance Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513681",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106538070",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106547031",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Cessation — Cessation of Ms Akani Devi as Non- Executive Independent Director of the company w.e.f. March 23, 2026.",
+    "doc_id": "106564234",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — Disclosure under Reg 30 of SEBI LODR",
+    "doc_id": "106565739",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Cessation — Cessation of Ms Kasturi Sengupta as Executive Director of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576182",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Disclosure of material issue — The New India Assurance Company Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106577400",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106578385",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106605682",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-11",
+    "title": "Outcome of Board Meeting — The New India Assurance Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106617660",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Appointment — Appointment of Mr Harihar Mishra as Non- Executive Director of the company w.e.f. May 15, 2026.",
+    "doc_id": "106625174",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Income Tax Refund",
+    "doc_id": "106629343",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Disclosure of material issue — The New India Assurance Company Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106662292",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Disclosure of material issue — The New India Assurance Company Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106668282",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106673992",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026.",
+    "doc_id": "106675233",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — The New India Assurance Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710464",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Cessation — Cessation of Ms as Chairman & Managing Director of the company w.e.f. July 31, 2026.",
+    "doc_id": "106719807",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759109",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106776231",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106778683",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Mrs Lavanya R Mundayur as Chairman & Managing Director of the company w.e.f. September 30, 2026.",
+    "doc_id": "106803205",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106805168",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — The New India Assurance Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837145",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106837710",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "New India Assurance is a government-owned general (non-life) insurer. It sells health and personal accident, fire (property), motor own-damage and third-party, marine and other covers to individuals, small businesses and large corporates in India, and has offices in 24 countries. In FY26 gross written premium was ₹47,174 crore and Indian gross direct premium was ₹42,822 crore, a 12.74% share of the domestic market. The FY26 mix was Health & PA 47.57%, Fire 14.62%, Motor TP 14.11%, Motor OD 11.69%, Marine 2.38%, Crop 0.28% and others 9.33%; in Q1 FY27 Health & PA rose to 49.70% of premium. Underwriting runs at a loss (FY26 combined ratio 122.57%, or 116.67% excluding wage revision), and profit depends on investment income, which was ₹11,112 crore in FY26.",
+  "new": [
+   {
+    "name": "War Cover add-on for Fire policies",
+    "kind": "product",
+    "what": "This is a new add-on that covers war and hostilities losses for fire and property policyholders, which standard Indian fire policies had excluded. It plugs into the company's MSME package (Bharat Laghu Udyam Suraksha) and its Business All-Risk Flexi Suite, and is aimed at large industrial units and infrastructure projects. Management launched it in response to Middle East and Eastern Europe conflicts, saying war and political-violence cover is now treated as core rather than optional.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced as launched on the Q4 FY26 call (May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No premium figure is given for the add-on.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an add-on to the Fire book (₹6,895 crore, 14.62% of FY26 premium), and the documents give no premium, policy count or target for it.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In direct response to these evolving risks, New India Assurance has launched the “War Cover” for the Fire segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "Historically, standard Fire policies in India excluded losses from war and hostilities."
+     }
+    ],
+    "watch": "War risk is a catastrophe-type exposure, and the documents say nothing about pricing, reinsurance backing or uptake."
+   },
+   {
+    "name": "Bharat Maritime Pool (lead insurer)",
+    "kind": "partnership",
+    "what": "This is a pool formed by Indian non-life insurers and backed by a Government of India sovereign guarantee to provide domestic capacity for marine protection-and-indemnity (P&I) and hull risk. New India is the lead insurer. The pool is meant to cut Indian shipowners' reliance on overseas reinsurance markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Operationalisation announced on the Q4 FY26 call (May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No pool size or premium is given. The whole Marine line was ₹1,125 crore in FY26 and ₹449 crore in Q1 FY27, up 49.33% year on year.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The entire Marine segment, which the pool's hull and P&I business would sit inside, was ₹1,125 crore of ₹47,174 crore FY26 premium (about 2.4%). Pool business is only part of that, so it is likely under 2% of sales.",
+    "earnings_effect": "Not stated. Marine loss ratios were volatile: 86.74% in FY26 against 53.74% in FY25, and 84.66% in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am pleased to highlight the operationalization of the “Bharat Maritime Pool”, formed by the Indian non-life insurers, backed by the Government of India's sovereign guarantee."
+     },
+     {
+      "doc": "T1",
+      "quote": "As a lead insurer, New India Assurance is at the forefront of this initiative, providing muchneeded indigenous capacity for protection and indemnity and hull risk."
+     }
+    ],
+    "watch": "Hull and P&I risks are lumpy, and FY26 marine claims already rose sharply on ship losses."
+   },
+   {
+    "name": "Parametric insurance (Nishchit Suraksha)",
+    "kind": "product",
+    "what": "This is a weather-trigger product: claims are paid automatically once a verified third-party weather index crosses a set threshold, with no loss assessment. It is aimed at large groups such as gig and casual workers, and management said it may use the model to return to crop insurance. About 10 to 12 contracts had been written by February 2026.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Introduced in FY26 (described on the November 2025 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only a contract count (10 to 12) is given; no premium is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says it expects 'very big traction' but also calls uptake slow. With only 10 to 12 contracts and no premium figure, there is nothing to size it against ₹50,234 crore of annual sales.",
+    "earnings_effect": "Not stated. Management says digital issuance and claim settlement ease processing burden.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Nishchit Suraksha product, which is a parametric product, which allows us to pick up huge groups of insureds and ensure them against weather-related perils"
+     },
+     {
+      "doc": "T2",
+      "quote": "We have done some 10 or 12 contracts till now but I think the days to come, this is being sought after"
+     }
+    ],
+    "watch": "Management itself says pick-up is slow, and trigger design depends on outside fintech and insurtech partners."
+   },
+   {
+    "name": "MSME push (Bharat Laghu Udyam Suraksha and SME vertical)",
+    "kind": "customer_class",
+    "what": "The company declared FY26 its 'year of the MSME', set up a dedicated vertical and built packaged small-business products. These cover property, business interruption, personal accident, workmen's compensation and cyber add-ons. It is a deeper push into small enterprises, most of which management says are uninsured.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "around 1.6 crore SMEs; a 'huge yawning gap of 90% uninsured units among the SMEs'"
+    },
+    "numbers_note": "Growth was 25% for FY26 (T1) and 36% up to November 2025 (T2). No absolute MSME premium is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "MSME premium grew 25% in FY26, but the documents never give its size in rupees, so its share of ₹47,174 crore FY26 premium cannot be worked out.",
+    "earnings_effect": "Management describes retail and MSME as 'high margin granular growth', but gives no margin figures.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "achieving a remarkable 25% growth in the MSME premium."
+     },
+     {
+      "doc": "T2",
+      "quote": "The MSME book has also grown by 36% up to November 2025."
+     }
+    ],
+    "watch": "There is no disclosed premium base, and small-business property books were hit by uninsured natural-catastrophe claims in FY26."
+   },
+   {
+    "name": "Pandemic business-interruption cover",
+    "kind": "product",
+    "what": "This cover pays for business-interruption losses when a pandemic forces closure even without physical damage. Management called it a first in India. One policy has been written so far, for a leading Mumbai mall.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "FY26 (described on the November 2025 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No premium is given.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Only one customer is disclosed against ₹50,234 crore of annual sales.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Another one that we did recently was to give a business interruption cover on the occurrence of a pandemic, which is the first time such a cover is being given in the country."
+     },
+     {
+      "doc": "T3",
+      "quote": "We have done it with one of the leading malls in Mumbai"
+     }
+    ],
+    "watch": "Pandemic losses are highly correlated, and uptake beyond one customer is unproven."
+   },
+   {
+    "name": "'Go Retail' push, led by retail health",
+    "kind": "customer_class",
+    "what": "For FY27 the company has a 'GO RETAIL' mandate to grow individual customers through agency, POSP, bancassurance and digital channels, with retail health as the main driver. Retail is about 20% of the health book; the near-term target is about 30% and the long-term target 50%. Management passed the full 18% GST waiver on retail health to customers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Retail health is an existing line; the 'Go Retail' mandate began in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 7.7,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "retail element of health from 20% to 'around 30% of our book' near term and '50% of our book' long term",
+     "market": null
+    },
+    "numbers_note": "The 7.7% is FY26 Health Retail growth (T1). The 20%, 30% and 50% figures are from T3; it is ambiguous whether 'our book' means the health book or the whole book. Not absorbing GST input credit costs about ₹100 crore (T3).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "If retail is 20% of Health & PA (₹22,444 crore, 47.57% of FY26 premium), it is about 9.5% of premium today. The 30% near-term target would put it near 14%, and the 50% long-term target near 24%.",
+    "earnings_effect": "Management calls retail 'high margin granular growth'. The GST input-credit hit is about ₹100 crore. Health loss ratio improved to 99.05% in FY26 but rose to 108.24% in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our retail element of the health is just 20% and it's a long-term target to see that it goes up to 50% of our book and the immediate target in the near term to be around 30% of our book."
+     },
+     {
+      "doc": "T1",
+      "quote": "The Health Retail segment has grown at 7.7% indicating a strong push of the company's vision towards retail segments."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have entered the current year with a clear mandate to “GO RETAIL”."
+     }
+    ],
+    "watch": "7.7% retail health growth is slow against the 30% target, agency is only 25.91% of distribution, and the Q1 FY27 health loss ratio jumped to 108.24%."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-14",
+    "kind": "partnership",
+    "with": "Indian non-life insurers (Bharat Maritime Pool), backed by a Government of India sovereign guarantee",
+    "what": "Domestic insurance pool for hull and P&I risk, with New India as lead insurer",
+    "opens": "Domestic hull and P&I capacity with less reliance on overseas reinsurers",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "I am pleased to highlight the operationalization of the “Bharat Maritime Pool”, formed by the Indian non-life insurers, backed by the Government of India's sovereign guarantee."
+   },
+   {
+    "date": "2025-11-17",
+    "kind": "technology_tie_up",
+    "with": "Fintech and insurtech start-ups (not named)",
+    "what": "Advanced data analytics for pricing and risk analysis in motor, health and retail",
+    "opens": "Better risk selection in price-sensitive retail lines",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Now in another effort, the company has onboarded fintech's and lnsurtech start-ups for advanced data analytics"
+   },
+   {
+    "date": "2026-02-02",
+    "kind": "partnership",
+    "with": "Dun & Bradstreet, ET Now and other media agencies",
+    "what": "MSME insurance awareness programmes",
+    "opens": "Lead generation in the MSME segment",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "We are liasoning with agencies like Dun & Bradstreet, ET Now and such media agencies to ensure that we have these shows where we bring in a lot of awareness for MSMEs."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "No Motor third-party premium revision, while court awards keep rising",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The incurred claim ratio was impacted due to the higher loss ratio in the Motor third party segment where the long-awaited premium revision has not yet happened while court awards have been rising year on year."
+   },
+   {
+    "condition": "Collapse in property insurance pricing (industry property premium down 27.8% in Q1 FY27)",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "The insurance industry property premium crashed by 27.8% during the quarter"
+   },
+   {
+    "condition": "18% GST waived on retail health insurance, lifting demand for individual policies",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And this is also propelled by the 18% GST tax waiver."
+   },
+   {
+    "condition": "Geopolitical conflicts making war and political-violence cover a core purchase",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing a fundamental shift where war and political violence covers are no longer viewed as optional extras but as core components of a resilient risk management strategy."
+   },
+   {
+    "condition": "Rising motor discounts and intense competition",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "No, it has gone up. It has been increasingly going up over every quarter in the last year."
+   }
+  ],
+  "summary": "New India Assurance has added several new products and customer pushes to its existing general insurance business, but none is yet large or separately measured. The new products are a War Cover add-on for fire policies, parametric weather insurance (10 to 12 contracts) and a first-in-India pandemic business-interruption cover (one mall). It is also lead insurer of the government-backed Bharat Maritime Pool, alongside an MSME push (premium up 25% in FY26) and a 'Go Retail' drive led by retail health. Only retail health can be sized from the documents: it is about 20% of health premium, or roughly 9.5% of sales, with targets of 30% and then 50% of the book, which could take it to roughly 14% to 24% of sales. Retail health grew only 7.7% in FY26, and none of the new products has a disclosed premium. The bigger forces on earnings are industry conditions: no Motor third-party price increase, a 27.8% crash in industry property premium in Q1 FY27, and rising discounts, which pushed the Q1 FY27 combined ratio to 121.44%. Profits remain dependent on investment gains, and the September 2026 filing of a planned sale of 1.05 crore NSE shares (29.83% of the holding) through NSE's IPO is an investment item, not a new business. What is unproven is whether these retail and MSME initiatives can lift underwriting margins at all.",
+  "nothing_new_because": null
+ }
+}

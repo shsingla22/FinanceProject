@@ -1,0 +1,698 @@
+{
+ "symbol": "MANINDS",
+ "stamp": "642033d9d227268420ef4ab57d9c7660",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:23:24",
+ "usage": {
+  "input": 42110,
+  "output": 14394,
+  "seconds": 114
+ },
+ "cost_usd": 0.45632000000000006,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4250.0,
+   "sales_prev_ttm_cr": 3526.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1210.0,
+   "sales_growth_latest_quarter": 0.45083932853717035,
+   "opm_pct": 15.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 669
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106865087",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748248",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106650916",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531342",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448390",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858525",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-09-01",
+    "title": "Investor presentation",
+    "doc_id": "106763720",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106443028",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Man Industries (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106443068",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release / Media Release for the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025.\".",
+    "doc_id": "106443135",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Appointment — Appointment of Mrs. Esha Padmanabhan Achan as Non- Executive Independent Director of the company w.e.f. November 13, 2025.",
+    "doc_id": "106443506",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106443562",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106450833",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Press Release / Media Release in respect of Memorandum of Understanding (MoU) between Man Industries (India) Limited and Aramco Asia India Pvt. Ltd.\".",
+    "doc_id": "106450847",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Updates — 'Intimation of TV Interview with Zee Business on November 28, 2025 at 12:00 P.M.'.",
+    "doc_id": "106455617",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106474048",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Updates — 'Change in Name of Foreign Subsidiary'.",
+    "doc_id": "106482753",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Outcome of Board Meeting — Disclosure in respect of NSE circular dated June 20, 2018 no. NSE/CML/2018/02",
+    "doc_id": "106490209",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106494118",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \": Press Release / Media Release in respect of new Export Orders worth Rs.550 Crores.\".",
+    "doc_id": "106494261",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Man Industries (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525922",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release / Media Release for the Unaudited Financial Results (Standalone and Consolidated) for the quarter ended December 31, 2025.\".",
+    "doc_id": "106525946",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106525974",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Updates — 'Newspaper Advertisement - Special Window for Transfer and Dematerialisation of Physical Securities.'.",
+    "doc_id": "106545331",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — 'Intimation regarding impact of current geopolitical situation'.",
+    "doc_id": "106550370",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026.",
+    "doc_id": "106597426",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 21, 2026.",
+    "doc_id": "106633462",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Disclosure of material issue — Man Industries (India) Limited has informed regarding Disclosure of material issue",
+    "doc_id": "106633477",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106633496",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Release / Media Release for acquisition by Man International Steel Industries Company ( MISIC ), a wholly owned subsidiary of the Company.\".",
+    "doc_id": "106634393",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Man Industries (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640189",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"Press Release / Media Release for the Audited Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106640296",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106640660",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106666273",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Man Industries (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737655",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release_Q1FY27\".",
+    "doc_id": "106737832",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Press Release — a press release dated August 14, 2026, titled \"Press Release\".",
+    "doc_id": "106743427",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106777615",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Man Industries (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856549",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press Release / Media Release for the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106856593",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release (Revised) — a revised press release dated November 12, 2026, titled \"Revised Press Release / Media Release for the Unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2026.\".",
+    "doc_id": "106857451",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106876246",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Press Release — a press release dated December 02, 2026, titled \"Press Release - Man Industries (India) Limited receives new orders of approx. Rs.1200 Crores.\".",
+    "doc_id": "106876481",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "MAN Industries makes large-diameter carbon steel line pipes (LSAW, HSAW and ERW) and pipe coatings. It sells them to oil and gas, water transmission, infrastructure and industrial customers in India and abroad. It has more than 1.2 million MTPA of pipe capacity at Anjar (Gujarat) and Pithampur (Madhya Pradesh). Since 21 May 2026 it also owns 430,000 MTPA at National Pipe Company (NPC) in Saudi Arabia. The documents give no segment split, but the half-year figures show the Saudi business is already large: standalone (India) H1 FY27 revenue was ₹1,731 crore against consolidated ₹2,263 crore, and NPC contributed ₹532 crore since its acquisition.",
+  "new": [
+   {
+    "name": "Acquisition of National Pipe Company (NPC), Saudi Arabia",
+    "kind": "acquisition",
+    "what": "Through its Saudi wholly owned subsidiary MISIC, the company bought 100% of National Pipe Company for about US$102 million (~₹1,000 crore), financed with US$70 million of debt and US$32 million of equity. The deal closed on 21 May 2026. NPC is an Aramco-approved maker of HSAW and LSAW pipes with 430,000 MTPA of capacity. It serves Saudi Aramco, Saudi water authorities, KOC, Qatar Petroleum and global EPC contractors. Q2 FY27 was the first full quarter of consolidation, and NPC accounts for almost all of the company's 45% year-on-year revenue growth: standalone Q2 FY27 revenue fell 7.7%.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquisition completed 21 May 2026; first full quarter consolidated was Q2 FY27 (Jul–Sep 2026).",
+    "numbers": {
+     "revenue_cr": 531.9,
+     "revenue_period": "Contribution to MAN, 21 May–30 Sep 2026 (Q3 CY26 alone: ₹485.6 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 700,
+     "capex_cr": 1000,
+     "target": "15-18% EBITDA Margin and 11-14% PAT margin",
+     "market": "Saudi Arabia's regulated oil & gas supply chain, water transmission, petrochemicals and city gas distribution under Saudi Vision 2030"
+    },
+    "numbers_note": "capex_cr is the acquisition consideration of ~₹1,000 crore (US$102 million), not plant capex. order_value_cr is NPC's ~₹700 crore order of June 2026 (F027). At acquisition NPC carried an order position of US$120 million, which the company put at ₹1,130–1,150 crore. NPC's CY2025 revenue was stated as INR ~1,898.9 crore at SAR/INR 23.955.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "NPC's Jul–Sep 2026 revenue of ₹485.6 crore equals about 40% of the consolidated Q2 FY27 revenue of ₹1,210 crore. Its CY2025 revenue of ~₹1,898.9 crore equals about 45% of trailing four-quarter sales of ₹4,250 crore.",
+    "earnings_effect": "Higher margin than the India business. NPC's EBITDA margin was 18.0% in Jul–Sep 2026 and 17.6% since acquisition, with PAT margins of 14.8–16.1%. Standalone EBITDA margin in Q2 FY27 was 12.9%. Consolidated EBITDA margin rose to 15.6% from 12.5% a year earlier. Consolidated depreciation (₹42 crore vs ₹22 crore) and finance costs (₹50 crore vs ₹30 crore) also rose after the debt-funded purchase.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Since the 21 May 2026 acquisition NPC has contributed ₹532 crore to revenue, ₹ 94 crore to EBITDA and ₹ 79 crore to PAT"
+     },
+     {
+      "doc": "P1",
+      "quote": "Q2 FY27 was our first full quarter after the acquisition and shows NPC’s full contribution."
+     },
+     {
+      "doc": "P2",
+      "quote": "15-18% EBITDA Margin and 11-14% PAT margin"
+     }
+    ],
+    "watch": "NPC's high margins must hold on new orders while India standalone revenue is falling (-7.7% YoY in Q2 FY27), and the group now carries more debt (long-term borrowings ₹814 crore vs ₹240 crore at FY26)."
+   },
+   {
+    "name": "Jammu stainless steel seamless pipe plant",
+    "kind": "capacity",
+    "what": "The company is building a greenfield 22,000 MTPA plant in Jammu to make stainless steel seamless mother pipes and pilgered pipes. These target chemical, defence, marine, nuclear, power and refinery uses. This is a new material and product line for a carbon steel welded pipe maker, and management calls it higher-margin and a key growth product in its five-year plan.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction/commissioning as of Q2 FY27; production targeted April 2027 (P1), moved from March 2027 in the September 2026 presentation (P2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 600,
+     "target": "Production starting April 2027.",
+     "market": "chemical, defence, marine, nuclear, power and refinery industries"
+    },
+    "numbers_note": "₹350 crore of the ~₹600 crore total planned capex had been incurred by Q2 FY27. The same ₹350 crore was reported as incurred by Q1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (22,000 MTPA) and capex (~₹600 crore) but no revenue, pricing or utilisation guidance, so it cannot be sized against ₹4,250 crore of sales.",
+    "earnings_effect": "Described as a higher-margin product line. It is in an investment phase with no revenue yet.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Stainless steel seamless pipe, a new, highermargin product line for MAN."
+     },
+     {
+      "doc": "P1",
+      "quote": "Against a total planned capex of ~₹ 600 Cr"
+     },
+     {
+      "doc": "P1",
+      "quote": "Production starting April 2027."
+     }
+    ],
+    "watch": "The start date has already slipped a month, reported capex incurred did not move between Q1 and Q2 FY27, and the company has no stated track record or customers in stainless steel seamless pipe."
+   },
+   {
+    "name": "Dammam coating and double-jointing plant, Saudi Arabia",
+    "kind": "capacity",
+    "what": "MISIC is building a coating plant in Dammam with 4 million sq m of capacity for 3LPE, FBE and internal coating, plus double jointing. It is meant to sit alongside NPC so the group can sell coated, delivered pipe in the Middle East. Management describes it as adding a value-added margin layer and higher wallet share.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Execution underway as of Q2 FY27; production targeted March 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Production Targeted: Mar’2027",
+     "market": null
+    },
+    "numbers_note": "Capacity is stated as 4 million sq m; no capex or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capex or pricing figure is given for the plant, so its share of ₹4,250 crore of sales cannot be judged.",
+    "earnings_effect": "Stated to add a value-added, higher-margin layer to NPC's pipe sales.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Dammam Coating Plant (KSA)- Production Targeted: Mar’2027"
+     },
+     {
+      "doc": "P2",
+      "quote": "Adds a value-added margin layer"
+     }
+    ],
+    "watch": "The plant has not yet started, and its uplift depends on NPC winning coated-pipe orders."
+   },
+   {
+    "name": "Planned HSAW pipe plant in the USA",
+    "kind": "geography",
+    "what": "The Q2 FY27 presentation lists a new 350,000 MTPA HSAW pipe manufacturing facility in the USA, through a wholly owned subsidiary, with planned capex of US$110 million. This would be a third manufacturing country after India and Saudi Arabia, and it fits the stated plan to relocate spare Indian capacity to markets with strong demand. No site, timeline, order or spending to date is disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "First shown in the Q2 FY27 earnings presentation (13 November 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 935,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$110 million planned capex converted at 85 ₹/US$ (no rate given in the document) = ~₹935 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (350,000 MTPA) and capex (US$110 million) but no timeline, revenue or utilisation, so its share of sales cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "NEW GEOGRAPHY | USA"
+     },
+     {
+      "doc": "P1",
+      "quote": "Through MAN's wholly owned subsidiary"
+     }
+    ],
+    "watch": "This is a plan with no disclosed site, schedule, funding or customer, and it would add capex on top of the Jammu and Dammam projects."
+   },
+   {
+    "name": "Merino Shelters real estate development, Navi Mumbai",
+    "kind": "business_line",
+    "what": "The company's wholly owned subsidiary Merino Shelters is monetising 6 acres of non-core land opposite D.Y. Patil Stadium, Navi Mumbai, through a joint development agreement with Paradise Group. The company has received a ₹70 crore upfront payment and takes a 30% share of profit on sale of the developed area. The project launched on 26 October 2026, later than the mid-September 2026 date given earlier.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "JDA signed with upfront payment in Q4 FY25; project launched 26 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rs. 700-800 Cr Revenue in next 5-6 Years; Rs. 80-120 Cr Annual Cashflow from FY28; Expected Rs. 35-50Cr Cashflow in FY27",
+     "market": null
+    },
+    "numbers_note": "The documents describe the ₹700–800 crore both as revenue and as expected cash flows over 5–6 years.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹700–800 crore over 5–6 years is roughly ₹120–160 crore a year, and the stated annual cash flow from FY28 is ₹80–120 crore. Either is about 2–4% of trailing sales of ₹4,250 crore.",
+    "earnings_effect": "Not stated as a margin; the company receives a 30% share of profit on sales of the developed area, a non-core, cash-generating inflow.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The project launched on 26 October 2026"
+     },
+     {
+      "doc": "P2",
+      "quote": "Rs. 700-800 Cr Revenue in next 5-6 Years"
+     },
+     {
+      "doc": "P2",
+      "quote": "Expected Rs. 35-50Cr Cashflow in FY27."
+     }
+    ],
+    "watch": "The cash depends on the developer's sales pace in a project that has already launched later than guided."
+   },
+   {
+    "name": "QatarEnergy Preferred Manufacturers List approval",
+    "kind": "customer_class",
+    "what": "In August 2026 the company was added to QatarEnergy's Preferred Manufacturers List for carbon steel LSAW pipes, coating and bends. This qualifies it to supply a large Gulf state energy buyer, and adds to the Aramco access gained through NPC. No orders from QatarEnergy are disclosed.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced 14 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents disclose no orders or revenue linked to the approval.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F030",
+      "quote": "Sub: Press Release - Man Industries (India) Limited wins Preferred Manufacturers List (PML)"
+     }
+    ],
+    "watch": "A vendor listing is not an order, and none has been announced."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-02",
+    "what": "New domestic and international pipe orders of about ₹1,200 crore, to be delivered within 6–9 months.",
+    "customer": null,
+    "value_cr": 1200,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "approx. Rs.1200 Crores (Rupees Twelve Hundred Crores only). These orders are expected to be"
+   },
+   {
+    "date": "2026-06-18",
+    "what": "New orders of about ₹1,000 crore: about ₹300 crore to MAN Industries and about ₹700 crore to the newly acquired NPC in Saudi Arabia. NPC's share is the group's first large order in its new Saudi operation, though the product is the same pipes.",
+    "customer": null,
+    "value_cr": 1000,
+    "new_segment": false,
+    "doc": "F027",
+    "quote": "Crores only) and approx. Rs.700 Crores (Rupees Seven Hundred Crores only) respectively. These"
+   },
+   {
+    "date": "2026-09-10",
+    "what": "New domestic and international pipe orders of about ₹600 crore, to be delivered within 6–9 months.",
+    "customer": null,
+    "value_cr": 600,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "approx. Rs.600 Crores (Rupees Six Hundred Crores only). These orders are expected to be delivered"
+   },
+   {
+    "date": "2026-01-12",
+    "what": "New pipe orders of about ₹550 crore, to be delivered within six months.",
+    "customer": null,
+    "value_cr": 550,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "approx. Rs.550 Crores (Rupees Five Hundred Fifty Crores only). These orders are expected to be"
+   }
+  ],
+  "order_book": {
+   "value_cr": 4500,
+   "as_of": "2026-12-02",
+   "doc": "F035",
+   "quote": "The total unexecuted order book stands at approximately Rs.4500 Crores (Rupees Four Thousand Five"
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-21",
+    "kind": "acquisition",
+    "with": "National Pipe Company Limited, Saudi Arabia (via subsidiary MISIC)",
+    "what": "Acquisition of 100% of NPC for about US$102 million.",
+    "opens": "Manufacturing in Saudi Arabia, 430,000 MTPA of HSAW/LSAW capacity, Aramco approved-vendor status and Gulf oil, gas and water customers.",
+    "value_cr": 1000,
+    "doc": "F021",
+    "quote": "(~INR 1,000 Crores), by Man International Steel Industries Company (“MISIC”), a wholly owned"
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "mou",
+    "with": "Aramco Asia India Pvt. Ltd.",
+    "what": "Five-year MoU to explore long-term supply of MAN's products and a possible manufacturing facility in Saudi Arabia.",
+    "opens": "A route to long-term supply to Aramco and local Saudi manufacturing. It preceded the NPC acquisition.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "of Understanding (“MoU”) with the Aramco Asia India Pvt. Ltd., to explore the long-term supply of product"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Paradise Green-Spaces LLP (Paradise Group)",
+    "what": "Joint development agreement for 6 acres of Merino Shelters land in Navi Mumbai. The company receives a 30% profit share and got ₹70 crore upfront in Q4 FY25. The project launched on 26 October 2026.",
+    "opens": "Monetisation of non-core land into ₹700–800 crore of stated revenue/cash flows over 5–6 years.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Paradise Green-Spaces LLP (Paradise Group)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Order announcements through the year describe a robust business environment, with ₹3,350 crore of new orders announced in the last year and the order book back at about ₹4,500 crore.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F035",
+    "quote": "These orders reflects the robust business environment and showcases the trust of the customers they"
+   },
+   {
+    "condition": "The company has idle or spare capacity in India that it plans to move to overseas markets with stronger demand visibility. Standalone (India) revenue fell 7.7% year on year in Q2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P2",
+    "quote": "Shift idle equipment from India to locations with strong demand"
+   },
+   {
+    "condition": "Ongoing geopolitical conflict and war in certain regions. The company says it foresees no material impact because it is spread across geographies, but it now has a major plant in the Gulf.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F018",
+    "quote": "In view of the ongoing geopolitical developments and the prevailing war situation in certain regions,"
+   }
+  ],
+  "summary": "The big new thing is the May 2026 acquisition of National Pipe Company in Saudi Arabia. It is already significant: ₹485.6 crore of revenue in Jul–Sep 2026, roughly 40% of the quarter's ₹1,210 crore consolidated sales. It also carries an EBITDA margin near 18% against about 13% for the India business. That acquisition, not the Indian business, explains the 45% revenue growth and the lift in consolidated margin to 15.6%; standalone India revenue actually fell 7.7% year on year in Q2 FY27, and Q2 profit also includes a one-off ~₹25 crore customer-advance write-back. Coming next are a Dammam coating and double-jointing plant (target March 2027) and a ₹600 crore, 22,000 MTPA stainless steel seamless pipe plant in Jammu (target April 2027, slipped from March). The Jammu plant is a genuinely new, higher-margin product, but no revenue guidance is given. A US HSAW plant (350,000 MTPA, US$110 million capex) has been announced with no further detail, and a Navi Mumbai real estate joint development should bring ₹80–120 crore a year of cash from FY28, about 2–4% of sales. Management's five-year aim is 20–25% revenue CAGR and a stable 15% EBITDA margin. What remains unproven is whether NPC's margins hold, whether the new plants start on time and sell, and how the higher post-acquisition debt is serviced. The call transcripts supplied are only cover letters with no call content, so the November 2026 call (T1) could not be used.",
+  "nothing_new_because": null
+ }
+}

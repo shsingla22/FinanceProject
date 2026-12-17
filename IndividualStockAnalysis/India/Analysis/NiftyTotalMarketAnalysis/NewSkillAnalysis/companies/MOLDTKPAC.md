@@ -190,7 +190,7 @@ From the documents:
 - *call of 30 Jul 2026* — “It's mainly because of base oil unavailability with a couple of private companies who could not -- due to the war in Iran, their base oil procurements have been affected, which impacted their sales and volumes and which in turn affected our sales in lube segment.”
 - *call of 15 May 2026* — “30% is mandatory now, and it's going to be 40% from next April.”
 
-**Across the industry** (Packaging): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Packaging): of the 10 other companies read, 90% have a condition working for them that is at least moderate.
 
 ## Management
 

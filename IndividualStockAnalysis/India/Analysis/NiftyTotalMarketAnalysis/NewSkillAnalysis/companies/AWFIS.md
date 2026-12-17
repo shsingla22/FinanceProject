@@ -173,15 +173,17 @@ From the documents:
 - *call of 19 Aug 2026* — “Second, specifically with respect to H1, we had been a bit under on margin pressure because a large portion of our portfolio was signed up in 2021.”
 - *call of 6 Feb 2026* — “Key among these is the introduction of the long-term tax holiday for the foreign companies delivering global digital and cloud services using India-based infrastructure”
 
+**Across the industry** (Diversified Commercial Services): of the 15 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 5 Jan 2026 | CFO: effective | Sumit Rochlani takes over from Ravi Dugar (internal); Chief Financial Officer (CFO) of the Company (Key Managerial Personnel & Senior Managerial Personnel). resignation | 25 |
+| 5 Jan 2026 | CFO: effective | Sumit Rochlani takes over from Ravi Dugar (internal); Chief Financial Officer. resignation | 25 |
 
-From the filings: “Mr. Ravi Dugar, Chief Financial Officer and Key Managerial Personnel of the Company has tendered his resignation from the Company to pursue better career opportunities .”
+From the filings: “On the basis of due recommendations of Nomination & Remuneration Committee and subsequent to the approval of the Audit Committee, the Board of Directors appointed Mr. Sumit Rochlani, as Chief Financial Officer (CFO) of the Company (Key Managerial Personnel & Senior Managerial Personnel) w.e.f. February 3, 2026”
 
 ## A newer company
 

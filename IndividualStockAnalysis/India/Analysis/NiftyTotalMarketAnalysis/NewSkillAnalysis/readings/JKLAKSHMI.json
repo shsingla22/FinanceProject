@@ -1,0 +1,687 @@
+{
+ "symbol": "JKLAKSHMI",
+ "stamp": "1c42d05375e8c7e58a3d3737ef5d58b7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:12:01",
+ "usage": {
+  "input": 96614,
+  "output": 13823,
+  "seconds": 110
+ },
+ "cost_usd": 0.6629160000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7012.0,
+   "sales_prev_ttm_cr": 6668.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1617.0,
+   "sales_growth_latest_quarter": 0.055483028720626715,
+   "opm_pct": 10.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 747
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853310",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731565",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635876",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523539",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434215",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844867",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — JK Lakshmi Cement Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517979",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Financial Results: Q3FY26\".",
+    "doc_id": "106517993",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Announcement Under Regulation 30 Of The SEBI Listing Regulations",
+    "doc_id": "106518092",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106518132",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106524355",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — declaration as Preferred Bidder in the e-Auction for Juipahar New Umrangso Limestone Block (A and B), Assam",
+    "doc_id": "106556150",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Acquisition — Acquisition of NECEM Cements Ltd.",
+    "doc_id": "106556166",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — declaration as Preferred Bidder in the e-Auction for New Umrangso Limestone Block (200 ha), Assam.",
+    "doc_id": "106557082",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) taken or orders passed — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106577385",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — declaration as Preferred Bidder in the e-Auction for Chhipta Limestone Block, Madhya Pradesh.",
+    "doc_id": "106579372",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — Acquisition of Mining Lease, District Satna, Madhya Pradesh.",
+    "doc_id": "106606800",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Action(s) initiated or orders passed — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106607001",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — JK Lakshmi Cement Limited has submitted to the Exchange, the financial results for the Quarter and Financial Year ended March 31, 2026.",
+    "doc_id": "106632001",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106632071",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release : Financial Results Q4FY26\".",
+    "doc_id": "106632114",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Acquisition — Acquisition of 26% in Equity Shares of Special Purpose Vehicles (SPVs) i.e. DynoSpark Private Limited for purchase of solar power under the applicable captive power route.",
+    "doc_id": "106655175",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Acquisition — Acquisition of 26% in Equity Shares of Special Purpose Vehicles (SPVs) i.e. Elevate Solar Energy Private Limited for purchase of solar power under the applicable captive power route.",
+    "doc_id": "106655176",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Action(s) taken or orders passed — disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106662236",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "General Updates — Business Responsibility and Sustainability Report.",
+    "doc_id": "106687970",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "Updates — 'Company'S Clarification / Representation To The Proxy Advisory Report Issued By Institutional Investor Advisory Services'.",
+    "doc_id": "106702886",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — Company's Clarification / Representation To The Proxy Advisory Report Issued By Stakeholders Empowerment Services (SES)",
+    "doc_id": "106710392",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106719351",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — JK Lakshmi Cement Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106726576",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Financial Results: Q1FY27\".",
+    "doc_id": "106726604",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Acquisition — Acquisition of STLC RE 1 Limited.",
+    "doc_id": "106726638",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Unaudited Financial Results for the first quarter ended 30th June 2026 in Machine Readable Form'.",
+    "doc_id": "106742721",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — JK Lakshmi Cement Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844753",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"JK Lakshmi Cement Limited has informed the Exchange regarding a press release dated November 04, 2026, titled \"Financial Results: Q2FY27\".\".",
+    "doc_id": "106844806",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — uploading of Unaudited Financial Results for the Second Quarter and Half Year Ended September 30, 2026 once again in Machine Readable Form /Legible Copy. There is no Change in the above results which were uploaded on 4th November 2026. '.",
+    "doc_id": "106864692",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "JK Lakshmi Cement makes and sells grey cement, mostly blended cement, from plants in North India (Rajasthan, Haryana, western UP), West India (Gujarat and part of Mumbai) and part of the East (Chhattisgarh and Odisha). It has 18 million tonnes a year of cement capacity, and in the September 2026 quarter it ran at 62% utilisation. Trade (retail) buyers took 58% of volume and non-trade (institutional and project) buyers took 42%. It also sells non-cement building materials: ready-mix concrete, AAC blocks, plaster of Paris, putty and tile adhesives. These brought in ₹183 crore in the September 2026 quarter, about 11% of that quarter's ₹1,617 crore of sales. Sales for the last four quarters were ₹7,012 crore.",
+  "new": [
+   {
+    "name": "Eastern and Central expansion: Durg Line II plus split grinding units",
+    "kind": "capacity",
+    "what": "This is a brownfield clinker line at the existing Durg (Chhattisgarh) plant plus split-location grinding units. It lifts clinker capacity from 10 to 12.3 MTPA and cement capacity from 18 to 22.6 MTPA by March 2028. The project takes the company into new eastern and central markets: Bihar (Madhubani), UP (Prayagraj) and West Bengal (Mejia). Mejia replaces the earlier Patratu (Jharkhand) site, which had land problems. Civil work is more than 50% done, piling at Madhubani is 80% done and equipment has been ordered.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First announced in February 2024 (referenced in F003). In February 2026 the project cost was raised from ₹2,500 crore to ₹3,000 crore.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "Cement capacity from 18 MTPA to 22.6 MTPA, project fully completed by March 2028",
+     "market": null
+    },
+    "numbers_note": "About ₹600–650 crore had been spent by September 2026 (T1). The split of the 4.6 MTPA is inconsistent across documents. The T1 call gives Durg 1.6, Madhubani 1.5 and Mejia 1.5, yet management also says Prayagraj is under construction. The P1 presentation shows 1.5 MTPA in a new 'Central' zone from FY28. In the same call, management also describes a further 1 MTPA at Mejia arriving in FY29–30.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The 4.6 MTPA addition is about 20% of the post-expansion capacity of 22.6 MTPA, and 25.6% on top of today's 18 MTPA. If it is ramped up after March 2028, it could carry a 10–25% share of company volume and sales about three years out.",
+    "earnings_effect": "The documents do not quantify it. The CFO says net debt will peak before the Durg EBITDA arrives and then return to 'normative level'. Net debt to EBITDA has already risen from 1.12 to 2.31, and management caps it at 3.5x.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "After the completion of the Project, the Clinker capacity of the Company shall increase from 10 Million Tonnes Per Annum (MTPA) to 12.3 MTPA and Cement capacity from 18 MTPA to 22.6 MTPA."
+     },
+     {
+      "doc": "T1",
+      "quote": "4.6, the breakup is like this, 1.6 plus 1.5 plus 1.5."
+     },
+     {
+      "doc": "T1",
+      "quote": "So total we have already spent close to about INR600 crores-INR650 crores on the project."
+     }
+    ],
+    "watch": "Most of the ₹3,000 crore is still to be spent, with ₹1,500 crore of capex guided for FY27 and ₹2,000 crore for FY28, while profitability has fallen. The new eastern markets include Chhattisgarh, which management calls the lowest-priced zone in India."
+   },
+   {
+    "name": "Northeast (Assam) integrated cement plant",
+    "kind": "geography",
+    "what": "The company has won limestone blocks in Assam at government auctions and bought a 77.96% stake in NECEM Cements to build an integrated plant in the Northeast. This is a region where it does not operate today. The plant is planned at 1.5 MTPA and costs about ₹1,800 crore. Equipment ordering has begun. Management sees the Northeast as a future clinker source for North Bengal and Bihar.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The mine auctions and the NECEM deal were in March 2026. The earlier route through an AMDCL mining contract was cancelled, and ₹325 crore of mining rights were written off in consolidated accounts.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1800,
+     "target": "Commissioning targeted around March 2029; 1.5 million tonnes",
+     "market": null
+    },
+    "numbers_note": "The NECEM consideration is about ₹19 crore, plus ₹12.5 crore of past liabilities settled (T3). The two auctioned mines hold about 250 million tonnes of reserves (T3).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "1.5 MTPA is about 6% of the targeted 25.1 MTPA. Commissioning is around March 2029, so only a partial ramp-up would show within three years.",
+    "earnings_effect": "Not stated. Management declined to disclose the incentives approved for the plant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are targeting somewhere around March 29."
+     },
+     {
+      "doc": "T1",
+      "quote": "Around INR1,800 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have now four mines with us in Northeast."
+     }
+    ],
+    "watch": "Several risks are open: a PIL in the Guwahati High Court over the Assam land, mining approvals that are still pending, and ₹130 crore owed under the cancelled AMDCL contract, which is in litigation."
+   },
+   {
+    "name": "Non-cement building materials (RMC, AAC blocks, POP, putty, tile adhesive)",
+    "kind": "business_line",
+    "what": "The company sells ready-mix concrete, AAC blocks, plaster of Paris, putty and tile adhesives alongside cement. The business is growing and is now about a tenth of sales. Management guides to about ₹800 crore of revenue in FY27, against ₹613 crore in FY26. It is ramping up an Alwar plant for putty and some white cement.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "The documents give no start date. Revenue was ₹153 crore in the September 2025 quarter.",
+    "numbers": {
+     "revenue_cr": 183,
+     "revenue_period": "Quarter to September 2026",
+     "share_of_sales_pct": 11.3,
+     "growth_pct": 19.6,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We'll be closer to about INR 800 crores top-line in case of non-cement revenue by end of this year.",
+     "market": null
+    },
+    "numbers_note": "Share of sales is ₹183 crore ÷ ₹1,617 crore of quarterly sales. Growth is against ₹153 crore in the September 2025 quarter (T5). Of the ₹183 crore, RMC was ₹86 crore and AAC about ₹70 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 11% of quarterly sales. The ₹800 crore FY27 guidance is about 11% of the ₹7,012 crore trailing sales, and it implies roughly 30% growth on FY26's ₹613 crore.",
+    "earnings_effect": "It lowers the group margin. The blended EBITDA margin is 5%, against a 10% company operating margin. Management aims for a 'higher single' digit margin in about two years, and says this will not reach cement levels.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Non-cement revenue was INR183 crores in the last quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "Blended margin is 5%."
+     },
+     {
+      "doc": "T2",
+      "quote": "We'll be closer to about INR 800 crores top-line in case of non-cement revenue by end of this year."
+     }
+    ],
+    "watch": "The thin margin means this business adds sales but little profit. RMC growth has lagged the company's own plan."
+   },
+   {
+    "name": "Premium cement brands, Green+ and LC3 (Lime Calcined Clay Cement)",
+    "kind": "product",
+    "what": "The company relaunched a legacy brand as Green+ and has launched LC3, a lower-carbon cement. Both are used to raise the share of premium product and narrow the price gap with the market leader. Premium products were 27% of volume in the September 2026 quarter, up from 23% before the September 2025 quarter.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Green+ was described as newly launched in November 2025 (T5). LC3 was described as launched in May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think effort is to go to 30%, but I see 28 around, that is what the number which I look at.",
+     "market": null
+    },
+    "numbers_note": "The 27% premium share is a share of volume, not of revenue (P1). No figure is given for LC3 on its own.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Premium products are already 27% of volume, and management guides to 27–28% with an effort toward 30%. This is a mix shift within cement, not added sales.",
+    "earnings_effect": "Management presents it as a way to lift realisations and narrow a price gap that an analyst put at about ₹300 per tonne below the leader. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have already launched LC3, what we call in Lime Calcined Clay Cement"
+     },
+     {
+      "doc": "T1",
+      "quote": "We are taking some actions, and one of the major actions what we are taking is improving our premiumization, selling more of a premium product, and hence trying to kind of anchor our mother product price by pitching our premium product in the market."
+     }
+    ],
+    "watch": "The premium share is expected to plateau around 28%, and there is no evidence yet that the realisation gap is closing."
+   },
+   {
+    "name": "Surat grinding unit",
+    "kind": "capacity",
+    "what": "A 1.35 MTPA grinding unit in Surat was commissioned in September 2025. It added volume in Gujarat and Mumbai. The ramp-up pushed the mix toward non-trade sales and pulled down realisation in the December 2025 quarter.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "22 September 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "maybe 70% plus utilisation in FY27",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "1.35 MTPA is about 7.5% of the 18 MTPA base. It was already more than 60% utilised in May 2026.",
+    "earnings_effect": "It raised depreciation and interest; about ₹6 crore of the quarterly depreciation increase was attributed to Surat. The non-trade-heavy Gujarat mix diluted realisation in the December 2025 quarter.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In fact, we commissioned on around end of September 22nd September 2025. And we are utilizing capacity more than 60% already."
+     }
+    ],
+    "watch": "Gujarat sales are mostly non-trade, where prices swing sharply, as the December 2025 quarter showed."
+   },
+   {
+    "name": "Madhya Pradesh / Central India limestone",
+    "kind": "geography",
+    "what": "The company was named preferred bidder for the Chhipta limestone block and executed a mining lease transfer at Satna, Madhya Pradesh. The stated aim is to expand in the strategic markets of Madhya Pradesh and Central India. No plant, capacity or cost has been stated.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Satna lease covers 100.34 hectares.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no plant size, cost or timeline. The projected capacity to FY30 does not show an MP plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F011",
+      "quote": "to expand the Company’s footprints in Strategic Market of Madhya Pradesh (M.P) and Central India"
+     }
+    ],
+    "watch": "Only mining rights exist, and capex is already stretched, so a plant may be years away."
+   },
+   {
+    "name": "JK Lakshmi-branded TMT steel rods (brand pilot)",
+    "kind": "product",
+    "what": "The company is piloting the use of its brand on TMT steel rods made by others and sold through channels similar to its cement network. Management says it will neither manufacture nor distribute the rods. It describes the effort as nascent, and part of a strategy to move into adjacent building materials.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Mentioned in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management would not comment on the quantum because the pilot is at a very initial stage.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are not at all going into manufacturing. We are not at all going into distribution. We just wanted to just pilot it, if at all, we can leverage that brand strength, which we have in different markets."
+     }
+    ],
+    "watch": "It may stay a small brand-licensing experiment with no material revenue."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-12",
+    "kind": "acquisition",
+    "with": "NECEM Cements Ltd.",
+    "what": "Acquisition of a 77.96% equity stake",
+    "opens": "A corporate vehicle for the planned Northeast plant",
+    "value_cr": 19,
+    "doc": "F007",
+    "quote": "approved acquisition of 77.96% Equity Shareholding of NECEM Cements Ltd."
+   },
+   {
+    "date": "2026-03-12",
+    "kind": "licence",
+    "with": "Government of Assam",
+    "what": "Preferred bidder for the Juipahar New Umrangso Limestone Block (A and B), 405 hectares",
+    "opens": "Limestone for the Northeast integrated plant",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "declared as the ‘Preferred Bidder’ for the Mining Lease for Juipahar New Umrangso Limestone Block (A and B), Assam."
+   },
+   {
+    "date": "2026-03-13",
+    "kind": "licence",
+    "with": "Government of Assam",
+    "what": "Preferred bidder for the New Umrangso Limestone Block, 200 hectares",
+    "opens": "Limestone for the Northeast integrated plant",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "declared as the ‘Preferred Bidder’ for the Mining Lease for New Umrangso Limestone Block (200 ha), Assam."
+   },
+   {
+    "date": "2026-04-03",
+    "kind": "licence",
+    "with": "Government of Madhya Pradesh",
+    "what": "Preferred bidder for the Chhipta Limestone Block",
+    "opens": "A possible raw-material base in Central India",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "declared as the ‘Preferred Bidder’ for the Mining Lease for Chhipta Limestone Block, Madhya Pradesh."
+   },
+   {
+    "date": "2026-05-01",
+    "kind": "acquisition",
+    "with": "Government of Madhya Pradesh",
+    "what": "Mining lease transfer deed for 100.34 hectares at village Kakalpur, District Satna",
+    "opens": "A footprint in the Madhya Pradesh and Central India markets",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "to expand the Company’s footprints in Strategic Market of Madhya Pradesh (M.P) and Central India"
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "acquisition",
+    "with": "DynoSpark Private Limited and Elevate Solar Energy Private Limited",
+    "what": "A 26% equity stake in each SPV to buy solar power under the captive route",
+    "opens": "Cheaper captive solar power in place of grid power",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "investment of 26% in Equity Shares of Special Purpose Vehicles (SPVs) i.e. DynoSpark Private Limited and Elevate Solar Energy Private Limited for purchase of solar power under the applicable captive power route."
+   },
+   {
+    "date": "2026-08-05",
+    "kind": "acquisition",
+    "with": "STLC RE 1 Limited",
+    "what": "Equity investment of up to ₹20.50 crore in a group-captive solar SPV (42 MW, with a planned 28 MW battery storage system)",
+    "opens": "Solar power at about ₹5.85 per unit landed against ₹7.50 grid power, which management says pays back in under two years",
+    "value_cr": 20.5,
+    "doc": "F025",
+    "quote": "an investment upto ₹ 20.50 Crore in Equity Shares of STLC RE 1 Limited"
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Unnamed TMT manufacturers",
+    "what": "Pilot of JK Lakshmi-branded TMT rods",
+    "opens": "A test of using the cement brand in adjacent building materials",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "But I think we are piloting it because if you really look at distribution network of all those products like TMT and all, that has quite a synergy with cement channel network."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Fuel costs are surging because of geopolitical disruption to imported petcoke and coal, and domestic coal auction prices are also rising. The company's fuel cost went from ₹1.54 to ₹1.82 per 1,000 kcal and is guided to about ₹2.0 in Q3 and ₹2.15–2.2 in Q4.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Now, if you look at our fuel costs for Q2 was INR1.82 per 1,000 kcal, which has moved up from INR1.54."
+   },
+   {
+    "condition": "Cement prices have risen since late September 2026, and management expects further increases of about ₹10 in November and ₹10–15 in December.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "October also, we have seen that prices have gone up in trade and non-trade both."
+   },
+   {
+    "condition": "Seasonally strong second-half demand is beginning after the monsoon and festive months.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Typically, I think we are entering into a good demand month."
+   },
+   {
+    "condition": "Large industry capacity additions, especially in limestone-rich Rajasthan and Chhattisgarh, are increasing competition.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think, see, intensity of competition is going to be there."
+   },
+   {
+    "condition": "Packaging costs are rising because polymer granule prices have gone up.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "packaging cost also the recent trend is now the, you know, granule prices have gone up"
+   }
+  ],
+  "summary": "What is genuinely new at JK Lakshmi Cement is geographic expansion. A ₹3,000 crore eastern and central expansion is underway: a Durg clinker line plus grinding units in Bihar, UP and West Bengal. It lifts cement capacity from 18 to 22.6 MTPA by March 2028, about a 25% increase, which could carry 10–25% of sales about three years out. A ₹1,800 crore, 1.5 MTPA Northeast plant is planned for around March 2029, backed by newly auctioned Assam limestone mines and the NECEM acquisition. The non-cement building-materials arm is already about 11% of sales at ₹183 crore a quarter and is guided to about ₹800 crore in FY27, but it earns only a 5% margin. Smaller new items are Madhya Pradesh mining leases, a branded TMT pilot, and premium brands Green+ and LC3, which are now 27% of volume. None of the new capacity earns anything yet. Profitability has fallen: EBITDA was ₹517 per tonne in the September 2026 quarter and fuel costs are rising. Net debt to EBITDA has climbed from 1.12 to 2.31 as capex rises to ₹1,500 crore in FY27 and ₹2,000 crore in FY28. In the latest call, management cut its FY30 capacity target from 30 to about 25 MTPA to protect the balance sheet, which is a change from the earlier calls. The returns on these projects, the Assam land litigation and the ₹130 crore AMDCL receivable all remain unproven.",
+  "nothing_new_because": null
+ }
+}

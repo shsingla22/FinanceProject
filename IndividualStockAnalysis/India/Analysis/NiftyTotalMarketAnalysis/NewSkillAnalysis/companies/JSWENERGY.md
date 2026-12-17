@@ -223,17 +223,17 @@ From the documents:
 - *call of 2 Nov 2026* — “API4 benchmark coal prices averaged close to US$115 per tonne in Q2 FY27, up around 28% year-on-year from US$90 per tonne.”
 - *call of 2 Nov 2026* — “In Q2, our curtailed units stood at ~225 MUs with a Revenue impact of Rupees 59 Crores.”
 
-**Across the industry** (Power Generation): of the 5 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Power Generation): of the 19 other companies read, 89% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 17 Nov 2025 | CFO: effective | Chandrasekaran Prabhakaran takes over from Pritesh Vinay (group company); Director (Finance) and Key Managerial Person; successor appointed as Chief Financial Officer and a Key Managerial Personnel. resignation | 25 |
+| 17 Nov 2025 | CFO: effective | Chandrasekaran Prabhakaran takes over from Pritesh Vinay (group company); Director (Finance) and Key Managerial Person (outgoing); Chief Financial Officer and a Key Managerial Personnel (incoming). resignation | 25 |
 
-From the filings: “Consequent to the vacancy created on account of Mr. Pritesh Vinay’s resignation as Director (Finance) and Key Managerial Person of the Company, Mr. Chandrasekaran Prabhakaran has been appointed as the Chief Financial Officer and a Key Managerial Personnel of the Company with effect from 1st January, 2026.”
+From the filings: “Consequent to the vacancy created on account of Mr. Pritesh Vinay's resignation as Director (Finance) and Key Managerial Person of the Company, Mr. Chandrasekaran Prabhakaran has been appointed as the Chief Financial Officer and a Key Managerial Personnel of the Company with effect from 1st January, 2026.”
 
 ## A newer company
 

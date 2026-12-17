@@ -1,0 +1,1078 @@
+{
+ "symbol": "ENDURANCE",
+ "stamp": "21ada99024b22034557a88079412808f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:53:17",
+ "usage": {
+  "input": 128693,
+  "output": 20256,
+  "seconds": 157
+ },
+ "cost_usd": 0.9198919999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 16795.0,
+   "sales_prev_ttm_cr": 12724.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4786.0,
+   "sales_growth_latest_quarter": 0.33575216299190624,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 241
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857291",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752484",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635848",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540320",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106451061",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842779",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742242",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Endurance Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440205",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Highlights of the unaudited financial results, both standalone and consolidated, for the quarter and half year ended 30th September, 2025\".",
+    "doc_id": "106440233",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional Investors has been Scheduled on 24th November, 2025 at 03:30 p.m.",
+    "doc_id": "106448781",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional Investors has been Scheduled on 25th November, 2025 at 10:00 a.m. in Chennai.",
+    "doc_id": "106448782",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional Investors has been Scheduled on 27th November, 2025 at 02:00 p.m. in Pune.",
+    "doc_id": "106448783",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional Investors has been Scheduled on 8th December, 2025 at 4 p.m.",
+    "doc_id": "106460266",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional Investors has been Scheduled on 9th December, 2025 at 2 p.m. in Mumbai",
+    "doc_id": "106460267",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional Investors has been Scheduled on 9th December, 2025 at 4.30 p.m. in Mumbai.",
+    "doc_id": "106460268",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Avendus Capital has been re-scheduled (from 8th December, 2025) on 11th December, 2025 at 10 a.m in Chennai.",
+    "doc_id": "106465315",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — Endurance Technologies Limited informs you that a meeting with Institutional investors has been scheduled on 12th December, 2025 at 11.30 a.m.",
+    "doc_id": "106465316",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — Endurance Technologies Limited informs you that multiple group / one-on-one meetings have been scheduled on 17th December, 2025 from 10.00 a.m. to 5.00 p.m. in Mumbai.",
+    "doc_id": "106466721",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Cyber security incident'.",
+    "doc_id": "106475555",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106481276",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — an Order dated 29th December, 2025 passed by Deputy Commissioner, Rudrapur I, Uttarakhand.",
+    "doc_id": "106482322",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015.'",
+    "doc_id": "106485099",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — 'Industrial Promotion Subsidy Eligibility Certificate received under Package Scheme of Incentives - 2019'.",
+    "doc_id": "106496394",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106529708",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Endurance Technologies Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532627",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Highlights of the unaudited financial results, both standalone and consolidated, forthe quarter and nine months ended 31st December, 2025\".",
+    "doc_id": "106532667",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information.'",
+    "doc_id": "106532690",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'Endurance Technologies Limited informs you that a meeting with Institutional Investors has been scheduled on 20th February, 2026 from 12.00 noon. to 2.00 p.m.'.",
+    "doc_id": "106538261",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Updates — multiple group andone-on-one meetings scheduled on 10th March, 2026 from 9.00 a.m. to 7.00 p.m. in Mumbai.",
+    "doc_id": "106550640",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Updates — ''.",
+    "doc_id": "106562590",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Updates — one-on-one meeting scheduled on 25th March, 2026 from 3.00 p.m. to 4.00 p.m. in Pune.",
+    "doc_id": "106564318",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — update on Order dated 29th December, 2025 passed by Deputy Commissioner, Rudrapur I, Uttarakhand.",
+    "doc_id": "106574695",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Resignation — Resignation of Mr. Prabhas Chandra Dash Head Aftermarket (Senior Management Personnel) of the company w.e.f. April 01, 2026.",
+    "doc_id": "106577997",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106591912",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Appointment — Appointment of as Other of the company w.e.f. April 16, 2026.",
+    "doc_id": "106591918",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Endurance Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623333",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106623378",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Highlights of the audited financial results, both standalone and consolidated, for the quarter and financial year ended 31st March, 2026\".",
+    "doc_id": "106623462",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — update on Order dated 17th February, 2025 passed by Deputy Commissioner (CT), LTU-DC 1, Tamil Nadu.",
+    "doc_id": "106624469",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "General Updates — update on GST demand order",
+    "doc_id": "106625484",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106658977",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production at the plant in Mindewadi, Pune effective today i.e. 17th June, 2026.",
+    "doc_id": "106665993",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Capacity addition — capacity addition for manufacturing Lithium-Ion Battery packs at the Company's existing facility at Mindewadi, Pune.",
+    "doc_id": "106667101",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Appointment — change in management of the Company with the elevation of Ms. Preety Raj, Chief Human Resources Officer to President Cadre (Senior Management Personnel).",
+    "doc_id": "106671411",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Sale or disposal — Sale of a wholly-owned step-down subsidiary of the Company in Italy",
+    "doc_id": "106672213",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Acquisition — update on acquisition of additional stake in Stoeferle GmbH and Stoeferle Automotive GmbH by Endurance Overseas SpA, Italy ( EOSpA ), a wholly-owned subsidiary of the Company.",
+    "doc_id": "106683740",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Sale or disposal — update on Sale of a wholly-owned step-down subsidiary of the Company in Italy",
+    "doc_id": "106722191",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Endurance Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741751",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Press release - financial results for the quarter ended 30th June, 2026\".",
+    "doc_id": "106742188",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106778164",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106793466",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106793642",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Acquisition — acquisition of remaining 32% stake in Stoeferle GmbH and Stoeferle Automotive GmbH by Endurance Overseas SpA, Italy, a wholly-owned subsidiary of the Company.",
+    "doc_id": "106800414",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106808879",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Cessation — Endurance Technologies Limited has informed the Exchange that, as part of the Company's succession planning process, Mr. Sunil Lalai shall step down from the position of Compliance Officer of the Company with effect from the close of business hours on 15th November, 2026, while continuing in his role as Company Secretary and Head Legal of the Company.",
+    "doc_id": "106842702",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Appointment — Appointment of Mr Mandar Velankar as the Compliance Officer of the company w.e.f. November 16, 2026.",
+    "doc_id": "106842703",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Endurance Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842730",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"'Highlights of the unaudited financial results, both standalone and consolidated, for the quarter and half year ended 30th September, 2026.'\".",
+    "doc_id": "106842756",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106842865",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — Reporting of violation to the Company s Code of Conduct for Prevention of Insider Trading under the SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106872059",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106874489",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106880688",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106884010",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106886645",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Endurance Technologies makes aluminium die-castings, suspension (front forks, shock absorbers, inverted forks), disc brakes and ABS, alloy wheels and transmission parts. Its customers are mainly Indian two- and three-wheeler makers, and through its Italian and German subsidiaries it supplies European car makers such as Stellantis, Volkswagen and Mercedes. In H1 FY27 consolidated income was 75% Indian standalone, 24% Europe and 1% Maxwell (electronics). By product it was die casting 46%, suspension 25%, disc brakes 11%, alloy wheels 9%, aftermarket 4% and transmission 3%. By vehicle it was motorcycles 52%, four-wheelers 26%, scooters 12% and three-wheelers 8%. Bajaj Auto accounts for about 35% of group income.",
+  "new": [
+   {
+    "name": "Lithium-ion battery packs (2W now, 4W nominated)",
+    "kind": "business_line",
+    "what": "Endurance has moved forward from battery management systems into assembling complete EV battery packs at a new plant at Mindewadi, Pune. Commercial production began in June 2026 on a roughly ₹300 crore-per-annum order from a leading two-wheeler OEM, with full ramp-up expected in Q3 FY27. Two passenger-vehicle makers have since nominated it for four-wheeler packs, with SOP in Q1 and Q2 FY28. The company also supplies the castings and BMS that go into these packs.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production commenced 17 June 2026; order won in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 300,
+     "capex_cr": 62,
+     "target": "Order 'could go to ₹350- ₹360 crores per annum' and 'will go up to ₹600 crores per annum by next financial year based on the outlook of the customer' (May 2026 call)",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹62 crore is for the 4W battery pack expansion (Aug 2026 call). The plant's initial capacity is about 26,000 packs per month, expandable to about 35,000. No values have been given for the 4W nominations.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The 2W order alone is guided to rise to ₹600 crore a year. That is about 3.6% of trailing sales of ₹16,795 crore, before any 4W pack revenue.",
+    "earnings_effect": "Management calls it a high-value, very good ROCE business with 'decent' margins. Pricing was set on entry and margins are expected to improve. In-house BMS and castings add incremental margin. The target is to reach the company's average margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have commenced SOP of battery packs for EVs for a leading 2W OEM with full ramp-up expected in Q3 of this financial year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also, we have received letters of nomination from two passenger vehicle OEMs for 4W battery packs with SOP scheduled for Q1 and Q2 of the next financial year, respectively."
+     },
+     {
+      "doc": "T3",
+      "quote": "And of course, this order will go up to ₹600 crores per annum by next financial year based on the outlook of the customer."
+     }
+    ],
+    "watch": "Revenue rests on one 2W customer, pack-assembly margins have not been disclosed, and the 4W nominations are not yet firm orders with stated values."
+   },
+   {
+    "name": "Four-wheeler proprietary products: suspension, brakes, driveshafts",
+    "kind": "product",
+    "what": "Until now, Endurance's four-wheeler revenue has been almost entirely castings. It is now entering proprietary four-wheeler systems: driveshafts (Tata Motors SOP expected in Q3 FY27, and 3W driveshafts already supplied to Bajaj, Mahindra and TVS), foundation brakes (from H1 FY28), and passive suspension using a Korean partner's technology, where it is in advanced engagement with two Indian and one overseas customer.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "4W driveshaft and drum brake orders were won in FY25-FY26; first 4W SOPs are in FY27-FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Cumulative SOP to rise 'from ₹ 100 crores in FY 28 to ₹ 800 crores in FY 31'; MD sees proprietary 4W (including 4W battery packs) 'crossing ₹ 1,500 crores' by FY31; driveshaft revenue (incl. 3W) to cross ₹100 crore in FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹1,500 crore FY31 figure includes 4W battery packs and was described as possibly 'slightly less' or 'more'.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The ₹800 crore FY31 target for 4W suspension, brakes and driveshafts is about 4.8% of trailing sales of ₹16,795 crore. About three years out (FY30), the figure would be lower on the stated ramp.",
+    "earnings_effect": "Not stated for these products specifically. Management says new business is taken mainly where margins are better.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect cumulative SOP for 4W suspension, brakes and drive shaft to increase from ₹ 100 crores in FY 28 to ₹ 800 crores in FY 31."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the 4W suspension business, there has been advanced engagement with two Indian and one overseas customer."
+     },
+     {
+      "doc": "T1",
+      "quote": "Supplies had already begun for the 3W driveshaft programs of Bajaj, Mahindra and TVS and we expect our driveshaft revenue to cross ₹ 100 crores in FY 27."
+     }
+    ],
+    "watch": "Timelines have repeatedly slipped. The Tata driveshaft SOP moved from March 2026 to June 2026 and then to Q3 FY27, and Tata drum brakes moved from Q1 FY27 to H1 FY28."
+   },
+   {
+    "name": "Non-automotive: solar dampers and actuators, railways, industrial",
+    "kind": "business_line",
+    "what": "Endurance has applied its suspension know-how to dampers and actuators for solar trackers, supplying a Spanish client and a US client from a new facility at Sanand, Gujarat. Damper SOP at Sanand took place in Q2 FY27, and actuator SOP is expected in Q4 FY27. It has also received approval to supply suspension parts for railways. Management says this displaces Chinese-sourced material.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First export containers of solar dampers in Q2 FY26; Sanand SOP in Q2 FY27",
+    "numbers": {
+     "revenue_cr": 24,
+     "revenue_period": "Exports of solar dampers till Q3 FY26 (9 months)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 345,
+     "capex_cr": null,
+     "target": "Non-auto (solar, railways, industrial) cumulative SOP 'of ₹ 250 crores in FY 28, which should be scaled up to ₹ 650 crores by FY 31'",
+     "market": null
+    },
+    "numbers_note": "The ₹345 crore is total business won (₹118 crore dampers, ₹227 crore actuators). The May 2026 call cited actuators at ₹240 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹650 crore by FY31 is about 3.9% of trailing sales of ₹16,795 crore, and ₹250 crore in FY28 is about 1.5%.",
+    "earnings_effect": "The CFO says the solar business has very high asset turnover, above eight, because it is mostly assembly lines. Margins have not been quantified, though the MD earlier called solar dampers a much higher-margin business.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We expect cumulative SOP of ₹ 250 crores in FY 28, which should be scaled up to ₹ 650 crores by FY 31."
+     },
+     {
+      "doc": "T2",
+      "quote": "The total business won is ₹ 118 crores for the solar dampers and ₹ 227 crores for solar actuators, totalling ₹ 345 crores of business."
+     },
+     {
+      "doc": "T1",
+      "quote": "The solar business would have a very high asset turnover in excess of eight."
+     }
+    ],
+    "watch": "Revenue depends on two solar customers, and actuators have not yet started production."
+   },
+   {
+    "name": "Further diversification: aviation, defence, data centres, robotics, power back-up",
+    "kind": "business_line",
+    "what": "Under its 'ETL 2.0' strategy, the company lists data centres, robots/AMRs, power back-up, aviation and defence as non-auto growth vectors for its die-casting, suspension and electronics capabilities. It has customer engagement in power back-up and robotics, and indirect supply to aviation and defence has just begun. It is evaluating both organic development and acquisitions for aviation die-castings.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Presented in the Q2 FY27 presentation and call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management explicitly declined to give a number for the non-automotive contribution.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figures are given for these areas.",
+    "earnings_effect": "Not stated. Entry criteria are stated as return on investment, margins and target market size.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Other than aviation and defence, where we have not started direct supply, but indirect supply has just started."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, you talk about say non-automotive application, in say power backup, in robotics, we already have customer engagement."
+     }
+    ],
+    "watch": "These are early-stage engagements with no stated orders, and the aviation/defence parts would be build-to-print machining with no proprietary content."
+   },
+   {
+    "name": "AURIC Shendra plant: 4W castings for global EV/ICE OEMs and exports",
+    "kind": "capacity",
+    "what": "A new greenfield plant began commercial production on 25 September 2026. It makes high- and low-pressure die-castings with critical machining and powder coating for four-wheeler OEMs in India, the UK and the US, including a large US EV OEM (automotive and non-auto applications), Jaguar Land Rover, Valeo and Yazaki. It opens export customers that Endurance's earlier four-wheeler casting business did not serve.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 513,
+     "capex_cr": null,
+     "target": "Peak of almost ₹513 crore per annum in early FY29; plan to 'cross ₹200 crores this year' (May 2026 call)",
+     "market": null
+    },
+    "numbers_note": "₹513 crore is the expected peak per-annum value of orders won. Of this, the US EV OEM accounts for ₹223 crore per annum. Capacity is 900 MT per month, expandable to 1,100 MT. Commercial production started in late September, so the ₹200 crore FY27 aim looks stretched against that start date.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹513 crore of peak orders is about 3.1% of trailing sales of ₹16,795 crore.",
+    "earnings_effect": "Management calls it a profitable business. However, the four new greenfield plants dragged PBT margin by about 0.5% in Q2 FY27, and they are expected to contribute positively from FY28.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our AURIC Shendra plant started SOP on 25th of September this year and will serve fourwheeler OEMs in India, the UK, and the US."
+     },
+     {
+      "doc": "T2",
+      "quote": "In Shendra we have won an order of almost ₹ 513 crores per annum, but that will reach peak in early FY 29 because these are long lead programmes and we have to be certified for these orders much earlier, when it comes to these foreign OEM players."
+     },
+     {
+      "doc": "F044",
+      "quote": "The plant has an initial installed capacity to manufacture 900 MT castings parts per month, expandable up to 1,100 MT per month."
+     }
+    ],
+    "watch": "SOP slipped from January 2026 to September 2026 because of customer delays, and the ramp-up to peak depends on long-lead foreign OEM programmes."
+   },
+   {
+    "name": "Maxwell embedded electronics (BMS, DC-DC converters, TPMS, high-voltage BMS)",
+    "kind": "product",
+    "what": "Maxwell, a wholly owned subsidiary, supplies battery management systems for scooters, 3Ws, tractors and e-bikes, and has added motor control units and a first DC-DC converter. It is developing high-voltage BMS for 4Ws and e-buses, plus TPMS and V2X. Revenue is growing fast, and the subsidiary turned PAT-positive in FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired earlier; record turnover in FY26 and PAT-positive from Q1 FY27",
+    "numbers": {
+     "revenue_cr": 141,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 1,
+     "growth_pct": 95,
+     "order_book_cr": 256,
+     "order_value_cr": 53,
+     "capex_cr": null,
+     "target": "Double-digit margin: 'we hope to do it in the next financial year. That's our target.'",
+     "market": null
+    },
+    "numbers_note": "Growth of 95% is for Q2 FY27 year on year (₹85 crore). The order book is cumulative peak per-annum orders. ₹53 crore of orders were won in H1 FY27. Leads of ₹400 crore+ are being pursued.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Q2 FY27 revenue of ₹85 crore annualises to about ₹340 crore, about 2% of trailing sales of ₹16,795 crore. Cumulative orders are ₹256 crore per annum, with ₹400 crore+ of leads.",
+    "earnings_effect": "Maxwell reported a Q2 FY27 EBITDA margin of 6.9% and PAT of ₹3 crore. Management targets double-digit margins next year and calls it a profitable growth opportunity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In H1 of this financial year, our wholly owned subsidiary Maxwell achieved a turnover of ₹ 141 crores as against ₹ 161 crores in the full year of FY 26."
+     },
+     {
+      "doc": "P1",
+      "quote": "Cumulative orders at peak Rs 256 Cr per annum."
+     }
+    ],
+    "watch": "Margins are still thin, and the business was hit by a Hero Electric inventory provision in FY26."
+   },
+   {
+    "name": "Dual-channel ABS and ABS capacity expansion",
+    "kind": "product",
+    "what": "Endurance has made single-channel ABS for about four years and started supplying dual-channel ABS to Bajaj Auto in October 2026. A second Royal Enfield programme is due in Q4 FY27. It is insourcing the ABS ECU on new SMT lines and adding ride modes and traction control. Capacity will reach 1.54 million units a year by Q4 FY27, 70% of it already booked.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Dual-channel ABS supplies from October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 ABS volume growth of '100% to 150% compared to last year' from about 280,000 units in FY26 (May 2026 call)",
+     "market": "Draft government guideline to mandate ABS for 2Ws above 50cc and EVs above 4 kW; final rules not yet issued"
+    },
+    "numbers_note": "No rupee values are given. Planned capacity addition was cut from 12 lakh to 9 lakh units because machinery was shifted to brake assemblies (Aug 2026 call).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only unit volumes (about 280,000 in FY26, 1.54 million capacity by Q4 FY27) are given, with no prices or revenue.",
+    "earnings_effect": "Management says new features and in-house ECUs will help 'sales value and margin accretion in our ABS business'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "By Q4 FY 27, for ABS, we will have a capacity of 1.54 million single and dual channel ABSs per annum, of which 70% is already booked by Bajaj Auto and Royal Enfield."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the dual channel ABS supplies to Bajaj Auto has started in October this year."
+     }
+    ],
+    "watch": "The larger opportunity depends on the ABS mandate becoming final, which had been expected since late 2025 and is still not issued."
+   },
+   {
+    "name": "Aluminium forgings sold to outside OEMs",
+    "kind": "product",
+    "what": "Aluminium forging began as backward integration for inverted-fork axle clamps, with a technical collaboration with FGM Italy. It now sells to Royal Enfield, Jaguar Land Rover and a German OEM. A fifth press and a new forging plant are due in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "External orders won in FY25-FY26; supplies to Royal Enfield and JLR in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 44,
+     "capex_cr": null,
+     "target": "OEM orders plus captive needs 'expected to yield an annual business of around ₹ 140 crores'",
+     "market": null
+    },
+    "numbers_note": "The ₹140 crore figure includes captive internal consumption.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Even the ₹140 crore including captive use is under 1% of trailing sales of ₹16,795 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "These OEM orders coupled with our captive requirements is expected to yield an annual business of around ₹ 140 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "To meet this demand, we are adding a fifth aluminum forging press with SOP expected in Q4 of FY 27."
+     }
+    ],
+    "watch": "The new plant has slipped from Q1/Q2 FY27 to Q4 FY27, and external orders are small."
+   },
+   {
+    "name": "AURIC Bidkin 2W alloy wheel plant",
+    "kind": "capacity",
+    "what": "A second alloy wheel plant opened in October 2025 for Bajaj, with Ather, Royal Enfield and Suzuki following, bringing total capacity to 4.8 million wheel sets a year. Alloy wheels rose from 7% to 9% of consolidated income between H1 FY26 and H1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "SOP October 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak sales of 'around ₹600 crores per annum' by end of Q3 or start of Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "The 9% share is for the whole alloy wheel business in H1 FY27, not just Bidkin. Bidkin was at 60% utilisation in August 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹600 crore a year at peak is about 3.6% of trailing sales of ₹16,795 crore.",
+    "earnings_effect": "Part of the greenfield plants dragging PBT margin by about 0.5% in Q2 FY27, expected to turn positive in FY28. A ₹5.2 crore new-plant impact was noted in FY26.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And when I say sales, I think is around ₹600 crores per annum is what we are looking at, because there are many platforms of Suzuki, and Ather, which will be coming till then."
+     }
+    ],
+    "watch": "This is capacity in an existing product, and the ramp-up depends on new customer platforms arriving on time."
+   },
+   {
+    "name": "European consolidation: Fondalpress acquisition and full ownership of Stöferle",
+    "kind": "acquisition",
+    "what": "In Q2 FY27 the European arm bought out the remaining 32% of Stöferle (machining) for €18 million, ahead of the planned 2030 schedule. It also acquired Fondalpress, an Italian aluminium die-caster near its plant, for €12.34 million, with a net outlay just under €1 million after the company's cash and stock. The plan is to insource Stöferle's bought-in castings, make Stellantis transmission housings and enter the truck segment.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stöferle 60% in April 2025; balance 32% on 29 September 2026; Fondalpress on 6 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Synergies to be realised 'in the coming months'; full Stöferle integration benefit from September 2027 (Aug 2026 call)",
+     "market": null
+    },
+    "numbers_note": "Values are in euros and have not been converted. Fondalpress had a 'track record of generating over € 60 million' in revenue and €80 million turnover in 2017; its current revenue is not stated. The Stöferle buy-out produced a ₹36 crore accounting gain in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No current revenue is given for Fondalpress or the truck business, and synergies have not been quantified.",
+    "earnings_effect": "Insourcing is expected to give 'economy of scale in our contribution margin and also EBITDA'. Not otherwise quantified.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "While €12.3 million was the acquisition price, the company had €10.2 million of cash, and also € 2.5 million of stock alongwith 16,000 square meters of building."
+     },
+     {
+      "doc": "T1",
+      "quote": "But to be honest, the strategy is to also use this production capacity and try to enter in the truck sector, because we believe that in the future, the stability and the profitability in this sector could be an opportunity to reinforce our position in Europe."
+     }
+    ],
+    "watch": "Fondalpress was sold 'for almost nothing', which hints at weak recent trading, and truck-sector business is still only an aim."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-14",
+    "what": "Q1 FY27 orders from HMSI, mostly a suspension facelift with better margins (₹532 crore from HMSI across H1 FY27)",
+    "customer": "Honda Motorcycle & Scooter India",
+    "value_cr": 336,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "In Q1 FY 27, out of this ₹ 391.6 crores business won, ₹ 336 crores of business was from HMSI and of this, ₹ 219.6 crores was for HMSI suspension facelift business which had better margins."
+   },
+   {
+    "date": "2026-02-13",
+    "what": "Solar dampers and actuators for a Spanish and a US client",
+    "customer": "Spanish and US solar clients",
+    "value_cr": 345,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "The total business won is ₹ 118 crores for the solar dampers and ₹ 227 crores for solar actuators, totalling ₹ 345 crores of business."
+   },
+   {
+    "date": null,
+    "what": "2W EV battery pack order, peak per annum",
+    "customer": "Leading 2W OEM (Hero MotoCorp per Aug 2026 call)",
+    "value_cr": 300,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "This is an order which is approximately, as I've said ₹300 crores but I think could go to ₹350- ₹360 crores per annum."
+   },
+   {
+    "date": "2026-08-14",
+    "what": "TVS brakes business added, taking TVS brakes to ₹250+ crore per annum",
+    "customer": "TVS Motor",
+    "value_cr": 35,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "Also, in Q1 FY 27, ₹ 35 crores of TVS brakes business was added, taking our total TVS brakes business to ₹ 250 plus crores per annum."
+   },
+   {
+    "date": "2026-08-14",
+    "what": "4W castings for Hyundai and Kia new parts, peaking in FY28",
+    "customer": "Hyundai and Kia",
+    "value_cr": 80,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We have won orders from Hyundai and Kia for new parts with SOP already started in this month. The business value is ₹ 80 crores per annum and will reach peak sales in FY 28."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Two Europe orders for specialised components for an upcoming hybrid LCV, €14 million, SOP 2029",
+    "customer": "Mercedes",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Q2, marquee order wins include two orders from Mercedes of € 14 million for specialized components for their upcoming hybrid LCV with SOP in 2029."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Europe Q1 FY27 orders: €10 million Mercedes hybrid car (100% share after a competitor's bankruptcy) and €4 million Stellantis",
+    "customer": "Mercedes; Stellantis",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "Like the €10 million order for Mercedes hybrid car won in Q1 FY 27 with SOP in 2027 and the €4 million order from Stellantis won in Q1 for their car and LCVs, with SOP also in 2027."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "4W battery pack nominations from two passenger-vehicle makers",
+    "customer": "Two unnamed PV OEMs",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Also, we have received letters of nomination from two passenger vehicle OEMs for 4W battery packs with SOP scheduled for Q1 and Q2 of the next financial year, respectively."
+   }
+  ],
+  "order_book": {
+   "value_cr": 3798,
+   "as_of": "H1 FY27 (30 September 2026)",
+   "doc": "T1",
+   "quote": "From ₹ 6,372 crores of order win, ₹ 3,798 crores of business is still to be realized."
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-29",
+    "kind": "acquisition",
+    "with": "Stöferle GmbH and Stöferle Automotive GmbH (remaining 32%)",
+    "what": "Accelerated buy-out of the balance stake for €18 million upfront, taking ownership to 100%",
+    "opens": "Full control of the German machining business so that its bought-in raw castings can be insourced",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "acquire the balance 32% equity stake in Stöferle Automotive GmbH and Stöferle GmbH, Germany (collectively, the “Stöferle entities”) [“Amendment Agreement”] for a negotiated upfront cash consideration of € 18 million (Euro Eighteen million only)."
+   },
+   {
+    "date": "2026-10-06",
+    "kind": "acquisition",
+    "with": "Fondalpress SpA, Italy (via Anna Milena SpA)",
+    "what": "100% acquisition of an Italian aluminium die-casting and machining company for €12.34 million",
+    "opens": "Extra European casting capacity (16 die-casting machines), insourcing for Stöferle, Stellantis transmission housings and entry into trucks",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "The acquisition is for an agreed price consideration of Euro 12.34 million for 100% stake in Anna Milena and Fondalpress (collectively “Target companies”)."
+   },
+   {
+    "date": "2026-06-29",
+    "kind": "acquisition",
+    "with": "Stöferle entities (additional 8%)",
+    "what": "Additional 8% stake taking holding from 60% to 68% under the 2024 SPA",
+    "opens": "Step towards full ownership",
+    "value_cr": null,
+    "doc": "F039",
+    "quote": "Consequent to the aforesaid acquisition, EOSpA’s shareholding in Target Companies has increased from 60% to 68%."
+   },
+   {
+    "date": "2026-02-13",
+    "kind": "technology_tie_up",
+    "with": "Unnamed Korean partner",
+    "what": "Technology collaboration for four-wheeler suspension",
+    "opens": "Entry into passive 4W suspension for Indian and overseas car makers",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We collaborated with a Korean partner for the technology to cater to our 4W customers in India."
+   },
+   {
+    "date": "2025-11-13",
+    "kind": "technology_tie_up",
+    "with": "FGM Italy",
+    "what": "Technical collaboration in aluminium forging",
+    "opens": "Aluminium forgings for captive inverted forks and external OEMs such as JLR, Royal Enfield and a German OEM",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "As you are aware, our aluminum forging business, which has a technical collaboration with FGM Italy, started as a backward integration for supplying aluminum forged axle clamps for our Inverted Front Forks."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Strong Indian vehicle demand after the September 2025 GST cut, with scooters growing fastest",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In Q2 FY 27, in the Indian automotive sector, as per SIAM, 2W sales grew by 18% year-on-year, with motorcycles at 13% growth and scooters at 30% growth."
+   },
+   {
+    "condition": "Sharp rises in aluminium, steel, fuel and consumable costs linked to the West Asia conflict, passed on to OEMs with a lag. The Q2 call says the worst is largely behind, with price increases from 1 October.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "This has led to huge increase in commodity prices like aluminium, steel, copper, rubber, and oils and fuels including diesel, PNG, and LPG gases, as well as consumables such as cutting tools."
+   },
+   {
+    "condition": "Draft rule to extend mandatory ABS to smaller two-wheelers, still awaiting final notification",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "As you are aware, the government had issued a draft guideline in June 2025, mandating ABS for greater than 50 cc two-wheelers and all EVs greater than 4 kW motor power."
+   },
+   {
+    "condition": "European car market growth is driven almost entirely by Chinese OEM imports, while energy costs in Europe are much higher",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And so it means that more than 90% of the increase compared to the previous year has been done by the Chinese OEM."
+   },
+   {
+    "condition": "EU caps on Chinese hybrid imports and a planned local-content rule for EV components",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And in the new law, the rules are that at least 70% of the value of nonbattery components in electric vehicles must originate in Europe."
+   }
+  ],
+  "summary": "Endurance is a large 2W component maker, with trailing sales of about ₹16,795 crore, branching into several genuinely new areas. These are EV battery packs (production since June 2026 on a ₹300 crore order guided to ₹600 crore a year, plus two 4W nominations), proprietary four-wheeler systems (driveshafts, brakes, suspension, targeted at ₹800 crore by FY31), and non-auto products, led by solar dampers and actuators with ₹345 crore of orders and a ₹650 crore FY31 target. It is also scaling adjacent businesses: Maxwell electronics (₹141 crore in H1 FY27, up 95% in Q2), the new Shendra 4W casting plant for US and UK OEMs (₹513 crore of peak orders), dual-channel ABS and aluminium forgings, and it has bought Fondalpress and the rest of Stöferle in Europe. Each new line is individually only about 2–5% of current sales on the company's own targets. Together they could plausibly reach the low-to-mid teens of sales by around FY31, but none is large enough on its own to transform the group within three years. Management says the solar, EV and 4W business is margin-accretive, but today the four greenfield plants cost about 0.5% of PBT margin. Standalone EBITDA margin has fallen to 10.5% on commodity costs, with recovery expected from Q3 FY27. Still unproven: battery-pack margins, the repeated slippage in 4W proprietary SOP dates, dependence on a few customers in solar and packs, the unconfirmed ABS mandate, and the aviation, defence and robotics plans, which have no stated orders.",
+  "nothing_new_because": null
+ }
+}

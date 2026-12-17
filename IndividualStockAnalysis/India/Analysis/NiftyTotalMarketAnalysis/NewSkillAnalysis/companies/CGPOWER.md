@@ -165,11 +165,11 @@ From the documents:
 - *filing of 24 Nov 2025* — “This requirement, introduced by the Centre of Excellence (COE) and RDSO, aims to ensure consistent braking performance across vendors.”
 - *filing of 7 Nov 2026* — “We wish to further inform you that the said manufacturing unit contributes approx. 2.5% of the company's annual consolidated revenue.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

@@ -1,0 +1,821 @@
+{
+ "symbol": "CEATLTD",
+ "stamp": "d30500a524e1805eacad8a082ebf9305",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:48:42",
+ "usage": {
+  "input": 37453,
+  "output": 7014,
+  "seconds": 58
+ },
+ "cost_usd": 0.290092,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17456.0,
+   "sales_prev_ttm_cr": 14023.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4762.0,
+   "sales_growth_latest_quarter": 0.26212562947256823,
+   "opm_pct": 10.0,
+   "industry": "Tyres & Rubber Products",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 498
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106821927",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106703937",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608413",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106505309",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-14",
+    "title": "Investor presentation",
+    "doc_id": "106817740",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-16",
+    "title": "Investor presentation",
+    "doc_id": "106700644",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Board meeting held on December 05, 2025.",
+    "doc_id": "106461884",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 05, 2025.",
+    "doc_id": "106461894",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Monthly Report on Special Window for Re-lodgement of Shares'.",
+    "doc_id": "106463283",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106466401",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106470234",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106471199",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475352",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 30, 2025.",
+    "doc_id": "106482247",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Outcome of Board Meeting — Board meeting held on December 30, 2025.",
+    "doc_id": "106482249",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Outcome of Finance and Banking Committee meeting held on December 30, 2025",
+    "doc_id": "106482269",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106484551",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106494997",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106497371",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106497473",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106498107",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Final Report on Special Window for Relodgment of Shares'.",
+    "doc_id": "106499431",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Outcome of Board Meeting — CEAT Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106501126",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Press Release\".",
+    "doc_id": "106501131",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106501135",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — further investment in Tyresnmore Online Private Limited",
+    "doc_id": "106501162",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106538159",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — ESG Score",
+    "doc_id": "106544171",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "News Verification — The Exchange has sought clarification from CEAT Limited with respect to recent news item captioned CEAT s 1,300-cr Chennai plant expansion takes cumulative investment to 4,800 crore. The response from the Company is awaited.",
+    "doc_id": "106560323",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "News Verification — The Exchange has sought clarification from CEAT Limited with respect to recent news item captioned CEAT s 1,300-cr Chennai plant expansion takes cumulative investment to 4,800 crore. The response from the Company is attached.",
+    "doc_id": "106560431",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106561429",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575039",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — '100 Days Saksham Niveshak'.",
+    "doc_id": "106578697",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — further investment in Tyresnmore Online Private Limited",
+    "doc_id": "106594422",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106594446",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600427",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — CEAT Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602910",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — Press Release",
+    "doc_id": "106602939",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Updates — 'Amendment to Code'.",
+    "doc_id": "106602944",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106647376",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — Updates.",
+    "doc_id": "106648446",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106654803",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — further investment in Tyresnmore Online Private Limited",
+    "doc_id": "106690888",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Outcome of Board Meeting — CEAT Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106700588",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026.",
+    "doc_id": "106700591",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Appointment — Re -Appointment of M/s. B S R & Co. LLP as Statutory Auditors of the company and will take effect from the date of conclusion of the Company's 68th AGM.",
+    "doc_id": "106700604",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106700613",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106707717",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106708077",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — Newspaper Publication.",
+    "doc_id": "106717154",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — ESOP Updates.",
+    "doc_id": "106720016",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106749361",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Communication sent to shareholders for pending KYC compliance'.",
+    "doc_id": "106754375",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106755732",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106758480",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106759204",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106763735",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106766322",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106766339",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'General Update'.",
+    "doc_id": "106770410",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'General Updates'.",
+    "doc_id": "106777889",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — ESG Score",
+    "doc_id": "106780380",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789297",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — further investment in Tyresnmore Online Private Limited",
+    "doc_id": "106789360",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — CEAT Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106817619",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 14, 2026.",
+    "doc_id": "106817630",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release dated October 14, 2026, titled \"Press Release\".",
+    "doc_id": "106817639",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Appointment — Appointment of Mr Sumeet Narang as Non- Executive Independent Director of the company w.e.f. October 14, 2026.",
+    "doc_id": "106817645",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — 'Amendment to the Policy(ies)'.",
+    "doc_id": "106817649",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106865394",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'General Reminder to shareholders'.",
+    "doc_id": "106865403",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875186",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106883836",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CEAT is a tyre maker in the RPG Group. It sells tyres for trucks and buses, passenger cars and utility vehicles, two- and three-wheelers, light commercial vehicles and off-highway vehicles to three markets: replacement buyers (50% of standalone revenue in H1 FY27), vehicle makers (30%) and exports (20%). Consolidated revenue was ₹15,678 crore in FY26. The latest quarter (Q2 FY27) brought ₹4,762 crore, up 26.2% year on year, but EBITDA margin fell to 9.5% from 13.5% because raw material costs rose. The presentation gives a percentage for each product segment, but the slide layout is too garbled to reliably match each share to its segment. Off-highway appears to be about 16%.",
+  "new": [
+   {
+    "name": "Chennai plant capacity expansion (about 35 lakh more tyres a year)",
+    "kind": "capacity",
+    "what": "In January 2026 the board approved a capacity addition at the Chennai plant in Kannanthangal, Sriperumbudur. Existing capacity there is about 95 lakh tyres a year, including additions already under way, and was running at about 80% utilisation. The new step adds about 35 lakh tyres a year, which would raise the plant's capacity materially. It extends a product the company already makes, so it is more capacity, not a new business.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval on 19 January 2026 (F018/F019)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The investment figure is cut off in the filing excerpt. A news headline the exchange asked about (F023/F024) referred to a ₹1,300-crore Chennai expansion, but the company's reply is not in the documents, so no capex figure is given. Group capex outflow was about ₹493 crore in Q2 FY27 and about ₹293 crore in Q1 FY27 (all projects). A further 'Capacity addition' filing dated 16 July 2026 (F041) has no details in the excerpt.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The 35 lakh tyres a year adds roughly 37% to the plant's stated base of about 95 lakh tyres. The documents give no revenue per tyre and no group-wide capacity, so its share of total sales cannot be sized.",
+    "earnings_effect": "Not stated. Depreciation rose 11.1% year on year in Q2 FY27, and debt rose to ₹3,846 crore (D/E 0.77x from 0.65x), partly on capex.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "About 95 Lakh Tyres per annum (including capacity additions"
+     },
+     {
+      "doc": "F018",
+      "quote": "About 35 Lacs Tyres per annum"
+     },
+     {
+      "doc": "P1",
+      "quote": "Capex outflow for the quarter was ~Rs. 493 Cr"
+     }
+    ],
+    "watch": "The timeline and cost are not in the documents, and higher volume has to be sold while raw material costs are squeezing margins and debt is rising."
+   },
+   {
+    "name": "New UK and German subsidiaries for international expansion",
+    "kind": "geography",
+    "what": "In December 2025 the company approved setting up a wholly owned subsidiary in the United Kingdom and a step-down subsidiary in Germany. CEAT International UK Limited was incorporated in January 2026 and CEAT GmbH in April 2026. Overseas subsidiaries were also renamed from 'specialty' names to general tyre names, such as CEAT Specialty Tires Inc. becoming CEAT Tires Inc. The company says international business is its fastest-growing area, and exports rose to 20% of standalone revenue in H1 FY27 from 19%.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved 23 December 2025; UK entity incorporated January 2026, German entity April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 20% is the share of all exports in standalone revenue for H1 FY27, not the share of the new UK and German entities, for which no figures are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Exports are already 20% of standalone revenue and growing, but the documents give no revenue, target or investment for the new European entities.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "wholly owned subsidiary, so set up in the United Kingdom viz., “CEAT INTERNATIONAL UK LIMITED”."
+     },
+     {
+      "doc": "F029",
+      "quote": "incorporation of a step-down subsidiary, so set up in the Germany viz., ‘CEAT GMBH”."
+     },
+     {
+      "doc": "P1",
+      "quote": "International Business continues to grow well, and registered robust growth on both QoQ and YoY basis"
+     }
+    ],
+    "watch": "The new entities are only shells so far, with no stated plan, sales or spending, so their contribution is unproven."
+   },
+   {
+    "name": "Tyresnmore online tyre retail subsidiary",
+    "kind": "business_line",
+    "what": "Tyresnmore Online Private Limited is a wholly owned subsidiary. Its turnover rose from about ₹32.3 crore in FY25 to about ₹43.3 crore in FY26. During the year CEAT put in more money through four rights issues of up to ₹3.61 crore, ₹3.25 crore, ₹2.74 crore and ₹4.60 crore, about ₹14.2 crore in total. It gives the company an online sales channel, but it is tiny against group sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated; turnover reported for FY25 and FY26",
+    "numbers": {
+     "revenue_cr": 43.29,
+     "revenue_period": "FY26 (year to March 31, 2026)",
+     "share_of_sales_pct": 0.25,
+     "growth_pct": 34.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 14.2,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Converted from ₹4,329.13 lakh (FY26) and ₹3,225.73 lakh (FY25). The growth figure is computed from these two numbers. The share of sales is ₹43.29 crore set against last-four-quarter sales of ₹17,456 crore. 'capex_cr' is the total of the four approved equity infusions, not capital expenditure.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Turnover of about ₹43 crore is about 0.25% of the ₹17,456 crore last-four-quarter sales. Even several years of fast growth would keep it well under 2%.",
+    "earnings_effect": "Not stated. The repeated equity infusions suggest the unit still needs funding.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "is a private company with a turnover of ₹ 4,329.13 Lakhs as on March 31, 2026."
+     },
+     {
+      "doc": "F020",
+      "quote": "private company with a turnover of ₹ 3,225.73 Lakhs as"
+     },
+     {
+      "doc": "F058",
+      "quote": "has approved an investment up to Rs. 460 Lakhs (Rupees Four Hundred Sixty Lakhs only) by way"
+     }
+    ],
+    "watch": "It needs repeated cash infusions and is too small to move group results."
+   },
+   {
+    "name": "Circl 90 sustainable passenger car tyre",
+    "kind": "product",
+    "what": "The Q2 FY27 presentation says CEAT launched a sustainable passenger car tyre in India called Circl 90. No sales, pricing or volume figures are given. It extends the existing passenger car range.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Reported in the Q2 FY27 presentation (October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the product.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Sustainable Passenger car tire launched in India - Circl 90"
+     }
+    ],
+    "watch": "The documents give no evidence of demand or of a price premium."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-14",
+    "kind": "acquisition",
+    "with": "Clean Max Enviro Energy Solutions Limited (SPVs Clean Max Como Private Limited and Clean Max Emerald Private Limited)",
+    "what": "CEAT agreed to buy up to 26% of the equity in each of two special-purpose companies building about 59 MW of hybrid wind-solar projects in Gujarat and Tamil Nadu.",
+    "opens": "Captive renewable power for its plants, so that it meets captive power rules. It does not open a new business.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "approved the proposal to invest in Clean Max Como Private Limited and Clean Max Emerald Private"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material costs rose sharply: by a high-teens percentage quarter on quarter in Q1 FY27, and by a high single-digit percentage again in Q2 FY27. Gross margin fell 635 bps year on year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "RM basket cost increased by high-teens on sequential basis"
+   },
+   {
+    "condition": "The company says rising raw material costs were the main reason EBITDA margin fell year on year.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Other operating costs were managed well; YoY EBITDA margin contraction was primarily driven by RMC pressure"
+   },
+   {
+    "condition": "Price increases taken across segments are lifting realisations, with revenue up 26.2% year on year in Q2 FY27.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Strong realization growth on both sequential and YoY basis, led by price hikes taken across segments"
+   },
+   {
+    "condition": "Captive power rules require the company to take equity in renewable power projects.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F013",
+    "quote": "to comply, inter-alia, with regulatory requirements related to captive power norms, as amended from"
+   }
+  ],
+  "summary": "Little at CEAT is genuinely new. It remains a tyre maker selling mainly to replacement buyers (50%), vehicle makers (30%) and export markets (20%). The largest development is more capacity of the same kind: about 35 lakh tyres a year added at Chennai on a base of about 95 lakh. The documents give no cost or revenue figures for it, so its sales contribution cannot be sized. The company has set up new UK and German subsidiaries as international business, its fastest-growing area, keeps expanding, but no figures are given for them. The online retail unit Tyresnmore (about ₹43 crore of turnover, about 0.25% of sales) and the Circl 90 sustainable car tyre are too small or too unquantified to matter. For earnings, the dominant force is an industry condition, not a new business: raw material inflation cut the EBITDA margin from 13.5% to 9.5% year on year, only partly offset by price increases. Meanwhile debt rose to ₹3,846 crore as capex continued. The two earnings call transcripts in the file contain only cover letters, so there is no management commentary on targets or guidance.",
+  "nothing_new_because": null
+ }
+}

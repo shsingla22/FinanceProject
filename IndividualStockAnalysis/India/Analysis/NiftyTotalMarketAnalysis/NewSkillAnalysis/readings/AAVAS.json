@@ -1,0 +1,843 @@
+{
+ "symbol": "AAVAS",
+ "stamp": "918ac70eb2db01a6ea1ba92921ec4f76",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:05:03",
+ "usage": {
+  "input": 134796,
+  "output": 11091,
+  "seconds": 92
+ },
+ "cost_usd": 0.761004,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2834.0,
+   "sales_prev_ttm_cr": 2528.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 736.0,
+   "sales_growth_latest_quarter": 0.10344827586206895,
+   "opm_pct": 34.0,
+   "industry": "Housing Finance Company",
+   "broad_industry": "Finance",
+   "market_value_rank": 576
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839185",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106711976",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618334",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531337",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447115",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-26",
+    "title": "Investor presentation",
+    "doc_id": "106828821",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-21",
+    "title": "Investor presentation",
+    "doc_id": "106705347",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Aavas Financiers Limited has submitted to the Exchange regarding the Board Meeting held on November 11, 2025.",
+    "doc_id": "106437327",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation under regulation 8(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 ( SEBI PIT Regulations )- Amendment to Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information of the Company.'.",
+    "doc_id": "106437468",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Investor Release on the Financial and Operational Performance of the Company for Quarter and Half Year ended September 30, 2025.\".",
+    "doc_id": "106437504",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Outcome of Executive Committee Meeting of the Board of Directors held on December 23, 2025.",
+    "doc_id": "106474909",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — AAVAS: Intimation Under Regulation 30 And 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ('SEBI (LODR) Regulations, 2015')- Conversion of Statutory Auditor's Firm into an LLP",
+    "doc_id": "106498153",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "General Updates — achievement of milestone under Green Housing Programme.",
+    "doc_id": "106519916",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Aavas Financiers Limited has submitted to the Exchange, the Outcome of Board Meeting held on Thursday, February 05, 2026.",
+    "doc_id": "106521667",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Thursday, February 05, 2026.",
+    "doc_id": "106521678",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Investor Release on the Financial and Operational Performance of the Company for Quarter and Nine Months ended December 31, 2025\".",
+    "doc_id": "106521741",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Environmental, Social and Governance ( ESG ) Rating by NSE Sustainability Ratings & Analytics Limited.",
+    "doc_id": "106541316",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "General Updates — Environmental, Social and Governance (ESG) Rating by SES ESG Research Private Limited",
+    "doc_id": "106560214",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Change in Management — change in Senior Management Personnel of the Company.",
+    "doc_id": "106577127",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — Intimation under SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015",
+    "doc_id": "106577616",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "News Verification — The Exchange has sought clarification from Aavas Financiers Limited with respect to recent news item captioned Aavas Financiers may be headed for leadership change; Kotak's Manu Singh likely to be next CEO. The response from the Company is awaited.",
+    "doc_id": "106588073",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "News Verification — The Exchange has sought clarification from Aavas Financiers Limited with respect to recent news item captioned Aavas Financiers may be headed for leadership change; Kotak's Manu Singh likely to be next CEO. The response from the Company is attached.",
+    "doc_id": "106588177",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 20, 2026.",
+    "doc_id": "106593704",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106593706",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Press Release — a press release dated April 20, 2026.",
+    "doc_id": "106593791",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594169",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106594175",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "General Updates — Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106594345",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Change in Management — Change in Senior Management Personnel ( SMP ) of the Company",
+    "doc_id": "106606832",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106607029",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Aavas Financiers Limited has submitted to the Exchange, the outcome of the Board Meeting held on Tuesday, May 05, 2026.",
+    "doc_id": "106609786",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Investor Release on the Financial and Operational Performance of the Company for Quarter and Financial Year ended March 31, 2026.\".",
+    "doc_id": "106609801",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 05, 2026.",
+    "doc_id": "106609831",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106668292",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 21, 2026.",
+    "doc_id": "106669025",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106669030",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "General Updates — Clarification Letter on Market Rumour",
+    "doc_id": "106669122",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Aavas Financiers Limited has submitted to the Exchange, the outcome of the Board Meeting held on Tuesday, July 21, 2026.",
+    "doc_id": "106705261",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Press Release — a press release dated July 21, 2026, titled \"Investor Release on the Financial and Operational Performance of the Company for Quarter ended June 30, 2026\".",
+    "doc_id": "106705303",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Issue of Securities — Outcome of Executive Committee Meeting of Board of Directors of the Company and Disclosure under Regulation 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI LODR Regulations )",
+    "doc_id": "106705447",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Outcome of Board Meeting — Outcome of Executive Committee Meeting of Board of Directors of the Company and Disclosure under Regulation 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106705696",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106719673",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"AAVAS FINANCIERS LIMITED APPOINTS MR. VELLUR GOPALARAGHAVAN KANNAN AS CHAIRPERSON AND INDEPENDENT DIRECTOR\".",
+    "doc_id": "106719749",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106719802",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "General Updates — Letter sent to Shareholders of the Company whose E-mail address are not registered with the Company/ RTA/ Depository Participant(s), providing the web-link and exact path, where the Annual Report for the Financial Year 2025-26 can be accessed.",
+    "doc_id": "106754403",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Executive Committee Meeting of Board of Directors of the Company and Disclosure under Regulation 30 and 51 of Securities and Exchange Board of India (Listing Obligation and Disclosure Requirement) Regulations, 2015",
+    "doc_id": "106766818",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Issue of Securities — Outcome of Executive Committee Meeting of Board of Directors of the Company and Disclosure under Regulation 30 and 51 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106766830",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — Intimation of Environmental, Social and Governance (ESG) Rating by NICHE99 ESG RATINGS",
+    "doc_id": "106780811",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Updates — 'Proceedings/Outcome of the 16th Annual General Meeting of the Company'.",
+    "doc_id": "106782350",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Change in Management — disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106783587",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — Disclosure under Regulations 30 and 51 of the SEBI (LODR) Regulations, 2015",
+    "doc_id": "106783613",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 18, 2026.",
+    "doc_id": "106784871",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106784880",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Disclosure under Regulation 30(5) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784908",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — disclosure under Regulation 30 and 51 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106784928",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106785271",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Management — Disclosure under Regulation 30 and 51 of the SEBI (LODR) Regulations, 2015 for Appointment of Senior Managerial Personnel.",
+    "doc_id": "106789693",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (LODR) Regulations, 2015- Intimation of Environmental, Social and Governance ( ESG ) Rating by ESG Risk Assessments and Insights Limited.",
+    "doc_id": "106789875",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — Aavas Financiers Limited has informed the Exchange w.r.t. Disclosure under Regulation 30 and 51 of SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015, Re-appointment of Chief Compliance Officer (Senior Management Personnel).",
+    "doc_id": "106798702",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Intimation of Environmental, Social and Governance (ESG) Rating by Crisil ESG Ratings & Analytics Ltd.",
+    "doc_id": "106803434",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Aavas Financiers Limited has submitted to the Exchange, the outcome of the Board Meeting held on Monday, October 26, 2026.",
+    "doc_id": "106828789",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Investor Release on the Financial and Operational Performance of the Company for Quarter and Half Year ended September 30, 2026\"\".",
+    "doc_id": "106828848",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106828913",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 26, 2026.",
+    "doc_id": "106828928",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106829146",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106829251",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — Press Release Aavas Financiers Limited crosses Rs. 25,000 Crore in Assets UnderManagement ( AUM )",
+    "doc_id": "106838813",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Intimation of Environmental, Social and Governance (ESG) Rating by Morningstar Sustainalytics.",
+    "doc_id": "106852639",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — Intimation under Regulation 30 and 51 of the SEBI LODR Regulations",
+    "doc_id": "106865189",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Intimation of ESG rating by SES ESG Research Private Limited.",
+    "doc_id": "106871556",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015- Intimation of ESG rating by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106875169",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aavas Financiers is a housing finance company that lends mostly small-ticket home loans, plus loans against property (LAP) and MSME loans. Its customers are largely self-employed, low and middle-income borrowers in Tier 3 and smaller towns. Assets under management were ₹248.0 bn at September 2026, spread over 443 branches in 15 states. By AUM the mix is about 63% home loans and 37% non-home loans; within that, LAP is about 14% and MSME about 23%, as an analyst read the slide in T1. Self-employed borrowers are 62% of AUM, and Rajasthan is the largest state at 33% of AUM.",
+  "new": [
+   {
+    "name": "Entry into Tamil Nadu and the southern states",
+    "kind": "geography",
+    "what": "Aavas entered Tamil Nadu in Q2FY26 with eight branches, its first southern state after Karnataka. It had 17 branches there by February 2026 and 20 by September 2026, about 5% of its branch count. Management names Andhra Pradesh and Telangana as the next states to enter. Nothing has been opened in either yet.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2FY26 (call of November 2025)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rs. 75 crores to Rs. 100 crores additional disbursements next year (FY27), stated by the previous CEO",
+     "market": "Tamil Nadu, Andhra Pradesh and Telangana described as 3 states 'available for us to really build on'"
+    },
+    "numbers_note": "The ₹75–100 crore target is for disbursements, not revenue. It was given by the previous management in February 2026, and T1 does not restate it. AUM for Tamil Nadu alone is not disclosed; it sits inside 'Others'.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The stated FY27 disbursement target of ₹75–100 crore is about 1–1.5% of FY26 disbursements of ₹6,775 crore. On that basis, the loan book and income from this region stay small against total sales of ₹2,834 crore. Tamil Nadu branches are 20 of 443 (about 5%), but those branches are new and not yet at full productivity.",
+    "earnings_effect": "Investment phase. Management says it is focused on faster branch-level breakeven for new branches. No profit figure is given for the region.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "we have made our entry into Tamil Nadu with opening of eight new branches, and we plan to add another eight in H2, taking our network to 405 branches across 14 states."
+     },
+     {
+      "doc": "T4",
+      "quote": "And we are confident in the next year having opened 10 and another 7 branches, we are at 17 branches, that will additionally add about Rs. 75 crores to Rs. 100 crores next year to our kitty."
+     }
+    ],
+    "watch": "Tamil Nadu is described as a highly competitive market, and Aavas has given no AUM or asset-quality figures for it, so it is unproven that the region can reach company-level productivity."
+   },
+   {
+    "name": "Data-driven top-up loans to existing customers",
+    "kind": "product",
+    "what": "Under the new CEO, Aavas uses data to make pre-approved offers of top-up loans to existing good-paying customers. These loans are booked as LAP. Top-ups are now about 5% of total disbursements and are described as growing 5x. Management says they help retain customers, lift margins and cut the cost of acquiring business.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Accelerated in Q2FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Existing customer base of about 2,82,707 active loans"
+    },
+    "numbers_note": "'About 5% of total disbursements' and 'growing 5x' are management's words. No rupee value or revenue figure is given.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Top-ups are about 5% of disbursements, which were ₹35.1 bn in H1FY27. If that share holds, they would build toward a low single-digit share of the loan book, and so of income, over about three years.",
+    "earnings_effect": "Management says top-ups improve the net interest margin and cut acquisition cost to 'near zero'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With data and technology, looking at pre-approved offers, we have dramatically accelerated offering top-up loans to our existing good customers based on the relationship value at near zero cost of acquisition."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is one conscious effort which helps us both on retention as well as NIM improvement, as well as reduced cost of acquisition."
+     },
+     {
+      "doc": "T1",
+      "quote": "as we have seen in top-up loans growing 5x"
+     }
+    ],
+    "watch": "Top-ups raise an existing borrower's debt and shift the mix toward non-home loans, so asset quality on this book is still unproven."
+   },
+   {
+    "name": "Digital and alternate sourcing channels (CSC, eMitra, digital vertical)",
+    "kind": "technology",
+    "what": "Aavas sources leads through government Common Service Centres (CSC) and eMitra kiosks, the Mitra network, its website and its apps. All of these are integrated with Salesforce. The new management is building a separate vertical for digital and alternate channels to add to the top of the sales funnel. The previous management expected CSC and eMitra to add about ₹500 crore of disbursements in FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Gained traction in FY26, according to the previous management",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "CSC and eMitra 'would contribute to an extent of another ~Rs. 500 crores next year' (FY27 disbursements), stated in February 2026",
+     "market": null
+    },
+    "numbers_note": "The ₹500 crore is a disbursement target from the previous CEO; T1 does not restate it. These channels source the same loan products as before.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹500 crore is about 7% of FY26 disbursements of ₹6,775 crore. If sustained, a similar share of the loan book and income would build up over time.",
+    "earnings_effect": "Not stated directly. Management links the wider channel and technology push to its aim of cutting operating cost below 3% of assets.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Currently, we are ahead on monthly average run rate bringing additional ~Rs.500 crores business, and CSC and eMitra would contribute to an extent of another ~Rs. 500 crores next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "The second is we are investing in alternate channels, including digital channels, and building a vertical around that to supplement and augment top of the funnel."
+     }
+    ],
+    "watch": "The ₹500 crore target came from the previous management, and no actual contribution from these channels has been disclosed."
+   },
+   {
+    "name": "AI-led operations (document checks, Gen AI voice bot, co-pilot)",
+    "kind": "technology",
+    "what": "Aavas has deployed several AI tools: AI-based quality checks on loan applications, robotic and agentic automation to mark disbursement realisation, a Gen AI voice bot for collections and tele-sales, and an employee co-pilot. These cut underwriting turnaround and handle collection calls without staff. The tools target cost and productivity, not new revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown in the Q1FY27 and H1FY27 presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Opex to assets below 3% in the medium term; cost-to-income below 40%",
+     "market": null
+    },
+    "numbers_note": "This is a cost lever, not a revenue line. No spend or savings figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The tools generate no revenue of their own. Their effect would show up in the opex ratio (3.33% in H1FY27, aim below 3%), not in sales.",
+    "earnings_effect": "Aimed at lowering costs. The opex ratio improved 18 bps year on year to 3.33% in H1FY27, and management aims for below 3%.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "*Overall Login to Decision TAT has improved from 13 days at peak to 6 days in Q1FY27."
+     },
+     {
+      "doc": "P1",
+      "quote": "~37000 calls converted into P2P or Payment without human intervention in H1FY27"
+     },
+     {
+      "doc": "T1",
+      "quote": "Our medium-term aim is to get Opex to assets below 3%."
+     }
+    ],
+    "watch": "The cost savings are not quantified, and Aavas keeps spending on branches and people, so it is unproven that the opex ratio reaches below 3%."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "A multilateral financial institution (not named)",
+    "what": "Aavas raised about ₹975 crore (US$108 million) through NCDs, the largest NCD placement in its history.",
+    "opens": "Long-term funding at a competitive cost, earmarked for EWS/LIG housing, women homeownership, green housing and MSME lending.",
+    "value_cr": 975,
+    "doc": "T4",
+    "quote": "During the quarter, we also successfully raised approximately Rs 975 crore (USD 108 million) from a marquee Multilateral Financial Institution at a competitive cost."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "partnership",
+    "with": "International Finance Corporation (IFC), under the Market Accelerator for Green Construction (MAGC) program",
+    "what": "A Green Housing Programme under which 500 self-built homes financed by Aavas received EDGE green certification. By September 2026 Aavas had funded over 800 green homes.",
+    "opens": "Green-certified affordable housing as a lending niche.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "The programme is supported by International Finance Corporation (“IFC”), a member of the World Bank Group, under the Market Accelerator for Green Construction (MAGC) program, funded with UK aid from the UK government."
+   },
+   {
+    "date": "2026-10-26",
+    "kind": "licence",
+    "with": "Insurance Regulatory and Development Authority of India (IRDAI)",
+    "what": "Renewal of the corporate agent registration, effective December 08, 2026, now perpetual.",
+    "opens": "Continued sale of insurance alongside loans. This is a renewal, not a new business.",
+    "value_cr": null,
+    "doc": "F059",
+    "quote": "has issued to the Company a Certificate of Registration (“CoR”) dated October 26, 2026 under Regulation 9 and 11 of the IRDAI (Registration of Corporate Agents) Regulations, 2015 to act as a Corporate Agent."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "CVC Capital Partners",
+    "what": "CVC became the promoter during FY26 and holds 48.88% of Aavas.",
+    "opens": "A new controlling shareholder, followed by a new CEO, a new board and a new long-term incentive plan.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "In the year, we saw a change of promoters, welcoming CVC Capital Partners, our balance sheet crossing Rs. 200 billion and our net worth crossing Rs. 50 billion marks."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising interest rate cycle after the RBI's 25 bps repo rate increase in October 2026, which will push up borrowing costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Following the 25-bps repo rate increase announced by the RBI earlier this month, we expect our cost of borrowing to increase. However, we are confident of maintaining spreads above 5%."
+   },
+   {
+    "condition": "Rising rates allow lenders to raise lending rates. Aavas raised its prime lending rate by 20 bps from December 04, 2026, reversing the 25 bps of cuts made earlier in 2026.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F062",
+    "quote": "today the Board of Directors of the Company has approved to increase AFL Prime Lending Rate by 20 basis points, from 17.70% to 17.90%, with effect from December 04, 2026."
+   },
+   {
+    "condition": "A new regulation on insurance distribution from April 1 next year will cut insurance income, which is about 4% of PBT. Management expects to recover about half through higher attachment rates.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "roughly about 50% of what one stands to lose mathematically because of the regulation coming in from 1st of April next year, we are very confident of pulling that through"
+   },
+   {
+    "condition": "Larger housing finance companies are moving into near-prime and affordable segments. Management says their ticket sizes are different from Aavas's.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We are, of late, last 6-9 months, been hearing even larger HFCs trying to enter into near prime and affordable segments."
+   },
+   {
+    "condition": "Deficient rainfall in some states, including Rajasthan and Maharashtra. Management sees no stress and says its agri-income exposure is limited.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "given that this year we have had a few states who have seen deficient rainfall."
+   }
+  ],
+  "summary": "Little at Aavas is truly new. It remains an affordable home-loan and LAP/MSME lender, and the change over the year is mostly a new owner (CVC) and a new CEO pushing productivity on the same model. The new items are a southern push led by Tamil Nadu, data-driven top-up loans, digital and government-kiosk sourcing channels, and AI tools that cut costs. Each is small today. Tamil Nadu has a stated FY27 target of only ₹75–100 crore of disbursements, about 1–1.5% of the company's total. Top-ups are about 5% of disbursements. The CSC and eMitra channels were expected by the previous management to add about ₹500 crore of disbursements, about 7%. Taken together they could plausibly reach a mid-single to low-double-digit share of a loan book that management wants to double to ₹500 bn. The bigger earnings swings come from outside these items: a rising rate cycle (offset in part by the 20 bps lending-rate increase), the insurance commission regulation from April, and the push to cut opex below 3% of assets. Still unproven are the 20% growth target, the actual numbers from the new channels and states, and the quality of the faster-growing top-up and LAP book. Separately, the National Housing Bank (NHB), which refinances Aavas's loans, levied ₹1.09 crore of penal charges and directed repayment of ₹12.24 crore of refinance on certain loan pools (F048), following an inspection the company had earlier said was ongoing.",
+  "nothing_new_because": null
+ }
+}

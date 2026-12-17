@@ -1,0 +1,1009 @@
+{
+ "symbol": "CPPLUS",
+ "stamp": "2831e17c3b65befa87c483f01b07e99b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:42",
+ "usage": {
+  "input": 106529,
+  "output": 21468,
+  "seconds": 167
+ },
+ "cost_usd": 0.855476,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5709.0,
+   "sales_prev_ttm_cr": 3467.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1746.0,
+   "sales_growth_latest_quarter": 0.8978260869565218,
+   "opm_pct": 17.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 222
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106858403",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748441",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106654119",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538310",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449765",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848257",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739773",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Aditya Infotech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440056",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates- Earnings Release- Financial Results for the quarter and half year ended September 30, 2025",
+    "doc_id": "106440121",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"CP PLUS and Qualcomm Announce First-of-Its-Kind Collaboration to Usher in a New Era of AI-Enabled Video Intelligence in India\".",
+    "doc_id": "106466024",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Updates — 'Update on collaboration with Vijay Sethupathi as Brand Ambassador'.",
+    "doc_id": "106498027",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed Office of The Commissioner of Customs Chennai-II (Imports)",
+    "doc_id": "106498120",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Commissioner of Income Tax (Appeals)",
+    "doc_id": "106499341",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Incorporation — Incorporation of wholly owned subsidiary in Taiwan",
+    "doc_id": "106516617",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Aditya Infotech Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532716",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up with Orient Cables (India) Limited",
+    "doc_id": "106532743",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Incorporation — proposed incorporation of JV company with Orient Cables India Limited",
+    "doc_id": "106532750",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106532755",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — Earnings release for quarter and nine months ended December 31, 2025",
+    "doc_id": "106532765",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — a press release dated February 19, 2026, titled \"Press Release: Punjab Kings announce CP PLUS as new Title Sponsor for IPL 2026\".",
+    "doc_id": "106540040",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Proposed sale of certain equity shares of the face value of &#8377;1 each ( Equity Shares ) of Aditya Infotech Limited ( Company ) held by Hari Khemka Business Family Trust, and Mr. Rishi Khemka, Promoters of the Company ( Sellers ) in the open market for achieving minimum public shareholding ( Sale ).'.",
+    "doc_id": "106543435",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Updates — 'Completion of sale of certain equity shares of the face value of Rs.1 each ( Equity Shares ) of Aditya Infotech Limited ( Company ) held by Hari Khemka Business Family Trust, and Mr. Rishi Khemka, Promoters of the Company, respectively ( Sellers ) in the open market for achieving minimum public shareholding ( Sale ).'.",
+    "doc_id": "106544800",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up by execution of Joint Venture agreement with Orient Cables (India) Limited",
+    "doc_id": "106591591",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Action(s) taken or orders passed — receipt of administrative warning.",
+    "doc_id": "106614573",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106640235",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106640245",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106640259",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — Aditya Infotech Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106644203",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — Earnings release for quarter and financial year ended March 31, 2026",
+    "doc_id": "106644248",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Acquisition — further investment in the share capital of Aditya Infotech Taiwan Co. Ltd., a wholly owned subsidiary of the Company.",
+    "doc_id": "106644309",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Acquisition — Incorporation of Joint Venture Company under the name and style \"Corelink Cable Technology Private Limited\"",
+    "doc_id": "106660233",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106690627",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "General Updates — Intimation of the Annual General Meeting (AGM), Record Date and Communication to Members regarding Deduction of Tax at Source (TDS) on Final Dividend.",
+    "doc_id": "106690732",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Aditya Infotech Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106739703",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Earning Release of Financial Results for the quarter ended June 30, 2026",
+    "doc_id": "106739760",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 19, 2026 pertaining to fund raising.",
+    "doc_id": "106749641",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "General Updates — Fire Incident at the manufacturing plant of the Material Subsidiary of the Company",
+    "doc_id": "106776952",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Action(s) taken or orders passed — order passed by ITAT.",
+    "doc_id": "106776956",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106788298",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Qualified Institutional Placement — Closure of issue for QIP.",
+    "doc_id": "106794972",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Ranveer Singh Joins CP PLUS as Brand Ambassador, India s Leading Brand in Smart Security Revolution\".",
+    "doc_id": "106830279",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — withdrawal of Arbitration Proceedings.",
+    "doc_id": "106838130",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Aditya Infotech Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106848182",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Earning Release for the quarter and half year ended September 30, 2026",
+    "doc_id": "106848279",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Acquisition — Acquisition of stake in KGraph AI Solutions Private Limited",
+    "doc_id": "106848321",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"CP PLUS owner Aditya Infotech to acquire 30% stake in AI video-compression firm BLUE\".",
+    "doc_id": "106848650",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Acquisition — Completion of Acquisition of Stake in KGraph AI Solutions Private Limited",
+    "doc_id": "106873047",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production",
+    "doc_id": "106881564",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Press Release — a press release dated December 08, 2026.",
+    "doc_id": "106881581",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 09, 2026.",
+    "doc_id": "106882721",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "Acquisition — Acquisition of stake in ThroughTek Co., Ltd.",
+    "doc_id": "106882744",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"Aditya Infotech to invest in Taiwan s ThroughTek\".",
+    "doc_id": "106883780",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aditya Infotech sells video-surveillance equipment in India: CCTV cameras, recorders, IoT cloud cameras and accessories. Most of it is sold under its own CP PLUS brand, which made up about 88% of revenue in Q2 FY27, and IP (network) products made up about 79% of the CP PLUS portfolio. It sells mainly through distributors, dealers, installers and system integrators to small businesses, enterprises, homes and government; management puts government at 15-20% of revenue and consumer purchases at under 10%. It manufactures at Kadapa, Andhra Pradesh (2.5 million units a month) through its wholly owned subsidiary AIL Dixon. Q2 FY27 revenue was ₹1,746 crore (+89.9% year on year) at a 17.6% EBITDA margin, and FY27 revenue guidance was raised to ₹6,500-6,800 crore.",
+  "new": [
+   {
+    "name": "NEXIVUE and EYRA second brands",
+    "kind": "product",
+    "what": "These are two new brands below CP PLUS, unveiled at IFSEC in December 2025. NEXIVUE is a city-exclusive, depth-distribution brand for entry and mid-market buyers. EYRA is a value brand meant to compete with unorganised and grey-market products. NEXIVUE began shipping in about April 2026 after certification. EYRA has been delayed several times and had not reached the market by the November 2026 call.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Announced November 2025, unveiled December 2025; NEXIVUE selling from about April 2026; EYRA expected end November or December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "between these two brands, we believe over the years, 7%, 8% or 10% of our revenue may come into this",
+     "market": null
+    },
+    "numbers_note": "The 7-10% figure is from the February 2026 call (T4). EYRA's launch has slipped repeatedly: Q4 FY26 or Q1 FY27 in T4, 'another two months' in T3, and end November or December 2026 in T1.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management said the two brands together may over the years reach 7-10% of revenue. On FY27 guidance of ₹6,500-6,800 crore, that is roughly ₹455-680 crore, but no current revenue is disclosed.",
+    "earnings_effect": "Management said margins would be kept roughly at par with CP PLUS.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "NEXIVUE is the brand which has got introduced in about April, and the initial pickup has been good, and we are seeing significant movement."
+     },
+     {
+      "doc": "T4",
+      "quote": "And between these two brands, we believe over the years, 7%, 8% or 10% of our revenue may come into this, but we are yet to take the final call because the product is still yet to hit the field."
+     },
+     {
+      "doc": "T5",
+      "quote": "Margin side we are keeping it more or less at par with our own brand CP Plus."
+     }
+    ],
+    "watch": "EYRA is not yet selling, and lower-priced brands could take sales from CP PLUS rather than from unorganised players."
+   },
+   {
+    "name": "CP PLUS PRO premium enterprise series",
+    "kind": "product",
+    "what": "PRO is a high-end camera range (PTZ, thermal, 4K, global shutter, explosion-proof) developed largely at the new Taiwan R&D centre. It targets premium enterprise and government buyers that global brands now serve. It is also meant to be the main portfolio for future exports.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "First flagged in November 2025 for the following quarter; rollout now planned for Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "its rollout is planned in the Q4 of FY2027",
+     "market": "the ~10% high-margin enterprise segment of a market the company estimates at ₹15,000 Cr in FY27"
+    },
+    "numbers_note": "The launch has slipped from 'next quarter' (T5, November 2025) to Q4 FY27 (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The target segment is about 10% of a ₹15,000 crore market, or roughly ₹1,500 crore, and global brands hold under 10% of the market. Management gives no revenue target for PRO.",
+    "earnings_effect": "The presentation calls this a high-margin segment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The new range of CP PLUS PRO series targets the premium enterprise segment, and its rollout is planned in the Q4 of FY2027."
+     },
+     {
+      "doc": "P1",
+      "quote": "PTZ, thermal and 4K for the ~10% high-margin enterprise segment; rollout Q4 FY27"
+     },
+     {
+      "doc": "T2",
+      "quote": "This will also challenge a lot of global brands, because their costs are much higher, and CP PLUS will offer a much better value proposition to our customers with such high specs."
+     }
+    ],
+    "watch": "The range is not yet launched after repeated delays, and it is unproven against entrenched global enterprise brands."
+   },
+   {
+    "name": "AI analytics and cloud services (CP PLUS 2.0)",
+    "kind": "business_line",
+    "what": "Management wants to move from selling hardware only to also selling cloud storage, AI video analytics and software services attached to its installed cameras. It calls this plan 'CP PLUS 2.0'. An AI platform built with Qualcomm is in advanced trials, and cloud backup for the home market has been announced. The BLUE and ThroughTek stakes are meant to build these capabilities.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Qualcomm collaboration announced December 2025; CP PLUS 2.0 described in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The Qualcomm arrangement involves no capex; it is a cost- and revenue-share model.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management repeatedly says it is too early to give numbers and expects the impact only in the longer term.",
+    "earnings_effect": "Management calls it an investment today and says margin accretion is too early to quantify.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "where we are looking at growing from a hardware company to more of a solution services cloud company with a global footprint and AI."
+     },
+     {
+      "doc": "T3",
+      "quote": "The platform is currently in advanced trial and testing phases, and we expect commercial rollout in a phased manner going forward."
+     },
+     {
+      "doc": "T1",
+      "quote": "You will see the impact coming in the longer term in terms of the services revenue, cloud storage, and AI analytics revenue."
+     }
+    ],
+    "watch": "There is no paying service revenue yet, and the Qualcomm platform's commercial launch has already slipped from the H1 2026 timing given in February 2026."
+   },
+   {
+    "name": "30% stake in BLUE (KGraph AI Solutions)",
+    "kind": "acquisition",
+    "what": "The company bought 30% of a start-up whose compression layer on top of standard H.264 claims to cut video storage and bandwidth by up to 90%. It needs no GPU and works with cameras already installed. The deal was signed on 5 November 2026 and completed on 27 November 2026. AIL gets one board seat and one observer seat.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreements signed 5 November 2026; completed 27 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Consideration was ₹45.4 crore for 30% on a fully diluted basis, at ₹118 crore pre-money and ₹151 crore post-money.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says BLUE is a capability build-up and not a standalone big revenue driver. The ₹45.4 crore investment is under 1% of trailing sales of ₹5,709 crore.",
+    "earnings_effect": "Management describes it as less of a revenue or EBITDA accretive move; the aim is lower storage cost in NVRs and cloud.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our board approved, and we signed agreements to invest INR 45.4 crores for a 30% stake on a fully diluted basis in BLUE KGraph AI Solutions."
+     },
+     {
+      "doc": "T1",
+      "quote": "The BLUE acquisition for us is more of a tech-led thing and less of a revenue or EBITDA accretive from an approach perspective."
+     },
+     {
+      "doc": "F040",
+      "quote": "completed the acquisition of 30% of the share capital of KGraph AI Solutions Private Limited"
+     }
+    ],
+    "watch": "The compression claims are BLUE's own data and are unproven at the company's scale."
+   },
+   {
+    "name": "30.66% stake in ThroughTek (Taiwan)",
+    "kind": "acquisition",
+    "what": "On 9 December 2026 the board approved buying 30.66% of Taiwan's ThroughTek Co., Ltd. through a subscription to 12,000,000 new shares. A cloud platform development, maintenance and service agreement covering IoT cloud services is to come with it. It adds IoT cloud capability to the CP PLUS 2.0 plan.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval and agreements executed 9 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Consideration is up to NT$459.72 million, payable in a USD equivalent. The documents give no NT$ exchange rate, so no ₹ crore figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or earnings figures for ThroughTek or for the collaboration.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F044",
+      "quote": "considered and approved Acquisition of 30.66% of the issued share capital of ThroughTek Co., Ltd."
+     },
+     {
+      "doc": "F044",
+      "quote": "The Company and TUTK have also agreed to enter into Cloud Platform Development, Maintenance and Service Agreement"
+     }
+    ],
+    "watch": "Completion and the commercial agreement are still pending, and the documents do not explain the deal's economics."
+   },
+   {
+    "name": "Indigenous camera chip with L&T Semiconductor",
+    "kind": "technology",
+    "what": "AIL is co-designing an India-designed vision SoC with L&T Semiconductor Technologies and is the anchor customer. It has committed to 9 million IP cameras on the chip over three years once the chip is ready. This would add a local, non-Chinese chip source.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Definitive agreement announced in Q2 FY26 (November 2025 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "supply of 9 million next-generation CCTV IP cameras over the next three years",
+     "market": null
+    },
+    "numbers_note": "The agreement is a sourcing commitment, not an order from a customer.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a component source, not a new revenue stream. 9 million cameras over three years is about 3 million a year, against current capacity of 2.5 million units a month.",
+    "earnings_effect": "Management cited preferential pricing and lock-in in the initial years; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have partnered also with L&T Semiconductor Technologies to focus on the supply of 9 million next-generation CCTV IP cameras over the next three years, powered with LTSCT's indigenously designed vision system-on-chip technology."
+     },
+     {
+      "doc": "T5",
+      "quote": "The development of a chip is a two-year process."
+     }
+    ],
+    "watch": "The chip is not yet developed or qualified, and management will use it for only part of its requirement."
+   },
+   {
+    "name": "Corelink cable JV with Orient Cables",
+    "kind": "partnership",
+    "what": "Corelink Cable Technology is a 50:50 joint venture with Orient Cables, incorporated in June 2026. It will make LAN and CCTV cables, sold as CP PLUS accessories, and later camera harness cables. Its plant in Rajasthan is due to go live in Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "MoU February 2026; JV agreement 16 April 2026; incorporated 10 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The cable plant will also go live in Q4 of this financial year",
+     "market": null
+    },
+    "numbers_note": "Management said cables sold under CP PLUS are 'not less than 5 percentage' of the business, which it clarified as CP PLUS's revenue. Those sales already exist, so the JV mainly localises them. The plant's start has slipped from Q2-Q3 FY27 (T3) to Q4 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Cable accessories are at least 5% of CP PLUS revenue (CP PLUS is about 88% of total), but these are existing sales. The JV is 50:50, and its incremental contribution to consolidated sales is not stated.",
+    "earnings_effect": "Management expects backward-integration benefits only from FY28. It says harness-cable optimisation is minimal, single digits, and the JV currently shows a small share of loss.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "the Company has executed a 50:50 Joint Venture Agreement with Orient for the purposes of carrying on the business of manufacturing of electric cables including LAN cables and CCTV cables"
+     },
+     {
+      "doc": "T2",
+      "quote": "That we would say is not less than 5 percentage of the overall business."
+     },
+     {
+      "doc": "T1",
+      "quote": "The cable plant will also go live in Q4 of this financial year, which is next quarter."
+     }
+    ],
+    "watch": "The plant is not yet operating, and the margin gain from cables is described as small."
+   },
+   {
+    "name": "In-house housings and lenses (component localisation)",
+    "kind": "capacity",
+    "what": "AIL Dixon began commercial production of camera housing sets at Kadapa on 8 December 2026; the target capacity is 30 million housings and enclosures a year. An automated lens line and a fully integrated 2-million-a-month lens plant in Greater Noida are planned. IoT modules and bare PCBs are also targeted. Management says these parts were previously bought from third parties or imported.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Housing plant construction began November 2025; commercial production of housings from 8 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a production capacity of 30 million housing and enclosures per year",
+     "market": null
+    },
+    "numbers_note": "The housing plant was earlier due mid-2026 (Phase-1 in Q2 FY27, per T3) and started in December 2026.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These parts are for captive use, so they lower costs rather than adding sales. No sales figure applies.",
+    "earnings_effect": "Benefits are expected only in FY28. Management speaks of 'a couple of basis points' per localised item and agreed steady-state margins should be higher than 14-15% with localisation, but has not modelled it.",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "successfully commenced commercial production of camera housing sets at its manufacturing facility"
+     },
+     {
+      "doc": "T1",
+      "quote": "The backward integration benefits flow through will essentially happen only in the next financial year because the housing plants will go online in Q4, as you mentioned, and same for the cable JV."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our fully integrated lens plant is planned in Greater Noida with a capacity of 2 million lenses per month."
+     }
+    ],
+    "watch": "The size of the margin gain is unquantified, and the lens plant is still a plan."
+   },
+   {
+    "name": "Capacity doubling: Kadapa Phase III and Greater Noida",
+    "kind": "capacity",
+    "what": "The company plans to more than double camera capacity from 2.5 million units a month through Kadapa Phase III (22 acres acquired) and a new Greater Noida cluster (land acquired, construction starting next quarter). This will be funded by ₹650 crore of the ₹1,500 crore QIP raised in September 2026. The capacity is also meant to support exports and ODM work.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Land acquired in 2026; QIP closed September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 650,
+     "target": "the broader goal is to double the capacities by about late FY2029 to early FY2030",
+     "market": "₹15,000 Cr in FY27 to ₹26,000 Cr by FY30, ~20% CAGR (company estimate)"
+    },
+    "numbers_note": "In May 2026 (T3) the target was doubling by FY28 with capex of ₹200-300 crore a year. It is now ₹650 crore and late FY29 to early FY30. Utilisation was given as 85-90% in T2 and about 80% in P1.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "This capacity extends the core business. Doubling 2.5 million units a month means the new plants could, if filled, carry up to about half of future volumes.",
+    "earnings_effect": "Capex is funded from QIP proceeds; no margin effect is stated beyond localisation.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On the manufacturing side, our Kadapa plant capacity is at 2.5 million units a month, and we plan to more than double this through Kadapa phase 3 and a new facility in Greater Noida, funded from the QIP."
+     },
+     {
+      "doc": "T1",
+      "quote": "This will entail a total of about INR 650 crores."
+     }
+    ],
+    "watch": "The timeline has already been pushed out by about two years, and filling the capacity depends on demand and component supply."
+   },
+   {
+    "name": "Exports and global expansion",
+    "kind": "geography",
+    "what": "Management plans to enter export markets, starting with 'China plus one' markets, within about 18-24 months. Routes under consideration include its own brand, partnerships, acquisitions or ODM work. It has incorporated a Taiwan R&D subsidiary and is building the PRO range partly for this purpose.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Discussed since November 2025; Taiwan subsidiary incorporated 2 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "export entry in about 18 months",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declines to name markets, segments or numbers.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This will go into a larger expansion and export strategy, which we have laid out in the over 18 to 24 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "Maybe we will be open to doing ODM for somebody else in those market as a market entry."
+     }
+    ],
+    "watch": "The plan has been deferred repeatedly, and no market, partner or product has been fixed."
+   },
+   {
+    "name": "Home IoT access products",
+    "kind": "product",
+    "what": "The company is adding video door phones, smart doorbells and digital door locks for the home. These appear in its product range, and management gave a launch timeline around end Q3 or start Q4 FY27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Flagged in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "An analyst suggested all new categories together could add ₹5,000-10,000 crore of opportunity. Management replied only 'I hope so' and said it could not comment, so no market figure is given here.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management calls it a market still to be developed and gives no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The home IoT is a new market development, doorbells, door locks, these are things which eventually we believe should be part of every home but it's a market to develop and of course, potentially in the next several years could be a great TAM."
+     },
+     {
+      "doc": "T2",
+      "quote": "The same similar kind of timelines are for the Home IoT category that we spoke."
+     }
+    ],
+    "watch": "This is an undeveloped consumer category, and T1 did not mention it."
+   },
+   {
+    "name": "Industrial robots, machine vision and drone cameras",
+    "kind": "business_line",
+    "what": "Management is studying machine-vision cameras for factory lines, drone gimbal camera modules, and industrial autonomous mobile robots. All are at an exploratory stage.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Flagged in August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given; management says it will come back once these are commercialised.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are actively exploring to expand into new categories, including machine vision cameras, drone camera modules, industrial autonomous mobile robots and home IoT products such as video door phones, door locks, and smart doorbells."
+     },
+     {
+      "doc": "T2",
+      "quote": "The third category in terms of the AGVs, the home robots, industrial robots and the cameras for the drones, that is more at an exploratory and study stage."
+     }
+    ],
+    "watch": "Nothing has been built or sold, and these are far from the company's core business."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-13",
+    "what": "Railway CCTV orders closed and being billed. Management sees railways as ₹2,000-3,000 crore of industry supplies over two years, but gives no value for AIL's own share.",
+    "customer": "Railways",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "So, Aniruddha, railway orders have started flowing in. The orders are closed, the orders already locked in the system."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-09",
+    "kind": "acquisition",
+    "with": "ThroughTek Co., Ltd. (Taiwan)",
+    "what": "Board approved buying 30.66% of ThroughTek, with a cloud platform collaboration agreement to follow",
+    "opens": "IoT cloud services capability",
+    "value_cr": null,
+    "doc": "F044",
+    "quote": "considered and approved Acquisition of 30.66% of the issued share capital of ThroughTek Co., Ltd."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "acquisition",
+    "with": "KGraph AI Solutions (BLUE)",
+    "what": "Completed purchase of a 30% stake on a fully diluted basis",
+    "opens": "AI video compression to cut storage cost, plus a recurring software layer",
+    "value_cr": 45.4,
+    "doc": "F040",
+    "quote": "completed the acquisition of 30% of the share capital of KGraph AI Solutions Private Limited"
+   },
+   {
+    "date": "2026-06-10",
+    "kind": "joint_venture",
+    "with": "Orient Cables (India) Limited",
+    "what": "Corelink Cable Technology Private Limited incorporated as a 50:50 JV",
+    "opens": "In-house LAN, CCTV and camera cable manufacturing",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "the said JV has been duly incorporated today i.e. June 10, 2026"
+   },
+   {
+    "date": "2026-04-16",
+    "kind": "joint_venture",
+    "with": "Orient Cables (India) Limited",
+    "what": "50:50 joint venture agreement executed",
+    "opens": "Cable localisation",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "the Company has executed a 50:50 Joint Venture Agreement with Orient for the purposes of carrying on the business of manufacturing of electric cables including LAN cables and CCTV cables"
+   },
+   {
+    "date": "2025-12-11",
+    "kind": "technology_tie_up",
+    "with": "Qualcomm Technologies",
+    "what": "Collaboration on AI-enabled video security solutions on a revenue-share basis",
+    "opens": "AI analytics and edge-computing products and services",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "CP PLUS and Qualcomm Announce First-of-Its-Kind Collaboration to Usher in a New Era of AI-Enabled Video Intelligence in India"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "L&T Semiconductor Technologies",
+    "what": "Definitive agreement to co-develop an Indian IP camera SoC, with AIL as anchor customer for 9 million cameras over three years",
+    "opens": "A local, non-Chinese chip source",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "This quarter, we also announced a definitive agreement with L&T Semiconductor Technologies to manufacture 9 million IP cameras over the next three years as soon as the chip gets ready."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "STQC cybersecurity certification and trusted-supply-chain rules shut out Chinese brands; the uncertified-stock sell-off ended in March 2026, and AIL's share rose to about 42% of the total market",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The industry's move to higher data security standards as well as trusted supply chains played to our strengths."
+   },
+   {
+    "condition": "Sharp rises in SoC, DDR and flash prices; the company is passing them on gradually, so H2 FY27 margins are expected below Q2",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As the lower-cost inventories gets used up, and as we moderate price increases to further gain market share, we expect second-half margins to be lower than Q2."
+   },
+   {
+    "condition": "Global memory and chip shortages hurt smaller rivals more than the largest buyer",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "But any situation where there is a demand-supply imbalance, I have seen and we are seeing in our industry even now that, the big get bigger and the smaller tail is the largely affected one."
+   },
+   {
+    "condition": "Demand shifting from HD analog to higher-priced IP and AI-enabled cameras",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "We are also witnessing a decisive shift from HD analog products to network IP-based solutions, along with AI-enabled surveillance systems."
+   },
+   {
+    "condition": "More than 40 brands are now STQC-certified, though management sees little traction from them on the ground so far",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Nikhil, I think as per the online portal, there are almost 40-plus brands now which are STQC certified, and I am sure there will be new entrants also trying, but we are not seeing any significant traction on the ground levels at the moment."
+   }
+  ],
+  "summary": "The biggest change at Aditya Infotech is in its industry, not a new product. India's STQC certification rules pushed out Chinese brands, and CP PLUS's share rose from 30% at the IPO to about 42% in the twelve months to September 2026. Revenue grew about 90% year on year in H1 FY27, helped by rising chip and memory prices that it passes on gradually. On that base the company is adding newer things: NEXIVUE and EYRA value brands (management hopes for 7-10% of revenue over the years), a premium CP PLUS PRO range for Q4 FY27, and AI and cloud services built with Qualcomm and the BLUE (₹45.4 crore) and ThroughTek stakes. It is also localising housings, lenses and cables and plans to double capacity with about ₹650 crore of QIP money by late FY29 to early FY30. Exports are planned in 18-24 months, and home-IoT and industrial camera categories are being studied. Of these, only NEXIVUE and the housing plant are actually selling or producing; none has disclosed revenue. Management expects localisation margin gains only from FY28 and treats AI and cloud as an investment. Several timelines have slipped (PRO, EYRA, the housing plant and capacity doubling), and FY27 EBITDA guidance stays at 14-15% because of input-cost inflation and pricing restraint aimed at gaining share.",
+  "nothing_new_because": null
+ }
+}

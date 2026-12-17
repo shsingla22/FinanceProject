@@ -1,0 +1,723 @@
+{
+ "symbol": "BALKRISIND",
+ "stamp": "a1f3271dcf67030a12fa5c9d51516dcb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:48:49",
+ "usage": {
+  "input": 79578,
+  "output": 11345,
+  "seconds": 91
+ },
+ "cost_usd": 0.545212,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 12597.0,
+   "sales_prev_ttm_cr": 10465.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3472.0,
+   "sales_growth_latest_quarter": 0.45089845382365223,
+   "opm_pct": 18.0,
+   "industry": "Tyres & Rubber Products",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 227
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855051",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-10-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106830727",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106726429",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622660",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517815",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472565",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 19, 2025.",
+    "doc_id": "106472569",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106472580",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Project Update'.",
+    "doc_id": "106472590",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Response to IiAS VMS Voting Recommendation Balkrishna Industries Ltd. (Postal Ballot dated 19th December, 2025)'.",
+    "doc_id": "106493258",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Response to IiAS VMS Voting Recommendation Balkrishna Industries Ltd. (PostalBallot dated 19th December, 2025)'.",
+    "doc_id": "106493281",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Balkrishna Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509984",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106510048",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106510190",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106523595",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106543338",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Product launch — Product launch",
+    "doc_id": "106543749",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 02, 2026.",
+    "doc_id": "106547992",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548173",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106550383",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106556954",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106562498",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575662",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106575811",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Updates — 'Regulation 17 of SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021 read withSEBI Master Circular No. SEBI/HO/DDHS/DDHS-PoD/P/CIR/2025/0000000137 dated October 15, 2025 for issueand listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal DebtSecurities and Commercial Paper, please find enclosed herewith the statement (Annexure I) con",
+    "doc_id": "106589295",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Balkrishna Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615304",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106615359",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 08, 2026.",
+    "doc_id": "106615369",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 17, 2026.",
+    "doc_id": "106665790",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Retirement — Retirement",
+    "doc_id": "106665810",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Appointment — Appointment of Mr Saroj Kumar Khuntia as Chief Financial Officer of the company w.e.f. Jun 18, 2026.",
+    "doc_id": "106665814",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Resignation — Resignation of Mr Ravi Narayan Joshi as Other of the company w.e.f. July 25, 2026.",
+    "doc_id": "106671035",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106679876",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Updates — 'Business ResponsiBusiness Responsibility andSustainability Report forming part of the Annual Report of the Company for the financial year 2025-26'.",
+    "doc_id": "106687825",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Balkrishna Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715639",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106716033",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106787756",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Updates — ''.",
+    "doc_id": "106817498",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 22, 2026.",
+    "doc_id": "106824365",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,2015, please find enclosed the Press Release regarding Outcome of Board Meeting held on 22ndOctober, 2026.\".",
+    "doc_id": "106824476",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Balkrishna Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845388",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'The Board has approved 2nd Interim Dividend for FY 2026-27'.",
+    "doc_id": "106845437",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Investor Presentation November 2026'.",
+    "doc_id": "106845799",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106863476",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875431",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — 'Change in the Corporate Office address of Registrar and Transfer Agent (RTA) of the Company'.",
+    "doc_id": "106876655",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Update on the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent of the Company.'.",
+    "doc_id": "106877764",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'The Company has received Order from Office of the Commissioner (Appeals), Customs, Central Excise, Service tax and CGST, Jaipur.'.",
+    "doc_id": "106883944",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Updates — 'The Record Date for the Redemption of Commercial paper of Rs.200 Crores is 23-12-2026'.",
+    "doc_id": "106883966",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Balkrishna Industries (BKT) makes off-highway tyres for agriculture, industrial and construction, and mining. It sells them mainly as replacement tyres in Europe, the Americas and India, and India has risen to about 40% of its tyre volumes. It also makes carbon black, mostly for its own tyres; third-party carbon black sales are about 10% of the overall business. In April 2026 it started selling on-road tyres in India (truck-bus radial and two-wheeler tyres), and these are still a low single-digit share of volume and revenue. In the latest quarter standalone revenue was ₹3,450 crore, up 49% year on year, at an EBITDA margin of 18.24%.",
+  "new": [
+   {
+    "name": "On-road tyres: truck-bus radial (TBR) and two-wheeler tyres",
+    "kind": "business_line",
+    "what": "BKT has moved from off-highway tyres into on-road tyres sold in India under its own brand. Two-wheeler and TBR tyres went on sale from 1 April 2026 through a newly built pan-India distributor network of about 90 distributors. Phase 1 of the commercial-vehicle radial plant cost ₹750 crore and adds 800 tyres per day. That capacity is meant to rise to about 3,800 tyres per day, and two-wheeler capacity is about 100,000 tyres a month. Management says production and sales are ramping up steeply. The vertical's target is ₹5,000 crore of revenue and 20% of company turnover by 2030.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Products launched to media and channel partners in February 2026; sales started 1 April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 750,
+     "target": "INR5,000 crores revenue from On-Highway tires by 2030; 20% of our turnover to come by this new vertical",
+     "market": "5% of the market share to come by 2030 (stated as the Vision 2030 aim)"
+    },
+    "numbers_note": "Revenue is described only as 'single low digit' (percent of revenue). On-road volume sits inside an 'others' bucket of about 8,000 tonnes. The ₹750 crore capex is Phase 1 of the CV radial project, whose capacity can also make mining truck tyres. The ₹5,000 crore target covers the whole on-road vertical, including passenger car tyres and Pirelli supply.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets ₹5,000 crore of on-road revenue and 20% of turnover by 2030, against a stated 2030 company top-line plan of ₹23,000 crore (about 22%). Today's on-road revenue is only a low single-digit percent of ₹12,597 crore of trailing sales, so the band depends on the target being met.",
+    "earnings_effect": "Management states it aims to hold company-wide EBITDA margin within 20% to 25%. In May 2026 it had said 23% to 25%. Staff were added to support the new business, raising employee costs, which management says will normalise as new-business turnover grows. On-road products are priced at par with market leaders, not discounted.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our TBR and 2-wheeler range of tires has gained strong acceptance from both the channel as well as the end users, ensuring that we have a steep ramp-up of both production and sales."
+     },
+     {
+      "doc": "T3",
+      "quote": "I think the vision statement states that INR5,000 crores revenue from On-Highway tires by 2030, we're standing on that figure."
+     },
+     {
+      "doc": "T4",
+      "quote": "Our price positioning is at par with the market leaders."
+     }
+    ],
+    "watch": "BKT is a new entrant in a crowded Indian on-road tyre market, it will not price below the leaders, and current revenue is only low single digits, so the ₹5,000 crore target is unproven."
+   },
+   {
+    "name": "Own-brand passenger car radial (PCR) tyres from the new Bhuj plant",
+    "kind": "product",
+    "what": "BKT has built a new passenger car tyre plant at Bhuj. Phase 1 capacity is 6,700 tyres per day, running about 350 to 355 days a year. BKT-branded car tyres across sizes from 13-inch upward are due to launch in January 2027, with distributors for cars already appointed. Management says about 80% of Phase 1 capacity will be for the BKT brand and the rest for Pirelli.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Plant built over the last 18 months; launch planned for January 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Part of the on-road Vision 2030 target (₹5,000 crore / 20% of turnover)",
+     "market": "India is a fast-growing passenger car market, which is growing at 6% to 7% annually"
+    },
+    "numbers_note": "No separate capex or revenue figure is given for PCR. It falls within the company's ₹6,800 crore project capex plan.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No PCR-specific revenue target is stated. Phase 1 capacity is 6,700 tyres per day, and its contribution is folded into the single on-road target of ₹5,000 crore by 2030.",
+    "earnings_effect": "Not stated separately. Pricing is to be in line with market leaders, under the company-wide EBITDA aim of 20% to 25%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Further, in this portfolio, we are looking forward to the launch of PCR tires in the month of January '27."
+     },
+     {
+      "doc": "T4",
+      "quote": "So we will start around the end of the year, calendar year, as Rajiv mentioned. And in the first phase, we should be getting to 6,700 tyres."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the 6,700 capacity that we have in phase one, maybe 80% of that would be still for the BKT brand. Only the remaining will be for the Pirelli offtake."
+     }
+    ],
+    "watch": "Car tyres are a strong consumer-brand product, and management itself says many dealers are 'fence-sitters', so acceptance of the BKT car brand is untested."
+   },
+   {
+    "name": "Pirelli offtake agreement and possible 50-50 joint venture",
+    "kind": "partnership",
+    "what": "On 22 October 2026 BKT signed a strategic offtake agreement to make Pirelli-branded premium car tyres (17-inch and above) at its Bhuj PCR plant. Supply starts in calendar 2027 and ramps to 800,000 tyres a year by 2030, mostly replacing Pirelli's imports into India. Pricing is based on actual raw material cost plus a conversion cost, so BKT earns a conversion margin. A second phase envisages a 50-50 joint venture plant for high-value car tyres under both brands, if preset conditions are met by 2030.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Agreement signed 22 October 2026; supplies to begin in calendar 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this will scale up to supply 800,000 Pirelli-branded tires per year by the year of 2030",
+     "market": "It's about 10% of the market is what you can classify loosely as the very high end of the market."
+    },
+    "numbers_note": "No revenue value or minimum-offtake figure is disclosed; management calls the minimum offtake confidential. No additional capex is needed for the offtake phase; JV capex is undefined.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Volume is stated (800,000 tyres a year by 2030) but no price or revenue is given. Management says the revenue is part of the same 20%-of-turnover on-road target, not in addition to it.",
+    "earnings_effect": "BKT earns conversion margins on a raw-material-actual-plus-conversion-cost basis. It also expects use of its own carbon black and better utilisation of capacity already built. Management would not give a revenue or margin figure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We expect the offtake from this partnership to commence in 2027. And this will scale up to supply 800,000 Pirelli-branded tires per year by the year of 2030."
+     },
+     {
+      "doc": "T2",
+      "quote": "No, it will be part of that same 20%."
+     },
+     {
+      "doc": "T1",
+      "quote": "This strategic tie-up not only fills our capacity but also strongly establishes our position as a commendable player in the Indian premium PCR market."
+     }
+    ],
+    "watch": "The minimum offtake is undisclosed, conversion-only pricing limits the margin pool, and the JV depends on unstated preset conditions."
+   },
+   {
+    "name": "Carbon black expansion to 360,000 MTPA, third-party and specialty blacks",
+    "kind": "capacity",
+    "what": "BKT has expanded its carbon black capacity from 200,000 MTPA to 360,000 MTPA at Bhuj for ₹800 crore. A line was added in December 2025 and the final 95,000 MTPA was completed in June/July 2026. The new capacity mainly feeds third-party sales, which are about 10% of the overall business. BKT has secured approvals for select specialty grades (plastics, pressure pipes, power cables, inks) and is starting a roadmap toward better-margin specialty blacks.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "New lines commissioned December 2025 and June 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 800,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 'around 10%' figure is the third-party share 'of overall business' as stated in T1. In January 2026 management said carbon black was 'less than 10%' of revenue. The May 2026 call gave a 30% captive / 70% external split, which conflicts with other statements.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Third-party carbon black is already about 10% of overall business. No revenue target is stated, and the new capacity is still being filled.",
+    "earnings_effect": "Margins are 'as per industry average'. Management expects specialty blacks to carry better margins. Raw material volatility from higher crude prices is a stated pressure.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In this quarter, we commissioned our Phase II of Carbon Black plant, taking the total capacity to 360,000 -MTPA."
+     },
+     {
+      "doc": "T1",
+      "quote": "The newer line would be mainly feeding the third-party external sales."
+     },
+     {
+      "doc": "T1",
+      "quote": "Further, we are initiating a roadmap for accelerated product development towards the better margin specialty blacks."
+     }
+    ],
+    "watch": "The new capacity is not yet fully utilised and specialty-grade volumes are 'still not very significant', so returns on the ₹800 crore are unproven."
+   },
+   {
+    "name": "All-steel radial mining tyres",
+    "kind": "product",
+    "what": "Within its off-highway business, BKT is pushing all-steel radial tyres for mining, a segment where it says it is moving toward a leadership position. The 800 tyres-per-day capacity added in February 2026 can switch between CV radial and mining truck tyres. Management calls the range an emerging growth lever.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Capacity commissioned February 2026; the T1 call cites growing acceptance.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capacity is shared with the ₹750 crore CV radial Phase 1 investment and is not split out.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for mining radials.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One of the emerging growth levers for us in the OHT segment is the positive response from our end markets for the All-Steel Radial mining - range of tires."
+     }
+    ],
+    "watch": "No figures are disclosed, and capacity is shared with the TBR ramp-up."
+   },
+   {
+    "name": "Rubber tracks",
+    "kind": "product",
+    "what": "Rubber tracks are part of the Bhuj capex approved in May 2025. The product is under validation at equipment makers (OEs).",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex approved May 2025; under OE validation as of January 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target is stated.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Rubber tracks is a work in progress again."
+     }
+    ],
+    "watch": "There is no update on OE approvals after January 2026."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-22",
+    "what": "Strategic offtake agreement to produce Pirelli-branded premium car tyres at Bhuj, ramping to 800,000 tyres a year by 2030",
+    "customer": "Pirelli",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "BKT and Pirelli have today signed a strategic offtake agreement for production in India of Pirelli-branded premium car tires."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-22",
+    "kind": "partnership",
+    "with": "Pirelli",
+    "what": "Offtake agreement for Pirelli-branded car tyres made at BKT's Bhuj plant, with a possible later 50-50 joint venture plant for high-value car tyres under both brands",
+    "opens": "Entry into premium passenger car tyres, fill for new PCR capacity, credibility with Indian tyre dealers, and captive use of BKT carbon black",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "The agreement paves the way for the second phase in which there is an envisagement, at certain conditions, the creation of a 50-50 joint venture and the construction of a production plant dedicated to high-value passenger car tires"
+   },
+   {
+    "date": "2026-10-22",
+    "kind": "technology_tie_up",
+    "with": "Pirelli",
+    "what": "Service agreement giving BKT paid access to Pirelli's testing and simulation infrastructure for BKT-branded products",
+    "opens": "Faster development and testing of BKT car tyres",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "See, the service agreement is largely in the field of testing, simulation, sort of technical things, where the infrastructure in India is poor and currently poor."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Raw material inflation from geopolitics and supply-chain disruption, only partly passed through via 2-3% price increases",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The profitability was impacted due to the headwinds caused by inflation in raw materials and freight costs."
+   },
+   {
+    "condition": "Sea freight elevated at about 6.5% of sales, up from about 5%, and not yet passed on",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We estimate the sea freight to be at these levels, maybe marginal increase, but not a major one."
+   },
+   {
+    "condition": "US tariff on Indian tyres settled at 10%, allowing US volumes to recover; tariff refunds applied for",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "In the Americas, with the tariff rate settling at 10% levels, we have seen a better performance led by the U.S.A."
+   },
+   {
+    "condition": "EU deforestation regulation (EUDR), due from January 2027, forced extra inventory build",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Also, just to add into that, we were also building up for the EUDR regulation, which kicks in."
+   },
+   {
+    "condition": "Indian GST reduction lifting demand across the auto sector, where BKT's India business is outperforming",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "As I mentioned in my opening comments, the positive impact by the government's role in reducing GST has driven the sentiments, and that is what is driving in the entire auto sector, and we are getting the benefits of that."
+   }
+  ],
+  "summary": "The main new thing at BKT is its move from off-highway tyres into Indian on-road tyres. Truck-bus radial and two-wheeler tyres have been on sale since April 2026, its own-brand car tyres launch in January 2027, and an October 2026 Pirelli offtake deal ramps to 800,000 Pirelli car tyres a year by 2030, with an optional 50-50 joint venture. Today on-road is only a low single-digit percent of revenue. Management targets ₹5,000 crore, about 20% of turnover, by 2030, and the Pirelli volumes count inside that target, not on top of it. Carbon black capacity has also nearly doubled to 360,000 MTPA for ₹800 crore, with third-party sales at about 10% of the business and a push into specialty grades. On earnings, management has widened its company EBITDA aim from 23-25% (May 2026) to 20-25% (November 2026), and the latest quarter came in at 18.24% amid raw material and freight inflation. Net debt rose to about ₹2,887 crore on front-loaded capex. Still unproven are the acceptance of a new brand in Indian car and truck tyres priced at par with leaders, the undisclosed size and conversion-only economics of Pirelli supply, and whether the new capacity can be filled at margins near the historical level.",
+  "nothing_new_because": null
+ }
+}

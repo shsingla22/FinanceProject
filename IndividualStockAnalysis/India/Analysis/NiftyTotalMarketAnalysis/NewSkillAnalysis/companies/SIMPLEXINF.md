@@ -99,7 +99,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Inflationary pressures on key inputs such as steel, cement, and fuel, along with elevated interest rates, may impact project viability and margins.”
 - *annual report, year to 31 Mar 2026* — “The industry faces intense competition, often resulting in aggressive bidding practices that put pressure on margins.”
 
-**Across the industry** (Civil Construction): of the 4 other companies read, 75% have a condition working for them that is at least moderate.
+**Across the industry** (Civil Construction): of the 37 other companies read, 92% have a condition working for them that is at least moderate.
 
 ## Management
 

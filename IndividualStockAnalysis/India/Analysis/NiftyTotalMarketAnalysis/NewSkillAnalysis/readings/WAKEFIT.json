@@ -1,0 +1,522 @@
+{
+ "symbol": "WAKEFIT",
+ "stamp": "380d176cbc8f409d20d7a9a72dd112fd",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:38:19",
+ "usage": {
+  "input": 119117,
+  "output": 6514,
+  "seconds": 53
+ },
+ "cost_usd": 0.6067480000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1622.0,
+   "sales_prev_ttm_cr": 1412.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 452.0,
+   "sales_growth_latest_quarter": 0.19893899204244025,
+   "opm_pct": 11.0,
+   "industry": "Furniture, Home Furnishing",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 869
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867190",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745412",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106644931",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538003",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857796",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729906",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation Under Regulation 30(5) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106468382",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation Under Regulation 6(1) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106468396",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation Under Regulation 7(1) Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106468399",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Intimation Under Regulation 8(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106468403",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — Board meeting held on December 19, 2025.",
+    "doc_id": "106472702",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106472739",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Agreements — Agreements",
+    "doc_id": "106472743",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Resignation — Resignation of Mr. Navesh Gupta as Chief Financial Officer of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484549",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Updates — change of Corporate Identification Number (\"CIN\") of the Company.",
+    "doc_id": "106496674",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Agreements — Agreements",
+    "doc_id": "106500304",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Wakefit Innovations Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106527760",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Ms. Parul Gupta as Chief Financial Officer of the company w.e.f. February 10, 2026.",
+    "doc_id": "106527770",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "General Updates — Intimation under Regulation 30 (5) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements Regulations), 2015",
+    "doc_id": "106527884",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, for the Unaudited financial results of the quarter and nine months ended December 31, 2025.\".",
+    "doc_id": "106527921",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Appointment — appointment of Mr. Nitesh Prakash as Senior Vice President - Home Interiors, categorized as Senior Management Personnel of the company w.e.f. March 30, 2026.",
+    "doc_id": "106574540",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Resignation — Resignation of Mr. Dibyendu Panda, Vice President - Retail Operations and Senior Management of the company w.e.f. April 10, 2026.",
+    "doc_id": "106587036",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Wakefit Innovations Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634721",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Press Release — a press release dated May 21, 2026, titled \"Press Release on Audited Financial Results for the Quarter and financial year ended March 31, 2026\".",
+    "doc_id": "106634863",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-13",
+    "title": "General Updates — Grant of Employee Stock Options under \"Wakefit Employee Stock Option Plan - 2019\"",
+    "doc_id": "106695450",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Wakefit Innovations Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106729573",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — the press release dated August 06, 2026, titled \"Press release in relation to the unaudited financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106729757",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — the letter providing a web-link of the Annual Report for financial year 2025-26, is being sent to those shareholders who have not registered their email addresses with the Company/RTA/Depositories.",
+    "doc_id": "106747486",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106792152",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Cessation — resignation of Mr. Kunal Chandel as Senior Manager - Legal and Senior Management Personnel of the company w.e.f. close of business hours on September 24, 2026.",
+    "doc_id": "106792168",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Grant of Employee Stock Options under \"Wakefit Employee Stock Option Plan - 2019\"",
+    "doc_id": "106797283",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106802023",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation — Resignation of Mr. Umanath Nayak as Head -Human Resource and Senior Management Personnel of the company w.e.f. close of business hours September 30, 2026.",
+    "doc_id": "106802058",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Appointment — Appointment of Ms. Suman Yadav as Chief Human Resource Officer and Senior Management Personnel of the company w.e.f. October 01, 2026.",
+    "doc_id": "106802059",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Wakefit Innovations Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106857571",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Press Release — a press release dated November 12, 2026, titled \"Press release in relation to the unaudited financial results for the quarter and half year ended September 30, 2026\".",
+    "doc_id": "106857795",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Cessation — Cessation/removal of Mr. Nitesh Prakash as Senior Vice President - Home Interiors and Senior Management Personnel of the company w.e.f. November 30, 2026.",
+    "doc_id": "106874447",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Wakefit Innovations makes and sells mattresses, furniture and home furnishings under its own brand. It manufactures in-house at five facilities and sells to Indian households through its website, 205 company-owned stores in 137 cities, 2,589 multi-brand outlets, and online and quick-commerce marketplaces. In Q2 FY27, mattresses were 61.8% of revenue, furniture 30.1% and furnishings 8.1%; for H1 FY27 the split was 63.7%, 29.0% and 7.3%. Its own channels (website plus company stores) made up 70% of Q2 FY27 revenue, and sales for the four quarters to September 2026 were ₹1,622 crore.",
+  "new": [
+   {
+    "name": "Jumbo store format (first store in Bengaluru)",
+    "kind": "business_line",
+    "what": "Wakefit is building its first 'jumbo' store in Bengaluru, a destination format with more than 1.2–1.3 lakh sq ft of retail space. Its current stores are about 1,000–3,500 sq ft. The jumbo store is meant to display the full furniture catalogue and lift furniture growth, and construction is under way. Management says local fulfilment improves supply-chain cost by a double-digit percentage of selling price, and it expects the store to influence sales within 3–5 km.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plans were stated at the IPO. Construction was under way by the August 2026 call, and the launch is now targeted for Q2 FY28.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 50,
+     "target": "Launch in Q2 FY28. Payback 'close to the 2-year ballpark'. Furniture 'will see a step-jump of more than 25%-30% when we open up the jumbo stores'.",
+     "market": "Furniture market in Bangalore at Wakefit's price points: 'a few thousand crores' per year."
+    },
+    "numbers_note": "The ₹50 crore is the stated minimum cost of one store ('more than INR50 crores'), covering capex, construction and display inventory. Total FY27 capex guidance is ₹100–120 crore, of which about 80% goes to retail, 'particularly' the jumbo store. Timelines have slipped: the May call said April–May FY28, the August call said June–July 2027, and the November call says Q2 FY28. The targeted payback has also moved from about 18 months to about 2 years. The November call speaks of 'making one store successful'; a second store had earlier been planned for later in FY28.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given for the store. Only one store, costing more than ₹50 crore with about a 2-year payback, is planned in the near term, against ₹1,622 crore of annual sales.",
+    "earnings_effect": "This is an investment phase with high capex but very low rent (only the land is leased, at 'a few lakhs a month'). Management expects better furniture margins from lower supply-chain cost. Payback is targeted at about 2 years, against under 1 year for regular stores.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Construction of the first store in Bengaluru is progressing, and we are targeting its launch in Q2 FY28 as per the earlier plan."
+     },
+     {
+      "doc": "T1",
+      "quote": "It should be more than INR50 crores for 1 store."
+     },
+     {
+      "doc": "T2",
+      "quote": "But it will see a step-jump of more than 25%-30% when we open up the jumbo stores."
+     }
+    ],
+    "watch": "This is a format the company is running for the first time, its launch date has slipped twice, and the payback target has lengthened from 18 months to about 2 years."
+   },
+   {
+    "name": "Mattress-first mini stores in Tier 2 and smaller towns",
+    "kind": "geography",
+    "what": "Wakefit is opening small, about 1,000 sq ft stores focused on bedding in towns where it had no offline presence. It added 68 stores in H1 FY27, against 42 in all of FY26, and mini stores rose from about 30 in March 2026 to 95 of 205 stores. Management says that after a store opens, total online plus offline sales in that town rise about 2.7–3x.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Mini stores were opened over roughly the last year, with acceleration from Q1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 24,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Net store additions 'will definitely be more than 80 at the end of this financial year'; H2 openings will be moderated.",
+     "market": null
+    },
+    "numbers_note": "The 24% growth figure is retail channel growth for Q2 FY27 across all company stores, not mini stores alone. The ₹30 crore is the upper end of the ₹25–30 crore that the CFO said was spent on company stores in H1 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Revenue from mini stores is not disclosed separately. The company reports only that own channels are about 70% of revenue.",
+    "earnings_effect": "Stores carry mainly display inventory and pay back in under a year. Rent per store is lower than at the larger stores, but new stores need 2–4 months to ramp up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Out of 205 stores as on 30th September, around 110 stores are the mega stores and 95 stores are the mini stores."
+     },
+     {
+      "doc": "T2",
+      "quote": "the whole town goes up about 2.7x to 3x on a monthly run rate basis"
+     }
+    ],
+    "watch": "Retail growth of about 24% lagged the much faster growth in store count. Management says H2 FY27 is when it must show that the new stores ramp up."
+   },
+   {
+    "name": "Adjacent home categories (plants, plant care, decor) via sourced/white-label products",
+    "kind": "product",
+    "what": "The board approved amending the object clause of the company's Memorandum of Association so it can sell adjacent items such as live plants, fertilisers, soil conditioners and wall decor. These products would be sourced or white-labelled rather than made in-house. They are meant to complete the product range, mainly for the jumbo store and large flagship stores.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval was announced on the May 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states the change is 'not anticipated to entail any meaningful financial impact in the medium term'.",
+    "earnings_effect": "No manufacturing capex and no large marketing spend is required, according to management.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This expansion of scope through amendment of the object clause in the MOA has been approved by the Board of Directors."
+     },
+     {
+      "doc": "T3",
+      "quote": "While we continue to prioritise our three core categories, these amendments are not anticipated to entail any meaningful financial impact in the medium term."
+     }
+    ],
+    "watch": "The plan depends on the jumbo store opening, and the categories are small-ticket, low-differentiation sourced goods."
+   },
+   {
+    "name": "Personalised firmness-customisation mattress technology",
+    "kind": "technology",
+    "what": "The company says it is pilot-testing a technology that customises mattress firmness for personalised mattresses. No launch date or figures are given.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Shown as under pilot in the August and November 2026 presentations.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or launch plan for this technology.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Currently pilot testing a technology that leverages firmness customization techniques"
+     }
+    ],
+    "watch": "It is only a pilot, and none of the calls discusses it."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Crude-linked foam inputs (polyol, TDI) have risen sharply since the West Asia conflict began in February 2026. Wakefit raised prices about 10–11% and recovered absolute gross profit per unit, but gross margin fell from 57.7% to 53.9% in Q2 FY27, and no further price hikes are planned.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Prices of the raw materials remain elevated between 30% to 60% compared to pre-war scenario."
+   },
+   {
+    "condition": "Raw material shortages favour large, vertically integrated brands that get preferential supply. The shortage has since eased, according to the November call.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So your hypothesis is correct that in this kind of a scenario, larger, well-established brands with manufacturing setups are going to gain, but it is much, much harder to quantify that."
+   },
+   {
+    "condition": "Demand is shifting from unorganised to organised mattress and home brands.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "The current environment is accelerating the shift from unorganised to organised players"
+   },
+   {
+    "condition": "Smaller marketplace brands with revenue of ₹100–300 crore are raising ad spend and matching prices. This was said in May; in August management said nobody was more aggressive than the previous year.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Having said that, the competition intensity has definitely gone up over the last six to nine months,"
+   },
+   {
+    "condition": "Discretionary spending is moderate, and the FY27 festive season was decent but not exceptional. The festive sale also started later this year, moving demand from Q2 to Q3.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "consumer demand and consumer spending on discretionary products has been moderate and has seen ups and downs this year"
+   }
+  ],
+  "summary": "Little at Wakefit is genuinely new; growth comes mainly from more of the same mattress, furniture and furnishings business sold through more company stores. The clearest new item is the jumbo store format. The first store, in Bengaluru, costs more than ₹50 crore, is under construction and is targeted for Q2 FY28, a date that has slipped from April–May. Management expects it to drive a step-jump in furniture growth, with payback now targeted at about 2 years against 18 months earlier. The store's revenue is not sized, so its potential share of ₹1,622 crore of annual sales is unclear, though with only one store planned the near-term weight is likely small. The fast rollout of about 1,000 sq ft mattress-first stores into smaller towns (95 of 205 stores) is the more visible growth lever, but it is an extension of an existing format and its ramp-up must still show in H2 FY27. Adjacent sourced categories such as plants and decor, and a firmness-customisation mattress pilot, are at an early stage; management itself expects no meaningful financial impact from the categories. Meanwhile, raw material prices 30–60% above pre-war levels have compressed gross margin from 57.7% to 53.9%, partly offset by the industry's shift toward organised brands. There are no orders, order book or partnerships to report.",
+  "nothing_new_because": null
+ }
+}

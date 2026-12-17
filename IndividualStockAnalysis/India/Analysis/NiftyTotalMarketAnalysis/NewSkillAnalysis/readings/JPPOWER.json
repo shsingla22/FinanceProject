@@ -1,0 +1,375 @@
+{
+ "symbol": "JPPOWER",
+ "stamp": "1e505f628114b5698d73d5bafa9c85c7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:54",
+ "usage": {
+  "input": 96564,
+  "output": 5438,
+  "seconds": 45
+ },
+ "cost_usd": 0.495016,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5778.0,
+   "sales_prev_ttm_cr": 5502.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1512.0,
+   "sales_growth_latest_quarter": 0.05146036161335177,
+   "opm_pct": 43.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 560
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Fraud/Default/Arrest — Fraud/Default/Arrest",
+    "doc_id": "106442933",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-25",
+    "title": "Fraud/Default/Arrest — Fraud/Default/Arrest",
+    "doc_id": "106507489",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Jaiprakash Power Ventures Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106519674",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — continual Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106540839",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Corporate Insolvency Resolution Process — filing of application under Section 7 of IBC, 2016 for the initiation of CIRP before NCLT Allahabad bench. The matter is yet to come up before the Hon'ble NCLT.",
+    "doc_id": "106546764",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — Hon'ble NCLT Allahabad Bench Order with respect to CIRP of Jaiprakash Associates Limited (Promoter Company )",
+    "doc_id": "106559363",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — Jaiprakash Power Ventures Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608718",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106611344",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 16, 2026 in which Board has approved the proposal to surrender the Amelia North Coal Mine and Bandha North Coal Mine.",
+    "doc_id": "106626409",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106636895",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106637559",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106637569",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "General Updates — Disclosure under Regulation 30 A read with Clause 5A of Para A of Part A of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106637679",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106684221",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Jaiprakash Power Ventures Limited has informed the Exchange regarding 'Book Closure dates'.'.",
+    "doc_id": "106686712",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Jaiprakash Power Ventures Limited has submitted the Exchange the Business Responsibility and Sustainability Report'.",
+    "doc_id": "106686724",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Resignation — Intimation of Resignation by Non-Executive Director - Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106687490",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106687501",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Revised Annual Report is being submitted in the form of corrigendum in respect of inadvertent erros in the AGM Notice appended to the Annual Report on page nO. 16 and 17 as to measurement unit is wrongly mentioned :Rs. in Lakhs\" which should be read as \"Rs. in Crores\"'.",
+    "doc_id": "106688929",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Jaiprakash Power Ventures Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703970",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — Submission of Newspaper publication of Financial Results for the Quarter ended on 30th June, 2026.",
+    "doc_id": "106705002",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — Addendum to the Notice of 31st Annual General Meeting scheduled to be held on 30th July, 2026.",
+    "doc_id": "106709740",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Cessation — Cessation of Smt. Vandana R. Singh (DIN: 03556920) as Independent Director of the Company.",
+    "doc_id": "106713191",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (LODR) 2015, on Settlement Terms",
+    "doc_id": "106785313",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Retirement — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Cessation of Chief Financial Officer and Company Secretary & Compliance Officer (Key Managerial Personnel)",
+    "doc_id": "106803184",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Jaiprakash Power Ventures Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106822404",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106822416",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "General Updates — General Updates - Assumption of office by Mr. Mukesh M. Shah as an Independent Director of the Company w.e.f November 1, 2026",
+    "doc_id": "106838758",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Cessation — Cessation of Mr Sudhir Mital as Non- Executive Independent Director of the company w.e.f. November 06, 2026.",
+    "doc_id": "106851300",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jaiprakash Power Ventures generates and sells electricity from three plants with 2,220 MW in total: the 400 MW Vishnuprayag hydro plant in Uttarakhand, the 500 MW Bina thermal plant and the 1,320 MW Nigrie supercritical thermal plant, both in Madhya Pradesh. It sells power under long-term agreements to state utilities (UPPCL for the hydro plant, MPPMCL for part of the thermal capacity). The rest is sold as merchant power on exchanges and bilaterally; at Nigrie that was 5,799.24 MU of the 9,666.23 MU sold in FY2025-26. It also owns a 2 MTPA cement grinding unit at Nigrie, which produced nothing in FY2025-26 and which it wants to exit, and the Amelia (North) coal mine, which the Board has decided to surrender. The documents give no segment split of sales. Standalone net revenue was ₹5,563.44 crore in FY2025-26, against ₹5,462.16 crore the year before. Profit after tax was ₹441.52 crore, against ₹810.73 crore.",
+  "new": [
+   {
+    "name": "Adani Power Limited becomes 24% shareholder (company now an associate of APL)",
+    "kind": "partnership",
+    "what": "Adani Enterprises' resolution plan for the former promoter Jaiprakash Associates (JAL) was approved by the NCLT on 17 March 2026 and upheld by the NCLAT. Under that plan, Adani Power Limited (APL) acquired JAL's 24% stake, so the company is now an associate of APL. Several Adani Power executives joined the Board from 22 May 2026, including APL's Chief Commercial Officer, who handles coal procurement and power sales. The company says it expects APL's expertise to improve operational efficiency and technology and to accelerate growth.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Resolution plan approved 17 March 2026; stake acquired by APL after 1 April 2026; Adani nominees on the Board from 22 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the stake acquisition is expected to benefit the Company by utilising the expertise of APL to improve operational efficiency ... and accelerate our growth trajectory",
+     "market": null
+    },
+    "numbers_note": "This is a change of shareholder and operating partner, not a new revenue line. The documents give no figure for what it adds. Board changes on their own are outside this reading; the item is listed because the controlling relationship with a large power generator is new.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity, cost-saving or growth target linked to the APL relationship is stated. The only basis is the qualitative expectation of better efficiency, technology and growth.",
+    "earnings_effect": "Not quantified. The company expects better operational efficiency and long-term competitiveness. Separately, the former Jaypee directors are proposed a commission of up to ₹4 crore for the former chairman and ₹6.5 crore in total for the former executive directors for FY2025-26; the corrigendum (F019) says these are in crore, not lakh.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "In furtherance to the above, Adani Power Limited (“APL”), a nominated implementing entity, acquired 24% stake in the Company from JAL, and as such the Company has now become an associate of APL."
+     },
+     {
+      "doc": "R1",
+      "quote": "the stake acquisition is expected to benefit the Company by utilising the expertise of APL to improve operational efficiency, elevate the Company’s technological capabilities, governance standards and long-term competitiveness and accelerate our growth trajectory."
+     }
+    ],
+    "watch": "No concrete plan, capex, new capacity or fuel or offtake arrangement with APL has been disclosed, so the benefit is so far only an expectation."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Adani Power Limited (implementing entity of Adani Enterprises' resolution plan for Jaiprakash Associates)",
+    "what": "APL acquired the 24% stake in the company previously held by the insolvent promoter JAL. The company is now an associate of APL.",
+    "opens": "Access to APL's expertise in operations, coal procurement and power sales, as the company describes it. No specific transaction with the company is stated.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "In furtherance to the above, Adani Power Limited (“APL”), a nominated implementing entity, acquired 24% stake in the Company from JAL, and as such the Company has now become an associate of APL."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A July 2025 amendment to the environment rules made sulphur dioxide emission standards inapplicable to Category C plants. As a result, Bina and Nigrie do not need flue-gas desulphurisation (FGD) units, and the FGD contract was foreclosed in October 2025.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "As such, both Bina and Nigrie TPPs are in compliance with above requirements hence, there was no requirement of installation of FGD at the Plants."
+   },
+   {
+    "condition": "MPPMCL gives the Bina plant restricted and erratic dispatch schedules. This forces the plant to sell surplus power on exchanges at prices the company calls un-remunerative.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "which technically renders it unfeasible to run the Plant optimally and forcing Company to sell balance power to power exchanges at un-remunerative tariff."
+   },
+   {
+    "condition": "Citing changes in government coal policy, the Board decided to surrender the captive Amelia (North) and Bandha North coal mines. The Amelia mine supplied Nigrie, so the plant will need other coal sources; the documents do not state the cost effect.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "the Board of Directors decided to surrender the Amelia (North) Coal Mine and Bandha North Coal Mine after considering various factors, inter alia, recent changes in Government coal policies, economic viability and sociological aspects"
+   },
+   {
+    "condition": "Clinker supply constraints meant the 2 MTPA cement grinding unit produced nothing in FY2025-26.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "There was no production of Cement in the Plant during FY 2025-26 due to clinker supply constraints."
+   },
+   {
+    "condition": "Weaker hydrology reduced generation at the Vishnuprayag hydro plant: net saleable energy fell from 1,589.17 MU to 1,515.97 MU.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "The performance of the Vishnuprayag Hydro Electric Power Plant during the year ended 31st March, 2026 has been lower than previous year due to hydrology."
+   }
+  ],
+  "summary": "Jaiprakash Power Ventures is an established hydro and thermal generator with 2,220 MW. Its business has not changed: the documents describe no new product, plant, geography or order. The one genuinely new element is ownership. After the former promoter's insolvency, Adani Power acquired its 24% stake, the company became an APL associate, and Adani executives joined the Board. Management expects this to improve efficiency, technology and growth, but it gives no figures or concrete plans. Sales grew about 5% over the last four quarters to ₹5,778 crore, against ₹5,502 crore the year before. FY2025-26 standalone profit after tax nearly halved to ₹441.52 crore. Other changes reshape the existing business rather than add to it: the coal mines are being surrendered, the idle cement unit is to be exited, FGD capex is no longer needed after a rule change, and a corporate-guarantee claim by NARCL is being settled for ₹511 crore (F024). Whether Adani's involvement lifts sales or earnings is entirely unproven so far.",
+  "nothing_new_because": null
+ }
+}

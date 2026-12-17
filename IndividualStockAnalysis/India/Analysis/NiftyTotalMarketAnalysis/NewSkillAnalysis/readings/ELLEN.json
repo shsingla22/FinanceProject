@@ -1,0 +1,550 @@
+{
+ "symbol": "ELLEN",
+ "stamp": "9ffee04982e8b4d4ba3c05dcd1ac9830",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:52",
+ "usage": {
+  "input": 99198,
+  "output": 10610,
+  "seconds": 85
+ },
+ "cost_usd": 0.608992,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 381.0,
+   "sales_prev_ttm_cr": 323.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 114.0,
+   "sales_growth_latest_quarter": 0.2808988764044944,
+   "opm_pct": 35.0,
+   "industry": "Industrial Gases",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 818
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850049",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741520",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641374",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106519734",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444587",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845653",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106732227",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435244",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435428",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Updates — 'Unaudited Financial Results for the quarter and half year ended September 30, 2025'.",
+    "doc_id": "106435485",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Ellenbarrie Industrial Gases Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435548",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "Agreements — Agreements",
+    "doc_id": "106493703",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106498251",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Ellenbarrie Industrial Gases Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514843",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Unaudited Financial Results for the quarter ended December 31, 2025.",
+    "doc_id": "106514849",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Commissioning of New Plant (Uluberia - II) at Uluberia, West Bengal",
+    "doc_id": "106514850",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Ellenbarrie Industrial Gases Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106636786",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Updates — 'Audited Financial Results along with Auditors Report for the fourth quarter and financial year ended March 31, 2026'.",
+    "doc_id": "106636824",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Ellenbarrie Industrial Gases Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732006",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Unaudited Financial Results of the Company for the quarter ended June 30, 2026",
+    "doc_id": "106732077",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Appointment of Internal Auditor, Cost Auditor and Chief Information Officer",
+    "doc_id": "106732112",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Press Release\".",
+    "doc_id": "106732185",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106793395",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Awarding of order(s)/contract(s) — Awarding of order(s)/contract(s)",
+    "doc_id": "106798469",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"Ellenbarrie Industrial Gases Limited has informed the exchange regarding Press Release \".",
+    "doc_id": "106798618",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Ellenbarrie Industrial Gases Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845564",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Unaudited Financial Results of the Company for period ended September 30, 2026",
+    "doc_id": "106845606",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release on the Unaudited Financial Results of the Company for the period ended September 30, 2026\".",
+    "doc_id": "106845626",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'change in the Corporate Office address of the RTA'.",
+    "doc_id": "106887308",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'change in Corporate Office address of the RTA'.",
+    "doc_id": "106887320",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ellenbarrie makes and sells industrial and medical gases, mainly oxygen, nitrogen and argon, from air separation plants in eastern and southern India. It supplies customers in three ways: tankers of liquid gas (bulk/merchant), gas cylinders (packaged), and plants built on a customer's own premises under 15-20 year take-or-pay contracts (on-site). The gases segment was about 98% of revenue in Q2 FY27 and project engineering (building air separation units for others) about 2%. By industry, steel was 34% of Q2 FY27 revenue, pharmaceuticals and chemicals 23%, dealers and retail 18% and healthcare 8%. Argon and mixtures were 16% of gas sales, up from about 10% a year earlier. Installed capacity is 915 TPD bulk and 1,018 TPD on-site.",
+  "new": [
+   {
+    "name": "BHEL 1,200 TPD air separation unit EPC contract (coal gasification)",
+    "kind": "order",
+    "what": "In September 2026 BHEL awarded Ellenbarrie a turnkey contract to design, supply, erect and commission a 1,200 TPD cryogenic air separation unit. The unit is for BHEL's coal-to-ammonium-nitrate project at Jharsuguda, Odisha. It is the largest unit the company has undertaken; its biggest so far was about 600 TPD. Ellenbarrie will hand the plant over to BHEL rather than own and operate it, and revenue will sit in the project engineering segment. Management says the order gives it the credentials for coal gasification and could lead to large on-site contracts where it owns the plant.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Awarded 28 September 2026; execution from Q3 FY27 over eight quarters, commissioning expected in FY29",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 480.7,
+     "capex_cr": null,
+     "target": "executed over eight quarters; more revenue in quarters 5 to 8 than 1 to 4, with quarter 1 being Q3 FY27",
+     "market": "coal gasification needs large volumes of oxygen and large air separation units (no size stated)"
+    },
+    "numbers_note": "The presentation gives INR 4,807 mn (₹480.7 crore). The call calls it a 480 crore contract.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹480.7 crore over eight quarters averages about ₹60 crore a quarter, back-loaded into Q3 FY28 to Q2 FY29. That compares with total quarterly sales of ₹114 crore and annual sales of ₹381 crore. This share applies to peak execution; the revenue ends at commissioning in FY29 unless more such orders follow.",
+    "earnings_effect": "Lower margin than the gases business. Management indicated high single digits to low double digits, needing working capital but no long-term capital. Consolidated margin will therefore look lower while this revenue is booked.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Another major development was the award of a 480 crore contract from BHEL towards the end of September."
+     },
+     {
+      "doc": "P1",
+      "quote": "Won a INR 4,807 mn order from BHEL in September 2026 to supply and erect a 1,200 TPD cryogenic ASU on Turnkey basis"
+     },
+     {
+      "doc": "T1",
+      "quote": "these EPC contracts will carry a lower margin than our core gases business"
+     }
+    ],
+    "watch": "The company has never built a plant of this size, and the project depends on BHEL's coal gasification project proceeding on time."
+   },
+   {
+    "name": "Merchant plants in North and Central/West India",
+    "kind": "geography",
+    "what": "Ellenbarrie is building two merchant (bulk liquid) plants outside its historic eastern and southern markets: a 220 TPD plant in North India and a plant in Central/West India. Together they are about 450-500 TPD and are funded by about ₹450 crore of capex in FY27-FY28. The Central India site will also carry the solar gases facility. Both plants are delayed by about a year from IPO-time plans because of land allotment and approvals. They are now expected to go live around mid-FY28, with revenue from H2 FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned since at least the November 2025 call; construction started by August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 450,
+     "target": "revenue contribution from H2 FY28; 6 to 8 quarters to ramp up a merchant plant",
+     "market": "India industrial gases market of about 15,000 crore growing at about 10% (industry report cited in T4)"
+    },
+    "numbers_note": "Capex guidance is ₹250 crore for FY27 and ₹200 crore for FY28, covering both plants.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A comparable 220 TPD merchant plant (Uluberia 2) was stated to have revenue potential of 100-plus crore. Two plants of 450-500 TPD could therefore add over ₹200 crore at full use against ₹381 crore of sales today. With revenue starting in H2 FY28 and a 6-8 quarter ramp, they will likely be only partly ramped about three years out. The chairman put total potential at about ₹800 crore including these plants.",
+    "earnings_effect": "Not stated specifically. Management says new plants are more power-efficient, which supports its roughly 40% gases-segment margin target. Ramp-up periods carry under-used capacity.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "No, we have started the construction, and these plants would together be of approximately 450 to 500 tons per day cumulatively across the two plants."
+     },
+     {
+      "doc": "T1",
+      "quote": "These have been delayed mainly due to the land allotment by the respective state governments and statutory approvals."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect revenue contribution from H2, and we expect these plants to sort of come live around the middle of the year."
+     }
+    ],
+    "watch": "These are new markets where competitors already operate and no capacity is contracted in advance, and the timeline has already slipped by about a year."
+   },
+   {
+    "name": "Solar and specialty gases",
+    "kind": "business_line",
+    "what": "Ellenbarrie is adding gases used in solar cell making to its range. These include ultra-high-purity oxygen and nitrogen, which it makes itself, and imported gases such as silane, ammonia and nitrous oxide, which it will debulk into smaller containers and distribute. It has signed a couple of solar customers. A debulking and warehousing facility is planned at the Central India plant.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contracts reported from about Q2 FY26 (three contracts closed per November 2025 call); facility tied to the FY28 Central India plant",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "solar gases, for solar and semicon would be a bigger part of our kitty in times to come",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, contract value or capacity figure for this line.",
+    "earnings_effect": "Traded gases are expected to earn margins in the teens, or 15-20%. That is well below the roughly 39% gases-segment margin. Manufactured ultra-high-purity gases earn above the company average.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On solar gases, we do have a plan in a central India location to have solar gases available, not quite electronic gases but solar gases which is an addition to our portfolio."
+     },
+     {
+      "doc": "T4",
+      "quote": "we've already signed up with a couple of companies and we are actively working with several more and hope to conclude a few more contracts in the coming quarters."
+     },
+     {
+      "doc": "T4",
+      "quote": "the margins would become like your typical trading and service in terms of last mile delivery that sort of margin which would be in the teens."
+     }
+    ],
+    "watch": "This is a low-margin trading business that depends on a delayed plant, against larger players that have already won most legacy contracts."
+   },
+   {
+    "name": "Durgapur 325 TPD on-site plant for Jai Balaji",
+    "kind": "capacity",
+    "what": "Ellenbarrie built a 325 TPD air separation unit at Jai Balaji Industries' steel plant in Durgapur, West Bengal. It runs under a 15-year take-or-pay supply contract and was commissioned on 25 September 2026. It brings a fixed monthly revenue from Q3 FY27 with no ramp-up needed, and lifts on-site capacity above 1,000 TPD.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Contract signed 14 February 2025; commissioned 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "full quarter of revenue from Q3 FY27",
+     "market": null
+    },
+    "numbers_note": "The presentation lists the plant as 320 TPD; the exchange filing says 325 TPD.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for the plant. The company only says it is a fixed monthly amount and that on-site revenue was about 20% of revenue earlier.",
+    "earnings_effect": "Management says on-site revenue carries a higher EBITDA margin than bulk revenue.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "We are pleased to announce that the plant has now been successfully commissioned today i.e. 25th September, 2026 and revenues from the plant shall therefore commence from September 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "This is an important addition to our on-site portfolio and takes our total installed capacity for on-sites to more than 1,000 tons per day."
+     },
+     {
+      "doc": "T4",
+      "quote": "I think we are also building up more on-site capacity which will come in which has a higher EBITDA margin profile just in terms of EBITDA as a percentage of revenue."
+     }
+    ],
+    "watch": "Revenue depends on a single steel customer, and a start-up date dispute with an earlier on-site customer cost ₹1.5 crore in Q4 FY26."
+   },
+   {
+    "name": "Uluberia 2 merchant plant (220 TPD)",
+    "kind": "capacity",
+    "what": "Ellenbarrie commissioned a 220 TPD merchant plant at Uluberia, West Bengal in January 2026. It is ramping up and is the main driver of the 28% year-on-year revenue growth in Q2 FY27, together with Kurnool. It adds argon output, which has helped lift argon to about 16% of gas sales. Some capacity is still spare.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commenced operations January 2026 (Q4 FY26)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenue potential of 100 plus crores",
+     "market": null
+    },
+    "numbers_note": "A capex of about ₹160 crore was cited in an analyst's question in T4/T5, not stated by management, so it is left null.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management confirmed revenue potential of 100-plus crore for the plant at full use, against ₹381 crore of trailing sales. Part of this is already in current sales.",
+    "earnings_effect": "Management says newer plants use less power per unit, which supports margins. Operating leverage should rise as utilisation improves.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "the new plant (Uluberia – II) which has been set up at Uluberia, West Bengal with a capacity of 220 TPD had commenced operations."
+     },
+     {
+      "doc": "T5",
+      "quote": "I think the revenue potential of 100 plus crores you know still holds."
+     },
+     {
+      "doc": "T1",
+      "quote": "there is also some spare capacity available in the recently commissioned merchant plant Uluberia 2."
+     }
+    ],
+    "watch": "The pace of ramp-up in a merchant market and argon prices will decide how fast the plant reaches its potential."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-28",
+    "what": "Supply and erection of a 1,200 TPD cryogenic air separation unit for a coal-to-ammonium-nitrate project at Jharsuguda, Odisha",
+    "customer": "Bharat Heavy Electricals Limited (BHEL)",
+    "value_cr": 480.7,
+    "new_segment": true,
+    "doc": "F017",
+    "quote": "The Capacity of the ASU is 1200 TPD and the date of award 28th September, 2026."
+   },
+   {
+    "date": "2025-02-14",
+    "what": "15-year take-or-pay on-site gas supply agreement for a 325 TPD air separation unit at Durgapur, commissioned 25 September 2026",
+    "customer": "Jai Balaji Industries Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F016",
+    "quote": "The agreement provides long-term recurring revenue visibility through a take or pay type contractual structure."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-10",
+    "kind": "partnership",
+    "with": "Pattikonda Renewables Private Limited (captive generating company formed with Ecoren Energy India)",
+    "what": "Power delivery and offtake agreement for a 6 MW wind-solar hybrid plant in Ananthapur, Andhra Pradesh. Management describes it as a long-term renewable power agreement covering about 55-60% of one unit's power. An analyst cited a 26% stake for ₹7.08 crore, but the company did not state that figure itself.",
+    "opens": "Cheaper captive renewable power for a southern plant; management says grid power costs 50-60% more than the PPA rate",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "signed the Power Delivery and Offtake Agreement with Pattikonda Renewables Private Limited (Captive Generating Company) on January 10, 2026 at 11:00 A.M. IST."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Coal gasification projects create demand for very large air separation units",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Part of Coal Gasification Mission, BHEL is setting up first commercial scale coal-to-ammonium nitrate plant at Jharsuguda, Odisha - our ASU is a key component for that project"
+   },
+   {
+    "condition": "Argon prices have recovered from Q3 FY26 lows, when weak steel demand and captive-plant oversupply depressed them; argon's share of gas sales is up to the mid-teens",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We had also indicated the contribution of argon will go up, which it has, into the mid-teens region around 14-16%."
+   },
+   {
+    "condition": "Steel makers are outsourcing gas production to specialist suppliers, which supports long on-site contracts",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Steel manufacturers offloading gas production to specialized players"
+   },
+   {
+    "condition": "Higher diesel prices raised transport costs; the company expects to pass them on with a 2-3 month lag",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "higher transportation costs arising from increased diesel prices and some longer distance deliveries."
+   },
+   {
+    "condition": "Renewable and exchange power is cheaper than grid power, lowering the main cost",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The grid pricing is about 50 to 60% higher than the PPA pricing"
+   }
+  ],
+  "summary": "The biggest new item is a ₹480.7 crore turnkey contract from BHEL for a 1,200 TPD air separation unit for coal gasification, awarded in September 2026. It equals about 1.3 times the company's ₹381 crore annual sales and runs over eight quarters to FY29, with most revenue in the second half. It will add substantial but lower-margin revenue (high single to low double digits, versus about 39% in gases). It will also dilute consolidated margins, and it ends unless follow-on on-site coal gasification contracts come. Capacity is also growing in Ellenbarrie's existing business. The Uluberia 2 merchant plant (revenue potential of 100-plus crore) is ramping up and drove 28% growth in Q2 FY27. The Durgapur on-site plant began take-or-pay revenue in September 2026. Two merchant plants in North and Central India, a new geography backed by ₹450 crore of capex, are delayed by about a year and should contribute only from H2 FY28. A solar specialty gases line has a couple of customers but no stated size and teen-level margins. What remains unproven is execution on a plant twice the company's previous largest, ramp-up in new regions against established rivals, and argon price swings.",
+  "nothing_new_because": null
+ }
+}

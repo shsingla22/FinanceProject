@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## BSOFT — Birlasoft Ltd.
 
@@ -8,12 +8,12 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Chief Executive Officer and Managing Director** | Angan Guha (resignation; last day 2026-12-07) | Madhavan Hariharan (group company; from 2026-12-08) | announced, not yet effective | 2026-11-06 |
+| **Chief Executive Officer and Managing Director** | Angan Guha (resignation; last day 2026-12-07) | Madhavan Hariharan (group company; from 2026-12-08) | effective | 2026-11-06 |
 
-- **Why Angan Guha is leaving, in the filing's words:** “I am hereby resigning from the post of Managing Director and CEO due to personal reasons .”
-- In the documents: “Mr. Guha will accordingly cease to be a Director, CEO and MD and Key Managerial Personnel of the Company with effect from the close of business hours on December 7, 2026.” — [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · +1 more
+- **Why Angan Guha is leaving, in the filing's words:** “I am hereby resigning from the post of Managing Director and CEO due to personal reasons.”
+- In the documents: “Madhavan succeeds Angan Guha, who led the company through an important phase of its evolution and growth.” — [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · +1 more
 
-*All 13 filing(s) read for the seats:* [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · [2026-09-11 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_98331_KMP_Doc.zip) · [2026-09-11 Cessation](https://nsearchives.nseindia.com/corporate/BSOFT_11092026180327_SEIntimationSMPResignation.pdf) · [2026-04-02 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_02042026112719_SEIntimationPR.pdf) · +7 more
+*All 12 filing(s) read for the seats:* [2026-11-06 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/BSOFT_06112026181237_SEIntimationsigned.pdf) · [2026-11-06 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_104160_KMP_Doc.zip) · [2026-11-06 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_06112026183311_SEIntimationPR.pdf) · [2026-09-11 Resignation of Director/KMP/SMP](https://nsearchives.nseindia.com/corporate/BSOFT_ROID_98331_KMP_Doc.zip) · [2026-09-11 Cessation](https://nsearchives.nseindia.com/corporate/BSOFT_11092026180327_SEIntimationSMPResignation.pdf) · [2026-04-02 Press Release](https://nsearchives.nseindia.com/corporate/BSOFT_02042026112719_SEIntimationPR.pdf) · +6 more
 
 ### 2. Financials — the last three years
 
@@ -36,8 +36,6 @@
 | Working-capital days | 39.0 | 32.0 | 38.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/BSOFT.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹330.30 on 2026-11-05 (the close before) → ₹303.50 on 2026-11-26: **-8.1%**; Nifty 500 +3.7% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 

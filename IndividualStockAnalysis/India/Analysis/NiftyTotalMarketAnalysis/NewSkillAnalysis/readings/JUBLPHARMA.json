@@ -1,0 +1,983 @@
+{
+ "symbol": "JUBLPHARMA",
+ "stamp": "784941d967610411208d2e5dac70bd9e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:28:50",
+ "usage": {
+  "input": 51330,
+  "output": 17585,
+  "seconds": 136
+ },
+ "cost_usd": 0.5570200000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9011.0,
+   "sales_prev_ttm_cr": 7618.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2370.0,
+   "sales_growth_latest_quarter": 0.20549338758901325,
+   "opm_pct": 10.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 408
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867315",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106644317",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106458779",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106459281",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106461964",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'updates'.",
+    "doc_id": "106464401",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Delay/default in the payment of fines/penalties/dues etc. to authority — Delay/default in the payment of fines/penalties/dues etc. to authority",
+    "doc_id": "106477492",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Jubilant Generics Limited - Order passed by the Assistant Commissioner Central GST Division, Roorkee'.",
+    "doc_id": "106479587",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106482884",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483795",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Updates — 'Special Window for Re-lodgement of Transfer Requests of Physical Shares '.",
+    "doc_id": "106486323",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Jubilant Pharmova Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523244",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release alongwith Earnings Presentation on the financials and operational performance of the Company for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106523274",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106535079",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Submission of communication sent to shareholders relating to notice of transfer of equity shares / dividend to Investor Education and Protection Fund Authority '.",
+    "doc_id": "106574912",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Jubilant Pharmova Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635845",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106635872",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 22, 2026.",
+    "doc_id": "106635874",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Appointment — Appointment of Mr. Ashish Mukkirwar as Chief Financial Officer of the company w.e.f. May 23, 2026.",
+    "doc_id": "106635899",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — a press release dated May 22, 2026, titled \"Press Release\".",
+    "doc_id": "106635905",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation — Resignation of Mr. Arun Kumar Sharma as Chief Financial Officer of the company w.e.f. May 22, 2026.",
+    "doc_id": "106635909",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Appointment — Appointment of Mr. Priyavrat Bhartia as Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106635919",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Appointment — Appointment of Mr. Arjun Shanker Bhartia as Joint Managing Director of the company w.e.f. Jun 01, 2026.",
+    "doc_id": "106635920",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106636779",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106636982",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates - USFDA Inspection Update - Contract manufacturing facility at Montreal, Canada",
+    "doc_id": "106648293",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667429",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106672766",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106676260",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106681985",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700023",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700470",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-19",
+    "title": "General Updates — General Updates - Newspaper Advertisements - Dispatch of Postal Ballot",
+    "doc_id": "106702880",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Jubilant Pharmova Limited has informed the Exchange - Submission of Copies of Newspaper Publications - Annual General Meeting of Jubilant Pharmova Limited scheduled to be held on Wednesday, August 26, 2026 through Video Conferencing/Other Audio Visual Means.",
+    "doc_id": "106715441",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — Jubilant Pharmova Limited has informed the Exchange - Communication sent to Shareholders relating to notice of transfer Shares/Dividend to IEPF",
+    "doc_id": "106716098",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — Jubilant Pharmova Limited has informed the Exchange - Submission of Copies of Newspaper Advertisement relating to Notice to Shareholders - Transfer of equity shares/dividend to IEPF",
+    "doc_id": "106717842",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates-Intimation regarding letter(s) dispatched to the shareholders whose email IDs are not registered, for AGM Notice, TDS Communication and Annual Report of the Company for FY 2025-26",
+    "doc_id": "106721167",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates - Intimation to shareholders about deduction of tax at source (TDS) on Final Dividend for FY 2025-26, if approved by the members at the ensuing AGM",
+    "doc_id": "106721169",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-02",
+    "title": "General Updates — General Updates - Newspaper advertisements titled 'Notice of 48th Annual General Meeting, E-voting, Record Date and Final Dividend Information",
+    "doc_id": "106721299",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Jubilant Pharmova Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106735322",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"The Company has informed the Exchange regarding press release dated August 10, 2026\".",
+    "doc_id": "106735357",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-23",
+    "title": "General Updates — General Updates-USFDA Approval for Line 3, Contract manufacturing facility, Spokane, U.S.A",
+    "doc_id": "106753639",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760138",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — General Updates - Receipt of Show Cause Notice by Jubilant Pharmova Limited - GST",
+    "doc_id": "106763924",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106779304",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106798681",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106811744",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 12, 2026 for the Issuance of Secured / Unsecured, Listed, Rated, Redeemable Non-Convertible Debentures (NCDs) on Private Placement Basis",
+    "doc_id": "106814158",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "General Updates — Issuance of Secured / Unsecured, Listed, Rated, Redeemable Non-Convertible Debentures (NCDs) on Private Placement Basis",
+    "doc_id": "106814176",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"Jubilant Therapeutics Announces Oral Presentation of Preliminary Phase 1 Clinical Data for JBI-802, a First-in-Class Oral Dual LSD1/HDAC6 Inhibitor, in Essential Thrombocythemia and Related Myeloproliferative Neoplasms at the 68th ASH Annual Meeting\".",
+    "doc_id": "106854466",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Jubilant Pharmova Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106859777",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Press Release — a press release dated November 13, 2026, titled \"Press Release on financial Results\".",
+    "doc_id": "106859787",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106865353",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106874354",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jubilant Pharmova is an Indian pharmaceutical group with sales of ₹9,011 crore over the four quarters to September 2026, up from ₹7,618 crore in the four quarters before. It has six businesses. Radiopharmaceuticals covers the Ruby-Fill rubidium generator, SPECT cold kits and US radiopharmacies. Allergy immunotherapy is about 90% US. CDMO sterile injectables runs fill-finish lines at Spokane, US, and a troubled plant at Montreal, Canada. CRDMO covers APIs and drug discovery; discovery grew 15% in FY2026 to 'north of Rs.650 Crores', roughly 8% of FY2026 sales of ₹8,280 crore. The other two are generics (US and other markets) and a small proprietary novel drugs unit. The documents do not give the share of sales for the other segments. Group margins have fallen sharply: the EBITDA margin was 10.7% in Q2 FY2027 against 17.8% a year earlier. The causes are the loss of high-margin SPECT supply from Montreal, losses at the Montreal plant (which is under a US FDA warning letter) and start-up costs on new lines.",
+  "new": [
+   {
+    "name": "Spokane Line 3 isolator fill-finish line (CDMO sterile injectables)",
+    "kind": "capacity",
+    "what": "Line 3 is a new isolator-based sterile fill-finish line at the Spokane, US plant. Its customers are mostly drug makers with complex biologics. It earned about $20 million in Q2 FY2027, mainly from transferring more than 13 customer products onto the line. The US FDA approved the first commercial product on Line 3 in August 2026, and the company has signed one of the world's largest oncology products onto it. This new capacity is the main source of the company's sales growth today.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Tech-transfer revenue began in FY2026. The first commercial product approval was received in August 2026.",
+    "numbers": {
+     "revenue_cr": 170,
+     "revenue_period": "Q2 FY2027 (about US$20 million)",
+     "share_of_sales_pct": 7.2,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Peak revenue of $80 to $90 million a year, reached one-and-a-half to two years earlier than originally projected. FY2027 guidance in May 2026 was about $60 to $80 million.",
+     "market": "Strong demand for US isolator capacity."
+    },
+    "numbers_note": "US$ converted at 85 per US$, because the documents give no rate. The share is ₹170 crore set against Q2 FY2027 sales of ₹2,370 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated peak of $80-90 million is about ₹680-765 crore a year at 85 per US$. That is roughly 8% of trailing sales of ₹9,011 crore. The Q2 run-rate of $20 million a quarter is already close to this.",
+    "earnings_effect": "Margins are lower today because tech-transfer work carries higher labour costs and Line 3 costs are not yet fully absorbed. Management expects a gradual improvement in FY2028 as revenue mixes tech-transfer and commercial work. It expects a significant margin improvement in FY2029, when commercial production dominates.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In terms of Q2, we reported that we saw approximately $20 million in revenue coming specifically from Line 3 and again, this is coming from the 13 plus projects and 5 plus customers that we have currently doing tech transfer programs."
+     },
+     {
+      "doc": "F040",
+      "quote": "USFDA has given its approval for the commercial batch manufacturing of the first product on Line 3 of Jubilant HollisterStier LLC contract manufacturing facility located in Spokane, U.S.A."
+     },
+     {
+      "doc": "T1",
+      "quote": "But as commercial production happens significantly in FY2029, that is when you can expect a significant improvement in margins."
+     }
+    ],
+    "watch": "Revenue is still mostly one-off tech-transfer work, so the line has to convert to steady commercial supply before its margins rise."
+   },
+   {
+    "name": "Spokane Line 4 isolator fill-finish line",
+    "kind": "capacity",
+    "what": "Line 4 is a second new isolator fill-finish line at Spokane. Its build-out is complete and media fills for the filling line were finished this quarter. The company has 23 active customer proposals for Line 4 capacity. It expects to start tech transfers of one or two projects by Q4 FY2027 and says it is applying the lessons from Line 3.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Built through FY2026-FY2027. Tech transfers are due to start by Q4 FY2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1989,
+     "target": "Peak revenue attainment of 80 to 90 million for Line 4 in one-and-a-half to two years, as for Line 3.",
+     "market": "Strong demand for US isolator capacity. 23 active proposals."
+    },
+    "numbers_note": "The capex of about $200 million spent plus $34 million remaining (as of May 2026) is converted at 85 per US$.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated peak of $80-90 million is about ₹680-765 crore at 85 per US$. That is roughly 8% of trailing sales of ₹9,011 crore, if the peak is reached within the three years.",
+    "earnings_effect": "Management has not yet guided on margins. It was asked whether Line 4 will dilute margins in its first quarters and said it would come back with specific guidance. Line 3's pattern suggests lower margins during tech transfer.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have 23 active proposals right now with customers for Line 4 capacity buys."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are still on track to start tech transfers, tech transfers of a project or two by the fourth quarter of fiscal year 2027."
+     },
+     {
+      "doc": "T2",
+      "quote": "The key projects include Spokane Line 4, where we have done almost $200 million capex and $34 million is remaining there."
+     }
+    ],
+    "watch": "No Line 4 customer contract has been stated yet, only proposals."
+   },
+   {
+    "name": "Montreal Line 5 fill-finish line",
+    "kind": "capacity",
+    "what": "Line 5 is a new isolator fill-finish line under construction at the Montreal contract-manufacturing plant. That plant currently has no third-party revenue and is under FDA remediation. Revenue from Line 5 is expected from FY2029.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex was under way by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 969,
+     "target": "Revenue from line 5 starting in FY2029.",
+     "market": null
+    },
+    "numbers_note": "The $27 million spent plus $87 million pending is converted at 85 per US$.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target for Line 5.",
+    "earnings_effect": "Montreal lost more than ₹80 crore in Q2 FY2027 and about ₹157 crore in H1 FY2027. Management expects H2 losses to be lower and a meaningful reduction in FY2028. It gives no stated margin for Line 5.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Montreal Line 5, the capex is going on, $27 million has been done, $87 million is pending there."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are going to start to see revenue from line 5 come in FY2029, as we start the media fills there."
+     }
+    ],
+    "watch": "The line sits in a plant still under an FDA warning letter."
+   },
+   {
+    "name": "Ruby-Fill rubidium PET generator growth and capacity doubling",
+    "kind": "product",
+    "what": "Ruby-Fill is a cardiac PET imaging generator sold on a razor-and-blade model: once the system is installed, a generator is delivered every six to seven weeks. It is growing about 30-35% a year in a market growing about 10%, with rising share and price. In October 2026 the company announced a CAD 94.5 million investment at Kirkland, Québec to double Ruby-Fill production capacity. The Government of Canada is contributing CAD 23.8 million.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Older product. The capacity expansion was announced on 2026-10-08.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Capacity to come online in the back half of FY2029. Peak utilization is expected to generate an ROCE of more than 20% on the investment.",
+     "market": "The market is growing at roughly 10%."
+    },
+    "numbers_note": "Capex is CAD 94.5 million (CAD 23.8 million government support). It is not converted because the documents give no CAD rate. The 30% growth figure is Q2 FY2027 annualized.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company does not disclose Ruby-Fill revenue, so its share of sales cannot be sized.",
+    "earnings_effect": "Ruby-Fill's margins are lower than the radiopharma segment average, so its rising share has pulled segment margins down from about 40% to 32%. Its own margin is rising by low single digits a year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we look at Ruby, we have been projecting for a while that we are seeing roughly 35% year-over-year growth, and Q2 was 30% annualized again."
+     },
+     {
+      "doc": "F045",
+      "quote": "Specifically, the investment is aimed to double the production capacity of its flagship product RUBY-FILL®."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the capacity to come online in the back half of FY2029, and we expect a peak utilization to generate an ROCE of more than 20% on that investment."
+     }
+    ],
+    "watch": "The new capacity arrives only in late FY2029, and Ruby-Fill's growth dilutes radiopharma margins."
+   },
+   {
+    "name": "New network of six PET radiopharmacies (cyclotron sites)",
+    "kind": "capacity",
+    "what": "The company is building six new PET manufacturing radiopharmacies, adding to three existing PET sites for a nine-site network. Cyclotrons are deployed at five sites and three are in final qualification. It has signed a distribution contract for a leading PET product and a deal with a large PET provider with committed volumes. Management describes these sites as working like a contract-manufacturing business, with substantially better margins than its SPECT pharmacies.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Capex was under way by May 2026. The first sites are expected online in Q3 FY2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 612,
+     "target": "First site online in Q3 FY2028, with two to three sites that quarter and the other three in the following two quarters. Sites take about three to four years to reach peak.",
+     "market": null
+    },
+    "numbers_note": "The $22 million spent plus $50 million pending (May 2026) is converted at 85 per US$.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give revenue or margin per site.",
+    "earnings_effect": "Management says the cyclotrons are substantially more profitable than the SPECT pharmacy sites and significantly EBITDA positive. The new sites go through start-up costs first.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we look at the six sites that we are bringing on, at this point, we have cyclotron deployed at five of them, with one more coming on shortly."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the first of the sites to come online in Q3 FY2028."
+     },
+     {
+      "doc": "T2",
+      "quote": "PET pharmacies also going and capex $22 million is done, $50 million is pending there."
+     }
+    ],
+    "watch": "Commercial start depends on FDA pre-approval inspections. In May 2026 the company expected the first three sites 'next year', and T1 now says Q3 FY2028 onward."
+   },
+   {
+    "name": "I-131 MIBG radiotherapy for paediatric neuroblastoma",
+    "kind": "product",
+    "what": "MIBG is a full NDA (new drug application) radiotherapy for an ultra-rare paediatric cancer, with orphan drug designation. The pivotal trial is closed and its blinded independent review is under way. The company plans to launch it itself through its radiopharmacies.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The pivotal trial is completed. The filing is pending.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "File the NDA in Q4 of 2027 or very early in the following quarter.",
+     "market": "Pediatric ultra-rare disease drug."
+    },
+    "numbers_note": "In May 2026 (T2) the filing was expected in H2 FY2027, with a six-month accelerated review. In November (T1) the filing is 'Q4 of 2027 or very early in the following quarter', and the baseline is one CRL (complete response letter) with 13-14 months to approval. The timeline appears to have slipped.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue sizing for MIBG.",
+    "earnings_effect": "Management says first-year NDA launches need sales and marketing investment as they ramp.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The blinded independent review is progressing well, and we are on track to file our NDA in Q4 of 2027 or very early in the following quarter."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now, we continue to expect that we will file MIBG's NDA in the second half of FY2027."
+     }
+    ],
+    "watch": "The filing date has drifted, and approval is not assumed in the first cycle."
+   },
+   {
+    "name": "Other new radiopharma pipeline products (two NDA launches)",
+    "kind": "product",
+    "what": "The company has moved its radiopharma pipeline out of the Montreal plant to third-party contract manufacturers. It expects exhibit batches for two non-MIBG pipeline products. Management speaks of two significant launches in the back half of 2028. One product planned for FY2027 was pulled.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pipeline products are in development, with launches planned for FY2028-FY2029.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "New products planned to be launched in FY2028 and FY2029.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figures for the pipeline.",
+    "earnings_effect": "Management says the launches will add to margin but will carry some SG&A cost.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Finally, we have two significant launches in the back half of 2028, and as you know, launches will be accretive to margin but will have a bit of SG&A associated."
+     },
+     {
+      "doc": "T2",
+      "quote": "We expect that the key pipeline products will see exhibit batches this year for the two other non MIBG new pipeline products."
+     }
+    ],
+    "watch": "Most third-party contract manufacturers lack experience with radiopharmaceuticals, and one launch has already slipped."
+   },
+   {
+    "name": "JBI-802 novel oncology molecule",
+    "kind": "product",
+    "what": "JBI-802 is a first-in-class oral dual LSD1/HDAC6 inhibitor. It is in a Phase 1/2 trial for essential thrombocythemia and related blood cancers. Data on 12 patients was presented at SOHO, and an oral presentation at ASH was scheduled for December 2026. The company may later monetise it through an IPO, venture capital or out-licensing.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase 1/2 data was presented in 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an early-stage clinical asset with no revenue sizing.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "Jubilant Therapeutics Announces Oral Presentation of Preliminary Phase 1 Clinical Data for JBI-802, a First-in-Class Oral Dual LSD1/HDAC6 Inhibitor, in Essential Thrombocythemia and Related Myeloproliferative Neoplasms at the 68th ASH Annual Meeting"
+     },
+     {
+      "doc": "T1",
+      "quote": "So, as you know, currently, the product is in phase 1/2 clinical trial, so, we want to complete this trial on our own and have sufficient data available with us"
+     }
+    ],
+    "watch": "The data covers only 12-17 patients, and management itself calls its 'best in class' view speculation."
+   },
+   {
+    "name": "Custom API manufacturing for big pharma at Nanjangud",
+    "kind": "customer_class",
+    "what": "The API (bulk drug) business is moving from selling generic APIs to making APIs under contract for large drug companies at its Nanjangud site. It serves one such customer, for an off-patent product, and is in talks with a second big pharma company. Spare capacity means this work adds to existing business rather than replacing it.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Under way by FY2026. Commercialisation of the second product is likely around FY2029.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "API EBITDA margin is around 15% today and is expected to go up, driven by custom manufacturing revenue.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figures.",
+    "earnings_effect": "Management expects higher revenue and better plant utilisation, and therefore margin expansion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As we speak, we already are serving one customer for custom manufacturing of their API for off-patent product and there are discussions happening with one more big pharma to get one of their product API manufactured at our API site in Nanjangud"
+     },
+     {
+      "doc": "T1",
+      "quote": "it will help us grow revenue, plus, it will help us have better utilization of the plant, which will result in margin expansion as well."
+     }
+    ],
+    "watch": "Only one customer is confirmed, and the second is still in discussion."
+   },
+   {
+    "name": "Generics launches from new ANDA approvals and in-licensed products",
+    "kind": "product",
+    "what": "The generics business has won 13 US product approvals (ANDAs) since April 2024 and launches six to eight products a year. It also sells in-licensed finished products through its own sales front ends and moves some products to sites other than Roorkee. A tentative US approval for Pantoprazole oral suspension depends on a patent expiry expected in December 2026.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Approvals have come since April 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 13,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Doubling of revenue and 15% to 17% EBITDA margin (Vision 2030). Six to eight launches each year.",
+     "market": null
+    },
+    "numbers_note": "The 13% growth is the generics segment's FY2026 revenue growth (T2).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Generics revenue is not stated in the documents.",
+    "earnings_effect": "Margins are improving. The segment reached double-digit EBITDA margin in FY2026 and is targeting 15-17%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we have secured approval of 13 ANDAs from our pipeline since April 2024 when we had received the closure of the previous US FDA inspection VAI"
+     },
+     {
+      "doc": "T1",
+      "quote": "There are some products which we are in-licensing as fully packed products, which we are using our front ends to launch."
+     },
+     {
+      "doc": "F027",
+      "quote": "has received a tentative approval from the USFDA for Pantoprazole Sodium Delayed Release Oral Suspension, 40 mg per packet."
+     }
+    ],
+    "watch": "This is incremental launch activity in a price-competitive market, not a new business."
+   },
+   {
+    "name": "Allergy immunotherapy expansion outside the US (Europe)",
+    "kind": "geography",
+    "what": "The allergy business is about 90% US, a market growing 3-5% a year. The company is pushing to raise its small share in Europe and other non-US markets. Management names non-US volume growth as the main driver of the segment's 12% growth in FY2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Drove FY2026 growth.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "US allergy market growing about 3% to 5%. The European market size was not given."
+    },
+    "numbers_note": "Non-US is about 8-10% of allergy revenue. The allergy segment's own revenue is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Allergy segment revenue is not given, so non-US allergy sales cannot be sized against company sales.",
+    "earnings_effect": "Allergy margins are expected to improve on higher production volumes at Spokane. No margin is given for non-US sales.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So, our share in Europe is very low and we are making a concerted effort to grow that number."
+     },
+     {
+      "doc": "T2",
+      "quote": "For FY2026, major driver is the growth in the non-US markets or higher sales, higher volumes in the non-US market and plus little bit of higher share in the US market."
+     }
+    ],
+    "watch": "The base is small and the size of the European opportunity was not quantified."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-05-22",
+    "what": "Onboarded one of the world's largest oncology products for fill-finish on Spokane Line 3, under a Master Services Agreement with a large pharma customer.",
+    "customer": "Unnamed large pharma customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We signed Master Services Agreement with one of large pharma customers for one of largest global oncology products."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Deal with one of the largest PET providers, with committed volumes for the new PET radiopharmacies. This may be the same agreement as the distribution contract below.",
+    "customer": "Unnamed large PET provider",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "As we announced, we have signed a deal with one of the largest PET providers category, which has committed volume deliverables, and we are starting the tech transfer packages now."
+   },
+   {
+    "date": "2026-11-16",
+    "what": "Distribution contract for a leading PET product for the new PET radiopharmacy network.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We signed a distribution contract for a leading PET product for our new PET radiopharmacies."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-08",
+    "kind": "partnership",
+    "with": "Government of Canada (Strategic Response Fund)",
+    "what": "Government co-funding of the CAD 94.5 million Kirkland, Québec expansion.",
+    "opens": "Doubled Ruby-Fill production capacity, partly funded by the government.",
+    "value_cr": null,
+    "doc": "F045",
+    "quote": "The Government of Canada will provide a financial support of CAD 23.8 million to this project through the Strategic Response Fund’s innovation funding stream."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Third-party contract manufacturers (unnamed)",
+    "what": "The radiopharma pipeline has been moved from the company's own Montreal plant to an outside contract-manufacturing network.",
+    "opens": "A route to new radiopharma launches that does not depend on the Montreal plant.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we have taken the entire pipeline out of CMO Montreal and put it in a third party CMO network."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Unnamed product partners",
+    "what": "In-licensing of finished generic products to sell through the company's own sales front ends.",
+    "opens": "More generic launches without in-house development spending.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "There are some products which we are in-licensing as fully packed products, which we are using our front ends to launch."
+   },
+   {
+    "date": "2025-12-30",
+    "kind": "acquisition",
+    "with": "Jubilant Pharmaceuticals Inc., Canada (newly formed subsidiary)",
+    "what": "Initial investment that makes this new Canadian company a step-down wholly owned subsidiary. It has not yet started operations.",
+    "opens": "Not stated.",
+    "value_cr": 0.2,
+    "doc": "F007",
+    "quote": "has made an investment of CAD 30,000 (approx. INR 0.20 crores) in Jubilant Pharmaceuticals Inc., Canada today, i.e. December 30, 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising demand for US-based isolator fill-finish capacity, helped by geopolitical uncertainty and consolidation among suppliers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "We are seeing an increase in demand specifically for US isolator capacity, and fortunately, we can meet that demand."
+   },
+   {
+    "condition": "A US FDA warning letter at the Montreal plant, which brings remediation costs and no third-party revenue.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "once you get a warning letter, there is a cost to do that initial response in an effort to make sure that you put your best way forward and maintain the ability to continue manufacturing at that site."
+   },
+   {
+    "condition": "Shortage of the company's own high-margin SPECT radiopharma products because of Montreal production problems. Supply is expected to stabilise in H2 FY2027.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "our EBITDA margins declined year-on-year, primarily due to the unavailability of high-margin SPECT radiopharma products in the radiopharma business."
+   },
+   {
+    "condition": "A growing rubidium PET cardiac imaging market, with positive pricing and reimbursement.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Ruby-Fill® is in a very good place because the market is growing at roughly 10% and together with the market growing, our market share is also growing."
+   },
+   {
+    "condition": "Continued price pressure on generic APIs. Solvent prices are reportedly improving.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Shrikant, the API business, the pricing pressure still continues given the geopolitical scenario."
+   }
+  ],
+  "summary": "The main new element at Jubilant Pharmova is new sterile-injectable fill-finish capacity at Spokane. Line 3 already earned about $20 million (about ₹170 crore at 85 per US$) in Q2 FY2027, around 7% of sales, and its first commercial product was approved in August 2026. Line 4 is built and has 23 active customer proposals. Each line targets $80-90 million (about ₹680-765 crore) a year at peak, so together they could reach roughly 15% of current sales. Montreal Line 5 is expected to add revenue from FY2029. In radiopharma, Ruby-Fill is growing about 30% a year and its capacity is being doubled for late FY2029. Six new PET radiopharmacies are due from Q3 FY2028, and the MIBG NDA filing and two other launches are expected around 2027-2028. None of these radiopharma items has a stated revenue size. Smaller new strands are contract API manufacturing for big pharma (one customer so far), the JBI-802 clinical asset, generics in-licensing and allergy expansion in Europe. For now these investments are hurting earnings. The Q2 FY2027 EBITDA margin fell to 10.7% and Montreal lost about ₹157 crore in H1. H2 FY2027 margin guidance was cut from 17-18% in May to 'mid-teen' in November, and net debt is heading to about ₹4,000 crore against ₹1,952 crore stated in May. The larger margin gains depend on Lines 3 and 4 moving to commercial production in FY2028-FY2029, on Montreal's recovery and on regulatory approvals. None of these is proven yet.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,745 @@
+{
+ "symbol": "SYNGENE",
+ "stamp": "be1e79e160a06a6804ca8db764cf87d9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:36:31",
+ "usage": {
+  "input": 47874,
+  "output": 7990,
+  "seconds": 59
+ },
+ "cost_usd": 0.351296,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3522.0,
+   "sales_prev_ttm_cr": 3747.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 833.0,
+   "sales_growth_latest_quarter": -0.08562019758507133,
+   "opm_pct": 18.0,
+   "industry": "Healthcare Research, Analytics & Technology",
+   "broad_industry": "Healthcare Services",
+   "market_value_rank": 448
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106840062",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106729422",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608748",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106511659",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440393",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106831126",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716225",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106449214",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106475612",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106483276",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106493291",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Press Release — a press release dated January 19, 2026, titled \"Syngene International extends long-term research collaboration with Bristol Myers Squibb until 2035\".",
+    "doc_id": "106500396",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Syngene International Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505183",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"Nine months revenue from operations up 3% year-on-year to Rs. 2,702 Cr - Third quarter revenue from operations down 3% year-on-year to Rs. 917 Cr\".",
+    "doc_id": "106505187",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — Board meeting held on January 22, 2026.",
+    "doc_id": "106505195",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Intimation of amendment of Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information (UPSI) of the Company'.",
+    "doc_id": "106505229",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Updates — 'Board comments on fine levied by the Exchanges'.",
+    "doc_id": "106505247",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106536026",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106536030",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106536032",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106539205",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106551469",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106557673",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106572252",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106573394",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Syngene International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106604438",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Full-year revenue from operations up 3% to Rs. 3,739 Cr; Fourth quarter revenue from operations up 2% year-on-year to Rs. 1,037 Cr.\".",
+    "doc_id": "106604469",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106604479",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — 'Intimation of change in Key Managerial Personnel (KMP) to determine materiality of an event or information'.",
+    "doc_id": "106604500",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 18, 2026, regarding Voluntary liquidation of Syngene Manufacturing Solutions Limited, a Wholly Owned Subsidiary.",
+    "doc_id": "106628499",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — reminder letter to the Shareholders for claiming Unclaimed Dividends and updation of KYC Information.",
+    "doc_id": "106634174",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Email communication sent to Shareholders - TDS on Final Dividend",
+    "doc_id": "106672974",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Press Release — a press release dated July 01, 2026, titled \"Siddharth Mittal Appointed as Managing Director & CEO of Syngene International\".",
+    "doc_id": "106683515",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Intimation of Resignation letter of Mr. Peter Bains in terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )'.",
+    "doc_id": "106685938",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106689306",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Resignation — Resignation of M/s B S R & Co. LLP, Statutory Auditor of material subsidiary of the company w.e.f. July 07, 2026.",
+    "doc_id": "106690995",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106697381",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Syngene International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715625",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Q1 FY27 revenue from operations at Rs. 736 Cr; Operating EBITDA at Rs. 91 Cr\".",
+    "doc_id": "106715730",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Resignation — Resignation of Mr Kush Parmar as Independent Director of the company w.e.f. July 29, 2026.",
+    "doc_id": "106716106",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106716132",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106754516",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — Grant of Performance Share Units under Syngene Long Term Incentive Performance Share Plan (PSP) 2023 (Plan).",
+    "doc_id": "106765291",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — the Communication regarding remittance of final dividend for the FY 2025-26.",
+    "doc_id": "106777840",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation — Resignation of Mr. Pramuch Goel as Head Corporate Affairs & Communications and a member of Executive Committee (Senior Management Personnel) of the company w.e.f. close of business hours of September 21, 2026.",
+    "doc_id": "106786843",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106786861",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Intimation of cancellation of meeting with Analyst/Institutional Investors",
+    "doc_id": "106790702",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — Syngene International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830977",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106831051",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Syngene reports sequential revenue growth of 13% in Q2 FY27; Operating EBITDA margin improves by 6 percentage points\".",
+    "doc_id": "106831079",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106831120",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Sale or disposal — disposal of stake in O2 Renewable Energy V Private Limited",
+    "doc_id": "106873129",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — Shifting of Corporate Office of Registrar & Share Transfer Agent.",
+    "doc_id": "106874372",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Syngene International is a contract research, development and manufacturing organisation (CRDMO) and a listed subsidiary of Biocon. It provides drug discovery research, development and manufacturing of small and large molecules to pharmaceutical, biotech, animal health, consumer goods and chemicals clients. It has about 400 active clients, including 16 of the top 20 pharma companies, mostly in the US, Europe and Japan. Its offer runs across three lines: Research Services (discovery services, dedicated R&D centres, translational and clinical research), Large Molecule CDMO and Small Molecule CDMO, with campuses in Bengaluru, Hyderabad, Mangaluru and Baltimore (USA). The documents give no share of sales by segment. FY26 revenue from operations was ₹3,739 crore. Sales over the last four quarters fell to ₹3,522 crore from ₹3,747 crore, mainly because a major large-molecule CDMO client stopped taking product and because of forex hedge losses.",
+  "new": [
+   {
+    "name": "Bayview (Baltimore, USA) biologics facility – first manufacturing contract",
+    "kind": "capacity",
+    "what": "Syngene bought its first biologics site in the USA, in Baltimore, which took its total single-use bioreactor capacity to 50,000 litres. In Q2 FY27 it signed the first manufacturing agreement for this site with a large pharmaceutical customer. Process development for that customer starts in India this year, and drug-substance manufacturing at Bayview follows next year. This gives Syngene a US manufacturing footprint and an India-US supply model it did not have before, which matters while its large-molecule CDMO business is weak after losing offtake from a major client.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Site acquired during the 2019–2026 period (exact date not stated); first manufacturing agreement signed in Q2 FY27 (quarter to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "drug-substance manufacturing at Bayview next year",
+     "market": null
+    },
+    "numbers_note": "The documents give no contract value, acquisition cost or revenue for the Bayview site.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only one manufacturing agreement is disclosed, with no value. Manufacturing starts next year, so it cannot be sized against trailing sales of ₹3,522 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Bayview Biologics Facility: Syngene signed first manufacturing agreement for the Bayview facility with a large pharmaceutical customer – an important milestone in its large-molecule manufacturing journey."
+     },
+     {
+      "doc": "P1",
+      "quote": "Process development is scheduled to begin in India this year, followed by drug-substance manufacturing at Bayview next year, strengthening Syngene’s integrated India-U.S. delivery model and dual-continent supply capabilities"
+     },
+     {
+      "doc": "P1",
+      "quote": "Acquired, state of the art first biologics site in Baltimore, USA taking Syngene’s total single-use bioreactor capacity to 50,000L"
+     }
+    ],
+    "watch": "Only one customer is signed for a large US site and manufacturing does not start until next year, so how well the site is used, and what it does to profit, is unproven."
+   },
+   {
+    "name": "New biologics manufacturing contracts, including clinical supply from Bengaluru Unit 3",
+    "kind": "order",
+    "what": "In Q2 FY27 Syngene secured additional biologics manufacturing contracts. One is an agreement to supply clinical materials from its Bengaluru biologics facility (Unit 3). Management presents these as rebuilding a manufacturing pipeline after a major large-molecule CDMO client stopped taking product in Q1 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Q2 FY27 (quarter to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no contract values.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values, volumes or customer names are disclosed, so these contracts cannot be sized against sales of ₹3,522 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Biologics Manufacturing: Secured additional manufacturing contracts, including an agreement to supply clinical materials from its Bengaluru biologics facility (Unit 3)."
+     },
+     {
+      "doc": "P1",
+      "quote": "These engagements demonstrate encouraging customer traction and support the development of a broader manufacturing pipeline"
+     }
+    ],
+    "watch": "Clinical-supply contracts are usually small and uncertain, so they may not replace the volume lost from the major large-molecule client."
+   },
+   {
+    "name": "Clinical Translational Sciences laboratory, Bengaluru",
+    "kind": "capacity",
+    "what": "Syngene commissioned a laboratory in Bengaluru that brings together clinical biomarker development, biobanking, patient stratification, precision medicine and bioanalytical work. It extends the research and clinical services Syngene already offers, linking discovery to clinical development.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (quarter to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capex or target for the laboratory.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Capability Enhancement: Commissioned a Clinical Translational Sciences laboratory in Bengaluru, integrating clinical biomarker development and validation, biobanking, patient stratification, precision medicine and bioanalytical capabilities."
+     }
+    ],
+    "watch": "This is a capability addition with no stated revenue, so it may stay a small part of the research business."
+   },
+   {
+    "name": "AI and digital discovery platforms (Syn.AI, ChemVoyager)",
+    "kind": "technology",
+    "what": "Syngene strengthened Syn.AI, its AI-enabled platform for drug discovery services. It added gigascale virtual screening and AI-driven design of new molecules. In Q2 FY27 it also expanded its digital tools through ChemVoyager, automated analytical systems and sample tracking. These are meant to make its research services faster for clients rather than to be sold as separate products.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Q1 FY27 for the Syn.AI enhancements; Q2 FY27 for ChemVoyager",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "These platforms support existing research services and the documents attach no revenue to them.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Further strengthened Syn.AI, Syngene’s AI-enabled scientific platform for accelerating drug discovery services."
+     },
+     {
+      "doc": "P2",
+      "quote": "Syngene developed gigascale virtual screening capabilities, enabling larger libraries of molecules to be screened and prioritized, helping clients identify promising drug candidates faster."
+     },
+     {
+      "doc": "P1",
+      "quote": "Syngene also expanded its digital capabilities through ChemVoyager, automated analytical systems and end-to-end sample tracking, enabling more connected, efficient and data-driven research workflows"
+     }
+    ],
+    "watch": "There is no evidence yet that these tools win new business or raise pricing."
+   },
+   {
+    "name": "Emerging modalities: peptides, ADCs and oligonucleotides",
+    "kind": "technology",
+    "what": "Syngene says it has invested in new capabilities in emerging modalities such as peptides and antibody-drug conjugates (ADCs). It now lists oligonucleotides and PROTACs among the modalities it serves alongside small and large molecules. This widens the kinds of drugs it can work on for clients.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Within the 2019–2026 period described as 'Continued investments and growth'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "growing global demand"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity, customers or targets for these modalities.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Invested in new capabilities and emerging modalities, such as peptides and ADCs, ensuring alignment with growing global demand"
+     }
+    ],
+    "watch": "The documents show no customers or revenue from these modalities, so commercial traction is unproven."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-19",
+    "what": "Extension of the long-term research collaboration with Bristol Myers Squibb to 2035, with broader scope covering discovery, translational sciences, pharmaceutical development and manufacturing, clinical trials, and data and IT services",
+    "customer": "Bristol Myers Squibb",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "today announced the extension of its long-standing strategic collaboration with Bristol Myers Squibb through 2035."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "First manufacturing agreement for the Bayview (Baltimore, USA) biologics facility",
+    "customer": "a large pharmaceutical customer (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Bayview Biologics Facility: Syngene signed first manufacturing agreement for the Bayview facility with a large pharmaceutical customer – an important milestone in its large-molecule manufacturing journey."
+   },
+   {
+    "date": "2026-10-27",
+    "what": "Additional biologics manufacturing contracts, including clinical material supply from Bengaluru Unit 3",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Biologics Manufacturing: Secured additional manufacturing contracts, including an agreement to supply clinical materials from its Bengaluru biologics facility (Unit 3)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-19",
+    "kind": "partnership",
+    "with": "Bristol Myers Squibb",
+    "what": "Strategic research collaboration extended to 2035 with broader scope",
+    "opens": "Integrated services across the drug lifecycle for one anchor client, including manufacturing, clinical trials and data/IT services",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "The expanded agreement broadens the scope of integrated services across the drug development lifecycle spanning discovery (chemistry, biology, drug metabolism and pharmacokinetics), translational sciences, pharmaceutical development and manufacturing, clinical trials, data and information technology services"
+   },
+   {
+    "date": "2026-07-29",
+    "kind": "mou",
+    "with": "BRIC-Translational Health Science and Technology Institute (THSTI), Government of India",
+    "what": "Joint operational partnership in clinical development, translational research and bioanalytical sciences",
+    "opens": "Collaboration with a government research institute in early and late-phase clinical development",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "The collaboration establishes a joint operational partnership for early and late-phase clinical development, translational research and bioanalytical sciences"
+   },
+   {
+    "date": "2026-08-24",
+    "kind": "acquisition",
+    "with": "Ampin C&I Power Twelve Private Limited",
+    "what": "Equity investment alongside a power purchase agreement to buy renewable power",
+    "opens": "Captive renewable power supply; not a new business",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "the Company has entered into a Share Subscription and Shareholders Agreement / Power Purchase Agreement with Ampin C&I Power Twelve Private Limited for the purpose of acquisition of renewable power."
+   },
+   {
+    "date": "2025-12-23",
+    "kind": "acquisition",
+    "with": "O2 Renewable Energy V Private Limited",
+    "what": "8.23% stake bought for renewable wind power for ₹3.5 crore (Rs 35 Mn); the entire stake was disposed of under a termination agreement on 2026-11-27 (F045)",
+    "opens": "Captive renewable power supply, since reversed",
+    "value_cr": 3.5,
+    "doc": "F002",
+    "quote": "The proposed investment amount for the above is revised to Rs. 35 Mn through acquisition of equity stake from Dalmia Cement (Bharat) Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A major large-molecule CDMO client stopped taking product, which drove the fall in sales in H1 FY27. Management expected the full year to show single-digit revenue decline in rupee terms, with EBITDA margins in the mid-20s.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "P2",
+    "quote": "Our performance during the quarter was primarily impacted by the lack of offtake from a major LMCDMO client and forex hedge loss, partially offset by our ongoing cost optimization initiatives."
+   },
+   {
+    "condition": "Currency movements produced forex hedge losses that cut the operating margin. Q2 FY27 margin was 18%, against mid-20s excluding the hedge loss.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Adjusted for the forex hedge loss, the operating EBITDA margin for the quarter would be in the mid-20s range."
+   },
+   {
+    "condition": "Demand for newer drug types such as peptides and ADCs is growing worldwide.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Invested in new capabilities and emerging modalities, such as peptides and ADCs, ensuring alignment with growing global demand"
+   },
+   {
+    "condition": "Geopolitical uncertainty is affecting supply chains, which the company is countering with dual sourcing and domestic suppliers.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Building a resilient supply chain amid geopolitical uncertainty through robust logistics network, dual sourcing strategy, and domestic supplier development for critical raw materials."
+   }
+  ],
+  "summary": "Little at Syngene is new to the company. The new items are extensions of its existing contract research and manufacturing business. The most concrete is the first manufacturing agreement for its Baltimore (Bayview) biologics site with a large pharma customer, plus other new biologics contracts including clinical supply from Bengaluru Unit 3. Others are a new clinical translational sciences lab, AI and digital discovery tools (Syn.AI, ChemVoyager), and investment in peptides and ADCs. The BMS collaboration was also extended to 2035 with broader scope. None of these has a stated value, revenue or target, so none can be sized against trailing sales of ₹3,522 crore. That sales figure is down from ₹3,747 crore because a major large-molecule client stopped taking product and because of forex hedge losses. Q2 FY27 operating margin was 18%, against 22% a year earlier. The documents do not say what any new item does to margins. Bayview manufacturing does not begin until next year, so whether it can offset the lost client volume is unproven. The four call-transcript filings (T1–T5) contain only cover letters with web links, not the call content, so no call commentary could be used.",
+  "nothing_new_because": null
+ }
+}

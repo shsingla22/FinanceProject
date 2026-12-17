@@ -1,0 +1,933 @@
+{
+ "symbol": "GUFICBIO",
+ "stamp": "adcf05957e4cc35529e0b578f77749f8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:31:54",
+ "usage": {
+  "input": 87012,
+  "output": 18658,
+  "seconds": 146
+ },
+ "cost_usd": 0.7212080000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1032.0,
+   "sales_prev_ttm_cr": 874.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 288.0,
+   "sales_growth_latest_quarter": 0.21518987341772156,
+   "opm_pct": 17.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 899
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867132",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752602",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106541187",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452110",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106861277",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-02-13",
+    "title": "Investor presentation",
+    "doc_id": "106534993",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Gufic Biosciences Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) for the Quarter and Half Year ended September 30, 2025.",
+    "doc_id": "106445316",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "General Updates — Environmental, Social and Governance (ESG) Rating",
+    "doc_id": "106465249",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106479977",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106502637",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Gufic Biosciences Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534974",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 13, 2026.",
+    "doc_id": "106534984",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106534997",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106557201",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106579442",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — Update on further investment in Selvax Pty Ltd. ( Selvax )",
+    "doc_id": "106604012",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Outcome of the Board of Directors Meeting held on Friday, May 29, 2026",
+    "doc_id": "106648440",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Gufic Biosciences Limited has submitted to the Exchange, Audited (Standalone and Consolidated) Financial Results of the Company for the Quarter and Financial Year ended March 31, 2026",
+    "doc_id": "106648483",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Acquisition — further investment in Saraswat Co-operative Bank Limited",
+    "doc_id": "106648546",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Corrigendum and Clarification to Intimation dated May 29, 2026 regarding Subscription to Shares of Saraswat Co&#8208;operative Bank Limited",
+    "doc_id": "106652368",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — Corrigendum and Clarification to Intimation dated May 29, 2026 regarding Subscription to Shares of Saraswat Co-operative Bank Limited",
+    "doc_id": "106652428",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 31, 2026.",
+    "doc_id": "106720002",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Appointment — Re-appointment of Mr. Pankaj J Gandhi as Whole Time Director of the company w.e.f. September 07, 2026.",
+    "doc_id": "106720044",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Gufic Biosciences Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026. and information pertaining approval for Incorporation of Subsidiary in the Philippines and Investment by way of Subscription to its Equity Share Capital",
+    "doc_id": "106745407",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106745462",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Gufic Biosciences Limited has submitted to the Exchange the Investor Presentation for the quarter ended June 30, 2026",
+    "doc_id": "106745537",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Promotion and Change in Designation of Senior Management Personnel",
+    "doc_id": "106766552",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106791209",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — Intimation of Environmental, Social and Governance ( ESG ) Rating",
+    "doc_id": "106798473",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — the intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106800914",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — Intimation regarding USFDA Pre-Approval Inspection at the Company s Manufacturing facility situated at Indore, Madhya Pradesh",
+    "doc_id": "106827060",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106845264",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Intimation of Environmental, Social and Governance ( ESG ) Rating",
+    "doc_id": "106859417",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Gufic Biosciences Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106861259",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106861266",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Re-constitution of Committees of Board of Directors.",
+    "doc_id": "106887582",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gufic Biosciences makes injectable medicines, mainly freeze-dried (lyophilized) injectables, at Navsari in Gujarat and at a newer plant at Indore. It sells them in India through divisions covering hospital critical care, fertility, botulinum toxin (aesthetics and neurology), ortho-gynaecology and herbal/nutraceuticals. It also exports to 50+ countries and makes products for 70+ pharma companies under contract. In H1 FY27 management put the mix at about 48-49% domestic, 25-26% exports and 19-20% contract manufacturing, with the rest from APIs and tenders. H1 FY27 revenue was ₹549.2 crore at a 17.64% EBITDA margin.",
+  "new": [
+   {
+    "name": "Indore injectable plant (Unit III) ramp-up and regulated-market approvals",
+    "kind": "capacity",
+    "what": "Indore is a new plant with capacity of 50 mn lyophilized vials, 30 mn liquid vials and 72 mn ampoules a year. It started commercial production in October 2024. In Q2 FY27 the site was registered with the US FDA and its first US dossier was filed. The US FDA finished a pre-approval inspection in October 2026 with three Form 483 observations. EU GMP certification is still awaited after a compliance report was submitted. Navsari is saturated, so management says all incremental growth now comes from Indore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commercial production October 2024; first revenue contribution Q1 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "Indore revenue of about ₹800 crore up to ₹1,200 crore at full extraction depending on product mix; capacity utilisation about 30-35% now, 40-45% by end FY27; covering interest and depreciation from Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "The ₹300 crore capex is management's 'around INR300 odd crores' total investment. Indore's current revenue is not stated separately.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management caps Navsari at about ₹800-900 crore and puts Indore's revenue potential at ₹800-1,200 crore without new capex. Indore is now about 30-35% utilised, against trailing sales of ₹1,032 crore. Since all growth beyond Navsari's cap must come from Indore, it can exceed a quarter of sales within about three years.",
+    "earnings_effect": "Indore is at EBITDA breakeven with some positive contribution and is expected to cover interest and depreciation in Q4 FY27. Management says margin expansion depends on US and EU approvals and a richer product mix (₹300-1,500 per vial against ₹60-80 for basic products).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The site was registered with the U.S. FDA, and our first product dossier was filed from it. The U.S. FDA has since completed its pre-approval inspection of the facility."
+     },
+     {
+      "doc": "T2",
+      "quote": "So in Indore, anything around INR800 crores to a max of around INR1,200 crores, depending on the product mix, that's the maximum, I would say, capacity extraction I mean, I would say, revenue extraction possible from the current investment what we have done without any capex."
+     },
+     {
+      "doc": "T1",
+      "quote": "The EBITDA margin is today also, in this quarter also, the Indore is breakeven and it has given certain positive contribution."
+     }
+    ],
+    "watch": "US FDA and EU certification are still pending after three 483 observations and a year-long EU delay, and approval timelines have slipped before."
+   },
+   {
+    "name": "Entry into the US market via contract manufacturing from Indore",
+    "kind": "geography",
+    "what": "A partner filed a US product from Indore, which triggered the US FDA pre-approval inspection. Gufic will supply the US market as a contract or development manufacturer for clients who own the drug filings. Four to six more molecules are planned between November 2026 and March 2027. Supply would start six months to a year after approval, depending on the client.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "US dossier filed and site registered in Q2 FY27; inspection 15-23 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "\"We hope that by Q2 or Q3 2028, we should be catering to the U.S. market.\"",
+     "market": null
+    },
+    "numbers_note": "The timing moved: the February 2026 presentation (P2) showed US FDA in FY29, triggered by clients. The Q2 FY27 presentation shows FY27 and the call says supply by Q2-Q3 2028.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or contract value for US supply.",
+    "earnings_effect": "Management describes US and EU supply as the 'high-end business' that brings margin expansion. It also notes that validation inventory must be held until approval.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "Upon conclusion of the inspection, the Company received 3(three) observations in Form FDA 483."
+     },
+     {
+      "doc": "T1",
+      "quote": "We hope that by Q2 or Q3 2028, we should be catering to the U.S. market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Six months to a year, depending on the U.S. business will be handled by our client."
+     }
+    ],
+    "watch": "Revenue depends on clearing the 483 observations and on clients' own launch timing, which Gufic does not control."
+   },
+   {
+    "name": "IP-owned international model: Gufic-held marketing authorisations for 14 complex-injectable SKUs",
+    "kind": "business_line",
+    "what": "Gufic has moved exports from a distributor-led model to one where it holds the marketing authorisations itself, including through Gufic Ireland. It earns from direct supply, out-licensing and tech-transfer fees. About EUR 1.5 mn is being spent on registrations for 14 SKUs in 22-24 countries, targeting about 182 authorisations. In Q2 FY27 registrations turned into first orders in Saudi Arabia, Chile and the UK/Germany, and distribution was extended to five more European countries.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Pivot described as FY26; registration spending from Q4 FY26 to March 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 21,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Presentation: 'Capture 5% of the market share in these identified molecules' (medium term), 5–10% in 3–5 years; call: 10-15% market share, with peak revenue taking three to four years",
+     "market": "US$824.1 mn for 8 molecule classes in select EU, LATAM and ROW countries (about ₹7,005 crore at 85 per US$)"
+    },
+    "numbers_note": "Growth of about 20-22% is for the whole international business, as stated in T1. The market figure is converted at 85 per US$; the call calls it 'INR824 million' but the presentation says US$ mn. Registration spend of EUR 1.5-1.6 mn is not converted.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A 5% share of the US$824.1 mn market is about US$41 mn, or roughly ₹350 crore at 85 per US$, against trailing sales of ₹1,032 crore. Part of this is already sold from Navsari, peak takes 3-4 years, and early penetration is described as 3-8%. So within three years it is more likely 10-25% of sales than above.",
+    "earnings_effect": "Owning the authorisations and its own field force is expected to lift realisations by 15-20% over distributor margins. Registration costs fall mainly in FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These are the molecules which have addressable market of INR824 million, and we hope that 10% to 15% of the market share is what we are targeting going forward."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capture 5% of the market share in these identified molecules"
+     },
+     {
+      "doc": "T1",
+      "quote": "In Saudi Arabia, we received three registrations, and first orders have come in."
+     }
+    ],
+    "watch": "Getting authorisations is only the first step; partners, tenders and Indore's EU certification must follow before revenue scales."
+   },
+   {
+    "name": "Own front-end in emerging markets (Africa, Southeast Asia, LatAm) and Philippines subsidiary",
+    "kind": "customer_class",
+    "what": "Gufic previously sold to distributors in emerging markets. It recruited its own international team in Q1 FY27, including people in Mexico, Africa and the Philippines. In August 2026 the board approved a Philippines subsidiary. The aim is to sell under its own registrations and trademarks with its own field force.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Team recruited Q1 FY27; Philippines subsidiary approved 14 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Push margins 'upwards of 15%, 20% more' than the 40-50% earned through distributors",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target or market size is given for these markets.",
+    "earnings_effect": "Expected to raise pricing and margin per market once scale is reached. A field-force cost comes first.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Now our strategy is specifically for markets like Africa, Southeast Asia as well as South Asia where we have a front-end, I would say, ambition."
+     },
+     {
+      "doc": "T2",
+      "quote": "We hope we can push them our upwards of 15%, 20% more when we have our own field force."
+     },
+     {
+      "doc": "F019",
+      "quote": "has approved the incorporation of a subsidiary in the Philippines and investment by way of subscription to the equity share capital of the proposed subsidiary, subject to completion of applicable statutory and regulatory formalities."
+     }
+    ],
+    "watch": "Building its own field force abroad is costly and unproven at Gufic's scale."
+   },
+   {
+    "name": "Semaglutide (GLP-1) contract manufacturing for Hetero",
+    "kind": "business_line",
+    "what": "Gufic makes semaglutide pens and cartridges under contract for Hetero. Hetero got Indian approval in May 2026 and sells the product; Gufic will not sell it under its own brand. Production began after a plant shutdown to install a new machine. Traction was expected from Q2-Q3 FY27, and international supply is expected from 2027 through Hetero's filings in 22 countries.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "CMO operations started in Q1 FY27 after Hetero's approval in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 25,
+     "target": "About 30% of capacity for the domestic market and about 70% for international markets; included within the company's 15-20% growth",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as about ₹22-25 crore this year; the upper end is shown. Semaglutide revenue is not disclosed separately. It is part of contract manufacturing, which is 19-20% of H1 FY27 sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management gives no semaglutide revenue or volume. It says the revenue 'has still not been captured in a proper way'.",
+    "earnings_effect": "This is an investment phase: about ₹22-25 crore of capex was funded from internal accruals, with the benefit expected once exports start. Contract manufacturing growth was only 4-5% in H1.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "But of course, our revenues would be purely as a CMO."
+     },
+     {
+      "doc": "T1",
+      "quote": "Those revenues should start kicking in from Q1, Q2 next year, by which the investment done this year on the capital part of it, of around INR22 crore-INR25 crore, you will see the benefit."
+     },
+     {
+      "doc": "T1",
+      "quote": "The India market has anyway become a bloodbath, but with our registration happening in 22 countries."
+     }
+    ],
+    "watch": "Indian semaglutide prices have collapsed, and export volumes depend entirely on Hetero's approvals and sales."
+   },
+   {
+    "name": "AWABAC (aztreonam + avibactam), first-in-India launch",
+    "kind": "product",
+    "what": "AWABAC is a monobactam and beta-lactamase inhibitor antibiotic combination for resistant hospital infections. Gufic launched it in India in June 2026, immediately after the innovator's patent expired. Management says use has widened across corporate, tertiary and secondary hospitals. It also helped lift contract manufacturing's share of sales.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or market size is given for AWABAC.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "In Critical Care, we launched our monobactam and beta-lactamase inhibitor combination immediately on expiry of the innovator patent, and it is now introduced across corporate, tertiary and secondary care networks."
+     },
+     {
+      "doc": "T1",
+      "quote": "Contract manufacturing, because of the sema and other, the aztreonam-avibactam piece has little bit gone up further to around 19% - 20%, and remaining would be APIs and tenders and other things."
+     }
+    ],
+    "watch": "Hospital antibiotics face yearly price erosion, and other makers can launch once the patent has expired."
+   },
+   {
+    "name": "Aesthetics platform: dermal fillers from Revanesse/Prollenium alongside Stunnox toxin",
+    "kind": "product",
+    "what": "Stunnox, Gufic's own botulinum toxin, has been sold for five years and is India's number-two aesthetic toxin brand. Gufic in-licensed a dermal filler range from Canada's Revanesse/Prollenium to complete the aesthetics portfolio. The filler launch is planned for December 2026 or January 2027 after registration. No significant capex is required.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Filler tie-up 'last year'; registration started Q4 FY26; launch expected December 2026–January 2027",
+    "numbers": {
+     "revenue_cr": 30,
+     "revenue_period": "Moving annual total to about Q2 FY27 (toxin, aesthetic and neuro combined)",
+     "share_of_sales_pct": 2.9,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Grow toxin revenue 'by at least minimum 25%-30% year-over-year'; '$3.5 million becomes $4.2 million, $4.8 million'; aim for the number 1 toxin-plus-filler position in 3-5 years",
+     "market": "Indian filler market about ₹200 crore"
+    },
+    "numbers_note": "Toxin revenue of US$3.5-3.6 mn is converted at 85 per US$ (about ₹30 crore). Share of sales is against ₹1,032 crore trailing sales. Filler revenue is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's path of US$4.2 mn and then US$4.8 mn for toxin is about ₹36-41 crore at 85 per US$, roughly 3.5-4% of current sales. Fillers add to this in a ₹200 crore market where no share target is given.",
+    "earnings_effect": "Not stated. Fillers are in-licensed with no significant capex from Gufic.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I will give you a combined number of around $3.5 million-$ 3.6 million is what we do on an annualized basis YTD."
+     },
+     {
+      "doc": "T1",
+      "quote": "This number we hope to grow by at least minimum 25%-30% year-over-year, especially now with the fillers coming in the aesthetic division by December."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the fillers market in India is around INR200 crores."
+     }
+    ],
+    "watch": "The filler launch depends on registration, and taking the toxin abroad would need a separate US$15-20 mn investment that management is not ready to make."
+   },
+   {
+    "name": "Depot/microsphere, liposomal and emulsion injectables at Indore",
+    "kind": "technology",
+    "what": "Gufic is adding complex formats at Indore. The depot and microsphere suite is ready for trials and media fills. A spray-dried route for a lipid-based antifungal is close to completion, and an injectable emulsion has been scaled up. Liposomal amphotericin B is partnered with CHAI for public-health markets, and a US/EU deal for a lipid-complex antifungal is described as signed. These products sell at far higher prices per vial than Gufic's basic injectables.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Installation started Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Complex injectables to be about 20-30% of Indore's product mix; average realisation moving toward ₹500 per vial",
+     "market": null
+    },
+    "numbers_note": "Capex is funded within existing Indore investment and internal accruals and is not separately stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A mix target is given for Indore but no revenue figure for these products.",
+    "earnings_effect": "Higher value per vial (₹300-1,500 against ₹60-80 for basic products) is management's route to margin expansion.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The depot suite is ready for trials and media fills."
+     },
+     {
+      "doc": "T2",
+      "quote": "However, we are also trying to improve the what you call the product mix by which we come up with molecules which are costing maybe anything around INR300 to maximum to INR1,000, INR1,500 per vial."
+     },
+     {
+      "doc": "P1",
+      "quote": "Lipid-complex polyene antifungal — US/EU block deal signed"
+     }
+    ],
+    "watch": "No commercial batches have been made yet, and the products need approvals and exhibit batches before any revenue."
+   },
+   {
+    "name": "In-house peptide APIs and a novel peptide",
+    "kind": "technology",
+    "what": "Gufic now makes synthetic peptides such as cetrorelix, leuprolide, octreotide and triptorelin in-house instead of buying them, and is preparing its own dossiers. A complex neurological-stroke peptide has been submitted to the Indian drug regulator (DCGI) and has finished bioequivalence. For recombinant peptides Gufic has no plant of its own and has just started talks with a Bengaluru firm.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Stroke peptide submitted to DCGI 'since last year'",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, market or target is given.",
+    "earnings_effect": "Framed as reducing dependence on Chinese APIs. Management says R&D has been held back by cash priorities.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The synthetic peptides, what we were earlier dependent on outside about the cetrorelix, the leuprolide, octreotide, triptorelin, and all others, we are right now making it in-house, and we are happy, and we are trying to get a dossier done."
+     },
+     {
+      "doc": "T1",
+      "quote": "That is one peptide which we just submitted to DCGI since last year, and we just finished our bioequivalence."
+     }
+    ],
+    "watch": "Regulatory approval and commercial scale for the peptides are unproven."
+   },
+   {
+    "name": "New dual-chamber bag products",
+    "kind": "product",
+    "what": "Gufic was the first in India to sell antibiotics in dual-chamber IV bags. It has launched two new products in this format and expects more, aiming for one a quarter, through its Sparsh hospital division.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Format existed earlier; two new products launched in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "At least one new dual-chamber bag product every quarter",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to size the addressable market.",
+    "earnings_effect": "Not stated. Management notes that Indian hospitals resist paying a premium for the format.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Right now with the capacity and the Sparsh taking the existing products well, we hope that we can launch at least one new DCB product every quarter."
+     }
+    ],
+    "watch": "Price-sensitive buyers may not pay the premium the format needs."
+   },
+   {
+    "name": "NaproPure, entry into allopathic pain management",
+    "kind": "product",
+    "what": "The herbal/nutraceutical Healthcare division launched NaproPure. It is the division's first step into allopathic (conventional) pain treatment, alongside its Ayurvedic joint-care range.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (billing and soft launch)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is the division's first step into allopathic pain management alongside the joint and muscle portfolio it is known for currently."
+     }
+    ],
+    "watch": "This is a soft launch in a crowded therapy area."
+   },
+   {
+    "name": "Selvax immuno-oncology stake",
+    "kind": "partnership",
+    "what": "Gufic holds rights for India and partly for Europe to Selvax's anti-CD40 cancer antibody programme in Australia. It invested a further US$50,000 in April 2026. The programme is still at preclinical and dog-trial stages.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Further investment 28 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0.43,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "US$50,000 is converted at 85 per US$.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The company itself describes this as a long-term scientific option, not a near-term revenue lever.",
+    "earnings_effect": "The investment is modest. The company does not expect near-term revenue.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "This is explicitly framed as a long term scientific option, not a near-term revenue lever."
+     },
+     {
+      "doc": "F010",
+      "quote": "the Company has made further investment of USD 50,000/- in Selvax by way of subscription to 3,78,350 Ordinary shares at AUD 20 cents per share on April 28, 2026."
+     }
+    ],
+    "watch": "No human trial has yet started."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Three registrations (two proton-pump inhibitors and a glycopeptide) followed by first orders",
+    "customer": "Saudi Arabia market",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Saudi Arabia, we received three registrations, and first orders have come in."
+   },
+   {
+    "date": null,
+    "what": "First commercial order for a glycopeptide after registration through a partner",
+    "customer": "Chile partner",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "In Chile, a registration through our partner came along with the first commercial order."
+   },
+   {
+    "date": null,
+    "what": "First order for an echinocandin antifungal",
+    "customer": "UK / Germany",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We also received the first order for one of our antifungals in U.K. and Germany."
+   },
+   {
+    "date": null,
+    "what": "Contract manufacturing and licensing arrangement in North America and first contract manufacturing orders in Australia",
+    "customer": "Unnamed North American counterparty; Australian customer",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "During the quarter, we progressed licensing in Europe, executed a contract manufacturing and licensing arrangement with a North American counterparty and received first contract manufacturing orders in Australia."
+   },
+   {
+    "date": null,
+    "what": "Import-permit orders for hormone and critical-care products",
+    "customer": "Iraq, South Africa",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Import-permit orders — hormone and critical-care products"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hetero",
+    "what": "Contract manufacturing of semaglutide; Hetero markets it in India and in 22+ countries",
+    "opens": "Entry into GLP-1 manufacturing",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So in terms of GLP-1 specifically semaglutide, as we have mentioned in the calls before, we have partnered up with Hetero."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Revanesse / Prollenium (Canada)",
+    "what": "In-licensing of a dermal filler range for India",
+    "opens": "Fillers to sit alongside its toxin, a full aesthetics portfolio",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So we are fortunate enough and my team did a great job that Revanesse Prollenium from Canada, who is number 2 in U.S. and also present in more than 32, 33 countries in the world have selected us to partner with them for India."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "CHAI Foundation",
+    "what": "Liposomal amphotericin B for public-health markets, subject to bioequivalence and WHO prequalification",
+    "opens": "Access to 100+ public-health markets",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "where we have signed up with the CHAI Foundation for liposomal amphotericin B, and they will help us to access more than 100 markets of the molecule of liposomal amphotericin B."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Unnamed North American counterparty",
+    "what": "Contract manufacturing and licensing arrangement",
+    "opens": "North American contract manufacturing and licensing",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "During the quarter, we progressed licensing in Europe, executed a contract manufacturing and licensing arrangement with a North American counterparty and received first contract manufacturing orders in Australia."
+   },
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Unnamed",
+    "what": "US/EU deal for a lipid-complex polyene antifungal",
+    "opens": "Regulated-market outlet for a liposomal product",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Lipid-complex polyene antifungal — US/EU block deal signed"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed Italian partner",
+    "what": "Market entry for a glycopeptide in Italy",
+    "opens": "Italy",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Glycopeptide — market entry through a partner"
+   },
+   {
+    "date": "2026-08-14",
+    "kind": "acquisition",
+    "with": "Gufic Philippines Inc. (proposed subsidiary)",
+    "what": "Board approval to incorporate and fund a Philippines subsidiary",
+    "opens": "Own front-end in Southeast Asia",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "has approved the incorporation of a subsidiary in the Philippines and investment by way of subscription to the equity share capital of the proposed subsidiary, subject to completion of applicable statutory and regulatory formalities."
+   },
+   {
+    "date": "2026-04-28",
+    "kind": "acquisition",
+    "with": "Selvax Pty Ltd (Australia)",
+    "what": "Further US$50,000 equity investment in an immuno-oncology developer",
+    "opens": "Long-term option on an anti-CD40 cancer antibody",
+    "value_cr": 0.43,
+    "doc": "F010",
+    "quote": "the Company has made further investment of USD 50,000/- in Selvax by way of subscription to 3,78,350 Ordinary shares at AUD 20 cents per share on April 28, 2026."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The weak rupee has raised the cost of imported APIs (active ingredients), which Gufic cannot pass on immediately. This cut the quarter's EBITDA margin by about 0.9 points. Management expects normalisation by Q4 FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Basically, because of the devaluation of rupees, the import of API prices has been jumped, which is immediately not possible to pass on."
+   },
+   {
+    "condition": "Domestic and international transport costs are higher.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The second reason is also there is increasing in the transportation cost in domestic area as well as the international transport cost."
+   },
+   {
+    "condition": "Supply disruption from the US-Iran war led Gufic to hold ₹40-50 crore of extra inventory (about ₹370 crore in total), which raised borrowing. Management says some API prices have eased since October, though others remain high.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "because of the U.S. and Iran war, we have decided to keep at least INR40 crore- INR50 crores extra inventory to have no disturbance in the supply chain."
+   },
+   {
+    "condition": "Yearly price erosion in hospital anti-infectives caps domestic value growth at about 12-15%.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Here, every year, based on the molecules, there is a price erosion. So even if we grow by 30%, 32%, or 35% in terms of volume increase, our value growth is only 8%-10%, and then a new product launch makes it 2% to 3%."
+   },
+   {
+    "condition": "The Indian semaglutide market has seen a price collapse after generic entry.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The India market has anyway become a bloodbath, but with our registration happening in 22 countries."
+   }
+  ],
+  "summary": "The biggest new thing at Gufic is the Indore injectable plant. It has run since October 2024 at about 30-35% utilisation and is at EBITDA breakeven. Management sees ₹800-1,200 crore of revenue potential there, against trailing sales of ₹1,032 crore, but US and EU approvals are still pending after three US FDA observations. Around Indore, Gufic is building regulated-market exports under its own authorisations: 14 SKUs in a US$824.1 mn market (about ₹7,000 crore), with a 5-15% share target that could reach 10-25% of sales. It is also entering the US through contract manufacturing from about 2028 and making semaglutide under contract for Hetero. Newer products include AWABAC (launched June 2026), dermal fillers due around January 2027 next to a toxin franchise of about ₹30 crore, depot and liposomal formats, and in-house peptides. None of these is reported as a separate revenue line yet. Management expects the shift toward regulated markets and complex injectables to lift EBITDA margin from about 17.6% to about 18.5% next year and to 22-25% over time. Rupee-driven API costs, war-related inventory and Indian price erosion are pressing on margins now. The main unproven points are regulatory approval timing, which has slipped before, and whether new registrations turn into meaningful sales.",
+  "nothing_new_because": null
+ }
+}

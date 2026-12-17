@@ -1,0 +1,1200 @@
+{
+ "symbol": "DIACABS",
+ "stamp": "c23d4b1e810cf78a898f8dfbd6be0030",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:18:11",
+ "usage": {
+  "input": 95259,
+  "output": 19140,
+  "seconds": 151
+ },
+ "cost_usd": 0.763836,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2892.0,
+   "sales_prev_ttm_cr": 1381.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1032.0,
+   "sales_growth_latest_quarter": 1.356164383561644,
+   "opm_pct": 11.0,
+   "industry": "Other Electrical Equipment",
+   "broad_industry": "Electrical Equipment",
+   "market_value_rank": 360
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852759",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752466",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841515",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742220",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Diamond Power Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435652",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106435696",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — the Fund Raising approved by the Board at the Board meeting held on November 10, 2025.",
+    "doc_id": "106435784",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106453327",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106461139",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466152",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106469427",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106470136",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106479612",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106487272",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106499869",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — intimation under Regulation 30 of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106509311",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Outcome of Board Meeting — Diamond Power Infrastructure Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106535534",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Appointment — Appointment of Mr. Kalpesh Patel as Chief Operating Officer and Senior Managerial Personnel of the company w.e.f. April 30, 2026.",
+    "doc_id": "106535571",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Press Release — a press release dated February 14, 2026, titled \"Reports Extraordinary Growth in Q3 FY26\".",
+    "doc_id": "106535820",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-15",
+    "title": "Updates — Investor Update for Financial Results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106536156",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "Action(s) initiated or orders passed — letter issued by Stock Exchanges related to non-compliance of Minimum Public Shareholding for the quarter ended 31.12.2025",
+    "doc_id": "106541178",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106545456",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106555811",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Press Release — a press release dated March 12, 2026, titled \"Diamond Power Infrastructure Wins 869 KM ECO Conductor Order from Tata Power Renewable Energy; Expands Leadership in New-Energy Transmission Solutions\".",
+    "doc_id": "106555815",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106573934",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106574568",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"\"Receipt of Major Order for EHV Cables from Gujarat Energy Transmission Company Limited \".",
+    "doc_id": "106574587",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106580253",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106580264",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106580289",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106589913",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — \"Initial Disclosure to be made by entity identified as Large Corporate ''.",
+    "doc_id": "106605392",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106614384",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Diamond Power discharged in CBI & ED / PMLA Matters; Major Milestone in release of company s assets worth approximate to Rs 1000+ Cr. & receivables approximate to Rs 900+ Cr. paving way for Companies Revival and Future Growth\".",
+    "doc_id": "106614387",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106624252",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Commissioning of 7th MV/EHV Cable Line Based on Continuous Catenary Vulcanisation (CCV) Technology at Vadodara Facility\".",
+    "doc_id": "106624258",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106637009",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Diamond Power Infrastructure Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641135",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106641163",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'Investor Updates'.",
+    "doc_id": "106641260",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"DIAMOND POWER INFRASTRUCTURE LIMITED REPORTS STRONG FY26 PERFORMANCE WITH 71% REVENUE GROWTH AND 355% JUMP IN PAT\".",
+    "doc_id": "106641265",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"DIAMOND POWER INFRASTRUCTURE LIMITED REPORTS STRONG FY26 PERFORMANCE WITH 71% REVENUE GROWTH AND 355% JUMP IN PAT\".",
+    "doc_id": "106641270",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106653525",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"Commissioning of 8th MV/EHV Power Cable Production Line at its advanced manufacturing facility at Vadodara, Gujarat\".",
+    "doc_id": "106653528",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 06, 2026.",
+    "doc_id": "106656911",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106656912",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106656931",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-06",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106656940",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Disclosure of Contact Details of Key Managerial Personnel under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106659603",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662845",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 18, 2026.",
+    "doc_id": "106667030",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — General Updates - approved raising of funds by way of issuance of equity shares through qualified institutional placement for an aggregate amount not exceeding Rs. 2000 crores, representing an enhancement of earlier approved limit from Rs. 1000 crore to Rs. 2000 crore, subject to the approval of the shareholders and other statutory approval",
+    "doc_id": "106667099",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates about correction in the composition of management committee disclosed in the outcome of Board meeting held on 18 June 2026",
+    "doc_id": "106668425",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Bagging/Receiving of orders/contracts — Receipt of Order for Supply of HT & LT Cables to Data Centre Projects Hyderabad",
+    "doc_id": "106686995",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-05",
+    "title": "Press Release — a press release dated July 05, 2026, titled \"Press release on receipt of order\".",
+    "doc_id": "106686996",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106700884",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Press Release — a press release dated July 16, 2026, titled \"secures conductor supply order of Rs. 185 Crore from Adani Energy Solutions Limited \".",
+    "doc_id": "106700885",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Updates — 'Consolidated Financial Statements for FY2026'.",
+    "doc_id": "106708430",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates about approved the issue and allotment of 7,11,00,000 Equity Shares of face value of INR 1 each to eligible qualified Institutional buyers at an issue price of INR 227 per Equity Share.",
+    "doc_id": "106714629",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts aggregating to Rs. 195.48 crores from Rajesh Power Services Limited",
+    "doc_id": "106737359",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of Letter of Intent from Purvanchal Vidyut Vitran Nigam Limited",
+    "doc_id": "106739409",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Diamond Power Infrastructure Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741822",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Appointment — Appointment of Mr UmeshKumar Chhaya as Additional Director and Whole Time Director of the company w.e.f. August 13, 2026.",
+    "doc_id": "106742015",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — disclosure under regulation 30",
+    "doc_id": "106750126",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Capacity addition — commissioning of a copper wire drawing and copper cable manufacturing line",
+    "doc_id": "106751457",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106753588",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Updates — 'Letter to Shareholders containing weblink of Annual Report FY 2026'.",
+    "doc_id": "106766753",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — General Updates about cut-off/record date for the purpose of 34th Annual General meeting of the Company",
+    "doc_id": "106767784",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts for supply of EHV power cable",
+    "doc_id": "106768775",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Diamond Power Exits the NCLT Framework a Full Year Ahead of Schedule\".",
+    "doc_id": "106778566",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106780343",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106782994",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts for supply of 11 kV XLPE power cables",
+    "doc_id": "106786020",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Appointment — Appointment of Mr Ashwani Saraf as Chief Operating Officer of the company w.e.f. October 03, 2026.",
+    "doc_id": "106806425",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Updates — ''clarification asked by BSE about the announcement made on 3 October 2026",
+    "doc_id": "106808477",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Change in Management — Appointment of Chief Financial Officer and KMP",
+    "doc_id": "106822212",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — Appointment of Chief Financial Officer key managerial personnel of the Company",
+    "doc_id": "106822314",
+    "opened": false
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Updates — Disclosure of Contact Details of Key Managerial Personnel under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106822337",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Press Release — a press release dated October 22, 2026, titled \"Diamond Power to add another CCV line for cables up to 132 kV\".",
+    "doc_id": "106824440",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Diamond Power Infrastructure Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841503",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'No Deviation statement on QIP Proceeds '.",
+    "doc_id": "106841584",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106866823",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Updates — 'Change of corporate address of RTA'.",
+    "doc_id": "106868293",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "Bagging/Receiving of orders/contracts — Receiving orders of Adani Energy Solutions Limited (AESL)",
+    "doc_id": "106870777",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of order from Adani Energy Solutions Limited through Memorandum of Understanding (MOU) dated December 2 , 2026",
+    "doc_id": "106876634",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Diamond Power Infrastructure makes power cables and overhead transmission conductors at one integrated complex in Vadodara, Gujarat. The complex runs from aluminium wire rod through to finished extra-high-voltage cable. It sells business-to-business to state utilities, transmission developers, EPC contractors, data-centre builders and industry, and Adani Group entities make up 43% of the order book. In the September 2026 quarter, revenue of ₹1,032 crore split into cables (mainly 11 kV and 33 kV medium-voltage) at 40%, conductors (mainly AL-59) at 31% and the new data-centre cables at 23%. In FY26, cables were 59% of revenue and conductors 37%. The company exited its NCLT insolvency resolution in September 2026 after a ₹1,614 crore QIP, and it now holds net cash.",
+  "new": [
+   {
+    "name": "Data-centre cables from a new copper cable line",
+    "kind": "business_line",
+    "what": "The company was previously an aluminium-based cable and conductor maker. It commissioned its first copper wire-drawing and copper cable line in August 2026, with capacity of 1,500 tonnes a month that is being scaled to 2,500. Through EPC contractors such as L&T, Sterling & Wilson, Blue Star and AurionPro, it supplies medium- and low-voltage power cables to hyperscale data centres. The line went from zero in Q1 to ₹242 crore, or 23% of revenue, in Q2.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "First order of ₹435.71 crore on 5 July 2026; copper line in commercial production from 20 August 2026; first revenue in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 242,
+     "revenue_period": "Q2 FY27 (July-September 2026)",
+     "share_of_sales_pct": 23,
+     "growth_pct": null,
+     "order_book_cr": 485,
+     "order_value_cr": 435.71,
+     "capex_cr": null,
+     "target": "INR750 crores of FY27 top line from data centre customers; 20% of sales from data centre in the current and next year; FY28 order target of around INR1,500 crores",
+     "market": "Data centres coming up in 66 cities across India from more than 230 developers"
+    },
+    "numbers_note": "Data-centre orders are ₹485 crore at basic value, or about ₹620 crore including the 28% price-variation clause; ₹242 crore of this was executed in Q2. Revenue includes copper metal that is passed through to customers.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets ₹750 crore in FY27, about 17% of the ₹4,300 crore lower end of guidance, and a 20% share of sales. Q2 is already 23% of quarterly revenue.",
+    "earnings_effect": "Management says strict pre-qualification by data-centre consultants leaves at least 2% extra margin over normal cables.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "data-centre cables — a new, independent product line from the copper cable line — contributed ₹242 cr, 23% of Q2 revenue"
+     },
+     {
+      "doc": "T1",
+      "quote": "One is, in the current year, we are expecting to do INR750 crores out of our top line from data centre customers, for which we already have the orders from there."
+     },
+     {
+      "doc": "F061",
+      "quote": "The line has an installed capacity of 1,500 MT per month of copper cables and is designed for cables used in applications with high power intensity"
+     }
+    ],
+    "watch": "The revenue so far comes from a few Hyderabad data-centre campuses, so it must be repeated with new developers to be a business rather than one large project."
+   },
+   {
+    "name": "Captive XLPE polymer compound plant, including super-clean EHV compound",
+    "kind": "capacity",
+    "what": "The company is building an integrated polymer complex costing ₹170 crore, with 84,500 tonnes of combined capacity, to make cable insulation and sheathing compounds that it buys today. Phase 1 has six lines (₹78 crore, 66,500 tonnes) for PVC, silane and peroxide compounds up to 33 kV, commissioning progressively from June to December 2027. Phase 2 is an 18,000-tonne Swiss reciprocating line for super-clean peroxide XLPE for 66–400 kV cables, commissioning in early 2028. Management says no Indian cable maker makes compound above 66 kV today.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Evaluated by a board capex sub-committee since August 2026; machinery frozen on 28 September 2026; Phase I machinery price finalised on 12 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 170,
+     "target": "Additional EBITDA of INR120 crores at current volumes on captive use; EBITDA margin band of 14% to 16% once the polymer plant is on stream, against 11% to 13% now",
+     "market": null
+    },
+    "numbers_note": "Management says the ₹170 crore capex could produce around ₹800 crore of revenue if sold to outside buyers, but all output is meant for captive use.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the capacity is meant for 100% captive consumption. It therefore adds margin rather than reported sales.",
+    "earnings_effect": "This is the main margin lever. Management guides about ₹120 crore of extra EBITDA and a 3.5 percentage-point higher EBITDA margin. The project is funded by ₹78 crore of QIP money and ₹100 crore of internal accruals, with a 30% post-tax IRR claimed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are setting up an integrated polymer complex which is INR170 crores of investment"
+     },
+     {
+      "doc": "T1",
+      "quote": "And at our current volumes, this will really leave an additional EBITDA of INR120 crores when we use it on a captive consumption basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "I am looking at increasing my EBITDA by 3.5% once my polymer project is implemented."
+     }
+    ],
+    "watch": "The company has never made polymer compound, and the EHV compound must win utility approval before it can be used, so the margin gain depends on execution and acceptance from 2028."
+   },
+   {
+    "name": "Entry into HVDC transmission conductors",
+    "kind": "order",
+    "what": "The company won AL-59 Lapwing conductor orders from Adani Energy Solutions for the ±800 kV HVDC Bhadla–Fatehpur transmission line. This is its first entry into HVDC. Management calls it a landmark that gives it the pre-qualifications needed to supply TBCB transmission developers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The ₹974 crore HVDC Lapwing order was in the order book by August 2026; purchase orders were filed on 19 and 25 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 974,
+     "order_value_cr": 1013.54,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Order value is the sum of two November purchase orders at basic value: ₹599.83 crore and ₹413.71 crore. The documents do not say whether these overlap with the ₹974 crore Lapwing order already in the book. P2 states that ₹845 crore of the conductor book is executable in FY28.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "About ₹1,014 crore of HVDC orders at basic value is roughly 13% of the ₹7,500 crore FY28 target. The orders are a single programme executed over more than one year, so the annual share is likely lower.",
+    "earnings_effect": "Conductors earn 9% to 10% EBITDA per T2, below the cable business. The orders are commodity back-to-back with metal passed through.",
+    "evidence": [
+     {
+      "doc": "F078",
+      "quote": "This order marks the Company’s entry into the HVDC (High Voltage Direct Current) transmission segment,"
+     },
+     {
+      "doc": "T1",
+      "quote": "The book is 46% conductors including a INR974 crores order of AL59 for 800 kV HVDC line."
+     }
+    ],
+    "watch": "The business comes from one Adani programme, which adds to customer concentration at a time when management says it wants Adani's share reduced."
+   },
+   {
+    "name": "Shift up to EHV cables (66–132 kV and above)",
+    "kind": "capacity",
+    "what": "The company is moving its cable mix up to 66 kV and 132 kV extra-high-voltage cables. It is doing this through two new aluminium corrugation lines (₹17.03 crore) and a new CCV line for cables up to 132 kV, due by December 2027. It also has a 700 kV UHV test lab. EHV is still small: 66 kV was ₹34 crore of Q2 revenue. Management wants EHV cables to reach a double-digit share of revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Supplying 66 kV cable to GETCO for three consecutive years; corrugation lines approved in August 2026; new CCV line disclosed on 22 October 2026.",
+    "numbers": {
+     "revenue_cr": 34,
+     "revenue_period": "Q2 FY27 (66 kV EHV)",
+     "share_of_sales_pct": 3.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 164.5,
+     "capex_cr": 42.03,
+     "target": "we want our extra high voltage cable to get into double digit in the quarter three and quarter four of our top line",
+     "market": "GETCO bought INR900 crores of EHV cables last year and has floated tenders of INR3,200 crores in the first seven months of this year"
+    },
+    "numbers_note": "Capex is the ₹17.03 crore for the corrugation lines plus ₹25 crore for the new CCV line per F075. P2 put a CCV line at about ₹100 crore including civil works. The ₹164.5 crore figure is the Jamnagar EHV order mentioned in T1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets a double-digit share of revenue. The corrugation switch from 33 kV to 66 kV adds about ₹375 crore a year, and the new CCV line about ₹441 crore a year, together about 8% of a ₹10,000 crore FY29 target.",
+    "earnings_effect": "Higher margin. Per T2, 66 kV and above earns 18% to 22% EBITDA against an 11% to 13% company average, and EHV earns 5% to 6% more than medium-voltage cable.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our assessment is that we want our extra high voltage cable to get into double digit in the quarter three and quarter four of our top line."
+     },
+     {
+      "doc": "P2",
+      "quote": "33 kV → 66 kV switch adds +₹375 Cr/yr revenue"
+     },
+     {
+      "doc": "T1",
+      "quote": "So the differential is usually 5% to 6% between a medium voltage and EHV cable and almost 10% between an LV and EHV cable."
+     }
+    ],
+    "watch": "EHV is only about 3% of sales today, and 132 kV and higher orders are barely visible (₹0.16 crore of 110/132 kV in the August order book)."
+   },
+   {
+    "name": "Copper and aluminium LV cable plant (brownfield conversion)",
+    "kind": "capacity",
+    "what": "The company is converting its old rod mill and conductor plant into a low-voltage power and control cable facility of about 42,000 km a year, in both aluminium and copper. The plant is partly aimed at copper LV cables for data centres. Commissioning is promised before April 2027, with commercial production in FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved and funded from the July 2026 QIP; commissioning before April 2027.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 133.59,
+     "target": "revenue potential approaching INR1,880 crores at full utilization; ramp 30% in FY28, 50% in FY29, 70% in FY30, 90% in FY31",
+     "market": null
+    },
+    "numbers_note": "The ₹1,880 crore is at 100% utilisation and constant metal prices. The ramp chart shows ₹564 crore in FY28 and ₹940 crore in FY29.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At the planned 50% utilisation in FY29, the plant shows about ₹940 crore of revenue. That is about 9% of the ₹10,000 crore FY29 target.",
+    "earnings_effect": "Lower margin than the core business: 11.4% EBITDA at full use (₹215 crore), and management puts LV cable EBITDA at 8% to 9%. Working capital is about ₹428 crore at 90% utilisation.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "At full utilization, it adds around 42,000 kilometers of LV capacity with revenue potential approaching INR1,880 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our LV cable project, as promised, is going to be commissioned before April 2027, which will get us a very large inroad into LV cables."
+     }
+    ],
+    "watch": "LV cable is the crowded, commoditised end of the market, which management itself describes as having many competitors and thin differentiation."
+   },
+   {
+    "name": "Exports (Middle East, Europe, US, Africa)",
+    "kind": "geography",
+    "what": "Exports are negligible today. The company has built a dedicated export team and appointed a large distributor in the UAE and Middle East. It has applied for UL approval in the US and sent samples for type testing for Europe, and expects most pre-qualifications by March 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Export team being assembled from August 2026; UL application and European type-test samples reported in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "An export order book of at least INR500 crores before the end of FY27; a large contribution from export in FY2027-28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The only figure is a ₹500 crore export order target for FY27. That is about 5% of the ₹10,000 crore FY29 revenue target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For this year, we have targeted that we will get an order book of at least INR500 crores before we end the year, and this shall be our first year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already made our application for UL approval for medium voltage cables when it comes to the US market."
+     },
+     {
+      "doc": "T1",
+      "quote": "I can assure you, in financial year 2027-28, a large contribution shall come from export."
+     }
+    ],
+    "watch": "No export order has been disclosed, and the certifications for the US and Europe are still pending."
+   },
+   {
+    "name": "HTLS / AECC conductors under TS Conductor licence",
+    "kind": "partnership",
+    "what": "The company is a licensed manufacturing partner of TS Conductor (USA) for aluminium-encapsulated carbon-fibre-core conductors, used to re-conductor existing lines. The product has been type-tested, and the company has bid in tenders worth ₹1,200 crore. In T1, however, management says it is not bullish on HTLS and caps it at 5% of sales. This is cooler than the 'super-cycle' framing in the August presentation.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Shown as a workstream in the August 2026 Q1 presentation.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will not be more than 5% of our top line at its best",
+     "market": "around INR5,000 crores worth of HTLS tenders floated this year, around INR2,800 crores or INR3,000 crores awarded"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management caps HTLS at no more than 5% of revenue at best.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Product typetested at Kinectrics lab; participated in tenders worth ₹1,200 Cr, including ₹500 Cr with PGCIL."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have a 2-member team to focus on HTLS, but we've also targeted that it will not be more than 5% of our top line at its best."
+     }
+    ],
+    "watch": "No AECC order is disclosed, and management's own enthusiasm has faded between the August and November calls."
+   },
+   {
+    "name": "Solar 3.3 kV cables and a new single-core solar cable plant",
+    "kind": "product",
+    "what": "Solar developers such as Tata Power, Waaree, ACME and others are now served as key accounts. The company is building a 1,000 km-a-month single-core 3.3 kV cable plant for solar parks. The 3.3 kV cable itself already existed (₹55.5 crore in Q1).",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Tata Power made a key account in October 2026; the plant is due within about 18 months of November 2026.",
+    "numbers": {
+     "revenue_cr": 39,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.8,
+     "growth_pct": null,
+     "order_book_cr": 221,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share of sales computed as ₹39 crore of ₹1,032 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Q2 revenue of ₹39 crore is about 4% of sales, against a ₹221 crore order book. No revenue target is given for the new plant.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "3.3 kV solar cables were INR39 crores in Q2 and are INR221 crores on the firm order book position from key developers like Tata Power,"
+     },
+     {
+      "doc": "T1",
+      "quote": "Demand from solar parks is strong enough that we are building a 1,000 kilometre a month single-core 3.3 kV cable plant which will get on stream in the next 18 months."
+     }
+    ],
+    "watch": "This is an extension of an existing product, and its revenue fell from Q1 to Q2."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-02",
+    "what": "MoU for supply of conductors and related electrical equipment for TBCB transmission projects, over three years",
+    "customer": "Adani Energy Solutions Limited",
+    "value_cr": 2314.38,
+    "new_segment": false,
+    "doc": "F081",
+    "quote": "The aggregate basic value under the Memorandum of Understanding is approximately Rs 2,314.38 crore (excluding GST), equivalent to approximately Rs 2,730.97 crore including GST at the present rate."
+   },
+   {
+    "date": "2025-12-04",
+    "what": "33 kV HV cables and 3.3 kV solar cables for the Khavda and Rajasthan projects",
+    "customer": "Adani Green Energy Limited",
+    "value_cr": 747.64,
+    "new_segment": false,
+    "doc": "F005",
+    "quote": "Supply of 33KV HV Cables 2126 kms and 3.3KV Solar MV Cables 3539 Kms for Khavda and Rajasthan Project worth"
+   },
+   {
+    "date": "2026-11-19",
+    "what": "AL-59 conductors for the ±800 kV HVDC Bhadla–Fatehpur line",
+    "customer": "Adani Energy Solutions Limited",
+    "value_cr": 599.83,
+    "new_segment": true,
+    "doc": "F078",
+    "quote": "The value of the Purchase Order is Rs. 707.80 crore including GST (basic value Rs. 599.83 crore excluding GST)."
+   },
+   {
+    "date": "2026-07-05",
+    "what": "HT and LT power cables for the 310 MW HYD22–HYD26 data centre projects in Hyderabad",
+    "customer": "Data-centre projects executed by L&T, Sterling and Wilson and Blue Star",
+    "value_cr": 435.71,
+    "new_segment": true,
+    "doc": "F050",
+    "quote": "valued at Rs. 435.71 crore (exclusive of GST) for the supply of HT & LT Power Cables for the 310 MW HYD22 to HYD26"
+   },
+   {
+    "date": "2026-11-25",
+    "what": "AL-59 conductors for the UP and MP portions of the ±800 kV HVDC Bhadla–Fatehpur line",
+    "customer": "Adani Energy Solutions Limited",
+    "value_cr": 413.71,
+    "new_segment": true,
+    "doc": "F080",
+    "quote": "The aggregate value of the orders is Rs. 488.18 crore including GST (Rs. 413.71 crore excluding GST)."
+   },
+   {
+    "date": "2025-11-24",
+    "what": "7,668 km of AL-59 Zebra conductor for the Khavda project",
+    "customer": "Adani Energy Solutions Limited",
+    "value_cr": 276.06,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "Supply of 7,668 KM AL-59 Zebra Conductor for Khavda Project worth Rs. 276,05,92,602/-"
+   },
+   {
+    "date": "2026-09-17",
+    "what": "Power cables and conductors for an MSEDCL urban power infrastructure project in Maharashtra (value includes GST)",
+    "customer": "A domestic EPC contractor for MSEDCL",
+    "value_cr": 263.25,
+    "new_segment": false,
+    "doc": "F068",
+    "quote": "Company has received a purchase order dated 16 September 2026 worth approximately ₹263.25"
+   },
+   {
+    "date": "2026-08-11",
+    "what": "11 kV MV underground cables for PGVCL disaster-mitigation and urban underground projects in Gujarat",
+    "customer": "Rajesh Power Services Limited",
+    "value_cr": 195.48,
+    "new_segment": false,
+    "doc": "F056",
+    "quote": "has received two purchase orders, aggregating to ₹195.48 crore (basic value, excluding GST), from Rajesh Power Services Limited"
+   },
+   {
+    "date": "2026-07-16",
+    "what": "AL-59 Moose and Zebra conductors",
+    "customer": "Adani Energy Solutions Limited",
+    "value_cr": 185,
+    "new_segment": false,
+    "doc": "F053",
+    "quote": "secures conductor supply order of Rs. 185 Crore from Adani Energy Solutions Limited"
+   },
+   {
+    "date": null,
+    "what": "66 kV EHV underground cable for the GETCO Jamnagar project",
+    "customer": "GETCO project (via EPC)",
+    "value_cr": 164.5,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We received INR164.5 crores EHV order for Jamnagar"
+   }
+  ],
+  "order_book": {
+   "value_cr": 5250,
+   "as_of": "2026-12-02, before adding the ₹2,314.38 crore basic value of the Adani MoU (T1 gave ₹3,735 crore at quoted value at 30 September 2026)",
+   "doc": "F081",
+   "quote": "The Company’s order book prior to this Memorandum of Understanding stood at approximately Rs 5,250 crore."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "TS Conductor (USA)",
+    "what": "Licensed manufacturing partner for AECC carbon-fibre-core HTLS conductors",
+    "opens": "Re-conductoring of existing transmission lines with HTLS conductors",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Licensed manufacturing partner for AluminiumEncapsulated Carbon-Fibre Core (AECC)"
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "mou",
+    "with": "Adani Energy Solutions Limited",
+    "what": "Three-year MoU for supply of conductors and related electrical equipment for TBCB and other projects",
+    "opens": "Multi-year conductor volume visibility, roughly 44% added to the prior order book",
+    "value_cr": 2314.38,
+    "doc": "F081",
+    "quote": "has entered into a Memorandum of Understanding dated December 2, 2026 with Adani Energy Solutions Limited"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed Swiss equipment supplier",
+    "what": "Reciprocating compounding line bought with its know-how package, formulation and cleanliness acceptance",
+    "opens": "Super-clean peroxide XLPE compound for 66–400 kV cables, which management says no Indian cable maker makes",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "The line is bought with its know-how package, its formulation, and its cleanliness acceptance."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Distributor in the UAE and Middle East (unnamed)",
+    "what": "Distribution arrangement for exports",
+    "opens": "Middle East export market",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We have already put a very large distributor in place in UAE and Middle East."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "TBCB transmission developers (unnamed)",
+    "what": "Back-to-back supply arrangements agreed at the pre-bid stage",
+    "opens": "Conductor orders when the developers win transmission bids",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "we have now started a back-to-back arrangement at pre-bid stage, which assures us that we get orders when the TBCB bid is awarded to a player."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "India's transmission build-out is driving conductor demand.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "India is in its largest ever transmission investment cycle, and for us that is the conductor business."
+   },
+   {
+    "condition": "Coastal states are moving distribution lines underground for disaster resilience, which lifts demand for medium-voltage cable.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So Gujarat is expected to flow INR22,000 crores of disaster management orders in the next 3 years."
+   },
+   {
+    "condition": "Utilities are shifting from overhead lines to underground EHV cable.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So this is one utility how the preference is changing from overhead to underground."
+   },
+   {
+    "condition": "Higher aluminium and copper prices inflate reported revenue and compress margin percentages. Management says the price lag moves EBITDA by about 1%.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Higher LME aluminium prices inflate the revenue base."
+   },
+   {
+    "condition": "Polymer and metal prices rose with geopolitical conflict, raising working capital needs.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Things like the Iran war suddenly resulted in increase in polymer prices."
+   }
+  ],
+  "summary": "The clearest new business is data-centre cables, made on a copper cable line commissioned in August 2026. It went from nothing to ₹242 crore, or 23% of Q2 revenue, and management targets ₹750 crore in FY27 and about 20% of sales. The company has also entered HVDC conductors through about ₹1,014 crore of basic-value Adani orders for the ±800 kV Bhadla–Fatehpur line. It is pushing its cable mix up to 66–132 kV EHV, which earns roughly 18–22% EBITDA against an 11–13% company average but is only about 3% of sales today. The biggest earnings lever is a ₹170 crore captive polymer-compound plant, due 2027–28, which management says adds about ₹120 crore of EBITDA and lifts margins to 14–16%. A copper and aluminium LV cable plant (₹1,880 crore revenue at full use, lower 11.4% margin), an export push and an HTLS licence with TS Conductor are still at the investment or approval stage. HTLS is capped by management at 5% of sales. The new Adani MoU of ₹2,314 crore takes the order book well above ₹5,250 crore but deepens dependence on one group. Still unproven: repeat data-centre business beyond the Hyderabad campuses, export certifications and orders, and in-house production of EHV-grade compound.",
+  "nothing_new_because": null
+ }
+}

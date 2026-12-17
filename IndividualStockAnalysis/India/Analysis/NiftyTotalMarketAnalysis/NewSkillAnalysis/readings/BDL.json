@@ -1,0 +1,639 @@
+{
+ "symbol": "BDL",
+ "stamp": "742cd5584163b8bacbca5163408746c8",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:49:11",
+ "usage": {
+  "input": 28460,
+  "output": 9431,
+  "seconds": 73
+ },
+ "cost_usd": 0.30246,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3283.0,
+   "sales_prev_ttm_cr": 4004.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1664.0,
+   "sales_growth_latest_quarter": 0.45074106364428945,
+   "opm_pct": 6.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 229
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-12-02",
+    "title": "Investor presentation",
+    "doc_id": "106876679",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-06-10",
+    "title": "Investor presentation",
+    "doc_id": "106659776",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Bharat Dynamics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442026",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106442798",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106456929",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106458332",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106458340",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Bharat Dynamics Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514449",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Updates — 'Intimation of Director (Production)'.",
+    "doc_id": "106521929",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106530754",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106543197",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548018",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Appointment — Appointment of Mr Sujay Kapoor as Executive Director of the company w.e.f. March 06, 2026.",
+    "doc_id": "106551324",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106567608",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106569286",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106577023",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106596447",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106598161",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"Media Release_Torpendo Production\".",
+    "doc_id": "106600284",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106606345",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Press Release — a press release dated May 15, 2026, titled \"Manufacturing facility at T. Siraspalli A.P \".",
+    "doc_id": "106624491",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Bharat Dynamics Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645163",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — Final Dividend",
+    "doc_id": "106645215",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106646926",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Retirement — Retirement",
+    "doc_id": "106650656",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106667941",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106672341",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106685579",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of Mr Shailesh Vagerwal as Chairman & Managing Director of the company w.e.f. July 09, 2026.",
+    "doc_id": "106691763",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Bharat Dynamics Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743996",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — Appointment of letter attached as Independent Director of the company w.e.f. August 17, 2026.",
+    "doc_id": "106748662",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106752599",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Fines imposed by Stock Exchanges'.",
+    "doc_id": "106757313",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Cessation — Cessation of Mr L Kishan and Mrs. Yalamanchili ushasri of the company w.e.f. September 01, 2026.",
+    "doc_id": "106763706",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'BRSR 2025-26'.",
+    "doc_id": "106767948",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Appointment — Appointment of Mr Prakash Rajpurohit as Non- Executive Director of the company w.e.f. September 17, 2026.",
+    "doc_id": "106784110",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts for SAT SAAW",
+    "doc_id": "106789735",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106809804",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106818576",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106820289",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Bharat Dynamics Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856542",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106874129",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Bharat Dynamics is a Government of India defence company under the Ministry of Defence. It makes and integrates guided weapon systems for all three Armed Forces. Its products include surface-to-air missiles (Akash, MR-SAM), anti-tank guided missiles (Milan-2T, Konkurs-M, Invar, NAG, Helina/Dhruvastra), the Astra air-to-air missile, heavy and light weight torpedoes, the SAAW glide weapon and countermeasure dispensing systems. Some of these are made under foreign or DRDO transfer of technology and some come from in-house R&D. It also sells to Hindustan Aeronautics and to friendly foreign countries, with an export order position of INR 413 crore on 31 October 2026. The documents give no split of sales by segment. Revenue fell 27% to INR 2,442 crore in FY26 and then rose 60% to INR 2,236 crore in H1 FY27, while the latest quarter's operating margin was only 6%.",
+  "new": [
+   {
+    "name": "Ibrahimpatnam assembly and test facility",
+    "kind": "capacity",
+    "what": "BDL is building an additional plant at Ibrahimpatnam, Hyderabad, with eight assembly lines for new weapon systems. It will also have a rocket motor testing facility and a warhead penetration testing facility. The company says production will begin during FY2026-27, which would add assembly capacity against an order book of about INR 27,706 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed on 25 March 2026; production is to start during financial year 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commencement of production will start during the financial year 2026-27",
+     "market": null
+    },
+    "numbers_note": "No capex, capacity or revenue figure is given for this plant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state eight assembly lines but give no output or revenue figure. The plant's contribution cannot be separated from the general execution of the INR 27,706 crore order book.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "The facility at Ibrahimpatnam, Telangana, includes eight assembly lines to support the envisaged requirements of new weapon systems and meet anticipated future requirements."
+     }
+    ],
+    "watch": "Commissioning dates and how fast the new lines turn the order book into revenue are not yet shown in any reported number."
+   },
+   {
+    "name": "Jhansi propellant and grad rocket plant",
+    "kind": "capacity",
+    "what": "BDL is setting up a facility at Jhansi, in the Uttar Pradesh defence corridor, to manufacture propellants. It will also bulk-manufacture grad rockets and run in-house R&D on new energetics. The company says this plant will help diversify its product profile, taking it into propellant making and a rocket product not in its stated portfolio.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Disclosed on 25 March 2026; production is to start during financial year 2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commencement of production will start during the financial year 2026-27",
+     "market": null
+    },
+    "numbers_note": "No capex, capacity, order or revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No grad rocket orders, propellant volumes or revenue targets are stated, so the plant cannot be sized against trailing sales of INR 3,283 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "The second facility at Jhansi in UP defence corridor is being set up for manufacturing of propellants to address the growing needs of the organisation."
+     },
+     {
+      "doc": "F012",
+      "quote": "This facility will also have bulk manufacturing of grad rockets and in-house R&D development of new energetics."
+     }
+    ],
+    "watch": "No order for grad rockets is disclosed, so it is unproven whether the new products will sell beyond the company's internal propellant needs."
+   },
+   {
+    "name": "Naval systems facility at T. Sirasapalli, Andhra Pradesh",
+    "kind": "capacity",
+    "what": "The Defence Minister laid the foundation stone for a new naval systems manufacturing facility in Anakapalli district, Andhra Pradesh, in May 2026. It sits alongside BDL's growing torpedo business. No timeline, cost or capacity is stated.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Foundation stone laid on 15 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the foundation stone has been laid. There is no capex, capacity or completion date to size it by.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "Hon’ble Raksha Mantri Shri Rajnath Singh today laid the foundation stone for Bharat Dynamics Limited’s (BDL) new state-of-the-art Naval Systems Manufacturing Facility at T. Sirasapalli village in Anakapalli district of Andhra Pradesh."
+     }
+    ],
+    "watch": "This is at the foundation-stone stage only, with no stated cost or start-of-production date."
+   },
+   {
+    "name": "Indigenous wire-guided heavy weight torpedo and the INR 1,307 crore torpedo order",
+    "kind": "product",
+    "what": "In April 2026 BDL delivered India's first production-grade indigenous wire-guided heavy weight torpedo, developed with NSTL, where BDL acted as development-cum-production partner. In October 2026 it signed a contract worth about INR 1,307 crore plus taxes for heavyweight torpedoes for the Indian Navy, to be completed within 42 months. Heavy weight torpedoes were already in the portfolio, but this indigenous version and an order of this size make the naval line more material.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First production-grade delivery on 23 April 2026; contract signed on 15 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1307,
+     "capex_cr": null,
+     "target": "To be Completed within 42 Months.",
+     "market": null
+    },
+    "numbers_note": "The October 2026 filing says 'Heavyweight torpedoes' and does not state that this order is for the wire-guided version. The value excludes taxes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "INR 1,307 crore spread evenly over 42 months is about INR 373 crore a year. That is roughly 11% of trailing four-quarter sales of INR 3,283 crore. The share would fall if total sales grow.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "First Indigenous Wire Guided Heavy Weight Torpedo Successfully Productionized"
+     },
+     {
+      "doc": "F037",
+      "quote": "BDL has signed a contract on 15 October 2026 for supply of Heavyweight torpedoes, valued at approximately Rs.1307 Crore + taxes to be completed within 42 months."
+     }
+    ],
+    "watch": "It is not stated whether the order covers the new indigenous torpedo, and the margins on torpedo work are not disclosed."
+   },
+   {
+    "name": "Advanced Akash Weapon System",
+    "kind": "product",
+    "what": "BDL completed the first-off production model of an upgraded Akash surface-to-air system in March 2026. It says this paves the way for deliveries to the Armed Forces shortly. This is an upgrade of an existing product rather than a new business.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "First-off production model completed, disclosed on 26 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "commencement of the delivery of this Advanced Akash Weapons Systems to the Indian armed forces shortly",
+     "market": null
+    },
+    "numbers_note": "No order value is stated for the advanced variant.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order or revenue figure is given for the upgraded version.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "BDL has successfully completed First-off Production Model (FOPM) of Advanced Akash Weapon System, with upgraded sub-systems thereby enhancing the performance and bolstering combat capability of the Indian Armed Forces."
+     }
+    ],
+    "watch": "The timing and value of deliveries of the advanced variant are not disclosed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-01",
+    "what": "Additional orders, mainly anti-tank guided missiles and surface-to-air missiles under emergency procurement",
+    "customer": null,
+    "value_cr": 2461.62,
+    "new_segment": false,
+    "doc": "F004",
+    "quote": "BDL has secured additional orders worth Rs 2461.62 Crore since the last disclosure on 13 November 2025. Majors orders received include ATGMs and SAM (Emergency Procurement)."
+   },
+   {
+    "date": "2025-11-13",
+    "what": "Supply of Invar anti-tank missiles",
+    "customer": "Ministry of Defence, for the Indian Army",
+    "value_cr": 2095.7,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "BDL has signed a contract worth Rs 2,095.70 crore with Ministry of Defence for supply of Invar Anti-tank missiles for the Indian Army."
+   },
+   {
+    "date": "2026-06-24",
+    "what": "Helina launchers and line-replaceable units (INR 1,109.37 crore) and countermeasure dispensing system units (INR 238.34 crore)",
+    "customer": "Hindustan Aeronautics Limited",
+    "value_cr": 1347.71,
+    "new_segment": false,
+    "doc": "F025",
+    "quote": "BDL has received following orders worth about Rs 1347.71 crore (gross) from M/s Hindustan Aeronautics Limited (HAL)"
+   },
+   {
+    "date": "2026-10-15",
+    "what": "Supply of heavyweight torpedoes within 42 months",
+    "customer": "Indian Navy",
+    "value_cr": 1307,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "BDL has signed a contract on 15 October 2026 for supply of Heavyweight torpedoes, valued at approximately Rs.1307 Crore + taxes to be completed within 42 months."
+   },
+   {
+    "date": "2026-09-23",
+    "what": "Satellite Smart Anti Airfield Weapons (SAT-SAAW) and associated equipment",
+    "customer": "Ministry of Defence, for the Indian Air Force",
+    "value_cr": 810.79,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "BDL has signed a contract with Ministry of Defence for the supply of Satellite Smart Anti Airfield Weapons (SAT-SAAW) along with associated equipment for Indian Air Force (IAF) with a total cost of Rs 810.79 crore"
+   }
+  ],
+  "order_book": {
+   "value_cr": 27706,
+   "as_of": "2026-10-31",
+   "doc": "P1",
+   "quote": "▲ 5.85% since 1 April 2026"
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-24",
+    "kind": "partnership",
+    "with": "NSTL",
+    "what": "BDL acted as development-cum-production partner with NSTL to realise India's first indigenous production-grade wire-guided heavy weight torpedo.",
+    "opens": "An indigenous heavy weight torpedo that BDL can produce, in addition to its earlier torpedo lines.",
+    "value_cr": null,
+    "doc": "F017",
+    "quote": "BDL, as the Development-cum-Production Partner (DcPP) has successfully partnered with NSTL in the realization of India’s first indigenous production grade Wire Guided Heavy Weight Torpedo."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Armed Forces' current requirements are pushing BDL to add manufacturing capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F012",
+    "quote": "given the current scenario and requirements of Indian armed forces, BDL is currently establishing two additional manufacturing facilities at Ibrahimpatnam, Hyderabad, Telangana and Jhansi, Uttar Pradesh."
+   },
+   {
+    "condition": "Emergency procurement of missiles has brought in orders.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F004",
+    "quote": "Majors orders received include ATGMs and SAM (Emergency Procurement)."
+   },
+   {
+    "condition": "About INR 15,000 crore of orders are in the pipeline for the current financial year, more than half the existing INR 27,706 crore order book.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "Orders in pipeline in current FY"
+   },
+   {
+    "condition": "Product mix is pressuring profitability: Q2 FY27 profit before tax fell 14% year on year even though turnover rose 45%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Variation in profitability is mainly on account of change in product mix."
+   },
+   {
+    "condition": "The stock exchanges keep fining BDL for board-composition non-compliance, because directors are appointed by the Government. The company says the fines have no financial impact.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F040",
+    "quote": "The fine levied by NSE & BSE has no impact on the financial, operation or other activities of the Company."
+   }
+  ],
+  "summary": "Most of what is new at Bharat Dynamics is capacity rather than new businesses. It is building two plants, both due to start production in FY2026-27: an eight-line assembly and test plant at Ibrahimpatnam, and a propellant and grad rocket plant at Jhansi. The Jhansi plant takes the company into propellants and grad rockets, which it did not previously make. It has also laid the foundation stone for a naval systems facility in Andhra Pradesh. On the product side, it delivered India's first production-grade indigenous wire-guided heavy weight torpedo in April 2026 and won an INR 1,307 crore heavyweight torpedo order over 42 months. Spread evenly, that order is roughly 11% of trailing sales of INR 3,283 crore. None of the new plants has revenue, capex or output figures, so their contribution cannot be sized, and no margin effect is stated for any of these items. Demand looks strong: an INR 27,706 crore order book at 31 October 2026, about INR 15,000 crore of orders in the pipeline, and emergency-procurement orders. However, profitability is weak, with a 6% operating margin in the latest quarter and profit before tax down 14% year on year, which the company attributes to product mix. Execution on the new plants and the margins on new work are still unproven.",
+  "nothing_new_because": null
+ }
+}

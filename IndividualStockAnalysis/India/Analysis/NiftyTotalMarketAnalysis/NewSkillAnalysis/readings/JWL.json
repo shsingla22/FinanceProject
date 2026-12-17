@@ -1,0 +1,904 @@
+{
+ "symbol": "JWL",
+ "stamp": "a558efa06a8143d7a438ba7d3ab457ce",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:52",
+ "usage": {
+  "input": 98086,
+  "output": 20965,
+  "seconds": 163
+ },
+ "cost_usd": 0.811644,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3113.0,
+   "sales_prev_ttm_cr": 3320.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 772.0,
+   "sales_growth_latest_quarter": -0.01781170483460559,
+   "opm_pct": 12.0,
+   "industry": "Railway Wagons",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 591
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866208",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106752515",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106655029",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537872",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447923",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106859652",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106745336",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Jupiter Wagons Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436955",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106436961",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Jupiter Wagons Limited reports financial results for Q2 & H1 FY26\".",
+    "doc_id": "106437196",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Outcome of Board Meeting — Board meeting held on December 15, 2025.",
+    "doc_id": "106468295",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Appointment — Appointment of Mr M.Stevenson as Non- Execut of the company w.e.f. December 15, 2025.",
+    "doc_id": "106468307",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Updates — 'Allotment of Equity Shares'.",
+    "doc_id": "106472409",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 ( SEBI PIT Regulations )'.",
+    "doc_id": "106473120",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Jupiter Wagons Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530115",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530123",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press / Media Release Jupiter Wagons Limited reports financial results for Q3 & 9M FY26\".",
+    "doc_id": "106530300",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Updates — ''.",
+    "doc_id": "106546525",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Reply to Clarification on increase in the volume of Company s Security sought by BSE Limited - L/SURV/ONL/PV/SG/ 2025-2026 / 959 dated March 9, 2026.'.",
+    "doc_id": "106552702",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release — a press release dated May 25, 2026, titled \"JEM Energy Secures Strategic BESS MoUs with Chalukya Power and Pickrenew Energy, Sets Sights on INR 200 Crore Target for FY 2026-27\".",
+    "doc_id": "106638638",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Press Release (Revised) — a revised press release dated May 25, 2026, titled \"JEM Energy Secures Strategic BESS MoUs with Chalukya Power and Pickrenew Energy, Sets Sights on INR 200 Crore Target for FY 2026-27\".",
+    "doc_id": "106638764",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Press Release — a press release dated May 27, 2026, titled \"Jupiter Tatravagonka Railwheel Factory (JTRWF) a subsidiary of Jupiter Wagons Ltd. (JWL) Signs a Landmark Definitive Long-Term Supply Agreement with Tatravagonka a.s.; Positions India on Global Railwheel Map\".",
+    "doc_id": "106643071",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Jupiter Wagons Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649334",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Jupiter Wagons Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106649367",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \" Jupiter Wagons Limited reports financial results for Q4 & FY26\".",
+    "doc_id": "106650523",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Press Release — a press release dated Jun 25, 2026, titled \"Jupiter Wagons Bags Orders Worth Over Rs. 264 Crore from JSW(South) Rail Logistics and Central Warehousing Corporation\".",
+    "doc_id": "106674452",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 09, 2026.",
+    "doc_id": "106691874",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of as Non- Executive Independent Director of the company w.e.f. July 09, 2026.",
+    "doc_id": "106691881",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Appointment — Appointment of S.singhania as Non- Executive Independent Director of the company w.e.f. July 09, 2026.",
+    "doc_id": "106691882",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Updates — 'Reply to Clarification on increase in the volume of Company s Security sought by BSE Limited'.",
+    "doc_id": "106717202",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106722800",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Please find the enclosed press release to be issued by the Company\".",
+    "doc_id": "106722852",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106724460",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Jupiter Wagons secures 100 MW/400 MWh BESS capacity in West Bengal; targeting &#8377;1,000 crore order book\".",
+    "doc_id": "106734792",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Press Release — a press release dated August 10, 2026, titled \"Jupiter Wagons secures 100 MW/400 MWh BESS capacity in West Bengal; targeting &#8377;1,000 crore order book\".",
+    "doc_id": "106734793",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Jupiter Wagons Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106745110",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Letter to the Members pursuant to Regulation 36(1)(B) of SEBI (LODR) Regulations, 2015'.",
+    "doc_id": "106771189",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Jupiter Wagons Bags Order Worth Over Rs. 97.66 Crore from GATX India Private Limited\".",
+    "doc_id": "106774479",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "General Updates — incorporation of a subsidiary",
+    "doc_id": "106780752",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — the clarification on increase in the volume of Company''s security",
+    "doc_id": "106804925",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Press Release — a press release dated October 05, 2026, titled \"Jupiter Wagons wins 41 MW/102.5 MWh BESS project in Uttarakhand; receives Letter of Award for 50 MW/200 MWh Jeerat project in West Bengal\".",
+    "doc_id": "106806895",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826468",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Press Release — a press release dated October 23, 2026, titled \"Please find the enclosed a copy of Press Release to be issued by the Company.\".",
+    "doc_id": "106826481",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — securing order for 2,583 BOXNHL and BOXNS wagons worth INR 1,140 crore from the Ministry of Railways.",
+    "doc_id": "106833562",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Jupiter Wagons secures order for 2,583 BOXNHL and BOXNS wagons worth INR 1,140 crore from the Ministry of Railways\".",
+    "doc_id": "106833564",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Jupiter Wagons secures orders worth over INR 324 crore from GATX India and Chetak International\".",
+    "doc_id": "106839064",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — securing orders worth over INR 324 crore from GATX India and Chetak International.",
+    "doc_id": "106839804",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — incorporation of a Subsidiary Company in India",
+    "doc_id": "106842977",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "General Updates — Receipt of order for supply of 3 Railway Rakes-BFNS22.9T Wagons and Brake Van from Balmer Lawrie and Company Limited",
+    "doc_id": "106844066",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Outcome of Board Meeting — Jupiter Wagons Limited has submitted to the Exchange, the outcome of the Board Meeting dated 13th November, 2026.",
+    "doc_id": "106859189",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — Jupiter Wagons Limited secures repeat order worth over INR 128 crore from JSW (South) Rail Logistics Private Limited.",
+    "doc_id": "106866923",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Jupiter Wagons secures repeat order worth over INR 128 crore from JSW (South) Rail Logistics\".",
+    "doc_id": "106866926",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "General Updates — Execution of Framework Agreement - Jupiter Wagons Limited to manufacture metro trains and propulsion systems in India through joint venture with Korea s Woojin Industrial Systems",
+    "doc_id": "106868853",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Press Release — a press release dated November 23, 2026, titled \"Jupiter Wagons to manufacture metro trains and propulsion systems in India through joint venture with Korea s Woojin Industrial Systems\".",
+    "doc_id": "106868858",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jupiter Wagons makes railway freight wagons for Indian Railways and for private customers such as logistics, steel, cement, container and auto companies. Wagons are the core: about ₹3,600 crore of the roughly ₹5,850 crore order book stated in November 2026 is wagons, and management said in late 2025 that private customers supply about 60% of sales. Around the wagons it also sells wheels, axles and wheelsets through its subsidiary Jupiter Tatravagonka Railwheel Factory, which had ₹528 crore of revenue in FY26. Its other products are CMS track crossings, brake discs, brake systems, commercial-vehicle load bodies, specialised containers, and electric trucks and battery storage under Jupiter Electric Mobility. Consolidated sales were ₹3,113 crore over the four quarters to September 2026, down from ₹3,320 crore a year earlier, and the latest quarter's operating margin was 12%.",
+  "new": [
+   {
+    "name": "Odisha forged wheel and axle plant with Lucchini RS (wheelsets for domestic and export markets)",
+    "kind": "capacity",
+    "what": "The company is building a greenfield forged wheel and axle plant in Odisha with a rated capacity of 100,000 wheelsets a year. About half of that capacity is earmarked for export, including a long-term supply agreement with Tatravagonka. Italy's Lucchini RS and the Italian state financier SIMEST have put in about ₹290 crore for a combined 25% of the subsidiary and bring wheel technology, designs and homologation for semi-high-speed and high-speed trains. Today the company only machines and assembles wheelsets in Aurangabad from imported forged wheels, so this plant makes something it cannot make now, at a much larger scale.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The plant was described as an INR 2,500 crore investment in November 2025. The Lucchini RS partnership was signed in August 2026, and the equity was infused by the Q2 FY27 presentation of November 2026.",
+    "numbers": {
+     "revenue_cr": 528,
+     "revenue_period": "FY26, existing wheelset subsidiary (machining and assembly, not the Odisha plant)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 700,
+     "order_value_cr": null,
+     "capex_cr": 2500,
+     "target": "Once both lines are commissioned, we are looking at revenue of anything between INR2,500 crore to INR3,000 crore, is our revenue target.",
+     "market": "Indian domestic market roughly would be anything between 3,00,000 to 4,00,000 wheelsets annually, plus exports (Tatravagonka offtake and Lucchini's international marketing rights)."
+    },
+    "numbers_note": "Project capex is stated as INR 2,500 crore in the November 2026 call (T1) and INR 2,600 crore in the August 2026 call (T2). T1 also says INR 900 crore of equity has been infused and INR 1,100 crore of a INR 1,600 crore bank limit has been used. The ₹700 crore order book is for the existing wheelset business as of August 2026. The ₹528 crore FY26 revenue is the existing subsidiary's, and it earned about 17% EBITDA. Timing has moved over the year. In June 2026 the company said interim (partial) production would come in March 2027 and full commissioning in March 2028. The November 2026 call says the axle line will run by the middle of next year and the wheel line by the end of next financial year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The stated target at full commissioning is ₹2,500–3,000 crore of revenue a year. That is 80–96% of today's ₹3,113 crore trailing sales, and still above 25% of the ₹8,000–10,000 crore company revenue management guides to by FY30. Full output only arrives after the wheel line starts around end-FY28, so the share three years out depends on how fast the plant ramps up.",
+    "earnings_effect": "The plant should raise margins. Management targets at least 15% EBITDA for it, against a group EBITDA margin of 11–12% today, and the existing wheelset business already earns about 17%. Until then it carries heavy capex, interest cost and depreciation, and finance cost is already rising.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Once both lines are commissioned, we are looking at revenue of anything between INR2,500 crore to INR3,000 crore, is our revenue target."
+     },
+     {
+      "doc": "T2",
+      "quote": "we are targeting an EBITDA of at least 15-odd percent in this business, if not higher."
+     },
+     {
+      "doc": "T1",
+      "quote": "the axle line will be operational by middle of next year, and we expect the wheel line to be operational by the end of next financial year."
+     }
+    ],
+    "watch": "Several things are still unproven: the timing has already slipped once, forged-wheel output must ramp up and win domestic and export homologation, and the company now owns only 75% of the subsidiary."
+   },
+   {
+    "name": "Battery energy storage (BESS) business, including build-own-operate projects",
+    "kind": "business_line",
+    "what": "Through JEM Energy, part of Jupiter Electric Mobility, the company builds containerised battery energy storage systems for commercial and industrial customers and for grid-scale utility projects. It has won state utility tenders in West Bengal, about ₹400 crore under a 15-year build-own-operate model, and in Uttarakhand, about ₹100 crore. It has formed a new subsidiary, Jupiter Green Power Solutions, to own and operate the West Bengal project. This takes a railway manufacturer into energy storage and into owning power-sector assets.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The 10-foot and 20-foot BESS products were launched in Q2 FY26 (July–September 2025). The utility-scale wins came in August–October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 500,
+     "order_value_cr": 400,
+     "capex_cr": null,
+     "target": "We are targeting BESS order book of approximately INR 1,000 crore by end of FY27; earlier: we aspire to build a INR1,000 crore revenue business in batteries and energy storage over the next 3 to 4 years.",
+     "market": null
+    },
+    "numbers_note": "The order book is stated as 'INR 500 crore plus'. The November 2026 call says 'exceeds 500 megawatts', while the presentations say 'over 500 MWh'. The August 2026 call also spoke of at least INR 5,000 crore of order books in this business over the next three years. The EBITDA timing has changed between calls. In August 2026 JEM was to be EBITDA positive only in FY28. In November 2026 it was expected to turn EBITDA positive in Q3 FY27 and profitable by FY28.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management's stated goal is a ₹1,000 crore revenue business in batteries and energy storage within 3–4 years. That is about 32% of today's ₹3,113 crore sales, and about 10–12% of the ₹8,000–10,000 crore company revenue guided for FY30.",
+    "earnings_effect": "Management calls the business margin accretive and puts the build-own-operate project IRR at 15% or more. JEM as a whole is still loss-making at EBITDA and is guided to turn EBITDA positive in Q3 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are targeting BESS order book of approximately INR 1,000 crore by end of FY27, with Jupiter Electric Mobility expected to turn EBITDA positive in Q3 FY27 and profitable by FY28."
+     },
+     {
+      "doc": "T3",
+      "quote": "Looking ahead, we aspire to build a INR1,000 crore revenue business in batteries and energy storage over the next 3 to 4 years, supported by a growing order pipeline and favourable industry dynamics."
+     },
+     {
+      "doc": "T2",
+      "quote": "The project IRR is quite strong for us. It is 15% plus would be our project IRR."
+     }
+    ],
+    "watch": "Revenue is not yet disclosed, the build-own-operate projects tie up capital with funding still undecided, and the cells are still imported."
+   },
+   {
+    "name": "Passenger rolling stock: metro trains and propulsion (Jupiter Rail Mobility, PESA MoU, Woojin JV)",
+    "kind": "business_line",
+    "what": "The company is entering the manufacture of passenger trains: metro coaches, and in time semi-high-speed and high-speed trains. It has formed a new subsidiary, Jupiter Rail Mobility. It signed a non-binding MoU with Poland's PESA and a framework agreement for an 80:20 joint venture with Korea's Woojin Industrial Systems, which covers metro coaches and a technology transfer for propulsion and train-control systems. The joint venture will bid for tenders using the partners' references and will need a new factory.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "The entry was announced for FY27. Jupiter Rail Mobility was incorporated in September 2026, the PESA MoU was signed in October 2026 and the Woojin framework agreement in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex, revenue or market figure is given. Management says the capex numbers will be announced shortly.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue target, order or capacity for this business, so it cannot be sized against the ₹3,113 crore of sales.",
+    "earnings_effect": "Management said in November 2025 that passenger rolling stock does not carry better margins than wagons and is very competitive. A new plant is still to be built, so this is an investment phase.",
+    "evidence": [
+     {
+      "doc": "F047",
+      "quote": "80:20 joint venture brings complete technology transfer for metro coaches and for propulsion systems serving metro, EMU, Vande Bharat, semi-high-speed and high-speed trains, completing JWL’s rail portfolio from the wheels to the traction motor"
+     },
+     {
+      "doc": "T1",
+      "quote": "Definitely, we will be setting up a new facility for the passenger segment."
+     },
+     {
+      "doc": "T5",
+      "quote": "No, I would not say that business has better margins. That is also a very, very competitive business"
+     }
+    ],
+    "watch": "There are no orders yet, the company needs its partners' references to pre-qualify for tenders, and the PESA MoU is non-binding."
+   },
+   {
+    "name": "Freight brake systems from Stone India",
+    "kind": "product",
+    "what": "The subsidiary Stone India received RDSO approval for freight-wagon brake systems and started commercial production in July 2026. This completes the company's backward integration in wagon components. It will supply all of the company's own brake requirements and also sell to the freight market, while the DAKO joint venture serves passenger brakes.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "RDSO approval came in Q1 FY27 and commercial production began in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "on the brake business, you will see a significant growth. I think we expect in FY28, the numbers from FY27 to double.",
+     "market": null
+    },
+    "numbers_note": "Planned output is 700–800 brake systems a month from early 2027. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only unit capacity and a 'double in FY28' aim are given, with no rupee revenue, so it cannot be sized against the ₹3,113 crore of sales.",
+    "earnings_effect": "Stone India is expected to turn positive from Q3 FY27 and to earn 15%+ EBITDA from FY28. Making brakes in-house should also support wagon margins.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Commercial production commenced from July 2026, enabling the company to begin supplying freight brake systems to the railway sector."
+     },
+     {
+      "doc": "T1",
+      "quote": "By beginning next year, we will be producing close to about 700 - 800 brake systems every month from that facility for the freight market."
+     },
+     {
+      "doc": "T2",
+      "quote": "Again, from FY28 onwards, definitely, the EBITDA will be 15% plus on the business."
+     }
+    ],
+    "watch": "Much of the output is for the company's own wagons, so sales to outside customers are unproven."
+   },
+   {
+    "name": "Electric light commercial vehicles (JEM TEZ)",
+    "kind": "product",
+    "what": "Jupiter Electric Mobility sells an electric light commercial truck (JEM TEZ) through a growing dealer network and through partnerships with Porter and others. A 2-tonne variant is under design. The company already builds load bodies for commercial vehicles, but making complete electric trucks is new to it.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "JEM TEZ was launched in March 2025 (referred to in June 2026 as 'March of last year').",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this year, our JEM, Electric Mobility revenues, we will be very close to our INR 100 crore target. And next year, we are looking to double the revenues in FY27.",
+     "market": null
+    },
+    "numbers_note": "The ₹100 crore (FY26) and doubled FY27 figures are for all of JEM, which includes batteries and BESS, not trucks alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is given for trucks on their own. All of JEM was targeted at about ₹100 crore in FY26, about 3% of sales, with BESS now the larger driver.",
+    "earnings_effect": "This is an investment phase. JEM is loss-making at EBITDA until its guided turnaround in Q3 FY27.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "this year, our JEM, Electric Mobility revenues, we will be very close to our INR 100 crore target. And next year, we are looking to double the revenues in FY27."
+     },
+     {
+      "doc": "T3",
+      "quote": "a vehicle is under design, and it will go for certification also shortly. So we expect to launch 1 or 2 variants this year."
+     }
+    ],
+    "watch": "Management did not know the monthly run-rate of truck sales when asked, so the scale is unproven."
+   },
+   {
+    "name": "In-house battery cell manufacturing",
+    "kind": "technology",
+    "what": "The company plans its own battery cell line, focused on high-voltage, high-capacity cells for energy storage, so that it no longer imports cells. It says it has identified a technology partner and is finalising a technology transfer agreement.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Mentioned in the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "So, by, I think, FY29, Jupiter can say that we are truly Make in India energy storage company.",
+     "market": null
+    },
+    "numbers_note": "No capex or capacity is stated. The same call says both that the technology is 'finalized' and that the technology transfer agreement is still being finalised.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are in the process of setting up our own cell line. We have already finalized the technology. You will see an announcement very shortly."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, by, I think, FY29, Jupiter can say that we are truly Make in India energy storage company."
+     }
+    ],
+    "watch": "The technology transfer agreement is not yet signed, and management itself names cell technology transfer as the key challenge."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-28",
+    "what": "2,583 BOXNHL and BOXNS freight wagons",
+    "customer": "Ministry of Railways (Railway Board)",
+    "value_cr": 1140,
+    "new_segment": false,
+    "doc": "F037",
+    "quote": "has received an order from the Ministry of Railways (Railway Board) on October 28, 2026, for manufacture and supply of 2,583 wagons comprising BOXNHL and BOXNS wagons, with an aggregate order value of INR 1,140 crore."
+   },
+   {
+    "date": "2026-08-10",
+    "what": "100 MW standalone BESS projects in West Bengal under a 15-year build-own-operate model",
+    "customer": "West Bengal State Electricity Distribution Company Limited",
+    "value_cr": 400,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "During the quarter, we secured 100 megawatt of standalone BESS projects in West Bengal with an estimated value of approximately INR 400 crore under a 15-year build-own-operate model"
+   },
+   {
+    "date": "2026-11-02",
+    "what": "Letter of intent for 10 rakes of ACT2 automobile carrier wagons",
+    "customer": "GATX India Private Limited",
+    "value_cr": 215,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "has received Letter of Intent (LOI) from GATX India Private Limited for the manufacture and supply of 10 rakes of ACT2 Wagons, with an aggregate order value of INR 215 crore (inclusive of taxes)"
+   },
+   {
+    "date": "2026-08-10",
+    "what": "7 BOSM rakes (329 wagons) and 150 wagons",
+    "customer": "JSW Port Logistics and Orissa Alloy Steel Private Limited",
+    "value_cr": 211,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "we secured further orders worth over ₹211 crore from JSW Port Logistics and Orissa Alloy Steel Private Limited, comprising 7 BOSM rakes with 329 wagons and 150 wagons, respectively."
+   },
+   {
+    "date": "2026-11-20",
+    "what": "Repeat order for 5 BFNSM1 rakes (302 wagons)",
+    "customer": "JSW (South) Rail Logistics Private Limited",
+    "value_cr": 128.61,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "The order has been received in the form of a Letter of Intent from JSW (South) Rail Logistics Private Limited, valued at INR 128.61 crore (incl. GST), for the manufacture and supply of 5 BFNSM1 rakes comprising 302 BFNSM1 wagons."
+   },
+   {
+    "date": "2026-06-25",
+    "what": "5 BFNSM1 rakes with BVCM wagons",
+    "customer": "JSW (South) Rail Logistics Private Limited",
+    "value_cr": 122.88,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "Jupiter Wagons has signed a Letter of Intent (LoI) with JSW (South) Rail Logistics Private Limited for the manufacture and supply of 5 BFNSM1 rakes along with BVCM wagons. The order is valued at Rs. 122.88 crore"
+   },
+   {
+    "date": "2026-11-02",
+    "what": "5 rakes of ACT2 automobile carrier wagons",
+    "customer": "Chetak International Private Limited",
+    "value_cr": 109,
+    "new_segment": false,
+    "doc": "F040",
+    "quote": "and an order from Chetak International Private Limited for the manufacture and supply of 5 rakes of ACT2 Wagons, with an aggregate order value of INR 109 crore (inclusive of taxes)."
+   },
+   {
+    "date": "2026-10-05",
+    "what": "41 MW/102.5 MWh standalone BESS project, won in partnership with Madhav Infra Projects",
+    "customer": "Uttarakhand Power Corporation Limited",
+    "value_cr": 100,
+    "new_segment": true,
+    "doc": "F034",
+    "quote": "The projects envisage supply and commissioning of approximately INR 100 crore of BESS system."
+   },
+   {
+    "date": "2026-09-08",
+    "what": "BFNS22.9 wagon rakes under a wagon purchase agreement",
+    "customer": "GATX India Private Limited",
+    "value_cr": 97.66,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Jupiter Wagons has signed a Rs. 97.66 crore (incl. applicable tax) Wagon Purchase Agreement with GATX India Private Limited for the manufacture and supply of BFNS22.9 rakes"
+   },
+   {
+    "date": "2026-11-03",
+    "what": "3 rakes of BFNS22.9T wagons and brake van",
+    "customer": "Balmer Lawrie and Company Limited",
+    "value_cr": 61,
+    "new_segment": false,
+    "doc": "F042",
+    "quote": "the Company has received an order on November 3, 2026 from Balmer Lawrie and Company Limited for the supply of 3 Railway Rakes-BFNS22.9T Wagons and Brake Van, with an aggregate order value of approximately INR 61 crore (inclusive of taxes)."
+   }
+  ],
+  "order_book": {
+   "value_cr": 5850,
+   "as_of": "2026-11-16 (earnings call; the Q2 FY27 presentation of 2026-11-13 states ₹5,841 crore)",
+   "doc": "T1",
+   "quote": "With these wins, our overall order book increased and now stands at approximately INR 5,850 crore."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-03",
+    "kind": "partnership",
+    "with": "Lucchini RS (Italy) and SIMEST (Italian government financial institution)",
+    "what": "Strategic partnership in which the two investors subscribe for a combined 25% of the wheelset subsidiary Jupiter Tatravagonka Railwheel Factory.",
+    "opens": "Forged wheel technology, designs and homologation for high-speed and semi-high-speed trains, and international marketing of the wheels.",
+    "value_cr": 290,
+    "doc": "P1",
+    "quote": "As part of strategic partnership Lucchini along with SIMEST (an Italian Government financial institute) has infused fresh equity of approx. Rs.290 crore for acquisition of combined stake of 25% in Jupiter Tatravagonka Railwheel Factory (JTRWF)."
+   },
+   {
+    "date": "2026-11-23",
+    "kind": "joint_venture",
+    "with": "Woojin Industrial Systems Co., Ltd. (Korea)",
+    "what": "80:20 joint venture to build metro coaches and propulsion systems in India, with the company as majority shareholder.",
+    "opens": "Entry into metro coach manufacturing and propulsion and train-control technology.",
+    "value_cr": null,
+    "doc": "F047",
+    "quote": "80:20 joint venture brings complete technology transfer for metro coaches and for propulsion systems serving metro, EMU, Vande Bharat, semi-high-speed and high-speed trains, completing JWL’s rail portfolio from the wheels to the traction motor"
+   },
+   {
+    "date": "2026-10-23",
+    "kind": "mou",
+    "with": "Pojazdy Szynowe PESA Bydgoszcz S.A. (Poland)",
+    "what": "Non-binding MoU to explore cooperation on passenger rolling stock.",
+    "opens": "A possible route into metro, semi-high-speed and high-speed passenger trains.",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "the Company has entered into a Non-Binding Memorandum of Understanding, with Pojazdy Szynowe PESA Bydgoszcz S.A. (PESA), a company incorporated under the laws of Poland, to explore passenger rolling stock for India’s metro, semi high-speed and high-speed opportunity."
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "partnership",
+    "with": "Tatravagonka a.s. (Europe)",
+    "what": "Definitive long-term agreement for the wheelset subsidiary to supply wheels, axles and wheelsets from the Odisha plant.",
+    "opens": "Export of wheelsets to Europe.",
+    "value_cr": null,
+    "doc": "F015",
+    "quote": "Becomes India’s First Rail Wheel Manufacturer To Export Wheelsets Globally – designed to export approx. 50,000 wheelsets annually"
+   },
+   {
+    "date": "2026-08-03",
+    "kind": "acquisition",
+    "with": "Existing minority shareholder of Jupiter Tatravagonka Railwheel Factory",
+    "what": "Bought the remaining 1.94% to make the wheelset subsidiary wholly owned, before 25% was then issued to Lucchini RS and SIMEST.",
+    "opens": "Simplified ownership ahead of the strategic investment.",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "the aggregate shareholding of the Company in Jupiter Tatravagonka Railwheel Factory Private Limited has increased from 98.06% to 100% of its total paid-up equity share capital"
+   },
+   {
+    "date": "2026-05-25",
+    "kind": "mou",
+    "with": "Chalukya Power and Pickrenew Energy",
+    "what": "MoUs for 110 MWh of BESS supply in FY27.",
+    "opens": "Utility-scale and commercial and industrial BESS customers.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Secured 110 MWh of FY27 BESS orders through MoUs with Chalukya Power and Pickrenew Energy across utility-scale and C&I segments"
+   },
+   {
+    "date": "2026-10-05",
+    "kind": "partnership",
+    "with": "Madhav Infra Projects Limited",
+    "what": "Joint bid that won a 41 MW/102.5 MWh BESS project from Uttarakhand Power Corporation.",
+    "opens": "Utility BESS projects won through tariff-based competitive bidding.",
+    "value_cr": 100,
+    "doc": "F034",
+    "quote": "Jupiter Wagons Limited (JWL), through its energy business JEM Energy, has won a 41 MW/102.5 MWh standalone Battery Energy Storage System (BESS) project from Uttarakhand Power Corporation Limited (UPCL), in partnership with Madhav Infra Projects Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Indian Railways wagon ordering is reviving after a long gap: a 2,583-wagon order has been received and a 5,800-wagon tender is out.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The outlook remains strong, and the recently announced tender for 5,800 BOBRN wagons further strengthens the industrial opportunity."
+   },
+   {
+    "condition": "An industry-wide wheelset shortage held back wagon production in FY26. It has eased but hurt volumes and margins.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The industry faced significant challenges, beginning with a prolonged shortage of wheelsets that constrained wagon production across the sector during the first half of the year."
+   },
+   {
+    "condition": "Rising use of renewable energy is creating demand for battery energy storage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Our energy storage business is gaining traction, supported by the growing adoption of renewable energy and the increasing need for grid stability and flexible energy management solutions."
+   },
+   {
+    "condition": "The government's production-linked incentive scheme for container manufacturing has been announced, but its specifics are still awaited.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The Government of India’s recently announced Production-Linked Incentive scheme for container manufacturing supported by a INR10,000 crore budgetary allocation, provides a strong policy tailwind for the sector."
+   },
+   {
+    "condition": "The EU's carbon border adjustment mechanism (CBAM) requires exporters to declare carbon content, which could act as a barrier to wheelset exports.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "The European Union has introduced a requirement that, for any products supplied to the EU, companies must declare the associated carbon content."
+   }
+  ],
+  "summary": "Jupiter Wagons is a freight wagon maker whose sales fell to ₹3,113 crore over the past year and whose margins slipped to 11–12% because of a wheelset shortage and a pause in Indian Railways orders. Wagon orders have now revived, and the order book is about ₹5,850 crore. The largest new thing is the Odisha forged wheel and axle plant, about ₹2,500 crore of capex, now with Lucchini RS and SIMEST holding 25% and a long-term export supply deal with Tatravagonka. Management targets ₹2,500–3,000 crore of revenue at at least 15% EBITDA from it, which is close to today's whole company, but the wheel line runs only from around end-FY28 and its timing has already slipped once. Battery energy storage is the second new leg: it has an order book of over ₹500 crore, including a ₹400 crore build-own-operate utility project. It targets ₹1,000 crore of orders by end-FY27 and ₹1,000 crore of revenue in 3–4 years, roughly 10–25% of future sales, but its revenue is undisclosed and Jupiter Electric Mobility is not yet EBITDA positive. The company is also entering passenger trains through a new subsidiary, a non-binding MoU with PESA and an 80:20 joint venture with Woojin for metro coaches and propulsion. That move has no orders, capex or targets yet. Freight brakes from Stone India, electric trucks and a planned battery cell line are smaller or earlier-stage additions. Earnings should benefit if the wheel plant and the brake and energy businesses reach their stated 15%+ margins, but for now they mean heavy capex, rising finance costs and loss-making subsidiaries.",
+  "nothing_new_because": null
+ }
+}

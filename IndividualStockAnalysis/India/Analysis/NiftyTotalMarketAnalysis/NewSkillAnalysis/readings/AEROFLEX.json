@@ -1,0 +1,611 @@
+{
+ "symbol": "AEROFLEX",
+ "stamp": "9a88069bd54249f5cf1d663df842527c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:22:58",
+ "usage": {
+  "input": 92096,
+  "output": 12370,
+  "seconds": 101
+ },
+ "cost_usd": 0.615784,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 599.0,
+   "sales_prev_ttm_cr": 387.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 207.0,
+   "sales_growth_latest_quarter": 0.8648648648648649,
+   "opm_pct": 24.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 707
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106839826",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106717847",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106616965",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106516063",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-07-27",
+    "title": "Investor presentation",
+    "doc_id": "106712506",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company at its meeting held today i.e. Thursday, December 18, 2025, inter-alia, considered and approved the following: i) the expansion of facilities for the manufacture of liquid cooling skids for Data centers. ii) the installation of robotic welding lines and automatic welding stations for manufacturing assemblies of flexible stainless-ste",
+    "doc_id": "106471681",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Preferential issue — Issuance of 30,10,398 equity shares of the Company having a face value of Rs. 2 each at an issue price of Rs. 182.70 per equity shares (including premium), by way of preferential issue to non-promoters, subject to receipt of necessary regulatory and statutory approvals, as may be required.",
+    "doc_id": "106471684",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Capacity addition — 1. The expansion of facilities for the manufacture of liquid cooling skids for data centers. 2. The installation of robotic welding lines and automatic welding stations for manufacturing assemblies of flexible stainless - steel hoses. 3. The setting up of an annealing plant for stainless-steel braided hoses and assemblies for mission critical applications and other requirements as decided by the m",
+    "doc_id": "106471685",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "General Updates — Announcement Under Regulation 30 (LODR)- Clarification Regarding Corrigendum To Extra-Ordinary General Meeting Notice Dated 05Th January 2026",
+    "doc_id": "106488667",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company at its meeting held today i.e. Wednesday, January 28, 2026, inter-alia, 1. Considered and approved the Un-audited Standalone and Consolidated Financial Results of the Company for the quarter ended December 31, 2025 along with Limited Review Reports received from the Statutory Auditors of the Company. 2. Update on Capacity Expansion p",
+    "doc_id": "106510082",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Updates — 'Investor Presentation for the quarter ended 31st December, 2025'.",
+    "doc_id": "106510168",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Action(s) initiated or orders passed — We hereby submit the disclosure regarding the Order passed by the Income Tax Department against the Company under section 41 of the Income tax Act,1961.",
+    "doc_id": "106571199",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Capacity addition — Capacity Expansion Update Increase in Capacity of Liquid Cooling SFN Skids assemblies .",
+    "doc_id": "106576990",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — 'Disclosure Under Regulation 31(4) Of SEBI (Substantial Acquisition Of Shares And Takeovers) Regulations, 2011'.",
+    "doc_id": "106579621",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Action(s) initiated or orders passed — The intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 is as enclosed.",
+    "doc_id": "106583742",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Updates — Intimation of Participation in International Exhibition Data Center World 2026",
+    "doc_id": "106594337",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Outcome of Board Meeting — Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026",
+    "doc_id": "106610116",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Updates — Investor Presentation for the quarter and year ended 31st March, 2026.",
+    "doc_id": "106610172",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Change in Management — We wish to inform you that the Board of Directors of the Company at its meeting held today, i.e. Thursday, June 18, 2026, inter-alia, considered and approved the following:Categorization of certain eligible employees of the Company as Senior Management Personnel ( SMP ).",
+    "doc_id": "106667159",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "General Updates — Grant of 9,500 Employee Stock Options to the Eligible Employees under Aeroflex IndustriesLimited Employee Stock Options Plan 2024 as approved by Nomination Remuneration andCompensation Committee of the Company.",
+    "doc_id": "106667166",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — The Register of Members and Share Transfer Books will remain closed from Wednesday, July 15, 2026 to Tuesday, July 21, 2026. (both days inclusive)",
+    "doc_id": "106678525",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Updates — We are enclosing herewith the intimation regarding letter dispatched to the shareholders whose e-mail is not registered with the Company/RTA/DPs, containing the weblink of the Company's website where the Annual Report for the F.Y 2025-26 can be accessed.",
+    "doc_id": "106678531",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Intimation of Capacity Expansion-Increase in capacity of liquid cooling SFN Skid Assemblies.",
+    "doc_id": "106683478",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "Change in Management — The shareholders of the Company, at the 32nd Annual General Meeting held on Tuesday, July 21, 2026, at 11:00 A.M. have approved the re-appointment of M/s. Shweta Jain & Co. LLP, Chartered Accountants as the Statutory Auditors of the Company for a second term of five (5) consecutive financials years.",
+    "doc_id": "106705660",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Un-Audited Standalone and Consolidated Financial Results for the quarter ended 30th June, 2026.",
+    "doc_id": "106712429",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Appointment of M/s. Kailash Chand Jain & Co., Chartered Accountants, as Tax Auditor of the Company for the Financial Year 2026 27",
+    "doc_id": "106712431",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Appointment — Appointment of M/s. Kailash Chand Jain & Co., Chartered Accountants, as Tax Auditor of the Company for the Financial Year 2026 27.",
+    "doc_id": "106712441",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Outcome of Board Meeting — Considered and approved the Company s further expansion plans, including the capacity enhancement in SS Hose & Braiding Division and Liquid Cooling SFN Skid Assemblies Division",
+    "doc_id": "106816875",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Capacity addition — Capacity addition in SS Hose & Braiding Division and Liquid Cooling SFN Skid Assemblies Division .",
+    "doc_id": "106816879",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Press Release — a press release titled \"Aeroflex Industries Limited to Invest Rs 202 Crore by March 2028 to Strengthen Manufacturing Prowess\".",
+    "doc_id": "106817231",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Press Release — a press release dated October 19, 2026, titled \"Aeroflex Industries Limited Strengthens R&D Capabilities, Secures Patent for Innovative Engineering Technology\".",
+    "doc_id": "106821821",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its meeting held today, i.e. Wednesday, October 28, 2026, inter-alia, transacted the following business: 1. Approved the Un-audited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, along with Limited Review Reports received from the Statutory Auditors of the Company. 2. In-Principally appro",
+    "doc_id": "106832664",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Change in Management — 1. Noted the completion of tenure of Mr. Mustafa Abid Kachwala as Chief Financial Officer (CFO) of the Company.2. Re-designation of Ms. Drashti Bhil as Chief Financial Officer (CFO) and Key Managerial Personnel (KMP) of the Company.",
+    "doc_id": "106832733",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — In-Principally approved the proposal for amalgamation of Hyd- Air Engineering Private Limited, a Wholly owned subsidiary of the Company.",
+    "doc_id": "106832787",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Investor Presentation for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106832858",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Update under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106875199",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aeroflex Industries makes stainless-steel corrugated flexible hoses, hose assemblies and fittings, metal bellows and hydraulic fittings (through its subsidiary Hyd-Air). Since late FY26 it also makes liquid-cooling 'SFN' skid assemblies for data centres. It sells to industrial users in steel, oil and gas, ports and terminals, firefighting, HVAC and data centres, and the MD has said about 60% of overall business is exports, mainly to the US and Europe. Liquid-cooling skids made up 24% of revenue in H1 FY27, while hoses and assemblies remain the core. Value-added products (assemblies, fittings, bellows) were 52% of FY26 sales. FY26 total income was ₹443.3 crore and sales for the four quarters to September 2026 were ₹599 crore.",
+  "new": [
+   {
+    "name": "Liquid-cooling SFN skid assemblies for data centres",
+    "kind": "business_line",
+    "what": "The company builds secondary fluid network (SFN) skid assemblies, which circulate coolant in liquid-cooled AI and high-density data centres. It supplies them in India under an exclusive agreement with a large US thermal-management multinational. Capacity went from 2,000 to 6,000 skids (April 2026), then 9,000 (July), 12,000 (October) and 15,000 (1 December 2026). A further expansion to 30,000 skids by March 2028 has been approved. In about a year this has grown from nothing to roughly a quarter of company revenue.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "First commercial dispatch in Q3 FY26 (Oct-Dec 2025): 46 skids worth ₹2.3 crore; 571 skids worth ₹18.9 crore in Q4 FY26; 1,040 skids worth ₹32.4 crore in Q1 FY27.",
+    "numbers": {
+     "revenue_cr": 32.4,
+     "revenue_period": "Q1 FY27 (1,040 skids); FY26 total ₹21.2 crore from 617 skids",
+     "share_of_sales_pct": 24,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 78,
+     "target": "FY27 target 'anywhere between INR150 crores to INR200 crores' (the initial target was about ₹125 crore). Earlier guidance: ₹325-330 crore revenue at 75% utilisation of 15,000 skids. Capacity to rise to 30,000 skids by March 2028.",
+     "market": "Global liquid cooling market 'about $4 billion to $5 billion, but it's growing at about more than 30% on a year-on-year basis'. Liquid cooling is about 10-11% of data-centre cost. About 40 skids go into 1 MW. India has a 9+ GW announced data-centre pipeline."
+    },
+    "numbers_note": "The 24% share is of H1 FY27 revenue (T1). Capex of ₹78 crore is for the 15,000-to-30,000 phase. An earlier ₹48 crore was budgeted for 2,000 to 15,000 skids. At ₹85 per US$ (no rate is given in the document), the global market of $4-5 billion is about ₹34,000-42,500 crore. Average realisation per skid varies between about ₹1.1 lakh and ₹5.5 lakh depending on design.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At 15,000 skids, management guided ₹325-330 crore at 75% utilisation, which alone is about 22% of the FY30 top-line guidance of about ₹1,500 crore and over half of current ₹599 crore sales. The ₹202 crore expansion adds ₹500-550 crore of potential revenue, of which the hose expansion accounts for roughly ₹200-225 crore (hose peak rises from ₹650-675 crore to ₹850-900 crore). That implies the doubled skid capacity adds roughly ₹300 crore more, which would take skids well above 25% of FY30 sales.",
+    "earnings_effect": "Management says skid margins are in line with the company average, better than plain hoses and in line with assemblies. The company targets a blended EBITDA margin of about 25%. The skid ramp-up raised employee and setup costs at Taloja and Chakan in Q1 FY27.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This vertical contributed 24% to our revenue in H1 FY27, which makes a significant milestone in our evolution from being just a flexible hose provider to an integrated provider of advanced flow control and liquid cooling solutions."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the target for this year is to achieve anywhere between INR150 crores to INR200 crores."
+     },
+     {
+      "doc": "T3",
+      "quote": "But I can say that the overall margin for skid assemblies is in line with the average margins of the company."
+     }
+    ],
+    "watch": "All skid sales go to one customer under an India-only exclusive deal with about a 3-month order horizon, so any slowdown in that customer's India projects or in design approvals would hit this line directly."
+   },
+   {
+    "name": "International supply of liquid-cooling skids",
+    "kind": "geography",
+    "what": "The company is working to export SFN skids, mainly through its existing customer, which has no exclusivity outside India, and in early talks with other customers. International designs differ from Indian ones, and the expanded capacity has some capacity earmarked for exports. In July 2026 management said exports would definitely start this financial year. In October it said talks are at an advanced stage of sampling and pricing but gave no timeline.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussions with the existing customer for international supply began about two months before the October 2026 call. The company exhibited at Data Center World, USA in April 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management expects realisation 'definitely higher than the India market'. No volume or revenue target is given.",
+     "market": "Management says the US and Europe 'probably would have multiple times the potential as compared to the market in India'."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no export volume, order or revenue figure. Only part of the 15,000-30,000 skid expansion is earmarked for international customers, and its size is not stated.",
+    "earnings_effect": "Realisations are expected to be higher than in India. The margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have already -- we are now in advanced stage of sampling and pricing and also we have already -- so the discussion with our customers for international supply started about a couple of months back."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we expect the realization to be definitely higher than the India market, but it will be too early for me to comment on that."
+     }
+    ],
+    "watch": "Management has already moved from promising export supply 'in this financial year' (July) to declining to give a timeline (October), citing audits and controls."
+   },
+   {
+    "name": "Hose assemblies for data centres (incl. fire hose assemblies, exports)",
+    "kind": "product",
+    "what": "The company is selling flexible hose assemblies into data centres. Uses include last-mile rack-to-SFN connections, fire suppression, HVAC, and replacing rubber hoses in older sites. It exports these to Europe and is commercialising a fire hose assembly for its largest US customer. Management names data centres among the three main growth drivers for hose assemblies.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Data-centre hose assemblies were under customer approval in May 2026. In July 2026 they were being exported to Europe, and the fire hose assembly was due for commercialisation around Q2-Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said data centres, ports and terminals and related verticals together are 'close to 26% to 27% of the business', but did not give a separate figure for data-centre hose assemblies.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or capacity figure is given specifically for data-centre hose assemblies.",
+    "earnings_effect": "Fire hose assemblies carry margins of 23-26%, against 16-20% for plain hose and 22-26% for assemblies generally.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Exporting our hose assemblies, the flexible hose assemblies also for data centre application in Europe."
+     },
+     {
+      "doc": "T2",
+      "quote": "The fire hose assemblies has margins ranging between 23% to 26%."
+     }
+    ],
+    "watch": "The size of this business is not disclosed, and the fire hose product depends on a single US customer's projections."
+   },
+   {
+    "name": "Metal bellows and expansion joints",
+    "kind": "product",
+    "what": "Metal bellows, including miniature bellows, are a newer division sold both as bellows and as expansion joints. Sales began picking up in Q3-Q4 FY26 after US tariffs delayed an expected large US business. The planned miniature-bellows capex was cut from ₹23 crore to ₹10.5 crore and the freed capital was moved to liquid cooling.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "About ₹8 crore of sales in FY26, mostly in Q3 and Q4. Sales were ₹3 crore in Q1 FY27 and ₹6 crore in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 9,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Reach 'at least 50% to 60% of our capacity utilization' in two to three years. Peak revenue about ₹80-85 crore at maximum utilisation.",
+     "market": null
+    },
+    "numbers_note": "The peak revenue figure was given as ₹80 crore (T3) and ₹85 crore (T4).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At the targeted 50-60% utilisation in two to three years, bellows would bring in roughly ₹47-56 crore (against an ₹80 crore peak at about 85% utilisation). That is about 3-5% of the ₹1,500 crore FY30 guidance.",
+    "earnings_effect": "Management says bellows carry the best margins of all its products, about 28-30%, but have a longer sales cycle and have not yet reached the scale to lift blended margins.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Metal bellows definitely has the best margins as compared in relation to all our products, but the sales cycle in metal bellows is slightly longer as compared to our other products."
+     },
+     {
+      "doc": "T1",
+      "quote": "Last year -- last quarter was INR3 crores. So, we are seeing also the bellows business increase."
+     }
+    ],
+    "watch": "The bellows ramp-up has repeatedly run behind schedule, and FY26 utilisation was under 20%."
+   },
+   {
+    "name": "₹124 crore hose capacity expansion to 30 million metres and new assemblies plant",
+    "kind": "capacity",
+    "what": "Hose capacity reached 20 million metres per annum in October 2026. The board approved a further 10 million metres plus a new assemblies plant to convert 70-75% of hose and braid into higher-value assemblies, due by March 2028. Hose capacity was running at about 80% utilisation in Q2 FY27.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Approved by the board on 14 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 124,
+     "target": "Peak revenue from hoses and assemblies of ₹850-900 crore after the expansion, up from ₹650-675 crore at 20 million metres. Completion by March 2028.",
+     "market": null
+    },
+    "numbers_note": "The 40% growth figure is the metal flexible hose business's year-on-year revenue growth in H1 FY27. Assemblies grew 44%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Hoses and assemblies are already the majority of sales. At ₹850-900 crore peak they would be about 57-60% of the ₹1,500 crore FY30 guidance. The incremental part is about ₹200-225 crore.",
+    "earnings_effect": "Plain hoses earn 16-20% margins and assemblies 22-26%, so a higher assembly share lifts margins. Funding is from internal accruals, bridge loans and equity if needed.",
+    "evidence": [
+     {
+      "doc": "F024",
+      "quote": "capacity enhancement in SS Hose & Braiding Division from 20 million meters per annum to 30 million meters per annum, i.e., an increase of 10 million meters annually and setting up of a new State of the Art Assemblies Plant to convert 70% to 75% of Hoses and Braid into Assemblies."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the peak revenue that we see from this particular segment would go closer to about INR900 crores, INR850 crores to INR900 crores on the peak utilization and assuming about 70% to 75% of the capacity is utilized for making the hose assemblies."
+     }
+    ],
+    "watch": "This growth depends on export demand that has been hurt by US tariffs and higher freight costs."
+   },
+   {
+    "name": "New liquid-cooling products complementary to SFN",
+    "kind": "product",
+    "what": "The company is developing undisclosed products for liquid-cooling infrastructure that are complementary to, but not part of, the SFN skid. It has 16 products in R&D related to data centres and says it is also looking at potential acquisitions.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under design, sampling and testing as of the October 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The products are not named and no figures are given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So -- but yes, we are developing certain products which are -- which will be used in the liquid cooling infrastructure and which is -- which will be a complementary product to the SFN."
+     }
+    ],
+    "watch": "These products still need design approval and customer qualification, and no timeline has been given."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-01-29",
+    "what": "Immediate dispatch pipeline for liquid-cooling skid assemblies from the exclusive partner",
+    "customer": "India subsidiary of a large US-headquartered thermal-management multinational",
+    "value_cr": 45,
+    "new_segment": true,
+    "doc": "T4",
+    "quote": "so right now, we have a pipeline of about INR45 crores that we already have, which is planned for dispatches as per the schedule given by our partner."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "India subsidiary of a large US-headquartered digital infrastructure and thermal management company (referred to on the October 2026 call as Vertiv)",
+    "what": "Five-year exclusive agreement to supply liquid-cooling SFN skid assemblies for the Indian market, with skid designs developed jointly with the customer's design team. There is no royalty; it is a buyer-seller arrangement.",
+    "opens": "Entry into data-centre liquid cooling in India, and a possible route to export supply with the same customer, where there is no exclusivity.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "It's a normal buyer-seller transaction. Although we have signed an agreement with them for exclusivity for the next 5 years. This is for just the India market."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "IIT Bombay, IIT Indore, IIT Guwahati, IIT Ropar",
+    "what": "Collaboration with academic institutes on new product development.",
+    "opens": "R&D support for new products. The documents do not state what specific capabilities it opens.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Collaborated with Institutes to develop new products"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI workloads are driving higher rack densities and heat, pushing data centres from air cooling to liquid cooling.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Higher computing requirements are driving increased rack densities and heat generation, which is accelerating the shift from conventional air cooling to advanced liquid cooling technologies."
+   },
+   {
+    "condition": "Large announced data-centre build-out in India (9+ GW pipeline).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "India is emerging as one of the world’s fastest growing data center markets, creating significant long term demand for power, cooling and mission-critical infrastructure"
+   },
+   {
+    "condition": "Sharp rise in international freight and forwarding costs following the West Asia crisis.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The only one concern is that the cost of the shipments have increased significantly."
+   },
+   {
+    "condition": "US tariffs slowed the onboarding of new US customers and forced price discounts. The tariff on the company's products was lowered from mid-February 2026, per the May 2026 call.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "The only issue that we are facing in terms of the tariffs is obviously getting new customers and new OEMs on board, which is taking a lot more time because of these tariffs"
+   },
+   {
+    "condition": "India-EU free trade agreement expected to improve competitiveness in Europe against duty-free Turkish suppliers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "Also considering that the fact that it will also make our products even more competitive in the EU market, especially in terms of competition from players or manufacturers based out of Turkey who are getting duty-free material to be exported to EU."
+   }
+  ],
+  "summary": "The genuinely new thing at Aeroflex is its liquid-cooling SFN skid business for data centres. It started with a first dispatch in late 2025 and already made up 24% of H1 FY27 revenue, helping quarterly sales rise 86.5% to ₹207 crore. Management targets ₹150-200 crore of skid revenue in FY27 (out of ₹715-725 crore total). Skid capacity reached 15,000 units on 1 December 2026 and is to double to 30,000 by March 2028. Overall, management guides about ₹1,500 crore sales and roughly 25% EBITDA margin for FY30, so skids could become well over a quarter of sales. Skid margins are said to be in line with the company average. Smaller adjacent growth comes from data-centre hose assemblies (including exports to Europe and a fire hose assembly for a US customer), metal bellows (₹9 crore in H1, highest margins) and a ₹124 crore hose and assemblies expansion. The Hyd-Air subsidiary is being merged in as backward integration. The main risks are that the skid business depends on a single customer under an India-only exclusivity with short order visibility, that export skid supply is still at the sampling stage with no timeline, and that part of H1 FY27 profit growth came from switching to straight-line depreciation, which cut the charge by ₹8.41 crore.",
+  "nothing_new_because": null
+ }
+}

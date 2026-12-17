@@ -1,0 +1,653 @@
+{
+ "symbol": "JAMNAAUTO",
+ "stamp": "7eed491c25ef1bc3a5f7daacdc7d4c5a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:58:23",
+ "usage": {
+  "input": 32615,
+  "output": 10676,
+  "seconds": 82
+ },
+ "cost_usd": 0.34397999999999995,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2905.0,
+   "sales_prev_ttm_cr": 2304.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 786.0,
+   "sales_growth_latest_quarter": 0.4802259887005649,
+   "opm_pct": 14.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 796
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106860551",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-29",
+    "title": "Investor presentation",
+    "doc_id": "106646859",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106439154",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106439178",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Jamna Auto Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439626",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106512770",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533583",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Investors Presentation on the unaudited financial results for the quarter ended December 31, 2025.'.",
+    "doc_id": "106533593",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Financial results.",
+    "doc_id": "106533628",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573820",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592905",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Re-appointment of Mr. Gautam Mukherjee as Non- Executive Independent Director of the company w.e.f. May 31, 2026.",
+    "doc_id": "106637819",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — This is to inform you that the Board of Directors of the Company at their meeting held today i.e. May 29, 2026 at 12:30 p.m. inter alia has: 1. Considered and approved the Audited Financial Results (Consolidated and Standalone) of the Company for the quarter and year ended on March 31, 2026,2. Recommended final dividend of Rs. 1.50 /- per equity shares of Rs. 1/- each, subject to the approval of t",
+    "doc_id": "106646823",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106664169",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106709635",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709647",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709989",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106711370",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Jamna Auto Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106731316",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106731332",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106731349",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — We wish to inform you that the Company has successfully completed the acquisition of 100% of the issued share capital of Owen Springs Limited, a company incorporated in England and Wales.",
+    "doc_id": "106764523",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Updates — 'Intimation of 60th Annual General Meeting, Book Closure Dates and Record Date.'.",
+    "doc_id": "106769347",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106783354",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Letter to Shareholders holding physical shares regarding mandatory furnishing of PAN, KYC, Nomination and other requisite details with respect to their corresponding folios to the Company/RTA'.",
+    "doc_id": "106793744",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Updates — 'Update on Litigation'.",
+    "doc_id": "106806917",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106812287",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106839724",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Jamna Auto Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860498",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106860541",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106884708",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jamna Auto Industries describes itself as India's largest maker of tapered and parabolic leaf springs for commercial vehicles. It has widened into lift axles, stabilizer bars, drop axles, slipper suspension, trailer mechanical and air suspension, and allied aftermarket parts. Its customers are truck and bus makers such as Tata Motors, Ashok Leyland, BharatBenz, VECV, Mahindra and Volvo, plus an aftermarket network of 350+ distributors, 20K+ retailers and 25K+ mechanics. Revenue is about 77% from vehicle makers (OEM) and about 23% from other channels. Sales were ₹2,905 crore over the four quarters to September 2026, against ₹2,304 crore in the year before. The latest quarter brought ₹786 crore of sales and a 13.8% EBITDA margin.",
+  "new": [
+   {
+    "name": "Owen Springs Limited (UK aftermarket) acquisition",
+    "kind": "acquisition",
+    "what": "The company bought 100% of Owen Springs Limited, a spring business in Rotherham, England. The board approved the deal on 24 July 2026 and it closed on 1 September 2026. Owen Springs is consolidated from that date, so it is already in the September 2026 quarter. The company calls it its first international presence in the aftermarket, and it fits the goal of making 'New Markets' (Indian aftermarket plus exports) 40% of revenue by FY2029-30.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Board approval 24 July 2026; completed and consolidated from 1 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Group target: ₹5,000 crore of revenue with New Markets (Aftermarket India + Exports) at 40% of revenue by FY 2029-30",
+     "market": null
+    },
+    "numbers_note": "The documents give no purchase price, turnover or profit for Owen Springs. The filing text that would carry its size and turnover is cut off. Its share of the September 2026 quarter's sales is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, price or target is given for Owen Springs. It sits inside a group goal of ₹5,000 crore of sales with 40% from new markets by FY2029-30, but that goal is not split by unit.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F020",
+      "quote": "It marks the Company's first international presence in aftermarket segment."
+     },
+     {
+      "doc": "F020",
+      "quote": "It provides the Company established Owen Springs brand, customer relationships and operating platform in the United Kingdom."
+     },
+     {
+      "doc": "P1",
+      "quote": "The business is consolidated with effect from that date and is reflected in the results for the quarter."
+     }
+    ],
+    "watch": "Size, margins and price paid are undisclosed, so part of the September 2026 quarter's 48% growth may be bought rather than organic, and integration is unproven."
+   },
+   {
+    "name": "Indore integrated suspension system plant (in-house axles and rubber components)",
+    "kind": "capacity",
+    "what": "The company is building an integrated suspension system plant at Indore. The plant will make axles and rubber components in-house rather than buy them, partly under the subsidiary Jai Automotive Components Ltd. The first phase, assembly of trailer suspension and axles, is ready. Production is waiting for an administrative approval that the company expected during November 2026.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Disclosed 30 May 2025; project structure updated 12 November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 132,
+     "target": "Capacity was to be added in Q1 FY2026-27 for the axle and suspension projects and Q2 FY2026-27 for the rubber project, per the November 2025 filing",
+     "market": null
+    },
+    "numbers_note": "The capacity table in F002 is garbled in extraction. It lists 24,000 Nos, 24,00,000 Nos and 7,200 Nos per annum, but which figure belongs to which project cannot be read reliably. The ₹132 crore covers all the projects together.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only the ₹132 crore investment and unit capacities are given. No revenue or price per unit is stated, so the plant's contribution against ₹2,905 crore of annual sales cannot be sized.",
+    "earnings_effect": "Investment phase; the margin effect is not stated.",
+    "evidence": [
+     {
+      "doc": "F002",
+      "quote": "setting up of integrated suspension system plant with in-house Axles and Rubber Components manufacturing at Indore, Madhya Pradesh, under the subsidiary company Jai Automotive Components Ltd."
+     },
+     {
+      "doc": "P1",
+      "quote": "First-phase which is assembly operations for the Trailer Suspension and Axle projects at Indore are ready."
+     },
+     {
+      "doc": "P1",
+      "quote": "Commencement of production awaits the requisite administrative approval, which the Company expects to receive during November 2026."
+     }
+    ],
+    "watch": "The plant is already behind the Q1 FY2026-27 timeline in the November 2025 filing and still awaited approval at mid-November 2026, and in-house axle and rubber making is untested for the company."
+   },
+   {
+    "name": "Stabilizer bar business with new OEM customers (Daimler India, Mahindra)",
+    "kind": "customer_class",
+    "what": "Stabilizer bars were earlier supplied only to Tata Motors. During FY26 the company began supplying them to Mahindra & Mahindra. In the September 2026 quarter it was awarded stabilizer bar business by Daimler India Commercial Vehicles. This widens a product beyond its core leaf springs to more customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mahindra supply began in FY2025-26; Daimler award reported in November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is given for the Daimler award or for stabilizer bar sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state no value, volume or revenue for the stabilizer bar business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The Company has been awarded the stabilizer bar business by Daimler India Commercial Vehicles.."
+     },
+     {
+      "doc": "P2",
+      "quote": "Stabilizer Bar, Earlier Supplied to Tata Motors Ltd, now Commenced Supply to Mahindra & Mahindra Ltd"
+     }
+    ],
+    "watch": "The size and start date of the Daimler supply are not disclosed."
+   },
+   {
+    "name": "New suspension products: slipper suspension and drop axle",
+    "kind": "product",
+    "what": "In FY2025-26 the company launched slipper suspension and drop axles and started supplying both to Ashok Leyland. These move it further from leaf springs toward complete suspension systems.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is stated for either product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Product Slipper Suspension :- Launch Slipper Suspension & Started Supply to Ashok Leyland"
+     },
+     {
+      "doc": "P2",
+      "quote": "Launch Drop Axle & Started Supply to Ashok Leyland"
+     }
+    ],
+    "watch": "Both products have a single named customer so far, and their scale is undisclosed."
+   },
+   {
+    "name": "Exports to global vehicle makers such as Stellantis",
+    "kind": "customer_class",
+    "what": "During FY2025-26 the company began exporting to global players including Stellantis. Exports form part of the 'New Markets' the company wants to reach 40% of revenue by FY2029-30.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "New Markets (Aftermarket India + Exports) to be 40% of Revenue by FY 2029-30",
+     "market": null
+    },
+    "numbers_note": "The export share of sales is not stated; non-OEM sales as a whole are about 23%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The 40% new-markets target combines the Indian aftermarket and exports and is not split. No export revenue is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Commenced Exports to Global Players Like Stellantis, expanding global footprint"
+     },
+     {
+      "doc": "P1",
+      "quote": "Target is to achieve ₹ 5,000 crore of revenue, New Markets (Aftermarket India + Exports) to be 40% of Revenue, deliver 40% ROCE and 50% Dividend payout, by FY 2029-30."
+     }
+    ],
+    "watch": "Export volumes and their stability are not disclosed."
+   },
+   {
+    "name": "Trailer suspension service network (manufacturing to service)",
+    "kind": "business_line",
+    "what": "In FY2025-26 the company set up a pan-India service network for trailer suspension. It has 29 authorised service centres, a training centre at Pillaipakkam and a digital customer care system. This adds service to a business that was purely manufacturing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for the service network.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Established Pan-India trailer suspension service network with 29 Authorised Service Centre's, dedicated Training Centre"
+     }
+    ],
+    "watch": "It is unclear whether the service network earns revenue in its own right or mainly supports trailer suspension sales."
+   },
+   {
+    "name": "Allied products in the Indian aftermarket",
+    "kind": "product",
+    "what": "Allied components (spring, lift axle and trailer allied parts, jack rods) are growing within the company's Indian aftermarket range. Their share of the aftermarket portfolio rose to 8% in FY2025-26 from 6% in FY2024-25.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Share reported for FY2024-25 and FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 8% is a share of the Indian aftermarket portfolio, not of total company sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "8% of an aftermarket portfolio sits within non-OEM sales of about 23% of the total. That puts allied products at roughly 2% or less of total sales today, and no target is given for them.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Share of Allied Products in Aftermarket India Portfolio expanded to 8% up from 6% in FY 24-25"
+     }
+    ],
+    "watch": "The non-OEM share includes more than the Indian aftermarket, so the allied products' share of total sales is only an upper bound."
+   },
+   {
+    "name": "New 1,500 MT/month conventional leaf spring line at Malanpur",
+    "kind": "capacity",
+    "what": "The board approved a 1,500 MT per month leaf spring line in August 2026, first at the Adityapur plant of the subsidiary Jai Suspensions Limited. On 14 November 2026 the line was moved to the company's own Malanpur plant, with capacity unchanged. Existing leaf spring capacity is 9,000 MT per month at full utilisation, so the line adds about 17%. Commercial production is expected around December 2027.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Approved 7 August 2026; site changed 14 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 47,
+     "target": "Commercial production is expected to start around December 2027.",
+     "market": null
+    },
+    "numbers_note": "₹47 crore is the investment stated for the Adityapur plan. The revised Malanpur filing's investment figure is cut off, and the presentation says the move is meant to optimise capital spending.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "1,500 MT on 9,000 MT of fully used capacity is about 17% more leaf spring volume. The leaf springs' share of total sales is not stated, so the addition cannot be put against total sales.",
+    "earnings_effect": "Funded mainly from internal accruals. The company says the brownfield site uses existing land and utilities to optimise capital expenditure and operating efficiency.",
+    "evidence": [
+     {
+      "doc": "F028",
+      "quote": "Setting up of a new Leaf Spring manufacturing facility with an additional capacity of 1,500 MT per month."
+     },
+     {
+      "doc": "P1",
+      "quote": "Capacity unchanged at 1,500 MT per month — a change of site, not an additional line"
+     },
+     {
+      "doc": "F019",
+      "quote": "Proposed investment required is around Rs.47 crore, subject to any increase or decrease by the management."
+     }
+    ],
+    "watch": "Output only starts around December 2027, and its value depends on commercial vehicle demand holding up."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-14",
+    "what": "Award of stabilizer bar business",
+    "customer": "Daimler India Commercial Vehicles",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "The Company has been awarded the stabilizer bar business by Daimler India Commercial Vehicles.."
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Start of export supply to global players",
+    "customer": "Stellantis",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Commenced Exports to Global Players Like Stellantis, expanding global footprint"
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Start of stabilizer bar supply",
+    "customer": "Mahindra & Mahindra Ltd",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Stabilizer Bar, Earlier Supplied to Tata Motors Ltd, now Commenced Supply to Mahindra & Mahindra Ltd"
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Launch and supply of slipper suspension",
+    "customer": "Ashok Leyland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Product Slipper Suspension :- Launch Slipper Suspension & Started Supply to Ashok Leyland"
+   },
+   {
+    "date": "2026-05-29",
+    "what": "Launch and supply of drop axle",
+    "customer": "Ashok Leyland",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Launch Drop Axle & Started Supply to Ashok Leyland"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-01",
+    "kind": "acquisition",
+    "with": "Owen Springs Limited (bought from OSL Group Holdings Limited)",
+    "what": "Purchase of 100% of the share capital of a UK spring company, which is now a wholly owned subsidiary",
+    "opens": "A first international aftermarket presence, with the Owen Springs brand, customers and operating platform in the UK",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "It marks the Company's first international presence in aftermarket segment."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record second-quarter commercial vehicle demand: domestic CV sales up 34% and medium and heavy CVs, the largest users of springs, up 37% year on year",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "P1",
+    "quote": "domestic commercial vehicle sales grew 34% year-on-year, with the medium and heavy commercial vehicle segment — where spring content is most prominent — growing 37%."
+   },
+   {
+    "condition": "GST reforms have improved vehicle affordability, alongside festive demand and infrastructure spending",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Growth was supported by festive demand, improved affordability following the GST reforms and sustained infrastructure investment."
+   },
+   {
+    "condition": "Steel and energy costs rose in Q1 FY27; the company has since settled the increase commercially with customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Commercial settlement with our customers in respect of the steel and energy cost increases reported in the first quarter has been Completed.."
+   }
+  ],
+  "summary": "Jamna Auto remains mainly a leaf spring and suspension supplier to Indian truck and bus makers, riding a strong cycle: medium and heavy CV volumes rose 37% and its own September 2026 quarter sales rose 48% to ₹786 crore. The newest step is the September 2026 purchase of Owen Springs, its first foreign aftermarket business. Part of the latest quarter's growth may come from that deal, but its size and price are not disclosed. Other new things are adjacent: stabilizer bars for Mahindra and now Daimler, slipper suspension and drop axles for Ashok Leyland, exports to Stellantis, a trailer suspension service network, and a ₹132 crore Indore plant to make axles and rubber parts in-house. The Indore plant is behind its original schedule and awaited approval in November 2026. A 1,500 MT per month leaf spring line, moved from Adityapur to Malanpur, adds about 17% to fully used leaf spring capacity from around December 2027. The documents give no revenue, order value or margin for any of these, so none can be sized against ₹2,905 crore of annual sales. The only yardstick is management's goal of ₹5,000 crore of revenue with 40% from the aftermarket and exports by FY2029-30. No earnings-call transcript was among the documents, so these judgements rest on presentations and filings.",
+  "nothing_new_because": null
+ }
+}

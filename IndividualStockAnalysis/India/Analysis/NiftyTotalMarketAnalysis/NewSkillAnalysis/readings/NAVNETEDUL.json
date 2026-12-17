@@ -1,0 +1,546 @@
+{
+ "symbol": "NAVNETEDUL",
+ "stamp": "f1baf131019867b17457219760315914",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:27",
+ "usage": {
+  "input": 91975,
+  "output": 10680,
+  "seconds": 86
+ },
+ "cost_usd": 0.5815,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1792.0,
+   "sales_prev_ttm_cr": 1757.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 324.0,
+   "sales_growth_latest_quarter": 0.31174089068825905,
+   "opm_pct": 3.4,
+   "industry": "Stationary",
+   "broad_industry": "Household Products",
+   "market_value_rank": 1061
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855019",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106720777",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106640960",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523384",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448656",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844642",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-28",
+    "title": "Investor presentation",
+    "doc_id": "106713657",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Navneet Education Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435450",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106469522",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479575",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106485972",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018for the quarter ended 31st December,2025'.",
+    "doc_id": "106488741",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — Board meeting held on January 08, 2026. Disclosure Under Regulation -30 Of SEBI ( LODR )",
+    "doc_id": "106491509",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Scheme of Arrangement — Scheme of Arrangement",
+    "doc_id": "106495676",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106501096",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Navneet Education Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513155",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "General Updates — Annoucement under Regulation 30 ( LODR ) - Newspaper Publications",
+    "doc_id": "106514314",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — Navneet Education Limited has informed the Exchange Intimation of Appointment of Company secretary in Navneet Futuretech Limited (Wholly Owned Subsidiary of the Company)",
+    "doc_id": "106526404",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106551530",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Navneet Education Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106633520",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — ''.",
+    "doc_id": "106664036",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — General Updates",
+    "doc_id": "106693252",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106700199",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106702527",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106705111",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Outcome of Board Meeting — Navneet Education Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106713467",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106749625",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106762584",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Extension of Financial Year — extension of Financial Year",
+    "doc_id": "106807967",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Navneet Education Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844304",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Navneet Education is a Maharashtra- and Gujarat-centred publisher of state-board supplementary books (guides and workbooks). It also makes paper stationery, which it sells in India under the YOUVA brand and exports, mainly to large US retailers. In FY26 standalone revenue was ₹1,683 crore: publications ₹719 crore (about 43%) and domestic stationery ₹366 crore (about 22%), with the remainder largely export stationery. The business is highly seasonal, with most sales and profit earned in April–September. In H1 FY27 standalone revenue was ₹1,109 crore, split between publications ₹544 crore, domestic stationery ₹198 crore and export stationery ₹366 crore.",
+  "new": [
+   {
+    "name": "YOUVA non-paper stationery and national brand-building push",
+    "kind": "product",
+    "what": "The company is moving its domestic stationery business beyond paper notebooks into non-paper products such as writing instruments and geometry boxes, all under the YOUVA brand. It has hired senior staff for this, plans heavy brand spending over two years, and introduced about 70 new items in the last six months. Domestic stationery is now the fastest-growing segment: up 34% in Q2 FY27 to ₹52 crore and 29% in H1 FY27 to ₹198 crore. Management said Q1 growth still came from paper products, not non-paper.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Writing instruments were introduced around Q1–Q2 FY26 (T5). The aggressive branding strategy was announced in May 2026 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY28: 'we would like to 20% of our revenue -- domestic revenue to come from non-paper stationery'; domestic stationery growth of about 15-20% a year; brand spend of about ₹30 crore in year one and ₹40-odd crore in year two",
+     "market": null
+    },
+    "numbers_note": "Non-paper was stated as about 6% of domestic stationery revenue for H1 FY26, when domestic stationery was ₹154 crore. No rupee revenue figure is given for non-paper.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "If non-paper reaches the targeted 20% of a domestic stationery business of roughly ₹366–450 crore, it would be about ₹73–90 crore. That is about 4–5% of the ₹1,792 crore trailing sales.",
+    "earnings_effect": "This is an investment phase that lowers margins. Management called the brand spend 'a pure additional expense' that will not be offset by price increases. It guided stationery EBITDA to about 9% in FY27 and 9.5–10% the year after, against a usual 13%. Domestic stationery margin was 3% in Q1 FY27, and management expects full-year stationery margin about 2 points lower than last year.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Yes. FY '28, if you're asking, then we would like to 20% of our revenue -- domestic revenue to come from non-paper stationery."
+     },
+     {
+      "doc": "T3",
+      "quote": "So in the first year, we have planned around INR30 crores the brand expense. And in the subsequent year, around INR40-odd crores to spend on brand."
+     },
+     {
+      "doc": "T1",
+      "quote": "we would have introduced not less than 70-odd new items in the market."
+     }
+    ],
+    "watch": "Non-paper has not yet shown in the numbers, and the ₹70 crore of brand spend over two years may not earn back its cost against unorganised regional competitors."
+   },
+   {
+    "name": "South Gujarat polymer (plastic stationery) plant",
+    "kind": "capacity",
+    "what": "This is a new plant for molded plastic stationery, costing about ₹65 crore including land. It started in the last quarter of FY26 and serves both export and domestic customers. It will bring in-house plastic products that the company previously outsourced. Tariffs and high polymer prices held back orders, so in Q1 FY27 it ran at only about 30% of capacity, and its fixed costs and depreciation reduced stationery margins.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Trial production in Q2 FY26; capitalised in Q3 FY26; operations from Q4 FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 65,
+     "target": "'in a normal period, we'll be able to consume 1x asset turnover in the first year and at least 2x in the second year and thereafter around 2.5x'",
+     "market": null
+    },
+    "numbers_note": "Capacity utilisation was about 30% in Q1 FY27. The company states no revenue figure for the plant.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At the stated 2.5x asset turnover on ₹65 crore, the plant could generate about ₹160 crore, roughly 9% of ₹1,792 crore. Part of this replaces outsourced products rather than adding new sales.",
+    "earnings_effect": "Negative so far: under-absorbed overheads, manpower costs and depreciation reduced stationery margins. Management called this temporary and expects utilisation to normalise in FY27.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So altogether, we have invested INR65 crores, including buying of a land."
+     },
+     {
+      "doc": "T2",
+      "quote": "And therefore, capacity wise, we would have hardly used around 30%-odd capacity of that plant."
+     },
+     {
+      "doc": "T1",
+      "quote": "And so the depreciation and the fixed cost of that plant also took away the margins from our stationery business."
+     }
+    ],
+    "watch": "Utilisation depends on US retailer orders and polymer prices, and both have so far gone against the plant."
+   },
+   {
+    "name": "New export stationery categories for US retailers (files and folders, metal, canvas)",
+    "kind": "product",
+    "what": "US retailers are buying less of the company's existing categories because of US inflation. In response, Navneet is offering new export categories and many more items within categories, showcasing new items almost every week. Management said orders for these were being finalised in October–November 2026, and this underpins its expected 'U-shaped' export recovery.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Metal and canvas started on a trial basis in FY25. Files and folders were expanded in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Exports for the rest of FY27 of 'around INR250 odd crores' (total export stationery, not only the new categories)",
+     "market": "US imports of the file and folder category 'over $500 million', of which the company's selected items were 'hardly $50-odd million'; 'possibly, the volume there could be beyond $100 million'"
+    },
+    "numbers_note": "At ₹85 per US$ (the document gives no rate), US$500 million is about ₹4,250 crore and US$100 million about ₹850 crore. These are market sizes, not company revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give market sizes but no revenue or target for the new categories. Management also said new categories 'will not really throw us a big, large volume' in a single year.",
+    "earnings_effect": "Not stated for the new categories. Export margins normally run about 15% EBITDA; tariff discounts cut this to about 4–5%, and those discounts have now been reversed.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Then metal products, which we were -- which we had started last year, but now volumes are picking up quite well."
+     },
+     {
+      "doc": "T1",
+      "quote": "Wherein we are seeing good promise from them that come now October -- in October, November, majorly new orders are being finalized."
+     }
+    ],
+    "watch": "US consumer demand and retailer inventories remain weak, so new categories may only offset volume lost in existing ones."
+   },
+   {
+    "name": "UAE manufacturing subsidiary (Navneet Global FZE)",
+    "kind": "geography",
+    "what": "Navneet incorporated a wholly owned subsidiary in the Fujairah Free Zone. The plan was a plant there to reduce the risk of US customers relying on a single supplier country, with operations targeted for Q2 FY27. In May 2026 management said the project is on hold because of geopolitical tensions, with very limited investment made so far.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Applied for incorporation in December 2025; incorporated in January 2026; put on hold by May 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Earlier (Feb 2026): ₹50–55 crore revenue at about 8% EBITDA in the first year, and about ₹90 crore at about 12% EBITDA by FY29",
+     "market": null
+    },
+    "numbers_note": "The ₹30 crore capex and revenue targets come from the February 2026 call. They predate the May 2026 decision to put the project on hold.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The earlier ₹90 crore target would be about 5% of ₹1,792 crore. The project is now on hold with no restart date, so no band can be relied on.",
+    "earnings_effect": "Management expected an operating loss in year one and lower margins than India because of higher labour costs.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So we had placed our investments in manufacturing for UAE, but today, we have kept it on hold due to ongoing geopolitical tensions."
+     },
+     {
+      "doc": "T4",
+      "quote": "So basis of our calculation today, it would be between INR50 crores to INR55 crores of revenue with around 8% of EBITDA next year."
+     }
+    ],
+    "watch": "The project may never resume, and management says it cannot commit to a timeline."
+   },
+   {
+    "name": "Central-curriculum (CBSE) publishing push: Indiannica merger and trade supplementary books",
+    "kind": "business_line",
+    "what": "Navneet is building its CBSE-pattern publishing beyond its state-board base. This includes its own Rise series, CBSE supplementary books sold through the book trade, and a scheme to demerge loss-making subsidiary Indiannica's publishing business into the parent. Management says the merger will remove duplicated sales and content costs and let one sales team carry both brands. Combined CBSE revenue was about ₹65 crore in FY26, and Indiannica lost ₹16 crore that year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "CBSE titles started about three years ago. The merger scheme was approved by the board on 8 January 2026, and supplementary books for CBSE are recent.",
+    "numbers": {
+     "revenue_cr": 65,
+     "revenue_period": "FY26 (combined Navneet CBSE and Indiannica)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rise CBSE books from about 5% of standalone publication revenue to 'minimum 10% to 11%' in two years; merger savings of 'INR5 crores to INR6 crores' a year",
+     "market": "'around 35,000 to 40,000 schools' using this type of publication"
+    },
+    "numbers_note": "Indiannica's FY26 sales were ₹42 crore with a ₹16 crore loss. Its Q2 FY27 revenue was about ₹1 crore with a ₹9.5 crore loss. Management earlier cited a tax benefit of about ₹20 crore from about ₹80 crore of accumulated losses.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Combined CBSE revenue of about ₹65 crore is already about 3.6% of ₹1,792 crore. Rise doubling to 10–11% of a roughly ₹720–800 crore publication business would keep the total within roughly 4–6%.",
+    "earnings_effect": "Indiannica is loss-making, at about ₹16 crore a year. The merger is expected to save ₹5–6 crore a year and give a one-time tax benefit of about ₹20 crore.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "between Indiannica Learning Private Limited (‘ILPL’) and Navneet Education Limited (‘NEL’) and their respective shareholders for demerging ‘Publishing Business’ of ILPL into NEL and reduction of equity share capital"
+     },
+     {
+      "doc": "T1",
+      "quote": "So it comes off the cuff, if I can say, on a yearly basis, INR5 crores to INR6 crores of saving."
+     },
+     {
+      "doc": "T5",
+      "quote": "In 2 years, it will be minimum 10% to 11% to the total revenue."
+     }
+    ],
+    "watch": "Management itself calls CBSE publishing a tough, crowded market where its revenue has not grown for years, and Indiannica's sales fell from ₹55 crore to ₹42 crore."
+   },
+   {
+    "name": "Navneet AI teacher platform",
+    "kind": "technology",
+    "what": "Navneet has built an education AI model for teachers, trained on 110,000+ of its own digital resources. Teachers can use it to create quizzes, homework and presentations. It is a feature bundled with Navneet content to win school recommendations, not a separately sold product, and it is in early pilots.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced on the Q3 FY26 call (February 2026), with early pilots under way.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Management said there will be no independent revenue from it, and license costs are about ₹1 lakh (₹0.01 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management states it will generate no independent revenue. It is meant only to support book sales.",
+    "earnings_effect": "Negligible cost: it uses the existing Bangalore digital team and about ₹1 lakh of licences.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So I'm very happy to say that India's first custom-made education AI model purely from Indian context has been built by Navneet, which is built on 110,000-plus trusted digital resources, specifically designed to empower teachers rather than replace them."
+     },
+     {
+      "doc": "T4",
+      "quote": "So there will not be any independent revenue numbers coming from there."
+     }
+    ],
+    "watch": "Whether teacher adoption actually lifts book recommendations is unproven."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "A multi-year curriculum change in Maharashtra and Gujarat. It wipes out second-hand books and trade inventory. Lower grades changed in FY26–FY27, and higher-value grades 7 to 12 change over the next two years.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Yes. So with these grades changing, minimum 15% growth we are expecting."
+   },
+   {
+    "condition": "The US tariff threat on Indian exports has eased to a common 10% tariff for all countries, and the discounts the company gave to customers have been reversed.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And whatever at present 10% tariff is there, which is for all the countries and all the products, so that will not really side line India or our products, from by them importing there."
+   },
+   {
+    "condition": "Weak US consumer demand from inflation, with retailers still holding inventory, cutting reorder volumes for export stationery.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "It is the upliftment is not like as usual, as I just said, because of the inflationary pressure. And therefore, the reorder numbers, quantities are not encouraging as it used to be earlier."
+   },
+   {
+    "condition": "Paper prices have started rising (about 3% in the last month), and mills are signalling 5–10% more over the next year, just as the heavy October–April buying season begins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Yes, INR2,000 is just 3% with our present prices, but paper mills are talking about incremental pricing between 5% to 10% in the next 1 year."
+   },
+   {
+    "condition": "English-medium state-board schools are shifting to CBSE-pattern curriculum. This erodes the company's state-board base, where it is dominant, toward a crowded market where it is weaker.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "generally trend wise, I am saying that the growth in such schools is more than 15% year-onyear."
+   }
+  ],
+  "summary": "The biggest near-term driver at Navneet is not a new business but an industry event: the Maharashtra and Gujarat curriculum change, for which management guides at least 15% publication growth next year as higher grades change. Genuinely new are four items, all adjacent to what the company already does. The first is the YOUVA non-paper stationery push with ₹30–40 crore a year of brand spending; domestic stationery grew 34% in Q2 FY27, but non-paper is still only mid-single digits of that segment, and even the FY28 target of 20% of domestic stationery would be only about 4–5% of total sales. The second is a ₹65 crore plastic stationery plant running at about 30% utilisation, which could reach roughly 9% of sales at the stated 2.5x asset turnover. The third is new export categories for US retailers. The fourth is a CBSE publishing push, including the Indiannica merger, which saves ₹5–6 crore a year. A UAE plant was set up as a company but is on hold, and the Navneet AI teacher tool earns no separate revenue. For now these initiatives reduce earnings, with stationery margins guided below the usual 13%. Recovery depends on US demand, polymer and paper prices, and whether the brand spending pays back, none of which is proven. Separately, the company received ₹330 crore from a partial sale of its K12 Techno stake (with up to ₹70 crore more possible); its use, which may include a special dividend or acquisitions, is still to be decided by the board.",
+  "nothing_new_because": null
+ }
+}

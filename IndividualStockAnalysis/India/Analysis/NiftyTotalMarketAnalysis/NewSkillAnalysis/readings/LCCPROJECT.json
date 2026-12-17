@@ -1,0 +1,543 @@
+{
+ "symbol": "LCCPROJECT",
+ "stamp": "9d93d7f75f7e41da8d45e6520a7a876c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:32:42",
+ "usage": {
+  "input": 40657,
+  "output": 14273,
+  "seconds": 115
+ },
+ "cost_usd": 0.448088,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3800.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 886.0,
+   "sales_growth_latest_quarter": -0.15116279069767447,
+   "opm_pct": 15.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 894
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846857",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837434",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Intimation under Regulation 8 (2) of the Securities Exchange Board of India (Prohibition ofInsider Trading) Regulations, 2015'.",
+    "doc_id": "106783423",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Updates — 'Disclosure under Regulation 30(5) of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106783441",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Updates — LCC Projects Limited has emerged as L-1 bidder for the work of Construction of Chhoti Kalisindh Medium Irrigation Project Based on Sprinkler with Solar System at Chhoti Kalisindh and Chahurni river Tehsil-Gangdhar, District-Jhalawar (Rajasthan) (E.P.C) Single responsibility Turnkey Basis having total estimated value of &#8377; 653.34 crore (including GST)",
+    "doc_id": "106791550",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "General Updates — General Updates with respect to received 2 (Two) Letter of Commitment (LOC) from Reliance Industries Limited, for the following works:1. Civil Works of 400kV Main Pooling GIS Substation at Kutch, Gujarat, having a total estimated basic order value of Rs. 58.53 Crores (exclusive of GST); and2. Civil Works of 400kV Mobile GIS 1 Substation at Kutch, Gujarat, having a total estimated basic order value",
+    "doc_id": "106795750",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Outcome of Board Meeting — LCC Projects Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106807274",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "General Updates — the Board has approved the proposal to incorporate a Subsidiary Company in India",
+    "doc_id": "106807281",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Receipt of Letter of Commitment under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 for Civil Works of 400kV Load Pooling GIS Substation at Jamnagar, Gujarat under Kutch RE Project - Z2 from Reliance Industries Limited'.",
+    "doc_id": "106813121",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Bagging/Receiving of orders/contracts — receipt of Acceptance of Tender (AOT) from the office of Executive Engineer, Sauni Yojana Division, Government of Gujarat in respect of the work Engineering, Procurement and Construction (EPC) Contract Supply Water from Machhu-I Dam to Triveni Thanga Reservoir and various villages of Wankaner and Chotila Taluka, with Operation and Maintenance of the commissioned project for 10 years having estimat",
+    "doc_id": "106820679",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — LCC Projects Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106837092",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026titled Revenue from Operations in Q2 FY27 at &#8377; 8,857 mn, up by 34% y-o-y Robust Order Book of &#8377; 81,466 mn with healthy bid pipeline H1 FY27 Order booking &#8377; 22,291 mn",
+    "doc_id": "106837412",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release (Revised) — a press release dated October 30, 2026 titled \"Revenue from Operations in Q2 FY27 at Rs. 8857 mn, up by 34% y-o-y Robust Order Book of Rs. 81,466 mn with healthy bid pipeline H1 FY27 Order booking Rs. 22,291 mn''",
+    "doc_id": "106837564",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106841253",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106850230",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Bagging/Receiving of orders/contracts — Intimation of receipt of Letter of Acceptance for Construction of Dam and Development of Pressurized Irrigation Network to Irrigate the Command Area under Manoharthana Major Irrigation Project, including Survey, Design, Construction, Testing, Commissioning, Operation & Maintenance of Dam and Pressurized Piped Irrigation System in Tehsil Manoharthana, District Jhalawar (Rajasthan) on EPC Turnkey Ba",
+    "doc_id": "106871481",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106872432",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Appointment — Appointment of Mr Neeraj Kumar Mishra as Chief Operating Officer (COO) of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875454",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Cessation — Cessation of Mr Amol Atmaram Shinde as Other of the company w.e.f. December 01, 2026.",
+    "doc_id": "106875462",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "LCC Projects is an engineering, procurement and construction (EPC) contractor based in Gujarat. It builds irrigation and water-supply infrastructure, including dams, canals, barrages, lift irrigation, pipe distribution networks and water-supply schemes, mainly for state government water departments in 12 states. Irrigation and water supply made up 87.4% of FY26 revenue of ₹3,600 crore and 73.5% of H1 FY27 revenue of ₹1,688 crore. 'Other projects' (mining, road work and metro rail) made up the remaining 12.6% and 26.5%. Government departments account for 75.4% of the ₹8,154 crore order book and private customers for 24.6%. Management guides to ₹4,300–4,400 crore revenue in FY27, about 20% growth, at a 14–15% EBITDA margin.",
+  "new": [
+   {
+    "name": "Non-water EPC: mining, metro rail, railway, solar",
+    "kind": "business_line",
+    "what": "Beyond its core water work, the company now executes mining, metro rail, road, railway and solar projects. It finished its first metro rail project (Paldi station, Gujarat) and is executing the Bishrampur mining EPC project in Chhattisgarh, which runs from 2023 to 2030 with an original contract value of ₹669.3 crore. These 'other projects' grew from 6.3% of revenue in FY24 to 12.6% in FY26 and 26.5% in H1 FY27. Management says the jump in H1 FY27 was partly because monsoon rain slowed water work. It intends to hold the mix at roughly 80% water and 20% other sectors.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "First metro rail order in 2023 per the milestones slide; the mining project commenced in 2023.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 26.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 669.3,
+     "capex_cr": null,
+     "target": "Our focus will remain in the water sector only going forward. We will keep 80% of our focus on the water sector only. Remaining 20% will be maintained in other sectors.",
+     "market": null
+    },
+    "numbers_note": "The share of sales is the H1 FY27 revenue split in P1. Other projects are 22.1% of the order book per P1. The order value is the Bishrampur mining project's original contract value of ₹6,693 million.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Other projects were 26.5% of H1 FY27 revenue and 22.1% of the order book. Management says it will keep them at about 20% of the business, which points to roughly 20% of sales.",
+    "earnings_effect": "Not stated separately for this segment. Asked whether diversifying would pressure margins, management said no, and it guides group EBITDA at 14–15%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "20% revenue is from other sectors like metro, mining, railway and solar."
+     },
+     {
+      "doc": "T1",
+      "quote": "Okay, because in this quarter, we have seen that it has gone up to 30% odd, the other projects,"
+     },
+     {
+      "doc": "T1",
+      "quote": "No, there is no pressure on the margin. Our margin will be stable and we will increase it."
+     }
+    ],
+    "watch": "The H1 FY27 share was inflated by a rain-hit water business, and management caps the segment near 20%, so it may not keep growing as a share of sales."
+   },
+   {
+    "name": "Private industrial customers (Adani, Reliance, Tata)",
+    "kind": "customer_class",
+    "what": "The company is moving away from purely government clients toward large private groups. It wins this work on past performance and negotiation rather than lowest bid. Management says the private share went from 10% to 20% and is being raised toward 35%. Private customers are 24.6% of the current order book. Recent awards include Reliance substation civil works and an Adani order to supply water for a thermal power plant.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Not dated precisely. Management describes a rise from 10% to 20% to the present.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "gradually, we are increasing it to 35%",
+     "market": null
+    },
+    "numbers_note": "P1 gives private customers as 24.6% of the ₹8,154 crore order book. No rupee figure is stated.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Private customers are already 24.6% of the order book, and management's stated aim is to raise the private share to 35%.",
+    "earnings_effect": "Not stated directly. Asked whether private work drives the higher margin, management cited asset-light operations, purchasing power and fast execution, and kept guidance at 14–15% EBITDA.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In the private sector, we are working with 2-3 big private players like Adani, Reliance, Tata."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the past, our private sector was 10%. Then we increased it to 20%. And gradually, we are increasing it to 35%."
+     }
+    ],
+    "watch": "The business depends on two or three large private groups, and negotiated work brings concentration risk."
+   },
+   {
+    "name": "Renewable-energy substation civil works for Reliance",
+    "kind": "order",
+    "what": "Reliance Industries gave the company three Letters of Commitment for civil works on 400kV GIS substations at Kutch and Jamnagar under its Kutch RE Project - Z2. Together they total ₹132.67 crore excluding GST. This is power-transmission civil work for a renewable-energy developer, outside the company's water core, and matches its stated plan to expand into renewable energy.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "September–October 2026 (F004 dated 2026-09-26; F007 dated 2026-10-09).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 132.67,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The total is the sum of ₹58.53 crore, ₹11.82 crore and ₹62.32 crore, all excluding GST, as stated in F004 and F007.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹132.67 crore of orders is about 3.5% of trailing sales of ₹3,800 crore, spread over the execution period. Unless the orders repeat, this is below 2% of yearly sales about three years out.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F004",
+      "quote": "Civil Works of 400kV Main Pooling GIS Substation at Kutch, Gujarat, under Kutch RE Project - Z2 having"
+     },
+     {
+      "doc": "F007",
+      "quote": "having a total estimated basic order value of ₹ 62.32 Crore (exclusive of GST)"
+     }
+    ],
+    "watch": "These are Letters of Commitment from a single customer, and no further pipeline in this segment is stated."
+   },
+   {
+    "name": "Water supply for data centres and nuclear and thermal power plants",
+    "kind": "business_line",
+    "what": "Management is targeting the water needs, not the civil construction, of data centres and nuclear power plants. It has no orders there yet. It has started executing one private order to supply water for an Adani thermal power plant and says it is receiving inquiries.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Discussed on the November 2026 call. The thermal power order is already under execution.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value is stated for the Adani thermal power order.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value, pipeline value or target is given. There are no data-centre or nuclear orders so far.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No, we do not have any orders right now. But yes, we have started an order from a private sector to provide water for thermal power from Adani."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are also seeing a lot of new opportunities in the water infrastructure segment, particularly river linking, data centre and nuclear power."
+     }
+    ],
+    "watch": "The data-centre and nuclear opportunities are still only inquiries, with no order to show for them."
+   },
+   {
+    "name": "Water treatment: desalination, STP and ETP",
+    "kind": "business_line",
+    "what": "Management says it currently works on water treatment plants and desalination plants alongside irrigation and water supply. It plans to add sewage treatment plants (STP) and effluent treatment plants (ETP) in the coming years. The presentation also lists waste-water management, desalination and sewerage as diversification targets. No orders or revenue are stated for any of these.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated on the November 2026 call. The STP/ETP entry is described as 'in the coming years'.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given for treatment or desalination work.",
+    "earnings_effect": "Management said average margin is about the same, around 14–15% EBITDA, across its water activities.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At present, we are working on irrigation, water supply, WTP, desalination plant. In the coming years, we will also work on STP and ETP."
+     }
+    ],
+    "watch": "STP and ETP are intent only, and the size of the desalination work is not disclosed."
+   },
+   {
+    "name": "Precast factory to cut labour dependence",
+    "kind": "capacity",
+    "what": "Because labour is scarce across the infrastructure sector, the company has started a precast factory in Ahmedabad and installed precast units at project sites. Last time, labour shortage had caused a revenue shortfall, so this aims to protect execution.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Stated as started on the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No capex is given for the factory. Total capex guidance is about ₹50–60 crore a year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is internal capacity that supports execution and does not sell externally. No figures are given.",
+    "earnings_effect": "Not stated. Its purpose is to reduce labour dependency.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have started a Precast factory in Ahmedabad."
+     }
+    ],
+    "watch": "There is no evidence yet that it improves execution speed or cost."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-26",
+    "what": "Dam and pressurized piped irrigation network, Manoharthana Major Irrigation Project, Jhalawar, Rajasthan. The award is to a joint venture in which LCC's share is 15%.",
+    "customer": "Executive Engineer, Water Resources Division, Aklera, Jhalawar (Rajasthan)",
+    "value_cr": 728.51,
+    "new_segment": false,
+    "doc": "F014",
+    "quote": "for a contract valued at INR. 728.51 Crore (excluding GST)."
+   },
+   {
+    "date": "2026-11-06",
+    "what": "Artificial reservoir at Dhanoti, Hansiyawas Reservoir Complex, Churu, Rajasthan, under the Yamuna Water Project. The award is to the NEC-LCC JV, in which LCC's share is 30%.",
+    "customer": "Office of the Additional Chief Engineer, Yamuna Water Zone, Jaipur",
+    "value_cr": 717.46,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "Office of the Additional Chief Engineer, Yamuna Water Zone, Jaipur, for a contract valued at ₹717.46"
+   },
+   {
+    "date": "2026-11-27",
+    "what": "Chhoti Kalisindh Medium Irrigation Project with sprinkler and solar system, Jhalawar, Rajasthan. The company was L1 at ₹653.34 crore including GST on 2026-09-24.",
+    "customer": "Executive Engineer, Rajgarh Medium Irrigation Division, Bhawanimandi",
+    "value_cr": 553.55,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "work valued at |NR.553.55 C.ore (excluding GST)."
+   },
+   {
+    "date": "2026-10-16",
+    "what": "EPC water supply from Machhu-I Dam to Triveni Thanga Reservoir and villages of Wankaner and Chotila, with 10 years of operation and maintenance.",
+    "customer": "Executive Engineer, Sauni Yojana Division, Rajkot, Government of Gujarat",
+    "value_cr": 151.57,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "Maintenance of the commissioned project for 10 years having estimated value of INR.151.57"
+   },
+   {
+    "date": "2026-10-09",
+    "what": "Civil works for 400kV Load Pooling GIS Substation at Jamnagar under Kutch RE Project - Z2 (Letter of Commitment).",
+    "customer": "Reliance Industries Limited",
+    "value_cr": 62.32,
+    "new_segment": true,
+    "doc": "F007",
+    "quote": "having a total estimated basic order value of ₹ 62.32 Crore (exclusive of GST)"
+   },
+   {
+    "date": "2026-09-26",
+    "what": "Civil works for 400kV Main Pooling GIS Substation at Kutch (Letter of Commitment).",
+    "customer": "Reliance Industries Limited",
+    "value_cr": 58.53,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "a total estimated basic order value of ₹58.53 Crore (exclusive of GST); and"
+   },
+   {
+    "date": "2026-09-26",
+    "what": "Civil works for 400kV Mobile GIS 1 Substation at Kutch (Letter of Commitment).",
+    "customer": "Reliance Industries Limited",
+    "value_cr": 11.82,
+    "new_segment": true,
+    "doc": "F004",
+    "quote": "total estimated basic order value of ₹11.82 Crore (exclusive of GST)."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Letter of Intent for the Bhadbhut Barrage (RHS) water supply scheme for GIDC industries and rural areas of Bharuch and Vadodara, with 10 years of operation and maintenance. No value is given in the excerpt.",
+    "customer": "Gujarat Water Supply and Sewerage Board",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "we hereby inform you that the Company has received LOI from Gujarat Water"
+   },
+   {
+    "date": null,
+    "what": "Private order to supply water for a thermal power plant. Execution has started. No value is stated.",
+    "customer": "Adani",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Orders have come only one for thermal power from the private sector."
+   }
+  ],
+  "order_book": {
+   "value_cr": 8154,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "First, order book. Our order book remained robust at Rs. 8,154 crores as of September 30th 2026,"
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-06",
+    "kind": "joint_venture",
+    "with": "NEC (NEC-LCC JV)",
+    "what": "A joint venture that won the ₹717.46 crore Dhanoti reservoir contract in Rajasthan. LCC holds 30%.",
+    "opens": "A share of a large reservoir project under the Yamuna Water Project. It is the same irrigation business, at a larger scale than it would bid alone.",
+    "value_cr": 717.46,
+    "doc": "F013",
+    "quote": "The Company's share in the Joint Venture (NEC-LCC JV) is 30%."
+   },
+   {
+    "date": "2026-11-26",
+    "kind": "joint_venture",
+    "with": "Laxmi Civil Engineering Services Pvt. Ltd",
+    "what": "A joint venture that won the ₹728.51 crore Manoharthana dam and pressurized irrigation project. LCC holds 15%.",
+    "opens": "A minority share of a major dam and piped irrigation project in Rajasthan.",
+    "value_cr": 728.51,
+    "doc": "F014",
+    "quote": "The Company's share in the Joint Venture (M/s Laxmi Civil Engineering Services Pvt. Ltd - LCC (JV)) is"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Weak rainfall and water scarcity are pushing government spending toward inter-river linking. About 30 projects have been identified and 4–5 are under way.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So government is now focused more on interriver linking projects."
+   },
+   {
+    "condition": "Tenders increasingly carry higher technical qualification requirements, which favours established technical players.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are witnessing projects with higher technical qualification requirements, which create an opportunity for technically strong and established players, such as the LCC."
+   },
+   {
+    "condition": "Labour is scarce across the infrastructure sector and earlier caused a revenue shortfall. The company says it currently has the 10,000–12,000 workers it needs.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "And we believe that labor scarcity is only in the country for the infra sector."
+   },
+   {
+    "condition": "Commodity prices are volatile, but all contracts carry price-escalation clauses, mostly linked to WPI.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "All our contracts are secured and covered by price escalation."
+   },
+   {
+    "condition": "Rising data-centre demand creates large water requirements that water-management firms can serve.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes. As you can see, there is a lot of demand for data center in our country."
+   }
+  ],
+  "summary": "LCC remains overwhelmingly a government irrigation and water-supply EPC contractor. What is genuinely new is a widening of its customer and project mix. Non-water work (mining, metro, railway, solar) rose from 6.3% of revenue in FY24 to 26.5% in H1 FY27, partly because monsoon rain slowed water work, and management intends to hold it near 20%. Private customers are 24.6% of the ₹8,154 crore order book, with a stated aim of 35%. Recent private wins include ₹132.67 crore of Reliance renewable-energy substation civil works and an Adani thermal-power water order. Water supply for data centres and nuclear plants, and STP/ETP treatment work, are still only intentions with no orders. Management says none of this pressures margins and guides EBITDA at 14–15% with about 20% revenue growth (₹4,300–4,400 crore in FY27), but no segment margins are disclosed. The documents also conflict on several figures: the press release gives an order book of ₹8,146.6 crore and H1 order booking of ₹2,229 crore, against ₹8,154 crore and ₹1,641 crore in the call and presentation. The presentation says working capital improved to 40 days, while the call says 123 days. The supplied data shows Q2 sales down 15.1% year on year, while the company reports a 34% rise (₹886 crore against ₹661 crore).",
+  "nothing_new_because": null
+ }
+}

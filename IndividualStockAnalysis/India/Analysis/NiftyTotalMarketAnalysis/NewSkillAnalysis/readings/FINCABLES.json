@@ -1,0 +1,713 @@
+{
+ "symbol": "FINCABLES",
+ "stamp": "512c0d5d964c2d5549eed4e38f196f33",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:14:18",
+ "usage": {
+  "input": 97006,
+  "output": 14432,
+  "seconds": 116
+ },
+ "cost_usd": 0.6766639999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7832.0,
+   "sales_prev_ttm_cr": 5549.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2269.0,
+   "sales_growth_latest_quarter": 0.648982558139535,
+   "opm_pct": 14.0,
+   "industry": "Cables - Electricals",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 344
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864737",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106748266",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653314",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106536446",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448452",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-13",
+    "title": "Investor presentation",
+    "doc_id": "106858509",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106741558",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Finolex Cables Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106436860",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106437378",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106455856",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106467777",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106472463",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106473995",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106475275",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106479591",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106479599",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106484016",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106486645",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Board meeting held on February 10, 2026.",
+    "doc_id": "106527993",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Finolex Cables Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528025",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106577054",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106587506",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106629735",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106634021",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106636416",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Finolex Cables Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645545",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106645677",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106645789",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation — Resignation of Mr Siddhesh Mandke as Company Secretary & Compliance Officer of the company w.e.f. Jun 11, 2026.",
+    "doc_id": "106661985",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662008",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106662671",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Finolex Cables Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106736490",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106736990",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — 'Machine Readable Form copy of Financial Results for June 26'.",
+    "doc_id": "106752441",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106758977",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106761376",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106797857",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106804400",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — ''.",
+    "doc_id": "106837803",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Outcome of Board Meeting — Finolex Cables Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106852265",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106852456",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875528",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106883750",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Finolex Cables makes electrical wires and cables (house wiring, auto, agricultural, industrial, solar and power cables), communication cables (mainly optic fibre cables and fibre), and a small range of fans, lighting, switches, conduits and other electrical goods sold through distributors and retailers across India. In the September 2026 quarter, sales were ₹2,269 crore. Electrical cables were ₹1,960 crore (86%), communication cables ₹230 crore (about 10%) and the 'others' segment ₹73 crore (about 3%). Copper rods were near zero because the rod plant was shut for lack of LPG in the June quarter. Building wire is about 60% of electrical cables by volume and value. Electrical cables earn segment EBIT margins of about 11%. Sales for the last four quarters were ₹7,832 crore, against ₹5,549 crore a year earlier. The company also owns 51% of an extra-high-voltage power cable joint venture with Sumitomo, which is reported only as a share of profit.",
+  "new": [
+   {
+    "name": "In-house optic fibre preform plant (backward integration)",
+    "kind": "technology",
+    "what": "The company has built a 100-tonne plant to make glass preforms, the raw material from which optic fibre is drawn. Until now it imported all of them. The plant was commissioned in March 2026 and is still stabilising; effective usage is about half. Management says this makes Finolex only the second Indian preform producer. Output will be used to draw its own fibre, giving it about half the fibre it needs once the draw expansion is complete.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Commissioned mid-March 2026 after production trials that began around February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 220,
+     "target": "preform would go to an equivalent of 4 million kilometers of fiber",
+     "market": null
+    },
+    "numbers_note": "Capex is the 'about INR 230 crores or INR 220 crores' of capital work in progress management said would be capitalised when the preform plant was commissioned (February 2026 call). Phase 1 capacity is 100 tonnes, equal to about 4 million km of fibre. A Phase 2 doubling has not been decided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The preform is consumed internally and is not meant to be sold, so it adds to margin rather than sales. Management expects in-house preform to cost 5-10% less than buying it in the market once the plant is stable.",
+    "earnings_effect": "Management calls it margin accretive. It should be 5-10% cheaper than market preform, saves the 5% import duty on non-Japan preform, and gives more pricing flexibility in tenders such as BharatNet. Management declined to put a firm figure on the margin gain.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Currently, the glass preforms are all imported by us. There is only one manufacturer in the country, which is Sterlite. We would be the second entity there and so what it means is it reduces import dependence."
+     },
+     {
+      "doc": "T1",
+      "quote": "At the moment, I think their effective usage is probably around half."
+     },
+     {
+      "doc": "T3",
+      "quote": "think we should be better than market by anywhere between 5% and 10% because the preform seller is also making some money."
+     }
+    ],
+    "watch": "Stabilisation is taking longer than the 2-3 months first stated, and supply of germanium tetrachloride, a restricted input, is hand-to-mouth."
+   },
+   {
+    "name": "Optic fibre and cable capacity doubling into a global fibre shortage",
+    "kind": "capacity",
+    "what": "The company is doubling fibre draw capacity from 4 to 8 million km a year and expanding cabling capacity to 12-15 million km. This comes as AI data-centre and defence demand has created a global fibre shortage. Fibre prices have risen sharply: standard fibre went from about USD 5-6 per km in December 2025 to USD 17-18, then settled at about USD 12-13. Communication cable sales doubled and segment margins jumped to about 30%. The new draw capacity has slipped from 'September' (August call) to the end of the December quarter or early next quarter.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Fibre prices began rising towards the end of the December 2025 quarter. The expansion was announced about two years ago and was accelerated to a single 4-to-8 million km step in the August 2026 call.",
+    "numbers": {
+     "revenue_cr": 230,
+     "revenue_period": "Q2 FY27 (Jul-Sep 2026), communication cables segment",
+     "share_of_sales_pct": 10.1,
+     "growth_pct": 116,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "It will be about INR960 crore a year at full capacity, but if I am selling a mix of fiber and cables, then it will be another 15%-20% higher than that",
+     "market": "India's fibre consumption is about 25 million km a year and management thinks it 'can easily go up to 50 million-60 million'"
+    },
+    "numbers_note": "Share of sales is 230 / 2,269. Capex is the INR 100 crore balance of the optic fibre expansion stated for FY27 in the May 2026 call. Segment EBIT was about ₹69 crore in Q2 FY27, against ₹1.2 crore a year earlier. H1 FY27 segment revenue was ₹406 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "At full 8 million km capacity, management states about ₹960 crore a year for fibre alone at about ₹1,200/km, plus 15-20% if sold as cable. That is roughly ₹1,100-1,150 crore, about 14-15% of last-twelve-month sales of ₹7,832 crore. The current quarterly run-rate of ₹230 crore is about ₹920 crore a year.",
+    "earnings_effect": "Segment EBIT margin is near 30%, against about 6% for FY26, driven by fibre prices. Management says this will not last and will 'normalize to the mid-teens' for the segment. In August it had said low double digits, so the latest call is more positive. Even mid-teens is above the roughly 11% of electrical cables.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Fiber would go to about 8 million kilometers, preform would go to an equivalent of 4 million kilometers of fiber, and cables would go up to between 12 million kilometers and 15 million kilometers of cabling capacity"
+     },
+     {
+      "doc": "T1",
+      "quote": "The segment EBIT has jumped to about INR69 crore from INR1.2 crore in Q2 last year, reflecting both scale and good margins in the optic fiber cable."
+     },
+     {
+      "doc": "T1",
+      "quote": "A couple of quarters maybe, but at some point of time, it will normalize to the mid-teens."
+     }
+    ],
+    "watch": "Sales and margins depend on fibre prices that management itself calls a possible 'bubble'. The new draw capacity has already slipped a quarter, and standard fibre has eased from ₹1,200 to about ₹1,150 per km."
+   },
+   {
+    "name": "Data-centre / hyperscaler fibre cables",
+    "kind": "customer_class",
+    "what": "The company is developing high fibre-count cables for data centres, which can carry thousands of fibres per cable versus 144-288 in telecom cables. It says it is investing in R&D and capex for them. Some data-centre cable designs have been supplied, including exports to the US and Europe. However, hyperscalers in India have not yet started ordering in large numbers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Discussed from the February 2026 call. First data-centre-related supplies were mentioned in August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "hyperscalers 'all announced large numbers, nobody is talking less than USD 5 billion, USD 6 billion' of investment in India"
+    },
+    "numbers_note": "The USD 5-6 billion figure is the hyperscalers' total investment, not the cable market.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or target for data-centre cables. Management only says value addition on complex designs can be 20-30% above the fibre price.",
+    "earnings_effect": "Management says complex, high fibre-count designs carry better margins. It also says margins could be 'north of 15% or south of 15%' depending on global capacity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "For Hyperscalers, they have still not started acquiring cables or ordering cables in large numbers. At some point in time, that will happen."
+     },
+     {
+      "doc": "T2",
+      "quote": "As far as data center products are concerned, technically, I am not able to share that with you, but there are cable designs which have been supplied to people."
+     },
+     {
+      "doc": "T2",
+      "quote": "We should be capable of making those and supplying those, let me say it differently, we should be capable of supplying those in the not too distant future."
+     }
+    ],
+    "watch": "Very high fibre-count designs (up to 13,000-14,000 fibres) are still being developed, and peers are said to already supply hyperscalers."
+   },
+   {
+    "name": "Export push, led by optic fibre to the US and Europe",
+    "kind": "geography",
+    "what": "A rebuilt export team has started selling optic fibre and cables to the US, Europe and Malaysia, as well as power cables. Previously exports were mainly submersible cables. Company exports rose from about ₹30 crore in FY25 to ₹52 crore in FY26. About ₹50 crore was exported in the June 2026 quarter alone, of which ₹35-40 crore was optic fibre. Fibre exports were about ₹25-28 crore in the September quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Export team revamped during FY26. Fibre exports to the US and Europe began around the first half of 2026.",
+    "numbers": {
+     "revenue_cr": 52,
+     "revenue_period": "FY26, total company exports",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I see it climbing to about 2% to 3% over the next 2 years.",
+     "market": null
+    },
+    "numbers_note": "Quarterly figures are spoken estimates: ₹35-40 crore of fibre exports in Q1 FY27 and ₹25-28 crore in Q2 FY27.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management's own aim is for exports to reach 2-3% of revenue within two years, up from 0.5% to just under 1%. The June-quarter run-rate of about ₹50 crore is already about 2.5% of quarterly sales.",
+    "earnings_effect": "Management said fibre exports 'provided a fairly large margin' and carried the incremental margin in Q1. It cautioned these opportunities may not recur every quarter.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Out of the communication cable revenue, about I think between INR 35 crores to INR 40 was exports. We've exported to the U.S. and Europe."
+     },
+     {
+      "doc": "T1",
+      "quote": "There is, I think, about INR25 crore or INR28 crore of exports there."
+     },
+     {
+      "doc": "T3",
+      "quote": "Until last year, the revenue share was, let's say, about 0.5% to just under 1%. I see it climbing to about 2% to 3% over the next 2 years."
+     }
+    ],
+    "watch": "Fibre exports fell from the June to the September quarter and depend on spot shortages abroad that may ease."
+   },
+   {
+    "name": "Solar cables",
+    "kind": "product",
+    "what": "Solar cables were introduced recently and quickly filled the first capacity. Utilisation was 80-85% by the December 2025 quarter. Volumes more than doubled year on year in the September 2026 quarter. Equipment is on order to double capacity from 5,000 km to 10,000 km a month from April 2027.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Introduced 'last year in the fourth quarter' as described in the May 2026 call. It was a 'big new entrant' in the December 2025 quarter.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "From April onwards, we will have double the capacity that we have today.",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given. In August 2026 management said solar 'would be a smaller number' within electrical cables, against 10-12% each for auto, agri and industrial.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity doubles to 10,000 km a month, but the documents give no revenue per km or sales figure to size it. The August presentation says it is 'expected to be the major revenue stream'.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Big new entrant for us during the quarter was Solar Cables, we are currently hitting close to 80%-85% of our capacity that we built up last year so that's good news again."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today's capacity is about 5,000 km a month. That would go up to 10,000 km."
+     },
+     {
+      "doc": "T1",
+      "quote": "but all other product lines, whether it is agri or solar, they more than doubled their volumes, although the volumes on agri were coming from a smaller base."
+     }
+    ],
+    "watch": "Its size and margin have never been disclosed, and the new equipment only arrives in January 2027."
+   },
+   {
+    "name": "E-beam cured long-life cables",
+    "kind": "technology",
+    "what": "The company commissioned an electron-beam curing plant in about the September 2025 quarter. It makes cables with a stated 40-50 year life for high-rise buildings, industry, defence and specialty uses. Certifications for further applications are still being pursued.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Plant commissioned about two quarters before the February 2026 call. Cables were introduced to the market the year before the November 2025 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And two quarters ago, we commissioned our E-Beam plant and that opens up multiple applications for us."
+     },
+     {
+      "doc": "P2",
+      "quote": "E-beam cured cables offer 40–50-year life cycles, ideal for high-rise buildings with 100-year structural lifetimes"
+     }
+    ],
+    "watch": "New applications depend on certifications that have not yet been obtained."
+   },
+   {
+    "name": "Extra-high-voltage power cable JV with Sumitomo turning profitable",
+    "kind": "partnership",
+    "what": "Finolex J-Power Systems is a long-standing 51% joint venture with Sumitomo Electric that makes power cables up to 500 kV. After years of struggling, it turned profitable in FY26 on about ₹450 crore of revenue and ₹21 crore of profit, and continued profitable in Q1 FY27. Management expects its market to grow several times and plans to add capacity. The company has given a corporate guarantee for the JV's bank working capital.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The JV is long-standing; it turned profitable in FY26.",
+    "numbers": {
+     "revenue_cr": 450,
+     "revenue_period": "FY26 (JV revenue, not consolidated in company sales)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 380,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Currently about $0.5 billion to $750 million, which 'could go up to $4 billion to $5 billion' in 3 to 4 years"
+    },
+    "numbers_note": "The JV is equity-accounted, so it appears as 'share of net profit of an associate & JV', not in sales. The ₹380 crore order book was as of the start of FY27. At 85 per US$ (not a document rate), the stated market is about ₹4,250-6,400 crore today and ₹34,000-42,500 crore in 3-4 years. Q1 FY27 JV revenue was about ₹87 crore with ₹7 crore profit.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The JV's revenue is not part of the company's reported sales; only its profit share is added below the operating line.",
+    "earnings_effect": "Adds profit through the share of JV profit: about ₹21 crore on FY26 JV revenue, after past losses.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The other piece of information that I have is that the extra high-voltage JV with Sumitomo, that turned profitable this year. On a revenue of about INR 450 crores, we generated a profit of about INR 21 crores and the outlook is decent."
+     },
+     {
+      "doc": "T2",
+      "quote": "They generated a revenue of about INR 87 crores with a profit of about INR 7 crores."
+     }
+    ],
+    "watch": "The JV's margin is thin (about 5%), and competitors are adding the same technology."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Renewal of the yearly optic fibre cable supply contract with Bharti. Management said this contract takes slightly more than half of fibre capacity, and pricing was reset in June 2026.",
+    "customer": "Bharti",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "If you recall last quarter when I spoke to you, I mentioned that the contract with Bharti was being signed at that point in time."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-11-13",
+   "doc": "T1",
+   "quote": "Order book visibility, well, like I mentioned, I think we are booked for another quarter and a half."
+  },
+  "partnerships": [
+   {
+    "date": "2025-12-13",
+    "kind": "joint_venture",
+    "with": "Sumitomo Electric Industries (Finolex J-Power Systems)",
+    "what": "51% joint venture making extra-high-voltage power cables. The company gave a corporate guarantee to ICICI Bank for the JV's working capital facilities.",
+    "opens": "Power cables up to 500 kV for utilities and data-centre power, which the company does not make itself",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "details of Corporate Guarantee given in favour of ICICI Bank Limited on behalf of Finolex J Power Systems Limited (FJPS)-Joint Venture Company for availing Working Capital facilities."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Global shortage of optic fibre and preform, driven by AI data centres and defence demand, has lifted fibre prices well above the ₹3-5 per km levels of late 2025.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Just like I mentioned a little while ago, most of the global majors have indicated that their lines are booked until the end of 2027."
+   },
+   {
+    "condition": "UltraTech, a large, well-funded entrant, began selling wires in late September 2026, in direct competition with the company's core building wire.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "They came in towards the end of September, so in the quarter, there was not much of an impact."
+   },
+   {
+    "condition": "Steep, repeated copper price rises make dealers reluctant to stock building wire, holding retail volume growth to low single digits.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The retail one where you go to the hardware market or the electrical market and where the distributor is selling it or the dealer is selling it, that has taken a hit."
+   },
+   {
+    "condition": "Restricted supply of germanium tetrachloride and volatile helium and gas costs, linked to Middle East tension and export curbs, complicate preform production.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Germanium tetrachloride is required for manufacturing preform. Yes, there are some issues in terms of easy availability of that item, it is a restricted item."
+   },
+   {
+    "condition": "Middle East disruption cut LPG and PVC supply, shutting the copper rod plant and hurting fans and conduits.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Copper rods were impacted by a continued restriction on the LPG availability, resulting in the rod plant being shut during the quarter."
+   }
+  ],
+  "summary": "What is genuinely new at Finolex Cables is in optic fibre. It has built India's second preform plant, is doubling fibre draw capacity to 8 million km, is expanding cabling to 12-15 million km, and has started exporting fibre to the US and Europe into a global shortage caused by AI data centres. Communication cables already doubled to ₹230 crore in the September 2026 quarter, about 10% of sales. Segment EBIT rose from about ₹1 crore to about ₹69 crore, a large part of the company's profit jump. At full capacity, management's own arithmetic gives about ₹960 crore a year from fibre alone, and roughly ₹1,100-1,150 crore with cabling. That is about 14-15% of the last year's ₹7,832 crore sales. Management warns the roughly 30% segment margin will fall to the mid-teens; in August it had said low double digits. Solar cables (capacity doubling from April 2027), E-beam cables and early data-centre cable designs are smaller new lines with no disclosed revenue. The Sumitomo power cable JV has turned profitable but sits outside reported sales. Still unproven: how long fibre prices stay high, timely ramp-up of the delayed draw capacity and the preform plant, real orders from hyperscalers, and how UltraTech's entry affects the core building wire business.",
+  "nothing_new_because": null
+ }
+}

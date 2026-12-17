@@ -1,0 +1,1019 @@
+{
+ "symbol": "INTERARCH",
+ "stamp": "dac819fc487183bc30d0e7e16a4cc7b7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:28",
+ "usage": {
+  "input": 188615,
+  "output": 12991,
+  "seconds": 107
+ },
+ "cost_usd": 1.01428,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1992.0,
+   "sales_prev_ttm_cr": 1700.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 505.0,
+   "sales_growth_latest_quarter": 0.02851323828920571,
+   "opm_pct": 8.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 1030
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854959",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106743725",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634303",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106526091",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439675",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106849584",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-07",
+    "title": "Investor presentation",
+    "doc_id": "106730898",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466234",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106466880",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486094",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486267",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106496537",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106514018",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Board meeting held on February 02, 2026.",
+    "doc_id": "106516481",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Outcome of Board Meeting — Interarch Building Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106516500",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106516536",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106516543",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding the press release for Un-Audited Financial Results for the quarter and nine months ended 31st December, 2025. \".",
+    "doc_id": "106517097",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106553650",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106559437",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106566250",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Appointment — Appointment of Mr Manish Garg as Executive Director of the company w.e.f. February 02, 2026.",
+    "doc_id": "106573151",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106573153",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106575828",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106593381",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106594349",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106596968",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106619158",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Interarch Building Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620903",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106620946",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Intimation under Regulation 30 of the SEBI(LODR) Regulations,2015 for entering into MOU with ER Steel Inc., British Columbia, Canada for exploration and development of open web steel joist (OWSJ) business for North America and Canada",
+    "doc_id": "106620964",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Intimation under Regulation 30 of the SEBI(LODR) Regulation,2015 ,regarding the press release for the Audited Financial results for the quarter and year ended 31st March'2026.\".",
+    "doc_id": "106622183",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "General Updates — Clarification on news item/Market rumour regarding buy back approval",
+    "doc_id": "106627905",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — Corrigendum to Outcome of Board Meeting dated 13th May 2026",
+    "doc_id": "106629777",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106658295",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106665283",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106670481",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Press Release — a press release dated Jun 23, 2026, titled \"Interarch Building Solutions Strengthens Order Book with &#8377;375 Crores of New Orders in June 2026\".",
+    "doc_id": "106670515",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106691716",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106691719",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding the press release titled Interarch Inaugurates State-of-the-Art Manufacturing Facility at Kheda, Gujarat, Strengthening Its Pan-India Manufacturing Network .\".",
+    "doc_id": "106691856",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106726212",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Interarch Building Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106729544",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106729778",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — sub-division of Face value of Equity shares from Rs 10 each to Rs 2 each subject to Shareholder approval",
+    "doc_id": "106729808",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Qualified Institutional Placement — qualified Institutional Placement",
+    "doc_id": "106729812",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding the press release for Un-Audited financial results for the quarter ended 30th June 2026\".",
+    "doc_id": "106730661",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — Communication to Shareholders - Intimation regarding deduction of tax at source on Dividend",
+    "doc_id": "106739584",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106748514",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106748517",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106748522",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106758440",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106780960",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106790874",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106790878",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Press Release — a press release dated September 24, 2026, titled \"Interarch Inaugurates Advanced Heavy Structural Steel Manufacturing Facility in Attivaram, Andhra Pradesh\".",
+    "doc_id": "106791198",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106799606",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106802884",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106805339",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106808084",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106810783",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Retirement — Retirement",
+    "doc_id": "106814524",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Interarch Building Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844754",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation — Resignation of Sonali Bhagwati Dalal as Chairman of the company w.e.f. November 04, 2026.",
+    "doc_id": "106845161",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Arvind Nanda as Chairman of the company w.e.f. November 05, 2026.",
+    "doc_id": "106845178",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Manish Kumar Garg as Managing Director & CEO of the company w.e.f. November 05, 2026.",
+    "doc_id": "106845184",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Appointment — Appointment of Lenindra Jambhulkar as Other of the company w.e.f. November 04, 2026.",
+    "doc_id": "106845204",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Intimation under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding the press release for Un-Audited financial results for the quarter & half year ended 30th September 2026.\".",
+    "doc_id": "106847303",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106850184",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106850189",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106854772",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106868339",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106871609",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106876074",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879436",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879437",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-12-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106879438",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Interarch Building Solutions designs, makes and erects pre-engineered steel buildings (PEBs) on a turnkey basis. It also sells PEB components and roofing and cladding products. Its customers are mainly industrial and manufacturing companies, plus warehousing and logistics developers. In FY26 sales were ₹1,898 crore: ₹1,618 crore from PEB contracts, ₹258 crore from PEB sales and ₹22 crore of other operating income. Industrial and manufacturing buildings are most of the business, and the 'buildings' segment (data centres, offices, hotels, hospitals) made up about 10% of Q1 FY27 revenue. Sales for the four quarters to September 2026 were ₹1,992 crore. Growth slowed to 2.9% in the September 2026 quarter, and the operating margin was about 8.3%.",
+  "new": [
+   {
+    "name": "Heavy Steel Structures (HSS) plant and business",
+    "kind": "capacity",
+    "what": "Interarch has built a dedicated heavy-structure plant at Attivaram, Andhra Pradesh, for steel pieces heavier than 5 tons. Its own PEB plants mostly made pieces under 5 tons. Phase 1 (about 24,000–25,000 MT) began commercial production on 24 September 2026, and phases 2 and 3 are planned to take it to 75,000–80,000 tons by the end of next year. This lets the company bid for data centres, high-rise buildings, hospitals, hotels and heavy process plants that it previously could not bid for competitively.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Construction from September 2025; commercial production from 24 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "FY27 guidance includes about INR100–150 crores of HSS; FY28 guidance raised to INR2,700 crores from INR2,500 crores, adding about INR200 crores of this business; plant to reach about 75,000–80,000 tons by end of next year",
+     "market": "Existing structural steel sales of close to about 0.5 million tons, with addressable market described as 30x–40x of that (T4)"
+    },
+    "numbers_note": "The HSS order book is stated as about ₹350–400 crore in one answer and ₹300–350 crore in another, out of the ~₹2,000 crore total (T1), so no single figure is given here. Capex is stated as about ₹70 crore for Phase 1 (T4) and about ₹140–150 crore for Phases 2 and 3 (T2). HSS realisation is about ₹95–100 per kg against about ₹120 per kg for PEB (T3).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management guides about ₹200 crore of HSS in FY28, about 10% of the current ₹1,992 crore sales. A 75,000–80,000-ton plant at the stated ₹95–100/kg realisation would be several hundred crore more if filled, so the share could reach the upper part of the band.",
+    "earnings_effect": "Management says HSS gross margin should be similar to PEB, but net margin should be higher because steel prices are fully passed through, the customer often does the design, and overheads are shared. In the start-up phase it adds expense ahead of revenue.",
+    "evidence": [
+     {
+      "doc": "F048",
+      "quote": "the Company has commenced commercial production of Andhra Pradesh Unit 2 Phase-1 (HSS)"
+     },
+     {
+      "doc": "T1",
+      "quote": "this heavy steel structure plant, which ultimately will go up to about 75,000 tons, 80,000 tons by the end of next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "approximately about INR350 crores to INR400 crores will belong to the heavy structure"
+     }
+    ],
+    "watch": "Management itself says HSS clients, logistics and installation differ from its PEB work, and plant utilisation is unproven until it has run for several months."
+   },
+   {
+    "name": "Non-industrial buildings: data centres, high-rise, hospitals, hotels, government offices",
+    "kind": "customer_class",
+    "what": "Interarch is moving beyond factories and warehouses into institutional and commercial buildings. Current work includes data centres, a hospital, a multi-storey hotel, a government office building in central Delhi and an airport hangar. The 'buildings' segment rose to about 10% of Q1 FY27 revenue, from roughly 0–2% earlier, and new-age industries plus these buildings are about 35% of the order book.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "First orders in FY26 (Q3 FY26 hotel and lounge orders); visible in revenue from Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 10,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 10% share is for Q1 FY27, as stated on the Q1 call (T2). About 35% of the order book is from new-age industries and these buildings combined (T2). This line overlaps with the HSS item above.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment is already about 10% of quarterly revenue. HSS orders alone are about 15–20% of the ₹2,011 crore order book, which points to a share of 10–25%.",
+    "earnings_effect": "Management says data centres and similar jobs carry a better margin and less risk than standard PEB, because steel is passed through and payment terms are stricter.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So yes, this quarter, it did include a data center as well within the 10% that we made in Noida for RailTel Corporation."
+     },
+     {
+      "doc": "T1",
+      "quote": "So the data centres and other things right now have a better margin than the standard pre-engineered buildings and a little less risk"
+     },
+     {
+      "doc": "T1",
+      "quote": "We have recently even got an airport hangar."
+     }
+    ],
+    "watch": "Winning these jobs costs more in selling and engineering, and the company outsources some high-rise design because it lacks full in-house capability."
+   },
+   {
+    "name": "Exports of PEBs to North America and Africa",
+    "kind": "geography",
+    "what": "Interarch has started exporting pre-engineered buildings. It has orders from Canada, Africa (Ghana, Nairobi) and Myanmar, and has obtained US and Canadian plant certifications. Exports are still small: about ₹10–12 crore of the ₹460 crore Q1 FY27 revenue, with about ₹30–35 crore of export orders in hand as of May 2026. Management calls exports one of three growth pillars.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Focus began about two years ago; first decent-sized orders in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we want to do about 10% of our total turnover through exports (short to medium term, 1 to 2 years)",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 export revenue is stated as a range of ₹10–12 crore (T2). Export orders in hand were stated as ₹30–35 crore in May 2026 (T3). The Q2 presentation shows OWJS plus export revenue of ₹200 crore in FY28-29 and ₹400 crore in FY29-30 (P1).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated target is about 10% of turnover, which would be about ₹200 crore on current ₹1,992 crore sales. The current run-rate of ₹10–12 crore a quarter is under 3%.",
+    "earnings_effect": "Management says export margins are better than domestic, especially in North America, with no erection, sales or collection cost and payment by LC or advance. Africa and nearby markets are priced similarly to India. Spending on sales teams and certifications is incurred ahead of revenue.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So out of, let us say, about INR460 crores, it will be in the range of INR10 crores to INR12 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "whereas in short to medium term, we want to do about 10% of our total turnover through exports."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, we have got two good orders from Canada going forward."
+     }
+    ],
+    "watch": "Management calls these unknown markets it cannot yet predict, and current export revenue is far below the 10% target."
+   },
+   {
+    "name": "Open Web Steel Joist (OWSJ) joint venture with ER Steel, Canada",
+    "kind": "partnership",
+    "what": "Interarch (76%) and ER Steel Inc. (24%) have signed a JV to make open web steel joists in a 100%-export unit in India for Canada and the US. This product is not used in India. ER Steel must buy the JV's entire output. The plant is planned at about 15,000 tonnes, with production targeted for around July 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "MoU 13 May 2026; JV agreement approved 6 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "about $20–23 million at full capacity (about 15,000 tonnes) over 2–3 years; first phase 4,000–5,000 tonnes giving about $7.5 million, 'say, INR70-75 crores', with about 20% EBITDA margin",
+     "market": "North American market; product used 'only in the North American market'"
+    },
+    "numbers_note": "The ₹80 crore is the indicative JV funding requirement (P1/P2); T2 earlier cited INR50–60 crore. The company itself equates $7.5 million to ₹70–75 crore. On that basis $20–23 million is roughly ₹190–220 crore, a conversion not stated in the documents.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The stated full-capacity revenue of $20–23 million is about ₹190–220 crore at the company's own rate. That is roughly 10% of current ₹1,992 crore sales and less of the larger sales expected by then. The first phase of ₹70–75 crore is about 3–4%.",
+    "earnings_effect": "Management targets EBITDA above 20%, more than double the company's current ~8.3% margin.",
+    "evidence": [
+     {
+      "doc": "F037",
+      "quote": "the Company has unanimously approved entering into a Joint Venture Agreeement with ER Steel Inc., Canada,"
+     },
+     {
+      "doc": "T2",
+      "quote": "So it will be about $20 million to $23 million at full capacity."
+     },
+     {
+      "doc": "P1",
+      "quote": "~₹80 crore indicative JV funding requirement towards land procurement, business development and operationalization"
+     }
+    ],
+    "watch": "Nothing is built or sold yet, and the plan relies on a single Canadian partner's offtake and on a 2–3-year ramp-up."
+   },
+   {
+    "name": "Gujarat (Kheda) PEB plant and a planned second Gujarat plant",
+    "kind": "capacity",
+    "what": "The company's first plant in western India began Phase 1 production on 9 July 2026 and Phase 2 on 5 November 2026, adding 40,000 MT of PEB capacity. Total installed capacity rose to 265,000 MT. Land for a sixth PEB plant in Gujarat has been bought. The company says each plant is worth about ₹500 crore of sales.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Phase 1 9 July 2026; Phase 2 5 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 60,
+     "target": "from next year onwards, that will also add 40,000 tons to our capacity",
+     "market": null
+    },
+    "numbers_note": "The ₹60 crore is Phase 1 capex (P2). The second Gujarat plant was cited at INR50–60 crore (T2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management says each 40,000-ton PEB plant gives about ₹500 crore of sales capacity, about 25% of current ₹1,992 crore sales. This is the same business, made larger.",
+    "earnings_effect": "Management says operating leverage should lift margins as these plants fill, but new plants add cost ahead of sales.",
+    "evidence": [
+     {
+      "doc": "F062",
+      "quote": "the Company's total installed manufacturing capacity has increased from 245,000 MT to 265,000 MT with effect from 05th November’2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "So this year, of course, it will be less, but from next year onwards, that will also add 40,000 tons to our capacity."
+     },
+     {
+      "doc": "P2",
+      "quote": "Commissioned in July 2026 with Capex of INR 60 Cr"
+     }
+    ],
+    "watch": "Volume grew only 1% year on year in Q2 FY27, so filling the new capacity depends on the second-half execution pickup management promises."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-23",
+    "what": "Several new orders totalling ₹375 crore announced in June 2026",
+    "customer": null,
+    "value_cr": 375,
+    "new_segment": false,
+    "doc": "F031",
+    "quote": "Interarch Building Solutions Strengthens Order Book with ₹375 Crores of New Orders in June 2026"
+   },
+   {
+    "date": null,
+    "what": "Order from a major energy company in Vadodara, Gujarat",
+    "customer": "Not named (major energy company)",
+    "value_cr": 165,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "It also includes a major order for a major energy company in Vadodara, which is INR165 crores."
+   },
+   {
+    "date": null,
+    "what": "First heavy-structure order: a government building on Rajpath, Delhi",
+    "customer": "Government of India (as stated on the call)",
+    "value_cr": 102,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "After that, as you know, we have announced another Rs. 102 crore order that we have received, but that will go into the next quarter."
+   },
+   {
+    "date": "2026-06-23",
+    "what": "Order with an approximately 15-month completion period",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F030",
+    "quote": "Approx. 15 months completion"
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Order with an approximately 16-month completion period",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F035",
+    "quote": "Approx. 16 months completion"
+   },
+   {
+    "date": "2025-12-12",
+    "what": "Order from a steel and power company",
+    "customer": "Shyam Sel and Power Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "we wish to inform you that the Company has secured an order from M/s Shyam Sel and Power"
+   },
+   {
+    "date": null,
+    "what": "Order for specialised steelmaking buildings",
+    "customer": "JSW JFE (as transcribed 'JSW JE')",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "And we also got one major order from JSW JE."
+   },
+   {
+    "date": null,
+    "what": "Two export orders from Canada",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "So, we have got two good orders from Canada going forward."
+   },
+   {
+    "date": null,
+    "what": "Airport hangar order",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We have recently even got an airport hangar."
+   }
+  ],
+  "order_book": {
+   "value_cr": 2011,
+   "as_of": "2026-10-31",
+   "doc": "P1",
+   "quote": "Our order book stood at an all-time high of Rs. 2,011 crore as of October 31, 2026, providing strong revenue visibility."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-06",
+    "kind": "joint_venture",
+    "with": "ER Steel Inc., Canada",
+    "what": "A 76:24 JV to make Open Web Steel Joists in India for 100% export, with ER Steel buying all output",
+    "opens": "A new product and access to the North American market",
+    "value_cr": 80,
+    "doc": "F037",
+    "quote": "the Company has unanimously approved entering into a Joint Venture Agreeement with ER Steel Inc., Canada,"
+   },
+   {
+    "date": "2026-05-13",
+    "kind": "mou",
+    "with": "ER Steel Inc., Canada",
+    "what": "Collaboration to sell Interarch structural steel and PEBs in Canada and North America, with ER Steel handling sales and local support",
+    "opens": "North American PEB and structural steel exports",
+    "value_cr": null,
+    "doc": "F023",
+    "quote": "unanimously approved entering into a Memorandum of Understanding (MoU) with ER Steel Inc., Canada, for strategic collaboration in the Structural Steel and Pre-Engineered Building (PEB/PEMB) business across Canada and North America."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Mold-Tek Technologies",
+    "what": "Mold-Tek refers export enquiries and does detailing; Interarch manufactures; Interarch pays a commission on export orders",
+    "opens": "Export leads, mainly from the US",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Collaboration will focus on global markets, with a strong emphasis on driving export orders"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "JSPL (Jindal Steel)",
+    "what": "Joint marketing for multi-storey and heavy steel buildings",
+    "opens": "The high-rise and heavy steel building segment",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Our strategic partnership with JSPL to jointly explore opportunities in the multistory and heavy steel building segments"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel prices at multi-year highs and rising through the monsoon, when they usually fall",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Steel prices themselves are at a record high."
+   },
+   {
+    "condition": "Steel supply disrupted as mills divert material to exports, forcing higher inventory",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So, supplies have also been disrupted, which means higher stocks for us because we have to buy more material to keep in stock because of the distuption."
+   },
+   {
+    "condition": "Larger projects plus a shift to steel in data centres and high-rises are straining industry capacity",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "So both these things happening together is straining everybody's capacity."
+   },
+   {
+    "condition": "Draft 2047 Steel Policy expected to raise steel usage",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "the government has also released the draft of the 2047 Steel Policy, which is also a very big boon to the downstream like us"
+   },
+   {
+    "condition": "Shortage of site labour for erection",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Yes, I think there will be shortage of people going forward."
+   }
+  ],
+  "summary": "Interarch is still mainly an industrial PEB maker, but it is adding three new growth lines. The first is heavy steel structures: a new Andhra plant started in September 2026, with about ₹300–400 crore of HSS work in the ₹2,011 crore order book and guidance of about ₹200 crore of HSS revenue in FY28. The second is non-industrial buildings such as data centres, hospitals, hotels and government offices, already about 10% of quarterly revenue. The third is exports, including a 76:24 Open Web Steel Joist JV with Canada's ER Steel, which targets $20–23 million of sales at full capacity from about mid-2027 at a 20% EBITDA margin. Together, and with the new Gujarat capacity and the ₹175 crore December 2026 QIP to fund expansion, these could make up a quarter or more of sales in about three years. Management says HSS and exports should carry higher net margins because steel is passed through and selling costs are lower, though for now they add expense before revenue. Since T2 (August 2026), management has moved to taking only variable-price orders because of record steel prices, and has said FY27 margins will not rise much above 9%–9.5%. The main unknowns are HSS plant utilisation, whether North American demand materialises, and execution after a quarter of only 2.9% revenue and 1% volume growth.",
+  "nothing_new_because": null
+ }
+}

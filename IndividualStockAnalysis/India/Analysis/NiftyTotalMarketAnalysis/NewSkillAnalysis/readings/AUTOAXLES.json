@@ -1,0 +1,561 @@
+{
+ "symbol": "AUTOAXLES",
+ "stamp": "13ed7062e780289b392445e1b06f96f5",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:46:23",
+ "usage": {
+  "input": 75336,
+  "output": 10137,
+  "seconds": 82
+ },
+ "cost_usd": 0.504084,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2406.0,
+   "sales_prev_ttm_cr": 2042.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 663.0,
+   "sales_growth_latest_quarter": 0.43506493506493515,
+   "opm_pct": 12.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1080
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106863693",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735745",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636692",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525789",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-22",
+    "title": "Updates — 'Updates - Superannuation of Mr. Ranganathan S, Chief Financial Officer'.",
+    "doc_id": "106452488",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — General Updates - Shareholders Communication",
+    "doc_id": "106457071",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — 'ESG Rating - SES ESG Research Private Limited'.",
+    "doc_id": "106487447",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Automotive Axles Limited has submitted to the Exchange, the Unaudited financial results for the Quarter and Nine Months period ended December 31, 2025.",
+    "doc_id": "106520414",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr Raman K as Chief Financial Officer of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520451",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr B Vishwas as Senior Management Personnel of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520452",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr C Jagadish Chaluvachar as Senior Management Personnel of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520453",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Cessation — Cessation of Mr Kushalappa Poovaiah Napanda as Senior Management Personnel of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520454",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Cessation — Cessation of Mr K Prabhu Kuppannan as Senior Management Personnel of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520455",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Appointment of Mr. Raman K as an Chief Financial Officer '.",
+    "doc_id": "106520461",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Update on Reuse of Logo of the Company'.",
+    "doc_id": "106520513",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Amendment(s) — Amendment No.1 to the Memorandum of Understanding executed with Meritor HVS (India) Limited.",
+    "doc_id": "106604063",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Amendment(s) — Amendment No. 1 to the Services Agreement executed with Meritor HVS (India) Limited.",
+    "doc_id": "106604065",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Updates — Investor Education and Protection Fund ('IEPF') Authority's - Saksham Niveshak Second 100 Days Campaign .",
+    "doc_id": "106614936",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Audited Financial Results for the Quarter and Year Ended 31st March 2026.",
+    "doc_id": "106630232",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Updates — 'Communication/Reminder Letters sent to the respective shareholders concerning the proposedtransfer of their shares/ unclaimed dividend to the IEPF Authority.'.",
+    "doc_id": "106643253",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Information to shareholders regarding the 45th Annual General Meeting ( The AGM ) of the Company.",
+    "doc_id": "106673294",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — Communication To The Shareholders - Intimation On Tax Deduction At Source (TDS) On Final Dividend.",
+    "doc_id": "106673329",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — General Updates regarding Letters dispatched to the Shareholders whose e-mail id''s are not registered with the Company / RTA regarding details of the 45th AGM and Weblinks where Annual Report 2025-26 is available.",
+    "doc_id": "106707266",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Automotive Axles Limited has submitted to the Exchange, the Unaudited Financial Results for the period ended Jun 30, 2026.",
+    "doc_id": "106727239",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-09",
+    "title": "General Updates — General Updates regarding Karnataka State Pollution Control Board (KSPCB) w.r.t non-complianceunder the provisions of Water (Prevention and Control of Pollution) Act, 1974",
+    "doc_id": "106733717",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — ESG Rating released voluntarily by Crisil ESG Ratings & Analytics Limited.",
+    "doc_id": "106745142",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "General Updates — Communication to the Shareholders - Payment of Final Dividend and Deduction of Tax at Source (TDS) details.",
+    "doc_id": "106779317",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Unaudited Financial Results For The Quarter And Half Year Ended 30Th September 2026 Along With Limited Review Report.",
+    "doc_id": "106857144",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Appointment — Appointment of Mr Raman K as Chief Financial Officer of the company w.e.f. November 12, 2026 in the regular capacity.",
+    "doc_id": "106857225",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Automotive Axles makes drive axles and brakes, mainly for medium and heavy commercial vehicles (M&HCV), and sells them directly to truck and bus makers in India. Its largest customer is Ashok Leyland. It also exports sub-assemblies and parts to the global plants of its group, Cummins/Meritor (CDBS). Exports have usually been 8%-12% of sales and were 13% in Q1 FY27. Export, defence and off-highway together make up 15%-25% of sales, defence alone 5%-10%, and light and intermediate vehicles less than 5%. Revenue reached ₹662.5 crore in the September 2026 quarter, up 43% on the year, with EBITDA of 13.7%.",
+  "new": [
+   {
+    "name": "MS185 heavy-duty single axle for 4x2 tractor-trailers",
+    "kind": "product",
+    "what": "The MS185 is the largest single axle in the industry. It is built for high-tonnage 4x2 tractor-trailers, which are replacing multi-axle rigid trucks in India. It was first launched with one customer three to four years ago and has now been launched with all major customers. Management says it is ramping up significantly and is now selling in high numbers.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched with one customer 3-4 years ago, and with all major customers by FY26 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "M&HCV industry of about 480,000 vehicles in FY26, expected to exceed 500,000 in FY27"
+    },
+    "numbers_note": "The company does not disclose product-wise revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or share figure is given for the product. Management says only that a good share of recent production came from tipper axles and the MS185. The axle partly cannibalises the company's own rigid multi-axle products.",
+    "earnings_effect": "Management says new products carry marginally better profitability than legacy products because they are value-priced.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So the product that we launched, the 185 a couple of years ago and which we are now ramping up significantly, that is to cater to this heavy-duty tractor trailer market."
+     },
+     {
+      "doc": "T1",
+      "quote": "The best example is the 185, where it is getting into high numbers now, but the product was available with us three, four years ago."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, yes, marginally, it will be better in terms of profitability compared to the legacy products"
+     }
+    ],
+    "watch": "Moving from multi-axle rigid trucks to single-axle tractors reduces the number of axles per vehicle, so growth in this product may come partly at the expense of existing sales."
+   },
+   {
+    "name": "New heavy-duty tandem axle (160 tandem)",
+    "kind": "product",
+    "what": "This is a new tandem axle for heavy-duty trucks. It was in pilot batches with one large customer in August 2026. In November management said it would enter production and ramp up by Q4 FY27. Tandem axles earn somewhat higher realisation per axle than single axles.",
+    "newness": "more_of_the_same",
+    "stage": "first_orders",
+    "since": "Pilot batch in August 2026 (T2). Ramp-up expected by Q4 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "ramp-up by Q4 of this year",
+     "market": null
+    },
+    "numbers_note": "No revenue figure is given. Management put the realisation premium of tandem over single axles at about 10%-25%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume or revenue figure for this axle, so it cannot be sized.",
+    "earnings_effect": "Tandem axles carry higher realisation per axle. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are launching a new tandem axles, which is already in pilot batch, and it's getting into production mode as we speak. This is a 160 tandem, so we are launching this with one of the large customers."
+     },
+     {
+      "doc": "T1",
+      "quote": "The second product which we launched for the heavy-duty segment, the tandem axle, which will get into production, and we will get into a ramp-up by Q4 of this year."
+     },
+     {
+      "doc": "T3",
+      "quote": "It is probably around 10% to 25% as a broad range, not more than that."
+     }
+    ],
+    "watch": "Production start has already moved from 'as we speak' in August to a Q4 ramp-up, and the product may replace some existing tandem volume."
+   },
+   {
+    "name": "Bus axles (coach axle launched; city/low-floor bus axle pending)",
+    "kind": "product",
+    "what": "Bus axles are the company's main product gap. A coach axle for 13.5 m and 15 m buses was launched around mid-2026 and is in production. A separate bus axle is 90%-95% validated, but its launch has been slowed. First the company re-checked it against a low-floor mandate for city buses. It is also being redesigned for coming pass-by noise rules. Now lab capacity is being used to validate alternate suppliers instead. Management says the launch will come 'when the time is right'.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Coach axle launched about two quarters before November 2026 (T1). The city-bus axle has been under development since at least FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Expected penetration of 3%-5% of the largest OEM's portfolio (T4)"
+    },
+    "numbers_note": "The 3%-5% figure is the gap in the largest customer's portfolio, not a share of the company's own sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management sized the opportunity only as 3%-5% penetration with its largest OEM. It gave no revenue figure, so the effect on total sales of about ₹2,406 crore cannot be computed.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "One was the coach axle, which we have already launched for the 13.5 and 15 m two quarters ago. That is in production."
+     },
+     {
+      "doc": "T1",
+      "quote": "When the time is right, we will launch the bus axle, which is almost ready. I would say 90%, 95% all the validation is done."
+     },
+     {
+      "doc": "T4",
+      "quote": "The expected penetration with our largest OEM may be 3% to 5% because that is the only gap we see."
+     }
+    ],
+    "watch": "The city-bus axle has been delayed repeatedly by regulation reviews and redesign, and it has no launch date."
+   },
+   {
+    "name": "394 brake",
+    "kind": "product",
+    "what": "The 394 is a new foundation brake that entered production at the end of December 2025. Management calls it the next trend in brakes. It will mostly replace existing brake volume, but management also sees an additional 5%-10% opportunity on new vehicles where the company is not present today.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Production from end-December 2025 (T4).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 5%-10% figure is an additional opportunity, not a share of company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given, and the brake mostly replaces existing brake sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "One is the brake, 394 brake, which we went into production end of December and this year."
+     },
+     {
+      "doc": "T4",
+      "quote": "And then there is an additional, I would say, 5% to 10% opportunity where it can be applicated to the new vehicles where we are not present today."
+     }
+    ],
+    "watch": "Most of the volume is a replacement of the existing brake, so the net addition to sales may be small."
+   },
+   {
+    "name": "Phase 1/1A capacity expansion (₹120 crore)",
+    "kind": "capacity",
+    "what": "The company has spent about ₹120 crore to raise axle capacity by 20%-30%, partly through automated lines. Capacity utilisation had reached about 90% in Q4 FY26. The new capacity is being realised now and is to be complete by the next quarter. About ₹26 crore of capital work-in-progress remains. A Phase 2 plan, linked to exports and the ₹5,000 crore 2030 ambition, still awaits board approval.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Started about 12 months before May 2026. Completion was guided for Q3 FY27, then end-December 2026, and now 'by next quarter' (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 120,
+     "target": "enhance it by at least 20%-30%",
+     "market": null
+    },
+    "numbers_note": "Capex is the stated committed programme. The roughly ₹2,700 crore sales capacity of the old facility was a figure raised by an analyst and was not confirmed by management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A 20%-30% rise in capacity allows comparable volume growth on the existing business, but it is not a separate revenue line.",
+    "earnings_effect": "Management credits higher volumes and absorption of fixed costs for the margin expansion. EBITDA reached 13.7% in H1 FY27 against 12% a year earlier.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We started investing in our capacity to enhance it by at least 20%-30%, which we are getting realized now. Not completely, but we will be completing it by next quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "so this represents the final phase of the last previous INR120 crores that we had committed, which is more towards the final stages of implementation."
+     }
+    ],
+    "watch": "Steel scarcity and supplier capacity constraints could limit output even after the in-house capacity is complete."
+   },
+   {
+    "name": "Exports as a source for Cummins/Meritor global supply chain",
+    "kind": "geography",
+    "what": "The company exports sub-assemblies and child parts to CDBS global plants. Management names exports as a key lever toward a ₹4,000-5,000 crore top line by about 2030. Right now, however, capacity is stretched to meet domestic demand, and exports are being held at last year's levels.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "An existing business. The expansion ambition was stated in the FY25 Q4 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 13,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR4,000 crores to INR5,000 crores with export being a large -- better than the current contribution",
+     "market": null
+    },
+    "numbers_note": "The 13% share is for Q1 FY27. The normal range is 8%-12%. The ₹4,000-5,000 crore target is for the whole company, not for exports alone.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Exports are already 8%-13% of sales, and management wants a larger share within a ₹4,000-5,000 crore top line. That target is roughly double the current ₹2,406 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "the top line should grow in the order of rough order of INR4,000 crores to INR5,000 crores with export being a large -- better than the current contribution what we have today."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the export front, right now, the capacities have been stretched to even meet the domestic market."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we were at about 13% for the quarter, on the overall pie."
+     }
+    ],
+    "watch": "Export growth depends on recovery in the US Class 8 market and in Europe, and on Phase 2 capacity that has not been approved."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-29",
+    "kind": "mou",
+    "with": "Meritor HVS (India) Limited",
+    "what": "Amendment No. 1 to the Memorandum of Understanding with the group company that provides technology.",
+    "opens": "It continues the arrangement under which Meritor licenses new products, adapts and tests them for India, and supports customer application. Under this model the company supplies OEMs directly and pays a technical fee of 4%-4.5% of revenue.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "Amendment No.1 to the Memorandum of Understanding executed with Meritor HVS (India) Limited."
+   },
+   {
+    "date": "2026-04-29",
+    "kind": "licence",
+    "with": "Meritor HVS (India) Limited",
+    "what": "Amendment No. 1 to the Services Agreement covering technical services and product licensing.",
+    "opens": "Access to Meritor's global product portfolio, including next-generation and 'smart' axles, for localisation in India.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "Amendment No. 1 to the Services Agreement executed with Meritor HVS (India) Limited."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "A truck replacement cycle for vehicles bought during the 2018-2020 BS6 pre-buy, helped by the GST cut. Management now expects a record M&HCV market of more than 500,000 in FY27.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There is a large volume of vehicles which were sold between 2018 and 2020, which are now six to nine years old."
+   },
+   {
+    "condition": "A shift to higher-horsepower, higher-tonnage 4x2 tractor-trailers, where the company's MS185 axle is positioned.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "There is a very clear trend for the last couple of years where we see the proportion of tractor trailer, specifically 4x2, that is on the increase."
+   },
+   {
+    "condition": "Scarce steel and capacity constraints at suppliers are limiting how much the company can deliver.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But having said that, there is also, you must have heard in the market, the scarcity of availability of steel, and then also the capacity constraints at the supply chain."
+   },
+   {
+    "condition": "Conversion costs are rising because of fuel prices and imported inputs. Commodity costs are passed through to customers, but some conversion costs have been absorbed.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "though there are a lot of headwinds that are happening in the market with respect to the conversion cost increases on account of fuel as well as some of the raw materials that are coming from the other global markets."
+   },
+   {
+    "condition": "Coming pass-by noise rules, after the low-floor city bus mandate, are forcing a redesign of the bus axle and delaying its launch.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "we are again going back to the drawing board and ensuring the product spec what we have is also going to cover those noise levels that the industry will meet."
+   }
+  ],
+  "summary": "Nothing at Automotive Axles is a new business. What is new is a set of heavy-duty products from the Meritor portfolio, plus a ₹120 crore capacity expansion that arrives into a record truck market. The MS185 tractor-trailer axle is the one product visibly scaling: it is now launched with all major customers and selling in high numbers. A new tandem axle should ramp up by Q4 FY27. A coach bus axle is in production, while the city-bus axle remains delayed. None of these products has a disclosed revenue figure, so their potential share of sales cannot be sized from the documents. The capacity adds 20%-30% and is to be complete by the next quarter. Management's ambition of ₹4,000-5,000 crore in sales by about 2030 is roughly double current sales of ₹2,406 crore and leans on exports, but the Phase 2 capacity it needs is not yet approved. On earnings, management credits mix and operating leverage for H1 EBITDA of 13.7% against 12% a year earlier, and says new products are marginally more profitable. The demand outlook changed sharply between calls. In August, management expected the market to fall 5%-10%. In November, it expected more than 500,000 vehicles, though it flagged uncertainty beyond April 2027. Still unproven are delivery under steel and supplier constraints, the bus axle launch, and whether the current demand peak lasts.",
+  "nothing_new_because": null
+ }
+}

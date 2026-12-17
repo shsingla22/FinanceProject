@@ -1,0 +1,1046 @@
+{
+ "symbol": "IKS",
+ "stamp": "9f1ae7e22dcb0f5b4ae6dae1289fe21e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:24",
+ "usage": {
+  "input": 206651,
+  "output": 17576,
+  "seconds": 136
+ },
+ "cost_usd": 1.178124,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4159.0,
+   "sales_prev_ttm_cr": 2902.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1592.0,
+   "sales_growth_latest_quarter": 1.0384122919334189,
+   "opm_pct": 28.0,
+   "industry": "IT Enabled Services",
+   "broad_industry": "IT - Services",
+   "market_value_rank": 280
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856622",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738071",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632223",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-04-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106604425",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106530454",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848966",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-05",
+    "title": "Investor presentation",
+    "doc_id": "106727597",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled IKS Health Expands Presence with the Launch of Its New Office in Coimbatore\".",
+    "doc_id": "106453844",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — Machine Readable Format of the unaudited standalone and consolidated financial results of the Company for the quarter and half year ended September 30, 2025.'",
+    "doc_id": "106464047",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Inventurus Knowledge Solutions Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106520425",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \"IKS Health Delivers Strong Q3 FY26 Performance: INR 8,150 Mn Revenue, 24% Growth; PAT Surges 41%\".",
+    "doc_id": "106520471",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Action(s) initiated or orders passed — disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015 Order received from Office of the Development Commissioner, SEEPZ, Mumbai.",
+    "doc_id": "106556172",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Acquisition — further investment in Inventurus Knowledge Solutions, Inc., a wholly owned subsidiary.",
+    "doc_id": "106557217",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Press Release — a press release dated March 18, 2026, titled \"Press Release - IKS Health Again Wins Three Top Honors in Black Book s 2026 AI-Driven RCM, Medical Coding, and Clinical Documentation & AI Services Categories\".",
+    "doc_id": "106560569",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Press Release — a press release dated March 24, 2026, titled \"IKS Health and Certilytics Expand Strategic Collaboration to Bridge the Payer-Provider Gap with Agentic AI and Human-in-the-Loop Oversight.\"",
+    "doc_id": "106566152",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Acquisition — Update with respect to investment in Inventurus Knowledge Solutions, Inc., a wholly owned subsidiary.",
+    "doc_id": "106572419",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Press Release — a press release dated March 31, 2026, titled \"IKS Health Announces Acquihire of ThinkDTM, an AI-led Company-IKS Health expands patient access team with addition of AI and product design experts\".",
+    "doc_id": "106576387",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Acquisition — update with respect to investment in Inventurus Knowledge Solutions, Inc., a wholly owned subsidiary.",
+    "doc_id": "106578008",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-07",
+    "title": "Press Release — a press release dated April 07, 2026, titled \"IKS Health Announces Launch of Audit-Ready AutonomousCoding Capabilities - Combining advanced automation with expert human coders, IKS Health coding offering is audit ready and achieves up to 95% accuracy.\"",
+    "doc_id": "106582592",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "News Verification — The Exchange has sought clarification from Inventurus Knowledge Solutions Limited with respect to recent news item captioned Jhunjhunwalas-backed IKS healthcare looks to acquire TruBridge for $600 million. The response from the Company is awaited.",
+    "doc_id": "106588586",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "News Verification — The Exchange has sought clarification from Inventurus Knowledge Solutions Limited with respect to recent news item captioned Jhunjhunwalas-backed IKS healthcare looks to acquire TruBridge for $600 million. The response from the Company is attached.",
+    "doc_id": "106589065",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"IKS Health Debuts First-of-Its-Kind Agentic AI Platform That Automates and Personalizes Patient Engagement at the 2026 American Medical Group Association Annual Conference.\"",
+    "doc_id": "106590867",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Acquisition — Acquisition of TruBridge Inc.",
+    "doc_id": "106598474",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"Press Release IKS Health Announces Agreement to Acquire TruBridge to Strengthen Access to Rural and Community-Based Healthcare.\".",
+    "doc_id": "106598478",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"IKS Health Announces Agreement to Acquire TruBridge to Strengthen Access to Rural and Community-Based Healthcare\".",
+    "doc_id": "106598672",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"Holyoke Medical Center and IKS Health Announce Strategic Partnership to Reduce Administrative Burden and Support Sustainable Growth\".",
+    "doc_id": "106610143",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Inventurus Knowledge Solutions Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621210",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Financial Results (Standalone and Consolidated) for the quarter and year ended March 31, 2026.\".",
+    "doc_id": "106621226",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106621256",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — Change in Senior Management Personnel.",
+    "doc_id": "106621259",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Change in Management — Re-appointment of Internal Auditor.",
+    "doc_id": "106621264",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"IKS Health Announces Acquisition of ARAI Solutions, an AI Management and Technology Company.\".",
+    "doc_id": "106621274",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Acquisition — update under Regulation 30(7) of the SEBI LODR Regulations with respect to Acquisition of Arai Solutions Private Limited.",
+    "doc_id": "106623585",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Acquisition — additional investment in IKS WWMG MSO LLC, an associate company of Inventurus Knowledge Solutions Inc ( IKS Inc ), a wholly owned subsidiary of the Company.",
+    "doc_id": "106680148",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Investors Frequently Asked Questions (FAQs) WWMG",
+    "doc_id": "106680504",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"IKS Health Delivers $12 Million in Annual Cash Impact for Coding Foundation at Axia Women s Health.\".",
+    "doc_id": "106681775",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106684954",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106686472",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106688143",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Acquisition — completion of Acquisition of TruBridge.",
+    "doc_id": "106692582",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Press Release — a press release dated July 09, 2026, titled \"IKS Health Completes Acquisition of TruBridge\".",
+    "doc_id": "106692591",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Acquisition — update on Acquisition.",
+    "doc_id": "106694263",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Acquisition — update on additional investment in IKS WWMG MSO LLC.",
+    "doc_id": "106697529",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — incorporation of step-down wholly owned subsidiary.",
+    "doc_id": "106715905",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Acquisition — update on acquisition.",
+    "doc_id": "106722963",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Inventurus Knowledge Solutions Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106727543",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release Financial Results (Standalone and Consolidated) for the quarter ended June 30, 2026 - IKS Health Delivers Strong Q1 FY27 Results with 21% Year-over-Year Revenue Growth and 28% Year-over-Year PAT Increase.\".",
+    "doc_id": "106727588",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106727693",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Agreements — disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Details of the Stock Purchase Agreement for sale of Series A-1 Preferred Shares held by Inventurus Knowledge Solutions, Inc. in Abridge AI Inc.",
+    "doc_id": "106727848",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — letter sent to Members pursuant to Regulation 36(1)(b) of SEBI LODR Regulations.",
+    "doc_id": "106760583",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Resignation — Resignation of Chief Human Resources Officer (Senior Management Personnel) of the company w.e.f. close of business hours on September 04, 2026.",
+    "doc_id": "106769524",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106769542",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Inventurus Knowledge Solutions Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848919",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"IKS Health s Q2 FY27 Earnings Reflect Strong Momentum with 104 % Revenue and 62.5% EBITDA YoY Growth.\"",
+    "doc_id": "106848955",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Acquisition — Acquisition of Turbo Health Holdings, LLC.",
+    "doc_id": "106854240",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Amalgamation/Merger — Merger of Turbo Health Holdings, LLC (step-down wholly owned subsidiary) with Inventurus Knowledge Solutions, Inc. (wholly owned subsidiary).",
+    "doc_id": "106866828",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Amalgamation/Merger — update on Merger of Turbo Health Holdings, LLC with Inventurus Knowledge Solutions, Inc.",
+    "doc_id": "106867354",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IKS Health (Inventurus Knowledge Solutions) runs a 'care enablement platform' for US healthcare providers. It takes over administrative 'chore' tasks such as revenue cycle management (billing, denials, collections), medical coding, clinical documentation, patient access and value-based care work. It uses a mix of technology, AI and an India-centred workforce, and is mostly paid as a percentage of the client's revenue. Its traditional customers are large physician groups and health systems. Since July 2026 it also owns TruBridge, which sells an electronic health record (EHR) system and revenue cycle services to small rural and community hospitals. In the September 2026 quarter, sales were about US$169 million. About US$101 million (roughly 60%) came from legacy IKS and about US$68 million (roughly 40%) came from TruBridge, for 82 days of ownership. Management describes the TruBridge book as about one-third EHR ('system of record') and two-thirds services ('system of action', mainly revenue cycle).",
+  "new": [
+   {
+    "name": "TruBridge acquisition – rural and community hospital EHR and revenue cycle business",
+    "kind": "acquisition",
+    "what": "IKS agreed in April 2026 to buy TruBridge and completed the purchase on 9 July 2026 for US$557 million. The deal was funded with debt. TruBridge sells an EHR system and revenue cycle services to small rural and community hospitals, a market IKS was not in before; management says it has 600+ hospitals on its EHR. The acquisition roughly doubled quarterly revenue, from ₹894 crore to ₹1,592 crore, and moved IKS into the hospital (acute) setting and into owning an EHR.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Agreement signed 23 April 2026; acquisition completed 9 July 2026; consolidated for 82 days in Q2 FY27 (quarter to September 2026).",
+    "numbers": {
+     "revenue_cr": 641,
+     "revenue_period": "Q2 FY27 (82 days to 30 Sep 2026)",
+     "share_of_sales_pct": 40,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Flattish till the end of this fiscal (FY27). Moderate growth from FY28. By late FY28 or early FY29, an ambition of 10%-12% growth in the system-of-action part of the book. The EHR part is to be kept relatively flat. Management says this is 'not a guidance'.",
+     "market": "2,200 rural hospitals in America that drive $164 billion of revenue; about $32 billion of revenue runs through TruBridge's ~700 hospitals; a $660 million immediately addressable RCM TAM in its installed base (T4)."
+    },
+    "numbers_note": "US$68 million was converted at about ₹94 per US$, the rate implied by T1 (₹1,592 crore = US$169 million), giving about ₹641 crore. Management puts the full-quarter run rate at about US$75 million and the annual run rate at about US$300 million (about ₹2,800 crore at the same implied rate). This is lower than the US$347 million pre-deal revenue, because of revenue-recognition changes, exiting about US$8 million a quarter of unprofitable services, and customer discounts. The purchase price of US$557 million is about ₹4,735 crore at the default ₹85 per US$.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "TruBridge was already about 40% of Q2 FY27 revenue (US$68 million of US$169 million) with only 82 days included. Its stated ~US$300 million annual run rate is about 44% of the combined ~US$688 million run rate. Management expects it to stay flat this year, so it should remain well over 25% of sales three years out.",
+    "earnings_effect": "TruBridge brings about US$68 million of annual pre-synergy EBITDA, a lower margin than legacy IKS at about 34.5%. Consolidated EBITDA margin therefore fell to 27.7% in Q2 FY27 from about 33-35%. The deal is stated to be PAT and EPS accretive from Q2 FY27, though it added about US$10 million of quarterly interest cost and higher amortisation. Net debt is ₹5,280 crore (under 3x EBITDA). Management aims to return to early-to-mid-30s margins through operating-model and SG&A synergies, which are mostly still ahead and start from the second half of Q3 FY27. The FY30 'True North' target is ₹3,000 crore EBITDA with near-zero net debt.",
+    "evidence": [
+     {
+      "doc": "F033",
+      "quote": "IKS Inc. has completed the acquisition of 100% of the shareholding in TruBridge Inc., for a total consideration of USD 557 Million"
+     },
+     {
+      "doc": "T1",
+      "quote": "Then on the legacy TruBridge business, we came in right around $68 million."
+     },
+     {
+      "doc": "T1",
+      "quote": "If I were you, I would not be modeling any significant growth in the TruBridge business this fiscal year."
+     }
+    ],
+    "watch": "TruBridge was described as a 'steady to declining revenue asset' with ongoing customer churn. Revenue was already reset from US$347 million to about US$300 million. Synergies and the turnaround to growth are not yet proven, and the business carries about US$550 million of net debt."
+   },
+   {
+    "name": "Cross-selling the IKS 'system of action' into TruBridge's hospital base",
+    "kind": "customer_class",
+    "what": "IKS plans to sell its revenue cycle, coding, clinical documentation and other services to TruBridge EHR hospitals that do not yet buy them; management says not more than about 200 of 600+ hospitals take the revenue cycle offering. Three features have been prioritised for integration into the TruBridge EHR: denial prediction, coding, and clinical documentation/virtual assistant. Two TruBridge customers have begun assessments for the full IKS platform.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "After the July 2026 close; the first three features are targeted to be live by Q1 FY2028.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Ambition of 10%-12% growth in the ~US$200 million TruBridge system-of-action book starting towards the end of FY2028, stated as 'not a guidance'.",
+     "market": "About US$450 million of revenue cycle white space in TruBridge's captive installed base (US$660 million TAM less ~US$220 million current revenue cycle revenue). Close to US$600 million including other features, and about US$1.5 billion for the full platform (T4)."
+    },
+    "numbers_note": "The market figures are in US$ as stated in the April 2026 deal call (T4); not converted.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The only stated ambition is 10%-12% annual growth on the ~US$200 million system-of-action book from late FY28. That adds roughly US$20-24 million a year, about 3% of the ~US$688 million combined run rate. The US$450 million white space would be far larger only if it were won.",
+    "earnings_effect": "Not stated specifically. Management says IKS's productivity gains largely accrue to margin under outcome-based pricing.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Remember, there are 600+ hospitals on the EHR, and probably not more than 200 of them have the financial health offering in there."
+     },
+     {
+      "doc": "T1",
+      "quote": "we have now launched already two extensive customer assessments of legacy TruBridge customers where they have indicated interest to take our full platform system of action."
+     },
+     {
+      "doc": "T4",
+      "quote": "TruBridge's RCM revenue is around $220 million, so it creates about $450 million of white space in their captive install base."
+     }
+    ],
+    "watch": "No cross-sell revenue has been reported yet. Integration into a legacy COBOL-based EHR is not due before Q1 FY2028, and the earlier AQuity cross-sell took longer than planned."
+   },
+   {
+    "name": "'System of intelligence' layer, proprietary small language models and Project Endeavor (AI-native operating system)",
+    "kind": "technology",
+    "what": "IKS is building a contextual AI layer (knowledge graphs, ontologies) trained largely on TruBridge patient records. Management now says it has access to 3.5x-4x the 5 million records it expected. The layer will power its workflows and proprietary small language models (SLMs) to reduce reliance on costly third-party large models. For rural hospitals it plans 'Project Endeavor', an AI-native platform that merges the EHR and the service layer, expected from FY2029.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced with the TruBridge deal in April 2026 and the ARAI acquisition in May 2026; work under way as of November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Three features live in the TruBridge EHR by Q1 FY2028. The full ambulatory system of intelligence is 'a good one-year journey'. Project Endeavor is likely FY2029 onwards, when 'hopefully we can drive some moderate growth' in the EHR business.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or spending figure is given for this technology on its own. It is meant to support growth and margins across the existing businesses.",
+    "earnings_effect": "Not stated in figures. Management expects SLMs to lower compute and token costs over time, but says R&D costs are likely to keep rising.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our objective is that these three features will be live in the legacy TruBridge EHR, the old COBOL-based legacy TruBridge EHR, through this smelting process in the TruBridge customer base sometime by Q1 of FY 2028."
+     },
+     {
+      "doc": "T2",
+      "quote": "as that structured database comes together, we will start training our own SLMs."
+     }
+    ],
+    "watch": "This is a multi-year technology build that includes migrating a legacy EHR off COBOL. Its timing, cost and commercial payoff are unproven."
+   },
+   {
+    "name": "TruBridge Encoder (TruCode) coding tool sold into IKS's large health system and physician group base",
+    "kind": "product",
+    "what": "TruBridge owns an automated coding-assistance software tool, called Encoder or TruCode, which IKS itself already used as a customer. IKS plans to invest behind it and sell it to its large physician groups and health systems, a market TruBridge did not reach before.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquired with TruBridge in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "About US$650 million TAM (T4)."
+    },
+    "numbers_note": "The TAM is in US$ as stated in T4.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No current revenue or target is given for Encoder; only a US$650 million TAM is stated.",
+    "earnings_effect": "Not stated; management describes it as a pure SaaS (software) model.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "TruBridge also has a fantastic product called Encoder, which is an automated coding tool."
+     },
+     {
+      "doc": "T4",
+      "quote": "the potential market in which one can sell the TruCode tool actually itself is about $650 million TAM"
+     }
+    ],
+    "watch": "It competes with 3M and Optum, which management calls the dominant players, and its current size is not disclosed."
+   },
+   {
+    "name": "Using TruBridge's clearinghouse in IKS deals",
+    "kind": "product",
+    "what": "IKS is evaluating TruBridge's claims clearinghouse (TruBridge RCM) for its new IKS client deals instead of third-party clearinghouses. Two or three proposals already include it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "After the July 2026 close.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management calls the revenue 'very incremental numbers' and says it is hard to model as a significant growth vector.",
+    "earnings_effect": "Management expects efficiency gains that help margins.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "there are at least two or three proposals out where the TruBridge clearing house is included as a part of our proposal."
+     },
+     {
+      "doc": "T1",
+      "quote": "But again, these are very incremental numbers"
+     }
+    ],
+    "watch": "Many existing IKS clients are committed to other clearinghouses, so take-up depends on new deals."
+   },
+   {
+    "name": "MyCareHub agentic AI patient-engagement platform (from the ThinkDTM acquihire)",
+    "kind": "product",
+    "what": "MyCareHub is a multi-agent AI platform for scheduling, onboarding, eligibility checks and patient payments. It was built with the team from the ThinkDTM acquihire and uses a newly patented patient-behaviour model. It is listed on Epic's marketplace, and Evolve Orthopedic Partners is deploying it.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in the quarter to March 2026; ThinkDTM acquihire announced 31 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is disclosed for this product.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "super excited to launch MyCare Hub over this last quarter, which is really a multi-agent orchestration technology across several patient engagement features"
+     },
+     {
+      "doc": "P1",
+      "quote": "implementation is already underway as Evolve deploys MyCareHub, IKS Health's intelligent patient access platform, at OrthoNY to transform front-end operations across the specialty practice."
+     }
+    ],
+    "watch": "Patient engagement is a crowded point-solution market, and no revenue has been disclosed."
+   },
+   {
+    "name": "Scribble Select multi-variant ambient AI scribe",
+    "kind": "product",
+    "what": "Scribble Select is a new version of IKS's ambient clinical documentation product. It lets each doctor choose between fully autonomous scribing and scribing with a clinician reviewing the note. Management says early implementations show higher doctor usage.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Launched in the quarter to March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given for this product.",
+    "earnings_effect": "Management says pricing for ambient AI scribing has already deflated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we've actually now launched a new multi-variant product of our ambient scribing solution called Scribble Select"
+     },
+     {
+      "doc": "T3",
+      "quote": "For example, like I was mentioning our Ambient AI scribing product, we have seen deflation in pricing."
+     }
+    ],
+    "watch": "This is a competitive field (Abridge, DAX, Ambience) where prices are falling."
+   },
+   {
+    "name": "Outcome-based 'net economic value add' (NEVA) platform deals",
+    "kind": "business_line",
+    "what": "In some full-platform deals, IKS pays clients an upfront guarantee of the economic value it expects to create, then recovers it from the savings and gains it delivers. At Palomar Health, US$3 million had been generated after four months live, against a US$16.5 million advance on a 15-year contract. Another upfront guarantee of ₹143 crore was paid to a customer in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First deal with Palomar Health; four or five deals done in this structure by February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The upfront guarantee of Rs 1,430 mn equals ₹143 crore. The Palomar figures are US$16.5 million advanced and US$3 million earned, as stated in T5.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue target is given; only the Palomar example figures are stated.",
+    "earnings_effect": "It requires large upfront cash outlays, booked as assets and recovered over time. Management says this second pool of economics could be 'quite lucrative'.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "in the 4 months of full go-live, we've already been able to generate $3 million of net economic value add."
+     },
+     {
+      "doc": "P2",
+      "quote": "OCF and FCF are adjusted for upfront guarantee payment of economic value add made to a customer, for Rs 1,430 mn in Q1 FY 27."
+     }
+    ],
+    "watch": "Upfront guarantees put IKS's cash at risk if the promised value is not delivered over long contracts."
+   },
+   {
+    "name": "Majority stake in the WWMG medical group management services organisation (MSO)",
+    "kind": "business_line",
+    "what": "IKS raised its holding in IKS WWMG MSO LLC, which manages a physician group, from 48.02% to 51.88%. The board approved up to US$15 million of investment that would take it to 63.49%. The MSO is now consolidated, and its losses partly show as minority interest.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval 29 June 2026; first tranche completed July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 24,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The first tranche of US$2.84 million converts to about ₹24 crore at the default ₹85 per US$. The approved total of up to US$15 million is about ₹128 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue for the MSO is disclosed.",
+    "earnings_effect": "Loss-making. About ₹4 crore of losses was attributed to minority shareholders in Q2 FY27, and management says losses are shrinking.",
+    "evidence": [
+     {
+      "doc": "F036",
+      "quote": "Upon completion of this first tranche of investment, IKS Inc’s holding in WWMG MSO has increased from 48.02% to 51.88% of the outstanding equity interests."
+     },
+     {
+      "doc": "T1",
+      "quote": "The MSO is loss-making."
+     }
+    ],
+    "watch": "This takes IKS closer to owning provider operations, with losses until physician productivity improves."
+   },
+   {
+    "name": "Clinical data migration services for health systems",
+    "kind": "product",
+    "what": "IKS won several data migration engagements, under a service called Migrate, that move legacy patient records into clients' Epic EHR environments after hospital acquisitions. Clients include a California health system, UMass Memorial and Augusta Health.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Wins announced in Q1 and Q2 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No values are disclosed for these engagements.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Strategic partnership with premier integrated health system in California for a comprehensive clinical data migration for an acquired hospital, seamlessly unifying legacy records into their enterprise EHR."
+     },
+     {
+      "doc": "P1",
+      "quote": "Strategic data migration partnership with Central MA’s largest not-for-profit system and partner of UMass Chan Medical School."
+     }
+    ],
+    "watch": "Migration work may be project-based rather than recurring revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "Data migration partnership consolidating legacy records into the client's Epic environment",
+    "customer": "UMass Memorial",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Strategic data migration partnership with Central MA’s largest not-for-profit system and partner of UMass Chan Medical School."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "End-to-end revenue cycle management and scheduling partnership",
+    "customer": "White-Wilson Medical Center",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Comprehensive RCM optimization partnership with White-Wilson Medical Center in Northwest Florida, a large multi-specialty group providing primary, specialty, imaging, and lab care."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "End-to-end revenue cycle management, plus MyCareHub deployment",
+    "customer": "Evolve Orthopedic Partners",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Evolve Orthopedic Partners, a physician-led, New York-based orthopedic and ambulatory surgery center MSO, leverages IKS Health's end-to-end RCM services."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Cross-sell into an AQuity customer covering data migration and document processing",
+    "customer": "Augusta Health",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "one of which was a major cross-sell into Augusta Health, which is part of the broader Mayo Clinic network."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "New TruBridge EHR customer",
+    "customer": "MISH Hospital",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "TruBridge has partnered with MISH Hospital, a specialty surgical hospital in Lenexa, Kansas, serving patients in the Kansas City region."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Significant expansion across revenue cycle and coding",
+    "customer": "Advocate Health",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "One of country’s top health systems Advocate Health, an existing client, is significantly expanding its partnership across RCM including coding in volume and value efforts across its entire network in the acute and ambulatory space."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Clinical data migration for an acquired hospital",
+    "customer": "Unnamed premier California health system",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Strategic partnership with premier integrated health system in California for a comprehensive clinical data migration for an acquired hospital, seamlessly unifying legacy records into their enterprise EHR."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "End-to-end revenue cycle modernisation",
+    "customer": "Unnamed national musculoskeletal leader",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Reuniting with one of the leaders in musculoskeletal space. The collaboration focuses on modernizing end-to-end RCM functions."
+   },
+   {
+    "date": "2026-08-05",
+    "what": "Extension of revenue cycle services to an acquired specialty group",
+    "customer": "StrideCare",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Existing customer StrideCare is a large Texas multi-specialty physician group that acquired a vein, vascular, and podiatry specialty group and extended RCM services"
+   },
+   {
+    "date": "2026-05-05",
+    "what": "Full-platform cross-sell to a mid-sized health system",
+    "customer": "Holyoke Medical Center",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "where we were able to cross-sell the entire IKS platform, Holyoke Medical Center."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-09",
+    "kind": "acquisition",
+    "with": "TruBridge Inc.",
+    "what": "Acquisition of 100% of the company for US$557 million (about ₹4,735 crore at the default ₹85 per US$), funded with term loans.",
+    "opens": "Rural and community hospital EHR ownership, hospital revenue cycle, the Encoder coding tool, a clearinghouse, and a large patient-data set for AI training.",
+    "value_cr": 4735,
+    "doc": "F033",
+    "quote": "IKS Inc. has completed the acquisition of 100% of the shareholding in TruBridge Inc., for a total consideration of USD 557 Million"
+   },
+   {
+    "date": "2026-05-14",
+    "kind": "acquisition",
+    "with": "Arai Solutions Private Limited (ARAI)",
+    "what": "Acquisition of an AI firm with knowledge graphs for clinical reasoning, for ₹11 crore.",
+    "opens": "Explainable 'glass box' AI capability and a talent base for building proprietary small language models.",
+    "value_cr": 11,
+    "doc": "F026",
+    "quote": "the Company has acquired 10,000 equity shares of INR 10/- each of Arai Solutions Private Limited for a consideration of amounting to INR 11,00,00,000 /-."
+   },
+   {
+    "date": "2026-03-31",
+    "kind": "acquisition",
+    "with": "ThinkDTM",
+    "what": "Acquihire of an AI-led digital services and product design team.",
+    "opens": "The MyCareHub agentic patient-engagement platform.",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "IKS Health Announces Acquihire of ThinkDTM, an AI-led Company - IKS Health expands patient access team with addition of AI and product design experts."
+   },
+   {
+    "date": "2026-03-24",
+    "kind": "partnership",
+    "with": "Certilytics",
+    "what": "Expanded collaboration with a payer-side AI company.",
+    "opens": "Payer-provider system collaboration aimed at reducing documentation- and coding-related claim denials.",
+    "value_cr": null,
+    "doc": "F008",
+    "quote": "IKS Health and Certilytics Expand Strategic Collaboration to Bridge the Payer-Provider Gap with Agentic AI and Human-in-the-Loop Oversight."
+   },
+   {
+    "date": "2026-11-10",
+    "kind": "acquisition",
+    "with": "Turbo Health Holdings, LLC",
+    "what": "Acquisition of 100% for US$500,000 (about ₹4 crore at the default ₹85 per US$), later merged into IKS Inc.",
+    "opens": "Not stated in the documents.",
+    "value_cr": 4,
+    "doc": "F048",
+    "quote": "approved acquisition of 100% of the shareholding in Turbo Health Holdings, LLC, a company incorporated in the United States of America (the “Target”) for a total consideration of USD 500,000/-."
+   },
+   {
+    "date": "2026-07-14",
+    "kind": "acquisition",
+    "with": "IKS WWMG MSO LLC",
+    "what": "Investment of US$2.84 million (about ₹24 crore at the default ₹85 per US$) as the first tranche of up to US$15 million, taking the stake to a majority.",
+    "opens": "Control of a loss-making medical group management services organisation using the IKS platform.",
+    "value_cr": 24,
+    "doc": "F036",
+    "quote": "Upon completion of this first tranche of investment, IKS Inc’s holding in WWMG MSO has increased from 48.02% to 51.88% of the outstanding equity interests."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The outsourced market for provider administrative tasks is about US$35 billion and growing about 12% a year, within a US$260 billion total market.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T5",
+    "quote": "that outsourced market now is about $35 billion and is growing at about 12% a year."
+   },
+   {
+    "condition": "As AI makes tasks more autonomous, management expects incremental price compression across its services.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "as we make our model more and more AI-led and agentic, we are going to see that there will be, in general, incremental price compression."
+   },
+   {
+    "condition": "Competition is rising as point-solution vendors, including Abridge, try to become platforms, and private equity capital enters the space.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "the competitive intensity in this space is increasing, should increase and will increase."
+   },
+   {
+    "condition": "Pressure on US reimbursement, such as flat Medicare Advantage rates, pushes providers to outsource risk capture and cost reduction.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "I fundamentally look at it as a macro tailwind for the value-based care business."
+   },
+   {
+    "condition": "Rural community hospitals spend a much larger share of revenue on revenue cycle work than large systems, which strengthens the case for outsourcing.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "They end up spending somewhere in the zip code of 7% to 10% on RCM."
+   }
+  ],
+  "summary": "The big new thing is the US$557 million TruBridge acquisition, completed in July 2026. It took IKS into owning an EHR and serving rural and community hospitals. It already made up about 40% of Q2 FY27 revenue (about US$68 million, or roughly ₹641 crore, for 82 days) on a stated ~US$300 million annual run rate, so it will remain well over a quarter of sales. It cut the EBITDA margin from about 33-35% to 27.7% and added about US$550 million of net debt, although management says it is already EPS accretive and that synergies are still ahead. Management tells investors not to expect TruBridge growth this fiscal year. It hopes for growth from FY28 by cross-selling IKS services into the 600+ hospital base, where it sees about US$450 million of white space but has so far only two customer assessments. Further out, it is building proprietary AI models on TruBridge's patient data and an AI-native 'Project Endeavor' platform from FY2029. Smaller new items are the Encoder coding tool for IKS's existing clients, the MyCareHub and Scribble Select AI products, outcome-guarantee deals, a majority stake in a loss-making MSO, and data migration work. None of these has disclosed revenue. What is unproven is whether TruBridge's revenue stops shrinking, whether margin synergies arrive, and whether the cross-sell into a legacy EHR base succeeds while AI-driven price compression and competition rise.",
+  "nothing_new_because": null
+ }
+}

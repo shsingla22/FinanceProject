@@ -138,17 +138,17 @@ From the documents:
 - *presentation of 17 Aug 2026* — “Banks’ NPAs at record-low levels ~1.8%”
 - *presentation of 17 Aug 2026* — “o INR may face headwinds from global events”
 
-**Across the industry** (Private Sector Bank): of the 7 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Private Sector Bank): of the 18 other companies read, 78% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 27 Jun 2026 | MD & CEO: announced, not yet effective | Anup Kumar Saha takes over from Ashok Vaswani (internal); Managing Director & CEO. end of term | 80 |
 
-From the filings: “We wish to inform you that Mr. Ashok Vaswani, Managing Director & CEO of the Bank, has informed the Board of the Bank that, for personal reasons, he does not wish to seek re-appointment upon completion of his current term on December 31, 2026.”
+From the filings: “Kotak Mahindra Bank Limited (“Kotak” or “the Bank”) today announced that the Reserve Bank of India (“RBI”) has approved the appointment of Anup Kumar Saha as the Bank’s Managing Director & Chief Executive Officer (“MD & CEO”) for a period of three years, effective January 1, 2027.”
 
 ## A newer company
 

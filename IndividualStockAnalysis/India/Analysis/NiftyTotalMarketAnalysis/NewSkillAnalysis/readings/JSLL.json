@@ -1,0 +1,1345 @@
+{
+ "symbol": "JSLL",
+ "stamp": "b5989a588d1ca913f873d48208b9629a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:40",
+ "usage": {
+  "input": 215734,
+  "output": 14121,
+  "seconds": 112
+ },
+ "cost_usd": 1.145356,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 897.0,
+   "sales_prev_ttm_cr": 619.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 235.0,
+   "sales_growth_latest_quarter": 0.23684210526315796,
+   "opm_pct": 31.0,
+   "industry": "Wellness",
+   "broad_industry": "Leisure Services",
+   "market_value_rank": 748
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 5 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106866475",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744433",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106657514",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534043",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106439841",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106861585",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-09",
+    "title": "Investor presentation",
+    "doc_id": "106733698",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Empanelment of Jeena Sikho Lifecare Limited Ayurveda Panchkarma Hospital with Maruti Suzuki India Limited for providing Cashless Ayurveda Panchkarma Treatment",
+    "doc_id": "106436905",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Publication of Research Articles and Case Studies'.",
+    "doc_id": "106453784",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Updates — 'Publication of Research Articles, Case Studies and Case Report.'.",
+    "doc_id": "106460036",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106463241",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation of In-principle approval received for listing of up to a maximum of 2,50,000Equity Shares of Rs. 2/-each of Jeena Sikho Lifecare Limited to be issued under Jeena Sikho Employees Stock Option Scheme, 2025'.",
+    "doc_id": "106465204",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — ' Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 Publication Of Case Studies.'.",
+    "doc_id": "106467202",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — ' Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 Publication Of Case Studies.'.",
+    "doc_id": "106468315",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Outcome of Board Meeting — Board meeting held on December 23, 2025.",
+    "doc_id": "106475566",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Change in Management — change in Internal Auditor.",
+    "doc_id": "106475569",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Empanelment of Jeena Sikho Lifecare Limited Ayurveda Panchkarma Hospitals with Air India.",
+    "doc_id": "106478215",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Empanelment of Jeena Sikho Lifecare Limited Ayurveda Panchkarma Hospital under MPPGCL Cashless Health Scheme.",
+    "doc_id": "106478217",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Empanelment of Jeena Sikho Lifecare Limited Ayurveda Panchkarma Hospital with Medsave Health Insurance TPA Limited.",
+    "doc_id": "106478219",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Addendum empanelment arrangement with Niva Bupa Health Insurance Company Limited",
+    "doc_id": "106478658",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "General Updates — Publication of case studies and case reports.",
+    "doc_id": "106482489",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — Receipt of NABH Certificate of Accreditation for Sanganer Hospital.",
+    "doc_id": "106485164",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Publication of Case Studies and Case reports.",
+    "doc_id": "106486625",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Publication of Case Studies and Case Reports.",
+    "doc_id": "106490339",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106494568",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Procurement Agreement with Theryco Healthcare Solutions Private Limited",
+    "doc_id": "106495880",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Acquisition — Acquisition of new step-down Subsidiary - Back to Roots Ayurveda by Dr. Shyam LLC, Abu Dhabi- UAE",
+    "doc_id": "106499200",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Outcome of Board Meeting — outcome of Board meeting held on January 21, 2026.2015-Approval of Loan Agreement with Jeena Sikho International LLC, a Wholly Owned Subsidiary ( WOS ) of the Company",
+    "doc_id": "106503925",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "General Updates — Publication of Case Report",
+    "doc_id": "106504671",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Commencement of commercial production/operations — Commencement of Operation of Hospitals in Siliguri, West Bengal and Bhagalpur, Bihar.",
+    "doc_id": "106520233",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Board meeting held on February 07, 2026.",
+    "doc_id": "106525337",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Jeena Sikho Lifecare Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) along with Limited Review Report thereon for the Quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106525351",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Jeena Sikho Lifecare Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone and Consolidated) along with Limited Review Report thereon for the Quarter and Nine months ended December 31, 2025.",
+    "doc_id": "106527784",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — Proposal for Establishment of new Hospital in Ahmedabad.",
+    "doc_id": "106537077",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Receipt of NABH Certificate of Accreditation for Dehradun Hospital.",
+    "doc_id": "106540072",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "General Updates — Publication of Case Studies and Case Report.",
+    "doc_id": "106542404",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Amendment to the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106552711",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — Publication of Case Study and Case Reports.",
+    "doc_id": "106563704",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-14",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Execution of Strategic Memorandum of Understanding with Sat Kartar Life Limited",
+    "doc_id": "106589640",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "General Updates — Receipt of NABH Accreditation for Noida Hospital.",
+    "doc_id": "106590437",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Intimation of Non-applicability of Large Corporate Framework'.",
+    "doc_id": "106591537",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "General Updates — Publication of Case Study and Case Reports.",
+    "doc_id": "106608623",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Updates — 'Intimation for Appointment of Investor Relations Management Agency of the Company'.",
+    "doc_id": "106608702",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) Sale of Land",
+    "doc_id": "106614954",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "General Updates — Revised Disclosure under Regulation 30 of the Securities and Exchange Board of India(Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI ListingRegulations ) Sale of Land",
+    "doc_id": "106616028",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Publication of Case Studies and Case Reports.",
+    "doc_id": "106639909",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Jeena Sikho Lifecare Limited has submitted to the Exchange, Audited Financial Results (Standalone and Consolidated) for the quarter and financial year ended March 31, 2026.",
+    "doc_id": "106649717",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Re-appointment of M/s Forvis Mazars LLP as an Internal Auditor of the Company for Financial Year 2026-27.",
+    "doc_id": "106649719",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "General Updates — Receipt of NABH Accreditation for Bhopal Hospital.",
+    "doc_id": "106653782",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Commencement of commercial production/operations — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) Commencement of Operations of New Hospital Facility at Mathura, Uttar Pradesh",
+    "doc_id": "106659832",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Capacity addition — Proposal for Establishment of a new Day Care Clinic in Ayodhya, Uttar Pradesh",
+    "doc_id": "106660966",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Capacity addition — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations )- Proposal for Establishment of a New Hospital Facility in Lucknow, Uttar Pradesh",
+    "doc_id": "106662027",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Memorandum of Understanding/Agreements — Execution of Memorandum of Understanding cum Research Facility Usage Agreement.",
+    "doc_id": "106663609",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Sale or disposal — Sale of Land and Building",
+    "doc_id": "106668440",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Sale of Land and Building",
+    "doc_id": "106668441",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — Receipt of GST Appreciation Certificates from the Central Board of Indirect Taxes and Customs (CBIC)",
+    "doc_id": "106694770",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 15, 2026.",
+    "doc_id": "106698912",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Resignation — Resignation of Mrs. Smita Chaturvedi as Company Secretary & Compliance Officer of the company w.e.f. July 14, 2026.",
+    "doc_id": "106698965",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Ms. Priya Goyal as Company Secretary & Compliance Officer of the company w.e.f. July 15, 2026.",
+    "doc_id": "106698966",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr. Ajay Sharma as Additional Director (Non- Executive Independent Director Category) of the company w.e.f. July 15, 2026.",
+    "doc_id": "106698980",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mrs. Sapna Singh as Additional Director (Non- Executive Independent Director Category) of the company w.e.f. July 15, 2026.",
+    "doc_id": "106698981",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Dr. Ish Sharma as an Additional Director (Executive Category) and Whole Time Director of the Company, subject to the approval of the shareholders wef 15th July, 2026",
+    "doc_id": "106698992",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Appointment — Appointment of Mr. Ankush Kaushal as an Additional Director (Executive Category) and Whole Time Director of the Company, subject to the approval of the shareholders w.e.f. July 15, 2026.",
+    "doc_id": "106698993",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106699062",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106699065",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "General Updates — Publication of Case Studies.",
+    "doc_id": "106703284",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Capacity addition — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\")-Proposal for Establishment of a New Hospital Facility at Kalyani, West Bengal",
+    "doc_id": "106706785",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Capacity addition — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\") Expansion of Operational Infrastructure through Establishment of a New Client Support Centre Facility at Noida, Uttar Pradesh",
+    "doc_id": "106710859",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Product launch — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Launch of New Products.",
+    "doc_id": "106711925",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Approval for Execution of Room Block & Services Licence Agreement and Capacity addition through Establishment of Integrated Wellness Centre at Ajna Resorts, Manali",
+    "doc_id": "106724401",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Capacity addition — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Approval for Execution of Room Block & Services Licence Agreement and Capacity addition through Establishment of Integrated Wellness Centre at Ajna Resorts, Manali",
+    "doc_id": "106724464",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Product launch — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Launch of New Product",
+    "doc_id": "106724872",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — update on Execution of Room Block & Services License Agreement through Establishment of Integrated Wellness Centre at Ajna Resorts, Manali, HP",
+    "doc_id": "106726972",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Jeena Sikho Lifecare Limited has submitted to the Exchange, Outcome of the Meeting of the Board of Directors of Jeena Sikho Lifecare Limited held on August 07, 2026",
+    "doc_id": "106732209",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr. Karan Vir Bindra as Non- Executive Independent Director of the company w.e.f. August 25, 2026, subject to approval of the shareholders",
+    "doc_id": "106732248",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Re-appointment of Mrs. Bhavna Grover as Whole time Director of the company w.e.f. August 25, 2026, subject to approval of the shareholders",
+    "doc_id": "106732249",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Re-appointment of Mr. Manish Grover as Managing Director of the company w.e.f. August 25, 2026, subject to approval of the shareholders",
+    "doc_id": "106732250",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Capacity addition — Disclosure pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Proposal for Establishment of a New Hospital Facility at Bareilly, Uttar Pradesh.",
+    "doc_id": "106742028",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Publication of Case Studies",
+    "doc_id": "106747420",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 -Publication of Case Studies",
+    "doc_id": "106748472",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Press Release — a press release dated August 20, 2026, titled \"JSLL Shares Update on IPD Growth and Business Mix\".",
+    "doc_id": "106751187",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Product launch — Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Launch of New Products.",
+    "doc_id": "106757085",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 31, 2026.",
+    "doc_id": "106762536",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Book Closure and Cut-off date.",
+    "doc_id": "106762551",
+    "opened": true
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Product launch — Intimation pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015-Launch of New Products",
+    "doc_id": "106766543",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Integrated Annual Report for Financial Year 2025-26.",
+    "doc_id": "106770028",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — Intimation wrt web-link through which the Integrated Annual Report of the Company for the Financial Year 2025-26 can be accessed.",
+    "doc_id": "106770042",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "General Updates — submission of Business Responsibility and Sustainability Report for the financial year 2025-26",
+    "doc_id": "106770043",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Product launch — Launch of new products",
+    "doc_id": "106771337",
+    "opened": true
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — Receipt of NABH Accreditation for Pune Hospital",
+    "doc_id": "106774767",
+    "opened": true
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Postponement of commercial production/operations — Intimation regarding postponement in commencement of commercial operations at the new Day Care Clinic in Ayodhya, Uttar Pradesh",
+    "doc_id": "106776322",
+    "opened": false
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Postponement of commercial production/operations — Intimation regarding postponement in commencement of commercial operations at the New Hospital Facility in Lucknow, Uttar Pradesh",
+    "doc_id": "106776327",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Product launch — launch of new Products.",
+    "doc_id": "106786534",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Intimation of In-Principle Approval Received from BSE Limited for Listing of Up to a Maximum Of 6,50,000 Equity Shares of Rs. 2/-Each of Jeena Sikho Lifecare Limited to Be Issued Under Jeena Sikho Employees Stock Option Scheme, 2024 ( ESOS 2024 ).",
+    "doc_id": "106788903",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-29",
+    "title": "General Updates — Disclosure under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106799865",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Disclosure under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106802049",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Receipt of NABH Accreditation for Raipur Hospital.",
+    "doc_id": "106805334",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-05",
+    "title": "Product launch — Launch of New Products.",
+    "doc_id": "106807318",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 04, 2026 for Approval for the Proposed Incorporation of a Subsidiary",
+    "doc_id": "106844658",
+    "opened": false
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Acquisition — Approval for the Proposed Incorporation of a Subsidiary",
+    "doc_id": "106844669",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Product launch — launch of new products",
+    "doc_id": "106855405",
+    "opened": true
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Acquisition — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Incorporation of Subsidiary Company",
+    "doc_id": "106855414",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Jeena Sikho Lifecare Limited has submitted to the Exchange, Outcome of the Meeting of the Board of Directors of Jeena Sikho Lifecare Limited held on November 14, 2026 for the declaration of Unaudited financial results (Standalone and Consolidated) for the period ended September 30, 2026.",
+    "doc_id": "106861292",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Commencement of commercial production/operations — Commencement of commercial operations at New Client Support Centre Facility at Noida, Uttar Pradesh.",
+    "doc_id": "106864910",
+    "opened": true
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — Submission of receipt of disclosure under Regulation 29(1) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106868194",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-11-25",
+    "title": "General Updates — Disclosure under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106870714",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 27, 2026 for Appointment of Cost Auditor",
+    "doc_id": "106872867",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — Receipt of Disclosure under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106872937",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — Receipt of Disclosure under Regulation 29(2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011",
+    "doc_id": "106887520",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Jeena Sikho Lifecare runs Ayurveda and Panchakarma hospitals, clinics and day-care centres. It also sells Ayurvedic medicines and wellness products through its centres, its call centre, e-commerce and some pharmacy retail. At Q2 FY27 it had 62 hospitals, 60 clinics and day-care centres, and 2,424 operational beds across 23 states. In H1 FY27, products contributed ₹262 crore (57% of sales) and healthcare services ₹197 crore (43%). Government-panel business has been cut to about 4% of sales because payments were delayed, and private health-insurance patients have become a larger part of the hospital business.",
+  "new": [
+   {
+    "name": "Direct-to-consumer e-commerce product push (Pet Shuddhi, Dr. Maa/Dr. Paa kits, new launches)",
+    "kind": "product",
+    "what": "In Q2 FY27 the company deliberately pushed Ayurvedic products through its own e-commerce channel, backed by TV brand campaigns aimed at younger buyers. It launched 10 new products and kits in the quarter. The number of e-commerce buyers rose from about 2.64 lakh in Q1 to 4.63 lakh in Q2. Management now says it took the push too far: it stopped a low-return product in November and plans to steer these buyers into Panchakarma hospital treatment.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "E-commerce products existed before; the big push began in Q2 FY27 (July 2026 onwards)",
+    "numbers": {
+     "revenue_cr": 58,
+     "revenue_period": "Q2 FY27 e-commerce sales (Q1 FY27: ₹32 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management will keep products whose return on ad spend is 6-7 times and divert e-commerce patients to hospitals; there is no stated revenue target",
+     "market": null
+    },
+    "numbers_note": "On the stated figures, ₹58 crore is about 25% of Q2 sales of ₹235 crore, and it is about 81% higher than Q1's ₹32 crore. These percentages are arithmetic on stated numbers, not company-stated figures.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "E-commerce sales of ₹58 crore in Q2 are already about a quarter of the quarter's ₹235 crore of sales. Management is now cutting back the low-return part of this push, so the band is set at 10-25%.",
+    "earnings_effect": "Lower margin than the core business. Management said e-commerce EBITDA was 18-20% against about 40% elsewhere, which pulled the blended Q2 EBITDA margin down to 31%. Ad spend rose to ₹34 crore in the quarter.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In quarter 2, INR58 crores, whereas in quarter 1, it was INR32 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "For example, his EBITDA was 40. This EBITDA was 18 or 20."
+     },
+     {
+      "doc": "P1",
+      "quote": "The business is now well balanced: Ayurveda Healthcare Products contributed ₹262 crore (57%) and Healthcare Services ₹197 crore (43%) in H1FY27, with gross margins of 87% and 90% respectively."
+     }
+    ],
+    "watch": "Management itself calls the push a mistake that diverted focus from hospitals. It is unproven whether these product buyers will convert into higher-margin Panchakarma patients."
+   },
+   {
+    "name": "OTC pharmacy retail via Entero distribution",
+    "kind": "product",
+    "what": "The company tried to take its products, starting with the Pet Yakrit Pleeha Shuddhi Kit, into chemist shops. It signed an exclusive Ayurveda tie-up with distributor Entero and earlier targeted ₹300-500 crore from OTC and product marketing. In the latest call management said the OTC 'shopkeeper' model has been cancelled and the Entero business is not moving forward. It says a new, undisclosed model will be revealed later.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First OTC product in late 2025; Entero agreement finalised February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The earlier target was INR500 crores from OTC in two years; in T1 this model was revised and dropped",
+     "market": "9 lakh medical stores in India; Entero reaches about 1.25 lakh"
+    },
+    "numbers_note": "In February 2026 management said the first OTC kit had crossed ₹10 crore of monthly sales. No OTC-only figure is given later.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹500 crore target was withdrawn in T1 and no new figure was given, so there is nothing to size it by.",
+    "earnings_effect": "Management says OTC carries 10-15% margins and heavy advertising, with 'no profit in OTC'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No, sir. We have revised the OTC strategy. We will not work with that model."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, there is a tie-up with Entero, But the business is not moving forward."
+     },
+     {
+      "doc": "T4",
+      "quote": "The first product was my Pet Yakrit Pleeha Shuddhi Kit, whose sales crossed INR10 crores monthly."
+     }
+    ],
+    "watch": "The strategy has reversed within a year, and the replacement model has not been disclosed."
+   },
+   {
+    "name": "Ultra-luxury wellness resort in Manali (Ajna Resorts)",
+    "kind": "business_line",
+    "what": "This is the company's first entry into premium wellness tourism. It has licensed a block of rooms at a 108-room resort in Manali and will offer Panchakarma, naturopathy and longevity programmes there. The licence agreement was executed in August 2026. The company's own billing starts on 15 December 2026, delayed while imported machines arrive. Management plans 3-4 more such centres if this pilot works.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement executed 5 August 2026; company launch 15 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "A profit of ₹8-10 crore a year at 15-20 rooms booked per day; ₹3-5 crore net profit from each of 3-4 further centres",
+     "market": null
+    },
+    "numbers_note": "Fixed cost is stated as ₹60 lakh a month (₹0.6 crore), or ₹75 lakh (₹0.75 crore) including staff. In August the company said it had a minimum guarantee of 35 rooms and expected an ADR of ₹32,000-35,000.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Revenue is not stated. The stated profit target of ₹8-10 crore a year is about 1% of trailing sales of ₹897 crore, so one resort is small. Further centres are only planned.",
+    "earnings_effect": "Management says fixed costs are covered at about 8 rooms a day, and above that it expects about 50% profit. Until bookings ramp up, it is a fixed-cost commitment.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Sir, if I have 15 rooms to 20 rooms per day, then it will give me a profit of 10 crores,"
+     },
+     {
+      "doc": "T1",
+      "quote": "It will launch on 15th December."
+     },
+     {
+      "doc": "F066",
+      "quote": "Room Block & Services Licence Agreement has now been duly executed between Jeena Sikho Lifecare Limited and Mr. Anil Saklani"
+     }
+    ],
+    "watch": "Demand for premium wellness is untested for this company, and the launch has already slipped from October to December."
+   },
+   {
+    "name": "Day-care Panchakarma packages paid by health insurance",
+    "kind": "customer_class",
+    "what": "Health insurers have started paying claims for day-care Ayurveda treatment. The company is shifting patients from multi-day admission to 1-2 day stays followed by day care, and is launching short packages for diabetes, blood pressure, lungs and joint pain from December. Day-care volumes rose 24% year-on-year in Q2. The shift lowered the average revenue per occupied bed (ARPOB) from ₹8,360 to ₹7,500 and occupancy from 59% to 55%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Insurance day-care claims noted from late 2025; deliberate shift in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 24,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Restore ARPOB to 8,200-8,300 in the next 2-3 quarters",
+     "market": null
+    },
+    "numbers_note": "The growth figure is day-care volume (21,200 vs 17,154, Q2 FY27 vs Q2 FY26), not revenue. In June 2026 management said health insurance had reached 26% of total sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given for day care. It sits inside services, which are 43% of sales.",
+    "earnings_effect": "Lower ticket size so far. Management says day care saves night-nursing and doctor costs.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we did this model experiment in the last quarter that we should focus on day care because the health insurance company has started giving claims for day care."
+     },
+     {
+      "doc": "T4",
+      "quote": "So earlier day care was not allowed. Now day care is also allowed."
+     }
+    ],
+    "watch": "It has cut ticket size and occupancy so far, and the recovery is only promised."
+   },
+   {
+    "name": "Diagnostics through Chandan Healthcare tie-up",
+    "kind": "partnership",
+    "what": "Chandan Healthcare runs diagnostic collection and labs inside the company's centres at Chandan's own cost. It offers free first tests to bring in patients, and the company invested in Chandan. Management says collections reached ₹3 lakh a day by February 2026 and earned about ₹1 crore of profit in a year. A mark-to-market loss on the Chandan shareholding pushed Q2 other income negative.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "1 November 2025",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "annualised run-rate stated in February 2026 (₹3 lakh per day)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Increase turnover by INR10 to INR15 crores just from diagnostics",
+     "market": null
+    },
+    "numbers_note": "₹3 lakh a day = ₹0.03 crore a day; management itself annualised this to about ₹10 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The ₹10-15 crore target is about 1-1.7% of trailing sales of ₹897 crore.",
+    "earnings_effect": "Small: about ₹1 crore of profit in a year. The share investment added volatility, with about ₹7.5 crore of negative fair-value change in Q2.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Currently, we have reached 3 lakhs per day in diagnostics."
+     },
+     {
+      "doc": "T3",
+      "quote": "Sir, from Chandan we have had a profit of INR1 crores in the last one year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sir, the other income is not under my control. It is impacted by Chandan Healthcare's share rate."
+     }
+    ],
+    "watch": "Management says it wants to exit the shareholding, and part of the lab commission is passed back to patients."
+   },
+   {
+    "name": "International day-care centres (UAE and others)",
+    "kind": "geography",
+    "what": "The company has opened two day-care centres in Abu Dhabi through a wholly owned subsidiary. That subsidiary approved buying 51% of a local Ayurveda clinic, Back to Roots Ayurveda by Dr. Shyam LLC. Management also mentioned starting Nepal and Kazakhstan. The latest call does not discuss international business.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "2025; acquisition approved 7 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have made two international day care centers operational. One in Abu Dhabi in Khalifa City, and one in Khalidiya."
+     },
+     {
+      "doc": "F020",
+      "quote": "has approved the proposal for acquisition of 51% equity stake in Back to Roots Ayurveda by Dr. Shyam LLC, Abu Dhabi – UAE."
+     }
+    ],
+    "watch": "No figures have been given, and management has said investors asked it to focus on India."
+   },
+   {
+    "name": "Noida 300-seat call centre and 'Certified Natural Healer' referral network",
+    "kind": "business_line",
+    "what": "Management dropped a planned acquisition of a product-selling company. Instead it built its own 300-seat call centre in Noida, which began operating on 18 November 2026. It is also training healers under a CNH course to act as agents and referral sources. Management says this will sell products at low cost and send patients to hospitals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Facility announced July 2026; operations from 18 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Grow the course from 500 to about 10,000 trainees, with 1,000 working as agents and healers",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is given; business is expected only from January-February 2027.",
+    "earnings_effect": "It raised employee costs in Q2. Management expects it to cut advertising spend after Q3 or Q4.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have created a 300-seat call center in Noida."
+     },
+     {
+      "doc": "T1",
+      "quote": "The business generated by this centre should start coming in from January–February."
+     },
+     {
+      "doc": "T1",
+      "quote": "I will leave 1,000 people in India who will work as my agent and healers."
+     }
+    ],
+    "watch": "The model is undisclosed in detail and untested, and it adds to the cost base."
+   },
+   {
+    "name": "Ayugenomics subsidiary and Chandigarh research institute",
+    "kind": "technology",
+    "what": "The company set up a research institute in Chandigarh under an MoU and incorporated a new subsidiary, Ayugenomics Private Limited, in November 2026. The documents describe research, evidence generation and studies on healthy individuals. No commercial plan is stated.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "June 2026 (research MoU); 11 November 2026 (subsidiary)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or business description is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F095",
+      "quote": "the Company has successfully incorporated a subsidiary company under the name “Ayugenomics Private Limited” on 11th November, 2026 in India"
+     },
+     {
+      "doc": "F046",
+      "quote": "has executed a Memorandum of Understanding cum Research Facility Usage Agreement for establishment of a dedicated Research Institute and Research Facility at Chandigarh."
+     }
+    ],
+    "watch": "There is no stated commercial purpose yet."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2025-12-26",
+    "what": "Empanelment of the company's hospitals to give cashless Panchakarma treatment to Air India employees and beneficiaries",
+    "customer": "Air India",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "Jeena Sikho Lifecare Limited Ayurveda Panchkarma Hospitals have been empanelled with Air India."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "Empanelment for cashless Panchakarma treatment",
+    "customer": "Maruti Suzuki India Limited",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F001",
+    "quote": "Empanelment of Jeena Sikho Lifecare Limited Ayurveda Panchkarma Hospital with Maruti Suzuki India Limited for providing Cashless Ayurveda Panchkarma Treatment"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-05",
+    "kind": "partnership",
+    "with": "Mr. Anil Saklani, owner of Ajna Resorts, Manali",
+    "what": "Room block and services licence agreement to run a wellness centre",
+    "opens": "Premium and luxury wellness tourism",
+    "value_cr": null,
+    "doc": "F066",
+    "quote": "Room Block & Services Licence Agreement has now been duly executed between Jeena Sikho Lifecare Limited and Mr. Anil Saklani"
+   },
+   {
+    "date": "2026-04-14",
+    "kind": "mou",
+    "with": "Sat Kartar Life Limited",
+    "what": "Sat Kartar to sell the company's products and refer patients for admission",
+    "opens": "A patient-acquisition funnel and product reach where the company has no hospitals; management says it starts in January 2027",
+    "value_cr": null,
+    "doc": "F032",
+    "quote": "The MOU records the mutual intent of the Parties to explore a strategic collaboration aimed at integrating Sat Kartar Life Limited’s data-driven patient acquisition ecosystem"
+   },
+   {
+    "date": "2026-02-09",
+    "kind": "partnership",
+    "with": "Entero",
+    "what": "Exclusive Ayurveda distribution partner for pharmacies",
+    "opens": "OTC pharmacy reach; management said in November that the business is not moving forward",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We finalized the agreement with Entero last week."
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "acquisition",
+    "with": "Back to Roots Ayurveda by Dr. Shyam LLC, Abu Dhabi",
+    "what": "Proposed purchase of a 51% stake by the company's wholly owned subsidiary",
+    "opens": "Ayurveda clinics in the UAE",
+    "value_cr": null,
+    "doc": "F020",
+    "quote": "has approved the proposal for acquisition of 51% equity stake in Back to Roots Ayurveda by Dr. Shyam LLC, Abu Dhabi – UAE."
+   },
+   {
+    "date": "2026-01-13",
+    "kind": "partnership",
+    "with": "Theryco Healthcare Solutions Private Limited",
+    "what": "Agreement to list and sell the company's products on Amazon",
+    "opens": "Wider online marketplace distribution",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Theryco Healthcare Solutions Private Limited has been authorized to list, manage, and sell the Company’s products on the Amazon e-commerce platform on behalf of the Company."
+   },
+   {
+    "date": "2025-11-07",
+    "kind": "partnership",
+    "with": "Chandan Healthcare",
+    "what": "Diagnostic labs and collection inside the company's centres, plus an equity investment",
+    "opens": "Diagnostics revenue and patient footfall through free first tests",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Currently, we have reached 3 lakhs per day in diagnostics."
+   },
+   {
+    "date": "2026-06-15",
+    "kind": "mou",
+    "with": "Not named in the filing excerpt",
+    "what": "Research facility usage agreement for a research institute in Chandigarh",
+    "opens": "In-house clinical research and evidence generation",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "has executed a Memorandum of Understanding cum Research Facility Usage Agreement for establishment of a dedicated Research Institute and Research Facility at Chandigarh."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Ayurveda inclusion in the government's Ayushman health-insurance scheme is said to be ready, but it is not yet live",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Sir, for the AYUSH scheme, the entire proposal of the Indian government is ready. The rates have been finalized."
+   },
+   {
+    "condition": "Health insurers now reimburse Ayurveda day-care treatment",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "So earlier day care was not allowed. Now day care is also allowed."
+   },
+   {
+    "condition": "The government payment portal 2.0 has started, which may let the company restart government-panel business",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Government's portal 2.0 has started this month after Diwali."
+   },
+   {
+    "condition": "Slow government payments forced the company to cut government business from 25% to 4% of sales and raised credit-loss provisions",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And in 2026, we came to 4%. Because payment was not coming."
+   },
+   {
+    "condition": "Seasonal Diwali and winter slowdown in admissions during Q3",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Because of Deepawali, India stops completely."
+   }
+  ],
+  "summary": "Most of what is new at Jeena Sikho extends its existing Ayurveda hospital and product business rather than taking it into something genuinely different. The biggest change is a heavy e-commerce product push: e-commerce sales were ₹58 crore in Q2 FY27, about a quarter of quarterly sales, against ₹32 crore in Q1. That push, together with higher advertising, cut the EBITDA margin from 48% a year earlier to 31%, and management now calls it a mistake it is partly reversing. The OTC pharmacy plan with Entero, once targeted at ₹500 crore, has been dropped in its earlier form. Genuinely new areas, namely the Manali luxury wellness resort, UAE clinics, the Ayugenomics research subsidiary and the Noida call centre with its healer network, are early-stage and small. Manali's stated profit target is ₹8-10 crore a year, and Chandan diagnostics targets ₹10-15 crore of turnover, each under 2% of trailing sales of ₹897 crore. Possible upsides depend on external events, chiefly Ayurveda's inclusion in Ayushman and government payments flowing through portal 2.0. Management guides 20-25% growth and a 35-40% EBITDA margin from Q4 FY27, but says the earlier ₹300 crore PAT for FY27 is very difficult. None of the recovery is yet proven.",
+  "nothing_new_because": null
+ }
+}

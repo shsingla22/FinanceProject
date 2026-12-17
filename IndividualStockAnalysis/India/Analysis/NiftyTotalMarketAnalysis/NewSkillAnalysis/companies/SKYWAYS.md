@@ -205,6 +205,8 @@ From the documents:
 - *call of 23 Nov 2026* — “The Indian export market grew roughly around 8% in this quarter, while Skyways grew 3x of this.”
 - *call of 23 Sep 2026* — “The Ministry of Civil Aviation has set out a very strong vision of getting to 10 million metric tons from last year's 3.96 million metric tons over the next 5 years.”
 
+**Across the industry** (Logistics Solution Provider): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

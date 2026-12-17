@@ -1,0 +1,778 @@
+{
+ "symbol": "DATAPATTNS",
+ "stamp": "6d219eaee50f998be20799a090cc0465",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:08:42",
+ "usage": {
+  "input": 132009,
+  "output": 16609,
+  "seconds": 134
+ },
+ "cost_usd": 0.8602159999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 767.0,
+   "sales_prev_ttm_cr": 919.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 133.0,
+   "sales_growth_latest_quarter": -0.5667752442996743,
+   "opm_pct": 24.0,
+   "industry": "Aerospace & Defense",
+   "broad_industry": "Aerospace & Defense",
+   "market_value_rank": 316
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106862626",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731983",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106636056",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532290",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450054",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-07",
+    "title": "Investor presentation",
+    "doc_id": "106852657",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-30",
+    "title": "Investor presentation",
+    "doc_id": "106718364",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Data Patterns (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439973",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Data Patterns reports growth of 109% in Revenue and 18% in PAT during H1\".",
+    "doc_id": "106440177",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Data Patterns (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521814",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Data Patterns Q3 Revenue grew 48% (YoY) to Rs. 179 Cr with an EBITDA Growth of 44% (YoY)\".",
+    "doc_id": "106521891",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557832",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557844",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106557845",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Data Patterns (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623147",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Operational Excellence Drives Record 31% Revenue Growth in FY 25-26\".",
+    "doc_id": "106623372",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Data Patterns (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106623511",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106674197",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Outcome of Board Meeting — Data Patterns (India) Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106717823",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Press Release — a press release dated July 30, 2026, titled \"Data Patterns reports Q1FY27 Results\".",
+    "doc_id": "106718046",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106718074",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106751871",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756058",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Cessation — Cessation of Mr Sastry Venkata Rama Vadlamani as Non- Executive Independent Director of the company w.e.f. September 09, 2026.",
+    "doc_id": "106776756",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Data Patterns (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106851427",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Data Patterns Announces Q2 & H1 FY27 Results. Order Book Surges to &#8377;2,697.83 Crore\".",
+    "doc_id": "106851628",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "News Verification — The Exchange has sought clarification from Data Patterns (India) Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is awaited.",
+    "doc_id": "106881108",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "News Verification — The Exchange has sought clarification from Data Patterns (India) Limited with respect to recent news item captioned Bharat Forge, BEML, Data Patterns shares gain up to 13% on &#8377;15,000 crore AMCA project win. The response from the Company is attached.",
+    "doc_id": "106881247",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Data Patterns designs and makes defence and aerospace electronics: radars, electronic warfare (EW) systems, avionics, communication systems, fire-control and automated test equipment, plus maintenance services. Its customers are mainly DRDO, the Ministry of Defence, BrahMos, Bharat Electronics (BEL), HAL and a few export buyers. FY26 revenue was ₹925 crore, up 31%. For the first nine months of FY26, production made up 57% of revenue and development work 37%. Sales are lumpy and weighted to the fourth quarter: the last four quarters to September 2026 were ₹767 crore against ₹919 crore a year earlier, and Q2 FY27 revenue fell 56.7% year on year to ₹133 crore.",
+  "new": [
+   {
+    "name": "Counter-drone systems (detection radars, passive RF detection, jamming)",
+    "kind": "product",
+    "what": "The company has turned its radar and EW building blocks into anti-drone products: radars that can detect very small drones, passive RF detection and decoding, and active jamming. It says it has started receiving orders and is bidding in Make-II tenders and with vehicle OEMs. Management keeps this business out of its projections and its stated order pipeline.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described in FY26 as repositioned products. First orders were reported in Q1 FY27 (July 2026 call).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Contracts of 'several hundred crores' expected during FY27, not included in revenue projections",
+     "market": null
+    },
+    "numbers_note": "No order or revenue value is disclosed. 'Several hundred crores' is management's expectation, not a contract.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management expects contracts worth 'several hundred crores' against TTM sales of ₹767 crore. The figure is not precise, and the T1 call says these are early-stage markets that need development orders and field trials before production orders, which could come 'a year from now or few later'.",
+    "earnings_effect": "Development spending is expensed as incurred. Management says the business could become an annuity plus project business once proven, but gives no margin figure.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Another encouraging development during the quarter was the initial traction in our drone and counter drone business, where we have started receiving orders."
+     },
+     {
+      "doc": "T2",
+      "quote": "We believe that contract will happen several hundred crores. Contracts will happen during the course of this year, but that is not projected as revenue projections"
+     },
+     {
+      "doc": "T1",
+      "quote": "But they are not part of our projections, negotiations nor pipelines."
+     }
+    ],
+    "watch": "The market is still trial-driven and competitive, and production orders depend on development orders being executed and field-tested first."
+   },
+   {
+    "name": "Own satellites and payloads (space business)",
+    "kind": "business_line",
+    "what": "In the November 2026 call, management said it has decided to design, build and launch its own 100–500 kg satellites and payloads at its own cost, and later sell similar satellites in India and abroad. It has also started agile defence microsatellites. Hiring of former ISRO scientists has begun. This reverses the earlier stance: in July 2026 management said it would need 3 to 4 months to decide and wanted a revenue model first.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Decision announced on the Q2 FY27 call (9 November 2026). The company had earlier built a nano satellite deployed in 2017.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Maybe 6 to 8 months from now, maybe we'll be able to talk more about it",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order, capex or market figure is given. Management says it is not looking at getting a contract for now.",
+    "earnings_effect": "An investment phase: the company builds and launches at its own cost, and development spending is largely expensed. Management earlier said satellite contracts go 'to almost no value' because of startups, which would weigh on revenue and profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But today we've taken a decision to go ahead and start building our own satellites, systems and satellites for various applications."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect that we will build on the competency and build real 100 kg to 500 kg class satellites, which is required around the world."
+     }
+    ],
+    "watch": "There is no customer or funding model yet, and management itself flagged weak pricing in this market."
+   },
+   {
+    "name": "Self-protection jammer pods and EW suite for Su-30 fighters",
+    "kind": "product",
+    "what": "The company funded the development of a complete airborne EW suite, including self-protection jammer pods for the Su-30, partly from its QIP money. The design covers hardware, software, mechanics and cooling, all done in-house. The Air Force is said to be pleased, and flight trials are expected within months. Management sizes the expected contracts at ₹7,000 crore and expects them to start within about two years.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "A 2 to 2.5 year development programme. The pod was offered to the Air Force by November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I expect in the next 2 years' time, this contract will start happening",
+     "market": "Two kinds of contracts expected, 'all INR7,000 crores'. Separately, fire-control radar plus the EW suite are put at ₹15,000–20,000 crore of potential revenue."
+    },
+    "numbers_note": "The ₹7,000 crore is the size of expected contracts, not the company's confirmed share.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹7,000 crore is about nine times TTM sales of ₹767 crore. However, no tender has been issued, flight trials have not started, and contracts are expected only about two years out, so revenue within three years cannot be sized from the documents.",
+    "earnings_effect": "Development is expensed through the P&L, apart from a few QIP-funded projects. Management describes in-house-designed systems as carrying higher gross margins.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "There are 2 kinds of contracts we're expecting. These are all INR7,000 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "Towards closing of the contract happens, I expect in the next 2 years' time, this contract will start happening"
+     },
+     {
+      "doc": "T1",
+      "quote": "And I think that we should be able to fly it in the next few months to see that operational readiness is also shown."
+     }
+    ],
+    "watch": "Flight qualification and government procurement timing are both unproven, and foreign rivals could undercut on price."
+   },
+   {
+    "name": "Selling complete systems directly to the Ministry of Defence",
+    "kind": "customer_class",
+    "what": "Historically the company built subsystems for DRDO that were then transferred to DPSUs such as BEL. It now develops complete systems to bid directly in MoD tenders, competing with DPSUs and with multinationals partnered with Indian firms. Several MoD development orders arrived in H1 FY27 in avionics and EW. Management puts the addressable market for its products at about ₹40,000 crore.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Decided 'a few years back'. MoD development orders were received in FY26 and H1 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We don't want to be a INR1,000 crores company all along.",
+     "market": "About ₹40,000 crore addressable market (₹30,000 crore for new products plus ₹10,000–12,000 crore of repeats of developed products)"
+    },
+    "numbers_note": "The H1 FY27 order table in P1 lists MoD development orders of ₹82.7 crore (avionics), ₹70.2 crore twice (EW), ₹44.9 crore (avionics) and ₹21.0 crore (EW).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The ₹40,000 crore market is about 50 times TTM sales, but management declines to give a timeline or share. The current MoD orders are development orders worth tens of crores each.",
+    "earnings_effect": "An investment phase. Development is written off as revenue expense, and management says this is 'not showing the revenue model' yet.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But to scale the organization, we decided a few years back that we'll do complete systems. And these are initiatives taken by the company to build those complete systems. So directly we'll address MoD requirements."
+     },
+     {
+      "doc": "T2",
+      "quote": "So looking at addressable market about INR40,000 crores."
+     }
+    ],
+    "watch": "These are tender-based, with uncertain timing, and the company must win against DPSUs and foreign OEM partnerships."
+   },
+   {
+    "name": "Doppler weather radars for the India Meteorological Department (new civilian customer)",
+    "kind": "customer_class",
+    "what": "The company won its first contract from the India Meteorological Department (IMD), a civilian customer: ₹288 crore for 32 Doppler weather radars. FY26 orders also include a larger IMD radar development and service package. Management called IMD 'the first case'.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Negotiated after Q3 FY26. The contract was received on 15 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 288,
+     "capex_cr": null,
+     "target": "Requirement is to be delivered over 18 months",
+     "market": null
+    },
+    "numbers_note": "The first filing said ₹279 crore for 34 radars. A corrigendum corrected this to ₹288 crore for 32 radars. P2 shows a total IMD radar-and-service order of ₹288.3 crore in FY26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "₹288 crore is about 38% of TTM sales of ₹767 crore, but it is to be executed over about 18 months. No repeat IMD orders are stated, so the share three years out is unclear.",
+    "earnings_effect": "Not stated. Part of the order is multi-year service (AMC), which is billed as the services are performed.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "The correct details of the Order are Rs.288 Crores for supply of 32 units of Doppler Weather Radars."
+     },
+     {
+      "doc": "T3",
+      "quote": "IMD is the first case, which is taken up now."
+     }
+    ],
+    "watch": "Payment behaviour from this new customer is untested, and repeat orders are unknown."
+   },
+   {
+    "name": "Exports of radar subsystems and complete systems (Europe, UK, US civil aviation)",
+    "kind": "geography",
+    "what": "The company has exported transportable precision approach radars (TPAR) to a European country and supplies UK radar signal processors. It has orders for radar front ends from Europe, is co-investing in radars with a British company, and is offering civil aviation avionics in the US. An export marketing team is being built. However, the international order book has shrunk, from about ₹80 crore in November 2025 to ₹32 crore in September 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The TPAR export completed site acceptance in 2025. The export push was stepped up in FY26–FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 32,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think in the next 2, 3 years' time, scaling substantially into export business should also start.",
+     "market": null
+    },
+    "numbers_note": "The international order book was ₹80 crore (Nov 2025), ₹63 crore (Feb 2026), ₹53 crore (May 2026), ₹39 crore (Jun 2026) and ₹32 crore (Sep 2026). Exports were 9.6% of Q3 FY26 revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The export order book of ₹32 crore is about 4% of TTM sales of ₹767 crore. Management expects growth but gives no target, and in February 2026 said exports will not keep pace with domestic growth.",
+    "earnings_effect": "Not stated in margin terms. Management says export work can bring repeat, annuity-like business with smoother cash flows.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We also have some orders for radar front ends from Europe."
+     },
+     {
+      "doc": "P1",
+      "quote": "International Order Book as on 30th September 2026 is Rs 32 Cr"
+     },
+     {
+      "doc": "T3",
+      "quote": "The export order book as on date stands at approximately INR53 crores"
+     }
+    ],
+    "watch": "The export order book has been falling every quarter despite repeated statements that exports will grow."
+   },
+   {
+    "name": "BrahMos missile seeker",
+    "kind": "product",
+    "what": "The company designed an RF seeker for the BrahMos missile. Development seekers have been delivered, and the seeker is now undergoing qualification. Production orders, once expected within months, are still only in the pipeline. Test equipment has been bought, but the production line will not be built until a contract arrives.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trials completed by February 2026. Production orders were expected in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We hope we can do this in the next few months.",
+     "market": null
+    },
+    "numbers_note": "The seeker forms part of an unquantified share of the ₹1,500–2,000 crore FY27 pipeline.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value or volume is disclosed. Management says it has no knowledge of its likely share of BrahMos seeker requirements.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "It is only in pipeline at the present moment because our seeker which we designed for BrahMos is undergoing qualification test."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, we can set up a line for series production with month-to-month deliveries will happen starting '26, '27."
+     }
+    ],
+    "watch": "Timelines have slipped repeatedly: production orders expected 'in 4, 5 months' in May 2026 are still awaiting qualification."
+   },
+   {
+    "name": "In-house 'HAWK' fire-control radars for MiG-29 and Su-30",
+    "kind": "product",
+    "what": "The company has built fire-control radar hardware for the MiG-29 and Su-30. The software is still unresolved: options include DRDO, a foreign OEM or the company's own software. Progress has slowed, and the T1 call said the software has 'still not progressed'.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "An internally funded programme, ongoing since before FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Fire-control radar and the EW suite together are put at ₹15,000–20,000 crore of potential revenue"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order, tender or timeline is stated. The ₹15,000–20,000 crore figure is a combined potential, not a forecast.",
+    "earnings_effect": "Development is expensed and QIP-funded. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "There is still some delays in that of trying to integrate software into our Hawk, whatever we did, the development of the hardware. The hardware is ready."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, we've taken money for QIP money to invest in large development activities, which can give business of around INR15,000 crores to INR20,000 crores of potential revenue. One is the flight control radar."
+     }
+    ],
+    "watch": "Without a software solution the radar cannot go to flight trials. DRDO's own Uttam radar and other vendors are parallel competitors."
+   },
+   {
+    "name": "Optronics and software-defined radios",
+    "kind": "technology",
+    "what": "The company has started designing advanced optronics (electro-optical systems, including for counter-drone use). It is also developing software-defined radios for Army ground units, helicopters, aircraft and ships, to be sold directly to the MoD. Integration with other platforms' radios is expected in the coming months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Optronics design was initiated in H1 FY27. Radio development is ongoing.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures are given.",
+    "earnings_effect": "Investment phase, with development expensed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We've also initiated design and development of advanced optronics for varied applications as well as agile defence microsatellites."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's called software-defined radios."
+     }
+    ],
+    "watch": "These are early-stage developments with no customers named."
+   },
+   {
+    "name": "Acquisition of ST Advanced Composites (STAC)",
+    "kind": "acquisition",
+    "what": "The company bought 100% of a small Chennai composites maker for about ₹10 crore: ₹1.5 crore for the equity plus an ₹8.5 crore loan to settle STAC's liabilities. STAC makes radomes and composite structures, which lets the company offer complete radar and EW systems. It became a wholly owned subsidiary on 17 September 2026.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Board approval on 30 July 2026, share purchase agreement on 25 August 2026, effective 17 September 2026.",
+    "numbers": {
+     "revenue_cr": 4.17,
+     "revenue_period": "FY26 (provisional, to 31 March 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 10,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Turnover of ₹416.85 lakh is converted to ₹4.17 crore. The ₹10 crore 'capex' figure is the total acquisition consideration including the loan.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "STAC's turnover of ₹4.17 crore is about 0.5% of TTM sales of ₹767 crore. Its stated value is as an enabler for integrated contracts.",
+    "earnings_effect": "The presentation says it 'could support gradual gross margin improvement' through in-house manufacturing.",
+    "evidence": [
+     {
+      "doc": "F016",
+      "quote": "for acquiring 100% of equity shares of ST Advanced Composites Private Limited (“Target Company”) for a total consideration of about Rs. 10 Crores"
+     },
+     {
+      "doc": "F014",
+      "quote": "The Turnover as per Provisional Financial Statement as on 31 March 2026 is Rs.416.85 lakhs."
+     }
+    ],
+    "watch": "This is a small loss-prone SME that needs further investment to scale."
+   },
+   {
+    "name": "New building, factory and production infrastructure",
+    "kind": "capacity",
+    "what": "The company is building another building and factory, plus production and test infrastructure, ahead of expected volume orders. The presentation plans ₹150 crore of capex over two years. In July 2026 management spoke of ₹150–200 crore or more, and in November it said spending will be 'substantially more', subject to board approval.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Foundation work had started by July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Planning for additional Rs 150 Cr capex over next two years",
+     "market": null
+    },
+    "numbers_note": "₹150 crore is the planned figure in the presentation. Management says the final amount will exceed this.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue capacity is stated for the new facility.",
+    "earnings_effect": "Higher depreciation (up 16.5% in H1 FY27). The investment is made ahead of contracts.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Planning for additional Rs 150 Cr capex over next two years"
+     },
+     {
+      "doc": "T1",
+      "quote": "We're building up another building and factory. That's also in place. It's already going on, and building has started."
+     }
+    ],
+    "watch": "The capacity is built ahead of contracts whose timing management says it cannot control."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-21",
+    "what": "Radar electronics production orders (two orders of ₹332.8 crore and ₹253.0 crore in the Q2 FY27 table). These had largely been counted as negotiated orders already.",
+    "customer": "Bharat Electronics Limited",
+    "value_cr": 585.76,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Data Patterns (India) Limited has received order worth about Rs. 585.76 Crores from M/s. Bharat Electronic Limited for procurement of Radar Electronics."
+   },
+   {
+    "date": "2026-03-15",
+    "what": "Supply of 32 Doppler weather radars (first civilian meteorological customer)",
+    "customer": "India Meteorological Department",
+    "value_cr": 288,
+    "new_segment": true,
+    "doc": "F007",
+    "quote": "The correct details of the Order are Rs.288 Crores for supply of 32 units of Doppler Weather Radars."
+   },
+   {
+    "date": "2026-11-09",
+    "what": "Total fresh orders in Q2 FY27, including the BEL radar orders above and MoD avionics/EW development orders of ₹82.7 crore, ₹70.2 crore and ₹70.2 crore",
+    "customer": "BEL, MoD, NTRO, HAL, BrahMos and others",
+    "value_cr": 929,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We secured fresh orders worth INR1,046 crores during the first half, including INR929 crores in Q2 FY '27, compared with INR167 crores in the corresponding quarter last year."
+   },
+   {
+    "date": "2026-02-06",
+    "what": "Production and development orders for EW suites. The FY26 order table in P2 shows an ECIL EW production order of ₹84.0 crore and an MoD EW development order of ₹65.7 crore.",
+    "customer": "ECIL and Ministry of Defence",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Key wins during the period include large production and development orders for electronic warfare suites from ECIL and the Ministry of Defence"
+   }
+  ],
+  "order_book": {
+   "value_cr": 1742,
+   "as_of": "2026-11-09",
+   "doc": "T1",
+   "quote": "As of April 1, 2026, our order book stood at INR927 crores. As of date, orders on hand are at INR1,742 crores."
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-25",
+    "kind": "acquisition",
+    "with": "ST Advanced Composites Pvt. Ltd.",
+    "what": "100% acquisition of a Chennai advanced-composites maker",
+    "opens": "In-house radomes and composite structures for complete radar and EW systems",
+    "value_cr": 10,
+    "doc": "F016",
+    "quote": "for acquiring 100% of equity shares of ST Advanced Composites Private Limited (“Target Company”) for a total consideration of about Rs. 10 Crores"
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "partnership",
+    "with": "Bharat Forge",
+    "what": "Consortium bidding for production of the AMCA fighter, shortlisted among three to receive the RFP. In December 2026 the exchange sought clarification on a news report of a ₹15,000 crore AMCA win, and the company's response content is not in the documents.",
+    "opens": "A role in fighter-aircraft production programmes as a full avionics and electronics partner",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have partnered with Bharat Forge to bid for the AMCA production and are one of the three shortlisted to get the RFP."
+   },
+   {
+    "date": "2026-11-09",
+    "kind": "technology_tie_up",
+    "with": "Unnamed British company",
+    "what": "Co-investment in radars",
+    "opens": "Radar products for worldwide markets",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are also co-investing in some radars with a British company."
+   },
+   {
+    "date": "2026-02-06",
+    "kind": "partnership",
+    "with": "Unnamed European partner",
+    "what": "Joint offer of infrared search and track and missile approach warning sensors for LCA Mk2",
+    "opens": "Infrared and electro-optical sensors for fighter aircraft",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We're also offering the advanced sensors like infrared search and track and missile approach warning system for LCA Mark 2 in partnership with a European partner Made in India content."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Rising defence capital budgets aimed at radars, EW and advanced electronics",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T4",
+    "quote": "The recent Union budget has also reinforced the government's long-term commitment to defence modernization and indigenization with a meaningful increase in capital procurement."
+   },
+   {
+    "condition": "More frequent and larger Acceptances of Necessity (AoNs) for defence procurement",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The Acceptance of Necessity, AoNs are getting released every 2 months, which is going to be much higher than what was the previous year's numbers."
+   },
+   {
+    "condition": "Higher defence spending abroad because of geopolitics, opening export demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We believe that our revenue from exports will increase starting this year as most countries are increasing their spend on defence given the present geopolitical situation."
+   },
+   {
+    "condition": "Slow government approval and processing delaying negotiated orders and deliveries",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "These are things which is beyond our control. The processing of the order takes some time."
+   },
+   {
+    "condition": "Price competition from foreign OEMs in tenders",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "But some foreigner may try to invest or they finally give a lower support price, which we may not be able to be even in."
+   }
+  ],
+  "summary": "Data Patterns is a radar, EW and avionics electronics maker going through a weak patch: TTM sales are ₹767 crore against ₹919 crore a year earlier, and H1 FY27 EBITDA margin was 25% against guidance of 35–40%. Management still holds to 20–25% FY27 growth, which requires executing roughly half of its ₹1,742 crore order book in H2. What is genuinely new is mostly in development: counter-drone systems (first orders, 'several hundred crores' hoped for this year), Su-30 jammer pods and EW suites (contracts sized at ₹7,000 crore but about two years away), a decision announced in November 2026 to build its own satellites, a push to sell complete systems directly to the MoD (a stated ₹40,000 crore addressable market), and a first civilian customer, IMD, with a ₹288 crore weather-radar order. The small STAC composites acquisition (₹4 crore turnover) and new factory capex support this shift. Today none of the development products contributes measurable revenue. Exports have actually shrunk, to a ₹32 crore order book. The heavy development spending is expensed and is already pressing margins, while the payoff depends on qualification, flight trials and government tender timing that has slipped repeatedly (BrahMos seeker, HAWK radar software, negotiated orders).",
+  "nothing_new_because": null
+ }
+}

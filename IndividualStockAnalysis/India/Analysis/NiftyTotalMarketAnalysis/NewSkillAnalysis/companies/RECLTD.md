@@ -185,9 +185,11 @@ From the documents:
 - *call of 4 Nov 2026* — “Recently, Government of India has announced a INR1.85 lakh crores project for strengthening the transmission sector of the country.”
 - *call of 4 Nov 2026* — “So as far as forex losses are concerned, we have already taken hit for forex liability and we don't see any new major hit on forex part.”
 
+**Across the industry** (Financial Institution): of the 6 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|

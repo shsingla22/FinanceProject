@@ -1,0 +1,810 @@
+{
+ "symbol": "SETL",
+ "stamp": "5e5a109506399b46be0409934851f1ad",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:19:43",
+ "usage": {
+  "input": 126824,
+  "output": 15359,
+  "seconds": 123
+ },
+ "cost_usd": 0.814476,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 964.0,
+   "sales_prev_ttm_cr": 662.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 297.0,
+   "sales_growth_latest_quarter": 0.6229508196721312,
+   "opm_pct": 17.0,
+   "industry": "Industrial Products",
+   "broad_industry": "Industrial Manufacturing",
+   "market_value_rank": 648
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854384",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106735584",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106632148",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106528951",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106440568",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106846710",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728625",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "General Updates — Execution of Share Purchase Agreement with C2C Engineering Private Limited and its Shareholders",
+    "doc_id": "106445412",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Agreements — SHA entered and the completion of acquisition of 51% shareholding in C2C Engineering Private Limited",
+    "doc_id": "106450269",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Name Change — Standard Glass Lining Technology Limited has informed the Exchange that the name has been changed from Standard Glass Lining Technology Limited to Standard Engineering Technology Limited",
+    "doc_id": "106480704",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Revised CA Certificate pursuant to Name Change of the Company - Pursuant to Regulations 30 and 45 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106491653",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Name and Symbol Change — SGLTL: Members of the Exchange are hereby informed that the name of Standard Glass Lining Technology Limited shall be changed to Standard Engineering Technology Limited and symbol be changed to SETL w.e.f. January 19, 2026.",
+    "doc_id": "106494925",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Action(s) initiated or orders passed — receipt of Assessment Order",
+    "doc_id": "106496296",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Board meeting held on February 05, 2026.",
+    "doc_id": "106521228",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Outcome of Board Meeting — Standard Engineering Technology Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106521287",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-05",
+    "title": "Press Release — a press release dated February 05, 2026, titled \"Press Release\".",
+    "doc_id": "106521377",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "General Updates — the press/Media Release on the New Logo Launch",
+    "doc_id": "106532620",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — Execution of Distribution Agreement for Exports of the Company Middle East Region",
+    "doc_id": "106550506",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Action(s) initiated or orders passed — the Order in Form GST DRC-07 issued under Section 74 of the CGST/TGST Act, 2017",
+    "doc_id": "106575089",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — incorporation of Subsidiary Company",
+    "doc_id": "106619281",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Standard Engineering Technology Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622069",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \" Press Release for Q4 FY26\".",
+    "doc_id": "106622208",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106622539",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106622765",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 25, 2026.",
+    "doc_id": "106673904",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Addendum — Addendum to the Investors Presentation dated June 25, 2026 in relation to the Proposed Acquisition of GScale Energy Private Limited",
+    "doc_id": "106678777",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 06, 2026 for strategic investment in M/s. GL HAKKO Co., Ltd., a Japan Company.",
+    "doc_id": "106688058",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \"Release in connection with the strategic investment by STANDARD ENGINEERING TECHNOLOGY LIMITED (formerly known as Standard Glass Lining Technology Limited) ( Company ) in GL HAKKO Co., Ltd., Japan\".",
+    "doc_id": "106688319",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 11, 2026 about preferential issue of equity shares and other matters for shareholders' approval.",
+    "doc_id": "106694792",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — the updates on Acquisition of GL HAKKO Co., Ltd.",
+    "doc_id": "106710141",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-30",
+    "title": "General Updates — General Updates on Acquisition of 33.55% in M/s. GScale Energy Private Limited",
+    "doc_id": "106717999",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Standard Engineering Technology Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728377",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Press Release\".",
+    "doc_id": "106728447",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756467",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — GScale Energy Private Limited is a Subsidiary of the Company with effective from 28/09/2026.",
+    "doc_id": "106799193",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "General Updates — General Updates_Receipt of In-principle Approval",
+    "doc_id": "106806369",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — Clarification sought by the NSE",
+    "doc_id": "106810363",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 16, 2026.",
+    "doc_id": "106819704",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Standard Engineering Technology Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846525",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Press Release on the Financial Results for the Quarter and Half Yearly ended September 30,2026\".",
+    "doc_id": "106847024",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — Execution of a Memorandum of Understanding by GScale Energy Private Limited, a subsidiary of the Company, with Schneider Electric India Private Limited",
+    "doc_id": "106877479",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Agreements — Announcement on the Memorandum of Understanding between GScale Energy Private Limited, a subsidiary of the Company, and Schneider Electric India Private Limited",
+    "doc_id": "106877482",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106882955",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Standard Engineering Technology Limited (SETL), formerly Standard Glass Lining Technology, makes process equipment for drug and chemical plants and increasingly sells complete plants. It has 180+ products, including glass-lined reactors, metal reactors, dryers, heat exchangers and storage tanks, and offers turnkey engineering from concept to commissioning. Its customers are mainly pharmaceutical companies (about 70-75% of revenue in recent quarters, around half of the order book from CDMOs), chemical companies (about 19-20%) and others. Nearly all sales are domestic: exports were 6.5% in FY26 and 2.6% in H1 FY27. All reported revenue is still from one line of business, 'Engineering & Technology Solutions'; the new AI datacenter segment (GScale) has not yet contributed. Sales were ₹774 crore in FY26 and ₹964 crore in the last four quarters to September 2026.",
+  "new": [
+   {
+    "name": "GScale Energy – AI datacenter power and cooling equipment",
+    "kind": "business_line",
+    "what": "SETL bought 33.55% of GScale Energy for ₹125 crore cash. GScale became a subsidiary on 28 September 2026 through board control, and a share swap awaiting exchange approval will take the stake to 51%. GScale will make liquid-cooling 'secondary fluid network' (SFN) piping, power distribution products and switchgear for AI datacenters, and will also take turnkey datacenter build contracts. Machinery is ordered. SFN production is targeted from 15 December 2026 and power products from 15 January 2027, in a leased facility of about 2.73 lakh sq ft that is expanding to about 4 lakh sq ft. No firm orders have been disclosed: the company has submitted a tender to one MNC, says it has 10+ inquiries, and GScale signed an MoU with Schneider Electric in December 2026.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 25 June 2026; 33.55% stake completed 30 July 2026; subsidiary from 28 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 487,
+     "target": "more than INR250 crores revenue from GScale in Q4 FY '27, subject to timely production readiness and project execution",
+     "market": "India datacenter capacity of about 1.6 GW (T1), with 16 to 18 GW announced; about INR1 lakh crores of spend per 1 GW, of which about 65% goes to products (T2)"
+    },
+    "numbers_note": "₹487 crore is the stated phased programme, of which ₹125 crore cash plus a share swap of about ₹64-65 crore buys the stake. The timing has slipped. In August (T2) management expected operations from November and ₹250 crore over about four months. In November (T1) the start moved to 15 December and 15 January, with ₹250 crore targeted in Q4 FY27 alone.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management targets more than ₹250 crore in a single quarter (Q4 FY27). That is a run-rate of about ₹1,000 crore a year, roughly equal to the trailing ₹964 crore of total sales. Even in FY27 the target is ₹250 crore out of ₹1,450 crore of guided group revenue, about 17%. Management declined to confirm a ₹1,000 crore full-year figure, so the band rests entirely on an unproven target.",
+    "earnings_effect": "Management expects GScale EBITDA of 20-25%, against 17.3% in the core business. The investment phase is already costing earnings: deploying fixed deposits into GScale and GL Hakko cut interest income, PAT margin fell to 9.5% in Q2 FY27 from 10.9%, and the company booked a ₹1.9 crore share of loss from an associate.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "As communicated earlier, we are targeting more than INR250 crores revenue from GScale in Q4 FY '27, subject to timely production readiness and project execution."
+     },
+     {
+      "doc": "T1",
+      "quote": "For GScale, we are expecting EBITDA anywhere between 20% to 25%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Recently, we qualified to participate in a tender from one MNC."
+     }
+    ],
+    "watch": "There are no signed orders, the start date has already slipped by about a month, and ₹250 crore in the first quarter of production is a very steep ramp for a business that has never sold anything."
+   },
+   {
+    "name": "GL Hakko (Japan) stake – glass-lining technology and path to majority ownership",
+    "kind": "acquisition",
+    "what": "SETL invested about ₹71 crore for 19.19% of GL Hakko, the Japanese glass-lining partner it has worked with for about ten years. It has the right to subscribe to a further 31.88% for ₹116.7 crore within three years, which would take it to 51.07%. The money funds GL Hakko capacity for glass-lined heat exchangers, semiconductor-grade equipment and a clean room. SETL plans to take majority ownership once GL Hakko's revenue grows from about ₹200 crore to ₹400 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Phase I completed July 2026",
+    "numbers": {
+     "revenue_cr": 200,
+     "revenue_period": "current (as stated in the August 2026 call)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 71,
+     "target": "GL Hakko revenue INR200 crores become a INR400 crores revenue ... Once that revenue they reach, we are going to acquire another 32%",
+     "market": "Combined addressable market of US$3.5 Bn plus"
+    },
+    "numbers_note": "₹200 crore is GL Hakko's own revenue and is not consolidated at a 19.19% stake. The US$3.5 bn market is about ₹29,750 crore at 85 per US$; the document gives no rupee rate.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "GL Hakko would be consolidated only after the stake reaches 51.07%, which is conditioned on its revenue reaching ₹400 crore. That figure equals about 41% of today's ₹964 crore in sales. Set against a group guided to ₹1,450 crore in FY27 and growing, it would be roughly 10-25%.",
+    "earnings_effect": "Not stated for GL Hakko itself. Management says the unique glass products will lift margins slightly.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "Right to acquire a further 31.88% for INR 116.7 Crores (Japanese Yen 1,978 million), taking the aggregate stake to 51.07% within three years at the same per-share valuation."
+     },
+     {
+      "doc": "T2",
+      "quote": "Our target is currently GL Hakko revenue INR200 crores revenue is there."
+     }
+    ],
+    "watch": "Consolidation depends on GL Hakko doubling its revenue and on regulatory approval for Phase II; until then it is a minority investment with no consolidated sales."
+   },
+   {
+    "name": "Glass-lined shell and tube heat exchangers",
+    "kind": "product",
+    "what": "These heat exchangers are built with GL Hakko technology: about 80% of the work is done in Japan and 20% in India. They replace graphite and alloy exchangers, and the company says it is the only maker in India. As of May 2026 over 200 units were in the order book and 100 had been delivered. Indian assembly started in April 2026, with full-scale manufacturing from July 2026. Customers include SRF and Sai Life, the latter with a single 45-unit order.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched in 2025",
+    "numbers": {
+     "revenue_cr": 5,
+     "revenue_period": "Q3 FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "First quarter at least 100 - each month 100-150 we are planning to sell.",
+     "market": "India INR2,000 crores; globally USD2 billion"
+    },
+    "numbers_note": "Stated capacity differs between calls: 300 units a month in T4 and 200 a month in T3. The average price was given as about ₹12 lakh per unit (T4). India capex was stated as ₹10-15 crore (T5). The US$2 bn global market is about ₹17,000 crore at 85 per US$.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Selling the planned 100-150 units a month at the stated ₹12 lakh average would give about ₹144-216 crore a year. That would be about 10-15% of FY27 guided group revenue of ₹1,450 crore and less of a larger future base. Actual revenue was only about ₹5 crore a quarter in Q3 FY26, so a lower band is used.",
+    "earnings_effect": "Management expects a higher margin than the company average, with PAT of 15-18% once the units are assembled in India, against a group PAT margin of about 10%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our shell and tube glass-lined heat exchangers developed with our Japanese partner GL HAKKO now have over 200 units in the order book, with 100 already successfully delivered."
+     },
+     {
+      "doc": "T5",
+      "quote": "And once the heat exchanger is started assembling in India, margins are going to, I'm expecting at the minimum, PAT going to 15%, 18% in one heat exchanger."
+     }
+    ],
+    "watch": "Sales so far are small, depend on supply from Japan, and the stated capacity and volume targets have varied between calls."
+   },
+   {
+    "name": "Conductivity-glass and semiconductor-grade (low-leaching) glass-lined reactors",
+    "kind": "technology",
+    "what": "Using GL Hakko glass imported from Japan, SETL makes conductive-glass reactors that improve static safety. It also makes ultra-low-leaching reactors for electronic-grade and semiconductor chemicals, a market it did not previously serve. Units have been supplied to Hetero and Sun Pharma and ordered by Laurus Labs, and a large pilot-plant order came from an electronic-chemicals maker. A formal launch in India and global markets is planned for April 2027, with distributor IPP for Europe and the US.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First units supplied during FY26; formal launch planned April 2027",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "From April 2027, we will officially launch conductivity glass-lined reactors in India and global markets.",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or market size for these reactors.",
+    "earnings_effect": "Management says margins will increase slightly with these unique products but gives no figure.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "From April 2027, we will officially launch conductivity glass-lined reactors in India and global markets."
+     },
+     {
+      "doc": "T2",
+      "quote": "This already we got one big order, not inquiry, big order from one of top client in India."
+     }
+    ],
+    "watch": "The critical glass is made only in Japan and no technology transfer to India is agreed, so supply and scale depend on GL Hakko."
+   },
+   {
+    "name": "Turnkey plant engineering through C2C Engineering and Scigenics acquisitions",
+    "kind": "acquisition",
+    "what": "SETL bought 51% of C2C Engineering for ₹12.25 crore, completed in November 2025. C2C brings in-house process, civil, HVAC, electrical and instrumentation design. SETL also acquired Scigenics, which makes bioprocess and fermentation systems. Together they let SETL design and deliver whole plants rather than single equipment, and add a biotechnology end-market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Acquisitions completed in Q3 FY26 (November 2025)",
+    "numbers": {
+     "revenue_cr": 44,
+     "revenue_period": "FY26 (C2C about ₹24 crore plus Scigenics about ₹20 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 46,
+     "order_value_cr": null,
+     "capex_cr": 12.25,
+     "target": "next year we are targeting INR60 crores (C2C); Scigenics also we are going to touch INR60 crores",
+     "market": null
+    },
+    "numbers_note": "The ₹46 crore order book is C2C's only (stated as ₹46-47 crore). The Scigenics FY26 figure was stated loosely as 'INR20 crores something'. ₹12.25 crore is the price of the C2C stake, not capex.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY27 targets for both units total ₹120 crore, about 8% of FY27 guided revenue of ₹1,450 crore.",
+    "earnings_effect": "Management says margins are similar to the group's ('Similar, similar margins') and that selling complete solutions earns better prices than selling equipment alone.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This year actually we finished with INR24 crores. And next year we are targeting INR60 crores is possible, INR60 crores."
+     },
+     {
+      "doc": "F002",
+      "quote": "With the acquisition of 51% of the issued and paid-up share capital, the Target Company has become a Subsidiary of the Company and the acquisition stands completed and effective."
+     }
+    ],
+    "watch": "These are small businesses, and the targets imply nearly tripling revenue in one year."
+   },
+   {
+    "name": "Export push through distribution partners (US/Europe, Middle East, South-East Asia)",
+    "kind": "geography",
+    "what": "Exports rose from 0.4% of sales in FY24 to 6.5% in FY26 through resellers: IPP for the US and Europe, API Pharma for the Middle East, and Biocon Solutions for South-East Asia. The company also set up a US subsidiary. Management says US and European inquiries have risen sharply and a US$8-9 million order is pending. It targets 20-30% of consolidated sales from exports within 2-3 years.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "IPP tie-up about two years ago; API Pharma agreement March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 2.6,
+     "growth_pct": null,
+     "order_book_cr": 30,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are targeting exports of maybe 20% to 30% in the coming 2 to 3 years",
+     "market": null
+    },
+    "numbers_note": "The 2.6% share is for H1 FY27. The ₹30 crore export order book is as of May 2026 (T3). The pending US$8-9 million order is not yet won; it would be about ₹68-77 crore at 85 per US$.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets 20-30% of sales from exports in 2-3 years and 7-8% in FY27. Its record of missing export guidance argues for the lower part of that range: it guided 12-13% for FY26 and delivered 6.5%.",
+    "earnings_effect": "Management says export prices and margins are higher than domestic, without giving numbers.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And ultimately, we are targeting exports of at least 20% to 30% in the coming 2 to 3 years."
+     },
+     {
+      "doc": "F011",
+      "quote": "the Company has entered into a Target-Based Conditional Distribution Agreement with API Pharma Pharmaceutical Trading L.L.C, for the Middle East Region as part of its export expansion strategy."
+     }
+    ],
+    "watch": "Export shipments have repeatedly slipped between quarters and the share fell to 2.6% in H1 FY27."
+   },
+   {
+    "name": "36-acre greenfield campus for heavy engineering, oil and gas, and nuclear",
+    "kind": "capacity",
+    "what": "SETL is building a new 36-acre campus at a stated capex of ₹130 crore. It will be able to handle 100 mm fabrication and 100-ton cranes, against 60 mm and 60 tons today. Management says this opens oil and gas, nuclear engineering and heavy precision engineering, sectors the company does not serve at scale. The first 50% is due from April 2027 and the second phase from April 2028, with nuclear entry expected in FY28.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Construction started by May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "Once Greenfield project is completed, that is another INR2,000 crores capacity.",
+     "market": null
+    },
+    "numbers_note": "₹2,000 crore is stated revenue capacity, not a sales target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company states capacity but no revenue target for the new sectors.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "This facility will open the door to oil and gas, nuclear engineering, food and beverages, and heavy precision engineering sectors we are not currently serving at scale."
+     }
+    ],
+    "watch": "No orders in oil and gas or nuclear have been disclosed, and the plant is not yet operating."
+   },
+   {
+    "name": "Pre-cast pharma building blocks (Standard Projects subsidiary)",
+    "kind": "business_line",
+    "what": "SETL incorporated Standard Projects Private Limited (75% owned) in May 2026 to build pre-cast production blocks for pharma and chemical clients. The aim is to finish whole plants in 12-14 months and avoid delays when buildings are late. The company says it will not do conventional civil construction or work for other industries.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Subsidiary incorporated 12 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order or target figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Now we are started pre-cast buildings, so the project speed is going to increase and our deliveries also going to be faster."
+     }
+    ],
+    "watch": "Civil construction is outside the company's track record and could tie up working capital."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-02-05",
+    "what": "Single order for 45 glass-lined shell and tube heat exchangers",
+    "customer": "Sai Life",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "Sai Life given recently big orders. And I think single order we received 45 numbers"
+   },
+   {
+    "date": "2026-02-05",
+    "what": "Large order for conductivity glass-lined reactors",
+    "customer": "Laurus Labs",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "And recently, Laurus Labs given one big order."
+   },
+   {
+    "date": "2026-08-06",
+    "what": "Large pilot-plant order for low-leaching glass-lined reactors for electronic chemicals",
+    "customer": "Undisclosed top Indian client producing electronic chemicals",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "This already we got one big order, not inquiry, big order from one of top client in India."
+   },
+   {
+    "date": "2026-11-05",
+    "what": "Significant orders from CDMO customers for the core engineering business",
+    "customer": "CDMO customers (undisclosed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We have received significant orders from CDMO customers and our visibility for the future orders is very strong."
+   }
+  ],
+  "order_book": {
+   "value_cr": 1000,
+   "as_of": "2026-11-05",
+   "doc": "T1",
+   "quote": "I think now almost INR1,000 crores order book we have."
+  },
+  "partnerships": [
+   {
+    "date": "2026-07-30",
+    "kind": "acquisition",
+    "with": "GScale Energy Private Limited",
+    "what": "Acquired 33.55% for ₹125 crore cash; subsidiary from 28 September 2026; share swap pending to reach 51%",
+    "opens": "AI datacenter power, cooling and turnkey build",
+    "value_cr": 125,
+    "doc": "F024",
+    "quote": "Consequent upon the completion of the above, the Company now holds 33.55% of the paid-up equity share capital of M/s. GScale Energy Private Limited."
+   },
+   {
+    "date": "2026-07-24",
+    "kind": "acquisition",
+    "with": "GL HAKKO Co., Ltd., Japan",
+    "what": "19.19% stake for about ₹70-71 crore, with a right to rise to 51.07%",
+    "opens": "Japanese glass-lining technology, heat exchangers, conductivity and semiconductor-grade glass",
+    "value_cr": 71,
+    "doc": "F023",
+    "quote": "Accordingly, Phase I of the strategic investment stands completed and the Company has acquired 19.19% of the issued, subscribed and paidup share capital of the Target Company."
+   },
+   {
+    "date": "2026-12-02",
+    "kind": "mou",
+    "with": "Schneider Electric India Private Limited",
+    "what": "MoU for GScale to manufacture power systems and modular solutions",
+    "opens": "Access to a global OEM's products for AI datacenter power systems",
+    "value_cr": null,
+    "doc": "F034",
+    "quote": "for a strategic partnership to manufacture advanced power systems and modular solutions for India’s AI datacenters at GScale’s upcoming manufacturing facility in Hyderabad."
+   },
+   {
+    "date": "2026-12-09",
+    "kind": "mou",
+    "with": "Government of Telangana",
+    "what": "MoU executed by GScale; no details given",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F036",
+    "quote": "Memorandum of Understanding executed by GScale Energy Private Limited, a subsidiary of the Company, with the Government of Telangana"
+   },
+   {
+    "date": "2026-03-05",
+    "kind": "partnership",
+    "with": "API Pharma Pharmaceutical Trading L.L.C",
+    "what": "Target-based distribution agreement with a 3-year performance period, extendable to 10 years",
+    "opens": "Exports to the Middle East",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "the Company has entered into a Target-Based Conditional Distribution Agreement with API Pharma Pharmaceutical Trading L.L.C, for the Middle East Region as part of its export expansion strategy."
+   },
+   {
+    "date": "2025-11-19",
+    "kind": "acquisition",
+    "with": "C2C Engineering Private Limited",
+    "what": "51% stake for ₹12.25 crore",
+    "opens": "In-house plant design and multidisciplinary engineering for turnkey projects",
+    "value_cr": 12.25,
+    "doc": "F002",
+    "quote": "With the acquisition of 51% of the issued and paid-up share capital, the Target Company has become a Subsidiary of the Company and the acquisition stands completed and effective."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Scigenics (India) Private Limited",
+    "what": "Acquisition completed in Q3 FY26",
+    "opens": "Bioprocess, fermentation and life-science systems",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We successfully completed the acquisition of Scigenics India Private Limited, significantly strengthening our position of bioprocess, fermentation and life science systems."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "CDMO and large pharma companies are expanding capacity in India",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "CDMO companies are investing in new manufacturing facilities and expanding their existing facilities and capacities."
+   },
+   {
+    "condition": "Shortage of datacenter equipment supply in India",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So supply chain is the biggest problem."
+   },
+   {
+    "condition": "India's sovereign data mandate is driving datacenter capacity growth",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But when it comes to India, India has its own sovereign cloud and sovereign data mandate."
+   },
+   {
+    "condition": "Volatile and rising metal prices squeezed margins in Q4 FY26",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Because today metal cost is X, tomorrow is X plus one."
+   },
+   {
+    "condition": "Smaller pharma companies are not spending on capex",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "Small clients still struggling."
+   }
+  ],
+  "summary": "SETL's core business, process equipment and turnkey plants for pharma and chemical companies, is growing about 50% on CDMO demand, but the genuinely new thing is GScale Energy. GScale is a newly controlled subsidiary making power and cooling equipment for AI datacenters, and it has no revenue or signed orders yet. Management targets more than ₹250 crore from GScale in Q4 FY27 alone, a run-rate roughly equal to the company's trailing ₹964 crore of sales, with expected EBITDA margins of 20-25% against 17.3% in the core. Production start has slipped from November to mid-December 2026 and mid-January 2027. Alongside this, the 19.19% stake in GL Hakko (with a path to 51%) brings Japanese glass technology behind glass-lined heat exchangers (about ₹5 crore a quarter so far, with higher stated margins) and conductivity and semiconductor-grade reactors (first orders). The C2C and Scigenics acquisitions (about ₹44 crore of FY26 revenue, targeting ₹120 crore) and the export drive (2.6% of H1 FY27 sales against a 20-30% target) are smaller adjacent steps. Near-term earnings are already diluted, since cash moved out of interest-bearing deposits into these stakes before they earn anything. The stated order book has also come down from ₹1,400 crore in August to about ₹1,000 crore in November. The main unproven points are whether GScale converts inquiries into orders and ramps at the speed promised, and whether export targets that have repeatedly been missed are reached.",
+  "nothing_new_because": null
+ }
+}

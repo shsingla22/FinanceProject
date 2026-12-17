@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## ICIL — Indo Count Industries Ltd.
 
@@ -21,23 +21,21 @@
 |---|---:|---:|---:|
 | Sales (₹ cr) | 3,557 | 4,151 | 4,141 |
 | Sales growth (%) | 18.1 | 16.7 | -0.2 |
-| Operating profit (₹ cr) | 562 | 535 | 392 |
-| Operating profit margin (%) | 15.8 | 12.9 | 9.5 |
-| PAT (₹ cr) | 338 | 246 | 127 |
-| PAT growth (%) | 22.0 | -27.2 | -48.4 |
-| PAT margin (%) | 9.5 | 5.9 | 3.1 |
-| EPS (₹) | 17.1 | 12.4 | 6.4 |
+| Operating profit (₹ cr) | 562 | 538 | 394 |
+| Operating profit margin (%) | 15.8 | 13.0 | 9.5 |
+| PAT (₹ cr) | 338 | 250 | 127 |
+| PAT growth (%) | 22.0 | -26.0 | -49.2 |
+| PAT margin (%) | 9.5 | 6.0 | 3.1 |
+| EPS (₹) | 17.1 | 12.6 | 6.4 |
 | Cash from operations (₹ cr) | 146 | 394 | 573 |
 | Free cash flow (₹ cr) | 11.0 | 143 | 372 |
 | ROCE (%) | 18.0 | 14.0 | 8.0 |
-| ROE (%) | 16.2 | 10.8 | 5.4 |
-| Borrowings (₹ cr) | 956 | 1,449 | 1,342 |
+| ROE (%) | 16.2 | 11.0 | 5.4 |
+| Borrowings (₹ cr) | 956 | 1,448 | 1,342 |
 | Debt / equity (x) | 0.5 | 0.6 | 0.6 |
 | Working-capital days | 74.0 | 58.0 | 77.0 |
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/ICIL.csv (consolidated, screener.in); growth, margins and ratios computed here.*
-
-**Share price since the announcement:** ₹304.21 on 2026-02-12 (the close before) → ₹590.05 on 2026-11-26: **+94.0%**; Nifty 500 +1.8% over the same days. Unadjusted closes from the NSE bhavcopy.
 
 ### 3. Track record — the outgoing management
 
@@ -48,12 +46,12 @@ When they took the seat is not in the documents or annual reports on file, so no
 | Mar 2020 → Mar 2025 | At the start | At the end | Change |
 |---|---:|---:|---|
 | Sales (₹ cr) | 2,080 | 4,151 | +14.8% a year over 5 years |
-| Operating profit (₹ cr) | 183 | 535 | +23.9% a year over 5 years |
-| PAT (₹ cr) | 73.0 | 246 | +27.5% a year over 5 years |
-| Operating profit margin (%) | 8.8 | 12.9 | +4.1 pts |
+| Operating profit (₹ cr) | 183 | 538 | +24.1% a year over 5 years |
+| PAT (₹ cr) | 73.0 | 250 | +27.9% a year over 5 years |
+| Operating profit margin (%) | 8.8 | 13.0 | +4.2 pts |
 | ROCE (%) | 15.0 | 14.0 | -1.0 pts |
-| ROE (%) | 7.4 | 10.8 | +3.4 pts |
-| Borrowings (₹ cr) | 349 | 1,449 | +1,100 |
+| ROE (%) | 7.4 | 11.0 | +3.6 pts |
+| Borrowings (₹ cr) | 349 | 1,448 | +1,099 |
 
 ### 4. Track record — the incoming management
 

@@ -1,0 +1,535 @@
+{
+ "symbol": "SGMART",
+ "stamp": "710abf28129f845546a09ab6a32c1e2f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:11:36",
+ "usage": {
+  "input": 85609,
+  "output": 12772,
+  "seconds": 103
+ },
+ "cost_usd": 0.5978760000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6338.0,
+   "sales_prev_ttm_cr": 5778.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1562.0,
+   "sales_growth_latest_quarter": -0.08333333333333337,
+   "opm_pct": 4.6,
+   "industry": "Trading - Metals",
+   "broad_industry": "Metals & Minerals Trading",
+   "market_value_rank": 608
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106834675",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106706448",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613068",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106508273",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-27",
+    "title": "Investor presentation",
+    "doc_id": "106830419",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-20",
+    "title": "Investor presentation",
+    "doc_id": "106703366",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — SG Mart Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106505969",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Press Release — a press release dated January 23, 2026, titled \"Q3FY26 Result Highlights\".",
+    "doc_id": "106505996",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Outcome of Board Meeting — SG Mart Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106608152",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Press Release — a press release dated May 04, 2026, titled \"Q4FY26 Result Highlights\".",
+    "doc_id": "106608162",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106644082",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Action(s) initiated or orders passed — SG Mart Limited has informed the Exchange -Update in relation to proceedings before the Hon ble Delhi High Court regarding stamp duty matter",
+    "doc_id": "106649612",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — SG Mart Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106703333",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Mr Sanjay Gupta as Chairman & Managing Director of the company w.e.f. July 20, 2026.",
+    "doc_id": "106703347",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Mr Rohan Gupta as Executive Director of the company w.e.f. July 20, 2026.",
+    "doc_id": "106703348",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Mr Chakram Kumar Singh as Non- Executive Director of the company w.e.f. July 20, 2026.",
+    "doc_id": "106703349",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Appointment — Appointment of Ms Shruti Shrivastava as Non- Executive Independent Director of the company w.e.f. July 20, 2026.",
+    "doc_id": "106703350",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106703360",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Press Release — a press release dated July 20, 2026, titled \"Q1FY27 Result Highlights\".",
+    "doc_id": "106703365",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Production at Jaipur Unit",
+    "doc_id": "106712365",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Appointment — Appointment of Mr Jitendra Agarwal as an Additional Director (Non- Executive Independent Director) of the Company w.e.f. October 10, 2026.",
+    "doc_id": "106813635",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Outcome of Board Meeting — SG Mart Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106830380",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106830399",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Press Release — a press release dated October 27, 2026, titled \"Q2FY27 Result Highlights\".",
+    "doc_id": "106830418",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "SG Mart processes and distributes steel. It sells processed hot-rolled sheets and plates through its own service centres (8 operational, including Dubai), makes steel profiles and solar module mounting structures, and sells accessories, mainly to SMEs and MSMEs, EPC firms, independent power producers and dealers. In Q2 FY27, revenue of ₹1,562 crore split as follows: service centres (merged with the old B2B metal trading) ₹1,250 crore, about 80%; steel profiles ₹202 crore, about 13%; solar structures ₹88 crore, about 6%; others ₹21 crore, about 1%. The company has moved from pure steel trading to 'trading plus manufacturing'. Q2 FY27 EBITDA was ₹72 crore at a 4.6% margin.",
+  "new": [
+   {
+    "name": "Steel profiles sold under the APL Apollo brand",
+    "kind": "business_line",
+    "what": "These are roll-formed steel profiles: strut channels, Z/C purlins, racking profiles, cable trays and door frames, with roofing profiles to come. They are sold under the group's APL Apollo brand through about 1,200 dealers and distributors. Sales started in Q4 FY26 at 7,000 tonnes and reached 26,000 tonnes and ₹202 crore in Q2 FY27. This is already the second-largest and fastest-growing segment, and its margin per tonne is about double the service-centre business.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Q4 FY26 (first product launched around December 2025 to January 2026)",
+    "numbers": {
+     "revenue_cr": 202.4,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 13.0,
+     "growth_pct": 43.1,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "500,000 ton from the steel profiles (long-term vision); around 300,000 ton of annual volume from the other steel profile structures in three years",
+     "market": "Strut channels INR 2,500 Cr, Z/C purlins INR 2,800 Cr, racking profiles INR 1,750 Cr, cable trays INR 3,500 Cr (company presentation)"
+    },
+    "numbers_note": "Revenue converted from ₹2,024 million. Growth is quarter on quarter, from ₹141.4 crore in Q1 FY27. H1 FY27 revenue was ₹343.8 crore on 44,000 tonnes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The H1 FY27 run-rate of about ₹688 crore a year is already about 11% of the ₹6,338 crore trailing sales. Management targets about 300,000 tonnes in three years against roughly 88,000 tonnes annualised now, at a realisation of about ₹78,000 per tonne (₹2,024m ÷ 26k t). That points to the upper part of the band even if total sales grow.",
+    "earnings_effect": "Margin is higher than the core business: EBITDA of ₹4,000–5,000 per tonne versus about ₹2,000 per tonne in service centres. Margins should rise further once in-house coated steel arrives. Earlier calls cited ₹5,000–8,000 per tonne, so the latest stated range is lower.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Then in the profile business, so one is the steel profiles which are sold through distribution channel, there we are making INR4,000 to INR5,000, and in the solar structures we are generating INR3,000 to INR4,000."
+     },
+     {
+      "doc": "T3",
+      "quote": "So we started that business and did a volume of around 7,000 tons with good margins, as it is being sold in the APL Apollo brand and in the group distribution network."
+     }
+    ],
+    "watch": "Per-tonne margins quoted by management have drifted down from ₹5,000–8,000 to ₹4,000–5,000, and the growth depends on group dealer pull-through."
+   },
+   {
+    "name": "Solar module mounting structures",
+    "kind": "business_line",
+    "what": "The company makes ground-mounted solar module mounting structures for independent power producers and solar EPC firms, from plants in Ghaziabad, Raipur and Pune. The business began in FY26 and sold 40,000 tonnes (₹306 crore) that year. Volume has since slipped to about 11,000 tonnes a quarter because of coated-steel shortages, rising steel prices and land-acquisition delays at customers. The order book is now more than 50,000 tonnes after heavy booking in October 2026.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Q1 FY26",
+    "numbers": {
+     "revenue_cr": 88.3,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 5.7,
+     "growth_pct": 44.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "around 300,000 ton of annual volume from renewables structures (three-year view); 500,000 ton from solar structures (long-term vision)",
+     "market": "Solar Module Mounting Structures INR 3,300 Cr, 0.5 MTPA (presentation); management also said the market is around 50,000 tons a month"
+    },
+    "numbers_note": "Revenue converted from ₹883 million. Growth is year on year, from ₹61.1 crore in Q2 FY26; quarter on quarter it was +7%. The order book is stated only in tonnes.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The current run-rate of about 50,000 tonnes a year at about ₹80,000 per tonne is roughly ₹350 crore, about 5.5% of trailing sales of ₹6,338 crore. The 300,000-tonne target would be far larger, but delivery has lagged badly: FY27 guidance of 130,000–150,000 tonnes compares with a 50,000-tonne run-rate.",
+    "earnings_effect": "Margin is higher than service centres: EBITDA of ₹3,000–4,000 per tonne now. Management says backward integration into coated steel could lift profile and solar margins by ₹3,000–4,000 per tonne.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have order book of more than 50,000 tons currently."
+     },
+     {
+      "doc": "T3",
+      "quote": "So put together, we should be around 130,000 to 150,000 tons for the full year, okay, in terms of renewable structures."
+     }
+    ],
+    "watch": "Volumes fell from 17,000 tonnes in Q3 FY26 to 11,000 tonnes a quarter, far below the FY27 guidance, and the business depends on a concentrated set of 20–30 power producers and EPC customers."
+   },
+   {
+    "name": "Raipur backward-integration plant for cold-rolled, metal-coated steel",
+    "kind": "capacity",
+    "what": "The company is building a central plant in Raipur to cold-roll hot-rolled coil and coat it with zinc, zinc-aluminium or zinc-aluminium-magnesium. This would replace coated steel it now buys from mills for profiles and solar structures. Land has been acquired, construction has begun and some machinery has been ordered. The latest call puts start-up 9–12 months away; the July call had said 18 months.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Land acquired and construction begun by July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "it will inch up our EBITDA margin by 2% to 3%. So we expect that our business should be generating sustainable EBITDA of 6% to 7% going forward",
+     "market": null
+    },
+    "numbers_note": "The plant is part of a stated ₹1,500 crore capex programme over 2–3 years. That programme also covers service centres, and no separate figure for the plant is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant mainly feeds internal profile and solar volumes and the planned GP/CRCA sheets. The documents give no capacity or separate revenue for it.",
+    "earnings_effect": "Management says it would add ₹3,000–4,000 per tonne to profiles and solar structures and lift the blended EBITDA margin from 4–5% to 6–7%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So right now we are buying coated steel from the market, but as our first backward integration plant will start in next 9 months to 12 months in Raipur"
+     },
+     {
+      "doc": "T2",
+      "quote": "So land has been acquired and the construction has begun."
+     },
+     {
+      "doc": "T2",
+      "quote": "And margins, I mean, through backward integration can improve by INR3,000 to INR4,000 per ton."
+     }
+    ],
+    "watch": "This is a first move into steel cold rolling and coating, and the timing and the promised 2–3 point margin gain are unproven."
+   },
+   {
+    "name": "Coated (GP) and CRCA sheets at service centres",
+    "kind": "product",
+    "what": "The company plans to add pre-galvanised (coated) and cold-rolled CRCA sheets to the hot-rolled sheets and plates its service centres now sell. These would be supplied from the Raipur plant to industrial and furniture users in each cluster. The products are listed as 'upcoming', and management expects them to start 12–15 months after the October 2026 call.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Flagged in January 2026; listed as upcoming in the October 2026 presentation",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "each service center can generate 1,000 tons to 2,000 tons per month of CRCA sheets",
+     "market": "GP/CRCA Sheets INR 2,00,000 Cr, 20 MTPA (presentation)"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management says each centre could add 1,000–2,000 tonnes a month of CRCA and 2,000–3,000 tonnes a month of pre-galvanised sheet. No realisation or start-up volume is given to size this against total sales.",
+    "earnings_effect": "Margin would be higher than the current hot-rolled sheet business: about ₹5,000 per tonne versus about ₹2,000 per tonne on HR-based material. CRCA sells ₹2,000–3,000 per tonne above HR coil.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we think that each service center can generate 1,000 tons to 2,000 tons per month of CRCA sheets."
+     },
+     {
+      "doc": "T2",
+      "quote": "And since it's a specialized coated sheets, the margin also will be like INR5,000 per ton versus INR2,000 per ton what we make on hot-rolled HR-based material."
+     }
+    ],
+    "watch": "This depends entirely on the Raipur plant being completed, and nothing has been sold yet."
+   },
+   {
+    "name": "Accessories (screws, earthing strips, welding rods, clamps; puff panels and others upcoming)",
+    "kind": "product",
+    "what": "The company has launched five accessory products, including self-drilling screws, earthing strips, welding rods and clamps. They are sold through the same dealer channel as profiles. Most are bought from third-party factories for now, with own manufacturing planned once volumes grow. Puff panels, XLPE insulation, decking sheets, wire mesh, binding wire and barbed wire are in the pipeline.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First products launched by Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Self Drilling Screws INR 2,100 Cr; Earthing Strips INR 420 Cr; Welding Rods INR 4,200 Cr; Clamps INR 200 Cr; Puff Panels INR 2,860 Cr (presentation)"
+    },
+    "numbers_note": "Accessories revenue is not disclosed separately. The 'Others' line was ₹21.4 crore in Q2 FY27, but the documents do not say it is accessories.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target is given for accessories.",
+    "earnings_effect": "Management says margins could be in double digits. It expects 5–8% margins on puff panels.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So this also we have launched five products already and we are in process of launching two, three more products."
+     },
+     {
+      "doc": "T2",
+      "quote": "specialized accessories where the margins could be like in double digit, depending on like multiple products."
+     },
+     {
+      "doc": "T1",
+      "quote": "As of now, we are buying it from the third party factories."
+     }
+    ],
+    "watch": "These are mostly traded products with no disclosed sales, so their contribution cannot yet be seen."
+   },
+   {
+    "name": "Online B2B sales channel (tech subsidiary)",
+    "kind": "technology",
+    "what": "The company is building an online sales platform in a separate subsidiary. The aim is to move existing customer transactions online and later attract new buyers. It has started investing in a team and a tech stack and expects the platform to be ready in about six months.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Building as of Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to guide on how much the platform could add to sales.",
+    "earnings_effect": "The platform is in an investment phase. Management says it does not want heavy cash burn.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Online sales channel we are building, so we will be ready with this platform in next 6 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we don't wish to do a lot of cash burn here, right?"
+     }
+    ],
+    "watch": "The platform is mainly meant to convert existing customers, so it may add little new revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-27",
+    "what": "Many new solar structure orders booked in October 2026, giving about one year of visibility",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "So, we booked a lot of new orders in the last few weeks, specifically in month of October."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2026-10-27",
+   "doc": "T1",
+   "quote": "We have order book of more than 50,000 tons currently."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "APL Apollo group (brand and distribution network)",
+    "what": "Steel profiles and accessories are sold under the APL Apollo brand through the group's dealer network",
+    "opens": "Immediate access to a large dealer base and a brand premium for the profiles business",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "So we started that business and did a volume of around 7,000 tons with good margins, as it is being sold in the APL Apollo brand and in the group distribution network."
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "acquisition",
+    "with": "S Gupta Holding Private Limited (seller); target SG Enterprise Solutions Private Limited",
+    "what": "Purchase of a 24.5% stake, making SGESPL an associate of the company",
+    "opens": "Not stated in the documents",
+    "value_cr": 0.01225,
+    "doc": "F017",
+    "quote": "Considered and approved the acquisition of 24.5% of the issued, subscribed and paid-up equity share capital (i.e. 12,250 Equity Shares) of SG Enterprise Solutions Private Limited (“SGESPL”) from S Gupta Holding Private Limited"
+   },
+   {
+    "date": "2026-10-27",
+    "kind": "acquisition",
+    "with": "SG Green Logistics Limited (seller); target APL Apollo Foundation",
+    "what": "Purchase of a 16.67% stake for ₹2.5 lakh",
+    "opens": "Not stated in the documents",
+    "value_cr": 0.025,
+    "doc": "F017",
+    "quote": "Considered and approved the acquisition of 16.67% of issued, subscribed and paid-up equity share capital (i.e.,25,000 Equity Shares) of APL Apollo Foundation from SG Green Logistics Limited for an aggregate cash consideration of ₹2,50,000"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Steel prices have risen 25–30% since the Middle East crisis began, which is weighing on end demand from construction, auto and white-goods customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Steel prices specifically, they shot up by 25%-30% in the last 6 months, 7 months."
+   },
+   {
+    "condition": "Higher ocean freight is hurting customers who trade internationally; Dubai service-centre volumes are stagnant while ports are disrupted",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Ocean freight prices have shot up significantly."
+   },
+   {
+    "condition": "A shortage of coated steel, caused by gas supply problems at mills, restricted solar structure volumes",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "As of now, there is shortage of coated steel in the industry because of gas issues, okay, which we believe will improve in next one to two months."
+   },
+   {
+    "condition": "Management expects the solar mounting structure market to grow from about 40,000–50,000 tonnes a month to 70,000–80,000 tonnes a month",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So, we believe that this 40,000-50,000 tons, a monthly market could go to 70,000-80,000 tons in next 2-3 years on monthly basis."
+   },
+   {
+    "condition": "New factories and warehouses are shifting from standard roofing sheets to puff panels",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "All the new factories and warehouses that are getting built up, okay, they are all moving from standard sheets to puff panels."
+   }
+  ],
+  "summary": "SG Mart is moving from low-margin steel trading toward manufacturing, and the main new pieces are three. First, steel profiles sold under the APL Apollo brand have grown from nothing in Q3 FY26 to ₹202 crore, or 13% of Q2 FY27 sales. Second, solar mounting structures are now about 6% of sales, but volumes are stuck at about 11,000 tonnes a quarter, well below the 130,000–150,000 tonne FY27 guidance; the order book is more than 50,000 tonnes. Third, the Raipur cold-rolling and coating plant, expected in 9–12 months, would supply its own coated steel and allow new GP/CRCA sheets at service centres. Management says this plant could lift the blended EBITDA margin from 4–5% to 6–7%. Profiles and solar earn ₹3,000–5,000 per tonne against about ₹2,000 in service centres, which is a main reason H1 FY27 EBITDA doubled even as revenue was flat. At management's 300,000-tonne target, profiles could reach 10–25% of sales. Accessories, the online channel and contract manufacturing are still small or only planned. Still unproven are the Raipur plant's timing and margin gain, the solar volume recovery, and the effect of high steel prices and freight on demand.",
+  "nothing_new_because": null
+ }
+}

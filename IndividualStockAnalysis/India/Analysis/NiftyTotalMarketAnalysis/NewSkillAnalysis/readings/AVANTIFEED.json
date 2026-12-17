@@ -1,0 +1,437 @@
+{
+ "symbol": "AVANTIFEED",
+ "stamp": "84af97ab7d6b5ebbe3fe2187a3402d36",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:04:09",
+ "usage": {
+  "input": 102838,
+  "output": 7852,
+  "seconds": 64
+ },
+ "cost_usd": 0.568392,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6505.0,
+   "sales_prev_ttm_cr": 5963.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1753.0,
+   "sales_growth_latest_quarter": 0.0894965817277813,
+   "opm_pct": 4.5,
+   "industry": "Animal Feed",
+   "broad_industry": "Food Products",
+   "market_value_rank": 574
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106869128",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106760557",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106663545",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-03-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106552225",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450105",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106866267",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-26",
+    "title": "Investor presentation",
+    "doc_id": "106757455",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — 'Update on Sale of Windmills'.",
+    "doc_id": "106513822",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Avanti Feeds Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106529790",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — the Investment in Quanta People Solutions Private Limited",
+    "doc_id": "106529996",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Voluntary Revision of Financial statements or Report — Voluntary Revision of Financial Results for the quarter and nine months ended December 31, 2025",
+    "doc_id": "106532349",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 01, 2026.",
+    "doc_id": "106577186",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — the investment in Thai Union Feedmill Ecuador S.A.S.",
+    "doc_id": "106577384",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Outcome of Board Meeting — Avanti Feeds Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106645635",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106646022",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Change in Management — change in the Chief Financial Officer of the Company",
+    "doc_id": "106646100",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106646977",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 11, 2026.",
+    "doc_id": "106661104",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106662843",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106712207",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Avanti Feeds Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741725",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Intimation Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations 2015 ( Listing Regulations Or SEBI (LODR) Reg., 2015 ) In Respect Of Incorporation of Thai Union Feedmill EcuadorS.A.S.'.",
+    "doc_id": "106775194",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Avanti Feeds Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106854304",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Avanti Feeds makes shrimp feed, which it sells to shrimp farmers in India. Through its subsidiary Avanti Frozen Foods it also processes shrimp and exports it, mainly to North America, Europe and Asia. In Q2 FY27, shrimp feed was ₹1,378 crore of ₹1,753 crore consolidated revenue (about 79%) and shrimp processing was ₹374 crore (about 21%); for FY26 the split was about 72% and 28%. Management says it holds roughly 51–53% of the Indian shrimp-feed market. A small pet-food trading business, Avanti PetCare, sells under the brand 'Avant Furst'.",
+  "new": [
+   {
+    "name": "Pet food (Avant Furst brand) and planned pet-food plant",
+    "kind": "business_line",
+    "what": "Avanti PetCare sells cat and dog food under the Avant Furst brand through distributors and through Amazon and Supertails. For now it imports the products from Thailand, made to its own formulations. It has bought land near Hyderabad, converted it to non-agricultural use and obtained consent for establishment. It now plans to start building its own plant, which management says is where the real economics of the business will come from.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Trading in cat food began in January 2025 and dog food in August 2025 (per the Q2 FY26 call). The plant has approvals as of November 2026.",
+    "numbers": {
+     "revenue_cr": 2.02,
+     "revenue_period": "Q2 FY27 (quarter to September 2026)",
+     "share_of_sales_pct": 0.12,
+     "growth_pct": 12.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 175,
+     "target": "We've been increasing from 53 tons to, right now, 100 tons with goal of 800 MTs by end of this year.",
+     "market": null
+    },
+    "numbers_note": "Sales were ₹202 lakh in Q2 FY27, which is ₹2.02 crore, against ₹180 lakh in Q1 FY27; the 12.2% growth is quarter on quarter. The share of sales is against the latest quarter's ₹1,753 crore. Capex is management's estimate of ₹175 crore, of which about ₹25 crore has gone into land.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Sales of about ₹2 crore a quarter come to roughly ₹8 crore a year, against ₹6,505 crore of trailing sales, or about 0.1%. Even a several-fold increase once the ₹175 crore plant runs would stay well under 2% on the figures given.",
+    "earnings_effect": "Management calls it an investment phase with high initial spending on brand-building and distribution, and says margins cannot be discussed until own production starts. In management's words, 'it is very difficult to make any margins at this point in time'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Q2 FY2627, sales increased to INR 202 lakh as compared to INR 180 lakhs in Q1 FY2627 reflecting continued growth in both cat food and dog food segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "The company also obtained the requisite consent for establishment approvals from the concerned government authorities and now planning to commence the construction activity."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are estimating around INR 175 crores investment in a pet food. Till now, we have purchased land around INR 25 crores worth of land."
+     }
+    ],
+    "watch": "The business is tiny against the group, faces strong established brands, and its economics depend on a plant whose construction has not yet started."
+   },
+   {
+    "name": "Shrimp-feed mill in Ecuador with Thai Union (Thai Union Feedmill Ecuador S.A.S.)",
+    "kind": "geography",
+    "what": "On April 1, 2026 the board approved an investment in Thai Union Feedmill Ecuador S.A.S. The holding company is Thai Union Feed Mill, which the filing describes as an associate company and JV partner of Avanti. The entity was incorporated in Ecuador on September 4, 2026 and has not yet begun business operations. For the first time, Avanti would have a feed business outside India, in the largest shrimp-exporting country.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval April 1, 2026; incorporation September 4, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents give no investment amount, stake, capacity or revenue target.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figures for investment size, Avanti's stake or capacity are given, so the venture cannot be sized against ₹6,505 crore of sales. If it is held as an associate, it may also not be consolidated into sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F015",
+      "quote": "we hereby inform you that Thai Union Feedmill Ecuador S.A.S. has been incorporated on September 04, 2026 in Ecuador, South America."
+     },
+     {
+      "doc": "T3",
+      "quote": "Avanti also invested into Ecuador in partnership with the union."
+     }
+    ],
+    "watch": "Size, ownership share, timing of operations and accounting treatment are all undisclosed. The calls give no detail beyond a one-line mention."
+   },
+   {
+    "name": "Shrimp-feed exports to the Middle East",
+    "kind": "geography",
+    "what": "Management said it was trying to enter the Middle East shrimp-feed market. It is giving technical advice to farms there and has sent trial feed. This would extend the feed business beyond India, but no orders or sales have been reported, and the latest call (T1) does not mention it.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Trials mentioned in the Q3 FY26 call (March 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only trials are described. No volume, revenue or target is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have some trials are going on and the culture there, we are supporting them with technical advice and also we have sent some trial products, the feeds, to them."
+     }
+    ],
+    "watch": "No progress was reported in the two later calls, and management declined to say how far the trials had gone."
+   },
+   {
+    "name": "Fish-feed project",
+    "kind": "business_line",
+    "what": "The company has been evaluating fish feed, a product line adjacent to shrimp feed, including trials of feed imported from Thai Union. In the latest call management said the project's profitability is 'in a big question', because low-cost fish feed is plentiful in India, and that no firm decision has been taken.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under evaluation for several quarters (raised in calls since at least November 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity or revenue figure is given, and management has not decided whether to proceed.",
+    "earnings_effect": "Management doubts the project's profitability because of cheap local competition.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, with that the sustainability and profitability of the Fish Feed Project is in a big question. So that's why we are not able to take a firm decision to go ahead on that"
+     }
+    ],
+    "watch": "The project may be dropped altogether; it has stalled at the evaluation stage."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-01",
+    "kind": "joint_venture",
+    "with": "Thai Union Feed Mill Public Company Limited (Thailand)",
+    "what": "Investment in Thai Union Feedmill Ecuador S.A.S., incorporated on September 4, 2026 and yet to commence business operations.",
+    "opens": "A shrimp-feed presence in Ecuador, outside India.",
+    "value_cr": null,
+    "doc": "F006",
+    "quote": "considered and approved the Investment in Thai Union Feedmill Ecuador S.A.S., Ecuador, South America."
+   },
+   {
+    "date": "2026-02-11",
+    "kind": "acquisition",
+    "with": "Quanta People Solutions Private Limited",
+    "what": "The board approved an investment in an AI-powered cognitive-tech solutions start-up. The size of the stake and the purpose are not stated in the excerpt.",
+    "opens": "Not stated; no link to the core business is given.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "2. Investment in Quanta People Solutions Private Limited."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed Thai manufacturer",
+    "what": "Pet food is made in Thailand to Avanti's formulations and sold under its brand until its own plant is built.",
+    "opens": "Lets the company enter pet food before having its own manufacturing.",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "we are importing the products from Thailand, where according to our formulations and our brand, we are marketing now."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Sharp rise in feed raw-material prices (fish meal roughly doubled year on year; soybean meal up), linked by management to El Niño and to heavy exports of Indian fish meal. Management expects no big relief in the rest of FY27.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The prices of fish meal increased in Q2 FY27 to INR 199 per kg from INR 153 per kg in Q1 FY27 and increased from INR 98 per kg in Q2 FY26."
+   },
+   {
+    "condition": "Feed price increases: about 10% in June 2026 and a further ₹8/kg (around 8%) in October 2026, under a government mechanism that lets feed prices follow raw-material costs. Management says farmer affordability limits how far prices can rise.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In October, we have taken a hike of another INR 8 in the month of October."
+   },
+   {
+    "condition": "Higher US anti-dumping duty after the administrative review. Total US duties are about 21%, and a provision was taken in Q2 FY27. The presentation states a revision to 3.76%, while the call cites 5.53%; the company has appealed.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So currently, the export duties, like, especially for USDA, so the company is paying antidumping duty at the rate of 5.53%, countervailing duty at the rate of 5.77% and Section 301 tariff at the rate of 10%."
+   },
+   {
+    "condition": "Free-trade agreements with the EU and UK, and news of more Middle East shrimp imports, should improve market access for shrimp exports. Benefits await implementation.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Okay. We have signed FTA with, Europe, which is very beneficial, UK, which is beneficial."
+   },
+   {
+    "condition": "Cyclones, floods and disease cut shrimp output and forced early harvests. Management lowered its FY27 export estimate to 17,500 MT from 19,000 MT. Restocking in November may lift Q4 feed demand.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The decrease in exports is anticipated due to reduced production of shrimp on account of impact of cyclones, floods, and disease in some areas."
+   }
+  ],
+  "summary": "Avanti remains almost entirely a shrimp-feed (about 79% of Q2 FY27 sales) and shrimp-export business, and little that is new is large enough to move it. The clearest new line is Avant Furst pet food. It sold ₹2.02 crore in Q2 FY27, about 0.1% of group sales, with a ₹175 crore plant now approved but not yet under construction, so even strong growth would keep it under 2% of sales for years. It is in an investment phase with no margin guidance. The other new steps are early: a feed venture in Ecuador with partner Thai Union (incorporated September 2026, no figures disclosed), Middle East feed trials, and a fish-feed project that management now doubts. Against these, industry conditions dominate the outlook. Fish meal near ₹199–210/kg, against ₹98 a year earlier, has cut consolidated PAT by 56% year on year in Q2 FY27, and a higher US anti-dumping duty added a provision. Feed price hikes, EU/UK trade deals and a possible US tariff refund (management earlier estimated USD 15–20 million, with timing unknown) are the main offsets. All of these, including the size of the Ecuador venture, remain unproven.",
+  "nothing_new_because": null
+ }
+}

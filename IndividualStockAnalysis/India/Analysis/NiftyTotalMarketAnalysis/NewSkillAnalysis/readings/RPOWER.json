@@ -1,0 +1,703 @@
+{
+ "symbol": "RPOWER",
+ "stamp": "9beec3785d78b6bd5a60487404b2426a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:16:27",
+ "usage": {
+  "input": 98182,
+  "output": 10555,
+  "seconds": 82
+ },
+ "cost_usd": 0.603828,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 7546.0,
+   "sales_prev_ttm_cr": 7691.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1830.0,
+   "sales_growth_latest_quarter": -0.07294832826747721,
+   "opm_pct": 28.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 635
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Reliance Power Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435944",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435950",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Media Release\".",
+    "doc_id": "106436300",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Media Release \".",
+    "doc_id": "106442160",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Report For The Month Of October 2025 - Special Window For Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106442830",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-19",
+    "title": "Press Release — a press release dated November 19, 2025, titled \"Media Release\".",
+    "doc_id": "106449962",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Press Release — a press release dated November 20, 2025, titled \"Media Release\".",
+    "doc_id": "106451212",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — Newsletter to Shareholders",
+    "doc_id": "106460360",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Press Release — a press release dated December 05, 2025, titled \"Media Release\".",
+    "doc_id": "106462177",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106462682",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Presentation to Shareholders and Investors",
+    "doc_id": "106462802",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — 'Disclosure under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106463507",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Updates — 'Report for the month of November, 2025 Special Window for Re-lodgement of Transfer Requests of Physical Shares'.",
+    "doc_id": "106468812",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Updates — 'Report For The Period From December 01, 2025 To January 06, 2026- Special Window For Re-Lodgement Of Transfer Requests Of Physical Shares'.",
+    "doc_id": "106493422",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Initiation of Forensic Audit — Initiation of Forensic Audit",
+    "doc_id": "106497872",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106497939",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Reliance Power Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106513803",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106513810",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106550798",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — Clarification on Media Reports",
+    "doc_id": "106551339",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Half yearly Statement of Debt Securities as on March 31, 2026'.",
+    "doc_id": "106587050",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Press Release — a press release dated April 16, 2026, titled \"Media Statement\".",
+    "doc_id": "106591390",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Reliance Power Limited Update on Outstanding Warrants",
+    "doc_id": "106601810",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Reliance Power Limited Update on Outstanding Warrants",
+    "doc_id": "106603314",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Corporate Insolvency Resolution Process — Corporate Insolvency Resolution Process",
+    "doc_id": "106604727",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106632569",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Reliance Power Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634839",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106634856",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — 'Update by the Company'.",
+    "doc_id": "106680660",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Action(s) taken or orders passed — orders passed",
+    "doc_id": "106684999",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106694994",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106702830",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Letter sent to Members",
+    "doc_id": "106708981",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Reliance Power Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106729688",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106747637",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106773761",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106795107",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106795142",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106805759",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106816508",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Updates — 'Half yearly Statement of Debt Securities as on September 30, 2026'.",
+    "doc_id": "106816514",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Reliance Power Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106857581",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106857608",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Updates — 'Authorization to determine materiality of information and disclosures to the Stock Exchanges'.",
+    "doc_id": "106857639",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106857713",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "Updates — 'Disclosure under Regulation 31A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106859995",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Updates — 'Change in Corporate Office Address of Registrar and Transfer Agent of the Company'.",
+    "doc_id": "106874590",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Reliance Power generates electricity and sells it to state power distribution companies (DISCOMs) under long-term power purchase agreements. Its own annual report puts 100% of turnover in 'Electric power generation, captive coal mining'. It operates 5,305 MW. The flagship is the 3,960 MW Sasan coal plant, which has captive coal mines and generated 30,092 million units at about 87% plant load factor in FY2025-26. The 1,200 MW Rosa coal plant generated 6,952 million units. Small renewable assets make up the rest: a 40 MW solar PV plant, a 100 MW concentrated solar plant and a 5 MW wind farm. The 718 MW gas-fired Samalkot plant is idle and is being exited. Consolidated revenue from operations was ₹7,619.71 crore in FY2025-26 with a net loss of ₹336.89 crore. Sales over the last four quarters were ₹7,546 crore, down from ₹7,691 crore, and the latest quarter fell 7.3% year on year. The company also faces an ED prosecution complaint, SEBI show-cause notices and a forensic audit, two CBI chargesheets naming it, and an unadmitted insolvency application tied to a guarantee for Samalkot's debt.",
+  "new": [
+   {
+    "name": "SECI 930 MW solar plus 465 MW / 1,860 MWh battery storage project",
+    "kind": "business_line",
+    "what": "Wholly owned subsidiary Reliance NU Suntech has signed a power purchase agreement with Solar Energy Corporation of India. Under it, the subsidiary will supply 930 MW of solar power combined with a 465 MW / 1,860 MWh battery energy storage system (BESS). The project will need more than 1,700 MWp of solar panels. Today the company runs only 140 MW of solar, so this is several times larger than its existing solar base. It is also its first battery storage business.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Reported in the FY2025-26 annual report. No commissioning date is stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The documents cite government viability gap funding of about ₹9,100 crore covering over 43 GWh of BESS capacity."
+    },
+    "numbers_note": "No tariff, revenue, capex or commissioning date is given for this project.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity (930 MW contracted, more than 1,700 MWp of solar, 1,860 MWh of storage) but no tariff, energy volume or timeline. Its revenue therefore cannot be set against the ₹7,546 crore sales base. In capacity terms, 930 MW is about 18% of today's 5,305 MW.",
+    "earnings_effect": "Not stated. The company is seeking enabling approvals to raise up to ₹6,000 crore of equity, ₹3,000 crore of debentures and US$600 million of convertible bonds. It names renewable expansion among the purposes, which points to an investment phase.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Reliance NU Suntech Private Limited, a wholly owned subsidiary of the Company (WOS) has signed a Power Purchase Agreement with Solar Energy Corporation of India (SECI) to supply 930 MW of solar power integrated with 465 MW/1,860 MWh Battery Energy Storage System (BESS)."
+     },
+     {
+      "doc": "R1",
+      "quote": "To achieve the contracted capacity of 930 MW, the project will deploy more than 1,700 MWp of solar generation capacity."
+     }
+    ],
+    "watch": "Execution and funding are unproven. A subsidiary in this business is already the subject of an ED prosecution complaint over a SECI bank guarantee, and rupee depreciation may raise capex."
+   },
+   {
+    "name": "SJVN solar plus battery (FDRE) awards",
+    "kind": "order",
+    "what": "Subsidiary Reliance NU Energies won two SJVN renewable projects with about 1,500 MWp of solar and 4,000 MWh of battery storage in total. One of them is a firm-and-dispatchable power award of 750 MW / 3,000 MWh, won at a tariff of ₹6.74 per kWh in a competitive auction. The company says its four tenders with state-owned buyers, taken together, make it the largest solar-plus-storage player at up to 4 GW of solar and 6.5 GWh of BESS.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The letter of award for the 750 MW / 3,000 MWh project was announced on 2025-11-11.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "The company describes itself as 'THE LARGEST PLAYER IN SOLAR + BESS (ENERGY STORAGE) ON A COMPETITIVE BID BASIS WITH A TOTAL CAPACITY OF UPTO 4 GW SOLAR AND UPTO 6.5 GW OF BESS'.",
+     "market": null
+    },
+    "numbers_note": "The documents differ on this project. The press release gives 750 MW / 3,000 MWh with 900 MWp of solar. The annual report's management discussion lists '650 MW solar + 750 MW / 3300 MWh BESS' and also a '350 MW solar + 175 MW / 700 MWh BESS project'. A tariff of ₹6.74 per kWh is stated, but no energy volume, so revenue cannot be derived.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "A tariff (₹6.74/kWh) and capacities are stated, but no annual energy supply, contract value or commissioning date. The revenue cannot be sized against ₹7,546 crore of sales without estimating.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "RELIANCE NU ENERGIES SECURED 750 MW / 3000 MWH, REPRESENTING 50% OF TOTAL TENDER ALLOCATION IN COMPETITIVE BID ONLINE AUCTION PROCESS"
+     },
+     {
+      "doc": "F003",
+      "quote": "RELIANCE NU ENERGIES HAS SUCCESSFULLY SECURED A TARIFF OF RS 6.74 PER KWH THROUGH A COMPETITIVE BIDDING ONLINE AUCTION PROCESS"
+     },
+     {
+      "doc": "R1",
+      "quote": "Further, Reliance NU Energies Private Limited, a wholly-owned subsidiary, has been awarded two renewable energy projects by SJVN involving an aggregate solar capacity of about 1,500 MWp and Battery Energy Storage System (BESS) capacity of 4,000 MWh."
+     }
+    ],
+    "watch": "These are awards, not operating assets. Financing, construction and the company's regulatory troubles all stand between the award and revenue."
+   },
+   {
+    "name": "718 MW Meghnaghat gas power plant in Bangladesh",
+    "kind": "geography",
+    "what": "Reliance Bangladesh LNG and Power Limited built a 718 MW (net) gas-based plant near Dhaka with strategic partner JERA Power International. It started commercial operations in July 2025. It is the company's first operating plant outside India.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial operations began in July 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The company's stake is not stated. The plant company does not appear in the annual report's list of subsidiaries, associates and joint ventures, so it may not be consolidated into sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, stake or accounting treatment is given, so its contribution to the ₹7,546 crore of sales cannot be sized.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Reliance Bangladesh LNG and Power Limited (RBLPL) has established a 718 MW (net) power plant at Meghnaghat, near Dhaka in Bangladesh."
+     },
+     {
+      "doc": "R1",
+      "quote": "The commercial operations of the project has commenced in July 2025."
+     }
+    ],
+    "watch": "It is unclear how much of this plant's earnings reach Reliance Power's own accounts."
+   },
+   {
+    "name": "Bhutan solar and hydro ventures",
+    "kind": "partnership",
+    "what": "Associate Reliance Enterprises formed a joint venture in Bhutan, GDL - Reliance Solar Pte Ltd, with the state-owned Green Digital. Separately, it plans a 50:50 venture with Druk Holdings and Investment to build a 500 MW solar project. The parties have also announced plans for a 770 MW hydroelectric project.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "The GDL - Reliance Solar joint venture has been in place since July 24, 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Reliance Enterprises is a 50% associate, and the listed company's stake in GDL - Reliance Solar is shown as 25%. Any earnings would likely come through as a share of profit rather than as sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, tariff or timeline is stated. Because the ventures sit in an associate and a joint venture, they may not add to consolidated sales at all.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Reliance Enterprise Private Limited and Druk Holdings and Investment will jointly develop Bhutan’s largest solar power project through a 50:50 venture, with an installed capacity of 500 MW."
+     },
+     {
+      "doc": "R1",
+      "quote": "In addition, the parties have also announced plans to jointly develop a 770 MW hydroelectric project."
+     }
+    ],
+    "watch": "Nothing has been built yet, and the hydro project is only a stated plan."
+   },
+   {
+    "name": "Artificial intelligence and data-centre related subsidiaries",
+    "kind": "business_line",
+    "what": "In June 2026 the company said that, through its subsidiaries, it had taken enabling steps to add AI and technology-enabled services to their business objects. It renamed four subsidiaries, including Reliance AI Power and Reliance AI Data Control. No investment, customer or product has been disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "2026-06-30",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only name changes and changes to business objects are disclosed. There is nothing to size it by.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "We wish to inform that Reliance Power Limited (“the Company”), as a step to participate in the rapidly evolving field of Artificial Intelligence (“AI”) and allied new-age technologies, has through its subsidiaries, undertaken certain enabling steps to incorporate AI and related technology-driven activities within its business framework."
+     }
+    ],
+    "watch": "This may remain a renaming exercise with no business behind it."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Power purchase agreement to supply 930 MW of solar power with 465 MW / 1,860 MWh of battery storage",
+    "customer": "Solar Energy Corporation of India (SECI)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Reliance NU Suntech Private Limited, a wholly owned subsidiary of the Company (WOS) has signed a Power Purchase Agreement with Solar Energy Corporation of India (SECI) to supply 930 MW of solar power integrated with 465 MW/1,860 MWh Battery Energy Storage System (BESS)."
+   },
+   {
+    "date": null,
+    "what": "Two renewable projects totalling about 1,500 MWp of solar and 4,000 MWh of battery storage",
+    "customer": "SJVN",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "R1",
+    "quote": "Further, Reliance NU Energies Private Limited, a wholly-owned subsidiary, has been awarded two renewable energy projects by SJVN involving an aggregate solar capacity of about 1,500 MWp and Battery Energy Storage System (BESS) capacity of 4,000 MWh."
+   },
+   {
+    "date": "2025-11-11",
+    "what": "Letter of award for 750 MW / 3,000 MWh in SJVN's firm-and-dispatchable (FDRE) tender, at a tariff of ₹6.74 per kWh",
+    "customer": "SJVN Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F003",
+    "quote": "RELIANCE NU ENERGIES SECURED 750 MW / 3000 MWH, REPRESENTING 50% OF TOTAL TENDER ALLOCATION IN COMPETITIVE BID ONLINE AUCTION PROCESS"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Druk Holdings and Investment (Bhutan)",
+    "what": "A 50:50 venture to build a 500 MW solar project in Bhutan, with a 770 MW hydro project also announced",
+    "opens": "Its first market in Bhutan and its first hydro power",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "Reliance Enterprise Private Limited and Druk Holdings and Investment will jointly develop Bhutan’s largest solar power project through a 50:50 venture, with an installed capacity of 500 MW."
+   },
+   {
+    "date": "2025-07-24",
+    "kind": "joint_venture",
+    "with": "Green Digital Private Limited, a state-owned enterprise of Bhutan",
+    "what": "GDL - Reliance Solar Pte Ltd, a joint venture formed in Bhutan through associate Reliance Enterprises",
+    "opens": "Solar projects in Bhutan",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "During the financial year under review, the Company’s associate, Reliance Enterprises Private Limited has formed a Joint Venture namely GDL - Reliance Solar Pte Ltd at Bhutan with Green Digital Private Limited, a State Owned Enterprise of Royal Government of Bhutan."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "JERA Power International (Netherlands)",
+    "what": "Strategic partner in the 718 MW Meghnaghat gas plant in Bangladesh",
+    "opens": "Operating power generation in Bangladesh",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "This project has been executed together with strategic partner JERA Power International (Netherlands), a subsidiary of JERA Co. Inc. Japan."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government funding support for battery energy storage",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "These include Viability Gap Funding (VGF) schemes with a total outlay of about ₹9,100 crore covering over 43 GWh of BESS capacity, including 30 GWh programme approved in June 2025 with an outlay of ₹5,400 crore."
+   },
+   {
+    "condition": "Steady growth in electricity demand",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Industry estimates suggest demand growth of approximately 5–6% in FY27, with long-term growth broadly aligned with real GDP growth."
+   },
+   {
+    "condition": "The shift to renewables may lower use of coal and gas plants",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "While this transition presents significant long-term opportunities, it may impact the utilisation levels of conventional power assets over time."
+   },
+   {
+    "condition": "Tighter environmental norms for thermal plants",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Compliance with evolving norms may result in incremental capital expenditure and operational adjustments for thermal power plants."
+   },
+   {
+    "condition": "Rupee depreciation and geopolitical disruption raising project costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Global geopolitical disruptions and Rupee depreciation may increase project capex during implementation."
+   }
+  ],
+  "summary": "The main new thing at Reliance Power is a move into large solar-plus-battery storage projects. It has a 930 MW solar plus 1,860 MWh storage agreement with SECI and SJVN awards totalling about 1,500 MWp of solar and 4,000 MWh of storage, one of them at ₹6.74 per kWh. The company says it now holds up to 4 GW of solar and 6.5 GWh of storage across four tenders, against 5,305 MW of capacity it operates today. None of this earns revenue yet. The documents give no revenue, contract value, capex or commissioning date, so its eventual share of the ₹7,546 crore of sales cannot be sized from them. A 718 MW gas plant in Bangladesh started commercial operation in July 2025, but the company's stake and how it is accounted for are not stated. A Bhutan solar venture, with a possible hydro project, and newly renamed AI subsidiaries are at the announcement stage only. The documents say nothing about margins on the new business. The company is seeking approvals to raise up to ₹6,000 crore of equity and ₹3,000 crore of debt, which suggests a capital-heavy investment phase. Execution is unproven, and serious legal and regulatory proceedings, including an ED case over a SECI bank guarantee, hang over the very renewable subsidiaries that hold these awards.",
+  "nothing_new_because": null
+ }
+}

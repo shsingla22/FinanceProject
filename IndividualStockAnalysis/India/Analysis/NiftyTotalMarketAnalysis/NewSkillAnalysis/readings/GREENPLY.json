@@ -1,0 +1,923 @@
+{
+ "symbol": "GREENPLY",
+ "stamp": "ef3c4efcf383e4cc44ca81061a6dcf34",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:16",
+ "usage": {
+  "input": 108561,
+  "output": 14716,
+  "seconds": 118
+ },
+ "cost_usd": 0.728564,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2974.0,
+   "sales_prev_ttm_cr": 2553.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 800.0,
+   "sales_growth_latest_quarter": 0.16110304789550067,
+   "opm_pct": 10.0,
+   "industry": "Plywood Boards/ Laminates",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 953
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106841896",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106712495",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106608537",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525063",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834460",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709570",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — ''Monthly Report for the month of October 2025 on Re-lodgement of Transfer Requests of Physical Shares pursuant to SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July,2, 2025'''.",
+    "doc_id": "106437182",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Updates — 'Monthly Report for the month of November 2025 on Re-lodgement of Transfer Requests of Physical Shares pursuant to SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July,2, 2025.'.",
+    "doc_id": "106466095",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — update on ongoing tax litigation reported earlier under Integrated Filing (Governance) for the quarter ended 30.09.2025.",
+    "doc_id": "106470296",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Assistant Commissioner Of State Tax, Jurisdiction, Ghatak 45 (Vadodara), Range - 12, Division - 5, Gujarat, State/UT, Gujarat in respect of Company's wholly owned subsidiary i.e. Greenply Speciality Panels Private Limited.",
+    "doc_id": "106479643",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Updates — ''Monthly Report for the month of December 2025 on Re-lodgement of Transfer Requests of Physical Shares pursuant to SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July,2, 2025.'.'.",
+    "doc_id": "106487665",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Action(s) taken or orders passed — an Order dated 8th January, 2026 passed by Office of the State Tax Officer, Ghatak-10, (Ahmedabad), Range-3, Division-1, M.S Building (Apna Bazar), Laldarwaja, Ahmedabad, Gujarat-380001.",
+    "doc_id": "106492711",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Updates — 'Submission of Sustainability Report for the FY 2024-25'.",
+    "doc_id": "106500575",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Change in Management — change of Senior Management Personnel of the Company. For details please refer the attached letter.",
+    "doc_id": "106501929",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Greenply Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025 and Outcome of Board Meeting held on 04.02.2026..",
+    "doc_id": "106519394",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 04, 2026.",
+    "doc_id": "106519402",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Mr Ashok Jaiswar as Senior Vice President - Marketing and Senior Management Personnel of the Company w.e.f. February 05, 2026.",
+    "doc_id": "106519421",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Press Release — a press release dated February 04, 2026, titled \" Q3 FY26 Consolidated revenue was Rs 673.4 Crores, a 9.6% YoY increase Plywood Business* Volume grew by 12.5% Y-o-Y in Q3 FY26 with a Core EBITDA margin of 8.4% MDF Business Volume grew by 14.5% Y-o-Y in Q3 FY26 with a Core EBITDA margin of 10.1% \".",
+    "doc_id": "106519434",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Capacity addition — Capacity addition.",
+    "doc_id": "106519511",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Rescission/termination(s) — Intimation for Termination of Joint Venture Agreement.",
+    "doc_id": "106542696",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Others — Intimation of acquisition of Shares in Greenply Alkemal (Singapore) Pte. Ltd. (Joint Venture Company) by Greenply Holdings Pte. Ltd., Singapore (Wholly Owned Subsidiary of Greenply Industries Limited).",
+    "doc_id": "106542712",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — the Search and Seizure conducted by the Income Tax Department.",
+    "doc_id": "106548770",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Appointment — Appointment of Mr. Kunal Handa as Chief Information Officer and Senior Management Personnel (SMP) of the Company w.e.f. March 13, 2026.",
+    "doc_id": "106555691",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Resignation — Resignation of Mr. Yatnesh Pandey as Vice President - Marketing (Senior Management Personnel) of the company w.e.f. March 25, 2026.",
+    "doc_id": "106566120",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — an Order dated 30th March, 2026 was passed by Office of the Senior Joint Commissioner of State Tax, Directorate of Revenue Intelligence and Enforcement, Government of West Bengal, Jalasampad Bhawan (Annex Wing), Block DF, Salt Lake, Kolkata -700091, West Bengal.",
+    "doc_id": "106575638",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-25",
+    "title": "Updates — 'Intimation of second 100 Days Campaign Saksham Niveshak '.",
+    "doc_id": "106600431",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Greenply Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106602655",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting (Other Agenda) held on April 28, 2026.",
+    "doc_id": "106602664",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Press Release — a press release dated April 28, 2026, titled \"Greenply achieves its highest ever consolidated revenue of Rs. 776.2 crs in Q4 FY26, a 19.6% YoY increase and Rs. 2,739.0 Crs in FY26, a 10.1% YoY increase\".",
+    "doc_id": "106602725",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Resignation — Resignation of Mr. Manoj Tulsian as Joint Managing Director & Chief Executive Officer of the company w.e.f. May 01, 2026.",
+    "doc_id": "106602751",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Re-appointment of Ms. Vinita Bajoria as Non- Executive Independent Director of the company w.e.f. September 15, 2026.",
+    "doc_id": "106602792",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Corrigendum Letter for Financial Results submission for quarter and year ended March 31, 2026",
+    "doc_id": "106603102",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Action(s) taken or orders passed — an Order was passed by the Hon ble State Consumer Disputes Redressal Commission, Patna, Bihar",
+    "doc_id": "106632158",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "General Updates — that the Company s Wholly Owned Subsidiary (WOS) Greenply Sandila Private Limited has made total investment of INR 45,00,000/- (26% of total equity) in equity shares of Albano Solar Private Limited for developing a group captive power generation facility in the state of Uttar Pradesh, having a capacity of 1.5 MW (AC). The said power will be used by the WOS for its manufacturing unit situated at Pl",
+    "doc_id": "106656294",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Cancellation of Scheduled Plant visit by Investors and Analysts which was scheduled on 24th June, 2026.",
+    "doc_id": "106665718",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — outcome of the board meeting held on 26th, June 2026",
+    "doc_id": "106677917",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Intimation of receipt of request for reclassification from the Promoter / Promoter Group Category to Public Category in Greenply Industries Limited (the Company / GIL / Listed Entity) in accordance with Regulation 31A of SEBI (Listing Obligations and Disclosure Requirement) Regulations, 2015 (SEBI LODR Regulations). '.",
+    "doc_id": "106699985",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Greenply Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709545",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106709558",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Press Release — a press release dated July 24, 2026, titled \"Greenply achieves a consolidated revenue of Rs 724.9 crs in Q1 FY27, a 20.7% YoY increaseCore EBITDA margins at 10.8% at Rs 78.3 Crs in Q1 FY27, a 27.1% YoY increase Plywood Business* Volume grew by 13.8% Y-o-Y in Q1 FY27 with a Core EBITDA margin of 8.4% MDF Business Volume grew by 24.7% Y-o-Y in Q1 FY27 with a Core EBITDA margin of 17.3%\".",
+    "doc_id": "106709581",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Appointment of Mr Girish Kulkarni (DIN: 01683332) as Non- Executive Independent Director of the company w.e.f. July 24, 2026.",
+    "doc_id": "106709597",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Updates — 'Intimation of submission of an application seeking no-objection or approval of the Stock Exchange(s) for reclassification from the Promoter / Promoter Group Category to Public Category in Greenply Industries Limited'.",
+    "doc_id": "106714342",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — submission of Business Responsibility and Sustainability Report (BRSR) for Financial Year 2025-26",
+    "doc_id": "106718910",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "General Updates — General Updates that the Company has sent a letter to those shareholders whose e-mail addresses are not registered with Company/Registrar & Transfer Agent/Depository Participants, providing the weblink and exact path of Company s website from where the Annual Report and Notice of 36th Annual General Meeting for the FY 2025- 26",
+    "doc_id": "106720847",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Appointment — the Shareholders of the Company at the 36th Annual General Meeting held on 25th August, 2026, have approved the re-appointment of Ms. Vinita Bajoria (DIN- 02412990) as an Independent Director of the Company for further period of five consecutive years w.e.f. 15th September, 2026 to 14th September, 2031.",
+    "doc_id": "106756320",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Appointment — the Shareholders of the Company at the 36th Annual General Meeting held on 25th August, 2026, have approved the appointment of Mr. Girish Kulkarni (DIN: 01683332) as an Independent Director of the Company with effect from July 24, 2026. Terms of appointment: for a term of 5 (five) consecutive years with effect from July 24, 2026 to July 23, 2031..",
+    "doc_id": "106756321",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 11, 2026.",
+    "doc_id": "106778970",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Greenply Industries Limited Announces Proposed Capital Restructuring of Joint Venture Entity to Focus on dominant Plywood and MDF Expansion\".",
+    "doc_id": "106778977",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Agreements — Agreements",
+    "doc_id": "106779057",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — 'Submission of Sustainability Report for the FY 2025-26'.",
+    "doc_id": "106812776",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Assistant Commissioner of Central Tax CGST & CX, Bishnupur Division, Kolkata South Commissionerate, 180 Rajdanga Main Road, Shanti Pally, Kolkata-700107.",
+    "doc_id": "106818599",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Greenply Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026 and Outcome of Board Meeting held on 29.10.2026.",
+    "doc_id": "106834396",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 29, 2026 .",
+    "doc_id": "106834440",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Greenply achieves a consolidated revenue of Rs 799.7 crs in Q2 FY27, a 16.1% YoY increaseCore EBITDA margins at 11.2% at Rs 89.2 Crs in Q2 FY27, a 57.2% YoY increasePlywood Business* Volume grew by 6.1% Y-o-Y in Q2 FY27 with a Core EBITDA margin of10.05%MDF Business Volume grew by 16.1% Y-o-Y in Q2 FY27 with a Core EBITDA margin of15.2%\".",
+    "doc_id": "106834514",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Appointment — Appointment of Mr Gaurav Drolia as Executive Vice President - Chief Strategy Officer and Senior Management Personnel (SMP) of the company w.e.f. October 31, 2026.",
+    "doc_id": "106834589",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Capacity addition — Capacity addition of manufacturing capacity of plywood and its allied products unit of Greenply Sandila Private Limited, Company s wholly owned subsidiary, situated at Sandila, District Hardoi, Uttar Pradesh.",
+    "doc_id": "106834680",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — approval of further investment in Equity Shares of the Company s wholly owned subsidiary, Greenply Sandila Private Limited (GSPL) for proposed expansion of manufacturing capacity of its plywood and its allied products unit situated at Sandila, District Hardoi, Uttar Pradesh.",
+    "doc_id": "106834751",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — approval of the appointment of M/s. MSKA & Associates LLP (Formerly known as MSKA & Associates), Chartered Accountants, (ICAI Firm Registration No. 105047W/W101187) as Statutory Auditors of the Company for a term of 5 (five) consecutive years, commencing from the conclusion of the 37th Annual General Meeting (AGM) (to be held in the year 2027) until the conclusion of the 42nd AGM (to be held in th",
+    "doc_id": "106834863",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — an Arbitral Award has been passed by the West Bengal Micro Small Enterprises Facilitation Council, Kolkata, West Bengal, (Constituted under Section 20 of Micro, Small and Medium Enterprises Development Act, 2006) against the Company, in the matter of M/s. A.S. Multy Services - Vs. - M/s. Greenply Industries Limited",
+    "doc_id": "106869116",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106887643",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Greenply Industries makes and sells wood panels for interiors and furniture under the Greenply brands, mainly through a network of over 3,000 dealers and distributors and increasingly to furniture-making OEMs. It has two main segments. Plywood and allied products, part made in its own plants and part outsourced, brought in ₹625.7 crore, about 78% of Q2 FY27 consolidated revenue of ₹799.7 crore. MDF boards from its Vadodara plant brought in ₹173.9 crore, about 22%. It also holds a 50% furniture-fittings joint venture with Samet (₹14.08 crore of sales in Q2 FY27), which is being cut to about 19%, and it has started making PVC/WPC doors and HDF flooring.",
+  "new": [
+   {
+    "name": "Second MDF line at Vadodara",
+    "kind": "capacity",
+    "what": "This is a second continuous MDF line at the existing Vadodara site, with 700 cubic metres per day or 2,10,000 CBM a year. It adds roughly 70% to the current 3,00,000 CBM. Machinery orders have been placed and civil construction is under way, with commercial production expected in Q2 FY28. The existing line would then make only thick boards and the new line only thin boards, to raise output per line.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approved the expansion on 4 February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 425,
+     "target": "revenue potential of INR600 crores; commercial production in Q2 FY28; 15%-16% EBITDA 'even next year after our new capacity comes in'",
+     "market": "management expects the Indian MDF industry to grow at about a 15% CAGR; Greenply's MDF market share is about 7%-8.5%"
+    },
+    "numbers_note": "Capex was first described as ₹400 crore. Management later corrected it to ₹425 crore including GST. The ₹600 crore is the stated revenue potential at full output, not a forecast.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated revenue potential of ₹600 crore equals about 20% of trailing four-quarter sales of ₹2,974 crore. This would roughly double today's MDF sales of about ₹700 crore a year.",
+    "earnings_effect": "In July the CFO said operating leverage from the new line could add about 1 percentage point to MDF EBITDA margin, taking it toward 18%. By October the guidance was lower at 15%-16%. Management expects the next 12 months to be weak for MDF pricing, and has put industry returns at 16%-18% ROCE for the new line, with 18%+ ROCE as the hope over 3-7 years.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The second line will be a 700 cubic meter per day capacity with a cost of INR400 crores and a revenue potential of INR600 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "MDF is expected to commence in Q2 FY28 and Plywood in Q4 FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "Once the other line will come up, where we are doing around 70% extra capacity we are adding, so there will get some operating leverage on that time, the EBITDA margin may increase by 1% further."
+     }
+    ],
+    "watch": "The line arrives while new competitor capacity is coming up and a price war has already wiped out the 15% price hike, so the realisation and margin assumptions are unproven."
+   },
+   {
+    "name": "Sandila plywood capacity expansion",
+    "kind": "capacity",
+    "what": "In October 2026 the board noted a 15 million sq m expansion at the existing Sandila (Uttar Pradesh) plywood plant, budgeted at ₹125 crore. Commercial production is expected in Q4 FY28. Current plywood plants run at nearly 98% utilisation and management says capacity is now the main limit on volume growth. Part of the new capacity is meant to replace outsourced (traded) plywood with own manufacturing.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Announced on 29 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 125,
+     "target": "revenue potential of INR320 crores to INR340 crores at full capacity utilization; total plywood capacity of 81.3 million sq m from Q4 FY28",
+     "market": null
+    },
+    "numbers_note": "Management calls the implied realisation of ₹220 per sq m conservative against ₹264 per sq m today. Some of the output will replace outsourced volume, so not all of it is incremental sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The stated revenue potential of ₹320-340 crore is about 11% of trailing sales of ₹2,974 crore. The incremental share will be lower because part of the output replaces traded plywood.",
+    "earnings_effect": "Management says turning outsourced volume into own manufacturing brings better margins and productivity. It will be funded through a mix of debt and equity.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The proposed new capacity will be 15 million square meters with a budgeted capex of INR125 crores, which will be funded through mix of debt and equity and is expected to commence commercial production in Q4 FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "The facility will have a revenue potential of INR320 crores to INR340 crores at full capacity utilization."
+     },
+     {
+      "doc": "T1",
+      "quote": "And also, a lot of these capacities are being planned to convert outsourced to self-manufacturing, which will overall give the business more confidence and better margins, and better productivity."
+     }
+    ],
+    "watch": "This is about 15 months away and still at the announcement stage. How much is truly incremental versus replacing traded volume is not quantified."
+   },
+   {
+    "name": "Greenfield plywood plant in Odisha",
+    "kind": "capacity",
+    "what": "Greenply is building a new plywood plant in Koraput, Odisha, with 13.5 million sq m a year of capacity. This is its first plant in that region, physically close to Vizag. All major orders are placed and about ₹25-30 crore had been spent by February 2026. Commissioning is expected in Q4 FY27. Management says this capacity is needed because current plants run at over 100% utilisation.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction through FY26; commissioning targeted Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 130,
+     "target": "commissioning in Q4 FY27",
+     "market": null
+    },
+    "numbers_note": "Capex is stated as 'close to around INR130-odd crores'. No revenue potential is given for this plant.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Odisha adds 13.5 million sq m to 52.8 million sq m of existing own capacity. The similar-sized Sandila expansion (15 million sq m) is stated at ₹320-340 crore of potential revenue, which puts a plant of this scale at roughly 5-10% of sales. No revenue figure is stated for Odisha itself.",
+    "earnings_effect": "Management says the capacity squeeze will ease after Odisha starts. Own manufacturing is expected to give better margins than outsourcing. No specific figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our expansion projects, including the new MDF facility at Vadodara and the new greenfield manufacturing facility at Odisha, are progressing well."
+     },
+     {
+      "doc": "T4",
+      "quote": "And the total investments, which we speak about this plant was close to around INR130-odd crores."
+     }
+    ],
+    "watch": "The ramp-up, timber sourcing in a new catchment influenced by South Indian prices, and how much demand is truly incremental are unproven."
+   },
+   {
+    "name": "HDF wooden flooring",
+    "kind": "product",
+    "what": "A new HDF flooring line at the Vadodara MDF plant began commercial production on 20 July 2026 after trial glitches earlier in the year. It turns MDF panels that would otherwise sell as plain board at about ₹24,000-25,000 per CBM into flooring sold at about ₹75,000+ per CBM.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 20 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR2 crores, INR3 crores to begin with every month; potential peak revenue of about 75 crores, 80 crores",
+     "market": null
+    },
+    "numbers_note": "In July management put realisation at about ₹60,000-70,000 per CBM. The October call put it at ₹75,000+ per CBM. Flooring volume replaces plain-board volume, so the incremental revenue is smaller than the peak figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A stated peak revenue of ₹75-80 crore is about 2.5-2.7% of trailing sales of ₹2,974 crore. The incremental figure is lower because it displaces plain-board sales.",
+    "earnings_effect": "Management says it gives higher realisations and incremental margins in MDF for the same cubic metres sold. No margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our HDF flooring line commenced commercial production in July 2026 and it's progressing well."
+     },
+     {
+      "doc": "T2",
+      "quote": "The potential peak revenue from this would be at about 75 crores, 80 crores, I think."
+     },
+     {
+      "doc": "T1",
+      "quote": "INR2 crores, INR3 crores to begin with every month is a very easily achievable number."
+     }
+    ],
+    "watch": "No sales have been reported yet, and management declined to give a guidance figure until it has a base."
+   },
+   {
+    "name": "PVC/WPC doors and door frames",
+    "kind": "product",
+    "what": "A new plant making PVC and WPC (plastic and wood-plastic composite) doors and door frames started commercial production in April 2026. It has installed capacity of 6 million kg for doors and 3 million kg for frames. This takes Greenply into non-wood door products sold through its existing channel.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around INR75 crores to INR80 crores is the peak revenue we can achieve in the given capex",
+     "market": null
+    },
+    "numbers_note": "Its sales are not reported separately. In Q1 FY27 they were included in 'other products' of ₹13.4 crore, together with wallcovers, veneers and miscellaneous sales.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A peak revenue of ₹75-80 crore is about 2.5-2.7% of trailing sales of ₹2,974 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are pleased to share that the commercial production of the PVC and WPC plant has commenced from April '26, with an annual installed capacity of 6 million kgs for door and 3 million kgs for door frame."
+     },
+     {
+      "doc": "T3",
+      "quote": "Around INR75 crores to INR80 crores is the peak revenue we can achieve in the given capex."
+     }
+    ],
+    "watch": "Management has said nothing about its sales or margins since launch, so demand is unproven."
+   },
+   {
+    "name": "'ContiRoll' plywood process and pre-laminated plywood",
+    "kind": "technology",
+    "what": "Greenply is moving its plywood plants to a continuous-assembly process modelled on Vietnam and China. It presses at higher moisture for better surface finish and machine-ready precision for OEMs, and saves material and manpower. Two plants had it by April 2026 and two more were being converted in H1 FY27, at about ₹45-50 crore. The process lets Greenply pre-laminate plywood directly with paper. Pre-lam plywood for furniture makers was in trials, with full-scale commercial production starting around November 2026; management says it would be first in India to do this at scale.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First two plants converted in FY26; pre-lam plywood commercial production from about November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 47.5,
+     "target": "quarter four onwards you should start seeing some gain on the P&L",
+     "market": "ready-made furniture makers (OEMs)"
+    },
+    "numbers_note": "Capex is stated as 'around INR45 crores, INR50 crores, all plants put together'. ₹47.5 crore is the midpoint. No revenue is stated for pre-lam plywood.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for pre-lam plywood, and no quantified cost saving for the process.",
+    "earnings_effect": "Management expects material and manpower savings and better quality to lift plywood margins from about Q4 FY27. It says the saving is 'very difficult to quantify'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We are calling this internally a ContiRoll technology where there's Conti assembly table and there are people standing on both sides, and they continuously keep assembling and the material keeps getting cut and keeps getting stacked and taking the prepress."
+     },
+     {
+      "doc": "T2",
+      "quote": "And quarter four onwards you should start seeing some gain on the P&L because of that as well."
+     },
+     {
+      "doc": "T1",
+      "quote": "The commercial full-scale production is starting somewhere in November, so we are really, really looking forward to it."
+     }
+    ],
+    "watch": "Cost savings are unquantified, and pre-lam plywood had only been through trials at the latest call."
+   },
+   {
+    "name": "Premium plywood innovations (TermiVax, Greenply Gold cover plan, Ecotec Prime)",
+    "kind": "product",
+    "what": "In H1 FY27 Greenply launched three premium plywood offers. TermiVax is a patented nanotechnology-based anti-termite treatment. Greenply Gold gained an 11-year 'fully covered plus' restoration plan. Ecotec Prime is a premium version of its mid-market brand with a 20-year warranty. Management credits these for plywood realisation rising to ₹264 per sq m (+9% YoY) and for the improved plywood gross margin, despite volume growth of only 6.1% in Q2.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate sales figure is given for these products. Their effect shows only through plywood realisation of ₹264 versus ₹242 per sq m a year earlier.",
+    "earnings_effect": "Management credits them for higher plywood gross margin and a Q2 plywood core EBITDA margin of 10.05% (+180 bps YoY). No warranty provision is taken.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In our premium Plywood portfolio, we introduced TermiVax, a patented nanotechnology-based anti-termite solution designed to provide and enhance long-lasting protection against termite attacks, addressing a key concern for consumers across the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "the new technology which we have introduced is giving a good traction in the market and our value product has picked up, the Green, mainly the Green."
+     }
+    ],
+    "watch": "Long warranties carry no provision, and the mix gain came partly from rationing scarce capacity toward premium products."
+   },
+   {
+    "name": "Ecotec mid-segment brand push",
+    "kind": "product",
+    "what": "Ecotec is an existing brand that Greenply only began actively branding and investing behind during FY26. It aims at the 'sweet price spot' of about ₹100 per sq ft. Management says it is growing 'very, very sharply', helped plywood volume return to double-digit growth from Q3 FY26, and will become the company's largest brand. Most future plywood growth is expected to come from this segment.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Branding investment began during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this brand for us will become the largest brand in the whole kitty",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure is disclosed for Ecotec. Management only says it should become the largest plywood brand, and plywood is about 78% of sales.",
+    "earnings_effect": "Lower realisation than premium Greenply products. Ecotec growth lowered average plywood realisation in FY26, to ₹244 per sq m in Q3 FY26, down 4.9% YoY. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "And we realized this during this year, we started branding our mid-segment brand, which is Ecotec."
+     },
+     {
+      "doc": "T1",
+      "quote": "And obviously Ecotec is at a sweet price spot and that continues to grow very, very sharply."
+     }
+    ],
+    "watch": "Growth in the cheaper brand can dilute realisation, and earlier dealer feedback cited quality issues."
+   },
+   {
+    "name": "Agroforestry carbon credits",
+    "kind": "business_line",
+    "what": "Greenply runs a Verified Carbon Standard-validated agroforestry programme with farmers on over 2,300 hectares in Gujarat and Nagaland, planned to expand to 12,000 hectares. It has been allotted 2,56,688 carbon credits, and a sample credit has been sold at US$15. Most of the money goes to farmers. The main aim is secure timber supply: 50%-60% of Vadodara sourcing and 100% of Nagaland sourcing already come through the programme.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Credits allotted by Q2 FY27, covering the period to end-2023",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost INR25 crores, INR30 crores of revenue will be generating by this carbon credit sales and Greenply will be enjoying, I think, anything between 10% to 20% of this",
+     "market": null
+    },
+    "numbers_note": "The ₹25-30 crore is total credit-sale value at US$15 per credit, shared mostly with farmers. Greenply's stated share of 10%-20% implies only a few crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Greenply's 10%-20% share of ₹25-30 crore is at most about ₹6 crore, against ₹2,974 crore of sales.",
+    "earnings_effect": "Management calls the direct benefit 'very minuscule'. The value is mainly secure timber supply at the right price.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I am also thrilled to share that a total of 2,56,688 carbon credits have officially been allotted to Greenply under this program."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today we've already sold a sample credit at USD15 a credit."
+     }
+    ],
+    "watch": "Credit prices and the pace of further issuance are untested beyond one sample sale."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-11",
+    "kind": "joint_venture",
+    "with": "Samet B.V. (Greenply Samet Private Limited furniture-fittings JV)",
+    "what": "A binding head of terms under which Samet infuses capital into the JV. Samet's stake rises to about 81% and Greenply's falls from 50% to about 19%, with completion targeted by 5 January.",
+    "opens": "It removes the JV loss drag (Greenply's share was ₹12.1 crore in H1 FY27) and the need to fund about ₹400 crore of further JV capex. Greenply keeps a minority stake, brand-charge income and dealer access to the products. Greenply has invested ₹105 crore of equity in the JV so far.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "5th of January is the end date where we kind of dilute and we go down to 19% and they continue to operate the JV."
+   },
+   {
+    "date": "2026-06-05",
+    "kind": "acquisition",
+    "with": "Albano Solar Private Limited",
+    "what": "Subsidiary Greenply Sandila bought 26% of the equity of a 1.5 MW group-captive solar power project in Uttar Pradesh.",
+    "opens": "Captive solar power for the Sandila plywood plant.",
+    "value_cr": 0.45,
+    "doc": "F028",
+    "quote": "has made total investment of INR 45,00,000/- (26% of total equity) in equity shares of Albano Solar Private Limited for developing a group captive power generation facility in the state of Uttar Pradesh, having a capacity of 1.5 MW (AC)."
+   },
+   {
+    "date": "2026-02-04",
+    "kind": "acquisition",
+    "with": "Kulmeet Singh / Alkemal Singapore Pte. Ltd. (Greenply Alkemal (Singapore) Pte. Ltd.)",
+    "what": "Greenply terminated the 2014 joint venture and bought the partner's 50% stake through its Singapore subsidiary for US$1.",
+    "opens": "Full ownership of the former JV company. The documents do not state any new business opened.",
+    "value_cr": null,
+    "doc": "F013",
+    "quote": "The total consideration of said acquisition will be USD 1 (one)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Competition in MDF has intensified. New capacity is coming from Action TESA in the south and the new entrant Elixrr, and the industry-wide 15% price hike from Q1 FY27 has been fully reversed. As a result, Greenply cut its FY27 MDF volume guidance from 25-30% to about 20% and its margin to 15-16%, down from 17%.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "I think next 12 months will be further bad."
+   },
+   {
+    "condition": "Imported chemical (resin) costs jumped after the Middle East conflict. They are now about 7-8% higher and seen as permanent, while MDF price increases have been given back.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There's a good 7%, 8% increase on the cost front because of the chemicals."
+   },
+   {
+    "condition": "Raw-material cash stress has pushed unorganised plywood and small MDF players out, shifting demand to branded organised players. Management expects more small MDF players to shut within 6-12 months.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Second of all, what we saw fundamentally was a shift from unorganized to organize."
+   },
+   {
+    "condition": "BIS quality certification has sharply reduced MDF and premium plywood imports. Imports have only slightly increased despite some Southeast Asian suppliers getting BIS approval.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So that nuisance of import has gone down significantly because of BIS."
+   },
+   {
+    "condition": "Demand is shifting from carpenter-made furniture to factory-made furniture from OEMs. This needs precise, machine-ready boards, and Greenply is targeting it with MDF and pre-lam plywood, though OEM sales lengthen receivable days.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "as the country is maturing or the category is maturing, the business is moving into the hands of OEMs."
+   }
+  ],
+  "summary": "Most of what is new at Greenply is capacity, not new businesses. The largest item is a second MDF line at Vadodara (₹425 crore, commercial production Q2 FY28), which has a stated revenue potential of ₹600 crore, about 20% of today's ₹2,974 crore sales. Two plywood projects follow: the Odisha greenfield plant (13.5 million sq m, about ₹130 crore, Q4 FY27) and a newly announced Sandila expansion (15 million sq m, ₹125 crore, ₹320-340 crore revenue potential, Q4 FY28), which together relieve plants running at about 98-100% utilisation and replace some outsourced volume. Smaller adjacent products have just started: HDF flooring since July 2026 and PVC/WPC doors since April 2026, each with a stated peak revenue of only about ₹75-80 crore (about 2.5% of sales). A new continuous plywood process enabling pre-lam plywood for furniture OEMs and premium launches such as TermiVax are already lifting plywood realisation to ₹264 per sq m and margin to 10.05%. Carbon credits are immaterial to earnings. Earnings should also benefit from cutting the loss-making Samet hardware JV to about 19% by January, which removes a share of loss of about ₹6 crore a quarter. Still unproven are MDF returns, given that management itself expects the next 12 months of MDF pricing to be bad as new competitor capacity arrives, plus the unquantified savings from the plywood technology and the ramp-up of the two new plywood plants. A planned move into chipboard has no step taken yet.",
+  "nothing_new_because": null
+ }
+}

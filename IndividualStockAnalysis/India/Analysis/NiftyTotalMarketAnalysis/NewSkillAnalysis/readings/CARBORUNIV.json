@@ -1,0 +1,841 @@
+{
+ "symbol": "CARBORUNIV",
+ "stamp": "352b4ea967f00c0dda7ee5491650619b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:10:34",
+ "usage": {
+  "input": 91697,
+  "output": 17137,
+  "seconds": 133
+ },
+ "cost_usd": 0.7095279999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5585.0,
+   "sales_prev_ttm_cr": 4989.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1469.0,
+   "sales_growth_latest_quarter": 0.13174114021571648,
+   "opm_pct": 13.0,
+   "industry": "Abrasives & Bearings",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 324
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851082",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106745351",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634306",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106520370",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Grant of No-Objection from the Stock Exchanges for Re-Classification of certain Members of Promoter Group'.",
+    "doc_id": "106445666",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Updates — ''Intimation under Regulation 31(A)(8) of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106471492",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Sale or disposal — voluntary de-registration of a step-down foreign subsidiary.",
+    "doc_id": "106484539",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Carborundum Universal Limited has submitted to the Exchange, Outcome of the Board meeting.",
+    "doc_id": "106511652",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Unaudited financial results for the quarter/period ended Dec 31, 2025\".",
+    "doc_id": "106511703",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Updates — 'Reclassification from Promoter and Promoter group category to Public Category '.",
+    "doc_id": "106511718",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-02",
+    "title": "Updates — 'Intimation under Regulation 31A (8) of SEBI Listing Regulations, 2015'.",
+    "doc_id": "106516504",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "General Updates — Environment, Social and Governance ( ESG ) rating by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106540264",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106549234",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106558341",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"CUMI announces commercial production from its new Cutting and Grinding Wheel Manufacturing Facility at Hosur\".",
+    "doc_id": "106558348",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — Environment, Social and Governance ( ESG ) rating by SES ESG Research Private Limited.",
+    "doc_id": "106559492",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — Initiation of voluntary winding down of the step-down subsidiary of the Company",
+    "doc_id": "106576425",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Acquisition — execution of Power purchase agreement with Putrim Renewables Private Limited.",
+    "doc_id": "106587080",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Updates — 'Intimation under Regulation 31A (8) of Listing Regulations'.",
+    "doc_id": "106604519",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting",
+    "doc_id": "106623020",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Audited Financial results for quarter/year ended March 31, 2026\".",
+    "doc_id": "106623092",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Disclosure under Regulation 30(9) of SEBI Listing Regulations, 2015.",
+    "doc_id": "106623483",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Acquisition — completion of the acquisition of 29.58% equity stake in Putrim Renewables Private Limited.",
+    "doc_id": "106644019",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation — stepping down of Mr. Ajit Kolhe as Head- Information Technology of the company w.e.f. Jun 26, 2026.",
+    "doc_id": "106677721",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106677828",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Updates — 'Business Responsibility and Sustainable Report'.",
+    "doc_id": "106700727",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Carborundum Universal Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106730900",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Unaudited financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106730916",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Environment, Social and Governance ( ESG ) rating by Crisil ESG Ratings & Analytics Limited",
+    "doc_id": "106755385",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Appointment — appointment of Mr. Sriram Seshadri as Chief Financial Officer & KMP of the Company w.e.f. September 07, 2026.",
+    "doc_id": "106772201",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — Environment, Social and Governance ( ESG ) rating by Niche Ninety Nine Capability and Certifications (OPC) Private Limited.",
+    "doc_id": "106784723",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "General Updates — Capital infusion in CUMI international Limited, Wholly owned subsidiary.",
+    "doc_id": "106803917",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESG rating by NSE Sustainability Ratings & Analytics Limited.",
+    "doc_id": "106820360",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Outcome of the Board meeting.",
+    "doc_id": "106839961",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Unaudited financial results for the quarter/half year ended 30th September 2026\".",
+    "doc_id": "106840012",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Update on closure of a wholly owned subsidiary'.",
+    "doc_id": "106840051",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — change in the Corporate Office of the Registrar and Share Transfer Agent (RTA).",
+    "doc_id": "106842777",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 10, 2026.",
+    "doc_id": "106884042",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Strategic Partnership Agreement with M/s. Infineon Technologies AG for setting up a Silicon carbide substrate wafer manufacturing facility under the ISM 2.0 scheme.",
+    "doc_id": "106884057",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Acquisition — incorporation of wholly owned subsidiary.",
+    "doc_id": "106884066",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-10",
+    "title": "Press Release — a press release dated December 10, 2026, titled \"CUMI partners with Infineon to manufacture silicon carbide (SiC) substrate wafers for compound semiconductors in India\".",
+    "doc_id": "106884068",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Carborundum Universal (CUMI) makes abrasives (bonded, coated and thin cutting/grinding wheels sold to industry, construction and retail), ceramics (industrial ceramics such as wear ceramics, engineered ceramics and metallized cylinders, plus refractories) and electrominerals (fused alumina, silicon carbide and zirconia grains sold to abrasive and refractory makers). It sells in India and abroad. Subsidiaries include RHODIUS in Germany, VAW in Russia, and units in Australia and the USA. In FY26 consolidated sales were ₹5,149 crore: Abrasives ₹2,271 crore (about 44%), Electrominerals ₹1,632 crore (about 32%) and Ceramics ₹1,268 crore (about 25%). In H1 FY27 the split was Abrasives ₹1,217 crore, Electrominerals ₹916 crore and Ceramics ₹759 crore out of ₹2,865 crore. Industrial ceramics are over 80% exported, while abrasive exports are under 10%.",
+  "new": [
+   {
+    "name": "Silicon carbide substrate wafer manufacturing with Infineon (ISM 2.0)",
+    "kind": "business_line",
+    "what": "On 10 December 2026 CUMI signed a strategic partnership with Infineon Technologies AG to set up a silicon carbide substrate wafer plant in India under the India Semiconductor Mission 2.0. It also signed licences for Cold Split and Boule Growth technology and a volume purchase agreement to supply qualified wafers to Infineon, and it incorporated a wholly owned subsidiary for the project. This moves CUMI from supplying silicon carbide raw material into making compound-semiconductor wafers. In August 2026 management had said it intended to stay a raw material supplier.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "10 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The filing text available is cut off before any investment or capacity figures. No value, capex or volume is stated in the documents.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No investment, capacity, offtake volume or revenue figure is given. The project also depends on government subsidy approval, so it cannot be sized from the documents.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F035",
+      "quote": "Carborundum Universal Limited (CUMI or the Company) has today entered into a Strategic Partnership Agreement with M/s. Infineon Technologies AG, Germany (Infineon), for establishing the proposed silicon carbide substrate wafer manufacturing facility in India under India Semiconductor Mission (ISM 2.0)."
+     },
+     {
+      "doc": "F035",
+      "quote": "The implementation of the agreements is subject to the approval of the project for funding under the ISM 2.0 by the Government of India and State Government and execution of definitive agreements for the fiscal support."
+     },
+     {
+      "doc": "T2",
+      "quote": "Right now our focus is that we should be a raw material supplier and so we stay focused on that."
+     }
+    ],
+    "watch": "The project depends on ISM 2.0 subsidy approval and on mastering wafer-growth technology that is new to CUMI, and its cost and scale are not yet disclosed."
+   },
+   {
+    "name": "Ceramic components for semiconductor wafer fabrication equipment",
+    "kind": "business_line",
+    "what": "CUMI commissioned the first module of a dedicated plant for advanced ceramic components used in semiconductor wafer-fab equipment, at a cost of ₹66 crore. The plant covers the full process from high-purity powder to machining. Products have been qualified by key customers, and serial supply has begun in small volumes. Management expects revenue to pick up from FY28, peak around FY30-31 at ₹300-350 crore, and require total investment of 3 to 4 times the initial ₹66 crore.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First module commissioned in H1 FY26; serial supplies in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 66,
+     "target": "top line from this segment could be somewhere in the range of about INR 300 crores to INR 350 crores, progressively around FY30-31",
+     "market": null
+    },
+    "numbers_note": "₹66 crore is the capex spent so far. Management said total investment could rise to 3-4 times that.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹300-350 crore against trailing sales of ₹5,585 crore is about 5.4-6.3%. Peak is expected around FY30-31, so the share three years out may be lower.",
+    "earnings_effect": "Management says margins will be higher than the existing ceramics business in a stable state. In Q1 FY27, unabsorbed costs of the new semiconductor lines held down standalone ceramics profit.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In H1FY26, we commissioned the first module of an exclusive facility for the manufacturing of advanced components for semiconductor wafer fabrication equipment with a CAPEX outlay of INR 66 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect the top line from this segment could be somewhere in the range of about INR 300 crores to INR 350 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "In a stable state, it will be higher."
+     }
+    ],
+    "watch": "Revenue in FY27 is 'very, very small', and reaching ₹300-350 crore requires further phases of capex and sustained orders from a few global OEMs."
+   },
+   {
+    "name": "Engineered ceramics for solid oxide fuel cells (SOFC) for AI data-centre power",
+    "kind": "product",
+    "what": "CUMI supplies ceramic parts to a large SOFC maker whose fuel cells serve AI-driven data centres. Engineered ceramics grew 30% in FY26 because of SOFC demand. The SOFC customer placed CUMI's highest-ever order in the December 2025 quarter. Together with metallized cylinders, SOFC parts are the main reason consolidated ceramics growth guidance for FY27 was raised from 15-15.5% to 25-28%.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Fast growth visible from FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Consolidated Ceramics FY27 growth revised to 25% to 28% and margin to 22.5% to 23.5%",
+     "market": null
+    },
+    "numbers_note": "The 30% growth is for the whole engineered ceramics sub-segment in FY26. Engineered ceramics is about one-third of industrial ceramics, which had sales of ₹569 crore in FY26. SOFC sales alone are not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management declined to give SOFC revenue or wallet share. Asked whether it could exceed 10% of sales, it said only that it 'will be a meaningful share'.",
+    "earnings_effect": "Consolidated ceramics margin guidance was raised from 20.5-21% to 22.5-23.5%. Q2 FY27 consolidated ceramics profit rose 62% on 36% sales growth.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Engineering Ceramics segment grew by 30%, driven by the SOFC segment, which is seeing a strong demand in the AI-driven data center segment."
+     },
+     {
+      "doc": "T1",
+      "quote": "Of that, obviously, the industrial Engineered Ceramics growth is the highest, where we find the Bloom-related product would be part of that, as well as the growth from Metallized Cylinders."
+     },
+     {
+      "doc": "T1",
+      "quote": "We further now revise upward to 25% to 28%."
+     }
+    ],
+    "watch": "The business depends heavily on a single customer, and CUMI does not disclose its wallet share or the size of this business."
+   },
+   {
+    "name": "AMB/DBC electronic substrates for power electronics",
+    "kind": "business_line",
+    "what": "CUMI is entering active metal brazed (AMB) and direct bonded copper (DBC) ceramic substrates and brazed assemblies for power electronics. It has a technology transfer agreement and an anchor customer, and it is building capacity in FY27. Management says revenue should start from FY28. It aims at value-added substrates and expects to compete with established Japanese and Chinese suppliers.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Technology transfer agreement in FY26; capacity being built in FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "revenues would start coming in from FY'28 onwards",
+     "market": null
+    },
+    "numbers_note": "This is part of the ₹400 crore FY27 capex plan, but no separate figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management said it will share revenue potential 'at an appropriate time'. No figure is given.",
+    "earnings_effect": "Management expects higher margins than the base ceramics business in a stable state.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Additionally, the business is entering to Active Metal Brazed (AMB) and Direct Bonded Copper (DBC), AMB products and DBC products, substrates and brazed assemblies for power electronics."
+     },
+     {
+      "doc": "T1",
+      "quote": "All the base-level works we have initiated, we will take at least a year before we get a kind of complete this program."
+     }
+    ],
+    "watch": "CUMI faces scaled and well-qualified Japanese and Chinese competitors, and the programme is at least a year from completion."
+   },
+   {
+    "name": "Ballistic armour ceramics for aerospace and defence",
+    "kind": "business_line",
+    "what": "CUMI commissioned a ₹49 crore facility to make advanced ceramics for ballistic protection of vehicles and personnel. It has STANAG 4 and BIS Threat Level 5/6 qualifications and works with anchor customers. Management expects the business to be slightly better in FY27, with the programme kicking in from FY28 and scaling around 2030. SCOMET export approval was still awaited in May 2026. CUMI also makes CFRP composites for drones.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Facility commissioned in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 49,
+     "target": "The business is expected to scale up high in 2030 gradually",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure or target is given, only a capex of ₹49 crore and a 2030 scale-up timeline.",
+    "earnings_effect": "Investment phase. Unabsorbed costs of the new aerospace and defence capacity weighed on standalone ceramics profit in Q1 FY27. Higher margins are expected in a stable state.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In aerospace and defence segment, we have commissioned a new facility with an outlay of INR 49 crores to produce advanced Ceramics for ballistic protection of vehicle and personnel."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are awaiting SCOMET approval, which will enable us to expand the business."
+     },
+     {
+      "doc": "T2",
+      "quote": "Aerospace and defense also will be slightly better in this year."
+     }
+    ],
+    "watch": "Revenue depends on export approval and on defence customers adopting the products, and no sales have yet been quantified."
+   },
+   {
+    "name": "Transformational electrominerals: SOFC powders, nitrides, high-purity SiC, graphene",
+    "kind": "technology",
+    "what": "In electrominerals, CUMI is building advanced materials. These include SOFC/SOEC cathode powders from a pilot spray-pyrolysis plant based on CGCRI technology, aluminium and silicon nitride powders under a technology transfer, high-purity silicon carbide (5N achieved, 6N pilot under way) and graphene applications. Today these sell 'practically very little'. Management targets about 10% of the electrominerals business by 2030.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Pilot facility and technology agreements in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "transformational products to contribute around 10% by 2030 compared to the current level, practically very little",
+     "market": null
+    },
+    "numbers_note": "The 10% target is a share of the electrominerals business, not of total company sales.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "10% of standalone electrominerals sales of ₹906 crore (FY26) would be about ₹91 crore, roughly 1.6% of ₹5,585 crore. Growth in electrominerals could lift this toward 2-3%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In FY26, we have commissioned a pilot lab facility with a spray pyrolysis technology to prepare powders for SOFC and SOEC cathodes."
+     },
+     {
+      "doc": "T3",
+      "quote": "We expect transformational products to contribute around 10% by 2030 compared to the current level, practically very little."
+     }
+    ],
+    "watch": "Management itself says growth will be gradual, and customers for high-purity SiC were still to be secured in FY27."
+   },
+   {
+    "name": "Electrominerals export push and treated grains",
+    "kind": "geography",
+    "what": "Standalone electrominerals exports doubled in FY26 to over ₹300 crore, a little over 33% of segment sales, and are heading toward 40%. Growth came from global abrasive and refractory makers, especially in Europe, helped by EU anti-dumping duties on Chinese grains. Treated (heat-treated and coated) grains are about 5-6% of the business, with a target of nearly 20% by 2030. A ₹30 crore treatment-capacity investment has a stated revenue potential of about ₹120 crore. Standalone electrominerals sales rose 32% in H1 FY27, and segment profit rose from ₹27 crore to ₹68 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "FY26",
+    "numbers": {
+     "revenue_cr": 300,
+     "revenue_period": "FY26 (exports, 'over INR 300 crores')",
+     "share_of_sales_pct": 33,
+     "growth_pct": 100,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "treated-grains from 5% to 6% at the current level, nearly 20% by 2030; exports on a 40% trajectory",
+     "market": null
+    },
+    "numbers_note": "The 33% is the export share of standalone electrominerals sales, not of company sales. The ₹30 crore capex is for the treatment facility only.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Exports above ₹300 crore are already about 5.4% of ₹5,585 crore. At 40% of a standalone electrominerals business running at about ₹1,120 crore a year (H1 FY27 ₹561 crore), exports would be about ₹450 crore, or around 8%.",
+    "earnings_effect": "Management credits the better electrominerals margin to product mix, geography and cost. Standalone electrominerals profit for H1 FY27 rose 155% year on year.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Exports grew by 100% from FY25 to FY26 and currently contribute to little over 33% of the total sales, compared to 11% of the sales in FY25."
+     },
+     {
+      "doc": "T3",
+      "quote": "We aim to increase the share of treated-grains from 5% to 6% at the current level, nearly 20% by 2030."
+     },
+     {
+      "doc": "T1",
+      "quote": "The better margin in Electrominerals was on account of factors like product mix, geography, and cost."
+     }
+    ],
+    "watch": "Part of the gain rests on EU duties on Chinese grains and a weak rupee, either of which could reverse, and the standalone electrominerals margin dipped quarter on quarter in Q2 FY27."
+   },
+   {
+    "name": "Hosur thin-wheel plant using DRONCO lines",
+    "kind": "capacity",
+    "what": "CUMI started commercial production in March 2026 of cutting and grinding thin wheels at Hosur. It uses production lines and technology bought from DRONCO GmbH, Germany, at a total capex of ₹83 crore. The plant can make 46 million wheels with peak revenue of about ₹120 crore. It is being qualified with 6-7 major international customers, and it is meant to compete with low-priced Chinese products.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 16 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 83,
+     "target": "can produce 46 million thin wheels with a peak revenue of about INR 120 crores",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Peak revenue of about ₹120 crore against ₹5,585 crore of sales is about 2.1%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "We wish to inform you about the announcement of commencing the commercial production of our cutting and grinding wheels (Thin Wheel) manufacturing operations at Hosur."
+     },
+     {
+      "doc": "T3",
+      "quote": "The total CAPEX outlay is INR 83 crores and can produce 46 million thin wheels with a peak revenue of about INR 120 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "There we started working with at least 6, 7 major international customers in terms of the qualification process, and that program is well on track at this point in time."
+     }
+    ],
+    "watch": "International customer qualifications are not yet complete, and the integration of the Uttarakhand thin-wheel operations is 'not yet done'."
+   },
+   {
+    "name": "White fused alumina furnace upgrade",
+    "kind": "capacity",
+    "what": "CUMI is upgrading its white fused alumina furnace from 2 MVA to 4.5 MVA, with a 110 kV substation, at a capex of about ₹53 crore. Management says this will increase existing capacity substantially, with a maximum incremental revenue of ₹95 crore at full use.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY26-FY27 capex programme",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 53,
+     "target": "maximum revenue potential of 95 crores for the full utilisation",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹95 crore of maximum revenue against ₹5,585 crore of sales is about 1.7%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The incremental capacity will have a maximum revenue potential of 95 crores for the full utilisation."
+     }
+    ],
+    "watch": "This is more of an existing product, and its value depends on export demand holding up against Chinese grains."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-12-10",
+    "what": "Volume purchase agreement to supply qualified silicon carbide wafers to Infineon from the proposed India wafer plant",
+    "customer": "Infineon Technologies AG",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "a volume purchase agreement for supply of qualified silicon carbide wafers to Infineon."
+   },
+   {
+    "date": null,
+    "what": "Highest-ever order from the SOFC customer, won in the October-December 2025 quarter",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In fact, we bagged the highest-ever order in the last quarter from them."
+   },
+   {
+    "date": null,
+    "what": "Approval by key customers for serial production of ceramic components for semiconductor wafer-fab equipment",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "Products have been approved by key customers for serial production."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-12-10",
+    "kind": "partnership",
+    "with": "Infineon Technologies AG, Germany",
+    "what": "Strategic partnership, Cold Split technology licence, Boule Growth technology licence and support agreement, and a volume purchase agreement",
+    "opens": "Manufacture of silicon carbide substrate wafers for compound semiconductors in India",
+    "value_cr": null,
+    "doc": "F035",
+    "quote": "a license and technology transfer agreement relating to Cold Split technology and associated intellectual property and know-how;"
+   },
+   {
+    "date": "2026-05-27",
+    "kind": "acquisition",
+    "with": "Putrim Renewables Private Limited (subsidiary of CSE Development (India))",
+    "what": "29.58% equity stake plus a power purchase agreement for 18 MWp of captive solar power",
+    "opens": "Green power for the Tamil Nadu plants, in support of the renewable energy targets",
+    "value_cr": 6.48,
+    "doc": "F019",
+    "quote": "today, the Company has completed the acquisition of 29.58% equity stake in PRPL by way of an investment amounting to Rs.6.48 crores."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Anchor customer (unnamed)",
+    "what": "Technology tie-up and facility for metallized/electronic substrates",
+    "opens": "AMB/DBC substrates for power electronics",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "we are in the process of setting up the facility with one anchor customer with technology tie-up."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "CGCRI",
+    "what": "Technology tie-up for SOFC/SOEC ceramic powders made in a pilot facility",
+    "opens": "Electrolyte and cathode powders for fuel cells",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "The facility will leverage the technology tie-up we have with CGCRI."
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "A leading industry expert (unnamed)",
+    "what": "Transfer of technology for aluminium nitride and silicon nitride powders",
+    "opens": "Nitride powders, a new advanced material for the company",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "During the year, the business also entered into an agreement with the leading industry expert for the transfer of technology towards manufacturing of aluminum nitrate and silicon nitrate powders."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "DRONCO GmbH, Germany",
+    "what": "Purchase of production lines and technology for thin wheels, now running at Hosur",
+    "opens": "Large-scale thin cutting and grinding wheel production for domestic and export markets",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "This new facility is set up with the production lines (including technology) acquired from DRONCO GmbH, Germany."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Silicon Carbide Products LLC (USA)",
+    "what": "Acquisition of a niche maker of NBSiC refractories",
+    "opens": "NBSiC wear and impact refractories, and a base for growing in America",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "so we acquired this niche company largely for the NBSiC refractories"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "War-driven rise in oil prices pushed up phenolic resin, other oil-based inputs and fuel costs, and CUMI could pass on very little, cutting standalone abrasives margin to about 10% from a normal 15-16%",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Abrasives cost of manufacturing went up due to higher fuel prices, increase in input costs such as phenol, resins arising out of oil price increases."
+   },
+   {
+    "condition": "AI data-centre power demand is driving orders for solid oxide fuel cells, which use CUMI's engineered ceramics",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Engineering Ceramics segment grew by 30%, driven by the SOFC segment, which is seeing a strong demand in the AI-driven data center segment."
+   },
+   {
+    "condition": "China withdrew its 9% export rebate on abrasives from April 2026, which together with a weak rupee makes imports less attractive, though the Chinese threat continues",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It's a welcome thing as far as the Indian manufacturers are concerned."
+   },
+   {
+    "condition": "EU anti-dumping duties on Chinese grains have helped CUMI's electrominerals exports to Europe",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Introduction of treated grains, coupled with anti-dumping duties against Chinese grains by EU, all helped to achieve this."
+   },
+   {
+    "condition": "US sanctions keep the Russian subsidiary VAW confined to its domestic market, with sales and profit well below pre-sanction levels and no improvement expected",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We continue to operate at the same level of constraints, and that is what currently is continuing."
+   }
+  ],
+  "summary": "The biggest new step is the December 2026 agreement with Infineon to make silicon carbide substrate wafers in India, with technology licences and an offtake contract. This is a business entirely new to CUMI, but no cost or scale is disclosed and it depends on ISM 2.0 subsidy approval. Within ceramics, SOFC parts for AI data-centre fuel cells are already scaling: engineered ceramics grew 30% in FY26 and ceramics growth guidance for FY27 was raised to 25-28%, with margin guidance raised to 22.5-23.5%. The SOFC business is not sized separately. Semiconductor equipment ceramics (₹66 crore spent so far) carries the clearest number, ₹300-350 crore of sales around FY30-31, about 5-6% of today's ₹5,585 crore. Electronic substrates, ballistic armour ceramics and advanced powders (SOFC powders, nitrides, high-purity SiC) are still in the investment phase, with revenue only from FY28 onward. In electrominerals, exports doubled to over ₹300 crore, which with treated grains lifted standalone profit sharply. The Hosur thin-wheel plant (peak ₹120 crore) and the furnace upgrade add capacity in existing products. Meanwhile, the closure of the loss-making AWUKO and Foskor Zirconia units removes FY26 revenue of ₹343 crore but also losses that management put at over ₹100-120 crore. Oil-driven input costs have cut the abrasives margin, and most new lines remain unproven at scale.",
+  "nothing_new_because": null
+ }
+}

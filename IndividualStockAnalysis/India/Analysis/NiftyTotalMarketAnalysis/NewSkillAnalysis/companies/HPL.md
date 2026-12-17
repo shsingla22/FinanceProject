@@ -165,7 +165,7 @@ From the documents:
 - *call of 23 Jun 2026* — “One, obviously the realizations move a little downwards, but the quantities have been going up”
 - *call of 12 Nov 2026* — “The last 1 year, 1.5 years, the prices have stabilized; in fact, the prices have started going up.”
 
-**Across the industry** (Industrial Products): of the 3 other companies read, 67% have a condition working for them that is at least moderate.
+**Across the industry** (Industrial Products): of the 35 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

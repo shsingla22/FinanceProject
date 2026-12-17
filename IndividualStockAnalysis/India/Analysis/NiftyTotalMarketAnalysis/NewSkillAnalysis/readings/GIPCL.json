@@ -1,0 +1,656 @@
+{
+ "symbol": "GIPCL",
+ "stamp": "838a4fa6b46298ad37580dd387c25863",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:58:32",
+ "usage": {
+  "input": 37250,
+  "output": 10062,
+  "seconds": 78
+ },
+ "cost_usd": 0.35024,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1728.0,
+   "sales_prev_ttm_cr": 1353.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 431.0,
+   "sales_growth_latest_quarter": 0.34267912772585674,
+   "opm_pct": 40.0,
+   "industry": "Power Generation",
+   "broad_industry": "Power",
+   "market_value_rank": 1029
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-07-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106698184",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Monthly Updates - Special window for re-lodgment of transfer requests of physical shares'.",
+    "doc_id": "106436916",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — approval of Standalone UFR of Q2 of FY 2025-26 ended on 30-09-2025 at its meeting held on November 12, 2025.",
+    "doc_id": "106439708",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Gujarat Industries Power Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439745",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Updates — 'Investor Presentation_September2025'.",
+    "doc_id": "106444207",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'Successfully commissioned of additional 150MW out of 600 Solar Power Project' at Khavda, Great Rann of Kutch.",
+    "doc_id": "106450686",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — Monthly Updates - Special Window for re-lodgment of transfer request of Physical Shares",
+    "doc_id": "106463249",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Updates — Updates.",
+    "doc_id": "106467194",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Updates — 'Commissioned additional 135MW out of 600MW Solar Project at Khavda'.",
+    "doc_id": "106477840",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-12-30",
+    "title": "Resignation — Resignation of Smt. Avantika Singh Aulakh IAS as Other of the company, letter enclosed for detailed information.",
+    "doc_id": "106482435",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106485077",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106485937",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Change in Management — change in Senior Management.",
+    "doc_id": "106491756",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Updates — 'Monthly updates regarding special window for relodgment of transfer requests of physical shares '.",
+    "doc_id": "106498778",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Board meeting held on February 12, 2026.",
+    "doc_id": "106531903",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106531914",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Gujarat Industries Power Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106531975",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Appointment — Appointment of Mr. Jitendra Singh Ranawat as CGM (RE) of the company w.e.f. February 16, 2026.",
+    "doc_id": "106537737",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Cessation — Cessation of Shri Sandeep Kumar, IAS, as a Director (Nominee of Government of Gujarat) from the Board of Directors of the company w.e.f. February 19, 2026, consequent to withdrawal of nomination by Finance Department, Government of Gujarat.",
+    "doc_id": "106540170",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'cancellation of Board Meeting'.",
+    "doc_id": "106552942",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Appointment — Appointment of Shri Jenu Devan, IAS as an Additional Director (Nominee of GOG) of the company w.e.f. March 17, 2026.",
+    "doc_id": "106559262",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106560091",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 22, 2026, regarding appointment of an Additional Director (Nominee of GUVNL).",
+    "doc_id": "106597135",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Appointment — Appointment of Smt. Shalini Agarwal, IAS as an Additional Director (Nominee of GUVNL) of the company w.e.f. April 22, 2026.",
+    "doc_id": "106597137",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Gujarat Industries Power Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647550",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Updates' on Reminder letter to Shareholders regarding transfer of Equity Shares to IEPF Authority.",
+    "doc_id": "106649292",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Outcome of Board Meeting — Gujarat Industries Power Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106737269",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — submission of Business Responsibility and Sustainability Report of the FY 2025-26",
+    "doc_id": "106754249",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Date of payment of Dividend '.",
+    "doc_id": "106754258",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — ' Book Closure and Records Dates'.",
+    "doc_id": "106754280",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Cessation — Cessation of Shri K S Badlani (DIN:10237996) as Nominee Director due to withdrawal of Nomination by GSFC w.e.f. August 31, 2026.",
+    "doc_id": "106762681",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — '41st AGM, Annual Report and KYC Intimation to the holders of physical securities.'.",
+    "doc_id": "106767957",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Cessation — Cessation of Shri Narendra Nath Misra as Non- Executive Independent Director of the company w.e.f. September 19, 2026.",
+    "doc_id": "106785314",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 19, 2026 pertains to Change in Directors",
+    "doc_id": "106785352",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Appointment — Appointment of Dr. Rajender Kumar, IAS as an Additional Director (Nominee of GSFC) of the Company w.e.f. September 19, 2026.",
+    "doc_id": "106785355",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-17",
+    "title": "Awarding of order(s)/contract(s) — GIPCL intimation regarding acceptance of order by M/s. Bondada Engineering Limited",
+    "doc_id": "106821118",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Senior Management of the Company",
+    "doc_id": "106838340",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — GIPCL has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847451",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Updates — GIPCL -Investors Presentation September 2026",
+    "doc_id": "106872947",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Gujarat Industries Power Company is a Gujarat state-group power generator that sells electricity mainly to the state utility GUVNL under long-term power purchase agreements. In FY2025-26 its lignite-fired Surat plants (SLPP 1 and 2) earned about ₹1,103 crore, roughly three-quarters of its approximately ₹1,500 crore revenue. The renewable division earned the rest: older solar ₹152 crore, wind ₹86 crore, a 75 MW solar plant ₹38 crore, and the new Khavda solar plant ₹111 crore. Its 310 MW gas-based stations at Vadodara have been idle for about six years, and management says it may hive them off. In the latest reported figures, sales over the last four quarters reached ₹1,728 crore against ₹1,353 crore a year earlier. The latest quarter's sales rose 34.3% to ₹431 crore at a 40% operating margin.",
+  "new": [
+   {
+    "name": "600 MW Khavda solar plant",
+    "kind": "capacity",
+    "what": "The company has built a 600 MW solar plant at Khavda in the Great Rann of Kutch. It commissioned the plant in phases, with the final 135 MW phase in December 2025, and sells the power to GUVNL at ₹2.73 per unit under a 25-year PPA. Management says the plant runs at about 33% capacity utilisation with full power evacuation and no curtailment. It is the main reason sales are now growing about 30% a year.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commissioned in phases, with the final phase in December 2025 (F008).",
+    "numbers": {
+     "revenue_cr": 111,
+     "revenue_period": "FY2025-26 (part year)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Around INR420 crores revenue from 600 MW Khavda in FY2026-27 (may vary 5-10% either way), with EBITDA of INR350 to INR360 crores",
+     "market": null
+    },
+    "numbers_note": "The ₹111 crore covers only part of FY2025-26, after the December 2025 commissioning. ₹420 crore is management's full-year approximation for FY2026-27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Guided revenue of about ₹420 crore is about 24% of the trailing ₹1,728 crore sales. It would be a smaller share once the 500 MW addition also comes in.",
+    "earnings_effect": "Much higher margin than the existing business: EBITDA of ₹350-360 crore on ₹420 crore revenue. However, interest and depreciation roughly double. Loan repayment started after a one-year moratorium that ended in June 2026.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "the Company has successfully commissioned fifth and final phase of 135 MW out of 600 MW Solar Power Project (total capacity commenced 600 MW)"
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, around INR420 crores revenue would be roughly generated from 600 MW Khavda."
+     },
+     {
+      "doc": "T1",
+      "quote": "INR350 to INR360 crores you can roughly assume."
+     }
+    ],
+    "watch": "Capacity utilisation was only about 23% in its first quarter, so the guided 30%-plus annual level still has to hold through a full year including the monsoon."
+   },
+   {
+    "name": "Additional 500 MW Khavda solar",
+    "kind": "capacity",
+    "what": "The company is building another 500 MW at Khavda, taking its own capacity in the park to 1,100 MW. As of March 2026, capital work in progress stood at about ₹2,065 crore. Commissioning was waiting on the transmission utility's evacuation line, and management expected to commission it in phases of 200, 200 and 100 MW after the monsoon of 2026. Management says that once it runs a full year, company EBITDA should reach ₹950-1,000 crore.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Under construction during FY2025-26. PV modules were supplied after March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commissioning in phases after the monsoon. Company EBITDA of INR950-1,000 crores once all stations run a full year. Revenue pro rata to the 600 MW plant at Rs. 2.73/unit.",
+     "market": null
+    },
+    "numbers_note": "Capital work in progress of ₹2,065 crore at March 2026 was confirmed in T1 but is not a total capex figure. Long-term debt is guided to rise to about ₹4,500 crore after commissioning.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management told investors to work out this plant's revenue pro rata to the 600 MW plant's ₹420 crore at the same tariff. That arithmetic gives about ₹350 crore, roughly 20% of the trailing ₹1,728 crore sales.",
+    "earnings_effect": "Management guides FY2027-28 depreciation of ₹550-600 crore and interest of ₹400-450 crore against company EBITDA of ₹950-1,000 crore. It also warns of an initial hit to profit before tax from teething problems after commissioning.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "I think post-monsoon they will be ready, so we may be able to commission the first phase of 200 megawatt and followed by another 200, 100 megawatts in next couple of months."
+     },
+     {
+      "doc": "T1",
+      "quote": "Once, all the stations are commissioned and full year of operation, this EBITDA margin of INR950 crores to INRl,000 crores will be there, as you rightly mentioned."
+     },
+     {
+      "doc": "T1",
+      "quote": "It would be around INR4500 crores roughly you can say would be the debt portion after commissioning of the 500 megawatts."
+     }
+    ],
+    "watch": "No commissioning of any part of the 500 MW had been filed with the exchange up to late November 2026. Its timing depends on the transmission utility's evacuation line."
+   },
+   {
+    "name": "Khavda renewable energy park developer (O&M income)",
+    "kind": "business_line",
+    "what": "The company has been allotted a 2,375 MW renewable park at Khavda and has built its power evacuation and infrastructure. It is using 1,100 MW itself and has given the rest to third-party developers: Coal India, SJVN and SAEL. As the park developer it earns operation and maintenance charges from these developers for the 25-year PPA life. This income starts in FY2026-27.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "O&M income from the park developers starts in FY2026-27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "O&M revenue around INR50-60 crores at peak, around INR20-25 crores net of expenditure; INR30-40 crores top-line addition in FY2026-27",
+     "market": "2,375 MW park, of which about 1,275 MW is allotted to third-party developers"
+    },
+    "numbers_note": "Upfront development charges and government subsidy are treated as capital items and amortised. They are not counted as revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Peak O&M revenue of ₹50-60 crore is about 3% of the trailing ₹1,728 crore sales.",
+    "earnings_effect": "A small, steady contribution of about ₹20-25 crore net a year for 25 years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "those parties are Coal India, SJVN and SAEL."
+     },
+     {
+      "doc": "T1",
+      "quote": "It would be around INR50 crores to INR60 crores as per the terms of MNRE finalized the O&M to be recovered from the park developer by MNRE."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, it is basically, as of now, we are expecting around INR20 crores to INR25 crores revenue generation net of the expenditure from the park."
+     }
+    ],
+    "watch": "The income depends on the third-party developers actually commissioning their plants in the park."
+   },
+   {
+    "name": "Battery energy storage at the idle Vadodara gas station",
+    "kind": "technology",
+    "what": "The company is reusing the switchyard and evacuation facilities of its stranded gas-based station for battery storage. GUVNL approved a 20 MW/120 MWh battery system as a pilot. A Letter of Intent to Bondada Engineering for supply, construction and 10 years of operation and maintenance was accepted in October 2026. Management is also considering a second 30/160 battery system, and says GUVNL will pay a fixed revenue for the storage.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Contract awarded on 11 August 2026; Letter of Intent accepted on 17 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 275,
+     "target": "About one year to be fully operational; cost per unit around INR6; another 30/160 MW BESS in the coming year",
+     "market": null
+    },
+    "numbers_note": "₹275 crore is the midpoint of the stated ₹250-300 crore capex. It is not clear whether this covers one battery system or both.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management did not give a revenue figure; it said 'I have to check there is a model', and it calls this a pilot project.",
+    "earnings_effect": "Management says GUVNL will pay a fixed revenue for the storage. It did not state the margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And we have already got the approval from GUVNL to put 20/120 megawatt BESS and the tender is already in place."
+     },
+     {
+      "doc": "F035",
+      "quote": "a Battery Energy Storage System {BESS) having a rated capacity of 20 MW/120 MWh at the point of injection (132 kV GIPCL Substation) of the Company"
+     },
+     {
+      "doc": "T1",
+      "quote": "Capex would be around INR250 crores to INR300 crores."
+     }
+    ],
+    "watch": "It is a pilot with no stated revenue model, so its economics are unproven."
+   },
+   {
+    "name": "750 MW lignite thermal expansion",
+    "kind": "capacity",
+    "what": "The company plans three 250 MW lignite units. GUVNL has given in-principle approval on a Section 62 cost-plus basis, and the tender has been floated. Management expects to place the order by the end of FY2026-27, spend about ₹6,000 crore between 2027 and 2032-33, and commission the units by about 2032-33. Funding is planned at 80:20 debt to equity.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Tender floated before July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 6000,
+     "target": "3 x 250 MW to be commissioned by about 2032-33",
+     "market": null
+    },
+    "numbers_note": "Management cited capex of ₹6,000-7,000 crore at one point and ₹6,000 crore at another. Peak company debt is guided at ₹6,000-6,500 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The units will not run within three years, and no revenue was stated.",
+    "earnings_effect": "Cost-plus tariff. The equity of about ₹1,200 crore may come from internal accruals, the promoter, or dilution.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "already approval has been given by GUVNL in principle for going ahead with under Section 62 costplus basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "we are expecting INR6,000 crores capex towards the thermal of 750."
+     }
+    ],
+    "watch": "Equity funding of about ₹1,200 crore is undecided and could involve dilution."
+   },
+   {
+    "name": "Further 200 MW solar on spare Khavda land",
+    "kind": "capacity",
+    "what": "By using its Khavda land more efficiently, the company has spare land for about 200 MW of extra solar capacity. Management describes this as a firm plan, with a project cost of ₹800-1,000 crore.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Stated on the July 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 900,
+     "target": "200 MW, 'coming in couple of months'",
+     "market": null
+    },
+    "numbers_note": "₹900 crore is the midpoint of the stated ₹800-1,000 crore project cost.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue figure, tariff or PPA was stated for this capacity.",
+    "earnings_effect": "Management says it would add only ₹200-300 crore of debt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "the project cost would be around 800 crores to 1,000 crores for 200megawatt capex at the Khavda."
+     }
+    ],
+    "watch": "No PPA or tender for this capacity is mentioned in the documents."
+   },
+   {
+    "name": "75 MW group-captive solar plant with promoters",
+    "kind": "customer_class",
+    "what": "In May 2025 the company commissioned a 75 MW solar plant that supplies power on a group-captive basis to its promoters. It earned about ₹38 crore in its first nine months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commissioned in May 2025.",
+    "numbers": {
+     "revenue_cr": 38,
+     "revenue_period": "FY2025-26 (about 9 months)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹38 crore for nine months suggests about ₹50 crore over a full year, about 3% of the trailing ₹1,728 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "75-megawatt solar is INR38 crores."
+     }
+    ],
+    "watch": "It is small, and the documents give no indication of further capacity for this customer class."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-17",
+    "what": "Letter of Intent for design, supply, construction, commissioning and 10 years of operation and maintenance of a 20 MW/120 MWh battery storage system at Vadodara. The company is the buyer, awarding this contract, not winning it.",
+    "customer": "Bondada Engineering Limited (contractor)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "the Company has issued a Letter of Intent {Loi) to M/s. Bondada Engineering Limited, Hyderabad and the same has been duly accepted by M/s. Bondada Engineering Limited on 17/10/2026 through e-mail communication."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Transmission congestion at Khavda. The KPS 2 evacuation system is not ready, which delays the 500 MW addition. The existing 600 MW has a firm allocation and is unaffected.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There is power evacuation issue since the entire KPS 2 is still yet not ready."
+   },
+   {
+    "condition": "Gas prices and the geopolitical situation keep the 310 MW gas stations unviable.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "See, the gas-based stations looking at the current geopolitical situation, I think it is not going to be revived now."
+   },
+   {
+    "condition": "Electricity demand in Gujarat exceeds supply.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Demand is always more than the supply."
+   },
+   {
+    "condition": "Low-cost position at the top of the merit order protects the company's offtake.",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Basically, our all the stations are doing very well because we are top in the merit order"
+   },
+   {
+    "condition": "Grid need for storage alongside renewables. The utility decides whether storage is required, opening a battery-storage opportunity.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "If they feel there is a requirement of storage capacity in the RE because to maintain the grid, they will definitely tell us to go ahead with the storage facility in the existing project."
+   }
+  ],
+  "summary": "The biggest new driver is Khavda solar. The 600 MW plant, fully commissioned in December 2025, is guided to about ₹420 crore of revenue and ₹350-360 crore of EBITDA in FY2026-27. That is about a quarter of trailing sales, and it explains the roughly 30% sales growth now visible. A further 500 MW is under construction and could add a similar amount pro rata once evacuation is ready. Management says the two together would lift company EBITDA to ₹950-1,000 crore, from about ₹300 crore today. Debt rises to about ₹4,500 crore, and depreciation and interest climb steeply, so profit before tax gains less than EBITDA. Smaller new lines are park-developer O&M income (₹50-60 crore at peak, ₹20-25 crore net) and a pilot 20 MW/120 MWh battery system at the idle gas site, now contracted to Bondada. A 750 MW lignite expansion costing about ₹6,000 crore and a further 200 MW of solar are longer-dated. What is still unproven: the 500 MW had no commissioning filed by November 2026, battery economics are unstated, and equity funding for the thermal expansion is undecided.",
+  "nothing_new_because": null
+ }
+}

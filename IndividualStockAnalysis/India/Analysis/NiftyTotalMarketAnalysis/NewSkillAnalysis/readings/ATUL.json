@@ -1,0 +1,671 @@
+{
+ "symbol": "ATUL",
+ "stamp": "fa6d5d3109593038996c4b1d06c19349",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:24:42",
+ "usage": {
+  "input": 97160,
+  "output": 13428,
+  "seconds": 106
+ },
+ "cost_usd": 0.6572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6969.0,
+   "sales_prev_ttm_cr": 5899.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1877.0,
+   "sales_growth_latest_quarter": 0.20940721649484528,
+   "opm_pct": 13.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 394
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-01",
+    "title": "Updates — 'Postal ballot results'.",
+    "doc_id": "106458272",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-13",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106467753",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106469207",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "Delay/default in the payment of fines/penalties/dues etc. to authority — Delay/default in the payment of fines/penalties/dues etc. to authority",
+    "doc_id": "106485156",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Outcome of Board Meeting — Atul Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106506124",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106506277",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106523800",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106542481",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592276",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Outcome of Board Meeting — Atul Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106599365",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — dividend",
+    "doc_id": "106599385",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106599394",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Product launch — Product launch",
+    "doc_id": "106620075",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106652466",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — General Updates Communication to the members holding shares in physical mode regarding Integrated annual report 2025-26",
+    "doc_id": "106689194",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — 'Business Responsibility and Sustainability Report 2025-26'.",
+    "doc_id": "106689200",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106703659",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Atul Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709608",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106709637",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Appointment of Mr Vinayak Deshpande as Independent Director of the company w.e.f. August 01, 2026.",
+    "doc_id": "106709649",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106710974",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106726135",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — ''.",
+    "doc_id": "106773085",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Press Release — a press release dated October 16, 2026, titled \"Clarification on treated effluent discharge from Atul site\".",
+    "doc_id": "106820020",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates Current status of treated effluent discharge from Atul site our letter dated October 16, 2026",
+    "doc_id": "106822131",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Atul Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826216",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Buyback — Buyback",
+    "doc_id": "106826222",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106827581",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-27",
+    "title": "Public Announcement - Buyback of Shares — public Announcement - Buyback of Shares",
+    "doc_id": "106830190",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106832691",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834094",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "General Updates — General Updates",
+    "doc_id": "106839817",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106866280",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Change in Management — change in Senior Management Personnel",
+    "doc_id": "106875550",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-12-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106886307",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Atul Ltd is an integrated Indian chemical maker. It sells about 900 products and 400 formulations to some 4,000 customers in 32 industries and 88 countries, directly and through retail brands. It reports two segments. Performance and Other Chemicals (epoxy resins and adhesives, aromatics, bulk chemicals, colors) had revenue of ₹4,388 crore, 71% of the total, in 2025-26. Life Science Chemicals (crop protection bulk actives and retail, pharmaceuticals) had ₹1,805 crore, 29%. Consolidated revenue was ₹6,274 crore in 2025-26 and sales for the four quarters to September 2026 were ₹6,969 crore.",
+  "new": [
+   {
+    "name": "Retail brands (Polymers-Retail adhesives and Crop Protection-Retail)",
+    "kind": "business_line",
+    "what": "The company sells branded consumer and farmer products alongside its business-to-business chemicals. These are adhesives under brands such as Lapox and crop protection formulations under brands such as Zura and Sindica. Polymers-Retail sales rose from ₹245 crore to ₹304 crore in 2025-26, with 25% volume growth. Crop Protection-Retail sales rose from ₹256 crore to ₹280 crore. Management's long-term aim is for retail to become bigger than the company's current B2B sales.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Older business lines; Polymers-Retail is now growing about 24% a year (2025-26)",
+    "numbers": {
+     "revenue_cr": 584,
+     "revenue_period": "2025-26 (Polymers-Retail ₹304 cr + Crop Protection-Retail ₹280 cr)",
+     "share_of_sales_pct": 9.3,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "retail (the long-term endeavour is to grow bigger than the current sales of our Company from B to B)",
+     "market": "The Indian adhesives and sealants market is valued at approximately US$ 3.3 bn and is expected to grow at a CAGR of 6.9%, reaching around US$ 4.6 bn by 2031; the Indian crop protection formulations market is expected to grow 6% to 7% in value in 2026."
+    },
+    "numbers_note": "₹584 cr is the sum of the two stated sub-segment sales. 9.3% is that sum against 2025-26 consolidated revenue of ₹6,274 cr. Growth is about 24% for Polymers-Retail and 9% for Crop Protection-Retail.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Retail was about ₹584 crore, roughly 9% of 2025-26 revenue of ₹6,274 crore. At its recent mixed growth (24% and 9%) it stays near or slightly above 10% of a growing total in three years. The 'bigger than B2B' aim is explicitly long-term.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During 2025-26, sales increased from H 245 cr to H 304 cr. Growth on account of volume was 25%."
+     },
+     {
+      "doc": "R1",
+      "quote": "During 2025-26, sales increased by 9% from H 256 cr to H 280 cr."
+     },
+     {
+      "doc": "R1",
+      "quote": "retail (the long-term endeavour is to grow bigger than the current sales of our Company from B to B)"
+     }
+    ],
+    "watch": "The company itself flags price sensitivity, volatile raw material costs and new entrants in adhesives, and weather and competitors' novel products in crop retail."
+   },
+   {
+    "name": "Three patented crop protection products (Mylonis, Salix Gold, Tikadis)",
+    "kind": "product",
+    "what": "In May 2026 the company launched three proprietary crop protection products for Indian farmers, including a seed treatment for oilseeds and soybean and an advanced fungicide formulation. Mylonis and Tikadis are described as patented products. They extend the Crop Protection-Retail portfolio of ₹280 crore with in-house developed molecules.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "May 13, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Indian Crop Protection Chemicals industry is estimated at US$ 2.59 bn in 2025 and is expected to reach US$ 3.21 bn by 2030"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The whole Crop Protection-Retail business is ₹280 crore, about 4% of ₹6,969 crore sales. Three new products inside it are unlikely to reach 2% of total sales, and no figure is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F013",
+      "quote": "Mumbai, May 13, 2026: Atul Ltd (Atul) introduces three proprietary crop protection products –"
+     },
+     {
+      "doc": "R1",
+      "quote": "*Mylonis, Sindica and Tikadis are our patented products"
+     }
+    ],
+    "watch": "No sales have been disclosed for the launches, and farm demand depends on weather."
+   },
+   {
+    "name": "Atul Products Ltd subsidiary ramp-up and new downstream products",
+    "kind": "capacity",
+    "what": "Atul Products, a 100% subsidiary in the bulk chemicals and intermediates chain, raised sales 35% to ₹474 crore in 2025-26. That is its highest since operations began. Its PBT improved by ₹85 crore to ₹56 crore. Management says it will grow substantially by introducing new downstream and related products.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Highest sales since commencement of operations reached in 2025-26",
+    "numbers": {
+     "revenue_cr": 474,
+     "revenue_period": "2025-26",
+     "share_of_sales_pct": 7.6,
+     "growth_pct": 35,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "existing capacities (which must deliver additional consolidated sales of ~ ₹ 900 cr)",
+     "market": null
+    },
+    "numbers_note": "The share is ₹474 cr against 2025-26 consolidated revenue of ₹6,274 cr; part of the subsidiary's sales may be intra-group. The ₹900 cr target covers all existing capacities across the group, not Atul Products alone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At ₹474 crore it is already about 7% of trailing sales of ₹6,969 crore. Continued growth toward part of the group's ~₹900 crore 'existing capacities' target keeps it in the 5–10% band.",
+    "earnings_effect": "A swing to profit: PBT rose by ₹85 crore to ₹56 crore, implying a loss of about ₹29 crore the year before. This was named as a driver of consolidated PBT growth.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Sales (₹ 474 cr) and PBT (₹ 56 cr) of Atul Products (100% subsidiary) increased by 35% and ₹ 85 cr."
+     },
+     {
+      "doc": "R1",
+      "quote": "These entities will grow substantially using existing capacities (ABL, DPD and ARDP) and introducing new downstream | related products (APL)."
+     }
+    ],
+    "watch": "The new downstream products are not named and have no stated revenue, and bulk chemical prices are described as cyclical."
+   },
+   {
+    "name": "New polysulfone, epoxy and wind-grade structural adhesive plants",
+    "kind": "capacity",
+    "what": "In 2025-26 the company commissioned three new plants in its Polymers-Performance Materials business. They are an epoxy plant, a polysulfone plant (which produced the grade APSUL101) and a structural adhesive plant making wind-grade products at its desired capacity. Polymers-Performance Materials sales rose 18% to ₹1,710 crore that year.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "own expansions (there is clarity of additional sales of ~ ₹ 600 cr)",
+     "market": "the world market for sulfones is estimated at US$ 0.24 bn and is growing at about 5%"
+    },
+    "numbers_note": "No revenue is given for the new plants themselves. The ₹600 cr target covers all of the company's own expansions, not only these plants. The parent segment had ₹1,710 cr of sales in 2025-26.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no capacity or revenue for the three plants. The company-wide ~₹600 crore 'own expansions' figure (about 9% of ₹6,969 crore) is not split by project.",
+    "earnings_effect": "The company warns that in this business 'margins remaining under pressure' because soft export demand raises domestic competition.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Three new plants were commissioned, while capacities across multiple businesses were expanded and debottlenecked."
+     },
+     {
+      "doc": "R1",
+      "quote": "produced APSUL101 meeting the desired quality standards"
+     },
+     {
+      "doc": "R1",
+      "quote": "wind-grade structural adhesive products achieved at desired capacity"
+     }
+    ],
+    "watch": "Utilisation and sales from the new plants are not disclosed, and epoxy margins are under pressure."
+   },
+   {
+    "name": "MCPP-p and MCPA phenoxy herbicide plant",
+    "kind": "capacity",
+    "what": "In July 2026 the Board approved ₹167 crore of capital expenditure for a plant making 1,000 tpa of Mecoprop-p and 750 tpa of MCPA, financed from internal accruals. The company has no existing capacity in either product. The plant is to be built within 67 weeks. It extends the crop protection bulk actives range into more phenoxy herbicides and uses the company's own o-Cresol and MCA as inputs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Approved July 24, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 167,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Capex excludes working capital and GST.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only capex (₹167 crore, about 2.4% of ₹6,969 crore sales) and tonnage are stated. No revenue expectation is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F019",
+      "quote": "expenditure proposal for manufacturing facility of Mecoprop-p (MCPP-p) 1,000 tpa, 2-methyl4-chlorophenoxyacetic acid (MCPA) 750 tpa"
+     },
+     {
+      "doc": "F019",
+      "quote": "₹ 167 cr excluding working capital and goods"
+     }
+    ],
+    "watch": "The plant is not expected before roughly late 2027, and Chinese pesticide oversupply could hurt realisations."
+   },
+   {
+    "name": "Atul-Buckman Specialities JV (water treatment chemicals)",
+    "kind": "partnership",
+    "what": "In February 2026 the company formed a 50-50 joint venture with Buckman to manufacture water treatment chemicals, a business it was not in before. The JV company has been incorporated with initial capital of ₹10 lakh, which is yet to be invested, and has no turnover.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "February 6, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "existing and new joint ventures (to start with ~ ₹ 300 cr)",
+     "market": null
+    },
+    "numbers_note": "The ~₹300 cr target covers all existing and new joint ventures together, not this JV alone. A 50% JV is equity-accounted, so its sales would not enter consolidated sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No figure is given for this JV. The ₹300 crore covers all JVs (about 4% of ₹6,969 crore sales), and JV revenue would not be consolidated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Buckman USA and our Company formed a 50-50 JV, Atul-Buckman Specialities, on February 6, 2026 to manufacture water treatment chemicals."
+     },
+     {
+      "doc": "F007",
+      "quote": "we inform you that AtulBuckman Specialties Pvt Ltd is incorporated as a Joint venture company between Buckman"
+     }
+    ],
+    "watch": "Nothing has been invested or built yet, and the company's other JV, Anaven, is loss-making at low utilisation."
+   },
+   {
+    "name": "Valsad Institute of Medical Sciences (hospital)",
+    "kind": "business_line",
+    "what": "This is an associate entity that runs a hospital, a healthcare business outside chemicals. It completed its first full year of operations in 2025-26 with sales of ₹20 crore and a loss before tax of ₹11 crore, at 9% capacity utilisation.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "First full year of operations in 2025-26",
+    "numbers": {
+     "revenue_cr": 20,
+     "revenue_period": "2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "It is an associate, so its revenue is not part of consolidated sales; only the company's share of profit or loss is recognised.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Sales of ₹20 crore are about 0.3% of ₹6,969 crore, and as an associate the hospital does not add to consolidated sales.",
+    "earnings_effect": "Loss-making: PBT was –₹11 crore, and management says it will take time to deliver profit.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Valsad Institute of Medical Sciences achieved sales of ₹ 20 cr and PBT of (– ₹ 11 cr) in its first full year of operations (capacity utilisation 9%) – it will take time to increase sales and deliver profit."
+     }
+    ],
+    "watch": "Utilisation is only 9%, and losses could persist."
+   },
+   {
+    "name": "Two new Aromatics-II projects",
+    "kind": "capacity",
+    "what": "Two new projects in the Aromatics-II business (para Anisic Aldehyde, para Cresidine, para Cresol and perfumery chemicals) were taken up for implementation in 2025-26. They are expected to start operating in 2026-27. The products and sizes are not disclosed.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue is stated for the two projects.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Two new projects were taken for implementation in 2025-26 and they are expected to be operationalised in 2026-27."
+     }
+    ],
+    "watch": "Aromatics-II sales fell 3% on US tariffs, so new output must find demand."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-06",
+    "kind": "joint_venture",
+    "with": "Buckman Laboratories (Asia) Pte Ltd (Buckman USA)",
+    "what": "50-50 joint venture company, Atul-Buckman Specialities Pvt Ltd, to manufacture water treatment chemicals",
+    "opens": "Entry into the water treatment chemicals business",
+    "value_cr": 0.1,
+    "doc": "F007",
+    "quote": "we inform you that AtulBuckman Specialties Pvt Ltd is incorporated as a Joint venture company between Buckman"
+   },
+   {
+    "date": "2025-12-13",
+    "kind": "acquisition",
+    "with": "Torrent Urja 39 Pvt Ltd (subsidiary of Torrent Green Energy Pvt Ltd)",
+    "what": "Agreement to acquire 26.30% of the equity for up to ₹13.86 crore, to qualify as a captive user of a hybrid wind-solar power plant in Gujarat",
+    "opens": "Captive renewable power supply for its plants (cost and emissions), not a new sales line",
+    "value_cr": 13.86,
+    "doc": "F002",
+    "quote": "you that, the Company has agreed to acquire 26.30% of equity shares of Torrent Urja 39"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Additional US tariffs cut export sales of aromatics chemicals",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Sales outside India decreased from H 498 cr to H 464 cr primarily due to the introduction of additional tariffs in the USA and global uncertainties."
+   },
+   {
+    "condition": "Chinese oversupply of pesticides",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Oversupply of pesticides from China may impact sales realisations as well as market share."
+   },
+   {
+    "condition": "Soft export demand for epoxy and performance polymers is pushing competition into India",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Soft export market demand may lead to heightened competition in domestic market in the near term, with margins remaining under pressure."
+   },
+   {
+    "condition": "Strong growth in Indian end-user industries for epoxy and performance materials",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The end-user industries are growing particularly well in India."
+   },
+   {
+    "condition": "Gujarat Pollution Control Board directions after a damaged effluent pipeline released treated effluent at the Atul site",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F025",
+    "quote": "(the Directions) from Gujarat Pollution Control Board (GPCB) with respect to the damaged treated"
+   }
+  ],
+  "summary": "Most of Atul's growth comes from extending what it already does rather than from new businesses. The clearest new elements are:\n- **Retail brands:** adhesives and crop protection retail together are about ₹584 crore, roughly 9% of sales, with adhesives growing about 24%. In May 2026 the company launched three proprietary crop products.\n- **Atul Products subsidiary:** sales rose 35% to ₹474 crore and it swung to a ₹56 crore pre-tax profit.\n- **New capacity:** three new polymer plants (polysulfone, epoxy, wind-grade structural adhesives), a ₹167 crore phenoxy herbicide plant approved in July 2026, and a 50-50 water-treatment chemicals JV with Buckman that has not yet been funded.\n\nManagement's corrected medium-term targets are about ₹900 crore of extra sales from existing capacities, about ₹600 crore from own expansions and about ₹300 crore from joint ventures. Together that is ₹1,800 crore, around 26% of trailing sales of ₹6,969 crore. None of these targets is split by project.\n\nNo orders or order book are disclosed. Earnings evidence is mixed:\n- The hospital associate and the Anaven JV are loss-making.\n- The company flags margin pressure in epoxy, US tariffs, Chinese pesticide oversupply and new pollution-board directions.\n- The latest quarter's 13% operating margin is well below the 19.7% EBITDA margin for 2025-26.\n\nStill unproven: revenue from the new plants, the start date of the Buckman JV, and whether retail can scale profitably.",
+  "nothing_new_because": null
+ }
+}

@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## RAINBOW — Rainbow Childrens Medicare Ltd.
 
@@ -37,17 +37,15 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/RAINBOW.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹1,359.10 on 2025-11-12 (the close before) → ₹1,260.80 on 2026-11-26: **-7.2%**; Nifty 500 +1.0% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Abrarali Dalal** — Chief Executive Officer (Key Managerial Personnel). from: external; experience: over 25 years; qualifications: MBA and a Diploma in Foreign Trade from reputed institutions in Pune, and a Bachelor's degree in Science.
+**Abrarali Dalal** — Chief Executive Officer (Key Managerial Personnel). from: external; experience: over 25 years; qualifications: He holds an MBA and a Diploma in Foreign Trade from reputed institutions in Pune, and a Bachelor’s degree in Science..
 
-The filing's own profile: “Mr. Abrarali Dalal is a seasoned business leader with over 25 years of experience spanning healthcare and allied sectors. He has successfully led large, multi-location hospital networks through transformational growth journeys, driving scale, profitability, and operational excellence, while serving in multiple CXO roles and steering organizations from top leadership positions.”
+The filing's own profile: “Mr. Abrarali Dalal is a seasoned business leader with over 25 years of experience spanning healthcare and allied sectors. He has successfully led large, multi-location hospital networks through transformational growth journeys, driving scale, profitability, and operational excellence, while serving in multiple CXO roles and steering organizations from top leadership positions. Over the years, he has held progressive leadership roles across operations, strategy, and business development, with a proven track record in turnaround management, brownfield expansions, clinical excellence, and brand repositioning.”
 
 ### 5. On the calls
 

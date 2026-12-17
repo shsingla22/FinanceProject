@@ -1,0 +1,679 @@
+{
+ "symbol": "STOVEKRAFT",
+ "stamp": "14e67a32364d58689992643382af9c6d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:51:22",
+ "usage": {
+  "input": 125317,
+  "output": 14470,
+  "seconds": 113
+ },
+ "cost_usd": 0.790668,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1854.0,
+   "sales_prev_ttm_cr": 1528.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 582.0,
+   "sales_growth_latest_quarter": 0.23566878980891715,
+   "opm_pct": 12.0,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 1062
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856713",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736582",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106631646",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106522532",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106437517",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845691",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722425",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Stove Kraft Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514468",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Investor Release\".",
+    "doc_id": "106514478",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-27",
+    "title": "Resignation — Resignation of Mr. Mayank Gupta, Chief Growth Officer of the company w.e.f. February 27, 2026.",
+    "doc_id": "106546673",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "Appointment — Appointment of Mr. Subhadeep Pal as VP-Finance (Senior Management Personnel) of the Company w.e.f. April 08, 2026.",
+    "doc_id": "106583120",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Stove Kraft Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106618816",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Management — change in Management - Reappointment of Statutory Auditor, Resignation of CFO and appointment of new CFO",
+    "doc_id": "106618874",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Amendment of ESOP Plan 2028 to increase ESOP Pool",
+    "doc_id": "106618886",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106618936",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Press Release — a press release dated May 12, 2026, titled \"Press release\".",
+    "doc_id": "106619045",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Board of Directors In-Principle approval for Incorporation of a Wholly-owned Subsidiary & also Joint Venture in China",
+    "doc_id": "106639831",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Board Comments on the fine levied by NSE",
+    "doc_id": "106639851",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Appointment — Appointment of Mr. Chandru Kalro (DIN: 03474813)) as Non- Executive Director of the company w.e.f. July 02, 2026.",
+    "doc_id": "106684516",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Stove Kraft Limited has submitted to the Exchange, the unaudited financial results for the quarter ended June 30, 2026 and Outcome of the Board Meeting",
+    "doc_id": "106721964",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106721975",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Press Release — a press release dated August 03, 2026, titled \"Press Release\".",
+    "doc_id": "106722469",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106741819",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Reconstitution of Audit Committee and proposal to issue SBLC to WOS",
+    "doc_id": "106804590",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106807874",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Stove Kraft Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844083",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Investor Release\".",
+    "doc_id": "106845657",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-13",
+    "title": "General Updates — Share Purchase and Shareholders Agreement for Power Purchase",
+    "doc_id": "106858272",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Stove Kraft makes and sells kitchen products, mainly under its value brand Pigeon. Its range covers pressure cookers and cookware, gas and induction cooktops, small kitchen appliances, chimneys and hobs, and it also makes cookware for overseas retailers. It sells through e-commerce (35.3% of H1 FY27 sales), general trade (30.4%), modern retail (12.6%), exports and OEM (11.3%), its own 360 Pigeon exclusive stores (7.9%) and corporate sales (2.5%). In Q1 FY27, induction cooktops were 27% of revenue, small appliances 27.5% and non-stick cookware 21%. H1 FY27 revenue was ₹1,065.2 crore, up 30.8% year on year, and Q2 FY27 revenue was ₹584.7 crore at a 12.9% EBITDA margin.",
+  "new": [
+   {
+    "name": "Induction cooktop surge after the LPG shortage",
+    "kind": "product",
+    "what": "Induction cooktops are an existing product, but they became a much larger part of the business after the Iran war disrupted LPG supply. The company moved lines and staff over to this product and doubled output from about 2 million units. It also says demand has settled above pre-war levels, which would make this more than a one-time spike. Growth slowed from 315.9% in Q1 FY27 to 108% in Q2 FY27, but the category is still large.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Demand surged from about 10 March 2026 (Q4 FY26), according to the Q4 FY26 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 27,
+     "growth_pct": 108,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Contribution from induction cooktops 'in the range of, at least 20% and a little above that as we progress over the year'; on an annualized basis 'a 2x of last year'",
+     "market": null
+    },
+    "numbers_note": "The 27% share is for Q1 FY27 and the 108% growth is for Q2 FY27. H1 FY27 growth was 188.9%. Capacity went from 2 million units produced in FY26 to a stated run rate of 4–5 million units.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The category was 27% of Q1 FY27 sales, and management guides to at least 20% of sales for the year. That puts it in the 10–25% band as demand normalises.",
+    "earnings_effect": "Management says gross margins are the same across products. It also says Q2 operating leverage lifted EBITDA margin to a record 12.9%, and the induction surge drove that growth.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "ICT contributed 27% of our total revenues during the quarter, reaffirming it as a key growth engine for the business, reflecting our manufacturing capability with great agility to meet demands."
+     },
+     {
+      "doc": "T1",
+      "quote": "But you can see that even in Q2, we've grown more than double ,I mean we have more than doubled the sales, 108% has been the growth."
+     },
+     {
+      "doc": "T2",
+      "quote": "We are confident of this, contribution from Induction Cooktop to be in the range of, at least 20% and a little above that as we progress over the year."
+     }
+    ],
+    "watch": "The demand rests on an LPG shortage that may ease, so growth could fall sharply once FY27 becomes the comparison base."
+   },
+   {
+    "name": "IKEA cookware supply (global export customer)",
+    "kind": "customer_class",
+    "what": "Stove Kraft built a dedicated plant to make ceramic cookware for IKEA, and IKEA buys for its global stores rather than only the US. IKEA has awarded three product lines, which are being added one after another through FY27. The plant was capitalised by March 2026 and supplies started in Q2 FY27, after testing approvals delayed the start by about three months.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The partnership was signed in 2024. Supplies began in Q2 FY27 (July–September 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹40–50 crore by the end of FY27; ₹200–250 crore a year at full capacity of the 3 awarded lines",
+     "market": null
+    },
+    "numbers_note": "The ₹200–250 crore figure is annual revenue at full use of the capacity for the three awarded lines. It is not a stated order value.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹200–250 crore is 11–13% of the trailing ₹1,854 crore sales. In August 2026, however, management said the full-blown IKEA business 'may be 5%-6% of our business' of a growing company, so 5–10% is the better band.",
+    "earnings_effect": "Management says export gross margins are 'far lower' than domestic but EBITDA margins are 'at par or better'.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The current line of items that have been awarded to us and at its full capacity will be between INR200 crores to INR250 crores."
+     },
+     {
+      "doc": "T2",
+      "quote": "it may be 5%-6% of our business."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the IKEA thing has just started now."
+     }
+    ],
+    "watch": "Exports overall fell 10.3% in Q2 FY27, and the IKEA start has already slipped once. Management has also stretched its target of 15% export share from two years (August call) to three to four years (November call)."
+   },
+   {
+    "name": "China subsidiary and tri-ply circle joint venture",
+    "kind": "partnership",
+    "what": "In August 2026 the company set up a wholly owned trading subsidiary in Guangzhou. That subsidiary formed a 50:50 joint venture with Ningbo Wochi New Materials to make tri-ply (bonded multi-metal) circles, the raw material for pressure cookers and cookware. The facility is a brownfield plant expected to start around late December 2026 or early January 2027. The company describes it as backward integration that lowers supply-chain risk and cost.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval on 25 May 2026. Subsidiary incorporated and investment made on 12 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 30,
+     "target": "Manufacturing to 'start maybe say by end of December, early Jan'",
+     "market": null
+    },
+    "numbers_note": "Total China investment is capped at CNY20 million, which management equates to about ₹29–30 crore; ₹30 crore is the upper end. The board also approved a standby letter of credit for the subsidiary (F017).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The plant mainly supplies inputs to the company's own cookware and cookers. The documents give no external sales figure, so its share of sales cannot be sized.",
+    "earnings_effect": "Management says it 'will only add to our margin' through lower input costs and less supply-chain risk.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "All the total investment in the China operations, both in the WOS and the step-down subsidiary is capped at CNY20 million or equivalent to about INR29, INR30 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "It's kind of a backward integration, mitigating supply chain risk and also cost optimization."
+     },
+     {
+      "doc": "T1",
+      "quote": "And the investment in China will only add to our margin because it will mitigate the challenges of supply chain and also it will have improved cost for our products."
+     }
+    ],
+    "watch": "This is a first overseas manufacturing joint venture with a 50% partner, it has not yet produced, and any cost advantage is unproven."
+   },
+   {
+    "name": "Tri-ply cookware and stainless/tri-ply pressure cookers",
+    "kind": "product",
+    "what": "Consumers are moving from aluminium pressure cookers to stainless steel and tri-ply ones. The company is setting up a fully automated pressure cooker line and a tri-ply cookware line. Management said in August 2026 that it had 'not even started' tri-ply and expected the line ready by the end of Q3 FY27. The China joint venture is meant to supply this line.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "The line was being set up in 2026, with readiness stated for the end of Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Overall pressure cooker sales grew 46.8% in Q2 FY27. That figure covers the whole cooker category, not tri-ply alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, capacity or target for tri-ply products.",
+    "earnings_effect": "Not stated for tri-ply alone. Management says the shift to stainless steel raises value growth (premiumisation).",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For triply, we have not even started this. This will be ready, up and ready in the end of third quarter."
+     },
+     {
+      "doc": "T1",
+      "quote": "So a lot of this pressure cooker market and the consumption of pressure cooker is moving to alternate metals like stainless steel, tri-ply and such things."
+     }
+    ],
+    "watch": "The line has no stated size or revenue yet and depends on the China joint venture starting on time."
+   },
+   {
+    "name": "Gilma premium brand relaunch (direct to consumer)",
+    "kind": "product",
+    "what": "Gilma is an old trademark that has been relaunched as a premium brand for chimneys, hobs and cooktops. It is sold only through franchise-run Gilma stores in Karnataka, Andhra Pradesh and Telangana, with 17 stores at Q2 FY27. Prices are about 30–40% above Pigeon. It gives the company a brand above Pigeon's value price points.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Relaunched in southern markets in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 12,
+     "revenue_period": "annualised from about ₹1 crore a month (November 2026)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'to take that to about 100 stores in the next 24 months'",
+     "market": null
+    },
+    "numbers_note": "₹12 crore is about ₹1 crore a month multiplied by 12. The presentation gives average sales of ₹4.64 lakh per store per month, with chimneys at 66% and hobs at 27% of Gilma revenue.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "100 stores at the stated ₹4.64 lakh per store per month comes to about ₹56 crore a year, roughly 3% of ₹1,854 crore. Today it is about ₹12 crore, or 0.6%.",
+    "earnings_effect": "Gross margins are higher than Pigeon's, but management says early years will need more spending to build the brand.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So we have 17 stores right now, largely in 2 states, 3 states actually of Telangana, Andhra and Karnataka. The idea is to take that to about 100 stores in the next 24 months. And right now, we are clocking about INR1 crores a month, and that's quite rapidly moving up."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the consumer, it will be around 30%, 40% higher than the Pigeon offering."
+     }
+    ],
+    "watch": "A premium brand from a value-focused company is unproven, and the store target depends on finding franchisees."
+   },
+   {
+    "name": "Commercial (HoReCa) induction and infrared cooktops",
+    "kind": "customer_class",
+    "what": "Hotels, restaurants and cafes that relied on LPG were left short of fuel. The company launched heavy-duty commercial cooktops such as the 3,500 W Pigeon Ignite, plus the Enduro and Egnite models, for professional kitchens. This is a customer group it did not previously serve.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q4 FY26 / Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for commercial cooktops.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "So to address this segment, we launched the Pigeon Ignite 3,500 watt heavy duty infrared cooktop designed specifically for professional kitchens and commercial use case."
+     }
+    ],
+    "watch": "Demand from commercial kitchens may fade if LPG supply normalises."
+   },
+   {
+    "name": "New appliance categories: air purifiers, water heaters, coolers",
+    "kind": "product",
+    "what": "The company has entered air purifiers with one imported model, launched about two months before the November call. It has also launched an immersion heating rod and plans geysers and coolers to balance summer and winter demand. Its approach is to import a product first to test demand, then manufacture it in-house if it sells.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2–Q3 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or targets for these categories. Small appliances overall grew only 9.1% in Q2 FY27.",
+    "earnings_effect": "Management says imported products will not dilute company margins: 'We will not dilute our margin.'",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "After the last quarter, during the current quarter, we have got into air purifiers already if you have seen any of our marketing activity."
+     },
+     {
+      "doc": "T1",
+      "quote": "For the near term, I think that we are getting into coolers and heaters that is water heaters and coolers."
+     }
+    ],
+    "watch": "These are mostly imported tests in categories where the company has no position yet, and coolers and geysers are still only plans."
+   },
+   {
+    "name": "In-house chimney and hob manufacturing",
+    "kind": "capacity",
+    "what": "The company used to import chimneys and has now set up its own chimney manufacturing. It has moved almost the whole range to BLDC motors. Quality (BIS) rules on chimneys, and later on hobs, restrict imports, which should favour local manufacturers. Chimneys and hobs are also the core of the Gilma brand.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Manufacturing set up by January 2026 and still stabilising, with a full range about a year away at that time.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "₹1,000 crore from chimneys and hobs is 'a long journey... I don't think it is happening in the next 1, 2 years'",
+     "market": "Chimney market of ₹5,000–7,000 crore in India"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management did not give current chimney revenue and said it would send it separately. The ₹1,000 crore aim is explicitly not near term.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We have established the manufacturing facility for chimney. It is evolving and getting stabilized."
+     },
+     {
+      "doc": "T4",
+      "quote": "the overall chimney business should be in the range of INR5,000 crores to INR7,000 crores in this country."
+     }
+    ],
+    "watch": "Chimney sales were themselves hurt during the switch from imports to local manufacturing, and the BIS rule on hobs had been deferred."
+   },
+   {
+    "name": "Capacity additions at Baddi and land in Bengaluru",
+    "kind": "capacity",
+    "what": "The company is buying a ready factory building in Baddi to expand pressure cooker and small-appliance output. It is also acquiring land next to its Bengaluru plant for the medium term. It says existing plants can already support ₹2,500–3,000 crore of revenue, and that it is bringing spending forward because it is growing faster than planned.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 100,
+     "target": "Existing facilities support ₹2,500–3,000 crore of revenue",
+     "market": null
+    },
+    "numbers_note": "About ₹100 crore is FY27 spending including land and China. Manufacturing capex alone is guided below ₹50 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This expands capacity for existing products rather than creating a separate revenue line.",
+    "earnings_effect": "Not quantified. Management says it is confident of higher ROCE, while an analyst raised concern about margin pressure from building capacity too early.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But we are acquiring a factory building, a complete ready building in Baddi."
+     },
+     {
+      "doc": "T1",
+      "quote": "And I think between these 2, it could be around INR100 crores."
+     }
+    ],
+    "watch": "Building ahead of demand after a shortage-driven boom could weigh on returns if growth slows."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Three cookware product lines awarded by IKEA, worth ₹200–250 crore a year at full capacity, with the lines starting from FY27",
+    "customer": "IKEA",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have 3 line of products already that has been awarded to us."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-12",
+    "kind": "joint_venture",
+    "with": "Ningbo Wochi New Materials Co., Ltd. (50:50 JV, Yushan Wosituo New Materials Co., Ltd.)",
+    "what": "Joint venture to make tri-ply circles in China",
+    "opens": "Own supply of tri-ply raw material for cookers and cookware",
+    "value_cr": 30,
+    "doc": "F016",
+    "quote": "With respect to Joint venture we wish to inform that “Yushan Wosituo New Materials Co., Ltd.”, a Joint Venture Company has been formed in China with 50-50 investment between WOS and Ningbo Wochi New Materials Co.,Ltd."
+   },
+   {
+    "date": "2026-08-12",
+    "kind": "acquisition",
+    "with": "Guangzhou Jiawo Import & Export Co. Ltd (wholly owned subsidiary)",
+    "what": "Trading subsidiary in China",
+    "opens": "Direct buying from China, export benefits and streamlined imports",
+    "value_cr": null,
+    "doc": "F016",
+    "quote": "we wish to inform Wholly Owned subsidiary Company has been incorporated with in China with name “Guangzhou Jiawo Import & Export Co. Ltd” and investment has been made on 12 August 2026."
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "partnership",
+    "with": "Bhuj Wind Energy Private Ltd (subsidiary of Continuum Green Energy Ltd)",
+    "what": "26% equity stake for captive renewable power",
+    "opens": "Cheaper renewable power for its plants",
+    "value_cr": 2.625,
+    "doc": "F021",
+    "quote": "we are pleased to inform you that the Company has executed a Share Purchase and Shareholders Agreement for Power Purchase from Bhuj Wind Energy Private Ltd, a subsidiary of Continuum Green Energy Ltd."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "IKEA",
+    "what": "Strategic partnership to develop cookware products; signed in 2024, with supplies starting in Q2 FY27",
+    "opens": "A global retail export customer beyond the US",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "In this quarter, Q2 is when, IKEA business is starting."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The LPG shortage after the Iran war pushed households and businesses toward electric cooking",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Iran war resulted in surge in demand for induction cooktops and other small appliances."
+   },
+   {
+    "condition": "GST on cookers and cookware cut to 5% from 12%, helping organised players against unorganised ones",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We believe post the GST reduction to 5%, we are continuously seeing across the categories, good demand in our products."
+   },
+   {
+    "condition": "Sharp rise in aluminium and other metal prices, which must be passed on to customers",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The aluminum prices have gone up by upwards of 50% and corrected by about 10%."
+   },
+   {
+    "condition": "US tariff on Indian goods cut from about 50% to about 18%",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Further, the recent reduction in U.S. tariff on Indians goods from nearly 50% tariff to around 18% is expected to meaningfully improve export competitiveness and open more sustainable growth opportunities for the Indian kitchen appliance industry in global markets."
+   },
+   {
+    "condition": "BIS quality rules restricting imported hobs and chimneys",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "But once there is a complete restriction in hobs, definitely, we have a better capability to any of the trading brands in the country."
+   }
+  ],
+  "summary": "The biggest change at Stove Kraft comes from outside the company. The LPG shortage after the Iran war turned induction cooktops, an existing product, into about 27% of Q1 FY27 sales, and the category was still growing 108% in Q2. Management guides to at least 20% of sales from induction for the year, but much of that demand depends on the shortage. The most material new business is supplying IKEA: it started in Q2 FY27, is guided at ₹40–50 crore this year and ₹200–250 crore a year at full capacity. Management itself frames IKEA as about 5–6% of future sales, while exports overall fell in Q2 and the 15% export-share target slipped from two years to three or four. Smaller new initiatives include: a China joint venture making tri-ply circles (about ₹30 crore invested, production due around January 2027), a tri-ply cookware line, the Gilma premium brand (about ₹1 crore a month from 17 stores, at higher gross margins), commercial cooktops, and imported air purifiers and heaters. Earnings have benefited from operating leverage, with Q2 EBITDA at 12.9% and H1 PAT up 44.8%. Management now guides 11–12% EBITDA margin for FY27 and 12–15% in three to four years, a softer timeline than the 14–15% in two to three years it gave in August. Still unproven: how durable induction demand is after the shortage, how fast IKEA ramps up, and the returns on the China venture and the capacity spending.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "symbol": "NFL",
+ "stamp": "4350e8b0cb1734386edd57b5ece849fc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:09:21",
+ "usage": {
+  "input": 102101,
+  "output": 13483,
+  "seconds": 104
+ },
+ "cost_usd": 0.678064,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 21531.27,
+   "sales_prev_ttm_cr": 20609.6,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5813.94,
+   "sales_growth_latest_quarter": -0.14034011181312633,
+   "opm_pct": 2.37,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 985
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Un-audited Financial Results (Standalone and Consolidated) for the quarter and half year ended 30th September, 2025",
+    "doc_id": "106437415",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Acquisition — Intimation under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (the Listing Regulations ) Investment in Unlisted Company",
+    "doc_id": "106437534",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "General Updates — Report on Transfer Requests of Physical Shares re-lodged under the special window.",
+    "doc_id": "106459146",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — This is with reference to your Notice sent via e-mail dated 29.08.2025 regarding non-compliance of Regulation 17(1), 18(1), 19(1)/(2), 20(2)/(2A) and 21(2) of Listing Regulations for the quarter ended 30.06.2025.The notice was placed before the Board in its Meeting held on 11.11.2025. Board noted that Company had already made a request to NSE and BSE to withdraw the notices and waive off fine expl",
+    "doc_id": "106459183",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "General Updates — Newspaper clippings of the Notice of Special Window for Re-lodgment of Transfer Requests of Physical Shares.",
+    "doc_id": "106463165",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Cessation — Cessation of Mr Bharat Bhushan as Non- Executive Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472575",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Appointment — Pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Requlations, 2015, we are pleased to inform you that Shri Anurag Rohatgi has been appointed as an Additional Director (Government Nominee Director) on the Board of the Company w.e.f. 19.12.2025 vice Shri Bharat Bhushan, in terms of Order No. 95/1/2019-HR-PSU(Part-2) (e-31042) dated 18.12.2025",
+    "doc_id": "106472576",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "General Updates — Report on Transfer Requests of Physical Shares re-lodged under the special window.",
+    "doc_id": "106491574",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting in accordance with the SEBI (Listing Obligations and Disclosure Requirements) Regulation, 2015.",
+    "doc_id": "106534359",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Capacity addition — Intimation pursuant to Regulation 30 read with Schedule IlI of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (Listing Regulations) regarding approval for setting up of Bentonite Sulphur (BS) Plant At NFL, Vijaipur.",
+    "doc_id": "106534438",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "General Updates — Newspaper clippings related with Special Window for Transfer and Dematerialisation of Physical Securities.",
+    "doc_id": "106545459",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Retirement — Retirement of Shri Hira Nand Director (Finance) and CFO",
+    "doc_id": "106547611",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — Board comments on fine levied by the Exchange",
+    "doc_id": "106548229",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106548959",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Updates — Transfer of Shares to Investor Education and Protection Fund pursuant to Section 124(6) of the Companies Act, 2013.",
+    "doc_id": "106571852",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Transfer of Shares to Investor Education and Protection Fund pursuant to Section 124(6) of the Companies Act, 2013.'.",
+    "doc_id": "106577208",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — Comments of Board for Dissemination on Notice for Non-Compliance of Regulation 17(1) of SEBI (LODR) Regulations, 2015 (Listing Regulations).",
+    "doc_id": "106591524",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106592492",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Cessation — Pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Requlations, 2015, we are pleased to inform you that Shri Kuntal Sensarma has been appointed as an Additional Director (Government Nominee Director) on the Board of the Company w.e.f. 17.04.2026 vice Dr. Prathibha A., in terms of Order No. 95/1/2019-HR-PSU (Part-2) (e-31042) dated 17.04.2026 ",
+    "doc_id": "106592851",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Appointment — Pursuant to Regulation 30 read with Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Requlations, 2015, we are pleased to inform you that Shri Kuntal Sensarma has been appointed as an Additional Director (Government Nominee Director) on the Board of the Company w.e.f. 17.04.2026 vice Dr. Prathibha A., in terms of Order No. 95/1/2019-HR-PSU (Part-2) (e-31042) dated 17.04.2026 ",
+    "doc_id": "106592852",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Cessation — Cessation of Shri Jyoti Bhramar Tubid as Non- Executive Independent Director of the company w.e.f. May 05, 2026.",
+    "doc_id": "106609219",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Cessation — Cessation of Shri Rabi Ranjan Sen as Non- Executive Independent Director of the company w.e.f. May 05, 2026.",
+    "doc_id": "106609220",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106618085",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Outcome of Board Meeting — National Fertilizers Limited has submitted to the Exchange, the Audited financial results for the period ended March 31, 2026.",
+    "doc_id": "106644146",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Appointment — Appointment of Mr Arvind Kumar as Chief Financial Officer of the company w.e.f. May 27, 2026.",
+    "doc_id": "106644198",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "General Updates — Newspaper clippings related with Special Window for Transfer and Dematerialisation of Physical Securities.",
+    "doc_id": "106663258",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — Comments of Board for Dissemination on Notice for Non-Compliance of Regulation 17(1) of SEBI (LODR) Regulations, 2015 (Listing Regulations).",
+    "doc_id": "106703489",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — National Fertilizers Limited has submitted to the Exchange, the Un-audited Financial Results (Standalone and Consolidated) for the quarter ended 30th June, 2026..",
+    "doc_id": "106739547",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — '(iii) Intimation of AGM Date.'.",
+    "doc_id": "106739734",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Appointment — Changes in the Composition of Board of Directors of National Fertilizers Limited (NFL).",
+    "doc_id": "106744869",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Cut-off date (Corrigendum) for e-voting 52nd Annual General Meeting.'.",
+    "doc_id": "106748499",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — Business Responsibility and Sustainability Report for the Financial Year 2025-26.",
+    "doc_id": "106757477",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Retirement — Changes in the Senior Management of National Fertilizers Limited (NFL).",
+    "doc_id": "106763770",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Appointment — Changes in the Senior Management of National Fertilizers Limited (NFL).",
+    "doc_id": "106763778",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Addendum — Addendum to 52nd Annual Report Comments of Comptroller & Auditor General of India (C&AG).",
+    "doc_id": "106772482",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — Addendum to 52nd Annual Report Comments of Comptroller & Auditor General of India (C&AG).",
+    "doc_id": "106772487",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Comments of Board for Dissemination on Notice for Non-Compliance of Regulation 17(1), 18(1) and 19(1) of SEBI (LODR) Regulations, 2015 (Listing Regulations).'.",
+    "doc_id": "106794112",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Retirement — Changes in the Senior Management of National Fertilizers Limited (NFL).",
+    "doc_id": "106836525",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Appointment — Changes in the Senior Management of National Fertilizers Limited (NFL).",
+    "doc_id": "106836526",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-11",
+    "title": "Outcome of Board Meeting — National Fertilizers Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106855579",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-18",
+    "title": "Updates — 'Transfer of Shares to Investor Education and Protection Fund pursuant toSection 124(6) of the Companies Act, 2013.'.",
+    "doc_id": "106864606",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Updates — 'Transfer of Shares to Investor Education and Protection Fund pursuant to Section 124(6) of the Companies Act, 2013'.",
+    "doc_id": "106866341",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Retirement — Change in Senior Management of National Fertilizers Limited (NFL).",
+    "doc_id": "106874248",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "National Fertilizers Ltd is a government-controlled fertilizer company (Government of India 74.71%). It makes urea at five gas-based plants: Nangal and Bathinda in Punjab, Panipat in Haryana, and two at Vijaipur in Madhya Pradesh, with 35.68 LMT of installed capacity. It also imports and trades DAP, MoP, NPKs and urea, markets urea made by its associate RFCL, and sells industrial chemicals such as nitric acid and ammonium nitrate, along with seeds, agro-chemicals and organic agri-inputs, through a dealer network to farmers. Manufactured urea was 59.66% of gross sales in FY2025-26 and other products 40.34%, up from 32.59% the year before. The BRSR puts trading of fertilizers and agrochemicals at 37.04% of turnover and industrial products at 2.52%. Turnover was ₹21,230.67 crore in FY2025-26, of which subsidy was ₹15,036.16 crore.",
+  "new": [
+   {
+    "name": "Imported non-urea fertilizer trading (DAP, MoP, NPK, APS) becoming a large profit driver",
+    "kind": "business_line",
+    "what": "NFL has long imported and sold phosphatic and potassic fertilizers under the Nutrient Based Subsidy scheme. In FY2025-26 this business grew sharply: volume rose to 9.01 LMT and value to ₹6,388.01 crore. Management credits higher profit from traded goods as a main reason pre-tax profit more than doubled. It has also pushed up short-term borrowings and receivables.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Existing business; it grew strongly in FY2025-26.",
+    "numbers": {
+     "revenue_cr": 6388.01,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 30.1,
+     "growth_pct": 41.2,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share is ₹6,388.01 crore against FY2025-26 turnover of ₹21,230.67 crore. Growth is against ₹4,524.95 crore in FY2024-25.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "The business already reported ₹6,388.01 crore of sales, about 30% of ₹21,230.67 crore turnover and about 30% of the ₹21,531 crore trailing sales.",
+    "earnings_effect": "Management says profit before tax rose mainly on higher profit from traded goods, along with past-period subsidy arrears and lower expenses. Against that, short-term borrowings nearly doubled because of the high cost of imported P&K fertilizers. The company has also told the government that Kharif 2026 DAP/TSP procurement would be unviable without price protection.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company sold 9.01 LMT of imported non-Urea Fertilizers including DAP, MoP, APS, NPK etc. worth ₹6388.01 crore during 2025-26 against 8.51 LMT worth ₹4524.95 crore during 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "The short term borrowings have increased by ₹1,963.48 crore as on 31.03.2026 as compared to CPLY mainly due to high cost of imported P&K fertilizers."
+     }
+    ],
+    "watch": "Margins on imported DAP/TSP depend on government subsidy rates and price protection. NFL itself called Kharif 2026 procurement unviable without that protection, and the latest quarter's sales fell 14% with a 2% operating margin."
+   },
+   {
+    "name": "Agro-chemicals manufacturing and sale",
+    "kind": "product",
+    "what": "NFL has built an agro-chemical plant at its Bathinda unit for about ₹12.57 crore. Three of its five trains are producing, and the unit made 300 MT/KL during the year. Agro-chemical sales, mostly traded, reached a record ₹172.31 crore, against a previous best of ₹92.95 crore. This is a step from bulk nutrients into crop protection.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Plant being set up during FY2025-26; sales record in FY2025-26.",
+    "numbers": {
+     "revenue_cr": 172.31,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0.8,
+     "growth_pct": 85.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 12.57,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Share is computed against ₹21,230.67 crore turnover. The ₹172.31 crore appears to overlap with the ₹245.23 crore domestic agro-product trading revenue reported separately.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹172.31 crore is about 0.8% of ₹21,531 crore trailing sales. Even doubling again would leave it under 2%.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "b. Agro-Chemicals of value of ₹172.31 crore against previous best of ₹ 92.95 crore during 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "NFL has set up Agro-chemical plant at Bathinda Unit at an approximate cost of ₹ 12.57 crore."
+     }
+    ],
+    "watch": "Two of the five plant trains are still incomplete or under rectification, and own production of 300 MT/KL is small against total sales."
+   },
+   {
+    "name": "Organic and specialty agri-inputs trading (PDM, seaweed granule, FOM, compost, seeds)",
+    "kind": "product",
+    "what": "NFL is building a domestic trading line in non-subsidised soil-health products alongside seeds and pesticides. Potash Derived from Molasses rose to 60,942 MT, seaweed granule to 16,095 MT and fermented organic manure to 5,095 MT, each a record. Total domestic agro-product trading revenue rose to ₹245.23 crore from ₹145.30 crore.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Growing over recent years; records set in FY2025-26.",
+    "numbers": {
+     "revenue_cr": 245.23,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 1.2,
+     "growth_pct": 68.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "The Indian fertilizer market is expected to grow 3–4% a year, with the strongest growth in nano fertilizers, bio-fertilizers, micronutrients and specialty nutrient products (MD&A)."
+    },
+    "numbers_note": "The ₹245.23 crore also includes seeds, pesticides, compost and RFCL ammonia. Share is computed against ₹21,230.67 crore turnover.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹245.23 crore is about 1.1% of ₹21,531 crore trailing sales. At the recent rate of growth it would still sit around 2% in three years.",
+    "earnings_effect": "The BRSR calls the effect positive: the organic agro-products City Compost, FOM and PDM increase the company's turnover and profitability. No margin is stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company has registered total revenue of ₹245.23 crore towards trading of various agro products such as seeds, pesticides & compost and RFCL ammonia during the year against ₹145.30 crore during CPLY."
+     },
+     {
+      "doc": "R1",
+      "quote": "d. Seaweed Granule of 16,095 MT against previous best of 7,341 MT during 2024-25"
+     }
+    ],
+    "watch": "These are traded products of small value for a company of this size, and their margins are not disclosed."
+   },
+   {
+    "name": "Urea Gold (sulphur-coated urea)",
+    "kind": "product",
+    "what": "In line with a government initiative, NFL installed a 5,000 MTPA Urea Gold plant at Nangal under R&D. It produced 201 MT and dispatched 108 MT in FY2025-26. A pilot at Panipat did not reach the desired quality, and its equipment is being moved to Nangal as spares. NFL is now planning commercial plants of 250 MTPD at Nangal and 300 MTPD at Vijaipur, with PDIL being lined up as project management consultant.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Pilot plants set up under R&D; first output in FY2025-26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 9.95,
+     "target": "two Urea Gold plants with capacities of 250 MTPD and 300 MTPD at Nangal Unit and Vijaipur Unit respectively",
+     "market": null
+    },
+    "numbers_note": "Capex of ₹9.95 crore is the sum of the stated pilot costs: ₹3.43 crore at Panipat and ₹6.52 crore at Nangal. No capex is stated for the commercial plants.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give planned daily capacities but no price, revenue, capex or timeline for the commercial plants, so the product cannot be sized against sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During FY 2025-26, a total of 201 MT of Urea Gold was produced, out of which 108 MT was dispatched."
+     },
+     {
+      "doc": "R1",
+      "quote": "As projects were executed under R&D, the desired results were not achieved."
+     }
+    ],
+    "watch": "The pilots have not yet produced the desired quality, and the commercial plants are only at the planning stage."
+   },
+   {
+    "name": "Namrup-IV ammonia-urea complex via Assam Valley Fertilizer and Chemical Company (AVFCCL)",
+    "kind": "partnership",
+    "what": "NFL is a partner in a joint venture with the Government of Assam, OIL, HURL and BVFCL, incorporated on 25 July 2025, to build a 12.7 LMT a year brownfield ammonia-urea plant at Namrup, Assam. The project's tentative capex is ₹10,601.40 crore, with commissioning planned in 48 months. NFL's board approved an equity investment of ₹572.45 crore for an 18% stake. This is NFL's first equity stake in new urea capacity in the North-East.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "JV agreement 4 July 2025; company incorporated 25 July 2025; board approval of investment 11 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 572.45,
+     "target": "commissioned within 48 months; annual urea capacity 12.7 LMT",
+     "market": null
+    },
+    "numbers_note": "₹572.45 crore is NFL's equity contribution; the total project capex is ₹10,601.40 crore. The BRSR lists NFL's holding as 20.24%, while the Board's report and MD&A say 18%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "AVFCCL is an associate, so its sales would not be consolidated into NFL's revenue. The documents do not say whether NFL will market its urea, and the plant is about four years from commissioning.",
+    "earnings_effect": "The investment phase requires a ₹572.45 crore equity outlay. Any return would come later through NFL's share of associate profit, which the documents do not quantify.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Tentative CAPEX required for the project is ₹ 10601.40 crore and NFL equity contribution shall be around ₹ 572.45 crore against shareholding of 18%."
+     },
+     {
+      "doc": "R1",
+      "quote": "Annual Urea production capacity of the plant shall be 12.7 LMT."
+     }
+    ],
+    "watch": "The return on this capital is long-dated and uncertain, and the MD&A itself lists a lack of internal funds for future investment as a risk."
+   },
+   {
+    "name": "Bentonite Sulphur plant at Vijaipur",
+    "kind": "capacity",
+    "what": "The board gave in-principle approval in February 2026 for a 25,000 MTPA Bentonite Sulphur plant at Vijaipur, costing ₹104.03 crore and expected to take about 14 months. It would double NFL's capacity for a product it already makes at Panipat. Bentonite Sulphur production rose about 11% to 20,035 MT in FY2025-26.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board in-principle approval 13 February 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 11.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 104.03,
+     "target": "implementation period of about 14 months",
+     "market": null
+    },
+    "numbers_note": "The 11% growth is production volume (20,035 MT against 18,051 MT). No revenue for Bentonite Sulphur is disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or price for Bentonite Sulphur, so the added 25,000 MTPA cannot be converted into a share of ₹21,531 crore sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "To further diversify its product portfolio, NFL is also setting up a 25,000 MTPA Bentonite Sulphur Plant at its Vijaipur Unit at an estimated cost of ₹104.03 crore, with an implementation period of about 14 months."
+     }
+    ],
+    "watch": "The filing says the project is at an initial stage, and the mode of financing was not yet set."
+   },
+   {
+    "name": "Russian urea joint venture with Uralchem (with RCF and IPL)",
+    "kind": "partnership",
+    "what": "NFL, Rashtriya Chemicals and Fertilizers and Indian Potash signed an MoU with Uralchem JSC to explore a 2 million MT a year urea plant in Russia. PDIL has been lined up to prepare the feasibility report. If it goes ahead, it would give NFL an overseas source of urea.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "MoU signed; the feasibility study is under way, per the FY2025-26 annual report.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "2 million MT per annum urea production facility in Russia",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only an MoU and a feasibility study exist. NFL's stake, the investment and the offtake terms are not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "NFL along with RCF & IPL has signed a MoU with M/s Uralchem JSC Russia for setting up of facility for production of 2 Million MT of Urea at Russia."
+     }
+    ],
+    "watch": "This may never move past the feasibility stage."
+   },
+   {
+    "name": "Doubled bio-fertilizer capacity",
+    "kind": "capacity",
+    "what": "Bio-fertilizer plant capacity at Vijaipur was doubled from 700 MTPA to 1,400 MTPA in FY2025-26, and production reached a record 727 MT. Bio-fertilizer sales were 690 MT, worth ₹2.60 crore.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Capacity doubled during FY2025-26.",
+    "numbers": {
+     "revenue_cr": 2.6,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": 0.01,
+     "growth_pct": 25.0,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Growth is against ₹2.08 crore in FY2024-25.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹2.60 crore is about 0.01% of sales. Even at full 1,400 MTPA it would stay negligible.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company sold 690 MT of Bio-Fertilizers (Solid & Liquid) to the tune of ₹2.60 crore in FY 2025-26 as against 554 MT of ₹2.08 crore during CPLY."
+     }
+    ],
+    "watch": "Immaterial to the company's sales and earnings."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-10",
+    "what": "Government-set import target for Ammonium Sulphate for the Kharif 2026 season (April to September 2026); this is a mandate, not a commercial order",
+    "customer": "Department of Fertilizers (government allocation)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "DoF vide their email dated 10.04.2026 informed that the import target for Ammonium Sulphate for the Kharif 2026 season (01.04.2026 to 30.09.2026) in respect of NFL has been ﬁxed at 1.50 LMT."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-07-25",
+    "kind": "joint_venture",
+    "with": "Government of Assam, Oil India, HURL and BVFCL (as AVFCCL)",
+    "what": "Joint venture to build the Namrup-IV ammonia-urea complex in Assam, with 12.7 LMT a year of urea capacity",
+    "opens": "An equity share in new urea capacity in the North-East",
+    "value_cr": 572.45,
+    "doc": "R1",
+    "quote": "Joint Venture Company has been incorporated on 25.07.2025 in the name of “Assam Valley Fertilizer And Chemical Company Limited” (AVFCCL)."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Uralchem JSC, Russia (with RCF and IPL)",
+    "what": "MoU to explore a 2 million MT a year urea plant in Russia, with PDIL preparing the feasibility report",
+    "opens": "A possible overseas urea production base",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "M/s PDIL has been lined up for preparing feasibility report."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher government subsidy (NBS) rates for phosphate and sulphur, raising per-tonne subsidy on DAP and SSP across Kharif 2025, Rabi 2025-26 and Kharif 2026",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Accordingly, NBS rates per MT of DAP and SSP increased from ₹ 27,799 and ₹ 7,263 during Kharif 2025 to ₹ 29,805 and ₹ 7,408 (capped), respectively for Rabi 2025-26."
+   },
+   {
+    "condition": "Middle East geopolitical crisis raising gas, ammonia and fertilizer prices and constraining natural gas supply",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Natural Gas supply constraints due to geopolitical factors."
+   },
+   {
+    "condition": "Imported DAP/TSP is uneconomic for Kharif 2026 at current retail prices and subsidy unless the government extends price protection",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "considering the MRP & subsidy the procurement shall be unviable for Khraif 2026."
+   },
+   {
+    "condition": "Strict and repeatedly revised energy norms under the New Urea Policy, with penalties at the Vijaipur-I plant",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Strict Energy Norms for all the plants under New Urea policy (NUP)-2015 and further review of energy norms."
+   },
+   {
+    "condition": "Good monsoon and rising fertilizer consumption lifting demand and imports",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Favourable monsoon conditions across major agricultural regions supported crop acreage and fertilizer demand during the Kharif and Rabi seasons."
+   }
+  ],
+  "summary": "Little at NFL is truly new. It remains a subsidy-dependent government urea maker whose own urea is about 60% of gross sales. The main change is scale in trading. Imported DAP/MoP/NPK sales rose 41% to ₹6,388 crore, about 30% of turnover, and management credits traded goods for profit before tax more than doubling to ₹232.67 crore. The same trade nearly doubled short-term borrowings, and NFL has warned that Kharif 2026 DAP imports are unviable without price protection. Newer lines are agro-chemicals (₹172 crore, with an own plant at Bathinda partly running), organic inputs such as PDM, seaweed granule and FOM (agro-product trading ₹245 crore, up 69%), Urea Gold pilots, and a second Bentonite Sulphur plant costing ₹104 crore. Each is at or under about 1% of ₹21,531 crore trailing sales, and none is likely to pass about 2% within three years on the stated figures. The larger long-dated bets are an 18% stake (₹572.45 crore) in the 12.7 LMT Namrup-IV urea JV, which will not add consolidated sales, and an exploratory Russian urea MoU. The documents do not explain why latest-quarter sales fell 14% with a 2% operating margin, so whether the trading-led profit gain holds is unproven.",
+  "nothing_new_because": null
+ }
+}

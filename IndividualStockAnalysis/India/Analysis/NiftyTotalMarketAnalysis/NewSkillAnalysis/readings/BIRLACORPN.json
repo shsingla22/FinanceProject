@@ -1,0 +1,654 @@
+{
+ "symbol": "BIRLACORPN",
+ "stamp": "a4cf5aed778eed4110229fc7c345ada9",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:14:11",
+ "usage": {
+  "input": 81023,
+  "output": 8266,
+  "seconds": 65
+ },
+ "cost_usd": 0.489412,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 10056.0,
+   "sales_prev_ttm_cr": 9733.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2415.0,
+   "sales_growth_latest_quarter": 0.09424558223833257,
+   "opm_pct": 9.0,
+   "industry": "Cement & Cement Products",
+   "broad_industry": "Cement & Cement Products",
+   "market_value_rank": 738
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106851814",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106714038",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106622547",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517753",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106442122",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106455217",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — We wish to inform you that the Hon'ble High Court at Calcutta vide its Order dated 17th December, 2025 has disposed of GA/1/2023 in CS/186/2023 observing that Interim Order passed on 5th September, 2023 had expired and as such, there is no embargo on the Company or the defendants to give effect or further effect to the decision taken at the Annual General Meeting held on 5th September, 2023.",
+    "doc_id": "106471680",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106476594",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106483877",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-01",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106485015",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — Birla Corporation Limited has informed the Exchange that the Government of Rajasthan, Department of Mines and Petroleum vide its Order dated 31st December, 2025 has rejected the bid submitted by the Company, in exercise of its powers under Clause 14.11 of the Tender Document, inter alia on the ground that the final price offer of 20.60% submitted by the Company was found to be comparatively lower ",
+    "doc_id": "106486647",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Action(s) taken or orders passed — the details of the Orders passed by the Collector of Stamps, Satna, Madhya Pradesh against RCCPL Private Limited, wholly owned material subsidiary of the Company.",
+    "doc_id": "106504792",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106506224",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Birla Corporation Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514437",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106514442",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Press Release — a press release dated January 31, 2026, titled \"Press Release\".",
+    "doc_id": "106514494",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106555912",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Commencement of commercial production/operations — Birla Corporation Limited has informed the Exchange that RCCPL Private Limited, a wholly owned material subsidiary of the Company, has successfully commissioned the third line of production at its Kundanganj grinding unit in Uttar Pradesh. With this expansion, the production capacity of the unit has increased by 1.4 million ton",
+    "doc_id": "106564327",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Press Release — copy of press release issued by the Company w.r.t. the commencement of third line of production at Kundanganj unit in Uttar Pradesh of RCCPL Private Limited, a wholly owned material subsidiary of the Company.",
+    "doc_id": "106564358",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106580940",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by the Department of Mines & Geology, Chittorgarh Rajasthan, imposing penalty in connection with Mining activities.",
+    "doc_id": "106596843",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Commencement of commercial production/operations — commencement of mining operations at its Bikram Coal Mine located in Burhar, Shahdol, Madhya Predesh.",
+    "doc_id": "106598197",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Commencement of commercial production/operations — Birla Corporation Limited has informed the Exchange that in continuation of our earlier intimation of even date, please find enclosed the corrigendum issued by the Company in the above subject matter.",
+    "doc_id": "106598497",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "General Updates — Notice to shareholders regarding second 100 days Campaign - \"Saksham Niveshak\" and updation of details.",
+    "doc_id": "106609931",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Birla Corporation Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106615913",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106615932",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Press Release\".",
+    "doc_id": "106615970",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-22",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production at Bikram Coal Mine.",
+    "doc_id": "106669838",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "General Updates — the Communication to Shareholders on deduction of tax at source on dividend for the Financial Year 2025-26.",
+    "doc_id": "106676956",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26'.",
+    "doc_id": "106692445",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Outcome of Board Meeting — Birla Corporation Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106710913",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-25",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Press Release\".",
+    "doc_id": "106710978",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Chairman's Speech at the 106th Annual General Meeting of the Company'.",
+    "doc_id": "106720791",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106738653",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106748116",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Intimation of Redemption of Non-Convertible Debentures (Series-VI)'.",
+    "doc_id": "106748449",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106756053",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Change in Management — change in Senior Management Personnel.",
+    "doc_id": "106776511",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-14",
+    "title": "Updates — 'Intimation of Redemption of Non-Convertible Debentures (Series-VII)'.",
+    "doc_id": "106779981",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Issue of Securities — issuance and allotment of Commercial Paper aggregating to Rs. 50 crore.",
+    "doc_id": "106780587",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106785554",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106820379",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — We wish to inform you that the Board of Directors of the Company, at its meeting held today i.e. 31st October, 2026, has, inter alia: 1. approved the Standalone and Consolidated Unaudited Financial Results for the quarter and half year ended 30th September, 2026; and2. passed an enabling resolution authorising issuance of listed, secured / unsecured, redeemable Non-convertible debentures aggregati",
+    "doc_id": "106838208",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106838226",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Press Release — Please find attached the copy of Press Release issued by the Company after conclusion of the Board Meeting held on 31st October, 2026.",
+    "doc_id": "106838275",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Change of address of Registrar to an Issue and Share Transfer Agent",
+    "doc_id": "106842278",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106869241",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Updates — 'Intimation of receipt of permission for amalgamation of two factory units under Section 4 of the Factories Act, 1948'.",
+    "doc_id": "106871966",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Birla Corporation makes and sells cement, mainly in central India (Madhya Pradesh and Uttar Pradesh), with smaller operations in Rajasthan and the North, Maharashtra (the Mukutban plant) and West Bengal. Consolidated capacity was 21.4 million tons after March 2026. It sells mostly to retail buyers through dealers (the 'trade' channel) rather than to builders and institutions: in FY26, 88% of volume was blended cement and 77% was trade, and about 63% of trade sales were premium brands such as Perfect Plus, alongside its older brands Samrat and Chetak. It also runs a jute business, a small ready-mix concrete (RMC) business and a construction-chemicals line. Management calls jute 'a very minor thing'. The documents give no segment shares of sales.",
+  "new": [
+   {
+    "name": "Kundanganj Line 3 grinding capacity (Uttar Pradesh)",
+    "kind": "capacity",
+    "what": "The subsidiary RCCPL commissioned a third grinding line at Kundanganj on 23 March 2026. It added 1.4 million tons and lifted consolidated capacity to 21.4 million tons, at an estimated cost of about ₹300 crore. Management says almost all of FY27's volume growth comes from this line, because the other plants already run near full capacity. The line also earns state incentives in Uttar Pradesh.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Commissioned 23 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 300,
+     "target": "FY27 volume 'close to 20 million tons', 'mid-single digit' growth; incentives of about ₹130-135 crore in FY27 including Mukutban and Kundanganj",
+     "market": "Central and eastern Uttar Pradesh"
+    },
+    "numbers_note": "The ₹130-135 crore incentive figure covers both Mukutban and Kundanganj. H1 FY27 incentive accrual was ₹63 crore. No separate revenue is given for the line.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The line adds 1.4 million tons to 21.4 million tons of consolidated capacity, about 6.5% of capacity, against trailing sales of ₹10,056 crore.",
+    "earnings_effect": "It adds volume and Uttar Pradesh incentive income. Management says incentives in Uttar Pradesh start from day one, so they are incremental to what the company already earns. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "F014",
+      "quote": "The estimated cost of the Kundanganj expansion is around Rs 300 crore."
+     },
+     {
+      "doc": "F013",
+      "quote": "With this expansion, the production capacity of the unit has increased by 1.4 million ton."
+     },
+     {
+      "doc": "T2",
+      "quote": "Total incentive we are expecting about INR130 crores, 135 crores including Mukutban and Kundanganj."
+     }
+    ],
+    "watch": "Central India prices remain soft and rival capacity is ramping up there, so extra volume may not lift profit per ton."
+   },
+   {
+    "name": "Bikram captive coal mine",
+    "kind": "technology",
+    "what": "Mining at the Bikram coal block in Shahdol, Madhya Pradesh began in April 2026 and commercial production began on 22 June 2026. The mine's peak rated capacity is 0.36 million tons a year. Management puts the landed cost at ₹1-1.05 per thousand kcal, against about ₹1.45 for market domestic coal, and in T1 said captive coal is 20-25% cheaper. The coal mined so far is low grade and usable only in the company's own power plant. The company is now trying to extract better-grade coal that it can use in its kilns.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Mining began 23 April 2026; commercial production from 22 June 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "About 1.2 lakh tons this year and about 3.5 lakh tons next year; captive coal blocks to supply about 15% of fuel this year; about one-third of the captive power plant's coal requirement",
+     "market": null
+    },
+    "numbers_note": "The coal is used captively and not sold, so it adds no sales. The 15% captive share covers both captive mines, Bikram and Sial Ghoghri. Captive coal was about 13% of the Q2 FY27 fuel mix.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The coal is consumed in-house as a cost saving and generates no external sales, so it adds nothing to the ₹10,056 crore sales base.",
+    "earnings_effect": "It lowers fuel cost. Captive coal costs 20-25% less than market coal at current prices, but the actual saving depends on market coal prices.",
+    "evidence": [
+     {
+      "doc": "F018",
+      "quote": "Further, the Peak Rated Capacity of the said Mine is 0.36 Million Tonnes Per Annum (MTPA)."
+     },
+     {
+      "doc": "T3",
+      "quote": "And to give you a sense on the cost, out landed cost for Bikram is going to be in the region of 1 to 1.05."
+     },
+     {
+      "doc": "T1",
+      "quote": "Now we are trying to extract some better grade coal which we can use in kiln also."
+     }
+    ],
+    "watch": "The grade of coal and the ramp-up to 3.5 lakh tons are unproven, and the saving shrinks if market coal prices fall."
+   },
+   {
+    "name": "Maihar Line 2 and new grinding units (expansion to about 27.5 million tons)",
+    "kind": "capacity",
+    "what": "The company plans to double clinker capacity at Maihar and add grinding units at Gaya (Bihar), at Prayagraj (Uttar Pradesh) and possibly in western Uttar Pradesh. This would take capacity from 21.5 to about 27.5 million tons by FY29. The project cost is ₹4,753 crore including GST. In T1 management said it is keeping the timeline. In July, however, it said spending so far was 'almost nil', with pre-project work such as environmental clearance under way.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Guidance given in FY26 calls; pre-project activities under way in July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 4753,
+     "target": "capacity addition by FY29 of 6 million tons, from 21.5 to 27.5 million tons; FY27 capex ₹900 crore; peak net debt about ₹4,000 crore, net debt to EBITDA not above 2.5x",
+     "market": "Central India, Uttar Pradesh and Bihar"
+    },
+    "numbers_note": "The ₹4,753 crore includes GST; the net-of-GST figure is about ₹4,300 crore (T3) or ₹4,200 crore (T4). The January call (T4) said 24.2 million tons by FY28. The May call (T3) said the additions come all in FY29. Targets are given as 27.5 or 27.6 million tons.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "6 million tons added to 21.5 million tons is about 28% more capacity, or roughly 22% of the 27.5 million-ton total. Most of it is due only in FY29, so little will show within three years.",
+    "earnings_effect": "This is an investment phase. Management says debt will rise and there will be no major debt reduction. Net debt rose to ₹2,432 crore in Q2 FY27. No margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "And our capacity addition by FY '29 will be 6 million tons, from 21.5 to 27.5."
+     },
+     {
+      "doc": "T3",
+      "quote": "INR4,753 crores including GST. Net of GST, it is about INR4,300 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are maintaining our earlier guidance in terms of this time line."
+     }
+    ],
+    "watch": "Spending had barely started by mid-2026, and the capacity will arrive into a central-India market where competitors are adding capacity and prices are soft."
+   },
+   {
+    "name": "Ready-mix concrete (RMC) under the Perfect Plus brand",
+    "kind": "business_line",
+    "what": "The company is building a small RMC business in Uttar Pradesh under its premium Perfect Plus brand, with plants in places such as Lucknow, Ayodhya and Varanasi. A fifth plant was due 'very soon' as of May 2026. Management treats RMC as a brand extension rather than an outlet for surplus cement, and is deliberately expanding slowly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Ongoing; progress described as 'slow but steady' in calls from November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "extend the format to other regions where the company has strong brand equity",
+     "market": null
+    },
+    "numbers_note": "The documents give no revenue, plant capacity or capex figures. Management calls these 'capex-light projects'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target figure. Management says RMC is 'still not a big ticket item' for the company.",
+    "earnings_effect": "Management says basic RMC is a low-margin operation and money is made only from value-added or branded RMC. It also notes the risk of uncollected receivables.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have now -- very soon, we'll have our fifth plant in Uttar Pradesh."
+     },
+     {
+      "doc": "T5",
+      "quote": "RMC, as you know, is at the base level, if you're looking at the Vanilla RMC, it is a very, very low cost, low margin kind of an operation."
+     }
+    ],
+    "watch": "Management itself warns that many RMC entrants have lost money, mainly on receivables."
+   },
+   {
+    "name": "Construction chemicals",
+    "kind": "product",
+    "what": "The company sells construction chemicals tied to the Perfect Plus brand. It says it is 'seeing a lot of traction' and plans to scale up after changing its supply-chain model. It is not pushing wall putty, which it describes as commoditised.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Launched earlier, put on the back burner during COVID, renewed focus stated in May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "scale it up in the coming year",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says 'chemicals is never going to be a huge number' and that it is not looking at it in a huge number. No figures are given.",
+    "earnings_effect": "Not stated. Management describes it as a brand extension.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "But we are seeing a lot of traction in the chemicals side."
+     },
+     {
+      "doc": "T3",
+      "quote": "But chemicals is never going to be a huge number."
+     }
+    ],
+    "watch": "No revenue has been disclosed and no scale-up has been shown in the numbers."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Steep rise in pet coke and domestic coal prices. Management expects fuel cost to rise by about ₹100 per ton in Q3 FY27 and sees no relief from pet coke in Q4.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So the increase in cost was primarily driven by the escalation in fuel prices where both the prices of pet coke as well as domestic coal saw a steep rise."
+   },
+   {
+    "condition": "Cement prices in central India stay soft despite industry consolidation. Leading brands have narrowed their premium positioning and trade-channel prices are flat.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In fact, that has kept the prices soft, in particular, also not just in the popular segment, but even in what is called the premium segment of the A category."
+   },
+   {
+    "condition": "Drought in parts of Maharashtra and Rajasthan, and the coming Uttar Pradesh elections, could slow demand in H2 FY27.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Some areas are very, very drought affected."
+   },
+   {
+    "condition": "Higher packing-material costs. Packing cost per ton eased to ₹248 in Q2 FY27 from ₹269 in Q1.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And apart from the coal prices, the other heads where we saw bigger increase was the increase in the cost of packing material."
+   },
+   {
+    "condition": "Small price increases in October 2026. Most price gains have come in the non-trade channel, where the company sells little.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Some amount of increases, we are seeing some uptick in October, but I wouldn't call them very significant uptick, and I wouldn't really call them very solid increases"
+   }
+  ],
+  "summary": "Little at Birla Corporation is truly new. It remains a central-India, trade-focused, blended-cement company, and its new items are mostly more of the same business or cost levers. The largest near-term addition is the 1.4 million-ton Kundanganj line, commissioned in March 2026 for about ₹300 crore. It is about 6.5% of capacity and drives FY27 volume growth, plus Uttar Pradesh incentives. The bigger expansion to about 27.5 million tons (₹4,753 crore including GST) could add roughly a fifth of capacity, but it is in an early pre-project stage and mostly due only in FY29, funded by rising debt. The Bikram captive coal mine, in commercial production since June 2026, adds no sales but supplies fuel 20-25% cheaper than market coal. Its kiln-grade output and its ramp to 3.5 lakh tons are still unproven. RMC and construction chemicals are small, unquantified brand extensions that management itself says will not be large. Meanwhile, fuel-cost inflation and soft central-India prices weigh on earnings: Q2 FY27 EBITDA was ₹482 per ton, against about ₹800 for FY26, and management expects costs to rise further in Q3.",
+  "nothing_new_because": null
+ }
+}

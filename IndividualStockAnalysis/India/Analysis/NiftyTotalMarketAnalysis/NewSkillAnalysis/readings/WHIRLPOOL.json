@@ -1,0 +1,659 @@
+{
+ "symbol": "WHIRLPOOL",
+ "stamp": "6c77d439cc366759b8c7872e121024b1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:59:25",
+ "usage": {
+  "input": 164057,
+  "output": 9606,
+  "seconds": 79
+ },
+ "cost_usd": 0.8483480000000001,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 8555.0,
+   "sales_prev_ttm_cr": 7789.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1873.0,
+   "sales_growth_latest_quarter": 0.13721918639951425,
+   "opm_pct": 2.1,
+   "industry": "Household Appliances",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 550
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-25",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106870400",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738436",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106647307",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537011",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106866063",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728454",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "General Updates — 'Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015'",
+    "doc_id": "106456933",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106460117",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477298",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106485986",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Change in Domain name of website of the Company'.",
+    "doc_id": "106491902",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106497659",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Whirlpool of India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523890",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — Acquisition",
+    "doc_id": "106523972",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Appointment — Appointment of Independent Director.",
+    "doc_id": "106523992",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"KEY HIGHLIGHTS OF Q3 2025-26\".",
+    "doc_id": "106524212",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Updates — 'Acquisition'.",
+    "doc_id": "106554121",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "General Updates — ESOP Plan",
+    "doc_id": "106563464",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — General Update-Communication to Proxy Advisory Firms.",
+    "doc_id": "106565115",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106569521",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106611919",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Whirlpool of India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106631651",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106632189",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106632196",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Whirlpool of India Limited has informed the Exchange regarding a press release dated May 20, 2026, titled \"Press Release\".\".",
+    "doc_id": "106632484",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106659944",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Machine Readable Form/Searchable copy of Financial Results'.",
+    "doc_id": "106666500",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106683058",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106683430",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106685970",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-26",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106711245",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Outcome of Board Meeting — Whirlpool of India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106726188",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106726195",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106726242",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-05",
+    "title": "Press Release — a press release dated August 05, 2026, titled \"Press Release\".",
+    "doc_id": "106727256",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Business Responsibility and Sustainability Report (BRSR) for the financial year ended March 31, 2026'.",
+    "doc_id": "106745400",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106745701",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "News Verification — The Exchange has sought clarification from Whirlpool of India Limited with respect to recent news item captioned Whirlpool of India promoter set to sell entire stake, reports CNBC-Awaaz; shares surge 17%. The response from the Company is awaited.",
+    "doc_id": "106789222",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Rumour Verification - Regulation 30(11) — Rumour Verification - Regulation 30(11)",
+    "doc_id": "106790357",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "News Verification — The Exchange has sought clarification from Whirlpool of India Limited with respect to recent news item captioned Whirlpool of India promoter set to sell entire stake, reports CNBC-Awaaz; shares surge 17%. The response from the Company is attached.",
+    "doc_id": "106790636",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106810252",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106824469",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106826705",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Submission of Trust Deed of Employees Welfare Trust of Whirlpool of India Limited (\"ESOP Trust\")'.",
+    "doc_id": "106836812",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106845621",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106845635",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Outcome of Board Meeting — Whirlpool of India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106853483",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-09",
+    "title": "Press Release — a press release dated November 09, 2026, titled \"KEY HIGHLIGHTS OF Q2 2026-27\".",
+    "doc_id": "106853548",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Whirlpool of India makes and sells home appliances to Indian households through multi-brand stores, large chains and e-commerce. Its products are refrigerators (direct-cool and frost-free), washing machines (semi-automatic, top-load and front-load), air conditioners, and kitchen appliances such as hoods and hobs through its fully owned subsidiary Elica India. Management says refrigerators are more than 50% of the business and washing machines about 25-30%. Refrigerators and air conditioners together are about 65% of the business. Air conditioners and Elica are the smaller, faster-growing parts. In Q2 FY27 consolidated revenue was ₹1,873 crore, up 13.7%, but EBITDA margin was only 2.1% and PBT margin 1.8% because of war-led commodity inflation and energy-regulation costs.",
+  "new": [
+   {
+    "name": "Luxuriem premium four-door refrigerators (650L+)",
+    "kind": "product",
+    "what": "This is a range of four-door refrigerators of about 650 litres, priced from under ₹1 lakh for the entry model. The range has triple evaporators, a freezer that converts to a fridge in under 30 minutes, and an ethylene-sensing 'freshness detection' crisper. It is made on a new line at the Pune plant, where the company says it invested ₹245 crore, and it was launched in August 2026 with the company's first major brand campaign in years (cricket, OTT, influencers). It fills a gap above 500 litres where the company previously had no product, which management blames for its frost-free market-share loss.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Production started at Pune in July 2026; market launch in August 2026 (Q2 FY27).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 245,
+     "target": "across the next 12-18 months, we should be in a far, far better place in this business",
+     "market": "Premium frost-free refrigerators above 500 litres (side-by-side and four-door); no size stated"
+    },
+    "numbers_note": "Installed capability of 400,000-500,000 units is stated for the line, but management says other products can also come off that line. No revenue is disclosed; launch spending was described only as 'a few crores'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capex (₹245 crore) and line capability (400,000-500,000 units shared with other products) but no revenue, volume or share target. The product cannot be sized against ₹8,555 crore of trailing sales.",
+    "earnings_effect": "It is in an investment phase. Launch and ramp-up costs reduced Q2 FY27 profit, and the CFO says these investments are likely to continue in coming quarters. It is a premium product, but no margin is stated.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We are extremely proud that this entire thing is made in India, thought through by India, executed by India, and it's rolling off our Pune lines where we've invested INR 245 crores on this technology."
+     },
+     {
+      "doc": "T1",
+      "quote": "In no-frost refrigerators, we have more than 50 basis points decline in our market share versus year ago. The key reason for that is because we were not present in the premium segment of the refrigerators."
+     },
+     {
+      "doc": "T1",
+      "quote": "Since this was just the first quarter of luxury investments, we will continue to scale up in the upcoming quarters as well, so those investments are likely to continue."
+     }
+    ],
+    "watch": "There are no sales figures yet. Premium four-door refrigerators face established competitors, and launch spending is weighing on already thin margins."
+   },
+   {
+    "name": "Air conditioner business scale-up",
+    "kind": "business_line",
+    "what": "Air conditioners were a small category for the company. They have grown fast for three years: about 80% growth two years ago, over 40% in FY26, over 50% in Q1 FY27 and 60% volume growth in Q2 FY27. Monthly sales crossed 100,000 units for the first time in March 2026. All units are made by third-party manufacturers to Whirlpool's designs. Management calls AC a revenue driver rather than a profit driver and promises 'responsible growth'.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Focus began after the refrigerator and washer business was steadied, about three years ago.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 60,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "make sure that you have much better than a 10% or a 20% growth in the AC",
+     "market": null
+    },
+    "numbers_note": "The 60% is volume growth for Q2 FY27. AC's share of sales is not disclosed.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Refrigerators are said to be more than 50% of the business, and refrigerators plus ACs about 65%, which leaves AC at under roughly 15% today. Growth of 40-60% a year, with a target well above 20%, could take it into the 10-25% band within about three years.",
+    "earnings_effect": "Management says AC is a lower-margin business than refrigerators and washers. AC mix lowered FY26 gross margin, though it gives scale and fixed-cost leverage. It also uses heavy working capital in some quarters.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In AC, which is another premium segment in which we have a smaller base, our volume growth this quarter has been 60%, continuing a strong, very high double-digit volume growth so far."
+     },
+     {
+      "doc": "T1",
+      "quote": "Air conditioners, today we are buying from third parties. All of our air conditioner procurement today is outsourced."
+     },
+     {
+      "doc": "T2",
+      "quote": "The AC business, de facto, is a lower margin business than refrigerators or washers, because of the kind of competitive pressures that are there."
+     }
+    ],
+    "watch": "AC is weather-dependent, low-margin and outsourced. A weak summer could leave the company with excess inventory and dilute margins further."
+   },
+   {
+    "name": "Front-load washing machines",
+    "kind": "product",
+    "what": "The company entered front-load washers late, in 2022, and has gained triple- or double-digit basis points of market share almost every quarter since. Volumes grew about 80% in Q1 FY27 and 30% in Q2 FY27. July 2026 was its highest-ever front-load production month. It launched a 10 kg model in Q2 FY27. National volume share is about 5%, against 15-19% in its other washer categories.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in 2022; accelerated in FY26 and FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "It would be lovely to get to double-digit volume share in the next two to three years.",
+     "market": null
+    },
+    "numbers_note": "The 30% is volume growth in Q2 FY27. Front-load revenue is not disclosed.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Washers as a whole are 25-30% of sales, but the front-load portion is not stated. The documents give a share target (about 5% now, aiming for double digits in 2-3 years) but nothing to size front-load against total sales.",
+    "earnings_effect": "Management calls it a high-value, premium category that lifts revenue. No margin is stated. Existing capacity is ample, with no new capex needed.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "in front-load washing machines, we have seen a 30% volume growth, and we have also launched the 10kilogram range, further premiumizing our portfolio."
+     },
+     {
+      "doc": "T2",
+      "quote": "As you can imagine, we've got about a 5-odd volume share right now"
+     },
+     {
+      "doc": "T2",
+      "quote": "It would be lovely to get to double-digit volume share in the next two to three years."
+     }
+    ],
+    "watch": "The market is described as very competitive and led by entrenched players. Listing in large retail chains is still incomplete."
+   },
+   {
+    "name": "Dynamix detergent-dispenser semi-automatic washers",
+    "kind": "technology",
+    "what": "This is an India-developed detergent dispenser that promises zero detergent patches for powder users. It was launched in June 2024 and is now in more than 45% of the company's semi-automatic washer range, including all 8 kg-plus models and a new glass-top model launched in Q2 FY27. Some of these units are sourced from third parties with the technology embedded. It is the company's main tool to 'de-commoditise' an entry-level category.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "June 2024",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The 45% figure is a share of the semi-automatic portfolio, not of company sales.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Semi-automatic washers are part of the 25-30% washer share of sales, but the semi-automatic portion is not stated.",
+    "earnings_effect": "Not stated, beyond being a premiumisation lever within an entry category.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In semi-automatic business, more than 45% of our semi-automatic business is now got the Dynamix technology."
+     }
+    ],
+    "watch": "It is a feature in an existing, price-competitive category, so it may protect share rather than add new sales."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-16",
+    "kind": "licence",
+    "with": "Whirlpool Corporation",
+    "what": "Brand licence agreement giving exclusive use of the Whirlpool brand in its territory for 30 years, renewable 10 years at a time, covering a slightly expanded set of markets.",
+    "opens": "Long-term certainty over the brand after Whirlpool Corporation fell to about 40% ownership.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "We have exclusive rights to use the Whirlpool brand in our territory for 30-years and the royalty rates are extremely competitive."
+   },
+   {
+    "date": "2025-10-16",
+    "kind": "technology_tie_up",
+    "with": "Whirlpool Corporation",
+    "what": "Technology licence for 10 years, renewable category by category five years at a time.",
+    "opens": "Access to the parent's current and future major-appliance technology, including some categories the company is not yet in.",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So, we have worked out a technological license agreement with the Whirlpool Corporation of the US to make sure we have access to current and future technology for major domestic appliances."
+   },
+   {
+    "date": "2025-10-16",
+    "kind": "partnership",
+    "with": "Whirlpool Corporation",
+    "what": "Service agreements, including services to Whirlpool's Global Technology Center, continuing until March 2029 on a cost-plus, arm's-length basis.",
+    "opens": "Continuity of an existing related-party services income stream until March 2029.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "There's an agreement as a part of the transaction, we've agreed with the Whirlpool Corporation that these services will continue until March '29."
+   },
+   {
+    "date": "2026-03-10",
+    "kind": "acquisition",
+    "with": "Elica PB Whirlpool Kitchen Appliances Private Limited (Elica India)",
+    "what": "Acquired the remaining 3.18% of Elica India, making it a 100% subsidiary.",
+    "opens": "Full ownership of the higher-margin kitchen appliances business, which grew revenue 12% and PBT 22% in Q2 FY27.",
+    "value_cr": null,
+    "doc": "F011",
+    "quote": "we would like to inform you that Whirlpool of India Limited (the “Company”) today completed the acquisition of additional equity shares of 3.18% of the issued and paid up share capital of Elica India, taking its total shareholding in Elica India to 100%."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Middle East war has driven crude-linked raw material inflation (plastics, MDI, polyol, EPS) and rupee depreciation.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "One is basically commodity inflation driven by the rise of cost in anything to do with crude oil."
+   },
+   {
+    "condition": "New energy-efficiency norms for refrigerators and air conditioners from January 2026 raise unit material costs.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "This year, we have had the war, and then on top, the energy change on refrigerators and air conditioners, which is nearly two-thirds of our business."
+   },
+   {
+    "condition": "E-waste rules require accruals at rates above commercially procurable cost.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "it's an industry-wide issue on e-waste, where we're accounting at a much higher rate than what can be commercially procured."
+   },
+   {
+    "condition": "Industry volume for refrigerators and washers grew double digits in Q2 FY27 for the first time in a long while.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the industry actually, for the first time in a very long time, grew double digits, which was good to see."
+   },
+   {
+    "condition": "Third-party/OEM manufacturing capacity is expanding, letting new brands enter refrigerators and washers cheaply and intensifying price competition at the entry level.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So indeed, you're right that it's not just the washing machine, the refrigerator industry, but basically the 3PL, the OEM manufacturers who can provide to companies like ours or companies which are our competition definitely is going up in terms of capacity."
+   }
+  ],
+  "summary": "Little at Whirlpool of India is new to the company; what is new is a push into premium and under-served parts of its existing appliance categories. The most important launch is Luxuriem, a four-door refrigerator range above 650 litres made on a new ₹245 crore Pune line. Launched in August 2026, it is still small and in an investment phase that is depressing margins. Air conditioners, all outsourced, are growing 40-60% a year. With refrigerators over 50% and refrigerators plus ACs about 65% of the business, ACs are under roughly 15% of sales today and could reach 10-25% in three years. Management says ACs carry lower margins, so faster AC growth helps revenue more than profit. Front-load washers (about 5% share, aiming for double digits) and the Dynamix semi-automatic technology support washer premiumisation, but neither is sized in the documents. The new 30-year brand licence and 10-year technology licence with the former parent, and the move to 100% of Elica, secure the base rather than open new markets. Possible acquisitions, an own brand and use of roughly ₹3,000 crore of cash are still only being studied, with a plan promised by end of summer 2027. On buybacks, management moved from 'not looked at' (May 2026) to 'an option on the table' (November 2026). For now, war-led cost inflation and energy and e-waste regulation dominate earnings, and a 5% price increase on 1 November is the main lever.",
+  "nothing_new_because": null
+ }
+}

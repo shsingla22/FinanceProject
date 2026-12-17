@@ -203,9 +203,11 @@ From the documents:
 - *call of 11 Aug 2026* — “Quick commerce continued its accelerated scale up, reporting more than 50% growth for our core business.”
 - *call of 6 Nov 2026* — “The business recorded sequential improvement despite continued demand softness amidst persistent inflation and a broader macroeconomic challenge.”
 
+**Across the industry** (Edible Oil): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 

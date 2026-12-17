@@ -1,0 +1,765 @@
+{
+ "symbol": "IEX",
+ "stamp": "ccf0592f2e428b300adcfe1eddf2147e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:05:13",
+ "usage": {
+  "input": 164567,
+  "output": 11676,
+  "seconds": 94
+ },
+ "cost_usd": 0.891788,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 645.0,
+   "sales_prev_ttm_cr": 570.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 167.0,
+   "sales_growth_latest_quarter": 0.0844155844155845,
+   "opm_pct": 85.0,
+   "industry": "Exchange and Data Platform",
+   "broad_industry": "Capital Markets",
+   "market_value_rank": 577
+  },
+  "left_out": [
+   "the end of T2 (it runs to 142,437 characters)",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106846370",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106719756",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-30",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106606140",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106521528",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-29",
+    "title": "Investor presentation",
+    "doc_id": "106834628",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709839",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — General Updates for Board of Directors of Indian Gas Exchange Limited an associate company of Indian Energy Exchange Limited at its meeting held on December 02, 2025, has provided its approval to start the process of Initial Public Offering.",
+    "doc_id": "106459689",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "Press Release — a press release dated December 03, 2025, titled \"IEX POWER MARKET UPDATE, NOVEMBER'25\".",
+    "doc_id": "106460100",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "Press Release — a press release dated January 05, 2026, titled \"IEX POWER MARKET UPDATE, 9MFY 26, Q3FY 26 AND DECEMBER'25 \".",
+    "doc_id": "106487644",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX Shares Rise Ahead of APTEL Hearing on CERC Market Coupling Norms. The response from the Company is awaited.",
+    "doc_id": "106488878",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX Shares Rise Ahead of APTEL Hearing on CERC Market Coupling Norms. The response from the Company is attached.",
+    "doc_id": "106489214",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned NSE, IGX in talks to launch India's first natural gas futures contract. The response from the Company is awaited.",
+    "doc_id": "106492520",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX shares recover 7% from day's low as CERC seeks more time on withdrawal of coupling order. The response from the Company is awaited.",
+    "doc_id": "106492589",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — General Updates about CERC Corrigendum dated January 8, 2026 .",
+    "doc_id": "106492617",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned NSE, IGX in talks to launch India's first natural gas futures contract. The response from the Company is attached.",
+    "doc_id": "106492747",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX shares recover 7% from day's low as CERC seeks more time on withdrawal of coupling order. The response from the Company is attached.",
+    "doc_id": "106492810",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Indian Energy Exchange Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511067",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Unaudited Financial Results for the Quarter Ending December 31, 2025\".",
+    "doc_id": "106511326",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"IEX POWER MARKET UPDATE, JANUARY 26\".",
+    "doc_id": "106517716",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX shares fall 4% as APTEL dismisses firm's plea in market coupling case. The response from the Company is awaited.",
+    "doc_id": "106533732",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company, APTEL Order dated February 13, 2026, in the matter of appeal filed by the Company challenging the CERC Suo Moto order pertaining to the implementation of Market Coupling of Day Ahead Market of Power Exchanges",
+    "doc_id": "106534278",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX shares fall 4% as APTEL dismisses firm's plea in market coupling case. The response from the Company is attached.",
+    "doc_id": "106534604",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates Name Change of Wholly Owned Subsidiary Company from International Carbon Exchange Private Limited to ICX Private Limited w.e.f. February 18, 2026.",
+    "doc_id": "106539085",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "Press Release — a press release dated March 05, 2026, titled \"IEX Power Market Update, February 26 \".",
+    "doc_id": "106549958",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 18, 2026 has accorded its in principle approval to explore the business opportunity of establishing a Coal Exchange.",
+    "doc_id": "106560254",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Press Release — a press release dated April 06, 2026, titled \"IEX Power Market Update, FISCAL 26, Q4FY 26 & March 26.\".",
+    "doc_id": "106579810",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Annual Disclosure Requirements For Large Entities'. We wish to inform that Indian Energy Exchange Limited (the Company) does not qualify as Large Corporate as on March 31, 2026 (Financial Year 2025-2026)",
+    "doc_id": "106588606",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX shares fall 6% after CERC releases draft notification on market coupling norms. The response from the Company is awaited.",
+    "doc_id": "106593909",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-20",
+    "title": "News Verification — The Exchange has sought clarification from Indian Energy Exchange Limited with respect to recent news item captioned IEX shares fall 6% after CERC releases draft notification on market coupling norms. The response from the Company is attached.",
+    "doc_id": "106594273",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Outcome of Board Meeting — Indian Energy Exchange Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106598319",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Press Release — a press release dated April 23, 2026, titled \"AUDITED FINANCIAL RESULTS FOR THE FINANCIAL YEAR AND FOURTH QUARTER ENDING MARCH 31, 2026\".",
+    "doc_id": "106598389",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106598438",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-05",
+    "title": "Press Release — a press release dated May 05, 2026, titled \"IEX Power Market Update, April 26\".",
+    "doc_id": "106609647",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — the incorporation of a wholly owned subsidiary company, Indian Coal Exchange Limited.",
+    "doc_id": "106650980",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-03",
+    "title": "Press Release — a press release dated Jun 03, 2026, titled \"IEX Power Market Update,May26\".",
+    "doc_id": "106653697",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Press Release — a press release dated July 03, 2026, titled \"IEX PowerMarket Update, Q1FY 27 and June 26\".",
+    "doc_id": "106685192",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Updates — 'Filing of DRHP of Indian Gas Exchange Limited , An Associate Company of Indian Energy Exchange Limited, with SEBI & BSE on July 14, 2026.'.",
+    "doc_id": "106698276",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Outcome of Board Meeting — Indian Energy Exchange Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106708157",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Press Release — a press release dated July 23, 2026, titled \"IEX Unaudited Financial Results for the Quarter ended June 30, 2026\".",
+    "doc_id": "106708185",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"IEX PowerMarket Update, July 26\".",
+    "doc_id": "106724250",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management about the appointment of Mr. Alok Kumar Jha as the Head-Business Development (Senior Vice President) categorized as the Senior Management Personnel of the Company with effect from August 13, 2026.",
+    "doc_id": "106741685",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"IEX POWER MARKET UPDATE, AUGUST 26\".",
+    "doc_id": "106768026",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "General Updates — General Updates about Submission of Application by Wholly Owned Subsidiary of the Company to the Coal Controller Organisation for Registration as a Coal Exchange.",
+    "doc_id": "106794016",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Press Release — a press release dated September 28, 2026, titled \"IEX EXPANDS ITS ENERGY MARKETS FOOTPRINT: SUBSIDIARY INDIAN COAL EXCHANGE LTD APPLIES FOR LICENCE WITH COAL CONTROLLER ORGANISATION\".",
+    "doc_id": "106796340",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Media Release on IEX Power Market Update, H1FY 27 Q2FY 27 and SEP'26. \".",
+    "doc_id": "106807749",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — General Updates about Receipt of Observation Letter from SEBI by Indian Gas Exchange Limited, An Associate Company of IEX, for its Proposed Initial Public Offering.",
+    "doc_id": "106815701",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Outcome of Board Meeting — Indian Energy Exchange Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106834594",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "Press Release — a press release dated October 29, 2026, titled \"Indian Energy Exchange Limited (IEX) Announces Unaudited Financial Results For the Half year and Second Quarter ended September 30, 2026.\".",
+    "doc_id": "106834620",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Updates — 'Code of Conduct under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106837165",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"IEX Power Market Update, October'26\".",
+    "doc_id": "106842075",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 30, 2026.",
+    "doc_id": "106874025",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "Updates — 'Change in RTA Corporate office address with effect from December 01, 2026.'.",
+    "doc_id": "106875304",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Updates — 'Intimation regarding Incorporation of Wholly Owned Subsidiary Company Indian Mineral Exchange Limited'.",
+    "doc_id": "106877684",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Press Release — a press release dated December 03, 2026, titled \"IEX PowerMarket Update, November'26.\".",
+    "doc_id": "106877914",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indian Energy Exchange runs India's largest power exchange. Distribution companies, industrial consumers, generators and traders buy and sell electricity on it, along with renewable energy and other certificates. The company earns a per-unit transaction fee, which management puts at about four paise per unit for electricity, plus treasury income on its own funds and on member funds. In the quarter to September 2026, transaction fees made up 77% of standalone revenue, admission and annual fees 3% and other income 20%. By trading volume in H1 FY27, the Real-Time Market was 41%, the Day-Ahead Market 35%, the Term-Ahead Market 14%, green markets 7% and certificates 3%. The company also owns ICX, a small issuer of international renewable energy certificates, holds 47.3% of the Indian Gas Exchange as an associate, and has set up a coal exchange and a mineral exchange as subsidiaries.",
+  "new": [
+   {
+    "name": "Indian Coal Exchange",
+    "kind": "business_line",
+    "what": "The Ministry of Coal notified Coal Exchange Rules on 4 June 2026. IEX incorporated Indian Coal Exchange Ltd as a wholly owned subsidiary in June 2026, and the subsidiary applied for a licence with the Coal Controller Organisation in September 2026. Under the rules, existing e-auction platforms, including Coal India's, must stop within six months of the first coal exchange starting, so their volume would move to exchanges. The planned exchange would be a physical-delivery spot market that also handles clearing and settlement.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board in-principle approval 18 March 2026; subsidiary incorporated 1 June 2026; licence applied for 25 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the opportunity size for Coal Exchanges in the first year itself could be about 100 million tonnes",
+     "market": "About 120 million tonnes now traded through e-auctions and marketplaces, rising to about 250-300 million tonnes by 2035; the presentation shows a 250 MT spot market by FY35."
+    },
+    "numbers_note": "No fee rate, revenue or investment figure is given. Management says only that exchange fees will be higher than what e-auction platforms charge.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give market volumes (about 100 MT in year one, 250 MT by FY35) but no fee per tonne and no expected market share, so the business cannot be sized against ₹645 crore of sales. It also has to share the market with any other licensed coal exchange.",
+    "earnings_effect": "Not stated. Management says exchange fees will be higher than those of e-auction platforms, because exchanges also do physical and financial settlement.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Recently in September, Indian Coal Exchange Limited applied for a license with Coal Controller Organisation, CCO, the regulatory body for coal exchanges."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, the market size as on date is 120 million tonnes, and it can increase to almost about 250-300 million tonnes by 2035"
+     },
+     {
+      "doc": "T2",
+      "quote": "The fees in case of exchanges will be definitely higher than what MSTC and Mjunction are charging."
+     }
+    ],
+    "watch": "The licence has not yet been granted, the fee rate is unknown, and other exchanges may also apply, so both timing and market share are unproven."
+   },
+   {
+    "name": "Indian Mineral Exchange",
+    "kind": "business_line",
+    "what": "The Ministry of Mines has notified final regulations for a mineral exchange. The presentations list iron, bauxite, limestone and manganese as the minerals covered. IEX's board considered the matter on 30 November 2026, and the company incorporated Indian Mineral Exchange Ltd as a wholly owned subsidiary on 3 December 2026. Nothing more has been built or applied for yet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Draft rules noted in July 2026; final regulations noted in October 2026; subsidiary incorporated 3 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no market size, volume or fee for a mineral exchange.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Further in line with the Government’s vision of bringing transparency in trades of all commodities, Ministry of Mines has also notified final regulations for a mineral exchange."
+     },
+     {
+      "doc": "T1",
+      "quote": "This development is being explored and should provide us with another diversification opportunity."
+     }
+    ],
+    "watch": "This is only an incorporated shell so far, with no licence, market size or business plan stated."
+   },
+   {
+    "name": "Real-Time Market (RTM) becoming the largest segment",
+    "kind": "product",
+    "what": "The RTM was launched in 2020 and has grown at about 30-35% a year. It is now IEX's largest electricity segment and has overtaken the Day-Ahead Market for two quarters running. Renewable variability drives its use, and its transaction fee is the same as the DAM's. Its growth slowed to 10.5% in Q2 FY27 from 41% in FY26, though monthly RTM volume reached a record in November 2026.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "June 2020",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 16.5,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "my gut feeling is that it will definitely grow at a rate of 25 to 30 percent in the time to come",
+     "market": null
+    },
+    "numbers_note": "The growth figure is RTM volume growth in H1 FY27 (32.5 BU). RTM was 41% of electricity volume in H1 FY27. No revenue split by segment is given.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "RTM is already about 41% of electricity volume, and transaction fees are about 77% of standalone revenue at the same fee per unit as the DAM. Its share of sales is therefore already well over 25%.",
+    "earnings_effect": "Neutral per unit. Management says the transaction fee is the same in DAM and RTM, so a shift between them does not matter to revenue. Market coupling of the RTM is seen as harder, which protects this volume.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The RTM segment continued to demonstrate strong growth with nearly 42% share in electricity volume at IEX, surpassing the share of the DAM segment for the second quarter in succession."
+     },
+     {
+      "doc": "T1",
+      "quote": "Transaction fee same in both DAM and RTM."
+     }
+    ],
+    "watch": "RTM growth slowed to about 10% in Q2 FY27, and CERC has kept an enabling provision to couple the RTM later."
+   },
+   {
+    "name": "Merchant battery storage, FDRE, CfD and VPPA participants",
+    "kind": "customer_class",
+    "what": "New kinds of sellers and buyers are coming onto the exchange. These include merchant battery storage (BESS) owners such as Juniper, ACME and Adani, who buy cheap solar-hour power and sell in the evening peak. They also include firm-and-dispatchable renewable (FDRE) projects that sell their surplus, a 500 MW SECI contract-for-difference pilot, and CERC's December 2025 VPPA guidelines, which name exchanges as the place where VPPA power is sold. The first merchant BESS trade took place on IEX in January 2026. Management says the majority of India's roughly 4 GW of commissioned battery capacity is merchant.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First merchant BESS trades in January 2026; VPPA guidelines December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "CEA target of 37 GW/147 GWh of BESS by FY32; about 22 GW of FDRE awarded; 2-hour BESS arbitrage of Rs 6.70/kWh in FY27 (April-October)"
+    },
+    "numbers_note": "No volume or revenue from these participants is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give capacity targets and arbitrage spreads but no traded volume from these participants, so their share of sales cannot be sized.",
+    "earnings_effect": "Not stated. They add volume at the standard fee.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In a big positive start for BESS in the country earlier this month, we witnessed the first merchant BESS trades at IEX from Juniper Green Energy Limited, the largest operating BESS asset till date in the country."
+     },
+     {
+      "doc": "T1",
+      "quote": "Similarly, on the BESS, if you see, out of the capacity which has been commissioned till now, about 4 gigawatt of capacity which is there in the country, majority of that capacity is created under merchant route."
+     }
+    ],
+    "watch": "Management itself calls the life of the arbitrage 'a million-dollar question', and expects it to last for perhaps 3-5 years."
+   },
+   {
+    "name": "Pending products: Green RTM, Peak DAM/RTM, Term-Ahead contracts up to 11 months",
+    "kind": "product",
+    "what": "IEX has asked CERC to approve three products: a green real-time market, peak-hour DAM and RTM contracts aimed at battery and pumped-storage sellers, and an extension of Term-Ahead contracts from 3 to 11 months. The 11-month extension would let it compete for volume now traded on the DEEP portal. CERC has reserved orders on Green RTM and peak contracts. The 11-month petition has been pending for more than two years. None has been launched.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "11-month TAM petition filed more than two years ago; peak contract petition filed during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Long-duration contracts: another 15-20 billion units; DEEP platform trades about 40 BU"
+    },
+    "numbers_note": "Management gives about four paise per unit as the electricity fee. IEX's TAM market share is about 35%.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "15-20 BU at about four paise per unit is about ₹60-80 crore if IEX took all of it. At IEX's roughly 35% TAM share, it is about ₹21-28 crore, or 3-4% of ₹645 crore of sales. Green RTM and peak contracts are not sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With regard our product pipeline, we continue to await approval from the CERC on our petitions to extend the Term-Ahead Market contract from 3 months to 11 months; to introduce the Green RTM contract; and third, with regard to introduction of Peak DAM and Peak RTM segments."
+     },
+     {
+      "doc": "T4",
+      "quote": "See, for long-duration contract, the market size can be another 15 billion, 20 billion units."
+     }
+    ],
+    "watch": "Approval timing rests wholly with CERC, which management says has been slow. TAM is a low-share segment where IEX holds only about 35%."
+   },
+   {
+    "name": "Carbon credit certificate trading",
+    "kind": "product",
+    "what": "Emission-intensity targets have been notified for seven industrial sectors, and the Bureau of Energy Efficiency has issued draft trading procedures. Certificates are to be traded on power exchanges, and IEX has filed a petition with CERC for approval to trade them. The expected start has slipped: in July, management said BEE wanted to begin by 1 October 2026. In October, the procedures were still in draft and the approval was pending.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Targets notified during FY26; IEX petition filed by October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Laid Foundation for Trading of Carbon Credit Certificates on Power Exchanges Expectedly in FY’27",
+     "market": "Seven sectors with a combined baseline of 480 million tons CO2 equivalent in FY24, targeted to fall to 465.3 million tons by FY27"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No certificate volume or fee is stated. In January 2026, management said it is very difficult to estimate the opportunity at this stage.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In conjunction, IEX has filed a petition with the CERC for approval of carbon credit certificate trading on the exchanges."
+     },
+     {
+      "doc": "T2",
+      "quote": "In fact, BEE has said that they want to start it by 1st of October 2026."
+     }
+    ],
+    "watch": "The start date has already slipped, and the volume and fee are unknown. IEX's experience with REC certificates shows such markets can be thin."
+   },
+   {
+    "name": "ICX – international renewable energy certificate (I-REC) issuer",
+    "kind": "business_line",
+    "what": "ICX Private Limited, renamed in February 2026, is the sole local issuer of I-RECs in India. It earns registration and issuance fees. I-REC issuance tripled in FY26, but revenue is still small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2022",
+    "numbers": {
+     "revenue_cr": 2.3,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": 20.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I think a growth of almost about 20%-25% in the revenues would happen",
+     "market": null
+    },
+    "numbers_note": "FY26 revenue was ₹7.7 crore and PAT ₹4.7 crore; H1 FY27 profit was ₹2.7 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "FY26 revenue of ₹7.7 crore growing at 20-25% a year would be about ₹15 crore in three years, which is roughly 2% or less of a sales base of ₹645 crore or more.",
+    "earnings_effect": "Profitable: PAT of ₹4.7 crore on ₹7.7 crore of revenue in FY26, but immaterial to group profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Revenue for ICX in Q2 FY27 stood at INR2.3 crores, higher by 20.8% on a year-on-year basis."
+     },
+     {
+      "doc": "T1",
+      "quote": "ICX, there we are only doing the registry of I-RECs and there I think a growth of almost about 20%-25% in the revenues would happen."
+     }
+    ],
+    "watch": "Growth depends on hourly time-stamping and on SBTi accepting I-RECs, neither of which has happened yet."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "CERC's draft regulation for market coupling of the Day-Ahead Market would make Grid India the single price-discovery operator, which could let rival exchanges compete for DAM volume. IEX's appeals to APTEL and the Supreme Court were held premature. No final regulation has been issued, and management expects implementation to take 1.5-2 years after it is.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Meanwhile, CERC issued draft regulation for market coupling in the month of April, and proposed Grid India as the market coupling operator."
+   },
+   {
+    "condition": "A weak El Niño monsoon pushed power demand and exchange prices up in H1 FY27. Exchange volume grew 12.7% in Q2, but some DAM buying moved to bilateral and term contracts.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the first half of FY27, power demand grew 10.2% Y-o-Y to touch 897 billion units."
+   },
+   {
+    "condition": "Wide gaps between solar-hour and evening power prices make merchant battery storage profitable, which brings new buy and sell volume to the exchange.",
+    "kind": "new_technology",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In the first half of fiscal, prices during solar hour touched an average of INR2.3 per unit pushing up arbitrage opportunity to over INR6.5 per unit for both 2-hour, 2 cycles per day and 4-hour, 1 cycle per day battery storage systems and providing further opportunity for addition of BESS capacity."
+   },
+   {
+    "condition": "A new option lets obligated buyers pay money instead of buying renewable energy certificates, which has cut REC trading sharply. Management says RECs are no longer a significant revenue source.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "In Q2 FY27, 15.3 lakhs Renewable Energy Certificates were traded, considerably lower than 44 lakhs certificates traded over the same quarter in FY26."
+   },
+   {
+    "condition": "Late Payment Surcharge (LPSC) rules require generators to offer un-requisitioned surplus power on exchanges, adding sell-side volume. Cleared URS volume in H1 FY27 already exceeded the whole of FY26.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Cleared Vol: 8.0 BUs (FY26), 8.4 BUs (H1 FY’27)"
+   }
+  ],
+  "summary": "IEX remains essentially a single-business company: a power exchange earning a fee of about four paise per unit, with sales of ₹645 crore over the last four quarters. The most meaningful 'new' element inside the core business is the Real-Time Market. Launched in 2020, it is now about 41% of volume, but its growth slowed to about 10% in Q2 FY27, and it earns the same fee as the older Day-Ahead Market. Genuinely new businesses are at an early stage. A coal exchange subsidiary has applied for a licence, with a stated market of about 100 MT in year one and 250-300 MT by 2035 but no fee or revenue guidance. A mineral exchange subsidiary was only incorporated on 3 December 2026. Pending products (Green RTM, peak contracts, 11-month TAM) still await CERC approval; the long-duration contract alone could add perhaps 3-4% of sales on the stated 15-20 BU market and IEX's TAM share. Carbon credit trading has slipped past its October 2026 target. ICX, the I-REC issuer, is profitable but contributes only about ₹2 crore of revenue a quarter. New participants such as merchant batteries, FDRE projects, CfDs and VPPAs add liquidity but are not sized, and none of the new lines has stated revenue large enough to move earnings yet. The main unproven points are licence and product approval timing, coal exchange fees and competition, and the market-coupling regulation that could erode IEX's 99% share of the Day-Ahead Market.",
+  "nothing_new_because": null
+ }
+}

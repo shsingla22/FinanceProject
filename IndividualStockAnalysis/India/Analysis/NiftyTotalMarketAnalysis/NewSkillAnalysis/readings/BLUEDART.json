@@ -1,0 +1,879 @@
+{
+ "symbol": "BLUEDART",
+ "stamp": "556a7d072fc62d84f51117b02e0f5685",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:05",
+ "usage": {
+  "input": 90749,
+  "output": 10061,
+  "seconds": 79
+ },
+ "cost_usd": 0.564216,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 6581.0,
+   "sales_prev_ttm_cr": 5920.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1774.0,
+   "sales_growth_latest_quarter": 0.14525500322788898,
+   "opm_pct": 16.0,
+   "industry": "Logistics Solution Provider",
+   "broad_industry": "Transport Services",
+   "market_value_rank": 554
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-08",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733136",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628368",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534669",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106434197",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106866147",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106724339",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "Updates — 'Press Release - Blue Dart wins Golden Peacock Award for Excellence in Corporate Governance at 2025 London Global Convention'.",
+    "doc_id": "106448564",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106453201",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106484218",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Updates — 'Blue Dart Unveils Its First-Ever India Delivery Trends Outlook India on the Move 2025.'.",
+    "doc_id": "106494483",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \" Blue Dart Unveils Its First-Ever India Delivery Trends Outlook India on the Move 2025. \".",
+    "doc_id": "106494487",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Blue Dart Express Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106513593",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Blue Dart Express Ltd. Announces Q3 FY26 Financial Results with Sales Clocking atRs. 16,162 Million\".",
+    "doc_id": "106513699",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106569275",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106576481",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Intimation of IT Security incident'.",
+    "doc_id": "106587106",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Resignation — Resignation of Mr Prakash Krishnaji Apte as Chairman of the company w.e.f. April 13, 2026.",
+    "doc_id": "106587651",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Cessation — Cessation of Mr Prakash Krishnaji Apte as Non- Executive Independent Director of the company w.e.f. April 13, 2026.",
+    "doc_id": "106587652",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106588740",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Outcome of Board Meeting — Blue Dart Express Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106616090",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-09",
+    "title": "Press Release — a press release dated May 09, 2026, titled \"Blue Dart Express Limited Delivers VoY Growth in FV2025-26, Driven by Ecommerceand B2B Surface Momentum\".",
+    "doc_id": "106616091",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106665562",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106693721",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106693745",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Resignation — Resignation of Mr Mr. Florian Ulrich Bumberger (DIN: 09045904) as Non- Executive Director of the company w.e.f. July 10, 2026.",
+    "doc_id": "106693751",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106708680",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Blue Dart Express Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719873",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106719902",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — a press release dated July 31, 2026, titled \"Press Release \".",
+    "doc_id": "106719908",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"Press Release announcing 'Rakhi Express Offers' on Domestic and International Shipments\".",
+    "doc_id": "106736714",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106760561",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "General Updates — The Business Responsibility and Sustainability Report of the Company for the financial year 2025-26, is attached.",
+    "doc_id": "106760572",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106781028",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106781029",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Resignation — Resignation of Mr. Balfour Manuel as Managing Director of the company w.e.f. close of business hours of November 29, 2026.",
+    "doc_id": "106781032",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106781033",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-16",
+    "title": "Press Release — a press release dated September 16, 2026, titled \"Please find enclosed herewith Press Release being issued by the Company announcing Planned Leadership Transition; R.S. Subramanian to Succeed Balfour Manuel as Managing Director . \".",
+    "doc_id": "106782184",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106789105",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation — Resignation of Mr Charles Simon Dobbie as Non- Executive Director of the company w.e.f. September 25, 2026.",
+    "doc_id": "106789107",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Cessation — Cessation of Ms Kavita Nair as Independent Director of the company w.e.f. September 25, 2026 on account of completion of her second term of the office as an Independent Director",
+    "doc_id": "106789110",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 23, 2026.",
+    "doc_id": "106789111",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106789115",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — Clarification Letter",
+    "doc_id": "106789218",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106790118",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Press Release — a press release dated September 30, 2026, titled \"General Price Increase Effective January 1st, 2027\".",
+    "doc_id": "106802889",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106804753",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-06",
+    "title": "Press Release — a press release dated October 06, 2026, titled \"Blue Dart and NCRTC Sign MoU to Explore Express Parcel Movement on the Delhi-Meerut Namo Bharat Corridor\".",
+    "doc_id": "106808759",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 09, 2026.",
+    "doc_id": "106812417",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Cessation — Cessation of Mr Mr. Tushar Gunderia as Company Secretary & Compliance Officer of the company w.e.f. October 09, 2026.",
+    "doc_id": "106812421",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Appointment — Appointment of Mr. Rabindra Purohit as Company Secretary & Compliance Officer of the company w.e.f. October 10, 2026.",
+    "doc_id": "106812422",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106812423",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Press Release — a press release dated October 09, 2026, titled \"Blue Dart Expands Delivery Reach into Deeper Pockets Through India Post Partnership\".",
+    "doc_id": "106812856",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106813084",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106813086",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Press Release — a press release dated October 26, 2026, titled \"Blue Dart Launches International Parcel Connect to Enable India s Global E-commerce Aspirations\".",
+    "doc_id": "106828649",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Blue Dart Delivers More Smiles for Less this Diwali with Special Domestic and International Shipping Offers\".",
+    "doc_id": "106841462",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Blue Dart Express Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850551",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled \"Financial Results For The Quarter And Half Year Ended September 30, 2026\".",
+    "doc_id": "106850579",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Appointment — Appointment of Mr Charles Simon Dobbie as an Additional Director (Non-Executive and Non-Independent)of the company w.e.f. November 30, 2026.",
+    "doc_id": "106865929",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Press Release — a press release dated November 20, 2026, titled \"Blue Dart Connects Srinagar to India and the World Through Its Express Network\".",
+    "doc_id": "106867428",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106871836",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106872790",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — - Intimation Of ESG Rating By NSE Sustainability Ratings And Analytics Limited.",
+    "doc_id": "106876151",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 03, 2026.",
+    "doc_id": "106877716",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-12-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106877717",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Blue Dart Express sells time-definite express delivery across India: documents, small parcels and heavier B2B shipments, carried on its own fleet of six Boeing 757-200 and two Boeing 737-800 freighters, on commercial airline belly space, and on a ground network of about 2,600 facilities. It reports a single segment, Express Logistics. Management splits revenue roughly 60% 'air' (fastest multimodal products) and 40% 'ground'. By customer, revenue is about 70% B2B and 30% B2C, and B2C is almost entirely e-commerce. Documents and cards for banks and financial services are 10-15% of revenue and no longer growing. Sales for the four quarters to September 2026 were ₹6,581 crore, up about 11%, with a consolidated EBITDA margin near 17% in the latest quarter.",
+  "new": [
+   {
+    "name": "eCommerce Lite Surface (ground e-commerce)",
+    "kind": "product",
+    "what": "This is a lower-priced ground delivery product for light e-commerce parcels. It sits alongside Blue Dart's older air e-commerce service. It has been the company's fastest-growing product and now makes up about 12% of revenue. In the latest call the CFO said e-commerce stays a growth driver but is not a full focus area, and total e-commerce revenue grew only a little over 10% in Q1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ground services began in 2008. Management has called e-com light surface the main growth driver over the last several quarters.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 12,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Blue Dart estimates its share of outsourced/3PL e-commerce at about 12-13%"
+    },
+    "numbers_note": "The 12% share is FY2026: e-commerce was 29.7% of revenue, split about 17% air and 12% surface. The 25% growth is revenue growth in Q3 FY26 (26% by shipments). Ground e-commerce grew about 30% in Q1 and Q2 FY26.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "It is already about 12% of FY26 revenue. If it keeps growing near 25% while the company grows about 10%, it would reach roughly 15-18% of sales in three years.",
+    "earnings_effect": "Management says all products earn broadly similar percentage margins. Revenue per kilo is lower on ground than on air.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So between air and surface, it would be like 17% to 12%"
+     },
+     {
+      "doc": "T3",
+      "quote": "So like I mentioned, the e-com light surface would have grown by about 26% in terms of shipments or 25% in terms of revenue and surface at about 22% in terms of shipments."
+     },
+     {
+      "doc": "T1",
+      "quote": "And within e-commerce, the e-commerce surface has been having highest rates of growth within our portfolio."
+     }
+    ],
+    "watch": "Growth slowed in Q1 FY27, and management says it will not chase e-commerce volume against larger mass-market players."
+   },
+   {
+    "name": "Surface B2B express and the new Pataudi ground hub",
+    "kind": "capacity",
+    "what": "Ground B2B express has grown much faster than air for several years. It is now about 28.6% of revenue and is driven partly by the auto sector. The company opened a flagship green integrated ground hub at Pataudi, Haryana. It is partly for growth and partly to consolidate older sites, and is said to cover up to nine years of growth on that lane. Further hubs around Bengaluru, Chennai and Mumbai are being studied, but they are a few quarters away.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The Pataudi hub was unveiled in Q2 FY26 and operationalized in Q3 FY26 (October-December 2025).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 28.6,
+     "growth_pct": 14,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "28.6% is ground B2B's share of revenue in Q3 FY26. 14% is ground B2B revenue growth in Q1 FY27. Standalone capex was about ₹120 crore in FY26, and management expects ₹100-150 crore a year.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Ground B2B is already about 28.6% of revenue and is growing faster than the company as a whole.",
+    "earnings_effect": "Margins are similar to air in percentage terms. Ground costs are largely variable, so management does not expect a dramatic gain in profitability from it.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "The company operationalized its flagship green integrated hub at Pataudi, Haryana, enhancing linehaul connectivity, network efficiency and service reliability across North India."
+     },
+     {
+      "doc": "T1",
+      "quote": "but ground B2B has also grown by about 14%."
+     },
+     {
+      "doc": "T3",
+      "quote": "Largely, the surface -- I mean, all the products, be it B2C or B2B, would carry similar level of margins, whether it is air -- carried on air or ground, in terms of percentage to revenue."
+     }
+    ],
+    "watch": "Growth on ground pulls down revenue per kilo, so profit may not rise much faster than sales."
+   },
+   {
+    "name": "International Parcel Connect",
+    "kind": "product",
+    "what": "This is a B2C cross-border parcel service launched in October 2026, powered by DHL eCommerce. It starts with shipments from India to the United States. It targets D2C brands, marketplace sellers and SMEs that want something cheaper than premium express but better than postal options.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 26, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or target for the service.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F049",
+      "quote": "announced the launch of International Parcel Connect, its B2C cross-border parcel shipping service."
+     },
+     {
+      "doc": "F049",
+      "quote": "Powered by DHL eCommerce, it combines Blue Dart’s capabilities and customer support in India with an established international parcel network, offering Standard and Expedited delivery options and shipment visibility."
+     }
+    ],
+    "watch": "It covers only one destination so far, and nothing shows how much revenue it can bring in."
+   },
+   {
+    "name": "India Post last-mile partnership",
+    "kind": "partnership",
+    "what": "This is an MoU with India Post to deliver Blue Dart shipments to Tier III and Tier IV towns and remote locations through the postal network. It extends Blue Dart's reach without building its own facilities there. The expanded coverage will be introduced in phases.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "October 9, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volumes or revenue are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F046",
+      "quote": "Shipments to these additional locations will be delivered through India Post’s network, complementing Blue Dart’s infrastructure."
+     },
+     {
+      "doc": "F046",
+      "quote": "The expanded coverage will be introduced in a phased manner."
+     }
+    ],
+    "watch": "Service quality on India Post's network may not match Blue Dart's premium promise."
+   },
+   {
+    "name": "Digital Account Opening platform",
+    "kind": "product",
+    "what": "This is an online onboarding platform that lets businesses, especially small ones, open an account and start shipping within minutes. It supports the company's push for SME and long-tail customers.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "2025 (announced in the November 2025 call)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is an onboarding tool, and no revenue attributable to it is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "the launch of a Digital Account Opening platform enabling businesses of all sizes to"
+     },
+     {
+      "doc": "T4",
+      "quote": "We have seen even earlier this year, in the last quarter itself, we have launched a Digital Account Opening platform and we saw a very good response."
+     }
+    ],
+    "watch": "The 'very good response' has not been quantified in customers or revenue."
+   },
+   {
+    "name": "Namo Bharat rail corridor parcel movement (NCRTC MoU)",
+    "kind": "partnership",
+    "what": "This is an MoU with the National Capital Region Transport Corporation to explore moving express parcels on the Delhi-Ghaziabad-Meerut regional rail corridor. The two parties are still assessing volumes, station facilities and commercial terms.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "October 6, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "It is an exploratory MoU for one 82 km corridor, which is a transport option within an existing region rather than a new revenue stream.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F041",
+      "quote": "has signed a Memorandum of Understanding (MoU) with the National Capital Region Transport Corporation (NCRTC) to explore the movement of express parcels on the Delhi–Ghaziabad–Meerut Namo Bharat corridor."
+     }
+    ],
+    "watch": "It is only a study, and no feasible solution has been agreed yet."
+   },
+   {
+    "name": "Drone deliveries",
+    "kind": "technology",
+    "what": "Drone last-mile deliveries are operating in Gurugram. They are presented as a technology and sustainability initiative.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Shown in the 2026 investor presentations",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no scale or revenue figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "drones are currently operational for deliveries in Gurugram"
+     }
+    ],
+    "watch": "It appears to be a single-city pilot with no stated economics."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-26",
+    "kind": "partnership",
+    "with": "DHL eCommerce (group company)",
+    "what": "International Parcel Connect, a B2C cross-border parcel service from India to the US",
+    "opens": "Lower-priced international e-commerce shipping for D2C brands and SMEs",
+    "value_cr": null,
+    "doc": "F049",
+    "quote": "Powered by DHL eCommerce, it combines Blue Dart’s capabilities and customer support in India with an established international parcel network, offering Standard and Expedited delivery options and shipment visibility."
+   },
+   {
+    "date": "2026-10-09",
+    "kind": "mou",
+    "with": "India Post",
+    "what": "Delivery of Blue Dart shipments through India Post's network",
+    "opens": "Reach into Tier III and Tier IV towns and remote locations",
+    "value_cr": null,
+    "doc": "F046",
+    "quote": "Shipments to these additional locations will be delivered through India Post’s network, complementing Blue Dart’s infrastructure."
+   },
+   {
+    "date": "2026-10-06",
+    "kind": "mou",
+    "with": "National Capital Region Transport Corporation (NCRTC)",
+    "what": "Exploring express parcel movement on the Namo Bharat regional rail corridor",
+    "opens": "A possible rail transport option within the National Capital Region",
+    "value_cr": null,
+    "doc": "F041",
+    "quote": "has signed a Memorandum of Understanding (MoU) with the National Capital Region Transport Corporation (NCRTC) to explore the movement of express parcels on the Delhi–Ghaziabad–Meerut Namo Bharat corridor."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Industry consolidation is expected to allow better pricing",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "I think overall, given the consolidation that has happened, there would be a better opportunity to realize better price points to charge for the value being delivered."
+   },
+   {
+    "condition": "A general price increase of 9-12% takes effect from January 2027. The earlier January 2026 increase realized more than 4%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F039",
+    "quote": "The price increase across Blue Dart’s domestic portfolio will range from 9% to 12%, depending on the product and customer shipping profile."
+   },
+   {
+    "condition": "Fuel prices (Brent/ATF and diesel) rose sharply from March 2026. Fuel surcharges passed the increase through, which lifted reported yields.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "April, May, June were characterized by that as we have a fuel price -- fuel surcharge mechanism, the fuel surcharge went up, helped us to neutralize the impact of fuel price increase."
+   },
+   {
+    "condition": "New labour codes raised employee costs, with a ₹44 crore exceptional charge in Q3 FY26",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "The year also saw a dynamic cost and regulatory environment, including the implementation of the wage code and related changes across labor and security frameworks."
+   },
+   {
+    "condition": "Customers are shifting from air to faster ground services, which lowers revenue per kilo",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "And again, as the ground becomes more and more efficient, the difference between air and ground can be not more than, say, 24 or at almost 48 hours depending on the lane."
+   }
+  ],
+  "summary": "Little at Blue Dart is truly new. Its growth comes from ground products it has run for years, which are now a large and fast-growing part of sales. Ground e-commerce (eCommerce Lite Surface) was about 12% of FY26 revenue and grew about 25-30% through FY26. Ground B2B is about 28.6% of revenue and grew 14% in Q1 FY27, supported by the new Pataudi hub. On those trends, ground e-commerce could reach roughly 15-18% of sales in three years. Management says these products earn similar percentage margins to air but lower revenue per kilo, so they lift revenue more than profit. Truly new items are recent and unsized: the International Parcel Connect cross-border service with DHL eCommerce, the India Post last-mile MoU, the NCRTC rail-corridor MoU and drone deliveries in Gurugram. None has any stated revenue. The near-term earnings driver is pricing rather than new business: a 9-12% general price increase from January 2027 and a more consolidated industry. In the latest call, management attributed most of Q1 FY27 growth to pricing rather than volume, and said e-commerce grew only a little over 10% and is not a full focus area.",
+  "nothing_new_because": null
+ }
+}

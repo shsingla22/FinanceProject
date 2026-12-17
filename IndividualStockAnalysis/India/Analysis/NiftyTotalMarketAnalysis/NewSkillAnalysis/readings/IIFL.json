@@ -1,0 +1,965 @@
+{
+ "symbol": "IIFL",
+ "stamp": "7908035919b2aaefee754db46cb3e307",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:06:27",
+ "usage": {
+  "input": 131552,
+  "output": 10720,
+  "seconds": 87
+ },
+ "cost_usd": 0.740608,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 15284.0,
+   "sales_prev_ttm_cr": 11292.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 4246.0,
+   "sales_growth_latest_quarter": 0.2847201210287442,
+   "opm_pct": 27.0,
+   "industry": "Non Banking Financial Company (NBFC)",
+   "broad_industry": "Finance",
+   "market_value_rank": 309
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106825375",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106713904",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613454",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-28",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106509339",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-15",
+    "title": "Investor presentation",
+    "doc_id": "106818686",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-18",
+    "title": "Investor presentation",
+    "doc_id": "106748573",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-18",
+    "title": "General Updates — Notice sent to eligible debenture holders regarding Call Option of privately placed Debnetures.",
+    "doc_id": "106448889",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-26",
+    "title": "Outcome of Board Meeting — Board meeting held on November 26, 2025 to consider and approve the public issue of secured, rated, listed, redeemable non-convertible debentures.",
+    "doc_id": "106454800",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Outcome of Board Meeting — Finance Committee meeting held today i.e., December 11, 2025 whereby the terms and conditions of issuance of debt instruments in the form of senior, unsecured, listed, rated, redeemable Non-Convertible Debentures on a private placement basis were approved",
+    "doc_id": "106465945",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Press Release — a press release dated December 16, 2025, titled \"S&P Upgrades IIFL Finances Outlook to Positive On Recovering Market Share in Gold Loans; 'B+/B' Ratings Affirmed\".",
+    "doc_id": "106469321",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Outcome of Board Meeting — IIFL Finance Limited has informed the Exchanges regarding Outcome of Board Meeting dated December 19, 2025.",
+    "doc_id": "106472808",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"IIFL Finance Limited Designates Former RBI Deputy Governor Mr. B. P. Kanungo as Chairperson of the Board.\"",
+    "doc_id": "106472823",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Outcome of Finance Committee Meeting held on December 22, 2025.",
+    "doc_id": "106474256",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Outcome of Board Meeting — Outcome of Finance Committee meeting held on December 22, 2025.",
+    "doc_id": "106474261",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Action(s) initiated or orders passed — order passed by Goods and Services Tax Department, Delhi and the details of such order is annexed herewith.",
+    "doc_id": "106486413",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Outcome of Board Meeting — IIFL Finance Limited has submitted to the Exchange, the financial results for the quarter and nine months ended December 31, 2025.",
+    "doc_id": "106504730",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Press Release — a press release dated January 22, 2026, titled \"IIFL Finance Q3FY26 Results update\".",
+    "doc_id": "106504747",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Change in Management — Change in Management",
+    "doc_id": "106504756",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned IIFL Finance Q3 Results: Stock tanks 15% despite sharp surge in Gold loans; Here's why. The response from the Company is awaited.",
+    "doc_id": "106504811",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned IIFL Finance Q3 Results: Stock tanks 15% despite sharp surge in Gold loans; Here's why. The response from the Company is attached.",
+    "doc_id": "106504983",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Change in Management — change in Senior Management Personnel of the Company",
+    "doc_id": "106513912",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Issue of Securities — We hereby inform the exchange regarding the Finance Committee Meeting held on February 12, 2026 whereby the Committee approved the Issue Size, Shelf Prospectus and Tranche I Prospectus.",
+    "doc_id": "106533084",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by RBI.",
+    "doc_id": "106534975",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 24, 2026 with respect to issuance of Non-Convertible Debentures on Private Placement basis",
+    "doc_id": "106543390",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned Piramal Finance and IIFL in exploratory talks for an MFI deal: Sources. The response from the Company is awaited.",
+    "doc_id": "106549394",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-04",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned Piramal Finance and IIFL in exploratory talks for an MFI deal: Sources. The response from the Company is attached.",
+    "doc_id": "106549468",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — conclusion of the Special Audit",
+    "doc_id": "106573467",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Change in Management — IIFL Finance Limited informs the Exchanges about the Change in the Senior Management Personnel of the Company w.e.f. April 2, 2026.",
+    "doc_id": "106578797",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — IIFL Finance Limited has informed the Exchanges regarding Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604093",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Press Release — a press release dated April 29, 2026, titled \"Strong Q4FY26 Performance: PAT at &#8377;623 Cr, up 24% QoQ; AUM crosses &#8377;1.08 lakh Cr.\"",
+    "doc_id": "106604103",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 29, 2026.",
+    "doc_id": "106604114",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "Appointment — Appointment of Mr Vinay Agrawal as Other of the company w.e.f. April 29, 2026.",
+    "doc_id": "106604144",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "General Updates — IIFL Finance Limited has informed the Exchanges about Acquisition of Xtracap Fintech India Private Limited by IIFL Fintech Private Limited, wholly-owned subsidiary of Company.",
+    "doc_id": "106606702",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — IIFL Finance Limited has informed the Exchanges regarding disclosure under Regulation 30 of SEBI LODR Regulations, 2015.",
+    "doc_id": "106619522",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — re-purchase and cancellation of Senior Secured Fixed Rate Notes under the USD 1,000,000,000 Global Medium Term Note Programme by IIFL Finance Limited.",
+    "doc_id": "106621031",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 15, 2026 approving issuance of Perpetual Debt Instruments on Private Placement basis",
+    "doc_id": "106624758",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Action(s) taken or orders passed — intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106626326",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — additional information required under Industry Standards Note on Regulation 30 of the SEBI Listing Regulations.",
+    "doc_id": "106633749",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — filing of Offering Circular with India International Exchange (IFSC) Limited and NSE IFSC Limited.",
+    "doc_id": "106640826",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Resignation — Resignation of Mr Amlan Singh as Head of Operations and Customer Service of the company w.e.f. Jun 02, 2026.",
+    "doc_id": "106652687",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106652779",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — pricing of senior, secured, fixed rate notes",
+    "doc_id": "106654336",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — uploading of Pricing Supplement as a part of Global Medium Term Note Programme.",
+    "doc_id": "106660267",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — IIFL Finance Limited has informed the Exchanges regarding update on Acquisition of Xtracap Fintech India Private Limited by IIFL Fintech Private Limited (formerly known as IIFL Open Fintech Private Limited), wholly-owned subsidiary of IIFL Finance Limited.",
+    "doc_id": "106662393",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Clarification on Agenda Item relating to Fund Raising",
+    "doc_id": "106670327",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 27, 2026, for raising of funds.",
+    "doc_id": "106678356",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on June 27, 2026 to increase limit under section 180 of Companies Act, 2013",
+    "doc_id": "106678357",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Cessation — cessation of Mr. Kapish Jain as Chief Financial Officer of the company w.e.f. June 26, 2026.",
+    "doc_id": "106678358",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-27",
+    "title": "Appointment — Appointment of Mr. Vikas Jain as Chief Financial Officer of the company w.e.f. June 27, 2026.",
+    "doc_id": "106678359",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — Letter to Members in relation to Notice of the 31st Annual General Meeting and Annual Report for the Financial Year 2025-26.",
+    "doc_id": "106682471",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "General Updates — Business Responsibility and Sustainability Report for FY 2025-26.",
+    "doc_id": "106682528",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — the approval of pricing and other terms and conditions of the Fixed Rate Senior Secured Notes under GMTN Programme",
+    "doc_id": "106685057",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "General Updates — uploading of supplemental offering circular and pricing supplement as a part of Global Medium Term Note Programme.",
+    "doc_id": "106694278",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 22, 2026.",
+    "doc_id": "106706512",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Press Release\".",
+    "doc_id": "106706540",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Cessation — Cessation of Mr Amit Sharma as Business Head - Unsecured Lending, Senior Management Personnel of the company w.e.f. July 22, 2026.",
+    "doc_id": "106706550",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "General Updates — re-purchase and cancellation of Senior Secured Fixed Rate Notes under the Global Medium Term Note Programme by IIFL Finance Limited.",
+    "doc_id": "106706664",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 24, 2026.",
+    "doc_id": "106755099",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Initiation of Tax Litigation w.r.t. Material Subsidiary of the Company and Update on Tax Litigation of the Company.",
+    "doc_id": "106755100",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106771686",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned Fairfax plans IIFL Finance exit to fund IDBI Bank bid. The response from the Company is awaited.",
+    "doc_id": "106774792",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "News Verification — The Exchange has sought clarification from IIFL Finance Limited with respect to recent news item captioned Fairfax plans IIFL Finance exit to fund IDBI Bank bid. The response from the Company is attached.",
+    "doc_id": "106775987",
+    "opened": false
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company",
+    "doc_id": "106779344",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106779359",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Change in Management — Change in Senior Management Personnel of the Company.",
+    "doc_id": "106803855",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106803873",
+    "opened": false
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting",
+    "doc_id": "106818664",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Press Release — a Press Release dated October 15, 2026.",
+    "doc_id": "106818678",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106818713",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Acquisition — Acquisition of India Infoline Foundation, Section 8 company.",
+    "doc_id": "106818720",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106827859",
+    "opened": false
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 10, 2026.",
+    "doc_id": "106854200",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Preferential issue — issuance of securities through Preferential issue.",
+    "doc_id": "106854208",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Increase in Authorised Capital — increase in Authorised Capital.",
+    "doc_id": "106854210",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Agreements — IIFL Finance Limited has informed the Exchange that the Company has entered into Subscription Agreements in relation to Issuance of Securities though Preferential Issue.",
+    "doc_id": "106854226",
+    "opened": true
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-11-10",
+    "title": "Press Release — a press release dated November 10, 2026, titled \"IIFL Finance to Raise &#8377;6,414 Crores ($686 million) in One of the Largest Primary Private Equity Infusions in a Listed Indian NBFC, Led by Blackstone and the Promoters.\".",
+    "doc_id": "106854255",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106869288",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-11-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106869298",
+    "opened": false
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "General Updates — General Updates",
+    "doc_id": "106873449",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IIFL Finance is a retail-focused non-bank lender. It lends against gold, homes and property, and to small businesses and microfinance borrowers through 5,091 branches, mostly in underserved small-town India. Its consolidated loan book (AUM) was ₹1,24,268 crore at September 2026. By share of AUM, gold loans are 52.9%, home loans 27.2%, MSME loans 9.6% and microfinance 7.6%. The book is about 90% secured. Gold loans are run in the listed parent, home loans and property loans in IIFL Home Finance (about 80% owned), and microfinance in IIFL Samasta Finance. The documents do not split sales by segment; trailing four-quarter sales were ₹15,284 crore.",
+  "new": [
+   {
+    "name": "Blackstone-led primary equity infusion of ₹6,414 crore",
+    "kind": "partnership",
+    "what": "On November 10, 2026 the board approved a preferential issue. Blackstone is to put in ₹5,000 crore of primary equity for about 16% fully diluted. The co-promoters are to invest ₹1,264 crore through warrants. The company says this lifts the parent's capital adequacy from about 17% to about 30%. That matters because management said the parent lacked the capital to keep its fast-growing gold book on balance sheet.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval and subscription agreements on 2026-11-10; EGM scheduled for 2026-12-04",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 6414,
+     "capex_cr": null,
+     "target": "raise the capital adequacy ratio from ~17% to ~30%",
+     "market": null
+    },
+    "numbers_note": "₹6,414 crore is the total raise as stated: Blackstone ₹5,000 crore plus promoters ₹1,264 crore. This is equity capital, not revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is capital, not a revenue line. Its effect on sales runs through how much faster the parent can grow gold and MSME loans on its own books, and the documents do not quantify that.",
+    "earnings_effect": "Management said return on equity can dip temporarily after an equity raise and should catch up within a quarter or two. The dilution is about 16% for Blackstone alone.",
+    "evidence": [
+     {
+      "doc": "F070",
+      "quote": "Blackstone, the world’s largest alternative asset manager, to infuse ₹5,000 crores ($535 million) of primary equity for approximately 16% fully diluted stake, a sign of the scale and significance of the partnership"
+     },
+     {
+      "doc": "T1",
+      "quote": "To tell you candidly, we don't have enough capital and we need -- so our capital adequacy is not adequate to meet -- to keep everything on the books."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, what will happen is if we do equity raise, it can be a bit low temporarily for IIFL Finance or the NBFC, the parent company."
+     }
+    ],
+    "watch": "The issue still needs shareholder approval and in-principle approval from the stock exchanges, and the exchanges have sought a clarification on it (F073)."
+   },
+   {
+    "name": "Gold loan rebound after the embargo",
+    "kind": "business_line",
+    "what": "Gold loans were already the core business. After the earlier regulatory embargo ended, the book recovered and grew 90% year on year to ₹65,729 crore. It is now 52.9% of group AUM and 93% of the parent's book. This, not a new business, is what drives current profit growth.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Resumed after the embargo, about two years before the October 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 90,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "As gold loan growth moderates, we expect home loans and secured MSME lending to gain momentum.",
+     "market": null
+    },
+    "numbers_note": "The 90% is year-on-year AUM growth. AUM of ₹65,729 crore is 52.9% of loan AUM; the gold share of sales is not stated. Gold loan yield is 18.72%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Gold loans are already 52.9% of group AUM. They also make up 93% of the parent's book, which produced ₹2,034 crore of the group's ₹3,390 crore quarterly interest income.",
+    "earnings_effect": "The highest-yielding secured product at 18.7%. Losses have been minimal, but gold-loan gross NPAs rose from 0.61% to 0.90% in the quarter.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Gold Loans: Gold loan AUM surged to ₹65,729 Cr, up 90% YoY and 13% QoQ, emerging as the primary growth driver."
+     },
+     {
+      "doc": "T1",
+      "quote": "We remain conscious on the significant portion of recent growth has come from the gold loans."
+     }
+    ],
+    "watch": "A sharp fall in gold prices could push up NPAs, and competition is intensifying."
+   },
+   {
+    "name": "Secured MSME loans against property in the parent company",
+    "kind": "product",
+    "what": "The parent has rebuilt its MSME lending around secured loans against property. These are mid-sized loans to small businesses in smaller towns, at about 13.8% yield, replacing older 18-19% yield lending. Management calls it a new business and says it will be the parent's second product after gold. Separately, group secured MSME AUM is ₹11,596 crore, most of it in the home finance subsidiary.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Described as a new business on the January 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 17,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "As gold loan growth moderates, we expect home loans and secured MSME lending to gain momentum.",
+     "market": null
+    },
+    "numbers_note": "Parent secured MSME (LAP) AUM is ₹1,584 crore, and parent MSME AUM is ₹1,936 crore (2.8% of the parent book). That MSME AUM rose from ₹1,661 crore to ₹1,936 crore quarter on quarter, which is the roughly 17% growth figure. Revenue is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹1,584 crore at a 13.8% yield implies interest of roughly ₹219 crore a year, about 1.4% of ₹15,284 crore of sales. At the current quarterly growth this could reach 2-5% in three years. The documents give no target.",
+    "earnings_effect": "Lower yield than the old MSME book. Management argues credit costs and collection costs are also lower and says there has been no delinquency so far.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "So, these are SMEs, and these are priority sector lending from smaller towns. And in fact, this is a new business, so if you really remember, our historical portfolio had 18%-19% yield."
+     },
+     {
+      "doc": "T2",
+      "quote": "I think the LAP or secured MSME is another product which will be there in our listed company."
+     },
+     {
+      "doc": "P1",
+      "quote": "As gold loan growth moderates, we expect home loans and secured MSME lending to gain momentum."
+     }
+    ],
+    "watch": "The book is young, and its credit quality through a downturn is unproven."
+   },
+   {
+    "name": "Home finance pivot to higher-yield affordable housing",
+    "kind": "customer_class",
+    "what": "IIFL Home Finance has exited prime lending and the problem micro-LAP book. It is refocusing on affordable and emerging-segment home loans and LAP at higher yields under a new CEO, and all 38 new branches are affordable-focused. Affordable disbursements roughly doubled from about ₹400 crore in Q1 to about ₹790 crore in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Strategy reset from late FY26 after the ARC sale of legacy pools",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We had guided growth of 18% to 20% on AUM, we'll be well within that because we are already at 8% after two quarters.",
+     "market": null
+    },
+    "numbers_note": "Home finance AUM is ₹43,070 crore. Incremental yield is 11.8% against a portfolio yield of 11.4%. Affordable yield is about 12.5-12.6%.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Home loans are already 27% of AUM. The documents do not size the affordable portion's revenue, only quarterly disbursements of about ₹790 crore.",
+    "earnings_effect": "Higher incremental yield. Management targets a 16-18% ROE for home finance next year, against about 9% now.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "On branches, we have added 38 branches, new branches. So we were at about 311, now we are 350. All the branches are in affordable."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes. In Q2, we have disbursed affordable now almost about INR790 crores. In quarter 1, it was about INR400 crores."
+     }
+    ],
+    "watch": "Home loan portfolio yield is still falling, and management could not reconcile the gap on the call."
+   },
+   {
+    "name": "AI-led operating model",
+    "kind": "technology",
+    "what": "The company is deploying AI in several areas. These include voice AI for gold-loan sales, AI credit memos for over 85% of SME LAP applications, AI fraud detection across gold branches, and collections analytics. Management reports about 30% productivity gains in the processes where it has been applied.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Pilots through FY26; scaling targeted for Q3-Q4 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a target of below 0.3% at scale",
+     "market": null
+    },
+    "numbers_note": "The target refers to voice AI acquisition cost as a percentage of loan value.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a cost tool, not a revenue line. Opex to average AUM has fallen from 4.0% to 3.3%.",
+    "earnings_effect": "Lower operating and credit costs. Management expects opex to trend down over two to three years.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the processes where we have applied this, we have seen about 30% improvement in the productivity."
+     },
+     {
+      "doc": "P1",
+      "quote": "Voice AI is live in gold-loan sales, with acquisition cost below 1% of loan value in the pilot and a target of below 0.3% at scale."
+     }
+    ],
+    "watch": "Management itself called the benefits a black box with a wide range."
+   },
+   {
+    "name": "Xtracap Fintech acquisition (supply chain finance)",
+    "kind": "acquisition",
+    "what": "IIFL Fintech, a wholly owned subsidiary, acquired 89.69% of Xtracap Fintech, a supply chain finance company that is in a scale-up phase. It adds to IIFL's existing ₹352 crore supply chain finance book.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approved 2026-04-30; completed by 2026-06-12",
+    "numbers": {
+     "revenue_cr": 7.03,
+     "revenue_period": "FY ended March 31, 2025",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Turnover of ₹7.03 crore is about 0.05% of ₹15,284 crore of sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F027",
+      "quote": "The target entity is engaged in the business of Supply Chain Financing. The turnover of the target entity for the financial year ended March 31, 2025, is ₹7.03 Crore."
+     },
+     {
+      "doc": "F038",
+      "quote": "Consequently, IIFL Fintech holds 89.69% of the paid-up share capital of Xtracap, and, accordingly, Xtracap stands classified as a step-down subsidiary of the Company."
+     }
+    ],
+    "watch": "The business is too small to matter unless it is scaled up a great deal."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-10",
+    "kind": "partnership",
+    "with": "Blackstone and the co-promoters",
+    "what": "A primary equity infusion of ₹6,414 crore through a preferential issue",
+    "opens": "Capital for the parent to grow gold and MSME loans on its own books",
+    "value_cr": 6414,
+    "doc": "F070",
+    "quote": "Blackstone, the world’s largest alternative asset manager, to infuse ₹5,000 crores ($535 million) of primary equity for approximately 16% fully diluted stake, a sign of the scale and significance of the partnership"
+   },
+   {
+    "date": "2026-06-12",
+    "kind": "acquisition",
+    "with": "Xtracap Fintech India Private Limited",
+    "what": "An 89.69% stake acquired through IIFL Fintech",
+    "opens": "A dedicated supply chain finance business",
+    "value_cr": null,
+    "doc": "F038",
+    "quote": "Consequently, IIFL Fintech holds 89.69% of the paid-up share capital of Xtracap, and, accordingly, Xtracap stands classified as a step-down subsidiary of the Company."
+   },
+   {
+    "date": "2026-10-15",
+    "kind": "partnership",
+    "with": "18 bank co-lending partners",
+    "what": "Co-lending and direct assignment with banks; the off-book AUM is ₹42,796 crore, 34% of the total",
+    "opens": "Capital-light growth in gold, home, MSME and microfinance loans",
+    "value_cr": 42796,
+    "doc": "T1",
+    "quote": "The 18 banks that are active co-lending partners now, many of these relationships have started recently"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher gold prices and tighter unsecured lending are pushing borrowers towards gold loans",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "One is the gold prices have increased the borrowing capacity of the households or the small businesses that have the collateral."
+   },
+   {
+    "condition": "Competition in gold loans is rising as new players enter",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But having said that, yes, competitive intensity is increasing."
+   },
+   {
+    "condition": "A draft IRDAI rule on insurance commissions could cut cross-sell income, mainly at the housing and microfinance subsidiaries",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So it will be at a -- PBT level will be around 5% or so, not 10% for us, maybe a little less than that."
+   },
+   {
+    "condition": "The new RBI gold loan framework, effective April 2026, caps LTV on consumption loans and requires income assessment above 75% LTV",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "In consumption loan, you cannot go beyond 75% LTV."
+   },
+   {
+    "condition": "Formal RBI co-lending regulations, effective January 2026, let co-lending scale",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So RBI has formalized and set very detailed regulations and procedures for co-lending."
+   }
+  ],
+  "summary": "Little at IIFL Finance is a genuinely new business. Its growth comes from the gold loan franchise recovering after the embargo: gold loan AUM is up 90% year on year to ₹65,729 crore and is now 53% of the book. Consolidated PAT reached ₹805 crore in Q2 FY27. The most important new development is the ₹6,414 crore primary equity raise led by Blackstone, announced in November 2026. The company says it lifts the parent's capital adequacy from about 17% to about 30%, which removes the capital constraint management openly admitted. It dilutes shareholders by roughly 16% or more and may depress ROE for a quarter or two. The adjacent growth lines are small today. These are secured MSME property loans in the parent (₹1,584 crore, about 1.4% of sales on stated yield arithmetic), the affordable-housing pivot in the home finance arm, and the small Xtracap supply chain finance acquisition (₹7 crore turnover). AI tools are cutting costs, with opex to AUM down to 3.3%. Still unproven: shareholder and exchange approval of the equity issue, gold-loan asset quality if gold prices fall, rising competition, and the hit from the draft insurance commission rules.",
+  "nothing_new_because": null
+ }
+}

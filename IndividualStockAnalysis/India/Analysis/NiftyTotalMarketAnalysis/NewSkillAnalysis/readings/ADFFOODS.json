@@ -1,0 +1,590 @@
+{
+ "symbol": "ADFFOODS",
+ "stamp": "51df4b5cce91c74a34bba192e6b0e5bc",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:00:12",
+ "usage": {
+  "input": 106327,
+  "output": 8815,
+  "seconds": 72
+ },
+ "cost_usd": 0.601608,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 756.0,
+   "sales_prev_ttm_cr": 602.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 201.0,
+   "sales_growth_latest_quarter": 0.2331288343558282,
+   "opm_pct": 19.0,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 1019
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857332",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724734",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633735",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106532098",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106848894",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106716240",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Disclosure of material issue — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106450900",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Resignation — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 - Resignation of Chief Financial Officer (Key Managerial Personnel) of the Company.",
+    "doc_id": "106465169",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Srinivas Ayyagari as Chief Financial Officer of the company w.e.f. February 03, 2026.",
+    "doc_id": "106518419",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we enclose herewith the Outcome of the Board Meeting held today i.e. on Tuesday, 3rd February, 2026.",
+    "doc_id": "106518438",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Intimation pursuant to Regulation 30(5) of SEBI (LODR) Regulations 2015 Intimation of Updated List of Key Managerial Personnel authorised to determine materiality of an event or information.",
+    "doc_id": "106518451",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we enclose herewith Press Release dated 3rd February, 2026.",
+    "doc_id": "106518455",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-19",
+    "title": "Press Release — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we enclose herewith Press Release dated 19th February, 2026.",
+    "doc_id": "106540373",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Resignation — Intimation pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015 - Resignation of Senior Management Personnel.",
+    "doc_id": "106547530",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-28",
+    "title": "Commencement of commercial production/operations — Intimation pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015 w.r.t. Commencement of commercial production at the Company s new Green Field manufacturing facility at Surat",
+    "doc_id": "106573105",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Amalgamation/Merger — Intimation under Regulation 30 of the SEBI (LODR) Regulations, 2015 w.r.t approval of Scheme of Amalgamation between ADF Foods (India) Limited and Telluric Foods Limited, subsidiaries of ADF Foods Limited through Fast Track route.",
+    "doc_id": "106578790",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we enclose herewith the Outcome of the Board Meeting held today i.e. on Wednesday, 13th May, 2026.",
+    "doc_id": "106621379",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Pursuant to Regulation 30 and 42 of SEBI (LODR) Regulations, 2015, Final dividend, if approved by the Shareholders at the 36th AGM, will be paid within 30 (thirty) days from the date of declaration of dividend.",
+    "doc_id": "106621414",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Acquisition — Intimation pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015 Acquisition of additional shares in the Wholly Owned Subsidiary of the Company, Telluric Foods (India) Limited.",
+    "doc_id": "106621434",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Acquisition — Intimation pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015 Additional Investment by way of equity in the Wholly Owned Subsidiary of the Company, ADF Foods Australia PTY Ltd.",
+    "doc_id": "106621438",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"ADF Foods Limited Reports Q4 and FY26 Financials\".",
+    "doc_id": "106621448",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 w.r.t Communication to shareholders regarding ''Second 100 days campaign - Saksham Niveshak'' launched by IEPFA.",
+    "doc_id": "106635689",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-06-08",
+    "title": "General Updates — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, please find enclosed a copy of letter dispatched to the shareholders holding shares in physical mode as a reminder to update KYC details, in compliance with SEBI Master Circular dated 6th February, 2026.",
+    "doc_id": "106657904",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106678684",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Effect(s) on listed entity due to changed regulatory framework applicable — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106683697",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "General Updates — Communication to shareholders w.r.t deduction of Tax at Source on Final Dividend for Financial Year ended 31st March, 2026.",
+    "doc_id": "106697789",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — Pursuant to Regulation 36(1)(b) of SEBI (LODR) Regulations, 2015, the Company has sent letters to shareholders w.r.t web-link including exact path of Annual Report for Financial Year 2025-26.",
+    "doc_id": "106702106",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we enclose herewith the Outcome of the Board Meeting held today i.e. on Wednesday, 29th July, 2026.",
+    "doc_id": "106716164",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Acquisition — Intimation pursuant to Regulation 30 of SEBI (LODR) Regulations 2015 Incorporation of a wholly owned step-down subsidiary in Ireland.",
+    "doc_id": "106716183",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"ADF Foods Limited Reports Q1 FY27 Financials\".",
+    "doc_id": "106716234",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 - Update on Litigation.",
+    "doc_id": "106745490",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation — Resignation of Ms Purvi Dwivedi as Other of the company w.e.f. August 21, 2026.",
+    "doc_id": "106753322",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106753344",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-10-02",
+    "title": "Press Release — Enclosed is the Press Release dated 2nd October, 2026",
+    "doc_id": "106805958",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 - Update on Litigation.",
+    "doc_id": "106813594",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Updates — ADF Foods Limited has informed the Exchange that The Board of Directors of the Company at their meeting scheduled to be held on Thursday, 5th November, 2026 will consider the declaration of Interim Dividend on the equity shares of the Company for the Financial Year ended 2026-27.",
+    "doc_id": "106838707",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — ADF Foods Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106848486",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Pursuant to Regulation 30 and 42 of SEBI (LODR) Regulations 2015, Interim Dividend will be paid within 30 (thirty) days from the date of declaration of dividend.",
+    "doc_id": "106848626",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"ADF Foods Limited Reports Q2 & H1 FY27 Financials\".",
+    "doc_id": "106848873",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "ADF Foods makes and exports prepared Indian foods: frozen breads and snacks, ready-to-eat and ready-to-cook curries and rice, pickles, chutneys, pastes and spices. It sells mainly to the South Asian diaspora in North America, the UK and Europe, the Middle East and Asia-Pacific, through brands such as Ashoka (₹308 crore in FY26), Camel and Aeroplane. It also sells to mainstream US and German shoppers under Truly Indian and to Indian consumers under ADF Soul. In FY26 processed foods were 85% of revenue and US/UK agency distribution of other companies' brands was 15%. Own brands are about 70-75% of sales, B2B and private label about 20-25%, and frozen food is over 40%. Consolidated FY26 revenue was ₹683.2 crore at a 19.1% EBITDA margin. Trailing four-quarter sales to September 2026 were ₹756 crore.",
+  "new": [
+   {
+    "name": "Truly Indian mainstream brand in the US",
+    "kind": "customer_class",
+    "what": "Truly Indian sells Indian food to non-Indian mainstream shoppers, as opposed to the diaspora customers ADF has always served. It was launched in the US market in 2024. It grew from more than 2,000 US stores in February 2026 to more than 3,500 by November 2026, with listings at Costco, Whole Foods, Albertsons-Safeway, Kroger, Meijer and Sprouts, and it has won industry awards. Management says that over the long term it can become a bigger brand than Ashoka.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Launched in the US mainstream market in 2024; the brand began earlier in Germany (2016).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "run-rate stated May 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "anywhere between INR75 crores to INR80 crores on Truly Indian for this year (FY27), if everything goes well",
+     "market": "the US population of about 300 million, against the 5-6 million South Asians that Ashoka serves"
+    },
+    "numbers_note": "In May 2026 management put the brand at about US$4-4.5 million. At 85 per US$ (the documents give no rate) that is about ₹34-38 crore. Store count is from T1/P1.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The FY27 target of ₹75-80 crore is about 9% of the revised FY27 guidance of ₹850 crore. The brand has 'grown like 3x, 4x' and is growing faster than the company, so about three years out it should be above 10% of sales. Reaching that is not guaranteed.",
+    "earnings_effect": "Gross margin is higher than Ashoka's (65-70% versus 60-65% for frozen), but the brand is in an investment phase with heavy marketing. In February 2026 management expected combined parent-plus-subsidiary breakeven in about 18 months and subsidiary-level breakeven after 3 years. It currently pulls consolidated margin below the standalone margin.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Truly Indian maintained its strong momentum in the US mainstream market. The brand is now present across more than 3,500 stores in the United States, with new listings secured in marquee retail chains including Kroger, Meijer and Sprouts."
+     },
+     {
+      "doc": "T3",
+      "quote": "I mean our estimate is if everything goes well, we are looking at anywhere between INR75 crores to INR80 crores on Truly Indian for this year."
+     },
+     {
+      "doc": "T4",
+      "quote": "So when you add up both the margins of both the companies, we will see a breakeven happening in about 18 months. If you look at it just on a subsidiary level, then you will see a breakeven after 3 years."
+     }
+    ],
+    "watch": "No current revenue figure has been disclosed beyond the May 2026 run-rate. Profitability depends on repeat purchase holding up as marketing support continues for about three more years."
+   },
+   {
+    "name": "Surat greenfield frozen-food plant",
+    "kind": "capacity",
+    "what": "This is a new 10,000 MT per year frozen-food plant at Surat, against roughly 38,000 MT of total group capacity. Commercial production began on 28 March 2026. It adds new frozen bread lines, and a further line due in Q3 FY27 can make pizza bases. Utilisation of the installed lines was about 15% in Q2 FY27. Management targets 35-40% utilisation by March 2027 and full use by about FY30.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 28 March 2026 (Q4 FY26).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 90,
+     "target": "INR40 crores to INR50 crores contribution from the Surat facility in this fiscal year; at full capacity 'a little under INR300 crores in terms of top line'",
+     "market": null
+    },
+    "numbers_note": "Full-capacity revenue is stated differently across documents: 'upwards of INR200 crores' and 'INR200 crores to INR250 crores' (T3), 'a little under INR300 crores' (T2), and ₹250-275 crore in the presentations (P1/P2). Capex is ₹90 crore for Phase 1. About ₹40-45 crore of group capex remains this year.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Full capacity of ₹250-275 crore is reached in about FY30. Roughly three years out, with partial ramp-up, that is a large slice of a company with ₹756 crore trailing sales, and about 20% of the ₹1,250 crore total capacity revenue management cites.",
+    "earnings_effect": "At full capacity, management expects margins similar to the existing plants. Until then, low utilisation and added depreciation (Phase 2 lines in Q3/Q4) weigh on margins. Management says operating leverage comes as the plant scales.",
+    "evidence": [
+     {
+      "doc": "F009",
+      "quote": "The said facility has a potential installed capacity of 10,000 MT per annum and an investment of approximately Rs. 90 crore in Phase 1."
+     },
+     {
+      "doc": "T1",
+      "quote": "But at an average for Q2, I am glad to say we utilized about 15% of the capacity of the installed lines."
+     },
+     {
+      "doc": "T2",
+      "quote": "So the Surat factory, as we've mentioned, at full capacity it will be a little under INR300 crores in terms of top line."
+     }
+    ],
+    "watch": "Ramp-up depends on new products winning repeat orders and on shipping capacity. Utilisation is still only 15%, and management's own revenue-at-capacity figures vary."
+   },
+   {
+    "name": "ADF Soul domestic Indian brand (including new A2 Gir cow ghee)",
+    "kind": "product",
+    "what": "ADF Soul is a 'better-for-you' packaged food brand for urban Indian consumers. It sells olive-oil pickles, chutneys, frozen breads and snacks through e-commerce, quick commerce and modern trade in Mumbai, Pune and Bangalore. The brand has been reset with a new team and strategy. In Q2 FY27 it entered ghee with an A2 Gir cow danedar ghee. It is ADF's only meaningful presence in its home market.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Launched in 2024; the ghee launch was in Q2 FY27.",
+    "numbers": {
+     "revenue_cr": 0.5,
+     "revenue_period": "per month, stated February 2026",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹50 lakh per month = ₹0.5 crore per month.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹0.5 crore a month is about ₹6 crore a year, under 1% of ₹756 crore trailing sales. No target is stated.",
+    "earnings_effect": "Investment phase. Management says Soul 'will require investment'.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "But at the moment, Soul is in -- only in the Bombay markets and in limited channels, and we are doing about INR50 lakhs in our sales into the market."
+     },
+     {
+      "doc": "T2",
+      "quote": "On the Soul brand, yes, it's been a little slow. It's not happened the way Truly Indian has grown."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, we launched A2 Gir Cow Danedar Ghee, prepared using the traditional bilona process."
+     }
+    ],
+    "watch": "Management admits the brand has lagged. It remains tiny and loss-making for brand-building, with no proof yet that the reset works."
+   },
+   {
+    "name": "European push through a new Ireland subsidiary",
+    "kind": "geography",
+    "what": "The board approved a wholly owned step-down subsidiary in Ireland, under ADF Foods UK, to support growth in Europe and get closer to that market. The company has added UK and Europe teams and recently launched Truly Indian frozen products in Germany. Management expects the region to grow at a high double-digit rate, helped by FTAs.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 29 July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "that region also growing at a high double digit for us",
+     "market": null
+    },
+    "numbers_note": "A February 2026 analyst question put Europe at roughly 30% of sales. Management did not confirm that figure.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, investment or target figure is given for the new Ireland entity or the incremental European business.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F023",
+      "quote": "inter alia considered and approved the incorporation of a wholly owned step-down subsidiary in Ireland to support the Company’s growth plans in Europe."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we will be -- and you will see over the next few quarters and going forward that region also growing at a high double digit for us."
+     }
+    ],
+    "watch": "The entity was 'to be incorporated' at filing. Europe is an existing market, so it is unclear how much growth is truly incremental."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-06",
+    "what": "New retail listings for Truly Indian at major US mainstream grocery chains",
+    "customer": "Kroger, Meijer, Sprouts",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "with new listings secured in marquee retail chains including Kroger, Meijer and Sprouts."
+   },
+   {
+    "date": "2026-05-14",
+    "what": "Entry into Costco in Australia",
+    "customer": "Costco Australia",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "We have already entered in Costco in Australia."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": "T1",
+   "quote": "Our order book remains strong, providing healthy visibility for the coming quarters."
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-19",
+    "kind": "partnership",
+    "with": "Fourth Partner Energy Limited",
+    "what": "25-year power purchase agreement for 2 MW of hybrid wind and solar power at the Nadiad plant",
+    "opens": "Renewable power for a large part of Nadiad's needs (about 70% per P1). This is a cost and ESG step, not a new business.",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "has entered into a 25-year Power Purchase Agreement (“PPA”) with Fourth Partner Energy Limited to procure 2 MW hybrid renewable power (wind and solar) for its manufacturing facility at Nadiad, Gujarat."
+   },
+   {
+    "date": "2026-10-02",
+    "kind": "partnership",
+    "with": "CleanMax Enviro Energy Solutions Limited",
+    "what": "EPC contract for a 950 KWp company-owned rooftop solar plant at Surat",
+    "opens": "About 46% of the Surat plant's energy from on-site solar. This is a cost step, not a new business.",
+    "value_cr": null,
+    "doc": "F028",
+    "quote": "The plant is expected to meet approximately 46% of the Surat facility's energy requirements through renewable power generated and consumed on site."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "West Asia conflict has disrupted shipping. GCC sales (just under 15% of revenue) were hit 80-85% at the worst point, containers and vessels are scarce, and transit times and freight rates are sharply higher. Partly because of this, FY27 revenue guidance was cut from ₹925-1,000 crore (May) to ₹900 crore+ (July) to about ₹850 crore (November).",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The transit which used to be seven days, 10 days has now gone up to 35, 40 days for the Middle East."
+   },
+   {
+    "condition": "Higher ocean freight costs cut consolidated margin by about 3% in Q1 FY27. The company is now passing about 65-75% of the increase on to customers.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "So on consolidated level, our number is roughly around 3%, which is getting impacted on because of freight."
+   },
+   {
+    "condition": "An additional US import tariff of about 10% is still in place. Earlier tariffs produced a US$2.08 million refund, part of which helped Q1 and Q2 margins. A trade deal could lower the tariff.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Right now, the tariff we are paying, additional tariff we are paying is about 10% on our products."
+   },
+   {
+    "condition": "The PLI marketing incentive (about ₹16 crore a year, roughly 2% of sales) ends after FY27. Management says lower brand spend as a share of sales will offset it.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "this is the last year for which we will have the PLI."
+   },
+   {
+    "condition": "Demand for convenient, authentic Indian food is growing, including among mainstream Western consumers.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Demand remained resilient across our international markets, supported by growing preference for convenient, authentic Indian foods."
+   }
+  ],
+  "summary": "Most of ADF Foods is an established exporter of Indian foods to the diaspora. The two things that are genuinely new and sizeable are the Truly Indian mainstream brand in the US and the new Surat frozen-food plant. Truly Indian is now in 3,500+ US stores and targets ₹75-80 crore in FY27, about 9% of the ₹850 crore guidance, and could pass 10% of sales within about three years. It is still in a loss-making investment phase, with combined breakeven guided for around mid-2027. Surat cost about ₹90 crore and can add ₹250-275 crore of revenue at full capacity around FY30, roughly a fifth of the ₹1,250 crore total capacity. It ran at only 15% utilisation in Q2 FY27 and is guided to ₹40-50 crore this year. ADF Soul in India (about ₹6 crore a year) and a new Ireland subsidiary for Europe are small or unsized. Against these, shipping disruption in West Asia, higher freight, US tariffs and the end of PLI in FY27 are headwinds. Management has already cut FY27 revenue guidance from ₹925-1,000 crore to about ₹850 crore while holding to high-teens EBITDA margins.",
+  "nothing_new_because": null
+ }
+}

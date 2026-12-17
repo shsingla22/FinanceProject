@@ -156,18 +156,18 @@ From the documents:
 - *call of 7 Aug 2026* — “So at this moment, I will not say it is completely behind, but it is definitely relaxed and we got an extension of time, and we also learned how to meet those type of requirements.”
 - *call of 20 Nov 2026* — “I think the key driver for this is around demand, which is likely to go up by 2x from 270 gigawatts, 450 gigawatts.”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 8 May 2026 | MD: announced, not yet effective | TK Sridhar takes over from Sanjeev Sharma (internal); Managing Director. end of term | 80 |
 | 6 Oct 2026 | CFO: announced, not yet effective | Suneel Kumar Munaga takes over from TK Sridhar (internal); Chief Financial Officer and Key Managerial Personnel. moved to another role in the company or group | 25 |
 
-From the filings: “Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders' approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders' approval.”
+From the filings: “Based on the recommendation of the Nomination and Remuneration Committee, the Board has unanimously approved the proposal to seek shareholders’ approval for the appointment of Mr. TK Sridhar (DIN: 06960804) as the Managing Director of the Company, with effect from January 1, 2027, for a term of 5 consecutive years, subject to shareholders’ approval.”
 
 ## A newer company
 

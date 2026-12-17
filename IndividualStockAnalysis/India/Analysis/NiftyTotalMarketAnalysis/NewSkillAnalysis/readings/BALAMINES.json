@@ -1,0 +1,666 @@
+{
+ "symbol": "BALAMINES",
+ "stamp": "1e06a5868f754842215cd3c6e0ff0d2f",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:59",
+ "usage": {
+  "input": 74581,
+  "output": 14537,
+  "seconds": 117
+ },
+ "cost_usd": 0.589064,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1650.0,
+   "sales_prev_ttm_cr": 1365.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 468.0,
+   "sales_growth_latest_quarter": 0.3724340175953078,
+   "opm_pct": 22.0,
+   "industry": "Specialty Chemicals",
+   "broad_industry": "Chemicals & Petrochemicals",
+   "market_value_rank": 699
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106853547",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106637995",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448683",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106843775",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715536",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Balaji Amines Limited has submitted to the Exchange, the Financial Results for the Quarter and Half Year ended September 30, 2025.",
+    "doc_id": "106435647",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Board meeting held on November 10, 2025.",
+    "doc_id": "106435703",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release in connection with the Unaudited Financial Results of the Company for the Quarter and Half Year ended 30th September, 2025\".",
+    "doc_id": "106437222",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated.",
+    "doc_id": "106453337",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "General Updates — Intimation of Receipt of Eligibility Certificate under Package Scheme of Incentives-2013 for Unit-4, at Plot No. F-104, Chincholi MIDC, Taluka Mohol, District Solapur.",
+    "doc_id": "106490323",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Balaji Amines Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511080",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — a press release dated January 30, 2026, titled \"Press Release in connection with Un-audited Financial Results of the Company for the Quarter and Nine Months Ended 31.12.2025\".",
+    "doc_id": "106512797",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — Intimation of Cancellation of Plant Visit Scheduled on 13th March, 2026.",
+    "doc_id": "106552876",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — Intimation Under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106555990",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-08",
+    "title": "General Updates — Intimation Regarding Reconstitution and Change in name of Internal Audit Firm.",
+    "doc_id": "106583992",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "General Updates — Intimation of Resignation of Senior Management Personnel of the Company.",
+    "doc_id": "106588565",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-27",
+    "title": "General Updates — Intimation under Regulations 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106601323",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Balaji Amines Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106621168",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — Recommendation of Final Dividend of Rs. 11/- per equity share for FY2025-26",
+    "doc_id": "106621207",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release titled \"Press Release in connection with the Audited Financial Results of the Company for the Quarter and Year Ended 31st March, 2026\".",
+    "doc_id": "106622068",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Cessation — Intimation Regarding Resignation of Mr. Pardeepsingh Rameshsingh Watwani Senior Management Personnel of the Company''s Material Subsidiary viz. Balaji Speciality Chemicals Limited w.e.f. May 15, 2026.",
+    "doc_id": "106625404",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Commencement of commercial production/operations — Intimation of Commissioning of Commercial Production of New Dimethyl Ether (DME) Plant and Press Release.",
+    "doc_id": "106631203",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Submission of BRSR Report For Financial Year 2025-26'.",
+    "doc_id": "106664511",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Balaji Amines Limited has submitted to the Exchange, Results for the Quarter Ended 30th June, 2026",
+    "doc_id": "106712278",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — Press Release in connection with Un- Audited Financial Results of the Company for the Quarter Ended 30th June, 2026.",
+    "doc_id": "106712522",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Commencement of commercial production/operations — Commencement of Commercial Production of Acetonitrile (ACN) Plant with Advanced Technology under Expansion and Modernisation Programme.",
+    "doc_id": "106791247",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — Intimation of Completion of Tenure of Mr. Rajendrakumar Mohanprasad Tapadiya, Independent Director of the Balaji Speciality Chemicals Limited, a Material Subsidiary of the Company.",
+    "doc_id": "106798625",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30(2) read with Regulation 30(6) of, and sub-para 20 of Para A of Part A of Schedule III of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106804527",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Disclosure under Regulation 30(2) read with Regulation 30(6) of, and sub-para 20 of Para A of Part A of Schedule III of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106804531",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — Disclosure under Regulation 30(2) read with Regulation 30(6) of, and sub-para 20 of Para A of Part A of Schedule III of the SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106804541",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Balaji Amines Limited has submitted to the Exchange, Financial Results for the Quarter and Half Year Ended 30th September, 2026",
+    "doc_id": "106840361",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — \"Press Release in connection with Un-Audited Financial Results of the Company for the Quarter and Half Year Ended 30th September, 2026\".",
+    "doc_id": "106841414",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Action(s) initiated or orders passed — Disclosure under Regulation 30 (2) read with Para A(20) of Part A of Schedule III of the SEBI (Listing Obligations and Disclosure Requirement Regulations) 2015.",
+    "doc_id": "106842554",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Regulation 30 of SEBI (Listing Obligation and Disclosure Requirements) Regulations, 2015- Intimation of Grant of Licence to Manufacture, sale or for distribution of drugs namely Propylene Glycol IP and Propylene Glycol USP.",
+    "doc_id": "106873031",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "Cessation — Intimation of Resignation of Senior Management Personnel of the Company w.e.f. November 30, 2026.",
+    "doc_id": "106874725",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Balaji Amines makes aliphatic amines (methylamines, ethylamines and others), amine derivatives (DMAC, DMA HCl, DMU, choline chloride) and specialty chemicals (morpholine, acetonitrile, DMF, NMP, DMC, propylene glycol and, from 2026, DME). Its customers are mainly pharmaceutical and agrochemical companies, with paints, resins, solvents, rubber, oil and gas and EV-battery uses alongside. In Q2 FY27, consolidated sales volume was 24,491 tonnes: 6,525 t of amines, 8,974 t of amine derivatives and 8,992 t of specialty chemicals. The company does not state revenue by segment. It also owns a 55% subsidiary, Balaji Speciality Chemicals (BSCL), which makes EDA and its derivatives, and a hotel in Solapur that brought in 1.52% of revenue. Q2 FY27 consolidated total revenue was ₹472 crore, up about 36% year on year, at a 22% EBITDA margin; the data source gives ₹468 crore as sales. That growth came mostly from higher prices, because volume fell about 6% year on year.",
+  "new": [
+   {
+    "name": "Dimethyl Ether (DME), 100,000 TPA plant",
+    "kind": "product",
+    "what": "The company built India's first commercial-scale plant for dimethyl ether, a gas that can be blended into LPG or used as an aerosol propellant. Commercial production began on 20 May 2026. By November 2026 the company had exported 7 to 8 ISO tanks for aerosol use, with repeat orders, and had sold about 20 to 25 cylinders in India. PESO has approved the road-tanker valves, and road-tanker approval was expected within 3 to 4 weeks of the call. Bulk supply for LPG blending depends on BPCL obtaining Government of India approval.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Commercial production from 20 May 2026 (F017). In November 2025 it had been expected during FY2025-26 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Next year: more than 90% utilisation if LPG blending permission comes; otherwise 50% to 55%, or 'minimum do 50% to 60% capacity' from export and domestic aerosol demand (T1).",
+     "market": "Indian aerosol consumption of more than 50,000 tons (T1); 40,000 to 50,000 tons per T2."
+    },
+    "numbers_note": "The documents state no DME revenue. The sizing below multiplies stated capacity by the stated price of ₹90-100/kg (T1); it is arithmetic on company statements, not a company figure.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At the guided 50-60% utilisation of 100,000 t and ₹90-100/kg, DME revenue would be about ₹450-600 crore, which is 27-36% of trailing sales of ₹1,650 crore. Management's own illustration of 80,000 t at ₹80-90/kg (T2) implies ₹640-720 crore.",
+    "earnings_effect": "Management said DME margins are in line with its other chemicals, at about 22% EBITDA, 'today's situation' (T2). The price is tied to methanol, which is currently high. The Unit-4 site holds a state Industrial Promotion Subsidy entitlement of ₹258 crore (F005).",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "the commercial production of Dimethyl Ether (DME) has been commenced successfully at Unit-IV situated at F-104, Chincholi MIDC, Solapur-413255, Maharashtra with effect from 20th May, 2026 with a capacity of 1,00,000 TPA"
+     },
+     {
+      "doc": "T1",
+      "quote": "So almost 7 to 8 tanks have been exported. And it is on a repeated basis, we are getting the orders for the exports in the ISO tank for the Aerosol application."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, DME, if that BPCL and LPG blending permission comes, then it should run more than 90% capacity."
+     }
+    ],
+    "watch": "Revenue so far is tiny. LPG blending needs government approval through BPCL, which has been pending since at least November 2025, so the 50-60% utilisation guidance rests on building aerosol demand from scratch."
+   },
+   {
+    "name": "Upgraded acetonitrile (ACN) plant, 1,440 tonnes per month",
+    "kind": "capacity",
+    "what": "The company rebuilt its acetonitrile plant using an improved in-house process, doubling capacity from 9,000 to 18,000 TPA (1,440 tonnes per month). Commercial production started on 24 September 2026. During the rebuild in FY26 the old plant ran at only about 5-10%. Management expects at least 1,000 to 1,200 tonnes a month from December 2026, at current prices of about ₹230-240/kg.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Commercial production from 24 September 2026 (F021). This was guided for Q1 FY27 in November 2025 (T3) and for Q2 FY27 in May 2026 (T2).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a minimum 1,000 to 1,200 tons every month, minimum (T1)",
+     "market": "domestic acetonitrile consumption growth of 7% to 8% (T3)"
+    },
+    "numbers_note": "No ACN revenue is stated. The sizing below multiplies the stated monthly output by the stated price of ₹230-240/kg.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "1,000-1,200 t a month is 12,000-14,400 t a year; at ₹240/kg that is about ₹288-346 crore, or 17-21% of trailing sales of ₹1,650 crore. Part of this replaces ACN the old plant already sold.",
+    "earnings_effect": "Management expects 'good margins' from the new low-cost, high-purity process compared with other producers (T3). The ACN price moves with raw-material costs.",
+    "evidence": [
+     {
+      "doc": "F021",
+      "quote": "With this, the installed capacity of the Acetonitrile (ACN) Plant has been enhanced to 1,440 TPM (Tonnes Per Month)."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we should be in a position to produce a minimum 1,000 to 1,200 tons every month, minimum."
+     },
+     {
+      "doc": "T3",
+      "quote": "we expect there should be good margins to come from the ACN in the next financial year."
+     }
+    ],
+    "watch": "The ramp-up is 'subject to market acceptance', and realisations depend on volatile raw-material prices."
+   },
+   {
+    "name": "N-Methyl Morpholine (NMM), 5,000 TPA",
+    "kind": "product",
+    "what": "This is a new 5,000 TPA plant at Unit-IV for N-methyl morpholine, a product the company does not make today, for pharma and oil and gas uses. It is still under construction, and capital work-in-progress of ₹78.54 crore relates mainly to it. Commissioning is expected during FY27, after slipping from the end of Q3 FY26.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "In November 2025 commissioning was expected by end of Q3 FY26 (T3); it is now expected during FY27 (P1, T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 78.54,
+     "target": "commissioning expected during FY27",
+     "market": null
+    },
+    "numbers_note": "₹78.54 crore is capital work-in-progress 'pertaining mainly' to NMM at September 2026, not total project cost. Price of ₹250-300/kg is from T2.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At full capacity, 5,000 t at ₹250-300/kg is about ₹125-150 crore, or 7.6-9.1% of trailing sales of ₹1,650 crore.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "The capital work-in-progress across various units, totalling to Rs. 78.54 crore, pertains mainly to N-Methyl Morpholine (NMM) plant currently under development."
+     },
+     {
+      "doc": "T2",
+      "quote": "And NMM is also about INR250 to INR300."
+     }
+    ],
+    "watch": "The timeline has already slipped by about a year, and no customer approvals or orders are disclosed."
+   },
+   {
+    "name": "BSCL Unit-II greenfield: hydrogen cyanide, sodium cyanide, EDTA",
+    "kind": "business_line",
+    "what": "The 55% subsidiary BSCL is building a greenfield plant at Chincholi for hydrogen cyanide (10,000 TPA), sodium cyanide (12,000 TPA), EDTA and EDTA-2Na (5,000 TPA), plus by-products. This is cyanide chemistry the group does not practise today, serving pharma, agro, mining and water treatment. Equipment is being erected, and commissioning is targeted for Q4 FY27; logistics delays could push it to February or early March 2027.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Under construction. Commissioning was expected by December 2026 (T3) and is now Q4 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 750,
+     "target": "The project is targeted for commissioning in Q4 FY27.",
+     "market": null
+    },
+    "numbers_note": "₹750 crore is BSCL's total phased expansion, covering Unit-I and Unit-II; the first phase is ₹350-400 crore. BSCL capital work-in-progress was ₹438.17 crore at September 2026. No product prices are given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacities are stated (57,000 TPA of additions across BSCL), but no prices or revenue targets are given to size this project.",
+    "earnings_effect": "Not stated for this project. BSCL has Mega Project incentive status, but 45% of its profit belongs to minority shareholders.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "At Unit-2, the greenfield expansion project at MIDC, Chincholi for the manufacture of hydrogen cyanide, sodium cyanide, EDTA and EDTA-2Na is progressing with equipment erection and installation activities."
+     },
+     {
+      "doc": "T2",
+      "quote": "Its total INR750 crores in first phase, we'll be spending about INR350 crores to INR400 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Any delay in 1 or 2 equipment which are in the pipeline, then that may go up to February, March 1st week."
+     }
+    ],
+    "watch": "The deadline has moved repeatedly, the chemistry is new to the group, and the documents give no revenue sizing."
+   },
+   {
+    "name": "BSCL Unit-I brownfield: EDA derivatives (DETA, TETA, piperazine, AEEA, AEP, TEPA)",
+    "kind": "capacity",
+    "what": "BSCL is adding derivatives made from its own EDA: DETA (+8,900 TPA), piperazine (+3,300 TPA), TETA (3,000 TPA, which management says nobody makes in India) and TEPA/PEHA, among others. About 15,000-16,000 t of its EDA would then be used internally rather than sold. The plant is being modified while it keeps running, and products are now expected from January 2027.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Commissioning was guided for September 2026 (T3), then H1 FY27 (T2); it is now end-FY27, with output from January 2027 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "From the January, if everything goes well from the January onwards, the product should come into the market from the brownfield.",
+     "market": null
+    },
+    "numbers_note": "The capex is part of BSCL's ₹750 crore programme and is not separately stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No prices or revenue are given for these products. In FY26 BSCL ran at low utilisation, with H1 FY26 revenue of about ₹70 crore (T3).",
+    "earnings_effect": "Management said value-added products should improve margins and sales after the modifications (T3). For now, the stop-start modifications depress BSCL output.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In Unit-1, the brownfield expansion project involving EDA-based derivatives, including DETA, TETA, Piperazine, AEEA, and AEP is progressing and is expected to be commissioned towards the end of FY27."
+     },
+     {
+      "doc": "T2",
+      "quote": "For the TETA nobody is making in the country."
+     }
+    ],
+    "watch": "The project is about two quarters behind earlier guidance, and EDA economics depend on an anti-dumping duty the Finance Ministry has not imposed."
+   },
+   {
+    "name": "EV-battery electrolyte solvents (electronic-grade DMC and propylene carbonate)",
+    "kind": "customer_class",
+    "what": "The company says it is India's only producer of electronic-grade DMC, made on a 15,000 TPA line, for EV-battery electrolytes. The line has run at only 20-30% because battery makers have been slow to start. A battery electrolyte customer has now asked for 500 to 1,000 tons of DMC and propylene carbonate, against earlier orders of 20 to 60 tons, with deliveries expected from about December 2026.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "The line was already commissioned in FY26. The larger orders were indicated in Q2 FY27 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No price or revenue is stated for DMC or propylene carbonate.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only volumes of 500-1,000 t are stated, with no price, so the business cannot be sized from the documents.",
+    "earnings_effect": "Not stated. Management is holding back further carbonate capex until customers actually ramp up.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And this quarter, they are asking almost 500 to 1,000 tons of the both the carbonates like dimethyl carbonate and propylene carbonate."
+     },
+     {
+      "doc": "T1",
+      "quote": "As this existing capacity itself, we were lagging to 30%, 20% as against of the 80%, 90% of the projections."
+     }
+    ],
+    "watch": "Indian battery makers have repeatedly missed their start dates, so these volumes are still requests rather than proven offtake."
+   },
+   {
+    "name": "Pharmaceutical-grade propylene glycol (IP/USP) licence",
+    "kind": "product",
+    "what": "On 27 November 2026, Maharashtra's FDA granted the company a licence to make and sell IP and USP pharma-grade propylene glycol at Unit-IV. Until now it sold only technical and food grade from a 15,000 TPA plant. The licence opens the pharmaceutical customer class for this product.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Licence received 27 November 2026 (F029). It had been applied for by November 2025 (T3).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No price, volume or revenue target is given for pharma-grade propylene glycol.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "Further the licence enables the Company to manufacture and sell pharmaceutical-grade (IP and USP) Propylene Glycol for use in the pharmaceutical and allied industries."
+     }
+    ],
+    "watch": "The company received an FDA warning letter after technical-grade propylene glycol it sold was resold for pharmaceutical use (F024), so quality compliance will be scrutinised."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-04",
+    "what": "A battery electrolyte customer has asked for 500-1,000 tons of dimethyl carbonate and propylene carbonate, up from earlier 20-60 ton orders.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "And this quarter, they are asking almost 500 to 1,000 tons of the both the carbonates like dimethyl carbonate and propylene carbonate."
+   },
+   {
+    "date": "2026-11-04",
+    "what": "Repeat export orders for DME in ISO tanks for aerosol applications; 7-8 tanks shipped so far.",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So almost 7 to 8 tanks have been exported. And it is on a repeated basis, we are getting the orders for the exports in the ISO tank for the Aerosol application."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-11-04",
+    "kind": "partnership",
+    "with": "Bharat Petroleum Corporation (BPCL)",
+    "what": "The company is working with BPCL, whose plant is 1-1.5 km away, which is seeking government approval to blend DME into LPG.",
+    "opens": "Bulk DME supply for LPG blending, the use management ties to above 90% plant utilisation.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "We are actually working with BPCL, Bharat Petroleum Corporation, which in turn, they apply to their government department to get the approval."
+   },
+   {
+    "date": "2026-11-27",
+    "kind": "licence",
+    "with": "Food and Drug Administration, Maharashtra (Pune Division)",
+    "what": "A drug manufacturing licence for propylene glycol IP and USP.",
+    "opens": "Sales of pharma-grade propylene glycol to pharmaceutical customers.",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "Further the licence enables the Company to manufacture and sell pharmaceutical-grade (IP and USP) Propylene Glycol for use in the pharmaceutical and allied industries."
+   },
+   {
+    "date": "2026-01-07",
+    "kind": "licence",
+    "with": "Directorate of Industries, Government of Maharashtra",
+    "what": "An eligibility certificate under the Package Scheme of Incentives-2013 (Mega Project) for Unit-4, the site of the DME, NMM and DMC plants.",
+    "opens": "An Industrial Promotion Subsidy of up to ₹258 crore through SGST refunds, plus electricity and stamp duty exemptions, from 2024 to 2030.",
+    "value_cr": 258.01,
+    "doc": "F005",
+    "quote": "The Company is eligible for entitlement under Industrial Promotion Subsidy (IPS) of Rs. 25800.87 Lakhs to the extent of 50% amount of SGST taxes payable on sale of eligible finished products in Maharashtra"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The West Asia war disrupted LNG and therefore Indian ammonia supply. Some of the company's plants were shut in March 2026 and restarted gradually from April, and volumes stayed below the prior year.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "F009",
+    "quote": "Owing to this, some of the plants of the Company are presently non-operational."
+   },
+   {
+    "condition": "Raw-material prices are far above normal: ammonia at about ₹80-90/kg against a normal ₹45-50, and methanol at about ₹61-62 against a normal ₹26-30. Prices change every few days, so the company buys only against orders.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And we are paying here today INR80 to INR90 because of the current situation."
+   },
+   {
+    "condition": "Product prices have risen with the disruption; for example, DMF prices are up and DMF utilisation has risen from 30-40% to over 50%. Consolidated EBITDA margin rose to 24% in H1 FY27 from 18% a year earlier.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Present prices are going on more than INR110, INR115 of the basic for the DMF."
+   },
+   {
+    "condition": "The Commerce Ministry recommended an anti-dumping duty on EDA, but the Finance Ministry did not impose it, and the company plans a writ petition in the High Court.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "One government department recommends, another government department stops, which is not good."
+   },
+   {
+    "condition": "India faces an LPG shortage and higher LPG prices, which favours DME as an LPG substitute for commercial users and for blending.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "Specifically in the current situation, there is a tremendous shortage of the LPG."
+   }
+  ],
+  "summary": "What is new at Balaji Amines is a wave of capacity for products it did not make or made only in small amounts. Two plants are now running: the 100,000 TPA DME plant (May 2026) and the doubled, re-engineered acetonitrile plant (September 2026). Three projects are still being built: NMM, and BSCL's cyanide/EDTA greenfield and EDA-derivative brownfield plants, all due by the end of FY27. Today these new lines contribute very little; DME sales amount to a few ISO tanks and cylinders, and the 36% revenue growth came mainly from higher prices during the West Asia disruption rather than from new volume. On stated capacity and prices, DME at the guided 50-60% utilisation could add ₹450-600 crore and acetonitrile ₹290-350 crore a year. Each is large against trailing sales of ₹1,650 crore, and together they underpin management's ₹3,500-4,000 crore sales target for FY28-29, raised from ₹3,000 crore for FY28 in May. Management guides FY27 EBITDA margin at 22-23% and says DME earns about 22% at today's prices, but both depend on volatile methanol and ammonia prices. Much is still unproven: DME bulk demand hinges on an LPG-blending approval that has not come, every project timeline has slipped, the EDA anti-dumping duty was not imposed, and the cyanide chemistry is new to the group.",
+  "nothing_new_because": null
+ }
+}

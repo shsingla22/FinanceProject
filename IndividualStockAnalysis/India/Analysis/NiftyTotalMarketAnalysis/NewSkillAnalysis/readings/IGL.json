@@ -1,0 +1,338 @@
+{
+ "symbol": "IGL",
+ "stamp": "1c0b58240cb5ad96ebe75b803e091b62",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:17:56",
+ "usage": {
+  "input": 10422,
+  "output": 3499,
+  "seconds": 28
+ },
+ "cost_usd": 0.111668,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 17936.0,
+   "sales_prev_ttm_cr": 15644.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 5118.0,
+   "sales_growth_latest_quarter": 0.27218493661446685,
+   "opm_pct": -0.6,
+   "industry": "LPG/CNG/PNG/LNG Supplier",
+   "broad_industry": "Gas",
+   "market_value_rank": 369
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849692",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749694",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539064",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106448349",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "General Updates — intimation under Regulation 30",
+    "doc_id": "106439613",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Indraprastha Gas Limited has submitted to the Exchange, the unaudited financial results for the period ended September 30, 2025.",
+    "doc_id": "106439681",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "General Updates — General Updates - Joint Venture Agreement",
+    "doc_id": "106454140",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106461910",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "General Updates — Signing of Joint Venture Agreement",
+    "doc_id": "106472602",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "General Updates — Intimation under Regulation 30",
+    "doc_id": "106492692",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Indraprastha Gas Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532423",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106576059",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106576453",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Indraprastha Gas Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628196",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Management — change in Key managerial personnel - CFO",
+    "doc_id": "106628230",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106651158",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106656229",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Change in Management — change in Senior Management",
+    "doc_id": "106692104",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Outcome of Board Meeting — Indraprastha Gas Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106741366",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — notice of 27th Annual General Meeting to be held on 24 September 2026 and record date for the purpose of final dividend for FY 2025-26.",
+    "doc_id": "106766551",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Business Responsibility and Sustainability Report",
+    "doc_id": "106766671",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — appointment of Statutory Auditor by Comptroller and Auditor General of India for FY 2026-27",
+    "doc_id": "106774680",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Indraprastha Gas Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106837411",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-12-06",
+    "title": "Cessation — Cessation of Mr SHYAM AGRAWAL as Independent Director of the company w.e.f. December 06, 2026.",
+    "doc_id": "106879725",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Indraprastha Gas Ltd. is classed by the data source as an LPG/CNG/PNG/LNG supplier, and its filings describe it as working in natural gas distribution networks. The documents supplied do not break sales down by segment or customer. Sales for the four quarters to September 2026 were ₹17,936 crore, up from ₹15,644 crore in the four quarters before. Sales in the latest quarter were ₹5,118 crore, 27.2% more than a year earlier, but the operating margin in that quarter was -1%. The four call transcripts supplied are only cover letters that link to the transcripts, so nothing management said on those calls is available here.",
+  "new": [
+   {
+    "name": "Natural gas distribution tender in Saudi Arabia",
+    "kind": "geography",
+    "what": "In November 2025 the Board approved an alliance-cum-partnership agreement with MASAH Construction Company of Saudi Arabia. The purpose is to bid for licences to build natural gas distribution networks in industrial cities of the Kingdom of Saudi Arabia. In January 2026 IGL said it had passed the pre-qualification stage and moved on to the competition stage, with the tender documents still to come. Winning would take the company outside India for the first time in these documents.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "November 12, 2025 (Board approval of the alliance); pre-qualification passed as intimated on January 9, 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "development of Natural Gas Distribution networks in various industrial cities of Kingdom of Saudi Arabia (KSA)"
+    },
+    "numbers_note": "The documents give no value, investment amount or timeline for the tender.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No licence has been won and no project size, revenue or investment is stated. There is nothing to set against the ₹17,936 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F001",
+      "quote": "approved an Alliance-cum-Partnership Agreement between IGL and MASAH Construction Company, Saudi Arabia, for participating in pre-qualification for tender to obtain license for development of Natural Gas Distribution networks in various industrial cities of Kingdom of Saudi Arabia (KSA) ."
+     },
+     {
+      "doc": "F006",
+      "quote": "IGL has received communication from the concerned authority of KSA, regarding successful passing of the pre-qualification stage and progression to the competition stage."
+     }
+    ],
+    "watch": "IGL has only passed pre-qualification, and it is unproven whether it will win any licence or on what economics."
+   },
+   {
+    "name": "Compressed biogas / biofuel joint ventures",
+    "kind": "business_line",
+    "what": "IGL signed two 50:50 joint venture agreements to set up compressed biogas plants and biofuel projects. The first, with CEID Consultants & Engineering, was signed in November 2025. The second, with Hindustan Waste Treatment, was signed in December 2025. This adds gas production from biomass or waste alongside the company's gas distribution business. The documents give no capacity, investment or revenue figures.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "November 25, 2025 (CEID JV); December 19, 2025 (HWT JV)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents state equity participation of 50:50 in each JV but no monetary values.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No plant capacity, capital spending or revenue target is stated for either JV, so its size against ₹17,936 crore of trailing sales cannot be judged.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "the Company has entered into a Joint Venture Agreement today with CEID Consultants & Engineering Private Limited for setting up of Compressed Bio Gas"
+     },
+     {
+      "doc": "F005",
+      "quote": "the Company has entered into a Joint Venture Agreement today with Hindustan Waste Treatment Private Limited (HWT) for setting up of Compressed Bio Gas Plant/Biofuel Projects."
+     }
+    ],
+    "watch": "No plant, capacity or spending has been disclosed, so it is unproven whether these JVs will produce anything material."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-11-12",
+    "kind": "partnership",
+    "with": "MASAH Construction Company, Saudi Arabia",
+    "what": "Alliance-cum-partnership agreement to take part in pre-qualification for a tender for natural gas distribution licences in industrial cities of Saudi Arabia; the pre-qualification stage was passed in January 2026.",
+    "opens": "A possible first overseas gas distribution market for the company.",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "approved an Alliance-cum-Partnership Agreement between IGL and MASAH Construction Company, Saudi Arabia, for participating in pre-qualification for tender to obtain license for development of Natural Gas Distribution networks in various industrial cities of Kingdom of Saudi Arabia (KSA) ."
+   },
+   {
+    "date": "2025-11-25",
+    "kind": "joint_venture",
+    "with": "CEID Consultants & Engineering Private Limited",
+    "what": "50:50 joint venture to set up compressed biogas plant and biofuel projects.",
+    "opens": "Production of compressed biogas and biofuels.",
+    "value_cr": null,
+    "doc": "F003",
+    "quote": "the Company has entered into a Joint Venture Agreement today with CEID Consultants & Engineering Private Limited for setting up of Compressed Bio Gas"
+   },
+   {
+    "date": "2025-12-19",
+    "kind": "joint_venture",
+    "with": "Hindustan Waste Treatment Private Limited (HWT)",
+    "what": "50:50 joint venture to set up compressed biogas plant and biofuel projects.",
+    "opens": "Production of compressed biogas and biofuels, with a waste-treatment partner.",
+    "value_cr": null,
+    "doc": "F005",
+    "quote": "HWT shall have the equity participation from both the partners in the ratio of 50:50 respectively."
+   }
+  ],
+  "industry": [],
+  "summary": "Two things are new at Indraprastha Gas, and both are at an early stage. First, the company is bidding with a Saudi partner, MASAH Construction, for natural gas distribution licences in Saudi Arabia, and has passed the pre-qualification stage. Second, it has formed two 50:50 joint ventures, with CEID Consultants & Engineering and Hindustan Waste Treatment, to set up compressed biogas and biofuel projects. Neither has any revenue, capacity, investment or target figure in the documents, so neither can yet be sized against the ₹17,936 crore of trailing sales. Neither is likely to move the overall numbers soon on what has been disclosed. The reported figures show sales growing 27.2% year on year in the latest quarter, but the operating margin was -1%. The documents give no explanation of that margin, and the transcripts supplied are only cover letters with links, so no management commentary, guidance or industry conditions could be drawn from them. What remains unproven is whether IGL wins any Saudi licence and whether the biogas JVs are built and become material.",
+  "nothing_new_because": null
+ }
+}

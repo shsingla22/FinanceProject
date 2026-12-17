@@ -82,7 +82,7 @@ From the documents:
 - *call of 31 Jul 2026* — “some kind of a tailwind that we are getting because of the inventory buildup at the customers' end due to the Middle East and Asia crisis, some of which is going to sustain and some of which is going to, kind of, even out over the period of time.”
 - *call of 31 Jul 2026* — “Like I said, in India, the home care market is growing faster than the others, for example, food and beverages.”
 
-**Across the industry** (Packaging): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Packaging): of the 10 other companies read, 90% have a condition working for them that is at least moderate.
 
 ## Management
 

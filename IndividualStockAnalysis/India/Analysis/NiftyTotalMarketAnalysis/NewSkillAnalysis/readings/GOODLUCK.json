@@ -1,0 +1,751 @@
+{
+ "symbol": "GOODLUCK",
+ "stamp": "013d3608e4bdef535e78dae5a7857d2c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:54:58",
+ "usage": {
+  "input": 126672,
+  "output": 15599,
+  "seconds": 125
+ },
+ "cost_usd": 0.818668,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4775.0,
+   "sales_prev_ttm_cr": 4021.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1363.0,
+   "sales_growth_latest_quarter": 0.3753784056508578,
+   "opm_pct": 9.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 815
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844440",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746722",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653849",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106540977",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444977",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836451",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733118",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates:- Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are pleased to inform you that Goodluck Defence and Aerospace Limited, a subsidiary of the Company, has received an export order valued at USD 6 million for the supply of 155mm M107 Ready-to-Fill Shells.",
+    "doc_id": "106450875",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-24",
+    "title": "Updates — 'Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015 '.Pursuant to Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para B of Part A of Schedule III thereof, we hereby inform that Goodluck India Limited ( the Company ) has purchased the plot of land along with construction thereon and furniture & f",
+    "doc_id": "106476655",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.To considered and approved the followings:1. The standalone and consolidated unaudited Financial Results for the Quarter and nine months ended 31st December, 2025. The financial result has been reviewed by the Statutory Auditor. A copy of the unaudited financial result along with Statutory Auditor s Limited Review Report is enclosed herewith;2. Press Release",
+    "doc_id": "106533689",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Goodluck India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025. To considered and approved the followings:1. The standalone and consolidated unaudited Financial Results for the Quarter and nine months ended 31st December, 2025. The financial result has been reviewed by the Statutory Auditor. A copy of the unaudited financial result along with Sta",
+    "doc_id": "106533697",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release in relation to the standalone and consolidated unaudited Financial Results for the Quarter and nine months ended 31st December, 2025\".",
+    "doc_id": "106533737",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Press Release — a press release dated March 16, 2026, titled \"Please find enclosed herewith a press release regarding the successful commencement of the first overseas dispatch against order of USD 6mn- 155 mm heavy calibre empty shells by Goodluck Defence and Aerospace Limited, a subsidiary of the Company, from its manufacturing plant located in Uttar Pradesh.\".",
+    "doc_id": "106558012",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Updates — 'Pursuant to SEBI Circular No. SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/172 dated October 19, 2023 ( SEBI Operational circular ), we hereby confirm that Goodluck India Limited is not a Large Corporate (LC) as per the applicability criteria given in aforesaid circular. Relevant disclosure is given in the enclosed Annexure A.Declaration pursuant to the Securities and Exchange Board of India (SEBI) Circu",
+    "doc_id": "106618150",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — General Updates-Pursuant to Regulation 30 read with Part A Para B of Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and SEBI Circular No. SEBI/HO/CFD/CFD-PoD1/P/CIR/2023/123 dated July 13, 2023, we are pleased to inform you that the Company has received an order for supply of approx. 14,500 MT for Transmission Line Structures of the value of USD 13.6 M",
+    "doc_id": "106635701",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Goodluck India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641025",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of M/s V.K. Surana & Co as Internal Auditor of the company w.e.f. May 26, 2026.",
+    "doc_id": "106641068",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr. Surendra Rai Kapur as Cost Auditor of the company w.e.f. May 26, 2026.",
+    "doc_id": "106641071",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Pursuant to the regulations of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are pleased to inform you regarding the press release for the financial results for Quarter and Year ended 31th March, 2026.\".",
+    "doc_id": "106641314",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — General Updates about received Order to deliver the 20000 Number of empty 155mm shells",
+    "doc_id": "106643284",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "General Updates — clarification of an order received by Goodluck Defence and Aerospace Limited a subsidiary of Goodluck India Limited",
+    "doc_id": "106644789",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contractswe are pleased to inform you that the Goodluck Defence and Aerospace Limited, Subsidiary of the Company has received an order of Rs. 255 Crores approx. for supply of 155mm long range empty shell in Ready to Fill Conditions",
+    "doc_id": "106668213",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Bonus — Goodluck India Limited has informed the Exchange that the Board of Directors at its meeting held on July 11, 2026, have considered and approved bonus at the ratio of 2 : 1, i.e 2 Equity Shares for every 1 Equity Shares held.",
+    "doc_id": "106694713",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 11, 2026.",
+    "doc_id": "106694716",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Updates — 'a press release regarding successfully Secured Quality Assurance Certificate from Directorate General of Quality Assurance (DGQA), Dept. Of Defence Production, Ministry of Defence for Supply of 155mm M107 Ready-to-Fill Artillery Shells assembled with recovery Plug by Goodluck Defence and Aerospace Limited, subsidiary of the Company'.",
+    "doc_id": "106712028",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Goodluck India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728333",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — further issue of equity shares to persons belonging to Non- Promoter category through preferential and private placement by Goodluck Defense and Aerospace Limited",
+    "doc_id": "106728457",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Project Update of Subsidiary Company Goodluck Defense and Aerospace Limited",
+    "doc_id": "106728499",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — General Updates intimation of new Credit Rating Assigned by India Ratings to Goodluck Defence and Aerospace Limited, Subsidiary Company",
+    "doc_id": "106741879",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Intimation regarding closure of Subsidiaries under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106749953",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — closure of wholly owned subsidiary due to non operation of business",
+    "doc_id": "106755310",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Appointment — Appointment of Mr. Ashok Kumar Vashisht as Group Chief Financial Officer of the company w.e.f. September 05, 2026.",
+    "doc_id": "106771014",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Updates — 'Update pursuant to email dated 8 September, 2026 to submit financial results for the period ended 30-Jun-2026 in Machine Readable Form / Legible copy'.",
+    "doc_id": "106775113",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — BRSR Report as on 31.03.2026",
+    "doc_id": "106775303",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106785457",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-27",
+    "title": "General Updates — General UpdatesIssuance of Equity Shares by way of preferential issue by Goodluck Defence and Aerospace Limited, a subsidiary of the Company",
+    "doc_id": "106796307",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates-Disclosure of proposed inter-se transfer of shares between the persons belonging to the Promoter/Promoter Group with Regulation 10(6) of SEBI (Substantial acquisition of Shares and Takeover) Regulations, 2011",
+    "doc_id": "106805305",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 12, 2026.We wish to inform you that the Board of Directors of the Company in its meeting, held today i.e. 12th October, 2026 which concluded at 12:45 P.M. (IST), has, inter alia, considered the proposal and accorded its in-principle approval for enlargement of the scope of the aforesaid corporate restructuring to include proposed amalgamation of Goodluck De",
+    "doc_id": "106814197",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Press Release — a press release dated October 12, 2026, titled \"a press release regarding Goodluck Defence and Aerospace Limited, subsidiary of the Company, approved as the Sole Eligible & Technically Qualified Bidder for Specialized 155 mm HE M1A4 Ready-to-Fill Artillery Shells to Munitions India Limited .\".",
+    "doc_id": "106815035",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Outcome of Board Meeting — Goodluck India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106832148",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "Press Release — a press release dated October 28, 2026, titled \"Press Release for Q2 & H1 FY 27 Earnings\".",
+    "doc_id": "106832175",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contractswe are pleased to inform you that the Goodluck Defence and Aerospace Limited, Subsidiary of the Company has received an order of Rs. 58.20 Crore for supply of 155mm HE ERFB (BB) w/Lifting Plug shell in Ready to Fill Conditions",
+    "doc_id": "106835824",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "Press Release — a press release dated November 19, 2026, titled \"This is to inform you that Goodluck India Limited ( the Company ) has been honoured with Prestigious Golden Trophy at EEPC India's 56th Export Awards for Excellence and Recognised as the Top Exporter for the Year 2023 24 in the Large Enterprise Category, Northern Region.\".",
+    "doc_id": "106866107",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-12-08",
+    "title": "Updates — 'Un-audited Financial Results of the Company (Standalone and Consolidated), for the quarter and halfyear ended September 30, 2026.\"",
+    "doc_id": "106881573",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Goodluck India makes steel engineering products. These are cold-rolled coils, sheets, pipes and tubes; precision pipes and auto tubes, including CDW, hydraulic and boiler tubes; forgings and flanges; and engineering structures such as railway bridges, transmission towers and solar mounting structures. It sells to OEMs, government projects and export customers in over 100 countries. Exports were about 28% of sales in H1 FY27. Total capacity is 5,15,000 MTPA, and management says non-defence plants ran at about 98–99% utilisation in Q2 FY27. The latest presentation's segment chart for H1 FY27 shows roughly 32% CR sheet and pipes, 27% precision pipes and auto tubes, 24% engineering structures, 15% forgings and 3% defence (artillery shells). Value-added products are about 68% of volume and 78% of EBITDA.",
+  "new": [
+   {
+    "name": "Artillery shells (defence) through subsidiary Goodluck Defence & Aerospace (GDAL)",
+    "kind": "business_line",
+    "what": "GDAL opened a plant for 1,50,000 shells a year in October 2025, with a licence under the Arms Act for all major calibres. It shipped its first export order in March 2026 and won repeated 155mm shell orders. It is now expanding capacity to 4,00,000 shells a year for about ₹500 crore, with completion expected by September 2027. This is the main new business and carries far higher margins than the steel business. It earned ₹80 crore in Q1 FY27 but nothing in Q2 FY27, because the current order is still in validation.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Plant inaugurated October 2025; per T3, sales began in January–February 2026 (₹46 crore in FY26).",
+    "numbers": {
+     "revenue_cr": 80,
+     "revenue_period": "Q1 FY27 (no defence revenue in Q2 FY27)",
+     "share_of_sales_pct": 3,
+     "growth_pct": null,
+     "order_book_cr": 350,
+     "order_value_cr": null,
+     "capex_cr": 500,
+     "target": "INR300 crores for FY27 (reconfirmed in T1); peak revenue for the augmented capacity 'INR1000 crores plus' by about FY29, at a 30%–35% EBITDA margin",
+     "market": "Some internet says it's a 5 million demand; some say this is a 9 million demand (shells a year, as quoted in T1)"
+    },
+    "numbers_note": "The 3% share is from the H1 FY27 segment chart. The FY27 target moved over the year: ₹250–300 crore in T3, ₹300–350 crore in T2, then ₹300 crore in T1. Peak ₹1,000 crore was originally for FY28 (T5) and is now 'by that period', meaning FY29 (T1). Earlier calls split the ₹1,000 crore as ₹800 crore shells and ₹200 crore aerospace. Expansion capex was quoted as ₹400 crore on calls but about ₹500 crore in F021 and P1. The ₹350 crore covers only defence orders filed with the exchanges.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹1,000 crore of peak revenue against trailing sales of ₹4,775 crore is about 21%. If the core business grows 15–20% a year as guided, the share falls toward the low teens.",
+    "earnings_effect": "Management guides a 30%–35% EBITDA margin, against about 9–10% for the group, and reported 38% in Q1 FY27. This makes defence strongly margin-accretive. The new plant is adding depreciation and interest: consolidated Q2 interest was ₹40 crore against ₹29.5 crore standalone.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "And now peak revenue for the augmented capacity, it should be INR1000 crores plus."
+     },
+     {
+      "doc": "F021",
+      "quote": "had decided to expand the Production Capacity to manufacture empty shells from 1,50,000 Nos. to 4,00,000 Nos."
+     },
+     {
+      "doc": "T2",
+      "quote": "It was 80 crores and with a EBITDA of 38%."
+     }
+    ],
+    "watch": "Revenue depends on government validation, inspection and export clearances, which produced a zero-revenue quarter in Q2. The expansion has already slipped from about April 2027 to September 2027."
+   },
+   {
+    "name": "Sole qualified bidder for Munitions India Limited shells",
+    "kind": "customer_class",
+    "what": "In October 2026 GDAL was approved as the only technically qualified bidder to supply specialised 155mm HE M1A4 ready-to-fill shells to Munitions India Limited, a defence PSU. This would add a domestic government buyer to a shell business that is mostly export-driven. No order has been received yet.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "October 2026 (F032)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No value or quantity is stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no tender value or volume.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F032",
+      "quote": "approved as the Sole Eligible & Technically Qualified Bidder for Specialized 155 mm HE M1A4 Ready-to-Fill Artillery Shells to Munitions India Limited."
+     },
+     {
+      "doc": "T1",
+      "quote": "So far, we have not got the order, but we have qualified for being the sole bidder for this MIL quantity."
+     }
+    ],
+    "watch": "Qualification is not an order, and management says it cannot confirm future MIL purchases."
+   },
+   {
+    "name": "Aerospace components line",
+    "kind": "business_line",
+    "what": "GDAL is widening its scope to make aerospace components. The planned investment is about ₹80 crore, including ring rolling for missile and aerospace outer parts, and it sits within the defence capital outlay already approved. The company already supplies forged parts to defence programmes. Management says its plant has been audited by Airbus and Boeing and that it works with Safran.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Planned with the shell expansion (T5, November 2025); scope formally widened by October 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 80,
+     "target": "taking a business to INR180 crores in almost 4 years to 5 years",
+     "market": null
+    },
+    "numbers_note": "Earlier calls (T4, T5) spoke of ₹200 crore of aerospace revenue within the ₹1,000 crore defence peak.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "₹180 crore against trailing sales of ₹4,775 crore is about 3.8%, and that is reached only in 4–5 years.",
+    "earnings_effect": "Management expected a 28%–30% EBITDA margin for aerospace (T4).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The proposed aerospace component initiative has an estimated investment of INR80 crores and an expected business benefit of almost INR180 crores, as disclosed in our regulatory filing."
+     },
+     {
+      "doc": "T1",
+      "quote": "In the aerospace, we are working with Safran. Our plant has been audited by Airbus, by Boeing, and many in the Indian condition."
+     }
+    ],
+    "watch": "Aerospace qualification is slow, and management itself calls it 'too early to predict'."
+   },
+   {
+    "name": "Hydraulic tubes plant (replacing imported seamless tubes)",
+    "kind": "capacity",
+    "what": "A 50,000 MTPA hydraulic tube plant began operating in January 2025 to make tubes that replace imported seamless tubes for construction equipment. Utilisation has risen from about 40–45% in Q3 FY26 to 65–70% in Q2 FY27, with 75–80% hoped for in H2 FY27. A further 50,000 tonnes may be added once utilisation is high.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Commissioned January 2025 (T5)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the coming quarter, coming H2 half, I hope it should show 75% to 80%",
+     "market": null
+    },
+    "numbers_note": "No revenue is given separately. T2 says the wider specialised tube line does 'INR1,000 crores plus'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity and utilisation are stated, but no revenue figure is given to size it.",
+    "earnings_effect": "It is part of precision tubes, which management puts at an 11%–13% EBITDA margin, above the group average.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Inaugurated a state-of-the-art hydraulic tubes plant with a 50,000 MTPA capacity, aimed at replacing imported seamless tubes."
+     },
+     {
+      "doc": "T1",
+      "quote": "The capacity utilization in the hydraulic tube plant, it has moved to 65% to 70% now."
+     }
+    ],
+    "watch": "The ramp has repeatedly run slower than guided: 70% was promised by March 2026 and reached only around Q2 FY27."
+   },
+   {
+    "name": "Solar mounting structures and tracker/transmission tubes",
+    "kind": "product",
+    "what": "The company has made solar support structures and tracker tubes for about four to five years. Only recently has this become a fast-growing, sizeable line, helped by India's solar build-out. Management says it holds a 30%-plus market share.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "In the business 'for last four years - five years' (T5)",
+    "numbers": {
+     "revenue_cr": 400,
+     "revenue_period": "FY26 (management estimate)",
+     "share_of_sales_pct": null,
+     "growth_pct": 33,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR600 crores to INR650 crores for the next financial year, transmission tube and the solar structures",
+     "market": null
+    },
+    "numbers_note": "The ₹400 crore figure is from T4 and the 33% growth figure is from T3. FY26 consolidated sales were about ₹4,100 crore, so this line was roughly 10% of sales.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹600–650 crore target is about 13% of trailing sales of ₹4,775 crore.",
+    "earnings_effect": "Lower margin than the group: management states 7%–8% EBITDA for solar.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Right now, this year, it should remain almost INR400 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "And in the coming years, we hope it should be INR650 crores -- INR600 crores to INR650 crores for the next financial year, transmission tube and the solar structures."
+     },
+     {
+      "doc": "T2",
+      "quote": "Solar is normally 7% to 8%, and this infrastructure is normally 10% to 11%."
+     }
+    ],
+    "watch": "This is a low-margin, competitive product, so growth adds sales more than profit."
+   },
+   {
+    "name": "Front fork tubes and GI conduit pipes (US export) capacity",
+    "kind": "capacity",
+    "what": "The company is adding about 35,000–45,000 tonnes of capacity for front fork tubes (in the CDW precision tube section) and galvanised conduit pipes aimed mainly at US export. This is part of a plan to take capacity from 5 lakh to 6 lakh tonnes through additions and debottlenecking. The front fork tube expansion is nearly complete, and the conduit line is being erected.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Announced in the FY26 results call (T3, May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Front fork tube expansion is nearly complete and it will give you results in the Q4.",
+     "market": null
+    },
+    "numbers_note": "T2 gave standalone capex of about ₹100–150 crore covering all standalone projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Only tonnage is given (35,000–45,000 t against 5,15,000 t total capacity, about 8% more capacity). No revenue figure is stated.",
+    "earnings_effect": "Higher margin than the group: about 15% EBITDA for conduit pipe and 15%–16% for front fork tubes.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Conduit pipe is basically for export to USA. It's a highly profitable item with an EBITDA of around 15%."
+     },
+     {
+      "doc": "T1",
+      "quote": "Front fork tube expansion is nearly complete and it will give you results in the Q4."
+     }
+    ],
+    "watch": "The conduit line depends on US trade conditions and is not yet built."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-06-19",
+    "what": "Order for 155mm long-range empty shells in ready-to-fill condition, about 50,000 shells per T2, to be executed over 10 months.",
+    "customer": null,
+    "value_cr": 255,
+    "new_segment": true,
+    "doc": "F015",
+    "quote": "has received an order of Rs. 255 Crores approx. for supply of 155mm long range empty shell in Ready to Fill Conditions."
+   },
+   {
+    "date": "2026-05-22",
+    "what": "Export order for about 14,500 MT of transmission line structures, worth USD 13.6 million (about ₹116 crore at 85 per US$).",
+    "customer": "an international entity (per P2)",
+    "value_cr": 115.6,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "the Company has received an order for supply of approx. 14,500 MT for Transmission Line Structures of the value of USD 13.6 Mn."
+   },
+   {
+    "date": "2026-10-30",
+    "what": "Order for 155mm HE ERFB (BB) shells with lifting plug, in ready-to-fill condition.",
+    "customer": null,
+    "value_cr": 58.2,
+    "new_segment": true,
+    "doc": "F035",
+    "quote": "has received an order of Rs. 58.20 Crore for supply of 155mm HE ERFB (BB) w/Lifting Plug shell in Ready to Fill Conditions."
+   },
+   {
+    "date": "2026-05-27",
+    "what": "Order for 20,000 155mm M107 shells, executed over 3 months and completed in the June 2026 quarter.",
+    "customer": null,
+    "value_cr": 52,
+    "new_segment": true,
+    "doc": "T2",
+    "quote": "In addition, it received an order of INR52 crores for 20,000 155 mm shell with execution over 3 months."
+   },
+   {
+    "date": "2025-11-20",
+    "what": "Export order for 155mm M107 ready-to-fill shells worth USD 6 million (about ₹51 crore at 85 per US$). First dispatch was in March 2026.",
+    "customer": null,
+    "value_cr": 51,
+    "new_segment": true,
+    "doc": "F001",
+    "quote": "has received an export order valued at USD 6 million for the supply of 155mm M107 Ready-to-Fill Shells."
+   }
+  ],
+  "order_book": {
+   "value_cr": 350,
+   "as_of": "2026-10-31 (defence orders filed with exchanges only; no company-wide order book stated)",
+   "doc": "T1",
+   "quote": "Already we have given the stock exchange filing for INR350 crores orders, but more orders are also there."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "licence",
+    "with": "Government of India (Indian Arms Act, 1959)",
+    "what": "Industrial licence for GDAL to make artillery shells of all major calibres.",
+    "opens": "Entry into ammunition-shell manufacturing for domestic and export buyers.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Received Industrial License under Indian Arms Act, 1959 for manufacturing artillery shells across all major calibers"
+   },
+   {
+    "date": "2026-07-27",
+    "kind": "licence",
+    "with": "Directorate General of Quality Assurance, Ministry of Defence",
+    "what": "Quality assurance certificate for 155mm M107 ready-to-fill shells.",
+    "opens": "Eligibility to supply Indian defence buyers.",
+    "value_cr": null,
+    "doc": "F018",
+    "quote": "Secured Quality Assurance Certificate from Directorate General of Quality Assurance (DGQA), Dept. Of Defence Production, Ministry of Defence for Supply of 155mm M107 Ready-to-Fill Artillery Shells"
+   },
+   {
+    "date": "2026-10-12",
+    "kind": "acquisition",
+    "with": "Goodluck Defence and Aerospace Ltd and Goodluck Green Energy Ltd",
+    "what": "In-principle approval to merge the defence subsidiary (now 69.08% held after a ₹276 crore preferential issue) and Goodluck Green Energy into the listed company. The swap ratio is pending valuation, and completion is expected in 12–16 months.",
+    "opens": "Full ownership of the defence and green energy businesses inside the listed entity.",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Board of Directors accorded in-principle approval to amalgamate Goodluck Defence and Aerospace Ltd and Goodluck Green Energy Ltd with and into Goodluck India Ltd to strengthen the Company's corporate structure"
+   },
+   {
+    "date": "2025-11-10",
+    "kind": "partnership",
+    "with": "BrahMos Aerospace Thiruvananthapuram Ltd and Axiscades Technology Ltd",
+    "what": "Joint expression of interest for the Advanced Medium Combat Aircraft programme.",
+    "opens": "Possible role in India's fighter aircraft supply chain, subject to the government issuing an RFQ.",
+    "value_cr": null,
+    "doc": "T5",
+    "quote": "Our strategic partnership in Goodluck India Limited with BrahMos Aerospace Thiruvananthapuram Limited, BATL and Axiscades Technology Limited on the Advanced Medium Combat Aircraft program is another important milestone."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Safran (with audits by Airbus and Boeing)",
+    "what": "Working relationship and plant audits for aerospace parts.",
+    "opens": "Access to global aerospace supply chains.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "In the aerospace, we are working with Safran. Our plant has been audited by Airbus, by Boeing, and many in the Indian condition."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Management says global artillery shell demand far exceeds supply because of wars and rearmament.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T3",
+    "quote": "Supply will always be constrained. In next 4, 5 years, my perception is, supply will be constrained."
+   },
+   {
+    "condition": "India lacks transmission lines to carry new renewable power, so demand for towers and substation structures is high.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "So transmission line business is on the boil today."
+   },
+   {
+    "condition": "Higher freight and gas costs from the West Asia conflict cut Q2 FY27 margins by about 150 bps.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "the slight moderation in margin was mainly impacted by cost environment, more particularly higher international freight costs and as well as higher fuel costs, basically gas prices, which impacted our margins to the tune of nearly 150 bps."
+   },
+   {
+    "condition": "Defence shipments need validation, inspections and government export clearances, which make the timing of defence revenue uncertain.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So order book is not an issue. The only issue is the execution because, this particular industry, it is connected with validation, continuous inspections, and government clearances."
+   },
+   {
+    "condition": "A 12% safeguard duty on some steel imports has steadied domestic steel prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "Imposition of 12% safeguard duty on certain trade products has effectively corrected the price imbalance created by cheaper inflows hence provided robust support to domestic producers."
+   }
+  ],
+  "summary": "The genuinely new business at Goodluck India is defence: 155mm artillery shells made by its subsidiary GDAL. GDAL began production in late 2025, earned ₹46 crore in FY26 and ₹80 crore in Q1 FY27, and booked nothing in Q2 FY27 while a large order went through government validation. Management still guides ₹300 crore for FY27. It targets ₹1,000 crore-plus from 4,00,000-shell capacity by about FY29, after a roughly ₹500 crore expansion now due by September 2027. That would be about a fifth of today's ₹4,775 crore of sales at a 30–35% EBITDA margin, against about 9–10% for the group, so the effect on profit would be much larger than on sales. Smaller additions are a planned aerospace components line (₹80 crore investment, ₹180 crore of revenue targeted in 4–5 years), sole-bidder status for a Munitions India shell tender, a hydraulic tube plant now at 65–70% utilisation, higher-margin front fork tube and US conduit pipe capacity, and a fast-growing but low-margin solar structures line of about ₹400 crore. The company also plans to merge the defence subsidiary, now 69% owned, and Goodluck Green Energy into the listed company, with valuations not yet set. Still unproven are the steadiness of defence revenue given clearance delays, the delayed shell expansion, realisations as rivals add capacity, and a consolidated debt of about ₹1,000 crore that management keeps near 2.5x EBITDA.",
+  "nothing_new_because": null
+ }
+}

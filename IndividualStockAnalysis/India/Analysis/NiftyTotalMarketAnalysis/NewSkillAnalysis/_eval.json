@@ -13,7 +13,7 @@
   "ok": true
  },
  "N3": {
-  "quotes": 7594,
+  "quotes": 31181,
   "not_found": [],
   "n_not_found": 0,
   "not_in_reading": [],
@@ -21,13 +21,13 @@
  },
  "N4": {
   "faults": [],
-  "figures_not_matched": 56,
+  "figures_not_matched": 287,
   "ok": true
  },
  "N5": {
   "covered": 752,
   "with_a_change": 279,
-  "skill_run": "2026-11-26",
+  "skill_run": "2026-12-17",
   "faults": [],
   "ok": true
  },
@@ -51,22 +51,34 @@
   "ok": true
  },
  "N9": {
-  "read": 289,
-  "not_read": 965,
+  "read": 1250,
+  "not_read": 4,
   "failed_last_try": [],
   "older_than_their_documents": 0,
-  "input_tokens_millions": 30.0,
-  "output_tokens_millions": 4.1
+  "input_tokens_millions": 128.8,
+  "output_tokens_millions": 15.9
  },
  "N10": {
-  "things_with_a_stated_share": 220,
-  "above_their_band": 3,
+  "things_with_a_stated_share": 933,
+  "above_their_band": 18,
   "examples": [
+   [
+    "ANURAS",
+    "Pharma key starting materials and intermediates",
+    20,
+    "5_to_10"
+   ],
    [
     "BHARTIARTL",
     "Stake in Airtel Africa raised to about 79% by shar",
     30.5,
     "under_2"
+   ],
+   [
+    "CARBORUNIV",
+    "Electrominerals export push and treated grains",
+    33,
+    "5_to_10"
    ],
    [
     "EICHERMOT",
@@ -75,10 +87,40 @@
     "5_to_10"
    ],
    [
+    "ENDURANCE",
+    "AURIC Bidkin 2W alloy wheel plant",
+    9,
+    "2_to_5"
+   ],
+   [
+    "JAIBALAJI",
+    "Specialized ferroalloy capacity expansion to 1.9 l",
+    28,
+    "5_to_10"
+   ],
+   [
     "JSWENERGY",
     "Renewable build-out of about 3 GW a year (includin",
     39.8,
     "10_to_25"
+   ],
+   [
+    "KANSAINER",
+    "Paint+ premium range and new launches (e.g. Excel ",
+    10,
+    "2_to_5"
+   ],
+   [
+    "KPIL",
+    "First major gas pipeline project in the UAE (Middl",
+    11.8,
+    "2_to_5"
+   ],
+   [
+    "NMDC",
+    "Trading of NMDC Steel's HR coils (temporary)",
+    21.6,
+    "under_2"
    ]
   ]
  },
@@ -86,25 +128,26 @@
   "sona_blw_robotics": true,
   "parag_milk_avvatar_pride_of_cows": true,
   "calls_dwell_on_peptides": 28,
-  "of_them_read": 10,
-  "with_a_peptide_thing": 10,
+  "of_them_read": 28,
+  "with_a_peptide_thing": 28,
   "read_without_one": [],
-  "peptide_theme_companies": 0
+  "peptide_theme_companies": 43
  },
  "tally": {
-  "kept_new": 1879,
-  "kept_orders": 623,
-  "kept_partnerships": 1063,
-  "kept_industry": 1361,
-  "exact": 7527,
-  "bad_values": 3,
-  "missing": 37,
-  "dropped_orders": 9,
-  "close": 7,
-  "dropped_industry": 5,
-  "dropped_order_book": 1,
-  "dropped_new": 2,
-  "dropped_partnerships": 3
+  "kept_new": 7754,
+  "kept_orders": 3057,
+  "kept_partnerships": 4042,
+  "kept_industry": 5903,
+  "exact": 30889,
+  "elsewhere": 2,
+  "close": 26,
+  "missing": 142,
+  "dropped_industry": 29,
+  "dropped_order_book": 5,
+  "dropped_partnerships": 15,
+  "bad_values": 20,
+  "dropped_orders": 25,
+  "dropped_new": 10
  },
  "hard_failures": []
 }

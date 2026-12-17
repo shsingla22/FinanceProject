@@ -1,0 +1,725 @@
+{
+ "symbol": "MBAPL",
+ "stamp": "e592e1bfc7dc1d6f90671dee907015f2",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:28:19",
+ "usage": {
+  "input": 79954,
+  "output": 17602,
+  "seconds": 139
+ },
+ "cost_usd": 0.671856,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2138.0,
+   "sales_prev_ttm_cr": 1441.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 715.0,
+   "sales_growth_latest_quarter": 0.5888888888888888,
+   "opm_pct": 18.0,
+   "industry": "Fertilizers",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 688
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106868805",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106703744",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-04-23",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106597944",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-01-16",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106499322",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-15",
+    "title": "Investor presentation",
+    "doc_id": "106861583",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-14",
+    "title": "Investor presentation",
+    "doc_id": "106697410",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106462518",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Outcome of Board Meeting — Madhya Bharat Agro Products Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106491293",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106491299",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106548364",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Arrangements for strategic, technical, manufacturing, or marketing tie up — Arrangements for strategic, technical, manufacturing, or marketing tie up",
+    "doc_id": "106574712",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106577205",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations at new location at Dhule, Maharashtra",
+    "doc_id": "106577399",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production of its enhanced capacity at its Unit at Banda, Distt. Sagar, Madhya Pradesh",
+    "doc_id": "106577430",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106591541",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Madhya Bharat Agro Products Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106592383",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 17, 2026.",
+    "doc_id": "106592385",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641441",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641442",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Stock split — Madhya Bharat Agro Products Limited has informed the Exchange that the Board of Directors at its meeting held on May 26, 2026, has considered and approved subdivision of 1 equity shares of Rs. 10 each into 5 equity shares of Rs. 2 each.",
+    "doc_id": "106641443",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026.",
+    "doc_id": "106641444",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641472",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'In compliance with Regulation 34(2)(f) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we are submitting herewith the Business Responsibility and Sustainability Report (BRSR) for the Financial Year 2025-2026 which forms part of the Annual Report for the aforesaid Financial Year.'.",
+    "doc_id": "106647452",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "Appointment — Appointment of Mr PARAS MAL SURANA as Non- Executive Independent Director of the company w.e.f. July 08, 2027.",
+    "doc_id": "106672145",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Madhya Bharat Agro Products Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106696518",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-07-14",
+    "title": "Outcome of Board Meeting — Financial Results As on 30th June 2026",
+    "doc_id": "106696552",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 29, 2026.",
+    "doc_id": "106715414",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — ''.",
+    "doc_id": "106715443",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 10, 2026.",
+    "doc_id": "106777565",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Updates — 'Restructuring the utilisation of proceeds from the Preferential Issue of Equity Shares '.",
+    "doc_id": "106777586",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106796725",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Postponement of commercial production/operations — Postponement of commercial production/operations",
+    "doc_id": "106838088",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Madhya Bharat Agro Products Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860382",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Adoption of new line(s) of business — Adoption of new line(s) of business",
+    "doc_id": "106860403",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Commencement of commercial production/operations — Commencement of commercial production/operations",
+    "doc_id": "106876986",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Madhya Bharat Agro Products makes phosphatic fertilisers. Its main products are single super phosphate (SSP, sold as 'Annadata') and NPK/DAP complex fertilisers (sold as 'Bharat'). It is backward-integrated into beneficiated rock phosphate, sulphuric acid and phosphoric acid, and sells to farmers through 3,000+ wholesalers/dealers and 40,000+ retailers in 14+ states. It reports a single fertiliser segment that mixes its own manufactured product with imported fertiliser it trades. In Q3 FY26 imports were ₹280 crore of ₹615 crore revenue, and the company states SSP market shares of 9% in Madhya Pradesh and 19% in Chhattisgarh. Until FY26 all production came from Sagar (Madhya Pradesh). A new Dhule (Maharashtra) complex is now starting up.",
+  "new": [
+   {
+    "name": "Dhule DAP/NPK plant (3.3 lakh MTPA) with captive phosphoric acid",
+    "kind": "capacity",
+    "what": "This is a second-hand plant bought from Birla Copper and rebuilt at Dhule, Maharashtra. It is a 330,000 MTPA DAP/NPK unit with a 99,000 MTPA captive phosphoric acid plant. The phosphoric acid plant began commercial production in September 2026. The DAP/NPK unit was postponed on 31 October 2026 and began commercial production on 2 December 2026. It doubles NPK/DAP capacity and gives the company its first complex-fertiliser plant outside Madhya Pradesh, close to western and southern markets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phosphoric acid plant commercial production announced 28 September 2026; DAP/NPK commercial production from 2 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 675,
+     "target": "Revenue of approximately ₹2,000 crore at current prices at full capacity; 40%–50% utilisation initially; 'comfortably achieve 70% capacity utilisation in FY28'; company-wide FY28 revenue guidance of around ₹4,000 crore maintained",
+     "market": "₹3,500 crore incremental revenue opportunity at optimal utilisation from the whole ~1 mn MT Dhule complex (P1)"
+    },
+    "numbers_note": "The ₹675 crore is the total project cost for Dhule and the Sagar projects combined (T3), not Dhule alone. The ₹2,000 crore is management's full-capacity figure at current prices. Timing slipped: T3 targeted commissioning 'before October 2026', T2 guided 60% utilisation, and T1 cut the initial guidance to 40%–50%.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "At the stated 70% utilisation in FY28, ₹2,000 crore at full capacity implies about ₹1,400 crore a year. That is about 65% of trailing sales of ₹2,138 crore and about 35% of the ₹4,000 crore FY28 revenue guidance.",
+    "earnings_effect": "Management says the new capacity will not raise the EBITDA margin. It expects Dhule to earn margins similar to the existing 12%–13%, so EBITDA grows in absolute terms only. Start-up teething issues are flagged.",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "DAP/NPK plant of production capacity of 3,30,000 TPY has since commenced commercial production from 02nd December 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "At Dhule, we have a capacity of 330,000 MT for NPK/DAP. At current prices, this translates into revenue of approximately ₹ 2,000 crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "I do not think there will be any addition to the EBITDA margin in percentage terms. The new capacities will contribute to EBITDA growth in absolute terms."
+     }
+    ],
+    "watch": "The plant is second-hand, has already slipped about two months, and is guided at only 40%–50% utilisation at first, so the FY28 ramp to 70% is unproven."
+   },
+   {
+    "name": "Dhule SSP plant (3.3 lakh MTPA) and sulphuric acid",
+    "kind": "capacity",
+    "what": "A 1,000 TPD (330,000 MTPA) SSP plant and a 198,000 MTPA sulphuric acid plant at Dhule were declared in commercial production from 31 March 2026. Total SSP capacity rose from 240,000 to 570,000 MTPA. As of the November 2026 call, however, sales from Dhule SSP had not begun; management expected them within about 10 days.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Commercial production declared 31 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Revenue of approximately ₹600–700 crore at full capacity; assume 40%–50% capacity utilisation initially",
+     "market": null
+    },
+    "numbers_note": "In April (T3) management said sales would start 'in the next two months'; by November (T1) they still had not started. Company-wide SSP output in Q2 FY27 was 53,088 MT against 62,334 MT a year earlier, a utilisation of 37% on the enlarged 570K MTPA capacity.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹600–700 crore at full capacity is about 28%–33% of trailing sales of ₹2,138 crore. At the guided 40%–50% utilisation it is about ₹240–350 crore, roughly 11%–16% of current sales and less against the ₹4,000 crore FY28 target.",
+    "earnings_effect": "Not stated specifically. SSP EBITDA was guided at about ₹1,800 per tonne for FY27, against about ₹6,000 per tonne for NPK.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "has successfully commenced the commercial production of 1000 TPD Single Super Phosphate (SSP) plant located at new location at Dhule, Maharashtra from 31st March, 2026."
+     },
+     {
+      "doc": "T1",
+      "quote": "However, there have been certain issues, and sales are yet to commence."
+     },
+     {
+      "doc": "T1",
+      "quote": "In addition, we have an SSP capacity of 330,000 MT, which translates into revenue of approximately ₹ 600–700 crore."
+     }
+    ],
+    "watch": "Eight months after commercial production was declared, no Dhule SSP had been sold, and company-wide SSP volumes fell year on year."
+   },
+   {
+    "name": "Dhule Phase II: further 3.3 lakh MTPA DAP/NPK with phosphoric and sulphuric acid",
+    "kind": "capacity",
+    "what": "In January 2026 the board gave in-principle approval for a second Dhule phase: 330,000 MTPA of DAP/NPK, 66,000 MTPA of phosphoric acid and 396,000 MTPA of sulphuric acid. It was targeted for October 2027 (T1 says FY28). It would take total fertiliser capacity to about 1.56–1.6 mn MTPA. Project cost and funding are not yet finalised.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Board in-principle approval 8 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Commissioning by October 2027 / FY28, 'resulting in an additional 25% revenue upside'",
+     "market": null
+    },
+    "numbers_note": "Sulphuric acid capacity is given as 396,000 MTPA in F003, T2, T3 and P2, but as 198,000 MTPA in T1. Project cost is not disclosed. Funding could be equity, debt or accruals (T2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management put this phase at an additional 25% revenue upside over its baseline. It is the same size as Phase I, which management values at about ₹2,000 crore at full capacity, but it would have run only about two years by the three-year horizon.",
+    "earnings_effect": "Not stated; management guides a 12%–13% EBITDA margin across new capacity.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Principal approval for expansion of additional capacity of 3,30,000 TPY DAP/ NPK plant with 66,000 TPY Phosphoric Acid and 3,96,000 TPY sulphuric Acid Plants, at Dhule, Maharstra."
+     },
+     {
+      "doc": "T1",
+      "quote": "As for the next phase, we are still working on the project cost."
+     },
+     {
+      "doc": "T3",
+      "quote": "This will be followed by a further phase of expansion by October 2027, resulting in an additional 25% revenue upside."
+     }
+    ],
+    "watch": "The project has no disclosed cost or funding plan, and the first Dhule phase has already run late."
+   },
+   {
+    "name": "Sagar DAP/NPK expansion (90,000 MTPA) and sulphuric acid",
+    "kind": "capacity",
+    "what": "NPK/DAP capacity at the Sagar (Banda) unit was raised from 240,000 to 330,000 MTPA from 31 March 2026. A 165,000 MTPA sulphuric acid plant was added at the same time, at an investment of about ₹107 crore. It adds more of the existing product at the existing site.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Commercial production from 31 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 107,
+     "target": "Existing facilities expected to operate at around 90% capacity utilisation going forward (T2)",
+     "market": null
+    },
+    "numbers_note": "The ₹107 crore investment is stated in F008. NPK/DAP utilisation was 43% in Q1 FY27 and 58% in Q2 FY27. H1 FY27 NPK/DAP sales were 92,381 tonnes against 1,16,287 a year earlier.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Using management's own Dhule figure of ₹2,000 crore for 330,000 MT, 90,000 MT at full capacity would be roughly ₹545 crore. That is about 25% of trailing sales or about 14% of the ₹4,000 crore FY28 target, but current utilisation is far below full.",
+    "earnings_effect": "Not stated separately. Own-manufactured NPK is described as earning 13%–14% EBITDA margins.",
+    "evidence": [
+     {
+      "doc": "F008",
+      "quote": "has successfully commenced commercial production of its enhanced capacity of Diammonium Phosphate & Nitrogen and phosphorus (DAP/NPK) plant at its Unit at Banda, Distt. Sagar, Madhya Pradesh, from 2,40,0000 MTPA to 3,30,000 MTPA."
+     }
+    ],
+    "watch": "NPK/DAP volumes fell in H1 FY27 despite the added capacity, so the extra tonnes are not yet being sold."
+   },
+   {
+    "name": "New NPK grades (15:15:15, 9:24:24, 16:20:0:13)",
+    "kind": "product",
+    "what": "Until FY26 the company made only one NPK grade (20:20:0:13) alongside SSP. In Q1 FY27 it introduced three further complex-fertiliser grades. The Dhule plant can make all NPK and DAP grades, which lets the company replace imported variants with its own output.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q1 FY27 (April–June 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or volume is given for the new grades. Their size depends on the Dhule and Sagar NPK capacity sized above.",
+    "earnings_effect": "Not stated directly. Own-made NPK earns 13%–14% EBITDA against 2.5%–6% on imported grades, so replacing imports would lift the margin mix.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "The introduction of 15:15:15, 9:24:24, and 16:20:0:13 complements our existing product portfolio, enhancing our market reach and supports long-term volume growth through a more diversified product mix."
+     },
+     {
+      "doc": "T4",
+      "quote": "since currently we manufacture only one product is 20:20:0:13 along with SSP."
+     }
+    ],
+    "watch": "There is no disclosure of how much of the new grades has been made or sold."
+   },
+   {
+    "name": "Imported / traded NPK fertilisers",
+    "kind": "business_line",
+    "what": "Because Sagar was at full capacity in FY26 and made only one NPK grade, the company imported other NPK variants to offer farmers a full basket. This also acts as a seeding operation for South India ahead of Dhule. Purchases of stock-in-trade rose to ₹407 crore in FY26 from ₹119 crore in FY25, and imports were ₹280 crore of Q3 FY26 revenue. Trading then dropped sharply in Q4 FY26 and Q1 FY27, though T1 says imports continue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Scaled up during FY26",
+    "numbers": {
+     "revenue_cr": 280,
+     "revenue_period": "Q3 FY26 (October–December 2025)",
+     "share_of_sales_pct": 45.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "'we will keep importing fertilizers' depending on opportunity and demand",
+     "market": null
+    },
+    "numbers_note": "The 45.5% share is computed from the stated ₹280 crore of ₹615 crore Q3 FY26 revenue. Purchases of stock-in-trade were ₹0.2 crore in Q4 FY26 and ₹25.5 crore in Q1 FY27 (P2).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "In FY26, purchases of stock-in-trade were ₹407 crore against revenue of ₹1,867 crore, about 22%. The share swings with opportunity and should fall as Dhule makes more grades in-house.",
+    "earnings_effect": "Lower margin than manufacturing. Imported fertilisers yield about 2.5%–3% (later stated as about 6%) against 13%–15% for own production, which diluted the group margin to about 11% in Q3 FY26.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "In quarter, Rs. 615 crores was the total revenue against which the import was Rs. 280 crores and manufacturing was Rs. 335 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "Imported fertilizers typically yield returns of about 2.5% to 3%, whereas our own manufactured products generate EBITDA margins of around 13% to 14%."
+     }
+    ],
+    "watch": "Trading volume is opportunistic and low-margin, and it collapsed in the two quarters after Q3 FY26."
+   },
+   {
+    "name": "Western and southern India / pan-India market entry",
+    "kind": "geography",
+    "what": "The company has been concentrated in central India (14+ states). With Dhule it plans to sell across the country, with a dedicated marketing office for southern markets. Imports were used to seed demand in the south. It also signed distribution tie-ups with DeHaat (Green Agrevolution) and Yara Fertilisers India to sell agri-inputs through their networks.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "FY26–FY27, alongside the Dhule project",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Expand 'From 11 states to pan India presence' (P2)",
+     "market": "P2 states that ~42% of NPK+DAP demand remains import-dependent"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No separate regional revenue is given. These markets are the outlet for the Dhule capacity sized above.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Even if Maharashtra is facing drought conditions, we can push our products in other states such as Karnataka, Tamil Nadu, Andhra Pradesh and Telangana, among others."
+     },
+     {
+      "doc": "T4",
+      "quote": "This helps us expand our market presence and acts as a seeding operation in the South India market."
+     }
+    ],
+    "watch": "Management notes drought in Maharashtra, and dealer reach in new southern states is untested."
+   },
+   {
+    "name": "Green ammonia offtake with SECI",
+    "kind": "partnership",
+    "what": "In March 2026 the company signed a 10-year agreement with Solar Energy Corporation of India (SECI) to buy 130,000 MT a year of green ammonia under the National Green Hydrogen Mission. Supply is expected from April 2029. The price is capped at ₹53,000 per MT delivered, or the grey ammonia price if that is lower. The company makes no capital outlay.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Agreement signed 30 March 2026; supplies from April 2029",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Supplies expected from April 2029",
+     "market": null
+    },
+    "numbers_note": "This is an input contract, not revenue. Grey ammonia was quoted at about ₹90,000/MT in April 2026, and ammonia has since softened (T1).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "It is a raw-material purchase contract that lowers input cost; it adds no sales.",
+    "earnings_effect": "Lower ammonia cost when grey ammonia is above the ₹53,000/MT cap, with no capex. The benefit starts only from FY30.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "An upper price of ₹53,000 per metric ton has been fixed, delivered at our plant."
+     },
+     {
+      "doc": "T3",
+      "quote": "Currently, grey ammonia prices are around ₹90,000 per metric ton, so in that case we will receive Green Ammonia at ₹53,000 per metric ton."
+     }
+    ],
+    "watch": "Supply depends on a third-party producer building the plant by 2029, and the benefit disappears if grey ammonia falls below the cap."
+   },
+   {
+    "name": "Commission agency business",
+    "kind": "business_line",
+    "what": "From 14 November 2026 the board adopted a new line of commission agency mandates, taken up as and when they arise using the company's network. Management called it immaterial and disclosed it only for regulatory compliance.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "14 November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Contribution 'expected to be hardly 2%–3%'",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Management itself caps the contribution at about 2%–3%.",
+    "earnings_effect": "F028 says it is expected to contribute to revenue and profit growth; no margin is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "as the contribution from this business is expected to be hardly 2%–3%."
+     },
+     {
+      "doc": "F028",
+      "quote": "To undertake commission agency mandates as and when arises, leveraging our established network."
+     }
+    ],
+    "watch": "The activity is opportunistic and management has told investors not to give it significant weight."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-30",
+    "kind": "partnership",
+    "with": "Solar Energy Corporation of India (SECI)",
+    "what": "10-year purchase of 130,000 MT a year of green ammonia, capped at ₹53,000/MT, from April 2029",
+    "opens": "Price-capped long-term ammonia supply, a key NPK input",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "Therefore, there is no capex involved from our side."
+   },
+   {
+    "date": "2026-03-02",
+    "kind": "mou",
+    "with": "Yara Fertilisers India Private Limited",
+    "what": "MoU for marketing and selling agri-inputs through Yara's distribution network",
+    "opens": "Access to Yara's distribution network",
+    "value_cr": null,
+    "doc": "F004",
+    "quote": "The Company expects meaningful revenue contribution from this agreement."
+   },
+   {
+    "date": "2025-12-06",
+    "kind": "partnership",
+    "with": "Green Agrevolution Private Limited (DeHaat)",
+    "what": "Selling and marketing agreement for agri-inputs through DeHaat's distribution network",
+    "opens": "A new sales channel via DeHaat's network",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "The Company expects meaningful revenue contribution from this agreement."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Birla Copper",
+    "what": "Purchase of a second-hand fertiliser plant relocated to Dhule",
+    "opens": "Low-cost DAP/NPK capacity in Maharashtra",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "It is also important to note that we have acquired this second-hand plant from Birla Copper, so there could be some initial challenges."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Government raised the nutrient-based subsidy outlay for Rabi 2026-27 by 64%. Management says the revision inflated H1 margins to an exceptional 18%; it guides 12%–14% normally.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The overall nutrient-based subsidy outlay has been hiked by 64% to ₹62,370 crore, up from ₹37,952 crore last Rabi season."
+   },
+   {
+    "condition": "A new government package supports domestic sulphur and sulphuric acid producers against high sulphur prices.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "A new special package covers 20% of actual procurement costs for domestic sulfur and sulfuric acid manufacturers subject to floor prices."
+   },
+   {
+    "condition": "The West Asia conflict and Strait of Hormuz disruption keep phosphoric acid, sulphur, freight and insurance costs high.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Globally, geopolitical tensions in West Asia and transit uncertainties around the Strait of Hormuz kept freight, insurance, and raw material costs elevated, particularly for phosphoric acid and sulfur, though ammonia softened and rock phosphate remains stable."
+   },
+   {
+    "condition": "Fewer imports of finished fertiliser from the Gulf shift demand to domestic producers.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "So, ultimately, the domestic manufacturing units in India are in a position to produce maximum."
+   },
+   {
+    "condition": "Policy and farmer demand are shifting toward balanced nutrition, favouring NPK complexes and SSP over urea.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Moreover, the structural push towards balanced nutrient application continues to create a strong runway for complex NPK fertilizers."
+   }
+  ],
+  "summary": "What is new here is mostly capacity and geography in the company's existing business. The Dhule complex in Maharashtra adds 330,000 MTPA of DAP/NPK, which only started commercial production on 2 December 2026, plus 330,000 MTPA of SSP, which was declared in production in March 2026 but had not sold anything by mid-November. Management puts their full-capacity revenue at about ₹2,000 crore and ₹600–700 crore, against trailing sales of ₹2,138 crore, and has kept its FY28 revenue guidance of about ₹4,000 crore. A further 330,000 MTPA Dhule phase is approved in principle but has no disclosed cost. Smaller items are three new NPK grades, a southern and western market push with DeHaat and Yara tie-ups, a green ammonia offtake from April 2029, and a commission agency line management caps at 2%–3%. Management says the new capacity will grow EBITDA in rupees but not the margin, which it guides at about 12%–14%. It calls Q2's 18% a one-off from the subsidy revision, and low-margin traded imports can dilute it further. Execution is the main question: Dhule slipped from 'before October' to December, utilisation guidance was cut from 60% (July) to 40%–50% (November), the plant is second-hand, and H1 NPK/DAP and SSP volumes fell year on year despite the added capacity.",
+  "nothing_new_because": null
+ }
+}

@@ -1,0 +1,643 @@
+{
+ "symbol": "RESPONIND",
+ "stamp": "33c0155276ffd9b425941f8573abb816",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:31:09",
+ "usage": {
+  "input": 106936,
+  "output": 4905,
+  "seconds": 41
+ },
+ "cost_usd": 0.525844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1139.42,
+   "sales_prev_ttm_cr": 1400.94,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 204.89,
+   "sales_growth_latest_quarter": -0.3469641434262949,
+   "opm_pct": 14.46,
+   "industry": "Furniture, Home Furnishing",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 896
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Responsive Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437870",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437879",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Appointment — Appointment of Ajay Shanghavi as Non- Executive Independent Director of the company w.e.f. November 11, 2025.",
+    "doc_id": "106437893",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Updates — 'Intimation of reconstitution of board committees of company'.",
+    "doc_id": "106437910",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-04",
+    "title": "Updates — 'Withdrawal of reclassification application under Regulation 31A of SEBI LODR Regulations'.",
+    "doc_id": "106461021",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Updates — 'Investor Presentation'.",
+    "doc_id": "106475019",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Resignation — Resignation of Mr Bhavneet Singh Chadha as Chief Financial Officer of the company w.e.f. January 12, 2026.",
+    "doc_id": "106496054",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Appointment — Appointment of Ms Jeny Gowadia as Non- Executive Independent Director of the company w.e.f. February 04, 2026.",
+    "doc_id": "106520275",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Reconstitution of Committees of Board'.",
+    "doc_id": "106520291",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106534606",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Responsive Industries Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106534635",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Updates — 'Integrated filings of Financials'.",
+    "doc_id": "106534730",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Responsive Industries Reports Q3 & 9M FY2026 Financial Results\".",
+    "doc_id": "106534746",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Disclosure for creation of pledge by Promoter Group of the Company'.",
+    "doc_id": "106543339",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-24",
+    "title": "Updates — 'Investor Presentation - February 2026'.",
+    "doc_id": "106543574",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Disclosure for creation of pledge by promoter group of the company'.",
+    "doc_id": "106552144",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'Revised disclosure for creation of pledge by promoter group'.",
+    "doc_id": "106552681",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "General Updates — General Updates -Clarification Regarding Disclosure Submitted By ESG Rating Provider",
+    "doc_id": "106563066",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Updates — 'Disclosure for creation of pledge by promoter group of the company'.'.",
+    "doc_id": "106566062",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Disclosure for creation of pledge by the promoter group of the company'.",
+    "doc_id": "106575817",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Resignation — Resignation of Ms Mohini Sharma as Company Secretary & Compliance Officer of the company w.e.f. March 31, 2026.",
+    "doc_id": "106576118",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Appointment — Appointment of Mr Ruvi Bhansali as Chief Financial Officer of the company w.e.f. April 13, 2026.",
+    "doc_id": "106588252",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — 'Disclosure for release of pledged shares' by the promoter group entity of the company'.",
+    "doc_id": "106606001",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Appointment — Appointment of Mr Jayesh Jain as Company Secretary & Compliance Officer of the company w.e.f. May 04, 2026.",
+    "doc_id": "106608198",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Press Release — a press release dated May 08, 2026, titled \"Media Release for scale in business operations and acquisition of large-scale strategic partnerships\".",
+    "doc_id": "106614886",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Responsive Industries Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641156",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Resignation — Resignation of Mr Rishabh Aga as Chairman of the company w.e.f. May 26, 2026.",
+    "doc_id": "106641199",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Resignation — Resignation of Mr as Non- Executive Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106641202",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106641204",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr Aayush Agarwal as Chairman of the company w.e.f. May 26, 2026.",
+    "doc_id": "106641208",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr Aayush Agarwal as Non- Executive Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106641216",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — General Updates",
+    "doc_id": "106641237",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106642072",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Disclosure under SEBI (SAST) Regulations, 2011'.",
+    "doc_id": "106659693",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-06-15",
+    "title": "Updates — 'Disclosure Under Regulation 31 Of SEBI (SAST) Regulations, 2011 & Regulation 7(2) Of SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106663228",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106674016",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Disclosure Under Regulation 31(2) Of The SEBI (SAST) Regulations, 2011 & Regulation 7(2) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106692430",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 24, 2026.",
+    "doc_id": "106709875",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Appointment — Appointment of Mr. Bajrang Lal Bajaj as Non- Executive Independent Director of the company w.e.f. July 24, 2026.",
+    "doc_id": "106709915",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106709929",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106709940",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Business Responsibility and Sustainability Report ( BRSR ) for thefinancial year 2025-26'.",
+    "doc_id": "106719925",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Letter to Shareholders for intimation of 44th AGM'.",
+    "doc_id": "106720818",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Responsive Industries Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106744367",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "General Updates — Disclosure Under Regulation 31(2) Of The SEBI (SAST) Regulations, 2011 & Regulation 7(2) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015",
+    "doc_id": "106764450",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 17, 2026.",
+    "doc_id": "106783231",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Disclosure Under Regulation 31 (1) & (2) Of The SEBI (SAST) Regulations, 2011 & Regulation 7(2) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106818933",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation — Resignation of Mr Sanjiv Swarup as Non- Executive Independent Director of the company w.e.f. October 22, 2026.",
+    "doc_id": "106825189",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106825193",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106825209",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106825224",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Responsive Industries Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836743",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106836766",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — Reconstitution of Committees",
+    "doc_id": "106836944",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — Disclosure Under Regulation 31(2) Of The SEBI (SAST) Regulations, 2011 & Regulation 7(2) Of The SEBI (Prohibition Of Insider Trading) Regulations, 2015",
+    "doc_id": "106847387",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Responsive Industries makes PVC-based products at a single plant at Boisar, Maharashtra. Its range covers vinyl flooring (including LVT and SPC), synthetic leather, synthetic ropes and waterproof membranes, sold in India and exported to more than 70 countries, largely to commercial, hospitality, healthcare, transport, sports and education buyers. The company reports a single PVC products segment. On a standalone basis, vinyl flooring was 58.63% of turnover and synthetic leather 23.10%. Consolidated revenue for FY2025-26 was about ₹1,394 crore against ₹1,418 crore the year before. Standalone revenue was ₹541 crore, of which ₹382 crore came from India and ₹159 crore from exports. The year before, exports were ₹247 crore of standalone revenue. Sales have since fallen to ₹1,139 crore over the last four quarters, and the latest quarter, at ₹205 crore, was down 34.7% on the year.",
+  "new": [
+   {
+    "name": "White-label / OEM manufacturing for global brands and retail chains",
+    "kind": "business_line",
+    "what": "In May 2026 the company announced that it had scaled up white-label and OEM manufacturing lines using its 100+ acre plant. It said it had secured and started large-scale partnerships with Tier-1 global brands, distributors, retail chains and institutional buyers. This would move the company from selling mainly under its own name to also making products for other brands. No customer names, volumes or values were given.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Announced 8 May 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No figures are disclosed. Total sales kept falling after the announcement: the latest quarter was ₹205 crore, down 34.7% year on year.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order or capacity figure for the OEM and white-label business, so it cannot be sized against the ₹1,139 crore of trailing sales.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "The Company has aggressively scaled its White Label and Original Equipment Manufacturer (OEM) business lines to capture significant market share across both domestic and international markets."
+     },
+     {
+      "doc": "F025",
+      "quote": "the Company has secured and initiated large-scale strategic partnerships with Tier-1 global brands, leading distributors, retail chains, and institutional buyers."
+     }
+    ],
+    "watch": "The partners are unnamed and no values are given, and the sharp fall in sales after the announcement shows no visible contribution yet."
+   },
+   {
+    "name": "Newly launched SPC wall panels (Wallcore) and Luxcore hybrid flooring",
+    "kind": "product",
+    "what": "The 2025-26 annual report presents two products marked 'Newly Launched': SPC wall cover panels under the Wallcore name and Luxcore hybrid flooring. The wall panels take the company's SPC rigid-core material from floors onto walls. They extend the existing flooring range rather than open a new market.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Shown as newly launched in the FY2025-26 annual report (2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales, capacity or target figures are given for either product.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Premium SPC Wall Panels for Elegant & Durable Interiors"
+     }
+    ],
+    "watch": "These may remain small variants within a flooring range that is already shrinking in sales."
+   },
+   {
+    "name": "Proposed entry into real estate, construction and infrastructure",
+    "kind": "business_line",
+    "what": "The board approved, and put to the August 2026 AGM as a special resolution, a change to the Memorandum of Association. It adds main objects covering building, developing, leasing and selling real estate, townships and infrastructure, and making prefabricated buildings. The stated aim is to open new opportunities in real estate. No project, investment or land is described.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval 24 July 2026; put to the 24 August 2026 AGM",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Only a change to the company's charter is disclosed; no business step is described.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Nothing in the documents gives a project, investment or revenue figure.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "alteration of Memorandum of Association (MoA) of the Company to insert an additional main object clause with a view to expand and unseal new opportunities in the real estate sector."
+     }
+    ],
+    "watch": "This is a diversification far from PVC manufacturing with no plan, capital or project disclosed, and it could divert cash from the core business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-05-08",
+    "kind": "partnership",
+    "with": "Unnamed Tier-1 global brands, leading distributors, retail chains and institutional buyers",
+    "what": "Large-scale white-label and OEM supply partnerships",
+    "opens": "High-volume contract manufacturing for other brands in India and abroad",
+    "value_cr": null,
+    "doc": "F025",
+    "quote": "the Company has secured and initiated large-scale strategic partnerships with Tier-1 global brands, leading distributors, retail chains, and institutional buyers."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Higher tariffs and war-related tension hit exports and stretched receivables. Standalone exports fell from ₹247 crore to ₹159 crore, and debtor days rose to 194 from 150.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "Surged tariffs and escalating war tension impacted the business of the Company"
+   },
+   {
+    "condition": "Tariff-led margin pressure on quarterly profit. Management expects normalisation, but sales kept falling into the September 2026 quarter.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "F013",
+    "quote": "Tariff-led margin pressure impacts Q3 profitability; normalization expected to support recovery ahead"
+   },
+   {
+    "condition": "Chinese oversupply is depressing global PVC product prices.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Chinese oversupply is suppressing prices globally;"
+   },
+   {
+    "condition": "Domestic producers are seeking anti-dumping duties and BIS (Bureau of Indian Standards) protection. This is not yet in force.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "R1",
+    "quote": "Domestic players are lobbying for anti-dumping and BIS protections;"
+   },
+   {
+    "condition": "Growing Indian PVC demand, driven by construction and infrastructure.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Industry estimates presented at Vinyl India 2025 suggest Indian PVC demand could reach ~7 million tonnes by FY2030 with ~7–8% CAGR."
+   }
+  ],
+  "summary": "Little that is genuinely new can be sized from these documents. The company is a PVC flooring and synthetic leather maker whose sales are shrinking: trailing sales are ₹1,139 crore against ₹1,401 crore a year earlier, and the latest quarter fell 34.7%. Tariffs and war tensions hit exports, which dropped from ₹247 crore to ₹159 crore on a standalone basis. Three things are new. First, a white-label and OEM push announced in May 2026, with unnamed Tier-1 brand and retail-chain partners. Second, newly launched SPC wall panels and Luxcore hybrid flooring. Third, a proposed charter change to allow real estate and construction, for which no step is disclosed. None of these has a stated revenue, order, capex or target figure, so none can be sized against company sales. The documents state nothing about their effect on margins. The OEM claims have not shown up in the reported numbers, the new products are small extensions of the existing range, and the real estate move is an unexplained diversification away from the core business.",
+  "nothing_new_because": null
+ }
+}

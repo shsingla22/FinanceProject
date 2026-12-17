@@ -1,0 +1,538 @@
+{
+ "symbol": "NESCO",
+ "stamp": "75052d67860185e68d3397a95a355f6a",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:24:46",
+ "usage": {
+  "input": 36544,
+  "output": 11484,
+  "seconds": 93
+ },
+ "cost_usd": 0.37585599999999997,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 940.0,
+   "sales_prev_ttm_cr": 831.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 228.0,
+   "sales_growth_latest_quarter": -0.046025104602510414,
+   "opm_pct": 56.0,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 678
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722947",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2025-11-19",
+    "title": "Investor presentation",
+    "doc_id": "106450131",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Updates — ''Re-Lodgement Of Transfer Requests Of Physical Shares -Monthly Updates'.",
+    "doc_id": "106439911",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Updates — 'Re-Lodgement Of Transfer Requests Of Physical Shares -Monthly Updates.'.",
+    "doc_id": "106463896",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Action(s) initiated or orders passed — Action(s) initiated or orders passed",
+    "doc_id": "106473116",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106479254",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "General Updates — General Updates",
+    "doc_id": "106479503",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-08",
+    "title": "Updates — 'Re-Lodgement of Transfer Request of Physical shares- Monthly Updates'.",
+    "doc_id": "106491963",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Board meeting held on January 27, 2026.",
+    "doc_id": "106508718",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Nesco Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508916",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — 'Intimation of opening of special window for transfer and dematerialisation of physical securities.'.",
+    "doc_id": "106518000",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'Re-lodgement of Transfer Requests of Physical Shares- Monthly Updates.'.",
+    "doc_id": "106528437",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Updates — As enclosed",
+    "doc_id": "106561379",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — As Enclosed",
+    "doc_id": "106588947",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — As enclosed",
+    "doc_id": "106590747",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Nesco Limited has informed to the Exchange about outcome of the Board Meeting held on 25.05.2026.",
+    "doc_id": "106639997",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Financial Results- 31.03.2026",
+    "doc_id": "106640098",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106640134",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — Updates",
+    "doc_id": "106650092",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Updates — As Enclosed",
+    "doc_id": "106656130",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — As enclosed",
+    "doc_id": "106659820",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Updates — Update",
+    "doc_id": "106662829",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'BRSR Report 2025-26'.",
+    "doc_id": "106685724",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Updates — 'Update'.",
+    "doc_id": "106685835",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Outcome of Board Meeting — Nesco Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106711692",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-28",
+    "title": "Appointment — Appointment of Senior Management Personnel of the Company",
+    "doc_id": "106714332",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — ''Transcript of 67th AGM held on 27 July 2026'.",
+    "doc_id": "106722947",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of key licenses",
+    "doc_id": "106759724",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106759728",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106776921",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106788306",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "Outcome of Board Meeting — Nesco Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106826932",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting of key licenses",
+    "doc_id": "106837585",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — Nesco Limited has published its 1st ESG Report for F.Y. 2025-2026",
+    "doc_id": "106866481",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "NESCO runs a single large campus, Nesco Center in Goregaon (East), Mumbai, and earns from five lines. It leases office space in IT Park Towers 3 and 4: about 17.7 lakh sq ft, 100% occupied by 26 clients at about ₹180 per sq ft per month. It runs the Bombay Exhibition Center and Nesco Events. Nesco Foods covers restaurants, food courts, banquets and catering. Indabrator is a small engineering arm making surface-preparation equipment for railways, defence and heavy engineering, and a wayside-amenities business on national expressways is not yet operating. For FY26 the chairman gave segment revenues of ₹398 crore for Realty (+8.6%), ₹260 crore for Exhibitions and Events (+30%), ₹238 crore for Foods (+107%) and ₹35 crore for Engineering, against total income of ₹1,031 crore that includes treasury income. On that basis Realty is roughly 39% of income, Exhibitions about 25%, Foods about 23% and Engineering about 3%; the documents do not state these shares directly.",
+  "new": [
+   {
+    "name": "Nesco Foods scaling into a major segment",
+    "kind": "business_line",
+    "what": "Nesco Foods is an older division that only in the last two years has become a large, fast-growing part of the business. It runs 12 restaurants, three food courts, a gaming zone, three banquet halls, a central kitchen that can make 80,000 meals a day, and the outdoor catering brand Gourmet Craft for exhibitions, corporate events and weddings. Revenue more than doubled in FY26 to ₹238 crore, which now roughly matches the exhibition business it grew out of.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "An earlier milestone on the presentation's timeline ('The beginning of Nesco Foods'). The surge came in FY25-26: H1 FY26 revenue was ₹101 crore, up 136%.",
+    "numbers": {
+     "revenue_cr": 238,
+     "revenue_period": "FY2025-26",
+     "share_of_sales_pct": null,
+     "growth_pct": 107,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "the growing demand for premium dining, catering and hospitality experiences (no size stated)"
+    },
+    "numbers_note": "The documents state no share of sales. ₹238 crore is about 23% of FY26 total income of ₹1,031 crore and about 25% of trailing sales of ₹940 crore. The presentation gives FY25 Foods revenue as ₹115 crore and H1 FY26 as ₹101 crore.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Foods is already about ₹238 crore, roughly a quarter of the ₹940 crore trailing sales, and it grew 107% in FY26 against 8.6% for Realty. Even much slower growth would likely keep it above a quarter of sales.",
+    "earnings_effect": "Not stated. The documents give no segment margin for Foods.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This division reported a revenue of ₹238 crores during the year, a growth of 107% over the previous year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we have added three new restaurants this year, taking the total count to 12 restaurants, one gaming arena, three food courts with over 25 brands serving multiple cuisines, one large central kitchen, three large banquet halls and a complete solution for venue, food and decor, which is all being done in-house."
+     }
+    ],
+    "watch": "Much of the growth is tied to events on the campus. The chairman also said many restaurants are run by third-party brands, so the margin and durability of this revenue are not shown."
+   },
+   {
+    "name": "Tower 2 office space (IT Park expansion)",
+    "kind": "capacity",
+    "what": "Tower 2 is a large integrated office-and-hotel building on a 6-acre plot next to the existing towers. The company has demolished the old structures on the site, received environmental clearance in August 2026, and received the Commencement Certificate from BMC on 30 October 2026. Estimated investment is about ₹3,500 crore, and the presentation states the IT Park will offer about 2.25 million sq ft of chargeable office space. Existing towers of about 1.77 million sq ft earned about ₹398 crore in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "IOD received March 2025. Site work began about 7-8 months before the July 2026 AGM. CC received 30 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3500,
+     "target": "The time of completion envisaged is about 60 months of getting commencement certificate.",
+     "market": "healthy demand for premium Grade-A office spaces, driven by the expansion of GCCs, MNCs and India's services sector"
+    },
+    "numbers_note": "The ₹3,500 crore covers the whole integrated Tower 2 (office plus hotel). The ₹640 crore paid to BMC in March 2025 for premium and fees is mentioned separately; whether it is part of the ₹3,500 crore is not stated.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Completion is about 60 months from the CC received on 30 October 2026, which puts it around late 2031. Tower 2 should therefore add essentially no revenue within three years, even though at existing rents its size could later be large against ₹940 crore of sales.",
+    "earnings_effect": "This is an investment phase. Funding is mainly from internal accruals, with debt possible only as a last-mile top-up. Management linked the earlier ₹640 crore payment to BMC to a dip in treasury income.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The estimated investment is about ₹3,500 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "The time of completion envisaged is about 60 months of getting commencement certificate."
+     },
+     {
+      "doc": "F031",
+      "quote": "The CC was received by the Company on 30 October 2026."
+     }
+    ],
+    "watch": "The timeline has already slipped: the FY25 report said 48 months and commencement in H2 FY26. A ₹3,500 crore build is more than twice the ₹1,650 crore treasury, which will cut treasury income."
+   },
+   {
+    "name": "Hotel within Tower 2",
+    "kind": "business_line",
+    "what": "Tower 2 includes a hotel, a business the company is not in today. The presentation describes 732 premium rooms and suites plus 172 serviced apartments, with conference, banquet, dining and wellness facilities. The chairman said the hotel and office space form one integrated structure and will open at about the same time.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Part of the Tower 2 plan; the CC was received 30 October 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Yes, it is expected to start in the same timelines of the IT Park and the commercial building.",
+     "market": null
+    },
+    "numbers_note": "The hotel's cost is not separated from the ₹3,500 crore Tower 2 estimate.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The hotel opens with Tower 2, about 60 months after the October 2026 CC, so it contributes nothing in the next three years. No revenue figure is given for after that.",
+    "earnings_effect": "Investment phase only. No margin guidance is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the entire structure will be completed at one time and both operations would mostly commence at the same time."
+     },
+     {
+      "doc": "T1",
+      "quote": "We also commenced work on Tower 2, a landmark integrated development comprising office space and a hotel, further strengthening our long-term growth pipeline."
+     }
+    ],
+    "watch": "The company has no hotel experience in the documents and has not stated an operator, so execution and returns are unproven."
+   },
+   {
+    "name": "Wayside Amenities on national expressways",
+    "kind": "business_line",
+    "what": "The company won tenders from National Highways Logistics Management Limited to build and run highway rest stops combining fuel, food courts, retail, parking and vehicle services. It originally had 11 sites under 3 tenders with estimated capex of about ₹400 crore. In 2026 it surrendered all 4 Raipur-Visakhapatnam sites and the remaining Bengaluru-Chennai site, citing local unrest, infrastructure deficiencies and land issues. It now builds only 4 sites on the Hyderabad-Visakhapatnam Expressway.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "2025 strategic foray; possession of the Hyderabad-Visakhapatnam sites taken by November 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 400,
+     "target": "this vertical is expected to start operations by end of this financial year",
+     "market": null
+    },
+    "numbers_note": "The ₹400 crore capex was stated in November 2025, when the plan was 11 sites. Only 4 sites remain, and no revised capex is given. Project costs of ₹1.25-1.5 crore on the surrendered sites were charged to the P&L in the June 2026 quarter.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue estimate for the 4 remaining sites, and the original capex figure applies to a much larger plan.",
+    "earnings_effect": "Investment phase. Surrendered sites cost ₹1.25-1.5 crore, charged to the June 2026 quarter, and the final financial impact of the surrenders 'cannot presently be estimated'.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Still in its development phase, this vertical is expected to start operations by end of this financial year."
+     },
+     {
+      "doc": "F018",
+      "quote": "The Company continues to carry on development on the 4 sites on Hyderabad Visakhapatnam Expressway in Khammam - Devarapalle section."
+     },
+     {
+      "doc": "T1",
+      "quote": "Project costs amount to about ₹1.25 to ₹1.5 crores and these are charged to the P&L in the quarter of June 2026."
+     }
+    ],
+    "watch": "Seven of the original 11 sites have been given up, so the venture has shrunk sharply, and the economics of the remaining sites are untested."
+   },
+   {
+    "name": "Exhibition hall additions and Hall 1 rebuild",
+    "kind": "capacity",
+    "what": "The Bombay Exhibition Center commissioned the pillar-free Hall 6 (15,443 sq m) in FY24-25. The company is now rebuilding Hall 1 at a cost within ₹200 crore, and will then merge Halls 2 and 3 into one larger hall. The CC for Hall 1 was received in October 2026. The exhibition segment grew 30% in FY26 to ₹260 crore, after hosting about 135 events.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Hall 6 was commissioned in FY24-25. The Hall 1 rebuild is under way in 2026, with CC received 30 October 2026.",
+    "numbers": {
+     "revenue_cr": 260,
+     "revenue_period": "FY2025-26 (whole Exhibitions and Events segment)",
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "will be constructed and operational within 12 months",
+     "market": null
+    },
+    "numbers_note": "The revenue and growth figures are for the whole segment, not for the new halls. The ₹200 crore is stated as an upper bound ('within ₹200 crores').",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no incremental revenue for the rebuilt or merged halls.",
+    "earnings_effect": "Not stated. Hall capacity is lost while halls are dismantled and rebuilt.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, as regards Hall 1, it is being dismantled at the moment and will be constructed and operational within 12 months. Overall capex for Hall 1 is within ₹200 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "This division reported a revenue of ₹260 crores during the year, a growth of 30% over the previous year."
+     }
+    ],
+    "watch": "The 12-month target was given in July 2026, but the CC came only in October 2026, and the April 2026 concert incident hangs over the events business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Strong demand for premium Grade-A office space from global capability centres and multinationals supports the IT Park and Tower 2.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The commercial real estate market continues to benefit from healthy demand for premium Grade -A office spaces, driven by the expansion of GCCs (Global Capability Center), MNCs and India's thriving services sector."
+   },
+   {
+    "condition": "Exhibitions, conventions and live events are growing on rising corporate participation.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The exhibitions and events industry continue to gain momentum, driven by rising corporate participation, increasing demand for business networking platforms, largescale consumer events, global exhibitions, conventions and live experiences."
+   },
+   {
+    "condition": "The very largest exhibitions have moved to much bigger venues outside Mumbai.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Extremely large exhibitions which were held at BEC and hosted at BEC earlier have moved to different venues which are several times larger such as Pragati Maidan or Noida."
+   },
+   {
+    "condition": "After the April 2026 concert deaths, the question of whether venue owners carry liability is being taken up with the Maharashtra government. The company's Vice President (Events and Exhibitions) was arrested and later granted bail.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And industry associations are taking up the matter with the Government of Maharashtra, as neither the venue nor the organizer should be held responsible in situations such as this."
+   },
+   {
+    "condition": "Soft demand in some capital goods sectors cut engineering revenue.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "This division reported a lower revenue of ₹35 crores during the year, mainly due to softer demand across certain capital goods sectors."
+   }
+  ],
+  "summary": "The most important new element already visible in the numbers is Nesco Foods. Revenue more than doubled to ₹238 crore in FY26, about a quarter of the company's ₹940 crore trailing sales, and it is likely to stay a quarter or more of sales, though the documents give no margin for it. The big future project is Tower 2, an integrated office-plus-hotel development costing about ₹3,500 crore. Its Commencement Certificate came only on 30 October 2026, and with a 60-month build it will add no revenue for roughly five years. The hotel in Tower 2 would be a business entirely new to the company. The wayside-amenities venture has shrunk from 11 sites to 4 after surrenders, is still being built, and has no stated revenue potential. The rebuild of exhibition Hall 1 (within ₹200 crore) adds capacity to an existing business that grew 30% last year. For now, earnings depend on the existing office towers and events: the heavy Tower 2 spending will run down the ₹1,650 crore treasury and its income, while sales in the latest quarter fell 4.6% from a year earlier.",
+  "nothing_new_because": null
+ }
+}

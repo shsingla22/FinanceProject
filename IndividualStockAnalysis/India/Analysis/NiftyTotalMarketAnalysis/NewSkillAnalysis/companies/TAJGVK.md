@@ -105,7 +105,7 @@ From the documents:
 - *filing of 1 Jul 2026* — “The property is expected to benefit from Bengaluru’s strong demand for corporate travel, MICE”
 - *presentation of 31 Jul 2026* — “Owned five-star real estate in prime micro-markets: 3 hotels in Hyderabad, India's top-performing demand hub.”
 
-**Across the industry** (Hotels & Resorts): of the 5 other companies read, 80% have a condition working for them that is at least moderate.
+**Across the industry** (Hotels & Resorts): of the 16 other companies read, 94% have a condition working for them that is at least moderate.
 
 ## Management
 

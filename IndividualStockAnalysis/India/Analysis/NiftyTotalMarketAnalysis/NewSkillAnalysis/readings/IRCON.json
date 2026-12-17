@@ -1,0 +1,717 @@
+{
+ "symbol": "IRCON",
+ "stamp": "67c47561a95750c17c5c2d002d476b20",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:05:44",
+ "usage": {
+  "input": 74941,
+  "output": 8509,
+  "seconds": 69
+ },
+ "cost_usd": 0.469944,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 9536.0,
+   "sales_prev_ttm_cr": 9788.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 2272.0,
+   "sales_growth_latest_quarter": 0.14921598381385937,
+   "opm_pct": 10.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 582
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849952",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-26",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106641812",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447303",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106844646",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739633",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Ircon International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106440011",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release- Highlights of Unaudited Financial Results for the quarter and half year ended 30th September, 2025\".",
+    "doc_id": "106440108",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106457100",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Cessation — Cessation of Mr Anand Kumar Singh as Executive Director of the company w.e.f. December 31, 2025.",
+    "doc_id": "106484408",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "Updates — 'Entrustment of additional charge of the post of Director (Projects), IRCON to Shri Sudhir Singh.",
+    "doc_id": "106484450",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Appointment — Appointment of Mr Sudhir Singh as Director (Projects) of the Company w.e.f. 2nd January, 2026",
+    "doc_id": "106486345",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Appointment of Statutory Foreign Branch Auditors for FY 2025-26",
+    "doc_id": "106495944",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Updates — Board Comments on fine levied by the Exchanges for the quarter ended 30th September 2025.",
+    "doc_id": "106518027",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106518041",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — Shri Sudhir Singh, Director (Projects) on additional charge designated as KMP of the Company",
+    "doc_id": "106518236",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Ircon International Limited has submitted to the Exchange, the financial results for the quarter and nine-months ended 31st December, 2025",
+    "doc_id": "106530166",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release- Highlights of Unaudited Financial Results for the quarter and nine months ended 31st December, 2025.\".",
+    "doc_id": "106530399",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Updates — 'Appointment to the post of Director (Projects), IRCON.'.",
+    "doc_id": "106532472",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Cessation — Cessation of Mr SudhirSingh as Executive Director of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534028",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Appointment — Appointment of Mr Rajesh Naik as Director (Projects) of the company w.e.f. February 13, 2026.",
+    "doc_id": "106534042",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Waiver of fines by NSE.",
+    "doc_id": "106537797",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106545677",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106547319",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Retirement — Retirement Shri Dunne Bujji Bhuvan Kumar, Executive Director/ General, IRCON, has ceased to be a Senior Management Personnel of IRCON w.e.f. 28th February, 2026",
+    "doc_id": "106547499",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Ircon International Limited with respect to recent news item captioned Ministry Of Railways Proposes Merger Of IRCON And RVNL As Shares Surge. The response from the Company is awaited.",
+    "doc_id": "106551264",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "News Verification — The Exchange has sought clarification from Ircon International Limited with respect to recent news item captioned Ministry Of Railways Proposes Merger Of IRCON And RVNL As Shares Surge. The response from the Company is attached.",
+    "doc_id": "106551364",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106559424",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — Shri Rajesh Naik, Director (Projects) designated as Key Managerial Personnel(KMP) of the Company:",
+    "doc_id": "106613275",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Updates — 'Board Comments on fine levied by the Exchanges for the quarter ended 31st December 2025:'.",
+    "doc_id": "106613284",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Outcome of Board Meeting — Ircon International Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106635913",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Press Release — \"Press Release- Highlights of Financial Performance for the fourth quarter and year ended on 31st March, 2026\".",
+    "doc_id": "106636465",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106644493",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Updates — 'Additional charge arrangement for the post of Chairman & Managing Director (CMD), IRCON'.",
+    "doc_id": "106670804",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106670829",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Board Comments on fine levied by the Exchanges for the quarter ended 31st March, 2026'.",
+    "doc_id": "106676720",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — 'Approval of appointment of Shri Saleem Ahmad, as CMD, IRCON on additional charge and designating him as Chief Executive Officer ( CEO ) and Key Managerial Personnel ( KMP ) of the Company:'.",
+    "doc_id": "106676723",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Cessation — Cessation of Mr Hari Mohan Gupta as Chairman & Managing Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106682051",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Appointment — Assumption of additional charge of the post of Chairman & Managing Director (CMD), IRCON by Shri Saleem Ahmad. w.e.f. July 01, 2026.",
+    "doc_id": "106682777",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr Vimal Kishor Nagar as ED/Electrical of the company w.e.f. August 07, 2026.",
+    "doc_id": "106731087",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Appointment — Appointment of Mr P.V. Sreekanth as ED/S&T of the company w.e.f. August 07, 2026.",
+    "doc_id": "106731088",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Ircon International Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739407",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release- Highlights of Financial Results for quarter ended on 30th June, 2026\".",
+    "doc_id": "106739664",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — Nomination of Non-Official (Independent) Director",
+    "doc_id": "106742624",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Appointment — Appointment of Mrs Suman Bala as Non- Executive Independent Director of the company w.e.f. August 17, 2026.",
+    "doc_id": "106746907",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106756310",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106756627",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "Retirement — Retirement of Shri P.V. Sreekanth, Executive Director/ S&T, IRCON, has ceased to be a Senior Management Personnel of IRCON w.e.f. 31st August, 2026",
+    "doc_id": "106762771",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Updates — 'Business Responsibility & Sustainability Report (BRSR) along with Independent Assurance Statement for the FY 2025-26.",
+    "doc_id": "106764588",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106789820",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106812542",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106814763",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Waiver of fines by NSE.",
+    "doc_id": "106822443",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106828990",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Ircon International Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106844511",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Disclosure under Securities and Exchange Board of India (Listing Obligations andDisclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106844571",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — \"Press Release- Highlights of Unaudited Financial Results for the second quarter and half year ended 30th September, 2026\".",
+    "doc_id": "106844689",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106873325",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IRCON International is a Navratna public-sector construction company under the Ministry of Railways. It builds railway, highway, tunnel, bridge, electrification and signalling projects, mainly for Indian Railways and other government bodies, and has a small but higher-margin overseas business in Algeria, Sri Lanka, Nepal, Bangladesh, Myanmar and Malaysia. Its 30 September 2026 order book of ₹21,296 crore splits into railways 76% (₹16,271 crore), highways 17% (₹3,538 crore) and others 7% (₹1,487 crore), and 91% of it is domestic. Through 11 subsidiaries and 7 joint ventures it also owns road PPP/HAM concessions, coal-connectivity railway JVs and a renewable power company; consolidated operating revenue was ₹9,071 crore in FY26.",
+  "new": [
+   {
+    "name": "Power distribution and smart-grid work for a state utility (Tripura)",
+    "kind": "order",
+    "what": "In June 2026 IRCON, in a joint venture with Badri Rai & Company (IRCON 26%, partner 74% and lead), won a contract from Tripura State Electricity Corporation. The work is an underground HT/LT power cable network with smart-grid systems (SCADA, ADMS, outage management, GIS mapping) and underground optical-fibre communication. This is a power-distribution utility, a customer and type of work outside IRCON's railway and highway core.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Letter of Award disclosed 2026-06-23",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The contract value is not given in the disclosed excerpt. IRCON is the minority (26%) partner, so only part of any value would accrue to it.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value for the order and no target for power-distribution work, so it cannot be sized against trailing sales of ₹9,536 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F029",
+      "quote": "it is to inform that IRCON in Joint Venture with M/s Badri Rai & Company (Lead Partner/ JV Partner-1) in the ratio of 26:74 respectively has been awarded with works contract by TSECL"
+     },
+     {
+      "doc": "F029",
+      "quote": "Erection, Testing and Commissioning of Under Ground Power Cable Network (HT & LT), Smart Grid Applications"
+     }
+    ],
+    "watch": "It is a single, minority-share order with no stated value, and the company has not said it will pursue more power-distribution work."
+   },
+   {
+    "name": "Kavach railway safety (signalling) work",
+    "kind": "business_line",
+    "what": "Management describes Kavach, the Indian Railways train-protection system, as a segment it has moved into and is taking jobs in. In May 2026 it said it is installing Kavach towers for Central Railway. This extends IRCON's existing signalling and telecom work into a newer railway safety technology.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Described as already entered by the November 2025 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, order value or target for Kavach is stated in any document.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "we have moved into Kavach as one of the segments. And in that, we have been taking certain jobs."
+     },
+     {
+      "doc": "T2",
+      "quote": "No manufacturing right now other than other than we are executing one project of installation of Kavach towers in central railway."
+     }
+    ],
+    "watch": "Kavach is not mentioned in the latest call, so its scale and momentum are unknown."
+   },
+   {
+    "name": "Hydro power project",
+    "kind": "business_line",
+    "what": "In November 2025 management said it had taken one hydro power project as part of an effort to diversify. The stated purpose is to learn that industry and see whether more such projects can be won, because its core markets were very competitive.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Disclosed in the 13 November 2025 call as recently taken",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "One project with no stated value or follow-on target.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "We have recently taken one particular project in a hydro power project."
+     }
+    ],
+    "watch": "It is not mentioned in the 2026 calls, so it may stay a one-off experiment."
+   },
+   {
+    "name": "Push to raise international share of the order book to 15%",
+    "kind": "geography",
+    "what": "The new CMD says IRCON is focusing heavily on overseas work, targeting Algeria, Sri Lanka, other African countries and Eastern Europe. The aim is to lift international orders from about 9% to 15% of the order book. Management says overseas work carries better margins and less competition. No large new overseas award is disclosed yet; the company only says it hopes for good work in the next quarter.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Stated as strategy in the 5 November 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 4,
+     "growth_pct": null,
+     "order_book_cr": 1988,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we want to take it up to 15% international orders",
+     "market": "huge works which have come up in Algeria, in African countries, and some Eastern Europe also"
+    },
+    "numbers_note": "The 4% is the international share of turnover given in the November 2025 call (96:4). ₹1,988 crore is international order book at 30.09.2026 (9%).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "International is 9% of the ₹21,296 crore order book today. If the 15% target is met on an order book of about ₹21,000–25,000 crore (about 2x revenue), overseas work would move toward roughly 10–15% of sales, against about 4% of turnover now.",
+    "earnings_effect": "Management says overseas work earns higher margins than domestic EPC, where margins are being squeezed; FY26 international profit was also helped by foreign-exchange gains.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our strategy, as explained earlier also, is to focus heavily on the overseas market where we get the better margins also, and there is less competition."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we want to take it up to 15% international orders."
+     }
+    ],
+    "watch": "This is a target with no new large overseas award yet, and in May 2026 management said Gulf-war energy turmoil made overseas sentiment challenging."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-10-09",
+    "what": "Five-year comprehensive annual maintenance contract for the integrated tunnel communication system (video surveillance, public address, emergency communication, network backbone) on the Katra-Banihal section",
+    "customer": "Konkan Railway Corporation Ltd.",
+    "value_cr": 96.25,
+    "new_segment": false,
+    "doc": "F045",
+    "quote": "installed in Katra-Banihal section (at tunnels, bridges and stations) of Northern Railway, for a period of Five years."
+   },
+   {
+    "date": "2026-10-12",
+    "what": "EPC track works (ballast, P.Way materials, laying and linking of track) for 32.5 T axle load on the Gomoh-Koderma and Gaya-Son Nagar sections, for the 3rd and 4th lines of the Son Nagar-Andal project",
+    "customer": "East Central Railway",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F046",
+    "quote": "it is to inform that IRCON has been awarded with works (EPC contract) by East Central Railway, as per details mentioned below:"
+   },
+   {
+    "date": "2026-06-23",
+    "what": "Underground HT/LT power cable network with SCADA, ADMS, outage management, GIS and optical-fibre communication, won as the 26% partner in a JV with Badri Rai & Company",
+    "customer": "Tripura State Electricity Corporation Limited",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F029",
+    "quote": "it is to inform that IRCON in Joint Venture with M/s Badri Rai & Company (Lead Partner/ JV Partner-1) in the ratio of 26:74 respectively has been awarded with works contract by TSECL"
+   }
+  ],
+  "order_book": {
+   "value_cr": 21296,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "Order book of the company stood at INR 21,296 crore at 30th September 2026, wherein 55% of the orders are on competitive basis and the balance 45% on nomination basis."
+  },
+  "partnerships": [
+   {
+    "date": "2026-06-23",
+    "kind": "joint_venture",
+    "with": "M/s Badri Rai & Company",
+    "what": "Contract-specific JV (IRCON 26%, partner 74% and lead) that won the Tripura power-distribution and smart-grid contract",
+    "opens": "Power-distribution, underground cabling and smart-grid work for a state electricity utility",
+    "value_cr": null,
+    "doc": "F029",
+    "quote": "it is to inform that IRCON in Joint Venture with M/s Badri Rai & Company (Lead Partner/ JV Partner-1) in the ratio of 26:74 respectively has been awarded with works contract by TSECL"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Intense competition in domestic EPC bidding, with some bids going well below estimates, compressing standalone margins",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T2",
+    "quote": "In fact, some of the bids are going much below the estimate."
+   },
+   {
+    "condition": "Ministry of Railways no longer awards work on nomination basis; growth in nomination orders is only scope change or cost escalation",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "But the Ministry of Railways is not giving any assignment on nomination basis."
+   },
+   {
+    "condition": "Large government railway outlay in the Union Budget",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "Outlay of INR 2.93 Lakh Crore was announced in Union Budget for Indian Railways"
+   },
+   {
+    "condition": "Energy and fuel price spike from the Gulf war, not fully covered by contract price-variation formulas",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "those are things which probably do not get completely covered by those formulas."
+   },
+   {
+    "condition": "Large overseas railway and highway tenders in Algeria, Africa and Eastern Europe",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "there are huge works which have come up in Algeria, in African countries, and some Eastern Europe also."
+   }
+  ],
+  "summary": "Little at IRCON is genuinely new; it remains a railway- and highway-led government EPC contractor whose order book fell from ₹24,984 crore in March 2026 to ₹21,296 crore in September 2026. The new threads are small adjacent moves with no stated values: Kavach railway-safety work, one hydro power project, and a minority-share power-distribution and smart-grid contract with Tripura's state utility. The most consequential stated change is strategic: the new CMD wants international work to rise from 9% to 15% of the order book because it earns better margins, which if achieved could take overseas work toward roughly 10–15% of sales from about 4% of turnover. No large new overseas order has been disclosed yet. In the latest call (T1), management raised its FY27 revenue outlook from flat (May 2026) to 5–6% growth, but secured only about ₹1,000 crore of new orders against a ₹9,000–10,000 crore target. It kept consolidated core EBITDA guidance at 8–9% while domestic margins stay squeezed by competition. Separately, the company has begun a plan to sell its full stake in four completed road assets (F050), which would recycle capital rather than add sales.",
+  "nothing_new_because": null
+ }
+}

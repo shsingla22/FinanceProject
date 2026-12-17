@@ -1,0 +1,787 @@
+{
+ "symbol": "AKUMS",
+ "stamp": "1de499778586bb1f269b9160f40bfb45",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:52:46",
+ "usage": {
+  "input": 111176,
+  "output": 12462,
+  "seconds": 101
+ },
+ "cost_usd": 0.693944,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4827.0,
+   "sales_prev_ttm_cr": 4108.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1342.0,
+   "sales_growth_latest_quarter": 0.3182711198428292,
+   "opm_pct": 15.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 515
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847084",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106741486",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106633211",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539891",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539834",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-26",
+    "title": "Investor presentation",
+    "doc_id": "106871151",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733318",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Akums Drugs and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106441979",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Press Release — a press release dated November 13, 2025, titled \"Press Release\".",
+    "doc_id": "106442186",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Board meeting held on November 13, 2025.",
+    "doc_id": "106442256",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — 'Board Comments on fine levied by the Exchange '.",
+    "doc_id": "106442482",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106468497",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106469286",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-25",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106477368",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-27",
+    "title": "Updates — 'Resignation of Senior Management Personnel'.",
+    "doc_id": "106479800",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106506404",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Board meeting held on February 13, 2026.",
+    "doc_id": "106533912",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Outcome of Board Meeting — Akums Drugs and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106533967",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Press Release — a press release dated February 13, 2026, titled \"Press Release\".",
+    "doc_id": "106534298",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-04-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106604385",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "General Updates — ESG Rating",
+    "doc_id": "106614497",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Akums Drugs and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622272",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Recommendation of final cum special dividend",
+    "doc_id": "106622287",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Financial Results for the quarter and year ended 31st March, 2026",
+    "doc_id": "106622301",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — Re-appointment of Cost Auditors for the FY 2026-27",
+    "doc_id": "106622306",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — Appointment of Internal Auditors for the FY 2026-27",
+    "doc_id": "106622315",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Change in Management — Changes in Senior Management Personnel",
+    "doc_id": "106622333",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "General Updates — Intimation of Disruption in Operations at some of the manufacturing sites at Haridwar",
+    "doc_id": "106622564",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Press Release — a press release dated May 14, 2026, titled \"Press Release\".",
+    "doc_id": "106622592",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-16",
+    "title": "Disruption of Operations — Update on Disruption in Operations at some of the manufacturing sites at Haridwar",
+    "doc_id": "106626201",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Disruption of Operations — Update on Disruption of Operations",
+    "doc_id": "106627220",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Action(s) taken or orders passed — receipt of Assessment Order(s) from Income Tax Department",
+    "doc_id": "106632215",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "Action(s) initiated or orders passed — Receipt of Assessment Order(s) by certain subsidiaries from Income Tax Department",
+    "doc_id": "106635450",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Newspaper Advertisement- Information regarding 22nd AGM and Final & Special Dividend",
+    "doc_id": "106664180",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106667036",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Updates — 'Notice and Integrated Annual Report for the Financial Year 2025-26 to those members who have not registered their e-mail ID s'.",
+    "doc_id": "106667644",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Action(s) taken or orders passed — Update on penalty imposed by the Deputy Commissioner of State Tax, Gujarat, on Maxcure Nutravedics Limited, wholly owned subsidiary of the Company",
+    "doc_id": "106686835",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-23",
+    "title": "General Updates — Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Acquisition of Oriflame India s Manufacturing business",
+    "doc_id": "106708928",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Akums Drugs and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733103",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — 'Un-audited Financial Results for the Quarter ended 30th June, 2026'.",
+    "doc_id": "106733132",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \"Press Release\".",
+    "doc_id": "106733288",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Intimation of ESG Rating",
+    "doc_id": "106767804",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106818738",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106838463",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106838473",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Outcome of Board Meeting — Akums Drugs and Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106839945",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Updates — 'Unaudited (standalone & consolidated) financial results for the quarter and half year ended on 30th September, 2026'.",
+    "doc_id": "106840006",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106840013",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-11-02",
+    "title": "Press Release — a press release dated November 02, 2026, titled \"Press Release\".",
+    "doc_id": "106840190",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-28",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Final Order on Writ Petition",
+    "doc_id": "106873484",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Akums is India's largest India-focused contract development and manufacturing organisation (CDMO). It makes finished medicines, and increasingly nutraceuticals and cosmetics, for more than 1,700 client brands across 13 plants with over 50 billion units of annual capacity. In FY26 CDMO was 80% of revenue, domestic branded formulations (Akumentis) 10%, APIs 4%, international branded formulations 3% and trade generics 2%. In Q2 FY27 CDMO revenue was ₹1,115 crore of ₹1,342 crore, after volume growth above 20%.",
+  "new": [
+   {
+    "name": "European CDMO supply contract (Plant 2, oral liquids)",
+    "kind": "order",
+    "what": "Akums holds a multi-year, fixed-price contract worth more than €200 million to make an established brand for a European partner from its Haridwar Plant 2. Plant 2 received EU-GMP certification for the first time in January 2026. The dossier has been filed, and management expects approval in one or two quarters. Commercial supply is expected in FY28 and runs to 2032. This is the company's first large regulated-market CDMO contract.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Contract signed December 2024; part consideration received April 2025; EU-GMP for Plant 2 in January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "once we start, we will have almost EUR35 million on a MAT basis",
+     "market": null
+    },
+    "numbers_note": "The documents state the contract value only in euros (€200 million+; about €35 million a year). They give no INR rate for the euro. A €100 million part consideration was received, which the presentation shows as an INR 954 crore advance in FY26 operating cash flow. In T3 an analyst put the euro contract plus Zambia at about ₹680 crore a year.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Take the analyst's ₹680 crore for Europe plus Zambia (T3) and subtract management's ₹240 crore for Zambia (T2). That implies about ₹440 crore a year for Europe, roughly 9% of trailing sales of ₹4,827 crore and less once sales grow. This is an inference from those two figures, not a figure the company states.",
+    "earnings_effect": "Management expects margins similar to the CDMO business or in the high teens, and says these contracts will lift corporate margins. Revenue recognition is complex: the advance carries a notional interest cost now and is set off against supplies later. Because the price is fixed, input-cost inflation falls on Akums.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Our European contract, worth EUR 200 million+, is a testimony to our global CDMO capabilities."
+     },
+     {
+      "doc": "T1",
+      "quote": "The dossier has been filed. While it is up to the regulator, we believe that it could take 1 or 2 quarters by the time we receive the approval of the dossier."
+     },
+     {
+      "doc": "T3",
+      "quote": "And you are right, this is a fixed price contract till 2032."
+     }
+    ],
+    "watch": "Supplies depend on the European dossier approval and on input costs staying within the fixed price agreed to 2032."
+   },
+   {
+    "name": "Zambia government supply orders and manufacturing joint venture",
+    "kind": "partnership",
+    "what": "Akums formed a joint venture with the Government of Zambia, in which Akums holds 51%. The venture is to build a local plant, and Akums also supplies about US$25 million a year of medicines from India for two years. Purchase orders were received after Zambia's elections. Goods are to be dispatched in Q4 FY27, but revenue will be booked only on delivery in Q1 FY28. The Zambian plant is expected to operate from 2029 and could serve neighbouring countries.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "MoU October 2024; framework agreement August 2025; JV formed October 2025; purchase orders received by November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 240,
+     "capex_cr": null,
+     "target": "USD 25 million per year supply commitments for FY28 and FY29. Zambia plant to commence operations during FY30.",
+     "market": "Zambia's pharma market is around USD 200 million; expected to grow above USD 300 million by 2030"
+    },
+    "numbers_note": "₹240 crore is management's own conversion of US$25 million (T2). In T3 the same amount was given as about ₹230 crore. The plant investment is US$45 million, with 51% borne by Akums; no INR figure is given. The timing has slipped repeatedly: H1 FY27 (Feb 2026), then end of Q2 FY27 (May 2026), then Q3/Q4 (Aug 2026), and now revenue in Q1 FY28 (Nov 2026).",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹240 crore a year is roughly 5% of trailing sales of ₹4,827 crore, and less against larger sales three years out. Output from the Zambian plant itself is not sized.",
+    "earnings_effect": "Management guides to a margin slightly better than CDMO, earlier stated as 15–17%, with a couple more points expected once the Zambian plant runs. Akums must fund 51% of the US$45 million plant.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, the business is, as you rightly said, $25 million fully intact with a margin profile which are slightly better than our CDMO margins."
+     },
+     {
+      "doc": "T1",
+      "quote": "So, we'll dispatch it in Q4, book revenues in Q1."
+     },
+     {
+      "doc": "T3",
+      "quote": "This is a $45 million, which will be borne 51% by us."
+     }
+    ],
+    "watch": "The timeline has already slipped by about three quarters, and the business depends on a single government buyer and a plant not yet built."
+   },
+   {
+    "name": "Oriflame plants: entry into colour cosmetics and wider beauty and personal care manufacturing",
+    "kind": "acquisition",
+    "what": "Akums bought Oriflame India's manufacturing business, two plants at Noida and Roorkee, for ₹56 crore. It integrated them during Q2 FY27. The deal marks its entry into colour cosmetics and adds skincare and wellness capacity next to its existing cosmetics plant, which was near full utilisation. Oriflame products continue to be made there while new CDMO customers are added.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Approved 23 July 2026; integrated in Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 56,
+     "target": "we expect that peak should deliver a 3x revenue for us",
+     "market": "BPC Market to ~2x at USD 40 Bn by 2030 from USD 23bn market (FY25)"
+    },
+    "numbers_note": "₹56 crore is the purchase consideration. A 3x peak revenue implies about ₹168 crore; that is arithmetic on management's multiple, not a stated revenue figure.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A peak of 3x the ₹56 crore paid is about ₹168 crore, roughly 3.5% of trailing sales of ₹4,827 crore and somewhat less against sales three years out.",
+    "earnings_effect": "Profit contribution is currently negligible. Management describes this year as a period of building customers and revenue, with a meaningful contribution in a couple of years.",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "considered and approved acquisition of Oriflame India Private Limited’s manufacturing business for total consideration of INR 56 Crore."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Oriflame, we bought it at around INR56 crores. This is again, as I was mentioning to an earlier question, we expect that peak should deliver a 3x revenue for us."
+     }
+    ],
+    "watch": "Colour cosmetics is a new category for Akums, and new CDMO customers still have to be won to fill the plants."
+   },
+   {
+    "name": "Second Baddi plant (new oral solids capacity)",
+    "kind": "capacity",
+    "what": "Akums is commissioning a large new plant at Baddi, its second there, to meet CDMO volume growth above 20%. Phase 1 adds over 6 billion oral solid units against about 51 billion of existing capacity. A second phase takes the plant to about 12 billion tablets, and other dosage forms are planned. Phase 1 is to be fully operational by Q1 FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Announced May 2026; under construction, Phase 1 expected within 3–4 months of November 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 43,
+     "target": "this facility should deliver at least 10% to 15% of our CDMO business in 3 years from now",
+     "market": null
+    },
+    "numbers_note": "₹43 crore is the investment made in H1 FY27. Total capex has not been disclosed; management says oral solids usually turn gross block about 3x into revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "10–15% of CDMO, which is about 80–83% of sales, works out to roughly 8–12% of total sales three years out. The band could reach 10–25% at the top end.",
+    "earnings_effect": "Not stated specifically. Management says CDMO margins are in the 14–15% range, with operating leverage as utilisation rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The plant will have oral solids in Phase 1 with an annual capacity of over 6 billion units, which will fully operationalize by Q1 FY28."
+     },
+     {
+      "doc": "T1",
+      "quote": "If we speak about it, this facility should deliver at least 10% to 15% of our CDMO business in 3 years from now."
+     },
+     {
+      "doc": "T1",
+      "quote": "and there has been an investment in the Baddi plant of around INR43-odd crores."
+     }
+    ],
+    "watch": "The plant fills only if the unusual 20% CDMO volume growth continues."
+   },
+   {
+    "name": "New injectables and Penem facilities ramping up",
+    "kind": "capacity",
+    "what": "A new dedicated injectable plant was commercialised in phases, including lyophilised vials and pre-filled syringes. It is going through client audits and is at low utilisation. The Penem facility and the injectable plant are both still on their ramp-up curves. The injectable plant (Plant 3) is ANVISA-approved and is due for EU-GMP accreditation.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Phased commercialisation through FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we expect that this year, we will have a significant ramp-up in the injectable facility",
+     "market": null
+    },
+    "numbers_note": "The ₹17.9 crore EBITDA loss was for 9M FY26 across the AHL business (two plants).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or capacity figure for these plants beyond utilisation 'in early teens'.",
+    "earnings_effect": "Loss-making in the investment phase: an EBITDA loss of ₹17.9 crore in 9M FY26, expected to turn around once revenue builds.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "New facility, we are still ramping up. The utilization is in early teens. And we expect that this year, we will have a significant ramp-up in the injectable facility."
+     },
+     {
+      "doc": "T4",
+      "quote": "we have a INR17.9 crores loss in the AHL overall business"
+     }
+    ],
+    "watch": "The ramp-up has taken several quarters, and the latest documents give no update on its revenue or profitability."
+   },
+   {
+    "name": "Regulated-market CDMO pipeline beyond the European contract",
+    "kind": "geography",
+    "what": "Akums is building a pipeline of products for Europe and other regulated markets. It has 2 products approved, 8 filed and more than 30 in R&D, which it expects to commercialise over three to four years. It plans about five EU-GMP certified plants by FY28. Plant 1 already began supplying oral formulations to Europe in FY26.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "First EU-GMP approval in 2022; supplies from Plant 1 to Europe began in FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "plan for ~5 EU GMP certified plants by FY28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated for this pipeline. Management only expects eight to ten global CDMO customers within two to three years.",
+    "earnings_effect": "Not stated for the pipeline. R&D spend is about 3–4% of CDMO revenue and is expected to rise as Akums moves into regulated markets.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have 2 products approved in Europe, 8 filed and over 30 in R&D, which we expect to commercialize over next 3-4 years."
+     },
+     {
+      "doc": "P1",
+      "quote": "plan for ~5 EU GMP certified plants by FY28"
+     }
+    ],
+    "watch": "Further EU-GMP approvals and product registrations are still pending, and their timing rests with regulators."
+   },
+   {
+    "name": "API exports to regulated markets (CEPs)",
+    "kind": "geography",
+    "what": "The loss-making API unit is moving away from low-margin cephalosporins towards non-cepha products and regulated-market exports. It has 2 CEPs approved, 2 more in the pipeline and a European (EDQM) audit awaiting approval. About 90–92% of API sales are currently in India.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Exports started March 2026; European inspection held",
+    "numbers": {
+     "revenue_cr": 29,
+     "revenue_period": "Q2 FY27 (whole API segment)",
+     "share_of_sales_pct": 2.1,
+     "growth_pct": -35.3,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "over the next 3, 4 quarters, we should be breakeven in this segment",
+     "market": null
+    },
+    "numbers_note": "The figures are for the whole API segment, not exports alone.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management says the API share of sales, currently 2.1%, will not move up dramatically in the near term.",
+    "earnings_effect": "The segment lost ₹5.7 crore of EBITDA in Q2 FY27, against ₹14 crore a year earlier. The aim is breakeven within three to four quarters, so success would reduce a drag rather than add profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We have 2 CEPs which are approved, 2 more CEPs are in pipeline."
+     }
+    ],
+    "watch": "Breakeven targets for API have been pushed back before."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "European CDMO contract to supply an established brand from Plant 2 until 2032, worth €200 million+, with €100 million received in advance",
+    "customer": "Unnamed European partner",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "Our European contract, worth EUR 200 million+, is a testimony to our global CDMO capabilities."
+   },
+   {
+    "date": "2026-11-03",
+    "what": "Purchase orders from the Government of Zambia for about US$25 million (≈₹240 crore) of medicines, to be dispatched in Q4 FY27 and recognised in Q1 FY28",
+    "customer": "Government of the Republic of Zambia",
+    "value_cr": 240,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Soon after it, we went into discussing the purchase order and we have now received the purchase orders."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2025-10-01",
+    "kind": "joint_venture",
+    "with": "Government of the Republic of Zambia",
+    "what": "51:49 joint venture to build a pharmaceutical plant in Zambia, plus two years of US$25 million supplies from India",
+    "opens": "Local manufacturing in Africa and exports to SADC neighbours",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "This is a $45 million, which will be borne 51% by us."
+   },
+   {
+    "date": "2026-07-23",
+    "kind": "acquisition",
+    "with": "Oriflame India Private Limited",
+    "what": "Acquisition of two manufacturing plants (Noida, Roorkee) and a leased warehouse",
+    "opens": "Colour cosmetics and more skincare and wellness capacity",
+    "value_cr": 56,
+    "doc": "F031",
+    "quote": "considered and approved acquisition of Oriflame India Private Limited’s manufacturing business for total consideration of INR 56 Crore."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed European partner",
+    "what": "Fixed-price CDMO supply contract to 2032, worth about €35 million a year once supplies start",
+    "opens": "Regulated European CDMO market",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "once we start, we will have almost EUR35 million on a MAT basis."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Domestic demand for outsourced manufacturing is strong: Akums' CDMO volumes have grown about 20% year on year for four quarters, against low single-digit market volume growth",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "year-on-year we have been for every quarter delivering almost a 20% volume growth now."
+   },
+   {
+    "condition": "API prices are rising after a 20–25% fall in FY26. CDMO pricing is a percentage mark-up on input cost, so absolute margins rise with them; the European contract is fixed-price and exposed to the same rise",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So API prices have gone up. If you really look at it quarter-on-quarter, these have moved roughly 2% to 3%."
+   },
+   {
+    "condition": "Stricter enforcement of manufacturing regulations, with the Schedule M deadline passed, may push work towards compliant CDMOs; management declined to quantify this",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T4",
+    "quote": "First and foremost, is there might be some play off enforced regulations being stricter, right?"
+   },
+   {
+    "condition": "Volatile availability and prices of input materials amid geopolitical uncertainty",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "While the availability and the prices of input materials remain volatile, the demand outlook for CDMO remains strong."
+   },
+   {
+    "condition": "Labour unrest in the SIDCUL Haridwar industrial area temporarily disrupted some plants in May 2026",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F021",
+    "quote": "certain manufacturing sites at Haridwar have been impacted due to labour unrest at SIDCUL industrial area in Haridwar on 14th May, 2026."
+   }
+  ],
+  "summary": "Akums is mainly a domestic CDMO, and its current growth (sales up 31.9% in Q2 FY27) comes from about 20% volume growth in that existing business, not from new lines. The genuinely new elements are export CDMO contracts. The first is a fixed-price European contract worth over €200 million running to 2032, with supplies expected in FY28 after dossier approval. The second is a Zambian government supply of about ₹240 crore a year, plus a 51%-owned plant in Zambia; its revenue has slipped from H1 FY27 to Q1 FY28. Together these two could add very roughly 10–14% to current sales from FY28, at margins management describes as similar to or above CDMO. Smaller additions are the ₹56 crore Oriflame acquisition, which takes Akums into colour cosmetics with a peak revenue of about 3x its cost and negligible profit today, and a new Baddi oral solids plant that is to supply 10–15% of CDMO within three years. Still unproven are the European dossier approval, input-cost risk on the fixed-price contract, Zambia's repeatedly delayed timing, the ramp-up of the loss-making new injectable plants, and whether CDMO volumes can keep growing at 20% to fill the new capacity.",
+  "nothing_new_because": null
+ }
+}

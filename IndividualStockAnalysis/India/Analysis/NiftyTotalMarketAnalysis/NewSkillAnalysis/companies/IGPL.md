@@ -97,6 +97,8 @@ From the documents:
 - *presentation of 6 Nov 2026* — “EBITDA grew significantly for Q2 FY27 to Rs. 144 crore and Rs. 264 crore in H1 FY27, with margins of 18.8% and 19.0%, respectively.”
 - *presentation of 6 Nov 2026* — “Over 60% of global PAN consumption is in ASIA Pacific, which is anticipated to expand because of increased private and government spending.”
 
+**Across the industry** (Commodity Chemicals): of the 8 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*

@@ -215,7 +215,7 @@ From the documents:
 - *call of 18 Aug 2026* — “The recovery of raw material cost increases remain partial at this stage, and we expect full further benefit to flow across the contract book through the 2nd Quarter.”
 - *call of 7 Nov 2026* — “The program has been supported by the AUD20 million grant from the Australian Federal Government under the Modern Manufacturing Initiative.”
 
-**Across the industry** (Pharmaceuticals): of the 18 other companies read, 89% have a condition working for them that is at least moderate.
+**Across the industry** (Pharmaceuticals): of the 80 other companies read, 86% have a condition working for them that is at least moderate.
 
 ## Management
 

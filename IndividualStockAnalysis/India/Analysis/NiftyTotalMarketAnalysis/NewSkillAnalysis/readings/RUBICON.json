@@ -1,0 +1,839 @@
+{
+ "symbol": "RUBICON",
+ "stamp": "03b46fb7bfb64b8e609acf66d90fd7ca",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:05:13",
+ "usage": {
+  "input": 122944,
+  "output": 12764,
+  "seconds": 99
+ },
+ "cost_usd": 0.7470559999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2100.0,
+   "sales_prev_ttm_cr": 1435.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 576.0,
+   "sales_growth_latest_quarter": 0.3980582524271845,
+   "opm_pct": 25.0,
+   "industry": "Pharmaceuticals",
+   "broad_industry": "Pharmaceuticals & Biotechnology",
+   "market_value_rank": 302
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106857170",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106749414",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652764",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106523552",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449036",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847335",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-14",
+    "title": "Investor presentation",
+    "doc_id": "106744619",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Updates — Reporting of violations under SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+    "doc_id": "106441414",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Outcome of Board Meeting — Rubicon Research Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106442352",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "General Updates — General Updates",
+    "doc_id": "106451195",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106489365",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Appointment — Appointment of Ms Avani Shah as Senior Managerial Personnel of the company w.e.f. January 09, 2026.",
+    "doc_id": "106493276",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Disclosure of material issue — Rubicon Research Limited has informed regarding Disclosure of material event - Incorporation of a Wholly Owned Subsidiary",
+    "doc_id": "106497115",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106513806",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Rubicon Research Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517859",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Board meeting held on February 03, 2026.",
+    "doc_id": "106517912",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106517920",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Resignation — Resignation of Mr Anand Agarwal as Non- Executive Director of the company w.e.f. February 03, 2026.",
+    "doc_id": "106517972",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Appointment — Appointment of Ms Dr. Pradnya Saravade as Independent Director of the company w.e.f. February 03, 2026.",
+    "doc_id": "106517978",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "General Updates — In-principle approval for the merger",
+    "doc_id": "106517986",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Updates — 'Allotment of Equity Shares Pursuant to Exercise of ESOPs'.",
+    "doc_id": "106576539",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-13",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the Quarter ended March 31, 2026.'.",
+    "doc_id": "106588433",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106590250",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Press Release\".",
+    "doc_id": "106590444",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106596476",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106600068",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106606603",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106639197",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Rubicon Research Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106647416",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — Formulation, adoption and implementation of Rubicon Research Limited - Employees Stock Option Scheme 2026",
+    "doc_id": "106647528",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Updates — 'Allotment of ESOP'.",
+    "doc_id": "106648022",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Earnings Call Transcript'.",
+    "doc_id": "106652764",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106685982",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Updates — 'Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for theQuarter ended June 30, 2026.'.",
+    "doc_id": "106692418",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Updates — 'Allotment of ESOPs'.",
+    "doc_id": "106703539",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on July 20, 2026.1. Date of 27th Annual General Meeting and Record Date for payment of final dividend on equity shares for the financial year 2025-26.2. Update on the merger of Kia Health Tech Private Limited, WOS, with Rubicon Research Limited",
+    "doc_id": "106703674",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Press Release — a press release dated July 22, 2026, titled \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( SEBI Listing Regulations ) -Acquisition of a manufacturing facility in USA \".",
+    "doc_id": "106706495",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Updates — Filing of Scheme of Merger of Kia Health Tech Private Limited (Wholly Owned Subsidiary) with Rubicon Research Limited For Disclosure Purposes Only, in terms of the Exemption under Paragraph 4 of SEBI Master Circular No. SEBI/HO/CFD/POD-2/P/CIR/2023/93 dated June 20, 2023",
+    "doc_id": "106707117",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Communication on tax deduction at source on Dividend '.",
+    "doc_id": "106716087",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the financial year 2025-26 '.",
+    "doc_id": "106722917",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "General Updates — Earnings Call",
+    "doc_id": "106731460",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Updates — 'Corrigendum to the Integrated Annual Report for the financial year 2025-26 '.",
+    "doc_id": "106742759",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Rubicon Research Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106744590",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106744662",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Transcript of Earnings Call Q1 FY 2026-27'.",
+    "doc_id": "106749414",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'ESOP Allotment'.",
+    "doc_id": "106811751",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106813102",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-10-28",
+    "title": "General Updates — Q2 Earnings Conference Call",
+    "doc_id": "106832316",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106835644",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Grant of ESOP'.",
+    "doc_id": "106846142",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Rubicon Research Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847315",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Newspaper Publication for Q2 ended September 30, 2026 Financial Results",
+    "doc_id": "106849674",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Transcript of Earnings Call Q2 FY 2026-27",
+    "doc_id": "106857170",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — update on the Scheme of Merger between Rubicon Research Ltd and KIA Healht Tech Pvt Ltd",
+    "doc_id": "106860318",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-27",
+    "title": "General Updates — allotment of shares pursuant to ESOP exercise.",
+    "doc_id": "106872474",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "General Updates — receipt of EIR report from USFDA for the Manufacturing Facility of the Company located at Satara.",
+    "doc_id": "106885334",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-12-12",
+    "title": "General Updates — General Updates",
+    "doc_id": "106885651",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Rubicon Research is an R&D-led maker of medicines in finished dosage form for regulated markets, chiefly the US. It sells generic, specialty and branded prescription products, including oral solids, oral liquids and drug-device nasal sprays, and management said in February 2026 that '98% of our revenues come from US dollars'. Specialty products, defined as those with no more than one competitor, gave 36% of gross profit in H1 FY27. The top 5 products were 37% of Q2 FY27 revenue and the top 10 were 55%. From May 2026 the company also owns Arinna Lifesciences, an Indian CNS brands business, which contributed ₹19.4 crore of Q2 FY27 revenue of ₹576 crore, about 3.4%.",
+  "new": [
+   {
+    "name": "Arinna Lifesciences – entry into the Indian CNS branded formulations market",
+    "kind": "acquisition",
+    "what": "Rubicon bought 85% of Arinna, an Ahmedabad company that markets more than 60 CNS and chronic-therapy brands in India through about 160 sales reps and more than 4,000 prescribers. This is the company's first business selling in India, a market it was not in before. Management describes Arinna as a go-to-market platform for Rubicon's specialty and drug-device pipeline in India. The plan is to rebuild growth first, then beat the Indian market's growth rate (IPM growth), and only after that work on profitability.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Agreement announced 15 April 2026; acquisition completed 30 April 2026",
+    "numbers": {
+     "revenue_cr": 19.4,
+     "revenue_period": "Q2 FY27 (quarter to Sep 2026)",
+     "share_of_sales_pct": 3.4,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 175.9,
+     "capex_cr": null,
+     "target": "we are confident of beating IPM growth in fiscal year 2028",
+     "market": null
+    },
+    "numbers_note": "₹194 Mn in Q2 FY27 equals ₹19.4 crore. Q1 FY27 was ₹12.8 crore, but Q1 covered only part of the quarter. Deal value ₹1,759 Mn equals ₹175.9 crore, on an enterprise value of ₹200 crore. The share of sales (3.4%) is our arithmetic: 19.4 ÷ 576. Capital employed in Arinna was ₹174.1 crore at 30 September 2026.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Q2 FY27 revenue of ₹19.4 crore, run at four quarters, is about ₹78 crore, roughly 3.7% of the ₹2,100 crore trailing sales. Management's only target is to beat Indian market growth from FY28, so the share is unlikely to rise much while the US business grows at around 40%.",
+    "earnings_effect": "Its contribution to EBITDA is not material. Management says it is investing ahead of growth ('Arinna upfront growth-enabler costs') and will focus on profitability only in a later phase. For now it dilutes return on capital employed (ROACE), because ₹174 crore of capital earns little return.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "With a portfolio of over 60 brands in chronic therapies, Arinna is one of the few domestic formulations companies principally focused on drugs treating conditions of the central nervous system (“CNS”) with more than 4,000 prescribers backed by an established distribution network of distributors, stockists and retail pharmacies in India."
+     },
+     {
+      "doc": "P1",
+      "quote": "#Q2 FY27 Numbers include impact of consolidation post Arinna acquisition – Revenue of ₹ 194 Mn (vs ₹ 128 Mn in Q1 FY27) – contribution to EBITDA is not material in both quarters"
+     },
+     {
+      "doc": "T1",
+      "quote": "In the next phase, we are looking at beating the IPM growth, then we will start focusing on profitability."
+     }
+    ],
+    "watch": "This is a low-margin domestic turnaround with no profitability timeline, and it is not yet proven that Rubicon's US pipeline can be launched successfully in India."
+   },
+   {
+    "name": "Specialty and branded CNS portfolio in the US (including Validus brands)",
+    "kind": "product",
+    "what": "Rubicon has shifted its portfolio towards specialty products, meaning those with no more than one competitor for a year after launch, and towards branded CNS products sold by its US subsidiary Validus. Two branded products from its own pipeline launched in 2025, and Validus now markets 4 brands with no substitutable generics. Specialty products have grown from 13% of gross profit in FY23 to 36% in H1 FY27, and management says this mix shift drives its higher R&D productivity and margins.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Specialty products from 2022; branded specialty from 2024 (Validus acquired February 2024); first two own branded launches in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are very confident that the business, the composition of specialty will keep on growing",
+     "market": null
+    },
+    "numbers_note": "Only gross profit is disclosed. Specialty gross profit was ₹137 crore in H1 FY27 (₹1,370 Mn), 36% of total gross profit. It was ₹376.7 crore in FY26 (₹3,767 Mn), against Validus operating costs of ₹65.9 crore. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents size specialty only as a share of gross profit (36% in H1 FY27, up from 13% in FY23), not as a share of sales, so its share of revenue cannot be stated.",
+    "earnings_effect": "Higher margin than the generics base. The FY26 specialty contribution after Validus operating costs was ₹310.8 crore, and the company says the 'Specialty business is profit positive at group level'.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Specialty products delivered gross profit of INR 1,370 Mnbeing 36% of total gross profit in H1 FY27"
+     },
+     {
+      "doc": "T5",
+      "quote": "Specialty products accounted for just under 33% of Rubicon's total gross profit in half-year one of fiscal 26, as compared to 13% of total gross profit in fiscal year 2023."
+     },
+     {
+      "doc": "T5",
+      "quote": "Two are products that are launched from our pipeline earlier in 2025."
+     }
+    ],
+    "watch": "A product stays specialty only while competition is thin, and the specialty list is not static, so new competitor approvals can push products out of the category and erode margins."
+   },
+   {
+    "name": "Drug-device combination nasal sprays",
+    "kind": "technology",
+    "what": "Rubicon began developing nasal sprays in late 2020 and got its first approval in 2023. It now has five US FDA-approved intranasal spray products, made at Ambernath and at a contract manufacturer. They include Fluticasone nasal spray, prescription and over-the-counter, approved June 2025 as the first new prescription approval for that product in more than 15 years. The company also invested in Neuronasal, a 'nose-to-brain' CNS developer, as part of this platform.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First approval 2023; Fluticasone approved June 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Nasal sprays Rx market 3 players / >50m units / $400m gross (for Fluticasone)"
+    },
+    "numbers_note": "The $400 million gross market is about ₹3,400 crore at ₹85 per US$; the document gives no exchange rate. The company does not disclose revenue for individual products.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The company does not disclose nasal spray revenue. The only figure is a $400 million gross prescription market for Fluticasone, which by August 2026 had another competitor approval.",
+    "earnings_effect": "Not stated directly. Management says drug-device products are 'significant revenue opportunities' that help lift R&D productivity.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "As of 30th of September 2025, we have five U.S. FDA-approved intranasal spray products."
+     },
+     {
+      "doc": "P1",
+      "quote": "Post our approval, another approval to competitor in Aug26"
+     }
+    ],
+    "watch": "Fluticasone already faces a new competitor approved in August 2026, and the size of nasal revenue is undisclosed."
+   },
+   {
+    "name": "Pithampur (Indore) plant – new in-house capacity and capabilities",
+    "kind": "capacity",
+    "what": "Rubicon bought a large US FDA-inspected plant from Alkem in June 2025. The site covers about 30 acres, of which 5–6 acres are used, and it adds capabilities the company did not have: hormones, steroids, high-potency products including oncology, and topicals. The US FDA inspected it in July 2026 and issued two procedural observations. The inspection report (EIR) arrived on 11 December 2026, clearing the way for commercial ramp-up. Its main purpose is to bring outsourced production in-house, because demand has run ahead of own capacity.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Acquired June 2025; EIR received 11 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 158.1,
+     "target": "reach a decent capacity utilization within 12 to 18 months",
+     "market": null
+    },
+    "numbers_note": "₹158.1 crore is capital employed at 30 September 2026 (₹1,581 Mn); the acquisition itself cost ₹149 crore. Separately, the company guides about ₹300 crore of capex across all sites over the next couple of years. The latest call (T1) says revenue will come 'FY 2028 onwards'. Earlier documents said ramp-up from Q1 of calendar 2027, which falls in Q4 of FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or capacity value is stated. Management says it has enough demand to fill the general block, but the plant mainly replaces outsourced production rather than adding new sales.",
+    "earnings_effect": "Pre-revenue costs weigh on margins today. Once running it should raise gross margin, since 'our own manufacturing … is far more efficient' than outsourcing, and the CFO expects gross margin to return to 67–68%.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "also just to remind everyone that Pithampur also gives us some other capabilities which we do not currently have like high potent oncology, hormones and steroids and a huge room for expansion."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, as soon as we get approval done, we have tech-transferred enough products for them to start manufacturing those products and reach a decent capacity utilization within 12 to 18 months."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we'll refrain from quoting any specific margin percentage but what I can assure you that our own manufacturing is both from a gross margin as well as overall margin profile perspective is far more efficient."
+     }
+    ],
+    "watch": "The ramp-up pace and the size of the margin gain are unquantified, and the latest call pushes revenue to FY28."
+   },
+   {
+    "name": "New Jersey (East Brunswick) plant – first US manufacturing site and access to US government buyers",
+    "kind": "capacity",
+    "what": "In July 2026 a Rubicon subsidiary bought a US FDA-inspected plant for oral solids and liquids for $2.9 million out of a bankruptcy process. It is Rubicon's first manufacturing site in the US, and it shares a wall with the company's own US distribution centre. The site is meant to make specialty and high-value products and to serve US government departments, a customer group that requires onshore production. No product approvals came with the plant, so products must be filed and the plant inspected before it earns revenue.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Facility taken over 21 July 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 84.7,
+     "target": "We are targeting commercialisation in CY 2027 after implementing our quality systems.",
+     "market": null
+    },
+    "numbers_note": "₹84.7 crore is the asset on the balance sheet. It includes ₹55.7 crore of right-of-use lease, which is non-cash; the cash paid was ₹29.1 crore. The documents also mention 'significant capex planned over the next 3 years' but give no figure. In the latest call (T1) management declined to give a date for revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity value or target is stated. The site is described only as similar in size to the Satara plant.",
+    "earnings_effect": "Pre-revenue costs weigh on FY27 margins. Management expects it to be 'margin accretive' over time, but gives no figure.",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "This site will focus on our specialty and high value products as well as demand from US Govt. departments. We are targeting commercialisation in CY 2027 after implementing our quality systems."
+     },
+     {
+      "doc": "T1",
+      "quote": "For New Jersey, as we had already mentioned, again, it will take us, before we revenue starts, we will have to do filing, putting the products, and FDA inspection."
+     }
+    ],
+    "watch": "No products are filed from the site yet, the timeline was left open in the latest call, and the government business is untested."
+   },
+   {
+    "name": "Chhatrapati Sambhajinagar (CSN) plant for niche dosage forms",
+    "kind": "capacity",
+    "what": "Rubicon has prepared a separate, modular facility at Chhatrapati Sambhajinagar (Aurangabad) to make niche dosage forms from its pipeline. Keeping these products in their own plant isolates them for compliance and management purposes. The plant is pre-revenue, and management gives no timeline for revenue.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Built during FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 34.9,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹34.9 crore is capital employed at 30 September 2026 (₹349 Mn).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, capacity or timeline is given.",
+    "earnings_effect": "Not stated. The plant adds capital employed that earns no return yet.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "we are looking at some niche dosage forms in our pipeline and hence that facility has been prepared modularly to ensure that when we are looking at these niche dosage forms, we have a separate facility from a compliance and management perspective."
+     },
+     {
+      "doc": "T1",
+      "quote": "CSN, right now, we are not putting an exact timeline to it."
+     }
+    ],
+    "watch": "There is no timeline or product disclosure, so the timing of any return is unknown."
+   },
+   {
+    "name": "Saudi Arabia subsidiary and other export markets",
+    "kind": "geography",
+    "what": "Rubicon set up a wholly owned subsidiary in Saudi Arabia in January 2026, and has filed products in several markets outside the US. Management says product registrations are underway but will give no detail until revenue becomes meaningful.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Subsidiary incorporated 13 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "Management said revenue from markets outside the US 'will not be material given the strong US revenue dominance', and no figure is given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "F006",
+      "quote": "has been incorporated in the Kingdom of Saudi Arabia, as a wholly owned subsidiary of Rubicon Research Limited with effect from January 13, 2026."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, but as on date, I think all of these plans are underway, our registrations are underway."
+     }
+    ],
+    "watch": "There is no revenue, timeline or product list, so this remains an option rather than a business."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-30",
+    "kind": "acquisition",
+    "with": "Arinna Lifesciences Limited (85% stake)",
+    "what": "Bought an Indian CNS brands company with more than 60 brands and more than 4,000 prescribers",
+    "opens": "Entry into the Indian domestic formulations market for Rubicon's CNS portfolio",
+    "value_cr": 175.9,
+    "doc": "F020",
+    "quote": "the Company has completed the secondary acquisition of 85% stake in Arinna Lifesciences Limited today, April 30 2026, in accordance with the terms agreed under the Share Purchase Agreement."
+   },
+   {
+    "date": "2026-07-22",
+    "kind": "acquisition",
+    "with": "InvaTech Pharma Solutions, LLC (East Brunswick, New Jersey facility)",
+    "what": "Bought a US FDA-inspected oral solids and liquids plant for $2.9 million through a US bankruptcy-court sale",
+    "opens": "First US manufacturing site, onshore supply and access to US government demand",
+    "value_cr": 24.7,
+    "doc": "F030",
+    "quote": "AdvaGen Holdings’ Inc., a wholly owned subsidiary of Rubicon Research Limited (‘the Company’) has acquired a manufacturing facility in East Brunswick, New Jersey, USA from InvaTech Pharma Solutions, LLC."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "AimRx 3PL LLC",
+    "what": "Bought a US logistics provider with a warehouse in East Brunswick, NJ (FY2026)",
+    "opens": "Its own US distribution and logistics capability, located next to the new New Jersey plant",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "US based provider of logistics services to pharmaceutical companies with a warehouse in East Brunswick, NJ"
+   },
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Neuronasal",
+    "what": "Investment in a developer of intranasal 'nose-to-brain' programmes for Parkinson's disease and traumatic brain injury",
+    "opens": "Pipeline options in innovative intranasal CNS medicines",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "So, if you look at some of the work as an example that we are doing on the intranasal development side and the investment that we made in a company called Neuronasal."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Gen1E Lifescience",
+    "what": "Investment of ₹18 crore during FY26, which management described as related to pipeline strategy",
+    "opens": "Not stated beyond pipeline strategy",
+    "value_cr": 18,
+    "doc": "T4",
+    "quote": "and our investment in Gen1E Lifescience of INR18 crores."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Demand for the company's US products is running ahead of its own capacity, forcing more outsourced manufacturing",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "So, first sales ramp up has been above our expectations and also actually, I would say higher than the anticipated outsourcing we had planned for."
+   },
+   {
+    "condition": "Input and freight costs have risen because of the geopolitical situation",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "This is despite we have had sequential increase in key input cost, freight cost due to the geopolitical conditions."
+   },
+   {
+    "condition": "India changed its export licensing rules: export licences can now be sought only after FDA approval, which delays launches",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "The licensing process in India for controlled as well as other products have been revised. Now, you can only apply for an export license once we get the FDA approval."
+   },
+   {
+    "condition": "US generic drug prices are eroding across the industry, while Rubicon's portfolio has seen unit price increases",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Our product portfolio saw an average unit price increase of + 8.0% between FY22-25, against overall industry erosion of -5.2%"
+   }
+  ],
+  "summary": "Rubicon's core is a fast-growing US generics and specialty business: sales rose 40% in Q2 FY27, and specialty products are now 36% of gross profit, up from 13% in FY23. The new things are mostly about where and how it sells and makes products, not a new type of product. First, it bought Arinna, entering the Indian CNS market; this is about ₹19 crore a quarter, roughly 3–4% of sales, at negligible EBITDA and in an investment phase. Second, it is building new capacity: the Pithampur plant, cleared with an FDA inspection report on 11 December 2026 and due to earn revenue from FY28; a first US plant in New Jersey, which also opens US government buyers, from calendar 2027; and a niche-dosage plant at CSN with no timeline. Together these four assets tie up about ₹396 crore, roughly a quarter of capital employed, that earns no return yet. The new plants are mainly meant to replace costly outsourcing and lift gross margin, but no revenue or margin figure is given for any of them. Drug-device nasal sprays and branded CNS products are newer growth lines, but their revenue is undisclosed and Fluticasone already has a new competitor. Saudi Arabia and other export markets are at the registration stage only. Management has raised its FY27 operating EBITDA margin guidance to 24%+ despite these start-up costs. What remains unproven is the speed of the plant ramp-ups, Arinna's path to profit, and any revenue from New Jersey and CSN.",
+  "nothing_new_because": null
+ }
+}

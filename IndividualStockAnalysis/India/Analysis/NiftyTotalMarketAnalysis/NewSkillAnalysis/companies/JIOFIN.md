@@ -204,16 +204,16 @@ From the documents:
 - *call of 23 Apr 2026* — “Third, we witnessed a steep increase in treasury yields in late March 2026 driven by geopolitical tensions.”
 - *call of 22 Oct 2026* — “This allows us to continuously optimize unit economics, improve process turnaround times, and scale our operating volume without a linear increase in cost structure.”
 
-**Across the industry** (Investment Company): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Investment Company): of the 12 other companies read, 67% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 23 Apr 2026 | ownership: stake change no control change | The promoter group's holding rose from 47.12% to 49.13% in April 2026 and to 50.98% by 30 October 2026. Two existing promoter entities, Jamnagar Utilities & Power and Sikka Ports & Terminals, acquired more shares. No promoter left and no new promoter arrived. | not counted |
-| 17 Apr 2026 | CFO: effective | Annapoorna Venkataramanan takes over from Abhishek Haridas Pathak (external); Group Chief Financial Officer and Key Managerial Personnel (“KMP”). moved to another role in the company or group | 25 |
+| 23 Apr 2026 | ownership: stake change no control change | Two existing promoter-group companies, Jamnagar Utilities & Power and Sikka Ports & Terminals, received more shares in April and again in October–November 2026, the second time through a preferential allotment. Promoter-group holding rose from 47.12% to 50.98%. No promoter left and none arrived. | not counted |
+| 17 Apr 2026 | CFO: effective | Annapoorna Venkataramanan takes over from Abhishek Haridas Pathak (external); Group Chief Financial Officer and Key Managerial Personnel. moved to another role in the company or group | 25 |
 
 From the filings: “Approved the appointment of Ms. Annapoorna Venkataramanan as a Group Chief Financial Officer and KMP of the Company, effective May 11, 2026, based on the recommendations of the Nomination and Remuneration Committee and Audit Committee.”
 

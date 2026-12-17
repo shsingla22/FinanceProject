@@ -1,0 +1,455 @@
+{
+ "symbol": "AVL",
+ "stamp": "dbf596e1297db553f769ddba1b3995ea",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:18:53",
+ "usage": {
+  "input": 85748,
+  "output": 7727,
+  "seconds": 63
+ },
+ "cost_usd": 0.49753200000000003,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3053.0,
+   "sales_prev_ttm_cr": 2393.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 586.0,
+   "sales_growth_latest_quarter": 0.2794759825327511,
+   "opm_pct": 8.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 652
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106847681",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106731409",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106625849",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515767",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106444676",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836408",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-31",
+    "title": "Investor presentation",
+    "doc_id": "106719106",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-03",
+    "title": "General Updates — opening of 189th Showroom",
+    "doc_id": "106460047",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "General Updates — -Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding the fire incident",
+    "doc_id": "106462181",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483762",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Outcome of Board Meeting — Aditya Vision Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106508103",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — the opening of five showrooms.",
+    "doc_id": "106552714",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "General Updates — opening of showroom.",
+    "doc_id": "106570996",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — -opening of showroom",
+    "doc_id": "106574930",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — - opening of showroom",
+    "doc_id": "106575581",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-18",
+    "title": "General Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Appointment of Mr. Pankaj Tripathi as Brand Ambassador",
+    "doc_id": "106593548",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Outcome of Board Meeting — Aditya Vision Limited has submitted to the Exchange, the financial results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106614571",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "General Updates — opening of showroom.",
+    "doc_id": "106629280",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-22",
+    "title": "General Updates — opening of 210th Showroom",
+    "doc_id": "106636029",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Aditya Vision Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106719076",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106719135",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "General Updates — General Updates- Opening of showroom.",
+    "doc_id": "106789072",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "General Updates — General Updates-Opening of Showroom",
+    "doc_id": "106797180",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates-Opening of Showroom",
+    "doc_id": "106835210",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Aditya Vision Limited has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106836395",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Outcome of Board Meeting — Corrigendum to the Statement of Unaudited Financial Results for the Quarter and Half-Year Ended September 30, 2026 pursuant to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106838893",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — -Intimation of grant of Stock Options pursuant to Aditya Vision - Employee Stock Option Plan 2021",
+    "doc_id": "106847027",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — opening of showroom.",
+    "doc_id": "106860659",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-19",
+    "title": "General Updates — General Updates-Opening of Showroom",
+    "doc_id": "106866070",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-30",
+    "title": "General Updates — General Updates- Opening of Showroom",
+    "doc_id": "106874203",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Aditya Vision is a consumer durables and electronics retailer. It sells air conditioners, refrigerators, televisions, washing machines, mobiles, laptops and small appliances to households through its own showrooms in the Hindi heartland. Sales were ₹3,053 crore over the four quarters to September 2026, and about 53% of FY26 sales were financed. At 30 September 2026 it had 214 stores, and exchange filings show 226 by 30 November 2026. Bihar gave about 73% of Q2 FY27 revenue, Uttar Pradesh 15%, Jharkhand 11% and Chhattisgarh 1%. In H1 FY27, large appliances were about 60% of sales, digital gadgets about 23%, and small and other appliances about 17%. Air conditioners alone were around 42% of Q1 FY27 sales.",
+  "new": [
+   {
+    "name": "Entry into Madhya Pradesh",
+    "kind": "geography",
+    "what": "The company opened its first Madhya Pradesh showroom in Indore on 29 October 2026 and a second in Bhopal on 30 November 2026. It is the company's fifth state. Management names Indore, Ujjain, Bhopal, Gwalior and Jabalpur as target cities. It is a large market where the company had no presence until now.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2026 (first store opened 29 October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In Madhya Pradesh, we will be opening around three stores very shortly, and we plan to add another, let us say, 15 to 17 stores in the coming year.",
+     "market": "Madhya Pradesh: ~9.0 Cr population, ~6% of India's population (P1)"
+    },
+    "numbers_note": "Capex is stated only per store: about ₹0.9 crore (₹90 lakh) per store, possibly 10-15% higher in new markets. The plan has changed. In July (T2) management said 6 to 10 MP stores this financial year. In October (T1) it said around three stores shortly and 15-17 more in the coming year.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The plan is roughly 3 stores now plus 15-17 next year, about 18-20 stores against a planned total of around 270 stores by FY28, which is about 7% of stores. These would be new stores that have not yet matured. For comparison, Chhattisgarh with five young stores gave 1% of Q2 revenue.",
+    "earnings_effect": "Management says new stores break even in about one year. It says margin dilution from new stores is offset by older stores maturing, and that entering a new state has not diluted EBITDA in the past. Capex per store in new markets may be 10-15% higher.",
+    "evidence": [
+     {
+      "doc": "F017",
+      "quote": "With this expansion, the Company has entered Madhya Pradesh and West Bengal, marking its presence in fifth and sixth state, respectively."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Madhya Pradesh, we will be opening around three stores very shortly, and we plan to add another, let us say, 15 to 17 stores in the coming year."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, you can safely take it as 6 to 10 stores will be opening in Madhya Pradesh."
+     }
+    ],
+    "watch": "The near-term store target was cut between July and October, and management says it is too early to guide on breakeven or payback in this new state."
+   },
+   {
+    "name": "Entry into West Bengal",
+    "kind": "geography",
+    "what": "The company opened showrooms in Asansol and Durgapur on 29 October 2026, making West Bengal its sixth state. It is starting with districts that border Bihar, where its brand is already known, and later plans to move toward Kolkata. Management says the move was not originally planned and was prompted by political changes it expects to lift growth in the state.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "October 2026 (first two stores opened 29 October 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are expecting to add at least 15 stores in West Bengal also; 40-50 stores is a possibility in the next four years",
+     "market": "West Bengal: ~10.1 Cr population, ~7% of India's population (P1)"
+    },
+    "numbers_note": "No revenue figure is given yet. In July (T2) management guided 6 to 10 West Bengal stores this financial year. Store capex is about ₹0.9 crore per store, possibly 10-15% higher outside home markets.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "At least 15 stores are planned, with 40-50 possible over four years. Over about three years that implies roughly 15-25 stores against around 270 total stores by FY28. The new stores would still be maturing, and Chhattisgarh's five stores gave 1% of Q2 sales.",
+    "earnings_effect": "Management expects breakeven in about one year and says new-store dilution is balanced by maturing stores. In Kolkata and other metros, national chains Reliance and Croma are stronger competitors.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "In West Bengal, we have already opened two stores, and another two are work in progress. So, we are expecting to add at least 15 stores in West Bengal also."
+     },
+     {
+      "doc": "T2",
+      "quote": "due to sudden political changes we are expecting quite a lot of growth coming in Bengal"
+     },
+     {
+      "doc": "T1",
+      "quote": "Not in the next three years, I would say, but in the next four years, we will definitely be targeting areas close to Kolkata, and the metro also."
+     }
+    ],
+    "watch": "This is outside the company's Hindi-heartland cluster and faces national chains near Kolkata, and management itself calls it 'testing waters'."
+   },
+   {
+    "name": "Entry into Chhattisgarh",
+    "kind": "geography",
+    "what": "The company entered Chhattisgarh on 30 March 2026 with three showrooms in Bhilai, Bilaspur and Durg. More stores have since opened in Raipur and Bilaspur. It had five stores at 30 September 2026 and a further Raipur store by 30 November. This is the first state outside Bihar, Jharkhand and Uttar Pradesh to contribute revenue.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "30 March 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 1,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We plan to open another 9-10 stores in Chhattisgarh.",
+     "market": "Chhattisgarh: ~3.1 Cr population (P1)"
+    },
+    "numbers_note": "The 1% share is of Q2 FY27 revenue of ₹586 crore. No rupee revenue figure is stated. In July (T2) management said 10 to 12 stores this financial year.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "Five stores gave 1% of Q2 sales. Management plans another 9-10, which would make about 15 stores, or roughly 5-6% of the ~270 stores planned by FY28.",
+    "earnings_effect": "In July management declined to comment on Chhattisgarh EBITDA because the stores were only two months old, saying only that 'they are doing well'. It maintains 8-10% EBITDA margin guidance including new states.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Bihar contributed approximately 73% of Q2 revenue, followed by Uttar Pradesh at 15%, Jharkhand at 11%, and Chhattisgarh at 1%."
+     },
+     {
+      "doc": "T1",
+      "quote": "In Chhattisgarh, we have already opened five showrooms, six showrooms. We plan to open another 9-10 stores in Chhattisgarh."
+     },
+     {
+      "doc": "F007",
+      "quote": "today our Company expanded its footprint into the state of Chhattisgarh with the opening of three (3) new showrooms."
+     }
+    ],
+    "watch": "Store-level profitability in Chhattisgarh has not been disclosed, and the stores are still in their first year."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-04-18",
+    "kind": "partnership",
+    "with": "Pankaj Tripathi (actor)",
+    "what": "The company appointed him as its first-ever brand ambassador, for one year.",
+    "opens": "Wider brand visibility and outreach across Hindi-heartland markets as the company enters new states.",
+    "value_cr": null,
+    "doc": "F009",
+    "quote": "the Company has appointed Mr. Pankaj Tripathi as its Brand Ambassador for a period of one (1) year."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "OEM price increases on consumer durables let the company sell stock bought at lower prices, adding about 75-80 bps to Q2 FY27 gross margin. Management does not treat this as permanent and keeps its gross margin guidance at 15-15.5%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Around 75 bps to 80 bps of margin has come from the price rise, and the rest of the margin has been through normal trading."
+   },
+   {
+    "condition": "Revised BEE energy-efficiency norms raised appliance prices by about 8-10%. The company built inventory ahead of the change at better cost.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "We also leveraged price changes driven by BEE norms revisions where product prices have increased by around 8% to 10% to secure inventory at relatively better cost and to remain competitive in the market."
+   },
+   {
+    "condition": "The West Asia conflict, energy-supply disruption and higher crude, LPG and staple prices weakened discretionary spending. Management said October 2026 sales were slow.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The quarter witnessed several headwinds impacting discretionary spending, driven by the prolonged West Asia crisis, disruptions in energy supplies, and a sharp rise in global crude oil prices."
+   },
+   {
+    "condition": "Another industry-wide durables price hike before the festive season led some buyers to postpone purchases.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P1",
+    "quote": "Another industry-wide price hike of 2026 ahead of the festive season led buyers to defer purchases"
+   },
+   {
+    "condition": "Management expects the 8th Pay Commission salary increases to lift discretionary spending once they are paid.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Yes, definitely, it will act as a very big, strong tailwind for us, because more money will come in the hands and discretionary spending will be expected to rise."
+   }
+  ],
+  "summary": "Aditya Vision is a Bihar-centred consumer electronics retailer, and its products, format and suppliers have not changed. What is new is geography. It entered Chhattisgarh in March 2026, then Madhya Pradesh and West Bengal in October 2026, taking it from three states to six within a year. These markets are tiny today: Chhattisgarh's five stores gave 1% of Q2 FY27 sales, and the MP and West Bengal stores opened only weeks ago. On the stated plans (about 15 Chhattisgarh stores, about 18-20 in MP and at least 15 in West Bengal, against a target of around 270 total stores by FY28), each new state could reach roughly 2-5% of sales in about three years, or together perhaps 5-10%. Management says new stores break even in about a year and that new states do not dilute its 8-10% EBITDA margin guidance, but no state-level profitability has been disclosed. Store capex in new markets may be 10-15% higher. Results this year were also helped by OEM price increases and BEE-related price rises, which management itself calls not permanent. Demand is being weighed down by the West Asia conflict and household inflation.",
+  "nothing_new_because": null
+ }
+}

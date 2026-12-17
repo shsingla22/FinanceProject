@@ -217,11 +217,13 @@ From the documents:
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 10 Mar 2026 | ownership: same owner different vehicle | In March 2026 promoters Kailash Chandra Nuwal (23.08%) and Indira Kailashchandra Nuwal (6.15%) moved their entire direct holdings, 29.23% together, by inter-se transfer to the Sohan Devi Nand Lal Nuwal Family Trust, of which they are the trustees. Total promoter holding stayed at 73.15%. | not counted |
+| 10 Mar 2026 | ownership: same owner different vehicle | Kailash Chandra Nuwal and Indira Kailashchandra Nuwal moved their 29.23% stake through an inter-se transfer to the Sohan Devi Nand Lal Nuwal Family Trust. They are its trustees. The promoter group's total holding stayed at 73.15%. | not counted |
+
+From the filings: “The Trustees Kailash Chandra Nuwal and Indra Kailashchandra Nuwal holds the equity shares of Solar Industries India Limited on behalf of Sohandevi Nandlal Nuwal Family Trust”
 
 ## A newer company
 

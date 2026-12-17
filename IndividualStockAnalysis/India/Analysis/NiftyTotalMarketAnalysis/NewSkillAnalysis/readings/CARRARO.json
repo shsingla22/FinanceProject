@@ -1,0 +1,732 @@
+{
+ "symbol": "CARRARO",
+ "stamp": "e4fdc1b2725807342bcf62d814d533fa",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:01:57",
+ "usage": {
+  "input": 127668,
+  "output": 12795,
+  "seconds": 99
+ },
+ "cost_usd": 0.766572,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2418.0,
+   "sales_prev_ttm_cr": 1972.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 696.0,
+   "sales_growth_latest_quarter": 0.18771331058020468,
+   "opm_pct": 8.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 1014
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106861092",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106739244",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652216",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539374",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106449954",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-06",
+    "title": "Investor presentation",
+    "doc_id": "106850735",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106729500",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Carraro India Limited has submitted to the Exchange, the unaudited financial results for the quarter and half year ended September 30, 2025.",
+    "doc_id": "106444710",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Press Release — a press release dated November 14, 2025, titled \"Press Release - unaudited financial results, both standalone and consolidated, for the quarter and half year ended 30th September, 2025\".",
+    "doc_id": "106444879",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Cessation — Cessation of Mr. Nakul S. Patil as Company Secretary & Compliance Officer of the company w.e.f. November 20, 2025.",
+    "doc_id": "106445011",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of Order Giving Effect ( OGE ) from the Office of the Dt. Commissioner of Income-tax, Circle-1(1) Pune",
+    "doc_id": "106501109",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-01-19",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — receipt of appellate order from the Office of the Commissioner of Income-tax (Appeals), Pune 13.",
+    "doc_id": "106501139",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Action(s) taken or orders passed — assessment order on transfer pricing by the Income Tax Authority for the assessment year (AY) 2023-24.",
+    "doc_id": "106505809",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Inauguration of Company's first authorised service center in Faridabad.'.",
+    "doc_id": "106505866",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Carraro India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106530492",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Appointment — Appointment of Mr Mr.Mohith Kumar Khandelwal as Company Secretary & Compliance Officer of the company w.e.f. February 11, 2026.",
+    "doc_id": "106530545",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release — a press release dated February 11, 2026, titled \"Press Release encompassing highlights of the un audited financial results (both standalone and consolidated) for the quarter and nine months ended 31.12.2025\".",
+    "doc_id": "106530699",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Updates — 'Intimation of Ket Managerial Personnel authorized to determine materiality of event for making disclosure to the Stock Exchanges'.",
+    "doc_id": "106530794",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Press Release (Revised) — a revised press release dated February 11, 2026, titled \"Revised Press Release\".",
+    "doc_id": "106530820",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Action(s) initiated or orders passed — Initial Show Cause Notice dated 12th February, 2026 received from Income Tax Department.",
+    "doc_id": "106534034",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "Action(s) taken or orders passed — draft assessment order from Income Tax Department.",
+    "doc_id": "106553719",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-03-15",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — favorable order from Office of the Commissioner of Customs, Pune, 41-A, ICE House, opp. Wadia college, Sassoon road, Pune 01.",
+    "doc_id": "106557821",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-04-09",
+    "title": "Action(s) taken or orders passed — Final Assessment Order and Notice of Demand received from Income Tax Department.",
+    "doc_id": "106584846",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-08",
+    "title": "Action(s) taken or orders passed — receipt favourable order dated 07th May, 2026 from Office of the Commissioner of Customs, Pune, 41-A, ICE House, opp. Wadia college, Sassoon road, Pune 01 (Customs Order).",
+    "doc_id": "106615050",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Carraro India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641670",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Change in Management — Carraro India Limited has informed the Exchange re-appointment of Cost Auditors for the financial year 2026-27",
+    "doc_id": "106641724",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Carraro India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641868",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release\".",
+    "doc_id": "106642035",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation — Resignation of Mr. Vijay Raman, Director of Purchase & Supply Chain Management, designated as Senior Management Personnel ( SMP ) of the Company with effect from the close of business hours on 19th June, 2026",
+    "doc_id": "106667843",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106667942",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Carraro India Limited has submitted to the Exchange, the financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106729164",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 06, 2026 regarding 29th Annual General Meeting and record date for final dividend.",
+    "doc_id": "106729196",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Press Release — a press release dated August 06, 2026, titled \"Q1 FY27 Consolidated Results- Press Release\".",
+    "doc_id": "106729448",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-09-04",
+    "title": "Action(s) taken or orders passed — receipt of Order-in-original from the Office of the Commissioner of Customs.",
+    "doc_id": "106769826",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-09-28",
+    "title": "Change in Management — change in Senior Management Personnel (SMPs)",
+    "doc_id": "106797542",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Updates — 'Revised Disclosure under SEBI (SAST) Regulations, 2011 as received by the Company from 3P India Equity Fund- Reg.'.",
+    "doc_id": "106842327",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — Carraro India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850397",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Press Release — a press release dated November 06, 2026, titled Q2 & H1 FY27 Consolidated Results Press Release\".",
+    "doc_id": "106850816",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Carraro India makes drivelines (axles and transmission systems) and gears for agricultural tractors and construction equipment. It sells to Indian tractor and construction-equipment makers, and exports through its Italian parent, Carraro Group. In H1 FY27 agricultural tractors were 47.2% of revenue, construction vehicles 42.2% and others (gears, spare parts, engineering services) 10.5%. Domestic sales were 69.7% of revenue and exports 30.3%. Revenue from operations was ₹2,255 crore in FY26, and management expects to close FY27 near ₹2,500 crore.",
+  "new": [
+   {
+    "name": "Domestic 4WD tractor axles after the GST cut",
+    "kind": "product",
+    "what": "Carraro already made 4WD front axles, but the September 2025 GST cut brought 4WD tractor prices close to pre-GST 2WD prices, and demand has shifted sharply toward 4WD. Domestic agri revenue grew 34% in H1 FY27, against high-single-digit growth in tractor wholesales. Carraro says it holds about 55-59% of the non-captive 4WD axle market, and it is adding axle capacity. This is now the company's main growth engine.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Shift accelerated after the GST reduction of September 2025",
+    "numbers": {
+     "revenue_cr": 480,
+     "revenue_period": "H1 FY27 (domestic agriculture)",
+     "share_of_sales_pct": null,
+     "growth_pct": 34,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "penetration will keep rising towards the 35% to 40% range over the coming years",
+     "market": "4WD at roughly 23-25% of the Indian tractor market, which is about 1.2 million units a year; Carraro estimates 55-59% share of the non-captive 4WD axle segment"
+    },
+    "numbers_note": "₹480 crore is domestic agriculture revenue, which management says is essentially all 4WD.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "₹480 crore of H1 FY27 revenue from operations of ₹1,241 crore is about 39% of sales already. 4WD penetration is targeted to rise from about 25% to 35-40%.",
+    "earnings_effect": "In the Q2 FY26 call (T5) management said the 4WD growth was concentrated in a lower-margin product family, which pressured margins. Raw-material costs are passed through to customers with a 3-6 month lag.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So I'll tell you the total amount of revenues in H1 for agri domestic is INR4,800 million, INR480 crores, which is a 34% increment versus previous year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We remain confident that penetration will keep rising towards the 35% to 40% range over the coming years, and we are adding axle capacity to serve it."
+     },
+     {
+      "doc": "T5",
+      "quote": "The growth in domestic four-wheel drive axles, though very encouraging was concentrated in a lower margin family of products within the agriculture segment."
+     }
+    ],
+    "watch": "Tractor wholesales softened in September-October and OEM capacity limits 4WD supply; penetration figures are management's informal estimates."
+   },
+   {
+    "name": "Tele-boom handler (TBH) axles for a major international OEM",
+    "kind": "product",
+    "what": "Carraro is ramping up a new range of TBH axles for a global construction-equipment OEM, identified in T5 as Caterpillar. The project is global: Carraro exports to one of the OEM's plants, which supplies the whole platform. TBH billing was about ₹87 crore in H1 FY26. In FY27 sales are running at 55-60% of the ₹300 crore three-year target.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ramp-up began in FY26; T1 says 'we are in the second year now'",
+    "numbers": {
+     "revenue_cr": 180,
+     "revenue_period": "FY27, approximate",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the plan of the Tele-boom Handler with that global OEM to reach INR300 crores in 3 years, we are well aligned with that",
+     "market": null
+    },
+    "numbers_note": "The ₹180 crore figure was put forward by an analyst and confirmed by management as 'very near to it'. H1 FY26 TBH billing was about ₹87 crore (T5).",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "₹300 crore set against FY27 sales of about ₹2,500 crore plus about 10% annual growth (about ₹3,000 crore by FY29) is roughly 10%, at the top of this band. ₹180 crore in FY27 is about 7% of ₹2,500 crore.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We had estimated in the beginning INR300 crores in 3 years. We are in the second year now."
+     },
+     {
+      "doc": "T1",
+      "quote": "When we talk about 3, 3.5 years about this one, so we have already reached almost 55%, 60% of this in this year itself."
+     }
+    ],
+    "watch": "Exports have fallen 9% in H1 FY27, and supply-chain disruption limits how much Carraro can ship."
+   },
+   {
+    "name": "Domestic TBH driveline programmes with Indian OEMs",
+    "kind": "customer_class",
+    "what": "Carraro is extending its TBH axles to Indian OEMs and to the Indian operations of global OEMs. The Indian TBH market reached about 800 machines in H1 FY27, up from 300-400. Programmes are in series production for two customers, and 4-5 more are in prototype or field validation. Meaningful revenue is expected from mid-FY28 to FY29.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Projects disclosed from FY26; series production with two customers by H1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "about 800 machines in the Indian TBH market in H1 FY27"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for domestic TBH, only a market of about 800 machines a half-year.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "A couple of programmes are in series production for two customers, with another 4–5 programmes undergoing field/prototype testing, supporting a healthy pipeline for future growth."
+     },
+     {
+      "doc": "T1",
+      "quote": "So basically, they will give us the results from the FY28 mid onward and '29 onwards, we expect that they will start giving us on the balance sheet."
+     }
+    ],
+    "watch": "The market is small and the 4-5 programmes still have to pass field validation."
+   },
+   {
+    "name": "Higher-horsepower tractor transmissions (Turkey export, Indian OEMs)",
+    "kind": "product",
+    "what": "Carraro is moving into transmissions for higher-HP tractors, including T100 Evo prototypes for tractors above 100 HP. Series production for a Turkish customer began in Q1 FY27, but the ramp-up has been slow because the Turkish market is volatile. Programmes for Indian OEMs are in field validation, with start of production targeted by FY28.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Turkish series production from Q1 FY27; Indian SOP targeted by FY28",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "SOP for the Indian customer is expected by FY28",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, volume or target figures are given for this line.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Series production of our customer in Turkey commenced in Q1 FY27. However, the ramp-up is yet to gain momentum, temporarily impacting offtake."
+     },
+     {
+      "doc": "P2",
+      "quote": "Start of production for the Turkish customer commenced in Q1 FY27, while SOP for the Indian customer is expected by FY28."
+     }
+    ],
+    "watch": "Turkish and European demand is weak, and the Indian programme is not yet in production."
+   },
+   {
+    "name": "Engineering services and electric tractor e-transmission (Montra Electric)",
+    "kind": "business_line",
+    "what": "Carraro started selling engineering services as a separate revenue stream. Its main contract is a ₹17.5 crore agreement with Montra Electric to industrialise and supply e-transmissions for electric tractors, now at the prototype field-validation stage. Further assignments of about ₹3.3 crore were received in July 2026. In the latest call (T1) management called a 'mid-course correction': it is shifting toward co-design with regular customers and no longer sees this as a standalone revenue stream.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Montra agreement signed in FY26 (H1 FY26)",
+    "numbers": {
+     "revenue_cr": 10,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 17.5,
+     "capex_cr": null,
+     "target": "we don't want to build big hopes on engineering services as a revenue stream as of now",
+     "market": null
+    },
+    "numbers_note": "FY26 revenue was approximately ₹100 million (₹10 crore). The Montra agreement is ₹175 million (₹17.5 crore).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "About ₹10 crore of FY26 revenue against about ₹2,255 crore of sales is under 0.5%, and management has scaled back its ambitions.",
+    "earnings_effect": "In the Q3 FY26 call management named ₹5 crore of engineering-services revenue as one reason gross margin rose year on year; no other margin statement.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "During the year, we signed an engineering services agreement worth approximately INR175 million with Montra Electric for the industrialization and supply of electric transmissions for tractors."
+     },
+     {
+      "doc": "T1",
+      "quote": "But we don't want to build big hopes on engineering services as a revenue stream as of now."
+     }
+    ],
+    "watch": "Management itself has retreated from this line, and e-tractor demand from other OEMs has not opened up."
+   },
+   {
+    "name": "Spare parts / aftermarket vertical with authorised service centres",
+    "kind": "business_line",
+    "what": "Carraro set up spares and service as a separate vertical and is building authorised service centres run by third parties. The first opened in Faridabad in January 2026, and an agreement for a third was signed in H1 FY27, against a plan of four. The centres also remanufacture old tractors. Spares are 3.5-4% of revenue today, with a target of at least 10%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "First authorised service centre inaugurated 22 January 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 3.75,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "at least 10% of the revenue should come from spares in India",
+     "market": null
+    },
+    "numbers_note": "Share of sales is the midpoint of the stated 3.5-4% (as of February 2026). The service centres need no investment from Carraro.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Spares are 3.5-4% of revenue today against a stated goal of at least 10%; no timeline is given.",
+    "earnings_effect": "Higher margin than the core business; management says margins in spares are 'very significantly high'.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Now, the target is because everybody knows the margins in spares are very significantly high."
+     },
+     {
+      "doc": "T4",
+      "quote": "Today we are between 3.5% to 4%."
+     },
+     {
+      "doc": "T1",
+      "quote": "We signed an agreement for our third authorized service center driven by increased penetration of Carraro drivelines, extending our aftermarket reach."
+     }
+    ],
+    "watch": "Management notes that its reliable products need few spares, and no timeline is set for the 10% goal."
+   },
+   {
+    "name": "Axle capacity expansion and new paint shop",
+    "kind": "capacity",
+    "what": "The board approved ₹62.3 crore to lift axle capacity from 1,34,000 to up to 1,54,000 units, funded by internal accruals and debt. The axle plant was running at about 90% utilisation. Paint-shop construction has started, and new sub-assembly lines have been commissioned for portal and 4WD axles. FY27 capex is guided at ₹100 crore-plus, of which only 70-80% may be spent this year (down from ₹130-140 crore guided earlier), with a similar amount in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board approval disclosed in February 2026; paint-shop construction began Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 62.3,
+     "target": "roughly INR100-plus crores of capex for FY27. We will have a similar amount for sure in FY 2028",
+     "market": null
+    },
+    "numbers_note": "Capex outlay was INR623 million (₹62.3 crore). H1 FY27 capex spent was ₹20.4 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The addition is about 15% more axle units, but no revenue tied to it is stated.",
+    "earnings_effect": "Investment phase, partly debt-funded. Management expects higher utilisation to help margins over time.",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Additionally, the board has approved a capex outlay of INR623 million to expand our axle capacity from 1,34,000 units to up to 1,54,000 units over the next 18 months, to be funded through a mix of internal accruals and debt."
+     },
+     {
+      "doc": "T1",
+      "quote": "Construction of the new paint shop building commenced, while a side-drive sub-assembly line and a backlash machine were commissioned to enhance portal axle capacity and increase differential support capacity on the 4-wheel drive line."
+     }
+    ],
+    "watch": "H1 FY27 capex lagged the budget, and spending may slip into FY28."
+   },
+   {
+    "name": "CVT automatic transmission and four-wheel-steer backhoe drivelines",
+    "kind": "technology",
+    "what": "Carraro completed a first batch of CVT (automatic) transmissions for tractors. It is also testing driveline prototypes for what it says may be India's first four-wheel-steerable backhoe loader. Both are at the development stage.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "CVT pilot batch reported in H1 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, customer volume or target is given.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We also dispatched two T100 Evo prototype units to a leading OEM tractor manufacturer and successfully completed the first batch of CVT transmission units, representing a key milestone towards commercialization."
+     },
+     {
+      "doc": "T4",
+      "quote": "So, it will be four-wheel steerable backhoe loader which will be probably the first to be in India with the Carraro technology."
+     }
+    ],
+    "watch": "There is no statement of a production order for either product."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "TBH (and backhoe) axle supply programme for a global OEM, expected to reach ₹300 crore of revenue over about 3 years",
+    "customer": "Major international construction-equipment OEM (named Caterpillar in T5)",
+    "value_cr": 300,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We had estimated in the beginning INR300 crores in 3 years. We are in the second year now."
+   },
+   {
+    "date": null,
+    "what": "Engineering services agreement to industrialise and supply e-transmissions for electric tractors",
+    "customer": "Montra Electric",
+    "value_cr": 17.5,
+    "new_segment": true,
+    "doc": "T3",
+    "quote": "During the year, we signed an engineering services agreement worth approximately INR175 million with Montra Electric for the industrialization and supply of electric transmissions for tractors."
+   },
+   {
+    "date": null,
+    "what": "Bull-gear business nomination, about ₹15 crore a year from FY28",
+    "customer": "A major (global) OEM",
+    "value_cr": 15,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "During the year, we secured a business nomination for a major OEM for bull gears, valued at approximately INR150 million annually starting FY ‘28."
+   },
+   {
+    "date": "2026-07-01",
+    "what": "Additional engineering services assignments",
+    "customer": null,
+    "value_cr": 3.3,
+    "new_segment": true,
+    "doc": "P2",
+    "quote": "Engineering services assignments worth ~INR 33 million were under discussion at quarter-end and were subsequently received (finalized and concluded on July 2026)."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Montra Electric",
+    "what": "Engineering services for industrialisation and supply of e-transmissions for electric tractors",
+    "opens": "Electric tractor drivelines and engineering services as revenue",
+    "value_cr": 17.5,
+    "doc": "T3",
+    "quote": "During the year, we signed an engineering services agreement worth approximately INR175 million with Montra Electric for the industrialization and supply of electric transmissions for tractors."
+   },
+   {
+    "date": "2026-01-22",
+    "kind": "partnership",
+    "with": "PHE Industries Pvt. Ltd.",
+    "what": "Operation of Carraro's first authorised service centre in Faridabad",
+    "opens": "Direct aftermarket service and spares reach in North India",
+    "value_cr": null,
+    "doc": "F007",
+    "quote": "inaugurated its first Authorised Service Centre in Faridabad, through PHE Industries Pvt. Ltd. marking a significant milestone in the company’s aftermarket expansion strategy in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "GST cut narrowed the price gap between 2WD and 4WD tractors, accelerating the shift to 4WD",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The driver is the shift from 2-wheel drive to 4-wheel drive tractors."
+   },
+   {
+    "condition": "West Asia conflict raising energy, freight, steel and casting costs, recovered from customers only with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The ongoing conflict in West Asia, now in its eighth month, has kept energy and fuel prices elevated, while also increasing freight, insurance and input costs, particularly for steel and castings across our supply chain."
+   },
+   {
+    "condition": "Uneven export demand in Europe, Turkey and other markets",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "European agriculture continues to be subdued. Turkey remains volatile."
+   },
+   {
+    "condition": "Tractor wholesale volumes moderating on a high base and an uneven monsoon",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Wholesale volumes have moderated in recent months, influenced by a high base, an uneven monsoon and the timing of the festive season."
+   },
+   {
+    "condition": "New tractor emission norms for 75 HP and above may help Indian OEMs export higher-HP tractors",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "For Carraro, it is good for the Indian industry that the capability to export will go up."
+   }
+  ],
+  "summary": "The biggest change at Carraro India is not a new business but an industry shift. After the GST cut, Indian farmers are moving from 2WD to 4WD tractors, and domestic agri revenue (essentially all 4WD axles) grew 34% to ₹480 crore in H1 FY27, about 39% of sales. The main genuinely new product is the TBH axle programme for a global OEM, running at about ₹180 crore in FY27 toward a ₹300 crore target, or roughly 7-10% of sales. Smaller new lines are domestic TBH programmes, higher-HP transmissions for Turkey and Indian OEMs, and a spares and service-centre vertical: spares are 3.5-4% of sales against a 10% goal and carry higher margins. Engineering services (Montra e-transmission, about ₹10 crore a year) has been scaled back by management in the latest call. Margins are under pressure from West Asia-driven cost inflation (EBITDA margin 9.2% in Q2 FY27 versus 10.0% a year earlier), and management says the 4WD growth sits in a lower-margin product family. Still unproven: how quickly cost recoveries come through, the conversion of domestic TBH and higher-HP prototypes into volume production, and a recovery in exports, which fell 9% in H1 FY27.",
+  "nothing_new_because": null
+ }
+}

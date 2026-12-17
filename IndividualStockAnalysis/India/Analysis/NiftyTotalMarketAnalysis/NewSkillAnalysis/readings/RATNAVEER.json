@@ -1,0 +1,602 @@
+{
+ "symbol": "RATNAVEER",
+ "stamp": "504cff73d03c6319cca0f68056ae05d6",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:13",
+ "usage": {
+  "input": 98395,
+  "output": 10627,
+  "seconds": 87
+ },
+ "cost_usd": 0.60612,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1220.0,
+   "sales_prev_ttm_cr": 1009.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 387.0,
+   "sales_growth_latest_quarter": 0.3531468531468531,
+   "opm_pct": 9.0,
+   "industry": "Iron & Steel Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 1047
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106844716",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-05-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106634184",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441529",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838092",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-05-14",
+    "title": "Investor presentation",
+    "doc_id": "106622382",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on December 12, 2025.",
+    "doc_id": "106467165",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-17",
+    "title": "Resignation — Resignation of Mr Satish Garg as Vice President- Marketing of the company w.e.f. January 16, 2026.",
+    "doc_id": "106500062",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Updates — 'Disclosure under Regulation 30 of SEBI (LODR) Regulation, 2025- Correction in Explanatory Statement of EGM held on January 10,2026'.",
+    "doc_id": "106502495",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-01-31",
+    "title": "Outcome of Board Meeting — Ratnaveer Precision Engineering Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106514693",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "General Updates — General Updates on transfer of subscription amount to wholly owned subsidiary.",
+    "doc_id": "106524390",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on March 12, 2026 regarding allotment of securities.",
+    "doc_id": "106555993",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "General Updates — approval Received Under Electronics Component Manufacturing Scheme (ECMS).",
+    "doc_id": "106575654",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 28, 2026.",
+    "doc_id": "106602814",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — Raising of funds",
+    "doc_id": "106602903",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "Appointment — Appointment of Mrs. Seema Sanghavi as Executive Director of the company w.e.f. April 28, 2026.",
+    "doc_id": "106602921",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-28",
+    "title": "General Updates — disclosure of debarement",
+    "doc_id": "106603046",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Resignation — Resignation of Ms. Binita Verdia as Non- Executive Director of the company w.e.f. May 27, 2026.",
+    "doc_id": "106607059",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-01",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106607061",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "Outcome of Board Meeting — Ratnaveer Precision Engineering Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106619248",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — allotment of equity shares upon conversion of warrant into equity shares",
+    "doc_id": "106619279",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — declaration of unmodified opinion on the Financial results for the 4th Quarter and Financial year ended on 31st March 2026",
+    "doc_id": "106619363",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — presentation on financial result for the Financial Year ended on 31st March 2026.",
+    "doc_id": "106619701",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Appointment — Appointment of Mr. Kashyap Shah as Non- Executive Independent Director of the company w.e.f. May 12, 2026.",
+    "doc_id": "106619741",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Outcome of Board Meeting — Ratnaveer Precision Engineering Limited has informed the Exchange that Board of Directors at its meeting held on Jun 11, 2026, has decided to raise the fund of the Company by way of issue of equity shares on rights basis",
+    "doc_id": "106661083",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-11",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106661253",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "General Updates — General Updates on Application for In-principle approval for the proposed Rights issue.",
+    "doc_id": "106662341",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "General Updates — General Updates on obtaining of inprinciple approval for proposed right issue.",
+    "doc_id": "106701120",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — Ratnaveer Precision Engineering Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709899",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "General Updates — Ratnaveer Precision Engineering Limited has informed the Exchange ppt presentation on financial result for the quarter ended on 30th June 2026.",
+    "doc_id": "106711335",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Press Release — a press release dated July 25, 2026, titled \"Press release for the declaration of result for the quarter ended on 30th June 2026.\".",
+    "doc_id": "106711336",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Updates — 'Revised finacial result after removing typographical error as observed by stock exchange'.",
+    "doc_id": "106715377",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Rights Issue — Ratnaveer Precision Engineering Limited has informed the Exchange that Board of Directors at its meeting held on August 20, 2026, has decided to issue 1,24,99,669 equity shares at issue price of Rs. 264 per equity share (Including premium of 254 per equity shares) on rights basis in the ratio of 7 : 40, i.e 7 Equity Shares for every 40 Equity Shares held.",
+    "doc_id": "106751183",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Mr Seema Sanghavi as Wholetime Director of the company w.e.f. August 20, 2026 subject to approval of the member's of the Company.",
+    "doc_id": "106751478",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Ms Bhadresh K Mehta & Co, Chartered Accountants as Internal Auditor of the company w.e.f. August 20, 2026 for financial year 2026-27.",
+    "doc_id": "106751479",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Ms Ashish Bhavsar & Associates as Cost Auditors of the company w.e.f. August 20, 2026 for the financial year 2026-27.",
+    "doc_id": "106751480",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Appointment — Appointment of Ms Pankaj R Shah & Associates as Staturory Auditor of the company subject to approval of Share Holder in the ensuing General Meeting.",
+    "doc_id": "106751481",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Letter of Offer for Right Issue.",
+    "doc_id": "106757869",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Cut of date for the Annual General Meeting and Date of Annual General Meeting.",
+    "doc_id": "106768760",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 10, 2026 regarding allotment of 12499669 Equity Shares of Rs.10/- each at Rs264/- per share on right issue basis.",
+    "doc_id": "106778187",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Ratnaveer Precision Engineering Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836539",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Ratnaveer Precision Engineering Limited reports strong Q2 & H1 FY27 performance, with Revenue up 35% YoY to &#8377;3,872.37 million and PAT up 56% YoY to &#8377;240.63 million\".",
+    "doc_id": "106837385",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "Press Release — a press release dated November 21, 2026, titled \"Update on Copper Clad Laminate (CCL) Project - Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.\".",
+    "doc_id": "106868167",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release — a press release dated November 26, 2026, titled \"Press Release - Update on Copper Clad Laminate (CCL) Project - Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015.\".",
+    "doc_id": "106871686",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-26",
+    "title": "Press Release (Revised) — a revised press release dated November 26, 2026, titled \"Press Release - Update on Copper Clad Laminate (CCL) Project - Disclosure under Regulation 30of SEBI (LODR) Regulations, 2015.\".",
+    "doc_id": "106871738",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Updates — 'Submission of the Machine Readable / legible copy of Financial Results ended on 30th September 2026'.",
+    "doc_id": "106880069",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ratnaveer Precision Engineering is a Gujarat-based stainless steel products maker. It runs five integrated facilities and describes itself as India's leading exporter of stainless-steel washers. It sells finishing-line decorative sheets, washers, sheet metal components (including solar-roof fixtures), stainless pipes and tubes, and nuts and bolts to about 219 clients in 31 countries through 89 distribution partners, as well as to domestic OEMs and distributors. Its FY26 revenue bifurcation chart shows finishing line at 52.38% of sales, washers 14.73%, sheet metal components 11.03%, scrap sales 8.98%, SS pipe and tube 6.49%, and nuts and bolts 5.50%. Sales over the last four quarters were ₹1,220 crore, and Q2 FY27 revenue was ₹387 crore, up about 35% year on year.",
+  "new": [
+   {
+    "name": "Copper Clad Laminate (CCL) manufacturing for the PCB industry",
+    "kind": "business_line",
+    "what": "The company is building what it calls India's first integrated FR-4 copper clad laminate facility. Copper clad laminate is the base material for printed circuit boards, and India currently imports it. The project received approval on 30 March 2026 under the central Electronics Component Manufacturing Scheme for ₹338 crore of investment over three years. As of 3 November 2026, civil work was about 75% complete, Line 1 machinery was due in mid-November and trial runs were targeted for 20 December to 20 January. Management plans five lines: Line 2 in June 2027, Line 3 in September 2027, and Lines 4 and 5 in January and April 2028. This would take the company from stainless steel into electronics materials, a business it has never been in.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Announced in 2025 (T3 says the decision was taken around late 2025). The ECMS approval came on 30 March 2026. Commissioning targets have slipped from September 2026 (T3) to November 2026 (T2) to trials from 20 December 2026 (T1).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 338,
+     "target": "₹750 crores of top line from all five lines, with 20% EBITDA and 13% PAT (T1, to be revised upward 'very soon'). P1 shows Phase 1 revenue of ₹108 Cr and a scaled FY31 case of ₹750+ Cr revenue with ₹150 Cr EBITDA and ₹83 Cr PAT. The MD also said a single line could generate ₹500 crore at current prices.",
+     "market": "Indian CCL market ₹29,880 Cr by 2031; current domestic demand ₹5,000 Cr with over 90% imported; India's PCB market ₹1,76,790 Cr by 2032"
+    },
+    "numbers_note": "Capex of ₹338 Cr is the ECMS-approved amount. P1 separately cites a ₹472.34 Cr CCL project under the Gujarat Electronics Policy, and T2 cites a project cost of ₹351 crore plus solar, with about ₹250 crore of CCL working capital. PAT margin is stated as 11% in P1 and 13% in T1/T2. No CCL revenue has been booked yet.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management targets ₹750 crore from five lines by around FY28–FY31, within a consolidated target of ₹2,500 crore, which is about 30% of sales. Against trailing sales of ₹1,220 crore it would be about 61%. The claim that one line alone could do ₹500 crore at current CCL prices is unverified.",
+    "earnings_effect": "Management states CCL will earn about 20% EBITDA and 11–13% PAT, against roughly 10–11% EBITDA and about 6% PAT for the existing business. That would lift consolidated margins, helped further by 50% capital subsidies and interest subvention. The investment phase is already visible: interest cost roughly doubled year on year in Q2 FY27, and management says operating cash flow is under pressure from the capex.",
+    "evidence": [
+     {
+      "doc": "F007",
+      "quote": "the Company has been granted approval under the Electronics Component Manufacturing Scheme (ECMS) on Monday, 30th March, 2026 for investment of Rs. 338 Crores over next 3 years in Copper Clad Laminate manufacturing project."
+     },
+     {
+      "doc": "T1",
+      "quote": "On the CCL project update: the civil work and construction are almost complete, with the project about 75% complete."
+     },
+     {
+      "doc": "T1",
+      "quote": "A single line of business has the potential to generate ₹500 crore in revenue, and the company has already secured orders of the required size and quantum to support this revenue potential."
+     }
+    ],
+    "watch": "The company has no prior electronics experience and depends on Chinese machinery and engineers; product qualification with PCB makers is still unproven, and the start date has already slipped twice."
+   },
+   {
+    "name": "Value-added stainless products: nuts and bolts, circlips, electropolished tubes",
+    "kind": "product",
+    "what": "Since FY25 the company has added in-house nuts and bolts manufacturing. Alongside that it has added circlips and retaining rings, electropolished tubes and more sheet metal components, funded by a ₹48 crore Phase 1 capex and an ongoing Phase 2 capex. These products extend its washer and tube lines into higher-value items, and management counts on them to lift margins and drive base-business growth to ₹1,800 crore.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Nuts and bolts manufacturing commenced in FY25; the Phase 1 capex was completed in February 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 5.5,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 58,
+     "target": "In 1,500 crores as a topline, ₹200 crores of the business from value-added products, rising over the years to ₹400 crores (T3)",
+     "market": "Global industrial fasteners USD 91 Bn (2025) to USD 115.67 Bn (2032); Indian fastener market ₹460 Bn"
+    },
+    "numbers_note": "The 5.5% share is nuts and bolts alone, from the P2 revenue bifurcation chart (FY26). Value-added products overall were about 8% of H1 FY26 revenue (T3). Capex is the ₹58 crore Phase 2 spend stated in T1; T3 stated ₹68 crore.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management targets ₹200 crore of value-added revenue on a ₹1,500 crore base, about 13%, rising to ₹400 crore over time. Against a ₹2,500 crore consolidated target that would be about 8–16%.",
+    "earnings_effect": "Management says these products carry 15–20% PAT margins (clips 20–25%, fasteners 15–18%, electropolished tubes 12–15%), well above the company average of about 6%. It expects them to lift group PAT toward 8–8.5%.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "In 1,500 crores as a topline, we targeted that 200 crores of the business from the value-added products which can be helpful to that product margin line would be at 15% to 20 % of the PAT."
+     },
+     {
+      "doc": "T3",
+      "quote": "It can be 8% of the contributions right now for the first half."
+     },
+     {
+      "doc": "T1",
+      "quote": "This year we are also spending CapEx of around ₹58 crores, which was already planned last year, and this will help us reach from a ₹1,400 crore top line to ₹1,800 crores."
+     }
+    ],
+    "watch": "The high margin claims are not yet visible in group margins: gross margin fell from 10.33% in Q1 to 9.44% in Q2 FY27, and receivables rose sharply as new products were launched on extended credit."
+   },
+   {
+    "name": "Proposed acquisition of a European precision components maker",
+    "kind": "acquisition",
+    "what": "Management has described talks to acquire a European maker of precision components similar to its washers and stainless products. The target serves automobile companies and Fortune 500 customers. The aim is to gain customers and immediate access to European automotive and large corporate clients. A commercial understanding is said to exist, but due diligence was still under way in May 2026, and the deal was not mentioned in the November 2026 call.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Discussions disclosed in November 2025 (T3); still in due diligence in May 2026 (T2), with 10–12 months more expected.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "51% acquisition for about ₹150 crores, with the rest paid through an earn-out over five years; only ₹75 crore of outflow (T3)",
+     "market": null
+    },
+    "numbers_note": "The ₹150 crore is the stated deal size, not capex. The target's revenue was stated as ₹600–700 crore in T3.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "A target with ₹600–700 crore of revenue would be roughly 20–25% of a combined company near the ₹2,500 crore target, but only if the deal closes.",
+    "earnings_effect": "The target is described as having a 66% gross margin but only a 3% net margin, below Ratnaveer's own margin. Management hopes to raise it by shifting production to India.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Size of this acquisition would be at a nearby to the 150 crores and their topline would be at 600 crores-700 crores and the good profit margin making company."
+     },
+     {
+      "doc": "T2",
+      "quote": "Plus, they're having a gross margin of 66% and net margin of 3% because of European production cost was too high."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, it will take almost 10 to 12 months more time to acquire the company into all the sense, because in the European laws and the Indian laws, they have been clearing their all statutory compliances and the other dues would be into the place."
+     }
+    ],
+    "watch": "No agreement has been filed and the deal was absent from the latest call, so it may not happen."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-03",
+    "what": "Initial copper clad laminate orders from two companies, with long-term contract discussions under way with seven more",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "Honestly, the company has already been receiving orders from two companies."
+   },
+   {
+    "date": "2026-11-21",
+    "what": "Letters of intent (LOIs) received for CCL output, referred to in the CCL project update press release",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "F037",
+    "quote": "forward-looking statements, including statements relating to planned capacity, trial runs, commercial production timelines and LOIs received"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": "2025-11-10",
+   "doc": "T3",
+   "quote": "We have a 3 to 4 months order books always in our hand and right now also we are being booked with the 3 to 4 months of the orders."
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "technology_tie_up",
+    "with": "Unnamed Chinese CCL equipment and technology company",
+    "what": "A turnkey supply of the CCL line with installation, training, SOPs and quality support for 18–24 months, and no royalty. Per T2 the agreement was signed in December, and 22 Chinese engineers plus a Chinese CTO are to set up the lines.",
+    "opens": "The process know-how and equipment to make FR-4 copper clad laminates, a technology the company did not have.",
+    "value_cr": null,
+    "doc": "T2",
+    "quote": "So, we have been tied up with the Chinese company for the technological partner, and tail up to the installation, commissioning, and quality of the product should be coming out."
+   },
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Unnamed European precision components maker",
+    "what": "A proposed 51% acquisition with an earn-out; still in due diligence as of May 2026.",
+    "opens": "European automotive and Fortune 500 customers.",
+    "value_cr": 150,
+    "doc": "T3",
+    "quote": "There is only the 51% acquisition done by right now and the remaining would be from the earning out model."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "There is a severe shortage of copper clad laminates for Indian PCB makers, with no domestic producer and Chinese supply absorbed by local demand.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Because of the shortage of CCL, demand was very, very high and supply was short, and the ultimate result was the price increase."
+   },
+   {
+    "condition": "CCL prices have risen more than 300% in a year, while raw material costs rose 40–50%; management says it will raise its CCL guidance as a result.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "However, because of the turn in the market, with CCL prices having increased by more than 300%, this could be a changing curve for the company, and a revision of the guidance will be announced very soon and very shortly."
+   },
+   {
+    "condition": "Government support for the project: ECMS and Gujarat electronics policy capital subsidies totalling 50% of capex, interest subvention, and a 2% incentive to buyers of domestic CCL.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "And a 50% cash subsidy is also available, so in the coming years, 50% of the CapEx amount will also come back as cash flow to the company."
+   },
+   {
+    "condition": "Other Indian groups are entering CCL. Wipro is cited as a serious entrant; Syrma SGS has postponed its plant. Earlier, Amber Enterprise was also named (T3).",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Some players have not come, but right now the serious start by Wipro and Ratnaveer is well noted."
+   },
+   {
+    "condition": "Higher oil, gas and freight costs linked to the war are raising processing consumable costs for the stainless business; management says these are passed on.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "Only the affected areas would be this. Oil and gas prices have been increasing."
+   }
+  ],
+  "summary": "The genuinely new thing at Ratnaveer is its entry into copper clad laminates, an imported electronics material, through a ₹338 crore government-approved project. Line 1 is due for trial runs from 20 December 2026, with five lines targeted by April 2028. No CCL revenue has been booked yet. Management guides ₹750 crore of CCL sales at about 20% EBITDA and 11–13% PAT, which would be roughly 30% of its ₹2,500 crore consolidated target and well above the margins of its roughly 10% EBITDA stainless business. It says a more than 300% rise in CCL prices amid a shortage could lift this further, with one line possibly earning ₹500 crore. Smaller adjacent steps are value-added products such as nuts and bolts (5.5% of FY26 sales), circlips and electropolished tubes, targeted at ₹200–400 crore with higher margins, and a still-unsigned European acquisition with ₹600–700 crore of revenue. Meanwhile the existing business's targets have drifted down: the FY27 target went from ₹1,500 crore (Nov 2025) to ₹1,350 crore (May 2026) to ₹1,315 crore (Nov 2026). Still unproven are on-time commissioning (already slipped from September to December 2026), product qualification with PCB makers, the undisclosed CCL orders and LOIs, and whether today's high CCL prices last as Wipro and others enter.",
+  "nothing_new_because": null
+ }
+}

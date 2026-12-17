@@ -135,7 +135,7 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Limited RDSO-approved vendor pool for KAVACH, stringent safety and formal approval create high barriers to entry and execution visibility as deployment scales”
 - *annual report, year to 31 Mar 2026* — “the defence sector received an allocation of ₹7.85 lakh crore”
 
-**Across the industry** (Cables - Electricals): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Cables - Electricals): of the 10 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

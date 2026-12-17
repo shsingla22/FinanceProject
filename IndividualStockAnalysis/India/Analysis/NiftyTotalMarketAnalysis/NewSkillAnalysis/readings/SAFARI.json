@@ -1,0 +1,543 @@
+{
+ "symbol": "SAFARI",
+ "stamp": "8cfd7b56d6c6b3a7ee6bc1471c713b0e",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:25:31",
+ "usage": {
+  "input": 97047,
+  "output": 8269,
+  "seconds": 64
+ },
+ "cost_usd": 0.553568,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 2156.0,
+   "sales_prev_ttm_cr": 1926.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 582.0,
+   "sales_growth_latest_quarter": 0.0898876404494382,
+   "opm_pct": 10.0,
+   "industry": "Plastic Products - Consumer",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 696
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Safari Industries (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106434679",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106441997",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-27",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106508294",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "General Updates — outcome of Nomination, Remuneration and Compensation Committee Meeting",
+    "doc_id": "106526264",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Safari Industries (India) Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528009",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on February 10, 2026.",
+    "doc_id": "106528010",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106528011",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Resignation — Resignation of Mr. Rameez Shaikh as Company Sec of the company w.e.f. April 17, 2026.",
+    "doc_id": "106528013",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Appointment — Appointment of Mr. Sudhir Jatia as Chairman & Managing Director of the company w.e.f. April 18, 2026.",
+    "doc_id": "106528014",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Agreements — Agreements",
+    "doc_id": "106538983",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-04-22",
+    "title": "General Updates — General Updates",
+    "doc_id": "106596595",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Safari Industries (India) Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106629302",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 19, 2026.",
+    "doc_id": "106629309",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106629315",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106629521",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658681",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Appointment — Appointment of Mr. Aditya Bhargava as Other of the company w.e.f. July 17, 2026.",
+    "doc_id": "106701800",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106721705",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Safari Industries (India) Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106723782",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106723783",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106774836",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106804915",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Safari Industries (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106846923",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Updates — 'Intimation under Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015 - Amended Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information'.",
+    "doc_id": "106846951",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Safari Industries Q2FY27 total revenue rises by 9.1% to &#8377;582.22 crore.Board approves capital expenditure for capacity expansion.Declares an Interim Dividend of Rs. 2/- (100%) per equity share of Rs. 2/-\".",
+    "doc_id": "106848895",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Safari Industries designs, makes, trades and markets luggage, backpacks, school bags, duffle bags and travel accessories under brands including Safari, Urban Jungle and Safari Select. It sells through more than 8,500 customer touchpoints: hypermarkets, e-commerce and quick-commerce, multi-brand outlets, exclusive stores, the Canteen Stores Department, direct-to-consumer, institutional buyers and exports. Hard luggage in polypropylene and polycarbonate is made in-house at three plants in Halol and Jaipur, mostly by its wholly owned subsidiary Safari Manufacturing Limited. The documents give no split of sales by segment or category. Consolidated revenue from operations was ₹2,047.02 crore in FY2025-26, and sales for the last four quarters to September 2026 were ₹2,156 crore.",
+  "new": [
+   {
+    "name": "Carlton super-premium brand licence",
+    "kind": "partnership",
+    "what": "In February 2026 Safari signed a licensing agreement with Carlton Retail Private Limited to use the 'CARLTON' brand for luggage and certain other products in India. The November 2026 press release describes it as a 20-year agreement. The brand takes Safari into the super-premium price segment, a tier it did not serve before, and was due to launch in FY2026-27.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Licensing agreement disclosed on 2026-02-18; launch planned in FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "this brand will be launched by the Company in FY 2026-27",
+     "market": null
+    },
+    "numbers_note": "No revenue, royalty or investment figure is stated for the licence.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no sales target, royalty terms or market size for Carlton, so its possible size against about ₹2,156 crore of annual sales cannot be judged.",
+    "earnings_effect": "Not stated for Carlton itself. Management says growth in mid and premium segments is critical to 'profitability improvement' through better price realisation from product mix.",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "the Company has executed Licensing Agreement with Carlton Retail Private Limited for use of brand “CARLTON” under Class 18 for certain products including luggage in India."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company has also taken a brand licence for “Carlton” to foray into the super-premium price segment; this brand will be launched by the Company in FY 2026-27."
+     },
+     {
+      "doc": "F025",
+      "quote": "Safari Industries has entered into a 20-year brand licensing agreement with Carlton Retail Pvt."
+     }
+    ],
+    "watch": "It is unproven whether a licensed brand can sell at super-premium prices against established premium players, and the licence costs are not disclosed."
+   },
+   {
+    "name": "In-house premium hard luggage manufacturing",
+    "kind": "capacity",
+    "what": "During FY2025-26 the company began making its premium hard luggage itself instead of buying it in, building its own capability to produce high-quality premium cases. Management says this is meant to improve profitability as the company grows in higher price segments.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Started during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no volume, capacity or sales figure for premium products made in-house.",
+    "earnings_effect": "Management states it is intended to help improve profitability as the company scales up in higher price segments. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year under review, the Company has also started indigenising its premium portfolio, building in-house production capabilities to produce high-quality well-crafted premium hard luggage."
+     },
+     {
+      "doc": "R1",
+      "quote": "It is also investing behind building in-house premium manufacturing capability to help improve profitability as it scales up in higher price segments."
+     }
+    ],
+    "watch": "The margin benefit of making premium products in-house has not yet shown in reported numbers. Standalone operating margin fell to 8.30% from 9.02% in FY2025-26."
+   },
+   {
+    "name": "Jaipur plant ramp-up and further hard-luggage capacity expansion",
+    "kind": "capacity",
+    "what": "Safari Manufacturing Limited's Jaipur plant was commissioned in the last quarter of FY2024-25 and scaled up operations through FY2025-26. Capacity for polypropylene and polycarbonate zippered hard luggage was expanded further at both Jaipur and Halol. In November 2026 the board approved more capital expenditure for capacity expansion. Hard luggage is now the dominant category in luggage trolleys, so this capacity carries the company's main growth category.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Jaipur commissioned in the last quarter of FY2024-25; new capex approved on 2026-11-05",
+    "numbers": {
+     "revenue_cr": 701.52,
+     "revenue_period": "FY2025-26 turnover of Safari Manufacturing Limited (Halol + Jaipur)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The ₹701.52 crore is the subsidiary's own turnover, almost all sold to its parent (₹697.99 crore of purchases from it in FY2025-26). It is not additional consolidated sales. The amount of the November 2026 capex is not stated in the text provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The subsidiary's output is an input to consolidated sales rather than extra revenue. No capacity numbers or capex amount are stated.",
+    "earnings_effect": "Not stated. Subsidiary profit before tax was ₹56.28 crore in FY2025-26 against ₹36.83 crore the year before. Scope 1 and 2 emissions rose 26% from the base year mainly because of the Jaipur ramp-up.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Note: The increase was primarily driven by scaled operations at the SML’s Jaipur plant in FY 2025-26, which was commissioned in the last quarter of FY 2024-25."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company has further expanded its hard luggage capacity to ensure that it can continue to drive growth capitalising on the rapid expansion of the Hard Luggage category."
+     }
+    ],
+    "watch": "More capacity is being added while competition is pushing prices down in hard luggage, so returns on that capacity are not assured."
+   },
+   {
+    "name": "Polypropylene luggage range",
+    "kind": "product",
+    "what": "The company developed and launched a new range of polypropylene hard luggage as a lower-cost alternative to polycarbonate, which is its main raw material. This responds to the industry shift towards hard luggage at value prices.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure is given for the polypropylene range.",
+    "earnings_effect": "The documents say it 'benefited in lower raw material cost'.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Developed and launched new range of Polypropylene luggage as alternative to Polycarbonate luggage benefited in lower raw material cost."
+     }
+    ],
+    "watch": "A cheaper-material range may move the mix down in price and weaken overall realisations even as it lowers input costs."
+   },
+   {
+    "name": "In-house wheels and component unit",
+    "kind": "capacity",
+    "what": "Safari Manufacturing Limited set up an ancillary unit to make components such as wheels itself. The reasons given were delays from local vendors and volatile prices of imported parts.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Described in the FY2025-26 annual report",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The unit makes internal components rather than products for sale, so it adds no external revenue of its own.",
+    "earnings_effect": "The documents say it reduced import costs and production delays. No amount is given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "SML’s strategic move to produce in-house wheels enabled more flexible production planning, minimized supply-chain disruptions, reduced import costs and decreased associated value chain emissions."
+     }
+    ],
+    "watch": "The cost saving is not quantified."
+   },
+   {
+    "name": "Quick-commerce channel",
+    "kind": "customer_class",
+    "what": "The company sells through quick-commerce platforms and is building a dedicated supply chain and customer-facing capability for this channel, which it expects to keep growing.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not dated in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No sales figure or share is given for quick-commerce.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Quick-commerce channel is expected to continue its growth as it expands it presence across cities and consumer preference for faster deliveries strengthens."
+     },
+     {
+      "doc": "R1",
+      "quote": "The Company is building specialised supply chain and front-end capability to ensure that the specific requirements of this channel are well met."
+     }
+    ],
+    "watch": "The channel's size and profitability for Safari are not disclosed."
+   },
+   {
+    "name": "Premium brands Urban Jungle and Safari Select",
+    "kind": "product",
+    "what": "Urban Jungle is a casual premium brand aimed at young buyers and sold mainly online. Safari Select is a premium upgrade for existing Safari customers. The two now account for the bulk of sales in the company's exclusive retail stores and are central to its push into higher price segments.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Not dated in the documents",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents state only that these brands make up 'a bulk of sales' in the exclusive-store channel, with no figures.",
+    "earnings_effect": "Management links mid and premium growth to better price realisation and 'profitability improvement'. No figures are given.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Urban Jungle (a casual premium brand focussing on the youth) has been growing well with a digital-first approach."
+     },
+     {
+      "doc": "R1",
+      "quote": "Urban Jungle and Safari Select as the premium brands from the house of Safari, now contribute to a bulk of sales in this channel."
+     }
+    ],
+    "watch": "Premium mix gains are not yet visible in margins: the latest quarter's operating margin was 10%."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-02-18",
+    "kind": "licence",
+    "with": "Carlton Retail Private Limited",
+    "what": "A 20-year licence to use the 'CARLTON' brand under Class 18 for products including luggage in India",
+    "opens": "Entry into the super-premium luggage price segment",
+    "value_cr": null,
+    "doc": "F010",
+    "quote": "the Company has executed Licensing Agreement with Carlton Retail Private Limited for use of brand “CARLTON” under Class 18 for certain products including luggage in India."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Intense competition from new entrants and legacy players is slowing value growth in the industry.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The value growth in the industry has seen a slow-down due to an intense competitive environment fuelled by new entrants as well as some of the legacy players fighting for market share."
+   },
+   {
+    "condition": "Demand is moving sharply towards hard luggage at value prices, a category where Safari has invested in capacity.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The sustained increase in the competitive intensity in the industry is driving a sharp structural shift towards hard luggage at value pricing."
+   },
+   {
+    "condition": "Lower international travel has shifted demand from large luggage to medium and cabin sizes.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This shift towards domestic destinations has impacted the size mix away from larger sized luggage to medium sized luggage and cabin size."
+   },
+   {
+    "condition": "Luggage is increasingly bought as a fashion and lifestyle item, which shortens replacement cycles.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Led by Gen Z and Millennials, the demand for “luggage as lifestyle” is rising irrespective of the price category."
+   },
+   {
+    "condition": "Buyers continue to move from unbranded to branded luggage.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "The overall long-term outlook for the organised sector remains very robust with continued shift away from unbranded to branded luggage, as consumers prioritize warranties, quality and brand prestige over low-cost unorganized options."
+   }
+  ],
+  "summary": "Safari is an established luggage and backpack maker growing within its existing business, and none of its new elements is yet large or quantified. The main new step is a 20-year licence for the Carlton brand, signed in February 2026, which takes it into super-premium luggage, with launch planned for FY2026-27. Alongside it, the company has started making premium hard luggage in-house, launched a cheaper polypropylene range, brought wheel production in-house, and is ramping the Jaipur plant, with further capacity capex approved in November 2026. None of these has a stated revenue, target or capex figure, so their possible share of roughly ₹2,156 crore of annual sales cannot be sized from the documents. Management presents the premium push as the route to better margins. For now, intense price competition and a shift towards smaller, value-priced hard luggage are pressuring margins: standalone operating margin fell to 8.30% in FY2025-26 and the latest quarter's margin was 10%, while Q2FY27 revenue grew 9.1% to ₹582.22 crore. Whether Carlton and the in-house premium range lift profitability is still unproven. No call transcripts or presentations were among the documents provided, and the annual report text was cut off before the financial statements.",
+  "nothing_new_because": null
+ }
+}

@@ -115,7 +115,7 @@ From the documents:
 - *presentation of 19 Jun 2026* — “2026 adtech trend sources highlight traction in AI-driven”
 - *presentation of 19 Jun 2026* — “Privacy-first targeting, DOOH, and programmatic audio are”
 
-**Across the industry** (IT Enabled Services): of the 3 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (IT Enabled Services): of the 20 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 

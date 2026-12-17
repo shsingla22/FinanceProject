@@ -1,0 +1,1186 @@
+{
+ "symbol": "STYLEBAAZA",
+ "stamp": "cd64aeafca89add8b463fe27e62d265d",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:54:10",
+ "usage": {
+  "input": 113716,
+  "output": 9270,
+  "seconds": 74
+ },
+ "cost_usd": 0.6402639999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1896.0,
+   "sales_prev_ttm_cr": 1667.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 478.0,
+   "sales_growth_latest_quarter": -0.10150375939849621,
+   "opm_pct": 7.0,
+   "industry": "Speciality Retail",
+   "broad_industry": "Retailing",
+   "market_value_rank": 1046
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 3 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538222",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2025-11-15",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106446586",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-14",
+    "title": "Investor presentation",
+    "doc_id": "106861027",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-13",
+    "title": "Investor presentation",
+    "doc_id": "106742869",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Baazar Style Retail Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435149",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-20",
+    "title": "Updates — 'suit and order of injunction passed in favour of the Company as per the disclosure attached'.",
+    "doc_id": "106451040",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-10",
+    "title": "Updates — 'Intimation Of Closure Of A Retail Store Of The Company'.",
+    "doc_id": "106465016",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-20",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106473031",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed by Deputy Commissioner of Revenue, Directorate of Commercial Taxes, West Bengal, Kolkata received by the Company on December 26, 2025.",
+    "doc_id": "106479038",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-01-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106486666",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106497486",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Outcome of Board Meeting — Board meeting held on January 20, 2026.",
+    "doc_id": "106502872",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-20",
+    "title": "Preferential issue — Preferential issue",
+    "doc_id": "106502875",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-21",
+    "title": "Press Release — a press release dated January 21, 2026, titled \"Intimation of Press Release titled Baazar Style Retail Limited to raise funds through Preferential Issue of Equity Warrants .\".",
+    "doc_id": "106504137",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-23",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company.'.",
+    "doc_id": "106506010",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-24",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106507268",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Board meeting held on February 06, 2026.",
+    "doc_id": "106524386",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Baazar Style Retail Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524396",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106524444",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-02-14",
+    "title": "Updates — ' Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106535285",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — General Updates",
+    "doc_id": "106537161",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106538962",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-21",
+    "title": "Updates — ' Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106541727",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-02-22",
+    "title": "Updates — ' Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106542015",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-02-28",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106547275",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-01",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106547594",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-07",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106552098",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-08",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106552367",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106557545",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-03-31",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106575483",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Intimation of closure of retail store of the Company'.",
+    "doc_id": "106577034",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Business Updates'.",
+    "doc_id": "106578098",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on April 02, 2026.",
+    "doc_id": "106578494",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Allotment of 1,01,00,000 (One Crore One Lakh) Equity Warrants issued on preferential basis for cash Consideration at an issue price of &#8377; 328.25/- per share.",
+    "doc_id": "106578590",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Updates — 'Appointment of M/s. KPMG Assurance and Consulting Services LLP as Internal Auditors for the FY 2026-27'.",
+    "doc_id": "106578603",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-03",
+    "title": "Updates — 'Intimation Of Opening Of New Retail Stores Of The Company'.",
+    "doc_id": "106579106",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Stores Of The Company'.",
+    "doc_id": "106579551",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-10",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106586231",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-11",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Stores Of The Company'.",
+    "doc_id": "106587474",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-12",
+    "title": "Updates — ' Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106587621",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Updates — 'Intimation regarding settlement of insurance claim '.",
+    "doc_id": "106590236",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106606034",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106606112",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-15",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Stores Of The Company'.",
+    "doc_id": "106624215",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Baazar Style Retail Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106628204",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Press Release for the Audited Financial Results of the company for the quarter and financial year ended March 31, 2026.\".",
+    "doc_id": "106628325",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106637585",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Updates — 'Intimation of opening of the new retail stores of the Company'.",
+    "doc_id": "106648963",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Updates — ' Intimation Of Closure Of Retail Stores Of The Company'.",
+    "doc_id": "106650644",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "Updates — 'Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106659606",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-06-12",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106661869",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "General Updates — Baazar Style Retail Limited has informed the Exchange Intimation regarding Postal Ballot Process and issuance of Postal Ballot Notice",
+    "doc_id": "106664855",
+    "opened": true
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-06-26",
+    "title": "Updates — ' Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106676409",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Updates — 'Intimation Of Closure Of Retail Stores Of The Company'.",
+    "doc_id": "106683453",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "General Updates — Business Updates",
+    "doc_id": "106684233",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "Updates — 'Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106686612",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106694617",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-18",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106702803",
+    "opened": false
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — 'Intimation of closure of Retail Stores of the Company'.",
+    "doc_id": "106719046",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-01",
+    "title": "Updates — 'Intimation of opening of new retail store of the Company'.",
+    "doc_id": "106720535",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106733095",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106742588",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "General Updates — the Outcome of Board meeting held on August 13, 2026.",
+    "doc_id": "106742618",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Press Release — a press release dated August 13, 2026, titled \"Baazar Style Retail Limited\".",
+    "doc_id": "106742797",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Baazar Style Retail Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106743804",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Updates — 'Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106743930",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-08-15",
+    "title": "Updates — 'Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106746144",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Updates — ' Intimation Of Closure Of Retail Store Of The Company'.",
+    "doc_id": "106747335",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Disclosures received by the Company under Regulation 7(2)(a) of SEBI (PIT) Regulations, 2015 from the Designated Persons in Form-C'.",
+    "doc_id": "106748462",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Updates — 'Disclosures received by the Company under Regulation 7(2)(a) of SEBI (PIT) Regulations, 2015 from the Designated Persons in Form-C'.",
+    "doc_id": "106749841",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106749993",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Resignation — Resignation of Mrs. Ushma Sheth Sule as Non- Executive Director of the company w.e.f. August 19, 2026.",
+    "doc_id": "106750011",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "Resignation — Resignation of Mrs. Richa Manoj Goyal and Mr. Prashant Singhania as Non- Executive Independent Directors of the company w.e.f. August 20, 2026.",
+    "doc_id": "106751558",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — ' Disclosures received by the Company under Regulation 7(2)(a) of SEBI (PIT) Regulations, 2015 from the Designated Person in Form-C'.",
+    "doc_id": "106752880",
+    "opened": true
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-08-22",
+    "title": "Updates — ' Intimation Of Closure Of Retail Store Of The Company'.",
+    "doc_id": "106753358",
+    "opened": true
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106755656",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106757098",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-08-29",
+    "title": "Updates — 'Intimation of opening of new retail stores of the Company'.",
+    "doc_id": "106761488",
+    "opened": true
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-08-30",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106761787",
+    "opened": true
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 02, 2026.",
+    "doc_id": "106766420",
+    "opened": false
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106766736",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Updates — 'the letter sent to shareholders providing weblink of Annual Report for FY 2025-26'.",
+    "doc_id": "106768880",
+    "opened": true
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Press Release — a press release dated September 11, 2026, titled \"Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 Guinness World Record Title for the World's Largest Fashion Wardrobe\".",
+    "doc_id": "106778933",
+    "opened": true
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "Updates — 'Intimation of closure of a retail store of the Company'.",
+    "doc_id": "106785942",
+    "opened": true
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-09-23",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106788999",
+    "opened": true
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation — Resignation of Mr Rohit Kedia as Executive Director of the company w.e.f. September 24, 2026.",
+    "doc_id": "106791659",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-09-24",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106791684",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106794430",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation — Resignation of Mr Pradeep Kumar Agarwal as Executive Director of the company w.e.f. September 25, 2026.",
+    "doc_id": "106794779",
+    "opened": false
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106794811",
+    "opened": false
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Press Release — a press release dated September 25, 2026, titled \"Baazar Style Retail Limited brings global Football to Kolkata as Principal partner for India's Marquee Clashes against Brazil and Uruguay\".",
+    "doc_id": "106794817",
+    "opened": true
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-09-26",
+    "title": "Updates — allotment of 10,00,000 Securities by conversion of warrants into Equity Shares pursuant to preferential issue.",
+    "doc_id": "106796184",
+    "opened": true
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Updates — 'Business Updates for Second Quarter and Half Year ended September 30, 2026. (Q2 & H1 FY 27)'.",
+    "doc_id": "106806217",
+    "opened": true
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "Updates — 'Addendum to Outcome of Board Meeting held on September 02, 2026'.",
+    "doc_id": "106811064",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Store Of The Company'.",
+    "doc_id": "106812254",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106813498",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-10-11",
+    "title": "Updates — 'Intimation of opening of a new retail store of the Company'.",
+    "doc_id": "106813787",
+    "opened": true
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on October 15, 2026.",
+    "doc_id": "106818978",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'allotment of 20,00,000 Securities by conversion of warrants into Equity Shares pursuant to preferential issue.'.",
+    "doc_id": "106819016",
+    "opened": true
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Appointment — Appointment of Mrs. Binata Sengupta as Independent Director of the company w.e.f. October 15, 2026.",
+    "doc_id": "106819078",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106819092",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Acquisition — Incorporation of a wholly owned subsidiary",
+    "doc_id": "106819111",
+    "opened": true
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-10-15",
+    "title": "Updates — 'Intimation Of Opening Of A New Retail Store Of The Company'.",
+    "doc_id": "106819132",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Resignation — Resignation of Mr Rishabh Narendra Jain as Non- Executive Independent Director of the company w.e.f. October 26, 2026.",
+    "doc_id": "106828842",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-10-26",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106828858",
+    "opened": false
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-11-01",
+    "title": "Updates — ' Intimation Of Opening Of New Retail Stores Of The Company'.",
+    "doc_id": "106838787",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Updates — 'Intimation Of Opening Of New Retail Stores Of The Company'.",
+    "doc_id": "106843643",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Updates — 'Intimation Of Opening Of a New Retail Store Of The Company'.",
+    "doc_id": "106849677",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Incorporation of Wholly Owned Subsidiary",
+    "doc_id": "106857444",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Baazar Style Retail Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106860905",
+    "opened": false
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106860949",
+    "opened": false
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — re-constitution of committees of the Board of Directors of the Company.",
+    "doc_id": "106860966",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \" Growth & Expansion Roadmap .\".",
+    "doc_id": "106861048",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Press Release — a press release dated November 14, 2026, titled \"Financial Results\".",
+    "doc_id": "106861128",
+    "opened": true
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Updates — 'Baazar Style Retail Limited has informed the Exchange regarding 'allotment of 39,00,000 Securities by conversion of warrants into Equity Shares pursuant to preferential issue.'.",
+    "doc_id": "106884910",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Warrant Conversion Update\".",
+    "doc_id": "106885428",
+    "opened": true
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-12-11",
+    "title": "Press Release — a press release dated December 11, 2026, titled \"Land Allotment Update\".",
+    "doc_id": "106885478",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Baazar Style Retail runs Style Baazar and Express Baazar value-fashion stores. They sell low-priced apparel for men, women and children plus general merchandise (home, kitchen, bags, footwear, beauty) to families, mainly in Tier II to IV towns of Eastern India. At 30 September 2026 it had 283 stores in 10 states with 2.7 million sq ft of retail space, and 293 stores by 14 November 2026. In H1 FY27 apparel was 87% of sales and general merchandise 13%; in FY26 men's wear was 35%, women's 26%, kids' 25% and general merchandise 14%. Core states (West Bengal, Odisha, Assam, Bihar) made 79% of H1 FY27 sales, focus states 21%, and the company's own private labels 61%. Sales for the last four quarters were ₹1,896 crore, but the latest quarter fell 10.2% year on year and the operating margin dropped to 7%.",
+  "new": [
+   {
+    "name": "Cupid Limited partnership: personal care and wellness products in stores",
+    "kind": "partnership",
+    "what": "Cupid Limited, a listed maker of personal care products, agreed to invest ₹331.53 crore through up to 1.01 crore warrants at ₹328.25 each. Its personal care and wellness products are meant to be sold across Baazar Style's store network. Of the warrants, 69 lakh had been converted into shares by 11 December 2026. In February 2026 management said Cupid products would reach stores at the end of March or early April 2026, but the November 2026 presentation still describes them as 'proposed to be introduced' and reports no sales from them. Most of the money goes to cutting bank debt (about ₹180–182 crore); the rest funds store expansion, warehouses and technology.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Announced 21 January 2026; 1.01 crore warrants allotted 2 April 2026; conversions on 26 September, 15 October and 11 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Management said it was too early to set a revenue target and that apparel will stay at about 87% of sales, with personal care changing the mix only within the 13% general merchandise share.",
+     "market": null
+    },
+    "numbers_note": "The ₹331.53 crore is equity raised from Cupid, not revenue. No sales from Cupid products are reported in any document.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue figure or target. Management caps all general merchandise at about 13% of sales and says personal care will only shift the mix inside that 13%, so this is at most a small slice of total sales.",
+    "earnings_effect": "Management says personal care earns a gross margin of about 25–28%. That is below the 32–33% the company earns on general merchandise today, so it would slightly dilute gross margin. Using the money to cut debt is expected to lower interest cost from about 1% of revenue to about 0.7%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Baazar Style will expand its offering in the personal care and wellness category, thereby enhancing our product mix, increasing customer frequency, improving store productivity, and diversifying revenue beyond fashion."
+     },
+     {
+      "doc": "T1",
+      "quote": "I think the personal care category as a whole gives you a gross margin of around 25% to 28% on different products have different RGMs, but I am talking as a whole that we see."
+     },
+     {
+      "doc": "P1",
+      "quote": "Cupid's personal care and wellness products are proposed to be introduced across the existing store network."
+     }
+    ],
+    "watch": "The products had not visibly reached stores by November 2026, and no revenue sharing or shelf-space terms had been agreed."
+   },
+   {
+    "name": "Private labels led by Square Up",
+    "kind": "product",
+    "what": "The company has 11 own brands. Their share of sales rose from 25% in FY22 to 53% in FY26 and 61% in H1 FY27. Square Up, the largest, sold ₹406.3 crore in FY26, about 22% of total sales. These are not new brands, but they are now the main growth driver. Management plans to move from 'attractive' to 'fair' pricing once customers recognise the brands.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Private labels existed by FY22 (25% of sales) and have scaled since",
+    "numbers": {
+     "revenue_cr": 977,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 61,
+     "growth_pct": 64,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "target: 65% in FY27",
+     "market": null
+    },
+    "numbers_note": "₹9,770 Mn = ₹977 crore in FY26 (53% of sales). The 61% share is for H1 FY27. The 64% growth is the stated FY22–FY26 annual growth, not a single year's growth.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Private labels are already 61% of sales in H1 FY27 and the target is 65% in FY27.",
+    "earnings_effect": "In November 2025 management put the margin advantage over other brands at only 0.75–1.5 percentage points. It says there is headroom to raise prices later, which should lift margins over time; this has not happened yet.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Square Up, the largest brand, sold ₹4,063 Mn in FY26, about 22% of total sales"
+     },
+     {
+      "doc": "P1",
+      "quote": "Share of private labels rose to 61% in H1 FY27, against 59% in H1 FY26"
+     },
+     {
+      "doc": "T1",
+      "quote": "While these products are currently priced competitively to drive brand recognition and customer adoption, we see meaningful headroom for strategic price optimization, which should support margin expansion over time."
+     }
+    ],
+    "watch": "Gross margin fell to 29.1% in Q2 FY27 even as the private label share rose, so the promised margin benefit is unproven."
+   },
+   {
+    "name": "Expansion into focus states (UP, Jharkhand, Andhra Pradesh, Madhya Pradesh and others)",
+    "kind": "geography",
+    "what": "Outside its core states, the company is building store clusters in Uttar Pradesh, Jharkhand, Andhra Pradesh, Tripura, Arunachal Pradesh and Madhya Pradesh. Madhya Pradesh was entered in April 2026 with the Rewa store. These focus states had 66 stores at 30 September 2026. Their sales grew 38% in H1 FY27, against 6% for the company as a whole, lifting their share to 21%. Management says most new stores will go into these states, where opening stores takes fewer sales from its existing stores than in Bengal.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Uttar Pradesh entered in 2023; Madhya Pradesh in April 2026",
+    "numbers": {
+     "revenue_cr": 108.6,
+     "revenue_period": "Q1 FY27",
+     "share_of_sales_pct": 21,
+     "growth_pct": 38,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "But while we are opening 60 to 80 stores, I think the larger part will be opened in the focus states",
+     "market": null
+    },
+    "numbers_note": "Q1 FY27 focus-market sales were ₹1,086 Mn = ₹108.6 crore. The 21% share and 38% growth are for H1 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Focus states are already 21% of sales and growing far faster than the company. Management expected the revenue balance between Bengal/Assam and other states to settle by about FY28, so the share could approach or pass 25%.",
+    "earnings_effect": "Management expects new regional collection centres to bring logistics costs in these states down. New stores weigh on margins at first: a first-year store earns about 5–6% store-level EBITDA (pre-Ind AS) against 13–15% for a mature store.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Jharkhand, UP, AP, Tripura, Arunachal Pradesh, MP. Sales grew 38% in H1 FY27; share rose to 21%."
+     },
+     {
+      "doc": "F033",
+      "quote": "this is to inform that the Company has opened two new stores of Style Baazar at Rewa, Madhya Pradesh and Ghazipur, Uttar Pradesh, today."
+     },
+     {
+      "doc": "T1",
+      "quote": "But while we are opening 60 to 80 stores, I think the larger part will be opened in the focus states, resulting in, I think, sales coming from the non-cannibalized area that way."
+     }
+    ],
+    "watch": "Several stores in Uttar Pradesh, Jharkhand and Andhra Pradesh were closed during 2026, and bigger regional competitors are present there."
+   },
+   {
+    "name": "New ~5 lakh sq ft warehousing hub and regional collection centres",
+    "kind": "capacity",
+    "what": "The wholly owned subsidiary Konnect Style Retail received in-principle approval from WBIDC (West Bengal Industrial Development Corporation) for about 18.29 acres of land. It plans a warehouse of about 5 lakh sq ft there, against the current ~3.5 lakh sq ft central warehouse. Regional collection centres now run in Assam, Bihar, Uttar Pradesh and Odisha. Management plans two large regional distribution centres in total, one in Bengal and one in Central India.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Collection centres from December 2025; land approval announced 11 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we will have a two big regional distribution center, one in Bengal and one in maybe in the Central India and there will be five to seven smaller collection centers",
+     "market": null
+    },
+    "numbers_note": "In February 2026 management cited about ₹20–25 crore of warehouse capex. No cost is stated for the new hub.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This supports store growth rather than adding a new revenue stream, so it cannot be sized as a share of sales.",
+    "earnings_effect": "Management expects lower logistics cost and faster restocking. In Assam, store delivery time fell from about 10 days to 5–6 days.",
+    "evidence": [
+     {
+      "doc": "F113",
+      "quote": "Proposed Warehouse of ~5 Lakh Sq. Ft. to Support Long-Term Retail Expansion"
+     },
+     {
+      "doc": "T1",
+      "quote": "the Assam delivery time which used to take around 10 days to reach store has come down to around five to six days."
+     }
+    ],
+    "watch": "Only in-principle land approval exists so far, and inventory days rose to 143 at September 2026."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-01-21",
+    "kind": "partnership",
+    "with": "Cupid Limited",
+    "what": "Strategic investment through up to 1.01 crore warrants at ₹328.25 each, plus an operating tie-up to place Cupid's personal care products in Baazar Style stores. The arrangement is not exclusive.",
+    "opens": "A personal care and wellness category in stores, and money to cut debt and open stores faster",
+    "value_cr": 331.53,
+    "doc": "T1",
+    "quote": "We have secured a strategic investment of INR331.53 crores from Cupid Limited through a preferential issue of up to 1.01 crores equity warrants at an issue price of INR328.25 per warrant, convertible into equity shares within 18 months."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Shoppers in Tier 2 and Tier 3 towns are moving from unorganised shops to organised retail as incomes rise.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We are seeing strong traction in Tier 2 and Tier 3 markets driven by rising disposable incomes and a shift from unorganized to organized retail."
+   },
+   {
+    "condition": "Competition is rising as other value retailers expand, including in the company's home markets.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "I think competition intensity is growing and I think it's good for the market only."
+   },
+   {
+    "condition": "Festival timing shifts (Durga Puja moved from Q2 into Q3 FY27) and weather or unrest move sales between quarters.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "P1",
+    "quote": "However, the shift in the festive calendar from Q2 to Q3 FY27 impacted our quarterly performance."
+   },
+   {
+    "condition": "Heavy rain in Bengal and unrest in Assam and Tripura hurt same-store sales during FY26 festivals.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Heavy rainfall in Bengal and unrest in parts of Assam and Tripura during peak festivals impacted SSG in 9-month FY ’26."
+   },
+   {
+    "condition": "GST on garments priced ₹1,000–2,500 was cut from 12% to 5%; the company passed the benefit to customers.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T2",
+    "quote": "So, the GST rate reduced from 12% to 5% for this range, INR 1,000 to INR 2,500."
+   }
+  ],
+  "summary": "Little here is new to the company; most growth comes from doing more of the same value-fashion retail in more places. The one genuinely new category is personal care and wellness through Cupid Limited, which invested ₹331.53 crore, but no sales from it are reported. Management keeps general merchandise at about 13% of sales, and personal care's 25–28% gross margin is below the existing general merchandise margin of 32–33%. The bigger shifts are existing businesses now at scale: private labels are 61% of H1 FY27 sales (Square Up alone ₹406 crore in FY26), and focus states are 21% of sales, growing 38%. A planned ~5 lakh sq ft warehouse and regional collection centres support this growth rather than add revenue. Outlook has weakened since the February 2026 call: that call guided 30% annual growth, 60–80 stores a year and 500 stores by FY29, while November 2026 guidance is 25% growth for FY27, alongside a separate target of ₹5,600 crore turnover and 600 stores by FY29. Meanwhile Q2 FY27 revenue fell 10%, H1 FY27 showed a loss and same-store sales fell 11.5%. The promised margin gains from private-label price increases and lower interest cost are still unproven.",
+  "nothing_new_because": null
+ }
+}

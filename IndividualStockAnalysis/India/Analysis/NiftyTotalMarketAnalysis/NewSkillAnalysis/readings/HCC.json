@@ -1,0 +1,589 @@
+{
+ "symbol": "HCC",
+ "stamp": "04688fb414d9168a072d726f43d374fb",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:00:08",
+ "usage": {
+  "input": 26608,
+  "output": 9600,
+  "seconds": 75
+ },
+ "cost_usd": 0.298432,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3807.0,
+   "sales_prev_ttm_cr": 4433.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 897.0,
+   "sales_growth_latest_quarter": -0.06659729448491158,
+   "opm_pct": 11.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 791
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850775",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106734696",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106627492",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106538219",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106435407",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847981",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-06",
+    "title": "Investor presentation",
+    "doc_id": "106728882",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-11",
+    "title": "Press Release — a press release dated December 11, 2025, titled \"HCC executes Rs. 3.364 crore reduction in Corporate Guarantee to Prolific Resolution Private Limited (PRPL)\".",
+    "doc_id": "106465831",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Press Release — a press release dated December 19, 2025, titled \"HCC Wins &#8377; 901 Crore Contract in JV \".",
+    "doc_id": "106472197",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Updates — 'Intimation on closure of the issue period of the Rights Issue of HindustanConstruction Company Limited '.",
+    "doc_id": "106474069",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \"HCC &#8377;1 000 crore Rights Issue subscribed 200%\".",
+    "doc_id": "106474927",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106475620",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"HCC secures &#8377;577 Cr Railway Contract in JV\".",
+    "doc_id": "106532123",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Outcome of Board Meeting — Hindustan Construction Company Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106532163",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"HCC wins Rs. 1 ,662 Cr GMLR Phase IV Contract in JV\".",
+    "doc_id": "106561177",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106577634",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-04-24",
+    "title": "Press Release — a press release dated April 24, 2026, titled \"HCC wins Rs.2,917 Cr CIDCO Water Infrastructure Contract in JV\".",
+    "doc_id": "106598920",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Hindustan Construction Company Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106622812",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 14, 2026 for fund raising and increase in authorized share capital.",
+    "doc_id": "106623071",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-05",
+    "title": "Press Release — a press release dated Jun 05, 2026, titled \"HCC wins Rs.127 crore Bhutan hydro project contract\".",
+    "doc_id": "106655582",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Appointment — Appointment of Mr. Nakul Pasricha as Non- Executive Independent Director of the company w.e.f. July 10, 2026.",
+    "doc_id": "106694375",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-07-17",
+    "title": "Updates — Hindustan Construction Company Limited has informed the Exchange that the '1 00th Annual General Meeting of the Members of the Company will be held on Tuesday, August 18, 2026 at 11:00 a.m.'.",
+    "doc_id": "106701920",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for the Financial Year 2025-26'.",
+    "doc_id": "106709979",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106710046",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "Outcome of Board Meeting — Hindustan Construction Company Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106728784",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Press Release — a press release dated August 11, 2026, titled \"HCC secures Rs. 524 crore NHPC contract in J&K\".",
+    "doc_id": "106736558",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Appointment — Appointment of Mr Nakul Pasricha as Independent Director of the company w.e.f. July 10, 2026.",
+    "doc_id": "106748410",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Issue of Securities — issue of Securities",
+    "doc_id": "106748431",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106783234",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"HCC appoints Vivek Singhal as Chief Executive Officer\".",
+    "doc_id": "106847439",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Hindustan Construction Company Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106847632",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr Vivek Singhal as Chief Executive Officer of the company w.e.f. November 05, 2026.",
+    "doc_id": "106847785",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Resignation — Resignation of Mr Nitesh Kumar Jha as Company Secretary & Compliance Officer of the company w.e.f. November 05, 2026.",
+    "doc_id": "106847874",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr Debashis Dey as Company Secretary & Compliance Officer of the company w.e.f. November 20, 2026.",
+    "doc_id": "106847875",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "General Updates — General Updates on disclosure under Regulation 30(5) of SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106847931",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Change in Management — change in Management Change in Senior Management Personnel ( SMP )",
+    "doc_id": "106863676",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106863682",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "Press Release — a press release dated December 04, 2026, titled \"HCC wins &#8377;204 crore repeat order from Hindalco\".",
+    "doc_id": "106878823",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Hindustan Construction Co. (HCC) is an engineering and construction contractor. It builds infrastructure for government and public-sector clients such as railways, municipal bodies, NHPC and CIDCO, and also for private clients such as Hindalco. Its presentations show four business lines: Transport, Hydro, Water, and Nuclear & Buildings. The order book is spread across Indian states and Bhutan, but the per-segment percentage charts cannot be reliably read from the extracted text, so no segment shares are given. Consolidated revenue was ₹896.8 crore in Q2 FY27, down 6.7% year on year, and the order backlog was ₹12,901 crore.",
+  "new": [
+   {
+    "name": "Industrial fabrication for Hindalco's aluminium smelter expansion",
+    "kind": "customer_class",
+    "what": "HCC fabricates, supplies and erects pot shells and pot superstructures for Phase II of Hindalco's Aditya Aluminium smelter expansion at Lapanga, Odisha. This is specialised industrial fabrication work for a private metals customer, outside HCC's core transport, hydro, water and nuclear civil work. A first order of about ₹204 crore was announced in October 2025, and a repeat order of ₹204.50 crore followed in December 2026. Together they cover 360 pot shells and 360 superstructures. The prototypes have been approved and bulk fabrication is under way.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "First order announced October 2025; repeat order on 4 December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 408.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹408.5 crore is the sum of the stated ~₹204 crore first order and the ₹204.50 crore repeat order. Revenue booked so far is not stated.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "The two orders total about ₹408.5 crore against trailing four-quarter sales of ₹3,807 crore, which is about 10.7% of one year's sales. If this is executed over two to three years, it would be roughly 3.5–5.5% of annual sales. The execution period is not stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F031",
+      "quote": "The award follows the ~204 crore contract announced in October 2025 and brings HCC's cumulative scope across the two orders to 360 pot shells and 360 pot superstructures."
+     },
+     {
+      "doc": "P1",
+      "quote": "Pot Superstructure prototype approved; fabrication of 23 out of 181 pot shells completed."
+     },
+     {
+      "doc": "F031",
+      "quote": "HCC brings extensive experience in delivering process plants, factories, workshops and associated industrial infrastructure."
+     }
+    ],
+    "watch": "Only one customer is named so far, execution is at an early stage (23 of 181 pot shells done), and the documents give no margin for this work."
+   },
+   {
+    "name": "Design-Build-Operate water treatment plant with 15-year O&M (CIDCO)",
+    "kind": "order",
+    "what": "A joint venture between LCESPL and HCC won a ₹2,917.6 crore CIDCO contract. It covers a 22.21 km TBM-bored raw water tunnel and a 250 MLD water treatment plant in Raigad, with 15 years of operation and maintenance under a Design, Build and Operate model. HCC's own share is about ₹1,100 crore. Tunnelling is familiar work for HCC, but a long-term O&M stream from a treatment plant is a step beyond pure construction.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Awarded 24 April 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": 1100,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹1,100 crore is HCC's stated share of the ₹2,917.6 crore JV contract. The documents do not say how this splits between construction and the O&M phase, or who in the JV performs the O&M.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "HCC's ₹1,100 crore share equals about 29% of trailing sales of ₹3,807 crore. However, the construction period and the size of the 15-year O&M component are not stated, so the new O&M element cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F010",
+      "quote": "The scope of work also includes the design, build, supply, erection, testing and commissioning of the water treatment plant, along with 15 years of comprehensive operation and maintenance under a Design, Build and Operate (DBO) contract model."
+     },
+     {
+      "doc": "F010",
+      "quote": "has been awarded to the LCESPL-HCC Joint Venture, in which HCC is responsible for executing works worth approximately ~1 . 1 00 crore."
+     }
+    ],
+    "watch": "No progress update on this project appears in the latest presentation, and HCC's role in the O&M phase is not specified."
+   },
+   {
+    "name": "HC Concessions Limited — concessions joint venture with Ceigall India",
+    "kind": "partnership",
+    "what": "HCC Infrastructure Company, a wholly owned subsidiary of HCC, approved incorporating a company jointly with Ceigall India Limited. It will hold 51% of this company. The name suggests a concessions vehicle, but the documents do not describe its business, projects or planned investment. The only stated outlay is a token ₹51,000 subscription.",
+    "newness": "adjacent",
+    "stage": "announced",
+    "since": "Board approval on 17 September 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 0.0051,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The capital contribution is ₹51,000, which is ₹0.0051 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no projects, revenue, investment or targets for the vehicle.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F022",
+      "quote": "approved the proposal to incorporate a public limited company jointly with Ceigall India Limited, in the name and style of \"HC Concessions Limited\""
+     },
+     {
+      "doc": "F022",
+      "quote": "Further, HICL will subscribe 51 % of the paid-up Equity Share Capital and make a capital contribution of ~51 , 000/- (Rupees Fifty-One Thousand Only) towards its subscription."
+     }
+    ],
+    "watch": "Nothing beyond incorporation has been disclosed, so it is unknown what the venture will bid for, how much capital it will need, or whether it will win anything."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-04-24",
+    "what": "22.21 km raw water tunnel and 250 MLD water treatment plant in Raigad under a DBO model with 15 years O&M. Total ₹2,917.6 crore; HCC's share about ₹1,100 crore.",
+    "customer": "City and Industrial Development Corporation of Maharashtra Limited (CIDCO)",
+    "value_cr": 2917.6,
+    "new_segment": false,
+    "doc": "F010",
+    "quote": "has been awarded to the LCESPL-HCC Joint Venture, in which HCC is responsible for executing works worth approximately ~1 . 1 00 crore."
+   },
+   {
+    "date": "2026-03-19",
+    "what": "Goregaon-Mulund Link Road Phase IV flyover, interchange and cable-stayed span in Mumbai, won in a JV where HCC holds 49%.",
+    "customer": "Brihanmumbai Municipal Corporation (BMC)",
+    "value_cr": 1662.27,
+    "new_segment": false,
+    "doc": "F008",
+    "quote": "The project has been awarded to the Aakshya-HCC Joint Venture, in which HCC holds a 49% stake."
+   },
+   {
+    "date": "2025-12-19",
+    "what": "New Tunnel-28 (3.5 km) on the Tupul-Imphal broad-gauge railway line, won in a JV where HCC holds 65%.",
+    "customer": "Northeast Frontier Railway",
+    "value_cr": 901,
+    "new_segment": false,
+    "doc": "F002",
+    "quote": "to the HCC-VCCL Joint Venture (HCC-VCCL JV), in which HCC holds a 65% stake."
+   },
+   {
+    "date": "2026-02-12",
+    "what": "Four tunnels plus cut-and-cover and earthworks on the Dimapur-Kohima new BG line, won in a JV where HCC holds 65%.",
+    "customer": "Northeast Frontier Railway",
+    "value_cr": 577.89,
+    "new_segment": false,
+    "doc": "F006",
+    "quote": "significant railway contract valued at ~577 . 89 crore from the Northeast Frontier Railway."
+   },
+   {
+    "date": "2026-08-11",
+    "what": "Civil and hydro-mechanical rehabilitation of the undersluices at Salal Power Station, J&K, over 27 months.",
+    "customer": "NHPC Limited",
+    "value_cr": 524.17,
+    "new_segment": false,
+    "doc": "F019",
+    "quote": "Hindustan Construction Company Limited (HCC) has secured a ~524.17 crore contract from NHPC Limited at the Salal Power Station in Jammu & Kashmir."
+   },
+   {
+    "date": "2026-12-04",
+    "what": "Repeat order for fabrication, supply and erection of 181 pot shells and 181 pot superstructures for Hindalco's Aditya smelter Phase II.",
+    "customer": "Hindalco Industries Limited",
+    "value_cr": 204.5,
+    "new_segment": true,
+    "doc": "F031",
+    "quote": "~204 . 50 crore contract from Hindalco Industries Limited for specialised fabrication, supply and erection works for Phase II of the Aditya Aluminium"
+   },
+   {
+    "date": "2026-06-05",
+    "what": "Diversion tunnels, hydromechanical gates and cofferdams for the Wangchhu Hydroelectric Project, Bhutan, over nine months.",
+    "customer": "Wangchhu Hydroelectric Power Limited (WHPL), Bhutan",
+    "value_cr": 127,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "HCC wins ~127 crore Bhutan hydro project contract"
+   }
+  ],
+  "order_book": {
+   "value_cr": 12901,
+   "as_of": "2026-09-30 (Q2 FY27 presentation dated 2026-11-05)",
+   "doc": "P1",
+   "quote": "Order Backlog: ₹12,901 Cr"
+  },
+  "partnerships": [
+   {
+    "date": "2026-09-17",
+    "kind": "joint_venture",
+    "with": "Ceigall India Limited",
+    "what": "A new company, HC Concessions Limited, in which HCC's subsidiary HICL will hold 51%.",
+    "opens": "A possible concessions vehicle. Its business is not described in the documents.",
+    "value_cr": 0.0051,
+    "doc": "F022",
+    "quote": "approved the proposal to incorporate a public limited company jointly with Ceigall India Limited, in the name and style of \"HC Concessions Limited\""
+   },
+   {
+    "date": "2026-04-24",
+    "kind": "joint_venture",
+    "with": "LCESPL",
+    "what": "The LCESPL-HCC JV for CIDCO's raw water tunnel and water treatment plant under a DBO contract.",
+    "opens": "A water treatment plant with 15 years of operation and maintenance.",
+    "value_cr": 1100,
+    "doc": "F010",
+    "quote": "has been awarded to the LCESPL-HCC Joint Venture, in which HCC is responsible for executing works worth approximately ~1 . 1 00 crore."
+   },
+   {
+    "date": "2026-03-19",
+    "kind": "joint_venture",
+    "with": "Aakshya",
+    "what": "The Aakshya-HCC JV (HCC 49%) for GMLR Phase IV in Mumbai.",
+    "opens": "Urban road and flyover work for BMC.",
+    "value_cr": 1662.27,
+    "doc": "F008",
+    "quote": "The project has been awarded to the Aakshya-HCC Joint Venture, in which HCC holds a 49% stake."
+   },
+   {
+    "date": "2026-02-12",
+    "kind": "joint_venture",
+    "with": "VCCL",
+    "what": "The HCC-VCCL JV (HCC 65%), which won two Northeast Frontier Railway tunnel contracts.",
+    "opens": "Railway tunnelling in the Northeast (Manipur and Nagaland).",
+    "value_cr": 577.89,
+    "doc": "F006",
+    "quote": "The project has been awarded to the HCC-VCC L Joint Venture in which HCC holds a 65% stake."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Bhutan plans a large expansion of hydropower capacity, which supports demand for HCC's hydro work there.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F013",
+    "quote": "Bhutan's hydropower sector is poised for significant expansion under the country's 13th Five-Year Plan (2024-29), with the government targeting 6,000 MW of installed capacity and continued investments in large hydroelectric projects."
+   },
+   {
+    "condition": "Indian Railways is pushing rail connectivity in the Northeast, which is generating tunnel contracts for HCC.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "F006",
+    "quote": "This strategically significant project is a part of Indian Railways' efforts to enhance rail connectivity in the Northeast, improving access to remote and hilly regions and supporting socio-economic development in Nagaland and neighbouring states."
+   },
+   {
+    "condition": "Pending land handovers and statutory or forest clearances are holding back parts of some projects.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "P2",
+    "quote": "Earthworks and steel liner fabrication progressed across key project components, with forest and road clearances pending for road works."
+   }
+  ],
+  "summary": "HCC remains a large civil EPC contractor in transport, hydro, water and nuclear work, and most of the year's activity is ordinary order wins in those areas. These include about ₹1,662 crore for GMLR, ₹901 crore and ₹578 crore for Northeast rail tunnels, ₹524 crore from NHPC, and HCC's ~₹1,100 crore share of a CIDCO water project. The clearest new thread is industrial fabrication for Hindalco's aluminium smelter: two orders totalling about ₹408 crore, roughly 11% of trailing sales of ₹3,807 crore. Spread over a few years, that is likely 2–5% of annual sales, and execution is early (23 of 181 pot shells fabricated). The CIDCO contract adds a design-build-operate water treatment plant with 15 years of O&M, but the O&M portion is not sized. A concessions joint venture with Ceigall India has only been incorporated, with a ₹51,000 subscription. None of these new items comes with a stated margin. The existing business is under pressure: consolidated revenue fell 6.7% in Q2 FY27 and standalone EBITDA margin dropped to 12.2% from 16.1%. Profit support is coming mainly from lower finance costs after deleveraging (a rights issue, debt prepayment, and a smaller guarantee to PRPL) and from award recoveries. The earnings call transcripts filed contain only the cover letters, so there is no management commentary on any of these items.",
+  "nothing_new_because": null
+ }
+}

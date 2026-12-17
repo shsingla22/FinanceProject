@@ -125,9 +125,11 @@ From the documents:
 - *presentation of 29 Oct 2026* — “Given the size and attractiveness of the fashion/ lifestyle market in India, the competitive intensity has been high over the past few years, with no material recent shift.”
 - *presentation of 6 Aug 2026* — “However, the duration and intensity of disruptions in the Middle East along with its second order effect on supply chain, commodity prices and inflation in general has potential near term implications.”
 
+**Across the industry** (Speciality Retail): of the 12 other companies read, 92% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 No change of owner, chief executive or chief financial officer in that window.
 
@@ -153,11 +155,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 81 | 1 × 72 + 0.3 × 19 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 0 | none found |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **57** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **64** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **20** | 30% of the rating |
-| **Rating** | **38 — D** |  |
+| **Rating** | **41 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

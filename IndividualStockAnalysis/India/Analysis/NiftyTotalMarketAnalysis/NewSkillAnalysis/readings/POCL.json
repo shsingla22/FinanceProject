@@ -1,0 +1,481 @@
+{
+ "symbol": "POCL",
+ "stamp": "32891df78543adc37facfb8a45627086",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:15:55",
+ "usage": {
+  "input": 145871,
+  "output": 8918,
+  "seconds": 72
+ },
+ "cost_usd": 0.761844,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3358.0,
+   "sales_prev_ttm_cr": 2276.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 708.0,
+   "sales_growth_latest_quarter": 0.10624999999999996,
+   "opm_pct": 4.5,
+   "industry": "Diversified Metals",
+   "broad_industry": "Diversified Metals",
+   "market_value_rank": 956
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106864907",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106736305",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652695",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-06-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106652666",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-01-31",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106514635",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-12",
+    "title": "Investor presentation",
+    "doc_id": "106857541",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725229",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Outcome of Board Meeting — Pondy Oxides & Chemicals Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106509789",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106509803",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "Press Release — a press release dated January 28, 2026, titled \"Press release on Financial and Operational performance of the Company for the Quarter and nine months ended 31st December 2025\".",
+    "doc_id": "106510275",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Updates — 'Special Window for Transfer and Dematerialisation of Physical Securities '.",
+    "doc_id": "106523211",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-06",
+    "title": "Updates — 'Disclosure under Regulation 7(2) of SEBI (Prohibition of Insider Trading) Regulations, 2015 '.",
+    "doc_id": "106580508",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Pondy Oxides & Chemicals Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106641664",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — Setting Up New Copper Recycling Plant at Thervoykandigai, Tamil Nadu, as part of the Company''s strategic endeavour to expand its value added recycling capacities and strengthen its commitment to circular economy principles.",
+    "doc_id": "106641921",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 26, 2026 where Board of Directors have inter-alia approved the following:- 1) Alteration of Capital of the Company by way of Sub-division/ Split of its existing equity share having face value of Rs. 5 each into equity share having face value Rs. 2 each; 2) Alteration in Capital Clause in Memorandum of Association (MoA) on account of Sub-division/ Split; 3) Appo",
+    "doc_id": "106642017",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Appointment — Appointment of Mr Hemant Jawahar Lal as Non- Executive Independent Director of the company w.e.f. May 26, 2026.",
+    "doc_id": "106642160",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Stock split — Pondy Oxides & Chemicals Limited has informed the Exchange that the Board of Directors at its meeting held on May 26, 2026, has considered and approved Sub-Division/ Split of existing equity shares of the company from 2 equity share having face value of Rs. 5/- each fully paid up into 5 equity share having face value of Rs. 2/- each fully paid up, subject to approval of the shareholders through Po",
+    "doc_id": "106642180",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Press Release — a press release dated May 26, 2026, titled \"Press Release Q4 & FY26 Financial and Operational Performance\".",
+    "doc_id": "106642248",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "General Updates — change in designation of Mr. Ashish Bansal, Managing Director (DIN: 01543967) as the Chairman and Managing Director of the company.",
+    "doc_id": "106642356",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "General Updates — the Weblink of the Postal Ballot Notice and remote e-voting sent to the shareholders.",
+    "doc_id": "106651397",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Updates — '''Disclosure under Regulation 7(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015\"'.",
+    "doc_id": "106681634",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Pondy Oxides & Chemicals Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724769",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106724860",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 04, 2026 - Reconstitution of Audit Committee of Board of Directors.",
+    "doc_id": "106724969",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — 31st Annual General Meeting (AGM) of the Company, scheduled to be convened on Tuesday, 22nd September 2026",
+    "doc_id": "106725033",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Record Date and Closure of Register of Members and Share Transfer Books",
+    "doc_id": "106725096",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "General Updates — Dispatch of letters to shareholders under Regulation 36 (1)(b) of SEBI (LODR) Regulations, 2015",
+    "doc_id": "106756178",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-08-28",
+    "title": "Updates — 'Clarification on recommendation of Final Dividend'.",
+    "doc_id": "106760481",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "Outcome of Board Meeting — Pondy Oxides & Chemicals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106856884",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Amalgamation/Merger — receipt of First Motion order from Hon'ble NCLT, Chennai Division Bench",
+    "doc_id": "106863613",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Pondy Oxides and Chemicals recycles scrap, mainly lead-acid battery scrap and copper scrap, into metal. It sells pure lead and more than 100 lead alloys to lead-acid battery makers in India and abroad, and recycled copper to wire-rod, household-wire and busbar makers. It also has small plastics and aluminium recycling units. In H1 FY27 standalone revenue was ₹1,639 crore: copper contributed about 47% of the top line and lead most of the rest, with value-added alloys at 65% of lead revenue. In FY26 the split was 77% lead and 23% copper, and exports were 66% of revenue.",
+  "new": [
+   {
+    "name": "Copper cathode plant (36,000 MTPA, LME Grade A)",
+    "kind": "capacity",
+    "what": "The company is building a 36,000 tonne-a-year plant at Thervoy Kandigai, Tamil Nadu, that will refine copper scrap into LME Grade A cathodes through pyro-refining and electro-refining. Today it only does basic scrap processing and some remelting. About ₹60 crore of the ₹200 crore cost had been spent by November 2026. Phase I (18,000 MTPA) is due for commissioning by December 2026 with trial runs in Q4 FY27, and Phase II by Q3 FY28. It moves the company up the copper value chain at a much higher profit per tonne than its current recycling.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval on 26 May 2026; Phase I commissioning targeted by December 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "FY28: approximately 16,000-17,000 tons of cathode and in excess of 20,000 tons of copper in total; EBITDA about INR65,000 per ton on cathode",
+     "market": "a significant demand-supply gap within India for copper, with demand in excess of supply (T1); T3 cited Indian copper consumption rising from about 1.2 million tons to 3-3.5 million tons in 3-4 years"
+    },
+    "numbers_note": "Guidance has been cut. In August 2026 (T2) management expected 80-90% use of 36,000 tonnes in FY28. In May 2026 (T3) it guided 24,000-28,000 tonnes of copper in FY28 at a blended ₹60,000 per tonne. The latest call (T1) guides more than 20,000 tonnes in total, of which 16,000-17,000 tonnes is cathode, and moves Phase II to Q3 FY28.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "H1 FY27 copper revenue was about 47% of ₹1,639 crore, or roughly ₹770 crore, on 6,040 tonnes sold, which implies about ₹12.7 lakh per tonne. At that price, 16,000-17,000 tonnes of cathode would be roughly ₹2,000-2,200 crore, against trailing sales of ₹3,358 crore.",
+    "earnings_effect": "Profit per tonne is higher: about ₹65,000 per tonne guided for cathode, against ₹35,000-40,000 for recycling. On 16,500 tonnes that implies roughly ₹107 crore of EBITDA, against FY26 standalone EBITDA of ₹218 crore. Management warns that the percentage margin will be lower than in lead, while the absolute profit will be higher.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are establishing a 36,000 tons per annum copper cathode facility at our Thervoy Kandigai plant in Tamil Nadu, with a total investment of approximately INR200 crores, fully funded through internal accruals."
+     },
+     {
+      "doc": "T1",
+      "quote": "Yes, we are looking at approximately 16,000-17,000 tons for the value-add product by itself. And in a total, somewhere around in excess of 20,000 tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are not guiding on percentage. We are guiding in terms of absolute numbers, which is about INR65,000 per ton on cathode and INR35,000-INR40,000 on the copper recycling part."
+     }
+    ],
+    "watch": "The plant is not yet commissioned, about 80% of its scrap feed must be imported, and FY28 volume guidance has already been cut once."
+   },
+   {
+    "name": "Scale-up of copper recycling",
+    "kind": "business_line",
+    "what": "Copper recycling began in 2021 and was very small until recently. Capacity doubled to 12,000 MTPA in Q4 FY26. Copper revenue grew about 4.5 times in H1 FY27 and is now about 47% of the top line. Once the cathode plant runs, 60-70% of the recycled copper is to be fed into it.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Copper recycling commenced in 2021; capacity doubled to 12,000 MTPA in Q4 FY26",
+    "numbers": {
+     "revenue_cr": 673,
+     "revenue_period": "FY26",
+     "share_of_sales_pct": 47,
+     "growth_pct": 350,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Copper expected to account approximately 45% of overall revenue in FY27; recycling EBITDA guided at 35,000-40,000 per ton",
+     "market": null
+    },
+    "numbers_note": "The 47% share is for H1 FY27. Growth of 350% corresponds to the stated 'about 4.5x' revenue growth in H1 FY27. Sales volume in H1 FY27 was 6,040 tonnes.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Copper as a whole is already about 47% of sales. Copper sold directly from recycling falls to roughly 3,000-4,000 tonnes in FY28 (T1), since most output goes into cathode. At about ₹12.7 lakh per tonne that is roughly ₹380-510 crore, or 11-15% of trailing sales.",
+    "earnings_effect": "Copper recycling earns ₹35,000-40,000 per tonne against about ₹18,000 for lead, but its percentage margin is only about 3.5-4%, so it dilutes the company's percentage margin. H1 FY27 copper EBITDA was ₹44,536 per tonne; it was helped by a one-off market squeeze and has since normalised.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "This was driven mainly by scale-up of our copper business, where revenue grew about 4.5x and contributed about 47% of our top line."
+     },
+     {
+      "doc": "T3",
+      "quote": "Copper sales witnessed a significant increase in FY '26, growing by nearly 11x to INR 673 crores."
+     }
+    ],
+    "watch": "Copper EBITDA per tonne fell to about ₹37,000 in Q2 from ₹48,488 in Q1, and quarterly volumes have been uneven."
+   },
+   {
+    "name": "Expanded lead capacity at TKD (72,000 MTPA)",
+    "kind": "capacity",
+    "what": "Lead capacity rose from 132,000 to 204,000 MTPA in FY26 with the new TKD plant, which mainly makes pure lead. Scrap shortages caused by West Asia shipping disruptions left that plant at only 40% utilisation in H1 FY27. The FY27 guidance of 125,000-130,000 tonnes has been withdrawn, and management now targets at least 25,000 tonnes a quarter in FY28.",
+    "newness": "more_of_the_same",
+    "stage": "launched",
+    "since": "Phase II commissioned December 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a minimum of 25,000 metric tons per quarter in the next financial year",
+     "market": null
+    },
+    "numbers_note": "Lead sales volume was 31,083 tonnes in H1 FY27, against 50,475 tonnes in H1 FY26.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Lead is already about half of sales (100% less the 47% from copper). The FY28 target of more than 100,000 tonnes a year compares with 100,727 tonnes sold in FY26, so this is mainly a recovery of existing volume.",
+    "earnings_effect": "Lead EBITDA was ₹18,617 per tonne in H1 FY27 and about ₹16,000 in Q2, against a guided ₹18,000-20,000. Low utilisation and higher fuel, flux and logistics costs squeezed profit.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Meanwhile, the expanded 72,000 metric ton per annum lead capacity at our Thervoy Kandigai operated at 40% utilization during H1 FY27, with utilization expected to ramp up to 70% in the coming quarters."
+     },
+     {
+      "doc": "T1",
+      "quote": "Definitely, that guidance does not hold intact for this financial year."
+     }
+    ],
+    "watch": "Recovery depends on scrap supply returning and on customers accepting cost pass-through from January 2027 contracts."
+   },
+   {
+    "name": "Niche copper products for battery energy storage (BESS)",
+    "kind": "product",
+    "what": "Management says it is working on a couple of higher-margin niche copper products for the BESS and energy supply chain, to follow the cathode plant. No product, customer or investment has been disclosed.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Mentioned on the Q2 FY27 call (November 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume, revenue or capex figure is given.",
+    "earnings_effect": "Management expects a conversion spread at much higher levels than plain cathode.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are working on a couple of products."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, that will definitely give a conversion spread at much higher levels."
+     }
+    ],
+    "watch": "This is only an intention; no product has been named, so it may never materialise."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed overseas scrap yards",
+    "what": "Exclusive collection tie-ups with scrap yards for copper scrap, instead of the company setting up its own yards abroad",
+    "opens": "Secured scrap feed for the cathode plant; management says raw material is tied up well in excess of requirement",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "Also, on copper, we have tied up exclusively with certain yards."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "West Asia conflict disrupting shipping routes and scrap availability",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "During the first half of the year, geopolitical developments in West Asia led to considerable disruptions in global supply chains, particularly affecting the shipping routes and timely movement of raw materials across the industry."
+   },
+   {
+    "condition": "Higher fuel, flux, logistics and input costs",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Margins for the period were impacted by lower lead volume due to supply disruption along with elevated logistics and input costs."
+   },
+   {
+    "condition": "Contracts being renegotiated on variable terms so that costs pass through to buyers",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Now, every contract that is being renegotiated is being renegotiated variable, flexible terms, and that is being taken care of."
+   },
+   {
+    "condition": "Indian copper demand well in excess of domestic supply",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Basically, the reason why we are increasing our capacity on copper because there is a significant demand-supply gap within India for copper, and already it is at a very, very high level in terms of the demand being in excess of the supply."
+   },
+   {
+    "condition": "Stricter BWMR and EPR enforcement improving domestic scrap collection",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T5",
+    "quote": "These measures have materially strengthened domestic scrap availability, enabling higher local sourcing."
+   }
+  ],
+  "summary": "The main new thing is the ₹200 crore, 36,000 MTPA copper cathode plant. Phase I (18,000 MTPA) is due for commissioning in December 2026 and Phase II by Q3 FY28; about ₹60 crore had been spent by November. Management guides 16,000-17,000 tonnes of cathode in FY28 at about ₹65,000 EBITDA per tonne. At the copper price implied by H1 FY27 sales, that could be over ₹2,000 crore of revenue, against ₹3,358 crore of trailing sales, and roughly ₹100 crore of EBITDA, against FY26 standalone EBITDA of ₹218 crore. The copper recycling business is the base for this and is already about 47% of revenue after growing about 4.5 times in H1 FY27, though at thin percentage margins. Meanwhile the core lead business is under strain: West Asia shipping disruption left the new 72,000 MTPA lead plant at 40% utilisation, H1 FY27 EBITDA fell 10% and Q2 EBITDA fell 40%, and the FY27 lead volume guidance was withdrawn. Still unproven are the cathode plant's commissioning and ramp-up, the guided cathode margins (FY28 copper volume guidance has already been cut from 24,000-28,000 tonnes to more than 20,000), and whether lead volumes recover to 25,000 tonnes a quarter as management expects.",
+  "nothing_new_because": null
+ }
+}

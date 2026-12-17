@@ -205,15 +205,15 @@ From the documents:
 - *call of 2 Dec 2026* — “And of course, as OEMs are putting more capacity, this gap will be closing. But, demand is also growing on the other side of the equation.”
 - *call of 2 Dec 2026* — “the global scenario remains super volatile and unpredictable”
 
-**Across the industry** (Heavy Electrical Equipment): of the 9 other companies read, 100% have a condition working for them that is at least moderate.
+**Across the industry** (Heavy Electrical Equipment): of the 29 other companies read, 100% have a condition working for them that is at least moderate.
 
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
-| 22 Dec 2025 | ownership: stake change no control change | Siemens AG and its vehicle Siemens Metals Technologies moved 8.98% of the capital to Siemens Energy Holdings B.V. by inter-se promoter transfers in December 2025 and June 2026. Total promoter holding stayed at 75.0% and the same promoters remain. | not counted |
+| 22 Dec 2025 | ownership: stake change no control change | Siemens AG and its vehicle Siemens Metals Technologies transferred blocks of about 5% and 3.98% to Siemens Energy Holdings B.V. by inter-se transfer between promoters. The promoter group's holding stayed at 75.0%, and the same Siemens groups remain the promoters. | not counted |
 
 ## A newer company
 

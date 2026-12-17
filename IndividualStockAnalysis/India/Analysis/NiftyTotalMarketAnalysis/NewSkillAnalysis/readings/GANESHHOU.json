@@ -1,0 +1,442 @@
+{
+ "symbol": "GANESHHOU",
+ "stamp": "e7e9f9b2c1281ee8fac96ea2c71771d7",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:08:06",
+ "usage": {
+  "input": 107502,
+  "output": 9735,
+  "seconds": 79
+ },
+ "cost_usd": 0.624708,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 587.0,
+   "sales_prev_ttm_cr": 833.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 121.0,
+   "sales_growth_latest_quarter": -0.3045977011494253,
+   "opm_pct": 81.0,
+   "industry": "Residential, Commercial Projects",
+   "broad_industry": "Realty",
+   "market_value_rank": 758
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106845039",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106715836",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106653770",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106531629",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441909",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106837376",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-24",
+    "title": "Investor presentation",
+    "doc_id": "106709786",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Scheme of Arrangement — Intimation regarding Approval of Scheme of Arrangement under Regulation 30 of the SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015",
+    "doc_id": "106461814",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Outcome of Board Meeting — Intimation regarding Approval of Scheme of Arrangement under Regulation 30 of SEBI (Listing Obligations and Disclosures Requirements) Regulations, 2015",
+    "doc_id": "106461836",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — GANESH HOUSING LIMITED has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106523272",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Outcome of Board Meeting — GANESH HOUSING LIMITED has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106646795",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of M/s J. B Mistri & Co, Cost Accountants as Cost Auditor for the financial year 2026-2027.",
+    "doc_id": "106646837",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-29",
+    "title": "Appointment — Appointment of M/s Purnesh R. Mehta & Co, Chartered Accountants as Internal Auditor for the financial year 2026-2027.",
+    "doc_id": "106646843",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106681416",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-07-06",
+    "title": "Scheme of Arrangement — Update on Scheme of Arrangement",
+    "doc_id": "106687872",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "Outcome of Board Meeting — GANESH HOUSING LIMITED has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106709739",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-11",
+    "title": "Updates — Business Responsibility & Sustainability Report for the financial year 2025-2026",
+    "doc_id": "106736920",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — Communication to Shareholders - Deduction of Tax at Source on Dividend",
+    "doc_id": "106739414",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Updates — Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Change in Name of Secretarial Auditor",
+    "doc_id": "106794518",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "Change in Management — Intimation regarding Resignation of Internal Auditor",
+    "doc_id": "106824782",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106836802",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — GANESH HOUSING LIMITED has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836856",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ganesh Housing is a real estate developer based only in Ahmedabad. It earns money in three ways: selling land from a fully paid land bank of about 513 acres (mainly about 405 acres at Godhavi), building and selling residential projects (currently Malabar Retreat), and, newly, leasing office space at its Million Minds IT SEZ campus. Land sales dominate today: Q2 FY27 revenue of ₹121 crore consisted entirely of land sales, and FY26 revenue was ₹539 crore. For FY27 management guides revenue of ₹1,000–1,200 crore and PAT of ₹300–325 crore. In July it put the mix at roughly ₹550–600 crore from land and about ₹470 crore from projects, with Malabar Retreat recognisable only on completion in Q4.",
+  "new": [
+   {
+    "name": "Million Minds Tower 1 – office leasing (annuity rental) business",
+    "kind": "business_line",
+    "what": "Phase 1 of the Million Minds IT SEZ is a roughly 1.4 msf Grade A office tower with 6.16 lakh sq ft of leasable carpet. The company is keeping it as a rental asset rather than selling it. As of November 2026, 68.4% (4.21 lakh sq ft) is let across 15 deals, with tenants including Airtel, Myntra, Conga Software, Flagler Health and iBase-t. Rentals are expected to begin in Q4 FY27. This is the company's first recurring rental income, which management calls the beginning of its commercial annuity business.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Building inaugurated in May 2026. Leases are being signed through FY26–FY27, and rentals are expected from Q4 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 55.7,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "a fully let Tower 1 would earn about INR84 crores a year; 90% of it could be let out by March '27",
+     "market": "One recent study sees room for about 40 to 50 new GCCs and 4 million to 6 million square feet of Grade A demand"
+    },
+    "numbers_note": "The ₹55.7 crore is the annual contracted rent roll of signed leases, not a backlog of revenue. The full-occupancy estimate has risen over the year: ₹70–72 crore earlier, ₹75–77 crore in June 2026, and ₹84 crore now. The rental start has slipped from 'Q1 FY27 latest' (Nov 2025) to Q3 FY27 (June 2026) to Q4 FY27 now. Leasing has also lagged guidance: management expected 100% LOIs by March 2026, but 68.4% is let today.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹84 crore a year at full occupancy equals about 14% of the last four quarters' sales of ₹587 crore. It equals about 7–8% of the FY27 revenue guidance of ₹1,000–1,200 crore. The signed rent roll alone (₹55.7 crore) is about 9.5% of ₹587 crore.",
+    "earnings_effect": "Management has not stated a margin. In Nov 2025 it said the yield at ₹72–80 crore of rent is 'in double digits'. The building was funded from internal accruals, plus a roughly ₹150 crore lease-rental-discounting loan taken in March 2026, so interest cost rises. Recurring rent should make earnings less lumpy than land sales.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Million Minds Tech City, which represents a transformational project for Ganesh Housing and the beginning of our commercial annuity business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Today, 68.4% of the leasable carpet area of Star 1 is let across 15 deals."
+     },
+     {
+      "doc": "T1",
+      "quote": "The signed book gives us a contracted rent roll of about INR55.7 crores already."
+     }
+    ],
+    "watch": "About 1.95 lakh sq ft on the upper floors is being held for one or two large tenants not yet signed, in a city where office supply is rising and rental growth is the weakest of eight markets. Leasing and rental-start targets have already slipped several times."
+   },
+   {
+    "name": "Million Minds Phase 2 (Tower 2) – second rental office tower",
+    "kind": "capacity",
+    "what": "Tower 2 is a second office tower on the same campus, with 6.6 lakh sq ft of leasable carpet on about 14.5 lakh sq ft of construction. The plans have been finalised and submitted for approval, and a groundbreaking was set for 24 November 2026. Management expects pre-leasing to open in late 2027 and the tower to be ready for fit-outs between May and November 2028. With Tower 1, it would roughly double the rental platform.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Plans submitted for approval in Q2 FY27; Bhumi Pujan scheduled for Q3 FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "INR94 crores of annual rent at full occupancy; together, the 2 towers would give us INR170 crores and above a year of rental income",
+     "market": null
+    },
+    "numbers_note": "No capex figure is given for Tower 2. Launch timing has moved from Q4 FY26 (Nov 2025) to Q2 FY27 (June 2026) to Q3 FY27 now. In June 2026 the company said it would take 3 years to build; it now says 18–24 months.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹94 crore a year at full occupancy is about 16% of trailing sales of ₹587 crore. Readiness is only in mid-to-late 2028, so little of this would show within three years. The two towers together (₹170 crore) equal about 29% of trailing sales.",
+    "earnings_effect": "Not stated. It is in its investment phase; management says it will fund the tower from land monetisation, residential cash flows and lease rental discounting loans.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our target rent is about INR118 per square feet, which would mean INR94 crores of annual rent at full occupancy."
+     },
+     {
+      "doc": "T1",
+      "quote": "We expect an 18- to 24-month build with a tower ready for fit-outs between May and November 2028 and pre-leasing opening from late 2027."
+     }
+    ],
+    "watch": "Construction approvals are still outstanding, and the company's launch dates have repeatedly moved."
+   },
+   {
+    "name": "Million Minds residential Phase 1",
+    "kind": "product",
+    "what": "This is the first residential tower phase on the Million Minds campus: about 9 lakh sq ft, roughly 334 units mostly 3 BHK, in 2 towers. Launch is expected in Q4 FY27 with a 2–2.5 year build. Management intends the residential phases to generate cash to fund the rental build-out. It is the company's existing residential business on its own land, so it is not a new line, but it is large against current sales.",
+    "newness": "more_of_the_same",
+    "stage": "announced",
+    "since": "Launch planned for Q4 FY27; earlier guided for Q3 FY27 (June 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are expecting a total GDV of INR500 crores from this project",
+     "market": null
+    },
+    "numbers_note": "Revenue is recognised only on completion under Ind AS 115, so the ₹500 crore would appear around FY30.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "GDV of ₹500 crore is about 85% of trailing sales of ₹587 crore. Because revenue is recognised only at completion, roughly 2–2.5 years after a Q4 FY27 launch, it may fall at or beyond the three-year horizon.",
+    "earnings_effect": "Not stated. In Feb 2026 management said development projects carry margins of about 37–40%, below land sales at about 80%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The residential project Phase 1 is on schedule and it's expected to be launched in Q4 of FY27, that is this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we are expecting a total GDV of INR500 crores from this project."
+     }
+    ],
+    "watch": "Residential demand has been slow: Malabar Retreat is only about 50% booked near completion. Rates are now rising."
+   },
+   {
+    "name": "Million Minds mall, hotel/convention centre and service apartments",
+    "kind": "business_line",
+    "what": "The campus master plan includes a commercial pocket. It would combine a mall of about 4.5 lakh sq ft and a hotel and convention centre of about 5 lakh sq ft with service apartments, to be held as rental assets. Management mentions a possible REIT. No construction, approval or timeline is stated.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Part of the campus master plan; no start date given.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, cost or timing for these assets.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The offices and the commercial pockets are being built to be held as rental assets as the campus stabilizes. They give us the option for a REIT also."
+     }
+    ],
+    "watch": "This is a plan with no step taken yet, and hospitality and retail are businesses the company has never run."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "Three new direct corporate lease deals at Million Minds Tower 1 totalling about 84,000 sq ft at an average ₹122.4 per sq ft of carpet a month, plus a new LOI with Airtel",
+    "customer": "Airtel, Conga Software, Flagler Health, iBase-t",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "P1",
+    "quote": "New LOIs executed with Airtel, Conga Software (US based), Flagler Health (Ai health tech), iBase-T (Aerospace & Defense software company)"
+   },
+   {
+    "date": "2026-07-27",
+    "what": "Sale of the One 91 Thaltej land (earlier planned as a ₹2,100 crore commercial development) to a listed buyer. It was booked in Q1 FY27 revenue of ₹280 crore; management loosely referred to it as 'Rs. 250 and odd' crore. The exact price is undisclosed.",
+    "customer": "Undisclosed listed entity",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "We got a compelling offer to sell this land rather than developing it and taking the risk of both construction and sale of this multistoried building over the next five years."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Tishman Speyer",
+    "what": "Global developer engaged to manage Million Minds Phase 1; whether it will be used for Phase 2 has not been decided",
+    "opens": "Institutional management and branding for the company's first Grade A office tower",
+    "value_cr": null,
+    "doc": "T3",
+    "quote": "That was completed for Phase 1. That was -- we had only taken them for Phase 1."
+   },
+   {
+    "date": "2025-12-05",
+    "kind": "acquisition",
+    "with": "Gatil Properties Private Limited (wholly owned subsidiary)",
+    "what": "Scheme of Arrangement merging the wholly owned subsidiary into the company; stock exchange observation letters received 6 July 2026",
+    "opens": "Nothing new; it simplifies the group structure, and management hopes it removes a holding-company discount",
+    "value_cr": null,
+    "doc": "F001",
+    "quote": "has approved the Scheme of Arrangement between Gatil Properties Private Limited"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "RBI raised the repo rate by 25 bp to 5.5% and moved to a tightening stance, which management says will weigh on stretched buyers",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "On the 7th October, RBI, as you know, raised the repo rates by 25 basis points to 5.5%."
+   },
+   {
+    "condition": "Ahmedabad office supply is rising while rental growth is the weakest of eight major markets",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But new completions also rose to about 3.4 million square feet and rental growth at 3% was the lowest of the 8 markets."
+   },
+   {
+    "condition": "Residential launches are running ahead of sales nationally, and unsold inventory is rising",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Launches have now exceeded the sales for 16 consequent quarters on Knight Frank's count"
+   },
+   {
+    "condition": "Global capability centres are taking a growing share of office leasing, which is the occupier base Million Minds targets",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Global Capability Centers, that is GCC took 41% of it, up from 37% a year ago and flexible operators took another 24%."
+   },
+   {
+    "condition": "Infrastructure for the 2030 Commonwealth Games is being planned around Godhavi, where the largest land parcel sits, though government announcements have been delayed",
+    "kind": "other",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And with 2030 Commonwealth Games, we are seeing reported plans to speed up Metro links towards the Southwest Ahmedabad sports arena at Godhavi and towards Sanand."
+   }
+  ],
+  "summary": "The genuinely new element at Ganesh Housing is an office-leasing annuity business at its Million Minds IT SEZ. Tower 1 is 68.4% let, with a contracted rent roll of about ₹55.7 crore a year, and management estimates about ₹84 crore a year when fully let, roughly 14% of the last four quarters' sales of ₹587 crore. No rent has yet been earned, and rentals are now expected from Q4 FY27 after repeated slippage. A second tower (target ₹94 crore of rent a year) is awaiting approvals and would be ready for fit-outs only in mid-to-late 2028. A mall, hotel and convention centre exist only on the master plan. Management has not stated a margin for rentals, though it calls the yield double-digit. The business is partly funded by a lease-rental-discounting loan that ended the company's debt-free status. The rest of the company remains lumpy land sales and residential projects booked on completion. The largest swing items are the FY27 guidance of ₹1,000–1,200 crore revenue, which relies heavily on Q3–Q4 land sales and Malabar Retreat completion, and the yet-to-be-announced Godhavi monetisation plan. Still unproven are leasing of the remaining upper floors in an oversupplied office market, the timing of Tower 2, and the pace of residential sales as interest rates rise.",
+  "nothing_new_because": null
+ }
+}

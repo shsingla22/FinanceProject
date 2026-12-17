@@ -1,0 +1,742 @@
+{
+ "symbol": "INDIQUBE",
+ "stamp": "3713465d3e8dd104e3c3b65d7af0837b",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:46",
+ "usage": {
+  "input": 132398,
+  "output": 12059,
+  "seconds": 95
+ },
+ "cost_usd": 0.770772,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1685.98,
+   "sales_prev_ttm_cr": 1224.26,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 471.9,
+   "sales_growth_latest_quarter": 0.3477466156394584,
+   "opm_pct": 62.82,
+   "industry": "Diversified Commercial Services",
+   "broad_industry": "Commercial Services & Supplies",
+   "market_value_rank": 901
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106854768",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106747896",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106643876",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534286",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106441774",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106842729",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-12",
+    "title": "Investor presentation",
+    "doc_id": "106739516",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "General Updates — allotment of equity shares under ESOP",
+    "doc_id": "106474463",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-12",
+    "title": "Press Release — a press release dated January 12, 2026, titled \"IndiQube expands into Bhubaneswar, strengthens PAN India footprint to 17 cities\".",
+    "doc_id": "106494971",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Outcome of Board Meeting — Indiqube Spaces Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106528673",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Press Release with respect to unaudited financial resultsfor the quarter ended 31st December 2025\".",
+    "doc_id": "106528758",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "Updates — 'Voluntary intimation regarding proposed acquisition of equity shares by members of Promoter/Promoter Group'.",
+    "doc_id": "106536349",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Cessation — Cessation of as Company Secretary & Compliance Officer of the company w.e.f. February 25, 2026.",
+    "doc_id": "106544854",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "Cessation — Cessation of Bhavana S as Other of the company w.e.f. February 25, 2026.",
+    "doc_id": "106544855",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — 'Intimation under Regulation 30(5) of Listing Regulations'",
+    "doc_id": "106544856",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-25",
+    "title": "General Updates — 'Intimation under Regulation 30(5) of Listing Regulations",
+    "doc_id": "106544857",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "General Updates — allotment of equity shares under ESOP",
+    "doc_id": "106556132",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Updates — 'Voluntary Disclosure Acquisition of Equity Shares of Indiqube Spaces Limited by promoter and promoter group'.'.",
+    "doc_id": "106559584",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-19",
+    "title": "Press Release — a press release dated March 19, 2026, titled \"IndiQube Signs 1140 Seats Workspace Leasing Deal with Major GCC Client in Pune.\".",
+    "doc_id": "106561436",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release — a press release dated March 30, 2026, titled \"IndiQube Signs &#8377; 75 Crore Workspace Deal with Leading Healthcare TechGCC in Bangalore\".",
+    "doc_id": "106574377",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Press Release (Revised) — a revised press release dated March 30, 2026, titled \"IndiQube Signs Rs. 75 Crore Workspace Deal with Leading Healthcare TechGCC in Bangalore\".",
+    "doc_id": "106574475",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-15",
+    "title": "Press Release — a press release dated April 15, 2026, titled \"Indiqube Signs Rs. 52 Crore Workspace Deal with Japanese E-Commerce Giant in Bangalore\".",
+    "doc_id": "106590347",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Outcome of Board Meeting — Indiqube Spaces Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106632276",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Press Release — a press release dated May 20, 2026, titled \"Press Release on the Financial Results for the period ended March 31,2026\".",
+    "doc_id": "106632341",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of Mr. Bhasker Dubey as Company Secretary & Compliance Officer of the company w.e.f. May 20, 2026.",
+    "doc_id": "106632396",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Appointment of M/s. VVS and Associates, Company Secretaries in Practice (FCS No.9012 & COP No. 10499 and Peer Review No. 1476/2021) as the secretarial auditors of theCompany, for a term of five consecutive financial years commencing from April 01, 2026till March 31, 2031, subject to approval of the shareholders of the Company.",
+    "doc_id": "106632440",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "Appointment — Re-appointment of Singhvi Devi and Unni LLP, Chartered Accountants, (FRN: 003867S/ LLPIN: AAP-3305), as the internal auditors of the Company for the financial year2026-27.",
+    "doc_id": "106632445",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — Annual Secretarial Compliance Report for the Financial Year ended March 31, 2026",
+    "doc_id": "106640919",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-01",
+    "title": "Press Release — a press release dated Jun 01, 2026, titled \"IndiQube signs Rs. 52 crore workspace deal with a leading consulting & management services company in Bengaluru\".",
+    "doc_id": "106651223",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting of Indiqube Spaces Limited held on July 03, 2026",
+    "doc_id": "106686044",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Updates — SHAREHOLDER COMMINUCATION ON WEBLINK OF NOTICE OF 12TH ANNUAL GENERAL MEETING AND ANNUAL REPORT FOR THE FINANCIAL YEAR 2025-2026.",
+    "doc_id": "106689631",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "Press Release — a press release dated July 15, 2026, titled \"IndiQube Accelerates North India Expansion with 3.9 Lakh Sq. Ft. Office Supply on Noida Expressway.\".",
+    "doc_id": "106698653",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Indiqube Spaces Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106739408",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Press Release on the financial results for the quarter ended June 30, 2026\".",
+    "doc_id": "106739599",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 12, 2026.",
+    "doc_id": "106739652",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"IndiQube Deepens Partnership With Leading Global Audio Series Platform; Secures 1,300 Seats Workspace Deal In Bengaluru\".",
+    "doc_id": "106749720",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106817467",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation — Resignation of Mr Avalur Gopalaratnam Muralikrishnan as Independent Director of the Company w.e.f. close of business hours on October 19, 2026, due to health issues.",
+    "doc_id": "106817479",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106817599",
+    "opened": false
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Outcome of Board Meeting — The Board of Directors of Indiqube Spaces Limited (the Company ) at its meeting held today i.e. October 19, 2026, commenced at 03:52 P.M. (IST) and concluded at 05:06 P.M.(IST), has, inter alia, transacted the following businesses:1. Took on record Resignation of Mr. Avalur Gopalaratnam Muralikrishnan (DIN: 00013305).2. Appointment of Mr. Ishwar Subramanian (DIN: 01473535) as Additional Director (",
+    "doc_id": "106822241",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Appointment — Appointment of Mr. Ishwar Subramanian (DIN: 01473535) as Independent Director of the company w.e.f. October 19, 2026.",
+    "doc_id": "106822270",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "Acquisition — the Board of Directors of Indiqube Spaces Limited (the Company) at its meeting held today i.e. October 19, 2026, commenced at 03:52 P.M. (IST) and concluded at 05:06 P.M.(IST), has, inter alia, approved the investment of up to Rs. 35 crore, in one or more tranches, in SaiEdge Realty Private Limited (SaiEdge), by way of subscription to its equity shares and/or convertible securities, for up to 49% ",
+    "doc_id": "106822364",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Indiqube Spaces Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106842648",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — PRESS RELEASE ON FINANCIAL RESULTS OF INDIQUBE SPACES LIMITED FOR THE QUARTER AND HALF YEAR ENDED SEPTEMBER 30, 2026.",
+    "doc_id": "106842713",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 03, 2026.",
+    "doc_id": "106842860",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "IndiQube Spaces runs managed, plug-and-play office space for companies. It leases buildings from landlords, fits them out and sublets them on lock-ins of about 35 months. As of September 2026 it managed about 10.86 million sq ft across 138 centres in 17 cities, with roughly 241,000 seats and 884 clients; Bangalore alone accounts for 6.71 million sq ft. Global Capability Centres (GCCs) contribute 54% of revenue. Value-added services (design-and-build, facility management, food, transport, technology and solar) were 17% of operating revenue in H1 FY27, and the rest came from the core workspace business.",
+  "new": [
+   {
+    "name": "Value-added services (DesignQube, IndiQare, Eco) scaling",
+    "kind": "business_line",
+    "what": "Beyond renting desks, the company sells design-and-build fit-outs (DesignQube), facility, food, transport and IT services (IndiQare), and green and renovation solutions (Eco). It sells these both inside its own buildings and at sites it does not manage. VAS revenue grew 74% to ₹154 crore in H1 FY27, and its share of operating revenue rose from 12% to 15% and now 17%. This is the fastest-growing part of revenue.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "VAS was 12% of revenue in FY25, 15% in FY26 and 17% in H1 FY27; the Bespoke and IndiQube One offerings were rebranded as DesignQube and IndiQare in FY27.",
+    "numbers": {
+     "revenue_cr": 154,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": 17,
+     "growth_pct": 74,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are expecting the VAS revenue to increase further by at least 2% to 4%",
+     "market": null
+    },
+    "numbers_note": "Revenue and share are IGAAP-equivalent operating revenue as the company presents them. Part of this revenue is one-time design-and-build income: one-time VAS was ₹33 crore in Q1 FY27.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "VAS is already 17% of operating revenue (₹154 crore in H1 FY27). Management guides for a further rise of at least 2 to 4 percentage points, which points to roughly 19% to 21%.",
+    "earnings_effect": "Lower margin than the core business. In T1, management said VAS margin improved from 15% to 20% and should stay around 18% to 20%, and that margin is not the priority. This is up from the August 2026 call (T2), which put VAS margin at about 15% for the next one or two years. Company EBITDA margin is about 22%.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our VAS revenue has reached INR154 crores in H1. And this has grown very substantially, 74% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "we consider the margin of the VAS has improved from 15% to 20% overall."
+     },
+     {
+      "doc": "T1",
+      "quote": "Going forward, we are expecting the VAS revenue to increase further by at least 2% to 4%."
+     }
+    ],
+    "watch": "Part of VAS is lumpy one-time design-and-build revenue, and the company has stopped splitting out recurring from one-time revenue, so the underlying growth is harder to verify."
+   },
+   {
+    "name": "Solar power generation and green power for clients (IndiQube Eco)",
+    "kind": "capacity",
+    "what": "The company has built about 30 MW of captive solar capacity, through open-access farms in Karnataka, Maharashtra and Tamil Nadu plus rooftop plants. Another 30 MW is expected over the next year. The power first serves its own buildings, and the company is now extending green power to clients' other buildings to help them meet ESG targets. Solar earned about ₹15 crore of revenue in H1 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Rooftop solar began in 2019-20; the 20 MW Yadgir farm became fully operational by February 2026.",
+    "numbers": {
+     "revenue_cr": 15,
+     "revenue_period": "H1 FY27",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 46,
+     "target": "we see about INR100 crores of investment like this year happening next year also into the solar expansion",
+     "market": null
+    },
+    "numbers_note": "₹46 crore is the solar capex for H1 FY27. Management describes the current 30 MW expansion as about ₹100 crore. In May 2026 (T3), the planned solar capex was ₹125 to 150 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "₹15 crore in H1 FY27, or about ₹30 crore a year, is about 1.8% of trailing sales of ₹1,686 crore. Much of the benefit appears as power-cost savings rather than revenue, and management rules out utility-scale growth.",
+    "earnings_effect": "Management states a payback of about 3 years and an IRR of 18% to 22%. It also cites roughly 50% savings on the company's own power costs. The plants are partly debt-funded.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We currently have approximately 30 megawatt of operational capacity with another 30 megawatts expected to become operational over the next year."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have already generated close to INR15 crores in revenue from the solar solutions in H1 against an investment of approximately INR46 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "So broadly, we see about INR100 crores of investment like this year happening next year also into the solar expansion across predominantly these 3 states, yes."
+     }
+    ],
+    "watch": "Capex of about ₹100 crore a year on solar, funded partly with debt, pushes free cash flow below zero (−₹81 crore in H1 FY27), while revenue from solar remains small."
+   },
+   {
+    "name": "Retail and bank-branch management (IndiQare retail)",
+    "kind": "customer_class",
+    "what": "The company has begun fitting out and managing retail outlets and bank branches, using its MiQube technology platform and its existing vendor network. So far it has done about 30 branches for a large gold-loan bank. Management calls this a new segment and a pilot.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "FY27, described as a pilot in the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Lenders are opening about 500 to 1,000 branches a year, as management describes it."
+    },
+    "numbers_note": "Branch fit-out capex is stated at ₹1,400 to ₹1,800 per sq ft for branches of 800 to 1,200 sq ft. No revenue figure is given.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, order value or target for this business; management says it is too early to predict.",
+    "earnings_effect": "Not stated; management says the commercials are too early to give.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So it's a new segment, I would say, we are entering into retail. We are still testing the water."
+     },
+     {
+      "doc": "T1",
+      "quote": "We have done, for a large gold bank, at least close to about 30 branches so far."
+     }
+    ],
+    "watch": "It is a small pilot with one known customer and no disclosed economics."
+   },
+   {
+    "name": "ESG audit and green-certification mandates for a bank and an insurer",
+    "kind": "customer_class",
+    "what": "Under its Eco offering, the company has won mandates to audit ESG compliance across India for one large insurer and one large bank. Management sees these as a way into new financial-sector clients, helped by regulators pushing ESG compliance.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Mentioned in the November 2026 call.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no value or revenue for these mandates.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are working with one large insurance and one large bank, where we have picked up the mandate to do the entire audit of their ESG compliances across India."
+     }
+    ],
+    "watch": "There is no evidence yet that the audits turn into paid remediation or green-power work."
+   },
+   {
+    "name": "Co-development of office supply through SaiEdge Realty",
+    "kind": "acquisition",
+    "what": "The board approved an investment of up to ₹35 crore for up to 49% of SaiEdge Realty. SaiEdge will co-own and develop a small land parcel in a Bangalore micro-market (Koramangala) where IndiQube is about 97% occupied. IndiQube will lease the finished building, which is then to be forward-sold or sold, with IndiQube expecting a capital gain. Management calls it a one-off pilot with nothing else in the pipeline.",
+    "newness": "new_to_company",
+    "stage": "announced",
+    "since": "Board approval on 2026-10-19.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 35,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹35 crore is the approved maximum investment. One question in T1 refers to it as ₹30 crore.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The intended gain is a capital gain on sale rather than sales revenue, and no figure is given; the building is about 3 years away.",
+    "earnings_effect": "Management says there is no margin impact and expects a profit of 'a few times' the ₹35 crore investment when the asset is sold.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So that is a model which we are looking at as a pilot for one of the properties in Bangalore."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, it's a land stage. It's definitely going to take about close to about 3 years."
+     }
+    ],
+    "watch": "This is a land-stage real-estate development, outside the core business, carrying execution and sale risk; the transaction was not yet closed at the time of the call."
+   },
+   {
+    "name": "Large Noida Expressway centre (NCR expansion)",
+    "kind": "geography",
+    "what": "The company has signed about 3.9 lakh sq ft of office supply on the Noida Expressway, its largest NCR centre and among the largest in its portfolio. It is expected to go live around Q2 to Q3 FY28. Management also plans larger spaces in Mumbai and Hyderabad to reduce its dependence on Bangalore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Press release dated 2026-07-15.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Noida shows 420K sq ft across 2 centres, out of 10.86 million sq ft of area under management.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue is stated. In area terms, Noida is about 4% of area under management (0.42 of 10.86 million sq ft).",
+    "earnings_effect": "Not stated specifically. Management says new centres break even in about 6 months and reach steady-state occupancy in about 12 months.",
+    "evidence": [
+     {
+      "doc": "F025",
+      "quote": "IndiQube Accelerates North India Expansion with 3.9 Lakh Sq. Ft. Office Supply on Noida Expressway."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, this will go live by middle of next year."
+     }
+    ],
+    "watch": "Management said the centre was signed speculatively rather than against confirmed demand, in a market less proven for the company than Bangalore."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-03-30",
+    "what": "Workspace deal in Bangalore",
+    "customer": "Leading healthcare tech GCC (unnamed)",
+    "value_cr": 75,
+    "new_segment": false,
+    "doc": "F013",
+    "quote": "IndiQube Signs ₹ 75 Crore Workspace Deal with Leading Healthcare Tech"
+   },
+   {
+    "date": "2026-04-15",
+    "what": "Workspace deal in Bangalore",
+    "customer": "Japanese e-commerce company (unnamed)",
+    "value_cr": 52,
+    "new_segment": false,
+    "doc": "F015",
+    "quote": "Indiqube Signs ₹ 52 Crore Workspace Deal with Japanese E-Commerce"
+   },
+   {
+    "date": "2026-06-01",
+    "what": "Workspace deal in Bangalore",
+    "customer": "Leading consulting and management services company (unnamed)",
+    "value_cr": 52,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Signed ₹52 Cr workspace deal with a leading consulting and management services company in Bangalore"
+   },
+   {
+    "date": "2026-08-19",
+    "what": "1,300-seat workspace deal in Bengaluru, an expansion with an existing client",
+    "customer": "Leading global audio series platform (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F029",
+    "quote": "IndiQube Deepens Partnership With Leading Global Audio Series Platform; Secures 1,300 Seats Workspace Deal In Bengaluru"
+   },
+   {
+    "date": "2026-03-19",
+    "what": "1,140-seat workspace leasing deal in Pune",
+    "customer": "Major GCC client (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "F012",
+    "quote": "IndiQube Signs 1140 Seats Workspace Leasing Deal with Major GCC Client in Pune"
+   },
+   {
+    "date": null,
+    "what": "About 2,000 seats of design-and-build projects across several metros (Q2 FY27)",
+    "customer": "Multiple clients",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Signed ~2000 Seats, Design & Build projects for multiple clients"
+   },
+   {
+    "date": null,
+    "what": "About 700-seat multi-city workspace deal (Q2 FY27)",
+    "customer": "Global staffing solutions company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P1",
+    "quote": "Signed ~700 Seats multi city workspace deal with a global staffing"
+   },
+   {
+    "date": null,
+    "what": "39K sq ft design-and-build project in Bengaluru (Q1 FY27)",
+    "customer": "Canadian visual effects and animation company (unnamed)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "P2",
+    "quote": "Signed 39K sq. ft. Design & Build project in Bengaluru for a leading"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-19",
+    "kind": "acquisition",
+    "with": "SaiEdge Realty Private Limited",
+    "what": "Investment of up to ₹35 crore for up to 49% through equity and/or convertible securities, to co-develop an office building in Bangalore.",
+    "opens": "A pilot co-ownership development model that secures future supply in a fully occupied micro-market, with a potential capital gain on sale.",
+    "value_cr": 35,
+    "doc": "F035",
+    "quote": "approved the investment of up to Rs. 35 crore, in one or more tranches, in SaiEdge Realty Private Limited (SaiEdge), by way of subscription to its equity shares and/or convertible securities, for up to 49%"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Record office absorption in India, led by GCCs, with 9-month absorption about 10-11% above last year.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "if you look at the addition of real estate for the 9-month period has been about 66 million square feet. And this is about 10%-11% higher than the last year."
+   },
+   {
+    "condition": "Regulators (IRDA, RBI) pushing banks and insurers towards ESG compliance, creating demand for green power and green certification.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "if you look at even IRDA or you look at, say, RBI, the way they are going and basically in a way, nudging the banks as well as the insurance companies to actually have very high level of ESG compliance."
+   },
+   {
+    "condition": "Shortage of ready office supply in the core high-occupancy micro-markets where the company operates.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So supply has always been a problem. Getting ready to move in supply is not easy."
+   },
+   {
+    "condition": "Uncertainty over AI's effect on office demand; management says it has not yet seen an impact.",
+    "kind": "new_technology",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "as of now, of course, the big elephant in the room is AI."
+   },
+   {
+    "condition": "Fit-out material costs up 5-7% due to war, lifting capex to about ₹1,650 per sq ft; the company is absorbing the increase rather than passing it to clients.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "what we are noticing is about 5%-7% bump-up has happened in a lot of materials that we are using."
+   }
+  ],
+  "summary": "IndiQube is mainly a managed-workspace operator whose core business grows by adding about 2 million sq ft a year. What is new is a widening services layer around that core. Value-added services (design-and-build, facility management, food, transport, solar) reached ₹154 crore in H1 FY27, up 74%, or 17% of operating revenue, and management guides for a further rise of 2 to 4 percentage points. That points to a 10-25% share of sales, at a margin of about 18-20% that is lower than the core business. Solar is the most capital-hungry new line: about 30 MW is operating, another 30 MW is coming, and capex runs at about ₹100 crore a year, yet it earned only about ₹15 crore of revenue in H1 FY27 (under 2% of sales), with a stated payback of about 3 years. Smaller and unproven are a retail and bank-branch management pilot (about 30 branches for one gold-loan bank), ESG audit mandates from a large bank and a large insurer, and a ₹35 crore stake in SaiEdge Realty to co-develop a Bangalore building; none of these has a disclosed revenue figure. Since the August call, management has raised its VAS margin view from about 15% to about 20% and lowered solar capex from ₹125-150 crore to about ₹100 crore. The main open questions are how lumpy one-time design-and-build revenue is, and whether solar and the real-estate pilot earn back their capital, given that free cash flow was −₹81 crore in H1 FY27.",
+  "nothing_new_because": null
+ }
+}

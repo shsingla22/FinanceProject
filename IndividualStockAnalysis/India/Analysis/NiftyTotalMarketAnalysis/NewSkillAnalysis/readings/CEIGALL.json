@@ -1,0 +1,1695 @@
+{
+ "symbol": "CEIGALL",
+ "stamp": "0ce15e6a6f3fa732b20af893552b9870",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:17:51",
+ "usage": {
+  "input": 156337,
+  "output": 19807,
+  "seconds": 156
+ },
+ "cost_usd": 1.0214880000000002,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 4370.0,
+   "sales_prev_ttm_cr": 3488.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1022.0,
+   "sales_growth_latest_quarter": 0.2664188351920693,
+   "opm_pct": 17.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 728
+  },
+  "left_out": [
+   "2 older presentations of the year",
+   "the letters of 46 filings (their headlines are listed)"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106855331",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-14",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106744582",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106618945",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106533715",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106447610",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-05",
+    "title": "Investor presentation",
+    "doc_id": "106847535",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-08",
+    "title": "Investor presentation",
+    "doc_id": "106733304",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Board meeting held on November 11, 2025.",
+    "doc_id": "106437027",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Press Release — a press release dated November 11, 2025, titled \"Press Release on the unaudited Financial Results (Standalone and Consolidated) for the quarter and half year ended September 30, 2025\".",
+    "doc_id": "106437102",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "General Updates — Considered and approved the incorporation of: -1. A Wholly Owned Subsidiary ( WOS ) in Singapore, and2. A Step-Down Subsidiary in Dubai, United Arab Emirates.",
+    "doc_id": "106437130",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-11",
+    "title": "Outcome of Board Meeting — Ceigall India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106437160",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-11-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts that the Company has emerged as H1 bidder in Financial Bid Opening dated 13th November 2025 for the following tender invited by Government of Punjab water Resources Department, office of the Executive Engineer, (ROPAR).",
+    "doc_id": "106442979",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-11-21",
+    "title": "Incorporation — Incorporation of Ceigall Global Pte. Ltd. has been successfully incorporated under the laws of Singapore and registered with the Accounting and Corporate Regulatory Authority (ACRA), Singapore.",
+    "doc_id": "106451742",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-11-24",
+    "title": "Bagging/Receiving of orders/contracts — Intimation for Receipt of Letter of Intent (LOI)- Establishment of 400/220 kV Velgaon Substation (GIS) through Tariff Based Competitive Bidding (TBCB) Process.",
+    "doc_id": "106453192",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-11-25",
+    "title": "Press Release — a press release dated November 25, 2025, titled \"Ceigall expands power infrastructure portfolio, secures LOI from REC Power Development for Velgaon substation\".",
+    "doc_id": "106453746",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2025-11-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts received Letter of Acceptance dated 26th November 2025 from Office of Executive Engineer Drainage Cum Mining and Geology Ropar Division WRD Punjab for Desilting of Siswan Nadi to save the abadies and c/land of Village Dulchi Majra to Khizarpur of Tehsil Shri Chamkaur Sahib, District Ropar.",
+    "doc_id": "106455568",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2025-11-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts, we wish to inform you that Ceigall Infra Projects Private Limited, a wholly owned subsidiary of the Company, has emerged as the L1 bidder in the financial bid opening for Tender ID: 2025_MPRDC_451546_1 dated 28th November 2025 from Madhya Pradesh Road Development Corporation Limited",
+    "doc_id": "106456759",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2025-12-06",
+    "title": "General Updates — Receipt of Completion Certificate for HAM project",
+    "doc_id": "106462501",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2025-12-22",
+    "title": "Bagging/Receiving of orders/contracts — Ceigall India Limited has informed the Exchange We are pleased to inform you that Company has emerged as L1 Bidder in the financial bid by Madhya Pradesh Urja Vikas Nigam Ltd. (MPUVNL) for Solar PV based Power Plants (SPP) for solar photovoltaic power generating stations of an aggregate capacity of 130 MW (AC) under the Surya Mitra Krishi Feeders Scheme PM KUSUM-C, for setting up grid-connected so",
+    "doc_id": "106473755",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts that Company has received Multiple Letter of Award (LOA) from Madhya Pradesh Urja Vikas Nigam Ltd. (MPUVNL) for Solar PV based Power Plants (SPP) for solar photovoltaic power generating stations for an aggregate capacity of 130 MW (AC).",
+    "doc_id": "106474931",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Press Release — a press release dated December 23, 2025, titled \" Ceigall India Limited Receives LOA for 130 MW Solor Power Projects from MPUVNL under PM KUSUM-C. \".",
+    "doc_id": "106475007",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — Receipt of Provisional Certificate for the Project in the state of Punjab",
+    "doc_id": "106478396",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts In continuation to our earlier letter dated 28th November 2025, we are pleased to inform you that Ceigall Infra Projects Private Limited, a wholly owned subsidiary of the Company, has received Letter of Award (LOA) dated 27th December, 2025, from Madhya Pradesh Road Development Corporation Limited for Construction of Indore Ujjain Green field (Access Control) ",
+    "doc_id": "106480091",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2025-12-29",
+    "title": "Press Release — a press release dated December 29, 2025, titled \"press release titled Ceigall India Receives LOA for &#8377;1,089 Crore Indore Ujjain Highway Project",
+    "doc_id": "106480107",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2025-12-31",
+    "title": "General Updates — General Updates",
+    "doc_id": "106483903",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Acquisition — Ceigall India Limited has informed the Exchange of Signing of Share Purchase Agreement to acquisition 100 % shares of project SPV - Velgaon Power Transmission Limited ( VPTL ), a Wholly Owned Subsidiary of REC Power Development and Consultancy Limited ( REC ).",
+    "doc_id": "106486170",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-01-02",
+    "title": "Incorporation — Ceigall Green Energy MP Limited as a Wholly Owned Subsidiary and Ceigall Indore Ujjain Greenfield Highway Limited as step down subsidiary of the Company.",
+    "doc_id": "106486172",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-01-06",
+    "title": "Incorporation — Ceigall India Limited has informed the Exchange we wish to inform you that a Wholly Owned Subsidiary of the Company under the provisions of the Companies Act, 2013 with the name and style of Ceigall Green Energy MP Limited has been incorporated on 5th January 2026.",
+    "doc_id": "106489399",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-01-09",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106493159",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "General Updates — Considered and authorised execution of Non-binding offer letter received from an Asset Management Company, in connection with the sale of 100% equity stake held in Ceigall Malout Abohar Sadhuwali Highways Private Limited, a step-down subsidiary of the Company.",
+    "doc_id": "106495629",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-01-13",
+    "title": "Incorporation — Approved the incorporation of project SPV Ceigall Indore Ujjain Greenfield Highway Limited as subsidiary of the Company.",
+    "doc_id": "106495631",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-01-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106497085",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-01-15",
+    "title": "Agreements — Ceigall India Limited has informed the Exchange In continuation of our earlier intimation dated September 17, 2025, and pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, it is hereby informed that Ceigall India Limited has appointed Adfactors PR Private Limited as the Investor Relations agency with effect from January 16, 202",
+    "doc_id": "106498257",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-01-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106498951",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-01-22",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts of the L1 bidder.",
+    "doc_id": "106504294",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Board meeting held on February 09, 2026.",
+    "doc_id": "106526073",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Press Release — a press release dated February 09, 2026, titled \"Press Release on the unaudited Financial Results (Standalone and Consolidated) for the quarter and nine month ended December 31, 2025\".",
+    "doc_id": "106526138",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Appointment — Appointment of Mr. A. Saravanan as Chief Executive Officer (CEO) of the company w.e.f. February 10, 2026.",
+    "doc_id": "106526191",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Bagging/Receiving of orders/contracts — that Company has received Letter of Award (LOA) dated 09th February 2026 from Rewa Ultra Mega Solar Ltd. for the development of Unit 1 (with the capacity of 220 MW) at Morena Solar Park, Madhya Pradesh.",
+    "doc_id": "106527023",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Press Release — a press release dated February 10, 2026, titled \"Ceigall India Expands Renewable Energy Portfolio with &#8377;1,700 Crore Solar and BESS Award in Madhya Pradesh\".",
+    "doc_id": "106527414",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'violation under the Company s Code of Conduct on Prohibition of Insider Trading Regulations'.",
+    "doc_id": "106528451",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Bagging/Receiving of orders/contracts — Ceigall Infra Projects Private Limited, a wholly owned subsidiary of the Company has received Letter of Award (LOA) dated 11th February 2026 from National Highways Authority of India",
+    "doc_id": "106531052",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Press Release — a press release dated February 12, 2026, titled \"Ceigall Infra Secures &#8377;2,160 Crore NHAI HAM Road Project in Bihar\".",
+    "doc_id": "106531056",
+    "opened": false
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Incorporation — Incorporation",
+    "doc_id": "106533606",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-02-13",
+    "title": "Incorporation — Incorporation that the Company has incorporated a Wholly Owned Subsidiary ( WOS ), namely, Ceigall Morena Solar BESS Park Limited today, i.e. February 13, 2026.",
+    "doc_id": "106534845",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "Incorporation — Incorporation of Subsidiary Company : Ceigall Sahebganj Bettiah Highway Limited",
+    "doc_id": "106538906",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106539115",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-03-10",
+    "title": "General Updates — Intimation of declaration of Provisional Appointed Date for the Project.",
+    "doc_id": "106553677",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106554808",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Corrigendum to Intimation made today viz., March 11, 2026",
+    "doc_id": "106555022",
+    "opened": false
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-03-12",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106555755",
+    "opened": true
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-03-16",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106558175",
+    "opened": true
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106559370",
+    "opened": true
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-03-20",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106562459",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "General Updates — cancellation ofTenders due to Administrative Reasons.",
+    "doc_id": "106565991",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-03-24",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106566080",
+    "opened": true
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106567172",
+    "opened": true
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Press Release — a press release dated March 25, 2026, titled \"Ceigall India Strengthens Renewable Portfolio with 337 MW Solar PPAs in Maharashtra\".",
+    "doc_id": "106567180",
+    "opened": false
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — General Updates",
+    "doc_id": "106567446",
+    "opened": false
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "Appointment — Appointment of Mr Akshay Jain as Vice President (Strategy & Planning) of the company w.e.f. March 26, 2026.",
+    "doc_id": "106567470",
+    "opened": false
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106571707",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-03-27",
+    "title": "Press Release — a press release dated March 27, 2026, titled \"Ceigall India Limited Wins Rs 603-Crore NHAI Contract for 6-Lane Spur Project in Punjab\".",
+    "doc_id": "106571991",
+    "opened": false
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106578191",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "Press Release — a press release dated April 02, 2026, titled \"Ceigall Executes 15 PPAs With MPPMCL for 130 MW Solar Capacity\".",
+    "doc_id": "106578201",
+    "opened": false
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-04-16",
+    "title": "Updates — 'Confirmation regarding Company not fallingunder Large Corporate criteria as on March 31, 2026'.",
+    "doc_id": "106591740",
+    "opened": false
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-04-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106598303",
+    "opened": false
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106605033",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-05-02",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106607176",
+    "opened": true
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-05-04",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106608377",
+    "opened": true
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-05-06",
+    "title": "General Updates — General Updates",
+    "doc_id": "106610778",
+    "opened": false
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Outcome of Board Meeting — Ceigall India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106612682",
+    "opened": false
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Press Release — a press release dated May 07, 2026, titled \"Ceigall India Limited reports Q4 FY26 Financial Performance\".",
+    "doc_id": "106612712",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Appointment of Mr Ankit Kumar Agrawal as Non- Executive Independent Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106612981",
+    "opened": false
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Re-appointment of Mr Vishal Anand as Non- Executive Independent Director of the company for the second term w.e.f. October 26, 2026.",
+    "doc_id": "106612982",
+    "opened": false
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Appointment — Re-Appointment of Mrs Gurpreet Kaur as Non- Executive Independent Director of the company for the second term w.e.f. October 26, 2026.",
+    "doc_id": "106612983",
+    "opened": false
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Resignation — Resignation of Mr Chitwon Wason as Whole-Time Director/Director of the company w.e.f. May 20, 2026.",
+    "doc_id": "106612984",
+    "opened": false
+   },
+   {
+    "id": "F070",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106613048",
+    "opened": false
+   },
+   {
+    "id": "F071",
+    "kind": "filing",
+    "date": "2026-05-07",
+    "title": "General Updates — General Updates",
+    "doc_id": "106613063",
+    "opened": false
+   },
+   {
+    "id": "F072",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106620054",
+    "opened": true
+   },
+   {
+    "id": "F073",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106620069",
+    "opened": true
+   },
+   {
+    "id": "F074",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "General Updates — General Updates",
+    "doc_id": "106620201",
+    "opened": false
+   },
+   {
+    "id": "F075",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "General Updates — Execution of Share Purchase Agreement",
+    "doc_id": "106654707",
+    "opened": false
+   },
+   {
+    "id": "F076",
+    "kind": "filing",
+    "date": "2026-06-04",
+    "title": "Press Release — a press release dated Jun 04, 2026, titled \"Ceigall India Signs Definitive Pact with Neo Infra Fund for CMASH Divestment\".",
+    "doc_id": "106654766",
+    "opened": true
+   },
+   {
+    "id": "F077",
+    "kind": "filing",
+    "date": "2026-06-10",
+    "title": "General Updates — Execution of the Concession Agreement by Project SPV.",
+    "doc_id": "106659524",
+    "opened": false
+   },
+   {
+    "id": "F078",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "General Updates — Sale of Step-Down Subsidiary under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106665358",
+    "opened": false
+   },
+   {
+    "id": "F079",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on Jun 29, 2026.",
+    "doc_id": "106679106",
+    "opened": false
+   },
+   {
+    "id": "F080",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr Ayyalusamy Saravanan as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106679131",
+    "opened": false
+   },
+   {
+    "id": "F081",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Appointment — Appointment of Mr Pawan Kumar as Executive Director of the company w.e.f. July 01, 2026.",
+    "doc_id": "106679132",
+    "opened": false
+   },
+   {
+    "id": "F082",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Cessation — Cessation of Mr Sudhir Rao Hoshing as Executive Director of the company w.e.f. July 15, 2026.",
+    "doc_id": "106679133",
+    "opened": false
+   },
+   {
+    "id": "F083",
+    "kind": "filing",
+    "date": "2026-06-29",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106679545",
+    "opened": false
+   },
+   {
+    "id": "F084",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106680697",
+    "opened": true
+   },
+   {
+    "id": "F085",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Press Release — a press release dated Jun 30, 2026, titled \"Ceigall India Advances India's Clean Energy Vision with 220 MW Solar-BESS PPA at Morena, Madhya Pradesh\".",
+    "doc_id": "106680807",
+    "opened": true
+   },
+   {
+    "id": "F086",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106681005",
+    "opened": true
+   },
+   {
+    "id": "F087",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Declaration of Appointed Date for the Project.",
+    "doc_id": "106688548",
+    "opened": false
+   },
+   {
+    "id": "F088",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Declaration of Appointed Date for the Project",
+    "doc_id": "106688864",
+    "opened": false
+   },
+   {
+    "id": "F089",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "General Updates — Declaration of Appointed Date for the Project",
+    "doc_id": "106688866",
+    "opened": false
+   },
+   {
+    "id": "F090",
+    "kind": "filing",
+    "date": "2026-07-07",
+    "title": "Press Release — a press release dated July 07, 2026, titled \" Ceigall India Strengthens Infrastructure Portfolio with Appointed Dates forThree HAM Projects Valued at &#8377;4,050 Crore \".",
+    "doc_id": "106689669",
+    "opened": true
+   },
+   {
+    "id": "F091",
+    "kind": "filing",
+    "date": "2026-07-08",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106690361",
+    "opened": true
+   },
+   {
+    "id": "F092",
+    "kind": "filing",
+    "date": "2026-07-09",
+    "title": "Acquisition — Acquisition of Shares in its Wholly Owned Subsidiary - Velgaon Power Transmission Limited",
+    "doc_id": "106691947",
+    "opened": true
+   },
+   {
+    "id": "F093",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Resignation — Resignation of Mr. Akshay Jain as Vice President (Strategy & Planning) SMP of the company w.e.f. July 31, 2026.",
+    "doc_id": "106700362",
+    "opened": false
+   },
+   {
+    "id": "F094",
+    "kind": "filing",
+    "date": "2026-07-16",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106700366",
+    "opened": false
+   },
+   {
+    "id": "F095",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Outcome of Board Meeting — Ceigall India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106733053",
+    "opened": false
+   },
+   {
+    "id": "F096",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates-Pursuant to Regulation 8(2) of the SEBI (Prohibition of Insider Trading) Regulations, 2015, the amended Code for Prevention of Insider Trading in the Securities of the Company which will be effective from August 08, 2026.",
+    "doc_id": "106733072",
+    "opened": false
+   },
+   {
+    "id": "F097",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates-24th Annual General Meeting, Remote e-voting, Cut-off date, Book Closure and Issuance of Commercial Papers",
+    "doc_id": "106733094",
+    "opened": false
+   },
+   {
+    "id": "F098",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — General Updates",
+    "doc_id": "106733188",
+    "opened": false
+   },
+   {
+    "id": "F099",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "Press Release — a press release dated August 08, 2026, titled \" Ceigall India Limited reports Q1 FY27 Financial Performance\".",
+    "doc_id": "106733314",
+    "opened": true
+   },
+   {
+    "id": "F100",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106747090",
+    "opened": false
+   },
+   {
+    "id": "F101",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Bagging/Receiving of orders/contracts — receiving of 4 LOAs from MoRTH.",
+    "doc_id": "106747940",
+    "opened": true
+   },
+   {
+    "id": "F102",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Press Release — a press release dated August 18, 2026, titled \" Ceigall India Strengthens Presence in Northeast with &#8377;2,149.62-Crore MoRTH Contracts\"\".",
+    "doc_id": "106748121",
+    "opened": true
+   },
+   {
+    "id": "F103",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of orders/contracts",
+    "doc_id": "106749246",
+    "opened": true
+   },
+   {
+    "id": "F104",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Acquisition — investment in project SPV.",
+    "doc_id": "106749437",
+    "opened": true
+   },
+   {
+    "id": "F105",
+    "kind": "filing",
+    "date": "2026-08-19",
+    "title": "Press Release — a press release titled \" Five LOAs, INR 2,423 Cr. in Two Days: Ceigall India Strengthens Order Book with Fifth Win of INR 274 Crore in Arunachal Pradesh \".",
+    "doc_id": "106749830",
+    "opened": true
+   },
+   {
+    "id": "F106",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Bagging/Receiving of orders/contracts — Bagging/Receiving of Letter of Award (LOA) from Himachal Pradesh State Industrial Development Corporation Limited (HPSIDC)",
+    "doc_id": "106752055",
+    "opened": true
+   },
+   {
+    "id": "F107",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Press Release — a press release dated August 21, 2026, titled \"Ceigall India Strengthens Pan-India Growth Momentum with &#8377;225 Crore Bulk Drug Park Order in Himachal Pradesh\".",
+    "doc_id": "106752058",
+    "opened": true
+   },
+   {
+    "id": "F108",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Bagging/Receiving of orders/contracts — receipt of LOA.",
+    "doc_id": "106754033",
+    "opened": true
+   },
+   {
+    "id": "F109",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Press Release — a press release dated August 24, 2026, titled \" Ceigall India Strengthens Arunachal Pradesh Footprint with &#8377;704.70 Crore Frontier Highway Order .\".",
+    "doc_id": "106754251",
+    "opened": true
+   },
+   {
+    "id": "F110",
+    "kind": "filing",
+    "date": "2026-08-25",
+    "title": "Updates — 'Communication to Shareholders -Intimation on Tax Deduction on Dividend'.",
+    "doc_id": "106755483",
+    "opened": false
+   },
+   {
+    "id": "F111",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Bagging/Receiving of orders/contracts — emerging as L1 Bidder for project from RECPDCL",
+    "doc_id": "106757194",
+    "opened": true
+   },
+   {
+    "id": "F112",
+    "kind": "filing",
+    "date": "2026-08-31",
+    "title": "General Updates — Commissioning of First 5 MW Solar Power Project under MSKVY 2.0 by Wholly Owned Subsidiary of the Company",
+    "doc_id": "106762318",
+    "opened": false
+   },
+   {
+    "id": "F113",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of Letter of Intent (LOI) from RECPDCL.",
+    "doc_id": "106767735",
+    "opened": true
+   },
+   {
+    "id": "F114",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "Press Release — a press release dated September 03, 2026, titled \"Ceigall India Receives LOI of &#8377;5,300 Crore for Transmission Project for Power Evacuation in Gujarat\".",
+    "doc_id": "106767904",
+    "opened": true
+   },
+   {
+    "id": "F115",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — Letter to Shareholders under Regulation 36(1)(b).",
+    "doc_id": "106768860",
+    "opened": false
+   },
+   {
+    "id": "F116",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Updates — ''. Machine Readable / legible copy of Financial Results.",
+    "doc_id": "106772343",
+    "opened": false
+   },
+   {
+    "id": "F117",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Bagging/Receiving of orders/contracts — emerging as the H1 bidder in the Project &#2344;&#2357;&#2366;&#2342;&#2366; &#2332;&#2367;&#2354;&#2366; &#2325;&#2375; &#2346;&#2340;&#2381;&#2341;&#2352; &#2349;&#2370;&#2326;&#2339;&#2381;&#2337;&#2379;&#2306; &#2325;&#2368; &#2348;&#2306;&#2342;&#2379;&#2348;&#2360;&#2381;&#2340;&#2368; &#2361;&#2375;&#2340;&#2369; (Allotment/Leasing of Stone Blocks in Nawada District Lot-4) (Bhadokhara, Bloc",
+    "doc_id": "106774373",
+    "opened": true
+   },
+   {
+    "id": "F118",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 11, 2026.",
+    "doc_id": "106778942",
+    "opened": false
+   },
+   {
+    "id": "F119",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Acquisition — Acquisition.",
+    "doc_id": "106778957",
+    "opened": true
+   },
+   {
+    "id": "F120",
+    "kind": "filing",
+    "date": "2026-09-11",
+    "title": "Other Restructuring — investment by way of subscription 49% equity in the Joint Venture Company (proposed to be incorporated).",
+    "doc_id": "106778966",
+    "opened": false
+   },
+   {
+    "id": "F121",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "General Updates — Update on Ceigall Green Energy MH2 Project.",
+    "doc_id": "106787323",
+    "opened": false
+   },
+   {
+    "id": "F122",
+    "kind": "filing",
+    "date": "2026-09-22",
+    "title": "Press Release — a press release titled \"Ceigall India s Maharashtra Solar Project Reaches 10 MW capacity with Commissioning of Another 5 MW\".",
+    "doc_id": "106787336",
+    "opened": true
+   },
+   {
+    "id": "F123",
+    "kind": "filing",
+    "date": "2026-09-25",
+    "title": "Acquisition — Investment in SPV.",
+    "doc_id": "106793838",
+    "opened": true
+   },
+   {
+    "id": "F124",
+    "kind": "filing",
+    "date": "2026-09-30",
+    "title": "Bagging/Receiving of orders/contracts — Receiving of Letter of Intent",
+    "doc_id": "106801864",
+    "opened": true
+   },
+   {
+    "id": "F125",
+    "kind": "filing",
+    "date": "2026-10-01",
+    "title": "Change in Management — change in Management-Change in Management - Outcome of 24th Annual General Meeting",
+    "doc_id": "106805207",
+    "opened": false
+   },
+   {
+    "id": "F126",
+    "kind": "filing",
+    "date": "2026-10-12",
+    "title": "Acquisition — Acquisition of Jam Khambhaliya Jamnagar Power Transmission Limited ( JKJTL ).",
+    "doc_id": "106814886",
+    "opened": true
+   },
+   {
+    "id": "F127",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "General Updates — Issuance of Completion Certificate for EPC Project",
+    "doc_id": "106815558",
+    "opened": false
+   },
+   {
+    "id": "F128",
+    "kind": "filing",
+    "date": "2026-10-13",
+    "title": "Press Release — a press release dated October 13, 2026, titled \"Ceigall India Receives Completion Certificate for &#8377;1,659.84 Crore Delhi Saharanpur Highway Project\".",
+    "doc_id": "106816087",
+    "opened": true
+   },
+   {
+    "id": "F129",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — Receipt of Provisional Completion Certificate for HAM project.",
+    "doc_id": "106821840",
+    "opened": false
+   },
+   {
+    "id": "F130",
+    "kind": "filing",
+    "date": "2026-10-19",
+    "title": "General Updates — General Updates",
+    "doc_id": "106821934",
+    "opened": false
+   },
+   {
+    "id": "F131",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "General Updates — Intimation of Financial Close for Project Ceigall Sahebganj Bettiah Highway Limited",
+    "doc_id": "106823352",
+    "opened": false
+   },
+   {
+    "id": "F132",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106841735",
+    "opened": true
+   },
+   {
+    "id": "F133",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106846939",
+    "opened": false
+   },
+   {
+    "id": "F134",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — unaudited financial results for the quarter/half year ended 30.09.2026",
+    "doc_id": "106846940",
+    "opened": false
+   },
+   {
+    "id": "F135",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106846941",
+    "opened": false
+   },
+   {
+    "id": "F136",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 05, 2026.",
+    "doc_id": "106846942",
+    "opened": false
+   },
+   {
+    "id": "F137",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Appointment — Appointment of Mr. Chandan Singh as Additional/ Whole Time Director of the company w.e.f. November 05, 2026.",
+    "doc_id": "106846998",
+    "opened": false
+   },
+   {
+    "id": "F138",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Sale or disposal — Sale or disposal",
+    "doc_id": "106847137",
+    "opened": true
+   },
+   {
+    "id": "F139",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Others — fund raising.",
+    "doc_id": "106847175",
+    "opened": false
+   },
+   {
+    "id": "F140",
+    "kind": "filing",
+    "date": "2026-11-05",
+    "title": "Press Release — a press release dated November 05, 2026, titled \"Ceigall India Limited reports Q2 and H1 FY27 Financial Performance\".",
+    "doc_id": "106847382",
+    "opened": true
+   },
+   {
+    "id": "F141",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Acquisition — Acquisition",
+    "doc_id": "106876662",
+    "opened": true
+   },
+   {
+    "id": "F142",
+    "kind": "filing",
+    "date": "2026-12-07",
+    "title": "Resignation — Resignation of Mr. Kapil Aggarwal as Chief Financial Officer of the company w.e.f. December 12, 2026.",
+    "doc_id": "106880362",
+    "opened": false
+   },
+   {
+    "id": "F143",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106887109",
+    "opened": false
+   },
+   {
+    "id": "F144",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Press Release — a press release dated December 15, 2026, titled \"\"Ceigall India Commissions 23 MW of Solar Capacity in Maharashtra, Takes Aggregate Commissioned Capacity to 33 MW\".\".",
+    "doc_id": "106887112",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ceigall India is an infrastructure construction company. Its main work is building highways, expressways, elevated corridors, bridges, tunnels and metro viaducts, either on fixed-price EPC contracts or as a developer of hybrid-annuity (HAM) road projects. Its customers are mainly NHAI, MoRTH and state agencies. Consolidated revenue was ₹4,022 crore in FY26 and ₹1,992 crore in H1 FY27. The documents give no revenue split by segment, apart from about ₹143 crore of renewables revenue in FY27 so far. The ₹22,681 crore order book at 30 September 2026 was 55% roads and highways, 21% transmission and distribution, 16% renewable energy, 4% metro and 3% industrial infrastructure.",
+  "new": [
+   {
+    "name": "Solar, solar-plus-battery and battery storage projects as owner-developer",
+    "kind": "business_line",
+    "what": "Ceigall has won tariff-based projects that it will build, own and operate. They are 337 MW of solar in Maharashtra (MSKVY 2.0), 130 MW of solar under PM KUSUM-C in Madhya Pradesh, a 220 MW solar-plus-battery park at Morena, and 150 MW of standalone battery storage in Punjab. Power purchase agreements are signed for the Maharashtra, KUSUM and Morena projects. 33 MW has been commissioned in Maharashtra, ahead of schedule. This is the company's first operating-asset business outside roads, and management names it the main driver of FY27 growth.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Projects won in FY26 (first half of FY26 and later); first 5 MW commissioned on 31 August 2026; 33 MW commissioned by 15 December 2026.",
+    "numbers": {
+     "revenue_cr": 143,
+     "revenue_period": "FY27 to date, as stated on the Q2 FY27 call (likely H1 FY27)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 3684,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "renewable sector contributing close to 20% to 25% of the total revenue (FY27 guidance, May 2026)",
+     "market": null
+    },
+    "numbers_note": "The order book figure is the 'Renewables Cumulative Value: INR 36,840 Million' on the Q2 FY27 slide (₹3,684 crore). Project values from the order book table are: Morena ₹1,487.5 crore, 190 MW Maharashtra ₹731.4 crore, 147 MW Maharashtra ₹565.9 crore, MP KUSUM ₹524.3 crore and Punjab BESS ₹375 crore. Equity needed for solar was stated as about ₹810 crore (February 2026).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Management guided renewables at 20–25% of FY27 revenue. The renewables order book of about ₹3,684 crore equals roughly 84% of trailing sales of ₹4,370 crore and is to be executed over about two years. The ₹143 crore booked so far is about 7% of H1 consolidated revenue of ₹1,992 crore, so the guided share has not yet been reached.",
+    "earnings_effect": "Management says renewables carry healthy margins and helped lift consolidated EBITDA margin to 17% in Q2 FY27. Commissioning ahead of schedule earns incentives. The projects also need equity investment (about ₹810 crore for solar per the February 2026 call).",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Yes, this year, renewable is basically the key factor. We have achieved a turnover of almost INR143 crores in renewable sector, which was not there last year."
+     },
+     {
+      "doc": "T3",
+      "quote": "For Financial Year '27, we are guiding 15% minimum revenue growth with renewable sector contributing close to 20% to 25% of the total revenue, further building up our diversification."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are getting healthy margins in renewables and transmission, which has resulted into the improvements of the EBITDA."
+     }
+    ],
+    "watch": "The largest project, Morena (₹1,487.5 crore), cannot start until the state builds a transmission line, and management said a start this year 'looks tough'."
+   },
+   {
+    "name": "Power transmission concessions (Velgaon substation and Lakadia–Jam Khambhaliya–Jamnagar line)",
+    "kind": "business_line",
+    "what": "Ceigall won two tariff-based transmission concessions from REC Power Development. It has acquired the project companies for both. Velgaon is a 400/220 kV substation in Maharashtra and is 19.8% complete. Lakadia–Jam Khambhaliya–Jamnagar covers 765/400 kV substations and about 300 km of lines in Gujarat, with 36 months of construction followed by 35 years of operation. The Lakadia project alone is larger than a year of the company's sales.",
+    "newness": "new_to_company",
+    "stage": "first_orders",
+    "since": "Velgaon LOI 23 November 2025; Lakadia LOI 3 September 2026; Lakadia project company acquired 12 October 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 4907,
+     "order_value_cr": 5700,
+     "capex_cr": null,
+     "target": "we are targeting to start it before March ‘31. That's a little aggressive",
+     "market": null
+    },
+    "numbers_note": "The documents give different values for Lakadia: ₹5,700 crore including GST (T1 opening remarks and P1 slide), ₹5,300 crore including GST (T1 Q&A and the 3 September 2026 press release), and ₹4,500 crore in the order book table. The order book figure is the P1 T&D 'Project Value: INR 49,068 Million'. Stated annual transmission charges are ₹608.7 crore for Lakadia and ₹58.5 crore for Velgaon (T5).",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The ₹4,500 crore Lakadia order book value, built over 36 months, averages about ₹1,500 crore a year against trailing sales of ₹4,370 crore. Construction has not started, so the ramp-up within three years is uncertain. Transmission is already 21% of the order book.",
+    "earnings_effect": "Management says transmission carries healthy margins. After construction it gives a 35-year stream of annual transmission charges of ₹608.7 crore (Lakadia). It needs equity investment through the project companies.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We received the letter of intent from REC Power Development and Consultancy Limited for the development of Lakadia-Jam Khambhaliya-Jamnagar transmission project in Gujarat, which is a project of approximately INR5,700 crores, including GST."
+     },
+     {
+      "doc": "P1",
+      "quote": "Creates long-term revenue visibility through annual transmission charges of INR 6,087 Million"
+     },
+     {
+      "doc": "T1",
+      "quote": "INR5,300 crores is including the GST, and we are targeting to start it before March ‘31. That's a little aggressive, but we are trying to do that."
+     }
+    ],
+    "watch": "Construction has not begun. The project value is stated inconsistently. This is the company's first large transmission build and its equity needs are heavy."
+   },
+   {
+    "name": "Northeast entry: NH-913 Frontier Highway in Arunachal Pradesh",
+    "kind": "geography",
+    "what": "Through joint ventures in which it holds 74% or 70%, Ceigall won six EPC packages on the Frontier Highway in Arunachal Pradesh. Together they cover about 278 km and are worth about ₹3,128 crore. This is a new state and terrain for the company. None of the packages had started by September 2026.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "L1 positions from March 2026; LOAs received 17–24 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 3128,
+     "order_value_cr": 3128,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹3,128 crore is the T1 figure and matches the order book table (₹31,284 million). The press releases give ₹2,423.70 crore for five packages plus ₹704.70 crore for Lada–Sarli. Values appear to be total JV values, not Ceigall's share.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "₹3,128 crore over a 48-month construction period averages about ₹780 crore a year, around 18% of trailing sales of ₹4,370 crore, before adjusting for the JV partners' 26–30% share.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Through our joint venture, we secured five packages for NH 913 Frontier Highway in Arunachal Pradesh, aggregating approximately INR3,128 crores and spanning around 278 kilometers."
+     },
+     {
+      "doc": "F103",
+      "quote": "48 Month Construction Period & 05 Year Maintenance Period"
+     }
+    ],
+    "watch": "Execution in remote mountain terrain through JVs is unproven for these packages, and partners' shares reduce Ceigall's portion."
+   },
+   {
+    "name": "Industrial infrastructure (Aerotropolis roads, Bulk Drug Park)",
+    "kind": "customer_class",
+    "what": "Ceigall has item-rate contracts from state industrial and development bodies. These are internal roads at Aerotropolis S.A.S. Nagar for GMADA (₹431.4 crore) and the Una Bulk Drug Park for HPSIDC (₹190.7 crore in the order book; ₹225 crore per the press release). Both are in early execution.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Won in H1 FY26; Bulk Drug Park LOA 20 August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 604,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "₹604 crore is the P1 'Cumulative Value: INR 6,036 Million'. GMADA is 2.3% complete and Una is 4.4% complete.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "About ₹604 crore of orders, executed over two to three years, is roughly ₹200–300 crore a year against sales of ₹4,370 crore. Industrial infrastructure is 3% of the order book.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "followed by transmission and distribution at 21%, renewable energy at 16%, metro projects at 4%, and industrial infrastructure projects at 3%."
+     }
+    ],
+    "watch": "The segment is small and both projects are barely started."
+   },
+   {
+    "name": "Wind-farm balance-of-plant work for a private developer",
+    "kind": "customer_class",
+    "what": "Ceigall received two EPC work orders from Purvah Green Power for the Ralla wind project in Andhra Pradesh. One is civil balance-of-plant (₹150.8 crore, 37% done) and the other is a 220 kV line (₹101.7 crore). This is a private renewable developer as a customer, in a new state.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Work orders dated 23 March 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": 197,
+     "order_value_cr": 252.5,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "Values are from the P1 order book table (₹1,508 million and ₹1,017 million; balances ₹949 million and ₹1,017 million).",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The total value of ₹252.5 crore is spread over a short project, so it is about 2% or less of annual sales of ₹4,370 crore. No repeat orders are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Civil BOP works for the Ralla Project"
+     }
+    ],
+    "watch": "It is a single customer and a single project, with no stated follow-on pipeline."
+   },
+   {
+    "name": "Overseas expansion via Singapore and Dubai subsidiaries",
+    "kind": "geography",
+    "what": "Ceigall incorporated Ceigall Global Pte. Ltd. in Singapore (November 2025) and a step-down subsidiary in Dubai (February 2026). It appointed a CEO for international business and bid for a Romanian highway (about ₹13,000 crore) and Dubai projects. No overseas award is reported.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Board approval 11 November 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We should target at least 10 to 15% coming from international.",
+     "market": null
+    },
+    "numbers_note": "The 10–15% target refers to order inflow (February 2026). By August 2026 management had become more cautious.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "There are no wins and no revenue. The only figure is a February 2026 aspiration for 10–15% of order inflow, which was later tempered.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "We should target at least 10 to 15% coming from international."
+     },
+     {
+      "doc": "T2",
+      "quote": "So, we are very conservative going global. We have quoted few tenders; one was in Romania and few in Dubai. Because of this war situation, we are a little more conservative now, and our order book is robust in India."
+     }
+    ],
+    "watch": "There is nothing won yet, and management has slowed the push because of conflict in the region."
+   },
+   {
+    "name": "Stone-block mining lease in Bihar",
+    "kind": "business_line",
+    "what": "Ceigall won, as H1 bidder, and then received an LOI for the allotment and leasing of stone blocks in Nawada district, Bihar, through an e-reverse auction run by the state mines department. The documents give no value and no plan.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "H1 bidder 7 September 2026; LOI 28 September 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No value, volume or use is stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F124",
+      "quote": "Ceigall India Limited (‘CIL’) has received the Letter of Intent dated 28th September 2026 by way of email on 29th September 2026, for the Project"
+     }
+    ],
+    "watch": "It is unclear whether this is for in-house aggregate supply or for sale, and what it is worth."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-09-03",
+    "what": "Lakadia–Jam Khambhaliya–Jamnagar transmission system (765/400 kV substations, about 300 km of lines), tariff-based",
+    "customer": "REC Power Development and Consultancy Ltd",
+    "value_cr": 5700,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "We received the letter of intent from REC Power Development and Consultancy Limited for the development of Lakadia-Jam Khambhaliya-Jamnagar transmission project in Gujarat, which is a project of approximately INR5,700 crores, including GST."
+   },
+   {
+    "date": "2026-08-19",
+    "what": "Five EPC packages on NH-913 Frontier Highway, Arunachal Pradesh, through JVs",
+    "customer": "MoRTH",
+    "value_cr": 2423.7,
+    "new_segment": false,
+    "doc": "F105",
+    "quote": "Fifth LOA on NH-913 (Frontier Highway) received, taking the Company's cumulative wins on the corridor in two days to ₹2,423.70 crore"
+   },
+   {
+    "date": "2026-02-11",
+    "what": "Sahebganj–Areraj–Bettiah four-laning, HAM, Bihar",
+    "customer": "NHAI",
+    "value_cr": 2160,
+    "new_segment": false,
+    "doc": "T3",
+    "quote": "One of the key highlights for the year was the LOA of Sahebganj–Areraj–Bettiah corridor, which remains the biggest project, single biggest project Ceigall has received till date. The total project cost is INR2,160 crores."
+   },
+   {
+    "date": "2026-06-30",
+    "what": "220 MW solar-plus-battery project at Morena Solar Park; PPA signed",
+    "customer": "Rewa Ultra Mega Solar Ltd",
+    "value_cr": 1700,
+    "new_segment": true,
+    "doc": "F085",
+    "quote": "The tariff-based project, valued at approximately ₹1,700 crore (including GST), combines solar power generation with Battery Energy Storage Systems (BESS)"
+   },
+   {
+    "date": "2025-12-27",
+    "what": "Indore–Ujjain greenfield highway, HAM",
+    "customer": "Madhya Pradesh Road Development Corporation",
+    "value_cr": 1089,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We secured a highway construction projects valued at approximately INR1,089 crores BPC for Indore-Ujjain greenfield access control highway in Madhya Pradesh under HAM."
+   },
+   {
+    "date": "2026-05-01",
+    "what": "Jaipur Metro Phase-II elevated viaduct and ten stations (JV, 74% Ceigall); value ₹778 crore per the order book table",
+    "customer": "Jaipur Metro Rail Corporation",
+    "value_cr": 778,
+    "new_segment": false,
+    "doc": "F061",
+    "quote": "has received the Letter of Acceptance (LOA) on 1st May 2026 from Jaipur Metro Rail Corporation Ltd, issued vide its letter dated 30th April 2026."
+   },
+   {
+    "date": "2026-08-24",
+    "what": "Lada–Sarli section of NH-913, EPC (JV 74%)",
+    "customer": "MoRTH",
+    "value_cr": 704.7,
+    "new_segment": false,
+    "doc": "F109",
+    "quote": "Ceigall India Strengthens Arunachal Pradesh Footprint with ₹704.70 Crore Frontier"
+   },
+   {
+    "date": "2026-03-27",
+    "what": "Ambala–Chandigarh–Zirakpur 6-lane spur, HAM, Punjab",
+    "customer": "NHAI",
+    "value_cr": 603,
+    "new_segment": false,
+    "doc": "F055",
+    "quote": "Ceigall India Limited Wins Rs 603-Crore NHAI Contract for 6-Lane Spur Project in Punjab"
+   },
+   {
+    "date": "2025-12-22",
+    "what": "130 MW solar under PM KUSUM-C in Madhya Pradesh; value ₹524 crore per the Q2 FY27 order book table",
+    "customer": "Madhya Pradesh Urja Vikas Nigam Ltd",
+    "value_cr": 524,
+    "new_segment": true,
+    "doc": "F013",
+    "quote": "Company has received Multiple Letter of Award (LOA) from Madhya Pradesh Urja Vikas Nigam Ltd. (MPUVNL) for Solar PV based Power Plants (SPP) for solar photovoltaic power generating stations for an aggregate capacity of 130 MW (AC)."
+   },
+   {
+    "date": "2025-11-23",
+    "what": "400/220 kV Velgaon GIS substation, tariff-based; value ₹406.8 crore per the order book table",
+    "customer": "REC Power Development and Consultancy Ltd",
+    "value_cr": 406.8,
+    "new_segment": true,
+    "doc": "F007",
+    "quote": "has received Letter of Intent Ref. No: RECPDCL/TBCB/Velgaon/2025-26/2898 dated 23rd November 2025 from REC Power Development and Consultancy Limited"
+   }
+  ],
+  "order_book": {
+   "value_cr": 22681,
+   "as_of": "2026-09-30",
+   "doc": "T1",
+   "quote": "As on September 30, 2026, our order book stood at INR22,681 crores, providing a strong execution visibility over the coming years."
+  },
+  "partnerships": [
+   {
+    "date": "2026-10-12",
+    "kind": "acquisition",
+    "with": "REC Power Development and Consultancy Ltd",
+    "what": "Bought 100% of Jam Khambhaliya Jamnagar Power Transmission Ltd, the project company for the Lakadia transmission project",
+    "opens": "Large-scale inter-state transmission ownership",
+    "value_cr": null,
+    "doc": "F126",
+    "quote": "has today entered into Share Purchase Agreement with REC Power Development and Consultancy Limited for acquiring 100% equity shares of Jam Khambhaliya Jamnagar Power Transmission Limited (“JKJTL”)."
+   },
+   {
+    "date": "2026-01-09",
+    "kind": "acquisition",
+    "with": "REC Power Development and Consultancy Ltd",
+    "what": "Bought 100% of Velgaon Power Transmission Ltd, the project company for the Velgaon substation",
+    "opens": "The first transmission concession",
+    "value_cr": null,
+    "doc": "F022",
+    "quote": "the Company has today entered into Share Purchase Agreement with REC Power Development and Consultancy Limited for acquiring 100% equity shares of Velgaon Power Transmission Limited (“VPTL”)."
+   },
+   {
+    "date": "2026-03-11",
+    "kind": "joint_venture",
+    "with": "Sushee Infra & Mining Ltd",
+    "what": "74:26 JV that won five NH-913 Frontier Highway packages",
+    "opens": "Arunachal Pradesh and the Northeast",
+    "value_cr": null,
+    "doc": "F042",
+    "quote": "Ceigall India Limited (‘CIL’) jointly with Sushee Infra & Mining Limited (‘SIML’) [CIL – 74% & SIML – 26% share in JV] has emerged as the L1 bidder"
+   },
+   {
+    "date": "2026-03-16",
+    "kind": "joint_venture",
+    "with": "Rajinder Infrastructure Pvt Ltd",
+    "what": "70:30 JV that won the Bile–Migging package of NH-913",
+    "opens": "Arunachal Pradesh",
+    "value_cr": 274.08,
+    "doc": "F045",
+    "quote": "Ceigall India Limited (‘CIL’) jointly with Rajinder Infrastructure Private Limited (‘RIPL’) [CIL – 70% & RIPL – 30% share in JV] has emerged as the L1 bidder"
+   },
+   {
+    "date": "2026-01-16",
+    "kind": "joint_venture",
+    "with": "SAM India Builtwell Pvt Ltd",
+    "what": "74:26 JV for the Jaipur Metro Phase-II viaduct and stations",
+    "opens": "A third metro project and Rajasthan",
+    "value_cr": 778,
+    "doc": "F027",
+    "quote": "CIL has 74% share and SAM has 26% share in Joint Venture for this project."
+   },
+   {
+    "date": "2026-06-04",
+    "kind": "partnership",
+    "with": "Neo Infra Income Opportunity Fund (Neo Alternative Asset Managers)",
+    "what": "Sale of 100% of the completed Malout–Abohar–Sadhuwali HAM asset; this is a divestment",
+    "opens": "A capital-recycling route for completed HAM assets; Bathinda–Dabwali and Jalbehra–Shahbad are to follow",
+    "value_cr": 177,
+    "doc": "F076",
+    "quote": "Transaction valued at approximately ₹177 crore, marking a strategic asset divestment"
+   },
+   {
+    "date": "2026-09-11",
+    "kind": "joint_venture",
+    "with": "Not stated",
+    "what": "Board approved subscribing to 49% of a JV company yet to be incorporated",
+    "opens": "Not stated",
+    "value_cr": null,
+    "doc": "F120",
+    "quote": "investment by way of subscription 49% equity in the Joint Venture Company (proposed to be incorporated)."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "MoRTH notifications allow monthly billing instead of milestone billing, which eases cash flow",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "Earlier, we used to achieve the milestone and get the payment, with this we can get a monthly payment also."
+   },
+   {
+    "condition": "Tighter technical and financial bid-eligibility norms favour larger, established contractors",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "The tightening of the technical and the financial eligibility norms in the bidding process, higher net worth requirement, additional performance securities, and the greater emphasis on the PPP projects continue to favour established players with the proven execution capabilities and credentials."
+   },
+   {
+    "condition": "Cost escalation is now compensated monthly rather than quarterly",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T3",
+    "quote": "The increased cost is already compensated by the department; they already come up with the circular for compensating the escalation part and earlier it was linked to 3 months and now it has been linked to monthly basis."
+   },
+   {
+    "condition": "NHAI project pipeline of about ₹2 lakh crore",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "And overall the pipeline of NHAI is close to INR2 lakh crores."
+   },
+   {
+    "condition": "HAM projects pay only part of the cost during construction, which absorbs working capital; consolidated operating cash flow was negative in H1 FY27",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "If you look at the consolidated cash flow, we are only getting 40% payment from the NHAI."
+   }
+  ],
+  "summary": "The genuinely new parts of Ceigall are its moves from road contracting into owning and building energy assets. The first is solar, solar-plus-battery and battery storage projects, with about ₹3,684 crore of orders and 33 MW already commissioned. The second is power transmission: the Velgaon substation plus the ₹5,300–5,700 crore Lakadia line. Transmission is now 21% and renewables 16% of a ₹22,681 crore order book. Renewables produced only about ₹143 crore of revenue so far in FY27, around 7% of H1 sales, against management's 20–25% guidance for the year. Transmission has not yet produced material revenue. On the stated order values, renewables and transmission could each reach 10–25% of sales within about three years, and management credits them with lifting consolidated EBITDA margin to 17% in Q2. They also bring 25–35-year annuity-type income. A new Northeast highway book of ₹3,128 crore (through JVs), small industrial and wind balance-of-plant contracts, and a stone-mining LOI widen the base. Overseas bidding has produced no wins. What remains unproven: the Morena and Lakadia start dates are uncertain, the energy projects need heavy equity, HAM working capital keeps operating cash flow negative, and margins well above the 11–12.5% guidance have yet to show they can be sustained.",
+  "nothing_new_because": null
+ }
+}

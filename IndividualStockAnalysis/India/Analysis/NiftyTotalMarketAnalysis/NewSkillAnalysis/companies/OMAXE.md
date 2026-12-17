@@ -190,6 +190,8 @@ From the documents:
 - *annual report, year to 31 Mar 2026* — “Equity inflows and debt financing in real estate scaled a new peak with y-o-y growth of 25% and 43%, respectively, in 2025.”
 - *annual report, year to 31 Mar 2026* — “Also, rising interest rates often increase the finance costs, impairing profitability.”
 
+**Across the industry** (Residential, Commercial Projects): of the 34 other companies read, 94% have a condition working for them that is at least moderate.
+
 ## Management
 
 *This company is outside the ManagementChange skill's universe; what follows is read from its filings' own words by patterns, and is less sure.*
@@ -216,11 +218,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 53 | 1 × 47 + 0.3 × 15 + 0.15 × 15 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 25 | a new chief financial officer |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **45** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **54** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **0** | 30% of the rating |
-| **Rating** | **25 — E** |  |
+| **Rating** | **30 — D** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

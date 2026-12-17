@@ -213,14 +213,16 @@ From the documents:
 - *call of 12 Nov 2026* — “some of that demand from the U.S. may get directed towards India”
 - *call of 12 Nov 2026* — “Gaurav, we have seen some softness in customer upgrades. I think entry-level smartphone prices have gone up substantially, and shipments have slowed”
 
+**Across the industry** (Telecom - Cellular & Fixed line services): of the 4 other companies read, 100% have a condition working for them that is at least moderate.
+
 ## Management
 
-*From the ManagementChange skill (its run of 26 Nov 2026, covering 26 Nov 2025 to 26 Nov 2026): each change was read from the filings and its quote checked there.*
+*From the ManagementChange skill (its run of 17 Dec 2026, covering 17 Dec 2025 to 17 Dec 2026): each change was read from the filings and its quote checked there.*
 
 | Announced | What | The change | Counts |
 |---|---|---|---:|
 | 18 Dec 2025 | MD & CEO: effective | Shashwat Sharma takes over from Gopal Vittal (internal); Managing Director & CEO (Airtel India). moved to another role in the company or group | 80 |
-| 18 Dec 2025 | CFO: effective | Akhil Garg takes over from Soumen Ray (internal); Chief Financial Officer (Airtel India) and KMP. moved to another role in the company or group | 25 |
+| 18 Dec 2025 | CFO: effective | Akhil Garg takes over from Soumen Ray (internal); Chief Financial Officer (Airtel India). moved to another role in the company or group | 25 |
 
 From the filings: “Following a well -structured and successful transition process, Gopal will be succeeded by Shashwat Sharma as MD and CEO of Bharti Airtel India on the 1st of January 2026.”
 
@@ -244,11 +246,11 @@ The rating comes after the findings and is built from them by fixed tables; the 
 |---|---:|---|
 | 1a. New business and products | 59 | 1 × 50 + 0.3 × 22 + 0.15 × 19 (each: the size it can reach × its stage × how new it is) |
 | 1b. A new management | 80 | a new chief executive from inside |
-| 1c. New industry conditions | 36 | its strongest tailwind, and the breadth across its industry |
-| **1. Something new** | **68** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
+| 1c. New industry conditions | 62 | its strongest tailwind, and the breadth across its industry |
+| **1. Something new** | **72** | the best of the three counts 60%, the second 25%, the third 15%; 55% of the rating |
 | **2. Newer company** | **0** | 15% of the rating |
 | **3. New high off a proper base** | **16** | 30% of the rating |
-| **Rating** | **42 — C** |  |
+| **Rating** | **45 — C** |  |
 
 ---
 *What is new was read from the company's own documents by a reading model. Every quote above was found again in the document it is said to come from; the judgements of size and stage are the model's, from those documents alone. Method: [the report](../NEW_REPORT.md).*

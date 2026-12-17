@@ -1,0 +1,957 @@
+{
+ "symbol": "KAJARIACER",
+ "stamp": "4b485fad16e1a4de93cfd8278d229477",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:21:33",
+ "usage": {
+  "input": 103104,
+  "output": 11097,
+  "seconds": 90
+ },
+ "cost_usd": 0.6343559999999999,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5337.0,
+   "sales_prev_ttm_cr": 4667.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1468.0,
+   "sales_growth_latest_quarter": 0.23777403035413158,
+   "opm_pct": 20.0,
+   "industry": "Ceramics",
+   "broad_industry": "Consumer Durables",
+   "market_value_rank": 382
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106835042",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106722323",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106613344",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106515617",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-12-27",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106479689",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-08",
+    "title": "Updates — In terms of SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025, please find enclosed herewith the report received from MCS Share Transfer Agent Limited, the Registrar and Share Transfer Agent of the Company on re-lodgement of transfer requests of physical shares.",
+    "doc_id": "106463244",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — We enclose herewith Disclosures pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) as Annexure-B.",
+    "doc_id": "106469483",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — We enclose herewith Disclosures pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) as Annexure-B.",
+    "doc_id": "106469484",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-16",
+    "title": "Appointment — We enclose herewith Disclosures pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) as Annexure-B.",
+    "doc_id": "106469485",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Appointment — The Board of Directors of the Company has approved the appointment of Mr. Hitesh Sohanlal Jain as an Additional Director in the capacity of Non-executive Independent Director of the Company for a period of five consecutive years to be effective from December 19, 2025, subject to approval of the members of the Company",
+    "doc_id": "106471320",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-18",
+    "title": "Appointment — The Board of Directors of the Company has approved the appointment of Mr. Pradeep Udhas as an Additional Director in the capacity of Non-executive Independent Director of the Company for a period of five consecutive years to be effective from December 19, 2025, subject to approval of the members of the Company.",
+    "doc_id": "106471321",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Resignation — Resignation of Mr BHUPENDRA G. VYAS as COO (MARKETING) of the company w.e.f. December 19, 2025.",
+    "doc_id": "106472357",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2025-12-19",
+    "title": "Fraud/Default/Arrest — Reporting of Fraud in Step-down wholly-owned subsidiary of the Company",
+    "doc_id": "106472645",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-01-07",
+    "title": "Updates — In terms of SEBI Circular No. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/97 dated July 2, 2025, please find enclosed herewith the report received from MCS Share Transfer Agent Limited, the Registrar and Share Transfer Agent of the Company on re-lodgement of transfer requests of physical shares.",
+    "doc_id": "106490469",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — Outcome of the Board Meeting held today and announcements pursuant to the SEBI (LODR) Regulations, 2015.",
+    "doc_id": "106513094",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Outcome of Board Meeting — The Board of Directors has approved the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter/nine months ended December 31, 2025.",
+    "doc_id": "106513104",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — 1. The Board has approved acquisition of 2,500 equity shares of Kajaria Adhesive Private Limited. 2. The Board has approved acquisition of 9,50,000 equity shares of Kajaria Surfaces Private Limited.",
+    "doc_id": "106513109",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Retirement — The Board has approved the superannuation of Mr. Ram Chandra Rawat from the services as the COO (A&T) & Company Secretary, Compliance Officer, Key Managerial Personnel and Senior Management of the Company of the Company with effect from the close of working hours of March 31, 2026.",
+    "doc_id": "106513116",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Appointment — The Board has approved the appointment of Mr. Vinit Kumar as the Company Secretary, designated as the General Counsel & Company Secretary, Compliance Officer, Key Managerial Personnel and Senior Management of the Company with effect from April 1, 2026.",
+    "doc_id": "106513126",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "General Updates — The Board has approved the re-constitution of the Operating Committee of the Company authorised for the purpose of determining materiality of events or information and for making disclosures to the Stock Exchange(s)",
+    "doc_id": "106513134",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Press Release — Pursuant to the provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed an Investors Release dated January 30, 2026, specifying the summary of financial performance and other developments for the quarter/nine months ended December 31, 2025.",
+    "doc_id": "106513162",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-01-30",
+    "title": "Updates — In continuation of our letter dated December 29, 2025, regarding Closure of Trading Window, we wish to inform you that pursuant to the Company s Code of Conduct for Prevention of Insider Trading read with the SEBI (Prohibition of Insider Trading) Regulations, 2015, the Trading Window for dealing in the Securities of the Company shall be opened after expiry of forty-eight (48) hours from the announ",
+    "doc_id": "106513165",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Change in Management — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors ( Board ) of Company, through Circular Resolution passed today, have approved the appointment of Mr. Ashish Goel as the Senior Management Personnel, designated as Chief Human Resources Officer ( CHRO ), of the Company with effect from February 13, 2026.Consequent to the change in the reporting ",
+    "doc_id": "106531689",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-02-18",
+    "title": "General Updates — Pursuant to the provisions of the Listing Regulations and in continuation of our letter dated January 30, 2026 regarding the acquisition of 2,500 equity shares of Kajaria Adhesive Private Limited ( KAPL ), we wish to inform you that the Company has acquired 2,500 (i.e. 25%) equity shares of KAPL on February 18, 2026. Consequently, KAPL has become a wholly-owned subsidiary of the Company.",
+    "doc_id": "106539315",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106554845",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Appointment — Appointment of Mr HITESH SOHANLAL JAIN as Non- Executive Independent Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106556841",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "Appointment — Appointment of Mr PRADEEP UDHAS as Non- Executive Independent Director of the company w.e.f. December 19, 2025.",
+    "doc_id": "106556842",
+    "opened": false
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-03-23",
+    "title": "Appointment — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors ( Board ) of the Company, through Circular Resolution passed today, have approved the appointment of Mr. Siddharth Parida as the Senior Management Personnel, designated as the Chief Marketing Officer ( CMO ), of the Company with effect from March 25, 2026.",
+    "doc_id": "106564083",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-03-25",
+    "title": "General Updates — Pursuant to the provisions of the Listing Regulations and in continuation of our letter dated January 30, 2026 regarding the acquisition of 9,50,000 equity shares of Kajaria Surfaces Private Limited ( Kajaria Surfaces ), we wish to inform you that the Company has acquired 9,50,000 (i.e. 10%) equity shares of Kajaria Surfaces. Consequently, Kajaria Surfaces has become a wholly-owned subsidiary of t",
+    "doc_id": "106566503",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Details of Company Secretary and Compliance Officer'.",
+    "doc_id": "106577134",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-04-02",
+    "title": "General Updates — Pursuant to the provisions of Regulation 30 of the Listing Regulations, we wish to inform you that Kajaria Ramesh Tiles Limited, Nepal, joint venture of the Company has incorporated a wholly-owned subsidiary company namely K.R. Industries Private Limited in Nepal.Details pursuant to Regulation 30 of the Listing Regulations are given in Annexure-A.",
+    "doc_id": "106578764",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "Change in Management — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors ( Board ) of the Company, through Circular Resolution passed today, have approved the appointment of Mr. Ipininder Singh as the Senior Management Personnel, designated as the Group Chief Digital and Information Officer ( CDIO ), of the Company with effect from April 23, 2026.Consequent to the c",
+    "doc_id": "106595554",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting as per attachment",
+    "doc_id": "106605608",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Outcome of Board Meeting — Board approves Buyback of equity shares of the Company",
+    "doc_id": "106605620",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Disclosure under Regulation 30; 1. Appointment of EY as internal Auditor 2. Approved expansion at manufacturing facility at Srikalahasti AP 3. Approved subscription of 4.50 Crores preference shares of Kerovit Global Private Limited 4. Approved acquisition of 44,11,764 CCPS of Kajaria Bathware Private Limited 5. Approval of Buyback of equity shares of the Company.",
+    "doc_id": "106605623",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Buyback — Board approves Buyback of equity shares of the Company",
+    "doc_id": "106605624",
+    "opened": false
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "General Updates — Board recommended Final Dividend",
+    "doc_id": "106605629",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Appointment — Appointment of M/s Ernst & Young LLP as Internal Auditor of the company w.e.f. April 01, 2026.",
+    "doc_id": "106605635",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release — Pursuant to the provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith an Investors Release dated April 30, 2026, specifying the summary of financial performance and other developments for the quarter/year ended March 31, 2026.",
+    "doc_id": "106605656",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — In continuation of our letter dated March 25, 2026, regarding intimation of closure of Trading Window, we wish to inform you that pursuant to the Company s Code of Conduct for Prevention of Insider Trading read with the SEBI (Prohibition of Insider Trading) Regulations, 2015, the Trading Window for dealing in the Securities of the Company shall be opened after expiry of forty-eight (48) hours from",
+    "doc_id": "106605662",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Press Release (Revised) — This is with reference to our letter dated April 30, 2026 titled as Investor Release .In this regard, we wish to inform you that figures of the debtors and inventory as on March 31, 2026 mentioned in Working Capital on page no. 9, have been inter-changed inadvertently. Hence, we are enclosing the revised Investor Release and the same is uploaded on the Company s website also.",
+    "doc_id": "106605841",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-04-30",
+    "title": "Updates — ' Disclosure pursuant to the SEBI s Circular No. SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/172 dated October 19, 2023'.",
+    "doc_id": "106606577",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-05-20",
+    "title": "General Updates — Disclosure pursuant to the provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106631244",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation — Change in Senior Management of the Company",
+    "doc_id": "106637966",
+    "opened": false
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106638031",
+    "opened": false
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-05-24",
+    "title": "Appointment — Appointment of Mr Parag Goel as President Operations - Gailpur Plant of the company w.e.f. May 26, 2026.",
+    "doc_id": "106638355",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "General Updates — Additional details with respect to the disclosure submitted under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 regarding change in Senior Management of the Company",
+    "doc_id": "106638999",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — Results & Scrutinisers report",
+    "doc_id": "106670708",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Public Announcement - Buyback of Shares — Submission of Public Announcement and Shareholders Resolution for Buyback of Equity Shares of Kajaria Ceramics Limited ( Company ) through tender offer",
+    "doc_id": "106673799",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Buyback — the Letter of Offer for Buyback of equity shares of the Company",
+    "doc_id": "106682974",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-07-20",
+    "title": "Post Buyback Public Announcement — Post-Buyback public announcement regarding Buyback of Equity Shares of Kajaria Ceramics Limited by way of tender offer from existing shareholders pursuant to the provisions of the Securities and Exchange Board of India (Buy-back of Securities) Regulations, 2018 and the Companies Act, 2013",
+    "doc_id": "106703242",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-07-22",
+    "title": "Closure of Buy Back — Completion of extinguishment of 21,50,000 (Twenty-One Lacs Fifty Thousand) Equity Shares of Re. 1/- each of Kajaria Ceramics Limited ( Company ) and reconciliation of the Share Capital of the Company",
+    "doc_id": "106706513",
+    "opened": false
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Resignation — Change in Senior Management of the Company",
+    "doc_id": "106712209",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-07-27",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106712258",
+    "opened": false
+   },
+   {
+    "id": "F050",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Outcome of Board Meeting — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors of the Company at their meeting held today, commenced at 1:00 p.m. and concluded at 2:05 p.m., have, inter-alia, considered and:1. Approved the Unaudited Financial Results (Standalone and Consolidated) of the Company for the quarter ended June 30, 2026.The Unaudited Financial Results (Standalon",
+    "doc_id": "106718969",
+    "opened": false
+   },
+   {
+    "id": "F051",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Capacity addition — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors of the Company at their meeting held today, commenced at 1:00 p.m. and concluded at 2:05 p.m., have, inter-alia, considered and approved expansion of the manufacturing facility of the Company at Gailpur (Rajasthan) by increasing annual production capacity of 11 MSM tiles.",
+    "doc_id": "106718978",
+    "opened": true
+   },
+   {
+    "id": "F052",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "General Updates — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Board of Directors of the Company at their meeting held today, commenced at 1:00 p.m. and concluded at 2:05 p.m., have, inter-alia, considered and approved investment upto Rs. 12.15 crores in equity shares of Sunsure Solarpark Fourty Three Private Limited for solar and wind power captive consumption as required u",
+    "doc_id": "106718983",
+    "opened": true
+   },
+   {
+    "id": "F053",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Press Release — Pursuant to the provisions of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, please find enclosed herewith an Investors Release dated July 31, 2026, specifying the summary of financial performance and other developments for the quarter ended June 30, 2026.",
+    "doc_id": "106719013",
+    "opened": true
+   },
+   {
+    "id": "F054",
+    "kind": "filing",
+    "date": "2026-07-31",
+    "title": "Updates — In continuation of our letter dated June 26, 2026, regarding Closure of Trading Window, we wish to inform you that pursuant to the Company s Code of Conduct for Prevention of Insider Trading read with the SEBI (Prohibition of Insider Trading) Regulations, 2015, the Trading Window for dealing in the Securities of the Company shall be opened after expiry of forty-eight (48) hours from the announceme",
+    "doc_id": "106719022",
+    "opened": true
+   },
+   {
+    "id": "F055",
+    "kind": "filing",
+    "date": "2026-08-06",
+    "title": "General Updates — Pursuant to the provisions of the Listing Regulations and in continuation of our letter dated April 30, 2026 regarding the acquisition of 44,11,764 Compulsorily Convertible Preference Shares ( CCPS ) of Kajaria Bathware Private Limited, a wholly-owned subsidiary ( KBPL ), we wish to inform you that the Company has acquired 44,11,764 CCPS of KBPL on August 6, 2026 from Aravali Investment Holdings. ",
+    "doc_id": "106729402",
+    "opened": true
+   },
+   {
+    "id": "F056",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "General Updates — We wish to inform you that the 40th Annual General Meeting ( AGM ) of the Company will be held through Video Conferencing ( VC ) /Other Audio Visual Means ( OAVM ) on Tuesday, September 15, 2026 at 01:00 p.m. (IST), in compliance with the applicable provisions of the Companies Act, 2013 including rules made thereunder and the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106738714",
+    "opened": true
+   },
+   {
+    "id": "F057",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Updates — The Board of Directors of the Company, at their meeting held on April 30, 2026, had recommended final dividend of Rs. 6/- per equity shares of face value of Re. 1/- each and the final dividend, if declared at the 40th Annual General meeting of the Company, will be paid on or before Wednesday, October 14, 2026 to those Members whose names appear on the Record Date in the Register of Members of the ",
+    "doc_id": "106738761",
+    "opened": true
+   },
+   {
+    "id": "F058",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "Updates — We enclose a copy of the Business Responsibility & Sustainability Report which forms part of the Annual Report for the financial year 2025-26.",
+    "doc_id": "106752277",
+    "opened": true
+   },
+   {
+    "id": "F059",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "Agreements — Pursuant to the provisions of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) and in continuation of our letter dated July 31, 2026, we wish to inform you that the Board of Directors of the Company ( Board ) have, in their meeting held on July 31, 2026, approved investment upto Rs. 12.15 Crores in the equity shares of Sunsure So",
+    "doc_id": "106766270",
+    "opened": true
+   },
+   {
+    "id": "F060",
+    "kind": "filing",
+    "date": "2026-09-10",
+    "title": "General Updates — Pursuant to the provisions of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we enclose herewith a copy of the letter being circulated to the shareholders of the Company, who hold shares of the Company in physical mode, for furnishing of PAN and KYC details, as per the provisions of the Master Circular No. HO/38/13/(4)2026-MIRSD-POD/I/4298/2026 dated",
+    "doc_id": "106777959",
+    "opened": true
+   },
+   {
+    "id": "F061",
+    "kind": "filing",
+    "date": "2026-10-21",
+    "title": "Rumour Verification - Regulation 30(11) — Clarification on media reports regarding potential acquisition",
+    "doc_id": "106823207",
+    "opened": false
+   },
+   {
+    "id": "F062",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Outcome of Board Meeting — The Board of Directors of the Company at its meeting held today, approved the Unaudited Financial Results for the quarter and half year ended September 30, 2026",
+    "doc_id": "106827729",
+    "opened": false
+   },
+   {
+    "id": "F063",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — a. Approved revised production capacity and cost thereto towards the expansion of the manufacturing facility at Srikalahasti (Andhra Pradesh)b. Approved revised cost towards the expansion of the manufacturing facility at Gailpur (Rajasthan)c. Approved to set up a new manufacturing facility of tiles adhesive in Durgapur (West Bengal)",
+    "doc_id": "106827738",
+    "opened": true
+   },
+   {
+    "id": "F064",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "General Updates — The Board of Directors of the Company at its meeting held today, approved an Interim Dividend of Rs. 12 per equity share for the FY 2026-27",
+    "doc_id": "106827739",
+    "opened": true
+   },
+   {
+    "id": "F065",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Press Release — Please find enclosed herewith an Investors Release dated October 24, 2026, specifying the summary of Financial performance and other developments for the quarter ended September 30, 2026.",
+    "doc_id": "106827741",
+    "opened": true
+   },
+   {
+    "id": "F066",
+    "kind": "filing",
+    "date": "2026-10-24",
+    "title": "Updates — Opening of Trading Window Kajaria Ceramics Limited",
+    "doc_id": "106827743",
+    "opened": true
+   },
+   {
+    "id": "F067",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — Pursuant to the provisions of the Listing Regulations, we wish to inform you that the Company has subscribed 4,50,00,000 Non-Convertible Redeemable Preference Shares of Kerovit Global Private Limited ( KGPL ), step-down wholly-owned subsidiary on October 29, 2026. Accordingly, KGPL will continue to be the step-down wholly-owned subsidiary of the Company.",
+    "doc_id": "106834918",
+    "opened": true
+   },
+   {
+    "id": "F068",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "General Updates — We wish to inform you that the Company has subscribed 10,167 equity shares of Sunsure Solarpark Fourty Three Private Limited on October 30, 2026, pursuant to the Shareholders Agreement. Consequently, the Company now holds 19.77% of equity shares of Sunsure Solarpark Fourty Three Private Limited.",
+    "doc_id": "106836530",
+    "opened": true
+   },
+   {
+    "id": "F069",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — Pursuant to the provisions of Regulation 30 of the Listing Regulations, we wish to inform you that NSE Sustainability Ratings and Analytics Limited ( NSE SRA ) has, vide its report received by the Company on November 30, 2026, assigned an Environmental, Social and Governance ( ESG ) Rating of 55 for the Company for FY 2025-26.We further wish to inform you that the Company has not engaged NSE SRA f",
+    "doc_id": "106875419",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Kajaria Ceramics makes and sells ceramic and vitrified wall and floor tiles in India through about 1,800 dealers, about 450 of them exclusive. It sells both to retail buyers and to builders and government projects; an earlier call put the split at roughly 70% retail and 30% projects. In Q2 FY27 tiles made ₹1,291 crore of the ₹1,468 crore consolidated revenue (about 88%), bathware (Kerovit sanitaryware and faucets) made ₹124 crore (about 8%), and tile adhesives made ₹54 crore (about 4%). It owns about 88 million square metres (MSM) of tile capacity, including joint-venture plants, and expects to sell about 130 MSM this year, buying the remaining roughly 42 MSM from outside makers in Morbi. Exports are less than 1% of turnover.",
+  "new": [
+   {
+    "name": "Tile adhesives business scaling up with new plants",
+    "kind": "business_line",
+    "what": "Kajaria is building tile adhesives into a separate growth line. Revenue was about ₹125 crore last year, is targeted at about ₹240 crore this year and about ₹400 crore next year. A wholly owned subsidiary started commercial production at a new adhesive plant in Erode (Tamil Nadu) in May 2026, and the board has approved another plant in Durgapur (West Bengal). Management says the market is growing faster because larger tiles need adhesive, and buyers are shifting towards branded products.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Already selling in FY25 (₹21 crore in Q4 FY25); the Erode plant began production on May 20, 2026; the Durgapur plant was approved on October 24, 2026.",
+    "numbers": {
+     "revenue_cr": 54,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 3.7,
+     "growth_pct": 69,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "about INR240 crores this year (FY27) and about INR400 crores next year (FY28), roughly",
+     "market": null
+    },
+    "numbers_note": "The share of sales is ₹54 crore against Q2 consolidated revenue of ₹1,468 crore. The Erode plant capacity is stated as 1,08,000 MT a year on a single shift. The call separately mentions a 9,000 MT expansion with a peak revenue of ₹60–65 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The FY28 target of about ₹400 crore is about 7.5% of the trailing four-quarter sales of ₹5,337 crore. Even if total sales grow, it would most likely stay within the 5–10% band.",
+    "earnings_effect": "Management says adhesive margins are very good, the business is margin and return-on-capital accretive, and some of it is outsourced.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "No, adhesive, we are going in a bigger way. Like last year, it was about INR125 crores. This year, we are looking at about INR240 crores roughly."
+     },
+     {
+      "doc": "T1",
+      "quote": "And looking at that scenario, we are looking at next year to about INR400 crores next year, roughly."
+     },
+     {
+      "doc": "F063",
+      "quote": "Approved to set up a new manufacturing facility of tiles adhesive in Durgapur (West Bengal)"
+     }
+    ],
+    "watch": "The target roughly doubles revenue in a year and then adds about 65% more, so it depends on the new plants filling up quickly and on large-tile demand continuing."
+   },
+   {
+    "name": "Large new tile lines at Srikalahasti and Gailpur (about 23.5 MSM)",
+    "kind": "capacity",
+    "what": "After saying in January 2026 that no major capex was planned, Kajaria approved two large expansions of glazed vitrified tile (GVT) capacity. Srikalahasti in Andhra Pradesh was raised from 10 to 12.5 MSM, and Gailpur in Rajasthan adds 11 MSM. These are the largest lines in the company's history, use 340-metre kilns, are aimed at the 4x2 feet size, and are said to produce more cheaply than the existing plants. Srikalahasti is due by end of June next year. The new capacity is meant to cut outsourcing from Morbi and to serve rising demand in the north and south, where Kajaria's gas costs are lower than Morbi's.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Srikalahasti approved April 30, 2026 and revised up October 24, 2026; Gailpur approved July 31, 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 405,
+     "target": "Gailpur plant 'will give us a turnover of more than INR400 crores to INR450 crores'; total sales of about 145 MSM next year, with outsourcing falling from 42 MSM to about 36–37 MSM",
+     "market": null
+    },
+    "numbers_note": "₹405 crore adds Srikalahasti's revised ₹240 crore and Gailpur's original ₹165 crore. The documents do not give Gailpur's revised cost or Srikalahasti's expected turnover. FY27 total capex is guided at about ₹400 crore, including maintenance.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management puts Gailpur alone at ₹400–450 crore of turnover, which is about 7.5–8.4% of ₹5,337 crore. Much of the new output replaces tiles now bought from Morbi rather than adding fully new sales.",
+    "earnings_effect": "Management expects lower production cost, lower freight, and operating leverage on fixed costs. It describes the new lines as highly return-on-capital accretive and better margin than existing plants, but guides blended EBITDA margin at about 19% rather than higher.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our capacity expansion plans at Srikalahasti, 12.5 million square meters increased from 10 million square meters and Gailpur 11 million square meters remain on track."
+     },
+     {
+      "doc": "T2",
+      "quote": "And this plant, we are putting up 10, 11 million plant for INR165 crores, which will give us a turnover of more than INR400 crores to INR450 crores, which are better margin."
+     },
+     {
+      "doc": "T1",
+      "quote": "And these expansions are -- the cost of production in these expansions will be much cheaper than our existing because of higher capacity."
+     }
+    ],
+    "watch": "The Srikalahasti cost already rose from ₹210 crore to ₹240 crore, both plants are not yet built, and the returns depend on gas staying available and double-digit volume growth continuing."
+   },
+   {
+    "name": "Bathware (Kerovit) brought to full ownership and pushed as a growth pillar",
+    "kind": "business_line",
+    "what": "Kerovit sanitaryware and faucets is an existing business that management now calls a pillar rather than an adjacency. Kajaria bought the remaining 15% stake held by Aravali Investment Holdings (₹50 crore) and so now holds all the equity and preference shares of Kajaria Bathware. It also put money into the Kerovit Global sanitaryware plant through preference shares. That plant is new, running below capacity, and loss-making; it was also where a roughly ₹20 crore fraud was found in December 2025. Revenue grew 22% to ₹124 crore in Q2 FY27, about half from price and half from volume.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "An existing segment; the new sanitary plant capex started around May 2023; the remaining stake was bought on August 6, 2026.",
+    "numbers": {
+     "revenue_cr": 124,
+     "revenue_period": "Q2 FY27",
+     "share_of_sales_pct": 8.4,
+     "growth_pct": 22,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are definitely looking at about 35% to 40% value growth (for FY27, stated July 2026)",
+     "market": null
+    },
+    "numbers_note": "Kajaria Bathware's FY26 turnover was ₹413.64 crore with a loss after tax of ₹28.49 crore. Kerovit Global's FY26 turnover was ₹36.11 crore with a loss of ₹31.65 crore. The buyout of the 15% stake was ₹50 crore.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 bathware turnover of ₹413.64 crore is about 7.8% of ₹5,337 crore. With 35–40% growth this year it would still most likely be under 10% of a growing total.",
+    "earnings_effect": "Currently a drag: margins fell from an earlier 14–15% because the new plant runs at low utilisation, and the subsidiaries are loss-making. Management expects margins to nearly match tiles from next year.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Bathware segment registered a 22% growth in revenue, reaching INR124 crores in quarter 2 F '27 compared to INR102 crores in quarter 2 F '26."
+     },
+     {
+      "doc": "T1",
+      "quote": "And next year and onwards, it will be matching -- nearly matching the tile margin."
+     },
+     {
+      "doc": "F055",
+      "quote": "Consequently, the Company now holds entire equity shares and CCPS of KBPL."
+     }
+    ],
+    "watch": "The business is still loss-making at subsidiary level, management has repeatedly called it a tough year needing corrections, and its plant was the site of the fraud."
+   },
+   {
+    "name": "Nepal tile joint venture",
+    "kind": "geography",
+    "what": "Through Kajaria Ramesh Tiles, Kajaria runs a 5 MSM plant in Nepal making ceramic and GVT tiles, started around September 2024. Utilisation was 85% in Q2 FY27. The JV has also set up a wholly owned subsidiary, K.R. Industries, in Nepal. The JV is not consolidated, so it shows up only as share of profit, about ₹2.5 crore in the quarter.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Around September 2024.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": null,
+     "market": "the total market size is INR2,500 crores (Nepal)"
+    },
+    "numbers_note": "₹200 crore is the total investment including the JV stake. The roughly ₹2.5 crore quarterly figure is income from the associate, not revenue.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "The JV is equity-accounted, so it adds nothing to reported sales. Management says it will remain a small portion of total profitability.",
+    "earnings_effect": "Small profit share that management expects to improve every quarter as utilisation rises.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So just to give you a brief color, we utilized 85% capacity in the current quarter in Nepal."
+     },
+     {
+      "doc": "T1",
+      "quote": "But even if it is so, it will be a small portion of the total profitability."
+     }
+    ],
+    "watch": "Its contribution stays small, and its results depend on Nepal's political and pricing stability."
+   },
+   {
+    "name": "Bigger push into builder and project sales",
+    "kind": "customer_class",
+    "what": "Kajaria, which earlier focused less on institutional buyers, is now pushing project sales to large builders and government, and to architects and interior designers. In July 2026 management cited a breakthrough with two very large builders. Management expects project and retail sales to grow in the same ratio.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Push described from January 2026; builder breakthroughs cited in July 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 30,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The roughly 30% projects share is from the January 2026 call and includes government and private projects.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Projects are already about 30% of sales, and management says the mix will stay in the same ratio, so no separate size is given for the new push.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "I will not -- just to give you the information that we have just had a major breakthrough with two of the very, very big builders of India, where we are getting a lion's share."
+     },
+     {
+      "doc": "T1",
+      "quote": "It will be in the same ratio."
+     }
+    ],
+    "watch": "No contract values are given, and analysts noted that project demand had been slower to pick up than expected."
+   },
+   {
+    "name": "Slabs and large surfaces",
+    "kind": "product",
+    "what": "Kajaria makes slabs on equipment in its north and south plants that can produce both slabs and regular tiles, as needed. It admits it missed the early slab opportunity and says the new plants can make bigger tiles. Management says slabs give better value realisation but that the market is growing slowly.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Not stated.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, volume or capacity figure for slabs.",
+    "earnings_effect": "Management says slabs give better value realisation; no margin figure is given.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So, we have these equipments which can produce both slabs and the regular tiles, and we do it as and when we need to."
+     },
+     {
+      "doc": "T2",
+      "quote": "See, your question is a very valid question that Kajaria missed out. We do agree."
+     }
+    ],
+    "watch": "Management itself says the slab market is not growing at a high pace, and Kajaria is behind rivals in it."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-07-31",
+    "what": "Breakthrough with two very large Indian builders, with Kajaria getting most of their tile purchases",
+    "customer": "Two unnamed large builders",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T2",
+    "quote": "I will not -- just to give you the information that we have just had a major breakthrough with two of the very, very big builders of India, where we are getting a lion's share."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-08-06",
+    "kind": "acquisition",
+    "with": "Aravali Investment Holdings",
+    "what": "Bought 44,11,764 compulsorily convertible preference shares of Kajaria Bathware, taking out the private equity investor's 15% stake for ₹50 crore",
+    "opens": "Full ownership of the bathware business",
+    "value_cr": 50,
+    "doc": "F055",
+    "quote": "Consequently, the Company now holds entire equity shares and CCPS of KBPL."
+   },
+   {
+    "date": "2026-02-18",
+    "kind": "acquisition",
+    "with": "Minority holders of Kajaria Adhesive Private Limited",
+    "what": "Bought the 25% minority stake in the adhesive subsidiary for up to ₹25,000",
+    "opens": "Full ownership of the adhesive manufacturing subsidiary that runs the Erode plant",
+    "value_cr": null,
+    "doc": "F019",
+    "quote": "Consequently, KAPL has become a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-03-25",
+    "kind": "acquisition",
+    "with": "Minority holders of Kajaria Surfaces Private Limited",
+    "what": "Bought the 10% minority stake in a tile-making subsidiary with FY25 turnover of ₹109.97 crore",
+    "opens": "Full ownership of a former joint-venture tile plant, as part of moving JVs into wholly owned manufacturing",
+    "value_cr": null,
+    "doc": "F024",
+    "quote": "Consequently, Kajaria Surfaces has become a wholly-owned subsidiary of the Company."
+   },
+   {
+    "date": "2026-09-02",
+    "kind": "partnership",
+    "with": "Sunsure Solarpark Fourty Three Private Limited / Sunsure Energy Private Limited",
+    "what": "Investment of up to ₹12.15 crore for a 19.77% stake in a captive solar and wind power project",
+    "opens": "Renewable power supply for the Gailpur and Malootana plants in Rajasthan",
+    "value_cr": 12.15,
+    "doc": "F059",
+    "quote": "Accordingly, the Company has entered into the Shareholders’ Agreement with Sunsure Solarpark Fourty Three Private Limited and Sunsure Energy Private Limited towards generation/supply of solar & wind power to the Company’s plants at Gailpur and Malootana (Rajasthan)."
+   },
+   {
+    "date": "2026-04-02",
+    "kind": "joint_venture",
+    "with": "Kajaria Ramesh Tiles Limited, Nepal (joint venture)",
+    "what": "The Nepal JV set up a wholly owned subsidiary, K.R. Industries, with paid-up capital of ₹1.25 crore",
+    "opens": "Further activity within the Nepal JV",
+    "value_cr": 1.25,
+    "doc": "F026",
+    "quote": "Kajaria Ramesh Tiles Limited, Nepal, joint venture of the Company has incorporated a wholly-owned subsidiary company namely ‘K.R. Industries Private Limited’ in Nepal."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "After the Middle East war began on February 28, 2026, gas prices at Morbi (the main tile cluster) jumped. Morbi makers raised prices 35–40%, while Kajaria's north and south plants raised prices only 12–13%. This narrowed the price gap between Kajaria and Morbi products from about 40% to 20–25%.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "The gas prices went up from INR50 on 28th of February to INR91 today. So, they had to take a price hike of almost 35% to 40% as far as Morbi is concerned."
+   },
+   {
+    "condition": "Morbi supply has fallen sharply as weak exports and high costs shut many plants, which gives Kajaria room to win share.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "There are about 400 to 500 -- 400 to 500 plants in Morbi, out of that sort of about 40% to 50% are not working."
+   },
+   {
+    "condition": "The gas supply outlook is tight and spot prices are very high. Propane prices at Morbi are rising, and Kajaria's own west-region costs are expected to rise in Q3.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "But going forward, gas position is very tight because of this America-Iran war."
+   },
+   {
+    "condition": "Demand is shifting from ceramic tiles towards glazed vitrified tiles (GVT), which management says are more margin accretive. Both new plants are entirely GVT.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So going forward, our ratio of GVT will go up every year."
+   },
+   {
+    "condition": "In adhesives, the price gap between branded and informal products has narrowed, and buyers are expected to move to branded products.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "As the price differential between national branded players and their informal counterparts have narrowed and consumer preference is expected to shift decisively towards branded products, a secular tailwind that positions Kajaria favorably going forward."
+   }
+  ],
+  "summary": "The biggest change at Kajaria is in its industry rather than its products. The 2026 gas shock forced Morbi makers to raise prices 35–40% against Kajaria's 12–13%, which narrowed the price gap from about 40% to 20–25% and helped lift volume growth to 10% and revenue growth to 24% in Q2 FY27. In response, the company reversed its earlier no-capex stance and is building about 23.5 MSM of cheaper, large-format GVT capacity for roughly ₹405 crore. Management says the Gailpur plant alone can add ₹400–450 crore of turnover, about 8% of the ₹5,337 crore trailing sales, though much of the new output replaces tiles now bought from Morbi. Tile adhesives is the fastest-growing new line: about ₹125 crore last year, about ₹240 crore targeted this year and about ₹400 crore next year (around 7.5% of current sales), with new plants in Erode and Durgapur and margins described as very good. Bathware is already about 8% of sales and is now fully owned, but it is still loss-making at subsidiary level; management expects its margins to approach tile margins from next year. Margin guidance stays at about 19%, because management prefers to pass gains back into volume. The main unknowns are whether the narrower gap with Morbi lasts if gas prices fall, whether the new plants are delivered on cost and time, and whether bathware turns profitable.",
+  "nothing_new_because": null
+ }
+}

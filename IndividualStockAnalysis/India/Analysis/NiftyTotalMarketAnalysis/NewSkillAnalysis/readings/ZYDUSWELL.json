@@ -1,0 +1,830 @@
+{
+ "symbol": "ZYDUSWELL",
+ "stamp": "14277a7c5816cdff3a99df78187ce117",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:30:24",
+ "usage": {
+  "input": 110594,
+  "output": 14363,
+  "seconds": 111
+ },
+ "cost_usd": 0.729636,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5013.2,
+   "sales_prev_ttm_cr": 2886.4,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1126.6,
+   "sales_growth_latest_quarter": 0.7318985395849344,
+   "opm_pct": 7.59,
+   "industry": "Packaged Foods",
+   "broad_industry": "Food Products",
+   "market_value_rank": 417
+  },
+  "left_out": [
+   "1 older transcripts of the year",
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-07",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106852426",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-09-02",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106766240",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-08-10",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106733949",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-05-22",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106635478",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2026-02-09",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106525751",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-03",
+    "title": "Investor presentation",
+    "doc_id": "106841451",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106723507",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-02",
+    "title": "Updates — 'Disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106459461",
+    "opened": true
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "General Updates — disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106464331",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-10",
+    "title": "General Updates — update on Writ Petition",
+    "doc_id": "106493670",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Outcome of Board Meeting — Zydus Wellness Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106517366",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Press Release — a press release dated February 03, 2026, titled \"unaudited financial results for the quarter and nine months ended on December 31, 2025\".",
+    "doc_id": "106517388",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-10",
+    "title": "Updates — 'disclosure on SEBI (Prohibition of Insider Trading) Regulations, 2015 ( PIT Regulations )'.",
+    "doc_id": "106528984",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-16",
+    "title": "General Updates — disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015",
+    "doc_id": "106536949",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-17",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106538150",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106548346",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106548867",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-06",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106551690",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106552994",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-18",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015'.",
+    "doc_id": "106560626",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "General Updates — receipt of Order from GST Authority",
+    "doc_id": "106574363",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-04-04",
+    "title": "General Updates — receipt of Order by step down subsidiary from Spanish Tax Authority",
+    "doc_id": "106579617",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Outcome of Board Meeting — Zydus Wellness Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106627325",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106627348",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Press Release — a press release dated May 18, 2026, titled \"Press Release\".",
+    "doc_id": "106627367",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-18",
+    "title": "Updates — 'Annual Secretarial Compliance Report for the Financial Year ended March 31, 2026'.",
+    "doc_id": "106628055",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-26",
+    "title": "Updates — 'disclosure under SEBI (Prohibition of Insider Trading) Regulations, 2015 ( PIT Regulations )'.",
+    "doc_id": "106641075",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Disclosure under Insider Trading Regulations'.",
+    "doc_id": "106652295",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-16",
+    "title": "Updates — 'Disclosure under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106664160",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-17",
+    "title": "Updates — 'Disclosure under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106665558",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-06-18",
+    "title": "Updates — 'Disclosure under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106666750",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-06-23",
+    "title": "General Updates — incorporation of step-down wholly owned subsidiary in Ireland",
+    "doc_id": "106671614",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-06-24",
+    "title": "General Updates — incorporation of step-down wholly owned subsidiary in UAE",
+    "doc_id": "106673508",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — incorporation of step-down wholly owned subsidiary in UAE",
+    "doc_id": "106682141",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Appointment — Appointment of Dr. Shyam Ramakrishnan as Other of the company w.e.f. July 01, 2026.",
+    "doc_id": "106682455",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Cessation — Cessation of Mr. Lalit Ahuja as Senior Management of the company w.e.f. July 03, 2026.",
+    "doc_id": "106686352",
+    "opened": false
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-07-03",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106686354",
+    "opened": false
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'BRSR for FY 2025-26'.",
+    "doc_id": "106693933",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-07-11",
+    "title": "General Updates — receipt of Order from Tax Authority by step down susbsidiary",
+    "doc_id": "106694887",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Zydus Wellness Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106723454",
+    "opened": false
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Press Release — a press release dated August 04, 2026, titled \"Press Release\".",
+    "doc_id": "106723545",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Mr. Apurva S. Diwanji as Non- Executive Independent Director of the company w.e.f. May 18, 2026.",
+    "doc_id": "106724901",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-08-08",
+    "title": "General Updates — ESG rating",
+    "doc_id": "106733444",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-08-24",
+    "title": "Updates — 'Disclosure under SEBI (PIT) Regulations, 2015'.",
+    "doc_id": "106754875",
+    "opened": true
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-09-01",
+    "title": "Change in Management — appointment of Mr. Kapil Sharma as Chief Revenue Officer forming part of Senior Management of the Company",
+    "doc_id": "106763551",
+    "opened": false
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-09-02",
+    "title": "General Updates — Transcript of 32nd Annual General Meeting",
+    "doc_id": "106766240",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-09-03",
+    "title": "General Updates — ESG rating assigned by SES",
+    "doc_id": "106768034",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106784730",
+    "opened": false
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106784749",
+    "opened": false
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "General Updates — ESG rating assigned by NSE Sustainability Ratings and Analytics Limited",
+    "doc_id": "106820120",
+    "opened": true
+   },
+   {
+    "id": "F044",
+    "kind": "filing",
+    "date": "2026-10-22",
+    "title": "News Verification — The Exchange has sought clarification from Zydus Wellness Limited with respect to recent news item captioned FSSAI issues notices to Nestle India, Zydus Wellness over alleged misleading product claims.. The response from the Company is awaited.",
+    "doc_id": "106825001",
+    "opened": false
+   },
+   {
+    "id": "F045",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "News Verification — The Exchange has sought clarification from Zydus Wellness Limited with respect to recent news item captioned FSSAI issues notices to Nestle India, Zydus Wellness over alleged misleading product claims.. The response from the Company is attached.",
+    "doc_id": "106825916",
+    "opened": false
+   },
+   {
+    "id": "F046",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Outcome of Board Meeting — Zydus Wellness Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106841408",
+    "opened": false
+   },
+   {
+    "id": "F047",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "Press Release — a press release dated November 03, 2026, titled \"Press Release\".",
+    "doc_id": "106841463",
+    "opened": true
+   },
+   {
+    "id": "F048",
+    "kind": "filing",
+    "date": "2026-11-17",
+    "title": "Cessation — Cessation of Mr. Kulin S. Lalbhai as Non- Executive Independent Director of the company w.e.f. November 17, 2026 due to completion of second term",
+    "doc_id": "106864051",
+    "opened": false
+   },
+   {
+    "id": "F049",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "General Updates — update on voluntary liquidation of Naturell (India) Private Limited, an erstwhile wholly owned subsidiary",
+    "doc_id": "106866971",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Zydus Wellness sells consumer health and wellness brands. In India these include Sugar Free sweeteners, Complan nutrition drinks, Glucon-D glucose powder, Nycil prickly-heat powder, Everyuth skincare, Nutralite spreads and RiteBite Max Protein bars and snacks, sold through general trade and, increasingly, through modern trade, e-commerce and quick-commerce (38% of domestic sales in H1 FY27). Outside India it now owns Comfort Click, a UK-based online seller of vitamins, minerals and supplements (WeightWorld, Maxmedix, Animigo). The company also exports its Indian brands to the Gulf, Africa and South Asia. FY26 revenue from operations was ₹3,661 crore. The Chairman put international business at 'more than 30%' of revenue at one point and 'close to again 25-30%' at another. Domestic sales are reported in three groups (seasonal brands, skin and hair care, food and nutrition), but the documents give no share of sales for each.",
+  "new": [
+   {
+    "name": "Comfort Click (UK online vitamins and supplements business)",
+    "kind": "acquisition",
+    "what": "The company bought Comfort Click Limited, UK, and its subsidiaries in Ireland, India and the US. The business sells vitamins, minerals and supplements online, mainly on Amazon marketplaces and its own D2C websites, in the UK, Germany, France, Italy and Spain. It was funded with debt the CFO put at about ₹3,000 crore and was first consolidated from end-August 2025. It explains most of the ~73% jump in consolidated sales and took Zydus Wellness into a new category and new geographies.",
+    "newness": "new_to_company",
+    "stage": "significant",
+    "since": "Acquired in FY26; expenses recorded in the books from end of August 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 12.4,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 3000,
+     "target": "double-digit growth; 'Our EBITDA margins for Comfort Click, we expect between 14% and 15%'",
+     "market": "more than $11 billion estimated VMS market in the addressed market in Europe (T1); stated as more than €11 billion in T4"
+    },
+    "numbers_note": "The 12.4% growth is like-for-like for the whole international business in Q2 FY27, and the H1 figure is 18.6%. Comfort Click is not reported on its own. The ₹3,000 crore is the borrowing the CFO said was taken for the acquisition, not a capex figure. An analyst's '~₹500 crore quarterly run rate' was not confirmed by management.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Management estimates international business at 'almost one-third' of revenue, 'largely led by Comfort Click'. Against ₹5,013 crore of trailing sales that is roughly ₹1,600 crore or more, with double-digit growth guided.",
+    "earnings_effect": "Comfort Click carries a higher gross margin than the core business. Its A&P runs at 23-24% of sales and its targeted steady-state EBITDA margin is 14-15%. Management says it has been EPS accretive since Q4 FY26. However, finance costs on the acquisition loan and about ₹49 crore a quarter of brand amortisation cut consolidated PAT to ₹5.1 crore in Q2 FY27.",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "our estimate is almost one-third of our business is international, which is largely led by Comfort Click and a little bit of our existing non-Comfort Click international business."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our EBITDA margins for Comfort Click, we expect between 14% and 15%, and that's a plan or that's the steady state that we have envisaged."
+     },
+     {
+      "doc": "T1",
+      "quote": "International business registered like-to-like growth of 12.4% during this quarter and 18.6% in the first half of financial year 2027."
+     }
+    ],
+    "watch": "Several things are unproven: growth slowed from about 25% in Q1 to 12% in Q2, citing Amazon slowdowns, a website migration and competition 'higher' than expected; an analyst argued Q2 margins were in low single digits, which management denied; and goodwill on the acquisition is a key audit matter."
+   },
+   {
+    "name": "RiteBite Max Protein (protein bars, chips, shakes, cookies)",
+    "kind": "product",
+    "what": "RiteBite Max Protein was bought with Naturell in Q3 FY24 at about ₹120 crore of sales. Under Zydus it is growing at more than double its pre-acquisition 25% CAGR. Its range has widened from protein bars to wafer bars, Roots ghee-jaggery bars, Korean-flavoured protein chips, ready-to-drink shakes and, in Q2 FY27, Max Protein Crunchy Cookies. It has also entered nine countries abroad. It is the company's leading play in the fast-growing protein-snacking category.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Acquired Q3 FY24; scaling sharply through FY26–FY27",
+    "numbers": {
+     "revenue_cr": 120,
+     "revenue_period": "reported sales at acquisition, Q3 FY24",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "On an analyst's question about reaching ₹500 crore in about two years: 'Hypothetically, yes. I can't comment on the specifics. But yes, of course, it's possible.'",
+     "market": null
+    },
+    "numbers_note": "Growth is stated only as 'more than double' the historical 25% CAGR. An analyst cited FY26 sales of about ₹244 crore, but management did not confirm the figure, so it is not used as the company's number.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "The ₹500 crore scale management called possible would be about 10% of the current ₹5,013 crore of trailing sales, and less once the rest of the company grows. On the analyst's unconfirmed ₹244 crore, it is near 5% today.",
+    "earnings_effect": "EBITDA has risen from breakeven at acquisition to 'levels approaching double-digit margins'. Gross margins are similar to the rest of the business excluding Comfort Click. Management says it does not chase growth through discounting.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "When we acquired, we had reported, we acquired in quarter 3 FY24, reported number was close to about INR130 odd crores -- sorry, INR120 crores."
+     },
+     {
+      "doc": "T4",
+      "quote": "Before the acquisition, the business was growing at 25% CAGR for five years. Like we mentioned in the last call, we've seen more than double of that momentum on the business."
+     },
+     {
+      "doc": "T5",
+      "quote": "The brand retains its leadership position in protein snacking with EBITDA improving from breakeven at acquisition to levels approaching double-digit margins, supported by innovation, integration synergies, scale benefits, and enhanced operational efficiencies."
+     }
+    ],
+    "watch": "Management itself notes that new and larger players are investing big money in protein snacking, which could pressure growth or margins."
+   },
+   {
+    "name": "Cuticolor hair colour",
+    "kind": "product",
+    "what": "Cuticolor is a premium, dermatologist-backed, ammonia- and PPD-free hair colour of Korean origin. The company began marketing and distributing it in Q3 FY26, through modern trade and e-commerce only. It takes Zydus Wellness into hair colouring, a category it was not in. A new shade, Bright Brown, was added in Q2 FY27.",
+    "newness": "new_to_company",
+    "stage": "launched",
+    "since": "Marketing and distribution initiated in Q3 FY26 (about six months before May 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "No separate figures are given. Skin and hair care as a group grew 37.5% in Q2 FY27, and Cuticolor is part of that group.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or market size for Cuticolor.",
+    "earnings_effect": "not stated (described as a high-priced premium product)",
+    "evidence": [
+     {
+      "doc": "T5",
+      "quote": "Zydus Wellness initiated marketing and distribution for the Cuticolor brand in the organized channel. The brand is Number 1 doctor prescribed in the hair coloring space and is strengthening the company's focus on functional skin and hair care."
+     },
+     {
+      "doc": "T1",
+      "quote": "During the quarter, the brand expanded its portfolio with the launch of Bright Brown, further strengthening its differentiated proposition in the safer hair color segment."
+     }
+    ],
+    "watch": "This is a high-priced product sold only in organised channels, in a crowded category, and no sales figures are disclosed yet."
+   },
+   {
+    "name": "Complan extensions: toddler (NutriGro), adult and diabetes nutrition (VieMax), ready-to-drink (Power Play)",
+    "kind": "product",
+    "what": "The company is reframing Complan beyond kids' health drinks. NutriGro serves toddlers and is now supplied directly through a newly built medical-marketing team. VieMax and VieMax Diabetes Care cover adult nutrition. Complan Power Play is a ready-to-drink milkshake. These moves helped Complan grow double-digit for three quarters while its category shrank about 10%.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "VieMax Diabetes Care and Power Play launched Q1 FY27; NutriGro relaunched and moved to direct supply around Q4 FY26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Nutrition drink category ~₹6,160 crore, declining 9.8% (MAT Sep 2026)"
+    },
+    "numbers_note": "The market figure is for the whole nutrition-drink category, in which Complan holds 3.9%. No figures are given for the extensions themselves.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or target is stated for any of the extensions.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Plus, if I look at it, we are also participating in specialized nutrition spaces with toddler space for Complan NutriGro and adult nutrition through VieMax and VieMax Diabetes Care now, which we launched last quarter."
+     },
+     {
+      "doc": "T3",
+      "quote": "We are also actually entered a new space, which is new for the brand, which is the RTD, where Complan Powerplay is coming in."
+     },
+     {
+      "doc": "T1",
+      "quote": "Complan NutriGro maintained strong growth momentum supported by direct supply through newly set up own medical marketing team."
+     }
+    ],
+    "watch": "Complan's core category keeps shrinking, and the extensions have no disclosed scale."
+   },
+   {
+    "name": "Glucon-D Recharge, ORS and Activon (performance hydration and ready-to-drink)",
+    "kind": "product",
+    "what": "Glucon-D has entered performance hydration with Recharge, sold as a liquid and as sachets, alongside Glucon-D ORS and the Activon ready-to-drink. This extends a seasonal glucose-powder brand into adjacent hydration formats.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Recharge launched Q4 FY26; Activon (earlier Activors) launched FY25",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no figures for these products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "Under Glucon-D, we entered a performance hydration segment with the launch of Recharge across two formats, liquid in orange and green apple flavors, and sachets in orange and lime flavors, targeting active and health-conscious consumers."
+     },
+     {
+      "doc": "T4",
+      "quote": "Too early to discuss about it. We've just rolled it out."
+     }
+    ],
+    "watch": "These products are still tied to summer weather, which has hurt the seasonal portfolio for two seasons."
+   },
+   {
+    "name": "Sugar Free D'lite sugar-free foods and monk fruit sweetener",
+    "kind": "product",
+    "what": "The Sugar Free brand is extending from tabletop sweeteners into sugar-free foods: chocolates (mainly online), cookies (online and offline) and a choco spread. In Q2 FY27 it also entered monk fruit sweeteners. The D'lite range is growing at a high double-digit rate.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "D'lite range expanding through FY26; monk fruit sweetener launched Q2 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Sugar substitute category ~₹330 crore excluding D'lite (MAT Sep 2026)"
+    },
+    "numbers_note": "Growth is stated only as 'high double-digit'.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue or target for these products.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T4",
+      "quote": "The other is around Sugar Free D'lite, which is our extension into food, which is the sugar-free foods, which is chocolates mainly on online and cookies, which is both online and offline."
+     },
+     {
+      "doc": "T1",
+      "quote": "Sugar Free entered the Monk Fruit Sweetener category with a No Erythritol formulation."
+     }
+    ],
+    "watch": "These are small, early-stage extensions with no disclosed scale."
+   },
+   {
+    "name": "Comfort Click expansion into the US, Middle East and new European markets",
+    "kind": "geography",
+    "what": "Comfort Click has taken several early-stage geographic steps. It launched a WeightWorld D2C site in the US and listed on Walmart Marketplace. It launched on Amazon UAE and noon UAE and plans a physical UAE base, for which a new Dubai subsidiary was formed in June 2026. It also entered Poland, Finland and Portugal. Management calls these medium- to long-term bets.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q3 FY26 to Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The new UAE and Ireland subsidiaries reported nil turnover when incorporated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Management describes the US as 'very very small, but growing well' and gives no figures.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "P2",
+      "quote": "Launched the WeightWorld DTC platform in the USA, strengthening our digital presence and direct consumer engagement."
+     },
+     {
+      "doc": "T3",
+      "quote": "Too early to predict, but right now very very small, but growing well."
+     }
+    ],
+    "watch": "The US is a large, competitive market where the business is tiny and the outcome is described as uncertain."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "acquisition",
+    "with": "Comfort Click Limited, UK (with subsidiaries in Ireland, India and the US)",
+    "what": "Acquisition of an online vitamins, minerals and supplements business, funded with about ₹3,000 crore of borrowing according to the CFO.",
+    "opens": "European online VMS markets, D2C and performance-marketing capabilities",
+    "value_cr": 3000,
+    "doc": "T2",
+    "quote": "A significant milestone during the year was the acquisition of Comfort Click Limited in the United Kingdom, along with its three subsidiaries in Ireland, India and the United States."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Walmart Marketplace",
+    "what": "Listing of WeightWorld on Walmart Marketplace.",
+    "opens": "A second US sales channel beyond the D2C site",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Expanded our omnichannel presence with the launch of WeightWorld on the Walmart Marketplace, diversifying our sales channels."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "noon UAE",
+    "what": "Launch of WeightWorld and Maxmedix on noon UAE.",
+    "opens": "Middle East online VMS sales",
+    "value_cr": null,
+    "doc": "P2",
+    "quote": "Expanded our Middle East presence by launching WeightWorld and Maxmedix on noon UAE, with plans to further strengthen our regional footprint through the establishment of a physical base in the UAE."
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Boots.com",
+    "what": "Listing of WeightWorld and MaxMedix on Boots.com.",
+    "opens": "A UK retail platform beyond Amazon",
+    "value_cr": null,
+    "doc": "T4",
+    "quote": "Successfully expanded the WeightWorld and MaxMedix brands through launches on Boots.com, a leading U.K. health and beauty retailer."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Commodity-led input cost inflation, for example milk and edible oils. The company has taken selective price increases of under 2% on a blended basis.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "During the quarter, amid the high inflation, largely driven by commodities, consumption trends continue to reflect sustained positive momentum across categories"
+   },
+   {
+    "condition": "Sales are shifting to e-commerce and quick-commerce, where the company is well represented (38% organised-channel share of domestic sales).",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "E-commerce and quick-commerce continued to maintain strong momentum, steadily increasing their contribution to overall sales and further strengthening their role in the evolving consumption landscape."
+   },
+   {
+    "condition": "Unseasonal rain hurt summer brands (Glucon-D, Nycil) for a second season. Seasonal brands fell 8.7% in H1 FY27 despite a Q2 rebound on a low base.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T3",
+    "quote": "However, seasonal demand was impacted by frequent summer showers across Eastern region and parts of North India in otherwise highly salient geographies, which disrupted the usual summer consumption pattern and softened demand for weather-sensitive brands, particularly Nycil."
+   },
+   {
+    "condition": "Competition in Comfort Click's online VMS markets is stronger than management expected.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "There has been a higher intensity than we did imagine, but that's okay."
+   },
+   {
+    "condition": "A news report said FSSAI issued notices over alleged misleading product claims. The company's response to the exchange is attached to the filing but not reproduced in these documents.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "F044",
+    "quote": "The Exchange has sought clarification from Zydus Wellness Limited with respect to recent news item captioned FSSAI issues notices to Nestle India, Zydus Wellness over alleged misleading product claims."
+   }
+  ],
+  "summary": "The big new thing at Zydus Wellness is the debt-funded acquisition of Comfort Click, a UK online vitamins and supplements seller. It is the main reason trailing sales rose from ₹2,886 crore to ₹5,013 crore, and management puts international business, largely Comfort Click, at about one-third of revenue. Comfort Click targets double-digit growth and a 14-15% EBITDA margin. Its growth slowed to 12.4% in Q2 FY27 from about 25% in Q1, and acquisition interest and amortisation left Q2 PAT at only ₹5.1 crore on an 8% operating margin. The second engine is RiteBite Max Protein, acquired at about ₹120 crore of sales. It is now growing at more than double its old 25% rate, has EBITDA margins near double digits, and management called a ₹500 crore scale (roughly 10% of today's sales) possible. Smaller new pieces include the Cuticolor hair colour brand, Complan's moves into toddler, adult and diabetes nutrition and ready-to-drink, Glucon-D performance hydration, Sugar Free foods, and early Comfort Click launches in the US and UAE. None of these smaller pieces has disclosed sales. Still unproven: whether Comfort Click's growth and margins hold against rising competition, whether the ~₹3,000 crore of acquisition debt can be repaid over the stated five and a half to seven years, and whether the newer brands become material.",
+  "nothing_new_because": null
+ }
+}

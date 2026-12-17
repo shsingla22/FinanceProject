@@ -1,0 +1,362 @@
+{
+ "symbol": "SHARDACROP",
+ "stamp": "22ba5060276d37ca015bff2ab95a3f91",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T02:18:44",
+ "usage": {
+  "input": 83522,
+  "output": 6653,
+  "seconds": 53
+ },
+ "cost_usd": 0.467148,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 5480.0,
+   "sales_prev_ttm_cr": 4672.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 1052.0,
+   "sales_growth_latest_quarter": 0.132400430570506,
+   "opm_pct": 16.0,
+   "industry": "Pesticides & Agrochemicals",
+   "broad_industry": "Fertilizers & Agrochemicals",
+   "market_value_rank": 721
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106849620",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106724019",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106628994",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-03",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106517295",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-30",
+    "title": "Investor presentation",
+    "doc_id": "106836224",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-07-29",
+    "title": "Investor presentation",
+    "doc_id": "106715187",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Sharda Cropchem Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106511173",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Outcome of Board Meeting — Board meeting held on January 29, 2026.",
+    "doc_id": "106511189",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-29",
+    "title": "Press Release — a press release dated January 29, 2026, titled \"Media Release on Unaudited Financial Results for the quarter and nine months ended December 31, 2025\".",
+    "doc_id": "106511227",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Outcome of Board Meeting — Sharda Cropchem Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106620348",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-05-13",
+    "title": "Press Release — a press release dated May 13, 2026, titled \"Press Release \".",
+    "doc_id": "106620392",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Outcome of Board Meeting — Sharda Cropchem Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106715175",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "Press Release — a press release dated July 29, 2026, titled \"Press Release\".",
+    "doc_id": "106715190",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Outcome of Board Meeting — Sharda Cropchem Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106836197",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press Release\".",
+    "doc_id": "106836229",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-10-30",
+    "title": "Press Release — a press release dated October 30, 2026, titled \"Press release\".",
+    "doc_id": "106836237",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Sharda Cropchem markets and distributes generic agrochemicals (herbicides, insecticides, fungicides and biocides) in more than 80 countries. It holds the product registrations in its own name (3,044 as of 30 September 2026, with 946 more in the pipeline). It does no manufacturing: all products are made by contract manufacturers, mainly in China. Its smaller non-agrochemical segment sells rubber and conveyor belts, dyes and dye intermediates, and industrial chemicals. In H1 FY27, agrochemicals were Rs 1,755 crore (about 83%) of Rs 2,125 crore revenue and non-agrochemicals Rs 371 crore (about 17%); Europe is the largest agrochemical market, followed by NAFTA.",
+  "new": [
+   {
+    "name": "Surge in the non-agrochemical (conveyor belt) business",
+    "kind": "business_line",
+    "what": "The non-agrochemical segment is long-established but was flat in FY26 (Rs 551 crore, +1%). It has now accelerated sharply: +15% in Q1 FY27, +68% to Rs 212 crore in Q2 FY27 and +40% to Rs 371 crore in H1. Management attributes the growth mainly to conveyor and rubber belts, which customers bought quickly after running down their stocks during shipping and trade uncertainty. The business is made to order, and its Q2 share of sales was about 20% against roughly 10% in FY26.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "Acceleration visible from Q1 FY27; the segment itself is long-standing",
+    "numbers": {
+     "revenue_cr": 371,
+     "revenue_period": "H1 FY27 (Q2 FY27: Rs 212 crore)",
+     "share_of_sales_pct": 17.5,
+     "growth_pct": 40,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "In May 2026 (T3) management guided non-agro growth of 'about 5% to 10%'; H1 growth of 40% is far above this, and no updated guidance was given in T1",
+     "market": null
+    },
+    "numbers_note": "The share of sales is computed from H1 FY27 figures (371/2,125). The Q2 share is 212/1,052, about 20%.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "The segment was about 10.5% of FY26 sales (551/5,268) and 17-20% in H1 and Q2 FY27. Management ties the surge to customer restocking, so a level within 10-25% is what the stated figures support.",
+    "earnings_effect": "Management said non-agro margins fell in Q2 because transportation costs for conveyor belts have risen sharply. The documents do not give the segment's margin against agrochemicals.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "agrochemical business grew by 5% year-on-year to INR840 crores, whereas non-agrochemical business grew by 68% year-on-year to INR212 crores."
+     },
+     {
+      "doc": "T1",
+      "quote": "Mainly because of conveyor belts, rubber belts, which are used for transportation of goods and material handling."
+     },
+     {
+      "doc": "T1",
+      "quote": "And all of a sudden, they found that they are running short of their stocks, and they started buying at a faster speed."
+     }
+    ],
+    "watch": "The growth is described as a restocking burst after supply-chain uncertainty, so it may not be sustained, and rising freight costs are already compressing its margins."
+   },
+   {
+    "name": "Stepped-up US registrations via data compensation",
+    "kind": "geography",
+    "what": "The company is spending more heavily to win registrations in the US, where it must pay data compensation to innovators, partly set through arbitration. H1 FY27 registration capex reached Rs 419 crore, and full-year capex guidance rose to Rs 550-600 crore from Rs 450-500 crore given in January. NAFTA registrations rose from 321 (Dec 2025) to 333 (Sep 2026). NAFTA revenue grew about 30% in Q2 with significantly better margins.",
+    "newness": "more_of_the_same",
+    "stage": "scaling",
+    "since": "Heavy data-compensation payments from Q1 FY27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 30,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 419,
+     "target": "FY27 planned capex of INR550 crores to INR600 crores",
+     "market": null
+    },
+    "numbers_note": "The Rs 419 crore is total H1 FY27 registration capex; the US portion was not disclosed and was offered offline. The 30% growth is NAFTA regional revenue in Q2 FY27.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "NAFTA is already a large region, but the documents do not size the revenue the new US registrations will add. The CFO said only that the capitalised products 'will give a higher revenue in the future'.",
+    "earnings_effect": "Registrations are amortised over 5 years. D&A rose to about Rs 100 crore a quarter from Rs 70-75 crore and is guided at about Rs 370-375 crore for FY27, which weighs on EBIT. NAFTA gross margin was about 40% in Q2 against 25% for FY26.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "we are also focusing on the US, particularly where we have to pay a data compensation and that resulted in this increase in capex in the H1."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our experts are saying that this will go much lesser amount, but the results came -- I mean the output came much higher. These are totally unpredictable."
+     },
+     {
+      "doc": "T1",
+      "quote": "Revenue from the region grew about 30% year-on-year with significantly better margins."
+     }
+    ],
+    "watch": "Data-compensation costs came in far above management's own expectation, and the revenue payback on this spend is unquantified."
+   },
+   {
+    "name": "Move toward B2C / factory-to-farmer sales",
+    "kind": "customer_class",
+    "what": "The company sells mainly to distributors (B2B) but says it is trying to sell more directly toward farmers (B2C) and to build a sales force as forward integration. Management says it is seeing some results but expects the scale-up to be slow, because B2C needs more manpower and wider geographic reach.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the scale up is not going to be so fast",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue, target or geography figures are given for B2C.",
+    "earnings_effect": "Not stated, beyond the need for more manpower.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are also making attempts to have B2C share of the market. We are working on that direction, and we are achieving some good results also."
+     },
+     {
+      "doc": "T1",
+      "quote": "We are looking at several geographies and the scale up is not going to be so fast. Because the B2C business requires a lot of manpower, smaller quantities, and very well-spread geographies as compared to B2B."
+     }
+    ],
+    "watch": "No numbers have been disclosed, and the higher manpower cost could weigh on the asset-light model."
+   },
+   {
+    "name": "Biological / bio-chem products",
+    "kind": "product",
+    "what": "Asked about the shift toward biologicals, management said the company is also moving into bio-chem products and that its product count there is rising. It also played down the market's size compared with conventional agrochemicals.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Not stated",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Management said the biocides market is much smaller than agrochemicals"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No revenue or registration count is given. Management said agrochemicals will grow faster than bio-chems.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "See, we are also going in the bio chem products, and our product are increasing in the bio chem products also."
+     },
+     {
+      "doc": "T1",
+      "quote": "See, total market for biocides is much smaller compared to agrochemicals."
+     }
+    ],
+    "watch": "The effort is unquantified, and management itself sees it as small."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "Agrochemical selling prices are recovering slowly from the post-COVID slump but remain well below pre-COVID levels.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "It is improving. The speed of improvement is still not as per our expectation, but it is improving."
+   },
+   {
+    "condition": "Tight product availability in NAFTA is lifting the company's margins there.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We have found in first half the demand is good and availability is lesser that is giving us a better possibilities and better margins."
+   },
+   {
+    "condition": "Heat and drought in Central and Eastern Europe have made distributors cautious about restocking, so Europe agro sales fell in H1.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "distributors have taken a cautious approach to restocking."
+   },
+   {
+    "condition": "Shipping disruptions in the Red Sea and Hormuz are lengthening transit times and raising freight costs.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "So it's only taking extra time. The cost of freight is also increasing but it is not affecting the performance."
+   },
+   {
+    "condition": "A weaker euro against the dollar is a cost for the company, since it buys in dollars and sells in many currencies.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "Earlier, the Euro-Dollar exchange rate was more favourable to us, but the things will get normalized."
+   }
+  ],
+  "summary": "Little at Sharda Cropchem is truly new. It remains a registration-led marketer of generic agrochemicals sourced from China. The biggest change is the existing conveyor-belt business: non-agro revenue grew 68% in Q2 FY27 to Rs 212 crore and is now about 17-20% of sales, against about 10% in FY26. Management attributes this to a customer restocking rush and says freight costs are cutting its margins. The company has also raised registration spending, mainly on US data compensation. FY27 capex guidance went up to Rs 550-600 crore from Rs 450-500 crore, and amortisation rose to about Rs 100 crore a quarter, while NAFTA grew about 30% with better margins. B2C selling and bio-chem products are early efforts with no figures given. Guidance in the latest call is unchanged on revenue growth (10-15%) and EBITDA margin (18-20%), but H1 volumes fell 3.5%. The company is therefore relying on a strong H2 and a European recovery, both still unproven.",
+  "nothing_new_because": null
+ }
+}

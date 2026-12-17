@@ -1,0 +1,474 @@
+{
+ "symbol": "UNIPARTS",
+ "stamp": "02c76656679346fe72a573ca55fe7c66",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:22:53",
+ "usage": {
+  "input": 112274,
+  "output": 9350,
+  "seconds": 77
+ },
+ "cost_usd": 0.636096,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1346.0,
+   "sales_prev_ttm_cr": 1012.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 379.0,
+   "sales_growth_latest_quarter": 0.36823104693140785,
+   "opm_pct": 22.0,
+   "industry": "Auto Components & Equipments",
+   "broad_industry": "Auto Components",
+   "market_value_rank": 931
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106856779",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-12",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106738530",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-01",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106650707",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106537708",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-21",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106452077",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-04",
+    "title": "Investor presentation",
+    "doc_id": "106845592",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-04",
+    "title": "Investor presentation",
+    "doc_id": "106725065",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Uniparts India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106445258",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-14",
+    "title": "Outcome of Board Meeting — Board meeting held on November 14, 2025.",
+    "doc_id": "106445270",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-12-05",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106462105",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-12-28",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106480095",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-09",
+    "title": "Outcome of Board Meeting — Uniparts India Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106526743",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-12",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106532369",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106555092",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-11",
+    "title": "General Updates — General Updates",
+    "doc_id": "106555113",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-04-17",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106593119",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Updates — 'Annual Secretarial Compliance Report'.",
+    "doc_id": "106634414",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Outcome of Board Meeting — Uniparts India Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106640276",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-05-25",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106640280",
+    "opened": false
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-06-25",
+    "title": "Updates — 'Update/ Clarification on Machine Readable Form / Legible copy of Financial Results'.",
+    "doc_id": "106675031",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Outcome of Board Meeting — Uniparts India Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106724998",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-17",
+    "title": "Appointment — Appointment of Mr Manish Singh as Chief Human Resource Officer of the company w.e.f. August 17, 2026.",
+    "doc_id": "106747107",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-05",
+    "title": "Updates — 'Business Responsibility and Sustainability Report for FY 2025-26 '.",
+    "doc_id": "106771662",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Uniparts India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845559",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106887696",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-12-15",
+    "title": "Updates — 'Intimation under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015'.",
+    "doc_id": "106887705",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Uniparts India makes engineered components for off-highway vehicles. Its two main products are three-point linkage systems (3PL) for tractors and precision machined parts (PMP) such as pins and bushings, sold to global agriculture and construction equipment makers and to aftermarket retailers. In H1 FY27, 3PL was 43% and PMP was 55% of finished-goods sales, with small fabrication, PTO and hydraulic components making up the rest. Construction equipment was about 45% of revenue in Q1 FY27, large agriculture was close to 20% at the end of FY26, and aftermarket was 16.5% in Q2 FY27. North America is the largest market (about 53% of FY26 sales, with Europe about 25%), and about 53% of Q2 FY27 sales went through the company's overseas warehouses. Sales were ₹1,346 crore over the last four quarters, and the latest quarter of ₹379 crore was the highest in its history.",
+  "new": [
+   {
+    "name": "Small and medium fabrication as a third product platform",
+    "kind": "business_line",
+    "what": "About 2 to 3 years ago the company set up a fabrication facility in Ludhiana for small and medium fabricated structures. It now supplies fabrications to OEM customers alongside its linkages and machined parts. The business is still only about one percent of revenue, but it accounts for 12% to 15% of new business wins. Management expects it to become a meaningful third platform within 18 to 24 months.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Fabrication facility in Ludhiana commenced around 2023, per the milestones slide; management says it was set up about 2 to 3 years ago.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "in the next 18 to 24 months definitely has the ability to be a meaningful third platform, which, yes, in the high single digits, if not 10% of revenue share",
+     "market": null
+    },
+    "numbers_note": "Management describes current fabrication revenue only as 'about a percentage of our total revenue'. Fabrication is 12% to 15% of the more than ₹225 crore of annualised new business wins, which works out to roughly ₹27 to ₹34 crore of annual peak value. That is annualised potential, not booked revenue.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Management's stated ambition is high single digits, if not 10%, of revenue within 18 to 24 months. Fabrication's 12% to 15% share of roughly ₹225 crore of yearly wins (about ₹27 to ₹34 crore of peak annual value) is about 2% to 2.5% of current sales per year of wins, so reaching the target needs several years of wins or a larger OEM programme.",
+    "earnings_effect": "Not stated separately. Management says 3PL, PMP and fabrication have similar margins, with margin driven mainly by the delivery channel.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "But of our new business wins, this segment is roughly 12% to 15% of the new business wins that we are getting."
+     },
+     {
+      "doc": "T1",
+      "quote": "And we expect fabrication to become a meaningful contributor within the next 18 to 24 months."
+     },
+     {
+      "doc": "T1",
+      "quote": "So Dheeraj, fabrication in the next 18 to 24 months definitely has the ability to be a meaningful third platform, which, yes, in the high single digits, if not 10% of revenue share."
+     }
+    ],
+    "watch": "The business is still about 1% of sales, and the jump to high single digits depends on OEM programmes that are still under discussion."
+   },
+   {
+    "name": "Mexico near-shoring warehouse",
+    "kind": "geography",
+    "what": "The company has opened a warehouse in Mexico to supply customers who are moving production there, extending its higher-margin warehouse-sales model. The warehouse was ready in October 2025, but first customer dispatches only began in November 2026. Management expects single-digit US$ million revenue in H2 FY27 from one customer, with two more to ramp up later. A second phase may add manufacturing in Mexico.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "The warehouse was operational in October 2025, and first customer dispatches began in November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": "H2 FY27 (single-digit US$ million guided)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "the Mexico business will be single-digit million dollar revenue this year",
+     "market": null
+    },
+    "numbers_note": "No rupee figure is given. At 85 per US$ (the documents give no rate), single-digit US$ million means below about ₹85 crore. The August call's 'mid-single-digit million' would be about ₹40 to ₹45 crore.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "A mid-single-digit US$ million (about ₹42 crore at 85/US$) is roughly 3% of the ₹1,346 crore trailing sales. Growth beyond that depends on two more customers ramping up and on possible local manufacturing, neither of which is sized.",
+    "earnings_effect": "Positive. Warehouse sales are the company's highest-margin channel, and management expects 'another impetus' to profitability as Mexico business grows.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "So the Mexico business will be single-digit million dollar revenue this year."
+     },
+     {
+      "doc": "T1",
+      "quote": "No, we've only started dispatches in November."
+     },
+     {
+      "doc": "T3",
+      "quote": "But as these businesses start to fructify, we definitely are going to see another impetus coming to the profitability."
+     }
+    ],
+    "watch": "First supplies were expected from Q4 FY26, then Q3 FY27, and only began in November 2026, so the pace of ramp-up across the three customers is unproven."
+   },
+   {
+    "name": "Large-tractor (above 70 HP) three-point linkage",
+    "kind": "product",
+    "what": "The company dominates linkages for small tractors below 70 HP but has only a single-digit share above 70 HP. Over the last 2 to 3 years it has targeted large tractors through long OEM validation cycles. It has won a very large European programme and a new US order, and it received a US patent for a lower link hook in August 2026. Large ag was close to 20% of revenue at the end of FY26 and grew 10% year-on-year while the industry fell about 17%.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Focused effort began about 2 to 3 years ago, and large European awards were won in FY26.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": 10,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Above 70 HP three-point linkage, where the company says it has a single-digit market share"
+    },
+    "numbers_note": "The 20% share of revenue is at the end of FY26. The 10% growth is year-on-year in Q2 FY27. About 35% of new business awards are in large ag.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Large ag is already about 20% of sales. About 35% of the ₹225 crore-plus annual wins (roughly ₹79 crore of peak annual value) is going to this segment, and the industry cycle is expected to recover from 2027.",
+    "earnings_effect": "Management says margins are set by delivery channel rather than end segment, so no specific margin effect is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "However, yet our revenue in this segment grew 10% year-on-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "And that is why today, you are seeing that roughly about 35% of our new business awards are towards the large ag segment."
+     },
+     {
+      "doc": "T3",
+      "quote": "And today, at the end of FY26, that's 20% of our revenue."
+     }
+    ],
+    "watch": "Validation cycles last 18 to 36 months and the large-ag industry is still in its trough, so both conversion of wins and timing of the recovery are uncertain."
+   },
+   {
+    "name": "Construction-equipment parts riding the US data-centre and AI build-out",
+    "kind": "customer_class",
+    "what": "The company has supplied construction OEMs since about 2012, so this is not a new business. What is new is the demand driver: US construction tied to data centres, power generation and AI infrastructure, plus infrastructure and green-energy spending in Europe. Construction sales grew 49% year-on-year in Q2 FY27 and reached about 45% of revenue, aided by new wins and customer programmes that exceeded expectations.",
+    "newness": "more_of_the_same",
+    "stage": "significant",
+    "since": "The recovery began late calendar 2025 to early 2026, per management.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 45,
+     "growth_pct": 49,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "we are very, very confident that this growth is going to continue for the foreseeable future",
+     "market": null
+    },
+    "numbers_note": "The 45% share is for Q1 FY27 (T2). The 49% growth is year-on-year in Q2 FY27 (T1/P1).",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "Construction is already about 45% of sales. Management says it does not want over-reliance on any one industry, so its share may rebalance as agriculture recovers.",
+    "earnings_effect": "Volume growth drives operating leverage. Management says segment margins are similar and delivery channel drives margin.",
+    "evidence": [
+     {
+      "doc": "P1",
+      "quote": "Against this backdrop, Uniparts’ sales in the construction segment grew 49% year-on-year."
+     },
+     {
+      "doc": "T2",
+      "quote": "Ashutosh, you are right that in Q1 FY27, the business has really seen a good growth in the construction business, which is today 45% of our total revenue."
+     }
+    ],
+    "watch": "Analysts raised the risk of slower US AI capex after the midterm elections; management says it sees no change in schedules but acknowledges possible delays."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-05",
+    "what": "Trailing 12-month new business awards (annualised peak potential), mostly in construction and large agriculture",
+    "customer": null,
+    "value_cr": 225,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "New business wins, in fact, have been very good, and they continue to exceed INR225 crores, concentrated largely in construction and large agriculture."
+   },
+   {
+    "date": null,
+    "what": "Very large large-agriculture linkage business won with a European OEM",
+    "customer": "European large ag OEM (not named)",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We've won a very large business in Europe last year."
+   },
+   {
+    "date": null,
+    "what": "New large-agriculture order in the US",
+    "customer": null,
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We just won a new order in the U.S."
+   }
+  ],
+  "order_book": {
+   "value_cr": 225,
+   "as_of": "2026-09-30 (trailing 12 months, stated on the 5 November 2026 call)",
+   "doc": "T1",
+   "quote": "New business wins, in fact, have been very good, and they continue to exceed INR225 crores, concentrated largely in construction and large agriculture."
+  },
+  "partnerships": [],
+  "industry": [
+   {
+    "condition": "US construction demand from data centres, power generation and AI infrastructure, with steadier infrastructure and green-energy demand in Europe",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "In North America, construction activity linked to data centers, power generation and AI-related infrastructure continue to drive growth."
+   },
+   {
+    "condition": "Small-tractor cycle turning up after three years of decline",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "As we have shared previously, after 3 years of continuous decline, the small agriculture cycle has started to turn, and we are now seeing year-on-year growth in this segment."
+   },
+   {
+    "condition": "Large-tractor industry volumes still falling, with recovery expected in 2027",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Industry volumes for tractors above 100 horsepower and 4-wheel drive tractors are down roughly 17% this year."
+   },
+   {
+    "condition": "Steel price inflation, passed through to customers with a lag",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We have seen a price increase in steel. There's been a rapid increase of prices across the world in steel."
+   },
+   {
+    "condition": "Lower US reciprocal tariff on India against China, reviving China Plus One projects in PMP and aftermarket",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T4",
+    "quote": "As we are mentioning, this actually gives a real resurrection to the China Plus One strategy because now China is at 45% tariff and India is at 18% reciprocal tariff."
+   }
+  ],
+  "summary": "Uniparts is mainly an established maker of tractor linkages and machined parts whose growth now comes from a recovering cycle and from pushing deeper into adjacent areas, rather than from a new business. The largest shift is in demand: US data-centre and AI construction drove a 49% rise in construction sales, which are now about 45% of revenue. Large-tractor linkages, where the company had a low share, have grown to about 20% of revenue and take about 35% of new wins. Two genuinely newer items are still small. Fabrication is about 1% of revenue but targeted at high single digits to 10% within 18 to 24 months. The Mexico warehouse made its first dispatch in November 2026 and is guided to single-digit US$ million (roughly 3% of sales at most) this year, through the highest-margin warehouse channel. Management says new wins of more than ₹225 crore a year in annualised peak value support mid-teens growth through the cycle and EBITDA margins above its 20% through-cycle target. The planned acquisitions in hydraulics, PTO and large fabrication remain only evaluations, and the fabrication ramp-up, the Mexico ramp-up and the large-ag recovery are all unproven.",
+  "nothing_new_because": null
+ }
+}

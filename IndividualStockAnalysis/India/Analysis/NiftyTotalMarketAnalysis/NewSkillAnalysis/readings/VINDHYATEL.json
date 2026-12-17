@@ -1,0 +1,569 @@
+{
+ "symbol": "VINDHYATEL",
+ "stamp": "20633c81e8ddde09137c1e4c6a677140",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:07:35",
+ "usage": {
+  "input": 93570,
+  "output": 8590,
+  "seconds": 68
+ },
+ "cost_usd": 0.54608,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 3286.0,
+   "sales_prev_ttm_cr": 4136.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 841.0,
+   "sales_growth_latest_quarter": -0.12395833333333328,
+   "opm_pct": 12.0,
+   "industry": "Civil Construction",
+   "broad_industry": "Construction",
+   "market_value_rank": 991
+  },
+  "left_out": [
+   "the annual report after its first 220,000 characters (its financial statements and notes)"
+  ],
+  "sections": [
+   {
+    "id": "R1",
+    "kind": "report",
+    "date": "2026-03-31",
+    "title": "Annual report for the year to 2026-03-31 (its opening part)",
+    "doc_id": "AR2026",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Vindhya Telelinks Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106439934",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on November 12, 2025.",
+    "doc_id": "106439962",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106439972",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2025-11-12",
+    "title": "Press Release — a press release dated November 12, 2025, titled \"Press Release\".",
+    "doc_id": "106440019",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2025-12-23",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106475487",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2025-12-26",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106478481",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-04",
+    "title": "Updates — 'Opening of Special Window for Transfer and Dematerialisation of physical securities.'.",
+    "doc_id": "106519978",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Outcome of Board Meeting — Vindhya Telelinks Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106524270",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-02-06",
+    "title": "Press Release — a press release dated February 06, 2026, titled \"Press Release\".",
+    "doc_id": "106524357",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-02",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106548236",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-21",
+    "title": "Amalgamation/Merger — Amalgamation/Merger",
+    "doc_id": "106563224",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-30",
+    "title": "Updates — 'Second 100-Day Campaign Saksham Niveshak '.",
+    "doc_id": "106574505",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-05-14",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106622713",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Vindhya Telelinks Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106638186",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 23, 2026.",
+    "doc_id": "106638193",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on May 23, 2026.",
+    "doc_id": "106638197",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Priya Shankar Dasgupta as Non- Executive Independent Director of the company w.e.f. November 21, 2026.",
+    "doc_id": "106638199",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Appointment — Appointment of Shri Pandanda Kariappa Madappa as Non- Executive Independent Director of the company w.e.f. May 23, 2026.",
+    "doc_id": "106638202",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Cessation — Cessation of Shri Bachh Raj Nahar as Non- Executive Independent Director of the company w.e.f. Jun 13, 2026.",
+    "doc_id": "106638209",
+    "opened": false
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106638212",
+    "opened": false
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106638219",
+    "opened": true
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-05-23",
+    "title": "Press Release — a press release dated May 23, 2026, titled \"Press Release dated 23rd May,2025.\".",
+    "doc_id": "106638222",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Letter to Shareholders for Web-link of Annual Report 2025-26.'.",
+    "doc_id": "106693630",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-10",
+    "title": "Updates — 'Business Responsibility and Sustainability Report ( BRSR) for the Financial Year 2025-26'.",
+    "doc_id": "106693678",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Change in Management — Change in Management",
+    "doc_id": "106725110",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Mr Pandanda Kariappa Madappa as Non- Executive Independent Director of the company w.e.f. May 23, 2026.",
+    "doc_id": "106725126",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-04",
+    "title": "Appointment — Appointment of Mr Priya Shankar Dasgupta as Non- Executive Independent Director of the company w.e.f. November 21, 2026.",
+    "doc_id": "106725132",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Outcome of Board Meeting — Vindhya Telelinks Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106732469",
+    "opened": false
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-08-07",
+    "title": "Press Release — a press release dated August 07, 2026, titled \"Submission of Press Release.\".",
+    "doc_id": "106732481",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Amalgamation/Merger — Receipt of Observation Letters with no objection from the National Stock Exchange of India Limited (NSE) and no adverse observations from BSE Limited (BSE) in relation to the Scheme of Amalgamation between Birla Cable Limited (Transferor Company) and Vindhya Telelinks Limited (Transferee Company) and their respective shareholders and creditors under Sections 230 to 232 and other applicable provisi",
+    "doc_id": "106745629",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-08-21",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106752283",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — ESG Rating.",
+    "doc_id": "106757076",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "General Updates — Corrigendum to the disclosure dated 4th August 2026 and voting results of the 43rd AGM of the Company held on 3rd August 2026, in respect of Item No. 5 concerning Re-appointment of Shri Priya Shankar Dasgupta (DIN: 00012552) as a Non-Executive Independent Director.",
+    "doc_id": "106757710",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-10",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106813411",
+    "opened": false
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Outcome of Board Meeting — Vindhya Telelinks Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106845744",
+    "opened": false
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-04",
+    "title": "Press Release — a press release dated November 04, 2026, titled \"Press Release\".",
+    "doc_id": "106845752",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Cessation — Cessation of Mr Priya Shankar Dasgupta as Non- Executive Independent Director of the company w.e.f. November 20, 2026.",
+    "doc_id": "106867751",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-20",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106867757",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Vindhya Telelinks makes telecommunication and specialty cables: optical fibre cables (OFC), railway signalling, quad and rolling-stock cables, solar PV cables, EV and ship-wiring cables, and FRP rods. It also runs a larger Engineering, Procurement and Construction (EPC) business that builds water (mainly the Uttar Pradesh Jal Jeevan Mission), power distribution and substation, irrigation and telecom network projects for mostly government customers. In FY2025-26 standalone revenue was ₹3,566 crore. The EPC segment contributed ₹2,708.5 crore (about three-quarters) and the Cable segment's product sales were ₹884.1 crore (about a quarter). Sales for the last four reported quarters fell to ₹3,286 crore from ₹4,136 crore, because EPC revenue dropped when government funding for Jal Jeevan Mission was delayed.",
+  "new": [
+   {
+    "name": "Specialty optical fibre cable capacity for data centres and fibre sensing",
+    "kind": "capacity",
+    "what": "In November 2025 the board approved a ₹36.70 crore expansion of specialty optical fibre cable capacity at Rewa. The new capacity serves fibre sensing, factory security and automation, and data-centre interconnect cabling. The company says demand driven by AI data centres has created a shortage of special fibre and pushed prices up. Specialty OFC, together with solar cables, drove the 11.6% growth of the Cable segment in FY26, and the higher OFC contribution drove the cable-led profit jump in Q2 FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Capex approved 12 November 2025; the growth contribution was visible in FY2025-26 and in the first half of FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 36.7,
+     "target": null,
+     "market": "AI related infrastructure investment is projected to exceed $3 trillion over the next five years according to Moody's Ratings (global, as cited in the annual report)"
+    },
+    "numbers_note": "The documents give no revenue for specialty OFC on its own. The whole Cable segment's product sales rose to ₹884.10 crore from ₹792.22 crore in FY26 (+11.6%).",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents size neither the revenue from specialty OFC nor the output of the ₹36.70 crore capex. The only available figure is the whole Cable segment at about 25% of standalone FY26 revenue (₹884 crore of ₹3,566 crore).",
+    "earnings_effect": "Positive as the company presents it. Cable segment profit before depreciation and tax rose to ₹71.92 crore in FY26 from ₹53.68 crore, while EPC fell to ₹17.30 crore. Q2 FY27 net profit rose 82%, which the company attributes to strong cable-led performance and a higher OFC contribution.",
+    "evidence": [
+     {
+      "doc": "F003",
+      "quote": "Approved the plan for augmenting the production capacity of Speciality Optical Fibre Cables at Company's manufacturing facility situated in Rewa (M.P.)with an estimated aggregate capital outlay of Rs. 36.70 Crores to support emerging demand for comprehensive and reliable solutions in wide variety of growing verticals"
+     },
+     {
+      "doc": "R1",
+      "quote": "The Cable segment registered a growth of 11.60%, predominantly driven by strong demand for Solar and Specialty Optical Fibre Cables."
+     },
+     {
+      "doc": "F036",
+      "quote": "The Cable business recorded a significant improvement in operational performance, supported by higher scale and increased contribution from the Optical Fibre Cable (OFC) business."
+     }
+    ],
+    "watch": "The company itself notes that the OFC market is cyclical, so the current price rise and fibre shortage could reverse."
+   },
+   {
+    "name": "Solar PV and E-beam irradiated cables (third E-beam facility)",
+    "kind": "capacity",
+    "what": "The company makes solar PV, rolling-stock, EV and ship-wiring cables using Electron Beam irradiation. It has two E-beam facilities running and was commissioning a third, expected by the end of Q1 FY2026-27. Most of the FY26 capital spending of ₹51.24 crore went to solar PV and other specialty cable capacity. Solar demand is one of the two stated drivers of the Cable segment's growth.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Two E-beam facilities already operating before FY26; the third was due by the end of Q1 FY2026-27",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 51.24,
+     "target": null,
+     "market": "The solar industry and its ancillaries are projected to grow to ₹4.50 lakh crore of total addressable market by financial year 2035"
+    },
+    "numbers_note": "₹51.24 crore is the company's total FY26 capex (₹5,124.22 lakh). It was spent 'mainly' on solar PV and other specialty cable capacity, not on solar alone. The documents give no solar cable revenue.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No solar-cable revenue, capacity or target is stated. It sits inside a Cable segment that was about 25% of FY26 standalone revenue (₹884 crore of ₹3,566 crore).",
+    "earnings_effect": "Not stated separately. It is part of the Cable segment, whose profit before depreciation and tax rose to ₹71.92 crore in FY26 from ₹53.68 crore.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "The Company already has two E-Beam Radiation facilities operational and is in the process of commissioning the third E-Beam facility, which is likely to be operational by end of first quarter of financial year 2026-27."
+     },
+     {
+      "doc": "R1",
+      "quote": "The addition to the fixed assets of ` 5124.22 lakhs during the year is mainly for capacity augmentation of Solar PV Cables and other specialty cable infrastructure at its manufacturing facilities at Rewa (M.P.)."
+     }
+    ],
+    "watch": "The documents do not confirm that the third E-beam facility was commissioned, and they give no figure for solar-cable sales or pricing."
+   },
+   {
+    "name": "Amalgamation of Birla Cable Limited into the company",
+    "kind": "acquisition",
+    "what": "In March 2026 the board approved a scheme to merge group company Birla Cable Limited into Vindhya Telelinks, with an appointed date of 1 April 2026. Birla Cable shareholders would receive 10 Vindhya shares for every 115 Birla Cable shares. The company says the merger would combine complementary telecom-cable portfolios, from LAN cables to high-end specialty cables, and create a larger balance sheet for bidding on bigger EPC projects. NSE and BSE issued no-objection letters on 14 August 2026; approval from the National Company Law Tribunal (NCLT) is still pending.",
+    "newness": "adjacent",
+    "stage": "developing",
+    "since": "Board approval 21 March 2026; stock exchange observation letters received 14 August 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The documents do not state Birla Cable's sales or profits.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Birla Cable's revenue is not given anywhere in these documents, so the addition to sales cannot be sized.",
+    "earnings_effect": "The company expects synergies in procurement, logistics, IT and shared services, plus economies of scale, but quantifies none of them. The share issue will dilute existing holders' stake to some degree.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "Upon the Scheme becoming effective, the Transferor Company shall stand dissolved and the Transferee Company will issue and allot to the equity shareholders of the Transferor Company (other than Transferee Company), 10 equity shares of the face value of ` 10/- each fully paid of the Transferee Company for every 115 equity shares"
+     },
+     {
+      "doc": "F030",
+      "quote": "the Company has received Observation Letters with ‘no objection’ from NSE and ‘no adverse observations’ from BSE on August 14, 2026"
+     }
+    ],
+    "watch": "The merger still needs NCLT and shareholder approval, and the documents give no figures for Birla Cable's size or the expected synergies."
+   },
+   {
+    "name": "Gas-insulated power substation project in New Delhi (NDMC area)",
+    "kind": "order",
+    "what": "In FY26 the EPC business won a gas-insulated power substation project in the NDMC area of New Delhi. The company describes this as expanding its footprint in power infrastructure. It sits next to its existing power distribution work, and it comes as the company bids more selectively to reduce its reliance on Jal Jeevan Mission water projects.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Awarded during FY2025-26",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The order value is not stated.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No order value and no power-segment order book are given.",
+    "earnings_effect": "Not stated.",
+    "evidence": [
+     {
+      "doc": "R1",
+      "quote": "During the year, the Company was awarded an important power (gas insulated) substation project in NDMC area of New Delhi, which further expanded its footprint in the power infrastructure domain."
+     }
+    ],
+    "watch": "Without a stated value it is impossible to tell whether this offsets the fall in water EPC revenue."
+   }
+  ],
+  "orders": [
+   {
+    "date": null,
+    "what": "Gas-insulated power substation project in the NDMC area of New Delhi, awarded in FY2025-26",
+    "customer": "Not named; the project is in the NDMC area of New Delhi",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "R1",
+    "quote": "During the year, the Company was awarded an important power (gas insulated) substation project in NDMC area of New Delhi, which further expanded its footprint in the power infrastructure domain."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-21",
+    "kind": "acquisition",
+    "with": "Birla Cable Limited (group company)",
+    "what": "Scheme to merge Birla Cable into Vindhya Telelinks at 10 Vindhya shares for every 115 Birla Cable shares",
+    "opens": "A combined cable portfolio from LAN to specialty cables, merged capacities, and a larger net worth for pre-qualifying on bigger infrastructure projects",
+    "value_cr": null,
+    "doc": "F030",
+    "quote": "the Company has received Observation Letters with ‘no objection’ from NSE and ‘no adverse observations’ from BSE on August 14, 2026"
+   },
+   {
+    "date": "2025-05-23",
+    "kind": "licence",
+    "with": "HUBER+SUHNER AG, Switzerland",
+    "what": "Renewal for three years of the Radox® technology licence for manufacturing rolling-stock cables",
+    "opens": "Continued access to licensed technology for railway rolling-stock cables. This is a renewal of an existing licence, not a new one.",
+    "value_cr": null,
+    "doc": "R1",
+    "quote": "The Radox® Technology Cooperation Agreement between the Company and HUBER+SUHNER AG, Switzerland (“H+S”) for manufacturing license/knowhow of Rolling Stock Cables for Railway and allied sector has been renewed for a further period of three (3) years effective from May 23, 2025."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "AI data-centre spending has created a shortage of special optical fibre and steep price increases",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The surge in spending has triggered a shortage of special optical fibre, a critical ecosystem in advanced AI computing connectivity resulting in steep increase in prices."
+   },
+   {
+    "condition": "Optical fibre cable prices are rising after an extended period of weak prices",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "After an extended period of subdued pricing and lower demand in several regions, the optical fibre cable prices have been steadily rising alongside sustained demand growth."
+   },
+   {
+    "condition": "Government capital spending on the Jal Jeevan Mission slowed, cutting EPC revenue and swelling receivables",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "strong",
+    "doc": "R1",
+    "quote": "The EPC business segment registered a decline of 18.04% in Revenue from Operations, primarily due to reduced revenue from operations from the Uttar Pradesh–Jal Jeevan Mission (JJM) project, owing to a slowdown in government capital expenditure."
+   },
+   {
+    "condition": "Strong solar build-out is driving demand for E-beam irradiated solar PV cables",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "This new investment cycle led by solar green energy is driving strong demand for solar PV cables, particularly those produced using E-Beam Irradiation Technology, which enhances durability, thermal resistance, and current-carrying capacity."
+   },
+   {
+    "condition": "Raw material price volatility linked to the West Asia conflict raises EPC project costs",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "R1",
+    "quote": "Fluctuations in raw material prices due to ongoing west Asia disturbances pose risk of abnormal increase in costs of the EPC projects."
+   }
+  ],
+  "summary": "Two main things are new at Vindhya Telelinks. First, its cable business is growing on the back of an AI-driven optical fibre upcycle and the solar build-out. Second, it plans to absorb group company Birla Cable through a share-swap merger. The cable side is backed by a ₹36.70 crore specialty OFC expansion, a third E-beam facility for solar and other specialty cables, and stated industry shortages and price rises. These are already visible in the numbers: Cable segment sales grew 11.6% to ₹884 crore in FY26 (about a quarter of revenue), cable profit before depreciation and tax rose to ₹71.92 crore, and Q2 FY27 net profit rose 82%. Against this, the larger EPC business (about three-quarters of revenue) is shrinking because Jal Jeevan Mission funding was delayed, which is why trailing sales fell to ₹3,286 crore from ₹4,136 crore. The documents give no separate revenue for specialty OFC or solar cables, no size for Birla Cable, and no order book, so how large each new item can become cannot be measured from them. The company is also 'evaluating' ways to monetise its IP-1 passive fibre network, but has stated no concrete step, so that is not treated as new here. What remains unproven: how long the OFC price cycle lasts, the NCLT approval of the merger, and whether EPC cash flows recover.",
+  "nothing_new_because": null
+ }
+}

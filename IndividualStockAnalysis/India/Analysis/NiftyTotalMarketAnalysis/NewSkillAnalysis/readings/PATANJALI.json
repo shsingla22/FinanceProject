@@ -1,0 +1,703 @@
+{
+ "symbol": "PATANJALI",
+ "stamp": "857db1c819f1b2f2c3ef960810833f0c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:47:24",
+ "usage": {
+  "input": 76500,
+  "output": 12139,
+  "seconds": 97
+ },
+ "cost_usd": 0.54878,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 44300.0,
+   "sales_prev_ttm_cr": 37232.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 11323.0,
+   "sales_growth_latest_quarter": 0.1581262145852511,
+   "opm_pct": 3.8,
+   "industry": "Edible Oil",
+   "broad_industry": "Agricultural Food & other Products",
+   "market_value_rank": 220
+  },
+  "left_out": [],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-20",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106867762",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-24",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106754459",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-06-05",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106656290",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-18",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106539358",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-12-09",
+    "title": "Action(s) taken or orders passed — Action(s) taken or orders passed",
+    "doc_id": "106464338",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-01-05",
+    "title": "General Updates — General Updates under Regulation 30 of LODR, 2015.",
+    "doc_id": "106487779",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-01-28",
+    "title": "General Updates — allotment of 89,868 equity shares of face value of Rs. 2/- each pursuant to exercise of options under PFL Employee Stock Option Plan 2023 ( ESOP 2023 / Plan )",
+    "doc_id": "106509491",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "General Updates — Intimation of ESOP Grant IV under PFL Employee Stock Option Plan 2023 ( ESOP 2023 )",
+    "doc_id": "106530630",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Board meeting held on February 11, 2026.",
+    "doc_id": "106530648",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-02-11",
+    "title": "Outcome of Board Meeting — Patanjali Foods Limited has submitted to the Exchange, the unaudited standalone and consolidated financial results for the quarter and nine months ended on December 31, 2025.",
+    "doc_id": "106530662",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-02-20",
+    "title": "General Updates — Disclosure Of ESG Rating By NSE Sustainability Ratings & Analytics Limited.",
+    "doc_id": "106541264",
+    "opened": true
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-03-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106548973",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-03-05",
+    "title": "General Updates — General Updates",
+    "doc_id": "106550462",
+    "opened": true
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-03-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106552895",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-03-13",
+    "title": "General Updates — Intimation of allotment of 1,86,082 equity shares of face value of Rs. 2/- each pursuant to exercise of options under PFL Employee Stock Option Plan 2023 ( ESOP 2023 / Plan )",
+    "doc_id": "106556851",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-03-14",
+    "title": "Agreements — Patanjali Foods Limited has informed the Exchange that the Company has entered into separate agreement(s) with M/s. Patanjali Ayurved Limited ( PAL ), a Promoter Group Company.",
+    "doc_id": "106557752",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-03-17",
+    "title": "General Updates — General Updates",
+    "doc_id": "106559384",
+    "opened": true
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-04-21",
+    "title": "General Updates — Communication to Shareholders Intimation of tax deduction at source (TDS)",
+    "doc_id": "106595499",
+    "opened": true
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-05-12",
+    "title": "General Updates — Intimation of allotment of 4,400 equity shares of face value of Rs. 2/- each pursuant to exercise of options under PFL Employee Stock Option Plan 2023.",
+    "doc_id": "106618755",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-05-27",
+    "title": "General Updates — show cause notice by the Office of the Assistant Commissioner (ST), Royapuram (C) Assessment Circle, North Division, Chennai, GST.",
+    "doc_id": "106643796",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-05-28",
+    "title": "Updates — Clarification on disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+    "doc_id": "106645622",
+    "opened": true
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-05-30",
+    "title": "Outcome of Board Meeting — Patanjali Foods Limited has submitted to the Exchange, the Audited Financial Results for the quarter and year ended March 31, 2026.",
+    "doc_id": "106649701",
+    "opened": false
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-06-02",
+    "title": "Updates — 'Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015.'.",
+    "doc_id": "106652515",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-06-09",
+    "title": "General Updates — General Updates",
+    "doc_id": "106658686",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-06-13",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106662807",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-06-19",
+    "title": "General Updates — Investment through Rights Issue in Contemporary Agro Private Limited, Wholly Owned Subsidiary of the Company.",
+    "doc_id": "106667733",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-06-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106669023",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-07-15",
+    "title": "General Updates — General Updates",
+    "doc_id": "106698345",
+    "opened": true
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-07-24",
+    "title": "General Updates — General Updates",
+    "doc_id": "106710539",
+    "opened": true
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-07-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106715382",
+    "opened": true
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Outcome of Board Meeting — Patanjali Foods Limited has submitted to the Exchange, the unaudited financial results for the quarter ended Jun 30, 2026.",
+    "doc_id": "106745535",
+    "opened": false
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-08-18",
+    "title": "Updates — 'Communication to Shareholders Intimation of tax deduction at source (TDS)'.",
+    "doc_id": "106748104",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — intimation under regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "doc_id": "106772485",
+    "opened": true
+   },
+   {
+    "id": "F030",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784249",
+    "opened": true
+   },
+   {
+    "id": "F031",
+    "kind": "filing",
+    "date": "2026-09-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106786442",
+    "opened": true
+   },
+   {
+    "id": "F032",
+    "kind": "filing",
+    "date": "2026-10-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106817080",
+    "opened": true
+   },
+   {
+    "id": "F033",
+    "kind": "filing",
+    "date": "2026-10-23",
+    "title": "General Updates — General Updates",
+    "doc_id": "106826886",
+    "opened": true
+   },
+   {
+    "id": "F034",
+    "kind": "filing",
+    "date": "2026-10-29",
+    "title": "General Updates — General Updates",
+    "doc_id": "106834868",
+    "opened": true
+   },
+   {
+    "id": "F035",
+    "kind": "filing",
+    "date": "2026-11-03",
+    "title": "General Updates — General Updates",
+    "doc_id": "106842040",
+    "opened": true
+   },
+   {
+    "id": "F036",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "General Updates — Patanjali Foods Limited has submitted the disclosure under regulation 30 of SEBI LODR.",
+    "doc_id": "106849247",
+    "opened": true
+   },
+   {
+    "id": "F037",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "Outcome of Board Meeting — Patanjali Foods Limited has submitted to the Exchange, the Unaudited Standalone and consolidated financial results for the quarter and half year ended September 30, 2026.",
+    "doc_id": "106860494",
+    "opened": false
+   },
+   {
+    "id": "F038",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106860500",
+    "opened": true
+   },
+   {
+    "id": "F039",
+    "kind": "filing",
+    "date": "2026-11-14",
+    "title": "General Updates — General Updates",
+    "doc_id": "106860509",
+    "opened": true
+   },
+   {
+    "id": "F040",
+    "kind": "filing",
+    "date": "2026-11-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106868230",
+    "opened": true
+   },
+   {
+    "id": "F041",
+    "kind": "filing",
+    "date": "2026-12-01",
+    "title": "General Updates — General Updates",
+    "doc_id": "106875869",
+    "opened": true
+   },
+   {
+    "id": "F042",
+    "kind": "filing",
+    "date": "2026-12-04",
+    "title": "General Updates — General Updates",
+    "doc_id": "106878830",
+    "opened": true
+   },
+   {
+    "id": "F043",
+    "kind": "filing",
+    "date": "2026-12-13",
+    "title": "Buyback — Patanjali Foods Limited has informed the Exchange that the meeting of Board of Directors to be held on December 16, 2026 to consider and approve proposal for buyback of fully paid-up equity shares of the Company.",
+    "doc_id": "106885813",
+    "opened": false
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Patanjali Foods sells edible oils and packaged FMCG goods across India through general trade, modern trade, e-commerce and quick commerce. It also runs an oil palm plantation business. In Q2 FY27 standalone revenue was ₹11,323 crore. Edible oils (palm, soya, sunflower and mustard brands such as Ruchi Gold, Mahakosh and Sunrich) brought in ₹8,532 crore, and the oil palm plantation business brought in ₹742 crore. The FMCG segment brought in ₹2,923 crore, about 26% of revenue, but 45% of EBITDA excluding unallocable income. FMCG covers foods (biscuits, staples, ghee, Nutrela soya chunks, ethnic foods, nutraceuticals) and a Home & Personal Care (HPC) business bought from the parent company in November 2024.",
+  "new": [
+   {
+    "name": "Home & Personal Care business acquired from parent Patanjali Ayurved",
+    "kind": "acquisition",
+    "what": "In November 2024 the company bought Patanjali Ayurved's HPC business (dental care under Dant Kanti, skin care, home care, hair care) as a slump sale for ₹1,100 crore. FY26 was its first full year in the listed company, with ₹2,660.83 crore of revenue. Skin care has become the fastest-growing part. It matters because HPC earns margins several times higher than edible oil, and it moves the company's mix toward FMCG.",
+    "newness": "adjacent",
+    "stage": "significant",
+    "since": "Acquired on a slump-sale basis in November 2024; FY26 was the first full year after integration.",
+    "numbers": {
+     "revenue_cr": 2660.83,
+     "revenue_period": "FY26 (Q2 FY27: ₹714 crore; H1 FY27: ₹1,343 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 13,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 1100,
+     "target": "We expect to close the year at what has been a broad basis, 15% growth in the HPC.",
+     "market": null
+    },
+    "numbers_note": "The ₹1,100 crore is the purchase consideration, not capex. The 13% growth is H1 FY27 year on year (Q2 FY27 was 11%). All figures are standalone.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "FY26 HPC revenue was ₹2,660.83 crore against standalone revenue of ₹40,169.58 crore, about 6.6%. Growing at the guided 15% a year for three years would take it to about ₹4,000 crore, roughly 8–9% of the current ₹44,300 crore trailing sales.",
+    "earnings_effect": "This business has a much higher margin than the rest. HPC EBITDA was ₹122 crore at 17.11% in Q2 FY27, against 3% in edible oil. Management guided toward 18%-plus. Margin was 24.95% in Q3 FY26, so it has come down since.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "We paid on a slump sale basis in November '24 on the business which has generated almost INR600 crores of EBITDA margin last year."
+     },
+     {
+      "doc": "T1",
+      "quote": "Our home and personal care business delivered a revenue of INR714 crores in Q2 of FY27, registering year-on-year growth of 11% and INR1,343 crores in first half of FY27, up 13% yearon-year."
+     },
+     {
+      "doc": "T1",
+      "quote": "So EBITDA for the HPC is 17.11%."
+     }
+    ],
+    "watch": "Growth is running at 11–13% against the 15% target, Q2 dental care grew only about 5% amid stronger competition, and HPC margin fell from about 25% in Q3 FY26 to 17% in Q2 FY27."
+   },
+   {
+    "name": "Oil palm plantation business maturing",
+    "kind": "business_line",
+    "what": "The company develops oil palm plantations with more than 90,000 farmers under the government's National Mission on Edible Oils. It had 1,27,265 hectares cultivated at 30 September 2026, out of 6.63 lakh hectares allocated. About 57% of the cultivated area is still immature, so output should rise as trees reach yielding age. Revenue and EBITDA jumped in FY26, and H1 FY27 revenue (₹1,482 crore) already approaches the whole of FY26.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "An existing business; management now describes it as a growing, high-margin earnings stream as plantations mature.",
+    "numbers": {
+     "revenue_cr": 1792.58,
+     "revenue_period": "FY26 (Q1 FY27: ₹740 crore; Q2 FY27: ₹742 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "This year our anticipation is that we should have a growth momentum of more than 15% again on our business; target of close to 40,000 additional hectares in 2026-27.",
+     "market": "Total allocated area of 6.63 lakh hectares, against 1,27,265 hectares cultivated."
+    },
+    "numbers_note": "The 25% growth is Q1 FY27 year on year. FY26 EBITDA was ₹357 crore, against ₹203 crore in FY25. Revenue is seasonal, for example ₹185 crore in Q4 FY26.",
+    "potential_share_of_sales": "2_to_5",
+    "potential_basis": "FY26 revenue of ₹1,792.58 crore was about 4.5% of ₹40,169.58 crore standalone revenue. Growing at the stated 15%-plus a year for three years gives about ₹2,700 crore, roughly 5–6% of current sales. That puts it near the top of this band, or slightly above it if sales do not grow.",
+    "earnings_effect": "Higher margin than the core business. FY26 EBITDA was ₹357 crore on ₹1,793 crore of revenue, about 20%; the Q3 FY26 margin was 22.81%. Management calls it an annuity-style, high-margin business that also helps when palm oil prices rise.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Oil palm is a long-term annuity-style business with high margin returns that strengthens our backward integration."
+     },
+     {
+      "doc": "T3",
+      "quote": "So, our revenue was INR1,793 crores, and our EBITDA was INR357 crores versus INR1,262 crores in the previous year and INR203 crores of EBITDA."
+     },
+     {
+      "doc": "T4",
+      "quote": "This year, our target is that we should do close to 40,000 additional hectares, which is a mix of 20,000 in the northeastern part of the country and 20,000 in the South India."
+     }
+    ],
+    "watch": "Planting is behind the stated pace: cultivated area grew only about 19,100 hectares between December 2025 (1,08,164 ha) and September 2026 (1,27,265 ha), against a 40,000-hectare target. Margins also depend on palm oil prices and on weather such as the weak monsoon."
+   },
+   {
+    "name": "Entry into namkeen (savoury snacks)",
+    "kind": "product",
+    "what": "In Q2 FY27 the company entered the namkeen category with 10 products, including bhujia, aloo bhujia, khatta meetha and crunchy peanuts, in ₹10, 200 g and 400 g packs. Management calls namkeen a large everyday category that fits its biscuit-led snacking presence and its distribution reach.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Q2 FY27 (quarter to September 2026)",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "Described only as 'a large everyday category'"
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The documents give no revenue, target or capacity for namkeen, so it cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Building on our presence in snacking, we entered the namkeen category this quarter with a range of 10 products in INR10, 200 grams and 400 g packs, including Bhujia, Aaloo Bhujia, khatta meetha, Crunchy Peanuts"
+     }
+    ],
+    "watch": "It is untested in a crowded category, and management itself says about a third of its launches do not do well."
+   },
+   {
+    "name": "Nutraceuticals portfolio rebuilt and turned profitable",
+    "kind": "product",
+    "what": "After restructuring the portfolio in FY26, the nutraceuticals range has turned EBITDA-positive. The range includes multivitamins, ashwagandha, gummies, Collagenprash and sports nutrition, mostly sold through e-commerce. Management hopes it becomes one of its stronger businesses, but it remains very small.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "The portfolio was rationalised during FY26; it was described as having turned positive by August 2026.",
+    "numbers": {
+     "revenue_cr": 39,
+     "revenue_period": "H1 FY27 (FY26: ₹58 crore; Q2 FY27: ₹21 crore)",
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "I am hoping that it will become one of our stronger performing businesses in the future.",
+     "market": "Described as one of the fastest growing segments in health and wellness"
+    },
+    "numbers_note": "Q4 FY26 EBITDA was ₹2 crore.",
+    "potential_share_of_sales": "under_2",
+    "potential_basis": "At ₹58 crore in FY26, it is about 0.1% of ₹40,169.58 crore revenue. Even several-fold growth would keep it well under 2%.",
+    "earnings_effect": "Moved from small losses to a small profit (₹2 crore EBITDA in Q4 FY26). Too small to matter for company earnings.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Nutraceuticals generated revenue of INR21 crores in the quarter and INR39 crores in the half year."
+     },
+     {
+      "doc": "T2",
+      "quote": "We have now turned positive and we continue intend to continue to grow that"
+     }
+    ],
+    "watch": "Its scale is negligible against company sales, and it competes with many new brands."
+   },
+   {
+    "name": "Modern trade, e-commerce, quick commerce and institutional channels",
+    "kind": "customer_class",
+    "what": "The company is pushing products into modern trade, e-commerce and quick commerce, which management says grow about 25% a year. Together these were about 15% of revenue in August 2026, and management targets 20% within 18 months. A November 2026 press release also reported 50% year-on-year growth in institutional business. These channels sell existing products rather than add new ones.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Ongoing; management said the share rose from 12% to 15% over the 15 months before August 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 15,
+     "growth_pct": 25,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "We want to take that number up to 20%, and I'm confident that over next 18 months we will see our numbers reaching 20% of the overall revenue through these channels.",
+     "market": null
+    },
+    "numbers_note": "The 15% combines modern trade, e-commerce and quick commerce, as stated in T2. The November 2026 press release (F036) says e-commerce is 'nearly 35% of total channel revenue' without defining the base, which conflicts with the 15% figure. It is not clear whether either share refers to the whole company or to FMCG only.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "The 20% target is a channel share of existing sales, not added revenue, and the documents do not say whether the base is total company sales or FMCG.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Currently, if I were to put those numbers together, we right now do close to about 15% between modern trade and e-commerce, quick commerce."
+     },
+     {
+      "doc": "F036",
+      "quote": "Also institutional business has delivered strong growth 50% y-o-y growth creating additional avenues for business expansion."
+     }
+    ],
+    "watch": "Channel figures are inconsistent between the call and the press release, and the shift may move sales between channels rather than add them."
+   },
+   {
+    "name": "Biscuit plant and land at YEIDA bought from promoter group",
+    "kind": "capacity",
+    "what": "In March 2026 the company agreed to take leasehold rights over part of a land parcel at the Yamuna Expressway authority (YEIDA), which has a partly built building. It also agreed to buy biscuit manufacturing plant and machinery installed there, both from promoter-group company Patanjali Ayurved. In November 2026 the closing date was pushed out by six months. The plant would add capacity to a biscuit business whose Q2 FY27 revenue grew 28%.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Agreements signed March 2026; closing extended on 14 November 2026.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": null
+    },
+    "numbers_note": "The value and capacity are not given in the excerpts provided.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity or value is stated. For context, the biscuit business made ₹1,907.81 crore in FY26 (about 4.7% of sales), but the plant's own contribution cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "F012",
+      "quote": "“Plant and Machinery Transfer Agreement” for purchase of biscuit manufacturing plant and machinery installed at the aforesaid plot."
+     },
+     {
+      "doc": "F039",
+      "quote": "PAL and the Company have mutually agreed to extend the closing period for completion of the formalities under the Principal Agreements by a further period of six months."
+     }
+    ],
+    "watch": "This is a related-party deal with no disclosed price or capacity in these documents, and its completion has already been delayed."
+   }
+  ],
+  "orders": [],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": "2026-03-14",
+    "kind": "acquisition",
+    "with": "Patanjali Ayurved Limited (promoter group)",
+    "what": "Agreements to take over leasehold rights to part of a YEIDA land parcel with a partly built building, and to buy the biscuit plant and machinery installed there; closing extended by six months on 14 November 2026.",
+    "opens": "Additional biscuit manufacturing capacity.",
+    "value_cr": null,
+    "doc": "F012",
+    "quote": "“Plant and Machinery Transfer Agreement” for purchase of biscuit manufacturing plant and machinery installed at the aforesaid plot."
+   },
+   {
+    "date": "2026-11-14",
+    "kind": "acquisition",
+    "with": "Patanjali Ayurved Limited (promoter group)",
+    "what": "Agreement to transfer leasehold rights over 42.5 acres at Pithampur, Madhya Pradesh. The CFO said it is to relocate the Mangliya (Indore) integrated plant, which is now in a residential area. An analyst on the call put the lease premium at ₹185 crore.",
+    "opens": "A new site for an existing plant; no new capability.",
+    "value_cr": 185,
+    "doc": "F038",
+    "quote": "has entered into an agreement with the Company, for transferring the leasehold rights and interest in respect of the parcels of land situated at Sector – 3, Industrial Growth Centre, Pithampur, District Dhar, Madhya Pradesh."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Government of India (National Mission on Edible Oils), Bihar",
+    "what": "Expression of interest submitted for empanelment and conditional allocation of an oil palm development area in Bihar, adding to existing MoUs with 12 state governments.",
+    "opens": "A possible new state for oil palm plantation.",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "During the quarter, we also submitted expression of interest for empanelment and conditional allocation for oil palm development area in Bihar under the National Mission on Edible Oils."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "On 24 September 2026 the government cut effective import duty on crude palm and soybean oil from 16.5% to 11%, and on crude sunflower oil to 5.5%. Domestic prices fell. The company passed the cut on to consumers and said the inventory loss was minimal. Even so, edible oil EBITDA margin fell from 5.22% in Q1 to 3% in Q2, which management partly linked to the duty change.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "on 24th September, the government reduced the effective import duty on crude palm oil and crude soybean oil from 16.5% to 11%, and on crude sunflower oil from 16.5% to 5.5%."
+   },
+   {
+    "condition": "Global vegetable oil prices are firm because palm oil supply is tight and biofuel demand is strong, including Indonesia's B50 mandate. Management says rising prices help a long-only holder of oil stocks and help its plantation business.",
+    "kind": "price_increase",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The global vegetable oil market remained firm through the quarter, driven by tighter palm oil supplies and strong biofuel demand."
+   },
+   {
+    "condition": "Wheat, sugar, milk, soybean, crude-linked inputs and freight all became more expensive, squeezing staples, ethnic foods and Nutrela margins. The company cut back staples volume deliberately to protect margins.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "We expect commodity inflation to continue in the near term."
+   },
+   {
+    "condition": "Rising inflation (CPI at 6.09% in October) and a 13% monsoon deficit are muting rural demand. The later festive calendar also shifted demand from Q2 into Q3.",
+    "kind": "demand_shift",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Amid inflationary pressure, early indications suggest some impact visible in demand."
+   },
+   {
+    "condition": "Edible oil pack sizes are being standardised. Management expects this to favour organised national brands and reports no financial impact from the change.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "weak",
+    "doc": "T1",
+    "quote": "We also welcome the standardization of edible oil pack sizes to be implemented with a threemonth transition period, which will improve transparency and create a more level playing field for organized national brands such as ours."
+   }
+  ],
+  "summary": "Little at Patanjali Foods is new in the sense of a fresh business. The main change of the last two years is the HPC business bought from its parent in November 2024. It made ₹2,660.83 crore in FY26, about 6.6% of sales, at EBITDA margins of 17–25%, far above edible oil's 2–5%. On the guided 15% growth it could reach roughly 8–9% of current sales in three years. The oil palm plantation business is not new but is scaling. FY26 revenue was ₹1,792.58 crore with EBITDA of ₹357 crore, up from ₹203 crore, and 57% of cultivated area is still immature. It could stay around 5% of sales as a high-margin earnings stream, though planting is behind the 40,000-hectare target. Genuinely new launches are small or unsized: namkeen entered this quarter with no figures given, and nutraceuticals is only ₹58 crore a year. The YEIDA biscuit plant and the Pithampur land are related-party capacity and relocation deals with the promoter group. In the industry, the September 2026 import duty cut and FMCG input inflation are hurting margins now (edible oil EBITDA fell to 3% in Q2), while firm global vegetable oil prices help. Separately, the board meets on 16 December 2026 to consider a share buyback (F043).",
+  "nothing_new_because": null
+ }
+}

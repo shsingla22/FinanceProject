@@ -1,0 +1,565 @@
+{
+ "symbol": "GANECOS",
+ "stamp": "8a7fed2659a4b2811643a514e2eae92c",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T00:52:45",
+ "usage": {
+  "input": 115983,
+  "output": 10489,
+  "seconds": 82
+ },
+ "cost_usd": 0.673712,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 1718.0,
+   "sales_prev_ttm_cr": 1442.0,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 513.0,
+   "sales_growth_latest_quarter": 0.4132231404958677,
+   "opm_pct": 12.0,
+   "industry": "Other Textile Products",
+   "broad_industry": "Textiles & Apparels",
+   "market_value_rank": 1054
+  },
+  "left_out": [
+   "2 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-11-06",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106850981",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-08-11",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106737555",
+    "opened": true
+   },
+   {
+    "id": "T3",
+    "kind": "transcript",
+    "date": "2026-05-29",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106648015",
+    "opened": true
+   },
+   {
+    "id": "T4",
+    "kind": "transcript",
+    "date": "2026-02-13",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106534714",
+    "opened": true
+   },
+   {
+    "id": "T5",
+    "kind": "transcript",
+    "date": "2025-11-19",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106450153",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-10-31",
+    "title": "Investor presentation",
+    "doc_id": "106838629",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-03",
+    "title": "Investor presentation",
+    "doc_id": "106722902",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "Outcome of Board Meeting — Ganesha Ecosphere Limited has submitted to the Exchange, the financial results for the period ended September 30, 2025.",
+    "doc_id": "106435748",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2025-11-10",
+    "title": "General Updates — Investor presentation",
+    "doc_id": "106436061",
+    "opened": false
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-02-03",
+    "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company — Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "doc_id": "106518405",
+    "opened": false
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-02-07",
+    "title": "Outcome of Board Meeting — Ganesha Ecosphere Limited has submitted to the Exchange, the financial results for the period ended December 31, 2025.",
+    "doc_id": "106525184",
+    "opened": false
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-04-01",
+    "title": "Updates — 'Ministry of Environment, Forest and Climate ChangeNotification dated 31st March, 2026'.",
+    "doc_id": "106576765",
+    "opened": true
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Capacity addition — Capacity addition",
+    "doc_id": "106634236",
+    "opened": true
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "Outcome of Board Meeting — Ganesha Ecosphere Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106634641",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-05-21",
+    "title": "General Updates — General Updates",
+    "doc_id": "106634711",
+    "opened": true
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Resignation — Resignation of Mr Narayanan Subramaniam as Non- Executive Independent Director of the company w.e.f. Jun 30, 2026.",
+    "doc_id": "106683711",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-07-01",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106683720",
+    "opened": false
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106684545",
+    "opened": false
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Updates — 'Minor Correction in the resignation letter/email of Independent Director '.",
+    "doc_id": "106684557",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Outcome of Board Meeting — Ganesha Ecosphere Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106722772",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Appointment — Appointment of Mr Rajiv Kumar Saxena as Non- Executive Independent Director of the company w.e.f. August 03, 2026.",
+    "doc_id": "106722806",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-08-03",
+    "title": "Change in Management — change in Management",
+    "doc_id": "106722821",
+    "opened": false
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-08-13",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106742625",
+    "opened": false
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "Disruption of Operations — Disruption of Operations",
+    "doc_id": "106744600",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Weblink Letter'.",
+    "doc_id": "106757997",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — ''.",
+    "doc_id": "106758013",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-08-26",
+    "title": "Updates — 'Cut-off date '.",
+    "doc_id": "106758019",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Change in Director(s) — Change in Director(s) of the company.",
+    "doc_id": "106783426",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-16",
+    "title": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals — Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+    "doc_id": "106820381",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "Outcome of Board Meeting — Ganesha Ecosphere Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106838373",
+    "opened": false
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-10-31",
+    "title": "General Updates — shifting of RPSF Plant from Kanpur Unit to Temra Unit",
+    "doc_id": "106838447",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "Ganesha Ecosphere recycles used PET bottles. Its older standalone business makes recycled polyester staple fibre (rPSF) and spun and dyed yarns for the textile, non-woven and home-furnishing industries. Its wholly owned subsidiaries at Warangal make recycled PET granules for food-grade and other packaging, recycled filament yarn and rPSF. Washed flakes come from a unit in Nepal. In Q2 FY27 standalone revenue was ₹316.49 crore of consolidated ₹512.96 crore. In November 2025 management put the legacy business at about 65% of revenue, with about 20% from chips and the rest from yarn.",
+  "new": [
+   {
+    "name": "Food-grade rPET granules (bottle-to-bottle) at Warangal",
+    "kind": "business_line",
+    "what": "The company now supplies recycled PET granules to beverage and FMCG brand owners for bottles. Annual contracts on a cost pass-through formula cover 85-90% of output. A 2026 government rule fixed the recycled-content mandate at 40% for FY27, and management says it now sells about 5,000 tons a month, roughly 20% of the market. This is the highest-margin part of the group and the reason the consolidated margin rose to 11.8-14.1%.",
+    "newness": "new_to_company",
+    "stage": "scaling",
+    "since": "Ganesha Ecopet began commercial operations partially on April 1, 2023; Warangal ramped rPET granules to 42,000 TPA in 2025",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": 20,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Consolidated top line of ₹2,300-2,500 crore for FY28; aiming for about 25% share of an rPET market of about 1 million tons",
+     "market": "rPET demand of around 1 million tons (by about 2030, at a 50% mandate); approved industry capacity of 4.2-4.5 lakh tons today"
+    },
+    "numbers_note": "The 20% share is the November 2025 product mix ('20% from the chips side'). No separate rPET revenue is disclosed; management gives only blended subsidiary figures.",
+    "potential_share_of_sales": "over_25",
+    "potential_basis": "In February 2026 management put the peak revenue of about 70,000 tons of rPET at ₹700-850 crore. That is already over 40% of last-twelve-month sales of ₹1,718 crore, and capacity is going to about 100,000 tons. Management also targets 65% of revenue from value-added products, against 40% now.",
+    "earnings_effect": "Higher margin than the legacy business. Management guides ₹20-22 per kg EBITDA for rPET and ₹22-24 per kg blended for the subsidiaries, against ₹7-8 per kg in the standalone fibre business. Raw-material costs pass through to customers with a one-month lag.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "Our fourth rPET granule production line at Warangal unit got the FSSAI approvals for food grade applications and has thus become eligible to cater to the growing food-grade packaging market."
+     },
+     {
+      "doc": "T1",
+      "quote": "Also if you're talking about the overall EBITDA numbers, we are very confident that we'll be able to achieve EBITDA close to INR20 a kg on a sustainable basis."
+     },
+     {
+      "doc": "T2",
+      "quote": "So basically, we -- for this year, this guidance was for the next FY28 for the consolidated numbers INR2,300 crores to INR2,500 crores."
+     }
+    ],
+    "watch": "Annual contracts come up for renewal in December 2026 while new FSSAI-approved capacity keeps arriving, so pricing and share depend on the renewals and on brand owners actually meeting the mandate."
+   },
+   {
+    "name": "rPET capacity expansion to about 100,000 TPA and beyond",
+    "kind": "capacity",
+    "what": "The 4th 22,500 TPA line got FSSAI approval in October 2026. A 5th 22,500 TPA line is being installed for Q4 FY27, and debottlenecking adds about 10,000-12,000 tons, taking Warangal to about 100,000 TPA of rPET. The Odisha greenfield project was dropped in favour of this brownfield route. Management says a further 50,000 tons at a new site would cost ₹250-300 crore.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "Board decision of May 20, 2026 to drop Odisha and expand Warangal",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 150,
+     "target": "Total capacity about 100,000 tons; around 150,000 tons of rPET hoped for by end FY28 ('We are working and hopefully, it would be delivered by the end of FY '28')",
+     "market": null
+    },
+    "numbers_note": "₹150 crore is the stated outlay for the 5th line and debottlenecking. The next 50,000 tons is a separate ₹250-300 crore estimate that has not been finalised.",
+    "potential_share_of_sales": "10_to_25",
+    "potential_basis": "Capacity rises from 64,500 to about 100,000 tons, about 35,000 extra tons. Management's ₹700-850 crore peak revenue for 70,000 tons implies the addition is material against ₹1,718 crore of sales; this is the increment within the rPET line above.",
+    "earnings_effect": "Management says operating leverage will improve substantially as the brownfield lines come in. A new line runs at non-food-grade prices until it gets FSSAI approval.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "The fifth rPET granules production line is currently under installation and is expected to be commissioned during Q4 of FY '27."
+     },
+     {
+      "doc": "T2",
+      "quote": "So we are adding 22,500 fresh capacity and we are making some debottlenecking making total capacity to 100,000 tons."
+     },
+     {
+      "doc": "T1",
+      "quote": "So as I told for 50,000 ton additional capacity, the capex would be around INR250 crores to INR300 crores."
+     }
+    ],
+    "watch": "The 5th line still needs FSSAI approval, and the expansion beyond 100,000 tons has no site or board approval yet."
+   },
+   {
+    "name": "Recycled filament yarn for global textile brands",
+    "kind": "product",
+    "what": "Warangal makes recycled filament yarn, with 12,240 TPA of capacity for B2F chips and filament yarn. The yarn qualified with a leading global textile brand early in 2026, with offtake from February. Utilisation is ramping slowly and approvals are under way with more customers.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Qualification announced in February 2026; offtake from February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "almost 20%-30% utilizations of our capacity of the filament yarn are going to be increased",
+     "market": null
+    },
+    "numbers_note": "The company does not disclose product-wise figures.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "Capacity is 12,240 TPA and is shared with B2F chips, and no revenue or volume is disclosed, so the product cannot be sized against ₹1,718 crore of sales.",
+    "earnings_effect": "Management says margins are good and that reaching optimum utilisation will add to overall EBITDA.",
+    "evidence": [
+     {
+      "doc": "T3",
+      "quote": "Our filament yarn has successfully qualified with the leading global textile brand and we expect to steadily improve utilization rate in this segment as well over the next three to six months' time."
+     },
+     {
+      "doc": "T1",
+      "quote": "So it is definitely improving. We are slowly ramping up the new customers' demands and also in process of doing approvals for a couple of more customers as well."
+     }
+    ],
+    "watch": "The ramp has been slow and was disrupted by the petrochemical price volatility, and no volumes are disclosed."
+   },
+   {
+    "name": "Textile waste as alternative feedstock",
+    "kind": "technology",
+    "what": "The legacy fibre business now uses post-industrial textile waste for about 20-25% of its input on average, and up to 50-55% in some products. This required technical changes to the plants and processes. It reduces dependence on volatile PET bottle scrap as rPET demand competes for bottles.",
+    "newness": "adjacent",
+    "stage": "launched",
+    "since": "Discussed as started by the August 2026 call",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Ramp-up planned but no specific number given",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "This is a raw-material change, not a new revenue line, so it has no sales share of its own.",
+    "earnings_effect": "Management says it gives a little cost saving.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "So we have already started, yes, to consume 20%, 25% of the textile industrial waste."
+     },
+     {
+      "doc": "T2",
+      "quote": "Yes, yes, definitely, there is a little cost saving when we obviously use textile waste materials of different, different qualities."
+     }
+    ],
+    "watch": "Management says present technology limits how much textile waste can be used, so the benefit may be capped."
+   },
+   {
+    "name": "Polyolefin recycling",
+    "kind": "business_line",
+    "what": "The company says it is working on recycling polyolefins (such as HDPE) besides PET and is trying to build niche product markets. No complete plan has been finalised.",
+    "newness": "new_to_company",
+    "stage": "developing",
+    "since": "Mentioned from February 2026",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "looking for other recycling avenues after 3-4 years time frame",
+     "market": null
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No capacity, capex or revenue figures are stated.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "For example, we are working on polyolefin recycling already. We are trying to establish some niche products markets for that."
+     },
+     {
+      "doc": "T4",
+      "quote": "Yes, we are also starting the recycling of the Polyolefins apart from the PET. We are exploring that. As any complete plan is not yet, as of now, finalized, but definitely we are looking for it."
+     }
+    ],
+    "watch": "This is still exploratory, with no plan, capex or timeline committed."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-11-02",
+    "what": "Annual formula-priced supply contracts for rPET granules covering 85-90% of capacity, renewing in December 2026",
+    "customer": "Global brand owners (Coke and Pepsi named as the bottlers supplied in November 2025)",
+    "value_cr": null,
+    "new_segment": true,
+    "doc": "T1",
+    "quote": "So our current contracted capacities out of the total production today currently stands at about 85% to 90%."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Recycled filament yarn qualified with a leading global textile brand",
+    "customer": "Unnamed leading global textile brand",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "In a recent development, our recycled Filament yarn has successfully qualified with a leading global textile brand-improving the margins and volumes for filament yarn business."
+   },
+   {
+    "date": "2026-02-09",
+    "what": "Regular supplier of stadium-sized flags made from recycled material for World Cup tournaments",
+    "customer": "International Cricket Council",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T4",
+    "quote": "We are pleased to share that we have now become a regular supplier to the International Cricket Council (ICC)"
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Race Eco Chain",
+    "what": "49:51 joint venture for sourcing PET flakes",
+    "opens": "Secured raw-material (PET flakes) supply through a nationwide hub-and-spoke sourcing model",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Strategic JV with Race Eco Chain (49:51) to secure PET flakes supply via a nationwide hub-and-spoke sourcing model"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Unnamed leading independent power producer",
+    "what": "Supply of solar power for captive consumption",
+    "opens": "Renewable power for the plants",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "Partnership with a leading IPP for supply of Solar Power for captive consumption"
+   }
+  ],
+  "industry": [
+   {
+    "condition": "The Plastic Waste Management (Amendment) Rules of March 31, 2026 confirmed the mandatory recycled-content targets: 40% in FY27, rising to 60%.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "strong",
+    "doc": "T1",
+    "quote": "Also now the government mandate of using 40% recycled content is definitely in place and all the players in the industry are looking to follow the mandates."
+   },
+   {
+    "condition": "The West Asia conflict pushed up crude and virgin polymer prices, making recycled polymer cheaper than virgin and lifting demand for it.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "And because of that, the demand for recycled polymers has gone pretty high."
+   },
+   {
+    "condition": "Brand owners cannot get enough quality rPET, which favours consistent suppliers.",
+    "kind": "shortage",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "The problem today is that they are not able to get that much amount of quality feedstock rPET from the industry."
+   },
+   {
+    "condition": "PET bottle scrap and finished-product prices are swinging sharply with crude oil and polymer markets.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "During the quarter, both the PET bottle scrap prices as well as the finished product prices have witnessed sharp fluctuations, which was primarily driven by movements in crude oil and polymer markets"
+   },
+   {
+    "condition": "Approved rPET capacity in India has risen to 4.2-4.5 lakh tons, with new FSSAI approvals each quarter, adding competition.",
+    "kind": "other",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Secondly, yes, definitely, there have been new capacities which have come online during the Q2."
+   }
+  ],
+  "summary": "The genuinely new business is food-grade recycled PET granules for bottles, made at Warangal since 2023. It became a real growth driver in 2026 once the government confirmed the 40% recycled-content mandate. It was about 20% of revenue in late 2025, and the company now sells about 5,000 tons a month, roughly a fifth of India's rPET market. It earns ₹20-22 per kg of EBITDA, against ₹7-8 per kg in the legacy fibre business. Capacity is rising from 64,500 to about 100,000 tons by Q4 FY27, and management talks of 150,000 tons by FY28 and FY28 consolidated revenue of ₹2,300-2,500 crore. On the company's own peak-revenue figures, rPET can exceed a quarter of the ₹1,718 crore of current sales and lift group margins. Smaller new threads are filament yarn for a global textile brand (early ramp, undisclosed), textile waste as feedstock, and exploratory polyolefin recycling. Still unproven: the December 2026 contract renewals as competing capacity grows, FSSAI approval for the 5th line, restoring the fire-hit rPSF line by Q4 FY27, and whether the current boost from high virgin polymer prices lasts.",
+  "nothing_new_because": null
+ }
+}

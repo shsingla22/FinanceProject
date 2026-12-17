@@ -1,4 +1,4 @@
-*Run 2026-11-26 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
+*Run 2026-12-17 · part of [MANAGEMENT_CHANGE_REPORT.md](../MANAGEMENT_CHANGE_REPORT.md).*
 
 ## GMMPFAUDLR — GMM Pfaudler Ltd.
 
@@ -8,12 +8,12 @@
 
 | Seat | Outgoing | Incoming | Status | First said on |
 |---|---|---|---|---|
-| **Group Chief Executive Officer & Key Managerial Personnel (KMP)** | — (new seat) | Gregory Gelhaus (promoter family; from 2026-05-21) | effective | 2026-05-21 |
+| **Group Chief Executive Officer** | — (new seat) | Gregory Gelhaus (promoter family; from 2026-05-21) | effective | 2026-05-21 |
 
 - **Why the holder is leaving, in the filing's words:** “not stated”
 - In the documents: “Appointment of Mr. Gregory Gelhaus as Group Chief Executive Officer & Key Managerial Personnel (KMP) with effect from May 21, 2026, subject to ratification by shareholders at ensuing 63rd Annual General Meeting.” — [2026-05-21 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_21052026161653_OutcomeMay212026.pdf) · [2026-05-21 Change in Management](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_21052026162217_Reg_30_ocred.pdf) · [2026-05-21 Press Release](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_21052026162422_Pressreleasemay212026signed.pdf) · +1 more
 
-*All 27 filing(s) read for the seats:* [2026-11-20 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/GMMPFAUDLR_20112026123923_BoardMeetingOutcomesigned.pdf) · [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026164915_BMOutcome.pdf) · [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026170100_BMOutcome.pdf) · [2026-11-04 Press Release](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026170914_PressRelease.pdf) · [2026-11-04 Change in Management](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026172910_BMOutcome.pdf) · [2026-11-04 Appointment](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026173314_BMOutcome.pdf) · +21 more
+*All 25 filing(s) read for the seats:* [2026-11-20 Outcome of Board Meeting](https://nsearchives.nseindia.in/corporate/GMMPFAUDLR_20112026123923_BoardMeetingOutcomesigned.pdf) · [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026164915_BMOutcome.pdf) · [2026-11-04 Outcome of Board Meeting](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026170100_BMOutcome.pdf) · [2026-11-04 Press Release](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026170914_PressRelease.pdf) · [2026-11-04 Change in Management](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026172910_BMOutcome.pdf) · [2026-11-04 Appointment](https://nsearchives.nseindia.com/corporate/GMMPFAUDLR_04112026173314_BMOutcome.pdf) · +19 more
 
 ### 2. Financials — the last three years
 
@@ -37,15 +37,13 @@
 
 *Source: ProfitStatement, BalanceSheet, CashFlow and WorkingCapital /NiftyTotalMarket/GMMPFAUDLR.csv (consolidated, screener.in); growth, margins and ratios computed here.*
 
-**Share price since the announcement:** ₹863.50 on 2026-05-20 (the close before) → ₹1,249.10 on 2026-11-26: **+44.7%**; Nifty 500 +6.7% over the same days. Unadjusted closes from the NSE bhavcopy.
-
 ### 3. Track record — the outgoing management
 
 No outgoing person or owner is named (a new seat, or the documents do not say).
 
 ### 4. Track record — the incoming management
 
-**Gregory Gelhaus** — Group Chief Executive Officer & Key Managerial Personnel (KMP). from: promoter family; qualifications: BBA in Accounting from the Ross School of Business at the University of Michigan and an MBA with concentrations in Finance and Marketing from the Wharton School at the University of Pennsylvania; Certified Public Accountant (CPA) in the State of New York in the United States.
+**Gregory Gelhaus** — Group Chief Executive Officer. from: promoter family; qualifications: BBA in Accounting from the Ross School of Business at the University of Michigan and an MBA with concentrations in Finance and Marketing from the Wharton School at the University of Pennsylvania. Mr. Gelhaus is a Certified Public Accountant (CPA) in the State of New York in the United States..
 
 The filing's own profile: “Mr. Gelhaus has been the Chief Transformation Officer of GMM Pfaudler Group and SMP effective May 5, 2025, and has now been appointed as a Group Chief Executive Officer and KMP effective May 21, 2026. Prior to joining GMM Pfaudler, he served as the Chief Operating Officer for Asia Pacific and Central Europe at Global Blue, where he managed multi-country operations and served on the Executive Committee. His earlier experience includes roles at PricewaterhouseCoopers, Alvarez & Marsal, and Kirkham Group Pte Ltd.”
 

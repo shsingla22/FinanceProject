@@ -1,0 +1,543 @@
+{
+ "symbol": "CMRGREEN",
+ "stamp": "51ac23c31d94c6e966b338b144cf14e1",
+ "model": "claude-opus-5-5",
+ "asked_model": "claude-opus-5-5",
+ "prompt_version": "3",
+ "read_at": "2026-12-17T01:46:01",
+ "usage": {
+  "input": 62925,
+  "output": 9986,
+  "seconds": 80
+ },
+ "cost_usd": 0.45142,
+ "given": {
+  "as_of": "2026-12-15",
+  "facts": {
+   "sales_ttm_cr": 11162.0,
+   "sales_prev_ttm_cr": null,
+   "sales_ttm_to": "Sep 2026",
+   "sales_latest_quarter_cr": 3472.0,
+   "sales_growth_latest_quarter": 0.5919303071985327,
+   "opm_pct": 4.3,
+   "industry": "Aluminium, Copper & Zinc Products",
+   "broad_industry": "Industrial Products",
+   "market_value_rank": 843
+  },
+  "left_out": [
+   "1 older presentations of the year"
+  ],
+  "sections": [
+   {
+    "id": "T1",
+    "kind": "transcript",
+    "date": "2026-08-17",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106746884",
+    "opened": true
+   },
+   {
+    "id": "T2",
+    "kind": "transcript",
+    "date": "2026-07-04",
+    "title": "Earnings call or investor call transcript",
+    "doc_id": "106686640",
+    "opened": true
+   },
+   {
+    "id": "P1",
+    "kind": "presentation",
+    "date": "2026-11-09",
+    "title": "Investor presentation",
+    "doc_id": "106853289",
+    "opened": true
+   },
+   {
+    "id": "P2",
+    "kind": "presentation",
+    "date": "2026-08-10",
+    "title": "Investor presentation",
+    "doc_id": "106734523",
+    "opened": true
+   },
+   {
+    "id": "F001",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "Outcome of Board Meeting — CMR Green Technologies Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026.",
+    "doc_id": "106681186",
+    "opened": false
+   },
+   {
+    "id": "F002",
+    "kind": "filing",
+    "date": "2026-06-30",
+    "title": "General Updates — General Updates",
+    "doc_id": "106681198",
+    "opened": true
+   },
+   {
+    "id": "F003",
+    "kind": "filing",
+    "date": "2026-07-02",
+    "title": "Press Release — a press release dated July 02, 2026, titled \"Newspaper publication of financial results\".",
+    "doc_id": "106684362",
+    "opened": true
+   },
+   {
+    "id": "F004",
+    "kind": "filing",
+    "date": "2026-07-04",
+    "title": "General Updates — General Updates- CIN Update of Company",
+    "doc_id": "106686642",
+    "opened": true
+   },
+   {
+    "id": "F005",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — CMR Green Technologies Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026.",
+    "doc_id": "106734446",
+    "opened": false
+   },
+   {
+    "id": "F006",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734466",
+    "opened": false
+   },
+   {
+    "id": "F007",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734483",
+    "opened": false
+   },
+   {
+    "id": "F008",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Resignation of Director/KMP/SMP — Resignation of Director/KMP/SMP",
+    "doc_id": "106734495",
+    "opened": false
+   },
+   {
+    "id": "F009",
+    "kind": "filing",
+    "date": "2026-08-10",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on August 10, 2026.",
+    "doc_id": "106734496",
+    "opened": false
+   },
+   {
+    "id": "F010",
+    "kind": "filing",
+    "date": "2026-08-12",
+    "title": "Press Release — a press release dated August 12, 2026, titled \"Newspaper Publication of Financial Results.\".",
+    "doc_id": "106739086",
+    "opened": true
+   },
+   {
+    "id": "F011",
+    "kind": "filing",
+    "date": "2026-08-14",
+    "title": "General Updates — Intimation of participation in Motilal Oswal 22nd Annual Global Investor Conference.",
+    "doc_id": "106744517",
+    "opened": true
+   },
+   {
+    "id": "F012",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — Intimation of participation in Recycled Material & Steel Infrastructure Conference.",
+    "doc_id": "106751079",
+    "opened": true
+   },
+   {
+    "id": "F013",
+    "kind": "filing",
+    "date": "2026-08-20",
+    "title": "General Updates — enhancement in working capital facility availed by the Company.",
+    "doc_id": "106751163",
+    "opened": false
+   },
+   {
+    "id": "F014",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "Outcome of Board Meeting — Outcome of Board Meeting held on September 07, 2026.",
+    "doc_id": "106773640",
+    "opened": false
+   },
+   {
+    "id": "F015",
+    "kind": "filing",
+    "date": "2026-09-07",
+    "title": "General Updates — Appointment of Secretarial Auditor and Internal Auditor of The Company.",
+    "doc_id": "106773643",
+    "opened": true
+   },
+   {
+    "id": "F016",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Press Release — a press release dated September 08, 2026, titled \"Intimation Regarding Newspaper Publication for Intimation of Notice of 21st Annual General Meeting and remote e-voting facility to Shareholders.\".",
+    "doc_id": "106774441",
+    "opened": true
+   },
+   {
+    "id": "F017",
+    "kind": "filing",
+    "date": "2026-09-08",
+    "title": "Outcome of Board Meeting — Revised outcome of Board Meeting held on September 07, 2026.",
+    "doc_id": "106774670",
+    "opened": false
+   },
+   {
+    "id": "F018",
+    "kind": "filing",
+    "date": "2026-09-09",
+    "title": "Press Release — a press release dated September 09, 2026, titled \"Intimation Regarding Newspaper Publication of Notice of 21st Annual General Meeting of the Company and e-voting facility to Shareholders.\"",
+    "doc_id": "106776131",
+    "opened": true
+   },
+   {
+    "id": "F019",
+    "kind": "filing",
+    "date": "2026-09-17",
+    "title": "Press Release (Revised) — a revised press release dated September 17, 2026, titled \"Revised Newspaper Publication.\".",
+    "doc_id": "106783071",
+    "opened": true
+   },
+   {
+    "id": "F020",
+    "kind": "filing",
+    "date": "2026-09-18",
+    "title": "General Updates — General Updates",
+    "doc_id": "106784332",
+    "opened": true
+   },
+   {
+    "id": "F021",
+    "kind": "filing",
+    "date": "2026-10-03",
+    "title": "Resignation — Resignation of Mr Yugal Kishor Garg as Chief Financial Officer of the company w.e.f. October 23, 2026.",
+    "doc_id": "106806244",
+    "opened": false
+   },
+   {
+    "id": "F022",
+    "kind": "filing",
+    "date": "2026-10-08",
+    "title": "General Updates — Enhancement of credit facilities.",
+    "doc_id": "106811459",
+    "opened": true
+   },
+   {
+    "id": "F023",
+    "kind": "filing",
+    "date": "2026-10-09",
+    "title": "General Updates — Clarification regarding duplicate intimation in respect of credit facility dated 08th October, 2026.",
+    "doc_id": "106812142",
+    "opened": true
+   },
+   {
+    "id": "F024",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Outcome of Board Meeting — CMR Green Technologies Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+    "doc_id": "106850237",
+    "opened": false
+   },
+   {
+    "id": "F025",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Appointment — Appointment of Mr Satish Kumar Kaushik as Chief Financial Officer of the company w.e.f. November 06, 2026.",
+    "doc_id": "106850271",
+    "opened": false
+   },
+   {
+    "id": "F026",
+    "kind": "filing",
+    "date": "2026-11-06",
+    "title": "Agreements — Purchase of Corporate Office Premises.",
+    "doc_id": "106850342",
+    "opened": false
+   },
+   {
+    "id": "F027",
+    "kind": "filing",
+    "date": "2026-11-07",
+    "title": "Press Release — a press release dated November 07, 2026, titled \"Publication of Financial Results for 2nd Quarter and Half Year ending on 30th September 2026\".",
+    "doc_id": "106852014",
+    "opened": true
+   },
+   {
+    "id": "F028",
+    "kind": "filing",
+    "date": "2026-11-12",
+    "title": "General Updates — Sanction and Enhancement of credit facilities.",
+    "doc_id": "106856942",
+    "opened": true
+   },
+   {
+    "id": "F029",
+    "kind": "filing",
+    "date": "2026-12-02",
+    "title": "Updates — Change In Corporate Office Address of Registrar and Transfer Agent (RTA) of The Company.",
+    "doc_id": "106876798",
+    "opened": true
+   }
+  ]
+ },
+ "answer": {
+  "business_today": "CMR Green Technologies is India's largest secondary (recycled) aluminium maker. It turns imported and domestic metal scrap into aluminium alloy ingots and liquid (molten) aluminium delivered just in time, mainly to automotive OEMs and their Tier-1 casting suppliers. It also makes recycled billets, sheet ingots and used-beverage-can (UBC) metal, and processes other non-ferrous metals: zinc, stainless steel, copper, brass, lead and magnesium. In FY26 aluminium products were 81% of revenue and other non-ferrous metals 19%. By volume the mix was 66% automotive alloys, 10% non-automotive and 24% other metals. Liquid aluminium is now more than half of aluminium sales, and exports were 3.4% of turnover.",
+  "new": [
+   {
+    "name": "Recycled green billets and sheet ingots (wrought alloys)",
+    "kind": "business_line",
+    "what": "CMR has built a facility at Tirupati that makes extrusion-grade recycled billets and sheet ingots. This takes it beyond the casting alloys it sells to the auto industry, into construction, solar and electrical uses. Management says this market was previously served mainly by primary aluminium producers. Billet technology comes from the CMR NLM Eco joint venture with Nippon Light Metal. Billet volumes more than doubled year-on-year in both Q1 and Q2 FY27, and management says a second billet plant is likely.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Billet production at the Tirupati unit began in 2024; the joint venture with Nippon Light Metal was formed in 2025.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 125.9,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Rebalance the volume mix to 60% automotive, 20% non-automotive and 20% other metals over the coming year (this target covers billets, UBC and other non-auto sales together).",
+     "market": "India's aluminium extrusion industry is expected to grow at a 12% CAGR through FY29, driving demand for recycled billets."
+    },
+    "numbers_note": "The growth figure is Q2 FY27 billet volume growth year-on-year; Q1 FY27 growth was 149%. No revenue, tonnage or capacity figure is given for billets alone.",
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "All non-automotive sales were 10% of FY26 volume, and the target is 20%. That target bundles billets with UBC and other non-auto sales, and no billet capacity or revenue is stated, so billets alone cannot be sized.",
+    "earnings_effect": "Management lists the mix shift toward billets, sheet ingots and UBC as a lever for margin expansion and says diversification is aimed at improving EBITDA. It gives no margin figure for billets.",
+    "evidence": [
+     {
+      "doc": "T2",
+      "quote": "Second initiative, which is also a first in the country, is we have put up a large facility for producing recycled green billets and sheet ingots."
+     },
+     {
+      "doc": "P1",
+      "quote": "Billet volumes for Q2 FY27 increased 125.9% YoY , while UBC recycling volumes grew 169.8% YoY, demonstrating strong growth in these diversified segments"
+     },
+     {
+      "doc": "T2",
+      "quote": "We think we will have to very quickly decide on a new plant in that direction."
+     }
+    ],
+    "watch": "Growth rates are off a small base whose size is never disclosed, and the possible second billet plant is not yet decided."
+   },
+   {
+    "name": "UBC recycling plant supplying liquid metal to Hindalco (Odisha)",
+    "kind": "customer_class",
+    "what": "Next to Hindalco in Odisha, CMR has built a 48,000-tonne-a-year plant that recycles used beverage cans and supplies liquid recycled metal to Hindalco, a primary aluminium producer. This opens a new class of customer, the primary producers, and a new kind of scrap. The plant made about 6,000 tonnes in Q1 FY27 against a full rate of about 4,000 tonnes a month. Management expects full utilisation within FY27.",
+    "newness": "adjacent",
+    "stage": "scaling",
+    "since": "Manufacturing at the Sambalpur facility began in 2025, and the plant is ramping up through FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": 169.8,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": "Within this financial year we should have reached full capacity utilization at Odisha.",
+     "market": "The UBC ecosystem continues to expand with improving collection infrastructure and rising circular packaging commitments."
+    },
+    "numbers_note": "The growth figure is Q2 FY27 UBC volume growth year-on-year; Q1 FY27 growth was 333%. Capacity is 48,000 tonnes a year, and Q1 FY27 production was about 6,000 tonnes. No revenue figure is given.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "At full capacity, 48,000 tonnes would be about 10% of H1 FY27 volume annualised (about 4.64 lakh tonnes) and about 7% of the planned 7 lakh tonnes of capacity. Aluminium sells at similar price-linked realisations, so a 5-10% share of sales is a reasonable band.",
+    "earnings_effect": "Management names going to new metal for primary producers as one of the moves aimed at improving EBITDA. No margin figure is stated.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "With Hindalco we have put up a plant in Odisha with a capacity of 48,000 tons per annum."
+     },
+     {
+      "doc": "T2",
+      "quote": "This is a very strategic initiative because this is supplying new metal to a primary producer."
+     },
+     {
+      "doc": "T1",
+      "quote": "So we are ramping up, I trust by the within this financial year we should have reached full capacity utilization at Odisha."
+     }
+    ],
+    "watch": "The plant depends on a single customer, and it ran at only about half of its full monthly rate in Q1 FY27."
+   },
+   {
+    "name": "Two new plants: Shoolagiri (EV Future Mobility Park) and a second Bawal plant",
+    "kind": "capacity",
+    "what": "Two greenfield plants are under construction through subsidiaries. CMR-Toyotsu is building at Shoolagiri in Tamil Nadu, inside a future mobility park, to serve EV component makers. CMR Nikkei is building a second Bawal plant in Haryana at an existing customer's request. With brownfield work at Tirupati and elsewhere, these are meant to lift installed capacity from about 6.15 lakh tonnes to over 7 lakh tonnes by the end of FY27. CMR invested ₹53 crore in Q1 FY27 against about ₹200 crore of capex guided for the year.",
+    "newness": "more_of_the_same",
+    "stage": "developing",
+    "since": "The board took note of the expansion on 30 June 2026; operations are expected to start in FY27.",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": 200,
+     "target": "Expected to take our installed recycling capacity beyond 7 lakh tons per annum by the end of FY27",
+     "market": null
+    },
+    "numbers_note": "₹200 crore is the full-year FY27 capex guidance for greenfield and brownfield expansion; ₹53 crore of it was spent in Q1 FY27. No capacity is given for each new plant separately.",
+    "potential_share_of_sales": "5_to_10",
+    "potential_basis": "Capacity is to rise by about 85,000 tonnes, from 6.15 lakh to over 7 lakh tonnes, which is roughly 12% of the enlarged base. Part of that increase is brownfield, so the two new plants alone are likely to account for less.",
+    "earnings_effect": "Not stated for these plants. Group EBITDA guidance remains ₹12 per kg.",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "These projects are progressing as planned and are expected to take our installed recycling capacity beyond 7 lakh tons per annum by the end of FY27"
+     },
+     {
+      "doc": "T2",
+      "quote": "One is in a place called Shoolagiri in Tamil Nadu. That is in an electric vehicle parts plant which is electric vehicle mobility, future mobility park."
+     },
+     {
+      "doc": "P1",
+      "quote": "~₹200 Cr FY27 capex guidance – greenfield and brownfield expansion"
+     }
+    ],
+    "watch": "Volume growth slowed to 14.4% in Q2 FY27 (18.7% for H1) against the 25% guidance for the year, and utilisation is only about 65%, so the new capacity may take time to fill."
+   },
+   {
+    "name": "Pure-play EV customers (Ather Energy)",
+    "kind": "customer_class",
+    "what": "CMR has added Ather Energy, an electric two-wheeler maker, as a new customer. Several existing automotive customers are also moving from combustion engines to EV production. Management says EVs use about three times as much aluminium as conventional vehicles.",
+    "newness": "adjacent",
+    "stage": "first_orders",
+    "since": "Reported as a new customer on the Q1 FY27 call (August 2026).",
+    "numbers": {
+     "revenue_cr": null,
+     "revenue_period": null,
+     "share_of_sales_pct": null,
+     "growth_pct": null,
+     "order_book_cr": null,
+     "order_value_cr": null,
+     "capex_cr": null,
+     "target": null,
+     "market": "EV penetration reached 8.26% of total vehicle registrations in FY26 (as stated by management)."
+    },
+    "numbers_note": null,
+    "potential_share_of_sales": "unclear",
+    "potential_basis": "No volume or revenue is given for EV customers, so their future share cannot be sized.",
+    "earnings_effect": "not stated",
+    "evidence": [
+     {
+      "doc": "T1",
+      "quote": "We are well positioned to participate in this transition with Ather Energy, one of India's leading pure play electric two-wheeler manufacturers, as one of our new customers."
+     },
+     {
+      "doc": "T2",
+      "quote": "The aluminum usage actually in EVs is expected to be 3x more than that in the conventional vehicles."
+     }
+    ],
+    "watch": "The EV business is unquantified and may simply replace sales to combustion-engine models at the same customers."
+   }
+  ],
+  "orders": [
+   {
+    "date": "2026-08-10",
+    "what": "Ather Energy added as a new customer for aluminium alloys",
+    "customer": "Ather Energy",
+    "value_cr": null,
+    "new_segment": false,
+    "doc": "T1",
+    "quote": "We are well positioned to participate in this transition with Ather Energy, one of India's leading pure play electric two-wheeler manufacturers, as one of our new customers."
+   }
+  ],
+  "order_book": {
+   "value_cr": null,
+   "as_of": null,
+   "doc": null,
+   "quote": null
+  },
+  "partnerships": [
+   {
+    "date": null,
+    "kind": "joint_venture",
+    "with": "Nippon Light Metal Co., Ltd. (Japan)",
+    "what": "CMR NLM Eco Aluminium, a joint venture formed in 2025 for wrought alloy recycling and billet casting, with CMR as the majority holder",
+    "opens": "Billet casting know-how and a low-carbon billet supply system for the wrought alloy market",
+    "value_cr": null,
+    "doc": "P1",
+    "quote": "2025 – JV with Nippon Light Metal Co., Ltd., Japan for CMR Eco"
+   },
+   {
+    "date": null,
+    "kind": "partnership",
+    "with": "Hindalco Industries",
+    "what": "A dedicated 48,000-tonne-a-year UBC recycling plant in Odisha supplying liquid metal to Hindalco",
+    "opens": "Supply of recycled new metal to a primary aluminium producer",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "With Hindalco we have put up a plant in Odisha with a capacity of 48,000 tons per annum."
+   },
+   {
+    "date": null,
+    "kind": "mou",
+    "with": "Hindustan Zinc",
+    "what": "An MoU for a zinc alloy plant; nothing definitive has been agreed and construction has not started",
+    "opens": "A possible larger zinc alloy business",
+    "value_cr": null,
+    "doc": "T1",
+    "quote": "As far as Hindustan Zinc is concerned, we have signed an MOU with them but there is nothing definitive which has still been finalized."
+   }
+  ],
+  "industry": [
+   {
+    "condition": "Proposed EPR rules would set minimum recycled-content levels for aluminium, copper and zinc that rise over time.",
+    "kind": "regulation",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "India's proposed EPR framework is expected to encourage higher recycled content across metals."
+   },
+   {
+    "condition": "Growth in aluminium extrusion and UBC collection is expanding demand for recycled billets and can metal.",
+    "kind": "demand_shift",
+    "effect": "tailwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "In parallel, India's aluminum extrusion industry is expected to grow at 12% CAGR through FY29, driving demand for recycled billets, while the UBC ecosystem continues to expand with improving collection infrastructure and rising circular packaging commitments."
+   },
+   {
+    "condition": "Scrap is getting harder to source because some countries are restricting scrap exports.",
+    "kind": "shortage",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "Look, sourcing of scrap is getting challenging."
+   },
+   {
+    "condition": "The EU is threatening a 15% export duty on aluminium scrap and a possible ban on exports to non-OECD countries. About 74% of CMR's scrap was imported in FY26.",
+    "kind": "regulation",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T2",
+    "quote": "They're also threatening imposition of 15% export duty on aluminum scrap from September 2026."
+   },
+   {
+    "condition": "Aluminium prices rose about 40% quarter-on-quarter, which pushed up working capital and made operating cash flow negative. Margins per kg are protected by hedging and cost pass-through.",
+    "kind": "price_increase",
+    "effect": "headwind",
+    "strength": "moderate",
+    "doc": "T1",
+    "quote": "So around 40% prices has been increased. Therefore, the working capital requirement also increased."
+   }
+  ],
+  "summary": "CMR's core business is unchanged: recycled aluminium alloys and liquid metal for the auto industry, where it holds 42-45% of India's automotive cast-alloy segment. What is new is a push into non-auto aluminium. Recycled green billets and sheet ingots from Tirupati (with Nippon Light Metal know-how) grew 125.9% by volume in Q2 FY27. A 48,000-tonne UBC plant in Odisha supplies liquid metal to Hindalco and grew 169.8%. Neither line's revenue is disclosed. Management targets non-auto at 20% of volume, up from 10% in FY26, and at full capacity the Hindalco plant alone would be roughly 7-10% of volume. Two new plants (Shoolagiri and Bawal) plus brownfield work should lift capacity from 6.15 lakh to over 7 lakh tonnes by end-FY27, with about ₹200 crore of capex. A new EV customer, Ather, has also been added. Management calls the shift to billets and UBC a lever for margins but keeps EBITDA guidance at ₹12 per kg (₹12.6 in Q2). Still unproven: H1 volume growth of 18.7% against the 25% target, negative operating cash flow from high metal prices, tighter scrap supply, and the scale and profitability of the new lines, which are never stated in rupees.",
+  "nothing_new_because": null
+ }
+}
